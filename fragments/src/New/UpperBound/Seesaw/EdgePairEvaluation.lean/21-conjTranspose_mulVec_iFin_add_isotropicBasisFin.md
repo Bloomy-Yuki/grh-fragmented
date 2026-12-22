@@ -48,15 +48,15 @@ content_hash: a7b0e4be52cb
 - [`inv_val_eq_conjTranspose`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-86297c24) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`exists_zeroTermFin_finHeisenbergOp_eq_smul`](31-exists_zeroTermFin_finHeisenbergOp_eq_smul.md#frag-614de069)
 - [`mem_zeroTermLattice_iff`](23-mem_zeroTermLattice_iff.md#frag-dff9871c)
+- [`exists_zeroTermFin_finHeisenbergOp_eq_smul`](31-exists_zeroTermFin_finHeisenbergOp_eq_smul.md#frag-614de069)
 <!-- /frag:links -->
 
 <a id="frag-4d288e85"></a>
 ## 1 · `conjTranspose_mulVec_iFin_add_isotropicBasisFin` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1dcd901d4847 noted=1dcd901d4847 -->

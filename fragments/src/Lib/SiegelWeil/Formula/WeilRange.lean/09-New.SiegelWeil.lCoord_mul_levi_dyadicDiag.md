@@ -54,7 +54,7 @@ content_hash: 3b6aa8f9a501
 ## 1 · `New.SiegelWeil.lCoord_mul_levi_dyadicDiag` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=031d565dea1b noted=031d565dea1b -->

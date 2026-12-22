@@ -50,7 +50,7 @@ content_hash: 1bb8130f1b5a
 ## 1 · `kAdelic_mul_kCoord_mul_kAdelic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1e968e2fb64b noted=1e968e2fb64b -->

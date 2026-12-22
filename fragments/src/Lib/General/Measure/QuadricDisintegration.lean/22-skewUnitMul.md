@@ -39,19 +39,19 @@ content_hash: ea819adf6c50
 - [`Floors.IsHermitianUnit`](../../LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`floorQuadricMeasure_castSucc_eq_map`](../../../../New/Spanning/Frames/Levels.lean/11-floorQuadricMeasure_castSucc_eq_map.md#frag-47cf99fe) · `src/New/Spanning/Frames/Levels.lean`
-- [`HyperbolicBasis.floorQuadricMeasure`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/55-HyperbolicBasis.floorQuadricMeasure.md#frag-57fadeda) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`continuous_lastEntrySphereIndex`](../../../../New/Spanning/Frames/FiberMeasures.lean/04-continuous_lastEntrySphereIndex.md#frag-cb8ecbe9) · `src/New/Spanning/Frames/FiberMeasures.lean`
-- [`lastEntrySphereIndex`](../../../../New/Spanning/Frames/FiberMeasures.lean/03-Place.normFiberMeasure-and-1-more.md#frag-cde87387) · `src/New/Spanning/Frames/FiberMeasures.lean`
-- [`leFibreMeasure_frameVector`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/14-leFibreMeasure_frameVector.md#frag-dbd8ece9) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
 - [`skewUnitMul_eq_skewOfLevel`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/09-skewUnitMul_eq_skewOfLevel.md#frag-e94ec4da) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
+- [`leFibreMeasure_frameVector`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/14-leFibreMeasure_frameVector.md#frag-dbd8ece9) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
+- [`HyperbolicBasis.floorQuadricMeasure`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/55-HyperbolicBasis.floorQuadricMeasure.md#frag-57fadeda) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`lastEntrySphereIndex`](../../../../New/Spanning/Frames/FiberMeasures.lean/03-Place.normFiberMeasure-and-1-more.md#frag-cde87387) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`continuous_lastEntrySphereIndex`](../../../../New/Spanning/Frames/FiberMeasures.lean/04-continuous_lastEntrySphereIndex.md#frag-cb8ecbe9) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`floorQuadricMeasure_castSucc_eq_map`](../../../../New/Spanning/Frames/Levels.lean/11-floorQuadricMeasure_castSucc_eq_map.md#frag-47cf99fe) · `src/New/Spanning/Frames/Levels.lean`
 <!-- /frag:links -->
 
 <a id="frag-3b5afcc8"></a>
 ## 1 · `skewUnitMul` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=be38f64a53d1 noted=be38f64a53d1 -->

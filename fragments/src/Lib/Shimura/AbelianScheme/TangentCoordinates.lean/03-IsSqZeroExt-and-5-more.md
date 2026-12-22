@@ -46,51 +46,51 @@ content_hash: 14c5432152d2
 - [`LandsIn`, `specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`existsUnique_tangentCoords_eq`](14-existsUnique_tangentCoords_eq.md#frag-058a69c8)
-- [`exists_isReductionModEps`](../../Deformation/TangentBound.lean/04-exists_isReductionModEps.md#frag-0d06354e) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`IsLieChart`](04-IsLieChart.md#frag-0d83841a)
-- [`eq_zero_of_tangentCoords_eq_zero`](17-eq_zero_of_tangentCoords_eq_zero.md#frag-10f87e26)
-- [`IsInfinitesimal.nsmul_eq_zero`](23-IsInfinitesimal.nsmul_eq_zero.md#frag-18169e92)
+- [`IsSqZeroExt.surjective_and_mul_eq_zero`, `IsSqZeroExt.isNilpotent_ker`](06-IsSqZeroExt.surjective_and_mul_eq_zero-and-1-more.md#frag-51dc860d)
+- [`IsSqZeroExt.surjective_specMap`](07-IsSqZeroExt.surjective_specMap.md#frag-f0f21427)
+- [`IsSqZeroExt.landsIn_of_comp`](08-IsSqZeroExt.landsIn_of_comp.md#frag-ad24362c)
+- [`existsUnique_tangentCoords_eq`](14-existsUnique_tangentCoords_eq.md#frag-058a69c8)
 - [`tangentCoords_comp`](15-tangentCoords_comp.md#frag-21345e70)
 - [`map_tangentCoords_eq_zero`](16-map_tangentCoords_eq_zero.md#frag-4835384b)
-- [`IsTangentLog`](../../ThetaModuli/ThetaFamilyRigidity.lean/22-IsTangentLog.md#frag-4b228072) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
-- [`IsLieChart.of_isEtaleChart`](19-IsLieChart.of_isEtaleChart.md#frag-4f6d1388)
-- [`IsSqZeroExt.surjective_and_mul_eq_zero`, `IsSqZeroExt.isNilpotent_ker`](06-IsSqZeroExt.surjective_and_mul_eq_zero-and-1-more.md#frag-51dc860d)
-- [`New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero`](24-New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero.md#frag-72293031)
-- [`IsReductionModEps`](../../Deformation/TangentBound.lean/03-IsReductionModEps.md#frag-78a3fc92) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`IsInfinitesimal.eq_zero_of_nsmul_eq_zero`](22-IsInfinitesimal.eq_zero_of_nsmul_eq_zero.md#frag-80323dfb)
+- [`eq_zero_of_tangentCoords_eq_zero`](17-eq_zero_of_tangentCoords_eq_zero.md#frag-10f87e26)
 - [`IsLieChart.tangentCoords_smul`, `IsLieChart.tangentCoords_add`, `IsLieChart.isEtaleChart`](18-IsLieChart.isEtaleChart-and-3-more.md#frag-82f8ca1f)
-- [`IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_eq_zero`](21-IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_.md#frag-8622040a)
-- [`_root_.New.Variety.finrank_tangent_le_card_index_sub_one`](../../Deformation/TangentBound.lean/20-_root_.New.Variety.finrank_tangent_le_card_index_sub_one.md#frag-87d0dcb2) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`IsSqZeroExt.landsIn_of_comp`](08-IsSqZeroExt.landsIn_of_comp.md#frag-ad24362c)
-- [`exists_tangent_log`](../../ThetaModuli/ThetaFamilyRigidity.lean/24-exists_tangent_log.md#frag-cc19d79d) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`IsLieChart.of_isEtaleChart`](19-IsLieChart.of_isEtaleChart.md#frag-4f6d1388)
 - [`exists_isLieChart`](20-exists_isLieChart.md#frag-ddae1a81)
-- [`TangentBoundData`](../../Deformation/TangentBound.lean/18-TangentBoundData.md#frag-ee0f488e) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`AgreeModEps.ringChar_smul_and_smul_eq_zero`](../../Deformation/TangentBound.lean/05-AgreeModEps.ringChar_smul_and_smul_eq_zero.md#frag-eef69f2a) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`IsSqZeroExt.surjective_specMap`](07-IsSqZeroExt.surjective_specMap.md#frag-f0f21427)
+- [`IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_eq_zero`](21-IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_.md#frag-8622040a)
+- [`IsInfinitesimal.eq_zero_of_nsmul_eq_zero`](22-IsInfinitesimal.eq_zero_of_nsmul_eq_zero.md#frag-80323dfb)
+- [`IsInfinitesimal.nsmul_eq_zero`](23-IsInfinitesimal.nsmul_eq_zero.md#frag-18169e92)
+- [`New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero`](24-New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero.md#frag-72293031)
 - [`exists_isLieLine`](../../CongruenceRelation/KernelReduction.lean/10-exists_isLieLine.md#frag-f34159b7) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`HolomorphicAt.isFirstOrderConst_of_nsmul`](../../Uniformisation/HolomorphicFamilies.lean/28-HolomorphicAt.isFirstOrderConst_of_nsmul.md#frag-0d3f2f5b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`IsReductionModEps`](../../Deformation/TangentBound.lean/03-IsReductionModEps.md#frag-78a3fc92) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`exists_isReductionModEps`](../../Deformation/TangentBound.lean/04-exists_isReductionModEps.md#frag-0d06354e) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`AgreeModEps.ringChar_smul_and_smul_eq_zero`](../../Deformation/TangentBound.lean/05-AgreeModEps.ringChar_smul_and_smul_eq_zero.md#frag-eef69f2a) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`TangentBoundData`](../../Deformation/TangentBound.lean/18-TangentBoundData.md#frag-ee0f488e) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`_root_.New.Variety.finrank_tangent_le_card_index_sub_one`](../../Deformation/TangentBound.lean/20-_root_.New.Variety.finrank_tangent_le_card_index_sub_one.md#frag-87d0dcb2) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`IsTangentLog`](../../ThetaModuli/ThetaFamilyRigidity.lean/22-IsTangentLog.md#frag-4b228072) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`exists_tangent_log`](../../ThetaModuli/ThetaFamilyRigidity.lean/24-exists_tangent_log.md#frag-cc19d79d) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`IsInfinitesimal.smul`, `IsInfinitesimal.map_comp_left`](12-IsInfinitesimal.smul-and-1-more.md#frag-25537027)
 - [`IsInfinitesimal.precomp`](13-IsInfinitesimal.precomp.md#frag-5ec6d02b)
-- [`eq_zero_of_forall_snd_logarithm_eq_zero`](../../Deformation/TangentBound.lean/19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-6491eabe) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`Uniformisation.hasSignature_iff`](../../Uniformisation/HolomorphicFamilies.lean/29-Uniformisation.hasSignature_iff.md#frag-84412e20) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
-- [`IsTangentLogAt`](../../ThetaModuli/ThetaFamilyRigidity.lean/21-IsTangentLogAt.md#frag-8d0f7b0f) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`isInfinitesimal_of_comp_eq_zero`](../../Deformation/TangentBound.lean/16-isInfinitesimal_of_comp_eq_zero.md#frag-c6709ee0) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`eq_zero_of_forall_snd_logarithm_eq_zero`](../../Deformation/TangentBound.lean/19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-6491eabe) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`IsTangentLogAt`](../../ThetaModuli/ThetaFamilyRigidity.lean/21-IsTangentLogAt.md#frag-8d0f7b0f) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`exists_isTangentLog`](../../ThetaModuli/ThetaFamilyRigidity.lean/23-exists_isTangentLog.md#frag-cab1a2f0) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`HolomorphicAt.isFirstOrderConst_of_nsmul`](../../Uniformisation/HolomorphicFamilies.lean/28-HolomorphicAt.isFirstOrderConst_of_nsmul.md#frag-0d3f2f5b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`Uniformisation.hasSignature_iff`](../../Uniformisation/HolomorphicFamilies.lean/29-Uniformisation.hasSignature_iff.md#frag-84412e20) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`tangentCoords_zero`](10-tangentCoords_zero.md#frag-59013744)
 - [`exists_isEtaleChart`](09-exists_isEtaleChart.md#frag-8923b931)
 - [`drinfeld_lift`](../../Deformation/TangentBound.lean/06-drinfeld_lift.md#frag-b5f56e69) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`toSqZeroSpec`](../../Deformation/TangentBound.lean/12-toSqZeroSpec.md#frag-11c207d5) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`exists_isAdditive_schemeMap_comp_eq_smul`](../../Deformation/TangentBound.lean/09-exists_isAdditive_schemeMap_comp_eq_smul.md#frag-13a959fb) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`instance : CommRing (TrivSqZeroExt C (M →ₗ[k] C))`](../../Deformation/TangentBound.lean/10-instance-CommRing-TrivSqZeroExt-C-M-l-k-C-and-1-more.md#frag-1f6d7e31) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`AgreeModEps`](../../Deformation/TangentBound.lean/02-AgreeModEps.md#frag-1f99da12) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`New.Variety.finrank_cotangent_le`](../../../General/Geometry/SmoothnessCriterion.lean/10-New.Variety.finrank_cotangent_le.md#frag-222602e9) · `src/Lib/General/Geometry/SmoothnessCriterion.lean`
-- [`code`](../../Deformation/TangentBound.lean/01-imports.md#frag-2b5e5be2) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`New.Variety.exists_landsIn_smoothOfRelativeDimension`](../../../General/Geometry/SmoothnessCriterion.lean/19-New.Variety.exists_landsIn_smoothOfRelativeDimension.md#frag-3cf2fd92) · `src/Lib/General/Geometry/SmoothnessCriterion.lean`
-- [`eq_of_lift_star_sub`](../../Deformation/TangentBound.lean/17-eq_of_lift_star_sub.md#frag-6370dcd3) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [commands](../../Deformation/TangentBound.lean/01-imports.md#frag-2b5e5be2) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`AgreeModEps`](../../Deformation/TangentBound.lean/02-AgreeModEps.md#frag-1f99da12) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [commands](../../Deformation/TangentBound.lean/07-instance-Module.Finite-k-k.md#frag-a671ebf4) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`isLinear_and_pairing_eq_of_reduction`](../../Deformation/TangentBound.lean/08-isLinear_and_pairing_eq_of_reduction.md#frag-9a0c2a08) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`code`](../../Deformation/TangentBound.lean/07-instance-Module.Finite-k-k.md#frag-a671ebf4) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`exists_isAdditive_schemeMap_comp_eq_smul`](../../Deformation/TangentBound.lean/09-exists_isAdditive_schemeMap_comp_eq_smul.md#frag-25c1fee2) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`instance : CommRing (TrivSqZeroExt C (M →ₗ[k] C))`](../../Deformation/TangentBound.lean/10-instance-CommRing-TrivSqZeroExt-C-M-l-k-C-and-1-more.md#frag-1f6d7e31) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`toSqZeroSpec`](../../Deformation/TangentBound.lean/12-toSqZeroSpec.md#frag-11c207d5) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`exists_point_lift`](../../Deformation/TangentBound.lean/13-exists_point_lift.md#frag-c3e3a0ad) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`eq_of_lift_star_sub`](../../Deformation/TangentBound.lean/17-eq_of_lift_star_sub.md#frag-6370dcd3) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-f31fe955"></a>

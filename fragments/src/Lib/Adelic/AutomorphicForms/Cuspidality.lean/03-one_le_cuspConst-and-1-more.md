@@ -44,8 +44,8 @@ content_hash: 53d16b4a58eb
 
 **Used by:**
 - [`Space.CuspFrame.radicalCovered`](20-Space.CuspFrame.radicalCovered.md#frag-13eea91d)
-- [`exists_cuspFrame_of_height`](32-exists_cuspFrame_of_height.md#frag-42634a26)
 - [`Space.exists_cuspFrame`](21-Space.exists_cuspFrame.md#frag-809fcbcd)
+- [`exists_cuspFrame_of_height`](32-exists_cuspFrame_of_height.md#frag-42634a26)
 - [`New.Exchange.HasDeepLevelSizes.sq_le_pow_mul_firstMinimum`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/06-New.Exchange.HasDeepLevelSizes.sq_le_pow_mul_firstMinimum.md#frag-d23f9a72) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 <!-- /frag:links -->
 

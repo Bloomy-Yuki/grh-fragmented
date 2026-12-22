@@ -40,20 +40,20 @@ content_hash: a30f2812beab
 - [`apply_add_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-35667327)
 
 **Used by:**
-- [`mem_sections_iff_twistedTranslate`](../../../CM/Sigma/ThetaSections.lean/06-mem_sections_iff_twistedTranslate.md#frag-0033c1c4) · `src/Lib/CM/Sigma/ThetaSections.lean`
-- [`riemann_relation`](../../ThetaNormality/RiemannRelation.lean/08-riemann_relation.md#frag-36896159) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
-- [`factorsThrough_mkQ_of_mem_sizes`](../../GoodReduction/TorsionSizes.lean/08-factorsThrough_mkQ_of_mem_sizes.md#frag-67ce3f96) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
-- [`IsAppellHumbert.thetaShift_add_eq_smul_of_mem`](27-IsAppellHumbert.thetaShift_add_eq_smul_of_mem.md#frag-70b8a521)
 - [`norm_squarePair_add_of_mem`](../../../CM/Integrality/TorsionValues.lean/19-norm_squarePair_add_of_mem.md#frag-ca6f1d15) · `src/Lib/CM/Integrality/TorsionValues.lean`
-- [`exists_isResolutionProduct_of_isTightFrame`](../../../../New/Derivatives/Vacuum/TightFrames.lean/39-exists_isResolutionProduct_of_isTightFrame.md#frag-dc04d8f7) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`twistedTranslate_theta_of_mem`](../../../CM/Sigma/ThetaSections.lean/05-twistedTranslate_theta_of_mem.md#frag-eec136b7) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`mem_sections_iff_twistedTranslate`](../../../CM/Sigma/ThetaSections.lean/06-mem_sections_iff_twistedTranslate.md#frag-0033c1c4) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`IsAppellHumbert.thetaShift_add_eq_smul_of_mem`](27-IsAppellHumbert.thetaShift_add_eq_smul_of_mem.md#frag-70b8a521)
+- [`factorsThrough_mkQ_of_mem_sizes`](../../GoodReduction/TorsionSizes.lean/08-factorsThrough_mkQ_of_mem_sizes.md#frag-67ce3f96) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`riemann_relation`](../../ThetaNormality/RiemannRelation.lean/08-riemann_relation.md#frag-36896159) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`exists_isResolutionProduct_of_isTightFrame`](../../../../New/Derivatives/Vacuum/TightFrames.lean/39-exists_isResolutionProduct_of_isTightFrame.md#frag-dc04d8f7) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 <!-- /frag:links -->
 
 <a id="frag-5ea013f8"></a>
 ## 1 · `thetaShift_of_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=232d802b6500 noted=232d802b6500 -->

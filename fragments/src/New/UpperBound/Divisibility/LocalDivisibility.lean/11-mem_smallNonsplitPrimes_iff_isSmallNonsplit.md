@@ -42,15 +42,15 @@ content_hash: 5dbe0c298360
 - [`IsSmallNonsplit`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-dc8fde8f) · `src/New/UpperBound/Size/ShortColumns.lean`
 
 **Used by:**
-- [`exists_colengthDvd_gaugeLe_compositeLift`](14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-a7e06bf3)
 - [`chiK_eq_one_or_le_of_notMem_smallNonsplitPrimes`](12-chiK_eq_one_or_le_of_notMem_smallNonsplitPrimes.md#frag-c4516052)
+- [`exists_colengthDvd_gaugeLe_compositeLift`](14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-a7e06bf3)
 <!-- /frag:links -->
 
 <a id="frag-fe151ad5"></a>
 ## 1 · `mem_smallNonsplitPrimes_iff_isSmallNonsplit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7ef24e1e5786 noted=7ef24e1e5786 -->

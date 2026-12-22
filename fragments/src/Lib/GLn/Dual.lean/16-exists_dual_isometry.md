@@ -52,7 +52,7 @@ content_hash: 41a1c7defdc9
 ## 1 · `exists_dual_isometry` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e00a3f593d2 noted=7e00a3f593d2 -->

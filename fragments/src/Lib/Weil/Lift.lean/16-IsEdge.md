@@ -39,26 +39,26 @@ content_hash: a545c8709b94
 - [`IsHalfEdge`](14-IsHalfEdge.md#frag-787a78a3)
 
 **Used by:**
-- [`ParamsCorrespond.isEdge_jointHarmonic`](25-ParamsCorrespond.isEdge_jointHarmonic.md#frag-09e5f250)
-- [`isEdge_of_isJointHarmonic`](24-isEdge_of_isJointHarmonic.md#frag-220057c9)
-- [`IsEdgeFamily`](../Seesaw.lean/04-IsConjKernelPair-and-1-more.md#frag-29573692) · `src/Lib/Weil/Seesaw.lean`
 - [`toAlgForm_formLift_ne_zero`](../../GaloisRep/Main/ThetaLift.lean/11-toAlgForm_formLift_ne_zero.md#frag-329c1c9f) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`FitsParams.isEdge`](../../../New/UpperBound/Objects/AuxiliaryPair.lean/52-FitsParams.isEdge.md#frag-50f5d6ab) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`IsEdge.exists_petersson_lift_eq_mul`](30-IsEdge.exists_petersson_lift_eq_mul.md#frag-602870c5)
-- [`isThetaLift_thetaKernel`](../CompactLift/DefiniteThetaLift.lean/07-isThetaLift_thetaKernel.md#frag-614e688c) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
-- [`IsPairEdge`](../Seesaw.lean/07-pairLift-and-2-more.md#frag-91a482f8) · `src/Lib/Weil/Seesaw.lean`
 - [`exists_theta_lift_heckePoly`](../../GaloisRep/Main/ThetaLift.lean/13-exists_theta_lift_heckePoly.md#frag-a1da43b4) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`IsEdge.isArrow`](28-IsEdge.isArrow.md#frag-a9bcae73)
-- [`rallis_inner_product_cosetTerm`](../../SiegelWeil/RallisInner/SharpData.lean/14-rallis_inner_product_cosetTerm.md#frag-c3501498) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`IsEdge.isForm_star_lift_swap`](29-IsEdge.isForm_star_lift_swap.md#frag-ddc1304e)
 - [`exists_petersson_formLift_eq_rallisSeries`](../../SiegelWeil/RallisInner/SharpData.lean/13-exists_petersson_formLift_eq_rallisSeries.md#frag-f3b41e25) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`rallis_inner_product_cosetTerm`](../../SiegelWeil/RallisInner/SharpData.lean/14-rallis_inner_product_cosetTerm.md#frag-c3501498) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`isThetaLift_thetaKernel`](../CompactLift/DefiniteThetaLift.lean/07-isThetaLift_thetaKernel.md#frag-614e688c) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
+- [`isEdge_of_isJointHarmonic`](24-isEdge_of_isJointHarmonic.md#frag-220057c9)
+- [`ParamsCorrespond.isEdge_jointHarmonic`](25-ParamsCorrespond.isEdge_jointHarmonic.md#frag-09e5f250)
+- [`IsEdge.isArrow`](28-IsEdge.isArrow.md#frag-a9bcae73)
+- [`IsEdge.isForm_star_lift_swap`](29-IsEdge.isForm_star_lift_swap.md#frag-ddc1304e)
+- [`IsEdge.exists_petersson_lift_eq_mul`](30-IsEdge.exists_petersson_lift_eq_mul.md#frag-602870c5)
+- [`IsEdgeFamily`](../Seesaw.lean/04-IsConjKernelPair-and-1-more.md#frag-29573692) · `src/Lib/Weil/Seesaw.lean`
+- [`IsPairEdge`](../Seesaw.lean/07-pairLift-and-2-more.md#frag-91a482f8) · `src/Lib/Weil/Seesaw.lean`
+- [`FitsParams.isEdge`](../../../New/UpperBound/Objects/AuxiliaryPair.lean/52-FitsParams.isEdge.md#frag-50f5d6ab) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-257b496c"></a>
 ## 1 · `IsEdge` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6633961693f2 noted=6633961693f2 -->

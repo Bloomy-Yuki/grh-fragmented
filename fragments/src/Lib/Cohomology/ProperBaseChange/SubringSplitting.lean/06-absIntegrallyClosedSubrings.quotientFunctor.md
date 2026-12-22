@@ -41,25 +41,25 @@ content_hash: 800e5f7d0391
 - [`absIntegrallyClosedSubrings.extendedIdeal`](04-absIntegrallyClosedSubrings.toRingHom-and-1-more.md#frag-4de3a45d)
 
 **Used by:**
-- [`absIntegrallyClosedSubrings.exists_valuationSubring_mem_range_comap`](22-absIntegrallyClosedSubrings.exists_valuationSubring_mem_rang.md#frag-087e9110)
-- [`New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn`](../Theorem.lean/13-New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn.md#frag-260c5eaa) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`New.Variety.absIntegrallyClosedSubrings.exists_cocone_iSup`](../Theorem.lean/02-New.Variety.absIntegrallyClosedSubrings.exists_cocone_iSup.md#frag-3382a28b) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`absIntegrallyClosedSubrings.IsSplitting.exists_map_eq_and_map_eq`](29-absIntegrallyClosedSubrings.IsSplitting.exists_map_eq_and_ma.md#frag-6672bd02)
 - [`absIntegrallyClosedSubrings.quotientFunctor_map_mk`](07-absIntegrallyClosedSubrings.quotientFunctor_map_mk-and-1-more.md#frag-66e8057d)
+- [`absIntegrallyClosedSubrings.exists_valuationSubring_mem_range_comap`](22-absIntegrallyClosedSubrings.exists_valuationSubring_mem_rang.md#frag-087e9110)
+- [`absIntegrallyClosedSubrings.IsSplitting.mem_range_comap_or`](26-absIntegrallyClosedSubrings.IsSplitting.mem_range_comap_or.md#frag-8955aaa1)
+- [`absIntegrallyClosedSubrings.IsSplitting.eq_zero_of_map_eq_zero`](28-absIntegrallyClosedSubrings.IsSplitting.eq_zero_of_map_eq_ze.md#frag-d3fc59d7)
+- [`absIntegrallyClosedSubrings.IsSplitting.exists_map_eq_and_map_eq`](29-absIntegrallyClosedSubrings.IsSplitting.exists_map_eq_and_ma.md#frag-6672bd02)
+- [`absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietorisExact`](30-absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietor.md#frag-899d9e0e)
+- [`New.Variety.absIntegrallyClosedSubrings.exists_cocone_iSup`](../Theorem.lean/02-New.Variety.absIntegrallyClosedSubrings.exists_cocone_iSup.md#frag-3382a28b) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.valueMap`](../Theorem.lean/06-New.Variety.ResiduePlace.valueMap.md#frag-96fe71b6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-6b5dccf5) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`New.Variety.ResiduePlace.antitoneFamily_map_locConstClass_eq_of_baseRingMap_eq`](../Theorem.lean/09-New.Variety.ResiduePlace.antitoneFamily_map_locConstClass_eq.md#frag-844a4472) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`absIntegrallyClosedSubrings.IsSplitting.mem_range_comap_or`](26-absIntegrallyClosedSubrings.IsSplitting.mem_range_comap_or.md#frag-8955aaa1)
-- [`absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietorisExact`](30-absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietor.md#frag-899d9e0e)
-- [`New.Variety.ResiduePlace.valueMap`](../Theorem.lean/06-New.Variety.ResiduePlace.valueMap.md#frag-96fe71b6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`absIntegrallyClosedSubrings.IsSplitting.eq_zero_of_map_eq_zero`](28-absIntegrallyClosedSubrings.IsSplitting.eq_zero_of_map_eq_ze.md#frag-d3fc59d7)
 - [`New.Variety.ResiduePlace.exists_locConstClass_eq_of_isSplitting`](../Theorem.lean/12-New.Variety.ResiduePlace.exists_locConstClass_eq_of_isSplitt.md#frag-d9fc25d6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn`](../Theorem.lean/13-New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn.md#frag-83696c19) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-bc537a0c"></a>
 ## 1 · `absIntegrallyClosedSubrings.quotientFunctor` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2b73687c19b5 noted=2b73687c19b5 -->

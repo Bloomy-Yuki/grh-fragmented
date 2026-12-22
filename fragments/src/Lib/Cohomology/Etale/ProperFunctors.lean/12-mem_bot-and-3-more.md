@@ -45,8 +45,8 @@ content_hash: 28195d772924
 
 **Used by:**
 - [`IsTestCohomEquiv.of_connected`](17-IsTestCohomEquiv.of_connected.md#frag-8e03dff0)
-- [`bijective_prod_map_sup_span_of_isCohomDense`](15-bijective_prod_map_sup_span_of_isCohomDense.md#frag-90cbca3c)
 - [`subsingleton_of_mem_span_of_mem_span_one_sub`](13-subsingleton_of_mem_span_of_mem_span_one_sub.md#frag-ff9090ea)
+- [`bijective_prod_map_sup_span_of_isCohomDense`](15-bijective_prod_map_sup_span_of_isCohomDense.md#frag-90cbca3c)
 <!-- /frag:links -->
 
 <a id="frag-c312bd6c"></a>

@@ -49,7 +49,7 @@ content_hash: 2bece147341c
 ## 1 · `constantCoeff_scaledThetaProd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2b00493d9908 noted=2b00493d9908 -->

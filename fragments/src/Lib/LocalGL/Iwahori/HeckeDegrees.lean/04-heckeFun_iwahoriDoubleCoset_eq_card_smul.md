@@ -37,15 +37,19 @@ content_hash: f25a0a703d33
 **Source:** [`src/Lib/LocalGL/Iwahori/HeckeDegrees.lean` L91–127](../../../../../../src/Lib/LocalGL/Iwahori/HeckeDegrees.lean#L91-L127) · **File overview:** [HeckeDegrees.lean](README.md)
 
 **Depends on:**
+- [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`levelSpace`, `heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`iwahoriDoubleCoset`](../ParahoricStructure.lean/31-smoothVectors-and-3-more.md#frag-9a95b5bd) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`IsHeckeFunction`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-a4b8d268) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`isHeckeFunction_doubleCoset`](../../../Adelic/Hecke/Basic.lean/15-isHeckeFunction_doubleCoset.md#frag-bd2a1df9) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`isOpen_proIwahori`](../ParahoricStructure.lean/11-isOpen_proIwahori.md#frag-835c013c) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`heckeFun_eq_sum`](../../../Adelic/Hecke/Basic.lean/16-heckeFun_eq_sum.md#frag-9a838135) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`compactMean_eq_self`](../../../Adelic/Hecke/ClassSums.lean/37-compactMean_mem_levelSpace-and-1-more.md#frag-3c0d57f8) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`compactMean_apply`](../../../Adelic/Hecke/ClassSums.lean/34-map_compactMean-and-2-more.md#frag-1e12cb27) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
 - [`heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul`](08-heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul.md#frag-8e7f7fb7)
@@ -70,7 +74,7 @@ private lemma heckeFun_iwahoriDoubleCoset_eq_card_smul [IsSmoothRep ρ] {t : Fin
     heckeFun ρ proIwahori ((iwahoriDoubleCoset t).indicator 1) x =
       (Fintype.card C : ℂ) • compactMean ρ proIwahori (ρ (diagGL t) x) := by
 ```
-<sub>`frag:7f6f6834` · L91–99 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06), [`iwahoriDoubleCoset`](../ParahoricStructure.lean/31-smoothVectors-and-3-more.md#frag-9a95b5bd)</sub>
+<sub>`frag:7f6f6834` · L91–99 · uses [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06), [`iwahoriDoubleCoset`](../ParahoricStructure.lean/31-smoothVectors-and-3-more.md#frag-9a95b5bd), [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +121,7 @@ TODO(agent): one line saying what this block is.
     _ = (Fintype.card C : ℂ) • compactMean ρ proIwahori (ρ (diagGL t) x) := by
         simp [Nat.cast_smul_eq_nsmul]
 ```
-<sub>`frag:a6fa66da` · L101–127 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`iwahoriDoubleCoset`](../ParahoricStructure.lean/31-smoothVectors-and-3-more.md#frag-9a95b5bd), [`IsHeckeFunction`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-a4b8d268), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`isHeckeFunction_doubleCoset`](../../../Adelic/Hecke/Basic.lean/15-isHeckeFunction_doubleCoset.md#frag-bd2a1df9), [`isOpen_proIwahori`](../ParahoricStructure.lean/11-isOpen_proIwahori.md#frag-835c013c), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06) +1 more</sub>
+<sub>`frag:a6fa66da` · L101–127 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`iwahoriDoubleCoset`](../ParahoricStructure.lean/31-smoothVectors-and-3-more.md#frag-9a95b5bd), [`IsHeckeFunction`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-a4b8d268), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`isHeckeFunction_doubleCoset`](../../../Adelic/Hecke/Basic.lean/15-isHeckeFunction_doubleCoset.md#frag-bd2a1df9), [`isOpen_proIwahori`](../ParahoricStructure.lean/11-isOpen_proIwahori.md#frag-835c013c), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -43,14 +43,14 @@ content_hash: 910685407de0
 - [`IsBaseAdapted`](../AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 
 **Used by:**
-- [`exists_realTargetZeroTerm_realPairWeil`](../TargetZeroTerm.lean/13-exists_realTargetZeroTerm_realPairWeil.md#frag-0b201519) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
-- [`coneIntegrand`](../../../SiegelWeil/Tower/RealConeIntegral.lean/04-coneIntegrand-and-2-more.md#frag-0faa9994) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
-- [`exists_coneIntegrand_eq_smul`](../../../../New/Determinant/Exchange/ConeImage.lean/16-exists_coneIntegrand_eq_smul.md#frag-1b070acf) · `src/New/Determinant/Exchange/ConeImage.lean`
-- [`thetaLarge_realPairWeil`](../../../../New/Determinant/Exchange/ConeImage.lean/17-thetaLarge_realPairWeil.md#frag-334b183e) · `src/New/Determinant/Exchange/ConeImage.lean`
-- [`coneKernel_eq`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/20-coneKernel_eq.md#frag-5ce94619) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`LineValueFactors`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/18-LineValueFactors.md#frag-74ddfc19) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`baseChange_mul_lineValue_eq_coneKernel_mul`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/25-baseChange_mul_lineValue_eq_coneKernel_mul.md#frag-aadd13ec) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`exists_lineValue_eq`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/16-exists_lineValue_eq.md#frag-cae32059) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`LineValueFactors`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/18-LineValueFactors.md#frag-74ddfc19) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`coneKernel_eq`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/20-coneKernel_eq.md#frag-5ce94619) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`baseChange_mul_lineValue_eq_coneKernel_mul`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/25-baseChange_mul_lineValue_eq_coneKernel_mul.md#frag-aadd13ec) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`coneIntegrand`](../../../SiegelWeil/Tower/RealConeIntegral.lean/04-coneIntegrand-and-2-more.md#frag-0faa9994) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
+- [`exists_realTargetZeroTerm_realPairWeil`](../TargetZeroTerm.lean/13-exists_realTargetZeroTerm_realPairWeil.md#frag-0b201519) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`exists_coneIntegrand_eq_smul`](../../../../New/Determinant/Exchange/ConeImage.lean/16-exists_coneIntegrand_eq_smul.md#frag-cbc310a6) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`thetaLarge_realPairWeil`](../../../../New/Determinant/Exchange/ConeImage.lean/17-thetaLarge_realPairWeil.md#frag-334b183e) · `src/New/Determinant/Exchange/ConeImage.lean`
 - [`exists_thetaLarge_cone_eq_mul`](../../../../New/Determinant/Exchange/ConeImage.lean/18-exists_thetaLarge_cone_eq_mul.md#frag-cb0cedb9) · `src/New/Determinant/Exchange/ConeImage.lean`
 <!-- /frag:links -->
 
@@ -58,7 +58,7 @@ content_hash: 910685407de0
 ## 1 · `targetWeight` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=820c7b202060 noted=820c7b202060 -->

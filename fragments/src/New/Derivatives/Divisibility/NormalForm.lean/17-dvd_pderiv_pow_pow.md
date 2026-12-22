@@ -47,7 +47,7 @@ content_hash: 990c985cb73d
 ## 1 · `dvd_pderiv_pow_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd7d6a4e4948 noted=fd7d6a4e4948 -->

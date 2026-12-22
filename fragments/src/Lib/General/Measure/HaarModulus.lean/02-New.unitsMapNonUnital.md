@@ -38,16 +38,16 @@ content_hash: bf0205bf7ccd
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`locFullIdele`, `locIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-1f95a2e4) · `src/Lib/ClassField/Places/Ideles.lean`
-- [`exists_isIntegralOff_toPlaces_eq`](../../../../New/Spanning/MainTerm/FillingLevel.lean/10-exists_isIntegralOff_toPlaces_eq.md#frag-47cee502) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`locIdele`, `locFullIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`CharUnramifiedAt.apply_locFullIdele`](../../../Weil/Unramified/HeckeTransfer.lean/04-CharUnramifiedAt.apply_locFullIdele.md#frag-b80559ac) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`exists_isIntegralOff_toPlaces_eq`](../../../../New/Spanning/MainTerm/FillingLevel.lean/10-exists_isIntegralOff_toPlaces_eq.md#frag-47cee502) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-9580f066"></a>
 ## 1 · `New.unitsMapNonUnital` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=abfa24651382 noted=abfa24651382 -->

@@ -46,7 +46,7 @@ content_hash: 823797c55cf9
 ## 1 · `IsInfinitesimal.precomp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2c449e46b9c9 noted=2c449e46b9c9 -->

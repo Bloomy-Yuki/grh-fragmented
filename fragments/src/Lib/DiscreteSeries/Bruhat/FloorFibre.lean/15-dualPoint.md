@@ -42,18 +42,18 @@ content_hash: eb54c9f2b60f
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`leFibreMeasure_heisenbergMeasure`](21-leFibreMeasure_heisenbergMeasure.md#frag-26b20147)
-- [`leFibreMeasure_dualPoint`](18-leFibreMeasure_dualPoint.md#frag-32e6fd89)
-- [`re_form_dualPoint`](17-re_form_dualPoint.md#frag-3c35aa7b)
-- [`lintegral_map_dualPoint`](20-lintegral_map_dualPoint.md#frag-44103a2b)
 - [`continuous_dualPoint`](16-continuous_dualPoint.md#frag-5c4e09d8)
+- [`re_form_dualPoint`](17-re_form_dualPoint.md#frag-3c35aa7b)
+- [`leFibreMeasure_dualPoint`](18-leFibreMeasure_dualPoint.md#frag-32e6fd89)
+- [`lintegral_map_dualPoint`](20-lintegral_map_dualPoint.md#frag-e6f0ac86)
+- [`leFibreMeasure_heisenbergMeasure`](21-leFibreMeasure_heisenbergMeasure.md#frag-26b20147)
 <!-- /frag:links -->
 
 <a id="frag-42c4c370"></a>
 ## 1 · `dualPoint` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6e0ec0e552fb noted=6e0ec0e552fb -->

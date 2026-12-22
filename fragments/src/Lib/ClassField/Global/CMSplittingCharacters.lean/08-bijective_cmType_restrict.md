@@ -39,8 +39,8 @@ content_hash: 1449216091f1
 - [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`abelianLift_artinMap_eq_one_iff_prod_pos`](10-abelianLift_artinMap_eq_one_iff_prod_pos.md#frag-92d420a6)
 - [`Core.exists_form_eq_one`](../../../Adelic/Landherr.lean/08-Core.exists_form_eq_one.md#frag-a2e0f250) · `src/Lib/Adelic/Landherr.lean`
+- [`abelianLift_artinMap_eq_one_iff_prod_pos`](10-abelianLift_artinMap_eq_one_iff_prod_pos.md#frag-92d420a6)
 <!-- /frag:links -->
 
 <a id="frag-58dc1a2e"></a>

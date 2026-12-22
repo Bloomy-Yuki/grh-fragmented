@@ -45,10 +45,10 @@ content_hash: 340be53ac372
 - [`exists_rat_place_of_prime`](../../../ClassField/Places/ValuationSubrings.lean/17-exists_rat_place_of_prime.md#frag-642d6fe0) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
-- [`decompGroup_le_cycloGalGroup`](18-decompGroup_le_cycloGalGroup.md#frag-120f644c)
-- [`stickelberger`](../../../Cyclotomic/Stickelberger.lean/07-stickelberger.md#frag-b8a9fa44) · `src/Lib/Cyclotomic/Stickelberger.lean`
-- [`reciprocity_mod_ell`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/17-reciprocity_mod_ell.md#frag-b983ef6f) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/33-cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiF.md#frag-cbb4e35b) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`reciprocity_mod_ell`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/17-reciprocity_mod_ell.md#frag-b983ef6f) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`stickelberger`](../../../Cyclotomic/Stickelberger.lean/07-stickelberger.md#frag-b8a9fa44) · `src/Lib/Cyclotomic/Stickelberger.lean`
+- [`decompGroup_le_cycloGalGroup`](18-decompGroup_le_cycloGalGroup.md#frag-120f644c)
 <!-- /frag:links -->
 
 <a id="frag-af66df4a"></a>

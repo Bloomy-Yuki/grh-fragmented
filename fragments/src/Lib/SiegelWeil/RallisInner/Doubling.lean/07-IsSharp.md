@@ -53,32 +53,32 @@ content_hash: 9a5ed40e2b3a
 - [`stdLevelIndex`](../../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`IsSharp.hasSum_integral_weilMatrixCoeff_mul`](../SharpData.lean/10-IsSharp.hasSum_integral_weilMatrixCoeff_mul.md#frag-08f9c8a9) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`IsSharp.isUnramifiedOn`](../SharpData.lean/08-IsSharp.isUnramifiedOn.md#frag-1c6a3367) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`IsSharp.inf_supportedOn_le`](../SharpData.lean/07-IsSharp.inf_supportedOn_le.md#frag-279b3d3f) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`toAlgForm_formLift_ne_zero`](../../../GaloisRep/Main/ThetaLift.lean/11-toAlgForm_formLift_ne_zero.md#frag-329c1c9f) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`LValueData.isSharp_blockDatum`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/19-LValueData.isSharp_blockDatum.md#frag-3c8ee485) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`realConv_eq_zero_of_lift_eq_zero`](../SharpData.lean/12-realConv_eq_zero_of_lift_eq_zero.md#frag-4dca16be) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`exists_isSharp_of_two_mul_card_le`](../../../GaloisRep/Main/ThetaLift.lean/06-exists_isSharp_of_two_mul_card_le.md#frag-63f619a4) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`IsSharp.mass_ne_zero`](../SharpData.lean/03-IsSharp.mass_ne_zero.md#frag-6ec18c49) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`toAlgForm_formLift_ne_zero`](../../../GaloisRep/Main/ThetaLift.lean/11-toAlgForm_formLift_ne_zero.md#frag-329c1c9f) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
 - [`IsSharp.isOpen_level`](../SharpData.lean/02-IsSharp.isOpen_level.md#frag-7cd3570f) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`SiegelWeil.IsSharpFn.isSharp`](../SharpData.lean/21-SiegelWeil.IsSharpFn.isSharp.md#frag-978b7e02) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`IsSharp.weilMatrixCoeff_integrated_mul`](../SharpData.lean/06-IsSharp.weilMatrixCoeff_integrated_mul.md#frag-a75b73e5) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`IsSharp.mass_ne_zero`](../SharpData.lean/03-IsSharp.mass_ne_zero.md#frag-6ec18c49) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`IsSharp.integral_ite_eq_mass`](../SharpData.lean/04-IsSharp.integral_ite_eq_mass.md#frag-b908f8f3) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`rallis_inner_product_cosetTerm`](../SharpData.lean/14-rallis_inner_product_cosetTerm.md#frag-c3501498) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`IsSharp.weilMatrixCoeff_integrated_mul`](../SharpData.lean/06-IsSharp.weilMatrixCoeff_integrated_mul.md#frag-a75b73e5) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`IsSharp.inf_supportedOn_le`](../SharpData.lean/07-IsSharp.inf_supportedOn_le.md#frag-279b3d3f) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`IsSharp.isUnramifiedOn`](../SharpData.lean/08-IsSharp.isUnramifiedOn.md#frag-1c6a3367) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`IsSharp.hasSum_integral_weilMatrixCoeff_mul`](../SharpData.lean/10-IsSharp.hasSum_integral_weilMatrixCoeff_mul.md#frag-08f9c8a9) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`IsSharp.petersson_lift_eq_integral`](../SharpData.lean/11-IsSharp.petersson_lift_eq_integral.md#frag-cfb8986d) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`realConv_eq_zero_of_lift_eq_zero`](../SharpData.lean/12-realConv_eq_zero_of_lift_eq_zero.md#frag-4dca16be) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`exists_petersson_formLift_eq_rallisSeries`](../SharpData.lean/13-exists_petersson_formLift_eq_rallisSeries.md#frag-f3b41e25) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`rallis_inner_product_cosetTerm`](../SharpData.lean/14-rallis_inner_product_cosetTerm.md#frag-c3501498) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`SiegelWeil.IsSharpFn.isSharp`](../SharpData.lean/21-SiegelWeil.IsSharpFn.isSharp.md#frag-978b7e02) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`SiegelWeil.isSharp_vacuumDatum_of_mul_eq_one`](../SharpData.lean/23-SiegelWeil.isSharp_vacuumDatum_of_mul_eq_one.md#frag-e6f5ab7f) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`realConv_holMinorsPi_eq_zero_of_lift_eq_zero`](../../Reproduction.lean/08-realConv_holMinorsPi_eq_zero_of_lift_eq_zero.md#frag-db9a637a) · `src/Lib/SiegelWeil/Reproduction.lean`
 - [`isSharp_pointDatum`](../../../../New/Determinant/Chain/TriangleLifts.lean/21-isSharp_pointDatum.md#frag-dc085273) · `src/New/Determinant/Chain/TriangleLifts.lean`
-- [`SiegelWeil.isSharp_vacuumDatum_of_mul_eq_one`](../SharpData.lean/23-SiegelWeil.isSharp_vacuumDatum_of_mul_eq_one.md#frag-e6f5ab7f) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`exists_petersson_formLift_eq_rallisSeries`](../SharpData.lean/13-exists_petersson_formLift_eq_rallisSeries.md#frag-f3b41e25) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`DescentPair.isSharp_blockDatum`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/26-DescentPair.isSharp_blockDatum.md#frag-faf92d98) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`LValueData.isSharp_blockDatum`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/19-LValueData.isSharp_blockDatum.md#frag-3c8ee485) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 <!-- /frag:links -->
 
 <a id="frag-8d23a03e"></a>
 ## 1 · `IsSharp` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2c7f6ee2a174 noted=2c7f6ee2a174 -->

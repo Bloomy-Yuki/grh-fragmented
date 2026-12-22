@@ -46,8 +46,8 @@ content_hash: bf9699eb84db
 - [`kroneckerPi_mul`](../../../../Lib/General/Groups/BesselGroups.lean/04-kroneckerPi_mul-and-2-more.md#frag-60c5dccd) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`weylBesselEquiv_vecMul`](48-weylBesselEquiv_vecMul.md#frag-3efd6677)
 - [`weylBesselEquiv`](47-weylBesselEquiv.md#frag-cfa85cb5)
+- [`weylBesselEquiv_vecMul`](48-weylBesselEquiv_vecMul.md#frag-3efd6677)
 <!-- /frag:links -->
 
 <a id="frag-5d3dbc4c"></a>

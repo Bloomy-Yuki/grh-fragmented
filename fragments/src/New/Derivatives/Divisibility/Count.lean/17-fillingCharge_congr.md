@@ -47,7 +47,7 @@ content_hash: d1d36f5d47f2
 ## 1 · `fillingCharge_congr` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5577d6c08ee2 noted=5577d6c08ee2 -->

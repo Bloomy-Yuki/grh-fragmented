@@ -38,25 +38,25 @@ content_hash: 92a622c2bd82
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`spanStabilizer`](../../../Adelic/TraceFormula/IsotropicStabiliser.lean/04-spanStabilizer.md#frag-0dc57e1b) · `src/Lib/Adelic/TraceFormula/IsotropicStabiliser.lean`
-- [`aeval_units_conj`](../../../Shimura/TraceFormula/MarkedDefiniteSums.lean/13-aeval_units_conj-and-1-more.md#frag-22e1abd5) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
-- [`aeval_eq_conj_diagonal_eval`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/08-aeval_eq_conj_diagonal_eval.md#frag-26ca38f2) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`exists_eigenbasis_diag_form`](../../../Adelic/TraceFormula/ChangingSigns.lean/06-exists_eigenbasis_diag_form.md#frag-276a12db) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
-- [`exists_hasSignType_mul_iff`](../../../Adelic/TraceFormula/ChangingSigns.lean/16-exists_hasSignType_mul_iff.md#frag-4085dc68) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
-- [`aeval_sub_aeval_mem_upperBlocks`](../IdempotentRadical.lean/06-aeval_sub_aeval_mem_upperBlocks.md#frag-44dc97cc) · `src/Lib/General/LinearAlgebra/IdempotentRadical.lean`
-- [`frameClass_mem_signedClasses_iff`](../../../Adelic/TraceFormula/TraceComparison.lean/15-frameClass_mem_signedClasses_iff.md#frag-455b82ca) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`IsRootQuotient.twistedNorm_eq_mul`](../../../GaloisRep/BaseChange/GlobalRoot.lean/13-IsRootQuotient.twistedNorm_eq_mul.md#frag-4bbd7c36) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 - [`isEllipticSimilitude_mul_aeval_iff`](../../../Adelic/TraceFormula/ChangingSigns.lean/10-isEllipticSimilitude_mul_aeval_iff.md#frag-5e7eca2d) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
-- [`polyKillsAt_of_retract`](../../../GaloisRep/Main/LocalConditions.lean/23-polyKillsAt_of_retract.md#frag-6e66b2c5) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
-- [`semiconjBy_one_add_aeval_sub`](../IdempotentRadical.lean/08-semiconjBy_one_add_aeval_sub.md#frag-7c90661e) · `src/Lib/General/LinearAlgebra/IdempotentRadical.lean`
-- [`U.isRootQuotient_conj`](../../../GaloisRep/BaseChange/GlobalRoot.lean/08-U.isRootQuotient_conj.md#frag-87baf75a) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
-- [`semiconjBy_aeval_atPlace_conj`](../../../Adelic/TraceFormula/CoprimeFactors.lean/35-semiconjBy_aeval_atPlace_conj.md#frag-aa51ed46) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`mul_sub_one_eq_smul_sub_one`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/17-mul_sub_one_eq_smul_sub_one.md#frag-b52f763c) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`gram_aeval_eq_map_mul_aeval`](../../../Adelic/TraceFormula/ChangingSigns.lean/14-gram_aeval_eq_map_mul_aeval.md#frag-c80d2923) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
-- [`mul_mul_eq_mul_of_aeval`](../IdempotentRadical.lean/07-mul_mul_eq_mul_of_aeval.md#frag-def84283) · `src/Lib/General/LinearAlgebra/IdempotentRadical.lean`
+- [`exists_hasSignType_mul_iff`](../../../Adelic/TraceFormula/ChangingSigns.lean/16-exists_hasSignType_mul_iff.md#frag-4085dc68) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
+- [`semiconjBy_aeval_atPlace_conj`](../../../Adelic/TraceFormula/CoprimeFactors.lean/35-semiconjBy_aeval_atPlace_conj.md#frag-aa51ed46) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
 - [`not_irreducible_charpoly_of_mul_eq_mul`](../../../Adelic/TraceFormula/IsotropicStabiliser.lean/03-not_irreducible_charpoly_of_mul_eq_mul.md#frag-f1ba5213) · `src/Lib/Adelic/TraceFormula/IsotropicStabiliser.lean`
-- [`U.existsUnique_isRootQuotient`](../../../GaloisRep/BaseChange/GlobalRoot.lean/10-U.existsUnique_isRootQuotient.md#frag-1765f352) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`spanStabilizer`](../../../Adelic/TraceFormula/IsotropicStabiliser.lean/04-spanStabilizer.md#frag-0dc57e1b) · `src/Lib/Adelic/TraceFormula/IsotropicStabiliser.lean`
+- [`frameClass_mem_signedClasses_iff`](../../../Adelic/TraceFormula/TraceComparison.lean/15-frameClass_mem_signedClasses_iff.md#frag-455b82ca) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`U.isRootQuotient_conj`](../../../GaloisRep/BaseChange/GlobalRoot.lean/08-U.isRootQuotient_conj.md#frag-87baf75a) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`IsRootQuotient.twistedNorm_eq_mul`](../../../GaloisRep/BaseChange/GlobalRoot.lean/13-IsRootQuotient.twistedNorm_eq_mul.md#frag-4bbd7c36) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`aeval_eq_conj_diagonal_eval`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/08-aeval_eq_conj_diagonal_eval.md#frag-26ca38f2) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`mul_sub_one_eq_smul_sub_one`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/17-mul_sub_one_eq_smul_sub_one.md#frag-b52f763c) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`polyKillsAt_of_retract`](../../../GaloisRep/Main/LocalConditions.lean/23-polyKillsAt_of_retract.md#frag-6e66b2c5) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`aeval_sub_aeval_mem_upperBlocks`](../IdempotentRadical.lean/06-aeval_sub_aeval_mem_upperBlocks.md#frag-44dc97cc) · `src/Lib/General/LinearAlgebra/IdempotentRadical.lean`
+- [`mul_mul_eq_mul_of_aeval`](../IdempotentRadical.lean/07-mul_mul_eq_mul_of_aeval.md#frag-def84283) · `src/Lib/General/LinearAlgebra/IdempotentRadical.lean`
+- [`semiconjBy_one_add_aeval_sub`](../IdempotentRadical.lean/08-semiconjBy_one_add_aeval_sub.md#frag-7c90661e) · `src/Lib/General/LinearAlgebra/IdempotentRadical.lean`
+- [`aeval_units_conj`](../../../Shimura/TraceFormula/MarkedDefiniteSums.lean/13-aeval_units_conj-and-1-more.md#frag-22e1abd5) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 - [`aeval_radical_charpoly`](../../../Adelic/Landherr.lean/14-aeval_radical_charpoly.md#frag-1b38488c) · `src/Lib/Adelic/Landherr.lean`
+- [`U.existsUnique_isRootQuotient`](../../../GaloisRep/BaseChange/GlobalRoot.lean/10-U.existsUnique_isRootQuotient.md#frag-1765f352) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 - [`IsRootQuotient.mul`](../../../GaloisRep/BaseChange/GlobalRoot.lean/11-IsRootQuotient.mul.md#frag-47d5fcaf) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 <!-- /frag:links -->
 

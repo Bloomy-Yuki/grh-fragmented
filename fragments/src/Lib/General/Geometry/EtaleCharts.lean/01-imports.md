@@ -35,16 +35,15 @@ content_hash: 8a9bb00dd549
 <!-- frag:links -->
 **Source:** [`src/Lib/General/Geometry/EtaleCharts.lean` L2–66](../../../../../../src/Lib/General/Geometry/EtaleCharts.lean#L2-L66) · **File overview:** [EtaleCharts.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Cohomology/Etale/DenseSubfunctors.lean`](../../../Cohomology/Etale/DenseSubfunctors.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-614c0868"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8b33d1ede5fe noted=8b33d1ede5fe -->
@@ -55,10 +54,7 @@ import Lib.Cohomology.Etale.DenseSubfunctors
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-80d31991"></a>

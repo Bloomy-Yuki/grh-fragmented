@@ -36,7 +36,7 @@
 | 24 | [`exists_linear_centreCoeff`](24-exists_linear_centreCoeff.md) | lemma | 632–687 | — | — | ⬜ | *not described yet* |
 | 25 | [`comp_mul_mem_ker`](25-comp_mul_mem_ker.md) | lemma | 690–708 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TameModulus.lean](../../../ClassField/HeckeCharacter/TameModulus.lean/README.md) · [UnimodularCoefficients.lean](../../SingularForms/UnimodularCoefficients.lean/README.md) · [Slices.lean](../../../Weil/MixedModel/Slices.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/HeckeCharacter/TameModulus.lean`](../../../ClassField/HeckeCharacter/TameModulus.lean/README.md) · [`src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`](../../SingularForms/UnimodularCoefficients.lean/README.md) · [`src/Lib/Weil/MixedModel/Slices.lean`](../../../Weil/MixedModel/Slices.lean/README.md)
 
-**Used by files:** [LargeSideConstantTerm.lean](../LargeSideConstantTerm.lean/README.md) · [MatchingPartners.lean](../../../../New/Determinant/Exchange/MatchingPartners.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`](../LargeSideConstantTerm.lean/README.md) · [`src/New/Determinant/Exchange/MatchingPartners.lean`](../../../../New/Determinant/Exchange/MatchingPartners.lean/README.md)
 <!-- /frag:index -->

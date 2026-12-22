@@ -48,7 +48,7 @@
 | 36 | [`IsInvariantDistribution.exists_linearMap_eq_of_isImage`](36-IsInvariantDistribution.exists_linearMap_eq_of_isImage.md) | lemma | 591–611 | — | — | ⬜ | *not described yet* |
 | 37 | [`IsInvariantDistribution.eq_zero_of_isImage`](37-IsInvariantDistribution.eq_zero_of_isImage.md) | theorem | 614–641 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TestFunction.lean](../TestFunction.lean/README.md) · [CayleyChart.lean](../../../DiscreteSeries/Haar/CayleyChart.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/TraceFormula/TestFunction.lean`](../TestFunction.lean/README.md) · [`src/Lib/DiscreteSeries/Haar/CayleyChart.lean`](../../../DiscreteSeries/Haar/CayleyChart.lean/README.md)
 
-**Used by files:** [CoprimeFactors.lean](../CoprimeFactors.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`](../CoprimeFactors.lean/README.md)
 <!-- /frag:index -->

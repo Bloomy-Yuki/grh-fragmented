@@ -40,21 +40,21 @@ content_hash: 7c759aa5d1f7
 - [`nonempty_mixedCartanEmbedding`](21-nonempty_mixedCartanEmbedding.md#frag-919e3256)
 
 **Used by:**
-- [`mixedCartanLeftInv_mulVec_mixedCartan_mulVec`, `mixedCartanLeftInv_mul`](25-mixedCartanLeftInv_mul-and-3-more.md#frag-304df260)
-- [`fockPoly`](../../../New/UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-304f8f37) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`weylNormSq_cartanProduct`](34-weylNormSq_cartanProduct.md#frag-37e39c62)
-- [`mixedCartan_mulVec_cartanProduct`](32-mixedCartan_mulVec_cartanProduct.md#frag-83d21b41)
-- [`toPoly_eq_rename_fockPoly`](../../../New/OneLift/HeckeValues/CharacterLift.lean/16-toPoly_eq_rename_fockPoly.md#frag-85448d94) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`mixedCartanLeftInv`](24-mixedCartanLeftInv.md#frag-92f03b5d)
+- [`mixedCartanLeftInv_mul`, `mixedCartanLeftInv_mulVec_mixedCartan_mulVec`](25-mixedCartanLeftInv_mul-and-3-more.md#frag-acfaa6f6)
+- [`mixedCartan_mulVec_cartanProduct`](32-mixedCartan_mulVec_cartanProduct.md#frag-dc937f70)
 - [`weylRep_mulVec_cartanProduct`](33-weylRep_mulVec_cartanProduct.md#frag-b313ce99)
+- [`weylNormSq_cartanProduct`](34-weylNormSq_cartanProduct.md#frag-37e39c62)
 - [`fockPoly_cartanProduct`](../../../New/OneLift/ComparisonOperator/GluedForms.lean/04-fockPoly_cartanProduct.md#frag-d3d582af) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`toPoly_eq_rename_fockPoly`](../../../New/OneLift/HeckeValues/CharacterLift.lean/16-toPoly_eq_rename_fockPoly.md#frag-85448d94) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`fockPoly`](../../../New/UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-304f8f37) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-6c8b535f"></a>
 ## 1 · `mixedCartan` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5d686f8019b2 noted=5d686f8019b2 -->

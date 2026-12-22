@@ -52,7 +52,7 @@ content_hash: 038a860c4135
 ## 1 · `isWeilPair_zero_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a35045d79d14 noted=a35045d79d14 -->

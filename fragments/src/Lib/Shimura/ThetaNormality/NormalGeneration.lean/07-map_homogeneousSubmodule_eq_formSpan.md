@@ -40,16 +40,16 @@ content_hash: d7b30e483c01
 - [`formSpan`](06-formSpan.md#frag-53e121df)
 
 **Used by:**
-- [`range_aeval_thetaCoord_eq_normBall`](../RiemannRelation.lean/14-range_aeval_thetaCoord_eq_normBall.md#frag-2c57165f) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
-- [`exists_mul_pow_mem_formSpan_of_isSection`](../../../General/Geometry/SerreTheorem.lean/11-exists_mul_pow_mem_formSpan_of_isSection.md#frag-3a139ab0) · `src/Lib/General/Geometry/SerreTheorem.lean`
 - [`eventually_mem_formSpan_of_mul`](../../../General/Geometry/SerreTheorem.lean/08-eventually_mem_formSpan_of_mul.md#frag-b9827292) · `src/Lib/General/Geometry/SerreTheorem.lean`
+- [`exists_mul_pow_mem_formSpan_of_isSection`](../../../General/Geometry/SerreTheorem.lean/11-exists_mul_pow_mem_formSpan_of_isSection.md#frag-3a139ab0) · `src/Lib/General/Geometry/SerreTheorem.lean`
+- [`range_aeval_thetaCoord_eq_normBall`](../RiemannRelation.lean/14-range_aeval_thetaCoord_eq_normBall.md#frag-2c57165f) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 <!-- /frag:links -->
 
 <a id="frag-d3ea8b85"></a>
 ## 1 · `map_homogeneousSubmodule_eq_formSpan` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=18ae3979871b noted=18ae3979871b -->

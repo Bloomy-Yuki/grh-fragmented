@@ -35,16 +35,19 @@ content_hash: cb8d69b2bc83
 <!-- frag:links -->
 **Source:** [`src/New/Congruences/FitTwistsExist.lean` L2–47](../../../../../src/New/Congruences/FitTwistsExist.lean#L2-L47) · **File overview:** [FitTwistsExist.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Congruences/FirstOrder/DenominatorBound.lean`](../FirstOrder/DenominatorBound.lean/README.md)
+- [`src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`](../GaloisRepresentations/RowsFromEigensystems.lean/README.md)
+- [`src/New/Congruences/Selmer/TwistingTheorem.lean`](../Selmer/TwistingTheorem.lean/README.md)
+- [`src/New/Determinant/Chain/NormOfChain.lean`](../../Determinant/Chain/NormOfChain.lean/README.md)
+- [`src/New/OneLift/HeckeValues/CentralAction.lean`](../../OneLift/HeckeValues/CentralAction.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-4737b26b"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c16a9c7d632f noted=c16a9c7d632f -->
@@ -59,10 +62,7 @@ import New.OneLift.HeckeValues.CentralAction
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-797bff54"></a>

@@ -48,7 +48,7 @@ content_hash: "3e9157809002"
 ## 1 · `JumpLattice.frobEUnit_zpow_natCast_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=202069b828e3 noted=202069b828e3 -->

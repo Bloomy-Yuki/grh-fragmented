@@ -55,8 +55,8 @@ content_hash: b8119b4399d8
 - [`finHeisenbergOp_comm`](../../../../Lib/Weil/Construction/VacuumProjections.lean/18-finHeisenbergOp_comm.md#frag-20ec69ae) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
-- [`exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap`](../Frequency.lean/09-exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap.md#frag-47e5dfc5) · `src/New/UpperBound/Seesaw/Frequency.lean`
 - [`exists_eq_add_of_zeroTermFin_ne_zero`](15-exists_eq_add_of_zeroTermFin_ne_zero.md#frag-9bd3a299)
+- [`exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap`](../Frequency.lean/09-exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap.md#frag-47e5dfc5) · `src/New/UpperBound/Seesaw/Frequency.lean`
 <!-- /frag:links -->
 
 <a id="frag-3627561a"></a>

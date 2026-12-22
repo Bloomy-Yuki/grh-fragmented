@@ -41,26 +41,26 @@ content_hash: 9907c1f4322a
 - [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
-- [`derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacobiFamily`](36-derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacob.md#frag-14ebef7a)
-- [`derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily`](34-derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily.md#frag-1bd0b674)
-- [`nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob`](32-nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob.md#frag-33d5ee42)
 - [`rootPowHom_commutatorLog`](20-rootPowHom_commutatorLog.md#frag-41411e46)
-- [`cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiFamily`](33-cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiF.md#frag-6fb65caf)
-- [`derivativeSum_commutatorLog_self_eq_zero_of_isJacobiFamily`](35-derivativeSum_commutatorLog_self_eq_zero_of_isJacobiFamily.md#frag-7811ed7a)
+- [`isLocallyConstant_commutatorLog`](21-isLocallyConstant_commutatorLog.md#frag-e40fbb28)
 - [`rootPowHom_commutatorLog_of_isJacobiFamily`](29-rootPowHom_commutatorLog_of_isJacobiFamily.md#frag-7cc2d929)
 - [`sum_commutatorLog_add_ofZMod_eq_of_isJacobiFamily`](30-sum_commutatorLog_add_ofZMod_eq_of_isJacobiFamily.md#frag-a1414282)
-- [`sum_mul_commutatorLog_eq_of_isJacobiFamily`](37-sum_mul_commutatorLog_eq_of_isJacobiFamily.md#frag-b1cf1bd9)
 - [`derivativeSum_commutatorLog_eq_of_isJacobiFamily`](31-derivativeSum_commutatorLog_eq_of_isJacobiFamily.md#frag-bd97977d)
+- [`nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob`](32-nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob.md#frag-33d5ee42)
+- [`cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiFamily`](33-cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiF.md#frag-6fb65caf)
+- [`derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily`](34-derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily.md#frag-d776d689)
+- [`derivativeSum_commutatorLog_self_eq_zero_of_isJacobiFamily`](35-derivativeSum_commutatorLog_self_eq_zero_of_isJacobiFamily.md#frag-7811ed7a)
+- [`derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacobiFamily`](36-derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacob.md#frag-daf5876e)
+- [`sum_mul_commutatorLog_eq_of_isJacobiFamily`](37-sum_mul_commutatorLog_eq_of_isJacobiFamily.md#frag-ddfa07b9)
 - [`exists_mem_inertiaGroup_derivativeSum_insert_eq_of_isJacobiFamily`](38-exists_mem_inertiaGroup_derivativeSum_insert_eq_of_isJacobiF.md#frag-c8a704f4)
 - [`exists_isKolyvaginSystem`](39-exists_isKolyvaginSystem.md#frag-cd350c0c)
-- [`isLocallyConstant_commutatorLog`](21-isLocallyConstant_commutatorLog.md#frag-e40fbb28)
 <!-- /frag:links -->
 
 <a id="frag-f59639f1"></a>
 ## 1 · `commutatorLog` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=94a9173c5ec7 noted=94a9173c5ec7 -->

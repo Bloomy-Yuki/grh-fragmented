@@ -41,9 +41,9 @@ content_hash: e2e31e00fe99
 - [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258) · `src/Lib/General/Algebra/LevelModulus.lean`
 
 **Used by:**
-- [`liftMod_mem_supportedOn`](06-liftMod_mem_supportedOn.md#frag-4dec93fa)
 - [`levelModulus_ideal_le`](04-levelModulus_ideal_le-and-1-more.md#frag-4fb067b5)
 - [`reduceToChosenModulusSq`](05-reduceToChosenModulusSq.md#frag-cf5edfd3)
+- [`liftMod_mem_supportedOn`](06-liftMod_mem_supportedOn.md#frag-4dec93fa)
 - [`rowFixingLevel`](14-kernelVector-and-1-more.md#frag-ef045309)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: e2e31e00fe99
 ## 1 · `_root_.New.LevelPlaces.chosenModulusSq` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5d5383412d62 noted=5d5383412d62 -->

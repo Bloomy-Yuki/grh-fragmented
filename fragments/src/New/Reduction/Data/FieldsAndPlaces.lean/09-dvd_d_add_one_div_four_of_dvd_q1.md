@@ -46,12 +46,12 @@ and $\frac{d+1}4$ is the norm of the integer $\frac{1+\sqrt{-d}}2$ of $K$.
 - [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
-- [`chiK_eq_one_of_dvd`](11-chiK_eq_one_of_dvd.md#frag-016e32d4)
-- [`isCoprime_of_pow_add_conj_pow_eq`](../../../Derivatives/Vacuum/ShortVectors.lean/21-isCoprime_of_pow_add_conj_pow_eq.md#frag-43101de5) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`cmSign_eq_of_mem_bPlaces`](../../../Congruences/LocalLoss/Basic.lean/11-cmSign_eq_of_mem_bPlaces.md#frag-a8f643f3) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`not_dvd_q₁_of_star_eq`](../../../Derivatives/Field/PrimeDecomposition.lean/51-not_dvd_q1_of_star_eq.md#frag-7247be9f) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`betaKInE_mem_or_star_mem`](../../../Derivatives/Field/WeilData.lean/12-betaKInE_mem_or_star_mem.md#frag-81d448b7) · `src/New/Derivatives/Field/WeilData.lean`
-- [`cmSign_eq_of_mem_bPlaces`](../../../Congruences/LocalLoss/Basic.lean/11-cmSign_eq_of_mem_bPlaces.md#frag-a8f643f3) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`q₁_dvd_pow_ceilLogQ₁`](../../../Derivatives/Vacuum/ShortVectors.lean/19-q1_dvd_pow_ceilLogQ1.md#frag-f4f61fd0) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`isCoprime_of_pow_add_conj_pow_eq`](../../../Derivatives/Vacuum/ShortVectors.lean/21-isCoprime_of_pow_add_conj_pow_eq.md#frag-43101de5) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`chiK_eq_one_of_dvd`](11-chiK_eq_one_of_dvd.md#frag-016e32d4)
 <!-- /frag:links -->
 
 <a id="frag-06ae259e"></a>

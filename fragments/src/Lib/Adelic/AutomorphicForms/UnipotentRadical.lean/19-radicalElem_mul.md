@@ -47,7 +47,7 @@ content_hash: e6d44ba5791b
 ## 1 · `radicalElem_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fecf183d14fb noted=fecf183d14fb -->

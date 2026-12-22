@@ -52,7 +52,7 @@ content_hash: 256d2963f8a7
 ## 1 · `edgeStep_inv_mul_mem_localIntGL_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=645315541c99 noted=645315541c99 -->

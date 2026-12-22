@@ -35,16 +35,18 @@ content_hash: 4b8ec0671676
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/Witt/IwasawaDecomposition.lean` L2–70](../../../../../../src/Lib/Adelic/Witt/IwasawaDecomposition.lean#L2-L70) · **File overview:** [IwasawaDecomposition.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Landherr.lean`](../../Landherr.lean/README.md)
+- [`src/Lib/Cohomology/Etale/Basic.lean`](../../../Cohomology/Etale/Basic.lean/README.md)
+- [`src/Lib/General/LinearAlgebra/PolarDecomposition.lean`](../../../General/LinearAlgebra/PolarDecomposition.lean/README.md)
+- [`src/Lib/Weil/MixedModel/IsotropicSplitting.lean`](../../../Weil/MixedModel/IsotropicSplitting.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-63c93cd3"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=663a46d33cac noted=663a46d33cac -->
@@ -58,10 +60,7 @@ import Lib.Weil.MixedModel.IsotropicSplitting
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-19678264"></a>

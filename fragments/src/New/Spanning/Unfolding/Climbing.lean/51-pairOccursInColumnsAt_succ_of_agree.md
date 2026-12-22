@@ -57,7 +57,7 @@ content_hash: f6e78908f2ed
 ## 1 · `pairOccursInColumnsAt_succ_of_agree` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2463c5aa4053 noted=2463c5aa4053 -->

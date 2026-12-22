@@ -44,15 +44,15 @@ content_hash: fd600a610d8c
 - [`chiMLocal_zpow_ne_one_iff_isChosen`](../../../UpperBound/Objects/LiftChains.lean/33-chiMLocal_zpow_ne_one_iff_isChosen.md#frag-77e658e6) · `src/New/UpperBound/Objects/LiftChains.lean`
 
 **Used by:**
-- [`isTestForm_trivialLiftClassSum_pointForm`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`isLiftSetting_mainPair`](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/04-isLiftSetting_mainPair.md#frag-db15e8d6) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`isTestForm_trivialLiftClassSum_pointForm`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-03aba31e"></a>
 ## 1 · `CriticalPair.IsMainPair.isRamified` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6ee8dea794c4 noted=6ee8dea794c4 -->

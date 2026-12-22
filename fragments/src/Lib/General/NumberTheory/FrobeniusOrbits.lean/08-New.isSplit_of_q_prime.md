@@ -41,27 +41,27 @@ content_hash: 14e4ab42f8cc
 - [`New.HasPrimitiveRoot5040.exists_sq_eq_q_of_inert`](07-New.HasPrimitiveRoot5040.isSplit_of_two_mem-and-1-more.md#frag-7b9e7a5a)
 
 **Used by:**
+- [`exists_auxiliary_place`](../../../Adelic/TraceFormula/CuspidalComparison.lean/03-exists_auxiliary_place.md#frag-51256b59) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
+- [`New.GaloisRep.exists_eigenform_rank_one`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/03-New.GaloisRep.exists_eigenform_rank_one.md#frag-f687e888) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
+- [`New.GaloisRep.exists_isGrunwaldChar`](../../../ClassField/Grunwald.lean/26-New.GaloisRep.exists_isGrunwaldChar.md#frag-f5de3bfc) · `src/Lib/ClassField/Grunwald.lean`
+- [`exists_isEigenform_of_hasHeckePolyAt`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/13-exists_isEigenform_of_hasHeckePolyAt.md#frag-b716bf71) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`Isotypic.isEigenform`](../../../GaloisRep/Main/AllRanks.lean/23-Isotypic.isEigenform.md#frag-7b87905c) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.GaloisRep.sphericalCompat_of_odd`](../../../GaloisRep/Main/OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-bc2367c8) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](../../../GaloisRep/Main/SeedRepresentation.lean/21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-bae6de01) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.exists_rep_of_cuspidal_type`](../../../GaloisRep/Main/SeedRepresentation.lean/22-New.GaloisRep.exists_rep_of_cuspidal_type.md#frag-37b7acc2) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/38-New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm.md#frag-9f0e665b) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`stepWeight_le_two_mul_inv_minFac_sq`](../../../SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean/35-stepWeight_le_two_mul_inv_minFac_sq.md#frag-bf972439) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
+- [`heckeEigenvalues_mem_heckeAlgebra`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/13-heckeEigenvalues_mem_heckeAlgebra.md#frag-419a0679) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`New.Selmer.isConjApart_of_injective_primeBelowPlus`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/22-New.Selmer.isConjApart_of_injective_primeBelowPlus.md#frag-261fe2a6) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 - [`_root_.New.Data.isEigenform_of_hasHeckePolyAt`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/15-_root_.New.Data.isEigenform_of_hasHeckePolyAt.md#frag-28bc9393) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`New.GaloisRep.exists_rep_of_cuspidal_type`](../../../GaloisRep/Main/SeedRepresentation.lean/22-New.GaloisRep.exists_rep_of_cuspidal_type.md#frag-37b7acc2) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`heckeEigenvalues_mem_heckeAlgebra`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/13-heckeEigenvalues_mem_heckeAlgebra.md#frag-419a0679) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`exists_auxiliary_place`](../../../Adelic/TraceFormula/CuspidalComparison.lean/03-exists_auxiliary_place.md#frag-51256b59) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
-- [`Isotypic.isEigenform`](../../../GaloisRep/Main/AllRanks.lean/23-Isotypic.isEigenform.md#frag-7b87905c) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/38-New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm.md#frag-9f0e665b) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`exists_isEigenform_of_hasHeckePolyAt`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/13-exists_isEigenform_of_hasHeckePolyAt.md#frag-b716bf71) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](../../../GaloisRep/Main/SeedRepresentation.lean/21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-bae6de01) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`New.GaloisRep.sphericalCompat_of_odd`](../../../GaloisRep/Main/OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-bc2367c8) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`frequently_isSplit_notMem_places`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/40-frequently_isSplit_notMem_places.md#frag-bdd7783e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`stepWeight_le_two_mul_inv_minFac_sq`](../../../SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean/35-stepWeight_le_two_mul_inv_minFac_sq.md#frag-bf972439) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
-- [`New.GaloisRep.exists_isGrunwaldChar`](../../../ClassField/Grunwald.lean/26-New.GaloisRep.exists_isGrunwaldChar.md#frag-f5de3bfc) · `src/Lib/ClassField/Grunwald.lean`
-- [`New.GaloisRep.exists_eigenform_rank_one`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/03-New.GaloisRep.exists_eigenform_rank_one.md#frag-f687e888) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 <!-- /frag:links -->
 
 <a id="frag-0681a882"></a>
 ## 1 · `New.isSplit_of_q_prime` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=00c696af4f6a noted=00c696af4f6a -->

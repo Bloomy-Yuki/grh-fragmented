@@ -43,19 +43,19 @@ content_hash: 2ad4ddf050ba
 
 **Used by:**
 - [`frobContraction_evalAtOne`](12-frobContraction_evalAtOne.md#frag-0c4103fb)
-- [`partialAverage`](21-partialAverage.md#frag-16258e77)
-- [`letterRep_mul_frobContraction`](13-letterRep_mul_frobContraction.md#frag-1730345d)
+- [`letterRep_mul_frobContraction`](13-letterRep_mul_frobContraction.md#frag-590620cc)
 - [`map_contractOtherCopies`](15-map_contractOtherCopies.md#frag-68672214)
 - [`map_contractOtherCopies_one`](16-map_contractOtherCopies_one.md#frag-7d0c902e)
-- [`pow_dvd_pairing_partialAverage_insert_sub`](24-pow_dvd_pairing_partialAverage_insert_sub.md#frag-95d4881e)
 - [`conjSubst_contractOtherCopies_one`](17-conjSubst_contractOtherCopies_one.md#frag-997c6015)
+- [`partialAverage`](21-partialAverage.md#frag-16258e77)
+- [`pow_dvd_pairing_partialAverage_insert_sub`](24-pow_dvd_pairing_partialAverage_insert_sub.md#frag-95d4881e)
 <!-- /frag:links -->
 
 <a id="frag-c5c192af"></a>
 ## 1 · `frobContraction` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d2790f00ea8c noted=d2790f00ea8c -->

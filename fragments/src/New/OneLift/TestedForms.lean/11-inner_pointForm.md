@@ -53,7 +53,7 @@ content_hash: 3e04d82f2dc5
 ## 1 · `inner_pointForm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4366e3edf6a6 noted=4366e3edf6a6 -->

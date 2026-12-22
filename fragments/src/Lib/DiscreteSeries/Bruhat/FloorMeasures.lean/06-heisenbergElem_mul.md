@@ -47,9 +47,9 @@ content_hash: b021302a5da9
 - [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`parseval_heisenbergMeasure_le`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/11-parseval_heisenbergMeasure_le.md#frag-0a897108) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
-- [`heisenbergMeasure_mconv_dirac`](46-heisenbergMeasure_mconv_dirac.md#frag-380e250f)
 - [`heisenbergElem_inv`](21-heisenbergElem_inv.md#frag-d5481022)
+- [`heisenbergMeasure_mconv_dirac`](46-heisenbergMeasure_mconv_dirac.md#frag-380e250f)
+- [`parseval_heisenbergMeasure_le`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/11-parseval_heisenbergMeasure_le.md#frag-0a897108) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 <!-- /frag:links -->
 
 <a id="frag-75e2e437"></a>

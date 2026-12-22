@@ -43,8 +43,8 @@ content_hash: 383dc915ad5c
 - [`U.one_le_norm`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/20-U.one_le_norm.md#frag-68018655) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`besselLength_div_le_half_norm`](../CutTailBound.lean/06-besselLength_div_le_half_norm.md#frag-c9257753) · `src/New/Spanning/Bessel/CutTailBound.lean`
 - [`continuous_besselLength`](14-continuous_besselLength.md#frag-e82712e8)
+- [`besselLength_div_le_half_norm`](../CutTailBound.lean/06-besselLength_div_le_half_norm.md#frag-c9257753) · `src/New/Spanning/Bessel/CutTailBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-c3df2119"></a>

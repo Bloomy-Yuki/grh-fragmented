@@ -48,7 +48,7 @@ content_hash: 9bd21ff85df3
 ## 1 · `sum_centredParam_sq` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e6042ec3520b noted=e6042ec3520b -->

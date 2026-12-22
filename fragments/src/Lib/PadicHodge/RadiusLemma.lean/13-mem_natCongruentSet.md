@@ -49,7 +49,7 @@ content_hash: a9669b1e45da
 ## 1 · `mem_natCongruentSet` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e39edcd1a590 noted=e39edcd1a590 -->

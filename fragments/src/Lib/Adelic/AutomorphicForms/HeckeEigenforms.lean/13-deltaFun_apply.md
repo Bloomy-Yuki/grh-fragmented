@@ -40,8 +40,8 @@ content_hash: 7b612ff11eaf
 - [`transporter`](08-transporter.md#frag-f62d3e9e)
 
 **Used by:**
-- [`deltaFun_map_mul`](15-deltaFun_map_mul.md#frag-63e52397)
 - [`rightRegular_deltaFun`](14-rightRegular_deltaFun.md#frag-c5224eca)
+- [`deltaFun_map_mul`](15-deltaFun_map_mul.md#frag-63e52397)
 - [`deltaForm_apply`](17-deltaForm_apply.md#frag-f2279614)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 7b612ff11eaf
 ## 1 · `deltaFun_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fb01e4d3c438 noted=fb01e4d3c438 -->

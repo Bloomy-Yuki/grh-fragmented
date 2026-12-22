@@ -47,7 +47,7 @@ content_hash: e30bb3d20e95
 ## 1 · `g₂_eq_of_two_cosets` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e8e32138d5d9 noted=e8e32138d5d9 -->

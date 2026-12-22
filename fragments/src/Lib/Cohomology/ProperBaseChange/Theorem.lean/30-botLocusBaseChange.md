@@ -49,7 +49,7 @@ content_hash: 6e9e495df4d1
 ## 1 · `botLocusBaseChange` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=33a060426230 noted=33a060426230 -->

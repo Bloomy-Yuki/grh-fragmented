@@ -38,18 +38,18 @@ content_hash: 6065dca9e543
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`sum_heckePolyCoeff_mul_ite_integral_eq`](../HeckeTransfer.lean/10-sum_heckePolyCoeff_mul_ite_integral_eq.md#frag-1e8830af) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`prod_range_corank_one_sub_q_pow`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/03-prod_range_corank_one_sub_q_pow.md#frag-90ad5fa6) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 - [`Space.nonempty_cuspFrame`](../../../Adelic/AutomorphicForms/Cuspidality.lean/12-Space.nonempty_cuspFrame.md#frag-92d7c5ed) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`finrank_residueKer_diagGL`](14-finrank_residueKer_diagGL-and-1-more.md#frag-cb9854f9)
 - [`le_card_of_mem_basicDoubleCoset`](25-le_card_of_mem_basicDoubleCoset.md#frag-cdb9ba2c)
+- [`sum_heckePolyCoeff_mul_ite_integral_eq`](../HeckeTransfer.lean/10-sum_heckePolyCoeff_mul_ite_integral_eq.md#frag-1e8830af) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`prod_range_corank_one_sub_q_pow`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/03-prod_range_corank_one_sub_q_pow.md#frag-90ad5fa6) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 <!-- /frag:links -->
 
 <a id="frag-01b3918d"></a>
 ## 1 · `card_sub_rank_eq_finrank_ker` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f34d1c1b5cda noted=f34d1c1b5cda -->

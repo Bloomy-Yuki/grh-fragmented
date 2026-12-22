@@ -41,8 +41,8 @@ content_hash: e5e74e2b95bc
 - [`mem_universalLevelAlgebra`](09-mem_universalLevelAlgebra.md#frag-cc750e69)
 
 **Used by:**
-- [`mapDomain_mem_universalLevelAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/04-mapDomain_mem_universalLevelAlgebra.md#frag-4c3df712) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 - [`trace_eq_of_trace_cutLevel_eq`](../LevelCut.lean/21-trace_eq_of_trace_cutLevel_eq.md#frag-5455d30c) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`mapDomain_mem_universalLevelAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/04-mapDomain_mem_universalLevelAlgebra.md#frag-4c3df712) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 - [`exists_heckeAlgebra_eq_asAlgebraHom`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/16-exists_heckeAlgebra_eq_asAlgebraHom.md#frag-98238cf1) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: e5e74e2b95bc
 ## 1 · `universalLevelAlgebra_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=173d04825ab9 noted=173d04825ab9 -->

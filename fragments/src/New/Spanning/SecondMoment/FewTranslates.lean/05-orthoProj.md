@@ -38,14 +38,14 @@ content_hash: 4e87951e4402
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`isNearIsometry_of_hilbertSchmidtNorm_le`](11-isNearIsometry_of_hilbertSchmidtNorm_le.md#frag-171d7ad0)
-- [`hilbertSchmidtNorm_comp_orthoProj_le`](08-hilbertSchmidtNorm_comp_orthoProj_le.md#frag-180e1b4e)
-- [`IsNearIsometry.proj_comp`](16-IsNearIsometry.proj_comp.md#frag-1cd77298)
-- [`hilbertSchmidtNorm_orthoProj_comp_sq`](09-hilbertSchmidtNorm_orthoProj_comp_sq.md#frag-3ef1e920)
-- [`orthoProj_comp_self`, `adjoint_orthoProj`](06-adjoint_orthoProj-and-1-more.md#frag-71a4b923)
-- [`sq_sum_hilbertSchmidtNorm_orthoProj_comp_le`](19-sq_sum_hilbertSchmidtNorm_orthoProj_comp_le.md#frag-8902e181)
+- [`adjoint_orthoProj`, `orthoProj_comp_self`](06-adjoint_orthoProj-and-1-more.md#frag-c16a40a6)
 - [`hilbertSchmidtNorm_orthoProj_sq`](07-hilbertSchmidtNorm_orthoProj_sq.md#frag-aa9dfba5)
+- [`hilbertSchmidtNorm_comp_orthoProj_le`](08-hilbertSchmidtNorm_comp_orthoProj_le.md#frag-180e1b4e)
+- [`hilbertSchmidtNorm_orthoProj_comp_sq`](09-hilbertSchmidtNorm_orthoProj_comp_sq.md#frag-3ef1e920)
 - [`IsNearIsometry`](10-IsNearIsometry.md#frag-e8266ab2)
+- [`isNearIsometry_of_hilbertSchmidtNorm_le`](11-isNearIsometry_of_hilbertSchmidtNorm_le.md#frag-171d7ad0)
+- [`IsNearIsometry.proj_comp`](16-IsNearIsometry.proj_comp.md#frag-1cd77298)
+- [`sq_sum_hilbertSchmidtNorm_orthoProj_comp_le`](19-sq_sum_hilbertSchmidtNorm_orthoProj_comp_le.md#frag-f4722888)
 - [`isSpread_of_second_moment`](20-isSpread_of_second_moment.md#frag-ea7a771e)
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: 4e87951e4402
 ## 1 · `orthoProj` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e272ddb93526 noted=e272ddb93526 -->

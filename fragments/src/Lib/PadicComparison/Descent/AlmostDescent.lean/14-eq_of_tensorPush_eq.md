@@ -45,8 +45,8 @@ content_hash: ba29db9ca969
 - [`covariant`](../../../General/Algebra/LongExactSequences.lean/12-covariant.md#frag-6ba23d84) · `src/Lib/General/Algebra/LongExactSequences.lean`
 
 **Used by:**
-- [`exists_tensorPush_ne_zero_and_dvd_total`](25-exists_tensorPush_ne_zero_and_dvd_total.md#frag-5a517696)
 - [`DepthVanishing.subsingleton_of_isWeaklyRegular`](../../../Cohomology/Hodge/DepthVanishing.lean/09-DepthVanishing.subsingleton_of_isWeaklyRegular.md#frag-b90ea75e) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
+- [`exists_tensorPush_ne_zero_and_dvd_total`](25-exists_tensorPush_ne_zero_and_dvd_total.md#frag-5a517696)
 <!-- /frag:links -->
 
 <a id="frag-b0e8daee"></a>

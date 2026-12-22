@@ -54,11 +54,11 @@ content_hash: 44e0cf6fc24f
 - [`rightDeriv_smear`](../RightDerivatives.lean/26-rightDeriv_smear.md#frag-bb0da38e) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 
 **Used by:**
-- [`exists_derivative_kernels`](../../../../New/Spanning/Bessel/SchurBound.lean/07-exists_derivative_kernels.md#frag-35bcd227) · `src/New/Spanning/Bessel/SchurBound.lean`
-- [`inner_toL2_dsGenerator_rightRegularL2`](29-inner_toL2_dsGenerator_rightRegularL2.md#frag-37a44107)
-- [`HCParam.HasLargeGap.exists_bump_conv_dsKernel`](../../Rigidity/KernelFixes.lean/09-HCParam.HasLargeGap.exists_bump_conv_dsKernel.md#frag-3e0c4b2e) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`exists_decay_bound`](18-exists_decay_bound.md#frag-9dca92a9)
 - [`isDerivedAction_toL2`](28-isDerivedAction_toL2.md#frag-a4b8decb)
+- [`inner_toL2_dsGenerator_rightRegularL2`](29-inner_toL2_dsGenerator_rightRegularL2.md#frag-37a44107)
+- [`HCParam.HasLargeGap.exists_bump_conv_dsKernel`](../../Rigidity/KernelFixes.lean/09-HCParam.HasLargeGap.exists_bump_conv_dsKernel.md#frag-3e0c4b2e) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`exists_derivative_kernels`](../../../../New/Spanning/Bessel/SchurBound.lean/07-exists_derivative_kernels.md#frag-35bcd227) · `src/New/Spanning/Bessel/SchurBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-02c446f7"></a>

@@ -49,7 +49,7 @@ content_hash: 155cc1006031
 ## 1 · `constantCoeff_jetSeries` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=47e1d7a2bd79 noted=47e1d7a2bd79 -->

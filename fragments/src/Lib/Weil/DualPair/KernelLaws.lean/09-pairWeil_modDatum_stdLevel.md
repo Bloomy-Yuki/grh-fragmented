@@ -59,14 +59,14 @@ content_hash: f8fa3ddd205f
 - [`isConjDisjoint_places`](../Defs.lean/19-isGenerator_generator-and-3-more.md#frag-e3975637) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`pairWeil_gridChar_modDatum_eq_self`](../../../../New/Determinant/AuxiliaryForms/FirstPath.lean/03-pairWeil_gridChar_modDatum_eq_self.md#frag-1c4d337e) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`SiegelWeil.pairWeil_stdLevel_vacuumDatum`](../../../SiegelWeil/RallisInner/SharpData.lean/18-SiegelWeil.pairWeil_stdLevel_vacuumDatum.md#frag-ad280a9d) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`lift_modDatum_eq_zero_of_mem_span`](../../../SiegelWeil/Reproduction.lean/09-lift_modDatum_eq_zero_of_mem_span.md#frag-9fb0b0b4) · `src/Lib/SiegelWeil/Reproduction.lean`
 - [`modKernel_mul_stdLevel_left`](10-modKernel_mul_stdLevel_left.md#frag-2619d763)
+- [`modKernel_mul_stdLevel_right`](11-modKernel_mul_stdLevel_right.md#frag-d05947ef)
 - [`pairWeil_modDatum_single`](../../Seesaw.lean/03-pairWeil_modDatum_single.md#frag-508bbb2e) · `src/Lib/Weil/Seesaw.lean`
+- [`pairWeil_gridChar_modDatum_eq_self`](../../../../New/Determinant/AuxiliaryForms/FirstPath.lean/03-pairWeil_gridChar_modDatum_eq_self.md#frag-1c4d337e) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
 - [`DescentPair.blockDatum_eq_sum_modDatum`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/33-DescentPair.blockDatum_eq_sum_modDatum.md#frag-5d2abd74) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`DescentPair.omega_blockDatum_eq_smul`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/35-DescentPair.omega_blockDatum_eq_smul.md#frag-947fd746) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`lift_modDatum_eq_zero_of_mem_span`](../../../SiegelWeil/Reproduction.lean/09-lift_modDatum_eq_zero_of_mem_span.md#frag-9fb0b0b4) · `src/Lib/SiegelWeil/Reproduction.lean`
-- [`SiegelWeil.pairWeil_stdLevel_vacuumDatum`](../../../SiegelWeil/RallisInner/SharpData.lean/18-SiegelWeil.pairWeil_stdLevel_vacuumDatum.md#frag-ad280a9d) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`modKernel_mul_stdLevel_right`](11-modKernel_mul_stdLevel_right.md#frag-d05947ef)
 <!-- /frag:links -->
 
 <a id="frag-d7a990b2"></a>

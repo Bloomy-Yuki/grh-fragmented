@@ -42,17 +42,17 @@ content_hash: 978df4311500
 - [`G.ext_adeleMatrix`](../../../Adelic/Unitary/WeakApproximation.lean/03-G.ext_adeleMatrix-and-1-more.md#frag-70066ef5) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
 
 **Used by:**
-- [`exists_isCompact_rat_mul_radicalElement_mem`](56-exists_isCompact_rat_mul_radicalElement_mem.md#frag-2cf7de0e)
-- [`exists_levi_mul_radicalElement_eq`](43-exists_levi_mul_radicalElement_eq.md#frag-4760b8fa)
 - [`radicalCentre`](../../../Adelic/Witt/IwasawaDecomposition.lean/13-radicalCentre.md#frag-93fa8b64) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`borderedCentreCoeff_radicalElement_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/40-borderedCentreCoeff_radicalElement_mul.md#frag-f4b23d02) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`exists_levi_mul_radicalElement_eq`](43-exists_levi_mul_radicalElement_eq.md#frag-4760b8fa)
+- [`exists_isCompact_rat_mul_radicalElement_mem`](56-exists_isCompact_rat_mul_radicalElement_mem.md#frag-2cf7de0e)
 <!-- /frag:links -->
 
 <a id="frag-d77c6334"></a>
 ## 1 · `radicalElement_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=809bab91f01c noted=809bab91f01c -->

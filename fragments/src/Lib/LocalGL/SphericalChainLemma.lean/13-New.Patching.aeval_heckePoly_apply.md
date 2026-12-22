@@ -36,6 +36,7 @@ content_hash: 8f91b2645bf0
 **Source:** [`src/Lib/LocalGL/SphericalChainLemma.lean` L287–305](../../../../../src/Lib/LocalGL/SphericalChainLemma.lean#L287-L305) · **File overview:** [SphericalChainLemma.lean](README.md)
 
 **Depends on:**
+- [`IsSmoothRep`](../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`heckePoly`](../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-637e9040) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`New.Patching.heckePoly_succ`](12-New.Patching.heckePoly_succ.md#frag-2636c81b)
 
@@ -61,7 +62,7 @@ private lemma New.Patching.aeval_heckePoly_apply (U : End ℂ ρ) (T : ℕ → �
     (rec_U : ∀ j : ℕ, U (T j) = (q : ℂ) ^ j • (t j.succ • T 0 - T j.succ)) (m : ℕ) :
     aeval U (heckePoly q m t) (T 0) = ((-1) ^ m * q ^ m.choose 2 : ℂ) • T m := by
 ```
-<sub>`frag:477e4ede` · L287–294 · uses [`heckePoly`](../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-637e9040)</sub>
+<sub>`frag:477e4ede` · L287–294 · uses [`IsSmoothRep`](../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`heckePoly`](../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-637e9040)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

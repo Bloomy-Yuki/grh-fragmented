@@ -54,12 +54,12 @@ content_hash: 2511317e46db
 - [`forall_smul_eq_iff_mem_localFieldOf`](09-forall_smul_eq_iff_mem_localFieldOf.md#frag-da91acbe)
 
 **Used by:**
-- [`exists_mem_form_cocycle_eq_coboundary`](../../../New/Congruences/Lifting/SidePoints.lean/18-exists_mem_form_cocycle_eq_coboundary.md#frag-6834bce9) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`exists_const_sub_mem_hodgeFil_of_smul_sub_mem`](../../../New/Congruences/Lifting/ExponentLattices.lean/55-improvedOrders_le-and-4-more.md#frag-834307f6) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`crysCocycles.finrank_eq`](../BlochKato.lean/29-crysCocycles.finrank_eq.md#frag-8e94819e) · `src/Lib/PadicHodge/BlochKato.lean`
-- [`mem_hodgeFil_zero_and_mem_valueField_zero_of_fixed`](../Kisin/KummerChartDeRham.lean/22-mem_hodgeFil_zero_and_mem_valueField_zero_of_fixed.md#frag-a8231bb8) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
-- [`Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf`](../Crystalline/FixedRatios.lean/10-Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf.md#frag-afa5839b) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
 - [`crysCocycles.apply_eq_zero_of_cyclotomicGp`](../BlochKato.lean/32-crysCocycles.apply_eq_zero_of_cyclotomicGp.md#frag-cc2d81ba) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf`](../Crystalline/FixedRatios.lean/10-Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf.md#frag-afa5839b) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
+- [`mem_hodgeFil_zero_and_mem_valueField_zero_of_fixed`](../Kisin/KummerChartDeRham.lean/22-mem_hodgeFil_zero_and_mem_valueField_zero_of_fixed.md#frag-a8231bb8) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`exists_const_sub_mem_hodgeFil_of_smul_sub_mem`](../../../New/Congruences/Lifting/ExponentLattices.lean/55-improvedOrders_le-and-4-more.md#frag-834307f6) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`exists_mem_form_cocycle_eq_coboundary`](../../../New/Congruences/Lifting/SidePoints.lean/18-exists_mem_form_cocycle_eq_coboundary.md#frag-6834bce9) · `src/New/Congruences/Lifting/SidePoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-9bbfc3fa"></a>

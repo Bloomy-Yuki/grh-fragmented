@@ -47,9 +47,9 @@ content_hash: cf393528873a
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 
 **Used by:**
+- [`card_detIndex`](19-card_detIndex_le-and-1-more.md#frag-f6a8a241)
 - [`aeval_smul_X_stackedDetProdCoords`](29-aeval_smul_X_stackedDetProdCoords.md#frag-1015497e)
 - [`exists_isHomogeneousOverEntries_smul_stackedDetProdCoords`](32-exists_isHomogeneousOverEntries_smul_stackedDetProdCoords.md#frag-8c78fb21)
-- [`card_detIndex`](19-card_detIndex_le-and-1-more.md#frag-f6a8a241)
 <!-- /frag:links -->
 
 <a id="frag-0f9b1732"></a>

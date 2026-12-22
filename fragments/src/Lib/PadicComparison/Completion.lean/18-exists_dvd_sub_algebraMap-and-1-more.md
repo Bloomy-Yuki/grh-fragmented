@@ -44,11 +44,11 @@ content_hash: 210fa79d3a37
 
 **Used by:**
 - [`IsReductionMod.comp_algebraMap`](20-IsReductionMod.comp_algebraMap.md#frag-2987dc17)
-- [`hasCrysComparison_of_witt`](../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`Envelope.existsUnique_lift`](../Crystalline/DividedPowerEnvelope.lean/13-Envelope.existsUnique_lift.md#frag-5b313246) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
-- [`crysBaseChangeAdj`](../Crystalline/ComparisonMap.lean/33-crysBaseChangeAdj.md#frag-7017ef5f) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`moduleCompletionIso`](23-moduleCompletionIso.md#frag-99bab0ec)
+- [`hasCrysComparison_of_witt`](../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`koszulExact_lineEnvelope`](../Crystalline/ComparisonMap.lean/20-koszulExact_lineEnvelope.md#frag-b9fb02f4) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`crysBaseChangeAdj`](../Crystalline/ComparisonMap.lean/33-crysBaseChangeAdj.md#frag-7017ef5f) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`Envelope.existsUnique_lift`](../Crystalline/DividedPowerEnvelope.lean/13-Envelope.existsUnique_lift.md#frag-5b313246) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 <!-- /frag:links -->
 
 <a id="frag-cafcffef"></a>

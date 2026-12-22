@@ -42,18 +42,18 @@ content_hash: 64b7f8ee1542
 - [`schur_map`](22-schur_map.md#frag-ad737160)
 
 **Used by:**
+- [`map_schurJet`, `eval_schurCoeffPoly`](../../../Weil/CompactLift/ThetaKernelDefs.lean/13-dotProduct_schurJet_mulVec-and-2-more.md#frag-c25c03fc) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`aeval_smul_X_schur`](../../../Weil/CompactLift/ThetaKernelDefs.lean/15-aeval_smul_X_schur.md#frag-03267b62) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`norm_schurJet_jetSeries_le_of_charges`](../../../../New/Derivatives/Vacuum/Divisibility.lean/07-norm_schurJet_jetSeries_le_of_charges.md#frag-6b0f481b) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`map_schurJet`, `eval_schurCoeffPoly`](../../../Weil/CompactLift/ThetaKernelDefs.lean/13-dotProduct_schurJet_mulVec-and-2-more.md#frag-c25c03fc) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
-- [`mem_raises_of_standardData`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/11-mem_raises_of_standardData.md#frag-e2fbccb7) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`schurJet_rename_perm`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/28-schurJet_rename_perm.md#frag-f2d7478b) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`mem_raises_of_standardData`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/11-mem_raises_of_standardData.md#frag-e2fbccb7) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 <!-- /frag:links -->
 
 <a id="frag-a1e364bc"></a>
 ## 1 · `map_schur` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e082f9a6733a noted=e082f9a6733a -->

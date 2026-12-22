@@ -46,7 +46,7 @@ content_hash: 00eaa1bb23e2
 ## 1 · `trace_mem_of_forall_mem_smul_top` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b7d6808be334 noted=b7d6808be334 -->

@@ -46,16 +46,16 @@ content_hash: 25992494ae74
 - [`thickeningOver.shortExact_oneSubMu`](05-thickeningOver.shortExact_oneSubMu.md#frag-5826f1b9)
 
 **Used by:**
-- [`eq_zero_of_cup_eq_zero_of_isTodaCancellation`](22-eq_zero_of_cup_eq_zero_of_isTodaCancellation.md#frag-25ea226e)
 - [`projSpace.map_unitsExtClass_eq_map_of_comp_eq`](20-projSpace.map_unitsExtClass_eq_map_of_comp_eq.md#frag-2f25735f)
 - [`projSpace.exists_map_eq_map_of_isTodaCancellation`](21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-cc1862f0)
+- [`eq_zero_of_cup_eq_zero_of_isTodaCancellation`](22-eq_zero_of_cup_eq_zero_of_isTodaCancellation.md#frag-288c8bd1)
 <!-- /frag:links -->
 
 <a id="frag-baebca98"></a>
 ## 1 · `unitsExtClass` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b3c77317439c noted=b3c77317439c -->

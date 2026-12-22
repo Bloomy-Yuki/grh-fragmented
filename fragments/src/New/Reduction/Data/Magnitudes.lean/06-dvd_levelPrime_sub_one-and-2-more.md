@@ -39,27 +39,27 @@ Divisibility and parity facts: $q_2^2\mid p_i-1$ for the two level primes, with 
 - [`q₂`](../FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`exists_mulChar_orderOf_eq_sq_of_isChosen`](../../../Derivatives/Field/ChosenPlaces.lean/06-exists_mulChar_orderOf_eq_sq_of_isChosen.md#frag-5d9c89f8) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynomial`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/11-IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynom.md#frag-79e698f6) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`exists_mulChar_orderOf_eq_sq_of_isChosen`](../../../Derivatives/Field/ChosenPlaces.lean/06-exists_mulChar_orderOf_eq_sq_of_isChosen.md#frag-5d9c89f8) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`isLiftSetting_descentPair`](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/03-isLiftSetting_descentPair.md#frag-26b3ecce) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`code`](07-HasLogUpper-and-1-more.md#frag-31731534)
-- [`isParam_paramV`](../../../UpperBound/Objects/Rows.lean/41-isParam_paramV.md#frag-3f9b03df) · `src/New/UpperBound/Objects/Rows.lean`
-- [`card_gridIndex_mod_two`](../../../UpperBound/Objects/Parameters.lean/17-card_gridIndex_mod_two.md#frag-5250598c) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`hcParameter_descentPair_sub`](../../../UpperBound/Objects/Rows.lean/40-hcParameter_descentPair_sub.md#frag-7a1588ff) · `src/New/UpperBound/Objects/Rows.lean`
 - [`map_jumps_sub_eq_map_targetParameter`](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/14-map_jumps_sub_eq_map_targetParameter.md#frag-82df9650) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`isSeparated_gridCentres`](../../../UpperBound/Objects/Parameters.lean/32-isSeparated_gridCentres.md#frag-cf2f4c05) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`exists_isMainSummand_descentPair`](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`IsExceptional.q_eq_pow_orderOf`](../../../UpperBound/Divisibility/MarkedPrimes.lean/10-IsExceptional.q_eq_pow_orderOf.md#frag-05defff1) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
-- [`exists_heckeValueProd_eq_mul_prod_ratio`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/24-exists_heckeValueProd_eq_mul_prod_ratio.md#frag-16a787c3) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`card_rowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
-- [`IsExceptional.star_ne`](../../../UpperBound/Divisibility/MarkedPrimes.lean/11-IsExceptional.star_ne.md#frag-46cbf620) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
-- [`integral_carrierForm_mul_eq_card_mul_choiceFn`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/25-integral_carrierForm_mul_eq_card_mul_choiceFn.md#frag-696b318a) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`isHCParam_paramY`](../../../UpperBound/Objects/Rows.lean/30-isHCParam_paramY.md#frag-7d6dfb8d) · `src/New/UpperBound/Objects/Rows.lean`
-- [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-8a59476a) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`code`](../../../UpperBound/Objects/Rows.lean/29-card_Y_le.md#frag-ab60fdf7) · `src/New/UpperBound/Objects/Rows.lean`
+- [commands](07-HasLogUpper-and-1-more.md#frag-31731534)
+- [`card_gridIndex_mod_two`](../../../UpperBound/Objects/Parameters.lean/17-card_gridIndex_mod_two.md#frag-5250598c) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`isSeparated_gridCentres`](../../../UpperBound/Objects/Parameters.lean/32-isSeparated_gridCentres.md#frag-cf2f4c05) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`hcParameter_descentPair_sub`](../../../UpperBound/Objects/Rows.lean/40-hcParameter_descentPair_sub.md#frag-7a1588ff) · `src/New/UpperBound/Objects/Rows.lean`
+- [`isParam_paramV`](../../../UpperBound/Objects/Rows.lean/41-isParam_paramV.md#frag-3f9b03df) · `src/New/UpperBound/Objects/Rows.lean`
 - [`exists_choiceFn_approx`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/20-exists_choiceFn_approx.md#frag-c690dd47) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`integral_carrierForm_mul_eq_card_mul_choiceFn`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/25-integral_carrierForm_mul_eq_card_mul_choiceFn.md#frag-696b318a) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-8a59476a) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`exists_heckeValueProd_eq_mul_prod_ratio`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/24-exists_heckeValueProd_eq_mul_prod_ratio.md#frag-16a787c3) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`IsExceptional.card_residueField`](../../../UpperBound/Divisibility/MarkOperator.lean/11-IsExceptional.card_residueField.md#frag-f22ea5c4) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
+- [`IsExceptional.q_eq_pow_orderOf`](../../../UpperBound/Divisibility/MarkedPrimes.lean/10-IsExceptional.q_eq_pow_orderOf.md#frag-05defff1) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`IsExceptional.star_ne`](../../../UpperBound/Divisibility/MarkedPrimes.lean/11-IsExceptional.star_ne.md#frag-46cbf620) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`IsMarked.exists_q_eq_sq`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/19-IsMarked.exists_q_eq_sq.md#frag-f923aa83) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`card_rowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [commands](../../../UpperBound/Objects/Rows.lean/29-card_Y_le.md#frag-ab60fdf7) · `src/New/UpperBound/Objects/Rows.lean`
+- [`isHCParam_paramY`](../../../UpperBound/Objects/Rows.lean/30-isHCParam_paramY.md#frag-7d6dfb8d) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-9d98c48b"></a>

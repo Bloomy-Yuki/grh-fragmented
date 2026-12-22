@@ -40,15 +40,17 @@ content_hash: 47e086aff2a6
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Weil/Periods/Unfolding.lean`](../../../../Lib/Weil/Periods/Unfolding.lean/README.md)
+- [`src/New/UpperBound/Objects/CharactersAtLevel.lean`](../../Objects/CharactersAtLevel.lean/README.md)
+- [`src/New/UpperBound/Objects/RowChain.lean`](../../Objects/RowChain.lean/README.md)
+- [`src/New/UpperBound/Seesaw/`](../README.md)
 <!-- /frag:links -->
 
 <a id="frag-67e73c71"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8644d6abe795 noted=8644d6abe795 -->
@@ -65,10 +67,7 @@ import New.UpperBound.Seesaw.Sandwich
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-361cecaa"></a>

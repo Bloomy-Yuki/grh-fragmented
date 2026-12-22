@@ -47,7 +47,7 @@ content_hash: 5fcab9b64995
 ## 1 · `isReduced_of_isChartPresentation` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3f621f849de8 noted=3f621f849de8 -->

@@ -53,15 +53,15 @@ content_hash: 381c23a1c03b
 **Used by:**
 - [`IsSharp.petersson_lift_eq_integral`](../../RallisInner/SharpData.lean/11-IsSharp.petersson_lift_eq_integral.md#frag-0a45b5fa) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`realConv_eq_zero_of_lift_eq_zero`](../../RallisInner/SharpData.lean/12-realConv_eq_zero_of_lift_eq_zero.md#frag-7171c42d) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`hasSum_cosetTerm_of_eq_liftSeries`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/36-hasSum_cosetTerm_of_eq_liftSeries.md#frag-96e3f9e8) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`rallis_inner_product_cosetTerm`](../../RallisInner/SharpData.lean/14-rallis_inner_product_cosetTerm.md#frag-f2f1d5d4) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`hasSum_cosetTerm_of_eq_liftSeries`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/36-hasSum_cosetTerm_of_eq_liftSeries.md#frag-96e3f9e8) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 <!-- /frag:links -->
 
 <a id="frag-a11b8e57"></a>
 ## 1 · `hasSum_petersson_rallisSeries` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52c397348b5f noted=52c397348b5f -->

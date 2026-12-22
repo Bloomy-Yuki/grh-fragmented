@@ -46,16 +46,16 @@ content_hash: 82a21a03d66e
 - [`aeval_smul_X_schur`](15-aeval_smul_X_schur.md#frag-03267b62)
 
 **Used by:**
-- [`schurJet_jetSeries_eq_kernelForm`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/24-schurJet_jetSeries_eq_kernelForm.md#frag-2bd07a9a) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`theta_pairWeil_schurCoeffPoly`](18-theta_pairWeil_schurCoeffPoly.md#frag-5f5579d6)
 - [`smul_kernelForm_apply`](../../../../New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean/05-smul_kernelForm_apply.md#frag-dd9e4a1b) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`schurJet_jetSeries_eq_kernelForm`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/24-schurJet_jetSeries_eq_kernelForm.md#frag-2bd07a9a) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 <!-- /frag:links -->
 
 <a id="frag-cd16c545"></a>
 ## 1 · `schurJet_jetSeries_eq_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5494d56f286a noted=5494d56f286a -->

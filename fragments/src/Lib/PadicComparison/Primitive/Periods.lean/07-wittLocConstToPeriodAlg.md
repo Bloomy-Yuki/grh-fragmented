@@ -47,15 +47,15 @@ content_hash: fdb6997e4b69
 - [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`primitivePeriodMap_isBijective`](13-primitivePeriodMap_isBijective.md#frag-345cf9a7)
 - [`primitivePeriodMap`](09-wittToPeriodAlg-and-1-more.md#frag-3dba3cb7)
+- [`primitivePeriodMap_isBijective`](13-primitivePeriodMap_isBijective.md#frag-345cf9a7)
 <!-- /frag:links -->
 
 <a id="frag-8fbe32a2"></a>
 ## 1 · `wittLocConstToPeriodAlg` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=42741ad631b2 noted=42741ad631b2 -->

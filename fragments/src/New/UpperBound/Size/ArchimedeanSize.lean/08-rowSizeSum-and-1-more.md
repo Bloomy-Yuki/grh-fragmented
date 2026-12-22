@@ -46,9 +46,9 @@ content_hash: 80d9768b0943
 - [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610) · `src/New/UpperBound/Objects/Weights.lean`
 
 **Used by:**
-- [`weylNormSq_restrictedChain_le`](14-weylNormSq_restrictedChain_le.md#frag-0677f356)
-- [`sum_rowSizeSum_le`](12-sum_rowSizeSum_le.md#frag-24c385de)
 - [`sqrt_weylNormSq_jetMap_le`](09-sqrt_weylNormSq_jetMap_le.md#frag-9960bb78)
+- [`sum_rowSizeSum_le`](12-sum_rowSizeSum_le.md#frag-abb16a3f)
+- [`weylNormSq_restrictedChain_le`](14-weylNormSq_restrictedChain_le.md#frag-0677f356)
 - [`chainSize_sub_le`](13-chainSize_sub_le.md#frag-6a7a1ac4)
 <!-- /frag:links -->
 

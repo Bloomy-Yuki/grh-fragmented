@@ -55,7 +55,7 @@ content_hash: 65cf630c1c24
 ## 1 · `New.SiegelWeil.exists_lagrangian_equiv_col_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a810b8616562 noted=a810b8616562 -->

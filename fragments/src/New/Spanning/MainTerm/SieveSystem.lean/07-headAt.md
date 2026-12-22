@@ -45,7 +45,7 @@ content_hash: 5b2d9c9e92c1
 ## 1 · `headAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e04968eed81 noted=7e04968eed81 -->

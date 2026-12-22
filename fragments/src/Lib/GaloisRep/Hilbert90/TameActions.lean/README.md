@@ -40,7 +40,7 @@
 | 28 | [`IsTameAtLevel.exists_norm_of_finite`](28-IsTameAtLevel.exists_norm_of_finite.md) | lemma | 684–741 | — | — | ⬜ | *not described yet* |
 | 29 | [`IsTameAtLevel.exists_prod_range_pow_apply_eq`](29-IsTameAtLevel.exists_prod_range_pow_apply_eq.md) | lemma | 744–783 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MatrixPolynomials.lean](../../../General/LinearAlgebra/MatrixPolynomials.lean/README.md)
+**Uses files:** [`src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`](../../../General/LinearAlgebra/MatrixPolynomials.lean/README.md)
 
-**Used by files:** [UnitaryGroups.lean](../UnitaryGroups.lean/README.md) · [CosetRootChoice.lean](../../../LocalGL/Shintani/CosetRootChoice.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`](../UnitaryGroups.lean/README.md) · [`src/Lib/LocalGL/Shintani/CosetRootChoice.lean`](../../../LocalGL/Shintani/CosetRootChoice.lean/README.md)
 <!-- /frag:index -->

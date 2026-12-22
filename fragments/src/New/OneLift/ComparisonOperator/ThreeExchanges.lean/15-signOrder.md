@@ -43,18 +43,18 @@ content_hash: 35d4f1a436b5
 - [`card_rowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 
 **Used by:**
+- [`thirdExchangeKernel`](20-thirdExchangeKernel.md#frag-eaad09d7)
 - [`matchedPoly_constantRows`](24-matchedPoly_constantRows.md#frag-55827ce2)
 - [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-8a59476a)
-- [`stdClassSum_thirdExchangeKernel_eq_productDatum`](29-stdClassSum_thirdExchangeKernel_eq_productDatum.md#frag-e46fb787)
-- [`thirdExchangeKernel`](20-thirdExchangeKernel.md#frag-eaad09d7)
 - [`stdClassSum_thirdExchangeKernel_productDatum`](28-stdClassSum_thirdExchangeKernel_productDatum.md#frag-f51cc626)
+- [`stdClassSum_thirdExchangeKernel_eq_productDatum`](29-stdClassSum_thirdExchangeKernel_eq_productDatum.md#frag-e46fb787)
 <!-- /frag:links -->
 
 <a id="frag-ffc3bab6"></a>
 ## 1 · `signOrder` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=20264ca965a7 noted=20264ca965a7 -->

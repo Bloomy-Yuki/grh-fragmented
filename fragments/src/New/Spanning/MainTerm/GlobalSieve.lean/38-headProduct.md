@@ -39,19 +39,19 @@ content_hash: 4dfbfb95d572
 - [`padTuple`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-ed7f21dc) · `src/Lib/General/Measure/IntegralOperators.lean`
 
 **Used by:**
-- [`isIntegral_headProduct_and_norm_le`](46-isIntegral_headProduct_and_norm_le.md#frag-07bdfc39)
-- [`globalWeight_scaledHead`](45-globalWeight_scaledHead.md#frag-1c9c54a6)
-- [`headProduct_injective`](40-headProduct_injective.md#frag-6138cd0e)
 - [`headProduct_ne_zero`, `headProduct_mem_ratIntegralOff`](39-headProduct_ne_zero-and-1-more.md#frag-6214edeb)
-- [`sum_globalWeight_le`](48-sum_globalWeight_le.md#frag-a9efd7ce)
+- [`headProduct_injective`](40-headProduct_injective.md#frag-6138cd0e)
+- [`globalWeight_scaledHead`](45-globalWeight_scaledHead.md#frag-1c9c54a6)
+- [`isIntegral_headProduct_and_norm_le`](46-isIntegral_headProduct_and_norm_le.md#frag-07bdfc39)
 - [`globalWeight_scaledHead_le`](47-globalWeight_scaledHead_le.md#frag-baa5399d)
+- [`sum_globalWeight_le`](48-sum_globalWeight_le.md#frag-a9efd7ce)
 <!-- /frag:links -->
 
 <a id="frag-9ebe0044"></a>
 ## 1 · `headProduct` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a9cff58315f noted=3a9cff58315f -->

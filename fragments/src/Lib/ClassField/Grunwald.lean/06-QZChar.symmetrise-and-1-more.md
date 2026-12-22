@@ -47,35 +47,35 @@ content_hash: 54f31750ea88
 - [`artinMap`](../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21) · `src/Lib/ClassField/Local/ArtinMap.lean`
 
 **Used by:**
-- [`QZChar.stepField`](09-QZChar.stepField.md#frag-02e94216)
-- [`New.GaloisRep.exists_isStepOfLocalChar_inert`](../../GaloisRep/LocalGlobal/LabelCompatibility.lean/12-New.GaloisRep.exists_isStepOfLocalChar_inert.md#frag-089e5eb7) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
-- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-145e1124) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`exists_isQuadraticStep`](../../GaloisRep/Main/QuadraticStep.lean/19-exists_isQuadraticStep.md#frag-16e0a10b) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
-- [`New.GaloisRep.IsStepOfLocalChar`](23-New.GaloisRep.IsStepOfLocalChar.md#frag-1d6459b0)
 - [`New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040`](../Avatar/LocalGlobalCompatibility.lean/05-New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040.md#frag-1e7446d3) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
-- [`New.GaloisRep.IsGrunwaldChar`](25-New.GaloisRep.IsGrunwaldChar.md#frag-224c44c3)
-- [`exists_mul_mem_ker_symmetrise_inf_ker`](../../GaloisRep/Main/QuadraticStep.lean/15-exists_mul_mem_ker_symmetrise_inf_ker.md#frag-311e9c18) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
-- [`QZChar.not_dvd_differentIdeal_stepField`](13-QZChar.not_dvd_differentIdeal_stepField.md#frag-33a6d6d4)
-- [`isStep_stepField`](15-isStep_stepField.md#frag-42c9851a)
-- [`symmetrise_apply_eq_zero_iff`](../../GaloisRep/Main/QuadraticStep.lean/14-symmetrise_apply_eq_zero_iff.md#frag-51442c5c) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
-- [`QZChar.abelianLift_symmetrise`](08-QZChar.abelianLift_symmetrise.md#frag-52338933)
-- [`exists_isStep_hasQuadSubfield`](../../GaloisRep/Main/QuadraticStep.lean/20-exists_isStep_hasQuadSubfield.md#frag-5c66b6a8) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
-- [`QZChar.isOpen_stepKer`](../../GaloisRep/Main/OddRank.lean/03-QZChar.isOpen_stepKer-and-1-more.md#frag-7bf0412b) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`QZChar.stepKer`](../../GaloisRep/Main/OddRank.lean/02-QZChar.stepKer.md#frag-7fdfcf97) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`QZChar.symmetrise_val_apply`](07-QZChar.symmetrise_val_apply.md#frag-869aa5a0)
+- [`QZChar.abelianLift_symmetrise`](08-QZChar.abelianLift_symmetrise.md#frag-52338933)
+- [`QZChar.stepField`](09-QZChar.stepField.md#frag-02e94216)
+- [`instance : IsCMField (stepField χ)`](10-instance-IsCMField-stepField.md#frag-c3d47276)
+- [`QZChar.not_dvd_differentIdeal_stepField`](13-QZChar.not_dvd_differentIdeal_stepField.md#frag-33a6d6d4)
+- [`range_intTrace_stepField_eq_top`](14-range_intTrace_stepField_eq_top.md#frag-d98c6bd0)
+- [`isStep_stepField`](15-isStep_stepField.md#frag-54c0a896)
+- [`New.GaloisRep.IsStepOfLocalChar`](23-New.GaloisRep.IsStepOfLocalChar.md#frag-1d6459b0)
+- [`New.GaloisRep.IsGrunwaldChar`](25-New.GaloisRep.IsGrunwaldChar.md#frag-224c44c3)
+- [`New.GaloisRep.exists_isGrunwaldChar`](26-New.GaloisRep.exists_isGrunwaldChar.md#frag-f5de3bfc)
+- [`New.GaloisRep.exists_isStepOfLocalChar`](27-New.GaloisRep.exists_isStepOfLocalChar.md#frag-f19e2678)
+- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-145e1124) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`New.GaloisRep.exists_isStepOfLocalChar_inert`](../../GaloisRep/LocalGlobal/LabelCompatibility.lean/12-New.GaloisRep.exists_isStepOfLocalChar_inert.md#frag-d9cd078e) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`QZChar.stepKer`](../../GaloisRep/Main/OddRank.lean/02-QZChar.stepKer.md#frag-7fdfcf97) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`QZChar.isOpen_stepKer`](../../GaloisRep/Main/OddRank.lean/03-QZChar.isOpen_stepKer-and-1-more.md#frag-7bf0412b) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le`](../../GaloisRep/Main/OddRank.lean/13-New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le.md#frag-aff955a7) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`New.GaloisRep.sphericalCompat_of_odd`](../../GaloisRep/Main/OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-b1e52741) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`instance : IsCMField (stepField χ)`](10-instance-IsCMField-stepField.md#frag-c3d47276)
+- [`symmetrise_apply_eq_zero_iff`](../../GaloisRep/Main/QuadraticStep.lean/14-symmetrise_apply_eq_zero_iff.md#frag-51442c5c) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
+- [`exists_mul_mem_ker_symmetrise_inf_ker`](../../GaloisRep/Main/QuadraticStep.lean/15-exists_mul_mem_ker_symmetrise_inf_ker.md#frag-47be0032) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 - [`IsQuadraticStep`](../../GaloisRep/Main/QuadraticStep.lean/18-IsQuadraticStep.md#frag-c4d98b5a) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
-- [`range_intTrace_stepField_eq_top`](14-range_intTrace_stepField_eq_top.md#frag-d98c6bd0)
-- [`New.GaloisRep.exists_isStepOfLocalChar`](27-New.GaloisRep.exists_isStepOfLocalChar.md#frag-f19e2678)
-- [`New.GaloisRep.exists_isGrunwaldChar`](26-New.GaloisRep.exists_isGrunwaldChar.md#frag-f5de3bfc)
-- [`IsWeakBaseChange.descendsAt`](../../GaloisRep/Main/OddRank.lean/10-IsWeakBaseChange.descendsAt.md#frag-3c4acab1) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`IsWeakBaseChange.hasHeckePolyAt_of_decompGroup_le`](../../GaloisRep/Main/OddRank.lean/07-IsWeakBaseChange.hasHeckePolyAt_of_decompGroup_le.md#frag-44dad832) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`IsWeakBaseChange.isCompatibleAt_of_attached`](../../GaloisRep/Main/OddRank.lean/11-IsWeakBaseChange.isCompatibleAt_of_attached.md#frag-d71eb481) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`IsPlaceOver.isMatched_of_decompGroup_le`](../../GaloisRep/Main/OddRank.lean/06-IsPlaceOver.isMatched_of_decompGroup_le.md#frag-e602a04d) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`exists_isQuadraticStep`](../../GaloisRep/Main/QuadraticStep.lean/19-exists_isQuadraticStep.md#frag-16e0a10b) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
+- [`exists_isStep_hasQuadSubfield`](../../GaloisRep/Main/QuadraticStep.lean/20-exists_isStep_hasQuadSubfield.md#frag-5c66b6a8) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 - [`New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one`](../../GaloisRep/LocalGlobal/LabelCompatibility.lean/14-New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one.md#frag-f82f84b6) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`IsPlaceOver.isMatched_of_decompGroup_le`](../../GaloisRep/Main/OddRank.lean/06-IsPlaceOver.isMatched_of_decompGroup_le.md#frag-e602a04d) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`IsWeakBaseChange.hasHeckePolyAt_of_decompGroup_le`](../../GaloisRep/Main/OddRank.lean/07-IsWeakBaseChange.hasHeckePolyAt_of_decompGroup_le.md#frag-44dad832) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`IsWeakBaseChange.attached_comp_stepKerInclusion`](../../GaloisRep/Main/OddRank.lean/09-IsWeakBaseChange.attached_comp_stepKerInclusion.md#frag-f9f04315) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`IsWeakBaseChange.descendsAt`](../../GaloisRep/Main/OddRank.lean/10-IsWeakBaseChange.descendsAt.md#frag-3c4acab1) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`IsWeakBaseChange.isCompatibleAt_of_attached`](../../GaloisRep/Main/OddRank.lean/11-IsWeakBaseChange.isCompatibleAt_of_attached.md#frag-d71eb481) · `src/Lib/GaloisRep/Main/OddRank.lean`
 <!-- /frag:links -->
 
 <a id="frag-7c0d0ada"></a>

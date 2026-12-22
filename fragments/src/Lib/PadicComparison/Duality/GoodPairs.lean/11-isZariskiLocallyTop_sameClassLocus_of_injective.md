@@ -50,7 +50,7 @@ content_hash: 65b26dc2e554
 ## 1 · `isZariskiLocallyTop_sameClassLocus_of_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c7f474e1e20f noted=c7f474e1e20f -->

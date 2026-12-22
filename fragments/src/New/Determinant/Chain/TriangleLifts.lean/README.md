@@ -44,7 +44,7 @@
 | 32 | [Short theorems: `isEdgeFamily_triangleKernel`, `exists_isLeftPair`](32-isEdgeFamily_triangleKernel-and-1-more.md) | theorems | 689–704 | — | — | ⬜ | *not described yet* |
 | 33 | [`exists_isReversedPair`](33-exists_isReversedPair.md) | lemma | 707–720 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PathData.lean](../../AuxiliaryForms/PathData.lean/README.md) · [RemovingPlanes.lean](../../Exchange/RemovingPlanes.lean/README.md)
+**Uses files:** [`src/New/Determinant/AuxiliaryForms/PathData.lean`](../../AuxiliaryForms/PathData.lean/README.md) · [`src/New/Determinant/Exchange/RemovingPlanes.lean`](../../Exchange/RemovingPlanes.lean/README.md)
 
-**Used by files:** [ChainNorms.lean](../ChainNorms.lean/README.md)
+**Used by files:** [`src/New/Determinant/Chain/ChainNorms.lean`](../ChainNorms.lean/README.md)
 <!-- /frag:index -->

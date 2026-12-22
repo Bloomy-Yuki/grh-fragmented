@@ -46,7 +46,7 @@ content_hash: c0175a4c41fe
 ## 1 · `New.Rows.transvection_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5d7660721559 noted=5d7660721559 -->

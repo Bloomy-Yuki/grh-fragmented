@@ -50,7 +50,7 @@ content_hash: f20a7c97ccc9
 ## 1 · `fillingMatrix_mulVec_weylEval_int` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=774482b01b0a noted=774482b01b0a -->

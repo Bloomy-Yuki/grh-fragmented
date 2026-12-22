@@ -46,15 +46,15 @@ content_hash: 4669147868a1
 - [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`apply_invLastRows_eq_of_isPrimitiveMatrix`](../../../../New/Determinant/Exchange/MatchingPartners.lean/23-apply_invLastRows_eq_of_isPrimitiveMatrix.md#frag-0d3d1fc3) · `src/New/Determinant/Exchange/MatchingPartners.lean`
 - [`isPrimitiveMatrix_firstCols`](08-isPrimitiveMatrix_iff_mem_intGL-and-1-more.md#frag-64e08c12)
-- [`hasLeftInv_of_areMatched`](../../../../New/Determinant/Exchange/OneSquare.lean/05-hasLeftInv_of_areMatched.md#frag-7fa8451c) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`exists_linearMap_eq_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/20-exists_linearMap_eq_integral_modKernel.md#frag-c1fa40b6) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`mem_sameSectionPairs`](../../../../New/Determinant/Exchange/MatchingPartners.lean/26-mem_sameSectionPairs.md#frag-d3348442) · `src/New/Determinant/Exchange/MatchingPartners.lean`
 - [`exists_firstCols_eq_mul_of_invLastRows_eq`](../../../../New/Determinant/Chain/SquareLaw.lean/13-exists_firstCols_eq_mul_of_invLastRows_eq.md#frag-f88378d1) · `src/New/Determinant/Chain/SquareLaw.lean`
+- [`exists_linearMap_eq_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/20-exists_linearMap_eq_integral_modKernel.md#frag-c1fa40b6) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`apply_invLastRows_eq_of_isPrimitiveMatrix`](../../../../New/Determinant/Exchange/MatchingPartners.lean/23-apply_invLastRows_eq_of_isPrimitiveMatrix.md#frag-0d3d1fc3) · `src/New/Determinant/Exchange/MatchingPartners.lean`
+- [`mem_sameSectionPairs`](../../../../New/Determinant/Exchange/MatchingPartners.lean/26-mem_sameSectionPairs.md#frag-d3348442) · `src/New/Determinant/Exchange/MatchingPartners.lean`
+- [`hasLeftInv_of_areMatched`](../../../../New/Determinant/Exchange/OneSquare.lean/05-hasLeftInv_of_areMatched.md#frag-7fa8451c) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`exists_invLastRows_iff_transpose`](09-exists_invLastRows_iff_transpose.md#frag-348501a4)
-- [`hasLeftInv_transpose_of_areMatched`](../../../../New/Determinant/Exchange/OneSquare.lean/04-hasLeftInv_transpose_of_areMatched.md#frag-0ea25f16) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`stdRowDatum_mem`](../../../SiegelWeil/Tower/LineGaussSums.lean/11-stdRowDatum_mem.md#frag-fbd51339) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`hasLeftInv_transpose_of_areMatched`](../../../../New/Determinant/Exchange/OneSquare.lean/04-hasLeftInv_transpose_of_areMatched.md#frag-0ea25f16) · `src/New/Determinant/Exchange/OneSquare.lean`
 <!-- /frag:links -->
 
 <a id="frag-bb867c06"></a>

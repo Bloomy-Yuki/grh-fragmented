@@ -41,16 +41,16 @@ content_hash: 1aaabcd87a5d
 - [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7) · `src/New/Spanning/Frames/StandardLevel.lean`
 
 **Used by:**
-- [`integrable_fiberPairing_vectorOfLastEntry`](25-integrable_fiberPairing_vectorOfLastEntry.md#frag-38ea2ae4)
-- [`continuous_lastEntryDensity`](24-continuous_lastEntryDensity.md#frag-7dccfdde)
 - [`integral_lastEntryDensity`](23-integral_lastEntryDensity.md#frag-de5e708e)
+- [`continuous_lastEntryDensity`](24-continuous_lastEntryDensity.md#frag-7dccfdde)
+- [`integrable_fiberPairing_vectorOfLastEntry`](25-integrable_fiberPairing_vectorOfLastEntry.md#frag-38ea2ae4)
 <!-- /frag:links -->
 
 <a id="frag-ffb26b9b"></a>
 ## 1 · `two_le_card` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3b8a5787e4b8 noted=3b8a5787e4b8 -->

@@ -46,7 +46,7 @@ content_hash: f2787fe46200
 ## 1 · `continuousAt_unitOrOne` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3049b43cacb8 noted=3049b43cacb8 -->

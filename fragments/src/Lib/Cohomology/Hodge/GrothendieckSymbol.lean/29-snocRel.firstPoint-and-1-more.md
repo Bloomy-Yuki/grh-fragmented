@@ -43,8 +43,8 @@ content_hash: 049a62ce115a
 
 **Used by:**
 - [`snocRel.dropLast`](30-snocRel.dropLast.md#frag-8d8c1a6c)
-- [`snocRel.reindexWitness_comp_split`](32-snocRel.reindexWitness_comp_split.md#frag-0fb45353)
 - [`snocRel.split`](31-snocRel.split.md#frag-686ca244)
+- [`snocRel.reindexWitness_comp_split`](32-snocRel.reindexWitness_comp_split.md#frag-0fb45353)
 <!-- /frag:links -->
 
 <a id="frag-0a3ac2cd"></a>

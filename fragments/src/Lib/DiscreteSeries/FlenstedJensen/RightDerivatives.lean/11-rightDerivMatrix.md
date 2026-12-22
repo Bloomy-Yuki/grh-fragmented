@@ -45,15 +45,15 @@ content_hash: 7d0bbb29f143
 **Used by:**
 - [`rightDerivMatrix_apply_apply`](12-rightDerivMatrix_apply_apply.md#frag-44085d76)
 - [`restrictU_rightDerivMatrix_eq_zero`](13-restrictU_rightDerivMatrix_eq_zero.md#frag-a09b9de9)
-- [`rightDeriv_restrictU`](15-rightDeriv_restrictU-and-1-more.md#frag-bc5a004d)
 - [`rightDeriv`](14-rightDeriv.md#frag-ea69a1bf)
+- [`rightDeriv_restrictU`](15-rightDeriv_restrictU-and-1-more.md#frag-bc5a004d)
 <!-- /frag:links -->
 
 <a id="frag-06c1c098"></a>
 ## 1 · `rightDerivMatrix` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4e93194fbf1d noted=4e93194fbf1d -->

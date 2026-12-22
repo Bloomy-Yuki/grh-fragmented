@@ -46,20 +46,20 @@ content_hash: 872eb811bdb3
 - [`mem_proIwahori`](18-mem_proIwahori.md#frag-b147059e)
 
 **Used by:**
-- [`IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero`](../SortedExponents.lean/12-IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero.md#frag-0b06da3d) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`transvectionGL_apply_permGL_inv`](../QuadraticRelation.lean/06-transvectionGL_apply_permGL_inv.md#frag-5ed5c80e) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
-- [`IsExponent.quadratic_relation_stepTorus`](../SortedExponents.lean/11-IsExponent.quadratic_relation_stepTorus.md#frag-65d5dad3) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`exists_swap_conj_mem_proIwahori`](../QuadraticRelation.lean/09-exists_swap_conj_mem_proIwahori.md#frag-7e2f096b) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
 - [`quadratic_relation`](../QuadraticRelation.lean/11-quadratic_relation.md#frag-c57fbe9b) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
+- [`IsExponent.quadratic_relation_stepTorus`](../SortedExponents.lean/11-IsExponent.quadratic_relation_stepTorus.md#frag-65d5dad3) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero`](../SortedExponents.lean/12-IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero.md#frag-0b06da3d) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`IsExponent.exists_sorted`](../SortedExponents.lean/15-IsExponent.exists_sorted.md#frag-d8783dd4) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`IsExponent.apply_mulSingle_eq_or_apply_permGL_inv_eq_zero`](../SortedExponents.lean/13-IsExponent.apply_mulSingle_eq_or_apply_permGL_inv_eq_zero.md#frag-112c4824) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`exists_sorted_isIwahoriEigen_of_diagGL_smul`](../SortedExponents.lean/19-exists_sorted_isIwahoriEigen_of_diagGL_smul.md#frag-1df567ba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`eq_of_prod_ringHom_pow_apply_eq`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/06-eq_of_prod_ringHom_pow_apply_eq.md#frag-1a98cff0) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/09-mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm.md#frag-25447036) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`exists_row_reduction`](21-exists_row_reduction.md#frag-37613081)
-- [`isRegularHecke_of_strictlyDominantAt`](../../../Shimura/TraceFormula/TestFunction.lean/07-isRegularHecke_of_strictlyDominantAt.md#frag-5e17d446) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
-- [`exists_inv_mul_mul_map_eq_diagGL_mul`](40-exists_inv_mul_mul_map_eq_diagGL_mul.md#frag-91fd2672)
 - [`exists_iwasawa_bruhat`](22-exists_iwasawa_bruhat.md#frag-d64975ad)
+- [`exists_inv_mul_mul_map_eq_diagGL_mul`](40-exists_inv_mul_mul_map_eq_diagGL_mul.md#frag-91fd2672)
+- [`isRegularHecke_of_strictlyDominantAt`](../../../Shimura/TraceFormula/TestFunction.lean/07-isRegularHecke_of_strictlyDominantAt.md#frag-5e17d446) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-647892f7"></a>

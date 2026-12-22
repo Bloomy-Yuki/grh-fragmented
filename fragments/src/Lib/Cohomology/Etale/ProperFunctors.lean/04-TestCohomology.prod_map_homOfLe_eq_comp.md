@@ -49,7 +49,7 @@ content_hash: e02e4c2e0895
 ## 1 · `TestCohomology.prod_map_homOfLe_eq_comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db942898836a noted=db942898836a -->

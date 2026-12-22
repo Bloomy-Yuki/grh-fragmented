@@ -40,22 +40,22 @@ content_hash: 2f3ed36541bf
 
 **Used by:**
 - [`shortExact_boundaryFromCoker`](../BijectiveComparisons.lean/08-shortExact_boundaryFromCoker.md#frag-18618143) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`shortExact_extension`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/11-shortExact_extension.md#frag-19acfe12) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
-- [`modShortExact_of_isSMulRegular_of_isReductionMod`](../../../PadicComparison/Completion.lean/10-modShortExact_of_isSMulRegular_of_isReductionMod.md#frag-532380ed) · `src/Lib/PadicComparison/Completion.lean`
-- [`TimesBNat.shortExact_induced`](../../../PadicComparison/ToricTower.lean/06-TimesBNat.shortExact_induced.md#frag-55d2b9e5) · `src/Lib/PadicComparison/ToricTower.lean`
-- [`shortExact_nsmul_abCoker`](../../TorsionTheories.lean/39-shortExact_nsmul_abCoker.md#frag-6a465f92) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`abTensor_shortExact`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/06-abTensor_shortExact.md#frag-707c0faf) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
 - [`shortExact_triple`](../RelativeChains.lean/17-shortExact_triple.md#frag-8e016249) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`thickeningOver.shortExact_oneSubMu`](../../PointClass/ProjectiveNonvanishing.lean/05-thickeningOver.shortExact_oneSubMu.md#frag-9a02555d) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`eq_of_tensorPush_eq`](../../../PadicComparison/Descent/AlmostDescent.lean/14-eq_of_tensorPush_eq.md#frag-c6fd2fa8) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`shortExact_nsmul_abCoker`](../../TorsionTheories.lean/39-shortExact_nsmul_abCoker.md#frag-6a465f92) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`kerComplex_shortExact`](../../../General/Algebra/LongExactSequences.lean/28-kerComplex_shortExact.md#frag-dd8df129) · `src/Lib/General/Algebra/LongExactSequences.lean`
+- [`modShortExact_of_isSMulRegular_of_isReductionMod`](../../../PadicComparison/Completion.lean/10-modShortExact_of_isSMulRegular_of_isReductionMod.md#frag-532380ed) · `src/Lib/PadicComparison/Completion.lean`
+- [`eq_of_tensorPush_eq`](../../../PadicComparison/Descent/AlmostDescent.lean/14-eq_of_tensorPush_eq.md#frag-c6fd2fa8) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`abTensor_shortExact`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/06-abTensor_shortExact.md#frag-707c0faf) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
+- [`shortExact_extension`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/11-shortExact_extension.md#frag-19acfe12) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
+- [`TimesBNat.shortExact_induced`](../../../PadicComparison/ToricTower.lean/06-TimesBNat.shortExact_induced.md#frag-55d2b9e5) · `src/Lib/PadicComparison/ToricTower.lean`
 <!-- /frag:links -->
 
 <a id="frag-881f5032"></a>
 ## 1 · `shortExact_of_app` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9379f46bc0ba noted=9379f46bc0ba -->

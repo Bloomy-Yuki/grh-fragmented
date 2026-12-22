@@ -42,9 +42,9 @@ content_hash: 808f29a483a3
 - [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 
 **Used by:**
+- [`New.Selmer.LettersReadThick.hasCupExponent_of_le`](15-New.Selmer.LettersReadThick.hasCupExponent_of_le.md#frag-b8c8de5a)
 - [`New.Selmer.normLength_dualDefect_le_of_crystallineSizes`](19-New.Selmer.normLength_dualDefect_le_of_crystallineSizes.md#frag-0dfe9a6d)
 - [`New.Selmer.eventually_exists_lettersReadThick`](../CrystallineDefect.lean/09-New.Selmer.eventually_exists_lettersReadThick.md#frag-b6f4e7d7) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`New.Selmer.LettersReadThick.hasCupExponent_of_le`](15-New.Selmer.LettersReadThick.hasCupExponent_of_le.md#frag-b8c8de5a)
 - [`New.Selmer.normLength_dualDefect_le_of_isSummandClass`](../CrystallineDefect.lean/19-New.Selmer.normLength_dualDefect_le_of_isSummandClass.md#frag-d413603f) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 808f29a483a3
 ## 1 · `New.Selmer.LettersReadThick` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=59ed18d4d42b noted=59ed18d4d42b -->

@@ -54,15 +54,15 @@ content_hash: 9fe993da2550
 
 **Used by:**
 - [`modKernel_block_right`](14-modKernel_block_right.md#frag-26db230f)
-- [`modKernel_reindex`](25-modKernel_reindex.md#frag-7b950482)
 - [`modKernel_sum_left`](16-modKernel_sum_left.md#frag-e7018aad)
+- [`modKernel_reindex`](25-modKernel_reindex.md#frag-7b950482)
 <!-- /frag:links -->
 
 <a id="frag-3cd68723"></a>
 ## 1 · `boxProd_integrated_schrodingerOp_liftFn` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7c72c62acf92 noted=7c72c62acf92 -->

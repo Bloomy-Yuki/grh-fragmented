@@ -58,7 +58,7 @@ content_hash: a47cec2dda99
 ## 1 · `mem_cocycles_tiedSetting` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bd340af25991 noted=bd340af25991 -->

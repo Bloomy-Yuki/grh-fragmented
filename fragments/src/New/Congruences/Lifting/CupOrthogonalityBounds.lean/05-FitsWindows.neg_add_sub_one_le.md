@@ -45,7 +45,7 @@ content_hash: 04c0ed5c17ef
 ## 1 · `FitsWindows.neg_add_sub_one_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=433ea1c6dcb6 noted=433ea1c6dcb6 -->

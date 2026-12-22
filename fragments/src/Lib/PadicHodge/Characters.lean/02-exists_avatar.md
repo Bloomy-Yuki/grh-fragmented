@@ -47,8 +47,8 @@ content_hash: a54e2ae4d21d
 - [`artinMap_surjective`](../../ClassField/Global/NormTheorems.lean/03-artinMap_surjective.md#frag-7bffa3f0) · `src/Lib/ClassField/Global/NormTheorems.lean`
 
 **Used by:**
-- [`continuous_avatar`, `avatar_apply_of_artinMap_eq`](04-continuous_avatar-and-1-more.md#frag-12b8e2eb)
 - [`avatar`](03-avatar.md#frag-4f2d6ca8)
+- [`continuous_avatar`, `avatar_apply_of_artinMap_eq`](04-continuous_avatar-and-1-more.md#frag-12b8e2eb)
 <!-- /frag:links -->
 
 <a id="frag-73d78f11"></a>

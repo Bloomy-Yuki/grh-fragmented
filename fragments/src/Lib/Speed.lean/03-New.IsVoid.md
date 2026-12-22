@@ -45,7 +45,7 @@ content_hash: 4833534932be
 ## 1 · `New.IsVoid` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=44906856e21e noted=44906856e21e -->

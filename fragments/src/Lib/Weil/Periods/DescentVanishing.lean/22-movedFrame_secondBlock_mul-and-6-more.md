@@ -56,8 +56,8 @@ content_hash: 2a06f160738e
 - [`isVacuum_vacuumFn`](../../Construction/AdelicRepresentation.lean/06-weilMultiplier-and-3-more.md#frag-6a9ce06a) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
-- [`integral_blockEmb_eq_zero_of_descentsVanish`](39-integral_blockEmb_eq_zero_of_descentsVanish.md#frag-bde98316)
 - [`DescentsVanish.integral_frameChar_mul_blockPeriod_eq_zero`](35-DescentsVanish.integral_frameChar_mul_blockPeriod_eq_zero.md#frag-c3c5487a)
+- [`integral_blockEmb_eq_zero_of_descentsVanish`](39-integral_blockEmb_eq_zero_of_descentsVanish.md#frag-bde98316)
 - [`blockPeriod_eq_of_movedFrame_eq`](29-blockPeriod_eq_of_movedFrame_eq.md#frag-6ae292c3)
 - [`mem_map_Gamma_secondBlock`](30-mem_map_Gamma_secondBlock.md#frag-75f4921c)
 <!-- /frag:links -->

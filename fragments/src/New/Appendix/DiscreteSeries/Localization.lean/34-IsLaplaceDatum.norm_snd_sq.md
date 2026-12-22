@@ -50,7 +50,7 @@ content_hash: 3d5cb5fadff8
 ## 1 · `IsLaplaceDatum.norm_snd_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cc7b02dfc238 noted=cc7b02dfc238 -->

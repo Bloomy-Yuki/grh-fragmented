@@ -43,18 +43,18 @@ content_hash: 2c47197d8aac
 - [`_root_.New.Shape.openCell`, `invCorner`](02-invCorner-and-2-more.md#frag-17050a39)
 
 **Used by:**
-- [`New.RealPlace.norm_frameMatrix_le_of_isBoundedInCell`](../SobolevBound.lean/08-New.RealPlace.norm_frameMatrix_le_of_isBoundedInCell.md#frag-062d79e6) · `src/New/Spanning/Bessel/SobolevBound.lean`
+- [`mem_openCell_iff`, `oneSubNormSqInvCorner_pos`, `one_sub_invCorner_mul_mem_slitPlane`, `sqrt_eq_sqrt_oneSubNormSqInvCorner`](07-mem_openCell_iff-and-6-more.md#frag-686b0e25)
 - [`differentiableAt_sectionMatrix_uncurry`](08-differentiableAt_sectionMatrix_uncurry.md#frag-0c0152c4)
-- [`norm_inv_sqrt_one_sub_invCorner_mul_le`](12-norm_inv_sqrt_one_sub_invCorner_mul_le.md#frag-312005c9)
-- [`mem_openCell_iff`, `one_sub_invCorner_mul_mem_slitPlane`, `oneSubNormSqInvCorner_pos`, `sqrt_eq_sqrt_oneSubNormSqInvCorner`](07-mem_openCell_iff-and-6-more.md#frag-686b0e25)
-- [`IsBoundedInCell.isUnit_det_and_norm_inv_le`](17-IsBoundedInCell.isUnit_det_and_norm_inv_le.md#frag-873517d3)
-- [`sectionMatrix_isometry`](26-sectionMatrix_isometry.md#frag-a49b9034)
 - [`norm_sqrt_one_sub_invCorner_mul_le`](11-norm_sqrt_one_sub_invCorner_mul_le.md#frag-aee6b64d)
+- [`norm_inv_sqrt_one_sub_invCorner_mul_le`](12-norm_inv_sqrt_one_sub_invCorner_mul_le.md#frag-312005c9)
+- [`IsBoundedInCell.isUnit_det_and_norm_inv_le`](17-IsBoundedInCell.isUnit_det_and_norm_inv_le.md#frag-873517d3)
 - [`IsBoundedInCell.mul_oneSubNormSqInvCorner_le`](19-IsBoundedInCell.mul_oneSubNormSqInvCorner_le.md#frag-b3dc5d5d)
 - [`IsBoundedInCell.gramDiscReal_div_two_le`](21-IsBoundedInCell.gramDiscReal_div_two_le.md#frag-f6325ba0)
+- [`sectionMatrix_isometry`](26-sectionMatrix_isometry.md#frag-a49b9034)
+- [`New.RealPlace.norm_frameMatrix_le_of_isBoundedInCell`](../SobolevBound.lean/08-New.RealPlace.norm_frameMatrix_le_of_isBoundedInCell.md#frag-062d79e6) · `src/New/Spanning/Bessel/SobolevBound.lean`
 - [`differentiableAt_sectionMatrix`](09-differentiableAt_sectionMatrix-and-2-more.md#frag-2ee6790d)
-- [`norm_fderiv_sectionMatrix_le`](15-norm_fderiv_sectionMatrix_le.md#frag-3bdee4a6)
 - [`IsBoundedInCell.norm_sectionMatrix_le_pow`](14-IsBoundedInCell.norm_sectionMatrix_le_pow.md#frag-99786d2f)
+- [`norm_fderiv_sectionMatrix_le`](15-norm_fderiv_sectionMatrix_le.md#frag-3bdee4a6)
 <!-- /frag:links -->
 
 <a id="frag-9e22e8bd"></a>

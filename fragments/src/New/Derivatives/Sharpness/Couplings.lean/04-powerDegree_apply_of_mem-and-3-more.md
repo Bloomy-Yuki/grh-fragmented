@@ -43,8 +43,8 @@ content_hash: be4e70a9fc1e
 - [`powerDegree`, `partnerDegree`](03-powerDegree-and-1-more.md#frag-7f84ca23)
 
 **Used by:**
-- [`powerDegree_add_partnerDegree_le_of_k_lt`](../Cases.lean/25-powerDegree_add_partnerDegree_le_of_k_lt.md#frag-664c34cb) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`powerDegree_add_partnerDegree_le_of_isNearPair`](../Cases.lean/23-powerDegree_add_partnerDegree_le_of_isNearPair.md#frag-9dcfb550) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`powerDegree_add_partnerDegree_le_of_k_lt`](../Cases.lean/25-powerDegree_add_partnerDegree_le_of_k_lt.md#frag-664c34cb) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`leastValLE_six_of_isCouplingFamily`](28-leastValLE_six_of_isCouplingFamily.md#frag-00d7c6a0)
 <!-- /frag:links -->
 

@@ -53,7 +53,7 @@ content_hash: 751116e96cc5
 ## 1 · `IsExponent.apply_mulSingle_eq_or_apply_permGL_inv_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aaa43d912ca3 noted=aaa43d912ca3 -->

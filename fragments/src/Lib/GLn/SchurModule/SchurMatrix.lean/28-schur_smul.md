@@ -41,18 +41,18 @@ content_hash: 599d2100691e
 - [`schur_mul_left`](24-schur_mul_left.md#frag-9bb84340)
 
 **Used by:**
+- [`exists_equiv_schur_one_row_eq_symPowMatrix`](41-exists_equiv_schur_one_row_eq_symPowMatrix.md#frag-8202d604)
+- [`New.apply_mul_scalarFin_divStar_principalIdele`](../../../GaloisRep/Main/AttachedRepresentations.lean/17-New.apply_mul_scalarFin_divStar_principalIdele.md#frag-720299b0) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
+- [`New.Variety.weylRep_of_scalar`](../../../Shimura/Transfer/WeightOccurs.lean/13-New.Variety.weylRep_of_scalar.md#frag-3c15f557) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`aeval_smul_X_schur`](../../../Weil/CompactLift/ThetaKernelDefs.lean/15-aeval_smul_X_schur.md#frag-03267b62) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`aeval_smul_X_stackedDetProdCoords`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/29-aeval_smul_X_stackedDetProdCoords.md#frag-1015497e) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`New.Variety.weylRep_of_scalar`](../../../Shimura/Transfer/WeightOccurs.lean/13-New.Variety.weylRep_of_scalar.md#frag-3c15f557) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
-- [`New.apply_mul_scalarFin_divStar_principalIdele`](../../../GaloisRep/Main/AttachedRepresentations.lean/17-New.apply_mul_scalarFin_divStar_principalIdele.md#frag-720299b0) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
-- [`exists_equiv_schur_one_row_eq_symPowMatrix`](41-exists_equiv_schur_one_row_eq_symPowMatrix.md#frag-8202d604)
 <!-- /frag:links -->
 
 <a id="frag-f2811d9e"></a>
 ## 1 · `schur_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4e30a0959c2d noted=4e30a0959c2d -->

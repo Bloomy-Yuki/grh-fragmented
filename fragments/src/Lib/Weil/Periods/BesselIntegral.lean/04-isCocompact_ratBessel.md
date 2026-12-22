@@ -60,14 +60,14 @@ content_hash: e7dd8a638a7e
 - [`mem_agreeWithOneOn`](../../../General/Groups/BesselGroups.lean/12-mem_agreeWithOneOn.md#frag-a970832d) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`isMulRightInvariant_haar_comap_Gamma`](10-isMulRightInvariant_haar_comap_Gamma.md#frag-4a45e866)
-- [`exists_tsum_enorm_classTerm_le`](../Unfolding.lean/11-exists_tsum_enorm_classTerm_le.md#frag-63d7f523) · `src/Lib/Weil/Periods/Unfolding.lean`
-- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`IsEquivariant.integrable_mul`](../../../../New/UpperBound/Objects/PoincareMap.lean/10-IsEquivariant.integrable_mul.md#frag-80ed754f) · `src/New/UpperBound/Objects/PoincareMap.lean`
-- [`exists_integral_poincareSeries_eq_period`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-ab918dda) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`continuous_unfoldStep`](../ConstantTerm.lean/35-continuous_unfoldStep.md#frag-d8e89edd) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`isFiniteMeasure_besselMeasure`](06-besselMeasure-and-3-more.md#frag-dfbb94ac)
+- [`isMulRightInvariant_haar_comap_Gamma`](10-isMulRightInvariant_haar_comap_Gamma.md#frag-4a45e866)
 - [`integral_besselMeasure_eq_of_mean`](12-integral_besselMeasure_eq_of_mean.md#frag-e1625916)
+- [`continuous_unfoldStep`](../ConstantTerm.lean/35-continuous_unfoldStep.md#frag-d8e89edd) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`exists_tsum_enorm_classTerm_le`](../Unfolding.lean/11-exists_tsum_enorm_classTerm_le.md#frag-63d7f523) · `src/Lib/Weil/Periods/Unfolding.lean`
+- [`exists_integral_poincareSeries_eq_period`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-ab918dda) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`IsEquivariant.integrable_mul`](../../../../New/UpperBound/Objects/PoincareMap.lean/10-IsEquivariant.integrable_mul.md#frag-80ed754f) · `src/New/UpperBound/Objects/PoincareMap.lean`
+- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-ec27ace5"></a>

@@ -52,15 +52,15 @@ content_hash: 0d4574578e86
 - [`algFormCoeff`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 
 **Used by:**
-- [`descentPairing_translatedBlockFn_eq_zero`](70-descentPairing_translatedBlockFn_eq_zero.md#frag-50e10f59)
 - [`descentPairing_translate`](66-descentPairing_translate.md#frag-ec352c43)
+- [`descentPairing_translatedBlockFn_eq_zero`](70-descentPairing_translatedBlockFn_eq_zero.md#frag-50e10f59)
 <!-- /frag:links -->
 
 <a id="frag-dc7d470a"></a>
 ## 1 · `descentPairing_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ef6a50acf6ce noted=ef6a50acf6ce -->

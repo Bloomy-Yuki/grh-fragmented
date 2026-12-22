@@ -51,7 +51,7 @@ content_hash: 59d3a98e4d04
 ## 1 · `IsFixedPair.ratConj_reflection_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=63df8ad737dc noted=63df8ad737dc -->

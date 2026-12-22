@@ -39,17 +39,17 @@ content_hash: f7fcddce49aa
 
 **Used by:**
 - [`unitriangularEquiv`](06-unitriangularEquiv.md#frag-36d8402b)
-- [`card_unitriangular`, `unitriangularEquiv_symm_apply_of_lt`](07-unitriangularEquiv_symm_apply_of_lt-and-1-more.md#frag-6197675c)
-- [`card_freeEntry_besselIndex`](18-card_freeEntry_besselIndex.md#frag-8df3567e)
-- [`card_freeEntry_level`](09-card_freeEntry_level.md#frag-dc3e9213)
+- [`unitriangularEquiv_symm_apply_of_lt`, `card_unitriangular`](07-unitriangularEquiv_symm_apply_of_lt-and-1-more.md#frag-963b399f)
 - [`exists_unitriangular_map_eq`](08-exists_unitriangular_map_eq.md#frag-eb0ff164)
+- [`card_freeEntry_level`](09-card_freeEntry_level.md#frag-dc3e9213)
+- [`card_freeEntry_besselIndex`](18-card_freeEntry_besselIndex.md#frag-d7be9898)
 <!-- /frag:links -->
 
 <a id="frag-2b2e7612"></a>
 ## 1 · `FreeEntry` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c7c76a2df50f noted=c7c76a2df50f -->

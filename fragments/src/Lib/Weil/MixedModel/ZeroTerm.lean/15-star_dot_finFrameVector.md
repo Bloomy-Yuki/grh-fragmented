@@ -51,7 +51,7 @@ content_hash: ea9cf322bfbe
 ## 1 · `star_dot_finFrameVector` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1f1f59b45ac6 noted=1f1f59b45ac6 -->

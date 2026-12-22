@@ -51,76 +51,76 @@ content_hash: 9929f8e052c3
 - [`U_one_mem_unitaryGroup`](../../../General/Groups/CongruenceSubgroups.lean/32-U_one_mem_unitaryGroup.md#frag-0de8ce34) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`eventually_exists_isCircleFactorization`](../HighestVectorExtension.lean/27-eventually_exists_isCircleFactorization.md#frag-08100cdb) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
-- [`exists_conj_diagTorusK`](../../Character/WeylCharacterFormula.lean/40-exists_conj_diagTorusK.md#frag-133d4326) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`exists_eq_signBlocks`](../../FlenstedJensen/FlagDensities.lean/29-exists_eq_signBlocks.md#frag-179fcd2b) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`IsInCornerBlock.mul_mul`](../ModelFunction.lean/11-IsInCornerBlock.mul_mul.md#frag-2111159a) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
-- [`fderiv_eq_of_borel_equivariant`](../../FlenstedJensen/CasimirEigenfunction.lean/04-fderiv_eq_of_borel_equivariant.md#frag-23ed1583) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`prod_weightMinors_toSquareBlock`](../../Character/WeylCharacterFormula.lean/31-prod_weightMinors_toSquareBlock.md#frag-3974fc6e) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`IsKDominant.weightMinors_mul_borel`](17-IsKDominant.weightMinors_mul_borel.md#frag-42572cf3)
-- [`exp_lowerLiePart_zero_mem_blockDiagAlg`](../HighestVectorExtension.lean/19-exp_lowerLiePart_zero_mem_blockDiagAlg.md#frag-4798b6c7) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
-- [`mem_blockDiagAlg_of_sub_one_eq_inclMatrix`](../../../../New/Appendix/DiscreteSeries/Localization.lean/22-mem_blockDiagAlg_of_sub_one_eq_inclMatrix.md#frag-4afa6fb0) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`IsCircleFactorization`](../HighestVectorExtension.lean/24-IsCircleFactorization.md#frag-58774947) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
-- [`HCParam.IsKHighest.apply_triangular`](../HighestVectorExtension.lean/16-HCParam.IsKHighest.apply_triangular.md#frag-5ebf74ce) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
-- [`IsKDominant.weightMinors_oppBorel_mul`](18-IsKDominant.weightMinors_oppBorel_mul.md#frag-63eddbb3)
-- [`vacuumFn_mulVec_of_mem_maxCompact`](../../../Weil/DualPair/WeilAction.lean/24-vacuumFn_mulVec_of_mem_maxCompact.md#frag-7a11123a) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`mean_coefficient_lowering`](../../Character/MultiplicityOrbitalIntegral.lean/04-mean_coefficient_lowering.md#frag-7a378e5b) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`blockDiagPart_of_mem`](11-blockDiagPart_of_mem.md#frag-8083f1be)
-- [`exp_neg_lowerMask_mem_blockDiagAlg`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/07-exp_neg_lowerMask_apply_of_le-and-3-more.md#frag-8f988125) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`posBlockEmb_mem_blockDiagAlg`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/03-coe_inv_posBlockEmb-and-1-more.md#frag-908dafc2) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`fderiv_eq_on_blockDiagAlg`](07-fderiv_eq_on_blockDiagAlg.md#frag-91f2c212)
-- [`signBlocks_mem_blockDiagAlg`](../../FlenstedJensen/FlagDensities.lean/26-signBlocks_mem_blockDiagAlg-and-2-more.md#frag-9633902d) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`exists_maxCompactU_of_blocks`](../../Character/WeylCharacterFormula.lean/29-exists_maxCompactU_of_blocks.md#frag-970eec1f) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`weilMultiplier_mul_of_mem_maxCompact`](../../../Weil/DualPair/WeilAction.lean/25-weilMultiplier_mul_of_mem_maxCompact.md#frag-9ab6db03) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`eventually_exists_eq_lower_mul_borel`](../ModelFunction.lean/15-eventually_exists_eq_lower_mul_borel.md#frag-9b6ea62d) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
-- [`exists_borel_chart`](../HighestVectorExtension.lean/06-exists_borel_chart.md#frag-9f3fa9ba) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
-- [`realPairWeil_polyVector`](../../../Weil/DualPair/WeilAction.lean/29-realPairWeil_polyVector.md#frag-a0e2d909) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`kTypeChar_diagTorusK_eq_trace_schur`](../../Character/WeylCharacterFormula.lean/32-kTypeChar_diagTorusK_eq_trace_schur.md#frag-a6012c8a) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`norm_trace_conj_coordProj_mul_sub_le`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/15-norm_trace_conj_coordProj_mul_sub_le.md#frag-ab0210bd) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`Fock.realMultiplier_of_mem_blockDiagAlg`](../../../Weil/DualPair/WeilAction.lean/22-Fock.realMultiplier_of_mem_blockDiagAlg.md#frag-b266e091) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`Fock.realWeil_polyVector_of_mem_blockDiagAlg`](../../../Weil/DualPair/WeilAction.lean/27-Fock.realWeil_polyVector_of_mem_blockDiagAlg.md#frag-c615c253) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`exists_entry_large_outside_orbit`](../../Character/OpenOrbitIntegral.lean/18-exists_entry_large_outside_orbit.md#frag-cb2d86ac) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`IsBorelMatrix.of_mem_blockDiagAlg`](../ModelFunction.lean/14-IsBorelMatrix.of_mem_blockDiagAlg.md#frag-db6004f1) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
-- [`kronecker_mem_blockDiagAlg`](../../../Weil/DualPair/WeilAction.lean/28-kronecker_mem_blockDiagAlg.md#frag-e58622dd) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`realPairWeil_tateVector`](../../../SiegelWeil/Tower/TestVector.lean/18-realPairWeil_tateVector.md#frag-e60681dc) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`exists_maxCompactU_of_blocks`](../../Character/WeylCharacterFormula.lean/29-exists_maxCompactU_of_blocks.md#frag-970eec1f) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`prod_weightMinors_toSquareBlock`](../../Character/WeylCharacterFormula.lean/31-prod_weightMinors_toSquareBlock.md#frag-3974fc6e) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`kTypeChar_diagTorusK_eq_trace_schur`](../../Character/WeylCharacterFormula.lean/32-kTypeChar_diagTorusK_eq_trace_schur.md#frag-a6012c8a) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`exists_conj_diagTorusK`](../../Character/WeylCharacterFormula.lean/40-exists_conj_diagTorusK.md#frag-133d4326) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`fderiv_eq_of_borel_equivariant`](../../FlenstedJensen/CasimirEigenfunction.lean/04-fderiv_eq_of_borel_equivariant.md#frag-23ed1583) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`DiscreteSeries.conjTranspose_mem_blockDiagAlg`](../../FlenstedJensen/CasimirEigenfunction.lean/11-DiscreteSeries.conjTranspose_mem_blockDiagAlg-and-1-more.md#frag-ead9bbba) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`signBlocks_mem_blockDiagAlg`](../../FlenstedJensen/FlagDensities.lean/26-signBlocks_mem_blockDiagAlg-and-2-more.md#frag-9633902d) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`exists_eq_signBlocks`](../../FlenstedJensen/FlagDensities.lean/29-exists_eq_signBlocks.md#frag-179fcd2b) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`exists_borel_chart`](../HighestVectorExtension.lean/06-exists_borel_chart.md#frag-9f3fa9ba) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`HCParam.IsKHighest.apply_triangular`](../HighestVectorExtension.lean/16-HCParam.IsKHighest.apply_triangular.md#frag-5ebf74ce) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`exp_lowerLiePart_zero_mem_blockDiagAlg`](../HighestVectorExtension.lean/19-exp_lowerLiePart_zero_mem_blockDiagAlg.md#frag-4798b6c7) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 - [`HCParam.IsKHighest.apply_lowerLiePart_zero`](../HighestVectorExtension.lean/20-HCParam.IsKHighest.apply_lowerLiePart_zero.md#frag-ef8310f8) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`IsCircleFactorization`](../HighestVectorExtension.lean/24-IsCircleFactorization.md#frag-58774947) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`eventually_exists_isCircleFactorization`](../HighestVectorExtension.lean/27-eventually_exists_isCircleFactorization.md#frag-08100cdb) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`fderiv_eq_on_blockDiagAlg`](07-fderiv_eq_on_blockDiagAlg.md#frag-91f2c212)
+- [`blockDiagPart_of_mem`](11-blockDiagPart_of_mem.md#frag-8083f1be)
+- [`IsKDominant.weightMinors_mul_borel`](17-IsKDominant.weightMinors_mul_borel.md#frag-42572cf3)
+- [`IsKDominant.weightMinors_oppBorel_mul`](18-IsKDominant.weightMinors_oppBorel_mul.md#frag-63eddbb3)
+- [`IsInCornerBlock.mul_mul`](../ModelFunction.lean/11-IsInCornerBlock.mul_mul.md#frag-2111159a) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
+- [`IsBorelMatrix.of_mem_blockDiagAlg`](../ModelFunction.lean/14-IsBorelMatrix.of_mem_blockDiagAlg.md#frag-db6004f1) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
+- [`eventually_exists_eq_lower_mul_borel`](../ModelFunction.lean/15-eventually_exists_eq_lower_mul_borel.md#frag-9b6ea62d) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 - [`eventually_flenstedJensen_eq_holMinors_of_mem_blockDiagAlg`](../ModelFunction.lean/23-eventually_flenstedJensen_eq_holMinors_of_mem_blockDiagAlg.md#frag-f1bcafe5) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
+- [`realPairWeil_tateVector`](../../../SiegelWeil/Tower/TestVector.lean/18-realPairWeil_tateVector.md#frag-e60681dc) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`det_eq_prod_principalMinor`](../../../Weil/DualPair/WeilAction.lean/21-det_eq_prod_principalMinor.md#frag-fbb2ae66) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`Fock.realMultiplier_of_mem_blockDiagAlg`](../../../Weil/DualPair/WeilAction.lean/22-Fock.realMultiplier_of_mem_blockDiagAlg.md#frag-b266e091) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`vacuumFn_mulVec_of_mem_maxCompact`](../../../Weil/DualPair/WeilAction.lean/24-vacuumFn_mulVec_of_mem_maxCompact.md#frag-7a11123a) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`weilMultiplier_mul_of_mem_maxCompact`](../../../Weil/DualPair/WeilAction.lean/25-weilMultiplier_mul_of_mem_maxCompact.md#frag-9ab6db03) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`Fock.realWeil_polyVector_of_mem_blockDiagAlg`](../../../Weil/DualPair/WeilAction.lean/27-Fock.realWeil_polyVector_of_mem_blockDiagAlg.md#frag-c615c253) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`kronecker_mem_blockDiagAlg`](../../../Weil/DualPair/WeilAction.lean/28-kronecker_mem_blockDiagAlg.md#frag-e58622dd) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`realPairWeil_polyVector`](../../../Weil/DualPair/WeilAction.lean/29-realPairWeil_polyVector.md#frag-a0e2d909) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`mem_blockDiagAlg_of_sub_one_eq_inclMatrix`](../../../../New/Appendix/DiscreteSeries/Localization.lean/22-mem_blockDiagAlg_of_sub_one_eq_inclMatrix.md#frag-4afa6fb0) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`exp_neg_lowerMask_mem_blockDiagAlg`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/07-exp_neg_lowerMask_apply_of_le-and-3-more.md#frag-8f988125) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
+- [`norm_trace_conj_coordProj_mul_sub_le`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/15-norm_trace_conj_coordProj_mul_sub_le.md#frag-ab0210bd) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
+- [`posBlockEmb_mem_blockDiagAlg`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/03-coe_inv_posBlockEmb-and-1-more.md#frag-908dafc2) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`eventually_exists_eq_corner_mul_mul_corner`](../ModelFunction.lean/16-eventually_exists_eq_corner_mul_mul_corner.md#frag-5fde0b5c) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 - [`IsKDominant.weightMinors_mul_mul_of_isBorelMatrix`](../ModelFunction.lean/17-IsKDominant.weightMinors_mul_mul_of_isBorelMatrix.md#frag-d4ec49a5) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 - [`USign.eq_of_analyticAt_of_eventually_eq`](../ModelFunction.lean/20-USign.eq_of_analyticAt_of_eventually_eq.md#frag-fd0c5f7c) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
-- [`casimir_dsCoeffSmooth`](../../FlenstedJensen/CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-64b20e12) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`dsCoeff_eq_flenstedJensen`](../../FlenstedJensen/CasimirEigenfunction.lean/18-dsCoeff_eq_flenstedJensen.md#frag-adce149a) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`splitCoeff_eq_dsCoeff`](../../FlenstedJensen/CasimirEigenfunction.lean/26-splitCoeff_eq_dsCoeff.md#frag-67c32407) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`casimir_dsCoeffSmooth`](../../FlenstedJensen/CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-64b20e12) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`New.eventually_integral_conj_weightMinors_mul_dsCoeff`](../../FlenstedJensen/PsiKTypes.lean/17-New.eventually_integral_conj_weightMinors_mul_dsCoeff.md#frag-78ea3ce5) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`HCParam.IsKHighest.isHolOfWeight_coeffMap`](../HighestVectorExtension.lean/23-HCParam.IsKHighest.isHolOfWeight_coeffMap.md#frag-aaab03d3) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
-- [`dsCoeff_eq_flenstedJensen`](../../FlenstedJensen/CasimirEigenfunction.lean/18-dsCoeff_eq_flenstedJensen.md#frag-adce149a) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`sq_le_norm_det_blockDiagPart`](../../FlenstedJensen/SquareIntegrability.lean/06-sq_le_norm_det_blockDiagPart.md#frag-266c8eaa) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`sign_mul_orbital_eq_integral_weightMinors_div`](../../Character/OpenOrbitIntegral.lean/10-sign_mul_orbital_eq_integral_weightMinors_div.md#frag-48065dd3) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`IsBorelMatrix.exists_eq_diagonal_exp`](../HighestVectorExtension.lean/15-IsBorelMatrix.exists_eq_diagonal_exp.md#frag-6d46556a) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
-- [`norm_det_blockDiagPart_pow_le`](../../FlenstedJensen/SquareIntegrability.lean/09-norm_det_blockDiagPart_pow_le.md#frag-6f38fb8b) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`New.isAccretive_blockDiagPart_inv_mul`](../../../General/LinearAlgebra/PolarDecomposition.lean/10-New.isAccretive_blockDiagPart_inv_mul.md#frag-881f0fe0) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
-- [`abs_det_logDerivU_unitary_factor`](../../FlenstedJensen/FlagDensities.lean/14-abs_det_logDerivU_unitary_factor.md#frag-9b6aff3c) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
 - [`exists_norm_offOrbitIntegral_le`](../../Character/OpenOrbitIntegral.lean/19-exists_norm_offOrbitIntegral_le.md#frag-a956e3eb) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`abs_det_logDerivU_unitary_factor`](../../FlenstedJensen/FlagDensities.lean/14-abs_det_logDerivU_unitary_factor.md#frag-9b6aff3c) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`sq_le_norm_det_blockDiagPart`](../../FlenstedJensen/SquareIntegrability.lean/06-sq_le_norm_det_blockDiagPart.md#frag-266c8eaa) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`norm_det_blockDiagPart_pow_le`](../../FlenstedJensen/SquareIntegrability.lean/09-norm_det_blockDiagPart_pow_le.md#frag-6f38fb8b) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`IsBorelMatrix.exists_eq_diagonal_exp`](../HighestVectorExtension.lean/15-IsBorelMatrix.exists_eq_diagonal_exp.md#frag-6d46556a) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 - [`New.exists_polar`](../../../General/LinearAlgebra/PolarDecomposition.lean/05-New.exists_polar.md#frag-b6626102) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
+- [`New.isAccretive_blockDiagPart_inv_mul`](../../../General/LinearAlgebra/PolarDecomposition.lean/10-New.isAccretive_blockDiagPart_inv_mul.md#frag-881f0fe0) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 - [`two_mul_re_sub_one_apply`](../../../../New/Appendix/DiscreteSeries/Localization.lean/03-two_mul_re_sub_one_apply.md#frag-c6e04b74) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`dsCoeff_neg`](../../FlenstedJensen/PsiKTypes.lean/08-dsCoeff_neg.md#frag-0790ac3d) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`New.Orbital.integrable_mul_dsCoeff_conj`](../../Character/MultiplicityOrbitalIntegral.lean/10-New.Orbital.integrable_mul_dsCoeff_conj.md#frag-339b9584) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`dsCoeff_polar`](../../FlenstedJensen/PsiKTypes.lean/06-dsCoeff_polar.md#frag-3da6f764) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`flenstedJensen_eq_splittingIntegral`](../../FlenstedJensen/CasimirEigenfunction.lean/10-flenstedJensen_eq_splittingIntegral.md#frag-3e0dbdc4) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`New.eventually_forall_accretive_circleFactorization`](../../FlenstedJensen/PsiKTypes.lean/15-New.eventually_forall_accretive_circleFactorization.md#frag-5b1911f0) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`IsInCornerBlock.conj_sub_one`](../ModelFunction.lean/12-IsInCornerBlock.conj_sub_one.md#frag-62048dfe) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
-- [`exists_smear_dsCoeffSmooth_eq`](../../FlenstedJensen/SquareIntegrability.lean/17-exists_smear_dsCoeffSmooth_eq.md#frag-74eb383a) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`dsCoeff_of_mem_blockDiagAlg`](../../FlenstedJensen/PsiKTypes.lean/09-dsCoeff_of_mem_blockDiagAlg.md#frag-7902bde6) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`dsCoeff_inv`](../../FlenstedJensen/PsiKTypes.lean/07-dsCoeff_inv.md#frag-90988ca1) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`flenstedJensen_corner_mul_mul_corner`](../ModelFunction.lean/22-flenstedJensen_corner_mul_mul_corner.md#frag-b3d69858) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 - [`kTypeNormSq_mul_kTypeChar_eq_integral`](../../Character/OpenOrbitIntegral.lean/12-kTypeNormSq_mul_kTypeChar_eq_integral.md#frag-b6313843) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`flenstedJensen_eq_splittingIntegral`](../../FlenstedJensen/CasimirEigenfunction.lean/10-flenstedJensen_eq_splittingIntegral.md#frag-3e0dbdc4) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`flenstedJensen_eq_integral_of_eq_mul_mul_conjTranspose`](../../FlenstedJensen/CasimirEigenfunction.lean/19-flenstedJensen_eq_integral_of_eq_mul_mul_conjTranspose.md#frag-c2e0fae5) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`New.Exchange.realPairWeil_rotation_polyVector`](../../../../New/Determinant/Exchange/NegativeIndices.lean/06-New.Exchange.realPairWeil_rotation_polyVector.md#frag-d2031036) · `src/New/Determinant/Exchange/NegativeIndices.lean`
-- [`dsCoeff_one`](../../FlenstedJensen/PsiKTypes.lean/05-dsCoeff_one.md#frag-def9e736) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`signBlocksHom_surjective`](../../FlenstedJensen/FlagDensities.lean/33-signBlocksHom_surjective.md#frag-ee334cc9) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`dsCoeff_one`](../../FlenstedJensen/PsiKTypes.lean/05-dsCoeff_one.md#frag-def9e736) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`dsCoeff_polar`](../../FlenstedJensen/PsiKTypes.lean/06-dsCoeff_polar.md#frag-3da6f764) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`dsCoeff_inv`](../../FlenstedJensen/PsiKTypes.lean/07-dsCoeff_inv.md#frag-90988ca1) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`dsCoeff_neg`](../../FlenstedJensen/PsiKTypes.lean/08-dsCoeff_neg.md#frag-0790ac3d) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`dsCoeff_of_mem_blockDiagAlg`](../../FlenstedJensen/PsiKTypes.lean/09-dsCoeff_of_mem_blockDiagAlg.md#frag-7902bde6) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`New.eventually_forall_accretive_circleFactorization`](../../FlenstedJensen/PsiKTypes.lean/15-New.eventually_forall_accretive_circleFactorization.md#frag-5b1911f0) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`norm_dsCoeff_sq_mul_det_pow_le_one`](../../FlenstedJensen/SquareIntegrability.lean/10-norm_dsCoeff_sq_mul_det_pow_le_one.md#frag-eeb44754) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`exists_smear_dsCoeffSmooth_eq`](../../FlenstedJensen/SquareIntegrability.lean/17-exists_smear_dsCoeffSmooth_eq.md#frag-74eb383a) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`IsInCornerBlock.conj_sub_one`](../ModelFunction.lean/12-IsInCornerBlock.conj_sub_one.md#frag-62048dfe) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
+- [`flenstedJensen_corner_mul_mul_corner`](../ModelFunction.lean/22-flenstedJensen_corner_mul_mul_corner.md#frag-b3d69858) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 - [`re_integratedRep_dsKernel_pos`](../../Rigidity/KernelFixes.lean/14-re_integratedRep_dsKernel_pos.md#frag-f163ee5c) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`New.Exchange.realPairWeil_rotation_polyVector`](../../../../New/Determinant/Exchange/NegativeIndices.lean/06-New.Exchange.realPairWeil_rotation_polyVector.md#frag-d2031036) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 <!-- /frag:links -->
 
 <a id="frag-af570852"></a>

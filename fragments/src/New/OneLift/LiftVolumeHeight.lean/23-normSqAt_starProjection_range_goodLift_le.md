@@ -56,7 +56,7 @@ content_hash: 9deb3f77087b
 ## 1 · `normSqAt_starProjection_range_goodLift_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=55cafeb8a7ad noted=55cafeb8a7ad -->

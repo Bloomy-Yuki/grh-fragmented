@@ -48,8 +48,8 @@ content_hash: 361735371a7a
 
 **Used by:**
 - [`eq_top_of_schurMap_eq_leviMonomialValues`](32-eq_top_of_schurMap_eq_leviMonomialValues.md#frag-a99a25f8)
-- [`schurMap_leviMonomialValues_inv_mul`, `schurMap_leviMonomialValues_mul`](31-schurMap_leviMonomialValues_mul-and-2-more.md#frag-0ffd8c29)
 - [`dualOperator_conjSubst`](30-dualOperator_conjSubst.md#frag-c181e445)
+- [`schurMap_leviMonomialValues_mul`, `schurMap_leviMonomialValues_inv_mul`](31-schurMap_leviMonomialValues_mul-and-2-more.md#frag-1f0a608d)
 - [`dualOperator_monomial_mulVec_single_eq_zero`](25-dualOperator_monomial_mulVec_single_eq_zero.md#frag-b0a7086c)
 - [`trace_dualOperator_monomial`](27-trace_dualOperator_monomial.md#frag-ffe51c45)
 <!-- /frag:links -->

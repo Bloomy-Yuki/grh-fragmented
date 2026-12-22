@@ -50,8 +50,8 @@ content_hash: b52dcbde62a2
 - [`FitsParams.isJointHighest_productOfMinors`](48-FitsParams.isJointHighest_productOfMinors.md#frag-11b881d0)
 
 **Used by:**
-- [`FitsParams.exists_isJointHarmonic`](51-FitsParams.exists_isJointHarmonic.md#frag-0e8e2965)
 - [`FitsParams.isJointHarmonic_productOfMinors`](50-FitsParams.isJointHarmonic_productOfMinors.md#frag-791f3a1d)
+- [`FitsParams.exists_isJointHarmonic`](51-FitsParams.exists_isJointHarmonic.md#frag-0e8e2965)
 <!-- /frag:links -->
 
 <a id="frag-27cbd4ef"></a>

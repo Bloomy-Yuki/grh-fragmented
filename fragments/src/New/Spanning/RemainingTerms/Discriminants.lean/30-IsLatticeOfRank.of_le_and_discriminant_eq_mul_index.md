@@ -52,7 +52,7 @@ content_hash: 20b2e42123ca
 ## 1 · `IsLatticeOfRank.of_le_and_discriminant_eq_mul_index` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4da46fa9457f noted=4da46fa9457f -->

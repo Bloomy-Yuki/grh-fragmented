@@ -48,7 +48,7 @@ content_hash: 88ff7795eeda
 ## 1 · `exists_dvd_ell_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dc9ecd3d98ef noted=dc9ecd3d98ef -->

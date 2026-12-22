@@ -45,15 +45,15 @@ content_hash: eece922a3762
 - [`Form.add_apply`, `Form.smul_apply`](05-Form.add_apply-and-1-more.md#frag-0d2ea6c4)
 
 **Used by:**
-- [`poincareAt`](14-poincareAt.md#frag-49b3d73b)
 - [`besselPeriod_apply`](13-besselPeriod_apply.md#frag-bbe71f59)
+- [`poincareAt`](14-poincareAt.md#frag-49b3d73b)
 <!-- /frag:links -->
 
 <a id="frag-78fd50b5"></a>
 ## 1 · `besselPeriod` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ef89896dc5ed noted=ef89896dc5ed -->

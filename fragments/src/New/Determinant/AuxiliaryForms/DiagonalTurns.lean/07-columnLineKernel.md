@@ -51,19 +51,19 @@ content_hash: bdae1e0cc439
 
 **Used by:**
 - [`columnLineKernel_weightFn`](08-columnLineKernel_weightFn.md#frag-26a9aad4)
-- [`isProportional_of_columnPeriod`](19-isProportional_of_columnPeriod.md#frag-313f0456)
-- [`modKernel_eq_columnLineKernel_mul`](17-modKernel_eq_columnLineKernel_mul.md#frag-729ff197)
-- [`exists_columnLineKernel_eq`](22-exists_columnLineKernel_eq.md#frag-8035d319)
-- [`columnPeriod_eq_mul_rowPeriod`](26-columnPeriod_eq_mul_rowPeriod.md#frag-a48a6955)
 - [`columnPeriod`](14-columnPeriod.md#frag-a737d22b)
+- [`modKernel_eq_columnLineKernel_mul`](17-modKernel_eq_columnLineKernel_mul.md#frag-729ff197)
+- [`isProportional_of_columnPeriod`](19-isProportional_of_columnPeriod.md#frag-313f0456)
+- [`exists_columnLineKernel_eq`](22-exists_columnLineKernel_eq.md#frag-8035d319)
 - [`periodPairing_columnLineKernel_eq`](25-periodPairing_columnLineKernel_eq.md#frag-cd360beb)
+- [`columnPeriod_eq_mul_rowPeriod`](26-columnPeriod_eq_mul_rowPeriod.md#frag-a48a6955)
 <!-- /frag:links -->
 
 <a id="frag-ee76f454"></a>
 ## 1 · `columnLineKernel` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9d26c34d4dc7 noted=9d26c34d4dc7 -->

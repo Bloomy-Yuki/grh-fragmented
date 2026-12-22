@@ -44,8 +44,8 @@ content_hash: 54d8ba8137ab
 - [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
 **Used by:**
-- [`exists_isQuotientByElem`](10-exists_isQuotientByElem.md#frag-2fea12ed)
 - [`exists_faithfullyFlat_padicTest`](../AlmostDescent.lean/08-exists_faithfullyFlat_padicTest.md#frag-9d50262a) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`exists_isQuotientByElem`](10-exists_isQuotientByElem.md#frag-2fea12ed)
 - [`hasCoveringPoints_padic`](21-hasCoveringPoints_padic.md#frag-ff8ee70a)
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: 54d8ba8137ab
 ## 1 · `cellPoint` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=95f627711659 noted=95f627711659 -->

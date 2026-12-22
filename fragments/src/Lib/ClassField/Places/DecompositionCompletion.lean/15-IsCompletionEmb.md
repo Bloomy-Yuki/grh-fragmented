@@ -44,11 +44,11 @@ content_hash: 3ba7e577b825
 
 **Used by:**
 - [`index_pow_local_le`](../../Global/ExistenceTheorem.lean/06-index_pow_local_le.md#frag-2e92e566) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`isLocalArtin_localArtin`](../../Local/ArtinMap.lean/13-isLocalArtin_localArtin.md#frag-2f161623) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`nonempty_isCompletionEmb_of_isPadicAt`](18-nonempty_isCompletionEmb_of_isPadicAt.md#frag-36078038)
-- [`isLocalArtin_comp_unitsMap`](../../Local/ArtinMap.lean/12-isLocalArtin_comp_unitsMap.md#frag-3e43b7fc) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`IsPlaceOver.smul_root_eq_of_local_pow`](../../Global/ExistenceTheorem.lean/11-IsPlaceOver.smul_root_eq_of_local_pow.md#frag-5a389083) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`isLocalArtin_comp_unitsMap`](../../Local/ArtinMap.lean/12-isLocalArtin_comp_unitsMap.md#frag-3e43b7fc) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`isLocalArtin_localArtin`](../../Local/ArtinMap.lean/13-isLocalArtin_localArtin.md#frag-2f161623) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`localArtin_localNorm_eq_of_isCompletionEmb`](../../Local/ArtinMap.lean/17-localArtin_localNorm_eq_of_isCompletionEmb.md#frag-5ce5c6dc) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`nonempty_isCompletionEmb_of_isPadicAt`](18-nonempty_isCompletionEmb_of_isPadicAt.md#frag-36078038)
 - [`IsPlaceOver.exists_isCompletionEmb`](20-IsPlaceOver.exists_isCompletionEmb.md#frag-e13a4d53)
 <!-- /frag:links -->
 
@@ -56,7 +56,7 @@ content_hash: 3ba7e577b825
 ## 1 · `IsCompletionEmb` — class
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=63fca400fba5 noted=63fca400fba5 -->

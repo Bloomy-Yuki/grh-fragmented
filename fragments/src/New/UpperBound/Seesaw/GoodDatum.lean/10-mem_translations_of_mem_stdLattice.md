@@ -50,7 +50,7 @@ content_hash: 2a6211a123d7
 ## 1 · `mem_translations_of_mem_stdLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4db07bcbbbae noted=4db07bcbbbae -->

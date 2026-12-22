@@ -40,10 +40,10 @@ content_hash: a91a9edf7472
 
 **Used by:**
 - [`exists_isEigenQuotient`](03-exists_isEigenQuotient.md#frag-4b5caf5a)
-- [`New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient`](11-New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient.md#frag-6308ece5)
+- [`IsEigenQuotient.isCrystalline`](04-IsEigenQuotient.isCrystalline.md#frag-87d5cb62)
 - [`New.Variety.Model.jumpsRelAt_of_isEigenQuotient`](09-New.Variety.Model.jumpsRelAt_of_isEigenQuotient.md#frag-66391d68)
 - [`New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient`](10-New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient.md#frag-6e1fadda)
-- [`IsEigenQuotient.isCrystalline`](04-IsEigenQuotient.isCrystalline.md#frag-87d5cb62)
+- [`New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient`](11-New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient.md#frag-6308ece5)
 - [`New.Variety.Model.exists_galois_rep`](12-New.Variety.Model.exists_galois_rep.md#frag-e984c15f)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: a91a9edf7472
 ## 1 · `IsEigenQuotient` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7ec1270ac23e noted=7ec1270ac23e -->

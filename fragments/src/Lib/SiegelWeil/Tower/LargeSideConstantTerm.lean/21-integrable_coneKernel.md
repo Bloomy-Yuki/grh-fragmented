@@ -44,9 +44,9 @@ content_hash: 74c9dd7235be
 - [`rankTwist`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`integral_zetaIntegrand_of_one_lt`](26-integral_zetaIntegrand_of_one_lt.md#frag-6d0c7f81)
 - [`integral_coneKernel`](22-integral_coneKernel.md#frag-8dc17741)
 - [`continuousOn_integral_coneKernel`](23-continuousOn_integral_coneKernel.md#frag-c9710930)
+- [`integral_zetaIntegrand_of_one_lt`](26-integral_zetaIntegrand_of_one_lt.md#frag-6d0c7f81)
 - [`exists_thetaLarge_cone_eq_mul`](../../../../New/Determinant/Exchange/ConeImage.lean/18-exists_thetaLarge_cone_eq_mul.md#frag-cb0cedb9) · `src/New/Determinant/Exchange/ConeImage.lean`
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: 74c9dd7235be
 ## 1 · `integrable_coneKernel` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2946a234cc1c noted=2946a234cc1c -->

@@ -41,24 +41,24 @@ content_hash: b387543b843e
 - [`evalAt`](08-evalAt.md#frag-f93e6d91)
 
 **Used by:**
-- [`IsSplitSquarefree.one_sub_idem_mul_inv_mem`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-11593ad9) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`v_star_piM_mul_chosenRatio`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/04-v_star_piM_mul_chosenRatio.md#frag-1ce1cd28) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`isIntMatrix_scaleAt_mul_sub_one_mul_scaleAt`](../../../../New/Spanning/Unfolding/Climbing.lean/23-isIntMatrix_scaleAt_mul_sub_one_mul_scaleAt.md#frag-2231e8f5) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`reduction_levelModulus_eq_zero_iff`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/11-reduction_levelModulus_eq_zero_iff.md#frag-243e876d) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
-- [`Grading.inclXFin_mem_levelOf`](../../../../New/UpperBound/Seesaw/GluedLevel.lean/05-Grading.inclXFin_mem_levelOf.md#frag-3e59cc50) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
-- [`Grading.lineIdele_inv_mul_stringSum_mem_iff`](../../../../New/UpperBound/Seesaw/StandardLines.lean/08-Grading.lineIdele_inv_mul_stringSum_mem_iff.md#frag-59367e29) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`latticeSplitsAt_of_generates`](../../../../New/UpperBound/Seesaw/Sandwich.lean/09-latticeSplitsAt_of_generates.md#frag-60b87b7e) · `src/New/UpperBound/Seesaw/Sandwich.lean`
-- [`reduction_inclHFin_eq_one_iff`](../../../../New/Spanning/Unfolding/Climbing.lean/28-reduction_inclHFin_eq_one_iff.md#frag-9fa9a96a) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`chosenRatio_apply_of_N_mem`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/03-chosenRatio_mul_star-and-2-more.md#frag-b5b812b7) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`inclHFin_mem_latticeStabilizer_of_supportedOn`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/22-inclHFin_mem_latticeStabilizer_of_supportedOn.md#frag-b5e98a0e) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
 - [`DividedLattice.reduceAt_conj_eq_one`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/18-DividedLattice.reduceAt_conj_eq_one.md#frag-e642b99f) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`isIntMatrix_scaleAt_mul_sub_one_mul_scaleAt`](../../../../New/Spanning/Unfolding/Climbing.lean/23-isIntMatrix_scaleAt_mul_sub_one_mul_scaleAt.md#frag-2231e8f5) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`reduction_inclHFin_eq_one_iff`](../../../../New/Spanning/Unfolding/Climbing.lean/28-reduction_inclHFin_eq_one_iff.md#frag-9fa9a96a) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`inclHFin_mem_latticeStabilizer_of_supportedOn`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/22-inclHFin_mem_latticeStabilizer_of_supportedOn.md#frag-b5e98a0e) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
+- [`Grading.inclXFin_mem_levelOf`](../../../../New/UpperBound/Seesaw/GluedLevel.lean/05-Grading.inclXFin_mem_levelOf.md#frag-3e59cc50) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
+- [`chosenRatio_apply_of_N_mem`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/03-chosenRatio_mul_star-and-2-more.md#frag-b5b812b7) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`v_star_piM_mul_chosenRatio`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/04-v_star_piM_mul_chosenRatio.md#frag-1ce1cd28) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`IsSplitSquarefree.one_sub_idem_mul_inv_mem`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-11593ad9) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`latticeSplitsAt_of_generates`](../../../../New/UpperBound/Seesaw/Sandwich.lean/09-latticeSplitsAt_of_generates.md#frag-60b87b7e) · `src/New/UpperBound/Seesaw/Sandwich.lean`
+- [`Grading.lineIdele_inv_mul_stringSum_mem_iff`](../../../../New/UpperBound/Seesaw/StandardLines.lean/08-Grading.lineIdele_inv_mul_stringSum_mem_iff.md#frag-59367e29) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 <!-- /frag:links -->
 
 <a id="frag-e4c0e0f9"></a>
 ## 1 · `idele_inv_apply_and_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5586c634a494 noted=5586c634a494 -->

@@ -38,15 +38,15 @@ content_hash: e3cb5e367ae5
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_rep_of_trace_identities`](27-exists_rep_of_trace_identities.md#frag-ecd6d02a)
 - [`eval_linearExtension_eq_zero`](24-eval_linearExtension_eq_zero.md#frag-f9d81f5d)
+- [`exists_rep_of_trace_identities`](27-exists_rep_of_trace_identities.md#frag-ecd6d02a)
 <!-- /frag:links -->
 
 <a id="frag-8c53b440"></a>
 ## 1 · `linearExtension` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8da1738314f6 noted=8da1738314f6 -->

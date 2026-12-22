@@ -41,7 +41,7 @@
 | 29 | [`EtaleChart.exists_univPoint`](29-EtaleChart.exists_univPoint.md) | lemma | 431–438 | — | — | ⬜ | *not described yet* |
 | 30 | [`instance [CharZero k] (F : C ⥤ ModuleCat k) : HasFlatValues…`](30-instance-CharZero-k-F-C-ModuleCat-k-HasFlatValues.md) | instance | 441–448 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CupProduct.lean](../CupProduct.lean/README.md) · [EtaleCharts.lean](../../../General/Geometry/EtaleCharts.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Hodge/CupProduct.lean`](../CupProduct.lean/README.md) · [`src/Lib/General/Geometry/EtaleCharts.lean`](../../../General/Geometry/EtaleCharts.lean/README.md)
 
-**Used by files:** [DepthVanishing.lean](../DepthVanishing.lean/README.md) · [ExtCocycles.lean](../../../PadicComparison/HodgeTate/ExtCocycles.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/Hodge/DepthVanishing.lean`](../DepthVanishing.lean/README.md) · [`src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/README.md)
 <!-- /frag:index -->

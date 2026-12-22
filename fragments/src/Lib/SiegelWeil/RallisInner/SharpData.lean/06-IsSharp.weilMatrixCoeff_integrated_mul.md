@@ -54,8 +54,8 @@ content_hash: 38ce22511f99
 - [`weilMatrixCoeff_integrated`](05-weilMatrixCoeff_integrated.md#frag-f4f0f772)
 
 **Used by:**
-- [`IsSharp.isUnramifiedOn`](08-IsSharp.isUnramifiedOn.md#frag-59abeda2)
 - [`IsSharp.inf_supportedOn_le`](07-IsSharp.inf_supportedOn_le.md#frag-adda2048)
+- [`IsSharp.isUnramifiedOn`](08-IsSharp.isUnramifiedOn.md#frag-59abeda2)
 - [`IsSharp.hasSum_integral_weilMatrixCoeff_mul`](10-IsSharp.hasSum_integral_weilMatrixCoeff_mul.md#frag-db3aafb4)
 <!-- /frag:links -->
 
@@ -63,7 +63,7 @@ content_hash: 38ce22511f99
 ## 1 · `IsSharp.weilMatrixCoeff_integrated_mul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b35ac44eb828 noted=b35ac44eb828 -->

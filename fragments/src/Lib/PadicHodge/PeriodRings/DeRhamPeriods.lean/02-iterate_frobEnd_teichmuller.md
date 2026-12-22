@@ -47,7 +47,7 @@ content_hash: c4f66c54da5e
 ## 1 · `iterate_frobEnd_teichmuller` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a51522896a2f noted=a51522896a2f -->

@@ -60,9 +60,9 @@ content_hash: 4605e9ef6c1e
 - [`sq_q₁_pow_card_infinitePlace_le`](12-sq_q1_pow_card_infinitePlace_le.md#frag-a905d6e0)
 
 **Used by:**
-- [`isVacuumScale_vacuumScale`](17-isVacuumScale_vacuumScale.md#frag-c16a597b)
-- [`vacuumScale`](16-vacuumScale.md#frag-cad44361)
 - [`vacuumBoundConst`](14-vacuumBoundConst.md#frag-cd79cb7c)
+- [`vacuumScale`](16-vacuumScale.md#frag-cad44361)
+- [`isVacuumScale_vacuumScale`](17-isVacuumScale_vacuumScale.md#frag-c16a597b)
 <!-- /frag:links -->
 
 <a id="frag-44058e46"></a>

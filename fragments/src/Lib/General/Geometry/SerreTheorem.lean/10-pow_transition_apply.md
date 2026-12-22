@@ -40,15 +40,15 @@ content_hash: 873fa165753c
 - [`pow`](../ProjectiveSpace.lean/43-pow.md#frag-336ab386) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
-- [`eventually_span_coordSection`](13-eventually_span_coordSection.md#frag-07875dc9)
 - [`exists_mul_pow_mem_formSpan_of_isSection`](11-exists_mul_pow_mem_formSpan_of_isSection.md#frag-3a139ab0)
+- [`eventually_span_coordSection`](13-eventually_span_coordSection.md#frag-07875dc9)
 <!-- /frag:links -->
 
 <a id="frag-f655b0fe"></a>
 ## 1 · `pow_transition_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=794e6df8f274 noted=794e6df8f274 -->

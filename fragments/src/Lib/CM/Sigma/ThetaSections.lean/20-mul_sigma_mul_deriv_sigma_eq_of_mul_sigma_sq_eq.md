@@ -41,15 +41,15 @@ content_hash: 356acac5b870
 - [`isOpen_setOf_add_t_notMem`](19-isOpen_setOf_add_t_notMem.md#frag-c96adb28)
 
 **Used by:**
-- [`translatedYThetaCube_eq_translatedY_mul_theta_cube`](23-translatedYThetaCube_eq_translatedY_mul_theta_cube.md#frag-3ddc8355)
 - [`sigma_sq_eq_translatedX_mul_theta_sq`](21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-c74322c4)
+- [`translatedYThetaCube_eq_translatedY_mul_theta_cube`](23-translatedYThetaCube_eq_translatedY_mul_theta_cube.md#frag-3ddc8355)
 <!-- /frag:links -->
 
 <a id="frag-3b57b422"></a>
 ## 1 · `mul_sigma_mul_deriv_sigma_eq_of_mul_sigma_sq_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=917fb904a9b7 noted=917fb904a9b7 -->

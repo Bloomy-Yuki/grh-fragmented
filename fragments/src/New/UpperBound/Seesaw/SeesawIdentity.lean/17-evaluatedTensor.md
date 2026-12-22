@@ -46,16 +46,16 @@ content_hash: f2f31805e4a7
 - [`evaluatedDatum`](../EdgePairEvaluation.lean/58-evaluatedDatum.md#frag-4a7f453a) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 
 **Used by:**
-- [`exists_lowerChainUpTo_poincareAt_eq`](21-exists_lowerChainUpTo_poincareAt_eq.md#frag-7ff744f0)
 - [`seesawDatum`](19-seesawDatum.md#frag-b11c02f5)
 - [`isInvariant_seesawDatum`](20-isInvariant_seesawDatum.md#frag-be19b1b9)
+- [`exists_lowerChainUpTo_poincareAt_eq`](21-exists_lowerChainUpTo_poincareAt_eq.md#frag-7ff744f0)
 <!-- /frag:links -->
 
 <a id="frag-807f90e7"></a>
 ## 1 · `evaluatedTensor` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=547be858dd2c noted=547be858dd2c -->

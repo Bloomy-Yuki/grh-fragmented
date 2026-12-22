@@ -45,11 +45,11 @@ content_hash: 9cd8f4e2fb93
 
 **Used by:**
 - [`map_eq_one_of_mem_principalLevel`](09-mem_principalLevel-and-1-more.md#frag-04ee79bf)
-- [`mem_levelOf_bot`](../../../../New/UpperBound/Seesaw/GluedLevel.lean/04-mem_levelOf_bot.md#frag-2438d2a6) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
 - [`principalLevel_subgroupOf_stdLevel_eq_ker`](36-principalLevel_subgroupOf_stdLevel_eq_ker.md#frag-3726a8b6)
-- [`reindexGL_atPlace_mem_proIwahori_of_mem_levelOf`](../../../GaloisRep/TaylorWiles.lean/32-reindexGL_atPlace_mem_proIwahori_of_mem_levelOf.md#frag-a8f06660) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`Modulus.mem_principalLevel_iff`](../../../ClassField/HeckeCharacter/TameModulus.lean/17-Modulus.stdLevelIndex_levelOfSubgroup-and-1-more.md#frag-b81869a4) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`reindexGL_atPlace_mem_proIwahori_of_mem_levelOf`](../../../GaloisRep/TaylorWiles.lean/32-reindexGL_atPlace_mem_proIwahori_of_mem_levelOf.md#frag-a8f06660) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`DividedLattice.reduceAt_conj_eq_one`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/18-DividedLattice.reduceAt_conj_eq_one.md#frag-e642b99f) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`mem_levelOf_bot`](../../../../New/UpperBound/Seesaw/GluedLevel.lean/04-mem_levelOf_bot.md#frag-2438d2a6) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-1d5c073e"></a>

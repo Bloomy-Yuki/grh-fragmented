@@ -42,16 +42,16 @@ content_hash: 46254294d1fd
 - [`seriesEquiv_X`](21-associated_E_xi-and-6-more.md#frag-809975c6)
 
 **Used by:**
-- [`dvd_smul_sub_of_fixesLambda`](36-dvd_smul_sub_of_fixesLambda.md#frag-30e1e69f)
 - [`eventually_exists_pow_mul_eq_add_z_mul`](../Bicommutant.lean/27-eventually_exists_pow_mul_eq_add_z_mul.md#frag-9aa8634d) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`frobEnd_mem`](31-frobEnd_mem.md#frag-d3a7131a)
+- [`dvd_smul_sub_of_fixesLambda`](36-dvd_smul_sub_of_fixesLambda.md#frag-30e1e69f)
 <!-- /frag:links -->
 
 <a id="frag-5fb34f62"></a>
 ## 1 · `exists_eq_const_add_z_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ecd619cd90b3 noted=ecd619cd90b3 -->

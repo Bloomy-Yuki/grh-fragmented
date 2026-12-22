@@ -56,18 +56,18 @@ content_hash: b6d7780f6471
 - [`finrank_fixedFieldOf`](../../Places/ProfiniteGalois.lean/14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-51dd5ddf) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
 
 **Used by:**
+- [`IsFromU1.apply_idOrConjInv`](../CMSplittingCharacters.lean/38-IsFromU1.apply_idOrConjInv.md#frag-f70a4e95) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`New.chebotarev`](../Chebotarev.lean/02-New.chebotarev.md#frag-39929866) · `src/Lib/ClassField/Global/Chebotarev.lean`
 - [`QZChar.eq_zero_of_unramified_off`](../ExistenceTheorem.lean/09-QZChar.eq_zero_of_unramified_off.md#frag-41ada139) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`invAvatar_pow`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/09-invAvatar_pow.md#frag-602d95e8) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`index_ker_abelianLift_comp_artinMap`](06-index_ker_abelianLift_comp_artinMap.md#frag-65399bb0)
-- [`map_conjNormal_eq_of_forall_artinMap_eq`](../ExistenceTheorem.lean/31-map_conjNormal_eq_of_forall_artinMap_eq.md#frag-7c6fe8e9) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`mem_sup_of_kummerChar_artinMap_eq_one`](../ExistenceTheorem.lean/25-mem_sup_of_kummerChar_artinMap_eq_one.md#frag-947b035b) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`exists_tameChar_invAvatar_eq`](../../../../New/Congruences/Selmer/ClassSums.lean/15-exists_tameChar_invAvatar_eq.md#frag-deb1a793) · `src/New/Congruences/Selmer/ClassSums.lean`
-- [`index_map_artinMap_dvd_classNumber_mul_index`](../ExistenceTheorem.lean/35-index_map_artinMap_dvd_classNumber_mul_index.md#frag-e82bb0ee) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`exists_comp_artinMap_of_ker_le`](../ExistenceTheorem.lean/28-exists_comp_artinMap_of_ker_le.md#frag-e860c3d3) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`map_conjNormal_eq_of_forall_artinMap_eq`](../ExistenceTheorem.lean/31-map_conjNormal_eq_of_forall_artinMap_eq.md#frag-7c6fe8e9) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`index_map_artinMap_dvd_classNumber_mul_index`](../ExistenceTheorem.lean/35-index_map_artinMap_dvd_classNumber_mul_index.md#frag-e82bb0ee) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`index_ker_abelianLift_comp_artinMap`](06-index_ker_abelianLift_comp_artinMap.md#frag-65399bb0)
 - [`exists_nsmul_eq_zero_abelianLift_artinMap_eq_of_apply_principalIdele_eq_one`](../../Grunwald.lean/03-exists_nsmul_eq_zero_abelianLift_artinMap_eq_of_apply_princi.md#frag-e9cbc88f) · `src/Lib/ClassField/Grunwald.lean`
 - [`exists_avatar`](../../../PadicHodge/Characters.lean/02-exists_avatar.md#frag-ed925841) · `src/Lib/PadicHodge/Characters.lean`
-- [`IsFromU1.apply_idOrConjInv`](../CMSplittingCharacters.lean/38-IsFromU1.apply_idOrConjInv.md#frag-f70a4e95) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`exists_tameChar_invAvatar_eq`](../../../../New/Congruences/Selmer/ClassSums.lean/15-exists_tameChar_invAvatar_eq.md#frag-deb1a793) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`invAvatar_pow`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/09-invAvatar_pow.md#frag-602d95e8) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-7bffa3f0"></a>

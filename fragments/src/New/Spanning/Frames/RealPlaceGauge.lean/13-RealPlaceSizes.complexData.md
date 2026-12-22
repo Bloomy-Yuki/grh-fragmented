@@ -54,36 +54,36 @@ content_hash: 6c89653494a4
 - [`New.isCompact_U_norm_le`](../../../../Lib/DiscreteSeries/Haar/TotalMass.lean/17-New.isCompact_U_norm_le-and-1-more.md#frag-157ab0d6) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
 
 **Used by:**
-- [`RealPlaceSizes.gauge`](44-RealPlaceSizes.gauge.md#frag-05586070)
-- [`RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul`](22-RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul.md#frag-153c5db7)
-- [`RealPlaceSizes.mem_stableProducts_iff`](50-RealPlaceSizes.mem_stableProducts_iff.md#frag-17f8208b)
-- [`RealPlaceSizes.haarRatio_le`](20-RealPlaceSizes.haarRatio_le.md#frag-1dae5306)
-- [`RealPlaceSizes.leGramFibre_mconv_floorMeasure`](15-RealPlaceSizes.leGramFibre_mconv_floorMeasure.md#frag-33040ff6)
-- [`instance : hF.complexData.groupMeasure.IsHaarMeasure`](23-instance-hF.complexData.groupMeasure.IsHaarMeasure.md#frag-36772298)
-- [`RealPlaceSizes.exists_rank_le_and_fixed_of_mulVec_eq_zero`](39-RealPlaceSizes.exists_rank_le_and_fixed_of_mulVec_eq_zero.md#frag-4368bcd4)
-- [`RealPlaceSizes.card_freeIndex_complexData`](37-J1_mulVec_eq_self_of_apply_eq-and-1-more.md#frag-503e90fb)
-- [`RealPlaceSizes.leGramFibre_partialGroupMeasure`](17-RealPlaceSizes.leGramFibre_partialGroupMeasure.md#frag-64119949)
-- [`RealPlaceSizes.closedBall_subset_image_commonVectors`](33-RealPlaceSizes.closedBall_subset_image_commonVectors.md#frag-65cb318d)
-- [`RealPlaceSizes.card_freeIndex_complexData_le`](38-RealPlaceSizes.card_freeIndex_complexData_le.md#frag-6e367530)
-- [`RealPlaceSizes.norm_le_of_mem_productDifferences`](32-RealPlaceSizes.norm_le_of_mem_productDifferences.md#frag-78d4f88f)
-- [`RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mul`](21-RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mu.md#frag-7aa614c4)
-- [`RealPlaceSizes.groupMeasure_eq_haarRatio_smul`](19-RealPlaceSizes.groupMeasure_eq_haarRatio_smul.md#frag-7e34a64f)
-- [`RealPlaceSizes.inv_groupMeasure_le`](18-RealPlaceSizes.inv_groupMeasure_le.md#frag-93d29a7e)
-- [`RealPlaceSizes.depth_eq`](52-RealPlaceSizes.depth_eq.md#frag-9f476d5b)
-- [`RealPlaceSizes.norm_leadingMinor_le_of_isNear`](45-RealPlaceSizes.mem_gauge_ofSize_iff-and-1-more.md#frag-a041dd38)
-- [`RealPlaceSizes.exists_orthonormal_mul_eq_zero_and_fixed`](40-RealPlaceSizes.exists_orthonormal_mul_eq_zero_and_fixed.md#frag-b22af6e1)
-- [`RealPlaceSizes.exists_isCommonBound`](41-RealPlaceSizes.exists_isCommonBound.md#frag-babff52a)
-- [`RealPlaceSizes.norm_sq_mulVec_of_fixed`](31-RealPlaceSizes.norm_sq_mulVec_of_fixed.md#frag-cf504c56)
-- [`RealPlaceSizes.smul_mem_closePairs`](43-RealPlaceSizes.smul_mem_closePairs.md#frag-d35a69a9)
-- [`RealPlaceSizes.stableProducts_eq`](51-RealPlaceSizes.stableProducts_eq.md#frag-f1c49650)
 - [`RealPlaceSizes.haarRatio`](14-RealPlaceSizes.haarRatio.md#frag-fca3c605)
+- [`RealPlaceSizes.leGramFibre_mconv_floorMeasure`](15-RealPlaceSizes.leGramFibre_mconv_floorMeasure.md#frag-de78dfe5)
+- [`RealPlaceSizes.leGramFibre_partialGroupMeasure`](17-RealPlaceSizes.leGramFibre_partialGroupMeasure.md#frag-64119949)
+- [`RealPlaceSizes.inv_groupMeasure_le`](18-RealPlaceSizes.inv_groupMeasure_le.md#frag-93d29a7e)
+- [`RealPlaceSizes.groupMeasure_eq_haarRatio_smul`](19-RealPlaceSizes.groupMeasure_eq_haarRatio_smul.md#frag-7e34a64f)
+- [`RealPlaceSizes.haarRatio_le`](20-RealPlaceSizes.haarRatio_le.md#frag-1dae5306)
+- [`RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mul`](21-RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mu.md#frag-8482f578)
+- [`RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul`](22-RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul.md#frag-d6eae4b3)
+- [`instance : hF.complexData.groupMeasure.IsHaarMeasure`](23-instance-hF.complexData.groupMeasure.IsHaarMeasure.md#frag-36772298)
+- [`RealPlaceSizes.norm_sq_mulVec_of_fixed`](31-RealPlaceSizes.norm_sq_mulVec_of_fixed.md#frag-e6306330)
+- [`RealPlaceSizes.norm_le_of_mem_productDifferences`](32-RealPlaceSizes.norm_le_of_mem_productDifferences.md#frag-78d4f88f)
+- [`RealPlaceSizes.closedBall_subset_image_commonVectors`](33-RealPlaceSizes.closedBall_subset_image_commonVectors.md#frag-65cb318d)
+- [`RealPlaceSizes.card_freeIndex_complexData`](37-J1_mulVec_eq_self_of_apply_eq-and-1-more.md#frag-503e90fb)
+- [`RealPlaceSizes.card_freeIndex_complexData_le`](38-RealPlaceSizes.card_freeIndex_complexData_le.md#frag-6e367530)
+- [`RealPlaceSizes.exists_rank_le_and_fixed_of_mulVec_eq_zero`](39-RealPlaceSizes.exists_rank_le_and_fixed_of_mulVec_eq_zero.md#frag-f0d74477)
+- [`RealPlaceSizes.exists_orthonormal_mul_eq_zero_and_fixed`](40-RealPlaceSizes.exists_orthonormal_mul_eq_zero_and_fixed.md#frag-b22af6e1)
+- [`RealPlaceSizes.exists_isCommonBound`](41-RealPlaceSizes.exists_isCommonBound.md#frag-edd0c109)
+- [`RealPlaceSizes.smul_mem_closePairs`](43-RealPlaceSizes.smul_mem_closePairs.md#frag-d35a69a9)
+- [`RealPlaceSizes.gauge`](44-RealPlaceSizes.gauge.md#frag-05586070)
+- [`RealPlaceSizes.norm_leadingMinor_le_of_isNear`](45-RealPlaceSizes.mem_gauge_ofSize_iff-and-1-more.md#frag-a041dd38)
+- [`RealPlaceSizes.mem_stableProducts_iff`](50-RealPlaceSizes.mem_stableProducts_iff.md#frag-17f8208b)
+- [`RealPlaceSizes.stableProducts_eq`](51-RealPlaceSizes.stableProducts_eq.md#frag-f1c49650)
+- [`RealPlaceSizes.depth_eq`](52-RealPlaceSizes.depth_eq.md#frag-9f476d5b)
 <!-- /frag:links -->
 
 <a id="frag-5f37bb3d"></a>
 ## 1 · `RealPlaceSizes.complexData` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d1473911eb13 noted=d1473911eb13 -->

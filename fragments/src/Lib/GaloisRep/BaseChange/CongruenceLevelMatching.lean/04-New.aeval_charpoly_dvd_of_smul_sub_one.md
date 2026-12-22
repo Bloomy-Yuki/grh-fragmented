@@ -48,7 +48,7 @@ content_hash: e761133a8420
 ## 1 · `New.aeval_charpoly_dvd_of_smul_sub_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b13fda9daf74 noted=b13fda9daf74 -->

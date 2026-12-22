@@ -49,7 +49,7 @@ content_hash: 14eb9d664c5f
 ## 1 · `exists_conjugate_point` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d0bce76a61e3 noted=d0bce76a61e3 -->

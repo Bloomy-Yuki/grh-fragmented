@@ -42,18 +42,18 @@ content_hash: a8a14edbf44a
 - [`IsHCParam.eq_hcParameter`](19-IsHCParam.eq_hcParameter.md#frag-5a0d2e84)
 
 **Used by:**
-- [`abs_hcParameter_le_of_isHCParam`](../../../../New/Determinant/AuxiliaryForms/RegularParameters.lean/02-abs_hcParameter_le_of_isHCParam-and-1-more.md#frag-07b12229) · `src/New/Determinant/AuxiliaryForms/RegularParameters.lean`
-- [`add_diagramWeight_mem_Icc_of_interlace`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/03-add_diagramWeight_mem_Icc_of_interlace.md#frag-0d2796ef) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`exists_lowestKType_eq_ite`](../../../../New/Spanning/Bessel/FillingData.lean/10-exists_lowestKType_eq_ite.md#frag-345dc67e) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`IsHCParam.image_eq`](21-IsHCParam.image_eq.md#frag-4cb78b16)
 - [`IsHCParam.hcParameter_rev`](../../../GLn/Dual.lean/36-IsHCParam.hcParameter_rev.md#frag-6a64a474) · `src/Lib/GLn/Dual.lean`
+- [`add_diagramWeight_mem_Icc_of_interlace`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/03-add_diagramWeight_mem_Icc_of_interlace.md#frag-0d2796ef) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`abs_hcParameter_le_of_isHCParam`](../../../../New/Determinant/AuxiliaryForms/RegularParameters.lean/02-abs_hcParameter_le_of_isHCParam-and-1-more.md#frag-07b12229) · `src/New/Determinant/AuxiliaryForms/RegularParameters.lean`
+- [`exists_lowestKType_eq_ite`](../../../../New/Spanning/Bessel/FillingData.lean/10-exists_lowestKType_eq_ite.md#frag-345dc67e) · `src/New/Spanning/Bessel/FillingData.lean`
 <!-- /frag:links -->
 
 <a id="frag-9be3ca61"></a>
 ## 1 · `IsHCParam.exists_decreasingPosition_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e0a1f19bf114 noted=e0a1f19bf114 -->

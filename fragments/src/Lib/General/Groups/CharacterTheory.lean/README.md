@@ -57,7 +57,7 @@
 | 45 | [`self_adjoint`](45-self_adjoint.md) | lemma | 874–902 | — | — | ⬜ | *not described yet* |
 | 46 | [`sum_norm_sq_conv_le`](46-sum_norm_sq_conv_le.md) | lemma | 905–939 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Defs.lean](../../../Adelic/Unitary/Defs.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Unitary/Defs.lean`](../../../Adelic/Unitary/Defs.lean/README.md)
 
-**Used by files:** [HallAlgebra.lean](../../../LocalGL/Green/HallAlgebra.lean/README.md)
+**Used by files:** [`src/Lib/LocalGL/Green/HallAlgebra.lean`](../../../LocalGL/Green/HallAlgebra.lean/README.md)
 <!-- /frag:index -->

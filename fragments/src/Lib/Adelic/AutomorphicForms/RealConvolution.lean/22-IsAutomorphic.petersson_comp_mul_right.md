@@ -52,7 +52,7 @@ content_hash: ea867daa7a43
 ## 1 · `IsAutomorphic.petersson_comp_mul_right` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cc4a941b0bcd noted=cc4a941b0bcd -->

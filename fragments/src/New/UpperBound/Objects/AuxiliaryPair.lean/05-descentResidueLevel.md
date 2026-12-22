@@ -42,42 +42,42 @@ content_hash: 00f1d34b5601
 - [`rangeParabolic`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/11-rangeParabolic.md#frag-54f65ab6) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
 
 **Used by:**
-- [`firstBlockHom_conj_mem_descentResidueLevel`](08-firstBlockHom_conj_mem_descentResidueLevel.md#frag-1161388d)
-- [`IsFormOfType`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/19-IsFormOfType.md#frag-196be7fa) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`omega_fockDatum_star`](53-omega_fockDatum_star.md#frag-1b782957)
 - [`hasParahoricType_chosenGLRep`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/02-hasParahoricType_chosenGLRep.md#frag-1ce11e54) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`residueBlockDatum_mul`](../../../OneLift/FalseLifts/BottomOfTower.lean/49-residueBlockDatum_mul.md#frag-319d707a) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`hasTwistParahoricType_levelSpace`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/15-hasTwistParahoricType_levelSpace.md#frag-38d3d9c4) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`levelGroup`](10-levelGroup.md#frag-3a7ec2bd)
-- [`chosenGLRep`](17-chosenGLRep.md#frag-3e57cecc)
-- [`toSmoothForm_mem_levelSpace_componentOn`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/05-toSmoothForm_mem_levelSpace_componentOn.md#frag-4165d915) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`exists_mem_levelSpace_chosenGLRep_map_eq`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/17-exists_mem_levelSpace_chosenGLRep_map_eq.md#frag-4732c974) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`exists_baseLevel`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-4e0cbf49) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`FormV`, `levelChar`](16-levelChar-and-1-more.md#frag-54a8c574)
-- [`_root_.New.LevelPlaces.LevelForm.normSqAt_pos`](../../../OneLift/LiftVolumeHeight.lean/05-_root_.New.LevelPlaces.LevelForm.normSqAt_pos.md#frag-7b6cf043) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`translatedBlockFn_leftMul`](../../../OneLift/FalseLifts/BottomOfTower.lean/53-translatedBlockFn_leftMul.md#frag-8a74f4c3) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`residueLevelChar_apply`](14-residueLevelChar_apply.md#frag-8dd98a12)
-- [`smul_chosenGLRep_eq_apply_of_triangular`](../../../OneLift/FalseLifts/BottomOfTower.lean/60-smul_chosenGLRep_eq_apply_of_triangular.md#frag-8e490a00) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`_root_.New.DescentPair.exists_smul_mem_integralForms_maximal`](../../../OneLift/LiftVolumeHeight.lean/06-_root_.New.DescentPair.exists_smul_mem_integralForms_maximal.md#frag-9b7cf8af) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`LValueData.inner_thetaLift_constForm_self`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/22-LValueData.inner_thetaLift_constForm_self.md#frag-9ee465f1) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`exists_stdLevelIndex_lastLevel_eq`](../../../Determinant/Chain/ChainNorms.lean/23-exists_stdLevelIndex_lastLevel_eq.md#frag-a9bd5db9) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`coe_asAlgebraHom_chosenGLRep_apply`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/03-coe_asAlgebraHom_chosenGLRep_apply.md#frag-aad84380) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`DescentPair.stdLevelIndex_levelGroup_mul_card`](../../../Determinant/Norms/AdjointThetaLift.lean/31-DescentPair.stdLevelIndex_levelGroup_mul_card.md#frag-c2e03cca) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`residueLevelChar`](13-residueLevelChar.md#frag-d7cd78e8)
+- [`toSmoothForm_mem_levelSpace_componentOn`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/05-toSmoothForm_mem_levelSpace_componentOn.md#frag-4165d915) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`hasProductLabel_of_tupleIdem_apply_ne_zero`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/14-hasProductLabel_of_tupleIdem_apply_ne_zero.md#frag-d8bf6436) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`mem_descentResidueLevel_iff`](06-mem_descentResidueLevel_iff.md#frag-ecb40e63)
-- [`DescentPair.omega_blockDatum_eq_smul`](35-DescentPair.omega_blockDatum_eq_smul.md#frag-f03cb9e6)
-- [`LValueData.blockMeanSquare_mul_relIndex_mul_prod_eq_pow`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/20-LValueData.blockMeanSquare_mul_relIndex_mul_prod_eq_pow.md#frag-f24357b7) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`hasTwistParahoricType_levelSpace`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/15-hasTwistParahoricType_levelSpace.md#frag-38d3d9c4) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`exists_mem_levelSpace_chosenGLRep_map_eq`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/17-exists_mem_levelSpace_chosenGLRep_map_eq.md#frag-4732c974) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`IsFormOfType`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/19-IsFormOfType.md#frag-196be7fa) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`exists_baseLevel`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-4e0cbf49) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`exists_stdLevelIndex_lastLevel_eq`](../../../Determinant/Chain/ChainNorms.lean/23-exists_stdLevelIndex_lastLevel_eq.md#frag-a9bd5db9) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`DescentPair.stdLevelIndex_levelGroup_mul_card`](../../../Determinant/Norms/AdjointThetaLift.lean/31-DescentPair.stdLevelIndex_levelGroup_mul_card.md#frag-c2e03cca) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`residueBlockDatum_mul`](../../../OneLift/FalseLifts/BottomOfTower.lean/49-residueBlockDatum_mul.md#frag-319d707a) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`translatedBlockFn_leftMul`](../../../OneLift/FalseLifts/BottomOfTower.lean/53-translatedBlockFn_leftMul.md#frag-8a74f4c3) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`smul_chosenGLRep_eq_apply_of_triangular`](../../../OneLift/FalseLifts/BottomOfTower.lean/60-smul_chosenGLRep_eq_apply_of_triangular.md#frag-8e490a00) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`LValueData.relIndex_descentResidueLevel`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/16-LValueData.relIndex_descentResidueLevel.md#frag-f3623388) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`LValueData.blockMeanSquare_mul_relIndex_mul_prod_eq_pow`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/20-LValueData.blockMeanSquare_mul_relIndex_mul_prod_eq_pow.md#frag-f24357b7) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`LValueData.inner_thetaLift_constForm_self`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/22-LValueData.inner_thetaLift_constForm_self.md#frag-9ee465f1) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`_root_.New.LevelPlaces.LevelForm.normSqAt_pos`](../../../OneLift/LiftVolumeHeight.lean/05-_root_.New.LevelPlaces.LevelForm.normSqAt_pos.md#frag-7b6cf043) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`_root_.New.DescentPair.exists_smul_mem_integralForms_maximal`](../../../OneLift/LiftVolumeHeight.lean/06-_root_.New.DescentPair.exists_smul_mem_integralForms_maximal.md#frag-9b7cf8af) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`mem_descentResidueLevel_iff`](06-mem_descentResidueLevel_iff.md#frag-ecb40e63)
+- [`firstBlockHom_conj_mem_descentResidueLevel`](08-firstBlockHom_conj_mem_descentResidueLevel.md#frag-1161388d)
+- [`levelGroup`](10-levelGroup.md#frag-3a7ec2bd)
+- [`residueLevelChar`](13-residueLevelChar.md#frag-d7cd78e8)
+- [`residueLevelChar_apply`](14-residueLevelChar_apply.md#frag-8dd98a12)
 - [`residueLevelChar_firstBlockHom_conj`](15-residueLevelChar_firstBlockHom_conj.md#frag-f427096d)
+- [`levelChar`, `FormV`](16-levelChar-and-1-more.md#frag-d8355916)
+- [`chosenGLRep`](17-chosenGLRep.md#frag-3e57cecc)
 - [`DescentPair.residueBlockDatum_inv_mul_mul`](34-DescentPair.residueBlockDatum_inv_mul_mul.md#frag-fa3bf670)
+- [`DescentPair.omega_blockDatum_eq_smul`](35-DescentPair.omega_blockDatum_eq_smul.md#frag-f03cb9e6)
+- [`omega_fockDatum_star`](53-omega_fockDatum_star.md#frag-1b782957)
 <!-- /frag:links -->
 
 <a id="frag-f1337d75"></a>
 ## 1 · `descentResidueLevel` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=40058a9f67a6 noted=40058a9f67a6 -->

@@ -50,9 +50,9 @@ content_hash: d3e52caa8bec
 - [`form_mulVec_mulVec`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-0b32633e) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`parseval_heisenbergMeasure_le`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/11-parseval_heisenbergMeasure_le.md#frag-0a897108) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
-- [`dirac_mconv_heisenbergMeasure_comm`](47-dirac_mconv_heisenbergMeasure_comm.md#frag-2254b1f2)
 - [`simpleRootSum_conj_heisenbergElem`](23-simpleRootSum_conj_heisenbergElem.md#frag-79f17eaf)
+- [`dirac_mconv_heisenbergMeasure_comm`](47-dirac_mconv_heisenbergMeasure_comm.md#frag-2254b1f2)
+- [`parseval_heisenbergMeasure_le`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/11-parseval_heisenbergMeasure_le.md#frag-0a897108) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 <!-- /frag:links -->
 
 <a id="frag-d2cbff1a"></a>

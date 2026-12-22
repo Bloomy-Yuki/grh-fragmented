@@ -69,7 +69,7 @@
 | 57 | [`_root_.New.NormOnePairOccursFrom.notMem_remainingTerms`](57-_root_.New.NormOnePairOccursFrom.notMem_remainingTerms.md) | lemma | 958–982 | — | — | ⬜ | *not described yet* |
 | 58 | [`CharsAgree.normOnePairOccursFrom_zero`](58-CharsAgree.normOnePairOccursFrom_zero.md) | lemma | 985–1001 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Climbing.lean](../Climbing.lean/README.md)
+**Uses files:** [`src/New/Spanning/Unfolding/Climbing.lean`](../Climbing.lean/README.md)
 
-**Used by files:** [Denominators.lean](../../RemainingTerms/Denominators.lean/README.md) · [LinkVectors.lean](../../RemainingTerms/LinkVectors.lean/README.md) · [Size.lean](../../RemainingTerms/Size.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/Denominators.lean`](../../RemainingTerms/Denominators.lean/README.md) · [`src/New/Spanning/RemainingTerms/LinkVectors.lean`](../../RemainingTerms/LinkVectors.lean/README.md) · [`src/New/Spanning/RemainingTerms/Size.lean`](../../RemainingTerms/Size.lean/README.md)
 <!-- /frag:index -->

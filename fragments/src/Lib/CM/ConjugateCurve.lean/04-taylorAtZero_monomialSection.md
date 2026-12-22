@@ -44,9 +44,9 @@ content_hash: bff5373e28fc
 - [`taylorAtZero_monomialSection_eq`](../Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-e4e73e69) · `src/Lib/CM/Sigma/ThetaSections.lean`
 
 **Used by:**
+- [`exists_conjugate_section`](08-exists_conjugate_section.md#frag-4d73a71b)
 - [`exists_conj_isogeny_sections`](09-exists_conj_isogeny_sections.md#frag-2b7a6d41)
 - [`rescale_thetaQuotient_of_conj_isogeny`](18-rescale_thetaQuotient_of_conj_isogeny.md#frag-4bf3f49b)
-- [`exists_conjugate_section`](08-exists_conjugate_section.md#frag-4d73a71b)
 - [`taylorAtZero_monomialSection_eq_taylorVia`](21-taylorAtZero_monomialSection_eq_taylorVia-and-2-more.md#frag-db9d2859)
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: bff5373e28fc
 ## 1 · `taylorAtZero_monomialSection` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=be3eaf9af188 noted=be3eaf9af188 -->

@@ -47,7 +47,7 @@ content_hash: 98818b44bfc8
 ## 1 · `stdOrders_one_le_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=131eb4d1c8d2 noted=131eb4d1c8d2 -->

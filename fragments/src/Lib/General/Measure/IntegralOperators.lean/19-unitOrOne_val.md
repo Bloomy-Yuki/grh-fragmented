@@ -47,7 +47,7 @@ content_hash: db3fd3988967
 ## 1 · `unitOrOne_val` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bcc40f26dbdb noted=bcc40f26dbdb -->

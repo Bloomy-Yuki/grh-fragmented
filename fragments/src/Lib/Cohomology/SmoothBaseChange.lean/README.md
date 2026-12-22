@@ -18,7 +18,7 @@
 | 6 | [`isBijective_restrict_restrictScalars_iff`](06-isBijective_restrict_restrictScalars_iff.md) | lemma | 220–270 | — | — | ⬜ | *not described yet* |
 | 7 | [`isTestCohomEquiv_baseChangeTransition`](07-isTestCohomEquiv_baseChangeTransition.md) | lemma | 273–336 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ConstantLineFormula.lean](../ProjectiveLine/ConstantLineFormula.lean/README.md) · [GoodPairs.lean](../../PadicComparison/Duality/GoodPairs.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`](../ProjectiveLine/ConstantLineFormula.lean/README.md) · [`src/Lib/PadicComparison/Duality/GoodPairs.lean`](../../PadicComparison/Duality/GoodPairs.lean/README.md)
 
-**Used by files:** [ComparisonTheorem.lean](../../PadicComparison/Primitive/ComparisonTheorem.lean/README.md) · [EichlerShimura.lean](../../Shimura/CongruenceRelation/EichlerShimura.lean/README.md)
+**Used by files:** [`src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`](../../PadicComparison/Primitive/ComparisonTheorem.lean/README.md) · [`src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`](../../Shimura/CongruenceRelation/EichlerShimura.lean/README.md)
 <!-- /frag:index -->

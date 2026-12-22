@@ -44,24 +44,24 @@ content_hash: dc86e86fd754
 - [`frobPow`](../AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-5161ff89) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 
 **Used by:**
-- [`PadicTest.perfectRing_quotient_tiltNearZeros`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/21-PadicTest.perfectRing_quotient_tiltNearZeros.md#frag-1682d10f) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`exists_tensorPush_ne_zero_of_isChain`](../../../PadicComparison/Descent/AlmostDescent.lean/19-exists_tensorPush_ne_zero_of_isChain.md#frag-56ea00de) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`exists_tensorPush_ne_zero_and_dvd_total`](../../../PadicComparison/Descent/AlmostDescent.lean/25-exists_tensorPush_ne_zero_and_dvd_total.md#frag-5a517696) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`hasCrysComparison_of_etale`](../../../PadicComparison/Crystalline/ComparisonMap.lean/14-hasCrysComparison_of_etale.md#frag-756597e3) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`exists_repr_cech`](../../../PadicComparison/Descent/AlmostDescent.lean/15-exists_repr_cech.md#frag-757b5d79) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`exists_faithfullyFlat_padicTest`](../../../PadicComparison/Descent/AlmostDescent.lean/08-exists_faithfullyFlat_padicTest.md#frag-9d50262a) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`tiltTheory`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/23-tiltTheory.md#frag-b101fe2c) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`IsPeriodRingPair.pFlat_smul_eq_zero`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/07-IsPeriodRingPair.pFlat_smul_eq_zero.md#frag-b81b02cd) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`perfectRing_monoidAlgebra`](05-perfectRing_monoidAlgebra.md#frag-bc8c8e1d)
-- [`exists_perfect_valuationRing_factor`](../../../PadicComparison/Descent/AlmostDescent.lean/21-exists_perfect_valuationRing_factor.md#frag-cda2da3c) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`perfectRing_tensorLeft_tilt`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/15-perfectRing_tensorLeft_tilt.md#frag-d07f11ab) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
-- [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d1f4ab1a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`perfectRing_monoidAlgebra`](05-perfectRing_monoidAlgebra.md#frag-bc8c8e1d)
 - [`bijective_comp_toPdReduction_app`](../../../PadicComparison/Crystalline/ComparisonMap.lean/11-bijective_comp_toPdReduction_app.md#frag-d6d5ae48) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`periodicSeq.koszulExact_shift`](../../../PadicComparison/ToricTower.lean/20-periodicSeq.koszulExact_shift.md#frag-f8b4bd85) · `src/Lib/PadicComparison/ToricTower.lean`
+- [`hasCrysComparison_of_etale`](../../../PadicComparison/Crystalline/ComparisonMap.lean/14-hasCrysComparison_of_etale.md#frag-756597e3) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`exists_faithfullyFlat_padicTest`](../../../PadicComparison/Descent/AlmostDescent.lean/08-exists_faithfullyFlat_padicTest.md#frag-9d50262a) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`exists_repr_cech`](../../../PadicComparison/Descent/AlmostDescent.lean/15-exists_repr_cech.md#frag-757b5d79) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`exists_tensorPush_ne_zero_of_isChain`](../../../PadicComparison/Descent/AlmostDescent.lean/19-exists_tensorPush_ne_zero_of_isChain.md#frag-56ea00de) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`exists_perfect_valuationRing_factor`](../../../PadicComparison/Descent/AlmostDescent.lean/21-exists_perfect_valuationRing_factor.md#frag-cda2da3c) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`faithfullyFlat_descent`](../../../PadicComparison/Descent/AlmostDescent.lean/23-faithfullyFlat_descent.md#frag-fb5922f4) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`exists_tensorPush_ne_zero_and_dvd_total`](../../../PadicComparison/Descent/AlmostDescent.lean/25-exists_tensorPush_ne_zero_and_dvd_total.md#frag-5a517696) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`IsPeriodRingPair.pFlat_smul_eq_zero`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/07-IsPeriodRingPair.pFlat_smul_eq_zero.md#frag-b81b02cd) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d1f4ab1a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`PadicTest.perfectRing_quotient_tiltNearZeros`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/21-PadicTest.perfectRing_quotient_tiltNearZeros.md#frag-1682d10f) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`tiltTheory`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/23-tiltTheory.md#frag-b101fe2c) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`periodicSeq.koszulExact_shift`](../../../PadicComparison/ToricTower.lean/20-periodicSeq.koszulExact_shift.md#frag-f8b4bd85) · `src/Lib/PadicComparison/ToricTower.lean`
 - [`perfectRing_of_pow_surjective`](11-perfectRing_of_pow_surjective.md#frag-dfaa33a8)
-- [`perfectRing_of_etale`](25-perfectRing_of_etale.md#frag-8d6e0aef)
 - [`PerfectAlg.isClosedUnderColimitsOfShape_widePushoutShape`](09-PerfectAlg.isClosedUnderColimitsOfShape_widePushoutShape.md#frag-cd4227ce)
+- [`perfectRing_of_etale`](25-perfectRing_of_etale.md#frag-8d6e0aef)
 <!-- /frag:links -->
 
 <a id="frag-9bab54d4"></a>

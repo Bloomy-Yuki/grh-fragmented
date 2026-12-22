@@ -41,8 +41,8 @@ content_hash: 4940c81d4fef
 - [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`crossTraceSum_coordProj_eq`](23-crossTraceSum_coordProj_eq.md#frag-216bb51d)
 - [`norm_lie_coordProj_sq_of_mem_unitaryLie`](22-norm_lie_coordProj_sq_of_mem_unitaryLie.md#frag-fdc78705)
+- [`crossTraceSum_coordProj_eq`](23-crossTraceSum_coordProj_eq.md#frag-216bb51d)
 <!-- /frag:links -->
 
 <a id="frag-a1fbbd97"></a>

@@ -44,15 +44,15 @@ content_hash: e3dc56bdb133
 - [`basisScale_ne_zero`](../../Unfolding/Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-1658b939) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset`](../../Unfolding/ReducedPoints.lean/16-IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset.md#frag-46a51622) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 - [`IsResidueDomain.norm_gramSchmidtMatrix_le`](14-IsResidueDomain.norm_gramSchmidtMatrix_le.md#frag-eeccc5ab)
+- [`IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset`](../../Unfolding/ReducedPoints.lean/16-IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset.md#frag-46a51622) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-cb56a4f4"></a>
 ## 1 · `ratTriangle_eq_one_apply_of_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6e90d910c63e noted=6e90d910c63e -->

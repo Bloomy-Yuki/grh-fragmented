@@ -45,8 +45,8 @@ content_hash: 67f894f623c9
 
 **Used by:**
 - [`map_unitPoints_ι_add_eq_zero`](22-map_unitPoints_-_add_eq_zero.md#frag-98b87f44)
-- [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-973e6988)
 - [`unitVanishingIdeal`](23-unitVanishingIdeal.md#frag-effd8e6d)
+- [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-973e6988)
 <!-- /frag:links -->
 
 <a id="frag-2a96adc6"></a>

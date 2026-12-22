@@ -44,13 +44,13 @@ content_hash: 2e99bc8c1661
 - [`two_mul_lowestKType`](../Defs.lean/14-two_mul_lowestKType.md#frag-bc38a68d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`New.integral_conj_weightMinors_lowestKType_mul_dsCoeff`](../PsiKTypes.lean/19-New.integral_conj_weightMinors_lowestKType_mul_dsCoeff.md#frag-3914d25a) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`HCParam.HasGap.isKDominant_lowestKType_of_order`](../../Holomorphic/ModelFunction.lean/21-HCParam.HasGap.isKDominant_lowestKType_of_order.md#frag-5781258a) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
-- [`splitCoeff_triangular_mul_mul_triangular`](29-splitCoeff_triangular_mul_mul_triangular.md#frag-737f2eb3)
-- [`dsCoeff_of_mem_blockDiagAlg`](../PsiKTypes.lean/09-dsCoeff_of_mem_blockDiagAlg.md#frag-7902bde6) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`dsCoeff_neg_mul_borel_inv`](../SquareIntegrability.lean/13-dsCoeff_neg_mul_borel_inv.md#frag-c92e8d81) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`New.weyl_dimension_formula`](../../Character/WeylCharacterFormula.lean/42-New.weyl_dimension_formula.md#frag-d84c5278) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`splittingIntegrand_mul_borel`](12-splittingIntegrand_mul_borel.md#frag-f72fda2b)
+- [`splitCoeff_triangular_mul_mul_triangular`](29-splitCoeff_triangular_mul_mul_triangular.md#frag-737f2eb3)
+- [`dsCoeff_of_mem_blockDiagAlg`](../PsiKTypes.lean/09-dsCoeff_of_mem_blockDiagAlg.md#frag-7902bde6) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`New.integral_conj_weightMinors_lowestKType_mul_dsCoeff`](../PsiKTypes.lean/19-New.integral_conj_weightMinors_lowestKType_mul_dsCoeff.md#frag-3914d25a) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`dsCoeff_neg_mul_borel_inv`](../SquareIntegrability.lean/13-dsCoeff_neg_mul_borel_inv.md#frag-c92e8d81) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`HCParam.HasGap.isKDominant_lowestKType_of_order`](../../Holomorphic/ModelFunction.lean/21-HCParam.HasGap.isKDominant_lowestKType_of_order.md#frag-5781258a) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-afac8021"></a>

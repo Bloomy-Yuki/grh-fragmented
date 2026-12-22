@@ -44,15 +44,15 @@ content_hash: 5dd17feef293
 - [`norm_periodFactor_mul_conj_le_one`](../../Vacuum/TightFrames.lean/15-norm_iota_periodFactor-and-1-more.md#frag-e2820f72) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 
 **Used by:**
-- [`leastValLE_six_of_isNearPair`](29-leastValLE_six_of_isNearPair.md#frag-8abd0ad4)
 - [`leastValLE_twelve_of_lt`](27-leastValLE_twelve_of_lt.md#frag-ff16919c)
+- [`leastValLE_six_of_isNearPair`](29-leastValLE_six_of_isNearPair.md#frag-8abd0ad4)
 <!-- /frag:links -->
 
 <a id="frag-82a7ac2f"></a>
 ## 1 · `norm_resolutionForms_le_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d72ded196a6 noted=8d72ded196a6 -->

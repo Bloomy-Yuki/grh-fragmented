@@ -46,8 +46,8 @@ content_hash: e3cf75f9fe85
 - [`pullbackAlong`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
-- [`extendToZeros_naturality`](06-extendToZeros_naturality.md#frag-a5c05433)
 - [`zerosEquiv_extendToZeros`](05-zerosEquiv_extendToZeros.md#frag-a7731e0c)
+- [`extendToZeros_naturality`](06-extendToZeros_naturality.md#frag-c48d12ff)
 - [`isFiniteLerayHirsch_topPoints_of_surjective`](30-isFiniteLerayHirsch_topPoints_of_surjective.md#frag-e4e6b198)
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: e3cf75f9fe85
 ## 1 · `extendToZeros` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f5a651ee9f00 noted=f5a651ee9f00 -->

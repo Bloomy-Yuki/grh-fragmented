@@ -38,15 +38,15 @@ content_hash: 698707f71749
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`KeepsLine.rootMultiplicity_charpoly`](19-KeepsLine.rootMultiplicity_charpoly.md#frag-12341a2d)
 - [`keepsLine_of_mem_parabolic`](18-keepsLine_of_mem_parabolic.md#frag-e9f2b29d)
+- [`KeepsLine.rootMultiplicity_charpoly`](19-KeepsLine.rootMultiplicity_charpoly.md#frag-12341a2d)
 <!-- /frag:links -->
 
 <a id="frag-d8b9b44a"></a>
 ## 1 · `det_eq_mul_det_block` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=10f521fd5f3b noted=10f521fd5f3b -->

@@ -46,7 +46,7 @@ content_hash: d00d61b32648
 ## 1 · `apply_eq_exp_pow_thetaExponent` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=822652b2fee5 noted=822652b2fee5 -->

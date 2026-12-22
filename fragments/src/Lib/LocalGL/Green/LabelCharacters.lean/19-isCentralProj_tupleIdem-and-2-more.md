@@ -43,9 +43,9 @@ content_hash: 1738c7249bd9
 - [`piTensorElem_mul_eq_zero`](../../../General/Groups/CharacterTheory.lean/25-piTensorElem_mul_eq_zero-and-2-more.md#frag-6146bbdc) · `src/Lib/General/Groups/CharacterTheory.lean`
 
 **Used by:**
-- [`IsLiftSetting.typeProjection_eq_self_of_mem_range`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/38-IsLiftSetting.typeProjection_eq_self_of_mem_range.md#frag-4157861b) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`IsLiftSetting.isSymmetric_typeProjection`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/37-IsLiftSetting.card_le-and-2-more.md#frag-712673ba) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/07-chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms.md#frag-ed98481f) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`IsLiftSetting.isSymmetric_typeProjection`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/37-IsLiftSetting.card_le-and-2-more.md#frag-712673ba) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`IsLiftSetting.typeProjection_eq_self_of_mem_range`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/38-IsLiftSetting.typeProjection_eq_self_of_mem_range.md#frag-4157861b) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`IsLiftGenerator.typeProjection_eq_zero_or_mem_range`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/23-IsLiftGenerator.typeProjection_eq_zero_or_mem_range.md#frag-1c1cbb4f) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`range_tupleIdem_le`](../../../../New/Determinant/Chain/NormOfChain.lean/18-range_tupleIdem_le.md#frag-6dcdd4bd) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`isCentralProj_goodIdempotentAbove`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/12-isCentralProj_goodIdempotentAbove.md#frag-ce3455b0) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`

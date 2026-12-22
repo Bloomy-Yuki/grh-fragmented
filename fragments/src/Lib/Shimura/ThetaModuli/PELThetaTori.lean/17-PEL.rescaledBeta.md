@@ -40,28 +40,28 @@ content_hash: e60af30ac730
 - [`PEL`](03-PEL.md#frag-2cefcf8f)
 
 **Used by:**
-- [`valuation_multiplier_mul_bicharacter_eq_one`](52-valuation_multiplier_mul_bicharacter_eq_one.md#frag-13176866)
-- [`riemannForm_intAction_rescaledBeta`](30-riemannForm_intAction_rescaledBeta.md#frag-157230ff)
-- [`riemannPhase_rescaledBeta_eq`](37-riemannPhase_rescaledBeta_eq.md#frag-16ce328f)
-- [`intAction_rescaledBeta_mem_latticeOver`](29-intAction_rescaledBeta_mem_latticeOver.md#frag-2a834d75)
-- [`thetaShift_thetaProduct`](../../ThetaNormality/RiemannRelation.lean/06-thetaShift_thetaProduct.md#frag-2afd412b) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
-- [`riemann_relation`](../../ThetaNormality/RiemannRelation.lean/08-riemann_relation.md#frag-36896159) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
-- [`isAppellHumbert_of_le`](31-isAppellHumbert_of_le.md#frag-39fcf4a1)
-- [`thetaShift_thetaCoord`](50-thetaShift_thetaCoord.md#frag-47dab24c)
-- [`thetaCoord`](44-thetaCoord.md#frag-668b7754)
-- [`thetaCoord_eq_normalizedShift`](48-thetaCoord_eq_normalizedShift.md#frag-912cc168)
-- [`bicharacter`](38-bicharacter.md#frag-a492f247)
 - [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e)
-- [`exists_thetaCoord_sign_smul`](51-exists_thetaCoord_sign_smul.md#frag-b85d695b)
-- [`thetaShift_periodPoint_thetaProduct`](../../ThetaNormality/RiemannRelation.lean/07-thetaShift_periodPoint_thetaProduct.md#frag-e3ee192f) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`intAction_rescaledBeta_mem_latticeOver`](29-intAction_rescaledBeta_mem_latticeOver.md#frag-2a834d75)
+- [`riemannForm_intAction_rescaledBeta`](30-riemannForm_intAction_rescaledBeta.md#frag-157230ff)
+- [`isAppellHumbert_of_le`](31-isAppellHumbert_of_le.md#frag-39fcf4a1)
+- [`riemannPhase_rescaledBeta_eq`](37-riemannPhase_rescaledBeta_eq.md#frag-a803615d)
+- [`bicharacter`](38-bicharacter.md#frag-a492f247)
+- [`thetaCoord`](44-thetaCoord.md#frag-668b7754)
 - [`thetaCoord_eq_of_mem_lagrangian`](47-thetaCoord_eq_of_mem_lagrangian.md#frag-f17ff4e0)
+- [`thetaCoord_eq_normalizedShift`](48-thetaCoord_eq_normalizedShift.md#frag-93fb9d04)
+- [`thetaShift_thetaCoord`](50-thetaShift_thetaCoord.md#frag-47dab24c)
+- [`exists_thetaCoord_sign_smul`](51-exists_thetaCoord_sign_smul.md#frag-b85d695b)
+- [`valuation_multiplier_mul_bicharacter_eq_one`](52-valuation_multiplier_mul_bicharacter_eq_one.md#frag-13176866)
+- [`thetaShift_thetaProduct`](../../ThetaNormality/RiemannRelation.lean/06-thetaShift_thetaProduct.md#frag-2afd412b) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`thetaShift_periodPoint_thetaProduct`](../../ThetaNormality/RiemannRelation.lean/07-thetaShift_periodPoint_thetaProduct.md#frag-e3ee192f) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`riemann_relation`](../../ThetaNormality/RiemannRelation.lean/08-riemann_relation.md#frag-36896159) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 <!-- /frag:links -->
 
 <a id="frag-b2663af6"></a>
 ## 1 · `PEL.rescaledBeta` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b559257225e0 noted=b559257225e0 -->

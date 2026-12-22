@@ -22,7 +22,7 @@
 | 10 | [Short theorems: `tendsto_sub_mul_of_continuousAt`, `analyticOrderAt_entireL_ne_top`, `analyticOrderNatAt_entireL_eq_zero_iff`](10-tendsto_sub_mul_of_continuousAt-and-2-more.md) | theorems | 179–194 | — | — | ⬜ | *not described yet* |
 | 11 | [`tendsto_sub_mul_logDeriv_entireL_analyticOrderNatAt`](11-tendsto_sub_mul_logDeriv_entireL_analyticOrderNatAt.md) | lemma | 197–230 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ImaginaryQuadraticField.lean](../../General/NumberTheory/ImaginaryQuadraticField.lean/README.md)
+**Uses files:** [`src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`](../../General/NumberTheory/ImaginaryQuadraticField.lean/README.md)
 
-**Used by files:** [Landau.lean](../Landau.lean/README.md) · [LFunctionGrowth.lean](../PrimeNumberTheorem/LFunctionGrowth.lean/README.md) · [Tauberian.lean](../PrimeNumberTheorem/Tauberian.lean/README.md) · [QuadraticTwist.lean](../QuadraticTwist.lean/README.md) · [ChowlaSelberg.lean](../../CM/ChowlaSelberg.lean/README.md) · [SiegelClassSum.lean](../../SiegelWeil/OneVector/SiegelClassSum.lean/README.md) · [PrimeError.lean](../../../New/Reduction/Zeros/PrimeError.lean/README.md)
+**Used by files:** [`src/Lib/Analytic/Landau.lean`](../Landau.lean/README.md) · [`src/Lib/Analytic/QuadraticTwist.lean`](../QuadraticTwist.lean/README.md) · [`src/Lib/Analytic/PrimeNumberTheorem/LFunctionGrowth.lean`](../PrimeNumberTheorem/LFunctionGrowth.lean/README.md) · [`src/Lib/Analytic/PrimeNumberTheorem/Tauberian.lean`](../PrimeNumberTheorem/Tauberian.lean/README.md) · [`src/Lib/CM/ChowlaSelberg.lean`](../../CM/ChowlaSelberg.lean/README.md) · [`src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`](../../SiegelWeil/OneVector/SiegelClassSum.lean/README.md) · [`src/New/Reduction/Zeros/PrimeError.lean`](../../../New/Reduction/Zeros/PrimeError.lean/README.md)
 <!-- /frag:index -->

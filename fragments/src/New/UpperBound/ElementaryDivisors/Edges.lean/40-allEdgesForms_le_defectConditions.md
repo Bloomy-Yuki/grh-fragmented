@@ -52,7 +52,7 @@ content_hash: 296a362304bc
 ## 1 · `allEdgesForms_le_defectConditions` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=abbaaea79ef2 noted=abbaaea79ef2 -->

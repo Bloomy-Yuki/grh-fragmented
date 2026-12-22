@@ -44,23 +44,23 @@ content_hash: 54b74a2babfb
 - [`blockMatrix_preserves_signMatrix`](36-blockMatrix_preserves_signMatrix.md#frag-091cdc7a)
 
 **Used by:**
+- [`adeleMatrix_mulVec_adelicSum`](../../Construction/AdelicRepresentation.lean/05-adeleMatrix_mulVec_adelicSum.md#frag-9170ee9f) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`adelicAction`](../../Construction/AdelicRepresentation.lean/09-adelicAction.md#frag-9c3e95d9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`omega_integrated`](../../Construction/VacuumProjections.lean/15-omega_integrated.md#frag-b43bb4d1) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`pairHomInf`](../../DualPair/WeilAction.lean/17-pairHomInf.md#frag-a1f8e9e6) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`vacuumFn_mulVec_of_mem_maxCompact`](../../DualPair/WeilAction.lean/24-vacuumFn_mulVec_of_mem_maxCompact.md#frag-7a11123a) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`realMultiplier_blockU`](38-realMultiplier_blockU.md#frag-aeb5129f)
+- [`realWeil_piTensor`](39-realWeil_piTensor.md#frag-e824389b)
 - [`zeroTermFin`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/02-zeroTermFin.md#frag-013618af) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`exists_zeroTerm_rho_integrated_eq`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/07-exists_zeroTerm_rho_integrated_eq.md#frag-2ad776c7) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`zeroTermFin_finHeisenbergOp_stringMap_ne_zero`](../../../../New/UpperBound/Seesaw/Frequency.lean/07-zeroTermFin_finHeisenbergOp_stringMap_ne_zero.md#frag-2b655f9c) · `src/New/UpperBound/Seesaw/Frequency.lean`
-- [`vacuumFn_mulVec_of_mem_maxCompact`](../../DualPair/WeilAction.lean/24-vacuumFn_mulVec_of_mem_maxCompact.md#frag-7a11123a) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`adeleMatrix_mulVec_adelicSum`](../../Construction/AdelicRepresentation.lean/05-adeleMatrix_mulVec_adelicSum.md#frag-9170ee9f) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`adelicAction`](../../Construction/AdelicRepresentation.lean/09-adelicAction.md#frag-9c3e95d9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`omega_integrated`](../../Construction/VacuumProjections.lean/15-omega_integrated.md#frag-a081f1ce) · `src/Lib/Weil/Construction/VacuumProjections.lean`
-- [`pairHomInf`](../../DualPair/WeilAction.lean/17-pairHomInf.md#frag-a1f8e9e6) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`realMultiplier_blockU`](38-realMultiplier_blockU.md#frag-aeb5129f)
-- [`realWeil_piTensor`](39-realWeil_piTensor.md#frag-e824389b)
 <!-- /frag:links -->
 
 <a id="frag-4e7042e6"></a>
 ## 1 · `blockU` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c95323a05b64 noted=c95323a05b64 -->

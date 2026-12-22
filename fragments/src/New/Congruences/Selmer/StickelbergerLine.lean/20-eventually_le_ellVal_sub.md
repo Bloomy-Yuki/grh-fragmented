@@ -52,7 +52,7 @@ content_hash: 63f612ebe9e2
 ## 1 · `eventually_le_ellVal_sub` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c8ec2fb42491 noted=c8ec2fb42491 -->

@@ -47,7 +47,7 @@ content_hash: b7de8ef5694c
 ## 1 · `measurePreserving_join_coordinates` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0610eb781419 noted=0610eb781419 -->

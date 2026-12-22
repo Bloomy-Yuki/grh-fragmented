@@ -40,21 +40,21 @@ content_hash: 429b1420e60f
 - [`rankAt_eq_succ`](../../SchurModule/WeylKernel.lean/17-rankAt_eq_succ.md#frag-678f06d2) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 
 **Used by:**
-- [`leadingMinorAlong_newRowOrder_zero`](21-leadingMinorAlong_newRowOrder_zero.md#frag-0309c8d0)
-- [`exists_eval_detPowToPoly_eq_mul_branchKernel`](../IntegralMap.lean/09-exists_eval_detPowToPoly_eq_mul_branchKernel.md#frag-0f14e891) · `src/Lib/GLn/Branching/IntegralMap.lean`
 - [`exists_cyclic_lower_triangular`](../IntegralMap.lean/03-exists_cyclic_lower_triangular.md#frag-4b16d312) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`newRowOrder_symm_of_val_eq_succAbove`](20-newRowOrder_symm_of_val_eq_succAbove.md#frag-841cb065)
-- [`branchRows`](17-leadingMinorAlong-and-1-more.md#frag-9a9721f4)
-- [`prod_det_blockScalar_branchRows`](23-prod_det_blockScalar_branchRows.md#frag-cff81e34)
+- [`exists_eval_detPowToPoly_eq_mul_branchKernel`](../IntegralMap.lean/09-exists_eval_detPowToPoly_eq_mul_branchKernel.md#frag-0f14e891) · `src/Lib/GLn/Branching/IntegralMap.lean`
 - [`rowSubst_branchVector`](04-rowSubst_branchVector.md#frag-d1c8f802)
+- [`branchRows`](17-leadingMinorAlong-and-1-more.md#frag-9a9721f4)
+- [`newRowOrder_symm_of_val_eq_succAbove`](20-newRowOrder_symm_of_val_eq_succAbove.md#frag-841cb065)
+- [`leadingMinorAlong_newRowOrder_zero`](21-leadingMinorAlong_newRowOrder_zero.md#frag-0309c8d0)
 - [`leadingMinorAlong_newRowOrder_top`](22-leadingMinorAlong_newRowOrder_top.md#frag-f7e882a3)
+- [`prod_det_blockScalar_branchRows`](23-prod_det_blockScalar_branchRows.md#frag-cff81e34)
 <!-- /frag:links -->
 
 <a id="frag-2f885c33"></a>
 ## 1 · `newRowOrder` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6330255ee7c6 noted=6330255ee7c6 -->

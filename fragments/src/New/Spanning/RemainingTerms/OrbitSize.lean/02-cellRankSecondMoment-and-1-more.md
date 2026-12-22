@@ -42,21 +42,21 @@ content_hash: 0eca9c01c94b
 - [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`sum_termSize_mul_not_inSameLinkClass_le`](../Sum.lean/14-sum_termSize_mul_not_inSameLinkClass_le.md#frag-0311410f) · `src/New/Spanning/RemainingTerms/Sum.lean`
-- [`cellRankSecondMoment_le_mainSecondMoment`](../Sum.lean/12-cellRankSecondMoment_le_mainSecondMoment.md#frag-0b6c4ff7) · `src/New/Spanning/RemainingTerms/Sum.lean`
-- [`sum_termSize_mul_le`](../Sum.lean/10-sum_termSize_mul_le.md#frag-200150a1) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`cellRankSecondMoment_nonneg`, `orbitBound_top`](04-IsNear.termDiscNorm_le-and-2-more.md#frag-c809d85f)
+- [`div_tailScale_pow_mul_identitySecondMoment_le_cellRankSecondMoment`](../SchurOrbit.lean/29-div_tailScale_pow_mul_identitySecondMoment_le_cellRankSecond.md#frag-deaa5ef4) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`tsum_amplitudeMajorant_orbit_le`](../SchurOrbit.lean/31-tsum_amplitudeMajorant_orbit_le.md#frag-20231538) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`termSize_sq_le`](../Sum.lean/06-termSize_sq_le.md#frag-2eae71a2) · `src/New/Spanning/RemainingTerms/Sum.lean`
-- [`div_tailScale_pow_mul_identitySecondMoment_le_cellRankSecondMoment`](../SchurOrbit.lean/29-div_tailScale_pow_mul_identitySecondMoment_le_cellRankSecond.md#frag-4141707c) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`IsNearPairOverAgreeingBlock.termSize_mul_le`](../Sum.lean/07-IsNearPairOverAgreeingBlock.termSize_mul_le.md#frag-50fd6bed) · `src/New/Spanning/RemainingTerms/Sum.lean`
 - [`IsNearPairOverAgreeingBlock.ofReal_termSize_mul_le`](../Sum.lean/08-IsNearPairOverAgreeingBlock.ofReal_termSize_mul_le.md#frag-55497ef5) · `src/New/Spanning/RemainingTerms/Sum.lean`
-- [`cellRankSecondMoment_nonneg`, `orbitBound_top`](04-IsNear.termDiscNorm_le-and-2-more.md#frag-c809d85f)
-- [`prod_pairingBoundSq_le`](13-prod_pairingBoundSq_le.md#frag-1281efce)
-- [`enorm_amplitudeSum_le_orbitBound`](../Size.lean/20-enorm_amplitudeSum_le_orbitBound.md#frag-2bb56b08) · `src/New/Spanning/RemainingTerms/Size.lean`
-- [`enorm_amplitudeSum_le_orbitBound_top`](../Size.lean/17-enorm_amplitudeSum_le_orbitBound_top.md#frag-42794518) · `src/New/Spanning/RemainingTerms/Size.lean`
-- [`IsNear.inv_pow_le_orbitBound`](06-IsNear.inv_pow_le_orbitBound.md#frag-500556db)
-- [`enorm_amplitudeSum_le_of_termDiscNorm_le`](../Size.lean/19-enorm_amplitudeSum_le_of_termDiscNorm_le.md#frag-8f0e5d59) · `src/New/Spanning/RemainingTerms/Size.lean`
+- [`sum_termSize_mul_le`](../Sum.lean/10-sum_termSize_mul_le.md#frag-200150a1) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`cellRankSecondMoment_le_mainSecondMoment`](../Sum.lean/12-cellRankSecondMoment_le_mainSecondMoment.md#frag-92158324) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`sum_termSize_mul_not_inSameLinkClass_le`](../Sum.lean/14-sum_termSize_mul_not_inSameLinkClass_le.md#frag-0311410f) · `src/New/Spanning/RemainingTerms/Sum.lean`
 - [`termSize`](../Data.lean/03-IsNearPairOverAgreeingBlock-and-2-more.md#frag-cd93737b) · `src/New/Spanning/RemainingTerms/Data.lean`
+- [`IsNear.inv_pow_le_orbitBound`](06-IsNear.inv_pow_le_orbitBound.md#frag-500556db)
+- [`prod_pairingBoundSq_le`](13-prod_pairingBoundSq_le.md#frag-1281efce)
+- [`enorm_amplitudeSum_le_orbitBound_top`](../Size.lean/17-enorm_amplitudeSum_le_orbitBound_top.md#frag-42794518) · `src/New/Spanning/RemainingTerms/Size.lean`
+- [`enorm_amplitudeSum_le_of_termDiscNorm_le`](../Size.lean/19-enorm_amplitudeSum_le_of_termDiscNorm_le.md#frag-8f0e5d59) · `src/New/Spanning/RemainingTerms/Size.lean`
+- [`enorm_amplitudeSum_le_orbitBound`](../Size.lean/20-enorm_amplitudeSum_le_orbitBound.md#frag-30f59f35) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`enorm_amplitudeSum_mul_le`](../Sum.lean/21-enorm_amplitudeSum_mul_le.md#frag-d1f07ae4) · `src/New/Spanning/RemainingTerms/Sum.lean`
 <!-- /frag:links -->
 

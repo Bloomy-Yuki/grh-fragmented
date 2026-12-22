@@ -41,30 +41,30 @@ content_hash: 46b3665f1195
 - [`isPrimitiveRoot_zeta`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-50336869) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`relDifferentGen`](16-relDifferentGen.md#frag-055f2282)
-- [`map_galOfPlaceInt_zetaInt_inj`](37-map_galOfPlaceInt_zetaInt_inj.md#frag-0d3b77f4)
-- [`exists_unit_prod_phi_eq_one_and_mul_star_eq`](../WeilData.lean/23-exists_unit_prod_phi_eq_one_and_mul_star_eq.md#frag-16a91604) · `src/New/Derivatives/Field/WeilData.lean`
+- [`coe_zetaInt`, `isPrimitiveRoot_zetaInt`](06-coe_zetaInt-and-1-more.md#frag-b4d5c09d)
+- [`star_zetaInt_pow_mul_zetaInt_pow_eq_one`](08-coe_sqrtNegDInE-and-7-more.md#frag-9664dd69)
 - [`adjoin_betaKInE_zetaInt_eq_top`](14-differentIdeal_eq_span_derivative_cyclotomic-and-2-more.md#frag-1a72b140)
-- [`ringHom_ext_zetaInt_betaKInE`](33-ringHom_ext_zetaInt_betaKInE.md#frag-3def1e7c)
-- [`valuation_map_relDifferentGen`](../WeilData.lean/10-valuation_map_relDifferentGen.md#frag-5b9de8ec) · `src/New/Derivatives/Field/WeilData.lean`
-- [`forall_map_galOfPlaceInt_eq_pow_iff`](35-forall_map_galOfPlaceInt_eq_pow_iff.md#frag-65e6ae71)
-- [`norm_phi_coeff_cyclotomicQuotient_le`](../../Vacuum/ShortVectors.lean/32-norm_phi_coeff_cyclotomicQuotient_le.md#frag-68f5dfd0) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`natCast_eq_neg_one_of_star_eq`](52-natCast_eq_neg_one_of_star_eq.md#frag-6fe7f89f)
+- [`relDifferentGen`](16-relDifferentGen.md#frag-055f2282)
 - [`relDifferentGen_eq_prod_sub`](17-relDifferentGen_dvd_q1-and-5-more.md#frag-796aa27c)
 - [`exists_unit_mul_zetaInt_sub_real`](18-exists_unit_mul_zetaInt_sub_real.md#frag-84dd5b32)
-- [`star_zetaInt_pow_mul_zetaInt_pow_eq_one`](08-coe_sqrtNegDInE-and-7-more.md#frag-9664dd69)
-- [`monic_cyclotomicQuotient`, `X_sub_C_mul_cyclotomicQuotient`](../../Vacuum/ShortVectors.lean/15-X_sub_C_mul_cyclotomicQuotient-and-2-more.md#frag-9aba16bd) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`isPrimitiveRoot_zetaInt`, `coe_zetaInt`](06-coe_zetaInt-and-1-more.md#frag-aef9ba3b)
 - [`exists_unit_mul_relDifferentGen_real`](19-exists_unit_mul_relDifferentGen_real.md#frag-b40c1497)
+- [`ringHom_ext_zetaInt_betaKInE`](33-ringHom_ext_zetaInt_betaKInE.md#frag-3def1e7c)
+- [`forall_map_galOfPlaceInt_eq_pow_iff`](35-forall_map_galOfPlaceInt_eq_pow_iff.md#frag-65e6ae71)
+- [`map_galOfPlaceInt_zetaInt_inj`](37-map_galOfPlaceInt_zetaInt_inj.md#frag-d980b5a8)
+- [`natCast_eq_neg_one_of_star_eq`](52-natCast_eq_neg_one_of_star_eq.md#frag-6fe7f89f)
+- [`valuation_map_relDifferentGen`](../WeilData.lean/10-valuation_map_relDifferentGen.md#frag-5b9de8ec) · `src/New/Derivatives/Field/WeilData.lean`
+- [`exists_unit_prod_phi_eq_one_and_mul_star_eq`](../WeilData.lean/23-exists_unit_prod_phi_eq_one_and_mul_star_eq.md#frag-16a91604) · `src/New/Derivatives/Field/WeilData.lean`
 - [`isTightFrame_orbit`](../../Vacuum/ShortVectors.lean/13-isTightFrame_orbit.md#frag-bebceb6c) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`cyclotomicQuotient`](../../Vacuum/ShortVectors.lean/14-ceilLogQ1-and-2-more.md#frag-d0845233) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`X_sub_C_mul_cyclotomicQuotient`, `monic_cyclotomicQuotient`](../../Vacuum/ShortVectors.lean/15-X_sub_C_mul_cyclotomicQuotient-and-2-more.md#frag-f07f8b35) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`norm_phi_coeff_cyclotomicQuotient_le`](../../Vacuum/ShortVectors.lean/32-norm_phi_coeff_cyclotomicQuotient_le.md#frag-68f5dfd0) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 <!-- /frag:links -->
 
 <a id="frag-fa46a62f"></a>
 ## 1 · `zetaInt` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=53eb8ffe56bc noted=53eb8ffe56bc -->

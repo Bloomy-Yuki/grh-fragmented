@@ -54,15 +54,15 @@ content_hash: b4262718f2af
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum`](06-IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum.md#frag-00232a70)
 - [`IsWeakChainDatum.gaugeLe_restrictedChain_one`](05-IsWeakChainDatum.gaugeLe_restrictedChain_one.md#frag-849dd27e)
+- [`IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum`](06-IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum.md#frag-00232a70)
 <!-- /frag:links -->
 
 <a id="frag-f60761d2"></a>
 ## 1 · `IsWeakChainDatum.gaugeLe_restrictedChain_of_mem_raises` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=889ff156f0d7 noted=889ff156f0d7 -->

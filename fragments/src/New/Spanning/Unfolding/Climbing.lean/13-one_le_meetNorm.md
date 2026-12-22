@@ -41,16 +41,16 @@ content_hash: d72d7b223212
 - [`prod_le_meetNorm`](12-prod_le_meetNorm.md#frag-ff46203f)
 
 **Used by:**
+- [`torsionIndex_mul_discriminant_commonPart_le`](../../RemainingTerms/Gain.lean/18-torsionIndex_mul_discriminant_commonPart_le.md#frag-a537ad11) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`isLatticeOfRank_and_pairDiscriminant_le`](../../RemainingTerms/Gain.lean/27-isLatticeOfRank_and_pairDiscriminant_le.md#frag-47d751ee) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`IsNearPairOverAgreeingBlock.pairDiscriminant_sq_le`](../../RemainingTerms/Sum.lean/03-IsNearPairOverAgreeingBlock.pairDiscriminant_sq_le.md#frag-94e93f0e) · `src/New/Spanning/RemainingTerms/Sum.lean`
-- [`torsionIndex_mul_discriminant_commonPart_le`](../../RemainingTerms/Gain.lean/18-torsionIndex_mul_discriminant_commonPart_le.md#frag-a537ad11) · `src/New/Spanning/RemainingTerms/Gain.lean`
 <!-- /frag:links -->
 
 <a id="frag-50559ca6"></a>
 ## 1 · `one_le_meetNorm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fff813a72896 noted=fff813a72896 -->

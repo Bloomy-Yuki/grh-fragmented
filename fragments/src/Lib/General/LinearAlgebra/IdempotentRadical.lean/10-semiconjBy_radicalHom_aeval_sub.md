@@ -45,8 +45,8 @@ content_hash: efbd6b926e50
 - [`semiconjBy_one_add_aeval_sub`](08-semiconjBy_one_add_aeval_sub.md#frag-49261d9b)
 
 **Used by:**
-- [`exists_splittingRadical_conj`](../../../Shimura/TraceFormula/MarkedDefiniteSums.lean/17-exists_splittingRadical_conj.md#frag-29f8a505) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 - [`exists_conj_eq_mul_radicalHom`](../../../Adelic/TraceFormula/CoprimeFactors.lean/45-exists_conj_eq_mul_radicalHom.md#frag-f39ecda9) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`exists_splittingRadical_conj`](../../../Shimura/TraceFormula/MarkedDefiniteSums.lean/17-exists_splittingRadical_conj.md#frag-29f8a505) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-e0784717"></a>

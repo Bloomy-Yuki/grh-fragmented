@@ -39,10 +39,10 @@ content_hash: aee9cd881962
 - [`pointEquiv`](14-pointEquiv.md#frag-105a78d4)
 
 **Used by:**
-- [`Variety.exists_isThetaStructure`](../../ThetaModuli/FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-00f90fb0) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`pullSection_comp`](16-pullSection_comp-and-3-more.md#frag-40a25cb5)
 - [`translation_comp`](17-translation_comp.md#frag-85b19667)
 - [`exists_hom_baseChange`](18-exists_hom_baseChange.md#frag-cdb4680d)
+- [`Variety.exists_isThetaStructure`](../../ThetaModuli/FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-00f90fb0) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: aee9cd881962
 ## 1 · `pullSection` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=509238ebf04d noted=509238ebf04d -->

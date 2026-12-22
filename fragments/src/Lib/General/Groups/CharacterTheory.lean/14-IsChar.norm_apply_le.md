@@ -47,7 +47,7 @@ content_hash: 7343b4ff5f4d
 ## 1 · `IsChar.norm_apply_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0cfa80dbbb62 noted=0cfa80dbbb62 -->

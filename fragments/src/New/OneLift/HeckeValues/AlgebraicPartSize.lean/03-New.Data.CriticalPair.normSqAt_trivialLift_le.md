@@ -60,6 +60,7 @@ content_hash: eaaabbfa0bf7
 - [`trivialLift_apply`](../AlgebraicPartIntegrality.lean/06-trivialLift_apply.md#frag-531a9cd7) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`sqrt_weylNormSq_sum_le`](../../../../Lib/General/LinearAlgebra/MatrixNormBounds.lean/06-sqrt_weylNormSq_sum_le.md#frag-7ce508c7) · `src/Lib/General/LinearAlgebra/MatrixNormBounds.lean`
 - [`LevelPlaces.TwistGL`](../../../UpperBound/Objects/AuxiliaryPair.lean/26-LevelPlaces.TwistGL-and-2-more.md#frag-d1d75e3e) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`classSum_le_card_mul_sq`](../../../../Lib/Adelic/Hecke/ClassSums.lean/43-classSum_le_card_mul_sq.md#frag-2a6622d8) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
 - [`New.Data.CriticalPair.norm_map_integralAlgebraicPart_le`](05-New.Data.CriticalPair.norm_map_integralAlgebraicPart_le.md#frag-6f7e660c)
@@ -133,7 +134,7 @@ TODO(agent): one line saying what this block is.
         classSum_le_card_mul_sq h_value
     _ ≤ exp (D.x ^ 30) * (exp (D.x ^ 30) * C) ^ 2 := by gcongr
 ```
-<sub>`frag:39e1071f` · L97–122 · uses [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`card_stdClasses_le_exp`](../../../UpperBound/Size/Estimates.lean/15-card_stdClasses_le_exp.md#frag-4c26c891), [`principalLevel_le_chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/28-range_chosenPlace-and-1-more.md#frag-cbd4cce3), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c), [`principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22) +10 more</sub>
+<sub>`frag:39e1071f` · L97–122 · uses [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`card_stdClasses_le_exp`](../../../UpperBound/Size/Estimates.lean/15-card_stdClasses_le_exp.md#frag-4c26c891), [`principalLevel_le_chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/28-range_chosenPlace-and-1-more.md#frag-cbd4cce3), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c), [`principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

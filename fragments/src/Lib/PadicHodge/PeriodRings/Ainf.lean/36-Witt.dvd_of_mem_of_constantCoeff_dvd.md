@@ -41,10 +41,10 @@ content_hash: fcfa38ed9528
 - [`mem_range_of_approx`](../../../General/Algebra/AdicCompletion.lean/43-mem_range_of_approx.md#frag-0c2600b8) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`mu_dvd_of_theta_frobEnd`](57-mu_dvd_of_theta_frobEnd.md#frag-1115a66d)
-- [`dvd_of_forall_exists_sub_mem_span_pow`](61-dvd_of_forall_exists_sub_mem_span_pow.md#frag-379f026d)
 - [`ker_theta`](../../../PadicComparison/Descent/TestCovers.lean/09-ker_theta.md#frag-c4a79530) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`theta_eq_zero_iff_dvd_of_untilt_dvd`](39-theta_eq_zero_iff_dvd_of_untilt_dvd.md#frag-d419d0c3)
+- [`mu_dvd_of_theta_frobEnd`](57-mu_dvd_of_theta_frobEnd.md#frag-1115a66d)
+- [`dvd_of_forall_exists_sub_mem_span_pow`](61-dvd_of_forall_exists_sub_mem_span_pow.md#frag-379f026d)
 <!-- /frag:links -->
 
 <a id="frag-ab6f7e53"></a>

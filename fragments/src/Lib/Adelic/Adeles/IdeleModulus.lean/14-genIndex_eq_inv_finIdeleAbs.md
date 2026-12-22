@@ -51,12 +51,12 @@ content_hash: 265f0487c7a7
 - [`mem_of_locIdele_mem`](../../../ClassField/Places/Ideles.lean/06-mem_of_locIdele_mem.md#frag-e624f54b) · `src/Lib/ClassField/Places/Ideles.lean`
 
 **Used by:**
+- [`map_mulVec_haar_finAdele`](16-map_mulVec_haar_finAdele.md#frag-b38d9ef2)
 - [`New.genIndex_algebraMap`](20-New.genIndex_algebraMap-and-1-more.md#frag-540c0652)
 - [`measurePreserving_idele_mul`](../../../ClassField/HeckeL/IdelicThetaSum.lean/07-measurePreserving_idele_mul.md#frag-98df1abb) · `src/Lib/ClassField/HeckeL/IdelicThetaSum.lean`
-- [`one_le_ideleAbs_det_mul_sqrt`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/17-one_le_ideleAbs_det_mul_sqrt.md#frag-ada46fe7) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
-- [`map_mulVec_haar_finAdele`](16-map_mulVec_haar_finAdele.md#frag-b38d9ef2)
 - [`exists_fundamental_domain_classLattice`](../../../General/NumberTheory/LatticeCovolumes.lean/22-exists_fundamental_domain_classLattice.md#frag-de6ed506) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
 - [`Modulus.finIdeleAbs_generator`](../../../Weil/DualPair/Flip.lean/15-Modulus.finIdeleAbs_generator.md#frag-ef41ed19) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`one_le_ideleAbs_det_mul_sqrt`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/17-one_le_ideleAbs_det_mul_sqrt.md#frag-ada46fe7) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-740cff28"></a>

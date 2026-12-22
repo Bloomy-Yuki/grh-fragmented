@@ -32,7 +32,7 @@
 | 20 | [`pairTheta_modDatum_decay`](20-pairTheta_modDatum_decay.md) | lemma | 566–592 | — | — | ⬜ | *not described yet* |
 | 21 | [`pairTheta_modDatum_decay_of_rightInv`](21-pairTheta_modDatum_decay_of_rightInv.md) | lemma | 595–626 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ShortIsotropicVectors.lean](../ShortIsotropicVectors.lean/README.md) · [ThetaLiftConvergence.lean](../ThetaLiftConvergence.lean/README.md)
+**Uses files:** [`src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`](../ShortIsotropicVectors.lean/README.md) · [`src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`](../ThetaLiftConvergence.lean/README.md)
 
-**Used by files:** [TameModulus.lean](../../../ClassField/HeckeCharacter/TameModulus.lean/README.md) · [LevelModulus.lean](../../../General/Algebra/LevelModulus.lean/README.md) · [ThetaIntegrals.lean](../ThetaIntegrals.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/HeckeCharacter/TameModulus.lean`](../../../ClassField/HeckeCharacter/TameModulus.lean/README.md) · [`src/Lib/General/Algebra/LevelModulus.lean`](../../../General/Algebra/LevelModulus.lean/README.md) · [`src/Lib/Weil/DualPair/ThetaIntegrals.lean`](../ThetaIntegrals.lean/README.md)
 <!-- /frag:index -->

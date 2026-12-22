@@ -41,18 +41,18 @@ content_hash: b2f89d18dd44
 - [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
-- [`insepDegree_piPrime_le`](22-insepDegree_piPrime_le.md#frag-12f1fbd9)
-- [`insepDegree_eq_one`, `insepDegree_pow`, `insepDegree_mul`](14-insepDegree_mul-and-2-more.md#frag-3caa774b)
-- [`reducedOrder_rescale`](13-reducedOrder_rescale.md#frag-6e52fd26)
 - [`isUnit_coeff_primeNorm_of_rescale_formalParam_eq`](../FormalParameter.lean/07-isUnit_coeff_primeNorm_of_rescale_formalParam_eq.md#frag-af86985f) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
-- [`insepDegree_le`](21-insepDegree_le.md#frag-ca7b9e3c)
+- [`reducedOrder_rescale`](13-reducedOrder_rescale.md#frag-6e52fd26)
+- [`insepDegree_mul`, `insepDegree_eq_one`, `insepDegree_pow`](14-insepDegree_mul-and-2-more.md#frag-a0dff329)
+- [`insepDegree_le`](21-insepDegree_le.md#frag-cc09ba83)
+- [`insepDegree_piPrime_le`](22-insepDegree_piPrime_le.md#frag-12f1fbd9)
 <!-- /frag:links -->
 
 <a id="frag-e99d4e55"></a>
 ## 1 · `insepDegree` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=667ca01efa7d noted=667ca01efa7d -->

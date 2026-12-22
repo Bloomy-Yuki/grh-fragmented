@@ -54,7 +54,7 @@ content_hash: 1cb02dd04b33
 ## 1 · `_root_.New.Space.coordMatrix_mul_natCast_smul_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ec6d15ba5b01 noted=ec6d15ba5b01 -->

@@ -50,8 +50,8 @@ content_hash: 9530f958800b
 - [`pairTheta_mul`](../WeilAction.lean/15-pairTheta_mul-and-1-more.md#frag-50283b9a) · `src/Lib/Weil/DualPair/WeilAction.lean`
 
 **Used by:**
-- [`normalizedDescent_productForm`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/09-normalizedDescent_productForm.md#frag-0d4a8729) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`modKernel_mul_of_reductionGL_eq_one`](../HolomorphicData.lean/09-modKernel_mul_of_reductionGL_eq_one.md#frag-8c32eeb2) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
+- [`normalizedDescent_productForm`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/09-normalizedDescent_productForm.md#frag-0d4a8729) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`integral_mul_modKernel_sum_translates`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/11-integral_mul_modKernel_sum_translates.md#frag-d44ba19d) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
 - [`carrierForm_mem_rapidOfLevel_and_isAdelicHol`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/09-carrierForm_mem_rapidOfLevel_and_isAdelicHol.md#frag-ef516697) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->

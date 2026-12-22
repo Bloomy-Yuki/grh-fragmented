@@ -42,21 +42,21 @@ content_hash: 78735101cceb
 - [`primeBelowPlus`](02-IsNuSplitPlace-and-1-more.md#frag-07996f96)
 
 **Used by:**
-- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d)
-- [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9)
-- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
-- [`New.Selmer.exists_isKummerMap_notMem_span`](../TrianglePrimes.lean/05-New.Selmer.exists_isKummerMap_notMem_span.md#frag-65ae47af) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`IsKummerMap.sum_eq_zero`](36-IsKummerMap.sum_eq_zero.md#frag-65c01213)
 - [`mem_familyPrimes`](25-mem_familyPrimes.md#frag-6eef2487)
-- [`New.Selmer.TriangleEntry.MayFollow`](../TrianglePrimes.lean/13-New.Selmer.TriangleEntry.MayFollow.md#frag-d6d1e23a) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9)
+- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-949f0c32)
+- [`IsKummerMap.sum_eq_zero`](36-IsKummerMap.sum_eq_zero.md#frag-65c01213)
 - [`IsKummerMap.nsmul_apply_tameGenerator_eq_zero`](39-IsKummerMap.nsmul_apply_tameGenerator_eq_zero.md#frag-d8ee4d99)
+- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-670dd6f1)
+- [`New.Selmer.exists_isKummerMap_notMem_span`](../TrianglePrimes.lean/05-New.Selmer.exists_isKummerMap_notMem_span.md#frag-65ae47af) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`New.Selmer.TriangleEntry.MayFollow`](../TrianglePrimes.lean/13-New.Selmer.TriangleEntry.MayFollow.md#frag-d6d1e23a) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-43046d13"></a>
 ## 1 · `familyPrimes` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c4a8922205f9 noted=c4a8922205f9 -->

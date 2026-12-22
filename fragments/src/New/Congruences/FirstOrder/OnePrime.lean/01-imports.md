@@ -35,16 +35,15 @@ content_hash: f2567f4c648b
 <!-- frag:links -->
 **Source:** [`src/New/Congruences/FirstOrder/OnePrime.lean` L2–54](../../../../../../src/New/Congruences/FirstOrder/OnePrime.lean#L2-L54) · **File overview:** [OnePrime.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Weil/Unramified/HeckeGL.lean`](../../../../Lib/Weil/Unramified/HeckeGL.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-66d93c84"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=681039615542 noted=681039615542 -->
@@ -55,10 +54,7 @@ import Lib.Weil.Unramified.HeckeGL
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-1c1510ad"></a>

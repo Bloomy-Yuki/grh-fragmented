@@ -51,7 +51,7 @@ content_hash: 0ed5da69ec6a
 ## 1 · `exists_invLastRows_iff_transpose` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3b86c5556c13 noted=3b86c5556c13 -->

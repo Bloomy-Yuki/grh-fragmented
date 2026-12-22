@@ -43,18 +43,18 @@ content_hash: 4e0f941013ef
 - [`mem_besselU`](../../../General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`embedH_eq_one_of_mem_besselU0`](../../../DiscreteSeries/Bessel/Basic.lean/28-embedH_eq_one_of_mem_besselU0.md#frag-0bcfdd3b) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
-- [`New.lintegral_mul_le_of_frameMatrix_le`](../../../../New/Spanning/Bessel/SobolevBound.lean/03-New.lintegral_mul_le_of_frameMatrix_le.md#frag-203b0918) · `src/New/Spanning/Bessel/SobolevBound.lean`
-- [`besselLength_le_of_norm_orthoFrame`](../../../../New/Spanning/Bessel/Basic.lean/34-besselLength_le_of_norm_orthoFrame.md#frag-2fee5ab1) · `src/New/Spanning/Bessel/Basic.lean`
-- [`IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/16-IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset.md#frag-46a51622) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`besselS_le_normalizer_besselU0`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/14-besselS_le_normalizer_besselU0.md#frag-5779213b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`termsOver.eq_and_mem_classUnipotent₀`](../../../../New/Spanning/Unfolding/Terms.lean/36-termsOver.eq_and_mem_classUnipotent0.md#frag-75b01dc3) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`measurePreserving_freeEntries_besselHaar`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/18-measurePreserving_freeEntries_besselHaar.md#frag-aafeb073) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`frameProducts_mul_of_mem_besselU0`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/14-frameProducts_mul_of_mem_besselU0.md#frag-ac854f20) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
-- [`frameImage_mul_of_mem_besselU0`](../../../../New/Spanning/Unfolding/Terms.lean/06-frameImage_mul-and-1-more.md#frag-afea8a29) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`realFrameGram_eq_frameMatrix_mul`](../../../../New/Spanning/Bessel/Basic.lean/20-realFrameGram_eq_frameMatrix_mul-and-1-more.md#frag-f47847c3) · `src/New/Spanning/Bessel/Basic.lean`
 - [`unipotentOf_mem_besselU0`](../../../DiscreteSeries/Bessel/Basic.lean/22-unipotentOf_mem_besselU0.md#frag-f755d33f) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`embedH_eq_one_of_mem_besselU0`](../../../DiscreteSeries/Bessel/Basic.lean/28-embedH_eq_one_of_mem_besselU0.md#frag-0bcfdd3b) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`measurePreserving_freeEntries_besselHaar`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/18-measurePreserving_freeEntries_besselHaar.md#frag-aafeb073) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`besselS_le_normalizer_besselU0`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/14-besselS_le_normalizer_besselU0.md#frag-5779213b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`realFrameGram_eq_frameMatrix_mul`](../../../../New/Spanning/Bessel/Basic.lean/20-realFrameGram_eq_frameMatrix_mul-and-1-more.md#frag-f47847c3) · `src/New/Spanning/Bessel/Basic.lean`
+- [`besselLength_le_of_norm_orthoFrame`](../../../../New/Spanning/Bessel/Basic.lean/34-besselLength_le_of_norm_orthoFrame.md#frag-2fee5ab1) · `src/New/Spanning/Bessel/Basic.lean`
+- [`New.lintegral_mul_le_of_frameMatrix_le`](../../../../New/Spanning/Bessel/SobolevBound.lean/03-New.lintegral_mul_le_of_frameMatrix_le.md#frag-203b0918) · `src/New/Spanning/Bessel/SobolevBound.lean`
+- [`frameProducts_mul_of_mem_besselU0`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/14-frameProducts_mul_of_mem_besselU0.md#frag-ac854f20) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 - [`frameProducts_eq_of_mem_doubleCoset`](../../../../New/Spanning/RemainingTerms/SchurOrbit.lean/03-frameProducts_eq_of_mem_doubleCoset.md#frag-f9c07dc2) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/16-IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset.md#frag-46a51622) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`frameImage_mul_of_mem_besselU0`](../../../../New/Spanning/Unfolding/Terms.lean/06-frameImage_mul-and-1-more.md#frag-afea8a29) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`termsOver.eq_and_mem_classUnipotent₀`](../../../../New/Spanning/Unfolding/Terms.lean/36-termsOver.eq_and_mem_classUnipotent0.md#frag-75b01dc3) · `src/New/Spanning/Unfolding/Terms.lean`
 <!-- /frag:links -->
 
 <a id="frag-6b227406"></a>

@@ -39,9 +39,9 @@ content_hash: 48293783cf1c
 - [`IsFrob`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`eq_of_val_sub_lt_one`](06-eq_of_val_sub_lt_one-and-1-more.md#frag-03091369)
 - [`New.exists_local_root_near_one`](../../LocalDuality/KummerFiniteness.lean/03-New.exists_local_root_near_one.md#frag-0e05330a) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
 - [`New.eq_one_of_pow_eq_one_of_valuation_sub_lt`](../../LocalDuality/KummerFiniteness.lean/05-New.eq_one_of_pow_eq_one_of_valuation_sub_lt.md#frag-85951ada) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
+- [`eq_of_val_sub_lt_one`](06-eq_of_val_sub_lt_one-and-1-more.md#frag-03091369)
 - [`norm_natCast_le_norm_sub_of_pow_eq_one`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/07-norm_natCast_le_norm_sub_of_pow_eq_one.md#frag-e0219f81) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 <!-- /frag:links -->
 

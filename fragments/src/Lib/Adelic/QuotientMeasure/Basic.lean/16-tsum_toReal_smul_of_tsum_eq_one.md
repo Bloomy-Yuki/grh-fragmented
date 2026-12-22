@@ -45,7 +45,7 @@ content_hash: daf3039c042c
 ## 1 · `tsum_toReal_smul_of_tsum_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=455f837b84c7 noted=455f837b84c7 -->

@@ -42,16 +42,16 @@ content_hash: bd2ee71198eb
 - [`prod_tableauPoly_mem_nabla`](02-prod_tableauPoly_mem_nabla.md#frag-44649d8f)
 
 **Used by:**
-- [`toPoly_weylEval`](../WeylKernel.lean/18-toPoly_weylEval.md#frag-1abc9097) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 - [`branchKernel_borelMul`](../../Branching/IntegralMap.lean/06-branchKernel_borelMul.md#frag-1b465241) · `src/Lib/GLn/Branching/IntegralMap.lean`
 - [`weylKernel_borelMul`](../WeylKernel.lean/12-weylKernel_borelMul.md#frag-e8bc4511) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`toPoly_weylEval`](../WeylKernel.lean/18-toPoly_weylEval.md#frag-1abc9097) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 <!-- /frag:links -->
 
 <a id="frag-a28df14c"></a>
 ## 1 · `weylKernel_mem_nablaFamily` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2fd734f898bd noted=2fd734f898bd -->

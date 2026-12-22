@@ -52,7 +52,7 @@ content_hash: 5b2c1f51c57b
 ## 1 · `unipotentChar_ratToFin_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b3992180ad39 noted=b3992180ad39 -->

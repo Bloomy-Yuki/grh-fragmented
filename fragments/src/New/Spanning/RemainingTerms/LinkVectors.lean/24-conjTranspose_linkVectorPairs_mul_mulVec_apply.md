@@ -56,7 +56,7 @@ content_hash: 4f9044ed9999
 ## 1 · `conjTranspose_linkVectorPairs_mul_mulVec_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f39244be2947 noted=f39244be2947 -->

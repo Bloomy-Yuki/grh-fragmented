@@ -35,16 +35,15 @@ content_hash: 4eee5ebe7fb6
 <!-- frag:links -->
 **Source:** [`src/Lib/General/Measure/HaarModulus.lean` L2–45](../../../../../../src/Lib/General/Measure/HaarModulus.lean#L2-L45) · **File overview:** [HaarModulus.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/LinearAlgebra/IntegralLattices.lean`](../../LinearAlgebra/IntegralLattices.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-911bc2e2"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d33cf1bfb9ab noted=d33cf1bfb9ab -->
@@ -55,10 +54,7 @@ import Lib.General.LinearAlgebra.IntegralLattices
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-9cf2ac1f"></a>

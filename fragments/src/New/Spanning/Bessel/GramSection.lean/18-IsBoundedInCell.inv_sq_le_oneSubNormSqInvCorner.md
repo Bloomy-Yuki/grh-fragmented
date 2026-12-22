@@ -51,7 +51,7 @@ content_hash: 3844e796820b
 ## 1 · `IsBoundedInCell.inv_sq_le_oneSubNormSqInvCorner` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=05c5800b5da7 noted=05c5800b5da7 -->

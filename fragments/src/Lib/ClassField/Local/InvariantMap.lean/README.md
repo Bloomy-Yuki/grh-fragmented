@@ -23,7 +23,7 @@
 | 11 | [`classOfInvariant_bijective`](11-classOfInvariant_bijective.md) | lemma | 324–356 | — | — | ⬜ | *not described yet* |
 | 12 | [`exists_resH2_classOfInvariant_eq`](12-exists_resH2_classOfInvariant_eq.md) | lemma | 359–370 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [KummerFiniteness.lean](../../LocalDuality/KummerFiniteness.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`](../../LocalDuality/KummerFiniteness.lean/README.md)
 
-**Used by files:** [DualityInequality.lean](../../LocalDuality/DualityInequality.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/LocalDuality/DualityInequality.lean`](../../LocalDuality/DualityInequality.lean/README.md)
 <!-- /frag:index -->

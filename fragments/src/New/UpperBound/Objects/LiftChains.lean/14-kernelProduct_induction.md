@@ -51,7 +51,7 @@ content_hash: 7a0239ec2d00
 ## 1 · `kernelProduct_induction` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=de10a25917c7 noted=de10a25917c7 -->

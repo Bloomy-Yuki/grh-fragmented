@@ -42,9 +42,9 @@ content_hash: 894c04712c5e
 
 **Used by:**
 - [`upsilon_eq_atUniformizer_zpow`](08-upsilon_eq_atUniformizer_zpow.md#frag-645eb15c)
-- [`exists_hyperbolic_levi_multiplier_nonneg`](../../../Weil/MixedModel/ThetaInvariance.lean/04-exists_hyperbolic_levi_multiplier_nonneg.md#frag-97c3fdec) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`chiFin_congr`](../../../Weil/Construction/FiniteMultiplier.lean/35-chiFin_congr.md#frag-b044c023) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`conj_weilMultiplier_of_eq_neg`](../../../Weil/DualPair/FiniteAction.lean/22-conj_weilMultiplier_of_eq_neg.md#frag-fcec474a) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`exists_hyperbolic_levi_multiplier_nonneg`](../../../Weil/MixedModel/ThetaInvariance.lean/04-exists_hyperbolic_levi_multiplier_nonneg.md#frag-97c3fdec) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 <!-- /frag:links -->
 
 <a id="frag-a4f915af"></a>

@@ -40,48 +40,48 @@ content_hash: bf6b4df4843e
 - [`gram_mul_of_gram_eq`, `gram_inv_of_gram_eq`](18-map_conjTranspose_mul_mul-and-3-more.md#frag-b3803452)
 
 **Used by:**
-- [`IsHolOfWeight.integral_mul_conj_weightMinors`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/30-IsHolOfWeight.integral_mul_conj_weightMinors.md#frag-005791af) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
-- [`dsCoeff_neg`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/08-dsCoeff_neg.md#frag-0790ac3d) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`weightMinors_unitary_neg`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/03-weightMinors_unitary_neg.md#frag-0b67f2f0) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`New.Exchange.poincare_period_translatedCoeff_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/11-New.Exchange.poincare_period_translatedCoeff_eq_zero.md#frag-0ba23b37) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`finiteEquiv`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/10-finiteEquiv.md#frag-16ea3d9f) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`Space.exists_x_eq_and_ratEmbed_conj_eq`](../../../Adelic/Landherr.lean/13-Space.exists_x_eq_and_ratEmbed_conj_eq.md#frag-c701b742) · `src/Lib/Adelic/Landherr.lean`
 - [`exists_classIntegral_eq`](../../../Adelic/TraceFormula/TraceComparison.lean/11-exists_classIntegral_eq.md#frag-17097c80) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`toRatCoords`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`adelicToInf`, `toLatticeBasis`](../../../../New/Spanning/Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-2c007fbb) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`New.Exchange.norm_le_half_of_le_firstMinimum`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/16-New.Exchange.norm_le_half_of_le_firstMinimum.md#frag-33abc42a) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`exists_derivative_kernels`](../../../../New/Spanning/Bessel/SchurBound.lean/07-exists_derivative_kernels.md#frag-35bcd227) · `src/New/Spanning/Bessel/SchurBound.lean`
-- [`norm_frameEquiv`](../../../../New/Spanning/Bessel/CutTailBound.lean/02-norm_frameEquiv.md#frag-394d38e6) · `src/New/Spanning/Bessel/CutTailBound.lean`
 - [`weightMinors_unitary_inv`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/02-weightMinors_unitary_inv.md#frag-3bd33fb4) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`weightMinors_unitary_neg`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/03-weightMinors_unitary_neg.md#frag-0b67f2f0) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`dsCoeff_one`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/05-dsCoeff_one.md#frag-def9e736) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`dsCoeff_polar`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/06-dsCoeff_polar.md#frag-3da6f764) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`dsCoeff_inv`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/07-dsCoeff_inv.md#frag-413c5ba0) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`exists_circle_thetaIntegral_localDatum_eq_mul`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/05-exists_circle_thetaIntegral_localDatum_eq_mul.md#frag-4eb3aa69) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`New.Exchange.norm_prod_conj_dsCoeff_inv_mul_sub_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/02-New.Exchange.norm_prod_conj_dsCoeff_inv_mul_sub_le.md#frag-4fa33331) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`U.principalMinor_coe_inv`](../../LinearAlgebra/HermitianMatrices.lean/12-U.principalMinor_coe_inv.md#frag-5d9e3d56) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
-- [`New.U.conjTranspose_aeval`](../../../GaloisRep/BaseChange/GlobalRoot.lean/14-New.U.conjTranspose_aeval.md#frag-695cfa78) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`dsCoeff_neg`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/08-dsCoeff_neg.md#frag-a223b31b) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`dsCoeff_of_mem_blockDiagAlg`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/09-dsCoeff_of_mem_blockDiagAlg.md#frag-7902bde6) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`New.Exchange.norm_typeKernel_inv_mul_sub_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/09-New.Exchange.norm_typeKernel_inv_mul_sub_le.md#frag-79c2e432) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`conj_conjAtSplit`](../../../Shimura/HeckeTower/Model.lean/05-conj_conjAtSplit.md#frag-7b1c7bfe) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`New.Exchange.translatedCoeff`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/05-New.Exchange.translatedCoeff-and-1-more.md#frag-7cf499ab) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
-- [`exists_coe_finiteEquiv_eq_conj`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/12-exists_coe_finiteEquiv_eq_conj.md#frag-7e1476de) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`IsHolOfWeight.integral_mul_conj_weightMinors`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/30-IsHolOfWeight.integral_mul_conj_weightMinors.md#frag-005791af) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`New.U.conjTranspose_aeval`](../../../GaloisRep/BaseChange/GlobalRoot.lean/14-New.U.conjTranspose_aeval.md#frag-695cfa78) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`U.principalMinor_coe_inv`](../../LinearAlgebra/HermitianMatrices.lean/12-U.principalMinor_coe_inv.md#frag-d28a1c8f) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 - [`U.principalMinor_compl`](../../LinearAlgebra/HermitianMatrices.lean/13-U.principalMinor_compl-and-1-more.md#frag-869a1acc) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
-- [`New.Exchange.integrable_translatedCoeff_and_integral_norm_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/07-New.Exchange.integrable_translatedCoeff_and_integral_norm_le.md#frag-9d68b319) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
-- [`realHomeomorph_mul`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/09-realHomeomorph_mul.md#frag-b248220d) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`New.Exchange.integral_translatedCoeff_mul_eq_prod`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/14-New.Exchange.integral_translatedCoeff_mul_eq_prod.md#frag-c0367e11) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`Space.exists_x_eq_and_ratEmbed_conj_eq`](../../../Adelic/Landherr.lean/13-Space.exists_x_eq_and_ratEmbed_conj_eq.md#frag-c701b742) · `src/Lib/Adelic/Landherr.lean`
+- [`conj_conjAtSplit`](../../../Shimura/HeckeTower/Model.lean/05-conj_conjAtSplit.md#frag-7b1c7bfe) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`DiscreteSeries.frameEquiv`](../../../Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-cc231da6) · `src/Lib/Weil/Periods/Grading.lean`
+- [`New.Exchange.translatedCoeff`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/05-New.Exchange.translatedCoeff-and-1-more.md#frag-7cf499ab) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
+- [`New.Exchange.integrable_translatedCoeff_and_integral_norm_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/07-New.Exchange.integrable_translatedCoeff_and_integral_norm_le.md#frag-9d68b319) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
+- [`New.Exchange.norm_prod_conj_dsCoeff_inv_mul_sub_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/02-New.Exchange.norm_prod_conj_dsCoeff_inv_mul_sub_le.md#frag-625139ff) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.norm_typeKernel_inv_mul_sub_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/09-New.Exchange.norm_typeKernel_inv_mul_sub_le.md#frag-79c2e432) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.poincare_period_translatedCoeff_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/11-New.Exchange.poincare_period_translatedCoeff_eq_zero.md#frag-0ba23b37) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.integral_translatedCoeff_mul_eq_prod`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/14-New.Exchange.integral_translatedCoeff_mul_eq_prod.md#frag-c0367e11) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.norm_le_half_of_le_firstMinimum`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/16-New.Exchange.norm_le_half_of_le_firstMinimum.md#frag-33abc42a) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`New.Exchange.eq_zero_of_petersson_translate_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/17-New.Exchange.eq_zero_of_petersson_translate_eq_zero.md#frag-d83fc392) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`dsCoeff_one`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/05-dsCoeff_one.md#frag-def9e736) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`New.Exchange.exists_forall_eq_zero_of_petersson_restrict_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/18-New.Exchange.exists_forall_eq_zero_of_petersson_restrict_eq_.md#frag-e1e8c5cc) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`exists_circle_thetaIntegral_localDatum_eq_mul`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/05-exists_circle_thetaIntegral_localDatum_eq_mul.md#frag-4eb3aa69) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`norm_frameEquiv`](../../../../New/Spanning/Bessel/CutTailBound.lean/02-norm_frameEquiv.md#frag-394d38e6) · `src/New/Spanning/Bessel/CutTailBound.lean`
 - [`subOnePair_besselPairHom_fst`](../../../../New/Spanning/Bessel/LargeFunction.lean/09-isProperMap_besselPairHom_fst-and-3-more.md#frag-e20bc129) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`isMulLeftInvariant_haar_inv`](../../../../New/Spanning/MainTerm/FillingLevel.lean/19-isMulLeftInvariant_haar_inv.md#frag-e4a1f71e) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 - [`exists_besselPairHom_fst_eq`](../../../../New/Spanning/Bessel/LargeFunction.lean/15-exists_besselPairHom_fst_eq.md#frag-fb370cf8) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`exists_derivative_kernels`](../../../../New/Spanning/Bessel/SchurBound.lean/07-exists_derivative_kernels.md#frag-35bcd227) · `src/New/Spanning/Bessel/SchurBound.lean`
+- [`isMulLeftInvariant_haar_inv`](../../../../New/Spanning/MainTerm/FillingLevel.lean/19-isMulLeftInvariant_haar_inv.md#frag-e4a1f71e) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`realHomeomorph_mul`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/09-realHomeomorph_mul.md#frag-b248220d) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`finiteEquiv`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/10-finiteEquiv.md#frag-16ea3d9f) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`exists_coe_finiteEquiv_eq_conj`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/12-exists_coe_finiteEquiv_eq_conj.md#frag-7e1476de) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`toLatticeBasis`, `adelicToInf`](../../../../New/Spanning/Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-87570e10) · `src/New/Spanning/Unfolding/Setup.lean`
 <!-- /frag:links -->
 
 <a id="frag-d2a63b72"></a>
 ## 1 · `conj` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=15cfeb0b2aca noted=15cfeb0b2aca -->

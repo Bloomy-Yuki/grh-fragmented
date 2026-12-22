@@ -58,8 +58,8 @@ content_hash: d87d5e2ccbfc
 
 **Used by:**
 - [`expSubst_rescale_sub_mem_of_pow_eq_one`](03-expSubst_rescale_sub_mem_of_pow_eq_one.md#frag-db0cbc85)
-- [`exists_scaled_formalParam`](09-exists_scaled_formalParam.md#frag-50111827)
 - [`isUnit_coeff_primeNorm_of_rescale_formalParam_eq`](07-isUnit_coeff_primeNorm_of_rescale_formalParam_eq.md#frag-af86985f)
+- [`exists_scaled_formalParam`](09-exists_scaled_formalParam.md#frag-50111827)
 - [`isSeriesGenerator_formalParam`](05-isSeriesGenerator_formalParam.md#frag-79a5a0b2)
 <!-- /frag:links -->
 

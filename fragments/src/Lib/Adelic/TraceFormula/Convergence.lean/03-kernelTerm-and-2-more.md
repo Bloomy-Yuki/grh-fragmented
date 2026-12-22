@@ -44,37 +44,37 @@ content_hash: 266561ff6e18
 - [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`orbitalIntegral_unfold`](../OrbitalUnfolding.lean/17-orbitalIntegral_unfold.md#frag-105aac3c) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`realConv_partialKernel`](10-realConv_partialKernel.md#frag-12351260)
-- [`geometricSide`](../ReduciblePolynomials.lean/06-geometricSide.md#frag-145e3151) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
-- [`tsum_polyTerm_ratEmbed_mul`](../ReduciblePolynomials.lean/04-tsum_polyTerm_ratEmbed_mul.md#frag-15537bce) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
-- [`hasLevel_partialKernel`](08-hasLevel_partialKernel.md#frag-173d3c73)
-- [`geometricSide_translate`](../ReduciblePolynomials.lean/10-geometricSide_translate.md#frag-19d32165) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
-- [`integral_mul_kernelTerm`](09-integral_mul_kernelTerm.md#frag-1c18ef41)
-- [`polyTerm_charpoly`](../OrbitalUnfolding.lean/09-polyTerm_charpoly-and-3-more.md#frag-21977cbb) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`lintegral_tsum_polyTerm_lt_top`](../OrbitalUnfolding.lean/15-lintegral_tsum_polyTerm_lt_top.md#frag-24f4c43d) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`polyTerm_eq_kernelTerm_indicator`](04-polyTerm_eq_kernelTerm_indicator.md#frag-2a330bbc)
-- [`New.Space.exists_kernel_form`](../OrbitalUnfolding.lean/02-New.Space.exists_kernel_form.md#frag-2e74c1a0) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`exists_tsum_enorm_kernelTerm_le_of_notMem`](18-exists_tsum_enorm_kernelTerm_le_of_notMem.md#frag-347bafdc)
-- [`hasSum_geometricSide`](../ReduciblePolynomials.lean/09-hasSum_geometricSide.md#frag-3b15d3d1) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
-- [`geometricSide_coe_finset`](../ReduciblePolynomials.lean/08-geometricSide_coe_finset.md#frag-4029adce) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
-- [`exists_tsum_enorm_kernelTerm_le`](14-exists_tsum_enorm_kernelTerm_le.md#frag-5bce0e7c)
-- [`exists_norm_tsum_polyTerm_le`](21-exists_norm_tsum_polyTerm_le.md#frag-61d53c08)
-- [`exists_frameClass_eq_of_classIntegral_ne_zero`](../OrbitalUnfolding.lean/10-exists_frameClass_eq_of_classIntegral_ne_zero.md#frag-6ee4e207) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`partialKernel`](05-partialKernel.md#frag-6fc1a85d)
-- [`partialKernel_convIndicator_eq_sum`](../OrbitalUnfolding.lean/13-partialKernel_convIndicator_eq_sum.md#frag-7b39d8b4) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`measurable_kernelTerm`](06-measurable_kernelTerm.md#frag-8500618c)
-- [`geometricSide_singleton_eq_zero_of_forall`](../ReduciblePolynomials.lean/11-geometricSide_singleton_eq_zero_of_forall.md#frag-b1a583bc) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
-- [`exists_tsum_enorm_kernelTerm_le_height`](15-exists_tsum_enorm_kernelTerm_le_height.md#frag-c04ada32)
 - [`partialKernel_ratEmbed_mul`](07-partialKernel_ratEmbed_mul.md#frag-d16aff23)
-- [`volume_mul_trace_eq`](../OrbitalUnfolding.lean/14-volume_mul_trace_eq.md#frag-d22fbce9) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`hasLevel_partialKernel`](08-hasLevel_partialKernel.md#frag-173d3c73)
+- [`integral_mul_kernelTerm`](09-integral_mul_kernelTerm.md#frag-f35ba79c)
+- [`realConv_partialKernel`](10-realConv_partialKernel.md#frag-d779c757)
+- [`exists_tsum_enorm_kernelTerm_le`](14-exists_tsum_enorm_kernelTerm_le.md#frag-c9d11dd9)
+- [`exists_tsum_enorm_kernelTerm_le_height`](15-exists_tsum_enorm_kernelTerm_le_height.md#frag-c04ada32)
 - [`summable_kernelTerm`](16-summable_kernelTerm.md#frag-fcdd684e)
+- [`exists_tsum_enorm_kernelTerm_le_of_notMem`](18-exists_tsum_enorm_kernelTerm_le_of_notMem.md#frag-bf8f697b)
+- [`exists_norm_tsum_polyTerm_le`](21-exists_norm_tsum_polyTerm_le.md#frag-61d53c08)
+- [`New.Space.exists_kernel_form`](../OrbitalUnfolding.lean/02-New.Space.exists_kernel_form.md#frag-2e74c1a0) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`polyTerm_charpoly`](../OrbitalUnfolding.lean/09-polyTerm_charpoly-and-3-more.md#frag-21977cbb) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`exists_frameClass_eq_of_classIntegral_ne_zero`](../OrbitalUnfolding.lean/10-exists_frameClass_eq_of_classIntegral_ne_zero.md#frag-6ee4e207) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`partialKernel_convIndicator_eq_sum`](../OrbitalUnfolding.lean/13-partialKernel_convIndicator_eq_sum.md#frag-7b39d8b4) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`volume_mul_trace_eq`](../OrbitalUnfolding.lean/14-volume_mul_trace_eq.md#frag-d22fbce9) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`lintegral_tsum_polyTerm_lt_top`](../OrbitalUnfolding.lean/15-lintegral_tsum_polyTerm_lt_top.md#frag-24f4c43d) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`orbitalIntegral_unfold`](../OrbitalUnfolding.lean/17-orbitalIntegral_unfold.md#frag-105aac3c) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`tsum_polyTerm_ratEmbed_mul`](../ReduciblePolynomials.lean/04-tsum_polyTerm_ratEmbed_mul.md#frag-15537bce) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
+- [`geometricSide`](../ReduciblePolynomials.lean/06-geometricSide.md#frag-145e3151) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
+- [`geometricSide_coe_finset`](../ReduciblePolynomials.lean/08-geometricSide_coe_finset.md#frag-4029adce) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
+- [`hasSum_geometricSide`](../ReduciblePolynomials.lean/09-hasSum_geometricSide.md#frag-3b15d3d1) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
+- [`geometricSide_translate`](../ReduciblePolynomials.lean/10-geometricSide_translate.md#frag-19d32165) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
+- [`geometricSide_singleton_eq_zero_of_forall`](../ReduciblePolynomials.lean/11-geometricSide_singleton_eq_zero_of_forall.md#frag-b1a583bc) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
 - [`summable_polyTerm`](17-summable_polyTerm.md#frag-0fec8cd7)
 - [`classIntegral`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-1b1ac133) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`integrable_tsum_polyTerm`, `measurable_tsum_polyTerm`](../ReduciblePolynomials.lean/05-measurable_tsum_polyTerm-and-1-more.md#frag-3b6fb6c8) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
-- [`geometricSide_apply`](../ReduciblePolynomials.lean/07-geometricSide_apply.md#frag-40454ac3) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
 - [`hasSum_classIntegral`](../OrbitalUnfolding.lean/16-hasSum_classIntegral.md#frag-976088db) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`exists_tsum_enorm_irreducibleTerm_le`](19-exists_tsum_enorm_irreducibleTerm_le.md#frag-0b09145c)
+- [`measurable_tsum_polyTerm`, `integrable_tsum_polyTerm`](../ReduciblePolynomials.lean/05-measurable_tsum_polyTerm-and-1-more.md#frag-f488fdc5) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
+- [`geometricSide_apply`](../ReduciblePolynomials.lean/07-geometricSide_apply.md#frag-40454ac3) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
+- [`exists_tsum_enorm_irreducibleTerm_le`](19-exists_tsum_enorm_irreducibleTerm_le.md#frag-d6bb6352)
 <!-- /frag:links -->
 
 <a id="frag-3491d5b0"></a>

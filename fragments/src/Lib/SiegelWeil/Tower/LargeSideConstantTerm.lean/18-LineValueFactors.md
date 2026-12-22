@@ -52,18 +52,18 @@ content_hash: b96100c90e80
 - [`targetWeight`](../../../Weil/MixedModel/Slices.lean/09-targetWeight.md#frag-41edd5d6) · `src/Lib/Weil/MixedModel/Slices.lean`
 
 **Used by:**
-- [`exists_zetaIntegral`](30-exists_zetaIntegral.md#frag-4b98def3)
 - [`lineValue_zero_of_factor`](24-lineValue_zero_of_factor.md#frag-b22fea98)
-- [`integral_zetaIntegrand_of_one_le`](27-integral_zetaIntegrand_of_one_le.md#frag-ba860bee)
-- [`integral_zetaIntegrand_of_one_lt`](26-integral_zetaIntegrand_of_one_lt.md#frag-e25eb527)
 - [`baseChange_mul_lineValue_eq_coneKernel_mul`](25-baseChange_mul_lineValue_eq_coneKernel_mul.md#frag-ec30778a)
+- [`integral_zetaIntegrand_of_one_lt`](26-integral_zetaIntegrand_of_one_lt.md#frag-e25eb527)
+- [`integral_zetaIntegrand_of_one_le`](27-integral_zetaIntegrand_of_one_le.md#frag-ba860bee)
+- [`exists_zetaIntegral`](30-exists_zetaIntegral.md#frag-4b98def3)
 <!-- /frag:links -->
 
 <a id="frag-74ddfc19"></a>
 ## 1 · `LineValueFactors` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c75d03da902d noted=c75d03da902d -->

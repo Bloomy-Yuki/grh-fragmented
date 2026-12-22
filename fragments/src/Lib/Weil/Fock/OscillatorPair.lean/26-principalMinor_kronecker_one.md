@@ -48,7 +48,7 @@ content_hash: 0c6e2b606009
 ## 1 · `principalMinor_kronecker_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0622c73a13ca noted=0622c73a13ca -->

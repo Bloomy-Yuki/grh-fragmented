@@ -46,15 +46,15 @@ content_hash: fda26dca3443
 - [`heckePolyOnForms_comm`](23-heckePolyOnForms_comm.md#frag-4bcaad8f)
 
 **Used by:**
-- [`orthogonal_range_heckePolyOnForms_le_ker`](27-orthogonal_range_heckePolyOnForms_le_ker.md#frag-6c053676)
 - [`innerAt_heckePolyOnForms_eq_zero`](26-innerAt_heckePolyOnForms_eq_zero.md#frag-9ee89c1c)
+- [`orthogonal_range_heckePolyOnForms_le_ker`](27-orthogonal_range_heckePolyOnForms_le_ker.md#frag-6c053676)
 <!-- /frag:links -->
 
 <a id="frag-aeb56a5b"></a>
 ## 1 · `exists_adjoint_heckePolyOnForms_comm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=668a70315e97 noted=668a70315e97 -->

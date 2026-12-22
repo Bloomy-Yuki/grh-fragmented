@@ -55,7 +55,7 @@ content_hash: c8649f819f6e
 ## 1 · `Space.isThetaFunction_vacElem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4a2d7213676b noted=4a2d7213676b -->

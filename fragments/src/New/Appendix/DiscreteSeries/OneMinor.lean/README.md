@@ -37,7 +37,7 @@
 | 25 | [`mul_sq_add_add_le_mul_sq_add_sq`](25-mul_sq_add_add_le_mul_sq_add_sq.md) | lemma | 601–611 | — | — | ⬜ | *not described yet* |
 | 26 | [`exists_principalMinor_conj_reducedExp_eq_cexp`](26-exists_principalMinor_conj_reducedExp_eq_cexp.md) | theorem | 614–680 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CasimirEigenfunction.lean](../../../../Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/README.md) · [MinorSecondOrder.lean](../MinorSecondOrder.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`](../../../../Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/README.md) · [`src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`](../MinorSecondOrder.lean/README.md)
 
-**Used by files:** [GaussianShape.lean](../GaussianShape.lean/README.md)
+**Used by files:** [`src/New/Appendix/DiscreteSeries/GaussianShape.lean`](../GaussianShape.lean/README.md)
 <!-- /frag:index -->

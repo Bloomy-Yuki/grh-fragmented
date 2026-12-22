@@ -53,7 +53,7 @@ content_hash: de29b76234f6
 ## 1 · `finrank_frameSum_of_termDisc_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8c6a412fd29e noted=8c6a412fd29e -->

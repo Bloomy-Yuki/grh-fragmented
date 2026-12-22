@@ -43,28 +43,28 @@ content_hash: 107c68d9963b
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`norm_pairHom_le`](14-norm_pairHom_le.md#frag-1345e134)
-- [`exists_slice_eq_smul_realPairWeil`](../../../../New/Determinant/Exchange/ConeImage.lean/15-exists_slice_eq_smul_realPairWeil.md#frag-379b40bc) · `src/New/Determinant/Exchange/ConeImage.lean`
-- [`coe_pairHom`](13-coe_pairHom.md#frag-4726368e)
-- [`_root_.New.exists_norm_pairWeil_mul_real_le`](../../DualPair/ThetaLiftConvergence.lean/07-_root_.New.exists_norm_pairWeil_mul_real_le.md#frag-4866052a) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
-- [`exists_isSchwartzVector_exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/17-exists_isSchwartzVector_exchangeSection.md#frag-53ce74ec) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`linSubst_variableMinor`](../../../SiegelWeil/Reproduction.lean/02-linSubst_variableMinor.md#frag-f590f5a0) · `src/Lib/SiegelWeil/Reproduction.lean`
+- [`principalMinor_pairHomInf_neg`](../../../SiegelWeil/Reproduction.lean/03-principalMinor_pairHomInf_neg.md#frag-dd321eef) · `src/Lib/SiegelWeil/Reproduction.lean`
 - [`prod_mem_holomorphicData`](../../DualPair/HolomorphicData.lean/03-prod_mem_holomorphicData.md#frag-64ea4518) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
+- [`_root_.New.exists_norm_pairWeil_mul_real_le`](../../DualPair/ThetaLiftConvergence.lean/07-_root_.New.exists_norm_pairWeil_mul_real_le.md#frag-4866052a) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`G.onHom_eq`](../../DualPair/WeilAction.lean/06-G.adeleMatrix_onHom-and-9-more.md#frag-e24e706e) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`pairHomInf`](../../DualPair/WeilAction.lean/17-pairHomInf.md#frag-a1f8e9e6) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`realPairWeil_polyVector`](../../DualPair/WeilAction.lean/29-realPairWeil_polyVector.md#frag-a0e2d909) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`coe_pairHom`](13-coe_pairHom.md#frag-4726368e)
+- [`norm_pairHom_le`](14-norm_pairHom_le.md#frag-1345e134)
+- [`oscillatorRep_detTwist_inr`](23-oscillatorRep_detTwist_inr.md#frag-d3b22a99)
+- [`oscillatorRep_detTwist_inl`](24-oscillatorRep_detTwist_inl.md#frag-fe2173c4)
 - [`oscillatorPair_detTwist`](25-oscillatorPair_detTwist.md#frag-89934aa6)
 - [`isEdge_of_isJointHarmonic`](../../Lift.lean/24-isEdge_of_isJointHarmonic.md#frag-9686c618) · `src/Lib/Weil/Lift.lean`
-- [`realPairWeil_polyVector`](../../DualPair/WeilAction.lean/29-realPairWeil_polyVector.md#frag-a0e2d909) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`pairHomInf`](../../DualPair/WeilAction.lean/17-pairHomInf.md#frag-a1f8e9e6) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`oscillatorRep_detTwist_inr`](23-oscillatorRep_detTwist_inr.md#frag-d3b22a99)
-- [`principalMinor_pairHomInf_neg`](../../../SiegelWeil/Reproduction.lean/03-principalMinor_pairHomInf_neg.md#frag-dd321eef) · `src/Lib/SiegelWeil/Reproduction.lean`
-- [`G.onHom_eq`](../../DualPair/WeilAction.lean/06-G.adeleMatrix_onHom-and-9-more.md#frag-e24e706e) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`linSubst_variableMinor`](../../../SiegelWeil/Reproduction.lean/02-linSubst_variableMinor.md#frag-f590f5a0) · `src/Lib/SiegelWeil/Reproduction.lean`
-- [`oscillatorRep_detTwist_inl`](24-oscillatorRep_detTwist_inl.md#frag-fe2173c4)
+- [`exists_slice_eq_smul_realPairWeil`](../../../../New/Determinant/Exchange/ConeImage.lean/15-exists_slice_eq_smul_realPairWeil.md#frag-379b40bc) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`exists_isSchwartzVector_exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/17-exists_isSchwartzVector_exchangeSection.md#frag-53ce74ec) · `src/New/Determinant/Exchange/RealVectors.lean`
 <!-- /frag:links -->
 
 <a id="frag-25b5538e"></a>
 ## 1 · `pairHom` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=455d837715c9 noted=455d837715c9 -->

@@ -43,24 +43,24 @@ content_hash: 84c1264bf1ec
 - [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`exists_isCutPair_besselAverage`](../CutTailBound.lean/17-exists_isCutPair_besselAverage.md#frag-2296eaa4) · `src/New/Spanning/Bessel/CutTailBound.lean`
-- [`enorm_besselKernel_sub_cut_le`](../../Unfolding/AmplitudeSums.lean/18-enorm_besselKernel_sub_cut_le.md#frag-2f77e532) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
-- [`exists_tsum_classCutoff_mul_prod_enorm_le`](../../Unfolding/AmplitudeSums.lean/24-exists_tsum_classCutoff_mul_prod_enorm_le.md#frag-3d2adbbd) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
-- [`pow_mul_prod_enorm_le_majorant`](../../Unfolding/AmplitudeSums.lean/16-pow_mul_prod_enorm_le_majorant.md#frag-4410fcd8) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`IsCutPair`](58-IsCutPair.md#frag-cd291774)
 - [`IsDecayMajorant.lintegral_sq_besselCut_sub_le`](../CutTailBound.lean/14-IsDecayMajorant.lintegral_sq_besselCut_sub_le.md#frag-489f5b92) · `src/New/Spanning/Bessel/CutTailBound.lean`
 - [`exists_isDecayMajorant_besselAverage`](../CutTailBound.lean/16-exists_isDecayMajorant_besselAverage.md#frag-55d7f309) · `src/New/Spanning/Bessel/CutTailBound.lean`
-- [`tsum_lintegral_classCutoff_mul_majorant_le`](../../Unfolding/AmplitudeSums.lean/21-tsum_lintegral_classCutoff_mul_majorant_le.md#frag-62458eb8) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
-- [`pow_mul_prod_enorm_le_bound`](../../Unfolding/AmplitudeSums.lean/17-pow_mul_prod_enorm_le_bound.md#frag-868641c0) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
-- [`IsCutPair`](58-IsCutPair.md#frag-cd291774)
+- [`exists_isCutPair_besselAverage`](../CutTailBound.lean/17-exists_isCutPair_besselAverage.md#frag-2296eaa4) · `src/New/Spanning/Bessel/CutTailBound.lean`
 - [`New.IsCutPair.integrable_cut`](../Orthonormality.lean/05-New.IsCutPair.integrable_cut.md#frag-e2fec35a) · `src/New/Spanning/Bessel/Orthonormality.lean`
 - [`pow_mul_pow_mul_prod_enorm_le`](../../Unfolding/AmplitudeSums.lean/15-pow_mul_pow_mul_prod_enorm_le.md#frag-e338b452) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`pow_mul_prod_enorm_le_majorant`](../../Unfolding/AmplitudeSums.lean/16-pow_mul_prod_enorm_le_majorant.md#frag-4410fcd8) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`pow_mul_prod_enorm_le_bound`](../../Unfolding/AmplitudeSums.lean/17-pow_mul_prod_enorm_le_bound.md#frag-868641c0) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`enorm_besselKernel_sub_cut_le`](../../Unfolding/AmplitudeSums.lean/18-enorm_besselKernel_sub_cut_le.md#frag-2f77e532) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`tsum_lintegral_classCutoff_mul_majorant_le`](../../Unfolding/AmplitudeSums.lean/21-tsum_lintegral_classCutoff_mul_majorant_le.md#frag-62458eb8) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`exists_tsum_classCutoff_mul_prod_enorm_le`](../../Unfolding/AmplitudeSums.lean/24-exists_tsum_classCutoff_mul_prod_enorm_le.md#frag-3d2adbbd) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-ee515c2b"></a>
 ## 1 · `IsDecayMajorant` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe51c869ec2f noted=fe51c869ec2f -->

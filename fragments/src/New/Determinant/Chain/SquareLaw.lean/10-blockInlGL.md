@@ -40,21 +40,21 @@ content_hash: ae3a9f9097ec
 - [`blockGL`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/21-blockGL.md#frag-51bb7796) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`IsAdmissibleFamily`](../../AuxiliaryForms/PathData.lean/31-EdgeTuple-and-9-more.md#frag-02ffff30) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
-- [`diagonalPeriodForm_tupleAction`](../../AuxiliaryForms/GridFirstColumns.lean/11-diagonalPeriodForm_tupleAction.md#frag-2523fc6d) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`isTurn_diagonalCorner`](../../AuxiliaryForms/DiagonalTurns.lean/23-isTurn_diagonalCorner.md#frag-30d51c71) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`IsTurn`](../../AuxiliaryForms/Turns.lean/04-IsTurn.md#frag-327aac28) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`sum_firstPathDatum_mul`](../../AuxiliaryForms/GridFirstColumns.lean/28-sum_firstPathDatum_mul.md#frag-627391aa) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`diagonalPeriodForm_tupleAction`](../../AuxiliaryForms/GridFirstColumns.lean/11-diagonalPeriodForm_tupleAction.md#frag-2523fc6d) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`LevelCosets.family`](../../AuxiliaryForms/GridFirstColumns.lean/24-fintypeQuotientNodeLevel-and-4-more.md#frag-764c9f55) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`blockInlGL_sumEmpty`](11-blockInlGL_sumEmpty.md#frag-cc21e339)
 - [`firstPathDatum_invariant`](../../AuxiliaryForms/GridFirstColumns.lean/25-firstPathDatum_invariant.md#frag-cce6e8a2) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`sum_firstPathDatum_mul`](../../AuxiliaryForms/GridFirstColumns.lean/28-sum_firstPathDatum_mul.md#frag-627391aa) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`IsAdmissibleFamily`](../../AuxiliaryForms/PathData.lean/31-EdgeTuple-and-9-more.md#frag-02ffff30) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`IsTurn`](../../AuxiliaryForms/Turns.lean/04-IsTurn.md#frag-327aac28) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`blockInlGL_sumEmpty`](11-blockInlGL_sumEmpty.md#frag-cc21e339)
 <!-- /frag:links -->
 
 <a id="frag-020b8bd2"></a>
 ## 1 · `blockInlGL` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e1365fe1d94f noted=e1365fe1d94f -->

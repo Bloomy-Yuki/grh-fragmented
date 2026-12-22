@@ -39,17 +39,17 @@ content_hash: f610e3e3d3ad
 - [`rapidFunctions`](30-rapidFunctions.md#frag-837c4d59)
 
 **Used by:**
-- [`petersson_lift_eq_petersson_descent`](../../../Weil/DualPair/ThetaLiftConvergence.lean/27-petersson_lift_eq_petersson_descent.md#frag-20f0eb72) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
-- [`inner_formLift_adjoint`](../../../Weil/Lift.lean/33-inner_formLift_adjoint.md#frag-448870f7) · `src/Lib/Weil/Lift.lean`
 - [`isLinearMap_petersson_lift`](../../../Weil/DualPair/ThetaLiftConvergence.lean/24-isLinearMap_petersson_lift.md#frag-a3031bef) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`petersson_lift_eq_petersson_descent`](../../../Weil/DualPair/ThetaLiftConvergence.lean/27-petersson_lift_eq_petersson_descent.md#frag-20f0eb72) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`IsEdge.exists_petersson_lift_eq_mul`](../../../Weil/Lift.lean/30-IsEdge.exists_petersson_lift_eq_mul.md#frag-db19c7cd) · `src/Lib/Weil/Lift.lean`
+- [`inner_formLift_adjoint`](../../../Weil/Lift.lean/33-inner_formLift_adjoint.md#frag-448870f7) · `src/Lib/Weil/Lift.lean`
 <!-- /frag:links -->
 
 <a id="frag-886e5deb"></a>
 ## 1 · `star_mem_rapidFunctions` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=812869bcadbf noted=812869bcadbf -->

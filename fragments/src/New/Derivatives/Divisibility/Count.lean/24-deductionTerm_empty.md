@@ -40,16 +40,16 @@ content_hash: aac20897e74b
 - [`lowColumnCount`](20-heightOneColumns-and-3-more.md#frag-30782879)
 
 **Used by:**
-- [`mul_tsum_deductionAt`](29-mul_tsum_deductionAt.md#frag-516575a6)
-- [`summable_deductionAt`](28-summable_deductionAt.md#frag-9eef8cbf)
 - [`deductionAt_nonneg`](27-deductionAt_nonneg.md#frag-e4384a9e)
+- [`summable_deductionAt`](28-summable_deductionAt.md#frag-9eef8cbf)
+- [`mul_tsum_deductionAt`](29-mul_tsum_deductionAt.md#frag-516575a6)
 <!-- /frag:links -->
 
 <a id="frag-1f461e27"></a>
 ## 1 · `deductionTerm_empty` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d0f6aaf2099c noted=d0f6aaf2099c -->

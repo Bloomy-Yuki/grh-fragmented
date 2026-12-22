@@ -43,26 +43,26 @@ content_hash: 123ce9a4e625
 - [`algebraMap_ResField_eq_zero`](../../../Adelic/Adeles/Basic.lean/41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-2333189b) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`Rows.liftFn_eq_residueDatum`](../../../General/Algebra/LevelModulus.lean/10-Rows.liftFn_eq_residueDatum.md#frag-08676887) · `src/Lib/General/Algebra/LevelModulus.lean`
+- [`Rows.exists_reductionGL_eq`](../../../ClassField/HeckeCharacter/TameModulus.lean/11-Rows.exists_reductionGL_eq.md#frag-7dc1eb3f) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`Modulus.charOfTamePart`](../../../ClassField/HeckeCharacter/TameModulus.lean/18-Modulus.charOfTamePart.md#frag-9ef1e76d) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`Rows.levelResidueAt`](../../../General/Algebra/LevelModulus.lean/06-Rows.levelResidueAt.md#frag-d2918acb) · `src/Lib/General/Algebra/LevelModulus.lean`
+- [`Modulus.matrix_eq_iff_map_modulusResidue_eq`](../../../General/Algebra/LevelModulus.lean/08-Modulus.matrix_eq_iff_map_modulusResidue_eq.md#frag-4d408d75) · `src/Lib/General/Algebra/LevelModulus.lean`
+- [`Rows.reductionGL_map_modulusResidue`](../../../General/Algebra/LevelModulus.lean/09-Rows.reductionGL_map_modulusResidue.md#frag-754b6287) · `src/Lib/General/Algebra/LevelModulus.lean`
+- [`Rows.liftFn_eq_residueDatum`](../../../General/Algebra/LevelModulus.lean/10-Rows.liftFn_eq_residueDatum.md#frag-9dc7eb0f) · `src/Lib/General/Algebra/LevelModulus.lean`
+- [`Rows.modulusResidue_reduction`](16-Rows.modulusResidue_reduction.md#frag-caf2109c)
+- [`Rows.isPrimitiveMatrix_of_liftFn_ne_zero`](17-Rows.isPrimitiveMatrix_of_liftFn_ne_zero.md#frag-60c53b50)
 - [`fixedByOuterLevels_lastPathConjDelta`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/21-fixedByOuterLevels_lastPathConjDelta.md#frag-0f4ca6eb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`isPrimitiveMulChar_of_isTameFor`](../../../../New/Determinant/Chain/Moduli.lean/21-isPrimitiveMulChar_of_isTameFor.md#frag-2ff50c67) · `src/New/Determinant/Chain/Moduli.lean`
-- [`Modulus.matrix_eq_iff_map_modulusResidue_eq`](../../../General/Algebra/LevelModulus.lean/08-Modulus.matrix_eq_iff_map_modulusResidue_eq.md#frag-4d408d75) · `src/Lib/General/Algebra/LevelModulus.lean`
-- [`testColumn`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/11-testColumn.md#frag-592fc122) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`Rows.isPrimitiveMatrix_of_liftFn_ne_zero`](17-Rows.isPrimitiveMatrix_of_liftFn_ne_zero.md#frag-60c53b50)
-- [`Rows.reductionGL_map_modulusResidue`](../../../General/Algebra/LevelModulus.lean/09-Rows.reductionGL_map_modulusResidue.md#frag-754b6287) · `src/Lib/General/Algebra/LevelModulus.lean`
-- [`Rows.exists_reductionGL_eq`](../../../ClassField/HeckeCharacter/TameModulus.lean/11-Rows.exists_reductionGL_eq.md#frag-7dc1eb3f) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`exists_areMatched_modDatum_eq`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/26-exists_areMatched_modDatum_eq.md#frag-8ebf2085) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`Modulus.charOfTamePart`](../../../ClassField/HeckeCharacter/TameModulus.lean/18-Modulus.charOfTamePart.md#frag-9ef1e76d) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
-- [`Rows.modulusResidue_reduction`](16-Rows.modulusResidue_reduction.md#frag-caf2109c)
+- [`testColumn`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/11-testColumn.md#frag-592fc122) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`schrodingerOpAt_directDatum_mem_raises`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/05-schrodingerOpAt_directDatum_mem_raises.md#frag-ceb83925) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`Rows.levelResidueAt`](../../../General/Algebra/LevelModulus.lean/06-Rows.levelResidueAt.md#frag-d2918acb) · `src/Lib/General/Algebra/LevelModulus.lean`
 <!-- /frag:links -->
 
 <a id="frag-aea2eee4"></a>
 ## 1 · `Rows.modulusResidue` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c6579ebd666a noted=c6579ebd666a -->

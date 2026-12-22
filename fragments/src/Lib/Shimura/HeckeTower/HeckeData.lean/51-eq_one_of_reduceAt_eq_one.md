@@ -57,8 +57,8 @@ content_hash: e3a7f3627d32
 - [`eq_one_of_conjTranspose_mul_mul_eq_of_trace_eq`](45-eq_one_of_conjTranspose_mul_mul_eq_of_trace_eq.md#frag-97a67ca6)
 
 **Used by:**
-- [`eq_one_of_reduceAt_eq_one`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/50-eq_one_of_reduceAt_eq_one.md#frag-7175babc) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`classAut_eq_bot`](52-classAut_eq_bot.md#frag-fecd15b7)
+- [`eq_one_of_reduceAt_eq_one`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/50-eq_one_of_reduceAt_eq_one.md#frag-7175babc) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 <!-- /frag:links -->
 
 <a id="frag-2e357541"></a>

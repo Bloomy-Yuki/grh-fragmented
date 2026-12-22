@@ -41,7 +41,7 @@ content_hash: 183313e7973f
 - [`mixedCartan`](22-mixedCartan.md#frag-6c8b535f)
 
 **Used by:**
-- [`mixedCartanLeftInv_mulVec_mixedCartan_mulVec`, `mixedCartanLeftInv_mul`](25-mixedCartanLeftInv_mul-and-3-more.md#frag-304df260)
+- [`mixedCartanLeftInv_mul`, `mixedCartanLeftInv_mulVec_mixedCartan_mulVec`](25-mixedCartanLeftInv_mul-and-3-more.md#frag-acfaa6f6)
 - [`cartanProduct`](29-cartanProduct.md#frag-581653ca)
 - [`cartanProduct_apply`](30-cartanProduct_apply-and-1-more.md#frag-7b4a025f)
 - [`mixedCartan_mulVec_cartanProduct`](32-mixedCartan_mulVec_cartanProduct.md#frag-83d21b41)
@@ -51,7 +51,7 @@ content_hash: 183313e7973f
 ## 1 · `mixedCartanLeftInv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6f56d154bf2f noted=6f56d154bf2f -->

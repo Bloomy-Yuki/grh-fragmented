@@ -42,15 +42,15 @@ content_hash: a7b5c9f32f69
 
 **Used by:**
 - [`map_reducePiPrime_eq_iff`](28-map_reducePiPrime_eq_iff.md#frag-127c2580)
-- [`isUnit_of_piPrimeInt_dvd_sub`](33-isUnit_of_piPrimeInt_dvd_sub.md#frag-325e2f9f)
 - [`map_reducePiPrime_eq_primePowerSeries`](29-map_reducePiPrime_eq_primePowerSeries.md#frag-c1ad4f95)
+- [`isUnit_of_piPrimeInt_dvd_sub`](33-isUnit_of_piPrimeInt_dvd_sub.md#frag-325e2f9f)
 <!-- /frag:links -->
 
 <a id="frag-522c8798"></a>
 ## 1 · `reducePiPrime_eq_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8641deab37e7 noted=8641deab37e7 -->

@@ -47,8 +47,8 @@ content_hash: 6094c152fdc3
 - [`denseRange_finiteImage`](09-denseRange_finiteImage.md#frag-deddae5b)
 
 **Used by:**
-- [`exists_rho_finiteImage_eq_and_coprime_mul_mem`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/11-exists_rho_finiteImage_eq_and_coprime_mul_mem.md#frag-09cc21d9) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 - [`Space.range_apply_finVec_eq_range_ratShift_entireTheta`](../ThetaDictionary.lean/34-Space.range_apply_finVec_eq_range_ratShift_entireTheta.md#frag-82ce8a32) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`exists_rho_finiteImage_eq_and_coprime_mul_mem`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/11-exists_rho_finiteImage_eq_and_coprime_mul_mem.md#frag-09cc21d9) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 - [`IsResolutionProduct.norm_iota_apply_le_one`](../../../../New/Derivatives/Vacuum/TightFrames.lean/36-IsResolutionProduct.norm_iota_apply_le_one.md#frag-c5b83bf0) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 <!-- /frag:links -->
 
@@ -56,7 +56,7 @@ content_hash: 6094c152fdc3
 ## 1 · `exists_finiteImage_approx` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=39f0e2e1077c noted=39f0e2e1077c -->

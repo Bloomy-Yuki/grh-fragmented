@@ -57,7 +57,7 @@ content_hash: 54a409ef5cc8
 ## 1 · `isTameFor_twistedChiMPow_mul_carrierChar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=62f62d37adfe noted=62f62d37adfe -->

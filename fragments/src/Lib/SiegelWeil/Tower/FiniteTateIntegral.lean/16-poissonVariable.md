@@ -39,24 +39,24 @@ content_hash: 4df5a8bf1bec
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`poissonVariable_true`, `poissonVariable_false`](17-poissonVariable_true-and-1-more.md#frag-cc51da62)
 - [`baseChange_poissonVariable`](18-baseChange_poissonVariable.md#frag-0a2acd79)
-- [`theta_lineTerm_levi`](../LargeSideConstantTerm.lean/10-theta_lineTerm_levi.md#frag-179e8518) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`exists_equiv_principalAdeleUnits`](24-exists_equiv_principalAdeleUnits.md#frag-22fa617b)
-- [`poissonVariable_false`, `poissonVariable_true`](17-poissonVariable_true-and-1-more.md#frag-434fdb38)
-- [`integral_ideleClass_tsum`](26-integral_ideleClass_tsum.md#frag-5d452984)
-- [`integral_zetaIntegrand_of_one_lt`](../LargeSideConstantTerm.lean/26-integral_zetaIntegrand_of_one_lt.md#frag-6d0c7f81) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`tsum_lineValue_poisson`](../LargeSideConstantTerm.lean/11-tsum_lineValue_poisson.md#frag-7ecf208c) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`zetaIntegrand_eq_tsum`](../LargeSideConstantTerm.lean/13-zetaIntegrand_eq_tsum.md#frag-8b2fe7a4) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`integral_zetaIntegrand_of_one_le`](../LargeSideConstantTerm.lean/27-integral_zetaIntegrand_of_one_le.md#frag-ba860bee) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`exists_haar_ideleParts`](22-exists_haar_ideleParts.md#frag-cdec69e4)
 - [`ideleAbs_poissonVariable_false`](19-ideleAbs_poissonVariable_false.md#frag-e34cc273)
+- [`exists_haar_ideleParts`](22-exists_haar_ideleParts.md#frag-cdec69e4)
+- [`exists_equiv_principalAdeleUnits`](24-exists_equiv_principalAdeleUnits.md#frag-22fa617b)
+- [`integral_ideleClass_tsum`](26-integral_ideleClass_tsum.md#frag-5d452984)
+- [`theta_lineTerm_levi`](../LargeSideConstantTerm.lean/10-theta_lineTerm_levi.md#frag-7f198e68) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`tsum_lineValue_poisson`](../LargeSideConstantTerm.lean/11-tsum_lineValue_poisson.md#frag-c4703831) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`zetaIntegrand_eq_tsum`](../LargeSideConstantTerm.lean/13-zetaIntegrand_eq_tsum.md#frag-8b2fe7a4) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`integral_zetaIntegrand_of_one_lt`](../LargeSideConstantTerm.lean/26-integral_zetaIntegrand_of_one_lt.md#frag-e25eb527) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`integral_zetaIntegrand_of_one_le`](../LargeSideConstantTerm.lean/27-integral_zetaIntegrand_of_one_le.md#frag-ba860bee) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-13462915"></a>
 ## 1 · `poissonVariable` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=183bf99257d3 noted=183bf99257d3 -->

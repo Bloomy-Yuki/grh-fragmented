@@ -46,7 +46,7 @@ content_hash: 89c95f6429ec
 ## 1 · `exists_isChar_trace_block` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c8ec8fd56c4f noted=c8ec8fd56c4f -->

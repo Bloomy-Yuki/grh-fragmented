@@ -35,16 +35,15 @@ content_hash: f99f7e842d53
 <!-- frag:links -->
 **Source:** [`src/Lib/Weil/Construction/FiniteMultiplier.lean` L2–53](../../../../../../src/Lib/Weil/Construction/FiniteMultiplier.lean#L2-L53) · **File overview:** [FiniteMultiplier.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Adeles/LocalFactors.lean`](../../../Adelic/Adeles/LocalFactors.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-7a425ee8"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3b84abf8e713 noted=3b84abf8e713 -->
@@ -55,10 +54,7 @@ import Lib.Adelic.Adeles.LocalFactors
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-ea9e4502"></a>

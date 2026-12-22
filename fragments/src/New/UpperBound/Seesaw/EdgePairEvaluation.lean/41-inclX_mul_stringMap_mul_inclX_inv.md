@@ -46,15 +46,15 @@ content_hash: d5da2d476dfb
 - [`ratCoordMatrix_inclX`](../../../../Lib/Weil/Periods/Grading.lean/08-ratCoordMatrix_inclX.md#frag-07a2f4e0) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
-- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`finEval_arrowProduct_equivariant`](51-finEval_arrowProduct_equivariant.md#frag-ecccfaf8)
+- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-cfff97a9"></a>
 ## 1 · `inclX_mul_stringMap_mul_inclX_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=982f5b9a4298 noted=982f5b9a4298 -->

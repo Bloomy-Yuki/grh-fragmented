@@ -40,14 +40,14 @@ content_hash: bf7e3fee38d4
 
 **Used by:**
 - [`eventually_coeff_smul_eq`](../../ArtinSchreierSequence.lean/04-eventually_coeff_smul_eq.md#frag-3f832322) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
-- [`untilt_tiltMap`](05-untilt_tiltMap.md#frag-4690cd5d)
 - [`exists_smul_teichmuller_eq`](../../Kisin/KummerChartExistence.lean/10-exists_smul_teichmuller_eq.md#frag-b0e5062e) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`untilt_tiltMap`](05-untilt_tiltMap.md#frag-4690cd5d)
+- [`tilt`](../../../PadicComparison/Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`actOFlat`](../Ainf.lean/19-actOFlat.md#frag-b107415b) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`OFlat.frobEnd_apply`](../Ainf.lean/28-OFlat.frobEnd_apply.md#frag-b5ad9981) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`tilt`](../../../PadicComparison/Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
-- [`PadicTest.isLine_compatibleRoots`](../../../PadicComparison/ToricTower.lean/31-PadicTest.isLine_compatibleRoots.md#frag-014d5e1c) · `src/Lib/PadicComparison/ToricTower.lean`
-- [`PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq`](../../../PadicComparison/ToricTower.lean/29-PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq.md#frag-4f74f7d5) · `src/Lib/PadicComparison/ToricTower.lean`
 - [`exists_period_twist`](../../../PadicComparison/CrystallineFrobenius.lean/09-exists_period_twist.md#frag-a16ac4b2) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq`](../../../PadicComparison/ToricTower.lean/29-PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq.md#frag-4f74f7d5) · `src/Lib/PadicComparison/ToricTower.lean`
+- [`PadicTest.isLine_compatibleRoots`](../../../PadicComparison/ToricTower.lean/31-PadicTest.isLine_compatibleRoots.md#frag-014d5e1c) · `src/Lib/PadicComparison/ToricTower.lean`
 <!-- /frag:links -->
 
 <a id="frag-15862e80"></a>

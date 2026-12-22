@@ -38,15 +38,15 @@ content_hash: e4f50ab6a656
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`centredCasimir_swap_oscRows`](23-centredCasimir_swap_oscRows.md#frag-85543ec6)
 - [`centredCasimir_oscRows`](22-centredCasimir_oscRows.md#frag-8bce72f4)
+- [`centredCasimir_swap_oscRows`](23-centredCasimir_swap_oscRows.md#frag-85543ec6)
 <!-- /frag:links -->
 
 <a id="frag-654d1944"></a>
 ## 1 · `sign_mul_sign` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=35a2cf72b215 noted=35a2cf72b215 -->

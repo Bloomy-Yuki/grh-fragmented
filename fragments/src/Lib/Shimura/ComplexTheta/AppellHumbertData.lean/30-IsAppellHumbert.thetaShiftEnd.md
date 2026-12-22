@@ -40,20 +40,20 @@ content_hash: b17aa7f13325
 
 **Used by:**
 - [`IsAppellHumbert.exists_injective_to_dual_quotient`](../DimensionFormula.lean/15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-041e1f4d) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`IsAppellHumbert.linearIndependent_thetaShiftEnd_out`](../DimensionFormula.lean/18-IsAppellHumbert.linearIndependent_thetaShiftEnd_out.md#frag-796e2a87) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`IsAppellHumbert.span_range_thetaShiftEnd_eq_top`](../DimensionFormula.lean/20-IsAppellHumbert.span_range_thetaShiftEnd_eq_top.md#frag-64a27a13) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`IsAppellHumbert.finrank_sq_eq_relIndex`](../DimensionFormula.lean/21-IsAppellHumbert.finrank_thetaSpace_sq-and-1-more.md#frag-950a0165) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`IsAppellHumbert.thetaSpace_le_of_thetaShift_mem`](../DimensionFormula.lean/22-IsAppellHumbert.thetaSpace_le_of_thetaShift_mem.md#frag-5df2ad02) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`IsAppellHumbert.schur_lemma`](../DimensionFormula.lean/23-IsAppellHumbert.schur_lemma.md#frag-07c98d6c) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`IsAppellHumbert.sum_shift_mul_shift`](../../ThetaNormality/NormalGeneration.lean/03-IsAppellHumbert.sum_shift_mul_shift.md#frag-34ac0a56) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`IsAppellHumbert.exists_proportional_orbit_lattice`](../../ThetaNormality/NormalGeneration.lean/05-IsAppellHumbert.exists_proportional_orbit_lattice.md#frag-5a74caf0) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`IsAppellHumbert.thetaSpace_le_of_thetaShift_mem`](../DimensionFormula.lean/22-IsAppellHumbert.thetaSpace_le_of_thetaShift_mem.md#frag-5df2ad02) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
-- [`IsAppellHumbert.span_range_thetaShiftEnd_eq_top`](../DimensionFormula.lean/20-IsAppellHumbert.span_range_thetaShiftEnd_eq_top.md#frag-64a27a13) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
-- [`IsAppellHumbert.linearIndependent_thetaShiftEnd_out`](../DimensionFormula.lean/18-IsAppellHumbert.linearIndependent_thetaShiftEnd_out.md#frag-796e2a87) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
-- [`IsAppellHumbert.finrank_sq_eq_relIndex`](../DimensionFormula.lean/21-IsAppellHumbert.finrank_thetaSpace_sq-and-1-more.md#frag-950a0165) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-3c1ebfce"></a>
 ## 1 · `IsAppellHumbert.thetaShiftEnd` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0a6859187bcf noted=0a6859187bcf -->

@@ -50,7 +50,7 @@ content_hash: 5cef0e321ce3
 ## 1 · `HasAbsUpToNormPower.of_norm_sq_mul_card_pow_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2bb0b69f9208 noted=2bb0b69f9208 -->

@@ -46,37 +46,37 @@ content_hash: e96cc328f432
 - [`gram_map_evalInf_point`](07-gram_map_evalInf_point.md#frag-ae18b4c3)
 
 **Used by:**
-- [`integral_typeKernel_mul_besselFn`](26-integral_typeKernel_mul_besselFn.md#frag-0266383f)
-- [`cutBessel`](16-cutBessel.md#frag-0d25475c)
 - [`realCoords_mul_realHomeomorph`](../BesselFormula.lean/06-realCoords_mul_realHomeomorph.md#frag-0edc6f1f) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`integral_classCutoff_integral_mul`](../SeriesPeriod.lean/16-integral_classCutoff_integral_mul.md#frag-1477598b) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`enorm_cutBessel_ratEquiv_mul_le`](18-enorm_cutBessel_ratEquiv_mul_le.md#frag-2382aeed)
+- [`realCoordsHomeomorph`](../BesselFormula.lean/07-realCoordsHomeomorph.md#frag-b066cf93) · `src/New/Spanning/Unfolding/BesselFormula.lean`
 - [`conj_typeKernel`](../BesselFormula.lean/19-conj_typeKernel.md#frag-28f86782) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`classWeight`](../SeriesPeriod.lean/22-classWeight.md#frag-3418459c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`prod_besselIntegrand`](../BesselFormula.lean/22-prod_besselIntegrand.md#frag-ad936fac) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`exists_besselFn_eq_integral`](../BesselFormula.lean/23-exists_besselFn_eq_integral.md#frag-692eac85) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`realHomeomorph_mul`](09-realHomeomorph_mul.md#frag-52c0a56f)
+- [`cutBessel`](16-cutBessel.md#frag-0d25475c)
+- [`cutBessel_ratEquiv_mul`](17-cutBessel_ratEquiv_mul.md#frag-e828b8c5)
+- [`enorm_cutBessel_ratEquiv_mul_le`](18-enorm_cutBessel_ratEquiv_mul_le.md#frag-2382aeed)
+- [`tsum_cutBessel_classUnipotent`](21-tsum_cutBessel_classUnipotent.md#frag-85fdfe1a)
 - [`exists_tsum_enorm_cutBessel_le`](22-exists_tsum_enorm_cutBessel_le.md#frag-4022ae43)
+- [`integral_typeKernel_mul_besselFn`](26-integral_typeKernel_mul_besselFn.md#frag-0266383f)
+- [`realConv_tsum_cutBessel_classUnipotent`](27-realConv_tsum_cutBessel_classUnipotent.md#frag-ecba6f7e)
+- [`measurePreserving_realHomeomorph`](31-measurePreserving_realHomeomorph.md#frag-aca2144e)
+- [`cutBessel_eq_mul_indicator`](33-cutBessel_eq_mul_indicator.md#frag-e71824b9)
+- [`integral_mul_poincareSeries_eq_sum_classes`](34-integral_mul_poincareSeries_eq_sum_classes.md#frag-dca50807)
+- [`petersson_poincare`](38-petersson_poincare.md#frag-80095667)
 - [`tsum_classCutoff_realHomeomorph`](../SeriesPeriod.lean/12-tsum_classCutoff_realHomeomorph.md#frag-47a183ce) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`exists_dotProduct_besselFn_eq_integral`](../SeriesPeriod.lean/15-exists_dotProduct_besselFn_eq_integral.md#frag-48f3b752) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`realHomeomorph_mul`](09-realHomeomorph_mul.md#frag-52c0a56f)
-- [`exists_besselFn_eq_integral`](../BesselFormula.lean/23-exists_besselFn_eq_integral.md#frag-692eac85) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`petersson_poincare`](38-petersson_poincare.md#frag-80095667)
-- [`tsum_cutBessel_classUnipotent`](21-tsum_cutBessel_classUnipotent.md#frag-85fdfe1a)
-- [`cutBessel_ratEquiv_mul`](17-cutBessel_ratEquiv_mul.md#frag-99fe47d8)
+- [`integral_classCutoff_integral_mul`](../SeriesPeriod.lean/16-integral_classCutoff_integral_mul.md#frag-1477598b) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`classWeight`](../SeriesPeriod.lean/22-classWeight.md#frag-3418459c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`isCutoff_sum_classWeight`](../SeriesPeriod.lean/24-isCutoff_sum_classWeight.md#frag-de8b60dd) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`exists_integral_besselMeasure_eq_sum`](../SeriesPeriod.lean/25-exists_integral_besselMeasure_eq_sum.md#frag-a8a0e44d) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`exists_integral_poincareSeries_eq_period`](../SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-ab918dda) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`measurePreserving_realHomeomorph`](31-measurePreserving_realHomeomorph.md#frag-aca2144e)
-- [`prod_besselIntegrand`](../BesselFormula.lean/22-prod_besselIntegrand.md#frag-ad936fac) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`realCoordsHomeomorph`](../BesselFormula.lean/07-realCoordsHomeomorph.md#frag-b066cf93) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`integral_mul_poincareSeries_eq_sum_classes`](34-integral_mul_poincareSeries_eq_sum_classes.md#frag-dca50807)
-- [`isCutoff_sum_classWeight`](../SeriesPeriod.lean/24-isCutoff_sum_classWeight.md#frag-de8b60dd) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`cutBessel_eq_mul_indicator`](33-cutBessel_eq_mul_indicator.md#frag-e71824b9)
-- [`realConv_tsum_cutBessel_classUnipotent`](27-realConv_tsum_cutBessel_classUnipotent.md#frag-ecba6f7e)
 <!-- /frag:links -->
 
 <a id="frag-a5fa7383"></a>
 ## 1 · `realHomeomorph` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7823942ef748 noted=7823942ef748 -->

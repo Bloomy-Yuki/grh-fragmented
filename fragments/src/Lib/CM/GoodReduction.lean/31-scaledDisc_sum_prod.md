@@ -48,7 +48,7 @@ content_hash: 7e1af3674c2b
 ## 1 · `scaledDisc_sum_prod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eb140188160d noted=eb140188160d -->

@@ -30,7 +30,7 @@
 | 18 | [`exists_isIsogenyOfMatrix`](18-exists_isIsogenyOfMatrix.md) | lemma | 708–805 | — | — | ⬜ | *not described yet* |
 | 19 | [`exists_isogeny`](19-exists_isogeny.md) | lemma | 808–831 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [IsogenyFlatness.lean](../../AbelianScheme/IsogenyFlatness.lean/README.md) · [ArcExtension.lean](../../ArcExtension.lean/README.md) · [ThetaFamilyRigidity.lean](../../ThetaModuli/ThetaFamilyRigidity.lean/README.md) · [AppellHumbert.lean](../AppellHumbert.lean/README.md) · [BallModel.lean](../BallModel.lean/README.md) · [LieExponential.lean](../LieExponential.lean/README.md)
+**Uses files:** [`src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean`](../../AbelianScheme/IsogenyFlatness.lean/README.md) · [`src/Lib/Shimura/ArcExtension.lean`](../../ArcExtension.lean/README.md) · [`src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`](../../ThetaModuli/ThetaFamilyRigidity.lean/README.md) · [`src/Lib/Shimura/Uniformisation/AppellHumbert.lean`](../AppellHumbert.lean/README.md) · [`src/Lib/Shimura/Uniformisation/BallModel.lean`](../BallModel.lean/README.md) · [`src/Lib/Shimura/Uniformisation/LieExponential.lean`](../LieExponential.lean/README.md)
 
-**Used by files:** [UniversalFamily.lean](../../IntegralModel/UniversalFamily.lean/README.md) · [FamilyFromPoints.lean](../../ThetaModuli/FamilyFromPoints.lean/README.md) · [ModelExists.lean](../ModelExists.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/IntegralModel/UniversalFamily.lean`](../../IntegralModel/UniversalFamily.lean/README.md) · [`src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`](../../ThetaModuli/FamilyFromPoints.lean/README.md) · [`src/Lib/Shimura/Uniformisation/ModelExists.lean`](../ModelExists.lean/README.md)
 <!-- /frag:index -->

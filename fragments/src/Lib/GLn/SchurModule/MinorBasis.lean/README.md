@@ -38,7 +38,7 @@
 | 26 | [`exists_isStdMinorFamily_of_isEmpty`](26-exists_isStdMinorFamily_of_isEmpty.md) | lemma | 808–843 | — | — | ⬜ | *not described yet* |
 | 27 | [`exists_isStdMinorFamily`](27-exists_isStdMinorFamily.md) | lemma | 846–932 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../Basic.lean/README.md)
+**Uses files:** [`src/Lib/GLn/SchurModule/Basic.lean`](../Basic.lean/README.md)
 
-**Used by files:** [SchurMatrix.lean](../SchurMatrix.lean/README.md)
+**Used by files:** [`src/Lib/GLn/SchurModule/SchurMatrix.lean`](../SchurMatrix.lean/README.md)
 <!-- /frag:index -->

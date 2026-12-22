@@ -40,8 +40,8 @@ content_hash: c0d9b437343c
 - [`classGaussSum`](02-classGaussSum.md#frag-a42189d9)
 
 **Used by:**
-- [`one_add_enorm_measure_intVectors_sub_one_le`](../SemilocalDensityBounds.lean/07-one_add_enorm_measure_intVectors_sub_one_le.md#frag-09a96d63) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
 - [`measure_residueClass_le_lintegral`](10-measure_residueClass_le_lintegral.md#frag-67eea411)
+- [`one_add_enorm_measure_intVectors_sub_one_le`](../SemilocalDensityBounds.lean/07-one_add_enorm_measure_intVectors_sub_one_le.md#frag-09a96d63) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-5b1349b4"></a>

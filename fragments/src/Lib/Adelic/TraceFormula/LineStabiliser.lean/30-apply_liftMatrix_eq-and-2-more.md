@@ -50,8 +50,8 @@ content_hash: c86f770590a2
 **Used by:**
 - [`sphericalMean_mem`](31-sphericalMean_mem.md#frag-aec856c2)
 - [`sphericalMean_apply_translate`](32-sphericalMean_apply_translate.md#frag-d1de46c8)
-- [`sum_lineTranslate`](36-sum_lineTranslate.md#frag-1a77b674)
 - [`meanAt_comp_cutInclusion`](../LevelCut.lean/17-coe_raiseAt_apply-and-4-more.md#frag-870c47b1) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`sum_lineTranslate`](36-sum_lineTranslate.md#frag-1a77b674)
 <!-- /frag:links -->
 
 <a id="frag-c61f2a11"></a>

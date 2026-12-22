@@ -49,7 +49,7 @@ content_hash: ab7e17bda320
 ## 1 · `IsLatticeIn.trace_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=150740d2f423 noted=150740d2f423 -->

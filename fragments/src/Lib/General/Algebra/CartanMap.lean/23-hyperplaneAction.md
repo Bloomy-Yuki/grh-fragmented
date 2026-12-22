@@ -39,17 +39,17 @@ content_hash: 2037c8dc5578
 - [`sumValuesHom`](22-sumValuesHom.md#frag-61243e4c)
 
 **Used by:**
-- [`sum_hyperplaneAction_toPerm_apply_one`](26-sum_hyperplaneAction_toPerm_apply_one.md#frag-68868295)
-- [`hyperplaneAction_toPerm_sub`](25-hyperplaneAction_toPerm_sub.md#frag-6a776182)
-- [`IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective`](31-IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective.md#frag-7c0a01b5)
 - [`hyperplaneAction_toPerm_apply`](24-hyperplaneAction_toPerm_apply.md#frag-a23984d1)
+- [`hyperplaneAction_toPerm_sub`](25-hyperplaneAction_toPerm_sub.md#frag-6a776182)
+- [`sum_hyperplaneAction_toPerm_apply_one`](26-sum_hyperplaneAction_toPerm_apply_one.md#frag-68868295)
+- [`IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective`](31-IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective.md#frag-7c0a01b5)
 <!-- /frag:links -->
 
 <a id="frag-913fe23d"></a>
 ## 1 · `hyperplaneAction` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0e912940d370 noted=0e912940d370 -->

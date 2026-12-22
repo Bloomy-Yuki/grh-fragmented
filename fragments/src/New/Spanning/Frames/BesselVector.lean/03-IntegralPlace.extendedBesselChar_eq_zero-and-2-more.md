@@ -47,9 +47,9 @@ content_hash: 5cfa9abe3143
 
 **Used by:**
 - [`IntegralPlace.extendedBesselChar_besselS_mul`](05-IntegralPlace.extendedBesselChar_besselS_mul.md#frag-10eac1f7)
-- [`PlaceData.tsum_extendedBesselChar_mul_star_extendedBesselChar`](../../MainTerm/KloostermanSum.lean/06-PlaceData.tsum_extendedBesselChar_mul_star_extendedBesselCha.md#frag-30454fce) · `src/New/Spanning/MainTerm/KloostermanSum.lean`
 - [`PlaceData.exists_mem_congruenceSubgroup_of_inner_ne_zero`](15-PlaceData.exists_mem_congruenceSubgroup_of_inner_ne_zero.md#frag-4662fa25)
 - [`unipotentMass_mul_inner_besselVector`](25-unipotentMass_mul_inner_besselVector.md#frag-db291112)
+- [`PlaceData.tsum_extendedBesselChar_mul_star_extendedBesselChar`](../../MainTerm/KloostermanSum.lean/06-PlaceData.tsum_extendedBesselChar_mul_star_extendedBesselCha.md#frag-30454fce) · `src/New/Spanning/MainTerm/KloostermanSum.lean`
 - [`isCut_besselVector`](23-isCut_besselVector.md#frag-4c4ceacc)
 - [`enorm_integral_extendedBesselChar_eq_enorm_mul`](33-enorm_integral_extendedBesselChar_eq_enorm_mul.md#frag-d6be706f)
 <!-- /frag:links -->

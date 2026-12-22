@@ -40,8 +40,8 @@ content_hash: 4b59341da946
 - [`killingMaps`](21-IdealFamily-and-1-more.md#frag-8647e036)
 
 **Used by:**
-- [`isFiniteLerayHirsch_topPoints_of_surjective`](../../PadicComparison/Duality/LineIntegration.lean/30-isFiniteLerayHirsch_topPoints_of_surjective.md#frag-e4e6b198) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`isFiniteLerayHirsch_principal_open`](../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-ff996b0c) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isFiniteLerayHirsch_topPoints_of_surjective`](../../PadicComparison/Duality/LineIntegration.lean/30-isFiniteLerayHirsch_topPoints_of_surjective.md#frag-e4e6b198) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-d98dfa25"></a>

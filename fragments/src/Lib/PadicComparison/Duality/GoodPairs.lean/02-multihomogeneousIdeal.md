@@ -47,7 +47,7 @@ content_hash: bd3d17326b40
 ## 1 · `multihomogeneousIdeal` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bf80f92d228c noted=bf80f92d228c -->

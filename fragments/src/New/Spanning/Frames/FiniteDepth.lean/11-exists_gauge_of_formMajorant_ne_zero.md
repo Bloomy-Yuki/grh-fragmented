@@ -54,8 +54,8 @@ content_hash: 31583f6f0c4d
 - [`two_div_modulus_pow_le_mul_sqrt_genIndex_pow`](10-two_div_modulus_pow_le_mul_sqrt_genIndex_pow.md#frag-8c5a18ba)
 
 **Used by:**
-- [`enorm_floorForm_le`](../FiniteShells.lean/16-enorm_floorForm_le.md#frag-4af5f00d) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`lintegral_formMajorant_ne_top`](../FiniteShells.lean/11-lintegral_formMajorant_ne_top.md#frag-add7d8a3) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`enorm_floorForm_le`](../FiniteShells.lean/16-enorm_floorForm_le.md#frag-4af5f00d) · `src/New/Spanning/Frames/FiniteShells.lean`
 <!-- /frag:links -->
 
 <a id="frag-00e5d48e"></a>

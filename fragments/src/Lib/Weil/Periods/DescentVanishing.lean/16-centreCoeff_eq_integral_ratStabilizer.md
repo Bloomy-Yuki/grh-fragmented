@@ -51,8 +51,8 @@ content_hash: ccb41ebf7eab
 - [`_root_.New.Space.gram_eq_iff_mem_orbit`](10-_root_.New.Space.gram_eq_iff_mem_orbit.md#frag-ff4dbab6)
 
 **Used by:**
-- [`New.Exchange.centreCoeff_eq_zero_of_not_representedBy`](../../../../New/Determinant/Exchange/NegativeIndices.lean/15-New.Exchange.centreCoeff_eq_zero_of_not_representedBy.md#frag-343d8f44) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 - [`centreCoeff_eq_integral_stabilizer`](17-centreCoeff_eq_integral_stabilizer.md#frag-7dfb4ab8)
+- [`New.Exchange.centreCoeff_eq_zero_of_not_representedBy`](../../../../New/Determinant/Exchange/NegativeIndices.lean/15-New.Exchange.centreCoeff_eq_zero_of_not_representedBy.md#frag-343d8f44) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 <!-- /frag:links -->
 
 <a id="frag-8657521b"></a>

@@ -41,30 +41,30 @@ content_hash: f6a57b98b018
 - [`LineBundle.IsIsomorphic.symm`, `LineBundle.IsIsomorphic.trans`](40-LineBundle.IsIsomorphic.symm-and-1-more.md#frag-5f7ca279)
 
 **Used by:**
-- [`pairing_pow_smul_adjoint`](../../../Shimura/ThetaModuli/ThetaFamilyRigidity.lean/11-pairing_pow_smul_adjoint.md#frag-0d96cead) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
-- [`Variety.locallyQuasiFinite_of_pull_picClass`](../../../Shimura/AbelianScheme/Pairings.lean/02-Variety.locallyQuasiFinite_of_pull_picClass.md#frag-0fd86376) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
-- [`New.Variety.pairing_eq_of_fpqc_cover`](../../../Shimura/AbelianScheme/Pairings.lean/16-New.Variety.pairing_eq_of_fpqc_cover.md#frag-19854194) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 - [`LineBundle.picClass`](42-LineBundle.picClass.md#frag-2d22769b)
-- [`pull_comp`, `pull_id`](49-pull_picClass-and-2-more.md#frag-3487761b)
-- [`PEL.hasClassLaws_of_riemann_relation`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/15-PEL.hasClassLaws_of_riemann_relation.md#frag-3785dd3b) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`HasClassLaws`](../../../Shimura/ThetaModuli/PELThetaTori.lean/09-HasClassLaws.md#frag-38eeaaea) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`pull`](48-pull.md#frag-5bdba080)
-- [`eq_zero_of_isLocalRing`](50-eq_zero_of_isLocalRing.md#frag-820627f8)
-- [`pairing`, `atPoint`, `instance [IsIso f] : IsIso f.left`](../../../Shimura/AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
+- [`instance : Add (Pic X)`, `instance : Neg (Pic X)`, `instance : Zero (Pic X)`, `instance : AddCommGroup (Pic X)`](46-instance-Add-Pic-X-and-3-more.md#frag-aaae4b19)
 - [`Pic.exists_picClass_eq`](47-LineBundle.picClass_mul-and-3-more.md#frag-9dea8bdf)
-- [`instance : Add (Pic X)`, `instance : Zero (Pic X)`, `instance : AddCommGroup (Pic X)`, `instance : Neg (Pic X)`](46-instance-Add-Pic-X-and-3-more.md#frag-aaae4b19)
-- [`parallelogramLaw`](../../../Shimura/ThetaModuli/PELThetaTori.lean/10-parallelogramLaw-and-1-more.md#frag-ad8a7b71) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`New.Variety.eq_pull_zero_section`](../../../Shimura/AbelianScheme/Pairings.lean/15-New.Variety.eq_pull_zero_section.md#frag-babf44c4) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`pull`](48-pull.md#frag-5bdba080)
+- [`pull_comp`, `pull_id`](49-pull_picClass-and-2-more.md#frag-3487761b)
+- [`eq_zero_of_isLocalRing`](50-eq_zero_of_isLocalRing.md#frag-820627f8)
+- [`instance [IsIso f] : IsIso f.left`, `atPoint`, `pairing`](../../../Shimura/AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-b0c58eab) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
+- [`Variety.locallyQuasiFinite_of_pull_picClass`](../../../Shimura/AbelianScheme/Pairings.lean/02-Variety.locallyQuasiFinite_of_pull_picClass.md#frag-0fd86376) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 - [`Pic.ParallelogramLaw.pairing_add_add_pairing_sub`](../../../Shimura/AbelianScheme/Pairings.lean/03-Pic.ParallelogramLaw.pairing_add_add_pairing_sub.md#frag-bc10a5b4) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 - [`atPoint_toUnit_comp_eq_zero`](../../../Shimura/AbelianScheme/Pairings.lean/10-atPoint_toUnit_comp_eq_zero-and-1-more.md#frag-cad423c0) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`New.Variety.eq_pull_zero_section`](../../../Shimura/AbelianScheme/Pairings.lean/15-New.Variety.eq_pull_zero_section.md#frag-babf44c4) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`New.Variety.pairing_eq_of_fpqc_cover`](../../../Shimura/AbelianScheme/Pairings.lean/16-New.Variety.pairing_eq_of_fpqc_cover.md#frag-19854194) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`PEL.hasClassLaws_of_riemann_relation`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/15-PEL.hasClassLaws_of_riemann_relation.md#frag-3785dd3b) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.hasClassLaws_picClass`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/21-Variety.hasClassLaws_picClass.md#frag-fdd7598a) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`HasClassLaws`](../../../Shimura/ThetaModuli/PELThetaTori.lean/09-HasClassLaws.md#frag-38eeaaea) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`parallelogramLaw`](../../../Shimura/ThetaModuli/PELThetaTori.lean/10-parallelogramLaw-and-1-more.md#frag-ad8a7b71) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`pairing_pow_smul_adjoint`](../../../Shimura/ThetaModuli/ThetaFamilyRigidity.lean/11-pairing_pow_smul_adjoint.md#frag-0d96cead) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 <!-- /frag:links -->
 
 <a id="frag-1d6203b7"></a>
 ## 1 · `Pic` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f64508cb8a68 noted=f64508cb8a68 -->

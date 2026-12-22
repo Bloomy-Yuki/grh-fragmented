@@ -27,7 +27,7 @@
 | 15 | [`PairingSide.exists_wittMap_sub_smul_constantAt_mem_of_long_gap`](15-PairingSide.exists_wittMap_sub_smul_constantAt_mem_of_long_g.md) | lemma | 392–445 | — | — | ⬜ | *not described yet* |
 | 16 | [`PairingSide.pointsOver_nonempty_of_long_gap`](16-PairingSide.pointsOver_nonempty_of_long_gap.md) | lemma | 448–507 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SidePoints.lean](../SidePoints.lean/README.md)
+**Uses files:** [`src/New/Congruences/Lifting/SidePoints.lean`](../SidePoints.lean/README.md)
 
-**Used by files:** [CutExponentBounds.lean](../CutExponentBounds.lean/README.md)
+**Used by files:** [`src/New/Congruences/Lifting/CutExponentBounds.lean`](../CutExponentBounds.lean/README.md)
 <!-- /frag:index -->

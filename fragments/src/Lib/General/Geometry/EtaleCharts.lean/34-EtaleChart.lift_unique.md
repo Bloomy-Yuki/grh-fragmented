@@ -41,15 +41,15 @@ content_hash: de5a5ffc4c13
 - [`etale_polyEval_iff`](33-etale_polyEval_iff.md#frag-3ac57bce)
 
 **Used by:**
-- [`EtaleChart.bijective_pointMap_univPoint`](../../../Cohomology/Hodge/Site.lean/28-EtaleChart.bijective_pointMap_univPoint.md#frag-ac5d3265) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`EtaleChart.tangent_mem_range_of_jet`](../../../Cohomology/Hodge/FixedPointFormula.lean/06-EtaleChart.tangent_mem_range_of_jet.md#frag-d48e6b75) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`EtaleChart.bijective_pointMap_univPoint`](../../../Cohomology/Hodge/Site.lean/28-EtaleChart.bijective_pointMap_univPoint.md#frag-ac5d3265) · `src/Lib/Cohomology/Hodge/Site.lean`
 <!-- /frag:links -->
 
 <a id="frag-a3351909"></a>
 ## 1 · `EtaleChart.lift_unique` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=34298a63bb4a noted=34298a63bb4a -->

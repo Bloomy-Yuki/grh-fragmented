@@ -44,16 +44,16 @@ content_hash: 3e2afdf7e8d6
 
 **Used by:**
 - [`nsmul_exponent_eq_sub`](22-nsmul_exponent_eq_sub.md#frag-20fb6e63)
+- [`exponent_eq_of_inertia`](24-exponent_eq_of_inertia.md#frag-cf3223d1)
 - [`derivative_sub_frob_mem_principalUnits`](26-derivative_sub_frob_mem_principalUnits.md#frag-3f0213b5)
 - [`sum_commutatorLog_add_ofZMod_eq_of_isJacobiFamily`](30-sum_commutatorLog_add_ofZMod_eq_of_isJacobiFamily.md#frag-55658adf)
-- [`exponent_eq_of_inertia`](24-exponent_eq_of_inertia.md#frag-cf3223d1)
 <!-- /frag:links -->
 
 <a id="frag-f3de78be"></a>
 ## 1 · `galUnitsRep_conj_of_nsmul_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ce49a8741bab noted=ce49a8741bab -->

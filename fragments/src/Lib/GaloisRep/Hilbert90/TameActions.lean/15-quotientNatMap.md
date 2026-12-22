@@ -39,19 +39,19 @@ content_hash: 6b267081a496
 - [`span_natCast_le_comap`](14-span_natCast_le_comap.md#frag-37befc6e)
 
 **Used by:**
-- [`IsTameAtLevel.exists_algHom_semiconj_quotientNatMap`](20-IsTameAtLevel.exists_algHom_semiconj_quotientNatMap.md#frag-245f4557)
 - [`quotientNatMap_mk`](16-quotientNatMap_mk.md#frag-68c79c16)
 - [`IsProfiniteRing.exists_algHom_semiconj`](17-IsProfiniteRing.exists_algHom_semiconj.md#frag-9674a00e)
-- [`isTameAtLevel_quotientNatMap`](19-isTameAtLevel_quotientNatMap.md#frag-bf602b7e)
-- [`IsTameAtLevel.exists_prod_range_pow_apply_eq`](29-IsTameAtLevel.exists_prod_range_pow_apply_eq.md#frag-c95d32ba)
+- [`isTameAtLevel_quotientNatMap`](19-isTameAtLevel_quotientNatMap.md#frag-c2a36b5c)
+- [`IsTameAtLevel.exists_algHom_semiconj_quotientNatMap`](20-IsTameAtLevel.exists_algHom_semiconj_quotientNatMap.md#frag-245f4557)
 - [`IsTameAtLevel.hilbert90_gl`](26-IsTameAtLevel.hilbert90_gl.md#frag-f8ab4dd3)
+- [`IsTameAtLevel.exists_prod_range_pow_apply_eq`](29-IsTameAtLevel.exists_prod_range_pow_apply_eq.md#frag-c95d32ba)
 <!-- /frag:links -->
 
 <a id="frag-da1ccaf1"></a>
 ## 1 · `quotientNatMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8e2a24ad700a noted=8e2a24ad700a -->

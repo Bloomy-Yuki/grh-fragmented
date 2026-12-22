@@ -38,22 +38,22 @@ content_hash: 4ab125ef3178
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_tsum_schurWeight_le`](../SchurOrbit.lean/21-exists_tsum_schurWeight_le.md#frag-21977a22) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`instance {S : Filling E 𝔰} {c : S.Classes} [HasPrimitiveRoo…`](10-instance-S-Filling-E-s-c-S.Classes-HasPrimitiveRoo.md#frag-60a271dc)
-- [`columnLattice`](06-columnLattice.md#frag-695ad440)
-- [`denseRange_conjColumnsAtInfinity`](04-denseRange_conjColumnsAtInfinity.md#frag-75de0dd4)
-- [`span_columnLattice`](11-span_columnLattice.md#frag-82302714)
-- [`frameX₀Part_eichlerShift_inv_mul`](../SchurOrbit.lean/14-frameX0Part_eichlerShift_inv_mul.md#frag-abe292d9) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`conjColumnsAtInfinity_apply`, `conjColumnsAtInfinity_injective`](03-conjColumnsAtInfinity_apply-and-1-more.md#frag-bb7d1ac2)
-- [`IsLatticeTranslate.frameX₀Part_eq`](../SchurOrbit.lean/13-IsLatticeTranslate.frameX0Part_eq.md#frag-d89f9054) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`denseRange_conjColumnsAtInfinity`](04-denseRange_conjColumnsAtInfinity.md#frag-75de0dd4)
+- [`columnLattice`](06-columnLattice.md#frag-695ad440)
 - [`mem_columnLattice`](07-mem_columnLattice.md#frag-dbd91f4d)
+- [`instance {S : Filling E 𝔰} {c : S.Classes} [HasPrimitiveRoo…`](10-instance-S-Filling-E-s-c-S.Classes-HasPrimitiveRoo.md#frag-60a271dc)
+- [`span_columnLattice`](11-span_columnLattice.md#frag-82302714)
+- [`IsLatticeTranslate.frameX₀Part_eq`](../SchurOrbit.lean/13-IsLatticeTranslate.frameX0Part_eq.md#frag-d89f9054) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`frameX₀Part_eichlerShift_inv_mul`](../SchurOrbit.lean/14-frameX0Part_eichlerShift_inv_mul.md#frag-abe292d9) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`exists_tsum_schurWeight_le`](../SchurOrbit.lean/21-exists_tsum_schurWeight_le.md#frag-21977a22) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 <!-- /frag:links -->
 
 <a id="frag-e4a2e7f0"></a>
 ## 1 · `conjColumnsAtInfinity` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=256d52f5ec32 noted=256d52f5ec32 -->

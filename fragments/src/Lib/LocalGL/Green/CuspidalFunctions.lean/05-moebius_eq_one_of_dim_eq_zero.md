@@ -49,7 +49,7 @@ content_hash: 30984553cc75
 ## 1 · `moebius_eq_one_of_dim_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f3e94093d0ce noted=f3e94093d0ce -->

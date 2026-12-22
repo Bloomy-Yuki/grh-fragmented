@@ -47,7 +47,7 @@ content_hash: e8396d15110a
 ## 1 · `bijective_map_id` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=66f2782e0577 noted=66f2782e0577 -->

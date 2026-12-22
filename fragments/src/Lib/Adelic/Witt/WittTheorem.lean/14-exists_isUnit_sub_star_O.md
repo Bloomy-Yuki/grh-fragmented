@@ -41,15 +41,15 @@ content_hash: 59623ec60eff
 - [`HasPrimitiveRoot5040.exists_isUnit_sub_star`](../../Adeles/Basic.lean/37-HasPrimitiveRoot5040.exists_isUnit_sub_star.md#frag-308bd7f7) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`exists_intAdeleMap_eq_isUnit_sub_star`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/29-exists_intAdeleMap_eq_isUnit_sub_star.md#frag-1aa09ee4) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`exists_orthonormal_frame_Ô`](15-exists_orthonormal_frame_O.md#frag-534ab56d)
+- [`exists_intAdeleMap_eq_isUnit_sub_star`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/29-exists_intAdeleMap_eq_isUnit_sub_star.md#frag-1aa09ee4) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 <!-- /frag:links -->
 
 <a id="frag-6871c93c"></a>
 ## 1 · `exists_isUnit_sub_star_Ô` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=984c1c157435 noted=984c1c157435 -->

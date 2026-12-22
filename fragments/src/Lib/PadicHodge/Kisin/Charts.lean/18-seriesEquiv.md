@@ -42,19 +42,19 @@ content_hash: f0de81a85c1d
 
 **Used by:**
 - [`coe_seriesEquiv_apply`](19-coe_seriesEquiv_apply.md#frag-1929a424)
-- [`exists_eq_const_add_z_mul`](22-exists_eq_const_add_z_mul.md#frag-5fb34f62)
-- [`instance : IsAdicComplete c.maxIdeal c.S`](24-instance-IsAdicComplete-c.maxIdeal-c.S.md#frag-67d6ca3d)
-- [`seriesEquiv_symm_sub`, `seriesEquiv_X`, `seriesEquiv_symm_z`](21-associated_E_xi-and-6-more.md#frag-78dcaad8)
-- [`weierstrass_division`](38-weierstrass_division.md#frag-7a6062d8)
 - [`E`](20-E.md#frag-8b1e2845)
+- [`seriesEquiv_symm_z`, `seriesEquiv_X`, `seriesEquiv_symm_sub`](21-associated_E_xi-and-6-more.md#frag-ea3d88e2)
+- [`exists_eq_const_add_z_mul`](22-exists_eq_const_add_z_mul.md#frag-5fb34f62)
 - [`instance : c.maxIdeal.IsMaximal`](23-instance-c.maxIdeal.IsMaximal.md#frag-a3a447f8)
+- [`instance : IsAdicComplete c.maxIdeal c.S`](24-instance-IsAdicComplete-c.maxIdeal-c.S.md#frag-67d6ca3d)
+- [`weierstrass_division`](38-weierstrass_division.md#frag-7a6062d8)
 <!-- /frag:links -->
 
 <a id="frag-321fea95"></a>
 ## 1 · `seriesEquiv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3e60edc9ae78 noted=3e60edc9ae78 -->

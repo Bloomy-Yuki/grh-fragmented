@@ -56,7 +56,7 @@ content_hash: 782376a7e94c
 ## 1 · `natCast_notMem_of_mem_conjClosure` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=579563323599 noted=579563323599 -->

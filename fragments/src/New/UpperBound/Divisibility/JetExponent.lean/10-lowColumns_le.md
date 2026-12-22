@@ -47,11 +47,11 @@ content_hash: 94af2f42e8e7
 - [`liftWeight_le_weight_add`](../../../Reduction/Data/LevelAndTwists.lean/07-liftWeight_le_weight_add-and-1-more.md#frag-acab47a7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
-- [`posPart_sub_weight_le_posPart_longRow`](16-posPart_sub_weight_le_posPart_longRow.md#frag-1215dfb2)
-- [`IsMarked.card_mul_transferExponent_add_sum_lowColumns_le`](../MarkedPrimes.lean/27-IsMarked.card_mul_transferExponent_add_sum_lowColumns_le.md#frag-9cdf5724) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
-- [`gammaPrime_mul_lowColumns_le`](20-gammaPrime_mul_lowColumns_le.md#frag-d8ee4026)
 - [`lowColumns_lowBoxes_bounds`](12-lowColumns_lowBoxes_bounds.md#frag-f3334015)
+- [`posPart_sub_weight_le_posPart_longRow`](16-posPart_sub_weight_le_posPart_longRow.md#frag-1215dfb2)
 - [`min_longRow_add_lowColumns_add_min_lowBoxes_le`](18-min_longRow_add_lowColumns_add_min_lowBoxes_le.md#frag-fae34a15)
+- [`gammaPrime_mul_lowColumns_le`](20-gammaPrime_mul_lowColumns_le.md#frag-d8ee4026)
+- [`IsMarked.card_mul_transferExponent_add_sum_lowColumns_le`](../MarkedPrimes.lean/27-IsMarked.card_mul_transferExponent_add_sum_lowColumns_le.md#frag-9cdf5724) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-faa14fd4"></a>

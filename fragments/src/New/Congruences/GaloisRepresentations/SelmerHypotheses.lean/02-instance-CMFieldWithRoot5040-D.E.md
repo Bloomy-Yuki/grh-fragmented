@@ -48,7 +48,7 @@ content_hash: "789800482638"
 ## 1 · `instance : CMFieldWithRoot5040 D.E` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6a62193b09c2 noted=6a62193b09c2 -->

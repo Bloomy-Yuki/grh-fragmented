@@ -54,7 +54,7 @@ content_hash: 4bdd6699eeb6
 ## 1 · `zeroTerm_lagrangian_isometrySplitting_comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1377ecd044f3 noted=1377ecd044f3 -->

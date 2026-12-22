@@ -45,7 +45,7 @@ content_hash: a0460c95d7a4
 ## 1 · `HasLevelLifts.submatrix` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c093224e2469 noted=c093224e2469 -->

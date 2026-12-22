@@ -38,7 +38,7 @@
 | 26 | [`integral_mul_lift_eq_integral_mul_lift_swap`](26-integral_mul_lift_eq_integral_mul_lift_swap.md) | lemma | 562–579 | — | — | ⬜ | *not described yet* |
 | 27 | [`petersson_lift_eq_petersson_descent`](27-petersson_lift_eq_petersson_descent.md) | lemma | 582–596 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [RealConvolution.lean](../../../Adelic/AutomorphicForms/RealConvolution.lean/README.md) · [CuspKernel.lean](../../../DiscreteSeries/CuspKernel.lean/README.md) · [WeilAction.lean](../WeilAction.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`](../../../Adelic/AutomorphicForms/RealConvolution.lean/README.md) · [`src/Lib/DiscreteSeries/CuspKernel.lean`](../../../DiscreteSeries/CuspKernel.lean/README.md) · [`src/Lib/Weil/DualPair/WeilAction.lean`](../WeilAction.lean/README.md)
 
-**Used by files:** [KernelDecay.lean](../KernelDecay.lean/README.md) · [Lift.lean](../../Lift.lean/README.md) · [Unfolding.lean](../../Periods/Unfolding.lean/README.md)
+**Used by files:** [`src/Lib/Weil/DualPair/KernelDecay.lean`](../KernelDecay.lean/README.md) · [`src/Lib/Weil/Lift.lean`](../../Lift.lean/README.md) · [`src/Lib/Weil/Periods/Unfolding.lean`](../../Periods/Unfolding.lean/README.md)
 <!-- /frag:index -->

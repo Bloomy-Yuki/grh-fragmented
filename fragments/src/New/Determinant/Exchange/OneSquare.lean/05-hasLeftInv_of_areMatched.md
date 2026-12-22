@@ -51,7 +51,7 @@ content_hash: 8541f6811736
 ## 1 · `hasLeftInv_of_areMatched` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0e17a5b90a8e noted=0e17a5b90a8e -->

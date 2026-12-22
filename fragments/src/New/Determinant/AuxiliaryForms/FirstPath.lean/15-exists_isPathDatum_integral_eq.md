@@ -60,7 +60,7 @@ content_hash: cb1228706fce
 ## 1 · `exists_isPathDatum_integral_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=343191e14289 noted=343191e14289 -->

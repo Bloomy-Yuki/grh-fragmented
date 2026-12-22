@@ -45,11 +45,11 @@ content_hash: fca573ec47f0
 
 **Used by:**
 - [`integral_indicator_univ_prod_coset`](11-integral_indicator_univ_prod_coset.md#frag-df28f806)
+- [`inner_kernel_form`](../../TraceFormula/OrbitalUnfolding.lean/11-inner_kernel_form.md#frag-fc3fce12) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`trace_comparison`](../../TraceFormula/TraceComparison.lean/21-trace_comparison.md#frag-32446259) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`New.Exchange.norm_realConv_translatedCoeff_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/12-New.Exchange.norm_realConv_translatedCoeff_le.md#frag-1c6f39ac) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`poincareScale_pos`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/08-poincareScale_pos.md#frag-222e5d7e) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`trace_comparison`](../../TraceFormula/TraceComparison.lean/21-trace_comparison.md#frag-32446259) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`hasAmplitudeBlocks_scaledPoincare`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/10-hasAmplitudeBlocks_scaledPoincare.md#frag-bbb0850f) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`inner_kernel_form`](../../TraceFormula/OrbitalUnfolding.lean/11-inner_kernel_form.md#frag-fc3fce12) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 <!-- /frag:links -->
 
 <a id="frag-4312606b"></a>

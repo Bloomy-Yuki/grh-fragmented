@@ -35,16 +35,15 @@ content_hash: 5574e7713d5e
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/Landherr.lean` L2–59](../../../../../src/Lib/Adelic/Landherr.lean#L2-L59) · **File overview:** [Landherr.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/ClassField/Global/CMSplittingCharacters.lean`](../../ClassField/Global/CMSplittingCharacters.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-a9a0a4d6"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7ecfbc132df9 noted=7ecfbc132df9 -->
@@ -55,10 +54,7 @@ import Lib.ClassField.Global.CMSplittingCharacters
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-81c44bd2"></a>

@@ -45,7 +45,7 @@ content_hash: 16feeccdfbce
 
 **Used by:**
 - [`hasCrysComparison_of_witt`](12-hasCrysComparison_of_witt.md#frag-3953ac65)
-- [`hasCrysComparison_of_etale`](14-hasCrysComparison_of_etale.md#frag-756597e3)
+- [`hasCrysComparison_of_etale`](14-hasCrysComparison_of_etale.md#frag-b5f9e433)
 - [`hasCrysComparison_chart`](25-hasCrysComparison_chart.md#frag-ced34bf8)
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: 16feeccdfbce
 ## 1 · `HasCrysComparison` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d2045566e0bb noted=d2045566e0bb -->

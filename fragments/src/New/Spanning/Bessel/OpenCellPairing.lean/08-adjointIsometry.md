@@ -45,7 +45,7 @@ content_hash: aa00671547cb
 ## 1 · `adjointIsometry` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6eac176f3d7f noted=6eac176f3d7f -->

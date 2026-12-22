@@ -41,8 +41,8 @@ content_hash: 36f020e8306a
 - [`f`, `b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`exists_err_gaugeLe_compositeLift`](../../Divisibility/LocalDivisibility.lean/15-exists_err_gaugeLe_compositeLift.md#frag-1f269ce4) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`exists_colengthDvd_gaugeLe_compositeLift`](../../Divisibility/LocalDivisibility.lean/14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-23b077c2) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`exists_err_gaugeLe_compositeLift`](../../Divisibility/LocalDivisibility.lean/15-exists_err_gaugeLe_compositeLift.md#frag-1f269ce4) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`allowedLoss_nonneg`](17-allowedLoss_nonneg.md#frag-44581745)
 - [`sum_allowedLoss_mul_log_le`](19-sum_allowedLoss_mul_log_le.md#frag-69fe8c7c)
 <!-- /frag:links -->
@@ -51,7 +51,7 @@ content_hash: 36f020e8306a
 ## 1 · `allowedLoss` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=03ecaece2183 noted=03ecaece2183 -->

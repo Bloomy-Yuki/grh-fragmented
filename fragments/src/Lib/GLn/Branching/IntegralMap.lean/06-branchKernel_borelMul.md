@@ -52,7 +52,7 @@ content_hash: c823b0637154
 ## 1 · `branchKernel_borelMul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a266a89388d noted=3a266a89388d -->

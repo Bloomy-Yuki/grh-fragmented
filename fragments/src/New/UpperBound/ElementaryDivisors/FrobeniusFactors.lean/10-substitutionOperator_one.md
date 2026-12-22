@@ -47,7 +47,7 @@ content_hash: fc70f85a963c
 ## 1 · `substitutionOperator_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3e852af8d2fe noted=3e852af8d2fe -->

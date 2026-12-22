@@ -50,7 +50,7 @@ content_hash: 3a33091c550d
 ## 1 · `enorm_amplitudeSum_le_tsum_fibre` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=76d47f5df7d3 noted=76d47f5df7d3 -->

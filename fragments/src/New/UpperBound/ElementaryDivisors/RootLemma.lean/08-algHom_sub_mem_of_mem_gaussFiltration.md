@@ -42,9 +42,9 @@ content_hash: 0c55407b53a7
 - [`monomial_mem_gaussFiltration`](06-mem_gaussFiltration_iff-and-3-more.md#frag-061f320e)
 
 **Used by:**
-- [`HasBoundedIncrements.shiftCoeff_aeval_mem`](37-HasBoundedIncrements.shiftCoeff_aeval_mem.md#frag-25b14b74)
-- [`HasBoundedIncrements.aeval_mem_and_sub_mem_iteratedGaussFiltration`](30-HasBoundedIncrements.aeval_mem_and_sub_mem_iteratedGaussFilt.md#frag-51ca31a8)
 - [`FrobeniusCycle.coeff_polyAction_of_mem_parahoric`](../DefectCount.lean/20-FrobeniusCycle.coeff_polyAction_of_mem_parahoric.md#frag-55450961) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`HasBoundedIncrements.aeval_mem_and_sub_mem_iteratedGaussFiltration`](30-HasBoundedIncrements.aeval_mem_and_sub_mem_iteratedGaussFilt.md#frag-51ca31a8)
+- [`HasBoundedIncrements.shiftCoeff_aeval_mem`](37-HasBoundedIncrements.shiftCoeff_aeval_mem.md#frag-25b14b74)
 <!-- /frag:links -->
 
 <a id="frag-f82b64bd"></a>

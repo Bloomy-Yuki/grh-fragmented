@@ -39,20 +39,20 @@ content_hash: a2a1bfded0e9
 - [`latticeMultiple`](02-latticeMultiple.md#frag-912412f3)
 
 **Used by:**
-- [`integral_classGaussSum`](../ClassGaussSums.lean/09-integral_classGaussSum.md#frag-051c9ed6) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
-- [`one_add_enorm_measure_intVectors_sub_one_le`](../SemilocalDensityBounds.lean/07-one_add_enorm_measure_intVectors_sub_one_le.md#frag-09a96d63) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
+- [`integral_classGaussSum`](../ClassGaussSums.lean/09-integral_classGaussSum.md#frag-6ca92da7) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
+- [`measure_residueClass_le_lintegral`](../ClassGaussSums.lean/10-measure_residueClass_le_lintegral.md#frag-7a589297) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
 - [`isCompact_residueClass`, `isOpen_residueClass`](05-isCompact_residueClass-and-3-more.md#frag-1056c254)
-- [`IntegralPlace.exists_kernel_isDisintegration_le`](../StandardQuadrics.lean/06-IntegralPlace.exists_kernel_isDisintegration_le.md#frag-249e0c6c) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
 - [`volume_residueClass`](06-volume_residueClass.md#frag-62fab3d1)
-- [`measure_residueClass_le_lintegral`](../ClassGaussSums.lean/10-measure_residueClass_le_lintegral.md#frag-67eea411) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
 - [`measure_residueClass_le_idealZeta`](../SemilocalDensityBounds.lean/05-measure_residueClass_le_idealZeta.md#frag-a57c877c) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
+- [`one_add_enorm_measure_intVectors_sub_one_le`](../SemilocalDensityBounds.lean/07-one_add_enorm_measure_intVectors_sub_one_le.md#frag-09a96d63) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
+- [`IntegralPlace.exists_kernel_isDisintegration_le`](../StandardQuadrics.lean/06-IntegralPlace.exists_kernel_isDisintegration_le.md#frag-249e0c6c) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
 <!-- /frag:links -->
 
 <a id="frag-230831c7"></a>
 ## 1 · `residueClass` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=861af91e107a noted=861af91e107a -->

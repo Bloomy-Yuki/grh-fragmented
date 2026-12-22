@@ -41,15 +41,15 @@ content_hash: 7b742a67d32b
 - [`col_mem_colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/40-single_mem_intVectors-and-1-more.md#frag-58aa7cb7) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`exists_colLattice_eq_of_submoduleIndex_ne_zero`](25-exists_colLattice_eq_of_submoduleIndex_ne_zero.md#frag-33d65918)
 - [`genIndex_det_gram_eq_of_colLattice_eq`](20-genIndex_det_gram_eq_of_colLattice_eq.md#frag-edf845f5)
+- [`exists_colLattice_eq_of_submoduleIndex_ne_zero`](25-exists_colLattice_eq_of_submoduleIndex_ne_zero.md#frag-33d65918)
 <!-- /frag:links -->
 
 <a id="frag-c7277173"></a>
 ## 1 · `exists_isIntMatrix_mul_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2e729686700a noted=2e729686700a -->

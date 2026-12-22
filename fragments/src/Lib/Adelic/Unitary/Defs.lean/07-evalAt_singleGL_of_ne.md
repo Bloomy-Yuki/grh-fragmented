@@ -45,15 +45,15 @@ content_hash: 8c774215c3a1
 - [`evalAt_apply`](../../Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`vacuumCoeff_ofSplitPlace_uniformizer_zpow`](../../../SiegelWeil/RallisInner/SharpData.lean/31-vacuumCoeff_ofSplitPlace_uniformizer_zpow.md#frag-517f9bb3) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`evalAt_star_singleGL`](14-evalAt_star_singleGL.md#frag-89812487)
+- [`vacuumCoeff_ofSplitPlace_uniformizer_zpow`](../../../SiegelWeil/RallisInner/SharpData.lean/31-vacuumCoeff_ofSplitPlace_uniformizer_zpow.md#frag-517f9bb3) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 <!-- /frag:links -->
 
 <a id="frag-408e158a"></a>
 ## 1 · `evalAt_singleGL_of_ne` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d7d0c6c33623 noted=d7d0c6c33623 -->

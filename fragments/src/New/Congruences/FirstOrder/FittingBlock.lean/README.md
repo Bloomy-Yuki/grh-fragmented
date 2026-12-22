@@ -38,7 +38,7 @@
 | 26 | [`exists_unit_row`](26-exists_unit_row.md) | lemma | 743–781 | — | — | ⬜ | *not described yet* |
 | 27 | [`exists_row_apply_eq_zero`](27-exists_row_apply_eq_zero.md) | lemma | 784–808 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [BlockFittingBound.lean](../../../../Lib/General/Algebra/BlockFittingBound.lean/README.md) · [Basic.lean](../../LocalLoss/Basic.lean/README.md)
+**Uses files:** [`src/Lib/General/Algebra/BlockFittingBound.lean`](../../../../Lib/General/Algebra/BlockFittingBound.lean/README.md) · [`src/New/Congruences/LocalLoss/Basic.lean`](../../LocalLoss/Basic.lean/README.md)
 
-**Used by files:** [AuxiliaryPrimeTie.lean](../AuxiliaryPrimeTie.lean/README.md) · [RibetMatrices.lean](../RibetMatrices.lean/README.md) · [TateTwistCocycles.lean](../TateTwistCocycles.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`](../AuxiliaryPrimeTie.lean/README.md) · [`src/New/Congruences/FirstOrder/RibetMatrices.lean`](../RibetMatrices.lean/README.md) · [`src/New/Congruences/FirstOrder/TateTwistCocycles.lean`](../TateTwistCocycles.lean/README.md)
 <!-- /frag:index -->

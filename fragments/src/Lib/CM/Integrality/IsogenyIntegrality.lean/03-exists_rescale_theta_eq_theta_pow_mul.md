@@ -46,17 +46,17 @@ content_hash: f508103288d8
 - [`hasIntegralValues_theta`](../TorsionValues.lean/28-hasIntegralValues_sigma-and-1-more.md#frag-17360690) · `src/Lib/CM/Integrality/TorsionValues.lean`
 
 **Used by:**
-- [`rescale_translatedY_mem_and_rescale_theta_eq`](05-rescale_translatedY_mem_and_rescale_theta_eq.md#frag-03c091e2)
-- [`rescale_translatedY_mem_integralSeriesRing`](04-rescale_translatedY_mem_integralSeriesRing.md#frag-077a44f1)
-- [`expSubst_sub_rescale_mem_of_mem_quadInt`](../LogTheta.lean/16-expSubst_sub_rescale_mem_of_mem_quadInt.md#frag-511ace4b) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`exists_rescale_theta_eq_pow_mul_of_mem_quadInt`](../../FormalGroup/InseparableDegree.lean/19-exists_rescale_theta_eq_pow_mul_of_mem_quadInt.md#frag-901bc5a1) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
+- [`rescale_translatedY_mem_integralSeriesRing`](04-rescale_translatedY_mem_integralSeriesRing.md#frag-077a44f1)
+- [`rescale_translatedY_mem_and_rescale_theta_eq`](05-rescale_translatedY_mem_and_rescale_theta_eq.md#frag-03c091e2)
+- [`expSubst_sub_rescale_mem_of_mem_quadInt`](../LogTheta.lean/16-expSubst_sub_rescale_mem_of_mem_quadInt.md#frag-511ace4b) · `src/Lib/CM/Integrality/LogTheta.lean`
 <!-- /frag:links -->
 
 <a id="frag-70840352"></a>
 ## 1 · `exists_rescale_theta_eq_theta_pow_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5bbed4df3e76 noted=5bbed4df3e76 -->

@@ -44,10 +44,10 @@ content_hash: 9102d96c8bfc
 - [`New.reindex_equiv`](../../Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`right_mul`](21-right_mul.md#frag-0eb4a602)
 - [`exists_mul_eq_invLastRows_iff`](14-exists_mul_eq_invLastRows_iff.md#frag-24001fd8)
-- [`left_mul`](20-left_mul.md#frag-2a8587a0)
 - [`exists_mul_eq_firstCols_iff`](15-exists_mul_eq_firstCols_iff.md#frag-8b6e5d64)
+- [`left_mul`](20-left_mul.md#frag-2a8587a0)
+- [`right_mul`](21-right_mul.md#frag-0eb4a602)
 - [`mem_sameSectionPairs`](../../../../New/Determinant/Exchange/MatchingPartners.lean/26-mem_sameSectionPairs.md#frag-d3348442) · `src/New/Determinant/Exchange/MatchingPartners.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 9102d96c8bfc
 ## 1 · `exists_firstCols_eq_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=730c253c55d2 noted=730c253c55d2 -->

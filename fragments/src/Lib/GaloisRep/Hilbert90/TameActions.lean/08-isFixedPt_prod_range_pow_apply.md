@@ -39,8 +39,8 @@ content_hash: aec46d4febfc
 - [`map_prod_range_eq_self_of_periodic`](03-map_prod_range_eq_self_of_periodic.md#frag-5813892a)
 
 **Used by:**
-- [`IsTameAtLevel.exists_fixed_separating`](22-IsTameAtLevel.exists_fixed_separating.md#frag-79d1e103)
 - [`charpoly_diagonal_dvd_twistedNorm_sub_X`](../../BaseChange/IwahoriEigenforms.lean/07-charpoly_diagonal_dvd_twistedNorm_sub_X.md#frag-be55d553) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`IsTameAtLevel.exists_fixed_separating`](22-IsTameAtLevel.exists_fixed_separating.md#frag-79d1e103)
 - [`IsTameAtLevel.exists_norm_of_finite`](28-IsTameAtLevel.exists_norm_of_finite.md#frag-e30a2873)
 <!-- /frag:links -->
 
@@ -48,7 +48,7 @@ content_hash: aec46d4febfc
 ## 1 · `isFixedPt_prod_range_pow_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7760cd5e5b4a noted=7760cd5e5b4a -->

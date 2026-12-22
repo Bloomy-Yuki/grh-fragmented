@@ -56,7 +56,7 @@ content_hash: 1bf71803f3c0
 ## 1 · `PlaceData.invDepthWeight_weylElem_of_isNear_succ` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6e73f34b9f0a noted=6e73f34b9f0a -->

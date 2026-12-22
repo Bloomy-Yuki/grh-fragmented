@@ -39,16 +39,16 @@ content_hash: 34ac458c6a62
 - [`coverMultiplicity`](02-coverMultiplicity.md#frag-3d6dbcf8)
 
 **Used by:**
+- [`cutMultiplicity_smul`](../Cut.lean/11-cutMultiplicity_smul.md#frag-d44e9f78) · `src/New/UpperBound/Seesaw/Cut.lean`
 - [`exists_finset_coverMultiplicity_dvd_pow`](08-exists_finset_coverMultiplicity_dvd_pow.md#frag-67c07d55)
 - [`lintegral_indicator_inv_coverMultiplicity`](09-lintegral_indicator_inv_coverMultiplicity.md#frag-a48230f5)
-- [`cutMultiplicity_smul`](../Cut.lean/11-cutMultiplicity_smul.md#frag-d44e9f78) · `src/New/UpperBound/Seesaw/Cut.lean`
 <!-- /frag:links -->
 
 <a id="frag-5c7568a1"></a>
 ## 1 · `coverMultiplicity_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1db8547a9539 noted=1db8547a9539 -->

@@ -42,16 +42,16 @@ content_hash: 984374e7d3a5
 - [`two_mul_paramAddRho`](13-two_mul_paramAddRho.md#frag-13548a7e)
 
 **Used by:**
-- [`dsCoeff_eq_holMinors`](../../Holomorphic/ModelFunction.lean/25-dsCoeff_eq_holMinors.md#frag-35b3daac) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
-- [`abs_lowestKType_le`](15-abs_lowestKType_le.md#frag-4e6330c3)
-- [`HCParam.HasGap.two_mul_sum_lowestKType`](../../Theta/CasimirComparison.lean/06-HCParam.HasGap.two_mul_sum_lowestKType.md#frag-5015afec) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
-- [`HCParam.IsKHighest.sum_card_sq_add_mul_nonneg`](../../Rigidity/RepresentationsAndCasimirs.lean/23-HCParam.IsKHighest.sum_card_sq_add_mul_nonneg.md#frag-50f8a319) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
-- [`New.casimirKValue_lowestKType_add_le`](../../Rigidity/HighestVectorsAndFiltration.lean/16-New.casimirKValue_lowestKType_add_le.md#frag-7249ae7a) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`New.Data.abs_targetParameter_sub_lowestKType_le_and_eq`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/02-New.Data.abs_targetParameter_sub_lowestKType_le_and_eq.md#frag-7281c452) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
-- [`HCParam.HasGap.two_mul_relWeight`](../../Theta/FockJointHarmonics.lean/03-HCParam.HasGap.two_mul_relWeight.md#frag-a6470d98) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
-- [`lowestKType_neg`](17-lowestKType_neg.md#frag-c4d4b32a)
 - [`New.weyl_dimension_formula`](../../Character/WeylCharacterFormula.lean/42-New.weyl_dimension_formula.md#frag-d84c5278) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`HCParam.HasGap.isKDominant_lowestKType`](../CasimirEigenfunction.lean/08-HCParam.HasGap.isKDominant_lowestKType.md#frag-f79660c6) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`abs_lowestKType_le`](15-abs_lowestKType_le.md#frag-4e6330c3)
+- [`lowestKType_neg`](17-lowestKType_neg.md#frag-c4d4b32a)
+- [`dsCoeff_eq_holMinors`](../../Holomorphic/ModelFunction.lean/25-dsCoeff_eq_holMinors.md#frag-35b3daac) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
+- [`New.casimirKValue_lowestKType_add_le`](../../Rigidity/HighestVectorsAndFiltration.lean/16-New.casimirKValue_lowestKType_add_le.md#frag-7249ae7a) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`HCParam.IsKHighest.sum_card_sq_add_mul_nonneg`](../../Rigidity/RepresentationsAndCasimirs.lean/23-HCParam.IsKHighest.sum_card_sq_add_mul_nonneg.md#frag-50f8a319) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`HCParam.HasGap.two_mul_sum_lowestKType`](../../Theta/CasimirComparison.lean/06-HCParam.HasGap.two_mul_sum_lowestKType.md#frag-5015afec) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
+- [`HCParam.HasGap.two_mul_relWeight`](../../Theta/FockJointHarmonics.lean/03-HCParam.HasGap.two_mul_relWeight.md#frag-a6470d98) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
+- [`New.Data.abs_targetParameter_sub_lowestKType_le_and_eq`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/02-New.Data.abs_targetParameter_sub_lowestKType_le_and_eq.md#frag-7281c452) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-bc38a68d"></a>

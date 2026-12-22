@@ -50,7 +50,7 @@ content_hash: fdda49ae4c18
 ## 1 · `IsTube` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a05933ce990c noted=a05933ce990c -->

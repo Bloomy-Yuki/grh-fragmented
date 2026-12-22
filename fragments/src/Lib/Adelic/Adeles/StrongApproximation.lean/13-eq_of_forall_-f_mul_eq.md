@@ -43,11 +43,11 @@ content_hash: dc333584d2b6
 - [`forall_ψf_mul_eq_one_iff`](11-forall_-f_mul_eq_one_iff.md#frag-01e33695)
 
 **Used by:**
-- [`exists_unit_on_roots_of_unity`](../../../Shimura/Uniformisation/TorusModel.lean/06-exists_unit_on_roots_of_unity.md#frag-1e1e123a) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`mem_ratAdeles_of_stdAddChar_eq_one`](18-mem_ratAdeles_of_stdAddChar_eq_one.md#frag-4a3d030a)
-- [`pairOccursAt_succ`](../../../../New/Spanning/Unfolding/Climbing.lean/40-pairOccursAt_succ.md#frag-8e52752f) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`eq_zero_of_forall_stdAddChar_eq_one`](19-eq_zero_of_forall_stdAddChar_eq_one.md#frag-bbeca146)
 - [`exists_map_eq_and_eq_polarisationForm_of_fourierChar_eq`](../../../Shimura/Uniformisation/ModelExists.lean/03-exists_map_eq_and_eq_polarisationForm_of_fourierChar_eq.md#frag-fc464181) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`exists_unit_on_roots_of_unity`](../../../Shimura/Uniformisation/TorusModel.lean/06-exists_unit_on_roots_of_unity.md#frag-1e1e123a) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`pairOccursAt_succ`](../../../../New/Spanning/Unfolding/Climbing.lean/40-pairOccursAt_succ.md#frag-8e52752f) · `src/New/Spanning/Unfolding/Climbing.lean`
 <!-- /frag:links -->
 
 <a id="frag-122eceb2"></a>

@@ -48,9 +48,9 @@ content_hash: 154d544c1ac2
 - [`isSchwartzBruhat_liftFn`](../../../Weil/DualPair/Defs.lean/28-isSchwartzBruhat_liftFn.md#frag-01055629) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
+- [`isSchwartzBruhat_residueDatum_residueBlockDatum`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/47-isSchwartzBruhat_residueDatum_residueBlockDatum.md#frag-709b1a26) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`LValueData.map_pairWeilFinite_blockDatum`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/31-LValueData.map_pairWeilFinite_blockDatum.md#frag-3215216d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`sum_heckePolyCoeff_smul_modDatum_eq_modDatum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/09-sum_heckePolyCoeff_smul_modDatum_eq_modDatum.md#frag-4685b799) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
-- [`isSchwartzBruhat_residueDatum_residueBlockDatum`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/47-isSchwartzBruhat_residueDatum_residueBlockDatum.md#frag-709b1a26) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`isSchwartzBruhat_liftFn`](../../../../New/UpperBound/Objects/Columns.lean/15-isSchwartzBruhat_liftFn.md#frag-8f8779f8) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
@@ -58,7 +58,7 @@ content_hash: 154d544c1ac2
 ## 1 · `isSchwartzBruhat_residueDatum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c127249589b0 noted=c127249589b0 -->

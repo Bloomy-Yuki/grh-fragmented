@@ -27,7 +27,7 @@
 | 15 | [`mul_norm_exp_sub_one_le`](15-mul_norm_exp_sub_one_le.md) | lemma | 325–350 | — | — | ⬜ | *not described yet* |
 | 16 | [`exists_norm_dsCoeff_div_cexp_sub_le`](16-exists_norm_dsCoeff_div_cexp_sub_le.md) | lemma | 353–419 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SquareIntegrability.lean](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/README.md) · [OneMinor.lean](../OneMinor.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/README.md) · [`src/New/Appendix/DiscreteSeries/OneMinor.lean`](../OneMinor.lean/README.md)
 
-**Used by files:** [Periods.lean](../Periods.lean/README.md)
+**Used by files:** [`src/New/Appendix/DiscreteSeries/Periods.lean`](../Periods.lean/README.md)
 <!-- /frag:index -->

@@ -40,16 +40,16 @@ content_hash: be911106c37c
 - [`semichar`](../FiniteMultiplier.lean/08-semichar.md#frag-26368a4f) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
+- [`canonicalMultiplier_realImage`](24-canonicalMultiplier_realImage.md#frag-97ae8987)
 - [`exists_semichar_finiteImage_eq_neg_one_zpow`](28-exists_semichar_finiteImage_eq_neg_one_zpow.md#frag-45c4f249)
 - [`Space.entireTheta_finHeisenbergOp`](35-Space.entireTheta_finHeisenbergOp.md#frag-5df2862a)
-- [`canonicalMultiplier_realImage`](24-canonicalMultiplier_realImage.md#frag-97ae8987)
 <!-- /frag:links -->
 
 <a id="frag-f97bf48a"></a>
 ## 1 · `semichar_neg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=291fab1bc986 noted=291fab1bc986 -->

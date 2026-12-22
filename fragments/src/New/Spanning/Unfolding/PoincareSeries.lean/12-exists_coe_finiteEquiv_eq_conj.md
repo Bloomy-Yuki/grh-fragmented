@@ -56,7 +56,7 @@ content_hash: 2fa877dd674b
 ## 1 · `exists_coe_finiteEquiv_eq_conj` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=297e3f07f437 noted=297e3f07f437 -->

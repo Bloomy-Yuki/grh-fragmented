@@ -38,15 +38,14 @@ content_hash: b9d8a7e2908c
 **Depends on:**
 - [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/Determinant/AuxiliaryForms/Turns.lean`](../Turns.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-c842dad7"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b3aa6d2d8bc4 noted=b3aa6d2d8bc4 -->
@@ -57,10 +56,7 @@ import New.Determinant.AuxiliaryForms.Turns
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-066aa729"></a>

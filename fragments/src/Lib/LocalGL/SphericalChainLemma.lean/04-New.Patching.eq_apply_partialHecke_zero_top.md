@@ -37,6 +37,7 @@ content_hash: b28b335f261e
 **Source:** [`src/Lib/LocalGL/SphericalChainLemma.lean` L68–82](../../../../../src/Lib/LocalGL/SphericalChainLemma.lean#L68-L82) · **File overview:** [SphericalChainLemma.lean](README.md)
 
 **Depends on:**
+- [`IsSmoothRep`](../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`localIntGL`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -67,7 +68,7 @@ private lemma New.Patching.eq_apply_partialHecke_zero_top
     (hϖ : v ϖ.val = WithZero.exp (-1)) :
     x = ρ.ρ (diagGL fun _ : Fin N ↦ ϖ⁻¹) (partialHecke ρ.ρ 0 N x) := by
 ```
-<sub>`frag:6ba6de70` · L68–74 · uses [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`partialHecke`](../Iwahori/HeckeDegrees.lean/11-partialCosets-and-1-more.md#frag-1b183e3b)</sub>
+<sub>`frag:6ba6de70` · L68–74 · uses [`IsSmoothRep`](../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`partialHecke`](../Iwahori/HeckeDegrees.lean/11-partialCosets-and-1-more.md#frag-1b183e3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

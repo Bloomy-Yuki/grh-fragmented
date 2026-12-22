@@ -38,6 +38,7 @@ content_hash: 6fe994db319b
 **Depends on:**
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`LocField`, `FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`torusChar`](../ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
@@ -78,7 +79,7 @@ lemma IsExponent.apply_partialHecke (hϖ : v ϖ.val = exp (-1)) {x : V}
     ∀ j : ℕ, l (partialHecke ρ r j x) =
       esymm ((List.ofFn fun i : Fin N ↦ (θ i ϖ).val).drop r) j / w.q ^ j.choose 2 * l x := by
 ```
-<sub>`frag:822e5f37` · L619–631 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5), [`torusChar`](../ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b), [`partialHecke`](11-partialCosets-and-1-more.md#frag-1b183e3b), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
+<sub>`frag:822e5f37` · L619–631 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5), [`torusChar`](../ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b), [`partialHecke`](11-partialCosets-and-1-more.md#frag-1b183e3b), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

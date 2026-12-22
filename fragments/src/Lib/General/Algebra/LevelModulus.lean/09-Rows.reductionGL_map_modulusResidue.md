@@ -47,8 +47,8 @@ content_hash: 085c90b227dd
 - [`Rows.modulusResidue_reduction`](../../../Weil/DualPair/KernelDecay.lean/16-Rows.modulusResidue_reduction.md#frag-caf2109c) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 
 **Used by:**
-- [`rowFixingLevel_le_levelOf`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/21-rowFixingLevel_le_levelOf.md#frag-0bb8f8c7) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`DescentPair.exists_reductionGL_eq_submatrix_of_blockFn_ne_zero`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/23-DescentPair.exists_reductionGL_eq_submatrix_of_blockFn_ne_ze.md#frag-6fe6f0fe) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`rowFixingLevel_le_levelOf`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/21-rowFixingLevel_le_levelOf.md#frag-0bb8f8c7) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`isTestForm_trivialLiftClassSum_pointForm`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`DescentPair.omega_blockDatum_eq_smul`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/35-DescentPair.omega_blockDatum_eq_smul.md#frag-947fd746) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`ker_reductionGL_eq`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/56-ker_reductionGL_eq.md#frag-d725178f) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
@@ -58,7 +58,7 @@ content_hash: 085c90b227dd
 ## 1 · `Rows.reductionGL_map_modulusResidue` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e0b105a826df noted=e0b105a826df -->

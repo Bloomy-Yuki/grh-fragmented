@@ -40,18 +40,18 @@ content_hash: e56e16ed1d4a
 - [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
 **Used by:**
+- [`SidePairing.isScaledCupCoboundary_of_cut_windows`](24-SidePairing.isScaledCupCoboundary_of_cut_windows.md#frag-cc5fc41b)
 - [`_root_.New.Lift.KummerChart.Letter.IsNearestCut.eq_zero_or_add_eq_of_hasThinSuccessors`](29-_root_.New.Lift.KummerChart.Letter.IsNearestCut.eq_zero_or_a.md#frag-69a83c8e)
-- [`SidePairing.isScaledCupCoboundary_any_pattern`](36-SidePairing.isScaledCupCoboundary_any_pattern.md#frag-6b01f173)
 - [`SidePairing.isScaledCupCoboundary_sparse_thick`](30-SidePairing.isScaledCupCoboundary_sparse_thick.md#frag-85e0a805)
 - [`_root_.New.Lift.KummerChart.Letter.IsNearestCut.hasSignBefore_or_isLongGap_of_two_sizes`](35-_root_.New.Lift.KummerChart.Letter.IsNearestCut.hasSignBefor.md#frag-8b2571f5)
-- [`SidePairing.isScaledCupCoboundary_of_cut_windows`](24-SidePairing.isScaledCupCoboundary_of_cut_windows.md#frag-cc5fc41b)
+- [`SidePairing.isScaledCupCoboundary_any_pattern`](36-SidePairing.isScaledCupCoboundary_any_pattern.md#frag-6b01f173)
 <!-- /frag:links -->
 
 <a id="frag-06a83655"></a>
 ## 1 · `Letter.IsNearestCut` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1e7690252bdc noted=1e7690252bdc -->

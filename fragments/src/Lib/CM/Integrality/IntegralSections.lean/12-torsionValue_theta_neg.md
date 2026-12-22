@@ -49,7 +49,7 @@ content_hash: 26f4da39d9c3
 ## 1 · `torsionValue_theta_neg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=24e18d325155 noted=24e18d325155 -->

@@ -35,16 +35,17 @@ content_hash: 141519e060d5
 <!-- frag:links -->
 **Source:** [`src/New/Spanning/RemainingTerms/SiegelLemma.lean` L2–54](../../../../../../src/New/Spanning/RemainingTerms/SiegelLemma.lean#L2-L54) · **File overview:** [SiegelLemma.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Adeles/LocalFactors.lean`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/README.md)
+- [`src/Lib/General/NumberTheory/LatticeCovolumes.lean`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/README.md)
+- [`src/New/Spanning/Unfolding/Setup.lean`](../../Unfolding/Setup.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-88cc6edd"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=95919aa601e3 noted=95919aa601e3 -->
@@ -57,10 +58,7 @@ import New.Spanning.Unfolding.Setup
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-3708a7eb"></a>

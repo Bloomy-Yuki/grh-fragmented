@@ -37,15 +37,14 @@ content_hash: f90460cc63ac
 
 **Depends on:**
 - [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`](../FloorGroups.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-a183bb38"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eab44d94cc27 noted=eab44d94cc27 -->
@@ -58,10 +57,7 @@ import Lib.General.Measure.QuadricDisintegration
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-c6e9ab86"></a>

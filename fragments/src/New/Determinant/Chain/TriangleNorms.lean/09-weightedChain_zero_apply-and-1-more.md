@@ -39,15 +39,15 @@ content_hash: "2241e0177081"
 - [`weightedChain`](08-weightedChain.md#frag-c6c56620)
 
 **Used by:**
-- [`chainCommutes_zero`](14-chainCommutes_zero.md#frag-762e0bc8)
 - [`IsTriangle.exists_chainAdjoint`](13-IsTriangle.exists_chainAdjoint.md#frag-9e4b8bbe)
+- [`chainCommutes_zero`](14-chainCommutes_zero.md#frag-762e0bc8)
 - [`IsTriangle.eq_zero_of_weightedChain_eq_zero`](18-IsTriangle.eq_zero_of_weightedChain_eq_zero.md#frag-b0122d25)
 - [`IsTriangle.exists_inner_weightedChain_eq`](22-IsTriangle.exists_inner_weightedChain_eq.md#frag-d055e9cf)
 - [`triangleRep_weightedChain_eq_self`](../../AuxiliaryForms/FirstPath.lean/05-triangleRep_weightedChain_eq_self.md#frag-0585169c) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`IsTriangle.inner_weightedChain_succ`](21-IsTriangle.inner_weightedChain_succ.md#frag-2666adaf)
-- [`ChainAdjoint.succ`](12-ChainAdjoint.succ.md#frag-4bcb1f3b)
-- [`ChainCommutes.succ`](11-ChainCommutes.succ.md#frag-dc417947)
 - [`integral_transposedChain_mul_weightedChain`](../../AuxiliaryForms/FirstPath.lean/06-integral_transposedChain_mul_weightedChain.md#frag-ed05dd8f) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`ChainCommutes.succ`](11-ChainCommutes.succ.md#frag-dc417947)
+- [`ChainAdjoint.succ`](12-ChainAdjoint.succ.md#frag-4bcb1f3b)
+- [`IsTriangle.inner_weightedChain_succ`](21-IsTriangle.inner_weightedChain_succ.md#frag-2666adaf)
 <!-- /frag:links -->
 
 <a id="frag-0baa9b68"></a>

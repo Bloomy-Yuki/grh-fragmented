@@ -49,7 +49,7 @@ content_hash: dea008d699b9
 ## 1 · `New.weylGauge_add_le_max` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=29212a91de91 noted=29212a91de91 -->

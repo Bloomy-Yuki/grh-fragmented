@@ -43,15 +43,15 @@ content_hash: 0e2f931e0110
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`isBalanced_of_isNear`](18-isBalanced_of_isNear.md#frag-32fccd8a)
 - [`congrBelow_sub_one_mulVec`](15-congrBelow_sub_one_mulVec.md#frag-fa577154)
+- [`isBalanced_of_isNear`](18-isBalanced_of_isNear.md#frag-32fccd8a)
 <!-- /frag:links -->
 
 <a id="frag-b7e430b1"></a>
 ## 1 · `isOrthogonalBelow_single_eStar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=65083116004b noted=65083116004b -->

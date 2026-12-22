@@ -41,11 +41,11 @@ content_hash: 46ded83fd192
 - [`landsIn_iInf`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`of_jointly_mono`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/16-of_jointly_mono.md#frag-2cf8c154) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`IsProjEmbedding.pow`](49-IsProjEmbedding.pow.md#frag-315911f3)
+- [`HasProjEmbedding.of_isClosedImmersion_pi`](../SerreTheorem.lean/16-HasProjEmbedding.of_isClosedImmersion_pi.md#frag-fd02c499) · `src/Lib/General/Geometry/SerreTheorem.lean`
 - [`Variety.exists_maps_of_riemann_relation`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/18-Variety.exists_maps_of_riemann_relation.md#frag-54f03cef) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`isProjEmbedding_pi_coordBundle`](../../../Shimura/ThetaModuli/UniversalFamily.lean/14-isProjEmbedding_pi_coordBundle.md#frag-84934007) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`HasProjEmbedding.of_isClosedImmersion_pi`](../SerreTheorem.lean/16-HasProjEmbedding.of_isClosedImmersion_pi.md#frag-fd02c499) · `src/Lib/General/Geometry/SerreTheorem.lean`
+- [`of_jointly_mono`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/16-of_jointly_mono.md#frag-2cf8c154) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 <!-- /frag:links -->
 
 <a id="frag-ea0157de"></a>

@@ -44,8 +44,8 @@ content_hash: 85d7e40739c9
 - [`star_neighbourAxis_dotProduct`](22-star_neighbourAxis_dotProduct-and-1-more.md#frag-e5cadd15)
 
 **Used by:**
-- [`latticeUnitary_smul_of_mem_vanishingAbove`](42-latticeUnitary_smul_of_mem_vanishingAbove.md#frag-4ce1485d)
 - [`star_idem_mul_neighbour_add_translation`](35-star_idem_mul_neighbour_add_translation.md#frag-be125f34)
+- [`latticeUnitary_smul_of_mem_vanishingAbove`](42-latticeUnitary_smul_of_mem_vanishingAbove.md#frag-4ce1485d)
 - [`idem_mul_neighbour_add_translation_mem`](47-idem_mul_neighbour_add_translation_mem.md#frag-d4953678)
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: 85d7e40739c9
 ## 1 · `neighbourMatrix_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9e0b9b62f231 noted=9e0b9b62f231 -->

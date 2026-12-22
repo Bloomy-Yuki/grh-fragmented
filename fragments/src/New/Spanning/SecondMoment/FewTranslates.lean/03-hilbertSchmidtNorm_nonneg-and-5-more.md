@@ -45,20 +45,20 @@ content_hash: e34ef74ae734
 - [`hilbertSchmidtNorm`, `hilbertSchmidtVector`](02-IsSpread-and-2-more.md#frag-cfb0da43)
 
 **Used by:**
-- [`IsNearIsometry.proj_comp`](16-IsNearIsometry.proj_comp.md#frag-1cd77298)
-- [`HasAmplitudeBlocks.hilbertSchmidtNorm_adjoint_comp_sq_le`](../../Unfolding/Moments.lean/23-HasAmplitudeBlocks.hilbertSchmidtNorm_adjoint_comp_sq_le.md#frag-2a21cc7b) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`hilbertSchmidtNorm_le_of_norm_le`](04-hilbertSchmidtNorm_le_of_norm_le.md#frag-5024a79c)
+- [`IsNearIsometry.proj_comp`](16-IsNearIsometry.proj_comp.md#frag-1cd77298)
 - [`isSpread_of_second_moment`](20-isSpread_of_second_moment.md#frag-ea7a771e)
+- [`HasAmplitudeBlocks.hilbertSchmidtNorm_adjoint_comp_sq_le`](../../Unfolding/Moments.lean/23-HasAmplitudeBlocks.hilbertSchmidtNorm_adjoint_comp_sq_le.md#frag-2a21cc7b) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`hilbertSchmidtNorm_orthoProj_comp_sq`](09-hilbertSchmidtNorm_orthoProj_comp_sq.md#frag-3ef1e920)
 - [`inner_hilbertSchmidtVector_translate`](18-inner_hilbertSchmidtVector_translate.md#frag-da3dede1)
 - [`HasAmplitudeBlocks.hilbertSchmidtNorm_asAlgebraHom_comp_sq_le`](../../Unfolding/Moments.lean/37-HasAmplitudeBlocks.hilbertSchmidtNorm_asAlgebraHom_comp_sq_l.md#frag-e4b82158) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`hilbertSchmidtNorm_orthoProj_sq`](07-hilbertSchmidtNorm_orthoProj_sq.md#frag-aa9dfba5)
-- [`hilbertSchmidtNorm_one_sq_eq_sourceDim`](../../Unfolding/Moments.lean/22-hilbertSchmidtNorm_one_sq_eq_sourceDim.md#frag-6b1b54cf) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`hilbertSchmidtNorm_one_sub_mul_comp_sq_le`](15-hilbertSchmidtNorm_one_sub_mul_comp_sq_le.md#frag-f6ceec14)
-- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_besselTranslate_sq`](../../Unfolding/Moments.lean/18-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_besselTranslate_sq.md#frag-6c0716f4) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`hilbertSchmidtNorm_one_sq_eq_sourceDim`](../../Unfolding/Moments.lean/22-hilbertSchmidtNorm_one_sq_eq_sourceDim.md#frag-6b1b54cf) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`HasAmplitudeBlocks.hilbertSchmidtNorm_sq_eq_secondMoment`](../../Unfolding/Moments.lean/05-HasAmplitudeBlocks.hilbertSchmidtNorm_sq_eq_secondMoment.md#frag-b1f54bde) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`isNearIsometry_of_hilbertSchmidtNorm_le`](11-isNearIsometry_of_hilbertSchmidtNorm_le.md#frag-171d7ad0)
+- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_besselTranslate_sq`](../../Unfolding/Moments.lean/18-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_besselTranslate_sq.md#frag-6c0716f4) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`hilbertSchmidtNorm_comp_orthoProj_le`](08-hilbertSchmidtNorm_comp_orthoProj_le.md#frag-180e1b4e)
+- [`isNearIsometry_of_hilbertSchmidtNorm_le`](11-isNearIsometry_of_hilbertSchmidtNorm_le.md#frag-171d7ad0)
 - [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le`](../../Unfolding/Moments.lean/21-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le.md#frag-a7077044) · `src/New/Spanning/Unfolding/Moments.lean`
 <!-- /frag:links -->
 

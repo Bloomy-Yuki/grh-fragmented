@@ -43,16 +43,16 @@ content_hash: 910469f28634
 - [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
+- [`finite_setOf_levelMultiples_add_le`](05-finite_setOf_levelMultiples_add_le.md#frag-fdabc715)
 - [`exists_isResidueDomain`](06-exists_isResidueDomain.md#frag-44c2a7d8)
 - [`IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset`](../../Unfolding/ReducedPoints.lean/16-IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset.md#frag-46a51622) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`finite_setOf_levelMultiples_add_le`](05-finite_setOf_levelMultiples_add_le.md#frag-fdabc715)
 <!-- /frag:links -->
 
 <a id="frag-c9a80d06"></a>
 ## 1 · `mem_levelMultiples` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2e8e23dfdb16 noted=2e8e23dfdb16 -->

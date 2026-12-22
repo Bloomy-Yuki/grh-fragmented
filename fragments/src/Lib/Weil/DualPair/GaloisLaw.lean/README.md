@@ -30,7 +30,7 @@
 | 18 | [`map_omega`](18-map_omega.md) | theorem | 400–415 | — | — | ⬜ | *not described yet* |
 | 19 | [`exists_map_schrodingerOp`](19-exists_map_schrodingerOp.md) | theorem | 418–443 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FiniteAction.lean](../FiniteAction.lean/README.md)
+**Uses files:** [`src/Lib/Weil/DualPair/FiniteAction.lean`](../FiniteAction.lean/README.md)
 
-**Used by files:** [JetConjugatesAndBounds.lean](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/README.md)
 <!-- /frag:index -->

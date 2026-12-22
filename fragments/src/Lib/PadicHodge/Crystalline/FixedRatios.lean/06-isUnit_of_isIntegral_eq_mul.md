@@ -45,7 +45,7 @@ content_hash: 2c3490ec0f59
 ## 1 · `isUnit_of_isIntegral_eq_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=90b47db8ab06 noted=90b47db8ab06 -->

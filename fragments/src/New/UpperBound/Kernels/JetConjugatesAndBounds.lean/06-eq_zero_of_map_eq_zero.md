@@ -58,7 +58,7 @@ content_hash: de7ce98bf594
 ## 1 · `eq_zero_of_map_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2a9dcf81f874 noted=2a9dcf81f874 -->

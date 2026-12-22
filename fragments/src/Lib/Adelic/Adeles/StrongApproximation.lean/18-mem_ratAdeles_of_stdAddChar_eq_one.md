@@ -49,10 +49,10 @@ content_hash: 357b17172f81
 - [`denseRange_algebraMap_finAdele`](../Basic.lean/61-denseRange_algebraMap_finAdele.md#frag-d8bbcf1c) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`eq_zero_of_forall_stdAddChar_eq_one`](19-eq_zero_of_forall_stdAddChar_eq_one.md#frag-bbeca146)
 - [`isDualFamily_ratAdeles`](21-isDualFamily_ratAdeles.md#frag-12728dca)
 - [`isDualFamily_ratMatrices`](22-isDualFamily_ratMatrices.md#frag-4aecb82d)
 - [`isDualFamily_beta_sq`](../../../Weil/Construction/AdelicRepresentation.lean/27-isDualFamily_beta_sq.md#frag-657f1da3) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`eq_zero_of_forall_stdAddChar_eq_one`](19-eq_zero_of_forall_stdAddChar_eq_one.md#frag-bbeca146)
 <!-- /frag:links -->
 
 <a id="frag-aefd5324"></a>

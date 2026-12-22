@@ -42,8 +42,8 @@ content_hash: 07256aaad9bb
 - [`markedIndices`](04-markedIndices.md#frag-6e121c08)
 
 **Used by:**
-- [`IsMarked.sum_neighborExponent_mul_lastEntry_eq_zero`](12-IsMarked.sum_neighborExponent_mul_lastEntry_eq_zero.md#frag-1423b6e0)
 - [`IsMarked.map_ofSplitPlaces_neighborDiagonal`](11-IsMarked.map_ofSplitPlaces_neighborDiagonal.md#frag-59cfbe59)
+- [`IsMarked.sum_neighborExponent_mul_lastEntry_eq_zero`](12-IsMarked.sum_neighborExponent_mul_lastEntry_eq_zero.md#frag-58c196b7)
 - [`IsMarked.sum_neighborExponent_add_neighborCharge_le`](13-IsMarked.sum_neighborExponent_add_neighborCharge_le.md#frag-a74e84b7)
 - [`IsMarked.ω_ofSplitPlaces_mem_raises`](14-IsMarked.-_ofSplitPlaces_mem_raises.md#frag-f0c9b048)
 <!-- /frag:links -->
@@ -52,7 +52,7 @@ content_hash: 07256aaad9bb
 ## 1 · `neighborExponent` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=96f967f116b2 noted=96f967f116b2 -->

@@ -43,26 +43,26 @@ content_hash: 4e9171b4a315
 - [`star_normNegOne_mul_self`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/34-star_normNegOne_mul_self.md#frag-24614c66) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`exchange_of_matches`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/12-exchange_of_matches.md#frag-02a3c1ff) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`theta_arrowProduct`](../TwoEdges.lean/05-theta_arrowProduct.md#frag-0b3ab571) · `src/Lib/Weil/DualPair/TwoEdges.lean`
-- [`exists_localDatum_adjointDatum_eq_smul`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/08-exists_localDatum_adjointDatum_eq_smul.md#frag-1509437e) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`neg_mem_flipSpace_Gamma_iff`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/06-neg_mem_flipSpace_Gamma_iff.md#frag-1d1f4b71) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`arrowProduct_apply`](../TwoEdges.lean/03-arrowProduct_apply.md#frag-1e7ab1ea) · `src/Lib/Weil/DualPair/TwoEdges.lean`
-- [`latticeLift_eq_latticeUnitary_add_isotropic`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/14-latticeLift_eq_latticeUnitary_add_isotropic.md#frag-3397797a) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`lastDoubleLift`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/53-lastDoubleLift.md#frag-3857ca3d) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`ratCoordMatrix_flipSpace`](../TwoEdges.lean/04-matrixToVec_fromRows_comp_inl-and-2-more.md#frag-72abbbe4) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`flipSum`, `arrowProduct`](../TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424) · `src/Lib/Weil/DualPair/TwoEdges.lean`
-- [`middleDoubleLift`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/52-middleDoubleLift.md#frag-b5d2fb36) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`arrowProduct_apply`](../TwoEdges.lean/03-arrowProduct_apply.md#frag-1e7ab1ea) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`ratCoordMatrix_flipSpace`](../TwoEdges.lean/04-matrixToVec_fromRows_comp_inl-and-2-more.md#frag-72abbbe4) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`theta_arrowProduct`](../TwoEdges.lean/05-theta_arrowProduct.md#frag-0b3ab571) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`neg_mem_flipSpace_Gamma_iff`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/06-neg_mem_flipSpace_Gamma_iff.md#frag-1d1f4b71) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exists_localDatum_adjointDatum_eq_smul`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/08-exists_localDatum_adjointDatum_eq_smul.md#frag-1509437e) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exists_mul_thetaSmall_adjointDatum_eq_mul_integral`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/09-exists_mul_thetaSmall_adjointDatum_eq_mul_integral.md#frag-bbc8cf55) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`formAdjoint_fromRows`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/06-formAdjoint_fromRows.md#frag-bf85e543) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`exchange_of_matches`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/12-exchange_of_matches.md#frag-02a3c1ff) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`inv_xFin_flipSum`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/05-inv_xFin_flipSum.md#frag-d80f48ed) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`latticeLift_eq_latticeUnitary_add_isotropic`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/14-latticeLift_eq_latticeUnitary_add_isotropic.md#frag-3397797a) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`middleDoubleLift`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/52-middleDoubleLift.md#frag-b5d2fb36) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`lastDoubleLift`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/53-lastDoubleLift.md#frag-3857ca3d) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`formAdjoint_fromRows`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/06-formAdjoint_fromRows.md#frag-bf85e543) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-332ade32"></a>
 ## 1 · `Seesaw.flipSpace` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9350892d4c7f noted=9350892d4c7f -->

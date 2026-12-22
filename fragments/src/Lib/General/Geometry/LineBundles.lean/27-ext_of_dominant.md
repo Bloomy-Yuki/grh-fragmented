@@ -49,7 +49,7 @@ content_hash: 5c5b1d726657
 ## 1 · `ext_of_dominant` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=95301d4ed560 noted=95301d4ed560 -->

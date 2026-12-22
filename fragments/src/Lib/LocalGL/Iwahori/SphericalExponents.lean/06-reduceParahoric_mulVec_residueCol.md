@@ -48,7 +48,7 @@ content_hash: aa17820f710d
 ## 1 · `reduceParahoric_mulVec_residueCol` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d18634df96ae noted=d18634df96ae -->

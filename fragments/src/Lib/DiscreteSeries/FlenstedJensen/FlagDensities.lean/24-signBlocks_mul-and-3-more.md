@@ -41,8 +41,8 @@ content_hash: 5995420920c8
 **Used by:**
 - [`signBlocks_preserves_form`, `signBlocks_eq_one_iff`](26-signBlocks_mem_blockDiagAlg-and-2-more.md#frag-30174365)
 - [`signBlocksHom`](31-signBlocksHom.md#frag-72b05e5d)
-- [`integral_haarK_mul_left_of_density`](36-integral_haarK_mul_left_of_density.md#frag-780c2836)
 - [`signBlocksHom_surjective`](33-signBlocksHom_surjective.md#frag-ee334cc9)
+- [`integral_haarK_mul_left_of_density`](36-integral_haarK_mul_left_of_density.md#frag-780c2836)
 - [`isBorelMatrix_signBlocks`](27-isBorelMatrix_signBlocks.md#frag-c6aec30f)
 <!-- /frag:links -->
 

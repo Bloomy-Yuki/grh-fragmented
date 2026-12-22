@@ -46,7 +46,7 @@ content_hash: c6f61dd8e047
 ## 1 · `irreducible_uniformizer` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e978614234ff noted=e978614234ff -->

@@ -38,9 +38,9 @@ content_hash: 5791377904f0
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`stringSum_mem_latticePlus_iff`](18-stringSum_mem_latticePlus_iff.md#frag-004d7660)
 - [`isGraded`](13-isGraded.md#frag-7d04e36f)
 - [`mem_lattice_and_stringProj_eq_zero_iff`](16-mem_lattice_and_stringProj_eq_zero_iff.md#frag-90ad45c9)
+- [`stringSum_mem_latticePlus_iff`](18-stringSum_mem_latticePlus_iff.md#frag-004d7660)
 - [`mem_lattice_iff`](12-mem_lattice_iff.md#frag-1ed38362)
 - [`mem_latticePlus_iff`](15-mem_latticePlus_iff.md#frag-9b9f65f4)
 - [`odd_of_notMem_latticeMinus`](21-odd_of_notMem_latticeMinus.md#frag-de1d40ba)

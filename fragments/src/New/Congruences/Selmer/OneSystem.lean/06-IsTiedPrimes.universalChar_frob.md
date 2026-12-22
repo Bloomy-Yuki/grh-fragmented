@@ -51,7 +51,7 @@ content_hash: e910b07ae5e1
 ## 1 · `IsTiedPrimes.universalChar_frob` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=92490a05dbf3 noted=92490a05dbf3 -->

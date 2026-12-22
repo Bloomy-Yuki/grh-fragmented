@@ -47,8 +47,8 @@ content_hash: 9f63d8d1e88c
 - [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`isCocompact_of_definite`](05-isCocompact_of_definite-and-2-more.md#frag-0e343f63)
 - [`finite_levelSpace`](../../AutomorphicForms/Cuspidality.lean/35-finite_levelSpace.md#frag-6c8e89ab) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`isCocompact_of_definite`](05-isCocompact_of_definite-and-2-more.md#frag-0e343f63)
 - [`_root_.New.Space.exists_reduction_norm_le_height`](../../../Weil/DualPair/ThetaLiftConvergence.lean/04-_root_.New.Space.exists_reduction_norm_le_height.md#frag-c408ce17) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 <!-- /frag:links -->
 

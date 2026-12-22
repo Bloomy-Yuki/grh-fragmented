@@ -57,8 +57,8 @@ content_hash: 9f717b3e8374
 - [`exists_conj_pow_mem_stdLevel`](03-exists_conj_pow_mem_stdLevel.md#frag-34f96d9d)
 
 **Used by:**
-- [`isStageCut_cutPoints`](07-isStageCut_cutPoints.md#frag-79b232fd)
 - [`cutPoints`](06-cutPoints.md#frag-8b21d353)
+- [`isStageCut_cutPoints`](07-isStageCut_cutPoints.md#frag-79b232fd)
 <!-- /frag:links -->
 
 <a id="frag-f7d0d30e"></a>

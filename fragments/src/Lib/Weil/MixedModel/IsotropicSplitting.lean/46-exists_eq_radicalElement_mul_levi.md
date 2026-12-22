@@ -54,15 +54,15 @@ content_hash: 7186022af821
 - [`eq_of_mul_kAdelic_of_mul_iAdelic_of_mul_lAdelic`](45-eq_of_mul_kAdelic_of_mul_iAdelic_of_mul_lAdelic.md#frag-d9151d90)
 
 **Used by:**
-- [`zeroTerm_omega`](../ThetaInvariance.lean/14-zeroTerm_omega.md#frag-552117e9) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`iwasawa`](../../../Adelic/Witt/IwasawaDecomposition.lean/23-iwasawa.md#frag-65074bae) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
-- [`exists_eq_radicalElement_mul_actsOnFrame`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/28-exists_eq_radicalElement_mul_actsOnFrame.md#frag-684c4144) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`New.Exchange.exists_torus_mul_quasiReflection_fixes`](../../../SiegelWeil/Formula/StrongApproximation.lean/02-New.Exchange.exists_torus_mul_quasiReflection_fixes.md#frag-7c85c5d0) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
-- [`exists_real_block_of_actsOnFrame`](../TargetZeroTerm.lean/12-exists_real_block_of_actsOnFrame.md#frag-be4028db) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
-- [`exists_radicalElement_eq_mul_lineLevi`](../../../SiegelWeil/Tower/ConstantTerm.lean/29-exists_radicalElement_eq_mul_lineLevi.md#frag-c064b58e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`exists_eq_radicalElement_mul_levi_mul_isAdapted`](../../../Adelic/Witt/IwasawaDecomposition.lean/24-exists_eq_radicalElement_mul_levi_mul_isAdapted.md#frag-cad91eec) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
-- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md#frag-dc068af8) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`New.Exchange.exists_torus_mul_quasiReflection_fixes`](../../../SiegelWeil/Formula/StrongApproximation.lean/02-New.Exchange.exists_torus_mul_quasiReflection_fixes.md#frag-7c85c5d0) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
+- [`exists_eq_radicalElement_mul_actsOnFrame`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/28-exists_eq_radicalElement_mul_actsOnFrame.md#frag-684c4144) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`exists_radicalElement_eq_mul_lineLevi`](../../../SiegelWeil/Tower/ConstantTerm.lean/29-exists_radicalElement_eq_mul_lineLevi.md#frag-c064b58e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`exists_eq_radicalElement_iff`](47-exists_eq_radicalElement_iff.md#frag-f1cef514)
+- [`exists_real_block_of_actsOnFrame`](../TargetZeroTerm.lean/12-exists_real_block_of_actsOnFrame.md#frag-be4028db) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`zeroTerm_omega`](../ThetaInvariance.lean/14-zeroTerm_omega.md#frag-552117e9) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md#frag-dc068af8) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
 <a id="frag-f2f1fa2e"></a>

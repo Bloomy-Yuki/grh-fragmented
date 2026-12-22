@@ -39,25 +39,42 @@ content_hash: ef69804cdb0d
 - [`classAut`](../Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
-- [`code`](06-commands.md#frag-05d405e8)
+- [`mem_smoothFunctions_of_eigen`](../../AutomorphicForms/HeckeEigenforms.lean/07-mem_smoothFunctions_of_eigen.md#frag-b493a6a8) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
+- [`exists_isUnitary_formTranslation`](../../AutomorphicForms/HeckeEigenforms.lean/25-exists_isUnitary_formTranslation.md#frag-87baffa4) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
+- [`finite_formTranslation_levelSpace`](../../AutomorphicForms/HeckeEigenforms.lean/26-finite_formTranslation_levelSpace.md#frag-d92236b5) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
+- [`instance : Fintype (StdClasses K)`](../../AutomorphicForms/PAdicGauge.lean/13-instance-Fintype-StdClasses-K.md#frag-86d85663) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`weylGauge_add_le_max`](../../AutomorphicForms/PAdicGauge.lean/50-weylGauge_add_le_max.md#frag-8e265f2a) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [commands](06-surjective_doubleCoset_mk_mul.md#frag-05d405e8)
+- [`exists_transporter`](08-exists_transporter.md#frag-c6f3a1a7)
+- [`HasFiniteType.of_le`](13-HasFiniteType.of_le.md#frag-0e31aff6)
+- [`card_classes_eq_classSum`, `classIntegral_mem_nsmul`](14-card_classes_eq_classSum-and-1-more.md#frag-7b716dec)
+- [`classSum_pos`](15-classSum_pos.md#frag-0fa46b0f)
+- [`classSum_one_pos`, `map_classSum`, `classSum_sum`](16-classSum_one_pos-and-2-more.md#frag-dff9cf91)
+- [`classSum_eq_relIndex_smul`](18-classSum_eq_relIndex_smul.md#frag-80fb38c8)
+- [`classSum_one_of_le`](19-classSum_one_of_le.md#frag-a4ad8e08)
+- [`classIntegral_eq_classSum_mul`](20-classIntegral_eq_classSum_mul.md#frag-ce3a962c)
+- [`classIntegral_eq_inv_smul_classSum`](21-classIntegral_eq_inv_smul_classSum.md#frag-f3b5dc0a)
+- [`classIntegral_sum`](22-classIntegral_sum.md#frag-168773f2)
+- [`classIntegral_add`, `classIntegral_map_mul_right`](23-classIntegral_add-and-1-more.md#frag-775ca457)
+- [`New.card_filter_smul_eq_ite_card_classAut`](25-New.card_filter_smul_eq_ite_card_classAut.md#frag-a6440e9b)
+- [`New.classSum_ite_card_classAut`](26-New.classSum_ite_card_classAut.md#frag-c80d6489)
+- [`New.indicator_orbit_eq_sum`](27-New.indicator_orbit_eq_sum.md#frag-1e111393)
+- [`New.classSum_card_orbit`](28-New.classSum_card_orbit.md#frag-f1c3d2b9)
+- [`instance [CompactSpace G] : HasFiniteType (⊥ : Subgroup G) ⊤`](31-IsSmoothRep-and-3-more.md#frag-8992b4ff)
+- [`classSum_comm`](40-classSum_comm-and-2-more.md#frag-83585134)
 - [`hasFiniteType_of_isLevel`](../../Reduction/DefiniteClassSums.lean/06-hasFiniteType_of_isLevel.md#frag-14308542) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
 - [`New.Space.sum_inv_card_classAut_mul_card_eq_relIndex`](../../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/06-New.Space.sum_inv_card_classAut_mul_card_eq_relIndex.md#frag-48d7969c) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`_root_.New.exists_norm_le_norm_twisted_classSum`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/03-_root_.New.exists_norm_le_norm_twisted_classSum.md#frag-67a5281f) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`instance : Fintype (StdClasses K)`](../../AutomorphicForms/PAdicGauge.lean/13-instance-Fintype-StdClasses-K.md#frag-86d85663) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`exists_isUnitary_formTranslation`](../../AutomorphicForms/HeckeEigenforms.lean/25-exists_isUnitary_formTranslation.md#frag-87baffa4) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
-- [`weylGauge_add_le_max`](../../AutomorphicForms/PAdicGauge.lean/50-weylGauge_add_le_max.md#frag-8e265f2a) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`instance : Fintype S.Classes`](../../../../New/Spanning/Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-ae9e0431) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`mem_smoothFunctions_of_eigen`](../../AutomorphicForms/HeckeEigenforms.lean/07-mem_smoothFunctions_of_eigen.md#frag-b493a6a8) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
-- [`padicModel_mem_uniformClosure`](../../../GaloisRep/WeightCongruence.lean/20-padicModel_mem_uniformClosure.md#frag-c5055112) · `src/Lib/GaloisRep/WeightCongruence.lean`
-- [`finite_formTranslation_levelSpace`](../../AutomorphicForms/HeckeEigenforms.lean/26-finite_formTranslation_levelSpace.md#frag-d92236b5) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`New.Space.isSampleTotal_twisted_trace`](../../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/08-New.Space.isSampleTotal_twisted_trace.md#frag-ecc2f5de) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`padicModel_mem_uniformClosure`](../../../GaloisRep/WeightCongruence.lean/20-padicModel_mem_uniformClosure.md#frag-c5055112) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`_root_.New.exists_norm_le_norm_twisted_classSum`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/03-_root_.New.exists_norm_le_norm_twisted_classSum.md#frag-6b24ccb9) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`instance : Fintype S.Classes`](../../../../New/Spanning/Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-ae9e0431) · `src/New/Spanning/Unfolding/Setup.lean`
 <!-- /frag:links -->
 
 <a id="frag-33e1af72"></a>
 ## 1 · `HasFiniteType` — class
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0b86ae96d354 noted=0b86ae96d354 -->
@@ -86,5 +103,5 @@ TODO(agent): a short explanation of what this code does.
 
 <!-- frag:nav -->
 ---
-[← 04-classIntegral](04-classIntegral.md) · [↑ ClassSums.lean overview](README.md) · [06-commands →](06-commands.md)
+[← 04-classIntegral](04-classIntegral.md) · [↑ ClassSums.lean overview](README.md) · [06-surjective_doubleCoset_mk_mul →](06-surjective_doubleCoset_mk_mul.md)
 <!-- /frag:nav -->

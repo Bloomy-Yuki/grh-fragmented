@@ -39,8 +39,8 @@ content_hash: 8ea3fac47745
 
 **Used by:**
 - [`isAdicComplete_of_free`](29-isAdicComplete_of_free.md#frag-3bb73a73)
-- [`exists_spanning_matrix`](../../../PadicHodge/Kisin/PeriodMatrixBasis.lean/22-exists_spanning_matrix.md#frag-5ef36447) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`crysCocycles.finite_and_finrank_eq_of_rank_eq`](../../../PadicHodge/BlochKato.lean/24-crysCocycles.finite_and_finrank_eq_of_rank_eq.md#frag-743f2048) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`exists_spanning_matrix`](../../../PadicHodge/Kisin/PeriodMatrixBasis.lean/22-exists_spanning_matrix.md#frag-5ef36447) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`finite_free_of_fixed_periods`](../../../PadicHodge/Limit/CrystallineLimit.lean/12-finite_free_of_fixed_periods.md#frag-b592ea80) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 <!-- /frag:links -->
 
@@ -48,7 +48,7 @@ content_hash: 8ea3fac47745
 ## 1 · `isHausdorff_of_injective_pi` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d1a9ff116d11 noted=d1a9ff116d11 -->

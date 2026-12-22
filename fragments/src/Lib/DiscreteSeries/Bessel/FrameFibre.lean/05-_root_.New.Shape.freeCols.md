@@ -41,13 +41,13 @@ content_hash: 77037356763b
 - [`isotropicCols`, `definiteCols`](../Basic.lean/08-G1-and-9-more.md#frag-7bb435d4) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`leFibreMeasure_dualCols`](09-leFibreMeasure_dualCols.md#frag-2adc2aee)
-- [`lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram`](../../../../New/Spanning/Bessel/MeanValue.lean/13-lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram.md#frag-3bbcf851) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`setLIntegral_openCell_frame_coords_le`](../../../../New/Spanning/Bessel/MeanValue.lean/23-setLIntegral_openCell_frame_coords_le.md#frag-4a76af99) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`conjTranspose_freeCols_mul_self`, `frameCols_gram_freeCols`](06-conjTranspose_frameCols_mul_self-and-3-more.md#frag-578c769b)
-- [`lintegral_eq_dualFrameOfGram_mul`](../../../../New/Spanning/Bessel/MeanValue.lean/14-lintegral_eq_dualFrameOfGram_mul.md#frag-86390000) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`lintegral_neg_single_add_freeCols_mulVec_eq`](../../../../New/Spanning/Bessel/MeanValue.lean/12-lintegral_neg_single_add_freeCols_mulVec_eq.md#frag-a55572b7) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`lintegral_eq_unipotent_coords`](08-lintegral_eq_unipotent_coords.md#frag-d97caa2a)
+- [`leFibreMeasure_dualCols`](09-leFibreMeasure_dualCols.md#frag-2adc2aee)
+- [`lintegral_neg_single_add_freeCols_mulVec_eq`](../../../../New/Spanning/Bessel/MeanValue.lean/12-lintegral_neg_single_add_freeCols_mulVec_eq.md#frag-a55572b7) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram`](../../../../New/Spanning/Bessel/MeanValue.lean/13-lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram.md#frag-3bbcf851) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`lintegral_eq_dualFrameOfGram_mul`](../../../../New/Spanning/Bessel/MeanValue.lean/14-lintegral_eq_dualFrameOfGram_mul.md#frag-86390000) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`setLIntegral_openCell_frame_coords_le`](../../../../New/Spanning/Bessel/MeanValue.lean/23-setLIntegral_openCell_frame_coords_le.md#frag-4a76af99) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`leGramFibre_gramSectionMeasure`](../../../../New/Spanning/Bessel/MeanValue.lean/24-leGramFibre_gramSectionMeasure.md#frag-da1ecb17) · `src/New/Spanning/Bessel/MeanValue.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 77037356763b
 ## 1 · `_root_.New.Shape.freeCols` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=295d2c38cef8 noted=295d2c38cef8 -->

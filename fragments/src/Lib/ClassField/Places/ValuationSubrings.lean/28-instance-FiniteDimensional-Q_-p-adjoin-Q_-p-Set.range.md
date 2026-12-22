@@ -44,7 +44,7 @@ content_hash: 768f6135e9e1
 ## 1 · `instance : FiniteDimensional ℚ_[p] (adjoin ℚ_[p] (Set.range…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d1e1ab49d45a noted=d1e1ab49d45a -->

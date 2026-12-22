@@ -40,20 +40,20 @@ content_hash: a7ca7fdc5da4
 - [`index_range_eq_finrank_of_smul_eq_smul`](11-index_range_eq_finrank_of_smul_eq_smul.md#frag-ca2c971e)
 
 **Used by:**
+- [`New.GaloisRep.avatar_baseChange`](../../Avatar/LocalGlobalCompatibility.lean/02-New.GaloisRep.avatar_baseChange.md#frag-ec1b66af) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 - [`New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040`](../../Avatar/LocalGlobalCompatibility.lean/05-New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040.md#frag-1e7446d3) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
-- [`IsWeakBaseChange.descendsAt`](../../../GaloisRep/Main/OddRank.lean/10-IsWeakBaseChange.descendsAt.md#frag-768a6322) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`localArtin_localNorm_eq_of_isCompletionEmb`](../../Local/ArtinMap.lean/17-localArtin_localNorm_eq_of_isCompletionEmb.md#frag-b1f43c6f) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`isOpenEmbedding_toGalPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/06-isOpenEmbedding_toGalPlus-and-8-more.md#frag-b83af8e9) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 - [`isNormCompatible`](../../Local/ArtinMap.lean/18-isNormCompatible.md#frag-d7d9c9db) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`IsWeakBaseChange.attached_comp_stepKerInclusion`](../../../GaloisRep/Main/OddRank.lean/09-IsWeakBaseChange.attached_comp_stepKerInclusion.md#frag-eaa4904a) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`New.GaloisRep.avatar_baseChange`](../../Avatar/LocalGlobalCompatibility.lean/02-New.GaloisRep.avatar_baseChange.md#frag-ec1b66af) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
+- [`IsWeakBaseChange.descendsAt`](../../../GaloisRep/Main/OddRank.lean/10-IsWeakBaseChange.descendsAt.md#frag-768a6322) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`isOpenEmbedding_toGalPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/06-isOpenEmbedding_toGalPlus-and-8-more.md#frag-b83af8e9) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-d31c70dd"></a>
 ## 1 · `isOpenEmbedding_galois_restrict` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e18bb3eda8d7 noted=e18bb3eda8d7 -->

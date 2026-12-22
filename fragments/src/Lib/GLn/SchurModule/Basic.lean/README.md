@@ -44,7 +44,7 @@
 | 32 | [Short theorems: `diagramWeight_apply`, `diagramWeight_add`, `map_nablaBasis`, `map_highestPoly`, `map_detPow`](32-diagramWeight_apply-and-4-more.md) | theorems | 823–852 | — | — | ⬜ | *not described yet* |
 | 33 | [`detPow_zero`](33-detPow_zero.md) | lemma | 855–862 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Base.lean](../../../Base.lean/README.md)
+**Uses files:** [`src/Lib/Base.lean`](../../../Base.lean/README.md)
 
-**Used by files:** [FockDualPair.lean](../../../DiscreteSeries/Theta/FockDualPair.lean/README.md) · [MinorBasis.lean](../MinorBasis.lean/README.md) · [IntegralPowerSeries.lean](../../../General/Algebra/IntegralPowerSeries.lean/README.md) · [HolomorphicFamilies.lean](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/README.md) · [FrameCount.lean](../../../../New/Spanning/RemainingTerms/FrameCount.lean/README.md) · [InvariantAverage.lean](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/README.md) · [TwistingData.lean](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Theta/FockDualPair.lean`](../../../DiscreteSeries/Theta/FockDualPair.lean/README.md) · [`src/Lib/GLn/SchurModule/MinorBasis.lean`](../MinorBasis.lean/README.md) · [`src/Lib/General/Algebra/IntegralPowerSeries.lean`](../../../General/Algebra/IntegralPowerSeries.lean/README.md) · [`src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/README.md) · [`src/New/Spanning/RemainingTerms/FrameCount.lean`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/README.md) · [`src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/README.md) · [`src/New/UpperBound/ElementaryDivisors/TwistingData.lean`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/README.md)
 <!-- /frag:index -->

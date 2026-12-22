@@ -46,7 +46,7 @@ content_hash: d8f35745ef03
 ## 1 · `ncard_primesOver_le_finrank` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e5c28cba8700 noted=e5c28cba8700 -->

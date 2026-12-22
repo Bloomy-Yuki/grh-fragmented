@@ -49,7 +49,7 @@ content_hash: e024f1013d32
 ## 1 · `inv_mul_mem_proIwahori_of_twisted_conj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9512418a04a0 noted=9512418a04a0 -->

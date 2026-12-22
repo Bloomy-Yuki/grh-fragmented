@@ -40,15 +40,15 @@ content_hash: 9927799b7d1a
 - [`eval_derivative_nodal`](../../../../Lib/General/Algebra/ResidueSums.lean/02-eval_derivative_nodal.md#frag-35c9a5ae) · `src/Lib/General/Algebra/ResidueSums.lean`
 
 **Used by:**
-- [`abs_isometryScale_mul_le`](16-abs_isometryScale_mul_le.md#frag-88b5bde5)
 - [`polyVec_sq_le`](14-polyVec_sq_le.md#frag-f101ff40)
+- [`abs_isometryScale_mul_le`](16-abs_isometryScale_mul_le.md#frag-88b5bde5)
 <!-- /frag:links -->
 
 <a id="frag-1722220d"></a>
 ## 1 · `one_le_abs_derivative_nodal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=35d04bac2fd8 noted=35d04bac2fd8 -->

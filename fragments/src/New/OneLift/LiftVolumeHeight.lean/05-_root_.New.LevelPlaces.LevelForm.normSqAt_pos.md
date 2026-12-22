@@ -44,6 +44,7 @@ content_hash: ec48f382d0ee
 - [`levelOf`](../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`descentResidueLevel`](../../UpperBound/Objects/AuxiliaryPair.lean/05-descentResidueLevel.md#frag-f1337d75) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`levelSpace_ext_doubleCosets`](../../../Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean/03-levelSpace_ext_doubleCosets.md#frag-7eda67fb) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
+- [`classSum_pos`](../../../Lib/Adelic/Hecke/ClassSums.lean/15-classSum_pos.md#frag-0fa46b0f) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`weylGramOver_posDef`](../../../Lib/GLn/SchurModule/WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 
 **Used by:**
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
   exact classSum_pos (c := c) (by simp)
     (weylGramOver_posDef.re_dotProduct_pos (by simpa [funext_iff] using hc : σ ∘ φ c.out ≠ 0))
 ```
-<sub>`frag:7b6cf043` · L122–128 · uses [`StdClasses`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`levelOf`](../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`descentResidueLevel`](../../UpperBound/Objects/AuxiliaryPair.lean/05-descentResidueLevel.md#frag-f1337d75), [`levelSpace_ext_doubleCosets`](../../../Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean/03-levelSpace_ext_doubleCosets.md#frag-7eda67fb), [`weylGramOver_posDef`](../../../Lib/GLn/SchurModule/WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1)</sub>
+<sub>`frag:7b6cf043` · L122–128 · uses [`StdClasses`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`levelOf`](../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`descentResidueLevel`](../../UpperBound/Objects/AuxiliaryPair.lean/05-descentResidueLevel.md#frag-f1337d75), [`levelSpace_ext_doubleCosets`](../../../Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean/03-levelSpace_ext_doubleCosets.md#frag-7eda67fb), [`classSum_pos`](../../../Lib/Adelic/Hecke/ClassSums.lean/15-classSum_pos.md#frag-0fa46b0f), [`weylGramOver_posDef`](../../../Lib/GLn/SchurModule/WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

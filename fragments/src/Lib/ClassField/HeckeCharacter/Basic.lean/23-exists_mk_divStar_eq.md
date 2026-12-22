@@ -45,15 +45,15 @@ content_hash: 5b32d8355953
 - [`mem_integralU1_of_snd_eq_one`](13-mem_integralU1_of_snd_eq_one.md#frag-533b4f9f)
 
 **Used by:**
-- [`card_u1_classGroup_dvd_classNumber`](25-card_u1_classGroup_dvd_classNumber.md#frag-39b4eccc)
 - [`finite_u1_classGroup`](24-finite_u1_classGroup.md#frag-bc635a99)
+- [`card_u1_classGroup_dvd_classNumber`](25-card_u1_classGroup_dvd_classNumber.md#frag-39b4eccc)
 <!-- /frag:links -->
 
 <a id="frag-3ac2935c"></a>
 ## 1 · `exists_mk_divStar_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e5b0d8f7e40f noted=e5b0d8f7e40f -->

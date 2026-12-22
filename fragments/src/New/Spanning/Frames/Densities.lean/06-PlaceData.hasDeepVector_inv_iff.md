@@ -44,15 +44,15 @@ content_hash: 9f4b0e4e4c59
 - [`le_depth_iff`](../Depth.lean/07-depth_ne_zero-and-5-more.md#frag-f100ca79) · `src/New/Spanning/Frames/Depth.lean`
 
 **Used by:**
-- [`hasDeepVector_of_notMem_congruenceSubgroup`](../FiniteShells.lean/20-hasDeepVector_of_notMem_congruenceSubgroup.md#frag-37a03cb9) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`hasDeepVector_of_mem_idealShell`](../FiniteShells.lean/05-hasDeepVector_of_mem_idealShell.md#frag-e4ada802) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`hasDeepVector_of_notMem_congruenceSubgroup`](../FiniteShells.lean/20-hasDeepVector_of_notMem_congruenceSubgroup.md#frag-37a03cb9) · `src/New/Spanning/Frames/FiniteShells.lean`
 <!-- /frag:links -->
 
 <a id="frag-042f86f0"></a>
 ## 1 · `PlaceData.hasDeepVector_inv_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=343954e6e1f9 noted=343954e6e1f9 -->

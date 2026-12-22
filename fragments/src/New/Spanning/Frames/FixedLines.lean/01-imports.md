@@ -38,15 +38,18 @@ content_hash: 498f0b20100a
 **Depends on:**
 - [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/README.md)
+- [`src/Lib/General/LinearAlgebra/TensorChains.lean`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/README.md)
+- [`src/New/Spanning/Frames/FiniteShells.lean`](../FiniteShells.lean/README.md)
+- [`src/New/Spanning/MainTerm/FillingLevel.lean`](../../MainTerm/FillingLevel.lean/README.md)
+- [`src/New/Spanning/Unfolding/Climbing.lean`](../../Unfolding/Climbing.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-f1e56ce5"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3d9d9c8e7798 noted=3d9d9c8e7798 -->
@@ -61,10 +64,7 @@ import New.Spanning.Unfolding.Climbing
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-b0b8b13b"></a>

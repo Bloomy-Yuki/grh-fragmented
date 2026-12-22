@@ -41,19 +41,19 @@ content_hash: 7f066e69188e
 - [`Kernel`](07-Kernel.md#frag-62f79daf)
 
 **Used by:**
-- [`IsJointlyInvariant.sum_chain_eq_sum_kernelProduct`](../../../../New/UpperBound/Objects/LiftChains.lean/13-IsJointlyInvariant.sum_chain_eq_sum_kernelProduct.md#frag-1fe39064) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`kernelForm`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/12-kernelForm.md#frag-ade70b39) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`kernelForm_invariant`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/14-kernelForm_invariant.md#frag-5a855414) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`liftKernel_omega_heckeSplit`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/30-liftKernel_omega_heckeSplit.md#frag-a59f54e5) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`IsMarked.ω_heckeSplit_mem_raises`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/32-IsMarked.-_heckeSplit_mem_raises.md#frag-6610af91) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`New.Kernel.omega_mem_raises_iff`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/05-New.Kernel.omega_mem_raises_iff.md#frag-6f73b55f) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
-- [`liftKernel_omega_heckeSplit`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/30-liftKernel_omega_heckeSplit.md#frag-a59f54e5) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`kernelForm`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/12-kernelForm.md#frag-ade70b39) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`IsJointlyInvariant.sum_chain_eq_sum_kernelProduct`](../../../../New/UpperBound/Objects/LiftChains.lean/13-IsJointlyInvariant.sum_chain_eq_sum_kernelProduct.md#frag-1fe39064) · `src/New/UpperBound/Objects/LiftChains.lean`
 <!-- /frag:links -->
 
 <a id="frag-76184eff"></a>
 ## 1 · `Kernel.omega_omega` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5f9807c13bdc noted=5f9807c13bdc -->

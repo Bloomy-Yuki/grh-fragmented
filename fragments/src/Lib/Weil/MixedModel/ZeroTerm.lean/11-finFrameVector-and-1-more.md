@@ -48,21 +48,21 @@ content_hash: 17c59def0b4d
 - [`_root_.New.latticeMeasure`](../../Construction/FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
-- [`zeroTermFin_finHeisenbergOp_finFrameVector`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/08-zeroTermFin_finHeisenbergOp_finFrameVector.md#frag-0c4431f7) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-1255ab3a)
 - [`smul_finFrameVector`](12-smul_finFrameVector.md#frag-22903614)
-- [`exists_sub_orthogonal_of_zeroTermFin_ne_zero`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/09-exists_sub_orthogonal_of_zeroTermFin_ne_zero.md#frag-27c07f97) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`conjTranspose_isotropicBasisFin_iFin_mulVec_finFrameVector`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/13-conjTranspose_isotropicBasisFin_iFin_mulVec_finFrameVector.md#frag-29fce271) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`conjTranspose_mulVec_iFin_add_isotropicBasisFin`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/21-conjTranspose_mulVec_iFin_add_isotropicBasisFin.md#frag-4d288e85) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`adjoint_mulVec_finFrameVector`](13-adjoint_mulVec_finFrameVector.md#frag-6413ff46)
-- [`exists_eq_iFin_add_isotropicBasisFin_of_mulVec_eq_zero`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/14-exists_eq_iFin_add_isotropicBasisFin_of_mulVec_eq_zero.md#frag-6626586d) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-73f28e9e)
+- [`adjoint_mulVec_finFrameVector`](13-adjoint_mulVec_finFrameVector.md#frag-7b59d832)
 - [`exists_eq_finFrameVector`](14-exists_eq_finFrameVector.md#frag-740b0fa2)
-- [`IsAdapted.omega_projOn_of_isMixedLaw`](18-IsAdapted.omega_projOn_of_isMixedLaw.md#frag-94265ff4)
-- [`IsAdapted.finFrameVector_mem_integralBox`](16-IsAdapted.finFrameVector_mem_integralBox.md#frag-97ede009)
-- [`finFrameVector_zero`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/12-finFrameVector_zero.md#frag-9bec8ab8) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`IsMixedLaw.apply_omega_rho_finFrameVector`](17-IsMixedLaw.apply_omega_rho_finFrameVector.md#frag-9c5d2207)
 - [`star_dot_finFrameVector`](15-star_dot_finFrameVector.md#frag-ab6ebede)
+- [`IsAdapted.finFrameVector_mem_integralBox`](16-IsAdapted.finFrameVector_mem_integralBox.md#frag-caceaf46)
+- [`IsMixedLaw.apply_omega_rho_finFrameVector`](17-IsMixedLaw.apply_omega_rho_finFrameVector.md#frag-9c5d2207)
+- [`IsAdapted.omega_projOn_of_isMixedLaw`](18-IsAdapted.omega_projOn_of_isMixedLaw.md#frag-94265ff4)
+- [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-73f28e9e)
+- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-1255ab3a)
+- [`zeroTermFin_finHeisenbergOp_finFrameVector`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/08-zeroTermFin_finHeisenbergOp_finFrameVector.md#frag-0c4431f7) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`exists_sub_orthogonal_of_zeroTermFin_ne_zero`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/09-exists_sub_orthogonal_of_zeroTermFin_ne_zero.md#frag-27c07f97) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`finFrameVector_zero`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/12-finFrameVector_zero.md#frag-9bec8ab8) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`conjTranspose_isotropicBasisFin_iFin_mulVec_finFrameVector`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/13-conjTranspose_isotropicBasisFin_iFin_mulVec_finFrameVector.md#frag-dca233b5) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`exists_eq_iFin_add_isotropicBasisFin_of_mulVec_eq_zero`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/14-exists_eq_iFin_add_isotropicBasisFin_of_mulVec_eq_zero.md#frag-6626586d) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`conjTranspose_mulVec_iFin_add_isotropicBasisFin`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/21-conjTranspose_mulVec_iFin_add_isotropicBasisFin.md#frag-4d288e85) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`New.SiegelWeil.exists_zeroTerm_omega_schrodingerOp_eq_smul`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/35-New.SiegelWeil.exists_zeroTerm_omega_schrodingerOp_eq_smul.md#frag-284cd305) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 <!-- /frag:links -->
 

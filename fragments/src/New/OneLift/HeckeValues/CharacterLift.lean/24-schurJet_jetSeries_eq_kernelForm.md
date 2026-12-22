@@ -60,7 +60,7 @@ content_hash: 6dab169e5602
 ## 1 · `schurJet_jetSeries_eq_kernelForm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3c51b575c6f4 noted=3c51b575c6f4 -->

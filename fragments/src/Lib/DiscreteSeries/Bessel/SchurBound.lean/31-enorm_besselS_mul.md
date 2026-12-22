@@ -48,7 +48,7 @@ content_hash: 017e73b22254
 ## 1 · `enorm_besselS_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=867ab0446dcc noted=867ab0446dcc -->

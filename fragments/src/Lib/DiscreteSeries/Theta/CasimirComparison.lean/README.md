@@ -37,7 +37,7 @@
 | 25 | [`sum_centredParam_sq`](25-sum_centredParam_sq.md) | theorem | 460–471 | — | — | ⬜ | *not described yet* |
 | 26 | [`IsMatch.centred_casimirValue_eq`](26-IsMatch.centred_casimirValue_eq.md) | theorem | 474–495 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CasimirEigenfunction.lean](../../FlenstedJensen/CasimirEigenfunction.lean/README.md) · [FockDualPair.lean](../FockDualPair.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`](../../FlenstedJensen/CasimirEigenfunction.lean/README.md) · [`src/Lib/DiscreteSeries/Theta/FockDualPair.lean`](../FockDualPair.lean/README.md)
 
-**Used by files:** [LocalCorrespondence.lean](../LocalCorrespondence.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`](../LocalCorrespondence.lean/README.md)
 <!-- /frag:index -->

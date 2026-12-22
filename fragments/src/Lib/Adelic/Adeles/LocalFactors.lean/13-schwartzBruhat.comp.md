@@ -39,20 +39,20 @@ content_hash: f9e59588e2cc
 - [`schwartzBruhat`](12-schwartzBruhat.md#frag-5b2db5bb)
 
 **Used by:**
-- [`_root_.Membership.mem.transpose_mem_schwartzBruhat`](../../../SiegelWeil/Tower/LineGaussSums.lean/04-_root_.Membership.mem.transpose_mem_schwartzBruhat.md#frag-58877313) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
-- [`TestFunction.integrable_prodMk_left`](../../TraceFormula/FibreIntegral.lean/09-TestFunction.integrable_prodMk_left.md#frag-5d42393b) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
-- [`TestFunction.comp_mul_mem`](../../TraceFormula/TestFunction.lean/03-TestFunction.comp_mul_mem.md#frag-62661c84) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
-- [`TestFunction.integrable_mul_conj`](../../TraceFormula/FibreIntegral.lean/31-TestFunction.integrable_mul_conj.md#frag-7351a8a7) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
 - [`TestFunction.partialApply`](../../TraceFormula/FibreIntegral.lean/08-TestFunction.partialApply.md#frag-d67230d4) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
-- [`sameSectionPairs.translate_mem`](../../../../New/Determinant/Exchange/MatchingPartners.lean/15-sameSectionPairs.translate_mem.md#frag-f6f16dc2) · `src/New/Determinant/Exchange/MatchingPartners.lean`
+- [`TestFunction.integrable_prodMk_left`](../../TraceFormula/FibreIntegral.lean/09-TestFunction.integrable_prodMk_left.md#frag-5d42393b) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
+- [`TestFunction.integrable_mul_conj`](../../TraceFormula/FibreIntegral.lean/31-TestFunction.integrable_mul_conj.md#frag-7351a8a7) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
+- [`TestFunction.comp_mul_mem`](../../TraceFormula/TestFunction.lean/03-TestFunction.comp_mul_mem.md#frag-62661c84) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
+- [`_root_.Membership.mem.transpose_mem_schwartzBruhat`](../../../SiegelWeil/Tower/LineGaussSums.lean/04-_root_.Membership.mem.transpose_mem_schwartzBruhat.md#frag-58877313) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`stdRowDatum_mem`](../../../SiegelWeil/Tower/LineGaussSums.lean/11-stdRowDatum_mem.md#frag-fbd51339) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`sameSectionPairs.translate_mem`](../../../../New/Determinant/Exchange/MatchingPartners.lean/15-sameSectionPairs.translate_mem.md#frag-f6f16dc2) · `src/New/Determinant/Exchange/MatchingPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-f0a075dc"></a>
 ## 1 · `schwartzBruhat.comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7571b238aab6 noted=7571b238aab6 -->

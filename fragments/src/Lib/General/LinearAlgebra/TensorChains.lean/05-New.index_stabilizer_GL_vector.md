@@ -39,9 +39,9 @@ content_hash: 108b125a6822
 - [`New.exists_GL_smul_single`](04-New.exists_GL_smul_single.md#frag-2b0a27ee)
 
 **Used by:**
-- [`relIndex_latticeStabilizer`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/13-relIndex_latticeStabilizer.md#frag-4e38e5a9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`index_comap_vectorFixer`](../../../../New/Spanning/Frames/FixedLines.lean/13-index_comap_vectorFixer.md#frag-703fcb8c) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`LValueData.index_stabilizer_inclMatrix_col`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/11-LValueData.index_stabilizer_inclMatrix_col.md#frag-98c95528) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`index_comap_vectorFixer`](../../../../New/Spanning/Frames/FixedLines.lean/13-index_comap_vectorFixer.md#frag-703fcb8c) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`relIndex_latticeStabilizer`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/13-relIndex_latticeStabilizer.md#frag-4e38e5a9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 <!-- /frag:links -->
 
 <a id="frag-801e85a4"></a>

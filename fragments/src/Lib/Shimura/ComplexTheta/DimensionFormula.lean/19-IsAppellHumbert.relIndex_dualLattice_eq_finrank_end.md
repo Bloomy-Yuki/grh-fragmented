@@ -43,8 +43,8 @@ content_hash: 1fd66772d6ae
 - [`IsAppellHumbert.exists_injective_to_dual_quotient`](15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-2a69631a)
 
 **Used by:**
-- [`IsAppellHumbert.finrank_thetaSpace_sq`](21-IsAppellHumbert.finrank_thetaSpace_sq-and-1-more.md#frag-0d7471ab)
 - [`IsAppellHumbert.span_range_thetaShiftEnd_eq_top`](20-IsAppellHumbert.span_range_thetaShiftEnd_eq_top.md#frag-89958e49)
+- [`IsAppellHumbert.finrank_thetaSpace_sq`](21-IsAppellHumbert.finrank_thetaSpace_sq-and-1-more.md#frag-0d7471ab)
 <!-- /frag:links -->
 
 <a id="frag-db815e23"></a>

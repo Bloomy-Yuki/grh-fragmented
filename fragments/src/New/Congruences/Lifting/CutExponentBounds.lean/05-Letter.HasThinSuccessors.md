@@ -49,7 +49,7 @@ content_hash: 4d52c0971840
 ## 1 · `Letter.HasThinSuccessors` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f0b59767db59 noted=f0b59767db59 -->

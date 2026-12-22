@@ -42,15 +42,15 @@ content_hash: 57bc402e8819
 - [`gridWeight`, `paramY`, `signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-c1d07811) · `src/New/UpperBound/Objects/Parameters.lean`
 
 **Used by:**
-- [`twistedPairWeil_datumY_of_mem_levelY`](../../Seesaw/SeesawIdentity.lean/08-twistedPairWeil_datumY_of_mem_levelY.md#frag-75468f77) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`datumY`](06-datumY.md#frag-c38f9e9e)
+- [`twistedPairWeil_datumY_of_mem_levelY`](../../Seesaw/SeesawIdentity.lean/08-twistedPairWeil_datumY_of_mem_levelY.md#frag-75468f77) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-68db77c8"></a>
 ## 1 · `harmonicY` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5e12f2aa617f noted=5e12f2aa617f -->

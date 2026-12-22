@@ -42,8 +42,8 @@ used in bounding $N_-$, the lower end of the range for the level.
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`scaledSiegelConst_mul_decayConst_le`](../../../Spanning/MainTerm/EnergyEstimate.lean/09-scaledSiegelConst_mul_decayConst_le.md#frag-528f762a) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
 - [`rootDiscr_mem_Icc`](08-rootDiscr_mem_Icc.md#frag-a92f1cf0)
+- [`scaledSiegelConst_mul_decayConst_le`](../../../Spanning/MainTerm/EnergyEstimate.lean/09-scaledSiegelConst_mul_decayConst_le.md#frag-528f762a) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
 <!-- /frag:links -->
 
 <a id="frag-41e3628b"></a>

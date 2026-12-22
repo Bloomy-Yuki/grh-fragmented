@@ -35,16 +35,15 @@ content_hash: fdc4010b0022
 <!-- frag:links -->
 **Source:** [`src/Lib/LocalGL/Iwahori/SphericalExponents.lean` L2–65](../../../../../../src/Lib/LocalGL/Iwahori/SphericalExponents.lean#L2-L65) · **File overview:** [SphericalExponents.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`](../HeckeDegrees.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-6f25680c"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b73946ac8589 noted=b73946ac8589 -->
@@ -55,10 +54,7 @@ import Lib.LocalGL.Iwahori.HeckeDegrees
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-1c270b50"></a>

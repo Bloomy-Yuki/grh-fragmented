@@ -40,22 +40,22 @@ content_hash: 75aa26244157
 - [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50)
 
 **Used by:**
-- [`vectorOfLastEntry_evalPlaces`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/17-vectorOfLastEntry_evalPlaces.md#frag-35470dd8) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`adeleOfLocal_star`](22-adeleOfLocal_star.md#frag-3f271a0f)
-- [`ψf_quadric_eq_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/07-f_quadric_eq_mul.md#frag-5124fedd) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`toPlaces`](../../../../New/Spanning/MainTerm/FillingLevel.lean/04-entrySet-and-1-more.md#frag-660b8e06) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 - [`instance [HasPrimitiveRoot5040 E] : IsAdelic (O : Subring (…`](24-instance-HasPrimitiveRoot5040-E-IsAdelic-O-Subring.md#frag-7c2cb267)
-- [`ψf_adelicFrequency_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/06-f_adelicFrequency_mul.md#frag-d27a4647) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`piNAt_mul_star`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/10-piNAt_mul_star.md#frag-d8e63978) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`localFrequency`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/03-localFrequency.md#frag-e49fa0aa) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`toPlaces`](../../../../New/Spanning/MainTerm/FillingLevel.lean/04-entrySet-and-1-more.md#frag-660b8e06) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 - [`isStarStable_integralOff`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/08-isStarStable_integralOff.md#frag-fe9ac974) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`vectorOfLastEntry_evalPlaces`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/17-vectorOfLastEntry_evalPlaces.md#frag-35470dd8) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`localFrequency`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/03-localFrequency.md#frag-e49fa0aa) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`ψf_adelicFrequency_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/06-f_adelicFrequency_mul.md#frag-d27a4647) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`ψf_quadric_eq_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/07-f_quadric_eq_mul.md#frag-5124fedd) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`piNAt_mul_star`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/10-piNAt_mul_star.md#frag-d8e63978) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-e201a2fa"></a>
 ## 1 · `star_evalPlaces` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=895e84cf7b34 noted=895e84cf7b34 -->

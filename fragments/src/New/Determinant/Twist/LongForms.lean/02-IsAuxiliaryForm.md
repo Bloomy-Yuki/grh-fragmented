@@ -45,15 +45,15 @@ content_hash: 1a776017d75a
 - [`x₁`, `b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`integral_forms_long`](09-integral_forms_long.md#frag-32e23b36)
 - [`exists_span_isAuxiliaryForm_eq_top`](03-exists_span_isAuxiliaryForm_eq_top.md#frag-f6e7d452)
+- [`integral_forms_long`](09-integral_forms_long.md#frag-32e23b36)
 <!-- /frag:links -->
 
 <a id="frag-72e07d13"></a>
 ## 1 · `IsAuxiliaryForm` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=153ae0575ac1 noted=153ae0575ac1 -->

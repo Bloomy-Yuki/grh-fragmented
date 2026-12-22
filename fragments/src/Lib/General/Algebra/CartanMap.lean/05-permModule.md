@@ -39,8 +39,8 @@ content_hash: 4a5064a1d658
 - [`New.DiscreteModule`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
-- [`exists_isShortExact_permModule`](20-exists_isShortExact_permModule.md#frag-5a8888e8)
 - [`diagonalPermModule`](13-diagonalPermModule.md#frag-8385797a)
+- [`exists_isShortExact_permModule`](20-exists_isShortExact_permModule.md#frag-5a8888e8)
 - [`apply_diagonalPermModule_eq_of_affine`](30-apply_diagonalPermModule_eq_of_affine.md#frag-d3f6dec1)
 <!-- /frag:links -->
 
@@ -48,7 +48,7 @@ content_hash: 4a5064a1d658
 ## 1 · `permModule` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7874ce01a43b noted=7874ce01a43b -->

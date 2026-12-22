@@ -39,20 +39,20 @@ content_hash: 50f9a7c20015
 - [`specOver`](../../../Shimura/AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 
 **Used by:**
-- [`exists_isAdditive_schemeMap_comp_eq_smul`](../../../Shimura/Deformation/TangentBound.lean/09-exists_isAdditive_schemeMap_comp_eq_smul.md#frag-13a959fb) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`exists_algHom_specMap_comp_eq`](../GaloisCovers.lean/21-exists_algHom_specMap_comp_eq.md#frag-4e1f36ed) · `src/Lib/General/Geometry/GaloisCovers.lean`
-- [`exists_spec_map_comp_eq_torsionPoint_of_smul_eq_zero`](../../../Shimura/CongruenceRelation/KernelReduction.lean/20-exists_spec_map_comp_eq_torsionPoint_of_smul_eq_zero.md#frag-56eb4507) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`cartier`](../../../Shimura/CongruenceRelation/KernelReduction.lean/03-cartier.md#frag-fb2f7618) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 - [`ker_factors_of_points`](../../../Shimura/CongruenceRelation/KernelReduction.lean/04-ker_factors_of_points.md#frag-775c9f25) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 - [`IsLieLine.exists_detects_tangent`](../../../Shimura/CongruenceRelation/KernelReduction.lean/11-IsLieLine.exists_detects_tangent.md#frag-810429f1) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`exists_spec_map_comp_eq_torsionPoint_of_smul_eq_zero`](../../../Shimura/CongruenceRelation/KernelReduction.lean/20-exists_spec_map_comp_eq_torsionPoint_of_smul_eq_zero.md#frag-56eb4507) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`exists_isAdditive_schemeMap_comp_eq_smul`](../../../Shimura/Deformation/TangentBound.lean/09-exists_isAdditive_schemeMap_comp_eq_smul.md#frag-13a959fb) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`exists_local_universal_point`](../../../Shimura/Deformation/TangentCount.lean/03-exists_local_universal_point.md#frag-f69999ca) · `src/Lib/Shimura/Deformation/TangentCount.lean`
-- [`cartier`](../../../Shimura/CongruenceRelation/KernelReduction.lean/03-cartier.md#frag-fb2f7618) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 <!-- /frag:links -->
 
 <a id="frag-985047b4"></a>
 ## 1 · `map_bijective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bee95738b90d noted=bee95738b90d -->

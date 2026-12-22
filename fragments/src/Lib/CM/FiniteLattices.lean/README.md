@@ -21,7 +21,7 @@
 | 9 | [`theta_eq_of_latticeModule_eq`](09-theta_eq_of_latticeModule_eq.md) | lemma | 160–175 | — | — | ⬜ | *not described yet* |
 | 10 | [`exists_norm_twistedTranslate_theta_le`](10-exists_norm_twistedTranslate_theta_le.md) | lemma | 178–206 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [GoodReduction.lean](../GoodReduction.lean/README.md)
+**Uses files:** [`src/Lib/CM/GoodReduction.lean`](../GoodReduction.lean/README.md)
 
-**Used by files:** [IntegralVacuum.lean](../../../New/Derivatives/Vacuum/IntegralVacuum.lean/README.md)
+**Used by files:** [`src/New/Derivatives/Vacuum/IntegralVacuum.lean`](../../../New/Derivatives/Vacuum/IntegralVacuum.lean/README.md)
 <!-- /frag:index -->

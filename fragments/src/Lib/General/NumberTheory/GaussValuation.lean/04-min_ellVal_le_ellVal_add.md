@@ -49,7 +49,7 @@ content_hash: 0354d5be1c2b
 ## 1 · `min_ellVal_le_ellVal_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d8afe83d1922 noted=d8afe83d1922 -->

@@ -42,8 +42,8 @@ content_hash: a7bd076e9ca4
 - [`sqrt_weylNormSq_sum_le`](../../../General/LinearAlgebra/MatrixNormBounds.lean/06-sqrt_weylNormSq_sum_le.md#frag-7ce508c7) · `src/Lib/General/LinearAlgebra/MatrixNormBounds.lean`
 
 **Used by:**
-- [`normSqAt_glue_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/43-normSqAt_glue_le.md#frag-0acd3f44) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`weylNormSq_stdClassSum_stdClassSum_le`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/15-weylNormSq_stdClassSum_stdClassSum_le.md#frag-d4d71a3a) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`normSqAt_glue_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/43-normSqAt_glue_le.md#frag-0acd3f44) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-3c9c42ee"></a>

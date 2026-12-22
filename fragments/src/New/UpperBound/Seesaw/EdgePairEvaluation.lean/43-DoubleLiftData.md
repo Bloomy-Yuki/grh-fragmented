@@ -53,25 +53,25 @@ content_hash: 6edbe0900827
 - [`stackedStringMap`](40-stackedStringMap-and-1-more.md#frag-d489a311)
 
 **Used by:**
-- [`DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap`](../UnfoldingStages.lean/07-DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap.md#frag-0b4ab8c2) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`exists_unfoldStage_eq_algFormCoeff_of_sourceFn`](../UnfoldingStages.lean/24-exists_unfoldStage_eq_algFormCoeff_of_sourceFn.md#frag-1b60d530) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`liftVector`](../AdmissibleEvaluation.lean/10-liftVector-and-4-more.md#frag-4cc88ede) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`isAdmissibleEval_finEval`](../AdmissibleEvaluation.lean/24-isAdmissibleEval_finEval.md#frag-d7f28c65) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`even_length_middle`](44-even_length_middle.md#frag-aea786dc)
 - [`even_gradeOf`](45-even_gradeOf.md#frag-207497b8)
-- [`zeroTerm_splitting_tripleWeil`](50-zeroTerm_splitting_tripleWeil.md#frag-209f5892)
-- [`finEval`](47-finEval.md#frag-2ebf26c9)
 - [`homZeroPart`, `splitting`](46-homZeroPart-and-1-more.md#frag-31fc680b)
+- [`finEval`](47-finEval.md#frag-2ebf26c9)
+- [`arrowTensor_finEval`](48-arrowTensor_finEval.md#frag-863badc8)
+- [`zeroTerm_splitting_tripleWeil`](50-zeroTerm_splitting_tripleWeil.md#frag-209f5892)
+- [`finEval_arrowProduct_equivariant`](51-finEval_arrowProduct_equivariant.md#frag-eb019713)
+- [`middleDoubleLift`](52-middleDoubleLift.md#frag-b5d2fb36)
 - [`lastDoubleLift`](53-lastDoubleLift.md#frag-3857ca3d)
 - [`DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm`](../UnfoldingStages.lean/05-DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm.md#frag-40fdbd4a) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`liftVector`](../AdmissibleEvaluation.lean/10-liftVector-and-4-more.md#frag-4cc88ede) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`exists_unfoldStage_eq_algFormCoeff`](../UnfoldingStages.lean/26-exists_unfoldStage_eq_algFormCoeff.md#frag-8072d705) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`arrowTensor_finEval`](48-arrowTensor_finEval.md#frag-863badc8)
-- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-9bc9aef5) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`DoubleLiftData.zeroTerm_stackedStringMap_planes`](../UnfoldingStages.lean/12-DoubleLiftData.zeroTerm_stackedStringMap_planes.md#frag-ad379ba5) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`even_length_middle`](44-even_length_middle.md#frag-aea786dc)
-- [`exists_zeroTerm_eq_integrated`](../UnfoldingStages.lean/23-exists_zeroTerm_eq_integrated.md#frag-b4503ec7) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`middleDoubleLift`](52-middleDoubleLift.md#frag-b5d2fb36)
+- [`DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap`](../UnfoldingStages.lean/07-DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap.md#frag-0b4ab8c2) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`formAdjoint_stackedStringMap_mul_stackedStringMap`](../UnfoldingStages.lean/08-formAdjoint_stackedStringMap_mul_stackedStringMap.md#frag-cb157ea1) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`isAdmissibleEval_finEval`](../AdmissibleEvaluation.lean/24-isAdmissibleEval_finEval.md#frag-d7f28c65) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`finEval_arrowProduct_equivariant`](51-finEval_arrowProduct_equivariant.md#frag-eb019713)
+- [`DoubleLiftData.zeroTerm_stackedStringMap_planes`](../UnfoldingStages.lean/12-DoubleLiftData.zeroTerm_stackedStringMap_planes.md#frag-ad379ba5) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-9bc9aef5) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`exists_zeroTerm_eq_integrated`](../UnfoldingStages.lean/23-exists_zeroTerm_eq_integrated.md#frag-b4503ec7) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`exists_unfoldStage_eq_algFormCoeff_of_sourceFn`](../UnfoldingStages.lean/24-exists_unfoldStage_eq_algFormCoeff_of_sourceFn.md#frag-1b60d530) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`exists_unfoldStage_eq_algFormCoeff`](../UnfoldingStages.lean/26-exists_unfoldStage_eq_algFormCoeff.md#frag-8072d705) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`doubleLiftEvalY_inclXFin`](../UnfoldingStages.lean/28-doubleLiftEvalY_inclXFin.md#frag-f10d41a9) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
@@ -79,7 +79,7 @@ content_hash: 6edbe0900827
 ## 1 · `DoubleLiftData` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=09db08a69cf1 noted=09db08a69cf1 -->

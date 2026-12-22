@@ -45,7 +45,7 @@ content_hash: d6eafd67dad5
 ## 1 · `AutChar.HasWeight.of_weight_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cfca775fdd2b noted=cfca775fdd2b -->

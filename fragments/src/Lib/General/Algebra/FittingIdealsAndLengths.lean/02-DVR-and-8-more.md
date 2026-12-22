@@ -46,295 +46,295 @@ content_hash: 18243a5a328a
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`formsMod`](24-formsMod.md#frag-059dc91a)
-- [`ColengthDvd.relLength_le`](../../../../New/Reduction/Lattices/Colength.lean/14-ColengthDvd.relLength_le.md#frag-08298eea) · `src/New/Reduction/Lattices/Colength.lean`
+- [`length_torsionBy_selmerModule_divisibleQuot`, `length_torsionBy_selmerModule`](../../../GaloisRep/Main/DivisibleSelmerModules.lean/06-length_torsionBy_selmerModule-and-1-more.md#frag-ade79ef3) · `src/Lib/GaloisRep/Main/DivisibleSelmerModules.lean`
 - [`divisibleSelmerLength`](../../../GaloisRep/Main/DivisibleSelmerModules.lean/08-divisibleSelmerLength.md#frag-0cca3d13) · `src/Lib/GaloisRep/Main/DivisibleSelmerModules.lean`
-- [`IsTiedPrimes.relLength_tied_le_sum_ker`](../../../../New/Congruences/Selmer/Untied.lean/21-IsTiedPrimes.relLength_tied_le_sum_ker.md#frag-0f25e88c) · `src/New/Congruences/Selmer/Untied.lean`
-- [`exists_areCoordinates_ribetGenerators`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/11-exists_areCoordinates_ribetGenerators.md#frag-137c8498) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`divisibleSelmer`, `divisibleLength`, `twistedSelmer`](../../../../New/Congruences/Selmer/Line.lean/04-twistedSelmer-and-3-more.md#frag-16142f5a) · `src/New/Congruences/Selmer/Line.lean`
-- [`exists_isLeast_length_selmerAtPoint`](../../../../New/Congruences/Selmer/OneSystem.lean/23-exists_isLeast_length_selmerAtPoint.md#frag-18e631fb) · `src/New/Congruences/Selmer/OneSystem.lean`
-- [`length_linearMap_quotSpan_of_dvd`](../SharpMinors.lean/05-length_linearMap_quotSpan_of_dvd.md#frag-2537171d) · `src/Lib/General/Algebra/SharpMinors.lean`
-- [`DivisibleQuot`](../BlockFittingBound.lean/03-DivisibleQuot.md#frag-314498f6) · `src/Lib/General/Algebra/BlockFittingBound.lean`
-- [`exists_injective_quotSpan_onto_torsion`](../../../../New/Congruences/Selmer/Descent.lean/03-exists_injective_quotSpan_onto_torsion.md#frag-3e74827f) · `src/New/Congruences/Selmer/Descent.lean`
-- [`exists_unit_rows_mem_tiedRows`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/45-exists_unit_rows_mem_tiedRows.md#frag-49b1e084) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
-- [`BoundsSelmer`](../../../../New/Congruences/Selmer/Line.lean/07-BoundsSelmer-and-1-more.md#frag-4c4055c1) · `src/New/Congruences/Selmer/Line.lean`
-- [`exists_smul_eq_zero_of_mem_ribetCocyclesIn`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/16-exists_smul_eq_zero_of_mem_ribetCocyclesIn.md#frag-4f741fc0) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
 - [`New.Selmer.exists_rows_addVal_det_le`](../BlockFittingBound.lean/02-New.Selmer.exists_rows_addVal_det_le.md#frag-5a67c156) · `src/Lib/General/Algebra/BlockFittingBound.lean`
-- [`exists_isCommonRibetElement_addVal_le`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-5d2610c4) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`nonempty_characterRows`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/47-nonempty_characterRows.md#frag-5d6617f5) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
-- [`length_ribetCocyclesVanishingOn_divisibleQuot_le`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/17-length_ribetCocyclesVanishingOn_divisibleQuot_le.md#frag-5fd8210c) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`DivisibleQuot`](../BlockFittingBound.lean/03-DivisibleQuot.md#frag-314498f6) · `src/Lib/General/Algebra/BlockFittingBound.lean`
+- [`length_obeying_relationsOn_le`](11-length_obeying_relationsOn_le.md#frag-faee34b2)
+- [`formsMod`](24-formsMod.md#frag-059dc91a)
 - [`mem_formsMod`](25-mem_formsMod.md#frag-61d7cfbe)
-- [`exists_tiedRows_addVal_det_le`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/38-exists_tiedRows_addVal_det_le.md#frag-63caea2b) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
-- [`exists_pow_smul_notMem_and_succ_mem`](28-exists_pow_smul_notMem_and_succ_mem.md#frag-6862b0e9)
-- [`exists_boundsSelmer_and_eval_dvd`](../../../../New/Congruences/Selmer/Line.lean/13-exists_boundsSelmer_and_eval_dvd.md#frag-702e2ced) · `src/New/Congruences/Selmer/Line.lean`
-- [`instance : DVR O`](../../NumberTheory/CoefficientRings.lean/12-instance-DVR-O.md#frag-70b194a0) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
-- [`code`](../../../../New/Congruences/Selmer/Line.lean/01-imports.md#frag-763f3515) · `src/New/Congruences/Selmer/Line.lean`
-- [`tilting`](../../../../New/Congruences/Selmer/Descent.lean/02-tilting.md#frag-76594313) · `src/New/Congruences/Selmer/Descent.lean`
-- [`mem_span_row_mul_diagonal_mul_iff`](../SharpMinors.lean/07-mem_span_row_mul_diagonal_mul_iff.md#frag-84b4e9c8) · `src/Lib/General/Algebra/SharpMinors.lean`
-- [`divisibleLength_pointChar_le`](../../../../New/Congruences/Selmer/Line.lean/14-divisibleLength_pointChar_le.md#frag-88941198) · `src/New/Congruences/Selmer/Line.lean`
-- [`isCharacterCocycle_of_tiedRows`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/39-isCharacterCocycle_of_tiedRows.md#frag-88cd142c) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
-- [`CharacterRows.sum_prod_coeff_mul_prod_det_tiedMatrix`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/12-CharacterRows.sum_prod_coeff_mul_prod_det_tiedMatrix.md#frag-8c347788) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
 - [`formsMod_anti`](26-formsMod_anti.md#frag-910b5278)
+- [`exists_pow_smul_notMem_and_succ_mem`](28-exists_pow_smul_notMem_and_succ_mem.md#frag-6862b0e9)
+- [`map_mkQ_formsMod_lt`](29-map_mkQ_formsMod_lt.md#frag-e0d19fbb)
+- [`length_linearMap_quotSpan_of_dvd`](../SharpMinors.lean/05-length_linearMap_quotSpan_of_dvd.md#frag-2537171d) · `src/Lib/General/Algebra/SharpMinors.lean`
+- [`mem_span_row_mul_diagonal_mul_iff`](../SharpMinors.lean/07-mem_span_row_mul_diagonal_mul_iff.md#frag-84b4e9c8) · `src/Lib/General/Algebra/SharpMinors.lean`
+- [`dvd_det_of_forall_row_mem_span`](../SharpMinors.lean/10-dvd_det_of_forall_row_mem_span.md#frag-b67d8442) · `src/Lib/General/Algebra/SharpMinors.lean`
+- [`instance : DVR O`](../../NumberTheory/CoefficientRings.lean/12-instance-DVR-O.md#frag-70b194a0) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
+- [commands](../../../../New/Congruences/FirstOrder/FittingBlock.lean/01-imports.md#frag-94b6b5d8) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
+- [`exists_block_rows`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/24-exists_block_rows.md#frag-a24e63ee) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
+- [`isCharacterCocycle_of_mem_formsMod`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/25-isCharacterCocycle_of_mem_formsMod.md#frag-e00bd66f) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
+- [`exists_unit_row`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/26-exists_unit_row.md#frag-bf3aac07) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
+- [`exists_areCoordinates_ribetGenerators`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/11-exists_areCoordinates_ribetGenerators.md#frag-137c8498) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`CharacterRows.sum_prod_coeff_mul_prod_det_tiedMatrix`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/12-CharacterRows.sum_prod_coeff_mul_prod_det_tiedMatrix.md#frag-8c347788) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`exists_smul_eq_zero_of_mem_ribetCocyclesIn`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/16-exists_smul_eq_zero_of_mem_ribetCocyclesIn.md#frag-4f741fc0) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`length_ribetCocyclesVanishingOn_divisibleQuot_le`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/17-length_ribetCocyclesVanishingOn_divisibleQuot_le.md#frag-5fd8210c) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`exists_isCommonRibetElement_addVal_le`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-5d2610c4) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`exists_tiedRows_addVal_det_le`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/38-exists_tiedRows_addVal_det_le.md#frag-63caea2b) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
+- [`isCharacterCocycle_of_tiedRows`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/39-isCharacterCocycle_of_tiedRows.md#frag-88cd142c) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
+- [`exists_mem_fittingIdeal_character`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/42-exists_mem_fittingIdeal_character.md#frag-b2194a0c) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 - [`CharacterRows`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/44-CharacterRows.md#frag-913687e8) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
-- [`code`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/01-imports.md#frag-94b6b5d8) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
+- [`exists_unit_rows_mem_tiedRows`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/45-exists_unit_rows_mem_tiedRows.md#frag-49b1e084) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
+- [`nonempty_characterRows`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/47-nonempty_characterRows.md#frag-5d6617f5) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
+- [`tilting`](../../../../New/Congruences/Selmer/Descent.lean/02-tilting.md#frag-76594313) · `src/New/Congruences/Selmer/Descent.lean`
+- [`exists_injective_quotSpan_onto_torsion`](../../../../New/Congruences/Selmer/Descent.lean/03-exists_injective_quotSpan_onto_torsion.md#frag-3e74827f) · `src/New/Congruences/Selmer/Descent.lean`
+- [`exists_length_selmerModule_pow_le`](../../../../New/Congruences/Selmer/Descent.lean/05-exists_length_selmerModule_pow_le.md#frag-fa4e4770) · `src/New/Congruences/Selmer/Descent.lean`
+- [commands](../../../../New/Congruences/Selmer/Line.lean/01-imports.md#frag-763f3515) · `src/New/Congruences/Selmer/Line.lean`
+- [`divisibleSelmer`, `divisibleLength`, `twistedSelmer`](../../../../New/Congruences/Selmer/Line.lean/04-twistedSelmer-and-3-more.md#frag-16142f5a) · `src/New/Congruences/Selmer/Line.lean`
+- [`BoundsSelmer`](../../../../New/Congruences/Selmer/Line.lean/07-BoundsSelmer-and-1-more.md#frag-4c4055c1) · `src/New/Congruences/Selmer/Line.lean`
+- [`exists_boundsSelmer_and_eval_dvd`](../../../../New/Congruences/Selmer/Line.lean/13-exists_boundsSelmer_and_eval_dvd.md#frag-702e2ced) · `src/New/Congruences/Selmer/Line.lean`
+- [`divisibleLength_pointChar_le`](../../../../New/Congruences/Selmer/Line.lean/14-divisibleLength_pointChar_le.md#frag-88941198) · `src/New/Congruences/Selmer/Line.lean`
+- [`exists_isLeast_length_selmerAtPoint`](../../../../New/Congruences/Selmer/OneSystem.lean/23-exists_isLeast_length_selmerAtPoint.md#frag-18e631fb) · `src/New/Congruences/Selmer/OneSystem.lean`
+- [`exists_sharp_polynomial`](../../../../New/Congruences/Selmer/OneSystem.lean/24-exists_sharp_polynomial.md#frag-a91c1a78) · `src/New/Congruences/Selmer/OneSystem.lean`
+- [`length_torsionBy_pi_quot_le`](../../../../New/Congruences/Selmer/SelmerData.lean/33-length_torsionBy_pi_quot_le.md#frag-d16b6698) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`divisibleSelmerLength_le_divisibleLength`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/05-divisibleSelmerLength_le_divisibleLength.md#frag-eb40d067) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`IsTiedPrimes.relLength_tied_le_sum_ker`](../../../../New/Congruences/Selmer/Untied.lean/21-IsTiedPrimes.relLength_tied_le_sum_ker.md#frag-0f25e88c) · `src/New/Congruences/Selmer/Untied.lean`
 - [`IsTiedPrimes.relLength_tied_le`](../../../../New/Congruences/Selmer/Untied.lean/22-IsTiedPrimes.relLength_tied_le.md#frag-985819da) · `src/New/Congruences/Selmer/Untied.lean`
 - [`IsTiedPrimes.relLength_tieRelations_le_sum_addVal_det`](../../../../New/Congruences/Selmer/Untied.lean/23-IsTiedPrimes.relLength_tieRelations_le_sum_addVal_det.md#frag-9d78c492) · `src/New/Congruences/Selmer/Untied.lean`
-- [`exists_block_rows`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/24-exists_block_rows.md#frag-a24e63ee) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
-- [`exists_sharp_polynomial`](../../../../New/Congruences/Selmer/OneSystem.lean/24-exists_sharp_polynomial.md#frag-a91c1a78) · `src/New/Congruences/Selmer/OneSystem.lean`
-- [`length_torsionBy_selmerModule_divisibleQuot`, `length_torsionBy_selmerModule`](../../../GaloisRep/Main/DivisibleSelmerModules.lean/06-length_torsionBy_selmerModule-and-1-more.md#frag-ade79ef3) · `src/Lib/GaloisRep/Main/DivisibleSelmerModules.lean`
-- [`exists_mem_fittingIdeal_character`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/42-exists_mem_fittingIdeal_character.md#frag-b2194a0c) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
-- [`dvd_det_of_forall_row_mem_span`](../SharpMinors.lean/10-dvd_det_of_forall_row_mem_span.md#frag-b67d8442) · `src/Lib/General/Algebra/SharpMinors.lean`
-- [`exists_unit_row`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/26-exists_unit_row.md#frag-bf3aac07) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
-- [`length_torsionBy_pi_quot_le`](../../../../New/Congruences/Selmer/SelmerData.lean/33-length_torsionBy_pi_quot_le.md#frag-d16b6698) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`isCharacterCocycle_of_mem_formsMod`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/25-isCharacterCocycle_of_mem_formsMod.md#frag-e00bd66f) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
-- [`map_mkQ_formsMod_lt`](29-map_mkQ_formsMod_lt.md#frag-e0d19fbb)
-- [`divisibleSelmerLength_le_divisibleLength`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/05-divisibleSelmerLength_le_divisibleLength.md#frag-eb40d067) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`exists_length_selmerModule_pow_le`](../../../../New/Congruences/Selmer/Descent.lean/05-exists_length_selmerModule_pow_le.md#frag-fa4e4770) · `src/New/Congruences/Selmer/Descent.lean`
+- [`ColengthDvd.relLength_le`](../../../../New/Reduction/Lattices/Colength.lean/14-ColengthDvd.relLength_le.md#frag-08298eea) · `src/New/Reduction/Lattices/Colength.lean`
 - [`IsOntoUpToColength.exists_relLength_le`](../../../../New/Reduction/Lattices/Colength.lean/15-IsOntoUpToColength.exists_relLength_le.md#frag-fa773b65) · `src/New/Reduction/Lattices/Colength.lean`
-- [`length_obeying_relationsOn_le`](11-length_obeying_relationsOn_le.md#frag-faee34b2)
-- [`localTerm`](../../../../New/Congruences/Selmer/SelmerData.lean/03-congruenceTerm-and-3-more.md#frag-02a5006e) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`tiedSelmer`](../../../../New/Congruences/Selmer/SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`length_ribetCocyclesVanishingOn_le`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/22-length_ribetCocyclesVanishingOn_le.md#frag-0404231a) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`add_conjGal_mem_evenClasses`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/02-add_conjGal_mem_evenClasses.md#frag-0646dc4b) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
-- [`TateTwist.pow_smul_eq_zero`](../../../PadicHodge/ArtinSchreierSequence.lean/18-TateTwist.pow_smul_eq_zero.md#frag-0693fe71) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
-- [`exists_length_cocycles_le`](../../../../New/Congruences/Selmer/Count.lean/16-exists_length_cocycles_le.md#frag-06c84d5c) · `src/New/Congruences/Selmer/Count.lean`
-- [`finite_selmerModule`](../../../../New/Congruences/Selmer/OneSystem.lean/08-finite_selmerModule.md#frag-06faf3a2) · `src/New/Congruences/Selmer/OneSystem.lean`
-- [`dualSelmer_frob_add_conj_frob_eq_zero`](../../../../New/Congruences/Selmer/Mirror.lean/17-dualSelmer_frob_add_conj_frob_eq_zero.md#frag-09bf1ad6) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`smul_mem_smallPart`](../../../PadicHodge/ArtinSchreierSequence.lean/15-smul_mem_smallPart.md#frag-0a784878) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
-- [`exists_apply_eq_nsmul_of_mem_evenClasses`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/38-exists_apply_eq_nsmul_of_mem_evenClasses.md#frag-0b2d2101) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
-- [`IsPrimeTriangle`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/04-IsPrimeTriangle.md#frag-0b8a985b) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
-- [`mem_obeying_tieRelations_iff`](../../../../New/Congruences/Selmer/Count.lean/05-mem_obeying_tieRelations_iff.md#frag-0bf8ea89) · `src/New/Congruences/Selmer/Count.lean`
-- [`exists_linearMap_apply_eq_dualSelmer_conj`](../../../../New/Congruences/Selmer/Mirror.lean/23-exists_linearMap_apply_eq_dualSelmer_conj.md#frag-0c45d2d6) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`exists_length_localCocycles_tied_le`](../../../../New/Congruences/Selmer/Count.lean/14-exists_length_localCocycles_tied_le.md#frag-0d32b85d) · `src/New/Congruences/Selmer/Count.lean`
-- [`mem_ribetCocycles`](../../../../New/Congruences/LocalLoss/Basic.lean/14-mem_ribetCocycles.md#frag-166940fa) · `src/New/Congruences/LocalLoss/Basic.lean`
-- [`length_ker_le_addVal_det`](13-length_ker_le_addVal_det.md#frag-1683cf00)
-- [`mirrorForm_conj_γ_right`](../../../../New/Congruences/Selmer/Mirror.lean/21-mirrorForm_conj_-_right.md#frag-16886565) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`selmerOnLine_zero`](../../../../New/Congruences/Selmer/Untied.lean/14-selmerOnLine_zero.md#frag-17b718d5) · `src/New/Congruences/Selmer/Untied.lean`
-- [`ribetCocycles.mem_selmerModule`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/11-ribetCocycles.mem_selmerModule.md#frag-18fdb69b) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`obeying_crysRelations`](../../../../New/Congruences/LocalLoss/Basic.lean/19-obeying_crysRelations.md#frag-1a7655e2) · `src/New/Congruences/LocalLoss/Basic.lean`
+- [`Pairing.modPairing`](../../../ClassField/LocalDuality/CrystallineDuality.lean/07-Pairing.modPairing-and-1-more.md#frag-9eee32c1) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Pairing.modPairing_rho`](../../../ClassField/LocalDuality/CrystallineDuality.lean/15-Pairing.modPairing_rho.md#frag-37c11ca2) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [commands](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/01-imports.md#frag-fba64dcf) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`derivativeSum`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/11-derivativeSum.md#frag-cea9f94a) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`derivativeSum_empty`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/12-derivativeSum_empty.md#frag-f76f3675) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`cyclotomicPowDirichlet_smul_derivativeSum`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/14-cyclotomicPowDirichlet_smul_derivativeSum.md#frag-a901a6c1) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`sub_one_smul_sum_eq_zero`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/18-sub_one_smul_sum_eq_zero.md#frag-d92d0ff1) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`IsKolyvaginSystem`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/27-IsKolyvaginSystem.md#frag-f02296ca) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/33-cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiF.md#frag-6fb65caf) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/34-derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily.md#frag-1bd0b674) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`apply_withConjInv_false_eq_neg`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/03-apply_withConjInv_false_eq_neg.md#frag-1cae676f) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
-- [`Selmer.nsmul_quot_eq_zero`, `smul_quot_eq_zero_of_dvd`, `mkQ_mem_obeying_relationsOn`, `comp_mem_obeying_iff`, `relEval_apply` …](06-relLength_bot-and-6-more.md#frag-1ccba349)
-- [`length_selmerCocycles_le_crystallineSelmerLength`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/22-length_selmerCocycles_le_crystallineSelmerLength.md#frag-1cf9291e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`exists_rows_addVal_det_le_of_divisible`](../BlockFittingBound.lean/09-exists_rows_addVal_det_le_of_divisible.md#frag-1cfc0782) · `src/Lib/General/Algebra/BlockFittingBound.lean`
-- [`map_smul_eq_of_reduceModPow_eq`](../../../../New/Congruences/Selmer/Untied.lean/15-map_smul_eq_of_reduceModPow_eq.md#frag-20af3c3b) · `src/New/Congruences/Selmer/Untied.lean`
-- [`New.Selmer.relLength_ribetCocycles_le`](../../../../New/Congruences/LocalLoss/TateDualBound.lean/07-New.Selmer.relLength_ribetCocycles_le.md#frag-20e50362) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
-- [`exists_monoidHom_smul_eq_pointTwist_smul`](../../../../New/Congruences/Selmer/Untied.lean/17-exists_monoidHom_smul_eq_pointTwist_smul.md#frag-22e6f719) · `src/New/Congruences/Selmer/Untied.lean`
-- [`mirrorForm_self_eq_zero`](../../../../New/Congruences/Selmer/Mirror.lean/18-mirrorForm_self_eq_zero.md#frag-2496caad) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`sum_length_localCocycles_placeOver_le`](../../../../New/Congruences/Selmer/Count.lean/18-sum_length_localCocycles_placeOver_le.md#frag-25f3f152) · `src/New/Congruences/Selmer/Count.lean`
-- [`frobInTameImage`](../../../../New/Congruences/Selmer/Mirror.lean/13-frobInTameImage.md#frag-27ae1871) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`eq_top_of_stable_of_isUnit`](../../../../New/Congruences/Selmer/SelmerData.lean/20-eq_top_of_stable_of_isUnit.md#frag-2a0663ef) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`Pairing.nsmul_modPairing_eq_coboundary`](../../../../New/Congruences/Lifting/CupProductBound.lean/16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-2a1e59da) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`divQuot`](../BlockFittingBound.lean/04-divQuot.md#frag-2b20f837) · `src/Lib/General/Algebra/BlockFittingBound.lean`
+- [`derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/36-derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacob.md#frag-daf5876e) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`exists_isKolyvaginSystem`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/39-exists_isKolyvaginSystem.md#frag-71c69f44) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`apply_eq_zero_of_mem_inertiaGroup_of_valuation_eq_one`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/08-apply_eq_zero_of_mem_inertiaGroup_of_valuation_eq_one.md#frag-f6d13007) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`pow_sub_one_smul_apply_eq_zero_of_mem_decompGroup`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/09-pow_sub_one_smul_apply_eq_zero_of_mem_decompGroup.md#frag-cfe6db07) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`apply_conj_eq_smul_of_cyclotomicCharMod_eq`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/10-apply_conj_eq_smul_of_cyclotomicCharMod_eq.md#frag-2bbef7bc) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`two_smul_apply_eq_zero_of_mul_self_eq_one`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/11-two_smul_apply_eq_zero_of_mul_self_eq_one.md#frag-feff584b) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`artin_reciprocity_of_mem_component`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/14-artin_reciprocity_of_mem_component.md#frag-bfb361af) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`reciprocity_mod_ell`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/17-reciprocity_mod_ell.md#frag-cf3f67b8) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`sum_floorDiff_dvd`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/22-sum_floorDiff_dvd.md#frag-aa21ca48) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`nsmul_component_eq_zero`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/24-nsmul_component_eq_zero.md#frag-9aa492c4) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`mem_vanishingCocycles_of_mem_insert`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/32-mem_vanishingCocycles_of_mem_insert.md#frag-60a0278a) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`finite_vanishingCocycles_inertiaOff_empty`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/35-finite_vanishingCocycles_inertiaOff_empty.md#frag-e565d3d6) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`not_cycloGalGroup_le_openCocycleKer_of_ne_zero`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/36-not_cycloGalGroup_le_openCocycleKer_of_ne_zero.md#frag-4fb2f7a1) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`exists_finset_forall_exists_isFrob`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/37-exists_finset_forall_exists_isFrob.md#frag-efd33094) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`IsTight`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/39-IsTight.md#frag-65093638) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`IsTight.mem_vanishingCocycles_of_nsmul_eq_zero`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/41-IsTight.mem_vanishingCocycles_of_nsmul_eq_zero.md#frag-707bbed1) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`IsTight.insert`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/42-IsTight.insert.md#frag-cf15448e) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`nsmul_mem_vanishingCocycles_of_isTight`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/43-nsmul_mem_vanishingCocycles_of_isTight.md#frag-74cbe195) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`exists_detecting_points_component`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/44-exists_detecting_points_component.md#frag-c58e93ac) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`tateTwist_smul_eq_self_of_nsmul_eq_zero`](../../../Cyclotomic/OddSha.lean/06-tateTwist_smul_eq_self_of_nsmul_eq_zero.md#frag-782f2a80) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`New.OddPart.exists_detecting_points_cocycles`](../../../Cyclotomic/OddSha.lean/08-New.OddPart.exists_detecting_points_cocycles.md#frag-90648536) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`New.OddPart.exists_detecting_points_mem_ker`](../../../Cyclotomic/OddSha.lean/09-New.OddPart.exists_detecting_points_mem_ker.md#frag-aeefa8ad) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`New.length_shaOdd_zero_le_addVal_classNumber`](../../../Cyclotomic/OddSha.lean/10-New.length_shaOdd_zero_le_addVal_classNumber.md#frag-b039c7d5) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`four_mul_totient_smul_eq_zero_of_sum_eq`](../../../Cyclotomic/OddSha.lean/11-four_mul_totient_smul_eq_zero_of_sum_eq.md#frag-38bf1536) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`New.exists_character_components`](../../../Cyclotomic/OddSha.lean/13-New.exists_character_components.md#frag-ff5a4edd) · `src/Lib/Cyclotomic/OddSha.lean`
 - [`New.OddPart.length_shaOdd_le_addVal_pow`](../../../Cyclotomic/OddSha.lean/16-New.OddPart.length_shaOdd_le_addVal_pow.md#frag-2bc6ce6f) · `src/Lib/Cyclotomic/OddSha.lean`
 - [`range_selmerModuleMapOfInjective`](../../../GaloisRep/Main/DivisibleSelmerModules.lean/05-range_selmerModuleMapOfInjective.md#frag-2c40797f) · `src/Lib/GaloisRep/Main/DivisibleSelmerModules.lean`
-- [`IsTiedPrimes.frob_sub_one_smul_eq`](../../../../New/Congruences/Selmer/Untied.lean/19-IsTiedPrimes.frob_sub_one_smul_eq.md#frag-2dc06e59) · `src/New/Congruences/Selmer/Untied.lean`
-- [`ribetCocycles.apply_eq_zero`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/10-ribetCocycles.apply_eq_zero.md#frag-2deb51b5) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`IsKummerMap.nsmul_apply_tameGenerator_eq_zero`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/39-IsKummerMap.nsmul_apply_tameGenerator_eq_zero.md#frag-2fa1705c) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
-- [`ribetCocycles`](../../../../New/Congruences/LocalLoss/Basic.lean/13-ribetCocycles.md#frag-30ff222f) · `src/New/Congruences/LocalLoss/Basic.lean`
-- [`shaOdd`](../../../GaloisRep/Main/SelmerModules.lean/12-shaOdd.md#frag-32464a5f) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
-- [`nsmul_mem_vanishingCocycles_of_isTight`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/43-nsmul_mem_vanishingCocycles_of_isTight.md#frag-32a146c3) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`isLeast_length_matrixKernel`](../SharpMinors.lean/12-isLeast_length_matrixKernel.md#frag-32e1c992) · `src/Lib/General/Algebra/SharpMinors.lean`
-- [`selmerOnLine`](../../../../New/Congruences/Selmer/Untied.lean/10-selmerOnLine-and-1-more.md#frag-33dd8daa) · `src/New/Congruences/Selmer/Untied.lean`
-- [`IsTameGeneratorFamily.mem_selmerModule_of_tame_eq_zero`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/09-IsTameGeneratorFamily.mem_selmerModule_of_tame_eq_zero.md#frag-343aaeea) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
-- [`eventually_smul_sub_mem_smallPart`](../../../../New/Congruences/Lifting/CupProductBound.lean/14-eventually_smul_sub_mem_smallPart.md#frag-3464d2bb) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`New.Selmer.eq_zero_of_forall_mem_Z1_of_mem_evenClasses`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/10-New.Selmer.eq_zero_of_forall_mem_Z1_of_mem_evenClasses.md#frag-34a3667e) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
-- [`sum_length_localCocycles_placesDividing_le`](../../../../New/Congruences/Selmer/Count.lean/17-sum_length_localCocycles_placesDividing_le.md#frag-34edb84a) · `src/New/Congruences/Selmer/Count.lean`
-- [`eq_zero_of_mem_dualSelmer_of_forall_sahGroup`](../../../../New/Congruences/Selmer/Mirror.lean/16-eq_zero_of_mem_dualSelmer_of_forall_sahGroup.md#frag-35714b7e) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`length_localCocycles_le_finrank_mul`](../../../../New/Congruences/Selmer/SelmerData.lean/10-length_localCocycles_le_finrank_mul.md#frag-36a77006) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`Pairing.modPairing_rho`](../../../ClassField/LocalDuality/CrystallineDuality.lean/15-Pairing.modPairing_rho.md#frag-37c11ca2) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`Pairing.isCupCoboundary_of_eq_coboundary`](../../../../New/Congruences/Lifting/CupProductBound.lean/12-Pairing.isCupCoboundary_of_eq_coboundary.md#frag-385038be) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`four_mul_totient_smul_eq_zero_of_sum_eq`](../../../Cyclotomic/OddSha.lean/11-four_mul_totient_smul_eq_zero_of_sum_eq.md#frag-38bf1536) · `src/Lib/Cyclotomic/OddSha.lean`
-- [`ribet_columns`](../../../../New/Congruences/FirstOrder/RibetElement.lean/10-ribet_columns.md#frag-417810d7) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`length_matrixKernel_eq_length_linearMap`](../SharpMinors.lean/04-length_matrixKernel_eq_length_linearMap.md#frag-419531d4) · `src/Lib/General/Algebra/SharpMinors.lean`
-- [`length_add_length_tiedSelmer_le`](../../../../New/Congruences/Selmer/Count.lean/15-length_add_length_tiedSelmer_le.md#frag-429a348b) · `src/New/Congruences/Selmer/Count.lean`
-- [`length_dualSelmer_le`](../../../../New/Congruences/Selmer/Mirror.lean/25-length_dualSelmer_le.md#frag-450180ad) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`IsCharacterCocycle`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/10-IsCharacterCocycle.md#frag-45b979f5) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
-- [`isUnit_of_pow_smul_ne_zero`](../../../../New/Congruences/Selmer/Descent.lean/04-isUnit_of_pow_smul_ne_zero.md#frag-473f3a16) · `src/New/Congruences/Selmer/Descent.lean`
-- [`mirrorForm_add_swap_eq_zero`](../../../../New/Congruences/Selmer/Mirror.lean/19-mirrorForm_add_swap_eq_zero.md#frag-4cf599e4) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`exists_length_tiedSelmer_le`](../../../../New/Congruences/Selmer/Count.lean/20-exists_length_tiedSelmer_le.md#frag-4f005df6) · `src/New/Congruences/Selmer/Count.lean`
-- [`mem_of_forall_form_eq_zero`](27-mem_of_forall_form_eq_zero.md#frag-4f053198)
-- [`exists_mul_prod_X_mem_fittingIdeal`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/05-exists_mul_prod_X_mem_fittingIdeal.md#frag-4f547fc5) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
-- [`not_cycloGalGroup_le_openCocycleKer_of_ne_zero`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/36-not_cycloGalGroup_le_openCocycleKer_of_ne_zero.md#frag-4fb2f7a1) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`dualSelmer`](../../../../New/Congruences/Selmer/Count.lean/13-dualSelmer.md#frag-4fc06fe7) · `src/New/Congruences/Selmer/Count.lean`
-- [`relLength_torsionBy_le_length_shaOdd`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/05-relLength_torsionBy_le_length_shaOdd.md#frag-50f0f291) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
-- [`span_image_sahGroup_eq_top`](../../../../New/Congruences/Selmer/SelmerData.lean/32-span_image_sahGroup_eq_top.md#frag-532d8b30) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`pointTwist_smul_eq_self`](../../../../New/Congruences/Selmer/OneSystem.lean/20-pointTwist_smul_eq_self.md#frag-55cc0398) · `src/New/Congruences/Selmer/OneSystem.lean`
-- [`nsmul_component_eq_zero`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/24-nsmul_component_eq_zero.md#frag-55df35f3) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`reductionModule`](../../../../New/Congruences/Selmer/Count.lean/03-reductionModule-and-1-more.md#frag-5685fc0f) · `src/New/Congruences/Selmer/Count.lean`
-- [`exists_length_tiedSelmer_insert_le`](../../../../New/Congruences/Selmer/Descent.lean/14-exists_length_tiedSelmer_insert_le.md#frag-591376b0) · `src/New/Congruences/Selmer/Descent.lean`
-- [`span_range_smul_single_eq_top`](../../../../New/Congruences/Selmer/SelmerData.lean/34-span_range_smul_single_eq_top.md#frag-5a1f5065) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`exists_isTiedPrimes_card_le_and_length_le`](../../../../New/Congruences/Selmer/Descent.lean/21-exists_isTiedPrimes_card_le_and_length_le.md#frag-5dba5c48) · `src/New/Congruences/Selmer/Descent.lean`
-- [`apply_γ_eq_zero`](../../../../New/Congruences/Selmer/SelmerData.lean/12-apply_-_eq_zero.md#frag-5ead8209) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`sub_one_smul_sum_eq_zero`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/18-sub_one_smul_sum_eq_zero.md#frag-5fb7ff98) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`mem_vanishingCocycles_of_mem_insert`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/32-mem_vanishingCocycles_of_mem_insert.md#frag-60a0278a) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`exists_sum_length_localCocycles_tied_le`](../../../../New/Congruences/Selmer/Count.lean/19-exists_sum_length_localCocycles_tied_le.md#frag-6160ec81) · `src/New/Congruences/Selmer/Count.lean`
-- [`OddPart.length_le_of_detecting_points`](14-OddPart.length_le_of_detecting_points.md#frag-61c32ebf)
-- [`TateTwist.oneTmul`](../../../PadicHodge/ArtinSchreierSequence.lean/19-TateTwist.oneTmul.md#frag-64637e4e) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
-- [`IsTight`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/39-IsTight.md#frag-65093638) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`exists_apply_pair_eq_nsmul`](../../../../New/Congruences/Selmer/Mirror.lean/11-exists_apply_pair_eq_nsmul.md#frag-657dcaa3) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`IsKummerMap.sum_eq_zero`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/36-IsKummerMap.sum_eq_zero.md#frag-65c01213) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
-- [`TateTwist.eq_zero_of_mk_one_mem_smallPart`](../../../PadicHodge/ArtinSchreierSequence.lean/24-TateTwist.eq_zero_of_mk_one_mem_smallPart.md#frag-67ab84e5) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
-- [`selmerAtPoint_zero`](../../../../New/Congruences/Selmer/Untied.lean/13-selmerAtPoint_zero.md#frag-68d8e465) · `src/New/Congruences/Selmer/Untied.lean`
-- [`exists_matrix_selmerAtPoint_equiv`](../../../../New/Congruences/Selmer/OneSystem.lean/22-exists_matrix_selmerAtPoint_equiv.md#frag-6e426f6b) · `src/New/Congruences/Selmer/OneSystem.lean`
-- [`length_linearMap_quotSpan`](../SharpMinors.lean/06-length_linearMap_quotSpan.md#frag-6f8c2630) · `src/Lib/General/Algebra/SharpMinors.lean`
-- [`cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/33-cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiF.md#frag-6fb65caf) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`evenClasses`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/02-evenClasses-and-2-more.md#frag-6ff95433) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
-- [`IsTight.mem_vanishingCocycles_of_nsmul_eq_zero`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/41-IsTight.mem_vanishingCocycles_of_nsmul_eq_zero.md#frag-707bbed1) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`exists_isKolyvaginSystem`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/39-exists_isKolyvaginSystem.md#frag-71c69f44) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`exists_finset_forall_exists_isFrob`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/37-exists_finset_forall_exists_isFrob.md#frag-745db7fd) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`length_selmerModule_divisibleQuot_le`](../../../../New/Congruences/Selmer/Line.lean/03-length_selmerModule_divisibleQuot_le.md#frag-7594b0d6) · `src/New/Congruences/Selmer/Line.lean`
-- [`coboundary_mem_selmerModule`](../../../../New/Congruences/Selmer/Count.lean/07-coboundary_mem_selmerModule.md#frag-76d633c1) · `src/New/Congruences/Selmer/Count.lean`
-- [`tateTwist_smul_eq_self_of_nsmul_eq_zero`](../../../Cyclotomic/OddSha.lean/06-tateTwist_smul_eq_self_of_nsmul_eq_zero.md#frag-782f2a80) · `src/Lib/Cyclotomic/OddSha.lean`
-- [`length_quot_span_eq_addVal`](12-length_quot_span_eq_addVal-and-1-more.md#frag-793eae76)
-- [`tiedSetting`](../../../../New/Congruences/Selmer/Count.lean/10-tiedSetting.md#frag-798b5c1b) · `src/New/Congruences/Selmer/Count.lean`
-- [`TateTwist.exists_sub_mk_one_mem_smallPart_of_phi_smul_sub_mem`](../../../PadicHodge/ArtinSchreierSequence.lean/23-TateTwist.exists_sub_mk_one_mem_smallPart_of_phi_smul_sub_me.md#frag-7ccac265) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
-- [`length_tiedSelmer_pow_le`](../../../../New/Congruences/Selmer/Descent.lean/16-length_tiedSelmer_pow_le.md#frag-7e0942f0) · `src/New/Congruences/Selmer/Descent.lean`
-- [`ribetCocycles.exists_graph_subrepresentation`](../../../../New/Congruences/LocalLoss/Basic.lean/15-ribetCocycles.exists_graph_subrepresentation.md#frag-7fed1eb9) · `src/New/Congruences/LocalLoss/Basic.lean`
-- [`length_le_divisibleSelmerLength`](../../../GaloisRep/Main/DivisibleSelmerModules.lean/09-length_le_divisibleSelmerLength.md#frag-82d718fc) · `src/Lib/GaloisRep/Main/DivisibleSelmerModules.lean`
-- [`exists_divQuot_eq`](../BlockFittingBound.lean/07-exists_divQuot_eq-and-1-more.md#frag-836ce1f6) · `src/Lib/General/Algebra/BlockFittingBound.lean`
-- [`mirrorForm_eq_zero`](../../../../New/Congruences/Selmer/Mirror.lean/22-mirrorForm_eq_zero.md#frag-849402de) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`mem_cocycles_tiedSetting`](../../../../New/Congruences/Selmer/Count.lean/11-mem_cocycles_tiedSetting.md#frag-86c7846e) · `src/New/Congruences/Selmer/Count.lean`
-- [`apply_conj_of_mem_dualSelmer`](../../../../New/Congruences/Selmer/Mirror.lean/14-apply_conj_of_mem_dualSelmer.md#frag-88e9a838) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`New.Selmer.TriangleEntry.nsmul_tameGenerator_eq_zero_of_mayFollow`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/20-New.Selmer.TriangleEntry.nsmul_tameGenerator_eq_zero_of_mayF.md#frag-893a5e46) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`exists_mem_fittingIdeal_addVal_constantCoeff_le`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/03-exists_mem_fittingIdeal_addVal_constantCoeff_le.md#frag-898f868d) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
-- [`coboundary_mem_obeying_tieRelations`](../../../../New/Congruences/Selmer/Count.lean/06-coboundary_mem_obeying_tieRelations.md#frag-8e673e11) · `src/New/Congruences/Selmer/Count.lean`
-- [`exists_totalTiedLength_le`](../../../../New/Congruences/Selmer/Descent.lean/20-exists_totalTiedLength_le.md#frag-8f9f77bb) · `src/New/Congruences/Selmer/Descent.lean`
-- [`New.OddPart.exists_detecting_points_cocycles`](../../../Cyclotomic/OddSha.lean/08-New.OddPart.exists_detecting_points_cocycles.md#frag-90648536) · `src/Lib/Cyclotomic/OddSha.lean`
-- [`exists_mem_sahGroup_isUnit_apply`](../../../../New/Congruences/Selmer/SelmerData.lean/31-exists_mem_sahGroup_isUnit_apply.md#frag-93e65360) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`nsmul_zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/15-nsmul_zmodPowToUnits.md#frag-94dc992d) · `src/Lib/PadicHodge/BlochKato.lean`
-- [`mem_conjDualHom_of_apply_eq`](../../../../New/Congruences/Selmer/Mirror.lean/24-mem_conjDualHom_of_apply_eq.md#frag-950841a7) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine`](../../../../New/Congruences/Selmer/Untied.lean/20-IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine.md#frag-9a2e59b0) · `src/New/Congruences/Selmer/Untied.lean`
-- [`tiedSelmer_le_of_slope_eq_zero`](../../../../New/Congruences/Selmer/Descent.lean/11-tiedSelmer_le_of_slope_eq_zero.md#frag-9dfb089c) · `src/New/Congruences/Selmer/Descent.lean`
-- [`selmerModule_inf_ker_le`](../../../../New/Congruences/Selmer/Descent.lean/10-selmerModule_inf_ker_le.md#frag-9e000060) · `src/New/Congruences/Selmer/Descent.lean`
-- [`selmerCocycles`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/17-selmerCocycles.md#frag-9edb9a10) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`Pairing.modPairing`](../../../ClassField/LocalDuality/CrystallineDuality.lean/07-Pairing.modPairing-and-1-more.md#frag-9eee32c1) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`map_wittPairing_extensionForm`](../../../../New/Congruences/Lifting/SidePoints.lean/39-map_wittPairing_extensionForm.md#frag-9ef8dbb8) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`reduceModPow`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
-- [`smul_X_smul_mem_of_forall_form`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/04-smul_X_smul_mem_of_forall_form.md#frag-a0a19882) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
 - [`length_selmerModule_le_divisibleQuot`](../../../GaloisRep/Main/DivisibleSelmerModules.lean/07-length_selmerModule_le_divisibleQuot.md#frag-a0f61533) · `src/Lib/GaloisRep/Main/DivisibleSelmerModules.lean`
-- [`crystallineColength`, `crysRelations`](../../../../New/Congruences/LocalLoss/Basic.lean/18-coefficientEmbedding-and-3-more.md#frag-a16a9469) · `src/New/Congruences/LocalLoss/Basic.lean`
-- [`smallPart`](../../../PadicHodge/ArtinSchreierSequence.lean/13-smallPart.md#frag-a2ed6434) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
-- [`smul_apply_eq_zero_of_mem_conjDualHom`](../../../../New/Congruences/Selmer/SelmerData.lean/36-smul_apply_eq_zero_of_mem_conjDualHom.md#frag-a521ff2f) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`fittingIdeal.exists_addVal_le_relLength`](30-fittingIdeal.exists_addVal_le_relLength.md#frag-a7c03b93)
-- [`length_quotient_span_row`](../SharpMinors.lean/08-length_quotient_span_row.md#frag-a7ffe8cc) · `src/Lib/General/Algebra/SharpMinors.lean`
-- [`cyclotomicPowDirichlet_smul_derivativeSum`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/14-cyclotomicPowDirichlet_smul_derivativeSum.md#frag-a901a6c1) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`sum_floorDiff_dvd`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/22-sum_floorDiff_dvd.md#frag-aa21ca48) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`Pairing.IsScaledCupCoboundary.of_isSafePath`](../../../../New/Congruences/Lifting/CupProductBound.lean/17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-aa8da93c) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`mem_selmerModule_erase`](../../../../New/Congruences/Selmer/Count.lean/09-mem_selmerModule_erase.md#frag-ab51d312) · `src/New/Congruences/Selmer/Count.lean`
-- [`New.OddPart.exists_detecting_points_mem_ker`](../../../Cyclotomic/OddSha.lean/09-New.OddPart.exists_detecting_points_mem_ker.md#frag-aeefa8ad) · `src/Lib/Cyclotomic/OddSha.lean`
-- [`mirrorForm`](../../../../New/Congruences/Selmer/Mirror.lean/12-mirrorForm.md#frag-afd97baa) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`New.length_shaOdd_zero_le_addVal_classNumber`](../../../Cyclotomic/OddSha.lean/10-New.length_shaOdd_zero_le_addVal_classNumber.md#frag-b039c7d5) · `src/Lib/Cyclotomic/OddSha.lean`
-- [`component`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-b1f8deee) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
-- [`tiedSelmer_insert_inf_ker_le`](../../../../New/Congruences/Selmer/Descent.lean/12-tiedSelmer_insert_inf_ker_le.md#frag-b33decfd) · `src/New/Congruences/Selmer/Descent.lean`
-- [`TateTwist.eventually_map_smul_sub_mem_smallPart`](../../../PadicHodge/ArtinSchreierSequence.lean/25-TateTwist.eventually_map_smul_sub_mem_smallPart.md#frag-b81b7fcf) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
-- [`map_mk_smul`](../../../../New/Congruences/Selmer/OneSystem.lean/02-map_mk_smul.md#frag-b9748b4e) · `src/New/Congruences/Selmer/OneSystem.lean`
-- [`hasTriangleCost_of_isCharacterCocycle`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/23-hasTriangleCost_of_isCharacterCocycle.md#frag-bb2d18a5) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/13-zmodPowToUnits.md#frag-be6d2435) · `src/Lib/PadicHodge/BlochKato.lean`
-- [`artin_reciprocity_of_mem_component`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/14-artin_reciprocity_of_mem_component.md#frag-bfb361af) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`mirrorForm_conj_γ_left`](../../../../New/Congruences/Selmer/Mirror.lean/20-mirrorForm_conj_-_left.md#frag-c0201310) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`selmerAtPoint`](../../../../New/Congruences/Selmer/OneSystem.lean/21-selmerAtPoint.md#frag-c29df41b) · `src/New/Congruences/Selmer/OneSystem.lean`
-- [`IsTight.insert`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/42-IsTight.insert.md#frag-c46974ca) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`New.Selmer.comesFromClass_of_mem_ribetCocycles`](../../../../New/Congruences/LocalLoss/TateDualBound.lean/06-New.Selmer.comesFromClass_of_mem_ribetCocycles.md#frag-c4af61c9) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
-- [`apply_first_tameGenerator_eq_zero_of_mem_tiedSelmer`](../../../../New/Congruences/Selmer/Count.lean/08-apply_first_tameGenerator_eq_zero_of_mem_tiedSelmer.md#frag-c4bb1959) · `src/New/Congruences/Selmer/Count.lean`
-- [`exists_detecting_points_component`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/44-exists_detecting_points_component.md#frag-c58e93ac) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`New.Selmer.relLength_le_of_comesFromClass`](../../../../New/Congruences/LocalLoss/TateDualBound.lean/05-New.Selmer.relLength_le_of_comesFromClass.md#frag-c7decd19) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
+- [`length_le_divisibleSelmerLength`](../../../GaloisRep/Main/DivisibleSelmerModules.lean/09-length_le_divisibleSelmerLength.md#frag-82d718fc) · `src/Lib/GaloisRep/Main/DivisibleSelmerModules.lean`
+- [`shaOdd`](../../../GaloisRep/Main/SelmerModules.lean/12-shaOdd.md#frag-32464a5f) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`mem_shaOdd`](../../../GaloisRep/Main/SelmerModules.lean/13-mem_shaOdd.md#frag-c91ab9c3) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
-- [`derivativeSum`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/11-derivativeSum.md#frag-cea9f94a) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`reciprocity_mod_ell`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/17-reciprocity_mod_ell.md#frag-cf3f67b8) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`pow_sub_one_smul_apply_eq_zero_of_mem_decompGroup`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/09-pow_sub_one_smul_apply_eq_zero_of_mem_decompGroup.md#frag-cfe6db07) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`New.exists_character_components`](../../../Cyclotomic/OddSha.lean/13-New.exists_character_components.md#frag-d1b0553c) · `src/Lib/Cyclotomic/OddSha.lean`
-- [`congruenceTerm_le`](../../../../New/Congruences/Selmer/SelmerData.lean/37-congruenceTerm_le.md#frag-d583a8a7) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`hasTriangleCost_tateTwist`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/06-hasTriangleCost_tateTwist.md#frag-d7897b14) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
-- [`smul_eq_self_of_reduceModPow_eq_one`, `isLocallyConstant_smul`](../../../../New/Congruences/Selmer/Count.lean/02-smul_eq_self_of_reduceModPow_eq_one-and-1-more.md#frag-d82b7246) · `src/New/Congruences/Selmer/Count.lean`
-- [`derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/36-derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacob.md#frag-daf5876e) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`component`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-b1f8deee) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`divQuot`](../BlockFittingBound.lean/04-divQuot.md#frag-2b20f837) · `src/Lib/General/Algebra/BlockFittingBound.lean`
+- [`exists_divQuot_eq`](../BlockFittingBound.lean/07-exists_divQuot_eq-and-1-more.md#frag-836ce1f6) · `src/Lib/General/Algebra/BlockFittingBound.lean`
+- [`exists_rows_addVal_det_le_of_divisible`](../BlockFittingBound.lean/09-exists_rows_addVal_det_le_of_divisible.md#frag-1cfc0782) · `src/Lib/General/Algebra/BlockFittingBound.lean`
+- [`smul_quot_eq_zero_of_dvd`, `Selmer.nsmul_quot_eq_zero`, `mkQ_mem_obeying_relationsOn`, `relEval_apply`, `mem_obeying` …](06-relLength_bot-and-6-more.md#frag-56c9b176)
+- [`length_quot_span_eq_addVal`](12-length_quot_span_eq_addVal-and-1-more.md#frag-793eae76)
+- [`length_ker_le_addVal_det`](13-length_ker_le_addVal_det.md#frag-1683cf00)
+- [`OddPart.length_le_of_detecting_points`](14-OddPart.length_le_of_detecting_points.md#frag-e4537776)
+- [`exists_matrix_addVal_det_le_length`](15-exists_matrix_addVal_det_le_length.md#frag-f7b295e5)
+- [`mem_of_forall_form_eq_zero`](27-mem_of_forall_form_eq_zero.md#frag-d900ec27)
+- [`fittingIdeal.exists_addVal_le_relLength`](30-fittingIdeal.exists_addVal_le_relLength.md#frag-ed68e838)
+- [`length_matrixKernel_eq_length_linearMap`](../SharpMinors.lean/04-length_matrixKernel_eq_length_linearMap.md#frag-c0c7e952) · `src/Lib/General/Algebra/SharpMinors.lean`
+- [`length_linearMap_quotSpan`](../SharpMinors.lean/06-length_linearMap_quotSpan.md#frag-b8526f82) · `src/Lib/General/Algebra/SharpMinors.lean`
+- [`length_quotient_span_row`](../SharpMinors.lean/08-length_quotient_span_row.md#frag-a7ffe8cc) · `src/Lib/General/Algebra/SharpMinors.lean`
+- [`isLeast_length_matrixKernel`](../SharpMinors.lean/12-isLeast_length_matrixKernel.md#frag-32e1c992) · `src/Lib/General/Algebra/SharpMinors.lean`
+- [`smallPart`](../../../PadicHodge/ArtinSchreierSequence.lean/13-smallPart.md#frag-a2ed6434) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
+- [`smul_mem_smallPart`](../../../PadicHodge/ArtinSchreierSequence.lean/15-smul_mem_smallPart.md#frag-0a784878) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
+- [`TateTwist.pow_smul_eq_zero`](../../../PadicHodge/ArtinSchreierSequence.lean/18-TateTwist.pow_smul_eq_zero.md#frag-0693fe71) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
+- [`TateTwist.oneTmul`](../../../PadicHodge/ArtinSchreierSequence.lean/19-TateTwist.oneTmul.md#frag-64637e4e) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`TateTwist.exists_eq_phi_smul_sub`](../../../PadicHodge/ArtinSchreierSequence.lean/22-TateTwist.exists_eq_phi_smul_sub.md#frag-df09f490) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
-- [`apply_first_tameGenerator_eq_zero_of_mem_dualSelmer`](../../../../New/Congruences/Selmer/Mirror.lean/15-apply_first_tameGenerator_eq_zero_of_mem_dualSelmer.md#frag-e32d100c) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`finite_vanishingCocycles_inertiaOff_empty`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/35-finite_vanishingCocycles_inertiaOff_empty.md#frag-e565d3d6) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`exists_matrix_addVal_det_le_length`](15-exists_matrix_addVal_det_le_length.md#frag-e82270ce)
-- [`smul_eq_self_of_mem_reductionKer`](../../../../New/Congruences/Selmer/Count.lean/04-mem_reductionKer-and-3-more.md#frag-e98d874c) · `src/New/Congruences/Selmer/Count.lean`
-- [`exists_length_le_loss_add_crystallineSelmerLength`](../../../../New/Congruences/FirstOrder/RibetElement.lean/09-exists_length_le_loss_add_crystallineSelmerLength.md#frag-eee8baea) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`IsKolyvaginSystem`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/27-IsKolyvaginSystem.md#frag-f02296ca) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`conjDualHom`](../../../../New/Congruences/Selmer/SelmerData.lean/02-conjDualHom.md#frag-f330bdf5) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`New.Selmer.ComesFromClass`](../../../../New/Congruences/LocalLoss/TateDualBound.lean/02-New.Selmer.ComesFromClass.md#frag-f3792a21) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
+- [`TateTwist.exists_sub_mk_one_mem_smallPart_of_phi_smul_sub_mem`](../../../PadicHodge/ArtinSchreierSequence.lean/23-TateTwist.exists_sub_mk_one_mem_smallPart_of_phi_smul_sub_me.md#frag-7ccac265) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
+- [`TateTwist.eq_zero_of_mk_one_mem_smallPart`](../../../PadicHodge/ArtinSchreierSequence.lean/24-TateTwist.eq_zero_of_mk_one_mem_smallPart.md#frag-67ab84e5) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
+- [`TateTwist.eventually_map_smul_sub_mem_smallPart`](../../../PadicHodge/ArtinSchreierSequence.lean/25-TateTwist.eventually_map_smul_sub_mem_smallPart.md#frag-b81b7fcf) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`TateTwist.smallPart_spec`](../../../PadicHodge/ArtinSchreierSequence.lean/26-TateTwist.smallPart_spec.md#frag-f3f3aab9) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
-- [`apply_eq_zero_of_mem_inertiaGroup_of_valuation_eq_one`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/08-apply_eq_zero_of_mem_inertiaGroup_of_valuation_eq_one.md#frag-f6d13007) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`derivativeSum_empty`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/12-derivativeSum_empty.md#frag-f76f3675) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/13-zmodPowToUnits.md#frag-be6d2435) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`nsmul_zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/15-nsmul_zmodPowToUnits.md#frag-94dc992d) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`evenClasses`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/02-evenClasses-and-2-more.md#frag-6ff95433) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
+- [`IsPrimeTriangle`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/04-IsPrimeTriangle.md#frag-0b8a985b) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
+- [`IsTameGeneratorFamily.mem_selmerModule_of_tame_eq_zero`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/09-IsTameGeneratorFamily.mem_selmerModule_of_tame_eq_zero.md#frag-77f04fe9) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
+- [`New.Selmer.eq_zero_of_forall_mem_Z1_of_mem_evenClasses`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/10-New.Selmer.eq_zero_of_forall_mem_Z1_of_mem_evenClasses.md#frag-7b9ce946) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
+- [`exists_mem_fittingIdeal_addVal_constantCoeff_le`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/03-exists_mem_fittingIdeal_addVal_constantCoeff_le.md#frag-898f868d) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
+- [`smul_X_smul_mem_of_forall_form`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/04-smul_X_smul_mem_of_forall_form.md#frag-a0a19882) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
+- [`exists_mul_prod_X_mem_fittingIdeal`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/05-exists_mul_prod_X_mem_fittingIdeal.md#frag-4f547fc5) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
+- [`IsCharacterCocycle`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/10-IsCharacterCocycle.md#frag-45b979f5) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
+- [`IsKummerMap.sum_eq_zero`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/36-IsKummerMap.sum_eq_zero.md#frag-65c01213) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`exists_apply_eq_nsmul_of_mem_evenClasses`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/38-exists_apply_eq_nsmul_of_mem_evenClasses.md#frag-0b2d2101) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`IsKummerMap.nsmul_apply_tameGenerator_eq_zero`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/39-IsKummerMap.nsmul_apply_tameGenerator_eq_zero.md#frag-d8ee4d99) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`exists_length_le_loss_add_crystallineSelmerLength`](../../../../New/Congruences/FirstOrder/RibetElement.lean/09-exists_length_le_loss_add_crystallineSelmerLength.md#frag-eee8baea) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`ribet_columns`](../../../../New/Congruences/FirstOrder/RibetElement.lean/10-ribet_columns.md#frag-417810d7) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`add_conjGal_mem_evenClasses`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/02-add_conjGal_mem_evenClasses.md#frag-0646dc4b) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
+- [`apply_withConjInv_false_eq_neg`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/03-apply_withConjInv_false_eq_neg.md#frag-1fb6f54b) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
 - [`apply_eq_zero_of_mem_obeying_crysRelations`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/04-apply_eq_zero_of_mem_obeying_crysRelations.md#frag-f9a4e1cd) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
-- [`code`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/01-imports.md#frag-fba64dcf) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`two_smul_apply_eq_zero_of_mul_self_eq_one`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/11-two_smul_apply_eq_zero_of_mul_self_eq_one.md#frag-feff584b) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`relLength_torsionBy_le_length_shaOdd`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/05-relLength_torsionBy_le_length_shaOdd.md#frag-50f0f291) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
+- [`hasTriangleCost_tateTwist`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/06-hasTriangleCost_tateTwist.md#frag-fcbb6495) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
+- [`ribetCocycles.apply_eq_zero`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/10-ribetCocycles.apply_eq_zero.md#frag-2deb51b5) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`ribetCocycles.mem_selmerModule`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/11-ribetCocycles.mem_selmerModule.md#frag-18fdb69b) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`length_ribetCocyclesVanishingOn_le`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/22-length_ribetCocyclesVanishingOn_le.md#frag-0404231a) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`hasTriangleCost_of_isCharacterCocycle`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/23-hasTriangleCost_of_isCharacterCocycle.md#frag-c035f6ef) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`New.Selmer.TriangleEntry.nsmul_tameGenerator_eq_zero_of_mayFollow`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/20-New.Selmer.TriangleEntry.nsmul_tameGenerator_eq_zero_of_mayF.md#frag-893a5e46) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`selmerCocycles`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/17-selmerCocycles.md#frag-9edb9a10) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`length_selmerCocycles_le_crystallineSelmerLength`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/22-length_selmerCocycles_le_crystallineSelmerLength.md#frag-1cf9291e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`Pairing.isCupCoboundary_of_eq_coboundary`](../../../../New/Congruences/Lifting/CupProductBound.lean/12-Pairing.isCupCoboundary_of_eq_coboundary.md#frag-423cfde2) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`eventually_smul_sub_mem_smallPart`](../../../../New/Congruences/Lifting/CupProductBound.lean/14-eventually_smul_sub_mem_smallPart.md#frag-3464d2bb) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.nsmul_modPairing_eq_coboundary`](../../../../New/Congruences/Lifting/CupProductBound.lean/16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-2a1e59da) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.IsScaledCupCoboundary.of_isSafePath`](../../../../New/Congruences/Lifting/CupProductBound.lean/17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-aa8da93c) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`map_wittPairing_extensionForm`](../../../../New/Congruences/Lifting/SidePoints.lean/39-map_wittPairing_extensionForm.md#frag-9ef8dbb8) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`ribetCocycles`](../../../../New/Congruences/LocalLoss/Basic.lean/13-ribetCocycles.md#frag-30ff222f) · `src/New/Congruences/LocalLoss/Basic.lean`
+- [`mem_ribetCocycles`](../../../../New/Congruences/LocalLoss/Basic.lean/14-mem_ribetCocycles.md#frag-166940fa) · `src/New/Congruences/LocalLoss/Basic.lean`
+- [`ribetCocycles.exists_graph_subrepresentation`](../../../../New/Congruences/LocalLoss/Basic.lean/15-ribetCocycles.exists_graph_subrepresentation.md#frag-e665657b) · `src/New/Congruences/LocalLoss/Basic.lean`
+- [`crystallineColength`, `crysRelations`](../../../../New/Congruences/LocalLoss/Basic.lean/18-coefficientEmbedding-and-3-more.md#frag-a16a9469) · `src/New/Congruences/LocalLoss/Basic.lean`
+- [`obeying_crysRelations`](../../../../New/Congruences/LocalLoss/Basic.lean/19-obeying_crysRelations.md#frag-1a7655e2) · `src/New/Congruences/LocalLoss/Basic.lean`
+- [`New.Selmer.ComesFromClass`](../../../../New/Congruences/LocalLoss/TateDualBound.lean/02-New.Selmer.ComesFromClass.md#frag-f3792a21) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
+- [`New.Selmer.relLength_le_of_comesFromClass`](../../../../New/Congruences/LocalLoss/TateDualBound.lean/05-New.Selmer.relLength_le_of_comesFromClass.md#frag-c7decd19) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
+- [`New.Selmer.comesFromClass_of_mem_ribetCocycles`](../../../../New/Congruences/LocalLoss/TateDualBound.lean/06-New.Selmer.comesFromClass_of_mem_ribetCocycles.md#frag-c4af61c9) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
+- [`New.Selmer.relLength_ribetCocycles_le`](../../../../New/Congruences/LocalLoss/TateDualBound.lean/07-New.Selmer.relLength_ribetCocycles_le.md#frag-262ec32d) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
+- [`reduceModPow`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`smul_eq_self_of_reduceModPow_eq_one`, `isLocallyConstant_smul`](../../../../New/Congruences/Selmer/Count.lean/02-smul_eq_self_of_reduceModPow_eq_one-and-1-more.md#frag-d82b7246) · `src/New/Congruences/Selmer/Count.lean`
+- [`reductionModule`](../../../../New/Congruences/Selmer/Count.lean/03-reductionModule-and-1-more.md#frag-5685fc0f) · `src/New/Congruences/Selmer/Count.lean`
+- [`smul_eq_self_of_mem_reductionKer`](../../../../New/Congruences/Selmer/Count.lean/04-mem_reductionKer-and-3-more.md#frag-e98d874c) · `src/New/Congruences/Selmer/Count.lean`
+- [`mem_obeying_tieRelations_iff`](../../../../New/Congruences/Selmer/Count.lean/05-mem_obeying_tieRelations_iff.md#frag-0bf8ea89) · `src/New/Congruences/Selmer/Count.lean`
+- [`coboundary_mem_obeying_tieRelations`](../../../../New/Congruences/Selmer/Count.lean/06-coboundary_mem_obeying_tieRelations.md#frag-8e673e11) · `src/New/Congruences/Selmer/Count.lean`
+- [`coboundary_mem_selmerModule`](../../../../New/Congruences/Selmer/Count.lean/07-coboundary_mem_selmerModule.md#frag-76d633c1) · `src/New/Congruences/Selmer/Count.lean`
+- [`apply_first_tameGenerator_eq_zero_of_mem_tiedSelmer`](../../../../New/Congruences/Selmer/Count.lean/08-apply_first_tameGenerator_eq_zero_of_mem_tiedSelmer.md#frag-c4bb1959) · `src/New/Congruences/Selmer/Count.lean`
+- [`mem_selmerModule_erase`](../../../../New/Congruences/Selmer/Count.lean/09-mem_selmerModule_erase.md#frag-ab51d312) · `src/New/Congruences/Selmer/Count.lean`
+- [`tiedSetting`](../../../../New/Congruences/Selmer/Count.lean/10-tiedSetting.md#frag-798b5c1b) · `src/New/Congruences/Selmer/Count.lean`
+- [`mem_cocycles_tiedSetting`](../../../../New/Congruences/Selmer/Count.lean/11-mem_cocycles_tiedSetting.md#frag-86c7846e) · `src/New/Congruences/Selmer/Count.lean`
+- [`dualSelmer`](../../../../New/Congruences/Selmer/Count.lean/13-dualSelmer.md#frag-4fc06fe7) · `src/New/Congruences/Selmer/Count.lean`
+- [`exists_length_localCocycles_tied_le`](../../../../New/Congruences/Selmer/Count.lean/14-exists_length_localCocycles_tied_le.md#frag-0d32b85d) · `src/New/Congruences/Selmer/Count.lean`
+- [`length_add_length_tiedSelmer_le`](../../../../New/Congruences/Selmer/Count.lean/15-length_add_length_tiedSelmer_le.md#frag-db6dcb67) · `src/New/Congruences/Selmer/Count.lean`
+- [`exists_length_cocycles_le`](../../../../New/Congruences/Selmer/Count.lean/16-exists_length_cocycles_le.md#frag-c90f2441) · `src/New/Congruences/Selmer/Count.lean`
+- [`sum_length_localCocycles_placesDividing_le`](../../../../New/Congruences/Selmer/Count.lean/17-sum_length_localCocycles_placesDividing_le.md#frag-34edb84a) · `src/New/Congruences/Selmer/Count.lean`
+- [`sum_length_localCocycles_placeOver_le`](../../../../New/Congruences/Selmer/Count.lean/18-sum_length_localCocycles_placeOver_le.md#frag-a1601776) · `src/New/Congruences/Selmer/Count.lean`
+- [`exists_sum_length_localCocycles_tied_le`](../../../../New/Congruences/Selmer/Count.lean/19-exists_sum_length_localCocycles_tied_le.md#frag-b41f6a53) · `src/New/Congruences/Selmer/Count.lean`
+- [`exists_length_tiedSelmer_le`](../../../../New/Congruences/Selmer/Count.lean/20-exists_length_tiedSelmer_le.md#frag-4f005df6) · `src/New/Congruences/Selmer/Count.lean`
+- [`isUnit_of_pow_smul_ne_zero`](../../../../New/Congruences/Selmer/Descent.lean/04-isUnit_of_pow_smul_ne_zero.md#frag-473f3a16) · `src/New/Congruences/Selmer/Descent.lean`
+- [`selmerModule_inf_ker_le`](../../../../New/Congruences/Selmer/Descent.lean/10-selmerModule_inf_ker_le.md#frag-9e000060) · `src/New/Congruences/Selmer/Descent.lean`
+- [`tiedSelmer_le_of_slope_eq_zero`](../../../../New/Congruences/Selmer/Descent.lean/11-tiedSelmer_le_of_slope_eq_zero.md#frag-9dfb089c) · `src/New/Congruences/Selmer/Descent.lean`
+- [`tiedSelmer_insert_inf_ker_le`](../../../../New/Congruences/Selmer/Descent.lean/12-tiedSelmer_insert_inf_ker_le.md#frag-b33decfd) · `src/New/Congruences/Selmer/Descent.lean`
+- [`exists_length_tiedSelmer_insert_le`](../../../../New/Congruences/Selmer/Descent.lean/14-exists_length_tiedSelmer_insert_le.md#frag-591376b0) · `src/New/Congruences/Selmer/Descent.lean`
+- [`length_tiedSelmer_pow_le`](../../../../New/Congruences/Selmer/Descent.lean/16-length_tiedSelmer_pow_le.md#frag-7e0942f0) · `src/New/Congruences/Selmer/Descent.lean`
+- [`exists_totalTiedLength_le`](../../../../New/Congruences/Selmer/Descent.lean/20-exists_totalTiedLength_le.md#frag-8f9f77bb) · `src/New/Congruences/Selmer/Descent.lean`
+- [`exists_isTiedPrimes_card_le_and_length_le`](../../../../New/Congruences/Selmer/Descent.lean/21-exists_isTiedPrimes_card_le_and_length_le.md#frag-5dba5c48) · `src/New/Congruences/Selmer/Descent.lean`
+- [`length_selmerModule_divisibleQuot_le`](../../../../New/Congruences/Selmer/Line.lean/03-length_selmerModule_divisibleQuot_le.md#frag-7594b0d6) · `src/New/Congruences/Selmer/Line.lean`
+- [`exists_apply_pair_eq_nsmul`](../../../../New/Congruences/Selmer/Mirror.lean/11-exists_apply_pair_eq_nsmul.md#frag-657dcaa3) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mirrorForm`](../../../../New/Congruences/Selmer/Mirror.lean/12-mirrorForm.md#frag-afd97baa) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`frobInTameImage`](../../../../New/Congruences/Selmer/Mirror.lean/13-frobInTameImage.md#frag-27ae1871) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`apply_conj_of_mem_dualSelmer`](../../../../New/Congruences/Selmer/Mirror.lean/14-apply_conj_of_mem_dualSelmer.md#frag-88e9a838) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`apply_first_tameGenerator_eq_zero_of_mem_dualSelmer`](../../../../New/Congruences/Selmer/Mirror.lean/15-apply_first_tameGenerator_eq_zero_of_mem_dualSelmer.md#frag-e32d100c) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`eq_zero_of_mem_dualSelmer_of_forall_sahGroup`](../../../../New/Congruences/Selmer/Mirror.lean/16-eq_zero_of_mem_dualSelmer_of_forall_sahGroup.md#frag-35714b7e) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`dualSelmer_frob_add_conj_frob_eq_zero`](../../../../New/Congruences/Selmer/Mirror.lean/17-dualSelmer_frob_add_conj_frob_eq_zero.md#frag-09bf1ad6) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mirrorForm_self_eq_zero`](../../../../New/Congruences/Selmer/Mirror.lean/18-mirrorForm_self_eq_zero.md#frag-2496caad) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mirrorForm_add_swap_eq_zero`](../../../../New/Congruences/Selmer/Mirror.lean/19-mirrorForm_add_swap_eq_zero.md#frag-4cf599e4) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mirrorForm_conj_γ_left`](../../../../New/Congruences/Selmer/Mirror.lean/20-mirrorForm_conj_-_left.md#frag-c0201310) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mirrorForm_conj_γ_right`](../../../../New/Congruences/Selmer/Mirror.lean/21-mirrorForm_conj_-_right.md#frag-1e714a76) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mirrorForm_eq_zero`](../../../../New/Congruences/Selmer/Mirror.lean/22-mirrorForm_eq_zero.md#frag-849402de) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`exists_linearMap_apply_eq_dualSelmer_conj`](../../../../New/Congruences/Selmer/Mirror.lean/23-exists_linearMap_apply_eq_dualSelmer_conj.md#frag-e88f2f95) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mem_conjDualHom_of_apply_eq`](../../../../New/Congruences/Selmer/Mirror.lean/24-mem_conjDualHom_of_apply_eq.md#frag-950841a7) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`length_dualSelmer_le`](../../../../New/Congruences/Selmer/Mirror.lean/25-length_dualSelmer_le.md#frag-450180ad) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`map_mk_smul`](../../../../New/Congruences/Selmer/OneSystem.lean/02-map_mk_smul.md#frag-b9748b4e) · `src/New/Congruences/Selmer/OneSystem.lean`
+- [`finite_selmerModule`](../../../../New/Congruences/Selmer/OneSystem.lean/08-finite_selmerModule.md#frag-06faf3a2) · `src/New/Congruences/Selmer/OneSystem.lean`
+- [`pointTwist_smul_eq_self`](../../../../New/Congruences/Selmer/OneSystem.lean/20-pointTwist_smul_eq_self.md#frag-55cc0398) · `src/New/Congruences/Selmer/OneSystem.lean`
+- [`selmerAtPoint`](../../../../New/Congruences/Selmer/OneSystem.lean/21-selmerAtPoint.md#frag-c29df41b) · `src/New/Congruences/Selmer/OneSystem.lean`
+- [`exists_matrix_selmerAtPoint_equiv`](../../../../New/Congruences/Selmer/OneSystem.lean/22-exists_matrix_selmerAtPoint_equiv.md#frag-6e426f6b) · `src/New/Congruences/Selmer/OneSystem.lean`
+- [`conjDualHom`](../../../../New/Congruences/Selmer/SelmerData.lean/02-conjDualHom.md#frag-f330bdf5) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`localTerm`](../../../../New/Congruences/Selmer/SelmerData.lean/03-congruenceTerm-and-3-more.md#frag-02a5006e) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`coboundary_mem_obeying_localRelations`](../../../../New/Congruences/Selmer/SelmerData.lean/09-coboundary_mem_obeying_localRelations.md#frag-ff2990eb) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`code`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/01-imports.md#frag-091cb158) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
-- [`exists_isFrob_notMem`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/18-exists_isFrob_notMem.md#frag-09dee9e0) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`reductionKerInfConj`](../../../../New/Congruences/Selmer/Mirror.lean/05-reductionKerInfConj.md#frag-0cb21b08) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`length_localCocycles_le_finrank_mul`](../../../../New/Congruences/Selmer/SelmerData.lean/10-length_localCocycles_le_finrank_mul.md#frag-36a77006) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`tiedSelmer`](../../../../New/Congruences/Selmer/SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`apply_γ_eq_zero`](../../../../New/Congruences/Selmer/SelmerData.lean/12-apply_-_eq_zero.md#frag-5ead8209) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`eq_top_of_stable_of_isUnit`](../../../../New/Congruences/Selmer/SelmerData.lean/20-eq_top_of_stable_of_isUnit.md#frag-2a0663ef) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`exists_mem_sahGroup_isUnit_apply`](../../../../New/Congruences/Selmer/SelmerData.lean/31-exists_mem_sahGroup_isUnit_apply.md#frag-93e65360) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`span_image_sahGroup_eq_top`](../../../../New/Congruences/Selmer/SelmerData.lean/32-span_image_sahGroup_eq_top.md#frag-b76388a9) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`span_range_smul_single_eq_top`](../../../../New/Congruences/Selmer/SelmerData.lean/34-span_range_smul_single_eq_top.md#frag-afe13f6c) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`smul_apply_eq_zero_of_mem_conjDualHom`](../../../../New/Congruences/Selmer/SelmerData.lean/36-smul_apply_eq_zero_of_mem_conjDualHom.md#frag-a521ff2f) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`congruenceTerm_le`](../../../../New/Congruences/Selmer/SelmerData.lean/37-congruenceTerm_le.md#frag-d583a8a7) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`selmerOnLine`](../../../../New/Congruences/Selmer/Untied.lean/10-selmerOnLine-and-1-more.md#frag-33dd8daa) · `src/New/Congruences/Selmer/Untied.lean`
+- [`selmerAtPoint_zero`](../../../../New/Congruences/Selmer/Untied.lean/13-selmerAtPoint_zero.md#frag-68d8e465) · `src/New/Congruences/Selmer/Untied.lean`
+- [`selmerOnLine_zero`](../../../../New/Congruences/Selmer/Untied.lean/14-selmerOnLine_zero.md#frag-17b718d5) · `src/New/Congruences/Selmer/Untied.lean`
+- [`map_smul_eq_of_reduceModPow_eq`](../../../../New/Congruences/Selmer/Untied.lean/15-map_smul_eq_of_reduceModPow_eq.md#frag-20af3c3b) · `src/New/Congruences/Selmer/Untied.lean`
+- [`exists_monoidHom_smul_eq_pointTwist_smul`](../../../../New/Congruences/Selmer/Untied.lean/17-exists_monoidHom_smul_eq_pointTwist_smul.md#frag-b4fd9bd7) · `src/New/Congruences/Selmer/Untied.lean`
+- [`IsTiedPrimes.frob_sub_one_smul_eq`](../../../../New/Congruences/Selmer/Untied.lean/19-IsTiedPrimes.frob_sub_one_smul_eq.md#frag-c05b0b52) · `src/New/Congruences/Selmer/Untied.lean`
+- [`IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine`](../../../../New/Congruences/Selmer/Untied.lean/20-IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine.md#frag-abadc5b7) · `src/New/Congruences/Selmer/Untied.lean`
 - [`Selmer.exists_perfect_pairing`](../../../ClassField/LocalDuality/CrystallineDuality.lean/22-Selmer.exists_perfect_pairing.md#frag-0f52dc97) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`ρ_γ`](../../../../New/Congruences/Selmer/SelmerData.lean/21-_-and-2-more.md#frag-1228ad33) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`PadicIntegerRing.finite_residueField`](../../NumberTheory/CoefficientRings.lean/03-PadicIntegerRing.finite_residueField.md#frag-1250d200) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
-- [`length_torsionBy_characterModule_le`](../../../../New/Congruences/Selmer/SelmerData.lean/35-length_torsionBy_characterModule_le.md#frag-18a4a4c2) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`globalTerm`](../../../../New/Congruences/Selmer/SelmerData.lean/05-globalTerm-and-4-more.md#frag-20995d29) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`code`](../../../../New/Congruences/Selmer/SelmerData.lean/01-imports.md#frag-31768892) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`length_le_of_card_dvd`, `length_le_of_card_dvd_or_le`](../../NumberTheory/CoefficientRings.lean/06-length_le_of_card_dvd-and-1-more.md#frag-31a60567) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
-- [`length_le_of_card_le`](../../NumberTheory/CoefficientRings.lean/05-length_le_of_card_le.md#frag-34d781a6) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
-- [`New.exists_length_shaOdd_le`](../../../Cyclotomic/OddSha.lean/19-New.exists_length_shaOdd_le.md#frag-3ba7c0ba) · `src/Lib/Cyclotomic/OddSha.lean`
-- [`SelmerDatum`](../../../../New/Congruences/Selmer/SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`Coeffs`](../../../PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
-- [`instance : PadicIntegerRing O ℓ`](../../NumberTheory/PadicLimitsValuation.lean/23-instance-PadicIntegerRing-O-l.md#frag-44d68bdf) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
-- [`SelmerDatum.eventually_reduceModPow_idOrConjInv_eq`](../../../../New/Congruences/Selmer/Line.lean/17-SelmerDatum.eventually_reduceModPow_idOrConjInv_eq.md#frag-60a3d302) · `src/New/Congruences/Selmer/Line.lean`
-- [`finite_tiedSelmer`](../../../../New/Congruences/Selmer/Descent.lean/09-finite_tiedSelmer.md#frag-6f686a4f) · `src/New/Congruences/Selmer/Descent.lean`
-- [`New.OddPart.length_shaOdd_le_of_sq_lt`](../../../Cyclotomic/OddSha.lean/18-New.OddPart.length_shaOdd_le_of_sq_lt.md#frag-8d6a31cc) · `src/Lib/Cyclotomic/OddSha.lean`
-- [`New.Selmer.exists_crysCocycles_pow_smul_eq_coboundary`](../../../../New/Congruences/LocalLoss/TateDualBound.lean/04-New.Selmer.exists_crysCocycles_pow_smul_eq_coboundary.md#frag-8e4843d0) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
-- [`code`](../../../../New/Congruences/Selmer/Count.lean/01-imports.md#frag-99370b13) · `src/New/Congruences/Selmer/Count.lean`
-- [`length_eq_top_of_infinite`](../../NumberTheory/CoefficientRings.lean/04-length_eq_top_of_infinite.md#frag-a1dfc861) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
-- [`New.OddPart.nsmul_shaOdd_eq_zero_of_isStickelbergerBound`](../../../Cyclotomic/OddSha.lean/15-New.OddPart.nsmul_shaOdd_eq_zero_of_isStickelbergerBound.md#frag-b5efb0d0) · `src/Lib/Cyclotomic/OddSha.lean`
-- [`sum_range_eq_sum_units_add`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/21-sum_range_eq_sum_units_add.md#frag-ba255fc5) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`reduceModPow_eq_one`](../../../../New/Congruences/Selmer/Line.lean/11-reduceModPow_eq_one.md#frag-c35e3402) · `src/New/Congruences/Selmer/Line.lean`
-- [`card_eq_pow_length`](../../NumberTheory/CoefficientRings.lean/02-card_eq_pow_length.md#frag-c9444808) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
-- [`New.OddPart.length_shaOdd_le_of_le_sq`](../../../Cyclotomic/OddSha.lean/17-New.OddPart.length_shaOdd_le_of_le_sq.md#frag-d24c9042) · `src/Lib/Cyclotomic/OddSha.lean`
+- [commands](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/01-imports.md#frag-d4156926) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`finite_vanishingCocycles`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/06-finite_vanishingCocycles.md#frag-d2944af7) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`code`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/01-imports.md#frag-d4156926) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`exists_isFrob_notMem`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/18-exists_isFrob_notMem.md#frag-09dee9e0) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`sum_range_eq_sum_units_add`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/21-sum_range_eq_sum_units_add.md#frag-ba255fc5) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`apply_eq_zero_of_mem_inertiaGroup`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/38-apply_eq_zero_of_mem_inertiaGroup.md#frag-dca89116) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`New.OddPart.nsmul_shaOdd_eq_zero_of_isStickelbergerBound`](../../../Cyclotomic/OddSha.lean/15-New.OddPart.nsmul_shaOdd_eq_zero_of_isStickelbergerBound.md#frag-b5efb0d0) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`New.OddPart.length_shaOdd_le_of_le_sq`](../../../Cyclotomic/OddSha.lean/17-New.OddPart.length_shaOdd_le_of_le_sq.md#frag-d24c9042) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`New.OddPart.length_shaOdd_le_of_sq_lt`](../../../Cyclotomic/OddSha.lean/18-New.OddPart.length_shaOdd_le_of_sq_lt.md#frag-8d6a31cc) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`New.exists_length_shaOdd_le`](../../../Cyclotomic/OddSha.lean/19-New.exists_length_shaOdd_le.md#frag-3ba7c0ba) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`card_eq_pow_length`](../../NumberTheory/CoefficientRings.lean/02-card_eq_pow_length.md#frag-c9444808) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
+- [`PadicIntegerRing.finite_residueField`](../../NumberTheory/CoefficientRings.lean/03-PadicIntegerRing.finite_residueField.md#frag-1250d200) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
+- [`length_eq_top_of_infinite`](../../NumberTheory/CoefficientRings.lean/04-length_eq_top_of_infinite.md#frag-a1dfc861) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
+- [`length_le_of_card_le`](../../NumberTheory/CoefficientRings.lean/05-length_le_of_card_le.md#frag-34d781a6) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
+- [`length_le_of_card_dvd`, `length_le_of_card_dvd_or_le`](../../NumberTheory/CoefficientRings.lean/06-length_le_of_card_dvd-and-1-more.md#frag-31a60567) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
+- [`instance : PadicIntegerRing O ℓ`](../../NumberTheory/PadicLimitsValuation.lean/23-instance-PadicIntegerRing-O-l.md#frag-44d68bdf) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
+- [`Coeffs`](../../../PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [commands](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/01-imports.md#frag-091cb158) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`New.Selmer.exists_crysCocycles_pow_smul_eq_coboundary`](../../../../New/Congruences/LocalLoss/TateDualBound.lean/04-New.Selmer.exists_crysCocycles_pow_smul_eq_coboundary.md#frag-8e4843d0) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
+- [commands](../../../../New/Congruences/Selmer/Count.lean/01-imports.md#frag-99370b13) · `src/New/Congruences/Selmer/Count.lean`
+- [`finite_tiedSelmer`](../../../../New/Congruences/Selmer/Descent.lean/09-finite_tiedSelmer.md#frag-6f686a4f) · `src/New/Congruences/Selmer/Descent.lean`
+- [`reduceModPow_eq_one`](../../../../New/Congruences/Selmer/Line.lean/11-reduceModPow_eq_one.md#frag-c35e3402) · `src/New/Congruences/Selmer/Line.lean`
 - [`length_tiedSelmer_erase_le`](../../../../New/Congruences/Selmer/Line.lean/12-length_tiedSelmer_erase_le.md#frag-df4aab8d) · `src/New/Congruences/Selmer/Line.lean`
+- [`SelmerDatum.eventually_reduceModPow_idOrConjInv_eq`](../../../../New/Congruences/Selmer/Line.lean/17-SelmerDatum.eventually_reduceModPow_idOrConjInv_eq.md#frag-60a3d302) · `src/New/Congruences/Selmer/Line.lean`
+- [`reductionKerInfConj`](../../../../New/Congruences/Selmer/Mirror.lean/05-reductionKerInfConj.md#frag-0cb21b08) · `src/New/Congruences/Selmer/Mirror.lean`
+- [commands](../../../../New/Congruences/Selmer/SelmerData.lean/01-imports.md#frag-31768892) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`SelmerDatum`](../../../../New/Congruences/Selmer/SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`globalTerm`](../../../../New/Congruences/Selmer/SelmerData.lean/05-globalTerm-and-4-more.md#frag-20995d29) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`ρ_γ`](../../../../New/Congruences/Selmer/SelmerData.lean/21-_-and-2-more.md#frag-1228ad33) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`length_torsionBy_characterModule_le`](../../../../New/Congruences/Selmer/SelmerData.lean/35-length_torsionBy_characterModule_le.md#frag-18a4a4c2) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`SelmerDatum.apply_γ_eq_one`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/06-SelmerDatum.apply_-_eq_one.md#frag-fe7bff5b) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 - [`sum_mapDomain_smul_eq_relEval`](../../../../New/Congruences/Selmer/OneSystem.lean/13-sum_mapDomain_smul_eq_relEval.md#frag-59a40356) · `src/New/Congruences/Selmer/OneSystem.lean`
 - [`mapRel_crysRelations_subset`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/03-mapRel_crysRelations_subset.md#frag-7e20961c) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`mem_selmerModule_iff`](../../../ClassField/GaloisCohomology/TameSelmerCocycles.lean/02-mem_selmerModule_iff.md#frag-76240ec2) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
+- [`comp_mem_selmerModule_iff`](../../../GaloisRep/Main/DivisibleSelmerModules.lean/02-comp_mem_selmerModule_iff.md#frag-6fd81c86) · `src/Lib/GaloisRep/Main/DivisibleSelmerModules.lean`
+- [`selmerModule`](../../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`mem_obeying_cocycleRelations`](08-mem_obeying_cocycleRelations.md#frag-68b33cca)
+- [`mem_ribetCocyclesIn_iff`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/14-mem_ribetCocyclesIn_iff.md#frag-aae1899e) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`comp_mem_ribetCocyclesIn_iff`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/15-comp_mem_ribetCocyclesIn_iff.md#frag-5e7eff72) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`ribetCocyclesIn`](../../../../New/Congruences/LocalLoss/Basic.lean/12-ribetCocyclesIn.md#frag-9bde2d10) · `src/New/Congruences/LocalLoss/Basic.lean`
+- [`mem_matrixKernel_relationMatrix`](../../../../New/Congruences/Selmer/OneSystem.lean/14-mem_matrixKernel_relationMatrix.md#frag-5c6c1893) · `src/New/Congruences/Selmer/OneSystem.lean`
 - [`exists_matrix_selmerModule_equiv`](../../../../New/Congruences/Selmer/OneSystem.lean/18-exists_matrix_selmerModule_equiv.md#frag-025be1e7) · `src/New/Congruences/Selmer/OneSystem.lean`
 - [`mem_obeying_localRelations_iff`](../../../../New/Congruences/Selmer/SelmerData.lean/08-mem_obeying_localRelations_iff.md#frag-47971662) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`mem_matrixKernel_relationMatrix`](../../../../New/Congruences/Selmer/OneSystem.lean/14-mem_matrixKernel_relationMatrix.md#frag-5c6c1893) · `src/New/Congruences/Selmer/OneSystem.lean`
-- [`comp_mem_ribetCocyclesIn_iff`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/15-comp_mem_ribetCocyclesIn_iff.md#frag-5e7eff72) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`mem_obeying_cocycleRelations`](08-mem_obeying_cocycleRelations.md#frag-68b33cca)
-- [`comp_mem_selmerModule_iff`](../../../GaloisRep/Main/DivisibleSelmerModules.lean/02-comp_mem_selmerModule_iff.md#frag-6fd81c86) · `src/Lib/GaloisRep/Main/DivisibleSelmerModules.lean`
-- [`mem_selmerModule_iff`](../../../ClassField/GaloisCohomology/TameSelmerCocycles.lean/02-mem_selmerModule_iff.md#frag-76240ec2) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
-- [`ribetCocyclesIn`](../../../../New/Congruences/LocalLoss/Basic.lean/12-ribetCocyclesIn.md#frag-9bde2d10) · `src/New/Congruences/LocalLoss/Basic.lean`
-- [`mem_ribetCocyclesIn_iff`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/14-mem_ribetCocyclesIn_iff.md#frag-aae1899e) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`selmerModule`](../../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
-- [`mapRel_mapRel`, `mapRel_single`](../../../../New/Congruences/Selmer/OneSystem.lean/09-mapRel_single-and-1-more.md#frag-401fbf77) · `src/New/Congruences/Selmer/OneSystem.lean`
-- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-951cbcb4) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`mapRel_single`, `mapRel_mapRel`](../../../../New/Congruences/Selmer/OneSystem.lean/09-mapRel_single-and-1-more.md#frag-b2148c96) · `src/New/Congruences/Selmer/OneSystem.lean`
 - [`mapRel_image_cocycleRelations`](../../../../New/Congruences/Selmer/OneSystem.lean/10-mapRel_image_cocycleRelations.md#frag-d6678792) · `src/New/Congruences/Selmer/OneSystem.lean`
+- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-951cbcb4) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 - [`localRelations`](../../../../New/Congruences/Selmer/SelmerData.lean/07-localRelations.md#frag-38b65c5b) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`relLength_constantAt_range_deepConstants_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/16-relLength_constantAt_range_deepConstants_le.md#frag-006c16f2) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`relLength_mono`, `relLength_eq_zero`](10-relLength_mono-and-3-more.md#frag-082ef73b)
-- [`relLength_ker`, `relLength_eq_length_map_mkQ`, `relLength_comap`](03-relLength_ker-and-2-more.md#frag-0f3f3c2d)
-- [`relLength_constantAt_deepConstants_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/22-relLength_constantAt_deepConstants_le.md#frag-129174f0) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`relLength_deepConstants_negativeWindowDepth_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/21-relLength_deepConstants_negativeWindowDepth_le.md#frag-24965e0b) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`KummerChart.dualDefect_le_of_few_low_weights`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/14-KummerChart.dualDefect_le_of_few_low_weights.md#frag-29870343) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
-- [`relLength_le_of_relations`](18-relLength_le_of_relations.md#frag-2c8837ca)
-- [`relLength_deepConstants_raiseOrder_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/08-relLength_deepConstants_raiseOrder_le.md#frag-2c9fc126) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`exists_relLength_le_and_isScaledCupCoboundary`](../../../../New/Congruences/Lifting/FewLowJumps.lean/28-exists_relLength_le_and_isScaledCupCoboundary.md#frag-53460d4f) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`relLength_le_of_mapsTo`](09-relLength_le_of_mapsTo.md#frag-62268ef2)
-- [`relLength_iInf_le`](04-relLength_iInf_le.md#frag-68a6d801)
-- [`relLength_le_of_prime_smul_mem`](17-relLength_le_of_prime_smul_mem.md#frag-68c90ea5)
 - [`length_localCocycles_le`](../../../ClassField/GaloisCohomology/TameSelmerCocycles.lean/09-length_localCocycles_le.md#frag-7037e816) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
-- [`relLength_trans`](16-relLength_trans.md#frag-7e05ee1d)
-- [`normLength_dualDefect_le_of_hasCupExponent`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/04-normLength_dualDefect_le_of_hasCupExponent.md#frag-7edaac51) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
-- [`relLength_deepConstants_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/11-relLength_deepConstants_le.md#frag-824e5921) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`relLength_add_length_inf`](05-relLength_add_length_inf.md#frag-8a88c62d)
-- [`HasTriangleCost`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/02-HasTriangleCost.md#frag-a6bd5312) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
-- [`relLength_deepConstants_add_one_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/15-relLength_deepConstants_add_one_le.md#frag-adabae14) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`elementary_divisors_length`](../../../../New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean/48-elementary_divisors_length.md#frag-b345a07e) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 - [`dualDefect`](../../../ClassField/LocalDuality/CrystallineDuality.lean/09-dualDefect.md#frag-b4de9204) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`relLength_iInf_comap_deepConstants_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/27-relLength_iInf_comap_deepConstants_le.md#frag-d0f4e726) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`relLength_ker`, `relLength_eq_length_map_mkQ`, `relLength_comap`](03-relLength_ker-and-2-more.md#frag-0f3f3c2d)
+- [`relLength_iInf_le`](04-relLength_iInf_le.md#frag-68a6d801)
+- [`relLength_add_length_inf`](05-relLength_add_length_inf.md#frag-8a88c62d)
+- [`relLength_le_of_mapsTo`](09-relLength_le_of_mapsTo.md#frag-62268ef2)
+- [`relLength_mono`, `relLength_eq_zero`](10-relLength_mono-and-3-more.md#frag-082ef73b)
+- [`relLength_trans`](16-relLength_trans.md#frag-7e05ee1d)
+- [`relLength_le_of_prime_smul_mem`](17-relLength_le_of_prime_smul_mem.md#frag-68c90ea5)
+- [`relLength_le_of_relations`](18-relLength_le_of_relations.md#frag-47d32990)
+- [`HasTriangleCost`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/02-HasTriangleCost.md#frag-a6bd5312) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
+- [`KummerChart.dualDefect_le_of_few_low_weights`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/14-KummerChart.dualDefect_le_of_few_low_weights.md#frag-29870343) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`relLength_deepConstants_raiseOrder_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/08-relLength_deepConstants_raiseOrder_le.md#frag-2c9fc126) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`relLength_deepConstants_le_sum_cost`](../../../../New/Congruences/Lifting/FewLowJumps.lean/10-relLength_deepConstants_le_sum_cost.md#frag-e649fd49) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`relLength_deepConstants_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/11-relLength_deepConstants_le.md#frag-824e5921) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`relLength_deepConstants_add_one_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/15-relLength_deepConstants_add_one_le.md#frag-adabae14) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`relLength_constantAt_range_deepConstants_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/16-relLength_constantAt_range_deepConstants_le.md#frag-abeb4b2b) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`relLength_deepConstants_negativeWindowDepth_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/21-relLength_deepConstants_negativeWindowDepth_le.md#frag-24965e0b) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`relLength_constantAt_deepConstants_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/22-relLength_constantAt_deepConstants_le.md#frag-129174f0) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`relLength_iInf_comap_deepConstants_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/27-relLength_iInf_comap_deepConstants_le.md#frag-f49792e3) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`exists_relLength_le_and_isScaledCupCoboundary`](../../../../New/Congruences/Lifting/FewLowJumps.lean/28-exists_relLength_le_and_isScaledCupCoboundary.md#frag-53460d4f) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`normLength_dualDefect_le_of_hasCupExponent`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/04-normLength_dualDefect_le_of_hasCupExponent.md#frag-7edaac51) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`elementary_divisors_length`](../../../../New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean/48-elementary_divisors_length.md#frag-b345a07e) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-7c4b175a"></a>

@@ -53,7 +53,7 @@ content_hash: eff035ee5327
 ## 1 · `aeval_smul_X_schur` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d6932cff9aa7 noted=d6932cff9aa7 -->

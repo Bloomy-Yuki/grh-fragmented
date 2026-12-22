@@ -41,16 +41,16 @@ content_hash: 66acd733540e
 - [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`norm_Φ_sub_mul_norm_basisScale_div_le`](../../Unfolding/Packing.lean/13-norm_-_sub_mul_norm_basisScale_div_le.md#frag-24ad6491) · `src/New/Spanning/Unfolding/Packing.lean`
 - [`one_le_norm_mul_norm_orthoFrame`](27-one_le_norm_mul_norm_orthoFrame.md#frag-b69e7a2c)
 - [`norm_coeff_le_norm_sum_frameVector`](../../RemainingTerms/FrameCount.lean/07-norm_coeff_le_norm_sum_frameVector.md#frag-dca15b4e) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`norm_Φ_sub_mul_norm_basisScale_div_le`](../../Unfolding/Packing.lean/13-norm_-_sub_mul_norm_basisScale_div_le.md#frag-24ad6491) · `src/New/Spanning/Unfolding/Packing.lean`
 <!-- /frag:links -->
 
 <a id="frag-fdb295d0"></a>
 ## 1 · `norm_sum_le_mul_norm_sum_frameVector` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=91ec84eb4d29 noted=91ec84eb4d29 -->

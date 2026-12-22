@@ -53,7 +53,7 @@ content_hash: 8b5c5d19ff45
 ## 1 · `sum_height_mul_columnCount_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0d80811cb4b2 noted=0d80811cb4b2 -->

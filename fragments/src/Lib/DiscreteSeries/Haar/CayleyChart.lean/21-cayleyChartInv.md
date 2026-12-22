@@ -40,18 +40,18 @@ content_hash: 81c01ec3f708
 - [`skewCoords`](../../../General/LinearAlgebra/HermitianMatrices.lean/17-skewCoords.md#frag-37f8fd77) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`cayleyChart_cayleyChartInv`](23-cayleyChart_cayleyChartInv.md#frag-03593727)
+- [`cayleyChart_injOn`](22-cayleyChart_injOn.md#frag-582e736a)
+- [`cayleyChart_cayleyChartInv`](23-cayleyChart_cayleyChartInv.md#frag-0fc3fb76)
+- [`differentiableAt_cayleyChartInv_mul`](28-differentiableAt_cayleyChartInv_mul.md#frag-ed029f42)
 - [`Haar.lintegral_chart_rotate_le`](30-Haar.lintegral_chart_rotate_le.md#frag-40203937)
 - [`preimage_gramCoords_ae_eq_image`](../GramPolar.lean/15-preimage_gramCoords_ae_eq_image.md#frag-454dcdaa) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`cayleyChart_injOn`](22-cayleyChart_injOn.md#frag-582e736a)
-- [`differentiableAt_cayleyChartInv_mul`](28-differentiableAt_cayleyChartInv_mul.md#frag-ed029f42)
 <!-- /frag:links -->
 
 <a id="frag-616c0dd2"></a>
 ## 1 · `cayleyChartInv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cba0d54fccc6 noted=cba0d54fccc6 -->

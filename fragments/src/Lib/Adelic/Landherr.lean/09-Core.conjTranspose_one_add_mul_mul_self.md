@@ -46,7 +46,7 @@ content_hash: 70c01f06a003
 ## 1 · `Core.conjTranspose_one_add_mul_mul_self` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=56f7f48a0e7d noted=56f7f48a0e7d -->

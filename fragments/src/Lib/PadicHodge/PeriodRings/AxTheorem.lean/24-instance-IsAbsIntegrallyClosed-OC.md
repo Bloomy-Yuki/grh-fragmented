@@ -46,7 +46,7 @@ content_hash: cedd66eb3165
 ## 1 · `instance : IsAbsIntegrallyClosed OC` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a122ad90b4dc noted=a122ad90b4dc -->

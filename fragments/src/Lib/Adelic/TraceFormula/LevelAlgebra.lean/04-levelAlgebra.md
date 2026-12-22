@@ -39,29 +39,29 @@ content_hash: 6627561621fa
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
-- [`coe_levelAction_apply`](07-coe_levelAction_apply.md#frag-09d2082e)
-- [`coe_offAction_pow_mul_raiseAt_pow_apply`](../LevelCut.lean/19-coe_offAction_pow_mul_raiseAt_pow_apply.md#frag-41ede5b6) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`trace_eq_of_trace_cutLevel_eq`](../LevelCut.lean/21-trace_eq_of_trace_cutLevel_eq.md#frag-5455d30c) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`coe_offAction_mul_localAction_apply`](../LevelCut.lean/14-coe_offAction_mul_localAction_apply.md#frag-66a249af) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`universalLevelAlgebra_le`](10-universalLevelAlgebra_le.md#frag-88e97e46)
-- [`coe_localAction_apply`, `coe_offAction_apply`](../LevelCut.lean/12-coe_offAction_apply-and-1-more.md#frag-8a7c6409) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`commute_offAction_localAction`](../LevelCut.lean/13-commute_offAction_localAction.md#frag-8b4e6116) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`exists_heckeAlgebra_eq_asAlgebraHom`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/16-exists_heckeAlgebra_eq_asAlgebraHom.md#frag-98238cf1) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
-- [`offAction`](../LevelCut.lean/10-offAction.md#frag-9de24d9e) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`levelAction`](06-levelAction.md#frag-b5484f22)
 - [`mem_levelAlgebra`](05-mem_levelAlgebra.md#frag-bbe5dd1c)
-- [`localAction`](../LevelCut.lean/11-localAction.md#frag-cc5664c1) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`mem_universalLevelAlgebra`](09-mem_universalLevelAlgebra.md#frag-cc750e69)
-- [`lineRelation_offAction`](../LevelCut.lean/20-lineRelation_offAction.md#frag-d0f60da6) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`levelAction`](06-levelAction.md#frag-b5484f22)
+- [`coe_levelAction_apply`](07-coe_levelAction_apply.md#frag-09d2082e)
 - [`universalLevelAlgebra`](08-universalLevelAlgebra.md#frag-d5989ffc)
+- [`mem_universalLevelAlgebra`](09-mem_universalLevelAlgebra.md#frag-cc750e69)
+- [`universalLevelAlgebra_le`](10-universalLevelAlgebra_le.md#frag-88e97e46)
+- [`offAction`](../LevelCut.lean/10-offAction.md#frag-9de24d9e) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`localAction`](../LevelCut.lean/11-localAction.md#frag-cc5664c1) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`coe_offAction_apply`, `coe_localAction_apply`](../LevelCut.lean/12-coe_offAction_apply-and-1-more.md#frag-b169b6da) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`commute_offAction_localAction`](../LevelCut.lean/13-commute_offAction_localAction.md#frag-8b4e6116) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`coe_offAction_mul_localAction_apply`](../LevelCut.lean/14-coe_offAction_mul_localAction_apply.md#frag-66a249af) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 - [`trace_offAction_mul_mean`](../LevelCut.lean/18-trace_offAction_mul_mean.md#frag-f9ab2138) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`coe_offAction_pow_mul_raiseAt_pow_apply`](../LevelCut.lean/19-coe_offAction_pow_mul_raiseAt_pow_apply.md#frag-41ede5b6) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`lineRelation_offAction`](../LevelCut.lean/20-lineRelation_offAction.md#frag-d0f60da6) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`trace_eq_of_trace_cutLevel_eq`](../LevelCut.lean/21-trace_eq_of_trace_cutLevel_eq.md#frag-5455d30c) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`exists_heckeAlgebra_eq_asAlgebraHom`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/16-exists_heckeAlgebra_eq_asAlgebraHom.md#frag-98238cf1) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-7c471df5"></a>
 ## 1 · `levelAlgebra` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cfefd2e5f927 noted=cfefd2e5f927 -->

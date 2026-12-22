@@ -44,18 +44,18 @@ content_hash: 62cd9f6ce002
 - [`pow_dvd_iff_evalₐ_eq_zero`](24-pow_dvd_iff_evala_eq_zero.md#frag-ddb28899)
 
 **Used by:**
-- [`BdRPlus.exists_xi_pow_dvd_sub`, `BdRPlus.xi_pow_dvd_iff`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/41-thetaBdR_algebraMap_BPlus-and-3-more.md#frag-4a9ec9af) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`Amax.exists_p_pow_dvd_sub_aeval`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/12-Amax.exists_p_pow_dvd_sub_aeval.md#frag-8297137f) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`exists_dvd_sub_algebraMap`, `isCompletionBijective_completion`](../../../PadicComparison/Completion.lean/18-exists_dvd_sub_algebraMap-and-1-more.md#frag-cafcffef) · `src/Lib/PadicComparison/Completion.lean`
+- [`Amax.exists_p_pow_dvd_sub_aeval`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/12-Amax.exists_p_pow_dvd_sub_aeval.md#frag-8297137f) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`BdRPlus.exists_xi_pow_dvd_sub`, `BdRPlus.xi_pow_dvd_iff`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/41-thetaBdR_algebraMap_BPlus-and-3-more.md#frag-4a9ec9af) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`IsReductionMod.comp_algebraMap`](../../../PadicComparison/Completion.lean/20-IsReductionMod.comp_algebraMap.md#frag-2987dc17) · `src/Lib/PadicComparison/Completion.lean`
 - [`exists_cell_over`](../../../PadicComparison/Descent/TestCovers.lean/19-exists_cell_over.md#frag-4dde2827) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
-- [`BdRPlus.exists_associated_xi_pow`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/45-BdRPlus.exists_associated_xi_pow.md#frag-82c39d16) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`BPlus.eq_zero_of_forall_pow_dvd`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/37-BPlus.eq_zero_of_forall_pow_dvd.md#frag-929f375a) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`BdRPlus.exists_associated_xi_pow`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/45-BdRPlus.exists_associated_xi_pow.md#frag-82c39d16) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`valueAt_mem_of_hodgeFil_le`](../../../../New/Congruences/Lifting/ExponentLattices.lean/50-valueAt_mem_of_hodgeFil_le.md#frag-d358ed77) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`BdRPlus.isUnit_iff`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/44-BdRPlus.isUnit_iff.md#frag-0b7f0b7e) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`instance [Algebra R Amax] : IsAdicComplete (span {(p : R)})…`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-627f75ed) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`isCompleteTorsionFree_completion`](../../../PadicComparison/Descent/TestCategory.lean/07-isCompleteTorsionFree_completion.md#frag-7cc92df8) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`moduleCompletionIso`](../../../PadicComparison/Completion.lean/23-moduleCompletionIso.md#frag-99bab0ec) · `src/Lib/PadicComparison/Completion.lean`
+- [`isCompleteTorsionFree_completion`](../../../PadicComparison/Descent/TestCategory.lean/07-isCompleteTorsionFree_completion.md#frag-7cc92df8) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`instance [Algebra R Amax] : IsAdicComplete (span {(p : R)})…`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-627f75ed) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`BdRPlus.isUnit_iff`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/44-BdRPlus.isUnit_iff.md#frag-0b7f0b7e) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 <!-- /frag:links -->
 
 <a id="frag-9e81123d"></a>

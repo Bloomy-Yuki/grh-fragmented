@@ -35,27 +35,28 @@ content_hash: 3a728f3c6522
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean` L137–143](../../../../../../src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean#L137-L143) · **File overview:** [HeckeEigenforms.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`exists_transporter`](../../Hecke/ClassSums.lean/08-exists_transporter.md#frag-c6f3a1a7) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
-- [`classSum_deltaForm`](22-classSum_deltaForm.md#frag-0b8b1aa6)
-- [`sum_deltaForm_apply_rep`](18-sum_deltaForm_apply_rep.md#frag-1bde7394)
-- [`card_transporter`](11-card_transporter.md#frag-50ceaf44)
-- [`Rows.weylNormSq_deltaForm_le`](../PAdicGauge.lean/15-Rows.weylNormSq_deltaForm_le.md#frag-5fdfb9fc) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`deltaFun_apply`](13-deltaFun_apply.md#frag-688d09cc)
-- [`deltaFun`](12-deltaFun.md#frag-69161a6b)
 - [`mem_transporter_iff_and_card`](09-mem_transporter_iff_and_card.md#frag-a9ddcaa0)
-- [`padicModel_mem_uniformClosure`](../../../GaloisRep/WeightCongruence.lean/20-padicModel_mem_uniformClosure.md#frag-c5055112) · `src/Lib/GaloisRep/WeightCongruence.lean`
-- [`rightRegular_deltaFun`](14-rightRegular_deltaFun.md#frag-c5224eca)
 - [`mem_transporter`](10-mem_transporter.md#frag-d1bf125b)
+- [`card_transporter`](11-card_transporter.md#frag-50ceaf44)
+- [`deltaFun`](12-deltaFun.md#frag-69161a6b)
+- [`deltaFun_apply`](13-deltaFun_apply.md#frag-688d09cc)
+- [`rightRegular_deltaFun`](14-rightRegular_deltaFun.md#frag-c5224eca)
 - [`deltaForm_apply`](17-deltaForm_apply.md#frag-f2279614)
+- [`sum_deltaForm_apply_rep`](18-sum_deltaForm_apply_rep.md#frag-1bde7394)
+- [`classSum_deltaForm`](22-classSum_deltaForm.md#frag-0b8b1aa6)
+- [`Rows.weylNormSq_deltaForm_le`](../PAdicGauge.lean/15-Rows.weylNormSq_deltaForm_le.md#frag-5fdfb9fc) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`padicModel_mem_uniformClosure`](../../../GaloisRep/WeightCongruence.lean/20-padicModel_mem_uniformClosure.md#frag-c5055112) · `src/Lib/GaloisRep/WeightCongruence.lean`
 <!-- /frag:links -->
 
 <a id="frag-f62d3e9e"></a>
 ## 1 · `transporter` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c70550f1be97 noted=c70550f1be97 -->
@@ -68,7 +69,7 @@ variable (K) in
 noncomputable def transporter (x y : G) : Finset Γ :=
   (exists_transporter e.range i.out .rfl K x y).choose
 ```
-<sub>`frag:f62d3e9e` · L137–143</sub>
+<sub>`frag:f62d3e9e` · L137–143 · uses [`exists_transporter`](../../Hecke/ClassSums.lean/08-exists_transporter.md#frag-c6f3a1a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

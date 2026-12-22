@@ -55,7 +55,7 @@ content_hash: 4cc39dd606c7
 ## 1 · `ofGalPlus_mem_inertiaAbove` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6c88194ea57e noted=6c88194ea57e -->

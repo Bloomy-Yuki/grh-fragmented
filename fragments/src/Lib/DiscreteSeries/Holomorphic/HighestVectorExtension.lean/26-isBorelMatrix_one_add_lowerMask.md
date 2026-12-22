@@ -48,7 +48,7 @@ content_hash: 534d96ab6692
 ## 1 · `isBorelMatrix_one_add_lowerMask` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d6aecdce3926 noted=d6aecdce3926 -->

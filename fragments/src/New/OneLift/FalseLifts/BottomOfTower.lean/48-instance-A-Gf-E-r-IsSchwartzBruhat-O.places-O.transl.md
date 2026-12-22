@@ -53,7 +53,7 @@ content_hash: e09e0098a1e0
 ## 1 · `instance (A : Gf E r) : IsSchwartzBruhat O.places (O.transl…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=af4dc734990c noted=af4dc734990c -->

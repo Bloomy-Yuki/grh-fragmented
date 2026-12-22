@@ -47,7 +47,7 @@ content_hash: 7c12a9fb7726
 ## 1 · `instance [FaithfulSMul R BPlus] : FaithfulSMul R BdRPlus` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bd78c1a2434c noted=bd78c1a2434c -->

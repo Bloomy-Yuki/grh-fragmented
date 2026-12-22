@@ -65,8 +65,8 @@ content_hash: e2bd2853fae7
 - [`map_eq_one_iff_pos`](03-map_eq_one_iff_pos.md#frag-8892dcb6)
 
 **Used by:**
-- [`abelianLift_artinMap_principalIdele_eq_one_iff`](16-abelianLift_artinMap_principalIdele_eq_one_iff.md#frag-12b0cb7c)
 - [`exists_reciprocity_character`](08-exists_reciprocity_character.md#frag-3066efb3)
+- [`abelianLift_artinMap_principalIdele_eq_one_iff`](16-abelianLift_artinMap_principalIdele_eq_one_iff.md#frag-12b0cb7c)
 <!-- /frag:links -->
 
 <a id="frag-ccbb730d"></a>

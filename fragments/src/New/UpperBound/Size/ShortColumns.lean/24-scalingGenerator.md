@@ -44,31 +44,31 @@ content_hash: a094917a5902
 - [`exists_isScalingAt_valuation_pow_iff`](23-exists_isScalingAt_valuation_pow_iff.md#frag-6af8486b)
 
 **Used by:**
-- [`scalarFin_scalingGenerator_mem_chosenLevel`, `scalarFin_scalingGenerator_mem_maxCompactAt`](27-scalarFin_scalingGenerator_mem_maxCompactAt-and-1-more.md#frag-017c0b2a)
-- [`sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub`](37-sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub.md#frag-0891b7a2)
-- [`doubleLiftChain_eq_zero_of_ramified`](../../Objects/CharactersAtLevel.lean/10-doubleLiftChain_eq_zero_of_ramified.md#frag-0e34b837) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
-- [`centralRep_scalingGenerator_pow_eq_one`](32-centralRep_scalingGenerator_pow_eq_one.md#frag-2095a5a4)
-- [`isScalingAt_scalingGenerator`, `valuation_scalingGenerator_pow_sub_one_lt_one_iff`](25-isScalingAt_scalingGenerator-and-1-more.md#frag-2a6d0e9b)
 - [`mem_ramified_of_mem_ramifiedSourceForms`](../../Divisibility/SetupAtLevel.lean/11-mem_ramified_of_mem_ramifiedSourceForms.md#frag-2b1c5646) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`finrank_ker_ramifyingOp_le`](45-finrank_ker_ramifyingOp_le.md#frag-347c7643)
-- [`ramifyingOp`](35-ramifyingOp.md#frag-528a8cb8)
-- [`ramifyingOp_cons`](44-ramifyingOp_empty-and-1-more.md#frag-5680243c)
-- [`exists_eq_sub_scalingGenerator`](38-exists_eq_sub_scalingGenerator.md#frag-662a7ce0)
-- [`algFormCentralRep_scalingGenerator_pow`](31-algFormCentralRep_scalingGenerator_pow.md#frag-723fad76)
-- [`scalarFin_scalingGenerator_pow_mem_levelX_iff`](28-scalarFin_scalingGenerator_pow_mem_levelX_iff.md#frag-794d3082)
 - [`tensorChainLift_eq_zero_of_ramified`](../../Objects/CharactersAtLevel.lean/09-tensorChainLift_eq_zero_of_ramified.md#frag-8c4d7acc) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
-- [`finrank_ker_one_sub_scalingGenerator_le`](42-finrank_ker_one_sub_scalingGenerator_le.md#frag-97f694a7)
-- [`ramifiedSourceForms_eq_range`](36-ramifiedSourceForms_eq_range.md#frag-a3a7ded7)
-- [`N_sub_one_le_relIndex_levelX`](40-N_sub_one_le_relIndex_levelX.md#frag-b1912cd6)
-- [`ramifiedSourceForms`](33-ramifiedSourceForms.md#frag-dbacd0b7)
+- [`doubleLiftChain_eq_zero_of_ramified`](../../Objects/CharactersAtLevel.lean/10-doubleLiftChain_eq_zero_of_ramified.md#frag-0e34b837) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
 - [`unfoldStage_eq_zero_of_scalingGenerator`](../../Seesaw/UnfoldingStages.lean/35-unfoldStage_eq_zero_of_scalingGenerator.md#frag-f359b658) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`isScalingAt_scalingGenerator`, `valuation_scalingGenerator_pow_sub_one_lt_one_iff`](25-isScalingAt_scalingGenerator-and-1-more.md#frag-2a6d0e9b)
+- [`scalarFin_scalingGenerator_mem_maxCompactAt`, `scalarFin_scalingGenerator_mem_chosenLevel`](27-scalarFin_scalingGenerator_mem_maxCompactAt-and-1-more.md#frag-ad97070d)
+- [`scalarFin_scalingGenerator_pow_mem_levelX_iff`](28-scalarFin_scalingGenerator_pow_mem_levelX_iff.md#frag-86ce2a40)
+- [`algFormCentralRep_scalingGenerator_pow`](31-algFormCentralRep_scalingGenerator_pow.md#frag-723fad76)
+- [`centralRep_scalingGenerator_pow_eq_one`](32-centralRep_scalingGenerator_pow_eq_one.md#frag-2095a5a4)
+- [`ramifiedSourceForms`](33-ramifiedSourceForms.md#frag-dbacd0b7)
+- [`ramifyingOp`](35-ramifyingOp.md#frag-528a8cb8)
+- [`ramifiedSourceForms_eq_range`](36-ramifiedSourceForms_eq_range.md#frag-a3a7ded7)
+- [`sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub`](37-sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub.md#frag-7b9aae92)
+- [`exists_eq_sub_scalingGenerator`](38-exists_eq_sub_scalingGenerator.md#frag-662a7ce0)
+- [`N_sub_one_le_relIndex_levelX`](40-N_sub_one_le_relIndex_levelX.md#frag-b1912cd6)
+- [`finrank_ker_one_sub_scalingGenerator_le`](42-finrank_ker_one_sub_scalingGenerator_le.md#frag-97f694a7)
+- [`ramifyingOp_cons`](44-ramifyingOp_empty-and-1-more.md#frag-5680243c)
+- [`finrank_ker_ramifyingOp_le`](45-finrank_ker_ramifyingOp_le.md#frag-347c7643)
 <!-- /frag:links -->
 
 <a id="frag-28088f95"></a>
 ## 1 · `scalingGenerator` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db92d86b855c noted=db92d86b855c -->

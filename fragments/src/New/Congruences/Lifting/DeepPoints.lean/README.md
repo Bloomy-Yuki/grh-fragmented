@@ -24,7 +24,7 @@
 | 12 | [`SidePairing.isScaledCupCoboundary_of_jumps_nonpos`](12-SidePairing.isScaledCupCoboundary_of_jumps_nonpos.md) | lemma | 331–387 | — | — | ⬜ | *not described yet* |
 | 13 | [`SidePairing.isScaledCupCoboundary_of_killsCokernel`](13-SidePairing.isScaledCupCoboundary_of_killsCokernel.md) | lemma | 390–433 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SafeMoves.lean](../SafeMoves.lean/README.md)
+**Uses files:** [`src/New/Congruences/Lifting/SafeMoves.lean`](../SafeMoves.lean/README.md)
 
-**Used by files:** [FewLowJumps.lean](../FewLowJumps.lean/README.md)
+**Used by files:** [`src/New/Congruences/Lifting/FewLowJumps.lean`](../FewLowJumps.lean/README.md)
 <!-- /frag:index -->

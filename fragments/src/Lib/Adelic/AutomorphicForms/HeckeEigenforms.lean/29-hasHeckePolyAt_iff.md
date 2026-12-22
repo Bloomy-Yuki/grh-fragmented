@@ -49,20 +49,20 @@ content_hash: 14825d8d56fd
 - [`map_heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/07-mem_sphericalAt_iff-and-1-more.md#frag-4ec0cc5a) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 
 **Used by:**
+- [`le_span_isSphericalOff`](31-le_span_isSphericalOff.md#frag-937c381c)
 - [`isWeakBaseChange_of_forall_heckeSplit_eq_smul`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/20-isWeakBaseChange_of_forall_heckeSplit_eq_smul.md#frag-18f4ffa4) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`exists_isWeakBaseChange_of_matching`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/28-exists_isWeakBaseChange_of_matching.md#frag-8c994b43) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`le_span_isSphericalOff`](31-le_span_isSphericalOff.md#frag-937c381c)
+- [`IsEigenform.of_mem_cyclicSpan`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/07-IsEigenform.of_mem_cyclicSpan.md#frag-f3a366b9) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`hasHeckePolyAt_iff_localFormRep`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/08-hasHeckePolyAt_iff_localFormRep.md#frag-eeaae258) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
 - [`hasHeckePolyAt_of_mem_eigenformsAt`](../../../GaloisRep/Main/AllRanks.lean/21-mem_eigenformsAt_iff-and-2-more.md#frag-a046d74e) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`exists_isotypic_of_isSphericalOff`](../../../GaloisRep/Main/AllRanks.lean/24-exists_isotypic_of_isSphericalOff.md#frag-d205453d) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`hasHeckePolyAt_iff_localFormRep`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/08-hasHeckePolyAt_iff_localFormRep.md#frag-eeaae258) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
-- [`IsEigenform.of_mem_cyclicSpan`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/07-IsEigenform.of_mem_cyclicSpan.md#frag-f3a366b9) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
 <!-- /frag:links -->
 
 <a id="frag-cb39aa3a"></a>
 ## 1 · `hasHeckePolyAt_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=74c7170d4f6f noted=74c7170d4f6f -->

@@ -42,8 +42,8 @@ content_hash: 961419d4ef82
 - [`isOpen_idelesUnitOff`](../../Places/Ideles.lean/03-locIdele_apply_self-and-9-more.md#frag-fff56a41) · `src/Lib/ClassField/Places/Ideles.lean`
 
 **Used by:**
-- [`norm_padic_eq_prod`](05-norm_padic_eq_prod.md#frag-bb0682b7)
 - [`norm_map_eq_sqrt_finIdeleAbs_zpow`](04-norm_map_eq_sqrt_finIdeleAbs_zpow.md#frag-ca02ca3c)
+- [`norm_padic_eq_prod`](05-norm_padic_eq_prod.md#frag-bb0682b7)
 <!-- /frag:links -->
 
 <a id="frag-67e56a30"></a>

@@ -48,7 +48,7 @@
 | 36 | [`exists_tube`](36-exists_tube.md) | theorem | 959–1007 | — | — | ⬜ | *not described yet* |
 | 37 | [`New.sigmaFinite_G₁`](37-New.sigmaFinite_G1.md) | instance | 1010–1020 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../Basic.lean/README.md) · [RightDerivatives.lean](../../FlenstedJensen/RightDerivatives.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bessel/Basic.lean`](../Basic.lean/README.md) · [`src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`](../../FlenstedJensen/RightDerivatives.lean/README.md)
 
-**Used by files:** [FrameFibre.lean](../FrameFibre.lean/README.md) · [ComplexPlace.lean](../../Bruhat/ComplexPlace.lean/README.md) · [Average.lean](../../../../New/Spanning/Bessel/Average.lean/README.md) · [Orthonormality.lean](../../../../New/Spanning/Bessel/Orthonormality.lean/README.md) · [CutoffIntegral.lean](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`](../FrameFibre.lean/README.md) · [`src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`](../../Bruhat/ComplexPlace.lean/README.md) · [`src/New/Spanning/Bessel/Average.lean`](../../../../New/Spanning/Bessel/Average.lean/README.md) · [`src/New/Spanning/Bessel/Orthonormality.lean`](../../../../New/Spanning/Bessel/Orthonormality.lean/README.md) · [`src/New/Spanning/Unfolding/CutoffIntegral.lean`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/README.md)
 <!-- /frag:index -->

@@ -40,8 +40,8 @@ content_hash: da010cdc7900
 - [`sixty_four_lt_d`](../../../Reduction/Data/FieldsAndPlaces.lean/10-sixty_four_lt_d.md#frag-6247f3f9) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`le_b_of_eq_dualResolutionFactor`](38-le_b_of_eq_dualResolutionFactor.md#frag-6a720d62)
 - [`norm_phi_dualVector_le`](34-norm_phi_dualVector_le.md#frag-aded160b)
+- [`le_b_of_eq_dualResolutionFactor`](38-le_b_of_eq_dualResolutionFactor.md#frag-6a720d62)
 <!-- /frag:links -->
 
 <a id="frag-faa48912"></a>

@@ -37,6 +37,7 @@ content_hash: edbe99804cda
 **Source:** [`src/Lib/LocalGL/Iwahori/SphericalExponents.lean` L626–680](../../../../../../src/Lib/LocalGL/Iwahori/SphericalExponents.lean#L626-L680) · **File overview:** [SphericalExponents.lean](README.md)
 
 **Depends on:**
+- [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -49,7 +50,10 @@ content_hash: edbe99804cda
 - [`normAbsChar`](../ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-ef33c99f) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`IsExponent.apply_diagGL_unit`](../QuadraticRelation.lean/15-IsExponent.apply_diagGL_unit.md#frag-8df59d02) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
 - [`IsExponent.apply_proIwahori`](../QuadraticRelation.lean/14-IsExponent.apply_compactMean-and-1-more.md#frag-2ec1fc1a) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
+- [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`New.IsExponent.eq_zero_of_apply_permGL_swap_eq_zero`](21-New.IsExponent.eq_zero_of_apply_permGL_swap_eq_zero.md#frag-cb55c805)
+- [`apply_compactMean`](../../../Adelic/Hecke/ClassSums.lean/34-map_compactMean-and-2-more.md#frag-c57b9fee) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`map_compactMean_of_const`](../../../Adelic/Hecke/ClassSums.lean/35-map_compactMean_of_const.md#frag-02f08227) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -82,7 +86,7 @@ lemma New.IsExponent.eq_zero_of_eq_zero_on_spherical {F : Type*} [Field F] [Valu
     (h_sph : ∀ y ∈ levelSpace ρ.ρ (intGL (Fin N) 𝒪[F]), l y = 0) :
     l x = 0 := by
 ```
-<sub>`frag:8231ae80` · L626–643 · uses [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a)</sub>
+<sub>`frag:8231ae80` · L626–643 · uses [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +142,7 @@ end SphericalExponent
 
 end
 ```
-<sub>`frag:924299b0` · L645–680 · uses [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`mem_blockParahoric`](../QuadraticRelation.lean/02-mem_blockParahoric-and-1-more.md#frag-37eaed70), [`exists_v_entry_eq_one_of_mem_intGL`](02-exists_v_entry_eq_one_of_mem_intGL.md#frag-bb347a0f), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`New.mem_intGL_iff_det`](../../../General/LinearAlgebra/HermiteForm.lean/10-New.mem_intGL_iff_det.md#frag-0974f838), [`mem_proIwahori_iff_blockParahoric`](../QuadraticRelation.lean/02-mem_blockParahoric-and-1-more.md#frag-ba2b07e8) +4 more</sub>
+<sub>`frag:924299b0` · L645–680 · uses [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`mem_blockParahoric`](../QuadraticRelation.lean/02-mem_blockParahoric-and-1-more.md#frag-37eaed70), [`exists_v_entry_eq_one_of_mem_intGL`](02-exists_v_entry_eq_one_of_mem_intGL.md#frag-bb347a0f), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`New.mem_intGL_iff_det`](../../../General/LinearAlgebra/HermiteForm.lean/10-New.mem_intGL_iff_det.md#frag-0974f838), [`mem_proIwahori_iff_blockParahoric`](../QuadraticRelation.lean/02-mem_blockParahoric-and-1-more.md#frag-ba2b07e8) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

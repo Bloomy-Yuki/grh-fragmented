@@ -49,15 +49,15 @@ content_hash: 7cdfa2e75600
 
 **Used by:**
 - [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../../GaloisRep/Main/AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`New.GaloisRep.Attached.exists_det_eq_avatar`](../../GaloisRep/Main/AttachedRepresentations.lean/20-New.GaloisRep.Attached.exists_det_eq_avatar.md#frag-b08207ea) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`New.GaloisRep.sphericalCompat_std`](../../GaloisRep/Main/AllRanks.lean/12-New.GaloisRep.sphericalCompat_std.md#frag-bb84a44b) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.GaloisRep.Attached.exists_det_eq_avatar`](../../GaloisRep/Main/AttachedRepresentations.lean/20-New.GaloisRep.Attached.exists_det_eq_avatar.md#frag-b08207ea) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 <!-- /frag:links -->
 
 <a id="frag-4a4066e9"></a>
 ## 1 · `_root_.New.AlgHeckeChar.eventually_avatar_frob` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9aaa85269f50 noted=9aaa85269f50 -->

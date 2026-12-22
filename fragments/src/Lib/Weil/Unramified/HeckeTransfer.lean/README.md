@@ -39,7 +39,7 @@
 | 27 | [`SiegelWeil.hasHeckePolynomial_qPochhammer`](27-SiegelWeil.hasHeckePolynomial_qPochhammer.md) | lemma | 744–753 | — | — | ⬜ | *not described yet* |
 | 28 | [`SiegelWeil.maximum_principle`](28-SiegelWeil.maximum_principle.md) | lemma | 756–774 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HeckeBaseChange.lean](../../../ClassField/Avatar/HeckeBaseChange.lean/README.md) · [Combinatorics.lean](../../../General/Combinatorics.lean/README.md) · [BlockEmbeddings.lean](../../../General/LinearAlgebra/BlockEmbeddings.lean/README.md) · [FiniteAction.lean](../../DualPair/FiniteAction.lean/README.md) · [Lift.lean](../../Lift.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Avatar/HeckeBaseChange.lean`](../../../ClassField/Avatar/HeckeBaseChange.lean/README.md) · [`src/Lib/General/Combinatorics.lean`](../../../General/Combinatorics.lean/README.md) · [`src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`](../../../General/LinearAlgebra/BlockEmbeddings.lean/README.md) · [`src/Lib/Weil/DualPair/FiniteAction.lean`](../../DualPair/FiniteAction.lean/README.md) · [`src/Lib/Weil/Lift.lean`](../../Lift.lean/README.md)
 
-**Used by files:** [LagrangianZeroTerms.lean](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/README.md) · [AuxiliaryPair.lean](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/README.md) · [`src/New/UpperBound/Objects/AuxiliaryPair.lean`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/README.md)
 <!-- /frag:index -->

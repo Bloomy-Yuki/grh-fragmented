@@ -44,7 +44,7 @@ content_hash: 3a6c14e8c894
 ## 1 · `instance : IsClosed (X` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b72d57a4038f noted=b72d57a4038f -->

@@ -48,7 +48,7 @@ content_hash: 1e87a4041c05
 ## 1 · `continuous_globalChar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e86021e37554 noted=e86021e37554 -->

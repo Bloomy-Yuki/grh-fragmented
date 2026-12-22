@@ -44,17 +44,17 @@ content_hash: fe60d1e1e644
 - [`traceElement`](19-traceElement.md#frag-daaf6895)
 
 **Used by:**
-- [`exists_heckeAlgebra_ribetElement`](../AuxiliaryPrimeTie.lean/15-exists_heckeAlgebra_ribetElement.md#frag-627f36f9) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`smul_top_coeff_mem_ellIntegralForms`](../AuxiliaryPrimeTie.lean/13-smul_top_coeff_mem_ellIntegralForms.md#frag-945ef980) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`exists_diagOp_mem_ellIntegralForms`](../AuxiliaryPrimeTie.lean/16-exists_diagOp_mem_ellIntegralForms.md#frag-96ac21bb) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
 - [`exists_deformed_norm_family`](../AuxiliaryPrimeTie.lean/07-exists_deformed_norm_family.md#frag-e1af716a) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`smul_top_coeff_mem_ellIntegralForms`](../AuxiliaryPrimeTie.lean/13-smul_top_coeff_mem_ellIntegralForms.md#frag-945ef980) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`exists_heckeAlgebra_ribetElement`](../AuxiliaryPrimeTie.lean/15-exists_heckeAlgebra_ribetElement.md#frag-b4a583e3) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`exists_diagOp_mem_ellIntegralForms`](../AuxiliaryPrimeTie.lean/16-exists_diagOp_mem_ellIntegralForms.md#frag-96ac21bb) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
 <!-- /frag:links -->
 
 <a id="frag-0a9204f8"></a>
 ## 1 · `tiedIdeal` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=692abfe5e9f3 noted=692abfe5e9f3 -->

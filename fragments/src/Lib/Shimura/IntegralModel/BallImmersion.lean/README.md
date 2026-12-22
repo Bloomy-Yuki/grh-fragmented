@@ -22,7 +22,7 @@
 | 10 | [`exists_arc_centre_eq`](10-exists_arc_centre_eq.md) | lemma | 384–414 | — | — | ⬜ | *not described yet* |
 | 11 | [`point_surjective`](11-point_surjective.md) | lemma | 417–511 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [UniversalFamily.lean](../UniversalFamily.lean/README.md) · [DefiniteTrace.lean](../../TraceFormula/DefiniteTrace.lean/README.md) · [ModelExists.lean](../../Uniformisation/ModelExists.lean/README.md)
+**Uses files:** [`src/Lib/Shimura/IntegralModel/UniversalFamily.lean`](../UniversalFamily.lean/README.md) · [`src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`](../../TraceFormula/DefiniteTrace.lean/README.md) · [`src/Lib/Shimura/Uniformisation/ModelExists.lean`](../../Uniformisation/ModelExists.lean/README.md)
 
-**Used by files:** [TowerExistence.lean](../TowerExistence.lean/README.md) · [UniversalFamily.lean](../../ThetaModuli/UniversalFamily.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/IntegralModel/TowerExistence.lean`](../TowerExistence.lean/README.md) · [`src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`](../../ThetaModuli/UniversalFamily.lean/README.md)
 <!-- /frag:index -->

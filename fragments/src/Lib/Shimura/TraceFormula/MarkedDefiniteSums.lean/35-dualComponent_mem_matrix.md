@@ -51,7 +51,7 @@ content_hash: 88823d5bbabe
 ## 1 · `dualComponent_mem_matrix` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=acad667734b9 noted=acad667734b9 -->

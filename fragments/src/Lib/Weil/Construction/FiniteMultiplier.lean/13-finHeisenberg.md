@@ -43,28 +43,28 @@ content_hash: 520e6b272679
 - [`norm_selfDualAddChar`](04-selfDualAddChar_apply-and-3-more.md#frag-1cbf2d21)
 
 **Used by:**
-- [`schrodingerAct_schrodingerAct`](../../MixedModel/SchwartzBruhat.lean/20-schrodingerAct_schrodingerAct.md#frag-088505a4) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
-- [`rho_finVec_rho_finVec`](../VacuumProjections.lean/02-heisenbergRep_left_rho-and-2-more.md#frag-16d628f9) · `src/Lib/Weil/Construction/VacuumProjections.lean`
-- [`beta_phi`](../ProductsAndTransport.lean/12-beta_phi.md#frag-1f097f78) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
-- [`cocycleIntegrand_eq`](../FiniteCocycle.lean/03-cocycleIntegrand_eq.md#frag-5030390e) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
-- [`norm_cocycle_eq_one`](../FiniteCocycle.lean/10-norm_cocycle_eq_one.md#frag-5f09872f) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 - [`adelicSum`](../AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`finProjAction`](../FiniteCocycle.lean/02-finProjAction.md#frag-e6d35339) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`cocycleIntegrand_eq`](../FiniteCocycle.lean/03-cocycleIntegrand_eq.md#frag-5030390e) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 - [`exists_gauss_sum_finProjAction`](../FiniteCocycle.lean/08-exists_gauss_sum_finProjAction.md#frag-7cc735f4) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
-- [`isVacuum_finVac`](22-isVacuum_finVac.md#frag-8009b44b)
-- [`semichar_finiteImage_add`](../ThetaDictionary.lean/20-semichar_finiteImage_add.md#frag-8f367ce4) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`omega_integrated`](../VacuumProjections.lean/15-omega_integrated.md#frag-a081f1ce) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`norm_cocycle_eq_one`](../FiniteCocycle.lean/10-norm_cocycle_eq_one.md#frag-5f09872f) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 - [`_root_.New.finAction`](../FiniteCocycle.lean/15-_root_.New.finAction.md#frag-b0d5146c) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 - [`semichar_add`](17-semichar_add.md#frag-b7bfad6f)
 - [`finVac_add`](18-finVac_add.md#frag-ca98a675)
-- [`finProjAction`](../FiniteCocycle.lean/02-finProjAction.md#frag-e6d35339) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`isVacuum_finVac`](22-isVacuum_finVac.md#frag-8009b44b)
+- [`beta_phi`](../ProductsAndTransport.lean/12-beta_phi.md#frag-1f097f78) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`semichar_finiteImage_add`](../ThetaDictionary.lean/20-semichar_finiteImage_add.md#frag-8f367ce4) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 - [`semichar_finiteImage`](../ThetaJets.lean/14-semichar_finiteImage.md#frag-f56c6df1) · `src/Lib/Weil/Construction/ThetaJets.lean`
+- [`rho_finVec_rho_finVec`](../VacuumProjections.lean/02-heisenbergRep_left_rho-and-2-more.md#frag-16d628f9) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`omega_integrated`](../VacuumProjections.lean/15-omega_integrated.md#frag-a081f1ce) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`schrodingerAct_schrodingerAct`](../../MixedModel/SchwartzBruhat.lean/20-schrodingerAct_schrodingerAct.md#frag-403703ed) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 <!-- /frag:links -->
 
 <a id="frag-16b28c25"></a>
 ## 1 · `finHeisenberg` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1295e5ca156b noted=1295e5ca156b -->

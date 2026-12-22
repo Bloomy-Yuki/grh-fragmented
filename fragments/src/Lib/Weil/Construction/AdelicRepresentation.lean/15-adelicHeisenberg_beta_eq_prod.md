@@ -49,7 +49,7 @@ content_hash: ddc40662a9d7
 ## 1 · `adelicHeisenberg_beta_eq_prod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1707d444ab02 noted=1707d444ab02 -->

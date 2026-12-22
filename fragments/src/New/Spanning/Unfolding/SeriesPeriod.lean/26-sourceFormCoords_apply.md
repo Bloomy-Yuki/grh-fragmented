@@ -52,7 +52,7 @@ content_hash: 5ad4fb908965
 ## 1 · `sourceFormCoords_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=488402a382a6 noted=488402a382a6 -->

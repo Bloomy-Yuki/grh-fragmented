@@ -45,18 +45,18 @@ content_hash: 5185293c3d66
 - [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
-- [`exists_triangleLift_reversalScalar_eq`](16-exists_triangleLift_reversalScalar_eq.md#frag-2799503a)
-- [`exists_inner_triangleReversedLift_eq`](15-exists_inner_triangleReversedLift_eq.md#frag-3b2a01d1)
 - [`exists_conj_modKernel_leftPair_eq`](13-exists_conj_modKernel_leftPair_eq.md#frag-50c00ae2)
+- [`exists_inner_triangleTransposedLift_eq`](14-exists_inner_triangleTransposedLift_eq.md#frag-cd7640a0)
+- [`exists_inner_triangleReversedLift_eq`](15-exists_inner_triangleReversedLift_eq.md#frag-3b2a01d1)
+- [`exists_triangleLift_reversalScalar_eq`](16-exists_triangleLift_reversalScalar_eq.md#frag-2799503a)
 - [`exists_triangleTransposedLift_adjoint_comm`](18-exists_triangleTransposedLift_adjoint_comm.md#frag-53bca592)
-- [`exists_inner_triangleTransposedLift_eq`](14-exists_inner_triangleTransposedLift_eq.md#frag-7fb7bd91)
 <!-- /frag:links -->
 
 <a id="frag-953f39e2"></a>
 ## 1 · `reversalScalar` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a15937420daf noted=a15937420daf -->

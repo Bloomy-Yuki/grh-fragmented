@@ -45,13 +45,13 @@ content_hash: f9d27e9ab121
 - [`isPullback_iff`](27-isPullback_iff.md#frag-2edaca94)
 
 **Used by:**
-- [`TimesBNat.isLine_fst`](../../../PadicComparison/ToricTower.lean/03-TimesBNat.isLine_fst.md#frag-01f8b5ab) · `src/Lib/PadicComparison/ToricTower.lean`
-- [`isBijective_algToBaseChange`](../../SmoothBaseChange.lean/03-isBijective_algToBaseChange.md#frag-23cc4270) · `src/Lib/Cohomology/SmoothBaseChange.lean`
-- [`isBijective_of_adj`](47-isBijective_of_adj.md#frag-36ea1212)
-- [`IsChartCovered.pairRestrictBijective`](../../../PadicComparison/HodgeTate/Map.lean/37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`HasUniversalPoints.isCohomEquiv_incl_iff`](46-HasUniversalPoints.isCohomEquiv_incl_iff.md#frag-646458a3)
-- [`IdealFamily.isDetectedAtPoints_of_proper`](../../ProperBaseChange/Theorem.lean/32-IdealFamily.isDetectedAtPoints_of_proper.md#frag-bf682a54) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`isBijective_of_adj`](47-isBijective_of_adj.md#frag-36ea1212)
 - [`H.push_bijective_of_points`](../DenseSubfunctors.lean/16-H.push_bijective_of_points.md#frag-f33d059c) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`IdealFamily.isDetectedAtPoints_of_proper`](../../ProperBaseChange/Theorem.lean/32-IdealFamily.isDetectedAtPoints_of_proper.md#frag-bf682a54) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`isBijective_algToBaseChange`](../../SmoothBaseChange.lean/03-isBijective_algToBaseChange.md#frag-23cc4270) · `src/Lib/Cohomology/SmoothBaseChange.lean`
+- [`IsChartCovered.pairRestrictBijective`](../../../PadicComparison/HodgeTate/Map.lean/37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`TimesBNat.isLine_fst`](../../../PadicComparison/ToricTower.lean/03-TimesBNat.isLine_fst.md#frag-01f8b5ab) · `src/Lib/PadicComparison/ToricTower.lean`
 <!-- /frag:links -->
 
 <a id="frag-11ddb013"></a>

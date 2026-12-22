@@ -39,19 +39,19 @@ content_hash: 008efff45db2
 - [`degreeTrunc`](06-degreeTrunc.md#frag-b4335ecd)
 
 **Used by:**
-- [`lerayHirsch.longExact_hom`](12-lerayHirsch.longExact_hom.md#frag-3138d666)
 - [`isLerayHirschBasis_iff_allBijective_truncMap`](09-isLerayHirschBasis_iff_allBijective_truncMap.md#frag-4671c19a)
 - [`truncMap.exact_of_exact`](10-truncMap.exact_of_exact.md#frag-55a1eb02)
-- [`isFiniteLerayHirsch_of_shortExact`](../../PadicComparison/Duality/LineIntegration.lean/26-isFiniteLerayHirsch_of_shortExact.md#frag-7d7c7878) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`truncMap.longExact`](11-truncMap.longExact.md#frag-cc3951d2)
+- [`lerayHirsch.longExact_hom`](12-lerayHirsch.longExact_hom.md#frag-3138d666)
 - [`lerayHirsch.devissage`](13-lerayHirsch.devissage.md#frag-daaf92e6)
+- [`isFiniteLerayHirsch_of_shortExact`](../../PadicComparison/Duality/LineIntegration.lean/26-isFiniteLerayHirsch_of_shortExact.md#frag-7d7c7878) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-9a798202"></a>
 ## 1 · `truncMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=06ddd0eab4c9 noted=06ddd0eab4c9 -->

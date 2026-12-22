@@ -48,7 +48,7 @@ content_hash: 15ecf3524bae
 ## 1 · `stalk_eq_zero_of_dense` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=888246b5fce8 noted=888246b5fce8 -->

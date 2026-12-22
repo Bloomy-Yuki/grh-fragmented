@@ -52,31 +52,31 @@ content_hash: 3c0217b0869f
 - [`exists_isCommonBound`](26-exists_isCommonBound.md#frag-d4d05fc5)
 
 **Used by:**
-- [`exists_gauge_of_formMajorant_ne_zero`](../FiniteDepth.lean/11-exists_gauge_of_formMajorant_ne_zero.md#frag-00e5d48e) · `src/New/Spanning/Frames/FiniteDepth.lean`
-- [`exists_gauge_isHead`](../TopCorrelation.lean/20-exists_gauge_isHead.md#frag-06a01575) · `src/New/Spanning/Frames/TopCorrelation.lean`
-- [`exists_unit_formIntegrandL1Norm_sq_le`](../FiniteShells.lean/13-exists_unit_formIntegrandL1Norm_sq_le.md#frag-0f3622f1) · `src/New/Spanning/Frames/FiniteShells.lean`
-- [`prod_mem_of_formMajorant_ne_zero`](../FiniteDepth.lean/08-prod_mem_of_formMajorant_ne_zero.md#frag-1390bb0e) · `src/New/Spanning/Frames/FiniteDepth.lean`
-- [`lintegral_shells_le`](../FiniteShells.lean/10-lintegral_shells_le.md#frag-2aa90e6f) · `src/New/Spanning/Frames/FiniteShells.lean`
-- [`exists_gauge_idealShell_subset`](../FiniteShells.lean/06-exists_gauge_idealShell_subset.md#frag-2bfb17f2) · `src/New/Spanning/Frames/FiniteShells.lean`
-- [`exists_volume_stableProducts_le`](../FiniteDepth.lean/14-exists_volume_stableProducts_le.md#frag-36fc64df) · `src/New/Spanning/Frames/FiniteDepth.lean`
-- [`hasDeepVector_of_notMem_congruenceSubgroup`](../FiniteShells.lean/20-hasDeepVector_of_notMem_congruenceSubgroup.md#frag-37a03cb9) · `src/New/Spanning/Frames/FiniteShells.lean`
-- [`enorm_floorForm_le`](../FiniteShells.lean/16-enorm_floorForm_le.md#frag-4af5f00d) · `src/New/Spanning/Frames/FiniteShells.lean`
-- [`leadingMinor_mem_of_isNear`](28-leadingMinor_mem_of_isNear.md#frag-615a4962)
 - [`leadingMinor_mem_of_besselOrbitalIntegral_ne_zero`](../BesselVector.lean/24-leadingMinor_mem_of_besselOrbitalIntegral_ne_zero.md#frag-a3c92c42) · `src/New/Spanning/Frames/BesselVector.lean`
-- [`lintegral_formMajorant_ne_top`](../FiniteShells.lean/11-lintegral_formMajorant_ne_top.md#frag-add7d8a3) · `src/New/Spanning/Frames/FiniteShells.lean`
-- [`exists_mul_heisenbergElem_mem_unitaryLevel_iff`](29-exists_mul_heisenbergElem_mem_unitaryLevel_iff.md#frag-c9ba464b)
-- [`isShell_dyadicShell`](../FiniteShells.lean/09-isShell_dyadicShell.md#frag-db5c1fa5) · `src/New/Spanning/Frames/FiniteShells.lean`
-- [`massIntegral_le_main_add_error`](../FiniteShells.lean/23-massIntegral_le_main_add_error.md#frag-dd80d92f) · `src/New/Spanning/Frames/FiniteShells.lean`
-- [`groupMeasure_boxSet_le`](33-groupMeasure_boxSet_le.md#frag-e5f48a67)
-- [`setLIntegral_compl_congruenceSubgroup_le_pow`](../FiniteShells.lean/21-setLIntegral_compl_congruenceSubgroup_le_pow.md#frag-ef2487f0) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`prod_mem_of_formMajorant_ne_zero`](../FiniteDepth.lean/08-prod_mem_of_formMajorant_ne_zero.md#frag-1390bb0e) · `src/New/Spanning/Frames/FiniteDepth.lean`
+- [`exists_gauge_of_formMajorant_ne_zero`](../FiniteDepth.lean/11-exists_gauge_of_formMajorant_ne_zero.md#frag-00e5d48e) · `src/New/Spanning/Frames/FiniteDepth.lean`
+- [`exists_volume_stableProducts_le`](../FiniteDepth.lean/14-exists_volume_stableProducts_le.md#frag-36fc64df) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`hasDeepVector_of_mem_idealShell`](../FiniteShells.lean/05-hasDeepVector_of_mem_idealShell.md#frag-fbe49bcd) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`exists_gauge_idealShell_subset`](../FiniteShells.lean/06-exists_gauge_idealShell_subset.md#frag-2bfb17f2) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`isShell_dyadicShell`](../FiniteShells.lean/09-isShell_dyadicShell.md#frag-db5c1fa5) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`lintegral_shells_le`](../FiniteShells.lean/10-lintegral_shells_le.md#frag-2aa90e6f) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`lintegral_formMajorant_ne_top`](../FiniteShells.lean/11-lintegral_formMajorant_ne_top.md#frag-add7d8a3) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`exists_unit_formIntegrandL1Norm_sq_le`](../FiniteShells.lean/13-exists_unit_formIntegrandL1Norm_sq_le.md#frag-c57eac45) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`enorm_floorForm_le`](../FiniteShells.lean/16-enorm_floorForm_le.md#frag-4af5f00d) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`hasDeepVector_of_notMem_congruenceSubgroup`](../FiniteShells.lean/20-hasDeepVector_of_notMem_congruenceSubgroup.md#frag-37a03cb9) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`setLIntegral_compl_congruenceSubgroup_le_pow`](../FiniteShells.lean/21-setLIntegral_compl_congruenceSubgroup_le_pow.md#frag-ef2487f0) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`massIntegral_le_main_add_error`](../FiniteShells.lean/23-massIntegral_le_main_add_error.md#frag-dd80d92f) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`leadingMinor_mem_of_isNear`](28-leadingMinor_mem_of_isNear.md#frag-615a4962)
+- [`exists_mul_heisenbergElem_mem_unitaryLevel_iff`](29-exists_mul_heisenbergElem_mem_unitaryLevel_iff.md#frag-c9ba464b)
+- [`groupMeasure_boxSet_le`](33-groupMeasure_boxSet_le.md#frag-e5f48a67)
+- [`exists_gauge_isHead`](../TopCorrelation.lean/20-exists_gauge_isHead.md#frag-06a01575) · `src/New/Spanning/Frames/TopCorrelation.lean`
 <!-- /frag:links -->
 
 <a id="frag-ab3f11ea"></a>
 ## 1 · `gauge` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d8c410e64767 noted=d8c410e64767 -->

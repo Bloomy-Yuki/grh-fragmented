@@ -52,7 +52,7 @@ content_hash: 007f6a4d2244
 ## 1 · `greenTau_eq_zero_of_dim_ne` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bd11c986c3f0 noted=bd11c986c3f0 -->

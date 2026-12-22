@@ -39,23 +39,23 @@ content_hash: a7fd1d16bf5b
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`vacuumSum_eq_L_div_eulerProd`](34-vacuumSum_eq_L_div_eulerProd.md#frag-16fb3e42)
-- [`placeSign_factor_mul`](28-placeSign_factor_mul.md#frag-2aae9c08)
-- [`vacuumSum_pair`](33-vacuumSum_pair.md#frag-4873999c)
-- [`New.Data.exists_log_norm_inner_trivialLift_eq`](../../../../New/OneLift/HeckeValues/AlgebraicPartSize.lean/09-New.Data.exists_log_norm_inner_trivialLift_eq.md#frag-517426db) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
-- [`exists_hasSum_vacuumCoeff_at_place`](32-exists_hasSum_vacuumCoeff_at_place.md#frag-6b965ab1)
-- [`LValueData.inner_trivialLift_self_eq_L`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/25-LValueData.inner_trivialLift_self_eq_L.md#frag-8e056643) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`LValueData.eulerProd_indicator_placeSign`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/24-LValueData.eulerProd_indicator_placeSign.md#frag-9133d536) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`exists_norm_sq_trivialLift_eq_mul_L`](../../../../New/OneLift/HeckeValues/TwistedRatio.lean/02-exists_norm_sq_trivialLift_eq_mul_L.md#frag-afcac1bd) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
-- [`eulerProd_placeSign_ne_zero`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/23-eulerProd_placeSign_ne_zero.md#frag-c0ffbbc9) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`norm_placeSign_le`](27-norm_placeSign_le.md#frag-dc55d2a4)
+- [`placeSign_factor_mul`](28-placeSign_factor_mul.md#frag-2aae9c08)
+- [`exists_hasSum_vacuumCoeff_at_place`](32-exists_hasSum_vacuumCoeff_at_place.md#frag-7c86a75f)
+- [`vacuumSum_pair`](33-vacuumSum_pair.md#frag-4873999c)
+- [`vacuumSum_eq_L_div_eulerProd`](34-vacuumSum_eq_L_div_eulerProd.md#frag-16fb3e42)
+- [`New.Data.exists_log_norm_inner_trivialLift_eq`](../../../../New/OneLift/HeckeValues/AlgebraicPartSize.lean/09-New.Data.exists_log_norm_inner_trivialLift_eq.md#frag-517426db) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`eulerProd_placeSign_ne_zero`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/23-eulerProd_placeSign_ne_zero.md#frag-c0ffbbc9) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`LValueData.eulerProd_indicator_placeSign`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/24-LValueData.eulerProd_indicator_placeSign.md#frag-ac231248) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`LValueData.inner_trivialLift_self_eq_L`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/25-LValueData.inner_trivialLift_self_eq_L.md#frag-8e056643) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`exists_norm_sq_trivialLift_eq_mul_L`](../../../../New/OneLift/HeckeValues/TwistedRatio.lean/02-exists_norm_sq_trivialLift_eq_mul_L.md#frag-afcac1bd) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 <!-- /frag:links -->
 
 <a id="frag-112f59b6"></a>
 ## 1 · `placeSign` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=507081820dee noted=507081820dee -->

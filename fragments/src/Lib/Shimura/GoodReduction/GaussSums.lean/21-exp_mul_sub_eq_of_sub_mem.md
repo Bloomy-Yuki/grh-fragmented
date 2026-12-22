@@ -50,7 +50,7 @@ content_hash: 6adb583b3c7d
 ## 1 · `exp_mul_sub_eq_of_sub_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=daf381c8d7bb noted=daf381c8d7bb -->

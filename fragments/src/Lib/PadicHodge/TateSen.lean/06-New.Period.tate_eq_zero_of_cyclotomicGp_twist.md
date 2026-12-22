@@ -46,11 +46,11 @@ content_hash: c84118ffeadc
 - [`New.Period.eq_zero_of_smul_eq_cyclotomicGp_zpow_smul`](05-New.Period.eq_zero_of_smul_eq_cyclotomicGp_zpow_smul.md#frag-9f8d08b2)
 
 **Used by:**
-- [`BdR.exists_sub_mem_of_smul_sub_mem`](17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-5f361128)
+- [`jump_extensionRep_le`](../BlochKato.lean/09-jump_extensionRep_le.md#frag-d9583bc6) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`hodgeTateMaps.mem_span_same_weight`](../Crystalline/HodgeTateForms.lean/06-hodgeTateMaps.mem_span_same_weight.md#frag-a59a30bb) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
 - [`New.Period.le_of_hodgeTate_stable`](08-New.Period.le_of_hodgeTate_stable.md#frag-a63cac2b)
+- [`BdR.exists_sub_mem_of_smul_sub_mem`](17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-5f361128)
 - [`IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zero`](../../Shimura/Eigenspace.lean/06-IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zer.md#frag-b021cbed) · `src/Lib/Shimura/Eigenspace.lean`
-- [`jump_extensionRep_le`](../BlochKato.lean/09-jump_extensionRep_le.md#frag-d9583bc6) · `src/Lib/PadicHodge/BlochKato.lean`
 <!-- /frag:links -->
 
 <a id="frag-22ad30b0"></a>

@@ -35,7 +35,8 @@ content_hash: b1a1c911572c
 <!-- frag:links -->
 **Source:** [`src/Lib/LocalGL/SphericalChainLemma.lean` L220–250](../../../../../src/Lib/LocalGL/SphericalChainLemma.lean#L220-L250) · **File overview:** [SphericalChainLemma.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`IsSmoothRep`](../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
 - [`New.Patching.chain_lemma_of_adjoint`](16-New.Patching.chain_lemma_of_adjoint.md#frag-a078117d)
@@ -62,7 +63,7 @@ lemma New.Patching.aeval_cofactor_eq_zero {U : End ℂ ρ} {y : ρ} {P : ℂ[X]}
     (hP : P = (∏ i ∈ range k, (C d * X - C (q ^ i))) * R) :
     aeval U R y = 0 := by
 ```
-<sub>`frag:d8c7ace5` · L220–230</sub>
+<sub>`frag:d8c7ace5` · L220–230 · uses [`IsSmoothRep`](../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -53,7 +53,7 @@ content_hash: aa93c3e72d46
 ## 1 · `filling_reduction_surjective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8a1d85a2d5fd noted=8a1d85a2d5fd -->

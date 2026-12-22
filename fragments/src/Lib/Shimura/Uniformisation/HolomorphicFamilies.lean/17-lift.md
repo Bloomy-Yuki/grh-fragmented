@@ -43,8 +43,8 @@ content_hash: d86be49df9a1
 - [`of_jointly_mono`](16-of_jointly_mono.md#frag-133fd0d2)
 
 **Used by:**
-- [`LineBundle.IsProjEmbedding.nonempty_uniformisation`](../LieExponential.lean/23-LineBundle.IsProjEmbedding.nonempty_uniformisation.md#frag-b780fd56) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 - [`isTopologicalAddGroup_complexPoint`](../LieExponential.lean/21-isTopologicalAddGroup_complexPoint.md#frag-cb1a98ac) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
+- [`LineBundle.IsProjEmbedding.nonempty_uniformisation`](../LieExponential.lean/23-LineBundle.IsProjEmbedding.nonempty_uniformisation.md#frag-b780fd56) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 <!-- /frag:links -->
 
 <a id="frag-e6f4a272"></a>

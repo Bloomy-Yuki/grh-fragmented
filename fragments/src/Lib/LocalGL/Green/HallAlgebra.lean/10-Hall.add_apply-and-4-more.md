@@ -45,8 +45,8 @@ content_hash: e51ad0f88661
 - [`SimClass.dim`](04-StableSubspace-and-3-more.md#frag-8c83ee64)
 
 **Used by:**
-- [`evalGL_moebius_add_one_sub_constOne_pow_mul`](../../Shintani/CosetDescent.lean/06-evalGL_moebius_add_one_sub_constOne_pow_mul.md#frag-28639939) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`skew_mul`](41-skew_mul.md#frag-39f3a5be)
+- [`evalGL_moebius_add_one_sub_constOne_pow_mul`](../../Shintani/CosetDescent.lean/06-evalGL_moebius_add_one_sub_constOne_pow_mul.md#frag-28639939) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`exists_lift_brauerLift`](../../Shintani/CosetDescent.lean/27-exists_lift_brauerLift.md#frag-9a4475e8) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`hyperplaneSum_mul_labelIdem`](../LabelCharacters.lean/17-hyperplaneSum_mul_labelIdem.md#frag-3491f50f) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`rankInner_greenTau`](../TauFunctions.lean/26-rankInner_greenTau.md#frag-317d3907) · `src/Lib/LocalGL/Green/TauFunctions.lean`

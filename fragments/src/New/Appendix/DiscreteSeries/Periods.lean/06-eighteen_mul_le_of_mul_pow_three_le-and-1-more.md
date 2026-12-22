@@ -45,8 +45,8 @@ content_hash: 18397f10c13f
 - [`dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add`](18-IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add.md#frag-348b2541)
 - [`IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add_mul_pow`](17-IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add_mul_p.md#frag-932c417b)
+- [`IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add`](18-IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add.md#frag-348b2541)
 - [`IsLaplaceDatum.norm_laplaceIntegrand_le_of_far`](07-IsLaplaceDatum.norm_laplaceIntegrand_le_of_far.md#frag-098be075)
 - [`IsLaplaceDatum.one_div_four_le_norm_laplaceIntegrand`](12-IsLaplaceDatum.one_div_four_le_norm_laplaceIntegrand.md#frag-457b6920)
 - [`IsLaplaceDatum.norm_laplaceIntegrand_le_pow`](15-IsLaplaceDatum.norm_laplaceIntegrand_le_pow.md#frag-6972d8ac)

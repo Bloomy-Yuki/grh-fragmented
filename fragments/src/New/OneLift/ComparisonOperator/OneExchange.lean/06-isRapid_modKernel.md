@@ -50,8 +50,8 @@ content_hash: 3d97c0baa3f2
 - [`fockMoment_polyVector_ne_top`](../../../../Lib/Weil/Fock/WeightedNorms.lean/07-fockMoment_polyVector_ne_top.md#frag-5f33e898) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 
 **Used by:**
-- [`integrable_and_mul_stdClassSum_eq_integral_mul`](09-integrable_and_mul_stdClassSum_eq_integral_mul.md#frag-9039cdce)
 - [`exists_linearMap_eq_integral_modKernel`](../../../Determinant/Exchange/ExplicitMatching.lean/20-exists_linearMap_eq_integral_modKernel.md#frag-c1fa40b6) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`integrable_and_mul_stdClassSum_eq_integral_mul`](09-integrable_and_mul_stdClassSum_eq_integral_mul.md#frag-9039cdce)
 - [`carrierForm_mem_rapidOfLevel_and_isAdelicHol`](../ThreeExchanges.lean/09-carrierForm_mem_rapidOfLevel_and_isAdelicHol.md#frag-ef516697) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
@@ -59,7 +59,7 @@ content_hash: 3d97c0baa3f2
 ## 1 · `isRapid_modKernel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0460e8e91a23 noted=0460e8e91a23 -->

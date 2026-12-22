@@ -35,7 +35,7 @@
 | 23 | [`instance : NeZero (p ^ f - 1)`](23-instance-NeZero-p-f-1.md) | instance | 566–566 | — | — | ⬜ | *not described yet* |
 | 24 | [`not_dvd_pow_sub_one`](24-not_dvd_pow_sub_one.md) | lemma | 569–572 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [KummerCyclicClasses.lean](../../GaloisCohomology/KummerCyclicClasses.lean/README.md) · [Basic.lean](../../../PadicHodge/Crystalline/Basic.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`](../../GaloisCohomology/KummerCyclicClasses.lean/README.md) · [`src/Lib/PadicHodge/Crystalline/Basic.lean`](../../../PadicHodge/Crystalline/Basic.lean/README.md)
 
-**Used by files:** [ArtinMap.lean](../../Local/ArtinMap.lean/README.md) · [TateSen.lean](../../../PadicHodge/TateSen.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/Local/ArtinMap.lean`](../../Local/ArtinMap.lean/README.md) · [`src/Lib/PadicHodge/TateSen.lean`](../../../PadicHodge/TateSen.lean/README.md)
 <!-- /frag:index -->

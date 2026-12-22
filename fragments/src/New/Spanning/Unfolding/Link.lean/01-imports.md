@@ -38,15 +38,15 @@ content_hash: 53861139b33e
 **Depends on:**
 - [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/DiscreteSeries/Bruhat/BigCell.lean`](../../../../Lib/DiscreteSeries/Bruhat/BigCell.lean/README.md)
+- [`src/New/Spanning/Unfolding/Terms.lean`](../Terms.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-5116f867"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d4d4f1a498a4 noted=d4d4f1a498a4 -->
@@ -58,10 +58,7 @@ import New.Spanning.Unfolding.Terms
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-31279845"></a>

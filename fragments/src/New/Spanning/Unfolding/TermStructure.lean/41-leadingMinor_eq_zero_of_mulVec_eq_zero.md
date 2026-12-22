@@ -50,7 +50,7 @@ content_hash: cb45157c171c
 ## 1 · `leadingMinor_eq_zero_of_mulVec_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8af640e6845e noted=8af640e6845e -->

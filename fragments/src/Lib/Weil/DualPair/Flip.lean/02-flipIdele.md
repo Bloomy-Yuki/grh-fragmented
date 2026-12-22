@@ -41,17 +41,17 @@ content_hash: b30228f89a19
 
 **Used by:**
 - [`flipCoords`](03-flipCoords.md#frag-1f5c93d0)
-- [`flipScale`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/03-flipScale.md#frag-250e7f7f) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`Seesaw.flipSpace`](06-Seesaw.flipSpace.md#frag-332ade32)
 - [`flipCoords_apply`](04-flipCoords_apply.md#frag-5b25a394)
+- [`Seesaw.flipSpace`](06-Seesaw.flipSpace.md#frag-332ade32)
 - [`Modulus.exists_modKernel_flip`](18-Modulus.exists_modKernel_flip.md#frag-65f826fb)
+- [`flipScale`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/03-flipScale.md#frag-250e7f7f) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 <!-- /frag:links -->
 
 <a id="frag-7524cb63"></a>
 ## 1 · `flipIdele` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b6060e2d8916 noted=b6060e2d8916 -->

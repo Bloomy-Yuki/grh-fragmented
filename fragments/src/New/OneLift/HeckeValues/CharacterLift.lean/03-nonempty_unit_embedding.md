@@ -46,7 +46,7 @@ content_hash: eae063942b05
 ## 1 · `nonempty_unit_embedding` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=63dc07705524 noted=63dc07705524 -->

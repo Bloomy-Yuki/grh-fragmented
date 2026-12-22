@@ -35,16 +35,15 @@ content_hash: e535543a087b
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/QuotientMeasure/Basic.lean` L2–55](../../../../../../src/Lib/Adelic/QuotientMeasure/Basic.lean#L2-L55) · **File overview:** [Basic.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Measure/IdempotentKernel.lean`](../../../General/Measure/IdempotentKernel.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-ebc4bd5e"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7214cbb77cb7 noted=7214cbb77cb7 -->
@@ -55,10 +54,7 @@ import Lib.General.Measure.IdempotentKernel
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-ce495cb0"></a>

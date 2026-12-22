@@ -18,7 +18,7 @@
 | 6 | [`New.Selmer.comesFromClass_of_mem_ribetCocycles`](06-New.Selmer.comesFromClass_of_mem_ribetCocycles.md) | lemma | 191–241 | — | — | ⬜ | *not described yet* |
 | 7 | [`New.Selmer.relLength_ribetCocycles_le`](07-New.Selmer.relLength_ribetCocycles_le.md) | lemma | 244–284 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CrystallineCocycles.lean](../CrystallineCocycles.lean/README.md)
+**Uses files:** [`src/New/Congruences/LocalLoss/CrystallineCocycles.lean`](../CrystallineCocycles.lean/README.md)
 
-**Used by files:** [TraceRelations.lean](../../FirstOrder/TraceRelations.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/TraceRelations.lean`](../../FirstOrder/TraceRelations.lean/README.md)
 <!-- /frag:index -->

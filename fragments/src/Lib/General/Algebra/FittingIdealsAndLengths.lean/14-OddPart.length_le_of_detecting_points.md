@@ -41,8 +41,8 @@ content_hash: a0da0181752e
 - [`length_ker_le_addVal_det`](13-length_ker_le_addVal_det.md#frag-1683cf00)
 
 **Used by:**
-- [`New.OddPart.length_shaOdd_le_addVal_pow`](../../../Cyclotomic/OddSha.lean/16-New.OddPart.length_shaOdd_le_addVal_pow.md#frag-2bc6ce6f) · `src/Lib/Cyclotomic/OddSha.lean`
 - [`New.length_shaOdd_zero_le_addVal_classNumber`](../../../Cyclotomic/OddSha.lean/10-New.length_shaOdd_zero_le_addVal_classNumber.md#frag-b039c7d5) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`New.OddPart.length_shaOdd_le_addVal_pow`](../../../Cyclotomic/OddSha.lean/16-New.OddPart.length_shaOdd_le_addVal_pow.md#frag-2bc6ce6f) · `src/Lib/Cyclotomic/OddSha.lean`
 <!-- /frag:links -->
 
 <a id="frag-e4537776"></a>

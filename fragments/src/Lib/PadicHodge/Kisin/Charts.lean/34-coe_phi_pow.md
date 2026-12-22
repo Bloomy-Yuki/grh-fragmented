@@ -42,9 +42,9 @@ content_hash: a3d27525af1e
 - [`coe_phi_apply`](33-coe_phi_apply.md#frag-938efd02)
 
 **Used by:**
-- [`valueFieldPoints_frobKisinAinf_eq_span`](../FrameTheorem.lean/36-valueFieldPoints_frobKisinAinf_eq_span.md#frag-10b34125) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`frobE_dvd_iff`](44-frobE_dvd_iff.md#frag-7753b4dd)
 - [`phi_pow_z`](35-phi_pow_z-and-1-more.md#frag-8aae39ec)
+- [`frobE_dvd_iff`](44-frobE_dvd_iff.md#frag-7753b4dd)
+- [`valueFieldPoints_frobKisinAinf_eq_span`](../FrameTheorem.lean/36-valueFieldPoints_frobKisinAinf_eq_span.md#frag-10b34125) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`associated_teichmuller_pow_p_pow_sub_one`](../PeriodMatrixBasis.lean/07-associated_teichmuller_pow_p_pow_sub_one.md#frag-eec67341) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`frobEnd_pow_ainfToBPlus`](../../RadiusLemma.lean/07-frobEnd_pow_ainfToBPlus-and-1-more.md#frag-f87d6655) · `src/Lib/PadicHodge/RadiusLemma.lean`
 <!-- /frag:links -->
@@ -53,7 +53,7 @@ content_hash: a3d27525af1e
 ## 1 · `coe_phi_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=67da2c8191b5 noted=67da2c8191b5 -->

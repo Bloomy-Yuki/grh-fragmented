@@ -51,7 +51,7 @@ content_hash: dfafb25bda0e
 ## 1 · `stringMapFin_stringPower` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cd967419218b noted=cd967419218b -->

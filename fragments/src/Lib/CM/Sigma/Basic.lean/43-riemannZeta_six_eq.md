@@ -45,7 +45,7 @@ content_hash: 2642d85771f6
 ## 1 · `riemannZeta_six_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f8c4fbfc3fb0 noted=f8c4fbfc3fb0 -->

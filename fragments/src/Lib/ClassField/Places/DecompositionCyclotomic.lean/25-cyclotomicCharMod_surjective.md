@@ -49,7 +49,7 @@ content_hash: a52dc8fc2144
 ## 1 · `cyclotomicCharMod_surjective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=644124471486 noted=644124471486 -->

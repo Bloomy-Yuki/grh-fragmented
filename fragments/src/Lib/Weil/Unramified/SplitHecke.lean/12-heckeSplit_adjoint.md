@@ -49,8 +49,8 @@ content_hash: 949bdb35038c
 - [`heckeSplit_star`](09-heckeSplit_star.md#frag-19f8a56a)
 
 **Used by:**
-- [`heckePolyOp_adjoint`](21-HasHeckePolynomial.smul-and-2-more.md#frag-1463e42c)
 - [`IsUnitary.le_span_joint_eigenvectors`](17-IsUnitary.le_span_joint_eigenvectors.md#frag-4e2976ab)
+- [`heckePolyOp_adjoint`](21-HasHeckePolynomial.smul-and-2-more.md#frag-1463e42c)
 <!-- /frag:links -->
 
 <a id="frag-d03c7425"></a>

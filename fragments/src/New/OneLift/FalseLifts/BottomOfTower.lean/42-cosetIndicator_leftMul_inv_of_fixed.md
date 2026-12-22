@@ -53,7 +53,7 @@ content_hash: 155559dc1b0a
 ## 1 · `cosetIndicator_leftMul_inv_of_fixed` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f03e700287cc noted=f03e700287cc -->

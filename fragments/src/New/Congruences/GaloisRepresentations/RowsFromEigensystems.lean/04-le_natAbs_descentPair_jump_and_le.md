@@ -48,8 +48,8 @@ content_hash: 6769df251ff7
 - [`liftWeight_eq`](../../../Reduction/Data/Magnitudes.lean/05-cast_a-and-9-more.md#frag-7abb7ccf) · `src/New/Reduction/Data/Magnitudes.lean`
 
 **Used by:**
-- [`isMainSummandWeights_descentPair`](06-isMainSummandWeights_descentPair.md#frag-cded956c)
 - [`countP_low_weights_descentPair`](05-countP_low_weights_descentPair.md#frag-efa5f3c5)
+- [`isMainSummandWeights_descentPair`](06-isMainSummandWeights_descentPair.md#frag-cded956c)
 <!-- /frag:links -->
 
 <a id="frag-eb0b6f48"></a>

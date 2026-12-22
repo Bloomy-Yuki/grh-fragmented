@@ -42,11 +42,11 @@ content_hash: c80b8b1c2531
 - [`le_and_le`](../GridPaths.lean/04-column_self-and-2-more.md#frag-9c0d42f5) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
 
 **Used by:**
-- [`exists_transfersPeriods_off_diagonal`](../Turns.lean/36-exists_transfersPeriods_off_diagonal.md#frag-1d587efe) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`isTurn_diagonalCorner`](../DiagonalTurns.lean/23-isTurn_diagonalCorner.md#frag-30d51c71) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`formRep_formMap_column_tupleAction`](../GridFirstColumns.lean/10-formRep_formMap_column_tupleAction.md#frag-4dedebb1) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`disjoint_edges_column`](../GridFirstColumns.lean/03-disjoint_edges_column.md#frag-9cf9d905) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`formRep_formMap_column_tupleAction`](../GridFirstColumns.lean/10-formRep_formMap_column_tupleAction.md#frag-4dedebb1) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`card_tuplesOn_edges_le`](45-card_tuplesOn_edges_le.md#frag-a46e3c3c)
+- [`exists_transfersPeriods_off_diagonal`](../Turns.lean/36-exists_transfersPeriods_off_diagonal.md#frag-1d587efe) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 <!-- /frag:links -->
 
 <a id="frag-1ed29603"></a>

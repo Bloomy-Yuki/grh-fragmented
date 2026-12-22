@@ -51,7 +51,7 @@ content_hash: 603c04619d14
 ## 1 · `instance : tilt.Full` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=95489be0dd45 noted=95489be0dd45 -->

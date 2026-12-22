@@ -48,7 +48,7 @@ content_hash: 9083320c126f
 ## 1 · `dividedPowerCoeff_eq_prod_multinomial` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b736b073af43 noted=b736b073af43 -->

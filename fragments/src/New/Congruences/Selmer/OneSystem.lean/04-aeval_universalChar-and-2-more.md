@@ -43,12 +43,12 @@ content_hash: 08a3a7b43447
 - [`pointChar`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-d0740b0a) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 
 **Used by:**
+- [`coe_twistRep_pointChar`](../Line.lean/10-coe_twistRep_pointChar.md#frag-94f36259) · `src/New/Congruences/Selmer/Line.lean`
+- [`pointTwist_smul_eq_self`](20-pointTwist_smul_eq_self.md#frag-6afb0bdd)
+- [`eval_single_groupRingEval_universalChar`](../StickelbergerLine.lean/15-eval_single_groupRingEval_universalChar.md#frag-c7ab94a7) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`dvd_eval_universalChar_sub_one`](../Untied.lean/16-dvd_eval_universalChar_sub_one.md#frag-1b79ac71) · `src/New/Congruences/Selmer/Untied.lean`
 - [`exists_monoidHom_smul_eq_pointTwist_smul`](../Untied.lean/17-exists_monoidHom_smul_eq_pointTwist_smul.md#frag-22e6f719) · `src/New/Congruences/Selmer/Untied.lean`
 - [`IsTiedPrimes.frob_sub_one_smul_eq`](../Untied.lean/19-IsTiedPrimes.frob_sub_one_smul_eq.md#frag-2dc06e59) · `src/New/Congruences/Selmer/Untied.lean`
-- [`pointTwist_smul_eq_self`](20-pointTwist_smul_eq_self.md#frag-6afb0bdd)
-- [`coe_twistRep_pointChar`](../Line.lean/10-coe_twistRep_pointChar.md#frag-94f36259) · `src/New/Congruences/Selmer/Line.lean`
-- [`eval_single_groupRingEval_universalChar`](../StickelbergerLine.lean/15-eval_single_groupRingEval_universalChar.md#frag-c7ab94a7) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 <!-- /frag:links -->
 
 <a id="frag-b931b4b3"></a>

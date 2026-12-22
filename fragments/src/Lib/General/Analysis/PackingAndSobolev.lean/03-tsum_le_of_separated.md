@@ -40,9 +40,9 @@ content_hash: c9f033262fdb
 - [`New.DiscreteSeries.integral_rpow_neg_le_of_measure_le`](../../Measure/IntegralOperators.lean/08-New.DiscreteSeries.integral_rpow_neg_le_of_measure_le.md#frag-9f945ffc) · `src/Lib/General/Measure/IntegralOperators.lean`
 
 **Used by:**
-- [`New.Parameters.norm_omega_vac_le`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/14-New.Parameters.norm_omega_vac_le.md#frag-0c8ae358) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`tsum_inv_pow_le_of_separated`](04-tsum_inv_pow_le_of_separated.md#frag-ae91b865)
 - [`sum_weight_corner_le`](../../../../New/Spanning/MainTerm/Frequencies.lean/13-sum_weight_corner_le.md#frag-dae81ee5) · `src/New/Spanning/MainTerm/Frequencies.lean`
+- [`New.Parameters.norm_omega_vac_le`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/14-New.Parameters.norm_omega_vac_le.md#frag-0c8ae358) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-dd2d01ec"></a>

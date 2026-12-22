@@ -43,35 +43,35 @@ content_hash: 92af47790335
 - [`reduction_surjective`](08-reduction_surjective.md#frag-8940ba93)
 
 **Used by:**
-- [`exists_embedGL_scalar_eq_scalarFin`](../Columns.lean/13-exists_embedGL_scalar_eq_scalarFin.md#frag-023e819d) · `src/New/UpperBound/Objects/Columns.lean`
-- [`upOperator`](15-upOperator.md#frag-1ac6c8aa)
-- [`directDatum_mul_mul_of_mem_mirabolic`](33-directDatum_mul_mul_of_mem_mirabolic.md#frag-24da92d4)
-- [`mem_ramified_of_mem_ramifiedSourceForms`](../../Divisibility/SetupAtLevel.lean/11-mem_ramified_of_mem_ramifiedSourceForms.md#frag-2b1c5646) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`mirabolic`](16-mirabolic.md#frag-2e5ddc43)
-- [`exists_inclGL_eq_conj_diagNInv`](32-exists_inclGL_eq_conj_diagNInv.md#frag-471b5dbf)
-- [`map_mem_ramified`](37-map_mem_ramified.md#frag-4c12cfc6)
 - [`upOperator_mem_integralFormsAt`](../../Divisibility/ColengthAtLevel.lean/10-upOperator_mem_integralFormsAt.md#frag-4ec3d2e8) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`mem_ramified`](41-mem_ramified.md#frag-52771282)
-- [`LiftLaw`](23-LiftLaw.md#frag-5de22410)
-- [`liftFn_comp_mul`, `liftFn_inclGL`](19-liftFn_comp_mul-and-1-more.md#frag-61fa783e)
-- [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851)
-- [`apply_liftFn_eq_zero_of_smul_invariant`](42-apply_liftFn_eq_zero_of_smul_invariant.md#frag-7e58e926)
-- [`mem_mirabolic`](17-mem_mirabolic.md#frag-83c859d7)
-- [`scalar_commute_upOperator`](36-commute_upOperator-and-1-more.md#frag-852559e8)
-- [`detCharAt_inclGL`](../Columns.lean/18-detCharAt_inclGL.md#frag-90cf4065) · `src/New/UpperBound/Objects/Columns.lean`
-- [`mirrorDatum_mul_mul_of_mem_mirabolic`](34-mirrorDatum_mul_mul_of_mem_mirabolic.md#frag-9addf44d)
+- [`mem_ramified_of_mem_ramifiedSourceForms`](../../Divisibility/SetupAtLevel.lean/11-mem_ramified_of_mem_ramifiedSourceForms.md#frag-2b1c5646) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`liftLaw_liftAtN`](../../Divisibility/ValuationAtLevel.lean/11-liftLaw_liftAtN.md#frag-9cc686a5) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`mem_integralAbove_of_inclGL_eq`](../Columns.lean/11-mem_integralAbove_of_inclGL_eq.md#frag-ab74ebdb) · `src/New/UpperBound/Objects/Columns.lean`
+- [`exists_embedGL_scalar_eq_scalarFin`](../Columns.lean/13-exists_embedGL_scalar_eq_scalarFin.md#frag-023e819d) · `src/New/UpperBound/Objects/Columns.lean`
+- [`detCharAt_inclGL`](../Columns.lean/18-detCharAt_inclGL.md#frag-90cf4065) · `src/New/UpperBound/Objects/Columns.lean`
+- [`upOperator`](15-upOperator.md#frag-1ac6c8aa)
+- [`mirabolic`](16-mirabolic.md#frag-2e5ddc43)
+- [`mem_mirabolic`](17-mem_mirabolic.md#frag-83c859d7)
+- [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851)
+- [`liftFn_comp_mul`, `liftFn_inclGL`](19-liftFn_comp_mul-and-1-more.md#frag-61fa783e)
+- [`LiftLaw`](23-LiftLaw.md#frag-5de22410)
+- [`exists_inclGL_eq`](30-exists_inclGL_eq.md#frag-d8497f56)
+- [`exists_inclGL_eq_conj_diagNInv`](32-exists_inclGL_eq_conj_diagNInv.md#frag-471b5dbf)
+- [`directDatum_mul_mul_of_mem_mirabolic`](33-directDatum_mul_mul_of_mem_mirabolic.md#frag-24da92d4)
+- [`mirrorDatum_mul_mul_of_mem_mirabolic`](34-mirrorDatum_mul_mul_of_mem_mirabolic.md#frag-9addf44d)
+- [`mirabolic_fix_upOperator`](35-mirabolic_fix_upOperator.md#frag-d2119160)
+- [`scalar_commute_upOperator`](36-commute_upOperator-and-1-more.md#frag-852559e8)
+- [`map_mem_ramified`](37-map_mem_ramified.md#frag-4c12cfc6)
+- [`mem_ramified`](41-mem_ramified.md#frag-52771282)
+- [`apply_liftFn_eq_zero_of_smul_invariant`](42-apply_liftFn_eq_zero_of_smul_invariant.md#frag-7e58e926)
 - [`inclGL_lastColDatum`](44-inclGL_lastColDatum.md#frag-b01ab4b2)
+- [`charDatum_inclGL`](45-charDatum_inclGL.md#frag-f0a23f22)
 - [`mirror_eq_upOperator_direct`](47-mirror_eq_upOperator_direct.md#frag-b415f5cf)
 - [`mirror_eq_direct_upOperator`](48-mirror_eq_direct_upOperator.md#frag-b4927e32)
-- [`mirabolic_fix_upOperator`](35-mirabolic_fix_upOperator.md#frag-d2119160)
-- [`exists_inclGL_eq`](30-exists_inclGL_eq.md#frag-d8497f56)
-- [`charDatum_inclGL`](45-charDatum_inclGL.md#frag-f0a23f22)
-- [`lastRowColGL_col_and_row`, `lastBasisVector_vecMul_lastRowColGL`, `lastRowColGL_smul_lastBasisVector`](14-lastRowColGL_col_and_row-and-2-more.md#frag-1ec0ab55)
-- [`reductionGL_liftGL`](10-reductionGL_liftGL.md#frag-1fd8780f)
-- [`directDatum_ne_zero_of_mem_mirabolic`](31-directDatum_ne_zero_of_mem_mirabolic.md#frag-370d992f)
 - [`atPlaces_conj_mem_mirabolic`](../../Divisibility/SetupAtLevel.lean/09-atPlaces_conj_mem_mirabolic.md#frag-55133b88) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`reductionGL_liftGL`](10-reductionGL_liftGL.md#frag-1fd8780f)
+- [`lastRowColGL_col_and_row`, `lastRowColGL_smul_lastBasisVector`, `lastBasisVector_vecMul_lastRowColGL`](14-lastRowColGL_col_and_row-and-2-more.md#frag-1ec0ab55)
+- [`directDatum_ne_zero_of_mem_mirabolic`](31-directDatum_ne_zero_of_mem_mirabolic.md#frag-370d992f)
 - [`lastRowColGL`](13-lastRowColGL.md#frag-94b15bfe)
 <!-- /frag:links -->
 

@@ -44,15 +44,15 @@ content_hash: 1eb938dce786
 - [`k_le_n`](06-n_zero-and-7-more.md#frag-8426ab28)
 
 **Used by:**
-- [`sum_paramX`](33-sum_paramX.md#frag-0526fb4e)
 - [`weightX_succ`](12-weightX_succ.md#frag-074bcdba)
+- [`sum_paramX`](33-sum_paramX.md#frag-0526fb4e)
 <!-- /frag:links -->
 
 <a id="frag-d2c45ffa"></a>
 ## 1 · `paramX_block` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=72ea168fd016 noted=72ea168fd016 -->

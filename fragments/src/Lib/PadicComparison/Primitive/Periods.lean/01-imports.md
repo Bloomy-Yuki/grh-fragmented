@@ -42,15 +42,15 @@ content_hash: 40b81455b0a6
 - [`asModules`, `tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`periodAlg`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-92b22a1b) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Cohomology/Etale/EllAdicCohomology.lean`](../../../Cohomology/Etale/EllAdicCohomology.lean/README.md)
+- [`src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`](../PeriodCoefficients.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-9764fdb1"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e4e653914cde noted=e4e653914cde -->
@@ -62,10 +62,7 @@ import Lib.PadicComparison.Primitive.PeriodCoefficients
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-1012db2e"></a>

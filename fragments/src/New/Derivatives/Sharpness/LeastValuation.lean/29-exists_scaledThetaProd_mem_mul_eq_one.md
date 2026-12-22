@@ -46,8 +46,8 @@ content_hash: db2e98feff29
 - [`constantCoeff_scaledThetaProd`](25-constantCoeff_scaledThetaProd.md#frag-babe4e1a)
 
 **Used by:**
-- [`leastValLE_of_unit_coefficients`](30-leastValLE_of_unit_coefficients.md#frag-b927e36c)
 - [`exists_prod_rescale_rescale_thetaProd_eq`](../Couplings.lean/26-exists_prod_rescale_rescale_thetaProd_eq.md#frag-db9ec1a5) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`leastValLE_of_unit_coefficients`](30-leastValLE_of_unit_coefficients.md#frag-b927e36c)
 <!-- /frag:links -->
 
 <a id="frag-133fce6f"></a>

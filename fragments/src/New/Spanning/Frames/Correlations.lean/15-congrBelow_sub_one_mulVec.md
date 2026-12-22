@@ -45,8 +45,8 @@ content_hash: 9bc8dd8e093f
 - [`_root_.New.mem_partialUnitriangularGroup_of_mem_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/20-partialUnitriangularGroup_inf_floorGroup_last-and-1-more.md#frag-0e36f5a0) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`exists_lift_of_mem_closeBelow`](../Depth.lean/23-exists_lift_of_mem_closeBelow.md#frag-2e0230bc) · `src/New/Spanning/Frames/Depth.lean`
 - [`Size.mem_vecsOfSize_and_mem_ofSize_of_heisenbergElem`](16-Size.mem_vecsOfSize_and_mem_ofSize_of_heisenbergElem.md#frag-cf1dfc5b)
+- [`exists_lift_of_mem_closeBelow`](../Depth.lean/23-exists_lift_of_mem_closeBelow.md#frag-2e0230bc) · `src/New/Spanning/Frames/Depth.lean`
 <!-- /frag:links -->
 
 <a id="frag-6982f767"></a>

@@ -39,16 +39,16 @@ content_hash: bda284afa7c2
 - [`torusEval`](02-torusEval.md#frag-4c4c6189)
 
 **Used by:**
-- [`torusEval_comp_perm`](18-torusEval_comp_perm.md#frag-1fadba7f)
-- [`denseRange_torusEval`](17-denseRange_torusEval.md#frag-a3aea26e)
 - [`eq_of_torusEval_eq`](16-eq_of_torusEval_eq.md#frag-c1820335)
+- [`denseRange_torusEval`](17-denseRange_torusEval.md#frag-a3aea26e)
+- [`torusEval_comp_perm`](18-torusEval_comp_perm.md#frag-1fadba7f)
 <!-- /frag:links -->
 
 <a id="frag-044eb571"></a>
 ## 1 · `torusEval_eq_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fccf0dd2fe9b noted=fccf0dd2fe9b -->

@@ -38,17 +38,17 @@ content_hash: b6131321c4e3
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`conjTranspose_skewSolution`](18-conjTranspose_skewSolution.md#frag-a09107ea)
+- [`skewSolution_mul`](19-skewSolution_mul.md#frag-98fb0b0f)
 - [`isIntMatrix_skewSolution`](20-isIntMatrix_skewSolution.md#frag-1497c0ee)
 - [`exists_mem_classUnipotent₀_frameImage_mul_eq`](30-exists_mem_classUnipotent0_frameImage_mul_eq.md#frag-2c300bfe)
-- [`skewSolution_mul`](19-skewSolution_mul.md#frag-98fb0b0f)
-- [`conjTranspose_skewSolution`](18-conjTranspose_skewSolution.md#frag-a09107ea)
 <!-- /frag:links -->
 
 <a id="frag-772224c7"></a>
 ## 1 · `skewSolution` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=85b3fae02ab8 noted=85b3fae02ab8 -->

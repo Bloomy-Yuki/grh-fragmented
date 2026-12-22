@@ -39,20 +39,20 @@ content_hash: 39a2785fcd07
 - [`relLength`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-dc015919) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 
 **Used by:**
+- [`exists_mul_prod_X_mem_fittingIdeal`](05-exists_mul_prod_X_mem_fittingIdeal.md#frag-f16c582d)
 - [`ribet_columns`](../RibetElement.lean/10-ribet_columns.md#frag-417810d7) · `src/New/Congruences/FirstOrder/RibetElement.lean`
 - [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-5d2610c4) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`nonempty_characterRows`](../RibetMatrices.lean/47-nonempty_characterRows.md#frag-5d6617f5) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 - [`exists_mem_fittingIdeal_character`](../RibetMatrices.lean/42-exists_mem_fittingIdeal_character.md#frag-b2194a0c) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
-- [`hasTriangleCost_of_isCharacterCocycle`](../TraceRelations.lean/23-hasTriangleCost_of_isCharacterCocycle.md#frag-c035f6ef) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`exists_mul_prod_X_mem_fittingIdeal`](05-exists_mul_prod_X_mem_fittingIdeal.md#frag-f16c582d)
+- [`nonempty_characterRows`](../RibetMatrices.lean/47-nonempty_characterRows.md#frag-5d6617f5) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 - [`hasTriangleCost_tateTwist`](../TateTwistCocycles.lean/06-hasTriangleCost_tateTwist.md#frag-fcbb6495) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
+- [`hasTriangleCost_of_isCharacterCocycle`](../TraceRelations.lean/23-hasTriangleCost_of_isCharacterCocycle.md#frag-c035f6ef) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 <!-- /frag:links -->
 
 <a id="frag-a6bd5312"></a>
 ## 1 · `HasTriangleCost` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a8d7fea5b7ba noted=a8d7fea5b7ba -->

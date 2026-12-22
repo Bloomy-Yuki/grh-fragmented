@@ -45,7 +45,7 @@ content_hash: 65e2c32e5bbc
 ## 1 · `HolomorphicAt.comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f4ec8b6199d5 noted=f4ec8b6199d5 -->

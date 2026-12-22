@@ -53,7 +53,7 @@ content_hash: 5229644e9ea7
 ## 1 · `theta_move` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=559de2e94140 noted=559de2e94140 -->

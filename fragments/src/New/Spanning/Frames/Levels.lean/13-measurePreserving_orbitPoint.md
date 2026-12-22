@@ -58,12 +58,12 @@ content_hash: 67fccc7591e0
 - [`card_subtype_succ_le_floorOf_eq`](../Lengths.lean/06-card_subtype_succ_le_floorOf_eq.md#frag-f74d55e4) · `src/New/Spanning/Frames/Lengths.lean`
 
 **Used by:**
+- [`measurePreserving_mulVec_orbitPoint`](14-measurePreserving_mulVec_orbitPoint.md#frag-cfb8b30a)
+- [`lintegral_floorMeasure_mul_right`](21-lintegral_floorMeasure_mul_right.md#frag-88f029c5)
 - [`floorMeasure_ne_zero`](26-floorMeasure_ne_zero.md#frag-0e2a4058)
 - [`floorMassLe_of_chart`](../QuadricPlancherel.lean/02-floorMassLe_of_chart.md#frag-14746e1e) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [`PlaceData.lintegral_floorQuadricMeasure_eq`](../QuadricVolumes.lean/14-PlaceData.lintegral_floorQuadricMeasure_eq.md#frag-56aaa419) · `src/New/Spanning/Frames/QuadricVolumes.lean`
-- [`lintegral_floorMeasure_mul_right`](21-lintegral_floorMeasure_mul_right.md#frag-88f029c5)
 - [`floorForm_top_eq_integral_floorQuadric`](../TopFloor.lean/21-floorForm_top_eq_integral_floorQuadric.md#frag-93409f3e) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`measurePreserving_mulVec_orbitPoint`](14-measurePreserving_mulVec_orbitPoint.md#frag-cfb8b30a)
 <!-- /frag:links -->
 
 <a id="frag-b6efc1a3"></a>

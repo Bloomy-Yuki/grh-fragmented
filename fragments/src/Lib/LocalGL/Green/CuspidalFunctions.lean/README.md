@@ -32,7 +32,7 @@
 | 20 | [`rankInner_greenCuspidal_mulMoebius`](20-rankInner_greenCuspidal_mulMoebius.md) | lemma | 702–774 | — | — | ⬜ | *not described yet* |
 | 21 | [`instance : Fact (ringChar k).Prime`](21-instance-Fact-ringChar-k-.Prime.md) | instance | 777–782 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MatrixPolynomials.lean](../../../General/LinearAlgebra/MatrixPolynomials.lean/README.md) · [FrobeniusOrbits.lean](../../../General/NumberTheory/FrobeniusOrbits.lean/README.md) · [HallAlgebra.lean](../HallAlgebra.lean/README.md)
+**Uses files:** [`src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`](../../../General/LinearAlgebra/MatrixPolynomials.lean/README.md) · [`src/Lib/General/NumberTheory/FrobeniusOrbits.lean`](../../../General/NumberTheory/FrobeniusOrbits.lean/README.md) · [`src/Lib/LocalGL/Green/HallAlgebra.lean`](../HallAlgebra.lean/README.md)
 
-**Used by files:** [TauFunctions.lean](../TauFunctions.lean/README.md) · [CosetDescent.lean](../../Shintani/CosetDescent.lean/README.md) · [DefectCount.lean](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/README.md)
+**Used by files:** [`src/Lib/LocalGL/Green/TauFunctions.lean`](../TauFunctions.lean/README.md) · [`src/Lib/LocalGL/Shintani/CosetDescent.lean`](../../Shintani/CosetDescent.lean/README.md) · [`src/New/UpperBound/ElementaryDivisors/DefectCount.lean`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/README.md)
 <!-- /frag:index -->

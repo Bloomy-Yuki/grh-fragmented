@@ -49,7 +49,7 @@ content_hash: 5f2251296662
 ## 1 · `tensorDual_evalAtOne` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dbccf87b4483 noted=dbccf87b4483 -->

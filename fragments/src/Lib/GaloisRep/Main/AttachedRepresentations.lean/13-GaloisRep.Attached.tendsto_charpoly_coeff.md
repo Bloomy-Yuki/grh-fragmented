@@ -44,10 +44,10 @@ content_hash: d949273489be
 - [`continuous_coeff_charpoly`](12-continuous_coeff_charpoly.md#frag-82f33139)
 
 **Used by:**
-- [`New.Selmer.isConjSelfDual_of_attached`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/14-New.Selmer.isConjSelfDual_of_attached.md#frag-1e09b066) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`New.GaloisRep.Attached.tendsto_trace_sub`](../AllRanks.lean/07-New.GaloisRep.Attached.tendsto_trace_sub.md#frag-9c67419d) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`New.GaloisRep.Attached.exists_det_eq_avatar`](20-New.GaloisRep.Attached.exists_det_eq_avatar.md#frag-b08207ea)
 - [`GaloisRep.Attached.trace_eq`](14-GaloisRep.Attached.trace_eq.md#frag-bdd2894a)
+- [`New.GaloisRep.Attached.exists_det_eq_avatar`](20-New.GaloisRep.Attached.exists_det_eq_avatar.md#frag-b08207ea)
+- [`New.Selmer.isConjSelfDual_of_attached`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/14-New.Selmer.isConjSelfDual_of_attached.md#frag-1e09b066) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 <!-- /frag:links -->
 
 <a id="frag-a126dd00"></a>

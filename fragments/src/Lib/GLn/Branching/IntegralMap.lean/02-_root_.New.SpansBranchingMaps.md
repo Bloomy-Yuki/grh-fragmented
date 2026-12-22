@@ -41,18 +41,18 @@ content_hash: a82dc3f1909a
 - [`New.weylRep`](../../SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 
 **Used by:**
-- [`_root_.New.exists_branching_matrix`](12-_root_.New.exists_branching_matrix.md#frag-0a23f75a)
-- [`integral_algFormCoeff_blockEmb`](../../../Adelic/AutomorphicForms/BlockPeriods.lean/06-integral_algFormCoeff_blockEmb.md#frag-2efeb97b) · `src/Lib/Adelic/AutomorphicForms/BlockPeriods.lean`
-- [`IsBranchingMap`](../../../../New/UpperBound/Objects/Columns.lean/36-IsBranchingMap.md#frag-3cb53005) · `src/New/UpperBound/Objects/Columns.lean`
-- [`spansBranchingMaps_of_equivariant`](11-spansBranchingMaps_of_equivariant.md#frag-8b168ef6)
 - [`exists_eq_smul_of_intertwines`](../../../Adelic/AutomorphicForms/BlockPeriods.lean/05-exists_eq_smul_of_intertwines.md#frag-ddc23a25) · `src/Lib/Adelic/AutomorphicForms/BlockPeriods.lean`
+- [`integral_algFormCoeff_blockEmb`](../../../Adelic/AutomorphicForms/BlockPeriods.lean/06-integral_algFormCoeff_blockEmb.md#frag-2efeb97b) · `src/Lib/Adelic/AutomorphicForms/BlockPeriods.lean`
+- [`spansBranchingMaps_of_equivariant`](11-spansBranchingMaps_of_equivariant.md#frag-8b168ef6)
+- [`_root_.New.exists_branching_matrix`](12-_root_.New.exists_branching_matrix.md#frag-0a23f75a)
+- [`IsBranchingMap`](../../../../New/UpperBound/Objects/Columns.lean/36-IsBranchingMap.md#frag-3cb53005) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
 <a id="frag-ffbb8eb9"></a>
 ## 1 · `_root_.New.SpansBranchingMaps` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1b009b7a0683 noted=1b009b7a0683 -->

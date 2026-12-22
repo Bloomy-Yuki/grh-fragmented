@@ -45,7 +45,7 @@ content_hash: ebe9bcd97dc4
 ## 1 · `RespectsQuasiPeriods` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b5c88db18e13 noted=b5c88db18e13 -->

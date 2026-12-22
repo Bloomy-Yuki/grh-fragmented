@@ -40,23 +40,23 @@ content_hash: dc4e9560f74c
 - [`norm_p_lt_one`](../../../General/Algebra/AdicCompletion.lean/05-norm_p_eq_inv-and-1-more.md#frag-976462ee) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`New.GaloisRep.mem_or_star_mem_insert_filter_of_isSplitPrimeToDisc`](../../../GaloisRep/Main/SeedRepresentation.lean/12-New.GaloisRep.mem_or_star_mem_insert_filter_of_isSplitPrimeT.md#frag-12d7eeda) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`p_mem_inducedPlace`](../../../../New/UpperBound/Divisibility/MarkedPrimes.lean/12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-1fc03042) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
-- [`avatar_localArtin`](../../../PadicHodge/Characters.lean/05-avatar_localArtin.md#frag-29afb8c8) · `src/Lib/PadicHodge/Characters.lean`
-- [`padicComponents_ofSplitPlace`](../../../GaloisRep/WeightCongruence.lean/13-padicComponents_ofSplitPlace.md#frag-751673e3) · `src/Lib/GaloisRep/WeightCongruence.lean`
-- [`norm_periodFactor_mul_daggerForms_le_one`](../../../../New/Derivatives/Vacuum/Scale.lean/06-norm_periodFactor_mul_daggerForms_le_one.md#frag-86f2da32) · `src/New/Derivatives/Vacuum/Scale.lean`
 - [`adeleExtension_mem_intGL`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/02-adeleExtension_mem_intGL.md#frag-a008c91b) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`IsIntegralAbove.norm_le_one`](../../../../New/Derivatives/FormalGroup/Resolution.lean/06-IsIntegralAbove.norm_le_one-and-1-more.md#frag-abc1d984) · `src/New/Derivatives/FormalGroup/Resolution.lean`
-- [`AutChar.HasWeight.norm_apply_detFin_eq_one`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/22-AutChar.HasWeight.norm_apply_detFin_eq_one.md#frag-b61bccf8) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
-- [`norm_padic_eq_one`](../../HeckeCharacter/AlgebraicValues.lean/06-norm_padic_eq_one.md#frag-c65cfb1c) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
 - [`exists_mul_conj_eq_pow`](../../../CM/FormalGroup/PrimeNotation.lean/24-exists_mul_conj_eq_pow.md#frag-f2cb7da5) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
+- [`norm_padic_eq_one`](../../HeckeCharacter/AlgebraicValues.lean/06-norm_padic_eq_one.md#frag-c65cfb1c) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
+- [`New.GaloisRep.mem_or_star_mem_insert_filter_of_isSplitPrimeToDisc`](../../../GaloisRep/Main/SeedRepresentation.lean/12-New.GaloisRep.mem_or_star_mem_insert_filter_of_isSplitPrimeT.md#frag-12d7eeda) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`padicComponents_ofSplitPlace`](../../../GaloisRep/WeightCongruence.lean/13-padicComponents_ofSplitPlace.md#frag-751673e3) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`avatar_localArtin`](../../../PadicHodge/Characters.lean/05-avatar_localArtin.md#frag-29afb8c8) · `src/Lib/PadicHodge/Characters.lean`
+- [`IsIntegralAbove.norm_le_one`](../../../../New/Derivatives/FormalGroup/Resolution.lean/06-IsIntegralAbove.norm_le_one-and-1-more.md#frag-abc1d984) · `src/New/Derivatives/FormalGroup/Resolution.lean`
+- [`norm_periodFactor_mul_daggerForms_le_one`](../../../../New/Derivatives/Vacuum/Scale.lean/06-norm_periodFactor_mul_daggerForms_le_one.md#frag-86f2da32) · `src/New/Derivatives/Vacuum/Scale.lean`
+- [`p_mem_inducedPlace`](../../../../New/UpperBound/Divisibility/MarkedPrimes.lean/12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-1fc03042) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`AutChar.HasWeight.norm_apply_detFin_eq_one`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/22-AutChar.HasWeight.norm_apply_detFin_eq_one.md#frag-b61bccf8) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 <!-- /frag:links -->
 
 <a id="frag-91c842f6"></a>
 ## 1 · `natCast_mem_placeOfEmb` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d37acecd829d noted=d37acecd829d -->

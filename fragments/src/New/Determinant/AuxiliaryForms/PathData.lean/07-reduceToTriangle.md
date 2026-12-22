@@ -42,22 +42,22 @@ content_hash: 50ac2607f3d1
 - [`gridModulus_ideal_le_triangleModulus_ideal`](06-gridModulus_ideal_le_triangleModulus_ideal.md#frag-46efab0f)
 
 **Used by:**
-- [`lastPathLevel_le_principalLevel`](../LastPath.lean/25-lastPathLevel_le_principalLevel.md#frag-15249308) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`map_eq_one_and_edgeChar_eq_one_of_mem_nodeLevel`](../GridFirstColumns.lean/22-map_eq_one_and_edgeChar_eq_one_of_mem_nodeLevel.md#frag-30ee0a39) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`exists_triangleGLCard_eq_mul_levelIndex`](../GridFirstColumns.lean/05-exists_triangleGLCard_eq_mul_levelIndex.md#frag-58a705b1) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`levelIndex_eq_card_GL_untwisted`](26-levelIndex_eq_card_GL_untwisted.md#frag-6c68d196)
-- [`nodeLevel`](13-nodeLevel.md#frag-6f8103f8)
-- [`hasLeftInv_of_edgePointDatum_ne_zero`](../GridFirstColumns.lean/17-hasLeftInv_of_edgePointDatum_ne_zero.md#frag-d6c7bbbc) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`edgePointDatum`](../GridFirstColumns.lean/14-edgePointDatum-and-2-more.md#frag-d9bcc2ab) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`instance (D : Data P) (ϑ : D.MFoldTwist) : IsLocalHom (redu…`](../GridFirstColumns.lean/04-instance-D-Data-P-D.MFoldTwist-IsLocalHom-redu.md#frag-db975478) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`exists_triangleGLCard_eq_mul_levelIndex`](../GridFirstColumns.lean/05-exists_triangleGLCard_eq_mul_levelIndex.md#frag-58a705b1) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`edgePointDatum`](../GridFirstColumns.lean/14-edgePointDatum-and-2-more.md#frag-d9bcc2ab) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`hasLeftInv_of_edgePointDatum_ne_zero`](../GridFirstColumns.lean/17-hasLeftInv_of_edgePointDatum_ne_zero.md#frag-d6c7bbbc) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`map_eq_one_and_edgeChar_eq_one_of_mem_nodeLevel`](../GridFirstColumns.lean/22-map_eq_one_and_edgeChar_eq_one_of_mem_nodeLevel.md#frag-30ee0a39) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`firstPointDatum_invariant`](../GridFirstColumns.lean/23-firstPointDatum_invariant.md#frag-ea4e3c4c) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`lastPathLevel_le_principalLevel`](../LastPath.lean/25-lastPathLevel_le_principalLevel.md#frag-15249308) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`nodeLevel`](13-nodeLevel.md#frag-6f8103f8)
+- [`levelIndex_eq_card_GL_untwisted`](26-levelIndex_eq_card_GL_untwisted.md#frag-6c68d196)
 <!-- /frag:links -->
 
 <a id="frag-39bb4177"></a>
 ## 1 · `reduceToTriangle` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1998e72b3856 noted=1998e72b3856 -->

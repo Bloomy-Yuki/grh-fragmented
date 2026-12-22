@@ -48,17 +48,17 @@ content_hash: 65f413117814
 - [`lintegral_tsum_enorm_classTerm_lt_top`](12-lintegral_tsum_enorm_classTerm_lt_top.md#frag-adee1810)
 
 **Used by:**
-- [`hasSum_unfoldStep`](23-hasSum_unfoldStep.md#frag-13e6949d)
-- [`tsum_integral_classTerm_agreeingClasses`](21-tsum_integral_classTerm_agreeingClasses.md#frag-a96adf11)
-- [`tsum_integral_eq_of_not_survives`](16-tsum_integral_eq_of_not_survives.md#frag-b78e8c14)
 - [`integral_tsum_classTerm_eq_zero`](15-integral_tsum_classTerm_eq_zero.md#frag-c06956d4)
+- [`tsum_integral_eq_of_not_survives`](16-tsum_integral_eq_of_not_survives.md#frag-b78e8c14)
+- [`tsum_integral_classTerm_agreeingClasses`](21-tsum_integral_classTerm_agreeingClasses.md#frag-a96adf11)
+- [`hasSum_unfoldStep`](23-hasSum_unfoldStep.md#frag-13e6949d)
 <!-- /frag:links -->
 
 <a id="frag-295c6449"></a>
 ## 1 · `hasSum_integral_classTerm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=df780c0d6730 noted=df780c0d6730 -->

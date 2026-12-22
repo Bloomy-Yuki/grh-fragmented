@@ -48,7 +48,7 @@ content_hash: b5b6ca5e2665
 ## 1 · `map_integral_and_map_vacuum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8c864d32b1be noted=8c864d32b1be -->

@@ -40,15 +40,15 @@ content_hash: cd48cbb7f7dd
 - [`EtaleChart.range_pointMap_eq_preimage_locus`](49-EtaleChart.range_pointMap_eq_preimage_locus.md#frag-70ec8248)
 
 **Used by:**
-- [`IsChartCovered.comap`](51-IsChartCovered.comap.md#frag-1ed4380e)
 - [`EtaleChart.isCohomEquiv_relFreeAb_map_pointMap`](../../../Cohomology/Hodge/DiagonalClass.lean/02-EtaleChart.isCohomEquiv_relFreeAb_map_pointMap.md#frag-5850b1dc) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
+- [`IsChartCovered.comap`](51-IsChartCovered.comap.md#frag-1ed4380e)
 <!-- /frag:links -->
 
 <a id="frag-d0e215ed"></a>
 ## 1 · `EtaleChart.comap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=696ac8ec9dbf noted=696ac8ec9dbf -->

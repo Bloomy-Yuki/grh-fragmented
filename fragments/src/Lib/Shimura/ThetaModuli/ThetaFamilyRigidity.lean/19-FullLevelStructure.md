@@ -50,34 +50,34 @@ content_hash: ba6e733f8b16
 - [`IsTranslationLift`, `coordSection`](../../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-3a766c7c) · `src/Lib/Shimura/ThetaGroup.lean`
 
 **Used by:**
-- [`placeTorsion`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-2535d930) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`torsionPoint_comp_of_heckeIsogeny`](../../CongruenceRelation/HeckeNeighbours.lean/17-torsionPoint_comp_of_heckeIsogeny.md#frag-3233c3a2) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`comp_nsmul_id_eq_zero_of_torsionPoint`](../../CongruenceRelation/HeckeNeighbours.lean/13-comp_nsmul_id_eq_zero_of_torsionPoint.md#frag-4455073a) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`FullLevelStructure.exists_isTranslationLift`](25-FullLevelStructure.exists_isTranslationLift.md#frag-67ebecbd)
-- [`code`](../../Uniformisation/ModelExists.lean/01-imports.md#frag-68cdc885) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
-- [`_root_.New.Variety.finrank_tangent_le_card_index_sub_one`](../../Deformation/TangentBound.lean/20-_root_.New.Variety.finrank_tangent_le_card_index_sub_one.md#frag-7df7dd50) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`torsionPoint_comp_eq_of_mem_levelTorsion`](../../CongruenceRelation/HeckeNeighbours.lean/14-torsionPoint_comp_eq_of_mem_levelTorsion.md#frag-8722cfcb) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`smul_mem_torsionBySet_of_comp_smul_eq_zero`](../../CongruenceRelation/KernelReduction.lean/25-smul_mem_torsionBySet_of_comp_smul_eq_zero.md#frag-8e52b865) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`pow_mul_sectionCount_eq_of_sup_span_eq`](../../CongruenceRelation/HeckeNeighbours.lean/33-pow_mul_sectionCount_eq_of_sup_span_eq.md#frag-8f2a6cd9) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`exists_param_pow_card_eq_zero`](../../CongruenceRelation/KernelReduction.lean/26-exists_param_pow_card_eq_zero.md#frag-9ce46511) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`FullLevelStructure.exists_pullback`](26-FullLevelStructure.exists_pullback.md#frag-9f47828e)
-- [`IsTwistedReduction.exists_comp_eq_smul`](../../CongruenceRelation/HeckeNeighbours.lean/29-IsTwistedReduction.exists_comp_eq_smul.md#frag-a49f5a9f) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`exists_isLocalEquation_pow_sectionCount`](../../CongruenceRelation/KernelReduction.lean/22-exists_isLocalEquation_pow_sectionCount.md#frag-aac93a98) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`torsionReduction_eq_iff`](../../CongruenceRelation/KernelReduction.lean/24-torsionReduction_eq_iff.md#frag-af9ecf72) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`torsionPoint_comp_of_heckeIsogeny`](../../CongruenceRelation/HeckeNeighbours.lean/17-torsionPoint_comp_of_heckeIsogeny.md#frag-3233c3a2) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`torsionPoint_comp_eq_zero_iff_mem`](../../CongruenceRelation/HeckeNeighbours.lean/18-torsionPoint_comp_eq_zero_iff_mem.md#frag-b004d0e1) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`point_surjective`](../../IntegralModel/BallImmersion.lean/11-point_surjective.md#frag-beb3210e) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
-- [`exists_apply_eq_conj_pow_smul_of_comp_eq_zero`](../../CongruenceRelation/HeckeNeighbours.lean/31-exists_apply_eq_conj_pow_smul_of_comp_eq_zero.md#frag-c6d90852) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`IsTwistedReduction.exists_comp_eq_smul`](../../CongruenceRelation/HeckeNeighbours.lean/29-IsTwistedReduction.exists_comp_eq_smul.md#frag-a49f5a9f) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`IsTwistedReduction.eq_of_conj_pow_smul_factors`](../../CongruenceRelation/HeckeNeighbours.lean/30-IsTwistedReduction.eq_of_conj_pow_smul_factors.md#frag-ca8185b0) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`torsionReduction`](../../CongruenceRelation/KernelReduction.lean/23-torsionReduction.md#frag-db3cc971) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`fullStructure`](../../Uniformisation/TorusModel.lean/08-fullStructure.md#frag-e59c72f5) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`exists_apply_eq_conj_pow_smul_of_comp_eq_zero`](../../CongruenceRelation/HeckeNeighbours.lean/31-exists_apply_eq_conj_pow_smul_of_comp_eq_zero.md#frag-c6d90852) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`pow_mul_sectionCount_eq_of_sup_span_eq`](../../CongruenceRelation/HeckeNeighbours.lean/33-pow_mul_sectionCount_eq_of_sup_span_eq.md#frag-8f2a6cd9) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`exists_comp_eq_and_eq_of_sectionCount_eq`](../../CongruenceRelation/HeckeNeighbours.lean/34-exists_comp_eq_and_eq_of_sectionCount_eq.md#frag-e77fe6e7) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`placeTorsion`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-2535d930) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`exists_isLocalEquation_pow_sectionCount`](../../CongruenceRelation/KernelReduction.lean/22-exists_isLocalEquation_pow_sectionCount.md#frag-aac93a98) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`torsionReduction`](../../CongruenceRelation/KernelReduction.lean/23-torsionReduction.md#frag-db3cc971) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`torsionReduction_eq_iff`](../../CongruenceRelation/KernelReduction.lean/24-torsionReduction_eq_iff.md#frag-af9ecf72) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`smul_mem_torsionBySet_of_comp_smul_eq_zero`](../../CongruenceRelation/KernelReduction.lean/25-smul_mem_torsionBySet_of_comp_smul_eq_zero.md#frag-8e52b865) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`exists_param_pow_card_eq_zero`](../../CongruenceRelation/KernelReduction.lean/26-exists_param_pow_card_eq_zero.md#frag-9ce46511) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`_root_.New.Variety.finrank_tangent_le_card_index_sub_one`](../../Deformation/TangentBound.lean/20-_root_.New.Variety.finrank_tangent_le_card_index_sub_one.md#frag-7df7dd50) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`point_surjective`](../../IntegralModel/BallImmersion.lean/11-point_surjective.md#frag-beb3210e) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`FullLevelStructure.exists_isTranslationLift`](25-FullLevelStructure.exists_isTranslationLift.md#frag-67ebecbd)
+- [`FullLevelStructure.exists_pullback`](26-FullLevelStructure.exists_pullback.md#frag-9f47828e)
+- [commands](../../Uniformisation/ModelExists.lean/01-imports.md#frag-68cdc885) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`fullStructure`](../../Uniformisation/TorusModel.lean/08-fullStructure.md#frag-e59c72f5) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-07368d3f"></a>
 ## 1 · `FullLevelStructure` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ff5c3be9b885 noted=ff5c3be9b885 -->

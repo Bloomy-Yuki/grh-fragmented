@@ -41,10 +41,10 @@ content_hash: 50a6238a384d
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`New.RealPlace.hasDerivWords_integral`](18-New.RealPlace.hasDerivWords_integral.md#frag-308fdca3)
-- [`New.RealPlace.norm_convolutionWeight_le`](17-New.RealPlace.norm_convolutionWeight_le.md#frag-54c44923)
-- [`New.RealPlace.lintegral_gramSection_integral_le`](19-New.RealPlace.lintegral_gramSection_integral_le.md#frag-63c1a26c)
 - [`New.RealPlace.convolutionWeight_cons`, `New.RealPlace.measurable_convolutionWeight`, `New.RealPlace.convolutionWeight_nil`](16-New.RealPlace.convolutionWeight_nil-and-2-more.md#frag-67a03d4a)
+- [`New.RealPlace.norm_convolutionWeight_le`](17-New.RealPlace.norm_convolutionWeight_le.md#frag-54c44923)
+- [`New.RealPlace.hasDerivWords_integral`](18-New.RealPlace.hasDerivWords_integral.md#frag-e47e469e)
+- [`New.RealPlace.lintegral_gramSection_integral_le`](19-New.RealPlace.lintegral_gramSection_integral_le.md#frag-63c1a26c)
 <!-- /frag:links -->
 
 <a id="frag-c3d6df26"></a>

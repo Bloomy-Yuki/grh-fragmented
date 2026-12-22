@@ -43,7 +43,7 @@
 | 31 | [`leastValLE_zero_of_span`](31-leastValLE_zero_of_span.md) | lemma | 593–631 | — | — | ⬜ | *not described yet* |
 | 32 | [`rescale_mem_range_seriesToCp_of_mem_multiSeriesRing`](32-rescale_mem_range_seriesToCp_of_mem_multiSeriesRing.md) | lemma | 634–666 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [OneCurve.lean](../OneCurve.lean/README.md)
+**Uses files:** [`src/New/Derivatives/Sharpness/OneCurve.lean`](../OneCurve.lean/README.md)
 
-**Used by files:** [Couplings.lean](../Couplings.lean/README.md)
+**Used by files:** [`src/New/Derivatives/Sharpness/Couplings.lean`](../Couplings.lean/README.md)
 <!-- /frag:index -->

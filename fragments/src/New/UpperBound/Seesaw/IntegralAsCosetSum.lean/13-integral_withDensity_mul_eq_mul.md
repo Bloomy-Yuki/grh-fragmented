@@ -48,7 +48,7 @@ content_hash: c0aadfa954e1
 ## 1 · `integral_withDensity_mul_eq_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0d97cd0ba25c noted=0d97cd0ba25c -->

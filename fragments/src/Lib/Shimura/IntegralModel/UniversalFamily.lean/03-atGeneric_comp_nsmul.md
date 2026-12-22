@@ -49,15 +49,15 @@ content_hash: 0fd090943a6c
 - [`atGeneric`](../../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 
 **Used by:**
-- [`New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta`](05-New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta.md#frag-30b7a78e)
 - [`New.ThetaObject.TorusModel.exists_mem_thetaSpace_of_periodic`](04-New.ThetaObject.TorusModel.exists_mem_thetaSpace_of_periodic.md#frag-d60d47a5)
+- [`New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta`](05-New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta.md#frag-30b7a78e)
 <!-- /frag:links -->
 
 <a id="frag-6a167a1c"></a>
 ## 1 · `atGeneric_comp_nsmul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=669dbfaddac5 noted=669dbfaddac5 -->

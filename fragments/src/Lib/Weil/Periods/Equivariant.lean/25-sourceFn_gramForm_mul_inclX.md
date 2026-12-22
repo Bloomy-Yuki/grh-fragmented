@@ -55,7 +55,7 @@ content_hash: 1e7146a30070
 ## 1 · `sourceFn_gramForm_mul_inclX` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8114c7ea192d noted=8114c7ea192d -->

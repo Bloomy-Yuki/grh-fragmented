@@ -49,7 +49,7 @@ content_hash: ed6ea6b3def4
 ## 1 · `mem_fixer_insert` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b95ce013cf13 noted=b95ce013cf13 -->

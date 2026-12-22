@@ -64,10 +64,10 @@ content_hash: febb6b349e77
 
 **Used by:**
 - [`head_prod_mul_dual_mem_ofSize`](../TwoGauges.lean/06-head_prod_mul_dual_mem_ofSize.md#frag-f8ccea07) · `src/New/Spanning/Frames/TwoGauges.lean`
+- [`CongrBelow.mulVec`](09-CongrBelow.mulVec.md#frag-c2581bcc)
+- [`CongrBelow.form_eq_left`](11-CongrBelow.form_eq_left.md#frag-61342337)
 - [`CongrBelow.form_eq_right`](12-CongrBelow.form_eq_right.md#frag-1e978e9e)
 - [`CongrBelow.sub_smul`](13-CongrBelow.sub_smul.md#frag-42e3e1fb)
-- [`CongrBelow.form_eq_left`](11-CongrBelow.form_eq_left.md#frag-61342337)
-- [`CongrBelow.mulVec`](09-CongrBelow.mulVec.md#frag-c2581bcc)
 - [`form_sub_form_heisenbergElem_inv_mulVec`](../Depth.lean/20-form_sub_form_heisenbergElem_inv_mulVec.md#frag-2fb9aebe) · `src/New/Spanning/Frames/Depth.lean`
 - [`CongrBelow.form_sub_form`](14-CongrBelow.form_sub_form.md#frag-a79c9207)
 <!-- /frag:links -->

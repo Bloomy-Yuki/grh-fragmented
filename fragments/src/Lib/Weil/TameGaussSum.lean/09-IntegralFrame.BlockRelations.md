@@ -50,7 +50,7 @@ content_hash: 5839bf290f2e
 ## 1 · `IntegralFrame.BlockRelations` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2799f5accb04 noted=2799f5accb04 -->

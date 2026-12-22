@@ -38,30 +38,30 @@ content_hash: 30e1c29fae84
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`mem_range_of_approx`](43-mem_range_of_approx.md#frag-0c2600b8)
-- [`existsUnique_shiftDiff_eq_of_pow_eq_zero`](../../../PadicHodge/PeriodRings/Ainf.lean/51-existsUnique_shiftDiff_eq_of_pow_eq_zero.md#frag-0f047f51) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`IsDerivedComplete.baseChange`](../../../PadicComparison/Completion.lean/07-IsDerivedComplete.baseChange.md#frag-2e2193c8) · `src/Lib/PadicComparison/Completion.lean`
-- [`instance [IsAdicComplete (Ideal.span {π}) N] : Fact (shiftD…`](42-instance-IsAdicComplete-Ideal.span-N-Fact-shiftD.md#frag-307f9e37)
-- [`IsDerivedComplete`](../../../PadicComparison/Completion.lean/02-IsDerivedComplete.md#frag-550e191e) · `src/Lib/PadicComparison/Completion.lean`
-- [`OFlat.shiftDiff_surjective_of_not_isUnit`](../../../PadicHodge/PeriodRings/Ainf.lean/54-OFlat.shiftDiff_surjective_of_not_isUnit.md#frag-58fa1348) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`IsCompleteTorsionFree.bijective_one_sub_smul`](../../../PadicComparison/Crystalline/DividedPowerEnvelope.lean/17-IsCompleteTorsionFree.bijective_one_sub_smul.md#frag-601d7e27) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
-- [`instance : IsAdicComplete c.maxIdeal c.S`](../../../PadicHodge/Kisin/Charts.lean/24-instance-IsAdicComplete-c.maxIdeal-c.S.md#frag-67d6ca3d) · `src/Lib/PadicHodge/Kisin/Charts.lean`
-- [`Ainf.shiftDiff_surjective`](../../../PadicHodge/PeriodRings/Ainf.lean/62-Ainf.shiftDiff_surjective.md#frag-783612bb) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`OFlat.isHausdorff_and_shiftDiff_surjective`](../../../PadicHodge/PeriodRings/Ainf.lean/55-OFlat.isHausdorff_and_shiftDiff_surjective.md#frag-9c539a42) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`surjective_shiftDiff_hyperfilter_germ`](../../../PadicComparison/Descent/TestCovers.lean/18-surjective_shiftDiff_hyperfilter_germ.md#frag-a74d66dd) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`shiftDiff_apply`](14-shiftDiff_apply.md#frag-aed304b8)
 - [`isPrecomplete_of_shiftDiff_surjective`](15-isPrecomplete_of_shiftDiff_surjective.md#frag-c66bf505)
-- [`IsDerivedComplete.of_retract`](../../../PadicComparison/Completion.lean/04-IsDerivedComplete.of_retract.md#frag-c752f723) · `src/Lib/PadicComparison/Completion.lean`
 - [`instance [IsHausdorff (Ideal.span {π}) N] : Fact (shiftDiff…`](41-instance-IsHausdorff-Ideal.span-N-Fact-shiftDiff.md#frag-dd17597a)
-- [`exists_p_pow_mul_eq_add`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/23-exists_p_pow_mul_eq_add.md#frag-e0395fdc) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`instance [IsAdicComplete (Ideal.span {π}) N] : Fact (shiftD…`](42-instance-IsAdicComplete-Ideal.span-N-Fact-shiftD.md#frag-307f9e37)
+- [`mem_range_of_approx`](43-mem_range_of_approx.md#frag-0c2600b8)
+- [`IsDerivedComplete`](../../../PadicComparison/Completion.lean/02-IsDerivedComplete.md#frag-550e191e) · `src/Lib/PadicComparison/Completion.lean`
+- [`IsDerivedComplete.of_retract`](../../../PadicComparison/Completion.lean/04-IsDerivedComplete.of_retract.md#frag-c752f723) · `src/Lib/PadicComparison/Completion.lean`
+- [`IsDerivedComplete.baseChange`](../../../PadicComparison/Completion.lean/07-IsDerivedComplete.baseChange.md#frag-2e2193c8) · `src/Lib/PadicComparison/Completion.lean`
 - [`IsDerivedComplete.cohomology`](../../../PadicComparison/Completion.lean/08-IsDerivedComplete.cohomology.md#frag-fc42636f) · `src/Lib/PadicComparison/Completion.lean`
+- [`IsCompleteTorsionFree.bijective_one_sub_smul`](../../../PadicComparison/Crystalline/DividedPowerEnvelope.lean/17-IsCompleteTorsionFree.bijective_one_sub_smul.md#frag-601d7e27) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`surjective_shiftDiff_hyperfilter_germ`](../../../PadicComparison/Descent/TestCovers.lean/18-surjective_shiftDiff_hyperfilter_germ.md#frag-a74d66dd) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`instance : IsAdicComplete c.maxIdeal c.S`](../../../PadicHodge/Kisin/Charts.lean/24-instance-IsAdicComplete-c.maxIdeal-c.S.md#frag-67d6ca3d) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`existsUnique_shiftDiff_eq_of_pow_eq_zero`](../../../PadicHodge/PeriodRings/Ainf.lean/51-existsUnique_shiftDiff_eq_of_pow_eq_zero.md#frag-0f047f51) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`OFlat.shiftDiff_surjective_of_not_isUnit`](../../../PadicHodge/PeriodRings/Ainf.lean/54-OFlat.shiftDiff_surjective_of_not_isUnit.md#frag-806691f0) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`OFlat.isHausdorff_and_shiftDiff_surjective`](../../../PadicHodge/PeriodRings/Ainf.lean/55-OFlat.isHausdorff_and_shiftDiff_surjective.md#frag-9c539a42) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Ainf.shiftDiff_surjective`](../../../PadicHodge/PeriodRings/Ainf.lean/62-Ainf.shiftDiff_surjective.md#frag-783612bb) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`exists_p_pow_mul_eq_add`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/23-exists_p_pow_mul_eq_add.md#frag-e0395fdc) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 <!-- /frag:links -->
 
 <a id="frag-55be49b8"></a>
 ## 1 · `shiftDiff` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=59e99b48e466 noted=59e99b48e466 -->

@@ -44,9 +44,9 @@ content_hash: 54307165e17e
 - [`finprod_tame_eq_prod_reduceU1`](28-finprod_tame_eq_prod_reduceU1.md#frag-8b1a1a93)
 
 **Used by:**
-- [`HasWeight.exists_pow_eq_prod`](43-HasWeight.exists_pow_eq_prod.md#frag-491f333c)
-- [`exists_classGroup_char_eq_of_hasWeight_zero`](39-exists_classGroup_char_eq_of_hasWeight_zero.md#frag-7400ebfb)
 - [`exists_hasWeight`](35-exists_hasWeight.md#frag-fe8fcd18)
+- [`exists_classGroup_char_eq_of_hasWeight_zero`](39-exists_classGroup_char_eq_of_hasWeight_zero.md#frag-7400ebfb)
+- [`HasWeight.exists_pow_eq_prod`](43-HasWeight.exists_pow_eq_prod.md#frag-491f333c)
 - [`exists_finPart_baseChange_eq`](../../../../New/Congruences/Selmer/LValueSystems.lean/08-exists_finPart_baseChange_eq.md#frag-ffa0df7d) · `src/New/Congruences/Selmer/LValueSystems.lean`
 <!-- /frag:links -->
 

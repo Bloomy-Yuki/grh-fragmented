@@ -43,10 +43,10 @@ content_hash: 051a85869467
 
 **Used by:**
 - [`integral_weightMinors_inv_mul_mul_weightMinors`](../../Character/OpenOrbitIntegral.lean/11-integral_weightMinors_inv_mul_mul_weightMinors.md#frag-2ed8518b) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`isHolOfWeight_holMinorsPi`](../ModelFunction.lean/06-isHolOfWeight_holMinorsPi.md#frag-619de5e2) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
-- [`New.integral_circle_weightMinors_div`](../../FlenstedJensen/PsiKTypes.lean/14-New.integral_circle_weightMinors_div.md#frag-66cedfdd) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`IsHolOfWeight.circle_mean_holMinorsPi`](../ModelFunction.lean/07-IsHolOfWeight.circle_mean_holMinorsPi.md#frag-70261ec4) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 - [`dsCoeff_of_mem_blockDiagAlg`](../../FlenstedJensen/PsiKTypes.lean/09-dsCoeff_of_mem_blockDiagAlg.md#frag-7902bde6) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`New.integral_circle_weightMinors_div`](../../FlenstedJensen/PsiKTypes.lean/14-New.integral_circle_weightMinors_div.md#frag-66cedfdd) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`isHolOfWeight_holMinorsPi`](../ModelFunction.lean/06-isHolOfWeight_holMinorsPi.md#frag-619de5e2) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
+- [`IsHolOfWeight.circle_mean_holMinorsPi`](../ModelFunction.lean/07-IsHolOfWeight.circle_mean_holMinorsPi.md#frag-70261ec4) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-339ffdc3"></a>

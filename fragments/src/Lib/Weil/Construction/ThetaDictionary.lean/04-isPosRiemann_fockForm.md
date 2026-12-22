@@ -42,15 +42,15 @@ content_hash: daaaf8662560
 - [`fockForm_apply`](03-fockForm_apply-and-2-more.md#frag-7826874e)
 
 **Used by:**
-- [`finrank_thetaSpace_realLattice`](40-finrank_thetaSpace_realLattice.md#frag-8d6c1eba)
 - [`dualLattice_fockForm_le_realLattice`](39-dualLattice_fockForm_le_realLattice.md#frag-be473a1d)
+- [`finrank_thetaSpace_realLattice`](40-finrank_thetaSpace_realLattice.md#frag-8d6c1eba)
 <!-- /frag:links -->
 
 <a id="frag-b71a867b"></a>
 ## 1 · `isPosRiemann_fockForm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=155630319a1e noted=155630319a1e -->

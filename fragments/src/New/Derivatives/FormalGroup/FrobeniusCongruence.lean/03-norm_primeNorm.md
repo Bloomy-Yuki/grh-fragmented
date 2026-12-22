@@ -50,7 +50,7 @@ content_hash: 500c001f553e
 ## 1 · `norm_primeNorm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=59acd4d76d44 noted=59acd4d76d44 -->

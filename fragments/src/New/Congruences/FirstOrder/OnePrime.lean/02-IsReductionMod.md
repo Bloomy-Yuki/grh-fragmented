@@ -39,11 +39,11 @@ content_hash: 29f395c9f5cd
 
 **Used by:**
 - [`exists_mul_traceElement_tameGenerator_eq_frob`](../AuxiliaryPrimeTie.lean/05-exists_mul_traceElement_tameGenerator_eq_frob.md#frag-0fa07a5e) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`exists_isReductionMod`](04-exists_isReductionMod.md#frag-31d75a53)
-- [`IsReductionMod.natCast_eq_zero`](03-IsReductionMod.natCast_eq_zero.md#frag-49fa0381)
-- [`map_valMinAbs_eq_zero_of_shift`](45-map_valMinAbs_eq_zero_of_shift.md#frag-4b497eaf)
-- [`smul_top_coeff_mem_ellIntegralForms`](../AuxiliaryPrimeTie.lean/13-smul_top_coeff_mem_ellIntegralForms.md#frag-c63ec8ba) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
 - [`exists_deformed_norm_family`](../AuxiliaryPrimeTie.lean/07-exists_deformed_norm_family.md#frag-e1af716a) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`smul_top_coeff_mem_ellIntegralForms`](../AuxiliaryPrimeTie.lean/13-smul_top_coeff_mem_ellIntegralForms.md#frag-c63ec8ba) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`IsReductionMod.natCast_eq_zero`](03-IsReductionMod.natCast_eq_zero.md#frag-49fa0381)
+- [`exists_isReductionMod`](04-exists_isReductionMod.md#frag-31d75a53)
+- [`map_valMinAbs_eq_zero_of_shift`](45-map_valMinAbs_eq_zero_of_shift.md#frag-4b497eaf)
 - [`map_aevalHecke_valMinAbs_mul_tameTrace`](../TiedTraces.lean/31-map_aevalHecke_valMinAbs_mul_tameTrace.md#frag-ff81e6af) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 29f395c9f5cd
 ## 1 · `IsReductionMod` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=698fe5539939 noted=698fe5539939 -->

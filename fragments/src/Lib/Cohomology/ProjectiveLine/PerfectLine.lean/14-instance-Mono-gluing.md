@@ -51,7 +51,7 @@ content_hash: 0765d00dbc06
 ## 1 · `instance : Mono gluing` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d5adb37d7f0d noted=d5adb37d7f0d -->

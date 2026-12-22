@@ -50,7 +50,7 @@ content_hash: c2fd590b2603
 ## 1 · `Seesaw.localLevel_le_integralAbove_of_coprime` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1b688ddb764f noted=1b688ddb764f -->

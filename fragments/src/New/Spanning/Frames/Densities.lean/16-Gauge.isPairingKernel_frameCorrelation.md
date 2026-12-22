@@ -61,17 +61,17 @@ content_hash: b2e466d0da75
 - [`quotientMeasureFrom_isNear_le`](../Correlations.lean/12-quotientMeasureFrom_isNear_le.md#frag-cd5585e6) · `src/New/Spanning/Frames/Correlations.lean`
 
 **Used by:**
+- [`Gauge.isPairingKernel_frameCorrelation_one`](17-Gauge.isPairingKernel_frameCorrelation_one.md#frag-e2128538)
+- [`PlaceData.partialCorrelationProduct_eq`](18-PlaceData.partialCorrelationProduct_eq.md#frag-b8a3aa83)
+- [`PlaceData.integrable_and_integral_succ_eq_mul_floorForm`](20-PlaceData.integrable_and_integral_succ_eq_mul_floorForm.md#frag-959df6bb)
+- [`Gauge.sq_lintegral_le_weightedSquareProduct`](../Gains.lean/03-Gauge.sq_lintegral_le_weightedSquareProduct.md#frag-8cff5ade) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.formMajorant_sq_le_of_floorMassLe`](../Gains.lean/09-Gauge.formMajorant_sq_le_of_floorMassLe.md#frag-969be84f) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.formMajorant_sq_le_of_hasDeepVector`](../Gains.lean/10-Gauge.formMajorant_sq_le_of_hasDeepVector.md#frag-8ca5617c) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.formIntegrandL1Norm_sq_le_of_char`](../Gains.lean/14-Gauge.formIntegrandL1Norm_sq_le_of_char.md#frag-7bb700a5) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.lintegral_heisenbergMeasure_le_of_heads`](../Gains.lean/16-Gauge.lintegral_heisenbergMeasure_le_of_heads.md#frag-8d512371) · `src/New/Spanning/Frames/Gains.lean`
 - [`Gauge.partialCorrelation_mul_eq_integral_sectionPoint`](../Gains.lean/20-Gauge.partialCorrelation_mul_eq_integral_sectionPoint.md#frag-5cca99ff) · `src/New/Spanning/Frames/Gains.lean`
 - [`Gauge.formIntegrandL1Norm_sq_le_of_heads`](../Gains.lean/22-Gauge.formIntegrandL1Norm_sq_le_of_heads.md#frag-5d994a7c) · `src/New/Spanning/Frames/Gains.lean`
-- [`Gauge.formIntegrandL1Norm_sq_le_of_char`](../Gains.lean/14-Gauge.formIntegrandL1Norm_sq_le_of_char.md#frag-7bb700a5) · `src/New/Spanning/Frames/Gains.lean`
-- [`Gauge.formMajorant_sq_le_of_hasDeepVector`](../Gains.lean/10-Gauge.formMajorant_sq_le_of_hasDeepVector.md#frag-8ca5617c) · `src/New/Spanning/Frames/Gains.lean`
-- [`Gauge.sq_lintegral_le_weightedSquareProduct`](../Gains.lean/03-Gauge.sq_lintegral_le_weightedSquareProduct.md#frag-8cff5ade) · `src/New/Spanning/Frames/Gains.lean`
-- [`Gauge.lintegral_heisenbergMeasure_le_of_heads`](../Gains.lean/16-Gauge.lintegral_heisenbergMeasure_le_of_heads.md#frag-8d512371) · `src/New/Spanning/Frames/Gains.lean`
-- [`PlaceData.integrable_and_integral_succ_eq_mul_floorForm`](20-PlaceData.integrable_and_integral_succ_eq_mul_floorForm.md#frag-959df6bb)
-- [`Gauge.formMajorant_sq_le_of_floorMassLe`](../Gains.lean/09-Gauge.formMajorant_sq_le_of_floorMassLe.md#frag-969be84f) · `src/New/Spanning/Frames/Gains.lean`
 - [`Gauge.headDensity_mul_lintegral_le_mul_pairingNormSq`](../OneFrame.lean/25-Gauge.headDensity_mul_lintegral_le_mul_pairingNormSq.md#frag-a958a7a2) · `src/New/Spanning/Frames/OneFrame.lean`
-- [`PlaceData.partialCorrelationProduct_eq`](18-PlaceData.partialCorrelationProduct_eq.md#frag-b8a3aa83)
-- [`Gauge.isPairingKernel_frameCorrelation_one`](17-Gauge.isPairingKernel_frameCorrelation_one.md#frag-e2128538)
 <!-- /frag:links -->
 
 <a id="frag-d7e5a88b"></a>

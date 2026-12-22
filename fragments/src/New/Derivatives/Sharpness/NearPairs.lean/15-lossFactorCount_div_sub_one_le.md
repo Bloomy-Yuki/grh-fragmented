@@ -49,7 +49,7 @@ content_hash: 70ed6814963b
 ## 1 · `lossFactorCount_div_sub_one_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=822017913f66 noted=822017913f66 -->

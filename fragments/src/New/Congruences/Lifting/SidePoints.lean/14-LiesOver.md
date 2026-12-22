@@ -44,9 +44,9 @@ content_hash: 810264c9152b
 - [`constantAt`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-03c16b50) · `src/New/Congruences/Lifting/CupProductBound.lean`
 
 **Used by:**
-- [`SidePairing.isScaledCupCoboundary_of_isSafePath`](../SafeMoves.lean/25-SidePairing.isScaledCupCoboundary_of_isSafePath.md#frag-4cf5914f) · `src/New/Congruences/Lifting/SafeMoves.lean`
-- [`liesOver_of_mem_pointsOver`, `projTrivial_sum_of_liesOver`, `liesOver_phi_pow_smul`](../SafeMoves.lean/10-liesOver_of_mem_pointsOver-and-2-more.md#frag-5a98ef0e) · `src/New/Congruences/Lifting/SafeMoves.lean`
+- [`liesOver_of_mem_pointsOver`, `liesOver_phi_pow_smul`, `projTrivial_sum_of_liesOver`](../SafeMoves.lean/10-liesOver_of_mem_pointsOver-and-2-more.md#frag-5a98ef0e) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`SidePairing.exists_isSafePath_of_stop`](../SafeMoves.lean/20-SidePairing.exists_isSafePath_of_stop.md#frag-a3fae3ea) · `src/New/Congruences/Lifting/SafeMoves.lean`
+- [`SidePairing.isScaledCupCoboundary_of_isSafePath`](../SafeMoves.lean/25-SidePairing.isScaledCupCoboundary_of_isSafePath.md#frag-4cf5914f) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`SidePairing.isScaledCupCoboundary_of_stops`](../SafeMoves.lean/26-SidePairing.isScaledCupCoboundary_of_stops.md#frag-d53fcf1c) · `src/New/Congruences/Lifting/SafeMoves.lean`
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: 810264c9152b
 ## 1 · `LiesOver` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5afe28e96b5c noted=5afe28e96b5c -->

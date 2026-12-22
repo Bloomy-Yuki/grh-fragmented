@@ -55,7 +55,7 @@ content_hash: ecc19257a9e1
 ## 1 · `equalRankThetaRatio_eq_of_signs_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2954f9f5bbe6 noted=2954f9f5bbe6 -->

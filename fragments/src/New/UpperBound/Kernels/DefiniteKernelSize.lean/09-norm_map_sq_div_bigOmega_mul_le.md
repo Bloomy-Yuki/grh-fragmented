@@ -51,7 +51,7 @@ content_hash: 9ec9dc86c680
 ## 1 · `norm_map_sq_div_bigOmega_mul_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1cda21023dc4 noted=1cda21023dc4 -->

@@ -51,7 +51,7 @@ content_hash: 9129a34320e6
 ## 1 · `smoothOfRelativeDimension_fibrePower_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7d3d5c92df64 noted=7d3d5c92df64 -->

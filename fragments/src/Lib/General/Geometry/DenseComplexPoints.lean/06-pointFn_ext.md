@@ -44,9 +44,9 @@ content_hash: f60e32b67d69
 - [`landsIn_basicOpen`](../LineBundles.lean/22-landsIn_basicOpen.md#frag-c9d00754) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
+- [`New.Variety.ThetaNull.exists_isLinearSystem`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/03-New.Variety.ThetaNull.exists_isLinearSystem.md#frag-da099ebd) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.exists_isThetaStructure`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-02aee4d4) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`ThetaTori.PeriodMap.multiplier_eq_of_pullback`](../../../Shimura/Uniformisation/TorusModel.lean/03-ThetaTori.PeriodMap.multiplier_eq_of_pullback.md#frag-901e1811) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`New.Variety.ThetaNull.exists_isLinearSystem`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/03-New.Variety.ThetaNull.exists_isLinearSystem.md#frag-da099ebd) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-12fc77cc"></a>

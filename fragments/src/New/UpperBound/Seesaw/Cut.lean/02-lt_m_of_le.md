@@ -40,18 +40,18 @@ content_hash: ef6a4ecaf4fd
 - [`m_eq_two_mul_varrho_add_two`](../../Objects/Columns.lean/47-m_eq_two_mul_varrho_add_two.md#frag-52959a74) · `src/New/UpperBound/Objects/Columns.lean`
 
 **Used by:**
+- [`isAdmissibleCombination_cutSumAt`](17-isAdmissibleCombination_cutSumAt.md#frag-7c60b01b)
 - [`integrable_unfoldStage_mul`](../SeesawIdentity.lean/12-integrable_unfoldStage_mul.md#frag-39be2bd8) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`integral_unfoldStageOn_mul_transposedLiftY`](../SeesawIdentity.lean/13-integral_unfoldStageOn_mul_transposedLiftY.md#frag-4a6673e1) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`isAdmissibleCombination_cutSumAt`](17-isAdmissibleCombination_cutSumAt.md#frag-7c60b01b)
-- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](../SeesawIdentity.lean/16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`integral_mul_liftY_poincareAt`](../SeesawIdentity.lean/15-integral_mul_liftY_poincareAt.md#frag-ef852225) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](../SeesawIdentity.lean/16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-7cd3c510"></a>
 ## 1 · `lt_m_of_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a16b969c4ebb noted=a16b969c4ebb -->

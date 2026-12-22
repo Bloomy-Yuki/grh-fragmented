@@ -50,7 +50,7 @@ content_hash: 7b86657af00e
 ## 1 · `teichmullerCoordinate_mul_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2000611795fe noted=2000611795fe -->

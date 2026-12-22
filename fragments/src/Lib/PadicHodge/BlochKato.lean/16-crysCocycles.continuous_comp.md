@@ -43,15 +43,15 @@ content_hash: 0b478e4e93f5
 - [`apply_mul`](04-apply_mul.md#frag-c6c4e400)
 
 **Used by:**
-- [`IsPotentiallyCrystalline.comp_mem_Z1`](17-IsPotentiallyCrystalline.comp_mem_Z1.md#frag-5551865d)
 - [`Period.IsPotentiallyCrystalline.cup_mem_B2_of_jump_pos`](../../ClassField/LocalDuality/CrystallineDuality.lean/29-Period.IsPotentiallyCrystalline.cup_mem_B2_of_jump_pos.md#frag-d44e328e) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`IsPotentiallyCrystalline.comp_mem_Z1`](17-IsPotentiallyCrystalline.comp_mem_Z1.md#frag-5551865d)
 <!-- /frag:links -->
 
 <a id="frag-390fa783"></a>
 ## 1 · `crysCocycles.continuous_comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=049b6baa07af noted=049b6baa07af -->

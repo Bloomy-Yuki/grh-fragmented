@@ -43,22 +43,22 @@ content_hash: e3f811b30124
 - [`exists_equiv_diagonal_signs`](14-exists_equiv_diagonal_signs.md#frag-5d7d129b)
 
 **Used by:**
-- [`lastPathBranching`](../../../Determinant/AuxiliaryForms/LastPath.lean/14-LastPathVector-and-3-more.md#frag-289268b2) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`modKernel_eq_columnLineKernel_mul`](../../../Determinant/AuxiliaryForms/DiagonalTurns.lean/17-modKernel_eq_columnLineKernel_mul.md#frag-729ff197) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`rowLineKernel_mul_modKernel`](../../../Determinant/AuxiliaryForms/DiagonalTurns.lean/18-rowLineKernel_mul_modKernel.md#frag-c9c7a671) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`diagonalPeriodForm_formRep`](../../../Determinant/AuxiliaryForms/GridFirstColumns.lean/06-diagonalPeriodForm_formRep.md#frag-2eb5a2ca) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`isProportional_lastPathPeriod`](../../../Determinant/AuxiliaryForms/LastPath.lean/37-isProportional_lastPathPeriod.md#frag-55abd114) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`diagonalPeriodForm`](../../../Determinant/AuxiliaryForms/PathData.lean/46-diagonalPeriodForm.md#frag-5e1232ad) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
-- [`modKernel_eq_columnLineKernel_mul`](../../../Determinant/AuxiliaryForms/DiagonalTurns.lean/17-modKernel_eq_columnLineKernel_mul.md#frag-61b20a75) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`rowLineKernel_mul_modKernel`](../../../Determinant/AuxiliaryForms/DiagonalTurns.lean/18-rowLineKernel_mul_modKernel.md#frag-64a0f22b) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`exists_integral_eq_lastPathPairing`](../../../Determinant/AuxiliaryForms/LastPath.lean/19-exists_integral_eq_lastPathPairing.md#frag-6b8446b2) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`gridSpace_diag`](../../../Determinant/AuxiliaryForms/PathData.lean/19-gridSpace_diag.md#frag-78209090) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`lastPathBranching`](../../../Determinant/AuxiliaryForms/LastPath.lean/14-LastPathVector-and-3-more.md#frag-289268b2) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`isBranchingPairing_lastPathBranching`](../../../Determinant/AuxiliaryForms/LastPath.lean/15-isBranchingPairing_lastPathBranching.md#frag-79e4da77) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`exists_integral_eq_lastPathPairing`](../../../Determinant/AuxiliaryForms/LastPath.lean/19-exists_integral_eq_lastPathPairing.md#frag-6b8446b2) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`isProportional_lastPathPeriod`](../../../Determinant/AuxiliaryForms/LastPath.lean/37-isProportional_lastPathPeriod.md#frag-55abd114) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`gridSpace_diag`](../../../Determinant/AuxiliaryForms/PathData.lean/19-gridSpace_diag.md#frag-78209090) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`diagonalPeriodForm`](../../../Determinant/AuxiliaryForms/PathData.lean/46-diagonalPeriodForm.md#frag-5e1232ad) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 <!-- /frag:links -->
 
 <a id="frag-cc378619"></a>
 ## 1 · `sumElim_gridSigns_comp_gridDiagEquiv_symm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0b8aa5c50dfc noted=0b8aa5c50dfc -->

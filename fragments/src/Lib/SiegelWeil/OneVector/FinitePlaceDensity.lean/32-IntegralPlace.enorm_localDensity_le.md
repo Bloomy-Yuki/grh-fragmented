@@ -46,7 +46,7 @@ content_hash: b3fdb84ac2f9
 ## 1 · `IntegralPlace.enorm_localDensity_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eeefe8052b67 noted=eeefe8052b67 -->

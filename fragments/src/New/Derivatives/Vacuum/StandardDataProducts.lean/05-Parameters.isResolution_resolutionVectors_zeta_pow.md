@@ -51,7 +51,7 @@ content_hash: edc335770806
 ## 1 · `Parameters.isResolution_resolutionVectors_zeta_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b042a1baaa4d noted=b042a1baaa4d -->

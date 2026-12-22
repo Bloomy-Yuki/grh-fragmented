@@ -46,16 +46,16 @@ content_hash: bf89fb33338b
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`LValueData.centralRep_mem_range_groupAlgAction`](../../../OneLift/HeckeValues/CentralAction.lean/09-LValueData.centralRep_mem_range_groupAlgAction.md#frag-12c16cc3) · `src/New/OneLift/HeckeValues/CentralAction.lean`
 - [`DescentPair.normalizedDescent_mul_eq_normalizedDescent_formAction`](04-DescentPair.normalizedDescent_mul_eq_normalizedDescent_formA.md#frag-ec473cd1)
 - [`DescentPair.thetaLift_formRep`](08-DescentPair.thetaLift_formRep.md#frag-fc71a5ed)
+- [`LValueData.centralRep_mem_range_groupAlgAction`](../../../OneLift/HeckeValues/CentralAction.lean/09-LValueData.centralRep_mem_range_groupAlgAction.md#frag-12c16cc3) · `src/New/OneLift/HeckeValues/CentralAction.lean`
 <!-- /frag:links -->
 
 <a id="frag-76d32471"></a>
 ## 1 · `DescentPair.coe_formAction` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=096cd524a513 noted=096cd524a513 -->

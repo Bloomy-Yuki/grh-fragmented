@@ -44,21 +44,21 @@ content_hash: a4081a149ceb
 - [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)
 
 **Used by:**
-- [`commute_E_sum_E_mul_mul_E`](11-commute_E_sum_E_mul_mul_E.md#frag-0e28b306)
 - [`New.sum_norm_sq_le_sum_re_inner_lie`](../HighestVectorsAndFiltration.lean/18-New.sum_norm_sq_le_sum_re_inner_lie.md#frag-38257b06) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`New.map_mem_orthogonal_filtration`](../HighestVectorsAndFiltration.lean/17-New.map_mem_orthogonal_filtration.md#frag-0396e9d3) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`GlModule.apply_mem_filtration_succ`](../HighestVectorsAndFiltration.lean/13-GlModule.apply_mem_filtration_succ.md#frag-0dceae58) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`exists_isUnitaryCasimirGe_generatedModule`](../KernelFixes.lean/16-exists_isUnitaryCasimirGe_generatedModule.md#frag-4cc9eea1) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`generatedModule`](17-generatedModule.md#frag-51b47024)
+- [`commute_E_sum_E_mul_mul_E`](11-commute_E_sum_E_mul_mul_E.md#frag-0e28b306)
 - [`HCParam.IsKHighest.apply_triangular`](../../Holomorphic/HighestVectorExtension.lean/16-HCParam.IsKHighest.apply_triangular.md#frag-5ebf74ce) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`GlModule.apply_mem_filtration_succ`](../HighestVectorsAndFiltration.lean/13-GlModule.apply_mem_filtration_succ.md#frag-0dceae58) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`HCParam.IsKHighest.norm_apply_le_mul_norm`](../HighestVectorsAndFiltration.lean/14-HCParam.IsKHighest.norm_apply_le_mul_norm.md#frag-a7bda0bb) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`New.map_mem_orthogonal_filtration`](../HighestVectorsAndFiltration.lean/17-New.map_mem_orthogonal_filtration.md#frag-0396e9d3) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`exists_isUnitaryCasimirGe_generatedModule`](../KernelFixes.lean/16-exists_isUnitaryCasimirGe_generatedModule.md#frag-4cc9eea1) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`casimirK_one_adTwist`](13-casimirK_one_adTwist.md#frag-c5db130b)
-- [`HCParam.IsKHighest.isKDominant_of_isUnitaryRep`](../KernelFixes.lean/12-HCParam.IsKHighest.isKDominant_of_isUnitaryRep.md#frag-8b296c40) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`generatedModule`](17-generatedModule.md#frag-51b47024)
 - [`New.IsDetectingFamily.mul_E`](../HighestVectorsAndFiltration.lean/20-New.IsDetectingFamily.mul_E.md#frag-afb70bc4) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`E_mem_filtration`](15-E_mem_filtration.md#frag-9012c254)
+- [`HCParam.IsKHighest.isKDominant_of_isUnitaryRep`](../KernelFixes.lean/12-HCParam.IsKHighest.isKDominant_of_isUnitaryRep.md#frag-8b296c40) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`GlModule.E_self_E_apply_eq_smul`](../HighestVectorsAndFiltration.lean/03-GlModule.E_self_E_apply_eq_smul.md#frag-e1761399) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`HCParam.exists_highest_vector`](../HighestVectorsAndFiltration.lean/04-HCParam.exists_highest_vector.md#frag-98d4051f) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`HCParam.IsKHighest.filtration_le_of_word_mem`](../HighestVectorsAndFiltration.lean/07-HCParam.IsKHighest.filtration_le_of_word_mem.md#frag-be6c1e36) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`GlModule.E_self_E_apply_eq_smul`](../HighestVectorsAndFiltration.lean/03-GlModule.E_self_E_apply_eq_smul.md#frag-e1761399) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`E_mem_filtration`](15-E_mem_filtration.md#frag-9012c254)
 <!-- /frag:links -->
 
 <a id="frag-e51eab82"></a>

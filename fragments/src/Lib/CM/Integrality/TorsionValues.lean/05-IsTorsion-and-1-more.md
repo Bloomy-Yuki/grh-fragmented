@@ -40,35 +40,35 @@ content_hash: daa7d8ecb430
 - [`Λ`, `twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
-- [`IsTorsion.of_mem`, `IsTorsion.natCast_mul`, `IsTorsion.neg`](06-IsTorsion.of_mem-and-2-more.md#frag-0c2f806c)
-- [`isTorsion_halvingPoint`](../IntegralSections.lean/16-two_pow_mul_halvingPoint-and-5-more.md#frag-0e7448da) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`HasIntegralValues`](14-HasIntegralValues.md#frag-1414eebd)
-- [`norm_coeff_le_one_of_hasIntegralValues`](../IntegralSections.lean/24-norm_coeff_le_one_of_hasIntegralValues.md#frag-2007ecf9) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`norm_torsionValue_sigma_sq_t`](../../FormalGroup/InseparableDegree.lean/15-norm_torsionValue_sigma_sq_t.md#frag-2041588f) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
-- [`IsTorsion.mul_of_isogeny`](08-IsTorsion.mul_of_isogeny.md#frag-338ab4c9)
 - [`isTorsion_t_div`](../../FormalGroup/InseparableDegree.lean/16-isTorsion_t_div.md#frag-66b1aa45) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
-- [`exists_rescale_twistedTranslate_eq_theta_pow_mul`](../IsogenyIntegrality.lean/07-exists_rescale_twistedTranslate_eq_theta_pow_mul.md#frag-6e3b4810) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
-- [`norm_squarePair_add_of_mem`](19-norm_squarePair_add_of_mem.md#frag-6f500a18)
-- [`norm_translatedX_le_one`, `norm_translatedY_le_one`, `add_t_notMem_of_norm_eq_one`](../IntegralSections.lean/20-add_t_notMem_of_norm_eq_one-and-2-more.md#frag-7887c91e) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`max_norm_torsionValue`](27-max_norm_torsionValue.md#frag-7b234247)
-- [`norm_torsionValue_twistedTranslate`](13-norm_torsionValue_twistedTranslate.md#frag-836031bd)
-- [`norm_squarePair`](26-norm_squarePair.md#frag-8370cfa3)
-- [`HasIntegralValues.translate`](16-HasIntegralValues.translate.md#frag-c7e52df7)
 - [`HasIntegralValues.norm_le_one_of_eq_theta_pow_mul`](../IntegralSections.lean/13-HasIntegralValues.norm_le_one_of_eq_theta_pow_mul.md#frag-e04b9f9d) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`isTorsion_halvingPoint`](../IntegralSections.lean/16-two_pow_mul_halvingPoint-and-5-more.md#frag-0e7448da) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`norm_translatedX_le_one`, `norm_translatedY_le_one`, `add_t_notMem_of_norm_eq_one`](../IntegralSections.lean/20-add_t_notMem_of_norm_eq_one-and-2-more.md#frag-7887c91e) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`norm_coeff_le_one_of_hasIntegralValues`](../IntegralSections.lean/24-norm_coeff_le_one_of_hasIntegralValues.md#frag-2007ecf9) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`exists_rescale_twistedTranslate_eq_theta_pow_mul`](../IsogenyIntegrality.lean/07-exists_rescale_twistedTranslate_eq_theta_pow_mul.md#frag-6e3b4810) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
+- [`IsTorsion.of_mem`, `IsTorsion.natCast_mul`, `IsTorsion.neg`](06-IsTorsion.of_mem-and-2-more.md#frag-0c2f806c)
 - [`IsTorsion.add`](07-IsTorsion.add.md#frag-e05d1abf)
-- [`norm_torsionValue_sigma_halvingPoint`](../IntegralSections.lean/19-norm_torsionValue_sigma_halvingPoint.md#frag-17b3ae4e) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`torsionValue_theta_two_mul`, `torsionValue_two_mul`](20-torsionValue_two_mul-and-1-more.md#frag-2cf4a20c)
-- [`torsionValue_pow`, `torsionValue_comp_isogeny`, `torsionValue_eq_mul_theta_pow`, `torsionValue_mul`](10-torsionValue_mul-and-3-more.md#frag-530ae1c6)
+- [`IsTorsion.mul_of_isogeny`](08-IsTorsion.mul_of_isogeny.md#frag-338ab4c9)
+- [`norm_torsionValue_twistedTranslate`](13-norm_torsionValue_twistedTranslate.md#frag-836031bd)
+- [`HasIntegralValues`](14-HasIntegralValues.md#frag-1414eebd)
+- [`HasIntegralValues.translate`](16-HasIntegralValues.translate.md#frag-c7e52df7)
+- [`norm_squarePair_add_of_mem`](19-norm_squarePair_add_of_mem.md#frag-6f500a18)
+- [`norm_squarePair`](26-norm_squarePair.md#frag-8370cfa3)
+- [`max_norm_torsionValue`](27-max_norm_torsionValue.md#frag-7b234247)
+- [`exists_rescale_sigma_sq_eq`](../../FormalGroup/InseparableDegree.lean/17-exists_rescale_sigma_sq_eq.md#frag-d7893eb6) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
 - [`torsionValue_theta_neg`](../IntegralSections.lean/12-torsionValue_theta_neg.md#frag-6353fdcf) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`hasIntegralValues_translatedYThetaCube`](30-hasIntegralValues_translatedYThetaCube.md#frag-76c407fe)
-- [`torsionValue_twistedTranslate`](12-torsionValue_twistedTranslate.md#frag-7ac827c8)
-- [`norm_torsionValue_theta_halvingPoint`](../IntegralSections.lean/18-norm_torsionValue_theta_halvingPoint.md#frag-87fd3c80) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`squarePair`](17-squarePair.md#frag-898cc3d9)
-- [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4)
+- [`norm_torsionValue_theta_halvingPoint`](../IntegralSections.lean/18-norm_torsionValue_theta_halvingPoint.md#frag-93072f38) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`norm_torsionValue_sigma_halvingPoint`](../IntegralSections.lean/19-norm_torsionValue_sigma_halvingPoint.md#frag-17b3ae4e) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`norm_deriv_translatedX_halvingPoint`](../IntegralSections.lean/22-norm_deriv_translatedX_halvingPoint.md#frag-af5f2e52) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4)
+- [`torsionValue_mul`, `torsionValue_pow`, `torsionValue_eq_mul_theta_pow`, `torsionValue_comp_isogeny`](10-torsionValue_mul-and-3-more.md#frag-c523d984)
+- [`torsionValue_twistedTranslate`](12-torsionValue_twistedTranslate.md#frag-7ac827c8)
+- [`squarePair`](17-squarePair.md#frag-898cc3d9)
+- [`torsionValue_two_mul`, `torsionValue_theta_two_mul`](20-torsionValue_two_mul-and-1-more.md#frag-5dec7f6b)
 - [`torsionValue_sigma_two_mul_sq`](21-torsionValue_sigma_two_mul_sq.md#frag-b2f2fcaa)
 - [`torsionValue_translatedYThetaCube_sq_add`](29-torsionValue_translatedYThetaCube_sq_add.md#frag-b9954dbf)
-- [`exists_rescale_sigma_sq_eq`](../../FormalGroup/InseparableDegree.lean/17-exists_rescale_sigma_sq_eq.md#frag-d7893eb6) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
+- [`hasIntegralValues_translatedYThetaCube`](30-hasIntegralValues_translatedYThetaCube.md#frag-76c407fe)
 <!-- /frag:links -->
 
 <a id="frag-77d875d3"></a>

@@ -46,10 +46,10 @@ content_hash: 7ccab3f90c6c
 - [`isAdicComplete`](../../../General/Algebra/AdicCompletion.lean/25-exists_approx-and-3-more.md#frag-e7e8c8f4) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`New.Period.exists_norm_thetaBdR_mul_le`](../../Limit/TraceLimit.lean/02-New.Period.exists_norm_thetaBdR_mul_le.md#frag-02c41807) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`exists_isHodgeFrame`](../../Crystalline/HodgeTateJumps.lean/09-exists_isHodgeFrame.md#frag-5bcd8a08) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
-- [`BdR.exists_sub_mem_of_smul_sub_mem`](../../TateSen.lean/17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-5f361128) · `src/Lib/PadicHodge/TateSen.lean`
+- [`New.Period.exists_norm_thetaBdR_mul_le`](../../Limit/TraceLimit.lean/02-New.Period.exists_norm_thetaBdR_mul_le.md#frag-02c41807) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`BdRPlus.exists_associated_xi_pow`](45-BdRPlus.exists_associated_xi_pow.md#frag-82c39d16)
+- [`BdR.exists_sub_mem_of_smul_sub_mem`](../../TateSen.lean/17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-5f361128) · `src/Lib/PadicHodge/TateSen.lean`
 <!-- /frag:links -->
 
 <a id="frag-7cdb8a59"></a>

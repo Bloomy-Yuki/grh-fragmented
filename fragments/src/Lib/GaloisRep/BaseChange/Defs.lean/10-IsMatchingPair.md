@@ -43,20 +43,20 @@ content_hash: 75110beb1ad5
 
 **Used by:**
 - [`IsMatchingPairAbove`](../CommutingHeckeFamilies.lean/08-IsMatchingPairAbove.md#frag-179b61d5) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
-- [`New.twisted_trace_identity`](../TwistedTraceIdentity.lean/24-New.twisted_trace_identity.md#frag-4bcdda4f) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`IsMatchingPairAbove.mul_mul`](../PrimeDegreeTransfer.lean/15-IsMatchingPairAbove.mul_mul.md#frag-4f1b0473) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`New.cocyclesSplit_and_isMatchingPair_of_congruence`](../CongruenceLevelMatching.lean/10-New.cocyclesSplit_and_isMatchingPair_of_congruence.md#frag-62ddb70c) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`IsMatchingPair.mul`](../GlobalRoot.lean/12-IsMatchingPair.mul.md#frag-915ff6a9) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
-- [`IsTransferLevel`](../PrimeDegreeTransfer.lean/22-IsTransferLevel.md#frag-b8357bb5) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`isLocalMatching_empty`](../PrimeDegreeTransfer.lean/04-isLocalMatching_empty.md#frag-d97d0544) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`IsMatchingPairAbove.mul_mul`](../PrimeDegreeTransfer.lean/15-IsMatchingPairAbove.mul_mul.md#frag-7726f1d5) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`IsTransferLevel`](../PrimeDegreeTransfer.lean/22-IsTransferLevel.md#frag-b8357bb5) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`New.exists_isMatchingRoots`](../TwistedTraceIdentity.lean/22-New.exists_isMatchingRoots.md#frag-dc8fed19) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`New.twisted_trace_identity`](../TwistedTraceIdentity.lean/24-New.twisted_trace_identity.md#frag-4bcdda4f) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-aa37290e"></a>
 ## 1 · `IsMatchingPair` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=376ce73b21df noted=376ce73b21df -->

@@ -43,34 +43,34 @@ content_hash: 74fb63df957c
 - [`ratCoordMatrix_inclX`](08-ratCoordMatrix_inclX.md#frag-07a2f4e0)
 
 **Used by:**
-- [`sourceFn_mul_inclX`, `sourceFn_inclX`](../Equivariant.lean/26-sourceFn_inclX-and-5-more.md#frag-00bfebc5) · `src/Lib/Weil/Periods/Equivariant.lean`
-- [`sourceFn_classSection`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/14-sourceFn_classSection.md#frag-0924589c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`mul_inv_inclX_besselProj_mem_unipotent`](37-mul_inv_inclX_besselProj_mem_unipotent-and-1-more.md#frag-0b392ca4)
-- [`besselProj_inclX`](35-adeleMatrix_besselProj-and-2-more.md#frag-1069a869)
-- [`leviPart_mul_inclX`](../Equivariant.lean/04-leviPart_mul_inclX.md#frag-22930081) · `src/Lib/Weil/Periods/Equivariant.lean`
-- [`IsEquivariant.eq_sourceFn`](../Equivariant.lean/28-IsEquivariant.eq_sourceFn.md#frag-2bb1de2c) · `src/Lib/Weil/Periods/Equivariant.lean`
-- [`inclX_mem_ratBessel`](22-inclX_mem_ratBessel.md#frag-3b0e96a0)
 - [`isCocompact_ratBessel`](../BesselIntegral.lean/04-isCocompact_ratBessel.md#frag-4634a575) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`besselRealToPi_surjective`](../../../../New/Spanning/Unfolding/BesselFormula.lean/14-besselRealToPi_surjective.md#frag-6773b2b8) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`isEquivariant_sourceFn`](../Equivariant.lean/27-isEquivariant_sourceFn.md#frag-6b3453ed) · `src/Lib/Weil/Periods/Equivariant.lean`
-- [`besselChar_mul_inv_inclX`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/06-besselChar_inclX-and-1-more.md#frag-73d8293a) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`integral_besselMeasure_eq_of_mean`](../BesselIntegral.lean/12-integral_besselMeasure_eq_of_mean.md#frag-960b1d1d) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`exists_besselGroup_proj`](38-exists_besselGroup_proj.md#frag-a1d8f13d)
-- [`sourceFn_gramForm_mul_inclX`](../Equivariant.lean/25-sourceFn_gramForm_mul_inclX.md#frag-ad63e90a) · `src/Lib/Weil/Periods/Equivariant.lean`
-- [`leviPart_snd_eq_one`](../Equivariant.lean/07-leviPart_snd_eq_one.md#frag-b25ffebb) · `src/Lib/Weil/Periods/Equivariant.lean`
-- [`exists_finite_representatives`](../LatticeBounds.lean/10-exists_finite_representatives.md#frag-c553b94e) · `src/Lib/Weil/Periods/LatticeBounds.lean`
-- [`sourceFn_mul_of_mem_stdPrincipalLevel`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/19-sourceFn_mul_of_mem_stdPrincipalLevel.md#frag-cebce67d) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`sourceFn_mul`](../Equivariant.lean/24-sourceFn_mul.md#frag-dbc35ae4) · `src/Lib/Weil/Periods/Equivariant.lean`
 - [`leviPart_inclX`](../Equivariant.lean/03-continuous_leviPart-and-4-more.md#frag-e2bc6a10) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`leviPart_mul_inclX`](../Equivariant.lean/04-leviPart_mul_inclX.md#frag-22930081) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`leviPart_snd_eq_one`](../Equivariant.lean/07-leviPart_snd_eq_one.md#frag-b25ffebb) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`sourceFn_mul`](../Equivariant.lean/24-sourceFn_mul.md#frag-dbc35ae4) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`sourceFn_gramForm_mul_inclX`](../Equivariant.lean/25-sourceFn_gramForm_mul_inclX.md#frag-ad63e90a) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`sourceFn_inclX`, `sourceFn_mul_inclX`](../Equivariant.lean/26-sourceFn_inclX-and-5-more.md#frag-99ef9766) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`isEquivariant_sourceFn`](../Equivariant.lean/27-isEquivariant_sourceFn.md#frag-6b3453ed) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`IsEquivariant.eq_sourceFn`](../Equivariant.lean/28-IsEquivariant.eq_sourceFn.md#frag-845861f5) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`inclX_mem_ratBessel`](22-inclX_mem_ratBessel.md#frag-3b0e96a0)
+- [`besselProj_inclX`](35-adeleMatrix_besselProj-and-2-more.md#frag-1069a869)
+- [`mul_inv_inclX_besselProj_mem_unipotent`](37-mul_inv_inclX_besselProj_mem_unipotent-and-1-more.md#frag-0b392ca4)
+- [`exists_besselGroup_proj`](38-exists_besselGroup_proj.md#frag-a1d8f13d)
+- [`exists_finite_representatives`](../LatticeBounds.lean/10-exists_finite_representatives.md#frag-c553b94e) · `src/Lib/Weil/Periods/LatticeBounds.lean`
+- [`besselRealToPi_surjective`](../../../../New/Spanning/Unfolding/BesselFormula.lean/14-besselRealToPi_surjective.md#frag-6773b2b8) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`besselChar_mul_inv_inclX`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/06-besselChar_inclX-and-1-more.md#frag-73d8293a) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`classPoint_mem_besselFin`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/10-classPoint_eq_inclXFin-and-3-more.md#frag-f18992cb) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`sourceFn_classSection`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/14-sourceFn_classSection.md#frag-0924589c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`sourceFn_mul_of_mem_stdPrincipalLevel`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/19-sourceFn_mul_of_mem_stdPrincipalLevel.md#frag-cebce67d) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-9bc9aef5) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-0b643693"></a>
 ## 1 · `inclX_mem_besselGroup` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=223f34933a2b noted=223f34933a2b -->

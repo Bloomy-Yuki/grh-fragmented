@@ -47,7 +47,7 @@ content_hash: 397b02681692
 ## 1 · `gammaWeight_pos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2a38cd7c5d74 noted=2a38cd7c5d74 -->

@@ -40,8 +40,8 @@ content_hash: 9c520eca706c
 - [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`lowColumns_le`](10-lowColumns_le.md#frag-0ec3e4a6)
 - [`mul_weight_le_lowBoxes`](09-mul_weight_le_lowBoxes.md#frag-cb2b6113)
+- [`lowColumns_le`](10-lowColumns_le.md#frag-0ec3e4a6)
 - [`lowBoxes_le`](11-lowBoxes_le.md#frag-e675d5bd)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 9c520eca706c
 ## 1 · `k_mem_range_n_succ` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=78cdcc0706f4 noted=78cdcc0706f4 -->

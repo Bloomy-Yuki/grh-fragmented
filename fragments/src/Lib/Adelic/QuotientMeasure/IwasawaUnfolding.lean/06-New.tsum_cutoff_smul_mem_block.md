@@ -46,7 +46,7 @@ content_hash: d4bf7ca28fa7
 ## 1 · `New.tsum_cutoff_smul_mem_block` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=63c4f1a58b89 noted=63c4f1a58b89 -->

@@ -59,7 +59,7 @@ content_hash: bee3aa802c47
 ## 1 · `exists_finHeisenbergOp_rho_eq_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e204cb30093c noted=e204cb30093c -->

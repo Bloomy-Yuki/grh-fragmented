@@ -49,8 +49,8 @@ content_hash: a3f761f8e62e
 - [`CriticalPair.lValueProd_eq_mul_prod_ratio_sq`](../../../OneLift/HeckeValues/TwistedRatio.lean/21-CriticalPair.lValueProd_eq_mul_prod_ratio_sq.md#frag-e071c5c4) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 
 **Used by:**
-- [`CriticalPair.lValueProd_mul_zpow_eq`](23-CriticalPair.lValueProd_mul_zpow_eq.md#frag-4e73a92c)
 - [`CriticalPair.hasAbsUpToNormPower_of_norm_sq_eq_lValueProd`](12-CriticalPair.hasAbsUpToNormPower_of_norm_sq_eq_lValueProd.md#frag-c945d756)
+- [`CriticalPair.lValueProd_mul_zpow_eq`](23-CriticalPair.lValueProd_mul_zpow_eq.md#frag-4e73a92c)
 <!-- /frag:links -->
 
 <a id="frag-21e31bd6"></a>

@@ -59,7 +59,7 @@ content_hash: 56e35cf1790e
 ## 1 · `pointsOver_raisedOrdersAtZero_nonempty` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5340bd66f4c2 noted=5340bd66f4c2 -->

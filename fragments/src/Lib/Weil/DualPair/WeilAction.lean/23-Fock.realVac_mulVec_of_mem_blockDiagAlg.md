@@ -51,7 +51,7 @@ content_hash: fae4ece8c569
 ## 1 · `Fock.realVac_mulVec_of_mem_blockDiagAlg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e2c17c434845 noted=e2c17c434845 -->

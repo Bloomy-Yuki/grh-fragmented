@@ -42,18 +42,18 @@ content_hash: f00ddace9623
 
 **Used by:**
 - [`Variety.exists_thetaFamily_of_points`](../FamilyFromPoints.lean/28-Variety.exists_thetaFamily_of_points.md#frag-29d0bdf5) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`exists_isFlatClosure`](31-exists_isFlatClosure.md#frag-5318b35a)
-- [`exists_isCutOutAt_and_hasPeakCharts`](../UniversalFamily.lean/06-exists_isCutOutAt_and_hasPeakCharts.md#frag-6123756c) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 - [`isCutOut_of_isCutOutAt`](19-isCutOut_of_isCutOutAt.md#frag-7b68069b)
-- [`exists_hasThetaFibres`](../UniversalFamily.lean/17-exists_hasThetaFibres.md#frag-a78ee850) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 - [`flat_snd_and_iInf_ker_eq_of_isCutOutAt`](29-flat_snd_and_iInf_ker_eq_of_isCutOutAt.md#frag-b9d76ae2)
+- [`exists_isFlatClosure`](31-exists_isFlatClosure.md#frag-e8f2e5ab)
+- [`exists_isCutOutAt_and_hasPeakCharts`](../UniversalFamily.lean/06-exists_isCutOutAt_and_hasPeakCharts.md#frag-6123756c) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`exists_hasThetaFibres`](../UniversalFamily.lean/17-exists_hasThetaFibres.md#frag-a78ee850) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 <!-- /frag:links -->
 
 <a id="frag-2f67d902"></a>
 ## 1 · `IsCutOutAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=71a587fca514 noted=71a587fca514 -->

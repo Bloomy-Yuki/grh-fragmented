@@ -29,7 +29,7 @@
 | 17 | [`mul_sub_one_mul_le_two_pow_of_le`](17-mul_sub_one_mul_le_two_pow_of_le.md) | lemma | 394–411 | — | — | ⬜ | *not described yet* |
 | 18 | [`exists_isStickelbergerBound`](18-exists_isStickelbergerBound.md) | lemma | 414–492 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ZeroSymmetry.lean](../../Analytic/ZeroSymmetry.lean/README.md)
+**Uses files:** [`src/Lib/Analytic/ZeroSymmetry.lean`](../../Analytic/ZeroSymmetry.lean/README.md)
 
-**Used by files:** [SelmerModules.lean](../../GaloisRep/Main/SelmerModules.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Main/SelmerModules.lean`](../../GaloisRep/Main/SelmerModules.lean/README.md)
 <!-- /frag:index -->

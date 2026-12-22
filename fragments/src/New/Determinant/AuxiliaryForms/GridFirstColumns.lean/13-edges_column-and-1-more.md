@@ -44,10 +44,10 @@ content_hash: fbe7071260b8
 - [`TwoGridPath.edges`](../PathData.lean/44-TwoGridPath.edges.md#frag-3f5690c2) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
-- [`pairing_transposedChain_eq_sum`](21-pairing_transposedChain_eq_sum.md#frag-a4b760d6)
 - [`transposedChain_eq_sum`](19-transposedChain_eq_sum.md#frag-ff56c0e5)
-- [`isPathDatum_firstPathDatum`](27-isPathDatum_firstPathDatum.md#frag-aba71ddf)
+- [`pairing_transposedChain_eq_sum`](21-pairing_transposedChain_eq_sum.md#frag-a4b760d6)
 - [`firstPointDatum_invariant`](23-firstPointDatum_invariant.md#frag-ea4e3c4c)
+- [`isPathDatum_firstPathDatum`](27-isPathDatum_firstPathDatum.md#frag-aba71ddf)
 <!-- /frag:links -->
 
 <a id="frag-027d0a0e"></a>

@@ -55,7 +55,7 @@ content_hash: 2e1dbd327ceb
 ## 1 · `LValueData.relIndex_descentResidueLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=66196be43e65 noted=66196be43e65 -->

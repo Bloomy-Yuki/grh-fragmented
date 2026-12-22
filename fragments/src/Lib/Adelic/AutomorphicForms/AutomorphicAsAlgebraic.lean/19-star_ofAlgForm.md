@@ -52,7 +52,7 @@ content_hash: 4f931cd238ba
 ## 1 · `star_ofAlgForm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7604c94de52b noted=7604c94de52b -->

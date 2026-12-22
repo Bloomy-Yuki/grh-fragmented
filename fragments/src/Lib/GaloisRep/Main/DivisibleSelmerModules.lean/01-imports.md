@@ -39,15 +39,15 @@ content_hash: ede9ccac3f6b
 - [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/GaloisRep/Main/SelmerModules.lean`](../SelmerModules.lean/README.md)
+- [`src/Lib/General/Algebra/BlockFittingBound.lean`](../../../General/Algebra/BlockFittingBound.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-0991a7d8"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=00b52cff2453 noted=00b52cff2453 -->
@@ -59,10 +59,7 @@ import Lib.General.Algebra.BlockFittingBound
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-16c10157"></a>

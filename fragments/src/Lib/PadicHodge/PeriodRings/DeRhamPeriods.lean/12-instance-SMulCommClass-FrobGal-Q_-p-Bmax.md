@@ -48,7 +48,7 @@ content_hash: 97d7923181a7
 ## 1 · `instance : SMulCommClass FrobGal ℚ_[p] Bmax` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8e3d705b0d5c noted=8e3d705b0d5c -->

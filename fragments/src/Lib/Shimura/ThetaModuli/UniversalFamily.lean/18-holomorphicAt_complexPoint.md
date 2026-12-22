@@ -50,8 +50,8 @@ content_hash: 4e700f464d00
 - [`isHomogeneousCoords_complexPoint`](12-isLinearSystem_coordBundle-and-1-more.md#frag-76928bc3)
 
 **Used by:**
-- [`exists_finite_isDenseFamily`](22-exists_finite_isDenseFamily.md#frag-0458fe0a)
 - [`holomorphicAt_uniformisation`](19-holomorphicAt_uniformisation.md#frag-3f2dd963)
+- [`exists_finite_isDenseFamily`](22-exists_finite_isDenseFamily.md#frag-0458fe0a)
 <!-- /frag:links -->
 
 <a id="frag-b5c1d358"></a>

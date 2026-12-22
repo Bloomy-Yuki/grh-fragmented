@@ -56,7 +56,7 @@ content_hash: ebd24b55dcf8
 ## 1 · `exists_theta_evaluation` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=83dee0399806 noted=83dee0399806 -->

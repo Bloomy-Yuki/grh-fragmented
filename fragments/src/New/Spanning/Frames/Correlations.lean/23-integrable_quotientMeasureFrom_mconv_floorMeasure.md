@@ -52,7 +52,7 @@ content_hash: 4e21cbadb792
 ## 1 · `integrable_quotientMeasureFrom_mconv_floorMeasure` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0768e08bc62d noted=0768e08bc62d -->

@@ -41,18 +41,18 @@ content_hash: b747a30d4031
 - [`betaK`](../ImaginaryQuadraticField.lean/16-betaK.md#frag-97775e3a) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
-- [`multiplier_eq_canonicalMultiplier`](../../../CM/Sigma/ThetaSections.lean/30-multiplier_eq_canonicalMultiplier.md#frag-0af3d253) · `src/Lib/CM/Sigma/ThetaSections.lean`
-- [`norm_sqrt_mul_coeff_two_negLogTheta_le_one`](../../../CM/Integrality/LogTheta.lean/21-norm_sqrt_mul_coeff_two_negLogTheta_le_one.md#frag-39bdf78e) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`mul_t_sub_t_mem`](../../../CM/FiniteLattices.lean/04-mul_t_sub_t_mem.md#frag-7b32a264) · `src/Lib/CM/FiniteLattices.lean`
 - [`one_sub_eq_quadGen_or_conj`, `mem_quadInt_of_eq_quadGen_or_conj`](../../../CM/GoodReduction.lean/29-isOrderTwo_t-and-3-more.md#frag-9918c6cb) · `src/Lib/CM/GoodReduction.lean`
+- [`norm_sqrt_mul_coeff_two_negLogTheta_le_one`](../../../CM/Integrality/LogTheta.lean/21-norm_sqrt_mul_coeff_two_negLogTheta_le_one.md#frag-39bdf78e) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`multiplier_quadGen_mul`](../../../CM/Sigma/ThetaSections.lean/28-multiplier_quadGen_mul.md#frag-db4439dd) · `src/Lib/CM/Sigma/ThetaSections.lean`
-- [`CMLattice.exists_latticeModule_eq_scaledIdeal`](../../../CM/GoodReduction.lean/12-CMLattice.exists_latticeModule_eq_scaledIdeal.md#frag-147d82bb) · `src/Lib/CM/GoodReduction.lean`
-- [`thetaQuotient_eq_one`](../../../CM/ConjugateCurve.lean/20-thetaQuotient_eq_one.md#frag-89ec5321) · `src/Lib/CM/ConjugateCurve.lean`
+- [`multiplier_eq_canonicalMultiplier`](../../../CM/Sigma/ThetaSections.lean/30-multiplier_eq_canonicalMultiplier.md#frag-0af3d253) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`exists_galConjugate_of_g₂_g₃`](../../../CM/ConjugateCurve.lean/13-exists_galConjugate_of_g2_g3.md#frag-90dd55cd) · `src/Lib/CM/ConjugateCurve.lean`
+- [`thetaQuotient_eq_one`](../../../CM/ConjugateCurve.lean/20-thetaQuotient_eq_one.md#frag-89ec5321) · `src/Lib/CM/ConjugateCurve.lean`
+- [`CMLattice.exists_latticeModule_eq_scaledIdeal`](../../../CM/GoodReduction.lean/12-CMLattice.exists_latticeModule_eq_scaledIdeal.md#frag-147d82bb) · `src/Lib/CM/GoodReduction.lean`
 - [`exists_int_twistedTranslate_theta_eq_neg_one_zpow`](../../../CM/Sigma/ThetaSections.lean/31-exists_int_twistedTranslate_theta_eq_neg_one_zpow.md#frag-d80f3c92) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`exists_pow_add_conj_pow_eq_intCast`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/22-exists_pow_add_conj_pow_eq_intCast-and-1-more.md#frag-e466fbcb) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`insepDegree_piPrime_le`](../../../CM/FormalGroup/InseparableDegree.lean/22-insepDegree_piPrime_le.md#frag-143a5dce) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
 - [`isTorsion_t_div`](../../../CM/FormalGroup/InseparableDegree.lean/16-isTorsion_t_div.md#frag-66b1aa45) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
+- [`insepDegree_piPrime_le`](../../../CM/FormalGroup/InseparableDegree.lean/22-insepDegree_piPrime_le.md#frag-143a5dce) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
 - [`CMLattice.exists_prod_twistedTranslate_eq_thetaProd_mul`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/06-CMLattice.exists_prod_twistedTranslate_eq_thetaProd_mul.md#frag-aac84a88) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 <!-- /frag:links -->
 

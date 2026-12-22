@@ -52,7 +52,7 @@ content_hash: 2b9f8b8e33dd
 ## 1 · `realCoords_mul_realHomeomorph` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d4bc5d073551 noted=d4bc5d073551 -->

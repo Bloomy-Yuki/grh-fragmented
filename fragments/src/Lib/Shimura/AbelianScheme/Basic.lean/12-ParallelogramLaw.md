@@ -39,20 +39,20 @@ content_hash: 28aa28c27cb5
 - [`atPoint`](11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e)
 
 **Used by:**
-- [`HasClassLaws`](../../ThetaModuli/PELThetaTori.lean/09-HasClassLaws.md#frag-38eeaaea) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`Pic.ParallelogramLaw.nsmul_pairing_eq_pairing_nsmul`](../Pairings.lean/05-Pic.ParallelogramLaw.nsmul_pairing_eq_pairing_nsmul.md#frag-42317572) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
-- [`Pic.ParallelogramLaw.pairing_nsmul_left`](../Pairings.lean/04-Pic.ParallelogramLaw.pairing_nsmul_left.md#frag-497e59fb) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
-- [`Variety.exists_uniformisation_pullback_of_isSeparatingFamily`](../../ThetaModuli/FamilyFromPoints.lean/26-Variety.exists_uniformisation_pullback_of_isSeparatingFamily.md#frag-735d8e05) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`parallelogramLaw`](../../ThetaModuli/PELThetaTori.lean/10-parallelogramLaw-and-1-more.md#frag-ad8a7b71) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`Pic.ParallelogramLaw.pairing_add_add_pairing_sub`](../Pairings.lean/03-Pic.ParallelogramLaw.pairing_add_add_pairing_sub.md#frag-bc10a5b4) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`Pic.ParallelogramLaw.pairing_nsmul_left`](../Pairings.lean/04-Pic.ParallelogramLaw.pairing_nsmul_left.md#frag-497e59fb) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`Pic.ParallelogramLaw.nsmul_pairing_eq_pairing_nsmul`](../Pairings.lean/05-Pic.ParallelogramLaw.nsmul_pairing_eq_pairing_nsmul.md#frag-42317572) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 - [`pull_nsmul_eq_sq_smul`](../Pairings.lean/11-pull_nsmul_eq_sq_smul.md#frag-f3f7f19e) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`Variety.exists_uniformisation_pullback_of_isSeparatingFamily`](../../ThetaModuli/FamilyFromPoints.lean/26-Variety.exists_uniformisation_pullback_of_isSeparatingFamily.md#frag-735d8e05) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`HasClassLaws`](../../ThetaModuli/PELThetaTori.lean/09-HasClassLaws.md#frag-38eeaaea) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`parallelogramLaw`](../../ThetaModuli/PELThetaTori.lean/10-parallelogramLaw-and-1-more.md#frag-ad8a7b71) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 <!-- /frag:links -->
 
 <a id="frag-bba27ab5"></a>
 ## 1 · `ParallelogramLaw` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=41291810067b noted=41291810067b -->

@@ -46,7 +46,7 @@ content_hash: 3ed2e2818463
 ## 1 · `lintegral_eq_lintegral_two_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4ad4b06037e9 noted=4ad4b06037e9 -->

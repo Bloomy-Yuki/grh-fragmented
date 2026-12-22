@@ -47,8 +47,8 @@ Such a slow-variation condition is what a Tauberian theorem needs.
 - [`intervalIntegrable_countError_div_sq`](05-intervalIntegrable_countError_div_sq.md#frag-634ca41c)
 
 **Used by:**
-- [`abs_primeRemainder_exp_sub_le`](08-abs_primeRemainder_exp_sub_le.md#frag-0e6ce435)
 - [`primeRemainder_sub_primeRemainder_floor_le`](../../OneSidedBound.lean/06-primeRemainder_sub_primeRemainder_floor_le.md#frag-f35c3816) · `src/New/Reduction/OneSidedBound.lean`
+- [`abs_primeRemainder_exp_sub_le`](08-abs_primeRemainder_exp_sub_le.md#frag-0e6ce435)
 <!-- /frag:links -->
 
 <a id="frag-ab1eec50"></a>

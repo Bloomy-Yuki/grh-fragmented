@@ -53,7 +53,7 @@ content_hash: ea06912f0dd8
 ## 1 · `apply_γ_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b276f27640ee noted=b276f27640ee -->

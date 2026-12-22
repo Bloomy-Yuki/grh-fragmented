@@ -40,15 +40,15 @@ content_hash: b9d2b8141c41
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`](../../GaloisRepresentations/SelmerHypotheses.lean/README.md)
+- [`src/New/Congruences/LocalLoss/CrystallineCocycles.lean`](../CrystallineCocycles.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-71b02a0a"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8fb9bf6872f1 noted=8fb9bf6872f1 -->
@@ -60,10 +60,7 @@ import New.Congruences.LocalLoss.CrystallineCocycles
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-06371cc0"></a>

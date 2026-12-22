@@ -50,7 +50,7 @@ content_hash: 8442e85feedb
 ## 1 · `infiniteDet_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=25683d9076ff noted=25683d9076ff -->

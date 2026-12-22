@@ -43,16 +43,16 @@ content_hash: 09acf158c222
 - [`placeGraph_unique`](../PlaceSpace.lean/20-placeGraph_unique.md#frag-de07dc2e) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 
 **Used by:**
-- [`New.Variety.ResiduePlace.valueMap`](06-New.Variety.ResiduePlace.valueMap.md#frag-96fe71b6)
-- [`New.Variety.ResiduePlace.extendedIdeal_le_ker_residueValue_comp`](05-New.Variety.ResiduePlace.extendedIdeal_le_ker_residueValue_c.md#frag-975d39a6)
 - [`New.Variety.ResiduePlace.residueValue_apply`](04-New.Variety.ResiduePlace.residueValue_apply.md#frag-ae9d4348)
+- [`New.Variety.ResiduePlace.extendedIdeal_le_ker_residueValue_comp`](05-New.Variety.ResiduePlace.extendedIdeal_le_ker_residueValue_c.md#frag-975d39a6)
+- [`New.Variety.ResiduePlace.valueMap`](06-New.Variety.ResiduePlace.valueMap.md#frag-96fe71b6)
 <!-- /frag:links -->
 
 <a id="frag-d8f0cfee"></a>
 ## 1 · `New.Variety.ResiduePlace.residueValue` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b3b28914a741 noted=b3b28914a741 -->

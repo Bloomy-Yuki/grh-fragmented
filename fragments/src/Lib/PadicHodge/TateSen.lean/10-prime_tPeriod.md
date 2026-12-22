@@ -41,18 +41,18 @@ content_hash: e6295661989c
 - [`BdRPlus.prime_xi`](../PeriodRings/CrystallineRings.lean/47-BdRPlus.prime_xi.md#frag-1784b7b5) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 
 **Used by:**
-- [`exists_isHodgeFrame`](../Crystalline/HodgeTateJumps.lean/09-exists_isHodgeFrame.md#frag-5bcd8a08) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
-- [`BdR.exists_sub_mem_of_smul_sub_mem`](17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-5f361128)
-- [`tUnit`](11-tUnit-and-1-more.md#frag-6c9d2943)
-- [`hodgeMatrix_mul_map_updateCol`](../Crystalline/HodgeTateJumps.lean/08-hodgeMatrix_mul_map_updateCol.md#frag-b108a821) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`exists_eq_hodgeMatrix`](../Crystalline/HodgeTateJumps.lean/06-exists_eq_hodgeMatrix.md#frag-c80e92df) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`hodgeMatrix_mul_map_updateCol`](../Crystalline/HodgeTateJumps.lean/08-hodgeMatrix_mul_map_updateCol.md#frag-b108a821) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`exists_isHodgeFrame`](../Crystalline/HodgeTateJumps.lean/09-exists_isHodgeFrame.md#frag-5bcd8a08) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`tUnit`](11-tUnit-and-1-more.md#frag-6c9d2943)
+- [`BdR.exists_sub_mem_of_smul_sub_mem`](17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-5f361128)
 <!-- /frag:links -->
 
 <a id="frag-3013d8ae"></a>
 ## 1 · `prime_tPeriod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=abba9a259334 noted=abba9a259334 -->

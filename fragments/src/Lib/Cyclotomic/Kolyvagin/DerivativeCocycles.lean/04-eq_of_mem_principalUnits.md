@@ -44,9 +44,9 @@ content_hash: 5728a0c60303
 - [`ext`](../../../ClassField/GaloisCohomology/KummerCyclicClasses.lean/02-ext.md#frag-330b9a07) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 
 **Used by:**
+- [`exponent_eq_of_inertia`](24-exponent_eq_of_inertia.md#frag-cf3223d1)
 - [`sum_mul_commutatorLog_eq_of_isJacobiFamily`](37-sum_mul_commutatorLog_eq_of_isJacobiFamily.md#frag-b1cf1bd9)
 - [`reciprocity_mod_ell`](../ReciprocityComponentBounds.lean/17-reciprocity_mod_ell.md#frag-b983ef6f) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`exponent_eq_of_inertia`](24-exponent_eq_of_inertia.md#frag-cf3223d1)
 <!-- /frag:links -->
 
 <a id="frag-bda558bc"></a>

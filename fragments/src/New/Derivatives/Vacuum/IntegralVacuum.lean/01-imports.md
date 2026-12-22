@@ -35,16 +35,17 @@ content_hash: 8259c3644194
 <!-- frag:links -->
 **Source:** [`src/New/Derivatives/Vacuum/IntegralVacuum.lean` L2–56](../../../../../../src/New/Derivatives/Vacuum/IntegralVacuum.lean#L2-L56) · **File overview:** [IntegralVacuum.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/CM/FiniteLattices.lean`](../../../../Lib/CM/FiniteLattices.lean/README.md)
+- [`src/Lib/Weil/Construction/CanonicalTheta.lean`](../../../../Lib/Weil/Construction/CanonicalTheta.lean/README.md)
+- [`src/New/Derivatives/Vacuum/TightFrames.lean`](../TightFrames.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-9694b25d"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c62922389da6 noted=c62922389da6 -->
@@ -57,10 +58,7 @@ import New.Derivatives.Vacuum.TightFrames
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-37317b2b"></a>

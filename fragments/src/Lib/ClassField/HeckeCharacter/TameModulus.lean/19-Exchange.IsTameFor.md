@@ -45,43 +45,43 @@ content_hash: 67fb2cd66b75
 - [`Modulus.charOfTamePart`](18-Modulus.charOfTamePart.md#frag-9ef1e76d)
 
 **Used by:**
-- [`mul`, `inv`](21-inv-and-1-more.md#frag-01dee822)
-- [`isPrimitiveMulChar_of_isTameFor`](../../../../New/Determinant/Chain/Moduli.lean/21-isPrimitiveMulChar_of_isTameFor.md#frag-06e16865) · `src/New/Determinant/Chain/Moduli.lean`
-- [`exists_mul_stdClassSum_eq_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/24-exists_mul_stdClassSum_eq_integral_modKernel.md#frag-107902ee) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`isTameFor_twistedChiMPow`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/33-isTameFor_twistedChiMPow.md#frag-13fcf867) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`inv`, `mul`](21-inv-and-1-more.md#frag-ae3ccaf1)
+- [`apply_det`](22-apply_det.md#frag-f7b5d7e3)
+- [`exists_squareLaw_triangleTransposedLift`](../../../../New/Determinant/Chain/ChainNorms.lean/07-exists_squareLaw_triangleTransposedLift.md#frag-7b131f6b) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_squareLaw_triangleReversedLift`](../../../../New/Determinant/Chain/ChainNorms.lean/09-exists_squareLaw_triangleReversedLift.md#frag-dcca0a6d) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`exists_triangleLift_triangleReversedLift_comm`](../../../../New/Determinant/Chain/ChainNorms.lean/11-exists_triangleLift_triangleReversedLift_comm.md#frag-16ac2058) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`IsSquare`](../../../../New/Determinant/Exchange/OneSquare.lean/27-IsSquare.md#frag-174ad5bc) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`isPrimitiveMulChar_of_isTameFor`](../../../../New/Determinant/Chain/Moduli.lean/21-isPrimitiveMulChar_of_isTameFor.md#frag-06e16865) · `src/New/Determinant/Chain/Moduli.lean`
+- [`CriticalPair.isTameFor_mul`, `CriticalPair.isTameFor_mul_inv`](../../../../New/Determinant/Chain/Moduli.lean/22-CriticalPair.isTameFor_mul-and-1-more.md#frag-84d66c52) · `src/New/Determinant/Chain/Moduli.lean`
 - [`CriticalPair.isTameFor_mul_and_lValueProd_eq`](../../../../New/Determinant/Chain/Moduli.lean/24-CriticalPair.isTameFor_mul_and_lValueProd_eq.md#frag-29f72ba2) · `src/New/Determinant/Chain/Moduli.lean`
-- [`fixesLeft_modKernelStdSpace`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/16-fixesLeft_modKernelStdSpace.md#frag-2ccee2ae) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
+- [`CriticalPair.isTameFor_inv_mul_pow`](../../../../New/Determinant/Chain/Moduli.lean/25-CriticalPair.isTameFor_inv_mul_pow.md#frag-c26d790e) · `src/New/Determinant/Chain/Moduli.lean`
+- [`integral_modKernel_stackedDetProd`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/21-integral_modKernel_stackedDetProd.md#frag-5c32ed51) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`exists_stdClassSum_eq_of_exchange`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/22-exists_stdClassSum_eq_of_exchange.md#frag-fed9e059) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`exists_stdClassSum_eq_mul_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/23-exists_stdClassSum_eq_mul_integral_modKernel.md#frag-7c0599da) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`exists_mul_stdClassSum_eq_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/24-exists_mul_stdClassSum_eq_integral_modKernel.md#frag-69db6b27) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`IsTameFor.exists_inv_rankTwist_inv`](../../../../New/Determinant/Exchange/OneSquare.lean/06-IsTameFor.exists_inv_rankTwist_inv.md#frag-7335a3f5) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`pairTransposedLift_comp_pairLift_mul`](../../../../New/Determinant/Exchange/OneSquare.lean/22-pairTransposedLift_comp_pairLift_mul.md#frag-2eaaafab) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`pairLift_comp_pairTransposedLift_mul`](../../../../New/Determinant/Exchange/OneSquare.lean/23-pairLift_comp_pairTransposedLift_mul.md#frag-3d6bb6c7) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`stdClassSum_rowStabilizer_eq`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/17-stdClassSum_rowStabilizer_eq.md#frag-3e748f3f) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
-- [`integral_modKernel_stackedDetProd`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/21-integral_modKernel_stackedDetProd.md#frag-5c32ed51) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`IsTameFor.exists_inv_rankTwist_inv`](../../../../New/Determinant/Exchange/OneSquare.lean/06-IsTameFor.exists_inv_rankTwist_inv.md#frag-7335a3f5) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`CriticalPair.isTameFor_mul_inv`, `CriticalPair.isTameFor_mul`](../../../../New/Determinant/Chain/Moduli.lean/22-CriticalPair.isTameFor_mul-and-1-more.md#frag-784cb6bc) · `src/New/Determinant/Chain/Moduli.lean`
-- [`exists_squareLaw_triangleTransposedLift`](../../../../New/Determinant/Chain/ChainNorms.lean/07-exists_squareLaw_triangleTransposedLift.md#frag-7b131f6b) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`exists_stdClassSum_eq_mul_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/23-exists_stdClassSum_eq_mul_integral_modKernel.md#frag-7c0599da) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`one_square_identity_of_isEdgeFamily`](../../../../New/Determinant/Exchange/OneSquare.lean/30-one_square_identity_of_isEdgeFamily.md#frag-86fea685) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`exists_mul_stdClassSum_eq_carrierForm`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/08-exists_mul_stdClassSum_eq_carrierForm.md#frag-89dd3204) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-8a59476a) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`isTameFor_of_hasWeight`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/32-isTameFor_of_hasWeight.md#frag-9cc94010) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
-- [`exists_mul_stdClassSum_modKernelStdSpace_eq_one`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/06-exists_mul_stdClassSum_modKernelStdSpace_eq_one.md#frag-a0238dc8) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`exchange_theorem`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/27-exchange_theorem.md#frag-aa84aa83) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`CriticalPair.isTameFor_inv_mul_pow`](../../../../New/Determinant/Chain/Moduli.lean/25-CriticalPair.isTameFor_inv_mul_pow.md#frag-c26d790e) · `src/New/Determinant/Chain/Moduli.lean`
-- [`exchange_identity`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/28-exchange_identity.md#frag-c3d766f0) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`isTameFor_twistedChiMPow_mul_carrierChar`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/23-isTameFor_twistedChiMPow_mul_carrierChar.md#frag-c977d369) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`exists_squareLaw_triangleReversedLift`](../../../../New/Determinant/Chain/ChainNorms.lean/09-exists_squareLaw_triangleReversedLift.md#frag-dcca0a6d) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`IsSquare`](../../../../New/Determinant/Exchange/OneSquare.lean/27-IsSquare.md#frag-174ad5bc) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`equivariant_and_exists_sum_eq_of_areMatched`](../../../../New/Determinant/Exchange/OneSquare.lean/29-equivariant_and_exists_sum_eq_of_areMatched.md#frag-dfbc7979) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`one_square_identity_of_isEdgeFamily`](../../../../New/Determinant/Exchange/OneSquare.lean/30-one_square_identity_of_isEdgeFamily.md#frag-86fea685) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`exchange_theorem`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/27-exchange_theorem.md#frag-aa84aa83) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exchange_identity`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/28-exchange_identity.md#frag-c3d766f0) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`isTameFor_of_hasWeight`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/32-isTameFor_of_hasWeight.md#frag-9cc94010) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`isTameFor_twistedChiMPow`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/33-isTameFor_twistedChiMPow.md#frag-13fcf867) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`fixesLeft_modKernelStdSpace`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/16-fixesLeft_modKernelStdSpace.md#frag-2ccee2ae) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
+- [`stdClassSum_rowStabilizer_eq`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/17-stdClassSum_rowStabilizer_eq.md#frag-3e748f3f) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
+- [`exists_mul_stdClassSum_modKernelStdSpace_eq_one`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/06-exists_mul_stdClassSum_modKernelStdSpace_eq_one.md#frag-a0238dc8) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`exists_mul_stdClassSum_eq_carrierForm`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/08-exists_mul_stdClassSum_eq_carrierForm.md#frag-89dd3204) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`carrierForm_mem_rapidOfLevel_and_isAdelicHol`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/09-carrierForm_mem_rapidOfLevel_and_isAdelicHol.md#frag-f34adbda) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`apply_det`](22-apply_det.md#frag-f7b5d7e3)
-- [`exists_stdClassSum_eq_of_exchange`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/22-exists_stdClassSum_eq_of_exchange.md#frag-fed9e059) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`isTameFor_twistedChiMPow_mul_carrierChar`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/23-isTameFor_twistedChiMPow_mul_carrierChar.md#frag-c977d369) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-8a59476a) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-30469a25"></a>
 ## 1 · `Exchange.IsTameFor` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4e0897cf8cc2 noted=4e0897cf8cc2 -->

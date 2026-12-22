@@ -43,8 +43,8 @@ content_hash: dd98260e18f1
 - [`asAlgebraHom_eq_sum`](19-IsClassFunction.commute-and-1-more.md#frag-498893a3)
 
 **Used by:**
-- [`sum_norm_sq_coeff_of_isCentralProj`](../../../../New/Spanning/Unfolding/Moments.lean/26-sum_norm_sq_coeff_of_isCentralProj.md#frag-5b52ee0a) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`New.IsCentralProj.exists_character_eq_and_finrank_le_card`](43-New.IsCentralProj.exists_character_eq_and_finrank_le_card.md#frag-662e01bd)
+- [`sum_norm_sq_coeff_of_isCentralProj`](../../../../New/Spanning/Unfolding/Moments.lean/26-sum_norm_sq_coeff_of_isCentralProj.md#frag-5b52ee0a) · `src/New/Spanning/Unfolding/Moments.lean`
 <!-- /frag:links -->
 
 <a id="frag-72cfa0f8"></a>

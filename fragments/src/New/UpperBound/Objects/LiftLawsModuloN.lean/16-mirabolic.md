@@ -40,23 +40,23 @@ content_hash: 210d3b878cf7
 - [`reductionGL`, `inclGL`](09-inclGL-and-2-more.md#frag-c55ebe90)
 
 **Used by:**
-- [`upOperator_mem_sourceForm`](../../Divisibility/SetupAtLevel.lean/13-upOperator_mem_sourceForm.md#frag-25494853) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`directDatum_ne_zero_of_mem_mirabolic`](31-directDatum_ne_zero_of_mem_mirabolic.md#frag-370d992f)
-- [`exists_inclGL_eq_conj_diagNInv`](32-exists_inclGL_eq_conj_diagNInv.md#frag-471b5dbf)
-- [`conjEmbedGL_mem_levelX`](../../Divisibility/SetupAtLevel.lean/12-conjEmbedGL_mem_supportedOn-and-1-more.md#frag-69c6c2ae) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`mem_mirabolic`](17-mem_mirabolic.md#frag-83c859d7)
 - [`atPlaces_conj_mem_mirabolic`](../../Divisibility/SetupAtLevel.lean/09-atPlaces_conj_mem_mirabolic.md#frag-94712efc) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`mem_levelX_of_mem_mirabolic`](../../Divisibility/SetupAtLevel.lean/10-mem_levelX_of_mem_mirabolic.md#frag-9e885b87) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`conjEmbedGL_mem_levelX`](../../Divisibility/SetupAtLevel.lean/12-conjEmbedGL_mem_supportedOn-and-1-more.md#frag-69c6c2ae) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`upOperator_mem_sourceForm`](../../Divisibility/SetupAtLevel.lean/13-upOperator_mem_sourceForm.md#frag-25494853) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`mem_mirabolic`](17-mem_mirabolic.md#frag-83c859d7)
+- [`directDatum_ne_zero_of_mem_mirabolic`](31-directDatum_ne_zero_of_mem_mirabolic.md#frag-370d992f)
+- [`exists_inclGL_eq_conj_diagNInv`](32-exists_inclGL_eq_conj_diagNInv.md#frag-471b5dbf)
 - [`directDatum_mul_mul_of_mem_mirabolic`](33-directDatum_mul_mul_of_mem_mirabolic.md#frag-a34029ed)
 - [`mirrorDatum_mul_mul_of_mem_mirabolic`](34-mirrorDatum_mul_mul_of_mem_mirabolic.md#frag-ca2dd537)
-- [`mirabolic_fix_upOperator`](35-mirabolic_fix_upOperator.md#frag-d2119160)
+- [`mirabolic_fix_upOperator`](35-mirabolic_fix_upOperator.md#frag-e7521022)
 <!-- /frag:links -->
 
 <a id="frag-2e5ddc43"></a>
 ## 1 · `mirabolic` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f1e400f01547 noted=f1e400f01547 -->

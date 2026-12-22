@@ -33,7 +33,7 @@
 | 21 | [`mem_thetaMultiples_of_jetSeries_eq_prod`](21-mem_thetaMultiples_of_jetSeries_eq_prod.md) | lemma | 476–508 | — | — | ⬜ | *not described yet* |
 | 22 | [`exists_jetSeries_map_eq_thetaProd_pow_mul`](22-exists_jetSeries_map_eq_thetaProd_pow_mul.md) | lemma | 511–586 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [JetIntegrality.lean](../JetIntegrality.lean/README.md) · [ShortVectors.lean](../ShortVectors.lean/README.md)
+**Uses files:** [`src/New/Derivatives/Vacuum/JetIntegrality.lean`](../JetIntegrality.lean/README.md) · [`src/New/Derivatives/Vacuum/ShortVectors.lean`](../ShortVectors.lean/README.md)
 
-**Used by files:** [Divisibility.lean](../Divisibility.lean/README.md)
+**Used by files:** [`src/New/Derivatives/Vacuum/Divisibility.lean`](../Divisibility.lean/README.md)
 <!-- /frag:index -->

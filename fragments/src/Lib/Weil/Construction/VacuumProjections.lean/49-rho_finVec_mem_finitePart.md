@@ -42,21 +42,21 @@ content_hash: 82b56801058e
 - [`finHeisenbergOp_mem_finitePart`](47-finHeisenbergOp_mem_finitePart.md#frag-2d0b6a93)
 
 **Used by:**
-- [`zeroTermFin_mem_finitePart`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/06-zeroTermFin_mem_finitePart.md#frag-53970cbd) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`IsResolutionProduct.jetSeries_translate`](../../../../New/Derivatives/Vacuum/TightFrames.lean/35-IsResolutionProduct.jetSeries_translate.md#frag-87408e53) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`map_apply_finVec`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/07-map_apply_finVec.md#frag-98803a61) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`Space.schrodingerOp_mem_finitePart_of_mem`](../../MixedModel/NamedData.lean/19-Space.schrodingerOp_mem_finitePart_of_mem-and-1-more.md#frag-9d779c74) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`Space.exists_entireTheta_eq_of_isThetaFunction`](../FourierInversion.lean/21-Space.exists_entireTheta_eq_of_isThetaFunction.md#frag-a8f2e3b5) · `src/Lib/Weil/Construction/FourierInversion.lean`
-- [`Parameters.norm_jet_translate_le`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/23-Parameters.norm_jet_translate_le.md#frag-de53b7b8) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`New.Parameters.exists_isJetConjugation`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/04-New.Parameters.exists_isJetConjugation.md#frag-f343c5be) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`Space.schrodingerOp_mem_finitePart_of_mem`](../../MixedModel/NamedData.lean/19-Space.schrodingerOp_mem_finitePart_of_mem-and-1-more.md#frag-9d779c74) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`IsResolutionProduct.jetSeries_translate`](../../../../New/Derivatives/Vacuum/TightFrames.lean/35-IsResolutionProduct.jetSeries_translate.md#frag-87408e53) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`New.Space.map_selfDualAddChar_of_isJetConjugate`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/03-New.Space.map_selfDualAddChar_of_isJetConjugate.md#frag-fe37433f) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`New.Parameters.exists_isJetConjugation`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/04-New.Parameters.exists_isJetConjugation.md#frag-f343c5be) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`map_apply_finVec`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/07-map_apply_finVec.md#frag-98803a61) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`Parameters.norm_jet_translate_le`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/23-Parameters.norm_jet_translate_le.md#frag-de53b7b8) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`zeroTermFin_mem_finitePart`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/06-zeroTermFin_mem_finitePart.md#frag-53970cbd) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 <!-- /frag:links -->
 
 <a id="frag-f5adb0a6"></a>
 ## 1 · `rho_finVec_mem_finitePart` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5e89bfafc702 noted=5e89bfafc702 -->

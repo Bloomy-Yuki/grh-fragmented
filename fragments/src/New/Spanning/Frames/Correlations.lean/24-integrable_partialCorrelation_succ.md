@@ -52,7 +52,7 @@ content_hash: 151ee8923762
 ## 1 · `integrable_partialCorrelation_succ` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=10263c65ea03 noted=10263c65ea03 -->

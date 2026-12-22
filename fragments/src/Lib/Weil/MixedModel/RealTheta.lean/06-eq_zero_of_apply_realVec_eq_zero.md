@@ -46,9 +46,9 @@ content_hash: 3ff0e9b62425
 - [`data_ext`](../../Construction/AdelicRepresentation.lean/46-apply_eq_rawTheta-and-6-more.md#frag-5a63dcf5) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
-- [`exists_projOn_eq_pairTheta_ne_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/04-exists_projOn_eq_pairTheta_ne_zero.md#frag-6c479fc4) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`eq_zero_of_jetSeries_eq_zero`](../../../../New/Derivatives/Vacuum/TightFrames.lean/22-eq_zero_of_jetSeries_eq_zero.md#frag-76087723) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`Space.injective_entireThetaHom`](../../Construction/ThetaDictionary.lean/33-Space.entireThetaHom_apply-and-3-more.md#frag-e0c228d1) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`eq_zero_of_jetSeries_eq_zero`](../../../../New/Derivatives/Vacuum/TightFrames.lean/22-eq_zero_of_jetSeries_eq_zero.md#frag-76087723) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`exists_projOn_eq_pairTheta_ne_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/04-exists_projOn_eq_pairTheta_ne_zero.md#frag-6c479fc4) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-2bbed9bb"></a>

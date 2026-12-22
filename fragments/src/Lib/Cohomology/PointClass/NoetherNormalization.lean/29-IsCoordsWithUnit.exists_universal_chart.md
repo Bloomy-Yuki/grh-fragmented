@@ -47,8 +47,8 @@ content_hash: c1667bbe37ec
 
 **Used by:**
 - [`IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSolution`](30-IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSo.md#frag-151fae96)
-- [`New.Variety.CutsOutLocus.exists_point_of_isUnit_coord`](../ProjectiveSpace.lean/20-New.Variety.CutsOutLocus.exists_point_of_isUnit_coord.md#frag-71c3b378) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 - [`IsCoordsWithUnit.exists_mem_open_of_isUnit`](31-IsCoordsWithUnit.exists_mem_open_of_isUnit.md#frag-a1a434af)
+- [`New.Variety.CutsOutLocus.exists_point_of_isUnit_coord`](../ProjectiveSpace.lean/20-New.Variety.CutsOutLocus.exists_point_of_isUnit_coord.md#frag-71c3b378) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 <!-- /frag:links -->
 
 <a id="frag-6b0849c2"></a>

@@ -49,7 +49,7 @@ content_hash: e2323eb530e5
 ## 1 · `proj_comp_boundaryFromCoker` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=63e00e040cd8 noted=63e00e040cd8 -->

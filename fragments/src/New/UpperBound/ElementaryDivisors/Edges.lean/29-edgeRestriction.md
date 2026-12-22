@@ -42,23 +42,23 @@ content_hash: 8ab20b605709
 
 **Used by:**
 - [`originFunctions`](30-originFunctions.md#frag-064bd2b4)
-- [`IsLargeDegree.exists_basis_det_dvd`](../ElementaryDivisorTheorem.lean/41-IsLargeDegree.exists_basis_det_dvd.md#frag-122295cc) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 - [`edgeRestriction_mulVec_apply`](31-edgeRestriction_mulVec_apply.md#frag-3012a50e)
-- [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](../ElementaryDivisorTheorem.lean/45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-3b06e852) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 - [`transpose_edgeRestriction_mulVec`](32-transpose_edgeRestriction_mulVec.md#frag-709729e7)
-- [`IsEdgePairing.edgeHeckeOperator_regroup`](../ElementaryDivisorTheorem.lean/39-IsEdgePairing.edgeHeckeOperator_regroup.md#frag-71f877fb) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`exists_originFunctions_factorization_det_dvd`](36-exists_originFunctions_factorization_det_dvd.md#frag-80f582eb)
-- [`mulVec_mulVec_eq_self_of_mem_originFunctions`](37-mulVec_mulVec_eq_self_of_mem_originFunctions.md#frag-90519eee)
-- [`apply_mem_allEdgesForms`](34-apply_mem_allEdgesForms.md#frag-adf78ee6)
-- [`elementary_divisors`](../ElementaryDivisorTheorem.lean/47-elementary_divisors.md#frag-afd5065d) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 - [`dvd_depthScaling_mulVec_of_dvd_edgeRestriction`](33-dvd_depthScaling_mulVec_of_dvd_edgeRestriction.md#frag-dddfa781)
+- [`apply_mem_allEdgesForms`](34-apply_mem_allEdgesForms.md#frag-adf78ee6)
+- [`exists_originFunctions_factorization_det_dvd`](36-exists_originFunctions_factorization_det_dvd.md#frag-a759e476)
+- [`mulVec_mulVec_eq_self_of_mem_originFunctions`](37-mulVec_mulVec_eq_self_of_mem_originFunctions.md#frag-90519eee)
+- [`IsEdgePairing.edgeHeckeOperator_regroup`](../ElementaryDivisorTheorem.lean/39-IsEdgePairing.edgeHeckeOperator_regroup.md#frag-b564ad29) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`IsLargeDegree.exists_basis_det_dvd`](../ElementaryDivisorTheorem.lean/41-IsLargeDegree.exists_basis_det_dvd.md#frag-122295cc) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](../ElementaryDivisorTheorem.lean/45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-71937a64) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`elementary_divisors`](../ElementaryDivisorTheorem.lean/47-elementary_divisors.md#frag-afd5065d) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-9987c360"></a>
 ## 1 · `edgeRestriction` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9db908bf6ea0 noted=9db908bf6ea0 -->

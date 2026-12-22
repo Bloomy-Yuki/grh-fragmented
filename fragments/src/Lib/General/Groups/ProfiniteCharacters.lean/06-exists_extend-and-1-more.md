@@ -39,22 +39,22 @@ content_hash: 62c52f1beb51
 - [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
-- [`Period.exists_div_rootOfUnity`](../../../ClassField/LocalDuality/CrystallineDuality.lean/25-Period.exists_div_rootOfUnity.md#frag-18637ba3) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`New.exists_monoidHom_extend`](27-New.exists_monoidHom_extend.md#frag-1ced91a4)
 - [`pow_le_card_reductions_mul`](../../../ClassField/GreenbergWiles/RelationsModL.lean/05-pow_le_card_reductions_mul.md#frag-a3f4c341) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`Period.exists_div_rootOfUnity`](../../../ClassField/LocalDuality/CrystallineDuality.lean/25-Period.exists_div_rootOfUnity.md#frag-18637ba3) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`card_mul_card_le_of_le_pairingAnnihilator`](../../../ClassField/LocalDuality/DualityInequality.lean/06-card_mul_card_le_of_le_pairingAnnihilator.md#frag-ad1bed37) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 - [`existsUnique_unramified_char`](../../../ClassField/Places/LocalFields.lean/22-existsUnique_unramified_char.md#frag-b6e2e02a) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`reciprocity_mod_ell`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/17-reciprocity_mod_ell.md#frag-b983ef6f) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`New.Selmer.eq_zero_of_forall_mem_Z1_of_mem_evenClasses`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/10-New.Selmer.eq_zero_of_forall_mem_Z1_of_mem_evenClasses.md#frag-34a3667e) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
+- [`New.exists_monoidHom_extend`](27-New.exists_monoidHom_extend.md#frag-1ced91a4)
 - [`QZChar.eq_zero_of_unramified_off`](../../../ClassField/Global/ExistenceTheorem.lean/09-QZChar.eq_zero_of_unramified_off.md#frag-41ada139) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_zero`](../../../ClassField/GreenbergWiles/SplitPrimeReciprocity.lean/26-IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_z.md#frag-4fe32d2a) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
-- [`OddPart.exists_detecting_points_hom`](../../../ClassField/Global/ExistenceTheorem.lean/36-OddPart.exists_detecting_points_hom.md#frag-635f9f53) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`mem_sup_of_kummerChar_artinMap_eq_one`](../../../ClassField/Global/ExistenceTheorem.lean/25-mem_sup_of_kummerChar_artinMap_eq_one.md#frag-947b035b) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`OddPart.exists_detecting_points_hom`](../../../ClassField/Global/ExistenceTheorem.lean/36-OddPart.exists_detecting_points_hom.md#frag-635f9f53) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_zero`](../../../ClassField/GreenbergWiles/SplitPrimeReciprocity.lean/26-IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_z.md#frag-4fe32d2a) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`eq_zero_of_evalCup_eq_zero_of_trivialOn`](../../../ClassField/LocalDuality/DualityInequality.lean/05-eq_zero_of_evalCup_eq_zero_of_trivialOn.md#frag-a516dbb0) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`exists_apply_ne_zero_of_notMem_ker`](18-exists_apply_ne_zero_of_notMem_ker.md#frag-a5877a01)
-- [`eq_zero_of_forall_hom_zmod_eq_zero`](../../../../New/Congruences/Selmer/OneSystem.lean/15-eq_zero_of_forall_hom_zmod_eq_zero.md#frag-d0612510) · `src/New/Congruences/Selmer/OneSystem.lean`
-- [`exists_isCuspidalType`](../../../GaloisRep/Main/CuspidalTypes.lean/05-exists_isCuspidalType.md#frag-f02656b7) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
 - [`artin_reciprocity_of_mem_component`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/14-artin_reciprocity_of_mem_component.md#frag-f3329d24) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`exists_isCuspidalType`](../../../GaloisRep/Main/CuspidalTypes.lean/05-exists_isCuspidalType.md#frag-f02656b7) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
+- [`exists_apply_ne_zero_of_notMem_ker`](18-exists_apply_ne_zero_of_notMem_ker.md#frag-a5877a01)
+- [`New.Selmer.eq_zero_of_forall_mem_Z1_of_mem_evenClasses`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/10-New.Selmer.eq_zero_of_forall_mem_Z1_of_mem_evenClasses.md#frag-34a3667e) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
+- [`eq_zero_of_forall_hom_zmod_eq_zero`](../../../../New/Congruences/Selmer/OneSystem.lean/15-eq_zero_of_forall_hom_zmod_eq_zero.md#frag-d0612510) · `src/New/Congruences/Selmer/OneSystem.lean`
 <!-- /frag:links -->
 
 <a id="frag-50a7e4cb"></a>

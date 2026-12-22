@@ -44,9 +44,9 @@ content_hash: 2705b0551db7
 - [`smul_tUnit_zpow`](../../TateSen.lean/16-smul_tUnit_zpow.md#frag-15fd6388) · `src/Lib/PadicHodge/TateSen.lean`
 
 **Used by:**
-- [`galMonoid_smul_mem_hodgeFil`](15-smul_phiInvToBdR-and-2-more.md#frag-01805d10)
 - [`pow_smul_mem_span_of_mem_valueFieldPoints`](../FrameTheorem.lean/28-pow_smul_mem_span_of_mem_valueFieldPoints.md#frag-b6e79942) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`smul_mem_kisinAinf`](../FrameTheorem.lean/44-smul_mem_kisinAinf.md#frag-da95811f) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`galMonoid_smul_mem_hodgeFil`](15-smul_phiInvToBdR-and-2-more.md#frag-01805d10)
 <!-- /frag:links -->
 
 <a id="frag-99a4930c"></a>

@@ -47,11 +47,11 @@ The product runs over the primes $l\lt x_1$ that do not split in $K$, and $l=N$.
 
 **Used by:**
 - [`log_invGainFactor_le`](09-log_invGainFactor_le.md#frag-4178d27f)
+- [`norm_invGainFactor`](10-norm_invGainFactor.md#frag-d96b815a)
 - [`normalizedPoincare_mem_integralVectors`](18-normalizedPoincare_mem_integralVectors.md#frag-5d89f66d)
-- [`norm_invGainFactor`](10-norm_invGainFactor.md#frag-84d6d78b)
-- [`normSqAt_normalizedPoincare`](15-normSqAt_normalizedPoincare.md#frag-21c8367a)
-- [`normalizedPoincare`](11-seesawConst-and-3-more.md#frag-2e504d55)
 - [`invGainFactor_pos`](07-invGainFactor_pos.md#frag-3bbe9a49)
+- [`normalizedPoincare`](11-seesawConst-and-3-more.md#frag-2e504d55)
+- [`normSqAt_normalizedPoincare`](15-normSqAt_normalizedPoincare.md#frag-21c8367a)
 <!-- /frag:links -->
 
 <a id="frag-824f6625"></a>

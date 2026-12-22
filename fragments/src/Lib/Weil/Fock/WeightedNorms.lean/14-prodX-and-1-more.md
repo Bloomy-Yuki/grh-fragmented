@@ -40,8 +40,8 @@ content_hash: addefc3ffc4d
 - [`polyVector`](../Basic.lean/26-polyVector.md#frag-5dc10160) · `src/Lib/Weil/Fock/Basic.lean`
 
 **Used by:**
-- [`exists_tendsto_fockMoment`](17-exists_tendsto_fockMoment.md#frag-22221df9)
 - [`smul_one_sub_partialKernelOp_apply`](15-smul_one_sub_partialKernelOp_apply.md#frag-cf57c1d6)
+- [`exists_tendsto_fockMoment`](17-exists_tendsto_fockMoment.md#frag-22221df9)
 <!-- /frag:links -->
 
 <a id="frag-29e2a5a1"></a>

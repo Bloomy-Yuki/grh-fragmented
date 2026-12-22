@@ -54,8 +54,8 @@ content_hash: ed1a4f21df4e
 - [`IsCompleteTorsionFree.isDerivedComplete`](15-IsCompleteTorsionFree.isDerivedComplete-and-1-more.md#frag-989b934d)
 
 **Used by:**
-- [`primitivePeriodMap_isBijective`](../Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`bijective_pullₗ_toCrysBaseChange`](../Crystalline/ComparisonMap.lean/34-bijective_pulll_toCrysBaseChange.md#frag-a86d6d70) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`primitivePeriodMap_isBijective`](../Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 <!-- /frag:links -->
 
 <a id="frag-4cbbd94a"></a>

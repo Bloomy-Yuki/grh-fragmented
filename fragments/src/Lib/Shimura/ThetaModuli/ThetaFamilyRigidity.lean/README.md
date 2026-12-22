@@ -41,7 +41,7 @@
 | 29 | [`eq_zero_of_pairing_eq_zero`](29-eq_zero_of_pairing_eq_zero.md) | lemma | 560–625 | — | — | ⬜ | *not described yet* |
 | 30 | [`eq_and_comp_toFamily_eq_of_hom`](30-eq_and_comp_toFamily_eq_of_hom.md) | lemma | 628–667 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TangentCoordinates.lean](../../AbelianScheme/TangentCoordinates.lean/README.md) · [ThetaGroup.lean](../../ThetaGroup.lean/README.md) · [PELThetaTori.lean](../PELThetaTori.lean/README.md)
+**Uses files:** [`src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`](../../AbelianScheme/TangentCoordinates.lean/README.md) · [`src/Lib/Shimura/ThetaGroup.lean`](../../ThetaGroup.lean/README.md) · [`src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`](../PELThetaTori.lean/README.md)
 
-**Used by files:** [Model.lean](../../HeckeTower/Model.lean/README.md) · [TorusModel.lean](../../Uniformisation/TorusModel.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/HeckeTower/Model.lean`](../../HeckeTower/Model.lean/README.md) · [`src/Lib/Shimura/Uniformisation/TorusModel.lean`](../../Uniformisation/TorusModel.lean/README.md)
 <!-- /frag:index -->

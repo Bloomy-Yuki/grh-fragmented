@@ -40,14 +40,14 @@ content_hash: 32025196ca3f
 - [`principalIdeles`, `adelicTent`](03-principalIdeles-and-2-more.md#frag-91767e6c)
 
 **Used by:**
-- [`exists_abs_sub_thetaSum_le_mul_rpow`](22-exists_abs_sub_thetaSum_le_mul_rpow.md#frag-61960d45)
+- [`exists_abs_sub_thetaSum_le_mul_rpow`](22-exists_abs_sub_thetaSum_le_mul_rpow.md#frag-65ddf32c)
 <!-- /frag:links -->
 
 <a id="frag-b99cc335"></a>
 ## 1 · `thetaSum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ac799f84860a noted=ac799f84860a -->

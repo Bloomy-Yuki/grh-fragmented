@@ -47,13 +47,13 @@ content_hash: 93098e624f6c
 - [`toAlgFormFun_ofAlgForm`](09-toAlgFormFun_ofAlgForm.md#frag-9483c73d)
 
 **Used by:**
-- [`inner_lowerChainAtLevel`](../../../../New/Determinant/Chain/ChainNorms.lean/24-inner_lowerChainAtLevel.md#frag-196c72ca) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-25f1e4a0) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`toAlgForm_formRep`](13-toAlgForm_formRep.md#frag-47ad2c73)
 - [`toAlgForm_formLift_ne_zero`](../../../GaloisRep/Main/ThetaLift.lean/11-toAlgForm_formLift_ne_zero.md#frag-9b20d1b1) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`exists_integral_eq_mul_inner_restrictToFormY`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-a798de57) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-25f1e4a0) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`integral_lastPathConjDelta_mul`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/22-integral_lastPathConjDelta_mul.md#frag-c2b8d46b) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`inner_lowerChainAtLevel`](../../../../New/Determinant/Chain/ChainNorms.lean/24-inner_lowerChainAtLevel.md#frag-196c72ca) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`DescentPair.ofAlgForm_thetaLift`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/07-DescentPair.ofAlgForm_thetaLift-and-1-more.md#frag-eb54f0d2) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`exists_integral_eq_mul_inner_restrictToFormY`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-a798de57) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-3235640f"></a>

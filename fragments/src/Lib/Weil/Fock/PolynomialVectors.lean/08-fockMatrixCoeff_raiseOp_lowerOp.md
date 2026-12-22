@@ -49,7 +49,7 @@ content_hash: 82dde569904e
 ## 1 · `fockMatrixCoeff_raiseOp_lowerOp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dd362e65a55d noted=dd362e65a55d -->

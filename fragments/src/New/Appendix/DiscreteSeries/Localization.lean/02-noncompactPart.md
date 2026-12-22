@@ -39,27 +39,27 @@ content_hash: a111df60198c
 - [`blockDiagPart`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`IsLaplaceDatum.norm_laplaceIntegrand_le_of_far`](../Periods.lean/07-IsLaplaceDatum.norm_laplaceIntegrand_le_of_far.md#frag-098be075) · `src/New/Appendix/DiscreteSeries/Periods.lean`
-- [`conjTranspose_blockDiagPart_mul_blockDiagPart`](29-conjTranspose_blockDiagPart_mul_blockDiagPart.md#frag-158d5851)
-- [`norm_sq_add_re_trace_le`](04-norm_sq_add_re_trace_le.md#frag-1ae13ce1)
-- [`IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le`](32-IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le.md#frag-50a2c09e)
 - [`two_mul_re_sub_one_apply`](03-two_mul_re_sub_one_apply.md#frag-59af7c9f)
-- [`norm_sub_one_sq`](05-norm_sub_one_sq.md#frag-99a5b4cc)
+- [`norm_sq_add_re_trace_le`](04-norm_sq_add_re_trace_le.md#frag-e62cb03f)
+- [`norm_sub_one_sq`](05-norm_sub_one_sq.md#frag-e9eb06e8)
 - [`norm_noncompactPart_inv`](07-norm_noncompactPart_inv.md#frag-a025f947)
-- [`IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add`](../Periods.lean/14-IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add.md#frag-a0ffdd97) · `src/New/Appendix/DiscreteSeries/Periods.lean`
 - [`norm_noncompactPart_mul_of_mem_blockDiagAlg`](26-norm_noncompactPart_mul_of_mem_blockDiagAlg.md#frag-b0370069)
-- [`IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePair_le`](35-IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePai.md#frag-b771044e)
-- [`IsLaplaceDatum.norm_intDiagonal_mul_subOnePair_sq_le`](31-IsLaplaceDatum.norm_intDiagonal_mul_subOnePair_sq_le.md#frag-ba1e8ee4)
-- [`norm_dsCoeff_pow_four_le`](30-norm_dsCoeff_pow_four_le.md#frag-d0e1ed3c)
+- [`conjTranspose_blockDiagPart_mul_blockDiagPart`](29-conjTranspose_blockDiagPart_mul_blockDiagPart.md#frag-6163fe59)
+- [`norm_dsCoeff_pow_four_le`](30-norm_dsCoeff_pow_four_le.md#frag-eb57d259)
+- [`IsLaplaceDatum.norm_intDiagonal_mul_subOnePair_sq_le`](31-IsLaplaceDatum.norm_intDiagonal_mul_subOnePair_sq_le.md#frag-fac010c9)
+- [`IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le`](32-IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le.md#frag-c44690fa)
 - [`IsLaplaceDatum.exists_laplaceIntegrand_eq_and_onBlock_eq`](33-IsLaplaceDatum.exists_laplaceIntegrand_eq_and_onBlock_eq.md#frag-d822ccf8)
 - [`IsLaplaceDatum.norm_snd_sq`](34-IsLaplaceDatum.norm_snd_sq.md#frag-e650c833)
+- [`IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePair_le`](35-IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePai.md#frag-b771044e)
+- [`IsLaplaceDatum.norm_laplaceIntegrand_le_of_far`](../Periods.lean/07-IsLaplaceDatum.norm_laplaceIntegrand_le_of_far.md#frag-295d3d90) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add`](../Periods.lean/14-IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add.md#frag-a0ffdd97) · `src/New/Appendix/DiscreteSeries/Periods.lean`
 <!-- /frag:links -->
 
 <a id="frag-c0bb9c9e"></a>
 ## 1 · `noncompactPart` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=96b115560f3e noted=96b115560f3e -->

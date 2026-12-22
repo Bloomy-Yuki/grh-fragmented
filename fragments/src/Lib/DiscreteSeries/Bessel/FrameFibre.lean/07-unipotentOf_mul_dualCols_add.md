@@ -50,7 +50,7 @@ content_hash: f5bccf13e22a
 ## 1 · `unipotentOf_mul_dualCols_add` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1cd5c32ce5b3 noted=1cd5c32ce5b3 -->

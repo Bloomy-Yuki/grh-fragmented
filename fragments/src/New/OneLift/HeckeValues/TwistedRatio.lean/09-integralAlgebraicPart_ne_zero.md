@@ -51,7 +51,7 @@ content_hash: 1aeafe03c8e2
 ## 1 · `integralAlgebraicPart_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=af86110a731d noted=af86110a731d -->

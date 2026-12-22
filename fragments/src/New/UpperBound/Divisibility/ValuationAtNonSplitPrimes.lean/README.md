@@ -45,7 +45,7 @@
 | 33 | [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md) | lemma | 921–1028 | — | — | ⬜ | *not described yet* |
 | 34 | [`IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow`](34-IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow.md) | theorem | 1031–1086 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ChainValuation.lean](../ChainValuation.lean/README.md) · [CharactersAtLevel.lean](../../Objects/CharactersAtLevel.lean/README.md)
+**Uses files:** [`src/New/UpperBound/Divisibility/ChainValuation.lean`](../ChainValuation.lean/README.md) · [`src/New/UpperBound/Objects/CharactersAtLevel.lean`](../../Objects/CharactersAtLevel.lean/README.md)
 
-**Used by files:** [LocalDivisibility.lean](../LocalDivisibility.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Divisibility/LocalDivisibility.lean`](../LocalDivisibility.lean/README.md)
 <!-- /frag:index -->

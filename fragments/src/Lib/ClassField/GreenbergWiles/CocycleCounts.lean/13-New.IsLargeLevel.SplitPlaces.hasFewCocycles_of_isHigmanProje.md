@@ -57,7 +57,7 @@ content_hash: a9f54ecf2d42
 ## 1 · `New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_isHigmanProjective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=98a6af1c4c1d noted=98a6af1c4c1d -->

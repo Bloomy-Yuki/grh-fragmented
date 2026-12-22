@@ -51,7 +51,7 @@ content_hash: b679f8166ba1
 ## 1 · `coe_neighbourUnitary` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7d2815c54310 noted=7d2815c54310 -->

@@ -39,17 +39,17 @@ content_hash: 87b93ff5e859
 - [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`colSpan_isotropicFramePair`](30-finrank_isotropicSpan_coe-and-2-more.md#frag-077b9be6)
 - [`LinkSplitting`](../../RemainingTerms/Cut.lean/13-LinkSplitting.md#frag-20251d27) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`colSpan_framePair`](../TermStructure.lean/06-mem_linkedX0-and-1-more.md#frag-26eefb5f) · `src/New/Spanning/Unfolding/TermStructure.lean`
 - [`nonempty_linkSplitting`](../../RemainingTerms/Cut.lean/17-nonempty_linkSplitting.md#frag-ee14c3e6) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`colSpan_isotropicFramePair`](30-finrank_isotropicSpan_coe-and-2-more.md#frag-077b9be6)
+- [`colSpan_framePair`](../TermStructure.lean/06-mem_linkedX0-and-1-more.md#frag-26eefb5f) · `src/New/Spanning/Unfolding/TermStructure.lean`
 <!-- /frag:links -->
 
 <a id="frag-9ea8886e"></a>
 ## 1 · `colSpan_fromCols` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b73687ede563 noted=b73687ede563 -->

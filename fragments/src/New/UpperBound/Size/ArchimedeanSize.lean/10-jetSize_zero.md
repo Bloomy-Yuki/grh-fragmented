@@ -41,15 +41,15 @@ content_hash: 1e2dc0173ae6
 - [`jetSize`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-1545fcc8) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`sum_rowSizeSum_le`](12-sum_rowSizeSum_le.md#frag-24c385de)
 - [`sum_range_jetSize_add_eq`](11-sum_range_jetSize_add_eq.md#frag-a0a455aa)
+- [`sum_rowSizeSum_le`](12-sum_rowSizeSum_le.md#frag-24c385de)
 <!-- /frag:links -->
 
 <a id="frag-27061931"></a>
 ## 1 · `jetSize_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aa7a122eaf91 noted=aa7a122eaf91 -->

@@ -41,15 +41,15 @@ content_hash: 4aee85e9217d
 - [`sectionPoint`](11-sectionPoint-and-1-more.md#frag-6b932627)
 
 **Used by:**
-- [`PlaceData.lintegral_floorQuadricMeasure_eq`](14-PlaceData.lintegral_floorQuadricMeasure_eq.md#frag-56aaa419)
 - [`lintegral_depth_pow_section_le`](../Depth.lean/15-lintegral_depth_pow_section_le.md#frag-77cc934a) · `src/New/Spanning/Frames/Depth.lean`
+- [`PlaceData.lintegral_floorQuadricMeasure_eq`](14-PlaceData.lintegral_floorQuadricMeasure_eq.md#frag-56aaa419)
 <!-- /frag:links -->
 
 <a id="frag-3bb611c0"></a>
 ## 1 · `measurable_sectionPoint` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9938e87b26f9 noted=9938e87b26f9 -->

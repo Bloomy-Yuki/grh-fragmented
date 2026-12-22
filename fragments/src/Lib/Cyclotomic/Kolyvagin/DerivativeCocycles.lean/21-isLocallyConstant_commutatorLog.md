@@ -52,7 +52,7 @@ content_hash: ad6897390ad7
 ## 1 · `isLocallyConstant_commutatorLog` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e8119ae6448e noted=e8119ae6448e -->

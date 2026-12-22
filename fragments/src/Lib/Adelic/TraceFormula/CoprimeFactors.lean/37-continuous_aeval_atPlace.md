@@ -42,15 +42,15 @@ content_hash: b8f35c0e3734
 - [`Gf.continuous_atPlace`](../../Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-fec86399) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`exists_testFunction_eq_indicator`](40-exists_testFunction_eq_indicator.md#frag-4c08b1f2)
 - [`isSlice_blockLocus`](38-isSlice_blockLocus.md#frag-e9168825)
+- [`exists_testFunction_eq_indicator`](40-exists_testFunction_eq_indicator.md#frag-4c08b1f2)
 <!-- /frag:links -->
 
 <a id="frag-537a3af8"></a>
 ## 1 · `continuous_aeval_atPlace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=63da794489f8 noted=63da794489f8 -->

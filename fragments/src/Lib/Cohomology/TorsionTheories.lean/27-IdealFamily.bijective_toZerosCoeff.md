@@ -42,8 +42,8 @@ content_hash: 7cb206538e54
 - [`IdealFamily.toZerosCoeff`](26-IdealFamily.toZerosCoeff.md#frag-9efb4890)
 
 **Used by:**
-- [`Theory.onZeros`](37-Theory.onZeros.md#frag-0c5cdd15)
 - [`Theory.isCohomDense_botLocus`](36-Theory.isCohomDense_botLocus.md#frag-97633900)
+- [`Theory.onZeros`](37-Theory.onZeros.md#frag-0c5cdd15)
 - [`isFiniteLerayHirsch_principal_open`](../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-ff996b0c) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 7cb206538e54
 ## 1 · `IdealFamily.bijective_toZerosCoeff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7609470d007b noted=7609470d007b -->

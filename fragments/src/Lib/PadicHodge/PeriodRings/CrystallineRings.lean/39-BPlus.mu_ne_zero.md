@@ -40,16 +40,16 @@ content_hash: 5790e6353a1a
 - [`constantCoeff_mu_ne_zero`](../Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-6d2f389a) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
+- [`instance : IsDomain Bmax`](49-instance-IsDiscreteValuationRing-BdRPlus-and-4-more.md#frag-959e34a1)
 - [`injective_BPlus_Bmax`](50-injective_BPlus_Bmax.md#frag-1eee1f09)
 - [`instance : Algebra Bmax BdR`](../DeRhamPeriods.lean/15-instance-CharZero-BdR-and-5-more.md#frag-95374f4d) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
-- [`instance : IsDomain Bmax`](49-instance-IsDiscreteValuationRing-BdRPlus-and-4-more.md#frag-959e34a1)
 <!-- /frag:links -->
 
 <a id="frag-2be4b967"></a>
 ## 1 · `BPlus.mu_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=957e96b5cfa5 noted=957e96b5cfa5 -->

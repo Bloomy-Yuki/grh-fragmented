@@ -44,15 +44,15 @@ content_hash: 5d90c2634add
 - [`pairTheta`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`thetaSmall_translate_mul`](08-thetaSmall_translate_mul.md#frag-10225bd9)
 - [`thetaLarge_translate_mul`](07-thetaLarge_translate_mul.md#frag-db9b83b8)
+- [`thetaSmall_translate_mul`](08-thetaSmall_translate_mul.md#frag-10225bd9)
 <!-- /frag:links -->
 
 <a id="frag-e1ee5bcd"></a>
 ## 1 · `thetaIntegral_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4d4fd899a2e4 noted=4d4fd899a2e4 -->

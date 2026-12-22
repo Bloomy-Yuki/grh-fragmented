@@ -50,8 +50,8 @@ content_hash: 2d80dd37c66b
 
 **Used by:**
 - [`infinitePlace_apply_deltaE`](26-infinitePlace_apply_deltaE.md#frag-0c640d1c)
-- [`gradingY`](../../../UpperBound/Seesaw/EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`filling`](../../../Spanning/Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`gradingY`](../../../UpperBound/Seesaw/EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`prod_deltaE_eq_rootDiscr_pow`](24-prod_deltaE_eq_rootDiscr_pow.md#frag-b19e4ecf)
 - [`v_gradingY_genericConst_eq_ideleA_mul_star`](../../../UpperBound/Seesaw/LevelIdeles.lean/05-v_gradingY_genericConst_eq_ideleA_mul_star.md#frag-fa54f425) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
 <!-- /frag:links -->

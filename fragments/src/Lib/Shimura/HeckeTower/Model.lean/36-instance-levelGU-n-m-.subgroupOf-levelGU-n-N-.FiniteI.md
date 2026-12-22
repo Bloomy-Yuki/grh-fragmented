@@ -50,7 +50,7 @@ content_hash: 3af940b0ca73
 ## 1 · `instance : ((levelGU n 𝔪).subgroupOf (levelGU n 𝔑)).FiniteI…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=de8b3f27403a noted=de8b3f27403a -->

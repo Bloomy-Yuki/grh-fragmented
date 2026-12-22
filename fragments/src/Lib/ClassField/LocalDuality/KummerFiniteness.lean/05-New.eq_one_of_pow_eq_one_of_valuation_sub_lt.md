@@ -47,7 +47,7 @@ content_hash: 4550646357fa
 ## 1 · `New.eq_one_of_pow_eq_one_of_valuation_sub_lt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=480f7e141527 noted=480f7e141527 -->

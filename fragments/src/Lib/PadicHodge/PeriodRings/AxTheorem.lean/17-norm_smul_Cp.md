@@ -38,15 +38,15 @@ content_hash: 145044da66d7
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`axRadius_succ_le_norm_sub_of_mem`](33-axRadius_succ_le_norm_sub_of_mem.md#frag-812651be)
 - [`JumpsRelAt.congr`](../../Characters.lean/43-JumpsRelAt.congr.md#frag-b689bb67) · `src/Lib/PadicHodge/Characters.lean`
+- [`axRadius_succ_le_norm_sub_of_mem`](33-axRadius_succ_le_norm_sub_of_mem.md#frag-812651be)
 <!-- /frag:links -->
 
 <a id="frag-57ce6f4a"></a>
 ## 1 · `norm_smul_Cp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b699e9524237 noted=b699e9524237 -->

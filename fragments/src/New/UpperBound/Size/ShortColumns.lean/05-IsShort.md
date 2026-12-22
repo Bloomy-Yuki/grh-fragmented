@@ -44,20 +44,20 @@ content_hash: 6b880a918637
 - [`weylNormSq`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 
 **Used by:**
-- [`span_isShort_ramifiedSourceForms_eq_top`](50-span_isShort_ramifiedSourceForms_eq_top.md#frag-11b577e6)
-- [`span_isShort_eq_top`](49-span_isShort_eq_top.md#frag-20dec2d1)
-- [`isShort_ramifyingOp`](48-isShort_ramifyingOp.md#frag-27a3e41f)
 - [`span_isShort_eq_top_gridLevelForms`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/27-span_isShort_eq_top_gridLevelForms.md#frag-29f9a15c) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`IsShort.sub_translate`](06-IsShort.sub_translate.md#frag-68dd94ba)
-- [`span_isShort_eq_top`](12-span_isShort_eq_top.md#frag-7037d9ae)
 - [`isShort_deltaForm`](11-isShort_deltaForm.md#frag-7eb16a07)
+- [`span_isShort_eq_top`](12-span_isShort_eq_top.md#frag-e8ab09ee)
+- [`isShort_ramifyingOp`](48-isShort_ramifyingOp.md#frag-27a3e41f)
+- [`span_isShort_eq_top`](49-span_isShort_eq_top.md#frag-20dec2d1)
+- [`span_isShort_ramifiedSourceForms_eq_top`](50-span_isShort_ramifiedSourceForms_eq_top.md#frag-11b577e6)
 <!-- /frag:links -->
 
 <a id="frag-774220ca"></a>
 ## 1 · `IsShort` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ac97588cb156 noted=ac97588cb156 -->

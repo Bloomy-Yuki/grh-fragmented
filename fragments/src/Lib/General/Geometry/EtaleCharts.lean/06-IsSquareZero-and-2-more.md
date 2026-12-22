@@ -45,39 +45,39 @@ content_hash: 8f19fe53d5a9
 - [`mono_of_app_injective`](../../../Cohomology/Etale/DenseSubfunctors.lean/02-mono_of_app_injective.md#frag-aabc7bd4) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 
 **Used by:**
-- [`HodgeTatePair.isSquareZero_toGeneric`](../../../PadicComparison/HodgeTate/Map.lean/34-HodgeTatePair.isSquareZero_toGeneric.md#frag-0e2a71bc) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`EtaleChart.tangent_mem_range_of_jet`](../../../Cohomology/Hodge/FixedPointFormula.lean/06-EtaleChart.tangent_mem_range_of_jet.md#frag-d48e6b75) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`IsOpenSubfunctor.mem_of_isSquareZero`](12-IsOpenSubfunctor.mem_of_isSquareZero.md#frag-119e8c0b)
 - [`existsUnique_lift_of_etale_polyEval`](31-existsUnique_lift_of_etale_polyEval.md#frag-2117b338)
-- [`etale_polyEval_iff`](33-etale_polyEval_iff.md#frag-3ac57bce)
 - [`etale_polyEval_of_existsUnique_lift`](32-etale_polyEval_of_existsUnique_lift.md#frag-67bc7a92)
+- [`etale_polyEval_iff`](33-etale_polyEval_iff.md#frag-3ac57bce)
 - [`EtaleChart.lift_unique`](34-EtaleChart.lift_unique.md#frag-a3351909)
-- [`EtaleChart.tangent_mem_range_of_jet`](../../../Cohomology/Hodge/FixedPointFormula.lean/06-EtaleChart.tangent_mem_range_of_jet.md#frag-d48e6b75) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`IsOpenSubfunctor.exists_mem_locus_and_point_mem`](38-IsOpenSubfunctor.exists_mem_locus_and_point_mem.md#frag-0708660b)
-- [`HasJacobianRatio`](../../../Cohomology/Hodge/FixedPointFormula.lean/04-HasJacobianRatio.md#frag-1d2b5ae2) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`IsChartCovered`](21-IsChartCovered.md#frag-2cd4a9e0)
-- [`range_pointMap_prod`](41-range_pointMap_prod.md#frag-2e0ac04b)
-- [`EtaleChart.isOpenSubfunctor_of_le_locus`](27-EtaleChart.isOpenSubfunctor_of_le_locus.md#frag-36c223ef)
-- [`EtaleChart.mem_range_jetTangent_of_injective`](../../../Cohomology/Hodge/FixedPointFormula.lean/07-EtaleChart.mem_range_jetTangent_of_injective.md#frag-3f2aed91) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`IsPointSum`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-433e076d) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`exists_etaleChart_of_smooth`](../PointsOfProperSchemes.lean/14-exists_etaleChart_of_smooth.md#frag-4445524f) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
-- [`EtaleChart.exists_locus_eq_inf`](46-EtaleChart.exists_locus_eq_inf.md#frag-47ac7382)
-- [`EtaleChart.mem_locus_iff`](07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4ce62c48)
-- [`exists_isLocalSymbol_of_charts_near_diagonal`](../../../Cohomology/Hodge/DiagonalClass.lean/06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-50b9f275) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
-- [`EtaleChart.exists_chart_near_diagonal`](../../../Cohomology/Hodge/DiagonalClass.lean/05-EtaleChart.exists_chart_near_diagonal.md#frag-5a1a2cb8) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
-- [`IsChartCovered.pairRestrictBijective`](../../../PadicComparison/HodgeTate/Map.lean/37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`EtaleChart.range_pointMap_eq_preimage_locus`](49-EtaleChart.range_pointMap_eq_preimage_locus.md#frag-70ec8248)
-- [`IsDiagonalSymbolOn`](../../../Cohomology/Hodge/DiagonalClass.lean/04-IsDiagonalSymbolOn.md#frag-76ed3d5f) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
-- [`EtaleChart.exists_linearEquiv_coordinate_jetTangent`](../../../Cohomology/Hodge/FixedPointFormula.lean/08-EtaleChart.exists_linearEquiv_coordinate_jetTangent.md#frag-79b1656c) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`New.Variety.EtaleChart.apply_mem_of_coords_mem`](../../../Cohomology/PointClass/LinearIndependence.lean/06-New.Variety.EtaleChart.apply_mem_of_coords_mem.md#frag-7bba6259) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`EtaleChart.exists_isLocalSymbol`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/45-EtaleChart.exists_isLocalSymbol.md#frag-85a97e4a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`EtaleChart.away`](36-EtaleChart.away.md#frag-a2ddeef5)
+- [`HodgeTatePair.isSquareZero_toGeneric`](../../../PadicComparison/HodgeTate/Map.lean/34-HodgeTatePair.isSquareZero_toGeneric.md#frag-0e2a71bc) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`EtaleChart.isCohomEquiv_relFreeAb_map_pointMap`](../../../Cohomology/Hodge/DiagonalClass.lean/02-EtaleChart.isCohomEquiv_relFreeAb_map_pointMap.md#frag-a64af1bd) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
-- [`EtaleChart.fieldLocus_eq_of_le_locus`, `EtaleChart.point_mem_locus`](26-EtaleChart.point_mem_locus-and-1-more.md#frag-af2d8cd3)
-- [`New.Variety.exists_etale_projection`](../../../Cohomology/PointClass/LinearIndependence.lean/08-New.Variety.exists_etale_projection.md#frag-b2539fd0) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`New.Variety.IsEtaleProjection`](../../../Cohomology/PointClass/LinearIndependence.lean/07-New.Variety.IsEtaleProjection.md#frag-c40ca822) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`IsClosedClass.freeAb_iSup_locus`](54-IsClosedClass.freeAb_iSup_locus.md#frag-d818ee8b)
 - [`EtaleChart.subsingleton_hodgeH_offDiagonal`](../../../Cohomology/Hodge/DiagonalClass.lean/03-EtaleChart.subsingleton_hodgeH_offDiagonal.md#frag-db793e71) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
+- [`IsDiagonalSymbolOn`](../../../Cohomology/Hodge/DiagonalClass.lean/04-IsDiagonalSymbolOn.md#frag-76ed3d5f) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
+- [`EtaleChart.exists_chart_near_diagonal`](../../../Cohomology/Hodge/DiagonalClass.lean/05-EtaleChart.exists_chart_near_diagonal.md#frag-5a1a2cb8) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
+- [`exists_isLocalSymbol_of_charts_near_diagonal`](../../../Cohomology/Hodge/DiagonalClass.lean/06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-50b9f275) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
+- [`HasJacobianRatio`](../../../Cohomology/Hodge/FixedPointFormula.lean/04-HasJacobianRatio.md#frag-1d2b5ae2) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`EtaleChart.mem_range_jetTangent_of_injective`](../../../Cohomology/Hodge/FixedPointFormula.lean/07-EtaleChart.mem_range_jetTangent_of_injective.md#frag-3f2aed91) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`EtaleChart.exists_linearEquiv_coordinate_jetTangent`](../../../Cohomology/Hodge/FixedPointFormula.lean/08-EtaleChart.exists_linearEquiv_coordinate_jetTangent.md#frag-79b1656c) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`IsPointSum`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-433e076d) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`EtaleChart.exists_isLocalSymbol`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/45-EtaleChart.exists_isLocalSymbol.md#frag-85a97e4a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`New.Variety.EtaleChart.apply_mem_of_coords_mem`](../../../Cohomology/PointClass/LinearIndependence.lean/06-New.Variety.EtaleChart.apply_mem_of_coords_mem.md#frag-7bba6259) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.IsEtaleProjection`](../../../Cohomology/PointClass/LinearIndependence.lean/07-New.Variety.IsEtaleProjection.md#frag-c40ca822) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.exists_etale_projection`](../../../Cohomology/PointClass/LinearIndependence.lean/08-New.Variety.exists_etale_projection.md#frag-b2539fd0) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`EtaleChart.mem_locus_iff`](07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4ce62c48)
+- [`IsChartCovered`](21-IsChartCovered.md#frag-2cd4a9e0)
+- [`EtaleChart.point_mem_locus`, `EtaleChart.fieldLocus_eq_of_le_locus`](26-EtaleChart.point_mem_locus-and-1-more.md#frag-d3eecef1)
+- [`EtaleChart.isOpenSubfunctor_of_le_locus`](27-EtaleChart.isOpenSubfunctor_of_le_locus.md#frag-810eb8f1)
+- [`EtaleChart.away`](36-EtaleChart.away.md#frag-a2ddeef5)
+- [`IsOpenSubfunctor.exists_mem_locus_and_point_mem`](38-IsOpenSubfunctor.exists_mem_locus_and_point_mem.md#frag-0708660b)
+- [`range_pointMap_prod`](41-range_pointMap_prod.md#frag-2e0ac04b)
 - [`EtaleChart.mem_locus_prod_iff`](43-EtaleChart.mem_locus_prod_iff.md#frag-e3b9173d)
+- [`EtaleChart.exists_locus_eq_inf`](46-EtaleChart.exists_locus_eq_inf.md#frag-b036243a)
+- [`EtaleChart.range_pointMap_eq_preimage_locus`](49-EtaleChart.range_pointMap_eq_preimage_locus.md#frag-70ec8248)
+- [`IsClosedClass.freeAb_iSup_locus`](54-IsClosedClass.freeAb_iSup_locus.md#frag-d818ee8b)
+- [`exists_etaleChart_of_smooth`](../PointsOfProperSchemes.lean/14-exists_etaleChart_of_smooth.md#frag-4445524f) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
+- [`IsChartCovered.pairRestrictBijective`](../../../PadicComparison/HodgeTate/Map.lean/37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-77c70d27"></a>

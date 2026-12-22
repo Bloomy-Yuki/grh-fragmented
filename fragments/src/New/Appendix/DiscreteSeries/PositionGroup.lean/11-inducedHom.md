@@ -46,18 +46,18 @@ content_hash: 3946c65a8d14
 - [`formAdjoint_conj_mul`](09-formAdjoint_conj_mul.md#frag-c068c7a4)
 
 **Used by:**
-- [`IsPosition.exists_conj_inl_eq`](25-IsPosition.exists_conj_inl_eq.md#frag-1b5a5bef)
 - [`inducedHom_val`](12-inducedHom_val.md#frag-44493351)
 - [`inducedHom_eq`](13-inducedHom_eq.md#frag-c7a83ddd)
 - [`periodIntegrand`](14-periodIntegrand.md#frag-caef93de)
 - [`exists_inducedHom_eq`](15-exists_inducedHom_eq.md#frag-e902fd0b)
+- [`IsPosition.exists_conj_inl_eq`](25-IsPosition.exists_conj_inl_eq.md#frag-1b5a5bef)
 <!-- /frag:links -->
 
 <a id="frag-b5684ee1"></a>
 ## 1 · `inducedHom` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2b0e1fdd5371 noted=2b0e1fdd5371 -->

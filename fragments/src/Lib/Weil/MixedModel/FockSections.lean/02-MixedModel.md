@@ -40,9 +40,9 @@ content_hash: e2c5bc985ea8
 - [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef) · `src/Lib/Weil/Fock/Basic.lean`
 
 **Used by:**
-- [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`MixedModel.exists_fockMoment_slice_le`](03-MixedModel.exists_fockMoment_slice_le.md#frag-c2733c06)
 - [`realHeisenbergOp_vacVector_apply`](05-realHeisenbergOp_vacVector_apply.md#frag-d714ca71)
+- [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`lineTermReal_true_eq_realTargetZeroTerm`](../TargetZeroTerm.lean/07-lineTermReal_true_eq_realTargetZeroTerm.md#frag-dc339633) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: e2c5bc985ea8
 ## 1 · `MixedModel` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=50fc87878039 noted=50fc87878039 -->

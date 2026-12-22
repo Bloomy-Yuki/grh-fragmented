@@ -51,7 +51,7 @@ content_hash: 9ffafdefcc70
 ## 1 · `exists_eq_projHom_comp_of_le_finiteValueSubring` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=afb42001a6f3 noted=afb42001a6f3 -->

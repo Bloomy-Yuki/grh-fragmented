@@ -35,16 +35,15 @@ content_hash: 1b14a57f27d8
 <!-- frag:links -->
 **Source:** [`src/New/Derivatives/Field/ChosenPlaces.lean` L2–60](../../../../../../src/New/Derivatives/Field/ChosenPlaces.lean#L2-L60) · **File overview:** [ChosenPlaces.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Reduction/Data/Magnitudes.lean`](../../../Reduction/Data/Magnitudes.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-47b275f0"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=842c86dd79e9 noted=842c86dd79e9 -->
@@ -55,10 +54,7 @@ import New.Reduction.Data.Magnitudes
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-96f7d9e9"></a>

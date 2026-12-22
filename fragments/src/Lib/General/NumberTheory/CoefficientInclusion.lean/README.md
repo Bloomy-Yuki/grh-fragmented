@@ -16,7 +16,7 @@
 | 4 | [`CoeffRing.eventually_exists_toIntQpBar_eq`](04-CoeffRing.eventually_exists_toIntQpBar_eq.md) | lemma | 78–89 | — | — | ⬜ | *not described yet* |
 | 5 | [`pow_dvd_geom_sum`](05-pow_dvd_geom_sum.md) | lemma | 92–115 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [GaussValuation.lean](../GaussValuation.lean/README.md)
+**Uses files:** [`src/Lib/General/NumberTheory/GaussValuation.lean`](../GaussValuation.lean/README.md)
 
-**Used by files:** [Line.lean](../../../../New/Congruences/Selmer/Line.lean/README.md)
+**Used by files:** [`src/New/Congruences/Selmer/Line.lean`](../../../../New/Congruences/Selmer/Line.lean/README.md)
 <!-- /frag:index -->

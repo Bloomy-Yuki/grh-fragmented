@@ -63,10 +63,10 @@ content_hash: 04e0998e3f49
 - [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
 **Used by:**
-- [`equalRankThetaRatio_eq_of_signs_eq`](../TheoremForPartners.lean/23-equalRankThetaRatio_eq_of_signs_eq.md#frag-1f88edf4) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`thetaLargeVanishes_of_equalRankThetaRatio_eq_zero`](../TheoremForPartners.lean/15-thetaLargeVanishes_of_equalRankThetaRatio_eq_zero.md#frag-93d504ac) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`IsWittBump.isPeriodIdentity`](../RealVectors.lean/26-IsWittBump.isPeriodIdentity.md#frag-b1f1419b) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`thetaLargeVanishes_of_equalRankThetaRatio_eq_zero`](../TheoremForPartners.lean/15-thetaLargeVanishes_of_equalRankThetaRatio_eq_zero.md#frag-93d504ac) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exists_equalRankThetaRatio_add_plane`](../TheoremForPartners.lean/22-exists_equalRankThetaRatio_add_plane.md#frag-f3a4aee8) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`equalRankThetaRatio_eq_of_signs_eq`](../TheoremForPartners.lean/23-equalRankThetaRatio_eq_of_signs_eq.md#frag-1f88edf4) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-8c3f2436"></a>

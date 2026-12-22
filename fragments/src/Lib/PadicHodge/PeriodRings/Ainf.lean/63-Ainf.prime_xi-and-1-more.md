@@ -46,16 +46,16 @@ content_hash: 4b6826717d18
 - [`frobEnd_tau`, `theta_iterate_frobEnd_mu`](43-frobEnd_bijective-and-6-more.md#frag-98a7b97f)
 
 **Used by:**
-- [`BdRPlus.prime_xi`](../CrystallineRings.lean/47-BdRPlus.prime_xi.md#frag-1784b7b5) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`New.Period.xi_pow_dvd_of_algebraMap_BPlus_dvd`](../CrystallineRings.lean/52-New.Period.xi_pow_dvd_of_algebraMap_BPlus_dvd.md#frag-2ba3b563) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`instance : IsDomain BdRPlus`](../CrystallineRings.lean/48-instance-IsDomain-BdRPlus.md#frag-2c29f4f9) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`instance : IsAdicComplete (span {↑p, xi}) Ainf`](67-instance-IsAdicComplete-span-p-xi-Ainf.md#frag-456b7cc7)
-- [`New.Period.exists_Ainf_eq_of_contraction`](../CrystallineRings.lean/53-New.Period.exists_Ainf_eq_of_contraction.md#frag-8b9a52b8) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`dvd_of_dvd_E_pow_mul`](../../Kisin/Bicommutant.lean/30-dvd_of_dvd_E_pow_mul.md#frag-cc1a7a85) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`instance : IsAdicComplete (span {↑p, xi}) Ainf`](67-instance-IsAdicComplete-span-p-xi-Ainf.md#frag-456b7cc7)
+- [`BdRPlus.prime_xi`](../CrystallineRings.lean/47-BdRPlus.prime_xi.md#frag-1784b7b5) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`instance : IsDomain BdRPlus`](../CrystallineRings.lean/48-instance-IsDomain-BdRPlus.md#frag-2c29f4f9) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`New.Period.xi_pow_dvd_of_algebraMap_BPlus_dvd`](../CrystallineRings.lean/52-New.Period.xi_pow_dvd_of_algebraMap_BPlus_dvd.md#frag-2ba3b563) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`New.Period.exists_Ainf_eq_of_contraction`](../CrystallineRings.lean/53-New.Period.exists_Ainf_eq_of_contraction.md#frag-8b9a52b8) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`Bmax.exists_coe_eq_sub`](../DeRhamPeriods.lean/23-Bmax.exists_coe_eq_sub.md#frag-f0a59455) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
+- [`smul_mem_kisinAinf`](../../Kisin/FrameTheorem.lean/44-smul_mem_kisinAinf.md#frag-da95811f) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`IsChartOf.exists_isPeriodMatrixOf`](../../Kisin/PeriodMatrixBasis.lean/40-IsChartOf.exists_isPeriodMatrixOf.md#frag-222f40f5) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`isUnit_smul_of_dvd_mu`](../CrystallineRings.lean/17-isUnit_smul_of_dvd_mu.md#frag-d4c86d15) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`smul_mem_kisinAinf`](../../Kisin/FrameTheorem.lean/44-smul_mem_kisinAinf.md#frag-da95811f) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-b7475a11"></a>

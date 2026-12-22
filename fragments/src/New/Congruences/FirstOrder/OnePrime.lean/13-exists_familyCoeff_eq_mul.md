@@ -48,7 +48,7 @@ content_hash: 3f2f61c5321f
 ## 1 · `exists_familyCoeff_eq_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cf132fc219cf noted=cf132fc219cf -->

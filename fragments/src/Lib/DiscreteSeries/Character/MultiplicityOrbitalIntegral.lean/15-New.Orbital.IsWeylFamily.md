@@ -43,23 +43,23 @@ content_hash: 6a6eff31334c
 - [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 
 **Used by:**
-- [`exists_apply_conj_eq`](19-exists_apply_conj_eq.md#frag-0b25e10c)
 - [`torusEval_rootProd_mul`](16-torusEval_rootProd_mul.md#frag-1b0e4285)
+- [`linearCombination_apply_conj`](17-linearCombination_apply_conj.md#frag-fe59c873)
+- [`linearCombination_rootProd_mul_apply_conj`](18-linearCombination_rootProd_mul_apply_conj.md#frag-b81a8612)
+- [`exists_apply_conj_eq`](19-exists_apply_conj_eq.md#frag-0b25e10c)
+- [`inner_toLp_mul`](20-inner_toLp_mul.md#frag-eb34d931)
+- [`eq_linearCombination`](21-eq_linearCombination.md#frag-b4bb4d61)
 - [`torusEval_linearCombination_alternant`](22-torusEval_linearCombination_alternant.md#frag-2c04e967)
 - [`exists_isWeylFamily`](24-coeff_alternant-and-2-more.md#frag-49ce4143)
 - [`New.Orbital.inner_virtualChar_formalDegree_smul_integral`](29-New.Orbital.inner_virtualChar_formalDegree_smul_integral.md#frag-861e103e)
 - [`New.Orbital.exists_classFun_orbital_integral`](32-New.Orbital.exists_classFun_orbital_integral.md#frag-8d8645e6)
-- [`eq_linearCombination`](21-eq_linearCombination.md#frag-b4bb4d61)
-- [`linearCombination_rootProd_mul_apply_conj`](18-linearCombination_rootProd_mul_apply_conj.md#frag-b81a8612)
-- [`inner_toLp_mul`](20-inner_toLp_mul.md#frag-eb34d931)
-- [`linearCombination_apply_conj`](17-linearCombination_apply_conj.md#frag-fe59c873)
 <!-- /frag:links -->
 
 <a id="frag-208895e4"></a>
 ## 1 · `New.Orbital.IsWeylFamily` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8e37e22faa50 noted=8e37e22faa50 -->

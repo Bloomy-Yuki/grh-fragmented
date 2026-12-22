@@ -39,16 +39,16 @@ content_hash: 3ac0eb3be7c8
 - [`eichlerMap`](32-eichlerMap.md#frag-49db2034)
 
 **Used by:**
-- [`pairOccursAt_succ`](../../../../New/Spanning/Unfolding/Climbing.lean/40-pairOccursAt_succ.md#frag-8e52752f) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`heisenbergElem_mulVec`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/03-heisenbergElem_mulVec.md#frag-a0c8f446) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`exists_unitary_eq_eichlerMap`](34-exists_unitary_eq_eichlerMap.md#frag-e479a944)
+- [`heisenbergElem_mulVec`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/03-heisenbergElem_mulVec.md#frag-a0c8f446) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`pairOccursAt_succ`](../../../../New/Spanning/Unfolding/Climbing.lean/40-pairOccursAt_succ.md#frag-8e52752f) · `src/New/Spanning/Unfolding/Climbing.lean`
 <!-- /frag:links -->
 
 <a id="frag-2118964a"></a>
 ## 1 · `eichlerMap_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c23fcddb4c30 noted=c23fcddb4c30 -->

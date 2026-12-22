@@ -47,8 +47,8 @@ content_hash: cf8473c86591
 - [`norm_diagLast_le`](09-differentiableAt_sectionMatrix-and-2-more.md#frag-0a226f53)
 
 **Used by:**
-- [`norm_fderiv_sectionMatrix_le`](15-norm_fderiv_sectionMatrix_le.md#frag-3bdee4a6)
 - [`IsBoundedInCell.norm_sectionMatrix_le_pow`](14-IsBoundedInCell.norm_sectionMatrix_le_pow.md#frag-99786d2f)
+- [`norm_fderiv_sectionMatrix_le`](15-norm_fderiv_sectionMatrix_le.md#frag-3bdee4a6)
 <!-- /frag:links -->
 
 <a id="frag-4e02f875"></a>

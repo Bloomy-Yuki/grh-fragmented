@@ -40,10 +40,10 @@ content_hash: e273e112aea8
 - [`DivisibleQuot`](03-DivisibleQuot.md#frag-314498f6)
 
 **Used by:**
-- [`exists_rows_addVal_det_le_of_divisible`](09-exists_rows_addVal_det_le_of_divisible.md#frag-1cfc0782)
 - [`divQuot_mk`](05-divQuot_mk.md#frag-63a51d27)
 - [`divQuot_injective`](06-divQuot_injective.md#frag-6b09558e)
 - [`exists_divQuot_eq`](07-exists_divQuot_eq-and-1-more.md#frag-836ce1f6)
+- [`exists_rows_addVal_det_le_of_divisible`](09-exists_rows_addVal_det_le_of_divisible.md#frag-1cfc0782)
 - [`length_ribetCocyclesVanishingOn_divisibleQuot_le`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/17-length_ribetCocyclesVanishingOn_divisibleQuot_le.md#frag-ae4b7326) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: e273e112aea8
 ## 1 · `divQuot` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=348d592a3303 noted=348d592a3303 -->

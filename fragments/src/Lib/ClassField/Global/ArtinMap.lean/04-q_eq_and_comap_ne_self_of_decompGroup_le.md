@@ -46,8 +46,8 @@ content_hash: 7ecdd70474a8
 - [`FinPlace.exists_gal_comap_eq`](../../../Adelic/Adeles/Basic.lean/81-FinPlace.exists_gal_comap_eq.md#frag-41089c7f) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le`](../../../GaloisRep/Main/OddRank.lean/13-New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le.md#frag-70a243d3) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`IsPlaceOver.isMatched_of_decompGroup_le`](../../../GaloisRep/Main/OddRank.lean/06-IsPlaceOver.isMatched_of_decompGroup_le.md#frag-e602a04d) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le`](../../../GaloisRep/Main/OddRank.lean/13-New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le.md#frag-70a243d3) · `src/Lib/GaloisRep/Main/OddRank.lean`
 <!-- /frag:links -->
 
 <a id="frag-84295153"></a>

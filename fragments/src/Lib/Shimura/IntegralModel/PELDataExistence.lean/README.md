@@ -29,7 +29,7 @@
 | 17 | [`exists_forall_dvd_exists_isSafeGoodPEL`](17-exists_forall_dvd_exists_isSafeGoodPEL.md) | lemma | 387–478 | — | — | ⬜ | *not described yet* |
 | 18 | [`exists_pel`](18-exists_pel.md) | lemma | 481–499 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [QuadraticStep.lean](../../../GaloisRep/Main/QuadraticStep.lean/README.md) · [Model.lean](../../HeckeTower/Model.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/Main/QuadraticStep.lean`](../../../GaloisRep/Main/QuadraticStep.lean/README.md) · [`src/Lib/Shimura/HeckeTower/Model.lean`](../../HeckeTower/Model.lean/README.md)
 
-**Used by files:** [SeedRepresentation.lean](../../../GaloisRep/Main/SeedRepresentation.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Main/SeedRepresentation.lean`](../../../GaloisRep/Main/SeedRepresentation.lean/README.md)
 <!-- /frag:index -->

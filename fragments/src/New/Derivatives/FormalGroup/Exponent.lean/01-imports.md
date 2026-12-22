@@ -35,16 +35,16 @@ content_hash: cbf00b54000e
 <!-- frag:links -->
 **Source:** [`src/New/Derivatives/FormalGroup/Exponent.lean` L2–50](../../../../../../src/New/Derivatives/FormalGroup/Exponent.lean#L2-L50) · **File overview:** [Exponent.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Algebra/SeriesCongruences.lean`](../../../../Lib/General/Algebra/SeriesCongruences.lean/README.md)
+- [`src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`](../FrobeniusCongruence.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-b0e57d65"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b506b61a0375 noted=b506b61a0375 -->
@@ -56,10 +56,7 @@ import New.Derivatives.FormalGroup.FrobeniusCongruence
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-7cfb50f8"></a>

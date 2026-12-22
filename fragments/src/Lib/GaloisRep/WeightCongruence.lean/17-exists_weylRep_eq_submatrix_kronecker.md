@@ -50,7 +50,7 @@ content_hash: 9ba0fe419208
 ## 1 · `exists_weylRep_eq_submatrix_kronecker` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=77cf7db5fa5e noted=77cf7db5fa5e -->

@@ -40,12 +40,12 @@ content_hash: 2b1a172596f7
 
 **Used by:**
 - [`dvd_of_hasSum`](22-dvd_of_hasSum.md#frag-05f96c73)
+- [`norm_coeff_expSubst_smul_le_one`](../../../../New/Derivatives/Divisibility/NormalForm.lean/08-norm_coeff_expSubst_smul_le_one.md#frag-9cdedff6) · `src/New/Derivatives/Divisibility/NormalForm.lean`
+- [`New.exists_det_dvd_and_dvd_mulVec`](../../../../New/Derivatives/Divisibility/NullFrames.lean/02-New.exists_det_dvd_and_dvd_mulVec.md#frag-fbc7a870) · `src/New/Derivatives/Divisibility/NullFrames.lean`
+- [`New.exists_newDirection_dvd`](../../../../New/Derivatives/Divisibility/NullFrames.lean/17-New.exists_newDirection_dvd.md#frag-bb51d22d) · `src/New/Derivatives/Divisibility/NullFrames.lean`
+- [`exists_seriesToCp_eq_and_C_dvd_sub`](../../../../New/Derivatives/FormalGroup/Exponent.lean/06-exists_seriesToCp_eq_and_C_dvd_sub.md#frag-8fcd0551) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`exists_seriesToCp_eq_exponentSeries_of_ramified`](../../../../New/Derivatives/FormalGroup/Exponent.lean/24-exists_seriesToCp_eq_exponentSeries_of_ramified.md#frag-3eff87c2) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`piPrimeInt_dvd_iff`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/04-piPrimeInt_dvd_iff.md#frag-8a9ac0e9) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`exists_seriesToCp_eq_and_C_dvd_sub`](../../../../New/Derivatives/FormalGroup/Exponent.lean/06-exists_seriesToCp_eq_and_C_dvd_sub.md#frag-8fcd0551) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`norm_coeff_expSubst_smul_le_one`](../../../../New/Derivatives/Divisibility/NormalForm.lean/08-norm_coeff_expSubst_smul_le_one.md#frag-9cdedff6) · `src/New/Derivatives/Divisibility/NormalForm.lean`
-- [`New.exists_newDirection_dvd`](../../../../New/Derivatives/Divisibility/NullFrames.lean/17-New.exists_newDirection_dvd.md#frag-bb51d22d) · `src/New/Derivatives/Divisibility/NullFrames.lean`
-- [`New.exists_det_dvd_and_dvd_mulVec`](../../../../New/Derivatives/Divisibility/NullFrames.lean/02-New.exists_det_dvd_and_dvd_mulVec.md#frag-fbc7a870) · `src/New/Derivatives/Divisibility/NullFrames.lean`
 <!-- /frag:links -->
 
 <a id="frag-176ed9e7"></a>

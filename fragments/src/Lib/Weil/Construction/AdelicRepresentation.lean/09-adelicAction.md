@@ -59,20 +59,20 @@ content_hash: 59368f6095ad
 
 **Used by:**
 - [`weilMultiplier_inv`](10-weilMultiplier_inv.md#frag-0ea2822f)
-- [`ω`](12-S-and-9-more.md#frag-1bd85b2e)
-- [`isThetaFunctional_rawTheta`](44-isThetaFunctional_rawTheta.md#frag-2788c67c)
-- [`norm_omega_le`](19-norm_omega_le-and-2-more.md#frag-37d6ffb3)
-- [`omega_integrated`](../VacuumProjections.lean/15-omega_integrated.md#frag-a081f1ce) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`weilMultiplier_ne_zero`](11-weilMultiplier_ne_zero.md#frag-abdb660f)
-- [`Space.dataInner_omega_of_mem_maxCompact`](../../DualPair/WeilAction.lean/26-Space.dataInner_omega_of_mem_maxCompact.md#frag-b1d88a53) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`ω`](12-S-and-9-more.md#frag-1bd85b2e)
 - [`dataInner_vacElem_omega_vacElem`](18-dataInner_vacElem_omega_vacElem.md#frag-b4c16f73)
+- [`norm_omega_le`](19-norm_omega_le-and-2-more.md#frag-37d6ffb3)
+- [`isThetaFunctional_rawTheta`](44-isThetaFunctional_rawTheta.md#frag-2788c67c)
+- [`omega_integrated`](../VacuumProjections.lean/15-omega_integrated.md#frag-a081f1ce) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`Space.dataInner_omega_of_mem_maxCompact`](../../DualPair/WeilAction.lean/26-Space.dataInner_omega_of_mem_maxCompact.md#frag-b1d88a53) · `src/Lib/Weil/DualPair/WeilAction.lean`
 <!-- /frag:links -->
 
 <a id="frag-9c3e95d9"></a>
 ## 1 · `adelicAction` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9c7ba50b6436 noted=9c7ba50b6436 -->

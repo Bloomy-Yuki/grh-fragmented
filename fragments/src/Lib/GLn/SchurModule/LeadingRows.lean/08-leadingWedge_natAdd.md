@@ -42,9 +42,9 @@ content_hash: b2c823de3994
 - [`leadingWedge`](06-leadingWedge.md#frag-e3c1d6b5)
 
 **Used by:**
-- [`mem_range_leadingWedge`](10-mem_range_leadingWedge.md#frag-7a634f02)
-- [`leadingWedge_injective`](09-leadingWedge_injective.md#frag-8750efc3)
 - [`leadingWedge_extremalFilling`](../../Branching/NormBound.lean/13-leadingWedge_extremalFilling.md#frag-c7af5d47) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`leadingWedge_injective`](09-leadingWedge_injective.md#frag-8750efc3)
+- [`mem_range_leadingWedge`](10-mem_range_leadingWedge.md#frag-7a634f02)
 - [`aeval_fillingPoly_leadingWedge`](17-aeval_fillingPoly_leadingWedge.md#frag-e673ef43)
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: b2c823de3994
 ## 1 · `leadingWedge_natAdd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fc4a35c8fd2e noted=fc4a35c8fd2e -->

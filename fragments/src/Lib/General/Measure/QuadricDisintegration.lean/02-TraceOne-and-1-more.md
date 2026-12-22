@@ -38,23 +38,23 @@ content_hash: a2aa6f894441
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_integralPlace`](../../../../New/Spanning/MainTerm/FillingLevel.lean/18-exists_integralPlace.md#frag-069e9d81) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`exists_besselU_mul_toBesselH`](../../../DiscreteSeries/Bessel/Basic.lean/05-exists_besselU_mul_toBesselH.md#frag-8887ec03) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`exists_mem_besselU_frameMatrix_eq_one_add_row`](../../../DiscreteSeries/Bessel/Basic.lean/06-exists_mem_besselU_frameMatrix_eq_one_add_row.md#frag-5cc4cad2) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`exists_mem_besselU_frameMatrix_eq`](../../../DiscreteSeries/Bessel/Basic.lean/07-exists_mem_besselU_frameMatrix_eq.md#frag-12c1831c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`heisenbergElem_mem_intGL`](../../../DiscreteSeries/Bruhat/BigCell.lean/07-heisenbergElem_mem_intGL.md#frag-27025b32) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
-- [`exists_mem_besselU_eq_eichlerMap`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/21-exists_mem_besselU_eq_eichlerMap.md#frag-3ad2ae1d) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`heisenbergElem_mulVec_single_eStar`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/03-heisenbergElem_mulVec_single_eStar.md#frag-59394cc2) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`exists_mem_besselU_frameMatrix_eq_one_add_row`](../../../DiscreteSeries/Bessel/Basic.lean/06-exists_mem_besselU_frameMatrix_eq_one_add_row.md#frag-5cc4cad2) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
-- [`big_cell_factors_mem_intGL`](../../../DiscreteSeries/Bruhat/BigCell.lean/16-big_cell_factors_mem_intGL.md#frag-69ccbec9) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
-- [`prod_ofFn_mem_unipotentBelow`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/18-prod_ofFn_mem_unipotentBelow.md#frag-6eecfb2c) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`exists_big_cell_decomp`](../../../DiscreteSeries/Bruhat/BigCell.lean/12-exists_big_cell_decomp.md#frag-828bae45) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
-- [`exists_besselU_mul_toBesselH`](../../../DiscreteSeries/Bessel/Basic.lean/05-exists_besselU_mul_toBesselH.md#frag-8887ec03) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`exists_eq_mul_floorWeyl_mul_of_mem_intGL`](../../../DiscreteSeries/Bruhat/BigCell.lean/10-exists_eq_mul_floorWeyl_mul_of_mem_intGL.md#frag-8bdf33ab) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
-- [`exists_eichler_mem_latticeStabilizer`](../../../../New/Spanning/Unfolding/Climbing.lean/49-exists_eichler_mem_latticeStabilizer.md#frag-91062a7d) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`exists_integral_big_cell_decomp`](../../../DiscreteSeries/Bruhat/BigCell.lean/11-exists_integral_big_cell_decomp.md#frag-9931bd4b) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
-- [`Place`](03-Place.md#frag-afd32028)
-- [`code`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/01-imports.md#frag-ef3ddbbc) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`exists_big_cell_decomp`](../../../DiscreteSeries/Bruhat/BigCell.lean/12-exists_big_cell_decomp.md#frag-828bae45) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
+- [`big_cell_factors_mem_intGL`](../../../DiscreteSeries/Bruhat/BigCell.lean/16-big_cell_factors_mem_intGL.md#frag-69ccbec9) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`measurePreserving_half_add`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/10-measurePreserving_half_add.md#frag-f3acd5a1) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
+- [commands](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/01-imports.md#frag-ef3ddbbc) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`inv_mul_mem_floorGroup_succ`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/09-inv_mul_mem_floorGroup_succ.md#frag-facbe41e) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`prod_ofFn_mem_unipotentBelow`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/18-prod_ofFn_mem_unipotentBelow.md#frag-6eecfb2c) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`Place`](03-Place.md#frag-afd32028)
+- [`heisenbergElem_mulVec_single_eStar`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/03-heisenbergElem_mulVec_single_eStar.md#frag-59394cc2) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`exists_integralPlace`](../../../../New/Spanning/MainTerm/FillingLevel.lean/18-exists_integralPlace.md#frag-069e9d81) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`exists_mem_besselU_eq_eichlerMap`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/21-exists_mem_besselU_eq_eichlerMap.md#frag-3ad2ae1d) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`exists_eichler_mem_latticeStabilizer`](../../../../New/Spanning/Unfolding/Climbing.lean/49-exists_eichler_mem_latticeStabilizer.md#frag-91062a7d) · `src/New/Spanning/Unfolding/Climbing.lean`
 <!-- /frag:links -->
 
 <a id="frag-e9f2eb3b"></a>

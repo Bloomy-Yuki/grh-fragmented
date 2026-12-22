@@ -48,18 +48,18 @@ content_hash: f6a5328cbda3
 - [`IsEdgeFamily.isPairEdge`](09-IsEdgeFamily.isPairEdge-and-3-more.md#frag-d5d6bd22)
 
 **Used by:**
-- [`Exchange.seesaw_periods`](28-Exchange.seesaw_periods.md#frag-0cf3dc1c)
-- [`IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift`](18-IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift.md#frag-38ca316a)
 - [`IsEdgeFamily.isArrow_modDatum`](16-IsEdgeFamily.isArrow_modDatum.md#frag-6f1c9ebe)
-- [`Exchange.IsEdgeFamily.modTransposedLift_formRep_inv_apply`](../../../New/Determinant/Chain/TriangleLifts.lean/08-Exchange.IsEdgeFamily.modTransposedLift_formRep_inv_apply.md#frag-9b551210) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift`](18-IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift.md#frag-38ca316a)
+- [`Exchange.seesaw_periods`](28-Exchange.seesaw_periods.md#frag-0cf3dc1c)
 - [`Exchange.IsEdgeFamily.modTransposedLift_apply`](../../../New/Determinant/Chain/TriangleLifts.lean/07-Exchange.IsEdgeFamily.modTransposedLift_apply.md#frag-f54fffa0) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`Exchange.IsEdgeFamily.modTransposedLift_formRep_inv_apply`](../../../New/Determinant/Chain/TriangleLifts.lean/08-Exchange.IsEdgeFamily.modTransposedLift_formRep_inv_apply.md#frag-9b551210) · `src/New/Determinant/Chain/TriangleLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-0e46bb00"></a>
 ## 1 · `IsEdgeFamily.isArrow_swap` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2ad0f0a3e2d3 noted=2ad0f0a3e2d3 -->

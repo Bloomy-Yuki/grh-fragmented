@@ -41,8 +41,8 @@ content_hash: 9d7277b54c98
 - [`isTameAtLevel_gal`](../../../GaloisRep/Hilbert90/TameActions.lean/05-isTameAtLevel_gal.md#frag-9ea86d4b) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
 
 **Used by:**
-- [`descendsTo_induceClassFn_greenCuspidal_mulMoebius`](../CosetDescent.lean/24-descendsTo_induceClassFn_greenCuspidal_mulMoebius.md#frag-1c188956) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`exists_isRootChoice_GL`](../CosetDescent.lean/08-exists_isRootChoice_GL.md#frag-3d6459fb) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`descendsTo_induceClassFn_greenCuspidal_mulMoebius`](../CosetDescent.lean/24-descendsTo_induceClassFn_greenCuspidal_mulMoebius.md#frag-1c188956) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 <!-- /frag:links -->
 
 <a id="frag-1c68b6eb"></a>

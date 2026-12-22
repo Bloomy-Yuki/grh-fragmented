@@ -53,7 +53,7 @@ content_hash: c19daeb8be56
 ## 1 · `stepWeight_le_two_mul_inv_minFac_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=64d55132af5f noted=64d55132af5f -->

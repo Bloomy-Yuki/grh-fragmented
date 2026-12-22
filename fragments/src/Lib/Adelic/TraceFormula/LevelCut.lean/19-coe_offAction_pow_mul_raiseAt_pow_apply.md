@@ -60,7 +60,7 @@ content_hash: 4d2c608daacd
 ## 1 · `coe_offAction_pow_mul_raiseAt_pow_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=da8f953158ce noted=da8f953158ce -->

@@ -45,7 +45,7 @@ content_hash: 744aabdd1dee
 ## 1 · `instance : Countable (GL n E)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d89eb020fd3 noted=2d89eb020fd3 -->

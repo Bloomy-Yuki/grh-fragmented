@@ -43,8 +43,8 @@ content_hash: 6bf61a72b740
 - [`eventually_norm_realConv_sub_le`](11-eventually_norm_realConv_sub_le.md#frag-7c270c26)
 
 **Used by:**
-- [`exists_norm_partialKernel_spanStabilizer_le`](../../TraceFormula/Convergence.lean/20-exists_norm_partialKernel_spanStabilizer_le.md#frag-45dc65f0) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 - [`Space.isAutomorphic_realConv`](18-Space.isAutomorphic_realConv.md#frag-efe69f58)
+- [`exists_norm_partialKernel_spanStabilizer_le`](../../TraceFormula/Convergence.lean/20-exists_norm_partialKernel_spanStabilizer_le.md#frag-45dc65f0) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 <!-- /frag:links -->
 
 <a id="frag-9529d392"></a>

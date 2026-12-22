@@ -48,7 +48,7 @@ content_hash: d51fa4ae4fc6
 ## 1 · `IsProperOver.ext_of_jointly_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6d936edc8bd6 noted=6d936edc8bd6 -->

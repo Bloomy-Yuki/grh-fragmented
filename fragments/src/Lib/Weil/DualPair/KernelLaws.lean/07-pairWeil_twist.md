@@ -51,7 +51,7 @@ content_hash: 701f8a3f570c
 ## 1 · `pairWeil_twist` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=da2a4ec00716 noted=da2a4ec00716 -->

@@ -41,8 +41,8 @@ content_hash: 07dedcf2fe10
 - [`blockDiagAlg.inv_mem`](../../Holomorphic/MaximalCompactMinors.lean/14-blockDiagAlg.inv_mem.md#frag-5eecdf5c) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 
 **Used by:**
-- [`splitCoeff_triangular_mul_mul_triangular`](29-splitCoeff_triangular_mul_mul_triangular.md#frag-737f2eb3)
 - [`splitCoeff_mul_mul_conjTranspose`](25-splitCoeff_mul_mul_conjTranspose.md#frag-f0912120)
+- [`splitCoeff_triangular_mul_mul_triangular`](29-splitCoeff_triangular_mul_mul_triangular.md#frag-737f2eb3)
 <!-- /frag:links -->
 
 <a id="frag-c3eeb934"></a>

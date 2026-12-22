@@ -51,7 +51,7 @@ content_hash: a670c2d6b311
 ## 1 · `New.Variety.CutsOutLocus.galoisCover` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eea1016c4653 noted=eea1016c4653 -->

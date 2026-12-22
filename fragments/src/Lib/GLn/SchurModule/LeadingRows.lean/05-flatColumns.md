@@ -38,26 +38,26 @@ content_hash: 7002911ce42f
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`extremalFilling`](../../Branching/NormBound.lean/12-extremalFilling.md#frag-e5d78ff3) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`exists_smul_weylKernel_mul_eq_toPoly`](../../Branching/NormBound.lean/16-exists_smul_weylKernel_mul_eq_toPoly.md#frag-cd0fdf29) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`leadingWedge`](06-leadingWedge.md#frag-e3c1d6b5)
+- [`leadingWedge_castAdd`](07-leadingWedge_castAdd.md#frag-d578d3ac)
 - [`leadingWedge_natAdd`](08-leadingWedge_natAdd.md#frag-4ef9e008)
-- [`exists_fillingMatrix_mulVec_eq_leadingWedgeMatrix_mulVec`](25-exists_fillingMatrix_mulVec_eq_leadingWedgeMatrix_mulVec.md#frag-51dd3880)
-- [`leadingWedgeMatrix_mulVec_weylEval`](24-leadingWedgeMatrix_mulVec_weylEval.md#frag-6249ab4e)
-- [`leadingWedgeMatrix`](21-leadingWedgeMatrix.md#frag-707d63df)
 - [`mem_range_leadingWedge`](10-mem_range_leadingWedge.md#frag-7a634f02)
 - [`aeval_fillingPoly_leadingWedge`](17-aeval_fillingPoly_leadingWedge.md#frag-841d7967)
-- [`exists_toPoly_eq_hookNumber_smul_leadingWedge`](26-exists_toPoly_eq_hookNumber_smul_leadingWedge.md#frag-8a57f042)
 - [`aeval_fillingPoly_blockArray`](18-aeval_fillingPoly_blockArray.md#frag-b7752065)
+- [`leadingWedgeMatrix`](21-leadingWedgeMatrix.md#frag-707d63df)
 - [`sum_leadingWedgeMatrix_mulVec_smul`](22-sum_leadingWedgeMatrix_mulVec_smul.md#frag-bfca021f)
-- [`exists_smul_weylKernel_mul_eq_toPoly`](../../Branching/NormBound.lean/16-exists_smul_weylKernel_mul_eq_toPoly.md#frag-cd0fdf29) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`leadingWedge_castAdd`](07-leadingWedge_castAdd.md#frag-d578d3ac)
-- [`leadingWedge`](06-leadingWedge.md#frag-e3c1d6b5)
-- [`extremalFilling`](../../Branching/NormBound.lean/12-extremalFilling.md#frag-e5d78ff3) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`leadingWedgeMatrix_mulVec_weylEval`](24-leadingWedgeMatrix_mulVec_weylEval.md#frag-6249ab4e)
+- [`exists_fillingMatrix_mulVec_eq_leadingWedgeMatrix_mulVec`](25-exists_fillingMatrix_mulVec_eq_leadingWedgeMatrix_mulVec.md#frag-81cea3d6)
+- [`exists_toPoly_eq_hookNumber_smul_leadingWedge`](26-exists_toPoly_eq_hookNumber_smul_leadingWedge.md#frag-c6452f75)
 <!-- /frag:links -->
 
 <a id="frag-b074e762"></a>
 ## 1 · `flatColumns` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dfecda3409ed noted=dfecda3409ed -->

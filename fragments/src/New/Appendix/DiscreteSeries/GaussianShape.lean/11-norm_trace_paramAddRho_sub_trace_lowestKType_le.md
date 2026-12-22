@@ -52,7 +52,7 @@ content_hash: b56b5ad30cbe
 ## 1 · `norm_trace_paramAddRho_sub_trace_lowestKType_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=39fb9ab302fc noted=39fb9ab302fc -->

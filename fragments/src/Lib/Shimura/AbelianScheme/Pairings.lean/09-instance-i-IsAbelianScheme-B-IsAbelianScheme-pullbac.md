@@ -46,7 +46,7 @@ content_hash: de9bd9583ed9
 ## 1 · `instance [i : IsAbelianScheme B] : IsAbelianScheme (pullbac…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2b3739f28912 noted=2b3739f28912 -->

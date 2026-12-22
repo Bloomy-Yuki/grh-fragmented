@@ -39,8 +39,8 @@ content_hash: e6fcd6c2eb0d
 - [`isCocompact_of_isFullRankLattice`](11-isCocompact_of_isFullRankLattice.md#frag-6dc7c716)
 
 **Used by:**
-- [`eq_zero_of_torsionPoints`](13-eq_zero_of_torsionPoints.md#frag-4cc01caa)
 - [`eventually_hasShiftBound`](../MultiplicativeNorm.lean/23-eventually_hasShiftBound.md#frag-62b0adbe) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`eq_zero_of_torsionPoints`](13-eq_zero_of_torsionPoints.md#frag-4cc01caa)
 <!-- /frag:links -->
 
 <a id="frag-1e731ced"></a>

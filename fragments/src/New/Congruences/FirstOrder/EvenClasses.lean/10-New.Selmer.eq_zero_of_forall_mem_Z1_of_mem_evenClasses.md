@@ -56,8 +56,8 @@ content_hash: "513131191e91"
 - [`tateTwist`, `cyclotomicInv`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-56d006e3) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
-- [`New.Selmer.evenClasses_eventually_eq_two_nsmul`](../TrianglePrimes.lean/10-New.Selmer.evenClasses_eventually_eq_two_nsmul.md#frag-72542330) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 - [`IsKummerMap.sum_eq_zero`](../KummerMaps.lean/36-IsKummerMap.sum_eq_zero.md#frag-bec0046a) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`New.Selmer.evenClasses_eventually_eq_two_nsmul`](../TrianglePrimes.lean/10-New.Selmer.evenClasses_eventually_eq_two_nsmul.md#frag-72542330) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-7b9ce946"></a>

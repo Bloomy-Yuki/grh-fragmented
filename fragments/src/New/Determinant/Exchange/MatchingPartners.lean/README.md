@@ -37,7 +37,7 @@
 | 25 | [`isLocallyConstant_comp_transpose`](25-isLocallyConstant_comp_transpose.md) | lemma | 591–636 | — | — | ⬜ | *not described yet* |
 | 26 | [`mem_sameSectionPairs`](26-mem_sameSectionPairs.md) | lemma | 639–684 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LineGaussSums.lean](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/Tower/LineGaussSums.lean`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/README.md)
 
-**Used by files:** [SquareLaw.lean](../../Chain/SquareLaw.lean/README.md) · [EquivariantDifference.lean](../EquivariantDifference.lean/README.md) · [StableSpacesStandardData.lean](../StableSpacesStandardData.lean/README.md) · [OneExchange.lean](../../../OneLift/ComparisonOperator/OneExchange.lean/README.md)
+**Used by files:** [`src/New/Determinant/Chain/SquareLaw.lean`](../../Chain/SquareLaw.lean/README.md) · [`src/New/Determinant/Exchange/EquivariantDifference.lean`](../EquivariantDifference.lean/README.md) · [`src/New/Determinant/Exchange/StableSpacesStandardData.lean`](../StableSpacesStandardData.lean/README.md) · [`src/New/OneLift/ComparisonOperator/OneExchange.lean`](../../../OneLift/ComparisonOperator/OneExchange.lean/README.md)
 <!-- /frag:index -->

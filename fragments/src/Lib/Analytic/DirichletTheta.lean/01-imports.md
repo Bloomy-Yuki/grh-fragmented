@@ -35,16 +35,15 @@ content_hash: 7166a50e3360
 <!-- frag:links -->
 **Source:** [`src/Lib/Analytic/DirichletTheta.lean` L2–27](../../../../../src/Lib/Analytic/DirichletTheta.lean#L2-L27) · **File overview:** [DirichletTheta.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Analytic/PolyaVinogradov.lean`](../PolyaVinogradov.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-d08529a0"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8229f35da581 noted=8229f35da581 -->
@@ -55,10 +54,7 @@ import Lib.Analytic.PolyaVinogradov
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-7764773b"></a>

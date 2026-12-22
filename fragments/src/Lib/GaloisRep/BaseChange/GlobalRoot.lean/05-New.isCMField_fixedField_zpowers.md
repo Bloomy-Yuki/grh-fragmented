@@ -47,7 +47,7 @@ content_hash: 0adc88e5bd17
 ## 1 · `New.isCMField_fixedField_zpowers` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=08490f1f28b5 noted=08490f1f28b5 -->

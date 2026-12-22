@@ -45,20 +45,20 @@ content_hash: 531c21a0a5c6
 - [`TorsionCoeff.tateAction`](14-TorsionCoeff.tateAction.md#frag-5d62c9c2)
 
 **Used by:**
-- [`TorsionCoeff.sliceEquiv_mulClass`](../TiltedLineFormula.lean/17-TorsionCoeff.sliceEquiv_mulClass.md#frag-1a924904) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`mulClass_eq_comp_etaAt`](56-mulClass_eq_comp_etaAt.md#frag-1d952233)
 - [`TorsionCoeff.mulClass_apply`](19-TorsionCoeff.mulClass_apply.md#frag-3fff4596)
 - [`TorsionCoeff.mulClass_naturality`](20-TorsionCoeff.mulClass_naturality.md#frag-516e16ea)
-- [`comp_etaAt_basePt`](57-comp_etaAt_basePt.md#frag-5af43b62)
-- [`code`, `exists_move_kernel_of_eq_imp_eq`](../../../PadicComparison/Duality/LineIntegration.lean/08-exists_move_kernel_of_eq_imp_eq.md#frag-c0dabff7) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`pullbackAlong_tensorPoint_mulClass`](55-pullbackAlong_tensorPoint_mulClass.md#frag-eed93a04)
+- [`mulClass_eq_comp_etaAt`](56-mulClass_eq_comp_etaAt.md#frag-1d952233)
+- [`comp_etaAt_basePt`](57-comp_etaAt_basePt.md#frag-5af43b62)
+- [`TorsionCoeff.sliceEquiv_mulClass`](../TiltedLineFormula.lean/17-TorsionCoeff.sliceEquiv_mulClass.md#frag-1a924904) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [commands, `exists_move_kernel_of_eq_imp_eq`](../../../PadicComparison/Duality/LineIntegration.lean/08-exists_move_kernel_of_eq_imp_eq.md#frag-c0dabff7) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-4bddb45f"></a>
 ## 1 · `TorsionCoeff.mulClass` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=935e5ea9f7b2 noted=935e5ea9f7b2 -->

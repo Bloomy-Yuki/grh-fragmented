@@ -49,7 +49,7 @@ content_hash: 9d70bc87e7bc
 ## 1 · `count_jumps_comp_star` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a3d348d39fef noted=a3d348d39fef -->

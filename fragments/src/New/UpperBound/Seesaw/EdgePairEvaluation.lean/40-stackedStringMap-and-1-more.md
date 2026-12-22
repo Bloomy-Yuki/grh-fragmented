@@ -44,19 +44,19 @@ content_hash: 9f868f306331
 - [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 
 **Used by:**
-- [`DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap`](../UnfoldingStages.lean/07-DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap.md#frag-0b4ab8c2) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`lastDoubleLift`](53-lastDoubleLift.md#frag-3857ca3d)
-- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`DoubleLiftData.zeroTerm_stackedStringMap_planes`](../UnfoldingStages.lean/12-DoubleLiftData.zeroTerm_stackedStringMap_planes.md#frag-93dcb5d8) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`exists_zeroTerm_eq_integrated`](../UnfoldingStages.lean/23-exists_zeroTerm_eq_integrated.md#frag-b4503ec7) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`middleDoubleLift`](52-middleDoubleLift.md#frag-b5d2fb36)
-- [`formAdjoint_stackedStringMap_mul_stackedStringMap`](../UnfoldingStages.lean/08-formAdjoint_stackedStringMap_mul_stackedStringMap.md#frag-cb157ea1) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`finEval_arrowProduct_equivariant`](51-finEval_arrowProduct_equivariant.md#frag-ecccfaf8)
-- [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be)
 - [`conjTranspose_latticeLift_mulVec_stackedStringMapFin`](../AdmissibleEvaluation.lean/13-conjTranspose_latticeLift_mulVec_stackedStringMapFin.md#frag-fba0bf14) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be)
+- [`finEval_arrowProduct_equivariant`](51-finEval_arrowProduct_equivariant.md#frag-ecccfaf8)
+- [`middleDoubleLift`](52-middleDoubleLift.md#frag-b5d2fb36)
+- [`lastDoubleLift`](53-lastDoubleLift.md#frag-3857ca3d)
+- [`DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap`](../UnfoldingStages.lean/07-DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap.md#frag-0b4ab8c2) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`formAdjoint_stackedStringMap_mul_stackedStringMap`](../UnfoldingStages.lean/08-formAdjoint_stackedStringMap_mul_stackedStringMap.md#frag-cb157ea1) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`DoubleLiftData.zeroTerm_stackedStringMap_planes`](../UnfoldingStages.lean/12-DoubleLiftData.zeroTerm_stackedStringMap_planes.md#frag-ad379ba5) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-9bc9aef5) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`exists_zeroTerm_eq_integrated`](../UnfoldingStages.lean/23-exists_zeroTerm_eq_integrated.md#frag-b4503ec7) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`exists_finEval_finHeisenbergOp_vacElem`](../AdmissibleEvaluation.lean/22-exists_finEval_finHeisenbergOp_vacElem.md#frag-f13c4dd3) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 - [`finEval`](47-finEval.md#frag-2ebf26c9)
 - [`arrowTensor_finEval`](48-arrowTensor_finEval.md#frag-863badc8)
-- [`exists_finEval_finHeisenbergOp_vacElem`](../AdmissibleEvaluation.lean/22-exists_finEval_finHeisenbergOp_vacElem.md#frag-f13c4dd3) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 <!-- /frag:links -->
 
 <a id="frag-d489a311"></a>

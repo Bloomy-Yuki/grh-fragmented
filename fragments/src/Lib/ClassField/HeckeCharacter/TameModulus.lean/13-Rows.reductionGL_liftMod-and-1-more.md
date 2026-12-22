@@ -43,10 +43,10 @@ content_hash: 4d1c9d76e071
 **Used by:**
 - [`formRep_formMap_column_tupleAction`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/10-formRep_formMap_column_tupleAction.md#frag-4dedebb1) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`diagonalPeriodForm_tupleAction`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/11-diagonalPeriodForm_tupleAction.md#frag-bab14e72) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`norm_schur_inv_cols_le_weylGauge`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/13-norm_schur_inv_cols_le_weylGauge.md#frag-68be0f2d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`levelIndex_eq_card_GL_untwisted`](../../../../New/Determinant/AuxiliaryForms/PathData.lean/26-levelIndex_eq_card_GL_untwisted.md#frag-6c68d196) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`map_eq_one_and_edgeChar_eq_one_of_mem_nodeLevel`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/22-map_eq_one_and_edgeChar_eq_one_of_mem_nodeLevel.md#frag-711b1f16) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`levelIndex_eq_card_GL_untwisted`](../../../../New/Determinant/AuxiliaryForms/PathData.lean/26-levelIndex_eq_card_GL_untwisted.md#frag-6c68d196) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`exists_triangleRep_triangleLift_eq_smul`](../../../../New/Determinant/Chain/TriangleLifts.lean/20-exists_triangleRep_triangleLift_eq_smul.md#frag-958b4e6b) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`norm_schur_inv_cols_le_weylGauge`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/13-norm_schur_inv_cols_le_weylGauge.md#frag-68be0f2d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-1c731449"></a>

@@ -42,12 +42,12 @@ content_hash: 5b5a63a382a1
 - [`_root_.New.mem_partialUnitriangularGroup_of_mem_floorGroup`](../FloorGroups.lean/20-partialUnitriangularGroup_inf_floorGroup_last-and-1-more.md#frag-0e36f5a0) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`besselS_le_normalizer_besselU0`](14-besselS_le_normalizer_besselU0.md#frag-5779213b)
 - [`exists_besselU_mul_toBesselH`](../../Bessel/Basic.lean/05-exists_besselU_mul_toBesselH.md#frag-8887ec03) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
-- [`exists_unitary_besselFn_mul`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/28-exists_unitary_besselFn_mul.md#frag-8f1b1fc4) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`besselS_le_normalizer_besselU0`](14-besselS_le_normalizer_besselU0.md#frag-5779213b)
 - [`besselGraph_fst_mem_besselS`](../../../../New/Spanning/Bessel/Average.lean/11-besselGraph_fst_mem_besselS.md#frag-c446f948) · `src/New/Spanning/Bessel/Average.lean`
-- [`mem_reducedImage_besselS`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/37-mem_reducedImage_besselS.md#frag-f0ac8dab) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
 - [`exists_besselS_mem_termsOver`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/49-exists_besselS_mem_termsOver.md#frag-f9a44890) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`mem_reducedImage_besselS`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/37-mem_reducedImage_besselS.md#frag-f0ac8dab) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
+- [`exists_unitary_besselFn_mul`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/28-exists_unitary_besselFn_mul.md#frag-8f1b1fc4) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 <!-- /frag:links -->
 
 <a id="frag-26efae7c"></a>

@@ -46,15 +46,15 @@ content_hash: 138cbec625cc
 - [`pairing_comp`](../../AbelianScheme/Pairings.lean/07-pairing_comm-and-1-more.md#frag-3afa07bd) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 
 **Used by:**
-- [`eq_of_comp_eq_of_pull_picClass_eq`](21-eq_of_comp_eq_of_pull_picClass_eq.md#frag-0fc74d20)
 - [`exists_factor_of_conj_pow_smul_factors`](20-exists_factor_of_conj_pow_smul_factors.md#frag-c47a779e)
+- [`eq_of_comp_eq_of_pull_picClass_eq`](21-eq_of_comp_eq_of_pull_picClass_eq.md#frag-0fc74d20)
 <!-- /frag:links -->
 
 <a id="frag-15ae65f8"></a>
 ## 1 · `pairing_smul_eq_of_comp_eq_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52aa4f2a580c noted=52aa4f2a580c -->

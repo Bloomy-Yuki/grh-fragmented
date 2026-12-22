@@ -48,7 +48,7 @@ content_hash: 772c48e13665
 ## 1 · `ratShift_comm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=998ad51793ec noted=998ad51793ec -->

@@ -39,18 +39,18 @@ content_hash: b831e8ddf93c
 - [`localFieldOf`](19-localFieldOf.md#frag-662c297b)
 
 **Used by:**
-- [`exists_kummerChart`](../../Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-22e0d18c) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
-- [`galMonoid_smul_localFieldOf`](../../../../New/Congruences/Lifting/ExponentLattices.lean/55-improvedOrders_le-and-4-more.md#frag-5d9d5cc0) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`BdR.exists_sub_mem_of_smul_sub_mem`](../../TateSen.lean/17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-5f361128) · `src/Lib/PadicHodge/TateSen.lean`
-- [`exists_mem_form_cocycle_eq_coboundary`](../../../../New/Congruences/Lifting/SidePoints.lean/18-exists_mem_form_cocycle_eq_coboundary.md#frag-6834bce9) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`crysCocycles.finrank_eq`](../../BlochKato.lean/29-crysCocycles.finrank_eq.md#frag-8e94819e) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`exists_kummerChart`](../../Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-22e0d18c) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`BdR.exists_sub_mem_of_smul_sub_mem`](../../TateSen.lean/17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-5f361128) · `src/Lib/PadicHodge/TateSen.lean`
+- [`galMonoid_smul_localFieldOf`](../../../../New/Congruences/Lifting/ExponentLattices.lean/55-improvedOrders_le-and-4-more.md#frag-5d9d5cc0) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`exists_mem_form_cocycle_eq_coboundary`](../../../../New/Congruences/Lifting/SidePoints.lean/18-exists_mem_form_cocycle_eq_coboundary.md#frag-6834bce9) · `src/New/Congruences/Lifting/SidePoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-913fbb48"></a>
 ## 1 · `mem_localFieldOf` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=de8ba638eaee noted=de8ba638eaee -->

@@ -42,8 +42,8 @@ content_hash: daed9e04fe3d
 - [`blockDiagonalAlgHom`](03-blockDiagonalAlgHom.md#frag-86086a2d)
 
 **Used by:**
-- [`New.IsTraceNondeg.exists_cancel_chars`](22-New.IsTraceNondeg.exists_cancel_chars.md#frag-8896b72e)
 - [`exists_rep_of_trace_identities`](../Pseudorepresentations.lean/27-exists_rep_of_trace_identities.md#frag-ecd6d02a) · `src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean`
+- [`New.IsTraceNondeg.exists_cancel_chars`](22-New.IsTraceNondeg.exists_cancel_chars.md#frag-8896b72e)
 <!-- /frag:links -->
 
 <a id="frag-68c01274"></a>

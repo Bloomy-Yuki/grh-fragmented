@@ -47,15 +47,15 @@ content_hash: e0361a518cef
 - [`Monomials`](19-Monomials.md#frag-2863462c)
 
 **Used by:**
+- [`symPowMatrix`](21-symPowMatrix.md#frag-e7a9082a)
+- [`polyMatrixCoeff_eq_holMinorsPi_mul_conj`](../../../SiegelWeil/Reproduction.lean/04-polyMatrixCoeff_eq_holMinorsPi_mul_conj.md#frag-a093012b) · `src/Lib/SiegelWeil/Reproduction.lean`
 - [`fockInner_detTwist_pos`](../../../Weil/Fock/OscillatorPair.lean/19-fockInner_detTwist_pos.md#frag-138cce75) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 - [`polyAction`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/05-P-and-9-more.md#frag-40623704) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
-- [`polyMatrixCoeff_eq_holMinorsPi_mul_conj`](../../../SiegelWeil/Reproduction.lean/04-polyMatrixCoeff_eq_holMinorsPi_mul_conj.md#frag-a093012b) · `src/Lib/SiegelWeil/Reproduction.lean`
-- [`symPowMatrix`](21-symPowMatrix.md#frag-e7a9082a)
 - [`symPowMatrix_map`](23-symPowMatrix_map.md#frag-40142a4f)
-- [`substitutionOperator_mem`](../../../../New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean/15-substitutionOperator_mem.md#frag-5509b6e9) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
-- [`eq_top_of_eval_monomial`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/19-eq_top_of_eval_monomial.md#frag-670b4c18) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
 - [`New.mul_sum_exponentOf`](../../../../New/UpperBound/ElementaryDivisors/Depth.lean/30-New.mul_sum_exponentOf.md#frag-71847026) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
 - [`exists_isEdgePairing`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/28-exists_isEdgePairing.md#frag-f03cdcb1) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`substitutionOperator_mem`](../../../../New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean/15-substitutionOperator_mem.md#frag-5509b6e9) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
+- [`eq_top_of_eval_monomial`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/19-eq_top_of_eval_monomial.md#frag-670b4c18) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
 - [`coeff_linSubst_monomial_eq_zero`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/06-coeff_linSubst_monomial_eq_zero.md#frag-826ef30d) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
 - [`exists_equiv_schur_one_row_eq_symPowMatrix`](../SchurMatrix.lean/41-exists_equiv_schur_one_row_eq_symPowMatrix.md#frag-8202d604) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 - [`schurMap_apply_monomial`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/22-schurMap_apply_monomial.md#frag-907d6242) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`

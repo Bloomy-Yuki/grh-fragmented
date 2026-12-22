@@ -54,19 +54,19 @@ content_hash: 5e7bed9f7360
 
 **Used by:**
 - [`testToPdReduction`](../../Crystalline/ComparisonMap.lean/08-testToPdReduction.md#frag-1ea87536) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`instance : tilt.Faithful`](16-instance-algFunctor.Faithful-and-1-more.md#frag-4b34df19)
-- [`homTiltIso`](14-homTiltIso.md#frag-9befbe34)
 - [`exists_faithfullyFlat_padicTest`](../AlmostDescent.lean/08-exists_faithfullyFlat_padicTest.md#frag-9d50262a) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`instance : tilt.Full`](15-instance-tilt.Full.md#frag-d07ee661)
-- [`exists_periodAlg_iso_genericAlg`](../../HodgeTate/GenericFibre.lean/24-exists_periodAlg_iso_genericAlg.md#frag-f561851e) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`thetaIso_hom_one_tmul`](12-thetaIso_hom_one_tmul.md#frag-fe3f8c56)
+- [`homTiltIso`](14-homTiltIso.md#frag-9befbe34)
+- [`instance : tilt.Full`](15-instance-tilt.Full.md#frag-d07ee661)
+- [`instance : tilt.Faithful`](16-instance-algFunctor.Faithful-and-1-more.md#frag-4b34df19)
+- [`exists_periodAlg_iso_genericAlg`](../../HodgeTate/GenericFibre.lean/24-exists_periodAlg_iso_genericAlg.md#frag-f561851e) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 <!-- /frag:links -->
 
 <a id="frag-cc56d3ba"></a>
 ## 1 · `thetaIso` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=862c78bc88fb noted=862c78bc88fb -->

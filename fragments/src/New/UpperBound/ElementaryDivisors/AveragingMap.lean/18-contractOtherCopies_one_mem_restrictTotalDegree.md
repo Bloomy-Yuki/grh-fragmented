@@ -52,7 +52,7 @@ content_hash: 82fd3020739b
 ## 1 · `contractOtherCopies_one_mem_restrictTotalDegree` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=25e1f9141987 noted=25e1f9141987 -->

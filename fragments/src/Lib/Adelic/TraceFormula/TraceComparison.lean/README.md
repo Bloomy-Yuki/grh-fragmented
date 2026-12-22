@@ -32,7 +32,7 @@
 | 20 | [`exists_geometricSide_singleton_eq`](20-exists_geometricSide_singleton_eq.md) | theorem | 639–691 | — | — | ⬜ | *not described yet* |
 | 21 | [`trace_comparison`](21-trace_comparison.md) | theorem | 694–750 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Landherr.lean](../../Landherr.lean/README.md) · [OrbitalUnfolding.lean](../OrbitalUnfolding.lean/README.md) · [FormalDegree.lean](../../../DiscreteSeries/Character/FormalDegree.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Landherr.lean`](../../Landherr.lean/README.md) · [`src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`](../OrbitalUnfolding.lean/README.md) · [`src/Lib/DiscreteSeries/Character/FormalDegree.lean`](../../../DiscreteSeries/Character/FormalDegree.lean/README.md)
 
-**Used by files:** [CuspidalComparison.lean](../CuspidalComparison.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`](../CuspidalComparison.lean/README.md)
 <!-- /frag:index -->

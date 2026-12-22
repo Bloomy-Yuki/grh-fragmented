@@ -35,16 +35,16 @@ content_hash: 93e812af9543
 <!-- frag:links -->
 **Source:** [`src/New/Spanning/SecondMoment/FewTranslates.lean` L2–38](../../../../../../src/New/Spanning/SecondMoment/FewTranslates.lean#L2-L38) · **File overview:** [FewTranslates.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`](../../../../Lib/Shimura/Uniformisation/HolomorphicFamilies.lean/README.md)
+- [`src/New/Spanning/SecondMoment/PositiveType.lean`](../PositiveType.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-c2767e61"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=48bc4c3fb611 noted=48bc4c3fb611 -->
@@ -56,10 +56,7 @@ import New.Spanning.SecondMoment.PositiveType
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-0adb5e8e"></a>

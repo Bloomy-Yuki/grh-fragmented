@@ -59,7 +59,7 @@ content_hash: 55d3cad7ed0d
 ## 1 · `zeroTermLattice_splitting_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=91f95ffa1d55 noted=91f95ffa1d55 -->

@@ -39,17 +39,17 @@ content_hash: 1db1099d691c
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`transpose_rowShear_mul_inclMatrix`](07-transpose_rowShear_mul_inclMatrix.md#frag-15764a6b)
+- [`rowShear_mul_eq_self_of_vecMul_eq_zero`, `rowShear_mul_inclMatrix`](06-rowShear_mul_eq_self_of_vecMul_eq_zero-and-1-more.md#frag-f74f8816)
+- [`transpose_rowShear_mul_inclMatrix`](07-transpose_rowShear_mul_inclMatrix.md#frag-f4da4f8f)
+- [`det_rowShear`, `map_rowShear`](08-det_rowShear-and-2-more.md#frag-ac638d12)
 - [`exists_leftMul_eq_and_blockAction_eq`](79-exists_leftMul_eq_and_blockAction_eq.md#frag-640e647b)
-- [`map_rowShear`, `det_rowShear`](08-det_rowShear-and-2-more.md#frag-a4762993)
-- [`rowShear_mul_inclMatrix`, `rowShear_mul_eq_self_of_vecMul_eq_zero`](06-rowShear_mul_eq_self_of_vecMul_eq_zero-and-1-more.md#frag-bf19e736)
 <!-- /frag:links -->
 
 <a id="frag-b3396a1a"></a>
 ## 1 · `rowShear` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5304c1a068f3 noted=5304c1a068f3 -->

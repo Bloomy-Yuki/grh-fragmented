@@ -47,7 +47,7 @@ content_hash: c5467de587e9
 ## 1 · `k_mul_add_l_mul_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0b26bd96786e noted=0b26bd96786e -->

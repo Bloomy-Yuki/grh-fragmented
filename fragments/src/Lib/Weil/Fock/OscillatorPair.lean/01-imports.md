@@ -37,15 +37,15 @@ content_hash: e37503038d86
 
 **Depends on:**
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`](../../../DiscreteSeries/FlenstedJensen/RightDerivatives.lean/README.md)
+- [`src/Lib/Weil/Fock/PolynomialVectors.lean`](../PolynomialVectors.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-db9b6a84"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=67c6b55e4e81 noted=67c6b55e4e81 -->
@@ -57,10 +57,7 @@ import Lib.Weil.Fock.PolynomialVectors
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-36158117"></a>

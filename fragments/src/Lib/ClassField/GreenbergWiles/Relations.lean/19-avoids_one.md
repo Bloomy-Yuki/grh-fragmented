@@ -47,7 +47,7 @@ content_hash: 1b30eddd66a0
 ## 1 · `avoids_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f3642b0b0ba3 noted=f3642b0b0ba3 -->

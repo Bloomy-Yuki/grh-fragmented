@@ -48,8 +48,8 @@ content_hash: f54945f246fe
 - [`mem_stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`translatedBlockFn_leftMul`](53-translatedBlockFn_leftMul.md#frag-8a74f4c3)
 - [`cosetIndicator_leftMul_inv`](41-cosetIndicator_leftMul_inv.md#frag-b267346f)
+- [`translatedBlockFn_leftMul`](53-translatedBlockFn_leftMul.md#frag-8a74f4c3)
 <!-- /frag:links -->
 
 <a id="frag-e7158e81"></a>

@@ -52,8 +52,8 @@ content_hash: 083d1b1e6fbe
 - [`IsPosRiemann.isDualFamily`](../AppellHumbertData.lean/38-IsPosRiemann.isDualFamily.md#frag-3dc85d88) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
-- [`IsAppellHumbert.relIndex_dualLattice_eq_finrank_end`](19-IsAppellHumbert.relIndex_dualLattice_eq_finrank_end.md#frag-a8b37c77)
 - [`IsAppellHumbert.finite_thetaSpace`](16-IsAppellHumbert.finite_thetaSpace.md#frag-b38c6732)
+- [`IsAppellHumbert.relIndex_dualLattice_eq_finrank_end`](19-IsAppellHumbert.relIndex_dualLattice_eq_finrank_end.md#frag-a8b37c77)
 <!-- /frag:links -->
 
 <a id="frag-2a69631a"></a>

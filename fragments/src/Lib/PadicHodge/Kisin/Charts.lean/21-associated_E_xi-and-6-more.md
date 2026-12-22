@@ -52,26 +52,26 @@ content_hash: 294845b28d44
 - [`seriesEquiv`](18-seriesEquiv.md#frag-321fea95)
 
 **Used by:**
-- [`IsChartOf.exists_mulVec_extendToBPlus_eq_smul`](../PeriodMatrixBasis.lean/39-IsChartOf.exists_mulVec_extendToBPlus_eq_smul.md#frag-0cc9e27e) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`exists_E_dvd_xi_sub_p_mul`](../../RadiusLemma.lean/02-exists_E_dvd_xi_sub_p_mul-and-3-more.md#frag-1707de22) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`Lift.Chart.IsChartOf.dvd_extendToBPlus`](../../Crystalline/FixedRatios.lean/05-Lift.Chart.IsChartOf.dvd_extendToBPlus.md#frag-263f5faa) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
-- [`associated_E_mul_tau_mu`, `associated_smul_E`](../PeriodMatrixBasis.lean/06-associated_E_mul_tau_mu-and-1-more.md#frag-53718aa4) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`exists_bicommutant_mul_phi_E_eq_one`](../Bicommutant.lean/25-exists_bicommutant_mul_phi_E_eq_one.md#frag-5e58bfd3) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
-- [`frobE_dvd_iff`](44-frobE_dvd_iff.md#frag-7753b4dd)
+- [`exists_extendToBPlus`](../Bicommutant.lean/08-exists_extendToBPlus.md#frag-b4bc34a2) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`extendedCoord_oneIndex_aeval_mem_adjoinEDivP`](../Bicommutant.lean/21-extendedCoord_oneIndex_aeval_mem_adjoinEDivP.md#frag-7b955786) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`exists_bicommutant_mul_phi_E_eq_one`](../Bicommutant.lean/25-exists_bicommutant_mul_phi_E_eq_one.md#frag-5e58bfd3) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`dvd_of_dvd_E_pow_mul`](../Bicommutant.lean/30-dvd_of_dvd_E_pow_mul.md#frag-cc1a7a85) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`frobE_dvd_iff`](44-frobE_dvd_iff.md#frag-7753b4dd)
+- [`associated_E_mul_tau_mu`, `associated_smul_E`](../PeriodMatrixBasis.lean/06-associated_E_mul_tau_mu-and-1-more.md#frag-53718aa4) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`E_ne_zero`](../PeriodMatrixBasis.lean/11-E_ne_zero-and-1-more.md#frag-9bbdcc3d) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`exists_ainfToBPlus_eq_pow_mul`](../PeriodMatrixBasis.lean/21-exists_ainfToBPlus_eq_pow_mul.md#frag-a820385e) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`exists_extendToBPlus`](../Bicommutant.lean/08-exists_extendToBPlus.md#frag-b4bc34a2) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
-- [`dvd_of_dvd_E_pow_mul`](../Bicommutant.lean/30-dvd_of_dvd_E_pow_mul.md#frag-cc1a7a85) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`IsChartOf.exists_mulVec_extendToBPlus_eq_smul`](../PeriodMatrixBasis.lean/39-IsChartOf.exists_mulVec_extendToBPlus_eq_smul.md#frag-0cc9e27e) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`exists_E_dvd_xi_sub_p_mul`](../../RadiusLemma.lean/02-exists_E_dvd_xi_sub_p_mul-and-3-more.md#frag-1707de22) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`theta_z_dvd_p`](../Bicommutant.lean/05-theta_z_dvd_p-and-1-more.md#frag-300230a1) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`tau_mul_z_dvd_smul_sub`](../../RadiusLemma.lean/08-tau_mul_z_dvd_smul_sub.md#frag-46ea0f34) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`exists_mul_eq_one_add_z_smul`](../../RadiusLemma.lean/18-exists_mul_eq_one_add_z_smul.md#frag-057dffc3) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`z_dvd_frobE_sub_p`](35-phi_pow_z-and-1-more.md#frag-77a4f405)
-- [`radius_lemma`](../../RadiusLemma.lean/20-radius_lemma.md#frag-c8c981a9) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`exists_ainfToBPlus_eq_p_pow_mul_sub_z_mul`](../../RadiusLemma.lean/15-exists_ainfToBPlus_eq_p_pow_mul_sub_z_mul.md#frag-fd6f7cf7) · `src/Lib/PadicHodge/RadiusLemma.lean`
+- [`exists_mul_eq_one_add_z_smul`](../../RadiusLemma.lean/18-exists_mul_eq_one_add_z_smul.md#frag-057dffc3) · `src/Lib/PadicHodge/RadiusLemma.lean`
+- [`radius_lemma`](../../RadiusLemma.lean/20-radius_lemma.md#frag-c8c981a9) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`exists_eq_const_add_z_mul`](22-exists_eq_const_add_z_mul.md#frag-5fb34f62)
-- [`instance : IsAdicComplete c.maxIdeal c.S`](24-instance-IsAdicComplete-c.maxIdeal-c.S.md#frag-67d6ca3d)
 - [`instance : c.maxIdeal.IsMaximal`](23-instance-c.maxIdeal.IsMaximal.md#frag-a3a447f8)
+- [`instance : IsAdicComplete c.maxIdeal c.S`](24-instance-IsAdicComplete-c.maxIdeal-c.S.md#frag-67d6ca3d)
 - [`weierstrass_division`](38-weierstrass_division.md#frag-7a6062d8)
 <!-- /frag:links -->
 

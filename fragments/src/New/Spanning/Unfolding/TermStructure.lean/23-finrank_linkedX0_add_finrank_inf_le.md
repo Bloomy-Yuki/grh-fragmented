@@ -47,8 +47,8 @@ content_hash: e433dbcda598
 - [`finrank_link`](../Link.lean/33-finrank_link.md#frag-77baf999) · `src/New/Spanning/Unfolding/Link.lean`
 
 **Used by:**
-- [`le_finrank_commonLink_add`](../../RemainingTerms/Gain.lean/04-le_finrank_commonLink_add.md#frag-37ff7436) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`HasCellRank.finrank_link_inf_le`](../../RemainingTerms/Cut.lean/14-HasCellRank.finrank_link_inf_le.md#frag-dc43401f) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`le_finrank_commonLink_add`](../../RemainingTerms/Gain.lean/04-le_finrank_commonLink_add.md#frag-37ff7436) · `src/New/Spanning/RemainingTerms/Gain.lean`
 <!-- /frag:links -->
 
 <a id="frag-71463458"></a>

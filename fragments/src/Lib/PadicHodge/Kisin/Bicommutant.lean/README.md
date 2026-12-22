@@ -42,7 +42,7 @@
 | 30 | [`dvd_of_dvd_E_pow_mul`](30-dvd_of_dvd_E_pow_mul.md) | lemma | 601–614 | — | — | ⬜ | *not described yet* |
 | 31 | [`z_dvd_of_dvd_E_pow_mul`](31-z_dvd_of_dvd_E_pow_mul.md) | lemma | 617–631 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Charts.lean](../Charts.lean/README.md)
+**Uses files:** [`src/Lib/PadicHodge/Kisin/Charts.lean`](../Charts.lean/README.md)
 
-**Used by files:** [FixedRatios.lean](../../Crystalline/FixedRatios.lean/README.md)
+**Used by files:** [`src/Lib/PadicHodge/Crystalline/FixedRatios.lean`](../../Crystalline/FixedRatios.lean/README.md)
 <!-- /frag:index -->

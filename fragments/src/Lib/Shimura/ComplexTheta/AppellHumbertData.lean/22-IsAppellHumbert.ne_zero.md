@@ -38,16 +38,16 @@ content_hash: 505602a47890
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsAppellHumbert.exists_injective_to_dual_quotient`](../DimensionFormula.lean/15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-041e1f4d) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
-- [`IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean`](../DimensionFormula.lean/03-IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean.md#frag-76b20e4a) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`IsAppellHumbert.le_dualLattice`](23-IsAppellHumbert.le_dualLattice.md#frag-daa592a7)
+- [`IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean`](../DimensionFormula.lean/03-IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean.md#frag-76b20e4a) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`IsAppellHumbert.exists_injective_to_dual_quotient`](../DimensionFormula.lean/15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-041e1f4d) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-6f4495ae"></a>
 ## 1 · `IsAppellHumbert.ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c2886d6eaeca noted=c2886d6eaeca -->

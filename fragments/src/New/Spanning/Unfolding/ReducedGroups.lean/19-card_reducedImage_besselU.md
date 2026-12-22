@@ -49,8 +49,8 @@ content_hash: f353938f347c
 - [`card_resField_eq_levelPrime`](../Climbing.lean/29-classSum_sourceLevel_eq_sum-and-1-more.md#frag-7194e462) · `src/New/Spanning/Unfolding/Climbing.lean`
 
 **Used by:**
-- [`card_reducedImage_besselS`](39-card_reducedImage_besselS.md#frag-804ae136)
 - [`mainSecondMoment_div_identitySecondMoment_mem_Icc`](../FillingAdmissible.lean/25-mainSecondMoment_div_identitySecondMoment_mem_Icc.md#frag-9b3ab0c8) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`card_reducedImage_besselS`](39-card_reducedImage_besselS.md#frag-804ae136)
 <!-- /frag:links -->
 
 <a id="frag-33c91e0f"></a>

@@ -46,13 +46,13 @@ content_hash: 111563f03447
 - [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
+- [`norm_constantCoeff_le_of_mem_multiSeriesRing`](31-norm_constantCoeff_le_of_mem_multiSeriesRing.md#frag-8e8def87)
 - [`exists_mul_eq_one_of_mem_multiSeriesRing`](32-exists_mul_eq_one_of_mem_multiSeriesRing.md#frag-5b722361)
 - [`subst_mem_multiSeriesRing`](36-subst_mem_multiSeriesRing.md#frag-6e6c3e3d)
-- [`norm_constantCoeff_le_of_mem_multiSeriesRing`](31-norm_constantCoeff_le_of_mem_multiSeriesRing.md#frag-8e8def87)
-- [`LeastValLE.exists_monomial`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/22-LeastValLE.exists_monomial.md#frag-90a3802c) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
-- [`pderiv_mem_multiSeriesRing`](../../../../New/Derivatives/FormalGroup/Resolution.lean/14-pderiv_mem_multiSeriesRing.md#frag-ada8b40e) · `src/New/Derivatives/FormalGroup/Resolution.lean`
-- [`exists_norm_coeff_le_norm_coeff_prod_pow`](../../../../New/Derivatives/Sharpness/OneCurve.lean/14-exists_norm_coeff_le_norm_coeff_prod_pow.md#frag-b8f609ca) · `src/New/Derivatives/Sharpness/OneCurve.lean`
 - [`rescale_mem_multiSeriesRing`](../../../../New/Derivatives/FormalGroup/Resolution.lean/13-rescale_mem_multiSeriesRing.md#frag-ed12a8c7) · `src/New/Derivatives/FormalGroup/Resolution.lean`
+- [`pderiv_mem_multiSeriesRing`](../../../../New/Derivatives/FormalGroup/Resolution.lean/14-pderiv_mem_multiSeriesRing.md#frag-ada8b40e) · `src/New/Derivatives/FormalGroup/Resolution.lean`
+- [`LeastValLE.exists_monomial`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/22-LeastValLE.exists_monomial.md#frag-90a3802c) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
+- [`exists_norm_coeff_le_norm_coeff_prod_pow`](../../../../New/Derivatives/Sharpness/OneCurve.lean/14-exists_norm_coeff_le_norm_coeff_prod_pow.md#frag-b8f609ca) · `src/New/Derivatives/Sharpness/OneCurve.lean`
 - [`translatedY_add_mem_multiSeriesRing`](38-translatedY_add_mem_multiSeriesRing.md#frag-878237c5)
 - [`smul_mem_jetRing`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/05-mem_jetRing_of_mem_multiSeriesRing-and-4-more.md#frag-d6ddb0cf) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
 <!-- /frag:links -->

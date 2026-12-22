@@ -41,20 +41,20 @@ content_hash: c1e2099f64f6
 - [`sectionMap`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-0731ca77) · `src/Lib/Cohomology/TorsionTheories.lean`
 
 **Used by:**
-- [`etaAt_swap`](../TiltedLineFormula.lean/18-etaAt_swap.md#frag-01f4732c) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`exists_move_kernel_of_eq_imp_eq`](../../../PadicComparison/Duality/LineIntegration.lean/08-exists_move_kernel_of_eq_imp_eq.md#frag-06d2c064) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`isFiniteLerayHirsch_of_integrate_params`](../../../PadicComparison/Duality/LineIntegration.lean/29-isFiniteLerayHirsch_of_integrate_params.md#frag-0b5a60f9) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`exists_etaClass_supported_diagonal`](49-exists_etaClass_supported_diagonal.md#frag-2f850d63)
+- [`exists_etaClass_supported_diagonal`](49-exists_etaClass_supported_diagonal.md#frag-57ecd493)
 - [`comp_etaAt_basePt`](57-comp_etaAt_basePt.md#frag-4232294b)
-- [`exists_move_kernel`](../../../PadicComparison/Duality/LineIntegration.lean/09-exists_move_kernel.md#frag-5aa0d187) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`etaAt_swap`](../TiltedLineFormula.lean/18-etaAt_swap.md#frag-46d03939) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`isLerayHirschBasis_lineBasis_of_injective`](../TiltedLineFormula.lean/19-isLerayHirschBasis_lineBasis_of_injective.md#frag-f9390980) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`exists_move_kernel_of_eq_imp_eq`](../../../PadicComparison/Duality/LineIntegration.lean/08-exists_move_kernel_of_eq_imp_eq.md#frag-06d2c064) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`exists_move_kernel`](../../../PadicComparison/Duality/LineIntegration.lean/09-exists_move_kernel.md#frag-5aa0d187) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`isFiniteLerayHirsch_of_integrate_params`](../../../PadicComparison/Duality/LineIntegration.lean/29-isFiniteLerayHirsch_of_integrate_params.md#frag-0b5a60f9) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-13bf9400"></a>
 ## 1 · `freeAbSectionMap` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=815438a3a25b noted=815438a3a25b -->

@@ -47,7 +47,7 @@ content_hash: 52bc50bf11a3
 ## 1 · `instance : ContinuousEval (𝒮 V) (n → 𝔸 E) ℂ` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b894393cac0c noted=b894393cac0c -->

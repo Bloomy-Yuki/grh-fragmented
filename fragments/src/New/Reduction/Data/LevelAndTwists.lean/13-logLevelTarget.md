@@ -42,9 +42,9 @@ $$\log N_-=m\,\frac1f\sum_v\log\kappa(v)+(m-1)\log\frac{M\,\mathrm{rd}_E}{2\pi}-
 - [`M`](../AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`logLevelTarget_mem_Icc`, `log_N_mem_Icc_logLevelTarget`, `logLevelTarget_eq_logLevelMin`](14-logLevelTarget_eq_logLevelMin-and-4-more.md#frag-0847dfdb)
-- [`mul_jetSize_sub_mainPrimeSum_sub_le`](../../../UpperBound/Size/ArchimedeanSize.lean/03-mul_jetSize_sub_mainPrimeSum_sub_le.md#frag-de32e76f) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`logLevelTarget_eq_logLevelMin`, `logLevelTarget_mem_Icc`, `log_N_mem_Icc_logLevelTarget`](14-logLevelTarget_eq_logLevelMin-and-4-more.md#frag-ab138bab)
 - [`abs_log_mainSecondMoment_div_identitySecondMoment_sub_le`](../../../Spanning/Unfolding/FillingAdmissible.lean/24-abs_log_mainSecondMoment_div_identitySecondMoment_sub_le.md#frag-f46c6e45) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`mul_jetSize_sub_mainPrimeSum_sub_le`](../../../UpperBound/Size/ArchimedeanSize.lean/03-mul_jetSize_sub_mainPrimeSum_sub_le.md#frag-de32e76f) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-94f8ce6a"></a>

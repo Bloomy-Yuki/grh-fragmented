@@ -40,8 +40,8 @@ content_hash: 681d9c746a18
 - [`HasLeftInv`, `IsPrimitiveMatrix`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`exists_linearMap_eq_sum_and_isCommonCosetRep`](07-exists_linearMap_eq_sum_and_isCommonCosetRep.md#frag-7f9a78bc)
 - [`exists_isCommonCosetRep`](06-exists_isCommonCosetRep.md#frag-997018f4)
+- [`exists_linearMap_eq_sum_and_isCommonCosetRep`](07-exists_linearMap_eq_sum_and_isCommonCosetRep.md#frag-7f9a78bc)
 - [`isCommonCosetRep_commonCosetRep`](09-commonCosetSum_eq_sum-and-3-more.md#frag-9f41b408)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 681d9c746a18
 ## 1 · `IsCommonCosetRep` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1edcbbfe2086 noted=1edcbbfe2086 -->

@@ -39,15 +39,15 @@ content_hash: 8617d9d1c763
 - [`aeval_semiconj`](../MatrixPolynomials.lean/09-aeval_semiconj-and-1-more.md#frag-a6a5047a) · `src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`
 
 **Used by:**
-- [`semiconjBy_radicalHom_aeval_sub`](10-semiconjBy_radicalHom_aeval_sub.md#frag-3fe3dabc)
 - [`semiconjBy_one_add_aeval_sub`](08-semiconjBy_one_add_aeval_sub.md#frag-7c90661e)
+- [`semiconjBy_radicalHom_aeval_sub`](10-semiconjBy_radicalHom_aeval_sub.md#frag-3fe3dabc)
 <!-- /frag:links -->
 
 <a id="frag-def84283"></a>
 ## 1 · `mul_mul_eq_mul_of_aeval` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=302e8fe433f7 noted=302e8fe433f7 -->

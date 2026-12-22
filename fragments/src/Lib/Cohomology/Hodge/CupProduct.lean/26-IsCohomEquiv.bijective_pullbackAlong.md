@@ -48,7 +48,7 @@ content_hash: a1f6b744a464
 ## 1 · `IsCohomEquiv.bijective_pullbackAlong` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=721fdd54c77c noted=721fdd54c77c -->

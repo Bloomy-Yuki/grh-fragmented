@@ -52,7 +52,7 @@ content_hash: 514452823ac6
 ## 1 · `isSchwartzBruhat_liftFn` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8acc30b6fa37 noted=8acc30b6fa37 -->

@@ -51,11 +51,12 @@ content_hash: 1a938c3fdc95
 - [`conductor_mem_differentIdeal`](../../../Derivatives/Field/PrimeDecomposition.lean/17-relDifferentGen_dvd_q1-and-5-more.md#frag-f23f5245) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`shortBasisConst`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/39-shortBasisConst.md#frag-809eac6f) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`surjective_doubleCoset_mk_mul`](../../../../Lib/Adelic/Hecke/ClassSums.lean/06-surjective_doubleCoset_mk_mul.md#frag-82b544ae) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
+- [`card_stdClasses_lastPathLevel_le`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/09-card_stdClasses_lastPathLevel_le.md#frag-c7924fea) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`card_stdClasses_le_exp_of_le`](../../../OneLift/ComparisonOperator/GluingMaps.lean/38-card_stdClasses_le_exp_of_le.md#frag-5850af88) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`card_stdClasses_le_exp`](15-card_stdClasses_le_exp.md#frag-5a774577)
-- [`card_stdClasses_lastPathLevel_le`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/09-card_stdClasses_lastPathLevel_le.md#frag-c7924fea) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-56a315ab"></a>
@@ -142,7 +143,7 @@ TODO(agent): one line saying what this block is.
       push_cast
       grw [h_log_c, h_exponent, mul_add, mul_one]
 ```
-<sub>`frag:8b33b50b` · L275–317 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`relIndex_ne_zero_of_isLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/24-relIndex_ne_zero_of_isLevel.md#frag-c0fe7594), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`relIndex_principalLevel_le`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/37-relIndex_principalLevel_le.md#frag-c56dbcf3), [`finrank_eq_two_mul_card_infinitePlace`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-864ffc10) +7 more</sub>
+<sub>`frag:8b33b50b` · L275–317 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`relIndex_ne_zero_of_isLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/24-relIndex_ne_zero_of_isLevel.md#frag-c0fe7594), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`relIndex_principalLevel_le`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/37-relIndex_principalLevel_le.md#frag-c56dbcf3), [`finrank_eq_two_mul_card_infinitePlace`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-864ffc10) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

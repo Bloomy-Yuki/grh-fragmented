@@ -43,8 +43,8 @@ content_hash: 97280b18124c
 - [`commonIsotropic_le_isotropicSpan_one`, `commonIsotropic_le_isotropicSpan_coe`](04-framePerpToX0_apply-and-3-more.md#frag-09499334)
 
 **Used by:**
-- [`CharsAgree.normOnePairOccursFrom_zero`](58-CharsAgree.normOnePairOccursFrom_zero.md#frag-3aa1ae36)
 - [`isStable_remainingTerms`](56-mem_remainingTerms_iff-and-2-more.md#frag-da45cbe6)
+- [`CharsAgree.normOnePairOccursFrom_zero`](58-CharsAgree.normOnePairOccursFrom_zero.md#frag-3aa1ae36)
 <!-- /frag:links -->
 
 <a id="frag-e1aa11e0"></a>

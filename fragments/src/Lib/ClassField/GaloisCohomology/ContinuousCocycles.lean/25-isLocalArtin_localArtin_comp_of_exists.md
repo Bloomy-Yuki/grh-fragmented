@@ -50,7 +50,7 @@ content_hash: 0c7db1d03069
 ## 1 · `isLocalArtin_localArtin_comp_of_exists` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=15eb84d0b3ef noted=15eb84d0b3ef -->

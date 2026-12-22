@@ -43,15 +43,15 @@ content_hash: 131092bb2901
 - [`EtaleChart.range_pointMap_eq_preimage_locus`](49-EtaleChart.range_pointMap_eq_preimage_locus.md#frag-70ec8248)
 
 **Used by:**
-- [`pairRestrictBijective_relFreeAb_of_isOpenSubfunctor`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/09-pairRestrictBijective_relFreeAb_of_isOpenSubfunctor.md#frag-465d7659) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`New.Variety.exists_map_separating_class`](../../../Cohomology/PointClass/LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`pairRestrictBijective_relFreeAb_of_isOpenSubfunctor`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/09-pairRestrictBijective_relFreeAb_of_isOpenSubfunctor.md#frag-465d7659) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 <!-- /frag:links -->
 
 <a id="frag-1ed4380e"></a>
 ## 1 · `IsChartCovered.comap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1a55749bc810 noted=1a55749bc810 -->

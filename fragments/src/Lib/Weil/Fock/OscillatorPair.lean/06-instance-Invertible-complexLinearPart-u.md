@@ -50,7 +50,7 @@ content_hash: 0016b2ab35e0
 ## 1 · `instance : Invertible (complexLinearPart u)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b0db9fd224dc noted=b0db9fd224dc -->

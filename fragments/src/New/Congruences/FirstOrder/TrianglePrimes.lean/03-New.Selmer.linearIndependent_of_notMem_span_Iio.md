@@ -46,7 +46,7 @@ content_hash: 027b815e799c
 ## 1 · `New.Selmer.linearIndependent_of_notMem_span_Iio` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=272fadca41a9 noted=272fadca41a9 -->

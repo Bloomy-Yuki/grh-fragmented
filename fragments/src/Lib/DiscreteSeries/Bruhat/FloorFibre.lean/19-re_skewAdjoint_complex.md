@@ -45,7 +45,7 @@ content_hash: daf69eb186fa
 ## 1 · `re_skewAdjoint_complex` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9a3f88f6bbb0 noted=9a3f88f6bbb0 -->

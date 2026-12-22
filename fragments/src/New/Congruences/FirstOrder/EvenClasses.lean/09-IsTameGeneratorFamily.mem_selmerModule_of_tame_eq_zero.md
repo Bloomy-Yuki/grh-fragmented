@@ -54,8 +54,8 @@ content_hash: 000a536ca9ce
 - [`exists_conj_side_detects`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/12-exists_conj_side_detects.md#frag-09aec193) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
 
 **Used by:**
-- [`hasTriangleCost_of_isCharacterCocycle`](../TraceRelations.lean/23-hasTriangleCost_of_isCharacterCocycle.md#frag-bb2d18a5) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`length_ribetCocyclesVanishingOn_le`](../TraceRelations.lean/22-length_ribetCocyclesVanishingOn_le.md#frag-c90ea378) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`hasTriangleCost_of_isCharacterCocycle`](../TraceRelations.lean/23-hasTriangleCost_of_isCharacterCocycle.md#frag-bb2d18a5) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 <!-- /frag:links -->
 
 <a id="frag-77f04fe9"></a>

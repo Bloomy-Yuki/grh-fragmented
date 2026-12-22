@@ -46,7 +46,7 @@ content_hash: fd623a6e58e4
 ## 1 · `norm_sub_ite_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=48378e8d2ae7 noted=48378e8d2ae7 -->

@@ -43,11 +43,11 @@ content_hash: b3294915dd56
 - [`reduction`](05-diagN-and-2-more.md#frag-b567c921)
 
 **Used by:**
+- [`liftLaw_liftAtN`](../../Divisibility/ValuationAtLevel.lean/11-liftLaw_liftAtN.md#frag-9cc686a5) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`directDatum_mul_mul_of_mem_mirabolic`](33-directDatum_mul_mul_of_mem_mirabolic.md#frag-24da92d4)
 - [`mirrorDatum_mul_mul_of_mem_mirabolic`](34-mirrorDatum_mul_mul_of_mem_mirabolic.md#frag-9addf44d)
-- [`liftLaw_liftAtN`](../../Divisibility/ValuationAtLevel.lean/11-liftLaw_liftAtN.md#frag-9cc686a5) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`directDatum_ne_zero_of_mem_mirabolic`](31-directDatum_ne_zero_of_mem_mirabolic.md#frag-370d992f)
 - [`exists_inclGL_eq`](30-exists_inclGL_eq.md#frag-d8497f56)
+- [`directDatum_ne_zero_of_mem_mirabolic`](31-directDatum_ne_zero_of_mem_mirabolic.md#frag-370d992f)
 <!-- /frag:links -->
 
 <a id="frag-61fa783e"></a>

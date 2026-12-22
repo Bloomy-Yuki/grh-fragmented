@@ -49,7 +49,7 @@ content_hash: da5a67828639
 ## 1 · `_root_.New.Lift.KummerChart.Letter.letterFrob_stepBack_succ` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f7e7445b39f5 noted=f7e7445b39f5 -->

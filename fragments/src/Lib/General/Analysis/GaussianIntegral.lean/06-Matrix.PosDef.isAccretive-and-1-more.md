@@ -40,11 +40,11 @@ content_hash: 9892a70748ab
 
 **Used by:**
 - [`New.isAccretive_blockDiagPart_inv_mul`](../../LinearAlgebra/PolarDecomposition.lean/10-New.isAccretive_blockDiagPart_inv_mul.md#frag-881f0fe0) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
-- [`New.integral_circle_weightMinors_div`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/14-New.integral_circle_weightMinors_div.md#frag-66cedfdd) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`isSelfAdjoint_quotMean_pow`](../../../Shimura/GoodReduction/GaussSums.lean/23-isSelfAdjoint_quotMean_pow.md#frag-7dd9efb0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
-- [`det_cayleyDenom_one_ne_zero`](../../../DiscreteSeries/Haar/CayleyChart.lean/19-volU_pos-and-4-more.md#frag-a71347bb) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 - [`analyticAt_offOrbitIntegral`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/16-analyticAt_offOrbitIntegral.md#frag-c9797807) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`New.integral_circle_weightMinors_div`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/14-New.integral_circle_weightMinors_div.md#frag-66cedfdd) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`det_cayleyDenom_one_ne_zero`](../../../DiscreteSeries/Haar/CayleyChart.lean/19-volU_pos-and-4-more.md#frag-a71347bb) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 - [`Matrix.IsAccretive.weightMinors_ne_zero`](../../LinearAlgebra/PolarDecomposition.lean/07-Matrix.IsAccretive.weightMinors_ne_zero.md#frag-e71a0345) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
+- [`isSelfAdjoint_quotMean_pow`](../../../Shimura/GoodReduction/GaussSums.lean/23-isSelfAdjoint_quotMean_pow.md#frag-7dd9efb0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-2560f71a"></a>

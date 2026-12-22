@@ -46,7 +46,7 @@ content_hash: 11221d90d387
 ## 1 · `mul_add_pow_mem_of_mul_pow_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a7ce4bc1c57a noted=a7ce4bc1c57a -->

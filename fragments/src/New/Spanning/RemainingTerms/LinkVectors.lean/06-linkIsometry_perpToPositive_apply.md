@@ -55,7 +55,7 @@ content_hash: 80b980d8be4a
 ## 1 · `linkIsometry_perpToPositive_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5b884a5d0504 noted=5b884a5d0504 -->

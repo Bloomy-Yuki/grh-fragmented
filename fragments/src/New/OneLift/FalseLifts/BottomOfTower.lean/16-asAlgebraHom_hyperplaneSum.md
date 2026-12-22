@@ -48,7 +48,7 @@ content_hash: 1ffb1cf388ba
 ## 1 · `asAlgebraHom_hyperplaneSum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1c40c7059105 noted=1c40c7059105 -->

@@ -51,7 +51,7 @@ content_hash: a6f6e7e1cddd
 ## 1 · `le_norm_realCoord_sub` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4a56d58a2e2c noted=4a56d58a2e2c -->

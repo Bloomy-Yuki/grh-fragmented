@@ -50,8 +50,8 @@ content_hash: bea990846984
 - [`filter_lt_eq_map_Iio`](33-filter_lt_eq_map_Iio.md#frag-9753d2d3)
 
 **Used by:**
-- [`weyl_denominator`](39-weyl_denominator.md#frag-2a05ecbd)
 - [`weyl_character_kTypeChar`](38-weyl_character_kTypeChar.md#frag-bc345908)
+- [`weyl_denominator`](39-weyl_denominator.md#frag-2a05ecbd)
 - [`New.weyl_dimension_formula`](42-New.weyl_dimension_formula.md#frag-d84c5278)
 <!-- /frag:links -->
 

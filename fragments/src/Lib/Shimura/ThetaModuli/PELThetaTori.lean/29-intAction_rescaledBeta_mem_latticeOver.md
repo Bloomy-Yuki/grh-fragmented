@@ -45,9 +45,9 @@ content_hash: 299c52e508e4
 - [`latticeOver_mono`](24-torsionLift_zero-and-2-more.md#frag-5a956c3e)
 
 **Used by:**
-- [`valuation_multiplier_mul_bicharacter_eq_one`](52-valuation_multiplier_mul_bicharacter_eq_one.md#frag-13176866)
 - [`isAppellHumbert_of_le`](31-isAppellHumbert_of_le.md#frag-39fcf4a1)
 - [`thetaCoord_eq_normalizedShift`](48-thetaCoord_eq_normalizedShift.md#frag-912cc168)
+- [`valuation_multiplier_mul_bicharacter_eq_one`](52-valuation_multiplier_mul_bicharacter_eq_one.md#frag-13176866)
 <!-- /frag:links -->
 
 <a id="frag-2a834d75"></a>

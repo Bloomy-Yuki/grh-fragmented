@@ -48,7 +48,7 @@ content_hash: 672067d5a55e
 ## 1 · `ReducedClosure.point_comp_proj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=25694fe26727 noted=25694fe26727 -->

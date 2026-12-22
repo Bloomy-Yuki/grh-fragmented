@@ -43,7 +43,7 @@
 | 31 | [`IsHomogeneousOverEntries`](31-IsHomogeneousOverEntries.md) | structure | 736–745 | — | — | ⬜ | *not described yet* |
 | 32 | [`exists_isHomogeneousOverEntries_smul_stackedDetProdCoords`](32-exists_isHomogeneousOverEntries_smul_stackedDetProdCoords.md) | lemma | 748–817 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DeterminantProducts.lean](../DeterminantProducts.lean/README.md) · [GluedLattices.lean](../GluedLattices.lean/README.md)
+**Uses files:** [`src/New/OneLift/ComparisonOperator/DeterminantProducts.lean`](../DeterminantProducts.lean/README.md) · [`src/New/OneLift/ComparisonOperator/GluedLattices.lean`](../GluedLattices.lean/README.md)
 
-**Used by files:** [FirstFactors.lean](../FirstFactors.lean/README.md)
+**Used by files:** [`src/New/OneLift/ComparisonOperator/FirstFactors.lean`](../FirstFactors.lean/README.md)
 <!-- /frag:index -->

@@ -39,12 +39,12 @@ content_hash: 7d45ff2b3517
 - [`gaussianTheta`, `gaussianMonomial`, `thetaSeries`](02-gaussianMonomial-and-3-more.md#frag-2e40432e)
 
 **Used by:**
-- [`three_lines_bound_of_LFunction_eq_zero`](../QuadraticTwist.lean/08-three_lines_bound_of_LFunction_eq_zero.md#frag-0dd6b165) · `src/Lib/Analytic/QuadraticTwist.lean`
-- [`mollifier_differentiableOn_and_bounded`](../QuadraticTwist.lean/04-mollifier_differentiableOn_and_bounded.md#frag-1b963b60) · `src/Lib/Analytic/QuadraticTwist.lean`
 - [`mellin_gaussianTheta_char`](24-mellin_gaussianTheta_char.md#frag-9aa814d6)
 - [`hasMellin_thetaSeries_char`](25-hasMellin_thetaSeries_char.md#frag-f2e5a43d)
-- [`norm_mul_mollifier_sub_le`](../QuadraticTwist.lean/06-norm_mul_mollifier_sub_le.md#frag-6330c17d) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`mollifier_differentiableOn_and_bounded`](../QuadraticTwist.lean/04-mollifier_differentiableOn_and_bounded.md#frag-1b963b60) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`three_lines_bound_of_LFunction_eq_zero`](../QuadraticTwist.lean/08-three_lines_bound_of_LFunction_eq_zero.md#frag-0dd6b165) · `src/Lib/Analytic/QuadraticTwist.lean`
 - [`integrableOn_norm_thetaSeries_div`](09-integrableOn_norm_thetaSeries_div.md#frag-9121d9ab)
+- [`norm_mul_mollifier_sub_le`](../QuadraticTwist.lean/06-norm_mul_mollifier_sub_le.md#frag-6330c17d) · `src/Lib/Analytic/QuadraticTwist.lean`
 <!-- /frag:links -->
 
 <a id="frag-433beea3"></a>

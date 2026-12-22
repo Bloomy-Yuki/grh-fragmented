@@ -47,7 +47,7 @@ content_hash: 39f947d3cb16
 ## 1 · `eq_zero_of_ncard_le_finrank` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=64da4d50f7d2 noted=64da4d50f7d2 -->

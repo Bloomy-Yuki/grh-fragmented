@@ -43,16 +43,16 @@ content_hash: 0a546ce66ae9
 
 **Used by:**
 - [`frobValue_div_mul_heckeCoeff_eq_one`](../../../GaloisRep/Main/ThetaLift.lean/09-frobValue_div_mul_heckeCoeff_eq_one.md#frag-1bfe0c84) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
+- [`heckeCoeff_toAlgebraic_eq`](../../../GaloisRep/Main/ThetaLift.lean/10-heckeCoeff_toAlgebraic_eq.md#frag-ac974507) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
 - [`vacuumCoeff_ofSplitPlace_uniformizer_zpow`](../../../SiegelWeil/RallisInner/SharpData.lean/31-vacuumCoeff_ofSplitPlace_uniformizer_zpow.md#frag-517f9bb3) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`eventually_trace_frob_eq_of_hasLiftHeckePolynomial`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/12-eventually_trace_frob_eq_of_hasLiftHeckePolynomial.md#frag-89f184a7) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`heckeCoeff_toAlgebraic_eq`](../../../GaloisRep/Main/ThetaLift.lean/10-heckeCoeff_toAlgebraic_eq.md#frag-ac974507) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
 <!-- /frag:links -->
 
 <a id="frag-f2baf476"></a>
 ## 1 · `FinPlace.coe_q_eq_sq_sqrt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=44f799ad5ce0 noted=44f799ad5ce0 -->

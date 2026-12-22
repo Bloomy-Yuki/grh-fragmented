@@ -39,19 +39,19 @@ content_hash: 1b22398a1383
 - [`nearOne`](08-fragment-and-1-more.md#frag-eb0b93f2)
 
 **Used by:**
-- [`New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSmallRelations`](../../../GaloisRep/Main/SeedRepresentation.lean/07-New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSma.md#frag-17b85adb) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`Pairing.isCupCoboundary_of_eq_coboundary`](../../../../New/Congruences/Lifting/CupProductBound.lean/12-Pairing.isCupCoboundary_of_eq_coboundary.md#frag-385038be) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`crysCocycles.continuous_comp`](../../BlochKato.lean/16-crysCocycles.continuous_comp.md#frag-390fa783) · `src/Lib/PadicHodge/BlochKato.lean`
-- [`Pairing.IsScaledCupCoboundary.of_isSafePath`](../../../../New/Congruences/Lifting/CupProductBound.lean/17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-aa8da93c) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`PadicPlaceEmbedding.eventually_toLin'_decompRep`](../../../GaloisRep/Main/LocalConditions.lean/16-PadicPlaceEmbedding.eventually_toLin-_decompRep.md#frag-d9bf18c4) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSmallRelations`](../../../GaloisRep/Main/SeedRepresentation.lean/07-New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSma.md#frag-17b85adb) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`crysCocycles.continuous_comp`](../../BlochKato.lean/16-crysCocycles.continuous_comp.md#frag-390fa783) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`exists_openSubgroup_trivial_on_inertia_and_norm_sub_lt_one`](../../Characters.lean/27-exists_openSubgroup_trivial_on_inertia_and_norm_sub_lt_one.md#frag-f05880ae) · `src/Lib/PadicHodge/Characters.lean`
+- [`Pairing.isCupCoboundary_of_eq_coboundary`](../../../../New/Congruences/Lifting/CupProductBound.lean/12-Pairing.isCupCoboundary_of_eq_coboundary.md#frag-385038be) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.IsScaledCupCoboundary.of_isSafePath`](../../../../New/Congruences/Lifting/CupProductBound.lean/17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-aa8da93c) · `src/New/Congruences/Lifting/CupProductBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-d17605c3"></a>
 ## 1 · `nearOne_eq_nhds_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=341f04721792 noted=341f04721792 -->

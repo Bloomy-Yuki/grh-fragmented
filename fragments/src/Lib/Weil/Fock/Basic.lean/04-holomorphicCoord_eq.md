@@ -39,29 +39,29 @@ content_hash: 41a5249486fe
 - [`holomorphicCoord`, `posProj`](03-realVac-and-2-more.md#frag-e56cd1f8)
 
 **Used by:**
-- [`entireTheta_eq_integral`](../../MixedModel/RealTheta.lean/07-entireTheta_eq_integral.md#frag-48add9cd) · `src/Lib/Weil/MixedModel/RealTheta.lean`
-- [`piTensor_polyVector`](34-piTensor_apply-and-2-more.md#frag-4b605628)
+- [`lineTermReal_tateVector`](../../../SiegelWeil/Tower/TestVector.lean/20-lineTermReal_tateVector.md#frag-8941b05d) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`realMap_flipCoords_polyVector`](../../DualPair/Flip.lean/12-realMap_flipCoords_polyVector.md#frag-56e4522c) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`map_negSource_modDatum`](../../DualPair/KernelLaws.lean/20-map_negSource_modDatum.md#frag-58801846) · `src/Lib/Weil/DualPair/KernelLaws.lean`
-- [`polyVector`](26-polyVector.md#frag-5dc10160)
-- [`taylor_line_eq_subst_jetSeries`](../../../../New/Derivatives/Vacuum/TightFrames.lean/21-taylor_line_eq_subst_jetSeries.md#frag-6ef5aacb) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`Fock.realWeil_polyVector_of_mem_blockDiagAlg`](../../DualPair/WeilAction.lean/27-Fock.realWeil_polyVector_of_mem_blockDiagAlg.md#frag-c615c253) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`beta_mul_realVac`](11-beta_mul_realVac.md#frag-bfa5b820)
 - [`integral_exp_holomorphicCoord`](13-integral_exp_holomorphicCoord.md#frag-75021e54)
 - [`norm_holomorphicCoord`](15-norm_holomorphicCoord.md#frag-78a709db)
-- [`lineTermReal_tateVector`](../../../SiegelWeil/Tower/TestVector.lean/20-lineTermReal_tateVector.md#frag-8941b05d) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
-- [`theta_integrated_polyVector_eq_integral_entireTheta`](../../MixedModel/RealTheta.lean/09-theta_integrated_polyVector_eq_integral_entireTheta.md#frag-8979fbed) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`eval_heisenbergDeriv`](24-eval_heisenbergDeriv.md#frag-bd8b083f)
-- [`beta_mul_realVac`](11-beta_mul_realVac.md#frag-bfa5b820)
-- [`Fock.realWeil_polyVector_of_mem_blockDiagAlg`](../../DualPair/WeilAction.lean/27-Fock.realWeil_polyVector_of_mem_blockDiagAlg.md#frag-c615c253) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`Parameters.map_jet_eq_integral`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/22-Parameters.map_jet_eq_integral.md#frag-d0c55b1f) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`realBoxProd_polyVector`](40-realBoxProd_polyVector.md#frag-d6a16f8d)
+- [`polyVector`](26-polyVector.md#frag-5dc10160)
 - [`polyVector_injective`](29-polyVector_injective.md#frag-e98fdb33)
+- [`piTensor_polyVector`](34-piTensor_apply-and-2-more.md#frag-4b605628)
+- [`realBoxProd_polyVector`](40-realBoxProd_polyVector.md#frag-d6a16f8d)
+- [`entireTheta_eq_integral`](../../MixedModel/RealTheta.lean/07-entireTheta_eq_integral.md#frag-48add9cd) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`theta_integrated_polyVector_eq_integral_entireTheta`](../../MixedModel/RealTheta.lean/09-theta_integrated_polyVector_eq_integral_entireTheta.md#frag-8979fbed) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`taylor_line_eq_subst_jetSeries`](../../../../New/Derivatives/Vacuum/TightFrames.lean/21-taylor_line_eq_subst_jetSeries.md#frag-6ef5aacb) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`Parameters.map_jet_eq_integral`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/22-Parameters.map_jet_eq_integral.md#frag-d0c55b1f) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-ba7b1710"></a>
 ## 1 · `holomorphicCoord_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7dde1bd4362b noted=7dde1bd4362b -->

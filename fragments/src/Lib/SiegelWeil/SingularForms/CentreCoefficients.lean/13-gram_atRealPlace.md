@@ -42,18 +42,18 @@ content_hash: 5b6fbeb46f8f
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`New.Exchange.centreCoeff_eq_zero_of_not_representedBy`](../../../../New/Determinant/Exchange/NegativeIndices.lean/15-New.Exchange.centreCoeff_eq_zero_of_not_representedBy.md#frag-343d8f44) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 - [`signMatrix_mul_frameAt_real`](../../Tower/TestVector.lean/03-signMatrix_mul_frameAt_real.md#frag-8d6438bf) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
-- [`hasIntegrableTerms_and_centreCoeff_thetaSmall_eq_zero`](../../../../New/Determinant/Exchange/LargeTriple.lean/34-hasIntegrableTerms_and_centreCoeff_thetaSmall_eq_zero.md#frag-a4833dd8) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`exists_rowColExchangeIdentity_sum`](../../../../New/Determinant/Exchange/RealVectors.lean/27-exists_rowColExchangeIdentity_sum.md#frag-b36ba364) · `src/New/Determinant/Exchange/RealVectors.lean`
 - [`lineVector_isotropic`](../../../../New/Determinant/Exchange/ConeImage.lean/03-lineVector_isotropic.md#frag-c37cc3bd) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`hasIntegrableTerms_and_centreCoeff_thetaSmall_eq_zero`](../../../../New/Determinant/Exchange/LargeTriple.lean/34-hasIntegrableTerms_and_centreCoeff_thetaSmall_eq_zero.md#frag-a4833dd8) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`New.Exchange.centreCoeff_eq_zero_of_not_representedBy`](../../../../New/Determinant/Exchange/NegativeIndices.lean/15-New.Exchange.centreCoeff_eq_zero_of_not_representedBy.md#frag-343d8f44) · `src/New/Determinant/Exchange/NegativeIndices.lean`
+- [`exists_rowColExchangeIdentity_sum`](../../../../New/Determinant/Exchange/RealVectors.lean/27-exists_rowColExchangeIdentity_sum.md#frag-b36ba364) · `src/New/Determinant/Exchange/RealVectors.lean`
 <!-- /frag:links -->
 
 <a id="frag-c47dc568"></a>
 ## 1 · `gram_atRealPlace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a653e8a0d5e8 noted=a653e8a0d5e8 -->

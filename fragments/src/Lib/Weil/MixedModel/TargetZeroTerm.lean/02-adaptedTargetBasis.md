@@ -50,7 +50,7 @@ content_hash: c7861d74aeee
 ## 1 · `adaptedTargetBasis` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=566ed47acfd1 noted=566ed47acfd1 -->

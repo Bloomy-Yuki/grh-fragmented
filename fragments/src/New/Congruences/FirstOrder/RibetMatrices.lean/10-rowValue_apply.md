@@ -39,15 +39,15 @@ content_hash: 0d69ff29355e
 - [`rowValue`](09-rowValue.md#frag-1579292a)
 
 **Used by:**
-- [`rowValue_mem_augmentationIdeal`](24-polyAction_rowValue_coordRows_of_areCoordinates-and-2-more.md#frag-7593a571)
 - [`polyAction_rowValue_coordRows`](23-polyAction_rowValue_coordRows.md#frag-ecfd6a5f)
+- [`rowValue_mem_augmentationIdeal`](24-polyAction_rowValue_coordRows_of_areCoordinates-and-2-more.md#frag-7593a571)
 <!-- /frag:links -->
 
 <a id="frag-a9b7bdaf"></a>
 ## 1 · `rowValue_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a91e9e5f5235 noted=a91e9e5f5235 -->

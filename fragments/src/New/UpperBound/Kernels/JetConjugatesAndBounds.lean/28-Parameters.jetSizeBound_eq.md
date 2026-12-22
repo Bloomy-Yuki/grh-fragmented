@@ -49,7 +49,7 @@ content_hash: a9862d22c9b5
 ## 1 · `Parameters.jetSizeBound_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b543a1c1d75a noted=b543a1c1d75a -->

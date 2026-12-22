@@ -54,8 +54,8 @@ content_hash: 8e0dc5192145
 - [`isAdmissibleCombination_schrodingerOp`](../../Seesaw/AdmissibleCombinations.lean/38-isAdmissibleCombination_schrodingerOp.md#frag-87e28291) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 
 **Used by:**
-- [`isAdmissibleCombination_vacuumDatum_indicator`](22-isAdmissibleCombination_vacuumDatum_indicator.md#frag-6a884cc9)
 - [`isAdmissibleCombination_vacuumDatum`](20-isAdmissibleCombination_vacuumDatum.md#frag-ec36664c)
+- [`isAdmissibleCombination_vacuumDatum_indicator`](22-isAdmissibleCombination_vacuumDatum_indicator.md#frag-6a884cc9)
 <!-- /frag:links -->
 
 <a id="frag-576a6e1d"></a>

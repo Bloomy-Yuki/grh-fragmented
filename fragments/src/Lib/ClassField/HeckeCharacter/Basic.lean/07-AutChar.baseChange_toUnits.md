@@ -49,7 +49,7 @@ content_hash: e6c752b90ef3
 ## 1 · `AutChar.baseChange_toUnits` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=21ff8f3e2cd5 noted=21ff8f3e2cd5 -->

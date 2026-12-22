@@ -49,7 +49,7 @@ content_hash: 691650ec7ea3
 ## 1 · `charpoly_eq_of_trace_pow_succ_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=48ff934bd2b9 noted=48ff934bd2b9 -->

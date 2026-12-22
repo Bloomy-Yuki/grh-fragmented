@@ -50,7 +50,7 @@ content_hash: 06e354c21549
 ## 1 · `oFlatLocConstOfSelfIso` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5c752ff8c6f6 noted=5c752ff8c6f6 -->

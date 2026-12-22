@@ -41,23 +41,23 @@ content_hash: 0384c2b58126
 - [`levelModulus_ideal_le`](04-levelModulus_ideal_le-and-1-more.md#frag-4fb067b5)
 
 **Used by:**
-- [`rowFixingLevel_le_levelOf`](21-rowFixingLevel_le_levelOf.md#frag-0bb8f8c7)
-- [`kernelClassSum`](15-kernelClassSum.md#frag-211fbfc6)
-- [`normalizedDescent_productForm`](../GluedForms.lean/09-normalizedDescent_productForm.md#frag-2bf6a369) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`genResidue_smul_eq_inclMatrix_iff`](13-genResidue_smul_eq_inclMatrix_iff.md#frag-49ff8cd0)
-- [`reduceAt_liftMod_congruenceGroup`](24-reduceAt_liftMod_congruenceGroup.md#frag-4bf86cff)
-- [`normalizedDescent_classForm_mul`](../GluedForms.lean/07-normalizedDescent_classForm_mul.md#frag-81c621e5) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`forgetTwist`](../LineCoordinates.lean/15-stackedDetProdCoords-and-1-more.md#frag-9176810a) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`prod_twist_det_eq_inv_mul_charOfTamePart`](../GluedForms.lean/08-prod_twist_det_eq_inv_mul_charOfTamePart.md#frag-9f6c1015) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`liftFn_datum_point_inv_mul`](../GluedForms.lean/06-liftFn_datum_point_inv_mul.md#frag-ed67dc14) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`normalizedDescent_classForm_mul`](../GluedForms.lean/07-normalizedDescent_classForm_mul.md#frag-81c621e5) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`prod_twist_det_eq_inv_mul_charOfTamePart`](../GluedForms.lean/08-prod_twist_det_eq_inv_mul_charOfTamePart.md#frag-c4d55940) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`normalizedDescent_productForm`](../GluedForms.lean/09-normalizedDescent_productForm.md#frag-2bf6a369) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`genResidue_smul_eq_inclMatrix_iff`](13-genResidue_smul_eq_inclMatrix_iff.md#frag-c1dbb131)
 - [`rowFixingLevel`](14-kernelVector-and-1-more.md#frag-ef045309)
+- [`kernelClassSum`](15-kernelClassSum.md#frag-211fbfc6)
+- [`rowFixingLevel_le_levelOf`](21-rowFixingLevel_le_levelOf.md#frag-0bb8f8c7)
+- [`reduceAt_liftMod_congruenceGroup`](24-reduceAt_liftMod_congruenceGroup.md#frag-4bf86cff)
+- [`forgetTwist`](../LineCoordinates.lean/15-stackedDetProdCoords-and-1-more.md#frag-9176810a) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 <!-- /frag:links -->
 
 <a id="frag-cf5edfd3"></a>
 ## 1 · `reduceToChosenModulusSq` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=12df48d60203 noted=12df48d60203 -->

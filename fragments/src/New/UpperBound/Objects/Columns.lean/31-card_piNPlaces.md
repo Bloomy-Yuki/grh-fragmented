@@ -47,16 +47,16 @@ content_hash: c9ae796d230e
 
 **Used by:**
 - [`relIndex_latticeStabilizer`](../../../Spanning/Unfolding/FillingAdmissible.lean/13-relIndex_latticeStabilizer.md#frag-4e38e5a9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`span_isShort_ramifiedSourceForms_eq_top`](../../Size/ShortColumns.lean/50-span_isShort_ramifiedSourceForms_eq_top.md#frag-5622871f) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`card_gluingClasses_le`](../../Divisibility/ChainDatumExpansion.lean/13-card_gluingClasses_le.md#frag-6d4b4ce2) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`le_finrank_ramifiedSourceForms`](../../Size/ShortColumns.lean/46-le_finrank_ramifiedSourceForms.md#frag-d2a26a9f) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`span_isShort_ramifiedSourceForms_eq_top`](../../Size/ShortColumns.lean/50-span_isShort_ramifiedSourceForms_eq_top.md#frag-5622871f) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-b255f9e2"></a>
 ## 1 · `card_piNPlaces` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=767d6eec950c noted=767d6eec950c -->

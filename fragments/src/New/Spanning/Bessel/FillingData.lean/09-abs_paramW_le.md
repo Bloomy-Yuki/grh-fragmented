@@ -51,7 +51,7 @@ content_hash: 28a217af1dac
 ## 1 · `abs_paramW_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=55634e40ce33 noted=55634e40ce33 -->

@@ -53,7 +53,7 @@ content_hash: c23ef49a19c5
 ## 1 · `not_dvd_q₁_mul_M` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=af4a600c5ea5 noted=af4a600c5ea5 -->

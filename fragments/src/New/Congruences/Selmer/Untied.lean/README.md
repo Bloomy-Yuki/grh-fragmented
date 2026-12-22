@@ -34,7 +34,7 @@
 | 22 | [`IsTiedPrimes.relLength_tied_le`](22-IsTiedPrimes.relLength_tied_le.md) | lemma | 523–559 | — | — | ⬜ | *not described yet* |
 | 23 | [`IsTiedPrimes.relLength_tieRelations_le_sum_addVal_det`](23-IsTiedPrimes.relLength_tieRelations_le_sum_addVal_det.md) | lemma | 562–614 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [OneSystem.lean](../OneSystem.lean/README.md)
+**Uses files:** [`src/New/Congruences/Selmer/OneSystem.lean`](../OneSystem.lean/README.md)
 
-**Used by files:** [Line.lean](../Line.lean/README.md)
+**Used by files:** [`src/New/Congruences/Selmer/Line.lean`](../Line.lean/README.md)
 <!-- /frag:index -->

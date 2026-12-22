@@ -38,18 +38,18 @@ content_hash: ac83bc381b02
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`C_dvd_of_hasSum`](23-C_dvd_of_hasSum.md#frag-d28b3d21)
+- [`C_dvd_iff_dvd_coeff`](24-C_dvd_iff_dvd_coeff-and-1-more.md#frag-cb33d1b6)
+- [`HasNormalForm.of_dvd_sub`](../../../../New/Derivatives/Divisibility/NormalForm.lean/09-HasNormalForm.of_dvd_sub.md#frag-4c27af73) · `src/New/Derivatives/Divisibility/NormalForm.lean`
 - [`dvd_coeff_subst_couplingSum`](../../../../New/Derivatives/Divisibility/NormalForm.lean/14-dvd_coeff_subst_couplingSum.md#frag-204af698) · `src/New/Derivatives/Divisibility/NormalForm.lean`
 - [`residue_coeff_pderiv_couplingSum_eq`](../../../../New/Derivatives/Divisibility/NormalForm.lean/24-residue_coeff_pderiv_couplingSum_eq.md#frag-419a2595) · `src/New/Derivatives/Divisibility/NormalForm.lean`
-- [`HasNormalForm.of_dvd_sub`](../../../../New/Derivatives/Divisibility/NormalForm.lean/09-HasNormalForm.of_dvd_sub.md#frag-4c27af73) · `src/New/Derivatives/Divisibility/NormalForm.lean`
-- [`C_dvd_iff_dvd_coeff`](24-C_dvd_iff_dvd_coeff-and-1-more.md#frag-cb33d1b6)
-- [`C_dvd_of_hasSum`](23-C_dvd_of_hasSum.md#frag-d28b3d21)
 <!-- /frag:links -->
 
 <a id="frag-91b55fc0"></a>
 ## 1 · `C_dvd_iff_forall_dvd_coeff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a33523cb38ae noted=a33523cb38ae -->

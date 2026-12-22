@@ -40,16 +40,16 @@ content_hash: f7de0c9ebe75
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`dataInner_finHeisenbergOp_vacElem_vacElem`](24-dataInner_finHeisenbergOp_vacElem_vacElem.md#frag-b5d354f5)
 - [`projOn_val`](33-projOn_val.md#frag-78ff0a76)
 - [`Space.dataInner_omega_of_mem_maxCompact`](../../DualPair/WeilAction.lean/26-Space.dataInner_omega_of_mem_maxCompact.md#frag-b1d88a53) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`dataInner_finHeisenbergOp_vacElem_vacElem`](24-dataInner_finHeisenbergOp_vacElem_vacElem.md#frag-b5d354f5)
 <!-- /frag:links -->
 
 <a id="frag-8d6ba151"></a>
 ## 1 · `val_eq_dataInner_rho_vacElem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d8c974071782 noted=d8c974071782 -->

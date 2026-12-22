@@ -46,7 +46,7 @@ content_hash: eec0cd03dd9f
 ## 1 · `ker_constantCoeff_eq_span_p` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c61202f1371b noted=c61202f1371b -->

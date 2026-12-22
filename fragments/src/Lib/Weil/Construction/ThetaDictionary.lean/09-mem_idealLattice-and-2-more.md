@@ -44,12 +44,12 @@ content_hash: df23fee4b4be
 - [`smul_mem_stdLattice`](../FiniteMultiplier.lean/16-_root_.New.latticeMeasure_stdLattice-and-3-more.md#frag-99db5864) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
-- [`exists_norm_le_norm_indicatorDatum`](../../../../New/Derivatives/Sharpness/BoundAttained.lean/11-exists_norm_le_norm_indicatorDatum.md#frag-283388f8) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
-- [`Space.isThetaFunction_vacElem`](36-Space.isThetaFunction_vacElem.md#frag-465f9024)
-- [`semichar_finiteImage_add`](20-semichar_finiteImage_add.md#frag-8f367ce4)
-- [`exists_intVacuum_eq_sum_of_isThetaFunction`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/17-exists_intVacuum_eq_sum_of_isThetaFunction.md#frag-9563f0cf) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 - [`mem_idealLattice_iff_ratPhase`](16-mem_idealLattice_iff_ratPhase.md#frag-c668e1f6)
+- [`semichar_finiteImage_add`](20-semichar_finiteImage_add.md#frag-8f367ce4)
 - [`instance : IsFullRankLattice (realLattice E n)`](31-instance-IsFullRankLattice-realLattice-E-n.md#frag-faf5a0be)
+- [`Space.isThetaFunction_vacElem`](36-Space.isThetaFunction_vacElem.md#frag-465f9024)
+- [`exists_norm_le_norm_indicatorDatum`](../../../../New/Derivatives/Sharpness/BoundAttained.lean/11-exists_norm_le_norm_indicatorDatum.md#frag-283388f8) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
+- [`exists_intVacuum_eq_sum_of_isThetaFunction`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/17-exists_intVacuum_eq_sum_of_isThetaFunction.md#frag-9563f0cf) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 - [`star_smul_idealLattice_le`, `idealLattice_le_inv_smul`](../FourierInversion.lean/09-ne_zero_of_mul_star_eq-and-2-more.md#frag-424593e5) · `src/Lib/Weil/Construction/FourierInversion.lean`
 - [`Space.exists_fourier_coefficients`](../FourierInversion.lean/22-Space.exists_fourier_coefficients.md#frag-d74b0149) · `src/Lib/Weil/Construction/FourierInversion.lean`
 - [`mem_star_smul_idealLattice_iff`](17-mem_star_smul_idealLattice_iff.md#frag-df2054d2)

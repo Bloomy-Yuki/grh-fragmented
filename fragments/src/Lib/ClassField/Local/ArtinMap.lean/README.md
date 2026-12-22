@@ -49,7 +49,7 @@
 | 37 | [`IsTameUnit`](37-IsTameUnit.md) | structure | 1121–1133 | — | — | ⬜ | *not described yet* |
 | 38 | [`exists_isTameUnit`](38-exists_isTameUnit.md) | lemma | 1136–1178 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [IdeleModulus.lean](../../../Adelic/Adeles/IdeleModulus.lean/README.md) · [DualityInequality.lean](../../LocalDuality/DualityInequality.lean/README.md) · [TameInertia.lean](../../Places/TameInertia.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Adeles/IdeleModulus.lean`](../../../Adelic/Adeles/IdeleModulus.lean/README.md) · [`src/Lib/ClassField/LocalDuality/DualityInequality.lean`](../../LocalDuality/DualityInequality.lean/README.md) · [`src/Lib/ClassField/Places/TameInertia.lean`](../../Places/TameInertia.lean/README.md)
 
-**Used by files:** [ArtinMap.lean](../../Global/ArtinMap.lean/README.md) · [AlgebraicValues.lean](../../HeckeCharacter/AlgebraicValues.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/Global/ArtinMap.lean`](../../Global/ArtinMap.lean/README.md) · [`src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`](../../HeckeCharacter/AlgebraicValues.lean/README.md)
 <!-- /frag:index -->

@@ -44,18 +44,18 @@ content_hash: 81faa379f8ec
 - [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
-- [`sum_termSize_mul_not_inSameLinkClass_le`](14-sum_termSize_mul_not_inSameLinkClass_le.md#frag-0311410f)
+- [`sum_termSize_mul_not_inSameLinkClass_le`](14-sum_termSize_mul_not_inSameLinkClass_le.md#frag-ddb73aa0)
+- [`sum_termSize_mul_inSameLinkClass_le`](15-sum_termSize_mul_inSameLinkClass_le.md#frag-d4ce8370)
+- [`enorm_amplitudeSum_sq_le`](22-enorm_amplitudeSum_sq_le.md#frag-6241eead)
 - [`secondMoment_remainingTerms_le`](23-secondMoment_remainingTerms_le.md#frag-100adf61)
 - [`linkSecondMoment_le_of_le_meetNorm`](24-linkSecondMoment_le_of_le_meetNorm.md#frag-257a9e08)
-- [`enorm_amplitudeSum_sq_le`](22-enorm_amplitudeSum_sq_le.md#frag-6241eead)
-- [`sum_termSize_mul_inSameLinkClass_le`](15-sum_termSize_mul_inSameLinkClass_le.md#frag-d4ce8370)
 <!-- /frag:links -->
 
 <a id="frag-6ee48213"></a>
 ## 1 · `InSameLinkClass` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5e3032e0ec47 noted=5e3032e0ec47 -->

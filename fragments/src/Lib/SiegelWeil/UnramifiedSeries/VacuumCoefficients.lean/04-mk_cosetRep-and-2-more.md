@@ -49,12 +49,12 @@ content_hash: c0f668c459d7
 - [`stdLevel_le_localLevel`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/09-stdLevel_le_localLevel.md#frag-0e5e2479) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 
 **Used by:**
-- [`inv_mul_cosetRep_mem`](12-inv_mul_cosetRep_mem.md#frag-56e146da)
-- [`exists_steps_q_mul_norm_finMultiplier_le`](37-exists_steps_q_mul_norm_finMultiplier_le.md#frag-7deea2dd)
-- [`tendsto_vacuumSum_inter`](../RallisSeries.lean/25-tendsto_vacuumSum_inter.md#frag-8b456632) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
-- [`bijective_mk_cosetRep_mul`](22-bijective_mk_cosetRep_mul.md#frag-9c115405)
 - [`IsSharp.hasSum_integral_weilMatrixCoeff_mul`](../../RallisInner/SharpData.lean/10-IsSharp.hasSum_integral_weilMatrixCoeff_mul.md#frag-db3aafb4) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`rallisSeries_mul_of_mem_localLevel`](../RallisSeries.lean/07-rallisSeries_mul_of_mem_localLevel.md#frag-e92fc29a) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`tendsto_vacuumSum_inter`](../RallisSeries.lean/25-tendsto_vacuumSum_inter.md#frag-8b456632) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`inv_mul_cosetRep_mem`](12-inv_mul_cosetRep_mem.md#frag-56e146da)
+- [`bijective_mk_cosetRep_mul`](22-bijective_mk_cosetRep_mul.md#frag-9c115405)
+- [`exists_steps_q_mul_norm_finMultiplier_le`](37-exists_steps_q_mul_norm_finMultiplier_le.md#frag-7deea2dd)
 - [`isAutomorphic_rallisSeries`](../RallisSeries.lean/12-isAutomorphic_rallisSeries.md#frag-2ad652ab) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
 - [`hasSum_integral_mul_rallisSeries`](../RallisSeries.lean/09-hasSum_integral_mul_rallisSeries.md#frag-250028b3) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
 <!-- /frag:links -->

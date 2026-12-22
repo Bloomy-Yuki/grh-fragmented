@@ -49,8 +49,8 @@ content_hash: 45987a619ae7
 
 **Used by:**
 - [`exists_period_map`](../../HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
-- [`ellAdicCohom.continuous_galoisAction`](12-ellAdicCohom.continuous_galoisAction.md#frag-dda74c4c)
 - [`instance {n : ℕ} : Module.Finite ℚ_[p] (ellAdicCohom R Ω n…`](11-instance-n-N-Module.Finite-Q_-p-ellAdicCohom-R-n.md#frag-e25ea6ad)
+- [`ellAdicCohom.continuous_galoisAction`](12-ellAdicCohom.continuous_galoisAction.md#frag-dda74c4c)
 <!-- /frag:links -->
 
 <a id="frag-a87a7461"></a>

@@ -46,7 +46,7 @@
 | 34 | [`exists_isTameAtLevel_intAdeleMap`](34-exists_isTameAtLevel_intAdeleMap.md) | lemma | 829–885 | — | — | ⬜ | *not described yet* |
 | 35 | [`exists_isBaseChangeLevel`](35-exists_isBaseChangeLevel.md) | lemma | 888–954 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HeckeEigenforms.lean](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/README.md) · [CommutingHeckeFamilies.lean](../CommutingHeckeFamilies.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/README.md) · [`src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`](../CommutingHeckeFamilies.lean/README.md)
 
-**Used by files:** [PrimeDegreeTransfer.lean](../PrimeDegreeTransfer.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`](../PrimeDegreeTransfer.lean/README.md)
 <!-- /frag:index -->

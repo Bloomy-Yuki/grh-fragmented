@@ -51,8 +51,8 @@ content_hash: b1443a8669d9
 - [`modKernelBilin_apply`](../../../../Lib/Weil/DualPair/KernelLaws.lean/06-modKernelBilin_apply.md#frag-ff2c7a96) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 
 **Used by:**
-- [`detPeriod_insert`](10-detPeriod_insert.md#frag-35fdc629)
 - [`exists_isIntegralMeasure_norm_sq_detPeriod`](../../../Congruences/Selmer/ClassSums.lean/09-exists_isIntegralMeasure_norm_sq_detPeriod.md#frag-55861ca8) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`detPeriod_insert`](10-detPeriod_insert.md#frag-35fdc629)
 <!-- /frag:links -->
 
 <a id="frag-e8ac4bb1"></a>

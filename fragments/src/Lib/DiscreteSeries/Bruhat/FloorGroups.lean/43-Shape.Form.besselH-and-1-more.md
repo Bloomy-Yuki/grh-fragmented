@@ -43,20 +43,20 @@ content_hash: 3c9b0e0ccb20
 - [`_root_.New.Shape.Form.partialUnitriangularGroup`](12-_root_.New.Shape.Form.partialUnitriangularGroup.md#frag-d0c7de2c)
 
 **Used by:**
-- [`IntegralPlace.exists_right_invariant_measure_besselH`](../../../../New/Spanning/Frames/StandardLevel.lean/09-IntegralPlace.exists_right_invariant_measure_besselH.md#frag-1503b58e) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`exists_isCompact_fiberPairing_support`](../../../../New/Spanning/Frames/TopFloor.lean/17-exists_isCompact_fiberPairing_support.md#frag-16bfaaf0) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`div_mem_unitaryLevel_of_besselU_mul`](55-div_mem_unitaryLevel_of_besselU_mul.md#frag-9543fb96)
+- [`IntegralPlace.exists_right_invariant_measure_besselH`](../../../../New/Spanning/Frames/StandardLevel.lean/09-IntegralPlace.exists_right_invariant_measure_besselH.md#frag-f20d9207) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`PlaceData.besselVector_mul_left`](../../../../New/Spanning/Frames/TopCorrelation.lean/13-PlaceData.besselVector_mul_left.md#frag-b927d291) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`frameGram_top_eq_of_mem_besselH`](../../../../New/Spanning/Frames/TopCorrelation.lean/18-frameGram_top_eq_of_mem_besselH.md#frag-3599301b) · `src/New/Spanning/Frames/TopCorrelation.lean`
-- [`mul_inv_mem_besselH_of_orbitPoint_eq`](../../../../New/Spanning/Frames/TopFloor.lean/03-mul_inv_mem_besselH_of_orbitPoint_eq.md#frag-4b08928e) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`identDistrib_unfoldedPairing`](../../../../New/Spanning/Frames/TopCorrelation.lean/29-identDistrib_unfoldedPairing.md#frag-5a72efcd) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`floorForm_top_eq_integral`](../../../../New/Spanning/Frames/TopCorrelation.lean/31-floorForm_top_eq_integral.md#frag-692d9b1b) · `src/New/Spanning/Frames/TopCorrelation.lean`
-- [`floorForm_top_eq_integral_floorQuadric`](../../../../New/Spanning/Frames/TopFloor.lean/21-floorForm_top_eq_integral_floorQuadric.md#frag-93409f3e) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`div_mem_unitaryLevel_of_besselU_mul`](55-div_mem_unitaryLevel_of_besselU_mul.md#frag-9543fb96)
+- [`mul_inv_mem_besselH_of_orbitPoint_eq`](../../../../New/Spanning/Frames/TopFloor.lean/03-mul_inv_mem_besselH_of_orbitPoint_eq.md#frag-4b08928e) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`PlaceData.fiberPairing_orbitPoint`](../../../../New/Spanning/Frames/TopFloor.lean/04-PlaceData.fiberPairing_orbitPoint.md#frag-a110d282) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`PlaceData.besselVector_mul_left`](../../../../New/Spanning/Frames/TopCorrelation.lean/13-PlaceData.besselVector_mul_left.md#frag-b927d291) · `src/New/Spanning/Frames/TopCorrelation.lean`
-- [`IntegralPlace.extendedBesselChar_besselS_mul`](../../../../New/Spanning/Frames/BesselVector.lean/05-IntegralPlace.extendedBesselChar_besselS_mul.md#frag-10eac1f7) · `src/New/Spanning/Frames/BesselVector.lean`
-- [`besselS_le_normalizer_besselU0`](../FloorMeasures.lean/14-besselS_le_normalizer_besselU0.md#frag-78cad825) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`exists_isCompact_fiberPairing_support`](../../../../New/Spanning/Frames/TopFloor.lean/17-exists_isCompact_fiberPairing_support.md#frag-16bfaaf0) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`floorForm_top_eq_integral_floorQuadric`](../../../../New/Spanning/Frames/TopFloor.lean/21-floorForm_top_eq_integral_floorQuadric.md#frag-93409f3e) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`besselS_le_normalizer_besselU`](48-besselS_le_normalizer_besselU.md#frag-b2d0df2d)
+- [`besselS_le_normalizer_besselU0`](../FloorMeasures.lean/14-besselS_le_normalizer_besselU0.md#frag-78cad825) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`New.IsBesselFunction.integral_mul_conj_embedH_mul`](../../../../New/Spanning/Bessel/Orthonormality.lean/02-New.IsBesselFunction.integral_mul_conj_embedH_mul.md#frag-b6fe0687) · `src/New/Spanning/Bessel/Orthonormality.lean`
+- [`IntegralPlace.extendedBesselChar_besselS_mul`](../../../../New/Spanning/Frames/BesselVector.lean/05-IntegralPlace.extendedBesselChar_besselS_mul.md#frag-c88b3159) · `src/New/Spanning/Frames/BesselVector.lean`
 <!-- /frag:links -->
 
 <a id="frag-b91592b2"></a>

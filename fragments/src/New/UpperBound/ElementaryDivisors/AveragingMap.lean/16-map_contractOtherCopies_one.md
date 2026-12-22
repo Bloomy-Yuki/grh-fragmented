@@ -44,15 +44,15 @@ content_hash: 092223071ee0
 - [`map_tensorDualExcept`](08-map_tensorDualExcept.md#frag-b94152f4)
 
 **Used by:**
-- [`pow_dvd_pairing_partialAverage_insert_sub`](24-pow_dvd_pairing_partialAverage_insert_sub.md#frag-95d4881e)
 - [`conjSubst_contractOtherCopies_one`](17-conjSubst_contractOtherCopies_one.md#frag-997c6015)
+- [`pow_dvd_pairing_partialAverage_insert_sub`](24-pow_dvd_pairing_partialAverage_insert_sub.md#frag-95d4881e)
 <!-- /frag:links -->
 
 <a id="frag-7d0c902e"></a>
 ## 1 · `map_contractOtherCopies_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=89b45c51dcb0 noted=89b45c51dcb0 -->

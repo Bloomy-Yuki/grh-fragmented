@@ -43,19 +43,19 @@ content_hash: a0fec45f8400
 - [`mem_withOrders_of_le`](../ExponentLattices.lean/24-mem_withOrders_of_le.md#frag-e556f23c) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 
 **Used by:**
+- [`pointsOver_nonempty_of_sum_cost_le`](../CutExponentBounds.lean/15-pointsOver_nonempty_of_sum_cost_le.md#frag-d8dccb2d) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
+- [`mem_pointsOver_plainDepth_of_cutOrders`](../CutExponentBounds.lean/17-mem_pointsOver_plainDepth_of_cutOrders.md#frag-b13b5ba6) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
+- [`exists_relLength_le_and_isScaledCupCoboundary`](../FewLowJumps.lean/28-exists_relLength_le_and_isScaledCupCoboundary.md#frag-d0c4b184) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`mem_pointsOver_of_exponent_le`](12-mem_pointsOver_of_exponent_le.md#frag-c8cc90eb)
 - [`mem_pointsOver_raisedOrdersAtZero_of_gap`](13-mem_pointsOver_raisedOrdersAtZero_of_gap.md#frag-077aef4c)
 - [`mem_standardPoints_of_plainDepth`](33-mem_standardPoints_of_plainDepth.md#frag-20d7eed7)
-- [`mem_pointsOver_plainDepth_of_cutOrders`](../CutExponentBounds.lean/17-mem_pointsOver_plainDepth_of_cutOrders.md#frag-b13b5ba6) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
-- [`mem_pointsOver_of_exponent_le`](12-mem_pointsOver_of_exponent_le.md#frag-c8cc90eb)
-- [`exists_relLength_le_and_isScaledCupCoboundary`](../FewLowJumps.lean/28-exists_relLength_le_and_isScaledCupCoboundary.md#frag-d0c4b184) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`pointsOver_nonempty_of_sum_cost_le`](../CutExponentBounds.lean/15-pointsOver_nonempty_of_sum_cost_le.md#frag-d8dccb2d) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-49867223"></a>
 ## 1 · `mem_pointsOver_of_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b1a462ea7080 noted=b1a462ea7080 -->

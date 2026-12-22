@@ -44,8 +44,8 @@ content_hash: dcb244d6f0c8
 
 **Used by:**
 - [`normalizedDescent_productForm`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/09-normalizedDescent_productForm.md#frag-0d4a8729) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`CriticalPair.kernelForm_eq_modKernelStdSpace_of_hasEmptyRow`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/09-CriticalPair.kernelForm_eq_modKernelStdSpace_of_hasEmptyRow.md#frag-38832d54) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`integral_mul_modKernel_sum_translates`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/11-integral_mul_modKernel_sum_translates.md#frag-d44ba19d) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
+- [`CriticalPair.kernelForm_eq_modKernelStdSpace_of_hasEmptyRow`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/09-CriticalPair.kernelForm_eq_modKernelStdSpace_of_hasEmptyRow.md#frag-38832d54) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`inner_pointForm_kernelForm`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/13-inner_pointForm_kernelForm.md#frag-d80bddda) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: dcb244d6f0c8
 ## 1 · `modKernel_factor` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e83ca13848d7 noted=e83ca13848d7 -->

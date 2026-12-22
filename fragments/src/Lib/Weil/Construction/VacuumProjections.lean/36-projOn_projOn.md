@@ -48,7 +48,7 @@ content_hash: 6d745a77c3fb
 ## 1 · `projOn_projOn` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=66ba357ecfd3 noted=66ba357ecfd3 -->

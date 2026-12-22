@@ -38,15 +38,15 @@ content_hash: a97a49175d97
 **Depends on:**
 - [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`CrysTest`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-4223b912) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/PadicComparison/Completion.lean`](../../Completion.lean/README.md)
+- [`src/Lib/PadicComparison/ToricTower.lean`](../../ToricTower.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-177db7e2"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=327c416cbcac noted=327c416cbcac -->
@@ -58,10 +58,7 @@ import Lib.PadicComparison.ToricTower
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-2af9bb1f"></a>

@@ -38,10 +38,10 @@ content_hash: 17178a3c3815
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`pow_card_dvd_of_sections`](../../../Shimura/CongruenceRelation/KernelReduction.lean/17-pow_card_dvd_of_sections.md#frag-56b856cf) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 - [`exists_isCoincidenceSet`](../../../Cohomology/Hodge/FixedPointFormula.lean/03-exists_isCoincidenceSet.md#frag-6af49aeb) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`ker_le_of_cuts_out_coincidences`](../../../Cohomology/Hodge/FixedPointFormula.lean/14-ker_le_of_cuts_out_coincidences.md#frag-a9f7e551) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`cartier`](../../../Shimura/CongruenceRelation/KernelReduction.lean/03-cartier.md#frag-fb2f7618) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`pow_card_dvd_of_sections`](../../../Shimura/CongruenceRelation/KernelReduction.lean/17-pow_card_dvd_of_sections.md#frag-56b856cf) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 <!-- /frag:links -->
 
 <a id="frag-694e229b"></a>

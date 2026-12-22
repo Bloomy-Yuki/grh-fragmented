@@ -52,7 +52,7 @@ content_hash: 403b4cbb0d83
 ## 1 · `relIndex_mul_relIndex_idealLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ae2ecaf14f9e noted=ae2ecaf14f9e -->

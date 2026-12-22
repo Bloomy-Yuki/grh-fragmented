@@ -31,7 +31,7 @@
 | 19 | [`Exchange.exists_conj_modKernel_eq_swap`](19-Exchange.exists_conj_modKernel_eq_swap.md) | lemma | 563–599 | — | — | ⬜ | *not described yet* |
 | 20 | [`exists_modKernel_flip_line`](20-exists_modKernel_flip_line.md) | lemma | 602–644 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [KernelLaws.lean](../KernelLaws.lean/README.md)
+**Uses files:** [`src/Lib/Weil/DualPair/KernelLaws.lean`](../KernelLaws.lean/README.md)
 
-**Used by files:** [TwoEdges.lean](../TwoEdges.lean/README.md) · [PathData.lean](../../../../New/Determinant/AuxiliaryForms/PathData.lean/README.md) · [TheoremForPartners.lean](../../../../New/Determinant/Exchange/TheoremForPartners.lean/README.md)
+**Used by files:** [`src/Lib/Weil/DualPair/TwoEdges.lean`](../TwoEdges.lean/README.md) · [`src/New/Determinant/AuxiliaryForms/PathData.lean`](../../../../New/Determinant/AuxiliaryForms/PathData.lean/README.md) · [`src/New/Determinant/Exchange/TheoremForPartners.lean`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/README.md)
 <!-- /frag:index -->

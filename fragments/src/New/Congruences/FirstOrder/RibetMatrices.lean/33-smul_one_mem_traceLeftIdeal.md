@@ -51,7 +51,7 @@ content_hash: 996f4aafb4b4
 ## 1 · `smul_one_mem_traceLeftIdeal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dba6b8dd15e7 noted=dba6b8dd15e7 -->

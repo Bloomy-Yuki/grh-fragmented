@@ -53,7 +53,7 @@ content_hash: 022ac9e508d2
 ## 1 · `exists_weylGram_mulVec_eq_hookNumber_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8f474307b094 noted=8f474307b094 -->

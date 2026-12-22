@@ -47,13 +47,13 @@ content_hash: 77c67ea7d9e9
 - [`ker_thetaGeneric_eq_span_xi`](11-ker_thetaGeneric_eq_span_xi.md#frag-8621f0b2)
 
 **Used by:**
-- [`exact_mulMu_proj`](33-exact_mulMu_proj.md#frag-106c1e15)
 - [`existsUnique_lift_thickening`](13-existsUnique_lift_thickening.md#frag-391a86e9)
-- [`mulMu`](28-proj-and-1-more.md#frag-47675fff)
 - [`mapThickening`](18-mapThickening.md#frag-62dfeac0)
-- [`mulMu_proj_mul`](30-mulMu_proj_mul.md#frag-6d5eb426)
+- [`mulMu`](28-proj-and-1-more.md#frag-47675fff)
 - [`proj_mulMu`](29-mulMu_thickeningProj-and-1-more.md#frag-79d6af4e)
+- [`mulMu_proj_mul`](30-mulMu_proj_mul.md#frag-6d5eb426)
 - [`map_mulMu`](31-map_mulMu.md#frag-d989e4ea)
+- [`exact_mulMu_proj`](33-exact_mulMu_proj.md#frag-106c1e15)
 <!-- /frag:links -->
 
 <a id="frag-b01802df"></a>

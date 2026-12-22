@@ -42,17 +42,17 @@ content_hash: c8eb60eef80c
 - [`GenericRing`](02-GenericRing.md#frag-0114f308)
 
 **Used by:**
-- [`thetaGeneric_algebraMap_ainf`](07-thetaGeneric_algebraMap_ainf.md#frag-28e3999e)
-- [`PadicTest.genericStructureMap_twist`](../GaloisWeight.lean/02-PadicTest.genericStructureMap_twist.md#frag-6183dd4d) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
 - [`exists_isTodaCancellation_etaClass`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-904cf6bb) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`PadicTest.genericStructureMap_twist`](../GaloisWeight.lean/02-PadicTest.genericStructureMap_twist.md#frag-6183dd4d) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
 - [`instance : IsScalarTower OC ℂ_[p] c.GenericRing`](06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-93aeac04)
+- [`thetaGeneric_algebraMap_ainf`](07-thetaGeneric_algebraMap_ainf.md#frag-28e3999e)
 <!-- /frag:links -->
 
 <a id="frag-f74b263a"></a>
 ## 1 · `genericStructureMap_coe` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a6919588570f noted=a6919588570f -->

@@ -41,18 +41,18 @@ content_hash: 47321b76046c
 - [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 
 **Used by:**
+- [`extendToAdeles_of_mem`, `extendToAdeles_of_notMem`, `extendToAdeles_toAdele`](16-extendToAdeles_of_mem-and-2-more.md#frag-b94ba882)
 - [`extendToAdeles_sub_adeleOfLocal_add`](17-extendToAdeles_sub_adeleOfLocal_add.md#frag-04372b57)
-- [`sum_ratPoint_le_mul_add_integral_of_fourier_le`](21-sum_ratPoint_le_mul_add_integral_of_fourier_le.md#frag-0f4e9736)
-- [`extendToAdeles_toAdele`, `extendToAdeles_of_notMem`, `extendToAdeles_of_mem`](16-extendToAdeles_of_mem-and-2-more.md#frag-4cbb21b6)
-- [`lowerSemicontinuousAt_extendToAdeles`](19-lowerSemicontinuousAt_extendToAdeles.md#frag-4ce1e55e)
 - [`integrable_extendToAdeles`](18-integrable_extendToAdeles.md#frag-947a5add)
+- [`lowerSemicontinuousAt_extendToAdeles`](19-lowerSemicontinuousAt_extendToAdeles.md#frag-4ce1e55e)
+- [`sum_ratPoint_le_mul_add_integral_of_fourier_le`](21-sum_ratPoint_le_mul_add_integral_of_fourier_le.md#frag-0f4e9736)
 <!-- /frag:links -->
 
 <a id="frag-b1ad9345"></a>
 ## 1 · `extendToAdeles` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db873fe2d825 noted=db873fe2d825 -->

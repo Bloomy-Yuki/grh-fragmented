@@ -45,7 +45,7 @@ content_hash: 80234d13f630
 ## 1 · `New.ae_eq_zero_of_integrable_top_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=252bd2024548 noted=252bd2024548 -->

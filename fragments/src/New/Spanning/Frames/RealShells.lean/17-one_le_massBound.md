@@ -40,15 +40,15 @@ content_hash: 1f1509f1e01f
 - [`Shape.k`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`formConst_mul_setLIntegral_compl_positionBall_le`](21-formConst_mul_setLIntegral_compl_positionBall_le.md#frag-5a4f2df4)
 - [`formConst_mul_lintegral_le`](20-formConst_mul_lintegral_le.md#frag-c766e231)
+- [`formConst_mul_setLIntegral_compl_positionBall_le`](21-formConst_mul_setLIntegral_compl_positionBall_le.md#frag-5a4f2df4)
 <!-- /frag:links -->
 
 <a id="frag-37e6a300"></a>
 ## 1 · `one_le_massBound` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=11ae9953d54e noted=11ae9953d54e -->

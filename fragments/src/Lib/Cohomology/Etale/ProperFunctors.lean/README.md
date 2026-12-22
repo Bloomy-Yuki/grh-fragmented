@@ -41,7 +41,7 @@
 | 29 | [`New.Variety.IsGaloisCovering.isCohomDense_permutedPairs`](29-New.Variety.IsGaloisCovering.isCohomDense_permutedPairs.md) | lemma | 976–1008 | — | — | ⬜ | *not described yet* |
 | 30 | [`New.Variety.ellAdicCohom.transfer`](30-New.Variety.ellAdicCohom.transfer.md) | lemma | 1011–1062 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [EllAdicCohomology.lean](../EllAdicCohomology.lean/README.md) · [RelativeChains.lean](../RelativeChains.lean/README.md) · [GeometricPoints.lean](../../../General/Geometry/GeometricPoints.lean/README.md) · [PointsOfProperSchemes.lean](../../../General/Geometry/PointsOfProperSchemes.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Etale/EllAdicCohomology.lean`](../EllAdicCohomology.lean/README.md) · [`src/Lib/Cohomology/Etale/RelativeChains.lean`](../RelativeChains.lean/README.md) · [`src/Lib/General/Geometry/GeometricPoints.lean`](../../../General/Geometry/GeometricPoints.lean/README.md) · [`src/Lib/General/Geometry/PointsOfProperSchemes.lean`](../../../General/Geometry/PointsOfProperSchemes.lean/README.md)
 
-**Used by files:** [Theorem.lean](../../ProperBaseChange/Theorem.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/ProperBaseChange/Theorem.lean`](../../ProperBaseChange/Theorem.lean/README.md)
 <!-- /frag:index -->

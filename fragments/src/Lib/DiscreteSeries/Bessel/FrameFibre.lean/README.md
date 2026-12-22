@@ -22,7 +22,7 @@
 | 10 | [Short definitions: `fixerHaar`, `instance : SFinite (fixerHaar 𝔰)`](10-fixerHaar-and-1-more.md) | definitions | 300–308 | — | — | ⬜ | *not described yet* |
 | 11 | [`_root_.New.LeGramFibre.mconv_fixerHaar_le`](11-_root_.New.LeGramFibre.mconv_fixerHaar_le.md) | theorem | 311–350 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [UnipotentHaarMeasure.lean](../UnipotentHaarMeasure.lean/README.md) · [GramFibre.lean](../../Haar/GramFibre.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`](../UnipotentHaarMeasure.lean/README.md) · [`src/Lib/DiscreteSeries/Haar/GramFibre.lean`](../../Haar/GramFibre.lean/README.md)
 
-**Used by files:** [MeanValue.lean](../../../../New/Spanning/Bessel/MeanValue.lean/README.md) · [RealPlaceGauge.lean](../../../../New/Spanning/Frames/RealPlaceGauge.lean/README.md)
+**Used by files:** [`src/New/Spanning/Bessel/MeanValue.lean`](../../../../New/Spanning/Bessel/MeanValue.lean/README.md) · [`src/New/Spanning/Frames/RealPlaceGauge.lean`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/README.md)
 <!-- /frag:index -->

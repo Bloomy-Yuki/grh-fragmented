@@ -53,7 +53,7 @@ content_hash: 4a9f1c91d113
 ## 1 · `isBijective_congr` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=154ccc3215d6 noted=154ccc3215d6 -->

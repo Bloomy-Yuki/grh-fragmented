@@ -42,8 +42,8 @@ content_hash: 4def852e76e2
 - [`Modulus.reductionGL`](../../../Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 
 **Used by:**
-- [`pairTransposedLift_comp_pairLift_mul`](../../../../New/Determinant/Exchange/OneSquare.lean/22-pairTransposedLift_comp_pairLift_mul.md#frag-3265fbdc) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`integral_modKernel_stackedDetProd`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/21-integral_modKernel_stackedDetProd.md#frag-5d42a59d) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`pairTransposedLift_comp_pairLift_mul`](../../../../New/Determinant/Exchange/OneSquare.lean/22-pairTransposedLift_comp_pairLift_mul.md#frag-3265fbdc) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`pairLift_comp_pairTransposedLift_mul`](../../../../New/Determinant/Exchange/OneSquare.lean/23-pairLift_comp_pairTransposedLift_mul.md#frag-c91d8792) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`stdClassSum_rowStabilizer_eq`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/17-stdClassSum_rowStabilizer_eq.md#frag-de0124a1) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
 - [`carrierForm_mem_rapidOfLevel_and_isAdelicHol`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/09-carrierForm_mem_rapidOfLevel_and_isAdelicHol.md#frag-ef516697) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
@@ -53,7 +53,7 @@ content_hash: 4def852e76e2
 ## 1 · `apply_det` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f52b45649b54 noted=f52b45649b54 -->

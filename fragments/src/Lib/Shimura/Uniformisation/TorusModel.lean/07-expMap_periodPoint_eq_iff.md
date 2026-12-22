@@ -43,15 +43,15 @@ content_hash: 33f4ba1b1807
 - [`sub_mem_periodLattice_iff`](../../ThetaModuli/PELThetaTori.lean/36-sub_mem_periodLattice_iff-and-1-more.md#frag-7908a596) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
 **Used by:**
-- [`torsionPoint_frameTorsionClass`](09-fullStructure_torsionPoint_apply-and-1-more.md#frag-6864cdc4)
 - [`fullStructure`](08-fullStructure.md#frag-e59c72f5)
+- [`torsionPoint_frameTorsionClass`](09-fullStructure_torsionPoint_apply-and-1-more.md#frag-6864cdc4)
 <!-- /frag:links -->
 
 <a id="frag-c1ea019f"></a>
 ## 1 · `expMap_periodPoint_eq_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc6667a5107d noted=bc6667a5107d -->

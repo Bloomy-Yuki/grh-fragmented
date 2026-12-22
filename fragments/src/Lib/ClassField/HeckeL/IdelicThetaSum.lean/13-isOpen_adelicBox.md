@@ -41,15 +41,15 @@ content_hash: e45370fe3fa8
 
 **Used by:**
 - [`exists_principal_mul_mem_box`](14-exists_principal_mul_mem_box.md#frag-5ed2d196)
-- [`exists_abs_sub_thetaSum_le_mul_rpow`](22-exists_abs_sub_thetaSum_le_mul_rpow.md#frag-61960d45)
 - [`volume_preimage_idele_mul_adelicBox`](19-volume_preimage_idele_mul_adelicBox.md#frag-c3290573)
+- [`exists_abs_sub_thetaSum_le_mul_rpow`](22-exists_abs_sub_thetaSum_le_mul_rpow.md#frag-61960d45)
 <!-- /frag:links -->
 
 <a id="frag-a64a2bb8"></a>
 ## 1 · `isOpen_adelicBox` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2e3612fcd526 noted=2e3612fcd526 -->

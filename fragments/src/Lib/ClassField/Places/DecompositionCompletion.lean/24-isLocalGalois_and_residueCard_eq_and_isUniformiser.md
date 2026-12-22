@@ -55,13 +55,13 @@ content_hash: ac5dc78980db
 - [`isUniformiser_iff_of_isEquiv`](../ValuationSubrings.lean/06-isUniformiser_iff_of_isEquiv.md#frag-bb35dda7) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
-- [`residueCard_fixedFieldOf_decompGroup`, `isLocalGalois_decompGroup`, `isUniformiser_map_fixedFieldOf_decompGroup`](25-isLocalGalois_decompGroup-and-2-more.md#frag-1d0471b1)
 - [`exists_isTameGeneratorFor`](../../GreenbergWiles/SelmerLevels.lean/03-exists_isTameGeneratorFor.md#frag-70e51321) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
-- [`exists_eq_pow_and_apply_conj_eq_pow`](../../Local/ArtinMap.lean/35-exists_eq_pow_and_apply_conj_eq_pow.md#frag-942123f5) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`IsTameGeneratorFor.exists_apply_eq_nsmul`](../../GreenbergWiles/SplitPrimeReciprocity.lean/13-IsTameGeneratorFor.exists_apply_eq_nsmul.md#frag-fe2e68fc) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`isLocalArtin_comp_unitsMap`](../../Local/ArtinMap.lean/12-isLocalArtin_comp_unitsMap.md#frag-a142560f) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`isLocalArtin_localArtin`](../../Local/ArtinMap.lean/13-isLocalArtin_localArtin.md#frag-c05249d8) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`exists_localArtin_eq_of_isFrob_pow`](../../Local/ArtinMap.lean/23-exists_localArtin_eq_of_isFrob_pow.md#frag-ca0e4062) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`IsTameGeneratorFor.exists_apply_eq_nsmul`](../../GreenbergWiles/SplitPrimeReciprocity.lean/13-IsTameGeneratorFor.exists_apply_eq_nsmul.md#frag-fe2e68fc) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
+- [`exists_eq_pow_and_apply_conj_eq_pow`](../../Local/ArtinMap.lean/35-exists_eq_pow_and_apply_conj_eq_pow.md#frag-942123f5) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`isLocalGalois_decompGroup`, `residueCard_fixedFieldOf_decompGroup`, `isUniformiser_map_fixedFieldOf_decompGroup`](25-isLocalGalois_decompGroup-and-2-more.md#frag-37966a40)
 <!-- /frag:links -->
 
 <a id="frag-15e14453"></a>

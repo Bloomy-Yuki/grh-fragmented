@@ -40,19 +40,19 @@ content_hash: 5934d9c59e9a
 - [`CommAlg.homOfRingHom`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-28d0a24e) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`isLerayHirschBasis_of_forall_isField`](../../ProjectiveLine/TiltedLineFormula.lean/07-isLerayHirschBasis_of_forall_isField.md#frag-18ade9f7) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq_zero`](../../ProjectiveLine/ConstantLineFormula.lean/12-lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq.md#frag-1cce1634) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`etaOneClass_residueTest_bot_eq_zero`](../../ProjectiveLine/ConstantLineFormula.lean/13-etaOneClass_residueTest_bot_eq_zero.md#frag-33d90905) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`IsDetectedAtPoints`](28-IsDetectedAtPoints.md#frag-810d0351)
+- [`lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq_zero`](../../ProjectiveLine/ConstantLineFormula.lean/12-lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq.md#frag-2ae3d92f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`etaOneClass_residueTest_bot_eq_zero`](../../ProjectiveLine/ConstantLineFormula.lean/13-etaOneClass_residueTest_bot_eq_zero.md#frag-75b8f135) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`IsDetectedAtPoints.isOpen_setOf_map_eq_zero`](../../ProjectiveLine/TiltedLineFormula.lean/03-IsDetectedAtPoints.isOpen_setOf_map_eq_zero.md#frag-e1e27d53) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`IsDetectedAtPoints.eq_zero_of_setOf_map_eq_zero_eq_univ`](../../ProjectiveLine/TiltedLineFormula.lean/04-IsDetectedAtPoints.eq_zero_of_setOf_map_eq_zero_eq_univ.md#frag-f25c622b) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`isLerayHirschBasis_of_forall_isField`](../../ProjectiveLine/TiltedLineFormula.lean/07-isLerayHirschBasis_of_forall_isField.md#frag-18ade9f7) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`IsDetectedAtPoints`](28-IsDetectedAtPoints.md#frag-810d0351)
 <!-- /frag:links -->
 
 <a id="frag-ad36d21c"></a>
 ## 1 · `residueTest` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bede94b33947 noted=bede94b33947 -->

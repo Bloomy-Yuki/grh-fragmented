@@ -44,33 +44,33 @@ content_hash: 24bbb8caeddb
 - [`PolyKillsAt`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 
 **Used by:**
-- [`exists_baseLevel`](../BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-047c0b8f) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`New.Selmer.isRepOfType_one`](../../FitTwistsExist.lean/13-New.Selmer.isRepOfType_one.md#frag-0a119b4e) · `src/New/Congruences/FitTwistsExist.lean`
-- [`eventually_exists_inClass_sum_dualDefect_le`](../../FirstOrder/TraceRelations.lean/28-eventually_exists_inClass_sum_dualDefect_le.md#frag-11dd2813) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`IsRepOfType.isMainSummandLike`](../RowsAndColumnsFromLabels.lean/16-IsRepOfType.isMainSummandLike.md#frag-14d230c6) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`IsRepOfType.twist_avatar`](../AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-1a0a9e38) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le`](../RowsAndColumnsFromLabels.lean/09-IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le.md#frag-383671e4) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`IsFormOfType.isRepOfType_normalisedRep`](../BaseLevelOfLabel.lean/20-IsFormOfType.isRepOfType_normalisedRep.md#frag-3c38ac56) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove`](../../FirstOrder/TraceRelations.lean/29-pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove.md#frag-43d1bc41) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`IsRepOfType.isMainSummandLike_twistByChar`](../RowsFromEigensystems.lean/10-IsRepOfType.isMainSummandLike_twistByChar.md#frag-69019aa0) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`exists_isMainSummand_of_isRepOfType`](../RowsFromEigensystems.lean/13-exists_isMainSummand_of_isRepOfType.md#frag-6a206ae4) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`isTameType_of_mem_placesAboveM`](../../FirstOrder/TraceRelations.lean/24-isTameType_of_mem_placesAboveM.md#frag-7ce878c1) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`exists_tame_relations`](../../FirstOrder/TraceRelations.lean/30-exists_tame_relations.md#frag-97c55d28) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`exists_isCommonRibetElement_ellVal_le`](../../FirstOrder/DenominatorBound.lean/16-exists_isCommonRibetElement_ellVal_le.md#frag-d464fe9a) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](../../FirstOrder/DenominatorBound.lean/17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-bd468a3b) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`ribet_columns`](../../FirstOrder/RibetElement.lean/10-ribet_columns.md#frag-9d81e9ad) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`isTameType_of_mem_placesAboveM`](../../FirstOrder/TraceRelations.lean/24-isTameType_of_mem_placesAboveM.md#frag-7ce878c1) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`eventually_exists_inClass_sum_dualDefect_le`](../../FirstOrder/TraceRelations.lean/28-eventually_exists_inClass_sum_dualDefect_le.md#frag-11dd2813) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove`](../../FirstOrder/TraceRelations.lean/29-pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove.md#frag-43d1bc41) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`exists_tame_relations`](../../FirstOrder/TraceRelations.lean/30-exists_tame_relations.md#frag-97c55d28) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`New.Selmer.isRepOfType_one`](../../FitTwistsExist.lean/13-New.Selmer.isRepOfType_one.md#frag-0a119b4e) · `src/New/Congruences/FitTwistsExist.lean`
+- [`IsRepOfType.twist_avatar`](../AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-1a0a9e38) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`isRepOfType_of_hasProductLabel`](../AttachedRepresentations.lean/20-isRepOfType_of_hasProductLabel.md#frag-a69098b8) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`isRepOfType_normalisedRep`](../BaseLevelOfLabel.lean/10-isRepOfType_normalisedRep.md#frag-bb163f26) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](../../FirstOrder/DenominatorBound.lean/17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-bd468a3b) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`IsRepOfType.exists_inertia_isRoot_charpoly`](../RowsAndColumnsFromLabels.lean/14-IsRepOfType.exists_inertia_isRoot_charpoly.md#frag-d0483de0) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`exists_isCommonRibetElement_ellVal_le`](../../FirstOrder/DenominatorBound.lean/16-exists_isCommonRibetElement_ellVal_le.md#frag-d464fe9a) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`IsFormOfType.isRepOfType_normalisedRep`](../BaseLevelOfLabel.lean/20-IsFormOfType.isRepOfType_normalisedRep.md#frag-3c38ac56) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`exists_baseLevel`](../BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-047c0b8f) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`IsInertiaSpectrum`](../RowsAndColumnsFromLabels.lean/05-IsInertiaSpectrum.md#frag-ea170485) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`exists_isInertiaSpectrum_chosenPlace`](../RowsAndColumnsFromLabels.lean/07-exists_isInertiaSpectrum_chosenPlace.md#frag-fdaea98e) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le`](../RowsAndColumnsFromLabels.lean/09-IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le.md#frag-383671e4) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsRepOfType.exists_inertia_isRoot_charpoly`](../RowsAndColumnsFromLabels.lean/14-IsRepOfType.exists_inertia_isRoot_charpoly.md#frag-d0483de0) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsRepOfType.isMainSummandLike`](../RowsAndColumnsFromLabels.lean/16-IsRepOfType.isMainSummandLike.md#frag-14d230c6) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsRepOfType.isMainSummandLike_twistByChar`](../RowsFromEigensystems.lean/10-IsRepOfType.isMainSummandLike_twistByChar.md#frag-69019aa0) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`exists_isMainSummand_of_isRepOfType`](../RowsFromEigensystems.lean/13-exists_isMainSummand_of_isRepOfType.md#frag-6a206ae4) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-5ba53108"></a>
 ## 1 · `IsRepOfType` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a17c7a670c4e noted=a17c7a670c4e -->

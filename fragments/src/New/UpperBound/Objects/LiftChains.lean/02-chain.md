@@ -40,26 +40,26 @@ content_hash: bbd47538bc5c
 - [`New.compUpTo`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/02-New.compUpTo.md#frag-53fc5ade) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 
 **Used by:**
-- [`exists_linearMap_chain_eq_apply_pure`](07-exists_linearMap_chain_eq_apply_pure.md#frag-0b267cba)
-- [`IsWeakChainDatum.exists_sum_heckeSplit_chain_eq_pow_smul`](../../Divisibility/ValuationAtNonSplitPrimes.lean/25-IsWeakChainDatum.exists_sum_heckeSplit_chain_eq_pow_smul.md#frag-15226a4c) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`IsJointlyInvariant.sum_chain_eq_sum_kernelProduct`](13-IsJointlyInvariant.sum_chain_eq_sum_kernelProduct.md#frag-1fe39064)
-- [`gaugeLe_compositeLift_at_N`](../../Divisibility/ValuationAtLevel.lean/18-gaugeLe_compositeLift_at_N.md#frag-282f78b6) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`IsChainDatum.exists_isWeakChainDatum_compositeLift_eq`](../../Divisibility/ChainDatumExpansion.lean/22-IsChainDatum.exists_isWeakChainDatum_compositeLift_eq.md#frag-2d55b6f4) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
-- [`IsWeakChainDatum.exists_hecke_transfer`](../../Divisibility/ValuationAtNonSplitPrimes.lean/28-IsWeakChainDatum.exists_hecke_transfer.md#frag-38ea8a00) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`chain_equivariant`](05-chain_equivariant.md#frag-4bfe85f5)
-- [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](../../Divisibility/ValuationAtNonSplitPrimes.lean/33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-5150dffc) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`IsJointlyInvariant.sum_chain_mem_nsmul`](16-IsJointlyInvariant.sum_chain_mem_nsmul.md#frag-7346aeb9)
-- [`doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain`](../../Divisibility/ValuationAtLevel.lean/15-doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain.md#frag-7ddc9e6f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`chainCombination`](../Columns.lean/46-Translations-and-3-more.md#frag-c4ef84d9) · `src/New/UpperBound/Objects/Columns.lean`
-- [`IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow`](../../Divisibility/ValuationAtNonSplitPrimes.lean/34-IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow.md#frag-c9edef1e) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`lastPathChain`](../../../Determinant/AuxiliaryForms/LastPath.lean/27-lastPathKernel-and-4-more.md#frag-d462e12e) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`IsChainDatum.exists_isWeakChainDatum_compositeLift_eq`](../../Divisibility/ChainDatumExpansion.lean/22-IsChainDatum.exists_isWeakChainDatum_compositeLift_eq.md#frag-2d55b6f4) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain`](../../Divisibility/ValuationAtLevel.lean/15-doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain.md#frag-7ddc9e6f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`gaugeLe_compositeLift_at_N`](../../Divisibility/ValuationAtLevel.lean/18-gaugeLe_compositeLift_at_N.md#frag-282f78b6) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`IsWeakChainDatum.exists_sum_heckeSplit_chain_eq_pow_smul`](../../Divisibility/ValuationAtNonSplitPrimes.lean/25-IsWeakChainDatum.exists_sum_heckeSplit_chain_eq_pow_smul.md#frag-88754baf) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsWeakChainDatum.exists_hecke_transfer`](../../Divisibility/ValuationAtNonSplitPrimes.lean/28-IsWeakChainDatum.exists_hecke_transfer.md#frag-38ea8a00) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](../../Divisibility/ValuationAtNonSplitPrimes.lean/33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-e8b8a702) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow`](../../Divisibility/ValuationAtNonSplitPrimes.lean/34-IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow.md#frag-c9edef1e) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`chainCombination`](../Columns.lean/46-Translations-and-3-more.md#frag-c4ef84d9) · `src/New/UpperBound/Objects/Columns.lean`
+- [`chain_equivariant`](05-chain_equivariant.md#frag-4bfe85f5)
+- [`exists_linearMap_chain_eq_apply_pure`](07-exists_linearMap_chain_eq_apply_pure.md#frag-0b267cba)
+- [`IsJointlyInvariant.sum_chain_eq_sum_kernelProduct`](13-IsJointlyInvariant.sum_chain_eq_sum_kernelProduct.md#frag-a9ce0501)
+- [`IsJointlyInvariant.sum_chain_mem_nsmul`](16-IsJointlyInvariant.sum_chain_mem_nsmul.md#frag-7346aeb9)
 <!-- /frag:links -->
 
 <a id="frag-0b80e894"></a>
 ## 1 · `chain` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=41ef65958b46 noted=41ef65958b46 -->

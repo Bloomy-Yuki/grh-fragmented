@@ -48,7 +48,7 @@ content_hash: d0036ca82ec5
 ## 1 · `pow_p_pow_sub_mem_of_xi_dvd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6387a0438020 noted=6387a0438020 -->

@@ -42,16 +42,16 @@ content_hash: 7ba4d38cb737
 - [`gridCentres`](../Parameters.lean/30-gridCentres-and-1-more.md#frag-e15cb84e) · `src/New/UpperBound/Objects/Parameters.lean`
 
 **Used by:**
-- [`sign_descentCentres`, `descentCentres_centre`](38-descentCentres_centre-and-1-more.md#frag-00ecdbeb)
+- [`descentCentres_centre`, `sign_descentCentres`](38-descentCentres_centre-and-1-more.md#frag-5b648da9)
 - [`isParam_paramW`](39-isParam_paramW.md#frag-17e8fbc3)
-- [`isParam_paramV`](41-isParam_paramV.md#frag-3f9b03df)
+- [`isParam_paramV`](41-isParam_paramV.md#frag-53414763)
 <!-- /frag:links -->
 
 <a id="frag-bd6bc47d"></a>
 ## 1 · `descentCentres` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=15d2e2467dba noted=15d2e2467dba -->

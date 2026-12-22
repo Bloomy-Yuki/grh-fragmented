@@ -44,16 +44,16 @@ content_hash: cb061340cb32
 - [`toLin'_decompRep_comp_of_mem`](15-PadicPlaceEmbedding.map_nearOne_comap-and-1-more.md#frag-268ee1d1)
 
 **Used by:**
-- [`PadicPlaceEmbedding.jump_decompRep_comap`](19-PadicPlaceEmbedding.jump_decompRep_comap.md#frag-7fbdca61)
 - [`PadicPlaceEmbedding.isPotentiallyCrystalline_decompRep_of_comap`](17-PadicPlaceEmbedding.isPotentiallyCrystalline_decompRep_of_co.md#frag-cf87968e)
 - [`PadicPlaceEmbedding.isKilledBy_decompRep_of_comap`](18-PadicPlaceEmbedding.isKilledBy_decompRep_of_comap.md#frag-ff71389e)
+- [`PadicPlaceEmbedding.jump_decompRep_comap`](19-PadicPlaceEmbedding.jump_decompRep_comap.md#frag-7fbdca61)
 <!-- /frag:links -->
 
 <a id="frag-d9bf18c4"></a>
 ## 1 · `PadicPlaceEmbedding.eventually_toLin'_decompRep` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=023c122cce23 noted=023c122cce23 -->

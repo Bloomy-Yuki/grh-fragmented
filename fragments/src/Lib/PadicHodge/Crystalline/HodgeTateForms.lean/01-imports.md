@@ -38,15 +38,15 @@ content_hash: 632520d7cc06
 **Depends on:**
 - [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/General/NumberTheory/CoefficientRings.lean`](../../../General/NumberTheory/CoefficientRings.lean/README.md)
+- [`src/Lib/PadicHodge/TateSen.lean`](../../TateSen.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-f187ba1b"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=92a926134075 noted=92a926134075 -->
@@ -58,10 +58,7 @@ import Lib.PadicHodge.TateSen
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-e071c4d0"></a>

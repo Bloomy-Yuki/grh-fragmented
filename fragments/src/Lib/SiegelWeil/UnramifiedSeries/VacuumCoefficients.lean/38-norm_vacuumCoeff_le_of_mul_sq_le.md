@@ -52,7 +52,7 @@ content_hash: 6fabee5b15f1
 ## 1 · `norm_vacuumCoeff_le_of_mul_sq_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=408b19e1d22c noted=408b19e1d22c -->

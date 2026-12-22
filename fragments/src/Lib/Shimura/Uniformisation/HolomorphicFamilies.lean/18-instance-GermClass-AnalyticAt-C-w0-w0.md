@@ -47,7 +47,7 @@ content_hash: 1318f7d71430
 ## 1 · `instance : GermClass (AnalyticAt ℂ · w₀) w₀` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b5b24ac4be31 noted=b5b24ac4be31 -->

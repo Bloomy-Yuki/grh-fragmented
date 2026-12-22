@@ -44,15 +44,15 @@ content_hash: 058532afb6ce
 - [`mem_normBall`](12-mem_normBall.md#frag-f79cb8bf)
 
 **Used by:**
-- [`thetaNorm_lt_iff_coords`](21-thetaNorm_lt_iff_coords.md#frag-ad73dda4)
 - [`finrank_reduction_eq`](20-finrank_reduction_eq.md#frag-ebc8f664)
+- [`thetaNorm_lt_iff_coords`](21-thetaNorm_lt_iff_coords.md#frag-ad73dda4)
 <!-- /frag:links -->
 
 <a id="frag-475abc37"></a>
 ## 1 · `exists_eq_smul_normBall` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1ac869bd410c noted=1ac869bd410c -->

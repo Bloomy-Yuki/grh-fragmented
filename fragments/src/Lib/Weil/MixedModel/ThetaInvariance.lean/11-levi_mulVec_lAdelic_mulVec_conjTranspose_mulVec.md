@@ -52,7 +52,7 @@ content_hash: 7df4a50d35fa
 ## 1 · `levi_mulVec_lAdelic_mulVec_conjTranspose_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7ef140f77a37 noted=7ef140f77a37 -->

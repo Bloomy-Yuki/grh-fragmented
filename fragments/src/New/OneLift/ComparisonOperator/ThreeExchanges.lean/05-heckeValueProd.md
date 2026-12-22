@@ -44,23 +44,23 @@ content_hash: 53f776359de1
 - [`exchangePair`](04-exchangePair.md#frag-0a7d3e1b)
 
 **Used by:**
-- [`IsComparisonOperator.exists_normDet_sq_mul_det_eq`](../../LiftVolumeHeight.lean/25-IsComparisonOperator.exists_normDet_sq_mul_det_eq.md#frag-171df5cb) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`heckeValueProd_div_eq`](../../LiftVolumeHeight.lean/09-heckeValueProd_div_eq.md#frag-3c0ada78) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-51f9dd30)
-- [`heightLe_inv_heckeValueProd_div`](../../HeckeValues/TwistedValueHeights.lean/25-heightLe_inv_heckeValueProd_div.md#frag-6b144ee3) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`exists_heckeValueProd_eq_mul_prod_ratio`](../../HeckeValues/TwistedValueHeights.lean/24-exists_heckeValueProd_eq_mul_prod_ratio.md#frag-6b1cc860) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`heightLe_liftDeterminant_ratio`](../../LiftVolumeHeight.lean/29-heightLe_liftDeterminant_ratio.md#frag-938cb516) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`heckeValueProd_eq_mul_prod_ratio_sq`](../../HeckeValues/TwistedValueHeights.lean/23-heckeValueProd_eq_mul_prod_ratio_sq.md#frag-a85b0220) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`exists_mul_firstFactorPairing_eq`](../GluingMaps.lean/22-exists_mul_firstFactorPairing_eq.md#frag-b6b74729) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`exists_norm_twistFactor_sq_eq`](../GluingMaps.lean/24-exists_norm_twistFactor_sq_eq-and-4-more.md#frag-ca23458e) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-51f9dd30)
+- [`heckeValueProd_eq_mul_prod_ratio_sq`](../../HeckeValues/TwistedValueHeights.lean/23-heckeValueProd_eq_mul_prod_ratio_sq.md#frag-a8cd68c4) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`exists_heckeValueProd_eq_mul_prod_ratio`](../../HeckeValues/TwistedValueHeights.lean/24-exists_heckeValueProd_eq_mul_prod_ratio.md#frag-6b1cc860) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`heightLe_inv_heckeValueProd_div`](../../HeckeValues/TwistedValueHeights.lean/25-heightLe_inv_heckeValueProd_div.md#frag-6b144ee3) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`IsComparisonOperator`](../../LiftVolumeHeight.lean/07-IsComparisonOperator.md#frag-db1f5f3b) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`heckeValueProd_div_eq`](../../LiftVolumeHeight.lean/09-heckeValueProd_div_eq.md#frag-3c0ada78) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`IsComparisonOperator.exists_normDet_sq_mul_det_eq`](../../LiftVolumeHeight.lean/25-IsComparisonOperator.exists_normDet_sq_mul_det_eq.md#frag-6c7f9239) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`heightLe_liftDeterminant_ratio`](../../LiftVolumeHeight.lean/29-heightLe_liftDeterminant_ratio.md#frag-938cb516) · `src/New/OneLift/LiftVolumeHeight.lean`
 <!-- /frag:links -->
 
 <a id="frag-e3832ce5"></a>
 ## 1 · `heckeValueProd` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7d42cac8ff93 noted=7d42cac8ff93 -->

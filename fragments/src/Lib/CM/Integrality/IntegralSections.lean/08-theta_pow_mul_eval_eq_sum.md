@@ -49,7 +49,7 @@ content_hash: f5300f763f59
 ## 1 · `theta_pow_mul_eval_eq_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=398e0ef23469 noted=398e0ef23469 -->

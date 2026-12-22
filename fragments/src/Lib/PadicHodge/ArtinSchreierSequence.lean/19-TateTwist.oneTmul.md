@@ -43,17 +43,17 @@ content_hash: 283dcf68f2fc
 - [`χ`](../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`TateTwist.oneTmul_mem_smallPart_iff`](21-TateTwist.oneTmul_mem_smallPart_iff.md#frag-05e764f8)
-- [`TateTwist.oneTmul_surjective`, `TateTwist.phi_smul_oneTmul`, `TateTwist.mk_one_mk_eq_oneTmul`, `TateTwist.oneTmul_sub_oneTmul`](20-TateTwist.oneTmul_surjective-and-3-more.md#frag-09617eb8)
-- [`TateTwist.eventually_map_smul_sub_mem_smallPart`](25-TateTwist.eventually_map_smul_sub_mem_smallPart.md#frag-b92201e9)
+- [`TateTwist.oneTmul_surjective`, `TateTwist.oneTmul_sub_oneTmul`, `TateTwist.phi_smul_oneTmul`, `TateTwist.mk_one_mk_eq_oneTmul`](20-TateTwist.oneTmul_surjective-and-3-more.md#frag-09617eb8)
+- [`TateTwist.oneTmul_mem_smallPart_iff`](21-TateTwist.oneTmul_mem_smallPart_iff.md#frag-4c3a3fc8)
 - [`TateTwist.exists_eq_phi_smul_sub`](22-TateTwist.exists_eq_phi_smul_sub.md#frag-df09f490)
+- [`TateTwist.eventually_map_smul_sub_mem_smallPart`](25-TateTwist.eventually_map_smul_sub_mem_smallPart.md#frag-b92201e9)
 <!-- /frag:links -->
 
 <a id="frag-64637e4e"></a>
 ## 1 · `TateTwist.oneTmul` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=407498ec0be3 noted=407498ec0be3 -->

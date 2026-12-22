@@ -45,7 +45,7 @@ content_hash: f345d0fa7ad0
 ## 1 · `sum_range_mul_eq_sum_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1e4f6e5c671a noted=1e4f6e5c671a -->

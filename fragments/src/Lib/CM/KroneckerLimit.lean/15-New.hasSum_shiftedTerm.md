@@ -43,8 +43,8 @@ content_hash: 0688a2835dd3
 - [`New.continuous_uncurry_shiftedTerm`](11-New.continuous_uncurry_shiftedTerm-and-1-more.md#frag-14d9aa60)
 
 **Used by:**
-- [`New.sub_one_mul_tsum_norm_mul_add_rpow`](21-New.sub_one_mul_tsum_norm_mul_add_rpow.md#frag-417f4ff1)
 - [`New.tsum_meanError_row_one`](16-New.tsum_meanError_row_one.md#frag-8d08383e)
+- [`New.sub_one_mul_tsum_norm_mul_add_rpow`](21-New.sub_one_mul_tsum_norm_mul_add_rpow.md#frag-417f4ff1)
 <!-- /frag:links -->
 
 <a id="frag-1641ca59"></a>

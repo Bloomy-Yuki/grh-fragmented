@@ -48,7 +48,7 @@ content_hash: b89af32e48b1
 ## 1 · `dvd_dotProduct_of_dvd_dotProduct_pow_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f08b8d8d3943 noted=f08b8d8d3943 -->

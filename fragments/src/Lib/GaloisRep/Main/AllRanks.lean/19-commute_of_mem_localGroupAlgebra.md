@@ -48,8 +48,8 @@ content_hash: e57d1f39643d
 - [`Gf.commute_supportedOn_trivialOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-7c5db795) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`exists_localOperators_aeval_hecke`](../../TaylorWiles.lean/33-exists_localOperators_aeval_hecke.md#frag-a720f3ac) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`Isotypic.map_mem`](22-Isotypic.map_mem.md#frag-b93fe60e)
+- [`exists_localOperators_aeval_hecke`](../../TaylorWiles.lean/33-exists_localOperators_aeval_hecke.md#frag-a720f3ac) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`commute_of_mem_localOperators_of_ne`](../../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/06-commute_of_mem_localOperators_of_ne.md#frag-d1e7e3b5) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
 <!-- /frag:links -->
 
@@ -57,7 +57,7 @@ content_hash: e57d1f39643d
 ## 1 · `commute_of_mem_localGroupAlgebra` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=847794512287 noted=847794512287 -->

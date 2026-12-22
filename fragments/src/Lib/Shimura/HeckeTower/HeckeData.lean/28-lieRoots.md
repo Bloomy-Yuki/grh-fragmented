@@ -39,18 +39,18 @@ content_hash: "61398e208188"
 - [`IsLieRoot`](27-IsLieRoot.md#frag-d10e5c50)
 
 **Used by:**
-- [`New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq`](../../Transfer/WeightOccurs.lean/06-New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq.md#frag-034b81a0) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
-- [`eval_localTerm_eq_mul_det`](../../Uniformisation/BallModel.lean/25-eval_localTerm_eq_mul_det.md#frag-298ee338) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`eval_one_localTerm`](../../Transfer/Lefschetz.lean/13-eval_one_localTerm.md#frag-85c09946) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 - [`localTerm`](29-localTerm.md#frag-d026c7ce)
+- [`eval_one_localTerm`](../../Transfer/Lefschetz.lean/13-eval_one_localTerm.md#frag-85c09946) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq`](../../Transfer/WeightOccurs.lean/06-New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq.md#frag-c56eefe9) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`New.Variety.trace_definiteForms_rep_eq_zero_of_isNullHecke`](../../Transfer/WeightOccurs.lean/07-New.Variety.trace_definiteForms_rep_eq_zero_of_isNullHecke.md#frag-f233ec8c) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`eval_localTerm_eq_mul_det`](../../Uniformisation/BallModel.lean/25-eval_localTerm_eq_mul_det.md#frag-298ee338) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-b71b7295"></a>
 ## 1 · `lieRoots` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=723707f365c4 noted=723707f365c4 -->

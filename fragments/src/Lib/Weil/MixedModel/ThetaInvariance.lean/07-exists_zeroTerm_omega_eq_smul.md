@@ -54,8 +54,8 @@ content_hash: 4315a627a3df
 - [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
-- [`zeroTerm_omega`](14-zeroTerm_omega.md#frag-552117e9)
 - [`zeroTerm_omega_levi`](12-zeroTerm_omega_levi.md#frag-892892df)
+- [`zeroTerm_omega`](14-zeroTerm_omega.md#frag-552117e9)
 <!-- /frag:links -->
 
 <a id="frag-2fdea21e"></a>

@@ -48,7 +48,7 @@ content_hash: 0bfc2bd3e270
 ## 1 · `IsTraceNondeg.comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2aa7913db107 noted=2aa7913db107 -->

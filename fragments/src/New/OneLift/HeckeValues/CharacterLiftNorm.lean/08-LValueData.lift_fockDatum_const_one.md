@@ -55,7 +55,7 @@ content_hash: ccb69e7975d9
 ## 1 · `LValueData.lift_fockDatum_const_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=723cef4e2f09 noted=723cef4e2f09 -->

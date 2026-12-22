@@ -48,10 +48,10 @@ content_hash: a2cbcc1b7c7d
 - [`smul_eq_self_of_mem_decompGroup_of_mem_closure`](11-smul_eq_self_of_mem_decompGroup_of_mem_closure.md#frag-65effd93)
 
 **Used by:**
-- [`New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSmallRelations`](../../../GaloisRep/Main/SeedRepresentation.lean/07-New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSma.md#frag-17b85adb) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`localChart`](../../../../New/Congruences/LocalLoss/Basic.lean/17-localChart.md#frag-59340148) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`nonempty_isCompletionEmb_of_isPadicAt`](18-nonempty_isCompletionEmb_of_isPadicAt.md#frag-6bc02aec)
 - [`PadicPlaceEmbedding.inducesPlace_comp`](../../../GaloisRep/Main/LocalConditions.lean/12-PadicPlaceEmbedding.inducesPlace_comp.md#frag-ae28b583) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSmallRelations`](../../../GaloisRep/Main/SeedRepresentation.lean/07-New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSma.md#frag-17b85adb) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`localChart`](../../../../New/Congruences/LocalLoss/Basic.lean/17-localChart.md#frag-59340148) · `src/New/Congruences/LocalLoss/Basic.lean`
 <!-- /frag:links -->
 
 <a id="frag-3e659f56"></a>

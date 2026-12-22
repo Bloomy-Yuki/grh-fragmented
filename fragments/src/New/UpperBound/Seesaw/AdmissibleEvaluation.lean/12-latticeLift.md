@@ -41,13 +41,13 @@ content_hash: 0d56c417fbf1
 - [`neighbourLift`](10-liftVector-and-4-more.md#frag-c347f80f)
 
 **Used by:**
-- [`latticeLift_eq_latticeUnitary_add_isotropic`](14-latticeLift_eq_latticeUnitary_add_isotropic.md#frag-3397797a)
-- [`exists_finEval_finHeisenbergOp_vacElem`](22-exists_finEval_finHeisenbergOp_vacElem.md#frag-4f045daa)
-- [`conjTranspose_iFin_mulVec_mem`](21-conjTranspose_iFin_mulVec_mem.md#frag-6a1dd367)
-- [`conjTranspose_latticeLift_mulVec_mem`](19-conjTranspose_latticeLift_mulVec_mem.md#frag-8e078c35)
 - [`conjTranspose_latticeLift_mulVec_stackedStringMapFin`](13-conjTranspose_latticeLift_mulVec_stackedStringMapFin.md#frag-9540d362)
-- [`latticeUnitary_mulVec_conjTranspose_latticeLift_mulVec`](20-latticeUnitary_mulVec_conjTranspose_latticeLift_mulVec.md#frag-a8dbb6de)
+- [`latticeLift_eq_latticeUnitary_add_isotropic`](14-latticeLift_eq_latticeUnitary_add_isotropic.md#frag-b77d72f3)
 - [`isIntMatrix_latticeLift`](15-isIntMatrix_latticeLift.md#frag-be3d6a58)
+- [`conjTranspose_latticeLift_mulVec_mem`](19-conjTranspose_latticeLift_mulVec_mem.md#frag-8e078c35)
+- [`latticeUnitary_mulVec_conjTranspose_latticeLift_mulVec`](20-latticeUnitary_mulVec_conjTranspose_latticeLift_mulVec.md#frag-a8dbb6de)
+- [`conjTranspose_iFin_mulVec_mem`](21-conjTranspose_iFin_mulVec_mem.md#frag-6a1dd367)
+- [`exists_finEval_finHeisenbergOp_vacElem`](22-exists_finEval_finHeisenbergOp_vacElem.md#frag-4f045daa)
 - [`isAdmissibleEval_finEval`](24-isAdmissibleEval_finEval.md#frag-f1a1e662)
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 0d56c417fbf1
 ## 1 · `latticeLift` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f6a5035cb60f noted=f6a5035cb60f -->

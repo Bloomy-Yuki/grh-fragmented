@@ -54,7 +54,7 @@ content_hash: f37d7de448b9
 ## 1 · `weylEval_dotProduct_weylGram_mulVec_weylEval` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=50a6a6976a3c noted=50a6a6976a3c -->

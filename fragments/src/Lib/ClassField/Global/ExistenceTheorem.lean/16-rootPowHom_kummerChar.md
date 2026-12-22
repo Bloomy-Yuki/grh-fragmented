@@ -51,7 +51,7 @@ content_hash: 50e9e82d7bf1
 ## 1 · `rootPowHom_kummerChar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=848b37ec80df noted=848b37ec80df -->

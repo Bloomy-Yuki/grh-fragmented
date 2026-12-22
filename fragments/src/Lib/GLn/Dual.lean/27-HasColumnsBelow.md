@@ -39,27 +39,27 @@ content_hash: 9437404d373a
 - [`FitsRanks`, `schurDetExp`](../SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-2105d619) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`HasColumnsBelow.schurDetExp_eq_zero`, `HasColumnsBelow.fitsRanks`](28-HasColumnsBelow.fitsRanks-and-1-more.md#frag-12015186)
-- [`weylRep_mulVec_cartanProduct`](33-weylRep_mulVec_cartanProduct.md#frag-12d45b71)
-- [`weylNormSq_cartanProduct`](34-weylNormSq_cartanProduct.md#frag-15fc4913)
-- [`norm_schur_inv_cols_le_weylGauge`](../../../New/OneLift/ComparisonOperator/GluedForms.lean/13-norm_schur_inv_cols_le_weylGauge.md#frag-1d198d9d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-2552c71f) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`hasColumnsBelow_of_eq_zero`](../../../New/OneLift/ComparisonOperator/GluingMaps.lean/07-hasColumnsBelow_of_eq_zero.md#frag-7e4566a3) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`DividedSplitting`](../../../New/OneLift/ComparisonOperator/GluedLattices.lean/08-DividedSplitting.md#frag-85c0d5e6) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`HasColumnsBelow.fitsRanks`, `HasColumnsBelow.schurDetExp_eq_zero`](28-HasColumnsBelow.fitsRanks-and-1-more.md#frag-8d7d8d81)
 - [`HasColumnsBelow.schur_mul_schur`](30-cartanProduct_apply-and-1-more.md#frag-8e995fee)
 - [`map_cartanProduct`](31-map_cartanProduct.md#frag-b7ceebc1)
-- [`hasColumnsBelow_colsPlus`](../../../New/OneLift/ComparisonOperator/GluingMaps.lean/09-hasColumnsBelow_colsPlus.md#frag-d78a9ebc) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`mixedCartan_mulVec_cartanProduct`](32-mixedCartan_mulVec_cartanProduct.md#frag-dc937f70)
-- [`hasColumnsBelow_colsMinus`](../../../New/OneLift/ComparisonOperator/GluingMaps.lean/10-hasColumnsBelow_colsMinus.md#frag-e83a7e94) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`fockPoly_cartanProduct`](../../../New/OneLift/ComparisonOperator/GluedForms.lean/04-fockPoly_cartanProduct.md#frag-f65a0b9c) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`weylRep_mulVec_cartanProduct`](33-weylRep_mulVec_cartanProduct.md#frag-12d45b71)
+- [`weylNormSq_cartanProduct`](34-weylNormSq_cartanProduct.md#frag-15fc4913)
 - [`letterPoly_schur_inclMatrix_mulVec`](../../../New/OneLift/ComparisonOperator/GluedForms.lean/03-letterPoly_schur_inclMatrix_mulVec.md#frag-fa22f52e) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`fockPoly_cartanProduct`](../../../New/OneLift/ComparisonOperator/GluedForms.lean/04-fockPoly_cartanProduct.md#frag-f65a0b9c) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`norm_schur_inv_cols_le_weylGauge`](../../../New/OneLift/ComparisonOperator/GluedForms.lean/13-norm_schur_inv_cols_le_weylGauge.md#frag-1d198d9d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`DividedSplitting`](../../../New/OneLift/ComparisonOperator/GluedLattices.lean/08-DividedSplitting.md#frag-85c0d5e6) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`hasColumnsBelow_of_eq_zero`](../../../New/OneLift/ComparisonOperator/GluingMaps.lean/07-hasColumnsBelow_of_eq_zero.md#frag-7e4566a3) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`hasColumnsBelow_colsPlus`](../../../New/OneLift/ComparisonOperator/GluingMaps.lean/09-hasColumnsBelow_colsPlus.md#frag-d78a9ebc) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`hasColumnsBelow_colsMinus`](../../../New/OneLift/ComparisonOperator/GluingMaps.lean/10-hasColumnsBelow_colsMinus.md#frag-e83a7e94) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-2552c71f) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-b3969ba9"></a>
 ## 1 · `HasColumnsBelow` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=02c88756e596 noted=02c88756e596 -->

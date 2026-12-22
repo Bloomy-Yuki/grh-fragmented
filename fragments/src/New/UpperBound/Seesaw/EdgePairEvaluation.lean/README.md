@@ -69,7 +69,7 @@
 | 57 | [Short definitions: `residueMatrixCount`, `translatedPointDatumY`](57-residueMatrixCount-and-1-more.md) | definitions | 1263–1272 | — | — | ⬜ | *not described yet* |
 | 58 | [`evaluatedDatum`](58-evaluatedDatum.md) | def | 1275–1283 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TwoEdges.lean](../../../../Lib/Weil/DualPair/TwoEdges.lean/README.md) · [AdaptedSplitting.lean](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/README.md) · [ConstantTerm.lean](../../../../Lib/Weil/Periods/ConstantTerm.lean/README.md) · [Rows.lean](../../Objects/Rows.lean/README.md)
+**Uses files:** [`src/Lib/Weil/DualPair/TwoEdges.lean`](../../../../Lib/Weil/DualPair/TwoEdges.lean/README.md) · [`src/Lib/Weil/MixedModel/AdaptedSplitting.lean`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/README.md) · [`src/Lib/Weil/Periods/ConstantTerm.lean`](../../../../Lib/Weil/Periods/ConstantTerm.lean/README.md) · [`src/New/UpperBound/Objects/Rows.lean`](../../Objects/Rows.lean/README.md)
 
-**Used by files:** [FillingAdmissible.lean](../../../Spanning/Unfolding/FillingAdmissible.lean/README.md) · [PoincareMap.lean](../../Objects/PoincareMap.lean/README.md) · [Frequency.lean](../Frequency.lean/README.md) · [LevelIdeles.lean](../LevelIdeles.lean/README.md) · [NeighbourLattice.lean](../NeighbourLattice.lean/README.md)
+**Used by files:** [`src/New/Spanning/Unfolding/FillingAdmissible.lean`](../../../Spanning/Unfolding/FillingAdmissible.lean/README.md) · [`src/New/UpperBound/Objects/PoincareMap.lean`](../../Objects/PoincareMap.lean/README.md) · [`src/New/UpperBound/Seesaw/Frequency.lean`](../Frequency.lean/README.md) · [`src/New/UpperBound/Seesaw/LevelIdeles.lean`](../LevelIdeles.lean/README.md) · [`src/New/UpperBound/Seesaw/NeighbourLattice.lean`](../NeighbourLattice.lean/README.md)
 <!-- /frag:index -->

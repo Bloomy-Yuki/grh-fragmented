@@ -39,15 +39,15 @@ content_hash: 201e70dd41df
 - [`CMType`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`PadicIso`](../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`](../../Adelic/AutomorphicForms/PAdicGauge.lean/README.md)
+- [`src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean`](../Pseudocharacter/Pseudorepresentations.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-1b5d3d15"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=836131e064e9 noted=836131e064e9 -->
@@ -59,10 +59,7 @@ import Lib.GaloisRep.Pseudocharacter.Pseudorepresentations
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-8e0b5957"></a>

@@ -38,8 +38,8 @@ content_hash: c533668045e5
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`snocRel.exists_detTensor_boundary_eq`](34-snocRel.exists_detTensor_boundary_eq.md#frag-15727459)
 - [`detCocycle`](11-detCocycle.md#frag-c8a37e1a)
+- [`snocRel.exists_detTensor_boundary_eq`](34-snocRel.exists_detTensor_boundary_eq.md#frag-15727459)
 <!-- /frag:links -->
 
 <a id="frag-f3803797"></a>

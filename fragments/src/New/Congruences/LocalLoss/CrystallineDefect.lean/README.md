@@ -31,7 +31,7 @@
 | 19 | [`New.Selmer.normLength_dualDefect_le_of_isSummandClass`](19-New.Selmer.normLength_dualDefect_le_of_isSummandClass.md) | lemma | 546–652 | — | — | ⬜ | *not described yet* |
 | 20 | [`New.Selmer.summand_defect_le_at_place`](20-New.Selmer.summand_defect_le_at_place.md) | lemma | 655–702 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CrystallineCocycles.lean](../CrystallineCocycles.lean/README.md) · [Magnitudes.lean](../../../Reduction/Data/Magnitudes.lean/README.md)
+**Uses files:** [`src/New/Congruences/LocalLoss/CrystallineCocycles.lean`](../CrystallineCocycles.lean/README.md) · [`src/New/Reduction/Data/Magnitudes.lean`](../../../Reduction/Data/Magnitudes.lean/README.md)
 
-**Used by files:** [TraceRelations.lean](../../FirstOrder/TraceRelations.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/TraceRelations.lean`](../../FirstOrder/TraceRelations.lean/README.md)
 <!-- /frag:index -->

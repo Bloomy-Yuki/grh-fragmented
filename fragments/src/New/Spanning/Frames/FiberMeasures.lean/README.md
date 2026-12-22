@@ -30,7 +30,7 @@
 | 18 | [`HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChart`](18-HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChar.md) | lemma | 413–492 | — | — | ⬜ | *not described yet* |
 | 19 | [`HyperbolicBasis.integral_floorQuadricMeasure_top`](19-HyperbolicBasis.integral_floorQuadricMeasure_top.md) | theorem | 495–557 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [StandardLevel.lean](../StandardLevel.lean/README.md)
+**Uses files:** [`src/New/Spanning/Frames/StandardLevel.lean`](../StandardLevel.lean/README.md)
 
-**Used by files:** [TopFloor.lean](../TopFloor.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/TopFloor.lean`](../TopFloor.lean/README.md)
 <!-- /frag:index -->

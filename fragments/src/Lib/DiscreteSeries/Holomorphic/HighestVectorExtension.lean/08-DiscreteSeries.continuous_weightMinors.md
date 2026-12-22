@@ -47,7 +47,7 @@ content_hash: 26dc5601bd98
 ## 1 · `DiscreteSeries.continuous_weightMinors` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=14ea8b7985db noted=14ea8b7985db -->

@@ -44,8 +44,8 @@ content_hash: 912ff54f2f7c
 
 **Used by:**
 - [`heckeSplit_star`](09-heckeSplit_star.md#frag-2ad41c4f)
-- [`heckeSplit_comm`](15-heckeSplit_comm.md#frag-afdcf7fd)
 - [`heckeSplit_comm_of_atPlace_mem`](11-heckeSplit_comm_of_atPlace_mem.md#frag-c06d6b67)
+- [`heckeSplit_comm`](15-heckeSplit_comm.md#frag-afdcf7fd)
 - [`heckeSplit_mem_of_heckePolyOp`](23-heckeSplit_mem_of_heckePolyOp.md#frag-e25cb21e)
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: 912ff54f2f7c
 ## 1 · `heckeSplit_eq_heckeFun` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0c145a4b7062 noted=0c145a4b7062 -->

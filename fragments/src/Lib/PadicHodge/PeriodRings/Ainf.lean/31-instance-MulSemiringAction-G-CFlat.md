@@ -45,7 +45,7 @@ content_hash: 5131ca9debb1
 ## 1 · `instance : MulSemiringAction G CFlat` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1c810daa8419 noted=1c810daa8419 -->

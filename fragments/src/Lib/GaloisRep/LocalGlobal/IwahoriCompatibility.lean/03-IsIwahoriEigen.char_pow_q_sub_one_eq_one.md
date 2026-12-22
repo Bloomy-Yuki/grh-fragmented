@@ -48,9 +48,9 @@ content_hash: 8c3e591f2e41
 - [`IsIwahoriEigen.apply_eq_one_of_principal_unit`](02-IsIwahoriEigen.apply_eq_one_of_principal_unit.md#frag-3e17bd98)
 
 **Used by:**
-- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-145e1124)
-- [`IsIwahoriEigen.finiteIndex_comap_zpowers`](07-IsIwahoriEigen.finiteIndex_comap_zpowers.md#frag-76288fbf)
 - [`IsIwahoriEigen.antitone_norm`](06-IsIwahoriEigen.antitone_norm.md#frag-cbe5ab1e)
+- [`IsIwahoriEigen.finiteIndex_comap_zpowers`](07-IsIwahoriEigen.finiteIndex_comap_zpowers.md#frag-76288fbf)
+- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-145e1124)
 <!-- /frag:links -->
 
 <a id="frag-99e8cb15"></a>

@@ -38,17 +38,17 @@ content_hash: 70740ecb3a07
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`HasGramDensity.lintegral_conjTranspose_mulVec`](../TotalMass.lean/09-HasGramDensity.lintegral_conjTranspose_mulVec.md#frag-4dc4cf99) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
+- [`lintegral_eq_det_mul_comp_mul_mul`](15-lintegral_eq_det_mul_comp_mul_mul.md#frag-fa2584ab)
 - [`lintegral_eq_det_mul_comp_congruence`](18-lintegral_eq_det_mul_comp_congruence.md#frag-6cccb028)
 - [`lintegral_eq_comp_skewAddHerm`](25-lintegral_eq_comp_skewAddHerm.md#frag-b42785cf)
-- [`lintegral_eq_det_mul_comp_mul_mul`](15-lintegral_eq_det_mul_comp_mul_mul.md#frag-fa2584ab)
+- [`HasGramDensity.lintegral_conjTranspose_mulVec`](../TotalMass.lean/09-HasGramDensity.lintegral_conjTranspose_mulVec.md#frag-4dc4cf99) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
 <!-- /frag:links -->
 
 <a id="frag-adf92b2c"></a>
 ## 1 · `lintegral_eq_abs_det_mul_comp` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=34fca613feee noted=34fca613feee -->

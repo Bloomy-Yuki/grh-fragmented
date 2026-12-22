@@ -52,7 +52,7 @@ content_hash: 79932cb54253
 ## 1 · `unitarySignFrameY` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1a2849bc9e84 noted=1a2849bc9e84 -->

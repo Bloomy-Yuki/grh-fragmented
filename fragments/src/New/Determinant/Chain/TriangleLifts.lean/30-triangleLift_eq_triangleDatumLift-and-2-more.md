@@ -47,8 +47,8 @@ content_hash: 3f50c07335a1
 - [`Exchange.modTransposedLift_eq_sum`](05-Exchange.modTransposedLift_eq_sum.md#frag-bbd846b9)
 
 **Used by:**
-- [`exists_triangleLift_triangleReversedLift_comm`](../ChainNorms.lean/11-exists_triangleLift_triangleReversedLift_comm.md#frag-16ac2058) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`exists_triangleLift_triangleTransposedLift_comm`](../ChainNorms.lean/08-exists_triangleLift_triangleTransposedLift_comm.md#frag-24db30af) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_triangleLift_triangleReversedLift_comm`](../ChainNorms.lean/11-exists_triangleLift_triangleReversedLift_comm.md#frag-16ac2058) · `src/New/Determinant/Chain/ChainNorms.lean`
 <!-- /frag:links -->
 
 <a id="frag-9828b83d"></a>

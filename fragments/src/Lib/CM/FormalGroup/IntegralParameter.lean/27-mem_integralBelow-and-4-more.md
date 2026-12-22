@@ -46,9 +46,9 @@ content_hash: 4d79d11e30d4
 - [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 
 **Used by:**
+- [`rescale_mem_range_seriesToCp`](../FormalParameter.lean/10-rescale_mem_range_seriesToCp.md#frag-a5c60edc) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`norm_coeff_le_one_of_lt`](../FormalParameter.lean/11-norm_coeff_le_one_of_lt.md#frag-516e998d) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`mem_range_seriesToCp_of_rescale_eq`](28-mem_range_seriesToCp_of_rescale_eq.md#frag-8475cbc0)
-- [`rescale_mem_range_seriesToCp`](../FormalParameter.lean/10-rescale_mem_range_seriesToCp.md#frag-a5c60edc) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 <!-- /frag:links -->
 
 <a id="frag-3c955898"></a>

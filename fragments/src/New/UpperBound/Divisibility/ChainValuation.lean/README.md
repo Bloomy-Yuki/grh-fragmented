@@ -25,7 +25,7 @@
 | 13 | [`weylNormSq_restrictToY_le`](13-weylNormSq_restrictToY_le.md) | lemma | 376–419 | — | — | ⬜ | *not described yet* |
 | 14 | [`weylGauge_le_one_iff_mem_span`](14-weylGauge_le_one_iff_mem_span.md) | lemma | 422–480 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MarkedPrimes.lean](../MarkedPrimes.lean/README.md) · [ThetaLiftGauge.lean](../../Kernels/ThetaLiftGauge.lean/README.md)
+**Uses files:** [`src/New/UpperBound/Divisibility/MarkedPrimes.lean`](../MarkedPrimes.lean/README.md) · [`src/New/UpperBound/Kernels/ThetaLiftGauge.lean`](../../Kernels/ThetaLiftGauge.lean/README.md)
 
-**Used by files:** [AlgebraicPartIntegrality.lean](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/README.md) · [ChainDatumExpansion.lean](../ChainDatumExpansion.lean/README.md) · [ValuationAtNonSplitPrimes.lean](../ValuationAtNonSplitPrimes.lean/README.md) · [SeesawIdentity.lean](../../Seesaw/SeesawIdentity.lean/README.md)
+**Used by files:** [`src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/README.md) · [`src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`](../ChainDatumExpansion.lean/README.md) · [`src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`](../ValuationAtNonSplitPrimes.lean/README.md) · [`src/New/UpperBound/Seesaw/SeesawIdentity.lean`](../../Seesaw/SeesawIdentity.lean/README.md)
 <!-- /frag:index -->

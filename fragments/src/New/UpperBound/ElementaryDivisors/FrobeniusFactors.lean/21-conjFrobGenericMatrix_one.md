@@ -41,15 +41,15 @@ content_hash: 4148b8ca4516
 - [`frobGenericMatrix`, `letterConj`](02-frobGenericMatrix-and-9-more.md#frag-b91b3e2c)
 
 **Used by:**
-- [`contractOtherCopies_one_mem_restrictTotalDegree`](../AveragingMap.lean/18-contractOtherCopies_one_mem_restrictTotalDegree.md#frag-76d30336) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
 - [`map_contractOtherCopies_one`](../AveragingMap.lean/16-map_contractOtherCopies_one.md#frag-7d0c902e) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`contractOtherCopies_one_mem_restrictTotalDegree`](../AveragingMap.lean/18-contractOtherCopies_one_mem_restrictTotalDegree.md#frag-76d30336) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-2e63933c"></a>
 ## 1 · `conjFrobGenericMatrix_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=59753fc0c496 noted=59753fc0c496 -->

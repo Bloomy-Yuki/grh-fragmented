@@ -55,11 +55,11 @@ content_hash: 807f0aab8188
 - [`k_add_t_add_one_le_halfGap`](../../../Reduction/Data/Magnitudes.lean/34-k_add_t_add_one_le_halfGap.md#frag-89b74f03) · `src/New/Reduction/Data/Magnitudes.lean`
 
 **Used by:**
-- [`liftDiagram_le`](18-liftDiagram_le.md#frag-b376f351)
 - [`liftDiagram_eq_sum_columnCount`](17-liftDiagram_eq_sum_columnCount.md#frag-e8151694)
-- [`diagramWeight_le_rowMainLength_add_rowSlack`](../../Size/Estimates.lean/11-diagramWeight_le_rowMainLength_add_rowSlack.md#frag-19e14bbc) · `src/New/UpperBound/Size/Estimates.lean`
-- [`rowMainLength_add_rowSlack_le`](../../Size/ArchimedeanSize.lean/07-rowMainLength_add_rowSlack_le.md#frag-8bd36f0d) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`liftDiagram_le`](18-liftDiagram_le.md#frag-b376f351)
 - [`cast_sum_columnCount_Ioo_k`, `columnCount_eq_zero_of_mem_Ioo`](15-columnCount_eq_zero_of_lt_k-and-3-more.md#frag-e1b18cd0)
+- [`rowMainLength_add_rowSlack_le`](../../Size/ArchimedeanSize.lean/07-rowMainLength_add_rowSlack_le.md#frag-8bd36f0d) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`diagramWeight_le_rowMainLength_add_rowSlack`](../../Size/Estimates.lean/11-diagramWeight_le_rowMainLength_add_rowSlack.md#frag-19e14bbc) · `src/New/UpperBound/Size/Estimates.lean`
 - [`cast_columnCount_n_succ`](14-cast_columnCount_n_succ.md#frag-3198907a)
 - [`keptColumns_le_columnCount`](27-twiceBlockEntry_n_sub_one-and-4-more.md#frag-4327c566)
 - [`columnCount_sub_keptColumns_le_halfGap`](31-keptColumns_le_halfGap-and-2-more.md#frag-5b2cb036)

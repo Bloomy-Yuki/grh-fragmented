@@ -49,8 +49,8 @@ content_hash: acf29cac3a4e
 - [`relLength`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-dc015919) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 
 **Used by:**
-- [`New.Selmer.normLength_dualDefect_le_defectBound_of_isTameType`](../CrystallineDefect.lean/18-New.Selmer.normLength_dualDefect_le_defectBound_of_isTameTyp.md#frag-29b85029) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 - [`New.Selmer.normLength_dualDefect_le_of_crystallineSizes`](19-New.Selmer.normLength_dualDefect_le_of_crystallineSizes.md#frag-d16e9b1b)
+- [`New.Selmer.normLength_dualDefect_le_defectBound_of_isTameType`](../CrystallineDefect.lean/18-New.Selmer.normLength_dualDefect_le_defectBound_of_isTameTyp.md#frag-29b85029) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 <!-- /frag:links -->
 
 <a id="frag-37c1cfaa"></a>

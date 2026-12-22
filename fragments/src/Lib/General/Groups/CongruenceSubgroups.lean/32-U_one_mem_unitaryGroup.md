@@ -40,13 +40,13 @@ content_hash: ed2954a2f2d9
 - [`mem_U`](20-mem_U.md#frag-a5e5dfa5)
 
 **Used by:**
-- [`one_le_pow_mul_kTypeNormSq`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/02-one_le_pow_mul_kTypeNormSq.md#frag-0d774fe7) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
-- [`instance : CompactSpace (U (1 : Matrix n n ℂ))`](33-instance-CompactSpace-U-1-Matrix-n-n-C.md#frag-38e12683)
-- [`maxCompactU_conjTranspose_mul_self`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/08-maxCompactU_conjTranspose_mul_self.md#frag-a7376a4b) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
-- [`norm_noncompactPart_mul_of_mem_blockDiagAlg`](../../../../New/Appendix/DiscreteSeries/Localization.lean/26-norm_noncompactPart_mul_of_mem_blockDiagAlg.md#frag-b0370069) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`New.exists_expU_eq_maxCompactU`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/02-New.exists_expU_eq_maxCompactU.md#frag-d72e51dc) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 - [`maxCompactU.coe_inv`](../../../DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-b5724f1d) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`New.U.mul_star_eq_one_of_isRoot_charpoly`](../../../GaloisRep/BaseChange/GlobalRoot.lean/15-New.U.mul_star_eq_one_of_isRoot_charpoly.md#frag-b69971ec) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
-- [`New.exists_expU_eq_maxCompactU`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/02-New.exists_expU_eq_maxCompactU.md#frag-d72e51dc) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`instance : CompactSpace (U (1 : Matrix n n ℂ))`](33-instance-CompactSpace-U-1-Matrix-n-n-C.md#frag-38e12683)
+- [`one_le_pow_mul_kTypeNormSq`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/02-one_le_pow_mul_kTypeNormSq.md#frag-0d774fe7) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`maxCompactU_conjTranspose_mul_self`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/08-maxCompactU_conjTranspose_mul_self.md#frag-a7376a4b) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`norm_noncompactPart_mul_of_mem_blockDiagAlg`](../../../../New/Appendix/DiscreteSeries/Localization.lean/26-norm_noncompactPart_mul_of_mem_blockDiagAlg.md#frag-b0370069) · `src/New/Appendix/DiscreteSeries/Localization.lean`
 - [`IsSteep.exists_stationary_point`](../../../../New/Spanning/Bessel/LargeFunction.lean/17-IsSteep.exists_stationary_point.md#frag-e60e78a0) · `src/New/Spanning/Bessel/LargeFunction.lean`
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: ed2954a2f2d9
 ## 1 · `U_one_mem_unitaryGroup` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=78cc37d6d8bf noted=78cc37d6d8bf -->

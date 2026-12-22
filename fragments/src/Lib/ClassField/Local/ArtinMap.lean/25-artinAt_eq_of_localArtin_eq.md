@@ -53,14 +53,14 @@ content_hash: 4ad22361192a
 - [`isNormCompatible`](18-isNormCompatible.md#frag-29320d7e)
 
 **Used by:**
-- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-145e1124) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`avatar_localArtin`](../../../PadicHodge/Characters.lean/05-avatar_localArtin.md#frag-29afb8c8) · `src/Lib/PadicHodge/Characters.lean`
 - [`range_abelianLift_comp_artinAt`](../../Global/ArtinMap.lean/05-range_abelianLift_comp_artinAt.md#frag-5dc1fb16) · `src/Lib/ClassField/Global/ArtinMap.lean`
-- [`New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/08-New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots.md#frag-98a5cc60) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
-- [`IsFromU1.eq_one_of_mem_decompGroup`](../../Global/CMSplittingCharacters.lean/39-IsFromU1.eq_one_of_mem_decompGroup.md#frag-aa600829) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
-- [`abelianLift_artinAt`](26-abelianLift_artinAt.md#frag-b91f9391)
 - [`artinAt_units_trivial_iff_inertiaGroup_le`](../../Global/ArtinMap.lean/07-artinAt_units_trivial_iff_inertiaGroup_le.md#frag-c864e6f4) · `src/Lib/ClassField/Global/ArtinMap.lean`
 - [`abelianLift_artinAt_of_inertiaGroup_le_ker`](../../Global/ArtinMap.lean/08-abelianLift_artinAt_of_inertiaGroup_le_ker.md#frag-ec8e367f) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`IsFromU1.eq_one_of_mem_decompGroup`](../../Global/CMSplittingCharacters.lean/39-IsFromU1.eq_one_of_mem_decompGroup.md#frag-aa600829) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`abelianLift_artinAt`](26-abelianLift_artinAt.md#frag-b91f9391)
+- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-145e1124) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`avatar_localArtin`](../../../PadicHodge/Characters.lean/05-avatar_localArtin.md#frag-29afb8c8) · `src/Lib/PadicHodge/Characters.lean`
+- [`New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/08-New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots.md#frag-98a5cc60) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-69d29937"></a>

@@ -40,20 +40,20 @@ content_hash: 89ba122f5196
 - [`rank`, `lowering`, `entries`, `sign`](03-block-and-6-more.md#frag-f331cfa5)
 
 **Used by:**
+- [`IsParam.add_lowering_mem`, `IsParam.neg_signs`](13-IsParam.add_lowering_mem-and-1-more.md#frag-a5be741b)
 - [`IsParam.exists_not_countsFor_iff_of_sign_ne`](14-IsParam.exists_not_countsFor_iff_of_sign_ne.md#frag-4f380ce8)
+- [`IsParam.hasGap`](15-IsParam.hasGap.md#frag-a5f33c57)
 - [`IsParam.card_le_card_insert`](17-IsParam.card_le_card_insert.md#frag-613129c3)
 - [`IsParam.image_eq_union_and_sign_ne_iff`](18-IsParam.image_eq_union_and_sign_ne_iff.md#frag-95e745d4)
-- [`IsParam.isBlockRule_neg_insert_of_up`](20-IsParam.isBlockRule_neg_insert_of_up.md#frag-9dad74c3)
-- [`IsParam.add_lowering_mem`, `IsParam.neg_signs`](13-IsParam.add_lowering_mem-and-1-more.md#frag-a5be741b)
-- [`IsParam.hasGap`](15-IsParam.hasGap.md#frag-a5f33c57)
 - [`IsParam.isBlockRule_insert_of_down`](19-IsParam.isBlockRule_insert_of_down.md#frag-e36ff0eb)
+- [`IsParam.isBlockRule_neg_insert_of_up`](20-IsParam.isBlockRule_neg_insert_of_up.md#frag-9dad74c3)
 <!-- /frag:links -->
 
 <a id="frag-cf21d840"></a>
 ## 1 · `IsParam` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d85795192b12 noted=d85795192b12 -->

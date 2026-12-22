@@ -44,9 +44,9 @@ content_hash: 5993449b02b7
 
 **Used by:**
 - [`weylGauge_denomBound_smul_pointKernel_le_one`](../../../../New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean/07-weylGauge_denomBound_smul_pointKernel_le_one.md#frag-4ef20dd9) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
-- [`isTestForm_trivialLiftClassSum_pointForm`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`conjWeylRep_eq_one`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/11-conjWeylRep_eq_one.md#frag-cdc9ae51) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`CriticalPair.trivialLiftClassSum_mem`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/07-CriticalPair.trivialLiftClassSum_mem.md#frag-f4a36dd2) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`isTestForm_trivialLiftClassSum_pointForm`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-ee789bb8"></a>

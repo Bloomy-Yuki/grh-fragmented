@@ -46,7 +46,7 @@ content_hash: 0e36edb93ca9
 ## 1 · `finite_preimage_of_discreteTopology_range` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3220cd5300f7 noted=3220cd5300f7 -->

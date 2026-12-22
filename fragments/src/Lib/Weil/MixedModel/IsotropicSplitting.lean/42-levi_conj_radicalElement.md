@@ -47,16 +47,16 @@ content_hash: 77c72d7e45d3
 - [`form_mul_inv_eq`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-79991397) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
+- [`lintegral_radicalHaar_conj_lineLevi`](../../../SiegelWeil/Tower/ConstantTerm.lean/20-lintegral_radicalHaar_conj_lineLevi.md#frag-8f56eb90) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`exists_levi_mul_radicalElement_eq`](43-exists_levi_mul_radicalElement_eq.md#frag-4760b8fa)
 - [`New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/15-New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal.md#frag-5e4e3258) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`lintegral_radicalHaar_conj_lineLevi`](../../../SiegelWeil/Tower/ConstantTerm.lean/20-lintegral_radicalHaar_conj_lineLevi.md#frag-8f56eb90) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-7a9f16ef"></a>
 ## 1 · `levi_conj_radicalElement` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a989b65f00b0 noted=a989b65f00b0 -->

@@ -48,7 +48,7 @@ content_hash: 1242b5b0fb01
 ## 1 · `sum_trace_coordProj_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=432c6a380258 noted=432c6a380258 -->

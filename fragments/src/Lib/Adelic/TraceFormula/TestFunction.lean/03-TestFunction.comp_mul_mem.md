@@ -47,7 +47,7 @@ content_hash: 2af0ba8bb797
 ## 1 · `TestFunction.comp_mul_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=622a216e38c9 noted=622a216e38c9 -->

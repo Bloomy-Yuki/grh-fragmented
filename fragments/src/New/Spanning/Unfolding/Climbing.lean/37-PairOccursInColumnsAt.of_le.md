@@ -39,15 +39,15 @@ content_hash: 9238378fdbd7
 - [`PairOccursInColumnsAt`](33-PairOccursInColumnsAt-and-1-more.md#frag-413d56a0)
 
 **Used by:**
-- [`exists_pairOccursInColumnsAt_top_of_meetsAt`](52-exists_pairOccursInColumnsAt_top_of_meetsAt.md#frag-115524b5)
 - [`CharsAgree.pairOccursAt_mono`](41-CharsAgree.pairOccursAt_mono.md#frag-94a037a3)
+- [`exists_pairOccursInColumnsAt_top_of_meetsAt`](52-exists_pairOccursInColumnsAt_top_of_meetsAt.md#frag-115524b5)
 <!-- /frag:links -->
 
 <a id="frag-07db398b"></a>
 ## 1 · `PairOccursInColumnsAt.of_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4281cd90af2b noted=4281cd90af2b -->

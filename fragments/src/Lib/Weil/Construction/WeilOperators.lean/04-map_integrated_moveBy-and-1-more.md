@@ -46,11 +46,11 @@ content_hash: 5ef1785cfef7
 - [`modelInner_heisenbergOp_vacElem`](../HeisenbergModel.lean/26-modelInner_heisenbergOp_vacElem.md#frag-6814432f) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
-- [`modelInner_weilOp`](10-modelInner_weilOp.md#frag-489e6904)
 - [`weilOp_inv_mul_weilOp_mul_weilOp`](06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-622e0045)
-- [`integrated_moveBy_vacElem_eq_smul`](05-integrated_moveBy_vacElem_eq_smul.md#frag-27b78588)
+- [`modelInner_weilOp`](10-modelInner_weilOp.md#frag-489e6904)
 - [`dataInner_vacElem_vacElem`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-584f420e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`dataInner_vacElem_omega_vacElem`](../AdelicRepresentation.lean/18-dataInner_vacElem_omega_vacElem.md#frag-b4c16f73) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`integrated_moveBy_vacElem_eq_smul`](05-integrated_moveBy_vacElem_eq_smul.md#frag-27b78588)
 - [`conj_delta_mul_weilRep_vacElem`](16-conj_delta_mul_weilRep_vacElem.md#frag-d369d9a8)
 <!-- /frag:links -->
 

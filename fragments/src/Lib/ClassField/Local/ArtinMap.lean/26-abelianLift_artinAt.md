@@ -46,15 +46,15 @@ content_hash: 4585ec070442
 - [`artinAt_eq_of_localArtin_eq`](25-artinAt_eq_of_localArtin_eq.md#frag-69d29937)
 
 **Used by:**
-- [`abelianLift_artinAt_principal`](27-abelianLift_artinAt_principal.md#frag-31792331)
 - [`range_abelianLift_comp_artinAt`](../../Global/ArtinMap.lean/05-range_abelianLift_comp_artinAt.md#frag-5dc1fb16) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`abelianLift_artinAt_principal`](27-abelianLift_artinAt_principal.md#frag-31792331)
 <!-- /frag:links -->
 
 <a id="frag-b91f9391"></a>
 ## 1 · `abelianLift_artinAt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5acf30e5c801 noted=5acf30e5c801 -->

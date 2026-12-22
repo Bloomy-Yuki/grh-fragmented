@@ -51,8 +51,8 @@ content_hash: f4018fe5a30b
 - [`isIntMatrix_scaleAt_mul_iff`](18-isIntMatrix_scaleAt_mul_iff.md#frag-c1bb5204)
 
 **Used by:**
-- [`Grading.inclXFin_mem_stdLevel`](../../../UpperBound/Seesaw/GluedLevel.lean/03-Grading.inclXFin_mem_stdLevel.md#frag-af892651) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
 - [`mem_congruenceGL_iff_isIntMatrix_scaleAt`](25-mem_congruenceGL_iff_isIntMatrix_scaleAt.md#frag-c450d930)
+- [`Grading.inclXFin_mem_stdLevel`](../../../UpperBound/Seesaw/GluedLevel.lean/03-Grading.inclXFin_mem_stdLevel.md#frag-af892651) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-67508add"></a>

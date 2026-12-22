@@ -43,7 +43,7 @@
 | 31 | [`lintegral_flatChart_le`](31-lintegral_flatChart_le.md) | lemma | 659–673 | — | — | ⬜ | *not described yet* |
 | 32 | [`isDisintegration_quadricMeasure`](32-isDisintegration_quadricMeasure.md) | lemma | 676–714 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [WittTheorem.lean](../../../Adelic/Witt/WittTheorem.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Witt/WittTheorem.lean`](../../../Adelic/Witt/WittTheorem.lean/README.md)
 
-**Used by files:** [FloorMeasures.lean](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/README.md) · [QuadricBlocks.lean](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/README.md) · [`src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/README.md)
 <!-- /frag:index -->

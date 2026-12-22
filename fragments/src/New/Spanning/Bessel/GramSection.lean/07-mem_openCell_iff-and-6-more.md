@@ -54,18 +54,18 @@ content_hash: d133ca8b1498
 
 **Used by:**
 - [`exists_eq_mul_gramSection_mul`](31-exists_eq_mul_gramSection_mul.md#frag-0da5675f)
+- [`isBoundedInCell_of_inv_le_gramDiscReal`](../OpenCellBound.lean/03-isBoundedInCell_of_inv_le_gramDiscReal.md#frag-56bda308) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`New.norm_le_of_besselLength_gramSection_mul_le`](../OpenCellBound.lean/07-New.norm_le_of_besselLength_gramSection_mul_le.md#frag-3f8dc5ed) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 - [`New.gramDiscReal_le_pow`](../OpenCellBound.lean/09-New.gramDiscReal_le_pow.md#frag-2cad5b70) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 - [`New.BesselSystem.exists_isOpenCellBound`](../OpenCellBound.lean/23-New.BesselSystem.exists_isOpenCellBound.md#frag-34673573) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`New.norm_le_of_besselLength_gramSection_mul_le`](../OpenCellBound.lean/07-New.norm_le_of_besselLength_gramSection_mul_le.md#frag-3f8dc5ed) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`isBoundedInCell_of_inv_le_gramDiscReal`](../OpenCellBound.lean/03-isBoundedInCell_of_inv_le_gramDiscReal.md#frag-56bda308) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`measurable_gramSection`](28-measurable_gramSection.md#frag-e380e253)
 - [`gramSection_eventuallyEq`](29-coe_gramSection-and-3-more.md#frag-50b41949)
 - [`leGramFibre_gramSectionMeasure`](../MeanValue.lean/24-leGramFibre_gramSectionMeasure.md#frag-da1ecb17) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`measurable_gramSection`](28-measurable_gramSection.md#frag-e380e253)
 - [`norm_inv_sqrt_one_sub_invCorner_mul_le`](12-norm_inv_sqrt_one_sub_invCorner_mul_le.md#frag-312005c9)
-- [`enorm_det_pow_mul_sphereMass`](../MeanValue.lean/22-enorm_det_pow_mul_sphereMass.md#frag-687a6cb8) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`IsBoundedInCell.inv_sq_le_oneSubNormSqInvCorner`](18-IsBoundedInCell.inv_sq_le_oneSubNormSqInvCorner.md#frag-89e9f4f0)
-- [`sectionMatrix_isometry`](26-sectionMatrix_isometry.md#frag-a49b9034)
 - [`IsBoundedInCell.gramDiscReal_div_two_le`](21-IsBoundedInCell.gramDiscReal_div_two_le.md#frag-f6325ba0)
+- [`sectionMatrix_isometry`](26-sectionMatrix_isometry.md#frag-a49b9034)
+- [`enorm_det_pow_mul_sphereMass`](../MeanValue.lean/22-enorm_det_pow_mul_sphereMass.md#frag-687a6cb8) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`dualFrameOfGram_mul_eq_gramSection_mul`](../MeanValue.lean/18-dualFrameOfGram_mul_eq_gramSection_mul.md#frag-bef8ae99) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`differentiableAt_sectionMatrix_uncurry`](08-differentiableAt_sectionMatrix_uncurry.md#frag-0c0152c4)
 <!-- /frag:links -->

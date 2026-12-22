@@ -42,26 +42,26 @@ content_hash: 8376afceccdb
 - [`IsHermitianInvolution.det_ne_zero`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/15-IsHermitianInvolution.det_ne_zero.md#frag-420a7f85) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`norm_det_eq_mul_norm_last`](33-norm_det_eq_mul_norm_last.md#frag-1d603440)
-- [`conjTranspose_subframeCols_mul_J₁_mul_eq`](28-conjTranspose_subframeCols_mul_J1_mul_eq.md#frag-2ec2ee8d)
-- [`RealPlace.exists_majorant_volumeRatio_inv_pow`](43-RealPlace.exists_majorant_volumeRatio_inv_pow.md#frag-396890c7)
-- [`gram_differenceX₀`, `conjTranspose_frameCols_mul_J₁_mul_sub_eq_zero`](35-conjTranspose_frameCols_mul_J1_mul_sub_eq_zero-and-1-more.md#frag-3eed81c2)
-- [`norm_det_mul_le_volumeRatio`](36-norm_det_mul_le_volumeRatio.md#frag-417ee92c)
-- [`norm_det_le`](32-norm_det_le.md#frag-4a8713c3)
-- [`norm_last_sq_le`](42-norm_last_sq_le.md#frag-6b7dbd9b)
 - [`RealPlace.exists_isTriangularBasis`](27-RealPlace.exists_isTriangularBasis.md#frag-79087de3)
-- [`norm_dotProduct_J₁_mul_col_le_norm`](30-norm_dotProduct_J1_mul_col_le_norm.md#frag-90320781)
+- [`conjTranspose_subframeCols_mul_J₁_mul_eq`](28-conjTranspose_subframeCols_mul_J1_mul_eq.md#frag-2ec2ee8d)
 - [`isNegativeBasis`](29-isNegativeBasis.md#frag-a542ff28)
-- [`norm_last_le`](40-norm_last_le.md#frag-d1e82e8d)
+- [`norm_dotProduct_J₁_mul_col_le_norm`](30-norm_dotProduct_J1_mul_col_le_norm.md#frag-90320781)
 - [`apply_eq_frameVector_dotProduct`](31-apply_eq_frameVector_dotProduct.md#frag-e6bcc643)
+- [`norm_det_le`](32-norm_det_le.md#frag-4a8713c3)
+- [`norm_det_eq_mul_norm_last`](33-norm_det_eq_mul_norm_last.md#frag-1d603440)
+- [`conjTranspose_frameCols_mul_J₁_mul_sub_eq_zero`, `gram_differenceX₀`](35-conjTranspose_frameCols_mul_J1_mul_sub_eq_zero-and-1-more.md#frag-da405d15)
+- [`norm_det_mul_le_volumeRatio`](36-norm_det_mul_le_volumeRatio.md#frag-417ee92c)
+- [`norm_last_le`](40-norm_last_le.md#frag-d1e82e8d)
 - [`norm_last_sq_eq_one_add_dotProduct_differenceX₀`](41-norm_last_sq_eq_one_add_dotProduct_differenceX0.md#frag-e8e5114a)
+- [`norm_last_sq_le`](42-norm_last_sq_le.md#frag-6b7dbd9b)
+- [`RealPlace.exists_majorant_volumeRatio_inv_pow`](43-RealPlace.exists_majorant_volumeRatio_inv_pow.md#frag-396890c7)
 <!-- /frag:links -->
 
 <a id="frag-5e012748"></a>
 ## 1 · `RealPlace.IsTriangularBasis` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d9df62844c7e noted=d9df62844c7e -->

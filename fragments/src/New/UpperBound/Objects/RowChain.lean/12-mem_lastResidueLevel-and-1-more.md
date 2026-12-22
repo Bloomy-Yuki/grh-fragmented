@@ -45,8 +45,8 @@ content_hash: 5b8dcb1f41f1
 
 **Used by:**
 - [`mem_parabolic_of_mem_lastResidueLevel`](13-mem_parabolic_of_mem_lastResidueLevel.md#frag-869fd1fe)
-- [`lowerChain_mem_levelSpace`](21-lowerChain_mem_levelSpace.md#frag-68d267a3)
 - [`levelOf_lastResidueLevel_le_chosenLevel`](../../../Reduction/IntegralTargetForms.lean/02-levelOf_lastResidueLevel_le_chosenLevel-and-1-more.md#frag-a9eb458e) · `src/New/Reduction/IntegralTargetForms.lean`
+- [`lowerChain_mem_levelSpace`](21-lowerChain_mem_levelSpace.md#frag-68d267a3)
 <!-- /frag:links -->
 
 <a id="frag-7dd219dd"></a>

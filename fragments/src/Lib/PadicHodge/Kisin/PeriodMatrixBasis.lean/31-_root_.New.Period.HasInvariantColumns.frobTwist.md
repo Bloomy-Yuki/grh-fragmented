@@ -49,7 +49,7 @@ content_hash: ee58f191dfa1
 ## 1 · `_root_.New.Period.HasInvariantColumns.frobTwist` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7efe80ff76aa noted=7efe80ff76aa -->

@@ -53,7 +53,7 @@ content_hash: 9a80b01dba8d
 ## 1 · `IsExceptional.card_residueField` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=885413bd9c19 noted=885413bd9c19 -->

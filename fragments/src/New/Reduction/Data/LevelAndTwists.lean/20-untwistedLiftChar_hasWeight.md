@@ -52,9 +52,9 @@ for $u$ with integral finite part.
 - [`liftWeight_eq`](../Magnitudes.lean/05-cast_a-and-9-more.md#frag-7abb7ccf) · `src/New/Reduction/Data/Magnitudes.lean`
 
 **Used by:**
+- [`squarePair`](../../../Determinant/AuxiliaryForms/Turns.lean/23-squarePair.md#frag-611c0c83) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`exchangePair`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/04-exchangePair.md#frag-0a7d3e1b) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`hasWeight_liftChar`](21-liftChar-and-3-more.md#frag-5465bcc9)
-- [`squarePair`](../../../Determinant/AuxiliaryForms/Turns.lean/23-squarePair.md#frag-611c0c83) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 <!-- /frag:links -->
 
 <a id="frag-c331f1da"></a>

@@ -45,7 +45,7 @@ content_hash: 9bef84501198
 ## 1 · `IsImage.smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c5d3b57b9212 noted=c5d3b57b9212 -->

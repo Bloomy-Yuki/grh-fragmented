@@ -50,7 +50,7 @@ content_hash: 95270ab034ac
 ## 1 · `constantCoeff_negLogThetaPart` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=59cf6999690f noted=59cf6999690f -->

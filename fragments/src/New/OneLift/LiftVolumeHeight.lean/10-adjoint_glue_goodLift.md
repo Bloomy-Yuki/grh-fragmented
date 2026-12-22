@@ -55,7 +55,7 @@ content_hash: e1ee8b847e81
 ## 1 · `adjoint_glue_goodLift` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a52a17911352 noted=a52a17911352 -->

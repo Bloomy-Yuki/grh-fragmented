@@ -43,8 +43,8 @@ content_hash: 034b617cc5a5
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`New.Selmer.isConjSelfDual_of_attached`](../AttachedRepresentations.lean/14-New.Selmer.isConjSelfDual_of_attached.md#frag-1e09b066) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`eventually_exists_hasRootChain`](../../FirstOrder/HeckeStrings.lean/14-eventually_exists_hasRootChain.md#frag-2e171cf5) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
+- [`New.Selmer.isConjSelfDual_of_attached`](../AttachedRepresentations.lean/14-New.Selmer.isConjSelfDual_of_attached.md#frag-1e09b066) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`eventually_trace_frob_eq_of_hasLiftHeckePolynomial`](../RowsFromEigensystems.lean/12-eventually_trace_frob_eq_of_hasLiftHeckePolynomial.md#frag-89f184a7) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`avatar_conjGal_mul_frob`](10-avatar_conjGal_mul_frob.md#frag-a59375da)
 <!-- /frag:links -->

@@ -48,18 +48,18 @@ content_hash: 0a9c0b5fc433
 - [`isContPeriodic_radicalCentre`](03-isContPeriodic_radicalCentre.md#frag-9f1cb013)
 
 **Used by:**
-- [`exists_linear_centreCoeff`](../../Tower/LineGaussSums.lean/24-exists_linear_centreCoeff.md#frag-81370522) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`centreCoeff_lineShift_symm_mul_lineShift`](22-centreCoeff_lineShift_symm_mul_lineShift.md#frag-a9cacc95)
 - [`partialMean_radicalCentre_mul`](27-partialMean_radicalCentre_mul.md#frag-d634c47b)
-- [`centreCoeff_mul_radicalCentre`](../UnimodularCoefficients.lean/15-centreCoeff_mul_radicalCentre.md#frag-dd9574dc) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 - [`borderedCentreCoeff_radicalElement_mul`](40-borderedCentreCoeff_radicalElement_mul.md#frag-f4b23d02)
+- [`centreCoeff_mul_radicalCentre`](../UnimodularCoefficients.lean/15-centreCoeff_mul_radicalCentre.md#frag-dd9574dc) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`exists_linear_centreCoeff`](../../Tower/LineGaussSums.lean/24-exists_linear_centreCoeff.md#frag-81370522) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-bdf8fdf7"></a>
 ## 1 · `centreCoeff_radicalCentre_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=06cf560456fa noted=06cf560456fa -->

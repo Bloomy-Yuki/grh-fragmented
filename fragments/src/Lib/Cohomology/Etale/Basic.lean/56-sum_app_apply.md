@@ -38,18 +38,18 @@ content_hash: 3666bdaccdac
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`snocRel.exists_detTensor_boundary_eq`](../../Hodge/GrothendieckSymbol.lean/34-snocRel.exists_detTensor_boundary_eq.md#frag-15727459) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`shortExact_boundaryFromCoker`](../BijectiveComparisons.lean/08-shortExact_boundaryFromCoker.md#frag-18618143) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`relationLocus_sum_eq_zero`](../DenseSubfunctors.lean/14-relationLocus_sum_eq_zero-and-1-more.md#frag-248d3d3d) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`exists_transfer_map`](../RelativeChains.lean/14-exists_transfer_map.md#frag-6eeaa11a) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`detCocycle`](../../Hodge/GrothendieckSymbol.lean/11-detCocycle.md#frag-c8a37e1a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`snocRel.exists_detTensor_boundary_eq`](../../Hodge/GrothendieckSymbol.lean/34-snocRel.exists_detTensor_boundary_eq.md#frag-15727459) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 <!-- /frag:links -->
 
 <a id="frag-6a3eef7d"></a>
 ## 1 · `sum_app_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=61d8e387caf2 noted=61d8e387caf2 -->

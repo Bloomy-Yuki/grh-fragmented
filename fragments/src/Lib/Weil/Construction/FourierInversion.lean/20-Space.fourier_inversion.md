@@ -59,7 +59,7 @@ content_hash: 5460180540cd
 ## 1 · `Space.fourier_inversion` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f4f49480b665 noted=f4f49480b665 -->

@@ -56,25 +56,25 @@ content_hash: 07a4e6e5bd67
 - [`HasDivisibleSelmerLengthLe`](../../GaloisRepresentations/SelmerHypotheses.lean/21-HasDivisibleSelmerLengthLe.md#frag-31232e75) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 
 **Used by:**
-- [`exists_operator_det_clearingBound`](38-exists_operator_det_clearingBound.md#frag-08761229)
-- [`exists_linearMap_eq_smul_mem_integralForms`](33-exists_linearMap_eq_smul_mem_integralForms.md#frag-15d42d92)
-- [`span_isLiftGenerator_mem_invtSubmodule`](27-span_isLiftGenerator_mem_invtSubmodule.md#frag-19203bc2)
-- [`diagOp_typeProjection_eq_zero_of_mem_span`](32-diagOp_typeProjection_eq_zero_of_mem_span.md#frag-32e09be8)
-- [`denominatorLe_clearingBound`](39-denominatorLe_clearingBound.md#frag-3b87e94f)
-- [`span_isLiftGenerator_mem_invtSubmodule_typeProjection`](26-span_isLiftGenerator_mem_invtSubmodule_typeProjection.md#frag-3d816209)
-- [`span_isLiftGenerator_mem_invtSubmodule_heckePolyOnForms`](25-span_isLiftGenerator_mem_invtSubmodule_heckePolyOnForms.md#frag-9b1d7c2d)
+- [`IsLiftGenerator.mono`](21-IsLiftGenerator.mono.md#frag-c2ed7f71)
 - [`IsLiftGenerator.typeProjection_eq_zero_or_mem_range`](23-IsLiftGenerator.typeProjection_eq_zero_or_mem_range.md#frag-a3d8e470)
 - [`IsLiftGenerator.exists_isMainSummandLike`](24-IsLiftGenerator.exists_isMainSummandLike.md#frag-a43a1686)
-- [`IsLiftGenerator.mono`](21-IsLiftGenerator.mono.md#frag-c2ed7f71)
-- [`exists_operator_ellVal_le_liftValuationBound`](36-exists_operator_ellVal_le_liftValuationBound.md#frag-db746cb7)
+- [`span_isLiftGenerator_mem_invtSubmodule_heckePolyOnForms`](25-span_isLiftGenerator_mem_invtSubmodule_heckePolyOnForms.md#frag-9b1d7c2d)
+- [`span_isLiftGenerator_mem_invtSubmodule_typeProjection`](26-span_isLiftGenerator_mem_invtSubmodule_typeProjection.md#frag-a461a5d6)
+- [`span_isLiftGenerator_mem_invtSubmodule`](27-span_isLiftGenerator_mem_invtSubmodule.md#frag-19203bc2)
 - [`IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice`](30-IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice.md#frag-e1962efe)
+- [`diagOp_typeProjection_eq_zero_of_mem_span`](32-diagOp_typeProjection_eq_zero_of_mem_span.md#frag-7a4f2d82)
+- [`exists_linearMap_eq_smul_mem_integralForms`](33-exists_linearMap_eq_smul_mem_integralForms.md#frag-b53a8931)
+- [`exists_operator_ellVal_le_liftValuationBound`](36-exists_operator_ellVal_le_liftValuationBound.md#frag-db746cb7)
+- [`exists_operator_det_clearingBound`](38-exists_operator_det_clearingBound.md#frag-08761229)
+- [`denominatorLe_clearingBound`](39-denominatorLe_clearingBound.md#frag-3b87e94f)
 <!-- /frag:links -->
 
 <a id="frag-e608a6ba"></a>
 ## 1 · `IsLiftGenerator` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=57f0443095ba noted=57f0443095ba -->

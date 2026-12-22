@@ -42,20 +42,20 @@ content_hash: cd52dd674cb3
 - [`norm_dsCoeff_sq_mul_det_pow_le_one`](10-norm_dsCoeff_sq_mul_det_pow_le_one.md#frag-b6a7085c)
 
 **Used by:**
-- [`IsBesselFunction.lintegral_enorm_sq_integral_inner_translate`](../../../../New/Spanning/Bessel/SchurBound.lean/08-IsBesselFunction.lintegral_enorm_sq_integral_inner_translate.md#frag-178ea3bb) · `src/New/Spanning/Bessel/SchurBound.lean`
-- [`isBoundedMeasurable_formalDegree_mul_dsCoeffInFrame`](../../../../New/Spanning/Bessel/SchurBound.lean/02-isBoundedMeasurable_formalDegree_mul_dsCoeffInFram-and-1-more.md#frag-36f1a591) · `src/New/Spanning/Bessel/SchurBound.lean`
-- [`rightRegularL2_toL2_eq_smear`](27-rightRegularL2_toL2_eq_smear.md#frag-3882253e)
-- [`New.Exchange.norm_prod_conj_dsCoeff_inv_mul_sub_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/02-New.Exchange.norm_prod_conj_dsCoeff_inv_mul_sub_le.md#frag-4fa33331) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`IsLaplaceDatum.norm_laplaceIntegrand_le_pow`](../../../../New/Appendix/DiscreteSeries/Periods.lean/15-IsLaplaceDatum.norm_laplaceIntegrand_le_pow.md#frag-6972d8ac) · `src/New/Appendix/DiscreteSeries/Periods.lean`
-- [`norm_dsCoeff_sub_le`](39-norm_dsCoeff_sub_le.md#frag-90f79e7e)
 - [`integral_mul_dsCoeff_translate`](16-integral_mul_dsCoeff_translate.md#frag-a5b3f1ae)
+- [`rightRegularL2_toL2_eq_smear`](27-rightRegularL2_toL2_eq_smear.md#frag-3882253e)
+- [`norm_dsCoeff_sub_le`](39-norm_dsCoeff_sub_le.md#frag-90f79e7e)
+- [`IsLaplaceDatum.norm_laplaceIntegrand_le_pow`](../../../../New/Appendix/DiscreteSeries/Periods.lean/15-IsLaplaceDatum.norm_laplaceIntegrand_le_pow.md#frag-6972d8ac) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`New.Exchange.norm_prod_conj_dsCoeff_inv_mul_sub_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/02-New.Exchange.norm_prod_conj_dsCoeff_inv_mul_sub_le.md#frag-4fa33331) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`isBoundedMeasurable_formalDegree_mul_dsCoeffInFrame`](../../../../New/Spanning/Bessel/SchurBound.lean/02-isBoundedMeasurable_formalDegree_mul_dsCoeffInFram-and-1-more.md#frag-36f1a591) · `src/New/Spanning/Bessel/SchurBound.lean`
+- [`IsBesselFunction.lintegral_enorm_sq_integral_inner_translate`](../../../../New/Spanning/Bessel/SchurBound.lean/08-IsBesselFunction.lintegral_enorm_sq_integral_inner_translate.md#frag-178ea3bb) · `src/New/Spanning/Bessel/SchurBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-efc3681f"></a>
 ## 1 · `DiscreteSeries.norm_dsCoeff_le_one` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=94070b423954 noted=94070b423954 -->

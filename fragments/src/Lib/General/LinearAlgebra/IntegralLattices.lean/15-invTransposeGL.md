@@ -39,51 +39,51 @@ content_hash: 87a03d4f4501
 - [`transposeGL`](../../Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`sum_leadingMinor_eq_zero_le`](../../../../New/Spanning/Unfolding/MomentBounds.lean/13-sum_leadingMinor_eq_zero_le.md#frag-017153d7) · `src/New/Spanning/Unfolding/MomentBounds.lean`
-- [`conjAtSplit`, `dualComponent`](../../../Shimura/HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`partialHecke_dual`](../../../LocalGL/Iwahori/HeckeDegrees.lean/27-partialHecke_dual.md#frag-0b2399d8) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`exists_invTransposeGL_inv_eq`](17-exists_invTransposeGL_inv_eq.md#frag-124944ec)
-- [`intGL_map_reduceAboveM`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/30-intGL_map_reduceAboveM.md#frag-12bd8308) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`inner_addChar_invTranspose_smul_single`](../../../../New/Spanning/SecondMoment/PositiveType.lean/06-inner_addChar_invTranspose_smul_single.md#frag-1e991920) · `src/New/Spanning/SecondMoment/PositiveType.lean`
-- [`New.GaloisRep.exists_apply_mul_eq_of_mem_unitary`](../../../GaloisRep/Main/SeedRepresentation.lean/13-New.GaloisRep.exists_apply_mul_eq_of_mem_unitary.md#frag-24b72f76) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`heckeGL_eq_sum`](../../../Weil/Unramified/HeckeGL.lean/31-heckeGL_eq_sum.md#frag-290281da) · `src/Lib/Weil/Unramified/HeckeGL.lean`
-- [`IsHeckeFunction.heckeFun_adjoint`](18-IsHeckeFunction.heckeFun_adjoint.md#frag-2b3eb180)
-- [`IsHeckeFunction.heckeFun_comm`](21-IsHeckeFunction.heckeFun_comm.md#frag-2dd6bbb6)
-- [`exists_invLastRows_iff_transpose`](../PartnerAlgebra.lean/09-exists_invLastRows_iff_transpose.md#frag-348501a4) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
-- [`New.GaloisRep.exists_frame_extension`](../../../GaloisRep/Main/SeedRepresentation.lean/04-New.GaloisRep.exists_frame_extension.md#frag-3621e5d3) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`exists_isCommonCosetRep`](../../../../New/Determinant/Exchange/MatchingPartners.lean/06-exists_isCommonCosetRep.md#frag-3ed36023) · `src/New/Determinant/Exchange/MatchingPartners.lean`
-- [`mem_vectorFixer_true`](../../../../New/Spanning/Unfolding/Climbing.lean/07-mem_vectorFixer_true.md#frag-4158c779) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`invTransposeGL_mem_intGL`, `invTransposeGL_apply`](16-transposeGL_mem_intGL_iff-and-2-more.md#frag-432b0a2e)
-- [`relIndex_latticeStabilizer`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/13-relIndex_latticeStabilizer.md#frag-4e38e5a9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`rangeParabolic`](../BlockEmbeddings.lean/11-rangeParabolic.md#frag-54f65ab6) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
-- [`transpose_invLastRows`, `invLastRows_invTransposeGL`](../PartnerAlgebra.lean/06-invFirstRows_mul_firstCols-and-3-more.md#frag-5a290d56) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
-- [`asAlgebraHom_tauHecke_comm`](../../../Shimura/HeckeTower/Model.lean/25-asAlgebraHom_tauHecke_comm.md#frag-6eb940ad) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`New.Patching.compactMean_apply_inv_partialHecke_one_succ`](../../../LocalGL/SphericalChainLemma.lean/06-New.Patching.compactMean_apply_inv_partialHecke_one_succ.md#frag-75f0d4b6) · `src/Lib/LocalGL/SphericalChainLemma.lean`
-- [`mem_rangeParabolic_iff`](../BlockEmbeddings.lean/12-mem_rangeParabolic_iff.md#frag-79206b73) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
 - [`exists_levelGU_invTransposeGL_le`](../../../GaloisRep/Main/CuspidalTypes.lean/06-exists_levelGU_invTransposeGL_le.md#frag-7e4d0e9e) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
-- [`exists_iwahori_hecke_element`](../../../Shimura/TraceFormula/TestFunction.lean/09-exists_iwahori_hecke_element.md#frag-85156a80) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
-- [`invHeckeIsogeny_inv_at_eq_basicCosetRep`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/04-invHeckeIsogeny_inv_at_eq_basicCosetRep.md#frag-85de9781) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`evalAt_conjAtSplit_of_ne`, `evalAt_conjAtSplit`](../../../Shimura/HeckeTower/Model.lean/04-conjAtSplit_unitary-and-4-more.md#frag-86f2a9c6) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`card_mul_sum_det_eq_zero_le`](../../../../New/Spanning/SecondMoment/PositiveType.lean/09-card_mul_sum_det_eq_zero_le.md#frag-8ec9a354) · `src/New/Spanning/SecondMoment/PositiveType.lean`
-- [`New.Patching.eq_apply_partialHecke_one_top`](../../../LocalGL/SphericalChainLemma.lean/05-New.Patching.eq_apply_partialHecke_one_top.md#frag-910caba1) · `src/Lib/LocalGL/SphericalChainLemma.lean`
-- [`invAdjoint`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/25-invAdjoint-and-1-more.md#frag-9849ccb3) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`IsHeckeFunction.apply_invTransposeGL_inv`](19-IsHeckeFunction.apply_invTransposeGL_inv.md#frag-a5f319a8)
-- [`New.Variety.weightRep_entryConj_eq_twistedWeylRep`](../../../Shimura/Transfer/WeightOccurs.lean/18-New.Variety.weightRep_entryConj_eq_twistedWeylRep.md#frag-b569be18) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`New.GaloisRep.invTransposeGL_ofSplitPlace_eq_conjAtSplit`](../../../GaloisRep/Main/SeedRepresentation.lean/02-New.GaloisRep.invTransposeGL_ofSplitPlace_eq_conjAtSplit.md#frag-b7b74aeb) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`conjAtSplit_mem_intGL_iff`](../../../Shimura/HeckeTower/Model.lean/07-conjAtSplit_mem_intGL_iff.md#frag-c061b126) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`conj_mem_localIntGL_of_transposeGL_mem_parahoric`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/12-conj_mem_localIntGL_of_transposeGL_mem_parahoric.md#frag-c19c1091) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`New.GaloisRep.exists_frame_extension`](../../../GaloisRep/Main/SeedRepresentation.lean/04-New.GaloisRep.exists_frame_extension.md#frag-ee3dac64) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`New.GaloisRep.exists_central_eigenform`](../../../GaloisRep/Main/SeedRepresentation.lean/05-New.GaloisRep.exists_central_eigenform.md#frag-c543baba) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`re_sum_addChar_dotProduct_mul_le`](../../../../New/Spanning/SecondMoment/PositiveType.lean/07-re_sum_addChar_dotProduct_mul_le.md#frag-de2e95c8) · `src/New/Spanning/SecondMoment/PositiveType.lean`
-- [`entryConj`](../../../Shimura/HeckeTower/Model.lean/03-entryConj.md#frag-df20acc2) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`New.GaloisRep.exists_apply_mul_eq_of_mem_unitary`](../../../GaloisRep/Main/SeedRepresentation.lean/13-New.GaloisRep.exists_apply_mul_eq_of_mem_unitary.md#frag-24b72f76) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`New.GaloisRep.exists_levelGU_le_rightStabilizer`](../../../GaloisRep/Main/SeedRepresentation.lean/19-New.GaloisRep.exists_levelGU_le_rightStabilizer.md#frag-e43a481c) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`rangeParabolic`](../BlockEmbeddings.lean/11-rangeParabolic.md#frag-54f65ab6) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
+- [`mem_rangeParabolic_iff`](../BlockEmbeddings.lean/12-mem_rangeParabolic_iff.md#frag-79206b73) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
+- [`invTransposeGL_apply`, `invTransposeGL_mem_intGL`](16-transposeGL_mem_intGL_iff-and-2-more.md#frag-734d31f3)
+- [`exists_invTransposeGL_inv_eq`](17-exists_invTransposeGL_inv_eq.md#frag-124944ec)
+- [`IsHeckeFunction.heckeFun_adjoint`](18-IsHeckeFunction.heckeFun_adjoint.md#frag-2b3eb180)
+- [`IsHeckeFunction.apply_invTransposeGL_inv`](19-IsHeckeFunction.apply_invTransposeGL_inv.md#frag-a5f319a8)
+- [`IsHeckeFunction.heckeFun_comm`](21-IsHeckeFunction.heckeFun_comm.md#frag-2dd6bbb6)
+- [`invLastRows_invTransposeGL`, `transpose_invLastRows`](../PartnerAlgebra.lean/06-invFirstRows_mul_firstCols-and-3-more.md#frag-7d5252dd) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
+- [`exists_invLastRows_iff_transpose`](../PartnerAlgebra.lean/09-exists_invLastRows_iff_transpose.md#frag-348501a4) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
+- [`partialHecke_dual`](../../../LocalGL/Iwahori/HeckeDegrees.lean/27-partialHecke_dual.md#frag-0b2399d8) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`New.Patching.eq_apply_partialHecke_zero_top`](../../../LocalGL/SphericalChainLemma.lean/04-New.Patching.eq_apply_partialHecke_zero_top.md#frag-ef2535ef) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Patching.eq_apply_partialHecke_one_top`](../../../LocalGL/SphericalChainLemma.lean/05-New.Patching.eq_apply_partialHecke_one_top.md#frag-910caba1) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Patching.compactMean_apply_inv_partialHecke_one_succ`](../../../LocalGL/SphericalChainLemma.lean/06-New.Patching.compactMean_apply_inv_partialHecke_one_succ.md#frag-75f0d4b6) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`invHeckeIsogeny_inv_at_eq_basicCosetRep`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/04-invHeckeIsogeny_inv_at_eq_basicCosetRep.md#frag-85de9781) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`conjAtSplit`, `dualComponent`](../../../Shimura/HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`entryConj`](../../../Shimura/HeckeTower/Model.lean/03-entryConj.md#frag-df20acc2) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`evalAt_conjAtSplit`, `evalAt_conjAtSplit_of_ne`](../../../Shimura/HeckeTower/Model.lean/04-conjAtSplit_unitary-and-4-more.md#frag-8a9b174c) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`conjAtSplit_mem_intGL_iff`](../../../Shimura/HeckeTower/Model.lean/07-conjAtSplit_mem_intGL_iff.md#frag-c061b126) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`asAlgebraHom_tauHecke_comm`](../../../Shimura/HeckeTower/Model.lean/25-asAlgebraHom_tauHecke_comm.md#frag-6eb940ad) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`exists_iwahori_hecke_element`](../../../Shimura/TraceFormula/TestFunction.lean/09-exists_iwahori_hecke_element.md#frag-85156a80) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
+- [`New.Variety.weightRep_entryConj_eq_twistedWeylRep`](../../../Shimura/Transfer/WeightOccurs.lean/18-New.Variety.weightRep_entryConj_eq_twistedWeylRep.md#frag-b569be18) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`heckeGL_eq_sum`](../../../Weil/Unramified/HeckeGL.lean/31-heckeGL_eq_sum.md#frag-290281da) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`exists_isCommonCosetRep`](../../../../New/Determinant/Exchange/MatchingPartners.lean/06-exists_isCommonCosetRep.md#frag-3ed36023) · `src/New/Determinant/Exchange/MatchingPartners.lean`
+- [`inner_addChar_invTranspose_smul_single`](../../../../New/Spanning/SecondMoment/PositiveType.lean/06-inner_addChar_invTranspose_smul_single.md#frag-1e991920) · `src/New/Spanning/SecondMoment/PositiveType.lean`
+- [`re_sum_addChar_dotProduct_mul_le`](../../../../New/Spanning/SecondMoment/PositiveType.lean/07-re_sum_addChar_dotProduct_mul_le.md#frag-fe37bbf6) · `src/New/Spanning/SecondMoment/PositiveType.lean`
+- [`card_mul_sum_det_eq_zero_le`](../../../../New/Spanning/SecondMoment/PositiveType.lean/09-card_mul_sum_det_eq_zero_le.md#frag-8ec9a354) · `src/New/Spanning/SecondMoment/PositiveType.lean`
+- [`invAdjoint`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/25-invAdjoint-and-1-more.md#frag-9849ccb3) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`intGL_map_reduceAboveM`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/30-intGL_map_reduceAboveM.md#frag-12bd8308) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`mem_vectorFixer_true`](../../../../New/Spanning/Unfolding/Climbing.lean/07-mem_vectorFixer_true.md#frag-4158c779) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`relIndex_latticeStabilizer`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/13-relIndex_latticeStabilizer.md#frag-4e38e5a9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`sum_leadingMinor_eq_zero_le`](../../../../New/Spanning/Unfolding/MomentBounds.lean/13-sum_leadingMinor_eq_zero_le.md#frag-017153d7) · `src/New/Spanning/Unfolding/MomentBounds.lean`
+- [`conj_mem_localIntGL_of_transposeGL_mem_parahoric`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/12-conj_mem_localIntGL_of_transposeGL_mem_parahoric.md#frag-c19c1091) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 <!-- /frag:links -->
 
 <a id="frag-19edd59d"></a>
 ## 1 · `invTransposeGL` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=49a636554576 noted=49a636554576 -->

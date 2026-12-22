@@ -50,7 +50,7 @@ content_hash: 25a7123ce708
 ## 1 · `sum_thetaTailIntegral_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=daae3e4d54b0 noted=daae3e4d54b0 -->

@@ -44,8 +44,8 @@ content_hash: e15bda12cd50
 - [`GL.nablaCombination_injective`](../SchurMatrix.lean/11-GL.nablaCombination_injective.md#frag-2b912cdf) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 
 **Used by:**
-- [`hasLeftInv_comulMatrix`](29-hasLeftInv_comulMatrix.md#frag-a2f2eb95)
 - [`comulMatrix_isometry`](26-comulMatrix_isometry.md#frag-b5ce59a2)
+- [`hasLeftInv_comulMatrix`](29-hasLeftInv_comulMatrix.md#frag-a2f2eb95)
 - [`_root_.New.weylNormSq_le_mul_of_toPoly_eq`](30-_root_.New.weylNormSq_le_mul_of_toPoly_eq.md#frag-c5ecf3c0)
 <!-- /frag:links -->
 

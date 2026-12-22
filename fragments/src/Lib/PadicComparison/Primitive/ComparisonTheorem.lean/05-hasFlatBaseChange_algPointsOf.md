@@ -46,15 +46,15 @@ content_hash: fd41f2c1a188
 - [`isAffinelyCovered_algPointsOf`](../../../General/Geometry/PointsOfProperSchemes.lean/16-isAffinelyCovered_algPointsOf.md#frag-b184587c) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
 
 **Used by:**
-- [`finite_and_primitive_comparison`](09-finite_and_primitive_comparison.md#frag-8df1491d)
 - [`hasFlatBaseChange_geomPoints`](06-hasFlatBaseChange_geomPoints.md#frag-b615482c)
+- [`finite_and_primitive_comparison`](09-finite_and_primitive_comparison.md#frag-8df1491d)
 <!-- /frag:links -->
 
 <a id="frag-7667b4f6"></a>
 ## 1 · `hasFlatBaseChange_algPointsOf` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e757325015d6 noted=e757325015d6 -->

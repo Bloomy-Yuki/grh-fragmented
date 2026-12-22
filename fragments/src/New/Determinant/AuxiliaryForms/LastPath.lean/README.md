@@ -48,7 +48,7 @@
 | 36 | [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md) | theorem | 1062–1155 | — | — | ⬜ | *not described yet* |
 | 37 | [`isProportional_lastPathPeriod`](37-isProportional_lastPathPeriod.md) | theorem | 1158–1220 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [GridFirstColumns.lean](../GridFirstColumns.lean/README.md) · [RegularParameters.lean](../RegularParameters.lean/README.md)
+**Uses files:** [`src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`](../GridFirstColumns.lean/README.md) · [`src/New/Determinant/AuxiliaryForms/RegularParameters.lean`](../RegularParameters.lean/README.md)
 
-**Used by files:** [SpanningForms.lean](../SpanningForms.lean/README.md)
+**Used by files:** [`src/New/Determinant/AuxiliaryForms/SpanningForms.lean`](../SpanningForms.lean/README.md)
 <!-- /frag:index -->

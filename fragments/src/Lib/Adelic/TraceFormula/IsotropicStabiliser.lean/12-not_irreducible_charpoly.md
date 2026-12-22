@@ -52,7 +52,7 @@ content_hash: ffb96b0de93b
 ## 1 · `not_irreducible_charpoly` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d959fbb974de noted=d959fbb974de -->

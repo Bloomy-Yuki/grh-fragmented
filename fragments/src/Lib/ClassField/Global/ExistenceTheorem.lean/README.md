@@ -47,7 +47,7 @@
 | 35 | [`index_map_artinMap_dvd_classNumber_mul_index`](35-index_map_artinMap_dvd_classNumber_mul_index.md) | lemma | 981–1009 | — | — | ⬜ | *not described yet* |
 | 36 | [`OddPart.exists_detecting_points_hom`](36-OddPart.exists_detecting_points_hom.md) | lemma | 1012–1080 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [NormTheorems.lean](../NormTheorems.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Global/NormTheorems.lean`](../NormTheorems.lean/README.md)
 
-**Used by files:** [SelmerLevels.lean](../../GreenbergWiles/SelmerLevels.lean/README.md) · [Grunwald.lean](../../Grunwald.lean/README.md) · [GlobalRoot.lean](../../../GaloisRep/BaseChange/GlobalRoot.lean/README.md) · [Characters.lean](../../../PadicHodge/Characters.lean/README.md) · [AuxiliaryPrimes.lean](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`](../../GreenbergWiles/SelmerLevels.lean/README.md) · [`src/Lib/ClassField/Grunwald.lean`](../../Grunwald.lean/README.md) · [`src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`](../../../GaloisRep/BaseChange/GlobalRoot.lean/README.md) · [`src/Lib/PadicHodge/Characters.lean`](../../../PadicHodge/Characters.lean/README.md) · [`src/New/Congruences/Selmer/AuxiliaryPrimes.lean`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/README.md)
 <!-- /frag:index -->

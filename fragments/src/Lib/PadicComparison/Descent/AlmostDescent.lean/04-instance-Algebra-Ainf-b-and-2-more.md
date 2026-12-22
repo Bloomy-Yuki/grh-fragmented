@@ -43,8 +43,8 @@ content_hash: 8376f931545d
 
 **Used by:**
 - [`isSMulRegular_tensor_witt`](05-isSMulRegular_tensor_witt.md#frag-9cabf6f2)
-- [`IsReductionMod.comp_wittLocConstBaseChange`](../../Primitive/Periods.lean/12-IsReductionMod.comp_wittLocConstBaseChange.md#frag-a23332bb) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d1f4ab1a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`IsReductionMod.comp_wittLocConstBaseChange`](../../Primitive/Periods.lean/12-IsReductionMod.comp_wittLocConstBaseChange.md#frag-a23332bb) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 <!-- /frag:links -->
 
 <a id="frag-28fe59bb"></a>

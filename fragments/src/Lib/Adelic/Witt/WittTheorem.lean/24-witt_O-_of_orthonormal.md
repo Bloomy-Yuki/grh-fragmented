@@ -46,16 +46,16 @@ content_hash: cf9f23ef81bb
 - [`witt_Ô`](23-witt_O.md#frag-aaf6254e)
 
 **Used by:**
+- [`exists_mem_stdLevel_mulVec_eq_of_norm_one`](../../../SiegelWeil/Mass.lean/06-replicateCol_gram_eq_one-and-2-more.md#frag-e6faf89c) · `src/Lib/SiegelWeil/Mass.lean`
 - [`exists_movedFrame_eq`](../../../Weil/Periods/DescentVanishing.lean/24-exists_movedFrame_eq.md#frag-79e1fb73) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`exists_blockSumOne_mul_mem_stdLevel`](../../../../New/Determinant/Exchange/LargeTriple.lean/16-exists_blockSumOne_mul_mem_stdLevel.md#frag-a4e1fed1) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`exists_mem_stdLevel_mulVec_eq_of_norm_one`](../../../SiegelWeil/Mass.lean/06-replicateCol_gram_eq_one-and-2-more.md#frag-e6faf89c) · `src/Lib/SiegelWeil/Mass.lean`
 <!-- /frag:links -->
 
 <a id="frag-33854ffa"></a>
 ## 1 · `witt_Ô_of_orthonormal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7428de1c9144 noted=7428de1c9144 -->

@@ -52,7 +52,7 @@ content_hash: c5278c72edd7
 ## 1 · `map_sqrtNegDInt_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5af6be83f92b noted=5af6be83f92b -->

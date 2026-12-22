@@ -42,8 +42,8 @@ content_hash: b912e230d7c4
 - [`blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292) · `src/New/Spanning/Frames/Levels.lean`
 
 **Used by:**
-- [`formConst_mul_setLIntegral_compl_positionBall_le`](21-formConst_mul_setLIntegral_compl_positionBall_le.md#frag-5a4f2df4)
 - [`formConst_mul_lintegral_le`](20-formConst_mul_lintegral_le.md#frag-c766e231)
+- [`formConst_mul_setLIntegral_compl_positionBall_le`](21-formConst_mul_setLIntegral_compl_positionBall_le.md#frag-5a4f2df4)
 <!-- /frag:links -->
 
 <a id="frag-584a2770"></a>

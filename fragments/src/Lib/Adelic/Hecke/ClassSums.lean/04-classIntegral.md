@@ -40,35 +40,44 @@ content_hash: 73ea1df6db09
 - [`classSum`](../Basic.lean/06-classSum.md#frag-aeec5789) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
-- [`code`](06-commands.md#frag-05d405e8)
-- [`classSum_gramForm_eq_mul_petersson`](../../AutomorphicForms/AutomorphicAsAlgebraic.lean/20-classSum_gramForm_eq_mul_petersson.md#frag-09c91483) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
-- [`lastPathPeriod`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/28-lastPathPeriod.md#frag-1866b89d) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`sum_classes_le_of_sum_translates_le`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/02-sum_classes_le_of_sum_translates_le.md#frag-1972720b) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 - [`integral_eq_classIntegral_of_isLevel`](../../AutomorphicForms/AutomorphicAsAlgebraic.lean/16-integral_eq_classIntegral_of_isLevel.md#frag-19e712e4) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
-- [`IsJointlyInvariant.sum_chain_eq_sum_kernelProduct`](../../../../New/UpperBound/Objects/LiftChains.lean/13-IsJointlyInvariant.sum_chain_eq_sum_kernelProduct.md#frag-1fe39064) · `src/New/UpperBound/Objects/LiftChains.lean`
-- [`integral_algFormCoeff_blockEmb`](../../AutomorphicForms/BlockPeriods.lean/06-integral_algFormCoeff_blockEmb.md#frag-2efeb97b) · `src/Lib/Adelic/AutomorphicForms/BlockPeriods.lean`
-- [`stdClassSum_tower`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/12-stdClassSum_tower.md#frag-4ce5ee27) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
-- [`smoothPairing_apply`](../../AutomorphicForms/SmoothAlgebraicForms.lean/10-smoothPairing_apply.md#frag-4f1fa144) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
-- [`isProportional_lastPathPeriod`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/37-isProportional_lastPathPeriod.md#frag-55abd114) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`integral_mul_eq_classIntegral_toAlgFormFun`](../../AutomorphicForms/AutomorphicAsAlgebraic.lean/17-integral_mul_eq_classIntegral_toAlgFormFun.md#frag-599f9ff9) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
-- [`LevelForm.innerAt_eq_stdClassSum`](../../AutomorphicForms/PAdicGauge.lean/27-LevelForm.innerAt_eq_stdClassSum.md#frag-6348d7e1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`exists_integral_eq_lastPathPairing`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/19-exists_integral_eq_lastPathPairing.md#frag-6b8446b2) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`smoothPairing`](../../AutomorphicForms/SmoothAlgebraicForms.lean/09-smoothPairing.md#frag-717bbf6f) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
-- [`Kernel.lift`](../../../Weil/CompactLift/ThetaKernelDefs.lean/10-Kernel.lift.md#frag-7bcf3007) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
-- [`exists_isUnitary_formTranslation`](../../AutomorphicForms/HeckeEigenforms.lean/25-exists_isUnitary_formTranslation.md#frag-87baffa4) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
-- [`IsBranchingPairing`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/07-IsBranchingPairing.md#frag-8be0bb84) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`exists_integral_eq_mul_inner_restrictToFormY`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-a798de57) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`integral_mul_eq_classIntegral`](../../AutomorphicForms/AutomorphicAsAlgebraic.lean/18-integral_mul_eq_classIntegral.md#frag-b233fba0) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
-- [`integral_lastPathConjDelta_mul`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/22-integral_lastPathConjDelta_mul.md#frag-c2b8d46b) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`classIntegral_eq_integral`](../../Reduction/DefiniteClassSums.lean/13-classIntegral_eq_integral.md#frag-cd8395d3) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
+- [`classSum_gramForm_eq_mul_petersson`](../../AutomorphicForms/AutomorphicAsAlgebraic.lean/20-classSum_gramForm_eq_mul_petersson.md#frag-09c91483) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
+- [`integral_algFormCoeff_blockEmb`](../../AutomorphicForms/BlockPeriods.lean/06-integral_algFormCoeff_blockEmb.md#frag-2efeb97b) · `src/Lib/Adelic/AutomorphicForms/BlockPeriods.lean`
+- [`exists_isUnitary_formTranslation`](../../AutomorphicForms/HeckeEigenforms.lean/25-exists_isUnitary_formTranslation.md#frag-87baffa4) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
+- [`LevelForm.innerAt_eq_stdClassSum`](../../AutomorphicForms/PAdicGauge.lean/27-LevelForm.innerAt_eq_stdClassSum.md#frag-6348d7e1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`smoothPairing`](../../AutomorphicForms/SmoothAlgebraicForms.lean/09-smoothPairing.md#frag-717bbf6f) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`smoothPairing_apply`](../../AutomorphicForms/SmoothAlgebraicForms.lean/10-smoothPairing_apply.md#frag-4f1fa144) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`classIntegral_const_mul`](10-classIntegral_const_mul.md#frag-3b206c5e)
+- [`classIntegral_eq_classSum`](11-classIntegral_eq_classSum.md#frag-ef2eef42)
+- [`classIntegral_mem_nsmul`](14-card_classes_eq_classSum-and-1-more.md#frag-3ee4c418)
+- [`classIntegral_eq_classSum_mul`](20-classIntegral_eq_classSum_mul.md#frag-ce3a962c)
+- [`classIntegral_eq_inv_smul_classSum`](21-classIntegral_eq_inv_smul_classSum.md#frag-f3b5dc0a)
+- [`classIntegral_sum`](22-classIntegral_sum.md#frag-168773f2)
+- [`classIntegral_add`, `classIntegral_map_mul_right`](23-classIntegral_add-and-1-more.md#frag-775ca457)
+- [`compactMean`](33-compactMean.md#frag-2e072274)
+- [`map_compactMean`, `apply_compactMean`, `compactMean_apply`](34-map_compactMean-and-2-more.md#frag-f568e54a)
+- [`map_compactMean_of_const`](35-map_compactMean_of_const.md#frag-02f08227)
+- [`classIntegral_eq_integral`](../../Reduction/DefiniteClassSums.lean/13-classIntegral_eq_integral.md#frag-e8d79de7) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
+- [`Kernel.lift`](../../../Weil/CompactLift/ThetaKernelDefs.lean/10-Kernel.lift.md#frag-7bcf3007) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
+- [`IsBranchingPairing`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/07-IsBranchingPairing.md#frag-8be0bb84) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`exists_integral_eq_lastPathPairing`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/19-exists_integral_eq_lastPathPairing.md#frag-6b8446b2) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`lastPathPeriod`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/28-lastPathPeriod.md#frag-1866b89d) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`exists_lastPathPeriod_mem_smul_norm_le`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/35-exists_lastPathPeriod_mem_smul_norm_le.md#frag-d4816b52) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`isProportional_lastPathPeriod`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/37-isProportional_lastPathPeriod.md#frag-55abd114) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`integral_lastPathConjDelta_mul`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/22-integral_lastPathConjDelta_mul.md#frag-c2b8d46b) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`stdClassSum_tower`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/12-stdClassSum_tower.md#frag-4ce5ee27) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
+- [`sum_classes_le_of_sum_translates_le`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/02-sum_classes_le_of_sum_translates_le.md#frag-1972720b) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
+- [`IsJointlyInvariant.sum_chain_eq_sum_kernelProduct`](../../../../New/UpperBound/Objects/LiftChains.lean/13-IsJointlyInvariant.sum_chain_eq_sum_kernelProduct.md#frag-1fe39064) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`exists_integral_eq_mul_inner_restrictToFormY`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-a798de57) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-5ea8fbba"></a>
 ## 1 · `classIntegral` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2ee3b4a0f1fa noted=2ee3b4a0f1fa -->

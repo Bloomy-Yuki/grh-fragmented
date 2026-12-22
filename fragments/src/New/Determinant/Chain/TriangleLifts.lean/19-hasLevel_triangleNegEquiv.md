@@ -51,7 +51,7 @@ content_hash: fcb804db8db3
 ## 1 · `hasLevel_triangleNegEquiv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6b10162cb1a3 noted=6b10162cb1a3 -->

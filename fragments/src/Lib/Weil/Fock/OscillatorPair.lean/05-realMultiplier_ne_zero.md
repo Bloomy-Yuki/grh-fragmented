@@ -47,7 +47,7 @@ content_hash: 58dec42bc270
 ## 1 · `realMultiplier_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=666747ce06b7 noted=666747ce06b7 -->

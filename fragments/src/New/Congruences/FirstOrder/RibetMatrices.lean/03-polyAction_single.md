@@ -39,22 +39,22 @@ content_hash: de5436021d5c
 - [`polyAction`](02-polyAction.md#frag-60c39099)
 
 **Used by:**
-- [`coeff_charpoly_map_polyAction_single`](../RibetLemma.lean/06-coeff_charpoly_map_polyAction_single.md#frag-2652dd2d) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`polyActionAtZero_single`](08-coordRows_apply-and-4-more.md#frag-922aa3fa)
-- [`exists_character_projector`](../RibetLemma.lean/10-exists_character_projector.md#frag-9d48b3de) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`smul_one_mem_traceLeftIdeal`](33-smul_one_mem_traceLeftIdeal.md#frag-b2e98672)
 - [`exists_mulVec_eq_add_mul_of_mem_tiedRows`](../RibetLemma.lean/04-exists_mulVec_eq_add_mul_of_mem_tiedRows.md#frag-c2a5e825) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`polyAction_rowValue_coordRows_of_areCoordinates`](24-polyAction_rowValue_coordRows_of_areCoordinates-and-2-more.md#frag-cbb7d0af)
+- [`coeff_charpoly_map_polyAction_single`](../RibetLemma.lean/06-coeff_charpoly_map_polyAction_single.md#frag-2652dd2d) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`exists_character_projector`](../RibetLemma.lean/10-exists_character_projector.md#frag-9d48b3de) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
 - [`polyAction_aeval`](04-polyAction_aeval.md#frag-db2a888c)
-- [`tie_mem_traceLeftIdeal`](34-tie_mem_traceLeftIdeal.md#frag-e7af396a)
+- [`polyActionAtZero_single`](08-coordRows_apply-and-4-more.md#frag-922aa3fa)
 - [`polyAction_rowValue_coordRows`](23-polyAction_rowValue_coordRows.md#frag-ecfd6a5f)
+- [`polyAction_rowValue_coordRows_of_areCoordinates`](24-polyAction_rowValue_coordRows_of_areCoordinates-and-2-more.md#frag-cbb7d0af)
+- [`smul_one_mem_traceLeftIdeal`](33-smul_one_mem_traceLeftIdeal.md#frag-b2e98672)
+- [`tie_mem_traceLeftIdeal`](34-tie_mem_traceLeftIdeal.md#frag-e7af396a)
 <!-- /frag:links -->
 
 <a id="frag-7d263c7d"></a>
 ## 1 · `polyAction_single` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe70ffff6b24 noted=fe70ffff6b24 -->

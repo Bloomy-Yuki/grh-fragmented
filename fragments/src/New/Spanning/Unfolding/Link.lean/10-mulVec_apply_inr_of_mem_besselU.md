@@ -48,7 +48,7 @@ content_hash: da0136ea275c
 ## 1 · `mulVec_apply_inr_of_mem_besselU` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3c199e57b47e noted=3c199e57b47e -->

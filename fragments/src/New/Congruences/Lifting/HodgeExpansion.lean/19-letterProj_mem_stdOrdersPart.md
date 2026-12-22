@@ -55,7 +55,7 @@ content_hash: d89219211484
 ## 1 · `letterProj_mem_stdOrdersPart` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1a124f3e9e26 noted=1a124f3e9e26 -->

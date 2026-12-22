@@ -41,18 +41,18 @@ content_hash: 0f30fee36eb5
 - [`paramV`](36-paramV.md#frag-01c13f1b)
 
 **Used by:**
-- [`FitsParams.exists_isJointHarmonic`](51-FitsParams.exists_isJointHarmonic.md#frag-0e8e2965)
+- [`fockPoly_highestVector`](47-fockPoly_highestVector.md#frag-29489dfb)
 - [`FitsParams.isJointHighest_productOfMinors`](48-FitsParams.isJointHighest_productOfMinors.md#frag-11b881d0)
 - [`FitsParams.lowestKType_eq_staircaseWeight`](49-FitsParams.lowestKType_eq_staircaseWeight.md#frag-1cd222d2)
-- [`fockPoly_highestVector`](47-fockPoly_highestVector.md#frag-204cdcfb)
 - [`FitsParams.isJointHarmonic_productOfMinors`](50-FitsParams.isJointHarmonic_productOfMinors.md#frag-791f3a1d)
+- [`FitsParams.exists_isJointHarmonic`](51-FitsParams.exists_isJointHarmonic.md#frag-0e8e2965)
 <!-- /frag:links -->
 
 <a id="frag-ca0e519f"></a>
 ## 1 · `productOfMinors` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9a12f9f70d35 noted=9a12f9f70d35 -->

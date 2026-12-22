@@ -45,7 +45,7 @@ content_hash: aa14044ed06a
 ## 1 · `continuous_skewOfLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=79cb19b12d99 noted=79cb19b12d99 -->

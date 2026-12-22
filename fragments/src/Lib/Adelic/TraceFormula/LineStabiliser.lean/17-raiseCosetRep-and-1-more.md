@@ -41,13 +41,13 @@ content_hash: 311036b80e87
 - [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)
 
 **Used by:**
-- [`lineRaise_eq_sum`](33-lineRaise_eq_sum.md#frag-1f3a8744)
-- [`raiseCosetRep_apply_lineLower`](35-raiseCosetRep_apply_lineLower.md#frag-24b626be)
 - [`raiseCosetRep_mem_doubleCoset`](19-raiseCosetRep_mem_doubleCoset.md#frag-a2755da9)
 - [`raiseCosetRep_inv_mul_mem_lineStabilizer_iff`](22-raiseCosetRep_inv_mul_mem_lineStabilizer_iff.md#frag-b4077443)
-- [`lineLower_eq_sum`](34-lineLower_eq_sum.md#frag-04b114fb)
+- [`lineRaise_eq_sum`](33-lineRaise_eq_sum.md#frag-1f3a8744)
+- [`raiseCosetRep_apply_lineLower`](35-raiseCosetRep_apply_lineLower.md#frag-24b626be)
 - [`lowerCosetRep_mem_doubleCoset`](20-lowerCosetRep_mem_doubleCoset.md#frag-6d0100ca)
 - [`lowerCosetRep_inv_mul_mem_lineStabilizer_iff`](23-lowerCosetRep_inv_mul_mem_lineStabilizer_iff.md#frag-7cd069dd)
+- [`lineLower_eq_sum`](34-lineLower_eq_sum.md#frag-04b114fb)
 <!-- /frag:links -->
 
 <a id="frag-de0fe070"></a>

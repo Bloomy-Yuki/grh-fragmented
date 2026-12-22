@@ -45,7 +45,7 @@ content_hash: 0abc62881aed
 ## 1 · `instance : IsProbabilityMeasure (volume.map (embedH (𝔰` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3134b4c2a125 noted=3134b4c2a125 -->

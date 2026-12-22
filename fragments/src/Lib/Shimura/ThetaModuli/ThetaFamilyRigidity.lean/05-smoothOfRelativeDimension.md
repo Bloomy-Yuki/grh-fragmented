@@ -42,18 +42,18 @@ content_hash: 669e0af73998
 - [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80)
 
 **Used by:**
-- [`ThetaObject.exists_apply_eq_of_torsion`](../../HeckeTower/Model.lean/32-ThetaObject.exists_apply_eq_of_torsion.md#frag-2dd68a4f) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`exists_torusModel`](../../Uniformisation/ModelExists.lean/11-exists_torusModel.md#frag-6ec621c1) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
-- [`FullLevelStructure.exists_pullback`](26-FullLevelStructure.exists_pullback.md#frag-92c3fcda)
-- [`exists_point_lift`](../../Deformation/TangentBound.lean/13-exists_point_lift.md#frag-c3e3a0ad) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`AgreeModEps.ringChar_smul_and_smul_eq_zero`](../../Deformation/TangentBound.lean/05-AgreeModEps.ringChar_smul_and_smul_eq_zero.md#frag-eef69f2a) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`exists_point_lift`](../../Deformation/TangentBound.lean/13-exists_point_lift.md#frag-c3e3a0ad) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`ThetaObject.exists_apply_eq_of_torsion`](../../HeckeTower/Model.lean/32-ThetaObject.exists_apply_eq_of_torsion.md#frag-2dd68a4f) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`FullLevelStructure.exists_pullback`](26-FullLevelStructure.exists_pullback.md#frag-92c3fcda)
+- [`exists_torusModel`](../../Uniformisation/ModelExists.lean/11-exists_torusModel.md#frag-6ec621c1) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 <!-- /frag:links -->
 
 <a id="frag-1aadd2ab"></a>
 ## 1 · `smoothOfRelativeDimension` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e8f548636115 noted=e8f548636115 -->

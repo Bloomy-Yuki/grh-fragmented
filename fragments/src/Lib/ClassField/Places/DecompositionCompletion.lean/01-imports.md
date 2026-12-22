@@ -38,15 +38,14 @@ content_hash: 789e5fc3c092
 **Depends on:**
 - [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/ClassField/Places/LocalFields.lean`](../LocalFields.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-ee266d1b"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7d37d72981d3 noted=7d37d72981d3 -->
@@ -58,10 +57,7 @@ import Lib.PadicHodge.PeriodRings.AxTheorem
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-ce8e97d9"></a>

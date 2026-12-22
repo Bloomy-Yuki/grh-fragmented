@@ -49,7 +49,7 @@ content_hash: e4d4e3487737
 ## 1 · `mem_wittOfMaxIdeal_of_natCast_mul_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=95364d18a2e0 noted=95364d18a2e0 -->

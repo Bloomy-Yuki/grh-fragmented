@@ -47,7 +47,7 @@ content_hash: c9f9bc1972d4
 ## 1 · `fromCols_middleInclusionMatrix` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c5604af1ff1c noted=c5604af1ff1c -->

@@ -38,16 +38,16 @@ content_hash: 9c54075425d0
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`PlaceData.inv_mul_out_mem`](05-PlaceData.inv_mul_out_mem-and-5-more.md#frag-c4b75cc6)
 - [`PlaceData.tsum_extendedBesselChar_mul_star_extendedBesselChar`](06-PlaceData.tsum_extendedBesselChar_mul_star_extendedBesselCha.md#frag-30454fce)
 - [`IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besselVector_apply`](07-IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besse.md#frag-830c6ffa)
-- [`PlaceData.inv_mul_out_mem`](05-PlaceData.inv_mul_out_mem-and-5-more.md#frag-c4b75cc6)
 <!-- /frag:links -->
 
 <a id="frag-1d74b9d0"></a>
 ## 1 · `New.inv_mul_out_coe_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e275fcd65f5b noted=e275fcd65f5b -->

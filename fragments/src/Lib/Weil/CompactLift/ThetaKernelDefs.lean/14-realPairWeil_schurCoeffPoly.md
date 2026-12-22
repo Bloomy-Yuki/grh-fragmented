@@ -54,9 +54,9 @@ content_hash: b002baba8b2c
 - [`schur_mul_left`](../../../GLn/SchurModule/SchurMatrix.lean/24-schur_mul_left.md#frag-9bb84340) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 
 **Used by:**
-- [`LValueData.integral_fockInner_realPairWeil`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/21-LValueData.integral_fockInner_realPairWeil.md#frag-56f2617e) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`theta_pairWeil_schurCoeffPoly`](18-theta_pairWeil_schurCoeffPoly.md#frag-5f5579d6)
 - [`theta_pairThetaKernel_omega_fockDatum`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/18-theta_pairThetaKernel_omega_fockDatum.md#frag-c3cba373) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`LValueData.integral_fockInner_realPairWeil`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/21-LValueData.integral_fockInner_realPairWeil.md#frag-56f2617e) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 <!-- /frag:links -->
 
 <a id="frag-d74742dc"></a>

@@ -48,18 +48,18 @@ content_hash: 9c36c29595e9
 
 **Used by:**
 - [`smul_sub_mem_withOrders_of_stdOrders_one`](../CupProductBound.lean/31-smul_sub_mem_withOrders_of_stdOrders_one.md#frag-1587d088) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`JumpLattice.letterProj_mem_constantsModE`](../LongGap.lean/08-JumpLattice.letterProj_mem_constantsModE.md#frag-3e99f371) · `src/New/Congruences/Lifting/LongGap.lean`
-- [`phi_pow_smul_mem_pointsOver`](../SidePoints.lean/37-phi_pow_smul_mem_pointsOver.md#frag-98162e44) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`exists_isOperatorOfCost_and_mem_deepElements`](../SidePoints.lean/34-exists_isOperatorOfCost_and_mem_deepElements.md#frag-9ae76b47) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`mem_withOrders_of_le`](24-mem_withOrders_of_le.md#frag-e556f23c)
 - [`exists_sub_sum_smul_mem_withOrders_raiseOrder`](../HodgeExpansion.lean/27-exists_sub_sum_smul_mem_withOrders_raiseOrder.md#frag-f8fbc67f) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`JumpLattice.letterProj_mem_constantsModE`](../LongGap.lean/08-JumpLattice.letterProj_mem_constantsModE.md#frag-3e99f371) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`exists_isOperatorOfCost_and_mem_deepElements`](../SidePoints.lean/34-exists_isOperatorOfCost_and_mem_deepElements.md#frag-9ae76b47) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`phi_pow_smul_mem_pointsOver`](../SidePoints.lean/37-phi_pow_smul_mem_pointsOver.md#frag-98162e44) · `src/New/Congruences/Lifting/SidePoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-5653fef4"></a>
 ## 1 · `mem_withOrders_of_mem_hodgeFil` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b38460029104 noted=b38460029104 -->

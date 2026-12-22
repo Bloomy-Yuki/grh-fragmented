@@ -48,11 +48,11 @@ content_hash: 247efca1f013
 - [`thickeningOver`](../../../PadicComparison/HodgeTate/GenericFibre.lean/26-thickeningOver.md#frag-efd750b9) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 
 **Used by:**
-- [`projSpace.exists_relative_point_class`](12-projSpace.exists_relative_point_class.md#frag-0d5ec070)
-- [`projSpace.exists_hodgeTateMap_pointClass_line`](23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5)
+- [`pull_mk₀_comp_contractionPow_one_eq_pull_extClass_oneSubMu`](06-pull_mk0_comp_contractionPow_one_eq_pull_extClass_oneSubMu.md#frag-a84404ae)
 - [`hodgeTateMap_symbolClass`](07-hodgeTateMap_symbolClass.md#frag-9687f2db)
-- [`pull_mk₀_comp_contractionPow_one_eq_pull_extClass_oneSubMu`](06-pull_mk0_comp_contractionPow_one_eq_pull_extClass_oneSubMu.md#frag-a5e7d597)
+- [`projSpace.exists_relative_point_class`](12-projSpace.exists_relative_point_class.md#frag-0d5ec070)
 - [`unitsExtClass`](19-unitsExtClass.md#frag-baebca98)
+- [`projSpace.exists_hodgeTateMap_pointClass_line`](23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5)
 <!-- /frag:links -->
 
 <a id="frag-5826f1b9"></a>

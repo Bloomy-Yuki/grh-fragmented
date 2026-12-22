@@ -51,7 +51,7 @@ content_hash: 1343a03a8651
 ## 1 · `embedH_eq_one_of_mem_besselU0` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d3018fcd9eae noted=d3018fcd9eae -->

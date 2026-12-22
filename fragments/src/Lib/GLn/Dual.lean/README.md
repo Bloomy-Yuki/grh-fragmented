@@ -52,7 +52,7 @@
 | 40 | [`IsDualPairing.ofAlgForm_apply`](40-IsDualPairing.ofAlgForm_apply.md) | lemma | 1135–1139 | — | — | ⬜ | *not described yet* |
 | 41 | [`exists_isDualPairing_of_isHCParam`](41-exists_isDualPairing_of_isHCParam.md) | lemma | 1142–1221 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SchurNorm.lean](../SchurModule/SchurNorm.lean/README.md) · [BlockEmbeddings.lean](../../General/LinearAlgebra/BlockEmbeddings.lean/README.md) · [MatrixNormBounds.lean](../../General/LinearAlgebra/MatrixNormBounds.lean/README.md)
+**Uses files:** [`src/Lib/GLn/SchurModule/SchurNorm.lean`](../SchurModule/SchurNorm.lean/README.md) · [`src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`](../../General/LinearAlgebra/BlockEmbeddings.lean/README.md) · [`src/Lib/General/LinearAlgebra/MatrixNormBounds.lean`](../../General/LinearAlgebra/MatrixNormBounds.lean/README.md)
 
-**Used by files:** [AuxiliaryPair.lean](../../../New/UpperBound/Objects/AuxiliaryPair.lean/README.md) · [ShortColumns.lean](../../../New/UpperBound/Size/ShortColumns.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Objects/AuxiliaryPair.lean`](../../../New/UpperBound/Objects/AuxiliaryPair.lean/README.md) · [`src/New/UpperBound/Size/ShortColumns.lean`](../../../New/UpperBound/Size/ShortColumns.lean/README.md)
 <!-- /frag:index -->

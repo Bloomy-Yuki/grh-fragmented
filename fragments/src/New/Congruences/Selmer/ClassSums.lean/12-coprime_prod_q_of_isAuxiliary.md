@@ -46,10 +46,10 @@ content_hash: 898d59180d0f
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`norm_apply_twist`](../LValueSystems.lean/13-norm_apply_twist.md#frag-11835740) · `src/New/Congruences/Selmer/LValueSystems.lean`
 - [`New.Selmer.exists_mFoldTwist_hasDenominatorsLe`](../../FitTwistsExist.lean/19-New.Selmer.exists_mFoldTwist_hasDenominatorsLe.md#frag-5b69adbd) · `src/New/Congruences/FitTwistsExist.lean`
 - [`tameCharOfAuxiliary`](13-tameCharOfAuxiliary.md#frag-ecded894)
 - [`exists_groupRingEval_eq_of_isIntegralMeasure`](../LValueSystems.lean/10-exists_groupRingEval_eq_of_isIntegralMeasure.md#frag-eced120c) · `src/New/Congruences/Selmer/LValueSystems.lean`
+- [`norm_apply_twist`](../LValueSystems.lean/13-norm_apply_twist.md#frag-11835740) · `src/New/Congruences/Selmer/LValueSystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-28a2b310"></a>

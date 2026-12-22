@@ -57,7 +57,7 @@ content_hash: 4550cd44fb4b
 ## 1 · `mem_zeroTermLattice_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a52d83ffd6a8 noted=a52d83ffd6a8 -->

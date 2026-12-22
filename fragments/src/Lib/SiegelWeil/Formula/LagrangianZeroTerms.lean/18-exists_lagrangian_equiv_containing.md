@@ -52,9 +52,9 @@ content_hash: 9877d500d108
 - [`zeroTerm_lagrangian_eq_theta`](12-zeroTerm_lagrangian_eq_theta.md#frag-1e63eca7)
 
 **Used by:**
+- [`New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm`](../WeilRange.lean/12-New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm.md#frag-e96b43e4) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`New.SiegelWeil.exists_lagrangian_equiv_col_mem`](../WeilRange.lean/13-New.SiegelWeil.exists_lagrangian_equiv_col_mem.md#frag-2349212a) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`New.SiegelWeil.siegel_weil`](../WeilRange.lean/16-New.SiegelWeil.siegel_weil.md#frag-b9f90c00) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm`](../WeilRange.lean/12-New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm.md#frag-e96b43e4) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 <!-- /frag:links -->
 
 <a id="frag-652a981b"></a>

@@ -42,16 +42,16 @@ content_hash: 7f0704b49f10
 - [`LocInt`, `LocField`](04-LocField-and-5-more.md#frag-185d96c8)
 
 **Used by:**
-- [`exists_place_generates_of_notMem_latticeMinus`](../../../../New/UpperBound/Seesaw/StandardLines.lean/22-exists_place_generates_of_notMem_latticeMinus.md#frag-04f895d1) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`mem_span_iff_valuation_le`](../../Unitary/CongruenceLevels.lean/06-mem_span_iff_valuation_le.md#frag-100d874e) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
-- [`genIndex_locIdele_of_v_eq_exp_neg_one`](../IdeleModulus.lean/13-genIndex_locIdele_of_v_eq_exp_neg_one.md#frag-1f4f64f1) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
-- [`exists_dvd_dvd_mul_adeleMap_eq`](../../../GaloisRep/Hilbert90/UnitaryGroups.lean/15-exists_dvd_dvd_mul_adeleMap_eq.md#frag-36425175) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
 - [`exists_dvd_algebraMap_sub`](59-exists_dvd_algebraMap_sub.md#frag-45574da5)
-- [`under_span_singleton_of_v_eq`](../LocalFactors.lean/03-under_span_singleton_of_v_eq.md#frag-4f551043) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
-- [`isValuationPair_Ô`](../IdeleModulus.lean/10-isValuationPair_O.md#frag-785a7b1f) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`isUnit_Ô`](75-isUnit_O.md#frag-79de87ec)
-- [`exists_levelGU_invTransposeGL_le`](../../../GaloisRep/Main/CuspidalTypes.lean/06-exists_levelGU_invTransposeGL_le.md#frag-c827c2ba) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
+- [`isValuationPair_Ô`](../IdeleModulus.lean/10-isValuationPair_O.md#frag-785a7b1f) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
+- [`genIndex_locIdele_of_v_eq_exp_neg_one`](../IdeleModulus.lean/13-genIndex_locIdele_of_v_eq_exp_neg_one.md#frag-1f4f64f1) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
+- [`under_span_singleton_of_v_eq`](../LocalFactors.lean/03-under_span_singleton_of_v_eq.md#frag-4f551043) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`mem_span_iff_valuation_le`](../../Unitary/CongruenceLevels.lean/06-mem_span_iff_valuation_le.md#frag-100d874e) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`dvd_iff_reduceAt_eq_zero`](../../Unitary/CongruenceLevels.lean/30-dvd_iff_reduceAt_eq_zero.md#frag-d034fbc1) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`exists_dvd_dvd_mul_adeleMap_eq`](../../../GaloisRep/Hilbert90/UnitaryGroups.lean/15-exists_dvd_dvd_mul_adeleMap_eq.md#frag-36425175) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
+- [`exists_levelGU_invTransposeGL_le`](../../../GaloisRep/Main/CuspidalTypes.lean/06-exists_levelGU_invTransposeGL_le.md#frag-c827c2ba) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
+- [`exists_place_generates_of_notMem_latticeMinus`](../../../../New/UpperBound/Seesaw/StandardLines.lean/22-exists_place_generates_of_notMem_latticeMinus.md#frag-04f895d1) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 <!-- /frag:links -->
 
 <a id="frag-635f71fb"></a>

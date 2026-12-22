@@ -47,7 +47,7 @@ content_hash: 0f8de0c47c1a
 ## 1 · `sigmaFinite_orbitMeasure` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2ae4553fa007 noted=2ae4553fa007 -->

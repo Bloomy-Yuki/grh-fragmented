@@ -49,7 +49,7 @@ content_hash: d9f819c1f1a1
 ## 1 · `mul_sq_le_cube` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ea904f33126e noted=ea904f33126e -->

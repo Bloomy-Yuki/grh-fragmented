@@ -40,15 +40,15 @@ content_hash: f134322e4c17
 
 **Used by:**
 - [`IsCouplingFamily.norm_coeff_powerDegree`](../Couplings.lean/14-IsCouplingFamily.norm_coeff_powerDegree.md#frag-c2a30f41) · `src/New/Derivatives/Sharpness/Couplings.lean`
-- [`leastValLE_zero_of_span`](31-leastValLE_zero_of_span.md#frag-d2bf53ad)
 - [`IsLowestTerm.pow`](05-IsLowestTerm.pow.md#frag-e7cad332)
+- [`leastValLE_zero_of_span`](31-leastValLE_zero_of_span.md#frag-d2bf53ad)
 <!-- /frag:links -->
 
 <a id="frag-bf239d3c"></a>
 ## 1 · `IsLowestTerm.prod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=252c6d29594f noted=252c6d29594f -->

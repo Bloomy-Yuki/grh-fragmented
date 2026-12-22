@@ -41,19 +41,19 @@ content_hash: 48680b484029
 - [`Seesaw.poleColumn`, `Seesaw.poleRow`](04-Seesaw.poleColumn-and-1-more.md#frag-5def1ecb)
 
 **Used by:**
-- [`doubleLiftGluing_eq_sum_schrodingerOpAt`](26-doubleLiftGluing_eq_sum_schrodingerOpAt.md#frag-4006f9ee)
-- [`arrowTensor_doubleLiftGluing`](../../Seesaw/NeighbourVacuum.lean/13-arrowTensor_doubleLiftGluing.md#frag-5b35f126) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
-- [`gluedDoubleLiftDatum`](48-gluedDoubleLiftDatum-and-8-more.md#frag-b94b522b)
-- [`gluedDoubleLiftDatum_translateDatum`](../../Divisibility/ChainDatumExpansion.lean/07-gluedDoubleLiftDatum_translateDatum.md#frag-d15061e7) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`vacuumProjFinPart_gluedDoubleLiftDatum`](../../Divisibility/ChainDatumExpansion.lean/05-vacuumProjFinPart_gluedDoubleLiftDatum.md#frag-eee71051) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`gluedDoubleLiftDatum_translateDatum`](../../Divisibility/ChainDatumExpansion.lean/07-gluedDoubleLiftDatum_translateDatum.md#frag-d15061e7) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`doubleLiftGluing_eq_sum_schrodingerOpAt`](26-doubleLiftGluing_eq_sum_schrodingerOpAt.md#frag-4006f9ee)
+- [`gluedDoubleLiftDatum`](48-gluedDoubleLiftDatum-and-8-more.md#frag-b94b522b)
 - [`gluedTranslate`](../../Seesaw/NeighbourVacuum.lean/03-gluedTranslate.md#frag-f99cace8) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`arrowTensor_doubleLiftGluing`](../../Seesaw/NeighbourVacuum.lean/13-arrowTensor_doubleLiftGluing.md#frag-5b35f126) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
 <!-- /frag:links -->
 
 <a id="frag-8542a171"></a>
 ## 1 · `Seesaw.doubleLiftGluing` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=903486cd04ed noted=903486cd04ed -->

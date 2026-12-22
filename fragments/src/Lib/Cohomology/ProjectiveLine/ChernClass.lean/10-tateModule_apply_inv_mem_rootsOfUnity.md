@@ -50,7 +50,7 @@ content_hash: e611cfe61329
 ## 1 · `tateModule_apply_inv_mem_rootsOfUnity` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ae8e965669eb noted=ae8e965669eb -->

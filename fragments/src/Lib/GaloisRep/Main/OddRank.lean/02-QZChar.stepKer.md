@@ -42,23 +42,23 @@ content_hash: b6dd4c51a361
 - [`QZChar.symmetrise`](../../../ClassField/Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada) · `src/Lib/ClassField/Grunwald.lean`
 
 **Used by:**
-- [`QZChar.stepKer_le_fixingSubgroup`, `QZChar.isOpen_stepKer`](03-QZChar.isOpen_stepKer-and-1-more.md#frag-0f9db60e)
-- [`IsWeakBaseChange.hasHeckePolyAt_of_decompGroup_le`](07-IsWeakBaseChange.hasHeckePolyAt_of_decompGroup_le.md#frag-44dad832)
-- [`QZChar.stepKerInclusion`](04-QZChar.stepKerInclusion.md#frag-63f226a6)
-- [`IsWeakBaseChange.descendsAt`](10-IsWeakBaseChange.descendsAt.md#frag-768a6322)
-- [`New.GaloisRep.sphericalCompat_of_odd`](15-New.GaloisRep.sphericalCompat_of_odd.md#frag-b1e52741)
-- [`GaloisRep.DescendsAt`](05-GaloisRep.DescendsAt.md#frag-c48bbef0)
-- [`IsWeakBaseChange.isCompatibleAt_of_attached`](11-IsWeakBaseChange.isCompatibleAt_of_attached.md#frag-d71eb481)
-- [`IsPlaceOver.isMatched_of_decompGroup_le`](06-IsPlaceOver.isMatched_of_decompGroup_le.md#frag-e602a04d)
-- [`IsWeakBaseChange.attached_comp_stepKerInclusion`](09-IsWeakBaseChange.attached_comp_stepKerInclusion.md#frag-eaa4904a)
 - [`New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one`](../../LocalGlobal/LabelCompatibility.lean/14-New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one.md#frag-f82f84b6) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`QZChar.isOpen_stepKer`, `QZChar.stepKer_le_fixingSubgroup`](03-QZChar.isOpen_stepKer-and-1-more.md#frag-7bf0412b)
+- [`QZChar.stepKerInclusion`](04-QZChar.stepKerInclusion.md#frag-63f226a6)
+- [`GaloisRep.DescendsAt`](05-GaloisRep.DescendsAt.md#frag-c48bbef0)
+- [`IsPlaceOver.isMatched_of_decompGroup_le`](06-IsPlaceOver.isMatched_of_decompGroup_le.md#frag-e602a04d)
+- [`IsWeakBaseChange.hasHeckePolyAt_of_decompGroup_le`](07-IsWeakBaseChange.hasHeckePolyAt_of_decompGroup_le.md#frag-44dad832)
+- [`IsWeakBaseChange.attached_comp_stepKerInclusion`](09-IsWeakBaseChange.attached_comp_stepKerInclusion.md#frag-f9f04315)
+- [`IsWeakBaseChange.descendsAt`](10-IsWeakBaseChange.descendsAt.md#frag-768a6322)
+- [`IsWeakBaseChange.isCompatibleAt_of_attached`](11-IsWeakBaseChange.isCompatibleAt_of_attached.md#frag-d71eb481)
+- [`New.GaloisRep.sphericalCompat_of_odd`](15-New.GaloisRep.sphericalCompat_of_odd.md#frag-b1e52741)
 <!-- /frag:links -->
 
 <a id="frag-7fdfcf97"></a>
 ## 1 · `QZChar.stepKer` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d034046b6b7a noted=d034046b6b7a -->

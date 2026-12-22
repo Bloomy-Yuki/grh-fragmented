@@ -49,23 +49,23 @@ content_hash: beca5a11434d
 
 **Used by:**
 - [`weylGauge_embFin`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/04-weylGauge_embFin.md#frag-3a3da943) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`comp_weightRep_eq_weylRep_mulVec`](../../../GaloisRep/WeightCongruence.lean/04-comp_weightRep_eq_weylRep_mulVec.md#frag-59d583cf) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [`adeleExtension_star`](35-adeleExtension_star.md#frag-5d39aa25)
+- [`comp_weightRep_eq_weylRep_mulVec`](../../../GaloisRep/WeightCongruence.lean/04-comp_weightRep_eq_weylRep_mulVec.md#frag-59d583cf) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [`norm_periodFactor_mul_daggerForms_le_one`](../../../../New/Derivatives/Vacuum/Scale.lean/06-norm_periodFactor_mul_daggerForms_le_one.md#frag-86f2da32) · `src/New/Derivatives/Vacuum/Scale.lean`
-- [`exists_avatar`](../../../PadicHodge/Characters.lean/02-exists_avatar.md#frag-ed925841) · `src/Lib/PadicHodge/Characters.lean`
 - [`padicComponents`](../../../GaloisRep/WeightCongruence.lean/02-padicComponents.md#frag-ee6954db) · `src/Lib/GaloisRep/WeightCongruence.lean`
-- [`AutChar.HasWeight.norm_apply_detFin_eq_one`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/22-AutChar.HasWeight.norm_apply_detFin_eq_one.md#frag-b61bccf8) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
+- [`exists_avatar`](../../../PadicHodge/Characters.lean/02-exists_avatar.md#frag-ed925841) · `src/Lib/PadicHodge/Characters.lean`
 - [`norm_padic_eq_prod`](../../HeckeCharacter/AlgebraicValues.lean/05-norm_padic_eq_prod.md#frag-bb0682b7) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
-- [`IsMarked.norm_baseChange_atUniformizer`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/18-IsMarked.norm_baseChange_atUniformizer.md#frag-bc6ad73b) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`norm_padic_eq_one`](../../HeckeCharacter/AlgebraicValues.lean/06-norm_padic_eq_one.md#frag-c65cfb1c) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
+- [`IsMarked.norm_baseChange_atUniformizer`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/18-IsMarked.norm_baseChange_atUniformizer.md#frag-bc6ad73b) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`AutChar.HasWeight.norm_apply_detFin_eq_one`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/22-AutChar.HasWeight.norm_apply_detFin_eq_one.md#frag-b61bccf8) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
+- [`exists_norm_adeleExtension_alpha_mul_eq_one`](../../../../New/Derivatives/Vacuum/TightFrames.lean/08-exists_norm_adeleExtension_alpha_mul_eq_one.md#frag-4ad670d3) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`span_vacuumRoot_eq`](../../../../New/Derivatives/Vacuum/TightFrames.lean/14-span_vacuumRoot_eq.md#frag-525391e0) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`norm_periodFactor_mul_conj_le_one`](../../../../New/Derivatives/Vacuum/TightFrames.lean/15-norm_iota_periodFactor-and-1-more.md#frag-e2820f72) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`norm_iota_periodFactor_eq_one`](../../../../New/Derivatives/Vacuum/TightFrames.lean/16-norm_iota_periodFactor_eq_one.md#frag-10fbe522) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`norm_mul_det_flipScalar_zpow_le_one`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/06-norm_mul_det_flipScalar_zpow_le_one.md#frag-22a0e537) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`exists_norm_adeleExtension_alpha_mul_eq_one`](../../../../New/Derivatives/Vacuum/TightFrames.lean/08-exists_norm_adeleExtension_alpha_mul_eq_one.md#frag-4ad670d3) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`norm_weylRep_mulVec_det_smul_weylEval_le_one`](../../../../New/UpperBound/Size/ShortColumns.lean/09-norm_weylRep_mulVec_det_smul_weylEval_le_one.md#frag-4d563ca3) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`span_vacuumRoot_eq`](../../../../New/Derivatives/Vacuum/TightFrames.lean/14-span_vacuumRoot_eq.md#frag-525391e0) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`norm_schur_inv_cols_le_weylGauge`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/13-norm_schur_inv_cols_le_weylGauge.md#frag-68be0f2d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`norm_shortRows_mul_transpose_le_one`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/07-norm_shortRows_mul_transpose_le_one.md#frag-9f454e31) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
-- [`norm_periodFactor_mul_conj_le_one`](../../../../New/Derivatives/Vacuum/TightFrames.lean/15-norm_iota_periodFactor-and-1-more.md#frag-e2820f72) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`norm_schur_inv_cols_le_weylGauge`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/13-norm_schur_inv_cols_le_weylGauge.md#frag-68be0f2d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`norm_weylRep_mulVec_det_smul_weylEval_le_one`](../../../../New/UpperBound/Size/ShortColumns.lean/09-norm_weylRep_mulVec_det_smul_weylEval_le_one.md#frag-4d563ca3) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-e674b38f"></a>

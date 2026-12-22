@@ -48,7 +48,7 @@ content_hash: 5ef0518335eb
 ## 1 · `continuous_unipotentChar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c390cf1f3c4b noted=c390cf1f3c4b -->

@@ -47,7 +47,7 @@ content_hash: da40582fc306
 ## 1 · `exists_residue_log` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b25a9126aa32 noted=b25a9126aa32 -->

@@ -39,30 +39,30 @@ content_hash: 87a1342ab7d0
 - [`CMType`, `𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`exists_isBoundedDualBasis`](../FiniteVolume.lean/10-exists_isBoundedDualBasis.md#frag-1714416e) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
-- [`dyadicDiag_inv_mem`, `dyadicDiag_inv_mulVec_apply`](11-ideleAbs_det_dyadicDiag_natCast-and-3-more.md#frag-1b1e04c0)
+- [`exists_mul_twoAtInfinity_pow_mul_eq_toAdele`](../FiniteVolume.lean/02-exists_mul_twoAtInfinity_pow_mul_eq_toAdele.md#frag-9918a49f) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`isCompact_setOf_le_ideleAbs_det`](../FiniteVolume.lean/03-isCompact_setOf_le_ideleAbs_det.md#frag-26e6d5c7) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`exists_compact_gram_entry`](../FiniteVolume.lean/04-exists_compact_gram_entry.md#frag-34681e4a) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
-- [`Space.exists_isCompact_gram_entry_mem`](../FiniteVolume.lean/19-Space.exists_isCompact_gram_entry_mem.md#frag-3fa32792) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
-- [`Core.encard_hermitian_le`](../FiniteVolume.lean/14-Core.encard_hermitian_le.md#frag-43d6da6f) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`exists_isCompact_profileBases`](../FiniteVolume.lean/05-exists_isCompact_profileBases.md#frag-442ec6d3) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
-- [`New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub`](../../../SiegelWeil/Formula/WeilRange.lean/10-New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub.md#frag-4f7ad37b) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`star_dyadicDiag_inv_mul_projectionOff`](../FiniteVolume.lean/09-star_dyadicDiag_inv_mul_projectionOff.md#frag-67f616f4) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
-- [`dyadicDiag_toNat_inv_mulVec_add_mem`](28-dyadicDiag_toNat_inv_mulVec_add_mem.md#frag-7d74761f)
-- [`encard_le_of_dyadic_box`](29-encard_le_of_dyadic_box.md#frag-90e6034d)
-- [`New.Core.exists_eq_zero_of_zpow_mul_mem`](30-New.Core.exists_eq_zero_of_zpow_mul_mem.md#frag-92d552f1)
-- [`exists_mul_twoAtInfinity_pow_mul_eq_toAdele`](../FiniteVolume.lean/02-exists_mul_twoAtInfinity_pow_mul_eq_toAdele.md#frag-9918a49f) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
-- [`dyadicDiag`](08-dyadicDiag-and-1-more.md#frag-9adb6295)
+- [`star_dyadicDiag_inv_mul_projectionOff`](../FiniteVolume.lean/09-star_dyadicDiag_inv_mul_projectionOff.md#frag-d59ac6ad) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`exists_isBoundedDualBasis`](../FiniteVolume.lean/10-exists_isBoundedDualBasis.md#frag-1714416e) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`Core.encard_hermitian_le`](../FiniteVolume.lean/14-Core.encard_hermitian_le.md#frag-fc8f0af9) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`Space.exists_isCompact_gram_entry_mem`](../FiniteVolume.lean/19-Space.exists_isCompact_gram_entry_mem.md#frag-3fa32792) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`Space.lintegral_ne_top_of_le_encard_profileBases`](../FiniteVolume.lean/23-Space.lintegral_ne_top_of_le_encard_profileBases.md#frag-e6a76e45) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
-- [`New.SiegelWeil.lCoord_mul_levi_dyadicDiag`](../../../SiegelWeil/Formula/WeilRange.lean/09-New.SiegelWeil.lCoord_mul_levi_dyadicDiag.md#frag-ea42ba1e) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`dyadicDiag`](08-dyadicDiag-and-1-more.md#frag-9adb6295)
 - [`ideleAbs_det_dyadicDiag`](10-ideleAbs_det_dyadicDiag.md#frag-ff9ee629)
+- [`dyadicDiag_inv_mem`, `dyadicDiag_inv_mulVec_apply`](11-ideleAbs_det_dyadicDiag_natCast-and-3-more.md#frag-1b1e04c0)
+- [`dyadicDiag_toNat_inv_mulVec_add_mem`](28-dyadicDiag_toNat_inv_mulVec_add_mem.md#frag-c8dfb390)
+- [`encard_le_of_dyadic_box`](29-encard_le_of_dyadic_box.md#frag-90e6034d)
+- [`New.Core.exists_eq_zero_of_zpow_mul_mem`](30-New.Core.exists_eq_zero_of_zpow_mul_mem.md#frag-c757be61)
+- [`New.SiegelWeil.lCoord_mul_levi_dyadicDiag`](../../../SiegelWeil/Formula/WeilRange.lean/09-New.SiegelWeil.lCoord_mul_levi_dyadicDiag.md#frag-ea42ba1e) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub`](../../../SiegelWeil/Formula/WeilRange.lean/10-New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub.md#frag-4f7ad37b) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 <!-- /frag:links -->
 
 <a id="frag-b3d301d0"></a>
 ## 1 · `twoAtInfinity` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2abb66b0bb27 noted=2abb66b0bb27 -->

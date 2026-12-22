@@ -39,13 +39,13 @@ content_hash: 5fbad06f6357
 - [`relLength`](02-DVR-and-8-more.md#frag-dc015919)
 
 **Used by:**
-- [`relLength_mono`](10-relLength_mono-and-3-more.md#frag-082ef73b)
-- [`IsTiedPrimes.relLength_tied_le_sum_ker`](../../../../New/Congruences/Selmer/Untied.lean/21-IsTiedPrimes.relLength_tied_le_sum_ker.md#frag-39b37745) · `src/New/Congruences/Selmer/Untied.lean`
-- [`exists_length_localCocycles_tied_le`](../../../../New/Congruences/Selmer/Count.lean/14-exists_length_localCocycles_tied_le.md#frag-4a3e1daa) · `src/New/Congruences/Selmer/Count.lean`
 - [`length_localCocycles_le`](../../../ClassField/GaloisCohomology/TameSelmerCocycles.lean/09-length_localCocycles_le.md#frag-7037e816) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
+- [`relLength_mono`](10-relLength_mono-and-3-more.md#frag-082ef73b)
 - [`relLength_torsionBy_le_length_shaOdd`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/05-relLength_torsionBy_le_length_shaOdd.md#frag-cc0ba185) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
-- [`congruenceTerm_le`](../../../../New/Congruences/Selmer/SelmerData.lean/37-congruenceTerm_le.md#frag-d583a8a7) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`hasTriangleCost_tateTwist`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/06-hasTriangleCost_tateTwist.md#frag-d7897b14) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
+- [`exists_length_localCocycles_tied_le`](../../../../New/Congruences/Selmer/Count.lean/14-exists_length_localCocycles_tied_le.md#frag-4a3e1daa) · `src/New/Congruences/Selmer/Count.lean`
+- [`congruenceTerm_le`](../../../../New/Congruences/Selmer/SelmerData.lean/37-congruenceTerm_le.md#frag-d583a8a7) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`IsTiedPrimes.relLength_tied_le_sum_ker`](../../../../New/Congruences/Selmer/Untied.lean/21-IsTiedPrimes.relLength_tied_le_sum_ker.md#frag-39b37745) · `src/New/Congruences/Selmer/Untied.lean`
 <!-- /frag:links -->
 
 <a id="frag-62268ef2"></a>

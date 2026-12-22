@@ -40,20 +40,20 @@ content_hash: d75f6950943e
 - [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 
 **Used by:**
-- [`planeConstantTerm`](../LargeSideConstantTerm.lean/05-planeConstantTerm.md#frag-3d10d028) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`constTermAt_eq_integral`](05-constTermAt_eq_integral.md#frag-f7d5ab9a)
 - [`hasSum_constTermAt`](06-hasSum_constTermAt.md#frag-8244f75d)
 - [`integral_thetaIntegral_lineRadical`](09-integral_thetaIntegral_lineRadical.md#frag-872ecc25)
+- [`planeConstantTerm`](../LargeSideConstantTerm.lean/05-planeConstantTerm.md#frag-3d10d028) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`integral_thetaSmall_lineRadical_eq_mul_thetaSmall`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/14-integral_thetaSmall_lineRadical_eq_mul_thetaSmall.md#frag-bff12f88) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`RowColExchangeIdentity.of_planeConstantTerm_eq`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/16-RowColExchangeIdentity.of_planeConstantTerm_eq.md#frag-e472cec2) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`exists_equalRankThetaRatio_add_plane`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/22-exists_equalRankThetaRatio_add_plane.md#frag-f3a4aee8) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`constTermAt_eq_integral`](05-constTermAt_eq_integral.md#frag-f7d5ab9a)
 <!-- /frag:links -->
 
 <a id="frag-0c793e58"></a>
 ## 1 · `radicalMeasure` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5adbf858da95 noted=5adbf858da95 -->

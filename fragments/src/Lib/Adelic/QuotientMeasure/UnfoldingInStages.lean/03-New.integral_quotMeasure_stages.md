@@ -43,8 +43,8 @@ content_hash: 0215e453d88c
 **Used by:**
 - [`New.integral_quotMeasure_eq_integral_cosetMeasure`](05-New.integral_quotMeasure_eq_integral_cosetMeasure.md#frag-ccfc2808)
 - [`New.integral_quotMeasure_eq_integral_cosetMeasure_prod`](09-New.integral_quotMeasure_eq_integral_cosetMeasure_prod.md#frag-d9ae16a5)
-- [`integral_quotMeasure_eq_integral_withDensity`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/12-integral_quotMeasure_eq_integral_withDensity.md#frag-e3a79efa) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
 - [`New.integral_quotMeasure_eq_zero_of_mean`](11-New.integral_quotMeasure_eq_zero_of_mean.md#frag-fcda5b26)
+- [`integral_quotMeasure_eq_integral_withDensity`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/12-integral_quotMeasure_eq_integral_withDensity.md#frag-e3a79efa) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
 <!-- /frag:links -->
 
 <a id="frag-ce9068f5"></a>

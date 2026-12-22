@@ -44,12 +44,12 @@ content_hash: 86be3ce8929e
 - [`landsIn_iff_mem`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-deb58cd8) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`New.Variety.Model.jumpsRelAt_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/09-New.Variety.Model.jumpsRelAt_of_isEigenQuotient.md#frag-11aa88dc) · `src/Lib/Shimura/Eigenspace.lean`
-- [`New.Variety.Model.isNullHecke_mul_of_kills_weight`](../../../Shimura/Eigenspace.lean/08-New.Variety.Model.isNullHecke_mul_of_kills_weight.md#frag-5769f996) · `src/Lib/Shimura/Eigenspace.lean`
-- [`New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/11-New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient.md#frag-a3498b16) · `src/Lib/Shimura/Eigenspace.lean`
-- [`New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/10-New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient.md#frag-d203476d) · `src/Lib/Shimura/Eigenspace.lean`
-- [`New.Variety.Model.exists_galois_rep`](../../../Shimura/Eigenspace.lean/12-New.Variety.Model.exists_galois_rep.md#frag-e984c15f) · `src/Lib/Shimura/Eigenspace.lean`
 - [`New.Variety.exists_hasHodgeTateWeight`](../../../PadicComparison/HodgeTate/PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-f01d5b29) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`New.Variety.Model.isNullHecke_mul_of_kills_weight`](../../../Shimura/Eigenspace.lean/08-New.Variety.Model.isNullHecke_mul_of_kills_weight.md#frag-5769f996) · `src/Lib/Shimura/Eigenspace.lean`
+- [`New.Variety.Model.jumpsRelAt_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/09-New.Variety.Model.jumpsRelAt_of_isEigenQuotient.md#frag-11aa88dc) · `src/Lib/Shimura/Eigenspace.lean`
+- [`New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/10-New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient.md#frag-d203476d) · `src/Lib/Shimura/Eigenspace.lean`
+- [`New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/11-New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient.md#frag-a3498b16) · `src/Lib/Shimura/Eigenspace.lean`
+- [`New.Variety.Model.exists_galois_rep`](../../../Shimura/Eigenspace.lean/12-New.Variety.Model.exists_galois_rep.md#frag-e984c15f) · `src/Lib/Shimura/Eigenspace.lean`
 <!-- /frag:links -->
 
 <a id="frag-f9a9d01b"></a>

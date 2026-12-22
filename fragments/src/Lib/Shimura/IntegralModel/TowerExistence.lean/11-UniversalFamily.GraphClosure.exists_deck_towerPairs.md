@@ -56,7 +56,7 @@ content_hash: 2a611b2c6128
 ## 1 · `UniversalFamily.GraphClosure.exists_deck_towerPairs` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ff1253a31925 noted=ff1253a31925 -->

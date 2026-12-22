@@ -46,20 +46,20 @@ content_hash: a6d521751637
 - [`OC.toPadicIntAlgHom`](07-OC.toPadicIntAlgHom.md#frag-d8a7e435)
 
 **Used by:**
-- [`mem_span_pow_of_p_pow_dvd`](24-mem_span_pow_of_p_pow_dvd.md#frag-00d7dad4)
 - [`thetaAmax_algebraMap`, `thetaBPlus_algebraMap_Amax`, `thetaBPlus_ainf`](19-thetaAmax_algebraMap-and-2-more.md#frag-5d253e8c)
 - [`thetaBPlus_surjective`](20-thetaBPlus_surjective.md#frag-ac29f1d6)
+- [`mem_span_pow_of_p_pow_dvd`](24-mem_span_pow_of_p_pow_dvd.md#frag-00d7dad4)
 - [`instance : CharZero Amax`](49-instance-IsDiscreteValuationRing-BdRPlus-and-4-more.md#frag-aff5648b)
-- [`BdRPlus.isUnit_iff`](44-BdRPlus.isUnit_iff.md#frag-0b7f0b7e)
-- [`Lift.Chart.IsChartOf.dvd_extendToBPlus`](../../Crystalline/FixedRatios.lean/05-Lift.Chart.IsChartOf.dvd_extendToBPlus.md#frag-263f5faa) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
 - [`exists_period_of_character`](../../Characters.lean/29-exists_period_of_character.md#frag-30ad9b92) · `src/Lib/PadicHodge/Characters.lean`
-- [`tau_mul_z_dvd_smul_sub`](../../RadiusLemma.lean/08-tau_mul_z_dvd_smul_sub.md#frag-46ea0f34) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero`](35-BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero.md#frag-976a8e9a)
-- [`tau_pow_dvd_of_frobEnd_tau_pow_dvd`](../../Kisin/PeriodMatrixBasis.lean/05-tau_pow_dvd_of_frobEnd_tau_pow_dvd.md#frag-9e083542) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`jump_eq_jump_one_of_period`](../../Characters.lean/31-jump_eq_jump_one_of_period.md#frag-a145b33f) · `src/Lib/PadicHodge/Characters.lean`
+- [`Lift.Chart.IsChartOf.dvd_extendToBPlus`](../../Crystalline/FixedRatios.lean/05-Lift.Chart.IsChartOf.dvd_extendToBPlus.md#frag-263f5faa) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
+- [`tau_pow_dvd_of_frobEnd_tau_pow_dvd`](../../Kisin/PeriodMatrixBasis.lean/05-tau_pow_dvd_of_frobEnd_tau_pow_dvd.md#frag-9e083542) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero`](35-BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero.md#frag-976a8e9a)
+- [`thetaBPlus_eq_zero_iff`](36-thetaBPlus_eq_zero_iff.md#frag-ff7dccfe)
 - [`thetaBdR_algebraMap_BPlus`](41-thetaBdR_algebraMap_BPlus-and-3-more.md#frag-eeee0c62)
 - [`thetaBdR_eq_zero_iff`](43-thetaBdR_eq_zero_iff.md#frag-f61f720f)
-- [`thetaBPlus_eq_zero_iff`](36-thetaBPlus_eq_zero_iff.md#frag-ff7dccfe)
+- [`BdRPlus.isUnit_iff`](44-BdRPlus.isUnit_iff.md#frag-0b7f0b7e)
+- [`tau_mul_z_dvd_smul_sub`](../../RadiusLemma.lean/08-tau_mul_z_dvd_smul_sub.md#frag-46ea0f34) · `src/Lib/PadicHodge/RadiusLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-e0143e50"></a>

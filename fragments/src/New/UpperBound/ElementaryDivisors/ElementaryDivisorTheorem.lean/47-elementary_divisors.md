@@ -56,8 +56,8 @@ content_hash: fa787f119649
 - [`regroup_surjective`](10-regroup_apply-and-1-more.md#frag-e313a9bf)
 
 **Used by:**
-- [`elementary_divisors_length`](48-elementary_divisors_length.md#frag-b345a07e)
 - [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](../../Divisibility/HeckeEdges.lean/36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`elementary_divisors_length`](48-elementary_divisors_length.md#frag-b345a07e)
 <!-- /frag:links -->
 
 <a id="frag-6efa2d7e"></a>

@@ -41,14 +41,14 @@ content_hash: 8463d490dde1
 
 **Used by:**
 - [`exists_isKilledBy_tateDual_tensor`](../../../ClassField/LocalDuality/CrystallineDuality.lean/21-exists_isKilledBy_tateDual_tensor.md#frag-112cb1c6) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`PolyKillsAt.twist`](../../Characters.lean/15-PolyKillsAt.twist.md#frag-1b12076e) · `src/Lib/PadicHodge/Characters.lean`
-- [`baseChangePairing_mem_fixedPeriods`](../Regularity.lean/24-baseChangePairing_mem_fixedPeriods.md#frag-4944f7b5) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
-- [`baseChangePairing_map_of_map_mul`](24-baseChangePairing_map_of_map_mul.md#frag-4f614939)
-- [`linearFrob_baseChangePairing`](../Regularity.lean/26-linearFrob_baseChangePairing.md#frag-6ccc9c8a) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
-- [`baseChangePairing_map`](25-baseChangePairing_map.md#frag-812e9dbf)
-- [`IsAdmissible.of_bilinear`](../Regularity.lean/25-IsAdmissible.of_bilinear.md#frag-bd5400bc) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
-- [`IsAdmissible.of_pairing`](../Regularity.lean/27-IsAdmissible.of_pairing.md#frag-f3835dc8) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`pair`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-fc54f9a4) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
+- [`PolyKillsAt.twist`](../../Characters.lean/15-PolyKillsAt.twist.md#frag-1b12076e) · `src/Lib/PadicHodge/Characters.lean`
+- [`baseChangePairing_map_of_map_mul`](24-baseChangePairing_map_of_map_mul.md#frag-4f614939)
+- [`baseChangePairing_map`](25-baseChangePairing_map.md#frag-812e9dbf)
+- [`baseChangePairing_mem_fixedPeriods`](../Regularity.lean/24-baseChangePairing_mem_fixedPeriods.md#frag-4944f7b5) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`IsAdmissible.of_bilinear`](../Regularity.lean/25-IsAdmissible.of_bilinear.md#frag-bd5400bc) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`linearFrob_baseChangePairing`](../Regularity.lean/26-linearFrob_baseChangePairing.md#frag-6ccc9c8a) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`IsAdmissible.of_pairing`](../Regularity.lean/27-IsAdmissible.of_pairing.md#frag-f3835dc8) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 <!-- /frag:links -->
 
 <a id="frag-482bf832"></a>

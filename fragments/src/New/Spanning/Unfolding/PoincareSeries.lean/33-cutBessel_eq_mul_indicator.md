@@ -57,7 +57,7 @@ content_hash: af8849a55d47
 ## 1 · `cutBessel_eq_mul_indicator` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8e8888fc3d75 noted=8e8888fc3d75 -->

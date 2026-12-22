@@ -41,26 +41,26 @@ content_hash: 7235d3a7696d
 
 **Used by:**
 - [`idelesPowAt_one`](04-idelesPowAt_one-and-2-more.md#frag-0876cab7)
-- [`index_sup_idelesPowAt_le`](12-index_sup_idelesPowAt_le.md#frag-1844309a)
-- [`QZChar.apply_eq_zero_of_artinMap_eq_one`](27-QZChar.apply_eq_zero_of_artinMap_eq_one.md#frag-1db86d3d)
-- [`index_idelesPowAt_ne_zero_and_le`](07-index_idelesPowAt_ne_zero_and_le.md#frag-2444f5a2)
-- [`QZChar.eq_zero_of_unramified_off`](09-QZChar.eq_zero_of_unramified_off.md#frag-41ada139)
+- [`index_idelesPowAt_ne_zero_and_le`](07-index_idelesPowAt_ne_zero_and_le.md#frag-2b713754)
 - [`QZChar.sup_le_ker_abelianLift_artinMap`](08-QZChar.sup_le_ker_abelianLift_artinMap.md#frag-4cd2a4da)
-- [`OddPart.exists_detecting_points_hom`](36-OddPart.exists_detecting_points_hom.md#frag-635f9f53)
-- [`card_le_of_prod_dvd_classNumber_mul_index`](../../../Cyclotomic/OddSha.lean/05-card_le_of_prod_dvd_classNumber_mul_index.md#frag-86f86df2) · `src/Lib/Cyclotomic/OddSha.lean`
-- [`mem_sup_of_kummerChar_artinMap_eq_one`](25-mem_sup_of_kummerChar_artinMap_eq_one.md#frag-947b035b)
-- [`New.OddPart.classNumber_mul_index_idelesPowAt_le`](../../../Cyclotomic/OddSha.lean/03-New.OddPart.classNumber_mul_index_idelesPowAt_le.md#frag-9584a4e5) · `src/Lib/Cyclotomic/OddSha.lean`
-- [`IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_sum_symbol_mul_eq_zero`](../../GreenbergWiles/SplitPrimeReciprocity.lean/28-IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_s.md#frag-bde9d5fc) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
-- [`index_map_artinMap_dvd_classNumber_mul_index`](35-index_map_artinMap_dvd_classNumber_mul_index.md#frag-d36b6af7)
-- [`exists_kummer_chars`](26-exists_kummer_chars.md#frag-f2b9f1a5)
+- [`QZChar.eq_zero_of_unramified_off`](09-QZChar.eq_zero_of_unramified_off.md#frag-41ada139)
+- [`index_sup_idelesPowAt_le`](12-index_sup_idelesPowAt_le.md#frag-1844309a)
 - [`subgroupOf_comap_idelesPowAt_le_range_powMonoidHom`](24-subgroupOf_comap_idelesPowAt_le_range_powMonoidHom.md#frag-ff468ec0)
+- [`mem_sup_of_kummerChar_artinMap_eq_one`](25-mem_sup_of_kummerChar_artinMap_eq_one.md#frag-f7975d0e)
+- [`exists_kummer_chars`](26-exists_kummer_chars.md#frag-f2b9f1a5)
+- [`QZChar.apply_eq_zero_of_artinMap_eq_one`](27-QZChar.apply_eq_zero_of_artinMap_eq_one.md#frag-1db86d3d)
+- [`index_map_artinMap_dvd_classNumber_mul_index`](35-index_map_artinMap_dvd_classNumber_mul_index.md#frag-d36b6af7)
+- [`OddPart.exists_detecting_points_hom`](36-OddPart.exists_detecting_points_hom.md#frag-b4c72940)
+- [`IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_sum_symbol_mul_eq_zero`](../../GreenbergWiles/SplitPrimeReciprocity.lean/28-IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_s.md#frag-bde9d5fc) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
+- [`New.OddPart.classNumber_mul_index_idelesPowAt_le`](../../../Cyclotomic/OddSha.lean/03-New.OddPart.classNumber_mul_index_idelesPowAt_le.md#frag-e8592b42) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`card_le_of_prod_dvd_classNumber_mul_index`](../../../Cyclotomic/OddSha.lean/05-card_le_of_prod_dvd_classNumber_mul_index.md#frag-86f86df2) · `src/Lib/Cyclotomic/OddSha.lean`
 <!-- /frag:links -->
 
 <a id="frag-1d3f56b6"></a>
 ## 1 · `idelesPowAt` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3bcbccdf4556 noted=3bcbccdf4556 -->

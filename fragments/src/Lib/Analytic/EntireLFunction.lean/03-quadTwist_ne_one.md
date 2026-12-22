@@ -41,12 +41,12 @@ content_hash: 3e0e1fd61670
 
 **Used by:**
 - [`dirichletCharacter_jacobiSym_ne_one`](../QuadraticTwist.lean/12-dirichletCharacter_jacobiSym_ne_one.md#frag-1ebfe7f1) · `src/Lib/Analytic/QuadraticTwist.lean`
-- [`LSeries_lambdaKResidueClass_eq_add_logDerivMean`](../../../New/Reduction/Zeros/PrimeError.lean/15-LSeries_lambdaKResidueClass_eq_add_logDerivMean.md#frag-281ece85) · `src/New/Reduction/Zeros/PrimeError.lean`
-- [`zero_density_quadTwist`](../QuadraticTwist.lean/28-zero_density_quadTwist.md#frag-6ae4fe6f) · `src/Lib/Analytic/QuadraticTwist.lean`
-- [`exists_card_zero_quadTwist_le`](../QuadraticTwist.lean/26-exists_card_zero_quadTwist_le.md#frag-7f63cb2c) · `src/Lib/Analytic/QuadraticTwist.lean`
 - [`isPrimitive_quadTwist`](../QuadraticTwist.lean/24-isPrimitive_quadTwist.md#frag-8132ccf9) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`exists_card_zero_quadTwist_le`](../QuadraticTwist.lean/26-exists_card_zero_quadTwist_le.md#frag-7f63cb2c) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`zero_density_quadTwist`](../QuadraticTwist.lean/28-zero_density_quadTwist.md#frag-6ae4fe6f) · `src/Lib/Analytic/QuadraticTwist.lean`
 - [`exists_entireL_quadTwist_ne_zero`](../QuadraticTwist.lean/29-exists_entireL_quadTwist_ne_zero.md#frag-95ed817c) · `src/Lib/Analytic/QuadraticTwist.lean`
 - [`eulerProd_one_eq_zeta_mul`](../../CM/ChowlaSelberg.lean/05-eulerProd_one_eq_zeta_mul.md#frag-e0af8245) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`LSeries_lambdaKResidueClass_eq_add_logDerivMean`](../../../New/Reduction/Zeros/PrimeError.lean/15-LSeries_lambdaKResidueClass_eq_add_logDerivMean.md#frag-281ece85) · `src/New/Reduction/Zeros/PrimeError.lean`
 <!-- /frag:links -->
 
 <a id="frag-3bf53a4e"></a>

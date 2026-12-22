@@ -39,29 +39,29 @@ content_hash: ebae29d81be3
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`finrank_le_of_placeTorsion`](../../Deformation/TangentCount.lean/12-finrank_le_of_placeTorsion.md#frag-007b7479) · `src/Lib/Shimura/Deformation/TangentCount.lean`
-- [`exists_smooth_near_arc`](../UniversalFamily.lean/23-exists_smooth_near_arc.md#frag-0c2b5c0c) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`pel_good_of_safe`](../../IntegralModel/PELDataExistence.lean/07-pel_good_of_safe.md#frag-1009d6c1) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
 - [`New.GaloisRep.exists_padicRep_of_pel`](../../../GaloisRep/Main/SeedRepresentation.lean/15-New.GaloisRep.exists_padicRep_of_pel.md#frag-20611e7c) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup`](../../CongruenceRelation/HeckeNeighbours.lean/35-New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup.md#frag-2f6a2a93) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`New.Variety.exists_model`](../../IntegralModel/TowerExistence.lean/13-New.Variety.exists_model.md#frag-4a348aab) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`exists_arc_isGoodAt`](../UniversalFamily.lean/15-exists_arc_isGoodAt.md#frag-523f9933) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`New.Variety.UniversalFamily.GraphClosure.congruenceRelation`](../../IntegralModel/TowerExistence.lean/03-New.Variety.UniversalFamily.GraphClosure.congruenceRelation.md#frag-59a94b8b) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`exists_isCutOutAt_and_hasPeakCharts`](../UniversalFamily.lean/06-exists_isCutOutAt_and_hasPeakCharts.md#frag-6123756c) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`New.Variety.ringChar_prime_and_exists_isCoprime_of_isGoodAt_ker`](../../CongruenceRelation/KernelReduction.lean/05-New.Variety.ringChar_prime_and_exists_isCoprime_of_isGoodAt_.md#frag-68df8567) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_one`](../../GoodReduction/MultiplicativeNorm.lean/28-New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_on.md#frag-6d5542aa) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`_root_.New.PEL.IsGoodAt.exists_coprime`](../../CongruenceRelation/HeckeNeighbours.lean/32-_root_.New.PEL.IsGoodAt.exists_coprime.md#frag-6dd49026) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`_root_.New.Variety.finrank_tangent_le_card_index_sub_one`](../../Deformation/TangentBound.lean/20-_root_.New.Variety.finrank_tangent_le_card_index_sub_one.md#frag-7df7dd50) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup`](../../CongruenceRelation/HeckeNeighbours.lean/35-New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup.md#frag-2f6a2a93) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`New.Variety.ringChar_prime_and_exists_isCoprime_of_isGoodAt_ker`](../../CongruenceRelation/KernelReduction.lean/05-New.Variety.ringChar_prime_and_exists_isCoprime_of_isGoodAt_.md#frag-68df8567) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 - [`exists_param_pow_card_eq_zero`](../../CongruenceRelation/KernelReduction.lean/26-exists_param_pow_card_eq_zero.md#frag-9ce46511) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`_root_.New.Variety.finrank_tangent_le_card_index_sub_one`](../../Deformation/TangentBound.lean/20-_root_.New.Variety.finrank_tangent_le_card_index_sub_one.md#frag-7df7dd50) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`finrank_le_of_placeTorsion`](../../Deformation/TangentCount.lean/12-finrank_le_of_placeTorsion.md#frag-007b7479) · `src/Lib/Shimura/Deformation/TangentCount.lean`
+- [`New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_one`](../../GoodReduction/MultiplicativeNorm.lean/28-New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_on.md#frag-6d5542aa) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`pel_good_of_safe`](../../IntegralModel/PELDataExistence.lean/07-pel_good_of_safe.md#frag-1009d6c1) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
 - [`IsSafeGoodPEL`](../../IntegralModel/PELDataExistence.lean/16-IsSafeGoodPEL.md#frag-a4f4373b) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
+- [`New.Variety.UniversalFamily.GraphClosure.congruenceRelation`](../../IntegralModel/TowerExistence.lean/03-New.Variety.UniversalFamily.GraphClosure.congruenceRelation.md#frag-59a94b8b) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`New.Variety.exists_model`](../../IntegralModel/TowerExistence.lean/13-New.Variety.exists_model.md#frag-4a348aab) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`IsGoodOver`](../UniversalFamily.lean/02-IsGoodOver.md#frag-c454b926) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`exists_isCutOutAt_and_hasPeakCharts`](../UniversalFamily.lean/06-exists_isCutOutAt_and_hasPeakCharts.md#frag-6123756c) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`exists_arc_isGoodAt`](../UniversalFamily.lean/15-exists_arc_isGoodAt.md#frag-523f9933) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`exists_smooth_near_arc`](../UniversalFamily.lean/23-exists_smooth_near_arc.md#frag-0c2b5c0c) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 <!-- /frag:links -->
 
 <a id="frag-5b7f7773"></a>
 ## 1 · `IsGoodAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=857a746afd41 noted=857a746afd41 -->

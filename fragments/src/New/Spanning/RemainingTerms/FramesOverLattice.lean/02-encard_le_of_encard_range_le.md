@@ -47,7 +47,7 @@ content_hash: cf49084f979d
 ## 1 · `encard_le_of_encard_range_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7a6a4ce4b9bb noted=7a6a4ce4b9bb -->

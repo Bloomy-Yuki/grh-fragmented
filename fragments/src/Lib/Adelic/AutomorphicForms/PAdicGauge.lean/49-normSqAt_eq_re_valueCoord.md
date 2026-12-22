@@ -45,6 +45,7 @@ content_hash: 06e9e4c66c94
 - [`normSqAt`](37-normSqAt.md#frag-76109ed1)
 - [`valueCoord`, `valueMetric`](44-ValueIndex-and-2-more.md#frag-317485e1)
 - [`stdClassSum_gramForm_eq`](47-stdClassSum_gramForm_eq.md#frag-261d00e1)
+- [`map_classSum`](../../Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-46f7c071) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`weylNormSq`](../../../GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 - [`gramForm_apply`](../../../GLn/SchurModule/SchurOrthogonality.lean/03-gramForm_apply.md#frag-398246f7) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 
@@ -56,7 +57,7 @@ content_hash: 06e9e4c66c94
 ## 1 · `normSqAt_eq_re_valueCoord` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ac778cb418b7 noted=ac778cb418b7 -->
@@ -77,7 +78,7 @@ end LevelPlaces
 
 end New
 ```
-<sub>`frag:ebf7853e` · L892–906 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`classAut`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`normSqAt`](37-normSqAt.md#frag-76109ed1), [`valueCoord`](44-ValueIndex-and-2-more.md#frag-317485e1) +4 more</sub>
+<sub>`frag:ebf7853e` · L892–906 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`classAut`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`normSqAt`](37-normSqAt.md#frag-76109ed1), [`valueCoord`](44-ValueIndex-and-2-more.md#frag-317485e1) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

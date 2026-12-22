@@ -50,7 +50,7 @@ content_hash: a0780f72f950
 ## 1 · `Space.entireThetaHom` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f4308cda71f6 noted=f4308cda71f6 -->

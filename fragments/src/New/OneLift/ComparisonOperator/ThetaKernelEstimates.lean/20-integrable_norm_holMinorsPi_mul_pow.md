@@ -57,7 +57,7 @@ content_hash: 33d90f60c5e0
 ## 1 · `integrable_norm_holMinorsPi_mul_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b7c77fc8402e noted=b7c77fc8402e -->

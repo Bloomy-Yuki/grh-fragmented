@@ -49,7 +49,7 @@ content_hash: 581f68d52dca
 ## 1 · `norm_transport` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4e241ec518c2 noted=4e241ec518c2 -->

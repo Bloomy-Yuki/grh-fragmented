@@ -41,8 +41,8 @@ content_hash: ff55d987e38a
 - [`U.one_le_norm`](../../../General/LinearAlgebra/HermitianMatrices.lean/20-U.one_le_norm.md#frag-68018655) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`isUnitaryRep_detTwist`](../OscillatorPair.lean/17-isUnitaryRep_detTwist.md#frag-1037e3a7) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 - [`_root_.New.exists_norm_pairWeil_mul_real_le`](../../DualPair/ThetaLiftConvergence.lean/07-_root_.New.exists_norm_pairWeil_mul_real_le.md#frag-4866052a) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`isUnitaryRep_detTwist`](../OscillatorPair.lean/17-isUnitaryRep_detTwist.md#frag-1037e3a7) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 - [`New.Fock.norm_fockInner_realHeisenbergOp_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/03-New.Fock.norm_fockInner_realHeisenbergOp_le.md#frag-f73a6a1a) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 

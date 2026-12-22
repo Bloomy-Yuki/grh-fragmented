@@ -38,16 +38,16 @@ content_hash: 68d6f4ccc855
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`joinCol_castSucc`, `joinCol_last`](06-joinCol_castSucc-and-1-more.md#frag-65dcdbd4)
 - [`dualFrameOfGram`](07-dualFrameOfGram.md#frag-08b19f7e)
 - [`lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram`](13-lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram.md#frag-53b61b14)
-- [`joinCol_castSucc`, `joinCol_last`](06-joinCol_castSucc-and-1-more.md#frag-65dcdbd4)
 <!-- /frag:links -->
 
 <a id="frag-f3106fb4"></a>
 ## 1 · `splitLast` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cbef07fa4956 noted=cbef07fa4956 -->

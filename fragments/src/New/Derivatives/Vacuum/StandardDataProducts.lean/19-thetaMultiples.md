@@ -46,15 +46,15 @@ content_hash: c51faacc4ed2
 - [`cmCurve`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 
 **Used by:**
-- [`exists_jetSeries_map_eq_thetaProd_pow_mul`](22-exists_jetSeries_map_eq_thetaProd_pow_mul.md#frag-a6d8596f)
 - [`mem_thetaMultiples_of_jetSeries_eq_prod`](21-mem_thetaMultiples_of_jetSeries_eq_prod.md#frag-e1e5e1fd)
+- [`exists_jetSeries_map_eq_thetaProd_pow_mul`](22-exists_jetSeries_map_eq_thetaProd_pow_mul.md#frag-a6d8596f)
 <!-- /frag:links -->
 
 <a id="frag-98752af1"></a>
 ## 1 · `thetaMultiples` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0216f1093616 noted=0216f1093616 -->

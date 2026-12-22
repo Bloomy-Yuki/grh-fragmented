@@ -37,15 +37,17 @@ content_hash: 7be62fcede26
 
 **Depends on:**
 - [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/General/Geometry/GeometricPoints.lean`](../../General/Geometry/GeometricPoints.lean/README.md)
+- [`src/Lib/Shimura/ThetaGroup.lean`](../ThetaGroup.lean/README.md)
+- [`src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`](../ThetaNormality/NormalGeneration.lean/README.md)
+- [`src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`](../Uniformisation/HolomorphicFamilies.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-0036a9d2"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=29b68aa9a9ec noted=29b68aa9a9ec -->
@@ -59,10 +61,7 @@ import Lib.Shimura.Uniformisation.HolomorphicFamilies
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-76054873"></a>

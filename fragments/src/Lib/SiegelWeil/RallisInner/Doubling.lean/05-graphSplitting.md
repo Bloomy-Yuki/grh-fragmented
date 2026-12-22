@@ -47,18 +47,18 @@ content_hash: b575bedc85bf
 
 **Used by:**
 - [`zeroTerm_graphSplitting`](11-zeroTerm_graphSplitting.md#frag-06f14965)
-- [`exists_doubling_bound`](20-exists_doubling_bound.md#frag-081cf9b8)
-- [`graphSplitting_lagrangian_injective`](16-graphSplitting_lagrangian_injective.md#frag-47e5bfe9)
 - [`exists_graph_eq_of_zeroTerm_ne_zero`](15-exists_graph_eq_of_zeroTerm_ne_zero.md#frag-596fdd9b)
+- [`graphSplitting_lagrangian_injective`](16-graphSplitting_lagrangian_injective.md#frag-47e5bfe9)
 - [`zeroTerm_graphSplitting_doubleDatum`](18-zeroTerm_graphSplitting_doubleDatum.md#frag-93bb9a96)
 - [`integral_conj_theta_mul_theta`](19-integral_conj_theta_mul_theta.md#frag-bd75785a)
+- [`exists_doubling_bound`](20-exists_doubling_bound.md#frag-081cf9b8)
 <!-- /frag:links -->
 
 <a id="frag-ce141748"></a>
 ## 1 · `graphSplitting` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a14cef772b1a noted=a14cef772b1a -->

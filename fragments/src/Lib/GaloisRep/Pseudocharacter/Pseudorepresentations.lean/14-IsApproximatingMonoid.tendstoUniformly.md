@@ -40,17 +40,17 @@ content_hash: 625570b7e951
 - [`IsApproximatingMonoid`](12-IsApproximatingMonoid.md#frag-93c3b378)
 
 **Used by:**
-- [`New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid`](../../Main/SplitCase.lean/10-New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid.md#frag-08e5bdb3) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`GaloisRep.exists_continuous_isTraceNondeg_of_tendsto_trace`](28-GaloisRep.exists_continuous_isTraceNondeg_of_tendsto_trace.md#frag-2403fee0)
 - [`New.GaloisRep.exists_attached_of_isApproximatingMonoid`](../../Main/SplitCase.lean/05-New.GaloisRep.exists_attached_of_isApproximatingMonoid.md#frag-9d460db0) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid`](../../Main/SplitCase.lean/10-New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid.md#frag-08e5bdb3) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 - [`IsApproximatingMonoid.tendstoUniformly_eval`](16-IsApproximatingMonoid.tendstoUniformly_eval.md#frag-f150690e)
+- [`GaloisRep.exists_continuous_isTraceNondeg_of_tendsto_trace`](28-GaloisRep.exists_continuous_isTraceNondeg_of_tendsto_trace.md#frag-2403fee0)
 <!-- /frag:links -->
 
 <a id="frag-2248d4f3"></a>
 ## 1 · `IsApproximatingMonoid.tendstoUniformly` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=488b7a577245 noted=488b7a577245 -->

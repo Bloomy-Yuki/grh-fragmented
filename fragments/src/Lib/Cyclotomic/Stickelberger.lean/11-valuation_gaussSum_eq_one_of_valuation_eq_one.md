@@ -50,7 +50,7 @@ content_hash: 0113f7fde6d4
 ## 1 · `valuation_gaussSum_eq_one_of_valuation_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1468d478c908 noted=1468d478c908 -->

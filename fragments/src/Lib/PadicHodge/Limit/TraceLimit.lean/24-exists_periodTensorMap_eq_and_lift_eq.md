@@ -61,7 +61,7 @@ content_hash: 576d432aaa4e
 ## 1 · `exists_periodTensorMap_eq_and_lift_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9ded3d709bbf noted=9ded3d709bbf -->

@@ -42,29 +42,29 @@ content_hash: 86f109906749
 - [`H.map`, `freeAb`](../Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`snocRel.firstPoint`, `snocRel.lastPoint`](../../Hodge/GrothendieckSymbol.lean/29-snocRel.firstPoint-and-1-more.md#frag-0a3ac2cd) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`map_cocycleClass`](15-map_cocycleClass.md#frag-174053ef)
-- [`shortExact_boundaryFromCoker`](08-shortExact_boundaryFromCoker.md#frag-18618143)
-- [`symbolClass_succ`](../../Hodge/GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`boundaryFromCoker`](04-boundaryFromCoker.md#frag-4c97104f)
-- [`pull_cocycleClass`](16-pull_cocycleClass.md#frag-5af47f67)
-- [`snocRel.split`](../../Hodge/GrothendieckSymbol.lean/31-snocRel.split.md#frag-686ca244) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`detCochain`](../../Hodge/GrothendieckSymbol.lean/09-detCochain.md#frag-72e5ac9a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`noWitness`](06-noWitness.md#frag-7cf8b50d)
-- [`snocRel.dropLast`](../../Hodge/GrothendieckSymbol.lean/30-snocRel.dropLast.md#frag-8d8c1a6c) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`proj_boundary_of_eq_zero`](07-proj_boundary_of_eq_zero.md#frag-9486b493)
+- [`shortExact_boundaryFromCoker`](08-shortExact_boundaryFromCoker.md#frag-18618143)
+- [`map_cocycleClass`](15-map_cocycleClass.md#frag-174053ef)
+- [`pull_cocycleClass`](16-pull_cocycleClass.md#frag-5af47f67)
+- [`cech_descent_step`](22-cech_descent_step.md#frag-f48cbfa4)
+- [`detCochain`](../../Hodge/GrothendieckSymbol.lean/09-detCochain.md#frag-72e5ac9a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`snocRel.firstPoint`, `snocRel.lastPoint`](../../Hodge/GrothendieckSymbol.lean/29-snocRel.firstPoint-and-1-more.md#frag-0a3ac2cd) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`snocRel.dropLast`](../../Hodge/GrothendieckSymbol.lean/30-snocRel.dropLast.md#frag-8d8c1a6c) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`snocRel.split`](../../Hodge/GrothendieckSymbol.lean/31-snocRel.split.md#frag-686ca244) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`snocRel.detTensor`](../../Hodge/GrothendieckSymbol.lean/33-snocRel.detTensor.md#frag-a4cac604) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`snocRel.exists_detTensor_boundary_eq`](../../Hodge/GrothendieckSymbol.lean/34-snocRel.exists_detTensor_boundary_eq.md#frag-b2c86dd7) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`cech_descent_step`](22-cech_descent_step.md#frag-f48cbfa4)
-- [`snocRel.reindexWitness_comp_split`](../../Hodge/GrothendieckSymbol.lean/32-snocRel.reindexWitness_comp_split.md#frag-0fb45353) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`symbolClass_succ`](../../Hodge/GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`boundary_comp_boundary`](03-boundary_comp_boundary.md#frag-5fad11de)
 - [`detCocycle`](../../Hodge/GrothendieckSymbol.lean/11-detCocycle.md#frag-c8a37e1a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`cocycleClass_apply`](13-cocycleClass_apply.md#frag-0bc72501)
-- [`universalClass`, `fromRel`](10-fromRel-and-1-more.md#frag-26db85b7)
-- [`pi_comp_detCocycle`](../../Hodge/GrothendieckSymbol.lean/12-pi_comp_detCocycle.md#frag-32bb4b8e) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`boundaryFromCoker_comp_π`, `shortExact_boundaryFromCoker_π`](09-boundaryFromCoker_comp_-and-1-more.md#frag-6e655b2c)
-- [`cocycleClass`](12-cocycleClass.md#frag-77271d4d)
+- [`snocRel.reindexWitness_comp_split`](../../Hodge/GrothendieckSymbol.lean/32-snocRel.reindexWitness_comp_split.md#frag-0fb45353) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`proj_comp_boundaryFromCoker`](05-proj_comp_boundaryFromCoker.md#frag-c4d9116f)
+- [`boundaryFromCoker_comp_π`, `shortExact_boundaryFromCoker_π`](09-boundaryFromCoker_comp_-and-1-more.md#frag-6e655b2c)
+- [`fromRel`, `universalClass`](10-fromRel-and-1-more.md#frag-9892954f)
+- [`cocycleClass`](12-cocycleClass.md#frag-77271d4d)
+- [`cocycleClass_apply`](13-cocycleClass_apply.md#frag-0bc72501)
+- [`pi_comp_detCocycle`](../../Hodge/GrothendieckSymbol.lean/12-pi_comp_detCocycle.md#frag-32bb4b8e) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 <!-- /frag:links -->
 
 <a id="frag-29eb9ac5"></a>

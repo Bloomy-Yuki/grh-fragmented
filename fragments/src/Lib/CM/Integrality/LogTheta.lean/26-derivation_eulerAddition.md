@@ -46,7 +46,7 @@ content_hash: 206700f78105
 ## 1 · `derivation_eulerAddition` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5e5f4f006378 noted=5e5f4f006378 -->

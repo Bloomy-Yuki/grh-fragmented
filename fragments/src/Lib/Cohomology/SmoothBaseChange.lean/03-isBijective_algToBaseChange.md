@@ -47,9 +47,9 @@ content_hash: 45aaaf5d86a2
 - [`algPointsOf`, `CommAlg.homOfRingHom`](../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-2661f6b5) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`finite_and_primitive_comparison`](../../PadicComparison/Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-8df1491d) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`hasFlatBaseChange_geomPoints`](../../PadicComparison/Primitive/ComparisonTheorem.lean/06-hasFlatBaseChange_geomPoints.md#frag-b615482c) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 - [`isTestCohomEquiv_baseChangeTransition`](07-isTestCohomEquiv_baseChangeTransition.md#frag-c686dcaa)
+- [`hasFlatBaseChange_geomPoints`](../../PadicComparison/Primitive/ComparisonTheorem.lean/06-hasFlatBaseChange_geomPoints.md#frag-b615482c) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`finite_and_primitive_comparison`](../../PadicComparison/Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-8df1491d) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-37a8498e"></a>

@@ -49,8 +49,8 @@ content_hash: f90ef514ea2a
 
 **Used by:**
 - [`zeroTerm_lagrangian_isometrySplitting_comp`](15-zeroTerm_lagrangian_isometrySplitting_comp.md#frag-35878cea)
-- [`New.SiegelWeil.siegel_weil`](../WeilRange.lean/16-New.SiegelWeil.siegel_weil.md#frag-b9f90c00) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm`](../WeilRange.lean/12-New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm.md#frag-e96b43e4) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`New.SiegelWeil.siegel_weil`](../WeilRange.lean/16-New.SiegelWeil.siegel_weil.md#frag-b9f90c00) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 <!-- /frag:links -->
 
 <a id="frag-9536154d"></a>

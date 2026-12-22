@@ -40,15 +40,15 @@ content_hash: 25514222108a
 - [`divStar_surjective`](17-divStar_surjective.md#frag-d69722f7)
 
 **Used by:**
-- [`spaceChar_mul_spaceChar_eq_iff`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/25-spaceChar_mul_spaceChar_eq_iff.md#frag-c31c3580) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`_root_.New.HeckeChar.isSplitting_iff`](../SplittingCharacters.lean/07-_root_.New.HeckeChar.isSplitting_iff.md#frag-f26d64a5) · `src/Lib/ClassField/HeckeCharacter/SplittingCharacters.lean`
+- [`spaceChar_mul_spaceChar_eq_iff`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/25-spaceChar_mul_spaceChar_eq_iff.md#frag-c31c3580) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-68ce5b70"></a>
 ## 1 · `AutChar.baseChange_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bbaedff3c67c noted=bbaedff3c67c -->

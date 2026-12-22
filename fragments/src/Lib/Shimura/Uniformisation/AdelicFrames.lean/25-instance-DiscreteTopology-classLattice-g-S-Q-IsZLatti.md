@@ -48,7 +48,7 @@ content_hash: 047860ed0d55
 ## 1 · `instance [DiscreteTopology (classLattice g S Q)] : IsZLatti…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=683714b71a27 noted=683714b71a27 -->

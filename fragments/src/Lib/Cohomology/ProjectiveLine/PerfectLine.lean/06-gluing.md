@@ -42,16 +42,16 @@ content_hash: da0d4fd48b80
 - [`freeAb.desc`](../../Etale/Basic.lean/50-freeAb.desc.md#frag-c739d075) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`isCohomEquiv_tensorCoeff_gluing`](22-isCohomEquiv_tensorCoeff_gluing.md#frag-18e7ec0d)
+- [`projSpace.exists_map_eq_map_of_isTodaCancellation`](../../PointClass/ProjectiveNonvanishing.lean/21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-cc1862f0) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`eq_zero_of_cup_eq_zero_of_isTodaCancellation`](../../PointClass/ProjectiveNonvanishing.lean/22-eq_zero_of_cup_eq_zero_of_isTodaCancellation.md#frag-288c8bd1) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`isCohomEquiv_gluing_generic`](24-isCohomEquiv_gluing_generic.md#frag-29f78887)
-- [`isCohomEquiv_gluing_tilt`](23-isCohomEquiv_gluing_tilt.md#frag-4bad65bd)
 - [`oneSub_comp_gluing`](12-oneSub_comp_gluing.md#frag-56f97721)
 - [`instance : Mono gluing`](14-instance-Mono-gluing.md#frag-88590c12)
-- [`exists_isTodaCancellation_etaClass`](../TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-9b147cec) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`exists_isTodaCancellation_etaClass_of_squares`](../TiltedLineFormula.lean/22-exists_isTodaCancellation_etaClass_of_squares.md#frag-a8a5a4b1) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`projSpace.exists_map_eq_map_of_isTodaCancellation`](../../PointClass/ProjectiveNonvanishing.lean/21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-cc1862f0) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`isCohomEquiv_tensorCoeff_gluing`](22-isCohomEquiv_tensorCoeff_gluing.md#frag-18e7ec0d)
+- [`isCohomEquiv_gluing_tilt`](23-isCohomEquiv_gluing_tilt.md#frag-4bad65bd)
+- [`isCohomEquiv_gluing_generic`](24-isCohomEquiv_gluing_generic.md#frag-af19345e)
 - [`subsingleton_H_cokernel_gluing`](25-subsingleton_H_cokernel_gluing.md#frag-d4b52e46)
+- [`exists_isTodaCancellation_etaClass_of_squares`](../TiltedLineFormula.lean/22-exists_isTodaCancellation_etaClass_of_squares.md#frag-a8a5a4b1) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`exists_isTodaCancellation_etaClass`](../TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-dae84570) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`hasLineFormula_tiltTheory`](../TiltedLineFormula.lean/24-hasLineFormula_tiltTheory.md#frag-ecf7052f) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 <!-- /frag:links -->
 
@@ -59,7 +59,7 @@ content_hash: da0d4fd48b80
 ## 1 · `gluing` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=510a0b8704a7 noted=510a0b8704a7 -->

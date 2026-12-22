@@ -34,7 +34,7 @@
 | 22 | [`New.Fock.exists_norm_realHeisenbergOp_polyVector_le`](22-New.Fock.exists_norm_realHeisenbergOp_polyVector_le.md) | lemma | 543–615 | — | — | ⬜ | *not described yet* |
 | 23 | [`New.Fock.exists_enorm_le_mul_fockMoment_of_norm_sub_le`](23-New.Fock.exists_enorm_le_mul_fockMoment_of_norm_sub_le.md) | lemma | 618–650 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../Basic.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Fock/Basic.lean`](../Basic.lean/README.md)
 
-**Used by files:** [PolynomialVectors.lean](../PolynomialVectors.lean/README.md) · [FockSections.lean](../../MixedModel/FockSections.lean/README.md)
+**Used by files:** [`src/Lib/Weil/Fock/PolynomialVectors.lean`](../PolynomialVectors.lean/README.md) · [`src/Lib/Weil/MixedModel/FockSections.lean`](../../MixedModel/FockSections.lean/README.md)
 <!-- /frag:index -->

@@ -49,7 +49,7 @@ content_hash: cf10eed639ef
 ## 1 · `branchVector_eq_prod_tableauPoly` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9c554c768250 noted=9c554c768250 -->

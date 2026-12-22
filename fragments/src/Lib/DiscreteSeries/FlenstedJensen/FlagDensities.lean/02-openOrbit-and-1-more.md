@@ -41,23 +41,23 @@ content_hash: 63a2362b0457
 - [`twoRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`exists_mul_isBorelMatrix_of_mem_openOrbit`](09-exists_mul_isBorelMatrix_of_mem_openOrbit.md#frag-04c00d38)
-- [`integral_mul_left_eq_setIntegral_openOrbit`](19-integral_mul_left_eq_setIntegral_openOrbit.md#frag-15081a19)
-- [`integral_unitary_mul_left_of_density`](22-integral_unitary_mul_left_of_density.md#frag-179eebf4)
-- [`abs_det_logDerivU_unitary_factor`](14-abs_det_logDerivU_unitary_factor.md#frag-24f180dd)
-- [`openOrbit_mem_nhds`](11-openOrbit_mem_nhds.md#frag-2aff8300)
-- [`integral_haar_eq_setIntegral_openOrbit`, `integrable_haar_of_isFlagDensity`](20-integrable_haar_of_isFlagDensity-and-1-more.md#frag-45ae98be)
-- [`exists_entry_large_outside_orbit`](../../Character/OpenOrbitIntegral.lean/18-exists_entry_large_outside_orbit.md#frag-4b4256ac) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`isOpen_openOrbit`](13-isOpen_openOrbit.md#frag-4b47fab5)
-- [`mem_openOrbit_one`](16-mem_openOrbit_one.md#frag-4c2aad12)
-- [`lintegral_openOrbit_le`](15-lintegral_openOrbit_le.md#frag-635e19c3)
-- [`integral_eq_sub_setIntegral_compl_openOrbit`](21-integral_eq_sub_setIntegral_compl_openOrbit.md#frag-6fc82440)
 - [`offOrbitIntegral`](../../Character/OpenOrbitIntegral.lean/08-offOrbitIntegral.md#frag-75664d8e) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`lintegral_mul_left_eq_setLIntegral_openOrbit`](17-lintegral_mul_left_eq_setLIntegral_openOrbit.md#frag-78edba9b)
+- [`exists_entry_large_outside_orbit`](../../Character/OpenOrbitIntegral.lean/18-exists_entry_large_outside_orbit.md#frag-4b4256ac) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
 - [`exists_norm_offOrbitIntegral_le`](../../Character/OpenOrbitIntegral.lean/19-exists_norm_offOrbitIntegral_le.md#frag-a956e3eb) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`exists_mul_isBorelMatrix_of_mem_openOrbit`](09-exists_mul_isBorelMatrix_of_mem_openOrbit.md#frag-04c00d38)
+- [`openOrbit_mem_nhds`](11-openOrbit_mem_nhds.md#frag-2aff8300)
 - [`hasFDerivAt_unitary_factor_of_mem_openOrbit`](12-hasFDerivAt_unitary_factor_of_mem_openOrbit.md#frag-e796ccbd)
+- [`isOpen_openOrbit`](13-isOpen_openOrbit.md#frag-4b47fab5)
+- [`abs_det_logDerivU_unitary_factor`](14-abs_det_logDerivU_unitary_factor.md#frag-24f180dd)
+- [`lintegral_openOrbit_le`](15-lintegral_openOrbit_le.md#frag-780880fe)
+- [`mem_openOrbit_one`](16-mem_openOrbit_one.md#frag-4c2aad12)
+- [`lintegral_mul_left_eq_setLIntegral_openOrbit`](17-lintegral_mul_left_eq_setLIntegral_openOrbit.md#frag-91637bdb)
+- [`integral_mul_left_eq_setIntegral_openOrbit`](19-integral_mul_left_eq_setIntegral_openOrbit.md#frag-15081a19)
+- [`integral_haar_eq_setIntegral_openOrbit`, `integrable_haar_of_isFlagDensity`](20-integrable_haar_of_isFlagDensity-and-1-more.md#frag-45ae98be)
+- [`integral_eq_sub_setIntegral_compl_openOrbit`](21-integral_eq_sub_setIntegral_compl_openOrbit.md#frag-6fc82440)
+- [`integral_unitary_mul_left_of_density`](22-integral_unitary_mul_left_of_density.md#frag-179eebf4)
+- [`integrable_mul_left_of_isFlagDensity`](18-integrable_mul_left_of_isFlagDensity.md#frag-aa1f95c0)
 - [`integral_haarK_mul_left_of_density`](36-integral_haarK_mul_left_of_density.md#frag-780c2836)
-- [`integrable_mul_left_of_isFlagDensity`](18-integrable_mul_left_of_isFlagDensity.md#frag-9c9a71d3)
 <!-- /frag:links -->
 
 <a id="frag-60f508cc"></a>

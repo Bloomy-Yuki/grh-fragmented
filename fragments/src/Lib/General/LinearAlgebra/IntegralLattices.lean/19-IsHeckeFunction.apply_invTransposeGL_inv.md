@@ -51,7 +51,7 @@ content_hash: 4ed1969fd572
 ## 1 · `IsHeckeFunction.apply_invTransposeGL_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5bb98f9aa61b noted=5bb98f9aa61b -->

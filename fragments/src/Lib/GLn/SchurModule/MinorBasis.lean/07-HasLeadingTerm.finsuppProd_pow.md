@@ -47,7 +47,7 @@ content_hash: 3d0f80ae8eaf
 ## 1 · `HasLeadingTerm.finsuppProd_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=43eb5a0376ed noted=43eb5a0376ed -->

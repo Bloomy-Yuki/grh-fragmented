@@ -41,28 +41,28 @@ content_hash: a3452e250eec
 - [`conjTranspose_map_toAdele`, `map_J`](04-conjTranspose_map_toAdele-and-3-more.md#frag-a7022917)
 
 **Used by:**
-- [`CuspFrame.isIsotropicFrame`](../../TraceFormula/Convergence.lean/11-CuspFrame.isIsotropicFrame-and-1-more.md#frag-0dfd1ff2) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
-- [`GradeZeroPart.splitting`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/38-GradeZeroPart.splitting.md#frag-1b04d482) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`formAdjoint_mul_self_mulVec_apply_eq_of_survives`](../../../Weil/Periods/BesselIntegral.lean/14-formAdjoint_mul_self_mulVec_apply_eq_of_survives.md#frag-9c05684a) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`diagonalSplitting`](../../../Weil/MixedModel/ThetaInvariance.lean/19-diagonalSplitting.md#frag-b97650ed) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`graphSplitting`](../../../SiegelWeil/RallisInner/Doubling.lean/05-graphSplitting.md#frag-ce141748) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`Space.landherr`](../../Landherr.lean/12-Space.landherr.md#frag-d97f4fe6) · `src/Lib/Adelic/Landherr.lean`
+- [`CuspFrame.isIsotropicFrame`](../../TraceFormula/Convergence.lean/11-CuspFrame.isIsotropicFrame-and-1-more.md#frag-0dfd1ff2) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
+- [`graphSplitting`](../../../SiegelWeil/RallisInner/Doubling.lean/05-graphSplitting.md#frag-ce141748) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`diagonalSplitting`](../../../Weil/MixedModel/ThetaInvariance.lean/19-diagonalSplitting.md#frag-b97650ed) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`exists_ratCoordMatrix_eq_eichlerMap`](../../../Weil/Periods/BesselIntegral.lean/05-exists_ratCoordMatrix_eq_eichlerMap.md#frag-ef048801) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`planeSplitting`](../../../SiegelWeil/Tower/LineTerms.lean/08-planeSplitting.md#frag-1e39848e) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
-- [`Space.formAdjoint_formAdjoint`](../../../Weil/Periods/Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-2c7d9e02) · `src/Lib/Weil/Periods/Grading.lean`
-- [`zeroTerm_homSource_congr`](../../../Weil/DualPair/MixedModel.lean/06-zeroTerm_homSource_congr.md#frag-3b7d1111) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`formAdjoint_mul_self_mulVec_apply_eq_of_survives`](../../../Weil/Periods/BesselIntegral.lean/14-formAdjoint_mul_self_mulVec_apply_eq_of_survives.md#frag-9c05684a) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`GradeZeroPart.splitting`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/38-GradeZeroPart.splitting.md#frag-1b04d482) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`Space.lintegral_ne_top_of_le_encard_profileBases`](../../Reduction/FiniteVolume.lean/23-Space.lintegral_ne_top_of_le_encard_profileBases.md#frag-e6a76e45) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`conjTranspose_mul_J_mul_swap`](07-conjTranspose_mul_J_mul_swap.md#frag-a039546b)
+- [`witt`](../RationalPoints.lean/08-witt-and-1-more.md#frag-7325f466) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`conjTranspose_formSkewPart_mul`](../WeakApproximation.lean/13-conjTranspose_formSkewPart_mul.md#frag-576345ad) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
+- [`New.Exchange.exists_torus_mul_quasiReflection_fixes`](../../../SiegelWeil/Formula/StrongApproximation.lean/02-New.Exchange.exists_torus_mul_quasiReflection_fixes.md#frag-febce35a) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
+- [`New.Exchange.exists_torus_mul_rational_fixes`](../../../SiegelWeil/Formula/StrongApproximation.lean/03-New.Exchange.exists_torus_mul_rational_fixes.md#frag-d58c81f7) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
+- [`planeSplitting`](../../../SiegelWeil/Tower/LineTerms.lean/08-planeSplitting.md#frag-1e39848e) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`lineTerm_eq_comp_zeroTerm`](../../../SiegelWeil/Tower/LineTerms.lean/11-lineTerm_eq_comp_zeroTerm.md#frag-d3930a2c) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`homSource`](../../../Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`zeroTerm_homSource_congr`](../../../Weil/DualPair/MixedModel.lean/06-zeroTerm_homSource_congr.md#frag-3b7d1111) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`zeroTerm_homSource_comp`](../../../Weil/DualPair/MixedModel.lean/07-zeroTerm_homSource_comp.md#frag-61681181) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`symm_homSource_zeroTerm_eq_integral`](../../../Weil/DualPair/MixedModel.lean/11-symm_homSource_zeroTerm_eq_integral.md#frag-61c4b827) · `src/Lib/Weil/DualPair/MixedModel.lean`
-- [`witt`](../RationalPoints.lean/08-witt-and-1-more.md#frag-7325f466) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
-- [`New.Exchange.exists_torus_mul_quasiReflection_fixes`](../../../SiegelWeil/Formula/StrongApproximation.lean/02-New.Exchange.exists_torus_mul_quasiReflection_fixes.md#frag-7c85c5d0) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
-- [`conjTranspose_mul_J_mul_swap`](07-conjTranspose_mul_J_mul_swap.md#frag-a039546b)
-- [`lineTerm_eq_comp_zeroTerm`](../../../SiegelWeil/Tower/LineTerms.lean/11-lineTerm_eq_comp_zeroTerm.md#frag-d3930a2c) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
-- [`New.Exchange.exists_torus_mul_rational_fixes`](../../../SiegelWeil/Formula/StrongApproximation.lean/03-New.Exchange.exists_torus_mul_rational_fixes.md#frag-d58c81f7) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
-- [`homSource`](../../../Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809) · `src/Lib/Weil/DualPair/MixedModel.lean`
-- [`Space.lintegral_ne_top_of_le_encard_profileBases`](../../Reduction/FiniteVolume.lean/23-Space.lintegral_ne_top_of_le_encard_profileBases.md#frag-e6a76e45) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
-- [`zeroTerm_congr`](../../../Weil/MixedModel/ZeroTerm.lean/10-zeroTerm_congr.md#frag-ea6e3280) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`exists_mem_siegelParabolic_mul_l_eq`](../../../Weil/MixedModel/IsotropicSplitting.lean/61-exists_mem_siegelParabolic_mul_l_eq.md#frag-f6db0e9a) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`zeroTerm_congr`](../../../Weil/MixedModel/ZeroTerm.lean/10-zeroTerm_congr.md#frag-ea6e3280) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`Space.formAdjoint_formAdjoint`](../../../Weil/Periods/Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-2c7d9e02) · `src/Lib/Weil/Periods/Grading.lean`
 <!-- /frag:links -->
 
 <a id="frag-8b3ef262"></a>

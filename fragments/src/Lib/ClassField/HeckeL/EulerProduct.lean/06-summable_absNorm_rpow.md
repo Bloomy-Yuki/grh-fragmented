@@ -38,9 +38,9 @@ content_hash: 4d96d503298c
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`eulerProd_eq_exp`](11-eulerProd_eq_exp.md#frag-ee83a386)
 - [`hasSum_eulerProd`](17-hasSum_eulerProd.md#frag-23a3aaf8)
 - [`summable_stepWeight`](../../../SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean/36-summable_stepWeight.md#frag-78dac958) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
-- [`eulerProd_eq_exp`](11-eulerProd_eq_exp.md#frag-ee83a386)
 <!-- /frag:links -->
 
 <a id="frag-da09455f"></a>

@@ -12,11 +12,11 @@ $$\operatorname{Re}s=\tfrac12 .$$
 
 | # | Fragment | Kind | Lines | Health | Risk | Reviewed | Summary |
 |---|---|---|---|---|---|---|---|
-| 1 | [Imports and module setup](01-imports.md) | imports | 2–25 | 9/10 | low | ⬜ | Header of the last step: from non-vanishing in Re s > 1/2 to zeros on the critical line b… |
-| 2 | [`New.zeros_on_line`](02-New.zeros_on_line.md) | lemma | 28–46 | 9/10 | high | ⬜ | If no Dirichlet L(s,χ) vanishes for Re s > 1/2 (pole excepted), every zero with 0 < Re s… |
-| 3 | [`New.zeta_zeros_on_line`](03-New.zeta_zeros_on_line.md) | lemma | 49–71 | 9/10 | high | ⬜ | If no Dirichlet L(s,χ) vanishes for Re s > 1/2 (pole excepted), zeros of ζ outside {1, −2… |
+| 1 | [Imports and module setup](01-imports.md) | imports | 2–25 | 9/10 | low | ⬜ | Header of the last step: from non-vanishing in Re s > 1/2 to zeros on the critical line by the symmetry s ↦ 1 − s. |
+| 2 | [`New.zeros_on_line`](02-New.zeros_on_line.md) | lemma | 28–46 | 9/10 | high | ⬜ | If no Dirichlet L(s,χ) vanishes for Re s > 1/2 (pole excepted), every zero with 0 < Re s < 1 has Re s = 1/2. |
+| 3 | [`New.zeta_zeros_on_line`](03-New.zeta_zeros_on_line.md) | lemma | 49–71 | 9/10 | high | ⬜ | If no Dirichlet L(s,χ) vanishes for Re s > 1/2 (pole excepted), zeros of ζ outside {1, −2, −4, …} have Re s = 1/2. |
 
-**Uses files:** [OneSidedBound.lean](../Reduction/OneSidedBound.lean/README.md)
+**Uses files:** [`src/New/Reduction/OneSidedBound.lean`](../Reduction/OneSidedBound.lean/README.md)
 
-**Used by files:** [Main.lean](../../Main.lean/README.md)
+**Used by files:** [`src/Main.lean`](../../Main.lean/README.md)
 <!-- /frag:index -->

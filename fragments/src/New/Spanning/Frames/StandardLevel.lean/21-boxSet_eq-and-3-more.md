@@ -49,11 +49,11 @@ content_hash: a82cf96ebc46
 - [`le_two_of_pow_le_ofReal`](../../../../Lib/SiegelWeil/Mass.lean/10-le_two_of_pow_le_ofReal.md#frag-e9edb7fe) · `src/Lib/SiegelWeil/Mass.lean`
 
 **Used by:**
-- [`isHaarMeasure_groupMeasure`](37-isHaarMeasure_groupMeasure.md#frag-04698272)
-- [`le_partialGroupMeasure_boxSet`](36-le_partialGroupMeasure_boxSet.md#frag-146a5642)
+- [`groupMeasure_boxSet_le`](33-groupMeasure_boxSet_le.md#frag-e5f48a67)
 - [`mul_le_mconv_boxSet`](34-mul_le_mconv_boxSet.md#frag-243abaf4)
 - [`volume_intUnits_le_weylLaw_boxSet`](35-volume_intUnits_le_weylLaw_boxSet.md#frag-5df0f1c2)
-- [`groupMeasure_boxSet_le`](33-groupMeasure_boxSet_le.md#frag-e5f48a67)
+- [`le_partialGroupMeasure_boxSet`](36-le_partialGroupMeasure_boxSet.md#frag-146a5642)
+- [`isHaarMeasure_groupMeasure`](37-isHaarMeasure_groupMeasure.md#frag-04698272)
 - [`star_dotProduct_splitGram_mulVec_mem`](22-star_dotProduct_splitGram_mulVec_mem.md#frag-b90a6418)
 - [`exists_mul_heisenbergElem_mem_unitaryLevel_iff`](29-exists_mul_heisenbergElem_mem_unitaryLevel_iff.md#frag-c9ba464b)
 - [`exists_intGL_mulVec_mem_commonVectors`](25-exists_intGL_mulVec_mem_commonVectors.md#frag-27792eee)

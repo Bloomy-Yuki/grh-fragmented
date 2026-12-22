@@ -43,16 +43,16 @@ content_hash: 0873e7ad60de
 - [`hasFiniteCosets_partialCosets`](13-hasFiniteCosets_partialCosets-and-1-more.md#frag-3d28d1c0)
 
 **Used by:**
-- [`New.Patching.chain_lemma`](../../SphericalChainLemma.lean/17-New.Patching.chain_lemma.md#frag-5604a985) · `src/Lib/LocalGL/SphericalChainLemma.lean`
-- [`New.Patching.compactMean_apply_inv_partialHecke_one_succ`](../../SphericalChainLemma.lean/06-New.Patching.compactMean_apply_inv_partialHecke_one_succ.md#frag-75f0d4b6) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 - [`IsExponent.apply_partialHecke`](26-IsExponent.apply_partialHecke.md#frag-9ca155bd)
+- [`New.Patching.compactMean_apply_inv_partialHecke_one_succ`](../../SphericalChainLemma.lean/06-New.Patching.compactMean_apply_inv_partialHecke_one_succ.md#frag-75f0d4b6) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Patching.chain_lemma`](../../SphericalChainLemma.lean/17-New.Patching.chain_lemma.md#frag-5604a985) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-e885b13a"></a>
 ## 1 · `partialHecke_mem_levelSpace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f4188a48d2d9 noted=f4188a48d2d9 -->

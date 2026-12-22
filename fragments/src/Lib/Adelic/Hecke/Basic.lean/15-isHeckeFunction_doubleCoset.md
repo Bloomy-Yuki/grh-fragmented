@@ -40,12 +40,12 @@ content_hash: f6643ff400cc
 - [`finite_quotient_image_of_isCompact`](10-finite_quotient_image_of_isCompact-and-1-more.md#frag-525a584e)
 
 **Used by:**
-- [`isHeckeFunction_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/28-isHeckeFunction_basicDoubleCoset.md#frag-0d4dcf45) · `src/Lib/Weil/Unramified/HeckeGL.lean`
-- [`isLocalMatching_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/21-isLocalMatching_proIwahori.md#frag-482253d0) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`heckeFun_iwahoriDoubleCoset_eq_card_smul`](../../../LocalGL/Iwahori/HeckeDegrees.lean/04-heckeFun_iwahoriDoubleCoset_eq_card_smul.md#frag-a6fa66da) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`exists_localOperators_aeval_hecke`](../../../GaloisRep/TaylorWiles.lean/33-exists_localOperators_aeval_hecke.md#frag-a720f3ac) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`isHeckeFunction_indicator_doubleCoset`](../../TraceFormula/LineStabiliser.lean/12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-b081c7c2) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`isMatchingPairAbove_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/20-isMatchingPairAbove_proIwahori.md#frag-bda5e7ef) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`isLocalMatching_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/21-isLocalMatching_proIwahori.md#frag-482253d0) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`exists_localOperators_aeval_hecke`](../../../GaloisRep/TaylorWiles.lean/33-exists_localOperators_aeval_hecke.md#frag-a720f3ac) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`heckeFun_iwahoriDoubleCoset_eq_card_smul`](../../../LocalGL/Iwahori/HeckeDegrees.lean/04-heckeFun_iwahoriDoubleCoset_eq_card_smul.md#frag-a6fa66da) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`isHeckeFunction_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/28-isHeckeFunction_basicDoubleCoset.md#frag-0d4dcf45) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 <!-- /frag:links -->
 
 <a id="frag-bd2a1df9"></a>

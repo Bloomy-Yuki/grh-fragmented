@@ -48,17 +48,17 @@ content_hash: 7cc7c85a995d
 
 **Used by:**
 - [`pi_comp_detCocycle`](12-pi_comp_detCocycle.md#frag-32bb4b8e)
-- [`symbolClass_succ`](35-symbolClass_succ.md#frag-490ceaeb)
 - [`symbolClass`](13-volumeForm-and-3-more.md#frag-8b7bb75f)
 - [`fractionClass`](17-formOfExteriorPower-and-1-more.md#frag-b9ae5d21)
 - [`symbolClass_one`](23-symbolClass_one.md#frag-dc6946d4)
+- [`symbolClass_succ`](35-symbolClass_succ.md#frag-490ceaeb)
 <!-- /frag:links -->
 
 <a id="frag-c8a37e1a"></a>
 ## 1 · `detCocycle` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=510abfb5d810 noted=510abfb5d810 -->

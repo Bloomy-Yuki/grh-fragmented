@@ -47,18 +47,18 @@ content_hash: bc0517199b2e
 - [`corestrictH0_ofBase_eq_norm`](25-corestrictH0_ofBase_eq_norm.md#frag-381535dc)
 
 **Used by:**
+- [`abelianLift_artinAt_eq_one_of_mem_closure`](../../Global/AlbertBrauerHasseNoether.lean/19-abelianLift_artinAt_eq_one_of_mem_closure.md#frag-ad78d6ac) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`albert_brauer_hasse_noether`](../../Global/AlbertBrauerHasseNoether.lean/29-albert_brauer_hasse_noether.md#frag-4861916a) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`hasse_norm`](../../Global/NormTheorems.lean/05-hasse_norm.md#frag-8145ac29) · `src/Lib/ClassField/Global/NormTheorems.lean`
-- [`abelianLift_artinAt_eq_one_of_mem_closure`](../../Global/AlbertBrauerHasseNoether.lean/19-abelianLift_artinAt_eq_one_of_mem_closure.md#frag-ad78d6ac) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`mem_zmultiples_of_index_prime`](../../Local/InvariantMap.lean/03-mem_zmultiples_of_index_prime.md#frag-c157bd40) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`isNormCompatible`](../../Local/ArtinMap.lean/18-isNormCompatible.md#frag-d7d9c9db) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`mem_zmultiples_of_index_prime`](../../Local/InvariantMap.lean/03-mem_zmultiples_of_index_prime.md#frag-c157bd40) · `src/Lib/ClassField/Local/InvariantMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-36e71151"></a>
 ## 1 · `cyclicClass_eq_zero_iff_norm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8af5f30c8516 noted=8af5f30c8516 -->

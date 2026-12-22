@@ -57,8 +57,8 @@ content_hash: a860ea0e2c54
 - [`finrank_fixedFieldOf`](../../Places/ProfiniteGalois.lean/14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-51dd5ddf) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
 
 **Used by:**
-- [`hasse_norm`](../NormTheorems.lean/05-hasse_norm.md#frag-8145ac29) · `src/Lib/ClassField/Global/NormTheorems.lean`
 - [`resH2_ker_cyclicClass_eq_zero`](../ArtinReciprocity.lean/11-resH2_ker_cyclicClass_eq_zero.md#frag-b7a57dd3) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`hasse_norm`](../NormTheorems.lean/05-hasse_norm.md#frag-8145ac29) · `src/Lib/ClassField/Global/NormTheorems.lean`
 <!-- /frag:links -->
 
 <a id="frag-69a9d770"></a>

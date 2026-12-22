@@ -49,7 +49,7 @@ content_hash: 2d3e0cd2a38d
 ## 1 · `isPeriodRingPair_OC` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b43e10fd0ce2 noted=b43e10fd0ce2 -->

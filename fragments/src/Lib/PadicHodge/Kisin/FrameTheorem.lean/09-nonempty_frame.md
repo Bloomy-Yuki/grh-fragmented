@@ -48,8 +48,8 @@ content_hash: 56aef07805d9
 - [`latticeVec`](05-instance-IsTorsionFree-Ainf-L.Ambient-and-1-more.md#frag-3576022b)
 
 **Used by:**
-- [`valueFieldPoints_frobKisinAinf_eq_span`](36-valueFieldPoints_frobKisinAinf_eq_span.md#frag-10b34125)
 - [`frame_theorem`](34-frame_theorem.md#frag-f6df5822)
+- [`valueFieldPoints_frobKisinAinf_eq_span`](36-valueFieldPoints_frobKisinAinf_eq_span.md#frag-10b34125)
 <!-- /frag:links -->
 
 <a id="frag-ff508ede"></a>

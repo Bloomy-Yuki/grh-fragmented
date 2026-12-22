@@ -52,18 +52,18 @@ content_hash: 51d351dcd372
 - [`map_negSource_modDatum`](20-map_negSource_modDatum.md#frag-da3d134a)
 
 **Used by:**
-- [`exists_stdClassSum_modKernelStdSpace_neg_eq_one`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/07-exists_stdClassSum_modKernelStdSpace_neg_eq_one.md#frag-15c83e48) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`Exchange.exists_conj_modKernel_eq_swap`](../Flip.lean/19-Exchange.exists_conj_modKernel_eq_swap.md#frag-16947485) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`exists_stdKernel_neg_left`](22-exists_stdKernel_neg_left.md#frag-1a49b2f0)
-- [`exists_star_leftSideSeries_eq_classSum`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/19-exists_star_leftSideSeries_eq_classSum.md#frag-ca6b3d6c) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTransposedLift`](../../../../New/Determinant/Chain/TriangleLifts.lean/11-Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTrans.md#frag-e2789735) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`exists_star_leftSideSeries_eq_classSum`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/19-exists_star_leftSideSeries_eq_classSum.md#frag-ca6b3d6c) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`exists_stdClassSum_modKernelStdSpace_neg_eq_one`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/07-exists_stdClassSum_modKernelStdSpace_neg_eq_one.md#frag-15c83e48) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-58a2f11f"></a>
 ## 1 · `exists_conj_modKernel_eq_mul_modKernel_neg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=48f09f2e6984 noted=48f09f2e6984 -->

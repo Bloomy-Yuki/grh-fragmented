@@ -42,20 +42,20 @@ content_hash: d035f139b650
 - [`_root_.New.Data.algebraMap_mem_cycloField`](../../GaloisRepresentations/SelmerHypotheses.lean/03-_root_.New.Data.algebraMap_mem_cycloField.md#frag-4a3fd7e5) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 
 **Used by:**
-- [`mul_padicValNat_add_le_add_denominatorError`](09-mul_padicValNat_add_le_add_denominatorError.md#frag-0302abe9)
-- [`New.Selmer.isNegligible_padicValNat_oddClassBound`](../../FitTwistsExist.lean/08-New.Selmer.isNegligible_padicValNat_oddClassBound.md#frag-065d77ff) · `src/New/Congruences/FitTwistsExist.lean`
 - [`ellVal_add_le_of_addVal_le`](../RibetElement.lean/06-ellVal_add_le_of_addVal_le.md#frag-18a20dcf) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`oddClassBound_ne_zero`, `oddClassBound_le`, `eventually_length_shaOdd_le`](03-oddClassBound_ne_zero-and-2-more.md#frag-a25a11ca)
 - [`denominatorError`](04-localDefectBound-and-1-more.md#frag-2ff1e3d0)
 - [`denominatorError_eq_natCast`](05-denominatorError_eq_natCast.md#frag-5aa30049)
+- [`mul_padicValNat_add_le_add_denominatorError`](09-mul_padicValNat_add_le_add_denominatorError.md#frag-0302abe9)
+- [`New.Selmer.isNegligible_padicValNat_oddClassBound`](../../FitTwistsExist.lean/08-New.Selmer.isNegligible_padicValNat_oddClassBound.md#frag-065d77ff) · `src/New/Congruences/FitTwistsExist.lean`
 - [`New.Selmer.isNegligible_denominatorError`](../../FitTwistsExist.lean/10-New.Selmer.isNegligible_denominatorError.md#frag-5c961a3b) · `src/New/Congruences/FitTwistsExist.lean`
-- [`oddClassBound_ne_zero`, `eventually_length_shaOdd_le`, `oddClassBound_le`](03-oddClassBound_ne_zero-and-2-more.md#frag-a25a11ca)
 <!-- /frag:links -->
 
 <a id="frag-86146542"></a>
 ## 1 · `oddClassBound` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=09a91f666332 noted=09a91f666332 -->

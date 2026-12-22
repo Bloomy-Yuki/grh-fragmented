@@ -50,16 +50,16 @@ content_hash: 4cd7b6933ea6
 - [`ratCoordMatrix_eq`](../Grading.lean/41-ratCoordMatrix_eq-and-1-more.md#frag-04a12f21) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
-- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`constTerm_mul_of_zeroTerm_eq`](28-constTerm_mul_of_zeroTerm_eq.md#frag-8cd3694f)
 - [`finEval_arrowProduct_equivariant`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/51-finEval_arrowProduct_equivariant.md#frag-ecccfaf8) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-970ddbfa"></a>
 ## 1 · `pairWeil_homHeisenbergOp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f965d8a1b2b3 noted=f965d8a1b2b3 -->

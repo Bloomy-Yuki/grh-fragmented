@@ -55,7 +55,7 @@ content_hash: e912c996660e
 ## 1 · `frameModulus_mem_integralAdeles_of_isIntegral` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=38eef259fb81 noted=38eef259fb81 -->

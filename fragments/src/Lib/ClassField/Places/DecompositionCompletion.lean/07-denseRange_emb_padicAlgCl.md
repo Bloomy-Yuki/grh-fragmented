@@ -40,8 +40,8 @@ content_hash: 8bf3df6bf6a8
 - [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`isFrob_iff`](../../../GaloisRep/Main/LocalConditions.lean/06-isFrob_iff.md#frag-0d8de351) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`exists_inducesPlace`](12-exists_inducesPlace.md#frag-47ee671c)
+- [`isFrob_iff`](../../../GaloisRep/Main/LocalConditions.lean/06-isFrob_iff.md#frag-0d8de351) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`PadicPlaceEmbedding.inducesPlace_comp`](../../../GaloisRep/Main/LocalConditions.lean/12-PadicPlaceEmbedding.inducesPlace_comp.md#frag-ae28b583) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 <!-- /frag:links -->
 

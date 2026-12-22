@@ -43,21 +43,21 @@ content_hash: 004ebdb1465c
 - [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`New.IsLocalArtin.exists_frob_of_isUniformiser`](../../Local/ArtinMap.lean/08-New.IsLocalArtin.exists_frob_of_isUniformiser.md#frag-04589913) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`isLocalArtin_localArtin`](../../Local/ArtinMap.lean/13-isLocalArtin_localArtin.md#frag-2f161623) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`isLocalArtin_comp_unitsMap`](../../Local/ArtinMap.lean/12-isLocalArtin_comp_unitsMap.md#frag-3e43b7fc) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`valuation_smul_div_sub_lt_one`](../../Local/ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-4d6bdf9d) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`localArtin_localNorm_eq_of_isCompletionEmb`](../../Local/ArtinMap.lean/17-localArtin_localNorm_eq_of_isCompletionEmb.md#frag-5ce5c6dc) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`localArtin`](24-localArtin.md#frag-84b414c9)
 - [`isLocalArtin_localArtin_comp_of_exists`](25-isLocalArtin_localArtin_comp_of_exists.md#frag-d11420ec)
+- [`New.IsLocalArtin.exists_frob_of_isUniformiser`](../../Local/ArtinMap.lean/08-New.IsLocalArtin.exists_frob_of_isUniformiser.md#frag-59217646) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`isLocalArtin_comp_unitsMap`](../../Local/ArtinMap.lean/12-isLocalArtin_comp_unitsMap.md#frag-3e43b7fc) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`isLocalArtin_localArtin`](../../Local/ArtinMap.lean/13-isLocalArtin_localArtin.md#frag-2f161623) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`localArtin_localNorm_eq_of_isCompletionEmb`](../../Local/ArtinMap.lean/17-localArtin_localNorm_eq_of_isCompletionEmb.md#frag-5ce5c6dc) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`isNormCompatible`](../../Local/ArtinMap.lean/18-isNormCompatible.md#frag-d7d9c9db) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`valuation_smul_div_sub_lt_one`](../../Local/ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-4d6bdf9d) · `src/Lib/ClassField/Local/ArtinMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-d2810938"></a>
 ## 1 · `IsLocalArtin` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5c34becff8b2 noted=5c34becff8b2 -->

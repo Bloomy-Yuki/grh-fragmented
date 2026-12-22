@@ -44,16 +44,16 @@ content_hash: 0236659aaeb4
 - [`principalLevel_le_chosenLevel`](../LiftChains.lean/28-range_chosenPlace-and-1-more.md#frag-cbd4cce3) · `src/New/UpperBound/Objects/LiftChains.lean`
 
 **Used by:**
-- [`weylNormSq_restrictedChain_le`](../../Size/ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-0677f356) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`isLevel_levelX`](34-isLevel_levelX-and-1-more.md#frag-2412cb7a)
 - [`IsMarked.maxCompactAt_le_levelX`](../../Divisibility/MarkedPrimes.lean/24-IsMarked.maxCompactAt_le_levelX.md#frag-7c1aa338) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`isLevel_levelX`](34-isLevel_levelX-and-1-more.md#frag-2412cb7a)
+- [`weylNormSq_restrictedChain_le`](../../Size/ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-0677f356) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-7fd47c8d"></a>
 ## 1 · `principalLevel_le_levelX` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ee393e8a38b8 noted=ee393e8a38b8 -->

@@ -42,7 +42,7 @@ content_hash: c348f3d9f643
 - [`mk_eq_mk_iff_cross_mul`](06-mk_eq_mk_iff_cross_mul.md#frag-edb6f3e2)
 
 **Used by:**
-- [`New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup`](../ProjectiveNonvanishing.lean/26-New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup.md#frag-09ceecf2) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup`](../ProjectiveNonvanishing.lean/26-New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup.md#frag-b815be7a) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: c348f3d9f643
 ## 1 · `lineProductMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3274e7d3a659 noted=3274e7d3a659 -->

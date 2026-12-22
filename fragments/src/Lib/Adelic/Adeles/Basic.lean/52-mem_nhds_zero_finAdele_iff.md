@@ -43,22 +43,22 @@ content_hash: e0fc132691f8
 - [`isUnit_natCast_finAdele`](50-algebraMap_mem_O-and-2-more.md#frag-a1e2ef81)
 
 **Used by:**
-- [`denseRange_algebraMap_Ô`](60-denseRange_algebraMap_O.md#frag-16c49a3d)
-- [`New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub`](../../../SiegelWeil/Formula/WeilRange.lean/10-New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub.md#frag-4f7ad37b) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`isInducing_adeleCombination`](88-isInducing_adeleCombination.md#frag-5a9b50b7)
-- [`exists_level`](../../../ClassField/HeckeL/ContinuationAtOne.lean/16-exists_level.md#frag-6263adb7) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
 - [`exists_mem_nhds_isIntegral_sub_div`](54-exists_mem_nhds_isIntegral_sub_div.md#frag-83366b09)
-- [`isProfiniteRing_intAdeles`](../../../GaloisRep/Hilbert90/TameActions.lean/09-isProfiniteRing_intAdeles.md#frag-8810f8c4) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
-- [`exists_isBaseChangeLevel`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/35-exists_isBaseChangeLevel.md#frag-b8ff369d) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`denseRange_algebraMap_Ô`](60-denseRange_algebraMap_O.md#frag-16c49a3d)
+- [`isInducing_adeleCombination`](88-isInducing_adeleCombination.md#frag-5a9b50b7)
 - [`eq_zero_of_forall_mul_integral`](../StrongApproximation.lean/12-eq_zero_of_forall_mul_integral.md#frag-d4e094de) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`New.exists_congruenceGL_subset`](../../Unitary/CongruenceLevels.lean/02-New.exists_congruenceGL_subset.md#frag-f79ac16d) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`exists_level`](../../../ClassField/HeckeL/ContinuationAtOne.lean/16-exists_level.md#frag-6263adb7) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
+- [`exists_isBaseChangeLevel`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/35-exists_isBaseChangeLevel.md#frag-b8ff369d) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`isProfiniteRing_intAdeles`](../../../GaloisRep/Hilbert90/TameActions.lean/09-isProfiniteRing_intAdeles.md#frag-8810f8c4) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub`](../../../SiegelWeil/Formula/WeilRange.lean/10-New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub.md#frag-4f7ad37b) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 <!-- /frag:links -->
 
 <a id="frag-d16ce0aa"></a>
 ## 1 · `mem_nhds_zero_finAdele_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=801d62b698eb noted=801d62b698eb -->

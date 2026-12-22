@@ -48,7 +48,7 @@ content_hash: 816472943ecd
 ## 1 · `continuous_conjWeylRep` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=09add3f2f9d9 noted=09add3f2f9d9 -->

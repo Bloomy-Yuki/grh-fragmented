@@ -46,16 +46,16 @@ content_hash: 341373fab19d
 - [`zmod_eq_natCast_val`](../../ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-a86a136e) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 
 **Used by:**
-- [`Pairing.isCupCoboundary_of_eq_coboundary`](../../../New/Congruences/Lifting/CupProductBound.lean/12-Pairing.isCupCoboundary_of_eq_coboundary.md#frag-385038be) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`Period.dual_reduction_equivariant`](../../ClassField/LocalDuality/CrystallineDuality.lean/34-Period.dual_reduction_equivariant.md#frag-acc97843) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`Period.IsPotentiallyCrystalline.cup_mem_B2_of_jump_pos`](../../ClassField/LocalDuality/CrystallineDuality.lean/29-Period.IsPotentiallyCrystalline.cup_mem_B2_of_jump_pos.md#frag-d44e328e) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Period.dual_reduction_equivariant`](../../ClassField/LocalDuality/CrystallineDuality.lean/34-Period.dual_reduction_equivariant.md#frag-acc97843) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Pairing.isCupCoboundary_of_eq_coboundary`](../../../New/Congruences/Lifting/CupProductBound.lean/12-Pairing.isCupCoboundary_of_eq_coboundary.md#frag-385038be) · `src/New/Congruences/Lifting/CupProductBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-883c1f7f"></a>
 ## 1 · `map_cyclotomicGp_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c01ca4acbe4b noted=c01ca4acbe4b -->

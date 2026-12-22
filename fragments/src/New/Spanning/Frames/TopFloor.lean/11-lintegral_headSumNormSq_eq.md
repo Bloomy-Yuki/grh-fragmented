@@ -60,7 +60,7 @@ content_hash: ff9a315d6c6e
 ## 1 · `lintegral_headSumNormSq_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cfd4e846bb0d noted=cfd4e846bb0d -->

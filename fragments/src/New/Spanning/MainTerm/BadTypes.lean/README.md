@@ -18,7 +18,7 @@
 | 6 | [`New.prod_le_re_tupleIdem_coeff_one`](06-New.prod_le_re_tupleIdem_coeff_one.md) | lemma | 210–231 | — | — | ⬜ | *not described yet* |
 | 7 | [`New.re_coeff_one_sub_sum_tupleIdem_le`](07-New.re_coeff_one_sub_sum_tupleIdem_le.md) | lemma | 234–288 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Primes.lean](../../../../Lib/Analytic/Primes.lean/README.md) · [Size.lean](../../RemainingTerms/Size.lean/README.md) · [LabelsAndIndexTypes.lean](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/README.md)
+**Uses files:** [`src/Lib/Analytic/Primes.lean`](../../../../Lib/Analytic/Primes.lean/README.md) · [`src/New/Spanning/RemainingTerms/Size.lean`](../../RemainingTerms/Size.lean/README.md) · [`src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/README.md)
 
-**Used by files:** [SpanningTheorem.lean](../../SecondMoment/SpanningTheorem.lean/README.md)
+**Used by files:** [`src/New/Spanning/SecondMoment/SpanningTheorem.lean`](../../SecondMoment/SpanningTheorem.lean/README.md)
 <!-- /frag:index -->

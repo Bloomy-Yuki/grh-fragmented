@@ -46,7 +46,7 @@ content_hash: b5551784d176
 ## 1 · `instance : FiniteDimensional ℂ (S.LevelForm H χ κ e)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b8b704601807 noted=b8b704601807 -->

@@ -44,7 +44,7 @@ content_hash: 3a4745ab7f17
 ## 1 · `instance : Module.Finite ℂ_[p] (T →ₛₗ[toRingHom γ] ℂ_[p])` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9f42ef5e6589 noted=9f42ef5e6589 -->

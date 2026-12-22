@@ -39,7 +39,7 @@ content_hash: e14cfda9bd9e
 - [`tensorWith`](../TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
-- [`tensorPush_apply`, `tensorCoeffMap_id`, `tensorCoeffMap_comp`](13-tensorCoeffMap_comp-and-3-more.md#frag-154a4995)
+- [`tensorCoeffMap_comp`, `tensorCoeffMap_id`, `tensorPush_apply`](13-tensorCoeffMap_comp-and-3-more.md#frag-d7e613f7)
 - [`eq_of_tensorPush_eq`](14-eq_of_tensorPush_eq.md#frag-c6fd2fa8)
 <!-- /frag:links -->
 
@@ -47,7 +47,7 @@ content_hash: e14cfda9bd9e
 ## 1 · `tensorCoeffMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc1acfda5b3d noted=bc1acfda5b3d -->

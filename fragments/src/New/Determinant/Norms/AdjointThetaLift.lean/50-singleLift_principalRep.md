@@ -54,7 +54,7 @@ content_hash: 689fbc08eebe
 ## 1 · `singleLift_principalRep` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=664456f31844 noted=664456f31844 -->

@@ -48,7 +48,7 @@ content_hash: dd8988f62ce7
 ## 1 · `toL2_injective` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b2170ecea495 noted=b2170ecea495 -->

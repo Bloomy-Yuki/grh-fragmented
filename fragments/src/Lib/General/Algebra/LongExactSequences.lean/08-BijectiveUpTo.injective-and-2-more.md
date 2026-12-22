@@ -44,18 +44,18 @@ content_hash: 05f882724180
 
 **Used by:**
 - [`four_lemma`](18-four_lemma.md#frag-e4337617)
-- [`IsCohomContinuous.isFilteredColimit_antitoneFamily`](../../../Cohomology/Etale/FilteredLimits.lean/26-IsCohomContinuous.isFilteredColimit_antitoneFamily.md#frag-167a07af) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
-- [`Devissage.allBijective_of_allBijective_sigma_reprBy`](../../../Cohomology/LerayHirsch.lean/15-Devissage.allBijective_of_allBijective_sigma_reprBy.md#frag-16908525) · `src/Lib/Cohomology/LerayHirsch.lean`
-- [`isBijective_of_fibres`](../../../Cohomology/Etale/BijectiveComparisons.lean/41-isBijective_of_fibres.md#frag-25d8ce2e) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`isAcyclicAt_perfectTilt`](../../../PadicComparison/Descent/AlmostDescent.lean/31-isAcyclicAt_perfectTilt.md#frag-2c22f0f3) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`New.Variety.IsProperOver.proper_base_change`](../../../Cohomology/ProperBaseChange/Theorem.lean/17-New.Variety.IsProperOver.proper_base_change.md#frag-617e4824) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`Devissage.allBijective_freeAb_range_of_cech`](../../../Cohomology/Etale/BijectiveComparisons.lean/23-Devissage.allBijective_freeAb_range_of_cech.md#frag-641d2a9f) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`isBijective_congr`](../../../Cohomology/Etale/BijectiveComparisons.lean/49-isBijective_congr.md#frag-6f68a472) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`bijectiveUpTo_of_cech_pred`](../../../Cohomology/Etale/BijectiveComparisons.lean/40-bijectiveUpTo_of_cech_pred.md#frag-813bee78) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`isBijective_of_fibres`](../../../Cohomology/Etale/BijectiveComparisons.lean/41-isBijective_of_fibres.md#frag-25d8ce2e) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`isBijective_congr`](../../../Cohomology/Etale/BijectiveComparisons.lean/49-isBijective_congr.md#frag-6f68a472) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`continuousUpTo_locConstCoeff`](../../../Cohomology/Etale/FilteredLimits.lean/13-continuousUpTo_locConstCoeff.md#frag-82a80f09) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`IsCohomContinuous.isFilteredColimit_antitoneFamily`](../../../Cohomology/Etale/FilteredLimits.lean/26-IsCohomContinuous.isFilteredColimit_antitoneFamily.md#frag-167a07af) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`IsCohomContinuous.isFilteredColimit_adjoin`](../../../Cohomology/Etale/FilteredLimits.lean/28-IsCohomContinuous.isFilteredColimit_adjoin.md#frag-8483e76d) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
-- [`IsAffinelyCovered.devissage_bijective`](../../../PadicComparison/Descent/TestCovers.lean/25-IsAffinelyCovered.devissage_bijective.md#frag-8a7d8fc6) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`Devissage.allBijective_of_allBijective_sigma_reprBy`](../../../Cohomology/LerayHirsch.lean/15-Devissage.allBijective_of_allBijective_sigma_reprBy.md#frag-16908525) · `src/Lib/Cohomology/LerayHirsch.lean`
+- [`New.Variety.IsProperOver.proper_base_change`](../../../Cohomology/ProperBaseChange/Theorem.lean/17-New.Variety.IsProperOver.proper_base_change.md#frag-617e4824) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`five_lemma`](19-five_lemma.md#frag-dfe7d28b)
+- [`isAcyclicAt_perfectTilt`](../../../PadicComparison/Descent/AlmostDescent.lean/31-isAcyclicAt_perfectTilt.md#frag-2c22f0f3) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`IsAffinelyCovered.devissage_bijective`](../../../PadicComparison/Descent/TestCovers.lean/25-IsAffinelyCovered.devissage_bijective.md#frag-8a7d8fc6) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 <!-- /frag:links -->
 
 <a id="frag-7017dbf9"></a>

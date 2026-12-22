@@ -43,8 +43,8 @@ content_hash: c19756100c22
 **Used by:**
 - [`branchKernel_borelMul`](../../Branching/IntegralMap.lean/06-branchKernel_borelMul.md#frag-1b465241) · `src/Lib/GLn/Branching/IntegralMap.lean`
 - [`sum_schur_smul_nablaBasis`](../SchurMatrix.lean/21-sum_schur_smul_nablaBasis.md#frag-35649d9a) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
-- [`New.mem_uniformClosure_weylRep_coeff`](../../../GaloisRep/WeightCongruence.lean/10-New.mem_uniformClosure_weylRep_coeff.md#frag-4eaa9783) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [`weylKernel_mem_nablaFamily`](../SchurMatrix.lean/36-weylKernel_mem_nablaFamily.md#frag-a28df14c) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
+- [`New.mem_uniformClosure_weylRep_coeff`](../../../GaloisRep/WeightCongruence.lean/10-New.mem_uniformClosure_weylRep_coeff.md#frag-4eaa9783) · `src/Lib/GaloisRep/WeightCongruence.lean`
 <!-- /frag:links -->
 
 <a id="frag-c9a75174"></a>

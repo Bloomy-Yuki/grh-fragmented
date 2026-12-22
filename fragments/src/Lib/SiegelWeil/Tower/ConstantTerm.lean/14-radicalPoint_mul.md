@@ -51,7 +51,7 @@ content_hash: 6ca7fce42684
 ## 1 · `radicalPoint_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e4c461cf7127 noted=e4c461cf7127 -->

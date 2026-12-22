@@ -55,7 +55,7 @@ content_hash: 2cae9edd4edd
 ## 1 · `finiteEquiv_mem_latticeStabilizer_iff` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d6c57bfccac noted=8d6c57bfccac -->

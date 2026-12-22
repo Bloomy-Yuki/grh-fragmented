@@ -49,7 +49,7 @@ content_hash: c2558da34812
 ## 1 · `I_mul_sqrt_mem_quadInt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=65a4828fc6df noted=65a4828fc6df -->

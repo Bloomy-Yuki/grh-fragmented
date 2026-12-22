@@ -40,21 +40,21 @@ content_hash: 0467e57e6a28
 - [`IsIntMatrix`](../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
+- [`homSlice_zero_planeDatum`](../../SiegelWeil/Tower/LargeSideConstantTerm.lean/06-homSlice_zero_planeDatum.md#frag-7d13f871) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`isPrimitiveMatrix_frameMatrix`](../../SiegelWeil/Tower/LineGaussSums.lean/14-isPrimitiveMatrix_frameMatrix.md#frag-0e11a32f) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
-- [`ReadsAt.homSlice_localDatum`](../MixedModel/Slices.lean/26-ReadsAt.homSlice_localDatum.md#frag-1428af14) · `src/Lib/Weil/MixedModel/Slices.lean`
-- [`IntegralFrame.isIntMatrix_iff_blocks`](../MixedModel/Slices.lean/21-IntegralFrame.isIntMatrix_iff_blocks.md#frag-473db55f) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`exists_lineTerm_localDatum`](../../SiegelWeil/Tower/LineGaussSums.lean/20-exists_lineTerm_localDatum.md#frag-560d85b1) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
-- [`IntegralFrame.stdDatum`](11-IntegralFrame.stdDatum.md#frag-663856eb)
+- [`adaptedFrame`](../MixedModel/Slices.lean/20-adaptedFrame.md#frag-f66309bc) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`IntegralFrame.isIntMatrix_iff_blocks`](../MixedModel/Slices.lean/21-IntegralFrame.isIntMatrix_iff_blocks.md#frag-473db55f) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`IntegralFrame.blocks_mul_K`](../MixedModel/Slices.lean/22-IntegralFrame.blocks_mul_K.md#frag-ceee1d87) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`IntegralFrame.stdDatum_blocks`](../MixedModel/Slices.lean/23-IntegralFrame.stdDatum_blocks.md#frag-e35682e0) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`ReadsAt.homSlice_localDatum`](../MixedModel/Slices.lean/26-ReadsAt.homSlice_localDatum.md#frag-1428af14) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`IntegralFrame.BlockRelations`](09-IntegralFrame.BlockRelations.md#frag-72e66df9)
+- [`IntegralFrame.blockRelations`](10-IntegralFrame.blockRelations.md#frag-e9977ffe)
+- [`IntegralFrame.stdDatum`](11-IntegralFrame.stdDatum.md#frag-663856eb)
+- [`IntegralFrame.exists_stdRowDatum_eq_stdDatum`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/02-IntegralFrame.exists_stdRowDatum_eq_stdDatum.md#frag-fd15ed95) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`IntegralFrame.stdColDatum_shear_of_isIntMatrix`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/06-IntegralFrame.stdColDatum_shear_of_isIntMatrix.md#frag-75a9a79b) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`IntegralFrame.stdColDatum_mul_sub_smul`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/09-IntegralFrame.stdColDatum_mul_sub_smul.md#frag-7a5a6e81) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`homSlice_zero_planeDatum`](../../SiegelWeil/Tower/LargeSideConstantTerm.lean/06-homSlice_zero_planeDatum.md#frag-7d13f871) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`IntegralFrame.blocks_mul_K`](../MixedModel/Slices.lean/22-IntegralFrame.blocks_mul_K.md#frag-ceee1d87) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/10-IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing.md#frag-d98895cf) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`IntegralFrame.stdDatum_blocks`](../MixedModel/Slices.lean/23-IntegralFrame.stdDatum_blocks.md#frag-e35682e0) · `src/Lib/Weil/MixedModel/Slices.lean`
-- [`IntegralFrame.blockRelations`](10-IntegralFrame.blockRelations.md#frag-e9977ffe)
-- [`adaptedFrame`](../MixedModel/Slices.lean/20-adaptedFrame.md#frag-f66309bc) · `src/Lib/Weil/MixedModel/Slices.lean`
-- [`IntegralFrame.exists_stdRowDatum_eq_stdDatum`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/02-IntegralFrame.exists_stdRowDatum_eq_stdDatum.md#frag-fd15ed95) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
 <a id="frag-a90557ad"></a>

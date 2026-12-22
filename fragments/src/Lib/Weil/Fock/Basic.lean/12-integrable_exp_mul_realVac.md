@@ -43,10 +43,10 @@ content_hash: f771135a0503
 - [`norm_sq_le_re_star_dotProduct_self`](../../../General/Analysis/GaussianIntegral.lean/10-star_dotProduct_self_eq_sum-and-2-more.md#frag-577baa7e) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 
 **Used by:**
-- [`differentiable_entireTheta`](../../MixedModel/RealTheta.lean/08-differentiable_entireTheta.md#frag-708cbf92) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`isVacuum_realVac`](14-isVacuum_realVac.md#frag-b2b56be4)
 - [`differentiableAt_integral_smul_realHeisenbergOp`](23-differentiableAt_integral_smul_realHeisenbergOp.md#frag-7fc8cb7e)
 - [`fockMoment_polyVector_ne_top`](../WeightedNorms.lean/07-fockMoment_polyVector_ne_top.md#frag-8124b20e) · `src/Lib/Weil/Fock/WeightedNorms.lean`
-- [`isVacuum_realVac`](14-isVacuum_realVac.md#frag-b2b56be4)
+- [`differentiable_entireTheta`](../../MixedModel/RealTheta.lean/08-differentiable_entireTheta.md#frag-708cbf92) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`iteratedDeriv_integral_exp_mul_realVac`](../../../../New/Derivatives/Vacuum/TightFrames.lean/20-iteratedDeriv_integral_exp_mul_realVac.md#frag-e268816f) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 <!-- /frag:links -->
 

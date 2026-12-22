@@ -55,8 +55,8 @@ content_hash: f3b519bcfcca
 
 **Used by:**
 - [`Space.fourier_inversion`](../FourierInversion.lean/20-Space.fourier_inversion.md#frag-4e634e15) · `src/Lib/Weil/Construction/FourierInversion.lean`
-- [`Space.entireTheta_finHeisenbergOp`](35-Space.entireTheta_finHeisenbergOp.md#frag-5df2862a)
 - [`Space.exists_entireTheta_eq_of_isThetaFunction`](../FourierInversion.lean/21-Space.exists_entireTheta_eq_of_isThetaFunction.md#frag-a8f2e3b5) · `src/Lib/Weil/Construction/FourierInversion.lean`
+- [`Space.entireTheta_finHeisenbergOp`](35-Space.entireTheta_finHeisenbergOp.md#frag-5df2862a)
 - [`Space.isThetaFunction_iff`](41-Space.isThetaFunction_iff.md#frag-36ee3f94)
 - [`Space.range_apply_finVec_eq_range_ratShift_entireTheta`](34-Space.range_apply_finVec_eq_range_ratShift_entireTheta.md#frag-82ce8a32)
 <!-- /frag:links -->

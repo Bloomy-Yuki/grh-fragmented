@@ -48,8 +48,8 @@ content_hash: 71f4106690ac
 - [`cmConj_conjGal_smul`](32-idOrConjInv_true-and-5-more.md#frag-5f506ce7)
 
 **Used by:**
-- [`QZChar.abelianLift_symmetrise`](../../Grunwald.lean/08-QZChar.abelianLift_symmetrise.md#frag-52338933) · `src/Lib/ClassField/Grunwald.lean`
 - [`IsFromU1.apply_idOrConjInv`](38-IsFromU1.apply_idOrConjInv.md#frag-f70a4e95)
+- [`QZChar.abelianLift_symmetrise`](../../Grunwald.lean/08-QZChar.abelianLift_symmetrise.md#frag-52338933) · `src/Lib/ClassField/Grunwald.lean`
 <!-- /frag:links -->
 
 <a id="frag-b4678491"></a>

@@ -48,7 +48,7 @@ content_hash: c4a9ea374656
 ## 1 · `instance : Fintype Z.Cosets` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c2653dab83eb noted=c2653dab83eb -->

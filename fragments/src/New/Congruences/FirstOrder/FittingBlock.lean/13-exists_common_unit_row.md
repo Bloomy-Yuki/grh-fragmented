@@ -38,8 +38,8 @@ content_hash: a3fbc264d8cb
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_unit_rows_mem_tiedRows`](../RibetMatrices.lean/45-exists_unit_rows_mem_tiedRows.md#frag-112a39c7) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 - [`exists_rows_det_eq_pow_mul_det`](14-exists_rows_det_eq_pow_mul_det.md#frag-fc59f84c)
+- [`exists_unit_rows_mem_tiedRows`](../RibetMatrices.lean/45-exists_unit_rows_mem_tiedRows.md#frag-112a39c7) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 <!-- /frag:links -->
 
 <a id="frag-14af0335"></a>

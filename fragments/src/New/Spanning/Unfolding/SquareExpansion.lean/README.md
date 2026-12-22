@@ -48,7 +48,7 @@
 | 36 | [`M_div_b_le_levelPrime_sq`](36-M_div_b_le_levelPrime_sq.md) | lemma | 681–691 | — | — | ⬜ | *not described yet* |
 | 37 | [`secondMoment_compl_besselS_le`](37-secondMoment_compl_besselS_le.md) | theorem | 694–758 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Sum.lean](../../RemainingTerms/Sum.lean/README.md)
+**Uses files:** [`src/New/Spanning/RemainingTerms/Sum.lean`](../../RemainingTerms/Sum.lean/README.md)
 
-**Used by files:** [MomentBounds.lean](../MomentBounds.lean/README.md)
+**Used by files:** [`src/New/Spanning/Unfolding/MomentBounds.lean`](../MomentBounds.lean/README.md)
 <!-- /frag:index -->

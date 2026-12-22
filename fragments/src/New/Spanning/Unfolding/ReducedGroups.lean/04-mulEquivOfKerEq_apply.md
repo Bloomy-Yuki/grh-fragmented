@@ -46,7 +46,7 @@ content_hash: 74dde63fabd6
 ## 1 · `mulEquivOfKerEq_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6a6d43c4f418 noted=6a6d43c4f418 -->

@@ -50,7 +50,7 @@ content_hash: e1b4d7185490
 ## 1 · `realIdele_mul_finIdeleIncl_ideleParts` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b4591e57743c noted=b4591e57743c -->

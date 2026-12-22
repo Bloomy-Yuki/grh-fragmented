@@ -39,15 +39,15 @@ content_hash: ae36aeb30d7c
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`eq_zero_of_small_mesh`](12-eq_zero_of_small_mesh.md#frag-324e4253)
 - [`isSelfAdjoint_quotMean_pow`](../GaussSums.lean/23-isSelfAdjoint_quotMean_pow.md#frag-7dd9efb0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`eq_zero_of_small_mesh`](12-eq_zero_of_small_mesh.md#frag-324e4253)
 <!-- /frag:links -->
 
 <a id="frag-6dc7c716"></a>
 ## 1 · `isCocompact_of_isFullRankLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=22a97f0f63d0 noted=22a97f0f63d0 -->

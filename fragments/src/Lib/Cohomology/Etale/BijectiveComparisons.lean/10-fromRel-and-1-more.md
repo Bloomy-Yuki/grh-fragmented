@@ -47,13 +47,13 @@ content_hash: 0f730b4ad2ad
 - [`shortExact_boundaryFromCoker_π`](09-boundaryFromCoker_comp_-and-1-more.md#frag-881a8305)
 
 **Used by:**
-- [`map_cocycleClass`](15-map_cocycleClass.md#frag-174053ef)
 - [`universalClass_zero`, `universalClass_succ`](11-universalClass_zero-and-1-more.md#frag-8b6254c5)
+- [`map_cocycleClass`](15-map_cocycleClass.md#frag-174053ef)
 - [`pull_cocycleClass`](16-pull_cocycleClass.md#frag-d4d2a487)
 - [`symbolClass_one`](../../Hodge/GrothendieckSymbol.lean/23-symbolClass_one.md#frag-dc6946d4) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`cocycleClass`](12-cocycleClass.md#frag-77271d4d)
 - [`cocycleClass_apply`](13-cocycleClass_apply.md#frag-0bc72501)
 - [`symbolClass_succ`](../../Hodge/GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`cocycleClass`](12-cocycleClass.md#frag-77271d4d)
 <!-- /frag:links -->
 
 <a id="frag-9892954f"></a>

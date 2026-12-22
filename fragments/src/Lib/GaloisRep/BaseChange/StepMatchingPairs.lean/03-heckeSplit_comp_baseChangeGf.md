@@ -59,8 +59,8 @@ content_hash: 4e9344800cbe
 - [`v_locMap_eq_of_isUnit_log`](../../../Adelic/Adeles/Basic.lean/23-v_locMap_eq_of_isUnit_log.md#frag-c711b560) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`isHeckeStableAt_biInvariantPairs`](15-isHeckeStableAt_biInvariantPairs.md#frag-02ab2200)
 - [`map_heckeSplit_comap`](../PrimeDegreeTransfer.lean/06-map_heckeSplit_comap.md#frag-594b16b3) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`isHeckeStableAt_biInvariantPairs`](15-isHeckeStableAt_biInvariantPairs.md#frag-02ab2200)
 <!-- /frag:links -->
 
 <a id="frag-404cd355"></a>

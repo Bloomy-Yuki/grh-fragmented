@@ -25,7 +25,7 @@
 | 13 | [`exists_isBaseAdapted_comp_removePlanes`](13-exists_isBaseAdapted_comp_removePlanes.md) | lemma | 298–339 | — | — | ⬜ | *not described yet* |
 | 14 | [`instance [hD : IsBaseAdapted D] {r : n₁ → ℤˣ} {W : Space E…`](14-instance-hD-IsBaseAdapted-D-r-n1-Zx-W-Space-E.md) | instance | 342–358 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MixedModel.lean](../../DualPair/MixedModel.lean/README.md)
+**Uses files:** [`src/Lib/Weil/DualPair/MixedModel.lean`](../../DualPair/MixedModel.lean/README.md)
 
-**Used by files:** [SiegelClassSum.lean](../../../SiegelWeil/OneVector/SiegelClassSum.lean/README.md) · [UnimodularCoefficients.lean](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/README.md) · [LineTerms.lean](../../../SiegelWeil/Tower/LineTerms.lean/README.md) · [EdgePairEvaluation.lean](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/README.md) · [`src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/README.md) · [`src/Lib/SiegelWeil/Tower/LineTerms.lean`](../../../SiegelWeil/Tower/LineTerms.lean/README.md) · [`src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/README.md)
 <!-- /frag:index -->

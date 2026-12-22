@@ -44,15 +44,15 @@ content_hash: 2a5a1ccf8e87
 - [`exists_jouanolouRel_of_unimodular`](07-exists_jouanolouRel_of_unimodular.md#frag-2ed3895d)
 
 **Used by:**
-- [`smul_grothendieckSymbol_eq_fractionClass`](18-smul_grothendieckSymbol_eq_fractionClass.md#frag-5322a0ce)
 - [`fractionClass`](17-formOfExteriorPower-and-1-more.md#frag-b9ae5d21)
+- [`smul_grothendieckSymbol_eq_fractionClass`](18-smul_grothendieckSymbol_eq_fractionClass.md#frag-5322a0ce)
 <!-- /frag:links -->
 
 <a id="frag-cf29c600"></a>
 ## 1 · `exists_jouanolouRel_of_le_unimodularLocus` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2bad93ef9402 noted=2bad93ef9402 -->

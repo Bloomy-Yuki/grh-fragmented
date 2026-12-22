@@ -47,8 +47,8 @@ content_hash: 4fc54f2ef35d
 - [`lowerLiePart_mem_unitaryLie`](../../Holomorphic/HighestVectorExtension.lean/05-lowerLiePart_mem_unitaryLie.md#frag-3b3f3db9) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 
 **Used by:**
-- [`lintegral_openOrbit_le`](15-lintegral_openOrbit_le.md#frag-635e19c3)
 - [`abs_det_logDerivU_unitary_factor`](14-abs_det_logDerivU_unitary_factor.md#frag-9b6aff3c)
+- [`lintegral_openOrbit_le`](15-lintegral_openOrbit_le.md#frag-635e19c3)
 <!-- /frag:links -->
 
 <a id="frag-e796ccbd"></a>

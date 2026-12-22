@@ -53,7 +53,7 @@ content_hash: a5ee26551235
 ## 1 · `vecAtPoint_move_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=833498478c62 noted=833498478c62 -->

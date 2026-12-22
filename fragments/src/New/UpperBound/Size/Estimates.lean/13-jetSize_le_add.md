@@ -41,8 +41,8 @@ content_hash: b67b27a8226b
 - [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
 
 **Used by:**
-- [`sum_rowSizeSum_le`](../ArchimedeanSize.lean/12-sum_rowSizeSum_le.md#frag-24c385de) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 - [`heightLe_norm_trivialLift_sq`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/14-heightLe_norm_trivialLift_sq.md#frag-7e71753b) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`sum_rowSizeSum_le`](../ArchimedeanSize.lean/12-sum_rowSizeSum_le.md#frag-24c385de) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-500f7a20"></a>

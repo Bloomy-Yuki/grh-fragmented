@@ -53,7 +53,7 @@ content_hash: fb3309d74ff3
 ## 1 · `smul_apply_eq_zero_of_mem_conjDualHom` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=acc5f00a4294 noted=acc5f00a4294 -->

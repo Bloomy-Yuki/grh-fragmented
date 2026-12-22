@@ -50,7 +50,7 @@ content_hash: 1aeeeb12f505
 ## 1 · `mulVec_mulVec_eq_self_of_mem_originFunctions` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=247f3225d476 noted=247f3225d476 -->

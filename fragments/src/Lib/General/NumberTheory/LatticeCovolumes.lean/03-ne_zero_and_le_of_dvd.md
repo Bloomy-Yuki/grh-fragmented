@@ -39,16 +39,16 @@ content_hash: 2836530aa76a
 
 **Used by:**
 - [`isLatticeOfRank_and_pairDiscriminant_le`](../../../../New/Spanning/RemainingTerms/Gain.lean/27-isLatticeOfRank_and_pairDiscriminant_le.md#frag-47d751ee) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`sublatticeDiscriminant_mul_index_sq_le`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/13-sublatticeDiscriminant_mul_index_sq_le.md#frag-86b11267) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 - [`exists_lifts_linkDiscSq_le`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`exists_basis_mulVec_mem_ideleM_smul`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/25-exists_basis_mulVec_mem_ideleM_smul.md#frag-97764962) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`sublatticeDiscriminant_mul_index_sq_le`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/13-sublatticeDiscriminant_mul_index_sq_le.md#frag-86b11267) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-3e3ebd24"></a>
 ## 1 · `ne_zero_and_le_of_dvd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d32754788072 noted=d32754788072 -->

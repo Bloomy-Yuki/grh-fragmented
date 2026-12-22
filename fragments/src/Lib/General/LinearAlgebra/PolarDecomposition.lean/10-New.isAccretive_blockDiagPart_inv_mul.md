@@ -46,8 +46,8 @@ content_hash: 6dd084df2763
 
 **Used by:**
 - [`HCParam.analyticAt_dsCoeff`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/06-HCParam.analyticAt_dsCoeff.md#frag-30543559) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`casimir_dsCoeffSmooth`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-64b20e12) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`splitCoeff_eq_dsCoeff`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/26-splitCoeff_eq_dsCoeff.md#frag-67c32407) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`casimir_dsCoeffSmooth`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-64b20e12) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`dsCoeff_neg_mul_borel_inv`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/13-dsCoeff_neg_mul_borel_inv.md#frag-c92e8d81) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 <!-- /frag:links -->
 

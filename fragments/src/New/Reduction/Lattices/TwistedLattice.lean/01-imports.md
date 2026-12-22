@@ -37,8 +37,8 @@ Introduces twisted lattices: a complex vector space $V$ with one linear map $\Th
 
 **Depends on:**
 - [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351) · `src/New/Reduction/Lattices/Heights.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/General/LinearAlgebra/GramDeterminant.lean`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/README.md)
+- [`src/New/Reduction/Lattices/Colength.lean`](../Colength.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-8f355d60"></a>

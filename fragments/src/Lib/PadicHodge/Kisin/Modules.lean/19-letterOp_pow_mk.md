@@ -50,7 +50,7 @@ content_hash: 5bad179cc15f
 ## 1 · `letterOp_pow_mk` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6684d69a0ecc noted=6684d69a0ecc -->

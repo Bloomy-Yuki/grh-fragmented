@@ -47,9 +47,9 @@ content_hash: 23b2e2c17a2d
 
 **Used by:**
 - [`exists_kummerChart`](18-exists_kummerChart.md#frag-22e0d18c)
-- [`New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/06-New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq.md#frag-41711573) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 - [`exists_normal_fixer_index_coprime`](../../../../New/Congruences/Lifting/TameCharts.lean/10-exists_normal_fixer_index_coprime.md#frag-8fc06dea) · `src/New/Congruences/Lifting/TameCharts.lean`
 - [`fixesLambda_of_mem_inertiaGroup`](../../../../New/Congruences/Lifting/TameCharts.lean/13-fixesLambda_of_mem_inertiaGroup.md#frag-b31f80bb) · `src/New/Congruences/Lifting/TameCharts.lean`
+- [`New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/06-New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq.md#frag-41711573) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 <!-- /frag:links -->
 
 <a id="frag-da36e37b"></a>

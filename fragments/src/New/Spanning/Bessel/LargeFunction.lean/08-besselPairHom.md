@@ -43,22 +43,22 @@ content_hash: 9f54a07fe32f
 - [`DiscreteSeries.frameEquiv`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-cc231da6) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
-- [`besselBallVolume_le_of_period`](32-besselBallVolume_le_of_period.md#frag-168f8a40)
-- [`besselBallVolume_ne_zero`, `besselBallVolume_ne_top`](20-besselBallVolume_ne_top-and-1-more.md#frag-292f6ad4)
-- [`besselBallVolume`](19-besselBallVolume.md#frag-39084609)
-- [`subOnePair_besselPairHom_snd`, `isProperMap_besselPairHom_fst`, `besselPairHom_snd_val`, `subOnePair_besselPairHom_fst`](09-isProperMap_besselPairHom_fst-and-3-more.md#frag-3b08c63d)
-- [`lintegral_decay_le_besselBallVolume`](21-lintegral_decay_le_besselBallVolume.md#frag-98954319)
-- [`IsSteep.exists_stationary_point`](17-IsSteep.exists_stationary_point.md#frag-c9508548)
+- [`isProperMap_besselPairHom_fst`, `subOnePair_besselPairHom_fst`, `besselPairHom_snd_val`, `subOnePair_besselPairHom_snd`](09-isProperMap_besselPairHom_fst-and-3-more.md#frag-6ceed0b0)
 - [`lowersFlag_besselPairHom`](13-lowersFlag_besselPairHom.md#frag-e28fcdc2)
 - [`inducesOn_besselPairHom`](14-inducesOn_besselPairHom.md#frag-f696b89b)
-- [`exists_besselPairHom_fst_eq`](15-exists_besselPairHom_fst_eq.md#frag-fb370cf8)
+- [`exists_besselPairHom_fst_eq`](15-exists_besselPairHom_fst_eq.md#frag-ff46f0f5)
+- [`IsSteep.exists_stationary_point`](17-IsSteep.exists_stationary_point.md#frag-c9508548)
+- [`besselBallVolume`](19-besselBallVolume.md#frag-39084609)
+- [`besselBallVolume_ne_top`, `besselBallVolume_ne_zero`](20-besselBallVolume_ne_top-and-1-more.md#frag-6138554d)
+- [`lintegral_decay_le_besselBallVolume`](21-lintegral_decay_le_besselBallVolume.md#frag-98954319)
+- [`besselBallVolume_le_of_period`](32-besselBallVolume_le_of_period.md#frag-26a84ba2)
 <!-- /frag:links -->
 
 <a id="frag-c737290b"></a>
 ## 1 · `besselPairHom` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4f39a7c7dd33 noted=4f39a7c7dd33 -->

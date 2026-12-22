@@ -54,7 +54,7 @@ content_hash: c8655a74b1b4
 ## 1 · `DescentPair.stdLevelIndex_levelGroup_mul_card` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b6eaa7d1ef02 noted=b6eaa7d1ef02 -->

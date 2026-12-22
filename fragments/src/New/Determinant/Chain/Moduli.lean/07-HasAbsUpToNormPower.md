@@ -39,38 +39,38 @@ content_hash: fc2fcde25001
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
+- [`exists_transfersPeriods_diagonal`](../../AuxiliaryForms/DiagonalTurns.lean/27-exists_transfersPeriods_diagonal.md#frag-96f4b73b) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`exists_transfersPeriods_of_turn`](../../AuxiliaryForms/DiagonalTurns.lean/28-exists_transfersPeriods_of_turn.md#frag-04589cb7) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`exists_triangleLift_triangleReversedLift_comm`](../ChainNorms.lean/11-exists_triangleLift_triangleReversedLift_comm.md#frag-16ac2058) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`HasAbsUpToNormPower.const`, `HasAbsUpToNormPower.of_norm_sq_eq_mul_card_zpow`, `HasAbsUpToNormPower.one`, `HasAbsUpToNormPower.inv`](09-HasAbsUpToNormPower.of_norm_sq_eq_mul_card_zpow-and-3-more.md#frag-1a6a1751)
-- [`exists_squareLaw_grid_hasAbsUpToNormPower`](../../AuxiliaryForms/Turns.lean/28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-27b4f146) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`exists_triangleLift_triangleTransposedLift_comm`](../ChainNorms.lean/08-exists_triangleLift_triangleTransposedLift_comm.md#frag-2e6f563f) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`exists_isTriangle`](../ChainNorms.lean/19-exists_isTriangle.md#frag-33956eca) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`exists_inner_triangleReversedLift_eq`](../ChainNorms.lean/15-exists_inner_triangleReversedLift_eq.md#frag-3b2a01d1) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`CriticalPair.hasAbsUpToNormPower_of_norm_sq_eq_lValueProd`](12-CriticalPair.hasAbsUpToNormPower_of_norm_sq_eq_lValueProd.md#frag-3bef29e8)
-- [`exists_lowerChain_integral_and_weylNormSq_le`](../../AuxiliaryForms/SpanningForms.lean/26-exists_lowerChain_integral_and_weylNormSq_le.md#frag-496907cf) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`exists_triangleTransposedLift_adjoint_comm`](../ChainNorms.lean/18-exists_triangleTransposedLift_adjoint_comm.md#frag-505c7279) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`exists_conj_modKernel_leftPair_eq`](../ChainNorms.lean/13-exists_conj_modKernel_leftPair_eq.md#frag-50c00ae2) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`exists_inner_chain_eq`](../NormOfChain.lean/10-exists_inner_chain_eq.md#frag-52b47981) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`HasAbsUpToNormPower.exists_norm_div_eq_mul_prod_quotientRatio`](../NormOfChain.lean/12-HasAbsUpToNormPower.exists_norm_div_eq_mul_prod_quotientRati.md#frag-555059d1) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`exists_inner_weightedChain_eq`](../NormOfChain.lean/09-exists_inner_weightedChain_eq.md#frag-58ddf8bb) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`exists_span_short_lifts_eq_top`](../../AuxiliaryForms/SpanningForms.lean/28-exists_span_short_lifts_eq_top.md#frag-71d38b2a) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`exists_integral_lowerChainUpTo_eq_lastPathPeriod`](../../AuxiliaryForms/SpanningForms.lean/12-exists_integral_lowerChainUpTo_eq_lastPathPeriod.md#frag-7a9b83cb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`HasAbsUpToNormPower.of_norm_sq_mul_card_pow_eq_one`](../ChainNorms.lean/10-HasAbsUpToNormPower.of_norm_sq_mul_card_pow_eq_one.md#frag-88f1e24a) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`exists_transfersPeriods_diagonal`](../../AuxiliaryForms/DiagonalTurns.lean/27-exists_transfersPeriods_diagonal.md#frag-94550c99) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`exists_transfersPeriods_first_last`](../../AuxiliaryForms/DiagonalTurns.lean/29-exists_transfersPeriods_first_last.md#frag-a54ac854) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`HasAbsUpToNormPower.mul`](08-HasAbsUpToNormPower.mul.md#frag-adce862c)
-- [`exists_inner_triangleTransposedLift_eq`](../ChainNorms.lean/14-exists_inner_triangleTransposedLift_eq.md#frag-cd7640a0) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`HasAbsUpToNormPower.prod`](10-HasAbsUpToNormPower.prod.md#frag-d508bb84)
-- [`exists_transfersPeriods_off_diagonal`](../../AuxiliaryForms/Turns.lean/36-exists_transfersPeriods_off_diagonal.md#frag-e7a86eb4) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`HasAbsUpToNormPower.exists_norm_div_eq`](11-HasAbsUpToNormPower.exists_norm_div_eq.md#frag-ebe75b66)
+- [`exists_integral_lowerChainUpTo_eq_lastPathPeriod`](../../AuxiliaryForms/SpanningForms.lean/12-exists_integral_lowerChainUpTo_eq_lastPathPeriod.md#frag-7a9b83cb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`exists_dualPairing_eq_mul_lastPathPeriod`](../../AuxiliaryForms/SpanningForms.lean/25-exists_dualPairing_eq_mul_lastPathPeriod.md#frag-f53e87a6) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`exists_lowerChain_integral_and_weylNormSq_le`](../../AuxiliaryForms/SpanningForms.lean/26-exists_lowerChain_integral_and_weylNormSq_le.md#frag-496907cf) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`exists_span_short_lifts_eq_top`](../../AuxiliaryForms/SpanningForms.lean/28-exists_span_short_lifts_eq_top.md#frag-71d38b2a) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`exists_squareLaw_grid_hasAbsUpToNormPower`](../../AuxiliaryForms/Turns.lean/28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-27b4f146) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`exists_transfersPeriods_off_diagonal`](../../AuxiliaryForms/Turns.lean/36-exists_transfersPeriods_off_diagonal.md#frag-e7a86eb4) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`exists_triangleLift_triangleTransposedLift_comm`](../ChainNorms.lean/08-exists_triangleLift_triangleTransposedLift_comm.md#frag-2e6f563f) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`HasAbsUpToNormPower.of_norm_sq_mul_card_pow_eq_one`](../ChainNorms.lean/10-HasAbsUpToNormPower.of_norm_sq_mul_card_pow_eq_one.md#frag-88f1e24a) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_triangleLift_triangleReversedLift_comm`](../ChainNorms.lean/11-exists_triangleLift_triangleReversedLift_comm.md#frag-bd3e0619) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_conj_modKernel_leftPair_eq`](../ChainNorms.lean/13-exists_conj_modKernel_leftPair_eq.md#frag-50c00ae2) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_inner_triangleTransposedLift_eq`](../ChainNorms.lean/14-exists_inner_triangleTransposedLift_eq.md#frag-cd7640a0) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_inner_triangleReversedLift_eq`](../ChainNorms.lean/15-exists_inner_triangleReversedLift_eq.md#frag-3b2a01d1) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_triangleTransposedLift_adjoint_comm`](../ChainNorms.lean/18-exists_triangleTransposedLift_adjoint_comm.md#frag-505c7279) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_isTriangle`](../ChainNorms.lean/19-exists_isTriangle.md#frag-33956eca) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`HasAbsUpToNormPower.mul`](08-HasAbsUpToNormPower.mul.md#frag-adce862c)
+- [`HasAbsUpToNormPower.of_norm_sq_eq_mul_card_zpow`, `HasAbsUpToNormPower.one`, `HasAbsUpToNormPower.const`, `HasAbsUpToNormPower.inv`](09-HasAbsUpToNormPower.of_norm_sq_eq_mul_card_zpow-and-3-more.md#frag-2f874828)
+- [`HasAbsUpToNormPower.prod`](10-HasAbsUpToNormPower.prod.md#frag-d508bb84)
+- [`HasAbsUpToNormPower.exists_norm_div_eq`](11-HasAbsUpToNormPower.exists_norm_div_eq.md#frag-ebe75b66)
+- [`CriticalPair.hasAbsUpToNormPower_of_norm_sq_eq_lValueProd`](12-CriticalPair.hasAbsUpToNormPower_of_norm_sq_eq_lValueProd.md#frag-3bef29e8)
+- [`exists_inner_weightedChain_eq`](../NormOfChain.lean/09-exists_inner_weightedChain_eq.md#frag-58ddf8bb) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`exists_inner_chain_eq`](../NormOfChain.lean/10-exists_inner_chain_eq.md#frag-a67ad24a) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`HasAbsUpToNormPower.exists_norm_div_eq_mul_prod_quotientRatio`](../NormOfChain.lean/12-HasAbsUpToNormPower.exists_norm_div_eq_mul_prod_quotientRati.md#frag-555059d1) · `src/New/Determinant/Chain/NormOfChain.lean`
 <!-- /frag:links -->
 
 <a id="frag-e4c02c0c"></a>
 ## 1 · `HasAbsUpToNormPower` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d614be1c977d noted=d614be1c977d -->

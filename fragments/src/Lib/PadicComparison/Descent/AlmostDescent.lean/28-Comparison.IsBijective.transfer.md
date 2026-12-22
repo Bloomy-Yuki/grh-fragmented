@@ -56,7 +56,7 @@ content_hash: 6a8029ce2cab
 ## 1 · `Comparison.IsBijective.transfer` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=21326dfacda1 noted=21326dfacda1 -->

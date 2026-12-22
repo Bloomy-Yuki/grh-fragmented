@@ -39,8 +39,8 @@ content_hash: b09afd5dff92
 - [`newtonPoly`](17-newtonPoly.md#frag-caf1d100)
 
 **Used by:**
-- [`eval_newtonPoly_eq_pow_mul_prod_of_pow_succ_eq_smul`](20-eval_newtonPoly_eq_pow_mul_prod_of_pow_succ_eq_smul.md#frag-a210c128)
 - [`eval_newtonPoly`](19-eval_newtonPoly.md#frag-ba6a7d76)
+- [`eval_newtonPoly_eq_pow_mul_prod_of_pow_succ_eq_smul`](20-eval_newtonPoly_eq_pow_mul_prod_of_pow_succ_eq_smul.md#frag-a210c128)
 <!-- /frag:links -->
 
 <a id="frag-a9aeedea"></a>

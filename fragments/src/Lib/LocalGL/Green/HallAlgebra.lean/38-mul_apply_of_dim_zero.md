@@ -49,7 +49,7 @@ content_hash: a73527deebc7
 ## 1 · `mul_apply_of_dim_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=25c60920740b noted=25c60920740b -->

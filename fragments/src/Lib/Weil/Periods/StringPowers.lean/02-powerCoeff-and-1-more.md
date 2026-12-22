@@ -38,21 +38,21 @@ content_hash: 2eae21de8a85
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`stringMap_factor_mul_powerCoeff`](11-stringMap_factor_mul_powerCoeff.md#frag-26e66f2a)
+- [`powerCoeff_of_lt`, `powerCoeff_of_le`, `powerCoeff_ne_zero`, `stringPower_eq_single`, `stringPower_eq_zero`](03-powerCoeff_of_lt-and-4-more.md#frag-d40a566f)
+- [`shift_factor_mul_powerCoeff`](04-shift_factor_mul_powerCoeff.md#frag-e44ec371)
+- [`form_stringPower`](06-form_stringPower.md#frag-8154b070)
 - [`middlePower_eq_single`](08-middlePower_eq_single.md#frag-4b6ed850)
+- [`stringMap_factor_mul_powerCoeff`](11-stringMap_factor_mul_powerCoeff.md#frag-26e66f2a)
+- [`stringSum_apply_inr`, `stringProj_stringSum`](14-stringProj_stringSum-and-1-more.md#frag-f11030ff)
 - [`exists_stringSum_eq`](15-exists_stringSum_eq.md#frag-5468d8a0)
 - [`Grading.lineIdele_inv_mul_stringSum_mem_iff`](../../../../New/UpperBound/Seesaw/StandardLines.lean/08-Grading.lineIdele_inv_mul_stringSum_mem_iff.md#frag-59367e29) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`shift_factor_mul_powerCoeff`](04-shift_factor_mul_powerCoeff.md#frag-608540d3)
-- [`powerCoeff_of_le`, `powerCoeff_of_lt`, `powerCoeff_ne_zero`, `stringPower_eq_single`, `stringPower_eq_zero`](03-powerCoeff_of_lt-and-4-more.md#frag-65ab2403)
-- [`form_stringPower`](06-form_stringPower.md#frag-8154b070)
-- [`stringSum_apply_inr`, `stringProj_stringSum`](14-stringProj_stringSum-and-1-more.md#frag-f11030ff)
-- [`stringMapFin_stringPower`](16-stringMapFin_stringPower.md#frag-47deb819)
-- [`form_middlePower`](10-form_middlePower.md#frag-5ca5bc5d)
-- [`stringMap_mulVec_stringPower`](12-stringMap_mulVec_stringPower.md#frag-8cc0d14d)
-- [`stringMapFin_stringSum`](17-stringMapFin_stringSum.md#frag-aaff7b1b)
-- [`middlePower`](07-middlePower.md#frag-be2e7c67)
 - [`shift_mulVec_stringPower`](05-shift_mulVec_stringPower.md#frag-d09abcac)
+- [`middlePower`](07-middlePower.md#frag-be2e7c67)
+- [`form_middlePower`](10-form_middlePower.md#frag-5ca5bc5d)
+- [`stringMap_mulVec_stringPower`](12-stringMap_mulVec_stringPower.md#frag-98bf5519)
 - [`stringSum`](13-stringSum.md#frag-deefe9ac)
+- [`stringMapFin_stringPower`](16-stringMapFin_stringPower.md#frag-47deb819)
+- [`stringMapFin_stringSum`](17-stringMapFin_stringSum.md#frag-aaff7b1b)
 <!-- /frag:links -->
 
 <a id="frag-8c62c8c0"></a>

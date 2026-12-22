@@ -35,16 +35,15 @@ content_hash: eec8c2fbda69
 <!-- frag:links -->
 **Source:** [`src/Lib/General/Groups/BesselGroups.lean` L2–38](../../../../../../src/Lib/General/Groups/BesselGroups.lean#L2-L38) · **File overview:** [BesselGroups.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Groups/CongruenceSubgroups.lean`](../CongruenceSubgroups.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-9e260b9a"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a7fb76323681 noted=a7fb76323681 -->
@@ -55,10 +54,7 @@ import Lib.General.Groups.CongruenceSubgroups
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-b9b179d1"></a>

@@ -43,8 +43,8 @@ content_hash: 0200d25af9aa
 - [`IntegralPlace.integral_skewMeasure_eq_toReal_lintegral`](../FinitePlaceDensity.lean/31-IntegralPlace.integral_skewMeasure_eq_toReal_lintegral.md#frag-3321b630) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 
 **Used by:**
-- [`one_add_enorm_measure_intVectors_sub_one_le`](../SemilocalDensityBounds.lean/07-one_add_enorm_measure_intVectors_sub_one_le.md#frag-09a96d63) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
 - [`measure_residueClass_le_lintegral`](10-measure_residueClass_le_lintegral.md#frag-67eea411)
+- [`one_add_enorm_measure_intVectors_sub_one_le`](../SemilocalDensityBounds.lean/07-one_add_enorm_measure_intVectors_sub_one_le.md#frag-09a96d63) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-6ca92da7"></a>

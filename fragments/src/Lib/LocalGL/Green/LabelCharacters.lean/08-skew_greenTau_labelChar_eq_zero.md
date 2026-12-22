@@ -49,8 +49,8 @@ content_hash: cffd8e570fe0
 - [`labelChar_eq_greenTau`](../TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-94708712) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 
 **Used by:**
-- [`skew_detChar_labelChar_eq_zero`](14-skew_detChar_labelChar_eq_zero.md#frag-748ebdf2)
 - [`rankInner_labelChar`](10-rankInner_labelChar.md#frag-c851bb89)
+- [`skew_detChar_labelChar_eq_zero`](14-skew_detChar_labelChar_eq_zero.md#frag-748ebdf2)
 <!-- /frag:links -->
 
 <a id="frag-6f2606b2"></a>

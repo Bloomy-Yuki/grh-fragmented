@@ -48,7 +48,7 @@ content_hash: bd733a1cf97d
 ## 1 · `integral_exp_neg_inv_mul_normalizedVolume` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ac08e49a7f69 noted=ac08e49a7f69 -->

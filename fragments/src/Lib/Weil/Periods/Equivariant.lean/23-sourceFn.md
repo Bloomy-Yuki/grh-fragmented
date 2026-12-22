@@ -44,24 +44,24 @@ content_hash: 673b1dc2fcb6
 - [`leviPart`](02-leviPart.md#frag-fb08c153)
 
 **Used by:**
-- [`sourceFn_mul_inclX`, `sourceFn_smul_left`, `sourceFn_add`, `sourceFn_inclX`, `sourceFn_smul`](26-sourceFn_inclX-and-5-more.md#frag-00bfebc5)
-- [`exists_integral_poincareSeries_eq_period`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-0841f202) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`sourceFn_mul_of_mem_stdPrincipalLevel`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/19-sourceFn_mul_of_mem_stdPrincipalLevel.md#frag-3c741e6f) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`exists_dotProduct_besselFn_eq_integral`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/15-exists_dotProduct_besselFn_eq_integral.md#frag-48f3b752) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`isEquivariant_sourceFn`](27-isEquivariant_sourceFn.md#frag-4e340343)
-- [`sourceFn_eq_besselChar_mul`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/09-sourceFn_eq_besselChar_mul.md#frag-7a81ba4b) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`unfoldStage_eq_zero_of_scalingGenerator`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/35-unfoldStage_eq_zero_of_scalingGenerator.md#frag-7bc0094d) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`IsEquivariant.eq_sourceFn`](28-IsEquivariant.eq_sourceFn.md#frag-845861f5)
-- [`sourceFn_classSection`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/14-sourceFn_classSection.md#frag-a082f426) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`sourceFn_gramForm_mul_inclX`](25-sourceFn_gramForm_mul_inclX.md#frag-ad63e90a)
 - [`sourceFn_mul`](24-sourceFn_mul.md#frag-dbc35ae4)
+- [`sourceFn_gramForm_mul_inclX`](25-sourceFn_gramForm_mul_inclX.md#frag-ad63e90a)
+- [`sourceFn_inclX`, `sourceFn_mul_inclX`, `sourceFn_add`, `sourceFn_smul`, `sourceFn_smul_left`](26-sourceFn_inclX-and-5-more.md#frag-99ef9766)
+- [`isEquivariant_sourceFn`](27-isEquivariant_sourceFn.md#frag-4e340343)
+- [`IsEquivariant.eq_sourceFn`](28-IsEquivariant.eq_sourceFn.md#frag-845861f5)
+- [`sourceFn_eq_besselChar_mul`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/09-sourceFn_eq_besselChar_mul.md#frag-7a81ba4b) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`sourceFn_classSection`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/14-sourceFn_classSection.md#frag-a082f426) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_dotProduct_besselFn_eq_integral`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/15-exists_dotProduct_besselFn_eq_integral.md#frag-48f3b752) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`sourceFn_mul_of_mem_stdPrincipalLevel`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/19-sourceFn_mul_of_mem_stdPrincipalLevel.md#frag-3c741e6f) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_integral_poincareSeries_eq_period`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-0841f202) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`unfoldStage_eq_zero_of_scalingGenerator`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/35-unfoldStage_eq_zero_of_scalingGenerator.md#frag-7bc0094d) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-b6e5873a"></a>
 ## 1 · `sourceFn` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9c36da90801e noted=9c36da90801e -->

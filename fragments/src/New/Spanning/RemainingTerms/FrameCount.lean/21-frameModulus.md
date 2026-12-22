@@ -43,23 +43,23 @@ content_hash: ea7535017ae0
 - [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 
 **Used by:**
-- [`IsNear.genIndex_frameModulus_le`](../FrameParts.lean/30-IsNear.genIndex_frameModulus_le.md#frag-0affc9b1) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`frameModulus_ne_zero`](22-isStarStable_comap_O-and-2-more.md#frag-1ed70e92)
-- [`exists_mem_classUnipotent₀_frameImage_mul_eq`](30-exists_mem_classUnipotent0_frameImage_mul_eq.md#frag-2c300bfe)
-- [`IsFrameSet.encard_le_of_framePartX₀_eq`](../FramesOverLattice.lean/14-IsFrameSet.encard_le_of_framePartX0_eq.md#frag-2d51bfca) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
-- [`IsFrameSet.encard_le_of_sharedVectors_eq`](../FramesOverLattice.lean/13-IsFrameSet.encard_le_of_sharedVectors_eq.md#frag-2dacd9ef) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
-- [`IsFrameSet.encard_le_of_conjTranspose_mul_eq`](../FramesOverLattice.lean/15-IsFrameSet.encard_le_of_conjTranspose_mul_eq.md#frag-4a0c0b94) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
-- [`exists_frameImage_mul_eq_of_sub_mem`](../FramesOverLattice.lean/12-exists_frameImage_mul_eq_of_sub_mem.md#frag-4cea36fa) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
-- [`IsFrameSet.encard_le_of_frameProducts_eq`](../FramesOverLattice.lean/17-IsFrameSet.encard_le_of_frameProducts_eq.md#frag-541f183f) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`exists_mem_classUnipotent₀_frameImage_mul_eq`](30-exists_mem_classUnipotent0_frameImage_mul_eq.md#frag-317e9883)
 - [`frameModulus_mem_integralAdeles_of_isIntegral`](../FrameParts.lean/29-frameModulus_mem_integralAdeles_of_isIntegral.md#frag-5e27044f) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`IsNear.genIndex_frameModulus_le`](../FrameParts.lean/30-IsNear.genIndex_frameModulus_le.md#frag-0affc9b1) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`exists_frameImage_mul_eq_of_sub_mem`](../FramesOverLattice.lean/12-exists_frameImage_mul_eq_of_sub_mem.md#frag-4cea36fa) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`IsFrameSet.encard_le_of_sharedVectors_eq`](../FramesOverLattice.lean/13-IsFrameSet.encard_le_of_sharedVectors_eq.md#frag-2dacd9ef) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`IsFrameSet.encard_le_of_framePartX₀_eq`](../FramesOverLattice.lean/14-IsFrameSet.encard_le_of_framePartX0_eq.md#frag-2d51bfca) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`IsFrameSet.encard_le_of_conjTranspose_mul_eq`](../FramesOverLattice.lean/15-IsFrameSet.encard_le_of_conjTranspose_mul_eq.md#frag-4a0c0b94) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 - [`IsFrameSet.encard_le_of_le_termLattice`](../FramesOverLattice.lean/16-IsFrameSet.encard_le_of_le_termLattice.md#frag-73de3797) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`IsFrameSet.encard_le_of_frameProducts_eq`](../FramesOverLattice.lean/17-IsFrameSet.encard_le_of_frameProducts_eq.md#frag-541f183f) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-ae8b0939"></a>
 ## 1 · `frameModulus` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=64728df0b5cd noted=64728df0b5cd -->

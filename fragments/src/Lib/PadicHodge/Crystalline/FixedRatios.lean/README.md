@@ -22,7 +22,7 @@
 | 10 | [`Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf`](10-Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf.md) | lemma | 342–401 | — | — | ⬜ | *not described yet* |
 | 11 | [`Period.Bmax.exists_witt_ratio`](11-Period.Bmax.exists_witt_ratio.md) | lemma | 404–422 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Bicommutant.lean](../../Kisin/Bicommutant.lean/README.md) · [KummerChartExistence.lean](../../Kisin/KummerChartExistence.lean/README.md)
+**Uses files:** [`src/Lib/PadicHodge/Kisin/Bicommutant.lean`](../../Kisin/Bicommutant.lean/README.md) · [`src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`](../../Kisin/KummerChartExistence.lean/README.md)
 
-**Used by files:** [BlochKato.lean](../../BlochKato.lean/README.md) · [Regularity.lean](../Regularity.lean/README.md)
+**Used by files:** [`src/Lib/PadicHodge/BlochKato.lean`](../../BlochKato.lean/README.md) · [`src/Lib/PadicHodge/Crystalline/Regularity.lean`](../Regularity.lean/README.md)
 <!-- /frag:index -->

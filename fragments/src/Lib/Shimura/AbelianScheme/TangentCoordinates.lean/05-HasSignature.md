@@ -39,16 +39,16 @@ content_hash: 84b0912898cd
 
 **Used by:**
 - [`HasSignature.of_points`](11-HasSignature.of_points.md#frag-2a9326cf)
-- [`Uniformisation.hasSignature_iff`](../../Uniformisation/HolomorphicFamilies.lean/29-Uniformisation.hasSignature_iff.md#frag-57df1740) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`Variety.exists_isLieChart_hasSignature`](../../ThetaModuli/FamilyFromPoints.lean/27-Variety.exists_isLieChart_hasSignature.md#frag-b7d008bb) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`Uniformisation.hasSignature_iff`](../../Uniformisation/HolomorphicFamilies.lean/29-Uniformisation.hasSignature_iff.md#frag-57df1740) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 <!-- /frag:links -->
 
 <a id="frag-65bd5dee"></a>
 ## 1 · `HasSignature` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1f3adfb94446 noted=1f3adfb94446 -->

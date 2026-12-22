@@ -50,8 +50,8 @@ content_hash: 367e4d6d8047
 - [`New.Orbital.exists_alternant_eq_rootProd_mul`](13-New.Orbital.exists_alternant_eq_rootProd_mul.md#frag-6645ebec)
 
 **Used by:**
-- [`orthonormal_virtualChar`](26-orthonormal_virtualChar.md#frag-417da2d2)
 - [`inner_virtualChar`](25-inner_virtualChar.md#frag-4302f417)
+- [`orthonormal_virtualChar`](26-orthonormal_virtualChar.md#frag-417da2d2)
 - [`virtualChar_mem_span`](27-virtualChar_mem_span.md#frag-e9c88141)
 <!-- /frag:links -->
 

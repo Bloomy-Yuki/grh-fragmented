@@ -47,15 +47,15 @@ content_hash: e10837b4d842
 - [`amplitudeSum_besselS_eq_zero`](../SquareExpansion.lean/20-amplitudeSum_besselS_eq_zero.md#frag-36fc493b) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 
 **Used by:**
-- [`secondMoment_fixer_isOpenElement_le`](11-secondMoment_fixer_isOpenElement_le.md#frag-041e8624)
 - [`secondMoment_fixer_univ_le`](10-secondMoment_fixer_univ_le.md#frag-b90eae66)
+- [`secondMoment_fixer_isOpenElement_le`](11-secondMoment_fixer_isOpenElement_le.md#frag-041e8624)
 <!-- /frag:links -->
 
 <a id="frag-f6a8039c"></a>
 ## 1 · `secondMoment_univ_eq_secondMoment_compl_besselS` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=98937e31d454 noted=98937e31d454 -->

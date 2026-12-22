@@ -49,7 +49,7 @@ content_hash: a6c8e907a11b
 ## 1 · `ordRat_eq_zero_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d6ef347ca68b noted=d6ef347ca68b -->

@@ -47,17 +47,17 @@ content_hash: d1c25d8fac44
 - [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`IsMarked.notMem_asIdeal`](../ValuationAtNonSplitPrimes.lean/15-IsMarked.notMem_asIdeal.md#frag-242c2b1c) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`IsMarked.maxCompactAt_le_levelX`](24-IsMarked.maxCompactAt_le_levelX.md#frag-7c1aa338)
-- [`IsMarked.exists_frobeniusCycle`](../MarkOperator.lean/12-IsMarked.exists_frobeniusCycle.md#frag-b3f6ef88) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
 - [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](../HeckeEdges.lean/36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`IsMarked.exists_frobeniusCycle`](../MarkOperator.lean/12-IsMarked.exists_frobeniusCycle.md#frag-b3f6ef88) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
+- [`IsMarked.maxCompactAt_le_levelX`](24-IsMarked.maxCompactAt_le_levelX.md#frag-7c1aa338)
+- [`IsMarked.notMem_asIdeal`](../ValuationAtNonSplitPrimes.lean/15-IsMarked.notMem_asIdeal.md#frag-242c2b1c) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`IsMarked.exists_q_eq_sq`](../ValuationAtNonSplitPrimes.lean/19-IsMarked.exists_q_eq_sq.md#frag-f923aa83) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`IsMarked.exists_eq_mul_neighborDiagonal_mul`](../ValuationAtNonSplitPrimes.lean/10-IsMarked.exists_eq_mul_neighborDiagonal_mul.md#frag-1ef9741a) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`IsMarked.norm_baseChange_atUniformizer`](../ValuationAtNonSplitPrimes.lean/18-IsMarked.norm_baseChange_atUniformizer.md#frag-bc6ad73b) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsMarked.scaledHeckeOperator`](25-IsMarked.scaledHeckeOperator.md#frag-496f09f3)
+- [`IsMarked.charUnramifiedAt_rankTwist`](../ValuationAtNonSplitPrimes.lean/16-IsMarked.charUnramifiedAt_rankTwist.md#frag-18e48ebf) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`IsWeakChainDatum.projOn_translateDatum_eq_self`](../ValuationAtNonSplitPrimes.lean/17-IsWeakChainDatum.projOn_translateDatum_eq_self.md#frag-0d2054f0) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`IsWeakChainDatum.liftKernel_omega_translateDatum_of_mem_maxCompactAt`](../ValuationAtNonSplitPrimes.lean/27-IsWeakChainDatum.liftKernel_omega_translateDatum_of_mem_maxC.md#frag-15835f9f) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`IsMarked.charUnramifiedAt_rankTwist`](../ValuationAtNonSplitPrimes.lean/16-IsMarked.charUnramifiedAt_rankTwist.md#frag-18e48ebf) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`IsMarked.scaledHeckeOperator`](25-IsMarked.scaledHeckeOperator.md#frag-496f09f3)
 - [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](../ValuationAtNonSplitPrimes.lean/33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-5150dffc) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 <!-- /frag:links -->
 

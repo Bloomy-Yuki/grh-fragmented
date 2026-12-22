@@ -52,7 +52,7 @@ content_hash: 3d492ba5c125
 ## 1 · `Parameters.jet_jetSeries_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7c7ec03ec5ff noted=7c7ec03ec5ff -->

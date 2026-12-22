@@ -54,7 +54,7 @@ content_hash: 034537f50cfc
 ## 1 · `lineLevi_inv_mul_lAdelic_mul_levi` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1f456e3041dd noted=1f456e3041dd -->

@@ -43,17 +43,17 @@ content_hash: 764f2a5c3c29
 - [`liftResidue`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 
 **Used by:**
-- [`liftGroupAlgebra_mem_universalLevelAlgebra`](29-liftGroupAlgebra_mem_universalLevelAlgebra.md#frag-39cd84dc)
-- [`liftGroupAlgebra_add`](26-liftGroupAlgebra_add.md#frag-501977cb)
 - [`trace_mul_tupleIdem_eq`](../EqualMultiplicities.lean/07-trace_mul_tupleIdem_eq.md#frag-d7f7af86) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`liftGroupAlgebra_add`](26-liftGroupAlgebra_add.md#frag-501977cb)
 - [`coe_principalRep_asAlgebraHom_apply`](27-coe_principalRep_asAlgebraHom_apply.md#frag-fac5ac96)
+- [`liftGroupAlgebra_mem_universalLevelAlgebra`](29-liftGroupAlgebra_mem_universalLevelAlgebra.md#frag-39cd84dc)
 <!-- /frag:links -->
 
 <a id="frag-4e745b03"></a>
 ## 1 · `liftGroupAlgebra` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=736892e224fc noted=736892e224fc -->

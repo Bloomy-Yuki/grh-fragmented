@@ -67,9 +67,9 @@ content_hash: c061eee5f24b
 - [`one_le_height`, `height_pos`](../../../Adelic/AutomorphicForms/Basic.lean/22-one_le_height-and-1-more.md#frag-cdcb1989) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
 **Used by:**
+- [`integrable_theta_cone`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/08-integrable_theta_cone.md#frag-fa1b89e7) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`pairTheta_modDatum_decay_of_rightInv`](21-pairTheta_modDatum_decay_of_rightInv.md#frag-3c4e3833)
 - [`ReadsAt.isTargetBounded`](../ThetaIntegrals.lean/20-ReadsAt.isTargetBounded.md#frag-9ee2da15) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
-- [`integrable_theta_cone`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/08-integrable_theta_cone.md#frag-fa1b89e7) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-2105172b"></a>

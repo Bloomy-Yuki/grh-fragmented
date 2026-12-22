@@ -39,17 +39,17 @@ content_hash: d2cf32c17ac5
 - [`FinComplexSpace`](../../ComplexTheta/AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
-- [`New.exists_lie_exponential`](11-New.exists_lie_exponential.md#frag-01a56fff)
-- [`New.isExpLimit_fderiv_apply`](10-New.isExpLimit_fderiv_apply.md#frag-9fda4cec)
 - [`New.isExpLimit_add`](07-New.isExpLimit_add.md#frag-ae5868a6)
 - [`New.eventually_norm_sub_le_of_isExpLimit`](08-New.eventually_norm_sub_le_of_isExpLimit.md#frag-e8674d96)
+- [`New.isExpLimit_fderiv_apply`](10-New.isExpLimit_fderiv_apply.md#frag-9fda4cec)
+- [`New.exists_lie_exponential`](11-New.exists_lie_exponential.md#frag-01a56fff)
 <!-- /frag:links -->
 
 <a id="frag-d4044dca"></a>
 ## 1 · `New.IsExpLimit` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=febb2a964dfa noted=febb2a964dfa -->

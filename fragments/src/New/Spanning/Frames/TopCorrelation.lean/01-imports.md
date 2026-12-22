@@ -35,16 +35,15 @@ content_hash: ab14da956a68
 <!-- frag:links -->
 **Source:** [`src/New/Spanning/Frames/TopCorrelation.lean` L2–50](../../../../../../src/New/Spanning/Frames/TopCorrelation.lean#L2-L50) · **File overview:** [TopCorrelation.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Spanning/Frames/BesselVector.lean`](../BesselVector.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-b2831220"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1dcbe869f41f noted=1dcbe869f41f -->
@@ -55,10 +54,7 @@ import New.Spanning.Frames.BesselVector
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-b2eea2ae"></a>

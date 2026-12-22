@@ -41,10 +41,10 @@ content_hash: a2db06eed8d0
 - [`star_dotProduct_mulVec_comm`](../../../Adelic/Witt/WittTheorem.lean/03-star_dotProduct_mulVec_comm.md#frag-b2039605) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`IntegralPlace.ae_normFiberMeasure_dotProduct_eq`](../../../../New/Spanning/Frames/FiberMeasures.lean/14-IntegralPlace.ae_normFiberMeasure_dotProduct_eq.md#frag-0dd72183) · `src/New/Spanning/Frames/FiberMeasures.lean`
 - [`leFibreMeasure_quadricMeasure`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/11-leFibreMeasure_quadricMeasure.md#frag-67216324) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
-- [`IntegralPlace.exists_measure_floorGroup_top`](../../../../New/Spanning/Frames/StandardLevel.lean/17-IntegralPlace.exists_measure_floorGroup_top.md#frag-7685be68) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`lintegral_form_eq_lintegral_flatChart`](29-lintegral_form_eq_lintegral_flatChart.md#frag-faae3716)
+- [`IntegralPlace.ae_normFiberMeasure_dotProduct_eq`](../../../../New/Spanning/Frames/FiberMeasures.lean/14-IntegralPlace.ae_normFiberMeasure_dotProduct_eq.md#frag-0dd72183) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`IntegralPlace.exists_measure_floorGroup_top`](../../../../New/Spanning/Frames/StandardLevel.lean/17-IntegralPlace.exists_measure_floorGroup_top.md#frag-7685be68) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-10e6d67d"></a>

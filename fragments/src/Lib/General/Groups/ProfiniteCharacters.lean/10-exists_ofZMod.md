@@ -41,20 +41,20 @@ content_hash: 2d366d5aef68
 - [`ofZMod_apply`](08-ofZMod_apply.md#frag-17d54cb6)
 
 **Used by:**
-- [`exists_apply_toGalPlus_eq_ofZMod`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/42-exists_apply_toGalPlus_eq_ofZMod.md#frag-0df87111) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 - [`abelianLift_artinMap_principalIdele_eq_one_iff`](../../../ClassField/Global/ArtinReciprocity.lean/16-abelianLift_artinMap_principalIdele_eq_one_iff.md#frag-12b0cb7c) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
-- [`exists_apply_eq_and_nsmul_eq_zero_of_injective`](../../../Cyclotomic/Stickelberger.lean/12-exists_apply_eq_and_nsmul_eq_zero_of_injective.md#frag-13f083cc) · `src/Lib/Cyclotomic/Stickelberger.lean`
-- [`derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/36-derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacob.md#frag-14ebef7a) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`isStep_stepField`](../../../ClassField/Grunwald.lean/15-isStep_stepField.md#frag-42c9851a) · `src/Lib/ClassField/Grunwald.lean`
-- [`bijective_ofZMod_comp`](11-bijective_ofZMod_comp.md#frag-b348e45f)
 - [`exists_inertia_smul_add_ofZMod`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/23-exists_inertia_smul_add_ofZMod.md#frag-e7656f3f) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/36-derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacob.md#frag-14ebef7a) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`exists_apply_eq_and_nsmul_eq_zero_of_injective`](../../../Cyclotomic/Stickelberger.lean/12-exists_apply_eq_and_nsmul_eq_zero_of_injective.md#frag-13f083cc) · `src/Lib/Cyclotomic/Stickelberger.lean`
+- [`bijective_ofZMod_comp`](11-bijective_ofZMod_comp.md#frag-b348e45f)
+- [`exists_apply_toGalPlus_eq_ofZMod`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/42-exists_apply_toGalPlus_eq_ofZMod.md#frag-0df87111) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-f673e55c"></a>
 ## 1 · `exists_ofZMod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a71536f8c40e noted=a71536f8c40e -->

@@ -44,8 +44,8 @@ content_hash: 4175746d3ad1
 - [`cup`](29-cup.md#frag-ff232eb4)
 
 **Used by:**
-- [`eq_zero_of_cup_eq_zero_of_isTodaCancellation`](../../PointClass/ProjectiveNonvanishing.lean/22-eq_zero_of_cup_eq_zero_of_isTodaCancellation.md#frag-25ea226e) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`symbolClass_succ`](../GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`eq_zero_of_cup_eq_zero_of_isTodaCancellation`](../../PointClass/ProjectiveNonvanishing.lean/22-eq_zero_of_cup_eq_zero_of_isTodaCancellation.md#frag-25ea226e) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`hodgeTateMap_cup`](../../../PadicComparison/HodgeTate/Map.lean/28-hodgeTateMap_cup.md#frag-b79007e3) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
@@ -54,7 +54,7 @@ content_hash: 4175746d3ad1
 ## 1 · `TotalH.cup_of` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=544f3fec0394 noted=544f3fec0394 -->

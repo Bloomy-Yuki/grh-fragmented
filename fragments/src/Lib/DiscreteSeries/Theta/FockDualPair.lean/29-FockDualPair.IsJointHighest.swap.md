@@ -48,7 +48,7 @@ content_hash: 5abc291ad03a
 ## 1 · `FockDualPair.IsJointHighest.swap` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ef2dd71ba91a noted=ef2dd71ba91a -->

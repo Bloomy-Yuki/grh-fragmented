@@ -41,29 +41,29 @@ content_hash: a1641b2b8cbd
 - [`relationsOn`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-f19cf734) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 
 **Used by:**
-- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-05bd067e) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`exists_length_localCocycles_tied_le`](../Count.lean/14-exists_length_localCocycles_tied_le.md#frag-0d32b85d) · `src/New/Congruences/Selmer/Count.lean`
-- [`sum_length_localCocycles_placeOver_le`](../Count.lean/18-sum_length_localCocycles_placeOver_le.md#frag-25f3f152) · `src/New/Congruences/Selmer/Count.lean`
-- [`sum_length_localCocycles_placesDividing_le`](../Count.lean/17-sum_length_localCocycles_placesDividing_le.md#frag-34edb84a) · `src/New/Congruences/Selmer/Count.lean`
-- [`length_localCocycles_le_finrank_mul`](10-length_localCocycles_le_finrank_mul.md#frag-36a77006)
-- [`mem_obeying_localRelations_iff`](08-mem_obeying_localRelations_iff.md#frag-47971662)
-- [`exists_length_tiedSelmer_le`](../Count.lean/20-exists_length_tiedSelmer_le.md#frag-4f005df6) · `src/New/Congruences/Selmer/Count.lean`
-- [`classRelations`](11-classRelations-and-1-more.md#frag-4f3d22bd)
-- [`exists_sum_length_localCocycles_tied_le`](../Count.lean/19-exists_sum_length_localCocycles_tied_le.md#frag-6160ec81) · `src/New/Congruences/Selmer/Count.lean`
 - [`coboundary_mem_selmerModule`](../Count.lean/07-coboundary_mem_selmerModule.md#frag-76d633c1) · `src/New/Congruences/Selmer/Count.lean`
 - [`tiedSetting`](../Count.lean/10-tiedSetting.md#frag-798b5c1b) · `src/New/Congruences/Selmer/Count.lean`
 - [`mem_cocycles_tiedSetting`](../Count.lean/11-mem_cocycles_tiedSetting.md#frag-86c7846e) · `src/New/Congruences/Selmer/Count.lean`
+- [`exists_length_localCocycles_tied_le`](../Count.lean/14-exists_length_localCocycles_tied_le.md#frag-0d32b85d) · `src/New/Congruences/Selmer/Count.lean`
 - [`exists_length_cocycles_le`](../Count.lean/16-exists_length_cocycles_le.md#frag-c90f2441) · `src/New/Congruences/Selmer/Count.lean`
+- [`sum_length_localCocycles_placesDividing_le`](../Count.lean/17-sum_length_localCocycles_placesDividing_le.md#frag-34edb84a) · `src/New/Congruences/Selmer/Count.lean`
+- [`sum_length_localCocycles_placeOver_le`](../Count.lean/18-sum_length_localCocycles_placeOver_le.md#frag-a1601776) · `src/New/Congruences/Selmer/Count.lean`
+- [`exists_sum_length_localCocycles_tied_le`](../Count.lean/19-exists_sum_length_localCocycles_tied_le.md#frag-b41f6a53) · `src/New/Congruences/Selmer/Count.lean`
+- [`exists_length_tiedSelmer_le`](../Count.lean/20-exists_length_tiedSelmer_le.md#frag-4f005df6) · `src/New/Congruences/Selmer/Count.lean`
 - [`IsMainSummandLike.eventually_exists_selmerDatum`](../MainSummands.lean/15-IsMainSummandLike.eventually_exists_selmerDatum.md#frag-e26b9bf2) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`exists_selmerData_isTorsionLevel`](../TwistingTheorem.lean/11-exists_selmerData_isTorsionLevel.md#frag-fc3572e8) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`mem_obeying_localRelations_iff`](08-mem_obeying_localRelations_iff.md#frag-47971662)
 - [`coboundary_mem_obeying_localRelations`](09-coboundary_mem_obeying_localRelations.md#frag-ff2990eb)
+- [`length_localCocycles_le_finrank_mul`](10-length_localCocycles_le_finrank_mul.md#frag-36a77006)
+- [`classRelations`](11-classRelations-and-1-more.md#frag-4f3d22bd)
+- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-05bd067e) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`exists_selmerData_isTorsionLevel`](../TwistingTheorem.lean/11-exists_selmerData_isTorsionLevel.md#frag-fc3572e8) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-38b65c5b"></a>
 ## 1 · `localRelations` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c86605d3494c noted=c86605d3494c -->

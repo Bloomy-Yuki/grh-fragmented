@@ -48,7 +48,7 @@ content_hash: de4ec408c9b2
 ## 1 · `mul_le_mconv_boxSet` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3aa111ee4121 noted=3aa111ee4121 -->

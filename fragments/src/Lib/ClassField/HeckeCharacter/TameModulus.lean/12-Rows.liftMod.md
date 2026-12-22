@@ -40,30 +40,30 @@ content_hash: 36a6c65486b9
 - [`Rows.exists_reductionGL_eq`](11-Rows.exists_reductionGL_eq.md#frag-d525d4e7)
 
 **Used by:**
-- [`reduceAt_liftMod_congruenceGroup`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/24-reduceAt_liftMod_congruenceGroup.md#frag-126593f7) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
-- [`detPeriod_eq_stdClassSum_sum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/07-detPeriod_eq_stdClassSum_sum.md#frag-1436c3ff) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
-- [`pairWeil_modDatum_single_mul_left`](../../../../New/Determinant/Exchange/OneSquare.lean/02-pairWeil_modDatum_single_mul_left.md#frag-1a9f26d2) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`Rows.reductionGL_liftMod`, `Rows.reductionGL_surjective`](13-Rows.reductionGL_liftMod-and-1-more.md#frag-1c731449)
-- [`normalizedDescent_productForm`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/09-normalizedDescent_productForm.md#frag-2bf6a369) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`pairTransposedLift_comp_pairLift_mul`](../../../../New/Determinant/Exchange/OneSquare.lean/22-pairTransposedLift_comp_pairLift_mul.md#frag-3265fbdc) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`exists_isIntegralMeasure_norm_sq_detPeriod`](../../../../New/Congruences/Selmer/ClassSums.lean/09-exists_isIntegralMeasure_norm_sq_detPeriod.md#frag-55861ca8) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`formRep_formMap_column_tupleAction`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/10-formRep_formMap_column_tupleAction.md#frag-4dedebb1) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`diagonalPeriodForm_tupleAction`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/11-diagonalPeriodForm_tupleAction.md#frag-bab14e72) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`pairWeil_modDatum_single_mul_left`](../../../../New/Determinant/Exchange/OneSquare.lean/02-pairWeil_modDatum_single_mul_left.md#frag-1a9f26d2) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`pairWeil_modDatum_single_mul_right`](../../../../New/Determinant/Exchange/OneSquare.lean/03-pairWeil_modDatum_single_mul_right.md#frag-3d7d0229) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`pairTransposedLift_comp_pairLift_mul`](../../../../New/Determinant/Exchange/OneSquare.lean/22-pairTransposedLift_comp_pairLift_mul.md#frag-3265fbdc) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`pairLift_comp_pairTransposedLift_mul`](../../../../New/Determinant/Exchange/OneSquare.lean/23-pairLift_comp_pairTransposedLift_mul.md#frag-c91d8792) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`prod_twist_det_eq_inv_mul_charOfTamePart`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/08-prod_twist_det_eq_inv_mul_charOfTamePart.md#frag-c4d55940) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`normalizedDescent_productForm`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/09-normalizedDescent_productForm.md#frag-2bf6a369) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`normalizedDescent_stdClassSum_productForm`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/10-normalizedDescent_stdClassSum_productForm.md#frag-40cc59b1) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`liftMod_mem_supportedOn`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/06-liftMod_mem_supportedOn.md#frag-4dec93fa) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
-- [`formRep_formMap_column_tupleAction`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/10-formRep_formMap_column_tupleAction.md#frag-4dedebb1) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`exists_isIntegralMeasure_norm_sq_detPeriod`](../../../../New/Congruences/Selmer/ClassSums.lean/09-exists_isIntegralMeasure_norm_sq_detPeriod.md#frag-55861ca8) · `src/New/Congruences/Selmer/ClassSums.lean`
-- [`prod_twist_det_eq_inv_mul_charOfTamePart`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/08-prod_twist_det_eq_inv_mul_charOfTamePart.md#frag-9f6c1015) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`diagonalPeriodForm_tupleAction`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/11-diagonalPeriodForm_tupleAction.md#frag-bab14e72) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`pairLift_comp_pairTransposedLift_mul`](../../../../New/Determinant/Exchange/OneSquare.lean/23-pairLift_comp_pairTransposedLift_mul.md#frag-c91d8792) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`reduceAt_liftMod_congruenceGroup`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/24-reduceAt_liftMod_congruenceGroup.md#frag-126593f7) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`integral_mul_modKernel_sum_translates`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/11-integral_mul_modKernel_sum_translates.md#frag-d44ba19d) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
-- [`stdClassSum_rowStabilizer_eq`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/17-stdClassSum_rowStabilizer_eq.md#frag-de0124a1) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
 - [`stdClassSum_tower`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/12-stdClassSum_tower.md#frag-fe93027f) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
+- [`stdClassSum_rowStabilizer_eq`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/17-stdClassSum_rowStabilizer_eq.md#frag-de0124a1) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
+- [`detPeriod_eq_stdClassSum_sum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/07-detPeriod_eq_stdClassSum_sum.md#frag-a41fe74f) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 <!-- /frag:links -->
 
 <a id="frag-771c1c7a"></a>
 ## 1 · `Rows.liftMod` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eb4f8e4ae777 noted=eb4f8e4ae777 -->

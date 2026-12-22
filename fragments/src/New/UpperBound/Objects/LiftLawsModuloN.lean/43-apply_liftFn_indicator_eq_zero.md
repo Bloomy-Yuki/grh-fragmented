@@ -50,7 +50,7 @@ content_hash: af31b869bc90
 ## 1 · `apply_liftFn_indicator_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=05878685632f noted=05878685632f -->

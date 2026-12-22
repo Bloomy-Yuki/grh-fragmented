@@ -47,12 +47,12 @@ content_hash: e3eb56d4b41a
 - [`basicCosetRep`](../../../Weil/Unramified/HeckeGL.lean/21-basicCosetRep.md#frag-5520d580) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 
 **Used by:**
+- [`New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum`](31-New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum.md#frag-87333651)
+- [`New.SiegelWeil.norm_transferWeight`](33-New.SiegelWeil.norm_transferWeight.md#frag-e3609d16)
 - [`New.SiegelWeil.sum_norm_transferWeight_lt`](34-New.SiegelWeil.sum_norm_transferWeight_lt.md#frag-3db2b50d)
 - [`New.SiegelWeil.sum_norm_mul_norm_zeroTerm_le`](37-New.SiegelWeil.sum_norm_mul_norm_zeroTerm_le.md#frag-4ae4e9cf)
-- [`New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum`](31-New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum.md#frag-87333651)
-- [`New.SiegelWeil.norm_transferWeight`](33-New.SiegelWeil.norm_transferWeight.md#frag-91cd974b)
 - [`New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm`](38-New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm.md#frag-9f0e665b)
-- [`New.SiegelWeil.exists_zeroTerm_transferPoint_eq`](36-New.SiegelWeil.exists_zeroTerm_transferPoint_eq.md#frag-6a91f151)
+- [`New.SiegelWeil.exists_zeroTerm_transferPoint_eq`](36-New.SiegelWeil.exists_zeroTerm_transferPoint_eq.md#frag-7d12f5ee)
 <!-- /frag:links -->
 
 <a id="frag-4a99b1da"></a>

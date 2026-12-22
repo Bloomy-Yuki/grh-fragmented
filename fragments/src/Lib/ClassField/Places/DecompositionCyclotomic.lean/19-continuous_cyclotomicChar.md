@@ -42,18 +42,18 @@ content_hash: 91c7d0624448
 
 **Used by:**
 - [`Selmer.continuous_cyclotomicCharIn`](../../Avatar/HeckeBaseChange.lean/13-Selmer.continuous_cyclotomicCharIn.md#frag-27a265f7) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
-- [`crysCocycles.eventually_eq_pow_smul`](../../../PadicHodge/BlochKato.lean/10-crysCocycles.eventually_eq_pow_smul.md#frag-49df9d71) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`exists_cyclotomicGp_eq_of_isClosed`](../TameInertia.lean/18-exists_cyclotomicGp_eq_of_isClosed.md#frag-c59fc585) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`New.OddPart.exists_detecting_points_mem_ker`](../../../Cyclotomic/OddSha.lean/09-New.OddPart.exists_detecting_points_mem_ker.md#frag-e1408b32) · `src/Lib/Cyclotomic/OddSha.lean`
-- [`continuous_cyclotomicPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/15-cyclotomicPlus_apply-and-3-more.md#frag-e747eec7) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`crysCocycles.eventually_eq_pow_smul`](../../../PadicHodge/BlochKato.lean/10-crysCocycles.eventually_eq_pow_smul.md#frag-49df9d71) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`exists_cyclotomicChar_pow_sub_one_dvd`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/04-exists_cyclotomicChar_pow_sub_one_dvd.md#frag-fd6182fc) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`continuous_cyclotomicPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/15-cyclotomicPlus_apply-and-3-more.md#frag-e747eec7) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-c6542e4d"></a>
 ## 1 · `continuous_cyclotomicChar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c44595be2394 noted=c44595be2394 -->

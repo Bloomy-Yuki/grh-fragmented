@@ -47,7 +47,7 @@ content_hash: 8d132454115c
 ## 1 · `_root_.New.AreMatched.right_eq_pow_mul_apply_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=284da96099ee noted=284da96099ee -->

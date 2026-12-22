@@ -53,7 +53,7 @@ content_hash: 3d17e55999ab
 ## 1 · `comp_nsmul_id_eq_zero_of_torsionPoint` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=397eab453b40 noted=397eab453b40 -->

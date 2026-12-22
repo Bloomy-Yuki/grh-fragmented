@@ -48,7 +48,7 @@ content_hash: 1dfe966f2ca0
 ## 1 · `mem_lowPowerForms` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=695336f3b5d5 noted=695336f3b5d5 -->

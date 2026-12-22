@@ -40,19 +40,19 @@ content_hash: d0fa61286034
 - [`integers`](03-integers.md#frag-6a44d18c)
 
 **Used by:**
-- [`skewMeasure_setOf_mul_mem_sq_le`](../SemilocalDensityBounds.lean/02-skewMeasure_setOf_mul_mem_sq_le.md#frag-34cb7a50) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
 - [`lintegral_contentIndex_pow_le`](15-lintegral_contentIndex_pow_le.md#frag-50bc9609)
 - [`volume_latticeMultiple`](../ResidueClasses.lean/05-isCompact_residueClass-and-3-more.md#frag-a6861810) · `src/Lib/SiegelWeil/OneVector/ResidueClasses.lean`
-- [`gauge`](../../../../New/Spanning/Frames/StandardLevel.lean/27-gauge.md#frag-ab3f11ea) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`skewMeasure_setOf_mul_mem_sq_le`](../SemilocalDensityBounds.lean/02-skewMeasure_setOf_mul_mem_sq_le.md#frag-34cb7a50) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
 - [`exists_ideal_depth_eq`](../../../../New/Spanning/Frames/FiniteDepth.lean/05-exists_ideal_depth_eq.md#frag-ac209348) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`exists_unit_mem_stableProducts`](../../../../New/Spanning/Frames/FiniteDepth.lean/06-exists_unit_mem_stableProducts.md#frag-f5419c37) · `src/New/Spanning/Frames/FiniteDepth.lean`
+- [`gauge`](../../../../New/Spanning/Frames/StandardLevel.lean/27-gauge.md#frag-ab3f11ea) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-14c923a9"></a>
 ## 1 · `volume_setOf_mul_mem` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0e3b3082017a noted=0e3b3082017a -->

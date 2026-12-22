@@ -40,30 +40,30 @@ content_hash: 0ec446531fec
 - [`locConst`](09-twistRep-and-4-more.md#frag-47d6ec5e)
 
 **Used by:**
-- [`apply_eq_zero_of_mem_vanishingCocycles`, `isLocallyConstant_of_mem_vanishingCocycles`, `apply_mul_of_mem_vanishingCocycles`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/02-apply_mul_of_mem_vanishingCocycles-and-4-more.md#frag-1de9f9eb) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`nsmul_mem_vanishingCocycles_of_isTight`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/43-nsmul_mem_vanishingCocycles_of_isTight.md#frag-32a146c3) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`IsKolyvaginSystem`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/27-IsKolyvaginSystem.md#frag-f02296ca) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/36-derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacob.md#frag-daf5876e) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [commands](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/01-imports.md#frag-d4156926) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`apply_mul_of_mem_vanishingCocycles`, `isLocallyConstant_of_mem_vanishingCocycles`, `apply_eq_zero_of_mem_vanishingCocycles`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/02-apply_mul_of_mem_vanishingCocycles-and-4-more.md#frag-fbe1fd6d) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`finite_vanishingCocycles`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/06-finite_vanishingCocycles.md#frag-d2944af7) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`exists_apply_eq_galUnitsRep_sub`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/15-exists_apply_eq_galUnitsRep_sub.md#frag-ae69d881) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`reciprocity_mod_ell`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/17-reciprocity_mod_ell.md#frag-cf3f67b8) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`mem_vanishingCocycles_of_mem_insert`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/32-mem_vanishingCocycles_of_mem_insert.md#frag-60a0278a) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`finite_vanishingCocycles_inertiaOff_empty`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/35-finite_vanishingCocycles_inertiaOff_empty.md#frag-e565d3d6) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`exists_finset_forall_exists_isFrob`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/37-exists_finset_forall_exists_isFrob.md#frag-efd33094) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`apply_eq_zero_of_mem_inertiaGroup`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/38-apply_eq_zero_of_mem_inertiaGroup.md#frag-dca89116) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`IsTight`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/39-IsTight.md#frag-65093638) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`IsTight.mem_vanishingCocycles_of_nsmul_eq_zero`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/41-IsTight.mem_vanishingCocycles_of_nsmul_eq_zero.md#frag-707bbed1) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`exists_finset_forall_exists_isFrob`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/37-exists_finset_forall_exists_isFrob.md#frag-745db7fd) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`exists_apply_eq_galUnitsRep_sub`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/15-exists_apply_eq_galUnitsRep_sub.md#frag-ae69d881) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`component`](16-inertiaOff-and-3-more.md#frag-b1f8deee)
 - [`IsTight.insert`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/42-IsTight.insert.md#frag-c46974ca) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`nsmul_mem_vanishingCocycles_of_isTight`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/43-nsmul_mem_vanishingCocycles_of_isTight.md#frag-74cbe195) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`exists_detecting_points_component`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/44-exists_detecting_points_component.md#frag-c58e93ac) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`reciprocity_mod_ell`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/17-reciprocity_mod_ell.md#frag-cf3f67b8) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`finite_vanishingCocycles`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/06-finite_vanishingCocycles.md#frag-d2944af7) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`code`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/01-imports.md#frag-d4156926) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/36-derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacob.md#frag-daf5876e) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`apply_eq_zero_of_mem_inertiaGroup`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/38-apply_eq_zero_of_mem_inertiaGroup.md#frag-dca89116) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`finite_vanishingCocycles_inertiaOff_empty`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/35-finite_vanishingCocycles_inertiaOff_empty.md#frag-e565d3d6) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`IsKolyvaginSystem`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/27-IsKolyvaginSystem.md#frag-f02296ca) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`component`](16-inertiaOff-and-3-more.md#frag-b1f8deee)
 <!-- /frag:links -->
 
 <a id="frag-f82edd93"></a>
 ## 1 · `vanishingCocycles` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a463c0b37e42 noted=a463c0b37e42 -->

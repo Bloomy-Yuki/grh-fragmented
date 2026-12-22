@@ -51,7 +51,7 @@ content_hash: 5ba677ba032f
 ## 1 · `summable_partnerMinTerm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a2ebc9d9547f noted=a2ebc9d9547f -->

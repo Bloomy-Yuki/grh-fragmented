@@ -46,15 +46,15 @@ content_hash: b19452a33a13
 - [`norm_archCoords_le_of_vecAtPoint_eq`](19-norm_archCoords_le_of_vecAtPoint_eq.md#frag-b296e36e)
 
 **Used by:**
-- [`firstMinimum_mul_le_hom`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/04-firstMinimum_mul_le_hom.md#frag-73d20e81) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 - [`New.Space.IsLastColumn.norm_archCoords_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/15-New.Space.IsLastColumn.norm_archCoords_le.md#frag-8c8e28ee) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
+- [`firstMinimum_mul_le_hom`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/04-firstMinimum_mul_le_hom.md#frag-73d20e81) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-84aa236d"></a>
 ## 1 · `mem_and_norm_le_of_vecAtPoint` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=88ce7a85260a noted=88ce7a85260a -->

@@ -46,7 +46,7 @@ content_hash: 3939b08fc154
 ## 1 · `OFlat.iterateSeq` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=695188f32378 noted=695188f32378 -->

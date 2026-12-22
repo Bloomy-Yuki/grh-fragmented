@@ -44,12 +44,12 @@ content_hash: db9e0c6befc8
 
 **Used by:**
 - [`modulus_le_inv_denomIndex`](../../../../New/Spanning/Frames/FiniteShells.lean/14-modulus_le_inv_denomIndex.md#frag-4c9e1a62) · `src/New/Spanning/Frames/FiniteShells.lean`
-- [`exists_isCommonBound`](../../../../New/Spanning/Frames/StandardLevel.lean/26-exists_isCommonBound.md#frag-8fb7934e) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`modulus_le_volume_nonunits`](../../../../New/Spanning/Frames/FiniteShells.lean/19-modulus_le_volume_nonunits.md#frag-d9039865) · `src/New/Spanning/Frames/FiniteShells.lean`
-- [`two_le_two_div_modulus`](../../../../New/Spanning/Frames/StandardLevel.lean/19-closePairs_eq-and-2-more.md#frag-4d52435f) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`volume_intUnits_le_weylLaw_boxSet`](../../../../New/Spanning/Frames/StandardLevel.lean/35-volume_intUnits_le_weylLaw_boxSet.md#frag-5df0f1c2) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`gauge`](../../../../New/Spanning/Frames/StandardLevel.lean/27-gauge.md#frag-ab3f11ea) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`exists_isCommonBound`](../../../../New/Spanning/Frames/StandardLevel.lean/26-exists_isCommonBound.md#frag-8fb7934e) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`lintegral_enorm_classGaussSum_le_idealZeta`](../SemilocalDensityBounds.lean/04-lintegral_enorm_classGaussSum_le_idealZeta.md#frag-bb9d19a2) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
+- [`two_le_two_div_modulus`](../../../../New/Spanning/Frames/StandardLevel.lean/19-closePairs_eq-and-2-more.md#frag-4d52435f) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`gauge`](../../../../New/Spanning/Frames/StandardLevel.lean/27-gauge.md#frag-ab3f11ea) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`volume_intUnits_le_weylLaw_boxSet`](../../../../New/Spanning/Frames/StandardLevel.lean/35-volume_intUnits_le_weylLaw_boxSet.md#frag-5df0f1c2) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`IntegralPlace.modulus_eq_of_inv_mul_mem_units`](../../../../New/Spanning/Frames/TopCorrelation.lean/10-IntegralPlace.modulus_eq_of_inv_mul_mem_units.md#frag-d83160b4) · `src/New/Spanning/Frames/TopCorrelation.lean`
 <!-- /frag:links -->
 

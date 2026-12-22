@@ -43,20 +43,21 @@ content_hash: 727f20820643
 - [`trivialLift`, `chosenLevel`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-b03d1e40) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`kernelForm`](../CharacterLift.lean/12-kernelForm.md#frag-ade70b39) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`map_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-46f7c071) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`LValueData.normalizedCentralOp_kernelForm`](05-LValueData.normalizedCentralOp_kernelForm.md#frag-4b43f4f1)
 - [`trivialLift_eq_stdClassSum_translate`](../CharacterLift.lean/15-trivialLift_eq_stdClassSum_translate.md#frag-76354612) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 
 **Used by:**
+- [`LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent`](12-LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent.md#frag-70bbd54a)
 - [`Selmer.DenominatorLe.norm_card_mul_inner_starProjection_le`](14-Selmer.DenominatorLe.norm_card_mul_inner_starProjection_le.md#frag-1a72d772)
 - [`CriticalPair.smul_apply_trivialLiftClassSum`](../TwistedValueHeights.lean/08-CriticalPair.smul_apply_trivialLiftClassSum.md#frag-6445269f) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent`](12-LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent.md#frag-70bbd54a)
 <!-- /frag:links -->
 
 <a id="frag-e9f47aad"></a>
 ## 1 · `LValueData.normalizedCentralOp_trivialLift` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ab0a622f7deb noted=ab0a622f7deb -->
@@ -71,7 +72,7 @@ lemma LValueData.normalizedCentralOp_trivialLift (z : Gf D.E Unit) :
         simp [← normalizedCentralOp_kernelForm]
     _ = Y.trivialLift := (Y.trivialLift_eq_stdClassSum_translate z⁻¹).symm
 ```
-<sub>`frag:e9f47aad` · L113–121 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`LValueData.normalizedCentralOp`](02-LValueData.centralRep-and-1-more.md#frag-e26f531b), [`trivialLift`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-b03d1e40), [`stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024), [`chosenLevel`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-da6b2bc1), [`kernelForm`](../CharacterLift.lean/12-kernelForm.md#frag-ade70b39), [`LValueData.normalizedCentralOp_kernelForm`](05-LValueData.normalizedCentralOp_kernelForm.md#frag-4b43f4f1) +1 more</sub>
+<sub>`frag:e9f47aad` · L113–121 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`LValueData.normalizedCentralOp`](02-LValueData.centralRep-and-1-more.md#frag-e26f531b), [`trivialLift`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-b03d1e40), [`stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024), [`chosenLevel`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-da6b2bc1), [`kernelForm`](../CharacterLift.lean/12-kernelForm.md#frag-ade70b39), [`map_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-46f7c071) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,7 +40,7 @@
 | 28 | [`modKernel_one_of_isEmpty`](28-modKernel_one_of_isEmpty.md) | lemma | 946–964 | — | — | ⬜ | *not described yet* |
 | 29 | [`integral_modKernel_matchedPoly_of_isEmpty`](29-integral_modKernel_matchedPoly_of_isEmpty.md) | lemma | 967–990 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Polarisation.lean](../../../../Lib/GLn/SchurModule/Polarisation.lean/README.md) · [TheoremForPartners.lean](../TheoremForPartners.lean/README.md) · [DeterminantProducts.lean](../../../OneLift/ComparisonOperator/DeterminantProducts.lean/README.md) · [OneExchange.lean](../../../OneLift/ComparisonOperator/OneExchange.lean/README.md)
+**Uses files:** [`src/Lib/GLn/SchurModule/Polarisation.lean`](../../../../Lib/GLn/SchurModule/Polarisation.lean/README.md) · [`src/New/Determinant/Exchange/TheoremForPartners.lean`](../TheoremForPartners.lean/README.md) · [`src/New/OneLift/ComparisonOperator/DeterminantProducts.lean`](../../../OneLift/ComparisonOperator/DeterminantProducts.lean/README.md) · [`src/New/OneLift/ComparisonOperator/OneExchange.lean`](../../../OneLift/ComparisonOperator/OneExchange.lean/README.md)
 
-**Used by files:** [ThreeExchanges.lean](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/README.md)
+**Used by files:** [`src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/README.md)
 <!-- /frag:index -->

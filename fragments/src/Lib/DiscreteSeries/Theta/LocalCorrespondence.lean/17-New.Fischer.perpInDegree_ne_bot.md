@@ -47,7 +47,7 @@ content_hash: 9dced985ee3b
 ## 1 · `New.Fischer.perpInDegree_ne_bot` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=45e155f8dff9 noted=45e155f8dff9 -->

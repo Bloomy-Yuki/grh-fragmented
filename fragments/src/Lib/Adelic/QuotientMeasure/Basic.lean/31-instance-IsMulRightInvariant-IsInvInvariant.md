@@ -44,7 +44,7 @@ content_hash: 183582d7ee13
 ## 1 · `instance [IsMulRightInvariant μ] : IsInvInvariant μ` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0c40f760ff10 noted=0c40f760ff10 -->

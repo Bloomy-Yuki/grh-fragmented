@@ -43,16 +43,16 @@ content_hash: 03da9bc2f443
 - [`isOpen_ker_cyclotomicCharMod`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/20-isOpen_ker_cyclotomicCharMod.md#frag-406d6e8a) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 
 **Used by:**
+- [`toGalPlus_mem_cyclotomicKerPlus_iff`](17-toGalPlus_mem_cyclotomicKerPlus_iff.md#frag-7c83037c)
 - [`cyclotomicKerPlus_le_ker`, `isOpen_ker_cyclotomicPlusMod`](19-cyclotomicPlusMod_apply-and-2-more.md#frag-0683fd94)
 - [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9)
-- [`toGalPlus_mem_cyclotomicKerPlus_iff`](17-toGalPlus_mem_cyclotomicKerPlus_iff.md#frag-7c83037c)
 <!-- /frag:links -->
 
 <a id="frag-df404b76"></a>
 ## 1 · `cyclotomicKerPlus` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=219f39b5752a noted=219f39b5752a -->

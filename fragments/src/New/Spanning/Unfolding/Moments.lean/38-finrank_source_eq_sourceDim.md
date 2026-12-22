@@ -50,7 +50,7 @@ content_hash: 8809c0ba9861
 ## 1 · `finrank_source_eq_sourceDim` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6cec69f7c008 noted=6cec69f7c008 -->

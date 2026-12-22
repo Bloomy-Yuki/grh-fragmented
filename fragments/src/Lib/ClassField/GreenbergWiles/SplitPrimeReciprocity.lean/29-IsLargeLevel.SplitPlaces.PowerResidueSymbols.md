@@ -54,7 +54,7 @@ content_hash: 58bb98ecec2f
 ## 1 · `IsLargeLevel.SplitPlaces.PowerResidueSymbols` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=559c181e3317 noted=559c181e3317 -->

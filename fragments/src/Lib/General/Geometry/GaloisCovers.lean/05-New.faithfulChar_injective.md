@@ -46,7 +46,7 @@ content_hash: 09332cfa665f
 ## 1 · `New.faithfulChar_injective` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1e528d22b587 noted=1e528d22b587 -->

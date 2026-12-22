@@ -54,7 +54,7 @@ content_hash: 1e58710f317c
 ## 1 · `tendstoUniformly_rallisSeries` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ed8b3b9fed09 noted=ed8b3b9fed09 -->

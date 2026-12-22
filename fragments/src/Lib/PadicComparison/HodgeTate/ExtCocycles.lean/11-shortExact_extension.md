@@ -50,7 +50,7 @@ content_hash: 3688ded784f6
 ## 1 · `shortExact_extension` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=82b93e16efb7 noted=82b93e16efb7 -->

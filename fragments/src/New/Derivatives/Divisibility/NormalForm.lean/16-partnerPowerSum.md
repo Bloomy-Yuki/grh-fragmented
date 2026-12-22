@@ -39,22 +39,22 @@ content_hash: 25dc10773773
 - [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`coeff_partnerPowerSum_self`](19-coeff_partnerPowerSum_self.md#frag-24bea07e)
 - [`dvd_pderiv_coupling_sub`](18-dvd_pderiv_coupling_sub.md#frag-2b01b445)
-- [`residue_coeff_pderiv_couplingSum_eq`](24-residue_coeff_pderiv_couplingSum_eq.md#frag-419a2595)
-- [`dvd_pderiv_couplingSum_sub`](23-dvd_pderiv_couplingSum_sub.md#frag-59826532)
-- [`le_order_partnerPowerSum`](21-le_order_partnerPowerSum.md#frag-65fe3fe4)
+- [`coeff_partnerPowerSum_self`](19-coeff_partnerPowerSum_self.md#frag-24bea07e)
 - [`exists_single_of_coeff_partnerPowerSum_ne_zero`](20-exists_single_of_coeff_partnerPowerSum_ne_zero.md#frag-a7092792)
-- [`exists_eq_single_of_residue_coeff_pderiv_ne_zero`](26-exists_eq_single_of_residue_coeff_pderiv_ne_zero.md#frag-cb704d9c)
-- [`residue_coeff_pderiv_couplingSum`](25-residue_coeff_pderiv_couplingSum.md#frag-d800967c)
+- [`le_order_partnerPowerSum`](21-le_order_partnerPowerSum.md#frag-65fe3fe4)
 - [`summable_smul_partnerPowerSum`](22-summable_smul_partnerPowerSum.md#frag-fe999204)
+- [`dvd_pderiv_couplingSum_sub`](23-dvd_pderiv_couplingSum_sub.md#frag-59826532)
+- [`residue_coeff_pderiv_couplingSum_eq`](24-residue_coeff_pderiv_couplingSum_eq.md#frag-c0155c92)
+- [`residue_coeff_pderiv_couplingSum`](25-residue_coeff_pderiv_couplingSum.md#frag-d800967c)
+- [`exists_eq_single_of_residue_coeff_pderiv_ne_zero`](26-exists_eq_single_of_residue_coeff_pderiv_ne_zero.md#frag-cb704d9c)
 <!-- /frag:links -->
 
 <a id="frag-09cb40ee"></a>
 ## 1 · `partnerPowerSum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a6f40d8be31d noted=a6f40d8be31d -->

@@ -42,22 +42,22 @@ content_hash: f3e051cc75df
 - [`FinPlace.below`, `FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`isMatchingPairAbove_of_mem_biInvariantPairs`](../StepMatchingPairs.lean/14-isMatchingPairAbove_of_mem_biInvariantPairs.md#frag-1ec101a6) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
-- [`isWeakBaseChange_of_forall_heckeSplit_eq_smul`](../PrimeDegreeTransfer.lean/20-isWeakBaseChange_of_forall_heckeSplit_eq_smul.md#frag-1fe9281d) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`exists_isTransferLevel`](../PrimeDegreeTransfer.lean/23-exists_isTransferLevel.md#frag-25ffd2a2) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`IsWeakBaseChange.hasHeckePolyAt_of_decompGroup_le`](../../Main/OddRank.lean/07-IsWeakBaseChange.hasHeckePolyAt_of_decompGroup_le.md#frag-44dad832) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`IsTransferLevel`](../PrimeDegreeTransfer.lean/22-IsTransferLevel.md#frag-b8357bb5) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`exists_isHeckeStableMatching`](../StepMatchingPairs.lean/16-exists_isHeckeStableMatching.md#frag-c6b44a50) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
-- [`IsMatched.isStepUnramifiedAt`](../PrimeDegreeTransfer.lean/16-IsMatched.isStepUnramifiedAt.md#frag-ce8dd382) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`IsWeakBaseChange`](../PrimeDegreeTransfer.lean/02-IsWeakBaseChange.md#frag-e273af60) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`IsMatched.isStepUnramifiedAt`](../PrimeDegreeTransfer.lean/16-IsMatched.isStepUnramifiedAt.md#frag-ce8dd382) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`isWeakBaseChange_of_forall_heckeSplit_eq_smul`](../PrimeDegreeTransfer.lean/20-isWeakBaseChange_of_forall_heckeSplit_eq_smul.md#frag-1fe9281d) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`IsTransferLevel`](../PrimeDegreeTransfer.lean/22-IsTransferLevel.md#frag-b8357bb5) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`exists_isTransferLevel`](../PrimeDegreeTransfer.lean/23-exists_isTransferLevel.md#frag-25ffd2a2) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`isMatchingPairAbove_of_mem_biInvariantPairs`](../StepMatchingPairs.lean/14-isMatchingPairAbove_of_mem_biInvariantPairs.md#frag-1ec101a6) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`exists_isHeckeStableMatching`](../StepMatchingPairs.lean/16-exists_isHeckeStableMatching.md#frag-c6b44a50) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`IsPlaceOver.isMatched_of_decompGroup_le`](../../Main/OddRank.lean/06-IsPlaceOver.isMatched_of_decompGroup_le.md#frag-e602a04d) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`IsWeakBaseChange.hasHeckePolyAt_of_decompGroup_le`](../../Main/OddRank.lean/07-IsWeakBaseChange.hasHeckePolyAt_of_decompGroup_le.md#frag-44dad832) · `src/Lib/GaloisRep/Main/OddRank.lean`
 <!-- /frag:links -->
 
 <a id="frag-80ae1173"></a>
 ## 1 · `IsMatched` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3b0c7a182ae2 noted=3b0c7a182ae2 -->

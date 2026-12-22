@@ -51,7 +51,7 @@ content_hash: 28a0c02a8e3c
 - [`stringProj_eq_of_formFin_eq`](15-stringProj_eq_of_formFin_eq.md#frag-d152b3ec)
 
 **Used by:**
-- [`star_smul_latticePlus_le`, `formFin_star_smul_mem`](18-formFin_star_smul_mem-and-2-more.md#frag-2781a239)
+- [`formFin_star_smul_mem`, `star_smul_latticePlus_le`](18-formFin_star_smul_mem-and-2-more.md#frag-87fc43cb)
 <!-- /frag:links -->
 
 <a id="frag-a93f6c91"></a>

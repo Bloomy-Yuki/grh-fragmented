@@ -41,9 +41,9 @@ content_hash: 4a232eafeb0d
 - [`ideleAbs_apply`](03-ideleAbs_apply-and-4-more.md#frag-19c7b8ed)
 
 **Used by:**
-- [`ideleAbs_alpha_eq_prod`](../../../../New/Derivatives/Field/WeilData.lean/30-ideleAbs_alpha_eq_prod.md#frag-67d741f9) · `src/New/Derivatives/Field/WeilData.lean`
 - [`lintegral_radicalHaar_conj_lineLevi`](../../../SiegelWeil/Tower/ConstantTerm.lean/20-lintegral_radicalHaar_conj_lineLevi.md#frag-8f56eb90) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`ideleAbs_poissonVariable_false`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/19-ideleAbs_poissonVariable_false.md#frag-e34cc273) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
+- [`ideleAbs_alpha_eq_prod`](../../../../New/Derivatives/Field/WeilData.lean/30-ideleAbs_alpha_eq_prod.md#frag-67d741f9) · `src/New/Derivatives/Field/WeilData.lean`
 <!-- /frag:links -->
 
 <a id="frag-f0ea55e0"></a>

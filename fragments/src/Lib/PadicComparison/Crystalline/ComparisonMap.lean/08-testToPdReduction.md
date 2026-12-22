@@ -51,20 +51,20 @@ content_hash: 580539993ec8
 - [`toPdReduction`](07-toPdReduction.md#frag-e83e7412)
 
 **Used by:**
-- [`toCrysPoints`](31-toCrysPoints.md#frag-033f9d65)
 - [`testToPdReduction_theta`](09-testToPdReduction_theta.md#frag-21c8dbb0)
-- [`span_range_crysComparison_pull_eq_top`](35-span_range_crysComparison_pull_eq_top.md#frag-28192f31)
-- [`hasCrysComparison_of_etale`](14-hasCrysComparison_of_etale.md#frag-756597e3)
-- [`exists_period_twist`](../../CrystallineFrobenius.lean/09-exists_period_twist.md#frag-a16ac4b2) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`sum_linearFrob_apply_eq_zero`](../../CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-c3fbc3cf) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`HasCrysComparison`](10-HasCrysComparison.md#frag-e438270e)
+- [`hasCrysComparison_of_etale`](14-hasCrysComparison_of_etale.md#frag-756597e3)
+- [`toCrysPoints`](31-toCrysPoints.md#frag-033f9d65)
+- [`span_range_crysComparison_pull_eq_top`](35-span_range_crysComparison_pull_eq_top.md#frag-28192f31)
+- [`exists_period_twist`](../../CrystallineFrobenius.lean/09-exists_period_twist.md#frag-dc17dd81) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`sum_linearFrob_apply_eq_zero`](../../CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-c3fbc3cf) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 <!-- /frag:links -->
 
 <a id="frag-1ea87536"></a>
 ## 1 · `testToPdReduction` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d96bc41c338f noted=d96bc41c338f -->

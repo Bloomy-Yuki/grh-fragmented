@@ -43,24 +43,24 @@ content_hash: 6da31b1f65e0
 - [`isHCParam_hcParameter`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/12-hcParameter_strictAnti-and-1-more.md#frag-914b8547) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 
 **Used by:**
-- [`DescentPair.isForm_normalizedDescent`](../../../Determinant/Norms/AdjointThetaLift.lean/13-DescentPair.isForm_normalizedDescent.md#frag-2750cd5d) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`DescentPair.inner_thetaLift`](../../../Determinant/Norms/AdjointThetaLift.lean/12-DescentPair.inner_thetaLift.md#frag-3b03af88) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`DescentPair.hasHeckePolynomial_thetaLift`](../../../Determinant/Norms/AdjointThetaLift.lean/09-DescentPair.hasHeckePolynomial_thetaLift.md#frag-3ee7edc6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`lift_polyVector_blockDatum_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/02-lift_polyVector_blockDatum_eq_zero.md#frag-492bcfa9) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`DescentPair.coe_thetaLift`, `DescentPair.ofAlgForm_thetaLift`](../../../Determinant/Norms/AdjointThetaLift.lean/07-DescentPair.ofAlgForm_thetaLift-and-1-more.md#frag-58bf88da) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`DescentPair.thetaLift_eq_integral`](../../../Determinant/Norms/AdjointThetaLift.lean/16-DescentPair.thetaLift_eq_integral.md#frag-6402cd93) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`decreasingPosition_paramV`](46-decreasingPosition_paramV.md#frag-8a3374ee)
-- [`normalizedDescent_eq_smul_star_lift_swap`](55-normalizedDescent_eq_smul_star_lift_swap.md#frag-8c8b5b15)
-- [`FitsParams.isJointHighest_productOfMinors`](48-FitsParams.isJointHighest_productOfMinors.md#frag-aa738415)
-- [`descentsVanish_hyperbolicSum`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/03-descentsVanish_hyperbolicSum.md#frag-dd7500fb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`DescentPair.thetaLift`](../../../Determinant/Norms/AdjointThetaLift.lean/06-DescentPair.thetaLift.md#frag-f3106f31) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`DescentPair.ofAlgForm_thetaLift`, `DescentPair.coe_thetaLift`](../../../Determinant/Norms/AdjointThetaLift.lean/07-DescentPair.ofAlgForm_thetaLift-and-1-more.md#frag-eb54f0d2) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`DescentPair.hasHeckePolynomial_thetaLift`](../../../Determinant/Norms/AdjointThetaLift.lean/09-DescentPair.hasHeckePolynomial_thetaLift.md#frag-3ee7edc6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`DescentPair.inner_thetaLift`](../../../Determinant/Norms/AdjointThetaLift.lean/12-DescentPair.inner_thetaLift.md#frag-3b03af88) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`DescentPair.isForm_normalizedDescent`](../../../Determinant/Norms/AdjointThetaLift.lean/13-DescentPair.isForm_normalizedDescent.md#frag-2750cd5d) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`DescentPair.thetaLift_eq_integral`](../../../Determinant/Norms/AdjointThetaLift.lean/16-DescentPair.thetaLift_eq_integral.md#frag-6402cd93) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`lift_polyVector_blockDatum_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/02-lift_polyVector_blockDatum_eq_zero.md#frag-492bcfa9) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`descentsVanish_hyperbolicSum`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/03-descentsVanish_hyperbolicSum.md#frag-dd7500fb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`decreasingPosition_paramV`](46-decreasingPosition_paramV.md#frag-8a3374ee)
+- [`FitsParams.isJointHighest_productOfMinors`](48-FitsParams.isJointHighest_productOfMinors.md#frag-aa738415)
+- [`normalizedDescent_eq_smul_star_lift_swap`](55-normalizedDescent_eq_smul_star_lift_swap.md#frag-8c8b5b15)
 <!-- /frag:links -->
 
 <a id="frag-200955cd"></a>
 ## 1 · `isHCParam_paramV` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e16b4bcf7ae3 noted=e16b4bcf7ae3 -->

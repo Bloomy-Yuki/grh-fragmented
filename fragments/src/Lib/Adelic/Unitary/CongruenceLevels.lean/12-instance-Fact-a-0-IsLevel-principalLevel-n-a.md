@@ -47,7 +47,7 @@ content_hash: cc571c789cd8
 ## 1 · `instance [Fact (a ≠ 0)] : IsLevel (principalLevel n a)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c8fb4f039761 noted=c8fb4f039761 -->

@@ -46,20 +46,20 @@ content_hash: 52874bde85e3
 - [`lerayHirsch_naturality`](04-lerayHirsch_naturality.md#frag-03bc58a5)
 
 **Used by:**
+- [`lerayHirsch.longExact_hom`](12-lerayHirsch.longExact_hom.md#frag-7b98b042)
+- [`isLerayHirschBasis_of_reprBy`](16-isLerayHirschBasis_of_reprBy.md#frag-6c7a894f)
 - [`isLerayHirschBasis_of_forall_isField`](../ProjectiveLine/TiltedLineFormula.lean/07-isLerayHirschBasis_of_forall_isField.md#frag-18ade9f7) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`isFiniteLerayHirsch_principal_open`](../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-ff996b0c) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isFiniteLerayHirsch_iff_of_isCohomEquiv`](../../PadicComparison/Duality/LineIntegration.lean/27-isFiniteLerayHirsch_iff_of_isCohomEquiv.md#frag-fd0eb7e0) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`isFiniteLerayHirsch_of_retract`](../../PadicComparison/Duality/LineIntegration.lean/28-isFiniteLerayHirsch_of_retract.md#frag-4c88847d) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`isFiniteLerayHirsch_of_integrate_params`](../../PadicComparison/Duality/LineIntegration.lean/29-isFiniteLerayHirsch_of_integrate_params.md#frag-60a7b414) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`isLerayHirschBasis_of_reprBy`](16-isLerayHirschBasis_of_reprBy.md#frag-6c7a894f)
-- [`lerayHirsch.longExact_hom`](12-lerayHirsch.longExact_hom.md#frag-7b98b042)
-- [`isFiniteLerayHirsch_iff_of_isCohomEquiv`](../../PadicComparison/Duality/LineIntegration.lean/27-isFiniteLerayHirsch_iff_of_isCohomEquiv.md#frag-fd0eb7e0) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`isFiniteLerayHirsch_principal_open`](../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-ff996b0c) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 <!-- /frag:links -->
 
 <a id="frag-5aa57e88"></a>
 ## 1 · `lerayHirsch_mapRange_comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=24318512a12c noted=24318512a12c -->

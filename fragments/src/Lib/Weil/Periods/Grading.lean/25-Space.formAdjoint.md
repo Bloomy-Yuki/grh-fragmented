@@ -40,32 +40,32 @@ content_hash: 9911865ec253
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`Space.formAdjoint_formAdjoint`, `Space.formAdjoint_ratCoordMatrix_mul`](26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-2c7d9e02)
-- [`hasLeftInv_submatrix_of_survives`](../BesselIntegral.lean/18-hasLeftInv_submatrix_of_survives.md#frag-40e72fe4) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`hasDegreeGe_of_survives`](../BesselIntegral.lean/17-hasDegreeGe_of_survives.md#frag-5c0ff02a) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`mem_besselGroup_iff`](29-mem_besselGroup_iff.md#frag-5c2e32a0)
-- [`formAdjoint_stringMap`](53-formAdjoint_stringMap.md#frag-5efa5e36)
 - [`homHeisenbergOp_arrowProduct`](../../DualPair/TwoEdges.lean/06-homHeisenbergOp_arrowProduct.md#frag-636a1184) · `src/Lib/Weil/DualPair/TwoEdges.lean`
-- [`DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/05-DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm.md#frag-832ba33f) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`homBicharacter_eq`](../../DualPair/WeilAction.lean/38-homBicharacter_eq-and-1-more.md#frag-fe92f672) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`formAdjoint_mul_self_mulVec_apply_eq_of_survives`](../BesselIntegral.lean/14-formAdjoint_mul_self_mulVec_apply_eq_of_survives.md#frag-c18f5d53) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`hasDegreeGe_of_survives`](../BesselIntegral.lean/17-hasDegreeGe_of_survives.md#frag-5c0ff02a) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`hasLeftInv_submatrix_of_survives`](../BesselIntegral.lean/18-hasLeftInv_submatrix_of_survives.md#frag-40e72fe4) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 - [`exists_agreesWithStringMap`](../BesselIntegral.lean/19-exists_agreesWithStringMap.md#frag-83d5fc8d) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 - [`tsum_constTerm_agreesWithStringMap`](../ConstantTerm.lean/27-tsum_constTerm_agreesWithStringMap.md#frag-8937d89b) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`formAdjoint_stringMap_mul_stringMap`](56-formAdjoint_stringMap_mul_stringMap.md#frag-903d7b44)
-- [`formAdjoint_mul_self_mulVec_apply_eq_of_survives`](../BesselIntegral.lean/14-formAdjoint_mul_self_mulVec_apply_eq_of_survives.md#frag-9c05684a) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`formAdjoint_stringMap_mul_stringMap_eq_shift`](54-formAdjoint_stringMap_mul_stringMap_eq_shift.md#frag-9fa1fa4b)
+- [`Space.formAdjoint_formAdjoint`, `Space.formAdjoint_ratCoordMatrix_mul`](26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-2c7d9e02)
 - [`formAdjoint_apply`](28-formAdjoint_apply.md#frag-a194fdcf)
+- [`mem_besselGroup_iff`](29-mem_besselGroup_iff.md#frag-5c2e32a0)
+- [`formAdjoint_stringMap`](53-formAdjoint_stringMap.md#frag-5efa5e36)
+- [`formAdjoint_stringMap_mul_stringMap_eq_shift`](54-formAdjoint_stringMap_mul_stringMap_eq_shift.md#frag-9fa1fa4b)
 - [`stringMap_mul_formAdjoint_stringMap_eq_shift`](55-stringMap_mul_formAdjoint_stringMap_eq_shift.md#frag-b0ac8325)
-- [`formAdjoint_fromRows`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/06-formAdjoint_fromRows.md#frag-bf85e543) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`formAdjoint_stackedStringMap_mul_stackedStringMap`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/08-formAdjoint_stackedStringMap_mul_stackedStringMap.md#frag-cb157ea1) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`formAdjoint_stringMap_mul_stringMap`](56-formAdjoint_stringMap_mul_stringMap.md#frag-903d7b44)
 - [`stackedStringMap`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/40-stackedStringMap-and-1-more.md#frag-d489a311) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`finEval_arrowProduct_equivariant`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/51-finEval_arrowProduct_equivariant.md#frag-ecccfaf8) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`homBicharacter_eq`](../../DualPair/WeilAction.lean/38-homBicharacter_eq-and-1-more.md#frag-fe92f672) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/05-DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm.md#frag-832ba33f) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`formAdjoint_fromRows`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/06-formAdjoint_fromRows.md#frag-bf85e543) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`formAdjoint_stackedStringMap_mul_stackedStringMap`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/08-formAdjoint_stackedStringMap_mul_stackedStringMap.md#frag-cb157ea1) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-27a14e9d"></a>
 ## 1 · `Space.formAdjoint` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=84e595fecf14 noted=84e595fecf14 -->

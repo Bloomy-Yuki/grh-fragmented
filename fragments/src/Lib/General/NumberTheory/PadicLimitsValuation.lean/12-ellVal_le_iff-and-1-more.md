@@ -43,20 +43,20 @@ content_hash: 6ff5c5939739
 **Used by:**
 - [`exp_le_norm_det_smul_of_ellVal_le`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/37-exp_le_norm_det_smul_of_ellVal_le.md#frag-1fb57757) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`norm_inv_le_exp_of_ellVal_le`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/02-norm_inv_le_exp_of_ellVal_le.md#frag-560e3323) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`pow_dvd_geom_sum`](../CoefficientInclusion.lean/05-pow_dvd_geom_sum.md#frag-253bc8a8) · `src/Lib/General/NumberTheory/CoefficientInclusion.lean`
-- [`ellVal_sub_one_le_ellVal_zpow_sub_one`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/05-ellVal_sub_one_le_ellVal_zpow_sub_one.md#frag-281fccb5) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`CoeffRing.dvd_of_toIntQpBar_dvd`](../CoefficientInclusion.lean/03-CoeffRing.coe_toIntQpBar-and-4-more.md#frag-37ae2665) · `src/Lib/General/NumberTheory/CoefficientInclusion.lean`
-- [`exists_ellVal_eval_le_gaussVal`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/13-exists_ellVal_eval_le_gaussVal.md#frag-3bf949f8) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
-- [`le_ellVal_geom_sum`](../GaussValuation.lean/24-le_ellVal_geom_sum.md#frag-3d2199c9) · `src/Lib/General/NumberTheory/GaussValuation.lean`
+- [`pow_dvd_geom_sum`](../CoefficientInclusion.lean/05-pow_dvd_geom_sum.md#frag-253bc8a8) · `src/Lib/General/NumberTheory/CoefficientInclusion.lean`
 - [`min_ellVal_le_ellVal_add`](../GaussValuation.lean/04-min_ellVal_le_ellVal_add.md#frag-4884d66a) · `src/Lib/General/NumberTheory/GaussValuation.lean`
-- [`le_ellVal_natCast_sub_one`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/19-norm_natCast_eq_one_of_modEq-and-1-more.md#frag-4f85c44a) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`ellVal_eq_zero_iff_isUnit`](../GaussValuation.lean/06-ellAddVal_apply-and-9-more.md#frag-8832806d) · `src/Lib/General/NumberTheory/GaussValuation.lean`
+- [`exists_eq_C_mul_map_residue_ne_zero`](../GaussValuation.lean/12-exists_eq_C_mul_map_residue_ne_zero.md#frag-c5f9a0bf) · `src/Lib/General/NumberTheory/GaussValuation.lean`
+- [`le_ellVal_geom_sum`](../GaussValuation.lean/24-le_ellVal_geom_sum.md#frag-3d2199c9) · `src/Lib/General/NumberTheory/GaussValuation.lean`
 - [`exists_dvd_prime_pow_succ`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/15-exists_dvd_prime_pow_succ-and-1-more.md#frag-5a97f587) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`ellVal_levelPrime_pow_sub_one_le`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/07-ellVal_levelPrime_pow_sub_one_le.md#frag-79b096fb) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`ellVal_eq_zero_iff_isUnit`](../GaussValuation.lean/06-ellAddVal_apply-and-9-more.md#frag-8832806d) · `src/Lib/General/NumberTheory/GaussValuation.lean`
-- [`exists_boundsSelmer_ellVal_eval_le`](../../../../New/Congruences/Selmer/Line.lean/15-exists_boundsSelmer_ellVal_eval_le.md#frag-a00ebb9a) · `src/New/Congruences/Selmer/Line.lean`
-- [`exists_eq_C_mul_map_residue_ne_zero`](../GaussValuation.lean/12-exists_eq_C_mul_map_residue_ne_zero.md#frag-c5f9a0bf) · `src/Lib/General/NumberTheory/GaussValuation.lean`
 - [`exists_boundsSelmer_and_eval_dvd`](../../../../New/Congruences/Selmer/Line.lean/13-exists_boundsSelmer_and_eval_dvd.md#frag-e43bd7bd) · `src/New/Congruences/Selmer/Line.lean`
+- [`exists_boundsSelmer_ellVal_eval_le`](../../../../New/Congruences/Selmer/Line.lean/15-exists_boundsSelmer_ellVal_eval_le.md#frag-a00ebb9a) · `src/New/Congruences/Selmer/Line.lean`
+- [`ellVal_sub_one_le_ellVal_zpow_sub_one`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/05-ellVal_sub_one_le_ellVal_zpow_sub_one.md#frag-281fccb5) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`le_ellVal_one_add_pow_sub_one`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/12-le_ellVal_one_add_pow_sub_one.md#frag-fd507c74) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`exists_ellVal_eval_le_gaussVal`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/13-exists_ellVal_eval_le_gaussVal.md#frag-3bf949f8) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`le_ellVal_natCast_sub_one`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/19-norm_natCast_eq_one_of_modEq-and-1-more.md#frag-4f85c44a) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 <!-- /frag:links -->
 
 <a id="frag-7c9d3c6e"></a>

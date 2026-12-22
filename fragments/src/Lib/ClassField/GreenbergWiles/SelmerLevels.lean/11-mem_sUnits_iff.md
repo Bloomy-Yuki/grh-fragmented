@@ -47,7 +47,7 @@ content_hash: ccbb35c6f634
 ## 1 · `mem_sUnits_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a128c5242dd noted=3a128c5242dd -->

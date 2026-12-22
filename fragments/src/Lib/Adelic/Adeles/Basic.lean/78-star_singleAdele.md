@@ -42,17 +42,17 @@ content_hash: 0f82a63ce879
 - [`conjLoc`](38-conjLoc.md#frag-9d6f7cc7)
 
 **Used by:**
-- [`star_locIdele`](../../../ClassField/Local/ArtinMap.lean/02-star_locIdele.md#frag-02f0f5a0) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`AutChar.HasWeight.exists_baseChange_finPart_locIdele`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/03-AutChar.HasWeight.exists_baseChange_finPart_locIdele.md#frag-498ce9ad) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`upsilon_atUniformizer_mul_star`](../LocalFactors.lean/09-upsilon_atUniformizer_mul_star.md#frag-4e0de103) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`AutChar.HasWeight.exists_baseChange_finPart_locIdele`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/03-AutChar.HasWeight.exists_baseChange_finPart_locIdele.md#frag-498ce9ad) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`AutChar.HasWeight.baseChange_finPart_locIdele`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/04-AutChar.HasWeight.baseChange_finPart_locIdele.md#frag-92fd25e7) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`star_locIdele`](../../../ClassField/Local/ArtinMap.lean/02-star_locIdele.md#frag-02f0f5a0) · `src/Lib/ClassField/Local/ArtinMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-abcfd64b"></a>
 ## 1 · `star_singleAdele` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=53348ce4d960 noted=53348ce4d960 -->

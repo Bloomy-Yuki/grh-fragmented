@@ -42,15 +42,15 @@ content_hash: 87f1e49e8c4a
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
 **Used by:**
-- [`IsAdapted.exists_apply_zero_omega_integrated_eq`](18-IsAdapted.exists_apply_zero_omega_integrated_eq.md#frag-a5f75906)
 - [`IsAdapted.omega_projReal_of_isMixedLaw`](17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-bb37be17)
+- [`IsAdapted.exists_apply_zero_omega_integrated_eq`](18-IsAdapted.exists_apply_zero_omega_integrated_eq.md#frag-a5f75906)
 <!-- /frag:links -->
 
 <a id="frag-f2af15ad"></a>
 ## 1 · `realVec_realMatrix_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=75cdca117e85 noted=75cdca117e85 -->

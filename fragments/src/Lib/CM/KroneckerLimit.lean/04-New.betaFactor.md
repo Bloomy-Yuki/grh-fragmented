@@ -38,21 +38,21 @@ content_hash: 8924bef4573c
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.hasDerivAt_betaFactor`](06-New.hasDerivAt_betaFactor.md#frag-07995b7f)
-- [`New.hasSum_shiftedTerm`](15-New.hasSum_shiftedTerm.md#frag-1641ca59)
 - [`New.betaFactor_one`](05-New.betaFactor_one.md#frag-32605ab3)
-- [`New.sub_one_mul_tsum_norm_mul_add_rpow`](21-New.sub_one_mul_tsum_norm_mul_add_rpow.md#frag-417f4ff1)
+- [`New.hasDerivAt_betaFactor`](06-New.hasDerivAt_betaFactor.md#frag-07995b7f)
 - [`New.integral_shiftedTerm`](14-New.integral_shiftedTerm.md#frag-51d58180)
+- [`New.hasSum_shiftedTerm`](15-New.hasSum_shiftedTerm.md#frag-1641ca59)
 - [`New.regularPart`](18-New.regularPart.md#frag-52a05ad5)
-- [`New.kronecker_limit`](22-New.kronecker_limit.md#frag-a26d9d9c)
 - [`New.continuousWithinAt_regularPart`](19-New.continuousWithinAt_regularPart.md#frag-dabb0798)
+- [`New.sub_one_mul_tsum_norm_mul_add_rpow`](21-New.sub_one_mul_tsum_norm_mul_add_rpow.md#frag-6d40039b)
+- [`New.kronecker_limit`](22-New.kronecker_limit.md#frag-a26d9d9c)
 <!-- /frag:links -->
 
 <a id="frag-ab3d12c9"></a>
 ## 1 · `New.betaFactor` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f4098793669c noted=f4098793669c -->

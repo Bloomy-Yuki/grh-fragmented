@@ -46,7 +46,7 @@ content_hash: 39c114ea3fd5
 ## 1 · `coeffEnd_tmul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0653b83bd32b noted=0653b83bd32b -->

@@ -47,7 +47,7 @@ content_hash: 18a8eec6666e
 ## 1 · `hasLogBound_rootDisc` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a3e174e1b870 noted=a3e174e1b870 -->

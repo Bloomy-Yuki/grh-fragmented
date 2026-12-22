@@ -55,7 +55,7 @@ content_hash: 538d837a8549
 ## 1 · `DescentsVanish.of_isEmpty` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b58e3b9bc63b noted=b58e3b9bc63b -->

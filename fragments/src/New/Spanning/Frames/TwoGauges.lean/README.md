@@ -23,7 +23,7 @@
 | 11 | [`hasMatrixSize_inv_of_mem_unipotentBelow`](11-hasMatrixSize_inv_of_mem_unipotentBelow.md) | lemma | 383–419 | — | — | ⬜ | *not described yet* |
 | 12 | [`hasMatrixSize_of_isHead`](12-hasMatrixSize_of_isHead.md) | lemma | 422–458 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Lengths.lean](../Lengths.lean/README.md)
+**Uses files:** [`src/New/Spanning/Frames/Lengths.lean`](../Lengths.lean/README.md)
 
-**Used by files:** [Correlations.lean](../Correlations.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/Correlations.lean`](../Correlations.lean/README.md)
 <!-- /frag:index -->

@@ -38,16 +38,16 @@ content_hash: b82b050dfc74
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`New.tendstoUniformlyOn_sum_meanError`](12-New.tendstoUniformlyOn_sum_meanError.md#frag-e38dcffe)
 - [`New.sub_one_mul_tsum_norm_mul_add_rpow`](21-New.sub_one_mul_tsum_norm_mul_add_rpow.md#frag-417f4ff1)
 - [`New.kronecker_limit`](22-New.kronecker_limit.md#frag-a26d9d9c)
-- [`New.tendstoUniformlyOn_sum_meanError`](12-New.tendstoUniformlyOn_sum_meanError.md#frag-e38dcffe)
 <!-- /frag:links -->
 
 <a id="frag-3b442d5f"></a>
 ## 1 · `New.summable_norm_mul_add_rpow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9e5e26638b55 noted=9e5e26638b55 -->

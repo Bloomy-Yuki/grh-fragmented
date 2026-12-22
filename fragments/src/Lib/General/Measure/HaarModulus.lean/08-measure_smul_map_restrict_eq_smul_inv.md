@@ -42,8 +42,8 @@ content_hash: 6bc93eceb26d
 - [`map_restrict_apply_preimage_mul_mul`](06-map_restrict_apply_preimage_mul_mul.md#frag-c8072266)
 
 **Used by:**
-- [`map_restrict_haar_eq`](10-map_restrict_haar_eq.md#frag-053841ca)
 - [`isMulLeftInvariant_measure_smul_inv`](09-isMulLeftInvariant_measure_smul_inv.md#frag-0c8be6e4)
+- [`map_restrict_haar_eq`](10-map_restrict_haar_eq.md#frag-053841ca)
 <!-- /frag:links -->
 
 <a id="frag-3eb8812c"></a>

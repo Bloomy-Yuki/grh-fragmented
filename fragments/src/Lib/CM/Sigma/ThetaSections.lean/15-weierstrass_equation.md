@@ -41,16 +41,16 @@ content_hash: eea60d6eb08d
 - [`deriv_translatedX_sq`](14-deriv_translatedX_sq.md#frag-2ed31277)
 
 **Used by:**
-- [`taylorVia_curve_eq`](51-taylorVia_curve_eq.md#frag-1ecafa72)
-- [`translatedYThetaCube_sq_add`](25-translatedYThetaCube_sq_add.md#frag-4901fe61)
 - [`exists_conjugate_point_of_notMem`](../../ConjugateCurve.lean/06-exists_conjugate_point_of_notMem.md#frag-60a08fd0) · `src/Lib/CM/ConjugateCurve.lean`
+- [`translatedYThetaCube_sq_add`](25-translatedYThetaCube_sq_add.md#frag-4901fe61)
+- [`taylorVia_curve_eq`](51-taylorVia_curve_eq.md#frag-1ecafa72)
 <!-- /frag:links -->
 
 <a id="frag-8139a0b5"></a>
 ## 1 · `weierstrass_equation` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=25056039fbbf noted=25056039fbbf -->

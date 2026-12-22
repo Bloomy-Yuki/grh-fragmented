@@ -41,8 +41,8 @@ content_hash: 7ccbaf5a7f3a
 **Used by:**
 - [`analyticOrderNatAt_entireL_eq_zero_iff`](10-tendsto_sub_mul_of_continuousAt-and-2-more.md#frag-13416a76)
 - [`tendsto_sub_mul_logDeriv_entireL_analyticOrderNatAt`](11-tendsto_sub_mul_logDeriv_entireL_analyticOrderNatAt.md#frag-5958c51d)
-- [`norm_logDeriv_entireL_le`](../PrimeNumberTheorem/ZeroFreeRegion.lean/06-norm_logDeriv_entireL_le.md#frag-94183a6d) · `src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`
 - [`differentiableAt_regularL`](../PrimeNumberTheorem/LFunctionGrowth.lean/11-differentiableAt_regularL.md#frag-cf1ee719) · `src/Lib/Analytic/PrimeNumberTheorem/LFunctionGrowth.lean`
+- [`norm_logDeriv_entireL_le`](../PrimeNumberTheorem/ZeroFreeRegion.lean/06-norm_logDeriv_entireL_le.md#frag-94183a6d) · `src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`
 - [`CMLattice.sum_kronecker_terms`](../../CM/ChowlaSelberg.lean/17-CMLattice.sum_kronecker_terms.md#frag-d1e2130e) · `src/Lib/CM/ChowlaSelberg.lean`
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 7ccbaf5a7f3a
 ## 1 · `analyticAt_entireL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=46f999f6c1c2 noted=46f999f6c1c2 -->

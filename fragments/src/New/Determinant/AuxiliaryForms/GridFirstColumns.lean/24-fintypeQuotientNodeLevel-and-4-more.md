@@ -53,12 +53,12 @@ content_hash: 3057785c6887
 - [`firstPointDatum`](14-edgePointDatum-and-2-more.md#frag-4b65adf9)
 
 **Used by:**
-- [`sum_firstPathDatum_mul`](28-sum_firstPathDatum_mul.md#frag-46ed0cd7)
-- [`exists_diagonalPeriodForm_transposedChain_eq`](30-exists_diagonalPeriodForm_transposedChain_eq.md#frag-6490664b)
-- [`isPathDatum_firstPathDatum`](27-isPathDatum_firstPathDatum.md#frag-aba71ddf)
 - [`firstPathDatum_invariant`](25-firstPathDatum_invariant.md#frag-cce6e8a2)
 - [`card_levelCosets_le`](26-card_levelCosets_le.md#frag-d1c1b397)
+- [`isPathDatum_firstPathDatum`](27-isPathDatum_firstPathDatum.md#frag-aba71ddf)
+- [`sum_firstPathDatum_mul`](28-sum_firstPathDatum_mul.md#frag-46ed0cd7)
 - [`card_levelCosets_eq`](29-card_levelCosets_eq.md#frag-d6f095c0)
+- [`exists_diagonalPeriodForm_transposedChain_eq`](30-exists_diagonalPeriodForm_transposedChain_eq.md#frag-6490664b)
 - [`exists_isPathDatum_diagonalPeriodForm_eq`](31-exists_isPathDatum_diagonalPeriodForm_eq.md#frag-4acde41c)
 <!-- /frag:links -->
 

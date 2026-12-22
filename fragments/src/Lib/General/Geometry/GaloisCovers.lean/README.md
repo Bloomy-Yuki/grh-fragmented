@@ -42,7 +42,7 @@
 | 30 | [`smoothOfRelativeDimension_pullback_snd_comp`](30-smoothOfRelativeDimension_pullback_snd_comp.md) | lemma | 810–822 | — | — | ⬜ | *not described yet* |
 | 31 | [`IsGaloisCovering.smoothOfRelativeDimension_baseChange`](31-IsGaloisCovering.smoothOfRelativeDimension_baseChange.md) | lemma | 825–888 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [GeometricPoints.lean](../GeometricPoints.lean/README.md) · [TauFunctions.lean](../../../LocalGL/Green/TauFunctions.lean/README.md) · [HolomorphicFamilies.lean](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/README.md)
+**Uses files:** [`src/Lib/General/Geometry/GeometricPoints.lean`](../GeometricPoints.lean/README.md) · [`src/Lib/LocalGL/Green/TauFunctions.lean`](../../../LocalGL/Green/TauFunctions.lean/README.md) · [`src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/README.md)
 
-**Used by files:** [PadicLimitsValuation.lean](../../NumberTheory/PadicLimitsValuation.lean/README.md) · [LabelCharacters.lean](../../../LocalGL/Green/LabelCharacters.lean/README.md) · [UniversalFamily.lean](../../../Shimura/IntegralModel/UniversalFamily.lean/README.md)
+**Used by files:** [`src/Lib/General/NumberTheory/PadicLimitsValuation.lean`](../../NumberTheory/PadicLimitsValuation.lean/README.md) · [`src/Lib/LocalGL/Green/LabelCharacters.lean`](../../../LocalGL/Green/LabelCharacters.lean/README.md) · [`src/Lib/Shimura/IntegralModel/UniversalFamily.lean`](../../../Shimura/IntegralModel/UniversalFamily.lean/README.md)
 <!-- /frag:index -->

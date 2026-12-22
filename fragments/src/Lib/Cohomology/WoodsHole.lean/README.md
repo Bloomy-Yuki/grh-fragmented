@@ -16,7 +16,7 @@
 | 4 | [`New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero`](04-New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero.md) | lemma | 135–212 | — | — | ⬜ | *not described yet* |
 | 5 | [`New.Variety.ellAdicCohom.woods_hole`](05-New.Variety.ellAdicCohom.woods_hole.md) | lemma | 215–305 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LinearIndependence.lean](../PointClass/LinearIndependence.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/PointClass/LinearIndependence.lean`](../PointClass/LinearIndependence.lean/README.md)
 
-**Used by files:** [Eigenspace.lean](../../Shimura/Eigenspace.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/Eigenspace.lean`](../../Shimura/Eigenspace.lean/README.md)
 <!-- /frag:index -->

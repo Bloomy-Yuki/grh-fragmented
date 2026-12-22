@@ -48,7 +48,7 @@ content_hash: 48dd8e3689d1
 ## 1 · `isUnit_one_add_of_ellVal_pos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=af8618148b47 noted=af8618148b47 -->

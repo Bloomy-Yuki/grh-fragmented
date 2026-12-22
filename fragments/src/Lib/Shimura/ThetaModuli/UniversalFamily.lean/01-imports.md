@@ -35,16 +35,19 @@ content_hash: 43c196ef37b0
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/ThetaModuli/UniversalFamily.lean` L2–54](../../../../../../src/Lib/Shimura/ThetaModuli/UniversalFamily.lean#L2-L54) · **File overview:** [UniversalFamily.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Geometry/SmoothnessCriterion.lean`](../../../General/Geometry/SmoothnessCriterion.lean/README.md)
+- [`src/Lib/Shimura/Deformation/TangentBound.lean`](../../Deformation/TangentBound.lean/README.md)
+- [`src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`](../../GoodReduction/MultiplicativeNorm.lean/README.md)
+- [`src/Lib/Shimura/IntegralModel/BallImmersion.lean`](../../IntegralModel/BallImmersion.lean/README.md)
+- [`src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`](../FamilyFromPoints.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-a51f448d"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c834f4eab7a0 noted=c834f4eab7a0 -->
@@ -59,10 +62,7 @@ import Lib.Shimura.ThetaModuli.FamilyFromPoints
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-f70b2d0f"></a>

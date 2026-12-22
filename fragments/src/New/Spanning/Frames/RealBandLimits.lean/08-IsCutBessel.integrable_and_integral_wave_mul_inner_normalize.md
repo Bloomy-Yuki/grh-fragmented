@@ -56,7 +56,7 @@ content_hash: ab46021c072e
 ## 1 · `IsCutBessel.integrable_and_integral_wave_mul_inner_normalizedCellIntegral` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1c798812372c noted=1c798812372c -->

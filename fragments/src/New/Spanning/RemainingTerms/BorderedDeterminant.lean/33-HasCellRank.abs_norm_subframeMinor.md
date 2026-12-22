@@ -47,9 +47,9 @@ content_hash: 53e74f049f40
 - [`HasCellRank.abs_norm_det_updateRow_paddedLeading`](32-HasCellRank.abs_norm_det_updateRow_paddedLeading.md#frag-a6efaf0d)
 
 **Used by:**
-- [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](../LinkLattice.lean/10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-449a8003) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`HasCellRank.minorGauge_eq`](35-HasCellRank.minorGauge_eq.md#frag-9f87c38f)
 - [`HasCellRank.subframeMinor_ne_zero`](34-HasCellRank.subframeMinor_ne_zero.md#frag-ff129c13)
+- [`HasCellRank.minorGauge_eq`](35-HasCellRank.minorGauge_eq.md#frag-9f87c38f)
+- [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](../LinkLattice.lean/10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-449a8003) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-78f448ca"></a>

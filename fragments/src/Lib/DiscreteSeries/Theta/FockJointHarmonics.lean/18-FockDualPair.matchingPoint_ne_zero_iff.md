@@ -49,7 +49,7 @@ content_hash: 8a161eba0ec0
 ## 1 · `FockDualPair.matchingPoint_ne_zero_iff` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a415f9d03403 noted=a415f9d03403 -->

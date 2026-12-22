@@ -44,8 +44,8 @@ content_hash: 3d4bddb2c14a
 
 **Used by:**
 - [`volume_map_mul_mul_adele`](19-volume_map_mul_mul_adele.md#frag-13760963)
-- [`integral_comp_conjTranspose_mulVec`](../../../Weil/MixedModel/ThetaInvariance.lean/08-integral_comp_conjTranspose_mulVec.md#frag-17a81aa7) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`lintegral_encard_rat_points`](../../Reduction/MinkowskiTheorems.lean/02-lintegral_encard_rat_points.md#frag-c7ddfc65) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
+- [`integral_comp_conjTranspose_mulVec`](../../../Weil/MixedModel/ThetaInvariance.lean/08-integral_comp_conjTranspose_mulVec.md#frag-17a81aa7) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 <!-- /frag:links -->
 
 <a id="frag-cd4582a3"></a>

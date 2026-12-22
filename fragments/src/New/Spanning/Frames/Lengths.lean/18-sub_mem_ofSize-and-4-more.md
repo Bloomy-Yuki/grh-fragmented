@@ -47,12 +47,12 @@ content_hash: "601467159665"
 - [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`form_sub_form_mem_ofSize`](21-form_sub_form_mem_ofSize.md#frag-22033832)
 - [`hasMatrixSize_mul_inv_sub_one`](../Depth.lean/22-hasMatrixSize_mul_inv_sub_one.md#frag-4a75f3c2) · `src/New/Spanning/Frames/Depth.lean`
 - [`sub_mem_vecsOfSize`, `form_mem_ofSize`](20-HasMatrixSize.mulVec-and-8-more.md#frag-95e32ef5)
-- [`Gauge.setLIntegral_sectionMeasure_le`](../QuadricVolumes.lean/23-Gauge.setLIntegral_sectionMeasure_le.md#frag-afb35939) · `src/New/Spanning/Frames/QuadricVolumes.lean`
-- [`lintegral_heisenbergElem_skewMeasure_le`](../QuadricVolumes.lean/09-lintegral_heisenbergElem_skewMeasure_le.md#frag-d752913d) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`form_sub_form_mem_ofSize`](21-form_sub_form_mem_ofSize.md#frag-22033832)
 - [`skewMeasure_le_of_sub_mem_ofSize`](../QuadricVolumes.lean/08-skewMeasure_le_of_sub_mem_ofSize.md#frag-e20ee549) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`lintegral_heisenbergElem_skewMeasure_le`](../QuadricVolumes.lean/09-lintegral_heisenbergElem_skewMeasure_le.md#frag-d752913d) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`Gauge.setLIntegral_sectionMeasure_le`](../QuadricVolumes.lean/23-Gauge.setLIntegral_sectionMeasure_le.md#frag-afb35939) · `src/New/Spanning/Frames/QuadricVolumes.lean`
 - [`hasMatrixSize_inv_of_mem_unipotentBelow`](../TwoGauges.lean/11-hasMatrixSize_inv_of_mem_unipotentBelow.md#frag-e3af8ba4) · `src/New/Spanning/Frames/TwoGauges.lean`
 - [`adjoint_apply_mem_ofSize`](24-adjoint_apply_mem_ofSize.md#frag-51cf2235)
 - [`leadingMinor_mem_ofSize`](../TwoGauges.lean/02-leadingMinor_mem_ofSize.md#frag-91b3baf0) · `src/New/Spanning/Frames/TwoGauges.lean`

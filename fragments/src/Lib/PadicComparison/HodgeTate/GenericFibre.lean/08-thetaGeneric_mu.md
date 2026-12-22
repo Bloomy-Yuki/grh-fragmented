@@ -51,7 +51,7 @@ content_hash: 603ee7afa03d
 ## 1 · `thetaGeneric_mu` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=59ccf660c9aa noted=59ccf660c9aa -->

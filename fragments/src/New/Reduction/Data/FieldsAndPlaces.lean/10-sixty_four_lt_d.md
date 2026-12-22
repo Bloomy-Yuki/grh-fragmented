@@ -40,12 +40,12 @@ $$d\gt64 .$$
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`d_pow_ne_neg_one`](30-d_pow_ne_neg_one.md#frag-1b811310)
-- [`norm_quadGen_le`](../../../Derivatives/Vacuum/ShortVectors.lean/33-norm_quadGen_le.md#frag-54c4db42) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`eventually_abs_primeRemainder_exp_le`](../../OneSidedBound.lean/04-eventually_abs_primeRemainder_exp_le.md#frag-6332aef4) · `src/New/Reduction/OneSidedBound.lean`
-- [`le_constantBound`](../Magnitudes.lean/03-le_constantBound.md#frag-7cbacf74) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`betaKInE_mem_or_star_mem`](../../../Derivatives/Field/WeilData.lean/12-betaKInE_mem_or_star_mem.md#frag-81d448b7) · `src/New/Derivatives/Field/WeilData.lean`
+- [`norm_quadGen_le`](../../../Derivatives/Vacuum/ShortVectors.lean/33-norm_quadGen_le.md#frag-54c4db42) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`d_pow_ne_neg_one`](30-d_pow_ne_neg_one.md#frag-1b811310)
 - [`exists_zeta_pow_eq`](32-exists_zeta_pow_eq.md#frag-b24ba014)
+- [`le_constantBound`](../Magnitudes.lean/03-le_constantBound.md#frag-7cbacf74) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`eventually_abs_primeRemainder_exp_le`](../../OneSidedBound.lean/04-eventually_abs_primeRemainder_exp_le.md#frag-6332aef4) · `src/New/Reduction/OneSidedBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-6247f3f9"></a>

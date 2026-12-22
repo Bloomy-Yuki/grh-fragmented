@@ -50,7 +50,7 @@ content_hash: 134f7f78e789
 ## 1 · `weightMinors_unitary_neg` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3570158c70b2 noted=3570158c70b2 -->

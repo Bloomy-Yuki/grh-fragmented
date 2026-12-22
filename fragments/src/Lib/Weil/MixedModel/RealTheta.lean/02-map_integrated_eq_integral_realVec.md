@@ -50,7 +50,7 @@ content_hash: babb34b5a1e3
 ## 1 · `map_integrated_eq_integral_realVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=21383a53877f noted=21383a53877f -->

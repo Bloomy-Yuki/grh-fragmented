@@ -47,7 +47,7 @@
 | 35 | [`range_sourceFormOfValues`](35-range_sourceFormOfValues.md) | lemma | 776–804 | — | — | ⬜ | *not described yet* |
 | 36 | [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md) | lemma | 807–922 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MarkedPrimes.lean](../MarkedPrimes.lean/README.md) · [ElementaryDivisorTheorem.lean](../../ElementaryDivisors/ElementaryDivisorTheorem.lean/README.md)
+**Uses files:** [`src/New/UpperBound/Divisibility/MarkedPrimes.lean`](../MarkedPrimes.lean/README.md) · [`src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`](../../ElementaryDivisors/ElementaryDivisorTheorem.lean/README.md)
 
-**Used by files:** [MarkOperator.lean](../MarkOperator.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Divisibility/MarkOperator.lean`](../MarkOperator.lean/README.md)
 <!-- /frag:index -->

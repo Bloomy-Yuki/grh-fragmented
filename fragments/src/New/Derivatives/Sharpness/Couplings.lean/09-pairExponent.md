@@ -38,18 +38,18 @@ content_hash: 9482035b4dee
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`prod_factorial_pairExponent`](11-prod_factorial_pairExponent.md#frag-0d0158dc)
-- [`IsCouplingFamily.norm_coeff_pairExponent`](21-IsCouplingFamily.norm_coeff_pairExponent.md#frag-2de38d86)
 - [`mapDomain_fst_pairExponent`](10-mapDomain_fst_pairExponent.md#frag-61e1467c)
-- [`leastValLE_partnerDegree_of_isCouplingFamily`](27-leastValLE_partnerDegree_of_isCouplingFamily.md#frag-74475a75)
+- [`prod_factorial_pairExponent`](11-prod_factorial_pairExponent.md#frag-0d0158dc)
 - [`monomial_mul_prod_X_partner`](19-monomial_mul_prod_X_partner.md#frag-8317d855)
+- [`IsCouplingFamily.norm_coeff_pairExponent`](21-IsCouplingFamily.norm_coeff_pairExponent.md#frag-2de38d86)
+- [`leastValLE_partnerDegree_of_isCouplingFamily`](27-leastValLE_partnerDegree_of_isCouplingFamily.md#frag-74475a75)
 <!-- /frag:links -->
 
 <a id="frag-61cc1853"></a>
 ## 1 · `pairExponent` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bcf8300dfa29 noted=bcf8300dfa29 -->

@@ -54,7 +54,7 @@ content_hash: db942ebd1689
 ## 1 · `_root_.New.Floors.PlaceData.sum_lastEntryDensity_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f6be5a3065b3 noted=f6be5a3065b3 -->

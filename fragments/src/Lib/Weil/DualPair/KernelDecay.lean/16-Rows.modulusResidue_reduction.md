@@ -44,10 +44,10 @@ content_hash: 20aca3edf93b
 - [`apply_reduction_eq_of_algebraMap`](../Defs.lean/26-apply_reduction_eq_of_algebraMap.md#frag-3edfe0c0) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`liftFn_datum_point_inv_mul`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/06-liftFn_datum_point_inv_mul.md#frag-14f3ac74) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`Rows.isPrimitiveMatrix_of_liftFn_ne_zero`](17-Rows.isPrimitiveMatrix_of_liftFn_ne_zero.md#frag-60c53b50)
 - [`Rows.reductionGL_map_modulusResidue`](../../../General/Algebra/LevelModulus.lean/09-Rows.reductionGL_map_modulusResidue.md#frag-754b6287) · `src/Lib/General/Algebra/LevelModulus.lean`
+- [`Rows.isPrimitiveMatrix_of_liftFn_ne_zero`](17-Rows.isPrimitiveMatrix_of_liftFn_ne_zero.md#frag-60c53b50)
 - [`exists_areMatched_modDatum_eq`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/26-exists_areMatched_modDatum_eq.md#frag-8ebf2085) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`liftFn_datum_point_inv_mul`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/06-liftFn_datum_point_inv_mul.md#frag-14f3ac74) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`DividedLattice.reduceAt_conj_eq_one`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/18-DividedLattice.reduceAt_conj_eq_one.md#frag-e642b99f) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 20aca3edf93b
 ## 1 · `Rows.modulusResidue_reduction` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7062122f3d4f noted=7062122f3d4f -->

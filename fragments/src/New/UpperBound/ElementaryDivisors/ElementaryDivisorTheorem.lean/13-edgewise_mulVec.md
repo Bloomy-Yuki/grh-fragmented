@@ -47,7 +47,7 @@ content_hash: b20bbd85807e
 ## 1 · `edgewise_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d4f6fe8f6d57 noted=d4f6fe8f6d57 -->

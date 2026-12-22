@@ -43,21 +43,21 @@ content_hash: 4c6017342253
 - [`snd_mem_besselFin`](../Grading.lean/46-snd_mem_besselFin.md#frag-3018744a) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
-- [`sourceFn_classSection`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/14-sourceFn_classSection.md#frag-0924589c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`classSection`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/11-classSection-and-1-more.md#frag-18d76c0f) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`sourceFn_mul_of_mem_stdPrincipalLevel`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/19-sourceFn_mul_of_mem_stdPrincipalLevel.md#frag-3c741e6f) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`exists_integral_eq_mul_integral_besselReal`](07-exists_integral_eq_mul_integral_besselReal.md#frag-7fa6db5e)
 - [`isHaarMeasure_map_besselProdEquiv`](05-isHaarMeasure_map_besselProdEquiv.md#frag-89f86a02)
+- [`isMulRightInvariant_haar_besselReal_besselFin`](06-isMulRightInvariant_haar_besselReal_besselFin.md#frag-b82b9f26)
+- [`exists_integral_eq_mul_integral_besselReal`](07-exists_integral_eq_mul_integral_besselReal.md#frag-d5969687)
+- [`classSection`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/11-classSection-and-1-more.md#frag-18d76c0f) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`sourceFn_classSection`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/14-sourceFn_classSection.md#frag-0924589c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`sourceFn_mul_of_mem_stdPrincipalLevel`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/19-sourceFn_mul_of_mem_stdPrincipalLevel.md#frag-3c741e6f) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`exists_integral_besselMeasure_eq_sum`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/25-exists_integral_besselMeasure_eq_sum.md#frag-a8a0e44d) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`exists_integral_poincareSeries_eq_period`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-ab918dda) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`isMulRightInvariant_haar_besselReal_besselFin`](06-isMulRightInvariant_haar_besselReal_besselFin.md#frag-b82b9f26)
 <!-- /frag:links -->
 
 <a id="frag-5925ac1d"></a>
 ## 1 · `besselProdEquiv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9f61ed602e81 noted=9f61ed602e81 -->

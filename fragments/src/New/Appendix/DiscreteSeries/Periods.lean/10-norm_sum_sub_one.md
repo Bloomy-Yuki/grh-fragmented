@@ -50,7 +50,7 @@ content_hash: 45a12ef47620
 ## 1 · `norm_sum_sub_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f3539a1438c6 noted=f3539a1438c6 -->

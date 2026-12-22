@@ -50,7 +50,7 @@ content_hash: 7ec9886b150f
 ## 1 · `card_besselSystem_le_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0f6b01859e76 noted=0f6b01859e76 -->

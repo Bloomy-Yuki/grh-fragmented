@@ -49,12 +49,12 @@ content_hash: 05df4a356bda
 - [`one_le_pairDiscriminant`](../Gain.lean/29-one_le_pairDiscriminant.md#frag-540572a7) · `src/New/Spanning/RemainingTerms/Gain.lean`
 
 **Used by:**
+- [`sum_termSize_mul_inSameLinkClass_le`](15-sum_termSize_mul_inSameLinkClass_le.md#frag-7ba0d009)
 - [`secondMoment_remainingTerms_le`](23-secondMoment_remainingTerms_le.md#frag-100adf61)
 - [`linkSecondMoment_le_of_le_meetNorm`](24-linkSecondMoment_le_of_le_meetNorm.md#frag-257a9e08)
-- [`sum_termSize_mul_inSameLinkClass_le`](15-sum_termSize_mul_inSameLinkClass_le.md#frag-7ba0d009)
-- [`IsNearPairOverAgreeingBlock.ofReal_termSize_mul_le`](08-IsNearPairOverAgreeingBlock.ofReal_termSize_mul_le.md#frag-62f264a3)
-- [`IsNearPairOverAgreeingBlock.termSize_mul_le`](07-IsNearPairOverAgreeingBlock.termSize_mul_le.md#frag-d2462dd3)
 - [`IsNearPairOverAgreeingBlock.corank_le_and_pairDiscriminant_le`](04-IsNearPairOverAgreeingBlock.corank_le_and_pairDiscriminant_l.md#frag-d528f0f7)
+- [`IsNearPairOverAgreeingBlock.termSize_mul_le`](07-IsNearPairOverAgreeingBlock.termSize_mul_le.md#frag-d2462dd3)
+- [`IsNearPairOverAgreeingBlock.ofReal_termSize_mul_le`](08-IsNearPairOverAgreeingBlock.ofReal_termSize_mul_le.md#frag-62f264a3)
 <!-- /frag:links -->
 
 <a id="frag-76974f99"></a>

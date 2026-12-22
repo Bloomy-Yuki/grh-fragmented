@@ -25,7 +25,7 @@
 | 13 | [`IsModKernelScale`](13-IsModKernelScale.md) | structure | 344–378 | — | — | ⬜ | *not described yet* |
 | 14 | [`exists_ne_zero_isModKernelScale`](14-exists_ne_zero_isModKernelScale.md) | lemma | 381–398 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DeterminantProducts.lean](../../../OneLift/ComparisonOperator/DeterminantProducts.lean/README.md) · [ThetaLiftGauge.lean](../ThetaLiftGauge.lean/README.md)
+**Uses files:** [`src/New/OneLift/ComparisonOperator/DeterminantProducts.lean`](../../../OneLift/ComparisonOperator/DeterminantProducts.lean/README.md) · [`src/New/UpperBound/Kernels/ThetaLiftGauge.lean`](../ThetaLiftGauge.lean/README.md)
 
-**Used by files:** [FirstFactors.lean](../../../OneLift/ComparisonOperator/FirstFactors.lean/README.md) · [PeriodAtOne.lean](../../../OneLift/HeckeValues/PeriodAtOne.lean/README.md)
+**Used by files:** [`src/New/OneLift/ComparisonOperator/FirstFactors.lean`](../../../OneLift/ComparisonOperator/FirstFactors.lean/README.md) · [`src/New/OneLift/HeckeValues/PeriodAtOne.lean`](../../../OneLift/HeckeValues/PeriodAtOne.lean/README.md)
 <!-- /frag:index -->

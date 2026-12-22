@@ -49,7 +49,7 @@ content_hash: cc2053d8b18a
 ## 1 · `differentiable_expMinor_scaleCross` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bb479f131f55 noted=bb479f131f55 -->

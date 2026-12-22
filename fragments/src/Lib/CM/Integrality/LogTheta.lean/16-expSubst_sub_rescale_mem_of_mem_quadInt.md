@@ -49,8 +49,8 @@ content_hash: c1e595c446a7
 - [`expSubst_smul_negLogTheta_sub_rescale_eq`](13-expSubst_smul_negLogTheta_sub_rescale_eq.md#frag-3f840c9e)
 
 **Used by:**
-- [`mul_coeff_two_negLogTheta_mem_valRingCp`](20-mul_coeff_two_negLogTheta_mem_valRingCp.md#frag-4bac2fea)
 - [`expSubst_sub_rescale_mem`](19-expSubst_sub_rescale_mem.md#frag-889a8a86)
+- [`mul_coeff_two_negLogTheta_mem_valRingCp`](20-mul_coeff_two_negLogTheta_mem_valRingCp.md#frag-4bac2fea)
 <!-- /frag:links -->
 
 <a id="frag-e0e371e2"></a>

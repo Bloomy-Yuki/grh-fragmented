@@ -43,9 +43,9 @@ content_hash: 56a451b9d7e8
 - [`sigma_eq_zero_iff`](../Sigma/Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-eceea77b) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
-- [`CMLattice.area_eq_of_a₁_eq`](../../../New/Derivatives/Vacuum/Scale.lean/05-CMLattice.area_eq_of_a1_eq.md#frag-3d71ad14) · `src/New/Derivatives/Vacuum/Scale.lean`
-- [`exists_galConjugate_of_g₂_g₃`](13-exists_galConjugate_of_g2_g3.md#frag-90dd55cd)
 - [`CMLattice.scaledIdeal_map_mul_galConjugate_le`](../ChowlaSelberg.lean/14-CMLattice.scaledIdeal_map_mul_galConjugate_le.md#frag-dec3432d) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`exists_galConjugate_of_g₂_g₃`](13-exists_galConjugate_of_g2_g3.md#frag-90dd55cd)
+- [`CMLattice.area_eq_of_a₁_eq`](../../../New/Derivatives/Vacuum/Scale.lean/05-CMLattice.area_eq_of_a1_eq.md#frag-3d71ad14) · `src/New/Derivatives/Vacuum/Scale.lean`
 <!-- /frag:links -->
 
 <a id="frag-cbdd8d08"></a>

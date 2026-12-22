@@ -35,7 +35,7 @@
 | 23 | [`Space.exists_sum_finHeisenbergOp_apply_eq`](23-Space.exists_sum_finHeisenbergOp_apply_eq.md) | lemma | 490–515 | — | — | ⬜ | *not described yet* |
 | 24 | [`Space.norm_mul_vacElem_le_one_of_eq_sum`](24-Space.norm_mul_vacElem_le_one_of_eq_sum.md) | lemma | 518–538 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ThetaDictionary.lean](../ThetaDictionary.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Construction/ThetaDictionary.lean`](../ThetaDictionary.lean/README.md)
 
-**Used by files:** [TightFrames.lean](../../../../New/Derivatives/Vacuum/TightFrames.lean/README.md)
+**Used by files:** [`src/New/Derivatives/Vacuum/TightFrames.lean`](../../../../New/Derivatives/Vacuum/TightFrames.lean/README.md)
 <!-- /frag:index -->

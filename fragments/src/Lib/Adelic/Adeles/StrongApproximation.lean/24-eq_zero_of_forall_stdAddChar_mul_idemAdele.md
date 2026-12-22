@@ -49,7 +49,7 @@ content_hash: 831e9807a188
 ## 1 · `eq_zero_of_forall_stdAddChar_mul_idemAdele` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a45b5df1cd4 noted=3a45b5df1cd4 -->

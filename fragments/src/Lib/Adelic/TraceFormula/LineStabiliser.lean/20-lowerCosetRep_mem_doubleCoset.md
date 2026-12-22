@@ -53,7 +53,7 @@ content_hash: 99c48fd5ebea
 ## 1 · `lowerCosetRep_mem_doubleCoset` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=661fc0ffad42 noted=661fc0ffad42 -->

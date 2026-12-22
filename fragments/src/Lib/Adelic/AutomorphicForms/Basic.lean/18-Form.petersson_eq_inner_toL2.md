@@ -50,7 +50,7 @@ content_hash: 427d391102be
 ## 1 · `Form.petersson_eq_inner_toL2` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ea2812680272 noted=ea2812680272 -->

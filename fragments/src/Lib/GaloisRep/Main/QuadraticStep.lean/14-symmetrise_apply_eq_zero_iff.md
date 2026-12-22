@@ -56,7 +56,7 @@ content_hash: b019b8ad81e8
 ## 1 · `symmetrise_apply_eq_zero_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6ce663ee2880 noted=6ce663ee2880 -->

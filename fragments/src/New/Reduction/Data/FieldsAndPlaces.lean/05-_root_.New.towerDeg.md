@@ -41,37 +41,37 @@ $$T(s)=3^{\lfloor\log_3 s\rfloor+5}\cdot2^s=\frac{q_1}{q_0}.$$
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`placeMulEquiv_placeOfInt`](27-placeMulEquiv_placeOfInt.md#frag-032ec2d6)
-- [`le_mainAmount`](../../PrimeSums.lean/19-le_mainAmount.md#frag-09d6500e) · `src/New/Reduction/PrimeSums.lean`
-- [`New.Parameters.norm_omega_vac_le`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/14-New.Parameters.norm_omega_vac_le.md#frag-0c8ae358) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`f_even`](../Sizes.lean/08-f_even-and-1-more.md#frag-0dfa22c8) · `src/New/Reduction/Data/Sizes.lean`
-- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
-- [`twelve_dvd_q₁`](../../../Derivatives/Field/WeilData.lean/21-twelve_dvd_q1-and-1-more.md#frag-1a6beeb0) · `src/New/Derivatives/Field/WeilData.lean`
-- [`Parameters.exists_isSparse_of_ranks`](../Existence.lean/22-Parameters.exists_isSparse_of_ranks.md#frag-311d4df9) · `src/New/Reduction/Data/Existence.lean`
-- [`f_mem_Icc`](../Sizes.lean/07-f_mem_Icc.md#frag-37dfa7df) · `src/New/Reduction/Data/Sizes.lean`
-- [`q₁`](07-q1.md#frag-5634b076)
-- [`o₀`](../../../UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-57665719) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`cmSign_eq_of_mem_bPlaces`](../../../Congruences/LocalLoss/Basic.lean/11-cmSign_eq_of_mem_bPlaces.md#frag-a8f643f3) · `src/New/Congruences/LocalLoss/Basic.lean`
+- [`exists_abs_log_le_and_apply_deltaE_eq`](../../../Derivatives/Field/ChosenPlaces.lean/19-exists_abs_log_le_and_apply_deltaE_eq.md#frag-93c052d0) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`instance : HasPrimitiveRoot5040 (P.E s)`](../../../Derivatives/Field/PrimeDecomposition.lean/09-instance-HasPrimitiveRoot5040-P.E-s.md#frag-5f401b86) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`isCoprime_q₀_of_not_dvd`](../../../Derivatives/Field/PrimeDecomposition.lean/34-ne_two_of_not_dvd_q1-and-1-more.md#frag-62d6402d) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`Parameters.exists_prime_log_mem_Icc_mul_star_eq`](../Existence.lean/23-Parameters.exists_prime_log_mem_Icc_mul_star_eq.md#frag-6aeb993b) · `src/New/Reduction/Data/Existence.lean`
-- [`mem_aPlaces_iff_of_mul_mem_bPlaces`](../../PrimeSums.lean/06-mem_aPlaces_iff_of_mul_mem_bPlaces.md#frag-6b04241b) · `src/New/Reduction/PrimeSums.lean`
 - [`natCast_eq_neg_one_of_star_eq`](../../../Derivatives/Field/PrimeDecomposition.lean/52-natCast_eq_neg_one_of_star_eq.md#frag-6fe7f89f) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`expand_towerDeg_cyclotomic`, `numInfPlaces_E`](24-expand_towerDeg_cyclotomic-and-1-more.md#frag-71e33e07)
-- [`thirteen_le_of_chiK_ne_one`](12-thirteen_le_of_chiK_ne_one.md#frag-7447b1a3)
-- [`Parameters.exists_large_isSparse`](../Existence.lean/07-Parameters.exists_large_isSparse.md#frag-79d79c19) · `src/New/Reduction/Data/Existence.lean`
-- [`card_aPlaces`](../../PrimeSums.lean/05-card_aPlaces-and-1-more.md#frag-886b5771) · `src/New/Reduction/PrimeSums.lean`
-- [`norm_coeff_cyclotomic_le`](../../../Derivatives/Vacuum/ShortVectors.lean/31-norm_coeff_cyclotomic_le.md#frag-88e04d91) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`exists_abs_log_le_and_apply_deltaE_eq`](../../../Derivatives/Field/ChosenPlaces.lean/19-exists_abs_log_le_and_apply_deltaE_eq.md#frag-93c052d0) · `src/New/Derivatives/Field/ChosenPlaces.lean`
-- [`exists_norm_mul_lastPathPairing_le_one`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/07-exists_norm_mul_lastPathPairing_le_one.md#frag-9faecc94) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`cmSign_eq_of_mem_bPlaces`](../../../Congruences/LocalLoss/Basic.lean/11-cmSign_eq_of_mem_bPlaces.md#frag-a8f643f3) · `src/New/Congruences/LocalLoss/Basic.lean`
-- [`_root_.New.towerDeg_eq`](06-_root_.New.towerDeg_eq.md#frag-b528bc27)
+- [`twelve_dvd_q₁`](../../../Derivatives/Field/WeilData.lean/21-twelve_dvd_q1-and-1-more.md#frag-1a6beeb0) · `src/New/Derivatives/Field/WeilData.lean`
 - [`ne_d_of_placeClass_eq`](../../../Derivatives/Sharpness/NearPairs.lean/02-ne_d_of_placeClass_eq.md#frag-b7444f9d) · `src/New/Derivatives/Sharpness/NearPairs.lean`
-- [`card_placeClass_eq_one_eq_towerDeg`](25-card_placeClass_eq_one_eq_towerDeg.md#frag-c1ba9014)
+- [`norm_coeff_cyclotomic_le`](../../../Derivatives/Vacuum/ShortVectors.lean/31-norm_coeff_cyclotomic_le.md#frag-88e04d91) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`exists_norm_mul_lastPathPairing_le_one`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/07-exists_norm_mul_lastPathPairing_le_one.md#frag-9faecc94) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`aPlaces`](../AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b) · `src/New/Reduction/Data/AdmissibleData.lean`
-- [`instance : HasLogBound D u (towerDeg D.towerExp) (11 * D.lo…`](../Magnitudes.lean/25-instance-HasLogBound-D-u-towerDeg-D.towerExp-11-D.lo.md#frag-db0359b2) · `src/New/Reduction/Data/Magnitudes.lean`
-- [`sqrt_weylNormSq_jetMap_le`](../../../UpperBound/Size/ArchimedeanSize.lean/09-sqrt_weylNormSq_jetMap_le.md#frag-dce0a014) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`Parameters.exists_large_isSparse`](../Existence.lean/07-Parameters.exists_large_isSparse.md#frag-79d79c19) · `src/New/Reduction/Data/Existence.lean`
+- [`Parameters.exists_isSparse_of_ranks`](../Existence.lean/22-Parameters.exists_isSparse_of_ranks.md#frag-311d4df9) · `src/New/Reduction/Data/Existence.lean`
+- [`Parameters.exists_prime_log_mem_Icc_mul_star_eq`](../Existence.lean/23-Parameters.exists_prime_log_mem_Icc_mul_star_eq.md#frag-6aeb993b) · `src/New/Reduction/Data/Existence.lean`
 - [`Parameters.IsAdmissibleData`](../Existence.lean/25-Parameters.IsAdmissibleData.md#frag-f85b0181) · `src/New/Reduction/Data/Existence.lean`
+- [`_root_.New.towerDeg_eq`](06-_root_.New.towerDeg_eq.md#frag-b528bc27)
+- [`q₁`](07-q1.md#frag-5634b076)
+- [`thirteen_le_of_chiK_ne_one`](12-thirteen_le_of_chiK_ne_one.md#frag-7447b1a3)
+- [`expand_towerDeg_cyclotomic`, `numInfPlaces_E`](24-expand_towerDeg_cyclotomic-and-1-more.md#frag-71e33e07)
+- [`card_placeClass_eq_one_eq_towerDeg`](25-card_placeClass_eq_one_eq_towerDeg.md#frag-c1ba9014)
+- [`placeMulEquiv_placeOfInt`](27-placeMulEquiv_placeOfInt.md#frag-032ec2d6)
+- [`instance : HasLogBound D u (towerDeg D.towerExp) (11 * D.lo…`](../Magnitudes.lean/25-instance-HasLogBound-D-u-towerDeg-D.towerExp-11-D.lo.md#frag-db0359b2) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`f_mem_Icc`](../Sizes.lean/07-f_mem_Icc.md#frag-37dfa7df) · `src/New/Reduction/Data/Sizes.lean`
+- [`f_even`](../Sizes.lean/08-f_even-and-1-more.md#frag-0dfa22c8) · `src/New/Reduction/Data/Sizes.lean`
+- [`card_aPlaces`](../../PrimeSums.lean/05-card_aPlaces-and-1-more.md#frag-886b5771) · `src/New/Reduction/PrimeSums.lean`
+- [`mem_aPlaces_iff_of_mul_mem_bPlaces`](../../PrimeSums.lean/06-mem_aPlaces_iff_of_mul_mem_bPlaces.md#frag-6b04241b) · `src/New/Reduction/PrimeSums.lean`
+- [`le_mainAmount`](../../PrimeSums.lean/19-le_mainAmount.md#frag-09d6500e) · `src/New/Reduction/PrimeSums.lean`
 - [`min_longRow_add_lowColumns_add_min_lowBoxes_le`](../../../UpperBound/Divisibility/JetExponent.lean/18-min_longRow_add_lowColumns_add_min_lowBoxes_le.md#frag-fae34a15) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`New.Parameters.norm_omega_vac_le`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/14-New.Parameters.norm_omega_vac_le.md#frag-0c8ae358) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`sqrt_weylNormSq_jetMap_le`](../../../UpperBound/Size/ArchimedeanSize.lean/09-sqrt_weylNormSq_jetMap_le.md#frag-dce0a014) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`o₀`](../../../UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-57665719) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-7849c389"></a>

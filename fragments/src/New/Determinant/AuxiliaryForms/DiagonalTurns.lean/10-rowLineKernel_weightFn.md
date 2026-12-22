@@ -58,7 +58,7 @@ content_hash: ec52c750a5b3
 ## 1 · `rowLineKernel_weightFn` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1a3f18c5f0a3 noted=1a3f18c5f0a3 -->

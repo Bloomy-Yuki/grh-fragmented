@@ -50,8 +50,8 @@ content_hash: d49831c9f6b7
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
 **Used by:**
-- [`doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain`](../../Divisibility/ValuationAtLevel.lean/15-doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain.md#frag-4f5f822f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`norm_detCharAt_diagN_le`](../../Divisibility/ValuationAtLevel.lean/02-norm_detCharAt_diagN_le.md#frag-60063303) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain`](../../Divisibility/ValuationAtLevel.lean/15-doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain.md#frag-4f5f822f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-77ebb977"></a>

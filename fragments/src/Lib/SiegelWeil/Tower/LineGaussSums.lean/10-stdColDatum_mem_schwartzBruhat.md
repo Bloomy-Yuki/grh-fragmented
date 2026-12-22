@@ -47,15 +47,15 @@ content_hash: d25ca9c808c8
 - [`isPrimitiveMatrix_of_stdColDatum_ne_zero`](08-isPrimitiveMatrix_of_stdColDatum_ne_zero.md#frag-b5e422a5)
 
 **Used by:**
-- [`thetaLarge_eq_smul_of_areMatched`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/10-thetaLarge_eq_smul_of_areMatched.md#frag-02e8eff6) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`stdRowDatum_mem`](11-stdRowDatum_mem.md#frag-fbd51339)
 - [`namedVector_det_fromCols_eq_boxProd`](../../../../New/Determinant/Exchange/LargeTriple.lean/17-namedVector_det_fromCols_eq_boxProd.md#frag-19ad6228) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`thetaTerm_stdColDatum_eq`](../../../../New/Determinant/Exchange/LargeTriple.lean/24-thetaTerm_stdColDatum_eq.md#frag-ac2e0829) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`hasIntegrableTerms_and_centreCoeff_thetaSmall_eq_zero`](../../../../New/Determinant/Exchange/LargeTriple.lean/34-hasIntegrableTerms_and_centreCoeff_thetaSmall_eq_zero.md#frag-a4833dd8) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`exists_thetaLarge_eq_smul_of_isPeriodIdentity`](../../../../New/Determinant/Exchange/LargeTriple.lean/36-exists_thetaLarge_eq_smul_of_isPeriodIdentity.md#frag-85b938e8) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`stdColDatum_mul_transpose_mem_schwartzBruhat`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/11-stdColDatum_mul_transpose_mem_schwartzBruhat.md#frag-5223d7f7) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`theta_zeroTerm_stdColDatum_eq_zero`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/13-theta_zeroTerm_stdColDatum_eq_zero.md#frag-68e6eea6) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`thetaLarge_eq_smul_of_areMatched`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/10-thetaLarge_eq_smul_of_areMatched.md#frag-02e8eff6) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exists_quotMeasure_mul_eq_mul_integral_pairTheta`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/19-exists_quotMeasure_mul_eq_mul_integral_pairTheta.md#frag-712face3) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_thetaLarge_eq_smul_of_isPeriodIdentity`](../../../../New/Determinant/Exchange/LargeTriple.lean/36-exists_thetaLarge_eq_smul_of_isPeriodIdentity.md#frag-85b938e8) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`hasIntegrableTerms_and_centreCoeff_thetaSmall_eq_zero`](../../../../New/Determinant/Exchange/LargeTriple.lean/34-hasIntegrableTerms_and_centreCoeff_thetaSmall_eq_zero.md#frag-a4833dd8) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`thetaTerm_stdColDatum_eq`](../../../../New/Determinant/Exchange/LargeTriple.lean/24-thetaTerm_stdColDatum_eq.md#frag-ac2e0829) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`stdRowDatum_mem`](11-stdRowDatum_mem.md#frag-fbd51339)
 <!-- /frag:links -->
 
 <a id="frag-f16eb05b"></a>

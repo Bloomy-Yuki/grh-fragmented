@@ -38,16 +38,16 @@ content_hash: 629bad4fbe6a
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`PeriodPair.exists_weierstrassP_eq_of_cubic`](../../../CM/Sigma/Basic.lean/33-PeriodPair.exists_weierstrassP_eq_of_cubic.md#frag-a1c83074) · `src/Lib/CM/Sigma/Basic.lean`
 - [`IsAppellHumbert.isFullRankLattice_dualLattice`](37-IsAppellHumbert.isFullRankLattice_dualLattice.md#frag-58794540)
 - [`IsPosRiemann.isDualFamily`](38-IsPosRiemann.isDualFamily.md#frag-8ef14380)
-- [`PeriodPair.exists_weierstrassP_eq_of_cubic`](../../../CM/Sigma/Basic.lean/33-PeriodPair.exists_weierstrassP_eq_of_cubic.md#frag-a1c83074) · `src/Lib/CM/Sigma/Basic.lean`
 <!-- /frag:links -->
 
 <a id="frag-62fc4d14"></a>
 ## 1 · `IsPosRiemann.nondegenerate` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=27a0792c097f noted=27a0792c097f -->

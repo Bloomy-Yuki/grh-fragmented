@@ -50,7 +50,7 @@ content_hash: 9b63a08956a5
 ## 1 · `mem_lattice_iff_formFin` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0507e8e47381 noted=0507e8e47381 -->

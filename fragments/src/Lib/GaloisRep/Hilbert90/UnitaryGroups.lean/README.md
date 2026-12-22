@@ -27,7 +27,7 @@
 | 15 | [`exists_dvd_dvd_mul_adeleMap_eq`](15-exists_dvd_dvd_mul_adeleMap_eq.md) | lemma | 462–493 | — | — | ⬜ | *not described yet* |
 | 16 | [`hilbert90_finite_idele`](16-hilbert90_finite_idele.md) | lemma | 496–536 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TameActions.lean](../TameActions.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/Hilbert90/TameActions.lean`](../TameActions.lean/README.md)
 
-**Used by files:** [WittTheorem.lean](../../../Adelic/Witt/WittTheorem.lean/README.md) · [Basic.lean](../../../ClassField/HeckeCharacter/Basic.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Witt/WittTheorem.lean`](../../../Adelic/Witt/WittTheorem.lean/README.md) · [`src/Lib/ClassField/HeckeCharacter/Basic.lean`](../../../ClassField/HeckeCharacter/Basic.lean/README.md)
 <!-- /frag:index -->

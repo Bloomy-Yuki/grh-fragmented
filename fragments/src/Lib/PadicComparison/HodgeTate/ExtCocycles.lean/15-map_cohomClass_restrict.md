@@ -50,7 +50,7 @@ content_hash: bd6cca9fb960
 ## 1 · `map_cohomClass_restrict` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dbe5da2c7728 noted=dbe5da2c7728 -->

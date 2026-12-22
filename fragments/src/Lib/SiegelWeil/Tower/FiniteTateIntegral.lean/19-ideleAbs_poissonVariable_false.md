@@ -51,7 +51,7 @@ content_hash: 6eb859e7547c
 ## 1 · `ideleAbs_poissonVariable_false` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6886c00297c5 noted=6886c00297c5 -->

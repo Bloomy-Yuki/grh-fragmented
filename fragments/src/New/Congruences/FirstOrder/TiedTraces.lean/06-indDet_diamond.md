@@ -48,7 +48,7 @@ content_hash: 25e31b8c39fd
 ## 1 · `indDet_diamond` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eb714472d0be noted=eb714472d0be -->

@@ -40,20 +40,20 @@ content_hash: a68b91d67046
 - [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`Space.compactSpace_adelicPoints_quotient`](17-Space.compactSpace_adelicPoints_quotient.md#frag-1eb1df94)
-- [`Space.exists_norm_sub_subspaceMean_le`](28-Space.exists_norm_sub_subspaceMean_le.md#frag-2b834020)
+- [`Space.ratVectors_le_comap_adelicCombination`](16-Space.ratVectors_le_comap_adelicCombination.md#frag-e59e175c)
+- [`Space.compactSpace_adelicPoints_quotient`](17-Space.compactSpace_adelicPoints_quotient.md#frag-26f90124)
 - [`Space.subspaceMean`](18-Space.subspaceMean.md#frag-2e6bab7b)
 - [`Space.subspaceMean_span_range`](19-Space.subspaceMean_span_range.md#frag-9bd86d56)
-- [`Space.exists_eq_subspaceMean`](22-Space.exists_eq_subspaceMean.md#frag-a168ae68)
-- [`Space.ratVectors_le_comap_adelicCombination`](16-Space.ratVectors_le_comap_adelicCombination.md#frag-e59e175c)
 - [`Space.isContPeriodic_ratPoints`](21-Space.isContPeriodic_ratPoints.md#frag-eb2b8219)
+- [`Space.exists_eq_subspaceMean`](22-Space.exists_eq_subspaceMean.md#frag-a168ae68)
+- [`Space.exists_norm_sub_subspaceMean_le`](28-Space.exists_norm_sub_subspaceMean_le.md#frag-2b834020)
 <!-- /frag:links -->
 
 <a id="frag-52e72eb6"></a>
 ## 1 · `Space.ratPoints` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5722f478ad0d noted=5722f478ad0d -->

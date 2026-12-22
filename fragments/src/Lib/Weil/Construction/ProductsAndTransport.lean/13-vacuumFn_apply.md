@@ -46,8 +46,8 @@ content_hash: 1d2a0e6f9aef
 
 **Used by:**
 - [`map`](15-map.md#frag-0ebb22f8)
+- [`norm_map`, `map_vacElem`](17-norm_map-and-1-more.md#frag-d551513b)
 - [`map_omega`](18-map_omega.md#frag-9070c3be)
-- [`map_vacElem`, `norm_map`](17-norm_map-and-1-more.md#frag-ad50280c)
 <!-- /frag:links -->
 
 <a id="frag-87c8ff6c"></a>

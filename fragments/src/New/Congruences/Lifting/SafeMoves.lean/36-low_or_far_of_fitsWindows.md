@@ -40,16 +40,16 @@ content_hash: 83f929f0929a
 - [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4) · `src/New/Congruences/Lifting/SidePoints.lean`
 
 **Used by:**
-- [`relLength_constantAt_range_deepConstants_le`](../FewLowJumps.lean/16-relLength_constantAt_range_deepConstants_le.md#frag-006c16f2) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`relLength_deepConstants_negativeWindowDepth_le`](../FewLowJumps.lean/21-relLength_deepConstants_negativeWindowDepth_le.md#frag-254e5222) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`pointsOver_raisedOrdersAtZero_nonempty_of_fitsWindows`](../FewLowJumps.lean/13-pointsOver_raisedOrdersAtZero_nonempty_of_fitsWindows.md#frag-488f2f29) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`SidePairing.isScaledCupCoboundary_of_killsCokernel`](../DeepPoints.lean/13-SidePairing.isScaledCupCoboundary_of_killsCokernel.md#frag-4b764654) · `src/New/Congruences/Lifting/DeepPoints.lean`
-- [`pointsOver_nonempty_of_fitsWindows`](../DeepPoints.lean/09-pointsOver_nonempty_of_fitsWindows.md#frag-7991ed37) · `src/New/Congruences/Lifting/DeepPoints.lean`
-- [`pointsOver_longGapDepth_nonempty`](../CutExponentBounds.lean/18-pointsOver_longGapDepth_nonempty.md#frag-8d7d5948) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
-- [`isSafeMoveFst_of_negativeWindowDepth`](../FewLowJumps.lean/26-isSafeMoveFst_of_negativeWindowDepth.md#frag-9fa71649) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`sum_cost_one_Ico_negativeWindowDepth_le`](../FewLowJumps.lean/20-sum_cost_one_Ico_negativeWindowDepth_le.md#frag-afb1618b) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`mem_pointsOver_plainDepth_of_cutOrders`](../CutExponentBounds.lean/17-mem_pointsOver_plainDepth_of_cutOrders.md#frag-b13b5ba6) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
+- [`pointsOver_longGapDepth_nonempty`](../CutExponentBounds.lean/18-pointsOver_longGapDepth_nonempty.md#frag-8d7d5948) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
 - [`exists_mem_pointsOver_ruleBound_le_of_isLongGap`](../CutExponentBounds.lean/20-exists_mem_pointsOver_ruleBound_le_of_isLongGap.md#frag-c5b2ca40) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
+- [`pointsOver_nonempty_of_fitsWindows`](../DeepPoints.lean/09-pointsOver_nonempty_of_fitsWindows.md#frag-7991ed37) · `src/New/Congruences/Lifting/DeepPoints.lean`
+- [`SidePairing.isScaledCupCoboundary_of_killsCokernel`](../DeepPoints.lean/13-SidePairing.isScaledCupCoboundary_of_killsCokernel.md#frag-4b764654) · `src/New/Congruences/Lifting/DeepPoints.lean`
+- [`pointsOver_raisedOrdersAtZero_nonempty_of_fitsWindows`](../FewLowJumps.lean/13-pointsOver_raisedOrdersAtZero_nonempty_of_fitsWindows.md#frag-488f2f29) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`relLength_constantAt_range_deepConstants_le`](../FewLowJumps.lean/16-relLength_constantAt_range_deepConstants_le.md#frag-006c16f2) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`sum_cost_one_Ico_negativeWindowDepth_le`](../FewLowJumps.lean/20-sum_cost_one_Ico_negativeWindowDepth_le.md#frag-afb1618b) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`relLength_deepConstants_negativeWindowDepth_le`](../FewLowJumps.lean/21-relLength_deepConstants_negativeWindowDepth_le.md#frag-254e5222) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`isSafeMoveFst_of_negativeWindowDepth`](../FewLowJumps.lean/26-isSafeMoveFst_of_negativeWindowDepth.md#frag-9fa71649) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`exists_relLength_le_and_isScaledCupCoboundary`](../FewLowJumps.lean/28-exists_relLength_le_and_isScaledCupCoboundary.md#frag-d0c4b184) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 <!-- /frag:links -->
 
@@ -57,7 +57,7 @@ content_hash: 83f929f0929a
 ## 1 · `low_or_far_of_fitsWindows` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=44143d7a5c27 noted=44143d7a5c27 -->

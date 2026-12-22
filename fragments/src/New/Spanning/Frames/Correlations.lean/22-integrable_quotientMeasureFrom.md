@@ -49,7 +49,7 @@ content_hash: 4e8f9c98a902
 ## 1 · `integrable_quotientMeasureFrom` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=06e1bec34599 noted=06e1bec34599 -->

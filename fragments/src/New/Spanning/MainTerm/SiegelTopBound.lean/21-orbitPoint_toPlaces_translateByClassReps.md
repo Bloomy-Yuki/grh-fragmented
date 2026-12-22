@@ -59,7 +59,7 @@ content_hash: 76b663766d78
 ## 1 · `orbitPoint_toPlaces_translateByClassReps` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0bae9a004e70 noted=0bae9a004e70 -->

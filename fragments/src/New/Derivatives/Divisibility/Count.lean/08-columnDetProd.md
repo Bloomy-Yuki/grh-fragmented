@@ -40,10 +40,10 @@ content_hash: e96ba1326792
 - [`DirectionVar`](04-minorProd-and-1-more.md#frag-aa6f8c01)
 
 **Used by:**
-- [`norm_jet_columnDetProd_subst`](19-norm_jet_columnDetProd_subst.md#frag-24c82aa1)
+- [`map_columnDetProd`](09-map_columnDetProd.md#frag-87f2ff6e)
 - [`isHomogeneous_columnDetProd`](11-isHomogeneous_columnDetProd.md#frag-2f8f9d32)
 - [`jet_columnDetProd_subst`](12-jet_columnDetProd_subst.md#frag-6ed099fd)
-- [`map_columnDetProd`](09-map_columnDetProd.md#frag-87f2ff6e)
+- [`norm_jet_columnDetProd_subst`](19-norm_jet_columnDetProd_subst.md#frag-24c82aa1)
 - [`norm_jet_minorProd_le_of_isChargeExponent`](31-norm_jet_minorProd_le_of_isChargeExponent.md#frag-a6bc1a94)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: e96ba1326792
 ## 1 · `columnDetProd` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9d0b71f9c21c noted=9d0b71f9c21c -->

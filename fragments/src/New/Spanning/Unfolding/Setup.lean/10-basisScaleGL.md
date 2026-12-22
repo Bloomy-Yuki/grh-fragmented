@@ -42,18 +42,18 @@ content_hash: 1721aec0e7fd
 - [`basisScale_ne_zero`](09-basisScale_besselFrame-and-5-more.md#frag-1658b939)
 
 **Used by:**
-- [`adelicToInf_apply`](21-adelicToInf_apply-and-2-more.md#frag-240a1b91)
-- [`adelicToInf`](12-latticeBasis-and-9-more.md#frag-2c007fbb)
 - [`realHomeomorph`](../PoincareSeries.lean/08-realHomeomorph.md#frag-a5fa7383) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`conjTranspose_basisScaleGL_mul_splitGram_mul`](11-conjTranspose_basisScaleGL_mul_splitGram_mul.md#frag-ab2f9034)
 - [`realHomeomorph_mul`](../PoincareSeries.lean/09-realHomeomorph_mul.md#frag-b248220d) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`conjTranspose_basisScaleGL_mul_splitGram_mul`](11-conjTranspose_basisScaleGL_mul_splitGram_mul.md#frag-ab2f9034)
+- [`adelicToInf`](12-latticeBasis-and-9-more.md#frag-2c007fbb)
+- [`adelicToInf_apply`](21-adelicToInf_apply-and-2-more.md#frag-240a1b91)
 <!-- /frag:links -->
 
 <a id="frag-2742210b"></a>
 ## 1 · `basisScaleGL` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1585c877be98 noted=1585c877be98 -->

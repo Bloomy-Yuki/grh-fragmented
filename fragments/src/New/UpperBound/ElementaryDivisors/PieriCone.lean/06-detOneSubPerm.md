@@ -38,8 +38,8 @@ content_hash: f73b8502c51b
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`volume_real_inter_degreeSlab_eq_signed_sum`](14-volume_real_inter_degreeSlab_eq_signed_sum.md#frag-21a67899)
 - [`exists_det_permStep_eq`](09-exists_det_permStep_eq.md#frag-531db6a7)
+- [`volume_real_inter_degreeSlab_eq_signed_sum`](14-volume_real_inter_degreeSlab_eq_signed_sum.md#frag-d55cb8ae)
 - [`prod_mul_volume_real_inter_degreeSlab`](17-prod_mul_volume_real_inter_degreeSlab.md#frag-6aa79372)
 <!-- /frag:links -->
 
@@ -47,7 +47,7 @@ content_hash: f73b8502c51b
 ## 1 · `detOneSubPerm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=926a410a7a6d noted=926a410a7a6d -->

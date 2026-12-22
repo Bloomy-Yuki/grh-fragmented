@@ -17,7 +17,7 @@
 | 5 | [`New.Space.stdClasses_eq_of_gram_eq`](05-New.Space.stdClasses_eq_of_gram_eq.md) | lemma | 107–126 | — | — | ⬜ | *not described yet* |
 | 6 | [`New.Space.card_stdClasses_le`](06-New.Space.card_stdClasses_le.md) | lemma | 129–201 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Box.lean](../../../Spanning/RemainingTerms/Box.lean/README.md) · [ShortColumns.lean](../ShortColumns.lean/README.md)
+**Uses files:** [`src/New/Spanning/RemainingTerms/Box.lean`](../../../Spanning/RemainingTerms/Box.lean/README.md) · [`src/New/UpperBound/Size/ShortColumns.lean`](../ShortColumns.lean/README.md)
 
-**Used by files:** [Estimates.lean](../Estimates.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Size/Estimates.lean`](../Estimates.lean/README.md)
 <!-- /frag:index -->

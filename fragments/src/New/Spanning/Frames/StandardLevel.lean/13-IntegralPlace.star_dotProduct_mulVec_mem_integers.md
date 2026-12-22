@@ -42,15 +42,15 @@ content_hash: 2701fad23cb3
 - [`IsIntMatrix.mulVec`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-5ef09b4f) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`IntegralPlace.topEichler_mem_unitaryLevel_one`](16-IntegralPlace.topEichler_mem_unitaryLevel_one.md#frag-39bd0604)
 - [`IntegralPlace.flatChart_mem_intVectors`](15-IntegralPlace.flatChart_mem_intVectors.md#frag-55b0c793)
+- [`IntegralPlace.topEichler_mem_unitaryLevel_one`](16-IntegralPlace.topEichler_mem_unitaryLevel_one.md#frag-39bd0604)
 <!-- /frag:links -->
 
 <a id="frag-92f1add6"></a>
 ## 1 · `IntegralPlace.star_dotProduct_mulVec_mem_integers` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b7a5941e47ff noted=b7a5941e47ff -->

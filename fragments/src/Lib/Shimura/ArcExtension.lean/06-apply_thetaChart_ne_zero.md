@@ -49,7 +49,7 @@ content_hash: 29445d755ef5
 ## 1 · `apply_thetaChart_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a6c774c63ea2 noted=a6c774c63ea2 -->

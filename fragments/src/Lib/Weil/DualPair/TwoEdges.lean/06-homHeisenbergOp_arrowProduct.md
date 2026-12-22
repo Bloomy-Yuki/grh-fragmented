@@ -51,17 +51,17 @@ content_hash: 3da8781d35f4
 - [`vecToMatrix_matrixToVec`, `matrixToVec_smul`](../WeilAction.lean/02-vecToMatrix_matrixToVec-and-4-more.md#frag-e19b20e9) · `src/Lib/Weil/DualPair/WeilAction.lean`
 
 **Used by:**
-- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`finEval_arrowProduct_equivariant`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/51-finEval_arrowProduct_equivariant.md#frag-ecccfaf8) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/05-DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm.md#frag-832ba33f) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`DoubleLiftData.zeroTerm_stackedStringMap_planes`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/12-DoubleLiftData.zeroTerm_stackedStringMap_planes.md#frag-93dcb5d8) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`finEval_arrowProduct_equivariant`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/51-finEval_arrowProduct_equivariant.md#frag-ecccfaf8) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-636a1184"></a>
 ## 1 · `homHeisenbergOp_arrowProduct` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d5a23ddbea11 noted=d5a23ddbea11 -->

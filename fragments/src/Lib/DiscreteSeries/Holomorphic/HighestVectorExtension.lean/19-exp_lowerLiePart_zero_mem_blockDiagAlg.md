@@ -51,7 +51,7 @@ content_hash: cf472b6e7a58
 ## 1 · `exp_lowerLiePart_zero_mem_blockDiagAlg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=480c457ca105 noted=480c457ca105 -->

@@ -53,7 +53,7 @@ content_hash: 9717bd1e0c75
 ## 1 · `SphericalCompat.exists_attached` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ace8104f074a noted=ace8104f074a -->

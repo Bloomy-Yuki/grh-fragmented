@@ -43,9 +43,9 @@ content_hash: 71d4dc0c7360
 - [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d) · `src/Lib/Base.lean`
 
 **Used by:**
+- [`Lagrangian.exists_completeSplitting`](08-Lagrangian.exists_completeSplitting.md#frag-f3ea1357)
 - [`mem_comap_iff_forall_dot_eq_zero`](17-mem_comap_iff_forall_dot_eq_zero.md#frag-1241c7b9)
 - [`lagrangian_isometrySplitting_comp_eq`](../WeilRange.lean/07-lagrangian_isometrySplitting_comp_eq.md#frag-d2f433c8) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`Lagrangian.exists_completeSplitting`](08-Lagrangian.exists_completeSplitting.md#frag-f3ea1357)
 <!-- /frag:links -->
 
 <a id="frag-20120f5d"></a>

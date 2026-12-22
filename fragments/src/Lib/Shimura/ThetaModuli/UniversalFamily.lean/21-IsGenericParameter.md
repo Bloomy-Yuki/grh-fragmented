@@ -43,15 +43,15 @@ content_hash: 60507956021b
 - [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d)
 
 **Used by:**
-- [`exists_smooth_near_arc`](23-exists_smooth_near_arc.md#frag-0c2b5c0c)
 - [`exists_finite_isDenseFamily`](22-exists_finite_isDenseFamily.md#frag-2c4acfcc)
+- [`exists_smooth_near_arc`](23-exists_smooth_near_arc.md#frag-0c2b5c0c)
 <!-- /frag:links -->
 
 <a id="frag-5854b76d"></a>
 ## 1 · `IsGenericParameter` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7bd1e97068e1 noted=7bd1e97068e1 -->

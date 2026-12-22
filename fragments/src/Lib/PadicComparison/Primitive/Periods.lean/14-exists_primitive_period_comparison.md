@@ -67,7 +67,7 @@ content_hash: b34e6fa7e1fd
 ## 1 · `exists_primitive_period_comparison` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6c2f28c7b3be noted=6c2f28c7b3be -->

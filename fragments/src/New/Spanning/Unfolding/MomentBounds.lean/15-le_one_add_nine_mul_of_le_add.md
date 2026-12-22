@@ -46,7 +46,7 @@ content_hash: 7eec923f5fad
 ## 1 · `le_one_add_nine_mul_of_le_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1e1c2c448010 noted=1e1c2c448010 -->

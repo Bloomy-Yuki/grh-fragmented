@@ -42,17 +42,17 @@ content_hash: 030006277fb9
 - [`isChosen_star_iff`](26-isChosen_star_iff-and-1-more.md#frag-0d8924e0)
 
 **Used by:**
-- [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849) · `src/New/UpperBound/Objects/Rows.lean`
-- [`filling`](../../../Spanning/Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`New.Rows.span_piM`](../../../OneLift/ComparisonOperator/ExchangeData.lean/02-New.Rows.span_piM.md#frag-89391b2a) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`filling`](../../../Spanning/Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`trace_mul_tupleIdem_eq`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/07-trace_mul_tupleIdem_eq.md#frag-d7f7af86) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-1e00254d"></a>
 ## 1 · `isConjApart_chosenPlace` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=47504ad3fd24 noted=47504ad3fd24 -->

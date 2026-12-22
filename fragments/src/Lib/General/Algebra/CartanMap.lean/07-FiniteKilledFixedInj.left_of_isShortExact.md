@@ -42,11 +42,11 @@ content_hash: 18dd75e21fec
 - [`FiniteKilledFixedInj`](06-FiniteKilledFixedInj.md#frag-90fb177f)
 
 **Used by:**
-- [`devissage_induction`](11-devissage_induction.md#frag-1b3b8711)
 - [`New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_hasFewCocycles`](../../../ClassField/GreenbergWiles/CocycleCounts.lean/19-New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_h.md#frag-29f29556) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`apply_eq_of_equiv`](28-apply_eq_of_equiv.md#frag-5e51f518)
 - [`card_mul_card_le_of_le_pairingAnnihilator`](../../../ClassField/LocalDuality/DualityInequality.lean/06-card_mul_card_le_of_le_pairingAnnihilator.md#frag-ad1bed37) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`devissage_induction`](11-devissage_induction.md#frag-1b3b8711)
 - [`IsMultiplicative`](27-IsMultiplicative.md#frag-b4aebe53)
+- [`apply_eq_of_equiv`](28-apply_eq_of_equiv.md#frag-5e51f518)
 <!-- /frag:links -->
 
 <a id="frag-450434be"></a>

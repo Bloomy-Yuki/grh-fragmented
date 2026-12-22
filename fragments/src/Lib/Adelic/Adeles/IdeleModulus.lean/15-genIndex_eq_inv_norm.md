@@ -44,9 +44,9 @@ content_hash: 12fd084e2681
 - [`card_ResField`](../Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul`](../../../LocalGL/Iwahori/HeckeDegrees.lean/08-heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul.md#frag-8e7f7fb7) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`genIndex_eq_inv_prod_norm`](../SemilocalProducts.lean/16-genIndex_eq_inv_prod_norm.md#frag-c582e38c) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`volume_setOf_le_sqrt_inv_norm_sub_one_le`](../SemilocalProducts.lean/14-volume_setOf_le_sqrt_inv_norm_sub_one_le.md#frag-fa749b61) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
+- [`genIndex_eq_inv_prod_norm`](../SemilocalProducts.lean/16-genIndex_eq_inv_prod_norm.md#frag-c582e38c) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
+- [`heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul`](../../../LocalGL/Iwahori/HeckeDegrees.lean/08-heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul.md#frag-8e7f7fb7) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 <!-- /frag:links -->
 
 <a id="frag-7444d2d4"></a>

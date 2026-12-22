@@ -35,16 +35,17 @@ content_hash: a9ce2d0fc1a6
 <!-- frag:links -->
 **Source:** [`src/New/Spanning/SecondMoment/PositiveType.lean` L2–37](../../../../../../src/New/Spanning/SecondMoment/PositiveType.lean#L2-L37) · **File overview:** [PositiveType.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Unitary/Defs.lean`](../../../../Lib/Adelic/Unitary/Defs.lean/README.md)
+- [`src/Lib/General/Analysis/FiniteFourier.lean`](../../../../Lib/General/Analysis/FiniteFourier.lean/README.md)
+- [`src/Lib/General/LinearAlgebra/IntegralLattices.lean`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-b90294ac"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d34937a5a159 noted=d34937a5a159 -->
@@ -57,10 +58,7 @@ import Lib.General.LinearAlgebra.IntegralLattices
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-c4646053"></a>

@@ -48,11 +48,11 @@ content_hash: 9105c81e6720
 - [`algFormCoeff_algFormRep`](04-algFormCoeff_algFormRep.md#frag-38f52683)
 
 **Used by:**
-- [`algFormRep_lowerChain`](../../../../New/UpperBound/Objects/RowChain.lean/19-algFormRep_lowerChain.md#frag-1938e81f) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`exists_theta_lift_heckePoly`](../../../GaloisRep/Main/ThetaLift.lean/13-exists_theta_lift_heckePoly.md#frag-a1da43b4) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
 - [`exists_isMainSummand_descentPair`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`DescentPair.thetaLift`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/06-DescentPair.thetaLift.md#frag-f3106f31) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.thetaLift_formRep`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/08-DescentPair.thetaLift_formRep.md#frag-fc71a5ed) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`algFormRep_lowerChain`](../../../../New/UpperBound/Objects/RowChain.lean/19-algFormRep_lowerChain.md#frag-1938e81f) · `src/New/UpperBound/Objects/RowChain.lean`
 <!-- /frag:links -->
 
 <a id="frag-1dc1f5e7"></a>

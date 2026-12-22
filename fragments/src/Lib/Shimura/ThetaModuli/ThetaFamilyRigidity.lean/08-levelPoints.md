@@ -41,26 +41,26 @@ content_hash: 5ee2f23ad992
 - [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)
 
 **Used by:**
-- [`FullLevelStructure`](19-FullLevelStructure.md#frag-07368d3f)
-- [`IsTwistedReduction.eq_of_conj_pow_smul_factors`](../../CongruenceRelation/HeckeNeighbours.lean/30-IsTwistedReduction.eq_of_conj_pow_smul_factors.md#frag-25a1598d) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-29ffcf85) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`eq_of_lift_star_sub`](../../Deformation/TangentBound.lean/17-eq_of_lift_star_sub.md#frag-6fc8fe1c) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`eq_of_comp_eq_of_pull_picClass_eq`](../../CongruenceRelation/HeckeNeighbours.lean/21-eq_of_comp_eq_of_pull_picClass_eq.md#frag-7528cf0b) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`levelPoints_comp_toFamily`](09-levelPoints_comp_toFamily.md#frag-7e96d0dc)
-- [`isThetaStructure`](28-isThetaStructure.md#frag-884c54ab)
-- [`ThetaObject.TorusModel`](../../Uniformisation/TorusModel.lean/02-ThetaObject.TorusModel.md#frag-8b62c300) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`levelPoints_eq_pullSection`](16-levelPoints_eq_pullSection.md#frag-973bfa59)
-- [`eq_and_comp_toFamily_eq_of_hom`](30-eq_and_comp_toFamily_eq_of_hom.md#frag-a08a199c)
-- [`exists_isTranslationLift_of_mem_dualLattice`](../../Uniformisation/TorusModel.lean/11-exists_isTranslationLift_of_mem_dualLattice.md#frag-a778574b) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`IsTwistedReduction.eq_of_conj_pow_smul_factors`](../../CongruenceRelation/HeckeNeighbours.lean/30-IsTwistedReduction.eq_of_conj_pow_smul_factors.md#frag-25a1598d) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`eq_of_lift_star_sub`](../../Deformation/TangentBound.lean/17-eq_of_lift_star_sub.md#frag-6fc8fe1c) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-29ffcf85) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelGU`](../../IntegralModel/UniversalFamily.lean/23-ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelG.md#frag-cb1eb029) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`Variety.exists_thetaFamily_of_points`](../FamilyFromPoints.lean/28-Variety.exists_thetaFamily_of_points.md#frag-e0e860d3) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`levelPoints_comp_toFamily`](09-levelPoints_comp_toFamily.md#frag-7e96d0dc)
+- [`levelPoints_eq_pullSection`](16-levelPoints_eq_pullSection.md#frag-973bfa59)
+- [`FullLevelStructure`](19-FullLevelStructure.md#frag-07368d3f)
+- [`isThetaStructure`](28-isThetaStructure.md#frag-884c54ab)
+- [`eq_and_comp_toFamily_eq_of_hom`](30-eq_and_comp_toFamily_eq_of_hom.md#frag-a08a199c)
+- [`ThetaObject.TorusModel`](../../Uniformisation/TorusModel.lean/02-ThetaObject.TorusModel.md#frag-8b62c300) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`exists_isTranslationLift_of_mem_dualLattice`](../../Uniformisation/TorusModel.lean/11-exists_isTranslationLift_of_mem_dualLattice.md#frag-a778574b) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-2f50dd9c"></a>
 ## 1 · `levelPoints` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=324022f24580 noted=324022f24580 -->

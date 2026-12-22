@@ -47,7 +47,7 @@ content_hash: 14491cad7758
 ## 1 · `TransfersPeriods.trans` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9e9ec5d69466 noted=9e9ec5d69466 -->

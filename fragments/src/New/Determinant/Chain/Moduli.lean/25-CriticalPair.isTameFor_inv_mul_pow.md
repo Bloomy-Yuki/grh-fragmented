@@ -55,7 +55,7 @@ content_hash: a72474964d40
 ## 1 · `CriticalPair.isTameFor_inv_mul_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=456aac40ed3f noted=456aac40ed3f -->

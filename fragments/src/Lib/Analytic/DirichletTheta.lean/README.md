@@ -38,7 +38,7 @@
 | 26 | [`image_inv_const_mul_Ioo`](26-image_inv_const_mul_Ioo.md) | lemma | 525–536 | — | — | ⬜ | *not described yet* |
 | 27 | [`integral_norm_thetaSeries_div`](27-integral_norm_thetaSeries_div.md) | lemma | 539–579 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PolyaVinogradov.lean](../PolyaVinogradov.lean/README.md)
+**Uses files:** [`src/Lib/Analytic/PolyaVinogradov.lean`](../PolyaVinogradov.lean/README.md)
 
-**Used by files:** [QuadraticTwist.lean](../QuadraticTwist.lean/README.md)
+**Used by files:** [`src/Lib/Analytic/QuadraticTwist.lean`](../QuadraticTwist.lean/README.md)
 <!-- /frag:index -->

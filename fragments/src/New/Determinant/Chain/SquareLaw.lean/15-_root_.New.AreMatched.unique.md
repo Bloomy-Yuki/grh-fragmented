@@ -47,7 +47,7 @@ content_hash: 97b4478c5b0c
 ## 1 · `_root_.New.AreMatched.unique` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b1260faf5079 noted=b1260faf5079 -->

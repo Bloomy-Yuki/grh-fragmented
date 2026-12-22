@@ -39,19 +39,19 @@ content_hash: 8e4ff38a5955
 - [`𝔸`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`integral_ideleClass_tsum`](26-integral_ideleClass_tsum.md#frag-5d452984)
-- [`baseChange_mul_lineValue_eq_coneKernel_mul`](../LargeSideConstantTerm.lean/25-baseChange_mul_lineValue_eq_coneKernel_mul.md#frag-aadd13ec) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`integral_zetaIntegrand_of_one_le`](../LargeSideConstantTerm.lean/27-integral_zetaIntegrand_of_one_le.md#frag-ba860bee) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`realIdele_mul_finIdeleIncl_ideleParts`](21-realIdele_mul_finIdeleIncl_ideleParts.md#frag-c0410839)
 - [`exists_haar_ideleParts`](22-exists_haar_ideleParts.md#frag-cdec69e4)
+- [`integral_ideleClass_tsum`](26-integral_ideleClass_tsum.md#frag-5d452984)
+- [`baseChange_mul_lineValue_eq_coneKernel_mul`](../LargeSideConstantTerm.lean/25-baseChange_mul_lineValue_eq_coneKernel_mul.md#frag-ec30778a) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`integral_zetaIntegrand_of_one_lt`](../LargeSideConstantTerm.lean/26-integral_zetaIntegrand_of_one_lt.md#frag-e25eb527) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`integral_zetaIntegrand_of_one_le`](../LargeSideConstantTerm.lean/27-integral_zetaIntegrand_of_one_le.md#frag-ba860bee) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-d9bf72a1"></a>
 ## 1 · `ideleParts` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e1d1e4f057fd noted=e1d1e4f057fd -->

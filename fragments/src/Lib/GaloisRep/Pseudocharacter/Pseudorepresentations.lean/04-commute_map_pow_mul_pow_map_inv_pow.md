@@ -45,7 +45,7 @@ content_hash: cffc3e003844
 ## 1 · `commute_map_pow_mul_pow_map_inv_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9ee9e8b6477f noted=9ee9e8b6477f -->

@@ -39,8 +39,8 @@ content_hash: 0f5f4d68a1e8
 - [`New.Selmer.exists_isCyclic_range_toZModPow`](05-New.Selmer.exists_isCyclic_range_toZModPow.md#frag-8155f4e7)
 
 **Used by:**
-- [`New.Selmer.exists_isGeneratorModKer`](11-New.Selmer.exists_isGeneratorModKer.md#frag-e30fb066)
 - [`exists_generator_mod_ker`](../../ClassField/GreenbergWiles/RelationsModL.lean/13-exists_generator_mod_ker.md#frag-fd5c0304) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`New.Selmer.exists_isGeneratorModKer`](11-New.Selmer.exists_isGeneratorModKer.md#frag-e30fb066)
 <!-- /frag:links -->
 
 <a id="frag-3c2f1fbd"></a>

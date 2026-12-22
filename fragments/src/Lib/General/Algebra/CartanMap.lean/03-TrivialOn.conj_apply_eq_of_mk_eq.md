@@ -48,7 +48,7 @@ content_hash: 0b415d0112c5
 ## 1 · `TrivialOn.conj_apply_eq_of_mk_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2889a14b0846 noted=2889a14b0846 -->

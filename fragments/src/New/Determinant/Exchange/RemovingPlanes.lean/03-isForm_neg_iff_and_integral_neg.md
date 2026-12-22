@@ -50,8 +50,8 @@ content_hash: 994b170864da
 - [`measureSpaceU`, `haarU`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-6dddf3fc) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 
 **Used by:**
-- [`formNegEquiv`](../../Chain/TriangleLifts.lean/03-formNegEquiv.md#frag-8a482b7f) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`integral_neg_quotMeasure`](../../Chain/TriangleLifts.lean/02-integral_neg_quotMeasure.md#frag-edbd2cad) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`formNegEquiv`](../../Chain/TriangleLifts.lean/03-formNegEquiv.md#frag-8a482b7f) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`exists_mul_thetaSmall_adjointDatum_eq_mul_integral`](../TheoremForPartners.lean/09-exists_mul_thetaSmall_adjointDatum_eq_mul_integral.md#frag-ee8078e2) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 

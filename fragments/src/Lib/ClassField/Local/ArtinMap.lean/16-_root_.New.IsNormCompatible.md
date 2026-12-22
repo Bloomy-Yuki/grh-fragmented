@@ -56,7 +56,7 @@ content_hash: e68655cb148c
 ## 1 · `_root_.New.IsNormCompatible` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4d6cf61f0dd4 noted=4d6cf61f0dd4 -->

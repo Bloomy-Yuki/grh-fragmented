@@ -42,38 +42,38 @@ content_hash: e85c6361efe0
 - [`star_normNegOne_mul_self`](34-star_normNegOne_mul_self.md#frag-24614c66)
 
 **Used by:**
-- [`rho_fromCols_boxProd`, `doubleDatum_apply`, `theta_doubleDatum`](../../../SiegelWeil/RallisInner/Doubling.lean/08-doubleDatum_apply-and-2-more.md#frag-00bb8eac) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`exists_doubling_bound`](../../../SiegelWeil/RallisInner/Doubling.lean/20-exists_doubling_bound.md#frag-081cf9b8) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`zeroTerm_doubleDatum_rho`](../../../SiegelWeil/RallisInner/Doubling.lean/12-zeroTerm_doubleDatum_rho.md#frag-0df48984) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTransposedLift`](../../../../New/Determinant/Chain/TriangleLifts.lean/11-Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTrans.md#frag-122e3153) · `src/New/Determinant/Chain/TriangleLifts.lean`
-- [`Exchange.exists_conj_modKernel_eq_swap`](../../../Weil/DualPair/Flip.lean/19-Exchange.exists_conj_modKernel_eq_swap.md#frag-16947485) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`exists_theta_negSource`](../../../Weil/DualPair/FiniteAction.lean/25-exists_theta_negSource.md#frag-1af8cf26) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`code`](39-move.md#frag-2b8d9eda)
-- [`mul_eq_zero_of_zeroTerm_ne_zero`](../../../SiegelWeil/RallisInner/Doubling.lean/14-mul_eq_zero_of_zeroTerm_ne_zero.md#frag-2eebbc38) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`zeroTerm_graphSplitting`](../../../SiegelWeil/RallisInner/Doubling.lean/11-zeroTerm_graphSplitting.md#frag-45800bc5) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`exists_conj_modKernel_eq_mul_modKernel_neg`](../../../Weil/DualPair/KernelLaws.lean/21-exists_conj_modKernel_eq_mul_modKernel_neg.md#frag-58a2f11f) · `src/Lib/Weil/DualPair/KernelLaws.lean`
-- [`exists_graph_eq_of_zeroTerm_ne_zero`](../../../SiegelWeil/RallisInner/Doubling.lean/15-exists_graph_eq_of_zeroTerm_ne_zero.md#frag-596fdd9b) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`formNegEquiv_apply_neg`, `formNegEquiv_formRep`](../../../../New/Determinant/Chain/TriangleLifts.lean/04-formNegEquiv_apply_neg-and-1-more.md#frag-742319f1) · `src/New/Determinant/Chain/TriangleLifts.lean`
-- [`theta_splitWeil_doubleDatum`](../../../SiegelWeil/RallisInner/Doubling.lean/17-theta_splitWeil_doubleDatum.md#frag-78693709) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`neg_mem_neg_Gamma_iff`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/02-neg_mem_neg_Gamma_iff.md#frag-7e0bc51e) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [commands](39-move.md#frag-2b8d9eda)
 - [`theta_negSourceFactor_smul`](../../../SiegelWeil/RallisInner/Doubling.lean/03-norm_negSourceFactor-and-1-more.md#frag-9356a6e9) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`theta_omega_ratEmbed`](../../../Weil/MixedModel/ThetaInvariance.lean/22-theta_omega_ratEmbed.md#frag-a01d3355) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`exists_stdKernel_neg_left`](../../../Weil/DualPair/KernelLaws.lean/22-exists_stdKernel_neg_left.md#frag-b45fc78c) · `src/Lib/Weil/DualPair/KernelLaws.lean`
-- [`diagonalSplitting`](../../../Weil/MixedModel/ThetaInvariance.lean/19-diagonalSplitting.md#frag-b97650ed) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`integral_conj_theta_mul_theta`](../../../SiegelWeil/RallisInner/Doubling.lean/19-integral_conj_theta_mul_theta.md#frag-bd75785a) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`doubleDatum`](../../../SiegelWeil/RallisInner/Doubling.lean/04-doubleDatum.md#frag-c5322794) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`graphSplitting`](../../../SiegelWeil/RallisInner/Doubling.lean/05-graphSplitting.md#frag-ce141748) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`map_negSource_modDatum`](../../../Weil/DualPair/KernelLaws.lean/20-map_negSource_modDatum.md#frag-da3d134a) · `src/Lib/Weil/DualPair/KernelLaws.lean`
-- [`pairWeil_negSource`](../../../Weil/DualPair/FiniteAction.lean/24-pairWeil_negSource.md#frag-da94e6b3) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`integral_neg_quotMeasure`](../../../../New/Determinant/Chain/TriangleLifts.lean/02-integral_neg_quotMeasure.md#frag-edbd2cad) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`doubleDatum_apply`, `theta_doubleDatum`, `rho_fromCols_boxProd`](../../../SiegelWeil/RallisInner/Doubling.lean/08-doubleDatum_apply-and-2-more.md#frag-85c811aa) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`rho_fromCols_zero_doubleDatum`](../../../SiegelWeil/RallisInner/Doubling.lean/10-rho_fromCols_zero_doubleDatum.md#frag-f7d5ae5a) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`zeroTerm_graphSplitting`](../../../SiegelWeil/RallisInner/Doubling.lean/11-zeroTerm_graphSplitting.md#frag-45800bc5) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`zeroTerm_doubleDatum_rho`](../../../SiegelWeil/RallisInner/Doubling.lean/12-zeroTerm_doubleDatum_rho.md#frag-0df48984) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`mul_eq_zero_of_zeroTerm_ne_zero`](../../../SiegelWeil/RallisInner/Doubling.lean/14-mul_eq_zero_of_zeroTerm_ne_zero.md#frag-4a42d7a6) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`exists_graph_eq_of_zeroTerm_ne_zero`](../../../SiegelWeil/RallisInner/Doubling.lean/15-exists_graph_eq_of_zeroTerm_ne_zero.md#frag-596fdd9b) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`theta_splitWeil_doubleDatum`](../../../SiegelWeil/RallisInner/Doubling.lean/17-theta_splitWeil_doubleDatum.md#frag-78693709) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`integral_conj_theta_mul_theta`](../../../SiegelWeil/RallisInner/Doubling.lean/19-integral_conj_theta_mul_theta.md#frag-bd75785a) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`exists_doubling_bound`](../../../SiegelWeil/RallisInner/Doubling.lean/20-exists_doubling_bound.md#frag-081cf9b8) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`pairWeil_negSource`](../../../Weil/DualPair/FiniteAction.lean/24-pairWeil_negSource.md#frag-f0e32eb1) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`exists_theta_negSource`](../../../Weil/DualPair/FiniteAction.lean/25-exists_theta_negSource.md#frag-1af8cf26) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`Exchange.exists_conj_modKernel_eq_swap`](../../../Weil/DualPair/Flip.lean/19-Exchange.exists_conj_modKernel_eq_swap.md#frag-16947485) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`map_negSource_modDatum`](../../../Weil/DualPair/KernelLaws.lean/20-map_negSource_modDatum.md#frag-da3d134a) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`exists_conj_modKernel_eq_mul_modKernel_neg`](../../../Weil/DualPair/KernelLaws.lean/21-exists_conj_modKernel_eq_mul_modKernel_neg.md#frag-58a2f11f) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`exists_stdKernel_neg_left`](../../../Weil/DualPair/KernelLaws.lean/22-exists_stdKernel_neg_left.md#frag-b45fc78c) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`diagonalSplitting`](../../../Weil/MixedModel/ThetaInvariance.lean/19-diagonalSplitting.md#frag-b97650ed) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`theta_omega_ratEmbed`](../../../Weil/MixedModel/ThetaInvariance.lean/22-theta_omega_ratEmbed.md#frag-a01d3355) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`integral_neg_quotMeasure`](../../../../New/Determinant/Chain/TriangleLifts.lean/02-integral_neg_quotMeasure.md#frag-edbd2cad) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`formNegEquiv_apply_neg`, `formNegEquiv_formRep`](../../../../New/Determinant/Chain/TriangleLifts.lean/04-formNegEquiv_apply_neg-and-1-more.md#frag-742319f1) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTransposedLift`](../../../../New/Determinant/Chain/TriangleLifts.lean/11-Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTrans.md#frag-122e3153) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`neg_mem_neg_Gamma_iff`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/02-neg_mem_neg_Gamma_iff.md#frag-7e0bc51e) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 <!-- /frag:links -->
 
 <a id="frag-df78407e"></a>
 ## 1 · `neg` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d293b883e4cc noted=d293b883e4cc -->

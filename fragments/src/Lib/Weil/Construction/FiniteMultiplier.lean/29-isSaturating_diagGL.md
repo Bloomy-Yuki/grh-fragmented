@@ -47,8 +47,8 @@ content_hash: 8e41d8b959f0
 
 **Used by:**
 - [`IsSaturating.v_det_eq_prod`](30-IsSaturating.v_det_eq_prod.md#frag-94c671ab)
-- [`glMultiplier_mul_diagGL_mul`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-bd4f6cab)
 - [`IsSaturating.exists_isSaturating`](31-IsSaturating.exists_isSaturating.md#frag-d87f4cdf)
+- [`glMultiplier_mul_diagGL_mul`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-bd4f6cab)
 <!-- /frag:links -->
 
 <a id="frag-b6ef8b98"></a>

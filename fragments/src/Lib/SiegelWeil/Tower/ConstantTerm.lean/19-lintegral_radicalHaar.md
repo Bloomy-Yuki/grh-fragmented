@@ -49,7 +49,7 @@ content_hash: c83b1cc51ec9
 ## 1 · `lintegral_radicalHaar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6cb3e9e35447 noted=6cb3e9e35447 -->

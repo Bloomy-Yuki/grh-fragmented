@@ -51,7 +51,7 @@ content_hash: 82f2781a0234
 ## 1 · `Gauge.integral_psi_mul_floorForm_succ` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9ccd6ab2263a noted=9ccd6ab2263a -->

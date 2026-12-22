@@ -30,7 +30,7 @@
 | 18 | [`exists_isAdmissibleCombination_evaluatedDatum`](18-exists_isAdmissibleCombination_evaluatedDatum.md) | lemma | 515–559 | — | — | ⬜ | *not described yet* |
 | 19 | [`exists_isAdmissibleCombination_gluedVacuum`](19-exists_isAdmissibleCombination_gluedVacuum.md) | lemma | 562–612 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [AdmissibleEvaluation.lean](../AdmissibleEvaluation.lean/README.md) · [LevelIdeles.lean](../LevelIdeles.lean/README.md) · [ShortColumns.lean](../../Size/ShortColumns.lean/README.md)
+**Uses files:** [`src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`](../AdmissibleEvaluation.lean/README.md) · [`src/New/UpperBound/Seesaw/LevelIdeles.lean`](../LevelIdeles.lean/README.md) · [`src/New/UpperBound/Size/ShortColumns.lean`](../../Size/ShortColumns.lean/README.md)
 
-**Used by files:** [SeesawIdentity.lean](../SeesawIdentity.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Seesaw/SeesawIdentity.lean`](../SeesawIdentity.lean/README.md)
 <!-- /frag:index -->

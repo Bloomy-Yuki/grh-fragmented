@@ -39,21 +39,21 @@ content_hash: de3daf860c13
 - [`integers`](03-integers.md#frag-6a44d18c)
 
 **Used by:**
-- [`le_partialGroupMeasure_boxSet`](../../../../New/Spanning/Frames/StandardLevel.lean/36-le_partialGroupMeasure_boxSet.md#frag-146a5642) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`volume_intUnits_le_weylLaw_boxSet`](../../../../New/Spanning/Frames/StandardLevel.lean/35-volume_intUnits_le_weylLaw_boxSet.md#frag-147e150d) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`inv_two_pow_le_groupMeasure`](../../../../New/Spanning/Frames/FiniteDepth.lean/02-inv_two_pow_le_groupMeasure.md#frag-170a3372) · `src/New/Spanning/Frames/FiniteDepth.lean`
+- [`modulus_le_volume_nonunits`](../../../../New/Spanning/Frames/FiniteShells.lean/19-modulus_le_volume_nonunits.md#frag-d9039865) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`volume_integers_diff_intUnits_le`](../../../../New/Spanning/Frames/FixedLines.lean/06-volume_integers_diff_intUnits_le.md#frag-2ca380a9) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`IsFillingData.massIntegral_mul_le_of_relIndex_eq`](../../../../New/Spanning/Frames/FixedLines.lean/15-IsFillingData.massIntegral_mul_le_of_relIndex_eq.md#frag-3abf628c) · `src/New/Spanning/Frames/FixedLines.lean`
-- [`IntegralPlace.exists_measure_floorGroup_top`](../../../../New/Spanning/Frames/StandardLevel.lean/17-IntegralPlace.exists_measure_floorGroup_top.md#frag-7685be68) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`IntegralPlace.IsLatticeData`](../../../../New/Spanning/Frames/StandardLevel.lean/07-IntegralPlace.IsLatticeData.md#frag-cf607fa7) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`modulus_le_volume_nonunits`](../../../../New/Spanning/Frames/FiniteShells.lean/19-modulus_le_volume_nonunits.md#frag-d9039865) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`IntegralPlace.exists_measure_floorGroup_top`](../../../../New/Spanning/Frames/StandardLevel.lean/17-IntegralPlace.exists_measure_floorGroup_top.md#frag-b56ed1dc) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`volume_intUnits_le_weylLaw_boxSet`](../../../../New/Spanning/Frames/StandardLevel.lean/35-volume_intUnits_le_weylLaw_boxSet.md#frag-147e150d) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`le_partialGroupMeasure_boxSet`](../../../../New/Spanning/Frames/StandardLevel.lean/36-le_partialGroupMeasure_boxSet.md#frag-9fe26cc3) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-a1f237f2"></a>
 ## 1 · `intUnits` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=08391cb46662 noted=08391cb46662 -->

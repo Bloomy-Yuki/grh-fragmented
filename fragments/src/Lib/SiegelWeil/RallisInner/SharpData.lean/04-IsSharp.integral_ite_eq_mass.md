@@ -53,7 +53,7 @@ content_hash: dd1232ee9b8e
 ## 1 · `IsSharp.integral_ite_eq_mass` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0080c9088292 noted=0080c9088292 -->

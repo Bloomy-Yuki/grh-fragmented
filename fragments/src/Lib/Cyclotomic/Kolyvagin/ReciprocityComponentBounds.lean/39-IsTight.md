@@ -42,18 +42,18 @@ content_hash: 3f1b63eec340
 - [`inertiaOff`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-1c793556) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
-- [`nsmul_mem_vanishingCocycles_of_isTight`](43-nsmul_mem_vanishingCocycles_of_isTight.md#frag-32a146c3)
-- [`IsTight.mem_vanishingCocycles_of_nsmul_eq_zero`](41-IsTight.mem_vanishingCocycles_of_nsmul_eq_zero.md#frag-707bbed1)
-- [`exists_detecting_points_component`](44-exists_detecting_points_component.md#frag-c58e93ac)
-- [`IsTight.insert`](42-IsTight.insert.md#frag-cf15448e)
 - [`IsTight.modEq_one`](40-IsTight.modEq_one.md#frag-ec067ee0)
+- [`IsTight.mem_vanishingCocycles_of_nsmul_eq_zero`](41-IsTight.mem_vanishingCocycles_of_nsmul_eq_zero.md#frag-707bbed1)
+- [`IsTight.insert`](42-IsTight.insert.md#frag-cf15448e)
+- [`nsmul_mem_vanishingCocycles_of_isTight`](43-nsmul_mem_vanishingCocycles_of_isTight.md#frag-74cbe195)
+- [`exists_detecting_points_component`](44-exists_detecting_points_component.md#frag-c58e93ac)
 <!-- /frag:links -->
 
 <a id="frag-65093638"></a>
 ## 1 · `IsTight` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ee89d68d8175 noted=ee89d68d8175 -->

@@ -41,9 +41,9 @@ content_hash: ee0dcb2f24b3
 - [`mem_U`](../../../General/Groups/CongruenceSubgroups.lean/20-mem_U.md#frag-a5e5dfa5) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
+- [`abs_det_logDerivU_unitary_factor`](../../FlenstedJensen/FlagDensities.lean/14-abs_det_logDerivU_unitary_factor.md#frag-9b6aff3c) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
 - [`hasDerivAt_curve`](../../FlenstedJensen/RightDerivatives.lean/16-hasDerivAt_curve.md#frag-060c0a0d) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 - [`abs_det_skewAddHerm_symm_comp`](../GramPolar.lean/10-abs_det_skewAddHerm_symm_comp.md#frag-07fabbdb) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`abs_det_logDerivU_unitary_factor`](../../FlenstedJensen/FlagDensities.lean/14-abs_det_logDerivU_unitary_factor.md#frag-9b6aff3c) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
 <!-- /frag:links -->
 
 <a id="frag-55399ea1"></a>

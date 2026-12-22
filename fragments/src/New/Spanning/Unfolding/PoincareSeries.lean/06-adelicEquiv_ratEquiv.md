@@ -42,13 +42,13 @@ content_hash: 1f2494dfeffa
 - [`toRatCoords`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`tsum_classCutoff_realHomeomorph`](../SeriesPeriod.lean/12-tsum_classCutoff_realHomeomorph.md#frag-47a183ce) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`mem_besselS_of_ratEquiv_mem_besselGroup`](../SeriesPeriod.lean/03-mem_besselS_of_ratEquiv_mem_besselGroup.md#frag-60dddda6) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`eq_and_exists_classUnipotent_of_mem_coset`](../SeriesPeriod.lean/21-eq_and_exists_classUnipotent_of_mem_coset.md#frag-662384f0) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`cutBessel_ratEquiv_mul`](17-cutBessel_ratEquiv_mul.md#frag-99fe47d8)
-- [`exists_ratBessel_mul_mem_coset`](../SeriesPeriod.lean/20-exists_ratBessel_mul_mem_coset.md#frag-acaeea7c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`exists_ratEquiv_mul_classPoint`](../SeriesPeriod.lean/13-exists_ratEquiv_mul_classPoint.md#frag-b5467da8) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`ratEquiv_mem_unipotent`](../SeriesPeriod.lean/02-ratEquiv_mem_unipotent.md#frag-eaf88b7d) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`mem_besselS_of_ratEquiv_mem_besselGroup`](../SeriesPeriod.lean/03-mem_besselS_of_ratEquiv_mem_besselGroup.md#frag-60dddda6) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`tsum_classCutoff_realHomeomorph`](../SeriesPeriod.lean/12-tsum_classCutoff_realHomeomorph.md#frag-47a183ce) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_ratEquiv_mul_classPoint`](../SeriesPeriod.lean/13-exists_ratEquiv_mul_classPoint.md#frag-b5467da8) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_ratBessel_mul_mem_coset`](../SeriesPeriod.lean/20-exists_ratBessel_mul_mem_coset.md#frag-acaeea7c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`eq_and_exists_classUnipotent_of_mem_coset`](../SeriesPeriod.lean/21-eq_and_exists_classUnipotent_of_mem_coset.md#frag-662384f0) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-d594613b"></a>

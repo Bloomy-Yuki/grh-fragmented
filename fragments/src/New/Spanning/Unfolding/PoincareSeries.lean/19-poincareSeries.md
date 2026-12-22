@@ -42,18 +42,18 @@ content_hash: 96d8f70f1e9a
 - [`cutBessel`](16-cutBessel.md#frag-0d25475c)
 
 **Used by:**
-- [`integrable_and_integral_mul_poincareSeries`, `integrable_mul_poincareSeries`, `mul_poincareSeries_eq_sum`, `integral_mul_poincareSeries`](25-integrable_mul_cutBessel-and-6-more.md#frag-0013b38c)
-- [`exists_integral_poincareSeries_eq_period`](../SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-0841f202) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`coe_poincareMap`](30-coe_poincareMap.md#frag-0aff0c6f)
-- [`petersson_poincare`](38-petersson_poincare.md#frag-80095667)
+- [`mul_poincareSeries_eq_sum`, `integrable_mul_poincareSeries`, `integral_mul_poincareSeries`, `integrable_and_integral_mul_poincareSeries`](25-integrable_mul_cutBessel-and-6-more.md#frag-bcda9e1f)
+- [`coe_poincareMap`](30-coe_poincareMap.md#frag-7d59593b)
 - [`integral_mul_poincareSeries_eq_sum_classes`](34-integral_mul_poincareSeries_eq_sum_classes.md#frag-dca50807)
+- [`petersson_poincare`](38-petersson_poincare.md#frag-80095667)
+- [`exists_integral_poincareSeries_eq_period`](../SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-0841f202) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-f7338c9d"></a>
 ## 1 · `poincareSeries` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f02ce20483f4 noted=f02ce20483f4 -->

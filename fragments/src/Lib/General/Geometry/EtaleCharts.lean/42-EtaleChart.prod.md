@@ -44,16 +44,16 @@ content_hash: f3b3474e1f69
 
 **Used by:**
 - [`EtaleChart.exists_chart_near_diagonal`](../../../Cohomology/Hodge/DiagonalClass.lean/05-EtaleChart.exists_chart_near_diagonal.md#frag-2412fb8b) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
-- [`EtaleChart.exists_locus_eq_inf`](46-EtaleChart.exists_locus_eq_inf.md#frag-47ac7382)
-- [`IsChartCovered.prod`](45-IsChartCovered.prod.md#frag-be95d6dd)
 - [`EtaleChart.mem_locus_prod_iff`](43-EtaleChart.mem_locus_prod_iff.md#frag-e3b9173d)
+- [`IsChartCovered.prod`](45-IsChartCovered.prod.md#frag-be95d6dd)
+- [`EtaleChart.exists_locus_eq_inf`](46-EtaleChart.exists_locus_eq_inf.md#frag-47ac7382)
 <!-- /frag:links -->
 
 <a id="frag-5cb13e21"></a>
 ## 1 · `EtaleChart.prod` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b0a206ad41e0 noted=b0a206ad41e0 -->

@@ -29,7 +29,7 @@
 | 17 | [`schrodingerOpAtN_directDatum_mem_raises`](17-schrodingerOpAtN_directDatum_mem_raises.md) | lemma | 520–532 | — | — | ⬜ | *not described yet* |
 | 18 | [`gaugeLe_compositeLift_at_N`](18-gaugeLe_compositeLift_at_N.md) | lemma | 535–596 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ChainDatumExpansion.lean](../ChainDatumExpansion.lean/README.md) · [SetupAtLevel.lean](../SetupAtLevel.lean/README.md) · [CharactersAtLevel.lean](../../Objects/CharactersAtLevel.lean/README.md)
+**Uses files:** [`src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`](../ChainDatumExpansion.lean/README.md) · [`src/New/UpperBound/Divisibility/SetupAtLevel.lean`](../SetupAtLevel.lean/README.md) · [`src/New/UpperBound/Objects/CharactersAtLevel.lean`](../../Objects/CharactersAtLevel.lean/README.md)
 
-**Used by files:** [LocalDivisibility.lean](../LocalDivisibility.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Divisibility/LocalDivisibility.lean`](../LocalDivisibility.lean/README.md)
 <!-- /frag:index -->

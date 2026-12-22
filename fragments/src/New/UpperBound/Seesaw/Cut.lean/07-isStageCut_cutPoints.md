@@ -43,15 +43,15 @@ content_hash: 79fd55228021
 
 **Used by:**
 - [`mem_localLevel_of_mem_cutPoints`, `exists_cutMultiplicity_dvd`](09-mk_mem_cutPoints_zero-and-3-more.md#frag-25ec12f5)
-- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](../SeesawIdentity.lean/16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`smul_mem_cutPoints_iff`](10-smul_mem_cutPoints_iff.md#frag-f38007e2)
+- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](../SeesawIdentity.lean/16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-79b232fd"></a>
 ## 1 · `isStageCut_cutPoints` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fc7a5aa148e5 noted=fc7a5aa148e5 -->

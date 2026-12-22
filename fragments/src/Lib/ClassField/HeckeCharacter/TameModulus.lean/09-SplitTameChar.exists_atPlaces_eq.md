@@ -55,7 +55,7 @@ content_hash: 894476557a3f
 ## 1 · `SplitTameChar.exists_atPlaces_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db86492407d3 noted=db86492407d3 -->

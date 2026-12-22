@@ -40,11 +40,11 @@ content_hash: adeca043b066
 - [`invLastRows_mul_firstCols`](10-invLastRows_mul_firstCols.md#frag-804638df)
 
 **Used by:**
-- [`apply_invLastRows_eq_of_isPrimitiveMatrix`](../../../../New/Determinant/Exchange/MatchingPartners.lean/23-apply_invLastRows_eq_of_isPrimitiveMatrix.md#frag-0d3d1fc3) · `src/New/Determinant/Exchange/MatchingPartners.lean`
 - [`areMatched_stdRowDatum_stdColDatum`](../../../SiegelWeil/Tower/LineGaussSums.lean/09-areMatched_stdRowDatum_stdColDatum.md#frag-85658285) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
-- [`New.Rows.areMatched_block`](../../../../New/Determinant/Exchange/MatchingPartners.lean/03-New.Rows.areMatched_block.md#frag-991776f6) · `src/New/Determinant/Exchange/MatchingPartners.lean`
 - [`exists_firstCols_eq_mul_of_invLastRows_eq`](../../../../New/Determinant/Chain/SquareLaw.lean/13-exists_firstCols_eq_mul_of_invLastRows_eq.md#frag-f88378d1) · `src/New/Determinant/Chain/SquareLaw.lean`
 - [`hasLeftInv_submatrix_invLastRows`](../../../../New/Determinant/Chain/SquareLaw.lean/17-hasLeftInv_submatrix_invLastRows.md#frag-f98bbc10) · `src/New/Determinant/Chain/SquareLaw.lean`
+- [`New.Rows.areMatched_block`](../../../../New/Determinant/Exchange/MatchingPartners.lean/03-New.Rows.areMatched_block.md#frag-991776f6) · `src/New/Determinant/Exchange/MatchingPartners.lean`
+- [`apply_invLastRows_eq_of_isPrimitiveMatrix`](../../../../New/Determinant/Exchange/MatchingPartners.lean/23-apply_invLastRows_eq_of_isPrimitiveMatrix.md#frag-0d3d1fc3) · `src/New/Determinant/Exchange/MatchingPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-68760592"></a>

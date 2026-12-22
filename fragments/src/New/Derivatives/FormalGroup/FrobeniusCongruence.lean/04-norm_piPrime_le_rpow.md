@@ -52,7 +52,7 @@ content_hash: 67c980b847e2
 ## 1 · `norm_piPrime_le_rpow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5e2b6abed1f5 noted=5e2b6abed1f5 -->

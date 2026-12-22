@@ -42,17 +42,17 @@ content_hash: d5e77237aa95
 
 **Used by:**
 - [`continuous_piKernel`, `inCut_of_piKernel_ne_zero`](03-continuous_piKernel-and-2-more.md#frag-09a48ec0)
-- [`hasCompactSupport_and_enorm_integral_piKernel_le`](06-hasCompactSupport_and_enorm_integral_piKernel_le.md#frag-22c6e064)
-- [`enorm_integral_pairKernel_cut_le`](09-enorm_integral_pairKernel_cut_le.md#frag-517b4914)
 - [`integrableOn_smul_piKernel`](04-integrableOn_smul_piKernel.md#frag-5950695f)
 - [`exists_isCompact_enorm_integral_piKernel_le`](05-exists_isCompact_enorm_integral_piKernel_le.md#frag-628be9a9)
+- [`hasCompactSupport_and_enorm_integral_piKernel_le`](06-hasCompactSupport_and_enorm_integral_piKernel_le.md#frag-ca4f75d4)
+- [`enorm_integral_pairKernel_cut_le`](09-enorm_integral_pairKernel_cut_le.md#frag-517b4914)
 <!-- /frag:links -->
 
 <a id="frag-76a6ed11"></a>
 ## 1 · `piKernel` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b7c7fee10f45 noted=b7c7fee10f45 -->

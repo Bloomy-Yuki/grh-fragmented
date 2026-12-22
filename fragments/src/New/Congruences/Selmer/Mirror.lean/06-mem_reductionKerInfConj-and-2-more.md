@@ -50,8 +50,8 @@ content_hash: b812d530b9ed
 - [`conjGal_mem_sahGroup`](../SelmerData.lean/25-conjGal_mem_sahGroup-and-1-more.md#frag-43d8e153) · `src/New/Congruences/Selmer/SelmerData.lean`
 
 **Used by:**
-- [`exists_isNewAuxiliaryPrime`](10-exists_isNewAuxiliaryPrime.md#frag-63b1181f)
 - [`mem_reductionKerInfConj_of_mem_inertiaGroup`](07-mem_reductionKerInfConj_of_mem_inertiaGroup.md#frag-a0d31d7f)
+- [`exists_isNewAuxiliaryPrime`](10-exists_isNewAuxiliaryPrime.md#frag-63b1181f)
 - [`mirrorForm_self_eq_zero`](18-mirrorForm_self_eq_zero.md#frag-2bf7897b)
 - [`mirrorForm_add_swap_eq_zero`](19-mirrorForm_add_swap_eq_zero.md#frag-58a04048)
 - [`mirrorForm_eq_zero`](22-mirrorForm_eq_zero.md#frag-bd5ce2ce)

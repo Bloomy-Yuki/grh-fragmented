@@ -47,7 +47,7 @@ content_hash: 81bd829da52e
 ## 1 · `New.Variety.rootCoeffEval_X_zero_of_odd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5b81f445020c noted=5b81f445020c -->

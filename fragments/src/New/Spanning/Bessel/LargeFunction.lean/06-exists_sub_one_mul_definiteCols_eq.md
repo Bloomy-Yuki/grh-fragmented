@@ -52,7 +52,7 @@ content_hash: a912d3647826
 ## 1 · `exists_sub_one_mul_definiteCols_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7d33b7b523c8 noted=7d33b7b523c8 -->

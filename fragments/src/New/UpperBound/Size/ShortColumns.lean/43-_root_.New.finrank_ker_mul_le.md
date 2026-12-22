@@ -45,7 +45,7 @@ content_hash: f19f7c9e6f88
 ## 1 · `_root_.New.finrank_ker_mul_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e271b3aba0e2 noted=e271b3aba0e2 -->

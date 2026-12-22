@@ -30,7 +30,7 @@
 | 18 | [`resH2_subgroupOf_eq_zero_symm`](18-resH2_subgroupOf_eq_zero_symm.md) | lemma | 344–361 | — | — | ⬜ | *not described yet* |
 | 19 | [`mem_of_prime_step`](19-mem_of_prime_step.md) | lemma | 364–437 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ProfiniteCharacters.lean](../../../General/Groups/ProfiniteCharacters.lean/README.md)
+**Uses files:** [`src/Lib/General/Groups/ProfiniteCharacters.lean`](../../../General/Groups/ProfiniteCharacters.lean/README.md)
 
-**Used by files:** [KummerCyclicClasses.lean](../KummerCyclicClasses.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`](../KummerCyclicClasses.lean/README.md)
 <!-- /frag:index -->

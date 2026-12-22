@@ -46,7 +46,7 @@ content_hash: e423d9c52b2d
 ## 1 · `smul_exponentSeries` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=826d714d4486 noted=826d714d4486 -->

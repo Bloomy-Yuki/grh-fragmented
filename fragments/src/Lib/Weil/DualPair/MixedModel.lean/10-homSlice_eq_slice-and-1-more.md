@@ -51,8 +51,8 @@ content_hash: 656b93ee602a
 
 **Used by:**
 - [`exists_tsum_thetaTerm_le`](../ThetaIntegrals.lean/05-exists_tsum_thetaTerm_le.md#frag-d8d3db80) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
-- [`hasSum_thetaTerm`](../../Periods/DescentVanishing.lean/11-radicalCentre_apply-and-1-more.md#frag-0d53f3e4) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`hasSum_constTermAt`](../../../SiegelWeil/Tower/ConstantTerm.lean/06-hasSum_constTermAt.md#frag-60070b85) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`hasSum_thetaTerm`](../../Periods/DescentVanishing.lean/11-radicalCentre_apply-and-1-more.md#frag-0d53f3e4) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 <!-- /frag:links -->
 
 <a id="frag-a2437b5a"></a>

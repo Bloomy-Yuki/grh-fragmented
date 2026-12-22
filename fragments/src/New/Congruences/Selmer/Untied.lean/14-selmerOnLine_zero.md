@@ -52,7 +52,7 @@ content_hash: 80bc2980cf1b
 ## 1 · `selmerOnLine_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ce9c315542c4 noted=ce9c315542c4 -->

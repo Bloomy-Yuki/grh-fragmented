@@ -48,7 +48,7 @@ content_hash: 127b85cb6422
 ## 1 · `instance [StarRing F] : IsHermitianUnit (S.latticeMiddle F)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ff8b32abd57f noted=ff8b32abd57f -->

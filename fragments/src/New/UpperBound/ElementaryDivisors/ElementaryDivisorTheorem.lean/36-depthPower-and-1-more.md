@@ -42,11 +42,11 @@ content_hash: 7dc0d3783a24
 - [`EdgeCoordinates`](16-EdgeCoordinates.md#frag-a5e01c5a)
 
 **Used by:**
-- [`IsEdgePairing.transpose_mul_diagonal_mul`](38-IsEdgePairing.transpose_mul_diagonal_mul.md#frag-6feb5fec)
-- [`IsEdgePairing.edgeHeckeOperator_regroup`](39-IsEdgePairing.edgeHeckeOperator_regroup.md#frag-71f877fb)
-- [`edgeHeckeOperator_apply`](37-edgeHeckeOperator_apply.md#frag-72564aa0)
 - [`kroneckerPi_symPowMatrix_eq_letterRep`](../../Divisibility/HeckeEdges.lean/28-kroneckerPi_symPowMatrix_eq_letterRep.md#frag-c76672fe) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 - [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](../../Divisibility/HeckeEdges.lean/36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`edgeHeckeOperator_apply`](37-edgeHeckeOperator_apply.md#frag-72564aa0)
+- [`IsEdgePairing.transpose_mul_diagonal_mul`](38-IsEdgePairing.transpose_mul_diagonal_mul.md#frag-6feb5fec)
+- [`IsEdgePairing.edgeHeckeOperator_regroup`](39-IsEdgePairing.edgeHeckeOperator_regroup.md#frag-71f877fb)
 - [`elementary_divisors`](47-elementary_divisors.md#frag-6efa2d7e)
 - [`elementary_divisors_length`](48-elementary_divisors_length.md#frag-b345a07e)
 <!-- /frag:links -->

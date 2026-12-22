@@ -41,19 +41,19 @@ content_hash: 50a3bbfbefc0
 **Used by:**
 - [`IsSolvedIn.exists_blockChart`](../FourierKernels.lean/22-IsSolvedIn.exists_blockChart.md#frag-2a27df81) · `src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`
 - [`IsSolvedIn.setLIntegral_le`](../FourierKernels.lean/23-IsSolvedIn.setLIntegral_le.md#frag-3353f3fe) · `src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`
-- [`exists_isSolvedIn`](../../../../New/Spanning/Frames/QuadricVolumes.lean/04-exists_isSolvedIn.md#frag-4fd19cc1) · `src/New/Spanning/Frames/QuadricVolumes.lean`
-- [`isSolvedIn_volume`](08-isSolvedIn_volume.md#frag-91f7300c)
-- [`fourierSqNormLe_floorQuadricMeasure`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/05-fourierSqNormLe_floorQuadricMeasure.md#frag-928b2325) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [`IsSolvedIn.fourierSqNormLe`](../FourierKernels.lean/24-IsSolvedIn.fourierSqNormLe.md#frag-ce1e77fd) · `src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`
-- [`groupMeasure_boxSet_le`](../../../../New/Spanning/Frames/StandardLevel.lean/33-groupMeasure_boxSet_le.md#frag-e5f48a67) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`isSolvedIn_volume`](08-isSolvedIn_volume.md#frag-91f7300c)
 - [`IsDisintegration.isSolvedIn_quadricMeasure`](16-IsDisintegration.isSolvedIn_quadricMeasure.md#frag-eaa52072)
+- [`fourierSqNormLe_floorQuadricMeasure`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/05-fourierSqNormLe_floorQuadricMeasure.md#frag-928b2325) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
+- [`exists_isSolvedIn`](../../../../New/Spanning/Frames/QuadricVolumes.lean/04-exists_isSolvedIn.md#frag-4fd19cc1) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`groupMeasure_boxSet_le`](../../../../New/Spanning/Frames/StandardLevel.lean/33-groupMeasure_boxSet_le.md#frag-e5f48a67) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-2b5b16e2"></a>
 ## 1 · `IsSolvedIn` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0400329b31b5 noted=0400329b31b5 -->

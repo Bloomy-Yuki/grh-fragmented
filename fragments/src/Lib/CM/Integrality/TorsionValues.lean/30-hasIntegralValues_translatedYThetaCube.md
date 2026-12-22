@@ -47,9 +47,9 @@ content_hash: 259a88b8eaf7
 - [`torsionValue_translatedYThetaCube_sq_add`](29-torsionValue_translatedYThetaCube_sq_add.md#frag-b9954dbf)
 
 **Used by:**
+- [`norm_translatedY_le_one`](../IntegralSections.lean/20-add_t_notMem_of_norm_eq_one-and-2-more.md#frag-e751fd9e) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`rescale_translatedY_mem_integralSeriesRing`](../IsogenyIntegrality.lean/04-rescale_translatedY_mem_integralSeriesRing.md#frag-077a44f1) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
 - [`hasIntegralValues_monomialSection`](31-hasIntegralValues_monomialSection.md#frag-36c08d30)
-- [`norm_translatedY_le_one`](../IntegralSections.lean/20-add_t_notMem_of_norm_eq_one-and-2-more.md#frag-e751fd9e) · `src/Lib/CM/Integrality/IntegralSections.lean`
 <!-- /frag:links -->
 
 <a id="frag-51decf62"></a>

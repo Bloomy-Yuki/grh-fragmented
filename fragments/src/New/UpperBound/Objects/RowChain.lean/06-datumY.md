@@ -46,26 +46,26 @@ content_hash: 270917f11543
 
 **Used by:**
 - [`isArrow_datumY`](08-isArrow_datumY.md#frag-1ec83348)
+- [`isArrow_thetaKernelY_datumY`, `isArrow_swap_thetaKernelY_datumY`](09-isArrow_thetaKernelY_datumY-and-1-more.md#frag-b4b6849e)
+- [`liftY`](10-liftY.md#frag-c1beda91)
+- [`formRep_liftY`](17-formRep_liftY.md#frag-a48deedd)
 - [`transposedLiftY`](../../Seesaw/SeesawIdentity.lean/05-ConjFormY-and-1-more.md#frag-25a3f8ca) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`isArrow_swap_thetaKernelY_datumY`, `isArrow_thetaKernelY_datumY`](09-isArrow_thetaKernelY_datumY-and-1-more.md#frag-5626c7cc)
-- [`constTermAtStringMap_movedDatum`](../../Seesaw/UnfoldingStages.lean/17-constTermAtStringMap_movedDatum.md#frag-5a04f39f) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`transposedLiftY_apply`](../../Seesaw/SeesawIdentity.lean/06-transposedLiftY_apply.md#frag-606b1c5c) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`integral_mul_liftY`](../../Seesaw/SeesawIdentity.lean/07-integral_mul_liftY.md#frag-74ae7b31) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`twistedPairWeil_datumY_of_mem_levelY`](../../Seesaw/SeesawIdentity.lean/08-twistedPairWeil_datumY_of_mem_levelY.md#frag-75468f77) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`hasLatticeBounds_of_unfoldStage_ne_zero`](../../Seesaw/UnfoldingStages.lean/39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-97021564) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`formRep_liftY`](17-formRep_liftY.md#frag-a48deedd)
-- [`integral_unfoldStageOn`](../../Seesaw/UnfoldingStages.lean/22-integral_unfoldStageOn.md#frag-afe49671) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`exists_zeroTerm_eq_integrated`](../../Seesaw/UnfoldingStages.lean/23-exists_zeroTerm_eq_integrated.md#frag-b4503ec7) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`liftY`](10-liftY.md#frag-c1beda91)
+- [`twistedPairWeil_datumY_of_mem_levelY`](../../Seesaw/SeesawIdentity.lean/08-twistedPairWeil_datumY_of_mem_levelY.md#frag-98e40f56) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`movedDatum`](../../Seesaw/UnfoldingStages.lean/15-movedDatum.md#frag-e2910b24) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`twistedPairWeil_movedDatum`](../../Seesaw/UnfoldingStages.lean/16-twistedPairWeil_movedDatum.md#frag-e4b345f8) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`constTermAtStringMap_movedDatum`](../../Seesaw/UnfoldingStages.lean/17-constTermAtStringMap_movedDatum.md#frag-5a04f39f) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`integral_unfoldStageOn`](../../Seesaw/UnfoldingStages.lean/22-integral_unfoldStageOn.md#frag-afe49671) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`exists_zeroTerm_eq_integrated`](../../Seesaw/UnfoldingStages.lean/23-exists_zeroTerm_eq_integrated.md#frag-b4503ec7) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`hasLatticeBounds_of_unfoldStage_ne_zero`](../../Seesaw/UnfoldingStages.lean/39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-97021564) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-c38f9e9e"></a>
 ## 1 · `datumY` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4d0b3b03bea6 noted=4d0b3b03bea6 -->

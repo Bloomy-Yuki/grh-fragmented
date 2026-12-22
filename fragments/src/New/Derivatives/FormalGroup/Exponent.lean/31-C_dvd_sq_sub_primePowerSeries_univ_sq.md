@@ -53,7 +53,7 @@ content_hash: 8c7cf851b68c
 ## 1 · `C_dvd_sq_sub_primePowerSeries_univ_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=56f4a2480c5b noted=56f4a2480c5b -->

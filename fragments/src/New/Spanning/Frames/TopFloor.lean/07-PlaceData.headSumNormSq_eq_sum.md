@@ -45,8 +45,8 @@ content_hash: 6d92237897d0
 - [`PlaceData.scaledOrbitalIntegral`](../TopCorrelation.lean/11-PlaceData.scaledOrbitalIntegral.md#frag-eafef6d8) · `src/New/Spanning/Frames/TopCorrelation.lean`
 
 **Used by:**
-- [`IsFillingData.sum_sq_norm_sum_cosetAmplitude_le_headSumNormSq`](../../MainTerm/SiegelTopBound.lean/19-IsFillingData.sum_sq_norm_sum_cosetAmplitude_le_headSumNormS.md#frag-6f1d9adf) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`PlaceData.headSumNormSq_nonneg`](08-PlaceData.headSumNormSq_nonneg.md#frag-a4a46145)
+- [`IsFillingData.sum_sq_norm_sum_cosetAmplitude_le_headSumNormSq`](../../MainTerm/SiegelTopBound.lean/19-IsFillingData.sum_sq_norm_sum_cosetAmplitude_le_headSumNormS.md#frag-6f1d9adf) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-5cb2c27a"></a>

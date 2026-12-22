@@ -47,7 +47,7 @@ content_hash: 1713adef4f55
 ## 1 · `finsum_orbits_eq_zero_of_blocks` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe83eca04d57 noted=fe83eca04d57 -->

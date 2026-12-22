@@ -50,12 +50,12 @@ content_hash: 48bdce4cb739
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`sum_mul_conj_mem_quadInt`](11-sum_mul_conj_mem_quadInt.md#frag-3809fee4)
 - [`exists_isThetaProduct`](../IntegralVacuum.lean/09-exists_isThetaProduct.md#frag-4a38a739) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`New.Parameters.exists_intCast_eq_norm_archCoords_sq`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/10-New.Parameters.exists_intCast_eq_norm_archCoords_sq.md#frag-7d3f720e) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`sum_dualVector_mul_conj`](../ShortVectors.lean/17-sum_dualVector_mul_conj.md#frag-c75782b4) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`finiteImage_coe_mem`](17-finiteImage_coe_mem-and-1-more.md#frag-32919ead)
+- [`sum_mul_conj_mem_quadInt`](11-sum_mul_conj_mem_quadInt.md#frag-3809fee4)
+- [`New.Parameters.exists_intCast_eq_norm_archCoords_sq`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/10-New.Parameters.exists_intCast_eq_norm_archCoords_sq.md#frag-7d3f720e) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`norm_periodFactor_mul_conj_le_one`](15-norm_iota_periodFactor-and-1-more.md#frag-e2820f72)
+- [`finiteImage_coe_mem`](17-finiteImage_coe_mem-and-1-more.md#frag-32919ead)
 <!-- /frag:links -->
 
 <a id="frag-65c0b48f"></a>

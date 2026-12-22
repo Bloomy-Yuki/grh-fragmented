@@ -39,15 +39,15 @@ content_hash: 3752e575afe1
 - [`SemilocalField`](../../Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
 **Used by:**
-- [`stdRowDatum_frameAt_lineTermSplitting`](../../SiegelWeil/Tower/LineGaussSums.lean/19-stdRowDatum_frameAt_lineTermSplitting.md#frag-1a2e5c19) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`homSlice_zero_planeDatum`](../../SiegelWeil/Tower/LargeSideConstantTerm.lean/06-homSlice_zero_planeDatum.md#frag-7d13f871) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`stdRowDatum_frameAt_lineTermSplitting`](../../SiegelWeil/Tower/LineGaussSums.lean/19-stdRowDatum_frameAt_lineTermSplitting.md#frag-1a2e5c19) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-f351813f"></a>
 ## 1 · `submatrix_id_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7ca4de722c3d noted=7ca4de722c3d -->

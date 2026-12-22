@@ -44,15 +44,15 @@ content_hash: 2e7dc211bae0
 - [`card_gridIndex_le`](../../../UpperBound/Objects/Parameters.lean/24-card_gridIndex_le.md#frag-3aa64cae) · `src/New/UpperBound/Objects/Parameters.lean`
 
 **Used by:**
-- [`card_tuplesOn_le`](38-card_tuplesOn_le.md#frag-6c7c8fbc)
 - [`card_levelCosets_le`](../GridFirstColumns.lean/26-card_levelCosets_le.md#frag-f340f6aa) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`card_tuplesOn_le`](38-card_tuplesOn_le.md#frag-6c7c8fbc)
 <!-- /frag:links -->
 
 <a id="frag-25e6c0b8"></a>
 ## 1 · `card_matrix_le_edgeMatrixCountBound` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bf5ece7c9f34 noted=bf5ece7c9f34 -->

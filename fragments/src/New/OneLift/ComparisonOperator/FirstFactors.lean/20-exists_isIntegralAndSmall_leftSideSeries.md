@@ -90,9 +90,9 @@ content_hash: 77b9217c1706
 - [`norm_map_addedDatum_le`](10-norm_map_addedDatum_le.md#frag-dff554e9)
 
 **Used by:**
+- [`firstFactorScale`](../GluingMaps.lean/17-firstFactorScale.md#frag-be822ea9) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`firstFactorScale_ne_zero`](../GluingMaps.lean/18-firstFactorScale_ne_zero.md#frag-4bd8466b) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`isIntegralAndSmall_firstFactor`](../GluingMaps.lean/24-exists_norm_twistFactor_sq_eq-and-4-more.md#frag-91df7e72) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`firstFactorScale`](../GluingMaps.lean/17-firstFactorScale.md#frag-be822ea9) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-81c4aa10"></a>

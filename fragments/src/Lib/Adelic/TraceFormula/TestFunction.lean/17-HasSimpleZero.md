@@ -40,10 +40,10 @@ content_hash: 8575a064bd91
 - [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 
 **Used by:**
-- [`HasSimpleZero.charpoly_ne_pow`](19-HasSimpleZero.charpoly_ne_pow.md#frag-3aba6457)
 - [`trace_eq_of_isCuspidalAt`](../CuspidalComparison.lean/04-trace_eq_of_isCuspidalAt.md#frag-46bca3af) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
-- [`geometricSide_singleton_eq_zero`](../ReduciblePolynomials.lean/12-geometricSide_singleton_eq_zero.md#frag-49c60cc4) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
 - [`lineHecke_pow_mem_spanOn`](../LineStabiliser.lean/44-lineHecke_pow_mem_spanOn.md#frag-cc6fa27f) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`geometricSide_singleton_eq_zero`](../ReduciblePolynomials.lean/12-geometricSide_singleton_eq_zero.md#frag-49c60cc4) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
+- [`HasSimpleZero.charpoly_ne_pow`](19-HasSimpleZero.charpoly_ne_pow.md#frag-3aba6457)
 - [`trace_comparison`](../TraceComparison.lean/21-trace_comparison.md#frag-da05420e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 8575a064bd91
 ## 1 · `HasSimpleZero` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ecdaf2e96f9d noted=ecdaf2e96f9d -->

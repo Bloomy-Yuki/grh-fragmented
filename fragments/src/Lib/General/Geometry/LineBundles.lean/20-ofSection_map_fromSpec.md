@@ -43,19 +43,19 @@ content_hash: 0cc39a6a36fc
 - [`ofSection_eq`](15-ofSection_eq-and-1-more.md#frag-8177e322)
 
 **Used by:**
-- [`IsChartPresentation.ker_le_ker_iff`](../../../Shimura/ThetaModuli/FlatClosure.lean/25-IsChartPresentation.ker_le_ker_iff.md#frag-1069361c) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
-- [`New.Variety.exists_landsIn_smoothOfRelativeDimension`](../SmoothnessCriterion.lean/19-New.Variety.exists_landsIn_smoothOfRelativeDimension.md#frag-18d7985d) · `src/Lib/General/Geometry/SmoothnessCriterion.lean`
-- [`IsChartPresentation.mem_ker_stalk_iff`](../../../Shimura/ThetaModuli/FlatClosure.lean/26-IsChartPresentation.mem_ker_stalk_iff.md#frag-53833a6b) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
-- [`New.Variety.eq_zero_of_fderiv_ofSection_eq_zero`](../SmoothnessCriterion.lean/12-New.Variety.eq_zero_of_fderiv_ofSection_eq_zero.md#frag-58c6c12d) · `src/Lib/General/Geometry/SmoothnessCriterion.lean`
 - [`_root_.New.ProjSpace.exists_isHomogeneousCoords`](../ProjectiveSpace.lean/23-_root_.New.ProjSpace.exists_isHomogeneousCoords.md#frag-87b9ad65) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`exists_affine_chart`](../ProjectiveSpace.lean/41-exists_affine_chart.md#frag-e94090d7) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`New.Variety.eq_zero_of_fderiv_ofSection_eq_zero`](../SmoothnessCriterion.lean/12-New.Variety.eq_zero_of_fderiv_ofSection_eq_zero.md#frag-58c6c12d) · `src/Lib/General/Geometry/SmoothnessCriterion.lean`
+- [`New.Variety.exists_landsIn_smoothOfRelativeDimension`](../SmoothnessCriterion.lean/19-New.Variety.exists_landsIn_smoothOfRelativeDimension.md#frag-18d7985d) · `src/Lib/General/Geometry/SmoothnessCriterion.lean`
+- [`IsChartPresentation.ker_le_ker_iff`](../../../Shimura/ThetaModuli/FlatClosure.lean/25-IsChartPresentation.ker_le_ker_iff.md#frag-1069361c) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
+- [`IsChartPresentation.mem_ker_stalk_iff`](../../../Shimura/ThetaModuli/FlatClosure.lean/26-IsChartPresentation.mem_ker_stalk_iff.md#frag-53833a6b) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
 <!-- /frag:links -->
 
 <a id="frag-9a2d8107"></a>
 ## 1 · `ofSection_map_fromSpec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1a88b8279848 noted=1a88b8279848 -->

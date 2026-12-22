@@ -44,16 +44,16 @@ content_hash: da6d4ce67ba3
 - [`exteriorMapSnd`](../ExtCocycles.lean/19-exteriorMapSnd.md#frag-99ea654b) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
 
 **Used by:**
-- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_false`](25-HodgeTatePair.cup_comp_tensorContractionCocycle_-_false.md#frag-2cd32749)
-- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_true`](24-HodgeTatePair.cup_comp_tensorContractionCocycle_-_true.md#frag-3d3dd8d1)
-- [`HodgeTatePair.contractionPow_galTwist`](../GaloisWeight.lean/06-HodgeTatePair.contractionPow_galTwist.md#frag-67ab02bd) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`HodgeTatePair.tensorContractionCocycle`](23-HodgeTatePair.tensorContractionCocycle.md#frag-89fdd9f5)
-- [`contractionPow`](11-contractionPow.md#frag-979713fa)
 - [`pull_mk₀_comp_contractionPow_one_eq_pull_extClass_oneSubMu`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/06-pull_mk0_comp_contractionPow_one_eq_pull_extClass_oneSubMu.md#frag-a5e7d597) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`HodgeTatePair.contractionPow_galTwist`](../GaloisWeight.lean/06-HodgeTatePair.contractionPow_galTwist.md#frag-67ab02bd) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`contractionPow`](11-contractionPow.md#frag-979713fa)
+- [`act_comp_contractionPow`](13-act_comp_contractionPow.md#frag-f1da59bd)
 - [`scaleModule_comp_contractionPow`](14-scaleModule_comp_contractionPow.md#frag-b9e579d8)
+- [`HodgeTatePair.tensorContractionCocycle`](23-HodgeTatePair.tensorContractionCocycle.md#frag-89fdd9f5)
+- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_true`](24-HodgeTatePair.cup_comp_tensorContractionCocycle_-_true.md#frag-3d3dd8d1)
+- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_false`](25-HodgeTatePair.cup_comp_tensorContractionCocycle_-_false.md#frag-2cd32749)
 - [`HodgeTatePair.tensorContractionCocycle_comp_wedgePairing`](26-HodgeTatePair.tensorContractionCocycle_comp_wedgePairing.md#frag-d9258207)
 - [`HodgeTatePair.exists_contractionPow_eq_directSum_of`](31-HodgeTatePair.exists_contractionPow_eq_directSum_of.md#frag-dfaf9210)
-- [`act_comp_contractionPow`](13-act_comp_contractionPow.md#frag-f1da59bd)
 <!-- /frag:links -->
 
 <a id="frag-92f06f37"></a>

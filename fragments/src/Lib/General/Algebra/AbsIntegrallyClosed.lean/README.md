@@ -22,7 +22,7 @@
 | 10 | [`exists_root_map_eq`](10-exists_root_map_eq.md) | lemma | 138–159 | — | — | ⬜ | *not described yet* |
 | 11 | [`mem_range_of_isIntegralElem`](11-mem_range_of_isIntegralElem.md) | lemma | 162–172 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Base.lean](../../../Base.lean/README.md)
+**Uses files:** [`src/Lib/Base.lean`](../../../Base.lean/README.md)
 
-**Used by files:** [Basic.lean](../../../Cohomology/Etale/Basic.lean/README.md) · [SeriesBounds.lean](../SeriesBounds.lean/README.md) · [AxTheorem.lean](../../../PadicHodge/PeriodRings/AxTheorem.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/Etale/Basic.lean`](../../../Cohomology/Etale/Basic.lean/README.md) · [`src/Lib/General/Algebra/SeriesBounds.lean`](../SeriesBounds.lean/README.md) · [`src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`](../../../PadicHodge/PeriodRings/AxTheorem.lean/README.md)
 <!-- /frag:index -->

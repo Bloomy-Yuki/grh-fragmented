@@ -41,9 +41,9 @@ content_hash: 794b2444f249
 
 **Used by:**
 - [`intGL.toMatrix_apply`](14-intGL.toMatrix_apply.md#frag-2947dc23)
-- [`eq_one_of_reduceAt_eq_one`](../../../Shimura/HeckeTower/HeckeData.lean/51-eq_one_of_reduceAt_eq_one.md#frag-2c6ac158) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`intGL.map_apply`, `intGL.map_eq_one`](16-intGL.map_apply-and-2-more.md#frag-37f10607)
 - [`intGL.map`](15-intGL.map.md#frag-4d385437)
+- [`intGL.map_apply`, `intGL.map_eq_one`](16-intGL.map_apply-and-2-more.md#frag-37f10607)
+- [`eq_one_of_reduceAt_eq_one`](../../../Shimura/HeckeTower/HeckeData.lean/51-eq_one_of_reduceAt_eq_one.md#frag-2c6ac158) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`reduction_eq_one_iff`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/35-reduction_eq_one_iff.md#frag-7463fed2) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 794b2444f249
 ## 1 · `intGL.toMatrix` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4d96627c3b1d noted=4d96627c3b1d -->

@@ -40,8 +40,8 @@ content_hash: 382db1d2764d
 - [`norm_sq_le_re_star_dotProduct_self`](../../../General/Analysis/GaussianIntegral.lean/10-star_dotProduct_self_eq_sum-and-2-more.md#frag-577baa7e) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 
 **Used by:**
-- [`MixedModel.exists_fockMoment_slice_le`](../../MixedModel/FockSections.lean/03-MixedModel.exists_fockMoment_slice_le.md#frag-139b2f4a) · `src/Lib/Weil/MixedModel/FockSections.lean`
 - [`pow_mul_realVac_mul_realVac_mul_exp_le`](13-pow_mul_realVac_mul_realVac_mul_exp_le.md#frag-728e3196)
+- [`MixedModel.exists_fockMoment_slice_le`](../../MixedModel/FockSections.lean/03-MixedModel.exists_fockMoment_slice_le.md#frag-139b2f4a) · `src/Lib/Weil/MixedModel/FockSections.lean`
 - [`exists_norm_fourier_coherent_le`](../../MixedModel/FockSections.lean/07-exists_norm_fourier_coherent_le.md#frag-f513c73b) · `src/Lib/Weil/MixedModel/FockSections.lean`
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 382db1d2764d
 ## 1 · `pow_mul_realVac_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5b6990d1aeb2 noted=5b6990d1aeb2 -->

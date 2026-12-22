@@ -52,8 +52,8 @@ content_hash: 907adb06b597
 - [`groupAlgAction`](../../../OneLift/TestedForms.lean/17-groupAlgAction-and-4-more.md#frag-9ba2df26) · `src/New/OneLift/TestedForms.lean`
 
 **Used by:**
-- [`exists_baseLevel`](21-exists_baseLevel.md#frag-4e0cbf49)
 - [`chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms`](07-chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms.md#frag-ed98481f)
+- [`exists_baseLevel`](21-exists_baseLevel.md#frag-4e0cbf49)
 <!-- /frag:links -->
 
 <a id="frag-b311be68"></a>

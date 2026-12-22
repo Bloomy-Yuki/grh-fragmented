@@ -43,17 +43,17 @@ content_hash: 7999ec556c0c
 - [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`encard_setOf_isNearTermAt_and_le_termLattice_le`](../FramesOverLattice.lean/19-encard_setOf_isNearTermAt_and_le_termLattice_le.md#frag-1b56b58f) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 - [`IsLabelledPair`](../Count.lean/04-IsLabelledPair.md#frag-456dc4a3) · `src/New/Spanning/RemainingTerms/Count.lean`
-- [`IsNearTermAt.eq_of_frameImage_eq`](../FrameCount.lean/04-IsNearTermAt.eq_of_frameImage_eq.md#frag-6fda3ffa) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 - [`sum_pairDiscriminant_inv_le_tsum`](../Count.lean/08-sum_pairDiscriminant_inv_le_tsum.md#frag-d5017eef) · `src/New/Spanning/RemainingTerms/Count.lean`
+- [`IsNearTermAt.eq_of_frameImage_eq`](../FrameCount.lean/04-IsNearTermAt.eq_of_frameImage_eq.md#frag-6fda3ffa) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`encard_setOf_isNearTermAt_and_le_termLattice_le`](../FramesOverLattice.lean/19-encard_setOf_isNearTermAt_and_le_termLattice_le.md#frag-554db678) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-acf7713b"></a>
 ## 1 · `IsNearTermAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=382211d94c74 noted=382211d94c74 -->

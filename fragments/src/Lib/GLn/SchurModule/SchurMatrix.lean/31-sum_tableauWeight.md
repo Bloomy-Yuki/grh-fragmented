@@ -47,7 +47,7 @@ content_hash: 47864285c368
 ## 1 · `sum_tableauWeight` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c8fe1fb04f95 noted=c8fe1fb04f95 -->

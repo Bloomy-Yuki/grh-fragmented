@@ -48,7 +48,7 @@ content_hash: ec37fddcab15
 ## 1 · `IsSqZeroExt.landsIn_of_comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=25471d900463 noted=25471d900463 -->

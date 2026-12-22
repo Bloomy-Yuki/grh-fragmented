@@ -51,7 +51,7 @@ content_hash: 5d249f19d7d7
 ## 1 · `gridParam_false` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3cd39339ed1f noted=3cd39339ed1f -->

@@ -43,15 +43,15 @@ content_hash: 10531f94d237
 - [`wittPairing`](02-wittPairing-and-1-more.md#frag-35113145)
 
 **Used by:**
-- [`wittPairing_mem_withOrders`](24-wittPairing_mem_withOrders.md#frag-9417896f)
 - [`wittPairing_mem_kisinAinf`](23-wittPairing_mem_kisinAinf.md#frag-b7e411a6)
+- [`wittPairing_mem_withOrders`](24-wittPairing_mem_withOrders.md#frag-9417896f)
 <!-- /frag:links -->
 
 <a id="frag-5e0efcb8"></a>
 ## 1 · `wittPairing_mem_saturateBy` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e6f5576a7bf3 noted=e6f5576a7bf3 -->

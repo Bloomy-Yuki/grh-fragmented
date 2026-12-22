@@ -44,17 +44,17 @@ content_hash: 87b5f971b5c2
 - [`renameRowsCols`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-8564cd82) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 
 **Used by:**
-- [`exists_mul_apply_eq_apply_matchedPoly`](18-exists_mul_apply_eq_apply_matchedPoly.md#frag-0b05af58)
-- [`exists_stdClassSum_eq_of_exchange`](22-exists_stdClassSum_eq_of_exchange.md#frag-64fc6e66)
 - [`realPairWeil_stackedDetProd`](10-realPairWeil_stackedDetProd.md#frag-902e5f90)
-- [`exists_mul_eq_circle_mean`](15-exists_mul_eq_circle_mean.md#frag-c865c617)
+- [`exists_mul_eq_circle_mean`](15-exists_mul_eq_circle_mean.md#frag-de2fc676)
+- [`exists_mul_apply_eq_apply_matchedPoly`](18-exists_mul_apply_eq_apply_matchedPoly.md#frag-5036c127)
+- [`exists_stdClassSum_eq_of_exchange`](22-exists_stdClassSum_eq_of_exchange.md#frag-64fc6e66)
 <!-- /frag:links -->
 
 <a id="frag-fd785be7"></a>
 ## 1 · `posFockVector` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f6bebec65784 noted=f6bebec65784 -->

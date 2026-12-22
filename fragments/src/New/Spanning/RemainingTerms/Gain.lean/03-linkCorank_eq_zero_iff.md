@@ -42,9 +42,9 @@ content_hash: e0dd89f07ed2
 - [`finrank_link`](../../Unfolding/Link.lean/33-finrank_link.md#frag-77baf999) · `src/New/Spanning/Unfolding/Link.lean`
 
 **Used by:**
+- [`torsionIndex_mul_discriminant_commonPart_le`](18-torsionIndex_mul_discriminant_commonPart_le.md#frag-a537ad11)
 - [`sum_termSize_mul_not_inSameLinkClass_le`](../Sum.lean/14-sum_termSize_mul_not_inSameLinkClass_le.md#frag-0311410f) · `src/New/Spanning/RemainingTerms/Sum.lean`
 - [`sum_termSize_mul_inSameLinkClass_le`](../Sum.lean/15-sum_termSize_mul_inSameLinkClass_le.md#frag-7ba0d009) · `src/New/Spanning/RemainingTerms/Sum.lean`
-- [`torsionIndex_mul_discriminant_commonPart_le`](18-torsionIndex_mul_discriminant_commonPart_le.md#frag-a537ad11)
 <!-- /frag:links -->
 
 <a id="frag-b11de893"></a>

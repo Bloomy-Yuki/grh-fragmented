@@ -48,7 +48,7 @@ content_hash: a6aceec4c0f2
 ## 1 · `gluedLift` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=89086d6aee80 noted=89086d6aee80 -->

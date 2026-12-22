@@ -46,8 +46,8 @@ content_hash: 00f16b5c9857
 - [`fittingIdeal.mul_mem_of_smul_mem`](22-fittingIdeal.mul_mem_of_smul_mem.md#frag-cb433509)
 
 **Used by:**
-- [`exists_mul_prod_X_mem_fittingIdeal`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/05-exists_mul_prod_X_mem_fittingIdeal.md#frag-4f547fc5) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
 - [`exists_mem_fittingIdeal_addVal_constantCoeff_le`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/03-exists_mem_fittingIdeal_addVal_constantCoeff_le.md#frag-b612f7c6) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
+- [`exists_mul_prod_X_mem_fittingIdeal`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/05-exists_mul_prod_X_mem_fittingIdeal.md#frag-4f547fc5) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
 <!-- /frag:links -->
 
 <a id="frag-ed68e838"></a>

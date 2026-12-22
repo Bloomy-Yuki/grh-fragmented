@@ -40,8 +40,8 @@ content_hash: 950672b51467
 - [`eval₂_mul_of_isHomogeneous`](../../../General/Geometry/ProjectiveSpace.lean/02-eval2_mul_of_isHomogeneous.md#frag-0b2f40a0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
-- [`IsHomogeneousSolution.aeval_eq_zero_of_transcendental`](06-IsHomogeneousSolution.aeval_eq_zero_of_transcendental.md#frag-4bf4d89b)
 - [`IsHomogeneousSolution.smul`, `evalForms_smul`](05-IsHomogeneousSolution.map-and-3-more.md#frag-5696e1cc)
+- [`IsHomogeneousSolution.aeval_eq_zero_of_transcendental`](06-IsHomogeneousSolution.aeval_eq_zero_of_transcendental.md#frag-4bf4d89b)
 - [`aeval_eq_zero_of_eliminated_forms`](12-aeval_eq_zero_of_eliminated_forms.md#frag-a7b1947a)
 - [`exists_isNoetherNormalization`](14-exists_isNoetherNormalization.md#frag-afb8b51f)
 - [`IsCoordsWithUnit.exists_universal_chart`](29-IsCoordsWithUnit.exists_universal_chart.md#frag-f2ab8aec)
@@ -51,7 +51,7 @@ content_hash: 950672b51467
 ## 1 · `aeval_smul_of_isHomogeneous` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9a9fc6361f11 noted=9a9fc6361f11 -->

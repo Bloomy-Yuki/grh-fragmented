@@ -54,7 +54,7 @@ content_hash: 226ccbdd0fe3
 ## 1 · `instWeilDataE` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b37cee854c06 noted=b37cee854c06 -->

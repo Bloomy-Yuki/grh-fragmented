@@ -57,7 +57,7 @@ content_hash: 69db24ff6c18
 ## 1 · `coneKernel_eq` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0276cb7dba19 noted=0276cb7dba19 -->

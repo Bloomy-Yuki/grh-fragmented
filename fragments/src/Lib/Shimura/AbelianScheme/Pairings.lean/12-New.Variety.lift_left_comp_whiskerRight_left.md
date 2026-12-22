@@ -47,7 +47,7 @@ content_hash: b0ad593bd490
 ## 1 · `New.Variety.lift_left_comp_whiskerRight_left` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fc5f8cc6ff04 noted=fc5f8cc6ff04 -->

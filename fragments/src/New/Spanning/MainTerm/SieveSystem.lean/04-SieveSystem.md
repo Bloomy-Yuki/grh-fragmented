@@ -38,25 +38,25 @@ content_hash: 76fab0783a43
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`SieveSystem.pi`](09-SieveSystem.pi.md#frag-0b44b3d2)
+- [`HasLocalBounds`](../../Bessel/Basic.lean/55-HasLocalBounds.md#frag-f8e27bee) · `src/New/Spanning/Bessel/Basic.lean`
+- [`IsFillingData.exists_intermediateGroup_sieveSystem`](../FiniteSieveSystem.lean/10-IsFillingData.exists_intermediateGroup_sieveSystem.md#frag-ad6b4b09) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
+- [`IsGlobalSieveSystem`](../GlobalSieve.lean/22-GlobalHead-and-6-more.md#frag-fa6966ff) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`sieve`](../GlobalSieve.lean/51-sieve.md#frag-1be5e5c9) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`SieveSystem.integrable_mul_update`, `SieveSystem.integrable_update`, `SieveSystem.integral_update`, `SieveSystem.norm_integral_mul_update_le`](08-SieveSystem.integrable_mul_update-and-3-more.md#frag-f69b7f1f)
+- [`SieveSystem.pi`](09-SieveSystem.pi.md#frag-0b44b3d2)
 - [`SieveSystem.integrable_sum_update`, `SieveSystem.integral_sum_update`](10-SieveSystem.integrable_sum_update-and-1-more.md#frag-2f940862)
-- [`SieveSystem.integrable_update`, `SieveSystem.integral_update`, `SieveSystem.norm_integral_mul_update_le`, `SieveSystem.integrable_mul_update`](08-SieveSystem.integrable_mul_update-and-3-more.md#frag-3106d0ab)
+- [`SieveSystem.norm_integral_mul_sum_update_le`](11-SieveSystem.norm_integral_mul_sum_update_le.md#frag-a913eb08)
+- [`SieveSystem.integrable_and_integral_sum_update`](12-SieveSystem.integrable_and_integral_sum_update.md#frag-a291e2b2)
 - [`SieveSystem.sum_nonneg`](13-SieveSystem.sum_nonneg.md#frag-3208624d)
 - [`SieveSystem.lowerSemicontinuousAt_sum`](14-SieveSystem.lowerSemicontinuousAt_sum.md#frag-9c3d10a0)
-- [`SieveSystem.integrable_and_integral_sum_update`](12-SieveSystem.integrable_and_integral_sum_update.md#frag-a291e2b2)
 - [`SieveSystem.sum_nonneg_and_lowerSemicontinuousAt`](15-SieveSystem.sum_nonneg_and_lowerSemicontinuousAt.md#frag-a2b45669)
-- [`SieveSystem.norm_integral_mul_sum_update_le`](11-SieveSystem.norm_integral_mul_sum_update_le.md#frag-a913eb08)
-- [`IsFillingData.exists_intermediateGroup_sieveSystem`](../FiniteSieveSystem.lean/10-IsFillingData.exists_intermediateGroup_sieveSystem.md#frag-ad6b4b09) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
-- [`HasLocalBounds`](../../Bessel/Basic.lean/55-HasLocalBounds.md#frag-f8e27bee) · `src/New/Spanning/Bessel/Basic.lean`
-- [`IsGlobalSieveSystem`](../GlobalSieve.lean/22-GlobalHead-and-6-more.md#frag-fa6966ff) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 <!-- /frag:links -->
 
 <a id="frag-99289dff"></a>
 ## 1 · `SieveSystem` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=993e24f2722c noted=993e24f2722c -->

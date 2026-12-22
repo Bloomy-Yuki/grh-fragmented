@@ -39,33 +39,33 @@ content_hash: f5fedb957c4c
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`IsKummerMap`](28-IsKummerMap.md#frag-00df526d)
-- [`exists_apply_eq_nsmul_of_mem_evenClasses`](38-exists_apply_eq_nsmul_of_mem_evenClasses.md#frag-0b2d2101)
-- [`cyclotomicChar_toGalPlus`, `toGalPlus_mem_inertiaGroup_iff`, `index_range_toGalPlus`, `notMem_range_toGalPlus`, `isOpenEmbedding_toGalPlus` …](06-isOpenEmbedding_toGalPlus-and-8-more.md#frag-0b580b67)
-- [`exists_apply_toGalPlus_eq_ofZMod`](42-exists_apply_toGalPlus_eq_ofZMod.md#frag-0df87111)
-- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d)
-- [`inertiaGroup_le_range_toGalPlus`](12-inertiaGroup_le_range_toGalPlus.md#frag-1c925ea0)
-- [`toGalPlus_ofGalPlus_of_mem`, `toGalPlus_ofGalPlus`, `toGalPlus_ofGalPlus_of_notMem`, `ofGalPlus_toGalPlus`](09-toGalPlus_ofGalPlus-and-3-more.md#frag-2d865776)
-- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
-- [`IsKummerMap.hasKummerType`](32-IsKummerMap.hasKummerType.md#frag-5ff3ab72)
-- [`IsKummerMap.sum_eq_zero`](36-IsKummerMap.sum_eq_zero.md#frag-65c01213)
-- [`toGalPlus_mem_cyclotomicKerPlus_iff`](17-toGalPlus_mem_cyclotomicKerPlus_iff.md#frag-7c83037c)
-- [`card_reductions_le`](44-card_reductions_le.md#frag-857f39af)
-- [`ofGalPlus_mem_inertiaAbove`](13-ofGalPlus_mem_inertiaAbove.md#frag-abd8747e)
+- [`isOpenEmbedding_toGalPlus`, `index_range_toGalPlus`, `isFrob_toGalPlus_iff`, `toGalPlus_mem_inertiaGroup_iff`, `cyclotomicChar_toGalPlus` …](06-isOpenEmbedding_toGalPlus-and-8-more.md#frag-b83af8e9)
 - [`exists_toGalPlus_eq_ite`](07-exists_toGalPlus_eq_ite.md#frag-b8f70751)
-- [`exists_isTameGeneratorFor_toGalPlus`](37-exists_isTameGeneratorFor_toGalPlus.md#frag-b992548a)
-- [`cyclotomicPlusMod_eq_one_of_mem_decompGroup`](26-cyclotomicPlusMod_eq_one_of_mem_decompGroup.md#frag-ba418c2e)
+- [`toGalPlus_ofGalPlus`, `toGalPlus_ofGalPlus_of_mem`, `toGalPlus_ofGalPlus_of_notMem`, `ofGalPlus_toGalPlus`](09-toGalPlus_ofGalPlus-and-3-more.md#frag-34186c83)
 - [`continuous_ofGalPlus`](10-continuous_ofGalPlus.md#frag-c9c10d25)
 - [`ofGalPlus_mul_eq_or`](11-ofGalPlus_mul_eq_or.md#frag-d81c55b4)
+- [`inertiaGroup_le_range_toGalPlus`](12-inertiaGroup_le_range_toGalPlus.md#frag-b312dd0e)
+- [`ofGalPlus_mem_inertiaAbove`](13-ofGalPlus_mem_inertiaAbove.md#frag-abd8747e)
 - [`cyclotomicKerPlus`](16-cyclotomicKerPlus.md#frag-df404b76)
+- [`toGalPlus_mem_cyclotomicKerPlus_iff`](17-toGalPlus_mem_cyclotomicKerPlus_iff.md#frag-7c83037c)
 - [`exists_isFrob_familyPlace`](23-exists_familyPlace_eq-and-2-more.md#frag-e31c3ac4)
+- [`cyclotomicPlusMod_eq_one_of_mem_decompGroup`](26-cyclotomicPlusMod_eq_one_of_mem_decompGroup.md#frag-ba418c2e)
+- [`IsKummerMap`](28-IsKummerMap.md#frag-00df526d)
+- [`IsKummerMap.hasKummerType`](32-IsKummerMap.hasKummerType.md#frag-5ff3ab72)
+- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d)
+- [`IsKummerMap.sum_eq_zero`](36-IsKummerMap.sum_eq_zero.md#frag-65c01213)
+- [`exists_isTameGeneratorFor_toGalPlus`](37-exists_isTameGeneratorFor_toGalPlus.md#frag-b992548a)
+- [`exists_apply_eq_nsmul_of_mem_evenClasses`](38-exists_apply_eq_nsmul_of_mem_evenClasses.md#frag-0b2d2101)
+- [`exists_apply_toGalPlus_eq_ofZMod`](42-exists_apply_toGalPlus_eq_ofZMod.md#frag-2d67eb02)
+- [`card_reductions_le`](44-card_reductions_le.md#frag-857f39af)
+- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
 <!-- /frag:links -->
 
 <a id="frag-eb5ff756"></a>
 ## 1 · `toGalPlus` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c01dcf51a6cc noted=c01dcf51a6cc -->

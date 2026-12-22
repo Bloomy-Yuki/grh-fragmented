@@ -51,15 +51,15 @@ content_hash: 1831e2e2304b
 
 **Used by:**
 - [`testColumn_injective`](12-testColumn_injective.md#frag-70cafab8)
-- [`isTestForm_trivialLiftClassSum_pointForm`](14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea)
 - [`inner_pointForm_kernelForm`](13-inner_pointForm_kernelForm.md#frag-d80bddda)
+- [`isTestForm_trivialLiftClassSum_pointForm`](14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea)
 <!-- /frag:links -->
 
 <a id="frag-592fc122"></a>
 ## 1 · `testColumn` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=96380f13fbd6 noted=96380f13fbd6 -->

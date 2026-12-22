@@ -43,16 +43,16 @@ content_hash: cbd079daa12b
 - [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
-- [`IsEdgePairing.edgeHeckeOperator_regroup`](../ElementaryDivisorTheorem.lean/39-IsEdgePairing.edgeHeckeOperator_regroup.md#frag-71f877fb) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`apply_mem_allEdgesForms`](34-apply_mem_allEdgesForms.md#frag-adf78ee6)
 - [`dvd_depthScaling_mulVec_of_dvd_edgeRestriction`](33-dvd_depthScaling_mulVec_of_dvd_edgeRestriction.md#frag-c7b7fb1a)
+- [`apply_mem_allEdgesForms`](34-apply_mem_allEdgesForms.md#frag-adf78ee6)
+- [`IsEdgePairing.edgeHeckeOperator_regroup`](../ElementaryDivisorTheorem.lean/39-IsEdgePairing.edgeHeckeOperator_regroup.md#frag-71f877fb) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-3012a50e"></a>
 ## 1 · `edgeRestriction_mulVec_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9fbe2b736a55 noted=9fbe2b736a55 -->

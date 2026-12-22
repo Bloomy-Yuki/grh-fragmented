@@ -41,8 +41,8 @@ content_hash: 722864c8ac7c
 - [`IsHermitianInvolution.det_ne_zero`](../../../General/LinearAlgebra/HermitianMatrices.lean/15-IsHermitianInvolution.det_ne_zero.md#frag-420a7f85) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`measurableEmbedding_cayleyChart`](24-measurableEmbedding_cayleyChart.md#frag-43708ecb)
 - [`lintegral_openOrbit_le`](../../FlenstedJensen/FlagDensities.lean/15-lintegral_openOrbit_le.md#frag-635e19c3) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`measurableEmbedding_cayleyChart`](24-measurableEmbedding_cayleyChart.md#frag-43708ecb)
 - [`lintegral_comp_le_haarU`](31-lintegral_comp_le_haarU.md#frag-a62c9828)
 - [`injOn_cayleyChart_mul`](../GramPolar.lean/14-injOn_cayleyChart_mul.md#frag-abd542a1) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 <!-- /frag:links -->
@@ -51,7 +51,7 @@ content_hash: 722864c8ac7c
 ## 1 · `cayleyChart_injOn` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=85a3c2c26d60 noted=85a3c2c26d60 -->

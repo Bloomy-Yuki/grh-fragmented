@@ -45,7 +45,7 @@ content_hash: 7346a4ec2f37
 ## 1 · `New.toReal_inv_mul_mul_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=29ca234a2feb noted=29ca234a2feb -->

@@ -41,19 +41,19 @@ content_hash: 27b88bfa9dff
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`New.Variety.exists_landsIn_smoothOfRelativeDimension`](../../../General/Geometry/SmoothnessCriterion.lean/19-New.Variety.exists_landsIn_smoothOfRelativeDimension.md#frag-18d7985d) · `src/Lib/General/Geometry/SmoothnessCriterion.lean`
-- [`exists_mem_eventually_specializes`](../../../General/Geometry/GaloisCovers.lean/09-exists_mem_eventually_specializes.md#frag-b644b0a8) · `src/Lib/General/Geometry/GaloisCovers.lean`
-- [`fst_comp`](../../Uniformisation/HolomorphicFamilies.lean/21-fst_comp.md#frag-b893a2c7) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
-- [`unique`](../../Uniformisation/HolomorphicFamilies.lean/19-landsIn-and-3-more.md#frag-bfb3ee7d) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`exists_countable_residue_point`](../../../General/Geometry/GaloisCovers.lean/07-exists_countable_residue_point.md#frag-cbb6e315) · `src/Lib/General/Geometry/GaloisCovers.lean`
+- [`exists_mem_eventually_specializes`](../../../General/Geometry/GaloisCovers.lean/09-exists_mem_eventually_specializes.md#frag-b644b0a8) · `src/Lib/General/Geometry/GaloisCovers.lean`
+- [`New.Variety.exists_landsIn_smoothOfRelativeDimension`](../../../General/Geometry/SmoothnessCriterion.lean/19-New.Variety.exists_landsIn_smoothOfRelativeDimension.md#frag-18d7985d) · `src/Lib/General/Geometry/SmoothnessCriterion.lean`
 - [`smooth_of_allSpecializeTo_isReduced`](../../ThetaModuli/FamilyFromPoints.lean/05-smooth_of_allSpecializeTo_isReduced.md#frag-d873422d) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`unique`](../../Uniformisation/HolomorphicFamilies.lean/19-landsIn-and-3-more.md#frag-bfb3ee7d) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`fst_comp`](../../Uniformisation/HolomorphicFamilies.lean/21-fst_comp.md#frag-b893a2c7) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 <!-- /frag:links -->
 
 <a id="frag-d166fc19"></a>
 ## 1 · `exists_isAffineOpen_landsIn` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8779e580d2ee noted=8779e580d2ee -->

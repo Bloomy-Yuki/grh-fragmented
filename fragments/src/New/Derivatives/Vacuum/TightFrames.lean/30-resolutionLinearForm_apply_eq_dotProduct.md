@@ -48,7 +48,7 @@ content_hash: 2f3cec4e1b37
 ## 1 · `resolutionLinearForm_apply_eq_dotProduct` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=10fdd0f55f58 noted=10fdd0f55f58 -->

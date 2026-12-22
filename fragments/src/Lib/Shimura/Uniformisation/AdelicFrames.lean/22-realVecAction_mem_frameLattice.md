@@ -48,10 +48,10 @@ content_hash: c0c2960251bb
 - [`realVecAction_toRealVectors`](21-ker_frameTorsionClass_one-and-6-more.md#frag-723a0804)
 
 **Used by:**
-- [`IsFixedPair.conj`](../../Transfer/Lefschetz.lean/11-IsFixedPair.conj.md#frag-47f9bc99) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`relIndex_comap_one_sub_two_smul`](../../Transfer/Lefschetz.lean/04-relIndex_comap_one_sub_two_smul.md#frag-7cb0465d) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`exists_isIsogenyOfMatrix`](../TorusModel.lean/18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`GraphClosure.exists_level_point_eq`](../../IntegralModel/UniversalFamily.lean/28-GraphClosure.exists_level_point_eq.md#frag-e8e0125c) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`relIndex_comap_one_sub_two_smul`](../../Transfer/Lefschetz.lean/04-relIndex_comap_one_sub_two_smul.md#frag-7cb0465d) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`IsFixedPair.conj`](../../Transfer/Lefschetz.lean/11-IsFixedPair.conj.md#frag-47f9bc99) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`exists_isIsogenyOfMatrix`](../TorusModel.lean/18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-0aea0b30"></a>

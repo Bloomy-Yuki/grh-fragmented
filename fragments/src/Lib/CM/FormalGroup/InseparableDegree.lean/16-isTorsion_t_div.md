@@ -48,7 +48,7 @@ content_hash: 90dcd37ace02
 ## 1 · `isTorsion_t_div` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8a18efe86934 noted=8a18efe86934 -->

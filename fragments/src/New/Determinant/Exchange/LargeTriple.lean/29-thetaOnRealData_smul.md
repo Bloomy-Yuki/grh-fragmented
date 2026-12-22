@@ -52,7 +52,7 @@ content_hash: 18d910a3034c
 ## 1 · `thetaOnRealData_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0a57736b7e4c noted=0a57736b7e4c -->

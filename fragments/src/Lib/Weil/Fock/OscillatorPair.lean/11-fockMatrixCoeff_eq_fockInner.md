@@ -49,8 +49,8 @@ content_hash: 4b71da3fbb66
 - [`fockInner_X_mul`](../PolynomialVectors.lean/09-fockInner_X_mul.md#frag-ebcab492) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 
 **Used by:**
-- [`fockInner_detTwist_pos`](19-fockInner_detTwist_pos.md#frag-138cce75)
 - [`polyMatrixCoeff_eq_holMinorsPi_mul_conj`](../../../SiegelWeil/Reproduction.lean/04-polyMatrixCoeff_eq_holMinorsPi_mul_conj.md#frag-a093012b) · `src/Lib/SiegelWeil/Reproduction.lean`
+- [`fockInner_detTwist_pos`](19-fockInner_detTwist_pos.md#frag-138cce75)
 <!-- /frag:links -->
 
 <a id="frag-581ee201"></a>

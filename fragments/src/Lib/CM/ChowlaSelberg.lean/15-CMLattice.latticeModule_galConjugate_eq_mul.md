@@ -46,15 +46,15 @@ content_hash: bdcb35fdb31f
 - [`QuadField.scaledIdeal_inv_mul_le_iff`](12-QuadField.scaledIdeal_inv_mul_le_iff.md#frag-157bccd8)
 
 **Used by:**
-- [`CMLattice.chowla_selberg`](20-CMLattice.chowla_selberg.md#frag-dd2c77fa)
 - [`CMLattice.prod_area_mul_norm_disc_galConjugate`](19-CMLattice.prod_area_mul_norm_disc_galConjugate.md#frag-f24f7256)
+- [`CMLattice.chowla_selberg`](20-CMLattice.chowla_selberg.md#frag-dd2c77fa)
 <!-- /frag:links -->
 
 <a id="frag-77556591"></a>
 ## 1 · `CMLattice.latticeModule_galConjugate_eq_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cd0c35bf4257 noted=cd0c35bf4257 -->

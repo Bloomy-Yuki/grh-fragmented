@@ -41,21 +41,21 @@ content_hash: e977dc987a63
 - [`aeval_semiconj`](../../../General/LinearAlgebra/MatrixPolynomials.lean/09-aeval_semiconj-and-1-more.md#frag-a6a5047a) · `src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`
 
 **Used by:**
-- [`exists_norm_partialKernel_spanStabilizer_le`](../Convergence.lean/20-exists_norm_partialKernel_spanStabilizer_le.md#frag-01053e3b) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
-- [`mem_spanStabilizer_iff`](09-mem_spanStabilizer_iff.md#frag-0eadf25d)
-- [`charpoly_radical_mul`](13-charpoly_radical_mul.md#frag-10ccdb7b)
-- [`not_irreducible_charpoly`](12-not_irreducible_charpoly.md#frag-335b235b)
-- [`exists_norm_tsum_polyTerm_le`](../Convergence.lean/21-exists_norm_tsum_polyTerm_le.md#frag-61d53c08) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
-- [`orthogonal_mul`](10-orthogonal_mul.md#frag-66eb7010)
-- [`mem_spanStabilizer`, `mem_spanStabilizer_of_mem_dilationGroup`](05-gram_eq_zero_symm-and-4-more.md#frag-7a5cba10)
 - [`exists_tsum_enorm_kernelTerm_le_of_notMem`](../Convergence.lean/18-exists_tsum_enorm_kernelTerm_le_of_notMem.md#frag-bf8f697b) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
+- [`exists_norm_partialKernel_spanStabilizer_le`](../Convergence.lean/20-exists_norm_partialKernel_spanStabilizer_le.md#frag-01053e3b) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
+- [`exists_norm_tsum_polyTerm_le`](../Convergence.lean/21-exists_norm_tsum_polyTerm_le.md#frag-61d53c08) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
+- [`mem_spanStabilizer`, `mem_spanStabilizer_of_mem_dilationGroup`](05-gram_eq_zero_symm-and-4-more.md#frag-7a5cba10)
+- [`mem_spanStabilizer_iff`](09-mem_spanStabilizer_iff.md#frag-0eadf25d)
+- [`orthogonal_mul`](10-orthogonal_mul.md#frag-66eb7010)
+- [`not_irreducible_charpoly`](12-not_irreducible_charpoly.md#frag-335b235b)
+- [`charpoly_radical_mul`](13-charpoly_radical_mul.md#frag-10ccdb7b)
 <!-- /frag:links -->
 
 <a id="frag-0dc57e1b"></a>
 ## 1 · `spanStabilizer` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e0a2df6014de noted=e0a2df6014de -->

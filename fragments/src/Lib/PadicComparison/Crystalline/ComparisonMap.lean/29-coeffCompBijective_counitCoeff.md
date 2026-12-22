@@ -54,7 +54,7 @@ content_hash: dc5678aafd5e
 ## 1 · `coeffCompBijective_counitCoeff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=66c97515d0c9 noted=66c97515d0c9 -->

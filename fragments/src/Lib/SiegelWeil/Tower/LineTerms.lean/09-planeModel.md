@@ -41,19 +41,19 @@ content_hash: 12a55a5dc5e4
 - [`removePlanes`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-57662bf2) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 
 **Used by:**
-- [`frameAt_lineTermSplitting`](15-frameAt_lineTermSplitting.md#frag-524c78a6)
 - [`planeSplitting_iAdelic_mul_planeModel_lAdelic`](10-planeSplitting_iAdelic_mul_planeModel_lAdelic.md#frag-7089b88b)
-- [`lineTerm_eq_slice`](14-lineTerm_eq_slice.md#frag-72b16fc7)
 - [`lineTerm_eq_comp_zeroTerm`](11-lineTerm_eq_comp_zeroTerm.md#frag-8add3670)
 - [`tsum_lineTerm`](12-tsum_lineTerm.md#frag-a19a38d7)
 - [`lineTermSplitting`](13-lineTermSplitting-and-1-more.md#frag-f4321768)
+- [`lineTerm_eq_slice`](14-lineTerm_eq_slice.md#frag-72b16fc7)
+- [`frameAt_lineTermSplitting`](15-frameAt_lineTermSplitting.md#frag-524c78a6)
 <!-- /frag:links -->
 
 <a id="frag-a2a1fad5"></a>
 ## 1 · `planeModel` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=39587de4310f noted=39587de4310f -->

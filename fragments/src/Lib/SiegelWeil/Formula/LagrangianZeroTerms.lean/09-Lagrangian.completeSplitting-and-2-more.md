@@ -44,13 +44,13 @@ content_hash: b820f2da4e86
 
 **Used by:**
 - [`Lagrangian.lagrangian_chosenSplitting`](10-Lagrangian.lagrangian_chosenSplitting.md#frag-2ffbcd05)
-- [`New.SiegelWeil.tendsto_zeroTerm_of_notMem`](../WeilRange.lean/11-New.SiegelWeil.tendsto_zeroTerm_of_notMem.md#frag-37262b23) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`New.SiegelWeil.exists_zeroTerm_transferPoint_eq`](36-New.SiegelWeil.exists_zeroTerm_transferPoint_eq.md#frag-6a91f151)
+- [`New.SiegelWeil.tendsto_zeroTerm_of_notMem`](../WeilRange.lean/11-New.SiegelWeil.tendsto_zeroTerm_of_notMem.md#frag-37262b23) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`exists_graph_eq_of_zeroTerm_ne_zero`](../../RallisInner/Doubling.lean/15-exists_graph_eq_of_zeroTerm_ne_zero.md#frag-7b262a4e) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`Lagrangian.zeroTerm`](11-Lagrangian.zeroTerm.md#frag-096c5f7b)
-- [`exists_summable_zeroTerm_bound`](../WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-0e932094) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`exists_lagrangian_equiv_containing`](18-exists_lagrangian_equiv_containing.md#frag-8e3a79c9)
 - [`lagrangian_isometrySplitting_comp_eq`](../WeilRange.lean/07-lagrangian_isometrySplitting_comp_eq.md#frag-91cb8921) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`exists_summable_zeroTerm_bound`](../WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-0e932094) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 <!-- /frag:links -->
 
 <a id="frag-e9280fbc"></a>

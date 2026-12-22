@@ -50,7 +50,7 @@ content_hash: 90355d6da1aa
 ## 1 · `New.Orbital.IsConeSeriesMultiple` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e7a8dd77c44 noted=7e7a8dd77c44 -->

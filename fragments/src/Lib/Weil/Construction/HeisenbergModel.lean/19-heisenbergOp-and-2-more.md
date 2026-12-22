@@ -43,49 +43,49 @@ content_hash: a47623d892b5
 - [`heisenbergRep`](18-heisenbergRep.md#frag-d04fe2e9)
 
 **Used by:**
-- [`exists_lift`](36-exists_lift.md#frag-003361c1)
-- [`integrated_vacElem`, `hom_ext`, `map_eq_integral`, `integrated_apply_eq_integral`](33-Rep.map_integrated-and-4-more.md#frag-054127e4)
 - [`heisenbergOp_apply`, `vacElem_apply`, `valueAt_apply`](22-valueAt_apply-and-2-more.md#frag-1d8c8658)
-- [`integrated_moveBy_vacElem_eq_smul`](../WeilOperators.lean/05-integrated_moveBy_vacElem_eq_smul.md#frag-1f393aa1) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`IsVacuum.wiener_bound`](../WeilOperators.lean/21-IsVacuum.wiener_bound.md#frag-239e8d4d) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`continuous_weilRep`](../WeilOperators.lean/18-continuous_weilRep.md#frag-2fca1927) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`integral_form_eq_mul_modelInner`](37-integral_form_eq_mul_modelInner.md#frag-41977d54)
-- [`modelInner_weilOp`](../WeilOperators.lean/10-modelInner_weilOp.md#frag-489e6904) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`Rep.integrated_heisenbergOp`](32-Rep.integrated_heisenbergOp.md#frag-5fa7bbb8)
-- [`weilOp_inv_mul_weilOp_mul_weilOp`](../WeilOperators.lean/06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-622e0045) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`modelInner_heisenbergOp_vacElem`](26-modelInner_heisenbergOp_vacElem.md#frag-6814432f)
-- [`OrthogonalSum.exists_restriction`](../WeilOperators.lean/32-OrthogonalSum.exists_restriction.md#frag-6e578590) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`modelInner_heisenbergOp`](25-modelInner_heisenbergOp.md#frag-7c5541f8)
+- [`modelInner_heisenbergOp_vacElem`](26-modelInner_heisenbergOp_vacElem.md#frag-6814432f)
+- [`Rep.integrated_heisenbergOp`](32-Rep.integrated_heisenbergOp.md#frag-5fa7bbb8)
+- [`integrated_vacElem`, `map_eq_integral`, `hom_ext`, `integrated_apply_eq_integral`](33-Rep.map_integrated-and-4-more.md#frag-054127e4)
 - [`eq_smul_one_of_commute`](35-eq_smul_one_of_commute.md#frag-8ed90631)
-- [`weilRep_heisenbergOp`, `weilRep_eq_integral`](../WeilOperators.lean/14-weilRep_heisenbergOp-and-2-more.md#frag-9089e016) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`OrthogonalSum.heisenbergOp_tmul`, `OrthogonalSum.heisenbergOp_equiv_vacElem`](../WeilOperators.lean/31-OrthogonalSum.heisenbergOp_tmul-and-1-more.md#frag-a206826a) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`exists_lift`](36-exists_lift.md#frag-003361c1)
+- [`integral_form_eq_mul_modelInner`](37-integral_form_eq_mul_modelInner.md#frag-c2f72a24)
 - [`form_eq_mul_modelInner`](38-form_eq_mul_modelInner.md#frag-cfe002c6)
 - [`map_integrated_moveBy`, `modelInner_vacElem`](../WeilOperators.lean/04-map_integrated_moveBy-and-1-more.md#frag-e55e0fe8) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`cocycleRadical`](../WeilOperators.lean/11-cocycleRadical.md#frag-04241fbd) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`exists_isThetaFunctional`](../AdelicRepresentation.lean/35-exists_isThetaFunctional.md#frag-0443393e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`IsThetaFunctional.comp`](../AdelicRepresentation.lean/41-IsThetaFunctional.comp.md#frag-057dac31) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`integrated_moveBy_vacElem_eq_smul`](../WeilOperators.lean/05-integrated_moveBy_vacElem_eq_smul.md#frag-1f393aa1) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`weilOp_inv_mul_weilOp_mul_weilOp`](../WeilOperators.lean/06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-622e0045) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`modelInner_weilOp`](../WeilOperators.lean/10-modelInner_weilOp.md#frag-489e6904) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`weilRep_heisenbergOp`, `weilRep_eq_integral`](../WeilOperators.lean/14-weilRep_heisenbergOp-and-2-more.md#frag-9089e016) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`continuous_weilRep`](../WeilOperators.lean/18-continuous_weilRep.md#frag-2fca1927) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`IsVacuum.wiener_bound`](../WeilOperators.lean/21-IsVacuum.wiener_bound.md#frag-239e8d4d) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`OrthogonalSum.heisenbergOp_tmul`, `OrthogonalSum.heisenbergOp_equiv_vacElem`](../WeilOperators.lean/31-OrthogonalSum.heisenbergOp_tmul-and-1-more.md#frag-a206826a) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`OrthogonalSum.exists_restriction`](../WeilOperators.lean/32-OrthogonalSum.exists_restriction.md#frag-6e578590) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`dataInner_vacElem_omega_vacElem`](../AdelicRepresentation.lean/18-dataInner_vacElem_omega_vacElem.md#frag-b4c16f73) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`IsThetaFunctional`](../AdelicRepresentation.lean/25-IsRatInvariant-and-1-more.md#frag-0e4aa9a1) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`IsThetaFunctional.quotMean_eq_one`](../AdelicRepresentation.lean/26-IsThetaFunctional.isRatInvariant-and-1-more.md#frag-2502b5b8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`isThetaFunctional_rawTheta`](../AdelicRepresentation.lean/44-isThetaFunctional_rawTheta.md#frag-2788c67c) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`norm_weilRep_le`](../WeilOperators.lean/17-norm_weilRep_le.md#frag-3f8703ce) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`conj_delta_mul_weilRep_vacElem`](../WeilOperators.lean/16-conj_delta_mul_weilRep_vacElem.md#frag-83e403f6) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`exists_eq_apply_smul`](../AdelicRepresentation.lean/36-exists_eq_apply_smul.md#frag-91dd599f) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`quotMean_eq_mul_modelInner`](../AdelicRepresentation.lean/30-quotMean_eq_mul_modelInner.md#frag-9e7d3c45) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`hasSum_modelInner`](../AdelicRepresentation.lean/31-hasSum_modelInner.md#frag-c7141ac4) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`exists_isThetaFunctional`](../AdelicRepresentation.lean/35-exists_isThetaFunctional.md#frag-0443393e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`exists_eq_apply_smul`](../AdelicRepresentation.lean/36-exists_eq_apply_smul.md#frag-91dd599f) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`lineTheta`](../AdelicRepresentation.lean/39-lineTheta.md#frag-d8377db7) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`exists_isThetaFunctional_signedSpace`](../AdelicRepresentation.lean/40-exists_isThetaFunctional_signedSpace.md#frag-fd8c7fd9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`IsThetaFunctional.comp`](../AdelicRepresentation.lean/41-IsThetaFunctional.comp.md#frag-057dac31) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`isThetaFunctional_rawTheta`](../AdelicRepresentation.lean/44-isThetaFunctional_rawTheta.md#frag-2788c67c) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`omega_integrated`](../VacuumProjections.lean/15-omega_integrated.md#frag-a081f1ce) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`weilOp`](../WeilOperators.lean/02-weilOp.md#frag-fe7061a9) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`cocycleRadical`](../WeilOperators.lean/11-cocycleRadical.md#frag-04241fbd) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`conj_delta_mul_weilRep_vacElem`](../WeilOperators.lean/16-conj_delta_mul_weilRep_vacElem.md#frag-83e403f6) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`norm_weilRep_le`](../WeilOperators.lean/17-norm_weilRep_le.md#frag-3f8703ce) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`OrthogonalSum.tmul`](../WeilOperators.lean/22-Rep.left-and-2-more.md#frag-e3e39053) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`OrthogonalSum.tmul_apply`](../WeilOperators.lean/25-OrthogonalSum.tmul_apply.md#frag-a1c99129) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`OrthogonalSum.tmul_vacElem`](../WeilOperators.lean/30-OrthogonalSum.tmul_vacElem.md#frag-a6e87acd) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`slice_integrated`](../../MixedModel/Slices.lean/08-slice_integrated.md#frag-abfb1a7b) · `src/Lib/Weil/MixedModel/Slices.lean`
-- [`dataInner_vacElem_omega_vacElem`](../AdelicRepresentation.lean/18-dataInner_vacElem_omega_vacElem.md#frag-b4c16f73) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`exists_isThetaFunctional_signedSpace`](../AdelicRepresentation.lean/40-exists_isThetaFunctional_signedSpace.md#frag-c62b714d) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`hasSum_modelInner`](../AdelicRepresentation.lean/31-hasSum_modelInner.md#frag-c7141ac4) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`lineTheta`](../AdelicRepresentation.lean/39-lineTheta.md#frag-d8377db7) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`OrthogonalSum.tmul`](../WeilOperators.lean/22-Rep.left-and-2-more.md#frag-e3e39053) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`weilOp`](../WeilOperators.lean/02-weilOp.md#frag-fe7061a9) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`valueAt_zero_polyVector_glOp_one`](../../Fock/PolynomialVectors.lean/16-valueAt_zero_polyVector_glOp_one.md#frag-144aef0e) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
-- [`piTensor`](../../Fock/Basic.lean/33-piTensor.md#frag-8746ce8b) · `src/Lib/Weil/Fock/Basic.lean`
 - [`modelInner`](21-modelInner.md#frag-90af4dad)
 - [`integrated_eq_smul`](34-integrated_eq_smul.md#frag-af608f49)
+- [`piTensor`](../../Fock/Basic.lean/33-piTensor.md#frag-8746ce8b) · `src/Lib/Weil/Fock/Basic.lean`
+- [`valueAt_zero_polyVector_glOp_one`](../../Fock/PolynomialVectors.lean/16-valueAt_zero_polyVector_glOp_one.md#frag-144aef0e) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 - [`fockMoment_integral_le`](../../Fock/WeightedNorms.lean/09-fockMoment_integral_le.md#frag-b4ba2b18) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`integral_piTensor_eq_integratedRep`](../../Lift.lean/17-integral_piTensor_eq_integratedRep.md#frag-b830682c) · `src/Lib/Weil/Lift.lean`
 <!-- /frag:links -->

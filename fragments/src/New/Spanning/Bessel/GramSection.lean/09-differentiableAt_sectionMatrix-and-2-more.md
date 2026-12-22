@@ -46,12 +46,12 @@ content_hash: a61dd53f8822
 - [`conjTranspose_mem_openCell_iff`](05-mem_openCell-and-2-more.md#frag-199d225e)
 
 **Used by:**
-- [`New.RealPlace.exists_hasDerivAt_gramSection_mul_norm_le`](../SobolevBound.lean/07-New.RealPlace.exists_hasDerivAt_gramSection_mul_norm_le.md#frag-4c2730c6) · `src/New/Spanning/Bessel/SobolevBound.lean`
 - [`measurable_gramSection`](28-measurable_gramSection.md#frag-e380e253)
-- [`norm_inv_sqrt_one_sub_invCorner_mul_le`](12-norm_inv_sqrt_one_sub_invCorner_mul_le.md#frag-312005c9)
+- [`New.RealPlace.exists_hasDerivAt_gramSection_mul_norm_le`](../SobolevBound.lean/07-New.RealPlace.exists_hasDerivAt_gramSection_mul_norm_le.md#frag-4c2730c6) · `src/New/Spanning/Bessel/SobolevBound.lean`
 - [`norm_sqrt_one_sub_invCorner_mul_le`](11-norm_sqrt_one_sub_invCorner_mul_le.md#frag-aee6b64d)
-- [`norm_sectionMatrix_le_pow`](13-norm_sectionMatrix_le_pow.md#frag-249da0c1)
+- [`norm_inv_sqrt_one_sub_invCorner_mul_le`](12-norm_inv_sqrt_one_sub_invCorner_mul_le.md#frag-312005c9)
 - [`norm_sectionCoeff_le`](10-norm_sectionCoeff_le.md#frag-a5ba9d39)
+- [`norm_sectionMatrix_le_pow`](13-norm_sectionMatrix_le_pow.md#frag-249da0c1)
 <!-- /frag:links -->
 
 <a id="frag-2ee6790d"></a>

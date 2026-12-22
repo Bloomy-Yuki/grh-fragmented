@@ -52,7 +52,7 @@ content_hash: 284bf29497aa
 ## 1 · `besselRealEquiv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1397b2fe8fb2 noted=1397b2fe8fb2 -->

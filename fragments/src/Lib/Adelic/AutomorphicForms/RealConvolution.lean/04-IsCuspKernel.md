@@ -40,67 +40,67 @@ content_hash: 6a2cb5a684d9
 - [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1) · `src/Lib/General/Measure/IdempotentKernel.lean`
 
 **Used by:**
-- [`exists_norm_partialKernel_spanStabilizer_le`](../../TraceFormula/Convergence.lean/20-exists_norm_partialKernel_spanStabilizer_le.md#frag-01053e3b) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
-- [`New.Exchange.norm_le_half_of_firstMinimum_lt`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/10-New.Exchange.norm_le_half_of_firstMinimum_lt.md#frag-03e95203) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`mul_orbitalIntegral_eq_zero`](../../TraceFormula/TraceComparison.lean/03-mul_orbitalIntegral_eq_zero.md#frag-0498b5aa) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`geometricSide`](../../TraceFormula/ReduciblePolynomials.lean/06-geometricSide.md#frag-145e3151) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
-- [`New.Space.exists_kernel_form`](../../TraceFormula/OrbitalUnfolding.lean/02-New.Space.exists_kernel_form.md#frag-1a76b035) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`partialKernel_convIndicator_eq_sum`](../../TraceFormula/OrbitalUnfolding.lean/13-partialKernel_convIndicator_eq_sum.md#frag-23af06e6) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`exists_norm_mul_height_pow_le`](../Cuspidality.lean/33-exists_norm_mul_height_pow_le.md#frag-26896852) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`integrable_mul_tripleKernel`](../../TraceFormula/OrbitalUnfolding.lean/23-integrable_mul_tripleKernel.md#frag-2ddb2bea) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`IsConjKernelPair`](../../../Weil/Seesaw.lean/04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc) · `src/Lib/Weil/Seesaw.lean`
-- [`trace_comparison`](../../TraceFormula/TraceComparison.lean/21-trace_comparison.md#frag-32446259) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`exists_norm_sub_le_half`](../Cuspidality.lean/30-exists_norm_sub_le_half.md#frag-3af6a9f2) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`integrable_tsum_polyTerm`](../../TraceFormula/ReduciblePolynomials.lean/05-measurable_tsum_polyTerm-and-1-more.md#frag-3b6fb6c8) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
-- [`geometricSide_apply`](../../TraceFormula/ReduciblePolynomials.lean/07-geometricSide_apply.md#frag-40454ac3) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
-- [`orbitalIntegral_eq_zero`](../../TraceFormula/TraceComparison.lean/04-orbitalIntegral_eq_zero.md#frag-4598a29e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`lift_piTensor_integratedRep`](../../../Weil/Lift.lean/20-lift_piTensor_integratedRep.md#frag-493f6067) · `src/Lib/Weil/Lift.lean`
-- [`geometricSide_singleton_eq_zero`](../../TraceFormula/ReduciblePolynomials.lean/12-geometricSide_singleton_eq_zero.md#frag-49c60cc4) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
-- [`exists_geometricSide_singleton_eq`](../../TraceFormula/TraceComparison.lean/20-exists_geometricSide_singleton_eq.md#frag-59e1ecd3) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`isHalfEdge_of_oscillatorPair`](../../../Weil/Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-5dd51ee9) · `src/Lib/Weil/Lift.lean`
-- [`IsPairEdge.isCuspKernel_star`, `IsPairEdge.isCuspKernel`](../../../Weil/Seesaw.lean/09-IsEdgeFamily.isPairEdge-and-3-more.md#frag-64fbd343) · `src/Lib/Weil/Seesaw.lean`
-- [`IsForm.realConv_translate`](26-IsForm.realConv_translate.md#frag-66c515bd)
-- [`geometricSide_translate`](../../TraceFormula/ReduciblePolynomials.lean/10-geometricSide_translate.md#frag-6f6e3ece) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
-- [`integral_unipotentRadical_eq_zero`](../UnipotentRadical.lean/12-integral_unipotentRadical_eq_zero.md#frag-7164d0ed) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
-- [`Space.IsForm.isCuspidal`](../Cuspidality.lean/25-Space.IsForm.isCuspidal.md#frag-73581fa7) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`IsCuspKernel.integral_mul_eq_zero`](../UnipotentRadical.lean/11-IsCuspKernel.integral_mul_eq_zero.md#frag-73e6be78) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
-- [`tsum_kernel_eq_sum`](../../TraceFormula/OrbitalUnfolding.lean/12-tsum_kernel_eq_sum.md#frag-75a105aa) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`IsHalfEdge`](../../../Weil/Lift.lean/14-IsHalfEdge.md#frag-787a78a3) · `src/Lib/Weil/Lift.lean`
-- [`IsCuspKernel.exists_realConv_realConv_eq`](14-IsCuspKernel.exists_realConv_realConv_eq.md#frag-850886c0)
-- [`norm_le_of_dist_le`](../UnipotentRadical.lean/15-norm_le_of_dist_le.md#frag-95c20994) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
-- [`exists_classIntegral_eq`](../../TraceFormula/TraceComparison.lean/11-exists_classIntegral_eq.md#frag-a0884863) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`inner_kernel_form`](../../TraceFormula/OrbitalUnfolding.lean/11-inner_kernel_form.md#frag-a0f53409) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`isCuspKernel_typeKernel_neg_of_isJointHarmonic`](../../../Weil/Lift.lean/19-isCuspKernel_typeKernel_neg_of_isJointHarmonic.md#frag-a2478a77) · `src/Lib/Weil/Lift.lean`
 - [`Space.norm_le_of_oscillation`](../Cuspidality.lean/22-Space.norm_le_of_oscillation.md#frag-a24bdc2e) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`exists_petersson_eq_diagonalPeriodForm`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/09-exists_petersson_eq_diagonalPeriodForm.md#frag-a37f9fd2) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`exists_tsum_signedClasses_eq`](../../TraceFormula/TraceComparison.lean/14-exists_tsum_signedClasses_eq.md#frag-a8f749fa) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`finite_levelSpace`](../Cuspidality.lean/35-finite_levelSpace.md#frag-aeadde18) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`geometricSide_coe_finset`](../../TraceFormula/ReduciblePolynomials.lean/08-geometricSide_coe_finset.md#frag-af4d108c) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
-- [`geometricSide_singleton_eq_zero_of_forall`](../../TraceFormula/ReduciblePolynomials.lean/11-geometricSide_singleton_eq_zero_of_forall.md#frag-b1a583bc) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
-- [`isCuspKernel_typeKernel`](07-isCuspKernel_typeKernel.md#frag-c081ccb4)
-- [`isForm_realConv`](../Cuspidality.lean/36-isForm_realConv.md#frag-c39623ee) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`exists_integral_realConv_mul_realConv`](../../../Weil/Seesaw.lean/13-exists_integral_realConv_mul_realConv.md#frag-c8329e41) · `src/Lib/Weil/Seesaw.lean`
-- [`IsForm.petersson_real_translate`](27-IsForm.petersson_real_translate.md#frag-cb47119b)
-- [`isCuspKernel_typeKernel_paramW`](../../../../New/UpperBound/Objects/Rows.lean/27-isCuspKernel_typeKernel_paramW.md#frag-ce1d13af) · `src/New/UpperBound/Objects/Rows.lean`
-- [`IsForm.petersson_realConv_realConv`](28-IsForm.petersson_realConv_realConv.md#frag-db022b9a)
-- [`IsEdge.exists_petersson_lift_eq_mul`](../../../Weil/Lift.lean/30-IsEdge.exists_petersson_lift_eq_mul.md#frag-db19c7cd) · `src/Lib/Weil/Lift.lean`
-- [`New.Exchange.norm_le_half_of_le_firstMinimum`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/16-New.Exchange.norm_le_half_of_le_firstMinimum.md#frag-e3d4950c) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`exists_norm_tsum_polyTerm_le`](../../TraceFormula/Convergence.lean/21-exists_norm_tsum_polyTerm_le.md#frag-e6ce01fb) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
-- [`exists_norm_le_of_radicalCovered`](../Cuspidality.lean/31-exists_norm_le_of_radicalCovered.md#frag-e919fee7) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`Space.IsForm.isCuspidal`](../Cuspidality.lean/25-Space.IsForm.isCuspidal.md#frag-73581fa7) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`Space.IsForm.norm_le_of_firstMinimum_lt`](../Cuspidality.lean/27-Space.IsForm.norm_le_of_firstMinimum_lt.md#frag-e981458b) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`integral_mul_tripleKernel_mul`](../../TraceFormula/OrbitalUnfolding.lean/25-integral_mul_tripleKernel_mul.md#frag-f5eca1d6) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`volume_mul_trace_eq`](../../TraceFormula/OrbitalUnfolding.lean/14-volume_mul_trace_eq.md#frag-f6e70eef) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`geometricSide_singleton_eq_zero_of_norm_ne_one`](../../TraceFormula/TraceComparison.lean/05-geometricSide_singleton_eq_zero_of_norm_ne_one.md#frag-f788978a) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`exists_norm_sub_le_half`](../Cuspidality.lean/30-exists_norm_sub_le_half.md#frag-3af6a9f2) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`exists_norm_le_of_radicalCovered`](../Cuspidality.lean/31-exists_norm_le_of_radicalCovered.md#frag-e919fee7) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`exists_norm_mul_height_pow_le`](../Cuspidality.lean/33-exists_norm_mul_height_pow_le.md#frag-26896852) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`IsForm.mem_rapidFunctions`](../Cuspidality.lean/34-IsForm.mem_rapidFunctions.md#frag-f8ee25e3) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`finite_levelSpace`](../Cuspidality.lean/35-finite_levelSpace.md#frag-aeadde18) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`isForm_realConv`](../Cuspidality.lean/36-isForm_realConv.md#frag-c39623ee) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`IsCuspKernel.star`](05-IsCuspKernel.star.md#frag-f9d13713)
+- [`isCuspKernel_typeKernel`](07-isCuspKernel_typeKernel.md#frag-c081ccb4)
+- [`IsCuspKernel.exists_realConv_realConv_eq`](14-IsCuspKernel.exists_realConv_realConv_eq.md#frag-850886c0)
+- [`IsForm.realConv_translate`](26-IsForm.realConv_translate.md#frag-66c515bd)
+- [`IsForm.petersson_real_translate`](27-IsForm.petersson_real_translate.md#frag-cb47119b)
+- [`IsForm.petersson_realConv_realConv`](28-IsForm.petersson_realConv_realConv.md#frag-db022b9a)
+- [`IsCuspKernel.integral_mul_eq_zero`](../UnipotentRadical.lean/11-IsCuspKernel.integral_mul_eq_zero.md#frag-73e6be78) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
+- [`integral_unipotentRadical_eq_zero`](../UnipotentRadical.lean/12-integral_unipotentRadical_eq_zero.md#frag-7164d0ed) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
+- [`norm_le_of_dist_le`](../UnipotentRadical.lean/15-norm_le_of_dist_le.md#frag-95c20994) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
+- [`exists_norm_partialKernel_spanStabilizer_le`](../../TraceFormula/Convergence.lean/20-exists_norm_partialKernel_spanStabilizer_le.md#frag-01053e3b) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
+- [`exists_norm_tsum_polyTerm_le`](../../TraceFormula/Convergence.lean/21-exists_norm_tsum_polyTerm_le.md#frag-e6ce01fb) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
+- [`New.Space.exists_kernel_form`](../../TraceFormula/OrbitalUnfolding.lean/02-New.Space.exists_kernel_form.md#frag-1a76b035) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`inner_kernel_form`](../../TraceFormula/OrbitalUnfolding.lean/11-inner_kernel_form.md#frag-a0f53409) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`tsum_kernel_eq_sum`](../../TraceFormula/OrbitalUnfolding.lean/12-tsum_kernel_eq_sum.md#frag-75a105aa) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`partialKernel_convIndicator_eq_sum`](../../TraceFormula/OrbitalUnfolding.lean/13-partialKernel_convIndicator_eq_sum.md#frag-23af06e6) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`volume_mul_trace_eq`](../../TraceFormula/OrbitalUnfolding.lean/14-volume_mul_trace_eq.md#frag-f6e70eef) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`integrable_mul_tripleKernel`](../../TraceFormula/OrbitalUnfolding.lean/23-integrable_mul_tripleKernel.md#frag-2ddb2bea) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`integral_mul_tripleKernel_mul`](../../TraceFormula/OrbitalUnfolding.lean/25-integral_mul_tripleKernel_mul.md#frag-f5eca1d6) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`integrable_tsum_polyTerm`](../../TraceFormula/ReduciblePolynomials.lean/05-measurable_tsum_polyTerm-and-1-more.md#frag-3b6fb6c8) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
+- [`geometricSide`](../../TraceFormula/ReduciblePolynomials.lean/06-geometricSide.md#frag-145e3151) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
+- [`geometricSide_apply`](../../TraceFormula/ReduciblePolynomials.lean/07-geometricSide_apply.md#frag-40454ac3) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
+- [`geometricSide_coe_finset`](../../TraceFormula/ReduciblePolynomials.lean/08-geometricSide_coe_finset.md#frag-af4d108c) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
 - [`hasSum_geometricSide`](../../TraceFormula/ReduciblePolynomials.lean/09-hasSum_geometricSide.md#frag-ffc50616) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
+- [`geometricSide_translate`](../../TraceFormula/ReduciblePolynomials.lean/10-geometricSide_translate.md#frag-6f6e3ece) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
+- [`geometricSide_singleton_eq_zero_of_forall`](../../TraceFormula/ReduciblePolynomials.lean/11-geometricSide_singleton_eq_zero_of_forall.md#frag-b1a583bc) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
+- [`geometricSide_singleton_eq_zero`](../../TraceFormula/ReduciblePolynomials.lean/12-geometricSide_singleton_eq_zero.md#frag-49c60cc4) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
+- [`mul_orbitalIntegral_eq_zero`](../../TraceFormula/TraceComparison.lean/03-mul_orbitalIntegral_eq_zero.md#frag-0498b5aa) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`orbitalIntegral_eq_zero`](../../TraceFormula/TraceComparison.lean/04-orbitalIntegral_eq_zero.md#frag-4598a29e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`geometricSide_singleton_eq_zero_of_norm_ne_one`](../../TraceFormula/TraceComparison.lean/05-geometricSide_singleton_eq_zero_of_norm_ne_one.md#frag-f788978a) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`exists_classIntegral_eq`](../../TraceFormula/TraceComparison.lean/11-exists_classIntegral_eq.md#frag-a0884863) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`exists_tsum_signedClasses_eq`](../../TraceFormula/TraceComparison.lean/14-exists_tsum_signedClasses_eq.md#frag-a8f749fa) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`exists_geometricSide_singleton_eq`](../../TraceFormula/TraceComparison.lean/20-exists_geometricSide_singleton_eq.md#frag-59e1ecd3) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`trace_comparison`](../../TraceFormula/TraceComparison.lean/21-trace_comparison.md#frag-32446259) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`IsHalfEdge`](../../../Weil/Lift.lean/14-IsHalfEdge.md#frag-787a78a3) · `src/Lib/Weil/Lift.lean`
+- [`isCuspKernel_typeKernel_neg_of_isJointHarmonic`](../../../Weil/Lift.lean/19-isCuspKernel_typeKernel_neg_of_isJointHarmonic.md#frag-a2478a77) · `src/Lib/Weil/Lift.lean`
+- [`lift_piTensor_integratedRep`](../../../Weil/Lift.lean/20-lift_piTensor_integratedRep.md#frag-493f6067) · `src/Lib/Weil/Lift.lean`
+- [`isHalfEdge_of_oscillatorPair`](../../../Weil/Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-5dd51ee9) · `src/Lib/Weil/Lift.lean`
+- [`IsEdge.exists_petersson_lift_eq_mul`](../../../Weil/Lift.lean/30-IsEdge.exists_petersson_lift_eq_mul.md#frag-db19c7cd) · `src/Lib/Weil/Lift.lean`
+- [`IsConjKernelPair`](../../../Weil/Seesaw.lean/04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc) · `src/Lib/Weil/Seesaw.lean`
+- [`IsPairEdge.isCuspKernel`, `IsPairEdge.isCuspKernel_star`](../../../Weil/Seesaw.lean/09-IsEdgeFamily.isPairEdge-and-3-more.md#frag-d859e626) · `src/Lib/Weil/Seesaw.lean`
+- [`exists_integral_realConv_mul_realConv`](../../../Weil/Seesaw.lean/13-exists_integral_realConv_mul_realConv.md#frag-c8329e41) · `src/Lib/Weil/Seesaw.lean`
+- [`New.Exchange.norm_le_half_of_firstMinimum_lt`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/10-New.Exchange.norm_le_half_of_firstMinimum_lt.md#frag-03e95203) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.norm_le_half_of_le_firstMinimum`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/16-New.Exchange.norm_le_half_of_le_firstMinimum.md#frag-e3d4950c) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`exists_petersson_eq_diagonalPeriodForm`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/09-exists_petersson_eq_diagonalPeriodForm.md#frag-a37f9fd2) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`isCuspKernel_typeKernel_paramW`](../../../../New/UpperBound/Objects/Rows.lean/27-isCuspKernel_typeKernel_paramW.md#frag-ce1d13af) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-cf8af27a"></a>
 ## 1 · `IsCuspKernel` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=783967440695 noted=783967440695 -->

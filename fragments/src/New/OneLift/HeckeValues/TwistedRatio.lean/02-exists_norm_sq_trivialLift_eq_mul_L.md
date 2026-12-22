@@ -55,8 +55,8 @@ content_hash: a5e7657fd2b2
 - [`range_chosenPlace`](../../../UpperBound/Objects/LiftChains.lean/28-range_chosenPlace-and-1-more.md#frag-fed88939) · `src/New/UpperBound/Objects/LiftChains.lean`
 
 **Used by:**
-- [`exists_ne_zero_algPart_eq_mul_L`](06-exists_ne_zero_algPart_eq_mul_L.md#frag-007d90eb)
 - [`trivialLift_ne_zero`](04-trivialLift_ne_zero.md#frag-a7f6ba59)
+- [`exists_ne_zero_algPart_eq_mul_L`](06-exists_ne_zero_algPart_eq_mul_L.md#frag-007d90eb)
 <!-- /frag:links -->
 
 <a id="frag-3f5a7b94"></a>

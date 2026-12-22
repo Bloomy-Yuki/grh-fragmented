@@ -41,18 +41,18 @@ content_hash: c1a1fc8e2b70
 - [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 
 **Used by:**
-- [`IsMatch.isEigenDirection_of_polarisation`](24-IsMatch.isEigenDirection_of_polarisation.md#frag-2cea8c3e)
-- [`IsMatch.eval_matchingPoint_ne_zero`](26-IsMatch.eval_matchingPoint_ne_zero.md#frag-4b55137d)
 - [`FockDualPair.matchingPoint_ne_zero_iff`](18-FockDualPair.matchingPoint_ne_zero_iff.md#frag-7a8560dc)
-- [`IsMatch.unique`](27-IsMatch.unique.md#frag-c32a0aa8)
+- [`IsMatch.isEigenDirection_of_polarisation`](24-IsMatch.isEigenDirection_of_polarisation.md#frag-2cea8c3e)
 - [`IsMatch.isEigenDirection_of_swap_polarisation`](25-IsMatch.isEigenDirection_of_swap_polarisation.md#frag-d0b3effb)
+- [`IsMatch.eval_matchingPoint_ne_zero`](26-IsMatch.eval_matchingPoint_ne_zero.md#frag-4b55137d)
+- [`IsMatch.unique`](27-IsMatch.unique.md#frag-c32a0aa8)
 <!-- /frag:links -->
 
 <a id="frag-a51e14e1"></a>
 ## 1 · `FockDualPair.matchingPoint` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3ca744595429 noted=3ca744595429 -->

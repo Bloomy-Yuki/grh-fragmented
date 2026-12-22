@@ -41,16 +41,16 @@ content_hash: 410af6793e12
 - [`_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 
 **Used by:**
+- [`twistPairing_decompRep`](11-twistPairing_decompRep.md#frag-e2123cb6)
 - [`isAdmissible_twist`](12-isAdmissible_twist.md#frag-0e14cb4e)
 - [`PolyKillsAt.twist`](15-PolyKillsAt.twist.md#frag-1b12076e)
-- [`twistPairing_decompRep`](11-twistPairing_decompRep.md#frag-e2123cb6)
 <!-- /frag:links -->
 
 <a id="frag-c40f9eac"></a>
 ## 1 · `twistPairing` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cbced3191e5c noted=cbced3191e5c -->

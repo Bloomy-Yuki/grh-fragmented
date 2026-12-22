@@ -42,8 +42,8 @@ content_hash: abe736e2225d
 - [`coe_kroneckerOne`](32-coe_kroneckerOne.md#frag-6f90ea72)
 
 **Used by:**
-- [`kroneckerOne_scalingUnitary_smul`](39-kroneckerOne_scalingUnitary_smul.md#frag-14801c18)
 - [`exists_add_neighbourTranslation_mem_iff`](37-exists_add_neighbourTranslation_mem_iff.md#frag-1ddcd613)
+- [`kroneckerOne_scalingUnitary_smul`](39-kroneckerOne_scalingUnitary_smul.md#frag-14801c18)
 - [`latticeUnitary_smul_of_mem_vanishingAbove`](42-latticeUnitary_smul_of_mem_vanishingAbove.md#frag-4ce1485d)
 - [`idem_mul_neighbour_add_translation_mem`](47-idem_mul_neighbour_add_translation_mem.md#frag-d4953678)
 <!-- /frag:links -->
@@ -52,7 +52,7 @@ content_hash: abe736e2225d
 ## 1 · `kroneckerOne_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b50dcfcd5324 noted=b50dcfcd5324 -->

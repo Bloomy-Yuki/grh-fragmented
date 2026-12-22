@@ -41,30 +41,30 @@ content_hash: b49d43e7a7a1
 - [`exists_tameGenerator`](32-exists_tameGenerator.md#frag-4119fcae)
 
 **Used by:**
-- [`exists_conj_side_detects`](../../GaloisCohomology/TameSelmerCocycles.lean/12-exists_conj_side_detects.md#frag-09aec193) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
-- [`exists_isInertiaSpectrum_chosenPlace`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/07-exists_isInertiaSpectrum_chosenPlace.md#frag-1af16213) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/08-New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots.md#frag-287df6bf) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
-- [`IsTameUnit`](37-IsTameUnit.md#frag-2af580aa)
-- [`New.Selmer.exists_isAuxPrimeDataAt`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/10-New.Selmer.exists_isAuxPrimeDataAt.md#frag-32714a6c) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
-- [`IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/09-IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le.md#frag-383671e4) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`IsTameGeneratorFamily`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/02-evenClasses-and-2-more.md#frag-4b2296f7) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
-- [`exists_isTameUnit`](38-exists_isTameUnit.md#frag-546a88f7)
 - [`cocycle_eq_zero_on_inertia_of_tameGenerator`](../../GaloisCohomology/TameSelmerCocycles.lean/07-cocycle_eq_zero_on_inertia_of_tameGenerator.md#frag-5f69ee0e) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
-- [`exists_isTameExponent`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/09-exists_isTameExponent.md#frag-67342b57) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 - [`length_localCocycles_le`](../../GaloisCohomology/TameSelmerCocycles.lean/09-length_localCocycles_le.md#frag-7037e816) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
-- [`normalizingAvatar_tameGenerator`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/15-exists_dvd_prime_pow_succ-and-1-more.md#frag-8e17c0e8) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`exists_isPrimitiveRoot_tameGenerator_smul_div`, `isTameGenerator_tameGenerator`](34-exists_isPrimitiveRoot_tameGenerator_smul_div-and-1-more.md#frag-a484f7aa)
-- [`exists_inertiaGroup_isInertiaSpectrum`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/08-exists_inertiaGroup_isInertiaSpectrum.md#frag-aad84368) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`eq_zero_on_inertiaGroup_of_tameGenerator`](../../GaloisCohomology/TameSelmerCocycles.lean/11-eq_zero_on_inertiaGroup_of_tameGenerator.md#frag-ad86eaea) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
+- [`exists_conj_side_detects`](../../GaloisCohomology/TameSelmerCocycles.lean/12-exists_conj_side_detects.md#frag-09aec193) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
+- [`exists_isPrimitiveRoot_tameGenerator_smul_div`, `isTameGenerator_tameGenerator`](34-exists_isPrimitiveRoot_tameGenerator_smul_div-and-1-more.md#frag-a484f7aa)
 - [`tame_inertia`](36-tame_inertia.md#frag-db46ab2a)
+- [`IsTameUnit`](37-IsTameUnit.md#frag-2af580aa)
+- [`exists_isTameUnit`](38-exists_isTameUnit.md#frag-546a88f7)
+- [`exists_isTameExponent`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/09-exists_isTameExponent.md#frag-8224c07c) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`normalizingAvatar_tameGenerator`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/15-exists_dvd_prime_pow_succ-and-1-more.md#frag-8e17c0e8) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`IsTameGeneratorFamily`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/02-evenClasses-and-2-more.md#frag-4b2296f7) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
+- [`exists_isInertiaSpectrum_chosenPlace`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/07-exists_isInertiaSpectrum_chosenPlace.md#frag-1af16213) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`exists_inertiaGroup_isInertiaSpectrum`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/08-exists_inertiaGroup_isInertiaSpectrum.md#frag-c7882382) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/09-IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le.md#frag-383671e4) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`IsMainSummandLike`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/26-IsMainSummandLike.md#frag-ee094026) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/08-New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots.md#frag-287df6bf) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`New.Selmer.exists_isAuxPrimeDataAt`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/10-New.Selmer.exists_isAuxPrimeDataAt.md#frag-32714a6c) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-349ce553"></a>
 ## 1 · `tameGenerator` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=55995ad1031d noted=55995ad1031d -->

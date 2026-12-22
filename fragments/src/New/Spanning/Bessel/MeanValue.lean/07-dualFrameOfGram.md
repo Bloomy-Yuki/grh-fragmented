@@ -42,11 +42,11 @@ content_hash: a210210fc9ab
 - [`splitLast`](05-splitLast.md#frag-f3106fb4)
 
 **Used by:**
-- [`dualFrameOfGram_mul_eq_gramSection_mul`](18-dualFrameOfGram_mul_eq_gramSection_mul.md#frag-2f1ad426)
+- [`continuous_dualFrameOfGram`, `dualFrameOfGram_apply_inl`, `dualFrameOfGram_apply_eStar`, `dualFrameOfGram_apply_z`, `dualFrameOfGram_apply_indexX₀`](08-continuous_dualFrameOfGram-and-4-more.md#frag-baf9bf8c)
+- [`gram_dualFrameOfGram`](09-gram_dualFrameOfGram.md#frag-e1e21590)
 - [`lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram`](13-lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram.md#frag-3bbcf851)
-- [`dualFrameOfGram_apply_eStar`, `dualFrameOfGram_apply_inl`, `dualFrameOfGram_apply_indexX₀`, `continuous_dualFrameOfGram`, `dualFrameOfGram_apply_z`](08-continuous_dualFrameOfGram-and-4-more.md#frag-42e66117)
-- [`gram_dualFrameOfGram`](09-gram_dualFrameOfGram.md#frag-6f081d98)
 - [`lintegral_eq_dualFrameOfGram_mul`](14-lintegral_eq_dualFrameOfGram_mul.md#frag-86390000)
+- [`dualFrameOfGram_mul_eq_gramSection_mul`](18-dualFrameOfGram_mul_eq_gramSection_mul.md#frag-2f1ad426)
 - [`gramCoords_dualFrameOfGram_mul`](20-gramCoords_dualFrameOfGram_mul.md#frag-cf16b32f)
 - [`leGramFibre_gramSectionMeasure`](24-leGramFibre_gramSectionMeasure.md#frag-da1ecb17)
 <!-- /frag:links -->
@@ -55,7 +55,7 @@ content_hash: a210210fc9ab
 ## 1 · `dualFrameOfGram` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=80e217ccf754 noted=80e217ccf754 -->

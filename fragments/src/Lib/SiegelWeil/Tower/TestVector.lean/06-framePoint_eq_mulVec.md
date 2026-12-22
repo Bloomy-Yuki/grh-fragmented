@@ -44,16 +44,16 @@ content_hash: 8a722f829dd8
 - [`G.adeleMatrix_one`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-c32ba79f) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`framePoint_lineTermSplitting_diag`](19-framePoint_lineTermSplitting_diag.md#frag-1997215a)
 - [`framePoint_apply`](07-framePoint_apply.md#frag-640a4911)
 - [`star_framePoint_dotProduct`](11-star_framePoint_dotProduct.md#frag-7de6f6d4)
+- [`framePoint_lineTermSplitting_diag`](19-framePoint_lineTermSplitting_diag.md#frag-1997215a)
 <!-- /frag:links -->
 
 <a id="frag-4439b392"></a>
 ## 1 · `framePoint_eq_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a839fc11c2c3 noted=a839fc11c2c3 -->

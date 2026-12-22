@@ -45,17 +45,17 @@ content_hash: b3c9237e6f93
 - [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`pairWeilFinite_schrodingerOpAt`](17-pairWeilFinite_schrodingerOpAt.md#frag-063fba67)
-- [`isSchwartzBruhat_liftFn_mul`](16-isSchwartzBruhat_liftFn_mul.md#frag-3223923f)
 - [`upOperator_mem_integralFormsAt`](../../Divisibility/ColengthAtLevel.lean/10-upOperator_mem_integralFormsAt.md#frag-4ec3d2e8) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
 - [`norm_detCharAt_diagN_le`](../../Divisibility/ValuationAtLevel.lean/02-norm_detCharAt_diagN_le.md#frag-60063303) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`isSchwartzBruhat_liftFn_mul`](16-isSchwartzBruhat_liftFn_mul.md#frag-3223923f)
+- [`pairWeilFinite_schrodingerOpAt`](17-pairWeilFinite_schrodingerOpAt.md#frag-063fba67)
 <!-- /frag:links -->
 
 <a id="frag-a23117dc"></a>
 ## 1 · `atPlaces_embedGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=acff36eb013d noted=acff36eb013d -->

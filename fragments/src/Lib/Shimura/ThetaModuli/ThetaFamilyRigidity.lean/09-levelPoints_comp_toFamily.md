@@ -51,7 +51,7 @@ content_hash: c0e41544c2df
 ## 1 · `levelPoints_comp_toFamily` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a2c57d9a754d noted=a2c57d9a754d -->

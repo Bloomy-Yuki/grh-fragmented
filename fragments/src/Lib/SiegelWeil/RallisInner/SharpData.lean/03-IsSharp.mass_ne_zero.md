@@ -49,7 +49,7 @@ content_hash: 981d2e86e0a6
 ## 1 · `IsSharp.mass_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5fa9a80a8967 noted=5fa9a80a8967 -->

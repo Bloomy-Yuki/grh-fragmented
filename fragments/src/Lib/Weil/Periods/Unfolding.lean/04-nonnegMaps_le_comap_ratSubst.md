@@ -55,7 +55,7 @@ content_hash: 28fdbe5a3518
 ## 1 · `nonnegMaps_le_comap_ratSubst` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b55256eb1205 noted=b55256eb1205 -->

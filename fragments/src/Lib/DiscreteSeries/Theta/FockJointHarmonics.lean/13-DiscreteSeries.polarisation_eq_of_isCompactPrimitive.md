@@ -53,7 +53,7 @@ content_hash: 438480f6576e
 ## 1 · `DiscreteSeries.polarisation_eq_of_isCompactPrimitive` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=40f38605cf17 noted=40f38605cf17 -->

@@ -55,7 +55,7 @@ content_hash: ea5b96b0603b
 ## 1 · `IsBallFamily` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=77573b7a55a5 noted=77573b7a55a5 -->

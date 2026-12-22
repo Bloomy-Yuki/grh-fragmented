@@ -45,10 +45,10 @@ content_hash: 574279ab5548
 - [`IsHCParam.eq_hcParameter`](19-IsHCParam.eq_hcParameter.md#frag-5a0d2e84)
 
 **Used by:**
-- [`exists_lowestKType_eq_ite`](../../../../New/Spanning/Bessel/FillingData.lean/10-exists_lowestKType_eq_ite.md#frag-345dc67e) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`IsHCParam.gramForm_conjWeylRep_eq_dsCoeff`](24-IsHCParam.gramForm_conjWeylRep_eq_dsCoeff.md#frag-5f0fc4dd)
 - [`New.exists_smul_schurCoeffPoly_eq_jointHarmonic`](../../../Weil/CompactLift/DefiniteThetaLift.lean/04-New.exists_smul_schurCoeffPoly_eq_jointHarmonic.md#frag-b0d13fc8) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`exists_unitary_schur_rep`](../../../../New/Spanning/Bessel/FillingData.lean/04-exists_unitary_schur_rep.md#frag-bad1abd7) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`exists_lowestKType_eq_ite`](../../../../New/Spanning/Bessel/FillingData.lean/10-exists_lowestKType_eq_ite.md#frag-345dc67e) · `src/New/Spanning/Bessel/FillingData.lean`
 <!-- /frag:links -->
 
 <a id="frag-9a73d045"></a>

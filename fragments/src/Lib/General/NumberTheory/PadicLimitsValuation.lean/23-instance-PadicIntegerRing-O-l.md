@@ -45,7 +45,7 @@ content_hash: 6e40b965c93e
 ## 1 · `instance : PadicIntegerRing O ℓ` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db5560b6d090 noted=db5560b6d090 -->

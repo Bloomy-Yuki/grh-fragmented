@@ -48,6 +48,7 @@ content_hash: 397e1c91fa15
 - [`Modulus.normNegOne`](../../../../Lib/Weil/DualPair/KernelLaws.lean/19-Modulus.normNegOne.md#frag-dc206deb) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`exists_conj_modKernel_eq_mul_modKernel_neg`](../../../../Lib/Weil/DualPair/KernelLaws.lean/21-exists_conj_modKernel_eq_mul_modKernel_neg.md#frag-58a2f11f) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`map_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-46f7c071) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`G.neg`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`modKernelBilin_apply`](../../../../Lib/Weil/DualPair/KernelLaws.lean/06-modKernelBilin_apply.md#frag-ff2c7a96) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 
@@ -113,7 +114,7 @@ TODO(agent): one line saying what this block is.
       star_inj.2 (h_sum (G.neg.symm y))
   simpa [← smul_eq_mul, ← smul_def, ← modKernelBilin_apply, ← smul_assoc] using h_star
 ```
-<sub>`frag:15c83e48` · L285–294 · uses [`exists_conj_modKernel_eq_mul_modKernel_neg`](../../../../Lib/Weil/DualPair/KernelLaws.lean/21-exists_conj_modKernel_eq_mul_modKernel_neg.md#frag-58a2f11f), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`modKernelStdSpace`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-ad496f2b), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`Modulus.normNegOne`](../../../../Lib/Weil/DualPair/KernelLaws.lean/19-Modulus.normNegOne.md#frag-dc206deb), [`G.neg`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3) +1 more</sub>
+<sub>`frag:15c83e48` · L285–294 · uses [`exists_conj_modKernel_eq_mul_modKernel_neg`](../../../../Lib/Weil/DualPair/KernelLaws.lean/21-exists_conj_modKernel_eq_mul_modKernel_neg.md#frag-58a2f11f), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`modKernelStdSpace`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-ad496f2b), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`Modulus.normNegOne`](../../../../Lib/Weil/DualPair/KernelLaws.lean/19-Modulus.normNegOne.md#frag-dc206deb), [`map_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-46f7c071) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

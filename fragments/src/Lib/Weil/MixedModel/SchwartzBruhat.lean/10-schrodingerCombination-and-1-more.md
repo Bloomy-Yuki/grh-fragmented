@@ -44,15 +44,15 @@ content_hash: ff4fcda90143
 
 **Used by:**
 - [`schrodingerOp`](../NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`_root_.New.Space.mem_range_schrodingerCombination`](26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-325198f3)
+- [`dataInner_heisenbergCombination`](../NamedData.lean/11-dataInner_heisenbergCombination.md#frag-d138295a) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`schrodingerOp_schrodingerCombination`](../NamedData.lean/12-schrodingerOp_schrodingerCombination.md#frag-cab359ef) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`CoordChange.map_schrodingerOp`](../NamedData.lean/17-CoordChange.map_schrodingerOp.md#frag-7f6dd11d) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`omega_schrodingerOp`](../NamedData.lean/23-omega_schrodingerOp.md#frag-a2ec0192) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`schrodingerOp_schrodingerCombination`](../NamedData.lean/12-schrodingerOp_schrodingerCombination.md#frag-cab359ef) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`dataInner_heisenbergCombination`](../NamedData.lean/11-dataInner_heisenbergCombination.md#frag-d138295a) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`_root_.New.Space.mem_range_schrodingerCombination`](26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-ca237ee8)
 - [`SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_notMem_stdLevel`](../../../SiegelWeil/RallisInner/SharpData.lean/20-SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_notMem_stdLe.md#frag-281d8040) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`localInner_liftFn`](../../DualPair/Defs.lean/29-localInner_liftFn.md#frag-eeef113f) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`localInner_boxIndicator_mulVec`](../NamedData.lean/09-localInner_boxIndicator_mulVec.md#frag-dd112122) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`dataInner_schrodingerOp`](../NamedData.lean/15-dataInner_schrodingerOp.md#frag-3f80dab7) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`localInner_liftFn`](../../DualPair/Defs.lean/29-localInner_liftFn.md#frag-6e9dcfb5) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`localInner_boxIndicator_mulVec`](../NamedData.lean/09-localInner_boxIndicator_mulVec.md#frag-80ef613b) · `src/Lib/Weil/MixedModel/NamedData.lean`
 <!-- /frag:links -->
 
 <a id="frag-40efe9e7"></a>

@@ -31,7 +31,7 @@
 | 19 | [`IsRadiusFactorization`](19-IsRadiusFactorization.md) | structure | 491–504 | — | — | ⬜ | *not described yet* |
 | 20 | [`radius_lemma`](20-radius_lemma.md) | lemma | 507–579 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PeriodMatrixBasis.lean](../Kisin/PeriodMatrixBasis.lean/README.md)
+**Uses files:** [`src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`](../Kisin/PeriodMatrixBasis.lean/README.md)
 
-**Used by files:** [FrameTheorem.lean](../Kisin/FrameTheorem.lean/README.md) · [CrystallineLimit.lean](../Limit/CrystallineLimit.lean/README.md)
+**Used by files:** [`src/Lib/PadicHodge/Kisin/FrameTheorem.lean`](../Kisin/FrameTheorem.lean/README.md) · [`src/Lib/PadicHodge/Limit/CrystallineLimit.lean`](../Limit/CrystallineLimit.lean/README.md)
 <!-- /frag:index -->

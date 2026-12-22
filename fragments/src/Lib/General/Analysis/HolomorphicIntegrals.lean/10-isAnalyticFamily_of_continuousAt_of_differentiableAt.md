@@ -44,9 +44,9 @@ content_hash: e79dddbfdaca
 - [`integral_cauchyKernel_circleMap`](08-integral_cauchyKernel_circleMap.md#frag-ee07d56b)
 
 **Used by:**
-- [`analyticAt_of_eventually_differentiableAt`](13-analyticAt_of_eventually_differentiableAt.md#frag-a3d617f5)
 - [`isAnalyticFamily_of_differentiable`](11-isAnalyticFamily_of_differentiable.md#frag-b507a32a)
 - [`DiscreteSeries.IsAnalyticFamily.of_analyticAt`](12-DiscreteSeries.IsAnalyticFamily.of_analyticAt.md#frag-c994f7c2)
+- [`analyticAt_of_eventually_differentiableAt`](13-analyticAt_of_eventually_differentiableAt.md#frag-a3d617f5)
 <!-- /frag:links -->
 
 <a id="frag-aa146819"></a>

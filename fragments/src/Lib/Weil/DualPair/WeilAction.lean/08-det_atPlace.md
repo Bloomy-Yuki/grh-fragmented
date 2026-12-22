@@ -48,7 +48,7 @@ content_hash: 3ec3ff314cb8
 ## 1 · `det_atPlace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a1f7c70a739e noted=a1f7c70a739e -->

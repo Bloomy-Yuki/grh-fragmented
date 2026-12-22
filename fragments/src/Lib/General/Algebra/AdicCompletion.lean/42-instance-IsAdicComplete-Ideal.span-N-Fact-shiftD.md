@@ -45,7 +45,7 @@ content_hash: dec8cc457d2a
 ## 1 · `instance [IsAdicComplete (Ideal.span {π}) N] : Fact (shiftD…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=45e91404e59d noted=45e91404e59d -->

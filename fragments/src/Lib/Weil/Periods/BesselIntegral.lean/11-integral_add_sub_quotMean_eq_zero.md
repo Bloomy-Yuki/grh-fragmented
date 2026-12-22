@@ -51,7 +51,7 @@ content_hash: e2315c1b76ac
 ## 1 · `integral_add_sub_quotMean_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=18c29f1378e4 noted=18c29f1378e4 -->

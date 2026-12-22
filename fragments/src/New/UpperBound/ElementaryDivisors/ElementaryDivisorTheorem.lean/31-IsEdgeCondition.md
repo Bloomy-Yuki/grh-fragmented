@@ -43,17 +43,17 @@ content_hash: 2fef8ce83f66
 - [`parahoric`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-c22cb543) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-3b06e852)
-- [`IsEdgeCondition.exists_finset_smul_top_le_range_sup_span`](44-IsEdgeCondition.exists_finset_smul_top_le_range_sup_span.md#frag-466fff61)
 - [`exists_isEdgeCondition`](35-exists_isEdgeCondition.md#frag-c2f83882)
 - [`IsEdgeCondition.pow_dvd_mul_sub_smul_one`](43-IsEdgeCondition.pow_dvd_mul_sub_smul_one.md#frag-e097fb7f)
+- [`IsEdgeCondition.exists_finset_smul_top_le_range_sup_span`](44-IsEdgeCondition.exists_finset_smul_top_le_range_sup_span.md#frag-466fff61)
+- [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-3b06e852)
 <!-- /frag:links -->
 
 <a id="frag-5f283d9d"></a>
 ## 1 · `IsEdgeCondition` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fc5571306775 noted=fc5571306775 -->

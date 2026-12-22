@@ -45,11 +45,11 @@ content_hash: 049d42555234
 
 **Used by:**
 - [`tsum_classCutoff_mul_inv_pow_le`](13-tsum_classCutoff_mul_inv_pow_le.md#frag-233c7f82)
-- [`pow_mul_prod_enorm_le_majorant`](16-pow_mul_prod_enorm_le_majorant.md#frag-4410fcd8)
 - [`le_scaledBesselLengthProd_mul`](14-le_scaledBesselLengthProd_mul.md#frag-4f73b27a)
+- [`pow_mul_prod_enorm_le_majorant`](16-pow_mul_prod_enorm_le_majorant.md#frag-4410fcd8)
 - [`pow_mul_prod_enorm_le_bound`](17-pow_mul_prod_enorm_le_bound.md#frag-868641c0)
-- [`le_scaledBesselLengthProd_pow_mul`](23-le_scaledBesselLengthProd_pow_mul.md#frag-9e3ea961)
 - [`enorm_besselKernel_sub_cut_le`](18-enorm_besselKernel_sub_cut_le.md#frag-ce189669)
+- [`le_scaledBesselLengthProd_pow_mul`](23-le_scaledBesselLengthProd_pow_mul.md#frag-9e3ea961)
 <!-- /frag:links -->
 
 <a id="frag-eaf854be"></a>

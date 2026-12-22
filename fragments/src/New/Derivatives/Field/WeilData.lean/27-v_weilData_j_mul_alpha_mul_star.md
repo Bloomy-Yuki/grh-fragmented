@@ -50,7 +50,7 @@ content_hash: 1234d4a7e358
 ## 1 · `v_weilData_j_mul_alpha_mul_star` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a8e5ded61cd6 noted=a8e5ded61cd6 -->

@@ -38,12 +38,12 @@ content_hash: b81da36bcca5
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`IsHCParam.lowestKType_eq`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/23-IsHCParam.lowestKType_eq.md#frag-f020f4b3) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`two_mul_numeratorExponent`](../../Character/FormalDegree.lean/15-two_mul_numeratorExponent.md#frag-7ed1efda) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`New.weyl_dimension_formula`](../../Character/WeylCharacterFormula.lean/42-New.weyl_dimension_formula.md#frag-d84c5278) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`two_mul_paramAddRho`](13-two_mul_paramAddRho.md#frag-13548a7e)
 - [`dsCoeff_eq_holMinors`](../../Holomorphic/ModelFunction.lean/25-dsCoeff_eq_holMinors.md#frag-35b3daac) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 - [`three_mul_sum_twoRho_sq`](../../Theta/CasimirComparison.lean/04-three_mul_sum_twoRho_sq.md#frag-4d6bfe2d) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
-- [`two_mul_numeratorExponent`](../../Character/FormalDegree.lean/15-two_mul_numeratorExponent.md#frag-7ed1efda) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
-- [`New.weyl_dimension_formula`](../../Character/WeylCharacterFormula.lean/42-New.weyl_dimension_formula.md#frag-d84c5278) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`IsHCParam.lowestKType_eq`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/23-IsHCParam.lowestKType_eq.md#frag-f020f4b3) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-38791fbd"></a>

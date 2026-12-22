@@ -39,35 +39,35 @@ content_hash: 5d379e3e3d40
 - [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d) · `src/Lib/Base.lean`
 
 **Used by:**
-- [`exists_ball_chart`](../../../Shimura/Uniformisation/BallModel.lean/18-exists_ball_chart.md#frag-0a9c2a8c) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`continuous_lintegral_flatChart`](../../../General/Measure/QuadricDisintegration.lean/30-continuous_lintegral_flatChart.md#frag-1b6b15d4) · `src/Lib/General/Measure/QuadricDisintegration.lean`
-- [`exists_quasiReflection_mulVec_eq`](11-exists_quasiReflection_mulVec_eq.md#frag-376aa21e)
+- [`LevelForm.conj_innerAt`](../../AutomorphicForms/PAdicGauge.lean/28-LevelForm.conj_innerAt.md#frag-ffc2798f) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`Core.exists_form_eq_one`](../../Landherr.lean/08-Core.exists_form_eq_one.md#frag-a2e0f250) · `src/Lib/Adelic/Landherr.lean`
 - [`exists_contDiff_carrying_isotropic`](../SmoothWitt.lean/03-exists_contDiff_carrying_isotropic.md#frag-3e41a727) · `src/Lib/Adelic/Witt/SmoothWitt.lean`
+- [`exists_quasiReflection_mulVec_eq`](11-exists_quasiReflection_mulVec_eq.md#frag-376aa21e)
+- [`witt_of_quasiReflection_mem`](12-witt_of_quasiReflection_mem.md#frag-c6ddcb08)
+- [`exists_unitary_eq_eichlerMap`](34-exists_unitary_eq_eichlerMap.md#frag-e479a944)
+- [`_root_.New.Floors.TraceOne.heisenbergElem`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`heisenbergElem_mul`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/06-heisenbergElem_mul.md#frag-4eb38037) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`conj_gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/08-conj_gramForm.md#frag-4ec67276) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
-- [`re_form_lt_of_mem_positiveBall`](../../../Shimura/Uniformisation/BallModel.lean/09-re_form_lt_of_mem_positiveBall.md#frag-5289bbdc) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`IntegralPlace.setIntegral_eq_slab`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/28-IntegralPlace.setIntegral_eq_slab.md#frag-668055a8) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
-- [`exists_form_along_ballPeriod`](../../../Shimura/Uniformisation/BallModel.lean/12-exists_form_along_ballPeriod.md#frag-8e27573a) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`_root_.New.Floors.TraceOne.heisenbergElem`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`formAdjoint_mul_self_mulVec_apply_eq_of_survives`](../../../Weil/Periods/BesselIntegral.lean/14-formAdjoint_mul_self_mulVec_apply_eq_of_survives.md#frag-9c05684a) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`Core.exists_form_eq_one`](../../Landherr.lean/08-Core.exists_form_eq_one.md#frag-a2e0f250) · `src/Lib/Adelic/Landherr.lean`
-- [`gram_topEichlerMatrix`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/17-gram_topEichlerMatrix.md#frag-bbd06b1a) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
-- [`conj_psi_mul_psi_add`](../../../SiegelWeil/OneVector/ClassGaussSums.lean/04-conj_psi_mul_psi_add.md#frag-c24904c4) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
-- [`witt_of_quasiReflection_mem`](12-witt_of_quasiReflection_mem.md#frag-c6ddcb08)
-- [`exists_eq_formReflection`](../../../Shimura/Uniformisation/BallModel.lean/08-exists_eq_formReflection.md#frag-cc45ef6b) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`dualColumnGaussian_succ_mul_heisenbergElem`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/05-dualColumnGaussian_succ_mul_heisenbergElem.md#frag-cee7fba0) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`exists_unitary_eq_eichlerMap`](34-exists_unitary_eq_eichlerMap.md#frag-e479a944)
 - [`form_flatChart`](../../../General/Measure/QuadricDisintegration.lean/23-form_flatChart.md#frag-ee290b8c) · `src/Lib/General/Measure/QuadricDisintegration.lean`
+- [`continuous_lintegral_flatChart`](../../../General/Measure/QuadricDisintegration.lean/30-continuous_lintegral_flatChart.md#frag-1b6b15d4) · `src/Lib/General/Measure/QuadricDisintegration.lean`
+- [`exists_eq_formReflection`](../../../Shimura/Uniformisation/BallModel.lean/08-exists_eq_formReflection.md#frag-cc45ef6b) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`re_form_lt_of_mem_positiveBall`](../../../Shimura/Uniformisation/BallModel.lean/09-re_form_lt_of_mem_positiveBall.md#frag-5289bbdc) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`exists_form_along_ballPeriod`](../../../Shimura/Uniformisation/BallModel.lean/12-exists_form_along_ballPeriod.md#frag-8e27573a) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`exists_ball_chart`](../../../Shimura/Uniformisation/BallModel.lean/18-exists_ball_chart.md#frag-0a9c2a8c) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`conj_psi_mul_psi_add`](../../../SiegelWeil/OneVector/ClassGaussSums.lean/04-conj_psi_mul_psi_add.md#frag-c24904c4) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
+- [`gram_topEichlerMatrix`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/17-gram_topEichlerMatrix.md#frag-bbd06b1a) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`IntegralPlace.setIntegral_eq_slab`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/28-IntegralPlace.setIntegral_eq_slab.md#frag-668055a8) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`exists_ratCoordMatrix_eq_eichlerMap`](../../../Weil/Periods/BesselIntegral.lean/05-exists_ratCoordMatrix_eq_eichlerMap.md#frag-ef048801) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`formAdjoint_mul_self_mulVec_apply_eq_of_survives`](../../../Weil/Periods/BesselIntegral.lean/14-formAdjoint_mul_self_mulVec_apply_eq_of_survives.md#frag-9c05684a) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`dualColumnGaussian_succ_mul_heisenbergElem`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/05-dualColumnGaussian_succ_mul_heisenbergElem.md#frag-cee7fba0) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`exists_mem_besselU_eq_eichlerMap`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/21-exists_mem_besselU_eq_eichlerMap.md#frag-f8d381d3) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`LevelForm.conj_innerAt`](../../AutomorphicForms/PAdicGauge.lean/28-LevelForm.conj_innerAt.md#frag-ffc2798f) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 <!-- /frag:links -->
 
 <a id="frag-b2039605"></a>
 ## 1 · `star_dotProduct_mulVec_comm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a46f9032c3ea noted=a46f9032c3ea -->

@@ -52,8 +52,8 @@ content_hash: c01be066d65a
 - [`normLength_addVal`](../PadicLimitsValuation.lean/21-normLength_addVal.md#frag-37addee9) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 
 **Used by:**
-- [`exists_boundsSelmer_ellVal_eval_le`](../../../../New/Congruences/Selmer/Line.lean/15-exists_boundsSelmer_ellVal_eval_le.md#frag-a00ebb9a) · `src/New/Congruences/Selmer/Line.lean`
 - [`CoeffRing.eventually_exists_toIntQpBar_eq`](04-CoeffRing.eventually_exists_toIntQpBar_eq.md#frag-cc010f92)
+- [`exists_boundsSelmer_ellVal_eval_le`](../../../../New/Congruences/Selmer/Line.lean/15-exists_boundsSelmer_ellVal_eval_le.md#frag-a00ebb9a) · `src/New/Congruences/Selmer/Line.lean`
 - [`twistedLengthLe_pointChar`](../../../../New/Congruences/Selmer/Line.lean/16-twistedLengthLe_pointChar.md#frag-8d88b9e8) · `src/New/Congruences/Selmer/Line.lean`
 <!-- /frag:links -->
 

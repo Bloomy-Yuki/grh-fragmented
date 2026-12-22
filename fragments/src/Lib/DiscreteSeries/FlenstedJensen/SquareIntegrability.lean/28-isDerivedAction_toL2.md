@@ -54,9 +54,9 @@ content_hash: d00f33abb810
 
 **Used by:**
 - [`mean_coefficient_lowering`](../../Character/MultiplicityOrbitalIntegral.lean/04-mean_coefficient_lowering.md#frag-7a378e5b) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`mean_coefficient_eq_sum_norm_sq`](../../Character/MultiplicityOrbitalIntegral.lean/06-mean_coefficient_eq_sum_norm_sq.md#frag-d29e1e73) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`isDerivedAction_toL2_and_inner_toL2`](30-isDerivedAction_toL2_and_inner_toL2.md#frag-7c8edde7)
 - [`isUnitaryCasimirGe`](35-isUnitaryCasimirGe.md#frag-7d91e327)
-- [`mean_coefficient_eq_sum_norm_sq`](../../Character/MultiplicityOrbitalIntegral.lean/06-mean_coefficient_eq_sum_norm_sq.md#frag-d29e1e73) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 <!-- /frag:links -->
 
 <a id="frag-3b158337"></a>

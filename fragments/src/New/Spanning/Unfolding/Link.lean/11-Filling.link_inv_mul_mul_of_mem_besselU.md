@@ -45,11 +45,11 @@ content_hash: 8c2d51ea7f2d
 - [`linkMatrix_mulVec`](03-linkMatrix_mulVec.md#frag-49fe6fb9)
 
 **Used by:**
-- [`linkSecondMoment_le_of_le_meetNorm`](../../RemainingTerms/Sum.lean/24-linkSecondMoment_le_of_le_meetNorm.md#frag-257a9e08) · `src/New/Spanning/RemainingTerms/Sum.lean`
-- [`IsStable.inter_piece`](../../RemainingTerms/Sum.lean/18-IsStable.inter_piece.md#frag-4c545e61) · `src/New/Spanning/RemainingTerms/Sum.lean`
-- [`linkIsometry_inv_mul_mul_of_mem_besselU`](45-linkIsometry_eq_iff-and-1-more.md#frag-c9f694d3)
-- [`exists_amplitudeSum_eq_sum_cosetAmplitude`](../../MainTerm/GlobalToLocal.lean/16-exists_amplitudeSum_eq_sum_cosetAmplitude.md#frag-f17ceeb3) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`mem_termsOfLink_bigCell`](../../MainTerm/GlobalToLocal.lean/15-mem_termsOfLink_bigCell.md#frag-f35ee860) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`exists_amplitudeSum_eq_sum_cosetAmplitude`](../../MainTerm/GlobalToLocal.lean/16-exists_amplitudeSum_eq_sum_cosetAmplitude.md#frag-f17ceeb3) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`IsStable.inter_piece`](../../RemainingTerms/Sum.lean/18-IsStable.inter_piece.md#frag-4c545e61) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`linkSecondMoment_le_of_le_meetNorm`](../../RemainingTerms/Sum.lean/24-linkSecondMoment_le_of_le_meetNorm.md#frag-257a9e08) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`linkIsometry_inv_mul_mul_of_mem_besselU`](45-linkIsometry_eq_iff-and-1-more.md#frag-c9f694d3)
 <!-- /frag:links -->
 
 <a id="frag-b6e0fbb2"></a>

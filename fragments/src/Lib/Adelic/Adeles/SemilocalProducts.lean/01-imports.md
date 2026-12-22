@@ -35,16 +35,15 @@ content_hash: 0fe9d523c58b
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/Adeles/SemilocalProducts.lean` L2–50](../../../../../../src/Lib/Adelic/Adeles/SemilocalProducts.lean#L2-L50) · **File overview:** [SemilocalProducts.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/SiegelWeil/Mass.lean`](../../../SiegelWeil/Mass.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-bde34f65"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b3f3ce7bfb2c noted=b3f3ce7bfb2c -->
@@ -55,10 +54,7 @@ import Lib.SiegelWeil.Mass
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-7c43e34e"></a>

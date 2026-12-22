@@ -44,11 +44,11 @@ content_hash: 6ea7e621352a
 - [`holMinorsPi_eq_div`](03-holMinorsPi_one-and-1-more.md#frag-c511c469)
 
 **Used by:**
-- [`integrable_holMinorsPi`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/25-integrable_holMinorsPi.md#frag-c32edafc) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`integral_mul_polyMatrixCoeff_paddedMinorProd`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/19-integral_mul_polyMatrixCoeff_paddedMinorProd.md#frag-f3e9621b) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`integrable_norm_holMinorsPi_mul_pow`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/20-integrable_norm_holMinorsPi_mul_pow.md#frag-c729cd3a) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 - [`integrable_mul_holMinorsPi`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/24-integrable_mul_holMinorsPi.md#frag-e2e09415) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`integrable_holMinorsPi`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/25-integrable_holMinorsPi.md#frag-c32edafc) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 - [`norm_apply_one_le_of_forall_isPeak`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/28-norm_apply_one_le_of_forall_isPeak.md#frag-e7fc1b19) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`integral_mul_polyMatrixCoeff_paddedMinorProd`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/19-integral_mul_polyMatrixCoeff_paddedMinorProd.md#frag-f3e9621b) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 <!-- /frag:links -->
 
 <a id="frag-63e3b0fd"></a>

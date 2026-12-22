@@ -59,10 +59,10 @@ content_hash: 65f3e8c28ef8
 **Used by:**
 - [`mem_withOrders_improvedOrders`](58-mem_withOrders_improvedOrders.md#frag-0bca506f)
 - [`exists_valueAt_sub_mem_hodgeFil_succ`](64-exists_valueAt_sub_mem_hodgeFil_succ.md#frag-b2456be3)
-- [`exists_isOperatorOfCost_mem_hodgeFil_succ`](../SidePoints.lean/33-exists_isOperatorOfCost_mem_hodgeFil_succ.md#frag-76677653) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`mem_invariantsMod_withOrders_iff`](57-mem_invariantsMod_withOrders_iff.md#frag-8372a3f7)
-- [`exists_valueAt_depthStepOperator_sub_smul_mem`](63-exists_valueAt_depthStepOperator_sub_smul_mem.md#frag-693c16f8)
+- [`exists_isOperatorOfCost_mem_hodgeFil_succ`](../SidePoints.lean/33-exists_isOperatorOfCost_mem_hodgeFil_succ.md#frag-76677653) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`valueAt_smul_sub_mem_hodgeFil_of_sub_const_mem`](56-valueAt_smul_sub_mem_hodgeFil_of_sub_const_mem.md#frag-c19d3809)
+- [`exists_valueAt_depthStepOperator_sub_smul_mem`](63-exists_valueAt_depthStepOperator_sub_smul_mem.md#frag-693c16f8)
 <!-- /frag:links -->
 
 <a id="frag-b6e7c90e"></a>

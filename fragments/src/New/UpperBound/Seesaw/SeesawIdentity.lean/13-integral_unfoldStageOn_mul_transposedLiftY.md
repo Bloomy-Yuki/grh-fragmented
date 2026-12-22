@@ -60,15 +60,15 @@ content_hash: 95493ce119e5
 - [`transposedLiftY_apply`](06-transposedLiftY_apply.md#frag-606b1c5c)
 
 **Used by:**
-- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6)
 - [`integral_mul_liftY_poincareAt`](15-integral_mul_liftY_poincareAt.md#frag-ef852225)
+- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6)
 <!-- /frag:links -->
 
 <a id="frag-4a6673e1"></a>
 ## 1 · `integral_unfoldStageOn_mul_transposedLiftY` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=960d2f4d7838 noted=960d2f4d7838 -->

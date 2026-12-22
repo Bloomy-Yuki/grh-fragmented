@@ -51,7 +51,7 @@ content_hash: 7937c053efd2
 ## 1 · `greenCuspidal_eq_zero_of_dim_lt_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=51867ab2feca noted=51867ab2feca -->

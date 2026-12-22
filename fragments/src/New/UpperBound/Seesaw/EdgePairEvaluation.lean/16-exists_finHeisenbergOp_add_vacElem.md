@@ -55,7 +55,7 @@ content_hash: 8a20427befb6
 ## 1 · `exists_finHeisenbergOp_add_vacElem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cb9c041793b8 noted=cb9c041793b8 -->

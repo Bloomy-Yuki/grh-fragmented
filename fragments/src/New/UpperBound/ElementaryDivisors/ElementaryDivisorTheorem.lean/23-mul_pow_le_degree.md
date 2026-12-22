@@ -43,9 +43,9 @@ content_hash: 8cbd665535cb
 - [`one_lt_P`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-16ca8c15) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
-- [`one_lt_degree`](26-one_lt_degree-and-1-more.md#frag-43de635a)
-- [`mul_degree_add_lt_P_pow`](25-mul_degree_add_lt_P_pow.md#frag-8c1ebec7)
 - [`twenty_seven_le_log_q`](24-twenty_seven_le_log_q.md#frag-ebc23fb2)
+- [`mul_degree_add_lt_P_pow`](25-mul_degree_add_lt_P_pow.md#frag-8c1ebec7)
+- [`one_lt_degree`](26-one_lt_degree-and-1-more.md#frag-43de635a)
 <!-- /frag:links -->
 
 <a id="frag-793035b6"></a>

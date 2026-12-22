@@ -54,7 +54,7 @@ content_hash: 4fcc01bdd74b
 ## 1 · `prod_frobEUnit_zpow_smul_mem_kisinLoc_and_withOrders_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=665db805fbd8 noted=665db805fbd8 -->

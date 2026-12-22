@@ -37,15 +37,16 @@ content_hash: d593ec050811
 
 **Depends on:**
 - [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`](../../../../Lib/SiegelWeil/OneVector/StandardQuadrics.lean/README.md)
+- [`src/New/Spanning/Frames/QuadricPlancherel.lean`](../QuadricPlancherel.lean/README.md)
+- [`src/New/Spanning/Unfolding/BesselLevelStructure.lean`](../../Unfolding/BesselLevelStructure.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-a61368e9"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bb832b6f8731 noted=bb832b6f8731 -->
@@ -58,10 +59,7 @@ import New.Spanning.Unfolding.BesselLevelStructure
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-91c16a52"></a>

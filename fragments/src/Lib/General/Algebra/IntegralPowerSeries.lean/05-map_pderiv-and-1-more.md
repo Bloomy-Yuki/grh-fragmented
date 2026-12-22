@@ -40,23 +40,23 @@ content_hash: 28f80e9a67f8
 
 **Used by:**
 - [`derivative_seriesToCp`](../../../CM/FormalGroup/IntegralParameter.lean/02-seriesToCp_eq_map-and-3-more.md#frag-2cdeabaa) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`pderiv_mem_multiSeriesRing`](../../../../New/Derivatives/FormalGroup/Resolution.lean/14-pderiv_mem_multiSeriesRing.md#frag-ada8b40e) · `src/New/Derivatives/FormalGroup/Resolution.lean`
 - [`exists_pderiv_mul_expSubst`](../../../../New/Derivatives/Sharpness/Couplings.lean/06-exists_pderiv_mul_expSubst.md#frag-96386322) · `src/New/Derivatives/Sharpness/Couplings.lean`
 - [`exists_pderiv_mul_eq_smul`](../../../../New/Derivatives/Sharpness/Couplings.lean/07-exists_pderiv_mul_eq_smul.md#frag-9ccdbefe) · `src/New/Derivatives/Sharpness/Couplings.lean`
-- [`pderiv_mem_multiSeriesRing`](../../../../New/Derivatives/FormalGroup/Resolution.lean/14-pderiv_mem_multiSeriesRing.md#frag-ada8b40e) · `src/New/Derivatives/FormalGroup/Resolution.lean`
-- [`residue_eq_zero_iff_norm_lt_one`](../../../CM/Integrality/Doubling.lean/14-norm_coe_valRingCp_le_one-and-5-more.md#frag-26c5b157) · `src/Lib/CM/Integrality/Doubling.lean`
-- [`CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert`](../../../../New/Derivatives/FormalGroup/Exponent.lean/35-CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert.md#frag-393eb9f9) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`not_isUnit_piPrimeInt`, `norm_eq_rpow_neg_varpiValuation_of_pow_eq`](../../../CM/FormalGroup/FormalParameter.lean/02-mem_normPairClosure_of_pow_eq_one-and-3-more.md#frag-3f645673) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
-- [`exists_hasNormalForm_resolutionForms`](../../../../New/Derivatives/Sharpness/Cases.lean/13-exists_hasNormalForm_resolutionForms.md#frag-4ecce95c) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`exists_mul_eq_one_of_mem_multiSeriesRing`](../../../CM/Integrality/LogTheta.lean/32-exists_mul_eq_one_of_mem_multiSeriesRing.md#frag-5b722361) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`CMLattice.exists_exponent_tsum`](../../../../New/Derivatives/FormalGroup/Exponent.lean/37-CMLattice.exists_exponent_tsum.md#frag-6d2ead36) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`exists_norm_le_norm_sum_mul_eval`](../../../../New/Derivatives/Divisibility/Count.lean/34-exists_norm_le_norm_sum_mul_eval.md#frag-72866992) · `src/New/Derivatives/Divisibility/Count.lean`
 - [`reducedOrder_eq_zero`](../../../CM/FormalGroup/InseparableDegree.lean/08-reducedOrder_eq_zero.md#frag-7b6ae504) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
-- [`instance : Nontrivial (valRingCp p ⧸ Ideal.span {(piPrimeIn…`](../../../../New/Derivatives/FormalGroup/Exponent.lean/27-instance-Nontrivial-valRingCp-p-Ideal.span-piPrime-and-1-more.md#frag-85e658cb) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`norm_conj_pow_sub_partner_le`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/08-norm_conj_pow_sub_partner_le.md#frag-8cd050b3) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`isUnit_of_rescale_thetaProd_eq`](../../../../New/Derivatives/Sharpness/Couplings.lean/25-isUnit_of_rescale_thetaProd_eq.md#frag-9c10361e) · `src/New/Derivatives/Sharpness/Couplings.lean`
-- [`IsCouplingFamily.norm_coeff_powerDegree`](../../../../New/Derivatives/Sharpness/Couplings.lean/14-IsCouplingFamily.norm_coeff_powerDegree.md#frag-c2a30f41) · `src/New/Derivatives/Sharpness/Couplings.lean`
-- [`reducedOrder_aeval_translatedX_le`](../../../CM/FormalGroup/InseparableDegree.lean/20-reducedOrder_aeval_translatedX_le.md#frag-d189666c) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
 - [`reducedOrder_eq_one`](../../../CM/FormalGroup/InseparableDegree.lean/09-reducedOrder_eq_one.md#frag-e6f05fc2) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
+- [`reducedOrder_aeval_translatedX_le`](../../../CM/FormalGroup/InseparableDegree.lean/20-reducedOrder_aeval_translatedX_le.md#frag-d189666c) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
+- [`residue_eq_zero_iff_norm_lt_one`](../../../CM/Integrality/Doubling.lean/14-norm_coe_valRingCp_le_one-and-5-more.md#frag-26c5b157) · `src/Lib/CM/Integrality/Doubling.lean`
+- [`exists_mul_eq_one_of_mem_multiSeriesRing`](../../../CM/Integrality/LogTheta.lean/32-exists_mul_eq_one_of_mem_multiSeriesRing.md#frag-5b722361) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`exists_norm_le_norm_sum_mul_eval`](../../../../New/Derivatives/Divisibility/Count.lean/34-exists_norm_le_norm_sum_mul_eval.md#frag-72866992) · `src/New/Derivatives/Divisibility/Count.lean`
+- [`instance : Nontrivial (valRingCp p ⧸ Ideal.span {(piPrimeIn…`](../../../../New/Derivatives/FormalGroup/Exponent.lean/27-instance-Nontrivial-valRingCp-p-Ideal.span-piPrime-and-1-more.md#frag-85e658cb) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert`](../../../../New/Derivatives/FormalGroup/Exponent.lean/35-CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert.md#frag-393eb9f9) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`CMLattice.exists_exponent_tsum`](../../../../New/Derivatives/FormalGroup/Exponent.lean/37-CMLattice.exists_exponent_tsum.md#frag-6d2ead36) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`norm_conj_pow_sub_partner_le`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/08-norm_conj_pow_sub_partner_le.md#frag-8cd050b3) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`exists_hasNormalForm_resolutionForms`](../../../../New/Derivatives/Sharpness/Cases.lean/13-exists_hasNormalForm_resolutionForms.md#frag-4ecce95c) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`IsCouplingFamily.norm_coeff_powerDegree`](../../../../New/Derivatives/Sharpness/Couplings.lean/14-IsCouplingFamily.norm_coeff_powerDegree.md#frag-c2a30f41) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`isUnit_of_rescale_thetaProd_eq`](../../../../New/Derivatives/Sharpness/Couplings.lean/25-isUnit_of_rescale_thetaProd_eq.md#frag-9c10361e) · `src/New/Derivatives/Sharpness/Couplings.lean`
 <!-- /frag:links -->
 
 <a id="frag-803d1330"></a>

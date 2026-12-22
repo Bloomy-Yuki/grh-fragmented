@@ -40,10 +40,10 @@ content_hash: 974537e6a2bb
 - [`sections`, `Λ`, `multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-e0298840) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
-- [`exists_mul_eq_of_mem_sections`](43-exists_mul_eq_of_mem_sections.md#frag-1754dd51)
 - [`deriv_add_of_mem_sections`](35-deriv_add_of_mem_sections.md#frag-6323def8)
-- [`sections_le_span_monomialSection`](48-sections_le_span_monomialSection.md#frag-c994e679)
 - [`monomialSection_mem`](39-monomialSection_mem.md#frag-eaab4a96)
+- [`exists_mul_eq_of_mem_sections`](43-exists_mul_eq_of_mem_sections.md#frag-1754dd51)
+- [`sections_le_span_monomialSection`](48-sections_le_span_monomialSection.md#frag-c994e679)
 <!-- /frag:links -->
 
 <a id="frag-e0a7df2e"></a>

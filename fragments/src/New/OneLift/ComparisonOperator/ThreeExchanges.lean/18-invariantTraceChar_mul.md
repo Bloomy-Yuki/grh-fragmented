@@ -51,7 +51,7 @@ content_hash: 8016554a6dd8
 ## 1 · `invariantTraceChar_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8bce51d0a5be noted=8bce51d0a5be -->

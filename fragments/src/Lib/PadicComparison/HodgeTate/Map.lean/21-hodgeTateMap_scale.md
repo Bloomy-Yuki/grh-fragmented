@@ -47,8 +47,8 @@ content_hash: 4006052e639b
 - [`H.map`, `H.push`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero`](../../../Cohomology/WoodsHole.lean/04-New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero.md#frag-2e40cb1c) · `src/Lib/Cohomology/WoodsHole.lean`
 - [`New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/25-New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne.md#frag-69f555d7) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero`](../../../Cohomology/WoodsHole.lean/04-New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero.md#frag-2e40cb1c) · `src/Lib/Cohomology/WoodsHole.lean`
 <!-- /frag:links -->
 
 <a id="frag-491ad733"></a>

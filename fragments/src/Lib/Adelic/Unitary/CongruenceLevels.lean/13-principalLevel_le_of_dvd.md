@@ -41,15 +41,15 @@ content_hash: 3a53a8a9192e
 
 **Used by:**
 - [`card_stdClasses_le_exp_of_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/38-card_stdClasses_le_exp_of_le.md#frag-5850af88) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`card_stdClasses_le_exp`](../../../../New/UpperBound/Size/Estimates.lean/15-card_stdClasses_le_exp.md#frag-5a774577) · `src/New/UpperBound/Size/Estimates.lean`
 - [`principalLevel_le_levelX`](../../../../New/UpperBound/Objects/Columns.lean/33-principalLevel_le_levelX.md#frag-7fd47c8d) · `src/New/UpperBound/Objects/Columns.lean`
+- [`card_stdClasses_le_exp`](../../../../New/UpperBound/Size/Estimates.lean/15-card_stdClasses_le_exp.md#frag-5a774577) · `src/New/UpperBound/Size/Estimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-6a3ce012"></a>
 ## 1 · `principalLevel_le_of_dvd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=230318ecf13a noted=230318ecf13a -->

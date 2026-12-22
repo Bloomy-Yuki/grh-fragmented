@@ -44,16 +44,16 @@ content_hash: 6ae43d06bd41
 
 **Used by:**
 - [`continuous_localFrequency`, `localFrequency_adelicFrequency_add`](04-continuous_adelicFrequency-and-3-more.md#frag-0c7e6262)
-- [`normDensity_indicator_eq_mul`](08-normDensity_indicator_eq_mul.md#frag-2622ea96)
-- [`ψf_quadric_eq_mul`](07-f_quadric_eq_mul.md#frag-5124fedd)
 - [`sub_adelicFrequency_mul_adeleOfLocal`](05-sub_adelicFrequency_mul_adeleOfLocal.md#frag-fe9aac53)
+- [`ψf_quadric_eq_mul`](07-f_quadric_eq_mul.md#frag-faf722f6)
+- [`normDensity_indicator_eq_mul`](08-normDensity_indicator_eq_mul.md#frag-2622ea96)
 <!-- /frag:links -->
 
 <a id="frag-e49fa0aa"></a>
 ## 1 · `localFrequency` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=201f960c9c59 noted=201f960c9c59 -->

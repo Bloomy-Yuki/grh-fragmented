@@ -40,15 +40,15 @@ content_hash: 637d548c3816
 - [`vecToMatrix`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
+- [`mul_stdColDatum_triangularForm`](17-mul_stdColDatum_triangularForm.md#frag-7a571ffe)
 - [`stdRowDatum_frameAt_lineTermSplitting`](19-stdRowDatum_frameAt_lineTermSplitting.md#frag-0214f0f2)
-- [`mul_stdColDatum_triangularForm`](17-mul_stdColDatum_triangularForm.md#frag-78200f87)
 <!-- /frag:links -->
 
 <a id="frag-649f4846"></a>
 ## 1 · `triangularForm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c6fbb4a40b19 noted=c6fbb4a40b19 -->

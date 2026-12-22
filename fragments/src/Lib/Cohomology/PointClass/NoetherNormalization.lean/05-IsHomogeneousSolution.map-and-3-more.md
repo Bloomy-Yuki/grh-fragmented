@@ -46,14 +46,14 @@ content_hash: 477ce4656b53
 
 **Used by:**
 - [`New.Variety.mem_offPoints_of_isHomogeneousSolution`](../LinearIndependence.lean/13-New.Variety.mem_offPoints_of_isHomogeneousSolution.md#frag-5c801ba1) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`isIntegralElem_of_no_common_zero`](13-isIntegralElem_of_no_common_zero.md#frag-6e125021)
 - [`New.Variety.exists_generic_chart`](../LinearIndependence.lean/03-New.Variety.exists_generic_chart.md#frag-a96c2688) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`isIntegralElem_of_no_common_zero`](13-isIntegralElem_of_no_common_zero.md#frag-6e125021)
 - [`New.Variety.injective_aeval_of_isNoetherNormalization`](../LinearIndependence.lean/04-New.Variety.injective_aeval_of_isNoetherNormalization.md#frag-5f51e5f4) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`IsNoetherNormalization.nonempty_galoisClosure`](20-IsNoetherNormalization.nonempty_galoisClosure.md#frag-5fd652c7)
 - [`New.Variety.exists_etale_projection`](../LinearIndependence.lean/08-New.Variety.exists_etale_projection.md#frag-b2539fd0) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`New.Variety.CutsOutLocus.exists_cover_point_near_prime`](../ProjectiveSpace.lean/22-New.Variety.CutsOutLocus.exists_cover_point_near_prime.md#frag-bb1bf3bb) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 - [`New.Variety.isChartCovered_graph_projection`](../LinearIndependence.lean/11-New.Variety.isChartCovered_graph_projection.md#frag-cdbd5dec) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`New.Variety.exists_map_separating_class`](../LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`IsNoetherNormalization.nonempty_galoisClosure`](20-IsNoetherNormalization.nonempty_galoisClosure.md#frag-5fd652c7)
+- [`New.Variety.CutsOutLocus.exists_cover_point_near_prime`](../ProjectiveSpace.lean/22-New.Variety.CutsOutLocus.exists_cover_point_near_prime.md#frag-bb1bf3bb) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 <!-- /frag:links -->
 
 <a id="frag-d543b670"></a>

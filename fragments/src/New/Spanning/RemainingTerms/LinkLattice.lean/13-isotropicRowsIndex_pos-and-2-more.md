@@ -47,9 +47,9 @@ content_hash: a62fe70664ff
 - [`isotropicRowsIndex_mul_torsionIndex_ne_zero`](12-isotropicRowsIndex_mul_torsionIndex_ne_zero.md#frag-81e9a8ce)
 
 **Used by:**
-- [`submoduleIndex_ideleM_smul_isotropicRows_dvd`](22-submoduleIndex_ideleM_smul_isotropicRows_dvd.md#frag-2611ecee)
 - [`IsNear.levelGauge_le`](../Gain.lean/32-IsNear.levelGauge_le.md#frag-a5619866) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`maxGauge_pos`](14-maxGauge_pos.md#frag-c1d55a0f)
+- [`submoduleIndex_ideleM_smul_isotropicRows_dvd`](22-submoduleIndex_ideleM_smul_isotropicRows_dvd.md#frag-2611ecee)
 - [`tsum_orbit_le_of_isLatticeTranslate`](../SchurOrbit.lean/18-tsum_orbit_le_of_isLatticeTranslate.md#frag-e62a5152) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`isLatticeOfRank_and_pairDiscriminant_le`](../Gain.lean/27-isLatticeOfRank_and_pairDiscriminant_le.md#frag-47d751ee) · `src/New/Spanning/RemainingTerms/Gain.lean`
 <!-- /frag:links -->

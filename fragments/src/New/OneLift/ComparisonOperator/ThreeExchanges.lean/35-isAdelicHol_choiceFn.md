@@ -54,7 +54,7 @@ content_hash: 2117cf49902d
 ## 1 · `isAdelicHol_choiceFn` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=01922267cfdd noted=01922267cfdd -->

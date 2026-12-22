@@ -50,7 +50,7 @@ content_hash: d99e6400b24f
 ## 1 · `Fock.canonical_commutation` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9c9c801776f4 noted=9c9c801776f4 -->

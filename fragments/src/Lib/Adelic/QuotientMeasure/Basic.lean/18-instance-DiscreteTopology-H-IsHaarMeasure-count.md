@@ -44,7 +44,7 @@ content_hash: 18b0e64c5d3b
 ## 1 · `instance [DiscreteTopology H] : IsHaarMeasure (count (α` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=874d9b6f7a31 noted=874d9b6f7a31 -->

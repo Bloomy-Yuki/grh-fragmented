@@ -40,8 +40,8 @@ content_hash: c9cb87d47686
 - [`eventually_congruenceGL_subset`](../../../Adelic/Unitary/Defs.lean/09-eventually_congruenceGL_subset.md#frag-0c299e3a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`exists_conj_pow_mem_stdLevel`](../../../../New/UpperBound/Seesaw/Cut.lean/03-exists_conj_pow_mem_stdLevel.md#frag-416efbc1) · `src/New/UpperBound/Seesaw/Cut.lean`
 - [`exists_levelGU_invTransposeGL_le`](../../../GaloisRep/Main/CuspidalTypes.lean/06-exists_levelGU_invTransposeGL_le.md#frag-c827c2ba) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
+- [`exists_conj_pow_mem_stdLevel`](../../../../New/UpperBound/Seesaw/Cut.lean/03-exists_conj_pow_mem_stdLevel.md#frag-416efbc1) · `src/New/UpperBound/Seesaw/Cut.lean`
 <!-- /frag:links -->
 
 <a id="frag-20bba3f0"></a>

@@ -49,9 +49,9 @@ $$m\approx\sqrt x,\quad r\approx x^5,\quad 2^s=m^{22},\quad x_1=\lfloor e^W\rflo
 - [`New.Parameters.IsSparse`, `New.Parameters.logLevelMin`](../AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-7af679f6) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`Parameters.IsLargeScale.exists_isAdmissibleData`](33-Parameters.IsLargeScale.exists_isAdmissibleData.md#frag-2c6a400c)
-- [`eventually_exists_data_of_isAdmissibleData`](32-eventually_exists_data_of_isAdmissibleData.md#frag-330d1568)
 - [`Parameters.IsAdmissibleData.exists_hasFields`](31-Parameters.IsAdmissibleData.exists_hasFields.md#frag-c600bdd3)
+- [`eventually_exists_data_of_isAdmissibleData`](32-eventually_exists_data_of_isAdmissibleData.md#frag-330d1568)
+- [`Parameters.IsLargeScale.exists_isAdmissibleData`](33-Parameters.IsLargeScale.exists_isAdmissibleData.md#frag-2c6a400c)
 <!-- /frag:links -->
 
 <a id="frag-f85b0181"></a>

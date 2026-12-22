@@ -43,8 +43,8 @@ content_hash: d7415b737b85
 - [`heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 
 **Used by:**
-- [`diagOp_apply`](../../TaylorWiles.lean/18-diagOp_apply.md#frag-4d27f542) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`instance : Fintype (D.Eigensystem L)`](../../TaylorWiles.lean/13-instance-Fintype-D.Eigensystem-L.md#frag-6b34f75a) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`diagOp_apply`](../../TaylorWiles.lean/18-diagOp_apply.md#frag-4d27f542) · `src/Lib/GaloisRep/TaylorWiles.lean`
 <!-- /frag:links -->
 
 <a id="frag-5585ca86"></a>

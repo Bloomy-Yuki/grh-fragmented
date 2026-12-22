@@ -55,14 +55,14 @@ content_hash: 508c2c4784ac
 - [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`thetaSmall_translate_mul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/08-thetaSmall_translate_mul.md#frag-10225bd9) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 - [`G.detFin_of_mem_supportedOn`](05-G.detFin_of_mem_supportedOn.md#frag-eec2baa6)
-- [`isSchwartzBruhat_liftFn_mul`](../../../../New/UpperBound/Objects/Columns.lean/16-isSchwartzBruhat_liftFn_mul.md#frag-3223923f) · `src/New/UpperBound/Objects/Columns.lean`
-- [`instance (A : Gf E r) : IsSchwartzBruhat O.places (O.transl…`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/48-instance-A-Gf-E-r-IsSchwartzBruhat-O.places-O.transl.md#frag-842bdd67) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`thetaSmall_translate_mul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/08-thetaSmall_translate_mul.md#frag-10225bd9) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 - [`pairWeil_schrodingerOp_of_mem_supportedOn`](11-pairWeil_schrodingerOp_of_mem_supportedOn.md#frag-945c06ca)
 - [`pairWeil_schrodingerOp_of_mem`](13-pairWeil_schrodingerOp_of_mem.md#frag-eb8a9c22)
-- [`pairWeil_eq_smul_of_projOn_eq`](09-pairWeil_eq_smul_of_projOn_eq.md#frag-5d4dc75c)
+- [`instance (A : Gf E r) : IsSchwartzBruhat O.places (O.transl…`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/48-instance-A-Gf-E-r-IsSchwartzBruhat-O.places-O.transl.md#frag-842bdd67) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`isSchwartzBruhat_liftFn_mul`](../../../../New/UpperBound/Objects/Columns.lean/16-isSchwartzBruhat_liftFn_mul.md#frag-3223923f) · `src/New/UpperBound/Objects/Columns.lean`
 - [`weilMatrixCoeff_mul`](../../../SiegelWeil/RallisInner/Doubling.lean/25-weilMatrixCoeff_mul.md#frag-86ecc3bc) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`pairWeil_eq_smul_of_projOn_eq`](09-pairWeil_eq_smul_of_projOn_eq.md#frag-5d4dc75c)
 - [`DescentsVanish.comp_mul_right`](../../Periods/DescentVanishing.lean/03-DescentsVanish.comp_mul_right.md#frag-9a5a3b9b) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`isAdmissibleCombination_translatedPointDatumY`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/15-isAdmissibleCombination_translatedPointDatumY.md#frag-afd4be2c) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 <!-- /frag:links -->

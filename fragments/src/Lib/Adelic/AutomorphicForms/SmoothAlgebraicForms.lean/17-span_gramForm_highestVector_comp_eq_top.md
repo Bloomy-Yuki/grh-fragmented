@@ -42,15 +42,15 @@ content_hash: ff487640981c
 - [`eq_zero_of_forall_gramForm_translate_eq_zero`](15-eq_zero_of_forall_gramForm_translate_eq_zero-and-1-more.md#frag-7b46d045)
 
 **Used by:**
-- [`isThetaLift_thetaKernel`](../../../Weil/CompactLift/DefiniteThetaLift.lean/07-isThetaLift_thetaKernel.md#frag-614e688c) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`highestVector_cyclic`](18-highestVector_cyclic-and-3-more.md#frag-fce0d1ff)
+- [`isThetaLift_thetaKernel`](../../../Weil/CompactLift/DefiniteThetaLift.lean/07-isThetaLift_thetaKernel.md#frag-614e688c) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 <!-- /frag:links -->
 
 <a id="frag-983c5ae4"></a>
 ## 1 · `span_gramForm_highestVector_comp_eq_top` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=167e45bfd5fa noted=167e45bfd5fa -->

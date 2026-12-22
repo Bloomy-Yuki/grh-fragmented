@@ -47,7 +47,7 @@ content_hash: 6abf6deb0057
 ## 1 · `sqrtPrime_mem_maximalIdeal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a20700d4b6d1 noted=a20700d4b6d1 -->

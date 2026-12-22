@@ -46,7 +46,7 @@ content_hash: 8f35e23e0135
 ## 1 · `IsZariskiLocallyTop.whisker` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e615190b9f26 noted=e615190b9f26 -->

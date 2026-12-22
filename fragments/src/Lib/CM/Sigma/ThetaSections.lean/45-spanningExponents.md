@@ -39,18 +39,18 @@ content_hash: 5f3b413b88ce
 - [`monomialDeg`](36-monomialDeg-and-1-more.md#frag-a6c6cec3)
 
 **Used by:**
-- [`sections_le_span_monomialSection`](48-sections_le_span_monomialSection.md#frag-03df1a75)
-- [`mk_mem_spanningExponents`](46-mk_mem_spanningExponents.md#frag-7d1644ab)
 - [`exists_mem_span_monomialSection_eq_theta_pow_mul_eval`](../../Integrality/IntegralSections.lean/10-exists_mem_span_monomialSection_eq_theta_pow_mul_eval.md#frag-8a8930c2) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`mul_theta_mem_span_monomialSection`](47-mul_theta_mem_span_monomialSection.md#frag-df3bacd6)
 - [`mem_span_monomialSection`](../../Integrality/IntegralSections.lean/25-mem_span_monomialSection.md#frag-f9ab11d6) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`mk_mem_spanningExponents`](46-mk_mem_spanningExponents.md#frag-7d1644ab)
+- [`mul_theta_mem_span_monomialSection`](47-mul_theta_mem_span_monomialSection.md#frag-df3bacd6)
+- [`sections_le_span_monomialSection`](48-sections_le_span_monomialSection.md#frag-03df1a75)
 <!-- /frag:links -->
 
 <a id="frag-7d3e384c"></a>
 ## 1 · `spanningExponents` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e1d8bb8a6bdf noted=e1d8bb8a6bdf -->

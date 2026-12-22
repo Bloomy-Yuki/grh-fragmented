@@ -36,13 +36,14 @@ content_hash: eb1244b28b36
 **Source:** [`src/Lib/LocalGL/Iwahori/ParahoricStructure.lean` L159–170](../../../../../../src/Lib/LocalGL/Iwahori/ParahoricStructure.lean#L159-L170) · **File overview:** [ParahoricStructure.lean](README.md)
 
 **Depends on:**
+- [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`intGL.map`](../../../General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`residuePreimage`](07-residuePreimage.md#frag-af9025e6)
 - [`isCompact_intGL`](../../../Adelic/Unitary/Defs.lean/08-GL_ext_evalAt-and-4-more.md#frag-5d3f3085) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`instance : CompactSpace (proIwahori : Subgroup (GL n F))`, `instance {N : ℕ} {b : ℕ → ℕ} : CompactSpace (blockParahoric…`](10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-2b89c251)
+- [`instance {N : ℕ} {b : ℕ → ℕ} : CompactSpace (blockParahoric…`, `instance : CompactSpace (proIwahori : Subgroup (GL n F))`](10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-ade8ce44)
 - [`parahoricEigenspace_mem_invtSubmodule`](../SphericalExponents.lean/18-parahoricEigenspace_mem_invtSubmodule.md#frag-b450de12) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
 <!-- /frag:links -->
 
@@ -50,7 +51,7 @@ content_hash: eb1244b28b36
 ## 1 · `isCompact_residuePreimage` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8239036cde4c noted=8239036cde4c -->
@@ -68,7 +69,7 @@ lemma isCompact_residuePreimage {H : Subgroup (GL n (IsLocalRing.ResidueField �
     isCompact_intGL (isCompact_iff_compactSpace.mpr inferInstance)
   exact h_int.of_isClosed_subset (residuePreimage P H hP).isClosed fun g ⟨hg_int, _⟩ ↦ hg_int
 ```
-<sub>`frag:e42c5293` · L159–170 · uses [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`intGL.map`](../../../General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437), [`residuePreimage`](07-residuePreimage.md#frag-af9025e6), [`isCompact_intGL`](../../../Adelic/Unitary/Defs.lean/08-GL_ext_evalAt-and-4-more.md#frag-5d3f3085)</sub>
+<sub>`frag:e42c5293` · L159–170 · uses [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`intGL.map`](../../../General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437), [`residuePreimage`](07-residuePreimage.md#frag-af9025e6), [`isCompact_intGL`](../../../Adelic/Unitary/Defs.lean/08-GL_ext_evalAt-and-4-more.md#frag-5d3f3085)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

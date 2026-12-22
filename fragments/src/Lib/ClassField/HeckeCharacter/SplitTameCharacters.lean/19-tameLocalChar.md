@@ -45,15 +45,15 @@ content_hash: ac2464fe113d
 - [`localChar_apply_of_isUnit`](17-localChar_apply_of_isUnit.md#frag-3ae71b8d)
 
 **Used by:**
-- [`exists_isEquivariantLift_eq_thetaLarge_sub_smul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/13-exists_isEquivariantLift_eq_thetaLarge_sub_smul.md#frag-8a14a7b9) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 - [`exists_lineValue_eq`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/16-exists_lineValue_eq.md#frag-ec0781cb) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`exists_isEquivariantLift_eq_thetaLarge_sub_smul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/13-exists_isEquivariantLift_eq_thetaLarge_sub_smul.md#frag-8a14a7b9) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 <!-- /frag:links -->
 
 <a id="frag-b31147da"></a>
 ## 1 · `tameLocalChar` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f1abc0fb2e30 noted=f1abc0fb2e30 -->

@@ -34,7 +34,7 @@
 | 22 | [`injOn_Iio_pow_card_pow_of_isPrimitiveRoot`](22-injOn_Iio_pow_card_pow_of_isPrimitiveRoot.md) | lemma | 600–640 | — | — | ⬜ | *not described yet* |
 | 23 | [`evalGL_labelChar_mul_det`](23-evalGL_labelChar_mul_det.md) | lemma | 643–705 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [GaloisCovers.lean](../../../General/Geometry/GaloisCovers.lean/README.md) · [CosetDescent.lean](../../Shintani/CosetDescent.lean/README.md)
+**Uses files:** [`src/Lib/General/Geometry/GaloisCovers.lean`](../../../General/Geometry/GaloisCovers.lean/README.md) · [`src/Lib/LocalGL/Shintani/CosetDescent.lean`](../../Shintani/CosetDescent.lean/README.md)
 
-**Used by files:** [CuspidalType.lean](../../../Adelic/TraceFormula/CuspidalType.lean/README.md) · [LiftingGreenCharacters.lean](../../Shintani/LiftingGreenCharacters.lean/README.md) · [TestedForms.lean](../../../../New/OneLift/TestedForms.lean/README.md) · [LabelsAndIndexTypes.lean](../../../../New/UpperBound/Objects/LabelsAndIndexTypes.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/CuspidalType.lean`](../../../Adelic/TraceFormula/CuspidalType.lean/README.md) · [`src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`](../../Shintani/LiftingGreenCharacters.lean/README.md) · [`src/New/OneLift/TestedForms.lean`](../../../../New/OneLift/TestedForms.lean/README.md) · [`src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`](../../../../New/UpperBound/Objects/LabelsAndIndexTypes.lean/README.md)
 <!-- /frag:index -->

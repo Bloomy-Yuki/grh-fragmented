@@ -46,8 +46,8 @@ content_hash: 061c399511eb
 **Used by:**
 - [`mapsTo_perpInDegree`](42-mapsTo_perpInDegree.md#frag-502b963b)
 - [`DiscreteSeries.polarisation_one_eq_of_lt`](../FockJointHarmonics.lean/09-DiscreteSeries.polarisation_one_eq_of_lt.md#frag-9029e81c) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
-- [`IsLayering.isKHighest_and_isTermwiseHarmonic`](../LocalCorrespondence.lean/06-IsLayering.isKHighest_and_isTermwiseHarmonic.md#frag-a3793f5c) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`DiscreteSeries.polarisation_self_eq_smul_of_isCompactPrimitive`](../FockJointHarmonics.lean/12-DiscreteSeries.polarisation_self_eq_smul_of_isCompactPrimiti.md#frag-c4a85d7d) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
+- [`IsLayering.isKHighest_and_isTermwiseHarmonic`](../LocalCorrespondence.lean/06-IsLayering.isKHighest_and_isTermwiseHarmonic.md#frag-a3793f5c) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 <!-- /frag:links -->
 
 <a id="frag-90924b3a"></a>

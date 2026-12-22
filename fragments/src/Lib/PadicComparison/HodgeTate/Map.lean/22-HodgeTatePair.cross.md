@@ -55,9 +55,9 @@ content_hash: bb2f9a4bcd6a
 - [`abTensor_hom_ext`](../../../Cohomology/Hodge/CupProduct.lean/05-abTensor_hom_ext.md#frag-babb4b55) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
-- [`New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero`](../../../Cohomology/WoodsHole.lean/04-New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero.md#frag-2e40cb1c) · `src/Lib/Cohomology/WoodsHole.lean`
-- [`HodgeTatePair.contractionPow_cup`](27-HodgeTatePair.contractionPow_cup.md#frag-320b860c)
 - [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero`](../../../Cohomology/WoodsHole.lean/04-New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero.md#frag-2e40cb1c) · `src/Lib/Cohomology/WoodsHole.lean`
+- [`HodgeTatePair.contractionPow_cup`](27-HodgeTatePair.contractionPow_cup.md#frag-4ccf511c)
 - [`hodgeTateMap_cup`](28-hodgeTateMap_cup.md#frag-bf67d518)
 <!-- /frag:links -->
 
@@ -65,7 +65,7 @@ content_hash: bb2f9a4bcd6a
 ## 1 · `HodgeTatePair.cross` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f01ef577acd3 noted=f01ef577acd3 -->

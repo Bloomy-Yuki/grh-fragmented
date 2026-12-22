@@ -35,16 +35,16 @@ content_hash: 7e84304f5484
 <!-- frag:links -->
 **Source:** [`src/New/Congruences/Selmer/OneSystem.lean` L2–48](../../../../../../src/New/Congruences/Selmer/OneSystem.lean#L2-L48) · **File overview:** [OneSystem.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Algebra/SharpMinors.lean`](../../../../Lib/General/Algebra/SharpMinors.lean/README.md)
+- [`src/New/Congruences/Selmer/SelmerData.lean`](../SelmerData.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-7a9996d7"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=07710b914508 noted=07710b914508 -->
@@ -56,10 +56,7 @@ import New.Congruences.Selmer.SelmerData
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-6fb58d28"></a>

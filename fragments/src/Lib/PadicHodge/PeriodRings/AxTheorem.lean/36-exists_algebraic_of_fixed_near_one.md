@@ -41,9 +41,9 @@ content_hash: aeb18252c597
 - [`ax_mem_closure_fixedField`](35-ax_mem_closure_fixedField.md#frag-75cb241c)
 
 **Used by:**
-- [`forall_smul_eq_iff_mem_localFieldOf`](../../TateSen.lean/09-forall_smul_eq_iff_mem_localFieldOf.md#frag-29d08b57) · `src/Lib/PadicHodge/TateSen.lean`
 - [`hodgeTateMaps.mem_span_same_weight`](../../Crystalline/HodgeTateForms.lean/06-hodgeTateMaps.mem_span_same_weight.md#frag-a59a30bb) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
 - [`New.Period.le_of_hodgeTate_stable`](../../TateSen.lean/08-New.Period.le_of_hodgeTate_stable.md#frag-a63cac2b) · `src/Lib/PadicHodge/TateSen.lean`
+- [`forall_smul_eq_iff_mem_localFieldOf`](../../TateSen.lean/09-forall_smul_eq_iff_mem_localFieldOf.md#frag-29d08b57) · `src/Lib/PadicHodge/TateSen.lean`
 <!-- /frag:links -->
 
 <a id="frag-4f66d442"></a>

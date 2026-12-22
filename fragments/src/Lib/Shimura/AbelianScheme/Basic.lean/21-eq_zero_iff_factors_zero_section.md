@@ -40,15 +40,15 @@ content_hash: 9ba8e4c08a36
 
 **Used by:**
 - [`exists_finite_kernel_ring`](24-exists_finite_kernel_ring.md#frag-4183e1d0)
+- [`exists_isAdditive_comp_eq_of_isIsogeny`](../IsogenyFlatness.lean/04-exists_isAdditive_comp_eq_of_isIsogeny.md#frag-d6cbfa1f) · `src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean`
+- [`New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero`](../TangentCoordinates.lean/24-New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero.md#frag-72293031) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 - [`comp_nsmul_id_eq_zero_of_torsionPoint`](../../CongruenceRelation/HeckeNeighbours.lean/13-comp_nsmul_id_eq_zero_of_torsionPoint.md#frag-4455073a) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`IsTwistedReduction.comp_nsmul_id_eq_zero`](../../CongruenceRelation/HeckeNeighbours.lean/27-IsTwistedReduction.comp_nsmul_id_eq_zero.md#frag-5f65a7fd) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero`](../TangentCoordinates.lean/24-New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero.md#frag-72293031) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
-- [`vanishesAlong_of_map_pow_card_eq_zero`](../../CongruenceRelation/KernelReduction.lean/21-vanishesAlong_of_map_pow_card_eq_zero.md#frag-b267aa4b) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`vanishesAlong_iff`](../../CongruenceRelation/KernelReduction.lean/14-vanishesAlong_iff.md#frag-c13fc618) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`isInfinitesimal_of_comp_eq_zero`](../../Deformation/TangentBound.lean/16-isInfinitesimal_of_comp_eq_zero.md#frag-c6709ee0) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`exists_isAdditive_comp_eq_of_isIsogeny`](../IsogenyFlatness.lean/04-exists_isAdditive_comp_eq_of_isIsogeny.md#frag-d6cbfa1f) · `src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean`
-- [`AgreeModEps.ringChar_smul_and_smul_eq_zero`](../../Deformation/TangentBound.lean/05-AgreeModEps.ringChar_smul_and_smul_eq_zero.md#frag-eef69f2a) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`exists_isLieLine`](../../CongruenceRelation/KernelReduction.lean/10-exists_isLieLine.md#frag-f34159b7) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`vanishesAlong_iff`](../../CongruenceRelation/KernelReduction.lean/14-vanishesAlong_iff.md#frag-c13fc618) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`vanishesAlong_of_map_pow_card_eq_zero`](../../CongruenceRelation/KernelReduction.lean/21-vanishesAlong_of_map_pow_card_eq_zero.md#frag-b267aa4b) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`AgreeModEps.ringChar_smul_and_smul_eq_zero`](../../Deformation/TangentBound.lean/05-AgreeModEps.ringChar_smul_and_smul_eq_zero.md#frag-eef69f2a) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`isInfinitesimal_of_comp_eq_zero`](../../Deformation/TangentBound.lean/16-isInfinitesimal_of_comp_eq_zero.md#frag-c6709ee0) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-e1d5397e"></a>

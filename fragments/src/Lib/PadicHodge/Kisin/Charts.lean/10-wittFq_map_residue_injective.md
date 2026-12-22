@@ -49,7 +49,7 @@ content_hash: a784d6107269
 ## 1 · `wittFq_map_residue_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a65f4e168e8 noted=3a65f4e168e8 -->

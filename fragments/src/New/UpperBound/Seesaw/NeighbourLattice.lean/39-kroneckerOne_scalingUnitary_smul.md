@@ -52,7 +52,7 @@ content_hash: d67e5a115c91
 ## 1 · `kroneckerOne_scalingUnitary_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=14a1c4ee6d89 noted=14a1c4ee6d89 -->

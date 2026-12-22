@@ -51,8 +51,8 @@ content_hash: d647d4bb8ee0
 - [`gammaPrime_of_split`, `gammaPrime_of_inert`, `gammaPrime_self`, `gammaPrime_le_one_div`, `gammaPrime_nonneg`](09-gammaPrime_of_split-and-5-more.md#frag-57da7186)
 - [`norm_pow_succ_div_mul_piPrimeInt`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/06-norm_pow_succ_div_mul_piPrimeInt.md#frag-c6718151) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`varpiValuation_mul_add_one_of_inert`](../../../../New/Derivatives/Sharpness/Couplings.lean/22-varpiValuation_mul_add_one_of_inert.md#frag-cbd65351) · `src/New/Derivatives/Sharpness/Couplings.lean`
-- [`leastValLE_six_of_isCouplingFamily`](../../../../New/Derivatives/Sharpness/Couplings.lean/28-leastValLE_six_of_isCouplingFamily.md#frag-00d7c6a0) · `src/New/Derivatives/Sharpness/Couplings.lean`
 - [`rescale_mem_range_seriesToCp`](../FormalParameter.lean/10-rescale_mem_range_seriesToCp.md#frag-a5c60edc) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`leastValLE_six_of_isCouplingFamily`](../../../../New/Derivatives/Sharpness/Couplings.lean/28-leastValLE_six_of_isCouplingFamily.md#frag-00d7c6a0) · `src/New/Derivatives/Sharpness/Couplings.lean`
 <!-- /frag:links -->
 
 <a id="frag-da114e75"></a>

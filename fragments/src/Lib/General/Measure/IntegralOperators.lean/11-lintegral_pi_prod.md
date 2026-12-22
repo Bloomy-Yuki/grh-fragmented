@@ -38,10 +38,10 @@ content_hash: c9a48d7eb816
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_tsum_schurWeight_le`](../../../../New/Spanning/RemainingTerms/SchurOrbit.lean/21-exists_tsum_schurWeight_le.md#frag-21977a22) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`lintegral_classCutoff_mul_prod`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/09-lintegral_classCutoff_mul_prod.md#frag-30021285) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 - [`Place.lintegral_damped_fourier_le`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/63-Place.lintegral_damped_fourier_le.md#frag-77db83f0) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`IsFillingData.exists_massIntegral_pi_eq`](../../../../New/Spanning/Frames/FixedLines.lean/29-IsFillingData.exists_massIntegral_pi_eq.md#frag-a9a2fce8) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`exists_tsum_schurWeight_le`](../../../../New/Spanning/RemainingTerms/SchurOrbit.lean/21-exists_tsum_schurWeight_le.md#frag-21977a22) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`lintegral_classCutoff_mul_prod`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/09-lintegral_classCutoff_mul_prod.md#frag-30021285) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-7af62d43"></a>

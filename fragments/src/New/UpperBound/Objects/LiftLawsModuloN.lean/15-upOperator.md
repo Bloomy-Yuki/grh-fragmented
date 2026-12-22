@@ -41,28 +41,28 @@ content_hash: 5c1616467ce5
 - [`lastRowColGL`](13-lastRowColGL.md#frag-94b15bfe)
 
 **Used by:**
-- [`upOperator_mem_sourceForm`](../../Divisibility/SetupAtLevel.lean/13-upOperator_mem_sourceForm.md#frag-1b01304b) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`compUpTo_gluedLift_eq_smul`](55-compUpTo_gluedLift_eq_smul.md#frag-1d122a91)
-- [`gaugeLe_compositeLift_at_N`](../../Divisibility/ValuationAtLevel.lean/18-gaugeLe_compositeLift_at_N.md#frag-282f78b6) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`upOperator_compUpTo_direct`](53-upOperator_compUpTo_direct.md#frag-47eaf534)
-- [`commute_upOperator`, `scalar_commute_upOperator`](36-commute_upOperator-and-1-more.md#frag-49b17b74)
-- [`upOperator_mem_integralFormsAt`](../../Divisibility/ColengthAtLevel.lean/10-upOperator_mem_integralFormsAt.md#frag-4ec3d2e8) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`upOperator_direct`](49-upOperator_direct.md#frag-53cc3bf3)
-- [`upIntegralForms`](../../Divisibility/SetupAtLevel.lean/14-upIntegralForms.md#frag-58606ed6) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`mirror_eq_upOperator_direct`](47-mirror_eq_upOperator_direct.md#frag-61ea7b3a)
-- [`upOperator_mem_ramified`, `upOperator_pow_mem_ramified`](38-upOperator_mem_ramified-and-1-more.md#frag-7a72597d)
-- [`doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain`](../../Divisibility/ValuationAtLevel.lean/15-doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain.md#frag-7ddc9e6f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`mirror_eq_direct_upOperator`](48-mirror_eq_direct_upOperator.md#frag-87b77595)
-- [`glued_eq_direct_direct_upOperator`](51-glued_eq_direct_direct_upOperator.md#frag-895a3aec)
+- [`upOperator_mem_integralFormsAt`](../../Divisibility/ColengthAtLevel.lean/10-upOperator_mem_integralFormsAt.md#frag-ee886458) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
 - [`colengthDvd_comap_upOperator_pow`](../../Divisibility/ColengthAtLevel.lean/11-colengthDvd_comap_upOperator_pow.md#frag-ce7bec0f) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`mirabolic_fix_upOperator`](35-mirabolic_fix_upOperator.md#frag-d2119160)
+- [`upOperator_mem_sourceForm`](../../Divisibility/SetupAtLevel.lean/13-upOperator_mem_sourceForm.md#frag-1b01304b) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`upIntegralForms`](../../Divisibility/SetupAtLevel.lean/14-upIntegralForms.md#frag-58606ed6) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain`](../../Divisibility/ValuationAtLevel.lean/15-doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain.md#frag-7ddc9e6f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`gaugeLe_compositeLift_at_N`](../../Divisibility/ValuationAtLevel.lean/18-gaugeLe_compositeLift_at_N.md#frag-282f78b6) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`mirabolic_fix_upOperator`](35-mirabolic_fix_upOperator.md#frag-e7521022)
+- [`commute_upOperator`, `scalar_commute_upOperator`](36-commute_upOperator-and-1-more.md#frag-49b17b74)
+- [`upOperator_mem_ramified`, `upOperator_pow_mem_ramified`](38-upOperator_mem_ramified-and-1-more.md#frag-7a72597d)
+- [`mirror_eq_upOperator_direct`](47-mirror_eq_upOperator_direct.md#frag-61ea7b3a)
+- [`mirror_eq_direct_upOperator`](48-mirror_eq_direct_upOperator.md#frag-87b77595)
+- [`upOperator_direct`](49-upOperator_direct.md#frag-53cc3bf3)
+- [`glued_eq_direct_direct_upOperator`](51-glued_eq_direct_direct_upOperator.md#frag-895a3aec)
+- [`upOperator_compUpTo_direct`](53-upOperator_compUpTo_direct.md#frag-47eaf534)
+- [`compUpTo_gluedLift_eq_smul`](55-compUpTo_gluedLift_eq_smul.md#frag-1d122a91)
 <!-- /frag:links -->
 
 <a id="frag-1ac6c8aa"></a>
 ## 1 · `upOperator` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ab43238ef5a7 noted=ab43238ef5a7 -->

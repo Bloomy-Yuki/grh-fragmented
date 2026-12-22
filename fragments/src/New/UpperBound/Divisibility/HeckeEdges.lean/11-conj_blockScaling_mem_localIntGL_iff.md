@@ -50,9 +50,9 @@ content_hash: 313fb6fca4d2
 - [`mem_intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`eq_of_origin_eq_of_mem_parahoric`](25-eq_of_origin_eq_of_mem_parahoric.md#frag-2055b69b)
 - [`conj_mem_localIntGL_of_transposeGL_mem_parahoric`](12-conj_mem_localIntGL_of_transposeGL_mem_parahoric.md#frag-c19c1091)
 - [`edgeStep_inv_mul_mem_localIntGL_iff`](16-edgeStep_inv_mul_mem_localIntGL_iff.md#frag-ebb9c51e)
+- [`eq_of_origin_eq_of_mem_parahoric`](25-eq_of_origin_eq_of_mem_parahoric.md#frag-2055b69b)
 <!-- /frag:links -->
 
 <a id="frag-034a5861"></a>

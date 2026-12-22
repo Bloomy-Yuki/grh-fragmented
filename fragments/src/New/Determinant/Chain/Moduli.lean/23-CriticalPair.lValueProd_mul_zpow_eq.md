@@ -57,7 +57,7 @@ content_hash: 8aebd37ad36f
 ## 1 · `CriticalPair.lValueProd_mul_zpow_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d76eacd5a1e noted=8d76eacd5a1e -->

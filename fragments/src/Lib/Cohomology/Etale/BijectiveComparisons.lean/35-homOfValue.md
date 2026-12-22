@@ -41,19 +41,19 @@ content_hash: da3ce650af82
 - [`homReprEquiv`](../Basic.lean/53-freeAb.homEquiv-and-1-more.md#frag-7b1ffd5e) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`isBijective_of_repr`](38-isBijective_of_repr.md#frag-257d1474)
-- [`Comparison.IsBijective.transfer`](../../../PadicComparison/Descent/AlmostDescent.lean/28-Comparison.IsBijective.transfer.md#frag-3068dd5c) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`isBijective_reprBy_iff`](37-isBijective_reprBy_iff.md#frag-32a93106)
-- [`locConstClass`](../FilteredLimits.lean/06-locConstClass-and-1-more.md#frag-547fd957) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
-- [`IsLine.of_acyclic`](../../../PadicComparison/ToricTower.lean/12-IsLine.of_acyclic.md#frag-77b9e596) · `src/Lib/PadicComparison/ToricTower.lean`
 - [`homOfValue_app`](36-IsBijective.trans_iff-and-3-more.md#frag-e360cf25)
+- [`isBijective_reprBy_iff`](37-isBijective_reprBy_iff.md#frag-32a93106)
+- [`isBijective_of_repr`](38-isBijective_of_repr.md#frag-257d1474)
+- [`locConstClass`](../FilteredLimits.lean/06-locConstClass-and-1-more.md#frag-547fd957) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`Comparison.IsBijective.transfer`](../../../PadicComparison/Descent/AlmostDescent.lean/28-Comparison.IsBijective.transfer.md#frag-3068dd5c) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`IsLine.of_acyclic`](../../../PadicComparison/ToricTower.lean/12-IsLine.of_acyclic.md#frag-77b9e596) · `src/Lib/PadicComparison/ToricTower.lean`
 <!-- /frag:links -->
 
 <a id="frag-1a727daf"></a>
 ## 1 · `homOfValue` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1b2472709d09 noted=1b2472709d09 -->

@@ -57,7 +57,7 @@ content_hash: aa1e669fcee9
 ## 1 · `exists_inertia_smul_z_eq_teichmuller` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f98b43c573e7 noted=f98b43c573e7 -->

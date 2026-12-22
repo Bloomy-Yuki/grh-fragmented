@@ -44,10 +44,10 @@ content_hash: 194516af8420
 - [`matrix_ext_𝔸`](../Defs.lean/04-matrix_ext_A.md#frag-cc815ae8) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/15-New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal.md#frag-5e4e3258) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`hyperbolicSpace`](../../../Weil/MixedModel/IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`U.hasse_principle_coboundary`](../../Landherr.lean/17-U.hasse_principle_coboundary.md#frag-630b41d3) · `src/Lib/Adelic/Landherr.lean`
 - [`exists_ratEmbed_eq_diagTorus`](../../TraceFormula/TraceComparison.lean/08-exists_ratEmbed_eq_diagTorus.md#frag-987b8908) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`hyperbolicSpace`](../../../Weil/MixedModel/IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/15-New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal.md#frag-5e4e3258) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`exists_space_isStd_of_le_and_gram_eq_of_lt`](../../../../New/UpperBound/Objects/Rows.lean/13-exists_space_isStd_of_le_and_gram_eq_of_lt.md#frag-98c09117) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 194516af8420
 ## 1 · `gram_mkAdelicGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=20e8a6792bde noted=20e8a6792bde -->

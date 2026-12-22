@@ -50,7 +50,7 @@ content_hash: e241478b21fd
 ## 1 · `integral_comp_conjTranspose_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f0fddd48b327 noted=f0fddd48b327 -->

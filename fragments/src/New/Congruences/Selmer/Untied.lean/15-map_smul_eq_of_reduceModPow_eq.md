@@ -51,7 +51,7 @@ content_hash: 1c7c3bd0a8ab
 ## 1 · `map_smul_eq_of_reduceModPow_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ac5314ea0d1c noted=ac5314ea0d1c -->

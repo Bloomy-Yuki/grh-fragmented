@@ -38,15 +38,15 @@ content_hash: 26c5a34d4c57
 **Depends on:**
 - [`ThePrime`](../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/PadicHodge/Crystalline/FixedRatios.lean`](../Crystalline/FixedRatios.lean/README.md)
+- [`src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`](../Crystalline/HodgeTateJumps.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-2407c364"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c0345dcc3ba7 noted=c0345dcc3ba7 -->
@@ -58,10 +58,7 @@ import Lib.PadicHodge.Crystalline.HodgeTateJumps
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-fc06fdc3"></a>

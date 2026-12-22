@@ -62,7 +62,7 @@
 | 50 | [`finsum_markedTerm_eq_finsum_definiteTerm`](50-finsum_markedTerm_eq_finsum_definiteTerm.md) | lemma | 876–912 | — | — | ⬜ | *not described yet* |
 | 51 | [`finsum_countTerm_marked_eq_definite`](51-finsum_countTerm_marked_eq_definite.md) | lemma | 915–934 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Combinatorics.lean](../../../General/Combinatorics.lean/README.md) · [IdempotentRadical.lean](../../../General/LinearAlgebra/IdempotentRadical.lean/README.md) · [Model.lean](../../HeckeTower/Model.lean/README.md) · [MarkedPairs.lean](../../Transfer/MarkedPairs.lean/README.md)
+**Uses files:** [`src/Lib/General/Combinatorics.lean`](../../../General/Combinatorics.lean/README.md) · [`src/Lib/General/LinearAlgebra/IdempotentRadical.lean`](../../../General/LinearAlgebra/IdempotentRadical.lean/README.md) · [`src/Lib/Shimura/HeckeTower/Model.lean`](../../HeckeTower/Model.lean/README.md) · [`src/Lib/Shimura/Transfer/MarkedPairs.lean`](../../Transfer/MarkedPairs.lean/README.md)
 
-**Used by files:** [WeightOccurs.lean](../../Transfer/WeightOccurs.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/Transfer/WeightOccurs.lean`](../../Transfer/WeightOccurs.lean/README.md)
 <!-- /frag:index -->

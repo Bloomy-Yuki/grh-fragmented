@@ -47,19 +47,19 @@ content_hash: 850a43d1a287
 
 **Used by:**
 - [`maxCompactAt_le_levelOf`](../../AutomorphicForms/PAdicGauge.lean/17-maxCompactAt_le_levelOf.md#frag-20b7272f) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`mem_sphericalAlgebra_of_mem_universalLevelAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/13-mem_sphericalAlgebra-and-1-more.md#frag-4fa490dc) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
-- [`formsOfLevel_le_levelSpace`](../../../GaloisRep/TaylorWiles.lean/16-formsOfLevel_le_levelSpace.md#frag-52caf256) · `src/Lib/GaloisRep/TaylorWiles.lean`
-- [`exists_heckeAlgebra_inner_eq_inner_translate`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/03-exists_heckeAlgebra_inner_eq_inner_translate.md#frag-702ca601) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
-- [`le_of_isotypic_mem`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/16-le_of_isotypic_mem.md#frag-773302e1) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
-- [`exists_higman_operator`](../../../GaloisRep/TaylorWiles.lean/35-exists_higman_operator.md#frag-7d6a86e9) · `src/Lib/GaloisRep/TaylorWiles.lean`
-- [`integral_conj_pairTheta_mul_algFormCoeff_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/05-integral_conj_pairTheta_mul_algFormCoeff_eq_zero.md#frag-9c3b3df5) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`toSmoothForm_mem_levelSpace_repOff`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/16-toSmoothForm_mem_levelSpace_repOff.md#frag-ca082154) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`New.GaloisRep.exists_eigenform_rank_one`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/03-New.GaloisRep.exists_eigenform_rank_one.md#frag-f687e888) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
+- [`formsOfLevel_le_levelSpace`](../../../GaloisRep/TaylorWiles.lean/16-formsOfLevel_le_levelSpace.md#frag-52caf256) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`exists_higman_operator`](../../../GaloisRep/TaylorWiles.lean/35-exists_higman_operator.md#frag-7d6a86e9) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`le_of_isotypic_mem`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/16-le_of_isotypic_mem.md#frag-773302e1) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
+- [`toSmoothForm_mem_levelSpace_repOff`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/16-toSmoothForm_mem_levelSpace_repOff.md#frag-ca082154) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`integral_conj_pairTheta_mul_algFormCoeff_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/05-integral_conj_pairTheta_mul_algFormCoeff_eq_zero.md#frag-9c3b3df5) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`exists_heckeAlgebra_inner_eq_inner_translate`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/03-exists_heckeAlgebra_inner_eq_inner_translate.md#frag-702ca601) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`mem_sphericalAlgebra_of_mem_universalLevelAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/13-mem_sphericalAlgebra-and-1-more.md#frag-4fa490dc) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
+- [`isOpen_levelOf`](22-isOpen_levelOf.md#frag-d590d291)
 - [`normSqAt_glue_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/43-normSqAt_glue_le.md#frag-0acd3f44) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`normSqAt_goodProjTranslate_le`](../../../../New/UpperBound/Size/ArchimedeanSize.lean/19-normSqAt_goodProjTranslate_le.md#frag-2e1a30c1) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 - [`New.Data.CriticalPair.normSqAt_trivialLift_le`](../../../../New/OneLift/HeckeValues/AlgebraicPartSize.lean/03-New.Data.CriticalPair.normSqAt_trivialLift_le.md#frag-39e1071f) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`principalLevel_le_chosenLevel`](../../../../New/UpperBound/Objects/LiftChains.lean/28-range_chosenPlace-and-1-more.md#frag-cbd4cce3) · `src/New/UpperBound/Objects/LiftChains.lean`
-- [`isOpen_levelOf`](22-isOpen_levelOf.md#frag-d590d291)
+- [`normSqAt_goodProjTranslate_le`](../../../../New/UpperBound/Size/ArchimedeanSize.lean/19-normSqAt_goodProjTranslate_le.md#frag-2e1a30c1) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-b1dfc331"></a>

@@ -30,7 +30,7 @@
 | 18 | [`norm_coeff_pow_taylorVia_translatedX_lt_one`](18-norm_coeff_pow_taylorVia_translatedX_lt_one.md) | lemma | 408–444 | — | — | ⬜ | *not described yet* |
 | 19 | [`norm_coeff_taylorVia_translatedX_eq_one`](19-norm_coeff_taylorVia_translatedX_eq_one.md) | lemma | 447–466 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FormalParameter.lean](../../../../Lib/CM/FormalGroup/FormalParameter.lean/README.md)
+**Uses files:** [`src/Lib/CM/FormalGroup/FormalParameter.lean`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/README.md)
 
-**Used by files:** [Exponent.lean](../Exponent.lean/README.md)
+**Used by files:** [`src/New/Derivatives/FormalGroup/Exponent.lean`](../Exponent.lean/README.md)
 <!-- /frag:index -->

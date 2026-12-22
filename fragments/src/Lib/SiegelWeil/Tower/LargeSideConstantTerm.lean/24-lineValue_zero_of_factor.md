@@ -55,7 +55,7 @@ content_hash: 45d40f47ba25
 ## 1 · `lineValue_zero_of_factor` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=21613017db09 noted=21613017db09 -->

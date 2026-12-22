@@ -47,16 +47,16 @@ content_hash: e3f8336c650c
 
 **Used by:**
 - [`thickeningProj_mapThickening`](19-thickeningProj_mapThickening.md#frag-67ba5cb5)
-- [`mapThickening_uniqueLift`](20-mapThickening_uniqueLift.md#frag-b8f22071)
-- [`map_mulMu`](31-map_mulMu.md#frag-d989e4ea)
+- [`mapThickening_uniqueLift`](20-mapThickening_uniqueLift.md#frag-d6caf0e9)
 - [`thickeningOver`](26-thickeningOver.md#frag-efd750b9)
+- [`map_mulMu`](31-map_mulMu.md#frag-d989e4ea)
 <!-- /frag:links -->
 
 <a id="frag-62dfeac0"></a>
 ## 1 · `mapThickening` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=896980165be0 noted=896980165be0 -->

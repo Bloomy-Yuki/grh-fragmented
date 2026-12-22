@@ -46,8 +46,8 @@ content_hash: 0c5006a7b95b
 - [`isHCParam_lastPathColumns`](../LastPath.lean/13-isLiftWeight_lastPathColumns-and-2-more.md#frag-e3b15734) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 
 **Used by:**
-- [`weylNormSq_le_of_dualPairing`](18-weylNormSq_le_of_dualPairing.md#frag-4a262c74)
 - [`mem_embValRing_of_dualPairing_eq_dualHook_mul`](17-mem_embValRing_of_dualPairing_eq_dualHook_mul.md#frag-ace43f56)
+- [`weylNormSq_le_of_dualPairing`](18-weylNormSq_le_of_dualPairing.md#frag-4a262c74)
 - [`integral_lastPathConjDelta_mul`](22-integral_lastPathConjDelta_mul.md#frag-c2b8d46b)
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 0c5006a7b95b
 ## 1 · `isDualPairing_dualPairing` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6d7300ebb2e0 noted=6d7300ebb2e0 -->

@@ -40,8 +40,8 @@ content_hash: f1d11ac22937
 - [`IsCutoff.measurePreserving`](09-IsCutoff.measurePreserving.md#frag-79c06237)
 
 **Used by:**
-- [`IsCutoff.integrable_orbitMeasure_iff`](../MovingTheQuotient.lean/02-IsCutoff.integrable_orbitMeasure_iff.md#frag-ab6a7152) · `src/Lib/Adelic/QuotientMeasure/MovingTheQuotient.lean`
 - [`IsCutoff.integral_orbitMeasure`](12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-ee51d200)
+- [`IsCutoff.integrable_orbitMeasure_iff`](../MovingTheQuotient.lean/02-IsCutoff.integrable_orbitMeasure_iff.md#frag-ab6a7152) · `src/Lib/Adelic/QuotientMeasure/MovingTheQuotient.lean`
 <!-- /frag:links -->
 
 <a id="frag-4ba9d081"></a>

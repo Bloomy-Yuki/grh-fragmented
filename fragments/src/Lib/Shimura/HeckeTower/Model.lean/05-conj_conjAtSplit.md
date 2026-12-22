@@ -49,9 +49,9 @@ content_hash: 94657d886c18
 - [`evalAt_conjAtSplit_of_ne`](04-conjAtSplit_unitary-and-4-more.md#frag-86f2a9c6)
 
 **Used by:**
-- [`invAutInFrame_mul_conjAtSplit`](../../TraceFormula/MarkedDefiniteSums.lean/37-invAutInFrame_mul_conjAtSplit.md#frag-08a5d3a0) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 - [`commute_conjAtSplit`](06-commute_conjAtSplit.md#frag-2cd122ec)
 - [`tripleBlock_mul_of_mem`](../../TraceFormula/MarkedDefiniteSums.lean/27-tripleBlock_mul_of_mem.md#frag-a7d90acc) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`invAutInFrame_mul_conjAtSplit`](../../TraceFormula/MarkedDefiniteSums.lean/37-invAutInFrame_mul_conjAtSplit.md#frag-08a5d3a0) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-92f13251"></a>

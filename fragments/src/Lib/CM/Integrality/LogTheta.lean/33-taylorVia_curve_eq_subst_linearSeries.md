@@ -50,7 +50,7 @@ content_hash: e70b29c2d6b0
 ## 1 · `taylorVia_curve_eq_subst_linearSeries` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c60ed40c1a38 noted=c60ed40c1a38 -->

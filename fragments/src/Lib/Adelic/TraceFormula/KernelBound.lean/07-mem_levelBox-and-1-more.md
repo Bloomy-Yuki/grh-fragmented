@@ -41,8 +41,8 @@ content_hash: 5556ffbdd3e3
 - [`levelBox`](06-levelBox.md#frag-742fc19b)
 
 **Used by:**
-- [`majorant_le_mul_majorant_mul`](14-majorant_le_mul_majorant_mul.md#frag-37801d3c)
 - [`exists_levelBox_disjoint`](12-exists_levelBox_disjoint.md#frag-5097f517)
+- [`majorant_le_mul_majorant_mul`](14-majorant_le_mul_majorant_mul.md#frag-37801d3c)
 - [`exists_tsum_majorant_le`](16-exists_tsum_majorant_le.md#frag-f299a0f1)
 <!-- /frag:links -->
 

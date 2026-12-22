@@ -50,7 +50,7 @@ content_hash: 5be9bea8d253
 ## 1 · `prod_max_inv_norm_mul_sqrt_genIndex_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=343ee49e51d6 noted=343ee49e51d6 -->

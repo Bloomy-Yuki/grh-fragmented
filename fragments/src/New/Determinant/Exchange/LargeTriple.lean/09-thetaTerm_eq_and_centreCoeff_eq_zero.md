@@ -81,7 +81,7 @@ content_hash: 6c6f2d80fac1
 ## 1 · `thetaTerm_eq_and_centreCoeff_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9a7e1491810e noted=9a7e1491810e -->

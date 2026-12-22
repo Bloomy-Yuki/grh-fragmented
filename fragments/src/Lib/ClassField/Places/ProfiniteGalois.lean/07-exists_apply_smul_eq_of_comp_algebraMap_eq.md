@@ -40,11 +40,11 @@ content_hash: 46c743e80b8a
 - [`toAlgAut_surjective`](05-toAlgAut_surjective.md#frag-a64121e7)
 
 **Used by:**
+- [`exists_isComplexConj`](../../Global/AlbertBrauerHasseNoether.lean/04-exists_isComplexConj.md#frag-c058cea4) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`isUnramifiedAtInfinitePlaces_of_mem_ker`](../../Global/AlbertBrauerHasseNoether.lean/24-isUnramifiedAtInfinitePlaces_of_mem_ker.md#frag-897c873f) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`instance : IsCMField (stepField χ)`](../../Grunwald.lean/10-instance-IsCMField-stepField.md#frag-c3d47276) · `src/Lib/ClassField/Grunwald.lean`
 - [`exists_galois_restrict`](08-exists_galois_restrict.md#frag-2681def8)
 - [`range_eq_fixingSubgroup_of_smul_eq_smul`](10-range_eq_fixingSubgroup_of_smul_eq_smul.md#frag-2db26b6a)
-- [`isUnramifiedAtInfinitePlaces_of_mem_ker`](../../Global/AlbertBrauerHasseNoether.lean/24-isUnramifiedAtInfinitePlaces_of_mem_ker.md#frag-897c873f) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`exists_isComplexConj`](../../Global/AlbertBrauerHasseNoether.lean/04-exists_isComplexConj.md#frag-c058cea4) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`instance : IsCMField (stepField χ)`](../../Grunwald.lean/10-instance-IsCMField-stepField.md#frag-c3d47276) · `src/Lib/ClassField/Grunwald.lean`
 - [`exists_isJacobiFamily`](../../../Cyclotomic/Stickelberger.lean/15-exists_isJacobiFamily.md#frag-dd4ee4f3) · `src/Lib/Cyclotomic/Stickelberger.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 46c743e80b8a
 ## 1 · `exists_apply_smul_eq_of_comp_algebraMap_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fdc5f9817f35 noted=fdc5f9817f35 -->

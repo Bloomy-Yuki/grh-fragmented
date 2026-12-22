@@ -43,15 +43,15 @@ content_hash: 687ef35964d1
 
 **Used by:**
 - [`IsChainDatum.isInvariant_plainTensor`](../../Divisibility/ChainDatumExpansion.lean/23-IsChainDatum.isInvariant_plainTensor.md#frag-0bc9ea70) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
-- [`gaugeLe_compositeLift_at_N`](../../Divisibility/ValuationAtLevel.lean/18-gaugeLe_compositeLift_at_N.md#frag-282f78b6) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`IsChainDatum.isWeakChainDatum`](../../Divisibility/ChainDatumExpansion.lean/24-IsChainDatum.isWeakChainDatum.md#frag-360126dd) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`gaugeLe_compositeLift_at_N`](../../Divisibility/ValuationAtLevel.lean/18-gaugeLe_compositeLift_at_N.md#frag-282f78b6) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-75c34637"></a>
 ## 1 · `IsChainDatum.mem_admissibleTranslations` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7033c3c81205 noted=7033c3c81205 -->

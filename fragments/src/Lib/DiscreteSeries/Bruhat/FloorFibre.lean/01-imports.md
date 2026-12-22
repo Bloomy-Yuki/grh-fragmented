@@ -37,15 +37,15 @@ content_hash: 7d19e34a7885
 
 **Depends on:**
 - [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`](../ComplexPlace.lean/README.md)
+- [`src/Lib/General/Measure/FibreMeasure.lean`](../../../General/Measure/FibreMeasure.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-bb2e0e6f"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5bd12d1eb265 noted=5bd12d1eb265 -->
@@ -57,10 +57,7 @@ import Lib.General.Measure.FibreMeasure
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-d593669b"></a>

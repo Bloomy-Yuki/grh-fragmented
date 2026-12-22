@@ -49,7 +49,7 @@ content_hash: ceb2dbaf09c3
 ## 1 · `HasDegreeGe.mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5207649882b5 noted=5207649882b5 -->

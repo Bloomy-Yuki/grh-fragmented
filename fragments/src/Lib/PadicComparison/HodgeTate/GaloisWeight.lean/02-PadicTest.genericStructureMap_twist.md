@@ -46,8 +46,8 @@ content_hash: 8f86031dc87e
 
 **Used by:**
 - [`PadicTest.uniqueLift_comp_eq_uniqueLift_twist`](03-PadicTest.uniqueLift_comp_eq_uniqueLift_twist.md#frag-14b41a66)
-- [`exists_period_map`](../PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 - [`hodgeTateMap_galois_twist`](07-hodgeTateMap_galois_twist.md#frag-6b082012)
+- [`exists_period_map`](../PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 - [`New.Variety.exists_hasHodgeTateWeight`](../PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-f01d5b29) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 <!-- /frag:links -->
 

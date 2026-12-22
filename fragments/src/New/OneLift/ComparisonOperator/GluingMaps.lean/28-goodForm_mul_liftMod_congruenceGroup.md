@@ -55,7 +55,7 @@ content_hash: ae90c758bf63
 ## 1 · `goodForm_mul_liftMod_congruenceGroup` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=730726e7a3f0 noted=730726e7a3f0 -->

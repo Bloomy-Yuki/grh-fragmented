@@ -54,7 +54,7 @@ content_hash: f0425b86b4bd
 ## 1 · `measurePreserving_unfold_besselGraphMeasure` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9becbb90f2ba noted=9becbb90f2ba -->

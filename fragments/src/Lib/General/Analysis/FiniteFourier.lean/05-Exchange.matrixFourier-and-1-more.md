@@ -38,23 +38,23 @@ content_hash: 870ceb852e47
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`SquareLaw.exists_sum_matrixFourier_eq_sum_nextDatum`](../../../../New/Determinant/Chain/SquareLaw.lean/22-SquareLaw.exists_sum_matrixFourier_eq_sum_nextDatum.md#frag-0096fde1) · `src/New/Determinant/Chain/SquareLaw.lean`
-- [`Exchange.matrixFourier_eq_inv_det_mul`](10-Exchange.matrixFourier_eq_inv_det_mul.md#frag-31775342)
-- [`Modulus.exists_modKernel_flip`](../../../Weil/DualPair/Flip.lean/18-Modulus.exists_modKernel_flip.md#frag-466a4644) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`sum_mul_addChar_lift_eq_zero`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/07-sum_mul_addChar_lift_eq_zero.md#frag-48300d04) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`exists_sum_matrixFourier_nextDatum_eq`](../../../../New/Determinant/Chain/SquareLaw.lean/21-exists_sum_matrixFourier_nextDatum_eq.md#frag-5965cc58) · `src/New/Determinant/Chain/SquareLaw.lean`
-- [`Exchange.matrixFourier_eq_and_star_mul_eq`](12-Exchange.matrixFourier_eq_and_star_mul_eq.md#frag-5db41dc2)
-- [`Exchange.exists_matrixFourier_eq_mul_inv_det`](13-Exchange.exists_matrixFourier_eq_mul_inv_det.md#frag-6d7b51cc)
-- [`exists_sum_smul_addChar_trace_eq`](09-exists_sum_smul_addChar_trace_eq.md#frag-6dadae86)
-- [`Exchange.star_matrixFourier_det_mul`](11-Exchange.star_matrixFourier_det_mul.md#frag-819f1e0e)
-- [`fourierDatum`](../../../../New/Determinant/Chain/TriangleLifts.lean/31-fourierDatum.md#frag-81c002cb) · `src/New/Determinant/Chain/TriangleLifts.lean`
-- [`matrixFourier_nextDatum_fromBlocks`](../../../../New/Determinant/Chain/SquareLaw.lean/20-matrixFourier_nextDatum_fromBlocks.md#frag-ba5b3c3a) · `src/New/Determinant/Chain/SquareLaw.lean`
 - [`Exchange.matrixFourier_matrixFourier`](08-Exchange.matrixFourier_matrixFourier.md#frag-d297bd37)
+- [`exists_sum_smul_addChar_trace_eq`](09-exists_sum_smul_addChar_trace_eq.md#frag-6dadae86)
+- [`Exchange.matrixFourier_eq_inv_det_mul`](10-Exchange.matrixFourier_eq_inv_det_mul.md#frag-fbf2b9b9)
+- [`Exchange.star_matrixFourier_det_mul`](11-Exchange.star_matrixFourier_det_mul.md#frag-b3fcec46)
+- [`Exchange.matrixFourier_eq_and_star_mul_eq`](12-Exchange.matrixFourier_eq_and_star_mul_eq.md#frag-5db41dc2)
+- [`Exchange.exists_matrixFourier_eq_mul_inv_det`](13-Exchange.exists_matrixFourier_eq_mul_inv_det.md#frag-ac409a63)
+- [`Modulus.exists_modKernel_flip`](../../../Weil/DualPair/Flip.lean/18-Modulus.exists_modKernel_flip.md#frag-466a4644) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`exists_modKernel_flip_line`](../../../Weil/DualPair/Flip.lean/20-exists_modKernel_flip_line.md#frag-df173317) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`exists_columnLineKernel_eq`](../../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/22-exists_columnLineKernel_eq.md#frag-e28dece1) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`exists_local_gauss_sum`](../../../Weil/TameGaussSum.lean/08-exists_local_gauss_sum.md#frag-ecb27f13) · `src/Lib/Weil/TameGaussSum.lean`
-- [`isPrimitiveMulChar_of_isTameFor`](../../../../New/Determinant/Chain/Moduli.lean/21-isPrimitiveMulChar_of_isTameFor.md#frag-06e16865) · `src/New/Determinant/Chain/Moduli.lean`
+- [`exists_columnLineKernel_eq`](../../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/22-exists_columnLineKernel_eq.md#frag-e28dece1) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`matrixFourier_nextDatum_fromBlocks`](../../../../New/Determinant/Chain/SquareLaw.lean/20-matrixFourier_nextDatum_fromBlocks.md#frag-ba5b3c3a) · `src/New/Determinant/Chain/SquareLaw.lean`
+- [`exists_sum_matrixFourier_nextDatum_eq`](../../../../New/Determinant/Chain/SquareLaw.lean/21-exists_sum_matrixFourier_nextDatum_eq.md#frag-92ddd10e) · `src/New/Determinant/Chain/SquareLaw.lean`
+- [`SquareLaw.exists_sum_matrixFourier_eq_sum_nextDatum`](../../../../New/Determinant/Chain/SquareLaw.lean/22-SquareLaw.exists_sum_matrixFourier_eq_sum_nextDatum.md#frag-28067d70) · `src/New/Determinant/Chain/SquareLaw.lean`
+- [`fourierDatum`](../../../../New/Determinant/Chain/TriangleLifts.lean/31-fourierDatum.md#frag-81c002cb) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`sum_mul_addChar_lift_eq_zero`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/07-sum_mul_addChar_lift_eq_zero.md#frag-48300d04) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`TameLocalChar`](../../../Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`isPrimitiveMulChar_of_isTameFor`](../../../../New/Determinant/Chain/Moduli.lean/21-isPrimitiveMulChar_of_isTameFor.md#frag-06e16865) · `src/New/Determinant/Chain/Moduli.lean`
 <!-- /frag:links -->
 
 <a id="frag-7da88a3f"></a>

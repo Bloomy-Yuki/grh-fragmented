@@ -45,8 +45,8 @@ content_hash: ecbf1703525e
 
 **Used by:**
 - [`Shape.besselGraphMeasure_isMulRightInvariant`](08-Shape.besselGraphMeasure_isMulRightInvariant.md#frag-bfc8c5ba)
-- [`Shape.mem_besselGraph_iff_mul_inv_mem`](04-Shape.mem_besselGraph-and-1-more.md#frag-08e3e33f)
 - [`Shape.besselGraph`](03-Shape.besselGraph.md#frag-60b751c4)
+- [`Shape.mem_besselGraph_iff_mul_inv_mem`](04-Shape.mem_besselGraph-and-1-more.md#frag-08e3e33f)
 - [`Shape.besselGraphMeasure_isMulLeftInvariant`](09-Shape.besselGraphMeasure_isMulLeftInvariant.md#frag-79d9b352)
 <!-- /frag:links -->
 

@@ -42,19 +42,19 @@ content_hash: ea4d358a10dc
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`exists_gauge_idealShell_subset`](06-exists_gauge_idealShell_subset.md#frag-2bfb17f2)
-- [`_root_.New.Floors.PlaceData.dyadicShell`](07-_root_.New.Floors.PlaceData.dyadicShell.md#frag-742d5f3a)
-- [`lintegral_shells_le`](10-lintegral_shells_le.md#frag-7fb7aa2d)
 - [`exists_generator_of_mem_idealShell`](04-exists_generator_of_mem_idealShell.md#frag-b321b5d1)
-- [`isShell_dyadicShell`](09-isShell_dyadicShell.md#frag-ce4d5c03)
 - [`hasDeepVector_of_mem_idealShell`](05-hasDeepVector_of_mem_idealShell.md#frag-fbe49bcd)
+- [`exists_gauge_idealShell_subset`](06-exists_gauge_idealShell_subset.md#frag-fa470760)
+- [`_root_.New.Floors.PlaceData.dyadicShell`](07-_root_.New.Floors.PlaceData.dyadicShell.md#frag-742d5f3a)
+- [`isShell_dyadicShell`](09-isShell_dyadicShell.md#frag-ce4d5c03)
+- [`lintegral_shells_le`](10-lintegral_shells_le.md#frag-7fb7aa2d)
 <!-- /frag:links -->
 
 <a id="frag-e0bfd8f0"></a>
 ## 1 · `_root_.New.Floors.PlaceData.idealShell` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=646593d935b6 noted=646593d935b6 -->

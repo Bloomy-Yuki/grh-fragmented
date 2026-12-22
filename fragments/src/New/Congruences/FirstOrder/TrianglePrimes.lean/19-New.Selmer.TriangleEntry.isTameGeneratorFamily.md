@@ -50,7 +50,7 @@ content_hash: b5e2011cc5f2
 ## 1 · `New.Selmer.TriangleEntry.isTameGeneratorFamily` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dfa4630f90c1 noted=dfa4630f90c1 -->

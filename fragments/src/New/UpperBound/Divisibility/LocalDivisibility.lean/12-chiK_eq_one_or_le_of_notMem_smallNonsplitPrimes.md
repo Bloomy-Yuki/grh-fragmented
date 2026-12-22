@@ -52,7 +52,7 @@ content_hash: 8d3891d7777a
 ## 1 · `chiK_eq_one_or_le_of_notMem_smallNonsplitPrimes` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=35692907374c noted=35692907374c -->

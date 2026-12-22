@@ -47,8 +47,8 @@ content_hash: ddfb438a582c
 - [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 
 **Used by:**
-- [`IsTiedPrimes.universalChar_tame_gen`](07-IsTiedPrimes.universalChar_tame_gen.md#frag-0bcc469d)
 - [`IsTiedPrimes.universalChar_frob`](06-IsTiedPrimes.universalChar_frob.md#frag-d7d8bfce)
+- [`IsTiedPrimes.universalChar_tame_gen`](07-IsTiedPrimes.universalChar_tame_gen.md#frag-0bcc469d)
 <!-- /frag:links -->
 
 <a id="frag-431cb70e"></a>

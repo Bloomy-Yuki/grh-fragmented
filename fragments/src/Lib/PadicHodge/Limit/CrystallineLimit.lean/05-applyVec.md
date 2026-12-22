@@ -39,13 +39,13 @@ content_hash: cbc779113c39
 - [`PadicRep`](04-PadicRep.md#frag-7e2ffede)
 
 **Used by:**
-- [`periodTensorMap_sum_lTensor_eq`](../TraceLimit.lean/23-periodTensorMap_sum_lTensor_eq.md#frag-0570ba1e) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`exists_finite_groupRing_quotient`](09-exists_finite_groupRing_quotient.md#frag-24049729)
-- [`finite_setOf_jump_ne_zero`](../TraceLimit.lean/12-finite_setOf_jump_ne_zero.md#frag-34640d0f) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`exists_periodTensorMap_eq_and_lift_eq`](../TraceLimit.lean/24-exists_periodTensorMap_eq_and_lift_eq.md#frag-3c4fdf39) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`New.GaloisRep.exists_periodTensorMap_eq_linearFrob`](../TraceLimit.lean/09-New.GaloisRep.exists_periodTensorMap_eq_linearFrob.md#frag-a58d759b) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`isCrystalline_of_trace_limit`](18-isCrystalline_of_trace_limit.md#frag-cc40d147)
 - [`New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame`](../TraceLimit.lean/04-New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame.md#frag-d7fc7db0) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`New.GaloisRep.exists_periodTensorMap_eq_linearFrob`](../TraceLimit.lean/09-New.GaloisRep.exists_periodTensorMap_eq_linearFrob.md#frag-a58d759b) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`finite_setOf_jump_ne_zero`](../TraceLimit.lean/12-finite_setOf_jump_ne_zero.md#frag-34640d0f) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`periodTensorMap_sum_lTensor_eq`](../TraceLimit.lean/23-periodTensorMap_sum_lTensor_eq.md#frag-adcde6d2) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`exists_periodTensorMap_eq_and_lift_eq`](../TraceLimit.lean/24-exists_periodTensorMap_eq_and_lift_eq.md#frag-3c4fdf39) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-18951a99"></a>

@@ -50,20 +50,20 @@ content_hash: 2e2ae2d27bd2
 - [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 
 **Used by:**
+- [`deepConstants`](../FewLowJumps.lean/02-deepConstants-and-2-more.md#frag-30cd6f44) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`mem_locKisinPart_kerWithOrders_iff`, `mem_deepElements_iff_mem_range_and_invariantsMod`](../FewLowJumps.lean/03-mem_locKisinPart_kerWithOrders_iff-and-2-more.md#frag-845477c2) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`exists_sub_mem_deepElements_of_smul_sub_mem`](../FewLowJumps.lean/05-exists_sub_mem_deepElements_of_smul_sub_mem.md#frag-63df756c) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`exists_sum_smul_sub_mem_deepElements`](../FewLowJumps.lean/07-exists_sum_smul_sub_mem_deepElements.md#frag-4a82741c) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`relLength_deepConstants_raiseOrder_le`](../FewLowJumps.lean/08-relLength_deepConstants_raiseOrder_le.md#frag-abd62554) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`relLength_deepConstants_add_one_le`](../FewLowJumps.lean/15-relLength_deepConstants_add_one_le.md#frag-a79a644b) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`exists_sum_smul_mem_locKisinPart_sup`](../HodgeExpansion.lean/30-exists_sum_smul_mem_locKisinPart_sup.md#frag-135e7a6d) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`IsOperatorOfCost`, `deepElements`, `pointsOver`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-09699f7f) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`IsOperatorOfCost.apply_mem_of_kerWithOrders_le`, `locKisinPart_kerWithOrders_le_deepElements`](../SidePoints.lean/21-IsOperatorOfCost.apply_mem_of_kerWithOrders_le-and-2-more.md#frag-0eb1b8f1) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`exists_sum_smul_mem_locKisinPart_sup`](../HodgeExpansion.lean/30-exists_sum_smul_mem_locKisinPart_sup.md#frag-135e7a6d) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`exists_sub_mem_deepElements_of_smul_sub_mem`](../FewLowJumps.lean/05-exists_sub_mem_deepElements_of_smul_sub_mem.md#frag-2add412f) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`deepConstants`](../FewLowJumps.lean/02-deepConstants-and-2-more.md#frag-30cd6f44) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`depthOperator_mem_kerWithOrders`](../SidePoints.lean/32-depthOperator_mem_kerWithOrders.md#frag-48690133) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`exists_sum_smul_sub_mem_deepElements`](../FewLowJumps.lean/07-exists_sum_smul_sub_mem_deepElements.md#frag-4a82741c) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`pointsOver_nonempty_of_costs`](../SidePoints.lean/35-pointsOver_nonempty_of_costs.md#frag-529b2361) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`mem_locKisinPart_kerWithOrders_iff`, `mem_deepElements_iff_mem_range_and_invariantsMod`](../FewLowJumps.lean/03-mem_locKisinPart_kerWithOrders_iff-and-2-more.md#frag-845477c2) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`relLength_deepConstants_add_one_le`](../FewLowJumps.lean/15-relLength_deepConstants_add_one_le.md#frag-a79a644b) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`relLength_deepConstants_raiseOrder_le`](../FewLowJumps.lean/08-relLength_deepConstants_raiseOrder_le.md#frag-abd62554) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`JumpLattice.constantsModE`](../LongGap.lean/02-JumpLattice.shiftedStdOrders-and-1-more.md#frag-1b31f388) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`mem_invariantsMod_withOrders_iff`](57-mem_invariantsMod_withOrders_iff.md#frag-948fa1bd)
 - [`mem_withOrders_improvedOrders`](58-mem_withOrders_improvedOrders.md#frag-c942aa2f)
+- [`JumpLattice.constantsModE`](../LongGap.lean/02-JumpLattice.shiftedStdOrders-and-1-more.md#frag-1b31f388) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`PairingSide.pointsOver_nonempty_of_long_gap`](../LongGap.lean/16-PairingSide.pointsOver_nonempty_of_long_gap.md#frag-d070ad24) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`JumpLattice.mem_withOrders_raisedOrdersAtZero_of_gap`](../SidePoints.lean/10-JumpLattice.mem_withOrders_raisedOrdersAtZero_of_gap.md#frag-fe3f5544) · `src/New/Congruences/Lifting/SidePoints.lean`
 <!-- /frag:links -->

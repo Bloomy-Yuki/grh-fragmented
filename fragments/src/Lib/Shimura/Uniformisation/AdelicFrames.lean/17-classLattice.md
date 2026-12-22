@@ -42,23 +42,23 @@ content_hash: c06ed4c4ca36
 - [`frameTorsionClass`, `toRealVectors`](16-cmEmbedding-and-4-more.md#frag-9628e243)
 
 **Used by:**
-- [`exists_fundamental_domain_classLattice`](../../../General/NumberTheory/LatticeCovolumes.lean/22-exists_fundamental_domain_classLattice.md#frag-10326446) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
 - [`existsUnique_mul_toRealVectors_add_mem`](../../../General/NumberTheory/LatticeCovolumes.lean/21-existsUnique_mul_toRealVectors_add_mem.md#frag-2c0a1088) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`exists_fundamental_domain_classLattice`](../../../General/NumberTheory/LatticeCovolumes.lean/22-exists_fundamental_domain_classLattice.md#frag-10326446) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
 - [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`freeLattice`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/26-freeLattice.md#frag-4e8207fe) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
-- [`relIndex_comap_one_sub_two_smul`](../../Transfer/Lefschetz.lean/04-relIndex_comap_one_sub_two_smul.md#frag-7cb0465d) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`mem_classLattice`](21-ker_frameTorsionClass_one-and-6-more.md#frag-a7a46de9)
-- [`frameLattice`](18-frameLattice-and-1-more.md#frag-ad6da5cf)
-- [`instance : DiscreteTopology (classLattice g ⊥ Q)`](24-instance-DiscreteTopology-classLattice-g-Q.md#frag-e332e2cb)
 - [`latticeOver`](../../ThetaModuli/PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-e472a704) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`relIndex_comap_one_sub_two_smul`](../../Transfer/Lefschetz.lean/04-relIndex_comap_one_sub_two_smul.md#frag-7cb0465d) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`frameLattice`](18-frameLattice-and-1-more.md#frag-ad6da5cf)
+- [`mem_classLattice`](21-ker_frameTorsionClass_one-and-6-more.md#frag-a7a46de9)
+- [`instance : DiscreteTopology (classLattice g ⊥ Q)`](24-instance-DiscreteTopology-classLattice-g-Q.md#frag-e332e2cb)
 - [`instance : IsFullRankLattice (realLattice E n)`](../../../Weil/Construction/ThetaDictionary.lean/31-instance-IsFullRankLattice-realLattice-E-n.md#frag-faf5a0be) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`freeLattice`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/26-freeLattice.md#frag-4e8207fe) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
 <!-- /frag:links -->
 
 <a id="frag-8b652a7f"></a>
 ## 1 · `classLattice` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5370e0bedc7c noted=5370e0bedc7c -->

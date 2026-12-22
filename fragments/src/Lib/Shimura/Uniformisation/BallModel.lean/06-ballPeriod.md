@@ -42,18 +42,18 @@ content_hash: 2a668e656d66
 - [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
-- [`isPeriodMap_formReflection_of_apply_eq_ballPeriod`](16-isPeriodMap_formReflection_of_apply_eq_ballPeriod.md#frag-04b90447)
-- [`exists_form_along_ballPeriod`](12-exists_form_along_ballPeriod.md#frag-0f748173)
-- [`exists_analyticFamily_positiveBall`](17-exists_analyticFamily_positiveBall.md#frag-5c47dbf0)
 - [`ballFormAt_ballPeriod`](11-ballFormAt_ballPeriod.md#frag-803a1c70)
+- [`exists_form_along_ballPeriod`](12-exists_form_along_ballPeriod.md#frag-0f748173)
 - [`hasFDerivAt_ballPeriod`](15-hasFDerivAt_ballPeriod-and-1-more.md#frag-f875a938)
+- [`isPeriodMap_formReflection_of_apply_eq_ballPeriod`](16-isPeriodMap_formReflection_of_apply_eq_ballPeriod.md#frag-04b90447)
+- [`exists_analyticFamily_positiveBall`](17-exists_analyticFamily_positiveBall.md#frag-5c47dbf0)
 <!-- /frag:links -->
 
 <a id="frag-588d4eb2"></a>
 ## 1 · `ballPeriod` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a750302404cf noted=a750302404cf -->

@@ -35,16 +35,15 @@ content_hash: 9181870dc85a
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/Unitary/GramMatrix.lean` L2–37](../../../../../../src/Lib/Adelic/Unitary/GramMatrix.lean#L2-L37) · **File overview:** [GramMatrix.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`](../../../General/LinearAlgebra/PartnerAlgebra.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-7f953161"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ecc80fcf1368 noted=ecc80fcf1368 -->
@@ -55,10 +54,7 @@ import Lib.General.LinearAlgebra.PartnerAlgebra
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-6c3c6372"></a>

@@ -47,7 +47,7 @@ content_hash: 8e58336a61e2
 ## 1 · `eraseHeightOne_empty` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ab6332770cd9 noted=ab6332770cd9 -->

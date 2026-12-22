@@ -51,7 +51,7 @@ content_hash: 5c07183a735e
 ## 1 · `natCast_notMem_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4f5c3482d10a noted=4f5c3482d10a -->

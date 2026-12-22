@@ -41,16 +41,16 @@ content_hash: 5781eb54a3cd
 - [`invTransposeGL`](15-invTransposeGL.md#frag-19edd59d)
 
 **Used by:**
-- [`glMultiplier_transposeGL`](../../../Weil/Construction/FiniteMultiplier.lean/41-glMultiplier_transposeGL-and-1-more.md#frag-365b9343) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`exists_invTransposeGL_inv_eq`](17-exists_invTransposeGL_inv_eq.md#frag-c402c217)
-- [`conjAtSplit_dualComponent_mem_levelGU`](../../../Shimura/HeckeTower/Model.lean/10-conjAtSplit_dualComponent_mem_levelGU.md#frag-2711e640) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`glMultiplier_transposeGL`](../../../Weil/Construction/FiniteMultiplier.lean/41-glMultiplier_transposeGL-and-1-more.md#frag-365b9343) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`IsHeckeFunction.heckeFun_adjoint`](18-IsHeckeFunction.heckeFun_adjoint.md#frag-2b3eb180)
 - [`IsHeckeFunction.heckeFun_comm`](21-IsHeckeFunction.heckeFun_comm.md#frag-2dd6bbb6)
 - [`exists_invLastRows_iff_transpose`](../PartnerAlgebra.lean/09-exists_invLastRows_iff_transpose.md#frag-348501a4) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
-- [`exists_isCommonCosetRep`](../../../../New/Determinant/Exchange/MatchingPartners.lean/06-exists_isCommonCosetRep.md#frag-3ed36023) · `src/New/Determinant/Exchange/MatchingPartners.lean`
-- [`New.Patching.compactMean_apply_inv_partialHecke_one_succ`](../../../LocalGL/SphericalChainLemma.lean/06-New.Patching.compactMean_apply_inv_partialHecke_one_succ.md#frag-75f0d4b6) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 - [`partialHecke_dual`](../../../LocalGL/Iwahori/HeckeDegrees.lean/27-partialHecke_dual.md#frag-94ec95ca) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`New.Patching.compactMean_apply_inv_partialHecke_one_succ`](../../../LocalGL/SphericalChainLemma.lean/06-New.Patching.compactMean_apply_inv_partialHecke_one_succ.md#frag-75f0d4b6) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 - [`conjAtSplit_mem_intGL_iff`](../../../Shimura/HeckeTower/Model.lean/07-conjAtSplit_mem_intGL_iff.md#frag-c061b126) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`conjAtSplit_dualComponent_mem_levelGU`](../../../Shimura/HeckeTower/Model.lean/10-conjAtSplit_dualComponent_mem_levelGU.md#frag-2711e640) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`exists_isCommonCosetRep`](../../../../New/Determinant/Exchange/MatchingPartners.lean/06-exists_isCommonCosetRep.md#frag-3ed36023) · `src/New/Determinant/Exchange/MatchingPartners.lean`
 - [`conj_mem_localIntGL_of_transposeGL_mem_parahoric`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/12-conj_mem_localIntGL_of_transposeGL_mem_parahoric.md#frag-c19c1091) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 <!-- /frag:links -->
 

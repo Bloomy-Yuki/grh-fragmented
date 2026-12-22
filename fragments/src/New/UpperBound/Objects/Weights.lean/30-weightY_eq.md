@@ -55,7 +55,7 @@ content_hash: 44a9605ebe6b
 ## 1 · `weightY_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4c51b5bc6d8e noted=4c51b5bc6d8e -->

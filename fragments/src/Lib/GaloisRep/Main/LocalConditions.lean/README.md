@@ -35,7 +35,7 @@
 | 23 | [`polyKillsAt_of_retract`](23-polyKillsAt_of_retract.md) | lemma | 512–535 | — | — | ⬜ | *not described yet* |
 | 24 | [`New.GaloisRep.local_clauses_of_retract`](24-New.GaloisRep.local_clauses_of_retract.md) | lemma | 538–571 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Defs.lean](../Defs.lean/README.md) · [HodgeTateJumps.lean](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/README.md) · [Regularity.lean](../../../PadicHodge/Crystalline/Regularity.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/Main/Defs.lean`](../Defs.lean/README.md) · [`src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/README.md) · [`src/Lib/PadicHodge/Crystalline/Regularity.lean`](../../../PadicHodge/Crystalline/Regularity.lean/README.md)
 
-**Used by files:** [PeriodMap.lean](../../../PadicComparison/HodgeTate/PeriodMap.lean/README.md) · [Characters.lean](../../../PadicHodge/Characters.lean/README.md) · [TraceLimit.lean](../../../PadicHodge/Limit/TraceLimit.lean/README.md) · [Basic.lean](../../../../New/Congruences/LocalLoss/Basic.lean/README.md)
+**Used by files:** [`src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`](../../../PadicComparison/HodgeTate/PeriodMap.lean/README.md) · [`src/Lib/PadicHodge/Characters.lean`](../../../PadicHodge/Characters.lean/README.md) · [`src/Lib/PadicHodge/Limit/TraceLimit.lean`](../../../PadicHodge/Limit/TraceLimit.lean/README.md) · [`src/New/Congruences/LocalLoss/Basic.lean`](../../../../New/Congruences/LocalLoss/Basic.lean/README.md)
 <!-- /frag:index -->

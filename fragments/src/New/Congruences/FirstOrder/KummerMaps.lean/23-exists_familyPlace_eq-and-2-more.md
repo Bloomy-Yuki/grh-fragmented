@@ -51,9 +51,9 @@ content_hash: 6a110ccd0f56
 - [`isFrob_toGalPlus_iff`](06-isOpenEmbedding_toGalPlus-and-8-more.md#frag-dc371627)
 
 **Used by:**
-- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d)
-- [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9)
 - [`cyclotomicPlusMod_eq_one_of_mem_decompGroup`](26-cyclotomicPlusMod_eq_one_of_mem_decompGroup.md#frag-ba418c2e)
+- [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9)
+- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d)
 <!-- /frag:links -->
 
 <a id="frag-82e74e19"></a>

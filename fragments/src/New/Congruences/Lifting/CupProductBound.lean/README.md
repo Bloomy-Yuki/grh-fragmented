@@ -57,7 +57,7 @@
 | 45 | [`exists_p_pow_mul_z_pow_mem_liftIdeal_and_le`](45-exists_p_pow_mul_z_pow_mem_liftIdeal_and_le.md) | lemma | 1265–1292 | — | — | ⬜ | *not described yet* |
 | 46 | [`killsCokernel_zero_of_jumps_le`](46-killsCokernel_zero_of_jumps_le.md) | lemma | 1295–1330 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HodgeExpansion.lean](../HodgeExpansion.lean/README.md)
+**Uses files:** [`src/New/Congruences/Lifting/HodgeExpansion.lean`](../HodgeExpansion.lean/README.md)
 
-**Used by files:** [SidePoints.lean](../SidePoints.lean/README.md) · [TameCharts.lean](../TameCharts.lean/README.md)
+**Used by files:** [`src/New/Congruences/Lifting/SidePoints.lean`](../SidePoints.lean/README.md) · [`src/New/Congruences/Lifting/TameCharts.lean`](../TameCharts.lean/README.md)
 <!-- /frag:index -->

@@ -52,7 +52,7 @@ content_hash: 22f945e38db3
 ## 1 · `New.Selmer.isConjApart_of_injective_primeBelowPlus` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eff0f5bb6b07 noted=eff0f5bb6b07 -->

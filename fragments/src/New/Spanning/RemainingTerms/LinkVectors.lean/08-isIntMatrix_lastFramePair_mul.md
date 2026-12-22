@@ -55,7 +55,7 @@ content_hash: 3ddce78643d6
 ## 1 · `isIntMatrix_lastFramePair_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a5487fdf29c1 noted=a5487fdf29c1 -->

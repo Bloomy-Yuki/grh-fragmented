@@ -43,15 +43,15 @@ content_hash: d1a944c49f28
 - [`tensorOrbit_apply`](21-tensorOrbit_apply-and-6-more.md#frag-9b79bd60)
 
 **Used by:**
-- [`dualOperator_mulVec_mem_smul`](45-dualOperator_mulVec_mem_smul.md#frag-1106f39f)
 - [`schurMap_mem_largeWeightSubmodule`](34-schurMap_mem_largeWeightSubmodule.md#frag-1400e348)
+- [`dualOperator_mulVec_mem_smul`](45-dualOperator_mulVec_mem_smul.md#frag-1106f39f)
 <!-- /frag:links -->
 
 <a id="frag-dafc1648"></a>
 ## 1 · `largeWeightSubmodule_le_of_forall_leviMonomialValues` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ac0bbdab1bda noted=ac0bbdab1bda -->

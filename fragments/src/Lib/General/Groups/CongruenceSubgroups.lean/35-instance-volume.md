@@ -45,7 +45,7 @@ content_hash: 7159b60afb2e
 ## 1 · `instance : (volume (α` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe06759dda88 noted=fe06759dda88 -->

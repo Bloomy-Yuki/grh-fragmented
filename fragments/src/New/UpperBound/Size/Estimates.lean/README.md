@@ -30,7 +30,7 @@
 | 18 | [`exists_mul_sub_one_eq_or_mul_add_one_eq`](18-exists_mul_sub_one_eq_or_mul_add_one_eq.md) | lemma | 354–364 | — | — | ⬜ | *not described yet* |
 | 19 | [`sum_allowedLoss_mul_log_le`](19-sum_allowedLoss_mul_log_le.md) | lemma | 367–429 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ClassCount.lean](../ClassCount.lean/README.md)
+**Uses files:** [`src/New/UpperBound/Size/ClassCount.lean`](../ClassCount.lean/README.md)
 
-**Used by files:** [FirstFactors.lean](../../../OneLift/ComparisonOperator/FirstFactors.lean/README.md) · [LocalDivisibility.lean](../../Divisibility/LocalDivisibility.lean/README.md) · [ArchimedeanSize.lean](../ArchimedeanSize.lean/README.md)
+**Used by files:** [`src/New/OneLift/ComparisonOperator/FirstFactors.lean`](../../../OneLift/ComparisonOperator/FirstFactors.lean/README.md) · [`src/New/UpperBound/Divisibility/LocalDivisibility.lean`](../../Divisibility/LocalDivisibility.lean/README.md) · [`src/New/UpperBound/Size/ArchimedeanSize.lean`](../ArchimedeanSize.lean/README.md)
 <!-- /frag:index -->

@@ -41,19 +41,19 @@ content_hash: 5387d62bbc89
 - [`witt_of_quasiReflection_mem`](12-witt_of_quasiReflection_mem.md#frag-fd074340)
 
 **Used by:**
-- [`exists_eq_mul_gramSection_mul`](../../../../New/Spanning/Bessel/GramSection.lean/31-exists_eq_mul_gramSection_mul.md#frag-0da5675f) · `src/New/Spanning/Bessel/GramSection.lean`
 - [`witt`](../../Unitary/RationalPoints.lean/08-witt-and-1-more.md#frag-7325f466) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`exists_unitary_mulVec_eq`](../../../DiscreteSeries/Haar/TotalMass.lean/02-exists_unitary_mulVec_eq.md#frag-7887530f) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
-- [`IsPosition.exists_mul_eq_frameCols_and_besselLength_le`](../../../../New/Spanning/Bessel/LargeFunction.lean/11-IsPosition.exists_mul_eq_frameCols_and_besselLength_le.md#frag-7de835bc) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`exists_mulVec_eq_of_star_dotProduct_eq_one`](../../../SiegelWeil/Mass.lean/06-replicateCol_gram_eq_one-and-2-more.md#frag-e13f9d09) · `src/Lib/SiegelWeil/Mass.lean`
 - [`New.Exchange.exists_unitary_mulVec_eq_single`](../../../../New/Determinant/Exchange/NegativeIndices.lean/02-New.Exchange.exists_unitary_mulVec_eq_single.md#frag-f9265f31) · `src/New/Determinant/Exchange/NegativeIndices.lean`
+- [`exists_eq_mul_gramSection_mul`](../../../../New/Spanning/Bessel/GramSection.lean/31-exists_eq_mul_gramSection_mul.md#frag-0da5675f) · `src/New/Spanning/Bessel/GramSection.lean`
+- [`IsPosition.exists_mul_eq_frameCols_and_besselLength_le`](../../../../New/Spanning/Bessel/LargeFunction.lean/11-IsPosition.exists_mul_eq_frameCols_and_besselLength_le.md#frag-7de835bc) · `src/New/Spanning/Bessel/LargeFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-ce4ab4ad"></a>
 ## 1 · `witt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc01bc69e26e noted=bc01bc69e26e -->

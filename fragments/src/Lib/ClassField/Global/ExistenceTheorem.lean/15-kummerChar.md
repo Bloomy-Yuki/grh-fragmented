@@ -42,12 +42,12 @@ content_hash: 6fe9e3bb4962
 - [`exists_kummer_hom`](14-exists_kummer_hom.md#frag-d1f38c9c)
 
 **Used by:**
+- [`rootPowHom_kummerChar`](16-rootPowHom_kummerChar.md#frag-712007d5)
 - [`kummerChar_apply_eq_zero_iff`](17-kummerChar_apply_eq_zero_iff.md#frag-1f48e258)
+- [`kummerChar_ofBase_apply_eq_zero_of_mem_inertiaGroup`](20-kummerChar_ofBase_apply_eq_zero_of_mem_inertiaGroup.md#frag-985b6de9)
 - [`mem_range_powMonoidHom_of_kummerChar_eq_zero`](23-mem_range_powMonoidHom_of_kummerChar_eq_zero.md#frag-462eaf3c)
 - [`subgroupOf_comap_idelesPowAt_le_range_powMonoidHom`](24-subgroupOf_comap_idelesPowAt_le_range_powMonoidHom.md#frag-4f91f1da)
-- [`rootPowHom_kummerChar`](16-rootPowHom_kummerChar.md#frag-712007d5)
-- [`mem_sup_of_kummerChar_artinMap_eq_one`](25-mem_sup_of_kummerChar_artinMap_eq_one.md#frag-947b035b)
-- [`kummerChar_ofBase_apply_eq_zero_of_mem_inertiaGroup`](20-kummerChar_ofBase_apply_eq_zero_of_mem_inertiaGroup.md#frag-985b6de9)
+- [`mem_sup_of_kummerChar_artinMap_eq_one`](25-mem_sup_of_kummerChar_artinMap_eq_one.md#frag-f7975d0e)
 - [`exists_kummer_chars`](26-exists_kummer_chars.md#frag-f2b9f1a5)
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 6fe9e3bb4962
 ## 1 · `kummerChar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=68d9397935b6 noted=68d9397935b6 -->

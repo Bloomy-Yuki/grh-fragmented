@@ -47,7 +47,7 @@ content_hash: 5ae9ec8cdad4
 ## 1 · `divQuot_mk` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3f100d986f0a noted=3f100d986f0a -->

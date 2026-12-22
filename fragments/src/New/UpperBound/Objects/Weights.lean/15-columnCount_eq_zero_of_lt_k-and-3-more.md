@@ -50,8 +50,8 @@ content_hash: bbedf7f0e6ad
 **Used by:**
 - [`keptColumns_n_sub_one`](28-keptColumns_n_sub_one.md#frag-7b52625e)
 - [`isLiftWeight_columnCount`](../Columns.lean/43-isLiftWeight_columnCount.md#frag-a1ca0c9f) · `src/New/UpperBound/Objects/Columns.lean`
-- [`liftDiagram_eq_sum_columnCount`](17-liftDiagram_eq_sum_columnCount.md#frag-e8151694)
 - [`sum_columnCount_Ioo_succ`](16-sum_columnCount_Ioo_succ.md#frag-fe0c984f)
+- [`liftDiagram_eq_sum_columnCount`](17-liftDiagram_eq_sum_columnCount.md#frag-e8151694)
 - [`weightX_eq`](19-weightX_eq.md#frag-eb2da507)
 <!-- /frag:links -->
 

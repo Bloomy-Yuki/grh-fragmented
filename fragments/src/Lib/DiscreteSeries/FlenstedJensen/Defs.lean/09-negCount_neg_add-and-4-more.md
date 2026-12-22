@@ -44,25 +44,25 @@ content_hash: 0f838f0bf5b1
 - [`negCount`](08-negCount.md#frag-e536b4d2)
 
 **Used by:**
-- [`exchange_of_matches`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/12-exchange_of_matches.md#frag-02a3c1ff) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`spaceChar_stdChar`](../../../ClassField/HeckeCharacter/SplittingCharacters.lean/09-spaceChar_autChar-and-4-more.md#frag-4b5cb399) · `src/Lib/ClassField/HeckeCharacter/SplittingCharacters.lean`
 - [`_root_.New.exists_equiv_comp_eq_of_negCount_eq`](10-_root_.New.exists_equiv_comp_eq_of_negCount_eq.md#frag-4f50ac58)
 - [`stdChar_neg`, `stdChar_sum`](../../../Weil/DualPair/Defs.lean/09-stdChar_sum-and-1-more.md#frag-8bdb7e49) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`exists_centreCoeff_eq_mul_of_isPeriodIdentity`](../../../../New/Determinant/Exchange/LargeTriple.lean/35-exists_centreCoeff_eq_mul_of_isPeriodIdentity.md#frag-dfba0cd9) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`negCount_sumElim_hyperbolicSigns_unit`](../../../../New/Determinant/Exchange/VanishingDescends.lean/04-negCount_sumElim_hyperbolicSigns_unit.md#frag-048742a3) · `src/New/Determinant/Exchange/VanishingDescends.lean`
-- [`exists_isBaseAdapted`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/08-exists_isBaseAdapted.md#frag-3127d66c) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`exists_equiv_diagonal_signs`](../../../../New/UpperBound/Objects/Parameters.lean/14-exists_equiv_diagonal_signs.md#frag-38f0e7a4) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`exists_rowColExchangeIdentity_of_even_rank`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/11-exists_rowColExchangeIdentity_of_even_rank.md#frag-705aa1e2) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_squareLaw_triangleReversedLift`](../../../../New/Determinant/Chain/ChainNorms.lean/09-exists_squareLaw_triangleReversedLift.md#frag-83153d1c) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`thetaLargeVanishes_of_equalRankThetaRatio_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/15-thetaLargeVanishes_of_equalRankThetaRatio_eq_zero.md#frag-93d504ac) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_conjTranspose_mul_gradedGram_mul_eq_signMatrix`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/18-exists_conjTranspose_mul_gradedGram_mul_eq_signMatrix.md#frag-946befcf) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
-- [`exists_rowColExchangeIdentity_removing_planes`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/20-exists_rowColExchangeIdentity_removing_planes.md#frag-9c1648e4) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`exchange_of_matches`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/12-exchange_of_matches.md#frag-02a3c1ff) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`card_gridIndex_square_le`](../../../../New/Determinant/AuxiliaryForms/Turns.lean/27-card_gridIndex_square_le.md#frag-b5d14fef) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`exists_equalRankThetaRatio_eq_const`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/24-exists_equalRankThetaRatio_eq_const.md#frag-ba47dafb) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exists_squareLaw_triangleTransposedLift`](../../../../New/Determinant/Chain/ChainNorms.lean/07-exists_squareLaw_triangleTransposedLift.md#frag-edf6e80e) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_squareLaw_triangleReversedLift`](../../../../New/Determinant/Chain/ChainNorms.lean/09-exists_squareLaw_triangleReversedLift.md#frag-83153d1c) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_isBaseAdapted`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/08-exists_isBaseAdapted.md#frag-3127d66c) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`exists_rowColExchangeIdentity_removing_planes`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/20-exists_rowColExchangeIdentity_removing_planes.md#frag-9c1648e4) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`exists_rowColExchangeIdentity_of_even_rank`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/11-exists_rowColExchangeIdentity_of_even_rank.md#frag-705aa1e2) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`thetaLargeVanishes_of_equalRankThetaRatio_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/15-thetaLargeVanishes_of_equalRankThetaRatio_eq_zero.md#frag-93d504ac) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exists_equalRankThetaRatio_ne_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/16-exists_equalRankThetaRatio_ne_zero.md#frag-f3ac2ccb) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_quotMeasure_mul_eq_mul_integral_pairTheta`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/19-exists_quotMeasure_mul_eq_mul_integral_pairTheta.md#frag-712face3) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exists_equalRankThetaRatio_eq_const`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/24-exists_equalRankThetaRatio_eq_const.md#frag-ba47dafb) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`negCount_sumElim_hyperbolicSigns_unit`](../../../../New/Determinant/Exchange/VanishingDescends.lean/04-negCount_sumElim_hyperbolicSigns_unit.md#frag-048742a3) · `src/New/Determinant/Exchange/VanishingDescends.lean`
+- [`exists_equiv_diagonal_signs`](../../../../New/UpperBound/Objects/Parameters.lean/14-exists_equiv_diagonal_signs.md#frag-38f0e7a4) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`exists_conjTranspose_mul_gradedGram_mul_eq_signMatrix`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/18-exists_conjTranspose_mul_gradedGram_mul_eq_signMatrix.md#frag-946befcf) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`exists_thetaLarge_eq_mul_quotMeasure`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/18-exists_thetaLarge_eq_mul_quotMeasure.md#frag-a328a1c7) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exists_quotMeasure_mul_eq_mul_integral_pairTheta`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/19-exists_quotMeasure_mul_eq_mul_integral_pairTheta.md#frag-712face3) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-30ce076b"></a>

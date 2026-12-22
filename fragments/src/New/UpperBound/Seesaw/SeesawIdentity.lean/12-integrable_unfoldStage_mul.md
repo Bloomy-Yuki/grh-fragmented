@@ -62,7 +62,7 @@ content_hash: 26dc2028cfc1
 ## 1 · `integrable_unfoldStage_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=355b626183f7 noted=355b626183f7 -->

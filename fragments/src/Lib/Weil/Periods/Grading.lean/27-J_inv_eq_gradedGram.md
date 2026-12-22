@@ -40,18 +40,18 @@ content_hash: 4096ba4c351a
 - [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`exists_gram_mul_eq_gram_degreeZeroPart`](../GradedLattice.lean/11-exists_gram_mul_eq_gram_degreeZeroPart.md#frag-204c4863) · `src/Lib/Weil/Periods/GradedLattice.lean`
-- [`GradeZeroPart.hom`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/39-GradeZeroPart.hom.md#frag-381093f0) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`formAdjoint_mul_self_mulVec_apply_eq_of_survives`](../BesselIntegral.lean/14-formAdjoint_mul_self_mulVec_apply_eq_of_survives.md#frag-9c05684a) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`formAdjoint_apply`](28-formAdjoint_apply.md#frag-a194fdcf)
 - [`hom_J_eq_zero_of_mapDegree_ne_neg`](../ConstantTerm.lean/13-hom_J_eq_zero_of_mapDegree_ne_neg.md#frag-ba6802d4) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`exists_gram_mul_eq_gram_degreeZeroPart`](../GradedLattice.lean/11-exists_gram_mul_eq_gram_degreeZeroPart.md#frag-204c4863) · `src/Lib/Weil/Periods/GradedLattice.lean`
+- [`formAdjoint_apply`](28-formAdjoint_apply.md#frag-a194fdcf)
+- [`GradeZeroPart.hom`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/39-GradeZeroPart.hom.md#frag-381093f0) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 <!-- /frag:links -->
 
 <a id="frag-61ed3d8d"></a>
 ## 1 · `J_inv_eq_gradedGram` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=da3ce831725f noted=da3ce831725f -->

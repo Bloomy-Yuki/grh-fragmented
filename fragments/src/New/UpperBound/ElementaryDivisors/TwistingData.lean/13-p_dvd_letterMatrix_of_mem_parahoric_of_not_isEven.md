@@ -50,7 +50,7 @@ content_hash: fe3010f8239d
 ## 1 · `p_dvd_letterMatrix_of_mem_parahoric_of_not_isEven` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5e55f7196e66 noted=5e55f7196e66 -->

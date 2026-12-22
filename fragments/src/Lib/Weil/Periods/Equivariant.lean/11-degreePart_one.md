@@ -47,7 +47,7 @@ content_hash: c8482e597a80
 ## 1 · `degreePart_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=82f5c6a64b0a noted=82f5c6a64b0a -->

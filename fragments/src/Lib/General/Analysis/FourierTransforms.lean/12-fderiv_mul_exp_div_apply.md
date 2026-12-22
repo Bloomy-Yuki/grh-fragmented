@@ -45,7 +45,7 @@ content_hash: e2702c76ee06
 ## 1 · `fderiv_mul_exp_div_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dfda9c2975d5 noted=dfda9c2975d5 -->

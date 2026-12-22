@@ -41,9 +41,9 @@ content_hash: 1f36e9560203
 - [`shiftDiff_apply`](14-shiftDiff_apply.md#frag-aed304b8)
 
 **Used by:**
-- [`Ainf.isAdicComplete_span_pair`](../../../PadicHodge/PeriodRings/Ainf.lean/65-Ainf.isAdicComplete_span_pair.md#frag-43a5810b) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`exists_cell_over`](../../../PadicComparison/Descent/TestCovers.lean/19-exists_cell_over.md#frag-4dde2827) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`instance : IsAdicComplete c.maxIdeal c.S`](../../../PadicHodge/Kisin/Charts.lean/24-instance-IsAdicComplete-c.maxIdeal-c.S.md#frag-67d6ca3d) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Ainf.isAdicComplete_span_pair`](../../../PadicHodge/PeriodRings/Ainf.lean/65-Ainf.isAdicComplete_span_pair.md#frag-43a5810b) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 <!-- /frag:links -->
 
 <a id="frag-c66bf505"></a>

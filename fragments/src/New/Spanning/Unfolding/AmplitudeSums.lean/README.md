@@ -48,7 +48,7 @@
 | 36 | [`amplitudeSum_eq_zero_of_not_agrees`](36-amplitudeSum_eq_zero_of_not_agrees.md) | lemma | 922–935 | — | — | ⬜ | *not described yet* |
 | 37 | [`amplitudeSum_besselS_one_eq_ite`](37-amplitudeSum_besselS_one_eq_ite.md) | lemma | 938–1012 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Orthonormality.lean](../../Bessel/Orthonormality.lean/README.md) · [CutoffIntegral.lean](../CutoffIntegral.lean/README.md)
+**Uses files:** [`src/New/Spanning/Bessel/Orthonormality.lean`](../../Bessel/Orthonormality.lean/README.md) · [`src/New/Spanning/Unfolding/CutoffIntegral.lean`](../CutoffIntegral.lean/README.md)
 
-**Used by files:** [GlobalToLocal.lean](../../MainTerm/GlobalToLocal.lean/README.md) · [SchurTest.lean](../../RemainingTerms/SchurTest.lean/README.md) · [Climbing.lean](../Climbing.lean/README.md) · [PoincareSeries.lean](../PoincareSeries.lean/README.md)
+**Used by files:** [`src/New/Spanning/MainTerm/GlobalToLocal.lean`](../../MainTerm/GlobalToLocal.lean/README.md) · [`src/New/Spanning/RemainingTerms/SchurTest.lean`](../../RemainingTerms/SchurTest.lean/README.md) · [`src/New/Spanning/Unfolding/Climbing.lean`](../Climbing.lean/README.md) · [`src/New/Spanning/Unfolding/PoincareSeries.lean`](../PoincareSeries.lean/README.md)
 <!-- /frag:index -->

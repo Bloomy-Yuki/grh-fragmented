@@ -43,18 +43,18 @@ content_hash: 7c030e709fd5
 - [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
-- [`exists_point_ellVal_universalChar_le`](24-exists_point_ellVal_universalChar_le.md#frag-786459e0)
-- [`exists_congruence_lineChar_element`](22-exists_congruence_lineChar_element.md#frag-9c923752)
-- [`coe_eval_zero_groupRingEval_lineChar`](18-coe_eval_zero_groupRingEval_lineChar.md#frag-c3f1fd4d)
-- [`eval_single_groupRingEval_universalChar`](15-eval_single_groupRingEval_universalChar.md#frag-c7ab94a7)
+- [`eval_single_groupRingEval_universalChar`](15-eval_single_groupRingEval_universalChar.md#frag-e6b72161)
 - [`coe_eval_groupRingEval_lineChar`](17-coe_eval_groupRingEval_lineChar.md#frag-cf4f8cbd)
+- [`coe_eval_zero_groupRingEval_lineChar`](18-coe_eval_zero_groupRingEval_lineChar.md#frag-c3f1fd4d)
+- [`exists_congruence_lineChar_element`](22-exists_congruence_lineChar_element.md#frag-9c923752)
+- [`exists_point_ellVal_universalChar_le`](24-exists_point_ellVal_universalChar_le.md#frag-786459e0)
 <!-- /frag:links -->
 
 <a id="frag-0b105dc2"></a>
 ## 1 · `lineChar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=878ffc6a215c noted=878ffc6a215c -->

@@ -39,23 +39,23 @@ content_hash: 4bdc9fef41d3
 - [`ellVal`](../../../GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
+- [`ellVal_congr_norm`](../GaussValuation.lean/02-norm_coe_le_one-and-3-more.md#frag-adac879f) · `src/Lib/General/NumberTheory/GaussValuation.lean`
+- [`exists_diagOp_mem_ellIntegralForms`](../../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/16-exists_diagOp_mem_ellIntegralForms.md#frag-96ac21bb) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`exists_operator_ellVal_le_liftValuationBound`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/36-exists_operator_ellVal_le_liftValuationBound.md#frag-ea6629b6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`ellVal_det_sub_one_le_card_mul`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/03-ellVal_det_sub_one_le_card_mul.md#frag-f05d063f) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`ellVal_twist_tameGenerator_sub_one_le`](../../../../New/Congruences/Selmer/GeneralTheorem.lean/10-ellVal_twist_tameGenerator_sub_one_le.md#frag-6277cc12) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
 - [`ellVal_stickelbergerChar_tameGenerator_sub_one_le`](../../../../New/Congruences/Selmer/LValueSystems.lean/11-ellVal_stickelbergerChar_tameGenerator_sub_one_le.md#frag-0d6dde93) · `src/New/Congruences/Selmer/LValueSystems.lean`
 - [`ellVal_le_of_norm_eq_mul_pow`](../../../../New/Congruences/Selmer/LValueSystems.lean/15-ellVal_le_of_norm_eq_mul_pow.md#frag-4dc0875a) · `src/New/Congruences/Selmer/LValueSystems.lean`
 - [`IsMainSummandLike.normLength_congruenceTerm_le`](../../../../New/Congruences/Selmer/MainSummands.lean/09-IsMainSummandLike.normLength_congruenceTerm_le.md#frag-60a68fe8) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`ellVal_twist_tameGenerator_sub_one_le`](../../../../New/Congruences/Selmer/GeneralTheorem.lean/10-ellVal_twist_tameGenerator_sub_one_le.md#frag-6277cc12) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
-- [`eventually_le_ellVal_sub`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/20-eventually_le_ellVal_sub.md#frag-71acafe7) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
-- [`exists_diagOp_mem_ellIntegralForms`](../../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/16-exists_diagOp_mem_ellIntegralForms.md#frag-96ac21bb) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`ellVal_congr_norm`](../GaussValuation.lean/02-norm_coe_le_one-and-3-more.md#frag-adac879f) · `src/Lib/General/NumberTheory/GaussValuation.lean`
 - [`le_ellVal_add`, `ellVal_eq_of_lt_ellVal_sub`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/04-le_ellVal_add-and-2-more.md#frag-d2d36572) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
-- [`exists_operator_ellVal_le_liftValuationBound`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/36-exists_operator_ellVal_le_liftValuationBound.md#frag-ea6629b6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`ellVal_det_sub_one_le_card_mul`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/03-ellVal_det_sub_one_le_card_mul.md#frag-f05d063f) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`eventually_le_ellVal_sub`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/20-eventually_le_ellVal_sub.md#frag-71acafe7) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 <!-- /frag:links -->
 
 <a id="frag-f587d157"></a>
 ## 1 · `ellVal_le_ellVal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eaea38647f72 noted=eaea38647f72 -->

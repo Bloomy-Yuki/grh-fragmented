@@ -43,8 +43,8 @@ content_hash: 6419bc9e2c6d
 
 **Used by:**
 - [`realFrameGram_mul_of_mem_besselFixer`](19-realFrameGram_mul_of_mem_besselFixer.md#frag-2d560e08)
-- [`besselLength_le_of_norm_orthoFrame`](34-besselLength_le_of_norm_orthoFrame.md#frag-2fee5ab1)
 - [`norm_realFrameGram_le_mul`](20-realFrameGram_eq_frameMatrix_mul-and-1-more.md#frag-351fb368)
+- [`besselLength_le_of_norm_orthoFrame`](34-besselLength_le_of_norm_orthoFrame.md#frag-2fee5ab1)
 - [`norm_Φ_frameProducts_sub_le`](../../Unfolding/Packing.lean/10-norm_-_frameProducts_sub_le.md#frag-a4358ac5) · `src/New/Spanning/Unfolding/Packing.lean`
 <!-- /frag:links -->
 

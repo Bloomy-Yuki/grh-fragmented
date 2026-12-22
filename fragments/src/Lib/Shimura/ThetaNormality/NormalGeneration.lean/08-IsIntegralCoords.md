@@ -38,19 +38,19 @@ content_hash: 73c0b3e21870
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`ThetaTori.ThetaTorus.isCutOutAt_range_thetaCoord`](../../ThetaModuli/FamilyFromPoints.lean/08-ThetaTori.ThetaTorus.isCutOutAt_range_thetaCoord.md#frag-bdbb2a03) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`exists_isCutOutAt_and_hasPeakCharts`](../../ThetaModuli/UniversalFamily.lean/06-exists_isCutOutAt_and_hasPeakCharts.md#frag-2df241e5) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`thetaNorm_lt_iff_coords`](21-thetaNorm_lt_iff_coords.md#frag-b00a0fdf)
 - [`isSmallForm_iff_forall_eval_map_eq_zero`](../RiemannRelation.lean/15-isSmallForm_iff_forall_eval_map_eq_zero.md#frag-3202544a) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero`](../RiemannRelation.lean/16-isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero.md#frag-62c4d9cb) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`isCutOutAt_reduction`](../RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-9be58f45) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
-- [`thetaNorm_lt_iff_coords`](21-thetaNorm_lt_iff_coords.md#frag-ad73dda4)
-- [`ThetaTori.ThetaTorus.isCutOutAt_range_thetaCoord`](../../ThetaModuli/FamilyFromPoints.lean/08-ThetaTori.ThetaTorus.isCutOutAt_range_thetaCoord.md#frag-bdbb2a03) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-0214a456"></a>
 ## 1 · `IsIntegralCoords` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6db762c41328 noted=6db762c41328 -->

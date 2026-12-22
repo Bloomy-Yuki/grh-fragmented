@@ -45,19 +45,19 @@ content_hash: a5ca722c5799
 - [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`IsPathDatum.sum_lastPathPairing_omega_invariant`](../../../Determinant/AuxiliaryForms/LastPath.lean/32-IsPathDatum.sum_lastPathPairing_omega_invariant.md#frag-01d0f733) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`DividedSplitting.algFormRep_conj_block_eq_self`](../../FalseLifts/PeriodsOfFalseLifts.lean/14-DividedSplitting.algFormRep_conj_block_eq_self.md#frag-3471d0cb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`isTestForm_trivialLiftClassSum_pointForm`](../../HeckeValues/TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`diagonalPeriodForm_tupleAction`](../../../Determinant/AuxiliaryForms/GridFirstColumns.lean/11-diagonalPeriodForm_tupleAction.md#frag-bab14e72) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`IsPathDatum.sum_lastPathPairing_omega_invariant`](../../../Determinant/AuxiliaryForms/LastPath.lean/32-IsPathDatum.sum_lastPathPairing_omega_invariant.md#frag-01d0f733) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`IsPathDatum.sum_lastPathPairing_mul_level`](../../../Determinant/AuxiliaryForms/LastPath.lean/34-IsPathDatum.sum_lastPathPairing_mul_level.md#frag-bd14faa0) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`algFormRep_conj_block_apply_eq_self`](../../FalseLifts/PeriodsOfFalseLifts.lean/12-algFormRep_conj_block_apply_eq_self.md#frag-d2a7dc04) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`DividedSplitting.algFormRep_conj_block_eq_self`](../../FalseLifts/PeriodsOfFalseLifts.lean/14-DividedSplitting.algFormRep_conj_block_eq_self.md#frag-3471d0cb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`isTestForm_trivialLiftClassSum_pointForm`](../../HeckeValues/TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-875e20da"></a>
 ## 1 · `map_block_eq_blockGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8c5f0550bb95 noted=8c5f0550bb95 -->

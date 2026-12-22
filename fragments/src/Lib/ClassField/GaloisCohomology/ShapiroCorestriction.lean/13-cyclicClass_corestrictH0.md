@@ -48,8 +48,8 @@ content_hash: ca37d5d407fa
 - [`mapH2_sum_eq_index_smul`](12-mapH2_sum_eq_index_smul.md#frag-747668db)
 
 **Used by:**
-- [`localArtin_localNorm_eq_of_isCompletionEmb`](../../Local/ArtinMap.lean/17-localArtin_localNorm_eq_of_isCompletionEmb.md#frag-b1f43c6f) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`QZChar.cyclicClass_spec`](../KummerCyclicClasses.lean/24-QZChar.cyclicClass_spec.md#frag-f2859456) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`localArtin_localNorm_eq_of_isCompletionEmb`](../../Local/ArtinMap.lean/17-localArtin_localNorm_eq_of_isCompletionEmb.md#frag-b1f43c6f) · `src/Lib/ClassField/Local/ArtinMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-df7b2da0"></a>

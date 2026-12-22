@@ -38,33 +38,33 @@ content_hash: f0af8ca20dee
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`classIntegral_eq_integral`](../../Adelic/Reduction/DefiniteClassSums.lean/13-classIntegral_eq_integral.md#frag-cd8395d3) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
 - [`mem_of_prime_step`](../../ClassField/GaloisCohomology/ShapiroCorestriction.lean/19-mem_of_prime_step.md#frag-13e1021f) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`exists_map_norm_eq_of_abelianLift_artinAt_eq_one`](../../ClassField/Global/AlbertBrauerHasseNoether.lean/28-exists_map_norm_eq_of_abelianLift_artinAt_eq_one.md#frag-ec95b5f5) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`New.chebotarev`](../../ClassField/Global/Chebotarev.lean/02-New.chebotarev.md#frag-4ac437f3) · `src/Lib/ClassField/Global/Chebotarev.lean`
+- [`abelianLift_artinMap_eq_one_iff`](../../ClassField/Global/NormTheorems.lean/07-abelianLift_artinMap_eq_one_iff.md#frag-7eb57df9) · `src/Lib/ClassField/Global/NormTheorems.lean`
+- [`grunwald`](../../ClassField/Grunwald.lean/05-grunwald.md#frag-6589ee0b) · `src/Lib/ClassField/Grunwald.lean`
+- [`isOpen_integralU1`](../../ClassField/HeckeCharacter/Basic.lean/12-isOpen_integralU1.md#frag-ef13f211) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`finite_u1_classGroup`](../../ClassField/HeckeCharacter/Basic.lean/24-finite_u1_classGroup.md#frag-bc635a99) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`continuous_hom_locField_units`](../../ClassField/Local/ArtinMap.lean/10-continuous_hom_locField_units.md#frag-735d5fc5) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`localArtin_localNorm_eq_of_isCompletionEmb`](../../ClassField/Local/ArtinMap.lean/17-localArtin_localNorm_eq_of_isCompletionEmb.md#frag-b1f43c6f) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`isNormCompatible`](../../ClassField/Local/ArtinMap.lean/18-isNormCompatible.md#frag-d7d9c9db) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`exists_eq_pow_and_apply_conj_eq_pow`](../../ClassField/Local/ArtinMap.lean/35-exists_eq_pow_and_apply_conj_eq_pow.md#frag-942123f5) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`New.GaloisRep.exists_levelGU_le_rightStabilizer`](../../GaloisRep/Main/SeedRepresentation.lean/19-New.GaloisRep.exists_levelGU_le_rightStabilizer.md#frag-e43a481c) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.Selmer.exists_isGeneratorModKer`](11-New.Selmer.exists_isGeneratorModKer.md#frag-e30fb066)
+- [`Kernel.integrand_mem_smoothInvariants`](../../Weil/CompactLift/ThetaKernelDefs.lean/09-Kernel.integrand_mem_smoothInvariants.md#frag-ae255e93) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
+- [`continuous_ofGalPlus`](../../../New/Congruences/FirstOrder/KummerMaps.lean/10-continuous_ofGalPlus.md#frag-c9c10d25) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 - [`isOpen_ker_cyclotomicPlusMod`](../../../New/Congruences/FirstOrder/KummerMaps.lean/19-cyclotomicPlusMod_apply-and-2-more.md#frag-21558a5c) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 - [`New.Selmer.exists_isAuxPrimeDataAt`](../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/10-New.Selmer.exists_isAuxPrimeDataAt.md#frag-32714a6c) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
-- [`New.chebotarev`](../../ClassField/Global/Chebotarev.lean/02-New.chebotarev.md#frag-4ac437f3) · `src/Lib/ClassField/Global/Chebotarev.lean`
-- [`grunwald`](../../ClassField/Grunwald.lean/05-grunwald.md#frag-6589ee0b) · `src/Lib/ClassField/Grunwald.lean`
-- [`continuous_hom_locField_units`](../../ClassField/Local/ArtinMap.lean/10-continuous_hom_locField_units.md#frag-735d5fc5) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`abelianLift_artinMap_eq_one_iff`](../../ClassField/Global/NormTheorems.lean/07-abelianLift_artinMap_eq_one_iff.md#frag-7eb57df9) · `src/Lib/ClassField/Global/NormTheorems.lean`
-- [`exists_eq_pow_and_apply_conj_eq_pow`](../../ClassField/Local/ArtinMap.lean/35-exists_eq_pow_and_apply_conj_eq_pow.md#frag-942123f5) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`isOpen_reductionKerInfConj`](../../../New/Congruences/Selmer/Mirror.lean/06-mem_reductionKerInfConj-and-2-more.md#frag-9885e39b) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`exists_besselU_approx`](../../../New/Spanning/Unfolding/BesselLevelStructure.lean/42-exists_besselU_approx.md#frag-a6dbbab6) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`Kernel.integrand_mem_smoothInvariants`](../../Weil/CompactLift/ThetaKernelDefs.lean/09-Kernel.integrand_mem_smoothInvariants.md#frag-ae255e93) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
-- [`localArtin_localNorm_eq_of_isCompletionEmb`](../../ClassField/Local/ArtinMap.lean/17-localArtin_localNorm_eq_of_isCompletionEmb.md#frag-b1f43c6f) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`finite_u1_classGroup`](../../ClassField/HeckeCharacter/Basic.lean/24-finite_u1_classGroup.md#frag-bc635a99) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
-- [`continuous_ofGalPlus`](../../../New/Congruences/FirstOrder/KummerMaps.lean/10-continuous_ofGalPlus.md#frag-c9c10d25) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
-- [`classIntegral_eq_integral`](../../Adelic/Reduction/DefiniteClassSums.lean/13-classIntegral_eq_integral.md#frag-cd8395d3) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
-- [`isNormCompatible`](../../ClassField/Local/ArtinMap.lean/18-isNormCompatible.md#frag-d7d9c9db) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`New.Selmer.exists_isGeneratorModKer`](11-New.Selmer.exists_isGeneratorModKer.md#frag-e30fb066)
-- [`New.GaloisRep.exists_levelGU_le_rightStabilizer`](../../GaloisRep/Main/SeedRepresentation.lean/19-New.GaloisRep.exists_levelGU_le_rightStabilizer.md#frag-e43a481c) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`exists_map_norm_eq_of_abelianLift_artinAt_eq_one`](../../ClassField/Global/AlbertBrauerHasseNoether.lean/28-exists_map_norm_eq_of_abelianLift_artinAt_eq_one.md#frag-ec95b5f5) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`isOpen_integralU1`](../../ClassField/HeckeCharacter/Basic.lean/12-isOpen_integralU1.md#frag-ef13f211) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 <!-- /frag:links -->
 
 <a id="frag-bf7ddee2"></a>
 ## 1 · `Subgroup.IsOpen` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3423828ebe51 noted=3423828ebe51 -->

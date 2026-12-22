@@ -52,7 +52,7 @@ content_hash: 77f8b351267f
 ## 1 · `New.Variety.doubleCoset_mk_eq_of_isFrameFor` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=42a0f2a57deb noted=42a0f2a57deb -->

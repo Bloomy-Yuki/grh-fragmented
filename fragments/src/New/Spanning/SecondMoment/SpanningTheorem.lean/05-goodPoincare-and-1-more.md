@@ -45,15 +45,15 @@ content_hash: 7b5f149e134e
 - [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) · `src/New/UpperBound/Objects/Rows.lean`
 
 **Used by:**
+- [`projectedPoincare`](../../../Reduction/ShortAndEnough.lean/11-seesawConst-and-3-more.md#frag-87ddc623) · `src/New/Reduction/ShortAndEnough.lean`
+- [`range_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/21-range_normalizedPoincare.md#frag-714bbaa7) · `src/New/Reduction/ShortAndEnough.lean`
+- [`exists_le_finrank_iSup_range_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/24-exists_le_finrank_iSup_range_normalizedPoincare.md#frag-333bed3c) · `src/New/Reduction/ShortAndEnough.lean`
 - [`comap_scaledPoincare_eq_comap_goodPoincare`](20-comap_scaledPoincare_eq_comap_goodPoincare.md#frag-1142d17e)
 - [`isSpread_goodPoincare`](21-isSpread_goodPoincare.md#frag-14a2cbaa)
-- [`exists_le_finrank_iSup_range_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/24-exists_le_finrank_iSup_range_normalizedPoincare.md#frag-333bed3c) · `src/New/Reduction/ShortAndEnough.lean`
-- [`range_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/21-range_normalizedPoincare.md#frag-714bbaa7) · `src/New/Reduction/ShortAndEnough.lean`
-- [`projectedPoincare`](../../../Reduction/ShortAndEnough.lean/11-seesawConst-and-3-more.md#frag-87ddc623) · `src/New/Reduction/ShortAndEnough.lean`
 - [`levelRepresentation_apply`, `inner_levelRepresentation`](06-levelRepresentation_apply-and-1-more.md#frag-1358bd05)
 - [`hasAmplitudeBlocks_scaledPoincare`](10-hasAmplitudeBlocks_scaledPoincare.md#frag-ac04bba2)
-- [`bad_types_rare`](15-bad_types_rare.md#frag-bdc2419c)
 - [`levelRepresentation_goodIdempotentAbove_eq`](13-levelRepresentation_goodIdempotentAbove_eq.md#frag-c86aba5f)
+- [`bad_types_rare`](15-bad_types_rare.md#frag-bdc2419c)
 <!-- /frag:links -->
 
 <a id="frag-e2ddc9f9"></a>

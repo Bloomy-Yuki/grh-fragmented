@@ -39,29 +39,29 @@ content_hash: 0c6f21226c4c
 - [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`IsSteep.exists_isStationary`](../StationaryPosition.lean/35-IsSteep.exists_isStationary.md#frag-1b082033) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
-- [`IsSteep.conjTranspose_mul_signMatrix_mul_apply`](../StationaryPosition.lean/25-IsSteep.conjTranspose_mul_signMatrix_mul_apply.md#frag-28553273) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
-- [`IsSteep.gram_positionIsometry_inr`](../StationaryPosition.lean/29-IsSteep.gram_positionIsometry_inr.md#frag-31f37cc7) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
-- [`IsLaplaceDatum`](06-IsLaplaceDatum.md#frag-3aaecc7a)
-- [`IsSteep.conjTranspose_mul_signMatrix_mul_apply_of_real`](../StationaryPosition.lean/26-IsSteep.conjTranspose_mul_signMatrix_mul_apply_of_real.md#frag-4adb65e8) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
-- [`IsStationary.integrable_periodIntegrand_and_measure_le`](../PositionGroup.lean/17-IsStationary.integrable_periodIntegrand_and_measure_le.md#frag-4f558d7e) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`New.Data.exists_eq_zero_of_orthogonal_gridLevelForms`](../../../Determinant/AuxiliaryForms/DeepLevelVanishing.lean/20-New.Data.exists_eq_zero_of_orthogonal_gridLevelForms.md#frag-698bc3f9) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`IsSteep.exists_volume_le_mul_norm_integral_dsCoeff`](../PositionGroup.lean/29-IsSteep.exists_volume_le_mul_norm_integral_dsCoeff.md#frag-85fde61e) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`New.Data.exists_isSteep`](../../../Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/03-New.Data.exists_isSteep.md#frag-8b4df740) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
 - [`IsStationary.isLaplaceDatum`](../PositionGroup.lean/16-IsStationary.isLaplaceDatum.md#frag-8f69d4ff) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`IsSteep.exists_isStationary_conjTranspose_mul_mul_eq_one`](../PositionGroup.lean/28-IsSteep.exists_isStationary_conjTranspose_mul_mul_eq_one.md#frag-94a7079f) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`IsSteep.lowestKType_neg_mem`](../PositionGroup.lean/26-IsSteep.lowestKType_neg_mem.md#frag-bf3bb6b4) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`IsSteep.exists_stationary_point`](../../../Spanning/Bessel/LargeFunction.lean/17-IsSteep.exists_stationary_point.md#frag-c9508548) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`IsStationary.integrable_periodIntegrand_and_measure_le`](../PositionGroup.lean/17-IsStationary.integrable_periodIntegrand_and_measure_le.md#frag-4f558d7e) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 - [`IsStationary.period_lower_bound_of_surjective`](../PositionGroup.lean/18-IsStationary.period_lower_bound_of_surjective.md#frag-e4253116) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`IsSteep.isPosition`](../StationaryPosition.lean/30-IsSteep.isPosition.md#frag-ed27cca5) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
+- [`IsSteep.lowestKType_neg_mem`](../PositionGroup.lean/26-IsSteep.lowestKType_neg_mem.md#frag-bf3bb6b4) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`IsSteep.exists_isStationary_conjTranspose_mul_mul_eq_one`](../PositionGroup.lean/28-IsSteep.exists_isStationary_conjTranspose_mul_mul_eq_one.md#frag-94a7079f) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`IsSteep.exists_volume_le_mul_norm_integral_dsCoeff`](../PositionGroup.lean/29-IsSteep.exists_volume_le_mul_norm_integral_dsCoeff.md#frag-85fde61e) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`IsSteep.conjTranspose_mul_signMatrix_mul_apply`](../StationaryPosition.lean/25-IsSteep.conjTranspose_mul_signMatrix_mul_apply.md#frag-28553273) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
+- [`IsSteep.conjTranspose_mul_signMatrix_mul_apply_of_real`](../StationaryPosition.lean/26-IsSteep.conjTranspose_mul_signMatrix_mul_apply_of_real.md#frag-4adb65e8) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
 - [`IsSteep.gram_positionVec`](../StationaryPosition.lean/28-IsSteep.gram_positionVec.md#frag-fdda6cad) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
+- [`IsSteep.gram_positionIsometry_inr`](../StationaryPosition.lean/29-IsSteep.gram_positionIsometry_inr.md#frag-31f37cc7) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
+- [`IsSteep.isPosition`](../StationaryPosition.lean/30-IsSteep.isPosition.md#frag-ed27cca5) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
+- [`IsSteep.exists_isStationary`](../StationaryPosition.lean/35-IsSteep.exists_isStationary.md#frag-1b082033) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
+- [`IsLaplaceDatum`](06-IsLaplaceDatum.md#frag-3aaecc7a)
+- [`New.Data.exists_isSteep`](../../../Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/03-New.Data.exists_isSteep.md#frag-8b4df740) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
+- [`New.Data.exists_eq_zero_of_orthogonal_gridLevelForms`](../../../Determinant/AuxiliaryForms/DeepLevelVanishing.lean/20-New.Data.exists_eq_zero_of_orthogonal_gridLevelForms.md#frag-698bc3f9) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`IsSteep.exists_stationary_point`](../../../Spanning/Bessel/LargeFunction.lean/17-IsSteep.exists_stationary_point.md#frag-c9508548) · `src/New/Spanning/Bessel/LargeFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-3e37e1ae"></a>
 ## 1 · `IsSteep` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=464241255245 noted=464241255245 -->

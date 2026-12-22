@@ -43,23 +43,23 @@ content_hash: ac779094c53d
 - [`gridLevelGen`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-84785a20) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
-- [`New.Exchange.HasDeepLevelSizes.beta_le_m`, `New.Exchange.HasDeepLevelSizes.sixteen_le`](04-New.Exchange.HasDeepLevelSizes.sixteen_le-and-1-more.md#frag-066f0003)
-- [`New.Exchange.norm_le_half_of_le_firstMinimum`](16-New.Exchange.norm_le_half_of_le_firstMinimum.md#frag-33abc42a)
-- [`New.Exchange.norm_typeKernel_inv_mul_sub_le`](09-New.Exchange.norm_typeKernel_inv_mul_sub_le.md#frag-487e52dd)
-- [`New.Data.exists_eq_zero_of_orthogonal_gridLevelForms`](20-New.Data.exists_eq_zero_of_orthogonal_gridLevelForms.md#frag-698bc3f9)
-- [`New.Exchange.norm_le_half_of_firstMinimum_lt`](10-New.Exchange.norm_le_half_of_firstMinimum_lt.md#frag-7109156f)
-- [`New.Exchange.HasDeepLevelSizes.sq_le_pow_mul_firstMinimum`](06-New.Exchange.HasDeepLevelSizes.sq_le_pow_mul_firstMinimum.md#frag-74f951ac)
+- [`New.Exchange.HasDeepLevelSizes.sixteen_le`, `New.Exchange.HasDeepLevelSizes.beta_le_m`](04-New.Exchange.HasDeepLevelSizes.sixteen_le-and-1-more.md#frag-6cfae239)
 - [`New.Exchange.HasDeepLevelSizes.pow_places_le_div`](05-New.Exchange.HasDeepLevelSizes.pow_places_le_div.md#frag-75502308)
+- [`New.Exchange.HasDeepLevelSizes.sq_le_pow_mul_firstMinimum`](06-New.Exchange.HasDeepLevelSizes.sq_le_pow_mul_firstMinimum.md#frag-74f951ac)
 - [`New.Exchange.integral_typeKernelMajorant_le`](08-New.Exchange.integral_typeKernelMajorant_le.md#frag-962d17bc)
+- [`New.Exchange.norm_typeKernel_inv_mul_sub_le`](09-New.Exchange.norm_typeKernel_inv_mul_sub_le.md#frag-487e52dd)
+- [`New.Exchange.norm_le_half_of_firstMinimum_lt`](10-New.Exchange.norm_le_half_of_firstMinimum_lt.md#frag-7109156f)
 - [`New.Exchange.norm_realConv_translatedCoeff_le`](12-New.Exchange.norm_realConv_translatedCoeff_le.md#frag-d8188bdb)
+- [`New.Exchange.norm_le_half_of_le_firstMinimum`](16-New.Exchange.norm_le_half_of_le_firstMinimum.md#frag-33abc42a)
 - [`New.Exchange.eq_zero_of_petersson_translate_eq_zero`](17-New.Exchange.eq_zero_of_petersson_translate_eq_zero.md#frag-d83fc392)
+- [`New.Data.exists_eq_zero_of_orthogonal_gridLevelForms`](20-New.Data.exists_eq_zero_of_orthogonal_gridLevelForms.md#frag-698bc3f9)
 <!-- /frag:links -->
 
 <a id="frag-86849234"></a>
 ## 1 · `New.Exchange.HasDeepLevelSizes` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f7389a37e52a noted=f7389a37e52a -->

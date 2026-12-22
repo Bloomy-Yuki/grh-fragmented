@@ -41,18 +41,18 @@ content_hash: b944aeb73108
 - [`isCompact_stdLevel`](../../Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-bd9884a0) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`exists_compact_parabolic_normal_form`](../../../SiegelWeil/Formula/WeilRange.lean/03-exists_compact_parabolic_normal_form.md#frag-09f018d6) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`New.Exchange.centreCoeff_eq_zero_of_not_representedBy`](../../../../New/Determinant/Exchange/NegativeIndices.lean/15-New.Exchange.centreCoeff_eq_zero_of_not_representedBy.md#frag-343d8f44) · `src/New/Determinant/Exchange/NegativeIndices.lean`
-- [`New.Exchange.integral_theta_pairWeil_stabilizer_eq_zero`](../../../../New/Determinant/Exchange/NegativeIndices.lean/13-New.Exchange.integral_theta_pairWeil_stabilizer_eq_zero.md#frag-39509f56) · `src/New/Determinant/Exchange/NegativeIndices.lean`
-- [`instance : CompactSpace (maxCompact E t)`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/02-instance-CompactSpace-maxCompact-E-t.md#frag-f7941f64) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 - [`exists_zeroTerm_normalisedTorus_le`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/28-exists_zeroTerm_normalisedTorus_le.md#frag-fdc354bc) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`exists_compact_parabolic_normal_form`](../../../SiegelWeil/Formula/WeilRange.lean/03-exists_compact_parabolic_normal_form.md#frag-09f018d6) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`instance : CompactSpace (maxCompact E t)`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/02-instance-CompactSpace-maxCompact-E-t.md#frag-f7941f64) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`New.Exchange.integral_theta_pairWeil_stabilizer_eq_zero`](../../../../New/Determinant/Exchange/NegativeIndices.lean/13-New.Exchange.integral_theta_pairWeil_stabilizer_eq_zero.md#frag-39509f56) · `src/New/Determinant/Exchange/NegativeIndices.lean`
+- [`New.Exchange.centreCoeff_eq_zero_of_not_representedBy`](../../../../New/Determinant/Exchange/NegativeIndices.lean/15-New.Exchange.centreCoeff_eq_zero_of_not_representedBy.md#frag-343d8f44) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 <!-- /frag:links -->
 
 <a id="frag-bf193208"></a>
 ## 1 · `New.isCompact_maxCompact` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5951c464900e noted=5951c464900e -->

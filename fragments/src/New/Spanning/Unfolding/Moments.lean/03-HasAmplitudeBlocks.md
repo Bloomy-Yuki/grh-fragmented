@@ -41,19 +41,19 @@ content_hash: 2f47cef8273f
 - [`unipotentCovolume`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sq_le`](24-HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sq_le.md#frag-142b9de1)
-- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_besselTranslate_sq`](18-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_besselTranslate_sq.md#frag-1ad47d01)
-- [`HasAmplitudeBlocks.hilbertSchmidtNorm_one_sub_piTensorElem_comp_sq_le`](39-HasAmplitudeBlocks.hilbertSchmidtNorm_one_sub_piTensorElem_c.md#frag-26446017)
-- [`HasAmplitudeBlocks.hilbertSchmidtNorm_asAlgebraHom_comp_sq_le`](37-HasAmplitudeBlocks.hilbertSchmidtNorm_asAlgebraHom_comp_sq_l.md#frag-2c12c36e)
-- [`HasAmplitudeBlocks.hilbertSchmidtNorm_adjoint_comp_sq_le`](23-HasAmplitudeBlocks.hilbertSchmidtNorm_adjoint_comp_sq_le.md#frag-365bb41f)
 - [`hasAmplitudeBlocks_smul_of_inner_eq`](04-hasAmplitudeBlocks_smul_of_inner_eq.md#frag-3c27b6af)
-- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le`](21-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le.md#frag-534c132b)
-- [`HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sub_besselTranslate_sq_le`](19-HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sub_besselTranslat.md#frag-80be0429)
-- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sum_smul_sub_besselTranslate_sq_le`](25-HasAmplitudeBlocks.hilbertSchmidtNorm_sum_smul_sub_besselTra.md#frag-8d152bee)
-- [`HasAmplitudeBlocks.adjoint_comp_rep_mul_left`](17-HasAmplitudeBlocks.adjoint_comp_rep_mul_left.md#frag-8e4089e4)
-- [`HasAmplitudeBlocks.rep_comp_eq_comp_besselTranslate`](16-HasAmplitudeBlocks.rep_comp_eq_comp_besselTranslate.md#frag-99032eab)
 - [`HasAmplitudeBlocks.hilbertSchmidtNorm_sq_eq_secondMoment`](05-HasAmplitudeBlocks.hilbertSchmidtNorm_sq_eq_secondMoment.md#frag-ae902db9)
 - [`HasAmplitudeBlocks.adjoint_comp_rep_mul_right`](15-HasAmplitudeBlocks.adjoint_comp_rep_mul_right.md#frag-b9b02f7d)
+- [`HasAmplitudeBlocks.rep_comp_eq_comp_besselTranslate`](16-HasAmplitudeBlocks.rep_comp_eq_comp_besselTranslate.md#frag-99032eab)
+- [`HasAmplitudeBlocks.adjoint_comp_rep_mul_left`](17-HasAmplitudeBlocks.adjoint_comp_rep_mul_left.md#frag-8e4089e4)
+- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_besselTranslate_sq`](18-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_besselTranslate_sq.md#frag-1ad47d01)
+- [`HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sub_besselTranslate_sq_le`](19-HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sub_besselTranslat.md#frag-80be0429)
+- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le`](21-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le.md#frag-534c132b)
+- [`HasAmplitudeBlocks.hilbertSchmidtNorm_adjoint_comp_sq_le`](23-HasAmplitudeBlocks.hilbertSchmidtNorm_adjoint_comp_sq_le.md#frag-365bb41f)
+- [`HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sq_le`](24-HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sq_le.md#frag-142b9de1)
+- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sum_smul_sub_besselTranslate_sq_le`](25-HasAmplitudeBlocks.hilbertSchmidtNorm_sum_smul_sub_besselTra.md#frag-8d152bee)
+- [`HasAmplitudeBlocks.hilbertSchmidtNorm_asAlgebraHom_comp_sq_le`](37-HasAmplitudeBlocks.hilbertSchmidtNorm_asAlgebraHom_comp_sq_l.md#frag-2c12c36e)
+- [`HasAmplitudeBlocks.hilbertSchmidtNorm_one_sub_piTensorElem_comp_sq_le`](39-HasAmplitudeBlocks.hilbertSchmidtNorm_one_sub_piTensorElem_c.md#frag-26446017)
 - [`HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp`](40-HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp.md#frag-e235d8ec)
 <!-- /frag:links -->
 
@@ -61,7 +61,7 @@ content_hash: 2f47cef8273f
 ## 1 · `HasAmplitudeBlocks` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2733443d16ae noted=2733443d16ae -->

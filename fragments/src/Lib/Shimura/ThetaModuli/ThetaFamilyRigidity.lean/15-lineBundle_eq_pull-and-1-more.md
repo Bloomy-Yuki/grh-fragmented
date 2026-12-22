@@ -45,9 +45,9 @@ content_hash: f5b617b4dbf6
 
 **Used by:**
 - [`IsTwistedReduction.pull_picClass_eq_nsmul`](../../CongruenceRelation/HeckeNeighbours.lean/25-IsTwistedReduction.pull_picClass_eq_nsmul.md#frag-2420d7fb) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`isLinear_and_pairing_eq_of_reduction`](../../Deformation/TangentBound.lean/08-isLinear_and_pairing_eq_of_reduction.md#frag-9a0c2a08) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-29ffcf85) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/09-New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPul.md#frag-3851083f) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`isLinear_and_pairing_eq_of_reduction`](../../Deformation/TangentBound.lean/08-isLinear_and_pairing_eq_of_reduction.md#frag-9a0c2a08) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`FullLevelStructure.exists_pullback`](26-FullLevelStructure.exists_pullback.md#frag-92c3fcda)
 <!-- /frag:links -->
 

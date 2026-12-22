@@ -39,29 +39,29 @@ content_hash: cd28fbfb8211
 - [`linSubst`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-a4ccc598) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`dualOperator_mulVec_mem_smul`](45-dualOperator_mulVec_mem_smul.md#frag-1106f39f)
-- [`letterRep_mul_frobContraction`](../AveragingMap.lean/13-letterRep_mul_frobContraction.md#frag-1730345d) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`partialAverage_univ_mulVec_mem_defectConditions`](../AveragingMap.lean/23-partialAverage_univ_mulVec_mem_defectConditions.md#frag-1ac677b0) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`map_contractOtherCopies`](../AveragingMap.lean/15-map_contractOtherCopies.md#frag-2c5d58d5) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`evalAtOne_conjSubst`](12-evalAtOne_conjSubst.md#frag-4a34fea0)
-- [`IsAverage`](16-IsAverage.md#frag-75d92545)
+- [`letterRep_mul_frobContraction`](../AveragingMap.lean/13-letterRep_mul_frobContraction.md#frag-590620cc) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`map_contractOtherCopies`](../AveragingMap.lean/15-map_contractOtherCopies.md#frag-68672214) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`conjSubst_contractOtherCopies_one`](../AveragingMap.lean/17-conjSubst_contractOtherCopies_one.md#frag-9be340ea) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
 - [`abs_weight_div_sub_defect_le`](../AveragingMap.lean/19-abs_weight_div_sub_defect_le.md#frag-8163851d) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`conjSubst_diagGL_zpow_monomial`](14-conjSubst_diagGL_zpow_monomial.md#frag-8bf68885)
-- [`pow_dvd_pairing_partialAverage_insert_sub`](../AveragingMap.lean/24-pow_dvd_pairing_partialAverage_insert_sub.md#frag-95d4881e) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`conjSubst_contractOtherCopies_one`](../AveragingMap.lean/17-conjSubst_contractOtherCopies_one.md#frag-997c6015) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`largeWeightTrace_mem`](48-largeWeightTrace_mem.md#frag-a25f464b)
-- [`conjSubst_diagGL_X`](09-conjSubst_diagGL_X.md#frag-a955fd10)
-- [`apply_monomial_eq_zero_of_weight_ne`](15-apply_monomial_eq_zero_of_weight_ne.md#frag-baf528d4)
-- [`dualOperator_conjSubst`](30-dualOperator_conjSubst.md#frag-c181e445)
-- [`averagePart_conjSubst`](42-averagePart_conjSubst.md#frag-e6cfa7a5)
 - [`lt_weight_and_lt_defect_of_not_dvd_coeff_contractOtherCopies`](../AveragingMap.lean/20-lt_weight_and_lt_defect_of_not_dvd_coeff_contractOtherCopies.md#frag-f6875209) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`partialAverage_univ_mulVec_mem_defectConditions`](../AveragingMap.lean/23-partialAverage_univ_mulVec_mem_defectConditions.md#frag-1ac677b0) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`pow_dvd_pairing_partialAverage_insert_sub`](../AveragingMap.lean/24-pow_dvd_pairing_partialAverage_insert_sub.md#frag-95d4881e) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`conjSubst_diagGL_X`](09-conjSubst_diagGL_X.md#frag-a955fd10)
+- [`evalAtOne_conjSubst`](12-evalAtOne_conjSubst.md#frag-4a34fea0)
+- [`conjSubst_diagGL_zpow_monomial`](14-conjSubst_diagGL_zpow_monomial.md#frag-8bf68885)
+- [`apply_monomial_eq_zero_of_weight_ne`](15-apply_monomial_eq_zero_of_weight_ne.md#frag-baf528d4)
+- [`IsAverage`](16-IsAverage.md#frag-75d92545)
+- [`dualOperator_conjSubst`](30-dualOperator_conjSubst.md#frag-e1e3fc4e)
+- [`averagePart_conjSubst`](42-averagePart_conjSubst.md#frag-ee491f28)
+- [`dualOperator_mulVec_mem_smul`](45-dualOperator_mulVec_mem_smul.md#frag-cfa3c872)
+- [`largeWeightTrace_mem`](48-largeWeightTrace_mem.md#frag-a25f464b)
 <!-- /frag:links -->
 
 <a id="frag-39215138"></a>
 ## 1 · `conjSubst` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b4898ea73e34 noted=b4898ea73e34 -->

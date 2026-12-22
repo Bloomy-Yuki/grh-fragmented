@@ -54,7 +54,7 @@ content_hash: 549c334c00ce
 ## 1 · `KummerChart.hasCupExponent_any_pattern` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=73d03da09a77 noted=73d03da09a77 -->

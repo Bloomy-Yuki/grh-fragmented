@@ -41,20 +41,20 @@ content_hash: cf21d1170318
 **Used by:**
 - [`H.push_bijective_of_points`](../DenseSubfunctors.lean/16-H.push_bijective_of_points.md#frag-0c5743a3) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`HasPartitions.eq_zero_of_zero_ring`](../DenseSubfunctors.lean/21-HasPartitions.eq_zero_of_zero_ring.md#frag-0e6e9bfc) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
-- [`HodgeTatePair.hasPartitions_scalarCoeff`](../../../PadicComparison/HodgeTate/Map.lean/36-HodgeTatePair.hasPartitions_scalarCoeff.md#frag-1b1e265e) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`HasPartitions.isCohomDense_partition`](../DenseSubfunctors.lean/23-HasPartitions.isCohomDense_partition.md#frag-40e0bfd6) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`HasPartitions.hasZariskiDescent`](../DenseSubfunctors.lean/24-HasPartitions.hasZariskiDescent.md#frag-4c519938) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`hasPartitions_locConstCoeff`](../DenseSubfunctors.lean/28-hasPartitions_locConstCoeff.md#frag-74af6021) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`hasZariskiDescent_genericOver`](../../../PadicComparison/HodgeTate/GenericFibre.lean/27-hasZariskiDescent_genericOver.md#frag-98e896db) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
-- [`hasPartitions_periodAlg`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/06-hasPartitions_periodAlg.md#frag-ab288656) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`hasPartitions_genericCoeff`](../../../PadicComparison/HodgeTate/Map.lean/35-hasPartitions_genericCoeff.md#frag-e92311e5) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`HodgeTatePair.hasPartitions_scalarCoeff`](../../../PadicComparison/HodgeTate/Map.lean/36-HodgeTatePair.hasPartitions_scalarCoeff.md#frag-1b1e265e) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`hasPartitions_periodAlg`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/06-hasPartitions_periodAlg.md#frag-ab288656) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-387b19aa"></a>
 ## 1 · `HasPartitions` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ff42a13524cb noted=ff42a13524cb -->

@@ -48,9 +48,9 @@ content_hash: 80ae9f4a285c
 - [`integral_pairTheta_radicalCentre_mul`](14-integral_pairTheta_radicalCentre_mul.md#frag-ddf8c388)
 
 **Used by:**
-- [`New.Exchange.centreCoeff_eq_zero_of_not_representedBy`](../../../../New/Determinant/Exchange/NegativeIndices.lean/15-New.Exchange.centreCoeff_eq_zero_of_not_representedBy.md#frag-343d8f44) · `src/New/Determinant/Exchange/NegativeIndices.lean`
-- [`centreCoeff_thetaIntegral_localDatum_eq_zero`](../../../../New/Determinant/Exchange/LargeTriple.lean/08-centreCoeff_thetaIntegral_localDatum_eq_zero.md#frag-ba896c39) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`centreCoeff_eq_integral_ratStabilizer`](16-centreCoeff_eq_integral_ratStabilizer.md#frag-cb376419)
+- [`centreCoeff_thetaIntegral_localDatum_eq_zero`](../../../../New/Determinant/Exchange/LargeTriple.lean/08-centreCoeff_thetaIntegral_localDatum_eq_zero.md#frag-ba896c39) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`New.Exchange.centreCoeff_eq_zero_of_not_representedBy`](../../../../New/Determinant/Exchange/NegativeIndices.lean/15-New.Exchange.centreCoeff_eq_zero_of_not_representedBy.md#frag-343d8f44) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 <!-- /frag:links -->
 
 <a id="frag-02d9680c"></a>

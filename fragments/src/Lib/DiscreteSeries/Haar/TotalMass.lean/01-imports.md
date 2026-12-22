@@ -35,16 +35,17 @@ content_hash: 72bd35b4c642
 <!-- frag:links -->
 **Source:** [`src/Lib/DiscreteSeries/Haar/TotalMass.lean` L2–56](../../../../../../src/Lib/DiscreteSeries/Haar/TotalMass.lean#L2-L56) · **File overview:** [TotalMass.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Witt/WittTheorem.lean`](../../../Adelic/Witt/WittTheorem.lean/README.md)
+- [`src/Lib/DiscreteSeries/Haar/GramPolar.lean`](../GramPolar.lean/README.md)
+- [`src/Lib/General/Analysis/PackingAndSobolev.lean`](../../../General/Analysis/PackingAndSobolev.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-0dc790ab"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8cb457f4f468 noted=8cb457f4f468 -->
@@ -57,10 +58,7 @@ import Lib.General.Analysis.PackingAndSobolev
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-ee27ec72"></a>

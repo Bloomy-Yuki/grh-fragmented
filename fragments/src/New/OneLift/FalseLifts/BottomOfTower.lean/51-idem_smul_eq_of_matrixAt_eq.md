@@ -45,15 +45,15 @@ content_hash: 8212d25d2ca0
 - [`idem_of_notMem`](../../../../Lib/Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-cc3a712f) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`exists_leftMul_eq_and_blockAction_eq`](79-exists_leftMul_eq_and_blockAction_eq.md#frag-640e647b)
 - [`exists_leftMul_eq_of_translatedBlockFn_ne_zero`](54-exists_leftMul_eq_of_translatedBlockFn_ne_zero.md#frag-d48a33dc)
+- [`exists_leftMul_eq_and_blockAction_eq`](79-exists_leftMul_eq_and_blockAction_eq.md#frag-640e647b)
 <!-- /frag:links -->
 
 <a id="frag-ec1fcac0"></a>
 ## 1 · `idem_smul_eq_of_matrixAt_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=91c2f97804ec noted=91c2f97804ec -->

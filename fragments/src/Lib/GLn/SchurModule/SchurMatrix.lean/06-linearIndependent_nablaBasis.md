@@ -41,12 +41,12 @@ content_hash: e8805c0e109e
 - [`linearIndependent_basisTableau`](04-isTableauBasis_epsilon-and-2-more.md#frag-188ed2b2)
 
 **Used by:**
-- [`GL.nablaCombination_injective`](11-GL.nablaCombination_injective.md#frag-2b912cdf)
-- [`New.Data.exists_log_norm_inner_trivialLift_eq`](../../../../New/OneLift/HeckeValues/AlgebraicPartSize.lean/09-New.Data.exists_log_norm_inner_trivialLift_eq.md#frag-517426db) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
-- [`GL.linearIndependent_nablaBasis_mul_detPow`](13-sum_coords_nablaBasis-and-1-more.md#frag-69bf2537)
 - [`exists_toPoly_eq_sum_multinomialMonomial`](../GramMatrix.lean/12-exists_toPoly_eq_sum_multinomialMonomial.md#frag-815e3259) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`exists_equiv_schur_one_row_eq_symPowMatrix`](41-exists_equiv_schur_one_row_eq_symPowMatrix.md#frag-8202d604)
+- [`GL.nablaCombination_injective`](11-GL.nablaCombination_injective.md#frag-2b912cdf)
+- [`GL.linearIndependent_nablaBasis_mul_detPow`](13-sum_coords_nablaBasis-and-1-more.md#frag-69bf2537)
 - [`tableau_col_injective`](30-tableau_col_injective.md#frag-d800a96c)
+- [`exists_equiv_schur_one_row_eq_symPowMatrix`](41-exists_equiv_schur_one_row_eq_symPowMatrix.md#frag-8202d604)
+- [`New.Data.exists_log_norm_inner_trivialLift_eq`](../../../../New/OneLift/HeckeValues/AlgebraicPartSize.lean/09-New.Data.exists_log_norm_inner_trivialLift_eq.md#frag-517426db) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-b7001bae"></a>

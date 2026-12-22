@@ -40,8 +40,8 @@ content_hash: 558f71159857
 - [`IsFilteredColimit`](02-IsFilteredColimit-and-2-more.md#frag-e3abdea3)
 
 **Used by:**
-- [`IsCohomContinuous.isFilteredColimit_antitoneFamily`](26-IsCohomContinuous.isFilteredColimit_antitoneFamily.md#frag-167a07af)
 - [`continuousUpTo_locConstCoeff`](13-continuousUpTo_locConstCoeff.md#frag-82a80f09)
+- [`IsCohomContinuous.isFilteredColimit_antitoneFamily`](26-IsCohomContinuous.isFilteredColimit_antitoneFamily.md#frag-167a07af)
 - [`IsCohomContinuous.isFilteredColimit_adjoin`](28-IsCohomContinuous.isFilteredColimit_adjoin.md#frag-8483e76d)
 <!-- /frag:links -->
 

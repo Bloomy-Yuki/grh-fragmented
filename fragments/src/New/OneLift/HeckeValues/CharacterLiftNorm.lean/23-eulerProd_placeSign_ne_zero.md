@@ -49,7 +49,7 @@ content_hash: b137ec1a4e6b
 ## 1 · `eulerProd_placeSign_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0982f1428d49 noted=0982f1428d49 -->

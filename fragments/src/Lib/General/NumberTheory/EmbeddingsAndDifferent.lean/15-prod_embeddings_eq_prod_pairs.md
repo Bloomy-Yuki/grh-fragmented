@@ -40,24 +40,24 @@ content_hash: 6b11e44a6cb6
 - [`PlaceEmbedding`](../../../Adelic/Adeles/Basic.lean/02-PlaceEmbedding.md#frag-52b243d0) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`New.Variety.exists_twistedWeylRep_scalar`](../../../Shimura/Transfer/WeightOccurs.lean/19-New.Variety.exists_twistedWeylRep_scalar.md#frag-02135556) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
-- [`New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq`](../../../Shimura/Transfer/WeightOccurs.lean/06-New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq.md#frag-034b81a0) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
-- [`eval_localTerm_eq_mul_det`](../../../Shimura/Uniformisation/BallModel.lean/25-eval_localTerm_eq_mul_det.md#frag-298ee338) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`IsHeckeOfType.toAlgebraic`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/09-IsHeckeOfType.toAlgebraic.md#frag-af5ebf62) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
 - [`norm_padic_eq_prod`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/18-norm_padic_eq_prod.md#frag-6dffef3e) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
-- [`relIndex_comap_one_sub_two_smul`](../../../Shimura/Transfer/Lefschetz.lean/04-relIndex_comap_one_sub_two_smul.md#frag-7cb0465d) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 - [`exists_chiFin_pow_eq_prod`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/21-exists_chiFin_pow_eq_prod.md#frag-a1023ab7) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
 - [`norm_map_chiFin`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/22-norm_map_chiFin.md#frag-aebc74b5) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
-- [`IsHeckeOfType.toAlgebraic`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/09-IsHeckeOfType.toAlgebraic.md#frag-af5ebf62) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
 - [`New.GaloisRep.Attached.exists_det_eq_avatar`](../../../GaloisRep/Main/AttachedRepresentations.lean/20-New.GaloisRep.Attached.exists_det_eq_avatar.md#frag-b08207ea) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
-- [`New.Variety.weightRep_entryConj_eq_twistedWeylRep`](../../../Shimura/Transfer/WeightOccurs.lean/18-New.Variety.weightRep_entryConj_eq_twistedWeylRep.md#frag-b569be18) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`relIndex_comap_one_sub_two_smul`](../../../Shimura/Transfer/Lefschetz.lean/04-relIndex_comap_one_sub_two_smul.md#frag-7cb0465d) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq`](../../../Shimura/Transfer/WeightOccurs.lean/06-New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq.md#frag-034b81a0) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`New.Variety.mul_trace_weylRep_eq_prod_rootCoeffEval`](../../../Shimura/Transfer/WeightOccurs.lean/12-New.Variety.mul_trace_weylRep_eq_prod_rootCoeffEval.md#frag-c1cdf17f) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`New.Variety.weightRep_entryConj_eq_twistedWeylRep`](../../../Shimura/Transfer/WeightOccurs.lean/18-New.Variety.weightRep_entryConj_eq_twistedWeylRep.md#frag-b569be18) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`New.Variety.exists_twistedWeylRep_scalar`](../../../Shimura/Transfer/WeightOccurs.lean/19-New.Variety.exists_twistedWeylRep_scalar.md#frag-02135556) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`eval_localTerm_eq_mul_det`](../../../Shimura/Uniformisation/BallModel.lean/25-eval_localTerm_eq_mul_det.md#frag-298ee338) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-85035bcb"></a>
 ## 1 · `prod_embeddings_eq_prod_pairs` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f2ca718ccf39 noted=f2ca718ccf39 -->

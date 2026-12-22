@@ -44,16 +44,16 @@ content_hash: 0566dc2657fe
 - [`dualTorsion_le_levelTorsion`](../PELThetaTori.lean/06-dualTorsion_le_levelTorsion.md#frag-3f257321) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
 **Used by:**
+- [`hasPeakCharts_of_hasGoodReduction`](05-hasPeakCharts_of_hasGoodReduction.md#frag-d4faf784)
 - [`exists_isCutOutAt_and_hasPeakCharts`](06-exists_isCutOutAt_and_hasPeakCharts.md#frag-6123756c)
 - [`exists_hasThetaFibres`](17-exists_hasThetaFibres.md#frag-a78ee850)
-- [`hasPeakCharts_of_hasGoodReduction`](05-hasPeakCharts_of_hasGoodReduction.md#frag-d4faf784)
 <!-- /frag:links -->
 
 <a id="frag-b2cd7928"></a>
 ## 1 · `HasPeakCharts` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=acf3a8716c16 noted=acf3a8716c16 -->

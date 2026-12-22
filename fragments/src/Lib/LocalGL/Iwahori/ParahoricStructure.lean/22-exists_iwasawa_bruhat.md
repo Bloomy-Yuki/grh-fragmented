@@ -44,9 +44,9 @@ content_hash: ebda23312772
 - [`v_diag_eq_one_of_mem_proIwahori`](20-transvectionGL_mem_proIwahori-and-2-more.md#frag-428768ab)
 
 **Used by:**
+- [`exists_unipotent_conj_mem_proIwahori`](24-exists_unipotent_conj_mem_proIwahori.md#frag-b7d35c44)
 - [`IsExponent.apply_diagGL_apply_diagGL_mul_permGL`](../QuadraticRelation.lean/16-IsExponent.apply_diagGL_apply_diagGL_mul_permGL.md#frag-6b77eaaa) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
 - [`IsExponent.eventually_apply_diagGL_pow_eq_zero`](../SortedExponents.lean/16-IsExponent.eventually_apply_diagGL_pow_eq_zero.md#frag-7a5c7356) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`exists_unipotent_conj_mem_proIwahori`](24-exists_unipotent_conj_mem_proIwahori.md#frag-b7d35c44)
 <!-- /frag:links -->
 
 <a id="frag-e1057ac8"></a>

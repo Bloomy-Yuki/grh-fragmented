@@ -40,19 +40,19 @@ content_hash: 46d1aa75b2df
 
 **Used by:**
 - [`liftsNeighbours_middleDoubleLift`](../AdmissibleEvaluation.lean/25-liftsNeighbours_middleDoubleLift.md#frag-11d4cdc2) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`matchesDenominators_lastDoubleLift`](../AdmissibleEvaluation.lean/29-matchesDenominators_lastDoubleLift.md#frag-34190d29) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`lastDoubleLift`](53-lastDoubleLift.md#frag-3857ca3d)
-- [`liftsNeighbours_lastDoubleLift`](../AdmissibleEvaluation.lean/28-liftsNeighbours_lastDoubleLift.md#frag-8a136d8d) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`middleDoubleLift`](52-middleDoubleLift.md#frag-b5d2fb36)
 - [`matchesDenominators_middleDoubleLift`](../AdmissibleEvaluation.lean/26-matchesDenominators_middleDoubleLift.md#frag-e0d050b0) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`liftsNeighbours_lastDoubleLift`](../AdmissibleEvaluation.lean/28-liftsNeighbours_lastDoubleLift.md#frag-8a136d8d) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`matchesDenominators_lastDoubleLift`](../AdmissibleEvaluation.lean/29-matchesDenominators_lastDoubleLift.md#frag-34190d29) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 - [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be)
+- [`middleDoubleLift`](52-middleDoubleLift.md#frag-b5d2fb36)
+- [`lastDoubleLift`](53-lastDoubleLift.md#frag-3857ca3d)
 <!-- /frag:links -->
 
 <a id="frag-5d321dd4"></a>
 ## 1 · `HasConsecutiveStrings` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=76790fd51f57 noted=76790fd51f57 -->

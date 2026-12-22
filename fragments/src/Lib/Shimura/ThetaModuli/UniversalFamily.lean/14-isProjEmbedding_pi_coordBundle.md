@@ -43,16 +43,16 @@ content_hash: d7c527179758
 - [`_root_.New.isProjEmbedding_projSpace`](../../../General/Geometry/ProjectiveSpace.lean/30-_root_.New.isProjEmbedding_projSpace.md#frag-0ccbd42c) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
-- [`holomorphicAt_uniformisation`](19-holomorphicAt_uniformisation.md#frag-3f2dd963)
-- [`holomorphicAt_complexPoint`](18-holomorphicAt_complexPoint.md#frag-7b37b75c)
 - [`exists_hasThetaFibres`](17-exists_hasThetaFibres.md#frag-a78ee850)
+- [`holomorphicAt_complexPoint`](18-holomorphicAt_complexPoint.md#frag-7b37b75c)
+- [`holomorphicAt_uniformisation`](19-holomorphicAt_uniformisation.md#frag-3f2dd963)
 <!-- /frag:links -->
 
 <a id="frag-84934007"></a>
 ## 1 · `isProjEmbedding_pi_coordBundle` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7aaecb5b1e6e noted=7aaecb5b1e6e -->

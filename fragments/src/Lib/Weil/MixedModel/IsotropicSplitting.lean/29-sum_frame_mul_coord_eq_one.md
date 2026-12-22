@@ -44,15 +44,15 @@ content_hash: 38f22bb56a15
 **Used by:**
 - [`New.Exchange.IsAutFunction.apply_eq_apply_one`](../../../SiegelWeil/Formula/StrongApproximation.lean/04-New.Exchange.IsAutFunction.apply_eq_apply_one.md#frag-0bee8a02) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
 - [`framePoint_lineTermSplitting_diag`](../../../SiegelWeil/Tower/TestVector.lean/19-framePoint_lineTermSplitting_diag.md#frag-1997215a) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
-- [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`det_eq_divStar_mul`](../../DualPair/MixedModel.lean/14-det_eq_divStar_mul.md#frag-4124ebbe) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`levi`](33-levi.md#frag-58054cbb)
-- [`beta_eq_coords`](../RealTheta.lean/14-beta_eq_coords.md#frag-6b774123) · `src/Lib/Weil/MixedModel/RealTheta.lean`
-- [`exists_eq_radicalElement_mul_levi`](46-exists_eq_radicalElement_mul_levi.md#frag-89bc7793)
-- [`kAdelic_mul_kCoord_mul_kAdelic`](../ZeroTerm.lean/09-kAdelic_mul_kCoord_mul_kAdelic.md#frag-8b8d1bd7) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`isMixedLaw_comp_rho`](../RealTheta.lean/15-isMixedLaw_comp_rho.md#frag-babc78cf) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`eq_of_mul_kAdelic_of_mul_iAdelic_of_mul_lAdelic`](45-eq_of_mul_kAdelic_of_mul_iAdelic_of_mul_lAdelic.md#frag-d9151d90)
+- [`exists_eq_radicalElement_mul_levi`](46-exists_eq_radicalElement_mul_levi.md#frag-89bc7793)
+- [`beta_eq_coords`](../RealTheta.lean/14-beta_eq_coords.md#frag-6b774123) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`isMixedLaw_comp_rho`](../RealTheta.lean/15-isMixedLaw_comp_rho.md#frag-babc78cf) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`adaptedFrame`](../Slices.lean/20-adaptedFrame.md#frag-f66309bc) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`kAdelic_mul_kCoord_mul_kAdelic`](../ZeroTerm.lean/09-kAdelic_mul_kCoord_mul_kAdelic.md#frag-8b8d1bd7) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-4b92c539"></a>

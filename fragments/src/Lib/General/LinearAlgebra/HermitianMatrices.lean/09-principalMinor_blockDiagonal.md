@@ -40,15 +40,15 @@ content_hash: 942f771fff7a
 - [`principalMinor_eq_det`](07-principalMinor_eq_det.md#frag-6d9ef95e)
 
 **Used by:**
-- [`principalMinor_kronecker_one`](../../../Weil/Fock/OscillatorPair.lean/26-principalMinor_kronecker_one.md#frag-8ec980b4) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 - [`realPairWeil_polyVector`](../../../Weil/DualPair/WeilAction.lean/29-realPairWeil_polyVector.md#frag-a0e2d909) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`principalMinor_kronecker_one`](../../../Weil/Fock/OscillatorPair.lean/26-principalMinor_kronecker_one.md#frag-8ec980b4) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-968f327c"></a>
 ## 1 · `principalMinor_blockDiagonal` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2dcad5ee299c noted=2dcad5ee299c -->

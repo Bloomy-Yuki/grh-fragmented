@@ -44,19 +44,19 @@ content_hash: c4f31b662847
 - [`classCoord_conj_splitGram`](../../Unfolding/Terms.lean/25-classCoord_conj_splitGram.md#frag-a68e1812) · `src/New/Spanning/Unfolding/Terms.lean`
 
 **Used by:**
-- [`HasLevelLifts.discriminant_sq_le`](../Cut.lean/12-HasLevelLifts.discriminant_sq_le.md#frag-0a6f8d2a) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`one_le_pairDiscriminant`](../Gain.lean/29-one_le_pairDiscriminant.md#frag-22cab543) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`commonPart`, `pairLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-33f826c6) · `src/New/Spanning/RemainingTerms/Data.lean`
-- [`complementLattice`](../FrameParts.lean/22-complementLattice.md#frag-4557c5aa) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`isIntMatrix_conjTranspose_mul_of_classCoordX₀`](../Data.lean/06-isIntMatrix_conjTranspose_mul_of_classCoordX0.md#frag-5f22be7e) · `src/New/Spanning/RemainingTerms/Data.lean`
 - [`latticeDisc`](21-frameMiddle-and-9-more.md#frag-6edcf477)
-- [`sub_one_mulVec_mem_colSpan_isotropicFramePair`](../Gain.lean/23-sub_one_mulVec_mem_colSpan_isotropicFramePair.md#frag-917a5202) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`one_le_latticeDisc`](../Data.lean/07-one_le_latticeDisc.md#frag-a32bfac8) · `src/New/Spanning/RemainingTerms/Data.lean`
-- [`HasCellRank.exists_isLatticeTranslate`](../SchurOrbit.lean/17-HasCellRank.exists_isLatticeTranslate.md#frag-bca6b809) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`submoduleIndex_termLattice`](../Cut.lean/09-submoduleIndex_termLattice.md#frag-d8680861) · `src/New/Spanning/RemainingTerms/Cut.lean`
 - [`isIntegral_conjTranspose_mul`](../ColumnLattice.lean/09-isIntegral_conjTranspose_mul.md#frag-d9556f61) · `src/New/Spanning/RemainingTerms/ColumnLattice.lean`
-- [`coe_mem_complementLattice`](../FrameParts.lean/23-coe_mem_complementLattice-and-1-more.md#frag-da5fba8f) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`submoduleIndex_termLattice`](../Cut.lean/09-submoduleIndex_termLattice.md#frag-d8680861) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`HasLevelLifts.discriminant_sq_le`](../Cut.lean/12-HasLevelLifts.discriminant_sq_le.md#frag-cfdfd395) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`commonPart`, `pairLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-33f826c6) · `src/New/Spanning/RemainingTerms/Data.lean`
+- [`isIntMatrix_conjTranspose_mul_of_classCoordX₀`](../Data.lean/06-isIntMatrix_conjTranspose_mul_of_classCoordX0.md#frag-5f22be7e) · `src/New/Spanning/RemainingTerms/Data.lean`
+- [`one_le_latticeDisc`](../Data.lean/07-one_le_latticeDisc.md#frag-a32bfac8) · `src/New/Spanning/RemainingTerms/Data.lean`
 - [`col_eq_zero_of_norm_lt_one`](../FrameCount.lean/03-col_eq_zero_of_norm_lt_one.md#frag-dbf5f8d8) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`complementLattice`](../FrameParts.lean/22-complementLattice.md#frag-4557c5aa) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`coe_mem_complementLattice`](../FrameParts.lean/23-coe_mem_complementLattice-and-1-more.md#frag-da5fba8f) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`sub_one_mulVec_mem_colSpan_isotropicFramePair`](../Gain.lean/23-sub_one_mulVec_mem_colSpan_isotropicFramePair.md#frag-c75d06a8) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`one_le_pairDiscriminant`](../Gain.lean/29-one_le_pairDiscriminant.md#frag-22cab543) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`HasCellRank.exists_isLatticeTranslate`](../SchurOrbit.lean/17-HasCellRank.exists_isLatticeTranslate.md#frag-bca6b809) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`tsum_orbit_le_of_isLatticeTranslate`](../SchurOrbit.lean/18-tsum_orbit_le_of_isLatticeTranslate.md#frag-e62a5152) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 <!-- /frag:links -->
 
@@ -64,7 +64,7 @@ content_hash: c4f31b662847
 ## 1 · `gram_classCoordX₀` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=28d8b13f022c noted=28d8b13f022c -->

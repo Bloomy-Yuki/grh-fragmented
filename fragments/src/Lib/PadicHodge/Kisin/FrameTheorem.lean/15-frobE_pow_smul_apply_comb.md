@@ -56,10 +56,10 @@ content_hash: 075b62f5afb1
 - [`FrobGal.smul_def`](../../PeriodRings/Ainf.lean/22-FrobGal.smul_def.md#frag-2ceccad9) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`exists_mem_bicommutant_of_mem_kisinModule`](29-exists_mem_bicommutant_of_mem_kisinModule.md#frag-3e72cb26)
-- [`phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms`](19-phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms.md#frag-564de797)
 - [`frobE_pow_mul_apply_smul_n`](16-frobE_pow_mul_apply_smul_n.md#frag-78ae0db1)
+- [`phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms`](19-phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms.md#frag-564de797)
 - [`pow_smul_mem_span_of_mem_valueFieldPoints`](28-pow_smul_mem_span_of_mem_valueFieldPoints.md#frag-b6e79942)
+- [`exists_mem_bicommutant_of_mem_kisinModule`](29-exists_mem_bicommutant_of_mem_kisinModule.md#frag-3e72cb26)
 <!-- /frag:links -->
 
 <a id="frag-692a693f"></a>

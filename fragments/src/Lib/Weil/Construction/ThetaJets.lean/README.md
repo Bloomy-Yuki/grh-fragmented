@@ -25,7 +25,7 @@
 | 13 | [Short theorems: `realImage_smul_apply`, `finiteImage_smul_apply`](13-realImage_smul_apply-and-1-more.md) | theorems | 257–268 | — | — | ⬜ | *not described yet* |
 | 14 | [`semichar_finiteImage`](14-semichar_finiteImage.md) | lemma | 271–318 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PolarDecomposition.lean](../../../General/LinearAlgebra/PolarDecomposition.lean/README.md) · [DimensionFormula.lean](../../../Shimura/ComplexTheta/DimensionFormula.lean/README.md) · [Defs.lean](../../DualPair/Defs.lean/README.md) · [RealTheta.lean](../../MixedModel/RealTheta.lean/README.md)
+**Uses files:** [`src/Lib/General/LinearAlgebra/PolarDecomposition.lean`](../../../General/LinearAlgebra/PolarDecomposition.lean/README.md) · [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`](../../../Shimura/ComplexTheta/DimensionFormula.lean/README.md) · [`src/Lib/Weil/DualPair/Defs.lean`](../../DualPair/Defs.lean/README.md) · [`src/Lib/Weil/MixedModel/RealTheta.lean`](../../MixedModel/RealTheta.lean/README.md)
 
-**Used by files:** [SmoothAlgebraicForms.lean](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/README.md) · [ThetaDictionary.lean](../ThetaDictionary.lean/README.md) · [Resolution.lean](../../../../New/Derivatives/FormalGroup/Resolution.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/README.md) · [`src/Lib/Weil/Construction/ThetaDictionary.lean`](../ThetaDictionary.lean/README.md) · [`src/New/Derivatives/FormalGroup/Resolution.lean`](../../../../New/Derivatives/FormalGroup/Resolution.lean/README.md)
 <!-- /frag:index -->

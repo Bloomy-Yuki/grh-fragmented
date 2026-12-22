@@ -41,8 +41,8 @@ content_hash: 2f9041048165
 - [`pderiv_mem_polyDegreeLE`, `X_mul_mem_polyDegreeLE`](36-X_mul_mem_polyDegreeLE-and-1-more.md#frag-5ef52a96)
 
 **Used by:**
-- [`mapsTo_perpInDegree`](42-mapsTo_perpInDegree.md#frag-502b963b)
 - [`fockLaplacian_eq_zero`](40-fockLaplacian_eq_zero.md#frag-e4058128)
+- [`mapsTo_perpInDegree`](42-mapsTo_perpInDegree.md#frag-502b963b)
 <!-- /frag:links -->
 
 <a id="frag-48d858f4"></a>

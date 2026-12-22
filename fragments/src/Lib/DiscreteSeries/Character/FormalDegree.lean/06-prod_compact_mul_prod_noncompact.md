@@ -41,15 +41,15 @@ content_hash: 745dc8d7ab24
 - [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 
 **Used by:**
-- [`neg_one_pow_mul_sum_integral_dsKernel`](24-neg_one_pow_mul_sum_integral_dsKernel.md#frag-3527dbc6)
 - [`formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent`](21-formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent.md#frag-f78c6e52)
+- [`neg_one_pow_mul_sum_integral_dsKernel`](24-neg_one_pow_mul_sum_integral_dsKernel.md#frag-3527dbc6)
 <!-- /frag:links -->
 
 <a id="frag-b2c9d82b"></a>
 ## 1 · `prod_compact_mul_prod_noncompact` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6777f6a00e29 noted=6777f6a00e29 -->

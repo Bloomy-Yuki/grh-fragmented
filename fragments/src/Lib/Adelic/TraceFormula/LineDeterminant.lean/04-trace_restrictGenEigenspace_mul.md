@@ -39,15 +39,15 @@ content_hash: fc34ad95b888
 - [`restrictGenEigenspace`](02-restrictGenEigenspace.md#frag-204dc49b)
 
 **Used by:**
-- [`trace_restrictGenEigenspace_eq_of_ne_zero`](10-trace_restrictGenEigenspace_eq_of_ne_zero.md#frag-17e67d7f)
 - [`trace_restrictGenEigenspace_pow_mul`](05-trace_restrictGenEigenspace_pow_mul.md#frag-cd952268)
+- [`trace_restrictGenEigenspace_eq_of_ne_zero`](10-trace_restrictGenEigenspace_eq_of_ne_zero.md#frag-17e67d7f)
 <!-- /frag:links -->
 
 <a id="frag-a7f1a88a"></a>
 ## 1 · `trace_restrictGenEigenspace_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d2151b532905 noted=d2151b532905 -->

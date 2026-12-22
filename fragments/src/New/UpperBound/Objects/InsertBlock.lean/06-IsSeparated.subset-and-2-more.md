@@ -44,11 +44,11 @@ content_hash: a61b392ef171
 - [`entries`, `block`, `rank`](03-block-and-6-more.md#frag-4fdc01e9)
 
 **Used by:**
+- [`IsSeparated.card_entries`](10-IsSeparated.card_entries.md#frag-b2dec08f)
 - [`IsParam.image_eq_union_and_sign_ne_iff`](18-IsParam.image_eq_union_and_sign_ne_iff.md#frag-06efb063)
 - [`isParam_paramV`](../Rows.lean/41-isParam_paramV.md#frag-3f9b03df) · `src/New/UpperBound/Objects/Rows.lean`
-- [`IsSeparated.card_entries`](10-IsSeparated.card_entries.md#frag-b2dec08f)
-- [`IsParam.card_le_card_insert`](17-IsParam.card_le_card_insert.md#frag-613129c3)
 - [`IsSeparated.rank_mod_two`](12-IsSeparated.rank_mod_two.md#frag-bdb68678)
+- [`IsParam.card_le_card_insert`](17-IsParam.card_le_card_insert.md#frag-613129c3)
 <!-- /frag:links -->
 
 <a id="frag-0a7620a1"></a>

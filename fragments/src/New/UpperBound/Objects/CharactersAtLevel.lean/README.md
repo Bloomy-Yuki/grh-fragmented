@@ -21,7 +21,7 @@
 | 9 | [`tensorChainLift_eq_zero_of_ramified`](09-tensorChainLift_eq_zero_of_ramified.md) | theorem | 158–175 | — | — | ⬜ | *not described yet* |
 | 10 | [`doubleLiftChain_eq_zero_of_ramified`](10-doubleLiftChain_eq_zero_of_ramified.md) | theorem | 178–214 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MarkedPrimes.lean](../../Divisibility/MarkedPrimes.lean/README.md) · [Rows.lean](../Rows.lean/README.md)
+**Uses files:** [`src/New/UpperBound/Divisibility/MarkedPrimes.lean`](../../Divisibility/MarkedPrimes.lean/README.md) · [`src/New/UpperBound/Objects/Rows.lean`](../Rows.lean/README.md)
 
-**Used by files:** [ValuationAtLevel.lean](../../Divisibility/ValuationAtLevel.lean/README.md) · [ValuationAtNonSplitPrimes.lean](../../Divisibility/ValuationAtNonSplitPrimes.lean/README.md) · [UnfoldingStages.lean](../../Seesaw/UnfoldingStages.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Divisibility/ValuationAtLevel.lean`](../../Divisibility/ValuationAtLevel.lean/README.md) · [`src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`](../../Divisibility/ValuationAtNonSplitPrimes.lean/README.md) · [`src/New/UpperBound/Seesaw/UnfoldingStages.lean`](../../Seesaw/UnfoldingStages.lean/README.md)
 <!-- /frag:index -->

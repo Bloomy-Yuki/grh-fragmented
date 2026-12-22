@@ -42,9 +42,9 @@ content_hash: 42c8db8475b7
 - [`isUnit_natCast_finAdele`](../Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-a1e2ef81) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`eq_of_forall_ψf_mul_eq`](13-eq_of_forall_-f_mul_eq.md#frag-af7385ed)
 - [`eq_of_forall_torsionClass_mulVec_eq`](../../../Shimura/IntegralModel/BallImmersion.lean/03-eq_of_forall_torsionClass_mulVec_eq.md#frag-0fbdca2c) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`Space.map_eq_zero_of_support_not_orthogonal`](../../../Weil/DualPair/ShortIsotropicVectors.lean/07-Space.map_eq_zero_of_support_not_orthogonal.md#frag-4733282a) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
-- [`eq_of_forall_ψf_mul_eq`](13-eq_of_forall_-f_mul_eq.md#frag-af7385ed)
 <!-- /frag:links -->
 
 <a id="frag-90d956df"></a>

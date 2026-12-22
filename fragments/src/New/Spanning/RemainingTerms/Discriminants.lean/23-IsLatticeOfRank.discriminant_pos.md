@@ -49,9 +49,9 @@ content_hash: 7bdcfb5e6705
 - [`genIndex_pos`](../../../../Lib/General/Measure/HaarModulus.lean/15-genIndex_eq_inv_distribHaarChar-and-2-more.md#frag-6f3d92a5) · `src/Lib/General/Measure/HaarModulus.lean`
 
 **Used by:**
+- [`submoduleIndex_colLattice_gram_transpose`](../FrameParts.lean/07-submoduleIndex_colLattice_gram_transpose.md#frag-63ddb055) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`IsFrameSet.encard_le_of_le_termLattice`](../FramesOverLattice.lean/16-IsFrameSet.encard_le_of_le_termLattice.md#frag-1a36d844) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 - [`IsFrameSet.encard_le_of_frameProducts_eq`](../FramesOverLattice.lean/17-IsFrameSet.encard_le_of_frameProducts_eq.md#frag-541f183f) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
-- [`submoduleIndex_colLattice_gram_transpose`](../FrameParts.lean/07-submoduleIndex_colLattice_gram_transpose.md#frag-63ddb055) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 <!-- /frag:links -->
 
 <a id="frag-dec1afac"></a>

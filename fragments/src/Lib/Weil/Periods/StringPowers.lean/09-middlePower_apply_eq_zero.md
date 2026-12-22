@@ -47,7 +47,7 @@ content_hash: e998f513a7eb
 ## 1 · `middlePower_apply_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d98fd2f79ef9 noted=d98fd2f79ef9 -->

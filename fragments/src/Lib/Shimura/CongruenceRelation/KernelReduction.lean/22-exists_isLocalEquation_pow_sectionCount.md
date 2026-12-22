@@ -58,8 +58,8 @@ content_hash: 98667b735510
 - [`vanishesAlong_of_map_pow_card_eq_zero`](21-vanishesAlong_of_map_pow_card_eq_zero.md#frag-5317c832)
 
 **Used by:**
-- [`exists_param_pow_card_eq_zero`](26-exists_param_pow_card_eq_zero.md#frag-b14b77e4)
 - [`IsTwistedReduction.exists_comp_eq_smul`](../HeckeNeighbours.lean/29-IsTwistedReduction.exists_comp_eq_smul.md#frag-e1db40fb) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`exists_param_pow_card_eq_zero`](26-exists_param_pow_card_eq_zero.md#frag-b14b77e4)
 <!-- /frag:links -->
 
 <a id="frag-aac93a98"></a>

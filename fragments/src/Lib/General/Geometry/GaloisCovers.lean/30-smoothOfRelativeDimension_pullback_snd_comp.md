@@ -46,7 +46,7 @@ content_hash: 5ee89cd8c039
 ## 1 · `smoothOfRelativeDimension_pullback_snd_comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=77496da2f413 noted=77496da2f413 -->

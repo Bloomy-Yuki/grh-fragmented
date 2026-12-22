@@ -49,7 +49,7 @@ content_hash: 597e0cb60039
 ## 1 · `New.GaloisRep.PolyKillsAt.add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d949f0bdca70 noted=d949f0bdca70 -->

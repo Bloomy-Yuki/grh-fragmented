@@ -39,20 +39,20 @@ content_hash: 465230fa7026
 - [`IsRelAffine`](../FilteredLimits.lean/19-IsRelAffine.md#frag-255da5da) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 
 **Used by:**
-- [`bijective_map_fromPreimage_or_exists_isIdempotentElem`](16-bijective_map_fromPreimage_or_exists_isIdempotentElem.md#frag-330fd7d1)
-- [`New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces`](../../ProperBaseChange/Theorem.lean/15-New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces.md#frag-3af18974) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`mem_sup_iff`, `antitone_preimage`, `mem_bot`, `antitone`](12-mem_bot-and-3-more.md#frag-517bfb29)
+- [`mem_bot`, `mem_sup_iff`, `antitone`, `antitone_preimage`](12-mem_bot-and-3-more.md#frag-c312bd6c)
+- [`subsingleton_of_mem_span_of_mem_span_one_sub`](13-subsingleton_of_mem_span_of_mem_span_one_sub.md#frag-ff9090ea)
 - [`isZeroLocusFamily_zeroPoints`](14-isZeroLocusFamily_zeroPoints.md#frag-51f07951)
 - [`bijective_prod_map_sup_span_of_isCohomDense`](15-bijective_prod_map_sup_span_of_isCohomDense.md#frag-dc50a7de)
+- [`bijective_map_fromPreimage_or_exists_isIdempotentElem`](16-bijective_map_fromPreimage_or_exists_isIdempotentElem.md#frag-330fd7d1)
 - [`IsTestCohomEquiv.of_connected`](17-IsTestCohomEquiv.of_connected.md#frag-e189730a)
-- [`subsingleton_of_mem_span_of_mem_span_one_sub`](13-subsingleton_of_mem_span_of_mem_span_one_sub.md#frag-ff9090ea)
+- [`New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces`](../../ProperBaseChange/Theorem.lean/15-New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces.md#frag-3af18974) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-96df41e5"></a>
 ## 1 · `IsZeroLocusFamily` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c04c897fd8a1 noted=c04c897fd8a1 -->

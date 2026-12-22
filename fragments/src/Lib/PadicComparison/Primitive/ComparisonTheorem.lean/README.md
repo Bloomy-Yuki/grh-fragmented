@@ -23,7 +23,7 @@
 | 11 | [`instance {n : ℕ} : Module.Finite ℚ_[p] (ellAdicCohom R Ω n…`](11-instance-n-N-Module.Finite-Q_-p-ellAdicCohom-R-n.md) | instance | 385–388 | — | — | ⬜ | *not described yet* |
 | 12 | [`ellAdicCohom.continuous_galoisAction`](12-ellAdicCohom.continuous_galoisAction.md) | lemma | 391–449 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SmoothBaseChange.lean](../../../Cohomology/SmoothBaseChange.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/SmoothBaseChange.lean`](../../../Cohomology/SmoothBaseChange.lean/README.md)
 
-**Used by files:** [PeriodMap.lean](../../HodgeTate/PeriodMap.lean/README.md)
+**Used by files:** [`src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`](../../HodgeTate/PeriodMap.lean/README.md)
 <!-- /frag:index -->

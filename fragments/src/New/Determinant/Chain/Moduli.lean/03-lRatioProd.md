@@ -44,25 +44,25 @@ content_hash: 86e8a070a021
 - [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 
 **Used by:**
-- [`CriticalPair.lRatioProd_eq_prod_norm_div`, `lRatioProd_nonneg`, `CriticalPair.ofReal_lRatioProd`](04-CriticalPair.L_inv-and-4-more.md#frag-1cdc670e)
-- [`CriticalPair.lValueProd_mul_inv_eq`](05-CriticalPair.lValueProd_mul_inv_eq.md#frag-21e31bd6)
-- [`exists_triangleLift_triangleTransposedLift_comm`](../ChainNorms.lean/08-exists_triangleLift_triangleTransposedLift_comm.md#frag-24db30af) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`turnRatio`](../../AuxiliaryForms/Turns.lean/22-turnRatio.md#frag-9fca7f7c) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`exists_squareLaw_grid_hasAbsUpToNormPower`](../../AuxiliaryForms/Turns.lean/28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-2502717f) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`CriticalPair.isTameFor_mul_and_lValueProd_eq`](24-CriticalPair.isTameFor_mul_and_lValueProd_eq.md#frag-29f72ba2)
+- [`exists_triangleLift_triangleTransposedLift_comm`](../ChainNorms.lean/08-exists_triangleLift_triangleTransposedLift_comm.md#frag-24db30af) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`lRatioProd_nonneg`, `CriticalPair.ofReal_lRatioProd`, `CriticalPair.lRatioProd_eq_prod_norm_div`](04-CriticalPair.L_inv-and-4-more.md#frag-a6f2611d)
+- [`CriticalPair.lValueProd_mul_inv_eq`](05-CriticalPair.lValueProd_mul_inv_eq.md#frag-21e31bd6)
+- [`CriticalPair.lRatioProd_one_pow`](06-CriticalPair.lRatioProd_one_pow.md#frag-6c0c05eb)
 - [`CriticalPair.hasAbsUpToNormPower_of_norm_sq_eq_lValueProd`](12-CriticalPair.hasAbsUpToNormPower_of_norm_sq_eq_lValueProd.md#frag-3bef29e8)
 - [`IsRamifiedRatio`](13-IsRamifiedRatio.md#frag-3fe065e2)
-- [`CriticalPair.lValueProd_mul_zpow_eq`](23-CriticalPair.lValueProd_mul_zpow_eq.md#frag-4e73a92c)
-- [`CriticalPair.lRatioProd_one_pow`](06-CriticalPair.lRatioProd_one_pow.md#frag-6c0c05eb)
-- [`turnRatio`](../../AuxiliaryForms/Turns.lean/22-turnRatio.md#frag-9fca7f7c) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`quotientRatio_add_eq_lRatioProd`](19-quotientRatio_add_eq_lRatioProd.md#frag-f7a943c5)
 - [`quotientRatio`](18-quotientRatio.md#frag-f84d8140)
+- [`quotientRatio_add_eq_lRatioProd`](19-quotientRatio_add_eq_lRatioProd.md#frag-f7a943c5)
+- [`CriticalPair.lValueProd_mul_zpow_eq`](23-CriticalPair.lValueProd_mul_zpow_eq.md#frag-4e73a92c)
+- [`CriticalPair.isTameFor_mul_and_lValueProd_eq`](24-CriticalPair.isTameFor_mul_and_lValueProd_eq.md#frag-29f72ba2)
 <!-- /frag:links -->
 
 <a id="frag-aa5e4413"></a>
 ## 1 · `lRatioProd` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=87729224acee noted=87729224acee -->

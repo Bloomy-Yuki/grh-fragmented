@@ -47,7 +47,7 @@ content_hash: da375aedf0be
 ## 1 · `instance {C : Type 1} [Category C] {F A : AbFunctor C} [Has…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6ceb7fee4678 noted=6ceb7fee4678 -->

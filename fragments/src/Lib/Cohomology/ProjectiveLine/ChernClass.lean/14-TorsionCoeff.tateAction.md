@@ -45,23 +45,23 @@ content_hash: e2dfe14783c0
 - [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`comp_etaAt`](53-comp_etaAt.md#frag-22c8bb7d)
-- [`TorsionCoeff.tateAction_comm`](17-TorsionCoeff.tateAction_comm.md#frag-24bb951e)
-- [`etaAt_naturality`](54-etaAt_naturality.md#frag-2fb61a2d)
-- [`TorsionCoeff.mulClass_apply`](19-TorsionCoeff.mulClass_apply.md#frag-3fff4596)
-- [`TorsionCoeff.pullbackAlong_tensorPoint_comp_tateAction`](16-TorsionCoeff.pullbackAlong_tensorPoint_comp_tateAction.md#frag-4846fde8)
-- [`toTotalH_etaAt`](52-toTotalH_etaAt.md#frag-489e3c82)
-- [`TorsionCoeff.mulClass`](18-TorsionCoeff.mulClass.md#frag-4bddb45f)
-- [`etaAt`](51-etaAt.md#frag-a6a3628d)
-- [`TorsionCoeff.mulClass_naturality`](20-TorsionCoeff.mulClass_naturality.md#frag-b06a048b)
 - [`TorsionCoeff.pullbackAlong_tensorPoint_tateAction`](15-TorsionCoeff.pullbackAlong_tensorPoint_tateAction.md#frag-d9152056)
+- [`TorsionCoeff.pullbackAlong_tensorPoint_comp_tateAction`](16-TorsionCoeff.pullbackAlong_tensorPoint_comp_tateAction.md#frag-4846fde8)
+- [`TorsionCoeff.tateAction_comm`](17-TorsionCoeff.tateAction_comm.md#frag-30529181)
+- [`TorsionCoeff.mulClass`](18-TorsionCoeff.mulClass.md#frag-4bddb45f)
+- [`TorsionCoeff.mulClass_apply`](19-TorsionCoeff.mulClass_apply.md#frag-3fff4596)
+- [`TorsionCoeff.mulClass_naturality`](20-TorsionCoeff.mulClass_naturality.md#frag-b06a048b)
+- [`etaAt`](51-etaAt.md#frag-a6a3628d)
+- [`toTotalH_etaAt`](52-toTotalH_etaAt.md#frag-489e3c82)
+- [`comp_etaAt`](53-comp_etaAt.md#frag-22c8bb7d)
+- [`etaAt_naturality`](54-etaAt_naturality.md#frag-2fb61a2d)
 <!-- /frag:links -->
 
 <a id="frag-5d62c9c2"></a>
 ## 1 · `TorsionCoeff.tateAction` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3831ba056e6b noted=3831ba056e6b -->

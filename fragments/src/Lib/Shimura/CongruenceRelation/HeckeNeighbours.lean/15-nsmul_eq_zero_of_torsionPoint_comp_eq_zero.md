@@ -54,7 +54,7 @@ content_hash: 767eb6e5cfc9
 ## 1 · `nsmul_eq_zero_of_torsionPoint_comp_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=84d4c590bad1 noted=84d4c590bad1 -->

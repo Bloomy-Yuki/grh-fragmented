@@ -44,16 +44,16 @@ content_hash: ec64fa6600bc
 - [`apply_mul_of_mem_vanishingCocycles`](02-apply_mul_of_mem_vanishingCocycles-and-4-more.md#frag-fbe1fd6d)
 
 **Used by:**
-- [`nsmul_mem_vanishingCocycles_of_isTight`](43-nsmul_mem_vanishingCocycles_of_isTight.md#frag-32a146c3)
-- [`not_cycloGalGroup_le_openCocycleKer_of_ne_zero`](36-not_cycloGalGroup_le_openCocycleKer_of_ne_zero.md#frag-4fb2f7a1)
 - [`nsmul_component_eq_zero`](24-nsmul_component_eq_zero.md#frag-55df35f3)
+- [`not_cycloGalGroup_le_openCocycleKer_of_ne_zero`](36-not_cycloGalGroup_le_openCocycleKer_of_ne_zero.md#frag-4fb2f7a1)
+- [`nsmul_mem_vanishingCocycles_of_isTight`](43-nsmul_mem_vanishingCocycles_of_isTight.md#frag-32a146c3)
 <!-- /frag:links -->
 
 <a id="frag-4f6281a9"></a>
 ## 1 · `not_cycloGalGroup_le_openCocycleKer` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=72b9675be1e5 noted=72b9675be1e5 -->

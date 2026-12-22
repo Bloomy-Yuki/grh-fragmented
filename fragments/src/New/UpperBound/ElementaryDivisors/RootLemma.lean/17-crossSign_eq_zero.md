@@ -49,7 +49,7 @@ content_hash: 9760dbf53b0a
 ## 1 · `crossSign_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fc196c971c33 noted=fc196c971c33 -->

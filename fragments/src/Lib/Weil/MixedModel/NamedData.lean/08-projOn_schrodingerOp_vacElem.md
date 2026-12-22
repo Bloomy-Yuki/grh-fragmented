@@ -45,12 +45,12 @@ content_hash: fc163702f97e
 - [`finVec_idem_smul_snd_eq_zero_of_disjoint`](07-finVec_idem_smul_snd_eq_zero_of_disjoint.md#frag-dd4b7867)
 
 **Used by:**
+- [`SiegelWeil.IsSharpFn.isSharp`](../../../SiegelWeil/RallisInner/SharpData.lean/21-SiegelWeil.IsSharpFn.isSharp.md#frag-df36d049) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`DescentPair.hasHeckePolynomial_thetaLift`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/09-DescentPair.hasHeckePolynomial_thetaLift.md#frag-3ee7edc6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`sum_heckePolyCoeff_smul_modDatum_eq_modDatum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/09-sum_heckePolyCoeff_smul_modDatum_eq_modDatum.md#frag-4685b799) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
+- [`DescentsVanish.bddAbove_lift`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/11-DescentsVanish.bddAbove_lift.md#frag-a46604e0) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`descentsVanish_add_planes`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/16-descentsVanish_add_planes.md#frag-4b484378) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`stdClassSum_gramForm_kernelVector_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/07-stdClassSum_gramForm_kernelVector_eq_zero.md#frag-7c6eb888) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`DescentsVanish.bddAbove_lift`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/11-DescentsVanish.bddAbove_lift.md#frag-a46604e0) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
-- [`SiegelWeil.IsSharpFn.isSharp`](../../../SiegelWeil/RallisInner/SharpData.lean/21-SiegelWeil.IsSharpFn.isSharp.md#frag-df36d049) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`sum_heckePolyCoeff_smul_modDatum_eq_modDatum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/09-sum_heckePolyCoeff_smul_modDatum_eq_modDatum.md#frag-4685b799) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 <!-- /frag:links -->
 
 <a id="frag-0cc9a095"></a>

@@ -62,7 +62,7 @@ content_hash: 63db366e662c
 ## 1 · `Modulus.vacTranslate_eq_schrodingerOp_boxIndicator` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d5a765af4e7 noted=2d5a765af4e7 -->

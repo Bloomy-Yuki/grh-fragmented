@@ -48,8 +48,8 @@ content_hash: 04c3772ad21a
 
 **Used by:**
 - [`exists_leftMul_eq_of_translatedBlockFn_ne_zero`](54-exists_leftMul_eq_of_translatedBlockFn_ne_zero.md#frag-d48a33dc)
-- [`det_rowShear`](08-det_rowShear-and-2-more.md#frag-ac638d12)
 - [`rowShear_mul_inclMatrix`](06-rowShear_mul_eq_self_of_vecMul_eq_zero-and-1-more.md#frag-bf19e736)
+- [`det_rowShear`](08-det_rowShear-and-2-more.md#frag-ac638d12)
 <!-- /frag:links -->
 
 <a id="frag-637ecabd"></a>

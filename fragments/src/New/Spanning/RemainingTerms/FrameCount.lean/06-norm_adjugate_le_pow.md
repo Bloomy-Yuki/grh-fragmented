@@ -43,15 +43,15 @@ content_hash: ea1bfe80df55
 - [`norm_adjugate_le`](05-norm_adjugate_le.md#frag-17bcab37)
 
 **Used by:**
-- [`IsNear.norm_adjugate_paddedLeading_le`](11-IsNear.norm_adjugate_paddedLeading_le.md#frag-55e09d74)
 - [`norm_coeff_le_norm_sum_frameVector`](07-norm_coeff_le_norm_sum_frameVector.md#frag-dca15b4e)
+- [`IsNear.norm_adjugate_paddedLeading_le`](11-IsNear.norm_adjugate_paddedLeading_le.md#frag-55e09d74)
 <!-- /frag:links -->
 
 <a id="frag-687a4c1d"></a>
 ## 1 · `norm_adjugate_le_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=06d8852babf5 noted=06d8852babf5 -->

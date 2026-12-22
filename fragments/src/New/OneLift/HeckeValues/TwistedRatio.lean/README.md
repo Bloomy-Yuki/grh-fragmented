@@ -32,7 +32,7 @@
 | 20 | [`CriticalPair.ratio_lowerPoint`](20-CriticalPair.ratio_lowerPoint.md) | lemma | 439–448 | — | — | ⬜ | *not described yet* |
 | 21 | [`CriticalPair.lValueProd_eq_mul_prod_ratio_sq`](21-CriticalPair.lValueProd_eq_mul_prod_ratio_sq.md) | lemma | 451–479 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FiniteTateIntegral.lean](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/README.md) · [FitTwists.lean](../../../Determinant/Twist/FitTwists.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/README.md) · [`src/New/Determinant/Twist/FitTwists.lean`](../../../Determinant/Twist/FitTwists.lean/README.md)
 
-**Used by files:** [AttachedRepresentations.lean](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/README.md) · [ClassSums.lean](../../../Congruences/Selmer/ClassSums.lean/README.md) · [Moduli.lean](../../../Determinant/Chain/Moduli.lean/README.md) · [AlgebraicPartSize.lean](../AlgebraicPartSize.lean/README.md)
+**Used by files:** [`src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/README.md) · [`src/New/Congruences/Selmer/ClassSums.lean`](../../../Congruences/Selmer/ClassSums.lean/README.md) · [`src/New/Determinant/Chain/Moduli.lean`](../../../Determinant/Chain/Moduli.lean/README.md) · [`src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`](../AlgebraicPartSize.lean/README.md)
 <!-- /frag:index -->

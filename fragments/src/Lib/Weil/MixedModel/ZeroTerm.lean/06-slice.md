@@ -42,36 +42,36 @@ content_hash: 1002920dfbf9
 - [`lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
-- [`slice_omega_radicalElement_zero`](../ThetaInvariance.lean/15-slice_omega_radicalElement_zero.md#frag-02f95a8c) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`tsum_enorm_slice_le`](23-tsum_enorm_slice_le.md#frag-0c7a164b)
+- [`_root_.New.Space.Splitting.exists_slice_omega_vacElem_of_isEmpty`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/25-_root_.New.Space.Splitting.exists_slice_omega_vacElem_of_isE.md#frag-f97d0926) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`New.SiegelWeil.exists_mixedValue_eq_gaussian_mul`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/13-New.SiegelWeil.exists_mixedValue_eq_gaussian_mul.md#frag-72814e36) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`homSlice_eq_slice`](../../DualPair/MixedModel.lean/10-homSlice_eq_slice-and-1-more.md#frag-a2437b5a) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`homSlice_rho`](../../DualPair/MixedModel.lean/12-homSlice_rho.md#frag-f862fb5b) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`slice_vacElem_eq_vacuumFactor_smul`](../Slices.lean/04-slice_vacElem_eq_vacuumFactor_smul.md#frag-45e2c787) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`slice_integrated`](../Slices.lean/08-slice_integrated.md#frag-280ad750) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`continuous_slice`](../ThetaInvariance.lean/02-continuous_slice.md#frag-34098c54) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`slice_vacElem_eq_vacuumFactor_smul`](../Slices.lean/04-slice_vacElem_eq_vacuumFactor_smul.md#frag-45e2c787) · `src/Lib/Weil/MixedModel/Slices.lean`
-- [`slice_zero`, `isMixedLaw_slice`](07-slice_zero-and-5-more.md#frag-5674b44c)
-- [`summable_norm_slice`](24-summable_norm_slice.md#frag-66852ce1)
-- [`New.SiegelWeil.exists_mixedValue_eq_gaussian_mul`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/13-New.SiegelWeil.exists_mixedValue_eq_gaussian_mul.md#frag-72814e36) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`IsAdapted.slice_omega_eq_integral`](28-IsAdapted.slice_omega_eq_integral.md#frag-77d4adb1)
+- [`integrable_slice`](../ThetaInvariance.lean/03-integrable_slice.md#frag-d98043cb) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`integrable_dataInner_slice`](../ThetaInvariance.lean/05-integrable_dataInner_slice.md#frag-829efa33) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`integral_dataInner_slice`](../ThetaInvariance.lean/06-integral_dataInner_slice.md#frag-a3519fd8) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`zeroTerm_omega_levi`](../ThetaInvariance.lean/12-zeroTerm_omega_levi.md#frag-892892df) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`slice_omega_levi`](../ThetaInvariance.lean/13-slice_omega_levi.md#frag-896e28de) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`_root_.New.Space.Splitting.exists_slice_omega_vacElem_of_isEmpty`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/25-_root_.New.Space.Splitting.exists_slice_omega_vacElem_of_isE.md#frag-8ab66b38) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`zeroTerm_ne_zero`](26-zeroTerm_ne_zero.md#frag-9ccc43f1)
-- [`homSlice_eq_slice`](../../DualPair/MixedModel.lean/10-homSlice_eq_slice-and-1-more.md#frag-a2437b5a) · `src/Lib/Weil/DualPair/MixedModel.lean`
-- [`IsAdapted.slice_omega_vacElem`](27-IsAdapted.slice_omega_vacElem.md#frag-a2a8d092)
-- [`integral_dataInner_slice`](../ThetaInvariance.lean/06-integral_dataInner_slice.md#frag-a3519fd8) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`slice_omega_radicalElement_zero`](../ThetaInvariance.lean/15-slice_omega_radicalElement_zero.md#frag-8f6045bf) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`theta_omega_ratEmbed_of_mul_k`](../ThetaInvariance.lean/17-theta_omega_ratEmbed_of_mul_k.md#frag-c75f5431) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`hasSum_theta_slice`](25-hasSum_theta_slice.md#frag-c790fd48)
-- [`integrable_slice`](../ThetaInvariance.lean/03-integrable_slice.md#frag-d2666996) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`slice_zero`, `isMixedLaw_slice`](07-slice_zero-and-5-more.md#frag-5674b44c)
 - [`exists_tsum_slice_le`](22-exists_tsum_slice_le.md#frag-d582aad7)
+- [`tsum_enorm_slice_le`](23-tsum_enorm_slice_le.md#frag-0c7a164b)
+- [`summable_norm_slice`](24-summable_norm_slice.md#frag-66852ce1)
+- [`hasSum_theta_slice`](25-hasSum_theta_slice.md#frag-e5c488f7)
+- [`zeroTerm_ne_zero`](26-zeroTerm_ne_zero.md#frag-9ccc43f1)
+- [`IsAdapted.slice_omega_vacElem`](27-IsAdapted.slice_omega_vacElem.md#frag-a2a8d092)
+- [`IsAdapted.slice_omega_eq_integral`](28-IsAdapted.slice_omega_eq_integral.md#frag-77d4adb1)
 - [`exists_zeroTermFin_ne_zero`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/04-exists_zeroTermFin_ne_zero.md#frag-ebeb818e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`homSlice_rho`](../../DualPair/MixedModel.lean/12-homSlice_rho.md#frag-f862fb5b) · `src/Lib/Weil/DualPair/MixedModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-90eda251"></a>
 ## 1 · `slice` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a550a26d2708 noted=a550a26d2708 -->

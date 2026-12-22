@@ -40,12 +40,12 @@ content_hash: 5a295c34107f
 - [`New.identDistrib_orbitMeasure_comp`](26-New.identDistrib_orbitMeasure_comp.md#frag-c822b257)
 
 **Used by:**
-- [`instance : (volume : Measure (Gf E n)).IsMulRightInvariant`](../../Reduction/DefiniteClassSums.lean/07-instance-volume-Measure-Gf-E-n-.IsMulRightInvariant.md#frag-131bab73) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
-- [`New.integral_quotMeasure_iwasawa`](../IwasawaUnfolding.lean/24-New.integral_quotMeasure_iwasawa.md#frag-2fa18269) · `src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean`
-- [`isMulRightInvariant_haar_comap_Gamma`](../../../Weil/Periods/BesselIntegral.lean/10-isMulRightInvariant_haar_comap_Gamma.md#frag-4a45e866) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 - [`integral_unipotentRadical_eq_zero`](../../AutomorphicForms/UnipotentRadical.lean/12-integral_unipotentRadical_eq_zero.md#frag-4ca75b3e) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
-- [`isMulRightInvariant_haar_besselGroup`](../../../Weil/Periods/BesselIntegral.lean/06-besselMeasure-and-3-more.md#frag-595329c3) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 - [`instance [CompactSpace G] : IsMulRightInvariant μ`](30-instance-CompactSpace-G-IsMulRightInvariant.md#frag-fdb01c91)
+- [`New.integral_quotMeasure_iwasawa`](../IwasawaUnfolding.lean/24-New.integral_quotMeasure_iwasawa.md#frag-2fa18269) · `src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean`
+- [`instance : (volume : Measure (Gf E n)).IsMulRightInvariant`](../../Reduction/DefiniteClassSums.lean/07-instance-volume-Measure-Gf-E-n-.IsMulRightInvariant.md#frag-131bab73) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
+- [`isMulRightInvariant_haar_besselGroup`](../../../Weil/Periods/BesselIntegral.lean/06-besselMeasure-and-3-more.md#frag-595329c3) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`isMulRightInvariant_haar_comap_Gamma`](../../../Weil/Periods/BesselIntegral.lean/10-isMulRightInvariant_haar_comap_Gamma.md#frag-4a45e866) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 <!-- /frag:links -->
 
 <a id="frag-1a456765"></a>

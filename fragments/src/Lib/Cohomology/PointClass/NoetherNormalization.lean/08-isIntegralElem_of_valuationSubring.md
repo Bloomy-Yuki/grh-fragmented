@@ -39,15 +39,15 @@ content_hash: 1cfc74dba914
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSolution`](30-IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSo.md#frag-151fae96)
 - [`isIntegralElem_of_no_common_zero`](13-isIntegralElem_of_no_common_zero.md#frag-6e125021)
+- [`IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSolution`](30-IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSo.md#frag-151fae96)
 <!-- /frag:links -->
 
 <a id="frag-1b794616"></a>
 ## 1 · `isIntegralElem_of_valuationSubring` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f6048b35d14c noted=f6048b35d14c -->

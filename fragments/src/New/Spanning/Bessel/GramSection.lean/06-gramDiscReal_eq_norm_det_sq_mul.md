@@ -45,18 +45,18 @@ content_hash: 213c4c0b3dd0
 - [`frameDisc`](../Basic.lean/41-frameDisc.md#frag-195e7e5d) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
-- [`New.gramDiscReal_le_pow`](../OpenCellBound.lean/09-New.gramDiscReal_le_pow.md#frag-2cad5b70) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`isBoundedInCell_of_inv_le_gramDiscReal`](../OpenCellBound.lean/03-isBoundedInCell_of_inv_le_gramDiscReal.md#frag-56bda308) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 - [`mem_openCell_iff`](07-mem_openCell_iff-and-6-more.md#frag-686b0e25)
-- [`enorm_det_pow_mul_sphereMass`](../MeanValue.lean/22-enorm_det_pow_mul_sphereMass.md#frag-687a6cb8) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`IsBoundedInCell.gramDiscReal_div_two_le`](21-IsBoundedInCell.gramDiscReal_div_two_le.md#frag-f6325ba0)
+- [`enorm_det_pow_mul_sphereMass`](../MeanValue.lean/22-enorm_det_pow_mul_sphereMass.md#frag-687a6cb8) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`isBoundedInCell_of_inv_le_gramDiscReal`](../OpenCellBound.lean/03-isBoundedInCell_of_inv_le_gramDiscReal.md#frag-56bda308) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`New.gramDiscReal_le_pow`](../OpenCellBound.lean/09-New.gramDiscReal_le_pow.md#frag-2cad5b70) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-8a561999"></a>
 ## 1 · `gramDiscReal_eq_norm_det_sq_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e98917d75730 noted=e98917d75730 -->

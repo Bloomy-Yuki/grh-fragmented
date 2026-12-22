@@ -45,8 +45,8 @@ content_hash: "92569e346988"
 - [`mem_star_place`](../../../../Lib/Adelic/Adeles/Basic.lean/31-mem_star_place.md#frag-726c9f20) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`isSplitLevel_nonInducedPlaces`](../../../UpperBound/Divisibility/SetupAtLevel.lean/04-isSplitLevel_nonInducedPlaces.md#frag-7a783fd8) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`nonempty_infinitePlace_equiv_finPlace`](../WeilData.lean/06-nonempty_infinitePlace_equiv_finPlace.md#frag-826c0bb1) · `src/New/Derivatives/Field/WeilData.lean`
+- [`isSplitLevel_nonInducedPlaces`](../../../UpperBound/Divisibility/SetupAtLevel.lean/04-isSplitLevel_nonInducedPlaces.md#frag-7a783fd8) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-a40dc1a9"></a>

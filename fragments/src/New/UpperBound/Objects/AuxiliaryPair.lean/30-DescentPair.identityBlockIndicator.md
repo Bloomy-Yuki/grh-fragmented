@@ -43,15 +43,15 @@ content_hash: 62216c2570e3
 
 **Used by:**
 - [`weylGauge_denomBound_smul_pointKernel_le_one`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/07-weylGauge_denomBound_smul_pointKernel_le_one.md#frag-4ef20dd9) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
-- [`DescentPair.blockDatum_eq_sum_modDatum`](33-DescentPair.blockDatum_eq_sum_modDatum.md#frag-5d2abd74)
 - [`New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/02-New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le.md#frag-90e520ca) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`DescentPair.blockDatum_eq_sum_modDatum`](33-DescentPair.blockDatum_eq_sum_modDatum.md#frag-d7f51c12)
 <!-- /frag:links -->
 
 <a id="frag-3b43d5d9"></a>
 ## 1 · `DescentPair.identityBlockIndicator` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4ad2c1a4800d noted=4ad2c1a4800d -->

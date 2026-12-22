@@ -47,7 +47,7 @@ content_hash: e1c85db08522
 ## 1 · `instance [IsSeparatedFunctor X] [IsSeparatedFunctor Y] : Is…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ebc6cfc9e5ec noted=ebc6cfc9e5ec -->

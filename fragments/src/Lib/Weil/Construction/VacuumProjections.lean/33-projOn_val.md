@@ -46,16 +46,16 @@ content_hash: 55314d3f4910
 - [`projOn_finHeisenbergOp`](28-projOn_finHeisenbergOp.md#frag-b5a71178)
 
 **Used by:**
-- [`Space.boxProd_projOn`](../../MixedModel/NamedData.lean/18-Space.boxProd_projOn.md#frag-14d53255) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`projOn_empty`](34-projOn_empty.md#frag-a773b2fb)
 - [`projOn_union`](35-projOn_union.md#frag-c309f938)
+- [`Space.boxProd_projOn`](../../MixedModel/NamedData.lean/18-Space.boxProd_projOn.md#frag-14d53255) · `src/Lib/Weil/MixedModel/NamedData.lean`
 <!-- /frag:links -->
 
 <a id="frag-78ff0a76"></a>
 ## 1 · `projOn_val` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d9f11fb8c942 noted=d9f11fb8c942 -->

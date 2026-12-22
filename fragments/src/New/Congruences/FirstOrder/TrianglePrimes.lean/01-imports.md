@@ -35,16 +35,17 @@ content_hash: b0d033adbf28
 <!-- frag:links -->
 **Source:** [`src/New/Congruences/FirstOrder/TrianglePrimes.lean` L2–72](../../../../../../src/New/Congruences/FirstOrder/TrianglePrimes.lean#L2-L72) · **File overview:** [TrianglePrimes.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Cyclotomic/OddSha.lean`](../../../../Lib/Cyclotomic/OddSha.lean/README.md)
+- [`src/Lib/GaloisRep/TaylorWiles.lean`](../../../../Lib/GaloisRep/TaylorWiles.lean/README.md)
+- [`src/New/Congruences/FirstOrder/KummerMaps.lean`](../KummerMaps.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-2b3bb32e"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e943edd9a838 noted=e943edd9a838 -->
@@ -57,10 +58,7 @@ import New.Congruences.FirstOrder.KummerMaps
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-bfe7864c"></a>

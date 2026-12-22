@@ -48,7 +48,7 @@ content_hash: bb5dd372435e
 ## 1 · `add_mem_admissibleTranslations_mul_N` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=39a266d1afd5 noted=39a266d1afd5 -->

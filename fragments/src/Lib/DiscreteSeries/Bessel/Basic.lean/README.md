@@ -43,7 +43,7 @@
 | 31 | [`IsBesselFunction`](31-IsBesselFunction.md) | structure | 716–732 | — | — | ⬜ | *not described yet* |
 | 32 | [`DiscreteSeries.besselValueRep`](32-DiscreteSeries.besselValueRep.md) | def | 735–744 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FloorMeasures.lean](../../Bruhat/FloorMeasures.lean/README.md) · [CayleyChart.lean](../../Haar/CayleyChart.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`](../../Bruhat/FloorMeasures.lean/README.md) · [`src/Lib/DiscreteSeries/Haar/CayleyChart.lean`](../../Haar/CayleyChart.lean/README.md)
 
-**Used by files:** [SchurBound.lean](../SchurBound.lean/README.md) · [UnipotentHaarMeasure.lean](../UnipotentHaarMeasure.lean/README.md) · [Basic.lean](../../../../New/Spanning/Bessel/Basic.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Bessel/SchurBound.lean`](../SchurBound.lean/README.md) · [`src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`](../UnipotentHaarMeasure.lean/README.md) · [`src/New/Spanning/Bessel/Basic.lean`](../../../../New/Spanning/Bessel/Basic.lean/README.md)
 <!-- /frag:index -->

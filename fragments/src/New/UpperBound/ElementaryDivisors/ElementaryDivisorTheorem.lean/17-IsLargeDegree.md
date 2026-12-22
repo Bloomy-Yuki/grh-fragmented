@@ -40,23 +40,23 @@ content_hash: 0e132d91e317
 - [`q`, `P`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
-- [`mul_log_le_div`, `two_le_rank`, `four_le_mul`](22-congruencePrecision_le_mul_log-and-3-more.md#frag-036a166e)
-- [`multinomialExponent_mul_le_degree`](28-multinomialExponent_mul_le_degree.md#frag-0fa7d71b)
-- [`IsLargeDegree.exists_basis_det_dvd`](41-IsLargeDegree.exists_basis_det_dvd.md#frag-122295cc)
-- [`twenty_seven_le_log_q`](24-twenty_seven_le_log_q.md#frag-2e038d2a)
-- [`mul_log_pow_mul_le`](27-mul_log_pow_mul_le.md#frag-415545ac)
-- [`one_lt_degree`, `degree_lt_q`](26-one_lt_degree-and-1-more.md#frag-43de635a)
-- [`mul_defectThreshold_le_mul_degree`](30-mul_defectThreshold_le_mul_degree.md#frag-6e42d84b)
-- [`elementary_divisors`](47-elementary_divisors.md#frag-6efa2d7e)
-- [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-71937a64)
-- [`mul_pow_le_degree`](23-mul_pow_le_degree.md#frag-793035b6)
-- [`mul_multinomialExponent_le_divisorConstant`](29-mul_multinomialExponent_le_divisorConstant.md#frag-85d9a66e)
-- [`elementary_divisors_length`](48-elementary_divisors_length.md#frag-b345a07e)
-- [`IsMarked.isOntoUpToColength_scaledHeckeOperator`](../../Divisibility/MarkOperator.lean/13-IsMarked.isOntoUpToColength_scaledHeckeOperator.md#frag-bf4ca9f4) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
-- [`exists_isEdgeCondition`](35-exists_isEdgeCondition.md#frag-c2f83882)
-- [`mul_degree_add_lt_P_pow`](25-mul_degree_add_lt_P_pow.md#frag-cfdf3ee8)
-- [`isLargeDegree_of_le_card`](../../Divisibility/MarkOperator.lean/02-isLargeDegree_of_le_card.md#frag-e50d165f) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
 - [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](../../Divisibility/HeckeEdges.lean/36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-f8a6b7f2) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`isLargeDegree_of_le_card`](../../Divisibility/MarkOperator.lean/02-isLargeDegree_of_le_card.md#frag-e50d165f) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
+- [`IsMarked.isOntoUpToColength_scaledHeckeOperator`](../../Divisibility/MarkOperator.lean/13-IsMarked.isOntoUpToColength_scaledHeckeOperator.md#frag-bf4ca9f4) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
+- [`two_le_rank`, `four_le_mul`, `mul_log_le_div`](22-congruencePrecision_le_mul_log-and-3-more.md#frag-71d96d4b)
+- [`mul_pow_le_degree`](23-mul_pow_le_degree.md#frag-793035b6)
+- [`twenty_seven_le_log_q`](24-twenty_seven_le_log_q.md#frag-2e038d2a)
+- [`mul_degree_add_lt_P_pow`](25-mul_degree_add_lt_P_pow.md#frag-cfdf3ee8)
+- [`one_lt_degree`, `degree_lt_q`](26-one_lt_degree-and-1-more.md#frag-43de635a)
+- [`mul_log_pow_mul_le`](27-mul_log_pow_mul_le.md#frag-415545ac)
+- [`multinomialExponent_mul_le_degree`](28-multinomialExponent_mul_le_degree.md#frag-0fa7d71b)
+- [`mul_multinomialExponent_le_divisorConstant`](29-mul_multinomialExponent_le_divisorConstant.md#frag-85d9a66e)
+- [`mul_defectThreshold_le_mul_degree`](30-mul_defectThreshold_le_mul_degree.md#frag-6e42d84b)
+- [`exists_isEdgeCondition`](35-exists_isEdgeCondition.md#frag-c2f83882)
+- [`IsLargeDegree.exists_basis_det_dvd`](41-IsLargeDegree.exists_basis_det_dvd.md#frag-122295cc)
+- [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-71937a64)
+- [`elementary_divisors`](47-elementary_divisors.md#frag-6efa2d7e)
+- [`elementary_divisors_length`](48-elementary_divisors_length.md#frag-b345a07e)
 <!-- /frag:links -->
 
 <a id="frag-5e44f3fe"></a>

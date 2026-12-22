@@ -46,26 +46,26 @@ content_hash: 53031bc26934
 - [`isClosedEmbedding_galois_restrict`](12-isClosedEmbedding_galois_restrict.md#frag-f6322bf4)
 
 **Used by:**
-- [`instance : IsCyclotomicExtension {N} ℚ (cycloField N)`](../DecompositionCyclotomic.lean/24-instance-IsCyclotomicExtension-N-Q-cycloField-N.md#frag-1ec04521) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
+- [`IsProGalois.of_fixingSubgroup_eq`](../../GaloisCohomology/KummerCyclicClasses.lean/19-IsProGalois.of_fixingSubgroup_eq.md#frag-a628c354) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`exists_inducesPlace`](../DecompositionCompletion.lean/12-exists_inducesPlace.md#frag-47ee671c) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`nonempty_isCompletionEmb_of_isPadicAt`](../DecompositionCompletion.lean/18-nonempty_isCompletionEmb_of_isPadicAt.md#frag-6bc02aec) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
-- [`IsProGalois.of_fixingSubgroup_eq`](../../GaloisCohomology/KummerCyclicClasses.lean/19-IsProGalois.of_fixingSubgroup_eq.md#frag-a628c354) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
-- [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](../../../GaloisRep/BaseChange/GlobalRoot.lean/06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-3311d1ff) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`instance : IsCyclotomicExtension {N} ℚ (cycloField N)`](../DecompositionCyclotomic.lean/24-instance-IsCyclotomicExtension-N-Q-cycloField-N.md#frag-1ec04521) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
+- [`corestrictH0_ofBase_eq_norm`](../../GaloisCohomology/KummerCyclicClasses.lean/25-corestrictH0_ofBase_eq_norm.md#frag-e3b56853) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`index_ker_abelianLift_comp_artinMap`](../../Global/NormTheorems.lean/06-index_ker_abelianLift_comp_artinMap.md#frag-65399bb0) · `src/Lib/ClassField/Global/NormTheorems.lean`
 - [`IsLocalGalois.isLocalExtension`](../LocalFields.lean/18-IsLocalGalois.isLocalExtension.md#frag-bc068945) · `src/Lib/ClassField/Places/LocalFields.lean`
-- [`corestrictH0_ofBase_eq_norm`](../../GaloisCohomology/KummerCyclicClasses.lean/25-corestrictH0_ofBase_eq_norm.md#frag-e3b56853) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
-- [`IsLocalGalois.stabilizer_le_ker_of_pow_eq`](../TameInertia.lean/09-IsLocalGalois.stabilizer_le_ker_of_pow_eq.md#frag-488d622e) · `src/Lib/ClassField/Places/TameInertia.lean`
-- [`New.Period.tate_eq_zero_of_cyclotomicGp_twist`](../../../PadicHodge/TateSen.lean/06-New.Period.tate_eq_zero_of_cyclotomicGp_twist.md#frag-63eec7ff) · `src/Lib/PadicHodge/TateSen.lean`
+- [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](../../../GaloisRep/BaseChange/GlobalRoot.lean/06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-3311d1ff) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 - [`hilbert90_unitsRep`](../../GaloisCohomology/KummerCyclicClasses.lean/17-hilbert90_unitsRep.md#frag-67537aff) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`IsLocalGalois.stabilizer_le_ker_of_pow_eq`](../TameInertia.lean/09-IsLocalGalois.stabilizer_le_ker_of_pow_eq.md#frag-488d622e) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`exists_kummerChart`](../../../PadicHodge/Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-8e613668) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
-- [`exists_mem_ker_cyclotomicCharMod_smul_ne_of_forall_pow_ne`](../../Grunwald.lean/02-exists_mem_ker_cyclotomicCharMod_smul_ne_of_forall_pow_ne.md#frag-1206fab3) · `src/Lib/ClassField/Grunwald.lean`
-- [`cyclotomicCharMod_surjective`](../DecompositionCyclotomic.lean/25-cyclotomicCharMod_surjective.md#frag-19d2f2e6) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
-- [`isStep_stepField`](../../Grunwald.lean/15-isStep_stepField.md#frag-42c9851a) · `src/Lib/ClassField/Grunwald.lean`
+- [`New.Period.tate_eq_zero_of_cyclotomicGp_twist`](../../../PadicHodge/TateSen.lean/06-New.Period.tate_eq_zero_of_cyclotomicGp_twist.md#frag-63eec7ff) · `src/Lib/PadicHodge/TateSen.lean`
 - [`albert_brauer_hasse_noether`](../../Global/AlbertBrauerHasseNoether.lean/29-albert_brauer_hasse_noether.md#frag-4861916a) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`crysCocycles.finrank_eq`](../../../PadicHodge/BlochKato.lean/29-crysCocycles.finrank_eq.md#frag-8e94819e) · `src/Lib/PadicHodge/BlochKato.lean`
-- [`finiteDimensional_fixedFieldOf`](15-finiteDimensional_fixedFieldOf-and-1-more.md#frag-b0da658f)
-- [`mem_zmultiples_of_index_prime`](../../Local/InvariantMap.lean/03-mem_zmultiples_of_index_prime.md#frag-c157bd40) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`artinMap_surjective`](../../Global/NormTheorems.lean/03-artinMap_surjective.md#frag-e091d257) · `src/Lib/ClassField/Global/NormTheorems.lean`
+- [`exists_mem_ker_cyclotomicCharMod_smul_ne_of_forall_pow_ne`](../../Grunwald.lean/02-exists_mem_ker_cyclotomicCharMod_smul_ne_of_forall_pow_ne.md#frag-1206fab3) · `src/Lib/ClassField/Grunwald.lean`
+- [`isStep_stepField`](../../Grunwald.lean/15-isStep_stepField.md#frag-42c9851a) · `src/Lib/ClassField/Grunwald.lean`
+- [`mem_zmultiples_of_index_prime`](../../Local/InvariantMap.lean/03-mem_zmultiples_of_index_prime.md#frag-c157bd40) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`cyclotomicCharMod_surjective`](../DecompositionCyclotomic.lean/25-cyclotomicCharMod_surjective.md#frag-19d2f2e6) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
+- [`finiteDimensional_fixedFieldOf`](15-finiteDimensional_fixedFieldOf-and-1-more.md#frag-b0da658f)
+- [`crysCocycles.finrank_eq`](../../../PadicHodge/BlochKato.lean/29-crysCocycles.finrank_eq.md#frag-8e94819e) · `src/Lib/PadicHodge/BlochKato.lean`
 <!-- /frag:links -->
 
 <a id="frag-1c48a568"></a>

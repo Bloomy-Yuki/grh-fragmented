@@ -49,7 +49,7 @@ content_hash: 6096fa647a91
 ## 1 · `val_pow_eq_algebraMap_of_nsmul_eq_ofBase` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a34f2f82dffa noted=a34f2f82dffa -->

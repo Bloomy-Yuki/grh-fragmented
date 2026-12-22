@@ -44,11 +44,11 @@ content_hash: 49f6b07f9ba8
 - [`invTransposeGL`](../../../General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`New.GaloisRep.exists_apply_mul_eq_of_mem_unitary`](../../../GaloisRep/Main/SeedRepresentation.lean/13-New.GaloisRep.exists_apply_mul_eq_of_mem_unitary.md#frag-24b72f76) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`New.GaloisRep.exists_frame_extension`](../../../GaloisRep/Main/SeedRepresentation.lean/04-New.GaloisRep.exists_frame_extension.md#frag-3621e5d3) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`New.Variety.weightRep_entryConj_eq_twistedWeylRep`](../../Transfer/WeightOccurs.lean/18-New.Variety.weightRep_entryConj_eq_twistedWeylRep.md#frag-36514177) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`New.GaloisRep.exists_apply_mul_eq_of_mem_unitary`](../../../GaloisRep/Main/SeedRepresentation.lean/13-New.GaloisRep.exists_apply_mul_eq_of_mem_unitary.md#frag-24b72f76) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`conjAtSplit_unitary`](04-conjAtSplit_unitary-and-4-more.md#frag-3da17f71)
 - [`conj_conjAtSplit`](05-conj_conjAtSplit.md#frag-7b1c7bfe)
+- [`New.Variety.weightRep_entryConj_eq_twistedWeylRep`](../../Transfer/WeightOccurs.lean/18-New.Variety.weightRep_entryConj_eq_twistedWeylRep.md#frag-36514177) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`New.Variety.IsCoefficientSystem`](../../Transfer/WeightOccurs.lean/20-New.Variety.IsCoefficientSystem.md#frag-ca976e8b) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 <!-- /frag:links -->
 

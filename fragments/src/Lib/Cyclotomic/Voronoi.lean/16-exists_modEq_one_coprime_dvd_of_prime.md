@@ -46,7 +46,7 @@ content_hash: f3dc0a02c6b7
 ## 1 · `exists_modEq_one_coprime_dvd_of_prime` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eea9e53ad26a noted=eea9e53ad26a -->

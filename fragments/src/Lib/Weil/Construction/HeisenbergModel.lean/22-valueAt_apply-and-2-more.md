@@ -43,14 +43,14 @@ content_hash: d6c83070139d
 
 **Used by:**
 - [`exists_lift`](36-exists_lift.md#frag-1794f8e2)
+- [`OrthogonalSum.tmul_apply`](../WeilOperators.lean/25-OrthogonalSum.tmul_apply.md#frag-a1c99129) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`OrthogonalSum.exists_restriction`](../WeilOperators.lean/32-OrthogonalSum.exists_restriction.md#frag-6e578590) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`hasDerivAt_realWeil`](../../Fock/PolynomialVectors.lean/19-hasDerivAt_realWeil.md#frag-8277e317) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
-- [`OrthogonalSum.tmul_apply`](../WeilOperators.lean/25-OrthogonalSum.tmul_apply.md#frag-a1c99129) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`fockMoment_integral_le`](../../Fock/WeightedNorms.lean/09-fockMoment_integral_le.md#frag-b4ba2b18) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`smul_one_sub_partialKernelOp_apply`](../../Fock/WeightedNorms.lean/15-smul_one_sub_partialKernelOp_apply.md#frag-cf57c1d6) · `src/Lib/Weil/Fock/WeightedNorms.lean`
+- [`modelInner_heisenbergOp_vacElem`](26-modelInner_heisenbergOp_vacElem.md#frag-6814432f)
 - [`integrated_vacElem`](33-Rep.map_integrated-and-4-more.md#frag-054127e4)
 - [`weilOp_inv_mul_weilOp_mul_weilOp`](../WeilOperators.lean/06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-622e0045) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`modelInner_heisenbergOp_vacElem`](26-modelInner_heisenbergOp_vacElem.md#frag-6814432f)
 - [`conj_delta_mul_weilRep_vacElem`](../WeilOperators.lean/16-conj_delta_mul_weilRep_vacElem.md#frag-d369d9a8) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`modelInner_heisenbergOp`](25-modelInner_heisenbergOp.md#frag-7c5541f8)
 <!-- /frag:links -->

@@ -45,16 +45,16 @@ content_hash: 73b0d3dfe66b
 - [`idem_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`mem_lattice_iff_idem_smul`](07-mem_lattice_iff_idem_smul.md#frag-9b22572c)
 - [`idem_smul_mem_lattice_congr`](05-idem_smul_mem_lattice_congr.md#frag-c34fc625)
 - [`smul_idem_smul_mem_lattice`](06-smul_idem_smul_mem_lattice.md#frag-cc24f11b)
+- [`mem_lattice_iff_idem_smul`](07-mem_lattice_iff_idem_smul.md#frag-9b22572c)
 <!-- /frag:links -->
 
 <a id="frag-834b05b3"></a>
 ## 1 · `idem_smul_mem_lattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cacebfe2fc52 noted=cacebfe2fc52 -->

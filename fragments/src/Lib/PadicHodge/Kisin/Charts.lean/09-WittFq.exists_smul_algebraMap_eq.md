@@ -49,7 +49,7 @@ content_hash: be8d58566421
 ## 1 · `WittFq.exists_smul_algebraMap_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5840d8183045 noted=5840d8183045 -->

@@ -47,8 +47,8 @@ For general $q\ge1$, $G_q$ is analytic wherever $\operatorname{Re}s\ge1$.
 
 **Used by:**
 - [`jetSize_sub_mainPrimeSum_le`](../../../UpperBound/Size/ArchimedeanSize.lean/02-jetSize_sub_mainPrimeSum_le.md#frag-99c1873c) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`isPolar_primeRemainder`](20-isPolar_primeRemainder.md#frag-1bb2ddd0)
 - [`ofReal_re_logDerivMean_one`](17-ofReal_re_logDerivMean_one.md#frag-d58bfb49)
+- [`isPolar_primeRemainder`](20-isPolar_primeRemainder.md#frag-1bb2ddd0)
 <!-- /frag:links -->
 
 <a id="frag-04e0eb39"></a>

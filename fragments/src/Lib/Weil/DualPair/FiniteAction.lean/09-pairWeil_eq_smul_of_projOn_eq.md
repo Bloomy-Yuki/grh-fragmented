@@ -52,20 +52,20 @@ content_hash: b0c055c90518
 
 **Used by:**
 - [`mem_inf_stabilizer_of_integral`](../../../GaloisRep/Main/ThetaLift.lean/03-mem_inf_stabilizer_of_integral.md#frag-04ed6ce7) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`IsWeakChainDatum.liftKernel_omega_translateDatum_of_mem_maxCompactAt`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/27-IsWeakChainDatum.liftKernel_omega_translateDatum_of_mem_maxC.md#frag-15835f9f) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`heckePolyOp_pairWeilTarget`](../../Unramified/HeckeTransfer.lean/20-heckePolyOp_pairWeilTarget.md#frag-35c34830) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`pairWeil_modDatum_stdLevel`](../KernelLaws.lean/09-pairWeil_modDatum_stdLevel.md#frag-860d28c1) · `src/Lib/Weil/DualPair/KernelLaws.lean`
-- [`integral_conj_pairTheta_mul_algFormCoeff_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/05-integral_conj_pairTheta_mul_algFormCoeff_eq_zero.md#frag-9c3b3df5) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`exists_theta_lift_heckePoly`](../../../GaloisRep/Main/ThetaLift.lean/13-exists_theta_lift_heckePoly.md#frag-a1da43b4) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
+- [`pairWeil_modDatum_stdLevel`](../KernelLaws.lean/09-pairWeil_modDatum_stdLevel.md#frag-860d28c1) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`ReadsAt.pairWeil_localDatum_of_mem_stdLevel`](../ThetaIntegrals.lean/17-ReadsAt.pairWeil_localDatum_of_mem_stdLevel.md#frag-c68a17a9) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`heckePolyOp_pairWeilTarget`](../../Unramified/HeckeTransfer.lean/20-heckePolyOp_pairWeilTarget.md#frag-35c34830) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`descentPairing_translate`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/66-descentPairing_translate.md#frag-ec352c43) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`integral_conj_pairTheta_mul_algFormCoeff_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/05-integral_conj_pairTheta_mul_algFormCoeff_eq_zero.md#frag-9c3b3df5) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`IsWeakChainDatum.liftKernel_omega_translateDatum_of_mem_maxCompactAt`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/27-IsWeakChainDatum.liftKernel_omega_translateDatum_of_mem_maxC.md#frag-15835f9f) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-5d4dc75c"></a>
 ## 1 · `pairWeil_eq_smul_of_projOn_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e25910e92db9 noted=e25910e92db9 -->

@@ -52,11 +52,11 @@ content_hash: 0ead30926abe
 - [`Isotypic.exists_heckeEigenvalues`](17-Isotypic.exists_heckeEigenvalues.md#frag-764bee65)
 
 **Used by:**
-- [`Isotypic.iSupIndep_val`](25-Isotypic.iSupIndep_val.md#frag-b4a8b0c7)
 - [`Isotypic.map_mem`](22-Isotypic.map_mem.md#frag-b93fe60e)
 - [`exists_isotypic_of_isSphericalOff`](24-exists_isotypic_of_isSphericalOff.md#frag-d205453d)
-- [`exists_heckePolyOnForms_eq_zero`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/18-exists_heckePolyOnForms_eq_zero.md#frag-47aca46e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`Isotypic.iSupIndep_val`](25-Isotypic.iSupIndep_val.md#frag-b4a8b0c7)
 - [`Isotypic.isEigenform`](23-Isotypic.isEigenform.md#frag-7b87905c)
+- [`exists_heckePolyOnForms_eq_zero`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/18-exists_heckePolyOnForms_eq_zero.md#frag-47aca46e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`heckeAction_mul_norm_mul_eq_zero`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/33-heckeAction_mul_norm_mul_eq_zero.md#frag-da9d9237) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`_root_.New.Patching.Isotypic.eventually_le_eigenformsAt_of_fg`](../../TaylorWiles.lean/14-_root_.New.Patching.Isotypic.eventually_le_eigenformsAt_of_f.md#frag-89194109) · `src/Lib/GaloisRep/TaylorWiles.lean`
 <!-- /frag:links -->

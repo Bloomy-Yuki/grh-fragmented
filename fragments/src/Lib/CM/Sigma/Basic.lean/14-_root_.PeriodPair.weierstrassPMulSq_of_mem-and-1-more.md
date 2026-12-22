@@ -38,14 +38,14 @@ content_hash: 58a98048aefd
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`sigma_add_mul_sigma_sub`](32-sigma_add_mul_sigma_sub.md#frag-2a450d0c)
 - [`differentiable_weierstrassPMulSq`](15-differentiable_weierstrassPMulSq.md#frag-79a79e86)
-- [`PeriodPair.exists_weierstrassP_eq_of_cubic`](33-PeriodPair.exists_weierstrassP_eq_of_cubic.md#frag-a1c83074)
 - [`IsAppellHumbert.deriv_theta_ne_zero`](22-IsAppellHumbert.deriv_theta_ne_zero.md#frag-d99ec991)
+- [`sigma_add_mul_sigma_sub`](32-sigma_add_mul_sigma_sub.md#frag-2a450d0c)
+- [`PeriodPair.exists_weierstrassP_eq_of_cubic`](33-PeriodPair.exists_weierstrassP_eq_of_cubic.md#frag-a1c83074)
 - [`exists_mul_sigma_sq_eq_translatedX_mul_theta_sq`](../ThetaSections.lean/18-exists_mul_sigma_sq_eq_translatedX_mul_theta_sq.md#frag-da383108) · `src/Lib/CM/Sigma/ThetaSections.lean`
-- [`IsAppellHumbert.theta_eq_zero_iff_mem_lattice`](21-IsAppellHumbert.theta_eq_zero_iff_mem_lattice.md#frag-4c3caac5)
-- [`linearIndependent_sq_weierstrassPMulSq`](18-linearIndependent_sq_weierstrassPMulSq.md#frag-75ddc575)
 - [`weierstrassPMulSq_mem_thetaSpace`](17-weierstrassPMulSq_mem_thetaSpace.md#frag-b015a436)
+- [`linearIndependent_sq_weierstrassPMulSq`](18-linearIndependent_sq_weierstrassPMulSq.md#frag-75ddc575)
+- [`IsAppellHumbert.theta_eq_zero_iff_mem_lattice`](21-IsAppellHumbert.theta_eq_zero_iff_mem_lattice.md#frag-4c3caac5)
 <!-- /frag:links -->
 
 <a id="frag-923135a8"></a>

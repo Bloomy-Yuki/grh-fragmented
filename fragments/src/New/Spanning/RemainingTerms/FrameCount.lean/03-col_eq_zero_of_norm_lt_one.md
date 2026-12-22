@@ -50,8 +50,8 @@ content_hash: b74f1bc8c9d9
 - [`New.eq_zero_of_forall_norm_lt_one`](../../../../Lib/General/NumberTheory/SUnitsAndClassNumber.lean/07-New.eq_zero_of_forall_norm_lt_one.md#frag-a828a6a1) · `src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`
 
 **Used by:**
-- [`HasCellRank.exists_framePartX₀_sub_eq`](../FrameParts.lean/25-HasCellRank.exists_framePartX0_sub_eq.md#frag-29634c25) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`instance {S : Filling E 𝔰} {c : S.Classes} [HasPrimitiveRoo…`](../ColumnLattice.lean/10-instance-S-Filling-E-s-c-S.Classes-HasPrimitiveRoo.md#frag-60a271dc) · `src/New/Spanning/RemainingTerms/ColumnLattice.lean`
+- [`HasCellRank.exists_framePartX₀_sub_eq`](../FrameParts.lean/25-HasCellRank.exists_framePartX0_sub_eq.md#frag-29634c25) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 <!-- /frag:links -->
 
 <a id="frag-28ada89f"></a>

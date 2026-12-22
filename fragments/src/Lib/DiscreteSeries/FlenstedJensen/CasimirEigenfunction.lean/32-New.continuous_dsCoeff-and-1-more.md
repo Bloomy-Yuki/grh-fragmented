@@ -42,8 +42,8 @@ content_hash: 2687c0f12914
 - [`New.HCParam.dsCoeffSmooth`](31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2)
 
 **Used by:**
-- [`New.HCParam.prod_prod_lowerCount_sub`](../../Character/WeylCharacterFormula.lean/41-New.HCParam.prod_prod_lowerCount_sub.md#frag-40a97741) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`exists_kTypeChar_diagTorusK_eq_trace_schur`](../../Character/WeylCharacterFormula.lean/35-exists_kTypeChar_diagTorusK_eq_trace_schur.md#frag-53177eaf) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`New.HCParam.prod_prod_lowerCount_sub`](../../Character/WeylCharacterFormula.lean/41-New.HCParam.prod_prod_lowerCount_sub.md#frag-40a97741) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`exists_equiv_decreasingPosition`](../../../GLn/SchurModule/SchurOrthogonality.lean/10-exists_equiv_decreasingPosition.md#frag-abdaa1cd) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 <!-- /frag:links -->
 

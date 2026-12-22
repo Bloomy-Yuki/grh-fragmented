@@ -42,16 +42,16 @@ content_hash: 0e65262e7da8
 - [`E`](../Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 
 **Used by:**
-- [`extendedCoord_oneIndex_aeval_mem_adjoinEDivP`](21-extendedCoord_oneIndex_aeval_mem_adjoinEDivP.md#frag-1c1e900a)
-- [`adjoinEDivPClosure`](20-adjoinEDivPClosure.md#frag-4c407d24)
 - [`adjoinEDivP_le_bicommutant`](19-adjoinEDivP_le_bicommutant.md#frag-584acbf1)
+- [`adjoinEDivPClosure`](20-adjoinEDivPClosure.md#frag-4c407d24)
+- [`extendedCoord_oneIndex_aeval_mem_adjoinEDivP`](21-extendedCoord_oneIndex_aeval_mem_adjoinEDivP.md#frag-1c1e900a)
 <!-- /frag:links -->
 
 <a id="frag-eca1b8da"></a>
 ## 1 · `adjoinEDivP` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=239bf95b093f noted=239bf95b093f -->

@@ -49,10 +49,10 @@ content_hash: 82f4ac549c55
 - [`G.adeleMatrix_one`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-c32ba79f) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`slice_omega_radicalElement_zero`](../ThetaInvariance.lean/15-slice_omega_radicalElement_zero.md#frag-02f95a8c) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`lineTerm_pairWeil_radicalElement`](../../../SiegelWeil/Tower/ConstantTerm.lean/36-lineTerm_pairWeil_radicalElement.md#frag-82bab0a6) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`homSlice_radicalElement`](../../DualPair/MixedModel.lean/18-homSlice_radicalElement.md#frag-4ca6f116) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`zeroTerm_omega`](../ThetaInvariance.lean/14-zeroTerm_omega.md#frag-552117e9) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`lineTerm_pairWeil_radicalElement`](../../../SiegelWeil/Tower/ConstantTerm.lean/36-lineTerm_pairWeil_radicalElement.md#frag-82bab0a6) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`slice_omega_radicalElement_zero`](../ThetaInvariance.lean/15-slice_omega_radicalElement_zero.md#frag-02f95a8c) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 <!-- /frag:links -->
 
 <a id="frag-3fab5761"></a>

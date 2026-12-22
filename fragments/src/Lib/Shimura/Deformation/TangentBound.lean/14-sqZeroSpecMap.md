@@ -48,7 +48,7 @@ content_hash: 979c7f62f871
 ## 1 · `sqZeroSpecMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f03cb8e04bb8 noted=f03cb8e04bb8 -->

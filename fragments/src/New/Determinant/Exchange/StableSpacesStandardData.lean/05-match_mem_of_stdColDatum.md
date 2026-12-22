@@ -51,8 +51,8 @@ content_hash: 3bebb4937625
 - [`integral_mem_of_isLocallyConstant`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/16-integral_mem_of_isLocallyConstant.md#frag-fe5420bd) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
 **Used by:**
-- [`thetaLarge_eq_smul_of_areMatched`](../TheoremForPartners.lean/10-thetaLarge_eq_smul_of_areMatched.md#frag-02e8eff6) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing`](10-IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing.md#frag-141a6d82)
+- [`thetaLarge_eq_smul_of_areMatched`](../TheoremForPartners.lean/10-thetaLarge_eq_smul_of_areMatched.md#frag-02e8eff6) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-e238c6fb"></a>

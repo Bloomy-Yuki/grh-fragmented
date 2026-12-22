@@ -37,7 +37,7 @@
 | 25 | [Short theorems: `finite_definiteForms`, `trace_definiteForms_eq_finsum_definiteClass`](25-finite_definiteForms-and-1-more.md) | theorems | 596–608 | — | — | ⬜ | *not described yet* |
 | 26 | [`trace_definiteForms_eq_finsum_countTerm`](26-trace_definiteForms_eq_finsum_countTerm.md) | lemma | 611–649 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FiniteVolume.lean](../../../Adelic/Reduction/FiniteVolume.lean/README.md) · [Basic.lean](../../AbelianScheme/Basic.lean/README.md) · [MarkedPairs.lean](../../Transfer/MarkedPairs.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Reduction/FiniteVolume.lean`](../../../Adelic/Reduction/FiniteVolume.lean/README.md) · [`src/Lib/Shimura/AbelianScheme/Basic.lean`](../../AbelianScheme/Basic.lean/README.md) · [`src/Lib/Shimura/Transfer/MarkedPairs.lean`](../../Transfer/MarkedPairs.lean/README.md)
 
-**Used by files:** [TwistedTraceIdentity.lean](../../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/README.md) · [BallImmersion.lean](../../IntegralModel/BallImmersion.lean/README.md) · [WeightOccurs.lean](../../Transfer/WeightOccurs.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`](../../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/README.md) · [`src/Lib/Shimura/IntegralModel/BallImmersion.lean`](../../IntegralModel/BallImmersion.lean/README.md) · [`src/Lib/Shimura/Transfer/WeightOccurs.lean`](../../Transfer/WeightOccurs.lean/README.md)
 <!-- /frag:index -->

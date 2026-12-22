@@ -36,7 +36,7 @@
 | 24 | [`integral_tripleMeasure`](24-integral_tripleMeasure.md) | lemma | 655–665 | — | — | ⬜ | *not described yet* |
 | 25 | [`integral_mul_tripleKernel_mul`](25-integral_mul_tripleKernel_mul.md) | lemma | 668–701 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ChangingSigns.lean](../ChangingSigns.lean/README.md) · [ReduciblePolynomials.lean](../ReduciblePolynomials.lean/README.md) · [Grading.lean](../../../Weil/Periods/Grading.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/TraceFormula/ChangingSigns.lean`](../ChangingSigns.lean/README.md) · [`src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`](../ReduciblePolynomials.lean/README.md) · [`src/Lib/Weil/Periods/Grading.lean`](../../../Weil/Periods/Grading.lean/README.md)
 
-**Used by files:** [TraceComparison.lean](../TraceComparison.lean/README.md) · [DeepLevelVanishing.lean](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/TraceComparison.lean`](../TraceComparison.lean/README.md) · [`src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/README.md)
 <!-- /frag:index -->

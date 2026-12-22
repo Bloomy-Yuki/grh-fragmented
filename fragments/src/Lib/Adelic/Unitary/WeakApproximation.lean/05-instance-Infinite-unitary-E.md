@@ -47,7 +47,7 @@ content_hash: 53a5ff754e94
 ## 1 · `instance : Infinite (unitary E)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=feb80aa78d58 noted=feb80aa78d58 -->

@@ -27,7 +27,7 @@
 | 15 | [`frameAt_lineTermSplitting`](15-frameAt_lineTermSplitting.md) | lemma | 328–355 | — | — | ⬜ | *not described yet* |
 | 16 | [`isAdapted_lineTermSplitting`](16-isAdapted_lineTermSplitting.md) | lemma | 358–392 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SplitTameCharacters.lean](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/README.md) · [AdaptedSplitting.lean](../../../Weil/MixedModel/AdaptedSplitting.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/README.md) · [`src/Lib/Weil/MixedModel/AdaptedSplitting.lean`](../../../Weil/MixedModel/AdaptedSplitting.lean/README.md)
 
-**Used by files:** [ConstantTerm.lean](../ConstantTerm.lean/README.md) · [Slices.lean](../../../Weil/MixedModel/Slices.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/Tower/ConstantTerm.lean`](../ConstantTerm.lean/README.md) · [`src/Lib/Weil/MixedModel/Slices.lean`](../../../Weil/MixedModel/Slices.lean/README.md)
 <!-- /frag:index -->

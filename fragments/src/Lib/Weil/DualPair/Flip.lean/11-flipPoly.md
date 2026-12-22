@@ -39,22 +39,22 @@ content_hash: 51f47d405118
 - [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`exists_flipPoly_map_conj_eq`](../../../../New/Determinant/Chain/TriangleLifts.lean/28-exists_flipPoly_map_conj_eq.md#frag-14ade7ad) · `src/New/Determinant/Chain/TriangleLifts.lean`
-- [`Modulus.exists_modKernel_flip`](18-Modulus.exists_modKernel_flip.md#frag-466a4644)
-- [`exists_conj_modKernel_leftPair_eq`](../../../../New/Determinant/Chain/ChainNorms.lean/13-exists_conj_modKernel_leftPair_eq.md#frag-50c00ae2) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`realMap_flipCoords_polyVector`](12-realMap_flipCoords_polyVector.md#frag-545ed6a3)
-- [`arrowProduct_integrated_polyVector`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/03-arrowProduct_integrated_polyVector.md#frag-77a512c3) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`exists_inner_triangleTransposedLift_eq`](../../../../New/Determinant/Chain/ChainNorms.lean/14-exists_inner_triangleTransposedLift_eq.md#frag-7fb7bd91) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`Modulus.exists_modKernel_flip`](18-Modulus.exists_modKernel_flip.md#frag-466a4644)
 - [`Exchange.exists_conj_modKernel_eq_swap`](19-Exchange.exists_conj_modKernel_eq_swap.md#frag-cc579a30)
 - [`exists_modKernel_flip_line`](20-exists_modKernel_flip_line.md#frag-df173317)
 - [`exists_columnLineKernel_eq`](../../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/22-exists_columnLineKernel_eq.md#frag-e28dece1) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`exists_conj_modKernel_leftPair_eq`](../../../../New/Determinant/Chain/ChainNorms.lean/13-exists_conj_modKernel_leftPair_eq.md#frag-50c00ae2) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_inner_triangleTransposedLift_eq`](../../../../New/Determinant/Chain/ChainNorms.lean/14-exists_inner_triangleTransposedLift_eq.md#frag-7fb7bd91) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_flipPoly_map_conj_eq`](../../../../New/Determinant/Chain/TriangleLifts.lean/28-exists_flipPoly_map_conj_eq.md#frag-892bc08d) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`arrowProduct_integrated_polyVector`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/03-arrowProduct_integrated_polyVector.md#frag-77a512c3) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-36fc068c"></a>
 ## 1 · `flipPoly` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=653b0db0edb5 noted=653b0db0edb5 -->

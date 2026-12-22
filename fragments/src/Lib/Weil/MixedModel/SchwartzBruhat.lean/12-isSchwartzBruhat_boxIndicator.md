@@ -53,7 +53,7 @@ content_hash: 954f41d9979d
 ## 1 · `isSchwartzBruhat_boxIndicator` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2f74b261bc7b noted=2f74b261bc7b -->

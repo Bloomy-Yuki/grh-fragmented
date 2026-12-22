@@ -55,8 +55,8 @@ content_hash: d15c0bcc1a84
 - [`G.det`](../../../Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`exists_doubling_bound`](20-exists_doubling_bound.md#frag-081cf9b8)
 - [`integral_conj_theta_mul_theta`](19-integral_conj_theta_mul_theta.md#frag-bd75785a)
+- [`exists_doubling_bound`](20-exists_doubling_bound.md#frag-081cf9b8)
 <!-- /frag:links -->
 
 <a id="frag-78693709"></a>

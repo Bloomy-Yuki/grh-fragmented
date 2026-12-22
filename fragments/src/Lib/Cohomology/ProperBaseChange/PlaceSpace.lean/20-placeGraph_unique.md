@@ -43,18 +43,18 @@ content_hash: 33b6ced82a5f
 - [`isCoprime_denominator_numerator`](09-isCoprime_denominator_numerator.md#frag-a5759c92)
 
 **Used by:**
-- [`New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces`](../Theorem.lean/15-New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces.md#frag-06c64278) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-69d0c1ad) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`isProperOver_placeSpace`](28-isProperOver_placeSpace.md#frag-fafcde14)
 - [`exists_valuationSubring_eq_finiteValueSubring`](29-exists_valuationSubring_eq_finiteValueSubring.md#frag-86ba9fc8)
 - [`New.Variety.ResiduePlace.residueValue`](../Theorem.lean/03-New.Variety.ResiduePlace.residueValue.md#frag-d8f0cfee) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`isProperOver_placeSpace`](28-isProperOver_placeSpace.md#frag-fafcde14)
+- [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-69d0c1ad) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces`](../Theorem.lean/15-New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces.md#frag-06c64278) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-de07dc2e"></a>
 ## 1 · `placeGraph_unique` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e4771cd18d4b noted=e4771cd18d4b -->

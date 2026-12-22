@@ -35,16 +35,16 @@ content_hash: 59a2b4bc05bf
 <!-- frag:links -->
 **Source:** [`src/New/Spanning/MainTerm/FiniteSieveSystem.lean` L2–39](../../../../../../src/New/Spanning/MainTerm/FiniteSieveSystem.lean#L2-L39) · **File overview:** [FiniteSieveSystem.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Spanning/Frames/FixedLines.lean`](../../Frames/FixedLines.lean/README.md)
+- [`src/New/Spanning/MainTerm/SiegelTopBound.lean`](../SiegelTopBound.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-c3f57755"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4dcd69598ad0 noted=4dcd69598ad0 -->
@@ -56,10 +56,7 @@ import New.Spanning.MainTerm.SiegelTopBound
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-c275c401"></a>

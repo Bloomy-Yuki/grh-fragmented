@@ -48,7 +48,7 @@ content_hash: 4263c533f7d5
 ## 1 · `New.star_smul_sub_one_mul_one_add_smul_eq_neg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9c15cb5e884b noted=9c15cb5e884b -->

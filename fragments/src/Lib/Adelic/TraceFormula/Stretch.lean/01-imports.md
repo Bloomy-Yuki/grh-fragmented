@@ -38,15 +38,14 @@ content_hash: ba28a62c3c55
 **Depends on:**
 - [`CMType`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`](../../Reduction/FirstMinimumShortBases.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-d82821de"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=27d49d1b628c noted=27d49d1b628c -->
@@ -57,10 +56,7 @@ import Lib.Adelic.Reduction.FirstMinimumShortBases
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-52cc3184"></a>

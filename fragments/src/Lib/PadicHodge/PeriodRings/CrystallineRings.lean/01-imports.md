@@ -38,15 +38,13 @@ content_hash: fd3df289b8da
 **Depends on:**
 - [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`FrobGal`, `Ainf`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
 
 <a id="frag-5420f8c8"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d59764b77e92 noted=d59764b77e92 -->
@@ -57,10 +55,7 @@ import Lib.PadicHodge.PeriodRings.Ainf
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-f23dade5"></a>

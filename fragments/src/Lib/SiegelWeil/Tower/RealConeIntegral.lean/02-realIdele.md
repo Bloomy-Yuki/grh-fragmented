@@ -39,32 +39,32 @@ content_hash: e14760fa5d2f
 - [`𝔸`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`exists_realTargetZeroTerm_realPairWeil`](../../../Weil/MixedModel/TargetZeroTerm.lean/13-exists_realTargetZeroTerm_realPairWeil.md#frag-0b201519) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
-- [`IsPeriodIdentity`](../../../../New/Determinant/Exchange/LargeTriple.lean/28-IsPeriodIdentity.md#frag-0db7f948) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`analyticOnNhd_gammaIntegral`](../FunctionalEquation.lean/08-analyticOnNhd_gammaIntegral.md#frag-0e16a312) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
-- [`coneIntegrand`](04-coneIntegrand-and-2-more.md#frag-0faa9994)
-- [`exists_coneIntegrand_eq_smul`](../../../../New/Determinant/Exchange/ConeImage.lean/16-exists_coneIntegrand_eq_smul.md#frag-1b070acf) · `src/New/Determinant/Exchange/ConeImage.lean`
-- [`coneIntegrand_tateVector`](../TestVector.lean/21-coneIntegrand_tateVector.md#frag-3767b233) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
-- [`ideleAbs_realIdele_eq_prod`, `continuous_ideleAbs_realIdele`](03-ideleAbs_realIdele_eq_prod-and-1-more.md#frag-3874f667)
-- [`coneKernel_eq`](../LargeSideConstantTerm.lean/20-coneKernel_eq.md#frag-5ce94619) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`integrable_gammaWeight_mul_rpow`](../FunctionalEquation.lean/05-integrable_gammaWeight_mul_rpow.md#frag-62339e24) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
-- [`HasPosMellinTransform`](../../../../New/Determinant/Exchange/ConeImage.lean/11-HasPosMellinTransform.md#frag-6b39c7db) · `src/New/Determinant/Exchange/ConeImage.lean`
-- [`hasPosMellinTransform_comp_conePoint`](../../../../New/Determinant/Exchange/ConeImage.lean/13-hasPosMellinTransform_comp_conePoint.md#frag-6e6c3608) · `src/New/Determinant/Exchange/ConeImage.lean`
-- [`det_eq_realIdele_mul_finIdeleIncl`](../../../../New/Determinant/Exchange/LargeTriple.lean/27-det_eq_realIdele_mul_finIdeleIncl.md#frag-9d48f5ac) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`gammaIntegral`](../FunctionalEquation.lean/04-gammaWeight-and-1-more.md#frag-afd50e65) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
-- [`exists_integral_thetaTerm_eq_of_periods`](../../../../New/Determinant/Exchange/LargeTriple.lean/32-exists_integral_thetaTerm_eq_of_periods.md#frag-bacfd4be) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`realIdele_mul_finIdeleIncl_ideleParts`](../FiniteTateIntegral.lean/21-realIdele_mul_finIdeleIncl_ideleParts.md#frag-c0410839) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
-- [`exists_thetaLarge_cone_eq_mul`](../../../../New/Determinant/Exchange/ConeImage.lean/18-exists_thetaLarge_cone_eq_mul.md#frag-cb0cedb9) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`gammaIntegral`](../FunctionalEquation.lean/04-gammaWeight-and-1-more.md#frag-afd50e65) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
+- [`integrable_gammaWeight_mul_rpow`](../FunctionalEquation.lean/05-integrable_gammaWeight_mul_rpow.md#frag-62339e24) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
 - [`gammaIntegral_pos`](../FunctionalEquation.lean/07-gammaIntegral_pos.md#frag-d27d6d04) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
-- [`HasPosMellinTransform.mul_sqrt_pow`](../../../../New/Determinant/Exchange/ConeImage.lean/12-HasPosMellinTransform.mul_sqrt_pow.md#frag-ec500c97) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`analyticOnNhd_gammaIntegral`](../FunctionalEquation.lean/08-analyticOnNhd_gammaIntegral.md#frag-0e16a312) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
 - [`integral_coneIntegrand_tateVector`](../FunctionalEquation.lean/12-integral_coneIntegrand_tateVector.md#frag-eccc4d5b) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
+- [`coneKernel_eq`](../LargeSideConstantTerm.lean/20-coneKernel_eq.md#frag-5ce94619) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`ideleAbs_realIdele_eq_prod`, `continuous_ideleAbs_realIdele`](03-ideleAbs_realIdele_eq_prod-and-1-more.md#frag-3874f667)
+- [`coneIntegrand`](04-coneIntegrand-and-2-more.md#frag-0faa9994)
+- [`coneIntegrand_tateVector`](../TestVector.lean/21-coneIntegrand_tateVector.md#frag-3767b233) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`exists_realTargetZeroTerm_realPairWeil`](../../../Weil/MixedModel/TargetZeroTerm.lean/13-exists_realTargetZeroTerm_realPairWeil.md#frag-0b201519) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`HasPosMellinTransform`](../../../../New/Determinant/Exchange/ConeImage.lean/11-HasPosMellinTransform.md#frag-6b39c7db) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`HasPosMellinTransform.mul_sqrt_pow`](../../../../New/Determinant/Exchange/ConeImage.lean/12-HasPosMellinTransform.mul_sqrt_pow.md#frag-ee7bd19b) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`hasPosMellinTransform_comp_conePoint`](../../../../New/Determinant/Exchange/ConeImage.lean/13-hasPosMellinTransform_comp_conePoint.md#frag-6e6c3608) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`exists_coneIntegrand_eq_smul`](../../../../New/Determinant/Exchange/ConeImage.lean/16-exists_coneIntegrand_eq_smul.md#frag-cbc310a6) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`exists_thetaLarge_cone_eq_mul`](../../../../New/Determinant/Exchange/ConeImage.lean/18-exists_thetaLarge_cone_eq_mul.md#frag-cb0cedb9) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`det_eq_realIdele_mul_finIdeleIncl`](../../../../New/Determinant/Exchange/LargeTriple.lean/27-det_eq_realIdele_mul_finIdeleIncl.md#frag-9d48f5ac) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`IsPeriodIdentity`](../../../../New/Determinant/Exchange/LargeTriple.lean/28-IsPeriodIdentity.md#frag-0db7f948) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`exists_integral_thetaTerm_eq_of_periods`](../../../../New/Determinant/Exchange/LargeTriple.lean/32-exists_integral_thetaTerm_eq_of_periods.md#frag-bacfd4be) · `src/New/Determinant/Exchange/LargeTriple.lean`
 <!-- /frag:links -->
 
 <a id="frag-6910d636"></a>
 ## 1 · `realIdele` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e8f5d9f55d01 noted=e8f5d9f55d01 -->

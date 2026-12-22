@@ -47,9 +47,9 @@ content_hash: 8971afd5c3e1
 - [`mem_withOrders_of_mem_hodgeFil`](../ExponentLattices.lean/23-mem_withOrders_of_mem_hodgeFil.md#frag-5653fef4) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 
 **Used by:**
-- [`pointsOver_nonempty_of_costs`](35-pointsOver_nonempty_of_costs.md#frag-529b2361)
-- [`exists_isOperatorOfCost_mem_deepElements_raiseOrder`](../FewLowJumps.lean/06-exists_isOperatorOfCost_mem_deepElements_raiseOrder.md#frag-75fc9862) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`exists_isOperatorOfCost_zero_mem_deepElements`](../FewLowJumps.lean/04-exists_isOperatorOfCost_zero_mem_deepElements.md#frag-f0214734) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`exists_isOperatorOfCost_mem_deepElements_raiseOrder`](../FewLowJumps.lean/06-exists_isOperatorOfCost_mem_deepElements_raiseOrder.md#frag-75fc9862) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`pointsOver_nonempty_of_costs`](35-pointsOver_nonempty_of_costs.md#frag-529b2361)
 <!-- /frag:links -->
 
 <a id="frag-30932757"></a>

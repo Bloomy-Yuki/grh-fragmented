@@ -49,7 +49,7 @@ content_hash: 0dd428a31ab9
 ## 1 · `rootPowHom_commutatorLog` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1ce0d4700db9 noted=1ce0d4700db9 -->

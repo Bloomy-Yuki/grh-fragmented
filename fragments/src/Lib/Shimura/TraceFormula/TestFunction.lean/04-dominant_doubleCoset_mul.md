@@ -53,7 +53,7 @@ content_hash: 82ac7d2ce917
 ## 1 · `dominant_doubleCoset_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=797b0836da9f noted=797b0836da9f -->

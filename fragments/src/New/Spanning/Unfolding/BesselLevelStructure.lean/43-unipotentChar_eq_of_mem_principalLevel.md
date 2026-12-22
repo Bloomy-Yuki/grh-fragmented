@@ -55,11 +55,11 @@ content_hash: 9d8f2a71fc33
 - [`selfDualChar_eq_one_of_mem`](33-selfDualChar_eq_one_of_mem.md#frag-7f648615)
 
 **Used by:**
-- [`exists_rat_approx_unipotentChar_eq`](47-exists_rat_approx_unipotentChar_eq.md#frag-0a3257f9)
+- [`IsFillingData.extendedBesselChar_toPlaces_translateByClassReps`](../../MainTerm/GlobalToLocal.lean/28-IsFillingData.extendedBesselChar_toPlaces_translateByClassRe.md#frag-f3369a7a) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`besselFn_mul_of_mem_classUnipotent`](../AmplitudeSums.lean/07-besselFn_mul_of_mem_classUnipotent.md#frag-17c6d3ac) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 - [`prod_wave_eq_star_unipotentChar`](45-prod_wave_eq_star_unipotentChar.md#frag-864216b7)
+- [`exists_rat_approx_unipotentChar_eq`](47-exists_rat_approx_unipotentChar_eq.md#frag-0a3257f9)
 - [`exists_eq_unipotent_mul_inclX`](../SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-b0640bf7) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`IsFillingData.extendedBesselChar_toPlaces_translateByClassReps`](../../MainTerm/GlobalToLocal.lean/28-IsFillingData.extendedBesselChar_toPlaces_translateByClassRe.md#frag-f3369a7a) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 <!-- /frag:links -->
 
 <a id="frag-431c6e40"></a>

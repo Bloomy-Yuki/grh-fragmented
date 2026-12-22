@@ -41,16 +41,16 @@ content_hash: 69c576cbd8e1
 - [`isBlockRule_iff_isMatch_of_le`](16-isBlockRule_iff_isMatch_of_le.md#frag-e1a5250e)
 
 **Used by:**
-- [`le_div_two_add_of_paramsCorrespond`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/09-le_div_two_add_of_paramsCorrespond.md#frag-0ab864e9) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`ParamsCorrespond.isMatch`](../../../Weil/Lift.lean/11-ParamsCorrespond.isMatch-and-3-more.md#frag-41f6573a) · `src/Lib/Weil/Lift.lean`
 - [`IsBlockRule.shiftedEntry_ne_zero`](21-IsBlockRule.shiftedEntry_ne_zero.md#frag-f4b66ac3)
+- [`ParamsCorrespond.isMatch`](../../../Weil/Lift.lean/11-ParamsCorrespond.isMatch-and-3-more.md#frag-41f6573a) · `src/Lib/Weil/Lift.lean`
+- [`le_div_two_add_of_paramsCorrespond`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/09-le_div_two_add_of_paramsCorrespond.md#frag-0ab864e9) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 <!-- /frag:links -->
 
 <a id="frag-eeb7ed81"></a>
 ## 1 · `isBlockRule_iff_isMatch` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0a37664347bd noted=0a37664347bd -->

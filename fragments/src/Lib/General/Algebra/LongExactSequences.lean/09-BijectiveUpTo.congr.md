@@ -40,16 +40,16 @@ content_hash: 981b49925be9
 - [`BijectiveUpTo`](07-BijectiveUpTo.md#frag-ca460487)
 
 **Used by:**
-- [`ContinuousUpTo.of_cech`](../../../Cohomology/Etale/FilteredLimits.lean/04-ContinuousUpTo.of_cech.md#frag-71b258cb) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`bijectiveUpTo_of_cech_pred`](../../../Cohomology/Etale/BijectiveComparisons.lean/40-bijectiveUpTo_of_cech_pred.md#frag-813bee78) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`bijectiveUpTo_congr`](../../../Cohomology/Etale/BijectiveComparisons.lean/48-bijectiveUpTo_congr.md#frag-f89e58c4) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`ContinuousUpTo.of_cech`](../../../Cohomology/Etale/FilteredLimits.lean/04-ContinuousUpTo.of_cech.md#frag-71b258cb) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 <!-- /frag:links -->
 
 <a id="frag-5f6300d5"></a>
 ## 1 · `BijectiveUpTo.congr` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=92dfab2f71ba noted=92dfab2f71ba -->

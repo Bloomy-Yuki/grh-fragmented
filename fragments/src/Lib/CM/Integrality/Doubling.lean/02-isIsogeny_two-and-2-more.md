@@ -45,8 +45,8 @@ content_hash: c10c35402688
 **Used by:**
 - [`torsionValue_two_mul`](../TorsionValues.lean/20-torsionValue_two_mul-and-1-more.md#frag-5dec7f6b) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`theta_add_t`](03-theta_add_t.md#frag-b709456d)
-- [`sigma_two_mul_eq`](06-sigma_two_mul_eq.md#frag-021f3c54)
 - [`twistedTranslate_t_sigma_zero_pow_four`](04-twistedTranslate_t_sigma_zero_pow_four.md#frag-be0b7efe)
+- [`sigma_two_mul_eq`](06-sigma_two_mul_eq.md#frag-021f3c54)
 <!-- /frag:links -->
 
 <a id="frag-4819709e"></a>

@@ -35,16 +35,16 @@ content_hash: c2209fc7536b
 <!-- frag:links -->
 **Source:** [`src/Lib/General/LinearAlgebra/PartnerAlgebra.lean` L2–44](../../../../../../src/Lib/General/LinearAlgebra/PartnerAlgebra.lean#L2-L44) · **File overview:** [PartnerAlgebra.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/README.md)
+- [`src/Lib/General/LinearAlgebra/HermiteForm.lean`](../HermiteForm.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-20e9a587"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=254307612ecf noted=254307612ecf -->
@@ -56,10 +56,7 @@ import Lib.General.LinearAlgebra.HermiteForm
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-122343ff"></a>

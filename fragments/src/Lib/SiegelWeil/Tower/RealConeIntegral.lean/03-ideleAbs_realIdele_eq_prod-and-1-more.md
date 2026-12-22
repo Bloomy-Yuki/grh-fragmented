@@ -48,8 +48,8 @@ content_hash: 4ada4ed6a619
 - [`fockMoment_coneIntegrand`](08-fockMoment_coneIntegrand.md#frag-6e0d396b)
 - [`continuous_coneIntegrand`](10-continuous_coneIntegrand.md#frag-faa12318)
 - [`analyticOnNhd_gammaIntegral`](../FunctionalEquation.lean/08-analyticOnNhd_gammaIntegral.md#frag-0e16a312) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
-- [`hasPosMellinTransform_comp_conePoint`](../../../../New/Determinant/Exchange/ConeImage.lean/13-hasPosMellinTransform_comp_conePoint.md#frag-6e6c3608) · `src/New/Determinant/Exchange/ConeImage.lean`
 - [`continuousOn_integral_coneKernel`](../LargeSideConstantTerm.lean/23-continuousOn_integral_coneKernel.md#frag-c9710930) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`hasPosMellinTransform_comp_conePoint`](../../../../New/Determinant/Exchange/ConeImage.lean/13-hasPosMellinTransform_comp_conePoint.md#frag-6e6c3608) · `src/New/Determinant/Exchange/ConeImage.lean`
 - [`exists_thetaLarge_cone_eq_mul`](../../../../New/Determinant/Exchange/ConeImage.lean/18-exists_thetaLarge_cone_eq_mul.md#frag-cb0cedb9) · `src/New/Determinant/Exchange/ConeImage.lean`
 <!-- /frag:links -->
 

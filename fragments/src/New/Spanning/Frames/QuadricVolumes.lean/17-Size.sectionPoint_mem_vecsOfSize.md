@@ -56,7 +56,7 @@ content_hash: 6a60064c4d7c
 ## 1 · `Size.sectionPoint_mem_vecsOfSize` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a4bc928ac02f noted=a4bc928ac02f -->

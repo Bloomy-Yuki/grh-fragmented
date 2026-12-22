@@ -52,7 +52,7 @@ content_hash: 1e5a979aac11
 ## 1 · `surjective_reindexGL_comp_blockHom_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=758be7b5349b noted=758be7b5349b -->

@@ -42,29 +42,29 @@ content_hash: 4566c34d370c
 - [`U.isClosedEmbedding_coe`](../../../General/Groups/CongruenceSubgroups.lean/31-U.isClosedEmbedding_coe.md#frag-a4151b5e) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`exists_unitary_pair_of_frame`](../../../../New/Determinant/Exchange/RealVectors.lean/19-exists_unitary_pair_of_frame.md#frag-a6da0e02) · `src/New/Determinant/Exchange/RealVectors.lean`
 - [`exists_dilation`](../../Bessel/UnipotentHaarMeasure.lean/04-exists_dilation.md#frag-dba634e4) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`exists_unitary_pair_of_frame`](../../../../New/Determinant/Exchange/RealVectors.lean/19-exists_unitary_pair_of_frame.md#frag-a6da0e02) · `src/New/Determinant/Exchange/RealVectors.lean`
 - [`New.HCParam.dsCoeffSmooth`](../../FlenstedJensen/CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`New.isCompact_U_norm_le`](../TotalMass.lean/17-New.isCompact_U_norm_le-and-1-more.md#frag-157ab0d6) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
-- [`isProperMap_sum`](../../../../New/Appendix/DiscreteSeries/Periods.lean/11-isProperMap_sum.md#frag-5c721887) · `src/New/Appendix/DiscreteSeries/Periods.lean`
 - [`hasDerivAt_smear`](../../FlenstedJensen/RightDerivatives.lean/25-hasDerivAt_smear.md#frag-5f4b229c) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
+- [`LeGramFibre.le_haar`](../GramFibre.lean/04-LeGramFibre.le_haar.md#frag-f0e14a1e) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 - [`ae_isUnit_add`](../GramPolar.lean/13-ae_isUnit_add.md#frag-70a9fb99) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`instance : MetricSpace (U J)`, `instance : ProperSpace (U J)`](../TotalMass.lean/16-instance-MetricSpace-U-J-and-1-more.md#frag-7562a1f2) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
+- [`New.isCompact_U_norm_le`](../TotalMass.lean/17-New.isCompact_U_norm_le-and-1-more.md#frag-157ab0d6) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
 - [`New.DiscreteSeries.isProperMap_inl`](../../../General/LinearAlgebra/BlockEmbeddings.lean/21-New.DiscreteSeries.isProperMap_inl.md#frag-d51978b1) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
-- [`LeGramFibre.le_haar`](../GramFibre.lean/04-LeGramFibre.le_haar.md#frag-f0e14a1e) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
-- [`IsStationary.integrable_periodIntegrand_and_measure_le`](../../../../New/Appendix/DiscreteSeries/PositionGroup.lean/17-IsStationary.integrable_periodIntegrand_and_measure_le.md#frag-139633ec) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`continuous_liftUnitriangular`, `continuous_unipotentOf`](../../Bessel/UnipotentHaarMeasure.lean/08-continuous_unipotentOf-and-3-more.md#frag-231e6325) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`IsCutBessel.continuous_normalizedCellIntegral`](../../../../New/Spanning/Frames/RealBandLimits.lean/03-IsCutBessel.continuous_normalizedCellIntegral.md#frag-663363c1) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`isUnitaryRep_detTwist`](../../../Weil/Fock/OscillatorPair.lean/17-isUnitaryRep_detTwist.md#frag-84e915ee) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`continuous_expU`](../../FlenstedJensen/RightDerivatives.lean/03-smoothMatrixFunctions.differentiable_coe-and-4-more.md#frag-88185937) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
-- [`New.integral_conj_weightMinors_mul_dsCoeff_eq_mul_ite`](../../FlenstedJensen/PsiKTypes.lean/18-New.integral_conj_weightMinors_mul_dsCoeff_eq_mul_ite.md#frag-8eec58e7) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`continuous_realPairWeil`](../../../Weil/DualPair/WeilAction.lean/19-continuous_realPairWeil.md#frag-b5e0b6d2) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`continuous_cellBoost`](../../Bruhat/ComplexPlace.lean/06-continuous_cellBoost.md#frag-c5ec48c4) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
-- [`continuous_posBlockEmb`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/05-principalMinor_posBlockEmb_eq_one-and-2-more.md#frag-c68b6762) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`continuous_signBlocksHom`](../../FlenstedJensen/FlagDensities.lean/32-coe_signBlocksHom-and-1-more.md#frag-dd8b456c) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`continuous_diagTorus`](../../Holomorphic/MaximalCompactMinors.lean/09-continuous_diagTorus.md#frag-e181f310) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
+- [`isProperMap_sum`](../../../../New/Appendix/DiscreteSeries/Periods.lean/11-isProperMap_sum.md#frag-5c721887) · `src/New/Appendix/DiscreteSeries/Periods.lean`
 - [`continuous_embedH`](../../Bessel/UnipotentHaarMeasure.lean/02-mem_besselU0_iff_apply-and-1-more.md#frag-e428d6b3) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`continuous_unipotentOf`, `continuous_liftUnitriangular`](../../Bessel/UnipotentHaarMeasure.lean/08-continuous_unipotentOf-and-3-more.md#frag-a509d5cf) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`continuous_cellBoost`](../../Bruhat/ComplexPlace.lean/06-continuous_cellBoost.md#frag-c5ec48c4) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
+- [`continuous_signBlocksHom`](../../FlenstedJensen/FlagDensities.lean/32-coe_signBlocksHom-and-1-more.md#frag-dd8b456c) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`New.integral_conj_weightMinors_mul_dsCoeff_eq_mul_ite`](../../FlenstedJensen/PsiKTypes.lean/18-New.integral_conj_weightMinors_mul_dsCoeff_eq_mul_ite.md#frag-8eec58e7) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`continuous_expU`](../../FlenstedJensen/RightDerivatives.lean/03-smoothMatrixFunctions.differentiable_coe-and-4-more.md#frag-88185937) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
+- [`continuous_diagTorus`](../../Holomorphic/MaximalCompactMinors.lean/09-continuous_diagTorus.md#frag-e181f310) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`USign.eq_of_analyticAt_of_eventually_eq`](../../Holomorphic/ModelFunction.lean/20-USign.eq_of_analyticAt_of_eventually_eq.md#frag-fd0c5f7c) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
+- [`continuous_realPairWeil`](../../../Weil/DualPair/WeilAction.lean/19-continuous_realPairWeil.md#frag-b5e0b6d2) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`isUnitaryRep_detTwist`](../../../Weil/Fock/OscillatorPair.lean/17-isUnitaryRep_detTwist.md#frag-84e915ee) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`IsStationary.integrable_periodIntegrand_and_measure_le`](../../../../New/Appendix/DiscreteSeries/PositionGroup.lean/17-IsStationary.integrable_periodIntegrand_and_measure_le.md#frag-139633ec) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`continuous_posBlockEmb`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/05-principalMinor_posBlockEmb_eq_one-and-2-more.md#frag-c68b6762) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`IsCutBessel.continuous_normalizedCellIntegral`](../../../../New/Spanning/Frames/RealBandLimits.lean/03-IsCutBessel.continuous_normalizedCellIntegral.md#frag-663363c1) · `src/New/Spanning/Frames/RealBandLimits.lean`
 <!-- /frag:links -->
 
 <a id="frag-7ef91392"></a>

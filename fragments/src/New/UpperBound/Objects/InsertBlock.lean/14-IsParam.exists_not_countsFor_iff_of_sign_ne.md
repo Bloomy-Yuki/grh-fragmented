@@ -48,7 +48,7 @@ content_hash: cfe2db2a7dff
 ## 1 · `IsParam.exists_not_countsFor_iff_of_sign_ne` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c80307ab8621 noted=c80307ab8621 -->

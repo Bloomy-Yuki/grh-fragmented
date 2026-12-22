@@ -45,8 +45,8 @@ content_hash: bb91e7c8a24d
 
 **Used by:**
 - [`IsBijective.precomp_of_bijective`](39-IsBijective.precomp_of_bijective.md#frag-00a3395d)
-- [`isAcyclicAt_perfectTilt`](../../../PadicComparison/Descent/AlmostDescent.lean/31-isAcyclicAt_perfectTilt.md#frag-2c22f0f3) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`subsingleton_H_cokernel_gluing`](../../ProjectiveLine/PerfectLine.lean/25-subsingleton_H_cokernel_gluing.md#frag-db373a92) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`isAcyclicAt_perfectTilt`](../../../PadicComparison/Descent/AlmostDescent.lean/31-isAcyclicAt_perfectTilt.md#frag-2c22f0f3) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`New.Variety.exists_hasHodgeTateWeight`](../../../PadicComparison/HodgeTate/PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-f01d5b29) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: bb91e7c8a24d
 ## 1 · `IsCohomEquiv.of_bijective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dbdb4c24f228 noted=dbdb4c24f228 -->

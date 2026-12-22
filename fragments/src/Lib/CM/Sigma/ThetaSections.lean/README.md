@@ -64,7 +64,7 @@
 | 52 | [`derivative_taylorVia_translatedX`](52-derivative_taylorVia_translatedX.md) | lemma | 1007–1015 | — | — | ⬜ | *not described yet* |
 | 53 | [`derivative_taylorVia_translatedY`](53-derivative_taylorVia_translatedY.md) | lemma | 1018–1033 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MeanValueAndTaylor.lean](../../../General/Analysis/MeanValueAndTaylor.lean/README.md) · [SUnitsAndClassNumber.lean](../../../General/NumberTheory/SUnitsAndClassNumber.lean/README.md)
+**Uses files:** [`src/Lib/General/Analysis/MeanValueAndTaylor.lean`](../../../General/Analysis/MeanValueAndTaylor.lean/README.md) · [`src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/README.md)
 
-**Used by files:** [GoodReduction.lean](../../GoodReduction.lean/README.md) · [Doubling.lean](../../Integrality/Doubling.lean/README.md)
+**Used by files:** [`src/Lib/CM/GoodReduction.lean`](../../GoodReduction.lean/README.md) · [`src/Lib/CM/Integrality/Doubling.lean`](../../Integrality/Doubling.lean/README.md)
 <!-- /frag:index -->

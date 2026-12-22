@@ -41,25 +41,25 @@ content_hash: da5413219321
 - [`betaK`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/16-betaK.md#frag-97775e3a) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
-- [`New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q`](11-New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q.md#frag-0cb1f236)
-- [`New.GaloisRep.mem_or_star_mem_insert_filter_of_isSplitPrimeToDisc`](../../../GaloisRep/Main/SeedRepresentation.lean/12-New.GaloisRep.mem_or_star_mem_insert_filter_of_isSplitPrimeT.md#frag-12d7eeda) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`New.GaloisRep.exists_place_apart`](../../../GaloisRep/Main/SplitCase.lean/03-New.GaloisRep.exists_place_apart.md#frag-12f382a4) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.sphericalCompat_of_odd`](../../../GaloisRep/Main/OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-b1e52741) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`IsSplitPrimeToDisc.isSplit_of_below`](../../../GaloisRep/Main/QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-ceaa506e) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 - [`IsSplitPrimeToDisc.exists_place_above_ne`](../../../GaloisRep/Main/QuadraticStep.lean/03-IsSplitPrimeToDisc.exists_place_above_ne.md#frag-46f41d6e) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
-- [`New.GaloisRep.isSafe_and_mem_of_mem_iff`](../../../GaloisRep/Main/SeedRepresentation.lean/16-New.GaloisRep.isSafe_and_mem_of_mem_iff.md#frag-588f63a3) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`New.GaloisRep.sphericalCompat_of_split`](../../../GaloisRep/Main/SplitCase.lean/17-New.GaloisRep.sphericalCompat_of_split.md#frag-58cd2153) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](../../../GaloisRep/Main/SeedRepresentation.lean/21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-59573c49) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`IsSplitPrimeToDisc.of_mem`](../../../GaloisRep/Main/QuadraticStep.lean/09-IsSplitPrimeToDisc.of_mem.md#frag-cf041e80) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
+- [`IsQuadraticStep`](../../../GaloisRep/Main/QuadraticStep.lean/18-IsQuadraticStep.md#frag-c4d98b5a) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 - [`exists_isStep_hasQuadSubfield`](../../../GaloisRep/Main/QuadraticStep.lean/20-exists_isStep_hasQuadSubfield.md#frag-5c66b6a8) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 - [`New.GaloisRep.isSplitPrimeToDisc_below_of_prime_norm`](../../../GaloisRep/Main/SeedRepresentation.lean/06-New.GaloisRep.isSplitPrimeToDisc_below_of_prime_norm.md#frag-6e24002f) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`IsSafe`](20-MarkedTriple-and-9-more.md#frag-86d1b7a2)
-- [`New.GaloisRep.IsPlaceApart`](../../../GaloisRep/Main/SplitCase.lean/02-New.GaloisRep.IsPlaceApart.md#frag-a1c71d9f) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`New.GaloisRep.exists_rep_of_cuspidal_type`](../../../GaloisRep/Main/SeedRepresentation.lean/22-New.GaloisRep.exists_rep_of_cuspidal_type.md#frag-a8047fa2) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`New.GaloisRep.IsSplitPrimeToDisc.isSplit`, `New.GaloisRep.IsSplitPrimeToDisc.q_mem_asIdeal_iff`, `New.GaloisRep.IsSplitPrimeToDisc.prime_q`](12-New.GaloisRep.IsSplitPrimeToDisc.isSplit-and-2-more.md#frag-b15d1783)
-- [`New.GaloisRep.sphericalCompat_of_odd`](../../../GaloisRep/Main/OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-b1e52741) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`New.GaloisRep.exists_rep_of_free_weight`](../../../GaloisRep/Main/SplitCase.lean/15-New.GaloisRep.exists_rep_of_free_weight.md#frag-b6b343d6) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.mem_or_star_mem_insert_filter_of_isSplitPrimeToDisc`](../../../GaloisRep/Main/SeedRepresentation.lean/12-New.GaloisRep.mem_or_star_mem_insert_filter_of_isSplitPrimeT.md#frag-12d7eeda) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.isSafe_and_mem_of_mem_iff`](../../../GaloisRep/Main/SeedRepresentation.lean/16-New.GaloisRep.isSafe_and_mem_of_mem_iff.md#frag-588f63a3) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`New.GaloisRep.isSafe_of_notMem_image_below`](../../../GaloisRep/Main/SeedRepresentation.lean/17-New.GaloisRep.isSafe_of_notMem_image_below.md#frag-b9938b18) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`IsQuadraticStep`](../../../GaloisRep/Main/QuadraticStep.lean/18-IsQuadraticStep.md#frag-c4d98b5a) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
-- [`IsSplitPrimeToDisc.isSplit_of_below`](../../../GaloisRep/Main/QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-ceaa506e) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
-- [`IsSplitPrimeToDisc.of_mem`](../../../GaloisRep/Main/QuadraticStep.lean/09-IsSplitPrimeToDisc.of_mem.md#frag-cf041e80) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
+- [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](../../../GaloisRep/Main/SeedRepresentation.lean/21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-59573c49) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.exists_rep_of_cuspidal_type`](../../../GaloisRep/Main/SeedRepresentation.lean/22-New.GaloisRep.exists_rep_of_cuspidal_type.md#frag-a8047fa2) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.IsPlaceApart`](../../../GaloisRep/Main/SplitCase.lean/02-New.GaloisRep.IsPlaceApart.md#frag-a1c71d9f) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.exists_place_apart`](../../../GaloisRep/Main/SplitCase.lean/03-New.GaloisRep.exists_place_apart.md#frag-12f382a4) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.exists_rep_of_free_weight`](../../../GaloisRep/Main/SplitCase.lean/15-New.GaloisRep.exists_rep_of_free_weight.md#frag-b6b343d6) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.sphericalCompat_of_split`](../../../GaloisRep/Main/SplitCase.lean/17-New.GaloisRep.sphericalCompat_of_split.md#frag-58cd2153) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q`](11-New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q.md#frag-0cb1f236)
+- [`New.GaloisRep.IsSplitPrimeToDisc.isSplit`, `New.GaloisRep.IsSplitPrimeToDisc.prime_q`, `New.GaloisRep.IsSplitPrimeToDisc.q_mem_asIdeal_iff`](12-New.GaloisRep.IsSplitPrimeToDisc.isSplit-and-2-more.md#frag-b15d1783)
+- [`IsSafe`](20-MarkedTriple-and-9-more.md#frag-86d1b7a2)
 - [`IsSafe.isSplitPrimeToDisc_below`](21-IsSafe.isSplitPrimeToDisc_below-and-1-more.md#frag-fa2b2ae2)
 <!-- /frag:links -->
 
@@ -67,7 +67,7 @@ content_hash: da5413219321
 ## 1 · `New.GaloisRep.IsSplitPrimeToDisc` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1d46b0ac4393 noted=1d46b0ac4393 -->

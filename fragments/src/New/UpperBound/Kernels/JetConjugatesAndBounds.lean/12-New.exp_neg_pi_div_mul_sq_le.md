@@ -45,7 +45,7 @@ content_hash: fbe962dd02f4
 ## 1 · `New.exp_neg_pi_div_mul_sq_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=65be516d5a7e noted=65be516d5a7e -->

@@ -64,8 +64,8 @@ content_hash: b10a37eabff9
 - [`Gf.subtype_eq_val`, `Gf.coe_inv`](../../../Adelic/Unitary/Defs.lean/11-Gf.coe_mul-and-6-more.md#frag-d13c6690) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`thetaTerm_stdRowDatum_mul_of_mem_stdLevel`](../../../../New/Determinant/Exchange/LargeTriple.lean/22-thetaTerm_stdRowDatum_mul_of_mem_stdLevel.md#frag-2585c693) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`exists_lineValue_eq`](16-exists_lineValue_eq.md#frag-ec0781cb)
+- [`thetaTerm_stdRowDatum_mul_of_mem_stdLevel`](../../../../New/Determinant/Exchange/LargeTriple.lean/22-thetaTerm_stdRowDatum_mul_of_mem_stdLevel.md#frag-2585c693) · `src/New/Determinant/Exchange/LargeTriple.lean`
 <!-- /frag:links -->
 
 <a id="frag-da09d222"></a>

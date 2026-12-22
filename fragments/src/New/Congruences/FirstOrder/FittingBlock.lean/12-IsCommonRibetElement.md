@@ -38,19 +38,19 @@ content_hash: 41b659589295
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_diagOp_mem_ellIntegralForms`](../AuxiliaryPrimeTie.lean/16-exists_diagOp_mem_ellIntegralForms.md#frag-0c99a703) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](../DenominatorBound.lean/17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-3118872d) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-5d2610c4) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`ribet_columns`](../RibetElement.lean/10-ribet_columns.md#frag-9d81e9ad) · `src/New/Congruences/FirstOrder/RibetElement.lean`
 - [`exists_heckeAlgebra_ribetElement`](../AuxiliaryPrimeTie.lean/15-exists_heckeAlgebra_ribetElement.md#frag-b4a583e3) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`exists_diagOp_mem_ellIntegralForms`](../AuxiliaryPrimeTie.lean/16-exists_diagOp_mem_ellIntegralForms.md#frag-0c99a703) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
 - [`exists_isCommonRibetElement_ellVal_le`](../DenominatorBound.lean/16-exists_isCommonRibetElement_ellVal_le.md#frag-d464fe9a) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](../DenominatorBound.lean/17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-3118872d) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`ribet_columns`](../RibetElement.lean/10-ribet_columns.md#frag-9d81e9ad) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-5d2610c4) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-677ebf7e"></a>
 ## 1 · `IsCommonRibetElement` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f960849397dd noted=f960849397dd -->

@@ -47,8 +47,8 @@ content_hash: a90b5c648a9c
 
 **Used by:**
 - [`IsFiniteTypeAt.scalar_of_finite_image_inertia`](41-IsFiniteTypeAt.scalar_of_finite_image_inertia.md#frag-42233500)
-- [`hasJumpsAt_zero_of_finite_image_inertia`](44-hasJumpsAt_zero_of_finite_image_inertia.md#frag-c36dd39d)
 - [`polyKillsAt_X_sub_C_of_finite_image_inertia`](42-polyKillsAt_X_sub_C_of_finite_image_inertia.md#frag-e0cb97b4)
+- [`hasJumpsAt_zero_of_finite_image_inertia`](44-hasJumpsAt_zero_of_finite_image_inertia.md#frag-c36dd39d)
 <!-- /frag:links -->
 
 <a id="frag-b9484b7b"></a>

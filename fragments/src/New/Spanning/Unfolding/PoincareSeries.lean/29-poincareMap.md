@@ -44,15 +44,15 @@ content_hash: b803e7511592
 - [`exists_levelSpace_tsum_cutBessel_eq`](28-exists_levelSpace_tsum_cutBessel_eq.md#frag-d665aca6)
 
 **Used by:**
+- [`coe_poincareMap`](30-coe_poincareMap.md#frag-7d59593b)
 - [`petersson_poincare`](38-petersson_poincare.md#frag-0676a36b)
-- [`coe_poincareMap`](30-coe_poincareMap.md#frag-0aff0c6f)
 <!-- /frag:links -->
 
 <a id="frag-bf4df300"></a>
 ## 1 · `poincareMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3bf98a796563 noted=3bf98a796563 -->

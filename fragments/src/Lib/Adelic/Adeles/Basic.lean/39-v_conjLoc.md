@@ -42,17 +42,17 @@ content_hash: 4c0dfae94109
 
 **Used by:**
 - [`valuation_star`](40-valuation_star.md#frag-121ab0bc)
-- [`directDatum_conj_ne_zero_iff`](../../../../New/UpperBound/Divisibility/SetupAtLevel.lean/08-directDatum_conj_ne_zero_iff.md#frag-3bfc1d8b) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`v_star_alpha_apply`](../../../../New/Derivatives/Field/WeilData.lean/18-v_star_alpha_apply.md#frag-ba02868a) · `src/New/Derivatives/Field/WeilData.lean`
-- [`SiegelWeil.vacuumCoeff_eq_spaceChar`](../../../SiegelWeil/RallisInner/SharpData.lean/25-SiegelWeil.vacuumCoeff_eq_spaceChar.md#frag-dd32d511) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`New.GaloisRep.exists_isGrunwaldChar`](../../../ClassField/Grunwald.lean/26-New.GaloisRep.exists_isGrunwaldChar.md#frag-f5de3bfc) · `src/Lib/ClassField/Grunwald.lean`
+- [`SiegelWeil.vacuumCoeff_eq_spaceChar`](../../../SiegelWeil/RallisInner/SharpData.lean/25-SiegelWeil.vacuumCoeff_eq_spaceChar.md#frag-dd32d511) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`v_star_alpha_apply`](../../../../New/Derivatives/Field/WeilData.lean/18-v_star_alpha_apply.md#frag-ba02868a) · `src/New/Derivatives/Field/WeilData.lean`
+- [`directDatum_conj_ne_zero_iff`](../../../../New/UpperBound/Divisibility/SetupAtLevel.lean/08-directDatum_conj_ne_zero_iff.md#frag-3bfc1d8b) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-5c5964a1"></a>
 ## 1 · `v_conjLoc` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ca29b0fa6543 noted=ca29b0fa6543 -->

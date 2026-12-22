@@ -48,7 +48,7 @@ content_hash: 537cbeead3ef
 ## 1 · `reindexGL_comp_galActionGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8a53b5e0a43d noted=8a53b5e0a43d -->

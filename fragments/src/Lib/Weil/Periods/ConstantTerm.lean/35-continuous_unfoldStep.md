@@ -60,8 +60,8 @@ content_hash: f94b7697dfb6
 
 **Used by:**
 - [`isEquivariant_unfoldStep`](37-isEquivariant_unfoldStep.md#frag-1ac1f872)
-- [`continuous_unfoldStage`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/21-unfoldStage_update-and-3-more.md#frag-541f24b1) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`integral_besselGroup_unfold`](../Unfolding.lean/26-integral_besselGroup_unfold.md#frag-77893188) · `src/Lib/Weil/Periods/Unfolding.lean`
+- [`continuous_unfoldStage`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/21-unfoldStage_update-and-3-more.md#frag-541f24b1) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-b2c58e41"></a>

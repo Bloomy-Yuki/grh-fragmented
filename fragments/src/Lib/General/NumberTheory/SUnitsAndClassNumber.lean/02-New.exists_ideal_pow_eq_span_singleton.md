@@ -38,16 +38,16 @@ content_hash: 3490d086962a
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.ThetaTori.exists_pow_eq_span_inv_lt`](03-New.ThetaTori.exists_pow_eq_span_inv_lt.md#frag-78c30782)
-- [`exists_levelGU_invTransposeGL_le`](../../../GaloisRep/Main/CuspidalTypes.lean/06-exists_levelGU_invTransposeGL_le.md#frag-c827c2ba) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
 - [`exists_mul_conj_eq_pow`](../../../CM/FormalGroup/PrimeNotation.lean/24-exists_mul_conj_eq_pow.md#frag-f2cb7da5) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
+- [`exists_levelGU_invTransposeGL_le`](../../../GaloisRep/Main/CuspidalTypes.lean/06-exists_levelGU_invTransposeGL_le.md#frag-c827c2ba) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
+- [`New.ThetaTori.exists_pow_eq_span_inv_lt`](03-New.ThetaTori.exists_pow_eq_span_inv_lt.md#frag-78c30782)
 <!-- /frag:links -->
 
 <a id="frag-16363e96"></a>
 ## 1 · `New.exists_ideal_pow_eq_span_singleton` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1cb68a6b90b3 noted=1cb68a6b90b3 -->

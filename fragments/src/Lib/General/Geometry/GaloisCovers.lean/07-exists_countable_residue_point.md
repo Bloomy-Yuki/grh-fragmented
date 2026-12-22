@@ -43,8 +43,8 @@ content_hash: 7256231be138
 - [`landsIn_iff_mem`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-deb58cd8) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`exists_arc_centre_eq`](../../../Shimura/IntegralModel/BallImmersion.lean/10-exists_arc_centre_eq.md#frag-0b9fa6f5) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`isGaloisCovering_of_complex_points`](18-isGaloisCovering_of_complex_points.md#frag-51f97d1c)
+- [`exists_arc_centre_eq`](../../../Shimura/IntegralModel/BallImmersion.lean/10-exists_arc_centre_eq.md#frag-0b9fa6f5) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`New.Variety.UniversalFamily.GraphClosure.congruenceRelation`](../../../Shimura/IntegralModel/TowerExistence.lean/03-New.Variety.UniversalFamily.GraphClosure.congruenceRelation.md#frag-c7621462) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 <!-- /frag:links -->
 

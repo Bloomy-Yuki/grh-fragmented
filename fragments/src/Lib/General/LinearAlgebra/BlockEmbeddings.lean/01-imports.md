@@ -35,16 +35,16 @@ content_hash: ce565c9402d5
 <!-- frag:links -->
 **Source:** [`src/Lib/General/LinearAlgebra/BlockEmbeddings.lean` L2–48](../../../../../../src/Lib/General/LinearAlgebra/BlockEmbeddings.lean#L2-L48) · **File overview:** [BlockEmbeddings.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Weil/DualPair/Defs.lean`](../../../Weil/DualPair/Defs.lean/README.md)
+- [`src/Lib/Weil/Unramified/HeckeGL.lean`](../../../Weil/Unramified/HeckeGL.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-b970008b"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a0877608932e noted=a0877608932e -->
@@ -57,10 +57,7 @@ import Lib.Weil.Unramified.HeckeGL
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-d3fa1a3c"></a>

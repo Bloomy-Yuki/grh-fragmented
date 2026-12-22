@@ -47,7 +47,7 @@ content_hash: 29a13fa3008c
 ## 1 · `mapRingHom_algebraMap_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4c7b47bca765 noted=4c7b47bca765 -->

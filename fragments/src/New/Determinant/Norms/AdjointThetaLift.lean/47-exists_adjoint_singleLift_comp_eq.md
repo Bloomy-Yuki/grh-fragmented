@@ -54,7 +54,7 @@ content_hash: 4d43b9b3562b
 ## 1 · `exists_adjoint_singleLift_comp_eq` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2bc16ab3c512 noted=2bc16ab3c512 -->

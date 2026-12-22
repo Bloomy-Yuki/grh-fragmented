@@ -42,9 +42,9 @@ content_hash: b27339ca1973
 - [`mem_range_map`](../../General/Groups/CongruenceSubgroups.lean/24-mem_range_map.md#frag-ed64a114) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`_root_.New.rationalU1_sup_integralU1_le_comap`](../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/02-_root_.New.rationalU1_sup_integralU1_le_comap.md#frag-7c924b09) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`classSum_card_norm_one_eq_mass`](08-classSum_card_norm_one_eq_mass.md#frag-82396b57)
 - [`classSum_stdRatPoints_eq_mass`](03-classSum_stdRatPoints_eq_mass.md#frag-9beef684)
+- [`classSum_card_norm_one_eq_mass`](08-classSum_card_norm_one_eq_mass.md#frag-82396b57)
+- [`_root_.New.rationalU1_sup_integralU1_le_comap`](../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/02-_root_.New.rationalU1_sup_integralU1_le_comap.md#frag-7c924b09) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-604b8955"></a>

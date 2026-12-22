@@ -63,8 +63,8 @@ content_hash: ac5d91ff16e1
 
 **Used by:**
 - [`exists_petersson_formLift_eq_rallisSeries`](../../SiegelWeil/RallisInner/SharpData.lean/13-exists_petersson_formLift_eq_rallisSeries.md#frag-810867fa) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`IsEdge.exists_petersson_lift_eq_mul`](30-IsEdge.exists_petersson_lift_eq_mul.md#frag-db19c7cd)
 - [`IsEdge.isForm_star_lift_swap`](29-IsEdge.isForm_star_lift_swap.md#frag-ddc1304e)
+- [`IsEdge.exists_petersson_lift_eq_mul`](30-IsEdge.exists_petersson_lift_eq_mul.md#frag-db19c7cd)
 <!-- /frag:links -->
 
 <a id="frag-a9bcae73"></a>

@@ -41,9 +41,9 @@ content_hash: 550ca4a1fd55
 - [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
 **Used by:**
+- [`exists_snocRel`](27-exists_snocRel.md#frag-a751d837)
 - [`symbolClass_succ`](35-symbolClass_succ.md#frag-490ceaeb)
 - [`map_cup_symbolClass_eq_map_symbolClass`](36-map_cup_symbolClass_eq_map_symbolClass.md#frag-7314dcdb)
-- [`exists_snocRel`](27-exists_snocRel.md#frag-a751d837)
 <!-- /frag:links -->
 
 <a id="frag-90e6e7e0"></a>

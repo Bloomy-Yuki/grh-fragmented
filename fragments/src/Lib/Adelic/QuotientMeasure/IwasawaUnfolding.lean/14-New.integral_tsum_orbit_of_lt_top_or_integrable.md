@@ -40,18 +40,18 @@ content_hash: 7fb923a2b0fc
 - [`New.integral_tsum_orbit_eq_integral_stabilizer`](13-New.integral_tsum_orbit_eq_integral_stabilizer.md#frag-2c3f314d)
 
 **Used by:**
-- [`orbitalIntegral_unfold`](../../TraceFormula/OrbitalUnfolding.lean/17-orbitalIntegral_unfold.md#frag-105aac3c) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`New.integral_tsum_orbit`](15-New.integral_tsum_orbit.md#frag-165b9263)
+- [`orbitalIntegral_unfold`](../../TraceFormula/OrbitalUnfolding.lean/17-orbitalIntegral_unfold.md#frag-105aac3c) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`exists_unfold_constant_term`](../../../SiegelWeil/Tower/ConstantTerm.lean/38-exists_unfold_constant_term.md#frag-48336143) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`integral_besselGroup_unfold`](../../../Weil/Periods/Unfolding.lean/26-integral_besselGroup_unfold.md#frag-77893188) · `src/Lib/Weil/Periods/Unfolding.lean`
 - [`centreCoeff_eq_integral_ratStabilizer`](../../../Weil/Periods/DescentVanishing.lean/16-centreCoeff_eq_integral_ratStabilizer.md#frag-cb376419) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`integral_besselGroup_unfold`](../../../Weil/Periods/Unfolding.lean/26-integral_besselGroup_unfold.md#frag-77893188) · `src/Lib/Weil/Periods/Unfolding.lean`
 <!-- /frag:links -->
 
 <a id="frag-46c44a9f"></a>
 ## 1 · `New.integral_tsum_orbit_of_lt_top_or_integrable` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b34c1a4d1195 noted=b34c1a4d1195 -->

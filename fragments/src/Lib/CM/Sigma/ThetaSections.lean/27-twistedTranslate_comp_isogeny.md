@@ -42,9 +42,9 @@ content_hash: b69cc938ca98
 - [`hermitianForm_mul_of_isIsogeny`](26-hermitianForm_mul_of_isIsogeny.md#frag-7c8c0753)
 
 **Used by:**
-- [`twistedTranslate_comp_mem`](49-twistedTranslate_comp_mem.md#frag-47847633)
 - [`torsionValue_comp_isogeny`](../../Integrality/TorsionValues.lean/10-torsionValue_mul-and-3-more.md#frag-5545590e) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`comp_mul_mem_sections`](33-comp_mul_mem_sections.md#frag-f23abd6b)
+- [`twistedTranslate_comp_mem`](49-twistedTranslate_comp_mem.md#frag-47847633)
 <!-- /frag:links -->
 
 <a id="frag-7ed6228a"></a>

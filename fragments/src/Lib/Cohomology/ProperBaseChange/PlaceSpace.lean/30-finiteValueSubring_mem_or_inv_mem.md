@@ -49,7 +49,7 @@ content_hash: 5f4319ccdb69
 ## 1 · `finiteValueSubring_mem_or_inv_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7bfafe9c5f03 noted=7bfafe9c5f03 -->

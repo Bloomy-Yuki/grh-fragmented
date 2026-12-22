@@ -57,7 +57,7 @@ content_hash: 51069747e85c
 ## 1 · `coe_asAlgebraHom_chosenGLRep_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5e4ba0b78e30 noted=5e4ba0b78e30 -->

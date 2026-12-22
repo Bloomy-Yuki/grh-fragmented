@@ -22,7 +22,7 @@
 | 10 | [`finite_H_ellAdicCoeff`](10-finite_H_ellAdicCoeff.md) | lemma | 179–201 | — | — | ⬜ | *not described yet* |
 | 11 | [`IsCohomEquiv.bijective_ellAdicPull`](11-IsCohomEquiv.bijective_ellAdicPull.md) | lemma | 204–220 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FilteredLimits.lean](../FilteredLimits.lean/README.md) · [Completion.lean](../../../PadicComparison/Completion.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Etale/FilteredLimits.lean`](../FilteredLimits.lean/README.md) · [`src/Lib/PadicComparison/Completion.lean`](../../../PadicComparison/Completion.lean/README.md)
 
-**Used by files:** [ProperFunctors.lean](../ProperFunctors.lean/README.md) · [Periods.lean](../../../PadicComparison/Primitive/Periods.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/Etale/ProperFunctors.lean`](../ProperFunctors.lean/README.md) · [`src/Lib/PadicComparison/Primitive/Periods.lean`](../../../PadicComparison/Primitive/Periods.lean/README.md)
 <!-- /frag:index -->

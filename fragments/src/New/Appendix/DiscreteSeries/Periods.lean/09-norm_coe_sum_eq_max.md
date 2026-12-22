@@ -51,7 +51,7 @@ content_hash: f225b6fbb469
 ## 1 · `norm_coe_sum_eq_max` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3648c8e1ea5c noted=3648c8e1ea5c -->

@@ -42,14 +42,14 @@ content_hash: 5993449bc85d
 - [`levelSpace`, `heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
-- [`cocyclesSplit_comap_proIwahori`](../IwahoriEigenforms.lean/18-cocyclesSplit_comap_proIwahori.md#frag-12b36722) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`IsTransferLevel.exists_isCommutingHeckeFamily_comap`](../PrimeDegreeTransfer.lean/25-IsTransferLevel.exists_isCommutingHeckeFamily_comap.md#frag-3363a44f) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`isLocalMatching_proIwahori`](../IwahoriEigenforms.lean/21-isLocalMatching_proIwahori.md#frag-482253d0) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`isCommutingHeckeFamily_of_isLocalRetraction`](21-isCommutingHeckeFamily_of_isLocalRetraction.md#frag-84013210)
+- [`exists_isHeckeFunctionRelation`](22-exists_isHeckeFunctionRelation.md#frag-fabf0689)
+- [`isLocalRetraction_ofSplitPlace`](23-isLocalRetraction_ofSplitPlace.md#frag-ef9ed939)
+- [`cocyclesSplit_comap_proIwahori`](../IwahoriEigenforms.lean/18-cocyclesSplit_comap_proIwahori.md#frag-12b36722) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`isLocalMatching_proIwahori`](../IwahoriEigenforms.lean/21-isLocalMatching_proIwahori.md#frag-482253d0) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`IsLocalMatching`](../PrimeDegreeTransfer.lean/03-IsLocalMatching.md#frag-d92ba5f9) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`isLocalMatching_empty`](../PrimeDegreeTransfer.lean/04-isLocalMatching_empty.md#frag-d97d0544) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`isLocalRetraction_ofSplitPlace`](23-isLocalRetraction_ofSplitPlace.md#frag-e6de1306)
-- [`exists_isHeckeFunctionRelation`](22-exists_isHeckeFunctionRelation.md#frag-fabf0689)
+- [`IsTransferLevel.exists_isCommutingHeckeFamily_comap`](../PrimeDegreeTransfer.lean/25-IsTransferLevel.exists_isCommutingHeckeFamily_comap.md#frag-3363a44f) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`exists_eigenvector_of_isTransferLevel`](../PrimeDegreeTransfer.lean/27-exists_eigenvector_of_isTransferLevel.md#frag-fbf6a207) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`heckeCommute_self`](17-heckeCommute_self.md#frag-36182ac9)
 - [`exists_isWeakBaseChange_of_matching`](../PrimeDegreeTransfer.lean/28-exists_isWeakBaseChange_of_matching.md#frag-74c118c6) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`

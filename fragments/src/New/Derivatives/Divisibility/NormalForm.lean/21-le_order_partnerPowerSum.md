@@ -47,7 +47,7 @@ content_hash: 9b05ad6efd8f
 ## 1 · `le_order_partnerPowerSum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b8ce3eb97a69 noted=b8ce3eb97a69 -->

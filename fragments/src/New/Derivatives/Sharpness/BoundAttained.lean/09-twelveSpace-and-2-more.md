@@ -50,11 +50,11 @@ content_hash: 142edbf8851d
 - [`vacVector`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e) · `src/Lib/Weil/Fock/Basic.lean`
 
 **Used by:**
+- [`exists_integral_isThetaFunction_twelveTaylor_eq`](10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-4d0e7b76)
+- [`exists_norm_le_norm_indicatorDatum`](11-exists_norm_le_norm_indicatorDatum.md#frag-72061578)
+- [`exists_le_norm_coeff_indicatorDatum`](12-exists_le_norm_coeff_indicatorDatum.md#frag-684f7c3b)
 - [`norm_map_mul_intVacuum_le`](13-norm_map_mul_intVacuum_le.md#frag-07be7305)
 - [`exists_rpow_neg_localPrimeSumTotal_le_norm_coeff`](14-exists_rpow_neg_localPrimeSumTotal_le_norm_coeff.md#frag-24abc009)
-- [`exists_norm_le_norm_indicatorDatum`](11-exists_norm_le_norm_indicatorDatum.md#frag-283388f8)
-- [`exists_le_norm_coeff_indicatorDatum`](12-exists_le_norm_coeff_indicatorDatum.md#frag-2febe764)
-- [`exists_integral_isThetaFunction_twelveTaylor_eq`](10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-4d0e7b76)
 <!-- /frag:links -->
 
 <a id="frag-b38638f5"></a>

@@ -51,16 +51,16 @@ content_hash: ba46a0f0acb7
 - [`stringMap`, `stringReversal`](../../../../Lib/Weil/Periods/Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
-- [`liftsNeighbours_middleDoubleLift`](../AdmissibleEvaluation.lean/25-liftsNeighbours_middleDoubleLift.md#frag-0a4fc11d) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`doubleLiftEvalY`](56-doubleLiftEvalY.md#frag-a51e6227)
+- [`liftsNeighbours_middleDoubleLift`](../AdmissibleEvaluation.lean/25-liftsNeighbours_middleDoubleLift.md#frag-11d4cdc2) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 - [`matchesDenominators_middleDoubleLift`](../AdmissibleEvaluation.lean/26-matchesDenominators_middleDoubleLift.md#frag-e0d050b0) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`doubleLiftEvalY`](56-doubleLiftEvalY.md#frag-a51e6227)
 <!-- /frag:links -->
 
 <a id="frag-b5d2fb36"></a>
 ## 1 · `middleDoubleLift` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d0123be942f4 noted=d0123be942f4 -->

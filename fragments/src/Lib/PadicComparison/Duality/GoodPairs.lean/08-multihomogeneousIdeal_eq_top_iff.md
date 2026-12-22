@@ -49,7 +49,7 @@ content_hash: a9ebe6bfc9f8
 - [`affinePt_eq_map`](../../../Cohomology/ProjectiveLine/ChernClass.lean/33-affinePt_eq_map.md#frag-9a558038) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 
 **Used by:**
-- [`isFiniteLerayHirsch_principal_open`](21-isFiniteLerayHirsch_principal_open.md#frag-5823de57)
+- [`isFiniteLerayHirsch_principal_open`](21-isFiniteLerayHirsch_principal_open.md#frag-ff996b0c)
 <!-- /frag:links -->
 
 <a id="frag-92de8951"></a>

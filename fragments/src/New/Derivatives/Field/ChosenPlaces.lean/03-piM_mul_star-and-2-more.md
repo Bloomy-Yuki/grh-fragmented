@@ -43,29 +43,29 @@ content_hash: 4a6c765314cc
 - [`map_star_CM`](../../../../Lib/Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-0d27e464) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`IsMarked.notMem_asIdeal`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/15-IsMarked.notMem_asIdeal.md#frag-242c2b1c) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`exists_supported_translateDatum_eq`](../../../UpperBound/Divisibility/ChainValuation.lean/05-exists_supported_translateDatum_eq.md#frag-499ec02d) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
-- [`card_stdClasses_le_exp_of_le`](../../../OneLift/ComparisonOperator/GluingMaps.lean/38-card_stdClasses_le_exp_of_le.md#frag-5850af88) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`card_stdClasses_le_exp`](../../../UpperBound/Size/Estimates.lean/15-card_stdClasses_le_exp.md#frag-5a774577) · `src/New/UpperBound/Size/Estimates.lean`
-- [`New.Data.norm_gridLevelGen`](../../../Determinant/AuxiliaryForms/DeepLevelVanishing.lean/19-New.Data.norm_gridLevelGen.md#frag-696632fd) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`IsMarked.maxCompactAt_le_levelX`](../../../UpperBound/Divisibility/MarkedPrimes.lean/24-IsMarked.maxCompactAt_le_levelX.md#frag-7c1aa338) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`exists_piM_mul_star_eq_levelPrime_mul_coprime`](04-exists_piM_mul_star_eq_levelPrime_mul_coprime.md#frag-7ccd93af)
-- [`exists_datum_norm_modKernel_sub_polyMatrixCoeff_le`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/03-exists_datum_norm_modKernel_sub_polyMatrixCoeff_le.md#frag-8eb0c46e) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`v_alpha_mul_star_eq_ideleA_norm_mul_M`](../../../UpperBound/Seesaw/LevelIdeles.lean/04-v_alpha_mul_star_eq_ideleA_norm_mul_M.md#frag-9393f75b) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
-- [`New.Exchange.eq_zero_of_petersson_translate_eq_zero`](../../../Determinant/AuxiliaryForms/DeepLevelVanishing.lean/17-New.Exchange.eq_zero_of_petersson_translate_eq_zero.md#frag-9fd372d3) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`normQ_mul_M_pow_mem_modulus`](../../../OneLift/ComparisonOperator/FirstFactors.lean/03-normQ_mul_M_pow_mem_modulus.md#frag-bcb682d8) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
-- [`M_pow_denominatorExponent_sq_mul_le_exp`](../../../OneLift/ComparisonOperator/GluingMaps.lean/40-M_pow_denominatorExponent_sq_mul_le_exp.md#frag-bf902ec7) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`glue_mem_integralForms`](../../../OneLift/ComparisonOperator/GluingMaps.lean/33-glue_mem_integralForms.md#frag-c04cf265) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`normQ_mem_and_notMem_of_mem_Q`](../../../UpperBound/Objects/Rows.lean/04-normQ_mem_and_notMem_of_mem_Q.md#frag-c96fe1e3) · `src/New/UpperBound/Objects/Rows.lean`
 - [`exists_levelPrime_mem_of_isChosen`](05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-daa0a226)
-- [`IsWeakChainDatum.translateDatum_mem_standardData`](../../../UpperBound/Divisibility/ChainValuation.lean/07-IsWeakChainDatum.translateDatum_mem_standardData.md#frag-de43e779) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
-- [`TameChar.M_mul_normQ_notMem_of_N_mem`](../../../UpperBound/Divisibility/ChainDatumExpansion.lean/20-TameChar.M_mul_normQ_notMem_of_N_mem.md#frag-f395dc1c) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`New.Exchange.eq_zero_of_petersson_translate_eq_zero`](../../../Determinant/AuxiliaryForms/DeepLevelVanishing.lean/17-New.Exchange.eq_zero_of_petersson_translate_eq_zero.md#frag-9fd372d3) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Data.norm_gridLevelGen`](../../../Determinant/AuxiliaryForms/DeepLevelVanishing.lean/19-New.Data.norm_gridLevelGen.md#frag-696632fd) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`normQ_mul_M_pow_mem_modulus`](../../../OneLift/ComparisonOperator/FirstFactors.lean/03-normQ_mul_M_pow_mem_modulus.md#frag-bcb682d8) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`glue_mem_integralForms`](../../../OneLift/ComparisonOperator/GluingMaps.lean/33-glue_mem_integralForms.md#frag-c04cf265) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`card_stdClasses_le_exp_of_le`](../../../OneLift/ComparisonOperator/GluingMaps.lean/38-card_stdClasses_le_exp_of_le.md#frag-5850af88) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`M_pow_denominatorExponent_sq_mul_le_exp`](../../../OneLift/ComparisonOperator/GluingMaps.lean/40-M_pow_denominatorExponent_sq_mul_le_exp.md#frag-bf902ec7) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`exists_datum_norm_modKernel_sub_polyMatrixCoeff_le`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/03-exists_datum_norm_modKernel_sub_polyMatrixCoeff_le.md#frag-8eb0c46e) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`eq_zero_of_integral_choiceFn_thetaKernelPairing`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/24-eq_zero_of_integral_choiceFn_thetaKernelPairing.md#frag-fbfa1b9f) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`TameChar.M_mul_normQ_notMem_of_N_mem`](../../../UpperBound/Divisibility/ChainDatumExpansion.lean/20-TameChar.M_mul_normQ_notMem_of_N_mem.md#frag-f395dc1c) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`exists_supported_translateDatum_eq`](../../../UpperBound/Divisibility/ChainValuation.lean/05-exists_supported_translateDatum_eq.md#frag-499ec02d) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
+- [`IsWeakChainDatum.translateDatum_mem_standardData`](../../../UpperBound/Divisibility/ChainValuation.lean/07-IsWeakChainDatum.translateDatum_mem_standardData.md#frag-de43e779) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
+- [`IsMarked.maxCompactAt_le_levelX`](../../../UpperBound/Divisibility/MarkedPrimes.lean/24-IsMarked.maxCompactAt_le_levelX.md#frag-7c1aa338) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`IsMarked.notMem_asIdeal`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/15-IsMarked.notMem_asIdeal.md#frag-242c2b1c) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`normQ_mem_and_notMem_of_mem_Q`](../../../UpperBound/Objects/Rows.lean/04-normQ_mem_and_notMem_of_mem_Q.md#frag-c96fe1e3) · `src/New/UpperBound/Objects/Rows.lean`
+- [`v_alpha_mul_star_eq_ideleA_norm_mul_M`](../../../UpperBound/Seesaw/LevelIdeles.lean/04-v_alpha_mul_star_eq_ideleA_norm_mul_M.md#frag-9393f75b) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
+- [`card_stdClasses_le_exp`](../../../UpperBound/Size/Estimates.lean/15-card_stdClasses_le_exp.md#frag-5a774577) · `src/New/UpperBound/Size/Estimates.lean`
 - [`IsWeakChainDatum.gaugeLe_restrictedChain_one`](../../../UpperBound/Divisibility/LocalDivisibility.lean/05-IsWeakChainDatum.gaugeLe_restrictedChain_one.md#frag-849dd27e) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
-- [`v_chosenIdele`](../../../UpperBound/Seesaw/LevelIdeles.lean/03-v_chosenIdele.md#frag-50fa7074) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
-- [`absNorm_pow_mul_card_dvd_residueMatrixCount_pow`](../../../UpperBound/Seesaw/GoodDatum.lean/16-absNorm_pow_mul_card_dvd_residueMatrixCount_pow.md#frag-5ae3a2a0) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 - [`New.Rows.span_piM`](../../../OneLift/ComparisonOperator/ExchangeData.lean/02-New.Rows.span_piM.md#frag-89391b2a) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`card_le_residueMatrixCount`](../../../UpperBound/Seesaw/Cut.lean/12-card_le_residueMatrixCount.md#frag-aabedc9f) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`absNorm_pow_mul_card_dvd_residueMatrixCount_pow`](../../../UpperBound/Seesaw/GoodDatum.lean/16-absNorm_pow_mul_card_dvd_residueMatrixCount_pow.md#frag-5ae3a2a0) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`v_chosenIdele`](../../../UpperBound/Seesaw/LevelIdeles.lean/03-v_chosenIdele.md#frag-50fa7074) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
 <!-- /frag:links -->
 
 <a id="frag-dcf6a956"></a>

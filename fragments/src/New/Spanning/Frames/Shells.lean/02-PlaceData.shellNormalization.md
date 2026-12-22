@@ -43,19 +43,19 @@ content_hash: e319f0e1486d
 - [`PlaceData.pairingNormSq`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-b5f2c2fa) · `src/New/Spanning/Frames/Densities.lean`
 
 **Used by:**
-- [`Gauge.lintegral_le_of_shells`](09-Gauge.lintegral_le_of_shells.md#frag-36e9da35)
-- [`Gauge.IsShell.setLIntegral_le_inv_height`](08-Gauge.IsShell.setLIntegral_le_inv_height.md#frag-37278a3d)
-- [`Gauge.IsShell.setLIntegral_formMajorant_le`](07-Gauge.IsShell.setLIntegral_formMajorant_le.md#frag-44c42bdc)
-- [`Gauge.IsShell.setLIntegral_le`](06-Gauge.IsShell.setLIntegral_le.md#frag-6bd78475)
 - [`lintegral_shells_le`](../FiniteShells.lean/10-lintegral_shells_le.md#frag-7fb7aa2d) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`formConst_mul_lintegral_le`](../RealShells.lean/20-formConst_mul_lintegral_le.md#frag-c766e231) · `src/New/Spanning/Frames/RealShells.lean`
+- [`Gauge.IsShell.setLIntegral_le`](06-Gauge.IsShell.setLIntegral_le.md#frag-c9ae8057)
+- [`Gauge.IsShell.setLIntegral_formMajorant_le`](07-Gauge.IsShell.setLIntegral_formMajorant_le.md#frag-44c42bdc)
+- [`Gauge.IsShell.setLIntegral_le_inv_height`](08-Gauge.IsShell.setLIntegral_le_inv_height.md#frag-37278a3d)
+- [`Gauge.lintegral_le_of_shells`](09-Gauge.lintegral_le_of_shells.md#frag-dec39db7)
 <!-- /frag:links -->
 
 <a id="frag-cd76e236"></a>
 ## 1 · `PlaceData.shellNormalization` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0988784f3d2b noted=0988784f3d2b -->

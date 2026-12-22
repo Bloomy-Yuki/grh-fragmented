@@ -25,7 +25,7 @@
 | 13 | [`exists_star_eq_common_multiple`](13-exists_star_eq_common_multiple.md) | theorem | 470–497 | — | — | ⬜ | *not described yet* |
 | 14 | [`exists_volume_stableProducts_le`](14-exists_volume_stableProducts_le.md) | theorem | 500–576 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [BesselVector.lean](../BesselVector.lean/README.md) · [OneFrame.lean](../OneFrame.lean/README.md)
+**Uses files:** [`src/New/Spanning/Frames/BesselVector.lean`](../BesselVector.lean/README.md) · [`src/New/Spanning/Frames/OneFrame.lean`](../OneFrame.lean/README.md)
 
-**Used by files:** [FiniteShells.lean](../FiniteShells.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/FiniteShells.lean`](../FiniteShells.lean/README.md)
 <!-- /frag:index -->

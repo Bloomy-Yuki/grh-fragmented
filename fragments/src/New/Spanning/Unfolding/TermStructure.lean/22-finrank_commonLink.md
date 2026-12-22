@@ -50,7 +50,7 @@ content_hash: 0aabdc2dd160
 ## 1 · `finrank_commonLink` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4141d9703c92 noted=4141d9703c92 -->

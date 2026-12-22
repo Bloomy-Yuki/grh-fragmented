@@ -45,15 +45,15 @@ content_hash: dee5aec7961d
 - [`IsFillingData`](../../MainTerm/FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 
 **Used by:**
-- [`IsFillingData.exists_intermediateGroup_places`](32-IsFillingData.exists_intermediateGroup_places.md#frag-8f81ac2a)
 - [`IsFillingData.exists_massIntegral_pi_eq`](29-IsFillingData.exists_massIntegral_pi_eq.md#frag-a9a2fce8)
+- [`IsFillingData.exists_intermediateGroup_places`](32-IsFillingData.exists_intermediateGroup_places.md#frag-8f81ac2a)
 <!-- /frag:links -->
 
 <a id="frag-af82bd79"></a>
 ## 1 · `IsFillingData.levelUnit_eq_map_evalFiber` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f792e13b24de noted=f792e13b24de -->

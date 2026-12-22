@@ -53,7 +53,7 @@ content_hash: 6672157e3e92
 ## 1 · `New.Space.exists_form_eq_tsum` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=172bb3be0683 noted=172bb3be0683 -->

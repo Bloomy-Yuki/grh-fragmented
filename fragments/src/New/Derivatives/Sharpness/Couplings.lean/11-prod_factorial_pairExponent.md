@@ -46,7 +46,7 @@ content_hash: 380bc0dd24d6
 ## 1 · `prod_factorial_pairExponent` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=919b1088d78d noted=919b1088d78d -->

@@ -46,17 +46,17 @@ content_hash: 88a00689779a
 - [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
-- [`triangleBaseLevel_le_stdLevel`, `levelOfSubgroup_bot_le_triangleBaseLevel`, `triangleRep_triangleNegEquiv_of_mem_triangleBaseLevel`](18-triangleBaseLevel_le_stdLevel-and-2-more.md#frag-d759e79a)
 - [`mem_triangleBase_iff`](15-mem_triangleBase_iff.md#frag-e9acaa4d)
-- [`exists_hasSum_inner_triangleFirstLift`](27-exists_hasSum_inner_triangleFirstLift.md#frag-08276fce)
-- [`exists_hasSum_triangleRallisTerm`](26-exists_hasSum_triangleRallisTerm.md#frag-19f7aaf2)
+- [`triangleBaseLevel_le_stdLevel`, `triangleRep_triangleNegEquiv_of_mem_triangleBaseLevel`, `levelOfSubgroup_bot_le_triangleBaseLevel`](18-triangleBaseLevel_le_stdLevel-and-2-more.md#frag-d759e79a)
+- [`eq_zero_of_weightedChain_triangleLift_eq_zero`](../../AuxiliaryForms/FirstPath.lean/07-eq_zero_of_weightedChain_triangleLift_eq_zero.md#frag-f901a338) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
 - [`gridLevelForms_eq_map_transposedChain`](../../AuxiliaryForms/FirstPath.lean/09-gridLevelForms_eq_map_transposedChain.md#frag-1e34b3e0) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`exists_isTriangle`](../ChainNorms.lean/19-exists_isTriangle.md#frag-accd21eb) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`triangleEmbedding`](16-triangleEmbedding.md#frag-67456460)
 - [`hasLevel_triangleNegEquiv`](19-hasLevel_triangleNegEquiv.md#frag-69b6294a)
 - [`mem_triangleBase_of_inner_eq_inner_triangleFirstLift`](24-mem_triangleBase_of_inner_eq_inner_triangleFirstLift.md#frag-7489d66e)
 - [`eq_zero_of_triangleFirstLift_eq_zero`](25-eq_zero_of_triangleFirstLift_eq_zero.md#frag-7737eece)
-- [`exists_isTriangle`](../ChainNorms.lean/19-exists_isTriangle.md#frag-accd21eb) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`eq_zero_of_weightedChain_triangleLift_eq_zero`](../../AuxiliaryForms/FirstPath.lean/07-eq_zero_of_weightedChain_triangleLift_eq_zero.md#frag-f901a338) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`exists_hasSum_triangleRallisTerm`](26-exists_hasSum_triangleRallisTerm.md#frag-19f7aaf2)
+- [`exists_hasSum_inner_triangleFirstLift`](27-exists_hasSum_inner_triangleFirstLift.md#frag-08276fce)
 <!-- /frag:links -->
 
 <a id="frag-ac3c8c87"></a>

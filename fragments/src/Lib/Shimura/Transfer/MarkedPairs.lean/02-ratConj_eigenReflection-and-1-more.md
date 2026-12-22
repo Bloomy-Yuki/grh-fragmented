@@ -41,13 +41,13 @@ content_hash: f16d3b63c1e0
 - [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
-- [`isSignedFrame_iff_hasSignType`](../../TraceFormula/MarkedDefiniteSums.lean/47-isSignedFrame_iff_hasSignType.md#frag-22e2b007) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
-- [`IsFixedPair.conj`](../Lefschetz.lean/11-IsFixedPair.conj.md#frag-47f9bc99) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`IsFixedPair.ratConj_reflection_eq`](../Lefschetz.lean/22-IsFixedPair.ratConj_reflection_eq.md#frag-524a0bd5) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 - [`stabilizer_markedTriple`](../../TraceFormula/MarkedDefiniteSums.lean/33-stabilizer_markedTriple.md#frag-64c40908) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
-- [`existsUnique_isFixedPair`](../Lefschetz.lean/12-existsUnique_isFixedPair.md#frag-a7e0c440) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`triple_class_eq_iff`](../Lefschetz.lean/06-triple_class_eq_iff.md#frag-ad48810a) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 - [`countTerm_mul_conjAtSplit`](../../TraceFormula/MarkedDefiniteSums.lean/36-countTerm_mul_conjAtSplit.md#frag-bb74a497) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`isSignedFrame_iff_hasSignType`](../../TraceFormula/MarkedDefiniteSums.lean/47-isSignedFrame_iff_hasSignType.md#frag-22e2b007) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`triple_class_eq_iff`](../Lefschetz.lean/06-triple_class_eq_iff.md#frag-ad48810a) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`IsFixedPair.conj`](../Lefschetz.lean/11-IsFixedPair.conj.md#frag-47f9bc99) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`existsUnique_isFixedPair`](../Lefschetz.lean/12-existsUnique_isFixedPair.md#frag-a7e0c440) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`IsFixedPair.ratConj_reflection_eq`](../Lefschetz.lean/22-IsFixedPair.ratConj_reflection_eq.md#frag-524a0bd5) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 - [`countTerm_mk`](11-countTerm_mk.md#frag-cf7f57c2)
 - [`definiteForms.rep`](../../TraceFormula/DefiniteTrace.lean/10-definiteForms.rep.md#frag-744bb9b0) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
 <!-- /frag:links -->

@@ -49,14 +49,14 @@ content_hash: 636497414ed1
 - [`hasSubst_linearSeries`](22-mvPowerSeries_constantCoeff_eq-and-3-more.md#frag-39732471)
 
 **Used by:**
-- [`scaledThetaProd_mem`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/27-scaledThetaProd_mem.md#frag-0c5c617a) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
-- [`pderiv_mem_jetRing`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/07-pderiv_mem_jetRing.md#frag-2472588c) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
 - [`translatedY_add_mem_multiSeriesRing`](38-translatedY_add_mem_multiSeriesRing.md#frag-878237c5)
-- [`CMLattice.exists_prod_twistedTranslate_eq_thetaProd_mul`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/06-CMLattice.exists_prod_twistedTranslate_eq_thetaProd_mul.md#frag-aac84a88) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 - [`pderiv_mem_multiSeriesRing`](../../../../New/Derivatives/FormalGroup/Resolution.lean/14-pderiv_mem_multiSeriesRing.md#frag-ada8b40e) · `src/New/Derivatives/FormalGroup/Resolution.lean`
+- [`scaledThetaProd_mem`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/27-scaledThetaProd_mem.md#frag-0c5c617a) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
+- [`exists_scaledThetaProd_mul_eq_one`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/28-exists_scaledThetaProd_mul_eq_one.md#frag-f157891d) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
 - [`leastValLE_of_unit_coefficients`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/30-leastValLE_of_unit_coefficients.md#frag-b927e36c) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
 - [`leastValLE_zero_of_span`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/31-leastValLE_zero_of_span.md#frag-d2bf53ad) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
-- [`exists_scaledThetaProd_mul_eq_one`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/28-exists_scaledThetaProd_mul_eq_one.md#frag-f157891d) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
+- [`pderiv_mem_jetRing`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/07-pderiv_mem_jetRing.md#frag-2472588c) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
+- [`CMLattice.exists_prod_twistedTranslate_eq_thetaProd_mul`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/06-CMLattice.exists_prod_twistedTranslate_eq_thetaProd_mul.md#frag-aac84a88) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 <!-- /frag:links -->
 
 <a id="frag-7609e2c1"></a>

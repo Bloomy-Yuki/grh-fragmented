@@ -48,7 +48,7 @@ content_hash: db8a7d432b41
 ## 1 · `IsTraceNondeg.hasSemiprimeSpan` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b3e0350ac7cd noted=b3e0350ac7cd -->

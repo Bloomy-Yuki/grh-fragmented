@@ -66,8 +66,8 @@ content_hash: c1c936d27118
 - [`ratCoordMatrix_inclX`](../../../../Lib/Weil/Periods/Grading.lean/08-ratCoordMatrix_inclX.md#frag-07a2f4e0) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
-- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`finEval_arrowProduct_equivariant`](51-finEval_arrowProduct_equivariant.md#frag-ecccfaf8)
+- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-209f5892"></a>

@@ -48,8 +48,8 @@ content_hash: b62ee07ab384
 - [`holMinorsPi_eq_div`](03-holMinorsPi_one-and-1-more.md#frag-c511c469)
 
 **Used by:**
-- [`IsHolOfWeight.eq_holMinorsPi_mul`](09-IsHolOfWeight.eq_holMinorsPi_mul.md#frag-015a255e)
 - [`IsHolOfWeight.integral_mul_conj_holMinorsPi`](08-IsHolOfWeight.integral_mul_conj_holMinorsPi.md#frag-9f8e7701)
+- [`IsHolOfWeight.eq_holMinorsPi_mul`](09-IsHolOfWeight.eq_holMinorsPi_mul.md#frag-015a255e)
 <!-- /frag:links -->
 
 <a id="frag-ea1fd7d1"></a>

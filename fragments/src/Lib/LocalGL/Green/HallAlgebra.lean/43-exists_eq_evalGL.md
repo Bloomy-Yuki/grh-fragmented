@@ -42,9 +42,9 @@ content_hash: bfe9467e5ca6
 - [`simClassOf_eq_iff`](07-simClassOf_eq_iff.md#frag-db3cd63d)
 
 **Used by:**
-- [`descendsTo_induceClassFn_greenCuspidal_mulMoebius`](../../Shintani/CosetDescent.lean/24-descendsTo_induceClassFn_greenCuspidal_mulMoebius.md#frag-1c188956) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`classInner_evalGL_prod`](44-classInner_evalGL_prod.md#frag-446b8249)
 - [`Lift.exists_lift_of_descendsTo`](../../Shintani/CosetDescent.lean/10-Lift.exists_lift_of_descendsTo.md#frag-c3444321) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`descendsTo_induceClassFn_greenCuspidal_mulMoebius`](../../Shintani/CosetDescent.lean/24-descendsTo_induceClassFn_greenCuspidal_mulMoebius.md#frag-1c188956) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`descendsTo_induceClassFn_of_rankInner_eq`](../../Shintani/CosetDescent.lean/25-descendsTo_induceClassFn_of_rankInner_eq.md#frag-d9e041f8) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: bfe9467e5ca6
 ## 1 · `exists_eq_evalGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7b33b446f736 noted=7b33b446f736 -->

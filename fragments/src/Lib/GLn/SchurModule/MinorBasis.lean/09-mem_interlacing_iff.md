@@ -47,7 +47,7 @@ content_hash: a8f4b865b959
 ## 1 · `mem_interlacing_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6612f9c7faf3 noted=6612f9c7faf3 -->

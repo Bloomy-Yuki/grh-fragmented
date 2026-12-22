@@ -41,20 +41,20 @@ content_hash: f02cce17cbad
 - [`mem_of_forall_abelianLift`](23-mem_of_forall_abelianLift.md#frag-e2958dad)
 
 **Used by:**
+- [`artinMap_locIdele`](../../../ClassField/Global/ArtinMap.lean/12-artinMap_locIdele.md#frag-e649151a) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`artinMap_map_adeleNorm`](../../../ClassField/Global/ArtinMap.lean/13-artinMap_map_adeleNorm.md#frag-7b8793e4) · `src/Lib/ClassField/Global/ArtinMap.lean`
 - [`artinMap_principalIdele_eq_one_of_isTotallyPositive`](../../../ClassField/Global/ArtinReciprocity.lean/15-abelianLift_artinMap_principalIdele_eq_one-and-1-more.md#frag-2d62e82b) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`isLocalArtin_localArtin`](../../../ClassField/Local/ArtinMap.lean/13-isLocalArtin_localArtin.md#frag-c05249d8) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`localArtin_localNorm_eq_of_isCompletionEmb`](../../../ClassField/Local/ArtinMap.lean/17-localArtin_localNorm_eq_of_isCompletionEmb.md#frag-b1f43c6f) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`exists_hom_abelianLift_eq`](25-exists_hom_abelianLift_eq.md#frag-4c70abf6)
 - [`continuous_iff_forall_isOpen_ker_comp`](26-continuous_iff_forall_isOpen_ker_comp.md#frag-6a9f6e4a)
-- [`artinMap_map_adeleNorm`](../../../ClassField/Global/ArtinMap.lean/13-artinMap_map_adeleNorm.md#frag-7b8793e4) · `src/Lib/ClassField/Global/ArtinMap.lean`
-- [`localArtin_localNorm_eq_of_isCompletionEmb`](../../../ClassField/Local/ArtinMap.lean/17-localArtin_localNorm_eq_of_isCompletionEmb.md#frag-b1f43c6f) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`isLocalArtin_localArtin`](../../../ClassField/Local/ArtinMap.lean/13-isLocalArtin_localArtin.md#frag-c05249d8) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`artinMap_locIdele`](../../../ClassField/Global/ArtinMap.lean/12-artinMap_locIdele.md#frag-e649151a) · `src/Lib/ClassField/Global/ArtinMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-9078de42"></a>
 ## 1 · `abelianization_ext` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f8bf723f804f noted=f8bf723f804f -->

@@ -46,7 +46,7 @@ content_hash: 6f126d0b0bb9
 ## 1 · `instance : OverGp k.subgroup p` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=01873fd4c698 noted=01873fd4c698 -->

@@ -40,10 +40,10 @@ content_hash: 200933620d12
 
 **Used by:**
 - [`linSubst_directionSubst_X`](07-linSubst_directionSubst_X.md#frag-06032368)
-- [`dvd_subst_coupling_directionSubst`](14-dvd_subst_coupling_directionSubst.md#frag-1de147a2)
-- [`norm_jet_columnDetProd_subst`](19-norm_jet_columnDetProd_subst.md#frag-24c82aa1)
-- [`dvd_subst_coupling_directionSubst_of_charges`](18-dvd_subst_coupling_directionSubst_of_charges.md#frag-5bda7276)
 - [`jet_columnDetProd_subst`](12-jet_columnDetProd_subst.md#frag-6ed099fd)
+- [`dvd_subst_coupling_directionSubst`](14-dvd_subst_coupling_directionSubst.md#frag-ed99974d)
+- [`dvd_subst_coupling_directionSubst_of_charges`](18-dvd_subst_coupling_directionSubst_of_charges.md#frag-5bda7276)
+- [`norm_jet_columnDetProd_subst`](19-norm_jet_columnDetProd_subst.md#frag-24c82aa1)
 - [`norm_jet_minorProd_le_of_isChargeExponent`](31-norm_jet_minorProd_le_of_isChargeExponent.md#frag-a6bc1a94)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 200933620d12
 ## 1 · `directionSubst` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ac653bba23a1 noted=ac653bba23a1 -->

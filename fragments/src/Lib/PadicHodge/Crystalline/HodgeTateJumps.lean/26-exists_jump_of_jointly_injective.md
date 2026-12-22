@@ -41,8 +41,8 @@ content_hash: 14294ea32652
 - [`exists_jump_of_linearIndependent`](25-exists_jump_of_linearIndependent.md#frag-19232501)
 
 **Used by:**
-- [`IsPotentiallyCrystalline.exists_coboundary_eq_smul`](../../BlochKato.lean/31-IsPotentiallyCrystalline.exists_coboundary_eq_smul.md#frag-28aac951) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`InClass.of_jointly_injective`](../../../ClassField/LocalDuality/CrystallineDuality.lean/18-InClass.of_jointly_injective.md#frag-33090a94) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`IsPotentiallyCrystalline.exists_coboundary_eq_smul`](../../BlochKato.lean/31-IsPotentiallyCrystalline.exists_coboundary_eq_smul.md#frag-28aac951) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`eventually_exists_inClass_sum_dualDefect_le`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/28-eventually_exists_inClass_sum_dualDefect_le.md#frag-3cb4d27f) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 <!-- /frag:links -->
 

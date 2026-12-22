@@ -41,11 +41,11 @@ content_hash: d58dead1c8aa
 
 **Used by:**
 - [`Space.IsForm.isCuspidal`](../../AutomorphicForms/Cuspidality.lean/25-Space.IsForm.isCuspidal.md#frag-08978fb0) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`instance : (volume : Measure (Gf E n)).IsMulRightInvariant`](../../Reduction/DefiniteClassSums.lean/07-instance-volume-Measure-Gf-E-n-.IsMulRightInvariant.md#frag-131bab73) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
-- [`New.integral_quotMeasure_iwasawa`](../IwasawaUnfolding.lean/24-New.integral_quotMeasure_iwasawa.md#frag-2fa18269) · `src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean`
-- [`isMulRightInvariant_haar_comap_Gamma`](../../../Weil/Periods/BesselIntegral.lean/10-isMulRightInvariant_haar_comap_Gamma.md#frag-4a45e866) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 - [`isFiniteMeasure_quotMeasure_of_isCompact`](../../AutomorphicForms/UnipotentRadical.lean/13-isFiniteMeasure_quotMeasure_of_isCompact.md#frag-9df8754c) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
+- [`New.integral_quotMeasure_iwasawa`](../IwasawaUnfolding.lean/24-New.integral_quotMeasure_iwasawa.md#frag-2fa18269) · `src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean`
+- [`instance : (volume : Measure (Gf E n)).IsMulRightInvariant`](../../Reduction/DefiniteClassSums.lean/07-instance-volume-Measure-Gf-E-n-.IsMulRightInvariant.md#frag-131bab73) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
 - [`isFiniteMeasure_besselMeasure`](../../../Weil/Periods/BesselIntegral.lean/06-besselMeasure-and-3-more.md#frag-dfbb94ac) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`isMulRightInvariant_haar_comap_Gamma`](../../../Weil/Periods/BesselIntegral.lean/10-isMulRightInvariant_haar_comap_Gamma.md#frag-4a45e866) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 <!-- /frag:links -->
 
 <a id="frag-14198ccf"></a>

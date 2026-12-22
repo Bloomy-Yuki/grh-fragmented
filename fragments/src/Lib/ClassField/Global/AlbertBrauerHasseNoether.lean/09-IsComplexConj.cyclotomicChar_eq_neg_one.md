@@ -51,7 +51,7 @@ content_hash: 7ff89b43a7c1
 ## 1 · `IsComplexConj.cyclotomicChar_eq_neg_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=286d104ac231 noted=286d104ac231 -->

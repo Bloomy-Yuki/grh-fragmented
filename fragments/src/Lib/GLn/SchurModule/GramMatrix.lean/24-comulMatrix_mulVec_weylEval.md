@@ -44,8 +44,8 @@ content_hash: 9d26a6c5bc1f
 - [`sum_coords_nablaBasis`](../SchurMatrix.lean/13-sum_coords_nablaBasis-and-1-more.md#frag-c0119d3a) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 
 **Used by:**
-- [`comulMatrix_isometry`](26-comulMatrix_isometry.md#frag-b5ce59a2)
 - [`vecMul_comulMatrix_eq_iff`](25-vecMul_comulMatrix_eq_iff.md#frag-c97aebed)
+- [`comulMatrix_isometry`](26-comulMatrix_isometry.md#frag-b5ce59a2)
 - [`comulMatrix_equivariant`](27-comulMatrix_equivariant.md#frag-d2c8a72c)
 <!-- /frag:links -->
 

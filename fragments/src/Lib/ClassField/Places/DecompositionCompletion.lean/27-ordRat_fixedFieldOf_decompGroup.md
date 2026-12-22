@@ -49,9 +49,9 @@ content_hash: 5a5f37ebdebe
 **Used by:**
 - [`ordRat_eq_zero_iff`](29-ordRat_eq_zero_iff.md#frag-57ea2876)
 - [`ordRat_nonneg_iff`](30-ordRat_nonneg_iff.md#frag-9b8fc5d9)
-- [`ramification_in_tower`](34-ramification_in_tower.md#frag-c2b42346)
-- [`exists_ordRat_eq_intCast`](33-exists_ordRat_eq_intCast.md#frag-d119158f)
 - [`ordRat_ofBase`](31-ordRat_ofBase.md#frag-d88f6d90)
+- [`exists_ordRat_eq_intCast`](33-exists_ordRat_eq_intCast.md#frag-d119158f)
+- [`ramification_in_tower`](34-ramification_in_tower.md#frag-c2b42346)
 <!-- /frag:links -->
 
 <a id="frag-0756dbc4"></a>

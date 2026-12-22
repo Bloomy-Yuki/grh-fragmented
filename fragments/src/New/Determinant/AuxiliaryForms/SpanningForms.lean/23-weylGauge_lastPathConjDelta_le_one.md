@@ -59,7 +59,7 @@ content_hash: 9c8c8f25dc02
 ## 1 · `weylGauge_lastPathConjDelta_le_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f7576b6103c5 noted=f7576b6103c5 -->

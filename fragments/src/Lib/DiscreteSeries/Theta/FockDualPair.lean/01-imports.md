@@ -35,16 +35,18 @@ content_hash: 233a40fa4c2e
 <!-- frag:links -->
 **Source:** [`src/Lib/DiscreteSeries/Theta/FockDualPair.lean` L2–63](../../../../../../src/Lib/DiscreteSeries/Theta/FockDualPair.lean#L2-L63) · **File overview:** [FockDualPair.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`](../../Rigidity/RepresentationsAndCasimirs.lean/README.md)
+- [`src/Lib/GLn/SchurModule/Basic.lean`](../../../GLn/SchurModule/Basic.lean/README.md)
+- [`src/Lib/General/Algebra/MultivariatePolynomials.lean`](../../../General/Algebra/MultivariatePolynomials.lean/README.md)
+- [`src/Lib/Weil/Fock/Basic.lean`](../../../Weil/Fock/Basic.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-3f89a18e"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c9c9465c8853 noted=c9c9465c8853 -->
@@ -58,10 +60,7 @@ import Lib.Weil.Fock.Basic
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-23d3d9e1"></a>

@@ -51,7 +51,7 @@ content_hash: fb2945aa99db
 ## 1 · `ellVal_eval_eq_add_sum_roots` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7d56e62ee140 noted=7d56e62ee140 -->

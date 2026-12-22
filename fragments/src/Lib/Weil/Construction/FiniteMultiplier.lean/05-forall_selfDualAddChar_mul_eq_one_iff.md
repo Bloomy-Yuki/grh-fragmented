@@ -47,13 +47,13 @@ content_hash: cc34b16c9381
 - [`mem_Ô`](../../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`Space.map_eq_zero_of_support_not_orthogonal`](../../DualPair/ShortIsotropicVectors.lean/07-Space.map_eq_zero_of_support_not_orthogonal.md#frag-4733282a) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
+- [`isIntMatrix_siegelBracket`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/25-isIntMatrix_siegelBracket.md#frag-f87f4a86) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`selfDualAddChar_eq_one_of_mem`](07-selfDualAddChar_eq_one_of_mem-and-1-more.md#frag-cc661e54)
 - [`mem_stdLattice_iff_selfDualAddChar`](20-mem_stdLattice_iff_selfDualAddChar.md#frag-4add5f0f)
 - [`exists_isPrimitive_addChar`](../../DualPair/Defs.lean/30-exists_isPrimitive_addChar.md#frag-6c4568b7) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`v_eq_one_of_map_selfDualAddChar`](../../DualPair/GaloisLaw.lean/06-v_eq_one_of_map_selfDualAddChar.md#frag-77668b8b) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
-- [`selfDualAddChar_eq_one_of_mem`](07-selfDualAddChar_eq_one_of_mem-and-1-more.md#frag-cc661e54)
+- [`Space.map_eq_zero_of_support_not_orthogonal`](../../DualPair/ShortIsotropicVectors.lean/07-Space.map_eq_zero_of_support_not_orthogonal.md#frag-4733282a) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 - [`ReadsAt.hasIntegralConductor_psi`](../../MixedModel/Slices.lean/16-ReadsAt.hasIntegralConductor_psi.md#frag-eb036352) · `src/Lib/Weil/MixedModel/Slices.lean`
-- [`isIntMatrix_siegelBracket`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/25-isIntMatrix_siegelBracket.md#frag-f87f4a86) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-8be84983"></a>

@@ -52,7 +52,7 @@ content_hash: c8cb0831fadc
 ## 1 · `mem_cycloGalGroup_and_valuation_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9f1d20ffc89e noted=9f1d20ffc89e -->

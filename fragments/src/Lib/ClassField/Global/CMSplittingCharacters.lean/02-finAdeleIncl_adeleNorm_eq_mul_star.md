@@ -44,8 +44,8 @@ content_hash: 16e8b59bb1ce
 - [`denseRange_algebraMap_finAdele`](../../../Adelic/Adeles/Basic.lean/61-denseRange_algebraMap_finAdele.md#frag-d8bbcf1c) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`map_finAdeleIncl_principalIdele_mul_adeleNorm`](04-map_finAdeleIncl_principalIdele_mul_adeleNorm.md#frag-a7ff35a6)
 - [`New.mem_closure_range_norm_of_apply_eq`](../../../Adelic/Landherr.lean/04-New.mem_closure_range_norm_of_apply_eq.md#frag-d6193104) · `src/Lib/Adelic/Landherr.lean`
+- [`map_finAdeleIncl_principalIdele_mul_adeleNorm`](04-map_finAdeleIncl_principalIdele_mul_adeleNorm.md#frag-a7ff35a6)
 <!-- /frag:links -->
 
 <a id="frag-999524de"></a>

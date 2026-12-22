@@ -42,21 +42,21 @@ content_hash: 9e04dfa4d6b5
 - [`cyclotomicCharMod_eq_iff`](08-cyclotomicCharMod_eq_iff.md#frag-d39382d8)
 
 **Used by:**
-- [`nsmul_exponent_eq_sub`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/22-nsmul_exponent_eq_sub.md#frag-20fb6e63) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`derivative_sub_frob_mem_principalUnits`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/26-derivative_sub_frob_mem_principalUnits.md#frag-3f0213b5) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`New.IsLargeLevel.SplitPlaces.fixes_sub_of_frobeniiDetectRoots`](../../GreenbergWiles/CocycleCounts.lean/15-New.IsLargeLevel.SplitPlaces.fixes_sub_of_frobeniiDetectRoot.md#frag-d01058e1) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
 - [`cyclotomicCharMod_eq_one_iff`](11-cyclotomicCharMod_eq_one_iff.md#frag-5de03c8e)
 - [`map_cyclotomicCharMod_mul`](13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-7de14097)
-- [`map_cyclotomicGp_smul`](../../../PadicHodge/BlochKato.lean/14-map_cyclotomicGp_smul.md#frag-883c1f7f) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`nsmul_exponent_eq_sub`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/22-nsmul_exponent_eq_sub.md#frag-20fb6e63) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`exponent_eq_of_inertia`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/24-exponent_eq_of_inertia.md#frag-cf3223d1) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`New.IsLargeLevel.SplitPlaces.fixes_sub_of_frobeniiDetectRoots`](../../GreenbergWiles/CocycleCounts.lean/15-New.IsLargeLevel.SplitPlaces.fixes_sub_of_frobeniiDetectRoot.md#frag-d01058e1) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`derivative_sub_frob_mem_principalUnits`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/26-derivative_sub_frob_mem_principalUnits.md#frag-3f0213b5) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`exists_isJacobiFamily`](../../../Cyclotomic/Stickelberger.lean/15-exists_isJacobiFamily.md#frag-dd4ee4f3) · `src/Lib/Cyclotomic/Stickelberger.lean`
+- [`map_cyclotomicGp_smul`](../../../PadicHodge/BlochKato.lean/14-map_cyclotomicGp_smul.md#frag-883c1f7f) · `src/Lib/PadicHodge/BlochKato.lean`
 <!-- /frag:links -->
 
 <a id="frag-3569614b"></a>
 ## 1 · `cyclotomicCharMod_eq_iff_unitsRep` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7800d3b0d2a4 noted=7800d3b0d2a4 -->

@@ -40,8 +40,8 @@ content_hash: b02d464db102
 - [`integral_count_eq_tsum`](15-measurePreserving_count-and-1-more.md#frag-46b6b6cc)
 
 **Used by:**
-- [`integrable_mul_tsum_cutBessel`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/25-integrable_mul_cutBessel-and-6-more.md#frag-a443ef45) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`integral_quotMeasure_tsum`](25-integral_quotMeasure_tsum.md#frag-d2cef9b5)
+- [`integrable_mul_tsum_cutBessel`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/25-integrable_mul_cutBessel-and-6-more.md#frag-a443ef45) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 <!-- /frag:links -->
 
 <a id="frag-7ad5ba6f"></a>

@@ -49,7 +49,7 @@ content_hash: cfbfa96b1826
 ## 1 · `conjTranspose_actOnCols_mul_mul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=89c700b00e22 noted=89c700b00e22 -->

@@ -42,25 +42,25 @@ content_hash: c4ac21f125ba
 - [`HodgeTest.id_fst`, `HodgeTest.id_snd_apply`, `HodgeTest.comp_fst`, `HodgeTest.comp_snd_apply`](07-HodgeTest.id_fst-and-3-more.md#frag-dafd1a2a)
 
 **Used by:**
-- [`symbolClass_succ`](../GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`New.Variety.pull_cup_along_pair`](../FixedPointFormula.lean/25-New.Variety.pull_cup_along_pair.md#frag-c535fe39) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`New.Variety.IsPointSum.cup_pointClass`](../FixedPointFormula.lean/26-New.Variety.IsPointSum.cup_pointClass.md#frag-842d6ffb) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`snocRel.exists_detTensor_boundary_eq`](../GrothendieckSymbol.lean/34-snocRel.exists_detTensor_boundary_eq.md#frag-b2c86dd7) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`symbolClass_succ`](../GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-f9a8e63f) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`map_cup_symbolClass_eq_map_symbolClass`](../GrothendieckSymbol.lean/36-map_cup_symbolClass_eq_map_symbolClass.md#frag-7314dcdb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`pullbackAlong_cross_sectionEquiv`](../Kunneth.lean/03-pullbackAlong_cross_sectionEquiv.md#frag-7a9b392d) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
-- [`New.Variety.IsPointSum.cup_pointClass`](../FixedPointFormula.lean/26-New.Variety.IsPointSum.cup_pointClass.md#frag-842d6ffb) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`exists_basis_forms_lerayHirsch`](../Kunneth.lean/04-exists_basis_forms_lerayHirsch.md#frag-a453de62) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
-- [`snocRel.exists_detTensor_boundary_eq`](../GrothendieckSymbol.lean/34-snocRel.exists_detTensor_boundary_eq.md#frag-b2c86dd7) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`hodgeTateMap_cup`](../../../PadicComparison/HodgeTate/Map.lean/28-hodgeTateMap_cup.md#frag-b79007e3) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup`](../../PointClass/ProjectiveNonvanishing.lean/26-New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup.md#frag-b815be7a) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`bijective_lerayHirsch_reprBy`](../Kunneth.lean/06-bijective_lerayHirsch_reprBy.md#frag-c45b324a) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
-- [`New.Variety.pull_cup_along_pair`](../FixedPointFormula.lean/25-New.Variety.pull_cup_along_pair.md#frag-c535fe39) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`bijective_lerayHirsch_reprBy`](../Kunneth.lean/06-bijective_lerayHirsch_reprBy.md#frag-d6d3f44d) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
 - [`hodgeCoeff`](12-hodgeCoeff-and-2-more.md#frag-defba2f4)
+- [`New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup`](../../PointClass/ProjectiveNonvanishing.lean/26-New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup.md#frag-b815be7a) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`wedgePairing`](../../../PadicComparison/HodgeTate/Map.lean/12-wedgePairing.md#frag-ff73f22f) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`hodgeTateMap_cup`](../../../PadicComparison/HodgeTate/Map.lean/28-hodgeTateMap_cup.md#frag-bf67d518) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-65548870"></a>
 ## 1 · `exteriorAlg` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6ba531243ee1 noted=6ba531243ee1 -->

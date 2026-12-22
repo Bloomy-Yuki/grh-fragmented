@@ -43,16 +43,16 @@ content_hash: db6d327c2176
 - [`mem_lattice`](05-mem_lattice-and-6-more.md#frag-8250234a)
 
 **Used by:**
+- [`exists_isGraded`](../GradedLattice.lean/12-exists_isGraded.md#frag-f6f074d3) · `src/Lib/Weil/Periods/GradedLattice.lean`
 - [`conj_mem_stdLevel_iff`](10-conj_mem_stdLevel_iff.md#frag-0060202f)
 - [`smul_map_stringMapFin_latticePlus_le`](../../../../New/UpperBound/Seesaw/Frequency.lean/10-smul_map_stringMapFin_latticePlus_le.md#frag-08d8fa7f) · `src/New/UpperBound/Seesaw/Frequency.lean`
-- [`exists_isGraded`](../GradedLattice.lean/12-exists_isGraded.md#frag-f6f074d3) · `src/Lib/Weil/Periods/GradedLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-912c10ab"></a>
 ## 1 · `mulVec_mem_lattice_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dfc72c2c187c noted=dfc72c2c187c -->

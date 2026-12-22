@@ -48,7 +48,7 @@ content_hash: 321a7076c0b0
 ## 1 · `det_eq_det_toBlocks₁₁_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0142d0f09a28 noted=0142d0f09a28 -->

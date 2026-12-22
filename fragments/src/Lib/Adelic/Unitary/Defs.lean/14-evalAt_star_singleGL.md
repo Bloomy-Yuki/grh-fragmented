@@ -52,7 +52,7 @@ content_hash: 3ca4392950ac
 ## 1 · `evalAt_star_singleGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0250ca49a15a noted=0250ca49a15a -->

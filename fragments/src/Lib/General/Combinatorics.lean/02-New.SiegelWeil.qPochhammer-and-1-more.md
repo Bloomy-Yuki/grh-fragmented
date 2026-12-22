@@ -38,45 +38,45 @@ content_hash: 88020187621a
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`qPochhammer_ne_zero`](../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/13-qPochhammer_ne_zero.md#frag-12ae0550) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`scaleRoots_heckePoly_eq`](../../GaloisRep/Main/ThetaLift.lean/07-scaleRoots_heckePoly_eq.md#frag-ab854bbc) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
+- [`exists_hasHeckePolyAt_scaleRoots_eq`](../../GaloisRep/Main/ThetaLift.lean/12-exists_hasHeckePolyAt_scaleRoots_eq.md#frag-c8ebc24a) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
+- [`exists_theta_lift_heckePoly`](../../GaloisRep/Main/ThetaLift.lean/13-exists_theta_lift_heckePoly.md#frag-a1da43b4) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
 - [`New.q_binomial_submodule`](06-New.q_binomial_submodule.md#frag-1c295373)
-- [`sum_heckePolyCoeff_mul_ite_integral_eq`](../../Weil/Unramified/HeckeTransfer.lean/10-sum_heckePolyCoeff_mul_ite_integral_eq.md#frag-1e8830af) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`New.SiegelWeil.transferWeight`](../../SiegelWeil/Formula/LagrangianZeroTerms.lean/30-New.SiegelWeil.transferWeight-and-1-more.md#frag-4a99b1da) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum`](../../SiegelWeil/Formula/LagrangianZeroTerms.lean/31-New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum.md#frag-87333651) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`New.SiegelWeil.norm_qPochhammer_neg`](../../SiegelWeil/Formula/LagrangianZeroTerms.lean/32-New.SiegelWeil.norm_qPochhammer_neg.md#frag-e4b46964) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`New.SiegelWeil.norm_transferWeight`](../../SiegelWeil/Formula/LagrangianZeroTerms.lean/33-New.SiegelWeil.norm_transferWeight.md#frag-91cd974b) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`New.SiegelWeil.sum_norm_transferWeight_lt`](../../SiegelWeil/Formula/LagrangianZeroTerms.lean/34-New.SiegelWeil.sum_norm_transferWeight_lt.md#frag-3db2b50d) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`New.SiegelWeil.sum_norm_mul_norm_zeroTerm_le`](../../SiegelWeil/Formula/LagrangianZeroTerms.lean/37-New.SiegelWeil.sum_norm_mul_norm_zeroTerm_le.md#frag-da0da37f) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm`](../../SiegelWeil/Formula/LagrangianZeroTerms.lean/38-New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm.md#frag-9f0e665b) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`qPochhammer_add`](../../Weil/Unramified/HeckeTransfer.lean/09-qPochhammer_add.md#frag-bea8d81f) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`sum_heckePolyCoeff_mul_ite_integral_eq`](../../Weil/Unramified/HeckeTransfer.lean/10-sum_heckePolyCoeff_mul_ite_integral_eq.md#frag-59b49869) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`sum_heckePolyCoeff_smul_pairWeil`](../../Weil/Unramified/HeckeTransfer.lean/15-sum_heckePolyCoeff_smul_pairWeil.md#frag-ee88145f) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`sum_heckePolyCoeff_smul_pairWeil_transposeGL`](../../Weil/Unramified/HeckeTransfer.lean/16-sum_heckePolyCoeff_smul_pairWeil_transposeGL.md#frag-27baca44) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`sum_heckePolyCoeff_smul_pairWeil_inv`](../../Weil/Unramified/HeckeTransfer.lean/17-sum_heckePolyCoeff_smul_pairWeil_inv.md#frag-cc83fba5) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`heckePolyOp_pairWeilTarget`](../../Weil/Unramified/HeckeTransfer.lean/20-heckePolyOp_pairWeilTarget.md#frag-dee2eca7) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`hecke_transfer_of_equivariant`](../../Weil/Unramified/HeckeTransfer.lean/21-hecke_transfer_of_equivariant.md#frag-c34affc7) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`hecke_transfer_of_pairing`](../../Weil/Unramified/HeckeTransfer.lean/22-hecke_transfer_of_pairing.md#frag-7b22a2c6) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`lift_swap_heckePolyOp`](../../Weil/Unramified/HeckeTransfer.lean/23-lift_swap_heckePolyOp.md#frag-ff01d851) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`hasHeckePolynomial_of_pairing`](../../Weil/Unramified/HeckeTransfer.lean/24-hasHeckePolynomial_of_pairing.md#frag-87e2cc50) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`hasHeckePolynomial_formLift`](../../Weil/Unramified/HeckeTransfer.lean/25-hasHeckePolynomial_formLift.md#frag-dca9387b) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`SiegelWeil.hasHeckePolynomial_of_apply_eq_smul_det`](../../Weil/Unramified/HeckeTransfer.lean/26-SiegelWeil.hasHeckePolynomial_of_apply_eq_smul_det.md#frag-dc69e8ca) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`SiegelWeil.hasHeckePolynomial_qPochhammer`](../../Weil/Unramified/HeckeTransfer.lean/27-SiegelWeil.hasHeckePolynomial_qPochhammer.md#frag-2f4a4a03) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`heckePolyOp_pairWeilTarget`](../../Weil/Unramified/HeckeTransfer.lean/20-heckePolyOp_pairWeilTarget.md#frag-35c34830) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`detPeriod_insert`](../../../New/OneLift/HeckeValues/PeriodAtOne.lean/10-detPeriod_insert.md#frag-35fdc629) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
+- [`apply_one_eq_of_heckePolyEval_eq`](../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/09-apply_one_eq_of_heckePolyEval_eq.md#frag-88678e45) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`neg_coeff_eq_of_hasLiftHeckePolynomial`](../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/11-neg_coeff_eq_of_hasLiftHeckePolynomial.md#frag-72b647fe) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`detPeriod_mul_upsilonU1_insert`](../../../New/Congruences/Selmer/ClassSums.lean/08-detPeriod_mul_upsilonU1_insert.md#frag-b3733292) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`exists_isTwistMeasure_of_z_eq_one`](../../../New/Congruences/Selmer/ClassSums.lean/10-exists_isTwistMeasure_of_z_eq_one.md#frag-c77f17dc) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`DescentPair.hasHeckePolynomial_thetaLift`](../../../New/Determinant/Norms/AdjointThetaLift.lean/09-DescentPair.hasHeckePolynomial_thetaLift.md#frag-d40acda6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`qPochhammer_ne_zero`](../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/13-qPochhammer_ne_zero.md#frag-12ae0550) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`lift_eq_zero_of_heckePolyOp_eq_zero`](../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/14-lift_eq_zero_of_heckePolyOp_eq_zero.md#frag-378a945c) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`DescentPair.heckePolyOnForms_liftHeckeRoot_eq_zero`](../../../New/OneLift/HeckeValues/CharacterLift.lean/27-DescentPair.heckePolyOnForms_liftHeckeRoot_eq_zero.md#frag-3c47dba8) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`scaleRoots_heckePoly_eq`](../../GaloisRep/Main/ThetaLift.lean/07-scaleRoots_heckePoly_eq.md#frag-3ce16925) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`New.SiegelWeil.sum_norm_transferWeight_lt`](../../SiegelWeil/Formula/LagrangianZeroTerms.lean/34-New.SiegelWeil.sum_norm_transferWeight_lt.md#frag-3db2b50d) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`sum_heckePolyCoeff_smul_modDatum_eq_modDatum`](../../../New/OneLift/HeckeValues/PeriodAtOne.lean/09-sum_heckePolyCoeff_smul_modDatum_eq_modDatum.md#frag-4685b799) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
-- [`New.SiegelWeil.transferWeight`](../../SiegelWeil/Formula/LagrangianZeroTerms.lean/30-New.SiegelWeil.transferWeight-and-1-more.md#frag-4a99b1da) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`LValueData.hasLiftHeckePolynomial_trivialLift`](../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/09-LValueData.hasLiftHeckePolynomial_trivialLift.md#frag-5419e0eb) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`hecke_transfer_of_pairing`](../../Weil/Unramified/HeckeTransfer.lean/22-hecke_transfer_of_pairing.md#frag-5f0c4f68) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`sum_heckePolyCoeff_smul_pairWeil`](../../Weil/Unramified/HeckeTransfer.lean/15-sum_heckePolyCoeff_smul_pairWeil.md#frag-6baccdca) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`neg_coeff_eq_of_hasLiftHeckePolynomial`](../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/11-neg_coeff_eq_of_hasLiftHeckePolynomial.md#frag-72b647fe) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum`](../../SiegelWeil/Formula/LagrangianZeroTerms.lean/31-New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum.md#frag-87333651) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`hasHeckePolynomial_of_pairing`](../../Weil/Unramified/HeckeTransfer.lean/24-hasHeckePolynomial_of_pairing.md#frag-87e2cc50) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`apply_one_eq_of_heckePolyEval_eq`](../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/09-apply_one_eq_of_heckePolyEval_eq.md#frag-88678e45) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`New.SiegelWeil.norm_transferWeight`](../../SiegelWeil/Formula/LagrangianZeroTerms.lean/33-New.SiegelWeil.norm_transferWeight.md#frag-91cd974b) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`sum_heckePolyCoeff_smul_modDatum_eq_modDatum`](../../../New/OneLift/HeckeValues/PeriodAtOne.lean/09-sum_heckePolyCoeff_smul_modDatum_eq_modDatum.md#frag-4685b799) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
+- [`detPeriod_insert`](../../../New/OneLift/HeckeValues/PeriodAtOne.lean/10-detPeriod_insert.md#frag-5c70b0be) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 - [`IsWeakChainDatum.exists_heckePolyOp_lift`](../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/20-IsWeakChainDatum.exists_heckePolyOp_lift.md#frag-95826191) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm`](../../SiegelWeil/Formula/LagrangianZeroTerms.lean/38-New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm.md#frag-9f0e665b) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`exists_theta_lift_heckePoly`](../../GaloisRep/Main/ThetaLift.lean/13-exists_theta_lift_heckePoly.md#frag-a1da43b4) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`detPeriod_mul_upsilonU1_insert`](../../../New/Congruences/Selmer/ClassSums.lean/08-detPeriod_mul_upsilonU1_insert.md#frag-b3733292) · `src/New/Congruences/Selmer/ClassSums.lean`
 - [`HasLiftHeckePolynomial`](../../../New/UpperBound/Objects/AuxiliaryPair.lean/25-HasLiftHeckePolynomial.md#frag-b45e4d6c) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`qPochhammer_add`](../../Weil/Unramified/HeckeTransfer.lean/09-qPochhammer_add.md#frag-bea8d81f) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`hecke_transfer_of_equivariant`](../../Weil/Unramified/HeckeTransfer.lean/21-hecke_transfer_of_equivariant.md#frag-c34affc7) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`exists_isTwistMeasure_of_z_eq_one`](../../../New/Congruences/Selmer/ClassSums.lean/10-exists_isTwistMeasure_of_z_eq_one.md#frag-c77f17dc) · `src/New/Congruences/Selmer/ClassSums.lean`
-- [`exists_hasHeckePolyAt_scaleRoots_eq`](../../GaloisRep/Main/ThetaLift.lean/12-exists_hasHeckePolyAt_scaleRoots_eq.md#frag-c8ebc24a) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`SiegelWeil.hasHeckePolynomial_of_apply_eq_smul_det`](../../Weil/Unramified/HeckeTransfer.lean/26-SiegelWeil.hasHeckePolynomial_of_apply_eq_smul_det.md#frag-cc097974) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`sum_heckePolyCoeff_smul_pairWeil_inv`](../../Weil/Unramified/HeckeTransfer.lean/17-sum_heckePolyCoeff_smul_pairWeil_inv.md#frag-cc83fba5) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`DescentPair.hasHeckePolynomial_thetaLift`](../../../New/Determinant/Norms/AdjointThetaLift.lean/09-DescentPair.hasHeckePolynomial_thetaLift.md#frag-d40acda6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`New.SiegelWeil.sum_norm_mul_norm_zeroTerm_le`](../../SiegelWeil/Formula/LagrangianZeroTerms.lean/37-New.SiegelWeil.sum_norm_mul_norm_zeroTerm_le.md#frag-da0da37f) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`hasHeckePolynomial_formLift`](../../Weil/Unramified/HeckeTransfer.lean/25-hasHeckePolynomial_formLift.md#frag-dca9387b) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`lift_swap_heckePolyOp`](../../Weil/Unramified/HeckeTransfer.lean/23-lift_swap_heckePolyOp.md#frag-e3d2c6dc) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`New.SiegelWeil.norm_qPochhammer_neg`](../../SiegelWeil/Formula/LagrangianZeroTerms.lean/32-New.SiegelWeil.norm_qPochhammer_neg.md#frag-e4b46964) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`heckePolyOp_eq_sum`](../../Weil/Unramified/HeckeTransfer.lean/06-heckePolyOp_eq_sum.md#frag-68a77985) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`heckePolyEval_sum_finrank_eq`](../../Weil/Unramified/HeckeTransfer.lean/05-heckePolyEval_sum_finrank_eq.md#frag-79fdd5a7) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`heckePolyOp_eq_sum`](../../Weil/Unramified/HeckeTransfer.lean/06-heckePolyOp_eq_sum.md#frag-68a77985) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`eq_zero_of_heckePolyOp_eq_zero`](../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/02-eq_zero_of_heckePolyOp_eq_zero.md#frag-a30061a1) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 <!-- /frag:links -->
 

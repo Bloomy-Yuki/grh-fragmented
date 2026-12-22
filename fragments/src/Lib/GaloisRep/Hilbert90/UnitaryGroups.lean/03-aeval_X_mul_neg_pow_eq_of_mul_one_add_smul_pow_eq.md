@@ -39,8 +39,8 @@ content_hash: c4f213134975
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_isTwistedRoot_of_charpoly_eq`](11-exists_isTwistedRoot_of_charpoly_eq.md#frag-188ef24c)
 - [`dvd_map_comp_X_mul_neg_pow_of_charpoly_eq`](06-dvd_map_comp_X_mul_neg_pow_of_charpoly_eq.md#frag-7d209ce7)
+- [`exists_isTwistedRoot_of_charpoly_eq`](11-exists_isTwistedRoot_of_charpoly_eq.md#frag-188ef24c)
 <!-- /frag:links -->
 
 <a id="frag-ecfc1eab"></a>

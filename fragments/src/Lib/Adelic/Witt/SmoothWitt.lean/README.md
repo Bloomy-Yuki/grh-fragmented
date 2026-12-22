@@ -15,7 +15,7 @@
 | 3 | [`exists_contDiff_carrying_isotropic`](03-exists_contDiff_carrying_isotropic.md) | lemma | 50–88 | — | — | ⬜ | *not described yet* |
 | 4 | [`exists_contDiff_eventually_mulVec_eq`](04-exists_contDiff_eventually_mulVec_eq.md) | lemma | 91–119 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [WittTheorem.lean](../WittTheorem.lean/README.md) · [MeanValueAndTaylor.lean](../../../General/Analysis/MeanValueAndTaylor.lean/README.md) · [HermitianMatrices.lean](../../../General/LinearAlgebra/HermitianMatrices.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Witt/WittTheorem.lean`](../WittTheorem.lean/README.md) · [`src/Lib/General/Analysis/MeanValueAndTaylor.lean`](../../../General/Analysis/MeanValueAndTaylor.lean/README.md) · [`src/Lib/General/LinearAlgebra/HermitianMatrices.lean`](../../../General/LinearAlgebra/HermitianMatrices.lean/README.md)
 
-**Used by files:** [ConeImage.lean](../../../../New/Determinant/Exchange/ConeImage.lean/README.md)
+**Used by files:** [`src/New/Determinant/Exchange/ConeImage.lean`](../../../../New/Determinant/Exchange/ConeImage.lean/README.md)
 <!-- /frag:index -->

@@ -43,15 +43,15 @@ content_hash: 5ece74fc52f5
 - [`isPrimitiveRoot_zeta`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-50336869) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`Parameters.isResolution_resolutionVectors_zeta_pow`](../StandardDataProducts.lean/05-Parameters.isResolution_resolutionVectors_zeta_pow.md#frag-18ebdc57) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 - [`exists_isThetaProduct`](../IntegralVacuum.lean/09-exists_isThetaProduct.md#frag-4a38a739) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`Parameters.isResolution_resolutionVectors_zeta_pow`](../StandardDataProducts.lean/05-Parameters.isResolution_resolutionVectors_zeta_pow.md#frag-18ebdc57) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 <!-- /frag:links -->
 
 <a id="frag-e15244a1"></a>
 ## 1 · `isTightFrame_zeta_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f1f064dc6c19 noted=f1f064dc6c19 -->

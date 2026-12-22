@@ -38,11 +38,11 @@ content_hash: 6516baff300e
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`norm_principalMinor_mul_gain_le`](06-norm_principalMinor_mul_gain_le.md#frag-1de669b4)
-- [`norm_principalMinor_twoPowDiagConj_mono`](04-norm_principalMinor_twoPowDiagConj_mono.md#frag-221c9f85)
-- [`inv_twoPowDiagConj`, `det_twoPowDiagConj_ne_zero`, `det_twoPowDiagConj`](05-det_twoPowDiagConj-and-2-more.md#frag-2a5037d8)
-- [`le_norm_weightMinors_twoPowDiagConj`](07-le_norm_weightMinors_twoPowDiagConj.md#frag-59456fd0)
 - [`posSemidef_twoPowDiagConj`](03-posSemidef_twoPowDiagConj.md#frag-92d7c815)
+- [`norm_principalMinor_twoPowDiagConj_mono`](04-norm_principalMinor_twoPowDiagConj_mono.md#frag-221c9f85)
+- [`det_twoPowDiagConj`, `inv_twoPowDiagConj`, `det_twoPowDiagConj_ne_zero`](05-det_twoPowDiagConj-and-2-more.md#frag-df2f207a)
+- [`norm_principalMinor_mul_gain_le`](06-norm_principalMinor_mul_gain_le.md#frag-c500e6c3)
+- [`le_norm_weightMinors_twoPowDiagConj`](07-le_norm_weightMinors_twoPowDiagConj.md#frag-59456fd0)
 - [`exists_norm_offOrbitIntegral_le`](19-exists_norm_offOrbitIntegral_le.md#frag-a956e3eb)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 6516baff300e
 ## 1 · `twoPowDiagConj` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f71ef7f557eb noted=f71ef7f557eb -->

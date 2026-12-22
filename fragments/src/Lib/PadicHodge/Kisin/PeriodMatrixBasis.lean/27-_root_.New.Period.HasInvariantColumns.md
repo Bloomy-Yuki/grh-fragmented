@@ -43,21 +43,21 @@ content_hash: dd4b2c5b0d8b
 - [`repMatrix`](../../Crystalline/Basic.lean/42-repMatrix-and-1-more.md#frag-ac28520f) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`exists_map_eq_pow_smul_of_hasInvariantColumns`](36-exists_map_eq_pow_smul_of_hasInvariantColumns.md#frag-1adb08e4)
-- [`_root_.New.Period.HasInvariantColumns.exists_hodge_frame`](32-_root_.New.Period.HasInvariantColumns.exists_hodge_frame.md#frag-1de13978)
-- [`_root_.New.Period.HasInvariantColumns.frobTwist`](31-_root_.New.Period.HasInvariantColumns.frobTwist.md#frag-364e9690)
-- [`_root_.New.Period.HasInvariantColumns.jump_ne_zero`](33-_root_.New.Period.HasInvariantColumns.jump_ne_zero.md#frag-5ea9a2d6)
 - [`IsPeriodMatrixOf`](28-IsPeriodMatrixOf.md#frag-ad19fd77)
+- [`_root_.New.Period.IsCrystalline.exists_hasInvariantColumns`](30-_root_.New.Period.IsCrystalline.exists_hasInvariantColumns.md#frag-f605a825)
+- [`_root_.New.Period.HasInvariantColumns.frobTwist`](31-_root_.New.Period.HasInvariantColumns.frobTwist.md#frag-364e9690)
+- [`_root_.New.Period.HasInvariantColumns.exists_hodge_frame`](32-_root_.New.Period.HasInvariantColumns.exists_hodge_frame.md#frag-cd499dbc)
+- [`_root_.New.Period.HasInvariantColumns.jump_ne_zero`](33-_root_.New.Period.HasInvariantColumns.jump_ne_zero.md#frag-5ea9a2d6)
+- [`exists_map_eq_pow_smul_of_hasInvariantColumns`](36-exists_map_eq_pow_smul_of_hasInvariantColumns.md#frag-1adb08e4)
 - [`IsChartOf.exists_transition_matrix`](38-IsChartOf.exists_transition_matrix.md#frag-dfbc7ce1)
 - [`IsChartOf.exists_mulVec_extendToBPlus_eq_smul`](39-IsChartOf.exists_mulVec_extendToBPlus_eq_smul.md#frag-e15faa59)
-- [`_root_.New.Period.IsCrystalline.exists_hasInvariantColumns`](30-_root_.New.Period.IsCrystalline.exists_hasInvariantColumns.md#frag-f605a825)
 <!-- /frag:links -->
 
 <a id="frag-15356d8d"></a>
 ## 1 · `_root_.New.Period.HasInvariantColumns` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e7112b655d94 noted=e7112b655d94 -->

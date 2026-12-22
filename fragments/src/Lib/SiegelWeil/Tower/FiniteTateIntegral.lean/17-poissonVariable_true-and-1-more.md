@@ -44,8 +44,8 @@ content_hash: af6737e28f6a
 - [`theta_lineTerm_levi`](../LargeSideConstantTerm.lean/10-theta_lineTerm_levi.md#frag-179e8518) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`tsum_lineValue_poisson`](../LargeSideConstantTerm.lean/11-tsum_lineValue_poisson.md#frag-7ecf208c) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`zetaIntegrand_eq_tsum`](../LargeSideConstantTerm.lean/13-zetaIntegrand_eq_tsum.md#frag-e7224f45) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`exists_equiv_principalAdeleUnits`](24-exists_equiv_principalAdeleUnits.md#frag-daf4e069)
 - [`ideleAbs_poissonVariable_false`](19-ideleAbs_poissonVariable_false.md#frag-e34cc273)
+- [`exists_equiv_principalAdeleUnits`](24-exists_equiv_principalAdeleUnits.md#frag-daf4e069)
 <!-- /frag:links -->
 
 <a id="frag-cc51da62"></a>

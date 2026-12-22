@@ -49,7 +49,7 @@ content_hash: 0fabe0f44d2a
 ## 1 · `principalMinor_conj_eq_det` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eb99128d680c noted=eb99128d680c -->

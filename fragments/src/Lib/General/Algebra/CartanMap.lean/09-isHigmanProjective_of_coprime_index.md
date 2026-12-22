@@ -48,7 +48,7 @@ content_hash: 05db239b55ae
 ## 1 · `isHigmanProjective_of_coprime_index` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1155a2bd6cdb noted=1155a2bd6cdb -->

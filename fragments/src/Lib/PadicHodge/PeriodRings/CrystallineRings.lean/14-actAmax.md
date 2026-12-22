@@ -54,7 +54,7 @@ content_hash: a38274153fdf
 ## 1 · `actAmax` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d83a6ba15def noted=d83a6ba15def -->

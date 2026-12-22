@@ -47,17 +47,17 @@ content_hash: 805adb91bd57
 - [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)
 
 **Used by:**
-- [`eq_zero_of_pairing_eq_zero`](29-eq_zero_of_pairing_eq_zero.md#frag-4eff124f)
-- [`eq_of_lift_star_sub`](../../Deformation/TangentBound.lean/17-eq_of_lift_star_sub.md#frag-6370dcd3) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`eq_of_comp_eq_of_pull_picClass_eq`](../../CongruenceRelation/HeckeNeighbours.lean/21-eq_of_comp_eq_of_pull_picClass_eq.md#frag-7528cf0b) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`_root_.New.Variety.finrank_tangent_le_card_index_sub_one`](../../Deformation/TangentBound.lean/20-_root_.New.Variety.finrank_tangent_le_card_index_sub_one.md#frag-7df7dd50) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`eq_zero_of_forall_snd_logarithm_eq_zero`](../../Deformation/TangentBound.lean/19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-88864baa) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`exists_factor_of_conj_pow_smul_factors`](../../CongruenceRelation/HeckeNeighbours.lean/20-exists_factor_of_conj_pow_smul_factors.md#frag-8b7d52f4) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`eq_and_comp_toFamily_eq_of_hom`](30-eq_and_comp_toFamily_eq_of_hom.md#frag-a08a199c)
-- [`New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp_eq`](../../IntegralModel/UniversalFamily.lean/10-New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp.md#frag-c0153338) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`eq_of_comp_eq_of_pull_picClass_eq`](../../CongruenceRelation/HeckeNeighbours.lean/21-eq_of_comp_eq_of_pull_picClass_eq.md#frag-7528cf0b) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`IsTwistedReduction.comp_nsmul_id_eq_zero`](../../CongruenceRelation/HeckeNeighbours.lean/27-IsTwistedReduction.comp_nsmul_id_eq_zero.md#frag-c2fc4e42) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`IsTwistedReduction.eq_of_conj_pow_smul_factors`](../../CongruenceRelation/HeckeNeighbours.lean/30-IsTwistedReduction.eq_of_conj_pow_smul_factors.md#frag-ca8185b0) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`exists_comp_eq_and_eq_of_sectionCount_eq`](../../CongruenceRelation/HeckeNeighbours.lean/34-exists_comp_eq_and_eq_of_sectionCount_eq.md#frag-e77fe6e7) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`eq_of_lift_star_sub`](../../Deformation/TangentBound.lean/17-eq_of_lift_star_sub.md#frag-6370dcd3) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`eq_zero_of_forall_snd_logarithm_eq_zero`](../../Deformation/TangentBound.lean/19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-88864baa) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`_root_.New.Variety.finrank_tangent_le_card_index_sub_one`](../../Deformation/TangentBound.lean/20-_root_.New.Variety.finrank_tangent_le_card_index_sub_one.md#frag-7df7dd50) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp_eq`](../../IntegralModel/UniversalFamily.lean/10-New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp.md#frag-c0153338) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`eq_zero_of_pairing_eq_zero`](29-eq_zero_of_pairing_eq_zero.md#frag-4eff124f)
+- [`eq_and_comp_toFamily_eq_of_hom`](30-eq_and_comp_toFamily_eq_of_hom.md#frag-a08a199c)
 - [`isThetaStructure`](28-isThetaStructure.md#frag-884c54ab)
 <!-- /frag:links -->
 

@@ -41,26 +41,26 @@ content_hash: 9d77b9172247
 - [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
 
 **Used by:**
-- [`thetaSmall_translate_mul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/08-thetaSmall_translate_mul.md#frag-10225bd9) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
-- [`exists_linear_thetaLarge`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/12-exists_linear_thetaLarge.md#frag-3812dcc7) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
-- [`localChar_apply_of_isUnit`](17-localChar_apply_of_isUnit.md#frag-3ae71b8d)
-- [`pairWeil_inv_localDatum`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/06-pairWeil_inv_localDatum.md#frag-4f432216) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 - [`semilocalChar`](16-semilocalChar.md#frag-78573179)
-- [`exists_isEquivariantLift_eq_thetaLarge_sub_smul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/13-exists_isEquivariantLift_eq_thetaLarge_sub_smul.md#frag-8a14a7b9) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
-- [`thetaLarge_translate_mul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/07-thetaLarge_translate_mul.md#frag-af0e378c) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
-- [`localChar_det`](../TameModulus.lean/08-localChar_det.md#frag-b2a1cbd8) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`localChar_apply_of_isUnit`](17-localChar_apply_of_isUnit.md#frag-3ae71b8d)
 - [`tameLocalChar`](19-tameLocalChar.md#frag-b31147da)
+- [`localChar_det`](../TameModulus.lean/08-localChar_det.md#frag-e8c13fcc) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`IsEquivariantLift`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/11-IsEquivariantLift.md#frag-bf7369a3) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`pairWeil_inv_localDatum`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/06-pairWeil_inv_localDatum.md#frag-4f432216) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
+- [`thetaLarge_translate_mul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/07-thetaLarge_translate_mul.md#frag-af0e378c) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
+- [`thetaSmall_translate_mul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/08-thetaSmall_translate_mul.md#frag-8dce4068) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
+- [`exists_linear_thetaLarge`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/12-exists_linear_thetaLarge.md#frag-3812dcc7) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
+- [`exists_isEquivariantLift_eq_thetaLarge_sub_smul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/13-exists_isEquivariantLift_eq_thetaLarge_sub_smul.md#frag-8a14a7b9) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 - [`detCharAt`](../../../../New/UpperBound/Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-bfef4ee4) · `src/New/UpperBound/Objects/Columns.lean`
-- [`norm_detCharAt_diagN_anti`](../../../../New/UpperBound/Objects/Columns.lean/19-norm_detCharAt_diagN_anti.md#frag-cc2a0884) · `src/New/UpperBound/Objects/Columns.lean`
 - [`detCharAt_inclGL`](../../../../New/UpperBound/Objects/Columns.lean/18-detCharAt_inclGL.md#frag-fa91b482) · `src/New/UpperBound/Objects/Columns.lean`
+- [`norm_detCharAt_diagN_anti`](../../../../New/UpperBound/Objects/Columns.lean/19-norm_detCharAt_diagN_anti.md#frag-cc2a0884) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
 <a id="frag-28dd7ba7"></a>
 ## 1 · `localChar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d847e5d716a2 noted=d847e5d716a2 -->

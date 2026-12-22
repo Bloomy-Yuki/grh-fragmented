@@ -42,8 +42,8 @@ content_hash: 8b9310b95515
 - [`frobEUnit_zpow_smul_mem_withOrders_add_iff`](30-frobEUnit_zpow_smul_mem_withOrders_add_iff.md#frag-fc193a15)
 
 **Used by:**
-- [`prod_frobEUnit_zpow_smul_mem_kisinLoc_and_withOrders_iff`](../HodgeExpansion.lean/17-prod_frobEUnit_zpow_smul_mem_kisinLoc_and_withOrders_iff.md#frag-98f8022e) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`prod_frobEUnit_zpow_smul_mem_withOrders_stdOrders_add_iff`](../HodgeExpansion.lean/16-prod_frobEUnit_zpow_smul_mem_withOrders_stdOrders_add_iff.md#frag-dc1be0fe) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`prod_frobEUnit_zpow_smul_mem_kisinLoc_and_withOrders_iff`](../HodgeExpansion.lean/17-prod_frobEUnit_zpow_smul_mem_kisinLoc_and_withOrders_iff.md#frag-98f8022e) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 <!-- /frag:links -->
 
 <a id="frag-d18d07cf"></a>

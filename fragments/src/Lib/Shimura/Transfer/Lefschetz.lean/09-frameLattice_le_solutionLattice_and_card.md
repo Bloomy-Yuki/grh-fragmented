@@ -49,15 +49,15 @@ content_hash: 149535df17cb
 
 **Used by:**
 - [`IsFixedPair.conj`](11-IsFixedPair.conj.md#frag-47f9bc99)
-- [`eval_one_localTerm_ne_zero`](15-eval_one_localTerm_ne_zero.md#frag-6f0fd1d2)
 - [`eval_one_localTerm`](13-eval_one_localTerm.md#frag-85c09946)
+- [`eval_one_localTerm_ne_zero`](15-eval_one_localTerm_ne_zero.md#frag-6f0fd1d2)
 <!-- /frag:links -->
 
 <a id="frag-762abc35"></a>
 ## 1 · `frameLattice_le_solutionLattice_and_card` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=87d6e064899e noted=87d6e064899e -->

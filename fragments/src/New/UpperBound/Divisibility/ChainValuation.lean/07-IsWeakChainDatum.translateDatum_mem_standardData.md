@@ -50,9 +50,9 @@ content_hash: 22d0997b1e0f
 - [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 
 **Used by:**
+- [`IsWeakChainDatum.gaugeLe_restrictedChain_one`](../LocalDivisibility.lean/05-IsWeakChainDatum.gaugeLe_restrictedChain_one.md#frag-849dd27e) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum`](../LocalDivisibility.lean/06-IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum.md#frag-00232a70) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](../ValuationAtNonSplitPrimes.lean/33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-5150dffc) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`IsWeakChainDatum.gaugeLe_restrictedChain_one`](../LocalDivisibility.lean/05-IsWeakChainDatum.gaugeLe_restrictedChain_one.md#frag-849dd27e) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 <!-- /frag:links -->
 
 <a id="frag-2e69c7cb"></a>

@@ -40,25 +40,25 @@ content_hash: 4b90b0fe13e9
 - [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`secondMoment_fixer_isOpenElement_le`](../MomentBounds.lean/11-secondMoment_fixer_isOpenElement_le.md#frag-041e8624) · `src/New/Spanning/Unfolding/MomentBounds.lean`
-- [`IsFillingData.exists_intermediateGroup_norm_floorForm_div_le`](../../MainTerm/FiniteSieveSystem.lean/08-IsFillingData.exists_intermediateGroup_norm_floorForm_div_le.md#frag-108de33b) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
-- [`mem_fixer`, `reducedImage_besselH_le_fixer`](15-mem_fixer-and-1-more.md#frag-1664941f)
+- [`IsFillingData.exists_intermediateGroup_one_place`](../../Frames/FixedLines.lean/16-IsFillingData.exists_intermediateGroup_one_place.md#frag-7650f7c9) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`IsFillingData.exists_intermediateGroup_places`](../../Frames/FixedLines.lean/32-IsFillingData.exists_intermediateGroup_places.md#frag-7411ebe5) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`sum_norm_sum_cosetAmplitude_sq_le`](../../MainTerm/EnergyEstimate.lean/15-sum_norm_sum_cosetAmplitude_sq_le.md#frag-7db2e95a) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
 - [`linkSecondMoment_isOpenElement_le`](../../MainTerm/EnergyEstimate.lean/16-linkSecondMoment_isOpenElement_le.md#frag-1784bbda) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
+- [`IsFillingData.exists_intermediateGroup_norm_floorForm_div_le`](../../MainTerm/FiniteSieveSystem.lean/08-IsFillingData.exists_intermediateGroup_norm_floorForm_div_le.md#frag-108de33b) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
+- [`IsFillingData.exists_intermediateGroup_sieveSystem`](../../MainTerm/FiniteSieveSystem.lean/10-IsFillingData.exists_intermediateGroup_sieveSystem.md#frag-ad6b4b09) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
+- [`mem_fixer`, `reducedImage_besselH_le_fixer`](15-mem_fixer-and-1-more.md#frag-1664941f)
 - [`mem_fixer_insert`](16-mem_fixer_insert.md#frag-19f1f17f)
 - [`levelPrime_pow_le_meetNorm_of_mem_fixer`](../MomentBounds.lean/06-levelPrime_pow_le_meetNorm_of_mem_fixer.md#frag-3b3c9495) · `src/New/Spanning/Unfolding/MomentBounds.lean`
-- [`IsFillingData.exists_intermediateGroup_places`](../../Frames/FixedLines.lean/32-IsFillingData.exists_intermediateGroup_places.md#frag-7411ebe5) · `src/New/Spanning/Frames/FixedLines.lean`
-- [`IsFillingData.exists_intermediateGroup_one_place`](../../Frames/FixedLines.lean/16-IsFillingData.exists_intermediateGroup_one_place.md#frag-7650f7c9) · `src/New/Spanning/Frames/FixedLines.lean`
-- [`sum_norm_sum_cosetAmplitude_sq_le`](../../MainTerm/EnergyEstimate.lean/15-sum_norm_sum_cosetAmplitude_sq_le.md#frag-7db2e95a) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
+- [`secondMoment_fixer_univ_le`](../MomentBounds.lean/10-secondMoment_fixer_univ_le.md#frag-f7272ccb) · `src/New/Spanning/Unfolding/MomentBounds.lean`
+- [`secondMoment_fixer_isOpenElement_le`](../MomentBounds.lean/11-secondMoment_fixer_isOpenElement_le.md#frag-0ede7a33) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 - [`sum_secondMoment_le`](../MomentBounds.lean/16-sum_secondMoment_le.md#frag-7e7e494d) · `src/New/Spanning/Unfolding/MomentBounds.lean`
-- [`IsFillingData.exists_intermediateGroup_sieveSystem`](../../MainTerm/FiniteSieveSystem.lean/10-IsFillingData.exists_intermediateGroup_sieveSystem.md#frag-ad6b4b09) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
-- [`secondMoment_fixer_univ_le`](../MomentBounds.lean/10-secondMoment_fixer_univ_le.md#frag-b90eae66) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-777935b8"></a>
 ## 1 · `fixer` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9f24e2e17e87 noted=9f24e2e17e87 -->

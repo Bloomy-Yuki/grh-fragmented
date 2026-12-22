@@ -51,8 +51,8 @@ content_hash: "597e92876016"
 - [`norm_adeleExtension_le_one`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/33-adeleExtension_algebraMap-and-3-more.md#frag-784ea730) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
-- [`exists_hasUnitLinearForm`](../ShortVectors.lean/29-exists_hasUnitLinearForm.md#frag-43ff6b09) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`norm_periodFactor_mul_daggerForms_le_one`](../Scale.lean/06-norm_periodFactor_mul_daggerForms_le_one.md#frag-86f2da32) · `src/New/Derivatives/Vacuum/Scale.lean`
+- [`exists_hasUnitLinearForm`](../ShortVectors.lean/29-exists_hasUnitLinearForm.md#frag-43ff6b09) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`norm_resolutionForms_le_one`](../../Sharpness/Cases.lean/14-norm_resolutionForms_le_one.md#frag-82a7ac2f) · `src/New/Derivatives/Sharpness/Cases.lean`
 <!-- /frag:links -->
 

@@ -44,15 +44,15 @@ content_hash: "9e3169894743"
 - [`pure`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-53f5f5de) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 
 **Used by:**
-- [`IsJointlyInvariant.sum_chain_eq_sum_kernelProduct`](13-IsJointlyInvariant.sum_chain_eq_sum_kernelProduct.md#frag-1fe39064)
 - [`IsPathDatum.sum_lastPathPairing_mul_level`](../../../Determinant/AuxiliaryForms/LastPath.lean/34-IsPathDatum.sum_lastPathPairing_mul_level.md#frag-bd14faa0) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`IsJointlyInvariant.sum_chain_eq_sum_kernelProduct`](13-IsJointlyInvariant.sum_chain_eq_sum_kernelProduct.md#frag-1fe39064)
 <!-- /frag:links -->
 
 <a id="frag-4bfe85f5"></a>
 ## 1 · `chain_equivariant` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8283df0950cf noted=8283df0950cf -->

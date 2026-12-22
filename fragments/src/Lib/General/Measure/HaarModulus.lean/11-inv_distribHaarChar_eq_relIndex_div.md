@@ -38,9 +38,9 @@ content_hash: 81c041affaed
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`submoduleIndex_colLattice_div`](25-submoduleIndex_colLattice_div.md#frag-425454cc)
 - [`genIndex_eq_relIndex_div`](15-genIndex_eq_inv_distribHaarChar-and-2-more.md#frag-63a65b92)
 - [`distribHaarChar_eq_one_of_mem_intGL`](18-distribHaarChar_eq_one_of_mem_intGL.md#frag-8bb14212)
+- [`submoduleIndex_colLattice_div`](25-submoduleIndex_colLattice_div.md#frag-425454cc)
 <!-- /frag:links -->
 
 <a id="frag-f01b3183"></a>

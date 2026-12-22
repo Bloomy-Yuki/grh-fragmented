@@ -40,8 +40,8 @@ content_hash: a8e6b740c394
 - [`IsContPeriodic.apply_out_mk`](36-IsContPeriodic.apply_out_mk.md#frag-bec2d76a)
 
 **Used by:**
-- [`average_quotMeasure_eq_quotMean`](41-average_quotMeasure_eq_quotMean.md#frag-08002e44)
 - [`IsContPeriodic.integrable_out`](38-IsContPeriodic.integrable_out-and-1-more.md#frag-bda0be9d)
+- [`average_quotMeasure_eq_quotMean`](41-average_quotMeasure_eq_quotMean.md#frag-08002e44)
 - [`fourier_inversion`](../../../General/Analysis/FourierTransforms.lean/09-fourier_inversion.md#frag-bee5ffbc) · `src/Lib/General/Analysis/FourierTransforms.lean`
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: a8e6b740c394
 ## 1 · `IsContPeriodic.continuous_out` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd4589c91998 noted=fd4589c91998 -->

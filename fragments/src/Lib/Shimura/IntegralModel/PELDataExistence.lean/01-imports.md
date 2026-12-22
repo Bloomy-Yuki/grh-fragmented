@@ -35,16 +35,16 @@ content_hash: e5807a4e0bc9
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/IntegralModel/PELDataExistence.lean` L2–35](../../../../../../src/Lib/Shimura/IntegralModel/PELDataExistence.lean#L2-L35) · **File overview:** [PELDataExistence.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/GaloisRep/Main/QuadraticStep.lean`](../../../GaloisRep/Main/QuadraticStep.lean/README.md)
+- [`src/Lib/Shimura/HeckeTower/Model.lean`](../../HeckeTower/Model.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-700872c8"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1febe8ca76fb noted=1febe8ca76fb -->
@@ -56,10 +56,7 @@ import Lib.Shimura.HeckeTower.Model
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-0f6d6157"></a>

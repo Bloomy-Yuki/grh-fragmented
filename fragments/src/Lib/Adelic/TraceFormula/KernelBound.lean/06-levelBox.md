@@ -41,8 +41,8 @@ content_hash: 85c848753f14
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`exists_le_mul_volume_levelBox`](08-exists_le_mul_volume_levelBox.md#frag-13549e5d)
-- [`measurableSet_levelBox`, `mem_levelBox`](07-mem_levelBox-and-1-more.md#frag-2b12b67f)
+- [`mem_levelBox`, `measurableSet_levelBox`](07-mem_levelBox-and-1-more.md#frag-c84526cb)
+- [`exists_le_mul_volume_levelBox`](08-exists_le_mul_volume_levelBox.md#frag-3f2f96b4)
 - [`exists_levelBox_disjoint`](12-exists_levelBox_disjoint.md#frag-d50e4681)
 - [`majorant_le_mul_majorant_mul`](14-majorant_le_mul_majorant_mul.md#frag-efcb8d41)
 - [`exists_tsum_majorant_le`](16-exists_tsum_majorant_le.md#frag-f299a0f1)
@@ -52,7 +52,7 @@ content_hash: 85c848753f14
 ## 1 · `levelBox` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3e10ac25cca5 noted=3e10ac25cca5 -->

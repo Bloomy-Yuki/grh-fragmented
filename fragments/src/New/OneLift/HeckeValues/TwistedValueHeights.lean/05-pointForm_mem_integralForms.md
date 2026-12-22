@@ -65,7 +65,7 @@ content_hash: d78fc250f78f
 ## 1 · `pointForm_mem_integralForms` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8459242130a5 noted=8459242130a5 -->

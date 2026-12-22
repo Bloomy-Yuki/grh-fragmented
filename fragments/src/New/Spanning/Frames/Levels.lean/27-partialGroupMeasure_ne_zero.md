@@ -46,9 +46,9 @@ content_hash: 430facc3f195
 - [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 
 **Used by:**
-- [`isHaarMeasure_groupMeasure`](../StandardLevel.lean/37-isHaarMeasure_groupMeasure.md#frag-04698272) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul`](../RealPlaceGauge.lean/22-RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul.md#frag-153c5db7) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`lintegral_mul_left_eq_of_factor`](28-lintegral_mul_left_eq_of_factor.md#frag-2484d9e4)
+- [`RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul`](../RealPlaceGauge.lean/22-RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul.md#frag-153c5db7) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`isHaarMeasure_groupMeasure`](../StandardLevel.lean/37-isHaarMeasure_groupMeasure.md#frag-04698272) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-c2d3539d"></a>

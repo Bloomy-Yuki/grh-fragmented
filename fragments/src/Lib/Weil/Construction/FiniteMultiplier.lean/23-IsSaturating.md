@@ -38,33 +38,33 @@ content_hash: 73ebe2d48fc3
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsSaturating.v_det_eq`](25-IsSaturating.v_det_eq.md#frag-03fa555f)
-- [`IsSaturating.v_det_saturatingElem`, `v_det_saturatingElem_eq_one`](33-IsSaturating.v_det_saturatingElem-and-1-more.md#frag-1f4d6ec3)
-- [`IsSaturating.mul_of_mem`, `IsSaturating.inv`, `IsSaturating.map_of_le_comap`, `IsSaturating.mul_val_mem`, `IsSaturating.inv_mul_mem` …](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-20b0c26c)
-- [`IsSaturating.setOf_mulVec_mem_stdLattice`](49-IsSaturating.setOf_mulVec_mem_stdLattice.md#frag-266aec3a)
-- [`IsSaturating.v_det_mul_v_det`](54-IsSaturating.v_det_mul_v_det.md#frag-33417b2f)
-- [`finMultiplier_eq_one_of_mem`](55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-3e7df9b4)
-- [`Parameters.norm_finMultiplier_eq_one`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/21-Parameters.norm_finMultiplier_eq_one.md#frag-4c240180) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
-- [`IsSaturating.glMultiplier_eq`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-4ef64422)
-- [`saturatingElem`](32-saturatingElem.md#frag-6c2104cf)
-- [`mem_cocycleRadical`](../FiniteCocycle.lean/14-mem_cocycleRadical.md#frag-7967f4d5) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
-- [`glMultiplier_eq_pow_of_local`](48-glMultiplier_eq_pow_of_local.md#frag-7a35ac24)
-- [`IsSaturating.v_det_eq_prod`](30-IsSaturating.v_det_eq_prod.md#frag-9c8a3326)
 - [`SiegelWeil.vacuumCoeff_eq_spaceChar`](../../../SiegelWeil/RallisInner/SharpData.lean/25-SiegelWeil.vacuumCoeff_eq_spaceChar.md#frag-ad6b19f4) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`isSaturating_diagGL`](29-isSaturating_diagGL.md#frag-b6ef8b98)
-- [`IsSaturating.mul_of_mem_intGL`](26-IsSaturating.mul_of_mem_intGL-and-1-more.md#frag-c4081a2e)
-- [`IsSaturating.glMultiplier_transpose`](41-glMultiplier_transposeGL-and-1-more.md#frag-c67e7705)
-- [`IsSaturating.exists_isSaturating`](31-IsSaturating.exists_isSaturating.md#frag-d87f4cdf)
-- [`glMultiplier_mul_of_map_evalAt_eq_one`](44-glMultiplier_mul_of_map_evalAt_eq_one.md#frag-db68d88c)
 - [`glMultiplier_singleGL_uniformizer_zpow`](../../../SiegelWeil/RallisInner/SharpData.lean/29-glMultiplier_singleGL_uniformizer_zpow.md#frag-e6713207) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`mem_cocycleRadical`](../FiniteCocycle.lean/14-mem_cocycleRadical.md#frag-7967f4d5) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`IsSaturating.inv_mul_mem`, `IsSaturating.map_of_le_comap`, `IsSaturating.inv`, `IsSaturating.mul_of_mem`, `IsSaturating.of_mem` …](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-94f31afa)
+- [`IsSaturating.v_det_eq`](25-IsSaturating.v_det_eq.md#frag-03fa555f)
+- [`IsSaturating.mul_of_mem_intGL`](26-IsSaturating.mul_of_mem_intGL-and-1-more.md#frag-c4081a2e)
+- [`isSaturating_diagGL`](29-isSaturating_diagGL.md#frag-b6ef8b98)
+- [`IsSaturating.v_det_eq_prod`](30-IsSaturating.v_det_eq_prod.md#frag-9c8a3326)
+- [`IsSaturating.exists_isSaturating`](31-IsSaturating.exists_isSaturating.md#frag-d87f4cdf)
+- [`saturatingElem`](32-saturatingElem.md#frag-6c2104cf)
+- [`IsSaturating.v_det_saturatingElem`, `v_det_saturatingElem_eq_one`](33-IsSaturating.v_det_saturatingElem-and-1-more.md#frag-1f4d6ec3)
+- [`IsSaturating.glMultiplier_eq`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-4ef64422)
+- [`IsSaturating.glMultiplier_transpose`](41-glMultiplier_transposeGL-and-1-more.md#frag-c67e7705)
+- [`glMultiplier_mul_of_map_evalAt_eq_one`](44-glMultiplier_mul_of_map_evalAt_eq_one.md#frag-db68d88c)
+- [`glMultiplier_eq_pow_of_local`](48-glMultiplier_eq_pow_of_local.md#frag-7a35ac24)
+- [`IsSaturating.setOf_mulVec_mem_stdLattice`](49-IsSaturating.setOf_mulVec_mem_stdLattice.md#frag-266aec3a)
+- [`IsSaturating.v_det_mul_v_det`](54-IsSaturating.v_det_mul_v_det.md#frag-7d8cd51c)
+- [`finMultiplier_eq_one_of_mem`](55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-3e7df9b4)
 - [`finMultiplier_onHom_left`](../../DualPair/FiniteAction.lean/08-finMultiplier_onHom_left.md#frag-f9085e83) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`Parameters.norm_finMultiplier_eq_one`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/21-Parameters.norm_finMultiplier_eq_one.md#frag-4c240180) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 <!-- /frag:links -->
 
 <a id="frag-782e735a"></a>
 ## 1 · `IsSaturating` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cdb21cac0c5c noted=cdb21cac0c5c -->

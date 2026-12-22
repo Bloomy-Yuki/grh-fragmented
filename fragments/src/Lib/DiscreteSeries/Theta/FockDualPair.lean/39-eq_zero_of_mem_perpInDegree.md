@@ -46,7 +46,7 @@ content_hash: dd676d7b8eed
 ## 1 · `eq_zero_of_mem_perpInDegree` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=93401fdfb26a noted=93401fdfb26a -->

@@ -39,8 +39,8 @@ content_hash: 174fdb9af7f5
 - [`New.betaFactor`](04-New.betaFactor.md#frag-ab3d12c9)
 
 **Used by:**
-- [`New.regularPart_one`](20-New.regularPart_one.md#frag-632bcc23)
 - [`New.tsum_meanError_row_one`](16-New.tsum_meanError_row_one.md#frag-8d08383e)
+- [`New.regularPart_one`](20-New.regularPart_one.md#frag-632bcc23)
 - [`New.kronecker_limit`](22-New.kronecker_limit.md#frag-a26d9d9c)
 <!-- /frag:links -->
 
@@ -48,7 +48,7 @@ content_hash: 174fdb9af7f5
 ## 1 · `New.betaFactor_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3815ad498672 noted=3815ad498672 -->

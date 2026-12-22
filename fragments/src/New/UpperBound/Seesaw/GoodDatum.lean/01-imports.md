@@ -38,15 +38,16 @@ content_hash: 264b5f3fb80c
 **Depends on:**
 - [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`](../AdmissibleEvaluation.lean/README.md)
+- [`src/New/UpperBound/Seesaw/LevelIdeles.lean`](../LevelIdeles.lean/README.md)
+- [`src/New/UpperBound/Size/ShortColumns.lean`](../../Size/ShortColumns.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-a5e0be36"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1257d4d63fb4 noted=1257d4d63fb4 -->
@@ -59,10 +60,7 @@ import New.UpperBound.Size.ShortColumns
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-5e55b1c9"></a>

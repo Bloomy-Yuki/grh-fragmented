@@ -56,7 +56,7 @@ content_hash: 5dc9c5d3f608
 ## 1 · `hyperplaneSum_apply_eq_zero_of_rank_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=10195f27a0da noted=10195f27a0da -->

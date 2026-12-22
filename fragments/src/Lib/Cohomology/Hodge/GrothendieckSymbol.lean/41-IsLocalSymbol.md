@@ -46,13 +46,13 @@ content_hash: a50c7c0a9fb3
 - [`symbolClass`](13-volumeForm-and-3-more.md#frag-8b7bb75f)
 
 **Used by:**
-- [`IsPointSum.map_eq_smul_pointClass`](46-IsPointSum.map_eq_smul_pointClass.md#frag-0bb748e6)
-- [`IsPointSum`](43-IsPointSum-and-1-more.md#frag-433e076d)
-- [`exists_isLocalSymbol_of_charts_near_diagonal`](../DiagonalClass.lean/06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-50b9f275) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
 - [`IsDiagonalSymbolOn`](../DiagonalClass.lean/04-IsDiagonalSymbolOn.md#frag-76ed3d5f) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
-- [`IsLocalSymbol.map`](42-IsLocalSymbol.map.md#frag-842140e5)
-- [`EtaleChart.exists_isLocalSymbol`](45-EtaleChart.exists_isLocalSymbol.md#frag-85a97e4a)
+- [`exists_isLocalSymbol_of_charts_near_diagonal`](../DiagonalClass.lean/06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-5cb24637) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
 - [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-c90e86c7) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`IsLocalSymbol.map`](42-IsLocalSymbol.map.md#frag-842140e5)
+- [`IsPointSum`](43-IsPointSum-and-1-more.md#frag-433e076d)
+- [`EtaleChart.exists_isLocalSymbol`](45-EtaleChart.exists_isLocalSymbol.md#frag-85a97e4a)
+- [`IsPointSum.map_eq_smul_pointClass`](46-IsPointSum.map_eq_smul_pointClass.md#frag-0bb748e6)
 - [`projSpace.exists_relative_point_class`](../../PointClass/ProjectiveNonvanishing.lean/12-projSpace.exists_relative_point_class.md#frag-cd13892d) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 <!-- /frag:links -->
 
@@ -60,7 +60,7 @@ content_hash: a50c7c0a9fb3
 ## 1 · `IsLocalSymbol` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=85f49e4ffc20 noted=85f49e4ffc20 -->

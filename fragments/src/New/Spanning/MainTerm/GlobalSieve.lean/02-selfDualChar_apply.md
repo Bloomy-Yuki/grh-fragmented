@@ -51,7 +51,7 @@ content_hash: 37dfe05c9341
 ## 1 · `selfDualChar_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e16e1996abf5 noted=e16e1996abf5 -->

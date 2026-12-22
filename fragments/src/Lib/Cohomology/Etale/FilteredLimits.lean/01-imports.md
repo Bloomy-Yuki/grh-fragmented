@@ -37,15 +37,14 @@ content_hash: 63375c5879ba
 
 **Depends on:**
 - [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Cohomology/Etale/DenseSubfunctors.lean`](../DenseSubfunctors.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-703311fe"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8b33d1ede5fe noted=8b33d1ede5fe -->
@@ -56,10 +55,7 @@ import Lib.Cohomology.Etale.DenseSubfunctors
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-3046377c"></a>

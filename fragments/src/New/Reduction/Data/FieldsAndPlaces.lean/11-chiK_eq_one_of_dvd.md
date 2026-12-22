@@ -47,13 +47,13 @@ This is the usual criterion for $p$ to split in $K$; the congruence for $d$ was 
 - [`chiK_eq_legendreSym`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/03-chiK_eq_legendreSym.md#frag-05717fa7) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
-- [`coprime_q₁_d`](14-q1_mul_d_dvd_q2-and-1-more.md#frag-63d6a497)
-- [`notMem_bPlaces_of_two_partners`](../../../Derivatives/Sharpness/NearPairs.lean/04-notMem_bPlaces_of_two_partners.md#frag-731c11c3) · `src/New/Derivatives/Sharpness/NearPairs.lean`
-- [`thirteen_le_of_chiK_ne_one`](12-thirteen_le_of_chiK_ne_one.md#frag-7447b1a3)
-- [`not_dvd_q₁_mul_M`](../../../Derivatives/Sharpness/Cases.lean/08-not_dvd_q1_mul_M.md#frag-91c7d385) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`exists_hasNormalForm_jetSeries`](../../../Derivatives/Vacuum/Divisibility.lean/05-exists_hasNormalForm_jetSeries.md#frag-af352d42) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`norm_pow_sub_conj_partner_le`](../../../Derivatives/FormalGroup/ThetaProducts.lean/07-norm_pow_sub_conj_partner_le.md#frag-c30514cc) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`not_dvd_q₁_mul_d_of_inert`](../../../Derivatives/Field/PrimeDecomposition.lean/47-not_dvd_q1_mul_d_of_inert.md#frag-d9c62291) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`norm_pow_sub_conj_partner_le`](../../../Derivatives/FormalGroup/ThetaProducts.lean/07-norm_pow_sub_conj_partner_le.md#frag-c30514cc) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`not_dvd_q₁_mul_M`](../../../Derivatives/Sharpness/Cases.lean/08-not_dvd_q1_mul_M.md#frag-91c7d385) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`notMem_bPlaces_of_two_partners`](../../../Derivatives/Sharpness/NearPairs.lean/04-notMem_bPlaces_of_two_partners.md#frag-731c11c3) · `src/New/Derivatives/Sharpness/NearPairs.lean`
+- [`exists_hasNormalForm_jetSeries`](../../../Derivatives/Vacuum/Divisibility.lean/05-exists_hasNormalForm_jetSeries.md#frag-af352d42) · `src/New/Derivatives/Vacuum/Divisibility.lean`
+- [`thirteen_le_of_chiK_ne_one`](12-thirteen_le_of_chiK_ne_one.md#frag-7447b1a3)
+- [`coprime_q₁_d`](14-q1_mul_d_dvd_q2-and-1-more.md#frag-63d6a497)
 <!-- /frag:links -->
 
 <a id="frag-b364e967"></a>

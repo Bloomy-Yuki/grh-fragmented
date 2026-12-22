@@ -66,13 +66,13 @@ $$\Theta_\vartheta:\ \lbrace\text{target forms}\rbrace\to\lbrace\text{forms on }
 - [`inner_eq_valueCoord`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/48-inner_eq_valueCoord.md#frag-af71574e) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 
 **Used by:**
-- [`star_inequality`](../MainInequality.lean/02-star_inequality.md#frag-01ce88ed) · `src/New/Reduction/MainInequality.lean`
-- [`integral_forms_long`](../../Determinant/Twist/LongForms.lean/09-integral_forms_long.md#frag-32e23b36) · `src/New/Determinant/Twist/LongForms.lean`
+- [`integral_forms_long`](../../Determinant/Twist/LongForms.lean/09-integral_forms_long.md#frag-a7a42d3f) · `src/New/Determinant/Twist/LongForms.lean`
 - [`mem_integralVectors_targetLattice`, `normSqAt_targetLattice`, `volume_targetLattice`](04-mem_integralVectors_targetLattice-and-2-more.md#frag-3a96f134)
-- [`normalizedPoincare_mem_integralVectors`](../ShortAndEnough.lean/18-normalizedPoincare_mem_integralVectors.md#frag-42b8ccc8) · `src/New/Reduction/ShortAndEnough.lean`
 - [`injective_lift_targetLattice`](05-injective_lift_targetLattice.md#frag-56ab73ea)
-- [`indexLe_normalizedPoincare`](../ShortAndEnough.lean/20-indexLe_normalizedPoincare.md#frag-935cf12a) · `src/New/Reduction/ShortAndEnough.lean`
+- [`star_inequality`](../MainInequality.lean/02-star_inequality.md#frag-01ce88ed) · `src/New/Reduction/MainInequality.lean`
+- [`normalizedPoincare_mem_integralVectors`](../ShortAndEnough.lean/18-normalizedPoincare_mem_integralVectors.md#frag-42b8ccc8) · `src/New/Reduction/ShortAndEnough.lean`
 - [`indexLe_of_mem_image_normalizedPoincare`](../ShortAndEnough.lean/19-indexLe_of_mem_image_normalizedPoincare.md#frag-ca21031b) · `src/New/Reduction/ShortAndEnough.lean`
+- [`indexLe_normalizedPoincare`](../ShortAndEnough.lean/20-indexLe_normalizedPoincare.md#frag-935cf12a) · `src/New/Reduction/ShortAndEnough.lean`
 <!-- /frag:links -->
 
 <a id="frag-441a5056"></a>

@@ -46,7 +46,7 @@ content_hash: 596c5ac93f10
 ## 1 · `cast_multinomial_dvd_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ca93b79a3b93 noted=ca93b79a3b93 -->

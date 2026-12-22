@@ -48,7 +48,7 @@ content_hash: c68ae9d5f971
 ## 1 · `continuous_conePoint` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0c6ab96e7423 noted=0c6ab96e7423 -->

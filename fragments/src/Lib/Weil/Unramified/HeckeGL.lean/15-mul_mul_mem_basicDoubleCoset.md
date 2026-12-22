@@ -42,16 +42,16 @@ content_hash: e6895c21b3af
 - [`New.mem_intGL_iff_det`](../../../General/LinearAlgebra/HermiteForm.lean/10-New.mem_intGL_iff_det.md#frag-0974f838) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
 
 **Used by:**
-- [`basicDoubleCoset_eq`](24-basicDoubleCoset_eq.md#frag-8d54a4b2)
 - [`mul_mem_partialCosets_iff`](../../../LocalGL/Iwahori/HeckeDegrees.lean/12-mul_mem_partialCosets_iff.md#frag-b796e1ff) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`exists_residueKer_eq_and_inv_mul_mem_localIntGL`](18-exists_residueKer_eq_and_inv_mul_mem_localIntGL.md#frag-bf748c03)
+- [`basicDoubleCoset_eq`](24-basicDoubleCoset_eq.md#frag-8d54a4b2)
 <!-- /frag:links -->
 
 <a id="frag-fb05d67d"></a>
 ## 1 · `mul_mul_mem_basicDoubleCoset` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=218a5e962437 noted=218a5e962437 -->

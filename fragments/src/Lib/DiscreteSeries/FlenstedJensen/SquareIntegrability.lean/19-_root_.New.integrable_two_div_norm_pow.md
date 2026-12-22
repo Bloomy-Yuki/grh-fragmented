@@ -41,15 +41,15 @@ content_hash: b1b6318b426b
 
 **Used by:**
 - [`integrable_mul_norm_pow`](20-integrable_mul_norm_pow.md#frag-3904dbfc)
-- [`integrable_norm_holMinorsPi_mul_pow`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/20-integrable_norm_holMinorsPi_mul_pow.md#frag-c729cd3a) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 - [`integrable_formalDegree_mul_two_div_norm_pow`](42-integrable_formalDegree_mul_two_div_norm_pow.md#frag-f328ebc2)
+- [`integrable_norm_holMinorsPi_mul_pow`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/20-integrable_norm_holMinorsPi_mul_pow.md#frag-c729cd3a) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-3fd8b8e0"></a>
 ## 1 · `_root_.New.integrable_two_div_norm_pow` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ce951d166df6 noted=ce951d166df6 -->

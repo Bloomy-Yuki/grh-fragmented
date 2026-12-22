@@ -47,7 +47,7 @@ content_hash: d33c9159b5ef
 ## 1 · `exists_algebraMap_residueField_comp_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cf01c9d8ac92 noted=cf01c9d8ac92 -->

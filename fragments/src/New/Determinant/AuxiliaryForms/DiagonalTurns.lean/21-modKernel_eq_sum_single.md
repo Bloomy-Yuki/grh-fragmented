@@ -54,7 +54,7 @@ content_hash: 02e2f8c3e10e
 ## 1 · `modKernel_eq_sum_single` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b058d33f54e3 noted=b058d33f54e3 -->

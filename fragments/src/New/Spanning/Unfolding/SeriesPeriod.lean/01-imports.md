@@ -45,15 +45,18 @@ content_hash: ad6e49db17f2
 - [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`New.DiscreteSeries.UnitarySignFrame`](../../Bessel/LargeFunction.lean/02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de) · `src/New/Spanning/Bessel/LargeFunction.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Adelic/QuotientMeasure/MovingTheQuotient.lean`](../../../../Lib/Adelic/QuotientMeasure/MovingTheQuotient.lean/README.md)
+- [`src/Lib/Weil/Periods/RealAndFinitePoints.lean`](../../../../Lib/Weil/Periods/RealAndFinitePoints.lean/README.md)
+- [`src/New/Spanning/Unfolding/BesselFormula.lean`](../BesselFormula.lean/README.md)
+- [`src/New/Spanning/Unfolding/FillingAdmissible.lean`](../FillingAdmissible.lean/README.md)
+- [`src/New/UpperBound/Objects/PoincareMap.lean`](../../../UpperBound/Objects/PoincareMap.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-cf0b0385"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c4e0452c37b7 noted=c4e0452c37b7 -->
@@ -68,10 +71,7 @@ import New.UpperBound.Objects.PoincareMap
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-44476f00"></a>

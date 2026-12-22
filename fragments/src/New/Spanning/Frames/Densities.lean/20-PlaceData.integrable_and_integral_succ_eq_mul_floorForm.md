@@ -57,8 +57,8 @@ content_hash: 3e2c4882b49e
 - [`pivotL1Norm`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-9e393cf4) · `src/New/Spanning/Frames/Correlations.lean`
 
 **Used by:**
-- [`IsCutBessel.descent_last_entry_of_norm_le_one`](../RealBandLimits.lean/07-IsCutBessel.descent_last_entry_of_norm_le_one.md#frag-4892d92f) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`Gauge.integral_weight_mul_floorForm_succ`](21-Gauge.integral_weight_mul_floorForm_succ.md#frag-6ac07fe4)
+- [`IsCutBessel.descent_last_entry_of_norm_le_one`](../RealBandLimits.lean/07-IsCutBessel.descent_last_entry_of_norm_le_one.md#frag-4892d92f) · `src/New/Spanning/Frames/RealBandLimits.lean`
 <!-- /frag:links -->
 
 <a id="frag-344744ae"></a>

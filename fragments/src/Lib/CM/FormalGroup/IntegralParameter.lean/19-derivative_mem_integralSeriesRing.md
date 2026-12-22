@@ -45,9 +45,9 @@ content_hash: 32a24cc2d7ba
 - [`norm_a₁_le_one`](../../Integrality/TorsionValues.lean/04-norm_a1_le_one.md#frag-0f32a041) · `src/Lib/CM/Integrality/TorsionValues.lean`
 
 **Used by:**
-- [`norm_deriv_le_one`](../../../../New/Derivatives/Sharpness/OneCurve.lean/12-norm_deriv_le_one.md#frag-0a40251a) · `src/New/Derivatives/Sharpness/OneCurve.lean`
 - [`norm_coeff_pow_taylorVia_translatedX_recursion_lt_one`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/16-norm_coeff_pow_taylorVia_translatedX_recursion_lt_one.md#frag-9e332e48) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 - [`pderiv_mem_multiSeriesRing`](../../../../New/Derivatives/FormalGroup/Resolution.lean/14-pderiv_mem_multiSeriesRing.md#frag-ada8b40e) · `src/New/Derivatives/FormalGroup/Resolution.lean`
+- [`norm_deriv_le_one`](../../../../New/Derivatives/Sharpness/OneCurve.lean/12-norm_deriv_le_one.md#frag-0a40251a) · `src/New/Derivatives/Sharpness/OneCurve.lean`
 <!-- /frag:links -->
 
 <a id="frag-d85575ea"></a>

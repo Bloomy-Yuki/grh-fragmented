@@ -38,15 +38,13 @@ content_hash: 3b73a8757b75
 **Depends on:**
 - [`SemilocalField`](../../Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`TameLocalChar`](../../Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
 
 <a id="frag-b322683a"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3b84abf8e713 noted=3b84abf8e713 -->
@@ -57,10 +55,7 @@ import Lib.Adelic.Adeles.LocalFactors
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-2964c88b"></a>

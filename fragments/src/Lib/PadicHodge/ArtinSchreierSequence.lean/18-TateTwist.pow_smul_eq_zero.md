@@ -44,16 +44,16 @@ content_hash: 6f01ac49c3c4
 - [`Selmer.nsmul_quot_eq_zero`](../../General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-1ccba349) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 
 **Used by:**
-- [`Pairing.IsScaledCupCoboundary.of_isSafePath`](../../../New/Congruences/Lifting/CupProductBound.lean/17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-aa8da93c) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`TateTwist.eventually_map_smul_sub_mem_smallPart`](25-TateTwist.eventually_map_smul_sub_mem_smallPart.md#frag-b92201e9)
 - [`TateTwist.smallPart_spec`](26-TateTwist.smallPart_spec.md#frag-f3f3aab9)
+- [`Pairing.IsScaledCupCoboundary.of_isSafePath`](../../../New/Congruences/Lifting/CupProductBound.lean/17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-aa8da93c) · `src/New/Congruences/Lifting/CupProductBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-0693fe71"></a>
 ## 1 · `TateTwist.pow_smul_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=44badd0fde1b noted=44badd0fde1b -->

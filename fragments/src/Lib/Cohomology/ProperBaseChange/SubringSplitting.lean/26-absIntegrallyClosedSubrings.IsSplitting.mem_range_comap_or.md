@@ -42,15 +42,15 @@ content_hash: acd70fc6fe6b
 - [`absIntegrallyClosedSubrings.exists_valuationSubring_mem_range_comap`](22-absIntegrallyClosedSubrings.exists_valuationSubring_mem_rang.md#frag-087e9110)
 
 **Used by:**
-- [`absIntegrallyClosedSubrings.IsSplitting.exists_map_eq_and_map_eq`](29-absIntegrallyClosedSubrings.IsSplitting.exists_map_eq_and_ma.md#frag-6672bd02)
 - [`absIntegrallyClosedSubrings.IsSplitting.eq_zero_of_map_eq_zero`](28-absIntegrallyClosedSubrings.IsSplitting.eq_zero_of_map_eq_ze.md#frag-d3fc59d7)
+- [`absIntegrallyClosedSubrings.IsSplitting.exists_map_eq_and_map_eq`](29-absIntegrallyClosedSubrings.IsSplitting.exists_map_eq_and_ma.md#frag-6672bd02)
 <!-- /frag:links -->
 
 <a id="frag-8955aaa1"></a>
 ## 1 · `absIntegrallyClosedSubrings.IsSplitting.mem_range_comap_or` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=62e86b700ee5 noted=62e86b700ee5 -->

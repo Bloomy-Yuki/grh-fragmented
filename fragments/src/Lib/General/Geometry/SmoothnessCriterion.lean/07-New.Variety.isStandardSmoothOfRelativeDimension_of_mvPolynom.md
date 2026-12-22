@@ -46,7 +46,7 @@ content_hash: 56dedb2a90b3
 ## 1 · `New.Variety.isStandardSmoothOfRelativeDimension_of_mvPolynomial` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=314aa437a206 noted=314aa437a206 -->

@@ -55,7 +55,7 @@ content_hash: 7f9a84b74477
 ## 1 · `exists_chainDeterminant_pos_and_div_chainDeterminant_one_eq` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c7e6e9da9436 noted=c7e6e9da9436 -->

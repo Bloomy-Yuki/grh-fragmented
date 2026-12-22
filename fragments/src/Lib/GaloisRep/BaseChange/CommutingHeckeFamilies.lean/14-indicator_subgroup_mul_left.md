@@ -38,15 +38,15 @@ content_hash: c9705225edd0
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`isHeckeStableAt_biInvariantPairs`](../StepMatchingPairs.lean/15-isHeckeStableAt_biInvariantPairs.md#frag-02ab2200) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`exists_isHeckeFunctionRelation`](22-exists_isHeckeFunctionRelation.md#frag-958cca0b)
+- [`isHeckeStableAt_biInvariantPairs`](../StepMatchingPairs.lean/15-isHeckeStableAt_biInvariantPairs.md#frag-02ab2200) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 <!-- /frag:links -->
 
 <a id="frag-c5e3ec28"></a>
 ## 1 · `indicator_subgroup_mul_left` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9870f7beab57 noted=9870f7beab57 -->

@@ -40,11 +40,11 @@ content_hash: 39110510fcce
 - [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`span_range_cons_mul_eq_top`](../../../Cohomology/PointClass/ProjectiveSpace.lean/16-span_range_cons_mul_eq_top.md#frag-760d467e) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
-- [`CutsOutLocus.preimage_fieldLocus_not`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/05-CutsOutLocus.preimage_fieldLocus_not.md#frag-8ce50c8b) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`ker_le_of_cuts_out_coincidences`](../../../Cohomology/Hodge/FixedPointFormula.lean/14-ker_le_of_cuts_out_coincidences.md#frag-a9f7e551) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`IsOpenSubfunctor.exists_basicOpen`](10-IsOpenSubfunctor.exists_basicOpen.md#frag-b566751b)
+- [`CutsOutLocus.preimage_fieldLocus_not`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/05-CutsOutLocus.preimage_fieldLocus_not.md#frag-8ce50c8b) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`span_range_cons_mul_eq_top`](../../../Cohomology/PointClass/ProjectiveSpace.lean/16-span_range_cons_mul_eq_top.md#frag-760d467e) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 - [`IsOpenSubfunctor.fieldLocus_le`](09-IsOpenSubfunctor.fieldLocus_le.md#frag-ddf614a1)
+- [`IsOpenSubfunctor.exists_basicOpen`](10-IsOpenSubfunctor.exists_basicOpen.md#frag-b566751b)
 - [`isOpenSubfunctor_fieldLocus`](11-isOpenSubfunctor_fieldLocus.md#frag-e3121c08)
 <!-- /frag:links -->
 

@@ -42,18 +42,18 @@ content_hash: 86af2dad3bd9
 - [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 
 **Used by:**
-- [`isAdmissibleCombination_sum_ungluedVacuum`](18-isAdmissibleCombination_sum_ungluedVacuum.md#frag-0cef5b2e)
-- [`IsChainDatum.exists_isWeakChainDatum_compositeLift_eq`](22-IsChainDatum.exists_isWeakChainDatum_compositeLift_eq.md#frag-2d55b6f4)
-- [`gluedVacuum_eq_sum_translates`](16-gluedVacuum_eq_sum_translates.md#frag-79e93b83)
 - [`plainTensor_eq_sum_ungluedVacuum`](15-plainTensor_eq_sum_ungluedVacuum.md#frag-b459e942)
+- [`gluedVacuum_eq_sum_translates`](16-gluedVacuum_eq_sum_translates.md#frag-79e93b83)
+- [`isAdmissibleCombination_sum_ungluedVacuum`](18-isAdmissibleCombination_sum_ungluedVacuum.md#frag-935cb310)
 - [`IsChainDatum.gluedTensor_eq_sum_translates`](21-IsChainDatum.gluedTensor_eq_sum_translates.md#frag-e2ae0f59)
+- [`IsChainDatum.exists_isWeakChainDatum_compositeLift_eq`](22-IsChainDatum.exists_isWeakChainDatum_compositeLift_eq.md#frag-2d55b6f4)
 <!-- /frag:links -->
 
 <a id="frag-8108b333"></a>
 ## 1 · `ungluedVacuum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bf194c20436c noted=bf194c20436c -->

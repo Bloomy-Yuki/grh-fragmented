@@ -46,15 +46,15 @@ content_hash: 99fe2df80f26
 - [`mem_lastResidueLevel`](12-mem_lastResidueLevel-and-1-more.md#frag-7dd219dd)
 
 **Used by:**
-- [`lowerChain_mem_levelSpace`](21-lowerChain_mem_levelSpace.md#frag-68d267a3)
 - [`lastLevelChar`](20-lastLevelChar.md#frag-80caf2d0)
+- [`lowerChain_mem_levelSpace`](21-lowerChain_mem_levelSpace.md#frag-68d267a3)
 <!-- /frag:links -->
 
 <a id="frag-869fd1fe"></a>
 ## 1 · `mem_parabolic_of_mem_lastResidueLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b82a9c6230b0 noted=b82a9c6230b0 -->

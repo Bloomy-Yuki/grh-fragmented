@@ -40,36 +40,36 @@ content_hash: 588eea036251
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`HasBaseChange.baseChangeMap_bijective_freeAb_reprBy`](../CohomologyBaseChange.lean/09-HasBaseChange.baseChangeMap_bijective_freeAb_reprBy.md#frag-047832ab) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
-- [`Theory.onZeros`](../../../Cohomology/TorsionTheories.lean/37-Theory.onZeros.md#frag-0c5cdd15) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`isBijective_of_fibres`](../../../Cohomology/Etale/BijectiveComparisons.lean/41-isBijective_of_fibres.md#frag-25d8ce2e) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`hasFlatBaseChange_freeAb_tiltPointsSum`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/17-hasFlatBaseChange_freeAb_tiltPointsSum.md#frag-278d9a95) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
-- [`H.pi_bijective`](31-H.pi_bijective.md#frag-2baf8791)
 - [`isBijective_iff_of_coeff_iso`](../../../Cohomology/Etale/BijectiveComparisons.lean/36-IsBijective.trans_iff-and-3-more.md#frag-2f2e9be5) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`isBijective_reprBy_iff`](../../../Cohomology/Etale/BijectiveComparisons.lean/37-isBijective_reprBy_iff.md#frag-3fb7ddd9) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`isBijective_of_fibres`](../../../Cohomology/Etale/BijectiveComparisons.lean/41-isBijective_of_fibres.md#frag-25d8ce2e) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`HasUniversalPoints.isCohomEquiv_incl_iff`](../../../Cohomology/Etale/BijectiveComparisons.lean/46-HasUniversalPoints.isCohomEquiv_incl_iff.md#frag-646458a3) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`New.Variety.H.sigma_bijective`](26-New.Variety.H.sigma_bijective.md#frag-65fea554)
-- [`hasPartitions_periodAlg`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/06-hasPartitions_periodAlg.md#frag-83eec0e9) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`exists_isLerayHirschBasis_of_isCohomDense`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/08-exists_isLerayHirschBasis_of_isCohomDense.md#frag-8bd2abf3) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`bijective_iff_of_hasUniversalPoints`](../../../PadicComparison/Duality/LineIntegration.lean/13-bijective_iff_of_hasUniversalPoints.md#frag-b223f9ab) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`hasFlatBaseChange_geomPoints`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/06-hasFlatBaseChange_geomPoints.md#frag-b615482c) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`IdealFamily.isDetectedAtPoints_of_proper`](../../../Cohomology/ProperBaseChange/Theorem.lean/32-IdealFamily.isDetectedAtPoints_of_proper.md#frag-bf682a54) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`IsAcyclicOver.isCohomEquiv`](../../../Cohomology/Etale/FilteredLimits.lean/09-IsAcyclicOver.isCohomEquiv.md#frag-f8106f9b) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`exists_basis_forms_lerayHirsch`](../../../Cohomology/Hodge/Kunneth.lean/04-exists_basis_forms_lerayHirsch.md#frag-c3d80c53) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
 - [`bijective_lerayHirsch_reprBy`](../../../Cohomology/Hodge/Kunneth.lean/06-bijective_lerayHirsch_reprBy.md#frag-c45b324a) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
-- [`subsingleton_H_cokernel_gluing`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/25-subsingleton_H_cokernel_gluing.md#frag-db373a92) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
-- [`IsAcyclicOver.isCohomEquiv`](../../../Cohomology/Etale/FilteredLimits.lean/09-IsAcyclicOver.isCohomEquiv.md#frag-f8106f9b) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
-- [`isLerayHirschBasis_lineBasis_of_injective`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/19-isLerayHirschBasis_lineBasis_of_injective.md#frag-f9390980) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`hasFlatBaseChange_freeAb_tiltPointsSum`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/17-hasFlatBaseChange_freeAb_tiltPointsSum.md#frag-278d9a95) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
 - [`isCohomEquiv_tensorCoeff_gluing`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/22-isCohomEquiv_tensorCoeff_gluing.md#frag-fa100695) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`subsingleton_H_cokernel_gluing`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/25-subsingleton_H_cokernel_gluing.md#frag-db373a92) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`exists_isLerayHirschBasis_of_isCohomDense`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/08-exists_isLerayHirschBasis_of_isCohomDense.md#frag-8bd2abf3) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`isLerayHirschBasis_lineBasis_of_injective`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/19-isLerayHirschBasis_lineBasis_of_injective.md#frag-f9390980) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`IdealFamily.isDetectedAtPoints_of_proper`](../../../Cohomology/ProperBaseChange/Theorem.lean/32-IdealFamily.isDetectedAtPoints_of_proper.md#frag-bf682a54) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`Theory.onZeros`](../../../Cohomology/TorsionTheories.lean/37-Theory.onZeros.md#frag-0c5cdd15) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`HasBaseChange.baseChangeMap_bijective_freeAb_reprBy`](../CohomologyBaseChange.lean/09-HasBaseChange.baseChangeMap_bijective_freeAb_reprBy.md#frag-047832ab) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
+- [`New.Variety.H.sigma_bijective`](26-New.Variety.H.sigma_bijective.md#frag-65fea554)
+- [`H.pi_bijective`](31-H.pi_bijective.md#frag-2baf8791)
 - [`IsDerivedComplete.cohomology`](../../../PadicComparison/Completion.lean/08-IsDerivedComplete.cohomology.md#frag-fc42636f) · `src/Lib/PadicComparison/Completion.lean`
-- [`isFiniteLerayHirsch_iff_of_isCohomEquiv`](../../../PadicComparison/Duality/LineIntegration.lean/27-isFiniteLerayHirsch_iff_of_isCohomEquiv.md#frag-fd0eb7e0) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`isFiniteLerayHirsch_principal_open`](../../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-ff996b0c) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`bijective_iff_of_hasUniversalPoints`](../../../PadicComparison/Duality/LineIntegration.lean/13-bijective_iff_of_hasUniversalPoints.md#frag-b223f9ab) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`isFiniteLerayHirsch_iff_of_isCohomEquiv`](../../../PadicComparison/Duality/LineIntegration.lean/27-isFiniteLerayHirsch_iff_of_isCohomEquiv.md#frag-fd0eb7e0) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`hasFlatBaseChange_geomPoints`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/06-hasFlatBaseChange_geomPoints.md#frag-b615482c) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`hasPartitions_periodAlg`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/06-hasPartitions_periodAlg.md#frag-83eec0e9) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`ContinuousUpTo.of_cech`](../../../Cohomology/Etale/FilteredLimits.lean/04-ContinuousUpTo.of_cech.md#frag-71b258cb) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`instance [HasFlatValues F] : IsExactFunctor (abTensor F)`](../../../Cohomology/Hodge/CupProduct.lean/07-instance-HasFlatValues-F-IsExactFunctor-abTensor-F.md#frag-079dcac2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`instance [HasFlatValues F] : IsExactFunctor (abTensor.flip…`](../../../Cohomology/Hodge/CupProduct.lean/08-instance-HasFlatValues-F-IsExactFunctor-abTensor.flip.md#frag-2c54ac5e) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
-- [`TimesBNat.shortExact_induced`](../../../PadicComparison/ToricTower.lean/06-TimesBNat.shortExact_induced.md#frag-55d2b9e5) · `src/Lib/PadicComparison/ToricTower.lean`
+- [`contravariant`](11-contravariant.md#frag-751c2904)
 - [`covariant`](12-covariant.md#frag-6ba23d84)
 - [`abTensor_shortExact`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/06-abTensor_shortExact.md#frag-707c0faf) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
-- [`ContinuousUpTo.of_cech`](../../../Cohomology/Etale/FilteredLimits.lean/04-ContinuousUpTo.of_cech.md#frag-71b258cb) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
-- [`contravariant`](11-contravariant.md#frag-751c2904)
+- [`TimesBNat.shortExact_induced`](../../../PadicComparison/ToricTower.lean/06-TimesBNat.shortExact_induced.md#frag-55d2b9e5) · `src/Lib/PadicComparison/ToricTower.lean`
 <!-- /frag:links -->
 
 <a id="frag-0b085fb7"></a>

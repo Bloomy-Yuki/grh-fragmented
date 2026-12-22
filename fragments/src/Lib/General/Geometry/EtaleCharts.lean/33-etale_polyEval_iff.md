@@ -43,19 +43,19 @@ content_hash: 1bc2e0a44239
 - [`etale_polyEval_of_existsUnique_lift`](32-etale_polyEval_of_existsUnique_lift.md#frag-67bc7a92)
 
 **Used by:**
+- [`EtaleChart.existsUnique_univPoint`](../../../Cohomology/Hodge/Site.lean/25-EtaleChart.existsUnique_univPoint.md#frag-ba3263da) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`EtaleChart.lift_unique`](34-EtaleChart.lift_unique.md#frag-a3351909)
 - [`EtaleChart.restrict`](35-EtaleChart.restrict.md#frag-4611ea3c)
 - [`EtaleChart.prod`](42-EtaleChart.prod.md#frag-5cb13e21)
-- [`IsChartCovered.pairRestrictBijective`](../../../PadicComparison/HodgeTate/Map.lean/37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`EtaleChart.lift_unique`](34-EtaleChart.lift_unique.md#frag-a3351909)
-- [`EtaleChart.existsUnique_univPoint`](../../../Cohomology/Hodge/Site.lean/25-EtaleChart.existsUnique_univPoint.md#frag-ba3263da) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`EtaleChart.etale_polyEval_coordinate_add_ite`](53-EtaleChart.etale_polyEval_coordinate_add_ite.md#frag-d770639b)
+- [`IsChartCovered.pairRestrictBijective`](../../../PadicComparison/HodgeTate/Map.lean/37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-3ac57bce"></a>
 ## 1 · `etale_polyEval_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1799c8c20229 noted=1799c8c20229 -->

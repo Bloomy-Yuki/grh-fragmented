@@ -40,15 +40,15 @@ content_hash: 4070cde9db16
 - [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`siegel_lemma`](23-siegel_lemma.md#frag-b19a5058)
 - [`submoduleIndex_smul_complementLattice`](../FrameParts.lean/23-coe_mem_complementLattice-and-1-more.md#frag-d31f4276) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`siegel_lemma`](23-siegel_lemma.md#frag-b19a5058)
 <!-- /frag:links -->
 
 <a id="frag-ca25e72a"></a>
 ## 1 · `finrank_ker_conjTranspose` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=026f1f4e0823 noted=026f1f4e0823 -->

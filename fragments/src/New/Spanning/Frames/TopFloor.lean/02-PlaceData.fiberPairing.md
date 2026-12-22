@@ -43,32 +43,32 @@ content_hash: 510faf3df0cb
 - [`PlaceData.scaledOrbitalIntegral`](../TopCorrelation.lean/11-PlaceData.scaledOrbitalIntegral.md#frag-eafef6d8) · `src/New/Spanning/Frames/TopCorrelation.lean`
 
 **Used by:**
+- [`PlaceData.fiberPairing_orbitPoint`](04-PlaceData.fiberPairing_orbitPoint.md#frag-d34bbb90)
 - [`lintegral_headSumNormSq_eq`](11-lintegral_headSumNormSq_eq.md#frag-0f617c88)
-- [`sum_fiberPairing_nonneg`](12-sum_fiberPairing_nonneg.md#frag-2224d933)
-- [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](../../MainTerm/SiegelTopBound.lean/24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-34ad38cc) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`integrable_fiberPairing_vectorOfLastEntry`](25-integrable_fiberPairing_vectorOfLastEntry.md#frag-38ea2ae4)
+- [`sum_fiberPairing_nonneg`](12-sum_fiberPairing_nonneg.md#frag-b2cb05f7)
 - [`sum_headSumNormSq_le_fiberPairing`](15-sum_headSumNormSq_le_fiberPairing.md#frag-3a560b49)
-- [`IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le_fiberPairing`](../../MainTerm/SiegelTopBound.lean/20-IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le_fiberPai.md#frag-46fc0e4b) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`exists_isCompact_fiberPairing_support`](17-exists_isCompact_fiberPairing_support.md#frag-507ab1ba)
-- [`continuous_lastEntryDensity`](24-continuous_lastEntryDensity.md#frag-7dccfdde)
-- [`exists_step_function_eqOn_fiberPairing`](20-exists_step_function_eqOn_fiberPairing.md#frag-7e026e94)
-- [`sum_lastEntryDensity_nonneg`](27-sum_lastEntryDensity_nonneg.md#frag-8dfdc29a)
-- [`PlaceData.fiberPairing_orbitPoint`](04-PlaceData.fiberPairing_orbitPoint.md#frag-a110d282)
 - [`fiberPairing_mulVec`](16-fiberPairing_mulVec.md#frag-aaf98d50)
-- [`_root_.New.Floors.PlaceData.sum_lastEntryDensity_eq`](26-_root_.New.Floors.PlaceData.sum_lastEntryDensity_eq.md#frag-b8c43ce7)
-- [`PlaceData.lastEntryDensity`](22-PlaceData.lastEntryDensity.md#frag-bda2aba2)
-- [`floorForm_top_eq_integral_floorQuadric`](21-floorForm_top_eq_integral_floorQuadric.md#frag-c0421b1d)
+- [`exists_isCompact_fiberPairing_support`](17-exists_isCompact_fiberPairing_support.md#frag-507ab1ba)
 - [`eventually_fiberPairing_eq`](19-eventually_fiberPairing_eq.md#frag-c844a3e4)
-- [`sum_lastEntryDensity_nonneg_and_eq_inv_mul_lintegral`](28-sum_lastEntryDensity_nonneg_and_eq_inv_mul_lintegral.md#frag-d19a9c55)
+- [`exists_step_function_eqOn_fiberPairing`](20-exists_step_function_eqOn_fiberPairing.md#frag-7e026e94)
+- [`floorForm_top_eq_integral_floorQuadric`](21-floorForm_top_eq_integral_floorQuadric.md#frag-c0421b1d)
+- [`PlaceData.lastEntryDensity`](22-PlaceData.lastEntryDensity.md#frag-bda2aba2)
 - [`integral_lastEntryDensity`](23-integral_lastEntryDensity.md#frag-de5e708e)
+- [`continuous_lastEntryDensity`](24-continuous_lastEntryDensity.md#frag-7dccfdde)
+- [`integrable_fiberPairing_vectorOfLastEntry`](25-integrable_fiberPairing_vectorOfLastEntry.md#frag-7c2a41e0)
+- [`_root_.New.Floors.PlaceData.sum_lastEntryDensity_eq`](26-_root_.New.Floors.PlaceData.sum_lastEntryDensity_eq.md#frag-b8c43ce7)
+- [`sum_lastEntryDensity_nonneg`](27-sum_lastEntryDensity_nonneg.md#frag-8dfdc29a)
+- [`sum_lastEntryDensity_nonneg_and_eq_inv_mul_lintegral`](28-sum_lastEntryDensity_nonneg_and_eq_inv_mul_lintegral.md#frag-d375e4ba)
 - [`IsFillingData.exists_step_sum_fiberPairing`](../../MainTerm/SiegelTopBound.lean/18-IsFillingData.exists_step_sum_fiberPairing.md#frag-fc0e7898) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le_fiberPairing`](../../MainTerm/SiegelTopBound.lean/20-IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le_fiberPai.md#frag-46fc0e4b) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](../../MainTerm/SiegelTopBound.lean/24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-34ad38cc) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-c618f141"></a>
 ## 1 · `PlaceData.fiberPairing` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0dda373fc8da noted=0dda373fc8da -->

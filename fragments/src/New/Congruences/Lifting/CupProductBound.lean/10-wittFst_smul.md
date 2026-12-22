@@ -41,16 +41,16 @@ content_hash: 1d266bf400fe
 - [`_root_.New.Lift.diagTensor_induction`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/09-induction-and-2-more.md#frag-147cb3e1) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 
 **Used by:**
-- [`Pairing.IsScaledCupCoboundary.of_isSafePath`](17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-aa8da93c)
-- [`Pairing.nsmul_modPairing_eq_coboundary`](16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-b0be593a)
 - [`Pairing.phi_smul_sub_mem_smallPart`](15-Pairing.phi_smul_sub_mem_smallPart.md#frag-b5e41f07)
+- [`Pairing.nsmul_modPairing_eq_coboundary`](16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-b0be593a)
+- [`Pairing.IsScaledCupCoboundary.of_isSafePath`](17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-aa8da93c)
 <!-- /frag:links -->
 
 <a id="frag-3a815584"></a>
 ## 1 · `wittFst_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=60fe0a478672 noted=60fe0a478672 -->

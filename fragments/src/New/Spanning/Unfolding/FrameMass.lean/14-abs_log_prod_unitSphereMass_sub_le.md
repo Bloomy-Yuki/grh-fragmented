@@ -53,7 +53,7 @@ content_hash: 03b04170aea0
 ## 1 · `abs_log_prod_unitSphereMass_sub_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=66754622eef5 noted=66754622eef5 -->

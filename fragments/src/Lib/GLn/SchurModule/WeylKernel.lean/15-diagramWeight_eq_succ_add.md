@@ -40,16 +40,16 @@ content_hash: 165341028b99
 - [`diagramWeight_apply`](../Basic.lean/32-diagramWeight_apply-and-4-more.md#frag-ffa56f9e) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`hcParameter_sub_succ`](../../Dual.lean/35-hcParameter_sub_succ.md#frag-22208fa3) · `src/Lib/GLn/Dual.lean`
-- [`exists_eq_const_add_partition`](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/30-exists_eq_const_add_partition.md#frag-cd117fc7) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`hcParameter_eq_of_steps`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/13-hcParameter_eq_of_steps.md#frag-d84f30f0) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`exists_eq_const_add_partition`](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/30-exists_eq_const_add_partition.md#frag-cd117fc7) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`hcParameter_sub_succ`](../../Dual.lean/35-hcParameter_sub_succ.md#frag-22208fa3) · `src/Lib/GLn/Dual.lean`
 <!-- /frag:links -->
 
 <a id="frag-99b06597"></a>
 ## 1 · `diagramWeight_eq_succ_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f191cab00a98 noted=f191cab00a98 -->

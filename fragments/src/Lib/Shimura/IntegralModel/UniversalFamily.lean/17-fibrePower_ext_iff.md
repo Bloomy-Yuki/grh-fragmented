@@ -39,11 +39,11 @@ content_hash: 4f53ada91b3f
 - [`ThetaFamily.fibrePower`, `ThetaFamily.proj`](12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-42acdaf4)
 
 **Used by:**
-- [`ThetaFamily.IsPointOf.eq_iff`](24-ThetaFamily.IsPointOf.eq_iff.md#frag-2439ad38)
 - [`New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup`](../../CongruenceRelation/HeckeNeighbours.lean/35-New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup.md#frag-671612ba) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`ThetaFamily.IsPointOf.of_generic`](18-ThetaFamily.IsPointOf.of_generic.md#frag-a2fd8575)
-- [`isDenseFamily_datumPoint`](32-isDenseFamily_datumPoint.md#frag-a3154960)
 - [`point_surjective`](../BallImmersion.lean/11-point_surjective.md#frag-beb3210e) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`ThetaFamily.IsPointOf.of_generic`](18-ThetaFamily.IsPointOf.of_generic.md#frag-a2fd8575)
+- [`ThetaFamily.IsPointOf.eq_iff`](24-ThetaFamily.IsPointOf.eq_iff.md#frag-2439ad38)
+- [`isDenseFamily_datumPoint`](32-isDenseFamily_datumPoint.md#frag-a3154960)
 <!-- /frag:links -->
 
 <a id="frag-d23d126c"></a>

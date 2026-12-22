@@ -53,7 +53,7 @@
 | 41 | [`exists_equiv_schur_one_row_eq_symPowMatrix`](41-exists_equiv_schur_one_row_eq_symPowMatrix.md) | lemma | 968–1062 | — | — | ⬜ | *not described yet* |
 | 42 | [`New.continuous_schur`](42-New.continuous_schur.md) | lemma | 1065–1084 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MinorBasis.lean](../MinorBasis.lean/README.md) · [CongruenceSubgroups.lean](../../../General/Groups/CongruenceSubgroups.lean/README.md)
+**Uses files:** [`src/Lib/GLn/SchurModule/MinorBasis.lean`](../MinorBasis.lean/README.md) · [`src/Lib/General/Groups/CongruenceSubgroups.lean`](../../../General/Groups/CongruenceSubgroups.lean/README.md)
 
-**Used by files:** [TensorModel.lean](../TensorModel.lean/README.md)
+**Used by files:** [`src/Lib/GLn/SchurModule/TensorModel.lean`](../TensorModel.lean/README.md)
 <!-- /frag:index -->

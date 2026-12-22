@@ -54,9 +54,9 @@ content_hash: b41bb5d57164
 - [`TateTwist.oneTmul_mem_smallPart_iff`](21-TateTwist.oneTmul_mem_smallPart_iff.md#frag-4c3a3fc8)
 
 **Used by:**
+- [`TateTwist.smallPart_spec`](26-TateTwist.smallPart_spec.md#frag-f3f3aab9)
 - [`eventually_smul_sub_mem_smallPart`](../../../New/Congruences/Lifting/CupProductBound.lean/14-eventually_smul_sub_mem_smallPart.md#frag-37f87821) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`Pairing.IsScaledCupCoboundary.of_isSafePath`](../../../New/Congruences/Lifting/CupProductBound.lean/17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-aa8da93c) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`TateTwist.smallPart_spec`](26-TateTwist.smallPart_spec.md#frag-f3f3aab9)
 <!-- /frag:links -->
 
 <a id="frag-b81b7fcf"></a>

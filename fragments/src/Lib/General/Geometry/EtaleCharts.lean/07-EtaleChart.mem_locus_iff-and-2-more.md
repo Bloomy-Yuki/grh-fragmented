@@ -44,20 +44,20 @@ content_hash: 70a9af473027
 - [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b)
 
 **Used by:**
-- [`IsOpenSubfunctor.exists_mem_locus_and_point_mem`](38-IsOpenSubfunctor.exists_mem_locus_and_point_mem.md#frag-9765c022)
-- [`EtaleChart.away`](36-EtaleChart.away.md#frag-a2ddeef5)
 - [`EtaleChart.point_mem_locus`](26-EtaleChart.point_mem_locus-and-1-more.md#frag-d3eecef1)
+- [`EtaleChart.away`](36-EtaleChart.away.md#frag-a2ddeef5)
+- [`IsOpenSubfunctor.exists_mem_locus_and_point_mem`](38-IsOpenSubfunctor.exists_mem_locus_and_point_mem.md#frag-9765c022)
 - [`range_pointMap_prod`](41-range_pointMap_prod.md#frag-deb0807b)
-- [`EtaleChart.restrict`](35-EtaleChart.restrict.md#frag-4611ea3c)
 - [`ker_le_of_cuts_out_coincidences`](../../../Cohomology/Hodge/FixedPointFormula.lean/14-ker_le_of_cuts_out_coincidences.md#frag-a9f7e551) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`projSpace.exists_hodgeTateMap_pointClass_line`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`affinePoint`](../../../Cohomology/PointClass/ProjectiveSpace.lean/07-affinePoint.md#frag-692f8d9f) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
-- [`New.Variety.projSpace.pointClass_eq_pointClass_affinePoint`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/24-New.Variety.projSpace.pointClass_eq_pointClass_affinePoint.md#frag-a14351c2) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`fractionClass_smul_eq_zero`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/19-fractionClass_smul_eq_zero.md#frag-addfe09b) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`EtaleChart.restrict`](35-EtaleChart.restrict.md#frag-4611ea3c)
 - [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../../../Cohomology/Hodge/FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-c90e86c7) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`New.Variety.isChartCovered_graph_projection`](../../../Cohomology/PointClass/LinearIndependence.lean/11-New.Variety.isChartCovered_graph_projection.md#frag-cdbd5dec) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`fractionClass_smul_eq_zero`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/19-fractionClass_smul_eq_zero.md#frag-addfe09b) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`EtaleChart.exists_section_isCohomEquiv`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/37-EtaleChart.exists_section_isCohomEquiv.md#frag-d35b718b) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`New.Variety.isChartCovered_graph_projection`](../../../Cohomology/PointClass/LinearIndependence.lean/11-New.Variety.isChartCovered_graph_projection.md#frag-cdbd5dec) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`New.Variety.exists_map_separating_class`](../../../Cohomology/PointClass/LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`projSpace.exists_hodgeTateMap_pointClass_line`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.projSpace.pointClass_eq_pointClass_affinePoint`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/24-New.Variety.projSpace.pointClass_eq_pointClass_affinePoint.md#frag-a14351c2) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`affinePoint`](../../../Cohomology/PointClass/ProjectiveSpace.lean/07-affinePoint.md#frag-692f8d9f) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 <!-- /frag:links -->
 
 <a id="frag-4ce62c48"></a>

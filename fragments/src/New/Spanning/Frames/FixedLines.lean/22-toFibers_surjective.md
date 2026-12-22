@@ -49,8 +49,8 @@ content_hash: a137a7eef725
 - [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`IsFillingData.exists_massIntegral_pi_eq`](29-IsFillingData.exists_massIntegral_pi_eq.md#frag-a9a2fce8)
 - [`extendedBesselChar_eq_prod_toFibers`](27-extendedBesselChar_eq_prod_toFibers.md#frag-da7fdfe6)
+- [`IsFillingData.exists_massIntegral_pi_eq`](29-IsFillingData.exists_massIntegral_pi_eq.md#frag-a9a2fce8)
 <!-- /frag:links -->
 
 <a id="frag-255bbef0"></a>

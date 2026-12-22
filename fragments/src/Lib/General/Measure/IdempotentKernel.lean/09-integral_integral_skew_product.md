@@ -38,11 +38,11 @@ content_hash: 3288c409c6d4
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`sign_mul_orbital_eq_integral_weightMinors_div`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/10-sign_mul_orbital_eq_integral_weightMinors_div.md#frag-48065dd3) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
 - [`integral_comp_tripleRotate`](../../../Adelic/TraceFormula/OrbitalUnfolding.lean/22-integral_comp_tripleRotate.md#frag-4fb49ce6) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`integral_smul_integral_eq_integral_conv_smul`](13-integral_smul_integral_eq_integral_conv_smul.md#frag-943cb6ab)
-- [`integral_skew_product`](10-integral_skew_product.md#frag-e8d15fdd)
+- [`sign_mul_orbital_eq_integral_weightMinors_div`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/10-sign_mul_orbital_eq_integral_weightMinors_div.md#frag-48065dd3) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
 - [`New.integral_eq_of_circle_mean`](../../Analysis/MeanValueAndTaylor.lean/02-New.integral_eq_of_circle_mean.md#frag-ec996dbe) · `src/Lib/General/Analysis/MeanValueAndTaylor.lean`
+- [`integral_skew_product`](10-integral_skew_product.md#frag-e8d15fdd)
+- [`integral_smul_integral_eq_integral_conv_smul`](13-integral_smul_integral_eq_integral_conv_smul.md#frag-943cb6ab)
 <!-- /frag:links -->
 
 <a id="frag-073d5259"></a>

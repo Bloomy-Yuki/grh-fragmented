@@ -48,7 +48,7 @@ content_hash: 0c26e26c9915
 ## 1 · `_root_.New.ProjSpace.hom_ext_of_coordSection_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b16c7805fe85 noted=b16c7805fe85 -->

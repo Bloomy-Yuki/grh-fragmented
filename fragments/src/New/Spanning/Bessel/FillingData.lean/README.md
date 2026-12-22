@@ -30,7 +30,7 @@
 | 18 | [`isDiscreteSeriesBessel_filling_besselSystem`](18-isDiscreteSeriesBessel_filling_besselSystem.md) | lemma | 557–562 | — | — | ⬜ | *not described yet* |
 | 19 | [`levelX_zero_eq_comap`](19-levelX_zero_eq_comap.md) | lemma | 565–585 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FormalDegree.lean](../../../../Lib/DiscreteSeries/Character/FormalDegree.lean/README.md) · [DeepLevelPoincarePeriod.lean](../../../Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/README.md) · [CutTailBound.lean](../CutTailBound.lean/README.md) · [SchurBound.lean](../SchurBound.lean/README.md) · [RealBandLimits.lean](../../Frames/RealBandLimits.lean/README.md) · [Climbing.lean](../../Unfolding/Climbing.lean/README.md) · [Rows.lean](../../../UpperBound/Objects/Rows.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Character/FormalDegree.lean`](../../../../Lib/DiscreteSeries/Character/FormalDegree.lean/README.md) · [`src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`](../../../Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/README.md) · [`src/New/Spanning/Bessel/CutTailBound.lean`](../CutTailBound.lean/README.md) · [`src/New/Spanning/Bessel/SchurBound.lean`](../SchurBound.lean/README.md) · [`src/New/Spanning/Frames/RealBandLimits.lean`](../../Frames/RealBandLimits.lean/README.md) · [`src/New/Spanning/Unfolding/Climbing.lean`](../../Unfolding/Climbing.lean/README.md) · [`src/New/UpperBound/Objects/Rows.lean`](../../../UpperBound/Objects/Rows.lean/README.md)
 
-**Used by files:** [FrameMass.lean](../../Unfolding/FrameMass.lean/README.md)
+**Used by files:** [`src/New/Spanning/Unfolding/FrameMass.lean`](../../Unfolding/FrameMass.lean/README.md)
 <!-- /frag:index -->

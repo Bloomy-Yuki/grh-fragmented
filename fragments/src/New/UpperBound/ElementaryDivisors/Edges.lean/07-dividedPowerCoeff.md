@@ -47,7 +47,7 @@ content_hash: b5c4ca27dfa9
 ## 1 · `dividedPowerCoeff` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ef90588129bc noted=ef90588129bc -->

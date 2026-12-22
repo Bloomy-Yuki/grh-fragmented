@@ -47,7 +47,7 @@ content_hash: 2c8947fbcf38
 ## 1 · `sum_imposes_partner` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f986fc5960a0 noted=f986fc5960a0 -->

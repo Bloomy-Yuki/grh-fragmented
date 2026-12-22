@@ -58,9 +58,9 @@ content_hash: 7f4e7db932fb
 - [`mono_of_app_injective`](../../Etale/DenseSubfunctors.lean/02-mono_of_app_injective.md#frag-aabc7bd4) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 
 **Used by:**
-- [`EtaleChart.symbolClass_eq_of_cutsOutLocus`](38-EtaleChart.symbolClass_eq_of_cutsOutLocus.md#frag-31bb6c7d)
 - [`EtaleChart.subsingleton_hodgeH_offDiagonal`](../DiagonalClass.lean/03-EtaleChart.subsingleton_hodgeH_offDiagonal.md#frag-41629b89) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
 - [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-c90e86c7) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`EtaleChart.symbolClass_eq_of_cutsOutLocus`](38-EtaleChart.symbolClass_eq_of_cutsOutLocus.md#frag-31bb6c7d)
 <!-- /frag:links -->
 
 <a id="frag-a88738eb"></a>

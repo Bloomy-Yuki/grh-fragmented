@@ -47,9 +47,9 @@ content_hash: 062f823120cb
 - [`valRingCp.dvd_iff_norm_le`, `mem_valRingCp`](../../../General/Algebra/AdicCompletion.lean/07-mem_valRingCp-and-3-more.md#frag-2fc36fe2) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`IsWeilPair.smul_eq_of_fixed_nearOne`](../../Crystalline/Regularity.lean/13-IsWeilPair.smul_eq_of_fixed_nearOne.md#frag-56d499b4) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
-- [`map_toWittResidue_smul_of_isWeilPair`](../../Characters.lean/23-map_toWittResidue_smul_of_isWeilPair.md#frag-7756b3c3) · `src/Lib/PadicHodge/Characters.lean`
 - [`crysCocycles.apply_eq_zero_of_cyclotomicGp`](../../BlochKato.lean/32-crysCocycles.apply_eq_zero_of_cyclotomicGp.md#frag-cc2d81ba) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`map_toWittResidue_smul_of_isWeilPair`](../../Characters.lean/23-map_toWittResidue_smul_of_isWeilPair.md#frag-7756b3c3) · `src/Lib/PadicHodge/Characters.lean`
+- [`IsWeilPair.smul_eq_of_fixed_nearOne`](../../Crystalline/Regularity.lean/13-IsWeilPair.smul_eq_of_fixed_nearOne.md#frag-56d499b4) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 <!-- /frag:links -->
 
 <a id="frag-8df3e3b4"></a>

@@ -50,8 +50,8 @@ content_hash: 61c30bb280a6
 - [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
-- [`exists_isInertiaSpectrum_chosenPlace`](07-exists_isInertiaSpectrum_chosenPlace.md#frag-1af16213)
 - [`IsInertiaSpectrum.of_conjPlace`](06-IsInertiaSpectrum.of_conjPlace.md#frag-952c0ec4)
+- [`exists_isInertiaSpectrum_chosenPlace`](07-exists_isInertiaSpectrum_chosenPlace.md#frag-1af16213)
 - [`exists_inertiaGroup_isInertiaSpectrum`](08-exists_inertiaGroup_isInertiaSpectrum.md#frag-c7882382)
 <!-- /frag:links -->
 
@@ -59,7 +59,7 @@ content_hash: 61c30bb280a6
 ## 1 · `IsInertiaSpectrum` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=00d83644ceae noted=00d83644ceae -->

@@ -48,7 +48,7 @@ content_hash: cf852a1c4f53
 ## 1 · `affineAction_pow_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=44665a623d87 noted=44665a623d87 -->

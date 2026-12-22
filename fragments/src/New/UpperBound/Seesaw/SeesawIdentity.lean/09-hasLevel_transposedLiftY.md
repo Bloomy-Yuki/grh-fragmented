@@ -51,7 +51,7 @@ content_hash: 712dfbf3f635
 ## 1 · `hasLevel_transposedLiftY` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6f51ae9dee60 noted=6f51ae9dee60 -->

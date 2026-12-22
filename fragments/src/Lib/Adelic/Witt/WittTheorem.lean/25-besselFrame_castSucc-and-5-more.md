@@ -50,41 +50,41 @@ content_hash: 7aff64704422
 
 **Used by:**
 - [`mem_besselU0_iff`](26-mem_besselU0_iff.md#frag-0718aa08)
-- [`exists_frameMatrix_classUnipotent_eq_mul`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/09-exists_frameMatrix_classUnipotent_eq_mul.md#frag-21507ec4) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`leadingMinor_frameGram_eq_zero`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/04-leadingMinor_frameGram_eq_zero.md#frag-30308d16) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
-- [`exists_classUnipotent_frameMatrix_eq`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/08-exists_classUnipotent_frameMatrix_eq.md#frag-4791ff40) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 - [`exists_mem_besselU_frameMatrix_eq_one_add_row`](../../../DiscreteSeries/Bessel/Basic.lean/06-exists_mem_besselU_frameMatrix_eq_one_add_row.md#frag-55133e82) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`exists_measurableEquiv_freeEntries_eq_prod`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/17-exists_measurableEquiv_freeEntries_eq_prod.md#frag-60e6bcb5) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`apply_besselFrame_zero_mem_Ô`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/12-apply_besselFrame_zero_mem_O.md#frag-7578de06) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 - [`leadingMinor_frameGram_weylElem`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/38-leadingMinor_frameGram_weylElem.md#frag-847e7e27) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`frameMatrix_heisenbergElem`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/22-frameMatrix_heisenbergElem.md#frag-ade7ec63) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`Gauge.isPairingKernel_frameCorrelation`](../../../../New/Spanning/Frames/Densities.lean/16-Gauge.isPairingKernel_frameCorrelation.md#frag-f08aa4dc) · `src/New/Spanning/Frames/Densities.lean`
-- [`normOnePairOccursFrom_zero_of_mem_besselS`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/26-normOnePairOccursFrom_zero_of_mem_besselS.md#frag-16ad297f) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`exists_classUnipotent_frameMatrix_eq`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/08-exists_classUnipotent_frameMatrix_eq.md#frag-4791ff40) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`exists_frameMatrix_classUnipotent_eq_mul`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/09-exists_frameMatrix_classUnipotent_eq_mul.md#frag-21507ec4) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`leadingMinor_frameGram_eq_zero`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/04-leadingMinor_frameGram_eq_zero.md#frag-30308d16) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`apply_besselFrame_zero_mem_Ô`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/12-apply_besselFrame_zero_mem_O.md#frag-7578de06) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 - [`gram_topEichlerMatrix`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/17-gram_topEichlerMatrix.md#frag-bbd06b1a) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
-- [`leadingMinor_submatrix_mul_of_mem_partialUnitriangularGroup`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/35-leadingMinor_submatrix_mul_of_mem_partialUnitriangularGroup.md#frag-437a0357) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`normOnePairOccursFrom_zero_of_mem_besselS`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/26-normOnePairOccursFrom_zero_of_mem_besselS.md#frag-16ad297f) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [commands](../../../DiscreteSeries/Bruhat/FloorGroups.lean/16-orbitPoint_eq_iff-and-1-more.md#frag-c2a4b30b) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`mem_partialUnitriangularGroup_succ_iff`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/17-mem_partialUnitriangularGroup_succ_iff.md#frag-47745304) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
-- [`simpleRootSum_mul`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/50-simpleRootSum_mul.md#frag-b24f9d42) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
-- [`code`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/16-orbitPoint_eq_iff-and-1-more.md#frag-c2a4b30b) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`leadingMinor_submatrix_mul_of_mem_partialUnitriangularGroup`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/35-leadingMinor_submatrix_mul_of_mem_partialUnitriangularGroup.md#frag-437a0357) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`Filling.mem_besselS_iff_frameImage`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/47-Filling.mem_besselS_iff_frameImage.md#frag-c66a0156) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`simpleRootSum_mul`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/50-simpleRootSum_mul.md#frag-b24f9d42) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`mem_besselS_of_pairOccursAt`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/08-mem_besselS_of_pairOccursAt.md#frag-e54ed7c2) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`exists_mem_besselU_frameMatrix_eq`](../../../DiscreteSeries/Bessel/Basic.lean/07-exists_mem_besselU_frameMatrix_eq.md#frag-5048880a) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`floorUnipotent_superdiag_eq_zero`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/22-floorUnipotent_superdiag_eq_zero.md#frag-04a1b2f3) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`inv_mul_simpleRootSum_mem`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/52-inv_mul_simpleRootSum_mem.md#frag-efdb7f51) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`one_le_norm_mul_norm_orthoFrame`](../../../../New/Spanning/Bessel/Basic.lean/27-one_le_norm_mul_norm_orthoFrame.md#frag-b69e7a2c) · `src/New/Spanning/Bessel/Basic.lean`
+- [`index_comap_vectorFixer`](../../../../New/Spanning/Frames/FixedLines.lean/13-index_comap_vectorFixer.md#frag-703fcb8c) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`frameVolume_pos`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/04-frameVolume_pos.md#frag-c95db84c) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
+- [`frameImage_mulVec_eq_zero_iff`](../../../../New/Spanning/Unfolding/Link.lean/53-frameImage_mulVec_eq_zero_iff.md#frag-b388d07a) · `src/New/Spanning/Unfolding/Link.lean`
 - [`IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/16-IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset.md#frag-46a51622) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 - [`finrank_flagSpan_coe`](../../../../New/Spanning/Unfolding/TermStructure.lean/36-finrank_flagSpan_coe.md#frag-4ff98fb1) · `src/New/Spanning/Unfolding/TermStructure.lean`
-- [`exists_mem_besselU_frameMatrix_eq`](../../../DiscreteSeries/Bessel/Basic.lean/07-exists_mem_besselU_frameMatrix_eq.md#frag-5048880a) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
-- [`index_comap_vectorFixer`](../../../../New/Spanning/Frames/FixedLines.lean/13-index_comap_vectorFixer.md#frag-703fcb8c) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`termsOver.eq_and_mem_classUnipotent₀`](../../../../New/Spanning/Unfolding/Terms.lean/36-termsOver.eq_and_mem_classUnipotent0.md#frag-75b01dc3) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`frameImage_mulVec_eq_zero_iff`](../../../../New/Spanning/Unfolding/Link.lean/53-frameImage_mulVec_eq_zero_iff.md#frag-b388d07a) · `src/New/Spanning/Unfolding/Link.lean`
-- [`one_le_norm_mul_norm_orthoFrame`](../../../../New/Spanning/Bessel/Basic.lean/27-one_le_norm_mul_norm_orthoFrame.md#frag-b69e7a2c) · `src/New/Spanning/Bessel/Basic.lean`
-- [`frameVolume_pos`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/04-frameVolume_pos.md#frag-c95db84c) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
-- [`inv_mul_simpleRootSum_mem`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/52-inv_mul_simpleRootSum_mem.md#frag-efdb7f51) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`apply_inr_of_mem_besselU`](27-apply_inr_of_mem_besselU.md#frag-304a9080)
-- [`NormOnePairOccursFrom.besselU_mul`](../../../../New/Spanning/Unfolding/Link.lean/09-NormOnePairOccursFrom.besselU_mul.md#frag-08c7f6f1) · `src/New/Spanning/Unfolding/Link.lean`
-- [`norm_last_le`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/40-norm_last_le.md#frag-6941a078) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
-- [`exists_sub_one_mul_frameCols_eq`](../../../../New/Spanning/Bessel/LargeFunction.lean/05-exists_sub_one_mul_frameCols_eq.md#frag-ae9deda8) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`besselLength_le_of_dual`](../../../../New/Spanning/Bessel/Basic.lean/35-besselLength_le_of_dual.md#frag-cce82366) · `src/New/Spanning/Bessel/Basic.lean`
-- [`norm_coeff_le_norm_sum_frameVector`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/07-norm_coeff_le_norm_sum_frameVector.md#frag-dca15b4e) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 - [`orthoFrame_besselS_mul`](../../../../New/Spanning/Bessel/Basic.lean/25-orthoFrame_besselS_mul.md#frag-f075ac48) · `src/New/Spanning/Bessel/Basic.lean`
+- [`besselLength_le_of_dual`](../../../../New/Spanning/Bessel/Basic.lean/35-besselLength_le_of_dual.md#frag-cce82366) · `src/New/Spanning/Bessel/Basic.lean`
+- [`exists_sub_one_mul_frameCols_eq`](../../../../New/Spanning/Bessel/LargeFunction.lean/05-exists_sub_one_mul_frameCols_eq.md#frag-ae9deda8) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`New.inv_apply_eStar_eq_sum_frameVector`](../../../../New/Spanning/Bessel/OpenCellBound.lean/06-New.inv_apply_eStar_eq_sum_frameVector.md#frag-f9a42cf1) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`norm_coeff_le_norm_sum_frameVector`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/07-norm_coeff_le_norm_sum_frameVector.md#frag-dca15b4e) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`norm_last_le`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/40-norm_last_le.md#frag-6941a078) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
+- [`NormOnePairOccursFrom.besselU_mul`](../../../../New/Spanning/Unfolding/Link.lean/09-NormOnePairOccursFrom.besselU_mul.md#frag-08c7f6f1) · `src/New/Spanning/Unfolding/Link.lean`
 <!-- /frag:links -->
 
 <a id="frag-67785ccb"></a>

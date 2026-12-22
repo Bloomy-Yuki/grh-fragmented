@@ -67,7 +67,7 @@ content_hash: 032504860d01
 ## 1 · `IsLiftGenerator.exists_isMainSummandLike` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=da130dc4d22b noted=da130dc4d22b -->

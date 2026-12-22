@@ -43,17 +43,17 @@ content_hash: 01d4ec76a386
 - [`isCocompact_of_definite`](../../Reduction/DefiniteClassSums.lean/05-isCocompact_of_definite-and-2-more.md#frag-0e343f63) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
 
 **Used by:**
-- [`lift_eq_zero_of_heckePolyOp_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/14-lift_eq_zero_of_heckePolyOp_eq_zero.md#frag-378a945c) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`DescentsVanish.of_schrodingerOp`](../../../Weil/Periods/DescentVanishing.lean/04-DescentsVanish.of_schrodingerOp.md#frag-f4f7ecea) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`carrierForm_ne_zero`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/11-carrierForm_ne_zero.md#frag-6e2b93cd) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`DescentsVanish.bddAbove_lift`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/11-DescentsVanish.bddAbove_lift.md#frag-a46604e0) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
-- [`DescentsVanish.of_schrodingerOp`](../../../Weil/Periods/DescentVanishing.lean/04-DescentsVanish.of_schrodingerOp.md#frag-f4f7ecea) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`lift_eq_zero_of_heckePolyOp_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/14-lift_eq_zero_of_heckePolyOp_eq_zero.md#frag-378a945c) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 <!-- /frag:links -->
 
 <a id="frag-51cd2b97"></a>
 ## 1 · `IsAutomorphic.mem_rapidFunctions` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c8402bd2f9db noted=c8402bd2f9db -->

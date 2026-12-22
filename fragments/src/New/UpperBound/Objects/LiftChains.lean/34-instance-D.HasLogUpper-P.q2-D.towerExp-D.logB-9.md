@@ -51,7 +51,7 @@ content_hash: 0146d6bb703a
 ## 1 · `instance : D.HasLogUpper (P.q₂ D.towerExp) (D.logB / 9)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=deedb5180c96 noted=deedb5180c96 -->

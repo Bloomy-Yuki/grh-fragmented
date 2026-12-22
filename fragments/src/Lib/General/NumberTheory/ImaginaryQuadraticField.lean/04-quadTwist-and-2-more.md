@@ -39,50 +39,50 @@ content_hash: ca4048f9c270
 - [`chiK`](02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036)
 
 **Used by:**
-- [`tendsto_sub_mul_logDerivMean`](../../../../New/Reduction/Zeros/PrimeError.lean/18-tendsto_sub_mul_logDerivMean.md#frag-0054071a) · `src/New/Reduction/Zeros/PrimeError.lean`
-- [`re_logDerivMean_one_eq_add_re_logDeriv`](../../../../New/Reduction/Zeros/PrimeError.lean/09-re_logDerivMean_one_eq_add_re_logDeriv.md#frag-18d1c582) · `src/New/Reduction/Zeros/PrimeError.lean`
-- [`norm_logDerivMean_le`](../../../../New/Reduction/Zeros/PrimeNumberTheorem.lean/10-norm_logDerivMean_le.md#frag-1cab10f9) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
-- [`dirichletCharacter_jacobiSym_ne_one`](../../../Analytic/QuadraticTwist.lean/12-dirichletCharacter_jacobiSym_ne_one.md#frag-1ebfe7f1) · `src/Lib/Analytic/QuadraticTwist.lean`
-- [`CMLattice.riemannZeta₁_mul_entireL_eq_sum`](../../../CM/ChowlaSelberg.lean/16-CMLattice.riemannZeta1_mul_entireL_eq_sum.md#frag-24f6f12c) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`LSeries_lambdaKResidueClass_eq_add_logDerivMean`](../../../../New/Reduction/Zeros/PrimeError.lean/15-LSeries_lambdaKResidueClass_eq_add_logDerivMean.md#frag-281ece85) · `src/New/Reduction/Zeros/PrimeError.lean`
-- [`New.LFunction_ne_zero_of_primeRemainder_le`](../../../../New/Reduction/Zeros/Criterion.lean/02-New.LFunction_ne_zero_of_primeRemainder_le.md#frag-2ad71cf0) · `src/New/Reduction/Zeros/Criterion.lean`
-- [`tendsto_logDerivMean_residue`](../../../../New/Reduction/Zeros/PrimeError.lean/19-tendsto_logDerivMean_residue.md#frag-33454d25) · `src/New/Reduction/Zeros/PrimeError.lean`
-- [`quadTwist_ne_one`](../../../Analytic/EntireLFunction.lean/03-quadTwist_ne_one.md#frag-3bf53a4e) · `src/Lib/Analytic/EntireLFunction.lean`
-- [`analyticAt_logDerivMean`](../../../../New/Reduction/Zeros/PrimeNumberTheorem.lean/09-analyticAt_logDerivMean.md#frag-45ce5892) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
-- [`zero_density_quadTwist`](../../../Analytic/QuadraticTwist.lean/28-zero_density_quadTwist.md#frag-6ae4fe6f) · `src/Lib/Analytic/QuadraticTwist.lean`
 - [`quadTwist_apply`](../../../Analytic/EntireLFunction.lean/02-quadTwist_apply.md#frag-6c509284) · `src/Lib/Analytic/EntireLFunction.lean`
-- [`exists_card_zero_quadTwist_le`](../../../Analytic/QuadraticTwist.lean/26-exists_card_zero_quadTwist_le.md#frag-7f63cb2c) · `src/Lib/Analytic/QuadraticTwist.lean`
-- [`isPrimitive_quadTwist`](../../../Analytic/QuadraticTwist.lean/24-isPrimitive_quadTwist.md#frag-8132ccf9) · `src/Lib/Analytic/QuadraticTwist.lean`
-- [`logDerivMean`](../../../../New/Reduction/Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-95a60dd3) · `src/New/Reduction/Zeros/PrimeError.lean`
-- [`isPolar_primeRemainder`](../../../../New/Reduction/Zeros/PrimeError.lean/20-isPolar_primeRemainder.md#frag-cdb438c4) · `src/New/Reduction/Zeros/PrimeError.lean`
-- [`CMLattice.sum_kronecker_terms`](../../../CM/ChowlaSelberg.lean/17-CMLattice.sum_kronecker_terms.md#frag-d1e2130e) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`exists_entireL_quadTwist_ne_zero`](../../../Analytic/QuadraticTwist.lean/29-exists_entireL_quadTwist_ne_zero.md#frag-dd248f6f) · `src/Lib/Analytic/QuadraticTwist.lean`
-- [`eventually_norm_logDerivMean_div_le`](../../../../New/Reduction/Zeros/PrimeNumberTheorem.lean/11-eventually_norm_logDerivMean_div_le.md#frag-df72d2a9) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
-- [`eulerProd_one_eq_zeta_mul`](../../../CM/ChowlaSelberg.lean/05-eulerProd_one_eq_zeta_mul.md#frag-e0af8245) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`IsPrimeWithTwistZero`](../../../Analytic/QuadraticTwist.lean/25-IsPrimeWithTwistZero.md#frag-ea1d297c) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`quadTwist_ne_one`](../../../Analytic/EntireLFunction.lean/03-quadTwist_ne_one.md#frag-3bf53a4e) · `src/Lib/Analytic/EntireLFunction.lean`
 - [`exists_dirichletCharacter_eq_jacobiSym`](../../../Analytic/QuadraticTwist.lean/11-exists_dirichletCharacter_eq_jacobiSym.md#frag-f2801211) · `src/Lib/Analytic/QuadraticTwist.lean`
-- [`regularL`](../../../Analytic/PrimeNumberTheorem/LFunctionGrowth.lean/10-regularL.md#frag-07bff235) · `src/Lib/Analytic/PrimeNumberTheorem/LFunctionGrowth.lean`
-- [`analyticOrderNatAt_entireL_eq_zero_iff`, `analyticOrderAt_entireL_ne_top`](../../../Analytic/EntireLFunction.lean/10-tendsto_sub_mul_of_continuousAt-and-2-more.md#frag-13416a76) · `src/Lib/Analytic/EntireLFunction.lean`
-- [`New.exists_regularL_eq_of_sq_eq_one`](../../../Analytic/Primes.lean/05-New.exists_regularL_eq_of_sq_eq_one.md#frag-26e47893) · `src/Lib/Analytic/Primes.lean`
-- [`entireL_ne_zero`](../../../Analytic/EntireLFunction.lean/08-entireL_ne_zero.md#frag-2c822adb) · `src/Lib/Analytic/EntireLFunction.lean`
-- [`New.analyticOnNhd_sub_mul_sum_term`](../../../Analytic/Primes.lean/14-New.analyticOnNhd_sub_mul_sum_term.md#frag-46ac79d7) · `src/Lib/Analytic/Primes.lean`
-- [`tendsto_sub_mul_logDeriv_entireL_analyticOrderNatAt`](../../../Analytic/EntireLFunction.lean/11-tendsto_sub_mul_logDeriv_entireL_analyticOrderNatAt.md#frag-5958c51d) · `src/Lib/Analytic/EntireLFunction.lean`
-- [`LSeriesHasSum_mul_vonMangoldt`](../../../Analytic/EntireLFunction.lean/09-LSeriesHasSum_mul_vonMangoldt.md#frag-5e0ee933) · `src/Lib/Analytic/EntireLFunction.lean`
-- [`New.hasSum_residueClass_one`](../../../Analytic/Primes.lean/09-New.hasSum_residueClass_one.md#frag-5e8a4480) · `src/Lib/Analytic/Primes.lean`
-- [`regularL_eq`](../../../Analytic/PrimeNumberTheorem/LFunctionGrowth.lean/12-regularL_eq.md#frag-847f4269) · `src/Lib/Analytic/PrimeNumberTheorem/LFunctionGrowth.lean`
-- [`norm_logDeriv_entireL_le`](../../../Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean/06-norm_logDeriv_entireL_le.md#frag-94183a6d) · `src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`
-- [`eventually_norm_logDeriv_entireL_le`](../../../Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean/07-eventually_norm_logDeriv_entireL_le.md#frag-9edcb0cb) · `src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`
-- [`New.exists_prime_modEq_one_log_mem`](../../../Analytic/Primes.lean/15-New.exists_prime_modEq_one_log_mem.md#frag-aa76560f) · `src/Lib/Analytic/Primes.lean`
-- [`New.eventually_norm_logDeriv_entireL_le_near_one`](../../../Analytic/Primes.lean/06-New.eventually_norm_logDeriv_entireL_le_near_one.md#frag-bfa2c7a5) · `src/Lib/Analytic/Primes.lean`
+- [`dirichletCharacter_jacobiSym_ne_one`](../../../Analytic/QuadraticTwist.lean/12-dirichletCharacter_jacobiSym_ne_one.md#frag-1ebfe7f1) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`isPrimitive_quadTwist`](../../../Analytic/QuadraticTwist.lean/24-isPrimitive_quadTwist.md#frag-fdc1c5e2) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`IsPrimeWithTwistZero`](../../../Analytic/QuadraticTwist.lean/25-IsPrimeWithTwistZero.md#frag-ea1d297c) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`exists_card_zero_quadTwist_le`](../../../Analytic/QuadraticTwist.lean/26-exists_card_zero_quadTwist_le.md#frag-7f63cb2c) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`zero_density_quadTwist`](../../../Analytic/QuadraticTwist.lean/28-zero_density_quadTwist.md#frag-6ae4fe6f) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`exists_entireL_quadTwist_ne_zero`](../../../Analytic/QuadraticTwist.lean/29-exists_entireL_quadTwist_ne_zero.md#frag-dd248f6f) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`eulerProd_one_eq_zeta_mul`](../../../CM/ChowlaSelberg.lean/05-eulerProd_one_eq_zeta_mul.md#frag-f171df92) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`CMLattice.riemannZeta₁_mul_entireL_eq_sum`](../../../CM/ChowlaSelberg.lean/16-CMLattice.riemannZeta1_mul_entireL_eq_sum.md#frag-24f6f12c) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`CMLattice.sum_kronecker_terms`](../../../CM/ChowlaSelberg.lean/17-CMLattice.sum_kronecker_terms.md#frag-d1e2130e) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`New.LFunction_ne_zero_of_primeRemainder_le`](../../../../New/Reduction/Zeros/Criterion.lean/02-New.LFunction_ne_zero_of_primeRemainder_le.md#frag-2ad71cf0) · `src/New/Reduction/Zeros/Criterion.lean`
+- [`logDerivMean`](../../../../New/Reduction/Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-95a60dd3) · `src/New/Reduction/Zeros/PrimeError.lean`
+- [`re_logDerivMean_one_eq_add_re_logDeriv`](../../../../New/Reduction/Zeros/PrimeError.lean/09-re_logDerivMean_one_eq_add_re_logDeriv.md#frag-18d1c582) · `src/New/Reduction/Zeros/PrimeError.lean`
+- [`LSeries_lambdaKResidueClass_eq_add_logDerivMean`](../../../../New/Reduction/Zeros/PrimeError.lean/15-LSeries_lambdaKResidueClass_eq_add_logDerivMean.md#frag-281ece85) · `src/New/Reduction/Zeros/PrimeError.lean`
+- [`tendsto_sub_mul_logDerivMean`](../../../../New/Reduction/Zeros/PrimeError.lean/18-tendsto_sub_mul_logDerivMean.md#frag-0054071a) · `src/New/Reduction/Zeros/PrimeError.lean`
+- [`tendsto_logDerivMean_residue`](../../../../New/Reduction/Zeros/PrimeError.lean/19-tendsto_logDerivMean_residue.md#frag-33454d25) · `src/New/Reduction/Zeros/PrimeError.lean`
+- [`isPolar_primeRemainder`](../../../../New/Reduction/Zeros/PrimeError.lean/20-isPolar_primeRemainder.md#frag-cdb438c4) · `src/New/Reduction/Zeros/PrimeError.lean`
+- [`analyticAt_logDerivMean`](../../../../New/Reduction/Zeros/PrimeNumberTheorem.lean/09-analyticAt_logDerivMean.md#frag-45ce5892) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
+- [`norm_logDerivMean_le`](../../../../New/Reduction/Zeros/PrimeNumberTheorem.lean/10-norm_logDerivMean_le.md#frag-5a9d0062) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
+- [`eventually_norm_logDerivMean_div_le`](../../../../New/Reduction/Zeros/PrimeNumberTheorem.lean/11-eventually_norm_logDerivMean_div_le.md#frag-df72d2a9) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
 - [`analyticAt_entireL`](../../../Analytic/EntireLFunction.lean/07-analyticAt_entireL.md#frag-c5aec307) · `src/Lib/Analytic/EntireLFunction.lean`
-- [`re_logDerivMean_one`](../../../../New/Reduction/Zeros/PrimeError.lean/10-re_logDerivMean_one-and-1-more.md#frag-04e0eb39) · `src/New/Reduction/Zeros/PrimeError.lean`
+- [`entireL_ne_zero`](../../../Analytic/EntireLFunction.lean/08-entireL_ne_zero.md#frag-835e7d96) · `src/Lib/Analytic/EntireLFunction.lean`
+- [`LSeriesHasSum_mul_vonMangoldt`](../../../Analytic/EntireLFunction.lean/09-LSeriesHasSum_mul_vonMangoldt.md#frag-c4349639) · `src/Lib/Analytic/EntireLFunction.lean`
+- [`analyticOrderAt_entireL_ne_top`, `analyticOrderNatAt_entireL_eq_zero_iff`](../../../Analytic/EntireLFunction.lean/10-tendsto_sub_mul_of_continuousAt-and-2-more.md#frag-2db4520e) · `src/Lib/Analytic/EntireLFunction.lean`
+- [`tendsto_sub_mul_logDeriv_entireL_analyticOrderNatAt`](../../../Analytic/EntireLFunction.lean/11-tendsto_sub_mul_logDeriv_entireL_analyticOrderNatAt.md#frag-5c71566b) · `src/Lib/Analytic/EntireLFunction.lean`
+- [`regularL`](../../../Analytic/PrimeNumberTheorem/LFunctionGrowth.lean/10-regularL.md#frag-07bff235) · `src/Lib/Analytic/PrimeNumberTheorem/LFunctionGrowth.lean`
+- [`regularL_eq`](../../../Analytic/PrimeNumberTheorem/LFunctionGrowth.lean/12-regularL_eq.md#frag-847f4269) · `src/Lib/Analytic/PrimeNumberTheorem/LFunctionGrowth.lean`
+- [`norm_logDeriv_entireL_le`](../../../Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean/06-norm_logDeriv_entireL_le.md#frag-cbc77faa) · `src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`
+- [`eventually_norm_logDeriv_entireL_le`](../../../Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean/07-eventually_norm_logDeriv_entireL_le.md#frag-9edcb0cb) · `src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`
+- [`New.exists_regularL_eq_of_sq_eq_one`](../../../Analytic/Primes.lean/05-New.exists_regularL_eq_of_sq_eq_one.md#frag-26e47893) · `src/Lib/Analytic/Primes.lean`
+- [`New.eventually_norm_logDeriv_entireL_le_near_one`](../../../Analytic/Primes.lean/06-New.eventually_norm_logDeriv_entireL_le_near_one.md#frag-bfa2c7a5) · `src/Lib/Analytic/Primes.lean`
+- [`New.hasSum_residueClass_one`](../../../Analytic/Primes.lean/09-New.hasSum_residueClass_one.md#frag-5e8a4480) · `src/Lib/Analytic/Primes.lean`
+- [`New.analyticOnNhd_sub_mul_sum_term`](../../../Analytic/Primes.lean/14-New.analyticOnNhd_sub_mul_sum_term.md#frag-46ac79d7) · `src/Lib/Analytic/Primes.lean`
+- [`New.exists_prime_modEq_one_log_mem`](../../../Analytic/Primes.lean/15-New.exists_prime_modEq_one_log_mem.md#frag-aa76560f) · `src/Lib/Analytic/Primes.lean`
+- [`CMLattice.chowla_selberg`](../../../CM/ChowlaSelberg.lean/20-CMLattice.chowla_selberg.md#frag-b1fc1043) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`norm_gal_periodFactor_div_mul_areaScale_sq`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/26-norm_gal_periodFactor_div_mul_areaScale_sq.md#frag-20ab6eb8) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`le_constantBound`](../../../../New/Reduction/Data/Magnitudes.lean/03-le_constantBound.md#frag-7cbacf74) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`area_mul_norm_chowlaSelbergUnit_sq`](../../../../New/Derivatives/Vacuum/TightFrames.lean/05-norm_iota_chowlaSelbergUnit-and-1-more.md#frag-997da8f8) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`New.Parameters.constantBound`](../../../../New/Reduction/Data/AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`bigOmega`](../../../../New/Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`instance {u : Bool} : D.HasLogBound u (P.bigOmega D.towerEx…`](../../../../New/Reduction/Data/LevelAndTwists.lean/12-instance-u-Bool-D.HasLogBound-u-P.bigOmega-D.towerEx.md#frag-8eb5608a) · `src/New/Reduction/Data/LevelAndTwists.lean`
-- [`area_mul_norm_chowlaSelbergUnit_sq`](../../../../New/Derivatives/Vacuum/TightFrames.lean/05-norm_iota_chowlaSelbergUnit-and-1-more.md#frag-997da8f8) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`CMLattice.chowla_selberg`](../../../CM/ChowlaSelberg.lean/20-CMLattice.chowla_selberg.md#frag-b1fc1043) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`New.Parameters.constantBound`](../../../../New/Reduction/Data/AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`le_constantBound`](../../../../New/Reduction/Data/Magnitudes.lean/03-le_constantBound.md#frag-7cbacf74) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`re_logDerivMean_one`](../../../../New/Reduction/Zeros/PrimeError.lean/10-re_logDerivMean_one-and-1-more.md#frag-04e0eb39) · `src/New/Reduction/Zeros/PrimeError.lean`
 <!-- /frag:links -->
 
 <a id="frag-e92afe68"></a>

@@ -57,8 +57,8 @@ content_hash: 2dc30d016813
 - [`floorGroup_anti`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-de3f7a22) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`floorForm_top_eq_integral`](31-floorForm_top_eq_integral.md#frag-692d9b1b)
 - [`integrable_inner_scaledOrbitalIntegral`](27-integrable_inner_scaledOrbitalIntegral.md#frag-ff743a88)
+- [`floorForm_top_eq_integral`](31-floorForm_top_eq_integral.md#frag-692d9b1b)
 <!-- /frag:links -->
 
 <a id="frag-ea86f7ba"></a>

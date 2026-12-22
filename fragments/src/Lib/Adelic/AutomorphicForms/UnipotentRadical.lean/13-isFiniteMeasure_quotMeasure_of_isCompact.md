@@ -51,7 +51,7 @@ content_hash: d2a10f33a8c8
 ## 1 · `isFiniteMeasure_quotMeasure_of_isCompact` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=964b4120d6d4 noted=964b4120d6d4 -->

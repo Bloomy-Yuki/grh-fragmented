@@ -29,7 +29,7 @@
 | 17 | [`β_ne_top`](17-_ne_top.md) | lemma | 302–310 | — | — | ⬜ | *not described yet* |
 | 18 | [`groupRingEval_element_union`](18-groupRingEval_element_union.md) | lemma | 313–352 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [AttachedRepresentations.lean](../../../../Lib/GaloisRep/Main/AttachedRepresentations.lean/README.md) · [GaussValuation.lean](../../../../Lib/General/NumberTheory/GaussValuation.lean/README.md) · [AuxiliaryPrimes.lean](../AuxiliaryPrimes.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/Main/AttachedRepresentations.lean`](../../../../Lib/GaloisRep/Main/AttachedRepresentations.lean/README.md) · [`src/Lib/General/NumberTheory/GaussValuation.lean`](../../../../Lib/General/NumberTheory/GaussValuation.lean/README.md) · [`src/New/Congruences/Selmer/AuxiliaryPrimes.lean`](../AuxiliaryPrimes.lean/README.md)
 
-**Used by files:** [LValueSystems.lean](../LValueSystems.lean/README.md) · [StickelbergerLine.lean](../StickelbergerLine.lean/README.md)
+**Used by files:** [`src/New/Congruences/Selmer/LValueSystems.lean`](../LValueSystems.lean/README.md) · [`src/New/Congruences/Selmer/StickelbergerLine.lean`](../StickelbergerLine.lean/README.md)
 <!-- /frag:index -->

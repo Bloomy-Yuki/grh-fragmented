@@ -66,8 +66,8 @@ content_hash: b7b0071177f5
 - [`TotalH.comp_of`](../CupProduct.lean/12-TotalH.comp_of.md#frag-3a0fa2cc) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
-- [`New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero`](../../WoodsHole.lean/04-New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero.md#frag-2e40cb1c) · `src/Lib/Cohomology/WoodsHole.lean`
 - [`pointClass_eq_of_functions_eq`](../FixedPointFormula.lean/24-pointClass_eq_of_functions_eq.md#frag-ebe260ae) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero`](../../WoodsHole.lean/04-New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero.md#frag-2e40cb1c) · `src/Lib/Cohomology/WoodsHole.lean`
 <!-- /frag:links -->
 
 <a id="frag-d65806ed"></a>

@@ -46,18 +46,18 @@ content_hash: 773bac9f86e6
 - [`chainChar`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-0ce4a4e6) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
-- [`liftInPairs_gluedDoubleLiftDatum`](14-liftInPairs_gluedDoubleLiftDatum.md#frag-550698a3)
 - [`lift_schrodingerOpAt_comp`](07-lift_schrodingerOpAt_comp.md#frag-5f527e35)
-- [`liftLaw_liftAtN`](11-liftLaw_liftAtN.md#frag-9cc686a5)
 - [`upCommutationFactor`](10-upCommutationFactor.md#frag-aa322dcd)
+- [`liftLaw_liftAtN`](11-liftLaw_liftAtN.md#frag-9cc686a5)
 - [`gluedFactor`](12-gluedFactor.md#frag-bdb672f8)
+- [`liftInPairs_gluedDoubleLiftDatum`](14-liftInPairs_gluedDoubleLiftDatum.md#frag-550698a3)
 <!-- /frag:links -->
 
 <a id="frag-66b1feb8"></a>
 ## 1 · `liftCharAtN` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=209a138a01eb noted=209a138a01eb -->

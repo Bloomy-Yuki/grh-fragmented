@@ -48,7 +48,7 @@ content_hash: cc067d9aa595
 ## 1 · `tieRelations_union` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0e6e4038e1a6 noted=0e6e4038e1a6 -->

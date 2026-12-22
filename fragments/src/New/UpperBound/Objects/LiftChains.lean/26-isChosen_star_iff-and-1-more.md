@@ -51,15 +51,15 @@ content_hash: 3d904b81fced
 - [`extendGL_injective`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/07-extendGL_mul_inclMatrix-and-5-more.md#frag-e174b224) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
 
 **Used by:**
-- [`isConjApart_chosenPlace`](27-isConjApart_chosenPlace.md#frag-1e00254d)
-- [`natCast_levelPrime_dvd_iff`](../../../Spanning/Bessel/FillingData.lean/15-natCast_levelPrime_dvd_iff.md#frag-31c9fb66) · `src/New/Spanning/Bessel/FillingData.lean`
-- [`IsChosen.not_star`](32-IsChosen.not_star.md#frag-3c5dedd8)
-- [`exists_inertiaGroup_isInertiaSpectrum`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/08-exists_inertiaGroup_isInertiaSpectrum.md#frag-aad84368) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`card_le_of_subset_placesAboveM`](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/08-card_le_of_subset_placesAboveM.md#frag-c6e8e944) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`normSqAt_goodProjTranslate_le`](../../Size/ArchimedeanSize.lean/19-normSqAt_goodProjTranslate_le.md#frag-2e1a30c1) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`exists_inertiaGroup_isInertiaSpectrum`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/08-exists_inertiaGroup_isInertiaSpectrum.md#frag-aad84368) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`natCast_levelPrime_dvd_iff`](../../../Spanning/Bessel/FillingData.lean/15-natCast_levelPrime_dvd_iff.md#frag-31c9fb66) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`isConjApart_chosenPlace`](27-isConjApart_chosenPlace.md#frag-1e00254d)
+- [`IsChosen.not_star`](32-IsChosen.not_star.md#frag-3c5dedd8)
 - [`levelPrime_pow_sub_one_dvd_chosenGroupOrder`](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/06-levelPrime_pow_sub_one_dvd_chosenGroupOrder.md#frag-4ec0231e) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`card_classAut_dvd_chosenGroupOrder`](31-card_classAut_dvd_chosenGroupOrder.md#frag-824fafc0)
 - [`chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/07-chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms.md#frag-ed98481f) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`card_classAut_dvd_chosenGroupOrder`](31-card_classAut_dvd_chosenGroupOrder.md#frag-824fafc0)
+- [`normSqAt_goodProjTranslate_le`](../../Size/ArchimedeanSize.lean/19-normSqAt_goodProjTranslate_le.md#frag-2e1a30c1) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-0d8924e0"></a>

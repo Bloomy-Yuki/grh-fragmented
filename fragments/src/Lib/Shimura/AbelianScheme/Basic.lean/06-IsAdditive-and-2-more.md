@@ -38,43 +38,43 @@ content_hash: dc30089fea01
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`drinfeld_lift`](../../Deformation/TangentBound.lean/06-drinfeld_lift.md#frag-053c2ee8) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`isIsogeny_of_locallyQuasiFinite`](../IsogenyFlatness.lean/10-isIsogeny_of_locallyQuasiFinite.md#frag-09cc8e9d) · `src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean`
-- [`New.Variety.pairing_eq_of_fpqc_cover`](../Pairings.lean/16-New.Variety.pairing_eq_of_fpqc_cover.md#frag-19854194) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
-- [`exists_isAdditive_schemeMap_comp_eq_smul`](../../Deformation/TangentBound.lean/09-exists_isAdditive_schemeMap_comp_eq_smul.md#frag-25c1fee2) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`pairing_comp`](../Pairings.lean/07-pairing_comm-and-1-more.md#frag-3afa07bd) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
-- [`isAdditive_of_universal`](08-isAdditive_of_universal.md#frag-40807f7f)
-- [`ker_factors_of_points`](../../CongruenceRelation/KernelReduction.lean/04-ker_factors_of_points.md#frag-458d9968) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`exists_section_of_hasThetaCoords`](../../ArcExtension.lean/20-exists_section_of_hasThetaCoords.md#frag-4b14d252) · `src/Lib/Shimura/ArcExtension.lean`
-- [`IsThetaStructure.pull_eq_of_picClass_eq`](../../ThetaGroup.lean/22-IsThetaStructure.pull_eq_of_picClass_eq.md#frag-52ce546d) · `src/Lib/Shimura/ThetaGroup.lean`
-- [`eq_of_lift_star_sub`](../../Deformation/TangentBound.lean/17-eq_of_lift_star_sub.md#frag-6370dcd3) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`eq_of_comp_eq_of_pull_picClass_eq`](../../CongruenceRelation/HeckeNeighbours.lean/21-eq_of_comp_eq_of_pull_picClass_eq.md#frag-7528cf0b) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`flat_left_of_isPullback_flat`](../IsogenyFlatness.lean/08-flat_left_of_isPullback_flat.md#frag-75736a6c) · `src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean`
-- [`exists_isAbelianScheme`](../../ThetaModuli/FamilyFromPoints.lean/06-exists_isAbelianScheme.md#frag-7b59fd15) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`exists_factor_of_conj_pow_smul_factors`](../../CongruenceRelation/HeckeNeighbours.lean/20-exists_factor_of_conj_pow_smul_factors.md#frag-8b7d52f4) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`New.Variety.exists_hom_of_rel`](../../../General/Geometry/PointsOfProperSchemes.lean/17-New.Variety.exists_hom_of_rel.md#frag-90a2f258) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
-- [`IsTwistedReduction.exists_comp_eq_smul`](../../CongruenceRelation/HeckeNeighbours.lean/29-IsTwistedReduction.exists_comp_eq_smul.md#frag-a49f5a9f) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`code`](../../Deformation/TangentBound.lean/07-instance-Module.Finite-k-k.md#frag-a671ebf4) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`exists_isIsogenyOfMatrix`](../../Uniformisation/TorusModel.lean/18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`exists_comp_eq_and_eq_of_sectionCount_eq`](../../CongruenceRelation/HeckeNeighbours.lean/34-exists_comp_eq_and_eq_of_sectionCount_eq.md#frag-ad9a8de3) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`exists_isAdditive_comp_eq_of_isIsogeny`](../IsogenyFlatness.lean/04-exists_isAdditive_comp_eq_of_isIsogeny.md#frag-ba9f42bf) · `src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean`
+- [`isAdditive_of_universal`](08-isAdditive_of_universal.md#frag-40807f7f)
 - [`instance [IsAdditive f] : IsAdditive (c • f)`](09-instance-priority-and-2-more.md#frag-c8a6fc97)
-- [`IsTwistedReduction.eq_of_conj_pow_smul_factors`](../../CongruenceRelation/HeckeNeighbours.lean/30-IsTwistedReduction.eq_of_conj_pow_smul_factors.md#frag-ca8185b0) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`exists_hom_of_hasThetaCoords`](../../ArcExtension.lean/21-exists_hom_of_hasThetaCoords.md#frag-cdbee483) · `src/Lib/Shimura/ArcExtension.lean`
 - [`exists_hom_baseChange`](18-exists_hom_baseChange.md#frag-d5bf32ef)
+- [`exists_isAdditive_comp_eq_of_isIsogeny`](../IsogenyFlatness.lean/04-exists_isAdditive_comp_eq_of_isIsogeny.md#frag-ba9f42bf) · `src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean`
 - [`isPullback_fst_comp_add`](../IsogenyFlatness.lean/06-isPullback_fst_comp_add.md#frag-dcfaa7d4) · `src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean`
+- [`flat_left_of_isPullback_flat`](../IsogenyFlatness.lean/08-flat_left_of_isPullback_flat.md#frag-75736a6c) · `src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean`
+- [`isIsogeny_of_locallyQuasiFinite`](../IsogenyFlatness.lean/10-isIsogeny_of_locallyQuasiFinite.md#frag-09cc8e9d) · `src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean`
+- [`pairing_comp`](../Pairings.lean/07-pairing_comm-and-1-more.md#frag-3afa07bd) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`New.Variety.pairing_eq_of_fpqc_cover`](../Pairings.lean/16-New.Variety.pairing_eq_of_fpqc_cover.md#frag-19854194) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 - [`comp_translation_eq_translation_comp`](../../ArcExtension.lean/19-comp_translation_eq_translation_comp.md#frag-f41a9cfb) · `src/Lib/Shimura/ArcExtension.lean`
-- [`exists_matrix_of_hom`](../../Uniformisation/TorusModel.lean/15-exists_matrix_of_hom.md#frag-07c59310) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`pairing_smul_eq_of_comp_eq_smul`](../../CongruenceRelation/HeckeNeighbours.lean/19-pairing_smul_eq_of_comp_eq_smul.md#frag-15ae65f8) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`exists_section_of_hasThetaCoords`](../../ArcExtension.lean/20-exists_section_of_hasThetaCoords.md#frag-4b14d252) · `src/Lib/Shimura/ArcExtension.lean`
+- [`exists_hom_of_hasThetaCoords`](../../ArcExtension.lean/21-exists_hom_of_hasThetaCoords.md#frag-cdbee483) · `src/Lib/Shimura/ArcExtension.lean`
+- [`exists_factor_of_conj_pow_smul_factors`](../../CongruenceRelation/HeckeNeighbours.lean/20-exists_factor_of_conj_pow_smul_factors.md#frag-8b7d52f4) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`eq_of_comp_eq_of_pull_picClass_eq`](../../CongruenceRelation/HeckeNeighbours.lean/21-eq_of_comp_eq_of_pull_picClass_eq.md#frag-7528cf0b) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`IsTwistedReduction.exists_comp_eq_smul`](../../CongruenceRelation/HeckeNeighbours.lean/29-IsTwistedReduction.exists_comp_eq_smul.md#frag-a49f5a9f) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`IsTwistedReduction.eq_of_conj_pow_smul_factors`](../../CongruenceRelation/HeckeNeighbours.lean/30-IsTwistedReduction.eq_of_conj_pow_smul_factors.md#frag-ca8185b0) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`exists_comp_eq_and_eq_of_sectionCount_eq`](../../CongruenceRelation/HeckeNeighbours.lean/34-exists_comp_eq_and_eq_of_sectionCount_eq.md#frag-ad9a8de3) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`ker_factors_of_points`](../../CongruenceRelation/KernelReduction.lean/04-ker_factors_of_points.md#frag-458d9968) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`drinfeld_lift`](../../Deformation/TangentBound.lean/06-drinfeld_lift.md#frag-053c2ee8) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [commands](../../Deformation/TangentBound.lean/07-instance-Module.Finite-k-k.md#frag-a671ebf4) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`exists_isAdditive_schemeMap_comp_eq_smul`](../../Deformation/TangentBound.lean/09-exists_isAdditive_schemeMap_comp_eq_smul.md#frag-25c1fee2) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`eq_of_lift_star_sub`](../../Deformation/TangentBound.lean/17-eq_of_lift_star_sub.md#frag-6370dcd3) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`IsThetaStructure.pull_eq_of_picClass_eq`](../../ThetaGroup.lean/22-IsThetaStructure.pull_eq_of_picClass_eq.md#frag-52ce546d) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`exists_isAbelianScheme`](../../ThetaModuli/FamilyFromPoints.lean/06-exists_isAbelianScheme.md#frag-7b59fd15) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`exists_isIsogenyOfMatrix`](../../Uniformisation/TorusModel.lean/18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`IsLinear.smul_comp`](07-IsLinear.smul_comp.md#frag-56204551)
-- [`IsTwistedReduction.comp_nsmul_id_eq_zero`](../../CongruenceRelation/HeckeNeighbours.lean/27-IsTwistedReduction.comp_nsmul_id_eq_zero.md#frag-5f65a7fd) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup`](../../CongruenceRelation/HeckeNeighbours.lean/35-New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup.md#frag-671612ba) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`exists_isTwistedReduction_isIsogeny`](../../CongruenceRelation/HeckeNeighbours.lean/28-exists_isTwistedReduction_isIsogeny.md#frag-7f307cf9) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`eq_and_comp_toFamily_eq_of_hom`](../../ThetaModuli/ThetaFamilyRigidity.lean/30-eq_and_comp_toFamily_eq_of_hom.md#frag-a08a199c) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`pairing_smul_eq_of_comp_eq_smul`](../../CongruenceRelation/HeckeNeighbours.lean/19-pairing_smul_eq_of_comp_eq_smul.md#frag-15ae65f8) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`IsTwistedReduction`](../../CongruenceRelation/HeckeNeighbours.lean/23-IsTwistedReduction.md#frag-c06fcb71) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`exists_apply_eq_conj_pow_smul_of_comp_eq_zero`](../../CongruenceRelation/HeckeNeighbours.lean/31-exists_apply_eq_conj_pow_smul_of_comp_eq_zero.md#frag-c6d90852) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`exists_isTwistedReduction`](../../CongruenceRelation/HeckeNeighbours.lean/24-exists_isTwistedReduction.md#frag-d2ae276c) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`IsTwistedReduction.comp_nsmul_id_eq_zero`](../../CongruenceRelation/HeckeNeighbours.lean/27-IsTwistedReduction.comp_nsmul_id_eq_zero.md#frag-5f65a7fd) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`exists_isTwistedReduction_isIsogeny`](../../CongruenceRelation/HeckeNeighbours.lean/28-exists_isTwistedReduction_isIsogeny.md#frag-7f307cf9) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`exists_apply_eq_conj_pow_smul_of_comp_eq_zero`](../../CongruenceRelation/HeckeNeighbours.lean/31-exists_apply_eq_conj_pow_smul_of_comp_eq_zero.md#frag-c6d90852) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup`](../../CongruenceRelation/HeckeNeighbours.lean/35-New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup.md#frag-671612ba) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`isLinear_and_pairing_eq_of_reduction`](../../Deformation/TangentBound.lean/08-isLinear_and_pairing_eq_of_reduction.md#frag-d44363c6) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`eq_and_comp_toFamily_eq_of_hom`](../../ThetaModuli/ThetaFamilyRigidity.lean/30-eq_and_comp_toFamily_eq_of_hom.md#frag-a08a199c) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`exists_matrix_of_hom`](../../Uniformisation/TorusModel.lean/15-exists_matrix_of_hom.md#frag-07c59310) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`IsIsogenyOfMatrix`](../../Uniformisation/TorusModel.lean/17-IsIsogenyOfMatrix.md#frag-e9fa1e39) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`exists_isogeny`](../../Uniformisation/TorusModel.lean/19-exists_isogeny.md#frag-f91a2665) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->

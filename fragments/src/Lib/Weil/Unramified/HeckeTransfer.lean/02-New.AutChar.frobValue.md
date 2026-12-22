@@ -43,42 +43,42 @@ content_hash: 0a5e5c9dabfa
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`hecke_transfer_of_equivariant`](21-hecke_transfer_of_equivariant.md#frag-027e0420)
-- [`sum_heckePolyCoeff_smul_modDatum_eq_modDatum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/09-sum_heckePolyCoeff_smul_modDatum_eq_modDatum.md#frag-0a0bed2c) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
-- [`norm_frobValue`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/12-norm_frobValue.md#frag-118c4dd2) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
-- [`pairWeil_basicCosetRep_inv`](14-pairWeil_basicCosetRep_inv.md#frag-138521cc)
-- [`spaceChar_div_sqrt_ideleAbs_pow`](12-spaceChar_div_sqrt_ideleAbs_pow.md#frag-1af374aa)
 - [`frobValue_div_mul_heckeCoeff_eq_one`](../../../GaloisRep/Main/ThetaLift.lean/09-frobValue_div_mul_heckeCoeff_eq_one.md#frag-1bfe0c84) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`sum_heckePolyCoeff_smul_pairWeil_transposeGL`](16-sum_heckePolyCoeff_smul_pairWeil_transposeGL.md#frag-27baca44)
-- [`heckePolyOp_pairWeilTarget`](20-heckePolyOp_pairWeilTarget.md#frag-35c34830)
-- [`detPeriod_insert`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/10-detPeriod_insert.md#frag-35fdc629) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
-- [`normalizingAvatar_eq_of_isFrob_inv`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/31-normalizingAvatar_eq_of_isFrob_inv.md#frag-37817735) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`lift_eq_zero_of_heckePolyOp_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/14-lift_eq_zero_of_heckePolyOp_eq_zero.md#frag-378a945c) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
-- [`DescentPair.heckePolyOnForms_liftHeckeRoot_eq_zero`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/27-DescentPair.heckePolyOnForms_liftHeckeRoot_eq_zero.md#frag-3c47dba8) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`exists_heckePolyOnForms_eq_zero`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/18-exists_heckePolyOnForms_eq_zero.md#frag-47aca46e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`pairWeil_transposeGL_basicCosetRep`](13-pairWeil_transposeGL_basicCosetRep.md#frag-4d0fc382)
-- [`hecke_transfer_of_pairing`](22-hecke_transfer_of_pairing.md#frag-5f0c4f68)
-- [`sum_heckePolyCoeff_smul_pairWeil`](15-sum_heckePolyCoeff_smul_pairWeil.md#frag-6baccdca)
-- [`isRoot_hecke_chain`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/12-isRoot_hecke_chain.md#frag-6cd131bf) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
-- [`hasHeckePolynomial_of_pairing`](24-hasHeckePolynomial_of_pairing.md#frag-87e2cc50)
-- [`eventually_trace_frob_eq_of_hasLiftHeckePolynomial`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/12-eventually_trace_frob_eq_of_hasLiftHeckePolynomial.md#frag-89f184a7) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`IsWeakChainDatum.exists_heckePolyOp_lift`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/20-IsWeakChainDatum.exists_heckePolyOp_lift.md#frag-95826191) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`heckeCoeff_toAlgebraic_eq`](../../../GaloisRep/Main/ThetaLift.lean/10-heckeCoeff_toAlgebraic_eq.md#frag-ac974507) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
+- [`exists_hasHeckePolyAt_scaleRoots_eq`](../../../GaloisRep/Main/ThetaLift.lean/12-exists_hasHeckePolyAt_scaleRoots_eq.md#frag-c8ebc24a) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
 - [`exists_theta_lift_heckePoly`](../../../GaloisRep/Main/ThetaLift.lean/13-exists_theta_lift_heckePoly.md#frag-a1da43b4) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
 - [`New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/31-New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum.md#frag-a7efe6e1) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`heckeCoeff_toAlgebraic_eq`](../../../GaloisRep/Main/ThetaLift.lean/10-heckeCoeff_toAlgebraic_eq.md#frag-ac974507) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`exists_isTwistMeasure_of_z_eq_one`](../../../../New/Congruences/Selmer/ClassSums.lean/10-exists_isTwistMeasure_of_z_eq_one.md#frag-c77f17dc) · `src/New/Congruences/Selmer/ClassSums.lean`
-- [`exists_hasHeckePolyAt_scaleRoots_eq`](../../../GaloisRep/Main/ThetaLift.lean/12-exists_hasHeckePolyAt_scaleRoots_eq.md#frag-c8ebc24a) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
+- [`spaceChar_div_sqrt_ideleAbs_pow`](12-spaceChar_div_sqrt_ideleAbs_pow.md#frag-1af374aa)
+- [`pairWeil_transposeGL_basicCosetRep`](13-pairWeil_transposeGL_basicCosetRep.md#frag-4d0fc382)
+- [`pairWeil_basicCosetRep_inv`](14-pairWeil_basicCosetRep_inv.md#frag-138521cc)
+- [`sum_heckePolyCoeff_smul_pairWeil`](15-sum_heckePolyCoeff_smul_pairWeil.md#frag-ee88145f)
+- [`sum_heckePolyCoeff_smul_pairWeil_transposeGL`](16-sum_heckePolyCoeff_smul_pairWeil_transposeGL.md#frag-27baca44)
 - [`sum_heckePolyCoeff_smul_pairWeil_inv`](17-sum_heckePolyCoeff_smul_pairWeil_inv.md#frag-cc83fba5)
+- [`heckePolyOp_pairWeilTarget`](20-heckePolyOp_pairWeilTarget.md#frag-dee2eca7)
+- [`hecke_transfer_of_equivariant`](21-hecke_transfer_of_equivariant.md#frag-c34affc7)
+- [`hecke_transfer_of_pairing`](22-hecke_transfer_of_pairing.md#frag-7b22a2c6)
+- [`lift_swap_heckePolyOp`](23-lift_swap_heckePolyOp.md#frag-ff01d851)
+- [`hasHeckePolynomial_of_pairing`](24-hasHeckePolynomial_of_pairing.md#frag-87e2cc50)
 - [`hasHeckePolynomial_formLift`](25-hasHeckePolynomial_formLift.md#frag-dca9387b)
+- [`exists_heckePolyOnForms_eq_zero`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/18-exists_heckePolyOnForms_eq_zero.md#frag-47aca46e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`isRoot_hecke_chain`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/12-isRoot_hecke_chain.md#frag-6cd131bf) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
+- [`eventually_trace_frob_eq_of_hasLiftHeckePolynomial`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/12-eventually_trace_frob_eq_of_hasLiftHeckePolynomial.md#frag-89f184a7) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`normalizingAvatar_eq_of_isFrob_inv`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/31-normalizingAvatar_eq_of_isFrob_inv.md#frag-37817735) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`exists_isTwistMeasure_of_z_eq_one`](../../../../New/Congruences/Selmer/ClassSums.lean/10-exists_isTwistMeasure_of_z_eq_one.md#frag-c77f17dc) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`norm_frobValue`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/12-norm_frobValue.md#frag-118c4dd2) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`lift_eq_zero_of_heckePolyOp_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/14-lift_eq_zero_of_heckePolyOp_eq_zero.md#frag-378a945c) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`descentsVanish_hyperbolicSum`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/03-descentsVanish_hyperbolicSum.md#frag-dd7500fb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`lift_swap_heckePolyOp`](23-lift_swap_heckePolyOp.md#frag-e3d2c6dc)
+- [`DescentPair.heckePolyOnForms_liftHeckeRoot_eq_zero`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/27-DescentPair.heckePolyOnForms_liftHeckeRoot_eq_zero.md#frag-3c47dba8) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`sum_heckePolyCoeff_smul_modDatum_eq_modDatum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/09-sum_heckePolyCoeff_smul_modDatum_eq_modDatum.md#frag-0a0bed2c) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
+- [`detPeriod_insert`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/10-detPeriod_insert.md#frag-5c70b0be) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
+- [`IsWeakChainDatum.exists_heckePolyOp_lift`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/20-IsWeakChainDatum.exists_heckePolyOp_lift.md#frag-95826191) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-a50bdd67"></a>
 ## 1 · `New.AutChar.frobValue` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e2f0f34b1339 noted=e2f0f34b1339 -->

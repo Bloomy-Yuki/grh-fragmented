@@ -38,21 +38,21 @@ content_hash: a61bcb063875
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`exists_scaled_formalParam`](../../../CM/FormalGroup/FormalParameter.lean/09-exists_scaled_formalParam.md#frag-50111827) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`congruencePart_subst`](../../../CM/FormalGroup/IntegralParameter.lean/24-congruencePart_subst.md#frag-2f46f428) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`continuous_expSubst_smul`](../../../CM/Integrality/LogTheta.lean/02-continuous_rescale-and-1-more.md#frag-302e7e3e) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`expSubst_natCast_smul_eq_pow`](../../../CM/Integrality/LogTheta.lean/06-expSubst_mul_expSubst_neg_eq_one-and-2-more.md#frag-fdb17802) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`mem_of_expSubst_smul_eq`](../SeriesBounds.lean/19-mem_of_expSubst_smul_eq.md#frag-322713f4) · `src/Lib/General/Algebra/SeriesBounds.lean`
 - [`rescale_subst_linearSeries`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/03-rescale_subst_linearSeries.md#frag-35d4cbfb) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`exists_scaled_formalParam`](../../../CM/FormalGroup/FormalParameter.lean/09-exists_scaled_formalParam.md#frag-50111827) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`CMLattice.thetaProd_smul`](../../../../New/Derivatives/Sharpness/Cases.lean/03-CMLattice.thetaProd_smul.md#frag-7c181e13) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`CMLattice.exists_prod_twistedTranslate_eq_thetaProd_mul`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/06-CMLattice.exists_prod_twistedTranslate_eq_thetaProd_mul.md#frag-aac84a88) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`expSubst_natCast_smul_eq_pow`](../../../CM/Integrality/LogTheta.lean/06-expSubst_mul_expSubst_neg_eq_one-and-2-more.md#frag-fdb17802) · `src/Lib/CM/Integrality/LogTheta.lean`
 <!-- /frag:links -->
 
 <a id="frag-7a9b2a84"></a>
 ## 1 · `subst_rescale_eq_subst_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=20b25ec7ae81 noted=20b25ec7ae81 -->

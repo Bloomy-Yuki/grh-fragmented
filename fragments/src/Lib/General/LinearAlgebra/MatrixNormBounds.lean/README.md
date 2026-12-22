@@ -17,7 +17,7 @@
 | 5 | [`sqrt_weylNormSq_le_of_dual`](05-sqrt_weylNormSq_le_of_dual.md) | lemma | 111–156 | — | — | ⬜ | *not described yet* |
 | 6 | [`sqrt_weylNormSq_sum_le`](06-sqrt_weylNormSq_sum_le.md) | lemma | 159–171 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [GramMatrix.lean](../../../GLn/SchurModule/GramMatrix.lean/README.md)
+**Uses files:** [`src/Lib/GLn/SchurModule/GramMatrix.lean`](../../../GLn/SchurModule/GramMatrix.lean/README.md)
 
-**Used by files:** [PAdicGauge.lean](../../../Adelic/AutomorphicForms/PAdicGauge.lean/README.md) · [Dual.lean](../../../GLn/Dual.lean/README.md) · [SemisimpleRepresentations.lean](../../../GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/README.md) · [HodgeExpansion.lean](../../../../New/Congruences/Lifting/HodgeExpansion.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/README.md) · [`src/Lib/GLn/Dual.lean`](../../../GLn/Dual.lean/README.md) · [`src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`](../../../GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/README.md) · [`src/New/Congruences/Lifting/HodgeExpansion.lean`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/README.md)
 <!-- /frag:index -->

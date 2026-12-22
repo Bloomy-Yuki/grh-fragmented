@@ -59,8 +59,8 @@ content_hash: 868401f46b70
 - [`CMLattice.thetaProd_smul`](03-CMLattice.thetaProd_smul.md#frag-7c181e13)
 
 **Used by:**
-- [`leastValLE_six_of_isNearPair`](29-leastValLE_six_of_isNearPair.md#frag-8abd0ad4)
 - [`leastValLE_twelve_of_lt`](27-leastValLE_twelve_of_lt.md#frag-ff16919c)
+- [`leastValLE_six_of_isNearPair`](29-leastValLE_six_of_isNearPair.md#frag-8abd0ad4)
 <!-- /frag:links -->
 
 <a id="frag-56d44a89"></a>

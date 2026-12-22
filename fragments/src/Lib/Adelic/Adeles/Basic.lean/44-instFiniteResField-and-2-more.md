@@ -40,8 +40,8 @@ content_hash: 9d7886a63831
 - [`card_ResField`](43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793)
 
 **Used by:**
-- [`instance : CompactSpace 𝒪[LocField w]`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-0146e08f) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`isCompact_LocInt`](45-isCompact_LocInt.md#frag-125dd5af)
+- [`instance : CompactSpace 𝒪[LocField w]`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-0146e08f) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 <!-- /frag:links -->
 
 <a id="frag-66cb82e8"></a>

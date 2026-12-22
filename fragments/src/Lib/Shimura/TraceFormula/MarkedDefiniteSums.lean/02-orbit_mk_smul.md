@@ -45,7 +45,7 @@ content_hash: e339d109edf2
 ## 1 · `orbit_mk_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=72c9155e5e63 noted=72c9155e5e63 -->

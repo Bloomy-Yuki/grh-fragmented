@@ -46,7 +46,7 @@ content_hash: b323e23db1fb
 ## 1 · `blockInlGL_sumEmpty` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=682c8f7101af noted=682c8f7101af -->

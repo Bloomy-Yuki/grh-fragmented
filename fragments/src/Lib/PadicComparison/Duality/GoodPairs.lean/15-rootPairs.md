@@ -40,8 +40,8 @@ content_hash: 0e623e19da81
 - [`map`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
-- [`rootPairsToProdLine`](18-rootPairsToProdLine.md#frag-28bcd6b2)
 - [`exists_notMem_of_rootPairs`](17-exists_notMem_of_rootPairs.md#frag-af3a1de0)
+- [`rootPairsToProdLine`](18-rootPairsToProdLine.md#frag-28bcd6b2)
 - [`isFiniteLerayHirsch_standard_etale`](23-isFiniteLerayHirsch_standard_etale.md#frag-e61d713a)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 0e623e19da81
 ## 1 · `rootPairs` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9fad147d85b1 noted=9fad147d85b1 -->

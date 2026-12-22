@@ -46,7 +46,7 @@ content_hash: b3b4764ad7a4
 ## 1 · `mul_eq_of_columnSpace_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a09ed3158d72 noted=a09ed3158d72 -->

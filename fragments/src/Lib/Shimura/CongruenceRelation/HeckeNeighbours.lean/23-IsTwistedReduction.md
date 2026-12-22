@@ -45,13 +45,13 @@ content_hash: a6c58c7e7a14
 - [`pullSection_comp`](../../AbelianScheme/Basic.lean/16-pullSection_comp-and-3-more.md#frag-40a25cb5) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 
 **Used by:**
+- [`exists_isTwistedReduction`](24-exists_isTwistedReduction.md#frag-d2ae276c)
 - [`IsTwistedReduction.pull_picClass_eq_nsmul`](25-IsTwistedReduction.pull_picClass_eq_nsmul.md#frag-21dfb5fd)
+- [`IsTwistedReduction.surjective`](26-IsTwistedReduction.surjective.md#frag-dd79cbd8)
+- [`IsTwistedReduction.comp_nsmul_id_eq_zero`](27-IsTwistedReduction.comp_nsmul_id_eq_zero.md#frag-c2fc4e42)
 - [`exists_isTwistedReduction_isIsogeny`](28-exists_isTwistedReduction_isIsogeny.md#frag-7f307cf9)
 - [`IsTwistedReduction.exists_comp_eq_smul`](29-IsTwistedReduction.exists_comp_eq_smul.md#frag-a49f5a9f)
-- [`IsTwistedReduction.comp_nsmul_id_eq_zero`](27-IsTwistedReduction.comp_nsmul_id_eq_zero.md#frag-c2fc4e42)
 - [`IsTwistedReduction.eq_of_conj_pow_smul_factors`](30-IsTwistedReduction.eq_of_conj_pow_smul_factors.md#frag-ca8185b0)
-- [`exists_isTwistedReduction`](24-exists_isTwistedReduction.md#frag-d2ae276c)
-- [`IsTwistedReduction.surjective`](26-IsTwistedReduction.surjective.md#frag-dd79cbd8)
 - [`exists_comp_eq_and_eq_of_sectionCount_eq`](34-exists_comp_eq_and_eq_of_sectionCount_eq.md#frag-e77fe6e7)
 <!-- /frag:links -->
 
@@ -59,7 +59,7 @@ content_hash: a6c58c7e7a14
 ## 1 · `IsTwistedReduction` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cf278d6fff77 noted=cf278d6fff77 -->

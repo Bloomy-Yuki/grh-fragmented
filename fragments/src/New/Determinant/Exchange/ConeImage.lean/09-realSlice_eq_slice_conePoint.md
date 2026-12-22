@@ -58,7 +58,7 @@ content_hash: d31a7311c7f3
 ## 1 · `realSlice_eq_slice_conePoint` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=056266324ff8 noted=056266324ff8 -->

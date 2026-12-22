@@ -54,8 +54,8 @@ content_hash: 6b761f7f262f
 
 **Used by:**
 - [`exists_isFlatRestriction`](12-exists_isFlatRestriction.md#frag-3867b39c)
-- [`IsFlatRestriction.integral_lowerChainUpTo`](14-IsFlatRestriction.integral_lowerChainUpTo.md#frag-5ba8c848)
 - [`exists_isFlatRestriction_range_eq_top`](13-exists_isFlatRestriction_range_eq_top.md#frag-7d1a4561)
+- [`IsFlatRestriction.integral_lowerChainUpTo`](14-IsFlatRestriction.integral_lowerChainUpTo.md#frag-5ba8c848)
 - [`exists_isPathDatum_integral_eq`](15-exists_isPathDatum_integral_eq.md#frag-f058c4fa)
 <!-- /frag:links -->
 
@@ -63,7 +63,7 @@ content_hash: 6b761f7f262f
 ## 1 · `IsFlatRestriction` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9f6d1edf0dce noted=9f6d1edf0dce -->

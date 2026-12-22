@@ -325,8 +325,8 @@ lemma neg_coeff_eq_of_hasLiftHeckePolynomial [DecidableEq n] (r_pos : 0 < Fintyp
     -H.coeff (Fintype.card n - 1) =
       w.q ^ V.rankDiff * V.charW.frobValue r w / V.charV.frobValue n w * b w 1 +
         (∑ i ∈ Finset.range V.rankDiff, (w.q : ℂ) ^ i) * V.charW.frobValue r w := by
-  -- frag:72b647fe
 
+  -- frag:72b647fe
   have monic : H.IsMonicOfDegree (card n) := hH.isMonicOfDegree hy_ne
   -- `y` is spherical at `w` with Hecke eigenvalues `s j`
   obtain ⟨y_sph, s, rfl : H = heckePoly w.q (card n) s, y_hecke⟩ := hH

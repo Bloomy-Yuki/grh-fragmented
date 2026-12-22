@@ -54,7 +54,7 @@ content_hash: ac7a8ecf9fee
 ## 1 · `tateDualSide_jump_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0b17c1f22045 noted=0b17c1f22045 -->

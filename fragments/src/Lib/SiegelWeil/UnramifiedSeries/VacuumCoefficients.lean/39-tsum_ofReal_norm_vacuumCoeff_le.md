@@ -53,8 +53,8 @@ content_hash: e18f9f423d27
 - [`_root_.New.tsum_le_of_walk`](18-_root_.New.tsum_le_of_walk.md#frag-4b030299)
 
 **Used by:**
-- [`tsum_compl_one_norm_vacuumCoeff_le`](../RallisSeries.lean/16-tsum_compl_one_norm_vacuumCoeff_le.md#frag-5c0b3ef6) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
 - [`summable_norm_vacuumCoeff`](../RallisSeries.lean/03-summable_norm_vacuumCoeff.md#frag-6c1b103c) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`tsum_compl_one_norm_vacuumCoeff_le`](../RallisSeries.lean/16-tsum_compl_one_norm_vacuumCoeff_le.md#frag-5c0b3ef6) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
 <!-- /frag:links -->
 
 <a id="frag-01d5495b"></a>

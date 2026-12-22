@@ -49,7 +49,7 @@ content_hash: c8d9f850508b
 ## 1 · `isStable_compl_besselS` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=31709d77a3ae noted=31709d77a3ae -->

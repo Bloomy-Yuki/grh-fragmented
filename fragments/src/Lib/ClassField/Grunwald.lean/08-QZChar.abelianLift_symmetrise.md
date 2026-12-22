@@ -47,15 +47,15 @@ content_hash: cb36021fed00
 
 **Used by:**
 - [`isStep_stepField`](15-isStep_stepField.md#frag-42c9851a)
-- [`New.GaloisRep.exists_isStepOfLocalChar`](27-New.GaloisRep.exists_isStepOfLocalChar.md#frag-f19e2678)
 - [`New.GaloisRep.exists_isGrunwaldChar`](26-New.GaloisRep.exists_isGrunwaldChar.md#frag-f5de3bfc)
+- [`New.GaloisRep.exists_isStepOfLocalChar`](27-New.GaloisRep.exists_isStepOfLocalChar.md#frag-f19e2678)
 <!-- /frag:links -->
 
 <a id="frag-52338933"></a>
 ## 1 · `QZChar.abelianLift_symmetrise` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c0e8ac8cc9af noted=c0e8ac8cc9af -->

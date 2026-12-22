@@ -46,9 +46,9 @@ content_hash: 61aeb534d310
 - [`placeOfEmb`](24-placeOfEmb.md#frag-0567ebc1)
 
 **Used by:**
-- [`continuous_adeleExtension`, `adeleExtension_algebraMap`, `norm_adeleExtension_le_one`, `norm_adeleExtension_eq_iff`](33-adeleExtension_algebraMap-and-3-more.md#frag-5cec0587)
-- [`norm_adeleExtension_le_one_iff`](../../../../New/Derivatives/Vacuum/Scale.lean/04-norm_adeleExtension_le_one_iff.md#frag-63628d72) · `src/New/Derivatives/Vacuum/Scale.lean`
+- [`continuous_adeleExtension`, `adeleExtension_algebraMap`, `norm_adeleExtension_eq_iff`, `norm_adeleExtension_le_one`](33-adeleExtension_algebraMap-and-3-more.md#frag-5cec0587)
 - [`adeleExtension_mem_intGL`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/02-adeleExtension_mem_intGL.md#frag-a008c91b) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`norm_adeleExtension_le_one_iff`](../../../../New/Derivatives/Vacuum/Scale.lean/04-norm_adeleExtension_le_one_iff.md#frag-63628d72) · `src/New/Derivatives/Vacuum/Scale.lean`
 <!-- /frag:links -->
 
 <a id="frag-a04fc8aa"></a>

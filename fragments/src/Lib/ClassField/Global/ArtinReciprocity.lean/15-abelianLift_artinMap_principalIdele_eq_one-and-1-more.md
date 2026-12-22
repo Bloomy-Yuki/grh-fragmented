@@ -54,11 +54,11 @@ content_hash: 67a721b12ca5
 - [`abelianLift_artinMap_principalIdele_eq_one_iff`](16-abelianLift_artinMap_principalIdele_eq_one_iff.md#frag-12b0cb7c)
 - [`QZChar.sup_le_ker_abelianLift_artinMap`](../ExistenceTheorem.lean/08-QZChar.sup_le_ker_abelianLift_artinMap.md#frag-abae8db6) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`artin_reciprocity_of_mem_component`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/14-artin_reciprocity_of_mem_component.md#frag-f3329d24) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one`](../ExistenceTheorem.lean/32-QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one.md#frag-2bbedee1) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`New.chebotarev`](../Chebotarev.lean/02-New.chebotarev.md#frag-39929866) · `src/Lib/ClassField/Global/Chebotarev.lean`
-- [`isStep_stepField`](../../Grunwald.lean/15-isStep_stepField.md#frag-42c9851a) · `src/Lib/ClassField/Grunwald.lean`
-- [`abelianLift_artinMap_eq_one_iff`](../NormTheorems.lean/07-abelianLift_artinMap_eq_one_iff.md#frag-7eb57df9) · `src/Lib/ClassField/Global/NormTheorems.lean`
+- [`QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one`](../ExistenceTheorem.lean/32-QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one.md#frag-2bbedee1) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`isClosed_range_artinMap`](../NormTheorems.lean/02-isClosed_range_artinMap.md#frag-e2122281) · `src/Lib/ClassField/Global/NormTheorems.lean`
+- [`abelianLift_artinMap_eq_one_iff`](../NormTheorems.lean/07-abelianLift_artinMap_eq_one_iff.md#frag-7eb57df9) · `src/Lib/ClassField/Global/NormTheorems.lean`
+- [`isStep_stepField`](../../Grunwald.lean/15-isStep_stepField.md#frag-42c9851a) · `src/Lib/ClassField/Grunwald.lean`
 <!-- /frag:links -->
 
 <a id="frag-23e79bf8"></a>

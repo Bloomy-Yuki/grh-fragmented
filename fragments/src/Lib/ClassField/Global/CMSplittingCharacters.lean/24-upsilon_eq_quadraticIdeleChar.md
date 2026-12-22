@@ -44,8 +44,8 @@ content_hash: e364e7e960a5
 - [`isRealTimesNorm_of_upsilon_eq_one`](23-isRealTimesNorm_of_upsilon_eq_one.md#frag-8f1cd2d3)
 
 **Used by:**
-- [`υ_star_eq_inv_and_apply_eq`](27-_star_eq_inv_and_apply_eq.md#frag-268dbd04)
 - [`upsilon_locFullIdele_eq_neg_one_of_star_eq`](25-upsilon_locFullIdele_eq_neg_one_of_star_eq.md#frag-ad31e63b)
+- [`υ_star_eq_inv_and_apply_eq`](27-_star_eq_inv_and_apply_eq.md#frag-268dbd04)
 <!-- /frag:links -->
 
 <a id="frag-db6149d1"></a>

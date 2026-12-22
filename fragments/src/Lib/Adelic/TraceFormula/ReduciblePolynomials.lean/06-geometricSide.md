@@ -47,23 +47,23 @@ content_hash: 1feef7a09748
 - [`summable_polyTerm`](../Convergence.lean/17-summable_polyTerm.md#frag-0fec8cd7) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 
 **Used by:**
-- [`trace_comparison`](../TraceComparison.lean/21-trace_comparison.md#frag-32446259) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`hasSum_geometricSide`](09-hasSum_geometricSide.md#frag-3b15d3d1)
-- [`geometricSide_apply`](07-geometricSide_apply.md#frag-40454ac3)
-- [`exists_geometricSide_singleton_eq`](../TraceComparison.lean/20-exists_geometricSide_singleton_eq.md#frag-49b5034f) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`geometricSide_singleton_eq_zero`](12-geometricSide_singleton_eq_zero.md#frag-49c60cc4)
-- [`geometricSide_translate`](10-geometricSide_translate.md#frag-6f6e3ece)
-- [`geometricSide_coe_finset`](08-geometricSide_coe_finset.md#frag-af4d108c)
-- [`geometricSide_singleton_eq_zero_of_forall`](11-geometricSide_singleton_eq_zero_of_forall.md#frag-b1a583bc)
 - [`volume_mul_trace_eq`](../OrbitalUnfolding.lean/14-volume_mul_trace_eq.md#frag-f6e70eef) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`geometricSide_apply`](07-geometricSide_apply.md#frag-40454ac3)
+- [`geometricSide_coe_finset`](08-geometricSide_coe_finset.md#frag-af4d108c)
+- [`hasSum_geometricSide`](09-hasSum_geometricSide.md#frag-ffc50616)
+- [`geometricSide_translate`](10-geometricSide_translate.md#frag-6f6e3ece)
+- [`geometricSide_singleton_eq_zero_of_forall`](11-geometricSide_singleton_eq_zero_of_forall.md#frag-b1a583bc)
+- [`geometricSide_singleton_eq_zero`](12-geometricSide_singleton_eq_zero.md#frag-49c60cc4)
 - [`geometricSide_singleton_eq_zero_of_norm_ne_one`](../TraceComparison.lean/05-geometricSide_singleton_eq_zero_of_norm_ne_one.md#frag-f788978a) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`exists_geometricSide_singleton_eq`](../TraceComparison.lean/20-exists_geometricSide_singleton_eq.md#frag-59e1ecd3) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`trace_comparison`](../TraceComparison.lean/21-trace_comparison.md#frag-32446259) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 <!-- /frag:links -->
 
 <a id="frag-145e3151"></a>
 ## 1 · `geometricSide` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a842b379d56d noted=a842b379d56d -->

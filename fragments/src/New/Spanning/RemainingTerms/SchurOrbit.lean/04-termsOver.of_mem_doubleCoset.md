@@ -49,7 +49,7 @@ content_hash: 22036f00328f
 ## 1 · `termsOver.of_mem_doubleCoset` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0bfbcf25ad3d noted=0bfbcf25ad3d -->

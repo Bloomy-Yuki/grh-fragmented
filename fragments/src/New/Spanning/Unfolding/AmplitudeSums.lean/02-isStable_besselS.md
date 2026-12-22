@@ -41,16 +41,16 @@ content_hash: 47601dd93ade
 
 **Used by:**
 - [`amplitudeSum_besselS_one_eq_ite`](37-amplitudeSum_besselS_one_eq_ite.md#frag-3be3395c)
-- [`amplitudeSum_besselS_apply`](../SquareExpansion.lean/29-amplitudeSum_besselS_apply.md#frag-45dc3e0a) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
-- [`isStable_compl_besselS`](../SquareExpansion.lean/21-isStable_compl_besselS.md#frag-7e8d1503) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 - [`trace_besselTranslate_eq_mul_reducedChar`](../Moments.lean/30-trace_besselTranslate_eq_mul_reducedChar.md#frag-f74f6191) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`isStable_compl_besselS`](../SquareExpansion.lean/21-isStable_compl_besselS.md#frag-7e8d1503) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`amplitudeSum_besselS_apply`](../SquareExpansion.lean/29-amplitudeSum_besselS_apply.md#frag-45dc3e0a) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 <!-- /frag:links -->
 
 <a id="frag-a72aeed1"></a>
 ## 1 · `isStable_besselS` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b986981c145d noted=b986981c145d -->

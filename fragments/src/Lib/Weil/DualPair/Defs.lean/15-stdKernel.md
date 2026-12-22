@@ -52,7 +52,7 @@ content_hash: ff8dd636b934
 ## 1 · `stdKernel` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a75b78cea3b7 noted=a75b78cea3b7 -->

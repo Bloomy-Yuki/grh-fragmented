@@ -51,7 +51,7 @@ content_hash: f0fb6f834fe9
 ## 1 · `trace_besselTranslate` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4e3016fca110 noted=4e3016fca110 -->

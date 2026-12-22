@@ -39,8 +39,8 @@ content_hash: fa797aeaf092
 - [`New.exists_ringEquiv_extend`](02-New.exists_ringEquiv_extend.md#frag-0fd3e655)
 
 **Used by:**
-- [`exists_arc_centre_eq`](../../../Shimura/IntegralModel/BallImmersion.lean/10-exists_arc_centre_eq.md#frag-0b9fa6f5) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`isGaloisCovering_of_complex_points`](18-isGaloisCovering_of_complex_points.md#frag-51f97d1c)
+- [`exists_arc_centre_eq`](../../../Shimura/IntegralModel/BallImmersion.lean/10-exists_arc_centre_eq.md#frag-0b9fa6f5) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 <!-- /frag:links -->
 
 <a id="frag-c6f6f4be"></a>

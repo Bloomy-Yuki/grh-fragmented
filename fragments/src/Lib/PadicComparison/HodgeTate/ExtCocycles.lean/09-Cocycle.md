@@ -39,19 +39,19 @@ content_hash: 4d4be9dd8a1a
 - [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`extension`](10-extension.md#frag-233ae1f8)
-- [`cocycle`](../../../Cohomology/ProjectiveLine/ChernClass.lean/36-cocycle.md#frag-3f90edcb) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`cohomClass_naturality`](14-cohomClass_naturality.md#frag-7ebb5941)
-- [`HodgeTatePair.tensorContractionCocycle`](../Map.lean/23-HodgeTatePair.tensorContractionCocycle.md#frag-89fdd9f5) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`pull_mk₀_comp_contractionPow_one_eq_pull_extClass_oneSubMu`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/06-pull_mk0_comp_contractionPow_one_eq_pull_extClass_oneSubMu.md#frag-a5e7d597) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`cocycle`](../../../Cohomology/ProjectiveLine/ChernClass.lean/36-cocycle.md#frag-3f90edcb) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`extension`](10-extension.md#frag-233ae1f8)
+- [`cohomClass_naturality`](14-cohomClass_naturality.md#frag-7ebb5941)
 - [`contractionCocycle`](../Map.lean/10-contractionCocycle.md#frag-fb36739c) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`HodgeTatePair.tensorContractionCocycle`](../Map.lean/23-HodgeTatePair.tensorContractionCocycle.md#frag-89fdd9f5) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-b2d5131a"></a>
 ## 1 · `Cocycle` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1628b2b87b32 noted=1628b2b87b32 -->

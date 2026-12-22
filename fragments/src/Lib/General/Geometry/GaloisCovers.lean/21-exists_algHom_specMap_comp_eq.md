@@ -50,7 +50,7 @@ content_hash: 53d476e06f55
 ## 1 · `exists_algHom_specMap_comp_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7ad2d9edda33 noted=7ad2d9edda33 -->

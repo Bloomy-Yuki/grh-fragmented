@@ -38,19 +38,19 @@ content_hash: ddea03fc385f
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_mem_fittingIdeal_character`](../RibetMatrices.lean/42-exists_mem_fittingIdeal_character.md#frag-314c96c9) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
-- [`X_mem_colon_nonDivisorIdeal`](21-X_mem_colon_nonDivisorIdeal.md#frag-33d93796)
-- [`nonempty_characterRows`](../RibetMatrices.lean/47-nonempty_characterRows.md#frag-6b1ae2aa) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
-- [`coeff_mul_prod_of_mem_colon`](22-coeff_mul_prod_of_mem_colon.md#frag-8c0d2aee)
-- [`CharacterRows`](../RibetMatrices.lean/44-CharacterRows.md#frag-913687e8) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 - [`mem_nonDivisorIdeal`](20-mem_nonDivisorIdeal.md#frag-f58d3ea5)
+- [`X_mem_colon_nonDivisorIdeal`](21-X_mem_colon_nonDivisorIdeal.md#frag-33d93796)
+- [`coeff_mul_prod_of_mem_colon`](22-coeff_mul_prod_of_mem_colon.md#frag-8c0d2aee)
+- [`exists_mem_fittingIdeal_character`](../RibetMatrices.lean/42-exists_mem_fittingIdeal_character.md#frag-b2194a0c) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
+- [`CharacterRows`](../RibetMatrices.lean/44-CharacterRows.md#frag-913687e8) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
+- [`nonempty_characterRows`](../RibetMatrices.lean/47-nonempty_characterRows.md#frag-6b1ae2aa) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 <!-- /frag:links -->
 
 <a id="frag-f8d57a78"></a>
 ## 1 · `nonDivisorIdeal` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=97e3b5d0e2ab noted=97e3b5d0e2ab -->

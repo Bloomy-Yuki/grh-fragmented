@@ -46,7 +46,7 @@ content_hash: 737de269d600
 ## 1 · `IsTorsion.mul_of_isogeny` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=48166a559d2a noted=48166a559d2a -->

@@ -45,10 +45,10 @@ content_hash: ea98d38ba1e3
 - [`r_add_one`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-7f5f3d10) · `src/New/Reduction/Data/Magnitudes.lean`
 
 **Used by:**
-- [`normSqAt_goodProjTranslate_le`](../../Size/ArchimedeanSize.lean/19-normSqAt_goodProjTranslate_le.md#frag-2e1a30c1) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`absNorm_pow_mul_card_dvd_residueMatrixCount_pow`](../../Seesaw/GoodDatum.lean/16-absNorm_pow_mul_card_dvd_residueMatrixCount_pow.md#frag-5ae3a2a0) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 - [`classAut_lastResidueLevel_eq_bot`](../../../Reduction/IntegralTargetForms.lean/02-levelOf_lastResidueLevel_le_chosenLevel-and-1-more.md#frag-983f1fe2) · `src/New/Reduction/IntegralTargetForms.lean`
 - [`card_le_residueMatrixCount`](../../Seesaw/Cut.lean/12-card_le_residueMatrixCount.md#frag-aabedc9f) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`absNorm_pow_mul_card_dvd_residueMatrixCount_pow`](../../Seesaw/GoodDatum.lean/16-absNorm_pow_mul_card_dvd_residueMatrixCount_pow.md#frag-5ae3a2a0) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`normSqAt_goodProjTranslate_le`](../../Size/ArchimedeanSize.lean/19-normSqAt_goodProjTranslate_le.md#frag-2e1a30c1) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-ab60fdf7"></a>

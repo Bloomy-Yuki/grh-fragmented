@@ -45,7 +45,7 @@ content_hash: ec4cd96d0910
 ## 1 · `exteriorMap_iota` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1ba2db73f823 noted=1ba2db73f823 -->

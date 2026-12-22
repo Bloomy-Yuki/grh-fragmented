@@ -42,10 +42,10 @@ content_hash: c30c9ed211a0
 - [`weightMinors_eq_det_zpow_mul_prod`](04-weightMinors_eq_det_zpow_mul_prod.md#frag-de075b30)
 
 **Used by:**
+- [`norm_det_blockDiagPart_pow_le`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/09-norm_det_blockDiagPart_pow_le.md#frag-6f38fb8b) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`holMinors_ite_sign`](../../../DiscreteSeries/Holomorphic/ModelFunction.lean/02-holMinors_ite_sign.md#frag-1b05a371) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 - [`weightMinors_add_sum_ite`](../../../GLn/SchurModule/SchurOrthogonality.lean/13-weightMinors_add_sum_ite.md#frag-27a40370) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`DiscreteSeries.weightMinors_ite_eq_zpow`](08-DiscreteSeries.weightMinors_ite_eq_zpow.md#frag-686e9f2c)
-- [`norm_det_blockDiagPart_pow_le`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/09-norm_det_blockDiagPart_pow_le.md#frag-6f38fb8b) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 <!-- /frag:links -->
 
 <a id="frag-2d1930e2"></a>

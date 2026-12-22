@@ -62,7 +62,7 @@ content_hash: 8084ae12f083
 ## 1 · `hasIntegrableTerms_integrated_schrodingerOp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ee4186d28055 noted=ee4186d28055 -->

@@ -49,7 +49,7 @@ content_hash: 2bad39457202
 ## 1 · `cmConj_cmConj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d28544c4f2a noted=8d28544c4f2a -->

@@ -59,7 +59,7 @@ content_hash: edcd5f260546
 ## 1 · `integral_modKernel_matchedPoly_of_isEmpty` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1b0af1e6e83f noted=1b0af1e6e83f -->

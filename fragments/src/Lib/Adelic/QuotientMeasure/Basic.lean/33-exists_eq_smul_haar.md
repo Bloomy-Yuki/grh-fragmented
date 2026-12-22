@@ -39,11 +39,11 @@ content_hash: b69d5d080874
 
 **Used by:**
 - [`New.exists_integral_comp_quotMeasure_eq_smul`](../UnfoldingInStages.lean/02-New.exists_integral_comp_quotMeasure_eq_smul.md#frag-03f3687c) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
-- [`isHaarMeasure_groupMeasure`](../../../../New/Spanning/Frames/StandardLevel.lean/37-isHaarMeasure_groupMeasure.md#frag-04698272) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`RealPlaceSizes.groupMeasure_eq_haarRatio_smul`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/19-RealPlaceSizes.groupMeasure_eq_haarRatio_smul.md#frag-7e34a64f) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`IsFillingData.exists_massIntegral_pi_eq`](../../../../New/Spanning/Frames/FixedLines.lean/29-IsFillingData.exists_massIntegral_pi_eq.md#frag-a9a2fce8) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`IsUnimodularHaar.of_freeEntries`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/07-IsUnimodularHaar.of_freeEntries.md#frag-dbf9081c) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`IsFillingData.exists_massIntegral_pi_eq`](../../../../New/Spanning/Frames/FixedLines.lean/29-IsFillingData.exists_massIntegral_pi_eq.md#frag-a9a2fce8) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`RealPlaceSizes.haarRatio`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/14-RealPlaceSizes.haarRatio.md#frag-fca3c605) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`RealPlaceSizes.groupMeasure_eq_haarRatio_smul`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/19-RealPlaceSizes.groupMeasure_eq_haarRatio_smul.md#frag-7e34a64f) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`isHaarMeasure_groupMeasure`](../../../../New/Spanning/Frames/StandardLevel.lean/37-isHaarMeasure_groupMeasure.md#frag-04698272) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-b86095a5"></a>

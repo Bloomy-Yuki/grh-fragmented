@@ -53,8 +53,8 @@ content_hash: 8195520bb138
 - [`finiteEquiv_mem_latticeStabilizer_iff`](13-finiteEquiv_mem_latticeStabilizer_iff.md#frag-161fb258)
 
 **Used by:**
-- [`petersson_poincare`](38-petersson_poincare.md#frag-80095667)
 - [`mem_stdPrincipalLevel_iff`](15-mem_stdPrincipalLevel_iff.md#frag-9902847c)
+- [`petersson_poincare`](38-petersson_poincare.md#frag-80095667)
 <!-- /frag:links -->
 
 <a id="frag-8edac9d8"></a>

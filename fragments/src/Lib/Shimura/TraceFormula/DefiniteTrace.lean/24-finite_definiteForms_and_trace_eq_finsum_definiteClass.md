@@ -56,7 +56,7 @@ content_hash: db03f2017aec
 - [`New.trace_eq_weighted_sum`](04-New.trace_eq_weighted_sum.md#frag-f888f056)
 
 **Used by:**
-- [`trace_definiteForms_eq_finsum_definiteClass`, `finite_definiteForms`](25-finite_definiteForms-and-1-more.md#frag-9b28983d)
+- [`finite_definiteForms`, `trace_definiteForms_eq_finsum_definiteClass`](25-finite_definiteForms-and-1-more.md#frag-a588c93a)
 <!-- /frag:links -->
 
 <a id="frag-0ef0c25e"></a>

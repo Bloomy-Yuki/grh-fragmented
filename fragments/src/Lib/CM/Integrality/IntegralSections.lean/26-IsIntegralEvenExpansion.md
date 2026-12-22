@@ -42,15 +42,15 @@ content_hash: f2cf8ae69ce5
 
 **Used by:**
 - [`exists_rescale_sigma_sq_eq`](../../FormalGroup/InseparableDegree.lean/17-exists_rescale_sigma_sq_eq.md#frag-d7893eb6) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
-- [`exists_rescale_theta_eq_pow_mul_aeval`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/08-exists_rescale_theta_eq_pow_mul_aeval.md#frag-e5351c31) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 - [`exists_polynomial_of_even`](27-exists_polynomial_of_even.md#frag-eacc823a)
+- [`exists_rescale_theta_eq_pow_mul_aeval`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/08-exists_rescale_theta_eq_pow_mul_aeval.md#frag-e5351c31) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 <!-- /frag:links -->
 
 <a id="frag-db3fc2d4"></a>
 ## 1 · `IsIntegralEvenExpansion` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5f7d60a7d038 noted=5f7d60a7d038 -->

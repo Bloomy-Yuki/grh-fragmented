@@ -49,7 +49,7 @@ content_hash: a5e3acca1dab
 ## 1 · `inducedLength_sq_lt_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1d37f94717bf noted=1d37f94717bf -->

@@ -47,19 +47,19 @@ content_hash: 910982847b93
 - [`_root_.Set.IsConjDisjoint`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/05-_root_.Set.IsConjDisjoint.md#frag-9915de0b) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`pairWeilFinite_schrodingerOpAt`](17-pairWeilFinite_schrodingerOpAt.md#frag-063fba67)
 - [`conjEmbedGL_mem_supportedOn`](../../Divisibility/SetupAtLevel.lean/12-conjEmbedGL_mem_supportedOn-and-1-more.md#frag-30dc5145) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`norm_detCharAt_diagN_le`](../../Divisibility/ValuationAtLevel.lean/02-norm_detCharAt_diagN_le.md#frag-60063303) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`exists_embedGL_scalar_eq_scalarFin`](13-exists_embedGL_scalar_eq_scalarFin.md#frag-9f8d68e8)
+- [`pairWeilFinite_schrodingerOpAt`](17-pairWeilFinite_schrodingerOpAt.md#frag-063fba67)
 - [`omega_schrodingerOpAtN_directDatum`](../../Divisibility/ValuationAtLevel.lean/16-omega_schrodingerOpAtN_directDatum.md#frag-3c026d10) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`star_residueOverN_mul_self`](22-star_residueOverN_mul_self.md#frag-de5e1b19)
 - [`exists_sub_mem_and_sub_star_mem_iff`](24-exists_sub_mem_and_sub_star_mem_iff.md#frag-aa0ba225)
 - [`doubleLiftGluing_eq_sum_schrodingerOpAt`](26-doubleLiftGluing_eq_sum_schrodingerOpAt.md#frag-be15aa99)
-- [`star_residueOverN_mul_self`](22-star_residueOverN_mul_self.md#frag-de5e1b19)
-- [`mem_ramified_of_mem_ramifiedSourceForms`](../../Divisibility/SetupAtLevel.lean/11-mem_ramified_of_mem_ramifiedSourceForms.md#frag-2b1c5646) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`directDatum_conj_ne_zero_iff`](../../Divisibility/SetupAtLevel.lean/08-directDatum_conj_ne_zero_iff.md#frag-3bfc1d8b) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`liftLaw_liftAtN`](../../Divisibility/ValuationAtLevel.lean/11-liftLaw_liftAtN.md#frag-9cc686a5) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`mem_levelX_of_mem_mirabolic`](../../Divisibility/SetupAtLevel.lean/10-mem_levelX_of_mem_mirabolic.md#frag-b5ade06b) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`mem_ramified_of_mem_ramifiedSourceForms`](../../Divisibility/SetupAtLevel.lean/11-mem_ramified_of_mem_ramifiedSourceForms.md#frag-2b1c5646) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`schrodingerOpAt_directDatum_mem_raises`](../../Divisibility/ValuationAtLevel.lean/05-schrodingerOpAt_directDatum_mem_raises.md#frag-ceb83925) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`liftLaw_liftAtN`](../../Divisibility/ValuationAtLevel.lean/11-liftLaw_liftAtN.md#frag-9cc686a5) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-0a8bad08"></a>

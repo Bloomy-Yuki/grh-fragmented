@@ -47,16 +47,16 @@ content_hash: 5b956baef0d6
 
 **Used by:**
 - [`enorm_amplitudeSum_le_orbitBound`](20-enorm_amplitudeSum_le_orbitBound.md#frag-2bb56b08)
+- [`secondMoment_univ_eq_secondMoment_compl_besselS`](../../Unfolding/MomentBounds.lean/03-secondMoment_univ_eq_secondMoment_compl_besselS.md#frag-f6a8039c) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 - [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_besselTranslate_sq`](../../Unfolding/Moments.lean/18-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_besselTranslate_sq.md#frag-6c0716f4) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`AvoidsScalarCosets.amplitudeSum_compl_besselS_eq`](../../Unfolding/SquareExpansion.lean/32-AvoidsScalarCosets.amplitudeSum_compl_besselS_eq.md#frag-8d5e49a4) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
-- [`secondMoment_univ_eq_secondMoment_compl_besselS`](../../Unfolding/MomentBounds.lean/03-secondMoment_univ_eq_secondMoment_compl_besselS.md#frag-f6a8039c) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-2331cfe7"></a>
 ## 1 · `amplitudeSum_eq_inter_compl_add_inter` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0c7c22c2d35a noted=0c7c22c2d35a -->

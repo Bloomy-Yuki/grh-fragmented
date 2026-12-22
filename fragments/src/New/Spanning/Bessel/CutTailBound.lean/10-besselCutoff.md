@@ -38,7 +38,7 @@ content_hash: cf817fd3eeaf
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`besselCutoff_eq_zero`, `besselCutoff_mem_Icc`, `besselCutoff_eq_one`](11-besselCutoff_mem_Icc-and-2-more.md#frag-04511876)
+- [`besselCutoff_mem_Icc`, `besselCutoff_eq_one`, `besselCutoff_eq_zero`](11-besselCutoff_mem_Icc-and-2-more.md#frag-73561c96)
 - [`besselCut`](12-besselCut.md#frag-1e2a0d7e)
 - [`besselCut_apply`, `IsBesselFunction.besselCut`](13-besselCut_apply-and-5-more.md#frag-4fe5fb17)
 <!-- /frag:links -->
@@ -47,7 +47,7 @@ content_hash: cf817fd3eeaf
 ## 1 · `besselCutoff` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f1fc145f066b noted=f1fc145f066b -->

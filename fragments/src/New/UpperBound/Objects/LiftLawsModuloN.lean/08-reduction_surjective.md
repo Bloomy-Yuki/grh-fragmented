@@ -50,7 +50,7 @@ content_hash: 514dc0bc25e0
 ## 1 · `reduction_surjective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dfffff36efa9 noted=dfffff36efa9 -->

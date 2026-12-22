@@ -36,6 +36,7 @@ content_hash: 0395694f8192
 **Source:** [`src/Lib/LocalGL/SphericalChainLemma.lean` L562–645](../../../../../src/Lib/LocalGL/SphericalChainLemma.lean#L562-L645) · **File overview:** [SphericalChainLemma.lean](README.md)
 
 **Depends on:**
+- [`IsUnitary`](../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`levelSpace`, `heckeFun`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`localIntGL`, `basicDoubleCoset`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`heckePoly`](../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-637e9040) · `src/Lib/GaloisRep/Main/Defs.lean`
@@ -73,7 +74,7 @@ lemma New.Patching.isRoot_chain_of_norm (hB : IsUnitary ρ.ρ B)
     (h_norm : ‖c‖ ^ 2 * w.q ^ k = w.q ^ N) {i : ℕ} (hi : i < k) :
     P.IsRoot (c * w.q ^ i) := by
 ```
-<sub>`frag:de426e44` · L562–572 · uses [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`heckePoly`](../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-637e9040), [`FinPlace.q`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`heckeGL`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce)</sub>
+<sub>`frag:de426e44` · L562–572 · uses [`IsUnitary`](../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c), [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`heckePoly`](../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-637e9040), [`FinPlace.q`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`heckeGL`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

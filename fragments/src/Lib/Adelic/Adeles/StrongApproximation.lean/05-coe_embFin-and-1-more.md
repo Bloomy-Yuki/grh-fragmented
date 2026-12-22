@@ -43,16 +43,16 @@ content_hash: 56a19f6e287a
 - [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`exists_classIntegral_eq`](../../TraceFormula/TraceComparison.lean/11-exists_classIntegral_eq.md#frag-17097c80) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`fact_embFin_injective`](06-fact_embFin_injective.md#frag-6416660c)
 - [`charpoly_atPlace_conj_ratEmbed`](../../TraceFormula/ReduciblePolynomials.lean/03-charpoly_atPlace_conj_ratEmbed.md#frag-3f9d0d87) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
 - [`map_embFin_centralizer_le`](../../TraceFormula/TraceComparison.lean/09-map_embFin_centralizer_le.md#frag-41b994f3) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`fact_embFin_injective`](06-fact_embFin_injective.md#frag-6416660c)
-- [`mem_stdRatPoints_iff`](../../../SiegelWeil/Mass.lean/02-mem_stdRatPoints_iff.md#frag-12518062) · `src/Lib/SiegelWeil/Mass.lean`
+- [`exists_classIntegral_eq`](../../TraceFormula/TraceComparison.lean/11-exists_classIntegral_eq.md#frag-17097c80) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`weylGauge_embFin`](../../AutomorphicForms/PAdicGauge.lean/04-weylGauge_embFin.md#frag-3a3da943) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`New.GaloisRep.exists_apply_mul_eq_of_mem_unitary`](../../../GaloisRep/Main/SeedRepresentation.lean/13-New.GaloisRep.exists_apply_mul_eq_of_mem_unitary.md#frag-24b72f76) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`eq_one_of_reduceAt_eq_one`](../../../Shimura/HeckeTower/HeckeData.lean/51-eq_one_of_reduceAt_eq_one.md#frag-2c6ac158) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`weylGauge_embFin`](../../AutomorphicForms/PAdicGauge.lean/04-weylGauge_embFin.md#frag-3a3da943) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`atPlace_embFin`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/04-atPlace_embFin.md#frag-87c3264c) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`mem_stdRatPoints_iff`](../../../SiegelWeil/Mass.lean/02-mem_stdRatPoints_iff.md#frag-12518062) · `src/Lib/SiegelWeil/Mass.lean`
 - [`block_embFin`](../../../Weil/Unramified/HeckeGL.lean/37-block_embFin.md#frag-9ece790f) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`atPlace_embFin`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/04-atPlace_embFin.md#frag-87c3264c) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 - [`stdEmbFin_blockSumOne`](../../../../New/UpperBound/Kernels/DefiniteKernelSize.lean/03-blockSumOne_mem_integralAbove-and-2-more.md#frag-f957cd8e) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
 <!-- /frag:links -->
 

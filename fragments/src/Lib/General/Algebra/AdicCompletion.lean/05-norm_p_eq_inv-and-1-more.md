@@ -38,36 +38,36 @@ content_hash: 97a587fdc8f6
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`norm_piPrime_le_norm_natCast`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/06-norm_piPrime_le_norm_natCast.md#frag-15fbfb1c) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`inv_pow_le_norm_of_dvd`](../../../../New/Reduction/Lattices/TwistedLattice.lean/03-conj_snd_apply-and-2-more.md#frag-1823ca7a) · `src/New/Reduction/Lattices/TwistedLattice.lean`
-- [`New.Period.exists_norm_normalizedTrace_le`](../../../PadicHodge/TateSen.lean/04-New.Period.exists_norm_normalizedTrace_le.md#frag-2293d32e) · `src/Lib/PadicHodge/TateSen.lean`
-- [`norm_pow_div_of_inert`](../../../../New/Derivatives/Sharpness/Couplings.lean/23-norm_pow_div_of_inert.md#frag-3898c6eb) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`norm_piPrime`](../../../CM/FormalGroup/PrimeNotation.lean/17-norm_piPrime.md#frag-926045b2) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`ellVal_ell`](../../NumberTheory/PadicLimitsValuation.lean/16-ellVal_natCast-and-2-more.md#frag-3c21b636) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 - [`exists_derivative_dvd_p_pow`](../../../PadicHodge/Kisin/KummerChartDeRham.lean/06-exists_derivative_dvd_p_pow.md#frag-48c69eab) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
-- [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-5150dffc) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`norm_detCharAt_diagN_le`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/02-norm_detCharAt_diagN_le.md#frag-60063303) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`norm_piPrime`](../../../CM/FormalGroup/PrimeNotation.lean/17-norm_piPrime.md#frag-926045b2) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
-- [`IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul`](../../../../New/UpperBound/Divisibility/LocalDivisibility.lean/07-IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul.md#frag-a4728f93) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
-- [`IsMarked.norm_baseChange_atUniformizer`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/18-IsMarked.norm_baseChange_atUniformizer.md#frag-bc6ad73b) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`norm_pow_succ_div_mul_piPrimeInt`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/06-norm_pow_succ_div_mul_piPrimeInt.md#frag-c6718151) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`norm_jet_columnDetProd_subst`](../../../../New/Derivatives/Divisibility/Count.lean/19-norm_jet_columnDetProd_subst.md#frag-c96c6173) · `src/New/Derivatives/Divisibility/Count.lean`
-- [`norm_detCharAt_diagN_anti`](../../../../New/UpperBound/Objects/Columns.lean/19-norm_detCharAt_diagN_anti.md#frag-cc2a0884) · `src/New/UpperBound/Objects/Columns.lean`
 - [`instance : Away (p : OC) ℂ_[p]`](../../../PadicHodge/PeriodRings/AxTheorem.lean/22-instance-Away-p-OC-C_-p.md#frag-ce4c204c) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
-- [`schrodingerOpAt_directDatum_mem_raises`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/05-schrodingerOpAt_directDatum_mem_raises.md#frag-ceb83925) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`New.Period.exists_norm_normalizedTrace_le`](../../../PadicHodge/TateSen.lean/04-New.Period.exists_norm_normalizedTrace_le.md#frag-2293d32e) · `src/Lib/PadicHodge/TateSen.lean`
+- [`norm_jet_columnDetProd_subst`](../../../../New/Derivatives/Divisibility/Count.lean/19-norm_jet_columnDetProd_subst.md#frag-c96c6173) · `src/New/Derivatives/Divisibility/Count.lean`
+- [`norm_piPrime_le_norm_natCast`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/06-norm_piPrime_le_norm_natCast.md#frag-15fbfb1c) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`norm_pow_succ_div_mul_piPrimeInt`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/06-norm_pow_succ_div_mul_piPrimeInt.md#frag-c6718151) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`norm_pow_div_of_inert`](../../../../New/Derivatives/Sharpness/Couplings.lean/23-norm_pow_div_of_inert.md#frag-3898c6eb) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`inv_pow_le_norm_of_dvd`](../../../../New/Reduction/Lattices/TwistedLattice.lean/03-conj_snd_apply-and-2-more.md#frag-1823ca7a) · `src/New/Reduction/Lattices/TwistedLattice.lean`
 - [`zpow_neg_smul`](../../../../New/UpperBound/Divisibility/LocalDivisibility.lean/03-zpow_neg_smul.md#frag-d82e8c8a) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul`](../../../../New/UpperBound/Divisibility/LocalDivisibility.lean/07-IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul.md#frag-a4728f93) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`norm_detCharAt_diagN_le`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/02-norm_detCharAt_diagN_le.md#frag-60063303) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`schrodingerOpAt_directDatum_mem_raises`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/05-schrodingerOpAt_directDatum_mem_raises.md#frag-ceb83925) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`IsMarked.ω_ofSplitPlaces_mem_raises`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/14-IsMarked.-_ofSplitPlaces_mem_raises.md#frag-f0c9b048) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`placeOfEmb`](../../../ClassField/Places/ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
-- [`eventually_exists_coeff_eq_of_fixed`](../../../PadicHodge/Kisin/Charts.lean/49-eventually_exists_coeff_eq_of_fixed.md#frag-06aa09cb) · `src/Lib/PadicHodge/Kisin/Charts.lean`
-- [`instance : IsAdicComplete (span {(p : OC)}) OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/23-instance-IsAdicComplete-span-p-OC-OC.md#frag-140b492c) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
-- [`instance : Fact ¬IsUnit (p : OC)`](../../../PadicHodge/PeriodRings/AxTheorem.lean/20-cyclotomicGp-and-1-more.md#frag-397cf9be) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
-- [`exists_norm_adeleExtension_alpha_mul_eq_one`](../../../../New/Derivatives/Vacuum/TightFrames.lean/08-exists_norm_adeleExtension_alpha_mul_eq_one.md#frag-4ad670d3) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`not_isUnit_natCast_embValRing`](../../../../New/UpperBound/Divisibility/MarkOperator.lean/09-coe_letterEmbedding-and-1-more.md#frag-69b67b75) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
-- [`integralFormsAt_one_le`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/07-integralFormsAt_one_le.md#frag-7153f1c4) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`natCast_mem_placeOfEmb`](../../../ClassField/Places/ValuationSubrings.lean/27-natCast_mem_placeOfEmb.md#frag-91c842f6) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
-- [`norm_coeff_pow_taylorVia_translatedX_recursion_lt_one`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/16-norm_coeff_pow_taylorVia_translatedX_recursion_lt_one.md#frag-9e332e48) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`instance : CharP (ResidueField (valRingCp p)) p`](../../NumberTheory/PadicLimitsValuation.lean/03-instance-CharP-ResidueField-valRingCp-p-p.md#frag-af6d18e4) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
+- [`IsMarked.norm_baseChange_atUniformizer`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/18-IsMarked.norm_baseChange_atUniformizer.md#frag-bc6ad73b) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-5150dffc) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`norm_detCharAt_diagN_anti`](../../../../New/UpperBound/Objects/Columns.lean/19-norm_detCharAt_diagN_anti.md#frag-cc2a0884) · `src/New/UpperBound/Objects/Columns.lean`
 - [`valuation_comap_intQpBar_lt_one`](../../../ClassField/Places/DecompositionCompletion.lean/02-valuation_comap_intQpBar_lt_one-and-1-more.md#frag-d4311a19) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`placeOfEmb`](../../../ClassField/Places/ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`natCast_mem_placeOfEmb`](../../../ClassField/Places/ValuationSubrings.lean/27-natCast_mem_placeOfEmb.md#frag-91c842f6) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`instance : CharP (ResidueField (valRingCp p)) p`](../../NumberTheory/PadicLimitsValuation.lean/03-instance-CharP-ResidueField-valRingCp-p-p.md#frag-af6d18e4) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
+- [`eventually_exists_coeff_eq_of_fixed`](../../../PadicHodge/Kisin/Charts.lean/49-eventually_exists_coeff_eq_of_fixed.md#frag-06aa09cb) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`instance : Fact ¬IsUnit (p : OC)`](../../../PadicHodge/PeriodRings/AxTheorem.lean/20-cyclotomicGp-and-1-more.md#frag-397cf9be) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
+- [`instance : IsAdicComplete (span {(p : OC)}) OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/23-instance-IsAdicComplete-span-p-OC-OC.md#frag-140b492c) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`exists_coe_eq_of_pow_eq_p`](../../../../New/Congruences/Lifting/TameCharts.lean/15-pow_smul_z_eq_pow_mul-and-1-more.md#frag-e0976ce0) · `src/New/Congruences/Lifting/TameCharts.lean`
+- [`norm_coeff_pow_taylorVia_translatedX_recursion_lt_one`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/16-norm_coeff_pow_taylorVia_translatedX_recursion_lt_one.md#frag-9e332e48) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`exists_norm_adeleExtension_alpha_mul_eq_one`](../../../../New/Derivatives/Vacuum/TightFrames.lean/08-exists_norm_adeleExtension_alpha_mul_eq_one.md#frag-4ad670d3) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`integralFormsAt_one_le`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/07-integralFormsAt_one_le.md#frag-7153f1c4) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
+- [`not_isUnit_natCast_embValRing`](../../../../New/UpperBound/Divisibility/MarkOperator.lean/09-coe_letterEmbedding-and-1-more.md#frag-69b67b75) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
 <!-- /frag:links -->
 
 <a id="frag-4a867660"></a>

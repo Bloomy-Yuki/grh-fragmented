@@ -39,7 +39,7 @@
 | 27 | [`exchange_theorem`](27-exchange_theorem.md) | lemma | 1009–1085 | — | — | ⬜ | *not described yet* |
 | 28 | [`exchange_identity`](28-exchange_identity.md) | theorem | 1088–1157 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Flip.lean](../../../../Lib/Weil/DualPair/Flip.lean/README.md) · [RealVectors.lean](../RealVectors.lean/README.md) · [VanishingDescends.lean](../VanishingDescends.lean/README.md)
+**Uses files:** [`src/Lib/Weil/DualPair/Flip.lean`](../../../../Lib/Weil/DualPair/Flip.lean/README.md) · [`src/New/Determinant/Exchange/RealVectors.lean`](../RealVectors.lean/README.md) · [`src/New/Determinant/Exchange/VanishingDescends.lean`](../VanishingDescends.lean/README.md)
 
-**Used by files:** [ExplicitMatching.lean](../ExplicitMatching.lean/README.md) · [OneSquare.lean](../OneSquare.lean/README.md)
+**Used by files:** [`src/New/Determinant/Exchange/ExplicitMatching.lean`](../ExplicitMatching.lean/README.md) · [`src/New/Determinant/Exchange/OneSquare.lean`](../OneSquare.lean/README.md)
 <!-- /frag:index -->

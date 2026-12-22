@@ -47,7 +47,7 @@ content_hash: d848d1e87fea
 ## 1 · `Space.invariantForm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d5a074d1389 noted=2d5a074d1389 -->

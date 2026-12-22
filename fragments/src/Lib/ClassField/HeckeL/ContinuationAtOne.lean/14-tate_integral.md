@@ -50,7 +50,7 @@ content_hash: 493ae13305b2
 ## 1 · `tate_integral` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c4a53b452249 noted=c4a53b452249 -->

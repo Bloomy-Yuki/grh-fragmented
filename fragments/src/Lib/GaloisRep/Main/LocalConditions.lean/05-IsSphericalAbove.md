@@ -43,24 +43,24 @@ content_hash: c2c53fc4f3fc
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`Variety.exists_twist_algHeckeChar`](../../../ClassField/Avatar/HeckeBaseChange.lean/21-Variety.exists_twist_algHeckeChar.md#frag-dc0db51c) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
 - [`New.GaloisRep.exists_rep_span_diagonal`](../CuspidalTypes.lean/11-New.GaloisRep.exists_rep_span_diagonal.md#frag-030eb6a1) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
-- [`New.Variety.Model.exists_galois_rep`](../../../Shimura/Eigenspace.lean/12-New.Variety.Model.exists_galois_rep.md#frag-060a722a) · `src/Lib/Shimura/Eigenspace.lean`
-- [`New.GaloisRep.sphericalCompat_of_split`](../SplitCase.lean/17-New.GaloisRep.sphericalCompat_of_split.md#frag-0cfa1b8b) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding`](../SeedRepresentation.lean/08-New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding.md#frag-c2d0aabd) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`New.GaloisRep.exists_padicRep_of_pel`](../SeedRepresentation.lean/15-New.GaloisRep.exists_padicRep_of_pel.md#frag-20611e7c) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](../SeedRepresentation.lean/21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-59573c49) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`AvatarCompatAt.isSphericalAbove_of_unramified`](../../../PadicHodge/Characters.lean/50-AvatarCompatAt.isSphericalAbove_of_unramified.md#frag-9dba32c4) · `src/Lib/PadicHodge/Characters.lean`
 - [`New.GaloisRep.exists_rep_of_cuspidal_type`](../SeedRepresentation.lean/22-New.GaloisRep.exists_rep_of_cuspidal_type.md#frag-a8047fa2) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid`](../SplitCase.lean/10-New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid.md#frag-ae377ca1) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 - [`New.GaloisRep.exists_rep_of_free_weight`](../SplitCase.lean/15-New.GaloisRep.exists_rep_of_free_weight.md#frag-b6b343d6) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding`](../SeedRepresentation.lean/08-New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding.md#frag-c2d0aabd) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`Variety.exists_twist_algHeckeChar`](../../../ClassField/Avatar/HeckeBaseChange.lean/21-Variety.exists_twist_algHeckeChar.md#frag-dc0db51c) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`New.GaloisRep.sphericalCompat_of_split`](../SplitCase.lean/17-New.GaloisRep.sphericalCompat_of_split.md#frag-0cfa1b8b) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`AvatarCompatAt.isSphericalAbove_of_unramified`](../../../PadicHodge/Characters.lean/50-AvatarCompatAt.isSphericalAbove_of_unramified.md#frag-9dba32c4) · `src/Lib/PadicHodge/Characters.lean`
+- [`New.Variety.Model.exists_galois_rep`](../../../Shimura/Eigenspace.lean/12-New.Variety.Model.exists_galois_rep.md#frag-060a722a) · `src/Lib/Shimura/Eigenspace.lean`
 <!-- /frag:links -->
 
 <a id="frag-67d2bbd2"></a>
 ## 1 · `IsSphericalAbove` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7766b5e89bc4 noted=7766b5e89bc4 -->

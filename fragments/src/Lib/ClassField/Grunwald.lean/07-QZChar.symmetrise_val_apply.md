@@ -48,7 +48,7 @@ content_hash: e58a4e83c961
 ## 1 · `QZChar.symmetrise_val_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2a27e055ed71 noted=2a27e055ed71 -->

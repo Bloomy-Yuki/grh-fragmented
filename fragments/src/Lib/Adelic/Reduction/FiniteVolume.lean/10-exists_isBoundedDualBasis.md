@@ -51,8 +51,8 @@ content_hash: 1b6741d47173
 - [`star_dyadicDiag_inv_mul_projectionOff`](09-star_dyadicDiag_inv_mul_projectionOff.md#frag-d59ac6ad)
 
 **Used by:**
-- [`exists_siegel_set`](../../../SiegelWeil/Formula/WeilRange.lean/04-exists_siegel_set.md#frag-3ad3749d) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`New.Variety.finite_isSignedFrame_classes`](../../../Shimura/TraceFormula/DefiniteTrace.lean/08-New.Variety.finite_isSignedFrame_classes.md#frag-ca73edd8) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
+- [`exists_siegel_set`](../../../SiegelWeil/Formula/WeilRange.lean/04-exists_siegel_set.md#frag-3ad3749d) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 <!-- /frag:links -->
 
 <a id="frag-c612b18d"></a>

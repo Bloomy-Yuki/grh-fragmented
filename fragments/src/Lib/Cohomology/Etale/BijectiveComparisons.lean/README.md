@@ -60,7 +60,7 @@
 | 48 | [`bijectiveUpTo_congr`](48-bijectiveUpTo_congr.md) | lemma | 1003–1010 | — | — | ⬜ | *not described yet* |
 | 49 | [`isBijective_congr`](49-isBijective_congr.md) | lemma | 1013–1031 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LongExactSequences.lean](../../../General/Algebra/LongExactSequences.lean/README.md)
+**Uses files:** [`src/Lib/General/Algebra/LongExactSequences.lean`](../../../General/Algebra/LongExactSequences.lean/README.md)
 
-**Used by files:** [DenseSubfunctors.lean](../DenseSubfunctors.lean/README.md) · [CupProduct.lean](../../Hodge/CupProduct.lean/README.md) · [CohomologyBaseChange.lean](../../../General/Algebra/CohomologyBaseChange.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/Etale/DenseSubfunctors.lean`](../DenseSubfunctors.lean/README.md) · [`src/Lib/Cohomology/Hodge/CupProduct.lean`](../../Hodge/CupProduct.lean/README.md) · [`src/Lib/General/Algebra/CohomologyBaseChange.lean`](../../../General/Algebra/CohomologyBaseChange.lean/README.md)
 <!-- /frag:index -->

@@ -43,8 +43,8 @@ content_hash: 4d454d8477cf
 - [`mem_Ô`](../../Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`sub_one_mem_span_iff_atPlace`](../../../Weil/Unramified/HeckeGL.lean/35-sub_one_mem_span_iff_atPlace.md#frag-7e6d541b) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`mem_levelGU_of_map_evalAt_eq`](../../../Shimura/HeckeTower/Model.lean/08-mem_levelGU_of_map_evalAt_eq.md#frag-88f18c1e) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`sub_one_mem_span_iff_atPlace`](../../../Weil/Unramified/HeckeGL.lean/35-sub_one_mem_span_iff_atPlace.md#frag-7e6d541b) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 <!-- /frag:links -->
 
 <a id="frag-94b44da9"></a>

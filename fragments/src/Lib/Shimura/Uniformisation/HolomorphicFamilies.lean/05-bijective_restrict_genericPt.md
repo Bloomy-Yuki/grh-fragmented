@@ -39,10 +39,10 @@ content_hash: f6115edbe18b
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-29ffcf85) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`isSeparatingFamily_atGeneric_of_surjective`](../../ArcExtension.lean/03-isSeparatingFamily_atGeneric_of_surjective.md#frag-7612a929) · `src/Lib/Shimura/ArcExtension.lean`
-- [`ker_factors_of_torsionPoint`](../../CongruenceRelation/KernelReduction.lean/08-ker_factors_of_torsionPoint.md#frag-b7cc78be) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 - [`exists_section_of_hasThetaCoords`](../../ArcExtension.lean/20-exists_section_of_hasThetaCoords.md#frag-bdd0de91) · `src/Lib/Shimura/ArcExtension.lean`
+- [`ker_factors_of_torsionPoint`](../../CongruenceRelation/KernelReduction.lean/08-ker_factors_of_torsionPoint.md#frag-b7cc78be) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-29ffcf85) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 <!-- /frag:links -->
 
 <a id="frag-68514156"></a>

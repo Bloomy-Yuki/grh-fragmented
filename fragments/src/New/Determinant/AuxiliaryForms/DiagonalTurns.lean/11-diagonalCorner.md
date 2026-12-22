@@ -43,21 +43,21 @@ content_hash: c37429df9299
 - [`gridDiagEquiv`](../../../UpperBound/Objects/Parameters.lean/15-gridDiagEquiv.md#frag-ca8d00d5) · `src/New/UpperBound/Objects/Parameters.lean`
 
 **Used by:**
-- [`isProportional_of_columnPeriod`](19-isProportional_of_columnPeriod.md#frag-313f0456)
 - [`edges_downPath`, `edges_rightPath`](13-edges_downPath-and-1-more.md#frag-68744bc5)
-- [`char_diagonalCorner`](24-char_diagonalCorner-and-1-more.md#frag-6c0ccbd1)
-- [`exists_transfersPeriods_diagonal`](27-exists_transfersPeriods_diagonal.md#frag-94550c99)
-- [`columnPeriod_eq_mul_rowPeriod`](26-columnPeriod_eq_mul_rowPeriod.md#frag-a48a6955)
 - [`columnPeriod`](14-columnPeriod.md#frag-a737d22b)
-- [`isTurn_diagonalCorner`](23-isTurn_diagonalCorner.md#frag-aed8d855)
 - [`rowPeriod`](15-rowPeriod.md#frag-e0591bfb)
+- [`isProportional_of_columnPeriod`](19-isProportional_of_columnPeriod.md#frag-313f0456)
+- [`isTurn_diagonalCorner`](23-isTurn_diagonalCorner.md#frag-aed8d855)
+- [`char_diagonalCorner`](24-char_diagonalCorner-and-1-more.md#frag-6c0ccbd1)
+- [`columnPeriod_eq_mul_rowPeriod`](26-columnPeriod_eq_mul_rowPeriod.md#frag-a48a6955)
+- [`exists_transfersPeriods_diagonal`](27-exists_transfersPeriods_diagonal.md#frag-94550c99)
 <!-- /frag:links -->
 
 <a id="frag-c126c588"></a>
 ## 1 · `diagonalCorner` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=54f81e5a96f9 noted=54f81e5a96f9 -->

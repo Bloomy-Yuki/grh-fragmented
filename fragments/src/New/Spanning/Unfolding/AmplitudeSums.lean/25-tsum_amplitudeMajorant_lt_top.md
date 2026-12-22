@@ -53,10 +53,10 @@ content_hash: 461462f83673
 - [`tsum_lintegral_classCutoff_mul_majorant_le`](21-tsum_lintegral_classCutoff_mul_majorant_le.md#frag-62458eb8)
 
 **Used by:**
-- [`hasSum_amplitudeSum_of_cutoff`](33-hasSum_amplitudeSum_of_cutoff.md#frag-44599912)
-- [`amplitudeSum_apply_eq_integral_tsum`](../PoincareSeries.lean/37-amplitudeSum_apply_eq_integral_tsum.md#frag-71e3051d) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`sum_norm_amplitudeSum_sub_cut_le`](../../RemainingTerms/Size.lean/07-sum_norm_amplitudeSum_sub_cut_le.md#frag-8de9c243) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`summable_amplitude`](27-summable_amplitude.md#frag-f5ccfdeb)
+- [`hasSum_amplitudeSum_of_cutoff`](33-hasSum_amplitudeSum_of_cutoff.md#frag-44599912)
+- [`amplitudeSum_apply_eq_integral_tsum`](../PoincareSeries.lean/37-amplitudeSum_apply_eq_integral_tsum.md#frag-71e3051d) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 <!-- /frag:links -->
 
 <a id="frag-a332fb81"></a>

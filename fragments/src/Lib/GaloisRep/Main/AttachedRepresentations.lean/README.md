@@ -31,7 +31,7 @@
 | 19 | [`New.IsRankOneCharacter`](19-New.IsRankOneCharacter.md) | structure | 384–405 | — | — | ⬜ | *not described yet* |
 | 20 | [`New.GaloisRep.Attached.exists_det_eq_avatar`](20-New.GaloisRep.Attached.exists_det_eq_avatar.md) | lemma | 408–462 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SchurNorm.lean](../../../GLn/SchurModule/SchurNorm.lean/README.md) · [Characters.lean](../../../PadicHodge/Characters.lean/README.md) · [FiniteAction.lean](../../../Weil/DualPair/FiniteAction.lean/README.md)
+**Uses files:** [`src/Lib/GLn/SchurModule/SchurNorm.lean`](../../../GLn/SchurModule/SchurNorm.lean/README.md) · [`src/Lib/PadicHodge/Characters.lean`](../../../PadicHodge/Characters.lean/README.md) · [`src/Lib/Weil/DualPair/FiniteAction.lean`](../../../Weil/DualPair/FiniteAction.lean/README.md)
 
-**Used by files:** [SplitCase.lean](../SplitCase.lean/README.md) · [StickelbergerSystems.lean](../../../../New/Congruences/Selmer/StickelbergerSystems.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Main/SplitCase.lean`](../SplitCase.lean/README.md) · [`src/New/Congruences/Selmer/StickelbergerSystems.lean`](../../../../New/Congruences/Selmer/StickelbergerSystems.lean/README.md)
 <!-- /frag:index -->

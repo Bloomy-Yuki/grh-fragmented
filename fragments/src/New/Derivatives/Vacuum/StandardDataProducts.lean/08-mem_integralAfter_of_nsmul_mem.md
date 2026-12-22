@@ -55,7 +55,7 @@ content_hash: e627d1e829b8
 ## 1 · `mem_integralAfter_of_nsmul_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f8e01dbf05ed noted=f8e01dbf05ed -->

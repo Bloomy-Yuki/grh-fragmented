@@ -38,19 +38,19 @@ content_hash: d954448698ea
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`mem_torsionBySet_of_pow_smul_eq_zero_of_torsionClass_inv_mulVec_eq_zero`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/08-mem_torsionBySet_of_pow_smul_eq_zero_of_torsionClass_inv_mul.md#frag-07db0e61) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`KeepsLineMod.mul`](../../../Adelic/TraceFormula/LineStabiliser.lean/40-KeepsLineMod.mul-and-2-more.md#frag-5b956a06) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`pow_pow_mem_localCongruence`](../../../Weil/Unramified/HeckeGL.lean/07-pow_pow_mem_localCongruence.md#frag-722ac363) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`exists_isCuspidalType`](../../../GaloisRep/Main/CuspidalTypes.lean/05-exists_isCuspidalType.md#frag-f02656b7) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
-- [`v_mul_inv_le_one_iff`](../../../Weil/Unramified/HeckeGL.lean/16-v_mul_inv_le_one_iff.md#frag-f1bb862f) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`mem_torsionBySet_of_pow_smul_eq_zero_of_torsionClass_inv_mulVec_eq_zero`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/08-mem_torsionBySet_of_pow_smul_eq_zero_of_torsionClass_inv_mul.md#frag-07db0e61) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`pow_pow_mem_localCongruence`](../../../Weil/Unramified/HeckeGL.lean/07-pow_pow_mem_localCongruence.md#frag-722ac363) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`mul_mul_mem_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/15-mul_mul_mem_basicDoubleCoset.md#frag-fb05d67d) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`v_mul_inv_le_one_iff`](../../../Weil/Unramified/HeckeGL.lean/16-v_mul_inv_le_one_iff.md#frag-f1bb862f) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 <!-- /frag:links -->
 
 <a id="frag-5f60e1f1"></a>
 ## 1 · `New.v_matrix_mul_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d67a63a9e053 noted=d67a63a9e053 -->

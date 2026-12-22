@@ -41,8 +41,8 @@ content_hash: 9c8d149830bb
 - [`smul_algebraMap_eq_algebraMap_smul`](../../../General/Algebra/AdicCompletion.lean/22-smul_algebraMap_eq_algebraMap_smul-and-1-more.md#frag-a7ee6c14) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`BPlus.iterate_frobEnd_algebraMap`](../CrystallineRings.lean/34-BPlus.iterate_frobEnd_algebraMap.md#frag-1be278f7) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`Bmax.exists_padic_eq_of_frobEnd_fixed`](../../Crystalline/FixedRatios.lean/03-Bmax.exists_padic_eq_of_frobEnd_fixed.md#frag-767ddb96) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
+- [`BPlus.iterate_frobEnd_algebraMap`](../CrystallineRings.lean/34-BPlus.iterate_frobEnd_algebraMap.md#frag-1be278f7) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`New.Period.exists_Ainf_eq_of_contraction`](../CrystallineRings.lean/53-New.Period.exists_Ainf_eq_of_contraction.md#frag-8b9a52b8) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`exists_tPeriod`](../DeRhamPeriods.lean/07-exists_tPeriod.md#frag-9fb4ef35) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 <!-- /frag:links -->
@@ -51,7 +51,7 @@ content_hash: 9c8d149830bb
 ## 1 · `frobEnd_algebraMap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=58321ed1662c noted=58321ed1662c -->

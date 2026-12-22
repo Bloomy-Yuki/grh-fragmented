@@ -50,7 +50,7 @@ content_hash: 76189773e9f0
 ## 1 · `volume_Ô` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=120888d6c5e6 noted=120888d6c5e6 -->

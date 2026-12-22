@@ -38,43 +38,43 @@ content_hash: e61c6511a925
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`blockInlGL`](../../../../New/Determinant/Chain/SquareLaw.lean/10-blockInlGL.md#frag-020b8bd2) · `src/New/Determinant/Chain/SquareLaw.lean`
-- [`sum_vecAtPoint`, `sum_mem_Gamma`](../RationalPoints.lean/12-sum_vecAtPoint-and-3-more.md#frag-036c1389) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
-- [`stdClassSum_gramForm_eq_zero_of_rank_one`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/11-stdClassSum_gramForm_eq_zero_of_rank_one.md#frag-0566a8f3) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`ratCoordMatrix_inclX`](../../../Weil/Periods/Grading.lean/08-ratCoordMatrix_inclX.md#frag-07a2f4e0) · `src/Lib/Weil/Periods/Grading.lean`
-- [`zeroTerm_splitting_tripleWeil`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/50-zeroTerm_splitting_tripleWeil.md#frag-12956168) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`ratCoordMatrix_sum`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/33-ratCoordMatrix_sum.md#frag-1368ae2a) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`lineTermBasis`](../../../SiegelWeil/Tower/LineTerms.lean/13-lineTermSplitting-and-1-more.md#frag-1865a3e2) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
-- [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-2552c71f) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`U.sum`](23-reindexGL-and-4-more.md#frag-34418871)
-- [`exists_firstCols_eq_mul`](../../../General/LinearAlgebra/PartnerAlgebra.lean/13-exists_firstCols_eq_mul.md#frag-3d1ea136) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
-- [`thetaTerm_stdRowDatum_eq`](../../../../New/Determinant/Exchange/LargeTriple.lean/23-thetaTerm_stdRowDatum_eq.md#frag-45e662d5) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`instance : IsBaseAdapted (removePlanes p V)`](../../../Weil/MixedModel/AdaptedSplitting.lean/05-instance-IsBaseAdapted-removePlanes-p-V.md#frag-53a62833) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
-- [`exists_sum_matrixFourier_nextDatum_eq`](../../../../New/Determinant/Chain/SquareLaw.lean/21-exists_sum_matrixFourier_nextDatum_eq.md#frag-5965cc58) · `src/New/Determinant/Chain/SquareLaw.lean`
-- [`stdClassSum_gramForm_eq_zero_of_mem_falseLiftsAt`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/47-stdClassSum_gramForm_eq_zero_of_mem_falseLiftsAt.md#frag-6316c1a6) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`sum_ratEmbed`](../RationalPoints.lean/11-sum_ratEmbed.md#frag-637ca5c1) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
-- [`sumGL`](../../../../New/Determinant/AuxiliaryForms/Turns.lean/05-oldMatrix-and-9-more.md#frag-63dd4af5) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`atRealPlace_inv_sum_mul_fromRows`](../../../../New/Determinant/Exchange/RealVectors.lean/22-atRealPlace_inv_sum_mul_fromRows.md#frag-669e5e30) · `src/New/Determinant/Exchange/RealVectors.lean`
-- [`glMultiplier_fromBlocks`](../../../Weil/Construction/FiniteMultiplier.lean/46-glMultiplier_fromBlocks.md#frag-7b30207c) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
-- [`map_block_eq_blockGL`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/03-map_block_eq_blockGL.md#frag-875e20da) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
-- [`exists_triangleRep_triangleLift_eq_smul`](../../../../New/Determinant/Chain/TriangleLifts.lean/20-exists_triangleRep_triangleLift_eq_smul.md#frag-958b4e6b) · `src/New/Determinant/Chain/TriangleLifts.lean`
-- [`exists_hyperbolic_levi_multiplier_nonneg`](../../../Weil/MixedModel/ThetaInvariance.lean/04-exists_hyperbolic_levi_multiplier_nonneg.md#frag-97c3fdec) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`sum`](37-sum-and-1-more.md#frag-a22aef26)
-- [`exists_blockSumOne_mul_mem_stdLevel`](../../../../New/Determinant/Exchange/LargeTriple.lean/16-exists_blockSumOne_mul_mem_stdLevel.md#frag-a4e1fed1) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`theta_boxProd_source`](../../../Weil/DualPair/FiniteAction.lean/16-homSigns_sum_source-and-2-more.md#frag-b8ce9a18) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`exists_integral_thetaTerm_eq_of_periods`](../../../../New/Determinant/Exchange/LargeTriple.lean/32-exists_integral_thetaTerm_eq_of_periods.md#frag-bacfd4be) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`algFormRep_conj_block_apply_eq_self`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/12-algFormRep_conj_block_apply_eq_self.md#frag-d2a7dc04) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`stdClassSum_gramForm_kernelVector_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/07-stdClassSum_gramForm_kernelVector_eq_zero.md#frag-d76b5a65) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`stdClassSum_gramForm_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/06-stdClassSum_gramForm_eq_zero.md#frag-dd710802) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`sum_ratEmbed`](../RationalPoints.lean/11-sum_ratEmbed.md#frag-637ca5c1) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
+- [`sum_vecAtPoint`, `sum_mem_Gamma`](../RationalPoints.lean/12-sum_vecAtPoint-and-3-more.md#frag-036c1389) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
+- [`exists_firstCols_eq_mul`](../../../General/LinearAlgebra/PartnerAlgebra.lean/13-exists_firstCols_eq_mul.md#frag-3d1ea136) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
+- [`lineTermBasis`](../../../SiegelWeil/Tower/LineTerms.lean/13-lineTermSplitting-and-1-more.md#frag-1865a3e2) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`reindexGL_blockGL_mem_intGL`](../../../Weil/Construction/FiniteMultiplier.lean/45-reindexGL_blockGL_mem_intGL.md#frag-fc489281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`glMultiplier_fromBlocks`](../../../Weil/Construction/FiniteMultiplier.lean/46-glMultiplier_fromBlocks.md#frag-7b30207c) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`theta_boxProd_source`](../../../Weil/DualPair/FiniteAction.lean/16-homSigns_sum_source-and-2-more.md#frag-b8ce9a18) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`instance : IsBaseAdapted (removePlanes p V)`](../../../Weil/MixedModel/AdaptedSplitting.lean/05-instance-IsBaseAdapted-removePlanes-p-V.md#frag-53a62833) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`exists_hyperbolic_levi_multiplier_nonneg`](../../../Weil/MixedModel/ThetaInvariance.lean/04-exists_hyperbolic_levi_multiplier_nonneg.md#frag-97c3fdec) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`ratCoordMatrix_inclX`](../../../Weil/Periods/Grading.lean/08-ratCoordMatrix_inclX.md#frag-07a2f4e0) · `src/Lib/Weil/Periods/Grading.lean`
+- [`sumGL`](../../../../New/Determinant/AuxiliaryForms/Turns.lean/05-oldMatrix-and-9-more.md#frag-63dd4af5) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`blockInlGL`](../../../../New/Determinant/Chain/SquareLaw.lean/10-blockInlGL.md#frag-020b8bd2) · `src/New/Determinant/Chain/SquareLaw.lean`
+- [`exists_sum_matrixFourier_nextDatum_eq`](../../../../New/Determinant/Chain/SquareLaw.lean/21-exists_sum_matrixFourier_nextDatum_eq.md#frag-5965cc58) · `src/New/Determinant/Chain/SquareLaw.lean`
+- [`exists_triangleRep_triangleLift_eq_smul`](../../../../New/Determinant/Chain/TriangleLifts.lean/20-exists_triangleRep_triangleLift_eq_smul.md#frag-958b4e6b) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`exists_blockSumOne_mul_mem_stdLevel`](../../../../New/Determinant/Exchange/LargeTriple.lean/16-exists_blockSumOne_mul_mem_stdLevel.md#frag-a4e1fed1) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`thetaTerm_stdRowDatum_eq`](../../../../New/Determinant/Exchange/LargeTriple.lean/23-thetaTerm_stdRowDatum_eq.md#frag-45e662d5) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`exists_integral_thetaTerm_eq_of_periods`](../../../../New/Determinant/Exchange/LargeTriple.lean/32-exists_integral_thetaTerm_eq_of_periods.md#frag-bacfd4be) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`atRealPlace_inv_sum_mul_fromRows`](../../../../New/Determinant/Exchange/RealVectors.lean/22-atRealPlace_inv_sum_mul_fromRows.md#frag-669e5e30) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`map_block_eq_blockGL`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/03-map_block_eq_blockGL.md#frag-875e20da) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`stdClassSum_gramForm_eq_zero_of_mem_falseLiftsAt`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/47-stdClassSum_gramForm_eq_zero_of_mem_falseLiftsAt.md#frag-6316c1a6) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`stdClassSum_gramForm_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/06-stdClassSum_gramForm_eq_zero.md#frag-dd710802) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`stdClassSum_gramForm_kernelVector_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/07-stdClassSum_gramForm_kernelVector_eq_zero.md#frag-d76b5a65) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`stdClassSum_gramForm_eq_zero_of_rank_one`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/11-stdClassSum_gramForm_eq_zero_of_rank_one.md#frag-0566a8f3) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`algFormRep_conj_block_apply_eq_self`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/12-algFormRep_conj_block_apply_eq_self.md#frag-d2a7dc04) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`stdClassSum_period_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/13-stdClassSum_period_eq_zero.md#frag-ffd45bbb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-2552c71f) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`ratCoordMatrix_sum`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/33-ratCoordMatrix_sum.md#frag-1368ae2a) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`zeroTerm_splitting_tripleWeil`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/50-zeroTerm_splitting_tripleWeil.md#frag-12956168) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 <!-- /frag:links -->
 
 <a id="frag-51bb7796"></a>
 ## 1 · `blockGL` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bda936204656 noted=bda936204656 -->

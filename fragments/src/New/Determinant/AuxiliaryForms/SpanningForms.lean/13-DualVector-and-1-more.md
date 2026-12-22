@@ -45,13 +45,13 @@ content_hash: 303714e3dbb8
 - [`isHCParam_lastPathColumns`](../LastPath.lean/13-isLiftWeight_lastPathColumns-and-2-more.md#frag-e3b15734) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 
 **Used by:**
-- [`exists_lowerChain_integral_and_weylNormSq_le`](26-exists_lowerChain_integral_and_weylNormSq_le.md#frag-0f4792eb)
-- [`weylNormSq_le_of_dualPairing`](18-weylNormSq_le_of_dualPairing.md#frag-4a262c74)
+- [`weylNormSq_le_of_dualPairing`](18-weylNormSq_le_of_dualPairing.md#frag-b8854393)
 - [`lastPathDelta`](19-lastPathDelta-and-1-more.md#frag-66559ec2)
 - [`integral_lastPathConjDelta_mul`](22-integral_lastPathConjDelta_mul.md#frag-c2b8d46b)
 - [`exists_dualPairing_eq_mul_lastPathPeriod`](25-exists_dualPairing_eq_mul_lastPathPeriod.md#frag-f53e87a6)
-- [`mem_embValRing_of_dualPairing_eq_dualHook_mul`](17-mem_embValRing_of_dualPairing_eq_dualHook_mul.md#frag-335be37d)
+- [`exists_lowerChain_integral_and_weylNormSq_le`](26-exists_lowerChain_integral_and_weylNormSq_le.md#frag-0f4792eb)
 - [`isDualPairing_dualPairing`](14-isDualPairing_dualPairing.md#frag-856d8fb8)
+- [`mem_embValRing_of_dualPairing_eq_dualHook_mul`](17-mem_embValRing_of_dualPairing_eq_dualHook_mul.md#frag-335be37d)
 <!-- /frag:links -->
 
 <a id="frag-ce061f77"></a>

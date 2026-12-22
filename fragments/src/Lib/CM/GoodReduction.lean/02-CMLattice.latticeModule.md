@@ -41,34 +41,34 @@ content_hash: a10003cb1a04
 - [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
-- [`CMLattice.complex_multiplication_theta`](../ChowlaSelberg.lean/09-CMLattice.complex_multiplication_theta.md#frag-0af3da56) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`CMLattice.exists_latticeModule_eq_scaledIdeal`](12-CMLattice.exists_latticeModule_eq_scaledIdeal.md#frag-147d82bb)
-- [`theta_eq_of_latticeModule_eq`](../FiniteLattices.lean/09-theta_eq_of_latticeModule_eq.md#frag-1896cab2) · `src/Lib/CM/FiniteLattices.lean`
-- [`exists_quadInt_of_twistedTranslate_theta_eq_zero`](../ConjugateCurve.lean/28-exists_quadInt_of_twistedTranslate_theta_eq_zero.md#frag-1b04d3e8) · `src/Lib/CM/ConjugateCurve.lean`
-- [`IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul`](../FiniteLattices.lean/06-IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul.md#frag-35c309bb) · `src/Lib/CM/FiniteLattices.lean`
-- [`mul_mem_iff_of_halfIdeal`](33-mul_mem_iff_of_halfIdeal.md#frag-3b412a5e)
-- [`IsInClass.exists_eq_scaledIdeal_mul`](37-IsInClass.exists_eq_scaledIdeal_mul.md#frag-428d3591)
-- [`CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta`](../ChowlaSelberg.lean/07-CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta.md#frag-4b0da0e2) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`CMLattice.exists_latticeModule_eq_scaledIdeal_sq`](../ChowlaSelberg.lean/06-CMLattice.exists_latticeModule_eq_scaledIdeal_sq.md#frag-5bf53b0b) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`QuadField.latticeEquiv`](14-QuadField.latticeEquiv.md#frag-69705fff)
-- [`CMLattice.prod_area_mul_norm_disc_galConjugate`](../ChowlaSelberg.lean/19-CMLattice.prod_area_mul_norm_disc_galConjugate.md#frag-6adf6815) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`IsInClass`](35-IsInClass.md#frag-76672bc9)
-- [`CMLattice.latticeModule_galConjugate_eq_mul`](../ChowlaSelberg.lean/15-CMLattice.latticeModule_galConjugate_eq_mul.md#frag-77556591) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`area_eq_of_latticeModule_eq`](../FiniteLattices.lean/08-area_eq_of_latticeModule_eq.md#frag-79ad274d) · `src/Lib/CM/FiniteLattices.lean`
-- [`finite_range_latticeModule`](../FiniteLattices.lean/07-finite_range_latticeModule.md#frag-7a67157b) · `src/Lib/CM/FiniteLattices.lean`
-- [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-96b1e3bd)
-- [`QuadField.area_eq_of_eq_scaledIdeal`](15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-b3078424)
-- [`exists_taylorVia_twistedTranslate_theta`](../ConjugateCurve.lean/30-exists_taylorVia_twistedTranslate_theta.md#frag-c78887ac) · `src/Lib/CM/ConjugateCurve.lean`
+- [`CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta`](../ChowlaSelberg.lean/07-CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta.md#frag-4b0da0e2) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`CMLattice.complex_multiplication_theta`](../ChowlaSelberg.lean/09-CMLattice.complex_multiplication_theta.md#frag-0af3da56) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`CMLattice.scaledIdeal_map_mul_galConjugate_le`](../ChowlaSelberg.lean/14-CMLattice.scaledIdeal_map_mul_galConjugate_le.md#frag-dec3432d) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`CMLattice.exists_latticeModule_eq_scaledIdeal_mul`](13-CMLattice.exists_latticeModule_eq_scaledIdeal_mul.md#frag-e37c4b1b)
+- [`CMLattice.latticeModule_galConjugate_eq_mul`](../ChowlaSelberg.lean/15-CMLattice.latticeModule_galConjugate_eq_mul.md#frag-77556591) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`CMLattice.prod_area_mul_norm_disc_galConjugate`](../ChowlaSelberg.lean/19-CMLattice.prod_area_mul_norm_disc_galConjugate.md#frag-6adf6815) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`exists_quadInt_of_twistedTranslate_theta_eq_zero`](../ConjugateCurve.lean/28-exists_quadInt_of_twistedTranslate_theta_eq_zero.md#frag-1b04d3e8) · `src/Lib/CM/ConjugateCurve.lean`
+- [`exists_taylorVia_twistedTranslate_theta`](../ConjugateCurve.lean/30-exists_taylorVia_twistedTranslate_theta.md#frag-c78887ac) · `src/Lib/CM/ConjugateCurve.lean`
+- [`IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul`](../FiniteLattices.lean/06-IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul.md#frag-77eeb38c) · `src/Lib/CM/FiniteLattices.lean`
+- [`finite_range_latticeModule`](../FiniteLattices.lean/07-finite_range_latticeModule.md#frag-7a67157b) · `src/Lib/CM/FiniteLattices.lean`
+- [`area_eq_of_latticeModule_eq`](../FiniteLattices.lean/08-area_eq_of_latticeModule_eq.md#frag-79ad274d) · `src/Lib/CM/FiniteLattices.lean`
+- [`theta_eq_of_latticeModule_eq`](../FiniteLattices.lean/09-theta_eq_of_latticeModule_eq.md#frag-fa491425) · `src/Lib/CM/FiniteLattices.lean`
 - [`exists_norm_twistedTranslate_theta_le`](../FiniteLattices.lean/10-exists_norm_twistedTranslate_theta_le.md#frag-fa8e8b75) · `src/Lib/CM/FiniteLattices.lean`
+- [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-96b1e3bd)
+- [`CMLattice.exists_latticeModule_eq_scaledIdeal`](12-CMLattice.exists_latticeModule_eq_scaledIdeal.md#frag-d02ee383)
+- [`CMLattice.exists_latticeModule_eq_scaledIdeal_mul`](13-CMLattice.exists_latticeModule_eq_scaledIdeal_mul.md#frag-e37c4b1b)
+- [`QuadField.latticeEquiv`](14-QuadField.latticeEquiv.md#frag-69705fff)
+- [`QuadField.area_eq_of_eq_scaledIdeal`](15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-b3078424)
+- [`mul_mem_iff_of_halfIdeal`](33-mul_mem_iff_of_halfIdeal.md#frag-3b412a5e)
+- [`IsInClass`](35-IsInClass.md#frag-76672bc9)
+- [`IsInClass.exists_eq_scaledIdeal_mul`](37-IsInClass.exists_eq_scaledIdeal_mul.md#frag-428d3591)
 <!-- /frag:links -->
 
 <a id="frag-6a5fcd20"></a>
 ## 1 · `CMLattice.latticeModule` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f72a6b83f65c noted=f72a6b83f65c -->

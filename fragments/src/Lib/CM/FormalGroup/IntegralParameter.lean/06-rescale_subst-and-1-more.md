@@ -41,15 +41,15 @@ content_hash: e98655a17989
 - [`seriesToCp_eq_map`, `constantCoeff_seriesToCp`](02-seriesToCp_eq_map-and-3-more.md#frag-5f3c9b5d)
 
 **Used by:**
-- [`congruencePart_subst`](24-congruencePart_subst.md#frag-2f46f428)
-- [`prod_rescale_theta_mem`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/23-prod_rescale_theta_mem.md#frag-30b4c979) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
-- [`expSubst_sub_rescale_eq`](../../Integrality/LogTheta.lean/12-expSubst_sub_rescale_eq.md#frag-3fec045b) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`exists_scaled_formalParam`](../FormalParameter.lean/09-exists_scaled_formalParam.md#frag-50111827) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
-- [`reducedOrder_rescale`](../InseparableDegree.lean/13-reducedOrder_rescale.md#frag-6e52fd26) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
-- [`rescale_mem_range_seriesToCp`](../FormalParameter.lean/10-rescale_mem_range_seriesToCp.md#frag-a5c60edc) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
-- [`exists_rescale_theta_eq_mul_expSubst`](../../../../New/Derivatives/FormalGroup/Exponent.lean/16-exists_rescale_theta_eq_mul_expSubst.md#frag-c0dbd609) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`expSubst_rescale_sub_mem_of_pow_eq_one`](../FormalParameter.lean/03-expSubst_rescale_sub_mem_of_pow_eq_one.md#frag-db0cbc85) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`exists_scaled_formalParam`](../FormalParameter.lean/09-exists_scaled_formalParam.md#frag-50111827) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`rescale_mem_range_seriesToCp`](../FormalParameter.lean/10-rescale_mem_range_seriesToCp.md#frag-a5c60edc) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`reducedOrder_rescale`](../InseparableDegree.lean/13-reducedOrder_rescale.md#frag-6e52fd26) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
 - [`rescale_mem`](14-rescale_mem.md#frag-e3fa2e2c)
+- [`congruencePart_subst`](24-congruencePart_subst.md#frag-2f46f428)
+- [`expSubst_sub_rescale_eq`](../../Integrality/LogTheta.lean/12-expSubst_sub_rescale_eq.md#frag-3fec045b) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`exists_rescale_theta_eq_mul_expSubst`](../../../../New/Derivatives/FormalGroup/Exponent.lean/16-exists_rescale_theta_eq_mul_expSubst.md#frag-c0dbd609) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`prod_rescale_theta_mem`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/23-prod_rescale_theta_mem.md#frag-30b4c979) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
 - [`of_mem`](12-of_mem.md#frag-193c382b)
 <!-- /frag:links -->
 

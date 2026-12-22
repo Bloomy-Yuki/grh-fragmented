@@ -41,15 +41,15 @@ content_hash: bf202782c907
 - [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
 **Used by:**
-- [`forall_mem_U_stepBack_of_lt_one`](../SafeMoves.lean/28-forall_mem_U_stepBack_of_lt_one.md#frag-1a1cd19a) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`SidePairing.isScaledCupCoboundary_of_stops`](../SafeMoves.lean/26-SidePairing.isScaledCupCoboundary_of_stops.md#frag-d53fcf1c) · `src/New/Congruences/Lifting/SafeMoves.lean`
+- [`forall_mem_U_stepBack_of_lt_one`](../SafeMoves.lean/28-forall_mem_U_stepBack_of_lt_one.md#frag-1a1cd19a) · `src/New/Congruences/Lifting/SafeMoves.lean`
 <!-- /frag:links -->
 
 <a id="frag-4ff3d0de"></a>
 ## 1 · `stepBack_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=86e84d8c9806 noted=86e84d8c9806 -->

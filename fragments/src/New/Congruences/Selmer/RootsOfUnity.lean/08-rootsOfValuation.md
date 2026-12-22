@@ -40,19 +40,19 @@ content_hash: 24e792fd46b5
 - [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
-- [`ellVal_eval_add_card_mul`](11-ellVal_eval_add_card_mul.md#frag-447bd2ea)
-- [`exists_rootOfUnity_eval_le_gaussVal_add`](19-exists_rootOfUnity_eval_le_gaussVal_add.md#frag-8977668f)
-- [`sum_card_rootsOfValuation_mul_le`](13-sum_card_rootsOfValuation_mul_le.md#frag-8fe5bded)
-- [`card_rootsOfValuation_mul`](10-card_rootsOfValuation_mul.md#frag-a5693a17)
-- [`exists_card_rootsOfValuation_mul_le`](14-exists_card_rootsOfValuation_mul_le.md#frag-a6bf87ed)
 - [`ellVal_of_mem_rootsOfValuation`](09-ellVal_of_mem_rootsOfValuation.md#frag-dc49998a)
+- [`card_rootsOfValuation_mul`](10-card_rootsOfValuation_mul.md#frag-a5693a17)
+- [`ellVal_eval_add_card_mul`](11-ellVal_eval_add_card_mul.md#frag-66a2236a)
+- [`sum_card_rootsOfValuation_mul_le`](13-sum_card_rootsOfValuation_mul_le.md#frag-8fe5bded)
+- [`exists_card_rootsOfValuation_mul_le`](14-exists_card_rootsOfValuation_mul_le.md#frag-a6bf87ed)
+- [`exists_rootOfUnity_eval_le_gaussVal_add`](19-exists_rootOfUnity_eval_le_gaussVal_add.md#frag-8977668f)
 <!-- /frag:links -->
 
 <a id="frag-7b395f6f"></a>
 ## 1 · `rootsOfValuation` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=24edcf71dc58 noted=24edcf71dc58 -->

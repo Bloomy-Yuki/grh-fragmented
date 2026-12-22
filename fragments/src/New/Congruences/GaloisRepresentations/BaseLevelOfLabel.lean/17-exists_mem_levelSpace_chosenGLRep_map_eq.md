@@ -57,7 +57,7 @@ content_hash: 85888217ae1b
 ## 1 · `exists_mem_levelSpace_chosenGLRep_map_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=58f78de4b8cd noted=58f78de4b8cd -->

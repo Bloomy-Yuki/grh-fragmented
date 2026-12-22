@@ -49,8 +49,8 @@ content_hash: a9b772357057
 - [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`IsLocalGalois.exists_valuation_pow_inertia_index`](../TameInertia.lean/06-IsLocalGalois.exists_valuation_pow_inertia_index.md#frag-210b8768) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-7144f842) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`IsLocalGalois.exists_valuation_pow_inertia_index`](../TameInertia.lean/06-IsLocalGalois.exists_valuation_pow_inertia_index.md#frag-210b8768) · `src/Lib/ClassField/Places/TameInertia.lean`
 <!-- /frag:links -->
 
 <a id="frag-12c3bbd2"></a>

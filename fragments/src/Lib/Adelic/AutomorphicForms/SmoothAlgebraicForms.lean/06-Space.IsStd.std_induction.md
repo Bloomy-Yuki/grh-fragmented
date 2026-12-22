@@ -48,7 +48,7 @@ content_hash: d0185bc64d98
 ## 1 · `Space.IsStd.std_induction` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f48ac4152013 noted=f48ac4152013 -->

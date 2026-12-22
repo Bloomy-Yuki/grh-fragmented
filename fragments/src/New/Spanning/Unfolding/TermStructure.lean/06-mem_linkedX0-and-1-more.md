@@ -45,12 +45,12 @@ content_hash: 2750bfba8e38
 - [`colSpan_fromCols`](../Link.lean/18-colSpan_fromCols.md#frag-9ea8886e) · `src/New/Spanning/Unfolding/Link.lean`
 
 **Used by:**
-- [`mem_commonLink`](20-mem_commonLink.md#frag-18f6f4a8)
-- [`HasCellRank.linkedX₀_eq_top`](26-HasCellRank.linkedX0_eq_top.md#frag-2358388d)
-- [`commonLink_le_linkedX₀_inf`](21-commonLink_self-and-1-more.md#frag-38f14eb5)
-- [`range_framePerpToX₀`](13-range_framePerpToX0.md#frag-872fc46d)
 - [`linkVectors_mulVec_eq_zero_iff`](../../RemainingTerms/LinkVectors.lean/04-linkVectors_mulVec_eq_zero_iff.md#frag-8c7377e5) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
 - [`exists_lift_mem_linkedX₀_iff_exists_orthogonal`](../../RemainingTerms/LinkVectors.lean/11-exists_lift_mem_linkedX0_iff_exists_orthogonal.md#frag-958059ee) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
+- [`range_framePerpToX₀`](13-range_framePerpToX0.md#frag-872fc46d)
+- [`mem_commonLink`](20-mem_commonLink.md#frag-18f6f4a8)
+- [`commonLink_le_linkedX₀_inf`](21-commonLink_self-and-1-more.md#frag-38f14eb5)
+- [`HasCellRank.linkedX₀_eq_top`](26-HasCellRank.linkedX0_eq_top.md#frag-2358388d)
 - [`mem_framePerp_iff_orthogonal`](07-mem_framePerp_iff_orthogonal.md#frag-08e608cb)
 - [`finrank_frameSum_add_finrank_framePerp`](28-finrank_frameSum_add_finrank_framePerp.md#frag-30ee9fc1)
 <!-- /frag:links -->

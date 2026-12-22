@@ -46,15 +46,15 @@ content_hash: df4c1d3bfcb8
 - [`substitutionLetterMatrix_map`](07-substitutionLetterMatrix_map.md#frag-0a739d65)
 
 **Used by:**
-- [`letterRep_mul_frobContraction`](../AveragingMap.lean/13-letterRep_mul_frobContraction.md#frag-1730345d) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
 - [`frobContraction_evalAtOne`](../AveragingMap.lean/12-frobContraction_evalAtOne.md#frag-fca8d173) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`letterRep_mul_frobContraction`](../AveragingMap.lean/13-letterRep_mul_frobContraction.md#frag-1730345d) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-d1f9be38"></a>
 ## 1 · `substitutionOperator_map_eq_conj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ac4493335c62 noted=ac4493335c62 -->

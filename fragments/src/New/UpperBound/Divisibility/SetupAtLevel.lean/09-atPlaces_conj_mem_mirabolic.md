@@ -51,9 +51,9 @@ content_hash: 4353598018af
 - [`lastBasisVector`](../../Objects/LiftLawsModuloN.lean/11-diagNInv-and-2-more.md#frag-1a360044) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 
 **Used by:**
+- [`colengthDvd_integralFormsAt_diagPointN`](../ColengthAtLevel.lean/09-colengthDvd_integralFormsAt_diagPointN.md#frag-5e2268a7) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
 - [`upOperator_mem_sourceForm`](13-upOperator_mem_sourceForm.md#frag-25494853)
 - [`omega_schrodingerOpAtN_directDatum`](../ValuationAtLevel.lean/16-omega_schrodingerOpAtN_directDatum.md#frag-3c026d10) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`colengthDvd_integralFormsAt_diagPointN`](../ColengthAtLevel.lean/09-colengthDvd_integralFormsAt_diagPointN.md#frag-5e2268a7) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-94712efc"></a>

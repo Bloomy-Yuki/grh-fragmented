@@ -42,24 +42,24 @@ content_hash: 8b50b1549ef6
 - [`algebraGenericRing`](04-EmbeddedInQpBar-and-2-more.md#frag-74c2c775)
 
 **Used by:**
-- [`PadicTest.perfectRing_quotient_tiltNearZeros`](../../Primitive/PeriodCoefficients.lean/21-PadicTest.perfectRing_quotient_tiltNearZeros.md#frag-1682d10f) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`genericAlg`](21-genericAlg.md#frag-281dd77c)
-- [`PadicTest.nearZeros`](../../Primitive/PeriodCoefficients.lean/15-PadicTest.nearZeros.md#frag-345a5636) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`genericTest`](22-genericTest.md#frag-618015bf)
-- [`PadicTest.le_ker_of_tiltNearZeros_le_ker`](../../Primitive/PeriodCoefficients.lean/20-PadicTest.le_ker_of_tiltNearZeros_le_ker.md#frag-645c76bb) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`thickeningProj_mapThickening`](19-thickeningProj_mapThickening.md#frag-67ba5cb5)
-- [`tiltTheory`](../../Primitive/PeriodCoefficients.lean/23-tiltTheory.md#frag-b101fe2c) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`mapThickening_uniqueLift`](20-mapThickening_uniqueLift.md#frag-b8f22071)
-- [`map_mulMu`](31-map_mulMu.md#frag-d989e4ea)
 - [`mapGeneric_algebraMap`](17-mapGeneric_algebraMap.md#frag-e5094e88)
+- [`thickeningProj_mapThickening`](19-thickeningProj_mapThickening.md#frag-67ba5cb5)
+- [`mapThickening_uniqueLift`](20-mapThickening_uniqueLift.md#frag-b8f22071)
+- [`genericAlg`](21-genericAlg.md#frag-281dd77c)
+- [`genericTest`](22-genericTest.md#frag-618015bf)
 - [`exists_periodAlg_iso_genericAlg`](24-exists_periodAlg_iso_genericAlg.md#frag-f561851e)
+- [`map_mulMu`](31-map_mulMu.md#frag-d989e4ea)
+- [`PadicTest.nearZeros`](../../Primitive/PeriodCoefficients.lean/15-PadicTest.nearZeros.md#frag-345a5636) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`PadicTest.le_ker_of_tiltNearZeros_le_ker`](../../Primitive/PeriodCoefficients.lean/20-PadicTest.le_ker_of_tiltNearZeros_le_ker.md#frag-8a0a196a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`PadicTest.perfectRing_quotient_tiltNearZeros`](../../Primitive/PeriodCoefficients.lean/21-PadicTest.perfectRing_quotient_tiltNearZeros.md#frag-1682d10f) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`tiltTheory`](../../Primitive/PeriodCoefficients.lean/23-tiltTheory.md#frag-b101fe2c) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-9c4caab2"></a>
 ## 1 · `mapGeneric` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2dcd7659288d noted=2dcd7659288d -->

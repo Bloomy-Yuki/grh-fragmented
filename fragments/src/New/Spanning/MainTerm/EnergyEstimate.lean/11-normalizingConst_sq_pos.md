@@ -52,7 +52,7 @@ content_hash: 504db91454d5
 ## 1 · `normalizingConst_sq_pos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a83832a63deb noted=a83832a63deb -->

@@ -41,35 +41,35 @@ content_hash: ecd7baaf88a3
 - [`Gp`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
-- [`normalisedJumps_eq_map_hcParameter`](../../GaloisRepresentations/BaseLevelOfLabel.lean/11-normalisedJumps_eq_map_hcParameter.md#frag-16efd6d8) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`lt_natAbs_of_abs_add_liftWeight_le`](04-lt_natAbs_of_abs_add_liftWeight_le.md#frag-1e9d130c)
-- [`normalisedJumps_eq_range_add_map`](../../GaloisRepresentations/BaseLevelOfLabel.lean/12-normalisedJumps_eq_range_add_map.md#frag-20eb3fd4) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`countP_low_weights_descentPair`](../../GaloisRepresentations/RowsFromEigensystems.lean/05-countP_low_weights_descentPair.md#frag-2d9880c7) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`isMainSummandWeights_mainPair`](../../GaloisRepresentations/RowsFromEigensystems.lean/08-isMainSummandWeights_mainPair.md#frag-47fda291) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`normalisedJumps_eq_map_hcParameter`](../../GaloisRepresentations/BaseLevelOfLabel.lean/11-normalisedJumps_eq_map_hcParameter.md#frag-8ca84ee1) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`normalisedJumps_eq_range_add_map`](../../GaloisRepresentations/BaseLevelOfLabel.lean/12-normalisedJumps_eq_range_add_map.md#frag-8c08fbee) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`cmSign_star`](../../GaloisRepresentations/RowsFromEigensystems.lean/02-cmSign_star.md#frag-4de84a52) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`countP_low_weights_descentPair`](../../GaloisRepresentations/RowsFromEigensystems.lean/05-countP_low_weights_descentPair.md#frag-2d9880c7) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`isMainSummandWeights_descentPair`](../../GaloisRepresentations/RowsFromEigensystems.lean/06-isMainSummandWeights_descentPair.md#frag-d7ff93e2) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`isMainSummandWeights_mainPair`](../../GaloisRepresentations/RowsFromEigensystems.lean/08-isMainSummandWeights_mainPair.md#frag-47fda291) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`IsRepOfType.isMainSummandLike_twistByChar`](../../GaloisRepresentations/RowsFromEigensystems.lean/10-IsRepOfType.isMainSummandLike_twistByChar.md#frag-69019aa0) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`exists_isMainSummand_of_isRepOfType`](../../GaloisRepresentations/RowsFromEigensystems.lean/13-exists_isMainSummand_of_isRepOfType.md#frag-6a206ae4) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`map_jumps_sub_eq_map_targetParameter`](../../GaloisRepresentations/RowsFromEigensystems.lean/14-map_jumps_sub_eq_map_targetParameter.md#frag-82df9650) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`cmSign_eq_of_mem_bPlaces`](11-cmSign_eq_of_mem_bPlaces.md#frag-a8f643f3)
-- [`New.Selmer.eventually_exists_lettersReadThick`](../CrystallineDefect.lean/09-New.Selmer.eventually_exists_lettersReadThick.md#frag-b6f4e7d7) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`map_zeta_eq_zpow_cmSign`](08-map_zeta_eq_zpow_cmSign.md#frag-be7f27fa)
+- [`map_jumps_sub_eq_map_targetParameter`](../../GaloisRepresentations/RowsFromEigensystems.lean/14-map_jumps_sub_eq_map_targetParameter.md#frag-e835f0bc) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`IsMainSummandWeights`](03-IsMainSummandWeights.md#frag-f77024af)
+- [`lt_natAbs_of_abs_add_liftWeight_le`](04-lt_natAbs_of_abs_add_liftWeight_le.md#frag-1e9d130c)
 - [`map_sqrtNegDInE_eq_cmSign_mul`](07-map_sqrtNegDInE_eq_cmSign_mul.md#frag-c105217c)
+- [`map_zeta_eq_zpow_cmSign`](08-map_zeta_eq_zpow_cmSign.md#frag-de0add8e)
+- [`notMem_bPlaces_of_short_arc`](10-notMem_bPlaces_of_short_arc.md#frag-eea92b5b)
+- [`cmSign_eq_of_mem_bPlaces`](11-cmSign_eq_of_mem_bPlaces.md#frag-b8450b25)
+- [`New.Selmer.eventually_exists_lettersReadThick`](../CrystallineDefect.lean/09-New.Selmer.eventually_exists_lettersReadThick.md#frag-b6f4e7d7) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 - [`New.Selmer.normLength_dualDefect_le_defectBound_of_isTameType`](../CrystallineDefect.lean/18-New.Selmer.normLength_dualDefect_le_defectBound_of_isTameTyp.md#frag-cad0fe99) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 - [`New.Selmer.normLength_dualDefect_le_of_isSummandClass`](../CrystallineDefect.lean/19-New.Selmer.normLength_dualDefect_le_of_isSummandClass.md#frag-d413603f) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`isMainSummandWeights_descentPair`](../../GaloisRepresentations/RowsFromEigensystems.lean/06-isMainSummandWeights_descentPair.md#frag-d7ff93e2) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`notMem_bPlaces_of_short_arc`](10-notMem_bPlaces_of_short_arc.md#frag-eea92b5b)
-- [`IsMainSummandWeights`](03-IsMainSummandWeights.md#frag-f77024af)
 - [`hasJumps_localLattice_summandRep`](../../FirstOrder/TraceRelations.lean/26-hasJumps_localLattice_summandRep.md#frag-04d7c165) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`sum_index_mul_defectBound_le`](../../FirstOrder/TraceRelations.lean/27-sum_index_mul_defectBound_le.md#frag-a1cd8e36) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`eventually_exists_inClass_sum_dualDefect_le`](../../FirstOrder/TraceRelations.lean/28-eventually_exists_inClass_sum_dualDefect_le.md#frag-3cb4d27f) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`IsCompletionGroup.complexEmbeddingOf_eq_iff`](21-tateTwist_smul-and-1-more.md#frag-5d2be111)
+- [`IsCompletionGroup.index_eq_card_range`](22-IsCompletionGroup.index_eq_card_range.md#frag-af61f37e)
+- [`eq_of_complexEmbeddingOf_localChart_eq`](23-eq_of_complexEmbeddingOf_localChart_eq.md#frag-f7f9d61d)
+- [`sum_complexEmbeddingOf_le`](24-sum_complexEmbeddingOf_le.md#frag-98b22be7)
+- [`finrank_crysCocycles_eq_add_neg_jumps`](../CrystallineCocycles.lean/03-finrank_crysCocycles_eq_add_neg_jumps.md#frag-f1d72243) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq`](../CrystallineDefect.lean/06-New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq.md#frag-699f7ded) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 - [`New.Selmer.notMem_bPlaces_of_coefficientEmbedding_eq_pow`](../CrystallineDefect.lean/08-New.Selmer.notMem_bPlaces_of_coefficientEmbedding_eq_pow.md#frag-3020083e) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 - [`New.Selmer.summand_defect_le_at_place`](../CrystallineDefect.lean/20-New.Selmer.summand_defect_le_at_place.md#frag-360fb7a1) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`eventually_exists_inClass_sum_dualDefect_le`](../../FirstOrder/TraceRelations.lean/28-eventually_exists_inClass_sum_dualDefect_le.md#frag-3cb4d27f) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`eq_of_complexEmbeddingOf_localChart_eq`](23-eq_of_complexEmbeddingOf_localChart_eq.md#frag-4d1d9247)
-- [`finrank_crysCocycles_eq_add_neg_jumps`](../CrystallineCocycles.lean/03-finrank_crysCocycles_eq_add_neg_jumps.md#frag-5b3935e7) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
-- [`IsCompletionGroup.complexEmbeddingOf_eq_iff`](21-tateTwist_smul-and-1-more.md#frag-5d2be111)
-- [`New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq`](../CrystallineDefect.lean/06-New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq.md#frag-699f7ded) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`sum_complexEmbeddingOf_le`](24-sum_complexEmbeddingOf_le.md#frag-98b22be7)
-- [`sum_index_mul_defectBound_le`](../../FirstOrder/TraceRelations.lean/27-sum_index_mul_defectBound_le.md#frag-a1cd8e36) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`IsCompletionGroup.index_eq_card_range`](22-IsCompletionGroup.index_eq_card_range.md#frag-af61f37e)
 - [`complexEmbeddingAt`](../LocalLattices.lean/08-complexEmbeddingAt-and-3-more.md#frag-b10c0fef) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
 <!-- /frag:links -->
 

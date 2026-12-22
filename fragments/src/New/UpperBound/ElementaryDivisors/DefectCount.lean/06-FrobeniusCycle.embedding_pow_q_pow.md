@@ -48,7 +48,7 @@ content_hash: a13336331ac4
 ## 1 · `FrobeniusCycle.embedding_pow_q_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=78a0f48db787 noted=78a0f48db787 -->

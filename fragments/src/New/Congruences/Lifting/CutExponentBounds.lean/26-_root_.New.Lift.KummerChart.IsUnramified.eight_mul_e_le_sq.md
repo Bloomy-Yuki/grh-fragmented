@@ -47,7 +47,7 @@ content_hash: fba9ee25c378
 ## 1 · `_root_.New.Lift.KummerChart.IsUnramified.eight_mul_e_le_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d761eac9d397 noted=d761eac9d397 -->

@@ -44,8 +44,8 @@ content_hash: 71f89e83c7f0
 
 **Used by:**
 - [`exists_mem_basicDoubleCoset_residueKer_eq`](20-exists_mem_basicDoubleCoset_residueKer_eq.md#frag-3ddf7c8a)
-- [`IsMarked.exists_eq_mul_neighborDiagonal_mul`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/10-IsMarked.exists_eq_mul_neighborDiagonal_mul.md#frag-1ef9741a) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`blockScaling_mem_basicDoubleCoset`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/09-blockScaling_mem_basicDoubleCoset.md#frag-28bc22a2) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`IsMarked.exists_eq_mul_neighborDiagonal_mul`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/10-IsMarked.exists_eq_mul_neighborDiagonal_mul.md#frag-1ef9741a) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-cb9854f9"></a>

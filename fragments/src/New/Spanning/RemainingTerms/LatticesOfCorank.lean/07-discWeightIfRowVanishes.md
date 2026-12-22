@@ -45,18 +45,18 @@ content_hash: 8a4deeed19c2
 - [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
+- [`tsum_discriminant_inv_le_of_out_eq`](10-tsum_discriminant_inv_le_of_out_eq.md#frag-1540e8f9)
+- [`sum_discWeightIfRowVanishes_eq_encard_mul`](21-sum_discWeightIfRowVanishes_eq_encard_mul.md#frag-c28fb413)
+- [`exists_sum_discWeightIfRowVanishes_le`](22-exists_sum_discWeightIfRowVanishes_le.md#frag-9cd809fe)
 - [`sum_tsum_discWeightIfRowVanishes_le`](24-sum_tsum_discWeightIfRowVanishes_le.md#frag-09d0acae)
 - [`sum_discriminant_inv_le`](30-sum_discriminant_inv_le.md#frag-13f464f5)
-- [`tsum_discriminant_inv_le_of_out_eq`](10-tsum_discriminant_inv_le_of_out_eq.md#frag-1540e8f9)
-- [`exists_sum_discWeightIfRowVanishes_le`](22-exists_sum_discWeightIfRowVanishes_le.md#frag-27002228)
-- [`sum_discWeightIfRowVanishes_eq_encard_mul`](21-sum_discWeightIfRowVanishes_eq_encard_mul.md#frag-c28fb413)
 <!-- /frag:links -->
 
 <a id="frag-3ffef861"></a>
 ## 1 · `discWeightIfRowVanishes` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4606c23e4227 noted=4606c23e4227 -->

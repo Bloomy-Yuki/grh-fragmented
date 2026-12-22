@@ -42,14 +42,14 @@ content_hash: d4fac9b9a01b
 
 **Used by:**
 - [`realBoxProd_realHeisenbergOp_vacVector`](../../../SiegelWeil/Tower/TestVector.lean/14-realBoxProd_realHeisenbergOp_vacVector.md#frag-1fd80c29) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
-- [`boxProd_integrated`](../../Construction/ProductsAndTransport.lean/08-boxProd_integrated.md#frag-32f293b6) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
-- [`realBoxProd`](30-realBoxProd.md#frag-3e8ce089)
-- [`integral_thetaOnRealData_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/13-integral_thetaOnRealData_eq_zero.md#frag-4d22b69d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`isSchwartzVector_realBoxProd`](../../../../New/Determinant/Exchange/RealVectors.lean/05-isSchwartzVector_realBoxProd.md#frag-57d9d31b) · `src/New/Determinant/Exchange/RealVectors.lean`
-- [`realMultiplier_mul_integral_eq_one`](20-realMultiplier_mul_integral_eq_one.md#frag-6fb48806)
-- [`realVec_realCoordSum`](../../MixedModel/RealTheta.lean/11-realVec_realCoordSum.md#frag-7fe80271) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`slice_polyVector_apply`](../../../SiegelWeil/Tower/TestVector.lean/15-slice_polyVector_apply.md#frag-b77cfe1f) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`boxProd_integrated`](../../Construction/ProductsAndTransport.lean/08-boxProd_integrated.md#frag-32f293b6) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`realMultiplier_mul_integral_eq_one`](20-realMultiplier_mul_integral_eq_one.md#frag-6fb48806)
+- [`realBoxProd`](30-realBoxProd.md#frag-3e8ce089)
+- [`realVec_realCoordSum`](../../MixedModel/RealTheta.lean/11-realVec_realCoordSum.md#frag-7fe80271) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`IsAdapted.omega_projReal_of_isMixedLaw`](../../MixedModel/RealTheta.lean/17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-bb37be17) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`isSchwartzVector_realBoxProd`](../../../../New/Determinant/Exchange/RealVectors.lean/05-isSchwartzVector_realBoxProd.md#frag-57d9d31b) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`integral_thetaOnRealData_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/13-integral_thetaOnRealData_eq_zero.md#frag-4d22b69d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-d9a73ac2"></a>

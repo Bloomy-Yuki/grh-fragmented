@@ -45,8 +45,8 @@ content_hash: 30b8b0ae27d3
 
 **Used by:**
 - [`New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPullbackAlong`](../IntegralModel/UniversalFamily.lean/09-New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPul.md#frag-3851083f) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`FullLevelStructure.exists_pullback`](../ThetaModuli/ThetaFamilyRigidity.lean/26-FullLevelStructure.exists_pullback.md#frag-92c3fcda) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`IsTranslationLift.pow`](18-IsTranslationLift.pow.md#frag-bc3fb7cf)
+- [`FullLevelStructure.exists_pullback`](../ThetaModuli/ThetaFamilyRigidity.lean/26-FullLevelStructure.exists_pullback.md#frag-92c3fcda) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 <!-- /frag:links -->
 
 <a id="frag-81e7e5b2"></a>

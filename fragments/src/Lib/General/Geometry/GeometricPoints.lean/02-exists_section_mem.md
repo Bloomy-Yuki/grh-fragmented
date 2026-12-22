@@ -46,7 +46,7 @@ content_hash: 9c4c729dcb0d
 ## 1 · `exists_section_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e8105922b755 noted=e8105922b755 -->

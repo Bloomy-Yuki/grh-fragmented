@@ -40,21 +40,21 @@ content_hash: 6181a60673aa
 - [`TestFunction.translate`](04-TestFunction.translate.md#frag-b057dc30)
 
 **Used by:**
+- [`TestFunction.exists_eq_sum_tensor`](../FibreIntegral.lean/19-TestFunction.exists_eq_sum_tensor.md#frag-d6af66a2) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
+- [`TestFunction.map_eq_zero_of_integral_eq_zero`](../FibreIntegral.lean/20-TestFunction.map_eq_zero_of_integral_eq_zero.md#frag-c9ca3779) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
 - [`New.Space.exists_kernel_form`](../OrbitalUnfolding.lean/02-New.Space.exists_kernel_form.md#frag-2e74c1a0) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`convIndicator_single`](07-convIndicator_single.md#frag-490fd3bc)
-- [`TestFunction.exists_eq_sum_tensor`](../FibreIntegral.lean/19-TestFunction.exists_eq_sum_tensor.md#frag-5acec575) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
-- [`TestFunction.map_eq_zero_of_integral_eq_zero`](../FibreIntegral.lean/20-TestFunction.map_eq_zero_of_integral_eq_zero.md#frag-c9ca3779) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
-- [`partialKernel_convIndicator_eq_sum`](../OrbitalUnfolding.lean/13-partialKernel_convIndicator_eq_sum.md#frag-23af06e6) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`trace_eq_of_isCuspidalAt`](../CuspidalComparison.lean/04-trace_eq_of_isCuspidalAt.md#frag-bf6c731a) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
 - [`convIndicator_mapDomain_liftResidue`](../CuspidalType.lean/09-convIndicator_mapDomain_liftResidue.md#frag-2dfd0f36) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
 - [`convIndicator_mapDomain_liftResidue_of_notMem`](../CuspidalType.lean/10-convIndicator_mapDomain_liftResidue_of_notMem.md#frag-4cd9b0b3) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
-- [`convIndicator_mapDomain_offPlace`](../OffPlace.lean/04-convIndicator_mapDomain_offPlace.md#frag-7078c6fa) · `src/Lib/Adelic/TraceFormula/OffPlace.lean`
-- [`exists_atPlace_eq_of_convIndicator_ne_zero`](../OffPlace.lean/06-exists_atPlace_eq_of_convIndicator_ne_zero.md#frag-791dca52) · `src/Lib/Adelic/TraceFormula/OffPlace.lean`
 - [`isCuspidalAt_convIndicator_tupleIdem`](../CuspidalType.lean/12-isCuspidalAt_convIndicator_tupleIdem.md#frag-84ff730a) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
-- [`trace_eq_of_isCuspidalAt`](../CuspidalComparison.lean/04-trace_eq_of_isCuspidalAt.md#frag-bf6c731a) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
-- [`IsCuspidalAt.convIndicator_mul`](16-IsCuspidalAt.convIndicator_mul.md#frag-c3dccbc0)
-- [`volume_mul_trace_eq`](../OrbitalUnfolding.lean/14-volume_mul_trace_eq.md#frag-d22fbce9) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`trace_mul_tupleIdem_eq`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/07-trace_mul_tupleIdem_eq.md#frag-d7f7af86) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`convIndicator_mapDomain_offPlace`](../OffPlace.lean/04-convIndicator_mapDomain_offPlace.md#frag-7078c6fa) · `src/Lib/Adelic/TraceFormula/OffPlace.lean`
 - [`IsCuspidalAt.convIndicator_offPlace`](../OffPlace.lean/05-IsCuspidalAt.convIndicator_offPlace.md#frag-df2e7d40) · `src/Lib/Adelic/TraceFormula/OffPlace.lean`
+- [`exists_atPlace_eq_of_convIndicator_ne_zero`](../OffPlace.lean/06-exists_atPlace_eq_of_convIndicator_ne_zero.md#frag-791dca52) · `src/Lib/Adelic/TraceFormula/OffPlace.lean`
+- [`partialKernel_convIndicator_eq_sum`](../OrbitalUnfolding.lean/13-partialKernel_convIndicator_eq_sum.md#frag-23af06e6) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`volume_mul_trace_eq`](../OrbitalUnfolding.lean/14-volume_mul_trace_eq.md#frag-f6e70eef) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`IsCuspidalAt.convIndicator_mul`](16-IsCuspidalAt.convIndicator_mul.md#frag-c3dccbc0)
+- [`trace_mul_tupleIdem_eq`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/07-trace_mul_tupleIdem_eq.md#frag-d7f7af86) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 <!-- /frag:links -->
 
 <a id="frag-697333d8"></a>

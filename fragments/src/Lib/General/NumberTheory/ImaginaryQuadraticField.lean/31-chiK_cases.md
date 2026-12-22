@@ -39,28 +39,28 @@ content_hash: 8a6402bc77e5
 - [`chiK`](02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036)
 
 **Used by:**
-- [`q_eq_iff_chiK_ne_neg_one`](34-q_eq_iff_chiK_ne_neg_one.md#frag-10689860)
+- [`eulerFactor_mul_eq_prod_inv`](../../../CM/ChowlaSelberg.lean/04-eulerFactor_mul_eq_prod_inv.md#frag-358afe27) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`insepDegree_piPrime_le`](../../../CM/FormalGroup/InseparableDegree.lean/22-insepDegree_piPrime_le.md#frag-143a5dce) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
-- [`piPrime_mul_conj`](../../../CM/FormalGroup/PrimeNotation.lean/16-hasSum_div_pow_positivePartnerExponents-and-3-more.md#frag-1508ddfb) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
+- [`chiK_self`](../../../CM/FormalGroup/PrimeNotation.lean/05-piPrimeValuation_self-and-6-more.md#frag-e95b8d8d) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
+- [`one_mem_positivePartnerExponents`](../../../CM/FormalGroup/PrimeNotation.lean/13-chiK_ne_one_of_mem_partnerExponents-and-3-more.md#frag-b9ddb8e4) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`one_sub_chiK_pow_div_two`](../../../CM/FormalGroup/PrimeNotation.lean/14-one_sub_chiK_pow_div_two.md#frag-211c57bf) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`hasSum_gammaPrime`](../../../CM/FormalGroup/PrimeNotation.lean/15-hasSum_gammaPrime.md#frag-27963b8f) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
-- [`norm_primeNorm`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/03-norm_primeNorm.md#frag-2ad1ef87) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`eulerFactor_mul_eq_prod_inv`](../../../CM/ChowlaSelberg.lean/04-eulerFactor_mul_eq_prod_inv.md#frag-358afe27) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`ramified_or_inert`, `chiK_eq_zero_of_ramified`](../../../../New/Derivatives/FormalGroup/Exponent.lean/07-chiK_eq_zero_of_ramified-and-2-more.md#frag-36921099) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`natCast_eq_neg_one_of_star_eq`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/52-natCast_eq_neg_one_of_star_eq.md#frag-6fe7f89f) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`_root_.New.chiK_eq_neg_one_of_ne`](../../../../New/Derivatives/Sharpness/Cases.lean/28-_root_.New.chiK_eq_neg_one_of_ne.md#frag-7a6313a1) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`piPrime_mul_conj`](../../../CM/FormalGroup/PrimeNotation.lean/16-hasSum_div_pow_positivePartnerExponents-and-3-more.md#frag-1508ddfb) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
+- [`q_eq_iff_chiK_ne_neg_one`](34-q_eq_iff_chiK_ne_neg_one.md#frag-10689860)
 - [`chiK_pow_eq_one_or_neg_one`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/36-chiK_pow_eq_one_or_neg_one.md#frag-9c63a925) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`one_mem_positivePartnerExponents`](../../../CM/FormalGroup/PrimeNotation.lean/13-chiK_ne_one_of_mem_partnerExponents-and-3-more.md#frag-b9ddb8e4) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
+- [`natCast_eq_neg_one_of_star_eq`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/52-natCast_eq_neg_one_of_star_eq.md#frag-6fe7f89f) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`chiK_eq_zero_of_ramified`, `ramified_or_inert`](../../../../New/Derivatives/FormalGroup/Exponent.lean/07-chiK_eq_zero_of_ramified-and-2-more.md#frag-728c80a7) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`norm_primeNorm`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/03-norm_primeNorm.md#frag-2ad1ef87) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 - [`norm_pow_succ_div_mul_piPrimeInt`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/06-norm_pow_succ_div_mul_piPrimeInt.md#frag-c6718151) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`_root_.New.chiK_eq_neg_one_of_ne`](../../../../New/Derivatives/Sharpness/Cases.lean/28-_root_.New.chiK_eq_neg_one_of_ne.md#frag-7a6313a1) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`mul_collisionSum_le_loss`](../../../../New/UpperBound/Divisibility/JetExponent.lean/07-mul_collisionSum_le_loss.md#frag-da5a983b) · `src/New/UpperBound/Divisibility/JetExponent.lean`
-- [`chiK_self`](../../../CM/FormalGroup/PrimeNotation.lean/05-piPrimeValuation_self-and-6-more.md#frag-e95b8d8d) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 <!-- /frag:links -->
 
 <a id="frag-1cbcfa38"></a>
 ## 1 · `chiK_cases` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=13dc80619fc1 noted=13dc80619fc1 -->

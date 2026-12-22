@@ -43,10 +43,10 @@ content_hash: 8dab75b7e711
 - [`mk_eq_mk_iff_exists_unit`](05-mk_eq_mk_iff_exists_unit.md#frag-f53fea60)
 
 **Used by:**
-- [`stdChart`](14-stdChart.md#frag-1a9d5640)
 - [`projSpace.relFreeAb_mk_stdChart_one_eq_zero`](../ProjectiveNonvanishing.lean/11-projSpace.relFreeAb_mk_stdChart_one_eq_zero.md#frag-702b2fea) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`hasAtlas`](15-hasAtlas.md#frag-a3ed1368)
 - [`projSpace.exists_relative_point_class`](../ProjectiveNonvanishing.lean/12-projSpace.exists_relative_point_class.md#frag-cd13892d) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`stdChart`](14-stdChart.md#frag-1a9d5640)
+- [`hasAtlas`](15-hasAtlas.md#frag-a3ed1368)
 <!-- /frag:links -->
 
 <a id="frag-1720f354"></a>

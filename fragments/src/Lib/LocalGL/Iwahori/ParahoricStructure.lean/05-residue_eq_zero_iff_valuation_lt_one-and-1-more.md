@@ -41,11 +41,11 @@ content_hash: fa327969b40f
 - [`residue_eq_iff_valuation_sub_lt_one`](../../../Adelic/Adeles/Basic.lean/41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-df301f81) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`residueOrZero_eq_zero`](../../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-81388f58) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`quadratic_relation`](../QuadraticRelation.lean/11-quadratic_relation.md#frag-c57fbe9b) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
 - [`New.blockTriangular_intGL_map_reindexGL_symm_of_valuation_lt_one`](../SortedExponents.lean/23-New.blockTriangular_intGL_map_reindexGL_symm_of_valuation_lt.md#frag-869a5e35) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`map_colVector_eq_sum`](../SphericalExponents.lean/11-map_colVector_eq_sum.md#frag-86c7efa5) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
-- [`quadratic_relation`](../QuadraticRelation.lean/11-quadratic_relation.md#frag-c57fbe9b) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
 - [`mem_localCongruence_zero`](../../../Weil/Unramified/HeckeGL.lean/05-mem_localCongruence_zero.md#frag-dd3ab98c) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`residueOrZero_eq_zero`](../../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-81388f58) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`New.mem_levelSpace_proIwahori_of_forall_apply_eq_prod_smul`](../SortedExponents.lean/25-New.mem_levelSpace_proIwahori_of_forall_apply_eq_prod_smul.md#frag-a3a6f5d0) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 <!-- /frag:links -->
 

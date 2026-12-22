@@ -39,26 +39,26 @@ content_hash: 35c8e30c3922
 - [`entireL`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-7fc41bb9) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
-- [`norm_logDeriv_regularL_le`](../ZeroFreeRegion.lean/05-norm_logDeriv_regularL_le.md#frag-132f0cbe) · `src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`
-- [`pow_three_le_mul_norm_regularL_pow`](../ZeroFreeRegion.lean/03-pow_three_le_mul_norm_regularL_pow.md#frag-1a965989) · `src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`
-- [`New.exists_regularL_eq_of_sq_eq_one`](../../Primes.lean/05-New.exists_regularL_eq_of_sq_eq_one.md#frag-26e47893) · `src/Lib/Analytic/Primes.lean`
-- [`div_pow_le_norm_regularL`](../ZeroFreeRegion.lean/04-div_pow_le_norm_regularL.md#frag-2e828c15) · `src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`
-- [`norm_deriv_regularL_le`](17-norm_deriv_regularL_le.md#frag-37480493)
-- [`norm_regularL_le_sq`](16-norm_regularL_le_sq.md#frag-5e5e9adf)
-- [`regularL_eq`](12-regularL_eq.md#frag-847f4269)
-- [`norm_logDeriv_entireL_le`](../ZeroFreeRegion.lean/06-norm_logDeriv_entireL_le.md#frag-94183a6d) · `src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`
-- [`New.eventually_norm_logDeriv_entireL_le_near_one`](../../Primes.lean/06-New.eventually_norm_logDeriv_entireL_le_near_one.md#frag-9b7782e8) · `src/Lib/Analytic/Primes.lean`
-- [`eventually_le_norm_regularL`](../ZeroFreeRegion.lean/02-eventually_le_norm_regularL.md#frag-9deb8c73) · `src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`
 - [`differentiableAt_regularL`](11-differentiableAt_regularL.md#frag-cf1ee719)
-- [`norm_regularL_le_linear`](14-norm_regularL_le_linear.md#frag-d5772c11)
+- [`regularL_eq`](12-regularL_eq.md#frag-847f4269)
+- [`norm_regularL_le_linear`](14-norm_regularL_le_linear.md#frag-eb4050e2)
 - [`norm_LSeries_le_mul_norm_regularL`](15-norm_LSeries_le_mul_norm_regularL.md#frag-dfe4f0bc)
+- [`norm_regularL_le_sq`](16-norm_regularL_le_sq.md#frag-5e5e9adf)
+- [`norm_deriv_regularL_le`](17-norm_deriv_regularL_le.md#frag-cb25d3c1)
+- [`eventually_le_norm_regularL`](../ZeroFreeRegion.lean/02-eventually_le_norm_regularL.md#frag-9deb8c73) · `src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`
+- [`pow_three_le_mul_norm_regularL_pow`](../ZeroFreeRegion.lean/03-pow_three_le_mul_norm_regularL_pow.md#frag-1a965989) · `src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`
+- [`div_pow_le_norm_regularL`](../ZeroFreeRegion.lean/04-div_pow_le_norm_regularL.md#frag-747b4dd3) · `src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`
+- [`norm_logDeriv_regularL_le`](../ZeroFreeRegion.lean/05-norm_logDeriv_regularL_le.md#frag-132f0cbe) · `src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`
+- [`norm_logDeriv_entireL_le`](../ZeroFreeRegion.lean/06-norm_logDeriv_entireL_le.md#frag-cbc77faa) · `src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`
+- [`New.exists_regularL_eq_of_sq_eq_one`](../../Primes.lean/05-New.exists_regularL_eq_of_sq_eq_one.md#frag-966829d0) · `src/Lib/Analytic/Primes.lean`
+- [`New.eventually_norm_logDeriv_entireL_le_near_one`](../../Primes.lean/06-New.eventually_norm_logDeriv_entireL_le_near_one.md#frag-9b7782e8) · `src/Lib/Analytic/Primes.lean`
 <!-- /frag:links -->
 
 <a id="frag-07bff235"></a>
 ## 1 · `regularL` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=05a5c21295eb noted=05a5c21295eb -->

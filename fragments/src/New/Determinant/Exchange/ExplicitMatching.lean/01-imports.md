@@ -35,16 +35,18 @@ content_hash: 188c1d668a63
 <!-- frag:links -->
 **Source:** [`src/New/Determinant/Exchange/ExplicitMatching.lean` L2–82](../../../../../../src/New/Determinant/Exchange/ExplicitMatching.lean#L2-L82) · **File overview:** [ExplicitMatching.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/GLn/SchurModule/Polarisation.lean`](../../../../Lib/GLn/SchurModule/Polarisation.lean/README.md)
+- [`src/New/Determinant/Exchange/TheoremForPartners.lean`](../TheoremForPartners.lean/README.md)
+- [`src/New/OneLift/ComparisonOperator/DeterminantProducts.lean`](../../../OneLift/ComparisonOperator/DeterminantProducts.lean/README.md)
+- [`src/New/OneLift/ComparisonOperator/OneExchange.lean`](../../../OneLift/ComparisonOperator/OneExchange.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-e5611103"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d2708b78b9be noted=d2708b78b9be -->
@@ -58,10 +60,7 @@ import New.OneLift.ComparisonOperator.OneExchange
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-e9a0b9a1"></a>

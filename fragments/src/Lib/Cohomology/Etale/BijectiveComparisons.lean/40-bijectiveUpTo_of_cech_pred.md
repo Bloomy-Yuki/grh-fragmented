@@ -53,8 +53,8 @@ content_hash: 1f3b4f650bfb
 
 **Used by:**
 - [`isBijective_of_fibres`](41-isBijective_of_fibres.md#frag-25d8ce2e)
-- [`isAcyclicAt_perfectTilt`](../../../PadicComparison/Descent/AlmostDescent.lean/31-isAcyclicAt_perfectTilt.md#frag-2c22f0f3) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`New.Variety.IsProperOver.proper_base_change`](../../ProperBaseChange/Theorem.lean/17-New.Variety.IsProperOver.proper_base_change.md#frag-617e4824) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`isAcyclicAt_perfectTilt`](../../../PadicComparison/Descent/AlmostDescent.lean/31-isAcyclicAt_perfectTilt.md#frag-2c22f0f3) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 <!-- /frag:links -->
 
 <a id="frag-c4aec608"></a>

@@ -46,15 +46,15 @@ content_hash: 91a4d0d5777e
 - [`isCohomEquiv_tensorPoint_tateGen`](13-isCohomEquiv_tensorPoint_tateGen.md#frag-c7315a7b)
 
 **Used by:**
-- [`TorsionCoeff.tateAction_comm`](17-TorsionCoeff.tateAction_comm.md#frag-24bb951e)
 - [`TorsionCoeff.pullbackAlong_tensorPoint_comp_tateAction`](16-TorsionCoeff.pullbackAlong_tensorPoint_comp_tateAction.md#frag-efb553c2)
+- [`TorsionCoeff.tateAction_comm`](17-TorsionCoeff.tateAction_comm.md#frag-24bb951e)
 <!-- /frag:links -->
 
 <a id="frag-d9152056"></a>
 ## 1 · `TorsionCoeff.pullbackAlong_tensorPoint_tateAction` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6cf2ffce34eb noted=6cf2ffce34eb -->

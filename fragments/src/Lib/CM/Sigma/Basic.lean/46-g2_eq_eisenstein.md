@@ -47,7 +47,7 @@ content_hash: aab9b61ca1ed
 ## 1 · `g₂_eq_eisenstein` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2b7d45dd1f2e noted=2b7d45dd1f2e -->

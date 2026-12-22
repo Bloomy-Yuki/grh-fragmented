@@ -39,13 +39,13 @@ content_hash: 1a2258396647
 - [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 
 **Used by:**
-- [`residueClass`](04-residueClass.md#frag-230831c7)
-- [`enorm_classGaussSum_sq_le`](../ClassGaussSums.lean/07-enorm_classGaussSum_sq_le.md#frag-29b53466) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
-- [`volume_residueClass`](06-volume_residueClass.md#frag-62fab3d1)
 - [`classGaussSum`](../ClassGaussSums.lean/02-classGaussSum.md#frag-a42189d9) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
-- [`mem_latticeMultiple`](03-mem_latticeMultiple-and-2-more.md#frag-ac7f0fc0)
 - [`smul_mem_intVectors_of_psi_eq_one`](../ClassGaussSums.lean/05-smul_mem_intVectors_of_psi_eq_one.md#frag-b97c6d7a) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
 - [`mem_latticeMultiple_mul_of_psi_eq_one`](../ClassGaussSums.lean/06-mem_latticeMultiple_mul_of_psi_eq_one.md#frag-f84523e8) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
+- [`enorm_classGaussSum_sq_le`](../ClassGaussSums.lean/07-enorm_classGaussSum_sq_le.md#frag-29b53466) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
+- [`mem_latticeMultiple`](03-mem_latticeMultiple-and-2-more.md#frag-ac7f0fc0)
+- [`residueClass`](04-residueClass.md#frag-230831c7)
+- [`volume_residueClass`](06-volume_residueClass.md#frag-62fab3d1)
 - [`classGaussSum_one_zero_eq_one`](../SemilocalDensityBounds.lean/06-classGaussSum_one_zero_eq_one.md#frag-f9a3d503) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: 1a2258396647
 ## 1 · `latticeMultiple` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d910c2b8328a noted=d910c2b8328a -->

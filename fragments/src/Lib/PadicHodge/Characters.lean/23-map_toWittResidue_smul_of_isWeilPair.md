@@ -51,7 +51,7 @@ content_hash: 2f9342e5cece
 ## 1 · `map_toWittResidue_smul_of_isWeilPair` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ecc741acc89c noted=ecc741acc89c -->

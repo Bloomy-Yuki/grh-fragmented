@@ -38,23 +38,23 @@ content_hash: 5dfa1756c887
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`map_radicalHom_coordProjector`](12-map_radicalHom_coordProjector.md#frag-23dd7afc)
-- [`eq_zero_of_coprime_factors`](../CoprimeFactors.lean/48-eq_zero_of_coprime_factors.md#frag-2726a9b5) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`columnSpace_diagonal`](../CoprimeFactors.lean/17-columnSpace_diagonal.md#frag-402ffed9) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`exists_mem_iwasawaSet_semiconjBy`](../CoprimeFactors.lean/20-exists_mem_iwasawaSet_semiconjBy.md#frag-6b2f21b0) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`exists_mul_mem_iwasawaSet`](../CoprimeFactors.lean/21-exists_mul_mem_iwasawaSet.md#frag-6f5b511a) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`exists_columnSpace_eq_smul_coordProjector`](../CoprimeFactors.lean/18-exists_columnSpace_eq_smul_coordProjector.md#frag-7d519166) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
 - [`columnSpace_coordProjector_map`](../CoprimeFactors.lean/15-columnSpace_coordProjector_map.md#frag-8678ae36) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`simClassOf_radicalHom`](../CuspidalType.lean/04-simClassOf_radicalHom.md#frag-ce230c13) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
+- [`columnSpace_diagonal`](../CoprimeFactors.lean/17-columnSpace_diagonal.md#frag-402ffed9) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`exists_columnSpace_eq_smul_coordProjector`](../CoprimeFactors.lean/18-exists_columnSpace_eq_smul_coordProjector.md#frag-95017523) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`exists_mem_iwasawaSet_semiconjBy`](../CoprimeFactors.lean/20-exists_mem_iwasawaSet_semiconjBy.md#frag-c3b0e984) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`exists_mul_mem_iwasawaSet`](../CoprimeFactors.lean/21-exists_mul_mem_iwasawaSet.md#frag-6f5b511a) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
 - [`isSlice_blockLocus`](../CoprimeFactors.lean/38-isSlice_blockLocus.md#frag-da24987e) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`eq_zero_of_coprime_factors`](../CoprimeFactors.lean/48-eq_zero_of_coprime_factors.md#frag-2726a9b5) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`simClassOf_radicalHom`](../CuspidalType.lean/04-simClassOf_radicalHom.md#frag-ce230c13) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
 - [`isIdempotentElem_coordProjector`](11-isIdempotentElem_coordProjector.md#frag-f2a443e9)
+- [`map_radicalHom_coordProjector`](12-map_radicalHom_coordProjector.md#frag-23dd7afc)
 <!-- /frag:links -->
 
 <a id="frag-b3beaa03"></a>
 ## 1 · `coordProjector` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=45c65f8695b4 noted=45c65f8695b4 -->

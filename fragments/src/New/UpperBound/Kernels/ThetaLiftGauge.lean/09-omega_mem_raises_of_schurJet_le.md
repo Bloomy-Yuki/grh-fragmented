@@ -67,9 +67,9 @@ content_hash: 63a819e26ddf
 - [`New.norm_mulVec_le_of_nonneg`](../../../../Lib/General/LinearAlgebra/MatrixNormBounds.lean/03-New.norm_mulVec_le_of_nonneg.md#frag-b770eaad) · `src/Lib/General/LinearAlgebra/MatrixNormBounds.lean`
 
 **Used by:**
+- [`IsMarked.ω_ofSplitPlaces_mem_raises`](../../Divisibility/ValuationAtNonSplitPrimes.lean/14-IsMarked.-_ofSplitPlaces_mem_raises.md#frag-f0c9b048) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`omega_mem_raises_of_jet_minorProd_le`](10-omega_mem_raises_of_jet_minorProd_le.md#frag-8bbdd2c9)
 - [`mem_raises_of_standardData`](11-mem_raises_of_standardData.md#frag-e2fbccb7)
-- [`IsMarked.ω_ofSplitPlaces_mem_raises`](../../Divisibility/ValuationAtNonSplitPrimes.lean/14-IsMarked.-_ofSplitPlaces_mem_raises.md#frag-f0c9b048) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-2ef81d85"></a>

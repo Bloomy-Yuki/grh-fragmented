@@ -52,7 +52,7 @@ content_hash: 58c28e050d1f
 ## 1 · `card_mul_card_le_of_orthogonal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ff89042133f5 noted=ff89042133f5 -->

@@ -42,20 +42,20 @@ content_hash: 542ef5dd3477
 
 **Used by:**
 - [`smear`](23-smear.md#frag-0573cecc)
-- [`rightRegularL2_toL2_eq_smear`](../SquareIntegrability.lean/27-rightRegularL2_toL2_eq_smear.md#frag-3882253e) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`isHalfEdge_of_oscillatorPair`](../../../Weil/Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-5dd51ee9) · `src/Lib/Weil/Lift.lean`
 - [`hasDerivAt_smear`](25-hasDerivAt_smear.md#frag-5f4b229c)
 - [`exists_smear_dsCoeffSmooth_eq`](../SquareIntegrability.lean/17-exists_smear_dsCoeffSmooth_eq.md#frag-74eb383a) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`exists_decay_bound`](../SquareIntegrability.lean/18-exists_decay_bound.md#frag-9dca92a9) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`inner_smear_rightRegularL2_toL2_dsGenerator`](../SquareIntegrability.lean/26-inner_smear_rightRegularL2_toL2_dsGenerator.md#frag-9f62f855) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`rightRegularL2_toL2_eq_smear`](../SquareIntegrability.lean/27-rightRegularL2_toL2_eq_smear.md#frag-3882253e) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`isHalfEdge_of_oscillatorPair`](../../../Weil/Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-5dd51ee9) · `src/Lib/Weil/Lift.lean`
 <!-- /frag:links -->
 
 <a id="frag-60b23af3"></a>
 ## 1 · `integrable_bump_inv_smul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8de01fac8925 noted=8de01fac8925 -->

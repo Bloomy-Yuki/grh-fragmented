@@ -45,18 +45,18 @@ content_hash: d0818b9ddf5f
 - [`localDefectBound`, `denominatorError`](../TraceRelations.lean/04-localDefectBound-and-1-more.md#frag-ef50ac43) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 
 **Used by:**
-- [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-3118872d)
-- [`exists_isCommonRibetElement_ellVal_le`](16-exists_isCommonRibetElement_ellVal_le.md#frag-78e1791e)
-- [`exists_operator_det_clearingBound`](38-exists_operator_det_clearingBound.md#frag-79ef2ae2)
+- [`exists_isCommonRibetElement_ellVal_le`](16-exists_isCommonRibetElement_ellVal_le.md#frag-d464fe9a)
+- [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-bd468a3b)
 - [`exists_linearMap_eq_smul_mem_integralForms`](33-exists_linearMap_eq_smul_mem_integralForms.md#frag-b53a8931)
 - [`exists_operator_ellVal_le_liftValuationBound`](36-exists_operator_ellVal_le_liftValuationBound.md#frag-db746cb7)
+- [`exists_operator_det_clearingBound`](38-exists_operator_det_clearingBound.md#frag-79ef2ae2)
 <!-- /frag:links -->
 
 <a id="frag-6536072e"></a>
 ## 1 · `liftValuationBound` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=764c9d36cebc noted=764c9d36cebc -->

@@ -39,20 +39,20 @@ content_hash: ba5c9974bf04
 - [`IsValuationPair`](../IntegralLattices.lean/05-IsValuationPair.md#frag-8125a730) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`ColengthDvd.relLength_le`](../../../../New/Reduction/Lattices/Colength.lean/14-ColengthDvd.relLength_le.md#frag-08298eea) · `src/New/Reduction/Lattices/Colength.lean`
+- [`length_ker_le_addVal_det`](../../Algebra/FittingIdealsAndLengths.lean/13-length_ker_le_addVal_det.md#frag-ba6397c1) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
+- [`length_quotient_span_row`](../../Algebra/SharpMinors.lean/08-length_quotient_span_row.md#frag-a7ffe8cc) · `src/Lib/General/Algebra/SharpMinors.lean`
+- [`New.exists_det_fromCols_eq_mul_det`](../../../../New/OneLift/ComparisonOperator/DeterminantProducts.lean/02-New.exists_det_fromCols_eq_mul_det.md#frag-d97fab67) · `src/New/OneLift/ComparisonOperator/DeterminantProducts.lean`
 - [`ColengthDvd.of_det_dvd`](../../../../New/Reduction/Lattices/Colength.lean/11-ColengthDvd.of_det_dvd.md#frag-64ac9f9e) · `src/New/Reduction/Lattices/Colength.lean`
+- [`ColengthDvd.relLength_le`](../../../../New/Reduction/Lattices/Colength.lean/14-ColengthDvd.relLength_le.md#frag-08298eea) · `src/New/Reduction/Lattices/Colength.lean`
 - [`exists_mul_inv_eq_mul_diagonal`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/03-exists_mul_inv_eq_mul_diagonal.md#frag-6e2ede7a) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 - [`exists_elementary_divisors_mod_summand`](../../../../New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean/02-exists_elementary_divisors_mod_summand.md#frag-a4de7640) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`length_quotient_span_row`](../../Algebra/SharpMinors.lean/08-length_quotient_span_row.md#frag-a7ffe8cc) · `src/Lib/General/Algebra/SharpMinors.lean`
-- [`length_ker_le_addVal_det`](../../Algebra/FittingIdealsAndLengths.lean/13-length_ker_le_addVal_det.md#frag-ba6397c1) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
-- [`New.exists_det_fromCols_eq_mul_det`](../../../../New/OneLift/ComparisonOperator/DeterminantProducts.lean/02-New.exists_det_fromCols_eq_mul_det.md#frag-d97fab67) · `src/New/OneLift/ComparisonOperator/DeterminantProducts.lean`
 <!-- /frag:links -->
 
 <a id="frag-f0ce1d10"></a>
 ## 1 · `isValuationPair_top` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=992fe29c752c noted=992fe29c752c -->

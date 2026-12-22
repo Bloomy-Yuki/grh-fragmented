@@ -39,16 +39,16 @@ content_hash: 084444c135c3
 - [`leadingMinor`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`map_termDisc_eq_norm`](../../../../New/Spanning/Unfolding/Terms.lean/17-map_termDisc_eq_norm.md#frag-29bb92dd) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`termDisc_eq_zero_iff_exists`](../../../../New/Spanning/Unfolding/Link.lean/52-termDisc_eq_zero_iff_exists.md#frag-81b2ed6f) · `src/New/Spanning/Unfolding/Link.lean`
 - [`HasCellRank.termDisc_eq_mul_linkIsometry_symm`](../../../../New/Spanning/RemainingTerms/LinkVectors.lean/13-HasCellRank.termDisc_eq_mul_linkIsometry_symm.md#frag-c7c82cbc) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
+- [`termDisc_eq_zero_iff_exists`](../../../../New/Spanning/Unfolding/Link.lean/52-termDisc_eq_zero_iff_exists.md#frag-81b2ed6f) · `src/New/Spanning/Unfolding/Link.lean`
+- [`map_termDisc_eq_norm`](../../../../New/Spanning/Unfolding/Terms.lean/17-map_termDisc_eq_norm.md#frag-29bb92dd) · `src/New/Spanning/Unfolding/Terms.lean`
 <!-- /frag:links -->
 
 <a id="frag-875aa823"></a>
 ## 1 · `exists_mulVec_eq_single_det` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2eb63864a45d noted=2eb63864a45d -->

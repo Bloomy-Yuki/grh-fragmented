@@ -40,16 +40,16 @@ content_hash: 62a6c380b5cd
 - [`one_le_norm_mul_norm_orthoFrame`](27-one_le_norm_mul_norm_orthoFrame.md#frag-5870df18)
 
 **Used by:**
+- [`linearIndependent_orthoFrame`](30-linearIndependent_orthoFrame.md#frag-a160f1ea)
 - [`continuous_orthoFrame`](32-continuous_orthoFrame.md#frag-0e68ec39)
 - [`continuous_gramSchmidtMatrix`](33-continuous_gramSchmidtMatrix-and-1-more.md#frag-15c12b08)
-- [`linearIndependent_orthoFrame`](30-linearIndependent_orthoFrame.md#frag-a160f1ea)
 <!-- /frag:links -->
 
 <a id="frag-0a94234d"></a>
 ## 1 · `orthoFrame_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1342a0240b4c noted=1342a0240b4c -->

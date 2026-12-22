@@ -44,20 +44,20 @@ content_hash: 9ac1439105ce
 - [`level_oppositeIndex_add_level`](05-level_oppositeIndex_add_level.md#frag-cb61269b)
 
 **Used by:**
-- [`exists_col_eq_heisenbergElem`](../FloorMeasures.lean/08-exists_col_eq_heisenbergElem.md#frag-48e1be49) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`weylOn`](08-weylOn.md#frag-80ae30c5)
-- [`weylElem_mulVec_eStar`](../../../../New/Spanning/Frames/QuadricVolumes.lean/18-weylElem_mulVec_eStar.md#frag-9a2d1339) · `src/New/Spanning/Frames/QuadricVolumes.lean`
 - [`commute_weylOn`](31-commute_weylOn.md#frag-a2d08f97)
-- [`weylRatio_succ_mul_floorWeyl_inv`](../../../../New/Spanning/Frames/Levels.lean/19-weylRatio_succ_mul_floorWeyl_inv.md#frag-b9919f52) · `src/New/Spanning/Frames/Levels.lean`
-- [`coe_weylRatio`](../../../../New/Spanning/Frames/Lengths.lean/04-coe_weylRatio.md#frag-c543046d) · `src/New/Spanning/Frames/Lengths.lean`
 - [`weylElem_succ`](33-weylElem_succ.md#frag-cf00713d)
+- [`exists_col_eq_heisenbergElem`](../FloorMeasures.lean/08-exists_col_eq_heisenbergElem.md#frag-48e1be49) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`coe_weylRatio`](../../../../New/Spanning/Frames/Lengths.lean/04-coe_weylRatio.md#frag-c543046d) · `src/New/Spanning/Frames/Lengths.lean`
+- [`weylRatio_succ_mul_floorWeyl_inv`](../../../../New/Spanning/Frames/Levels.lean/19-weylRatio_succ_mul_floorWeyl_inv.md#frag-b9919f52) · `src/New/Spanning/Frames/Levels.lean`
+- [`weylElem_mulVec_eStar`](../../../../New/Spanning/Frames/QuadricVolumes.lean/18-weylElem_mulVec_eStar.md#frag-9a2d1339) · `src/New/Spanning/Frames/QuadricVolumes.lean`
 <!-- /frag:links -->
 
 <a id="frag-cd482b44"></a>
 ## 1 · `oppositeIndex_involutive_and_floorOf_level` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=54e12cdce2ca noted=54e12cdce2ca -->

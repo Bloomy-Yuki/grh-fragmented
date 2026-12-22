@@ -33,7 +33,7 @@
 | 21 | [`New.IsExponent.eq_zero_of_apply_permGL_swap_eq_zero`](21-New.IsExponent.eq_zero_of_apply_permGL_swap_eq_zero.md) | lemma | 551–623 | — | — | ⬜ | *not described yet* |
 | 22 | [`New.IsExponent.eq_zero_of_eq_zero_on_spherical`](22-New.IsExponent.eq_zero_of_eq_zero_on_spherical.md) | lemma | 626–680 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HeckeDegrees.lean](../HeckeDegrees.lean/README.md)
+**Uses files:** [`src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`](../HeckeDegrees.lean/README.md)
 
-**Used by files:** [IwahoriCompatibility.lean](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/README.md)
 <!-- /frag:index -->

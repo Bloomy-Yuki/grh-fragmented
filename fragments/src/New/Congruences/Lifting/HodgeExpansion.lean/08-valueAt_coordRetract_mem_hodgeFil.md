@@ -52,7 +52,7 @@ content_hash: db294c6576fd
 ## 1 · `valueAt_coordRetract_mem_hodgeFil` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d79313400066 noted=d79313400066 -->

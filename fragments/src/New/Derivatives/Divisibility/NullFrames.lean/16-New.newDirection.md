@@ -38,17 +38,17 @@ content_hash: 6f75f3de261b
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`norm_jet_columnDetProd_subst`](../Count.lean/19-norm_jet_columnDetProd_subst.md#frag-24c82aa1) · `src/New/Derivatives/Divisibility/Count.lean`
 - [`jet_columnDetProd_subst`](../Count.lean/12-jet_columnDetProd_subst.md#frag-6ed099fd) · `src/New/Derivatives/Divisibility/Count.lean`
+- [`norm_jet_columnDetProd_subst`](../Count.lean/19-norm_jet_columnDetProd_subst.md#frag-24c82aa1) · `src/New/Derivatives/Divisibility/Count.lean`
 - [`norm_jet_minorProd_le_of_isChargeExponent`](../Count.lean/31-norm_jet_minorProd_le_of_isChargeExponent.md#frag-a6bc1a94) · `src/New/Derivatives/Divisibility/Count.lean`
-- [`New.exists_newDirection_dvd`](17-New.exists_newDirection_dvd.md#frag-bb51d22d)
+- [`New.exists_newDirection_dvd`](17-New.exists_newDirection_dvd.md#frag-e6b71b60)
 <!-- /frag:links -->
 
 <a id="frag-0b5af5e9"></a>
 ## 1 · `New.newDirection` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0a300037b26a noted=0a300037b26a -->

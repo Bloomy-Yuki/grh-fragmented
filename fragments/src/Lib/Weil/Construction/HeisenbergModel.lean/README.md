@@ -49,7 +49,7 @@
 | 37 | [`integral_form_eq_mul_modelInner`](37-integral_form_eq_mul_modelInner.md) | lemma | 753–798 | — | — | ⬜ | *not described yet* |
 | 38 | [`form_eq_mul_modelInner`](38-form_eq_mul_modelInner.md) | lemma | 801–816 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HolomorphicIntegrals.lean](../../../General/Analysis/HolomorphicIntegrals.lean/README.md)
+**Uses files:** [`src/Lib/General/Analysis/HolomorphicIntegrals.lean`](../../../General/Analysis/HolomorphicIntegrals.lean/README.md)
 
-**Used by files:** [WeilData.lean](../WeilData.lean/README.md) · [WeilOperators.lean](../WeilOperators.lean/README.md) · [RealPlaceGauge.lean](../../../../New/Spanning/Frames/RealPlaceGauge.lean/README.md)
+**Used by files:** [`src/Lib/Weil/Construction/WeilData.lean`](../WeilData.lean/README.md) · [`src/Lib/Weil/Construction/WeilOperators.lean`](../WeilOperators.lean/README.md) · [`src/New/Spanning/Frames/RealPlaceGauge.lean`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/README.md)
 <!-- /frag:index -->

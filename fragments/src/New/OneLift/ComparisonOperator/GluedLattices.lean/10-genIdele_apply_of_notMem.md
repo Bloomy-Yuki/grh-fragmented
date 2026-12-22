@@ -50,7 +50,7 @@ content_hash: bc1343817a0f
 ## 1 · `genIdele_apply_of_notMem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8cc7735d7e5a noted=8cc7735d7e5a -->

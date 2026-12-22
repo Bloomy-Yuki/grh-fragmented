@@ -44,8 +44,8 @@ content_hash: 5101cf751290
 - [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`hasDegreeGe_of_survives`](17-hasDegreeGe_of_survives.md#frag-5c0ff02a)
 - [`agreesWithStringMap_mul_iff`](16-agreesWithStringMap_mul_iff.md#frag-e8b0f97b)
+- [`hasDegreeGe_of_survives`](17-hasDegreeGe_of_survives.md#frag-5c0ff02a)
 <!-- /frag:links -->
 
 <a id="frag-57ff88d8"></a>

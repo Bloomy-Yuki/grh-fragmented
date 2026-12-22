@@ -48,7 +48,7 @@ content_hash: 60d6939e2044
 ## 1 · `norm_det_formGram_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0f9bd4def9b2 noted=0f9bd4def9b2 -->

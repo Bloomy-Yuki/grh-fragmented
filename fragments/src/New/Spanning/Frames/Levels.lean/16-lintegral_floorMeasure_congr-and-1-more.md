@@ -46,10 +46,10 @@ content_hash: 842b425e5d32
 
 **Used by:**
 - [`lintegral_floorMeasure_mul_right`](21-lintegral_floorMeasure_mul_right.md#frag-88f029c5)
-- [`Gauge.exists_factor_cutSquare_le`](../OneFrame.lean/21-Gauge.exists_factor_cutSquare_le.md#frag-8aa3b681) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`lintegral_partialCorrelation_sq_le`](../OneFrame.lean/03-lintegral_partialCorrelation_sq_le.md#frag-9ef7d7b8) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`pivotL1Norm_sq_le`](../OneFrame.lean/07-pivotL1Norm_sq_le.md#frag-aea8bc1e) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`Gauge.lintegral_invDepthWeight_floorMeasure_le`](../OneFrame.lean/11-Gauge.lintegral_invDepthWeight_floorMeasure_le.md#frag-bd54684f) · `src/New/Spanning/Frames/OneFrame.lean`
+- [`Gauge.exists_factor_cutSquare_le`](../OneFrame.lean/21-Gauge.exists_factor_cutSquare_le.md#frag-8aa3b681) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`floorMeasure_ne_zero`](26-floorMeasure_ne_zero.md#frag-0e2a4058)
 - [`identDistrib_unfoldedPairing`](../TopCorrelation.lean/29-identDistrib_unfoldedPairing.md#frag-9212965b) · `src/New/Spanning/Frames/TopCorrelation.lean`
 <!-- /frag:links -->

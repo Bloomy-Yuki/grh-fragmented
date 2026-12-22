@@ -51,7 +51,7 @@ content_hash: 4b94dcdf85b7
 ## 1 · `New.Orbital.integral_mul_dsCoeff_apply_conj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=deda1ff32d11 noted=deda1ff32d11 -->

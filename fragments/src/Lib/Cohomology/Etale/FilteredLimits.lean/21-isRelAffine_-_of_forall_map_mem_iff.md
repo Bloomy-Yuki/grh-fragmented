@@ -43,11 +43,11 @@ content_hash: 822b2ba8d31b
 - [`unitPoints_le_range_reprMap`](20-IsRelAffine.baseChange-and-2-more.md#frag-5f665a15)
 
 **Used by:**
+- [`isRelAffine_zeroPoints`](22-isRelAffine_zeroPoints-and-2-more.md#frag-93e3a41c)
 - [`isRelAffine_pointMap`](../ProperFunctors.lean/20-isRelAffine_pointMap.md#frag-232ca5ed) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`New.Variety.IsProperOver.isCohomDense_of_coincidences`](../ProperFunctors.lean/27-New.Variety.IsProperOver.isCohomDense_of_coincidences.md#frag-8a7ecc1f) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`isRelAffine_killingPlaces`](../../ProperBaseChange/PlaceSpace.lean/21-isRelAffine_killingPlaces.md#frag-32d800f6) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`isRelAffine_placesFiniteOn`](../../ProperBaseChange/PlaceSpace.lean/25-isRelAffine_placesFiniteOn.md#frag-60c0cebe) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
-- [`New.Variety.IsProperOver.isCohomDense_of_coincidences`](../ProperFunctors.lean/27-New.Variety.IsProperOver.isCohomDense_of_coincidences.md#frag-8a7ecc1f) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`isRelAffine_zeroPoints`](22-isRelAffine_zeroPoints-and-2-more.md#frag-93e3a41c)
 - [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](../../ProperBaseChange/Theorem.lean/24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-973e6988) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 

@@ -55,7 +55,7 @@ content_hash: 87de4c1644ed
 ## 1 · `Theory.onZeros` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=322509ef5dd2 noted=322509ef5dd2 -->

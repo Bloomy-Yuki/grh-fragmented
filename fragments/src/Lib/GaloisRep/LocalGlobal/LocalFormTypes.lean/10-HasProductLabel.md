@@ -44,14 +44,14 @@ content_hash: e2dfa07222fe
 - [`HasLabel`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-3734796b) · `src/Lib/GaloisRep/Main/Defs.lean`
 
 **Used by:**
-- [`New.GaloisRep.Attached.isLabelledAt`](../LabelCompatibility.lean/15-New.GaloisRep.Attached.isLabelledAt.md#frag-20ef6880) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
-- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`New.GaloisRep.Attached.isLabelledAt_one`](../LabelCompatibility.lean/11-New.GaloisRep.Attached.isLabelledAt_one.md#frag-559cc97a) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
-- [`HasParahoricType.hasProductLabel`](13-HasParahoricType.hasProductLabel.md#frag-74230fe1)
 - [`New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one`](../LabelCompatibility.lean/14-New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one.md#frag-9f7f8ed2) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`New.GaloisRep.Attached.isLabelledAt`](../LabelCompatibility.lean/15-New.GaloisRep.Attached.isLabelledAt.md#frag-20ef6880) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`HasParahoricType.hasProductLabel`](13-HasParahoricType.hasProductLabel.md#frag-74230fe1)
 - [`isRepOfType_of_hasProductLabel`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/20-isRepOfType_of_hasProductLabel.md#frag-a69098b8) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`isRepOfType_normalisedRep`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/10-isRepOfType_normalisedRep.md#frag-bb163f26) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`hasProductLabel_of_tupleIdem_apply_ne_zero`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/14-hasProductLabel_of_tupleIdem_apply_ne_zero.md#frag-d8bf6436) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`exists_isMainSummand_descentPair`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 <!-- /frag:links -->
 
@@ -59,7 +59,7 @@ content_hash: e2dfa07222fe
 ## 1 · `HasProductLabel` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9a3c5d76a86e noted=9a3c5d76a86e -->

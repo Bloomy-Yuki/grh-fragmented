@@ -38,15 +38,20 @@ content_hash: 05bff9d2edd3
 **Depends on:**
 - [`CMType`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/ClassField/Avatar/HeckeBaseChange.lean`](../../../../Lib/ClassField/Avatar/HeckeBaseChange.lean/README.md)
+- [`src/Lib/ClassField/HeckeCharacter/TameModulus.lean`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/README.md)
+- [`src/Lib/GLn/Branching/IntegralMap.lean`](../../../../Lib/GLn/Branching/IntegralMap.lean/README.md)
+- [`src/Lib/General/Algebra/LevelModulus.lean`](../../../../Lib/General/Algebra/LevelModulus.lean/README.md)
+- [`src/New/UpperBound/Objects/LiftChains.lean`](../LiftChains.lean/README.md)
+- [`src/New/UpperBound/Objects/Weights.lean`](../Weights.lean/README.md)
+- [`src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`](../../Seesaw/AdmissibleCombinations.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-38740dc7"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5b056923ae97 noted=5b056923ae97 -->
@@ -63,10 +68,7 @@ import New.UpperBound.Seesaw.AdmissibleCombinations
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-2e45d23b"></a>

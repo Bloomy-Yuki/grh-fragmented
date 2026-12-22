@@ -42,12 +42,12 @@ content_hash: 93e938fb236f
 - [`isHead_gauge_iff`, `max_pow_le_mul_max_one_pow`, `headWeight_succ_of_le`](09-isCut_complexData-and-7-more.md#frag-b60a5b0a)
 
 **Used by:**
-- [`IsCutBessel.descent_last_entry_of_norm_le_one`](../RealBandLimits.lean/07-IsCutBessel.descent_last_entry_of_norm_le_one.md#frag-4892d92f) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`IsCutBessel.continuous_normalizedCellIntegral`](../RealBandLimits.lean/03-IsCutBessel.continuous_normalizedCellIntegral.md#frag-663363c1) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry`](../RealBandLimits.lean/05-IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry.md#frag-de2c8602) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`IsCutBessel.descent_last_entry_of_norm_le_one`](../RealBandLimits.lean/07-IsCutBessel.descent_last_entry_of_norm_le_one.md#frag-4892d92f) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`formMajorant_eq_zero_of_lt`](12-formMajorant_eq_zero_of_lt.md#frag-dcf8555e)
 - [`lintegral_formMajorant_ne_top`](22-lintegral_formMajorant_ne_top.md#frag-9118a154)
 - [`norm_floorForm_le`](25-norm_floorForm_le.md#frag-c19f8cf1)
-- [`formMajorant_eq_zero_of_lt`](12-formMajorant_eq_zero_of_lt.md#frag-dcf8555e)
-- [`IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry`](../RealBandLimits.lean/05-IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry.md#frag-de2c8602) · `src/New/Spanning/Frames/RealBandLimits.lean`
 <!-- /frag:links -->
 
 <a id="frag-145b8a6d"></a>

@@ -54,8 +54,8 @@ content_hash: fd68b0a84979
 - [`eq_and_eq_one_of_doubleCoset_rep`](../../../../Lib/Adelic/Hecke/Basic.lean/05-eq_and_eq_one_of_doubleCoset_rep.md#frag-26adfe8e) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
-- [`amplitudeSum_besselS_one_eq_ite`](../AmplitudeSums.lean/37-amplitudeSum_besselS_one_eq_ite.md#frag-3be3395c) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 - [`IsFillingData.classes_eq_and_eq_of_inv_mul_mem_congruenceSubgroup`](../../MainTerm/SiegelTopBound.lean/17-IsFillingData.classes_eq_and_eq_of_inv_mul_mem_congruenceSub.md#frag-5fb6cf7c) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`amplitudeSum_besselS_one_eq_ite`](../AmplitudeSums.lean/37-amplitudeSum_besselS_one_eq_ite.md#frag-3be3395c) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 - [`eq_and_exists_classUnipotent_of_mem_coset`](../SeriesPeriod.lean/21-eq_and_exists_classUnipotent_of_mem_coset.md#frag-662384f0) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`termsOver.eq_and_mem_classUnipotent₀`](../Terms.lean/36-termsOver.eq_and_mem_classUnipotent0.md#frag-75b01dc3) · `src/New/Spanning/Unfolding/Terms.lean`
 <!-- /frag:links -->

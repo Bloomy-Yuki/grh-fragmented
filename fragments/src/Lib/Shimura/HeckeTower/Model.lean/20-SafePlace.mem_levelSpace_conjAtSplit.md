@@ -51,9 +51,9 @@ content_hash: 779fc0f0884d
 - [`mem_levelGU_of_map_evalAt_eq`](08-mem_levelGU_of_map_evalAt_eq.md#frag-a3b48519)
 
 **Used by:**
-- [`asAlgebraHom_tauHecke_comm`](25-asAlgebraHom_tauHecke_comm.md#frag-6eb940ad)
-- [`heckeSum_mem_heckeAlgebra`](22-heckeSum_mem_heckeAlgebra.md#frag-b8bd6bf6)
 - [`asAlgebraHom_heckeSum`](21-asAlgebraHom_heckeSum.md#frag-ff240b80)
+- [`heckeSum_mem_heckeAlgebra`](22-heckeSum_mem_heckeAlgebra.md#frag-b8bd6bf6)
+- [`asAlgebraHom_tauHecke_comm`](25-asAlgebraHom_tauHecke_comm.md#frag-6eb940ad)
 <!-- /frag:links -->
 
 <a id="frag-0daf3deb"></a>

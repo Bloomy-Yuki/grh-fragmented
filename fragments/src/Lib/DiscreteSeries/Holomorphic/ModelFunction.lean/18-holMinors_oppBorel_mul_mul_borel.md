@@ -42,8 +42,8 @@ content_hash: ebaf8acde6b3
 - [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`dsCoeff_eq_holMinors_lowestKType`](24-dsCoeff_eq_holMinors_lowestKType.md#frag-f1267663)
 - [`eventually_flenstedJensen_eq_holMinors_of_mem_blockDiagAlg`](23-eventually_flenstedJensen_eq_holMinors_of_mem_blockDiagAlg.md#frag-f1bcafe5)
+- [`dsCoeff_eq_holMinors_lowestKType`](24-dsCoeff_eq_holMinors_lowestKType.md#frag-f1267663)
 <!-- /frag:links -->
 
 <a id="frag-7fbbc99e"></a>

@@ -49,7 +49,7 @@ content_hash: b505c4d097fa
 ## 1 · `IsTriangle.ne_zero_of_squareCommutes` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6e23677701e9 noted=6e23677701e9 -->

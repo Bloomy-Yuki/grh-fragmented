@@ -43,15 +43,15 @@ content_hash: e3151efab026
 - [`liftInPairs_tmul`](16-liftInPairs_tmul.md#frag-ff697fb7)
 
 **Used by:**
-- [`IsChainDatum.exists_isWeakChainDatum_compositeLift_eq`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/22-IsChainDatum.exists_isWeakChainDatum_compositeLift_eq.md#frag-2d55b6f4) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`isJointlyInvariant_of_plainTensor`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/19-isJointlyInvariant_of_plainTensor.md#frag-a6a604c2) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`IsChainDatum.exists_isWeakChainDatum_compositeLift_eq`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/22-IsChainDatum.exists_isWeakChainDatum_compositeLift_eq.md#frag-2d55b6f4) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 <!-- /frag:links -->
 
 <a id="frag-88f62dbe"></a>
 ## 1 · `compUpTo_liftInPairs_tmul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e208258c334a noted=e208258c334a -->

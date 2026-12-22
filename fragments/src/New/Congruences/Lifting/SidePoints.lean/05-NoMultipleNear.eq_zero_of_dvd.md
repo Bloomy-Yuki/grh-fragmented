@@ -40,8 +40,8 @@ content_hash: 14863b93fb77
 - [`twoWindows`](02-FitsWindows-and-2-more.md#frag-1890969d)
 
 **Used by:**
-- [`sum_cost_zero_Ico_multiple_le`](../FewLowJumps.lean/19-sum_cost_zero_Ico_multiple_le.md#frag-10e7a837) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`sum_cost_le_of_noMultipleNear`](../DeepPoints.lean/02-sum_cost_le_of_noMultipleNear.md#frag-a5d47f7c) · `src/New/Congruences/Lifting/DeepPoints.lean`
+- [`sum_cost_zero_Ico_multiple_le`](../FewLowJumps.lean/19-sum_cost_zero_Ico_multiple_le.md#frag-10e7a837) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`sum_cost_one_Ico_negativeWindowDepth_le`](../FewLowJumps.lean/20-sum_cost_one_Ico_negativeWindowDepth_le.md#frag-afb1618b) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 14863b93fb77
 ## 1 · `NoMultipleNear.eq_zero_of_dvd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4888ceb9731e noted=4888ceb9731e -->

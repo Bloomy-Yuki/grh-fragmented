@@ -51,7 +51,7 @@ content_hash: 7d3bab81edff
 ## 1 · `embeddingToward_mem_embValRing` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=693774b57800 noted=693774b57800 -->

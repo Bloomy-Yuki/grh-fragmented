@@ -38,10 +38,10 @@ content_hash: 9b6758649044
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`LineBundle.IsProjEmbedding.compactSpace_complexPoint`](../../../Shimura/Uniformisation/LieExponential.lean/20-LineBundle.IsProjEmbedding.compactSpace_complexPoint.md#frag-17aec946) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
-- [`exists_map_of_coords`](08-exists_map_of_coords.md#frag-30d8cc65)
 - [`New.exists_reduced_closure`](04-New.exists_reduced_closure.md#frag-39b2ea15)
+- [`exists_map_of_coords`](08-exists_map_of_coords.md#frag-30d8cc65)
 - [`ReducedClosure.exists_lift`](../GaloisCovers.lean/16-ReducedClosure.exists_lift.md#frag-e6ec9d5a) · `src/Lib/General/Geometry/GaloisCovers.lean`
+- [`LineBundle.IsProjEmbedding.compactSpace_complexPoint`](../../../Shimura/Uniformisation/LieExponential.lean/20-LineBundle.IsProjEmbedding.compactSpace_complexPoint.md#frag-17aec946) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 <!-- /frag:links -->
 
 <a id="frag-922a0a0e"></a>

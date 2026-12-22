@@ -43,15 +43,15 @@ content_hash: 12bb2b2f9b76
 - [`IsHomogeneousCoords.landsIn_iff_isUnit`, `IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a)
 
 **Used by:**
-- [`New.Uniformisation.isPosRiemann_of_hasThetaCoords`](../../../Shimura/Uniformisation/AppellHumbert.lean/10-New.Uniformisation.isPosRiemann_of_hasThetaCoords.md#frag-66adc946) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
 - [`ThetaTori.ThetaTorus.map_eq_zero_of_mem_periodLattice`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/12-ThetaTori.ThetaTorus.map_eq_zero_of_mem_periodLattice.md#frag-7941894f) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`New.Uniformisation.isPosRiemann_of_hasThetaCoords`](../../../Shimura/Uniformisation/AppellHumbert.lean/10-New.Uniformisation.isPosRiemann_of_hasThetaCoords.md#frag-66adc946) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
 <!-- /frag:links -->
 
 <a id="frag-4df5691c"></a>
 ## 1 · `IsProjEmbedding.eq_of_isHomogeneousCoords` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f125eb170061 noted=f125eb170061 -->

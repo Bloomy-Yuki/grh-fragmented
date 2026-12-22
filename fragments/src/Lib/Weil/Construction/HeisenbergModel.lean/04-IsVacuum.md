@@ -38,24 +38,24 @@ content_hash: 1691897a01a7
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsVacuum.norm_beta_mul_le_one`](10-moveBy_one-and-1-more.md#frag-1e0d8cbe)
-- [`IsVacuum.wiener_bound`](../WeilOperators.lean/21-IsVacuum.wiener_bound.md#frag-239e8d4d) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`code`](../WeilOperators.lean/33-measurePreserving_equiv.md#frag-2f4c243f) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`code`](../WeilOperators.lean/01-imports.md#frag-48cb9318) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`OrthogonalSum.isVacuum`](../WeilOperators.lean/23-OrthogonalSum.isVacuum.md#frag-54d30e44) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`IsVacuum.norm_le_one`](08-IsVacuum.norm_le_one.md#frag-5823b3a5)
-- [`OrthogonalSum`](../WeilOperators.lean/20-OrthogonalSum.md#frag-5e1c7efb) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`OrthogonalSum.exists_restriction`](../WeilOperators.lean/32-OrthogonalSum.exists_restriction.md#frag-6e578590) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`IsVacuum.integral_norm_sq_eq_one`](07-IsVacuum.integral_norm_sq_eq_one.md#frag-84af331a)
-- [`OrthogonalSum.heisenbergOp_tmul`](../WeilOperators.lean/31-OrthogonalSum.heisenbergOp_tmul-and-1-more.md#frag-a206826a) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`IsVacuum.norm_le_one`](08-IsVacuum.norm_le_one.md#frag-5823b3a5)
+- [`IsVacuum.norm_beta_mul_le_one`](10-moveBy_one-and-1-more.md#frag-1e0d8cbe)
+- [commands](../WeilOperators.lean/01-imports.md#frag-48cb9318) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`OrthogonalSum`](../WeilOperators.lean/20-OrthogonalSum.md#frag-5e1c7efb) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`IsVacuum.wiener_bound`](../WeilOperators.lean/21-IsVacuum.wiener_bound.md#frag-239e8d4d) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`OrthogonalSum.isVacuum`](../WeilOperators.lean/23-OrthogonalSum.isVacuum.md#frag-54d30e44) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`OrthogonalSum.tmul_vacElem`](../WeilOperators.lean/30-OrthogonalSum.tmul_vacElem.md#frag-a6e87acd) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`OrthogonalSum.heisenbergOp_tmul`](../WeilOperators.lean/31-OrthogonalSum.heisenbergOp_tmul-and-1-more.md#frag-a206826a) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`OrthogonalSum.exists_restriction`](../WeilOperators.lean/32-OrthogonalSum.exists_restriction.md#frag-6e578590) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [commands](../WeilOperators.lean/33-measurePreserving_equiv.md#frag-2f4c243f) · `src/Lib/Weil/Construction/WeilOperators.lean`
 <!-- /frag:links -->
 
 <a id="frag-81357a6a"></a>
 ## 1 · `IsVacuum` — class
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=310cebaabf1b noted=310cebaabf1b -->

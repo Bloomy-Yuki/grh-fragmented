@@ -44,19 +44,19 @@ content_hash: 96b4060aef31
 - [`stdSpace`](../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`normalizedDescent_productForm`](../ComparisonOperator/GluedForms.lean/09-normalizedDescent_productForm.md#frag-0d4a8729) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`normalizedDescent_classForm`](07-normalizedDescent_classForm.md#frag-1a651a32)
-- [`productForm`](../ComparisonOperator/GluedLattices.lean/28-productForm.md#frag-5bd8c007) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`normalizedDescent_classForm_mul`](../ComparisonOperator/GluedForms.lean/07-normalizedDescent_classForm_mul.md#frag-81c621e5) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`normalizedDescent_productForm`](../ComparisonOperator/GluedForms.lean/09-normalizedDescent_productForm.md#frag-0d4a8729) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`productForm`](../ComparisonOperator/GluedLattices.lean/28-productForm.md#frag-5bd8c007) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`inner_classForm`](06-inner_classForm.md#frag-e1840d52)
+- [`normalizedDescent_classForm`](07-normalizedDescent_classForm.md#frag-1a651a32)
 - [`pointForm`](10-pointForm.md#frag-c09e3340)
-- [`inner_classForm`](06-inner_classForm.md#frag-c907388a)
 <!-- /frag:links -->
 
 <a id="frag-7ef00652"></a>
 ## 1 · `classForm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=829f576ad549 noted=829f576ad549 -->

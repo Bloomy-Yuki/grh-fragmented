@@ -40,17 +40,17 @@ content_hash: d269020b35a1
 - [`chiK`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
-- [`odd_primeNorm`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/02-ne_two_of_chiK_ne_one-and-2-more.md#frag-4083f920) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 - [`exists_scaled_formalParam`](../FormalParameter.lean/09-exists_scaled_formalParam.md#frag-50111827) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
-- [`exists_functional_equation_exponentSeries`](../../../../New/Derivatives/FormalGroup/Exponent.lean/20-exists_functional_equation_exponentSeries.md#frag-02ffaefd) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`odd_primeNorm`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/02-ne_two_of_chiK_ne_one-and-2-more.md#frag-4083f920) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`mem_normPairClosure_of_pow_eq_one`](../FormalParameter.lean/02-mem_normPairClosure_of_pow_eq_one-and-3-more.md#frag-707fd286) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`isUnit_coeff_primeNorm_of_rescale_formalParam_eq`](../FormalParameter.lean/07-isUnit_coeff_primeNorm_of_rescale_formalParam_eq.md#frag-af86985f) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`instance (d p : ℕ) [Fact d.Prime] [Fact p.Prime] : NeZero (…`](04-instance-d-p-N-Fact-d.Prime-Fact-p.Prime-NeZero-and-1-more.md#frag-2e6d1b08)
 - [`varpiValuation_nonneg`](07-varpiValuation_of_split-and-4-more.md#frag-6e07dcf2)
-- [`mem_normPairClosure_of_pow_eq_one`](../FormalParameter.lean/02-mem_normPairClosure_of_pow_eq_one-and-3-more.md#frag-707fd286) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`norm_piPrime_eq_rpow_pow`](19-norm_piPrime_eq_rpow_pow.md#frag-74688b41)
-- [`isUnit_coeff_primeNorm_of_rescale_formalParam_eq`](../FormalParameter.lean/07-isUnit_coeff_primeNorm_of_rescale_formalParam_eq.md#frag-af86985f) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`exists_functional_equation_exponentSeries`](../../../../New/Derivatives/FormalGroup/Exponent.lean/20-exists_functional_equation_exponentSeries.md#frag-02ffaefd) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`katz_divisibility_limit`](../../../../New/Derivatives/Sharpness/OneCurve.lean/20-katz_divisibility_limit.md#frag-c8efdc5d) · `src/New/Derivatives/Sharpness/OneCurve.lean`
-- [`expSubst_negLogThetaPart_sub_mem`](../../../../New/Derivatives/FormalGroup/Exponent.lean/14-expSubst_negLogThetaPart_sub_mem.md#frag-3943a946) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`isSeriesGenerator_formalParam`](../FormalParameter.lean/05-isSeriesGenerator_formalParam.md#frag-79a5a0b2) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`expSubst_negLogThetaPart_sub_mem`](../../../../New/Derivatives/FormalGroup/Exponent.lean/14-expSubst_negLogThetaPart_sub_mem.md#frag-3943a946) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 <!-- /frag:links -->
 
 <a id="frag-144ac9f9"></a>

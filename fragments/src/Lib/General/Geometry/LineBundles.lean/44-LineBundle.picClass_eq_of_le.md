@@ -44,10 +44,10 @@ content_hash: 4264ecc9089a
 - [`LineBundle.picClass_eq_iff`](43-LineBundle.picClass_eq_iff.md#frag-007ac90a)
 
 **Used by:**
-- [`picClass_pull_absFrobenius`](../SerreTheorem.lean/06-picClass_pull_absFrobenius.md#frag-33aa8755) · `src/Lib/General/Geometry/SerreTheorem.lean`
 - [`LineBundle.picClass_mul_assoc`, `LineBundle.picClass_mul_comm`, `LineBundle.picClass_mul_one`](45-LineBundle.picClass_mul_assoc-and-3-more.md#frag-6adcdaa8)
-- [`picClass_pi`](../ProjectiveSpace.lean/44-picClass_pi.md#frag-833169c6) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`eq_zero_of_isLocalRing`](50-eq_zero_of_isLocalRing.md#frag-ee8a64e1)
+- [`picClass_pi`](../ProjectiveSpace.lean/44-picClass_pi.md#frag-833169c6) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`picClass_pull_absFrobenius`](../SerreTheorem.lean/06-picClass_pull_absFrobenius.md#frag-33aa8755) · `src/Lib/General/Geometry/SerreTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-2a778eb5"></a>

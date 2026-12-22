@@ -51,16 +51,16 @@ content_hash: 6181bf99a659
 - [`card_firstFactorIndex_le_two_mul_n`](05-card_firstFactorIndex_le_two_mul_n-and-1-more.md#frag-babadbf2)
 
 **Used by:**
+- [`glue`](25-glue.md#frag-de4eadb8)
 - [`inner_adjoint_glue`](26-inner_adjoint_glue.md#frag-468fdbe6)
 - [`glue_mem_integralForms`](33-glue_mem_integralForms.md#frag-c04cf265)
-- [`glue`](25-glue.md#frag-de4eadb8)
 <!-- /frag:links -->
 
 <a id="frag-72072e77"></a>
 ## 1 · `classAut_gluingLevel_eq_bot` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a6c17a95188a noted=a6c17a95188a -->

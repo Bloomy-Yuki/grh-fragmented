@@ -55,7 +55,7 @@ content_hash: 089a540d43e8
 ## 1 · `directDatum_ne_zero_of_mem_mirabolic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cbccee81c7a2 noted=cbccee81c7a2 -->

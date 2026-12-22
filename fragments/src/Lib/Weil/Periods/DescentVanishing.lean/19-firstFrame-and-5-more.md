@@ -55,25 +55,25 @@ content_hash: 26508d5cfd45
 - [`vacuumFn`](../../Construction/WeilData.lean/06-vacuumFn.md#frag-8520e30c) · `src/Lib/Weil/Construction/WeilData.lean`
 
 **Used by:**
-- [`mem_range_secondBlock`](21-mem_range_secondBlock.md#frag-21836307)
 - [`blockEmb_mul_firstFrame`](20-blockEmb_mul_firstFrame.md#frag-364e57be)
-- [`DescentsVanish.integral_frameChar_eq_zero`](34-DescentsVanish.integral_frameChar_eq_zero.md#frag-39981acf)
-- [`movedFrame_inv_blockEmb_mul`](31-movedFrame_inv_blockEmb_mul.md#frag-3c4116ec)
+- [`mem_range_secondBlock`](21-mem_range_secondBlock.md#frag-53d0c837)
+- [`movedFrame_secondBlock_mul`, `continuous_movedFrame`, `blockEmb_eq_secondBlock_mul`, `inv_blockEmb_mul_secondBlock_mul`, `continuous_frameChar` …](22-movedFrame_secondBlock_mul-and-6-more.md#frag-c3f0dd6a)
+- [`exists_movedFrame_eq`](24-exists_movedFrame_eq.md#frag-79e1fb73)
 - [`blockPeriod_eq_of_movedFrame_eq`](29-blockPeriod_eq_of_movedFrame_eq.md#frag-6ae292c3)
 - [`mem_map_Gamma_secondBlock`](30-mem_map_Gamma_secondBlock.md#frag-75f4921c)
-- [`exists_movedFrame_eq`](24-exists_movedFrame_eq.md#frag-79e1fb73)
+- [`movedFrame_inv_blockEmb_mul`](31-movedFrame_inv_blockEmb_mul.md#frag-3c4116ec)
+- [`DescentsVanish.integral_frameChar_eq_zero`](34-DescentsVanish.integral_frameChar_eq_zero.md#frag-39981acf)
 - [`integral_blockEmb_eq_zero_of_descentsVanish`](39-integral_blockEmb_eq_zero_of_descentsVanish.md#frag-bde98316)
-- [`movedFrame_secondBlock_mul`, `continuous_movedFrame`, `inv_blockEmb_mul_secondBlock_mul`, `blockEmb_eq_secondBlock_mul`, `continuous_frameChar` …](22-movedFrame_secondBlock_mul-and-6-more.md#frag-c3f0dd6a)
-- [`blockPeriod_eq_of_frameChar_eq`](36-blockPeriod_eq_of_frameChar_eq.md#frag-3e519085)
-- [`exists_continuousMap_eq_conj_blockPeriod`](37-exists_continuousMap_eq_conj_blockPeriod.md#frag-58ce3946)
 - [`DescentsVanish.integral_frameChar_mul_blockPeriod_eq_zero`](35-DescentsVanish.integral_frameChar_mul_blockPeriod_eq_zero.md#frag-c3c3d909)
+- [`blockPeriod_eq_of_frameChar_eq`](36-blockPeriod_eq_of_frameChar_eq.md#frag-3e519085)
+- [`exists_continuousMap_eq_conj_blockPeriod`](37-exists_continuousMap_eq_conj_blockPeriod.md#frag-7586f314)
 - [`blockQuotMeasure`](26-blockQuotMeasure.md#frag-811203d5)
 - [`isClosedEmbedding_secondBlock`](27-isClosedEmbedding_secondBlock.md#frag-84e1b78e)
 - [`continuous_blockPeriod`](28-continuous_blockPeriod.md#frag-f74e8c1d)
-- [`smul_eq_of_frameChar_eq`](25-smul_eq_of_frameChar_eq.md#frag-0b5f8e9f)
+- [`smul_eq_of_frameChar_eq`](25-smul_eq_of_frameChar_eq.md#frag-58582f8b)
 - [`integral_continuousMap_frameChar_eq_zero`](38-integral_continuousMap_frameChar_eq_zero.md#frag-26b7280c)
-- [`exists_theta_homSlice_eq_mul_frameChar`](33-exists_theta_homSlice_eq_mul_frameChar.md#frag-32641020)
 - [`frameWeight_ne_zero_iff`](23-frameWeight_ne_zero_iff.md#frag-b10a6c30)
+- [`exists_theta_homSlice_eq_mul_frameChar`](33-exists_theta_homSlice_eq_mul_frameChar.md#frag-32641020)
 <!-- /frag:links -->
 
 <a id="frag-6064eafe"></a>

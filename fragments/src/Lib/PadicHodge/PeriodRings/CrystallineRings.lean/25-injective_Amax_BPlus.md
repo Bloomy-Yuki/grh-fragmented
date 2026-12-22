@@ -42,24 +42,24 @@ content_hash: 84307f54ad25
 - [`Amax.p_mem_nonZeroDivisors`](09-Amax.p_mem_nonZeroDivisors.md#frag-243b906f)
 
 **Used by:**
+- [`eq_zero_of_p_pow_amaxImage`](../../Kisin/Bicommutant.lean/02-eq_zero_of_p_pow_amaxImage.md#frag-dc84fee2) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`exists_dotProduct_pow_smul_sub_mul_mem_span_pow`](../../Kisin/PeriodMatrixBasis.lean/24-exists_dotProduct_pow_smul_sub_mul_mem_span_pow.md#frag-d2a9e24a) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`periodTensorMap_injective`](../../Limit/CrystallineLimit.lean/02-periodTensorMap_injective.md#frag-233b0477) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`New.Lift.uniform_period_bound`](../../Limit/CrystallineLimit.lean/06-New.Lift.uniform_period_bound.md#frag-27ff3246) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`linearIndependent_of_mem_fixedPeriods`](../../Limit/CrystallineLimit.lean/11-linearIndependent_of_mem_fixedPeriods.md#frag-3af8f722) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
-- [`instance : FaithfulSMul Ainf BPlus`](38-instance-FaithfulSMul-Ainf-BPlus.md#frag-45b2e23b)
 - [`dvd_of_algebraMap_BPlus_dvd`](31-dvd_of_algebraMap_BPlus_dvd.md#frag-7a3fe29e)
-- [`New.Period.exists_Ainf_eq_of_contraction`](53-New.Period.exists_Ainf_eq_of_contraction.md#frag-8b9a52b8)
-- [`BPlus.eq_zero_of_forall_pow_dvd`](37-BPlus.eq_zero_of_forall_pow_dvd.md#frag-929f375a)
 - [`amaxImage.p_pow_mul_mem_of_dvd_mu`](32-amaxImage.p_pow_mul_mem_of_dvd_mu.md#frag-b4b168b7)
+- [`BPlus.eq_zero_of_forall_pow_dvd`](37-BPlus.eq_zero_of_forall_pow_dvd.md#frag-929f375a)
+- [`instance : FaithfulSMul Ainf BPlus`](38-instance-FaithfulSMul-Ainf-BPlus.md#frag-45b2e23b)
 - [`instance : IsDomain Amax`](49-instance-IsDiscreteValuationRing-BdRPlus-and-4-more.md#frag-bed7161d)
-- [`exists_dotProduct_pow_smul_sub_mul_mem_span_pow`](../../Kisin/PeriodMatrixBasis.lean/24-exists_dotProduct_pow_smul_sub_mul_mem_span_pow.md#frag-d2a9e24a) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`eq_zero_of_p_pow_amaxImage`](../../Kisin/Bicommutant.lean/02-eq_zero_of_p_pow_amaxImage.md#frag-dc84fee2) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`New.Period.exists_Ainf_eq_of_contraction`](53-New.Period.exists_Ainf_eq_of_contraction.md#frag-8b9a52b8)
 <!-- /frag:links -->
 
 <a id="frag-6e7accbc"></a>
 ## 1 · `injective_Amax_BPlus` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3296d0e17888 noted=3296d0e17888 -->

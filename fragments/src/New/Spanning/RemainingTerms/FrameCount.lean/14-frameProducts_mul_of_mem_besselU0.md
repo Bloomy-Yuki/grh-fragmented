@@ -44,8 +44,8 @@ content_hash: 9009c60230ae
 - [`frameGram_inv_mul_mul`](../../../../Lib/Adelic/Witt/WittTheorem.lean/31-frameGram_inv_mul_mul.md#frag-d3e31617) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`IsFrameSet.encard_le_of_sharedVectors_eq`](../FramesOverLattice.lean/13-IsFrameSet.encard_le_of_sharedVectors_eq.md#frag-32df82a7) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 - [`HasCellRank.sharedVectors_mul_of_mem_besselU0`](15-HasCellRank.sharedVectors_mul_of_mem_besselU0.md#frag-b40df456)
+- [`IsFrameSet.encard_le_of_sharedVectors_eq`](../FramesOverLattice.lean/13-IsFrameSet.encard_le_of_sharedVectors_eq.md#frag-32df82a7) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 - [`IsFrameSet.encard_le_of_conjTranspose_mul_eq`](../FramesOverLattice.lean/15-IsFrameSet.encard_le_of_conjTranspose_mul_eq.md#frag-fe722f7a) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: 9009c60230ae
 ## 1 · `frameProducts_mul_of_mem_besselU0` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=22f6dec5b30d noted=22f6dec5b30d -->

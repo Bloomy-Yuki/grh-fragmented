@@ -50,7 +50,7 @@
 | 38 | [`transport_apply`](38-transport_apply.md) | lemma | 930–933 | — | — | ⬜ | *not described yet* |
 | 39 | [`norm_transport`](39-norm_transport.md) | lemma | 936–946 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HeisenbergModel.lean](../HeisenbergModel.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Construction/HeisenbergModel.lean`](../HeisenbergModel.lean/README.md)
 
-**Used by files:** [FiniteCocycle.lean](../FiniteCocycle.lean/README.md) · [Basic.lean](../../Fock/Basic.lean/README.md)
+**Used by files:** [`src/Lib/Weil/Construction/FiniteCocycle.lean`](../FiniteCocycle.lean/README.md) · [`src/Lib/Weil/Fock/Basic.lean`](../../Fock/Basic.lean/README.md)
 <!-- /frag:index -->

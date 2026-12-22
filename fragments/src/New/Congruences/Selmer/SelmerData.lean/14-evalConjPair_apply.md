@@ -49,7 +49,7 @@ content_hash: c905b9cb60d4
 ## 1 · `evalConjPair_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c45e529653f6 noted=c45e529653f6 -->

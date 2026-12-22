@@ -43,8 +43,8 @@ content_hash: b683a7a49372
 - [`sqrtNegDInt_sq`](../../General/NumberTheory/ImaginaryQuadraticField.lean/19-sqrtNegDInt_sq.md#frag-c3e8acec) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
-- [`QuadField.exists_mk_eq_and_prod_eq_one`](18-QuadField.exists_mk_eq_and_prod_eq_one.md#frag-4f9c2c65)
 - [`CMLattice.exists_latticeModule_eq_scaledIdeal_sq`](06-CMLattice.exists_latticeModule_eq_scaledIdeal_sq.md#frag-b50f977e)
+- [`QuadField.exists_mk_eq_and_prod_eq_one`](18-QuadField.exists_mk_eq_and_prod_eq_one.md#frag-4f9c2c65)
 <!-- /frag:links -->
 
 <a id="frag-8c405e21"></a>

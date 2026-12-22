@@ -43,16 +43,16 @@ content_hash: 9eacca946678
 - [`rowSubst_minor_comp_sigmaMk`](08-rowSubst_minor_comp_sigmaMk.md#frag-a49e2ff7)
 
 **Used by:**
+- [`det_mul_dotProduct_mulVec_eq_extendedTensor`](../../Branching/NormBound.lean/26-det_mul_dotProduct_mulVec_eq_extendedTensor.md#frag-bcb6ae98) · `src/Lib/GLn/Branching/NormBound.lean`
 - [`rowSubst_fillingPoly`](10-rowSubst_fillingPoly.md#frag-48838379)
 - [`span_fillingPoly`](16-span_fillingPoly.md#frag-65fb0334)
-- [`det_mul_dotProduct_mulVec_eq_extendedTensor`](../../Branching/NormBound.lean/26-det_mul_dotProduct_mulVec_eq_extendedTensor.md#frag-bcb6ae98) · `src/Lib/GLn/Branching/NormBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-fe0ed209"></a>
 ## 1 · `rowSubst_prod_tableauPoly` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8e6f1585207b noted=8e6f1585207b -->

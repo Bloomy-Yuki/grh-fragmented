@@ -50,8 +50,8 @@ content_hash: 3f95dff5628a
 - [`map_comp`](../../Etale/Basic.lean/33-map_id-and-2-more.md#frag-e1588403) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`exists_etaClass_supported_diagonal`](49-exists_etaClass_supported_diagonal.md#frag-2f850d63)
 - [`pullbackAlong_etaClass_eq_zero_of_isUnit`](48-pullbackAlong_etaClass_eq_zero_of_isUnit.md#frag-8359bdc1)
+- [`exists_etaClass_supported_diagonal`](49-exists_etaClass_supported_diagonal.md#frag-2f850d63)
 <!-- /frag:links -->
 
 <a id="frag-00bd5423"></a>

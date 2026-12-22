@@ -41,27 +41,27 @@ content_hash: 5851a73c7d5a
 - [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`Space.rho_add_of_mem_adelicPoints`](20-Space.rho_add_of_mem_adelicPoints.md#frag-0c4f6491)
 - [`Space.mem_adelicPoints_span_col_iff`](../KernelDecay.lean/05-Space.mem_adelicPoints_span_col_iff.md#frag-18f8f83e) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`Space.compactSpace_adelicPoints_quotient`](17-Space.compactSpace_adelicPoints_quotient.md#frag-1eb1df94)
-- [`Space.exists_norm_sub_subspaceMean_le`](28-Space.exists_norm_sub_subspaceMean_le.md#frag-2b834020)
-- [`Space.subspaceMean`](18-Space.subspaceMean.md#frag-2e6bab7b)
 - [`Space.ratPoints`](11-Space.ratPoints.md#frag-52e72eb6)
+- [`Space.mem_adelicPoints_span_range_iff`](12-Space.mem_adelicPoints_span_range_iff.md#frag-8549d56b)
+- [`Space.adelicCombination`](14-Space.adelicCombination.md#frag-ac916142)
+- [`Space.compactSpace_adelicPoints_quotient`](17-Space.compactSpace_adelicPoints_quotient.md#frag-26f90124)
+- [`Space.subspaceMean`](18-Space.subspaceMean.md#frag-2e6bab7b)
+- [`Space.subspaceMean_span_range`](19-Space.subspaceMean_span_range.md#frag-9bd86d56)
+- [`Space.rho_add_of_mem_adelicPoints`](20-Space.rho_add_of_mem_adelicPoints.md#frag-0c4f6491)
+- [`Space.isContPeriodic_ratPoints`](21-Space.isContPeriodic_ratPoints.md#frag-eb2b8219)
+- [`Space.exists_eq_subspaceMean`](22-Space.exists_eq_subspaceMean.md#frag-a168ae68)
 - [`Space.subspaceMean_rho`](23-Space.subspaceMean_rho.md#frag-6f958424)
 - [`Space.exists_rho_eq_realHeisenbergOp`](25-Space.exists_rho_eq_realHeisenbergOp.md#frag-7394d25b)
-- [`Space.mem_adelicPoints_span_range_iff`](12-Space.mem_adelicPoints_span_range_iff.md#frag-8549d56b)
 - [`Space.exists_norm_le_of_differences`](27-Space.exists_norm_le_of_differences.md#frag-93c841a7)
-- [`Space.subspaceMean_span_range`](19-Space.subspaceMean_span_range.md#frag-9bd86d56)
-- [`Space.exists_eq_subspaceMean`](22-Space.exists_eq_subspaceMean.md#frag-a168ae68)
-- [`Space.adelicCombination`](14-Space.adelicCombination.md#frag-ac916142)
-- [`Space.isContPeriodic_ratPoints`](21-Space.isContPeriodic_ratPoints.md#frag-eb2b8219)
+- [`Space.exists_norm_sub_subspaceMean_le`](28-Space.exists_norm_sub_subspaceMean_le.md#frag-2b834020)
 <!-- /frag:links -->
 
 <a id="frag-9c32b299"></a>
 ## 1 · `Space.adelicPoints` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=87ddb59a156e noted=87ddb59a156e -->

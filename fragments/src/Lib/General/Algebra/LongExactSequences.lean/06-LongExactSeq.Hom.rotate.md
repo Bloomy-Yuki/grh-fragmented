@@ -42,15 +42,15 @@ content_hash: faa16ec189ed
 - [`LongExactSeq.rotateMap`](05-LongExactSeq.rotateMap.md#frag-930bdfef)
 
 **Used by:**
-- [`five_lemma`](19-five_lemma.md#frag-dfe7d28b)
 - [`four_lemma`](18-four_lemma.md#frag-e4337617)
+- [`five_lemma`](19-five_lemma.md#frag-dfe7d28b)
 <!-- /frag:links -->
 
 <a id="frag-c2aa4f9f"></a>
 ## 1 · `LongExactSeq.Hom.rotate` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a8b6de0e2a69 noted=a8b6de0e2a69 -->

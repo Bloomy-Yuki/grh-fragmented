@@ -52,18 +52,18 @@ content_hash: 2005d91674bc
 
 **Used by:**
 - [`rowLineKernel_weightFn`](10-rowLineKernel_weightFn.md#frag-64b61145)
-- [`exists_columnLineKernel_eq`](22-exists_columnLineKernel_eq.md#frag-8035d319)
-- [`periodPairing_columnLineKernel_eq`](25-periodPairing_columnLineKernel_eq.md#frag-8a02231d)
-- [`columnPeriod_eq_mul_rowPeriod`](26-columnPeriod_eq_mul_rowPeriod.md#frag-a48a6955)
-- [`rowLineKernel_mul_modKernel`](18-rowLineKernel_mul_modKernel.md#frag-c9c7a671)
 - [`rowPeriod`](15-rowPeriod.md#frag-e0591bfb)
+- [`rowLineKernel_mul_modKernel`](18-rowLineKernel_mul_modKernel.md#frag-c9c7a671)
+- [`exists_columnLineKernel_eq`](22-exists_columnLineKernel_eq.md#frag-8035d319)
+- [`periodPairing_columnLineKernel_eq`](25-periodPairing_columnLineKernel_eq.md#frag-cd360beb)
+- [`columnPeriod_eq_mul_rowPeriod`](26-columnPeriod_eq_mul_rowPeriod.md#frag-a48a6955)
 <!-- /frag:links -->
 
 <a id="frag-77565f44"></a>
 ## 1 · `rowLineKernel` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f0c89f9827d9 noted=f0c89f9827d9 -->

@@ -46,15 +46,15 @@ content_hash: 5242ea87d41c
 
 **Used by:**
 - [`New.IsBaseChangeMaps.semiconjBy_twistedNorm`](19-New.IsBaseChangeMaps.semiconjBy_twistedNorm.md#frag-32e7d09d)
-- [`New.IsMatchingRoots.exists_bijOn_of_ne_zero`](23-New.IsMatchingRoots.exists_bijOn_of_ne_zero.md#frag-3d14514e)
 - [`New.IsMatchingRoots.apply_inv_mul_embFin_mul_eq`](21-New.IsMatchingRoots.apply_inv_mul_embFin_mul_eq.md#frag-dd4ffcae)
+- [`New.IsMatchingRoots.exists_bijOn_of_ne_zero`](23-New.IsMatchingRoots.exists_bijOn_of_ne_zero.md#frag-3d14514e)
 <!-- /frag:links -->
 
 <a id="frag-885c9d96"></a>
 ## 1 · `New.IsBaseChangeMaps.twistedNorm_conj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=03fc627e4dec noted=03fc627e4dec -->

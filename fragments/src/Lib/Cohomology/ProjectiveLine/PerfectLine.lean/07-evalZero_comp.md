@@ -46,7 +46,7 @@ content_hash: c50c9974f4c4
 ## 1 · `evalZero_comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=af33a7138e78 noted=af33a7138e78 -->

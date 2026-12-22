@@ -44,16 +44,16 @@ content_hash: 952214318fd1
 - [`G.toUnitary`](../../Unitary/Defs.lean/23-G.toUnitary.md#frag-121eb792) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`mk_one_mem_unipotentRadical`](07-mk_one_mem_unipotentRadical.md#frag-3b0967c9)
-- [`isClosed_unipotentRadical`](06-isClosed_unipotentRadical.md#frag-50bc2595)
 - [`mem_dilationGroup_of_ratEmbed_mem_radical`](../Cuspidality.lean/07-mem_dilationGroup_of_ratEmbed_mem_radical.md#frag-893e60e2) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`isClosed_unipotentRadical`](06-isClosed_unipotentRadical.md#frag-50bc2595)
+- [`mk_one_mem_unipotentRadical`](07-mk_one_mem_unipotentRadical.md#frag-3b0967c9)
 <!-- /frag:links -->
 
 <a id="frag-45e33957"></a>
 ## 1 · `mem_unipotentRadical_iff` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2ad582a5d1e3 noted=2ad582a5d1e3 -->

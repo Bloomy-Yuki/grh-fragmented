@@ -48,7 +48,7 @@ content_hash: 1782cd61e84a
 ## 1 · `mem_reducedImage_besselS_iff_forall_place` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c37063032102 noted=c37063032102 -->

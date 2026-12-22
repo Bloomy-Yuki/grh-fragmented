@@ -47,7 +47,7 @@ content_hash: 5494d0261d13
 ## 1 · `det_frameTorus` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4e001ae8ea6e noted=4e001ae8ea6e -->

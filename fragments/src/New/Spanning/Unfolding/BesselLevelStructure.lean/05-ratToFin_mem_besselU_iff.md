@@ -45,12 +45,12 @@ content_hash: 2350f3a37439
 - [`mem_besselU`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`exists_rat_approx_unipotentChar_eq`](47-exists_rat_approx_unipotentChar_eq.md#frag-0a3257f9)
-- [`unipotentChar_ratToFin_mul`](../TermStructure.lean/51-unipotentChar_ratToFin_mul.md#frag-27316967) · `src/New/Spanning/Unfolding/TermStructure.lean`
-- [`prod_wave_eq_star_unipotentChar`](45-prod_wave_eq_star_unipotentChar.md#frag-864216b7)
-- [`translateByClassReps_mem_besselS`](../SquareExpansion.lean/11-translateByClassReps_mem_besselS.md#frag-a7ba4056) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
-- [`_root_.Membership.mem.translateByClassReps_mem_besselU`](10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-eb401de5)
 - [`IsFillingData.extendedBesselChar_toPlaces_translateByClassReps`](../../MainTerm/GlobalToLocal.lean/28-IsFillingData.extendedBesselChar_toPlaces_translateByClassRe.md#frag-f3369a7a) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`_root_.Membership.mem.translateByClassReps_mem_besselU`](10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-eb401de5)
+- [`prod_wave_eq_star_unipotentChar`](45-prod_wave_eq_star_unipotentChar.md#frag-864216b7)
+- [`exists_rat_approx_unipotentChar_eq`](47-exists_rat_approx_unipotentChar_eq.md#frag-0a3257f9)
+- [`translateByClassReps_mem_besselS`](../SquareExpansion.lean/11-translateByClassReps_mem_besselS.md#frag-a7ba4056) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`unipotentChar_ratToFin_mul`](../TermStructure.lean/51-unipotentChar_ratToFin_mul.md#frag-27316967) · `src/New/Spanning/Unfolding/TermStructure.lean`
 <!-- /frag:links -->
 
 <a id="frag-b8d9b9d0"></a>

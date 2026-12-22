@@ -50,7 +50,7 @@ content_hash: 7fac0d259408
 ## 1 · `IsDualPairing.ofAlgForm_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=83f6d2823a36 noted=83f6d2823a36 -->

@@ -45,18 +45,18 @@ content_hash: 0bfaf2929019
 - [`isUnit_J`](../GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 
 **Used by:**
-- [`neg_mem_flipSpace_Gamma_iff`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/06-neg_mem_flipSpace_Gamma_iff.md#frag-1d1f4b71) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`Space.mem_Gamma_of_adeleMatrix_eq_radicalElem`](../../AutomorphicForms/Cuspidality.lean/16-Space.map_radicalElem-and-1-more.md#frag-2098f9bf) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`diagonalPeriodForm_formRep`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/06-diagonalPeriodForm_formRep.md#frag-2eb5a2ca) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`radicalElement_mem_Gamma`](../../../Weil/MixedModel/IsotropicSplitting.lean/55-radicalElement_mem_Gamma.md#frag-330505ae) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`levi_mem_Gamma`](../../../Weil/MixedModel/IsotropicSplitting.lean/54-levi_mem_Gamma.md#frag-33a93727) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`theta_omega_eq_of_mapsTo_ratVectors`](../../../Weil/Construction/CanonicalTheta.lean/05-theta_omega_eq_of_mapsTo_ratVectors.md#frag-5262e52d) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
 - [`New.Rows.ofMatrix_transvection_mem_Gamma`](../../../DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/21-New.Rows.ofMatrix_transvection_mem_Gamma.md#frag-5f2930a6) · `src/Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean`
-- [`G.onHom_mem_Gamma`](../../../Weil/DualPair/WeilAction.lean/10-G.onHom_mem_Gamma.md#frag-6311f3d6) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`neg_mem_neg_Gamma_iff`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/02-neg_mem_neg_Gamma_iff.md#frag-7e0bc51e) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`exists_radicalElement_eq_mul_lineLevi`](../../../SiegelWeil/Tower/ConstantTerm.lean/29-exists_radicalElement_eq_mul_lineLevi.md#frag-c064b58e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`Space.mem_Gamma_iff_ratCoordMatrix`](../../../Weil/Periods/Grading.lean/14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-c6f2e939) · `src/Lib/Weil/Periods/Grading.lean`
+- [`theta_omega_eq_of_mapsTo_ratVectors`](../../../Weil/Construction/CanonicalTheta.lean/05-theta_omega_eq_of_mapsTo_ratVectors.md#frag-5262e52d) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
 - [`SiegelWeil.blockEmb_mem_Gamma_iff`](../../../Weil/Construction/ProductsAndTransport.lean/03-SiegelWeil.blockEmb_mem_Gamma_iff.md#frag-cc267627) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`G.onHom_mem_Gamma`](../../../Weil/DualPair/WeilAction.lean/10-G.onHom_mem_Gamma.md#frag-6311f3d6) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`levi_mem_Gamma`](../../../Weil/MixedModel/IsotropicSplitting.lean/54-levi_mem_Gamma.md#frag-33a93727) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`radicalElement_mem_Gamma`](../../../Weil/MixedModel/IsotropicSplitting.lean/55-radicalElement_mem_Gamma.md#frag-330505ae) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.mem_Gamma_iff_ratCoordMatrix`](../../../Weil/Periods/Grading.lean/14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-c6f2e939) · `src/Lib/Weil/Periods/Grading.lean`
+- [`diagonalPeriodForm_formRep`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/06-diagonalPeriodForm_formRep.md#frag-2eb5a2ca) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`neg_mem_neg_Gamma_iff`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/02-neg_mem_neg_Gamma_iff.md#frag-7e0bc51e) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`neg_mem_flipSpace_Gamma_iff`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/06-neg_mem_flipSpace_Gamma_iff.md#frag-1d1f4b71) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-8db04251"></a>

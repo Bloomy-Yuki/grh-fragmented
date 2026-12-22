@@ -45,16 +45,16 @@ content_hash: b7e6489c4a49
 
 **Used by:**
 - [`map_tangentCoords_eq_zero`](16-map_tangentCoords_eq_zero.md#frag-4835384b)
-- [`exists_isTangentLog`](../../ThetaModuli/ThetaFamilyRigidity.lean/23-exists_isTangentLog.md#frag-cab1a2f0) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`exists_isLieChart`](20-exists_isLieChart.md#frag-ddae1a81)
 - [`exists_isLieLine`](../../CongruenceRelation/KernelReduction.lean/10-exists_isLieLine.md#frag-f34159b7) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`exists_isTangentLog`](../../ThetaModuli/ThetaFamilyRigidity.lean/23-exists_isTangentLog.md#frag-cab1a2f0) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 <!-- /frag:links -->
 
 <a id="frag-21345e70"></a>
 ## 1 · `tangentCoords_comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8209aba2a475 noted=8209aba2a475 -->

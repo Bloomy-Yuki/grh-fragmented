@@ -49,7 +49,7 @@ content_hash: 43fb38fcc2fe
 ## 1 · `C_dvd_of_hasSum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=793b565d868d noted=793b565d868d -->

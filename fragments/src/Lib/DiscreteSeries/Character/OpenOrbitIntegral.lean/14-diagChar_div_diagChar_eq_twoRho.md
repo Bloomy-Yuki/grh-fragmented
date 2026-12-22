@@ -51,7 +51,7 @@ content_hash: f12063964773
 ## 1 · `diagChar_div_diagChar_eq_twoRho` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6c3334e008b2 noted=6c3334e008b2 -->

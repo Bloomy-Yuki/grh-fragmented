@@ -47,9 +47,9 @@ content_hash: 8db7f0b35df2
 
 **Used by:**
 - [`New.length_shaOdd_zero_le_addVal_classNumber`](../../../Cyclotomic/OddSha.lean/10-New.length_shaOdd_zero_le_addVal_classNumber.md#frag-b039c7d5) · `src/Lib/Cyclotomic/OddSha.lean`
-- [`relLength_torsionBy_le_length_shaOdd`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/05-relLength_torsionBy_le_length_shaOdd.md#frag-cc0ba185) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
 - [`New.exists_character_components`](../../../Cyclotomic/OddSha.lean/13-New.exists_character_components.md#frag-d1b0553c) · `src/Lib/Cyclotomic/OddSha.lean`
 - [`New.OddPart.length_shaOdd_le_of_le_sq`](../../../Cyclotomic/OddSha.lean/17-New.OddPart.length_shaOdd_le_of_le_sq.md#frag-d24c9042) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`relLength_torsionBy_le_length_shaOdd`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/05-relLength_torsionBy_le_length_shaOdd.md#frag-cc0ba185) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
 - [`hasTriangleCost_tateTwist`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/06-hasTriangleCost_tateTwist.md#frag-d7897b14) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
 <!-- /frag:links -->
 
@@ -57,7 +57,7 @@ content_hash: 8db7f0b35df2
 ## 1 · `mem_shaOdd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ee8919cf4660 noted=ee8919cf4660 -->

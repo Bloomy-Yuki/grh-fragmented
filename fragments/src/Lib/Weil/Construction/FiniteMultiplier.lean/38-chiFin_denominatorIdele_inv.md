@@ -51,7 +51,7 @@ content_hash: b7527ba25137
 ## 1 · `chiFin_denominatorIdele_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fde97e068417 noted=fde97e068417 -->

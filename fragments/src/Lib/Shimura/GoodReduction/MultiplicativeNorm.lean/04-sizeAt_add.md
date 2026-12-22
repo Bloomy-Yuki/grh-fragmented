@@ -44,15 +44,15 @@ content_hash: 84a20ded1e7a
 - [`torsionAction`](02-torsionAction.md#frag-eda86673)
 
 **Used by:**
-- [`hasShiftBound_one_of_ker`](20-hasShiftBound_one_of_ker.md#frag-1e82d6cb)
 - [`sizeAt_eq_normShift`](05-sizeAt_eq_normShift-and-1-more.md#frag-b0cc46db)
+- [`hasShiftBound_one_of_ker`](20-hasShiftBound_one_of_ker.md#frag-1e82d6cb)
 <!-- /frag:links -->
 
 <a id="frag-d4246b29"></a>
 ## 1 · `sizeAt_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3620c01f08ad noted=3620c01f08ad -->

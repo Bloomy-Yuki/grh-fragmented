@@ -47,24 +47,24 @@ content_hash: 34bc925fecb6
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`form_sub_form_heisenbergElem_inv_mulVec`](../../../../New/Spanning/Frames/Depth.lean/20-form_sub_form_heisenbergElem_inv_mulVec.md#frag-2fb9aebe) · `src/New/Spanning/Frames/Depth.lean`
 - [`Size.mem_vecsOfSize_of_congrBelow_heisenbergElem`](../../../../New/Spanning/Frames/Correlations.lean/13-Size.mem_vecsOfSize_of_congrBelow_heisenbergElem.md#frag-4206f5dd) · `src/New/Spanning/Frames/Correlations.lean`
-- [`Gauge.setLIntegral_sectionMeasure_le`](../../../../New/Spanning/Frames/QuadricVolumes.lean/23-Gauge.setLIntegral_sectionMeasure_le.md#frag-afb35939) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`form_sub_form_heisenbergElem_inv_mulVec`](../../../../New/Spanning/Frames/Depth.lean/20-form_sub_form_heisenbergElem_inv_mulVec.md#frag-2fb9aebe) · `src/New/Spanning/Frames/Depth.lean`
 - [`inclMatrix_mulVec_flatChart_eq_heisenbergElem_mulVec`](../../../../New/Spanning/Frames/Levels.lean/12-inclMatrix_mulVec_flatChart_eq_heisenbergElem_mulVec.md#frag-fe501cc1) · `src/New/Spanning/Frames/Levels.lean`
+- [`Gauge.setLIntegral_sectionMeasure_le`](../../../../New/Spanning/Frames/QuadricVolumes.lean/23-Gauge.setLIntegral_sectionMeasure_le.md#frag-afb35939) · `src/New/Spanning/Frames/QuadricVolumes.lean`
 - [`J₁_mulVec_apply_eq_oppositeIndex`](../FloorFibre.lean/13-J1_mulVec_apply_eq_oppositeIndex.md#frag-89c7e50a) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
-- [`leadingMinor_mem_ofSize`](../../../../New/Spanning/Frames/TwoGauges.lean/02-leadingMinor_mem_ofSize.md#frag-91b3baf0) · `src/New/Spanning/Frames/TwoGauges.lean`
 - [`bijOn_mulVec_eStar`](../FloorMeasures.lean/17-bijOn_mulVec_eStar.md#frag-aac57632) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`leadingMinor_mem_ofSize`](../../../../New/Spanning/Frames/TwoGauges.lean/02-leadingMinor_mem_ofSize.md#frag-91b3baf0) · `src/New/Spanning/Frames/TwoGauges.lean`
 - [`re_form_dualPoint`](../FloorFibre.lean/17-re_form_dualPoint.md#frag-3c35aa7b) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
-- [`heisenbergElem_mul`](../FloorMeasures.lean/06-heisenbergElem_mul.md#frag-4eb38037) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`heisenbergElem_mem_floorUnipotent`](../FloorMeasures.lean/04-heisenbergElem_mem_floorUnipotent.md#frag-58a18827) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`heisenbergElem_mulVec_single_eStar`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/03-heisenbergElem_mulVec_single_eStar.md#frag-59394cc2) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`_root_.New.Floors.TraceOne.heisenbergElem`](../FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`leFibreMeasure_heisenbergMeasure`](../FloorFibre.lean/21-leFibreMeasure_heisenbergMeasure.md#frag-9abdefba) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
 - [`inclMatrix_mulVec_floor_block`](27-inclMatrix_mulVec_floor_block.md#frag-9eb24a63)
-- [`heisenbergElem_mulVec_single_eStar_of_lt`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/04-heisenbergElem_mulVec_single_eStar_of_lt.md#frag-a4c63f36) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`exists_mul_heisenbergElem_mem_unitaryLevel_iff`](../../../../New/Spanning/Frames/StandardLevel.lean/29-exists_mul_heisenbergElem_mem_unitaryLevel_iff.md#frag-c9ba464b) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`dualColumnGaussian_succ_mul_heisenbergElem`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/05-dualColumnGaussian_succ_mul_heisenbergElem.md#frag-cee7fba0) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`_root_.New.Floors.TraceOne.heisenbergElem`](../FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`heisenbergElem_mem_floorUnipotent`](../FloorMeasures.lean/04-heisenbergElem_mem_floorUnipotent.md#frag-58a18827) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`heisenbergElem_mul`](../FloorMeasures.lean/06-heisenbergElem_mul.md#frag-4eb38037) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`exists_heisenbergElem_mulVec_eq`](../FloorMeasures.lean/07-exists_heisenbergElem_mulVec_eq.md#frag-f55006df) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`heisenbergElem_mulVec_single_eStar`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/03-heisenbergElem_mulVec_single_eStar.md#frag-59394cc2) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`heisenbergElem_mulVec_single_eStar_of_lt`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/04-heisenbergElem_mulVec_single_eStar_of_lt.md#frag-a4c63f36) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`dualColumnGaussian_succ_mul_heisenbergElem`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/05-dualColumnGaussian_succ_mul_heisenbergElem.md#frag-cee7fba0) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`exists_mul_heisenbergElem_mem_unitaryLevel_iff`](../../../../New/Spanning/Frames/StandardLevel.lean/29-exists_mul_heisenbergElem_mem_unitaryLevel_iff.md#frag-c9ba464b) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-a2014eb0"></a>

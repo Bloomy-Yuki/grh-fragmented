@@ -52,7 +52,7 @@ content_hash: 1076d8196b58
 ## 1 · `hasLeftInv_transpose_of_areMatched` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c81278174aee noted=c81278174aee -->

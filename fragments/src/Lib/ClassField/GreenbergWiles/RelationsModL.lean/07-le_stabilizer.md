@@ -51,7 +51,7 @@ content_hash: 557cfc145687
 ## 1 · `le_stabilizer` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=69a01201ae58 noted=69a01201ae58 -->

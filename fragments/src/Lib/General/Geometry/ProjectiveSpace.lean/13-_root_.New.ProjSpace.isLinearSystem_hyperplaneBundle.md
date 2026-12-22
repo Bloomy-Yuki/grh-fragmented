@@ -45,12 +45,12 @@ content_hash: 32251d0186db
 
 **Used by:**
 - [`IsCoordsWithUnit.exists_descend_of_injective`](../../../Cohomology/PointClass/NoetherNormalization.lean/28-IsCoordsWithUnit.exists_descend_of_injective.md#frag-0b7a2a28) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
-- [`IsLinearSystem.exists_hom_projSpace`](35-IsLinearSystem.exists_hom_projSpace.md#frag-5fbd362b)
-- [`_root_.New.isProjEmbedding_projSpace`](30-_root_.New.isProjEmbedding_projSpace.md#frag-85fa59a6)
 - [`_root_.New.ProjSpace.exists_isHomogeneousCoords`](23-_root_.New.ProjSpace.exists_isHomogeneousCoords.md#frag-87b9ad65)
+- [`_root_.New.isProjEmbedding_projSpace`](30-_root_.New.isProjEmbedding_projSpace.md#frag-85fa59a6)
+- [`IsLinearSystem.exists_hom_projSpace`](35-IsLinearSystem.exists_hom_projSpace.md#frag-5fbd362b)
 - [`exists_section_of_hasThetaCoords`](../../../Shimura/ArcExtension.lean/20-exists_section_of_hasThetaCoords.md#frag-bdd0de91) · `src/Lib/Shimura/ArcExtension.lean`
-- [`isLinearSystem_coordBundle`](../../../Shimura/ThetaModuli/UniversalFamily.lean/12-isLinearSystem_coordBundle-and-1-more.md#frag-cd703ad1) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 - [`New.Variety.ThetaNull.exists_isLinearSystem`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/03-New.Variety.ThetaNull.exists_isLinearSystem.md#frag-da099ebd) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`isLinearSystem_coordBundle`](../../../Shimura/ThetaModuli/UniversalFamily.lean/12-isLinearSystem_coordBundle-and-1-more.md#frag-cd703ad1) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 <!-- /frag:links -->
 
 <a id="frag-90dc7904"></a>

@@ -53,7 +53,7 @@ content_hash: f6378818ebd4
 ## 1 · `New.Space.range_domRestrict_levelSpace_eq_coindV_inf` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d7fba7f12692 noted=d7fba7f12692 -->

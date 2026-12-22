@@ -39,8 +39,8 @@ content_hash: 5ac31d81645f
 - [`integers`](03-integers.md#frag-6a44d18c)
 
 **Used by:**
-- [`measurable_contentIndex`](14-measurable_contentIndex.md#frag-2f4d65ac)
-- [`lintegral_contentIndex_pow_le`](15-lintegral_contentIndex_pow_le.md#frag-50bc9609)
+- [`measurable_contentIndex`](14-measurable_contentIndex.md#frag-d4cbdbdb)
+- [`lintegral_contentIndex_pow_le`](15-lintegral_contentIndex_pow_le.md#frag-91e77541)
 - [`exists_isCommonBound`](../../../../New/Spanning/Frames/StandardLevel.lean/26-exists_isCommonBound.md#frag-8fb7934e) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
@@ -48,7 +48,7 @@ content_hash: 5ac31d81645f
 ## 1 · `contentIndex` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=26225d99dd69 noted=26225d99dd69 -->

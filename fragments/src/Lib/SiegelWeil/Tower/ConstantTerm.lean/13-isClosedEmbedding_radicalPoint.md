@@ -50,8 +50,8 @@ content_hash: ec6bac280df6
 - [`conjTranspose_stdForm`](../../../Adelic/Unitary/GramMatrix.lean/03-conjTranspose_stdForm.md#frag-933392cf) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 
 **Used by:**
-- [`radicalHomeomorph`](17-radicalHomeomorph-and-1-more.md#frag-230ce00f)
 - [`isClosed_radicalSubgroup`](16-mem_radicalSubgroup_iff-and-2-more.md#frag-50e45315)
+- [`radicalHomeomorph`](17-radicalHomeomorph-and-1-more.md#frag-230ce00f)
 - [`lintegral_radicalHaar_conj_lineLevi`](20-lintegral_radicalHaar_conj_lineLevi.md#frag-8f56eb90)
 <!-- /frag:links -->
 

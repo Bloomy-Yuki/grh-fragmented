@@ -55,7 +55,7 @@ content_hash: 5eec6b1a80bc
 ## 1 · `ribetCocycles.apply_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4eb0e3222baa noted=4eb0e3222baa -->

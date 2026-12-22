@@ -47,11 +47,11 @@ content_hash: 9637a4c8c00c
 
 **Used by:**
 - [`liftFn_datum_point_inv_mul`](../GluedForms.lean/06-liftFn_datum_point_inv_mul.md#frag-14f3ac74) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`exists_congruenceGroup_inv_eq_one_sub`](29-exists_congruenceGroup_inv_eq_one_sub.md#frag-27c202f7)
-- [`genResidue_smul_eq_inclMatrix_iff`](13-genResidue_smul_eq_inclMatrix_iff.md#frag-49ff8cd0)
 - [`norm_schur_inv_cols_le_weylGauge`](../GluedForms.lean/13-norm_schur_inv_cols_le_weylGauge.md#frag-68be0f2d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`exists_genResidue_mul_stackOverGenScalar_eq_zero`](36-exists_genResidue_mul_stackOverGenScalar_eq_zero.md#frag-a7b466f2)
+- [`genResidue_smul_eq_inclMatrix_iff`](13-genResidue_smul_eq_inclMatrix_iff.md#frag-49ff8cd0)
 - [`DividedLattice.reduceAt_conj_eq_one`](18-DividedLattice.reduceAt_conj_eq_one.md#frag-e642b99f)
+- [`exists_congruenceGroup_inv_eq_one_sub`](29-exists_congruenceGroup_inv_eq_one_sub.md#frag-27c202f7)
+- [`exists_genResidue_mul_stackOverGenScalar_eq_zero`](36-exists_genResidue_mul_stackOverGenScalar_eq_zero.md#frag-a7b466f2)
 <!-- /frag:links -->
 
 <a id="frag-8c2b5fb1"></a>

@@ -47,7 +47,7 @@ content_hash: 8c5672f04ef1
 ## 1 · `Matrix.IsAccretive.weightMinors_ne_zero` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2468ab3176c2 noted=2468ab3176c2 -->

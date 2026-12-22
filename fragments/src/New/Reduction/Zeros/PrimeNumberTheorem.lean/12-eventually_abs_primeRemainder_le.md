@@ -47,8 +47,8 @@ $$|R_q(y)|\le\frac{1}{(\log y)^{B}}\qquad\text{for all large }y .$$
 - [`eventually_norm_logDerivMean_div_le`](11-eventually_norm_logDerivMean_div_le.md#frag-9f739324)
 
 **Used by:**
-- [`tendsto_primeRemainder`](13-tendsto_primeRemainder.md#frag-435926d5)
 - [`eventually_abs_primeRemainder_exp_le`](../../OneSidedBound.lean/04-eventually_abs_primeRemainder_exp_le.md#frag-6332aef4) · `src/New/Reduction/OneSidedBound.lean`
+- [`tendsto_primeRemainder`](13-tendsto_primeRemainder.md#frag-435926d5)
 <!-- /frag:links -->
 
 <a id="frag-55e5f8e9"></a>

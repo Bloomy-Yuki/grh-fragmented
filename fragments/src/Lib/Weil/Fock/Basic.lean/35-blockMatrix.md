@@ -46,7 +46,7 @@ content_hash: be1ca42078c3
 ## 1 · `blockMatrix` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c0d453f62948 noted=c0d453f62948 -->

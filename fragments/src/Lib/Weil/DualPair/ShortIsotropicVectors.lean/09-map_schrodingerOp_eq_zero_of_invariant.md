@@ -49,8 +49,8 @@ content_hash: 532edf8d6c5e
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`exists_norm_schrodingerOp_le_of_isShortPair`](../KernelDecay.lean/11-exists_norm_schrodingerOp_le_of_isShortPair.md#frag-11f36ef3) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 - [`mul_eq_zero_of_zeroTerm_ne_zero`](../../../SiegelWeil/RallisInner/Doubling.lean/14-mul_eq_zero_of_zeroTerm_ne_zero.md#frag-2eebbc38) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`exists_norm_schrodingerOp_le_of_isShortPair`](../KernelDecay.lean/11-exists_norm_schrodingerOp_le_of_isShortPair.md#frag-11f36ef3) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 - [`theta_zeroTerm_stdColDatum_eq_zero`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/13-theta_zeroTerm_stdColDatum_eq_zero.md#frag-68e6eea6) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 <!-- /frag:links -->
 

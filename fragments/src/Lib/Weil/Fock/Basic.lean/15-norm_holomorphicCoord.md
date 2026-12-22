@@ -47,7 +47,7 @@ content_hash: c407f6f9bb39
 ## 1 · `norm_holomorphicCoord` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9f0879d4a6a7 noted=9f0879d4a6a7 -->

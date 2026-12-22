@@ -51,9 +51,9 @@ content_hash: 7df668249436
 - [`weilMultiplier_conj_levi`](../ThetaInvariance.lean/09-weilMultiplier_conj_levi.md#frag-2781fa84) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`levi_mulVec_lAdelic_mulVec_conjTranspose_mulVec`](../ThetaInvariance.lean/11-levi_mulVec_lAdelic_mulVec_conjTranspose_mulVec.md#frag-916f43f6) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`zeroTerm_omega_levi`](../ThetaInvariance.lean/12-zeroTerm_omega_levi.md#frag-892892df) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/15-New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal.md#frag-5e4e3258) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`lineLevi_mem_lineStabilizer`](../../../SiegelWeil/Tower/ConstantTerm.lean/28-lineLevi_mem_lineStabilizer.md#frag-8e73774f) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`lineTerm_pairWeil_levi`](../../../SiegelWeil/Tower/LineTerms.lean/06-lineTerm_pairWeil_levi.md#frag-ec3e4acd) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/15-New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal.md#frag-5e4e3258) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
 <a id="frag-528a6540"></a>

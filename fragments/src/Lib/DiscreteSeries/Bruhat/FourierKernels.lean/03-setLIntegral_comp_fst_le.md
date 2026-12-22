@@ -46,7 +46,7 @@ content_hash: 78d46f5d770a
 ## 1 · `setLIntegral_comp_fst_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d804f4cbc7b1 noted=d804f4cbc7b1 -->

@@ -47,7 +47,7 @@ content_hash: bb752469523f
 ## 1 · `map_copySubst` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=983552b8f429 noted=983552b8f429 -->

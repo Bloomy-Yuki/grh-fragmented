@@ -50,7 +50,7 @@ content_hash: f56fbf3b9ede
 ## 1 · `shiftedMean_lineShift_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=33de20f64b9c noted=33de20f64b9c -->

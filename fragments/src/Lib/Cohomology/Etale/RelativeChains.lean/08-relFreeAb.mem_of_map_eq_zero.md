@@ -40,9 +40,9 @@ content_hash: 4d2a4c80dea4
 - [`relFreeAb.π`](../Basic.lean/57-abCoker-and-5-more.md#frag-9e832946) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`isFiniteLerayHirsch_iff_of_locally_bijective`](../../../PadicComparison/Duality/GoodPairs.lean/12-isFiniteLerayHirsch_iff_of_locally_bijective.md#frag-005d33b9) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`exists_transfer_map`](14-exists_transfer_map.md#frag-6eeaa11a)
 - [`shortExact_triple`](17-shortExact_triple.md#frag-8e016249)
+- [`isFiniteLerayHirsch_iff_of_locally_bijective`](../../../PadicComparison/Duality/GoodPairs.lean/12-isFiniteLerayHirsch_iff_of_locally_bijective.md#frag-005d33b9) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 <!-- /frag:links -->
 
 <a id="frag-9f301c7e"></a>

@@ -42,8 +42,8 @@ content_hash: 824715574bb4
 - [`leadingWedge`](06-leadingWedge.md#frag-e3c1d6b5)
 
 **Used by:**
-- [`mem_range_leadingWedge`](10-mem_range_leadingWedge.md#frag-7a634f02)
 - [`leadingWedge_extremalFilling`](../../Branching/NormBound.lean/13-leadingWedge_extremalFilling.md#frag-c7af5d47) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`mem_range_leadingWedge`](10-mem_range_leadingWedge.md#frag-7a634f02)
 - [`aeval_fillingPoly_leadingWedge`](17-aeval_fillingPoly_leadingWedge.md#frag-e673ef43)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 824715574bb4
 ## 1 · `leadingWedge_castAdd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e79f9542a6ed noted=e79f9542a6ed -->

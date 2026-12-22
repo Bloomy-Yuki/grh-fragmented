@@ -40,8 +40,8 @@ content_hash: 5b43116f77de
 - [`RealVectors`](14-RealVectors.md#frag-be57213a)
 
 **Used by:**
-- [`isPeriodMap_vecMulVec_sub_one_of_sub_smul_eq`](../ModelExists.lean/10-isPeriodMap_vecMulVec_sub_one_of_sub_smul_eq.md#frag-4691035f) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 - [`IsPeriodMap.complexMul`](31-IsPeriodMap.complexMul.md#frag-9e29f284)
+- [`isPeriodMap_vecMulVec_sub_one_of_sub_smul_eq`](../ModelExists.lean/10-isPeriodMap_vecMulVec_sub_one_of_sub_smul_eq.md#frag-4691035f) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 - [`exists_isIsogenyOfMatrix`](../TorusModel.lean/18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 5b43116f77de
 ## 1 · `smul_eq_re_smul_add_im_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=963be58966e4 noted=963be58966e4 -->

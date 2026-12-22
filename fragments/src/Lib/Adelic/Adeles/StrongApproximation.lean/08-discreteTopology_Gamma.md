@@ -44,16 +44,16 @@ content_hash: 82c1ab64f09c
 - [`G.continuous_adeleMatrix`](../../Unitary/Defs.lean/26-G.continuous_adeleMatrix.md#frag-5e7965d5) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`exists_summable_zeroTerm_bound`](../../../SiegelWeil/Formula/WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-0e932094) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`instance {E : Type*} [Field E] [CMType E] (W : Space E n 1)…`](../../Unitary/WeakApproximation.lean/04-instance-E-Type-Field-E-CMType-E-W-Space-E-n-1.md#frag-83142a21) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
 - [`instance {S : Subgroup (U V.J)} : DiscreteTopology (Subgrou…`](09-instance-S-Subgroup-U-V.J-DiscreteTopology-Subgrou.md#frag-e611d595)
+- [`instance {E : Type*} [Field E] [CMType E] (W : Space E n 1)…`](../../Unitary/WeakApproximation.lean/04-instance-E-Type-Field-E-CMType-E-W-Space-E-n-1.md#frag-83142a21) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
+- [`exists_summable_zeroTerm_bound`](../../../SiegelWeil/Formula/WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-0e932094) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 <!-- /frag:links -->
 
 <a id="frag-99211153"></a>
 ## 1 · `discreteTopology_Gamma` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=95dbca2d24de noted=95dbca2d24de -->

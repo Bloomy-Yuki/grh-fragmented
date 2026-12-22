@@ -43,9 +43,9 @@ content_hash: 5d2589789c48
 - [`QuadField.exists_algebraMap_eq_of_star_eq`](05-QuadField.exists_algebraMap_eq_of_star_eq.md#frag-85e243cf)
 
 **Used by:**
-- [`New.Parameters.exists_intCast_eq_norm_archCoords_sq`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/10-New.Parameters.exists_intCast_eq_norm_archCoords_sq.md#frag-7d3f720e) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`exists_pow_add_conj_pow_eq_intCast`](22-exists_pow_add_conj_pow_eq_intCast-and-1-more.md#frag-e466fbcb)
 - [`exists_natCast_eq_sum_norm_sq`](11-exists_natCast_eq_sum_norm_sq.md#frag-e809c839)
+- [`exists_pow_add_conj_pow_eq_intCast`](22-exists_pow_add_conj_pow_eq_intCast-and-1-more.md#frag-e466fbcb)
+- [`New.Parameters.exists_intCast_eq_norm_archCoords_sq`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/10-New.Parameters.exists_intCast_eq_norm_archCoords_sq.md#frag-7d3f720e) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-82eed92d"></a>

@@ -40,14 +40,14 @@ content_hash: c1ec7d1ebbe1
 - [`Eigensystem`](07-repOff-and-2-more.md#frag-b6bbb0a4)
 
 **Used by:**
-- [`exists_diagOp_mem_ellIntegralForms`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/16-exists_diagOp_mem_ellIntegralForms.md#frag-0c99a703) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
 - [`diagOp_apply`](18-diagOp_apply.md#frag-15e19048)
-- [`diagOp_toSmoothForm_typeProjection`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/31-diagOp_toSmoothForm_typeProjection.md#frag-21fd62a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`diagOp_typeProjection_eq_zero_of_mem_span`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/32-diagOp_typeProjection_eq_zero_of_mem_span.md#frag-32e09be8) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`heckeEigenvalues_mem_heckeAlgebra`](../../../New/Congruences/FirstOrder/TiedTraces.lean/13-heckeEigenvalues_mem_heckeAlgebra.md#frag-419a0679) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`systemAction`](21-systemAction.md#frag-4c736746)
 - [`isClosed_heckeAlgebra`](23-isClosed_heckeAlgebra.md#frag-a02d2b9b)
+- [`exists_diagOp_mem_ellIntegralForms`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/16-exists_diagOp_mem_ellIntegralForms.md#frag-0c99a703) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
 - [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-bd468a3b) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`diagOp_toSmoothForm_typeProjection`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/31-diagOp_toSmoothForm_typeProjection.md#frag-21fd62a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`diagOp_typeProjection_eq_zero_of_mem_span`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/32-diagOp_typeProjection_eq_zero_of_mem_span.md#frag-7a4f2d82) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`heckeEigenvalues_mem_heckeAlgebra`](../../../New/Congruences/FirstOrder/TiedTraces.lean/13-heckeEigenvalues_mem_heckeAlgebra.md#frag-419a0679) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`heckeAction_mul_norm_mul_eq_zero`](../../../New/Congruences/FirstOrder/TiedTraces.lean/33-heckeAction_mul_norm_mul_eq_zero.md#frag-da9d9237) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: c1ec7d1ebbe1
 ## 1 · `diagOp` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3bc09cf10461 noted=3bc09cf10461 -->

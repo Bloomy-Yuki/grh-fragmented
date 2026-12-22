@@ -38,38 +38,38 @@ content_hash: 3290755a3bc5
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`leadingMinorAlong_newRowOrder_zero`](../../Branching/NormBound.lean/21-leadingMinorAlong_newRowOrder_zero.md#frag-0309c8d0) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`exists_int_branching_of_weylKernel`](../../Branching/IntegralMap.lean/10-exists_int_branching_of_weylKernel.md#frag-0984c797) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`_root_.New.exists_branching_matrix`](../../Branching/IntegralMap.lean/12-_root_.New.exists_branching_matrix.md#frag-0a23f75a) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`exists_eval_detPowToPoly_eq_mul_branchKernel`](../../Branching/IntegralMap.lean/09-exists_eval_detPowToPoly_eq_mul_branchKernel.md#frag-0f14e891) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`prod_det_blockScalar_branchRows`](../../Branching/NormBound.lean/23-prod_det_blockScalar_branchRows.md#frag-14aea202) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`extendedTensor`](../../Branching/NormBound.lean/19-extendedTensor.md#frag-1b52ed8a) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`weylNormSq_mulVec_le_of_equivariant`](../../Branching/NormBound.lean/30-weylNormSq_mulVec_le_of_equivariant.md#frag-1e4be760) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`exists_cyclic_lower_triangular`](../../Branching/IntegralMap.lean/03-exists_cyclic_lower_triangular.md#frag-1f0e765f) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`IsBranchingMap`](../../../../New/UpperBound/Objects/Columns.lean/36-IsBranchingMap.md#frag-3cb53005) · `src/New/UpperBound/Objects/Columns.lean`
-- [`extendedTensor_dotProduct`](../../Branching/NormBound.lean/24-extendedTensor_dotProduct.md#frag-418e027b) · `src/Lib/GLn/Branching/NormBound.lean`
 - [`val_fst_blockEmb_one`](../../../Adelic/AutomorphicForms/BlockPeriods.lean/02-val_fst_blockEmb_one.md#frag-65fde5be) · `src/Lib/Adelic/AutomorphicForms/BlockPeriods.lean`
-- [`GaugeLe.restrictToY_of_diag`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/11-GaugeLe.restrictToY_of_diag.md#frag-6c29516e) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
-- [`branchKernel_blockScalar`](../../Branching/IntegralMap.lean/07-branchKernel_blockScalar.md#frag-73466e91) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`restrictToY`](../../../../New/UpperBound/Objects/Columns.lean/42-restrictToY.md#frag-7b0d9475) · `src/New/UpperBound/Objects/Columns.lean`
-- [`spansBranchingMaps_of_equivariant`](../../Branching/IntegralMap.lean/11-spansBranchingMaps_of_equivariant.md#frag-7b29b61e) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`exists_eq_smul_of_intertwines`](../../../Adelic/AutomorphicForms/BlockPeriods.lean/05-exists_eq_smul_of_intertwines.md#frag-8c4bd57a) · `src/Lib/Adelic/AutomorphicForms/BlockPeriods.lean`
-- [`map_branchKernel`](../../Branching/IntegralMap.lean/05-map_branchKernel.md#frag-a4417bb5) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`branchKernel`](../../Branching/IntegralMap.lean/04-branchKernel-and-1-more.md#frag-b5c72da2) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`det_mul_dotProduct_mulVec_eq_extendedTensor`](../../Branching/NormBound.lean/26-det_mul_dotProduct_mulVec_eq_extendedTensor.md#frag-bcb6ae98) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`star_extendedTensor`](../../Branching/NormBound.lean/28-star_extendedTensor.md#frag-bccb57d9) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`rowSubst_branchVector`](../../Branching/NormBound.lean/04-rowSubst_branchVector.md#frag-d1c8f802) · `src/Lib/GLn/Branching/NormBound.lean`
 - [`fst_blockEmb_one_one`](../../../Adelic/AutomorphicForms/BlockPeriods.lean/03-fst_blockEmb_one_one-and-2-more.md#frag-df31d2a4) · `src/Lib/Adelic/AutomorphicForms/BlockPeriods.lean`
-- [`leadingMinorAlong_newRowOrder_top`](../../Branching/NormBound.lean/22-leadingMinorAlong_newRowOrder_top.md#frag-f7e882a3) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`exists_isBranchingPairing`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/08-exists_isBranchingPairing.md#frag-f82fc897) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`exists_eq_smul_of_intertwines`](../../../Adelic/AutomorphicForms/BlockPeriods.lean/05-exists_eq_smul_of_intertwines.md#frag-8c4bd57a) · `src/Lib/Adelic/AutomorphicForms/BlockPeriods.lean`
 - [`_root_.New.SpansBranchingMaps`](../../Branching/IntegralMap.lean/02-_root_.New.SpansBranchingMaps.md#frag-ffbb8eb9) · `src/Lib/GLn/Branching/IntegralMap.lean`
+- [`exists_cyclic_lower_triangular`](../../Branching/IntegralMap.lean/03-exists_cyclic_lower_triangular.md#frag-1f0e765f) · `src/Lib/GLn/Branching/IntegralMap.lean`
+- [`branchKernel`](../../Branching/IntegralMap.lean/04-branchKernel-and-1-more.md#frag-b5c72da2) · `src/Lib/GLn/Branching/IntegralMap.lean`
+- [`map_branchKernel`](../../Branching/IntegralMap.lean/05-map_branchKernel.md#frag-a4417bb5) · `src/Lib/GLn/Branching/IntegralMap.lean`
+- [`branchKernel_blockScalar`](../../Branching/IntegralMap.lean/07-branchKernel_blockScalar.md#frag-73466e91) · `src/Lib/GLn/Branching/IntegralMap.lean`
+- [`exists_eval_detPowToPoly_eq_mul_branchKernel`](../../Branching/IntegralMap.lean/09-exists_eval_detPowToPoly_eq_mul_branchKernel.md#frag-0f14e891) · `src/Lib/GLn/Branching/IntegralMap.lean`
+- [`exists_int_branching_of_weylKernel`](../../Branching/IntegralMap.lean/10-exists_int_branching_of_weylKernel.md#frag-76433dec) · `src/Lib/GLn/Branching/IntegralMap.lean`
+- [`spansBranchingMaps_of_equivariant`](../../Branching/IntegralMap.lean/11-spansBranchingMaps_of_equivariant.md#frag-8b168ef6) · `src/Lib/GLn/Branching/IntegralMap.lean`
+- [`_root_.New.exists_branching_matrix`](../../Branching/IntegralMap.lean/12-_root_.New.exists_branching_matrix.md#frag-0a23f75a) · `src/Lib/GLn/Branching/IntegralMap.lean`
+- [`rowSubst_branchVector`](../../Branching/NormBound.lean/04-rowSubst_branchVector.md#frag-ff49fda9) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`extendedTensor`](../../Branching/NormBound.lean/19-extendedTensor.md#frag-1b52ed8a) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`leadingMinorAlong_newRowOrder_zero`](../../Branching/NormBound.lean/21-leadingMinorAlong_newRowOrder_zero.md#frag-0309c8d0) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`leadingMinorAlong_newRowOrder_top`](../../Branching/NormBound.lean/22-leadingMinorAlong_newRowOrder_top.md#frag-f7e882a3) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`prod_det_blockScalar_branchRows`](../../Branching/NormBound.lean/23-prod_det_blockScalar_branchRows.md#frag-14aea202) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`extendedTensor_dotProduct`](../../Branching/NormBound.lean/24-extendedTensor_dotProduct.md#frag-418e027b) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`det_mul_dotProduct_mulVec_eq_extendedTensor`](../../Branching/NormBound.lean/26-det_mul_dotProduct_mulVec_eq_extendedTensor.md#frag-e1cd0509) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`star_extendedTensor`](../../Branching/NormBound.lean/28-star_extendedTensor.md#frag-bccb57d9) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`weylNormSq_mulVec_le_of_equivariant`](../../Branching/NormBound.lean/30-weylNormSq_mulVec_le_of_equivariant.md#frag-1e4be760) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`exists_isBranchingPairing`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/08-exists_isBranchingPairing.md#frag-f82fc897) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`GaugeLe.restrictToY_of_diag`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/11-GaugeLe.restrictToY_of_diag.md#frag-6c29516e) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
+- [`IsBranchingMap`](../../../../New/UpperBound/Objects/Columns.lean/36-IsBranchingMap.md#frag-3cb53005) · `src/New/UpperBound/Objects/Columns.lean`
+- [`restrictToY`](../../../../New/UpperBound/Objects/Columns.lean/42-restrictToY.md#frag-7b0d9475) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
 <a id="frag-5a9ca92b"></a>
 ## 1 · `blockScalar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd8605d86d82 noted=fd8605d86d82 -->

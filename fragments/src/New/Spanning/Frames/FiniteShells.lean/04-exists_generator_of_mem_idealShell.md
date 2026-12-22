@@ -43,8 +43,8 @@ content_hash: b4d2435026b0
 - [`exists_denominator_ideal`](03-exists_denominator_ideal.md#frag-65f28df9)
 
 **Used by:**
-- [`exists_gauge_idealShell_subset`](06-exists_gauge_idealShell_subset.md#frag-2bfb17f2)
 - [`hasDeepVector_of_mem_idealShell`](05-hasDeepVector_of_mem_idealShell.md#frag-e4ada802)
+- [`exists_gauge_idealShell_subset`](06-exists_gauge_idealShell_subset.md#frag-2bfb17f2)
 <!-- /frag:links -->
 
 <a id="frag-b321b5d1"></a>

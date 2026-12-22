@@ -42,6 +42,7 @@ content_hash: b307ac962924
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`IsUnitary`](../../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`cyclicSpan`](../ParahoricStructure.lean/28-cyclicSpan.md#frag-4b81bee6) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`torusChar`, `normAbsChar`](../ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
@@ -55,6 +56,7 @@ content_hash: b307ac962924
 - [`New.exists_eigencharacter`](../../../General/LinearAlgebra/Eigenvalues.lean/11-New.exists_eigencharacter.md#frag-ebf00d2d) · `src/Lib/General/LinearAlgebra/Eigenvalues.lean`
 - [`exists_mul_powers_eq_of_strictMono`](17-exists_mul_powers_eq_of_strictMono.md#frag-2711238c)
 - [`diagGL_mul_permGL`](../ParahoricStructure.lean/03-permGL_mem_intGL-and-2-more.md#frag-d7ada328) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`compactMean_mem_levelSpace`](../../../Adelic/Hecke/ClassSums.lean/37-compactMean_mem_levelSpace-and-1-more.md#frag-a0482dde) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`New.exists_eigenvector_of_functional`](../../../General/LinearAlgebra/Eigenvalues.lean/08-New.exists_eigenvector_of_functional.md#frag-2e314c80) · `src/Lib/General/LinearAlgebra/Eigenvalues.lean`
 
 **Used by:**
@@ -93,7 +95,7 @@ lemma exists_sorted_isIwahoriEigen_of_diagGL_smul (hϖ : v ϖ.val = exp (-1))
       ∃ σ : Perm (Fin N), Antitone ((fun i : Fin N ↦ ‖(θ i ϖ : ℂ)‖) ∘ σ) ∧
         ∃ y ∈ cyclicSpan ρ.ρ x, IsIwahoriEigen ρ (torusChar (θ ∘ σ)) y := by
 ```
-<sub>`frag:b8814e6d` · L546–566 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`cyclicSpan`](../ParahoricStructure.lean/28-cyclicSpan.md#frag-4b81bee6), [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5), [`torusChar`](../ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b) +1 more</sub>
+<sub>`frag:b8814e6d` · L546–566 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`IsUnitary`](../../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c), [`cyclicSpan`](../ParahoricStructure.lean/28-cyclicSpan.md#frag-4b81bee6), [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -204,7 +206,7 @@ end New
 
 end SortedExponents
 ```
-<sub>`frag:1df567ba` · L568–658 · uses [`exists_iwahoriHeckeHom_injective`](../QuadraticRelation.lean/13-exists_iwahoriHeckeHom_injective.md#frag-b70ddfab), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`cyclicSpan`](../ParahoricStructure.lean/28-cyclicSpan.md#frag-4b81bee6), [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a), [`iwahoriHeckeHom`](../ParahoricStructure.lean/27-iwahoriHeckeHom.md#frag-18ff1570), [`compactMean_mem_cyclicSpan`](../ParahoricStructure.lean/30-compactMean_mem_cyclicSpan.md#frag-ceea8090), [`diagGL_mem_intGL`](../ParahoricStructure.lean/20-transvectionGL_mem_proIwahori-and-2-more.md#frag-602945bb) +10 more</sub>
+<sub>`frag:1df567ba` · L568–658 · uses [`exists_iwahoriHeckeHom_injective`](../QuadraticRelation.lean/13-exists_iwahoriHeckeHom_injective.md#frag-b70ddfab), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`cyclicSpan`](../ParahoricStructure.lean/28-cyclicSpan.md#frag-4b81bee6), [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a), [`iwahoriHeckeHom`](../ParahoricStructure.lean/27-iwahoriHeckeHom.md#frag-18ff1570), [`compactMean_mem_cyclicSpan`](../ParahoricStructure.lean/30-compactMean_mem_cyclicSpan.md#frag-ceea8090), [`diagGL_mem_intGL`](../ParahoricStructure.lean/20-transvectionGL_mem_proIwahori-and-2-more.md#frag-602945bb) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,9 +38,9 @@ content_hash: e2af1e622fbd
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`isCMField_adjoinRoot_of_forall_root_mul_star_eq`](05-isCMField_adjoinRoot_of_forall_root_mul_star_eq.md#frag-2e0968ca)
-- [`New.isCMField_fixedField_zpowers`](../../../GaloisRep/BaseChange/GlobalRoot.lean/05-New.isCMField_fixedField_zpowers.md#frag-892e6427) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 - [`instance : IsCMField (stepField χ)`](../../../ClassField/Grunwald.lean/10-instance-IsCMField-stepField.md#frag-c3d47276) · `src/Lib/ClassField/Grunwald.lean`
+- [`New.isCMField_fixedField_zpowers`](../../../GaloisRep/BaseChange/GlobalRoot.lean/05-New.isCMField_fixedField_zpowers.md#frag-892e6427) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`isCMField_adjoinRoot_of_forall_root_mul_star_eq`](05-isCMField_adjoinRoot_of_forall_root_mul_star_eq.md#frag-2e0968ca)
 <!-- /frag:links -->
 
 <a id="frag-050df314"></a>

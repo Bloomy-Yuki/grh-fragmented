@@ -39,8 +39,8 @@ content_hash: 6d300a809be9
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`coeff_mul_alternant_of_level_le`](10-coeff_mul_alternant_of_level_le.md#frag-4f8bf443)
 - [`coeff_top_of_isConeSeriesMultiple`](05-coeff_top_of_isConeSeriesMultiple.md#frag-94f38a42)
+- [`coeff_mul_alternant_of_level_le`](10-coeff_mul_alternant_of_level_le.md#frag-4f8bf443)
 <!-- /frag:links -->
 
 <a id="frag-0679f128"></a>

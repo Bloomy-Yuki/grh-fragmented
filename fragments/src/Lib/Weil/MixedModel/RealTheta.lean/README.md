@@ -30,7 +30,7 @@
 | 18 | [`IsAdapted.exists_apply_zero_omega_integrated_eq`](18-IsAdapted.exists_apply_zero_omega_integrated_eq.md) | lemma | 489–541 | — | — | ⬜ | *not described yet* |
 | 19 | [`IsAdapted.exists_map_vacVector_apply_zero_omega_eq`](19-IsAdapted.exists_map_vacVector_apply_zero_omega_eq.md) | lemma | 544–583 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ProductsAndTransport.lean](../../Construction/ProductsAndTransport.lean/README.md) · [IsotropicSplitting.lean](../IsotropicSplitting.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Construction/ProductsAndTransport.lean`](../../Construction/ProductsAndTransport.lean/README.md) · [`src/Lib/Weil/MixedModel/IsotropicSplitting.lean`](../IsotropicSplitting.lean/README.md)
 
-**Used by files:** [ThetaJets.lean](../../Construction/ThetaJets.lean/README.md) · [ZeroTerm.lean](../ZeroTerm.lean/README.md)
+**Used by files:** [`src/Lib/Weil/Construction/ThetaJets.lean`](../../Construction/ThetaJets.lean/README.md) · [`src/Lib/Weil/MixedModel/ZeroTerm.lean`](../ZeroTerm.lean/README.md)
 <!-- /frag:index -->

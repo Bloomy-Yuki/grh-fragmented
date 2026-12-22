@@ -52,7 +52,7 @@ content_hash: b5362a74d332
 ## 1 · `upsilon_atUniformizer_eq_neg_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ebadcf6e0167 noted=ebadcf6e0167 -->

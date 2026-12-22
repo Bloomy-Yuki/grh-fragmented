@@ -43,8 +43,8 @@ content_hash: 5907a08a2483
 - [`mul_pow_le_degree`](23-mul_pow_le_degree.md#frag-793035b6)
 
 **Used by:**
-- [`mul_defectThreshold_le_mul_degree`](30-mul_defectThreshold_le_mul_degree.md#frag-65f65798)
 - [`multinomialExponent_mul_le_degree`](28-multinomialExponent_mul_le_degree.md#frag-e12d7632)
+- [`mul_defectThreshold_le_mul_degree`](30-mul_defectThreshold_le_mul_degree.md#frag-65f65798)
 <!-- /frag:links -->
 
 <a id="frag-2e038d2a"></a>

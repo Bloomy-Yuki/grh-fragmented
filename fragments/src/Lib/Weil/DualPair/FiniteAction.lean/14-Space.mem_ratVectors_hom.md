@@ -50,15 +50,15 @@ content_hash: fb1d2ab4d73e
 
 **Used by:**
 - [`exists_theta_negSource`](25-exists_theta_negSource.md#frag-5041373c)
-- [`mem_ratVectors_hom_move`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/04-mem_ratVectors_hom_move.md#frag-e640c2ba) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`exists_theta_flipCoords_map_eq_mul`](../Flip.lean/08-exists_theta_flipCoords_map_eq_mul.md#frag-e84cf2eb) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`mem_ratVectors_hom_move`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/04-mem_ratVectors_hom_move.md#frag-e640c2ba) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 <!-- /frag:links -->
 
 <a id="frag-108d6f55"></a>
 ## 1 · `Space.mem_ratVectors_hom` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52f1a0f2b731 noted=52f1a0f2b731 -->

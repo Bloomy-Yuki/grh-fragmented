@@ -29,7 +29,7 @@
 | 17 | [`IsKDominant.weightMinors_mul_borel`](17-IsKDominant.weightMinors_mul_borel.md) | theorem | 285–320 | — | — | ⬜ | *not described yet* |
 | 18 | [`IsKDominant.weightMinors_oppBorel_mul`](18-IsKDominant.weightMinors_oppBorel_mul.md) | lemma | 323–345 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [RightDerivatives.lean](../../FlenstedJensen/RightDerivatives.lean/README.md) · [MinorProducts.lean](../../../General/LinearAlgebra/MinorProducts.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`](../../FlenstedJensen/RightDerivatives.lean/README.md) · [`src/Lib/General/LinearAlgebra/MinorProducts.lean`](../../../General/LinearAlgebra/MinorProducts.lean/README.md)
 
-**Used by files:** [PolarDecomposition.lean](../../../General/LinearAlgebra/PolarDecomposition.lean/README.md) · [ZeroTerm.lean](../../../Weil/MixedModel/ZeroTerm.lean/README.md)
+**Used by files:** [`src/Lib/General/LinearAlgebra/PolarDecomposition.lean`](../../../General/LinearAlgebra/PolarDecomposition.lean/README.md) · [`src/Lib/Weil/MixedModel/ZeroTerm.lean`](../../../Weil/MixedModel/ZeroTerm.lean/README.md)
 <!-- /frag:index -->

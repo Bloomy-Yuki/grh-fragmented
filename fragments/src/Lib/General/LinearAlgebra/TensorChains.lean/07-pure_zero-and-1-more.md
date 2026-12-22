@@ -39,9 +39,9 @@ content_hash: 89eb9eb711ef
 - [`pure`](06-New.TensorChain-and-1-more.md#frag-53f5f5de)
 
 **Used by:**
+- [`lift_pure`](09-lift_zero_apply-and-2-more.md#frag-f6a33002)
 - [`pure_smul`](13-pure_smul.md#frag-bce8aa45)
 - [`pure_sum`](15-pure_sum.md#frag-e89a667b)
-- [`lift_pure`](09-lift_zero_apply-and-2-more.md#frag-f6a33002)
 <!-- /frag:links -->
 
 <a id="frag-1afbde2a"></a>

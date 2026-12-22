@@ -44,16 +44,16 @@ content_hash: cfabc2c7baf2
 - [`New.DiscreteSeries.zpow_sum_of_ne_zero`](../../../General/NumberTheory/FrobeniusOrbits.lean/02-New.DiscreteSeries.zpow_sum_of_ne_zero.md#frag-88f9f6da) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
 
 **Used by:**
-- [`ideleAbs_det_dyadicDiag_natCast`](11-ideleAbs_det_dyadicDiag_natCast-and-3-more.md#frag-365c6fc5)
 - [`exists_mul_twoAtInfinity_pow_mul_eq_toAdele`](../FiniteVolume.lean/02-exists_mul_twoAtInfinity_pow_mul_eq_toAdele.md#frag-3a6c08cd) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`exists_isCompact_profileBases`](../FiniteVolume.lean/05-exists_isCompact_profileBases.md#frag-442ec6d3) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`ideleAbs_det_dyadicDiag_natCast`](11-ideleAbs_det_dyadicDiag_natCast-and-3-more.md#frag-365c6fc5)
 <!-- /frag:links -->
 
 <a id="frag-ff9ee629"></a>
 ## 1 · `ideleAbs_det_dyadicDiag` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2a2caeb5c984 noted=2a2caeb5c984 -->

@@ -40,8 +40,8 @@ content_hash: f432376ad58c
 - [`Lift.exists_adicBasis`](35-Lift.exists_adicBasis.md#frag-65672f7a)
 
 **Used by:**
-- [`exists_spanning_matrix`](../../../PadicHodge/Kisin/PeriodMatrixBasis.lean/22-exists_spanning_matrix.md#frag-5ef36447) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`crysCocycles.finite_and_finrank_eq_of_rank_eq`](../../../PadicHodge/BlochKato.lean/24-crysCocycles.finite_and_finrank_eq_of_rank_eq.md#frag-743f2048) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`exists_spanning_matrix`](../../../PadicHodge/Kisin/PeriodMatrixBasis.lean/22-exists_spanning_matrix.md#frag-5ef36447) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`finite_free_of_fixed_periods`](../../../PadicHodge/Limit/CrystallineLimit.lean/12-finite_free_of_fixed_periods.md#frag-b592ea80) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 <!-- /frag:links -->
 

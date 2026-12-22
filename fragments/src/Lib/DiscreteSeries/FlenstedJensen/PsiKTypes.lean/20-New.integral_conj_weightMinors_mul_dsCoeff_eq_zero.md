@@ -54,7 +54,7 @@ content_hash: 33b53a83f593
 ## 1 · `New.integral_conj_weightMinors_mul_dsCoeff_eq_zero` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bd043f716286 noted=bd043f716286 -->

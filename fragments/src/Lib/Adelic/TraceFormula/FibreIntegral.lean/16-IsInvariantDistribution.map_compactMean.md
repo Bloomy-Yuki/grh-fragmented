@@ -39,7 +39,9 @@ content_hash: 5d5823cec51d
 **Depends on:**
 - [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`IsInvariantDistribution`](15-IsInvariantDistribution.md#frag-4db86b89)
+- [`compactMean`](../../Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`TestFunction.conjugate`](02-TestFunction.conjugate.md#frag-c733df44)
+- [`map_compactMean_of_const`](../../Hecke/ClassSums.lean/35-map_compactMean_of_const.md#frag-02f08227) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -48,7 +50,7 @@ content_hash: 5d5823cec51d
 ## 1 · `IsInvariantDistribution.map_compactMean` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=90ff4f197333 noted=90ff4f197333 -->
@@ -65,7 +67,7 @@ lemma IsInvariantDistribution.map_compactMean [IsTopologicalGroup Γ]
     (f : TestFunction G) : I (compactMean (conjugate j) L f) = I f :=
   map_compactMean_of_const I fun l _ ↦ hI.map_conjugate l f
 ```
-<sub>`frag:b66c6084` · L219–229 · uses [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`IsInvariantDistribution`](15-IsInvariantDistribution.md#frag-4db86b89), [`TestFunction.conjugate`](02-TestFunction.conjugate.md#frag-c733df44)</sub>
+<sub>`frag:b66c6084` · L219–229 · uses [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`IsInvariantDistribution`](15-IsInvariantDistribution.md#frag-4db86b89), [`compactMean`](../../Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274), [`TestFunction.conjugate`](02-TestFunction.conjugate.md#frag-c733df44), [`map_compactMean_of_const`](../../Hecke/ClassSums.lean/35-map_compactMean_of_const.md#frag-02f08227)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

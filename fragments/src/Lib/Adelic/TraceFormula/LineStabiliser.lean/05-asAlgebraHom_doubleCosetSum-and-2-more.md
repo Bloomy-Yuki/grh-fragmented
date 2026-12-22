@@ -44,7 +44,7 @@ content_hash: 8e2696c7496b
 - [`mem_levelSpace`](../../Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
-- [`asAlgebraHom_lineHeckeLower`, `asAlgebraHom_lineHecke`](25-asAlgebraHom_lineHecke-and-4-more.md#frag-000c1e75)
+- [`asAlgebraHom_lineHecke`, `asAlgebraHom_lineHeckeLower`](25-asAlgebraHom_lineHecke-and-4-more.md#frag-64934aab)
 - [`inner_sum_of_mem_doubleCoset`](08-inner_sum_of_mem_doubleCoset.md#frag-16fff8cc)
 - [`sphericalMean_eq_self`, `apply_liftMatrix_eq`](30-apply_liftMatrix_eq-and-2-more.md#frag-cd509fff)
 - [`lineTranslate_eq_apply_of_col_eq_smul`](26-lineTranslate_eq_apply_of_col_eq_smul.md#frag-fdb14cf1)

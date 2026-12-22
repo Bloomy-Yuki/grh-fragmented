@@ -48,13 +48,13 @@ content_hash: 3d267d4fa319
 - [`blockGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/21-blockGL.md#frag-51bb7796) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`rho_fromCols_boxProd`, `doubleDatum_apply`, `theta_doubleDatum`](../../../SiegelWeil/RallisInner/Doubling.lean/08-doubleDatum_apply-and-2-more.md#frag-00bb8eac) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`integral_conj_pairTheta_mul_algFormCoeff_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/05-integral_conj_pairTheta_mul_algFormCoeff_eq_zero.md#frag-9c3b3df5) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`doubleDatum`](../../../SiegelWeil/RallisInner/Doubling.lean/04-doubleDatum.md#frag-c5322794) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`modKernel_sum_left`](../KernelLaws.lean/16-modKernel_sum_left.md#frag-e7018aad) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`doubleDatum_apply`, `rho_fromCols_boxProd`, `theta_doubleDatum`](../../../SiegelWeil/RallisInner/Doubling.lean/08-doubleDatum_apply-and-2-more.md#frag-85c811aa) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`pairWeil_boxProd_source`](17-pairWeil_boxProd_source.md#frag-f26de8b6)
-- [`theta_arrowProduct`](../TwoEdges.lean/05-theta_arrowProduct.md#frag-0b3ab571) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`modKernel_sum_left`](../KernelLaws.lean/16-modKernel_sum_left.md#frag-e7018aad) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`integral_conj_pairTheta_mul_algFormCoeff_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/05-integral_conj_pairTheta_mul_algFormCoeff_eq_zero.md#frag-9c3b3df5) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`modKernel_block_right`](../KernelLaws.lean/14-modKernel_block_right.md#frag-26db230f) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`theta_arrowProduct`](../TwoEdges.lean/05-theta_arrowProduct.md#frag-0b3ab571) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`thetaOnRealData_boxProd_eq_mul`](../../../../New/Determinant/Exchange/LargeTriple.lean/10-thetaOnRealData_boxProd_eq_mul.md#frag-49c72eed) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`doubleDatum_apply_fromCols`](../../../SiegelWeil/RallisInner/Doubling.lean/09-doubleDatum_apply_fromCols.md#frag-0bed7925) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 <!-- /frag:links -->

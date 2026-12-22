@@ -46,7 +46,7 @@ content_hash: ac4232799f46
 ## 1 · `two_mul_gaussianTheta` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ca321c899a22 noted=ca321c899a22 -->

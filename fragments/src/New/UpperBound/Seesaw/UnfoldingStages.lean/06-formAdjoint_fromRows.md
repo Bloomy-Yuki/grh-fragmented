@@ -49,7 +49,7 @@ content_hash: 88b9262cc7cf
 ## 1 · `formAdjoint_fromRows` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=88e961b1b7bc noted=88e961b1b7bc -->

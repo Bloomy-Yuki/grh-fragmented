@@ -55,7 +55,7 @@ content_hash: 9db629fc0f90
 ## 1 · `SpansLattice.hasBoundedOrbit_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0eff1b826a6d noted=0eff1b826a6d -->

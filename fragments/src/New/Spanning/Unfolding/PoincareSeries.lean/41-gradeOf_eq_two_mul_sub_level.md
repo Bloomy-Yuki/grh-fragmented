@@ -60,7 +60,7 @@ content_hash: a980cf5b9392
 ## 1 · `gradeOf_eq_two_mul_sub_level` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0343e441a6b0 noted=0343e441a6b0 -->

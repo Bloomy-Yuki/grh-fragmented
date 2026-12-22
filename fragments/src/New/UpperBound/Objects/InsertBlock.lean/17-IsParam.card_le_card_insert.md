@@ -49,7 +49,7 @@ content_hash: de55c23de79f
 ## 1 · `IsParam.card_le_card_insert` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a3e570030885 noted=a3e570030885 -->

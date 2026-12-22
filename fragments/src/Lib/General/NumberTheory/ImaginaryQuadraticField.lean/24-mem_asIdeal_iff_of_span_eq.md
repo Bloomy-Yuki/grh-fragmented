@@ -46,7 +46,7 @@ content_hash: f8b695684376
 ## 1 · `mem_asIdeal_iff_of_span_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=453ac3db2ccf noted=453ac3db2ccf -->

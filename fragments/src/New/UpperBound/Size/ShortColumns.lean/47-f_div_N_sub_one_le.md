@@ -43,15 +43,15 @@ content_hash: 0b4a2c9a5bee
 - [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
 
 **Used by:**
-- [`exists_le_finrank_iSup_range_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/24-exists_le_finrank_iSup_range_normalizedPoincare.md#frag-333bed3c) · `src/New/Reduction/ShortAndEnough.lean`
 - [`finrank_sourceForm_le_two_mul`](../../../Reduction/ShortAndEnough.lean/17-finrank_sourceForm_le_two_mul.md#frag-789fc8c4) · `src/New/Reduction/ShortAndEnough.lean`
+- [`exists_le_finrank_iSup_range_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/24-exists_le_finrank_iSup_range_normalizedPoincare.md#frag-333bed3c) · `src/New/Reduction/ShortAndEnough.lean`
 <!-- /frag:links -->
 
 <a id="frag-dff9a562"></a>
 ## 1 · `f_div_N_sub_one_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bd4cd9548ba1 noted=bd4cd9548ba1 -->

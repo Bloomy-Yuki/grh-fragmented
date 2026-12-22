@@ -49,7 +49,7 @@ content_hash: f98d1c2f17fe
 ## 1 · `realVec_realCoordSum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a5a0ee225330 noted=a5a0ee225330 -->

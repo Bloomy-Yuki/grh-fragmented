@@ -55,7 +55,7 @@ content_hash: d77df39d51f3
 ## 1 · `isUnit_of_rescale_thetaProd_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7ff97b33afd2 noted=7ff97b33afd2 -->

@@ -43,92 +43,92 @@ content_hash: 3649923c0e29
 - [`finAdeleIncl`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-2fe2293e) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`FullLevelStructure`](../../ThetaModuli/ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
-- [`torsionClass_induction`, `exists_nsmul_adelicTorsion_eq_zero`, `isOpen_preimage_torsionClass`](12-torsionClass_eq_iff-and-4-more.md#frag-0a67cecc)
-- [`ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelGU`](../../IntegralModel/UniversalFamily.lean/23-ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelG.md#frag-16282138) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`exists_residue_torsion_emb`](../../CongruenceRelation/HeckeNeighbours.lean/02-exists_residue_torsion_emb.md#frag-174c4809) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`exists_matrix_torsionPoint_eq_expMap`](../ModelExists.lean/07-exists_matrix_torsionPoint_eq_expMap.md#frag-1bd62e3b) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
-- [`frameTorsionClass_ratLift`](../../ThetaModuli/PELThetaTori.lean/20-frameTorsionClass_ratLift.md#frag-1c20fd81) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`map_eq_zero_of_vanishesAlong_of_sections`](../../CongruenceRelation/KernelReduction.lean/19-map_eq_zero_of_vanishesAlong_of_sections.md#frag-1ff356d2) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`nsmul_eq_zero_of_torsionPoint_comp_eq_zero`](../../CongruenceRelation/HeckeNeighbours.lean/15-nsmul_eq_zero_of_torsionPoint_comp_eq_zero.md#frag-219a8d65) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`realVecAction_mem_frameLattice`](22-realVecAction_mem_frameLattice.md#frag-220f3188)
-- [`ThetaFamily.IsPointOf.eq_iff`](../../IntegralModel/UniversalFamily.lean/24-ThetaFamily.IsPointOf.eq_iff.md#frag-2439ad38) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`thetaShift_thetaProduct`](../../ThetaNormality/RiemannRelation.lean/06-thetaShift_thetaProduct.md#frag-2afd412b) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`existsUnique_mul_toRealVectors_add_mem`](../../../General/NumberTheory/LatticeCovolumes.lean/21-existsUnique_mul_toRealVectors_add_mem.md#frag-2c0a1088) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
-- [`sectionCount`](../../CongruenceRelation/KernelReduction.lean/15-sectionCount.md#frag-2c11f029) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`ThetaObject.exists_apply_eq_of_torsion`](../../HeckeTower/Model.lean/32-ThetaObject.exists_apply_eq_of_torsion.md#frag-2dd68a4f) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`torsionPoint_comp_of_heckeIsogeny`](../../CongruenceRelation/HeckeNeighbours.lean/17-torsionPoint_comp_of_heckeIsogeny.md#frag-3233c3a2) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`riemann_relation`](../../ThetaNormality/RiemannRelation.lean/08-riemann_relation.md#frag-36896159) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`exists_fundamental_domain_classLattice`](../../../General/NumberTheory/LatticeCovolumes.lean/22-exists_fundamental_domain_classLattice.md#frag-de6ed506) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`exists_residue_torsion_emb`](../../CongruenceRelation/HeckeNeighbours.lean/02-exists_residue_torsion_emb.md#frag-174c4809) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`mem_torsionBySet_of_pow_smul_eq_zero_of_torsionClass_inv_mulVec_eq_zero`](../../CongruenceRelation/HeckeNeighbours.lean/08-mem_torsionBySet_of_pow_smul_eq_zero_of_torsionClass_inv_mul.md#frag-418fcfe3) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`comp_nsmul_id_eq_zero_of_torsionPoint`](../../CongruenceRelation/HeckeNeighbours.lean/13-comp_nsmul_id_eq_zero_of_torsionPoint.md#frag-4455073a) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`ThetaTori.ThetaTorus.thetaCoord_add_torsionLift`](../../ThetaModuli/FamilyFromPoints.lean/09-ThetaTori.ThetaTorus.thetaCoord_add_torsionLift.md#frag-4e586d18) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`map_dualOfIntegral_le_torsionBySet`](../../IntegralModel/PELDataExistence.lean/12-map_dualOfIntegral_le_torsionBySet.md#frag-4fe010d9) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
-- [`vanishesAlong_of_map_pow_card_eq_zero`](../../CongruenceRelation/KernelReduction.lean/21-vanishesAlong_of_map_pow_card_eq_zero.md#frag-5317c832) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`thetaShift_periodPoint_thetaProduct`](../../ThetaNormality/RiemannRelation.lean/07-thetaShift_periodPoint_thetaProduct.md#frag-56691a49) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
-- [`exists_spec_map_comp_eq_torsionPoint_of_smul_eq_zero`](../../CongruenceRelation/KernelReduction.lean/20-exists_spec_map_comp_eq_torsionPoint_of_smul_eq_zero.md#frag-56eb4507) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`intAction_mem_periodLattice`](../../ThetaModuli/PELThetaTori.lean/26-intAction_mem_periodLattice.md#frag-5f1e9a64) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`levelTorsion`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`NonzeroTorsion`, `finite_torsionBy`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup`](../../CongruenceRelation/HeckeNeighbours.lean/35-New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup.md#frag-671612ba) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`FullLevelStructure.exists_isTranslationLift`](../../ThetaModuli/ThetaFamilyRigidity.lean/25-FullLevelStructure.exists_isTranslationLift.md#frag-67ebecbd) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
-- [`ker_factors_of_torsionPoint`](../../CongruenceRelation/KernelReduction.lean/08-ker_factors_of_torsionPoint.md#frag-68d08e9d) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`New.Variety.exists_matrix_torsionClass_eq`](32-New.Variety.exists_matrix_torsionClass_eq.md#frag-6bbafc07)
 - [`torsionPoint_comp_eq_of_mem_levelTorsion`](../../CongruenceRelation/HeckeNeighbours.lean/14-torsionPoint_comp_eq_of_mem_levelTorsion.md#frag-8722cfcb) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`classLattice`](17-classLattice.md#frag-8b652a7f)
-- [`smul_mem_torsionBySet_of_comp_smul_eq_zero`](../../CongruenceRelation/KernelReduction.lean/25-smul_mem_torsionBySet_of_comp_smul_eq_zero.md#frag-8e52b865) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`pow_mul_sectionCount_eq_of_sup_span_eq`](../../CongruenceRelation/HeckeNeighbours.lean/33-pow_mul_sectionCount_eq_of_sup_span_eq.md#frag-8f2a6cd9) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`exists_forall_dvd_exists_isSafeGoodPEL`](../../IntegralModel/PELDataExistence.lean/17-exists_forall_dvd_exists_isSafeGoodPEL.md#frag-928c641f) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
-- [`torsionClass`, `IsSignedFrameFor`](09-torsionClass-and-6-more.md#frag-92b20bca)
-- [`thetaCoord_eq_normalizedShift`](../../ThetaModuli/PELThetaTori.lean/48-thetaCoord_eq_normalizedShift.md#frag-93fb9d04) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`frameTorsionClass`](16-cmEmbedding-and-4-more.md#frag-9628e243)
-- [`exists_param_pow_card_eq_zero`](../../CongruenceRelation/KernelReduction.lean/26-exists_param_pow_card_eq_zero.md#frag-9ce46511) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`IsTwistedReduction.exists_comp_eq_smul`](../../CongruenceRelation/HeckeNeighbours.lean/29-IsTwistedReduction.exists_comp_eq_smul.md#frag-a49f5a9f) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`exists_isLocalEquation_pow_sectionCount`](../../CongruenceRelation/KernelReduction.lean/22-exists_isLocalEquation_pow_sectionCount.md#frag-aac93a98) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`toAddSubgroup_latticeOver`](../../ThetaModuli/PELThetaTori.lean/28-toAddSubgroup_latticeOver-and-2-more.md#frag-aaf64f95) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`PEL.rTorsion`, `ratLift`](../../ThetaModuli/PELThetaTori.lean/19-PEL.rTorsion-and-1-more.md#frag-ae80091c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`torsionReduction_eq_iff`](../../CongruenceRelation/KernelReduction.lean/24-torsionReduction_eq_iff.md#frag-af9ecf72) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`torsionPoint_comp_eq_zero_iff_mem`](../../CongruenceRelation/HeckeNeighbours.lean/18-torsionPoint_comp_eq_zero_iff_mem.md#frag-b004d0e1) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`fullStructure_torsionPoint_apply`](../TorusModel.lean/09-fullStructure_torsionPoint_apply-and-1-more.md#frag-b6321124) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`torsionLift`, `latticeOver`](../../ThetaModuli/PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-c34e8c85) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`exists_apply_eq_conj_pow_smul_of_comp_eq_zero`](../../CongruenceRelation/HeckeNeighbours.lean/31-exists_apply_eq_conj_pow_smul_of_comp_eq_zero.md#frag-c6d90852) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`nsmul_eq_zero_of_torsionPoint_comp_eq_zero`](../../CongruenceRelation/HeckeNeighbours.lean/15-nsmul_eq_zero_of_torsionPoint_comp_eq_zero.md#frag-219a8d65) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`mem_torsionBySet_of_pow_smul_eq_zero_of_torsionPoint_comp_eq_zero`](../../CongruenceRelation/HeckeNeighbours.lean/16-mem_torsionBySet_of_pow_smul_eq_zero_of_torsionPoint_comp_eq.md#frag-c7168a3c) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`toRealVectors_injective`](21-ker_frameTorsionClass_one-and-6-more.md#frag-cb59777e)
-- [`card_torsionBySet_adelicTorsion`](../../HeckeTower/Model.lean/30-card_torsionBySet_adelicTorsion.md#frag-cc84754b) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`torsionReduction`](../../CongruenceRelation/KernelReduction.lean/23-torsionReduction.md#frag-db3cc971) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`exists_fundamental_domain_classLattice`](../../../General/NumberTheory/LatticeCovolumes.lean/22-exists_fundamental_domain_classLattice.md#frag-de6ed506) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`torsionPoint_comp_of_heckeIsogeny`](../../CongruenceRelation/HeckeNeighbours.lean/17-torsionPoint_comp_of_heckeIsogeny.md#frag-3233c3a2) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`torsionPoint_comp_eq_zero_iff_mem`](../../CongruenceRelation/HeckeNeighbours.lean/18-torsionPoint_comp_eq_zero_iff_mem.md#frag-b004d0e1) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`IsTwistedReduction.exists_comp_eq_smul`](../../CongruenceRelation/HeckeNeighbours.lean/29-IsTwistedReduction.exists_comp_eq_smul.md#frag-a49f5a9f) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`exists_apply_eq_conj_pow_smul_of_comp_eq_zero`](../../CongruenceRelation/HeckeNeighbours.lean/31-exists_apply_eq_conj_pow_smul_of_comp_eq_zero.md#frag-c6d90852) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`pow_mul_sectionCount_eq_of_sup_span_eq`](../../CongruenceRelation/HeckeNeighbours.lean/33-pow_mul_sectionCount_eq_of_sup_span_eq.md#frag-8f2a6cd9) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`exists_comp_eq_and_eq_of_sectionCount_eq`](../../CongruenceRelation/HeckeNeighbours.lean/34-exists_comp_eq_and_eq_of_sectionCount_eq.md#frag-e77fe6e7) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`coprime_card_of_le_torsionBySet`](../../IntegralModel/PELDataExistence.lean/09-coprime_card_of_le_torsionBySet.md#frag-f1455e4a) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
+- [`New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup`](../../CongruenceRelation/HeckeNeighbours.lean/35-New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup.md#frag-671612ba) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`ker_factors_of_torsionPoint`](../../CongruenceRelation/KernelReduction.lean/08-ker_factors_of_torsionPoint.md#frag-68d08e9d) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`sectionCount`](../../CongruenceRelation/KernelReduction.lean/15-sectionCount.md#frag-2c11f029) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 - [`IsLocalEquation`](../../CongruenceRelation/KernelReduction.lean/16-IsLocalEquation.md#frag-f52535be) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`IsFrameFor.conj_iff`](10-IsReflection.conj-and-1-more.md#frag-137c4ba0)
-- [`IsFrameFor.exists_intCast_eq`](../../HeckeTower/HeckeData.lean/35-IsFrameFor.exists_intCast_eq.md#frag-2b1b38b9) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`New.Variety.exists_isCompact_gram_mkAdelicGL_mem`](../../TraceFormula/DefiniteTrace.lean/06-New.Variety.exists_isCompact_gram_mkAdelicGL_mem.md#frag-36795040) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
-- [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`New.Variety.doubleCoset_mk_eq_of_isFrameFor`](../../TraceFormula/DefiniteTrace.lean/07-New.Variety.doubleCoset_mk_eq_of_isFrameFor.md#frag-4be7227a) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
-- [`IsFrameFor.mul_iff`](04-IsFrameFor.mul_iff.md#frag-7b5b6d94)
-- [`IsSignedFrameFor.conjTranspose_mul_mul_eq_smul`](../../HeckeTower/HeckeData.lean/39-IsSignedFrameFor.conjTranspose_mul_mul_eq_smul.md#frag-84da863a) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`exists_form_along_ballPeriod`](../BallModel.lean/12-exists_form_along_ballPeriod.md#frag-8e27573a) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`IsFrameFor.isHermitian_map`](../../HeckeTower/HeckeData.lean/33-IsFrameFor.isHermitian_map.md#frag-98d37d2a) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`IsScalarFrame.eq_one_of_mem_levelGU`](../../HeckeTower/HeckeData.lean/36-IsScalarFrame.eq_one_of_mem_levelGU.md#frag-a73cf7b0) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`New.Variety.finite_isSignedFrame_classes`](../../TraceFormula/DefiniteTrace.lean/08-New.Variety.finite_isSignedFrame_classes.md#frag-ca73edd8) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
-- [`IsFrameFor.unique`](../../HeckeTower/HeckeData.lean/38-IsFrameFor.unique.md#frag-f0b66b7d) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`map_eq_zero_of_vanishesAlong_of_sections`](../../CongruenceRelation/KernelReduction.lean/19-map_eq_zero_of_vanishesAlong_of_sections.md#frag-1ff356d2) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`exists_spec_map_comp_eq_torsionPoint_of_smul_eq_zero`](../../CongruenceRelation/KernelReduction.lean/20-exists_spec_map_comp_eq_torsionPoint_of_smul_eq_zero.md#frag-56eb4507) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`vanishesAlong_of_map_pow_card_eq_zero`](../../CongruenceRelation/KernelReduction.lean/21-vanishesAlong_of_map_pow_card_eq_zero.md#frag-5317c832) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`exists_isLocalEquation_pow_sectionCount`](../../CongruenceRelation/KernelReduction.lean/22-exists_isLocalEquation_pow_sectionCount.md#frag-aac93a98) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`torsionReduction`](../../CongruenceRelation/KernelReduction.lean/23-torsionReduction.md#frag-db3cc971) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`torsionReduction_eq_iff`](../../CongruenceRelation/KernelReduction.lean/24-torsionReduction_eq_iff.md#frag-af9ecf72) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`smul_mem_torsionBySet_of_comp_smul_eq_zero`](../../CongruenceRelation/KernelReduction.lean/25-smul_mem_torsionBySet_of_comp_smul_eq_zero.md#frag-8e52b865) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`exists_param_pow_card_eq_zero`](../../CongruenceRelation/KernelReduction.lean/26-exists_param_pow_card_eq_zero.md#frag-9ce46511) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`card_torsionBySet_adelicTorsion`](../../HeckeTower/Model.lean/30-card_torsionBySet_adelicTorsion.md#frag-cc84754b) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`ThetaObject.exists_apply_eq_of_torsion`](../../HeckeTower/Model.lean/32-ThetaObject.exists_apply_eq_of_torsion.md#frag-4ab36e19) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`NonzeroTorsion`, `finite_torsionBy`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`coprime_card_of_le_torsionBySet`](../../IntegralModel/PELDataExistence.lean/09-coprime_card_of_le_torsionBySet.md#frag-f1455e4a) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
+- [`map_dualOfIntegral_le_torsionBySet`](../../IntegralModel/PELDataExistence.lean/12-map_dualOfIntegral_le_torsionBySet.md#frag-4fe010d9) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
+- [`exists_forall_dvd_exists_isSafeGoodPEL`](../../IntegralModel/PELDataExistence.lean/17-exists_forall_dvd_exists_isSafeGoodPEL.md#frag-928c641f) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
+- [`ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelGU`](../../IntegralModel/UniversalFamily.lean/23-ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelG.md#frag-16282138) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`ThetaFamily.IsPointOf.eq_iff`](../../IntegralModel/UniversalFamily.lean/24-ThetaFamily.IsPointOf.eq_iff.md#frag-2439ad38) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`ThetaTori.ThetaTorus.thetaCoord_add_torsionLift`](../../ThetaModuli/FamilyFromPoints.lean/09-ThetaTori.ThetaTorus.thetaCoord_add_torsionLift.md#frag-4e586d18) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`levelTorsion`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL.rTorsion`, `ratLift`](../../ThetaModuli/PELThetaTori.lean/19-PEL.rTorsion-and-1-more.md#frag-ae80091c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`frameTorsionClass_ratLift`](../../ThetaModuli/PELThetaTori.lean/20-frameTorsionClass_ratLift.md#frag-1c20fd81) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`latticeOver`, `torsionLift`](../../ThetaModuli/PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-e472a704) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`intAction_mem_periodLattice`](../../ThetaModuli/PELThetaTori.lean/26-intAction_mem_periodLattice.md#frag-5f1e9a64) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`toAddSubgroup_latticeOver`](../../ThetaModuli/PELThetaTori.lean/28-toAddSubgroup_latticeOver-and-2-more.md#frag-aaf64f95) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`thetaCoord_eq_normalizedShift`](../../ThetaModuli/PELThetaTori.lean/48-thetaCoord_eq_normalizedShift.md#frag-93fb9d04) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`FullLevelStructure`](../../ThetaModuli/ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`FullLevelStructure.exists_isTranslationLift`](../../ThetaModuli/ThetaFamilyRigidity.lean/25-FullLevelStructure.exists_isTranslationLift.md#frag-67ebecbd) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`thetaShift_thetaProduct`](../../ThetaNormality/RiemannRelation.lean/06-thetaShift_thetaProduct.md#frag-2afd412b) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`thetaShift_periodPoint_thetaProduct`](../../ThetaNormality/RiemannRelation.lean/07-thetaShift_periodPoint_thetaProduct.md#frag-56691a49) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`riemann_relation`](../../ThetaNormality/RiemannRelation.lean/08-riemann_relation.md#frag-36896159) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`torsionClass`, `IsSignedFrameFor`](09-torsionClass-and-6-more.md#frag-92b20bca)
+- [`torsionClass_induction`, `exists_nsmul_adelicTorsion_eq_zero`, `isOpen_preimage_torsionClass`](12-torsionClass_eq_iff-and-4-more.md#frag-0a67cecc)
+- [`frameTorsionClass`](16-cmEmbedding-and-4-more.md#frag-9628e243)
+- [`classLattice`](17-classLattice.md#frag-8b652a7f)
+- [`toRealVectors_injective`](21-ker_frameTorsionClass_one-and-6-more.md#frag-cb59777e)
+- [`realVecAction_mem_frameLattice`](22-realVecAction_mem_frameLattice.md#frag-220f3188)
+- [`New.Variety.exists_matrix_torsionClass_eq`](32-New.Variety.exists_matrix_torsionClass_eq.md#frag-6bbafc07)
+- [`exists_matrix_torsionPoint_eq_expMap`](../ModelExists.lean/07-exists_matrix_torsionPoint_eq_expMap.md#frag-1bd62e3b) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`fullStructure_torsionPoint_apply`](../TorusModel.lean/09-fullStructure_torsionPoint_apply-and-1-more.md#frag-b6321124) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`isScalarFrame_invHeckeIsogeny`](../../CongruenceRelation/HeckeNeighbours.lean/06-isScalarFrame_invHeckeIsogeny.md#frag-f310713b) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`IsFrameFor.isHermitian_map`](../../HeckeTower/HeckeData.lean/33-IsFrameFor.isHermitian_map.md#frag-98d37d2a) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`IsFrameFor.exists_intCast_eq`](../../HeckeTower/HeckeData.lean/35-IsFrameFor.exists_intCast_eq.md#frag-2b1b38b9) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`IsScalarFrame.eq_one_of_mem_levelGU`](../../HeckeTower/HeckeData.lean/36-IsScalarFrame.eq_one_of_mem_levelGU.md#frag-a73cf7b0) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`IsFrameFor.unique`](../../HeckeTower/HeckeData.lean/38-IsFrameFor.unique.md#frag-f0b66b7d) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`IsSignedFrameFor.conjTranspose_mul_mul_eq_smul`](../../HeckeTower/HeckeData.lean/39-IsSignedFrameFor.conjTranspose_mul_mul_eq_smul.md#frag-84da863a) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`New.Variety.exists_isCompact_gram_mkAdelicGL_mem`](../../TraceFormula/DefiniteTrace.lean/06-New.Variety.exists_isCompact_gram_mkAdelicGL_mem.md#frag-36795040) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
+- [`New.Variety.doubleCoset_mk_eq_of_isFrameFor`](../../TraceFormula/DefiniteTrace.lean/07-New.Variety.doubleCoset_mk_eq_of_isFrameFor.md#frag-4be7227a) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
+- [`New.Variety.finite_isSignedFrame_classes`](../../TraceFormula/DefiniteTrace.lean/08-New.Variety.finite_isSignedFrame_classes.md#frag-ca73edd8) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
+- [`IsFrameFor.mul_iff`](04-IsFrameFor.mul_iff.md#frag-7b5b6d94)
+- [`IsFrameFor.conj_iff`](10-IsReflection.conj-and-1-more.md#frag-137c4ba0)
 - [`IsSignedFrame.mul`](11-IsSignedFrame.mul.md#frag-fc5b3bf4)
+- [`exists_form_along_ballPeriod`](../BallModel.lean/12-exists_form_along_ballPeriod.md#frag-8e27573a) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`AnalyticFamily.heckeTranslate`](../BallModel.lean/21-AnalyticFamily.heckeTranslate.md#frag-fef8af8c) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`exists_isScalarFrame_of_gram_eq`](../../HeckeTower/HeckeData.lean/31-exists_isScalarFrame_of_gram_eq.md#frag-0ac9e94c) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`isSignedFrame_iff_hasSignType`](../../TraceFormula/MarkedDefiniteSums.lean/47-isSignedFrame_iff_hasSignType.md#frag-2808f599) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 - [`New.GaloisRep.exists_frame_extension`](../../../GaloisRep/Main/SeedRepresentation.lean/04-New.GaloisRep.exists_frame_extension.md#frag-3621e5d3) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`IsSignedFrameFor.similitude_and_root_norm`](../../HeckeTower/HeckeData.lean/40-IsSignedFrameFor.similitude_and_root_norm.md#frag-59d2aa0b) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`isScalarFrame_of_gram_eq`](../../HeckeTower/HeckeData.lean/32-mem_GU_of_gram_eq-and-2-more.md#frag-5e4d38dd) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`centralScalar_mem_GU`, `isScalarFrame_centralScalar`](../../HeckeTower/Model.lean/16-mem_GU_centralScalar-and-3-more.md#frag-6acf13f2) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`finsum_markedTerm_eq_of_irreducible`](../../TraceFormula/MarkedDefiniteSums.lean/49-finsum_markedTerm_eq_of_irreducible.md#frag-997842bb) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
-- [`exists_isIsogenyOfMatrix`](../TorusModel.lean/18-exists_isIsogenyOfMatrix.md#frag-a1d87910) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`point_surjective`](../../IntegralModel/BallImmersion.lean/11-point_surjective.md#frag-beb3210e) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
-- [`GU`](06-GU.md#frag-bf85dc1f)
-- [`IsSignedFrameFor.eq_one_of_congr_large_norm`](../../HeckeTower/HeckeData.lean/46-IsSignedFrameFor.eq_one_of_congr_large_norm.md#frag-dfe95d6e) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`levelGU.isScalarFrame_inv_one`](../../HeckeTower/HeckeData.lean/37-levelGU.isScalarFrame_inv_one.md#frag-e094a165) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`exists_isBallFamily`](../BallModel.lean/27-exists_isBallFamily.md#frag-e255d1c4) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`q_pow_smul_torsionClass_eq_zero`](../../CongruenceRelation/HeckeNeighbours.lean/10-q_pow_smul_torsionClass_eq_zero.md#frag-f6c420ba) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`exists_isScalarFrame_of_gram_eq`](../../HeckeTower/HeckeData.lean/31-exists_isScalarFrame_of_gram_eq.md#frag-0ac9e94c) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`isScalarFrame_of_gram_eq`](../../HeckeTower/HeckeData.lean/32-mem_GU_of_gram_eq-and-2-more.md#frag-5e4d38dd) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`levelGU.isScalarFrame_inv_one`](../../HeckeTower/HeckeData.lean/37-levelGU.isScalarFrame_inv_one.md#frag-e094a165) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`IsSignedFrameFor.similitude_and_root_norm`](../../HeckeTower/HeckeData.lean/40-IsSignedFrameFor.similitude_and_root_norm.md#frag-59d2aa0b) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`IsSignedFrameFor.eq_one_of_congr_large_norm`](../../HeckeTower/HeckeData.lean/46-IsSignedFrameFor.eq_one_of_congr_large_norm.md#frag-dfe95d6e) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`isScalarFrame_centralScalar`, `centralScalar_mem_GU`](../../HeckeTower/Model.lean/16-mem_GU_centralScalar-and-3-more.md#frag-ec3cecee) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`point_surjective`](../../IntegralModel/BallImmersion.lean/11-point_surjective.md#frag-beb3210e) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`isSignedFrame_iff_hasSignType`](../../TraceFormula/MarkedDefiniteSums.lean/47-isSignedFrame_iff_hasSignType.md#frag-2808f599) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`finsum_markedTerm_eq_of_irreducible`](../../TraceFormula/MarkedDefiniteSums.lean/49-finsum_markedTerm_eq_of_irreducible.md#frag-997842bb) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`GU`](06-GU.md#frag-bf85dc1f)
+- [`exists_isBallFamily`](../BallModel.lean/27-exists_isBallFamily.md#frag-e255d1c4) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`exists_isIsogenyOfMatrix`](../TorusModel.lean/18-exists_isIsogenyOfMatrix.md#frag-a1d87910) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`exists_isogeny`](../TorusModel.lean/19-exists_isogeny.md#frag-f91a2665) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 

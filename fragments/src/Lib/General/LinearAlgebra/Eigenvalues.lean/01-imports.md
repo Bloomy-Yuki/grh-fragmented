@@ -35,16 +35,15 @@ content_hash: 507d78022d78
 <!-- frag:links -->
 **Source:** [`src/Lib/General/LinearAlgebra/Eigenvalues.lean` L2–45](../../../../../../src/Lib/General/LinearAlgebra/Eigenvalues.lean#L2-L45) · **File overview:** [Eigenvalues.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Groups/CongruenceSubgroups.lean`](../../Groups/CongruenceSubgroups.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-c21c2812"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a7fb76323681 noted=a7fb76323681 -->
@@ -55,10 +54,7 @@ import Lib.General.Groups.CongruenceSubgroups
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-55e1d0dc"></a>

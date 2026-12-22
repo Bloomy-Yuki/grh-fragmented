@@ -40,8 +40,8 @@ content_hash: b11cc10f451d
 - [`aroots_eq_frobenius_orbit`](11-aroots_eq_frobenius_orbit.md#frag-73f2c81c)
 
 **Used by:**
-- [`aroots_charpoly_mulLeft`](../../../LocalGL/Green/TauFunctions.lean/24-aroots_charpoly_mulLeft.md#frag-23823522) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`greenCuspidal_simClassOf_eq_mul`](../../../LocalGL/Green/CuspidalFunctions.lean/13-greenCuspidal_simClassOf_eq_mul.md#frag-b1e39c0b) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
+- [`aroots_charpoly_mulLeft`](../../../LocalGL/Green/TauFunctions.lean/24-aroots_charpoly_mulLeft.md#frag-23823522) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 <!-- /frag:links -->
 
 <a id="frag-9917f715"></a>

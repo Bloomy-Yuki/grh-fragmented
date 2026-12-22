@@ -40,15 +40,15 @@ content_hash: d44cb54aca35
 - [`doubleCosetSum`](02-doubleCosetSum.md#frag-61c5cdd6)
 
 **Used by:**
-- [`asAlgebraHom_doubleCosetSum`](05-asAlgebraHom_doubleCosetSum-and-2-more.md#frag-344454ff)
 - [`doubleCosetSum_mem_spanOn`](04-doubleCosetSum_mem_spanOn.md#frag-a0a61e8d)
+- [`asAlgebraHom_doubleCosetSum`](05-asAlgebraHom_doubleCosetSum-and-2-more.md#frag-344454ff)
 <!-- /frag:links -->
 
 <a id="frag-b28afe57"></a>
 ## 1 · `doubleCosetSum_eq_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5ff6cae73afb noted=5ff6cae73afb -->

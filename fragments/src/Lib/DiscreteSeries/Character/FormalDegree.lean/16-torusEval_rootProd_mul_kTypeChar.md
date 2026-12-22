@@ -49,15 +49,15 @@ content_hash: 018da32a190a
 - [`HCParam.HasGap.signs_one`](../../FlenstedJensen/Defs.lean/16-HCParam.HasGap.mono-and-2-more.md#frag-dedb45f7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`neg_one_pow_mul_sum_integral_dsKernel`](24-neg_one_pow_mul_sum_integral_dsKernel.md#frag-3527dbc6)
 - [`formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent`](21-formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent.md#frag-f78c6e52)
+- [`neg_one_pow_mul_sum_integral_dsKernel`](24-neg_one_pow_mul_sum_integral_dsKernel.md#frag-3527dbc6)
 <!-- /frag:links -->
 
 <a id="frag-c5660d9f"></a>
 ## 1 · `torusEval_rootProd_mul_kTypeChar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4a9977a99257 noted=4a9977a99257 -->

@@ -39,21 +39,21 @@ content_hash: 8980b98ea7f4
 - [`HasCutoff`](../../../Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-c7ea95a2) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
-- [`besselBallVolume_le_of_period`](../../../../New/Spanning/Bessel/LargeFunction.lean/32-besselBallVolume_le_of_period.md#frag-168f8a40) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`IsBesselFunction.lintegral_enorm_sq_integral_inner_translate`](../../../../New/Spanning/Bessel/SchurBound.lean/08-IsBesselFunction.lintegral_enorm_sq_integral_inner_translate.md#frag-178ea3bb) · `src/New/Spanning/Bessel/SchurBound.lean`
-- [`exists_isCutPair_besselAverage`](../../../../New/Spanning/Bessel/CutTailBound.lean/17-exists_isCutPair_besselAverage.md#frag-2296eaa4) · `src/New/Spanning/Bessel/CutTailBound.lean`
-- [`New.BesselSystem.orthonormal`](../../../../New/Spanning/Bessel/Orthonormality.lean/04-New.BesselSystem.orthonormal.md#frag-4742d125) · `src/New/Spanning/Bessel/Orthonormality.lean`
-- [`IsBoundedMeasurable.lintegral_sq_convolve_convolve_le`](29-IsBoundedMeasurable.lintegral_sq_convolve_convolve_le.md#frag-7b9a2df6)
-- [`New.IsCutPair.lintegral_sq_inner_cut_le`](../../../../New/Spanning/Bessel/Orthonormality.lean/07-New.IsCutPair.lintegral_sq_inner_cut_le.md#frag-7dd37b6c) · `src/New/Spanning/Bessel/Orthonormality.lean`
-- [`New.IsCutPair.exists_integral_cut_mul_conj_eq`](../../../../New/Spanning/Bessel/Orthonormality.lean/06-New.IsCutPair.exists_integral_cut_mul_conj_eq.md#frag-a172ced1) · `src/New/Spanning/Bessel/Orthonormality.lean`
 - [`IsIdempotentKernel.enorm_integral_convolve_sq_le`](26-IsIdempotentKernel.enorm_integral_convolve_sq_le.md#frag-fd2bde71)
+- [`IsBoundedMeasurable.lintegral_sq_convolve_convolve_le`](29-IsBoundedMeasurable.lintegral_sq_convolve_convolve_le.md#frag-7b9a2df6)
+- [`exists_isCutPair_besselAverage`](../../../../New/Spanning/Bessel/CutTailBound.lean/17-exists_isCutPair_besselAverage.md#frag-2296eaa4) · `src/New/Spanning/Bessel/CutTailBound.lean`
+- [`besselBallVolume_le_of_period`](../../../../New/Spanning/Bessel/LargeFunction.lean/32-besselBallVolume_le_of_period.md#frag-168f8a40) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`New.BesselSystem.orthonormal`](../../../../New/Spanning/Bessel/Orthonormality.lean/04-New.BesselSystem.orthonormal.md#frag-4742d125) · `src/New/Spanning/Bessel/Orthonormality.lean`
+- [`New.IsCutPair.exists_integral_cut_mul_conj_eq`](../../../../New/Spanning/Bessel/Orthonormality.lean/06-New.IsCutPair.exists_integral_cut_mul_conj_eq.md#frag-a172ced1) · `src/New/Spanning/Bessel/Orthonormality.lean`
+- [`New.IsCutPair.lintegral_sq_inner_cut_le`](../../../../New/Spanning/Bessel/Orthonormality.lean/07-New.IsCutPair.lintegral_sq_inner_cut_le.md#frag-7dd37b6c) · `src/New/Spanning/Bessel/Orthonormality.lean`
+- [`IsBesselFunction.lintegral_enorm_sq_integral_inner_translate`](../../../../New/Spanning/Bessel/SchurBound.lean/08-IsBesselFunction.lintegral_enorm_sq_integral_inner_translate.md#frag-178ea3bb) · `src/New/Spanning/Bessel/SchurBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-66a6c77b"></a>
 ## 1 · `lintegral_enorm_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=55a370be9cca noted=55a370be9cca -->

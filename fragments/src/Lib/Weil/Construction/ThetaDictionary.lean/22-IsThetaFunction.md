@@ -39,30 +39,30 @@ content_hash: 5742b03493ff
 - [`signedShift`](18-signedShift.md#frag-076a498f)
 
 **Used by:**
-- [`IsThetaFunction.sum_signedShift`](../FourierInversion.lean/08-IsThetaFunction.sum_signedShift.md#frag-0d7f2a27) · `src/Lib/Weil/Construction/FourierInversion.lean`
 - [`IsThetaFunction.ratShift`](../FourierInversion.lean/07-relIndex_map_nsmul_toAddSubgroup-and-3-more.md#frag-3648865f) · `src/Lib/Weil/Construction/FourierInversion.lean`
-- [`mem_thetaSpace_iff_isThetaFunction`](37-mem_thetaSpace_iff_isThetaFunction.md#frag-40c0a0c8)
-- [`Space.isThetaFunction_vacElem`](36-Space.isThetaFunction_vacElem.md#frag-465f9024)
-- [`exists_smul_vac_eq_sum`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/03-exists_smul_vac_eq_sum.md#frag-4a674b49) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`exists_integral_isThetaFunction_twelveTaylor_eq`](../../../../New/Derivatives/Sharpness/BoundAttained.lean/10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-4d0e7b76) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
-- [`Space.fourier_inversion`](../FourierInversion.lean/20-Space.fourier_inversion.md#frag-4e634e15) · `src/Lib/Weil/Construction/FourierInversion.lean`
-- [`exists_isResolutionProduct_of_isTightFrame`](../../../../New/Derivatives/Vacuum/TightFrames.lean/39-exists_isResolutionProduct_of_isTightFrame.md#frag-5aab8b7c) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`exists_norm_le_norm_indicatorDatum`](../../../../New/Derivatives/Sharpness/BoundAttained.lean/11-exists_norm_le_norm_indicatorDatum.md#frag-72061578) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
-- [`exists_isVacuumExpansion`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/18-exists_isVacuumExpansion.md#frag-770edfdc) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`IsThetaFunction.sum_signedShift`](../FourierInversion.lean/08-IsThetaFunction.sum_signedShift.md#frag-0d7f2a27) · `src/Lib/Weil/Construction/FourierInversion.lean`
 - [`IsThetaFunction.sum_ratShift_sum_signedShift`](../FourierInversion.lean/18-IsThetaFunction.sum_ratShift_sum_signedShift.md#frag-92e5e2db) · `src/Lib/Weil/Construction/FourierInversion.lean`
+- [`Space.exists_smul_entireTheta_vacElem_eq`](../FourierInversion.lean/19-Space.exists_smul_entireTheta_vacElem_eq.md#frag-fb8303f9) · `src/Lib/Weil/Construction/FourierInversion.lean`
+- [`Space.fourier_inversion`](../FourierInversion.lean/20-Space.fourier_inversion.md#frag-4e634e15) · `src/Lib/Weil/Construction/FourierInversion.lean`
+- [`Space.exists_entireTheta_eq_of_isThetaFunction`](../FourierInversion.lean/21-Space.exists_entireTheta_eq_of_isThetaFunction.md#frag-ee6e0ddd) · `src/Lib/Weil/Construction/FourierInversion.lean`
+- [`Space.exists_fourier_coefficients`](../FourierInversion.lean/22-Space.exists_fourier_coefficients.md#frag-d74b0149) · `src/Lib/Weil/Construction/FourierInversion.lean`
+- [`Space.isThetaFunction_vacElem`](36-Space.isThetaFunction_vacElem.md#frag-465f9024)
+- [`mem_thetaSpace_iff_isThetaFunction`](37-mem_thetaSpace_iff_isThetaFunction.md#frag-40c0a0c8)
+- [`Space.isThetaFunction_iff`](41-Space.isThetaFunction_iff.md#frag-d51b4bf5)
+- [`exists_integral_isThetaFunction_twelveTaylor_eq`](../../../../New/Derivatives/Sharpness/BoundAttained.lean/10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-4d0e7b76) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
+- [`exists_norm_le_norm_indicatorDatum`](../../../../New/Derivatives/Sharpness/BoundAttained.lean/11-exists_norm_le_norm_indicatorDatum.md#frag-72061578) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
+- [`exists_smul_vac_eq_sum`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/03-exists_smul_vac_eq_sum.md#frag-4a674b49) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`IsThetaProduct`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/07-IsThetaProduct.md#frag-b270e041) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`exists_intVacuum_eq_sum_of_isThetaFunction`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/17-exists_intVacuum_eq_sum_of_isThetaFunction.md#frag-c30bf499) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`Space.isThetaFunction_iff`](41-Space.isThetaFunction_iff.md#frag-d51b4bf5)
-- [`Space.exists_fourier_coefficients`](../FourierInversion.lean/22-Space.exists_fourier_coefficients.md#frag-d74b0149) · `src/Lib/Weil/Construction/FourierInversion.lean`
-- [`Space.exists_entireTheta_eq_of_isThetaFunction`](../FourierInversion.lean/21-Space.exists_entireTheta_eq_of_isThetaFunction.md#frag-ee6e0ddd) · `src/Lib/Weil/Construction/FourierInversion.lean`
-- [`Space.exists_smul_entireTheta_vacElem_eq`](../FourierInversion.lean/19-Space.exists_smul_entireTheta_vacElem_eq.md#frag-fb8303f9) · `src/Lib/Weil/Construction/FourierInversion.lean`
+- [`exists_isVacuumExpansion`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/18-exists_isVacuumExpansion.md#frag-770edfdc) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`exists_isResolutionProduct_of_isTightFrame`](../../../../New/Derivatives/Vacuum/TightFrames.lean/39-exists_isResolutionProduct_of_isTightFrame.md#frag-5aab8b7c) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 <!-- /frag:links -->
 
 <a id="frag-5e89986a"></a>
 ## 1 · `IsThetaFunction` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9373a546171f noted=9373a546171f -->

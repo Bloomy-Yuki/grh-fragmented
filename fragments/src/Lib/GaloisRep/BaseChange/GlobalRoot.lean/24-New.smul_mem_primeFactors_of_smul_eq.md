@@ -45,7 +45,7 @@ content_hash: 63120dad9fb6
 ## 1 · `New.smul_mem_primeFactors_of_smul_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=372fe8fc4f6f noted=372fe8fc4f6f -->

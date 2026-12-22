@@ -43,16 +43,16 @@ content_hash: e4f070be90a5
 - [`Rows.prod_places_le_iff`](../../../../Lib/General/Algebra/LevelModulus.lean/02-Rows.prod_places_le_iff.md#frag-4dbc48fa) · `src/Lib/General/Algebra/LevelModulus.lean`
 
 **Used by:**
-- [`normalizedDescent_productForm`](../GluedForms.lean/09-normalizedDescent_productForm.md#frag-0d4a8729) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`firstFactorSize_sq_le_exp`](../FirstFactors.lean/05-firstFactorSize_sq_le_exp.md#frag-5bfdf778) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
-- [`integral_carrierForm_mul_eq_card_mul_choiceFn`](../ThreeExchanges.lean/25-integral_carrierForm_mul_eq_card_mul_choiceFn.md#frag-696b318a) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`normalizedDescent_productForm`](../GluedForms.lean/09-normalizedDescent_productForm.md#frag-0d4a8729) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`reduceToChosenModulusSq`](05-reduceToChosenModulusSq.md#frag-cf5edfd3)
-- [`DividedLattice.exists_reducedInverse_eq`](19-DividedLattice.exists_reducedInverse_eq.md#frag-0144ab0c)
-- [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-2552c71f) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`integral_carrierForm_mul_eq_card_mul_choiceFn`](../ThreeExchanges.lean/25-integral_carrierForm_mul_eq_card_mul_choiceFn.md#frag-696b318a) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`liftMod_mem_supportedOn`](06-liftMod_mem_supportedOn.md#frag-4dec93fa)
-- [`testColumn`](../../HeckeValues/TwistedValueHeights.lean/11-testColumn.md#frag-592fc122) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`genIdele_apply_of_notMem`](10-genIdele_apply_of_notMem.md#frag-e56b97b9)
 - [`DividedLattice.reduceAt_conj_eq_one`](18-DividedLattice.reduceAt_conj_eq_one.md#frag-e642b99f)
+- [`DividedLattice.exists_reducedInverse_eq`](19-DividedLattice.exists_reducedInverse_eq.md#frag-0144ab0c)
+- [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-2552c71f) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`testColumn`](../../HeckeValues/TwistedValueHeights.lean/11-testColumn.md#frag-592fc122) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-4fb067b5"></a>

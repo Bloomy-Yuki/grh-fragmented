@@ -58,10 +58,10 @@ content_hash: 2113fe646a8d
 **Used by:**
 - [`cartan_decomposition`](10-cartan_decomposition.md#frag-4d1998d0)
 - [`map_orbitPoint_cellLaw_top`](16-map_orbitPoint_cellLaw_top.md#frag-5f2ed321)
-- [`IsCutBessel.descent_last_entry_of_norm_le_one`](../../../../New/Spanning/Frames/RealBandLimits.lean/07-IsCutBessel.descent_last_entry_of_norm_le_one.md#frag-4892d92f) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`RealPlaceSizes.complexData`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/13-RealPlaceSizes.complexData.md#frag-5f37bb3d) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`IsCutBessel.continuous_normalizedCellIntegral`](../../../../New/Spanning/Frames/RealBandLimits.lean/03-IsCutBessel.continuous_normalizedCellIntegral.md#frag-663363c1) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry`](../../../../New/Spanning/Frames/RealBandLimits.lean/05-IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry.md#frag-de2c8602) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`IsCutBessel.descent_last_entry_of_norm_le_one`](../../../../New/Spanning/Frames/RealBandLimits.lean/07-IsCutBessel.descent_last_entry_of_norm_le_one.md#frag-4892d92f) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`RealPlaceSizes.complexData`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/13-RealPlaceSizes.complexData.md#frag-5f37bb3d) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`IsCutBessel.partialCorrelationProduct_top_eq`](../../../../New/Spanning/Frames/RealBandLimits.lean/06-IsCutBessel.partialCorrelationProduct_top_eq.md#frag-d0b00d0d) · `src/New/Spanning/Frames/RealBandLimits.lean`
 <!-- /frag:links -->
 

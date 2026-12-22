@@ -47,18 +47,18 @@ content_hash: 407a7961b9c2
 - [`skewOfReal`](../../../General/LinearAlgebra/HermitianMatrices.lean/16-skewOfReal.md#frag-01255770) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`exists_isGramSection`](../GramPolar.lean/06-exists_isGramSection.md#frag-6e5a74b2) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`skewAddHerm`](21-skewAddHerm.md#frag-f8004fda)
 - [`gramCoords_eq_iff`](../GramFibre.lean/08-gramCoords_eq_iff-and-1-more.md#frag-fdedf8d4) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
-- [`exists_hasGramDensity`](../TotalMass.lean/12-exists_hasGramDensity.md#frag-5fb29b7c) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
-- [`exists_mul_eq`](../GramPolar.lean/12-exists_mul_eq.md#frag-5fb99dc6) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`exists_isGramSection`](../GramPolar.lean/06-exists_isGramSection.md#frag-6e5a74b2) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`LeGramFibre.append`](../GramFibre.lean/12-LeGramFibre.append.md#frag-d46d6488) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
-- [`leGramFibre_gramSectionMeasure`](../../../../New/Spanning/Bessel/MeanValue.lean/24-leGramFibre_gramSectionMeasure.md#frag-da1ecb17) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`exists_mul_eq`](../GramPolar.lean/12-exists_mul_eq.md#frag-5fb99dc6) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`apply_gramCoords_joinCol`](../TotalMass.lean/11-apply_gramCoords_joinCol.md#frag-f7ab5145) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
-- [`ae_isUnit_add`](../GramPolar.lean/13-ae_isUnit_add.md#frag-70a9fb99) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`isProbabilityMeasure_haarU`](../TotalMass.lean/13-isProbabilityMeasure_haarU.md#frag-9948a363) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
+- [`exists_hasGramDensity`](../TotalMass.lean/12-exists_hasGramDensity.md#frag-5fb29b7c) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
+- [`leGramFibre_gramSectionMeasure`](../../../../New/Spanning/Bessel/MeanValue.lean/24-leGramFibre_gramSectionMeasure.md#frag-da1ecb17) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`IsGramSection.continuousOn_mul_inv`](../GramFibre.lean/03-IsGramSection.continuousOn_mul_inv.md#frag-e1aa457c) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 - [`LeGramFibre.le_haar`](../GramFibre.lean/04-LeGramFibre.le_haar.md#frag-f0e14a1e) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`ae_isUnit_add`](../GramPolar.lean/13-ae_isUnit_add.md#frag-70a9fb99) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`isProbabilityMeasure_haarU`](../TotalMass.lean/13-isProbabilityMeasure_haarU.md#frag-9948a363) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
 <!-- /frag:links -->
 
 <a id="frag-930d8a98"></a>

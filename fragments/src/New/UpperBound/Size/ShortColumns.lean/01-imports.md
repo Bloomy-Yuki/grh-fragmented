@@ -38,15 +38,17 @@ content_hash: e3fbbdb1decf
 **Depends on:**
 - [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/CM/FormalGroup/PrimeNotation.lean`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/README.md)
+- [`src/Lib/GLn/Dual.lean`](../../../../Lib/GLn/Dual.lean/README.md)
+- [`src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`](../../Kernels/JetConjugatesAndBounds.lean/README.md)
+- [`src/New/UpperBound/Objects/Columns.lean`](../../Objects/Columns.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-32640f23"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f2c3482725a4 noted=f2c3482725a4 -->
@@ -60,10 +62,7 @@ import New.UpperBound.Objects.Columns
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-26d3f103"></a>

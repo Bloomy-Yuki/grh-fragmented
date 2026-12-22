@@ -47,19 +47,19 @@ content_hash: bef5aa96b8e5
 
 **Used by:**
 - [`ellAdicPull.comp`](03-ellAdicPull.comp.md#frag-179382cd)
-- [`exists_primitive_period_comparison`](../../../PadicComparison/Primitive/Periods.lean/14-exists_primitive_period_comparison.md#frag-22f839d7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`ellAdicCohom`](05-ellAdicCohom.md#frag-72dc8191)
+- [`exists_ellAdicCoeff_modShortExact_pow`](08-exists_ellAdicCoeff_modShortExact_pow.md#frag-c7b7c8b0)
+- [`exists_ellAdicCoeff_modShortExact`](09-exists_ellAdicCoeff_modShortExact.md#frag-4db9ccb1)
+- [`finite_H_ellAdicCoeff`](10-finite_H_ellAdicCoeff.md#frag-c171c42f)
 - [`IsCohomEquiv.bijective_ellAdicPull`](11-IsCohomEquiv.bijective_ellAdicPull.md#frag-23b1ee14)
 - [`New.Variety.ellAdicCohom.transfer`](../ProperFunctors.lean/30-New.Variety.ellAdicCohom.transfer.md#frag-296ac510) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`primitivePeriodMap_isBijective`](../../../PadicComparison/Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`exists_period_map`](../../../PadicComparison/HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
-- [`exists_ellAdicCoeff_modShortExact`](09-exists_ellAdicCoeff_modShortExact.md#frag-4db9ccb1)
-- [`ellAdicCohom`](05-ellAdicCohom.md#frag-72dc8191)
-- [`finite_padic_cohomology`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/10-finite_padic_cohomology.md#frag-a87a7461) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`finite_H_ellAdicCoeff`](10-finite_H_ellAdicCoeff.md#frag-c171c42f)
 - [`coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed`](../../../PadicComparison/HodgeTate/PeriodMap.lean/04-coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed.md#frag-c764669c) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
-- [`exists_ellAdicCoeff_modShortExact_pow`](08-exists_ellAdicCoeff_modShortExact_pow.md#frag-c7b7c8b0)
-- [`ellAdicPull_frobEnd`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/04-ellAdicPull_frobEnd.md#frag-d14c29e4) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
+- [`exists_period_map`](../../../PadicComparison/HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`finite_padic_cohomology`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/10-finite_padic_cohomology.md#frag-a87a7461) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 - [`ellAdicCohom.continuous_galoisAction`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/12-ellAdicCohom.continuous_galoisAction.md#frag-dda74c4c) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`primitivePeriodMap_isBijective`](../../../PadicComparison/Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-d0be4651) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`exists_primitive_period_comparison`](../../../PadicComparison/Primitive/Periods.lean/14-exists_primitive_period_comparison.md#frag-22f839d7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`ellAdicPull_frobEnd`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/04-ellAdicPull_frobEnd.md#frag-d14c29e4) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 - [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 <!-- /frag:links -->
 

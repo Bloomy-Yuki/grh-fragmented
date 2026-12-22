@@ -43,30 +43,30 @@ content_hash: 2ea58c8ba707
 - [`map_comp`](../../Hodge/CupProduct.lean/19-map_comp.md#frag-8349222d) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
-- [`rowDet`](37-rowDet.md#frag-027709f8)
 - [`projLinePow`, `projLineAlong`, `unimodularRow`](24-projLinePow-and-3-more.md#frag-03a4d2e8)
-- [`affinePt`](31-affinePt.md#frag-0cc300b2)
-- [`etaOneClass_eq_zero_of_hasUniversalPoints`](../ConstantLineFormula.lean/07-etaOneClass_eq_zero_of_hasUniversalPoints.md#frag-2473c8de) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`add_rowUnit_eq`](30-add_rowUnit_eq.md#frag-2e8d72f7)
-- [`code`, `hasLineFormula_of_lerayHirsch_ne_zero`](../ConstantLineFormula.lean/14-hasLineFormula_of_lerayHirsch_ne_zero.md#frag-357d9f90) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`etaOneClass`](../ConstantLineFormula.lean/03-etaOneClass.md#frag-3ee0a4d7) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`eq_iff_unimodularRow_fst_mul_snd_eq`](39-eq_iff_unimodularRow_fst_mul_snd_eq.md#frag-4754a654)
-- [`isDetectedAtPoints_projLine`](../TiltedLineFormula.lean/11-isDetectedAtPoints_projLine.md#frag-5585adf9) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst`](../ConstantLineFormula.lean/06-comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst.md#frag-5b03c5c1) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`rowUnit`](27-rowUnit.md#frag-6598270d)
-- [`affinePt_injective`, `map_affinePt`](32-map_affinePt-and-2-more.md#frag-7095b107)
-- [`eq_and_eq_of_smul_unimodularRow_eq`](26-eq_and_eq_of_smul_unimodularRow_eq.md#frag-72788d36)
-- [`isUnit_fst_unimodularRow_map`](34-isUnit_fst_unimodularRow_map.md#frag-795afd6b)
-- [`map_eq_mk_map_out`](28-map_eq_mk_map_out.md#frag-9427937c)
-- [`affinePt_eq_map`](33-affinePt_eq_map.md#frag-9a558038)
 - [`exists_unit_smul_unimodularRow`](25-exists_unit_smul_unimodularRow.md#frag-a6bccc47)
-- [`map_rowDet`](38-map_rowDet.md#frag-b5eb7037)
-- [`isFiniteLerayHirsch_of_prod_projLine`](../../../PadicComparison/Duality/GoodPairs.lean/14-isFiniteLerayHirsch_of_prod_projLine.md#frag-b7777cfc) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`eq_and_eq_of_smul_unimodularRow_eq`](26-eq_and_eq_of_smul_unimodularRow_eq.md#frag-72788d36)
+- [`rowUnit`](27-rowUnit.md#frag-6598270d)
+- [`map_eq_mk_map_out`](28-map_eq_mk_map_out.md#frag-9427937c)
 - [`unimodularRow_map`](29-unimodularRow_map.md#frag-bc457bbc)
-- [`multihomogeneousIdeal_eq_top_iff`](../../../PadicComparison/Duality/GoodPairs.lean/08-multihomogeneousIdeal_eq_top_iff.md#frag-bc6791a0) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`map_etaOneClass`](../ConstantLineFormula.lean/04-map_etaOneClass.md#frag-bebb43c8) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`add_rowUnit_eq`](30-add_rowUnit_eq.md#frag-c00e14e2)
+- [`affinePt`](31-affinePt.md#frag-0cc300b2)
+- [`map_affinePt`, `affinePt_injective`](32-map_affinePt-and-2-more.md#frag-d94e30a7)
+- [`affinePt_eq_map`](33-affinePt_eq_map.md#frag-9a558038)
+- [`isUnit_fst_unimodularRow_map`](34-isUnit_fst_unimodularRow_map.md#frag-795afd6b)
 - [`affineChart`](35-affineChart-and-1-more.md#frag-bf63716f)
-- [`code`](../ConstantLineFormula.lean/12-lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq.md#frag-c224b555) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`rowDet`](37-rowDet.md#frag-027709f8)
+- [`map_rowDet`](38-map_rowDet.md#frag-f6f40304)
+- [`eq_iff_unimodularRow_fst_mul_snd_eq`](39-eq_iff_unimodularRow_fst_mul_snd_eq.md#frag-4754a654)
+- [`etaOneClass`](../ConstantLineFormula.lean/03-etaOneClass.md#frag-3ee0a4d7) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`map_etaOneClass`](../ConstantLineFormula.lean/04-map_etaOneClass.md#frag-bebb43c8) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst`](../ConstantLineFormula.lean/06-comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst.md#frag-5b03c5c1) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`etaOneClass_eq_zero_of_hasUniversalPoints`](../ConstantLineFormula.lean/07-etaOneClass_eq_zero_of_hasUniversalPoints.md#frag-9faec28f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [commands](../ConstantLineFormula.lean/12-lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq.md#frag-c224b555) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [commands, `hasLineFormula_of_lerayHirsch_ne_zero`](../ConstantLineFormula.lean/14-hasLineFormula_of_lerayHirsch_ne_zero.md#frag-357d9f90) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`isDetectedAtPoints_projLine`](../TiltedLineFormula.lean/11-isDetectedAtPoints_projLine.md#frag-5585adf9) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`multihomogeneousIdeal_eq_top_iff`](../../../PadicComparison/Duality/GoodPairs.lean/08-multihomogeneousIdeal_eq_top_iff.md#frag-bc6791a0) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isFiniteLerayHirsch_of_prod_projLine`](../../../PadicComparison/Duality/GoodPairs.lean/14-isFiniteLerayHirsch_of_prod_projLine.md#frag-b7777cfc) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`isZariskiLocallyTop_range_rootPairsToProdLine_sup`](../../../PadicComparison/Duality/GoodPairs.lean/20-isZariskiLocallyTop_range_rootPairsToProdLine_sup.md#frag-d7b2aab3) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 <!-- /frag:links -->
 
@@ -74,7 +74,7 @@ content_hash: 2ea58c8ba707
 ## 1 · `projLine` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=33168f327773 noted=33168f327773 -->

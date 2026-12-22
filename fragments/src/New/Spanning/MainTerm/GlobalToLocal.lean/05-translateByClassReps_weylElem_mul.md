@@ -47,9 +47,9 @@ content_hash: 8a39c091364c
 - [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
+- [`isIntegralOff_of_mem_termsOver`](09-isIntegralOff_of_mem_termsOver.md#frag-87da0b24)
 - [`isIntegralOff_weylElem_mul`](10-isIntegralOff_weylElem_mul.md#frag-43432c03)
 - [`toPlaces_translateByClassReps_weylElem_mul`](18-toPlaces_translateByClassReps_weylElem_mul.md#frag-756f59d0)
-- [`isIntegralOff_of_mem_termsOver`](09-isIntegralOff_of_mem_termsOver.md#frag-87da0b24)
 <!-- /frag:links -->
 
 <a id="frag-55622b55"></a>

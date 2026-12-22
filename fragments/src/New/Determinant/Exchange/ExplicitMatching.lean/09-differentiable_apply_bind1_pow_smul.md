@@ -46,7 +46,7 @@ content_hash: 131b8c26ffff
 ## 1 · `differentiable_apply_bind₁_pow_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=817f4e99d366 noted=817f4e99d366 -->

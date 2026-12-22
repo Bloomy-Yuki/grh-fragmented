@@ -48,11 +48,11 @@ content_hash: a81c71c1312b
 - [`pow_dvd_iff`, `exists_approx`](../../../General/Algebra/AdicCompletion.lean/25-exists_approx-and-3-more.md#frag-16b8300e) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
+- [`pow_smul_mem_range_BPlus`](../../Crystalline/FixedRatios.lean/02-pow_smul_mem_range_BPlus.md#frag-a891ec03) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
 - [`New.Period.exists_norm_thetaBdR_mul_le`](../../Limit/TraceLimit.lean/02-New.Period.exists_norm_thetaBdR_mul_le.md#frag-02c41807) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`BdRPlus.isUnit_iff`](44-BdRPlus.isUnit_iff.md#frag-0b7f0b7e)
-- [`pow_smul_mem_range_BPlus`](../../Crystalline/FixedRatios.lean/02-pow_smul_mem_range_BPlus.md#frag-a891ec03) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
-- [`instance [FaithfulSMul R BPlus] : FaithfulSMul R BdRPlus`](46-instance-FaithfulSMul-R-BPlus-FaithfulSMul-R-BdRPlus.md#frag-5353e8e9)
 - [`thetaBdR_eq_zero_iff`](43-thetaBdR_eq_zero_iff.md#frag-f61f720f)
+- [`instance [FaithfulSMul R BPlus] : FaithfulSMul R BdRPlus`](46-instance-FaithfulSMul-R-BPlus-FaithfulSMul-R-BdRPlus.md#frag-5353e8e9)
 - [`BdRPlus.exists_Ainf_approx`](42-BdRPlus.exists_Ainf_approx.md#frag-8ec87c85)
 <!-- /frag:links -->
 

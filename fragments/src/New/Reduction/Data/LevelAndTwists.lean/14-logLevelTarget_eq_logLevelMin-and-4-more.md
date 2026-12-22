@@ -55,17 +55,17 @@ $$\log N_-\le\log N\le\log N_-+\sqrt{\log b},\qquad m\log b\le\log N\le 30\,m\lo
 - [`q₂`](../FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`not_isChosen_of_N_mem`](../../../UpperBound/Size/ShortColumns.lean/19-not_isChosen_of_N_mem.md#frag-17b4a5e1) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`v_N_eq_exp_neg_one`, `intValuation_piN`](../../../UpperBound/Objects/LiftChains.lean/19-card_chosenPlace-and-3-more.md#frag-63690feb) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`isSplitLevel_nonInducedPlaces`](../../../UpperBound/Divisibility/SetupAtLevel.lean/04-isSplitLevel_nonInducedPlaces.md#frag-7a783fd8) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`exists_mem_inducedPlace_one_le_norm`](../../../UpperBound/Divisibility/ValuationAtLevel.lean/03-exists_mem_inducedPlace_one_le_norm.md#frag-c5bf8255) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`star_mem_piNPlaces_iff`](../../../UpperBound/Objects/Columns.lean/29-mem_piNPlaces-and-1-more.md#frag-b7b32c5d) · `src/New/UpperBound/Objects/Columns.lean`
 - [`isSplitLevel_piNPlaces`](../../../UpperBound/Objects/Columns.lean/30-isSplitLevel_piNPlaces.md#frag-8076e05b) · `src/New/UpperBound/Objects/Columns.lean`
 - [`card_piNPlaces`](../../../UpperBound/Objects/Columns.lean/31-card_piNPlaces.md#frag-b255f9e2) · `src/New/UpperBound/Objects/Columns.lean`
-- [`star_mem_piNPlaces_iff`](../../../UpperBound/Objects/Columns.lean/29-mem_piNPlaces-and-1-more.md#frag-b7b32c5d) · `src/New/UpperBound/Objects/Columns.lean`
-- [`exists_mem_inducedPlace_one_le_norm`](../../../UpperBound/Divisibility/ValuationAtLevel.lean/03-exists_mem_inducedPlace_one_le_norm.md#frag-c5bf8255) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`mul_jetSize_sub_mainPrimeSum_sub_le`](../../../UpperBound/Size/ArchimedeanSize.lean/03-mul_jetSize_sub_mainPrimeSum_sub_le.md#frag-de32e76f) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`v_N_eq_exp_neg_one`, `intValuation_piN`](../../../UpperBound/Objects/LiftChains.lean/19-card_chosenPlace-and-3-more.md#frag-63690feb) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`not_isChosen_of_N_mem`](../../../UpperBound/Size/ShortColumns.lean/19-not_isChosen_of_N_mem.md#frag-17b4a5e1) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`abs_log_mainSecondMoment_div_identitySecondMoment_sub_le`](../../../Spanning/Unfolding/FillingAdmissible.lean/24-abs_log_mainSecondMoment_div_identitySecondMoment_sub_le.md#frag-f46c6e45) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`N_le_pow`](../../../Spanning/Unfolding/FillingAdmissible.lean/26-N_le_pow-and-1-more.md#frag-54511d9f) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`mul_jetSize_sub_mainPrimeSum_sub_le`](../../../UpperBound/Size/ArchimedeanSize.lean/03-mul_jetSize_sub_mainPrimeSum_sub_le.md#frag-de32e76f) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 - [`instance {u : Bool} : D.HasLogBound u (Real.log D.N) (D.log…`](15-instance-u-Bool-D.HasLogBound-u-Real.log-D.N-D.log-and-2-more.md#frag-a253327d)
+- [`N_le_pow`](../../../Spanning/Unfolding/FillingAdmissible.lean/26-N_le_pow-and-1-more.md#frag-54511d9f) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 <!-- /frag:links -->
 
 <a id="frag-ab138bab"></a>

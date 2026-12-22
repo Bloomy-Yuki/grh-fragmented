@@ -42,9 +42,9 @@ content_hash: 61af796f54ab
 - [`map_eq_top_iff_forall_isField`](08-map_eq_top_iff_forall_isField.md#frag-937b4b1d)
 
 **Used by:**
+- [`IsCoordsWithUnit.exists_mem_open_of_isUnit`](../../../Cohomology/PointClass/NoetherNormalization.lean/31-IsCoordsWithUnit.exists_mem_open_of_isUnit.md#frag-a1a434af) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`EtaleChart.isOpenSubfunctor_of_le_locus`](27-EtaleChart.isOpenSubfunctor_of_le_locus.md#frag-36c223ef)
 - [`IsOpenSubfunctor.exists_mem_locus_and_point_mem`](38-IsOpenSubfunctor.exists_mem_locus_and_point_mem.md#frag-9765c022)
-- [`IsCoordsWithUnit.exists_mem_open_of_isUnit`](../../../Cohomology/PointClass/NoetherNormalization.lean/31-IsCoordsWithUnit.exists_mem_open_of_isUnit.md#frag-a1a434af) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 <!-- /frag:links -->
 
 <a id="frag-061accf4"></a>

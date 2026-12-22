@@ -44,8 +44,8 @@ content_hash: b541f121190f
 - [`shortExact_of_app`](../../../Cohomology/Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`exists_isTensorClass`](../../../Cohomology/TorsionTheories.lean/06-exists_isTensorClass.md#frag-47e6210b) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`symbolClass_succ`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`exists_isTensorClass`](../../../Cohomology/TorsionTheories.lean/06-exists_isTensorClass.md#frag-47e6210b) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_false`](../Map.lean/25-HodgeTatePair.cup_comp_tensorContractionCocycle_-_false.md#frag-8603ae28) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 

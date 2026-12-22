@@ -43,24 +43,24 @@ content_hash: 29b6f3b550f1
 - [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 
 **Used by:**
-- [`IsNearPair.exponent_unique`](07-IsNearPair.exponent_unique.md#frag-23da5c1a)
-- [`powerDegree_add_partnerDegree_le_of_isNearPair`](../Cases.lean/23-powerDegree_add_partnerDegree_le_of_isNearPair.md#frag-424e9000) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add`](../Cases.lean/21-gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add.md#frag-f84aa0b0) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`isCouplingFamily_of_isNearPair`](../Cases.lean/22-isCouplingFamily_of_isNearPair.md#frag-4724ff1d) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`powerDegree_add_partnerDegree_le_of_isNearPair`](../Cases.lean/23-powerDegree_add_partnerDegree_le_of_isNearPair.md#frag-424e9000) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`leastValLE_six_of_isNearPair`](../Cases.lean/29-leastValLE_six_of_isNearPair.md#frag-db303e99) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`leastValLE_twelve_localPrimeSumTotal_of_le`](../Cases.lean/30-leastValLE_twelve_localPrimeSumTotal_of_le.md#frag-be00e401) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`IsNearPair.ne_d`, `IsNearPair.inert_and_odd`, `IsNearPair.inert`, `IsNearPair.odd`, `IsNearPair.pos` …](06-IsNearPair.ne_d-and-6-more.md#frag-c5b47602)
+- [`IsNearPair.exponent_unique`](07-IsNearPair.exponent_unique.md#frag-23da5c1a)
+- [`IsNearPair.eq_and_eq_of_partner_eq`](08-IsNearPair.eq_and_eq_of_partner_eq.md#frag-c50b87c5)
 - [`IsNearPair.end_ne_start`](09-IsNearPair.end_ne_start.md#frag-4d283ccc)
 - [`partnerMinTerm_le_of_not_isNearPair`](23-partnerMinTerm_le_of_not_isNearPair.md#frag-53c9fa31)
-- [`IsNearPair.odd`, `IsNearPair.inert_and_odd`, `IsNearPair.inert`, `IsNearPair.ne_d`, `IsNearPair.pow_mul_mem` …](06-IsNearPair.ne_d-and-6-more.md#frag-687d1db4)
 - [`partnerMinSum_le`](24-partnerMinSum_le.md#frag-91761136)
-- [`leastValLE_twelve_localPrimeSumTotal_of_le`](../Cases.lean/30-leastValLE_twelve_localPrimeSumTotal_of_le.md#frag-be00e401) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`IsNearPair.eq_and_eq_of_partner_eq`](08-IsNearPair.eq_and_eq_of_partner_eq.md#frag-c50b87c5)
-- [`leastValLE_six_of_isNearPair`](../Cases.lean/29-leastValLE_six_of_isNearPair.md#frag-db303e99) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add`](../Cases.lean/21-gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add.md#frag-f84aa0b0) · `src/New/Derivatives/Sharpness/Cases.lean`
 <!-- /frag:links -->
 
 <a id="frag-2dd4716a"></a>
 ## 1 · `IsNearPair` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8cf25b99ca78 noted=8cf25b99ca78 -->

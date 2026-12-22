@@ -53,11 +53,11 @@ content_hash: 8492e4665d4a
 
 **Used by:**
 - [`liftsNeighbours_lastDoubleLift`](../AdmissibleEvaluation.lean/28-liftsNeighbours_lastDoubleLift.md#frag-57df95e2) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`exists_class_star_idem_mul_mem_iff`](36-exists_class_star_idem_mul_mem_iff.md#frag-e1262fb4)
 - [`idem_mul_neighbour_add_translation_mem`](47-idem_mul_neighbour_add_translation_mem.md#frag-d4953678)
 - [`exists_sum_finHeisenbergOp_neighbourTranslation_eq`](../NeighbourVacuum.lean/14-exists_sum_finHeisenbergOp_neighbourTranslation_eq.md#frag-debf469a) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
-- [`exists_class_star_idem_mul_mem_iff`](36-exists_class_star_idem_mul_mem_iff.md#frag-e1262fb4)
-- [`exists_add_neighbourTranslation_mem_iff`](37-exists_add_neighbourTranslation_mem_iff.md#frag-1ddcd613)
 - [`isNeighbourVector_col_neighbourMatrix`](21-isNeighbourVector_col_neighbourMatrix.md#frag-f0128750)
+- [`exists_add_neighbourTranslation_mem_iff`](37-exists_add_neighbourTranslation_mem_iff.md#frag-1ddcd613)
 - [`neighbourCoeff_sub_lastSource`](18-neighbourCoeff_sub_lastSource.md#frag-e5f4b815)
 - [`star_normNegOne_mul_neighbourCoeff_sub_lastTarget`](19-star_normNegOne_mul_neighbourCoeff_sub_lastTarget.md#frag-f15756ed)
 - [`evalAt_liftVector_eq_zero`](../AdmissibleEvaluation.lean/17-evalAt_liftVector_eq_zero.md#frag-196cdfd7) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`

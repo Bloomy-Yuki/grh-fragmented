@@ -52,7 +52,7 @@ content_hash: 927a778d6382
 ## 1 · `atRealPlace_inv_sum_mul_fromRows` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=360634dc0400 noted=360634dc0400 -->

@@ -48,7 +48,7 @@ content_hash: 03937438b922
 ## 1 · `IsPointwiseSurjective.isCover` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=75c6bd55e543 noted=75c6bd55e543 -->

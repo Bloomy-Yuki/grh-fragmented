@@ -41,8 +41,8 @@ content_hash: 11f41bae661d
 
 **Used by:**
 - [`IsLatticeIn.det_one_sub`](../../FirstOrder/RibetElement.lean/08-IsLatticeIn.det_one_sub.md#frag-33364494) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`IsLatticeIn.trace_eq`](12-IsLatticeIn.trace_eq.md#frag-36eb900e)
 - [`IsLatticeIn.eq_one`](11-IsLatticeIn.continuous-and-1-more.md#frag-b90ece02)
+- [`IsLatticeIn.trace_eq`](12-IsLatticeIn.trace_eq.md#frag-36eb900e)
 - [`IsLatticeIn.normLength_addVal_det_sub_one`](../../Selmer/MainSummands.lean/10-IsLatticeIn.normLength_addVal_det_sub_one.md#frag-cf911d31) · `src/New/Congruences/Selmer/MainSummands.lean`
 - [`IsMainSummandLike.exists_mem_inertiaAbove_eq_smul_one_isUnit`](../../Selmer/MainSummands.lean/14-IsMainSummandLike.exists_mem_inertiaAbove_eq_smul_one_isUnit.md#frag-f2c7a001) · `src/New/Congruences/Selmer/MainSummands.lean`
 <!-- /frag:links -->

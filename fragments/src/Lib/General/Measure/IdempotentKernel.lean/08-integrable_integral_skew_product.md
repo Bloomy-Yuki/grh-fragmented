@@ -45,7 +45,7 @@ content_hash: 89d2801462bf
 ## 1 · `integrable_integral_skew_product` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=403b5ebd1916 noted=403b5ebd1916 -->

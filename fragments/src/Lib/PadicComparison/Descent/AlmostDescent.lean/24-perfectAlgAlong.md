@@ -47,7 +47,7 @@ content_hash: 25c069b27eac
 ## 1 · `perfectAlgAlong` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bbd679564365 noted=bbd679564365 -->

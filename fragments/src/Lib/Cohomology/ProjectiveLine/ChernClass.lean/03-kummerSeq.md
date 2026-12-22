@@ -43,10 +43,10 @@ content_hash: a024cff2d821
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`shortExact_kummerSeq`](06-shortExact_kummerSeq.md#frag-480f5962)
 - [`tateModule`](04-tateModule.md#frag-783af17f)
-- [`exists_isTodaCancellation_etaClass`](../TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-904cf6bb) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`shortExact_kummerSeq`](06-shortExact_kummerSeq.md#frag-480f5962)
 - [`exists_isTodaCancellation_etaClass_of_squares`](../TiltedLineFormula.lean/22-exists_isTodaCancellation_etaClass_of_squares.md#frag-a8a5a4b1) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`exists_isTodaCancellation_etaClass`](../TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-904cf6bb) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-c0809a9f"></a>

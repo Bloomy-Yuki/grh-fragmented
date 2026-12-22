@@ -46,8 +46,8 @@ content_hash: 717f82b896e6
 - [`cyclotomicCharMod_eq_of_isPrimitiveRoot`](../DecompositionCyclotomic.lean/07-cyclotomicCharMod_eq_of_isPrimitiveRoot.md#frag-2bd03887) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 
 **Used by:**
-- [`New.Period.exists_norm_normalizedTrace_le`](../../../PadicHodge/TateSen.lean/04-New.Period.exists_norm_normalizedTrace_le.md#frag-2293d32e) · `src/Lib/PadicHodge/TateSen.lean`
 - [`exists_inertia_cyclotomicGp_eq`](19-exists_inertia_cyclotomicGp_eq.md#frag-5a7c74c7)
+- [`New.Period.exists_norm_normalizedTrace_le`](../../../PadicHodge/TateSen.lean/04-New.Period.exists_norm_normalizedTrace_le.md#frag-2293d32e) · `src/Lib/PadicHodge/TateSen.lean`
 <!-- /frag:links -->
 
 <a id="frag-3e9eb6f6"></a>

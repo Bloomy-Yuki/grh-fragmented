@@ -42,19 +42,19 @@ content_hash: fd7fac3d3649
 - [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`signedSpace`](36-signedSpace.md#frag-4890a3cb)
+- [`neg`](38-neg.md#frag-df78407e)
 - [`doubleDatum_apply_fromCols`](../../../SiegelWeil/RallisInner/Doubling.lean/09-doubleDatum_apply_fromCols.md#frag-0bed7925) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`zeroTerm_graphSplitting`](../../../SiegelWeil/RallisInner/Doubling.lean/11-zeroTerm_graphSplitting.md#frag-45800bc5) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`signedSpace`](36-signedSpace.md#frag-4890a3cb)
 - [`negSource`](../../../Weil/DualPair/FiniteAction.lean/20-negSource.md#frag-570f7310) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`exists_modKernel_flip_line`](../../../Weil/DualPair/Flip.lean/20-exists_modKernel_flip_line.md#frag-c648c0b7) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`neg`](38-neg.md#frag-df78407e)
 <!-- /frag:links -->
 
 <a id="frag-56f81938"></a>
 ## 1 · `normNegOneIdele` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=041e887a5feb noted=041e887a5feb -->

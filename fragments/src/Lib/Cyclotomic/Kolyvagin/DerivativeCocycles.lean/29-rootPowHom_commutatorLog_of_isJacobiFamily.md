@@ -48,9 +48,9 @@ content_hash: 36109b423b30
 - [`rootPowHom_commutatorLog`](20-rootPowHom_commutatorLog.md#frag-41411e46)
 
 **Used by:**
-- [`derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily`](34-derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily.md#frag-1bd0b674)
-- [`nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob`](32-nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob.md#frag-4e798793)
 - [`sum_commutatorLog_add_ofZMod_eq_of_isJacobiFamily`](30-sum_commutatorLog_add_ofZMod_eq_of_isJacobiFamily.md#frag-55658adf)
+- [`nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob`](32-nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob.md#frag-4e798793)
+- [`derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily`](34-derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily.md#frag-1bd0b674)
 - [`derivativeSum_commutatorLog_self_eq_zero_of_isJacobiFamily`](35-derivativeSum_commutatorLog_self_eq_zero_of_isJacobiFamily.md#frag-7811ed7a)
 - [`sum_mul_commutatorLog_eq_of_isJacobiFamily`](37-sum_mul_commutatorLog_eq_of_isJacobiFamily.md#frag-b1cf1bd9)
 <!-- /frag:links -->
@@ -59,7 +59,7 @@ content_hash: 36109b423b30
 ## 1 · `rootPowHom_commutatorLog_of_isJacobiFamily` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1d09ce37aa57 noted=1d09ce37aa57 -->

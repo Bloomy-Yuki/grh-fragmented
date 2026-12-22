@@ -43,8 +43,8 @@ content_hash: 786d4acb8d30
 - [`isUniformiser_iff_irreducible`](07-isUniformiser_iff_irreducible.md#frag-bea70c9e)
 
 **Used by:**
-- [`IsUniformiser.exists_addMonoidHom_valuation_pow_eq_iff`](11-IsUniformiser.exists_addMonoidHom_valuation_pow_eq_iff.md#frag-2dab1849)
 - [`New.IsLocalGalois.exists_surjective_ord`](../../LocalDuality/KummerFiniteness.lean/06-New.IsLocalGalois.exists_surjective_ord.md#frag-895a273f) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
+- [`IsUniformiser.exists_addMonoidHom_valuation_pow_eq_iff`](11-IsUniformiser.exists_addMonoidHom_valuation_pow_eq_iff.md#frag-2dab1849)
 <!-- /frag:links -->
 
 <a id="frag-45f15d92"></a>

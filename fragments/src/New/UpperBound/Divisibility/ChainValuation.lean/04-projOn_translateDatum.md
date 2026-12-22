@@ -48,15 +48,15 @@ content_hash: db1e7265fc51
 - [`idem_mul_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`IsWeakChainDatum.projOn_translateDatum_eq_self`](../ValuationAtNonSplitPrimes.lean/17-IsWeakChainDatum.projOn_translateDatum_eq_self.md#frag-0d2054f0) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`vacuumProjFinPart_translateDatum`](../ChainDatumExpansion.lean/03-vacuumProjFinPart_translateDatum.md#frag-24585745) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`IsWeakChainDatum.projOn_translateDatum_eq_self`](../ValuationAtNonSplitPrimes.lean/17-IsWeakChainDatum.projOn_translateDatum_eq_self.md#frag-0d2054f0) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-493ffabc"></a>
 ## 1 · `projOn_translateDatum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d05c0c924ca8 noted=d05c0c924ca8 -->

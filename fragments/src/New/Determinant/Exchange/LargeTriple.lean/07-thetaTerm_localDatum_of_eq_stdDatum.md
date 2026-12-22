@@ -65,10 +65,10 @@ content_hash: cb80952c2010
 - [`ReadsAt.homSlice_localDatum`](../../../../Lib/Weil/MixedModel/Slices.lean/26-ReadsAt.homSlice_localDatum.md#frag-60389355) · `src/Lib/Weil/MixedModel/Slices.lean`
 
 **Used by:**
+- [`centreCoeff_thetaIntegral_localDatum_eq_zero`](08-centreCoeff_thetaIntegral_localDatum_eq_zero.md#frag-ba896c39)
 - [`thetaTerm_eq_and_centreCoeff_eq_zero`](09-thetaTerm_eq_and_centreCoeff_eq_zero.md#frag-3287a9b3)
 - [`thetaTerm_stdRowDatum_eq`](23-thetaTerm_stdRowDatum_eq.md#frag-45e662d5)
 - [`thetaTerm_stdColDatum_eq`](24-thetaTerm_stdColDatum_eq.md#frag-ac2e0829)
-- [`centreCoeff_thetaIntegral_localDatum_eq_zero`](08-centreCoeff_thetaIntegral_localDatum_eq_zero.md#frag-ba896c39)
 <!-- /frag:links -->
 
 <a id="frag-4d09bbe2"></a>

@@ -50,28 +50,28 @@ content_hash: a884b8a18e44
 - [`liftKernel`](10-charW_hasWeight-and-2-more.md#frag-e4525317)
 
 **Used by:**
-- [`LValueData.map_trivialLift`](32-LValueData.map_trivialLift.md#frag-17a8b108)
-- [`kernelForm_invariant`](14-kernelForm_invariant.md#frag-2a56c04a)
-- [`schurJet_jetSeries_eq_kernelForm`](24-schurJet_jetSeries_eq_kernelForm.md#frag-2bd07a9a)
-- [`kernelForm_of_rowLength_eq_zero`](19-kernelForm_of_rowLength_eq_zero.md#frag-32c56ca8)
-- [`LValueData.normalizedCentralOp_kernelForm`](../CentralAction.lean/05-LValueData.normalizedCentralOp_kernelForm.md#frag-4b43f4f1) · `src/New/OneLift/HeckeValues/CentralAction.lean`
-- [`trivialLift_eq_stdClassSum_translate`](15-trivialLift_eq_stdClassSum_translate.md#frag-4e4b497a)
-- [`LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent`](../CentralAction.lean/12-LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent.md#frag-70bbd54a) · `src/New/OneLift/HeckeValues/CentralAction.lean`
-- [`normalizedDescent_eq_inner_kernelForm`](21-normalizedDescent_eq_inner_kernelForm.md#frag-997f1010)
-- [`theta_pairThetaKernel_omega_fockDatum`](18-theta_pairThetaKernel_omega_fockDatum.md#frag-a4d53315)
-- [`inner_trivialLift`](22-inner_trivialLift.md#frag-ae5d3fb9)
-- [`trivialLift`](13-chosenLevel-and-1-more.md#frag-b03d1e40)
-- [`kernelForm_eq_vectorKernelForm`](20-kernelForm_eq_vectorKernelForm.md#frag-d764377d)
-- [`LValueData.trivialLift_eq_smul_thetaLift`](../CharacterLiftNorm.lean/07-LValueData.trivialLift_eq_smul_thetaLift.md#frag-db27a3d8) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`smul_kernelForm_apply`](../AlgebraicPartIntegrality.lean/05-smul_kernelForm_apply.md#frag-dd9e4a1b) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`LValueData.normalizedCentralOp_kernelForm`](../CentralAction.lean/05-LValueData.normalizedCentralOp_kernelForm.md#frag-4b43f4f1) · `src/New/OneLift/HeckeValues/CentralAction.lean`
 - [`LValueData.normalizedCentralOp_trivialLift`](../CentralAction.lean/06-LValueData.normalizedCentralOp_trivialLift.md#frag-e9f47aad) · `src/New/OneLift/HeckeValues/CentralAction.lean`
+- [`LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent`](../CentralAction.lean/12-LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent.md#frag-70bbd54a) · `src/New/OneLift/HeckeValues/CentralAction.lean`
+- [`trivialLift`](13-chosenLevel-and-1-more.md#frag-b03d1e40)
+- [`kernelForm_invariant`](14-kernelForm_invariant.md#frag-2a56c04a)
+- [`trivialLift_eq_stdClassSum_translate`](15-trivialLift_eq_stdClassSum_translate.md#frag-76354612)
+- [`theta_pairThetaKernel_omega_fockDatum`](18-theta_pairThetaKernel_omega_fockDatum.md#frag-a4d53315)
+- [`kernelForm_of_rowLength_eq_zero`](19-kernelForm_of_rowLength_eq_zero.md#frag-32c56ca8)
+- [`kernelForm_eq_vectorKernelForm`](20-kernelForm_eq_vectorKernelForm.md#frag-d764377d)
+- [`normalizedDescent_eq_inner_kernelForm`](21-normalizedDescent_eq_inner_kernelForm.md#frag-997f1010)
+- [`inner_trivialLift`](22-inner_trivialLift.md#frag-ae5d3fb9)
+- [`schurJet_jetSeries_eq_kernelForm`](24-schurJet_jetSeries_eq_kernelForm.md#frag-2bd07a9a)
+- [`LValueData.map_trivialLift`](32-LValueData.map_trivialLift.md#frag-17a8b108)
+- [`LValueData.trivialLift_eq_smul_thetaLift`](../CharacterLiftNorm.lean/07-LValueData.trivialLift_eq_smul_thetaLift.md#frag-db27a3d8) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 <!-- /frag:links -->
 
 <a id="frag-ade70b39"></a>
 ## 1 · `kernelForm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e5586b4d0b42 noted=e5586b4d0b42 -->

@@ -49,8 +49,8 @@ content_hash: d97e06c53e44
 - [`Seesaw.IsSplitSquarefree.v_algebraMap`](06-Seesaw.IsSplitSquarefree.v_algebraMap.md#frag-623f4179)
 
 **Used by:**
-- [`exists_place_generates_of_notMem_latticeMinus`](22-exists_place_generates_of_notMem_latticeMinus.md#frag-04f895d1)
 - [`odd_of_notMem_latticeMinus`](21-odd_of_notMem_latticeMinus.md#frag-de1d40ba)
+- [`exists_place_generates_of_notMem_latticeMinus`](22-exists_place_generates_of_notMem_latticeMinus.md#frag-04f895d1)
 <!-- /frag:links -->
 
 <a id="frag-5744049e"></a>

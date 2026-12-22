@@ -44,10 +44,10 @@ content_hash: 8ec48b8ce750
 - [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`CharsAgree.leadingMinor_ne_zero`](../Climbing.lean/59-CharsAgree.leadingMinor_ne_zero.md#frag-092292f5) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`CharsAgree.exists_hasCellRank`](../Climbing.lean/60-CharsAgree.exists_hasCellRank.md#frag-2cadd034) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`HasCellRank.frameProducts_mulVec_eq_zero_of_shared`](../../RemainingTerms/Denominators.lean/04-HasCellRank.frameProducts_mulVec_eq_zero_of_shared.md#frag-3b7cc36b) · `src/New/Spanning/RemainingTerms/Denominators.lean`
 - [`HasCellRank.eq_zero_of_mem_commonIsotropic`](../../RemainingTerms/Denominators.lean/06-HasCellRank.eq_zero_of_mem_commonIsotropic.md#frag-437a7d3d) · `src/New/Spanning/RemainingTerms/Denominators.lean`
+- [`CharsAgree.leadingMinor_ne_zero`](../Climbing.lean/59-CharsAgree.leadingMinor_ne_zero.md#frag-092292f5) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`CharsAgree.exists_hasCellRank`](../Climbing.lean/60-CharsAgree.exists_hasCellRank.md#frag-2cadd034) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`termDisc_eq_zero_iff`](54-termDisc_eq_zero_iff.md#frag-82fb1a39)
 - [`finrank_colSpan_frameImage`](../TermStructure.lean/27-CharsAgree.linkedX0_eq_top-and-3-more.md#frag-b1958d0a) · `src/New/Spanning/Unfolding/TermStructure.lean`
 <!-- /frag:links -->
@@ -56,7 +56,7 @@ content_hash: 8ec48b8ce750
 ## 1 · `frameImage_mulVec_eq_zero_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=105e1b91c405 noted=105e1b91c405 -->

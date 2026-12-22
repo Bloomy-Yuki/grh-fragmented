@@ -48,7 +48,7 @@ content_hash: 17211ed41b99
 ## 1 · `smul_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=353141dee789 noted=353141dee789 -->

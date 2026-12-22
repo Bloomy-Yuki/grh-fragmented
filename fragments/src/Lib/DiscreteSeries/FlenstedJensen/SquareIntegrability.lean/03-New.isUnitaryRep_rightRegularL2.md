@@ -41,9 +41,9 @@ content_hash: 72539b6963d9
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`isUnitaryCasimirGe`](35-isUnitaryCasimirGe.md#frag-7d91e327)
-- [`continuous_rightRegularL2_toL2_dsGenerator`](25-inner_toL2_rightRegularL2-and-1-more.md#frag-af263894)
 - [`mean_coefficient_eq_sum_norm_sq`](../../Character/MultiplicityOrbitalIntegral.lean/06-mean_coefficient_eq_sum_norm_sq.md#frag-d29e1e73) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`continuous_rightRegularL2_toL2_dsGenerator`](25-inner_toL2_rightRegularL2-and-1-more.md#frag-af263894)
+- [`isUnitaryCasimirGe`](35-isUnitaryCasimirGe.md#frag-7d91e327)
 <!-- /frag:links -->
 
 <a id="frag-22d74342"></a>

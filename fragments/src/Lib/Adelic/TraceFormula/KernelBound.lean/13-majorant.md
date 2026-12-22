@@ -40,11 +40,11 @@ content_hash: 2ed0cbaa23f9
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`majorant_le_mul_majorant_mul`](14-majorant_le_mul_majorant_mul.md#frag-37801d3c)
 - [`norm_mul_le_majorant`](../Convergence.lean/12-norm_mul_le_majorant.md#frag-4bdbb6f1) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
-- [`exists_tsum_enorm_kernelTerm_le`](../Convergence.lean/14-exists_tsum_enorm_kernelTerm_le.md#frag-5bce0e7c) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
-- [`integrable_majorant`](15-integrable_majorant.md#frag-5d881c71)
 - [`majorant_le_pow_mul`](../Convergence.lean/13-majorant_le_pow_mul.md#frag-6dd5f3ef) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
+- [`exists_tsum_enorm_kernelTerm_le`](../Convergence.lean/14-exists_tsum_enorm_kernelTerm_le.md#frag-5bce0e7c) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
+- [`majorant_le_mul_majorant_mul`](14-majorant_le_mul_majorant_mul.md#frag-efcb8d41)
+- [`integrable_majorant`](15-integrable_majorant.md#frag-dae7f7ba)
 - [`exists_tsum_majorant_le`](16-exists_tsum_majorant_le.md#frag-e8735447)
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 2ed0cbaa23f9
 ## 1 · `majorant` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c59b2eda7fa5 noted=c59b2eda7fa5 -->

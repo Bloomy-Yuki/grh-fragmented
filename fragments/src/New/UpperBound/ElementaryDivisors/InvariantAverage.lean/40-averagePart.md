@@ -41,16 +41,16 @@ content_hash: cdd371cf19f1
 
 **Used by:**
 - [`averagePart_apply`](41-averagePart_apply.md#frag-4db0404e)
-- [`exists_isAverage`](50-exists_isAverage.md#frag-a092bc88)
-- [`averagePart_monomial_eq_zero_of_lt`](47-averagePart_monomial_eq_zero_of_lt.md#frag-cde2d02b)
 - [`averagePart_conjSubst`](42-averagePart_conjSubst.md#frag-ee491f28)
+- [`averagePart_monomial_eq_zero_of_lt`](47-averagePart_monomial_eq_zero_of_lt.md#frag-cde2d02b)
+- [`exists_isAverage`](50-exists_isAverage.md#frag-a092bc88)
 <!-- /frag:links -->
 
 <a id="frag-29d0981f"></a>
 ## 1 · `averagePart` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=40202b2062dd noted=40202b2062dd -->

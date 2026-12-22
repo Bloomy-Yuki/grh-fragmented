@@ -47,10 +47,10 @@ content_hash: 0f9d57b118cc
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`conjAtSplit_dualComponent_mem_levelGU`](10-conjAtSplit_dualComponent_mem_levelGU.md#frag-2711e640)
 - [`New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifiedAt`](../../../GaloisRep/Main/SeedRepresentation.lean/10-New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifi.md#frag-35b050c0) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`levelGU_inf_one`](33-levelGU_inf_one.md#frag-86e7a999)
+- [`conjAtSplit_dualComponent_mem_levelGU`](10-conjAtSplit_dualComponent_mem_levelGU.md#frag-2711e640)
 - [`SafePlace.mem_levelSpace_conjAtSplit`](20-SafePlace.mem_levelSpace_conjAtSplit.md#frag-d4fa2f9d)
+- [`levelGU_inf_one`](33-levelGU_inf_one.md#frag-86e7a999)
 <!-- /frag:links -->
 
 <a id="frag-a3b48519"></a>

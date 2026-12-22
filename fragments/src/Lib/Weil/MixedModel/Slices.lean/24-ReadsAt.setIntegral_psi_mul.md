@@ -49,7 +49,7 @@ content_hash: e1c3139163b3
 ## 1 · `ReadsAt.setIntegral_psi_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=18e032433d7b noted=18e032433d7b -->

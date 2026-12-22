@@ -21,7 +21,7 @@
 | 9 | [`IsBesselFunction.convolve_of_integrable`](09-IsBesselFunction.convolve_of_integrable.md) | lemma | 284–295 | — | — | ⬜ | *not described yet* |
 | 10 | [`IsBesselFunction.hasSchurBound_of_convolve_eq`](10-IsBesselFunction.hasSchurBound_of_convolve_eq.md) | theorem | 298–342 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LargeFunction.lean](../LargeFunction.lean/README.md)
+**Uses files:** [`src/New/Spanning/Bessel/LargeFunction.lean`](../LargeFunction.lean/README.md)
 
-**Used by files:** [FillingData.lean](../FillingData.lean/README.md)
+**Used by files:** [`src/New/Spanning/Bessel/FillingData.lean`](../FillingData.lean/README.md)
 <!-- /frag:index -->

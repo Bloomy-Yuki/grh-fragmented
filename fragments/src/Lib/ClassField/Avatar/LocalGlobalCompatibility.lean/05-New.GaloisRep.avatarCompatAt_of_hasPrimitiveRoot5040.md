@@ -66,9 +66,9 @@ content_hash: 1815a300df1a
 
 **Used by:**
 - [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../../../GaloisRep/Main/AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`isLabelledAt_avatar`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/12-isLabelledAt_avatar.md#frag-86861f8d) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`New.GaloisRep.sphericalCompat_std`](../../../GaloisRep/Main/AllRanks.lean/12-New.GaloisRep.sphericalCompat_std.md#frag-bb84a44b) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`IsRepOfType.twist_avatar`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-cdc0c372) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`isLabelledAt_avatar`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/12-isLabelledAt_avatar.md#frag-86861f8d) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 <!-- /frag:links -->
 
 <a id="frag-97df2669"></a>

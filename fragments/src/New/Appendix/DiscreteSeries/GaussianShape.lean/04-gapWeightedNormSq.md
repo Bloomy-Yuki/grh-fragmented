@@ -38,11 +38,11 @@ content_hash: b55bb04119fa
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`gapWeightedNormSq_neg_paramAddRho_le`](12-gapWeightedNormSq_neg_paramAddRho_le.md#frag-3b60714e)
-- [`exists_weightMinors_neg_paramAddRho_eq_cexp`](13-exists_weightMinors_neg_paramAddRho_eq_cexp.md#frag-42cc4fed)
-- [`sum_norm_lie_coordProj_sq`](06-sum_norm_lie_coordProj_sq.md#frag-7347a133)
 - [`gapWeightedNormSq_nonneg`](05-gapWeightedNormSq_nonneg.md#frag-8f696934)
-- [`norm_weightMinors_sq_le_exp`](09-norm_weightMinors_sq_le_exp.md#frag-a561f7f2)
+- [`sum_norm_lie_coordProj_sq`](06-sum_norm_lie_coordProj_sq.md#frag-7347a133)
+- [`norm_weightMinors_sq_le_exp`](09-norm_weightMinors_sq_le_exp.md#frag-f843daa0)
+- [`gapWeightedNormSq_neg_paramAddRho_le`](12-gapWeightedNormSq_neg_paramAddRho_le.md#frag-86000739)
+- [`exists_weightMinors_neg_paramAddRho_eq_cexp`](13-exists_weightMinors_neg_paramAddRho_eq_cexp.md#frag-fdbf3ea4)
 - [`exists_norm_dsCoeff_div_cexp_sub_le`](16-exists_norm_dsCoeff_div_cexp_sub_le.md#frag-bd480bb1)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: b55bb04119fa
 ## 1 · `gapWeightedNormSq` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0a2ad40cbe88 noted=0a2ad40cbe88 -->

@@ -45,8 +45,8 @@ content_hash: 46fe8c7a85c5
 - [`thetaShift_apply_apply`](../AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-dba9816a) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
-- [`IsAppellHumbert.span_range_thetaShiftEnd_eq_top`](20-IsAppellHumbert.span_range_thetaShiftEnd_eq_top.md#frag-89958e49)
 - [`IsAppellHumbert.relIndex_dualLattice_eq_finrank_end`](19-IsAppellHumbert.relIndex_dualLattice_eq_finrank_end.md#frag-a8b37c77)
+- [`IsAppellHumbert.span_range_thetaShiftEnd_eq_top`](20-IsAppellHumbert.span_range_thetaShiftEnd_eq_top.md#frag-89958e49)
 <!-- /frag:links -->
 
 <a id="frag-796e2a87"></a>

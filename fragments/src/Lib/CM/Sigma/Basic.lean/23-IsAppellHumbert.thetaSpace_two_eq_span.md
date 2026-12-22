@@ -49,7 +49,7 @@ content_hash: 88c3e22cd489
 ## 1 · `IsAppellHumbert.thetaSpace_two_eq_span` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bdaac14d5ad7 noted=bdaac14d5ad7 -->

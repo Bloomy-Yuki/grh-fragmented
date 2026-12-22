@@ -51,7 +51,7 @@ content_hash: 0cf7ad413b4c
 ## 1 · `thickeningOver.teichmullerLift_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1bfab56157dc noted=1bfab56157dc -->

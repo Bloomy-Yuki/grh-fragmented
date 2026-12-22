@@ -40,19 +40,19 @@ content_hash: 9fab6f35b03b
 - [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)
 
 **Used by:**
-- [`snd_trivialisedCocycles_eq_zero_of_smul_eq`](21-snd_trivialisedCocycles_eq_zero_of_smul_eq.md#frag-089f97a9)
-- [`corestrict_mem`](10-corestrict_mem.md#frag-24dc2ef9)
-- [`IsLargeLevel.SplitPlaces.snd_eq_zero_of_snd_generators_eq_zero`](24-IsLargeLevel.SplitPlaces.snd_eq_zero_of_snd_generators_eq_ze.md#frag-430bd8ae)
 - [`snd_mem_Z1`](07-snd_mem_Z1.md#frag-4ea6d8ce)
-- [`IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_zero`](26-IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_z.md#frag-4fe32d2a)
 - [`exists_mem_of_orbit_reps`](08-exists_mem_of_orbit_reps.md#frag-e40eb16f)
+- [`corestrict_mem`](10-corestrict_mem.md#frag-24dc2ef9)
+- [`snd_trivialisedCocycles_eq_zero_of_smul_eq`](21-snd_trivialisedCocycles_eq_zero_of_smul_eq.md#frag-089f97a9)
+- [`IsLargeLevel.SplitPlaces.snd_eq_zero_of_snd_generators_eq_zero`](24-IsLargeLevel.SplitPlaces.snd_eq_zero_of_snd_generators_eq_ze.md#frag-430bd8ae)
+- [`IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_zero`](26-IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_z.md#frag-4fe32d2a)
 <!-- /frag:links -->
 
 <a id="frag-19caef3d"></a>
 ## 1 · `mem_trivialisedCocycles` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dfd8a9b7c76b noted=dfd8a9b7c76b -->

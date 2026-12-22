@@ -35,16 +35,18 @@ content_hash: d7e57b791f01
 <!-- frag:links -->
 **Source:** [`src/New/UpperBound/ElementaryDivisors/DefectCount.lean` L2–77](../../../../../../src/New/UpperBound/ElementaryDivisors/DefectCount.lean#L2-L77) · **File overview:** [DefectCount.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Measure/IntegralOperators.lean`](../../../../Lib/General/Measure/IntegralOperators.lean/README.md)
+- [`src/Lib/LocalGL/Green/CuspidalFunctions.lean`](../../../../Lib/LocalGL/Green/CuspidalFunctions.lean/README.md)
+- [`src/New/UpperBound/ElementaryDivisors/PieriCone.lean`](../PieriCone.lean/README.md)
+- [`src/New/UpperBound/ElementaryDivisors/RootLemma.lean`](../RootLemma.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-54a8f620"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f2da64658e6c noted=f2da64658e6c -->
@@ -58,10 +60,7 @@ import New.UpperBound.ElementaryDivisors.RootLemma
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-16e10f2c"></a>

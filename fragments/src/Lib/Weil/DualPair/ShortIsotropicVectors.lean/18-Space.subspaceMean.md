@@ -43,17 +43,17 @@ content_hash: 2dc9851505cb
 - [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
-- [`Space.exists_norm_sub_subspaceMean_le`](28-Space.exists_norm_sub_subspaceMean_le.md#frag-2b834020)
-- [`Space.subspaceMean_rho`](23-Space.subspaceMean_rho.md#frag-6f958424)
 - [`Space.subspaceMean_span_range`](19-Space.subspaceMean_span_range.md#frag-9bd86d56)
 - [`Space.exists_eq_subspaceMean`](22-Space.exists_eq_subspaceMean.md#frag-a168ae68)
+- [`Space.subspaceMean_rho`](23-Space.subspaceMean_rho.md#frag-6f958424)
+- [`Space.exists_norm_sub_subspaceMean_le`](28-Space.exists_norm_sub_subspaceMean_le.md#frag-dda6ff7c)
 <!-- /frag:links -->
 
 <a id="frag-2e6bab7b"></a>
 ## 1 · `Space.subspaceMean` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=19d7a7a26e85 noted=19d7a7a26e85 -->

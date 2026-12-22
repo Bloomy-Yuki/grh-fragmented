@@ -40,17 +40,17 @@ content_hash: 2ed4d5b8962b
 - [`finMean_equiv`, `finMean_prod`, `finMean_const`](05-finMean_eq-and-6-more.md#frag-5b0faccb)
 
 **Used by:**
-- [`exists_triangleGLCard_eq_mul_levelIndex`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/05-exists_triangleGLCard_eq_mul_levelIndex.md#frag-58a705b1) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`finMean_comp_upperRightBlock`](../../../Adelic/TraceFormula/CuspidalType.lean/05-finMean_comp_upperRightBlock.md#frag-976251a7) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
-- [`blockAverage_mul`](../../../LocalGL/Green/HallAlgebra.lean/29-blockAverage_mul.md#frag-9d308d18) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`HasParahoricType.hasProductLabel`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/13-HasParahoricType.hasProductLabel.md#frag-f724eb0f) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`blockAverage_mul`](../../../LocalGL/Green/HallAlgebra.lean/29-blockAverage_mul.md#frag-9d308d18) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`exists_triangleGLCard_eq_mul_levelIndex`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/05-exists_triangleGLCard_eq_mul_levelIndex.md#frag-58a705b1) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-5b120083"></a>
 ## 1 · `finMean_comp_surjective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=33eb296346d2 noted=33eb296346d2 -->

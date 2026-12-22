@@ -44,10 +44,10 @@ content_hash: b9dd528c3de5
 - [`entryMask`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-49fe8e98) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`norm_trace_conj_coordProj_mul_sub_le`](15-norm_trace_conj_coordProj_mul_sub_le.md#frag-ab0210bd)
 - [`norm_trace_paramAddRho_sub_trace_lowestKType_le`](../GaussianShape.lean/11-norm_trace_paramAddRho_sub_trace_lowestKType_le.md#frag-c9d18fae) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
-- [`sum_norm_conj_coordProj_sub_le`](14-sum_norm_conj_coordProj_sub_le.md#frag-8a24ebe0)
+- [`norm_trace_conj_coordProj_mul_sub_le`](15-norm_trace_conj_coordProj_mul_sub_le.md#frag-ab0210bd)
 - [`sum_norm_lie_coordProj_sq`](../GaussianShape.lean/06-sum_norm_lie_coordProj_sq.md#frag-e504291f) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`sum_norm_conj_coordProj_sub_le`](14-sum_norm_conj_coordProj_sub_le.md#frag-8a24ebe0)
 - [`norm_lie_coordProj_sq_of_mem_unitaryLie`](22-norm_lie_coordProj_sq_of_mem_unitaryLie.md#frag-fdc78705)
 - [`norm_lie_coordProj_neg_lowerMask_le`](20-crossTrace_coordProj-and-1-more.md#frag-e0f70f01)
 <!-- /frag:links -->

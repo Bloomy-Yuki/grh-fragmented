@@ -40,11 +40,11 @@ content_hash: f4a2dc618ddf
 - [`isOpenSubfunctor_fieldLocus`](11-isOpenSubfunctor_fieldLocus.md#frag-e3121c08)
 
 **Used by:**
+- [`exists_diagonal_local_terms`](../../../Cohomology/Hodge/FixedPointFormula.lean/19-exists_diagonal_local_terms.md#frag-fa4036e3) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`exists_isOpenSubfunctor_le_offPoints`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/44-exists_isOpenSubfunctor_le_offPoints.md#frag-374c20a8) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`IsPointSum.map_eq_sum_pointClass`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/48-IsPointSum.map_eq_sum_pointClass.md#frag-c829e8c8) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`projSpace.exists_relative_point_class`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/12-projSpace.exists_relative_point_class.md#frag-cd13892d) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`New.Variety.exists_map_separating_class`](../../../Cohomology/PointClass/LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`exists_diagonal_local_terms`](../../../Cohomology/Hodge/FixedPointFormula.lean/19-exists_diagonal_local_terms.md#frag-fa4036e3) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`projSpace.exists_relative_point_class`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/12-projSpace.exists_relative_point_class.md#frag-cd13892d) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 <!-- /frag:links -->
 
 <a id="frag-d2b6b9c7"></a>

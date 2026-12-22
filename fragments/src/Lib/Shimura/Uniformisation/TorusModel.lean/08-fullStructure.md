@@ -55,13 +55,13 @@ content_hash: 5262396eadda
 - [`ψf_unit_mul_eq_one_iff`](../../ThetaModuli/PELThetaTori.lean/14-f_unit_mul_eq_one_iff.md#frag-fa6642b9) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
 **Used by:**
-- [`torsionPoint_comp`](14-torsionPoint_comp.md#frag-0064f977)
-- [`ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelGU`](../../IntegralModel/UniversalFamily.lean/23-ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelG.md#frag-16282138) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`exists_torusModel`](../ModelExists.lean/11-exists_torusModel.md#frag-55712098) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
-- [`torsionPoint_frameTorsionClass`, `fullStructure_torsionPoint_apply`](09-fullStructure_torsionPoint_apply-and-1-more.md#frag-6864cdc4)
-- [`exists_torusModel_of_isPeriodMap`](../ModelExists.lean/04-exists_torusModel_of_isPeriodMap.md#frag-6b912161) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
-- [`exists_isTranslationLift_of_mem_dualLattice`](11-exists_isTranslationLift_of_mem_dualLattice.md#frag-a778574b)
 - [`ThetaFamily.IsPointOf`](../../IntegralModel/UniversalFamily.lean/13-ThetaFamily.IsPointOf.md#frag-ba4f729b) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelGU`](../../IntegralModel/UniversalFamily.lean/23-ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelG.md#frag-16282138) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`exists_torusModel_of_isPeriodMap`](../ModelExists.lean/04-exists_torusModel_of_isPeriodMap.md#frag-6b912161) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`exists_torusModel`](../ModelExists.lean/11-exists_torusModel.md#frag-55712098) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`fullStructure_torsionPoint_apply`, `torsionPoint_frameTorsionClass`](09-fullStructure_torsionPoint_apply-and-1-more.md#frag-b6321124)
+- [`exists_isTranslationLift_of_mem_dualLattice`](11-exists_isTranslationLift_of_mem_dualLattice.md#frag-a778574b)
+- [`torsionPoint_comp`](14-torsionPoint_comp.md#frag-0064f977)
 - [`exists_matrix_of_hom`](15-exists_matrix_of_hom.md#frag-d5c0d4d5)
 - [`IsIsogenyOfMatrix`](17-IsIsogenyOfMatrix.md#frag-e9fa1e39)
 - [`exists_isogeny`](19-exists_isogeny.md#frag-f91a2665)
@@ -71,7 +71,7 @@ content_hash: 5262396eadda
 ## 1 · `fullStructure` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f2e17153f926 noted=f2e17153f926 -->

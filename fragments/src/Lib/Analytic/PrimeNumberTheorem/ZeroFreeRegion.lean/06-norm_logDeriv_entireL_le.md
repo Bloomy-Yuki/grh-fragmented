@@ -42,8 +42,8 @@ content_hash: c9364e0f8e05
 - [`analyticAt_entireL`](../../EntireLFunction.lean/07-analyticAt_entireL.md#frag-c5aec307) · `src/Lib/Analytic/EntireLFunction.lean`
 
 **Used by:**
-- [`New.eventually_norm_logDeriv_entireL_le_near_one`](../../Primes.lean/06-New.eventually_norm_logDeriv_entireL_le_near_one.md#frag-9b7782e8) · `src/Lib/Analytic/Primes.lean`
 - [`eventually_norm_logDeriv_entireL_le`](07-eventually_norm_logDeriv_entireL_le.md#frag-9edcb0cb)
+- [`New.eventually_norm_logDeriv_entireL_le_near_one`](../../Primes.lean/06-New.eventually_norm_logDeriv_entireL_le_near_one.md#frag-9b7782e8) · `src/Lib/Analytic/Primes.lean`
 <!-- /frag:links -->
 
 <a id="frag-cbc77faa"></a>

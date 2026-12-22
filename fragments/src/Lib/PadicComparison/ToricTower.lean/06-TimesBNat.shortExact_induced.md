@@ -44,8 +44,8 @@ content_hash: f79ca79cca33
 - [`exact_of_shortComplex_exact`](../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-ee26d204) · `src/Lib/General/Algebra/LongExactSequences.lean`
 
 **Used by:**
-- [`TimesBNat.wangSub_comp_wangPow`](08-TimesBNat.wangSub_comp_wangPow.md#frag-11f7fe0f)
 - [`IsClosedClass.of_prod_nat`](../Crystalline/ComparisonMap.lean/22-IsClosedClass.of_prod_nat.md#frag-2b5dcbf0) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`TimesBNat.wangSub_comp_wangPow`](08-TimesBNat.wangSub_comp_wangPow.md#frag-11f7fe0f)
 - [`TimesBNat.shortExact_wangComplex`](10-TimesBNat.shortExact_wangComplex.md#frag-4b23d3b5)
 <!-- /frag:links -->
 

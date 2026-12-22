@@ -46,10 +46,10 @@ content_hash: 63be076b2554
 - [`Gf.exists_supportedOn_mul_trivialOn`](../../Unitary/ComponentsAndBlockSums.lean/13-Gf.exists_supportedOn_mul_trivialOn.md#frag-57d1760d) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`New.GaloisRep.exists_inf_trivialOn_le_offPartComap`](../../../GaloisRep/Main/SplitCase.lean/11-New.GaloisRep.exists_inf_trivialOn_le_offPartComap.md#frag-0e1b230a) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 - [`eventually_maxCompactAt_le`](28-eventually_maxCompactAt_le.md#frag-6d9f1b87)
-- [`New.GaloisRep.sphericalCompat_of_odd`](../../../GaloisRep/Main/OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-b1e52741) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`exists_isBaseChangeLevel`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/35-exists_isBaseChangeLevel.md#frag-b8ff369d) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`New.GaloisRep.sphericalCompat_of_odd`](../../../GaloisRep/Main/OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-b1e52741) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`New.GaloisRep.exists_inf_trivialOn_le_offPartComap`](../../../GaloisRep/Main/SplitCase.lean/11-New.GaloisRep.exists_inf_trivialOn_le_offPartComap.md#frag-0e1b230a) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 - [`exists_isSharp_of_two_mul_card_le`](../../../GaloisRep/Main/ThetaLift.lean/06-exists_isSharp_of_two_mul_card_le.md#frag-c9737421) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
 <!-- /frag:links -->
 

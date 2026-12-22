@@ -53,8 +53,8 @@ content_hash: 0d87db9c27e9
 - [`mem_raises_of_standardData`](11-mem_raises_of_standardData.md#frag-206d0c5b)
 
 **Used by:**
-- [`weylGauge_denomBound_smul_pointKernel_le_one`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/07-weylGauge_denomBound_smul_pointKernel_le_one.md#frag-4ef20dd9) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`liftDenominator_smul_lastPathEdgeDatum_mem_raises`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/04-liftDenominator_smul_lastPathEdgeDatum_mem_raises.md#frag-bde0a2bb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`weylGauge_denomBound_smul_pointKernel_le_one`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/07-weylGauge_denomBound_smul_pointKernel_le_one.md#frag-4ef20dd9) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 <!-- /frag:links -->
 
 <a id="frag-f4b81c76"></a>

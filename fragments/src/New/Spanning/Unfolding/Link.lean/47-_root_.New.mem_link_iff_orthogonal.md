@@ -50,8 +50,8 @@ content_hash: 284010b3cecb
 - [`dotProduct_positiveGram_mulVec_linkIsometry`](39-dotProduct_positiveGram_mulVec_linkIsometry.md#frag-88d92081)
 
 **Used by:**
-- [`det_conjTranspose_mul_linkForm_mul_ne_zero`](../../RemainingTerms/Gain.lean/14-det_conjTranspose_mul_linkForm_mul_ne_zero.md#frag-45dcde41) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`gram_linkForm_eq_zero_of_le_link`](../../RemainingTerms/BorderedDeterminant.lean/04-gram_linkForm_eq_zero_of_le_link.md#frag-9aa07283) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`det_conjTranspose_mul_linkForm_mul_ne_zero`](../../RemainingTerms/Gain.lean/14-det_conjTranspose_mul_linkForm_mul_ne_zero.md#frag-45dcde41) · `src/New/Spanning/RemainingTerms/Gain.lean`
 <!-- /frag:links -->
 
 <a id="frag-7f918057"></a>

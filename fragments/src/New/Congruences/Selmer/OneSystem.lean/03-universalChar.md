@@ -38,28 +38,28 @@ content_hash: 101a5f97346b
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`coe_eval_groupRingEval_universalChar`](../StickelbergerLine.lean/03-coe_eval_groupRingEval_universalChar.md#frag-0adec5d7) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
-- [`IsTiedPrimes.universalChar_tame_gen`](07-IsTiedPrimes.universalChar_tame_gen.md#frag-0bcc469d)
-- [`dvd_eval_universalChar_sub_one`](../Untied.lean/16-dvd_eval_universalChar_sub_one.md#frag-1b79ac71) · `src/New/Congruences/Selmer/Untied.lean`
-- [`exists_monoidHom_smul_eq_pointTwist_smul`](../Untied.lean/17-exists_monoidHom_smul_eq_pointTwist_smul.md#frag-22e6f719) · `src/New/Congruences/Selmer/Untied.lean`
-- [`IsTiedPrimes.frob_sub_one_smul_eq`](../Untied.lean/19-IsTiedPrimes.frob_sub_one_smul_eq.md#frag-2dc06e59) · `src/New/Congruences/Selmer/Untied.lean`
-- [`IsTiedPrimes.universalChar_eq_one_add_X`](05-IsTiedPrimes.universalChar_eq_one_add_X.md#frag-431cb70e)
-- [`selmerAtPoint_zero`](../Untied.lean/13-selmerAtPoint_zero.md#frag-68d8e465) · `src/New/Congruences/Selmer/Untied.lean`
-- [`pointTwist_smul_eq_self`](20-pointTwist_smul_eq_self.md#frag-6afb0bdd)
-- [`aeval_sub_one_universalChar`, `aeval_universalChar`, `eval_universalChar`](04-aeval_universalChar-and-2-more.md#frag-75967a61)
-- [`pointTwist`](19-pointTwist.md#frag-8d4205f5)
-- [`IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine`](../Untied.lean/20-IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine.md#frag-9a2e59b0) · `src/New/Congruences/Selmer/Untied.lean`
-- [`eval_single_groupRingEval_universalChar`](../StickelbergerLine.lean/15-eval_single_groupRingEval_universalChar.md#frag-c7ab94a7) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
-- [`IsTiedPrimes.universalChar_frob`](06-IsTiedPrimes.universalChar_frob.md#frag-d7d8bfce)
-- [`exists_matrix_selmerAtPoint_equiv`](22-exists_matrix_selmerAtPoint_equiv.md#frag-e513c2c1)
 - [`nonempty_twistPolynomials_of_isTiedPrimes`](../Line.lean/20-nonempty_twistPolynomials_of_isTiedPrimes.md#frag-e9c36238) · `src/New/Congruences/Selmer/Line.lean`
+- [`aeval_universalChar`, `eval_universalChar`, `aeval_sub_one_universalChar`](04-aeval_universalChar-and-2-more.md#frag-b931b4b3)
+- [`IsTiedPrimes.universalChar_eq_one_add_X`](05-IsTiedPrimes.universalChar_eq_one_add_X.md#frag-431cb70e)
+- [`IsTiedPrimes.universalChar_frob`](06-IsTiedPrimes.universalChar_frob.md#frag-d7d8bfce)
+- [`IsTiedPrimes.universalChar_tame_gen`](07-IsTiedPrimes.universalChar_tame_gen.md#frag-0bcc469d)
+- [`pointTwist`](19-pointTwist.md#frag-8d4205f5)
+- [`pointTwist_smul_eq_self`](20-pointTwist_smul_eq_self.md#frag-6afb0bdd)
+- [`exists_matrix_selmerAtPoint_equiv`](22-exists_matrix_selmerAtPoint_equiv.md#frag-e513c2c1)
+- [`coe_eval_groupRingEval_universalChar`](../StickelbergerLine.lean/03-coe_eval_groupRingEval_universalChar.md#frag-0adec5d7) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`eval_single_groupRingEval_universalChar`](../StickelbergerLine.lean/15-eval_single_groupRingEval_universalChar.md#frag-e6b72161) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`selmerAtPoint_zero`](../Untied.lean/13-selmerAtPoint_zero.md#frag-68d8e465) · `src/New/Congruences/Selmer/Untied.lean`
+- [`dvd_eval_universalChar_sub_one`](../Untied.lean/16-dvd_eval_universalChar_sub_one.md#frag-1b79ac71) · `src/New/Congruences/Selmer/Untied.lean`
+- [`exists_monoidHom_smul_eq_pointTwist_smul`](../Untied.lean/17-exists_monoidHom_smul_eq_pointTwist_smul.md#frag-b4fd9bd7) · `src/New/Congruences/Selmer/Untied.lean`
+- [`IsTiedPrimes.frob_sub_one_smul_eq`](../Untied.lean/19-IsTiedPrimes.frob_sub_one_smul_eq.md#frag-2dc06e59) · `src/New/Congruences/Selmer/Untied.lean`
+- [`IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine`](../Untied.lean/20-IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine.md#frag-9a2e59b0) · `src/New/Congruences/Selmer/Untied.lean`
 <!-- /frag:links -->
 
 <a id="frag-c545f587"></a>
 ## 1 · `universalChar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c6404b895172 noted=c6404b895172 -->

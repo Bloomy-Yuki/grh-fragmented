@@ -50,7 +50,7 @@
 | 38 | [`wittPairing_constantAt_one`](38-wittPairing_constantAt_one.md) | lemma | 881–887 | — | — | ⬜ | *not described yet* |
 | 39 | [`map_wittPairing_extensionForm`](39-map_wittPairing_extensionForm.md) | lemma | 890–921 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CupProductBound.lean](../CupProductBound.lean/README.md)
+**Uses files:** [`src/New/Congruences/Lifting/CupProductBound.lean`](../CupProductBound.lean/README.md)
 
-**Used by files:** [LongGap.lean](../LongGap.lean/README.md) · [SafeMoves.lean](../SafeMoves.lean/README.md)
+**Used by files:** [`src/New/Congruences/Lifting/LongGap.lean`](../LongGap.lean/README.md) · [`src/New/Congruences/Lifting/SafeMoves.lean`](../SafeMoves.lean/README.md)
 <!-- /frag:index -->

@@ -50,13 +50,13 @@ content_hash: ec7f48f36626
 - [`isUniformiser_iff_irreducible`](07-isUniformiser_iff_irreducible.md#frag-bea70c9e)
 
 **Used by:**
-- [`IsLocalGalois.exists_valuation_pow_inertia_index`](../TameInertia.lean/06-IsLocalGalois.exists_valuation_pow_inertia_index.md#frag-210b8768) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`ordRat_eq_nsmul_ordRat_of_valuationVia_eq_zpow`](16-ordRat_eq_nsmul_ordRat_of_valuationVia_eq_zpow.md#frag-dd145ebc)
+- [`IsLocalGalois.exists_valuation_pow_inertia_index`](../TameInertia.lean/06-IsLocalGalois.exists_valuation_pow_inertia_index.md#frag-210b8768) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`New.IsLocalArtin.exists_frob_of_isUniformiser`](../../Local/ArtinMap.lean/08-New.IsLocalArtin.exists_frob_of_isUniformiser.md#frag-04589913) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-7144f842) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`_root_.New.Cohomology.resH2_classOfInvariant`](../../Local/InvariantMap.lean/09-_root_.New.Cohomology.resH2_classOfInvariant.md#frag-c918dd2f) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`New.cokerKerIndex_local_units`](../../LocalDuality/KummerFiniteness.lean/07-New.cokerKerIndex_local_units.md#frag-a04b510f) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
 - [`IsLocalGalois.isLocalExtension`](18-IsLocalGalois.isLocalExtension.md#frag-bc068945)
-- [`_root_.New.Cohomology.resH2_classOfInvariant`](../../Local/InvariantMap.lean/09-_root_.New.Cohomology.resH2_classOfInvariant.md#frag-c918dd2f) · `src/Lib/ClassField/Local/InvariantMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-d7da4804"></a>

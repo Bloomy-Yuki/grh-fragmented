@@ -38,8 +38,8 @@ content_hash: f2b975a5cc48
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`norm_sq_sum_tmul_eq_card_mul_sum`](03-norm_sq_sum_tmul_eq_card_mul_sum.md#frag-74529a86)
 - [`sq_sum_hilbertSchmidtNorm_orthoProj_comp_le`](../FewTranslates.lean/19-sq_sum_hilbertSchmidtNorm_orthoProj_comp_le.md#frag-8902e181) · `src/New/Spanning/SecondMoment/FewTranslates.lean`
+- [`norm_sq_sum_tmul_eq_card_mul_sum`](03-norm_sq_sum_tmul_eq_card_mul_sum.md#frag-74529a86)
 - [`re_sum_addChar_dotProduct_mul_le`](07-re_sum_addChar_dotProduct_mul_le.md#frag-de2e95c8)
 <!-- /frag:links -->
 
@@ -47,7 +47,7 @@ content_hash: f2b975a5cc48
 ## 1 · `inner_sum_sum_eq_card_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4ce7dfc0b29a noted=4ce7dfc0b29a -->

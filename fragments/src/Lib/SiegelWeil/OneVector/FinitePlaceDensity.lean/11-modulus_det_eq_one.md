@@ -50,7 +50,7 @@ content_hash: c39c28398b35
 ## 1 · `modulus_det_eq_one` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dc1535d9e56f noted=dc1535d9e56f -->

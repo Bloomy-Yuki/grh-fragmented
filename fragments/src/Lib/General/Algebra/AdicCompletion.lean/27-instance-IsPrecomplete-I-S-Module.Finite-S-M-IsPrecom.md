@@ -44,7 +44,7 @@ content_hash: 87e79d72cc72
 ## 1 · `instance [IsPrecomplete I S] [Module.Finite S M] : IsPrecom…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6f999ee65363 noted=6f999ee65363 -->

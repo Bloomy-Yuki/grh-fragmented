@@ -38,18 +38,18 @@ content_hash: d2249da37669
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`EtaleChart.mem_range_jetTangent_of_injective`](07-EtaleChart.mem_range_jetTangent_of_injective.md#frag-3f2aed91)
-- [`IsTangentPoly.constIfCoincident`](10-IsTangentPoly.constIfCoincident.md#frag-4b6f573b)
-- [`EtaleChart.exists_linearEquiv_coordinate_jetTangent`](08-EtaleChart.exists_linearEquiv_coordinate_jetTangent.md#frag-79b1656c)
 - [`EtaleChart.tangent_mem_range_of_jet`](06-EtaleChart.tangent_mem_range_of_jet.md#frag-bca4ecd2)
+- [`EtaleChart.mem_range_jetTangent_of_injective`](07-EtaleChart.mem_range_jetTangent_of_injective.md#frag-3f2aed91)
+- [`EtaleChart.exists_linearEquiv_coordinate_jetTangent`](08-EtaleChart.exists_linearEquiv_coordinate_jetTangent.md#frag-79b1656c)
 - [`IsTangentPoly.hasJacobianRatio_eval_div`](09-IsTangentPoly.hasJacobianRatio_eval_div.md#frag-cfa4025d)
+- [`IsTangentPoly.constIfCoincident`](10-IsTangentPoly.constIfCoincident.md#frag-4b6f573b)
 <!-- /frag:links -->
 
 <a id="frag-1d98db34"></a>
 ## 1 · `jetTangent` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2a4dddb43f1c noted=2a4dddb43f1c -->

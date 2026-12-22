@@ -49,8 +49,8 @@ content_hash: 40d3e898c618
 - [`mul_card_gridIndex_add_pow_three_le`](43-mul_card_gridIndex_add_pow_three_le.md#frag-0ae2c9fd)
 
 **Used by:**
-- [`isEdgeFamily_grid_succ_left`](../../../Determinant/AuxiliaryForms/PathData.lean/17-isEdgeFamily_grid_succ_left.md#frag-7f62d0a1) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`exists_isLiftWeight_isHCParam`](../../../Determinant/AuxiliaryForms/LastPath.lean/11-exists_isLiftWeight_isHCParam.md#frag-a8a707cf) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`isEdgeFamily_grid_succ_left`](../../../Determinant/AuxiliaryForms/PathData.lean/17-isEdgeFamily_grid_succ_left.md#frag-7f62d0a1) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`paramsCorrespond_grid`](47-paramsCorrespond_grid.md#frag-abeedbb2)
 <!-- /frag:links -->
 

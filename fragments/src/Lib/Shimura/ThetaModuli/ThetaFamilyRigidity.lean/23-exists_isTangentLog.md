@@ -44,8 +44,8 @@ content_hash: 21879bccd397
 - [`tangentCoords_comp`](../../AbelianScheme/TangentCoordinates.lean/15-tangentCoords_comp.md#frag-21345e70) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 
 **Used by:**
-- [`exists_tangent_log`](24-exists_tangent_log.md#frag-cc19d79d)
 - [`AgreeModEps.ringChar_smul_and_smul_eq_zero`](../../Deformation/TangentBound.lean/05-AgreeModEps.ringChar_smul_and_smul_eq_zero.md#frag-eef69f2a) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`exists_tangent_log`](24-exists_tangent_log.md#frag-cc19d79d)
 <!-- /frag:links -->
 
 <a id="frag-e8ff6e2e"></a>

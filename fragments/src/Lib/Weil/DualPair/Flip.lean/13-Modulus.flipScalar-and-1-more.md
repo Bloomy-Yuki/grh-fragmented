@@ -50,14 +50,14 @@ content_hash: a540753d7b87
 - [`places`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
+- [`Modulus.exists_modKernel_flip`](18-Modulus.exists_modKernel_flip.md#frag-466a4644)
+- [`Exchange.exists_conj_modKernel_eq_swap`](19-Exchange.exists_conj_modKernel_eq_swap.md#frag-cc579a30)
+- [`exists_modKernel_flip_line`](20-exists_modKernel_flip_line.md#frag-df173317)
 - [`norm_mul_det_flipScalar_zpow_le_one`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/06-norm_mul_det_flipScalar_zpow_le_one.md#frag-22a0e537) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`pairWeil_flipScalar`](../../../../New/Determinant/Chain/TriangleLifts.lean/09-pairWeil_flipScalar.md#frag-2b8909b9) · `src/New/Determinant/Chain/TriangleLifts.lean`
-- [`Modulus.exists_modKernel_flip`](18-Modulus.exists_modKernel_flip.md#frag-466a4644)
-- [`exists_modKernel_flip_line`](20-exists_modKernel_flip_line.md#frag-c648c0b7)
-- [`Exchange.exists_conj_modKernel_eq_swap`](19-Exchange.exists_conj_modKernel_eq_swap.md#frag-cc579a30)
 - [`Modulus.vacTranslate_eq_schrodingerOp_boxIndicator`](14-Modulus.vacTranslate_eq_schrodingerOp_boxIndicator.md#frag-1204986a)
-- [`Modulus.flipCoords_map_vacTranslate`](17-Modulus.flipCoords_map_vacTranslate.md#frag-35e8db50)
 - [`Modulus.exists_pairWeil_vacTranslate`](16-Modulus.exists_pairWeil_vacTranslate.md#frag-b13d8f7a)
+- [`Modulus.flipCoords_map_vacTranslate`](17-Modulus.flipCoords_map_vacTranslate.md#frag-35e8db50)
 <!-- /frag:links -->
 
 <a id="frag-8c06e3d6"></a>

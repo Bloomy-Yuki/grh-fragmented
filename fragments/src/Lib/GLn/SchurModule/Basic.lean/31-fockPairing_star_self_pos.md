@@ -40,16 +40,16 @@ content_hash: 3f7f9957f68d
 - [`fockPairing_comm`, `fockPairing_eq_sum`](28-rowSubst_rowSubst-and-4-more.md#frag-2fa6a8a9)
 
 **Used by:**
-- [`fockInner_detTwist_pos`](../../../Weil/Fock/OscillatorPair.lean/19-fockInner_detTwist_pos.md#frag-138cce75) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`hookNumber_pos`](../WeylKernel.lean/02-hookNumber_pos.md#frag-56dcd351) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 - [`instance : NormedAddCommGroup (MvPolynomial ι ℂ)`](../../../DiscreteSeries/Theta/FockDualPair.lean/32-instance-NormedAddCommGroup-MvPolynomial-C.md#frag-bddda712) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`hookNumber_pos`](../WeylKernel.lean/02-hookNumber_pos.md#frag-56dcd351) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`fockInner_detTwist_pos`](../../../Weil/Fock/OscillatorPair.lean/19-fockInner_detTwist_pos.md#frag-138cce75) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-48b3810f"></a>
 ## 1 · `fockPairing_star_self_pos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a2e8c943efd0 noted=a2e8c943efd0 -->

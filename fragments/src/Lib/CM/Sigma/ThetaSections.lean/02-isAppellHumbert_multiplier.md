@@ -40,20 +40,20 @@ content_hash: 800782017e7b
 - [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
+- [`conj_isogeny_mul_mem_lattice`](../../ConjugateCurve.lean/10-conj_isogeny_mul_mem_lattice.md#frag-72241d12) · `src/Lib/CM/ConjugateCurve.lean`
+- [`twistedTranslate_theta_add_two_mul`](../../ConjugateCurve.lean/23-twistedTranslate_theta_add_two_mul.md#frag-9830a752) · `src/Lib/CM/ConjugateCurve.lean`
+- [`torsionValue_twistedTranslate`](../../Integrality/TorsionValues.lean/12-torsionValue_twistedTranslate.md#frag-7ac827c8) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`norm_torsionValue_twistedTranslate`](../../Integrality/TorsionValues.lean/13-norm_torsionValue_twistedTranslate.md#frag-01020db9) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`multiplier_eq_canonicalMultiplier`](30-multiplier_eq_canonicalMultiplier.md#frag-0af3d253)
 - [`exists_mul_eq_of_mem_sections`](43-exists_mul_eq_of_mem_sections.md#frag-1754dd51)
 - [`twistedTranslate_comp_mem`](49-twistedTranslate_comp_mem.md#frag-47847633)
-- [`conj_isogeny_mul_mem_lattice`](../../ConjugateCurve.lean/10-conj_isogeny_mul_mem_lattice.md#frag-72241d12) · `src/Lib/CM/ConjugateCurve.lean`
-- [`torsionValue_twistedTranslate`](../../Integrality/TorsionValues.lean/12-torsionValue_twistedTranslate.md#frag-7ac827c8) · `src/Lib/CM/Integrality/TorsionValues.lean`
-- [`twistedTranslate_theta_add_two_mul`](../../ConjugateCurve.lean/23-twistedTranslate_theta_add_two_mul.md#frag-9830a752) · `src/Lib/CM/ConjugateCurve.lean`
 <!-- /frag:links -->
 
 <a id="frag-335466b0"></a>
 ## 1 · `isAppellHumbert_multiplier` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=914a956dc464 noted=914a956dc464 -->

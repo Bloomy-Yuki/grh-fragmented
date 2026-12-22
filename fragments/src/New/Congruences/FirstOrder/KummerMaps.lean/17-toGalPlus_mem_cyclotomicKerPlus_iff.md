@@ -44,17 +44,17 @@ content_hash: 663c4f51e91e
 
 **Used by:**
 - [`cyclotomicKerPlus_le_ker`](19-cyclotomicPlusMod_apply-and-2-more.md#frag-0683fd94)
-- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
 - [`IsKummerMap.hasKummerType`](32-IsKummerMap.hasKummerType.md#frag-5ff3ab72)
-- [`card_reductions_le`](44-card_reductions_le.md#frag-857f39af)
 - [`IsKummerMap.sum_eq_zero`](36-IsKummerMap.sum_eq_zero.md#frag-bec0046a)
+- [`card_reductions_le`](44-card_reductions_le.md#frag-857f39af)
+- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
 <!-- /frag:links -->
 
 <a id="frag-7c83037c"></a>
 ## 1 · `toGalPlus_mem_cyclotomicKerPlus_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4a9293dc697c noted=4a9293dc697c -->

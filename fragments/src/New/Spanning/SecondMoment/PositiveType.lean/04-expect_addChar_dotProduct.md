@@ -46,7 +46,7 @@ content_hash: fc0f87cfe4e5
 ## 1 · `expect_addChar_dotProduct` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ab9bc9fc4dd2 noted=ab9bc9fc4dd2 -->

@@ -60,7 +60,7 @@ content_hash: 839319a7b977
 ## 1 · `FrameProperties` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bcb2193cb4c7 noted=bcb2193cb4c7 -->

@@ -40,15 +40,15 @@ content_hash: 9fe34391092e
 - [`TestFunction.comp_mul_mem`](03-TestFunction.comp_mul_mem.md#frag-62661c84)
 
 **Used by:**
-- [`geometricSide_translate`](../ReduciblePolynomials.lean/10-geometricSide_translate.md#frag-19d32165) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
-- [`TestFunction.isSmoothRep_conjugate`](../FibreIntegral.lean/04-TestFunction.isSmoothRep_conjugate-and-1-more.md#frag-1cbe07dd) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
-- [`convIndicator`](06-TestFunction.indicator-and-1-more.md#frag-400fd2fc)
 - [`eq_zero_of_coprime_factors`](../CoprimeFactors.lean/48-eq_zero_of_coprime_factors.md#frag-40e06f08) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`TestFunction.exists_isLevel_invariant`](../KernelBound.lean/03-TestFunction.exists_isLevel_invariant.md#frag-4232cd28) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
-- [`TestFunction.sum_compactMean_conjugate_eq_zero`](../FibreIntegral.lean/17-TestFunction.sum_compactMean_conjugate_eq_zero.md#frag-52ad9f7c) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
-- [`TestFunction.exists_eq_sum_tensor`](../FibreIntegral.lean/19-TestFunction.exists_eq_sum_tensor.md#frag-5acec575) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
 - [`TestFunction.conjugate`](../FibreIntegral.lean/02-TestFunction.conjugate.md#frag-c733df44) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
+- [`TestFunction.isSmoothRep_conjugate`](../FibreIntegral.lean/04-TestFunction.isSmoothRep_conjugate-and-1-more.md#frag-1cbe07dd) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
+- [`TestFunction.sum_compactMean_conjugate_eq_zero`](../FibreIntegral.lean/17-TestFunction.sum_compactMean_conjugate_eq_zero.md#frag-654dc363) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
+- [`TestFunction.exists_eq_sum_tensor`](../FibreIntegral.lean/19-TestFunction.exists_eq_sum_tensor.md#frag-d6af66a2) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
 - [`TestFunction.map_eq_zero_of_integral_eq_zero`](../FibreIntegral.lean/20-TestFunction.map_eq_zero_of_integral_eq_zero.md#frag-c9ca3779) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
+- [`TestFunction.exists_isLevel_invariant`](../KernelBound.lean/03-TestFunction.exists_isLevel_invariant.md#frag-4232cd28) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
+- [`geometricSide_translate`](../ReduciblePolynomials.lean/10-geometricSide_translate.md#frag-6f6e3ece) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
+- [`convIndicator`](06-TestFunction.indicator-and-1-more.md#frag-400fd2fc)
 - [`instance [WeaklyLocallyCompactSpace G] : IsSmoothRep (TestF…`](09-instance-WeaklyLocallyCompactSpace-G-IsSmoothRep-TestF.md#frag-d09b2a09)
 - [`IsCuspidalAt.exists_sum_translate_eq_zero`](15-IsCuspidalAt.exists_sum_translate_eq_zero.md#frag-d8bcd8c1)
 <!-- /frag:links -->
@@ -57,7 +57,7 @@ content_hash: 9fe34391092e
 ## 1 · `TestFunction.translate` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=53a6432a8268 noted=53a6432a8268 -->

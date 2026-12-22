@@ -45,19 +45,19 @@ content_hash: 9bb0f5ec89a4
 - [`pointDatumY`](../../Objects/Rows.lean/23-LevelReductionsY-and-3-more.md#frag-cb14cb15) · `src/New/UpperBound/Objects/Rows.lean`
 
 **Used by:**
-- [`exists_isAdmissibleCombination_seesawDatum`](../SeesawIdentity.lean/22-exists_isAdmissibleCombination_seesawDatum.md#frag-28481b82) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`absNorm_pow_mul_card_dvd_residueMatrixCount_pow`](../GoodDatum.lean/16-absNorm_pow_mul_card_dvd_residueMatrixCount_pow.md#frag-5ae3a2a0) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 - [`card_le_residueMatrixCount`](../Cut.lean/12-card_le_residueMatrixCount.md#frag-60ae54b1) · `src/New/UpperBound/Seesaw/Cut.lean`
-- [`exists_isAdmissibleCombination_gluedVacuum`](../GoodDatum.lean/19-exists_isAdmissibleCombination_gluedVacuum.md#frag-7233414e) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`isAdmissibleCombination_cutSumAt`](../Cut.lean/17-isAdmissibleCombination_cutSumAt.md#frag-7c60b01b) · `src/New/UpperBound/Seesaw/Cut.lean`
-- [`seesaw_identity`](../SeesawIdentity.lean/23-seesaw_identity.md#frag-883a758a) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`exists_isAdmissibleCombination_evaluatedDatum`](../GoodDatum.lean/18-exists_isAdmissibleCombination_evaluatedDatum.md#frag-e3c3258a) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`isAdmissibleCombination_cutSumAt`](../Cut.lean/17-isAdmissibleCombination_cutSumAt.md#frag-b92e09e6) · `src/New/UpperBound/Seesaw/Cut.lean`
 - [`isAdmissibleCombination_cutSum`](../Cut.lean/18-isAdmissibleCombination_cutSum.md#frag-f18aff2d) · `src/New/UpperBound/Seesaw/Cut.lean`
-- [`evaluatedDatum_out`](../UnfoldingStages.lean/31-evaluatedDatum_out.md#frag-24674e23) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`liftWeilFin_translatedPointDatumY`](../UnfoldingStages.lean/29-liftWeilFin_translatedPointDatumY.md#frag-460ac1b0) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`absNorm_pow_mul_card_dvd_residueMatrixCount_pow`](../GoodDatum.lean/16-absNorm_pow_mul_card_dvd_residueMatrixCount_pow.md#frag-a42ac983) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`exists_isAdmissibleCombination_evaluatedDatum`](../GoodDatum.lean/18-exists_isAdmissibleCombination_evaluatedDatum.md#frag-e3c3258a) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`exists_isAdmissibleCombination_gluedVacuum`](../GoodDatum.lean/19-exists_isAdmissibleCombination_gluedVacuum.md#frag-7233414e) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`exists_isAdmissibleCombination_seesawDatum`](../SeesawIdentity.lean/22-exists_isAdmissibleCombination_seesawDatum.md#frag-28481b82) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`seesaw_identity`](../SeesawIdentity.lean/23-seesaw_identity.md#frag-883a758a) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`evaluatedDatum`](58-evaluatedDatum.md#frag-4a7f453a)
-- [`map_evaluatedDatum_of_conj_mem`](../UnfoldingStages.lean/30-map_evaluatedDatum_of_conj_mem.md#frag-9ab0f64d) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`isInvariant_seesawDatum`](../SeesawIdentity.lean/20-isInvariant_seesawDatum.md#frag-be19b1b9) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`liftWeilFin_translatedPointDatumY`](../UnfoldingStages.lean/29-liftWeilFin_translatedPointDatumY.md#frag-460ac1b0) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`map_evaluatedDatum_of_conj_mem`](../UnfoldingStages.lean/30-map_evaluatedDatum_of_conj_mem.md#frag-9ab0f64d) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`evaluatedDatum_out`](../UnfoldingStages.lean/31-evaluatedDatum_out.md#frag-24674e23) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-2f04f3c4"></a>

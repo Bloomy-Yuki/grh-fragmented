@@ -43,10 +43,10 @@ content_hash: 88bec9f506ed
 - [`BdRPlus.associated_xi_tPeriod`](../PeriodRings/DeRhamPeriods.lean/17-BdRPlus.associated_xi_tPeriod.md#frag-bb1fbbc2) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 
 **Used by:**
-- [`smul_sub_mem_hodgeFil_of_valueField`](../Kisin/KummerChartDeRham.lean/25-smul_sub_mem_hodgeFil_of_valueField.md#frag-0698650e) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`pow_smul_mem_range_BPlus`](../Crystalline/FixedRatios.lean/02-pow_smul_mem_range_BPlus.md#frag-a891ec03) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
-- [`valueAt_mem_of_hodgeFil_le`](../../../New/Congruences/Lifting/ExponentLattices.lean/50-valueAt_mem_of_hodgeFil_le.md#frag-d358ed77) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`smul_sub_mem_hodgeFil_of_valueField`](../Kisin/KummerChartDeRham.lean/25-smul_sub_mem_hodgeFil_of_valueField.md#frag-0698650e) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`algebraMap_mem_hodgeFil_one_iff`](14-algebraMap_mem_hodgeFil_one_iff.md#frag-f06dcebe)
+- [`valueAt_mem_of_hodgeFil_le`](../../../New/Congruences/Lifting/ExponentLattices.lean/50-valueAt_mem_of_hodgeFil_le.md#frag-d358ed77) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-e2a787a6"></a>

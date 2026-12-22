@@ -42,8 +42,8 @@ content_hash: a8baad7548f3
 - [`IsBoundedMeasurable.comp`](../../../General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-b8d8f5cf) · `src/Lib/General/Measure/IdempotentKernel.lean`
 
 **Used by:**
-- [`IsBoundedMeasurable.lintegral_sq_convolve_convolve_le`](29-IsBoundedMeasurable.lintegral_sq_convolve_convolve_le.md#frag-7b9a2df6)
 - [`IsBoundedMeasurable.integral_smul_convolve`](17-IsBoundedMeasurable.integral_smul_convolve-and-1-more.md#frag-b482c09e)
+- [`IsBoundedMeasurable.lintegral_sq_convolve_convolve_le`](29-IsBoundedMeasurable.lintegral_sq_convolve_convolve_le.md#frag-7b9a2df6)
 <!-- /frag:links -->
 
 <a id="frag-122a3e05"></a>

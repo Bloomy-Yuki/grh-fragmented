@@ -36,15 +36,13 @@ content_hash: 9453c3771dc1
 **Source:** [`src/Lib/Speed.lean` L2–2](../../../../src/Lib/Speed.lean#L2-L2) · **File overview:** [Speed.lean](README.md)
 
 **Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
 
 <a id="frag-3042d3b8"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a8117b26ace8 noted=a8117b26ace8 -->
@@ -55,10 +53,7 @@ import Mathlib
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <!-- frag:nav -->

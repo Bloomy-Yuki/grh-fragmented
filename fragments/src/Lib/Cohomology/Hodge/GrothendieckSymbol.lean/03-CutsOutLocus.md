@@ -39,25 +39,25 @@ content_hash: 36140357985a
 - [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-0058d610) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`CutsOutLocus.preimage_fieldLocus_not`](05-CutsOutLocus.preimage_fieldLocus_not.md#frag-1c5cbb34)
-- [`IsLocalSymbol.map`](42-IsLocalSymbol.map.md#frag-486feffa)
-- [`projSpace.cutsOutLocus_stdChart_zero_X`](../../PointClass/ProjectiveNonvanishing.lean/10-projSpace.cutsOutLocus_stdChart_zero_X.md#frag-4f684ba6) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`EtaleChart.subsingleton_hodgeH_offDiagonal`](../DiagonalClass.lean/03-EtaleChart.subsingleton_hodgeH_offDiagonal.md#frag-db793e71) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
 - [`EtaleChart.exists_chart_near_diagonal`](../DiagonalClass.lean/05-EtaleChart.exists_chart_near_diagonal.md#frag-5a1a2cb8) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
 - [`exists_isLocalSymbol_of_charts_near_diagonal`](../DiagonalClass.lean/06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-5cb24637) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
-- [`IsLocalSymbol`](41-IsLocalSymbol.md#frag-69558345)
-- [`EtaleChart.symbolClass_eq_of_cutsOutLocus`](38-EtaleChart.symbolClass_eq_of_cutsOutLocus.md#frag-7cf60f5f)
-- [`EtaleChart.exists_isLocalSymbol`](45-EtaleChart.exists_isLocalSymbol.md#frag-85a97e4a)
-- [`EtaleChart.subsingleton_hodgeH_offDiagonal`](../DiagonalClass.lean/03-EtaleChart.subsingleton_hodgeH_offDiagonal.md#frag-db793e71) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
-- [`New.Variety.IsPointSum.cup_pointClass`](../FixedPointFormula.lean/26-New.Variety.IsPointSum.cup_pointClass.md#frag-ed419692) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-0058d610) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`exists_diagonal_local_terms`](../FixedPointFormula.lean/19-exists_diagonal_local_terms.md#frag-fa4036e3) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`New.Variety.IsPointSum.cup_pointClass`](../FixedPointFormula.lean/26-New.Variety.IsPointSum.cup_pointClass.md#frag-ed419692) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`CutsOutLocus.preimage_fieldLocus_not`](05-CutsOutLocus.preimage_fieldLocus_not.md#frag-1c5cbb34)
+- [`EtaleChart.symbolClass_eq_of_cutsOutLocus`](38-EtaleChart.symbolClass_eq_of_cutsOutLocus.md#frag-7cf60f5f)
+- [`IsLocalSymbol`](41-IsLocalSymbol.md#frag-69558345)
+- [`IsLocalSymbol.map`](42-IsLocalSymbol.map.md#frag-486feffa)
+- [`EtaleChart.exists_isLocalSymbol`](45-EtaleChart.exists_isLocalSymbol.md#frag-85a97e4a)
+- [`projSpace.cutsOutLocus_stdChart_zero_X`](../../PointClass/ProjectiveNonvanishing.lean/10-projSpace.cutsOutLocus_stdChart_zero_X.md#frag-4f684ba6) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 <!-- /frag:links -->
 
 <a id="frag-9e1c4c89"></a>
 ## 1 · `CutsOutLocus` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c6e9847743e0 noted=c6e9847743e0 -->

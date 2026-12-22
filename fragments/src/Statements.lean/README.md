@@ -14,10 +14,10 @@ for all Dirichlet characters $\chi$ (the pole excepted), the version for zeros w
 
 | # | Fragment | Kind | Lines | Health | Risk | Reviewed | Summary |
 |---|---|---|---|---|---|---|---|
-| 1 | [Imports](01-imports.md) | imports | 2–2 | 10/10 | high | ⬜ | The statement file imports only Mathlib, so its definitions use no notion defined in this… |
-| 2 | [Short definitions: `RiemannZetaZerosOnLine`, `DirichletLNonvanishingRightOfHalf`, `DirichletLZerosOnLine`, `PrimitiveDirichletLZerosOnLine`](02-RiemannZetaZerosOnLine-and-3-more.md) | definitions | 5–21 | 9/10 | high | ⬜ | The four propositions: RH for ζ, L(s,χ) ≠ 0 for Re s > 1/2, zeros in the critical strip o… |
+| 1 | [Imports](01-imports.md) | imports | 2–2 | 10/10 | high | ⬜ | The statement file imports only Mathlib, so its definitions use no notion defined in this project. |
+| 2 | [Short definitions: `RiemannZetaZerosOnLine`, `DirichletLNonvanishingRightOfHalf`, `DirichletLZerosOnLine`, `PrimitiveDirichletLZerosOnLine`](02-RiemannZetaZerosOnLine-and-3-more.md) | definitions | 5–21 | 9/10 | high | ⬜ | The four propositions: RH for ζ, L(s,χ) ≠ 0 for Re s > 1/2, zeros in the critical strip on Re s = 1/2, and the primitiv… |
 
-**Used by files:** [Challenge.lean](../../Challenge.lean/README.md) · [OneSidedBound.lean](../New/Reduction/OneSidedBound.lean/README.md)
+**Used by files:** [`Challenge.lean`](../../Challenge.lean/README.md) · [`src/New/Reduction/OneSidedBound.lean`](../New/Reduction/OneSidedBound.lean/README.md)
 
 **External packages:** `Mathlib`
 <!-- /frag:index -->

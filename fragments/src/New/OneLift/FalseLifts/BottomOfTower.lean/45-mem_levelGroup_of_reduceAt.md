@@ -54,7 +54,7 @@ content_hash: 75a020948541
 ## 1 · `mem_levelGroup_of_reduceAt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7a89b51bff6f noted=7a89b51bff6f -->

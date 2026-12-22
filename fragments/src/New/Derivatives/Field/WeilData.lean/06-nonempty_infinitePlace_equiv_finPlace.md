@@ -48,8 +48,8 @@ content_hash: d3b25aa8f90e
 - [`exists_smul_eq_or_star`](../PrimeDecomposition.lean/46-exists_smul_eq_or_star.md#frag-a40dc1a9) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 
 **Used by:**
-- [`nonempty_infinitePlace_equiv_chosenPlace`](../../../UpperBound/Objects/LiftChains.lean/17-nonempty_infinitePlace_equiv_chosenPlace.md#frag-87602b30) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`card_piNPlaces`](../../../UpperBound/Objects/Columns.lean/31-card_piNPlaces.md#frag-b255f9e2) · `src/New/UpperBound/Objects/Columns.lean`
+- [`nonempty_infinitePlace_equiv_chosenPlace`](../../../UpperBound/Objects/LiftChains.lean/17-nonempty_infinitePlace_equiv_chosenPlace.md#frag-87602b30) · `src/New/UpperBound/Objects/LiftChains.lean`
 <!-- /frag:links -->
 
 <a id="frag-22e27af1"></a>

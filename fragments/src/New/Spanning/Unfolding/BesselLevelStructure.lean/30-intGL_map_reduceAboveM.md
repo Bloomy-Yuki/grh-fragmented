@@ -56,9 +56,9 @@ content_hash: 28fe279a8fbc
 - [`idOrInvAdjoint_true`](26-idOrInvAdjoint_false-and-1-more.md#frag-e2f179cf)
 
 **Used by:**
+- [`reduction_eq_one_iff`](35-reduction_eq_one_iff.md#frag-7463fed2)
 - [`reducedImage_besselH_le_vectorFixer`](../Climbing.lean/09-reducedImage_besselH_le_vectorFixer.md#frag-423db702) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`actionAt_reduction`](../Climbing.lean/47-actionAt_reduction-and-3-more.md#frag-5eaad4b2) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`reduction_eq_one_iff`](35-reduction_eq_one_iff.md#frag-7463fed2)
 <!-- /frag:links -->
 
 <a id="frag-8360b092"></a>

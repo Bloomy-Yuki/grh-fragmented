@@ -54,7 +54,7 @@ content_hash: 1e055198e138
 ## 1 · `moduleCompletionIso` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f41ec1e20501 noted=f41ec1e20501 -->

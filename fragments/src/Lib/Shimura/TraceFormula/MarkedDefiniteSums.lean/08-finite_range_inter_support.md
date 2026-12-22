@@ -46,7 +46,7 @@ content_hash: 7373032fdee7
 ## 1 · `finite_range_inter_support` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b5fd5a18cf22 noted=b5fd5a18cf22 -->

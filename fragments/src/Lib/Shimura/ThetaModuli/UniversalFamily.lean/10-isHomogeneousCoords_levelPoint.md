@@ -51,7 +51,7 @@ content_hash: e52ca1177260
 ## 1 · `isHomogeneousCoords_levelPoint` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a752d9c6482a noted=a752d9c6482a -->

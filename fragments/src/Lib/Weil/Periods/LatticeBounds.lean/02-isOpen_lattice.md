@@ -53,7 +53,7 @@ content_hash: bb62d0ead69c
 ## 1 · `isOpen_lattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c02eb5497082 noted=c02eb5497082 -->

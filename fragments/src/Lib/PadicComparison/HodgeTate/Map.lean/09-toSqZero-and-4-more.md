@@ -52,32 +52,32 @@ content_hash: 17c215bc72f3
 - [`restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`hodgeTateMap`](16-hodgeTateMap.md#frag-6a86489d)
-- [`PairRestrictBijective.exists_hodgeTateMap_eq`](32-PairRestrictBijective.exists_hodgeTateMap_eq.md#frag-76a44552)
-- [`pull_mk₀_comp_contractionPow_one_eq_pull_extClass_oneSubMu`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/06-pull_mk0_comp_contractionPow_one_eq_pull_extClass_oneSubMu.md#frag-a5e7d597) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`hodgeTateMap_cup`](28-hodgeTateMap_cup.md#frag-b79007e3)
-- [`hodgeTateMap_map`](20-hodgeTateMap_map.md#frag-c7b36a58)
+- [`pull_mk₀_comp_contractionPow_one_eq_pull_extClass_oneSubMu`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/06-pull_mk0_comp_contractionPow_one_eq_pull_extClass_oneSubMu.md#frag-a84404ae) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`hodgeTateMap_galois_twist`](../GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-e64c1fe3) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`HodgeTatePair.isSquareZero_toGeneric`](34-HodgeTatePair.isSquareZero_toGeneric.md#frag-0e2a71bc)
-- [`PairRestrictBijective`](29-PairRestrictBijective.md#frag-27288c78)
+- [`hodgeTateMap`](16-hodgeTateMap.md#frag-6a86489d)
+- [`hodgeTateMap_map`](20-hodgeTateMap_map.md#frag-c7b36a58)
+- [`hodgeTateMap_cup`](28-hodgeTateMap_cup.md#frag-b79007e3)
+- [`PairRestrictBijective.exists_hodgeTateMap_eq`](32-PairRestrictBijective.exists_hodgeTateMap_eq.md#frag-76a44552)
 - [`pairRestrictBijective_relFreeAb_of_isOpenSubfunctor`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/09-pairRestrictBijective_relFreeAb_of_isOpenSubfunctor.md#frag-465d7659) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`IsChartCovered.pairRestrictBijective`](37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a)
 - [`restrictToPairs`](18-restrictToPairs.md#frag-951ec312)
-- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_false`](25-HodgeTatePair.cup_comp_tensorContractionCocycle_-_false.md#frag-2cd32749)
-- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_true`](24-HodgeTatePair.cup_comp_tensorContractionCocycle_-_true.md#frag-3d3dd8d1)
-- [`HodgeTatePair.contractionPow_cup`](27-HodgeTatePair.contractionPow_cup.md#frag-4ccf511c)
+- [`PairRestrictBijective`](29-PairRestrictBijective.md#frag-27288c78)
+- [`HodgeTatePair.isSquareZero_toGeneric`](34-HodgeTatePair.isSquareZero_toGeneric.md#frag-0e2a71bc)
+- [`IsChartCovered.pairRestrictBijective`](37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a)
 - [`HodgeTatePair.twistForms`](../GaloisWeight.lean/05-twistGenericCoeff-and-2-more.md#frag-7035b5d5) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`HodgeTatePair.tensorContractionCocycle`](23-HodgeTatePair.tensorContractionCocycle.md#frag-89fdd9f5)
-- [`contractionPow`](11-contractionPow.md#frag-979713fa)
-- [`scaleModule_comp_contractionPow`](14-scaleModule_comp_contractionPow.md#frag-b9e579d8)
-- [`HodgeTatePair.exists_contractionPow_eq_directSum_of`](31-HodgeTatePair.exists_contractionPow_eq_directSum_of.md#frag-d53d098a)
-- [`act_comp_contractionPow`](13-act_comp_contractionPow.md#frag-f1da59bd)
 - [`contractionCocycle`](10-contractionCocycle.md#frag-fb36739c)
+- [`contractionPow`](11-contractionPow.md#frag-979713fa)
 - [`wedgePairing`](12-wedgePairing.md#frag-ff73f22f)
-- [`HodgeTatePair.hasPartitions_scalarCoeff`](36-HodgeTatePair.hasPartitions_scalarCoeff.md#frag-1b1e265e)
-- [`HodgeTatePair.cross`](22-HodgeTatePair.cross.md#frag-586db465)
+- [`act_comp_contractionPow`](13-act_comp_contractionPow.md#frag-f1da59bd)
+- [`scaleModule_comp_contractionPow`](14-scaleModule_comp_contractionPow.md#frag-b9e579d8)
+- [`HodgeTatePair.tensorContractionCocycle`](23-HodgeTatePair.tensorContractionCocycle.md#frag-89fdd9f5)
+- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_true`](24-HodgeTatePair.cup_comp_tensorContractionCocycle_-_true.md#frag-3d3dd8d1)
+- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_false`](25-HodgeTatePair.cup_comp_tensorContractionCocycle_-_false.md#frag-2cd32749)
+- [`HodgeTatePair.contractionPow_cup`](27-HodgeTatePair.contractionPow_cup.md#frag-4ccf511c)
+- [`HodgeTatePair.exists_contractionPow_eq_directSum_of`](31-HodgeTatePair.exists_contractionPow_eq_directSum_of.md#frag-d53d098a)
 - [`PairH`](15-PairH.md#frag-da28c46b)
+- [`HodgeTatePair.cross`](22-HodgeTatePair.cross.md#frag-586db465)
+- [`HodgeTatePair.hasPartitions_scalarCoeff`](36-HodgeTatePair.hasPartitions_scalarCoeff.md#frag-1b1e265e)
 <!-- /frag:links -->
 
 <a id="frag-55a14bf8"></a>

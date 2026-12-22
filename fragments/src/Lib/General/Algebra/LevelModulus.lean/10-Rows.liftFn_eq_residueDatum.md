@@ -52,13 +52,13 @@ content_hash: 6fc005c2465a
 - [`residueOrZero_coe`](../../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 
 **Used by:**
-- [`blockDatum_val`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/68-blockDatum_val.md#frag-02c5f556) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`liftFn_charOfTamePart_det_eq_residueDatum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/04-liftFn_charOfTamePart_det_eq_residueDatum.md#frag-1d5dd1f9) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
-- [`LValueData.map_pairWeilFinite_blockDatum`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/31-LValueData.map_pairWeilFinite_blockDatum.md#frag-3215216d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`DescentPair.blockDatum_eq_sum_modDatum`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/33-DescentPair.blockDatum_eq_sum_modDatum.md#frag-5d2abd74) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`DescentPair.blockDatum_eq_vacuumDatum`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/19-DescentPair.blockDatum_eq_vacuumDatum.md#frag-7a56bb39) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`isSchwartzBruhat_residueDatum`](12-isSchwartzBruhat_residueDatum.md#frag-8b2c9c6a)
+- [`DescentPair.blockDatum_eq_vacuumDatum`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/19-DescentPair.blockDatum_eq_vacuumDatum.md#frag-7a56bb39) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`blockDatum_val`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/68-blockDatum_val.md#frag-02c5f556) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`LValueData.map_pairWeilFinite_blockDatum`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/31-LValueData.map_pairWeilFinite_blockDatum.md#frag-3215216d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`liftFn_charOfTamePart_det_eq_residueDatum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/04-liftFn_charOfTamePart_det_eq_residueDatum.md#frag-1d5dd1f9) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 - [`schrodingerOpAt_directDatum_mem_raises`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/05-schrodingerOpAt_directDatum_mem_raises.md#frag-ceb83925) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`DescentPair.blockDatum_eq_sum_modDatum`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/33-DescentPair.blockDatum_eq_sum_modDatum.md#frag-5d2abd74) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-9dc7eb0f"></a>

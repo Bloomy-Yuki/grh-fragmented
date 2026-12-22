@@ -46,15 +46,15 @@ content_hash: faa14e59982a
 - [`eq_of_mem_integralU1`](30-eq_of_mem_integralU1.md#frag-a58eabc3)
 
 **Used by:**
-- [`HasWeight.isOfFinOrder_apply`](42-HasWeight.isOfFinOrder_apply.md#frag-78c1bbfe)
 - [`finite_tameChars`](40-finite_tameChars.md#frag-e92e16d2)
+- [`HasWeight.isOfFinOrder_apply`](42-HasWeight.isOfFinOrder_apply.md#frag-78c1bbfe)
 <!-- /frag:links -->
 
 <a id="frag-7400ebfb"></a>
 ## 1 · `exists_classGroup_char_eq_of_hasWeight_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=399b1b06d691 noted=399b1b06d691 -->

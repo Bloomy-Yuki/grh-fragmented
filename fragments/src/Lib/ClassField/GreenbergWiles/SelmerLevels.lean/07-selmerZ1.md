@@ -42,21 +42,21 @@ content_hash: bb379f7e3b96
 - [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
 
 **Used by:**
+- [`cocycles`](../Relations.lean/04-cocycles-and-1-more.md#frag-823ec41b) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
+- [`card_torsionBy_cocycles_le`](../RelationsModL.lean/12-card_torsionBy_cocycles_le.md#frag-e5d1170c) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`card_torsionBy_cocycles_mul_pow_le`](../RelationsModL.lean/16-card_torsionBy_cocycles_mul_pow_le.md#frag-c4539684) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
 - [`exists_trivialisation_of_mem`](../SelmerRelations.lean/02-exists_trivialisation_of_mem.md#frag-260bc826) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
 - [`card_mul_pow_le`](../SelmerRelations.lean/03-card_mul_pow_le.md#frag-399570b6) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
-- [`card_torsionBy_cocycles_le`](../RelationsModL.lean/12-card_torsionBy_cocycles_le.md#frag-4657d3d7) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
-- [`mem_selmerZ1_of_mem_selmerModule`](../../../../New/Congruences/Selmer/SelmerData.lean/15-mem_selmerZ1_of_mem_selmerModule.md#frag-478f6b00) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`trivialised_mem_selmer`](../SelmerRelations.lean/09-trivialised_mem_selmer.md#frag-596924c3) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
 - [`card_relations_ge`](../SelmerRelations.lean/10-card_relations_ge.md#frag-6ac059b1) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
-- [`cocycles`](../Relations.lean/04-cocycles-and-1-more.md#frag-823ec41b) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
-- [`card_torsionBy_cocycles_mul_pow_le`](../RelationsModL.lean/16-card_torsionBy_cocycles_mul_pow_le.md#frag-c4539684) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`mem_selmerZ1_of_mem_selmerModule`](../../../../New/Congruences/Selmer/SelmerData.lean/15-mem_selmerZ1_of_mem_selmerModule.md#frag-478f6b00) · `src/New/Congruences/Selmer/SelmerData.lean`
 <!-- /frag:links -->
 
 <a id="frag-38abd54a"></a>
 ## 1 · `selmerZ1` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e29f20288292 noted=e29f20288292 -->

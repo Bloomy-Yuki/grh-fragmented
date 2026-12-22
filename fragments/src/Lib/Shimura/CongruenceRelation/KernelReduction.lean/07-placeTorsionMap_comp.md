@@ -39,17 +39,17 @@ content_hash: 4be8373fe66f
 - [`placeTorsion`, `placeTorsionMap`](06-placeTorsion-and-1-more.md#frag-2535d930)
 
 **Used by:**
-- [`pow_eq_div_of_isLocalParameter`](../../Deformation/TangentCount.lean/09-pow_eq_div_of_isLocalParameter.md#frag-0c2409fe) · `src/Lib/Shimura/Deformation/TangentCount.lean`
-- [`exists_isLocalParameter`](../../Deformation/TangentCount.lean/08-exists_isLocalParameter.md#frag-4fa62381) · `src/Lib/Shimura/Deformation/TangentCount.lean`
-- [`apply_eq_zero_of_apply_universal_eq_zero`](../../Deformation/TangentCount.lean/10-apply_eq_zero_of_apply_universal_eq_zero.md#frag-74e8bc2d) · `src/Lib/Shimura/Deformation/TangentCount.lean`
 - [`exists_local_universal_point`](../../Deformation/TangentCount.lean/03-exists_local_universal_point.md#frag-f69999ca) · `src/Lib/Shimura/Deformation/TangentCount.lean`
+- [`exists_isLocalParameter`](../../Deformation/TangentCount.lean/08-exists_isLocalParameter.md#frag-4fa62381) · `src/Lib/Shimura/Deformation/TangentCount.lean`
+- [`pow_eq_div_of_isLocalParameter`](../../Deformation/TangentCount.lean/09-pow_eq_div_of_isLocalParameter.md#frag-0c2409fe) · `src/Lib/Shimura/Deformation/TangentCount.lean`
+- [`apply_eq_zero_of_apply_universal_eq_zero`](../../Deformation/TangentCount.lean/10-apply_eq_zero_of_apply_universal_eq_zero.md#frag-74e8bc2d) · `src/Lib/Shimura/Deformation/TangentCount.lean`
 <!-- /frag:links -->
 
 <a id="frag-16d3d6b9"></a>
 ## 1 · `placeTorsionMap_comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=03d839283c2d noted=03d839283c2d -->

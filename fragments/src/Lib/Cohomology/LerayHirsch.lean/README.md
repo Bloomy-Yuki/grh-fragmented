@@ -27,7 +27,7 @@
 | 15 | [`Devissage.allBijective_of_allBijective_sigma_reprBy`](15-Devissage.allBijective_of_allBijective_sigma_reprBy.md) | lemma | 296–316 | — | — | ⬜ | *not described yet* |
 | 16 | [`isLerayHirschBasis_of_reprBy`](16-isLerayHirschBasis_of_reprBy.md) | lemma | 319–375 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CupProduct.lean](../Hodge/CupProduct.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Hodge/CupProduct.lean`](../Hodge/CupProduct.lean/README.md)
 
-**Used by files:** [Kunneth.lean](../Hodge/Kunneth.lean/README.md) · [TorsionTheories.lean](../TorsionTheories.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/Hodge/Kunneth.lean`](../Hodge/Kunneth.lean/README.md) · [`src/Lib/Cohomology/TorsionTheories.lean`](../TorsionTheories.lean/README.md)
 <!-- /frag:index -->

@@ -49,7 +49,7 @@ content_hash: b3796b69dde3
 ## 1 · `glueFactor_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d20b8d122790 noted=d20b8d122790 -->

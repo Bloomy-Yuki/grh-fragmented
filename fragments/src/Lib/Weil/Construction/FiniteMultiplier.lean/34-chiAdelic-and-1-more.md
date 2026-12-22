@@ -43,43 +43,43 @@ content_hash: 0883610ea4f0
 - [`finIdeleIncl`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-e4197d0a) · `src/Lib/ClassField/Places/Ideles.lean`
 
 **Used by:**
-- [`zeroTermFin_omega`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/05-zeroTermFin_omega.md#frag-0c8ed5b0) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`homTarget_zeroTerm_pairWeil`](../../DualPair/MixedModel.lean/16-homTarget_zeroTerm_pairWeil.md#frag-17e7342c) · `src/Lib/Weil/DualPair/MixedModel.lean`
-- [`homSource_zeroTerm_pairWeil`](../../DualPair/MixedModel.lean/15-homSource_zeroTerm_pairWeil.md#frag-3a1a0d8d) · `src/Lib/Weil/DualPair/MixedModel.lean`
-- [`omega_schrodingerOp_of_mem_supportedOn`](../../MixedModel/NamedData.lean/24-omega_schrodingerOp_of_mem_supportedOn.md#frag-4ff65f26) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`zeroTerm_omega`](../../MixedModel/ThetaInvariance.lean/14-zeroTerm_omega.md#frag-552117e9) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`chiAdelic_toUnits`](../../DualPair/MixedModel.lean/13-upsilonU1_apply-and-1-more.md#frag-63e109d9) · `src/Lib/Weil/DualPair/MixedModel.lean`
-- [`New.SiegelWeil.exists_zeroTerm_transferPoint_eq`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/36-New.SiegelWeil.exists_zeroTerm_transferPoint_eq.md#frag-6a91f151) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`zeroTerm_omega_levi`](../../MixedModel/ThetaInvariance.lean/12-zeroTerm_omega_levi.md#frag-7e19aa82) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`slice_omega_levi`](../../MixedModel/ThetaInvariance.lean/13-slice_omega_levi.md#frag-896e28de) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`chiFinAlgebraic_apply`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/20-chiFinAlgebraic_apply-and-1-more.md#frag-c239a375) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
 - [`_root_.New.Space.Splitting.exists_slice_omega_vacElem_of_isEmpty`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/25-_root_.New.Space.Splitting.exists_slice_omega_vacElem_of_isE.md#frag-8ab66b38) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`norm_gal_vacuumRoot`](../../../../New/Derivatives/Field/WeilData.lean/31-norm_gal_vacuumRoot.md#frag-8bbd8502) · `src/New/Derivatives/Field/WeilData.lean`
+- [`New.SiegelWeil.exists_zeroTerm_transferPoint_eq`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/36-New.SiegelWeil.exists_zeroTerm_transferPoint_eq.md#frag-6a91f151) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`chiFin_star`, `chiFin_denominatorIdele_star`](39-chiFin_star-and-1-more.md#frag-f4393121)
 - [`pairWeil_schrodingerOp_of_mem_supportedOn`](../../DualPair/FiniteAction.lean/11-pairWeil_schrodingerOp_of_mem_supportedOn.md#frag-945c06ca) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`chiAdelic_toUnits`](../../DualPair/MixedModel.lean/13-upsilonU1_apply-and-1-more.md#frag-63e109d9) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`homSource_zeroTerm_pairWeil`](../../DualPair/MixedModel.lean/15-homSource_zeroTerm_pairWeil.md#frag-3a1a0d8d) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`homTarget_zeroTerm_pairWeil`](../../DualPair/MixedModel.lean/16-homTarget_zeroTerm_pairWeil.md#frag-17e7342c) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`omega_schrodingerOp_of_mem_supportedOn`](../../MixedModel/NamedData.lean/24-omega_schrodingerOp_of_mem_supportedOn.md#frag-6b07f0b9) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`exists_hyperbolic_levi_multiplier_nonneg`](../../MixedModel/ThetaInvariance.lean/04-exists_hyperbolic_levi_multiplier_nonneg.md#frag-97c3fdec) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`eq_inv_chiAdelic_of_norm_sq_of_phase`](../../MixedModel/ThetaInvariance.lean/10-eq_inv_chiAdelic_of_norm_sq_of_phase.md#frag-9fe99c39) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`chiFinAlgebraic_apply`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/20-chiFinAlgebraic_apply-and-1-more.md#frag-c239a375) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
+- [`zeroTerm_omega_levi`](../../MixedModel/ThetaInvariance.lean/12-zeroTerm_omega_levi.md#frag-7e19aa82) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`slice_omega_levi`](../../MixedModel/ThetaInvariance.lean/13-slice_omega_levi.md#frag-896e28de) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`zeroTerm_omega`](../../MixedModel/ThetaInvariance.lean/14-zeroTerm_omega.md#frag-867addb6) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`theta_omega_ratEmbed_of_mul_k`](../../MixedModel/ThetaInvariance.lean/17-theta_omega_ratEmbed_of_mul_k.md#frag-c75f5431) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`chiFin_star`, `chiFin_denominatorIdele_star`](39-chiFin_star-and-1-more.md#frag-f4393121)
-- [`upsilon_mul_finMultiplier`, `finMultiplier_ne_zero`](55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-006ade63)
-- [`glMultiplier_inv`](40-glMultiplier_inv.md#frag-0304390b)
-- [`norm_iota_vacuumRoot`](../../../../New/Derivatives/Vacuum/TightFrames.lean/13-norm_iota_vacuumRoot.md#frag-0a707542) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`glMultiplier_star_inv_mul`](47-glMultiplier_star_inv_mul.md#frag-2070e61e)
-- [`chiFin_det_eq_one_of_mem`, `IsSaturating.glMultiplier_eq`, `glMultiplier_mul_diagGL_mul`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-31f712ce)
-- [`glMultiplier_eq_pow_of_local`](48-glMultiplier_eq_pow_of_local.md#frag-3e5c3150)
-- [`flipCoords_map_omega`](../../DualPair/Flip.lean/05-flipCoords_map_omega.md#frag-3f12cc95) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`vacuumRoot_pow_numInfPlaces`, `exists_chiFin_alpha_pow_mem`, `exists_vacuumRoot_pow_mem`](../../../../New/Derivatives/Field/WeilData.lean/29-vacuumRoot_pow_numInfPlaces-and-2-more.md#frag-52cd1983) · `src/New/Derivatives/Field/WeilData.lean`
-- [`glMultiplier`](36-glMultiplier.md#frag-56117ab7)
+- [`norm_gal_vacuumRoot`](../../../../New/Derivatives/Field/WeilData.lean/31-norm_gal_vacuumRoot.md#frag-8bbd8502) · `src/New/Derivatives/Field/WeilData.lean`
+- [`zeroTermFin_omega`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/05-zeroTermFin_omega.md#frag-0c8ed5b0) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`exists_chiFin_pow_eq_prod`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/21-exists_chiFin_pow_eq_prod.md#frag-791d4ed0) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
-- [`glMultiplier_fromBlocks`](46-glMultiplier_fromBlocks.md#frag-7b30207c)
-- [`latticeMeasure_inter_eq_glMultiplier`](50-latticeMeasure_inter_eq_glMultiplier.md#frag-8b94a3c4)
-- [`chiFin_congr`](35-chiFin_congr.md#frag-b044c023)
-- [`chiFin_denominatorIdele_inv`](38-chiFin_denominatorIdele_inv.md#frag-b087afaa)
 - [`norm_map_chiFin`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/22-norm_map_chiFin.md#frag-c6287ff2) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
-- [`finMultiplier_eq_of_supportedOn`](56-finMultiplier_eq_of_supportedOn.md#frag-c674c6e7)
-- [`IsSaturating.glMultiplier_transpose`](41-glMultiplier_transposeGL-and-1-more.md#frag-c67e7705)
 - [`SiegelWeil.vacuumCoeff_eq_spaceChar`](../../../SiegelWeil/RallisInner/SharpData.lean/25-SiegelWeil.vacuumCoeff_eq_spaceChar.md#frag-dd32d511) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`finMultiplier_div_nonneg_of_isSplit`](../FiniteCocycle.lean/11-finMultiplier_div_nonneg_of_isSplit.md#frag-e9021c8b) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`chiFin_congr`](35-chiFin_congr.md#frag-b044c023)
+- [`glMultiplier`](36-glMultiplier.md#frag-56117ab7)
+- [`IsSaturating.glMultiplier_eq`, `chiFin_det_eq_one_of_mem`, `glMultiplier_mul_diagGL_mul`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-4ef64422)
+- [`chiFin_denominatorIdele_inv`](38-chiFin_denominatorIdele_inv.md#frag-b087afaa)
+- [`glMultiplier_inv`](40-glMultiplier_inv.md#frag-85b26f38)
+- [`IsSaturating.glMultiplier_transpose`](41-glMultiplier_transposeGL-and-1-more.md#frag-c67e7705)
+- [`glMultiplier_fromBlocks`](46-glMultiplier_fromBlocks.md#frag-7b30207c)
+- [`glMultiplier_star_inv_mul`](47-glMultiplier_star_inv_mul.md#frag-2070e61e)
+- [`glMultiplier_eq_pow_of_local`](48-glMultiplier_eq_pow_of_local.md#frag-3e5c3150)
+- [`latticeMeasure_inter_eq_glMultiplier`](50-latticeMeasure_inter_eq_glMultiplier.md#frag-8b94a3c4)
+- [`finMultiplier_ne_zero`, `upsilon_mul_finMultiplier`](55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-bd922f22)
+- [`finMultiplier_eq_of_supportedOn`](56-finMultiplier_eq_of_supportedOn.md#frag-c674c6e7)
+- [`flipCoords_map_omega`](../../DualPair/Flip.lean/05-flipCoords_map_omega.md#frag-3f12cc95) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`vacuumRoot`](../../../../New/Derivatives/Field/WeilData.lean/28-vacuumRoot.md#frag-f28019c9) · `src/New/Derivatives/Field/WeilData.lean`
+- [`vacuumRoot_pow_numInfPlaces`, `exists_chiFin_alpha_pow_mem`, `exists_vacuumRoot_pow_mem`](../../../../New/Derivatives/Field/WeilData.lean/29-vacuumRoot_pow_numInfPlaces-and-2-more.md#frag-52cd1983) · `src/New/Derivatives/Field/WeilData.lean`
+- [`norm_iota_vacuumRoot`](../../../../New/Derivatives/Vacuum/TightFrames.lean/13-norm_iota_vacuumRoot.md#frag-0a707542) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 <!-- /frag:links -->
 
 <a id="frag-57ec99c1"></a>

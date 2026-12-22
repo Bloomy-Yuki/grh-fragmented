@@ -38,8 +38,6 @@ Opening of the file that sets up logarithmic size bounds for the numbers attache
 **Depends on:**
 - [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
 
 <a id="frag-142c4f04"></a>

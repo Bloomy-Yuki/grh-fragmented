@@ -35,16 +35,16 @@ content_hash: 1f9ad70c1e5c
 <!-- frag:links -->
 **Source:** [`src/Lib/ClassField/Global/CMSplittingCharacters.lean` L2–73](../../../../../../src/Lib/ClassField/Global/CMSplittingCharacters.lean#L2-L73) · **File overview:** [CMSplittingCharacters.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/ClassField/Global/NormTheorems.lean`](../NormTheorems.lean/README.md)
+- [`src/Lib/GaloisRep/Main/SelmerModules.lean`](../../../GaloisRep/Main/SelmerModules.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-34cb34f7"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3c0a94dab125 noted=3c0a94dab125 -->
@@ -56,10 +56,7 @@ import Lib.GaloisRep.Main.SelmerModules
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-de78e00c"></a>

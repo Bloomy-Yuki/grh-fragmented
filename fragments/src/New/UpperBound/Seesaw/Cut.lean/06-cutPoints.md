@@ -47,13 +47,13 @@ content_hash: d57bd171578c
 - [`exists_isStageCut`](05-exists_isStageCut.md#frag-f7d0d30e)
 
 **Used by:**
-- [`mem_localLevel_of_mem_cutPoints`, `mk_mem_cutPoints_zero`, `exists_cutMultiplicity_dvd`](09-mk_mem_cutPoints_zero-and-3-more.md#frag-25ec12f5)
-- [`sum_quotient_chosenLevel_eq_sum_cutPoints`](../SeesawIdentity.lean/14-sum_quotient_chosenLevel_eq_sum_cutPoints.md#frag-25ecee2b) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`smul_mem_cutPoints_iff`](10-smul_mem_cutPoints_iff.md#frag-267ef90c)
-- [`cutMultiplicity`](08-cutMultiplicity.md#frag-28cd6b5d)
 - [`isStageCut_cutPoints`](07-isStageCut_cutPoints.md#frag-79b232fd)
-- [`isAdmissibleCombination_cutSumAt`](17-isAdmissibleCombination_cutSumAt.md#frag-7c60b01b)
+- [`cutMultiplicity`](08-cutMultiplicity.md#frag-28cd6b5d)
+- [`mk_mem_cutPoints_zero`, `mem_localLevel_of_mem_cutPoints`, `exists_cutMultiplicity_dvd`](09-mk_mem_cutPoints_zero-and-3-more.md#frag-91f5456f)
+- [`smul_mem_cutPoints_iff`](10-smul_mem_cutPoints_iff.md#frag-267ef90c)
 - [`cutSumAt`](13-cutSumAt-and-1-more.md#frag-81881594)
+- [`isAdmissibleCombination_cutSumAt`](17-isAdmissibleCombination_cutSumAt.md#frag-7c60b01b)
+- [`sum_quotient_chosenLevel_eq_sum_cutPoints`](../SeesawIdentity.lean/14-sum_quotient_chosenLevel_eq_sum_cutPoints.md#frag-25ecee2b) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`integral_mul_liftY_poincareAt`](../SeesawIdentity.lean/15-integral_mul_liftY_poincareAt.md#frag-821eb76b) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](../SeesawIdentity.lean/16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
@@ -62,7 +62,7 @@ content_hash: d57bd171578c
 ## 1 · `cutPoints` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=95ecd08c9687 noted=95ecd08c9687 -->

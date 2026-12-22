@@ -39,18 +39,18 @@ content_hash: 9bc949e99b2a
 
 **Used by:**
 - [`New.GaloisRep.sphericalCompat_of_split`](../../Main/SplitCase.lean/17-New.GaloisRep.sphericalCompat_of_split.md#frag-0cfa1b8b) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`padicModel_mem_uniformClosure`](../../WeightCongruence.lean/20-padicModel_mem_uniformClosure.md#frag-0f447fce) · `src/Lib/GaloisRep/WeightCongruence.lean`
-- [`New.mem_uniformClosure_weylRep_coeff`](../../WeightCongruence.lean/10-New.mem_uniformClosure_weylRep_coeff.md#frag-248b5b7c) · `src/Lib/GaloisRep/WeightCongruence.lean`
-- [`exists_isApproximatingMonoid_of_mem_uniformClosure`](15-exists_isApproximatingMonoid_of_mem_uniformClosure.md#frag-273dc820)
-- [`map_mem_uniformClosure_of_bound`](../../WeightCongruence.lean/16-map_mem_uniformClosure_of_bound.md#frag-97c555f4) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [`mem_uniformClosure`](11-mem_uniformClosure.md#frag-cb1b68f7)
+- [`exists_isApproximatingMonoid_of_mem_uniformClosure`](15-exists_isApproximatingMonoid_of_mem_uniformClosure.md#frag-273dc820)
+- [`New.mem_uniformClosure_weylRep_coeff`](../../WeightCongruence.lean/10-New.mem_uniformClosure_weylRep_coeff.md#frag-248b5b7c) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`map_mem_uniformClosure_of_bound`](../../WeightCongruence.lean/16-map_mem_uniformClosure_of_bound.md#frag-97c555f4) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`padicModel_mem_uniformClosure`](../../WeightCongruence.lean/20-padicModel_mem_uniformClosure.md#frag-0f447fce) · `src/Lib/GaloisRep/WeightCongruence.lean`
 <!-- /frag:links -->
 
 <a id="frag-d25e8411"></a>
 ## 1 · `uniformClosure` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eba4319a812d noted=eba4319a812d -->

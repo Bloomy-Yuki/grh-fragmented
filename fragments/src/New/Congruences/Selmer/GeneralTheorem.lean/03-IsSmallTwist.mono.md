@@ -47,7 +47,7 @@ content_hash: 1fe4d2377353
 ## 1 · `IsSmallTwist.mono` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=232f314309a8 noted=232f314309a8 -->

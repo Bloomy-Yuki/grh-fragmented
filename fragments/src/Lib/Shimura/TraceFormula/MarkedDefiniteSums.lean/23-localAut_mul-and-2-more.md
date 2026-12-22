@@ -49,8 +49,8 @@ content_hash: c9ea242b5b90
 
 **Used by:**
 - [`tripleBlock_mul_of_mem`](27-tripleBlock_mul_of_mem.md#frag-a7d90acc)
-- [`finite_tripleBlock_inter_support`](40-finite_tripleBlock_inter_support.md#frag-3d9acfa7)
 - [`tripleBlock_mul_conjAtSplit`](28-tripleBlock_mul_conjAtSplit.md#frag-d8e022cf)
+- [`finite_tripleBlock_inter_support`](40-finite_tripleBlock_inter_support.md#frag-3d9acfa7)
 - [`charpoly_localAut`](24-charpoly_localAut.md#frag-8eeac207)
 <!-- /frag:links -->
 

@@ -35,16 +35,15 @@ content_hash: 00b26da04a54
 <!-- frag:links -->
 **Source:** [`src/Lib/GLn/SchurModule/LeadingRows.lean` L2–49](../../../../../../src/Lib/GLn/SchurModule/LeadingRows.lean#L2-L49) · **File overview:** [LeadingRows.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/GLn/SchurModule/GramMatrix.lean`](../GramMatrix.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-1ce71eb7"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e3319814737c noted=e3319814737c -->
@@ -55,10 +54,7 @@ import Lib.GLn.SchurModule.GramMatrix
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-4225a36c"></a>

@@ -43,9 +43,9 @@ content_hash: 9215d0f7578a
 - [`IsAppellHumbert.linearIndependent_thetaShiftEnd_out`](18-IsAppellHumbert.linearIndependent_thetaShiftEnd_out.md#frag-796e2a87)
 
 **Used by:**
-- [`IsAppellHumbert.schur_lemma`](23-IsAppellHumbert.schur_lemma.md#frag-07c98d6c)
-- [`IsAppellHumbert.thetaSpace_le_of_thetaShift_mem`](22-IsAppellHumbert.thetaSpace_le_of_thetaShift_mem.md#frag-5df2ad02)
 - [`IsAppellHumbert.finrank_sq_eq_relIndex`](21-IsAppellHumbert.finrank_thetaSpace_sq-and-1-more.md#frag-950a0165)
+- [`IsAppellHumbert.thetaSpace_le_of_thetaShift_mem`](22-IsAppellHumbert.thetaSpace_le_of_thetaShift_mem.md#frag-5df2ad02)
+- [`IsAppellHumbert.schur_lemma`](23-IsAppellHumbert.schur_lemma.md#frag-07c98d6c)
 <!-- /frag:links -->
 
 <a id="frag-64a27a13"></a>

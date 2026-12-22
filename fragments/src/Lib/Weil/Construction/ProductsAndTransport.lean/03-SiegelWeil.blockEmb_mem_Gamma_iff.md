@@ -49,7 +49,7 @@ content_hash: b1501224cc3d
 ## 1 · `SiegelWeil.blockEmb_mem_Gamma_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=285eef1d45b0 noted=285eef1d45b0 -->

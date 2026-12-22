@@ -51,7 +51,7 @@ content_hash: 8a141edf8d15
 ## 1 · `simClassOf_endOnQuot` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bf4179ee50d3 noted=bf4179ee50d3 -->

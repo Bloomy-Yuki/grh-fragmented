@@ -53,7 +53,7 @@ content_hash: f9eb675f310a
 ## 1 · `residueLevelChar_firstBlockHom_conj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5381e3c98a77 noted=5381e3c98a77 -->

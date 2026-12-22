@@ -48,7 +48,7 @@ content_hash: 13576170a2fa
 ## 1 · `spaceChar_eq_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e203aa5a1633 noted=e203aa5a1633 -->

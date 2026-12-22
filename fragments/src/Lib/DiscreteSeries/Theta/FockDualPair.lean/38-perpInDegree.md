@@ -39,18 +39,18 @@ content_hash: ec1b4be2ce95
 - [`polyDegreeLE`](35-polyDegreeLE-and-1-more.md#frag-b34b9ab4)
 
 **Used by:**
-- [`New.IsJointHarmonic.howe_argument`](../LocalCorrespondence.lean/19-New.IsJointHarmonic.howe_argument.md#frag-4a94f972) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`New.Fischer.perpInDegree_ne_bot`](../LocalCorrespondence.lean/17-New.Fischer.perpInDegree_ne_bot.md#frag-69a69b86) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`eq_zero_of_mem_perpInDegree`](39-eq_zero_of_mem_perpInDegree.md#frag-af25fc4e)
 - [`fockLaplacian_eq_zero`](40-fockLaplacian_eq_zero.md#frag-d2b4e537)
 - [`mapsTo_perpInDegree`](42-mapsTo_perpInDegree.md#frag-f423826b)
+- [`New.Fischer.perpInDegree_ne_bot`](../LocalCorrespondence.lean/17-New.Fischer.perpInDegree_ne_bot.md#frag-69a69b86) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`New.IsJointHarmonic.howe_argument`](../LocalCorrespondence.lean/19-New.IsJointHarmonic.howe_argument.md#frag-4a94f972) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 <!-- /frag:links -->
 
 <a id="frag-71ff5bb5"></a>
 ## 1 · `perpInDegree` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=230f002cf415 noted=230f002cf415 -->

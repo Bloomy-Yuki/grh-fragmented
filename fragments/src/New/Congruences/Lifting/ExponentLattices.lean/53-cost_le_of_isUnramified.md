@@ -41,16 +41,16 @@ content_hash: e807bb17cfa6
 - [`cost`](02-cost.md#frag-8bbcb41f)
 
 **Used by:**
+- [`exists_isOperatorOfCost_zero_mem_deepElements`](../FewLowJumps.lean/04-exists_isOperatorOfCost_zero_mem_deepElements.md#frag-f0214734) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`sum_cost_zero_Ico_multiple_le`](../FewLowJumps.lean/19-sum_cost_zero_Ico_multiple_le.md#frag-10e7a837) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`sum_cost_one_Ico_negativeWindowDepth_le`](../FewLowJumps.lean/20-sum_cost_one_Ico_negativeWindowDepth_le.md#frag-afb1618b) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`exists_isOperatorOfCost_zero_mem_deepElements`](../FewLowJumps.lean/04-exists_isOperatorOfCost_zero_mem_deepElements.md#frag-f0214734) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 <!-- /frag:links -->
 
 <a id="frag-8e3ababe"></a>
 ## 1 · `cost_le_of_isUnramified` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=32a8d24be808 noted=32a8d24be808 -->

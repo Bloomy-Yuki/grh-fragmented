@@ -35,16 +35,15 @@ content_hash: c6addd11b659
 <!-- frag:links -->
 **Source:** [`src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean` L2–53](../../../../../../src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean#L2-L53) · **File overview:** [AdmissibleEvaluation.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/UpperBound/Seesaw/NeighbourVacuum.lean`](../NeighbourVacuum.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-368afd8b"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fa7f728f5220 noted=fa7f728f5220 -->
@@ -55,10 +54,7 @@ import New.UpperBound.Seesaw.NeighbourVacuum
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-f9162572"></a>

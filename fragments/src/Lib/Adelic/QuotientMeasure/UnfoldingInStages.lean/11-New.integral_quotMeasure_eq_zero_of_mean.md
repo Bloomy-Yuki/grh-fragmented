@@ -42,9 +42,9 @@ content_hash: 0010a1b8a40a
 - [`New.identDistrib_orbitMeasure_comp`](../Basic.lean/26-New.identDistrib_orbitMeasure_comp.md#frag-c822b257) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
-- [`New.Exchange.centreCoeff_eq_zero_of_not_representedBy`](../../../../New/Determinant/Exchange/NegativeIndices.lean/15-New.Exchange.centreCoeff_eq_zero_of_not_representedBy.md#frag-343d8f44) · `src/New/Determinant/Exchange/NegativeIndices.lean`
-- [`integral_besselMeasure_eq_of_mean`](../../../Weil/Periods/BesselIntegral.lean/12-integral_besselMeasure_eq_of_mean.md#frag-e1625916) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 - [`New.integral_quotMeasure_eq_zero_of_twist`](12-New.integral_quotMeasure_eq_zero_of_twist.md#frag-f77e42ce)
+- [`integral_besselMeasure_eq_of_mean`](../../../Weil/Periods/BesselIntegral.lean/12-integral_besselMeasure_eq_of_mean.md#frag-e1625916) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`New.Exchange.centreCoeff_eq_zero_of_not_representedBy`](../../../../New/Determinant/Exchange/NegativeIndices.lean/15-New.Exchange.centreCoeff_eq_zero_of_not_representedBy.md#frag-343d8f44) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 <!-- /frag:links -->
 
 <a id="frag-f68a3d98"></a>

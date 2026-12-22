@@ -43,17 +43,17 @@ content_hash: 2022060acf78
 - [`WeilData.charUnramifiedAt_upsilon`](02-WeilData.charUnramifiedAt_upsilon.md#frag-b1cec5a7)
 
 **Used by:**
-- [`normalizingAvatar_eq_of_isFrob_inv`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/31-normalizingAvatar_eq_of_isFrob_inv.md#frag-37817735) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../../../GaloisRep/Main/AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`avatar_conjGal_mul_frob`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/10-avatar_conjGal_mul_frob.md#frag-a59375da) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`IsRepOfType.twist_avatar`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-cdc0c372) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`avatar_conjGal_mul_frob`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/10-avatar_conjGal_mul_frob.md#frag-a59375da) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`normalizingAvatar_eq_of_isFrob_inv`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/31-normalizingAvatar_eq_of_isFrob_inv.md#frag-37817735) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 <!-- /frag:links -->
 
 <a id="frag-d3f6aad4"></a>
 ## 1 · `charUnramifiedAt_toAlgebraic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7bef7a3616e1 noted=7bef7a3616e1 -->

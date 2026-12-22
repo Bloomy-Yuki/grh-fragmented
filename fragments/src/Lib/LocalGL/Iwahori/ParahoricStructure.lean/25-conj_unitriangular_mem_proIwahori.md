@@ -43,17 +43,17 @@ content_hash: 0173e7cc90fe
 - [`diagGL_conj_mem_proIwahori`](23-diagGL_conj_mem_proIwahori.md#frag-2912f504)
 
 **Used by:**
-- [`IsExponent.apply_diagGL_apply_diagGL_mul_permGL`](../QuadraticRelation.lean/16-IsExponent.apply_diagGL_apply_diagGL_mul_permGL.md#frag-6b77eaaa) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
-- [`dominant_doubleCoset_mul`](../../../Shimura/TraceFormula/TestFunction.lean/04-dominant_doubleCoset_mul.md#frag-6fb66c57) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 - [`compactMean_diagGL_compactMean_diagGL`](26-compactMean_diagGL_compactMean_diagGL.md#frag-afd210da)
 - [`exists_twistedConj_mem_conjProIwahori`](38-exists_twistedConj_mem_conjProIwahori.md#frag-b337b2e8)
+- [`IsExponent.apply_diagGL_apply_diagGL_mul_permGL`](../QuadraticRelation.lean/16-IsExponent.apply_diagGL_apply_diagGL_mul_permGL.md#frag-6b77eaaa) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
+- [`dominant_doubleCoset_mul`](../../../Shimura/TraceFormula/TestFunction.lean/04-dominant_doubleCoset_mul.md#frag-6fb66c57) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-7ccadd5b"></a>
 ## 1 · `conj_unitriangular_mem_proIwahori` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=084f54d2e74b noted=084f54d2e74b -->

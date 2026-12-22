@@ -46,9 +46,9 @@ Here $\sigma$ acts on coordinates, and the product is the one given by the ratio
 - [`formGram`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/05-formGram.md#frag-0b9142ef) · `src/Lib/General/LinearAlgebra/GramDeterminant.lean`
 
 **Used by:**
-- [`CovolumeLe.sumElim`](21-CovolumeLe.sumElim.md#frag-a5e0895c)
 - [`map_inner_lift_one`](18-map_inner_lift_one.md#frag-c518ebd0)
 - [`CovolumeLe.norm_map_det_gram_le`](19-CovolumeLe.norm_map_det_gram_le.md#frag-f47d92e5)
+- [`CovolumeLe.sumElim`](21-CovolumeLe.sumElim.md#frag-a5e0895c)
 - [`covolumeLe_of_normSqAt_le`](20-covolumeLe_of_normSqAt_le.md#frag-1774f7ba)
 - [`covolume_add_index_nonneg`](28-covolume_add_index_nonneg.md#frag-3db6fa83)
 <!-- /frag:links -->

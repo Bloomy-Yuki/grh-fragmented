@@ -53,7 +53,7 @@ content_hash: d337ad1101fd
 ## 1 · `HasDivisibleSelmerLengthLe.hasTwistedLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=458c9ff601c8 noted=458c9ff601c8 -->

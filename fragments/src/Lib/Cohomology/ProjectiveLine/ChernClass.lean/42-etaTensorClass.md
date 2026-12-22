@@ -44,19 +44,19 @@ content_hash: cbeb2db307d5
 - [`TorsionCoeff.etaTensor`](40-etaClass-and-1-more.md#frag-81533347)
 
 **Used by:**
-- [`comp_etaAt`](53-comp_etaAt.md#frag-22c8bb7d)
-- [`etaAt_naturality`](54-etaAt_naturality.md#frag-2fb61a2d)
-- [`toTotalH_etaAt`](52-toTotalH_etaAt.md#frag-489e3c82)
-- [`map_restrictAlong_etaTensorClass`, `etaTensorClass_naturality`](43-etaTensorClass_naturality-and-1-more.md#frag-7942d15e)
+- [`etaTensorClass_naturality`, `map_restrictAlong_etaTensorClass`](43-etaTensorClass_naturality-and-1-more.md#frag-aa414d4a)
 - [`etaTensorClass_of_hasFlatValues`](46-etaTensorClass_of_hasFlatValues.md#frag-87fd11e5)
 - [`etaAt`](51-etaAt.md#frag-a6a3628d)
+- [`toTotalH_etaAt`](52-toTotalH_etaAt.md#frag-489e3c82)
+- [`comp_etaAt`](53-comp_etaAt.md#frag-22c8bb7d)
+- [`etaAt_naturality`](54-etaAt_naturality.md#frag-2fb61a2d)
 <!-- /frag:links -->
 
 <a id="frag-9d8f1344"></a>
 ## 1 · `etaTensorClass` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=facece003054 noted=facece003054 -->

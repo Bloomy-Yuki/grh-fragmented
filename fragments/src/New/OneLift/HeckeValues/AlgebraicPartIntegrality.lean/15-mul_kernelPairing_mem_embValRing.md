@@ -53,6 +53,8 @@ content_hash: 4c6427afadae
 - [`gramForm`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`pointKernel`](04-instance-l-R-D.HasLogUpper-D.t-l-D.HasLogUpper-p.z-and-2-more.md#frag-8c649367)
 - [`TameChar.pow`](../../../Reduction/Data/LevelAndTwists.lean/22-TameChar.pow.md#frag-a92f2139) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`mul_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/40-classSum_comm-and-2-more.md#frag-62c85a4f) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`smul_classSum_mem`](../../../../Lib/Adelic/Hecke/ClassSums.lean/41-smul_classSum_mem.md#frag-e46569f9) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`card_classAut_dvd_chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/31-card_classAut_dvd_chosenGroupOrder.md#frag-8892ef70) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`levelOf_le_stdLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
@@ -113,7 +115,7 @@ TODO(agent): one line saying what this block is.
   apply gramForm_mem_embValRing <;> exact weylGauge_denomBound_smul_pointKernel_le_one H (ϑ.pow 0) _
     k hl
 ```
-<sub>`frag:a808a441` · L371–383 · uses [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`denomBound`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-512c9098), [`kernelPairing`](13-kernelPairing.md#frag-9f5ca392), [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +9 more</sub>
+<sub>`frag:a808a441` · L371–383 · uses [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`denomBound`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-512c9098), [`kernelPairing`](13-kernelPairing.md#frag-9f5ca392), [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -26,7 +26,7 @@
 | 14 | [`New.analyticOnNhd_sub_mul_sum_term`](14-New.analyticOnNhd_sub_mul_sum_term.md) | lemma | 394–409 | — | — | ⬜ | *not described yet* |
 | 15 | [`New.exists_prime_modEq_one_log_mem`](15-New.exists_prime_modEq_one_log_mem.md) | theorem | 412–480 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ZeroFreeRegion.lean](../PrimeNumberTheorem/ZeroFreeRegion.lean/README.md)
+**Uses files:** [`src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`](../PrimeNumberTheorem/ZeroFreeRegion.lean/README.md)
 
-**Used by files:** [Existence.lean](../../../New/Reduction/Data/Existence.lean/README.md) · [BadTypes.lean](../../../New/Spanning/MainTerm/BadTypes.lean/README.md)
+**Used by files:** [`src/New/Reduction/Data/Existence.lean`](../../../New/Reduction/Data/Existence.lean/README.md) · [`src/New/Spanning/MainTerm/BadTypes.lean`](../../../New/Spanning/MainTerm/BadTypes.lean/README.md)
 <!-- /frag:index -->

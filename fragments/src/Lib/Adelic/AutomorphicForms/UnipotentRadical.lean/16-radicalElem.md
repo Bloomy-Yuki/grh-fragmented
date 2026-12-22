@@ -38,13 +38,13 @@ content_hash: f6dd7a6b55c4
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`mem_dilationGroup_of_eq_radicalElem`](18-mem_dilationGroup_of_eq_radicalElem.md#frag-153b9c4d)
-- [`Space.mem_Gamma_of_adeleMatrix_eq_radicalElem`, `Space.map_radicalElem`](../Cuspidality.lean/16-Space.map_radicalElem-and-1-more.md#frag-2098f9bf) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`code`, `gram_radicalElem`](17-form_mul_eq_zero-and-1-more.md#frag-35063ad8)
-- [`radicalElem_mul`](19-radicalElem_mul.md#frag-697d1182)
-- [`dist_le_and_mem_principalLevel_of_adeleMatrix_eq`](../Cuspidality.lean/13-dist_le_and_mem_principalLevel_of_adeleMatrix_eq.md#frag-87aa1f75) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`dist_le_and_mem_principalLevel_of_adeleMatrix_eq`](../Cuspidality.lean/13-dist_le_and_mem_principalLevel_of_adeleMatrix_eq.md#frag-cb5645eb) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`Space.map_radicalElem`, `Space.mem_Gamma_of_adeleMatrix_eq_radicalElem`](../Cuspidality.lean/16-Space.map_radicalElem-and-1-more.md#frag-550f795c) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`Space.exists_mem_Gamma_adeleMatrix_mul_eq_radicalElem`](../Cuspidality.lean/17-Space.exists_mem_Gamma_adeleMatrix_mul_eq_radicalElem.md#frag-89679618) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`Space.isCocompact_radical`](../Cuspidality.lean/19-Space.isCocompact_radical.md#frag-8a70766b) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [commands, `gram_radicalElem`](17-form_mul_eq_zero-and-1-more.md#frag-35063ad8)
+- [`mem_dilationGroup_of_eq_radicalElem`](18-mem_dilationGroup_of_eq_radicalElem.md#frag-153b9c4d)
+- [`radicalElem_mul`](19-radicalElem_mul.md#frag-697d1182)
 - [`eq_radicalElem_of_mem_dilationGroup`](20-eq_radicalElem_of_mem_dilationGroup.md#frag-8f904369)
 - [`exists_radicalElem_mul_eq`](21-exists_radicalElem_mul_eq.md#frag-c34d3fd8)
 <!-- /frag:links -->
@@ -53,7 +53,7 @@ content_hash: f6dd7a6b55c4
 ## 1 · `radicalElem` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=73537cd0dd1f noted=73537cd0dd1f -->

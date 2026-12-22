@@ -38,16 +38,16 @@ content_hash: f4fd652c1f2b
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`leastValLE_six_of_isCouplingFamily`](28-leastValLE_six_of_isCouplingFamily.md#frag-00d7c6a0)
-- [`IsCouplingFamily.norm_coeff_pairExponent`](21-IsCouplingFamily.norm_coeff_pairExponent.md#frag-2de38d86)
-- [`powerDegree_apply_of_notMem`, `degree_powerDegree`, `powerDegree_apply_of_mem`, `partnerDegree_apply`](04-powerDegree_apply_of_mem-and-3-more.md#frag-3770920d)
 - [`powerDegree_add_partnerDegree_le_of_isNearPair`](../Cases.lean/23-powerDegree_add_partnerDegree_le_of_isNearPair.md#frag-424e9000) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`leastValLE_partnerDegree_of_isCouplingFamily`](27-leastValLE_partnerDegree_of_isCouplingFamily.md#frag-5a1f2457)
 - [`powerDegree_add_partnerDegree_le_of_k_lt`](../Cases.lean/25-powerDegree_add_partnerDegree_le_of_k_lt.md#frag-6d5f217b) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`leastValLE_six_of_isNearPair`](../Cases.lean/29-leastValLE_six_of_isNearPair.md#frag-8abd0ad4) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`leastValLE_twelve_localPrimeSumTotal_of_le`](../Cases.lean/30-leastValLE_twelve_localPrimeSumTotal_of_le.md#frag-be00e401) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`IsCouplingFamily.norm_coeff_powerDegree`](14-IsCouplingFamily.norm_coeff_powerDegree.md#frag-c2a30f41)
 - [`leastValLE_twelve_of_lt`](../Cases.lean/27-leastValLE_twelve_of_lt.md#frag-ff16919c) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`leastValLE_six_of_isNearPair`](../Cases.lean/29-leastValLE_six_of_isNearPair.md#frag-db303e99) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`leastValLE_twelve_localPrimeSumTotal_of_le`](../Cases.lean/30-leastValLE_twelve_localPrimeSumTotal_of_le.md#frag-be00e401) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`powerDegree_apply_of_mem`, `powerDegree_apply_of_notMem`, `degree_powerDegree`, `partnerDegree_apply`](04-powerDegree_apply_of_mem-and-3-more.md#frag-f5df7312)
+- [`IsCouplingFamily.norm_coeff_powerDegree`](14-IsCouplingFamily.norm_coeff_powerDegree.md#frag-e5cf6320)
+- [`IsCouplingFamily.norm_coeff_pairExponent`](21-IsCouplingFamily.norm_coeff_pairExponent.md#frag-2de38d86)
+- [`leastValLE_partnerDegree_of_isCouplingFamily`](27-leastValLE_partnerDegree_of_isCouplingFamily.md#frag-5a1f2457)
+- [`leastValLE_six_of_isCouplingFamily`](28-leastValLE_six_of_isCouplingFamily.md#frag-b581003d)
 - [`degree_partnerDegree`](05-degree_partnerDegree.md#frag-0008f68d)
 - [`monomial_mul_prod_X_partner`](19-monomial_mul_prod_X_partner.md#frag-8317d855)
 <!-- /frag:links -->

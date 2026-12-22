@@ -46,7 +46,7 @@ content_hash: 42438239748b
 ## 1 · `mem_hyperplaneGroup` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ab049806a8a0 noted=ab049806a8a0 -->

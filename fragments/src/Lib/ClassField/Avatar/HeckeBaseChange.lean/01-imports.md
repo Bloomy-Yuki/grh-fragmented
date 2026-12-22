@@ -38,15 +38,17 @@ content_hash: 93ab74681f46
 **Depends on:**
 - [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`AutChar`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`](../../HeckeCharacter/AlgebraicValues.lean/README.md)
+- [`src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`](../../HeckeCharacter/SplitTameCharacters.lean/README.md)
+- [`src/Lib/PadicHodge/Characters.lean`](../../../PadicHodge/Characters.lean/README.md)
+- [`src/Lib/PadicHodge/Limit/CrystallineLimit.lean`](../../../PadicHodge/Limit/CrystallineLimit.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-4474bee0"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=06f1de35dccd noted=06f1de35dccd -->
@@ -60,10 +62,7 @@ import Lib.PadicHodge.Limit.CrystallineLimit
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-c02b7662"></a>

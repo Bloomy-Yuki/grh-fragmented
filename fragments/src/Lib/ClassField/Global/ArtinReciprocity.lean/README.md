@@ -27,7 +27,7 @@
 | 15 | [Short theorems: `abelianLift_artinMap_principalIdele_eq_one`, `artinMap_principalIdele_eq_one_of_isTotallyPositive`](15-abelianLift_artinMap_principalIdele_eq_one-and-1-more.md) | theorems | 547–565 | — | — | ⬜ | *not described yet* |
 | 16 | [`abelianLift_artinMap_principalIdele_eq_one_iff`](16-abelianLift_artinMap_principalIdele_eq_one_iff.md) | lemma | 568–594 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LocalFactors.lean](../../../Adelic/Adeles/LocalFactors.lean/README.md) · [AlbertBrauerHasseNoether.lean](../AlbertBrauerHasseNoether.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Adeles/LocalFactors.lean`](../../../Adelic/Adeles/LocalFactors.lean/README.md) · [`src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`](../AlbertBrauerHasseNoether.lean/README.md)
 
-**Used by files:** [NormTheorems.lean](../NormTheorems.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/Global/NormTheorems.lean`](../NormTheorems.lean/README.md)
 <!-- /frag:index -->

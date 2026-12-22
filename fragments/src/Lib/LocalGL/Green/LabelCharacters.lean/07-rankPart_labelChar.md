@@ -47,9 +47,9 @@ content_hash: 4d5ab6bc58ac
 - [`greenTau_eq_zero_of_dim_ne`](../TauFunctions.lean/18-greenTau_eq_zero_of_dim_ne.md#frag-f0d23b30) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 
 **Used by:**
-- [`lift_labelChar_of_not_isRoot_one`](../../Shintani/LiftingGreenCharacters.lean/19-lift_labelChar_of_not_isRoot_one.md#frag-6a78e718) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
-- [`IsLabel.isChar_labelChar`](12-IsLabel.isChar_labelChar.md#frag-a5994938)
 - [`HasParahoricType.hasProductLabel`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/13-HasParahoricType.hasProductLabel.md#frag-f724eb0f) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`IsLabel.isChar_labelChar`](12-IsLabel.isChar_labelChar.md#frag-a5994938)
+- [`lift_labelChar_of_not_isRoot_one`](../../Shintani/LiftingGreenCharacters.lean/19-lift_labelChar_of_not_isRoot_one.md#frag-6a78e718) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-a47a12d6"></a>

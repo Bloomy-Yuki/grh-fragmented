@@ -39,21 +39,21 @@ content_hash: eeb08f07a0cc
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`dualOfIntegral`](../../IntegralModel/PELDataExistence.lean/11-dualOfIntegral.md#frag-04076f92) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
-- [`FullLevelStructure`](../ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ψf_xiForm_eq_one_of_torsionClass_eq_zero`](../../IntegralModel/PELDataExistence.lean/08-f_xiForm_eq_one_of_torsionClass_eq_zero.md#frag-9d842eb1) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
 - [`exists_lagrangian_xiForm`](../../IntegralModel/PELDataExistence.lean/10-exists_lagrangian_xiForm.md#frag-217141ca) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
-- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`dualOfIntegral`](../../IntegralModel/PELDataExistence.lean/11-dualOfIntegral.md#frag-04076f92) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
 - [`map_dualOfIntegral_le_torsionBySet`](../../IntegralModel/PELDataExistence.lean/12-map_dualOfIntegral_le_torsionBySet.md#frag-4291ba7b) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`fourierChar_polarisationForm`](16-fourierChar_polarisationForm.md#frag-944e8a41)
+- [`dualLattice_inf_latticeOver_top`](25-dualLattice_inf_latticeOver_top.md#frag-81a8d4fe)
+- [`FullLevelStructure`](../ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`instance : Module (𝓞 E) D.dualTorsion`](../../ThetaNormality/RiemannRelation.lean/02-instance-Module-O-E-D.dualTorsion.md#frag-996bbd1e) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`exists_fourierChar_riemannForm_eq_ψf_xiForm`](../../Uniformisation/ModelExists.lean/02-exists_fourierChar_riemannForm_eq_-f_xiForm.md#frag-45b7d39d) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 - [`exists_map_eq_and_eq_polarisationForm_of_fourierChar_eq`](../../Uniformisation/ModelExists.lean/03-exists_map_eq_and_eq_polarisationForm_of_fourierChar_eq.md#frag-6051ceaf) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
-- [`dualLattice_inf_latticeOver_top`](25-dualLattice_inf_latticeOver_top.md#frag-81a8d4fe)
-- [`fourierChar_polarisationForm`](16-fourierChar_polarisationForm.md#frag-944e8a41)
-- [`instance : Module (𝓞 E) D.dualTorsion`](../../ThetaNormality/RiemannRelation.lean/02-instance-Module-O-E-D.dualTorsion.md#frag-996bbd1e) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
-- [`ψf_xiForm_eq_one_of_torsionClass_eq_zero`](../../IntegralModel/PELDataExistence.lean/08-f_xiForm_eq_one_of_torsionClass_eq_zero.md#frag-9d842eb1) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
 - [`fullStructure`](../../Uniformisation/TorusModel.lean/08-fullStructure.md#frag-e59c72f5) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`eventually_hasPadding`](../../IntegralModel/PELDataExistence.lean/03-eventually_hasPadding.md#frag-a16d4b1c) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
 - [`exists_forall_dvd_exists_isSafeGoodPEL`](../../IntegralModel/PELDataExistence.lean/17-exists_forall_dvd_exists_isSafeGoodPEL.md#frag-928c641f) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
 - [`Variety.exists_add_and_intAction`](../FamilyFromPoints.lean/20-Variety.exists_add_and_intAction.md#frag-9548c720) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`eventually_hasPadding`](../../IntegralModel/PELDataExistence.lean/03-eventually_hasPadding.md#frag-a16d4b1c) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
 <!-- /frag:links -->
 
 <a id="frag-943600a4"></a>

@@ -50,8 +50,8 @@ content_hash: d68a0f919020
 - [`floorGroup_anti`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-de3f7a22) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`Gauge.lintegral_cutSquare_le`](../OneFrame.lean/20-Gauge.lintegral_cutSquare_le.md#frag-5caee7ae) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`fixesLeft_weightedSquareSum_and_eq_zero`](../OneFrame.lean/06-fixesLeft_weightedSquareSum_and_eq_zero.md#frag-a6529691) · `src/New/Spanning/Frames/OneFrame.lean`
+- [`Gauge.lintegral_cutSquare_le`](../OneFrame.lean/20-Gauge.lintegral_cutSquare_le.md#frag-5caee7ae) · `src/New/Spanning/Frames/OneFrame.lean`
 <!-- /frag:links -->
 
 <a id="frag-af6992f2"></a>

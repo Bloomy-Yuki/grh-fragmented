@@ -47,7 +47,7 @@ content_hash: 7a1849197aba
 ## 1 · `instance : Fintype (StdClasses K)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=64a8b3929821 noted=64a8b3929821 -->

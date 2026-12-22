@@ -46,12 +46,12 @@ content_hash: 6edf0227eb61
 
 **Used by:**
 - [`besselChar_inl_inv`](../BesselFormula.lean/18-besselChar_inl_inv.md#frag-184b3af3) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`eq_and_exists_classUnipotent_of_mem_coset`](../SeriesPeriod.lean/21-eq_and_exists_classUnipotent_of_mem_coset.md#frag-662384f0) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`cutBessel_ratEquiv_mul`](17-cutBessel_ratEquiv_mul.md#frag-99fe47d8)
-- [`exists_ratBessel_mul_mem_coset`](../SeriesPeriod.lean/20-exists_ratBessel_mul_mem_coset.md#frag-acaeea7c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`exists_eq_unipotent_mul_inclX`](../SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-b0640bf7) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`exists_ratEquiv_mul_classPoint`](../SeriesPeriod.lean/13-exists_ratEquiv_mul_classPoint.md#frag-b5467da8) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`finiteEquiv_inclX`](44-coe_adelicEquiv_inclX-and-5-more.md#frag-f929346b)
+- [`exists_ratEquiv_mul_classPoint`](../SeriesPeriod.lean/13-exists_ratEquiv_mul_classPoint.md#frag-b5467da8) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_eq_unipotent_mul_inclX`](../SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-b0640bf7) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_ratBessel_mul_mem_coset`](../SeriesPeriod.lean/20-exists_ratBessel_mul_mem_coset.md#frag-acaeea7c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`eq_and_exists_classUnipotent_of_mem_coset`](../SeriesPeriod.lean/21-eq_and_exists_classUnipotent_of_mem_coset.md#frag-662384f0) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-5b5d707d"></a>

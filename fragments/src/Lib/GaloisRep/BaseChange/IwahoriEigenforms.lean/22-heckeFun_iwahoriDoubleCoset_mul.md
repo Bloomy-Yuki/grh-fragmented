@@ -38,12 +38,14 @@ content_hash: b15aaf097e34
 **Depends on:**
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`dominantTorus`](../../../LocalGL/Iwahori/ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`levelSpace`, `heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`proIwahori`](../../../LocalGL/Iwahori/ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`iwahoriDoubleCoset`](../../../LocalGL/Iwahori/ParahoricStructure.lean/31-smoothVectors-and-3-more.md#frag-9a95b5bd) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`iwahoriDegree`](../../../LocalGL/Iwahori/HeckeDegrees.lean/02-iwahoriDegree.md#frag-ce8385b8) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul`](../../../LocalGL/Iwahori/HeckeDegrees.lean/08-heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul.md#frag-86ef9f53) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`compactMean_mem_levelSpace`](../../../Adelic/Hecke/ClassSums.lean/37-compactMean_mem_levelSpace-and-1-more.md#frag-a0482dde) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`compactMean_diagGL_compactMean_diagGL`](../../../LocalGL/Iwahori/ParahoricStructure.lean/26-compactMean_diagGL_compactMean_diagGL.md#frag-ae55ba2b) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 
 **Used by:**
@@ -54,7 +56,7 @@ content_hash: b15aaf097e34
 ## 1 · `heckeFun_iwahoriDoubleCoset_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7ca21d3fb2f0 noted=7ca21d3fb2f0 -->
@@ -77,7 +79,7 @@ private lemma heckeFun_iwahoriDoubleCoset_mul {F : Type} [Field F] [NumberField 
   simp only [hs, ht, hx, mul_mem, heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul, map_smul,
     compactMean_mem_levelSpace, compactMean_diagGL_compactMean_diagGL, smul_smul, h_deg]
 ```
-<sub>`frag:b2a605ca` · L771–787 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`dominantTorus`](../../../LocalGL/Iwahori/ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](../../../LocalGL/Iwahori/ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06), [`iwahoriDoubleCoset`](../../../LocalGL/Iwahori/ParahoricStructure.lean/31-smoothVectors-and-3-more.md#frag-9a95b5bd), [`iwahoriDegree`](../../../LocalGL/Iwahori/HeckeDegrees.lean/02-iwahoriDegree.md#frag-ce8385b8) +2 more</sub>
+<sub>`frag:b2a605ca` · L771–787 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`dominantTorus`](../../../LocalGL/Iwahori/ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](../../../LocalGL/Iwahori/ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06), [`iwahoriDoubleCoset`](../../../LocalGL/Iwahori/ParahoricStructure.lean/31-smoothVectors-and-3-more.md#frag-9a95b5bd) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

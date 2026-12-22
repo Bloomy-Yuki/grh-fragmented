@@ -51,18 +51,18 @@ content_hash: 30396f055f58
 - [`mem_integralBox`](../../MixedModel/SchwartzBruhat.lean/05-boxIndicator_apply-and-2-more.md#frag-155480a7) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 
 **Used by:**
-- [`pairTheta_modDatum_decay_of_rightInv`](../KernelDecay.lean/21-pairTheta_modDatum_decay_of_rightInv.md#frag-3c4e3833) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`localInner_liftFn`](29-localInner_liftFn.md#frag-6e9dcfb5)
 - [`isSchwartzBruhat_residueDatum`](../../../General/Algebra/LevelModulus.lean/12-isSchwartzBruhat_residueDatum.md#frag-8b2c9c6a) · `src/Lib/General/Algebra/LevelModulus.lean`
-- [`exists_areMatched_modDatum_eq`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/26-exists_areMatched_modDatum_eq.md#frag-8ebf2085) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`localInner_liftFn`](29-localInner_liftFn.md#frag-6e9dcfb5)
 - [`pairTheta_modDatum_decay`](../KernelDecay.lean/20-pairTheta_modDatum_decay.md#frag-af8130cb) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`pairTheta_modDatum_decay_of_rightInv`](../KernelDecay.lean/21-pairTheta_modDatum_decay_of_rightInv.md#frag-3c4e3833) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`exists_areMatched_modDatum_eq`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/26-exists_areMatched_modDatum_eq.md#frag-8ebf2085) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-01055629"></a>
 ## 1 · `isSchwartzBruhat_liftFn` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1bd7c46a2f8c noted=1bd7c46a2f8c -->

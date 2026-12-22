@@ -52,7 +52,7 @@ content_hash: ede71b49c4f1
 ## 1 · `isUnitaryCasimirGe_dsAction` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=494c2e48611d noted=494c2e48611d -->

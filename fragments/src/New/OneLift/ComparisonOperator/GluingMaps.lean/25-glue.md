@@ -54,31 +54,31 @@ content_hash: e7f2f14c3fe8
 - [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`normSqAt_glue_le`](43-normSqAt_glue_le.md#frag-0acd3f44)
-- [`inner_adjoint_glue_goodLift_eq_sum_integral`](32-inner_adjoint_glue_goodLift_eq_sum_integral.md#frag-0c3ce757)
+- [`inner_adjoint_glue`](26-inner_adjoint_glue.md#frag-4a9053d3)
+- [`conj_normalizedDescent_glue`](29-conj_normalizedDescent_glue.md#frag-dc28e439)
+- [`inner_adjoint_glue_goodLift_eq_integral`](30-inner_adjoint_glue_goodLift_eq_integral.md#frag-9cd30606)
+- [`inner_adjoint_glue_goodLift_eq_sum_integral`](32-inner_adjoint_glue_goodLift_eq_sum_integral.md#frag-a3a302dc)
+- [`glue_mem_integralForms`](33-glue_mem_integralForms.md#frag-58ac8d8b)
+- [`normSqAt_glue_le`](43-normSqAt_glue_le.md#frag-6e75225f)
+- [`thetaKernelPairing_adjoint_glue_eq_zero`](49-thetaKernelPairing_adjoint_glue_eq_zero.md#frag-3ace0800)
+- [`twistFactor_mul_inner_adjoint_glue`](52-twistFactor_mul_inner_adjoint_glue.md#frag-a15b9c10)
+- [`periodLift`](53-periodLift.md#frag-d5a86e76)
+- [`twistFactor_smul_adjoint_glue_comp`](54-inner_periodLift-and-1-more.md#frag-a4377a90)
+- [`isOrthogonalToFalseLifts_glue_periodLift`](55-isOrthogonalToFalseLifts_glue_periodLift.md#frag-682f1c64)
+- [`comparisonOp`](../../LiftVolumeHeight.lean/08-comparisonOp.md#frag-76ffadc4) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`adjoint_glue_goodLift`](../../LiftVolumeHeight.lean/10-adjoint_glue_goodLift.md#frag-41502460) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`inner_goodLift_comparisonOp`](../../LiftVolumeHeight.lean/11-inner_goodLift_comparisonOp.md#frag-b1de34a4) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`isOrthogonalToFalseLifts_comparisonOp`](../../LiftVolumeHeight.lean/12-isOrthogonalToFalseLifts_comparisonOp.md#frag-f4328a4b) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`comparisonOp_eq_sum`](../../LiftVolumeHeight.lean/16-comparisonOp_eq_sum.md#frag-45107b1c) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`comparisonOp_mem_integralForms`](../../LiftVolumeHeight.lean/17-comparisonOp_mem_integralForms.md#frag-0c75466a) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`normSqAt_comparisonOp_le`](../../LiftVolumeHeight.lean/19-normSqAt_comparisonOp_le.md#frag-38a272d8) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`thetaKernelPairing_adjoint_glue_eq_zero`](49-thetaKernelPairing_adjoint_glue_eq_zero.md#frag-3ace0800)
-- [`adjoint_glue_goodLift`](../../LiftVolumeHeight.lean/10-adjoint_glue_goodLift.md#frag-41502460) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`comparisonOp_eq_sum`](../../LiftVolumeHeight.lean/16-comparisonOp_eq_sum.md#frag-45107b1c) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`inner_adjoint_glue`](26-inner_adjoint_glue.md#frag-4a9053d3)
-- [`glue_mem_integralForms`](33-glue_mem_integralForms.md#frag-58ac8d8b)
-- [`isOrthogonalToFalseLifts_glue_periodLift`](55-isOrthogonalToFalseLifts_glue_periodLift.md#frag-682f1c64)
-- [`inner_adjoint_glue_goodLift_eq_integral`](30-inner_adjoint_glue_goodLift_eq_integral.md#frag-6fd1ef11)
-- [`comparisonOp`](../../LiftVolumeHeight.lean/08-comparisonOp.md#frag-76ffadc4) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`twistFactor_mul_inner_adjoint_glue`](52-twistFactor_mul_inner_adjoint_glue.md#frag-a15b9c10)
-- [`twistFactor_smul_adjoint_glue_comp`](54-inner_periodLift-and-1-more.md#frag-a4377a90)
-- [`inner_goodLift_comparisonOp`](../../LiftVolumeHeight.lean/11-inner_goodLift_comparisonOp.md#frag-b1de34a4) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`periodLift`](53-periodLift.md#frag-d5a86e76)
-- [`conj_normalizedDescent_glue`](29-conj_normalizedDescent_glue.md#frag-dc28e439)
-- [`isOrthogonalToFalseLifts_comparisonOp`](../../LiftVolumeHeight.lean/12-isOrthogonalToFalseLifts_comparisonOp.md#frag-f4328a4b) · `src/New/OneLift/LiftVolumeHeight.lean`
 <!-- /frag:links -->
 
 <a id="frag-de4eadb8"></a>
 ## 1 · `glue` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f87c4c872b03 noted=f87c4c872b03 -->

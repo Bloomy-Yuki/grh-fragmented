@@ -55,8 +55,8 @@ content_hash: 4146a2c3d728
 - [`finrank_prod_int_le_of_surjective`](21-finrank_prod_int_le_of_surjective.md#frag-c99ec914)
 
 **Used by:**
-- [`exists_fix_roots_of_units`](../SelmerRelations.lean/06-exists_fix_roots_of_units.md#frag-64ae4f78) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
 - [`New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanProjective`](../CocycleCounts.lean/12-New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanPro.md#frag-6ad03e6b) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`exists_fix_roots_of_units`](../SelmerRelations.lean/06-exists_fix_roots_of_units.md#frag-64ae4f78) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
 <!-- /frag:links -->
 
 <a id="frag-fa54d84c"></a>

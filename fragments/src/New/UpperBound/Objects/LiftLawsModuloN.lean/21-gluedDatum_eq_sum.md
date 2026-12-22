@@ -47,7 +47,7 @@ content_hash: 03e46e1a4a32
 ## 1 · `gluedDatum_eq_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a73e0b373d11 noted=a73e0b373d11 -->

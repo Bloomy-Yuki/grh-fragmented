@@ -40,8 +40,8 @@ content_hash: d34826134c86
 - [`pow_add_pow_eq_iff`](08-pow_add_pow_eq_iff.md#frag-9089140e)
 
 **Used by:**
-- [`coeff_primePowerSeries_univ_sq`](11-coeff_primePowerSeries_univ_sq.md#frag-8e67cd57)
 - [`coeff_primePowerSeries_odd_mul_even`](10-coeff_primePowerSeries_odd_mul_even.md#frag-e46c2321)
+- [`coeff_primePowerSeries_univ_sq`](11-coeff_primePowerSeries_univ_sq.md#frag-8e67cd57)
 <!-- /frag:links -->
 
 <a id="frag-34281dd7"></a>

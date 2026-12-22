@@ -45,8 +45,8 @@ content_hash: 695c7b053fb4
 
 **Used by:**
 - [`summable_partnerMinTerm`](21-summable_partnerMinTerm.md#frag-287bb2a1)
-- [`partnerMinTerm_le_of_not_isNearPair`](23-partnerMinTerm_le_of_not_isNearPair.md#frag-471a33aa)
 - [`partnerMinTerm_add_le`](20-partnerMinTerm_add_le.md#frag-6f58be9a)
+- [`partnerMinTerm_le_of_not_isNearPair`](23-partnerMinTerm_le_of_not_isNearPair.md#frag-471a33aa)
 - [`partnerMinSum_le`](24-partnerMinSum_le.md#frag-d3d5f7eb)
 - [`gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add`](../Cases.lean/21-gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add.md#frag-7ffcdbed) · `src/New/Derivatives/Sharpness/Cases.lean`
 <!-- /frag:links -->

@@ -41,19 +41,19 @@ content_hash: 79153c950473
 - [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
+- [`gram_linkMatrix_mul`](../../RemainingTerms/BorderedDeterminant.lean/03-gram_linkMatrix_mul.md#frag-d91d4ef8) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`Filling.link_inv_mul_mul_of_mem_besselU`](11-Filling.link_inv_mul_mul_of_mem_besselU.md#frag-06025853)
 - [`linkSource_linkMatrix_mulVec`, `linkTarget_linkMatrix_mulVec`](23-mem_isotropicPerp-and-6-more.md#frag-21de3ac4)
-- [`commonIsotropic_le_framePerp`](../TermStructure.lean/15-commonIsotropic_le_framePerp.md#frag-5a2aa250) · `src/New/Spanning/Unfolding/TermStructure.lean`
 - [`form_linkSource_eq_form_linkTarget`](24-form_linkSource_eq_form_linkTarget.md#frag-986ff743)
-- [`gram_linkMatrix_mul`](../../RemainingTerms/BorderedDeterminant.lean/03-gram_linkMatrix_mul.md#frag-d91d4ef8) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`mem_commonIsotropic`](29-mem_commonIsotropic.md#frag-ecc4e840)
+- [`commonIsotropic_le_framePerp`](../TermStructure.lean/15-commonIsotropic_le_framePerp.md#frag-5a2aa250) · `src/New/Spanning/Unfolding/TermStructure.lean`
 <!-- /frag:links -->
 
 <a id="frag-49fe6fb9"></a>
 ## 1 · `linkMatrix_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=45396bf3d68c noted=45396bf3d68c -->

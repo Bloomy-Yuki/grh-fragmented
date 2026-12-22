@@ -47,7 +47,7 @@ content_hash: e2d0bbcf1fc8
 ## 1 · `translation_comp_eq_of_nsmul_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=56f70f36b58c noted=56f70f36b58c -->

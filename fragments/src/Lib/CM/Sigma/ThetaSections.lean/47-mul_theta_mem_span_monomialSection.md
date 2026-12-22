@@ -50,7 +50,7 @@ content_hash: d6b3ecf41afa
 ## 1 · `mul_theta_mem_span_monomialSection` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f91193ac0f87 noted=f91193ac0f87 -->

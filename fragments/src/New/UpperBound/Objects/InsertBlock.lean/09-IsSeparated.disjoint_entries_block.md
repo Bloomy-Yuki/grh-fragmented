@@ -50,7 +50,7 @@ content_hash: ad1328d3338e
 ## 1 · `IsSeparated.disjoint_entries_block` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ad53d67137f2 noted=ad53d67137f2 -->

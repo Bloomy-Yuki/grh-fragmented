@@ -39,10 +39,10 @@ content_hash: 87317ad91f0d
 - [`freeAb.desc`](50-freeAb.desc.md#frag-c739d075)
 
 **Used by:**
-- [`isPrimitiveRoot_tateRoot_tateGen`](../../ProjectiveLine/ChernClass.lean/12-isPrimitiveRoot_tateRoot_tateGen.md#frag-0b534060) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`projSpace.exists_hodgeTateMap_pointClass_line`](../../PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`exists_isTodaCancellation_etaClass`](../../ProjectiveLine/TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-9b147cec) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`pull_mk₀_comp_contractionPow_one_eq_pull_extClass_oneSubMu`](../../PointClass/ProjectiveNonvanishing.lean/06-pull_mk0_comp_contractionPow_one_eq_pull_extClass_oneSubMu.md#frag-a5e7d597) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.exists_hodgeTateMap_pointClass_line`](../../PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`isPrimitiveRoot_tateRoot_tateGen`](../../ProjectiveLine/ChernClass.lean/12-isPrimitiveRoot_tateRoot_tateGen.md#frag-0b534060) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`exists_isTodaCancellation_etaClass`](../../ProjectiveLine/TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-9b147cec) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`IdealFamily.constToZeros_zsmul_mk`](../../TorsionTheories.lean/42-IdealFamily.constToZeros_zsmul_mk.md#frag-c4d77942) · `src/Lib/Cohomology/TorsionTheories.lean`
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 87317ad91f0d
 ## 1 · `freeAb.desc_of` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dfdac0f02d80 noted=dfdac0f02d80 -->

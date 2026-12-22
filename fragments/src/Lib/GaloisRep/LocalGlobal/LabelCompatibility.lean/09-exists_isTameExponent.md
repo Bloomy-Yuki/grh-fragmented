@@ -51,10 +51,10 @@ content_hash: 833e233a5e18
 - [`inertia_pow_smul_div`](../../../ClassField/Places/TameInertia.lean/05-inertia_pow_smul_div.md#frag-40cfdbff) · `src/Lib/ClassField/Places/TameInertia.lean`
 
 **Used by:**
-- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`New.GaloisRep.Attached.isLabelledAt`](15-New.GaloisRep.Attached.isLabelledAt.md#frag-485900e2)
-- [`IsRepOfType.exists_inertia_isRoot_charpoly`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/14-IsRepOfType.exists_inertia_isRoot_charpoly.md#frag-7d8f09e6) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`exists_isInertiaSpectrum_chosenPlace`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/07-exists_isInertiaSpectrum_chosenPlace.md#frag-fdaea98e) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsRepOfType.exists_inertia_isRoot_charpoly`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/14-IsRepOfType.exists_inertia_isRoot_charpoly.md#frag-7d8f09e6) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 <!-- /frag:links -->
 
 <a id="frag-8224c07c"></a>

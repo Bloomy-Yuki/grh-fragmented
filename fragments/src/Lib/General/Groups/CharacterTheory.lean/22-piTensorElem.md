@@ -40,23 +40,23 @@ content_hash: 6c0bd2aa8725
 
 **Used by:**
 - [`asAlgebraHom_piTensorElem_mulSingle`](23-asAlgebraHom_piTensorElem_mulSingle.md#frag-015a2834)
-- [`HasAmplitudeBlocks.hilbertSchmidtNorm_one_sub_piTensorElem_comp_sq_le`](../../../../New/Spanning/Unfolding/Moments.lean/39-HasAmplitudeBlocks.hilbertSchmidtNorm_one_sub_piTensorElem_c.md#frag-26446017) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`piTensorElem_mul_eq_zero`](25-piTensorElem_mul_eq_zero-and-2-more.md#frag-6146bbdc)
-- [`hyperplaneSum_mul_e₀`](../../../../New/UpperBound/Objects/LabelsAndIndexTypes.lean/27-hyperplaneSum_mul_e0.md#frag-71d07036) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
-- [`tupleIdem`](../../../LocalGL/Green/LabelCharacters.lean/18-tupleIdem.md#frag-7bc4aa60) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`piTensorElem`](26-piTensorElem.md#frag-b2dd8ff6)
-- [`levelRepresentation_goodIdempotentAbove_eq`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/13-levelRepresentation_goodIdempotentAbove_eq.md#frag-b5b411c1) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`bad_types_rare`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/15-bad_types_rare.md#frag-bdc2419c) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
 - [`piTensorElem_apply_eq_zero`](24-piTensorElem_apply_eq_zero.md#frag-d573be70)
+- [`piTensorElem_mul_eq_zero`](25-piTensorElem_mul_eq_zero-and-2-more.md#frag-6146bbdc)
+- [`piTensorElem`](26-piTensorElem.md#frag-b2dd8ff6)
+- [`tupleIdem`](../../../LocalGL/Green/LabelCharacters.lean/18-tupleIdem.md#frag-7bc4aa60) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`sum_formAction_mulSingle_eq_zero`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/74-sum_formAction_mulSingle_eq_zero.md#frag-dc336895) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp`](../../../../New/Spanning/Unfolding/Moments.lean/40-HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp.md#frag-dd00240e) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`levelRepresentation_goodIdempotentAbove_eq`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/13-levelRepresentation_goodIdempotentAbove_eq.md#frag-c86aba5f) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`bad_types_rare`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/15-bad_types_rare.md#frag-bdc2419c) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`HasAmplitudeBlocks.hilbertSchmidtNorm_one_sub_piTensorElem_comp_sq_le`](../../../../New/Spanning/Unfolding/Moments.lean/39-HasAmplitudeBlocks.hilbertSchmidtNorm_one_sub_piTensorElem_c.md#frag-26446017) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp`](../../../../New/Spanning/Unfolding/Moments.lean/40-HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp.md#frag-e235d8ec) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`hyperplaneSum_mul_e₀`](../../../../New/UpperBound/Objects/LabelsAndIndexTypes.lean/27-hyperplaneSum_mul_e0.md#frag-71d07036) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 <!-- /frag:links -->
 
 <a id="frag-53c74758"></a>
 ## 1 · `piTensorElem` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a26de0f8d26c noted=a26de0f8d26c -->

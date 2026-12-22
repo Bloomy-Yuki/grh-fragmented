@@ -50,7 +50,7 @@ content_hash: 8de834fe92f8
 ## 1 · `reducedOrder_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0ba174999eac noted=0ba174999eac -->

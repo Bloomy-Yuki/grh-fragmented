@@ -45,8 +45,8 @@ content_hash: 7639038e609b
 - [`weylGauge_smul`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/06-weylGauge_smul-and-2-more.md#frag-9292e17d) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 
 **Used by:**
-- [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](../../Divisibility/ValuationAtNonSplitPrimes.lean/33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-5150dffc) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`schrodingerOpAt_directDatum_mem_raises`](../../Divisibility/ValuationAtLevel.lean/05-schrodingerOpAt_directDatum_mem_raises.md#frag-ceb83925) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](../../Divisibility/ValuationAtNonSplitPrimes.lean/33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-5150dffc) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`smul_mem_raises_of_dvd`](13-smul_mem_raises_of_dvd.md#frag-fe7ce6a7)
 <!-- /frag:links -->
 

@@ -54,7 +54,7 @@ content_hash: 27c1022b7e97
 ## 1 · `HasBoundedIncrements.frobPower_mul_slope_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0b300c2b3f9c noted=0b300c2b3f9c -->

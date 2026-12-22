@@ -55,7 +55,7 @@
 | 43 | [`exists_eq_evalGL`](43-exists_eq_evalGL.md) | lemma | 1115–1124 | — | — | ⬜ | *not described yet* |
 | 44 | [`classInner_evalGL_prod`](44-classInner_evalGL_prod.md) | lemma | 1127–1209 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [BesselGroups.lean](../../../General/Groups/BesselGroups.lean/README.md) · [CharacterTheory.lean](../../../General/Groups/CharacterTheory.lean/README.md)
+**Uses files:** [`src/Lib/General/Groups/BesselGroups.lean`](../../../General/Groups/BesselGroups.lean/README.md) · [`src/Lib/General/Groups/CharacterTheory.lean`](../../../General/Groups/CharacterTheory.lean/README.md)
 
-**Used by files:** [CuspidalFunctions.lean](../CuspidalFunctions.lean/README.md) · [CosetRootChoice.lean](../../Shintani/CosetRootChoice.lean/README.md) · [Edges.lean](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/README.md)
+**Used by files:** [`src/Lib/LocalGL/Green/CuspidalFunctions.lean`](../CuspidalFunctions.lean/README.md) · [`src/Lib/LocalGL/Shintani/CosetRootChoice.lean`](../../Shintani/CosetRootChoice.lean/README.md) · [`src/New/UpperBound/ElementaryDivisors/Edges.lean`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/README.md)
 <!-- /frag:index -->

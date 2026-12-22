@@ -39,10 +39,10 @@ content_hash: a5bc1fd0ca20
 - [`entireL`](../../General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-7fc41bb9) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
-- [`New.LFunction_ne_zero_of_primeRemainder_le`](../../../New/Reduction/Zeros/Criterion.lean/02-New.LFunction_ne_zero_of_primeRemainder_le.md#frag-2ad71cf0) · `src/New/Reduction/Zeros/Criterion.lean`
-- [`analyticAt_logDerivMean_of_one_le_re`](../../../New/Reduction/Zeros/PrimeError.lean/10-re_logDerivMean_one-and-1-more.md#frag-2ca1f141) · `src/New/Reduction/Zeros/PrimeError.lean`
 - [`analyticOrderAt_entireL_ne_top`](10-tendsto_sub_mul_of_continuousAt-and-2-more.md#frag-2db4520e)
 - [`eventually_le_norm_regularL`](../PrimeNumberTheorem/ZeroFreeRegion.lean/02-eventually_le_norm_regularL.md#frag-9deb8c73) · `src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`
+- [`New.LFunction_ne_zero_of_primeRemainder_le`](../../../New/Reduction/Zeros/Criterion.lean/02-New.LFunction_ne_zero_of_primeRemainder_le.md#frag-2ad71cf0) · `src/New/Reduction/Zeros/Criterion.lean`
+- [`analyticAt_logDerivMean_of_one_le_re`](../../../New/Reduction/Zeros/PrimeError.lean/10-re_logDerivMean_one-and-1-more.md#frag-2ca1f141) · `src/New/Reduction/Zeros/PrimeError.lean`
 <!-- /frag:links -->
 
 <a id="frag-835e7d96"></a>

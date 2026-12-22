@@ -45,17 +45,17 @@ content_hash: 006d9dc4e897
 
 **Used by:**
 - [`isCommutingHeckeFamily_of_isLocalRetraction`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/21-isCommutingHeckeFamily_of_isLocalRetraction.md#frag-48c7d831) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
-- [`formsOfLevel_le_of_eigensystem`](../../../GaloisRep/TaylorWiles.lean/19-formsOfLevel_le_of_eigensystem.md#frag-a6942502) · `src/Lib/GaloisRep/TaylorWiles.lean`
-- [`heckeSplit_comm`](15-heckeSplit_comm.md#frag-afdcf7fd)
-- [`heckeSplit_comm_of_atPlace_mem`](11-heckeSplit_comm_of_atPlace_mem.md#frag-c06d6b67)
 - [`IsEigenform.of_mem_cyclicSpan`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/07-IsEigenform.of_mem_cyclicSpan.md#frag-f3a366b9) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`formsOfLevel_le_of_eigensystem`](../../../GaloisRep/TaylorWiles.lean/19-formsOfLevel_le_of_eigensystem.md#frag-a6942502) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`heckeSplit_comm_of_atPlace_mem`](11-heckeSplit_comm_of_atPlace_mem.md#frag-c06d6b67)
+- [`heckeSplit_comm`](15-heckeSplit_comm.md#frag-afdcf7fd)
 <!-- /frag:links -->
 
 <a id="frag-c60d76a0"></a>
 ## 1 · `heckeSplit_comm_of_trivialOn` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=411978946542 noted=411978946542 -->

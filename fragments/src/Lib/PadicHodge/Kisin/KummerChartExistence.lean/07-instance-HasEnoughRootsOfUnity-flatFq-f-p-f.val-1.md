@@ -46,7 +46,7 @@ content_hash: 0e8e7514703c
 ## 1 · `instance : HasEnoughRootsOfUnity (flatFq f) (p ^ f.val - 1)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4db0592e4ad6 noted=4db0592e4ad6 -->

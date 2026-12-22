@@ -54,20 +54,20 @@ content_hash: 7e91ba57fc41
 - [`charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
-- [`descentsVanish_of_hyperplaneSumsAnnihilate`](81-descentsVanish_of_hyperplaneSumsAnnihilate.md#frag-1e49737f)
-- [`descentPairing_translatedBlockFn_eq_zero`](70-descentPairing_translatedBlockFn_eq_zero.md#frag-50e10f59)
-- [`descentPairing_levelTranslate`](67-descentPairing_levelTranslate.md#frag-787be0cc)
-- [`descentPairing_eq_zero_of_not_hasIntegralBlockRatio`](80-descentPairing_eq_zero_of_not_hasIntegralBlockRatio.md#frag-79ae7b0d)
-- [`eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio`](72-eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio.md#frag-bf911697)
 - [`descentPairing_apply`](63-descentPairing_apply.md#frag-dc7d470a)
 - [`descentPairing_translate`](66-descentPairing_translate.md#frag-f4bf540a)
+- [`descentPairing_levelTranslate`](67-descentPairing_levelTranslate.md#frag-787be0cc)
+- [`descentPairing_translatedBlockFn_eq_zero`](70-descentPairing_translatedBlockFn_eq_zero.md#frag-7ab9c3e6)
+- [`eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio`](72-eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio.md#frag-bf911697)
+- [`descentPairing_eq_zero_of_not_hasIntegralBlockRatio`](80-descentPairing_eq_zero_of_not_hasIntegralBlockRatio.md#frag-79ae7b0d)
+- [`descentsVanish_of_hyperplaneSumsAnnihilate`](81-descentsVanish_of_hyperplaneSumsAnnihilate.md#frag-1e49737f)
 <!-- /frag:links -->
 
 <a id="frag-7017777c"></a>
 ## 1 · `descentPairing` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3e73d1170f20 noted=3e73d1170f20 -->

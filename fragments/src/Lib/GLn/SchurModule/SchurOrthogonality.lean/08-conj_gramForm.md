@@ -42,16 +42,16 @@ content_hash: a5088e4204bb
 - [`weylGramOver_posDef`](../WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 
 **Used by:**
-- [`vectorKernel_equivariant`](../../../../New/Determinant/Norms/VectorKernel.lean/06-vectorKernel_equivariant.md#frag-143fcf07) · `src/New/Determinant/Norms/VectorKernel.lean`
 - [`star_ofAlgForm`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/19-star_ofAlgForm.md#frag-7522eef0) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
 - [`gramForm_vectorKernel_left`](../../../../New/Determinant/Norms/VectorKernel.lean/05-gramForm_vectorKernel_left.md#frag-bb94226d) · `src/New/Determinant/Norms/VectorKernel.lean`
+- [`vectorKernel_equivariant`](../../../../New/Determinant/Norms/VectorKernel.lean/06-vectorKernel_equivariant.md#frag-143fcf07) · `src/New/Determinant/Norms/VectorKernel.lean`
 <!-- /frag:links -->
 
 <a id="frag-4ec67276"></a>
 ## 1 · `conj_gramForm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bcfd1c6ebff1 noted=bcfd1c6ebff1 -->

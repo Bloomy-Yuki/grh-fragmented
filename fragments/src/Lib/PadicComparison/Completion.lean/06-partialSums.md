@@ -45,7 +45,7 @@ content_hash: e0fd5a9ee5e5
 ## 1 · `partialSums` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=877cd835e117 noted=877cd835e117 -->

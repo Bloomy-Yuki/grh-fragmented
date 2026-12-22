@@ -44,16 +44,16 @@ content_hash: b209da270f41
 
 **Used by:**
 - [`exists_derivative_dvd_p_pow`](../KummerChartDeRham.lean/06-exists_derivative_dvd_p_pow.md#frag-48c69eab) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
-- [`isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt`](../../../../New/Congruences/Lifting/ExponentLattices.lean/10-isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt.md#frag-a3fe2aac) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`exists_isDepthStep`](../../../../New/Congruences/Lifting/ExponentLattices.lean/08-exists_isDepthStep.md#frag-d9c8b1ee) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`phiInvToBdR_mem_hodgeFil_one_iff`](../KummerChartDeRham.lean/15-smul_phiInvToBdR-and-2-more.md#frag-ed7d7e2b) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`exists_isDepthStep`](../../../../New/Congruences/Lifting/ExponentLattices.lean/08-exists_isDepthStep.md#frag-d9c8b1ee) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt`](../../../../New/Congruences/Lifting/ExponentLattices.lean/10-isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt.md#frag-a3fe2aac) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-b37b3564"></a>
 ## 1 · `KummerChart.thetaPhiInv_phi_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b07e377fabae noted=b07e377fabae -->

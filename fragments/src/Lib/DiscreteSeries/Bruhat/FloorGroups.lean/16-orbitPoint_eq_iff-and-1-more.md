@@ -48,16 +48,16 @@ content_hash: 3021a052325d
 
 **Used by:**
 - [`mem_partialUnitriangularGroup_succ_iff`](17-mem_partialUnitriangularGroup_succ_iff.md#frag-47745304)
-- [`IsCommonBound.depth_le`](../../../../New/Spanning/Frames/Depth.lean/08-IsCommonBound.depth_le.md#frag-5253a76a) · `src/New/Spanning/Frames/Depth.lean`
-- [`mul_heisenbergElem`](../FloorMeasures.lean/05-mul_heisenbergElem.md#frag-5ac033ef) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`Gauge.partialCorrelation_mul_eq_integral_sectionPoint`](../../../../New/Spanning/Frames/Gains.lean/20-Gauge.partialCorrelation_mul_eq_integral_sectionPoint.md#frag-5cca99ff) · `src/New/Spanning/Frames/Gains.lean`
-- [`frameGram_diag_mul`](../../../../New/Spanning/Frames/Densities.lean/07-frameGram_diag_mul.md#frag-6c0bc192) · `src/New/Spanning/Frames/Densities.lean`
-- [`simpleRootSum_conj_heisenbergElem`](../FloorMeasures.lean/23-simpleRootSum_conj_heisenbergElem.md#frag-79f17eaf) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`frameGram_eq_form_orbitPoint`](34-weylElem_update-and-7-more.md#frag-89bd9c78)
 - [`inv_mul_mem_of_orbitPoint_eq`](18-inv_mul_mem_of_orbitPoint_eq.md#frag-8c72e192)
-- [`floorForm_top_eq_integral_floorQuadric`](../../../../New/Spanning/Frames/TopFloor.lean/21-floorForm_top_eq_integral_floorQuadric.md#frag-93409f3e) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`exists_section_orbitPoint`](../../../../New/Spanning/Frames/TopFloor.lean/18-exists_section_orbitPoint.md#frag-9f421b50) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`frameGram_eq_form_orbitPoint`](34-weylElem_update-and-7-more.md#frag-89bd9c78)
+- [`mul_heisenbergElem`](../FloorMeasures.lean/05-mul_heisenbergElem.md#frag-5ac033ef) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`simpleRootSum_conj_heisenbergElem`](../FloorMeasures.lean/23-simpleRootSum_conj_heisenbergElem.md#frag-79f17eaf) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`orbitPoint_topEichler`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/20-orbitPoint_topEichler.md#frag-dfcdf1f7) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`frameGram_diag_mul`](../../../../New/Spanning/Frames/Densities.lean/07-frameGram_diag_mul.md#frag-6c0bc192) · `src/New/Spanning/Frames/Densities.lean`
+- [`IsCommonBound.depth_le`](../../../../New/Spanning/Frames/Depth.lean/08-IsCommonBound.depth_le.md#frag-5253a76a) · `src/New/Spanning/Frames/Depth.lean`
+- [`Gauge.partialCorrelation_mul_eq_integral_sectionPoint`](../../../../New/Spanning/Frames/Gains.lean/20-Gauge.partialCorrelation_mul_eq_integral_sectionPoint.md#frag-5cca99ff) · `src/New/Spanning/Frames/Gains.lean`
+- [`exists_section_orbitPoint`](../../../../New/Spanning/Frames/TopFloor.lean/18-exists_section_orbitPoint.md#frag-9f421b50) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`floorForm_top_eq_integral_floorQuadric`](../../../../New/Spanning/Frames/TopFloor.lean/21-floorForm_top_eq_integral_floorQuadric.md#frag-93409f3e) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`leadingMinor_submatrix_mul_of_mem_partialUnitriangularGroup`](35-leadingMinor_submatrix_mul_of_mem_partialUnitriangularGroup.md#frag-437a0357)
 <!-- /frag:links -->
 

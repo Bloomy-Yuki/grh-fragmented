@@ -39,17 +39,17 @@ content_hash: 6941e44e04bf
 - [`ne_zero_of_tame_root`, `smul_root_eq_ratio_mul`](04-ne_zero_of_tame_root-and-1-more.md#frag-aede1045)
 
 **Used by:**
-- [`map_eq_pow_of_smul_div_eq`](11-map_eq_pow_of_smul_div_eq.md#frag-1e23eb00)
 - [`exists_isTameUnit`](../../Local/ArtinMap.lean/38-exists_isTameUnit.md#frag-546a88f7) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`exists_isTameExponent`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/09-exists_isTameExponent.md#frag-67342b57) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`map_eq_pow_of_smul_div_eq`](11-map_eq_pow_of_smul_div_eq.md#frag-1e23eb00)
 - [`IsLocalGalois.stabilizer_le_ker_of_pow_eq_one`](12-IsLocalGalois.stabilizer_le_ker_of_pow_eq_one.md#frag-d024593d)
+- [`exists_isTameExponent`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/09-exists_isTameExponent.md#frag-67342b57) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 <!-- /frag:links -->
 
 <a id="frag-40cfdbff"></a>
 ## 1 · `inertia_pow_smul_div` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b24701fff994 noted=b24701fff994 -->

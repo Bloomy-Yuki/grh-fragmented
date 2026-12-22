@@ -38,15 +38,15 @@ content_hash: f921abc4b844
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`pairOccursInColumnsAt_succ_of_agree`](51-pairOccursInColumnsAt_succ_of_agree.md#frag-361df716)
 - [`pairOccursAt_succ`](40-pairOccursAt_succ.md#frag-8e52752f)
+- [`pairOccursInColumnsAt_succ_of_agree`](51-pairOccursInColumnsAt_succ_of_agree.md#frag-361df716)
 <!-- /frag:links -->
 
 <a id="frag-5fb7f508"></a>
 ## 1 · `dotProduct_cons_zero_init` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c0892f3d7c68 noted=c0892f3d7c68 -->

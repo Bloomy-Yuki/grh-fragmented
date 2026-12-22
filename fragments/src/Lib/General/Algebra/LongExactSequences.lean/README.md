@@ -42,7 +42,7 @@
 | 30 | [`piAbFunctor.lift`](30-piAbFunctor.lift.md) | def | 579–585 | — | — | ⬜ | *not described yet* |
 | 31 | [`H.pi_bijective`](31-H.pi_bijective.md) | lemma | 588–616 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../../../Cohomology/Etale/Basic.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Etale/Basic.lean`](../../../Cohomology/Etale/Basic.lean/README.md)
 
-**Used by files:** [BijectiveComparisons.lean](../../../Cohomology/Etale/BijectiveComparisons.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/Etale/BijectiveComparisons.lean`](../../../Cohomology/Etale/BijectiveComparisons.lean/README.md)
 <!-- /frag:index -->

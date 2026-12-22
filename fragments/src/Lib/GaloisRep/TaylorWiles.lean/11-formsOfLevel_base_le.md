@@ -44,9 +44,9 @@ content_hash: 8fc2a52733b9
 - [`levelSpace_anti`](../../Adelic/Hecke/Basic.lean/14-heckeFun_eq_sum_toFinset-and-2-more.md#frag-0edd7c92) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
+- [`exists_diagOp_mem_ellIntegralForms`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/16-exists_diagOp_mem_ellIntegralForms.md#frag-96ac21bb) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
 - [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-3118872d) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`diagOp_typeProjection_eq_zero_of_mem_span`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/32-diagOp_typeProjection_eq_zero_of_mem_span.md#frag-32e09be8) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`exists_diagOp_mem_ellIntegralForms`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/16-exists_diagOp_mem_ellIntegralForms.md#frag-96ac21bb) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
 - [`heckeAction_mul_norm_mul_eq_zero`](../../../New/Congruences/FirstOrder/TiedTraces.lean/33-heckeAction_mul_norm_mul_eq_zero.md#frag-da9d9237) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: 8fc2a52733b9
 ## 1 · `formsOfLevel_base_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=789eb2261d64 noted=789eb2261d64 -->

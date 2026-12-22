@@ -40,23 +40,23 @@ content_hash: 8c02475dff5e
 - [`absIntegrallyClosedSubrings`](02-absIntegrallyClosedSubrings.md#frag-7bad13d0)
 
 **Used by:**
-- [`absIntegrallyClosedSubrings.IsSplitting.exists_map_eq_and_map_eq`](29-absIntegrallyClosedSubrings.IsSplitting.exists_map_eq_and_ma.md#frag-6672bd02)
+- [`absIntegrallyClosedSubrings.IsSplitting.left_le`, `absIntegrallyClosedSubrings.IsSplitting.right_le`](24-absIntegrallyClosedSubrings.IsSplitting.left_le-and-1-more.md#frag-ed81eafd)
 - [`absIntegrallyClosedSubrings.IsSplitting.inf_eq`](25-absIntegrallyClosedSubrings.IsSplitting.inf_eq.md#frag-82e89d7a)
-- [`absIntegrallyClosedSubrings.IsSplitting.right_le`, `absIntegrallyClosedSubrings.IsSplitting.left_le`](24-absIntegrallyClosedSubrings.IsSplitting.left_le-and-1-more.md#frag-890d7488)
 - [`absIntegrallyClosedSubrings.IsSplitting.mem_range_comap_or`](26-absIntegrallyClosedSubrings.IsSplitting.mem_range_comap_or.md#frag-8955aaa1)
-- [`absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietorisExact`](30-absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietor.md#frag-899d9e0e)
 - [`absIntegrallyClosedSubrings.isSplitting_of_integralClosureAdjoin`](27-absIntegrallyClosedSubrings.isSplitting_of_integralClosureAd.md#frag-988fecac)
-- [`New.Variety.ResiduePlace.isCohomDense_placesFiniteOn_sup_of_isSplitting`](../Theorem.lean/11-New.Variety.ResiduePlace.isCohomDense_placesFiniteOn_sup_of_.md#frag-bf6c3e8b) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`absIntegrallyClosedSubrings.IsSplitting.eq_zero_of_map_eq_zero`](28-absIntegrallyClosedSubrings.IsSplitting.eq_zero_of_map_eq_ze.md#frag-d3fc59d7)
-- [`New.Variety.ResiduePlace.exists_locConstClass_eq_of_isSplitting`](../Theorem.lean/12-New.Variety.ResiduePlace.exists_locConstClass_eq_of_isSplitt.md#frag-d9fc25d6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`absIntegrallyClosedSubrings.IsSplitting.exists_map_eq_and_map_eq`](29-absIntegrallyClosedSubrings.IsSplitting.exists_map_eq_and_ma.md#frag-6672bd02)
+- [`absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietorisExact`](30-absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietor.md#frag-899d9e0e)
 - [`New.Variety.ResiduePlace.placesFiniteOn_eq_inf_of_isSplitting`](../Theorem.lean/10-New.Variety.ResiduePlace.placesFiniteOn_eq_inf_of_isSplittin.md#frag-f2046105) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.isCohomDense_placesFiniteOn_sup_of_isSplitting`](../Theorem.lean/11-New.Variety.ResiduePlace.isCohomDense_placesFiniteOn_sup_of_.md#frag-bf6c3e8b) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.exists_locConstClass_eq_of_isSplitting`](../Theorem.lean/12-New.Variety.ResiduePlace.exists_locConstClass_eq_of_isSplitt.md#frag-d9fc25d6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-d3af5e88"></a>
 ## 1 · `absIntegrallyClosedSubrings.IsSplitting` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5e3de8d616c5 noted=5e3de8d616c5 -->

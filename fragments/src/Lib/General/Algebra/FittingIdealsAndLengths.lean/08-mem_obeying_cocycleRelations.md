@@ -41,17 +41,17 @@ content_hash: 5c6debda9afe
 - [`mem_obeying`](06-relLength_bot-and-6-more.md#frag-e693aef7)
 
 **Used by:**
-- [`mem_ribetCocycles`](../../../../New/Congruences/LocalLoss/Basic.lean/14-mem_ribetCocycles.md#frag-166940fa) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`mem_selmerModule_iff`](../../../ClassField/GaloisCohomology/TameSelmerCocycles.lean/02-mem_selmerModule_iff.md#frag-76240ec2) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
-- [`ribetCocycles.mem_selmerModule`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/11-ribetCocycles.mem_selmerModule.md#frag-8eff27cb) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`exists_block_rows`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/24-exists_block_rows.md#frag-92bec63d) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
+- [`ribetCocycles.mem_selmerModule`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/11-ribetCocycles.mem_selmerModule.md#frag-8eff27cb) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`mem_ribetCocycles`](../../../../New/Congruences/LocalLoss/Basic.lean/14-mem_ribetCocycles.md#frag-166940fa) · `src/New/Congruences/LocalLoss/Basic.lean`
 <!-- /frag:links -->
 
 <a id="frag-68b33cca"></a>
 ## 1 · `mem_obeying_cocycleRelations` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eca0c7969c97 noted=eca0c7969c97 -->

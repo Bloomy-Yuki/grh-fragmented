@@ -44,17 +44,17 @@ content_hash: fd492a3c5c1f
 - [`markedTriple`](20-markedTriple.md#frag-2d9c4665)
 
 **Used by:**
-- [`blockOf_smul`](32-blockOf_smul.md#frag-1c47e4f3)
 - [`tripleBlock_mul_of_mem`](27-tripleBlock_mul_of_mem.md#frag-a7d90acc)
-- [`mem_blockOf_self`](31-blockOf_markedTriple-and-1-more.md#frag-b4b9e8e9)
 - [`tripleBlock_mul_conjAtSplit`](28-tripleBlock_mul_conjAtSplit.md#frag-d8e022cf)
+- [`mem_blockOf_self`](31-blockOf_markedTriple-and-1-more.md#frag-b4b9e8e9)
+- [`blockOf_smul`](32-blockOf_smul.md#frag-1c47e4f3)
 <!-- /frag:links -->
 
 <a id="frag-177bab76"></a>
 ## 1 · `mem_tripleBlock` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d8a3c6bcecc6 noted=d8a3c6bcecc6 -->

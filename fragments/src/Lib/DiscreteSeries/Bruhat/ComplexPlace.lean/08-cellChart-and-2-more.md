@@ -45,13 +45,13 @@ content_hash: ab93d6c7b744
 - [`sphereDensity`](../../Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-815ff690) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 
 **Used by:**
-- [`cellChart_mem_floorGroup`, `realFrameGram_cellChart`, `cellChart_top_of_one_le`, `measurable_cellChart`, `measurable_cellDensity`](09-cellChart_top_of_one_le-and-6-more.md#frag-1ad44ebe)
-- [`IsCutBessel.descent_last_entry_of_norm_le_one`](../../../../New/Spanning/Frames/RealBandLimits.lean/07-IsCutBessel.descent_last_entry_of_norm_le_one.md#frag-4892d92f) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`cartan_decomposition`](10-cartan_decomposition.md#frag-4d1998d0)
+- [`cellChart_top_of_one_le`, `cellChart_mem_floorGroup`, `measurable_cellChart`, `realFrameGram_cellChart`, `measurable_cellDensity`](09-cellChart_top_of_one_le-and-6-more.md#frag-c40f1cb0)
+- [`cartan_decomposition`](10-cartan_decomposition.md#frag-e2e83c4a)
 - [`map_orbitPoint_cellLaw_top`](16-map_orbitPoint_cellLaw_top.md#frag-5f2ed321)
-- [`IsCutBessel.continuous_normalizedCellIntegral`](../../../../New/Spanning/Frames/RealBandLimits.lean/03-IsCutBessel.continuous_normalizedCellIntegral.md#frag-663363c1) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`normalizedCellIntegral`](../../../../New/Spanning/Frames/RealBandLimits.lean/02-normalizedCellIntegral.md#frag-97612392) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`IsCutBessel.continuous_normalizedCellIntegral`](../../../../New/Spanning/Frames/RealBandLimits.lean/03-IsCutBessel.continuous_normalizedCellIntegral.md#frag-663363c1) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry`](../../../../New/Spanning/Frames/RealBandLimits.lean/05-IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry.md#frag-de2c8602) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`IsCutBessel.descent_last_entry_of_norm_le_one`](../../../../New/Spanning/Frames/RealBandLimits.lean/07-IsCutBessel.descent_last_entry_of_norm_le_one.md#frag-4892d92f) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`RealPlaceSizes.complexData`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/13-RealPlaceSizes.complexData.md#frag-5f37bb3d) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 <!-- /frag:links -->
 

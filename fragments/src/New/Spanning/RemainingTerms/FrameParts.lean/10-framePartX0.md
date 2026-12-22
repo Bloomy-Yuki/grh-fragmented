@@ -40,28 +40,28 @@ content_hash: b8557932233e
 - [`frameMiddle`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-360c031d) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 
 **Used by:**
-- [`IsLift.exists_conjTranspose_framePartX₀_mul_eq_neg`](21-IsLift.exists_conjTranspose_framePartX0_mul_eq_neg.md#frag-0003450e)
-- [`HasCellRank.sum_norm_sq_sub_mul_inv_lt_one`](24-HasCellRank.sum_norm_sq_sub_mul_inv_lt_one.md#frag-0fc9c49d)
-- [`frameMiddle_translateByClassReps_mul_classCoordX₀`](15-frameMiddle_translateByClassReps_mul_classCoordX0.md#frag-12fb304c)
-- [`IsFrameSet.encard_le_of_le_termLattice`](../FramesOverLattice.lean/16-IsFrameSet.encard_le_of_le_termLattice.md#frag-1a36d844) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
-- [`HasCellRank.exists_framePartX₀_sub_eq`](25-HasCellRank.exists_framePartX0_sub_eq.md#frag-29634c25)
-- [`IsFrameSet.encard_le_of_framePartX₀_eq`](../FramesOverLattice.lean/14-IsFrameSet.encard_le_of_framePartX0_eq.md#frag-2d51bfca) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
-- [`IsFrameSet.encard_le_of_sharedVectors_eq`](../FramesOverLattice.lean/13-IsFrameSet.encard_le_of_sharedVectors_eq.md#frag-2dacd9ef) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 - [`apply_inr_besselFrame_eq`](12-apply_inr_besselFrame_eq.md#frag-4065b14c)
-- [`IsFrameSet.encard_le_of_conjTranspose_mul_eq`](../FramesOverLattice.lean/15-IsFrameSet.encard_le_of_conjTranspose_mul_eq.md#frag-4a0c0b94) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
-- [`exists_frameImage_mul_eq_of_sub_mem`](../FramesOverLattice.lean/12-exists_frameImage_mul_eq_of_sub_mem.md#frag-4cea36fa) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
-- [`HasCellRank.exists_framePartX₀_mul_eq_of_sub_mem`](26-HasCellRank.exists_framePartX0_mul_eq_of_sub_mem.md#frag-523df16b)
-- [`exists_isLift`](18-exists_isLift.md#frag-6519d064)
 - [`exists_framePartX₀_mul_eq_sub_smul`](13-exists_framePartX0_mul_eq_sub_smul.md#frag-86a9fa7c)
-- [`IsLift`](17-IsLift.md#frag-89cfd7e4)
+- [`frameMiddle_translateByClassReps_mul_classCoordX₀`](15-frameMiddle_translateByClassReps_mul_classCoordX0.md#frag-12fb304c)
 - [`col_framePartX₀_sub_mem`](16-col_framePartX0_sub_mem.md#frag-95c6b0b7)
+- [`IsLift`](17-IsLift.md#frag-89cfd7e4)
+- [`exists_isLift`](18-exists_isLift.md#frag-6519d064)
+- [`IsLift.exists_conjTranspose_framePartX₀_mul_eq_neg`](21-IsLift.exists_conjTranspose_framePartX0_mul_eq_neg.md#frag-2d1fd0f0)
+- [`HasCellRank.sum_norm_sq_sub_mul_inv_lt_one`](24-HasCellRank.sum_norm_sq_sub_mul_inv_lt_one.md#frag-c611b733)
+- [`HasCellRank.exists_framePartX₀_sub_eq`](25-HasCellRank.exists_framePartX0_sub_eq.md#frag-54532780)
+- [`HasCellRank.exists_framePartX₀_mul_eq_of_sub_mem`](26-HasCellRank.exists_framePartX0_mul_eq_of_sub_mem.md#frag-d18efc4c)
+- [`exists_frameImage_mul_eq_of_sub_mem`](../FramesOverLattice.lean/12-exists_frameImage_mul_eq_of_sub_mem.md#frag-4cea36fa) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`IsFrameSet.encard_le_of_sharedVectors_eq`](../FramesOverLattice.lean/13-IsFrameSet.encard_le_of_sharedVectors_eq.md#frag-2dacd9ef) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`IsFrameSet.encard_le_of_framePartX₀_eq`](../FramesOverLattice.lean/14-IsFrameSet.encard_le_of_framePartX0_eq.md#frag-2d51bfca) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`IsFrameSet.encard_le_of_conjTranspose_mul_eq`](../FramesOverLattice.lean/15-IsFrameSet.encard_le_of_conjTranspose_mul_eq.md#frag-4a0c0b94) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`IsFrameSet.encard_le_of_le_termLattice`](../FramesOverLattice.lean/16-IsFrameSet.encard_le_of_le_termLattice.md#frag-1a36d844) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-ddd059eb"></a>
 ## 1 · `framePartX₀` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7213f16c1457 noted=7213f16c1457 -->

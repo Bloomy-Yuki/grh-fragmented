@@ -39,23 +39,23 @@ content_hash: 62e9a01dc6fe
 - [`QZ`, `QZ.fracRep`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
-- [`sum_floorDiff`](03-sum_floorDiff.md#frag-08ac2890)
-- [`derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacobiFamily`](../Kolyvagin/DerivativeCocycles.lean/36-derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacob.md#frag-14ebef7a) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`IsJacobiFamily`](09-IsJacobiFamily.md#frag-339700a2)
 - [`nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob`](../Kolyvagin/DerivativeCocycles.lean/32-nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob.md#frag-33d5ee42) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`nsmul_component_eq_zero`](../Kolyvagin/ReciprocityComponentBounds.lean/24-nsmul_component_eq_zero.md#frag-55df35f3) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacobiFamily`](../Kolyvagin/DerivativeCocycles.lean/36-derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacob.md#frag-14ebef7a) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`exists_isKolyvaginSystem`](../Kolyvagin/DerivativeCocycles.lean/39-exists_isKolyvaginSystem.md#frag-71c69f44) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`sum_floorDiff_dvd`](../Kolyvagin/ReciprocityComponentBounds.lean/22-sum_floorDiff_dvd.md#frag-aa21ca48) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`nsmul_component_eq_zero`](../Kolyvagin/ReciprocityComponentBounds.lean/24-nsmul_component_eq_zero.md#frag-55df35f3) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`exists_detecting_points_component`](../Kolyvagin/ReciprocityComponentBounds.lean/44-exists_detecting_points_component.md#frag-c58e93ac) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`sum_floorDiff`](03-sum_floorDiff.md#frag-1d666c8e)
+- [`isOfFinAddOrder_distribution`](08-isOfFinAddOrder_distribution.md#frag-f7411d57)
+- [`IsJacobiFamily`](09-IsJacobiFamily.md#frag-339700a2)
 - [`exists_isJacobiFamily`](15-exists_isJacobiFamily.md#frag-dd4ee4f3)
-- [`isOfFinAddOrder_distribution`](08-isOfFinAddOrder_distribution.md#frag-e76fd161)
 <!-- /frag:links -->
 
 <a id="frag-d994fe55"></a>
 ## 1 · `floorDiff` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=05341dfa43d1 noted=05341dfa43d1 -->

@@ -61,7 +61,7 @@ content_hash: 54ef6c844b5c
 ## 1 · `IsVacuumExpansion` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4a597c910323 noted=4a597c910323 -->

@@ -43,11 +43,11 @@ content_hash: c570f661be07
 - [`algebraMap_mem_hodgeFil_iff_xi_pow_dvd`](13-algebraMap_mem_hodgeFil_iff_xi_pow_dvd.md#frag-e2a787a6)
 
 **Used by:**
-- [`coe_mem_hodgeFil_iff`](15-coe_mem_hodgeFil_iff.md#frag-903386e2)
 - [`pow_smul_mem_range_BPlus`](../Crystalline/FixedRatios.lean/02-pow_smul_mem_range_BPlus.md#frag-a891ec03) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
-- [`exists_span_formsOfType_mod_pred`](../Kisin/Modules.lean/42-exists_span_formsOfType_mod_pred.md#frag-aa73e5ea) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`phiInvToBdR_mem_hodgeFil_one_iff`](../Kisin/KummerChartDeRham.lean/15-smul_phiInvToBdR-and-2-more.md#frag-ed7d7e2b) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`mul_mem_hodgeFil_iff_of_not_frobE_dvd`](../Kisin/KummerChartDeRham.lean/16-mul_mem_hodgeFil_iff_of_not_frobE_dvd.md#frag-f4a1b4e5) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`exists_span_formsOfType_mod_pred`](../Kisin/Modules.lean/42-exists_span_formsOfType_mod_pred.md#frag-aa73e5ea) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`coe_mem_hodgeFil_iff`](15-coe_mem_hodgeFil_iff.md#frag-903386e2)
 - [`exists_sub_sum_smul_mem_withOrders_raiseOrder`](../../../New/Congruences/Lifting/HodgeExpansion.lean/27-exists_sub_sum_smul_mem_withOrders_raiseOrder.md#frag-f8fbc67f) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: c570f661be07
 ## 1 · `algebraMap_mem_hodgeFil_one_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a8ceec0b4d9a noted=a8ceec0b4d9a -->

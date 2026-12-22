@@ -41,9 +41,9 @@ content_hash: dc2783a213c8
 - [`exists_dvd_algebraMap_sub`](59-exists_dvd_algebraMap_sub.md#frag-35bc1d09)
 
 **Used by:**
-- [`forall_ψf_mul_eq_one_iff`](../StrongApproximation.lean/11-forall_-f_mul_eq_one_iff.md#frag-0043484b) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
-- [`adeleNorm_mem_Ô`](../IdeleModulus.lean/26-adeleNorm_mem_O.md#frag-0fa8be78) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`denseRange_algebraMap_finAdele`](61-denseRange_algebraMap_finAdele.md#frag-51204a95)
+- [`adeleNorm_mem_Ô`](../IdeleModulus.lean/26-adeleNorm_mem_O.md#frag-0fa8be78) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
+- [`forall_ψf_mul_eq_one_iff`](../StrongApproximation.lean/11-forall_-f_mul_eq_one_iff.md#frag-0043484b) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`ψf_unit_mul_eq_one_iff`](../../../Shimura/ThetaModuli/PELThetaTori.lean/14-f_unit_mul_eq_one_iff.md#frag-b6e128ce) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 <!-- /frag:links -->
 

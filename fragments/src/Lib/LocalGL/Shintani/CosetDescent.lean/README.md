@@ -38,7 +38,7 @@
 | 26 | [`exists_torus_induced_descendsTo`](26-exists_torus_induced_descendsTo.md) | lemma | 760–816 | — | — | ⬜ | *not described yet* |
 | 27 | [`exists_lift_brauerLift`](27-exists_lift_brauerLift.md) | lemma | 819–885 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ComponentsAndBlockSums.lean](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/README.md) · [CuspidalFunctions.lean](../../Green/CuspidalFunctions.lean/README.md) · [CosetRootChoice.lean](../CosetRootChoice.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/README.md) · [`src/Lib/LocalGL/Green/CuspidalFunctions.lean`](../../Green/CuspidalFunctions.lean/README.md) · [`src/Lib/LocalGL/Shintani/CosetRootChoice.lean`](../CosetRootChoice.lean/README.md)
 
-**Used by files:** [LabelCharacters.lean](../../Green/LabelCharacters.lean/README.md)
+**Used by files:** [`src/Lib/LocalGL/Green/LabelCharacters.lean`](../../Green/LabelCharacters.lean/README.md)
 <!-- /frag:index -->

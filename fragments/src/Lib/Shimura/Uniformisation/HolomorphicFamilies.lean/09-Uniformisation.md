@@ -41,37 +41,37 @@ content_hash: b1f464d67c0b
 - [`FinComplexSpace`](../../ComplexTheta/AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
+- [`thetaEval_injective`](../../ArcExtension.lean/10-thetaEval_injective.md#frag-2d9d708d) · `src/Lib/Shimura/ArcExtension.lean`
 - [`exists_theta_evaluation`](../../ArcExtension.lean/12-exists_theta_evaluation.md#frag-060360c3) · `src/Lib/Shimura/ArcExtension.lean`
+- [commands](../../ArcExtension.lean/15-commands.md#frag-3c7c5b8a) · `src/Lib/Shimura/ArcExtension.lean`
+- [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-29ffcf85) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`Variety.exists_uniformisation_pullback_of_isSeparatingFamily`](../../ThetaModuli/FamilyFromPoints.lean/26-Variety.exists_uniformisation_pullback_of_isSeparatingFamily.md#frag-93051ba8) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_isLieChart_hasSignature`](../../ThetaModuli/FamilyFromPoints.lean/27-Variety.exists_isLieChart_hasSignature.md#frag-b7d008bb) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`New.Uniformisation.isPosRiemann_of_hasThetaCoords`](../AppellHumbert.lean/10-New.Uniformisation.isPosRiemann_of_hasThetaCoords.md#frag-e44a165e) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
+- [`New.Uniformisation.appell_humbert`](../AppellHumbert.lean/12-New.Uniformisation.appell_humbert.md#frag-7b6cc77b) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
+- [commands](10-HasThetaCoords.md#frag-ea501dcc)
+- [`instance : GermClass (AnalyticAt ℂ · w₀) w₀`](18-instance-GermClass-AnalyticAt-C-w0-w0.md#frag-fb783d74)
+- [`Uniformisation.linear_ext`](30-Uniformisation.linear_ext.md#frag-cc2da253)
+- [`Uniformisation.card_torsion`](32-Uniformisation.card_torsion.md#frag-f0d11cef)
+- [`Uniformisation.atGeneric_add`](33-Uniformisation.atGeneric_add-and-3-more.md#frag-b78a1590)
+- [`LineBundle.IsProjEmbedding.nonempty_uniformisation`](../LieExponential.lean/23-LineBundle.IsProjEmbedding.nonempty_uniformisation.md#frag-37ca3674) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
+- [`exists_fourierChar_riemannForm_eq_ψf_xiForm`](../ModelExists.lean/02-exists_fourierChar_riemannForm_eq_-f_xiForm.md#frag-45b7d39d) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`exists_torusModel_of_isPeriodMap`](../ModelExists.lean/04-exists_torusModel_of_isPeriodMap.md#frag-6b912161) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`lattice_subset_range_of_expMap_eq_torsionPoint`](../ModelExists.lean/05-lattice_subset_range_of_expMap_eq_torsionPoint.md#frag-62231512) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 - [`exists_expMap_apply_cmEmbedding_eq_smul`](../ModelExists.lean/06-exists_expMap_apply_cmEmbedding_eq_smul.md#frag-12bfea4a) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 - [`exists_matrix_torsionPoint_eq_expMap`](../ModelExists.lean/07-exists_matrix_torsionPoint_eq_expMap.md#frag-27801c16) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
-- [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-29ffcf85) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`thetaEval_injective`](../../ArcExtension.lean/10-thetaEval_injective.md#frag-2d9d708d) · `src/Lib/Shimura/ArcExtension.lean`
-- [`LineBundle.IsProjEmbedding.nonempty_uniformisation`](../LieExponential.lean/23-LineBundle.IsProjEmbedding.nonempty_uniformisation.md#frag-37ca3674) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
-- [`code`](../../ArcExtension.lean/15-commands.md#frag-3c7c5b8a) · `src/Lib/Shimura/ArcExtension.lean`
-- [`bijective_of_lattice_subset_range`](../ModelExists.lean/09-bijective_of_lattice_subset_range.md#frag-3de9c4ec) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
-- [`exists_fourierChar_riemannForm_eq_ψf_xiForm`](../ModelExists.lean/02-exists_fourierChar_riemannForm_eq_-f_xiForm.md#frag-45b7d39d) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
-- [`ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFamily`](../TorusModel.lean/04-ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFam.md#frag-58176f6f) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`ThetaTori.PeriodMap.multiplier_eq_of_pullback`](../TorusModel.lean/03-ThetaTori.PeriodMap.multiplier_eq_of_pullback.md#frag-5ed9e800) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`lattice_subset_range_of_expMap_eq_torsionPoint`](../ModelExists.lean/05-lattice_subset_range_of_expMap_eq_torsionPoint.md#frag-62231512) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
-- [`exists_torusModel_of_isPeriodMap`](../ModelExists.lean/04-exists_torusModel_of_isPeriodMap.md#frag-6b912161) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
-- [`New.Uniformisation.appell_humbert`](../AppellHumbert.lean/12-New.Uniformisation.appell_humbert.md#frag-7b6cc77b) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
 - [`expMap_apply_toRealVectors_eq_torsionPoint_of_two_smul_mem_ker`](../ModelExists.lean/08-expMap_apply_toRealVectors_eq_torsionPoint_of_two_smul_mem_k.md#frag-859502e9) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`bijective_of_lattice_subset_range`](../ModelExists.lean/09-bijective_of_lattice_subset_range.md#frag-3de9c4ec) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 - [`ThetaObject.TorusModel`](../TorusModel.lean/02-ThetaObject.TorusModel.md#frag-8b62c300) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`Variety.exists_uniformisation_pullback_of_isSeparatingFamily`](../../ThetaModuli/FamilyFromPoints.lean/26-Variety.exists_uniformisation_pullback_of_isSeparatingFamily.md#frag-93051ba8) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`Uniformisation.atGeneric_add`](33-Uniformisation.atGeneric_add-and-3-more.md#frag-b78a1590)
-- [`Variety.exists_isLieChart_hasSignature`](../../ThetaModuli/FamilyFromPoints.lean/27-Variety.exists_isLieChart_hasSignature.md#frag-b7d008bb) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`Uniformisation.linear_ext`](30-Uniformisation.linear_ext.md#frag-cc2da253)
-- [`New.Uniformisation.isPosRiemann_of_hasThetaCoords`](../AppellHumbert.lean/10-New.Uniformisation.isPosRiemann_of_hasThetaCoords.md#frag-e44a165e) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
-- [`code`](10-HasThetaCoords.md#frag-ea501dcc)
-- [`Uniformisation.card_torsion`](32-Uniformisation.card_torsion.md#frag-f0d11cef)
-- [`instance : GermClass (AnalyticAt ℂ · w₀) w₀`](18-instance-GermClass-AnalyticAt-C-w0-w0.md#frag-fb783d74)
+- [`ThetaTori.PeriodMap.multiplier_eq_of_pullback`](../TorusModel.lean/03-ThetaTori.PeriodMap.multiplier_eq_of_pullback.md#frag-5ed9e800) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFamily`](../TorusModel.lean/04-ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFam.md#frag-58176f6f) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-84139311"></a>
 ## 1 · `Uniformisation` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=94b747d04927 noted=94b747d04927 -->

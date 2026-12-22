@@ -53,7 +53,7 @@ content_hash: 25e04e00e534
 ## 1 · `LValueData.isSharp_blockDatum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c556a7828b80 noted=c556a7828b80 -->

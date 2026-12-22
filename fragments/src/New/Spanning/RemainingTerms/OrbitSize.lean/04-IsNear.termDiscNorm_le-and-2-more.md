@@ -51,8 +51,8 @@ content_hash: c8607fbdcc5b
 - [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`IsNear.inv_pow_le_orbitBound`](06-IsNear.inv_pow_le_orbitBound.md#frag-84278f83)
 - [`IsNear.levelGauge_le`](../Gain.lean/32-IsNear.levelGauge_le.md#frag-a5619866) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`IsNear.inv_pow_le_orbitBound`](06-IsNear.inv_pow_le_orbitBound.md#frag-84278f83)
 - [`tsum_amplitudeMajorant_orbit_le`](../SchurOrbit.lean/31-tsum_amplitudeMajorant_orbit_le.md#frag-20231538) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`termSize_sq_le`](../Sum.lean/06-termSize_sq_le.md#frag-2eae71a2) · `src/New/Spanning/RemainingTerms/Sum.lean`
 - [`IsNearPairOverAgreeingBlock.termSize_mul_le`](../Sum.lean/07-IsNearPairOverAgreeingBlock.termSize_mul_le.md#frag-d2462dd3) · `src/New/Spanning/RemainingTerms/Sum.lean`

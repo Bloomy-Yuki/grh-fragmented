@@ -50,7 +50,7 @@ content_hash: ce0c6850bdca
 ## 1 · `padicComponents_apply_mem_iSup_adjoin` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2cbd4ba607fa noted=2cbd4ba607fa -->

@@ -51,7 +51,7 @@ content_hash: 72e33a3fd4aa
 ## 1 · `exists_algHom_z_pow_eq_p_pow_two_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5e60bd9b9cce noted=5e60bd9b9cce -->

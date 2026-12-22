@@ -50,8 +50,8 @@ content_hash: ad1f4451306c
 - [`map_C_mul_mul_C`](17-map_C_mul_mul_C.md#frag-77d4cd61)
 
 **Used by:**
-- [`dualOperator_mulVec_mem_smul`](45-dualOperator_mulVec_mem_smul.md#frag-1106f39f)
 - [`averagePart_conjSubst`](42-averagePart_conjSubst.md#frag-e6cfa7a5)
+- [`dualOperator_mulVec_mem_smul`](45-dualOperator_mulVec_mem_smul.md#frag-1106f39f)
 <!-- /frag:links -->
 
 <a id="frag-e1e3fc4e"></a>

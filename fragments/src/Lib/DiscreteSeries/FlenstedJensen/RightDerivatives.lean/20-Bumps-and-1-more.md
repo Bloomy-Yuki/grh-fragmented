@@ -42,23 +42,23 @@ content_hash: 627b654b34b7
 - [`rightDeriv_comp_clm`](19-rightDeriv_comp_clm.md#frag-05868a9b)
 
 **Used by:**
-- [`exists_smear_dsCoeffSmooth_eq`](../SquareIntegrability.lean/17-exists_smear_dsCoeffSmooth_eq.md#frag-02c446f7) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`smear`](23-smear.md#frag-0573cecc)
-- [`exists_derivative_kernels`](../../../../New/Spanning/Bessel/SchurBound.lean/07-exists_derivative_kernels.md#frag-35bcd227) · `src/New/Spanning/Bessel/SchurBound.lean`
-- [`HCParam.HasLargeGap.exists_bump_conv_dsKernel`](../../Rigidity/KernelFixes.lean/09-HCParam.HasLargeGap.exists_bump_conv_dsKernel.md#frag-3e0c4b2e) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`isHalfEdge_of_oscillatorPair`](../../../Weil/Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-5dd51ee9) · `src/Lib/Weil/Lift.lean`
-- [`integrable_bump_inv_smul`](22-integrable_bump_inv_smul.md#frag-60b23af3)
+- [`bumpProduct`](../../../Adelic/AutomorphicForms/RealConvolution.lean/02-bumpProduct.md#frag-d3d0835a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`isCuspKernel_typeKernel`](../../../Adelic/AutomorphicForms/RealConvolution.lean/07-isCuspKernel_typeKernel.md#frag-91761c33) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`norm_bump_smul_sub_le_indicator`](21-norm_bump_smul_sub_le_indicator.md#frag-cdb2f9c4)
+- [`integrable_bump_inv_smul`](22-integrable_bump_inv_smul.md#frag-60b23af3)
+- [`smear`](23-smear.md#frag-0573cecc)
+- [`smear_apply_eq_integral_inv_mul`](24-smear_apply_eq_integral_inv_mul.md#frag-aaa3c86f)
+- [`hasDerivAt_smear`](25-hasDerivAt_smear.md#frag-c6d83840)
+- [`rightDeriv_smear`](26-rightDeriv_smear.md#frag-bb0da38e)
+- [`exists_smear_dsCoeffSmooth_eq`](../SquareIntegrability.lean/17-exists_smear_dsCoeffSmooth_eq.md#frag-02c446f7) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`inner_smear_rightRegularL2_toL2_dsGenerator`](../SquareIntegrability.lean/26-inner_smear_rightRegularL2_toL2_dsGenerator.md#frag-9f62f855) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`rightRegularL2_toL2_eq_smear`](../SquareIntegrability.lean/27-rightRegularL2_toL2_eq_smear.md#frag-a12e99ff) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`smear_apply_eq_integral_inv_mul`](24-smear_apply_eq_integral_inv_mul.md#frag-aaa3c86f)
-- [`rightDeriv_smear`](26-rightDeriv_smear.md#frag-bb0da38e)
-- [`hasDerivAt_smear`](25-hasDerivAt_smear.md#frag-c6d83840)
-- [`norm_bump_smul_sub_le_indicator`](21-norm_bump_smul_sub_le_indicator.md#frag-cdb2f9c4)
-- [`bumpProduct`](../../../Adelic/AutomorphicForms/RealConvolution.lean/02-bumpProduct.md#frag-d3d0835a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`HCParam.HasLargeGap.exists_bump_conv_dsKernel`](../../Rigidity/KernelFixes.lean/09-HCParam.HasLargeGap.exists_bump_conv_dsKernel.md#frag-68702678) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-ed69ba6b) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`isHalfEdge_of_oscillatorPair`](../../../Weil/Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-5dd51ee9) · `src/Lib/Weil/Lift.lean`
 - [`exists_mem_filtration_smear_word`](../../../../New/Spanning/Bessel/SchurBound.lean/03-exists_mem_filtration_smear_word.md#frag-e5fc1538) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`convolve_formalDegree_mul_dsCoeffInFrame_comp_frameEquiv`](../../../../New/Spanning/Bessel/SchurBound.lean/05-convolve_formalDegree_mul_dsCoeffInFrame_comp_frameEquiv.md#frag-f47a2975) · `src/New/Spanning/Bessel/SchurBound.lean`
+- [`exists_derivative_kernels`](../../../../New/Spanning/Bessel/SchurBound.lean/07-exists_derivative_kernels.md#frag-35bcd227) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`isDerivedAction_toL2`](../SquareIntegrability.lean/28-isDerivedAction_toL2.md#frag-a4b8decb) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 <!-- /frag:links -->
 

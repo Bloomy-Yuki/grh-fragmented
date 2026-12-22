@@ -47,7 +47,7 @@ content_hash: 759dd593b1f2
 ## 1 · `instance {S : Subgroup (U V.J)} : DiscreteTopology (Subgrou…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=097936f6b9e3 noted=097936f6b9e3 -->

@@ -41,17 +41,17 @@ content_hash: 15cc7b74c275
 - [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`RealPlaceSizes.gauge`](44-RealPlaceSizes.gauge.md#frag-05586070)
-- [`RealPlaceSizes.smul_mem_closePairs`](43-RealPlaceSizes.smul_mem_closePairs.md#frag-1ac3da3f)
-- [`RealPlaceSizes.lengthAt_le_of_lengthLeAt`](54-RealPlaceSizes.lengthAt_le_of_lengthLeAt.md#frag-2400da0a)
 - [`RealPlaceSizes.exists_isCommonBound`](41-RealPlaceSizes.exists_isCommonBound.md#frag-babff52a)
+- [`RealPlaceSizes.smul_mem_closePairs`](43-RealPlaceSizes.smul_mem_closePairs.md#frag-1ac3da3f)
+- [`RealPlaceSizes.gauge`](44-RealPlaceSizes.gauge.md#frag-05586070)
+- [`RealPlaceSizes.lengthAt_le_of_lengthLeAt`](54-RealPlaceSizes.lengthAt_le_of_lengthLeAt.md#frag-2400da0a)
 <!-- /frag:links -->
 
 <a id="frag-3d611a25"></a>
 ## 1 · `RealPlaceSizes.four_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cd87f0b7f60b noted=cd87f0b7f60b -->

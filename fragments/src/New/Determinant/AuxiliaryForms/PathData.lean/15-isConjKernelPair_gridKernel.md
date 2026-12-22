@@ -45,22 +45,22 @@ content_hash: 9bd2e4040611
 - [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) · `src/New/Reduction/Data/Magnitudes.lean`
 
 **Used by:**
-- [`gridKernel_zero_true_eq_star`](../GridFirstColumns.lean/08-gridKernel_zero_true_eq_star.md#frag-11145338) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`gridLevelForms_eq_map_transposedChain`](../FirstPath.lean/09-gridLevelForms_eq_map_transposedChain.md#frag-1e34b3e0) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`IsFlatRestriction.integral_lowerChainUpTo`](../FirstPath.lean/14-IsFlatRestriction.integral_lowerChainUpTo.md#frag-39c6ca14) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`diagonalPeriodForm`](46-diagonalPeriodForm.md#frag-5e1232ad)
-- [`periodPairing_columnLineKernel_eq`](../DiagonalTurns.lean/25-periodPairing_columnLineKernel_eq.md#frag-8a02231d) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`exists_petersson_eq_diagonalPeriodForm`](../GridFirstColumns.lean/09-exists_petersson_eq_diagonalPeriodForm.md#frag-a37f9fd2) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`columnPeriod`](../DiagonalTurns.lean/14-columnPeriod.md#frag-a737d22b) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`rowPeriod`](../DiagonalTurns.lean/15-rowPeriod.md#frag-e0591bfb) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`periodPairing_columnLineKernel_eq`](../DiagonalTurns.lean/25-periodPairing_columnLineKernel_eq.md#frag-cd360beb) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`columnPeriod_eq_mul_rowPeriod`](../DiagonalTurns.lean/26-columnPeriod_eq_mul_rowPeriod.md#frag-eb988b30) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`gridLevelForms_eq_map_transposedChain`](../FirstPath.lean/09-gridLevelForms_eq_map_transposedChain.md#frag-1e34b3e0) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`IsFlatRestriction.integral_lowerChainUpTo`](../FirstPath.lean/14-IsFlatRestriction.integral_lowerChainUpTo.md#frag-39c6ca14) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`gridKernel_zero_true_eq_star`](../GridFirstColumns.lean/08-gridKernel_zero_true_eq_star.md#frag-11145338) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`exists_petersson_eq_diagonalPeriodForm`](../GridFirstColumns.lean/09-exists_petersson_eq_diagonalPeriodForm.md#frag-a37f9fd2) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`diagonalPeriodForm`](46-diagonalPeriodForm.md#frag-5e1232ad)
 <!-- /frag:links -->
 
 <a id="frag-b9420410"></a>
 ## 1 · `isConjKernelPair_gridKernel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5c64ea46d161 noted=5c64ea46d161 -->

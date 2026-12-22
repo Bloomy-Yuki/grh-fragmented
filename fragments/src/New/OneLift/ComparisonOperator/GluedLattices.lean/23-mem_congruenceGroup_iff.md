@@ -42,8 +42,8 @@ content_hash: "000e43191628"
 - [`genResidue`](12-genResidue.md#frag-e006f3f8)
 
 **Used by:**
-- [`exists_congruenceGroup_inv_eq_one_sub`](29-exists_congruenceGroup_inv_eq_one_sub.md#frag-27c202f7)
 - [`reduceAt_liftMod_congruenceGroup`](24-reduceAt_liftMod_congruenceGroup.md#frag-4bf86cff)
+- [`exists_congruenceGroup_inv_eq_one_sub`](29-exists_congruenceGroup_inv_eq_one_sub.md#frag-27c202f7)
 - [`mul_congruenceGroup_eq_smul_iff`](33-mul_congruenceGroup_eq_smul_iff.md#frag-c1fd432e)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: "000e43191628"
 ## 1 · `mem_congruenceGroup_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=07796f6cef87 noted=07796f6cef87 -->

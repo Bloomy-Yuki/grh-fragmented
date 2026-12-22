@@ -42,12 +42,12 @@ content_hash: 037961e12e85
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`map_cosetNorm_mul_weightedSum_mul_cosetNormInv`](42-map_cosetNorm_mul_weightedSum_mul_cosetNormInv.md#frag-07cf834a)
-- [`cosetNorm_mul_sum_mul`](39-cosetNorm_mul_sum_mul.md#frag-2bd56a5d)
 - [`exists_mul_traceElement_tameGenerator_eq_frob`](../AuxiliaryPrimeTie.lean/05-exists_mul_traceElement_tameGenerator_eq_frob.md#frag-64820d73) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`exists_map_nsmul_mul_sub_one_eq_sum_mul`](46-exists_map_nsmul_mul_sub_one_eq_sum_mul.md#frag-665a22b6)
+- [`cosetNorm_mul_sum_mul`](39-cosetNorm_mul_sum_mul.md#frag-2bd56a5d)
 - [`cosetNorm_mul_norm`](40-cosetNorm_mul_norm.md#frag-d9880caf)
-- [`exists_map_valMinAbs_mul_sub_one`](44-exists_map_valMinAbs_mul_sub_one.md#frag-36d21be0)
+- [`map_cosetNorm_mul_weightedSum_mul_cosetNormInv`](42-map_cosetNorm_mul_weightedSum_mul_cosetNormInv.md#frag-14a99b7a)
+- [`exists_map_nsmul_mul_sub_one_eq_sum_mul`](46-exists_map_nsmul_mul_sub_one_eq_sum_mul.md#frag-665a22b6)
+- [`exists_map_valMinAbs_mul_sub_one`](44-exists_map_valMinAbs_mul_sub_one.md#frag-7aaaf69d)
 - [`transfer_eq_prod_cosetComponent`](41-transfer_eq_prod_cosetComponent.md#frag-961c4c24)
 <!-- /frag:links -->
 

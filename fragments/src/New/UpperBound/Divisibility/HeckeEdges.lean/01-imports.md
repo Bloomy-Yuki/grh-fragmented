@@ -37,15 +37,15 @@ content_hash: fe0fc8bd33b3
 
 **Depends on:**
 - [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/UpperBound/Divisibility/MarkedPrimes.lean`](../MarkedPrimes.lean/README.md)
+- [`src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`](../../ElementaryDivisors/ElementaryDivisorTheorem.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-8385e20b"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9941c6864ba6 noted=9941c6864ba6 -->
@@ -57,10 +57,7 @@ import New.UpperBound.ElementaryDivisors.ElementaryDivisorTheorem
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-9a10e25d"></a>

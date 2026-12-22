@@ -40,18 +40,18 @@ content_hash: 01004bae774e
 
 **Used by:**
 - [`LevelPlaces.levelModulus`](03-LevelPlaces.levelModulus.md#frag-5af2a258)
-- [`places_levelModulus_false`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/04-levelModulus_ideal_le-and-1-more.md#frag-6429a825) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`Rows.places_levelModulus`](05-Rows.places_levelModulus.md#frag-f925f74f)
 - [`Modulus.mem_places_of_ideal_eq_prod`](07-Modulus.mem_places_of_ideal_eq_prod.md#frag-668cc846)
 - [`exists_modulus_places_eq`](11-exists_modulus_places_eq.md#frag-b8767dca)
+- [`places_levelModulus_false`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/04-levelModulus_ideal_le-and-1-more.md#frag-6429a825) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`nonempty_modulus_places`](../../../../New/UpperBound/Objects/Rows.lean/07-nonempty_modulus_places.md#frag-c0d45658) · `src/New/UpperBound/Objects/Rows.lean`
-- [`Rows.places_levelModulus`](05-Rows.places_levelModulus.md#frag-f925f74f)
 <!-- /frag:links -->
 
 <a id="frag-4dbc48fa"></a>
 ## 1 · `Rows.prod_places_le_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2b142786f26e noted=2b142786f26e -->

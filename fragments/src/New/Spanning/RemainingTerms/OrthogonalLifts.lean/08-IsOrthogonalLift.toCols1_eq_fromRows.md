@@ -42,17 +42,17 @@ content_hash: "117173754936"
 - [`IsOrthogonalLift.linkMatrix_mul_toCols₁`, `IsOrthogonalLift.orthogonal_toCols₁`](07-IsOrthogonalLift.orthogonal_toCols1-and-1-more.md#frag-a3928f56)
 
 **Used by:**
-- [`IsOrthogonalLift.toCols₁_mul_self`](11-IsOrthogonalLift.toCols1_mul_self.md#frag-57ca9a0e)
 - [`IsOrthogonalLift.col_mem_colLattice_isotropicFramePair`](../LinkLattice.lean/08-IsOrthogonalLift.col_mem_colLattice_isotropicFramePair.md#frag-9e913eb8) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`IsOrthogonalLift.conjTranspose_isotropicRows_mul_eq_zero`](09-IsOrthogonalLift.conjTranspose_isotropicRows_mul_eq_zero.md#frag-b470dda5)
 - [`IsOrthogonalLift.toCols₁_mul_framePair`](10-IsOrthogonalLift.toCols1_mul_framePair.md#frag-da96cc42)
+- [`IsOrthogonalLift.toCols₁_mul_self`](11-IsOrthogonalLift.toCols1_mul_self.md#frag-57ca9a0e)
 <!-- /frag:links -->
 
 <a id="frag-743aa79c"></a>
 ## 1 · `IsOrthogonalLift.toCols₁_eq_fromRows` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c3d872230ebd noted=c3d872230ebd -->

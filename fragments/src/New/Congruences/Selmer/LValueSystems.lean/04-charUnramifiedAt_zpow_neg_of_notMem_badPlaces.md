@@ -54,7 +54,7 @@ content_hash: 3a0702a53314
 ## 1 · `charUnramifiedAt_zpow_neg_of_notMem_badPlaces` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=473afd3be8b2 noted=473afd3be8b2 -->

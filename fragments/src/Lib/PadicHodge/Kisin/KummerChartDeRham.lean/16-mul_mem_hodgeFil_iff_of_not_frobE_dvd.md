@@ -49,8 +49,8 @@ content_hash: ef76d3d70b16
 **Used by:**
 - [`n_mem_kisinAinf`](../FrameTheorem.lean/17-n_mem_kisinAinf.md#frag-03f4b27b) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`smul_sub_mem_hodgeFil_of_valueField`](25-smul_sub_mem_hodgeFil_of_valueField.md#frag-0698650e)
-- [`frobEUnit_zpow_smul_mem_withOrders_add`](../../../../New/Congruences/Lifting/ExponentLattices.lean/28-frobEUnit_zpow_smul_mem_withOrders_add.md#frag-0b258cb0) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`mem_withOrders_of_smul`](../../../../New/Congruences/Lifting/ExponentLattices.lean/27-mem_withOrders_of_smul.md#frag-1bcd5da2) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`frobEUnit_zpow_smul_mem_withOrders_add`](../../../../New/Congruences/Lifting/ExponentLattices.lean/28-frobEUnit_zpow_smul_mem_withOrders_add.md#frag-0b258cb0) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`exists_valueAt_depthStepOperator_sub_smul_mem`](../../../../New/Congruences/Lifting/ExponentLattices.lean/63-exists_valueAt_depthStepOperator_sub_smul_mem.md#frag-693c16f8) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`apply_phi_pow_succ_smul_mem_hodgeFil_zero`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/10-apply_phi_pow_succ_smul_mem_hodgeFil_zero.md#frag-d6eb31ae) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`mem_withOrders_stdOrders_iff`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/14-mem_withOrders_stdOrders_iff.md#frag-db92b69f) · `src/New/Congruences/Lifting/HodgeExpansion.lean`

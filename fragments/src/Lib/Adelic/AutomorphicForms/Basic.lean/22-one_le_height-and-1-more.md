@@ -45,28 +45,28 @@ content_hash: 2b15946ceacc
 
 **Used by:**
 - [`exists_levelBox_disjoint`](../../TraceFormula/KernelBound.lean/12-exists_levelBox_disjoint.md#frag-5097f517) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
-- [`pairTheta_decay_of_onto`](../../../Weil/DualPair/KernelDecay.lean/13-pairTheta_decay_of_onto.md#frag-699189fe) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`exists_norm_theta_sub_zeroTerm_le`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/10-exists_norm_theta_sub_zeroTerm_le.md#frag-beca78fc) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
-- [`_root_.New.Space.exists_reduction_norm_le_height`](../../../Weil/DualPair/ThetaLiftConvergence.lean/04-_root_.New.Space.exists_reduction_norm_le_height.md#frag-c408ce17) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
-- [`pairTheta_decay_of_injective`](../../../Weil/DualPair/KernelDecay.lean/14-pairTheta_decay_of_injective.md#frag-e0c941dd) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 - [`exists_tsum_majorant_le`](../../TraceFormula/KernelBound.lean/16-exists_tsum_majorant_le.md#frag-f299a0f1) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
-- [`integrable_prod_weightFn`](../../../Weil/DualPair/ThetaLiftConvergence.lean/25-integrable_prod_weightFn.md#frag-06b2f4f6) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
-- [`exists_tsum_enorm_irreducibleTerm_le`](../../TraceFormula/Convergence.lean/19-exists_tsum_enorm_irreducibleTerm_le.md#frag-0b09145c) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
+- [`pairTheta_decay_of_onto`](../../../Weil/DualPair/KernelDecay.lean/13-pairTheta_decay_of_onto.md#frag-699189fe) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`pairTheta_decay_of_injective`](../../../Weil/DualPair/KernelDecay.lean/14-pairTheta_decay_of_injective.md#frag-e0c941dd) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`_root_.New.Space.exists_reduction_norm_le_height`](../../../Weil/DualPair/ThetaLiftConvergence.lean/04-_root_.New.Space.exists_reduction_norm_le_height.md#frag-c408ce17) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`exists_norm_theta_sub_zeroTerm_le`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/10-exists_norm_theta_sub_zeroTerm_le.md#frag-beca78fc) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`exists_mul_height_pow_le`](24-exists_mul_height_pow_le.md#frag-c6d175d9)
 - [`IsRapid.mul`](26-IsRapid.mul.md#frag-0e3fad4b)
+- [`IsRapid.comp_mul_right`](27-IsRapid.comp_mul_right.md#frag-7da59b6d)
 - [`IsRapid.smul_add_smul`](29-IsRapid.smul_add_smul.md#frag-1f4c7457)
 - [`isRapid_of_isCocompact`](32-isRapid_of_isCocompact.md#frag-2dc7a306)
-- [`New.Space.exists_kernel_form`](../../TraceFormula/OrbitalUnfolding.lean/02-New.Space.exists_kernel_form.md#frag-2e74c1a0) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`mulVec_eq_self_of_norm_sub_one_le`](../../TraceFormula/KernelBound.lean/10-mulVec_eq_self_of_norm_sub_one_le.md#frag-32ec4d9d) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
-- [`height_le_pow_mul_height`](../../TraceFormula/Convergence.lean/11-CuspFrame.isIsotropicFrame-and-1-more.md#frag-3a0efd4c) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 - [`exists_cuspFrame_of_height`](../Cuspidality.lean/32-exists_cuspFrame_of_height.md#frag-42634a26) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`exists_norm_partialKernel_spanStabilizer_le`](../../TraceFormula/Convergence.lean/20-exists_norm_partialKernel_spanStabilizer_le.md#frag-45dc65f0) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
-- [`exists_tsum_thetaTerm_schrodingerOp_le`](../../../Weil/DualPair/ThetaIntegrals.lean/10-exists_tsum_thetaTerm_schrodingerOp_le.md#frag-56c04f4a) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
-- [`exists_norm_tsum_polyTerm_le`](../../TraceFormula/Convergence.lean/21-exists_norm_tsum_polyTerm_le.md#frag-61d53c08) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
-- [`finite_levelSpace`](../Cuspidality.lean/35-finite_levelSpace.md#frag-6c8e89ab) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`IsRapid.comp_mul_right`](27-IsRapid.comp_mul_right.md#frag-7da59b6d)
-- [`exists_norm_theta_mul_le`](../../../Weil/DualPair/ThetaLiftConvergence.lean/18-exists_norm_theta_mul_le.md#frag-8c9ba693) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
-- [`exists_mul_height_pow_le`](24-exists_mul_height_pow_le.md#frag-c6d175d9)
 - [`exists_norm_mul_height_pow_le`](../Cuspidality.lean/33-exists_norm_mul_height_pow_le.md#frag-e640bb7b) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`finite_levelSpace`](../Cuspidality.lean/35-finite_levelSpace.md#frag-6c8e89ab) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`height_le_pow_mul_height`](../../TraceFormula/Convergence.lean/11-CuspFrame.isIsotropicFrame-and-1-more.md#frag-3a0efd4c) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
+- [`exists_tsum_enorm_irreducibleTerm_le`](../../TraceFormula/Convergence.lean/19-exists_tsum_enorm_irreducibleTerm_le.md#frag-0b09145c) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
+- [`exists_norm_partialKernel_spanStabilizer_le`](../../TraceFormula/Convergence.lean/20-exists_norm_partialKernel_spanStabilizer_le.md#frag-45dc65f0) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
+- [`exists_norm_tsum_polyTerm_le`](../../TraceFormula/Convergence.lean/21-exists_norm_tsum_polyTerm_le.md#frag-61d53c08) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
+- [`mulVec_eq_self_of_norm_sub_one_le`](../../TraceFormula/KernelBound.lean/10-mulVec_eq_self_of_norm_sub_one_le.md#frag-32ec4d9d) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
+- [`New.Space.exists_kernel_form`](../../TraceFormula/OrbitalUnfolding.lean/02-New.Space.exists_kernel_form.md#frag-2e74c1a0) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`exists_tsum_thetaTerm_schrodingerOp_le`](../../../Weil/DualPair/ThetaIntegrals.lean/10-exists_tsum_thetaTerm_schrodingerOp_le.md#frag-56c04f4a) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`exists_norm_theta_mul_le`](../../../Weil/DualPair/ThetaLiftConvergence.lean/18-exists_norm_theta_mul_le.md#frag-8c9ba693) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`integrable_prod_weightFn`](../../../Weil/DualPair/ThetaLiftConvergence.lean/25-integrable_prod_weightFn.md#frag-06b2f4f6) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 <!-- /frag:links -->
 
 <a id="frag-cdcb1989"></a>

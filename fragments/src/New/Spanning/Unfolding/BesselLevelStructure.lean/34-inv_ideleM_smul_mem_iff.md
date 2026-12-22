@@ -45,8 +45,8 @@ content_hash: b2ee7ab679ed
 
 **Used by:**
 - [`reduction_eq_one_iff`](35-reduction_eq_one_iff.md#frag-7463fed2)
-- [`inv_ideleM_mem_integralOff`](../Moments.lean/34-inv_ideleM_mem_integralOff.md#frag-aa3d1a44) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`vecMul_frameImage_dotProduct_cons_init_eq_of_agrees`](../Climbing.lean/50-vecMul_frameImage_dotProduct_cons_init_eq_of_agrees.md#frag-e0c72c07) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`inv_ideleM_mem_integralOff`](../Moments.lean/34-inv_ideleM_mem_integralOff.md#frag-aa3d1a44) · `src/New/Spanning/Unfolding/Moments.lean`
 <!-- /frag:links -->
 
 <a id="frag-6d759cef"></a>

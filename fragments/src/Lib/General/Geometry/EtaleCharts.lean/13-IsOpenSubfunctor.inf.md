@@ -45,7 +45,7 @@ content_hash: edba2b8f4341
 ## 1 · `IsOpenSubfunctor.inf` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5853888e6497 noted=5853888e6497 -->

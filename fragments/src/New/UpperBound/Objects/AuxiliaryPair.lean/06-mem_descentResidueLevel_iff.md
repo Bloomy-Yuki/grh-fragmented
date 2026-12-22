@@ -45,15 +45,15 @@ content_hash: f41279fddf32
 
 **Used by:**
 - [`firstBlockHom_conj_mem_descentResidueLevel`](08-firstBlockHom_conj_mem_descentResidueLevel.md#frag-0f26a8a8)
-- [`DescentPair.residueBlockDatum_inv_mul_mul`](34-DescentPair.residueBlockDatum_inv_mul_mul.md#frag-d20d333c)
 - [`residueLevelChar`](13-residueLevelChar.md#frag-d7cd78e8)
+- [`DescentPair.residueBlockDatum_inv_mul_mul`](34-DescentPair.residueBlockDatum_inv_mul_mul.md#frag-d20d333c)
 <!-- /frag:links -->
 
 <a id="frag-ecb40e63"></a>
 ## 1 · `mem_descentResidueLevel_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bcd692181b9e noted=bcd692181b9e -->

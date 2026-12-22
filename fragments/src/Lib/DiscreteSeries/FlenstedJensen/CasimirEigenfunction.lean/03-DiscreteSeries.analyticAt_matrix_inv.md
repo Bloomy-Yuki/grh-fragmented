@@ -45,7 +45,7 @@ content_hash: 41b2623b8833
 ## 1 · `DiscreteSeries.analyticAt_matrix_inv` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=32c9fc16d546 noted=32c9fc16d546 -->

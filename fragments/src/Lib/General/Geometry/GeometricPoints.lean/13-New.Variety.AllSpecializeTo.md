@@ -38,18 +38,18 @@ content_hash: 0ede636fe5f6
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_isAbelianScheme`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/06-exists_isAbelianScheme.md#frag-16acb5e6) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`IsFlatClosure`](../../../Shimura/ThetaModuli/FlatClosure.lean/20-IsFlatClosure.md#frag-26dde5e5) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
-- [`Variety.exists_thetaFamily_of_points`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/28-Variety.exists_thetaFamily_of_points.md#frag-29d0bdf5) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`exists_isFlatClosure`](../../../Shimura/ThetaModuli/FlatClosure.lean/31-exists_isFlatClosure.md#frag-5318b35a) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
 - [`smooth_of_allSpecializeTo_isReduced`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/05-smooth_of_allSpecializeTo_isReduced.md#frag-a4f086af) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`exists_isAbelianScheme`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/06-exists_isAbelianScheme.md#frag-16acb5e6) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_thetaFamily_of_points`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/28-Variety.exists_thetaFamily_of_points.md#frag-29d0bdf5) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`IsFlatClosure`](../../../Shimura/ThetaModuli/FlatClosure.lean/20-IsFlatClosure.md#frag-26dde5e5) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
+- [`exists_isFlatClosure`](../../../Shimura/ThetaModuli/FlatClosure.lean/31-exists_isFlatClosure.md#frag-e8f2e5ab) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
 <!-- /frag:links -->
 
 <a id="frag-3a3e3282"></a>
 ## 1 · `New.Variety.AllSpecializeTo` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=72cbc0f706fa noted=72cbc0f706fa -->

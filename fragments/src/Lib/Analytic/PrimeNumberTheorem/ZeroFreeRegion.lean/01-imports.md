@@ -35,16 +35,15 @@ content_hash: f011341f7bf2
 <!-- frag:links -->
 **Source:** [`src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean` L2–29](../../../../../../src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean#L2-L29) · **File overview:** [ZeroFreeRegion.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Analytic/PrimeNumberTheorem/LFunctionGrowth.lean`](../LFunctionGrowth.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-87b4e656"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4242355d37e9 noted=4242355d37e9 -->
@@ -55,10 +54,7 @@ import Lib.Analytic.PrimeNumberTheorem.LFunctionGrowth
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-f235b28d"></a>

@@ -43,8 +43,8 @@ content_hash: c3dd7e188e5d
 - [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
-- [`exists_transfersPeriods_diagonal`](27-exists_transfersPeriods_diagonal.md#frag-94550c99)
 - [`columnPeriod_eq_mul_rowPeriod`](26-columnPeriod_eq_mul_rowPeriod.md#frag-eb988b30)
+- [`exists_transfersPeriods_diagonal`](27-exists_transfersPeriods_diagonal.md#frag-94550c99)
 <!-- /frag:links -->
 
 <a id="frag-68744bc5"></a>

@@ -51,7 +51,7 @@ content_hash: fea0690c25ed
 ## 1 · `localPrimeSum_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ac73d5f8c267 noted=ac73d5f8c267 -->

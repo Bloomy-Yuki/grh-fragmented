@@ -57,7 +57,7 @@ content_hash: 10d014985db2
 ## 1 · `gramForm_vectorKernel_left` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f76b5490704e noted=f76b5490704e -->

@@ -47,15 +47,15 @@ content_hash: 7a07a8f5f769
 - [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c) · `src/Lib/Weil/Construction/WeilData.lean`
 
 **Used by:**
-- [`isContPeriodic_along_k`](../../MixedModel/ZeroTerm.lean/02-isContPeriodic_along_k.md#frag-25512220) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`instance : FunLike (𝒮 V) (n → 𝔸 E) ℂ`](45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-5ac9a0df)
-- [`exists_zeroTerm`](../../MixedModel/ZeroTerm.lean/03-exists_zeroTerm.md#frag-870fa522) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`hasSum_dataInner`](51-hasSum_dataInner.md#frag-8af38050)
-- [`dataInner_eq_quotMean`](49-dataInner_eq_quotMean.md#frag-a8420375)
-- [`exists_theta_boxProd_eq_mul`](../../MixedModel/ThetaInvariance.lean/20-exists_theta_boxProd_eq_mul.md#frag-bcc9e941) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`apply_vecAtPoint_add`](48-apply_vecAtPoint_add.md#frag-c5e5bfbd)
-- [`hasSum_theta_slice`](../../MixedModel/ZeroTerm.lean/25-hasSum_theta_slice.md#frag-c790fd48) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`dataInner_eq_quotMean`](49-dataInner_eq_quotMean.md#frag-a8420375)
+- [`hasSum_dataInner`](51-hasSum_dataInner.md#frag-8af38050)
 - [`_root_.New.CoordChange.exists_theta_omega_map`](../CanonicalTheta.lean/02-_root_.New.CoordChange.exists_theta_omega_map.md#frag-dcf571a9) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
+- [`exists_theta_boxProd_eq_mul`](../../MixedModel/ThetaInvariance.lean/20-exists_theta_boxProd_eq_mul.md#frag-bcc9e941) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`isContPeriodic_along_k`](../../MixedModel/ZeroTerm.lean/02-isContPeriodic_along_k.md#frag-25512220) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`exists_zeroTerm`](../../MixedModel/ZeroTerm.lean/03-exists_zeroTerm.md#frag-870fa522) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`hasSum_theta_slice`](../../MixedModel/ZeroTerm.lean/25-hasSum_theta_slice.md#frag-c790fd48) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`constTerm_congr_rat`](../../Periods/ConstantTerm.lean/18-constTerm_congr_rat.md#frag-e50d9074) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 <!-- /frag:links -->
 

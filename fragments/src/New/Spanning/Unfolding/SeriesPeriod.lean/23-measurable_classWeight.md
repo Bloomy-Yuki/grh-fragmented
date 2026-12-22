@@ -49,7 +49,7 @@ content_hash: f3eeef1b683f
 ## 1 · `measurable_classWeight` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a713e831bc1d noted=a713e831bc1d -->

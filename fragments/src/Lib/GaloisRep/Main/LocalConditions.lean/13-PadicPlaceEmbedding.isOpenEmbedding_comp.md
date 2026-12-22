@@ -51,7 +51,7 @@ content_hash: 8a0aead2550d
 ## 1 · `PadicPlaceEmbedding.isOpenEmbedding_comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5820940f145e noted=5820940f145e -->

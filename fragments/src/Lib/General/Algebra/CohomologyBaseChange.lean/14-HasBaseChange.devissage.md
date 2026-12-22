@@ -50,9 +50,9 @@ content_hash: 234fdf614d04
 - [`AllBijective`](../../../Cohomology/Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-492a3178) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`IsAffinelyCovered.hasFlatBaseChange`](../../../PadicComparison/Descent/TestCovers.lean/26-IsAffinelyCovered.hasFlatBaseChange.md#frag-1b49dc2a) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
-- [`HasFlatBaseChange.isClosedClass`](../../../PadicComparison/Descent/TestCovers.lean/23-HasFlatBaseChange.isClosedClass-and-1-more.md#frag-43de4d24) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`HasFlatBaseChange.pdReduction_reprBy`](../../../PadicComparison/Crystalline/ComparisonMap.lean/26-HasFlatBaseChange.pdReduction_reprBy.md#frag-6b108506) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`HasFlatBaseChange.isClosedClass`](../../../PadicComparison/Descent/TestCovers.lean/23-HasFlatBaseChange.isClosedClass-and-1-more.md#frag-43de4d24) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`IsAffinelyCovered.hasFlatBaseChange`](../../../PadicComparison/Descent/TestCovers.lean/26-IsAffinelyCovered.hasFlatBaseChange.md#frag-1b49dc2a) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 <!-- /frag:links -->
 
 <a id="frag-ada0d8f0"></a>

@@ -55,7 +55,7 @@ content_hash: 99e3c908d4a0
 ## 1 · `v_star_alpha_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2a9b3187a74a noted=2a9b3187a74a -->

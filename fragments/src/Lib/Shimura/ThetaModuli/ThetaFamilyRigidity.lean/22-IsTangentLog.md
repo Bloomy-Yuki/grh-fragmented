@@ -48,7 +48,7 @@ content_hash: 85d75f7a325c
 ## 1 · `IsTangentLog` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=144c84cf315e noted=144c84cf315e -->

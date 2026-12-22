@@ -29,7 +29,7 @@
 | 17 | [`coeff_eq_dsCoeff_of_isKHighest`](17-coeff_eq_dsCoeff_of_isKHighest.md) | theorem | 536–623 | — | — | ⬜ | *not described yet* |
 | 18 | [`integratedRep_fix_of_isKHighest`](18-integratedRep_fix_of_isKHighest.md) | theorem | 626–656 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SquareIntegrability.lean](../../FlenstedJensen/SquareIntegrability.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`](../../FlenstedJensen/SquareIntegrability.lean/README.md)
 
-**Used by files:** [RealConvolution.lean](../../../Adelic/AutomorphicForms/RealConvolution.lean/README.md) · [MultiplicityOrbitalIntegral.lean](../../Character/MultiplicityOrbitalIntegral.lean/README.md) · [LocalCorrespondence.lean](../../Theta/LocalCorrespondence.lean/README.md) · [Grading.lean](../../../Weil/Periods/Grading.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`](../../../Adelic/AutomorphicForms/RealConvolution.lean/README.md) · [`src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`](../../Character/MultiplicityOrbitalIntegral.lean/README.md) · [`src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`](../../Theta/LocalCorrespondence.lean/README.md) · [`src/Lib/Weil/Periods/Grading.lean`](../../../Weil/Periods/Grading.lean/README.md)
 <!-- /frag:index -->

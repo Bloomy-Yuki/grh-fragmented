@@ -51,7 +51,7 @@ content_hash: 4284dc6e4931
 ## 1 · `FockDualPair.IsMatchedPair.swap` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f81e4baecbac noted=f81e4baecbac -->

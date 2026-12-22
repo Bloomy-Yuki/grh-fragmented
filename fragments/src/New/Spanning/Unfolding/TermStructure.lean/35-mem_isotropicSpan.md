@@ -53,7 +53,7 @@ content_hash: bade7509c800
 ## 1 · `mem_isotropicSpan` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=39a319f19196 noted=39a319f19196 -->

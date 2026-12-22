@@ -42,7 +42,7 @@
 | 30 | [`norm_localNorm`](30-norm_localNorm.md) | lemma | 638–644 | — | — | ⬜ | *not described yet* |
 | 31 | [`v_localNorm`](31-v_localNorm.md) | lemma | 647–659 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Ideles.lean](../../../ClassField/Places/Ideles.lean/README.md) · [Kronecker.lean](../../../Weil/DualPair/Kronecker.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Places/Ideles.lean`](../../../ClassField/Places/Ideles.lean/README.md) · [`src/Lib/Weil/DualPair/Kronecker.lean`](../../../Weil/DualPair/Kronecker.lean/README.md)
 
-**Used by files:** [WittTheorem.lean](../../Witt/WittTheorem.lean/README.md) · [IdelicThetaSum.lean](../../../ClassField/HeckeL/IdelicThetaSum.lean/README.md) · [ArtinMap.lean](../../../ClassField/Local/ArtinMap.lean/README.md) · [CMFields.lean](../../../General/NumberTheory/CMFields.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Witt/WittTheorem.lean`](../../Witt/WittTheorem.lean/README.md) · [`src/Lib/ClassField/HeckeL/IdelicThetaSum.lean`](../../../ClassField/HeckeL/IdelicThetaSum.lean/README.md) · [`src/Lib/ClassField/Local/ArtinMap.lean`](../../../ClassField/Local/ArtinMap.lean/README.md) · [`src/Lib/General/NumberTheory/CMFields.lean`](../../../General/NumberTheory/CMFields.lean/README.md)
 <!-- /frag:index -->

@@ -47,7 +47,7 @@
 | 35 | [`_root_.New.Lift.KummerChart.Letter.IsNearestCut.hasSignBefore_or_isLongGap_of_two_sizes`](35-_root_.New.Lift.KummerChart.Letter.IsNearestCut.hasSignBefor.md) | lemma | 998–1041 | — | — | ⬜ | *not described yet* |
 | 36 | [`SidePairing.isScaledCupCoboundary_any_pattern`](36-SidePairing.isScaledCupCoboundary_any_pattern.md) | lemma | 1044–1112 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LongGap.lean](../LongGap.lean/README.md) · [SafeMoves.lean](../SafeMoves.lean/README.md)
+**Uses files:** [`src/New/Congruences/Lifting/LongGap.lean`](../LongGap.lean/README.md) · [`src/New/Congruences/Lifting/SafeMoves.lean`](../SafeMoves.lean/README.md)
 
-**Used by files:** [CupOrthogonalityBounds.lean](../CupOrthogonalityBounds.lean/README.md)
+**Used by files:** [`src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`](../CupOrthogonalityBounds.lean/README.md)
 <!-- /frag:index -->

@@ -48,7 +48,7 @@ content_hash: c60ae61cad62
 ## 1 · `New.Fock.norm_sq_le_norm_sq_add_norm_mulVec_add_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=26a2492f8102 noted=26a2492f8102 -->

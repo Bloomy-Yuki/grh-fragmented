@@ -41,25 +41,25 @@ content_hash: c63c8406ab8d
 - [`_root_.New.mk_complex_eq_mk_padicAlgCl`](02-_root_.New.mk_complex_eq_mk_padicAlgCl.md#frag-e68a2ec8)
 
 **Used by:**
-- [`epsPow_one`](11-epsPow_one-and-1-more.md#frag-037626bb)
-- [`isPrimitiveRoot_untilt_epsPow`](09-isPrimitiveRoot_untilt_epsPow.md#frag-05828a72)
-- [`PadicTest.exists_rootSystem_periodicSeq`](../../../PadicComparison/ToricTower.lean/30-PadicTest.exists_rootSystem_periodicSeq.md#frag-10f7caa5) · `src/Lib/PadicComparison/ToricTower.lean`
+- [`teichmullerCoordinate_comp_proj_charTwist`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/16-teichmullerCoordinate_comp_proj_charTwist.md#frag-a904b4c5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`exists_teichmuller_coordinate`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/17-exists_teichmuller_coordinate.md#frag-9f475c05) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.exists_map_eq_map_of_isTodaCancellation`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-cc1862f0) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`eq_zero_of_cup_eq_zero_of_isTodaCancellation`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/22-eq_zero_of_cup_eq_zero_of_isTodaCancellation.md#frag-288c8bd1) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`projSpace.exists_hodgeTateMap_pointClass_line`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`projSpace.exists_map_eq_map_of_isTodaCancellation`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-633c05bb) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`epsRoot`](10-epsRoot-and-1-more.md#frag-68718ffa)
-- [`teichmullerCoordinate_comp_proj_charTwist`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/16-teichmullerCoordinate_comp_proj_charTwist.md#frag-8f19559d) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`exists_teichmuller_coordinate`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/17-exists_teichmuller_coordinate.md#frag-9f475c05) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt`](../../../../New/Congruences/Lifting/ExponentLattices.lean/10-isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt.md#frag-a3fe2aac) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd`](../../../PadicComparison/Crystalline/ComparisonMap.lean/15-CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd.md#frag-aa605063) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`epsPowNNRat`](../../../PadicComparison/ToricTower.lean/13-epsPowNNRat-and-1-more.md#frag-eb9dc616) · `src/Lib/PadicComparison/ToricTower.lean`
+- [`PadicTest.exists_rootSystem_periodicSeq`](../../../PadicComparison/ToricTower.lean/30-PadicTest.exists_rootSystem_periodicSeq.md#frag-10f7caa5) · `src/Lib/PadicComparison/ToricTower.lean`
+- [`isPrimitiveRoot_untilt_epsPow`](09-isPrimitiveRoot_untilt_epsPow.md#frag-05828a72)
+- [`epsRoot`](10-epsRoot-and-1-more.md#frag-68718ffa)
+- [`epsPow_one`](11-epsPow_one-and-1-more.md#frag-037626bb)
+- [`isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt`](../../../../New/Congruences/Lifting/ExponentLattices.lean/10-isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt.md#frag-a3fe2aac) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-03d55bd2"></a>
 ## 1 · `epsPow` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d1fc4649c15 noted=2d1fc4649c15 -->

@@ -50,7 +50,7 @@
 | 38 | [`unfoldStage_eq_zero_of_latticeSplitsAt`](38-unfoldStage_eq_zero_of_latticeSplitsAt.md) | lemma | 1125–1154 | — | — | ⬜ | *not described yet* |
 | 39 | [`hasLatticeBounds_of_unfoldStage_ne_zero`](39-hasLatticeBounds_of_unfoldStage_ne_zero.md) | lemma | 1157–1235 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Unfolding.lean](../../../../Lib/Weil/Periods/Unfolding.lean/README.md) · [CharactersAtLevel.lean](../../Objects/CharactersAtLevel.lean/README.md) · [RowChain.lean](../../Objects/RowChain.lean/README.md) · [Frequency.lean](../Frequency.lean/README.md) · [GluedLevel.lean](../GluedLevel.lean/README.md) · [LevelIdeles.lean](../LevelIdeles.lean/README.md) · [Sandwich.lean](../Sandwich.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Periods/Unfolding.lean`](../../../../Lib/Weil/Periods/Unfolding.lean/README.md) · [`src/New/UpperBound/Objects/CharactersAtLevel.lean`](../../Objects/CharactersAtLevel.lean/README.md) · [`src/New/UpperBound/Objects/RowChain.lean`](../../Objects/RowChain.lean/README.md) · [`src/New/UpperBound/Seesaw/`](../README.md)
 
-**Used by files:** [Cut.lean](../Cut.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Seesaw/Cut.lean`](../Cut.lean/README.md)
 <!-- /frag:index -->

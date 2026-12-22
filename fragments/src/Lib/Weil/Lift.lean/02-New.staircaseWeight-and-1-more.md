@@ -40,17 +40,17 @@ content_hash: b6bc07aa1c83
 - [`decreasingPosition`](../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-c9077270) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 
 **Used by:**
-- [`FitsParams.exists_isJointHarmonic`](../../../New/UpperBound/Objects/AuxiliaryPair.lean/51-FitsParams.exists_isJointHarmonic.md#frag-0e8e2965) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`FitsParams.isJointHighest_productOfMinors`](../../../New/UpperBound/Objects/AuxiliaryPair.lean/48-FitsParams.isJointHighest_productOfMinors.md#frag-11b881d0) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`FitsParams.lowestKType_eq_staircaseWeight`](../../../New/UpperBound/Objects/AuxiliaryPair.lean/49-FitsParams.lowestKType_eq_staircaseWeight.md#frag-1cd222d2) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`_root_.New.staircaseWeight_of_eq_one`, `_root_.New.staircaseWeight_of_eq_neg_one`](../../../New/OneLift/ComparisonOperator/ExchangeData.lean/15-two_mul_r_le_b-and-4-more.md#frag-3b2c5790) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
-- [`New.isJointHighest_prod_det_pow_staircaseWeight`](07-New.isJointHighest_prod_det_pow_staircaseWeight.md#frag-681a1569)
-- [`conjHolomorphicWeight_eq_add_kernelWeight`](../../../New/OneLift/ComparisonOperator/ExchangeData.lean/19-conjHolomorphicWeight_eq_add_kernelWeight.md#frag-6ab19ace) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`letterPoly_highestVector_mem_holomorphicData`](../../SiegelWeil/Reproduction.lean/07-letterPoly_highestVector_mem_holomorphicData.md#frag-bcb1fa06) · `src/Lib/SiegelWeil/Reproduction.lean`
+- [`New.isJointHighest_prod_det_pow_staircaseWeight`](07-New.isJointHighest_prod_det_pow_staircaseWeight.md#frag-681a1569)
+- [`_root_.New.staircaseWeight_of_eq_one`, `_root_.New.staircaseWeight_of_eq_neg_one`](../../../New/OneLift/ComparisonOperator/ExchangeData.lean/15-two_mul_r_le_b-and-4-more.md#frag-3b2c5790) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`kernelWeight`](../../../New/OneLift/ComparisonOperator/ExchangeData.lean/16-orderW-and-2-more.md#frag-e4b8db3c) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
-- [`fockPoly_highestVector`](../../../New/UpperBound/Objects/AuxiliaryPair.lean/47-fockPoly_highestVector.md#frag-204cdcfb) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`conjHolomorphicWeight_eq_add_kernelWeight`](../../../New/OneLift/ComparisonOperator/ExchangeData.lean/19-conjHolomorphicWeight_eq_add_kernelWeight.md#frag-ce873f88) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`FitsParams.isJointHighest_productOfMinors`](../../../New/UpperBound/Objects/AuxiliaryPair.lean/48-FitsParams.isJointHighest_productOfMinors.md#frag-11b881d0) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`FitsParams.lowestKType_eq_staircaseWeight`](../../../New/UpperBound/Objects/AuxiliaryPair.lean/49-FitsParams.lowestKType_eq_staircaseWeight.md#frag-27cbd4ef) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`FitsParams.exists_isJointHarmonic`](../../../New/UpperBound/Objects/AuxiliaryPair.lean/51-FitsParams.exists_isJointHarmonic.md#frag-0e8e2965) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`New.exists_smul_schurCoeffPoly_eq_jointHarmonic`](../CompactLift/DefiniteThetaLift.lean/04-New.exists_smul_schurCoeffPoly_eq_jointHarmonic.md#frag-b0d13fc8) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`productOfMinors`](../../../New/UpperBound/Objects/AuxiliaryPair.lean/45-productOfMinors.md#frag-ca0e519f) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`fockPoly_highestVector`](../../../New/UpperBound/Objects/AuxiliaryPair.lean/47-fockPoly_highestVector.md#frag-204cdcfb) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-c5b68b45"></a>

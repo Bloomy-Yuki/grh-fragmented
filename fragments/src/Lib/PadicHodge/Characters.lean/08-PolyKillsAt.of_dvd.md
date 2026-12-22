@@ -48,7 +48,7 @@ content_hash: 888e24a9c35e
 ## 1 · `PolyKillsAt.of_dvd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b95199e62462 noted=b95199e62462 -->

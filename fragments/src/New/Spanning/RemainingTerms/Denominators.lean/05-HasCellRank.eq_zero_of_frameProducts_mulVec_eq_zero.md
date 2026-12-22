@@ -50,7 +50,7 @@ content_hash: 11f24b27ea38
 ## 1 · `HasCellRank.eq_zero_of_frameProducts_mulVec_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=225ecbbabbee noted=225ecbbabbee -->

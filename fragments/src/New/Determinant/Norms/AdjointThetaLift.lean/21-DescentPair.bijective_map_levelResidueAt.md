@@ -50,7 +50,7 @@ content_hash: fc8051d11096
 ## 1 · `DescentPair.bijective_map_levelResidueAt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8163dc4df9cd noted=8163dc4df9cd -->

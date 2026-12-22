@@ -37,15 +37,15 @@ content_hash: 6edfe7770ef6
 
 **Depends on:**
 - [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/Derivatives/FormalGroup/ThetaProducts.lean`](../../FormalGroup/ThetaProducts.lean/README.md)
+- [`src/New/UpperBound/Size/ShortColumns.lean`](../../../UpperBound/Size/ShortColumns.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-10484c11"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eb52bfa69308 noted=eb52bfa69308 -->
@@ -57,10 +57,7 @@ import New.UpperBound.Size.ShortColumns
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-1a45fd11"></a>

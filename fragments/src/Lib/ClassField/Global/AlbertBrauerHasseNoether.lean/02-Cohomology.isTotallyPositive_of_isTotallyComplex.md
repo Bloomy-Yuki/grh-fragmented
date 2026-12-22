@@ -41,15 +41,15 @@ content_hash: d5e6852b2246
 - [`ext`](../../GaloisCohomology/KummerCyclicClasses.lean/02-ext.md#frag-330b9a07) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 
 **Used by:**
-- [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](../../../GaloisRep/BaseChange/GlobalRoot.lean/06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-3311d1ff) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 - [`isStep_stepField`](../../Grunwald.lean/15-isStep_stepField.md#frag-42c9851a) · `src/Lib/ClassField/Grunwald.lean`
+- [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](../../../GaloisRep/BaseChange/GlobalRoot.lean/06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-3311d1ff) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 <!-- /frag:links -->
 
 <a id="frag-7f8674c1"></a>
 ## 1 · `Cohomology.isTotallyPositive_of_isTotallyComplex` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e009f9041d57 noted=e009f9041d57 -->

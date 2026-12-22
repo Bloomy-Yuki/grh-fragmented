@@ -36,7 +36,7 @@
 | 24 | [`CriticalPair.isTameFor_mul_and_lValueProd_eq`](24-CriticalPair.isTameFor_mul_and_lValueProd_eq.md) | theorem | 436–457 | — | — | ⬜ | *not described yet* |
 | 25 | [`CriticalPair.isTameFor_inv_mul_pow`](25-CriticalPair.isTameFor_inv_mul_pow.md) | lemma | 460–473 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [GridPaths.lean](../../AuxiliaryForms/GridPaths.lean/README.md) · [ExchangeData.lean](../../../OneLift/ComparisonOperator/ExchangeData.lean/README.md) · [TwistedRatio.lean](../../../OneLift/HeckeValues/TwistedRatio.lean/README.md)
+**Uses files:** [`src/New/Determinant/AuxiliaryForms/GridPaths.lean`](../../AuxiliaryForms/GridPaths.lean/README.md) · [`src/New/OneLift/ComparisonOperator/ExchangeData.lean`](../../../OneLift/ComparisonOperator/ExchangeData.lean/README.md) · [`src/New/OneLift/HeckeValues/TwistedRatio.lean`](../../../OneLift/HeckeValues/TwistedRatio.lean/README.md)
 
-**Used by files:** [GridFirstColumns.lean](../../AuxiliaryForms/GridFirstColumns.lean/README.md) · [Turns.lean](../../AuxiliaryForms/Turns.lean/README.md) · [ChainNorms.lean](../ChainNorms.lean/README.md)
+**Used by files:** [`src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`](../../AuxiliaryForms/GridFirstColumns.lean/README.md) · [`src/New/Determinant/AuxiliaryForms/Turns.lean`](../../AuxiliaryForms/Turns.lean/README.md) · [`src/New/Determinant/Chain/ChainNorms.lean`](../ChainNorms.lean/README.md)
 <!-- /frag:index -->

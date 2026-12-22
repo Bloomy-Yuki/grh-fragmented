@@ -46,7 +46,7 @@ content_hash: 5065c1ee2256
 ## 1 · `map_vacuum_comp_equiv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=46378162edca noted=46378162edca -->

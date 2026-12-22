@@ -42,32 +42,32 @@ content_hash: 784fb05abc1a
 - [`liftIntegralFn`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/35-liftIntegralFn.md#frag-bbc314e1) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
+- [`mem_ramified_of_mem_ramifiedSourceForms`](../../Divisibility/SetupAtLevel.lean/11-mem_ramified_of_mem_ramifiedSourceForms.md#frag-4c6a7652) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`map_mem_ramified`](37-map_mem_ramified.md#frag-4c12cfc6)
+- [`upOperator_mem_ramified`, `upOperator_pow_mem_ramified`](38-upOperator_mem_ramified-and-1-more.md#frag-7a72597d)
+- [`mem_ramified`](41-mem_ramified.md#frag-52771282)
+- [`apply_liftFn_eq_zero_of_smul_invariant`](42-apply_liftFn_eq_zero_of_smul_invariant.md#frag-7e58e926)
 - [`apply_liftFn_indicator_eq_zero`](43-apply_liftFn_indicator_eq_zero.md#frag-145cd08b)
 - [`mirrorDatum_eq_unitCorner`](46-mirrorDatum_eq_unitCorner.md#frag-1599ebc9)
-- [`compUpTo_gluedLift_eq_smul`](55-compUpTo_gluedLift_eq_smul.md#frag-1d122a91)
-- [`upOperator_compUpTo_direct`](53-upOperator_compUpTo_direct.md#frag-47eaf534)
-- [`map_mem_ramified`](37-map_mem_ramified.md#frag-4c12cfc6)
-- [`mem_ramified_of_mem_ramifiedSourceForms`](../../Divisibility/SetupAtLevel.lean/11-mem_ramified_of_mem_ramifiedSourceForms.md#frag-4c6a7652) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`mem_ramified`](41-mem_ramified.md#frag-52771282)
-- [`upOperator_direct`](49-upOperator_direct.md#frag-53cc3bf3)
 - [`mirror_eq_upOperator_direct`](47-mirror_eq_upOperator_direct.md#frag-61ea7b3a)
-- [`compUpTo_direct_mem_ramified`](52-compUpTo_direct_mem_ramified.md#frag-716eb9d1)
-- [`upOperator_mem_ramified`, `upOperator_pow_mem_ramified`](38-upOperator_mem_ramified-and-1-more.md#frag-7a72597d)
-- [`sum_charDatum_lastColDatum`](50-sum_charDatum_lastColDatum.md#frag-7c593818)
-- [`apply_liftFn_eq_zero_of_smul_invariant`](42-apply_liftFn_eq_zero_of_smul_invariant.md#frag-7e58e926)
 - [`mirror_eq_direct_upOperator`](48-mirror_eq_direct_upOperator.md#frag-87b77595)
+- [`upOperator_direct`](49-upOperator_direct.md#frag-53cc3bf3)
+- [`sum_charDatum_lastColDatum`](50-sum_charDatum_lastColDatum.md#frag-7c593818)
 - [`glued_eq_direct_direct_upOperator`](51-glued_eq_direct_direct_upOperator.md#frag-895a3aec)
-- [`charDatum`, `gluedDatum`, `lastColDatum`, `lastRowDatum`](20-lastRowDatum-and-5-more.md#frag-0ec29bda)
-- [`pairWeilFinite_schrodingerOpAt`](../Columns.lean/17-pairWeilFinite_schrodingerOpAt.md#frag-0f8ef415) · `src/New/UpperBound/Objects/Columns.lean`
-- [`directDatum_mul_mul_of_mem_mirabolic`](33-directDatum_mul_mul_of_mem_mirabolic.md#frag-24da92d4)
-- [`isSchwartzBruhat_liftFn_mul`](../Columns.lean/16-isSchwartzBruhat_liftFn_mul.md#frag-3223923f) · `src/New/UpperBound/Objects/Columns.lean`
-- [`liftInPairs_gluedDoubleLiftDatum`](../../Divisibility/ValuationAtLevel.lean/14-liftInPairs_gluedDoubleLiftDatum.md#frag-550698a3) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`compUpTo_direct_mem_ramified`](52-compUpTo_direct_mem_ramified.md#frag-716eb9d1)
+- [`upOperator_compUpTo_direct`](53-upOperator_compUpTo_direct.md#frag-47eaf534)
+- [`compUpTo_gluedLift_eq_smul`](55-compUpTo_gluedLift_eq_smul.md#frag-1d122a91)
 - [`lift_schrodingerOpAt_comp`](../../Divisibility/ValuationAtLevel.lean/07-lift_schrodingerOpAt_comp.md#frag-5f527e35) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`liftFn_comp_mul`, `liftFn_inclGL`](19-liftFn_comp_mul-and-1-more.md#frag-61fa783e)
+- [`liftInPairs_gluedDoubleLiftDatum`](../../Divisibility/ValuationAtLevel.lean/14-liftInPairs_gluedDoubleLiftDatum.md#frag-550698a3) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`liftFn_eq_residueDatum`](../Columns.lean/14-liftFn_eq_residueDatum.md#frag-6a4f0cc8) · `src/New/UpperBound/Objects/Columns.lean`
 - [`isSchwartzBruhat_liftFn`](../Columns.lean/15-isSchwartzBruhat_liftFn.md#frag-8f8779f8) · `src/New/UpperBound/Objects/Columns.lean`
+- [`isSchwartzBruhat_liftFn_mul`](../Columns.lean/16-isSchwartzBruhat_liftFn_mul.md#frag-3223923f) · `src/New/UpperBound/Objects/Columns.lean`
+- [`pairWeilFinite_schrodingerOpAt`](../Columns.lean/17-pairWeilFinite_schrodingerOpAt.md#frag-0f8ef415) · `src/New/UpperBound/Objects/Columns.lean`
+- [`liftFn_comp_mul`, `liftFn_inclGL`](19-liftFn_comp_mul-and-1-more.md#frag-61fa783e)
+- [`lastRowDatum`, `lastColDatum`, `charDatum`, `gluedDatum`](20-lastRowDatum-and-5-more.md#frag-3729bd76)
 - [`liftFn_indicator_apply`](26-liftFn_indicator_apply.md#frag-d614d23c)
 - [`exists_inclGL_eq`](30-exists_inclGL_eq.md#frag-d8497f56)
+- [`directDatum_mul_mul_of_mem_mirabolic`](33-directDatum_mul_mul_of_mem_mirabolic.md#frag-24da92d4)
 <!-- /frag:links -->
 
 <a id="frag-6f5ef851"></a>

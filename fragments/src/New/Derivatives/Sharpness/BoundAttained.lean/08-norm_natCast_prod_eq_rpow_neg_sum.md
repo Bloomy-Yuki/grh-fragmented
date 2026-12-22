@@ -48,7 +48,7 @@ content_hash: 585f65884b59
 ## 1 · `norm_natCast_prod_eq_rpow_neg_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=35d5402fc6c5 noted=35d5402fc6c5 -->

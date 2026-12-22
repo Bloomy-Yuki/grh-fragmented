@@ -43,16 +43,16 @@ content_hash: 5a555f0bcb90
 - [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 
 **Used by:**
-- [`pow_smul_mem_span_of_unit`](14-pow_smul_mem_span_of_unit.md#frag-39efb3bc)
-- [`IsRadiusFactorization`](19-IsRadiusFactorization.md#frag-4cd9e964)
 - [`mem_natCongruentSet`](13-mem_natCongruentSet.md#frag-77f76562)
+- [`pow_smul_mem_span_of_unit`](14-pow_smul_mem_span_of_unit.md#frag-63d4217c)
+- [`IsRadiusFactorization`](19-IsRadiusFactorization.md#frag-4cd9e964)
 <!-- /frag:links -->
 
 <a id="frag-40d3fe50"></a>
 ## 1 · `natCongruentSet` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4a0b3293035b noted=4a0b3293035b -->

@@ -45,7 +45,7 @@ content_hash: 5e7c11f8f02a
 - [`_root_.New.integrable_two_div_norm_pow`](19-_root_.New.integrable_two_div_norm_pow.md#frag-3fd8b8e0)
 
 **Used by:**
-- [`integrable_dsKernel_mul_norm_pow`, `integrable`](21-integrable-and-3-more.md#frag-737d53e0)
+- [`integrable`, `integrable_dsKernel_mul_norm_pow`](21-integrable-and-3-more.md#frag-e3a8315f)
 - [`exists_integration_by_parts`](../../Rigidity/KernelFixes.lean/10-exists_integration_by_parts.md#frag-8bacd641) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 <!-- /frag:links -->
 

@@ -48,7 +48,7 @@ content_hash: 30b798c8b449
 ## 1 · `New.Selmer.ker_compLeft_mkQ_eq_pPowMultiples` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6934e99a6e83 noted=6934e99a6e83 -->

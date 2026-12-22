@@ -56,9 +56,9 @@ content_hash: 31e04a492227
 - [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 
 **Used by:**
-- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](../SeesawIdentity.lean/16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`sum_quotient_chosenLevel_eq_sum_cutPoints`](../SeesawIdentity.lean/14-sum_quotient_chosenLevel_eq_sum_cutPoints.md#frag-e41f950e) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`smul_mem_cutPoints_iff`](10-smul_mem_cutPoints_iff.md#frag-f38007e2)
+- [`sum_quotient_chosenLevel_eq_sum_cutPoints`](../SeesawIdentity.lean/14-sum_quotient_chosenLevel_eq_sum_cutPoints.md#frag-e41f950e) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](../SeesawIdentity.lean/16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`isAdmissibleCombination_cutSumAt`](17-isAdmissibleCombination_cutSumAt.md#frag-7c60b01b)
 - [`cutMultiplicity_smul`](11-cutMultiplicity_smul.md#frag-d44e9f78)
 <!-- /frag:links -->

@@ -58,7 +58,7 @@ content_hash: cdd5591b2f11
 ## 1 · `geometricSide_singleton_eq_zero_of_forall` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dd8c5ef851b4 noted=dd8c5ef851b4 -->

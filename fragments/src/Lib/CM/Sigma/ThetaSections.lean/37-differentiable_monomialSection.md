@@ -42,15 +42,15 @@ content_hash: d50f11677d8d
 
 **Used by:**
 - [`exists_conjugate_section`](../../ConjugateCurve.lean/08-exists_conjugate_section.md#frag-4d73a71b) · `src/Lib/CM/ConjugateCurve.lean`
-- [`exists_isResolutionProduct_of_isTightFrame`](../../../../New/Derivatives/Vacuum/TightFrames.lean/39-exists_isResolutionProduct_of_isTightFrame.md#frag-dc04d8f7) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`monomialSection_mem`](39-monomialSection_mem.md#frag-eaab4a96)
+- [`exists_isResolutionProduct_of_isTightFrame`](../../../../New/Derivatives/Vacuum/TightFrames.lean/39-exists_isResolutionProduct_of_isTightFrame.md#frag-dc04d8f7) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 <!-- /frag:links -->
 
 <a id="frag-530a9af0"></a>
 ## 1 · `differentiable_monomialSection` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4e095cf73273 noted=4e095cf73273 -->

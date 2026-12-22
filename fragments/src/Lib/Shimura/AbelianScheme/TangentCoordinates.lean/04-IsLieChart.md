@@ -40,19 +40,19 @@ content_hash: a7fc351cd425
 - [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`exists_isLieChart`](20-exists_isLieChart.md#frag-4b35e6ed)
+- [`IsLieChart.isEtaleChart`, `IsLieChart.zero_landsIn`, `IsLieChart.tangentCoords_smul`, `IsLieChart.tangentCoords_add`](18-IsLieChart.isEtaleChart-and-3-more.md#frag-7b7b5bb2)
 - [`IsLieChart.of_isEtaleChart`](19-IsLieChart.of_isEtaleChart.md#frag-4f6d1388)
-- [`Uniformisation.hasSignature_iff`](../../Uniformisation/HolomorphicFamilies.lean/29-Uniformisation.hasSignature_iff.md#frag-57df1740) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
-- [`IsLieChart.isEtaleChart`, `IsLieChart.tangentCoords_smul`, `IsLieChart.zero_landsIn`, `IsLieChart.tangentCoords_add`](18-IsLieChart.isEtaleChart-and-3-more.md#frag-7b7b5bb2)
+- [`exists_isLieChart`](20-exists_isLieChart.md#frag-4b35e6ed)
 - [`Variety.exists_isLieChart_hasSignature`](../../ThetaModuli/FamilyFromPoints.lean/27-Variety.exists_isLieChart_hasSignature.md#frag-b7d008bb) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`Uniformisation.hasSignature_iff`](../../Uniformisation/HolomorphicFamilies.lean/29-Uniformisation.hasSignature_iff.md#frag-57df1740) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 <!-- /frag:links -->
 
 <a id="frag-0d83841a"></a>
 ## 1 · `IsLieChart` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4db0a84d69a8 noted=4db0a84d69a8 -->

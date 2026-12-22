@@ -52,7 +52,7 @@ content_hash: 71f7369afc5c
 ## 1 · `Filling.mem_link_weylElem_mul_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=291e4a574db5 noted=291e4a574db5 -->

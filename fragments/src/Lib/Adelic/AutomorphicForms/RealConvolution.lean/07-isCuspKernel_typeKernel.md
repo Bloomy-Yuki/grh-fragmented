@@ -49,15 +49,15 @@ content_hash: 2fbc988231fe
 - [`isIdempotentKernel_typeKernel`](06-isIdempotentKernel_typeKernel.md#frag-08776359)
 
 **Used by:**
-- [`New.Exchange.norm_le_half_of_firstMinimum_lt`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/10-New.Exchange.norm_le_half_of_firstMinimum_lt.md#frag-03e95203) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`New.Exchange.poincare_period_translatedCoeff_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/11-New.Exchange.poincare_period_translatedCoeff_eq_zero.md#frag-0ba23b37) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`trace_comparison`](../../TraceFormula/TraceComparison.lean/21-trace_comparison.md#frag-32446259) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`trace_eq_of_isCuspidalAt`](../../TraceFormula/CuspidalComparison.lean/04-trace_eq_of_isCuspidalAt.md#frag-46bca3af) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
+- [`trace_comparison`](../../TraceFormula/TraceComparison.lean/21-trace_comparison.md#frag-32446259) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`isCuspKernel_typeKernel_neg_of_isJointHarmonic`](../../../Weil/Lift.lean/19-isCuspKernel_typeKernel_neg_of_isJointHarmonic.md#frag-a2478a77) · `src/Lib/Weil/Lift.lean`
 - [`isHalfEdge_of_oscillatorPair`](../../../Weil/Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-5dd51ee9) · `src/Lib/Weil/Lift.lean`
 - [`isConjKernelPair_kernelPair`](../../../Weil/Seesaw.lean/05-isConjKernelPair_kernelPair.md#frag-8334851f) · `src/Lib/Weil/Seesaw.lean`
-- [`isCuspKernel_typeKernel_neg_of_isJointHarmonic`](../../../Weil/Lift.lean/19-isCuspKernel_typeKernel_neg_of_isJointHarmonic.md#frag-a2478a77) · `src/Lib/Weil/Lift.lean`
-- [`isCuspKernel_typeKernel_paramW`](../../../../New/UpperBound/Objects/Rows.lean/27-isCuspKernel_typeKernel_paramW.md#frag-ce1d13af) · `src/New/UpperBound/Objects/Rows.lean`
+- [`New.Exchange.norm_le_half_of_firstMinimum_lt`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/10-New.Exchange.norm_le_half_of_firstMinimum_lt.md#frag-03e95203) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.poincare_period_translatedCoeff_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/11-New.Exchange.poincare_period_translatedCoeff_eq_zero.md#frag-0ba23b37) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`New.Exchange.norm_le_half_of_le_firstMinimum`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/16-New.Exchange.norm_le_half_of_le_firstMinimum.md#frag-e3d4950c) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`isCuspKernel_typeKernel_paramW`](../../../../New/UpperBound/Objects/Rows.lean/27-isCuspKernel_typeKernel_paramW.md#frag-ce1d13af) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-60b7d359"></a>

@@ -49,7 +49,7 @@ content_hash: c4541159bc6b
 ## 1 · `lintegral_lintegral_fourier_integral_kernel_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cbf43d7f16f8 noted=cbf43d7f16f8 -->

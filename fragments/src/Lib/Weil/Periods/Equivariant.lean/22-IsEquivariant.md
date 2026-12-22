@@ -45,37 +45,37 @@ content_hash: 4d25bcf96e4f
 - [`unipotentChar`](17-unipotentChar.md#frag-00c140cc)
 
 **Used by:**
+- [`IsEquivariant.unipotent_mul_constTerm`](../ConstantTerm.lean/33-IsEquivariant.unipotent_mul_constTerm.md#frag-7f54133b) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`continuous_unfoldStep`](../ConstantTerm.lean/35-continuous_unfoldStep.md#frag-b2c58e41) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`isEquivariant_unfoldStep`](../ConstantTerm.lean/37-isEquivariant_unfoldStep.md#frag-88ee619e) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`isEquivariant_sourceFn`](27-isEquivariant_sourceFn.md#frag-4e340343)
+- [`IsEquivariant.eq_sourceFn`](28-IsEquivariant.eq_sourceFn.md#frag-845861f5)
+- [`continuous_classTerm`](../Unfolding.lean/09-continuous_classTerm.md#frag-280e3fc6) · `src/Lib/Weil/Periods/Unfolding.lean`
+- [`classTerm_smul`](../Unfolding.lean/10-classTerm_smul.md#frag-74c5f141) · `src/Lib/Weil/Periods/Unfolding.lean`
+- [`exists_tsum_enorm_classTerm_le`](../Unfolding.lean/11-exists_tsum_enorm_classTerm_le.md#frag-3f3c1476) · `src/Lib/Weil/Periods/Unfolding.lean`
+- [`lintegral_tsum_enorm_classTerm_lt_top`](../Unfolding.lean/12-lintegral_tsum_enorm_classTerm_lt_top.md#frag-adee1810) · `src/Lib/Weil/Periods/Unfolding.lean`
+- [`hasSum_integral_classTerm`](../Unfolding.lean/13-hasSum_integral_classTerm.md#frag-295c6449) · `src/Lib/Weil/Periods/Unfolding.lean`
+- [`exists_classTerm_mul_eq_of_not_survives`](../Unfolding.lean/14-exists_classTerm_mul_eq_of_not_survives.md#frag-92b8bc2f) · `src/Lib/Weil/Periods/Unfolding.lean`
+- [`integral_tsum_classTerm_eq_zero`](../Unfolding.lean/15-integral_tsum_classTerm_eq_zero.md#frag-6f60b4d7) · `src/Lib/Weil/Periods/Unfolding.lean`
+- [`tsum_integral_eq_of_not_survives`](../Unfolding.lean/16-tsum_integral_eq_of_not_survives.md#frag-34363273) · `src/Lib/Weil/Periods/Unfolding.lean`
 - [`tsum_agreeingTranslates`](../Unfolding.lean/20-tsum_agreeingTranslates.md#frag-0b6f6e07) · `src/Lib/Weil/Periods/Unfolding.lean`
 - [`tsum_integral_classTerm_agreeingClasses`](../Unfolding.lean/21-tsum_integral_classTerm_agreeingClasses.md#frag-18a7603f) · `src/Lib/Weil/Periods/Unfolding.lean`
-- [`exists_tsum_enorm_classTerm_mul_le`](../Unfolding.lean/24-exists_tsum_enorm_classTerm_mul_le.md#frag-1b28944d) · `src/Lib/Weil/Periods/Unfolding.lean`
-- [`continuous_classTerm`](../Unfolding.lean/09-continuous_classTerm.md#frag-280e3fc6) · `src/Lib/Weil/Periods/Unfolding.lean`
-- [`hasSum_unfoldStep`](../Unfolding.lean/23-hasSum_unfoldStep.md#frag-28d62e9c) · `src/Lib/Weil/Periods/Unfolding.lean`
-- [`hasSum_integral_classTerm`](../Unfolding.lean/13-hasSum_integral_classTerm.md#frag-295c6449) · `src/Lib/Weil/Periods/Unfolding.lean`
-- [`exists_tsum_enorm_unfoldStep_mul_le`](../Unfolding.lean/25-exists_tsum_enorm_unfoldStep_mul_le.md#frag-2f435cc7) · `src/Lib/Weil/Periods/Unfolding.lean`
-- [`tsum_integral_eq_of_not_survives`](../Unfolding.lean/16-tsum_integral_eq_of_not_survives.md#frag-34363273) · `src/Lib/Weil/Periods/Unfolding.lean`
-- [`exists_tsum_enorm_classTerm_le`](../Unfolding.lean/11-exists_tsum_enorm_classTerm_le.md#frag-3f3c1476) · `src/Lib/Weil/Periods/Unfolding.lean`
-- [`isEquivariant_sourceFn`](27-isEquivariant_sourceFn.md#frag-4e340343)
-- [`integral_tsum_classTerm_eq_zero`](../Unfolding.lean/15-integral_tsum_classTerm_eq_zero.md#frag-6f60b4d7) · `src/Lib/Weil/Periods/Unfolding.lean`
-- [`classTerm_smul`](../Unfolding.lean/10-classTerm_smul.md#frag-74c5f141) · `src/Lib/Weil/Periods/Unfolding.lean`
-- [`IsEquivariant.unipotent_mul_constTerm`](../ConstantTerm.lean/33-IsEquivariant.unipotent_mul_constTerm.md#frag-7f54133b) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`IsEquivariant.integrable_mul`](../../../../New/UpperBound/Objects/PoincareMap.lean/10-IsEquivariant.integrable_mul.md#frag-80ed754f) · `src/New/UpperBound/Objects/PoincareMap.lean`
-- [`IsEquivariant.eq_sourceFn`](28-IsEquivariant.eq_sourceFn.md#frag-845861f5)
-- [`isEquivariant_unfoldStep`](../ConstantTerm.lean/37-isEquivariant_unfoldStep.md#frag-88ee619e) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`exists_classTerm_mul_eq_of_not_survives`](../Unfolding.lean/14-exists_classTerm_mul_eq_of_not_survives.md#frag-92b8bc2f) · `src/Lib/Weil/Periods/Unfolding.lean`
-- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-9bc9aef5) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`mul_constTermAtStringMap_unipotent_mul`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/11-mul_constTermAtStringMap_unipotent_mul.md#frag-a20ee373) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`exists_integral_poincareSeries_eq_period`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-ab918dda) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`lintegral_tsum_enorm_classTerm_lt_top`](../Unfolding.lean/12-lintegral_tsum_enorm_classTerm_lt_top.md#frag-adee1810) · `src/Lib/Weil/Periods/Unfolding.lean`
-- [`continuous_unfoldStep`](../ConstantTerm.lean/35-continuous_unfoldStep.md#frag-b2c58e41) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`exists_equiv_agreeingTranslates`](../Unfolding.lean/22-exists_equiv_agreeingTranslates.md#frag-d00a96fe) · `src/Lib/Weil/Periods/Unfolding.lean`
+- [`hasSum_unfoldStep`](../Unfolding.lean/23-hasSum_unfoldStep.md#frag-28d62e9c) · `src/Lib/Weil/Periods/Unfolding.lean`
+- [`exists_tsum_enorm_classTerm_mul_le`](../Unfolding.lean/24-exists_tsum_enorm_classTerm_mul_le.md#frag-1b28944d) · `src/Lib/Weil/Periods/Unfolding.lean`
+- [`exists_tsum_enorm_unfoldStep_mul_le`](../Unfolding.lean/25-exists_tsum_enorm_unfoldStep_mul_le.md#frag-2f435cc7) · `src/Lib/Weil/Periods/Unfolding.lean`
 - [`integral_besselGroup_unfold`](../Unfolding.lean/26-integral_besselGroup_unfold.md#frag-f18c8f84) · `src/Lib/Weil/Periods/Unfolding.lean`
+- [`exists_integral_poincareSeries_eq_period`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-ab918dda) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`IsEquivariant.integrable_mul`](../../../../New/UpperBound/Objects/PoincareMap.lean/10-IsEquivariant.integrable_mul.md#frag-80ed754f) · `src/New/UpperBound/Objects/PoincareMap.lean`
+- [`mul_constTermAtStringMap_unipotent_mul`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/11-mul_constTermAtStringMap_unipotent_mul.md#frag-a20ee373) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-9bc9aef5) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-56c1fe8e"></a>
 ## 1 · `IsEquivariant` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52110b317430 noted=52110b317430 -->

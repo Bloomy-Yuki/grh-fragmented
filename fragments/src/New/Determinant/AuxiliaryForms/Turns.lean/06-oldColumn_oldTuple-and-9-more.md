@@ -68,10 +68,10 @@ content_hash: fb7669aecefc
 **Used by:**
 - [`sum_eq_of_squareLaw`](21-sum_eq_of_squareLaw.md#frag-3b01572c)
 - [`exists_isPathDatum`](20-exists_isPathDatum.md#frag-1c194b70)
-- [`columnFourier_tupleAction`](11-columnFourier_tupleAction.md#frag-31fa540a)
 - [`sum_tuplesOn_oldEdges`](08-sum_tuplesOn_oldEdges.md#frag-f43aef59)
-- [`turned_tupleAction`](16-turned_tupleAction.md#frag-48d9e66b)
+- [`columnFourier_tupleAction`](11-columnFourier_tupleAction.md#frag-31fa540a)
 - [`sum_tuplesOn_newEdges`](09-sum_tuplesOn_newEdges.md#frag-6af0fcdc)
+- [`turned_tupleAction`](16-turned_tupleAction.md#frag-48d9e66b)
 - [`columnFourier_congr`](10-columnFourier_congr.md#frag-1102eb97)
 - [`hasLeftInv_of_columnFourier_ne_zero`](12-hasLeftInv_of_columnFourier_ne_zero.md#frag-46d59554)
 <!-- /frag:links -->

@@ -51,7 +51,7 @@ content_hash: e9bf190189d4
 ## 1 · `reduction_apply_eq_one_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=df8a6f9e856a noted=df8a6f9e856a -->

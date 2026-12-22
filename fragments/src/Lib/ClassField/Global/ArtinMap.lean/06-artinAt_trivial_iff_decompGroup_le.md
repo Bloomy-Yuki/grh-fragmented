@@ -45,15 +45,15 @@ content_hash: d74545a8bcad
 - [`range_abelianLift_comp_artinAt`](05-range_abelianLift_comp_artinAt.md#frag-62b6f4f6)
 
 **Used by:**
-- [`IsPlaceOver.isMatched_of_decompGroup_le`](../../../GaloisRep/Main/OddRank.lean/06-IsPlaceOver.isMatched_of_decompGroup_le.md#frag-e602a04d) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/14-New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one.md#frag-f82f84b6) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`IsPlaceOver.isMatched_of_decompGroup_le`](../../../GaloisRep/Main/OddRank.lean/06-IsPlaceOver.isMatched_of_decompGroup_le.md#frag-e602a04d) · `src/Lib/GaloisRep/Main/OddRank.lean`
 <!-- /frag:links -->
 
 <a id="frag-8b514440"></a>
 ## 1 · `artinAt_trivial_iff_decompGroup_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e18f96e9ea85 noted=e18f96e9ea85 -->

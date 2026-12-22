@@ -51,7 +51,7 @@ content_hash: 3c4b6dfbf6dd
 ## 1 · `Variety.fibrePointMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=83f87e0aada7 noted=83f87e0aada7 -->

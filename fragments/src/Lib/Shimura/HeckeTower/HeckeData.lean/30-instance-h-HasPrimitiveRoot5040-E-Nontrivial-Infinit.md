@@ -48,7 +48,7 @@ content_hash: b735506ad6c6
 ## 1 · `instance [h : HasPrimitiveRoot5040 E] : Nontrivial (Infinit…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eb8fffb24010 noted=eb8fffb24010 -->

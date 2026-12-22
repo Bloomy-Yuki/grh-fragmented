@@ -50,7 +50,7 @@ content_hash: 6377ce2e0030
 ## 1 · `integral_tripleMeasure` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c9c088f5eff4 noted=c9c088f5eff4 -->

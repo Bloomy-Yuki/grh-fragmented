@@ -44,18 +44,18 @@ content_hash: dac43dcf5333
 - [`χ`](../../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`periodTensorMap_sum_lTensor_eq`](23-periodTensorMap_sum_lTensor_eq.md#frag-0570ba1e)
-- [`isCrystalline`](18-isCrystalline.md#frag-204a0c88)
-- [`tendsto_jump`](20-tendsto_jump.md#frag-63a6123f)
 - [`isCrystallineUpTo_tateTwistHom`](13-isCrystallineUpTo_tateTwistHom.md#frag-bb97b82b)
 - [`exists_isCrystallineUpTo_tateTwistHom`](17-exists_isCrystallineUpTo_tateTwistHom.md#frag-e6a59c6d)
+- [`isCrystalline`](18-isCrystalline.md#frag-204a0c88)
+- [`tendsto_jump`](20-tendsto_jump.md#frag-63a6123f)
+- [`periodTensorMap_sum_lTensor_eq`](23-periodTensorMap_sum_lTensor_eq.md#frag-0570ba1e)
 <!-- /frag:links -->
 
 <a id="frag-7d9bea9e"></a>
 ## 1 · `viaGroupRing_tateTwistHom` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d852afe4d2a noted=2d852afe4d2a -->

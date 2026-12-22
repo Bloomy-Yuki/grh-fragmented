@@ -46,9 +46,9 @@ content_hash: 3eb08c71debc
 - [`coe_divStar`](../Basic.lean/05-coe_divStar-and-1-more.md#frag-cedb6ee1) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:**
-- [`baseChangeAlgebraic`](14-baseChangeAlgebraic.md#frag-2e874a7f)
 - [`baseChange_mul_upsilon_zpow_inv_apply`](../../Avatar/HeckeBaseChange.lean/04-baseChange_mul_upsilon_zpow_inv_apply.md#frag-30d42f3a) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
 - [`isHeckeOfType`](13-isHeckeOfType.md#frag-f180ce4e)
+- [`baseChangeAlgebraic`](14-baseChangeAlgebraic.md#frag-2e874a7f)
 <!-- /frag:links -->
 
 <a id="frag-b8cee57b"></a>

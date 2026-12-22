@@ -44,14 +44,14 @@ content_hash: 52d4d07bc15e
 - [`stdColDatum_mem_schwartzBruhat`](10-stdColDatum_mem_schwartzBruhat.md#frag-f16eb05b)
 
 **Used by:**
-- [`exists_planeConstantTerm_eq_integral`](../LargeSideConstantTerm.lean/29-exists_planeConstantTerm_eq_integral.md#frag-31593ac5) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`thetaTerm_stdRowDatum_eq`](../../../../New/Determinant/Exchange/LargeTriple.lean/23-thetaTerm_stdRowDatum_eq.md#frag-45e662d5) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`exists_lineTerm_localDatum`](20-exists_lineTerm_localDatum.md#frag-560d85b1)
-- [`homSlice_zero_planeDatum`](../LargeSideConstantTerm.lean/06-homSlice_zero_planeDatum.md#frag-7d13f871) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`exists_thetaLarge_eq_smul_of_isPeriodIdentity`](../../../../New/Determinant/Exchange/LargeTriple.lean/36-exists_thetaLarge_eq_smul_of_isPeriodIdentity.md#frag-85b938e8) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`hasIntegrableTerms_and_centreCoeff_thetaLarge_eq_zero`](../../../../New/Determinant/Exchange/LargeTriple.lean/33-hasIntegrableTerms_and_centreCoeff_thetaLarge_eq_zero.md#frag-9ae24c7e) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`pairWeil_stdRowDatum_eq_self`](../LargeSideConstantTerm.lean/03-pairWeil_stdRowDatum_eq_self.md#frag-f1504ca8) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`homSlice_zero_planeDatum`](../LargeSideConstantTerm.lean/06-homSlice_zero_planeDatum.md#frag-7d13f871) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`integrable_theta_cone`](../LargeSideConstantTerm.lean/08-integrable_theta_cone.md#frag-fa1b89e7) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`exists_planeConstantTerm_eq_integral`](../LargeSideConstantTerm.lean/29-exists_planeConstantTerm_eq_integral.md#frag-31593ac5) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`exists_lineTerm_localDatum`](20-exists_lineTerm_localDatum.md#frag-560d85b1)
+- [`thetaTerm_stdRowDatum_eq`](../../../../New/Determinant/Exchange/LargeTriple.lean/23-thetaTerm_stdRowDatum_eq.md#frag-45e662d5) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`hasIntegrableTerms_and_centreCoeff_thetaLarge_eq_zero`](../../../../New/Determinant/Exchange/LargeTriple.lean/33-hasIntegrableTerms_and_centreCoeff_thetaLarge_eq_zero.md#frag-9ae24c7e) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`exists_thetaLarge_eq_smul_of_isPeriodIdentity`](../../../../New/Determinant/Exchange/LargeTriple.lean/36-exists_thetaLarge_eq_smul_of_isPeriodIdentity.md#frag-85b938e8) · `src/New/Determinant/Exchange/LargeTriple.lean`
 <!-- /frag:links -->
 
 <a id="frag-8926c0a3"></a>

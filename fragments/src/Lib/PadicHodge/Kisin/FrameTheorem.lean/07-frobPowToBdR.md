@@ -42,21 +42,21 @@ content_hash: 03778c9fb693
 - [`FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`n_mem_kisinAinf`](17-n_mem_kisinAinf.md#frag-03f4b27b)
-- [`exists_mem_bicommutant_of_mem_kisinModule`](29-exists_mem_bicommutant_of_mem_kisinModule.md#frag-3e72cb26)
 - [`mem_forms_iff`](13-mem_forms_iff.md#frag-4bcf2425)
-- [`phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms`](19-phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms.md#frag-564de797)
+- [`coord_mem_hodgeFil_zero_and_mem_valueField`](14-coord_mem_hodgeFil_zero_and_mem_valueField.md#frag-f67aa8b7)
 - [`frobE_pow_smul_apply_comb`](15-frobE_pow_smul_apply_comb.md#frag-692a693f)
 - [`frobE_pow_mul_apply_smul_n`](16-frobE_pow_mul_apply_smul_n.md#frag-78ae0db1)
+- [`n_mem_kisinAinf`](17-n_mem_kisinAinf.md#frag-03f4b27b)
+- [`phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms`](19-phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms.md#frag-564de797)
 - [`pow_smul_mem_span_of_mem_valueFieldPoints`](28-pow_smul_mem_span_of_mem_valueFieldPoints.md#frag-b6e79942)
-- [`coord_mem_hodgeFil_zero_and_mem_valueField`](14-coord_mem_hodgeFil_zero_and_mem_valueField.md#frag-f67aa8b7)
+- [`exists_mem_bicommutant_of_mem_kisinModule`](29-exists_mem_bicommutant_of_mem_kisinModule.md#frag-3e72cb26)
 <!-- /frag:links -->
 
 <a id="frag-9733f800"></a>
 ## 1 · `frobPowToBdR` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2e0924124f29 noted=2e0924124f29 -->

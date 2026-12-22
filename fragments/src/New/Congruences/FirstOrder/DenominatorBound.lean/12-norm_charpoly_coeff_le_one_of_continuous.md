@@ -50,7 +50,7 @@ content_hash: 0205d8315ab5
 ## 1 · `norm_charpoly_coeff_le_one_of_continuous` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b7cc1d7668e8 noted=b7cc1d7668e8 -->

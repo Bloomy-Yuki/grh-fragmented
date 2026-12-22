@@ -45,7 +45,7 @@ content_hash: d005fb2727e2
 ## 1 · `instance : NeZero (Γ.quotMeasure μ)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a8a98ea365fc noted=a8a98ea365fc -->

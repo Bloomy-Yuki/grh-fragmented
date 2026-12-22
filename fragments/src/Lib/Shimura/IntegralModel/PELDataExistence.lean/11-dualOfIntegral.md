@@ -50,7 +50,7 @@ content_hash: 7e907ba94c80
 ## 1 · `dualOfIntegral` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b4dfb7de005f noted=b4dfb7de005f -->

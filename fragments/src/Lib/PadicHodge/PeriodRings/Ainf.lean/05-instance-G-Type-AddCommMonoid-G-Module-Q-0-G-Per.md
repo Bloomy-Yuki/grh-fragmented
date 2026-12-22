@@ -44,7 +44,7 @@ content_hash: f72f06687335
 ## 1 · `instance {G : Type*} [AddCommMonoid G] [Module ℚ≥0 G] : Per…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c076ded6c6ca noted=c076ded6c6ca -->

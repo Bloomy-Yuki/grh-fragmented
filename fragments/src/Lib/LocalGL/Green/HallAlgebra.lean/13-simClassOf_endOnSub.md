@@ -49,7 +49,7 @@ content_hash: fc9cfedbf18c
 ## 1 · `simClassOf_endOnSub` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=012e392d6a39 noted=012e392d6a39 -->

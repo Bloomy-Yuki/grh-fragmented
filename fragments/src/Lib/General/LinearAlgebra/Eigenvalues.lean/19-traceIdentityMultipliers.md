@@ -47,7 +47,7 @@ content_hash: 00d70f971a44
 ## 1 · `traceIdentityMultipliers` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3b21404e103e noted=3b21404e103e -->

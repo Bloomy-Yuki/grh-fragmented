@@ -43,20 +43,20 @@ content_hash: 73c1fcfa8a1a
 
 **Used by:**
 - [`doubleDatum_apply_fromCols`](../../../SiegelWeil/RallisInner/Doubling.lean/09-doubleDatum_apply_fromCols.md#frag-0bed7925) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`homHeisenbergOp_arrowProduct`](../../DualPair/TwoEdges.lean/06-homHeisenbergOp_arrowProduct.md#frag-636a1184) · `src/Lib/Weil/DualPair/TwoEdges.lean`
-- [`CoordChange.map_schrodingerOp`](../../MixedModel/NamedData.lean/17-CoordChange.map_schrodingerOp.md#frag-7f6dd11d) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`_root_.New.CoordChange.exists_theta_omega_map`](../CanonicalTheta.lean/02-_root_.New.CoordChange.exists_theta_omega_map.md#frag-dcf571a9) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
 - [`map_integrated`](20-map_integrated.md#frag-944f5afe)
 - [`Modulus.flipCoords_map_vacTranslate`](../../DualPair/Flip.lean/17-Modulus.flipCoords_map_vacTranslate.md#frag-9fdeec8c) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`homHeisenbergOp_arrowProduct`](../../DualPair/TwoEdges.lean/06-homHeisenbergOp_arrowProduct.md#frag-636a1184) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`finHeisenbergOp_arrowProduct`](../../DualPair/TwoEdges.lean/08-finHeisenbergOp_arrowProduct.md#frag-a7b6e692) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`injective_arrowTensor`](../../DualPair/TwoEdges.lean/12-injective_arrowTensor.md#frag-c6c46d38) · `src/Lib/Weil/DualPair/TwoEdges.lean`
-- [`_root_.New.CoordChange.exists_theta_omega_map`](../CanonicalTheta.lean/02-_root_.New.CoordChange.exists_theta_omega_map.md#frag-dcf571a9) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
+- [`CoordChange.map_schrodingerOp`](../../MixedModel/NamedData.lean/17-CoordChange.map_schrodingerOp.md#frag-7f6dd11d) · `src/Lib/Weil/MixedModel/NamedData.lean`
 <!-- /frag:links -->
 
 <a id="frag-720def31"></a>
 ## 1 · `map_rho` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7ca13e86e340 noted=7ca13e86e340 -->

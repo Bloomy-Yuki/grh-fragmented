@@ -38,31 +38,31 @@ content_hash: f113eca14c62
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`isClosedClass_isLerayHirschBasis`](../../LerayHirsch.lean/14-isClosedClass_isLerayHirschBasis.md#frag-0d2bc276) · `src/Lib/Cohomology/LerayHirsch.lean`
-- [`IsClosedClass.comap`](../DenseSubfunctors.lean/12-IsClosedClass.comap.md#frag-19b9e436) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
-- [`Comparison.isClosedClass`](../../../General/Geometry/EtaleCharts.lean/56-Comparison.isClosedClass.md#frag-20e3f767) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`IsClosedClass.of_prod_nat`](../../../PadicComparison/Crystalline/ComparisonMap.lean/22-IsClosedClass.of_prod_nat.md#frag-2b5dcbf0) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`IsClosedClass.iff_of_isIso`](18-IsClosedClass.iff_of_isIso-and-1-more.md#frag-def45b7e)
+- [`Devissage`](19-StepwiseFourLemma-and-1-more.md#frag-8872dffa)
 - [`IsClosedClass.freeAb_of_bijective`](../DenseSubfunctors.lean/10-IsClosedClass.freeAb_of_bijective.md#frag-34871a8a) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
-- [`isClosedClass_isFiniteLerayHirsch`](../../../PadicComparison/Duality/LineIntegration.lean/25-isClosedClass_isFiniteLerayHirsch.md#frag-41ba38de) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`HasFlatBaseChange.isClosedClass`](../../../PadicComparison/Descent/TestCovers.lean/23-HasFlatBaseChange.isClosedClass-and-1-more.md#frag-43de4d24) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`IsClosedClass.freeAb_iSup`](../DenseSubfunctors.lean/11-IsClosedClass.freeAb_iSup.md#frag-f4e679e9) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`IsClosedClass.comap`](../DenseSubfunctors.lean/12-IsClosedClass.comap.md#frag-19b9e436) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`IsClosedClass.relFreeAb_iSup_commaUnitLocus`](../../Hodge/DepthVanishing.lean/08-IsClosedClass.relFreeAb_iSup_commaUnitLocus.md#frag-ec11b78d) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
+- [`bijective_lerayHirsch_reprBy`](../../Hodge/Kunneth.lean/06-bijective_lerayHirsch_reprBy.md#frag-d6d3f44d) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`kunneth`](../../Hodge/Kunneth.lean/07-kunneth.md#frag-f5f3b829) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`isClosedClass_isLerayHirschBasis`](../../LerayHirsch.lean/14-isClosedClass_isLerayHirschBasis.md#frag-0d2bc276) · `src/Lib/Cohomology/LerayHirsch.lean`
 - [`pairRestrictBijective_relFreeAb_of_isOpenSubfunctor`](../../PointClass/ProjectiveNonvanishing.lean/09-pairRestrictBijective_relFreeAb_of_isOpenSubfunctor.md#frag-465d7659) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](../../SmoothBaseChange.lean/04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-6a6e66e1) · `src/Lib/Cohomology/SmoothBaseChange.lean`
-- [`Devissage`](19-StepwiseFourLemma-and-1-more.md#frag-8872dffa)
-- [`IsClosedClass.freeAb_iSup_locus`](../../../General/Geometry/EtaleCharts.lean/54-IsClosedClass.freeAb_iSup_locus.md#frag-c50a4fc7) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`isTestCohomEquiv_baseChangeTransition`](../../SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-c686dcaa) · `src/Lib/Cohomology/SmoothBaseChange.lean`
-- [`bijective_lerayHirsch_reprBy`](../../Hodge/Kunneth.lean/06-bijective_lerayHirsch_reprBy.md#frag-d6d3f44d) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
-- [`IsClosedClass.iff_of_isIso`](18-IsClosedClass.iff_of_isIso-and-1-more.md#frag-def45b7e)
-- [`IsClosedClass.relFreeAb_iSup_commaUnitLocus`](../../Hodge/DepthVanishing.lean/08-IsClosedClass.relFreeAb_iSup_commaUnitLocus.md#frag-ec11b78d) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
-- [`IsClosedClass.freeAb_iSup`](../DenseSubfunctors.lean/11-IsClosedClass.freeAb_iSup.md#frag-f4e679e9) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
-- [`kunneth`](../../Hodge/Kunneth.lean/07-kunneth.md#frag-f5f3b829) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
 - [`IsCharting`](../../../General/Geometry/EtaleCharts.lean/52-IsCharting.md#frag-fff605ba) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`IsClosedClass.freeAb_iSup_locus`](../../../General/Geometry/EtaleCharts.lean/54-IsClosedClass.freeAb_iSup_locus.md#frag-c50a4fc7) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`Comparison.isClosedClass`](../../../General/Geometry/EtaleCharts.lean/56-Comparison.isClosedClass.md#frag-20e3f767) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`IsClosedClass.of_prod_nat`](../../../PadicComparison/Crystalline/ComparisonMap.lean/22-IsClosedClass.of_prod_nat.md#frag-2b5dcbf0) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`HasFlatBaseChange.isClosedClass`](../../../PadicComparison/Descent/TestCovers.lean/23-HasFlatBaseChange.isClosedClass-and-1-more.md#frag-43de4d24) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`isClosedClass_isFiniteLerayHirsch`](../../../PadicComparison/Duality/LineIntegration.lean/25-isClosedClass_isFiniteLerayHirsch.md#frag-41ba38de) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-6e6c6265"></a>
 ## 1 · `IsClosedClass` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9043a3e28f44 noted=9043a3e28f44 -->

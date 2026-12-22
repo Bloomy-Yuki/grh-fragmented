@@ -48,12 +48,12 @@ content_hash: e088a7b24f7f
 - [`isIsogeny_of_locallyQuasiFinite`](../../AbelianScheme/IsogenyFlatness.lean/10-isIsogeny_of_locallyQuasiFinite.md#frag-09cc8e9d) · `src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean`
 
 **Used by:**
-- [`exists_isAdditive_schemeMap_comp_eq_smul`](../../Deformation/TangentBound.lean/09-exists_isAdditive_schemeMap_comp_eq_smul.md#frag-13a959fb) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/09-New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPul.md#frag-3851083f) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`isLinear_and_pairing_eq_of_reduction`](../../Deformation/TangentBound.lean/08-isLinear_and_pairing_eq_of_reduction.md#frag-9a0c2a08) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`exists_param_pow_card_eq_zero`](../../CongruenceRelation/KernelReduction.lean/26-exists_param_pow_card_eq_zero.md#frag-b14b77e4) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 - [`exists_isLocalEquation_pow_sectionCount`](../../CongruenceRelation/KernelReduction.lean/22-exists_isLocalEquation_pow_sectionCount.md#frag-c42348c4) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`exists_param_pow_card_eq_zero`](../../CongruenceRelation/KernelReduction.lean/26-exists_param_pow_card_eq_zero.md#frag-b14b77e4) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`isLinear_and_pairing_eq_of_reduction`](../../Deformation/TangentBound.lean/08-isLinear_and_pairing_eq_of_reduction.md#frag-9a0c2a08) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`exists_isAdditive_schemeMap_comp_eq_smul`](../../Deformation/TangentBound.lean/09-exists_isAdditive_schemeMap_comp_eq_smul.md#frag-13a959fb) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`exists_local_universal_point`](../../Deformation/TangentCount.lean/03-exists_local_universal_point.md#frag-f69999ca) · `src/Lib/Shimura/Deformation/TangentCount.lean`
+- [`New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/09-New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPul.md#frag-3851083f) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 <!-- /frag:links -->
 
 <a id="frag-3759ef55"></a>

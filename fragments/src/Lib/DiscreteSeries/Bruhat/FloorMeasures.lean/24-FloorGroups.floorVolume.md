@@ -42,28 +42,28 @@ content_hash: 7bf43b1a516e
 - [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`map_inclMatrix_eq_floorVolume`](29-map_inclMatrix_eq_floorVolume.md#frag-050a3cd3)
-- [`correlation_plancherel`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/07-correlation_plancherel.md#frag-096d74e1) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
-- [`setLIntegral_orthonormalPart_le`](../../../../New/Spanning/Frames/QuadricVolumes.lean/07-setLIntegral_orthonormalPart_le.md#frag-098c089a) · `src/New/Spanning/Frames/QuadricVolumes.lean`
-- [`HyperbolicBasis.map_floorBasis_volume`](36-HyperbolicBasis.map_floorBasis_volume.md#frag-4400e801)
-- [`floorQuadricMeasure_castSucc_eq_map`](../../../../New/Spanning/Frames/Levels.lean/11-floorQuadricMeasure_castSucc_eq_map.md#frag-47cf99fe) · `src/New/Spanning/Frames/Levels.lean`
-- [`exists_isSolvedIn`](../../../../New/Spanning/Frames/QuadricVolumes.lean/04-exists_isSolvedIn.md#frag-4fd19cc1) · `src/New/Spanning/Frames/QuadricVolumes.lean`
-- [`fourierSqNormLe_floorQuadricMeasure`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/05-fourierSqNormLe_floorQuadricMeasure.md#frag-6b3e9671) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [`leFibreMeasure_floorQuadric`](../FloorFibre.lean/12-leFibreMeasure_floorQuadric.md#frag-786c46b0) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
-- [`map_inclMatrix_middle_eq_floorVolume`](30-map_inclMatrix_middle_eq_floorVolume.md#frag-8d82985a)
-- [`HyperbolicBasis.measurePreserving_inclMatrix_flatChart`](../../../../New/Spanning/Frames/FiberMeasures.lean/16-HyperbolicBasis.measurePreserving_inclMatrix_flatChart.md#frag-91ec804a) · `src/New/Spanning/Frames/FiberMeasures.lean`
-- [`lintegral_heisenbergMeasure_le`](../../../../New/Spanning/Frames/QuadricVolumes.lean/10-lintegral_heisenbergMeasure_le.md#frag-a223a303) · `src/New/Spanning/Frames/QuadricVolumes.lean`
-- [`lintegral_heisenbergMeasure_inv_depth_le`](../../../../New/Spanning/Frames/Depth.lean/26-lintegral_heisenbergMeasure_inv_depth_le.md#frag-a3bd82cc) · `src/New/Spanning/Frames/Depth.lean`
-- [`measurePreserving_mulVec_orbitPoint`](../../../../New/Spanning/Frames/Levels.lean/14-measurePreserving_mulVec_orbitPoint.md#frag-cfb8b30a) · `src/New/Spanning/Frames/Levels.lean`
 - [`leFibreMeasure_frameVector`](../FloorFibre.lean/14-leFibreMeasure_frameVector.md#frag-dbd8ece9) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
+- [`map_inclMatrix_eq_floorVolume`](29-map_inclMatrix_eq_floorVolume.md#frag-050a3cd3)
+- [`map_inclMatrix_middle_eq_floorVolume`](30-map_inclMatrix_middle_eq_floorVolume.md#frag-8d82985a)
+- [`HyperbolicBasis.map_floorBasis_volume`](36-HyperbolicBasis.map_floorBasis_volume.md#frag-4400e801)
 - [`HyperbolicBasis.isDisintegration_floorVolume`](56-HyperbolicBasis.isDisintegration_floorVolume.md#frag-e55cec80)
+- [`lintegral_heisenbergMeasure_inv_depth_le`](../../../../New/Spanning/Frames/Depth.lean/26-lintegral_heisenbergMeasure_inv_depth_le.md#frag-a3bd82cc) · `src/New/Spanning/Frames/Depth.lean`
+- [`HyperbolicBasis.measurePreserving_inclMatrix_flatChart`](../../../../New/Spanning/Frames/FiberMeasures.lean/16-HyperbolicBasis.measurePreserving_inclMatrix_flatChart.md#frag-91ec804a) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`floorQuadricMeasure_castSucc_eq_map`](../../../../New/Spanning/Frames/Levels.lean/11-floorQuadricMeasure_castSucc_eq_map.md#frag-47cf99fe) · `src/New/Spanning/Frames/Levels.lean`
+- [`measurePreserving_mulVec_orbitPoint`](../../../../New/Spanning/Frames/Levels.lean/14-measurePreserving_mulVec_orbitPoint.md#frag-cfb8b30a) · `src/New/Spanning/Frames/Levels.lean`
+- [`fourierSqNormLe_floorQuadricMeasure`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/05-fourierSqNormLe_floorQuadricMeasure.md#frag-6b3e9671) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
+- [`correlation_plancherel`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/07-correlation_plancherel.md#frag-096d74e1) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
+- [`exists_isSolvedIn`](../../../../New/Spanning/Frames/QuadricVolumes.lean/04-exists_isSolvedIn.md#frag-4fd19cc1) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`setLIntegral_orthonormalPart_le`](../../../../New/Spanning/Frames/QuadricVolumes.lean/07-setLIntegral_orthonormalPart_le.md#frag-098c089a) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`lintegral_heisenbergMeasure_le`](../../../../New/Spanning/Frames/QuadricVolumes.lean/10-lintegral_heisenbergMeasure_le.md#frag-dfbcda1f) · `src/New/Spanning/Frames/QuadricVolumes.lean`
 <!-- /frag:links -->
 
 <a id="frag-280ea19e"></a>
 ## 1 · `FloorGroups.floorVolume` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=57ba51cbbc20 noted=57ba51cbbc20 -->

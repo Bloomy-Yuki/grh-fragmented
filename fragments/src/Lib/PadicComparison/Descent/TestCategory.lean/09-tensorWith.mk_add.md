@@ -46,7 +46,7 @@ content_hash: 099c75660cf1
 ## 1 · `tensorWith.mk_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e80d662753fb noted=e80d662753fb -->

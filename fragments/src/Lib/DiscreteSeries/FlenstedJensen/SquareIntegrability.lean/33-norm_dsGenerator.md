@@ -42,10 +42,10 @@ content_hash: fcff68bb5ce2
 - [`inner_toL2_dsGenerator_rightRegularL2`](29-inner_toL2_dsGenerator_rightRegularL2.md#frag-b31654a2)
 
 **Used by:**
-- [`isUnitaryCasimirGe_dsAction`](36-isUnitaryCasimirGe_dsAction.md#frag-3d3c7398)
-- [`coeff_eq_dsCoeff_of_isKHighest`](../../Rigidity/KernelFixes.lean/17-coeff_eq_dsCoeff_of_isKHighest.md#frag-4c2202a6) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`norm_rightDeriv_dsCoeffSmooth_le`](37-norm_rightDeriv_dsCoeffSmooth_le.md#frag-731cdf88)
 - [`norm_apply_le_norm`](34-norm_apply_le_norm.md#frag-b23e86ea)
+- [`isUnitaryCasimirGe_dsAction`](36-isUnitaryCasimirGe_dsAction.md#frag-3d3c7398)
+- [`norm_rightDeriv_dsCoeffSmooth_le`](37-norm_rightDeriv_dsCoeffSmooth_le.md#frag-731cdf88)
+- [`coeff_eq_dsCoeff_of_isKHighest`](../../Rigidity/KernelFixes.lean/17-coeff_eq_dsCoeff_of_isKHighest.md#frag-4c2202a6) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`exists_mem_filtration_smear_word`](../../../../New/Spanning/Bessel/SchurBound.lean/03-exists_mem_filtration_smear_word.md#frag-dbeea3c8) · `src/New/Spanning/Bessel/SchurBound.lean`
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: fcff68bb5ce2
 ## 1 · `norm_dsGenerator` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=58483fdc6f62 noted=58483fdc6f62 -->

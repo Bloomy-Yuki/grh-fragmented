@@ -59,7 +59,7 @@ content_hash: 0e0e72bccecc
 ## 1 · `isCohomEquiv_gluing_tilt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=395a2a858c2b noted=395a2a858c2b -->

@@ -39,14 +39,14 @@ content_hash: a00444e25456
 - [`charpoly_dvd_charpoly_aeval_comp`](10-charpoly_dvd_charpoly_aeval_comp.md#frag-47bade6c)
 
 **Used by:**
-- [`spanStabilizer`](../../../Adelic/TraceFormula/IsotropicStabiliser.lean/04-spanStabilizer.md#frag-0dc57e1b) · `src/Lib/Adelic/TraceFormula/IsotropicStabiliser.lean`
-- [`exists_isTwistedRoot_of_charpoly_eq`](../../../GaloisRep/Hilbert90/UnitaryGroups.lean/11-exists_isTwistedRoot_of_charpoly_eq.md#frag-188ef24c) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
-- [`New.exists_global_root`](../../../GaloisRep/BaseChange/GlobalRoot.lean/32-New.exists_global_root.md#frag-53f22d97) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
-- [`splittingIdempotent_ne_zero_and_ne_one`](../../../Shimura/TraceFormula/MarkedDefiniteSums.lean/12-splittingIdempotent_ne_zero_and_ne_one.md#frag-6df7fe99) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 - [`exists_aeval_hasSignType_mul_iff`](../../../Adelic/TraceFormula/ChangingSigns.lean/15-exists_aeval_hasSignType_mul_iff.md#frag-93da2ab3) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
-- [`IsStep.isNormRoot_of_one_side`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/02-IsStep.isNormRoot_of_one_side.md#frag-b8438a78) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
-- [`Hall.IsCuspidal.exists_charpoly_eq_pow`](../../../LocalGL/Green/CuspidalFunctions.lean/12-Hall.IsCuspidal.exists_charpoly_eq_pow.md#frag-b890c2ce) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
 - [`not_irreducible_charpoly_of_mul_eq_mul`](../../../Adelic/TraceFormula/IsotropicStabiliser.lean/03-not_irreducible_charpoly_of_mul_eq_mul.md#frag-f1ba5213) · `src/Lib/Adelic/TraceFormula/IsotropicStabiliser.lean`
+- [`spanStabilizer`](../../../Adelic/TraceFormula/IsotropicStabiliser.lean/04-spanStabilizer.md#frag-0dc57e1b) · `src/Lib/Adelic/TraceFormula/IsotropicStabiliser.lean`
+- [`New.exists_global_root`](../../../GaloisRep/BaseChange/GlobalRoot.lean/32-New.exists_global_root.md#frag-53f22d97) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`IsStep.isNormRoot_of_one_side`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/02-IsStep.isNormRoot_of_one_side.md#frag-b8438a78) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`exists_isTwistedRoot_of_charpoly_eq`](../../../GaloisRep/Hilbert90/UnitaryGroups.lean/11-exists_isTwistedRoot_of_charpoly_eq.md#frag-188ef24c) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
+- [`Hall.IsCuspidal.exists_charpoly_eq_pow`](../../../LocalGL/Green/CuspidalFunctions.lean/12-Hall.IsCuspidal.exists_charpoly_eq_pow.md#frag-b890c2ce) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
+- [`splittingIdempotent_ne_zero_and_ne_one`](../../../Shimura/TraceFormula/MarkedDefiniteSums.lean/12-splittingIdempotent_ne_zero_and_ne_one.md#frag-6df7fe99) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-567097ba"></a>

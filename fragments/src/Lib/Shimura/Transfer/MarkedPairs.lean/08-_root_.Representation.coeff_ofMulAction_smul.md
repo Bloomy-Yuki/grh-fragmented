@@ -45,7 +45,7 @@ content_hash: 31a455735982
 ## 1 · `_root_.Representation.coeff_ofMulAction_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4b9940a754ad noted=4b9940a754ad -->

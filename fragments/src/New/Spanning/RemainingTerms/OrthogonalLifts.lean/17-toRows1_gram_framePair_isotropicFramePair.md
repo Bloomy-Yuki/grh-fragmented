@@ -51,7 +51,7 @@ content_hash: 39bfc0061590
 ## 1 · `toRows₁_gram_framePair_isotropicFramePair` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=51f12ae117da noted=51f12ae117da -->

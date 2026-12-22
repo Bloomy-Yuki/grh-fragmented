@@ -35,7 +35,7 @@
 | 23 | [`ellVal_one_element_singleton_le`](23-ellVal_one_element_singleton_le.md) | lemma | 483–515 | — | — | ⬜ | *not described yet* |
 | 24 | [`exists_point_ellVal_universalChar_le`](24-exists_point_ellVal_universalChar_le.md) | theorem | 518–581 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [OneSystem.lean](../OneSystem.lean/README.md) · [StickelbergerSystems.lean](../StickelbergerSystems.lean/README.md)
+**Uses files:** [`src/New/Congruences/Selmer/OneSystem.lean`](../OneSystem.lean/README.md) · [`src/New/Congruences/Selmer/StickelbergerSystems.lean`](../StickelbergerSystems.lean/README.md)
 
-**Used by files:** [Line.lean](../Line.lean/README.md)
+**Used by files:** [`src/New/Congruences/Selmer/Line.lean`](../Line.lean/README.md)
 <!-- /frag:index -->

@@ -23,7 +23,7 @@
 | 11 | [`New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient`](11-New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient.md) | lemma | 629–701 | — | — | ⬜ | *not described yet* |
 | 12 | [`New.Variety.Model.exists_galois_rep`](12-New.Variety.Model.exists_galois_rep.md) | lemma | 704–793 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [WoodsHole.lean](../../Cohomology/WoodsHole.lean/README.md) · [CrystallineFrobenius.lean](../../PadicComparison/CrystallineFrobenius.lean/README.md) · [CrystallineLimit.lean](../../PadicHodge/Limit/CrystallineLimit.lean/README.md) · [EichlerShimura.lean](../CongruenceRelation/EichlerShimura.lean/README.md) · [Lefschetz.lean](../Transfer/Lefschetz.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/WoodsHole.lean`](../../Cohomology/WoodsHole.lean/README.md) · [`src/Lib/PadicComparison/CrystallineFrobenius.lean`](../../PadicComparison/CrystallineFrobenius.lean/README.md) · [`src/Lib/PadicHodge/Limit/CrystallineLimit.lean`](../../PadicHodge/Limit/CrystallineLimit.lean/README.md) · [`src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`](../CongruenceRelation/EichlerShimura.lean/README.md) · [`src/Lib/Shimura/Transfer/Lefschetz.lean`](../Transfer/Lefschetz.lean/README.md)
 
-**Used by files:** [SeedRepresentation.lean](../../GaloisRep/Main/SeedRepresentation.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Main/SeedRepresentation.lean`](../../GaloisRep/Main/SeedRepresentation.lean/README.md)
 <!-- /frag:index -->

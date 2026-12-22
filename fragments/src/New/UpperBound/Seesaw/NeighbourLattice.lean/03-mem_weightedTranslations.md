@@ -40,15 +40,15 @@ content_hash: d58ea804283b
 - [`weightedTranslations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-88f2c668) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 
 **Used by:**
-- [`star_mem_weightedTranslations`](05-star_mem_weightedTranslations.md#frag-3c23c4d8)
 - [`conjTranspose_mulVec_mem_weightedTranslations`](04-conjTranspose_mulVec_mem_weightedTranslations.md#frag-9fc766ae)
+- [`star_mem_weightedTranslations`](05-star_mem_weightedTranslations.md#frag-3c23c4d8)
 <!-- /frag:links -->
 
 <a id="frag-19b45947"></a>
 ## 1 · `mem_weightedTranslations` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc8f3c8dee51 noted=bc8f3c8dee51 -->

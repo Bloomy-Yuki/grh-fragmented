@@ -46,15 +46,15 @@ content_hash: 7b514267d8c5
 - [`isOpen_intVectors`](../../LinearAlgebra/IntegralLattices.lean/36-liftIntegralFn_map_subtype-and-2-more.md#frag-07321f0c) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`submoduleIndex_intVectors_mul_genIndex_det`](../../NumberTheory/LatticeCovolumes.lean/11-submoduleIndex_intVectors_mul_genIndex_det.md#frag-30f616d3) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
 - [`submoduleIndex_colLattice_intVectors`](26-submoduleIndex_colLattice_intVectors.md#frag-e51b5e45)
+- [`submoduleIndex_intVectors_mul_genIndex_det`](../../NumberTheory/LatticeCovolumes.lean/11-submoduleIndex_intVectors_mul_genIndex_det.md#frag-30f616d3) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
 <!-- /frag:links -->
 
 <a id="frag-425454cc"></a>
 ## 1 · `submoduleIndex_colLattice_div` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=98a925cdb98f noted=98a925cdb98f -->

@@ -39,40 +39,40 @@ content_hash: 4db0b3defae6
 - [`Monomials`](19-Monomials.md#frag-2863462c)
 
 **Used by:**
-- [`FrobeniusCycle.exists_eq_add_of_coeff_polyAction_powerPacking`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/16-FrobeniusCycle.exists_eq_add_of_coeff_polyAction_powerPackin.md#frag-03370767) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
-- [`allEdgesForms_le_defectConditions`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/40-allEdgesForms_le_defectConditions.md#frag-0340d35e) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
-- [`degree_le_of_coeff_substitutionOperator`](../../../../New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean/31-degree_le_of_coeff_substitutionOperator.md#frag-0f18fbf3) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
-- [`polyAction_map_monomial`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/15-polyAction_map_monomial.md#frag-15b7bc91) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
-- [`diagonal_pow_depth`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/15-diagonal_pow_depth.md#frag-1a679ede) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
-- [`specializeShallow_polyOfCoeffs_ne_zero`](../../../../New/UpperBound/ElementaryDivisors/Depth.lean/12-specializeShallow_polyOfCoeffs_ne_zero.md#frag-1b3ef128) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
-- [`FrobeniusCycle.weight_defectWeight_le_of_coeff_polyAction_powerPacking`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/18-FrobeniusCycle.weight_defectWeight_le_of_coeff_polyAction_po.md#frag-2b93320f) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
-- [`substitutionOperator_mem`](../../../../New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean/15-substitutionOperator_mem.md#frag-33b8d2e6) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
-- [`abs_defect_sub_mul_le_one`](../../../../New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean/29-abs_defect_sub_mul_le_one.md#frag-345728cb) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
-- [`exists_eq_of_mem_support_specializeShallow`](../../../../New/UpperBound/ElementaryDivisors/Depth.lean/13-exists_eq_of_mem_support_specializeShallow.md#frag-3bb30143) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
-- [`abs_defect_sub_copyWeight_le`](../../../../New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean/30-abs_defect_sub_copyWeight_le.md#frag-466632cc) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
-- [`exists_le_weight_of_mem_deepForms`](../../../../New/UpperBound/ElementaryDivisors/Depth.lean/27-exists_le_weight_of_mem_deepForms.md#frag-4de3cda4) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
-- [`polyAction_mem_dividedPowerLattice`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/17-polyAction_mem_dividedPowerLattice.md#frag-581e62fe) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
-- [`FrobeniusCycle.polyAction_powerPacking`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/15-FrobeniusCycle.polyAction_powerPacking.md#frag-6962b26b) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
-- [`substitutionOperator_conj_mem_gaussFiltration`](../../../../New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean/28-substitutionOperator_conj_mem_gaussFiltration.md#frag-6b4a09f4) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
-- [`IsEdgePairing.pow_dvd_pairing_letterRep`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/41-IsEdgePairing.pow_dvd_pairing_letterRep.md#frag-762e9eeb) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
-- [`expand_polyOfCoeffs`, `powerPacking_apply`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/13-expand_polyOfCoeffs-and-1-more.md#frag-7889cf6d) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
 - [`abs_weight_div_sub_defect_le`](../../../../New/UpperBound/ElementaryDivisors/AveragingMap.lean/19-abs_weight_div_sub_defect_le.md#frag-8163851d) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`coeff_powerPacking`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/14-coeff_powerPacking.md#frag-8cba7712) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
-- [`polyAction_mem_monomialLattice`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/16-polyAction_mem_monomialLattice.md#frag-8d5a4778) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
-- [`FrobeniusCycle.sum_mem_Icc_of_coeff_polyAction_powerPacking`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/17-FrobeniusCycle.sum_mem_Icc_of_coeff_polyAction_powerPacking.md#frag-94db10fc) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
-- [`pow_dvd_pairing_partialAverage_insert_sub`](../../../../New/UpperBound/ElementaryDivisors/AveragingMap.lean/24-pow_dvd_pairing_partialAverage_insert_sub.md#frag-95d4881e) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`depth`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
-- [`pow_dvd_letterRep_mulVec_of_mem_allEdgesForms`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/39-pow_dvd_letterRep_mulVec_of_mem_allEdgesForms.md#frag-cb589f66) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
-- [`pow_add_dvd_of_le_defect`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/38-pow_add_dvd_of_le_defect.md#frag-cbd65938) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
-- [`map_polyOfCoeffs_mem_pow_of_mem_deepForms`](../../../../New/UpperBound/ElementaryDivisors/Depth.lean/09-map_polyOfCoeffs_mem_pow_of_mem_deepForms.md#frag-d21d9220) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
-- [`dividedPowerLattice_le_monomialLattice`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/11-dividedPowerLattice_le_monomialLattice.md#frag-d2b3df8a) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
-- [`dividedPowerLattice`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/10-dividedPowerLattice.md#frag-d5a9c999) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
-- [`defectConditions`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/07-defectConditions-and-1-more.md#frag-df02f376) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
-- [`polyAction_polyOfCoeffs`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/16-polyAction_polyOfCoeffs.md#frag-e1264eda) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
-- [`monomialLattice`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/09-monomialLattice.md#frag-ea9ae96d) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 - [`lt_weight_and_lt_defect_of_not_dvd_coeff_contractOtherCopies`](../../../../New/UpperBound/ElementaryDivisors/AveragingMap.lean/20-lt_weight_and_lt_defect_of_not_dvd_coeff_contractOtherCopies.md#frag-f6875209) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`specializeShallow_polyOfCoeffs_mem_vanishingIdeal_pow`](../../../../New/UpperBound/ElementaryDivisors/Depth.lean/26-specializeShallow_polyOfCoeffs_mem_vanishingIdeal_pow.md#frag-3ce45159) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
+- [`pow_dvd_pairing_partialAverage_insert_sub`](../../../../New/UpperBound/ElementaryDivisors/AveragingMap.lean/24-pow_dvd_pairing_partialAverage_insert_sub.md#frag-95d4881e) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`expand_polyOfCoeffs`, `powerPacking_apply`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/13-expand_polyOfCoeffs-and-1-more.md#frag-7889cf6d) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`coeff_powerPacking`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/14-coeff_powerPacking.md#frag-ac8fd880) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`FrobeniusCycle.polyAction_powerPacking`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/15-FrobeniusCycle.polyAction_powerPacking.md#frag-6962b26b) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`FrobeniusCycle.exists_eq_add_of_coeff_polyAction_powerPacking`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/16-FrobeniusCycle.exists_eq_add_of_coeff_polyAction_powerPackin.md#frag-03370767) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`FrobeniusCycle.sum_mem_Icc_of_coeff_polyAction_powerPacking`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/17-FrobeniusCycle.sum_mem_Icc_of_coeff_polyAction_powerPacking.md#frag-94db10fc) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`FrobeniusCycle.weight_defectWeight_le_of_coeff_polyAction_powerPacking`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/18-FrobeniusCycle.weight_defectWeight_le_of_coeff_polyAction_po.md#frag-2b93320f) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`map_polyOfCoeffs_mem_pow_of_mem_deepForms`](../../../../New/UpperBound/ElementaryDivisors/Depth.lean/09-map_polyOfCoeffs_mem_pow_of_mem_deepForms.md#frag-d21d9220) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
+- [`specializeShallow_polyOfCoeffs_ne_zero`](../../../../New/UpperBound/ElementaryDivisors/Depth.lean/12-specializeShallow_polyOfCoeffs_ne_zero.md#frag-1b3ef128) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
+- [`exists_eq_of_mem_support_specializeShallow`](../../../../New/UpperBound/ElementaryDivisors/Depth.lean/13-exists_eq_of_mem_support_specializeShallow.md#frag-817f85e5) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
+- [`exists_le_weight_of_mem_deepForms`](../../../../New/UpperBound/ElementaryDivisors/Depth.lean/27-exists_le_weight_of_mem_deepForms.md#frag-cb0ac562) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
+- [`monomialLattice`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/09-monomialLattice.md#frag-ea9ae96d) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`dividedPowerLattice`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/10-dividedPowerLattice.md#frag-d5a9c999) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`dividedPowerLattice_le_monomialLattice`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/11-dividedPowerLattice_le_monomialLattice.md#frag-d2b3df8a) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`polyAction_map_monomial`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/15-polyAction_map_monomial.md#frag-15b7bc91) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`polyAction_mem_monomialLattice`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/16-polyAction_mem_monomialLattice.md#frag-8d5a4778) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`polyAction_mem_dividedPowerLattice`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/17-polyAction_mem_dividedPowerLattice.md#frag-581e62fe) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`pow_add_dvd_of_le_defect`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/38-pow_add_dvd_of_le_defect.md#frag-f0d1bdd0) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`pow_dvd_letterRep_mulVec_of_mem_allEdgesForms`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/39-pow_dvd_letterRep_mulVec_of_mem_allEdgesForms.md#frag-cb589f66) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`allEdgesForms_le_defectConditions`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/40-allEdgesForms_le_defectConditions.md#frag-0340d35e) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`IsEdgePairing.pow_dvd_pairing_letterRep`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/41-IsEdgePairing.pow_dvd_pairing_letterRep.md#frag-762e9eeb) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`substitutionOperator_mem`](../../../../New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean/15-substitutionOperator_mem.md#frag-33b8d2e6) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
+- [`substitutionOperator_conj_mem_gaussFiltration`](../../../../New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean/28-substitutionOperator_conj_mem_gaussFiltration.md#frag-6b4a09f4) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
+- [`abs_defect_sub_mul_le_one`](../../../../New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean/29-abs_defect_sub_mul_le_one.md#frag-345728cb) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
+- [`abs_defect_sub_copyWeight_le`](../../../../New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean/30-abs_defect_sub_copyWeight_le.md#frag-73926961) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
+- [`degree_le_of_coeff_substitutionOperator`](../../../../New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean/31-degree_le_of_coeff_substitutionOperator.md#frag-0f18fbf3) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
+- [`depth`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`defectConditions`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/07-defectConditions-and-1-more.md#frag-df02f376) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`diagonal_pow_depth`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/15-diagonal_pow_depth.md#frag-1a679ede) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`polyAction_polyOfCoeffs`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/16-polyAction_polyOfCoeffs.md#frag-e1264eda) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`powerPacking`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/12-powerPacking.md#frag-95e7f266) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`specializeShallow_polyOfCoeffs_mem_vanishingIdeal_pow`](../../../../New/UpperBound/ElementaryDivisors/Depth.lean/26-specializeShallow_polyOfCoeffs_mem_vanishingIdeal_pow.md#frag-3ce45159) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
 <!-- /frag:links -->
 
 <a id="frag-016b1ba0"></a>

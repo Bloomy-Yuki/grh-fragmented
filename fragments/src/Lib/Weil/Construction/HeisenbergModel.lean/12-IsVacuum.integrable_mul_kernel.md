@@ -49,7 +49,7 @@ content_hash: f37205b594e3
 ## 1 · `IsVacuum.integrable_mul_kernel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=864659e88858 noted=864659e88858 -->

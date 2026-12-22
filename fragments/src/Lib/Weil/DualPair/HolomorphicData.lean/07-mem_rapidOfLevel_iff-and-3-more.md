@@ -47,13 +47,13 @@ content_hash: 3af4a68a686f
 - [`IsRapid`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 
 **Used by:**
-- [`mul_modKernel_mem_rapidOfLevel`](11-mul_modKernel_mem_rapidOfLevel.md#frag-5fc926cc)
 - [`integral_mul_sum_const_mul`](08-integral_mul_sum_const_mul.md#frag-64b0d84f)
+- [`mul_modKernel_mem_rapidOfLevel`](11-mul_modKernel_mem_rapidOfLevel.md#frag-5fc926cc)
 - [`exists_isPeak_carrierForm`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/12-exists_isPeak_carrierForm.md#frag-45894255) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`eq_zero_of_integral_choiceFn_thetaKernelPairing`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/24-eq_zero_of_integral_choiceFn_thetaKernelPairing.md#frag-fbfa1b9f) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`mul_choiceFn_mem_rapidOfLevel`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/34-mul_choiceFn_mem_rapidOfLevel.md#frag-b0639740) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`integral_mul_sum_choiceFn_eq_zero`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/23-integral_mul_sum_choiceFn_eq_zero.md#frag-b1a9ee5b) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`carrierForm_mem_rapidOfLevel_and_isAdelicHol`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/09-carrierForm_mem_rapidOfLevel_and_isAdelicHol.md#frag-ef516697) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`mul_choiceFn_mem_rapidOfLevel`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/34-mul_choiceFn_mem_rapidOfLevel.md#frag-b0639740) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-23b14648"></a>

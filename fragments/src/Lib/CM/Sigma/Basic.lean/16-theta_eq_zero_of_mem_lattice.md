@@ -38,9 +38,9 @@ content_hash: 70a637f1b706
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsAppellHumbert.theta_eq_zero_iff_mem_lattice`](21-IsAppellHumbert.theta_eq_zero_iff_mem_lattice.md#frag-4c3caac5)
 - [`weierstrassPMulSq_mem_thetaSpace`](17-weierstrassPMulSq_mem_thetaSpace.md#frag-b015a436)
 - [`IsAppellHumbert.thetaSpace_two_eq_span_pair`](19-IsAppellHumbert.thetaSpace_two_eq_span_pair.md#frag-bef76f9b)
+- [`IsAppellHumbert.theta_eq_zero_iff_mem_lattice`](21-IsAppellHumbert.theta_eq_zero_iff_mem_lattice.md#frag-4c3caac5)
 - [`IsAppellHumbert.deriv_theta_ne_zero`](22-IsAppellHumbert.deriv_theta_ne_zero.md#frag-d99ec991)
 <!-- /frag:links -->
 
@@ -48,7 +48,7 @@ content_hash: 70a637f1b706
 ## 1 · `theta_eq_zero_of_mem_lattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e0469d1c8cb9 noted=e0469d1c8cb9 -->

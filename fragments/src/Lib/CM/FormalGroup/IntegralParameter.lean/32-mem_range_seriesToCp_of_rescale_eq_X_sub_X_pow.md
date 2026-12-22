@@ -49,7 +49,7 @@ content_hash: c6298ab2f874
 ## 1 · `mem_range_seriesToCp_of_rescale_eq_X_sub_X_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2cbfdc63b9a0 noted=2cbfdc63b9a0 -->

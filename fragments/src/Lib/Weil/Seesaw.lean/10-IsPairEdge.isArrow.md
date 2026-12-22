@@ -46,18 +46,18 @@ content_hash: a8cd3805bf7f
 - [`Space.schrodingerOp_mem_finitePart`](../MixedModel/NamedData.lean/19-Space.schrodingerOp_mem_finitePart_of_mem-and-1-more.md#frag-a12380b8) · `src/Lib/Weil/MixedModel/NamedData.lean`
 
 **Used by:**
-- [`pairTransposedLift_comp_pairLift_mul`](../../../New/Determinant/Exchange/OneSquare.lean/22-pairTransposedLift_comp_pairLift_mul.md#frag-3265fbdc) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`IsPairEdge.isArrow_swap_star`, `IsPairEdge.isArrow_lift`](11-IsPairEdge.isArrow_lift-and-2-more.md#frag-3bcb5ac1)
-- [`integral_transposedLift_mul_transposedLift`](../../../New/Determinant/Exchange/OneSquare.lean/24-integral_transposedLift_mul_transposedLift.md#frag-54fa38ab) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`IsPairEdge.isArrow_lift`, `IsPairEdge.isArrow_swap_star`](11-IsPairEdge.isArrow_lift-and-2-more.md#frag-69abc71c)
 - [`exists_integral_upIntegrand_eq_mul_integral_lift`](../../../New/Determinant/Exchange/OneSquare.lean/21-exists_integral_upIntegrand_eq_mul_integral_lift.md#frag-8b10c658) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`pairTransposedLift_comp_pairLift_mul`](../../../New/Determinant/Exchange/OneSquare.lean/22-pairTransposedLift_comp_pairLift_mul.md#frag-3265fbdc) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`pairLift_comp_pairTransposedLift_mul`](../../../New/Determinant/Exchange/OneSquare.lean/23-pairLift_comp_pairTransposedLift_mul.md#frag-c91d8792) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`integral_transposedLift_mul_transposedLift`](../../../New/Determinant/Exchange/OneSquare.lean/24-integral_transposedLift_mul_transposedLift.md#frag-54fa38ab) · `src/New/Determinant/Exchange/OneSquare.lean`
 <!-- /frag:links -->
 
 <a id="frag-0885c1ce"></a>
 ## 1 · `IsPairEdge.isArrow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=346e90119ac3 noted=346e90119ac3 -->

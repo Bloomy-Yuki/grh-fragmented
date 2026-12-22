@@ -53,7 +53,7 @@ content_hash: 0e51bc3cda1f
 ## 1 · `primitivePeriodMap_app_tmul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f732fc9d6835 noted=f732fc9d6835 -->

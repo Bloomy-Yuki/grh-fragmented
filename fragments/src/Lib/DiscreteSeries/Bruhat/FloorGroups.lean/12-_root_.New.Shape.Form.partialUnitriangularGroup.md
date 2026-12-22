@@ -43,21 +43,21 @@ content_hash: 92b0f2502c7d
 - [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894)
 
 **Used by:**
-- [`IsNear`](../../../../New/Spanning/Frames/Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658) · `src/New/Spanning/Frames/Levels.lean`
-- [`stableProducts_subset`](../../../../New/Spanning/Frames/FiniteDepth.lean/04-stableProducts_subset.md#frag-66cf90b9) · `src/New/Spanning/Frames/FiniteDepth.lean`
-- [`Shape.Form.besselS`](43-Shape.Form.besselH-and-1-more.md#frag-6c3f0a52)
-- [`floorForm_top_eq_integral_floorQuadric`](../../../../New/Spanning/Frames/TopFloor.lean/21-floorForm_top_eq_integral_floorQuadric.md#frag-93409f3e) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`measurableSet_isNear`](../../../../New/Spanning/Frames/Correlations.lean/11-measurableSet_isNear.md#frag-a276bf44) · `src/New/Spanning/Frames/Correlations.lean`
 - [`exists_eq_mul_floorWeyl_mul_of_mem_intGL`](../BigCell.lean/10-exists_eq_mul_floorWeyl_mul_of_mem_intGL.md#frag-b3507e3c) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`partialUnitriangularGroup_anti`](19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-e4eda5e6)
+- [`Shape.Form.besselS`](43-Shape.Form.besselH-and-1-more.md#frag-6c3f0a52)
+- [`measurableSet_isNear`](../../../../New/Spanning/Frames/Correlations.lean/11-measurableSet_isNear.md#frag-a276bf44) · `src/New/Spanning/Frames/Correlations.lean`
+- [`stableProducts_subset`](../../../../New/Spanning/Frames/FiniteDepth.lean/04-stableProducts_subset.md#frag-66cf90b9) · `src/New/Spanning/Frames/FiniteDepth.lean`
+- [`IsNear`](../../../../New/Spanning/Frames/Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658) · `src/New/Spanning/Frames/Levels.lean`
 - [`frameGram_top_eq_of_mem_besselH`](../../../../New/Spanning/Frames/TopCorrelation.lean/18-frameGram_top_eq_of_mem_besselH.md#frag-ed8151f6) · `src/New/Spanning/Frames/TopCorrelation.lean`
+- [`floorForm_top_eq_integral_floorQuadric`](../../../../New/Spanning/Frames/TopFloor.lean/21-floorForm_top_eq_integral_floorQuadric.md#frag-93409f3e) · `src/New/Spanning/Frames/TopFloor.lean`
 <!-- /frag:links -->
 
 <a id="frag-d0c7de2c"></a>
 ## 1 · `_root_.New.Shape.Form.partialUnitriangularGroup` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a4263b6c12b noted=3a4263b6c12b -->

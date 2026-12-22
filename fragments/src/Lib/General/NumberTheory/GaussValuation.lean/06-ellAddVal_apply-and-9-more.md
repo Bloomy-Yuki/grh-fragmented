@@ -69,8 +69,8 @@ content_hash: b3c557b2ffc7
 - [`isUnit_one_add_of_ellVal_pos`](../../../../New/Congruences/Selmer/RootsOfUnity.lean/18-isUnit_one_add_of_ellVal_pos.md#frag-14b165f3) · `src/New/Congruences/Selmer/RootsOfUnity.lean`
 - [`ellVal_eval_add_card_mul`](../../../../New/Congruences/Selmer/RootsOfUnity.lean/11-ellVal_eval_add_card_mul.md#frag-447bd2ea) · `src/New/Congruences/Selmer/RootsOfUnity.lean`
 - [`gaussVal_le_eval`, `gaussVal_le_of_isUnit_coeff`](11-gaussVal_le_coeff-and-5-more.md#frag-410fe8f1)
-- [`sum_min_ellVal_sub_le`](../../../../New/Congruences/Selmer/RootsOfUnity.lean/15-sum_min_ellVal_sub_le.md#frag-19875238) · `src/New/Congruences/Selmer/RootsOfUnity.lean`
 - [`exists_forall_ellVal_eval_eq_gaussVal`](14-exists_forall_ellVal_eval_eq_gaussVal.md#frag-259dd98c)
+- [`sum_min_ellVal_sub_le`](../../../../New/Congruences/Selmer/RootsOfUnity.lean/15-sum_min_ellVal_sub_le.md#frag-19875238) · `src/New/Congruences/Selmer/RootsOfUnity.lean`
 - [`exists_polynomial_one_sub_mul_one_sub_inv`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/09-exists_polynomial_one_sub_mul_one_sub_inv.md#frag-4929dae1) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`ellVal_eval_eq_add_sum_roots`](21-ellVal_eval_eq_add_sum_roots.md#frag-2ef73495)
 - [`exists_ellVal_eval_update_le_add`](../../../../New/Congruences/Selmer/RootsOfUnity.lean/23-exists_ellVal_eval_update_le_add.md#frag-7e3d5bb4) · `src/New/Congruences/Selmer/RootsOfUnity.lean`

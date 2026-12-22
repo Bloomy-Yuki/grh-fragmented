@@ -54,7 +54,7 @@ content_hash: e3c3006b337e
 ## 1 · `IsLiftSetting.exists_isCommonRootPower` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=df9e77db8822 noted=df9e77db8822 -->

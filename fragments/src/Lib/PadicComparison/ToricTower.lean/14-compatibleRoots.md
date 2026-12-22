@@ -49,7 +49,7 @@ content_hash: 8a3f2b403c69
 ## 1 · `compatibleRoots` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c6c9f6294a5b noted=c6c9f6294a5b -->

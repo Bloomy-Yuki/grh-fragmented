@@ -44,7 +44,7 @@
 | 32 | [`isRapid_of_isCocompact`](32-isRapid_of_isCocompact.md) | lemma | 480–505 | — | — | ⬜ | *not described yet* |
 | 33 | [`IsAutomorphic.mem_rapidFunctions`](33-IsAutomorphic.mem_rapidFunctions.md) | lemma | 508–517 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DefiniteClassSums.lean](../../Reduction/DefiniteClassSums.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Reduction/DefiniteClassSums.lean`](../../Reduction/DefiniteClassSums.lean/README.md)
 
-**Used by files:** [RealConvolution.lean](../RealConvolution.lean/README.md) · [WeilAction.lean](../../../Weil/DualPair/WeilAction.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`](../RealConvolution.lean/README.md) · [`src/Lib/Weil/DualPair/WeilAction.lean`](../../../Weil/DualPair/WeilAction.lean/README.md)
 <!-- /frag:index -->

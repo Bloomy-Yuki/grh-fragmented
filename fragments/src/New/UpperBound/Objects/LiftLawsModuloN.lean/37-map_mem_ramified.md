@@ -42,15 +42,15 @@ content_hash: 7ba7356b26c0
 - [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851)
 
 **Used by:**
-- [`mem_ramified`](41-mem_ramified.md#frag-52771282)
 - [`upOperator_mem_ramified`](38-upOperator_mem_ramified-and-1-more.md#frag-7a72597d)
+- [`mem_ramified`](41-mem_ramified.md#frag-52771282)
 <!-- /frag:links -->
 
 <a id="frag-4c12cfc6"></a>
 ## 1 · `map_mem_ramified` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4a43f9a270a5 noted=4a43f9a270a5 -->

@@ -27,7 +27,7 @@
 | 15 | [Short theorems: `mvPolynomialX_map_eval_uncurry`, `mvPolynomialX_map_aeval_uncurry`](15-mvPolynomialX_map_eval_uncurry-and-1-more.md) | theorems | 409–422 | — | — | ⬜ | *not described yet* |
 | 16 | [`card_eq_and_charpoly_eq`](16-card_eq_and_charpoly_eq.md) | lemma | 425–518 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Defs.lean](../Main/Defs.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/Main/Defs.lean`](../Main/Defs.lean/README.md)
 
-**Used by files:** [SeedRepresentation.lean](../Main/SeedRepresentation.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Main/SeedRepresentation.lean`](../Main/SeedRepresentation.lean/README.md)
 <!-- /frag:index -->

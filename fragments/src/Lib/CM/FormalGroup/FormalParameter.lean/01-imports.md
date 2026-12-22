@@ -38,15 +38,15 @@ content_hash: 1ee8961a518d
 **Depends on:**
 - [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`PadicPlace`](../../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/CM/FormalGroup/InseparableDegree.lean`](../InseparableDegree.lean/README.md)
+- [`src/Lib/CM/Integrality/LogTheta.lean`](../../Integrality/LogTheta.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-0c568883"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2184a0ff37af noted=2184a0ff37af -->
@@ -58,10 +58,7 @@ import Lib.CM.Integrality.LogTheta
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-0d81fa98"></a>

@@ -43,34 +43,34 @@ content_hash: ac8044c87e44
 - [`adeleNorm`](21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a)
 
 **Used by:**
-- [`finite_and_localNorm_eq_norm`](../../../ClassField/Local/ArtinMap.lean/14-finite_and_localNorm_eq_norm.md#frag-005acda1) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`isLocalMatching_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/21-isLocalMatching_proIwahori.md#frag-02f0278d) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-145e1124) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/05-New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040.md#frag-1e7446d3) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
-- [`isMatchingPairAbove_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/20-isMatchingPairAbove_proIwahori.md#frag-2b476507) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`eventually_mem_kerCompNorm_of_apply_localNorm_eq_one`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/19-eventually_mem_kerCompNorm_of_apply_localNorm_eq_one.md#frag-43194c62) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`localArtin_localNorm_eq_of_isCompletionEmb`](../../../ClassField/Local/ArtinMap.lean/17-localArtin_localNorm_eq_of_isCompletionEmb.md#frag-5ce5c6dc) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`index_re_le_sum_of_hasPrimeDensity`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/12-index_re_le_sum_of_hasPrimeDensity.md#frag-609e66dc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`adeleNorm_locIdele`](27-adeleNorm_locIdele.md#frag-64a7b8ed)
-- [`New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le`](../../../GaloisRep/Main/OddRank.lean/13-New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le.md#frag-70a243d3) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`norm_localNorm`](30-norm_localNorm.md#frag-a68f5a2b)
+- [`v_localNorm`](31-v_localNorm.md#frag-cde13c0c)
+- [`New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/05-New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040.md#frag-1e7446d3) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
+- [`index_re_le_sum_of_hasPrimeDensity`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/12-index_re_le_sum_of_hasPrimeDensity.md#frag-609e66dc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`exists_localNorm_of_abelianLift_artinAt`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/21-exists_localNorm_of_abelianLift_artinAt.md#frag-7e7c5c3b) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`abelianLift_artinMap_eq_one_iff`](../../../ClassField/Global/NormTheorems.lean/07-abelianLift_artinMap_eq_one_iff.md#frag-7eb57df9) · `src/Lib/ClassField/Global/NormTheorems.lean`
-- [`IsStepUnramifiedPlace`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/11-IsStepUnramifiedPlace.md#frag-80229012) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`artinAt_eq_of_localArtin_eq`](../../../ClassField/Local/ArtinMap.lean/25-artinAt_eq_of_localArtin_eq.md#frag-9c0a4090) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`norm_localNorm`](30-norm_localNorm.md#frag-a68f5a2b)
-- [`exists_baseChange_isIwahoriEigen`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/23-exists_baseChange_isIwahoriEigen.md#frag-c6963010) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`IsMatched.isStepUnramifiedAt`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/16-IsMatched.isStepUnramifiedAt.md#frag-cd347c8c) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`v_localNorm`](31-v_localNorm.md#frag-cde13c0c)
+- [`finite_and_localNorm_eq_norm`](../../../ClassField/Local/ArtinMap.lean/14-finite_and_localNorm_eq_norm.md#frag-005acda1) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`_root_.New.IsNormCompatible`](../../../ClassField/Local/ArtinMap.lean/16-_root_.New.IsNormCompatible.md#frag-d3e08668) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`localArtin_localNorm_eq_of_isCompletionEmb`](../../../ClassField/Local/ArtinMap.lean/17-localArtin_localNorm_eq_of_isCompletionEmb.md#frag-5ce5c6dc) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`isNormCompatible`](../../../ClassField/Local/ArtinMap.lean/18-isNormCompatible.md#frag-d7d9c9db) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`artinAt_eq_of_localArtin_eq`](../../../ClassField/Local/ArtinMap.lean/25-artinAt_eq_of_localArtin_eq.md#frag-9c0a4090) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`IsStepUnramifiedPlace`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/11-IsStepUnramifiedPlace.md#frag-80229012) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`IsStepUnramifiedPlace.of_star`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/15-IsStepUnramifiedPlace.of_star.md#frag-dbe8f917) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`eventually_mem_kerCompNorm_of_apply_localNorm_eq_one`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/19-eventually_mem_kerCompNorm_of_apply_localNorm_eq_one.md#frag-43194c62) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`isMatchingPairAbove_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/20-isMatchingPairAbove_proIwahori.md#frag-2b476507) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`isLocalMatching_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/21-isLocalMatching_proIwahori.md#frag-02f0278d) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`exists_baseChange_isIwahoriEigen`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/23-exists_baseChange_isIwahoriEigen.md#frag-faee79d1) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`IsMatched.isStepUnramifiedAt`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/16-IsMatched.isStepUnramifiedAt.md#frag-cd347c8c) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-145e1124) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le`](../../../GaloisRep/Main/OddRank.lean/13-New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le.md#frag-70a243d3) · `src/Lib/GaloisRep/Main/OddRank.lean`
 <!-- /frag:links -->
 
 <a id="frag-c6bd3081"></a>
 ## 1 · `localNorm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db8840bcaf0b noted=db8840bcaf0b -->

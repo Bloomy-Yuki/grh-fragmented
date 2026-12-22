@@ -53,7 +53,7 @@ content_hash: 2d217c2183d3
 ## 1 · `Space.mul_mem_ratMatrices` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=830e1ceb060e noted=830e1ceb060e -->

@@ -42,15 +42,15 @@ content_hash: 61af5fa1c03c
 - [`index_range_toGalPlus`, `notMem_range_toGalPlus`, `isComplexConj_conjPlus`](06-isOpenEmbedding_toGalPlus-and-8-more.md#frag-6b01f75f)
 
 **Used by:**
-- [`toGalPlus_ofGalPlus`](09-toGalPlus_ofGalPlus-and-3-more.md#frag-34186c83)
 - [`ofGalPlus`](08-ofGalPlus.md#frag-87840b15)
+- [`toGalPlus_ofGalPlus`](09-toGalPlus_ofGalPlus-and-3-more.md#frag-34186c83)
 <!-- /frag:links -->
 
 <a id="frag-b8f70751"></a>
 ## 1 · `exists_toGalPlus_eq_ite` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6856472c20bf noted=6856472c20bf -->

@@ -46,15 +46,15 @@ content_hash: f947b56f4a3a
 **Used by:**
 - [`mem_formsOfLevel_empty_iff_residueRep_fixed`](../../../GaloisRep/TaylorWiles.lean/28-mem_formsOfLevel_empty_iff_residueRep_fixed.md#frag-54d628f2) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`residueRep_mulSingle`](../../../GaloisRep/TaylorWiles.lean/30-residueRep_mulSingle.md#frag-739f0a0d) · `src/Lib/GaloisRep/TaylorWiles.lean`
-- [`formRep_lowerChainUpTo_eq_lowerChainUpTo_smul`](../../../../New/UpperBound/Objects/RowChain.lean/18-formRep_lowerChainUpTo_eq_lowerChainUpTo_smul.md#frag-bfac8735) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`exists_isMainSummand_descentPair`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`formRep_lowerChainUpTo_eq_lowerChainUpTo_smul`](../../../../New/UpperBound/Objects/RowChain.lean/18-formRep_lowerChainUpTo_eq_lowerChainUpTo_smul.md#frag-bfac8735) · `src/New/UpperBound/Objects/RowChain.lean`
 <!-- /frag:links -->
 
 <a id="frag-ac3c582e"></a>
 ## 1 · `apply_liftResidue_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7f093695b303 noted=7f093695b303 -->

@@ -39,15 +39,14 @@ content_hash: eb491bd8c9ed
 - [`ThePrime`](../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`Gp`](../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`](../Kisin/PeriodMatrixBasis.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-6bc885b5"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c561738cbe34 noted=c561738cbe34 -->
@@ -58,10 +57,7 @@ import Lib.PadicHodge.Kisin.PeriodMatrixBasis
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-c190ef62"></a>

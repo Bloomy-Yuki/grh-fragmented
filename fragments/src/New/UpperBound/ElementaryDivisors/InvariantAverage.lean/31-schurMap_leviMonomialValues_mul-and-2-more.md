@@ -46,8 +46,8 @@ content_hash: 2c73a5f41f52
 
 **Used by:**
 - [`schurMap_mem_largeWeightSubmodule`](34-schurMap_mem_largeWeightSubmodule.md#frag-1400e348)
-- [`dualOperator_mulVec_mem_smul`](45-dualOperator_mulVec_mem_smul.md#frag-1106f39f)
 - [`averagePart_conjSubst`](42-averagePart_conjSubst.md#frag-e6cfa7a5)
+- [`dualOperator_mulVec_mem_smul`](45-dualOperator_mulVec_mem_smul.md#frag-1106f39f)
 - [`eq_top_of_schurMap_eq_leviMonomialValues`](32-eq_top_of_schurMap_eq_leviMonomialValues.md#frag-a99a25f8)
 <!-- /frag:links -->
 

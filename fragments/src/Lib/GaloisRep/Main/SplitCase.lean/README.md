@@ -28,7 +28,7 @@
 | 16 | [`New.GaloisRep.exists_attached_of_coeff_mem`](16-New.GaloisRep.exists_attached_of_coeff_mem.md) | lemma | 535–586 | — | — | ⬜ | *not described yet* |
 | 17 | [`New.GaloisRep.sphericalCompat_of_split`](17-New.GaloisRep.sphericalCompat_of_split.md) | lemma | 589–703 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [AttachedRepresentations.lean](../AttachedRepresentations.lean/README.md) · [SeedRepresentation.lean](../SeedRepresentation.lean/README.md) · [WeightCongruence.lean](../../WeightCongruence.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/Main/AttachedRepresentations.lean`](../AttachedRepresentations.lean/README.md) · [`src/Lib/GaloisRep/Main/SeedRepresentation.lean`](../SeedRepresentation.lean/README.md) · [`src/Lib/GaloisRep/WeightCongruence.lean`](../../WeightCongruence.lean/README.md)
 
-**Used by files:** [OddRank.lean](../OddRank.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Main/OddRank.lean`](../OddRank.lean/README.md)
 <!-- /frag:index -->

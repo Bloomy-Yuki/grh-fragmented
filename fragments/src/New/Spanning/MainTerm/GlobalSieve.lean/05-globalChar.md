@@ -41,18 +41,18 @@ content_hash: 95b6410cdee9
 - [`charOnPlaces`](03-charOnPlaces.md#frag-ec140176)
 
 **Used by:**
-- [`sum_ratPoint_le_mul_add_integral_of_fourier_le`](21-sum_ratPoint_le_mul_add_integral_of_fourier_le.md#frag-0f4e9736)
-- [`densitySum_succ_le`](28-densitySum_succ_le.md#frag-78d81165)
-- [`integral_stdAddChar_mul_extendToAdeles`](20-integral_stdAddChar_mul_extendToAdeles.md#frag-7b0c6dcf)
 - [`continuous_globalChar`](06-continuous_globalChar.md#frag-b892bb8b)
+- [`integral_stdAddChar_mul_extendToAdeles`](20-integral_stdAddChar_mul_extendToAdeles.md#frag-a1de4056)
+- [`sum_ratPoint_le_mul_add_integral_of_fourier_le`](21-sum_ratPoint_le_mul_add_integral_of_fourier_le.md#frag-35a5813f)
 - [`IsGlobalSieveSystem`](22-GlobalHead-and-6-more.md#frag-fa6966ff)
+- [`densitySum_succ_le`](28-densitySum_succ_le.md#frag-78d81165)
 <!-- /frag:links -->
 
 <a id="frag-8a68dbdf"></a>
 ## 1 · `globalChar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=45fc37646b64 noted=45fc37646b64 -->

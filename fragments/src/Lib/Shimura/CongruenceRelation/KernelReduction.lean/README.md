@@ -37,7 +37,7 @@
 | 25 | [`smul_mem_torsionBySet_of_comp_smul_eq_zero`](25-smul_mem_torsionBySet_of_comp_smul_eq_zero.md) | lemma | 827–840 | — | — | ⬜ | *not described yet* |
 | 26 | [`exists_param_pow_card_eq_zero`](26-exists_param_pow_card_eq_zero.md) | lemma | 843–929 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Model.lean](../../HeckeTower/Model.lean/README.md)
+**Uses files:** [`src/Lib/Shimura/HeckeTower/Model.lean`](../../HeckeTower/Model.lean/README.md)
 
-**Used by files:** [HeckeNeighbours.lean](../HeckeNeighbours.lean/README.md) · [TangentCount.lean](../../Deformation/TangentCount.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`](../HeckeNeighbours.lean/README.md) · [`src/Lib/Shimura/Deformation/TangentCount.lean`](../../Deformation/TangentCount.lean/README.md)
 <!-- /frag:index -->

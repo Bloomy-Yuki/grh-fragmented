@@ -60,7 +60,7 @@ content_hash: 57292b1d7b4d
 ## 1 · `constTermAtStringMap_movedDatum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f0fa625a5aa5 noted=f0fa625a5aa5 -->

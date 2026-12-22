@@ -64,8 +64,8 @@ content_hash: 63263ef37d23
 - [`integrable_coneKernel`](../../../../Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean/21-integrable_coneKernel.md#frag-74aa8c08) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 
 **Used by:**
-- [`ThetaLargeVanishes.of_add_plane`](../VanishingDescends.lean/05-ThetaLargeVanishes.of_add_plane.md#frag-aaedd76f) · `src/New/Determinant/Exchange/VanishingDescends.lean`
 - [`exists_thetaLarge_cone_eq`](19-exists_thetaLarge_cone_eq.md#frag-dbc0544b)
+- [`ThetaLargeVanishes.of_add_plane`](../VanishingDescends.lean/05-ThetaLargeVanishes.of_add_plane.md#frag-aaedd76f) · `src/New/Determinant/Exchange/VanishingDescends.lean`
 <!-- /frag:links -->
 
 <a id="frag-844ce7c6"></a>

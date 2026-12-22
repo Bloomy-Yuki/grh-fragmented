@@ -48,10 +48,10 @@ content_hash: 7e5c48e5ad90
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
+- [`realTargetZeroTerm`](05-realTargetZeroTerm.md#frag-fd7c7559)
+- [`lineTermReal_true_eq_realTargetZeroTerm`](07-lineTermReal_true_eq_realTargetZeroTerm.md#frag-dc339633)
 - [`exists_realTargetZeroTerm_eq`](08-exists_realTargetZeroTerm_eq.md#frag-003fd976)
 - [`exists_realTargetZeroTerm_realPairWeil`](13-exists_realTargetZeroTerm_realPairWeil.md#frag-bd85bcd9)
-- [`lineTermReal_true_eq_realTargetZeroTerm`](07-lineTermReal_true_eq_realTargetZeroTerm.md#frag-dc339633)
-- [`realTargetZeroTerm`](05-realTargetZeroTerm.md#frag-fd7c7559)
 <!-- /frag:links -->
 
 <a id="frag-572b9045"></a>

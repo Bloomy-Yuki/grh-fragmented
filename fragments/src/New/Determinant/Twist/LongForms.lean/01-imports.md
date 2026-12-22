@@ -38,15 +38,18 @@ content_hash: dde036166ba9
 **Depends on:**
 - [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/Congruences/FitTwistsExist.lean`](../../../Congruences/FitTwistsExist.lean/README.md)
+- [`src/New/Determinant/AuxiliaryForms/SpanningForms.lean`](../../AuxiliaryForms/SpanningForms.lean/README.md)
+- [`src/New/OneLift/LiftVolumeHeight.lean`](../../../OneLift/LiftVolumeHeight.lean/README.md)
+- [`src/New/Reduction/IntegralTargetForms.lean`](../../../Reduction/IntegralTargetForms.lean/README.md)
+- [`src/New/UpperBound/Size/ArchimedeanSize.lean`](../../../UpperBound/Size/ArchimedeanSize.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-9e01b5bf"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=425ef9864f28 noted=425ef9864f28 -->
@@ -61,10 +64,7 @@ import New.UpperBound.Size.ArchimedeanSize
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-702647d9"></a>

@@ -47,7 +47,7 @@ content_hash: 7e6050a291a8
 ## 1 · `hasDerivAt_integral_inv_one_add_smul_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=93c13422d555 noted=93c13422d555 -->

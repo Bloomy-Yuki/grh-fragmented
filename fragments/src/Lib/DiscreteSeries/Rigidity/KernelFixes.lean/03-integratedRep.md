@@ -39,31 +39,31 @@ content_hash: f11dd225a9b2
 - [`New.strongIntegral`](../../../General/Analysis/HolomorphicIntegrals.lean/02-New.strongIntegral.md#frag-42e0ccae) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
-- [`integral_typeKernel_smul_piTensor`](../../../Weil/Lift.lean/18-integral_typeKernel_smul_piTensor.md#frag-0488c790) · `src/Lib/Weil/Lift.lean`
-- [`integratedRep_fix_of_isKHighest`](18-integratedRep_fix_of_isKHighest.md#frag-08c73f91)
-- [`map_integratedRep_dsKernel`](../../Theta/LocalCorrespondence.lean/21-map_integratedRep_dsKernel.md#frag-0beb6616) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`integratedRep_oscRows_eq_zero`](../../Theta/LocalCorrespondence.lean/25-integratedRep_oscRows_eq_zero.md#frag-343e6b2a) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`map_integratedRep`](07-map_integratedRep.md#frag-395f039a)
-- [`lift_piTensor_integratedRep`](../../../Weil/Lift.lean/20-lift_piTensor_integratedRep.md#frag-3ba51528) · `src/Lib/Weil/Lift.lean`
-- [`integral_fockInner_mul_typeKernel_ne_zero`](../../../Weil/Lift.lean/22-integral_fockInner_mul_typeKernel_ne_zero.md#frag-410a406e) · `src/Lib/Weil/Lift.lean`
-- [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`integratedRep_dsKernel_casimir`](11-integratedRep_dsKernel_casimir.md#frag-5057346b)
-- [`isHalfEdge_of_oscillatorPair`](../../../Weil/Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-5dd51ee9) · `src/Lib/Weil/Lift.lean`
-- [`re_inner_integratedRep_pos`](../../Theta/LocalCorrespondence.lean/23-re_inner_integratedRep_pos.md#frag-69806621) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`exists_integration_by_parts`](10-exists_integration_by_parts.md#frag-8bacd641)
-- [`integratedRep_integratedRep_eq_self`](../../Theta/LocalCorrespondence.lean/24-integratedRep_integratedRep_eq_self.md#frag-9a584939) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`exists_integration_by_parts`](10-exists_integration_by_parts.md#frag-c231ff82)
+- [`integratedRep_dsKernel_casimir`](11-integratedRep_dsKernel_casimir.md#frag-ff102227)
 - [`integratedRep_eq_zero_of_notMem_rootCone`](13-integratedRep_eq_zero_of_notMem_rootCone.md#frag-a0d06a2d)
-- [`isDerivedAction_integratedRep`](../../Theta/LocalCorrespondence.lean/22-isDerivedAction_integratedRep.md#frag-a10ea7ca) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`integral_piTensor_eq_integratedRep`](../../../Weil/Lift.lean/17-integral_piTensor_eq_integratedRep.md#frag-b830682c) · `src/Lib/Weil/Lift.lean`
-- [`integral_mul_lift_eq_lift_piTensor`](../../../Weil/Lift.lean/21-integral_mul_lift_eq_lift_piTensor.md#frag-c851d9cc) · `src/Lib/Weil/Lift.lean`
 - [`re_integratedRep_dsKernel_pos`](14-re_integratedRep_dsKernel_pos.md#frag-d55cf26b)
+- [`integratedRep_fix_of_isKHighest`](18-integratedRep_fix_of_isKHighest.md#frag-315577ea)
+- [`map_integratedRep_dsKernel`](../../Theta/LocalCorrespondence.lean/21-map_integratedRep_dsKernel.md#frag-75df46ee) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`isDerivedAction_integratedRep`](../../Theta/LocalCorrespondence.lean/22-isDerivedAction_integratedRep.md#frag-a10ea7ca) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`re_inner_integratedRep_pos`](../../Theta/LocalCorrespondence.lean/23-re_inner_integratedRep_pos.md#frag-69806621) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`integratedRep_integratedRep_eq_self`](../../Theta/LocalCorrespondence.lean/24-integratedRep_integratedRep_eq_self.md#frag-9eb8b081) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`integratedRep_oscRows_eq_zero`](../../Theta/LocalCorrespondence.lean/25-integratedRep_oscRows_eq_zero.md#frag-343e6b2a) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-ed69ba6b) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`integral_piTensor_eq_integratedRep`](../../../Weil/Lift.lean/17-integral_piTensor_eq_integratedRep.md#frag-ff103343) · `src/Lib/Weil/Lift.lean`
+- [`integral_typeKernel_smul_piTensor`](../../../Weil/Lift.lean/18-integral_typeKernel_smul_piTensor.md#frag-0488c790) · `src/Lib/Weil/Lift.lean`
+- [`lift_piTensor_integratedRep`](../../../Weil/Lift.lean/20-lift_piTensor_integratedRep.md#frag-3ba51528) · `src/Lib/Weil/Lift.lean`
+- [`integral_mul_lift_eq_lift_piTensor`](../../../Weil/Lift.lean/21-integral_mul_lift_eq_lift_piTensor.md#frag-c851d9cc) · `src/Lib/Weil/Lift.lean`
+- [`integral_fockInner_mul_typeKernel_ne_zero`](../../../Weil/Lift.lean/22-integral_fockInner_mul_typeKernel_ne_zero.md#frag-410a406e) · `src/Lib/Weil/Lift.lean`
+- [`isHalfEdge_of_oscillatorPair`](../../../Weil/Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-5dd51ee9) · `src/Lib/Weil/Lift.lean`
 <!-- /frag:links -->
 
 <a id="frag-492dffd6"></a>
 ## 1 · `integratedRep` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2e890985b9db noted=2e890985b9db -->

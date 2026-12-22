@@ -61,7 +61,7 @@ content_hash: 10225b508d76
 ## 1 · `hasJumps_and_inClass_localLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=690cdd199f78 noted=690cdd199f78 -->

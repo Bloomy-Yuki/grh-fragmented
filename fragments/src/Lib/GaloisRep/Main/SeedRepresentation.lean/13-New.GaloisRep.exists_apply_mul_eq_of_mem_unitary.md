@@ -56,7 +56,7 @@ content_hash: 3d3cca220e30
 ## 1 · `New.GaloisRep.exists_apply_mul_eq_of_mem_unitary` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e1cbd93ef52 noted=7e1cbd93ef52 -->

@@ -43,9 +43,9 @@ content_hash: 58a5d3b1ca9c
 - [`hasProd_eulerProd`](13-hasProd_eulerProd.md#frag-0de36a83)
 
 **Used by:**
-- [`LValueData.eulerProd_indicator_placeSign`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/24-LValueData.eulerProd_indicator_placeSign.md#frag-9133d536) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`exists_analyticAt_one_eulerProd`](../ContinuationAtOne.lean/27-exists_analyticAt_one_eulerProd.md#frag-935eb77a) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
 - [`integralAlgebraicPart_insert`](../../../../New/Congruences/Selmer/ClassSums.lean/04-integralAlgebraicPart_insert.md#frag-ac7a7400) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`LValueData.eulerProd_indicator_placeSign`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/24-LValueData.eulerProd_indicator_placeSign.md#frag-9133d536) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 <!-- /frag:links -->
 
 <a id="frag-9b04cf73"></a>

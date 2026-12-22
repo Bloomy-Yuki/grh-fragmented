@@ -56,8 +56,8 @@ content_hash: 1945f1228ab8
 
 **Used by:**
 - [`blockAverage_mulMoebius`](../CuspidalFunctions.lean/06-blockAverage_mulMoebius.md#frag-0a2f4a82) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
-- [`skew_mul`](41-skew_mul.md#frag-39f3a5be)
 - [`isCuspidal_greenCuspidal`](../CuspidalFunctions.lean/10-isCuspidal_greenCuspidal.md#frag-cd55245f) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
+- [`skew_mul`](41-skew_mul.md#frag-39f3a5be)
 <!-- /frag:links -->
 
 <a id="frag-a34ec7bd"></a>

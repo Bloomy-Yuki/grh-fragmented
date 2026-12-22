@@ -32,7 +32,7 @@
 | 20 | [`IsFormOfType.isRepOfType_normalisedRep`](20-IsFormOfType.isRepOfType_normalisedRep.md) | theorem | 567–599 | — | — | ⬜ | *not described yet* |
 | 21 | [`exists_baseLevel`](21-exists_baseLevel.md) | lemma | 602–698 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TaylorWiles.lean](../../../../Lib/GaloisRep/TaylorWiles.lean/README.md) · [RowsAndColumnsFromLabels.lean](../RowsAndColumnsFromLabels.lean/README.md) · [BottomOfTower.lean](../../../OneLift/FalseLifts/BottomOfTower.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/TaylorWiles.lean`](../../../../Lib/GaloisRep/TaylorWiles.lean/README.md) · [`src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`](../RowsAndColumnsFromLabels.lean/README.md) · [`src/New/OneLift/FalseLifts/BottomOfTower.lean`](../../../OneLift/FalseLifts/BottomOfTower.lean/README.md)
 
-**Used by files:** [DenominatorBound.lean](../../FirstOrder/DenominatorBound.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/DenominatorBound.lean`](../../FirstOrder/DenominatorBound.lean/README.md)
 <!-- /frag:index -->

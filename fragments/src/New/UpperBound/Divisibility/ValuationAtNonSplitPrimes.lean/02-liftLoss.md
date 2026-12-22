@@ -43,17 +43,17 @@ content_hash: ac83c920a7d9
 - [`lowColumns`, `divisibilityBound`](../JetExponent.lean/02-lowColumns-and-3-more.md#frag-0d0f4c48) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 
 **Used by:**
-- [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-5150dffc)
-- [`IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow`](34-IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow.md#frag-760155fd)
-- [`IsMarked.ω_ofSplitPlaces_mem_raises`](14-IsMarked.-_ofSplitPlaces_mem_raises.md#frag-8635ce71)
 - [`IsWeakChainDatum.gaugeLe_restrictedChain_of_isFullMark`](../LocalDivisibility.lean/08-IsWeakChainDatum.gaugeLe_restrictedChain_of_isFullMark.md#frag-9cfc2fbe) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`IsMarked.ω_ofSplitPlaces_mem_raises`](14-IsMarked.-_ofSplitPlaces_mem_raises.md#frag-8635ce71)
+- [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-e8b8a702)
+- [`IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow`](34-IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow.md#frag-760155fd)
 <!-- /frag:links -->
 
 <a id="frag-141da442"></a>
 ## 1 · `liftLoss` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ee723254311c noted=ee723254311c -->

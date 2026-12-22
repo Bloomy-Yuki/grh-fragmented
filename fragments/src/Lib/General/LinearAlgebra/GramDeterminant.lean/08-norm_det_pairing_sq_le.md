@@ -48,7 +48,7 @@ content_hash: 2b5e539f007a
 ## 1 · `norm_det_pairing_sq_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6969d080986f noted=6969d080986f -->

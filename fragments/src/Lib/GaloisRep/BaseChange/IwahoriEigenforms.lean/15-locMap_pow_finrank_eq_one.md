@@ -52,7 +52,7 @@ content_hash: d6d6cd8bc4ca
 ## 1 · `locMap_pow_finrank_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=540bc577ce44 noted=540bc577ce44 -->

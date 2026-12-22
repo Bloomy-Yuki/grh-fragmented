@@ -41,24 +41,24 @@ content_hash: 833992d08f92
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`rankPart_greenCuspidal_pow`](../../../LocalGL/Green/TauFunctions.lean/21-rankPart_greenCuspidal_pow.md#frag-1fb780bb) · `src/Lib/LocalGL/Green/TauFunctions.lean`
-- [`injOn_Iio_pow_card_pow_of_isPrimitiveRoot`](../../../LocalGL/Green/LabelCharacters.lean/22-injOn_Iio_pow_card_pow_of_isPrimitiveRoot.md#frag-28e1d30e) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`New.totient_le_mul_card_isPrimitivePolynomial`](../../../../New/Spanning/MainTerm/BadTypes.lean/03-New.totient_le_mul_card_isPrimitivePolynomial.md#frag-93c75eea) · `src/New/Spanning/MainTerm/BadTypes.lean`
-- [`root_pow_card_pow_pred_eq_one`](../../../LocalGL/Green/TauFunctions.lean/20-root_pow_card_pow_pred_eq_one.md#frag-99d5893f) · `src/Lib/LocalGL/Green/TauFunctions.lean`
-- [`New.GaloisRep.Attached.isLabelledAt_one`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/11-New.GaloisRep.Attached.isLabelledAt_one.md#frag-db0bc15d) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 - [`_root_.New.IsLabel.root_pow_eq_one`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/07-_root_.New.IsLabel.root_pow_eq_one.md#frag-fbc734d0) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
-- [`IsTameExponent.pow_apply_charName`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/06-IsTameExponent.pow_apply_charName.md#frag-27a937e5) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
-- [`lift_detChar`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/13-lift_detChar.md#frag-2c1e6120) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
-- [`eq_one_of_thetaChar_algebraMap_eq_one`](../../../LocalGL/Green/TauFunctions.lean/14-eq_one_of_thetaChar_algebraMap_eq_one.md#frag-4d69e0a0) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`New.GaloisRep.Attached.isLabelledAt_one`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/11-New.GaloisRep.Attached.isLabelledAt_one.md#frag-db0bc15d) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`injOn_Iio_pow_card_pow_of_isPrimitiveRoot`](../../../LocalGL/Green/LabelCharacters.lean/22-injOn_Iio_pow_card_pow_of_isPrimitiveRoot.md#frag-28e1d30e) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`root_pow_card_pow_pred_eq_one`](../../../LocalGL/Green/TauFunctions.lean/20-root_pow_card_pow_pred_eq_one.md#frag-99d5893f) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`rankPart_greenCuspidal_pow`](../../../LocalGL/Green/TauFunctions.lean/21-rankPart_greenCuspidal_pow.md#frag-1fb780bb) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`New.totient_le_mul_card_isPrimitivePolynomial`](../../../../New/Spanning/MainTerm/BadTypes.lean/03-New.totient_le_mul_card_isPrimitivePolynomial.md#frag-93c75eea) · `src/New/Spanning/MainTerm/BadTypes.lean`
 - [`IsIwahoriEigen.char_pow_q_sub_one_eq_one`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/03-IsIwahoriEigen.char_pow_q_sub_one_eq_one.md#frag-783c32b1) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`conj_thetaChar_prod_eq_prod_conj_thetaChar`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/07-conj_thetaChar_prod_eq_prod_conj_thetaChar.md#frag-91c97548) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`IsTameExponent.pow_apply_charName`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/06-IsTameExponent.pow_apply_charName.md#frag-27a937e5) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`eq_one_of_thetaChar_algebraMap_eq_one`](../../../LocalGL/Green/TauFunctions.lean/14-eq_one_of_thetaChar_algebraMap_eq_one.md#frag-4d69e0a0) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`charName`](../../../LocalGL/Green/TauFunctions.lean/15-charName.md#frag-94f85ae1) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`conj_thetaChar_prod_eq_prod_conj_thetaChar`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/07-conj_thetaChar_prod_eq_prod_conj_thetaChar.md#frag-91c97548) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`lift_detChar`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/13-lift_detChar.md#frag-2c1e6120) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`root_pow_card_pow_eq_iff_modEq`](10-root_pow_card_pow_eq_iff_modEq.md#frag-a66e14e7)
 - [`aroots_pow_eq_frobenius_orbit`](12-aroots_pow_eq_frobenius_orbit.md#frag-0038422d)
 - [`splits_of_forall_root_pow_card_eq`](../../../LocalGL/Green/LabelCharacters.lean/04-splits_of_forall_root_pow_card_eq.md#frag-732799ec) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynomial`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/11-IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynom.md#frag-79e698f6) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`root_pow_card_pow_eq_iff_modEq`](10-root_pow_card_pow_eq_iff_modEq.md#frag-a66e14e7)
 - [`evalGL_labelChar_mul_det`](../../../LocalGL/Green/LabelCharacters.lean/23-evalGL_labelChar_mul_det.md#frag-b23176d0) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`natDegree_dvd_iff_of_common_root`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/04-natDegree_dvd_iff_of_common_root.md#frag-e2251943) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynomial`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/11-IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynom.md#frag-79e698f6) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 <!-- /frag:links -->
 
 <a id="frag-27725949"></a>

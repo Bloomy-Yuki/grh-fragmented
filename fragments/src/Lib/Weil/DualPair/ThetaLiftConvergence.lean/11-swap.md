@@ -41,20 +41,20 @@ content_hash: 48b41af038dd
 - [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
-- [`petersson_lift_eq_petersson_descent`](27-petersson_lift_eq_petersson_descent.md#frag-20f0eb72)
-- [`inner_formLift_adjoint`](../../Lift.lean/33-inner_formLift_adjoint.md#frag-448870f7) · `src/Lib/Weil/Lift.lean`
-- [`IsEdge.exists_petersson_lift_eq_mul`](../../Lift.lean/30-IsEdge.exists_petersson_lift_eq_mul.md#frag-602870c5) · `src/Lib/Weil/Lift.lean`
-- [`integral_mul_lift_eq_integral_mul_lift_swap`](26-integral_mul_lift_eq_integral_mul_lift_swap.md#frag-61ca5ca9)
 - [`moderate_growth`](14-moderate_growth.md#frag-eef27944)
 - [`isModerate`](15-isModerate-and-1-more.md#frag-f8149f01)
+- [`integral_mul_lift_eq_integral_mul_lift_swap`](26-integral_mul_lift_eq_integral_mul_lift_swap.md#frag-61ca5ca9)
+- [`petersson_lift_eq_petersson_descent`](27-petersson_lift_eq_petersson_descent.md#frag-20f0eb72)
+- [`IsEdge.exists_petersson_lift_eq_mul`](../../Lift.lean/30-IsEdge.exists_petersson_lift_eq_mul.md#frag-602870c5) · `src/Lib/Weil/Lift.lean`
 - [`integral_mul_formLift_swap`](../../Lift.lean/32-coe_formLift-and-3-more.md#frag-ff1fccca) · `src/Lib/Weil/Lift.lean`
+- [`inner_formLift_adjoint`](../../Lift.lean/33-inner_formLift_adjoint.md#frag-448870f7) · `src/Lib/Weil/Lift.lean`
 <!-- /frag:links -->
 
 <a id="frag-88fc0532"></a>
 ## 1 · `swap` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5292dee6ab60 noted=5292dee6ab60 -->

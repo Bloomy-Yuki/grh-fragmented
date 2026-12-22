@@ -45,15 +45,15 @@ content_hash: fd5c1d4ae89a
 - [`partialHecke_hyperplane_count_of_invariant`](24-partialHecke_hyperplane_count_of_invariant.md#frag-2b90f491)
 
 **Used by:**
-- [`New.Patching.chain_lemma`](../../SphericalChainLemma.lean/17-New.Patching.chain_lemma.md#frag-5604a985) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 - [`New.Patching.compactMean_apply_inv_partialHecke_one_succ`](../../SphericalChainLemma.lean/06-New.Patching.compactMean_apply_inv_partialHecke_one_succ.md#frag-75f0d4b6) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Patching.chain_lemma`](../../SphericalChainLemma.lean/17-New.Patching.chain_lemma.md#frag-5604a985) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-30afc55d"></a>
 ## 1 · `partialHecke_hyperplane_count` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=170d6c0d3bb7 noted=170d6c0d3bb7 -->

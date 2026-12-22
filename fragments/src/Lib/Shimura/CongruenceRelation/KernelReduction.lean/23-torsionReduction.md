@@ -56,7 +56,7 @@ content_hash: fb4e717c366e
 ## 1 · `torsionReduction` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e8928f14fde8 noted=e8928f14fde8 -->

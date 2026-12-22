@@ -41,26 +41,26 @@ content_hash: 435b661fb2e3
 - [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 
 **Used by:**
-- [`finite_definiteForms_and_trace_eq_finsum_definiteClass`](24-finite_definiteForms_and_trace_eq_finsum_definiteClass.md#frag-0ef0c25e)
-- [`coset_eq_mk_iff`](16-coset_eq_mk_iff.md#frag-12a570e9)
-- [`finite_support_countTerm_definite`](23-finite_support_countTerm_definite.md#frag-27ef7afa)
-- [`isSignedFrame_one_iff`](18-isSignedFrame_one_iff.md#frag-53afcc9d)
-- [`eq_and_eq_of_coset_eq`](17-eq_and_eq_of_coset_eq.md#frag-61683d3a)
-- [`isSignedFrame_frame`](14-isSignedFrame_frame.md#frag-93ae3c68)
-- [`trace_definiteForms_eq_finsum_countTerm`](26-trace_definiteForms_eq_finsum_countTerm.md#frag-9673fb40)
-- [`countTerm_orbit`](21-countTerm_orbit.md#frag-97ea7b13)
-- [`trace_definiteForms_eq_finsum_definiteClass`](25-finite_definiteForms-and-1-more.md#frag-9b28983d)
-- [`frame`](13-frame.md#frag-a404027f)
-- [`coset`](15-coset.md#frag-b96a55e7)
-- [`orbit`](19-orbit.md#frag-cde11d6e)
 - [`finite_definiteClass`](12-mem_GU_of_mem_levelGU-and-1-more.md#frag-d4476847)
+- [`frame`](13-frame.md#frag-a404027f)
+- [`isSignedFrame_frame`](14-isSignedFrame_frame.md#frag-93ae3c68)
+- [`coset`](15-coset.md#frag-b96a55e7)
+- [`coset_eq_mk_iff`](16-coset_eq_mk_iff.md#frag-12a570e9)
+- [`eq_and_eq_of_coset_eq`](17-eq_and_eq_of_coset_eq.md#frag-61683d3a)
+- [`isSignedFrame_one_iff`](18-isSignedFrame_one_iff.md#frag-53afcc9d)
+- [`orbit`](19-orbit.md#frag-cde11d6e)
+- [`countTerm_orbit`](21-countTerm_orbit.md#frag-97ea7b13)
+- [`finite_support_countTerm_definite`](23-finite_support_countTerm_definite.md#frag-27ef7afa)
+- [`finite_definiteForms_and_trace_eq_finsum_definiteClass`](24-finite_definiteForms_and_trace_eq_finsum_definiteClass.md#frag-0ef0c25e)
+- [`trace_definiteForms_eq_finsum_definiteClass`](25-finite_definiteForms-and-1-more.md#frag-9b28983d)
+- [`trace_definiteForms_eq_finsum_countTerm`](26-trace_definiteForms_eq_finsum_countTerm.md#frag-9673fb40)
 <!-- /frag:links -->
 
 <a id="frag-b55cad1d"></a>
 ## 1 · `DefiniteClass` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d0afc948da00 noted=d0afc948da00 -->

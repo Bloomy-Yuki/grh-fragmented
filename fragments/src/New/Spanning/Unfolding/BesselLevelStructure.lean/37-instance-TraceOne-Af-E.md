@@ -46,7 +46,7 @@ content_hash: 5682016ce67a
 ## 1 · `instance : TraceOne (𝔸f E)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ce0452ab9526 noted=ce0452ab9526 -->

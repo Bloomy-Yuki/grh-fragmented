@@ -32,7 +32,7 @@
 | 20 | [`lineRelation_offAction`](20-lineRelation_offAction.md) | lemma | 336–373 | — | — | ⬜ | *not described yet* |
 | 21 | [`trace_eq_of_trace_cutLevel_eq`](21-trace_eq_of_trace_cutLevel_eq.md) | theorem | 376–423 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LevelAlgebra.lean](../LevelAlgebra.lean/README.md) · [LineDeterminant.lean](../LineDeterminant.lean/README.md) · [LineStabiliser.lean](../LineStabiliser.lean/README.md) · [OffPlace.lean](../OffPlace.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/TraceFormula/`](../README.md)
 
-**Used by files:** [CuspidalComparison.lean](../CuspidalComparison.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`](../CuspidalComparison.lean/README.md)
 <!-- /frag:index -->

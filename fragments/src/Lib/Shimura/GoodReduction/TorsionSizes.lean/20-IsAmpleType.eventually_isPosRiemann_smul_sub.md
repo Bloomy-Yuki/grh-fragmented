@@ -48,7 +48,7 @@ content_hash: ad6310e6a061
 ## 1 · `IsAmpleType.eventually_isPosRiemann_smul_sub` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=784c19520fe5 noted=784c19520fe5 -->

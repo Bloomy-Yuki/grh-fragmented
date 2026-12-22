@@ -48,7 +48,7 @@ content_hash: 7bdfb56e6399
 ## 1 · `tau_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e3d8abe9a2e1 noted=e3d8abe9a2e1 -->

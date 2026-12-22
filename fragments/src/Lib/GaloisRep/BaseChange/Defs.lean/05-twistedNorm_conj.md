@@ -40,8 +40,8 @@ content_hash: f94a27ebb51a
 - [`twistedNorm_succ`](03-twistedNorm_succ.md#frag-33177400)
 
 **Used by:**
-- [`New.twistedNorm_inv_mul_mul_galoisGf`](../TwistedTraceIdentity.lean/11-New.twistedNorm_inv_mul_mul_galoisGf.md#frag-0705eae2) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 - [`exists_twisted_conj_diag_and_twistedNorm_conj`](../IwahoriEigenforms.lean/04-exists_twisted_conj_diag_and_twistedNorm_conj.md#frag-412c3866) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`New.twistedNorm_inv_mul_mul_galoisGf`](../TwistedTraceIdentity.lean/11-New.twistedNorm_inv_mul_mul_galoisGf.md#frag-0705eae2) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-01e65539"></a>

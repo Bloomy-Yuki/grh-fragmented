@@ -48,8 +48,8 @@ content_hash: 03a2f7c45c36
 
 **Used by:**
 - [`centreCoeff_eq_integral_ratStabilizer`](16-centreCoeff_eq_integral_ratStabilizer.md#frag-cb376419)
-- [`New.Exchange.centreCoeff_eq_zero_of_not_representedBy`](../../../../New/Determinant/Exchange/NegativeIndices.lean/15-New.Exchange.centreCoeff_eq_zero_of_not_representedBy.md#frag-343d8f44) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 - [`centreCoeff_eq_integral_stabilizer`](17-centreCoeff_eq_integral_stabilizer.md#frag-7dfb4ab8)
+- [`New.Exchange.centreCoeff_eq_zero_of_not_representedBy`](../../../../New/Determinant/Exchange/NegativeIndices.lean/15-New.Exchange.centreCoeff_eq_zero_of_not_representedBy.md#frag-343d8f44) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 <!-- /frag:links -->
 
 <a id="frag-cd022f65"></a>

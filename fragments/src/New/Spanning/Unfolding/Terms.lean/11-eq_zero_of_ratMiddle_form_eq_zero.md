@@ -41,15 +41,15 @@ content_hash: aa02f3e684d7
 - [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`frameImage_inr_eq_of_frameProducts_eq`](../Packing.lean/09-frameImage_inr_eq_of_frameProducts_eq.md#frag-312bf8b7) · `src/New/Spanning/Unfolding/Packing.lean`
 - [`col_eq_zero_of_norm_lt_one`](../../RemainingTerms/FrameCount.lean/03-col_eq_zero_of_norm_lt_one.md#frag-dbf5f8d8) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`frameImage_inr_eq_of_frameProducts_eq`](../Packing.lean/09-frameImage_inr_eq_of_frameProducts_eq.md#frag-312bf8b7) · `src/New/Spanning/Unfolding/Packing.lean`
 <!-- /frag:links -->
 
 <a id="frag-0e883dcf"></a>
 ## 1 · `eq_zero_of_ratMiddle_form_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fb96c46a1c4a noted=fb96c46a1c4a -->

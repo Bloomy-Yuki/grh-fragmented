@@ -46,7 +46,7 @@ content_hash: 0d2e0716311a
 ## 1 · `TestFunction.setIndicator_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a7825b55af2d noted=a7825b55af2d -->

@@ -45,7 +45,7 @@ content_hash: 61f10fb418fe
 ## 1 · `instance : Fintype (Submodule (ResField w) (n → ResField w))` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5a8f0e31b7dc noted=5a8f0e31b7dc -->

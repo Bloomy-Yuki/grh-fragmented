@@ -44,22 +44,22 @@ content_hash: f3cc587eb643
 - [`localAut`](22-localAut.md#frag-9d0e056a)
 
 **Used by:**
-- [`tripleBlock_mul_conjAtSplit`](28-tripleBlock_mul_conjAtSplit.md#frag-04ba2e96)
 - [`mem_tripleBlock`](26-mem_tripleBlock.md#frag-177bab76)
 - [`tripleBlock_mul_of_mem`](27-tripleBlock_mul_of_mem.md#frag-26fa79b5)
-- [`blockOf_markedTriple`](31-blockOf_markedTriple-and-1-more.md#frag-4bdaff08)
-- [`blockOf`](30-blockOf.md#frag-59af05b5)
-- [`finsum_tripleBlock_eq_zero`](41-finsum_tripleBlock_eq_zero.md#frag-632a22b4)
-- [`finite_tripleBlock_inter_support`](40-finite_tripleBlock_inter_support.md#frag-7c985b48)
-- [`tripleBlock_eq_range_blockPoint`](39-tripleBlock_eq_range_blockPoint-and-1-more.md#frag-9c59ac83)
+- [`tripleBlock_mul_conjAtSplit`](28-tripleBlock_mul_conjAtSplit.md#frag-04ba2e96)
 - [`smul_tripleBlock`](29-smul_tripleBlock.md#frag-dbbf2f5a)
+- [`blockOf`](30-blockOf.md#frag-59af05b5)
+- [`blockOf_markedTriple`](31-blockOf_markedTriple-and-1-more.md#frag-4bdaff08)
+- [`tripleBlock_eq_range_blockPoint`](39-tripleBlock_eq_range_blockPoint-and-1-more.md#frag-9c59ac83)
+- [`finite_tripleBlock_inter_support`](40-finite_tripleBlock_inter_support.md#frag-7c985b48)
+- [`finsum_tripleBlock_eq_zero`](41-finsum_tripleBlock_eq_zero.md#frag-632a22b4)
 <!-- /frag:links -->
 
 <a id="frag-d5721ab8"></a>
 ## 1 · `tripleBlock` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a2741dd9e7b9 noted=a2741dd9e7b9 -->

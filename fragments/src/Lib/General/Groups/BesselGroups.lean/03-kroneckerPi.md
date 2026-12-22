@@ -39,30 +39,30 @@ content_hash: f9ee86e1a883
 - [`Shape`](02-Shape.md#frag-198d278a)
 
 **Used by:**
-- [`besselFn_mul_of_eq_embedH`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/27-besselFn_mul_of_eq_embedH.md#frag-05c98538) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
-- [`kroneckerPi_map`, `kroneckerPi_one`, `kroneckerPi_mul`](04-kroneckerPi_mul-and-2-more.md#frag-13259e8b)
-- [`diagonal_pow_depth`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/15-diagonal_pow_depth.md#frag-1a679ede) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
-- [`exists_weylBesselEquiv`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/46-exists_weylBesselEquiv.md#frag-34b0dab0) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`weylBesselEquiv_vecMul`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/48-weylBesselEquiv_vecMul.md#frag-3efd6677) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`trace_leviTensor`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/26-trace_leviTensor.md#frag-467ca9a1) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
+- [`kroneckerPi_mul`, `kroneckerPi_one`, `kroneckerPi_map`](04-kroneckerPi_mul-and-2-more.md#frag-60c5dccd)
 - [`weylBesselEquiv_conjWeylRep`](../../../../New/Spanning/Unfolding/BesselFormula.lean/20-weylBesselEquiv_conjWeylRep.md#frag-4b639704) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`exists_besselFn_eq_integral`](../../../../New/Spanning/Unfolding/BesselFormula.lean/23-exists_besselFn_eq_integral.md#frag-9ecfff1b) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`exists_weylBesselEquiv`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/46-exists_weylBesselEquiv.md#frag-5d3dbc4c) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`weylBesselEquiv_vecMul`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/48-weylBesselEquiv_vecMul.md#frag-3efd6677) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`besselFn_mul_of_eq_embedH`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/27-besselFn_mul_of_eq_embedH.md#frag-05c98538) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`exists_weylIndex_equiv`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/30-exists_weylIndex_equiv.md#frag-70ec1fa7) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`polyAction_mem_dividedPowerLattice`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/17-polyAction_mem_dividedPowerLattice.md#frag-581e62fe) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`depthScaling_eq_kroneckerPi`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/19-depthScaling_mulVec_apply-and-1-more.md#frag-97a46308) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`exists_depthScaling_mul_letterRep_eq`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/20-exists_depthScaling_mul_letterRep_eq.md#frag-5b1995bb) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`exists_isEdgePairing`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/28-exists_isEdgePairing.md#frag-f03cdcb1) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 - [`substitutionOperator`](../../../../New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean/02-frobGenericMatrix-and-9-more.md#frag-5371a428) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
 - [`substitutionOperator_mem`](../../../../New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean/15-substitutionOperator_mem.md#frag-5509b6e9) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
-- [`polyAction_mem_dividedPowerLattice`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/17-polyAction_mem_dividedPowerLattice.md#frag-581e62fe) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
-- [`exists_depthScaling_mul_letterRep_eq`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/20-exists_depthScaling_mul_letterRep_eq.md#frag-5b1995bb) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
-- [`letterRep`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
-- [`exists_weylIndex_equiv`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/30-exists_weylIndex_equiv.md#frag-64df1eac) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`schurMap_leviMonomialValues`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/24-leviGeneric_map_eval-and-2-more.md#frag-809f6eb0) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
-- [`letterRep_map`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/17-letterRep_map-and-3-more.md#frag-8ebe016c) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`leviTensor`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/20-leviGeneric-and-8-more.md#frag-901ca2c1) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
-- [`depthScaling_eq_kroneckerPi`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/19-depthScaling_mulVec_apply-and-1-more.md#frag-97a46308) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
-- [`schurMap_aeval`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/23-schurMap_aeval.md#frag-9baf4331) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
-- [`exists_besselFn_eq_integral`](../../../../New/Spanning/Unfolding/BesselFormula.lean/23-exists_besselFn_eq_integral.md#frag-9ecfff1b) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`dualOperator_conjSubst`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/30-dualOperator_conjSubst.md#frag-c181e445) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
 - [`leviTensor_apply`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/21-tensorOrbit_apply-and-6-more.md#frag-dba95ca7) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
+- [`schurMap_aeval`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/23-schurMap_aeval.md#frag-9baf4331) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
+- [`schurMap_leviMonomialValues`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/24-leviGeneric_map_eval-and-2-more.md#frag-809f6eb0) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
+- [`trace_leviTensor`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/26-trace_leviTensor.md#frag-467ca9a1) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
+- [`dualOperator_conjSubst`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/30-dualOperator_conjSubst.md#frag-c181e445) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
+- [`letterRep`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`diagonal_pow_depth`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/15-diagonal_pow_depth.md#frag-5ab28277) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`polyAction_polyOfCoeffs`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/16-polyAction_polyOfCoeffs.md#frag-e1264eda) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
-- [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`exists_isEdgePairing`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/28-exists_isEdgePairing.md#frag-f03cdcb1) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`letterRep_map`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/17-letterRep_map-and-3-more.md#frag-8ebe016c) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 <!-- /frag:links -->
 
 <a id="frag-cd11093d"></a>

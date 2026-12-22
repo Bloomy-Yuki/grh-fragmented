@@ -52,12 +52,12 @@ content_hash: 5ae4225d5690
 - [`det_fromRows_invLastRows`](../../../General/LinearAlgebra/PartnerAlgebra.lean/11-det_fromRows_invLastRows.md#frag-68760592) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
 
 **Used by:**
-- [`thetaLarge_eq_apply_one_of_even_rank`](../../../../New/Determinant/Exchange/LargeTriple.lean/11-thetaLarge_eq_apply_one_of_even_rank.md#frag-00ff1b1c) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`thetaLarge_eq_smul_of_areMatched`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/10-thetaLarge_eq_smul_of_areMatched.md#frag-02e8eff6) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_quotMeasure_mul_eq_mul_integral_pairTheta`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/19-exists_quotMeasure_mul_eq_mul_integral_pairTheta.md#frag-712face3) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_thetaLarge_eq_smul_of_isPeriodIdentity`](../../../../New/Determinant/Exchange/LargeTriple.lean/36-exists_thetaLarge_eq_smul_of_isPeriodIdentity.md#frag-85b938e8) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`exists_thetaLarge_eq_mul_quotMeasure`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/18-exists_thetaLarge_eq_mul_quotMeasure.md#frag-a328a1c7) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`pairWeil_stdRowDatum_eq_self`](../LargeSideConstantTerm.lean/03-pairWeil_stdRowDatum_eq_self.md#frag-f1504ca8) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`thetaLarge_eq_apply_one_of_even_rank`](../../../../New/Determinant/Exchange/LargeTriple.lean/11-thetaLarge_eq_apply_one_of_even_rank.md#frag-00ff1b1c) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`exists_thetaLarge_eq_smul_of_isPeriodIdentity`](../../../../New/Determinant/Exchange/LargeTriple.lean/36-exists_thetaLarge_eq_smul_of_isPeriodIdentity.md#frag-85b938e8) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`thetaLarge_eq_smul_of_areMatched`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/10-thetaLarge_eq_smul_of_areMatched.md#frag-02e8eff6) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exists_thetaLarge_eq_mul_quotMeasure`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/18-exists_thetaLarge_eq_mul_quotMeasure.md#frag-a328a1c7) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exists_quotMeasure_mul_eq_mul_integral_pairTheta`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/19-exists_quotMeasure_mul_eq_mul_integral_pairTheta.md#frag-712face3) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-cec3f3ac"></a>

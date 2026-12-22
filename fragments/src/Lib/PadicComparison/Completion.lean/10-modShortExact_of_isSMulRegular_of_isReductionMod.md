@@ -42,8 +42,8 @@ content_hash: 50f88eddac76
 - [`shortExact_of_app`](../../Cohomology/Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`HasFlatBaseChange.isBijective_of_isReductionMod`](21-HasFlatBaseChange.isBijective_of_isReductionMod.md#frag-204097de)
 - [`modShortExact_of_isReductionMod`](11-modShortExact_of_isReductionMod-and-1-more.md#frag-ff42d016)
+- [`HasFlatBaseChange.isBijective_of_isReductionMod`](21-HasFlatBaseChange.isBijective_of_isReductionMod.md#frag-204097de)
 <!-- /frag:links -->
 
 <a id="frag-0dbe9f6b"></a>

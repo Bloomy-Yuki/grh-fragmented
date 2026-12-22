@@ -49,7 +49,7 @@ content_hash: b65774702161
 ## 1 · `eventually_exists_map_eq_and_eval_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3089d562310e noted=3089d562310e -->

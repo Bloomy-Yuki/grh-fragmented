@@ -42,11 +42,11 @@ content_hash: d51bce29e30f
 - [`finiteImage_coe_mem`, `eq_of_phi_eq_of_isPrimitiveRoot`](17-finiteImage_coe_mem-and-1-more.md#frag-32919ead)
 
 **Used by:**
-- [`exists_isTightFrame_of_coprime`](../ShortVectors.lean/30-exists_isTightFrame_of_coprime.md#frag-99d4d53e) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`isTightFrame_orbit`](../ShortVectors.lean/13-isTightFrame_orbit.md#frag-bebceb6c) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`isTightFrame_sumElim_inv_pow_orbit`](../ShortVectors.lean/24-isTightFrame_sumElim_inv_pow_orbit.md#frag-cbf7c47c) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`isTightFrame_zeta_pow`](19-isTightFrame_zeta_pow.md#frag-e15244a1)
+- [`exists_isTightFrame_of_coprime`](../ShortVectors.lean/30-exists_isTightFrame_of_coprime.md#frag-99d4d53e) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`exists_coprime_isTightFrame_sq`](../StandardDataProducts.lean/12-exists_coprime_isTightFrame_sq.md#frag-f58484d0) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`isTightFrame_zeta_pow`](19-isTightFrame_zeta_pow.md#frag-e15244a1)
 <!-- /frag:links -->
 
 <a id="frag-e649eddc"></a>

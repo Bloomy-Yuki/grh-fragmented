@@ -52,7 +52,7 @@ content_hash: 68f17367874c
 ## 1 · `IsNeighbourVector.residue_eq_of_smul_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=75fda1996e17 noted=75fda1996e17 -->

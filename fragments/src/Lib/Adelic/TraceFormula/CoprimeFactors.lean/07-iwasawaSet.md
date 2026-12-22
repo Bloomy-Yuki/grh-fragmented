@@ -39,22 +39,22 @@ content_hash: 4a979c824fa7
 - [`radicalHom`](../../../General/LinearAlgebra/IdempotentRadical.lean/04-radicalHom.md#frag-c2332a7e) · `src/Lib/General/LinearAlgebra/IdempotentRadical.lean`
 
 **Used by:**
-- [`isImage_blockLocus_smul`](42-isImage_blockLocus_smul.md#frag-027a6a69)
-- [`exists_testFunction_eq_indicator`](40-exists_testFunction_eq_indicator.md#frag-3029aad0)
-- [`integral_indicator_iwasawaSet_eq_zero`](47-integral_indicator_iwasawaSet_eq_zero.md#frag-63d52a73)
-- [`exists_mul_mem_iwasawaSet`](21-exists_mul_mem_iwasawaSet.md#frag-6f5b511a)
-- [`sum_indicator_iwasawaSet_mul_eq_zero`](46-sum_indicator_iwasawaSet_mul_eq_zero.md#frag-871cc21c)
-- [`mul_mem_iwasawaSet_iff`](09-mul_mem_iwasawaSet_iff.md#frag-9a250dee)
 - [`mul_radical_mem_iwasawaSet_iff`](08-mul_radical_mem_iwasawaSet_iff.md#frag-9d68f29e)
-- [`integral_indicator_iwasawaSet_mul`](41-integral_indicator_iwasawaSet_mul.md#frag-c09432ff)
+- [`mul_mem_iwasawaSet_iff`](09-mul_mem_iwasawaSet_iff.md#frag-9a250dee)
 - [`exists_mem_iwasawaSet_semiconjBy`](20-exists_mem_iwasawaSet_semiconjBy.md#frag-c3b0e984)
+- [`exists_mul_mem_iwasawaSet`](21-exists_mul_mem_iwasawaSet.md#frag-6f5b511a)
+- [`exists_testFunction_eq_indicator`](40-exists_testFunction_eq_indicator.md#frag-3029aad0)
+- [`integral_indicator_iwasawaSet_mul`](41-integral_indicator_iwasawaSet_mul.md#frag-c09432ff)
+- [`isImage_blockLocus_smul`](42-isImage_blockLocus_smul.md#frag-027a6a69)
+- [`sum_indicator_iwasawaSet_mul_eq_zero`](46-sum_indicator_iwasawaSet_mul_eq_zero.md#frag-871cc21c)
+- [`integral_indicator_iwasawaSet_eq_zero`](47-integral_indicator_iwasawaSet_eq_zero.md#frag-63d52a73)
 <!-- /frag:links -->
 
 <a id="frag-56eff167"></a>
 ## 1 · `iwasawaSet` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=09948f77e008 noted=09948f77e008 -->

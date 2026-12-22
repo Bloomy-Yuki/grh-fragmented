@@ -46,27 +46,27 @@ content_hash: 690da1d7409e
 - [`centredBlock`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/02-doubledBlock-and-2-more.md#frag-574d17cf) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
 
 **Used by:**
-- [`IsParam.image_eq_union_and_sign_ne_iff`](18-IsParam.image_eq_union_and_sign_ne_iff.md#frag-06efb063)
-- [`entries_insert`, `rank_insert`](06-IsSeparated.subset-and-2-more.md#frag-07a82c54)
 - [`IsSeparated`](04-IsSeparated.md#frag-367a3af9)
-- [`isParam_paramV`](../Rows.lean/41-isParam_paramV.md#frag-3f9b03df) · `src/New/UpperBound/Objects/Rows.lean`
+- [`entries_insert`, `rank_insert`](06-IsSeparated.subset-and-2-more.md#frag-07a82c54)
 - [`IsSeparated.disjoint_entries_block`](09-IsSeparated.disjoint_entries_block.md#frag-5eca5397)
 - [`IsSeparated.card_entries`](10-IsSeparated.card_entries.md#frag-b2dec08f)
 - [`IsSeparated.odd_add_card_of_mem_entries`](11-IsSeparated.odd_add_card_of_mem_entries.md#frag-bc4bd99b)
+- [`IsParam.image_eq_union_and_sign_ne_iff`](18-IsParam.image_eq_union_and_sign_ne_iff.md#frag-06efb063)
 - [`isParam_gridParam`](../Parameters.lean/42-isParam_gridParam.md#frag-d8420130) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`isParam_paramV`](../Rows.lean/41-isParam_paramV.md#frag-3f9b03df) · `src/New/UpperBound/Objects/Rows.lean`
+- [`IsParam`](05-IsParam.md#frag-cf21d840)
 - [`IsSeparated.add_length_le_abs_sub_two_mul_centre`](08-IsSeparated.add_length_le_abs_sub_two_mul_centre.md#frag-6411c738)
 - [`IsParam.add_lowering_mem`](13-IsParam.add_lowering_mem-and-1-more.md#frag-a5be741b)
 - [`isParam_paramW`](../Rows.lean/39-isParam_paramW.md#frag-c9c28273) · `src/New/UpperBound/Objects/Rows.lean`
-- [`IsParam`](05-IsParam.md#frag-cf21d840)
 - [`IsSeparated.rank_mod_two`](12-IsSeparated.rank_mod_two.md#frag-405a1cf1)
 - [`IsParam.hasGap`](15-IsParam.hasGap.md#frag-600dc733)
 - [`IsSeparated.lowering_eq_rank_emod_two`](16-IsSeparated.lowering_eq_rank_emod_two.md#frag-64a2c082)
 - [`IsParam.exists_not_countsFor_iff_of_sign_ne`](14-IsParam.exists_not_countsFor_iff_of_sign_ne.md#frag-4f380ce8)
 - [`gridParam_add_lowering`](../Parameters.lean/34-gridParam_add_lowering.md#frag-75c286d6) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`IsParam.isBlockRule_insert_of_down`](19-IsParam.isBlockRule_insert_of_down.md#frag-8134eeb5)
-- [`entrySign_eq_mul_sign`](../Parameters.lean/33-entrySign_eq_mul_sign.md#frag-d0a5b88b) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`sign_eq_ite_sign_insert`](07-sign_eq_ite_sign_insert.md#frag-d16d6642)
+- [`IsParam.isBlockRule_insert_of_down`](19-IsParam.isBlockRule_insert_of_down.md#frag-8134eeb5)
 - [`IsParam.isBlockRule_neg_insert_of_up`](20-IsParam.isBlockRule_neg_insert_of_up.md#frag-ec187cb5)
+- [`entrySign_eq_mul_sign`](../Parameters.lean/33-entrySign_eq_mul_sign.md#frag-d0a5b88b) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`sign_descentCentres`](../Rows.lean/38-descentCentres_centre-and-1-more.md#frag-00ecdbeb) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 

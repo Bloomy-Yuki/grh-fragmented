@@ -44,10 +44,10 @@ content_hash: 8b0df14f1696
 - [`index_pow_local_le`](06-index_pow_local_le.md#frag-87f152f5)
 
 **Used by:**
-- [`New.OddPart.exists_detecting_points_cocycles`](../../../Cyclotomic/OddSha.lean/08-New.OddPart.exists_detecting_points_cocycles.md#frag-66b43912) · `src/Lib/Cyclotomic/OddSha.lean`
-- [`card_le_of_prod_dvd_classNumber_mul_index`](../../../Cyclotomic/OddSha.lean/05-card_le_of_prod_dvd_classNumber_mul_index.md#frag-86f86df2) · `src/Lib/Cyclotomic/OddSha.lean`
-- [`New.OddPart.classNumber_mul_index_idelesPowAt_le`](../../../Cyclotomic/OddSha.lean/03-New.OddPart.classNumber_mul_index_idelesPowAt_le.md#frag-9584a4e5) · `src/Lib/Cyclotomic/OddSha.lean`
 - [`index_sup_idelesPowAt_le`](12-index_sup_idelesPowAt_le.md#frag-fb654e0f)
+- [`New.OddPart.classNumber_mul_index_idelesPowAt_le`](../../../Cyclotomic/OddSha.lean/03-New.OddPart.classNumber_mul_index_idelesPowAt_le.md#frag-9584a4e5) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`card_le_of_prod_dvd_classNumber_mul_index`](../../../Cyclotomic/OddSha.lean/05-card_le_of_prod_dvd_classNumber_mul_index.md#frag-86f86df2) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`New.OddPart.exists_detecting_points_cocycles`](../../../Cyclotomic/OddSha.lean/08-New.OddPart.exists_detecting_points_cocycles.md#frag-66b43912) · `src/Lib/Cyclotomic/OddSha.lean`
 <!-- /frag:links -->
 
 <a id="frag-2b713754"></a>

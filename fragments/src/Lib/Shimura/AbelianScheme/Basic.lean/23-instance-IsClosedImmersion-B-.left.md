@@ -44,7 +44,7 @@ content_hash: 68b124c738fb
 ## 1 · `instance : IsClosedImmersion ζ[B].left` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a4316a9baecd noted=a4316a9baecd -->

@@ -46,7 +46,7 @@ content_hash: 0839d24e049c
 ## 1 · `mapDomain_fst_pairExponent` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=da7c0474ddba noted=da7c0474ddba -->

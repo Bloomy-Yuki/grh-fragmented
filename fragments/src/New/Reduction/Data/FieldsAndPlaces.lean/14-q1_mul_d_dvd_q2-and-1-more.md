@@ -47,18 +47,18 @@ The first shows that primes $\equiv1\bmod q_2^2$ are also $\equiv1\bmod q_1d$; t
 - [`chiK_eq_one_of_dvd`](11-chiK_eq_one_of_dvd.md#frag-b364e967)
 
 **Used by:**
-- [`q₁_mul_d_le`](../Existence.lean/29-one_le-and-5-more.md#frag-0d8b3143) · `src/New/Reduction/Data/Existence.lean`
-- [`Parameters.exists_prime_log_mem_Icc_mul_star_eq`](../Existence.lean/23-Parameters.exists_prime_log_mem_Icc_mul_star_eq.md#frag-6aeb993b) · `src/New/Reduction/Data/Existence.lean`
+- [`New.Selmer.eventually_exists_lettersReadThick`](../../../Congruences/LocalLoss/CrystallineDefect.lean/09-New.Selmer.eventually_exists_lettersReadThick.md#frag-cc8b33ea) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 - [`chiMLocal_apply_eq_one_of_pow_q₁_eq_one`](../../../Derivatives/Field/ChosenPlaces.lean/11-chiMLocal_apply_eq_one_of_pow_q1_eq_one.md#frag-76cf3127) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`Parameters.exists_prime_pair_norm`](../Existence.lean/12-Parameters.exists_prime_pair_norm.md#frag-ca083e9b) · `src/New/Reduction/Data/Existence.lean`
-- [`New.Selmer.eventually_exists_lettersReadThick`](../../../Congruences/LocalLoss/CrystallineDefect.lean/09-New.Selmer.eventually_exists_lettersReadThick.md#frag-cc8b33ea) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`chiMLocal_zpow_ne_one_iff_isChosen`](../../../UpperBound/Objects/LiftChains.lean/33-chiMLocal_zpow_ne_one_iff_isChosen.md#frag-daa6855d) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`Parameters.exists_prime_log_mem_Icc_mul_star_eq`](../Existence.lean/23-Parameters.exists_prime_log_mem_Icc_mul_star_eq.md#frag-6aeb993b) · `src/New/Reduction/Data/Existence.lean`
+- [`q₁_mul_d_le`](../Existence.lean/29-one_le-and-5-more.md#frag-0d8b3143) · `src/New/Reduction/Data/Existence.lean`
 - [`levelPrime_modEq_one`](../Magnitudes.lean/05-cast_a-and-9-more.md#frag-fe700ec4) · `src/New/Reduction/Data/Magnitudes.lean`
-- [`irreducible_cyclotomic`](16-irreducible_cyclotomic.md#frag-275315bb)
-- [`eventually_abs_primeRemainder_exp_le`](../../OneSidedBound.lean/04-eventually_abs_primeRemainder_exp_le.md#frag-6332aef4) · `src/New/Reduction/OneSidedBound.lean`
-- [`exists_zeta_pow_eq`](32-exists_zeta_pow_eq.md#frag-b24ba014)
-- [`ne_d_of_placeClass_eq`](../../../Derivatives/Sharpness/NearPairs.lean/02-ne_d_of_placeClass_eq.md#frag-c5f4b1a8) · `src/New/Derivatives/Sharpness/NearPairs.lean`
+- [`chiMLocal_zpow_ne_one_iff_isChosen`](../../../UpperBound/Objects/LiftChains.lean/33-chiMLocal_zpow_ne_one_iff_isChosen.md#frag-daa6855d) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`span_derivative_cyclotomic_dvd_differentIdeal`](../../../Derivatives/Field/PrimeDecomposition.lean/12-span_derivative_cyclotomic_dvd_differentIdeal.md#frag-db844a90) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`ne_d_of_placeClass_eq`](../../../Derivatives/Sharpness/NearPairs.lean/02-ne_d_of_placeClass_eq.md#frag-c5f4b1a8) · `src/New/Derivatives/Sharpness/NearPairs.lean`
+- [`irreducible_cyclotomic`](16-irreducible_cyclotomic.md#frag-275315bb)
+- [`exists_zeta_pow_eq`](32-exists_zeta_pow_eq.md#frag-b24ba014)
+- [`eventually_abs_primeRemainder_exp_le`](../../OneSidedBound.lean/04-eventually_abs_primeRemainder_exp_le.md#frag-6332aef4) · `src/New/Reduction/OneSidedBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-66cf14c7"></a>

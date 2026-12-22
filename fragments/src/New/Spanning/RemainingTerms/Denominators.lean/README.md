@@ -22,7 +22,7 @@
 | 10 | [`HasCellRank.linearIndependent_mkQ_frameImage_one_and_sup_eq`](10-HasCellRank.linearIndependent_mkQ_frameImage_one_and_sup_eq.md) | theorem | 216–236 | — | — | ⬜ | *not described yet* |
 | 11 | [`HasCellRank.linearIndependent_mkQ_frameImage_and_sup_eq`](11-HasCellRank.linearIndependent_mkQ_frameImage_and_sup_eq.md) | theorem | 239–262 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TermStructure.lean](../../Unfolding/TermStructure.lean/README.md)
+**Uses files:** [`src/New/Spanning/Unfolding/TermStructure.lean`](../../Unfolding/TermStructure.lean/README.md)
 
-**Used by files:** [Sum.lean](../Sum.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/Sum.lean`](../Sum.lean/README.md)
 <!-- /frag:index -->

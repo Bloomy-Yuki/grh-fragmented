@@ -39,18 +39,18 @@ content_hash: a8ea6098da9c
 - [`besselLength`](02-besselLength.md#frag-39c24e8b)
 
 **Used by:**
-- [`exists_classUnipotent_mul_mem_boxedPoints`](../../Unfolding/Packing.lean/17-exists_classUnipotent_mul_mem_boxedPoints.md#frag-756a07ba) · `src/New/Spanning/Unfolding/Packing.lean`
-- [`New.norm_inv_mul_le_of_besselLength_le`](../OpenCellBound.lean/18-New.norm_inv_mul_le_of_besselLength_le.md#frag-8082848a) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`mul_mem_boxedPoints_iff`](../../RemainingTerms/Box.lean/10-mul_mem_boxedPoints_iff.md#frag-a3205fdb) · `src/New/Spanning/RemainingTerms/Box.lean`
 - [`besselLength_div_le_half_norm`](../CutTailBound.lean/06-besselLength_div_le_half_norm.md#frag-c9257753) · `src/New/Spanning/Bessel/CutTailBound.lean`
 - [`IsBesselFunction.besselCut`](../CutTailBound.lean/13-besselCut_apply-and-5-more.md#frag-d294b5da) · `src/New/Spanning/Bessel/CutTailBound.lean`
+- [`New.norm_inv_mul_le_of_besselLength_le`](../OpenCellBound.lean/18-New.norm_inv_mul_le_of_besselLength_le.md#frag-8082848a) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`mul_mem_boxedPoints_iff`](../../RemainingTerms/Box.lean/10-mul_mem_boxedPoints_iff.md#frag-a3205fdb) · `src/New/Spanning/RemainingTerms/Box.lean`
+- [`exists_classUnipotent_mul_mem_boxedPoints`](../../Unfolding/Packing.lean/17-exists_classUnipotent_mul_mem_boxedPoints.md#frag-756a07ba) · `src/New/Spanning/Unfolding/Packing.lean`
 <!-- /frag:links -->
 
 <a id="frag-9759d125"></a>
 ## 1 · `besselLength_besselS_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=df885b6aad26 noted=df885b6aad26 -->

@@ -47,8 +47,8 @@ content_hash: 74eaa7e19c90
 - [`mem_intGL`](../../Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`IntegralPlace.topEichler_mem_unitaryLevel_one`](../../../../New/Spanning/Frames/StandardLevel.lean/16-IntegralPlace.topEichler_mem_unitaryLevel_one.md#frag-39bd0604) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`mem_intGL_of_isIntMatrix`](../../../DiscreteSeries/Bruhat/BigCell.lean/06-weylElem_congr-and-1-more.md#frag-c4cbc5e8) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
+- [`IntegralPlace.topEichler_mem_unitaryLevel_one`](../../../../New/Spanning/Frames/StandardLevel.lean/16-IntegralPlace.topEichler_mem_unitaryLevel_one.md#frag-39bd0604) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-06213fc8"></a>

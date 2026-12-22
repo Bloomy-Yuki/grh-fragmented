@@ -42,7 +42,7 @@
 | 30 | [`exists_isHomogeneousCoords_of_ker_le_ker`](30-exists_isHomogeneousCoords_of_ker_le_ker.md) | lemma | 882–904 | — | — | ⬜ | *not described yet* |
 | 31 | [`exists_isFlatClosure`](31-exists_isFlatClosure.md) | lemma | 907–1000 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MultivariatePolynomials.lean](../../../General/Algebra/MultivariatePolynomials.lean/README.md) · [GeometricPoints.lean](../../../General/Geometry/GeometricPoints.lean/README.md) · [MatrixPolynomials.lean](../../../General/LinearAlgebra/MatrixPolynomials.lean/README.md)
+**Uses files:** [`src/Lib/General/Algebra/MultivariatePolynomials.lean`](../../../General/Algebra/MultivariatePolynomials.lean/README.md) · [`src/Lib/General/Geometry/GeometricPoints.lean`](../../../General/Geometry/GeometricPoints.lean/README.md) · [`src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`](../../../General/LinearAlgebra/MatrixPolynomials.lean/README.md)
 
-**Used by files:** [PELThetaTori.lean](../PELThetaTori.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`](../PELThetaTori.lean/README.md)
 <!-- /frag:index -->

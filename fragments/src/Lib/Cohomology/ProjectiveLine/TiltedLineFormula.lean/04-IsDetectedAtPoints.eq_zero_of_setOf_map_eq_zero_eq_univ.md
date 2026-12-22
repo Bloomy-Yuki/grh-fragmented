@@ -51,7 +51,7 @@ content_hash: 7a2f23a005ff
 ## 1 · `IsDetectedAtPoints.eq_zero_of_setOf_map_eq_zero_eq_univ` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=28c5a5ba38a3 noted=28c5a5ba38a3 -->

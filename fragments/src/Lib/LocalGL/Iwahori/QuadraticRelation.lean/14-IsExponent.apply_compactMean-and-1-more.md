@@ -37,18 +37,19 @@ content_hash: 1e0a182c5234
 
 **Depends on:**
 - [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 
 **Used by:**
-- [`IsExponent.apply_permGL_swap_compactMean_ne_zero`](../SortedExponents.lean/14-IsExponent.apply_permGL_swap_compactMean_ne_zero.md#frag-0d79cfba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`IsExponent.quadratic_relation_stepTorus`](../SortedExponents.lean/11-IsExponent.quadratic_relation_stepTorus.md#frag-65d5dad3) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`IsExponent.apply_diagGL_apply_diagGL_mul_permGL`](16-IsExponent.apply_diagGL_apply_diagGL_mul_permGL.md#frag-6b77eaaa)
-- [`IsExponent.eventually_apply_diagGL_pow_eq_zero`](../SortedExponents.lean/16-IsExponent.eventually_apply_diagGL_pow_eq_zero.md#frag-7a5c7356) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`IsExponent.apply_permGL_swap_compactMean_of_forall_transvectionGL`](../SortedExponents.lean/10-IsExponent.apply_permGL_swap_compactMean_of_forall_transvect.md#frag-8b29bcf1) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`IsExponent.apply_diagGL_unit`](15-IsExponent.apply_diagGL_unit.md#frag-8df59d02)
-- [`New.IsExponent.eq_zero_of_eq_zero_on_spherical`](../SphericalExponents.lean/22-New.IsExponent.eq_zero_of_eq_zero_on_spherical.md#frag-924299b0) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
 - [`IsExponent.apply_partialHecke`](../HeckeDegrees.lean/26-IsExponent.apply_partialHecke.md#frag-9ca155bd) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`IsExponent.apply_diagGL_unit`](15-IsExponent.apply_diagGL_unit.md#frag-8df59d02)
+- [`IsExponent.apply_diagGL_apply_diagGL_mul_permGL`](16-IsExponent.apply_diagGL_apply_diagGL_mul_permGL.md#frag-6b77eaaa)
+- [`IsExponent.apply_permGL_swap_compactMean_of_forall_transvectionGL`](../SortedExponents.lean/10-IsExponent.apply_permGL_swap_compactMean_of_forall_transvect.md#frag-8b29bcf1) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`IsExponent.quadratic_relation_stepTorus`](../SortedExponents.lean/11-IsExponent.quadratic_relation_stepTorus.md#frag-65d5dad3) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`IsExponent.apply_permGL_swap_compactMean_ne_zero`](../SortedExponents.lean/14-IsExponent.apply_permGL_swap_compactMean_ne_zero.md#frag-0d79cfba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`IsExponent.exists_sorted`](../SortedExponents.lean/15-IsExponent.exists_sorted.md#frag-d8783dd4) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`IsExponent.eventually_apply_diagGL_pow_eq_zero`](../SortedExponents.lean/16-IsExponent.eventually_apply_diagGL_pow_eq_zero.md#frag-7a5c7356) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`New.IsExponent.eq_zero_of_eq_zero_on_spherical`](../SphericalExponents.lean/22-New.IsExponent.eq_zero_of_eq_zero_on_spherical.md#frag-924299b0) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
 <!-- /frag:links -->
 
 <a id="frag-c0b02143"></a>
@@ -72,7 +73,7 @@ this is its defining identity at `t = 1`. -/
 lemma IsExponent.apply_compactMean (hl : IsExponent ρ ξ l) :
     l (compactMean ρ.ρ proIwahori z) = l z := by simpa using hl (one_mem _) z
 ```
-<sub>`frag:c0b02143` · L396–406 · uses [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df)</sub>
+<sub>`frag:c0b02143` · L396–406 · uses [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5), [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

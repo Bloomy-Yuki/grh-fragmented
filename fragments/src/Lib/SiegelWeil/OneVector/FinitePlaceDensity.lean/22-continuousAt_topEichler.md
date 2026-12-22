@@ -52,7 +52,7 @@ content_hash: f92dab9002c0
 ## 1 · `continuousAt_topEichler` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=42b9b476d6bd noted=42b9b476d6bd -->

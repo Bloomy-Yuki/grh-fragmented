@@ -45,7 +45,7 @@ content_hash: 2392f482c1c7
 ## 1 · `BlockIndex.equivSum_zero_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3688d051ac9c noted=3688d051ac9c -->

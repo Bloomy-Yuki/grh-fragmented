@@ -44,20 +44,20 @@ content_hash: f004eecb4368
 - [`ratVectors`, `ratAdeles`, `ratMatrices`](15-ratAdeles-and-4-more.md#frag-87d6e1b8)
 
 **Used by:**
-- [`zeroTerm_comp`](../../../Weil/MixedModel/ZeroTerm.lean/08-zeroTerm_comp.md#frag-057baaf9) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`Space.mem_ratVectors_hom`](../../../Weil/DualPair/FiniteAction.lean/14-Space.mem_ratVectors_hom.md#frag-108d6f55) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`theta_boxProd`](../../../Weil/Construction/CanonicalTheta.lean/10-theta_boxProd.md#frag-182baa9e) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
-- [`theta_omega_eq_of_mapsTo_ratVectors`](../../../Weil/Construction/CanonicalTheta.lean/05-theta_omega_eq_of_mapsTo_ratVectors.md#frag-5262e52d) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
 - [`isDualFamily_beta_sq`](../../../Weil/Construction/AdelicRepresentation.lean/27-isDualFamily_beta_sq.md#frag-657f1da3) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`theta_omega_eq_of_mapsTo_ratVectors`](../../../Weil/Construction/CanonicalTheta.lean/05-theta_omega_eq_of_mapsTo_ratVectors.md#frag-5262e52d) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
+- [`theta_boxProd`](../../../Weil/Construction/CanonicalTheta.lean/10-theta_boxProd.md#frag-182baa9e) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
+- [`Space.mem_ratVectors_hom`](../../../Weil/DualPair/FiniteAction.lean/14-Space.mem_ratVectors_hom.md#frag-108d6f55) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`zeroTerm_comp`](../../../Weil/MixedModel/ZeroTerm.lean/08-zeroTerm_comp.md#frag-057baaf9) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`constTerm_eq_theta_zeroTerm`](../../../Weil/Periods/ConstantTerm.lean/16-constTerm_eq_theta_zeroTerm.md#frag-6f40e80a) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/05-DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm.md#frag-832ba33f) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`Space.mem_Gamma_of_adeleMatrix_eq_radicalElem`](../../AutomorphicForms/Cuspidality.lean/16-Space.map_radicalElem-and-1-more.md#frag-2098f9bf) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`Space.ratCoordMatrix_mem_ratMatrices`](../../../Weil/Periods/ConstantTerm.lean/09-Space.ratCoordMatrix_mem_ratMatrices.md#frag-21539a81) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`isDualFamily_ratMatrices`](../StrongApproximation.lean/22-isDualFamily_ratMatrices.md#frag-4aecb82d) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
-- [`borderedCentreCoeff_eq_quotMean`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/36-borderedCentreCoeff_eq_quotMean.md#frag-66c3a949) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`Space.mem_Gamma_of_adeleMatrix_eq_radicalElem`](../../AutomorphicForms/Cuspidality.lean/16-Space.map_radicalElem-and-1-more.md#frag-2098f9bf) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`lineShift_mem`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/18-lineShift_add-and-4-more.md#frag-7b579b4b) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
-- [`tsum_constTerm_agreesWithStringMap`](../../../Weil/Periods/ConstantTerm.lean/27-tsum_constTerm_agreesWithStringMap.md#frag-ade08f18) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`borderedCentreCoeff_eq_quotMean`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/36-borderedCentreCoeff_eq_quotMean.md#frag-66c3a949) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`exists_radicalElement_eq_mul_lineLevi`](../../../SiegelWeil/Tower/ConstantTerm.lean/29-exists_radicalElement_eq_mul_lineLevi.md#frag-c064b58e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`Space.ratCoordMatrix_mem_ratMatrices`](../../../Weil/Periods/ConstantTerm.lean/09-Space.ratCoordMatrix_mem_ratMatrices.md#frag-21539a81) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`tsum_constTerm_agreesWithStringMap`](../../../Weil/Periods/ConstantTerm.lean/27-tsum_constTerm_agreesWithStringMap.md#frag-ade08f18) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-6ec90ff1"></a>

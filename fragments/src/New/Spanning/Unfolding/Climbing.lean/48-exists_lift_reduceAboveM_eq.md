@@ -49,7 +49,7 @@ content_hash: 231d2d34337e
 ## 1 · `exists_lift_reduceAboveM_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9d89ce071231 noted=9d89ce071231 -->

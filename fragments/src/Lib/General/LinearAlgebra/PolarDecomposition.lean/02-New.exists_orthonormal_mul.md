@@ -39,10 +39,10 @@ content_hash: 56800af93a2a
 - [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`mem_openOrbit_one`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/16-mem_openOrbit_one.md#frag-4c2aad12) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
 - [`ideleAbs_det_mul_prod_le_of_le_frameLength`](../../../Adelic/Reduction/MinkowskiTheorems.lean/24-ideleAbs_det_mul_prod_le_of_le_frameLength.md#frag-7ee1efda) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
-- [`siegel_lemma`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/23-siegel_lemma.md#frag-b19a5058) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 - [`exists_mem_maxCompact_actsOnFrame`](../../../Adelic/Witt/IwasawaDecomposition.lean/21-exists_mem_maxCompact_actsOnFrame.md#frag-e6a78db5) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [`mem_openOrbit_one`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/16-mem_openOrbit_one.md#frag-4c2aad12) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`siegel_lemma`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/23-siegel_lemma.md#frag-b19a5058) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-7fd73540"></a>

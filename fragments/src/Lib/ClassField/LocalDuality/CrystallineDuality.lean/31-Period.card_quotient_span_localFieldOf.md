@@ -53,7 +53,7 @@ content_hash: a0eaca38b145
 ## 1 · `Period.card_quotient_span_localFieldOf` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2c1c8a47a87d noted=2c1c8a47a87d -->

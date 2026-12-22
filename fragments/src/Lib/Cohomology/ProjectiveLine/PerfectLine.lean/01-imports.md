@@ -35,16 +35,15 @@ content_hash: b7fc03accb8e
 <!-- frag:links -->
 **Source:** [`src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean` L2–45](../../../../../../src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean#L2-L45) · **File overview:** [PerfectLine.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-78d209bc"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=caab387aa235 noted=caab387aa235 -->
@@ -55,10 +54,7 @@ import Lib.PadicComparison.Primitive.PeriodCoefficients
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-c332f31b"></a>

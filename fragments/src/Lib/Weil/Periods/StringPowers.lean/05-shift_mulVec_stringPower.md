@@ -49,7 +49,7 @@ content_hash: ecad42ad85bf
 ## 1 · `shift_mulVec_stringPower` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6cd2adb951d2 noted=6cd2adb951d2 -->

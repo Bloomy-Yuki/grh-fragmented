@@ -45,7 +45,7 @@ content_hash: 07fee07fabfa
 ## 1 · `prod_factorial_add_single` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4a9aa43c88e6 noted=4a9aa43c88e6 -->

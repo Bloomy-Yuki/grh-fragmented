@@ -43,8 +43,8 @@ content_hash: e8e53b3b15ea
 
 **Used by:**
 - [`hasPrimeDensity_of_tendsto`](15-hasPrimeDensity_of_tendsto.md#frag-2c91e14d)
-- [`summable_stepWeight`](../../../SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean/36-summable_stepWeight.md#frag-78dac958) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
 - [`eulerProd_ne_zero_and_abs_log_norm_le`](16-eulerProd_ne_zero_and_abs_log_norm_le.md#frag-fadb9dc9)
+- [`summable_stepWeight`](../../../SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean/36-summable_stepWeight.md#frag-78dac958) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-ef0e3a81"></a>

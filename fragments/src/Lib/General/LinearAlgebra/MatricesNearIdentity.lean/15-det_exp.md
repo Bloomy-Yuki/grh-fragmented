@@ -39,10 +39,10 @@ content_hash: bf66022337c2
 - [`hasDerivAt_det_exp_smul`](14-hasDerivAt_det_exp_smul.md#frag-34fd13be)
 
 **Used by:**
-- [`isBorelMatrix_exp_neg_lowerMask`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/07-exp_neg_lowerMask_apply_of_le-and-3-more.md#frag-1011c7d5) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`logMinorRemainder_eq_zero`](../../../../New/Appendix/DiscreteSeries/MinorSecondOrder.lean/18-logMinorRemainder_eq_zero.md#frag-6473cc3e) · `src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`
-- [`det_reducedExp`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/09-det_reducedExp-and-1-more.md#frag-abdae006) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
 - [`det_one_add_eq_exp_trace_logOneAdd`](19-det_one_add_eq_exp_trace_logOneAdd.md#frag-ee724a14)
+- [`logMinorRemainder_eq_zero`](../../../../New/Appendix/DiscreteSeries/MinorSecondOrder.lean/18-logMinorRemainder_eq_zero.md#frag-6473cc3e) · `src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`
+- [`isBorelMatrix_exp_neg_lowerMask`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/07-exp_neg_lowerMask_apply_of_le-and-3-more.md#frag-1011c7d5) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
+- [`det_reducedExp`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/09-det_reducedExp-and-1-more.md#frag-abdae006) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
 <!-- /frag:links -->
 
 <a id="frag-76a99cd1"></a>

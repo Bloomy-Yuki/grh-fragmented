@@ -47,7 +47,7 @@ content_hash: 8cb5615260c2
 ## 1 · `iterate_doublingForms_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7c098afd398c noted=7c098afd398c -->

@@ -35,16 +35,17 @@ content_hash: 4325c5fa7475
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/Uniformisation/AppellHumbert.lean` L2–52](../../../../../../src/Lib/Shimura/Uniformisation/AppellHumbert.lean#L2-L52) · **File overview:** [AppellHumbert.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Analysis/HolomorphicIntegrals.lean`](../../../General/Analysis/HolomorphicIntegrals.lean/README.md)
+- [`src/Lib/Shimura/AbelianScheme/Pairings.lean`](../../AbelianScheme/Pairings.lean/README.md)
+- [`src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`](../HolomorphicFamilies.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-ea942cfe"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=649b0773a1d4 noted=649b0773a1d4 -->
@@ -57,10 +58,7 @@ import Lib.Shimura.Uniformisation.HolomorphicFamilies
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-01a8f30e"></a>

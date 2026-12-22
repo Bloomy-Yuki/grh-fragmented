@@ -41,7 +41,7 @@
 | 29 | [`encard_le_of_dyadic_box`](29-encard_le_of_dyadic_box.md) | lemma | 713–755 | — | — | ⬜ | *not described yet* |
 | 30 | [`New.Core.exists_eq_zero_of_zpow_mul_mem`](30-New.Core.exists_eq_zero_of_zpow_mul_mem.md) | lemma | 758–791 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PolarDecomposition.lean](../../../General/LinearAlgebra/PolarDecomposition.lean/README.md) · [FrobeniusOrbits.lean](../../../General/NumberTheory/FrobeniusOrbits.lean/README.md)
+**Uses files:** [`src/Lib/General/LinearAlgebra/PolarDecomposition.lean`](../../../General/LinearAlgebra/PolarDecomposition.lean/README.md) · [`src/Lib/General/NumberTheory/FrobeniusOrbits.lean`](../../../General/NumberTheory/FrobeniusOrbits.lean/README.md)
 
-**Used by files:** [FiniteVolume.lean](../FiniteVolume.lean/README.md) · [LatticeCovolumes.lean](../../../General/NumberTheory/LatticeCovolumes.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Reduction/FiniteVolume.lean`](../FiniteVolume.lean/README.md) · [`src/Lib/General/NumberTheory/LatticeCovolumes.lean`](../../../General/NumberTheory/LatticeCovolumes.lean/README.md)
 <!-- /frag:index -->

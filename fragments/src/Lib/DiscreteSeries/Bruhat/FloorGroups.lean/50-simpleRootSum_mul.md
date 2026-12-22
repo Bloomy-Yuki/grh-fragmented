@@ -42,13 +42,13 @@ content_hash: efd2057c456f
 - [`level_besselFrame`](../../../Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-b6d1e13e) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
+- [`simpleRootSum_inv`](../../Bessel/SchurBound.lean/04-simpleRootSum_inv.md#frag-422de094) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`besselAverage_mul`](../../../../New/Spanning/Bessel/LargeFunction.lean/26-besselAverage_mul.md#frag-35908930) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`IntegralPlace.extendedBesselChar_eq`](../../../../New/Spanning/Frames/BesselVector.lean/04-IntegralPlace.extendedBesselChar_eq.md#frag-4bc90642) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`IntegralPlace.extendedBesselChar_besselS_mul`](../../../../New/Spanning/Frames/BesselVector.lean/05-IntegralPlace.extendedBesselChar_besselS_mul.md#frag-10eac1f7) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`unipotentChar_eq_of_mem_principalLevel`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/43-unipotentChar_eq_of_mem_principalLevel.md#frag-17e3c68b) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`unipotentChar_ratToFin_mul`](../../../../New/Spanning/Unfolding/TermStructure.lean/51-unipotentChar_ratToFin_mul.md#frag-27316967) · `src/New/Spanning/Unfolding/TermStructure.lean`
-- [`besselAverage_mul`](../../../../New/Spanning/Bessel/LargeFunction.lean/26-besselAverage_mul.md#frag-35908930) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`simpleRootSum_inv`](../../Bessel/SchurBound.lean/04-simpleRootSum_inv.md#frag-422de094) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
-- [`IntegralPlace.extendedBesselChar_eq`](../../../../New/Spanning/Frames/BesselVector.lean/04-IntegralPlace.extendedBesselChar_eq.md#frag-4bc90642) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`besselChar_mul`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/04-besselChar_mul.md#frag-94488dd4) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`unipotentChar_ratToFin_mul`](../../../../New/Spanning/Unfolding/TermStructure.lean/51-unipotentChar_ratToFin_mul.md#frag-27316967) · `src/New/Spanning/Unfolding/TermStructure.lean`
 <!-- /frag:links -->
 
 <a id="frag-717a8885"></a>

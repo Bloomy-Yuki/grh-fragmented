@@ -50,7 +50,7 @@ content_hash: 24d64d20f6a7
 ## 1 · `map_inclMatrix_middle_eq_floorVolume` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=548cba1dd4a5 noted=548cba1dd4a5 -->

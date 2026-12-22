@@ -52,7 +52,7 @@ content_hash: 090fb40e6598
 ## 1 · `IsLabelledPair` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e609653bce76 noted=e609653bce76 -->

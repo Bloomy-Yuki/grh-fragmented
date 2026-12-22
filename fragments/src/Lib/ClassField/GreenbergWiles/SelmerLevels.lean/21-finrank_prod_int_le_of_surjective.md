@@ -45,7 +45,7 @@ content_hash: 956783074ff0
 ## 1 · `finrank_prod_int_le_of_surjective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9165b661a82c noted=9165b661a82c -->

@@ -49,15 +49,15 @@ content_hash: b5045cc682a3
 - [`charOnPlaces_evalPlaces`](../GlobalSieve.lean/04-charOnPlaces_evalPlaces-and-1-more.md#frag-0967a623) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 
 **Used by:**
-- [`extendedBesselChar_toPlaces_eq_reducedChar`](../../Unfolding/Moments.lean/31-extendedBesselChar_toPlaces_eq_reducedChar.md#frag-497d9700) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`IsFillingData.extendedBesselChar_toPlaces_translateByClassReps`](28-IsFillingData.extendedBesselChar_toPlaces_translateByClassRe.md#frag-f3369a7a)
+- [`extendedBesselChar_toPlaces_eq_reducedChar`](../../Unfolding/Moments.lean/31-extendedBesselChar_toPlaces_eq_reducedChar.md#frag-497d9700) · `src/New/Spanning/Unfolding/Moments.lean`
 <!-- /frag:links -->
 
 <a id="frag-6f220753"></a>
 ## 1 · `IsFillingData.psi_simpleRootSum_eq_unipotentChar` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=790c5f7b5740 noted=790c5f7b5740 -->

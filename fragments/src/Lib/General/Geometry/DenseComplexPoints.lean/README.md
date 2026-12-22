@@ -28,7 +28,7 @@
 | 16 | [`New.exists_nnreal_valuation_le_comap_maximalIdeal`](16-New.exists_nnreal_valuation_le_comap_maximalIdeal.md) | lemma | 367–419 | — | — | ⬜ | *not described yet* |
 | 17 | [`New.exists_valuative_arc_of_isDenseFamily`](17-New.exists_valuative_arc_of_isDenseFamily.md) | lemma | 422–463 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ProjectiveSpace.lean](../ProjectiveSpace.lean/README.md)
+**Uses files:** [`src/Lib/General/Geometry/ProjectiveSpace.lean`](../ProjectiveSpace.lean/README.md)
 
-**Used by files:** [GeometricPoints.lean](../GeometricPoints.lean/README.md)
+**Used by files:** [`src/Lib/General/Geometry/GeometricPoints.lean`](../GeometricPoints.lean/README.md)
 <!-- /frag:index -->

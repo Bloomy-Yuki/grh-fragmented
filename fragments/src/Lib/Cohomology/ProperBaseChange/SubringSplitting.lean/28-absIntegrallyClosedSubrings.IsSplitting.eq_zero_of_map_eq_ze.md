@@ -50,7 +50,7 @@ content_hash: 891068d00e87
 ## 1 · `absIntegrallyClosedSubrings.IsSplitting.eq_zero_of_map_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=81947219ba80 noted=81947219ba80 -->

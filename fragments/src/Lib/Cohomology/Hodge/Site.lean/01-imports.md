@@ -35,16 +35,16 @@ content_hash: e5c3cf3366ce
 <!-- frag:links -->
 **Source:** [`src/Lib/Cohomology/Hodge/Site.lean` L2–50](../../../../../../src/Lib/Cohomology/Hodge/Site.lean#L2-L50) · **File overview:** [Site.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Cohomology/Hodge/CupProduct.lean`](../CupProduct.lean/README.md)
+- [`src/Lib/General/Geometry/EtaleCharts.lean`](../../../General/Geometry/EtaleCharts.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-9a8a8a70"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3f479d928e9b noted=3f479d928e9b -->
@@ -56,10 +56,7 @@ import Lib.General.Geometry.EtaleCharts
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-9658e87c"></a>

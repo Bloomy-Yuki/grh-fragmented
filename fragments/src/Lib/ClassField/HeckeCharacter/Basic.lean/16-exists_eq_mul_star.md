@@ -46,7 +46,7 @@ content_hash: 16b0f2a33785
 ## 1 · `exists_eq_mul_star` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8af4e34cd34f noted=8af4e34cd34f -->

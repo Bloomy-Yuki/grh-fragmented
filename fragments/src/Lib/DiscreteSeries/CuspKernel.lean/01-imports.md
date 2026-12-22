@@ -35,16 +35,16 @@ content_hash: 36828edac1d2
 <!-- frag:links -->
 **Source:** [`src/Lib/DiscreteSeries/CuspKernel.lean` L2–48](../../../../../src/Lib/DiscreteSeries/CuspKernel.lean#L2-L48) · **File overview:** [CuspKernel.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`](../../Adelic/Reduction/FirstMinimumShortBases.lean/README.md)
+- [`src/Lib/General/LinearAlgebra/HermitianMatrices.lean`](../../General/LinearAlgebra/HermitianMatrices.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-2d687a21"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0db5e6934e53 noted=0db5e6934e53 -->
@@ -56,10 +56,7 @@ import Lib.General.LinearAlgebra.HermitianMatrices
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-c3ead6f3"></a>

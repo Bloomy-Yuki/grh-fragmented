@@ -60,8 +60,8 @@ content_hash: 02941eee5a7b
 
 **Used by:**
 - [`exists_intVacuum_eq_sum_of_isThetaFunction`](../StandardDataProducts.lean/17-exists_intVacuum_eq_sum_of_isThetaFunction.md#frag-9563f0cf) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`norm_map_intVacuum_le`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/15-norm_map_intVacuum_le.md#frag-0ddb98c4) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`norm_ringEquiv_intVacuum_le`](21-norm_ringEquiv_intVacuum_le.md#frag-4c5bf4b9)
+- [`norm_map_intVacuum_le`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/15-norm_map_intVacuum_le.md#frag-0ddb98c4) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-50d3525b"></a>

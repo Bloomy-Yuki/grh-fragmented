@@ -48,7 +48,7 @@ content_hash: 9394b5321a25
 ## 1 · `gaussSum_dvd_natCast_of_isPrimitive` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=58db98593280 noted=58db98593280 -->

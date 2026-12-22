@@ -50,8 +50,8 @@ content_hash: 2b0f6a7704e9
 - [`_root_.New.formalDegree_pos`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/21-integrable-and-3-more.md#frag-c23a0ed5) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 
 **Used by:**
-- [`integral_norm_holMinorsPi_mul_pow_le`](23-integral_norm_holMinorsPi_mul_pow_le.md#frag-51ec09b5)
 - [`exists_choiceFn_approx`](../ProductsSpan.lean/20-exists_choiceFn_approx.md#frag-c690dd47) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`integral_norm_holMinorsPi_mul_pow_le`](23-integral_norm_holMinorsPi_mul_pow_le.md#frag-51ec09b5)
 - [`norm_apply_one_le_of_forall_isPeak`](28-norm_apply_one_le_of_forall_isPeak.md#frag-e7fc1b19)
 <!-- /frag:links -->
 
@@ -59,7 +59,7 @@ content_hash: 2b0f6a7704e9
 ## 1 · `integral_norm_holMinorsPi_sq_pos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7f2fcc2760b8 noted=7f2fcc2760b8 -->

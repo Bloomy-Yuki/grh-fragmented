@@ -47,7 +47,7 @@ content_hash: 51d5184e771e
 ## 1 · `divisorConstant_nonneg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=32352037fbb7 noted=32352037fbb7 -->

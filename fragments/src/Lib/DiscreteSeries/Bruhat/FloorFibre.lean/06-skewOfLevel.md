@@ -38,19 +38,19 @@ content_hash: cbe3ea8089a6
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`leFibreMeasure_quadricMeasure`](11-leFibreMeasure_quadricMeasure.md#frag-67216324)
-- [`leFibreMeasure_floorQuadric`](12-leFibreMeasure_floorQuadric.md#frag-786c46b0)
 - [`continuous_skewOfLevel`](07-continuous_skewOfLevel.md#frag-7d194294)
 - [`measurePreserving_skewOfLevel`](08-measurePreserving_skewOfLevel.md#frag-ae2cd41c)
-- [`leFibreMeasure_frameVector`](14-leFibreMeasure_frameVector.md#frag-dbd8ece9)
 - [`measurePreserving_half_add`](10-measurePreserving_half_add.md#frag-f3acd5a1)
+- [`leFibreMeasure_quadricMeasure`](11-leFibreMeasure_quadricMeasure.md#frag-7d42037c)
+- [`leFibreMeasure_floorQuadric`](12-leFibreMeasure_floorQuadric.md#frag-786c46b0)
+- [`leFibreMeasure_frameVector`](14-leFibreMeasure_frameVector.md#frag-dbd8ece9)
 <!-- /frag:links -->
 
 <a id="frag-703ec075"></a>
 ## 1 · `skewOfLevel` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6598681b5673 noted=6598681b5673 -->

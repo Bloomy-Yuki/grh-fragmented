@@ -41,15 +41,15 @@ content_hash: 460e713edf77
 - [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`reduceLatticeStabilizerH`](28-reduceLatticeStabilizerH.md#frag-337f37db)
 - [`toReducedImageBesselH`](26-toReducedImageBesselH.md#frag-f4c60f73)
+- [`reduceLatticeStabilizerH`](28-reduceLatticeStabilizerH.md#frag-337f37db)
 <!-- /frag:links -->
 
 <a id="frag-921ed83b"></a>
 ## 1 · `latticeStabilizerH` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a5b203b41d9a noted=a5b203b41d9a -->

@@ -54,7 +54,7 @@ content_hash: 75e0a539c567
 ## 1 · `heckeCoeff_toAlgebraic_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0c6e510715c3 noted=0c6e510715c3 -->

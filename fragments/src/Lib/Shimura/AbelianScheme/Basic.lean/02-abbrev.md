@@ -44,7 +44,7 @@ content_hash: f038df5aedee
 ## 1 · `abbrev` — class
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8a1a84185811 noted=8a1a84185811 -->

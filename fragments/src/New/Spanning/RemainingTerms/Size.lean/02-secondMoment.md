@@ -40,28 +40,28 @@ content_hash: d80490c1e2b3
 - [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`secondMoment_fixer_isOpenElement_le`](../../Unfolding/MomentBounds.lean/11-secondMoment_fixer_isOpenElement_le.md#frag-041e8624) · `src/New/Spanning/Unfolding/MomentBounds.lean`
-- [`secondMoment_sub_cut_le`](09-secondMoment_sub_cut_le.md#frag-0b1293f5)
-- [`sqrt_secondMoment_add_le`](06-sqrt_secondMoment_add_le.md#frag-0e129ceb)
-- [`secondMoment_remainingTerms_le`](../Sum.lean/23-secondMoment_remainingTerms_le.md#frag-100adf61) · `src/New/Spanning/RemainingTerms/Sum.lean`
-- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_besselTranslate_sq`](../../Unfolding/Moments.lean/18-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_besselTranslate_sq.md#frag-1ad47d01) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`sqrt_secondMoment_compl_besselS_le`](../../Unfolding/SquareExpansion.lean/33-sqrt_secondMoment_compl_besselS_le.md#frag-46e5c1db) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 - [`secondMoment_nonneg`](05-secondMoment_nonneg.md#frag-4ad906dc)
-- [`HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sq_le`](../../Unfolding/Moments.lean/24-HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sq_le.md#frag-4bf8f366) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`sum_secondMoment_le`](../../Unfolding/MomentBounds.lean/16-sum_secondMoment_le.md#frag-7e7e494d) · `src/New/Spanning/Unfolding/MomentBounds.lean`
+- [`sqrt_secondMoment_add_le`](06-sqrt_secondMoment_add_le.md#frag-0e129ceb)
+- [`secondMoment_sub_cut_le`](09-secondMoment_sub_cut_le.md#frag-0b1293f5)
+- [`secondMoment_remainingTerms_le`](../Sum.lean/23-secondMoment_remainingTerms_le.md#frag-a277e49a) · `src/New/Spanning/RemainingTerms/Sum.lean`
 - [`secondMoment_singleton`](../../Unfolding/MomentBounds.lean/02-secondMoment_singleton-and-1-more.md#frag-93cb56b6) · `src/New/Spanning/Unfolding/MomentBounds.lean`
-- [`secondMoment_compl_besselS_le`](../../Unfolding/SquareExpansion.lean/37-secondMoment_compl_besselS_le.md#frag-a505cad1) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
-- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sq_eq_secondMoment`](../../Unfolding/Moments.lean/05-HasAmplitudeBlocks.hilbertSchmidtNorm_sq_eq_secondMoment.md#frag-ae902db9) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`secondMoment_fixer_univ_le`](../../Unfolding/MomentBounds.lean/10-secondMoment_fixer_univ_le.md#frag-b90eae66) · `src/New/Spanning/Unfolding/MomentBounds.lean`
-- [`sum_secondMoment_inScalarCoset_le`](../../Unfolding/MomentBounds.lean/07-sum_secondMoment_inScalarCoset_le.md#frag-ea556e09) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 - [`secondMoment_univ_eq_secondMoment_compl_besselS`](../../Unfolding/MomentBounds.lean/03-secondMoment_univ_eq_secondMoment_compl_besselS.md#frag-f6a8039c) · `src/New/Spanning/Unfolding/MomentBounds.lean`
+- [`sum_secondMoment_inScalarCoset_le`](../../Unfolding/MomentBounds.lean/07-sum_secondMoment_inScalarCoset_le.md#frag-ea556e09) · `src/New/Spanning/Unfolding/MomentBounds.lean`
+- [`secondMoment_fixer_univ_le`](../../Unfolding/MomentBounds.lean/10-secondMoment_fixer_univ_le.md#frag-f7272ccb) · `src/New/Spanning/Unfolding/MomentBounds.lean`
+- [`secondMoment_fixer_isOpenElement_le`](../../Unfolding/MomentBounds.lean/11-secondMoment_fixer_isOpenElement_le.md#frag-0ede7a33) · `src/New/Spanning/Unfolding/MomentBounds.lean`
+- [`sum_secondMoment_le`](../../Unfolding/MomentBounds.lean/16-sum_secondMoment_le.md#frag-ebf80bfc) · `src/New/Spanning/Unfolding/MomentBounds.lean`
+- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sq_eq_secondMoment`](../../Unfolding/Moments.lean/05-HasAmplitudeBlocks.hilbertSchmidtNorm_sq_eq_secondMoment.md#frag-ae902db9) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_besselTranslate_sq`](../../Unfolding/Moments.lean/18-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_besselTranslate_sq.md#frag-1ad47d01) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sq_le`](../../Unfolding/Moments.lean/24-HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sq_le.md#frag-4bf8f366) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`sqrt_secondMoment_compl_besselS_le`](../../Unfolding/SquareExpansion.lean/33-sqrt_secondMoment_compl_besselS_le.md#frag-c54db36c) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`secondMoment_compl_besselS_le`](../../Unfolding/SquareExpansion.lean/37-secondMoment_compl_besselS_le.md#frag-a505cad1) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 <!-- /frag:links -->
 
 <a id="frag-7ee428ce"></a>
 ## 1 · `secondMoment` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=78292afa1aaa noted=78292afa1aaa -->

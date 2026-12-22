@@ -40,23 +40,23 @@ content_hash: a937397010a1
 - [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`firstMinimum_le`, `firstMinimum_le_one`](17-firstMinimum_le-and-1-more.md#frag-13f13042)
 - [`exists_height_le_mul`](../../AutomorphicForms/Basic.lean/23-exists_height_le_mul.md#frag-288022ca) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space.nonempty_cuspFrame`](../../AutomorphicForms/Cuspidality.lean/12-Space.nonempty_cuspFrame.md#frag-92d7c5ed) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`firstMinimum_le`, `firstMinimum_le_one`](17-firstMinimum_le-and-1-more.md#frag-13f13042)
+- [`one_le_firstMinimum`](29-one_le_firstMinimum-and-1-more.md#frag-b0c68cf0)
+- [`firstMinimum_pos`](32-firstMinimum_pos.md#frag-f5322aee)
+- [`New.Rows.inf_le_firstMinimum_sum`](42-New.Rows.inf_le_firstMinimum_sum.md#frag-b557fb92)
+- [`New.Rows.IsPeak.le_firstMinimum`](../../../DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/23-New.Rows.IsPeak.le_firstMinimum.md#frag-9cb5be9a) · `src/Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean`
+- [`Space.exists_short_isotropic`](../../../Weil/DualPair/ShortIsotropicVectors.lean/05-Space.exists_short_isotropic.md#frag-c44d4e1e) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 - [`_root_.New.Space.exists_height_mul_inv_le_max`](../../../Weil/DualPair/ThetaLiftConvergence.lean/03-_root_.New.Space.exists_height_mul_inv_le_max.md#frag-62739609) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`firstMinimum_mul_le_hom`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/04-firstMinimum_mul_le_hom.md#frag-73d20e81) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`Space.nonempty_cuspFrame`](../../AutomorphicForms/Cuspidality.lean/12-Space.nonempty_cuspFrame.md#frag-92d7c5ed) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`New.Rows.IsPeak.le_firstMinimum`](../../../DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/23-New.Rows.IsPeak.le_firstMinimum.md#frag-9cb5be9a) · `src/Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean`
-- [`one_le_firstMinimum`](29-one_le_firstMinimum-and-1-more.md#frag-b0c68cf0)
-- [`New.Rows.inf_le_firstMinimum_sum`](42-New.Rows.inf_le_firstMinimum_sum.md#frag-b557fb92)
-- [`Space.exists_short_isotropic`](../../../Weil/DualPair/ShortIsotropicVectors.lean/05-Space.exists_short_isotropic.md#frag-c44d4e1e) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
-- [`firstMinimum_pos`](32-firstMinimum_pos.md#frag-f5322aee)
 <!-- /frag:links -->
 
 <a id="frag-e12e248b"></a>
 ## 1 · `le_firstMinimum_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7457c3762e24 noted=7457c3762e24 -->

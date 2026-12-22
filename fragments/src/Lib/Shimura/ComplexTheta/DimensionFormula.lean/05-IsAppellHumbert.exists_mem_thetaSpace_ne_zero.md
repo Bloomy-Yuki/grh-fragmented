@@ -43,10 +43,10 @@ content_hash: 8ea0e0e647b6
 - [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
-- [`New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zero`](26-New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zer.md#frag-1671cd88)
+- [`IsAppellHumbert.finite_thetaSpace`](16-IsAppellHumbert.finite_thetaSpace.md#frag-b38c6732)
 - [`IsAppellHumbert.finrank_thetaSpace_pos`](17-IsAppellHumbert.finrank_thetaSpace_pos.md#frag-1b57f222)
 - [`IsAppellHumbert.linearIndependent_thetaShiftEnd_out`](18-IsAppellHumbert.linearIndependent_thetaShiftEnd_out.md#frag-8d28f98e)
-- [`IsAppellHumbert.finite_thetaSpace`](16-IsAppellHumbert.finite_thetaSpace.md#frag-b38c6732)
+- [`New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zero`](26-New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zer.md#frag-1671cd88)
 <!-- /frag:links -->
 
 <a id="frag-e1a769ac"></a>

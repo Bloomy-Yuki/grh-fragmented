@@ -37,15 +37,15 @@ content_hash: 1bfc960abb49
 
 **Depends on:**
 - [`SemilocalField`](../../../Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/README.md)
+- [`src/Lib/SiegelWeil/Mass.lean`](../../Mass.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-efbdf75c"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8b8b49b619ae noted=8b8b49b619ae -->
@@ -57,10 +57,7 @@ import Lib.SiegelWeil.Mass
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-c47255ee"></a>

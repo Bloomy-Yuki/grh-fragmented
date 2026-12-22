@@ -46,9 +46,9 @@ content_hash: 9539e23f09f4
 - [`sum_inv_minFac_sq_le_finrank`](05-sum_inv_minFac_sq_le_finrank.md#frag-ef0e3a81)
 
 **Used by:**
+- [`idealZeta_intAdeles_pow_le`](../../../SiegelWeil/Mass.lean/19-idealZeta_intAdeles_pow_le.md#frag-d1ba70f1) · `src/Lib/SiegelWeil/Mass.lean`
 - [`New.Data.exists_log_norm_inner_trivialLift_eq`](../../../../New/OneLift/HeckeValues/AlgebraicPartSize.lean/09-New.Data.exists_log_norm_inner_trivialLift_eq.md#frag-517426db) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`sum_absNorm_inv_sq_le`](../../../../New/Spanning/MainTerm/Frequencies.lean/06-sum_absNorm_inv_sq_le.md#frag-bbc99afd) · `src/New/Spanning/MainTerm/Frequencies.lean`
-- [`idealZeta_intAdeles_pow_le`](../../../SiegelWeil/Mass.lean/19-idealZeta_intAdeles_pow_le.md#frag-d1ba70f1) · `src/Lib/SiegelWeil/Mass.lean`
 <!-- /frag:links -->
 
 <a id="frag-7e583acf"></a>

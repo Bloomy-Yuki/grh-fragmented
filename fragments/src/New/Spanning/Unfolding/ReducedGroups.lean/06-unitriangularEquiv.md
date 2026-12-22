@@ -41,7 +41,7 @@ content_hash: b17501d4a0db
 - [`det_eq_one_of_unitriangular`](../../../../Lib/General/Groups/BesselGroups.lean/14-det_eq_one_of_unitriangular.md#frag-223aa65f) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`card_unitriangular`, `unitriangularEquiv_symm_apply_of_lt`](07-unitriangularEquiv_symm_apply_of_lt-and-1-more.md#frag-6197675c)
+- [`unitriangularEquiv_symm_apply_of_lt`, `card_unitriangular`](07-unitriangularEquiv_symm_apply_of_lt-and-1-more.md#frag-963b399f)
 - [`exists_unitriangular_map_eq`](08-exists_unitriangular_map_eq.md#frag-eb0ff164)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: b17501d4a0db
 ## 1 · `unitriangularEquiv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fc1402abd2c9 noted=fc1402abd2c9 -->

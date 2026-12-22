@@ -40,15 +40,15 @@ content_hash: 13f92a365d23
 
 **Used by:**
 - [`IsPosRiemann.isDualFamily`](38-IsPosRiemann.isDualFamily.md#frag-8ef14380)
-- [`ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFamily`](../../Uniformisation/TorusModel.lean/04-ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFam.md#frag-93e680ef) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`exists_map_eq_and_eq_polarisationForm_of_fourierChar_eq`](../../Uniformisation/ModelExists.lean/03-exists_map_eq_and_eq_polarisationForm_of_fourierChar_eq.md#frag-fc464181) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFamily`](../../Uniformisation/TorusModel.lean/04-ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFam.md#frag-93e680ef) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-c186950f"></a>
 ## 1 · `eq_zero_of_forall_fourierChar_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b63a10eeddb8 noted=b63a10eeddb8 -->

@@ -53,7 +53,7 @@
 | 41 | [`average_quotMeasure_eq_quotMean`](41-average_quotMeasure_eq_quotMean.md) | lemma | 883–935 | — | — | ⬜ | *not described yet* |
 | 42 | [`quotMean_tsum_eq_integral`](42-quotMean_tsum_eq_integral.md) | lemma | 938–955 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [IdempotentKernel.lean](../../../General/Measure/IdempotentKernel.lean/README.md)
+**Uses files:** [`src/Lib/General/Measure/IdempotentKernel.lean`](../../../General/Measure/IdempotentKernel.lean/README.md)
 
-**Used by files:** [AdditiveCharacter.lean](../../Adeles/AdditiveCharacter.lean/README.md) · [ClassSums.lean](../../Hecke/ClassSums.lean/README.md) · [IwasawaUnfolding.lean](../IwasawaUnfolding.lean/README.md) · [MovingTheQuotient.lean](../MovingTheQuotient.lean/README.md) · [UnfoldingInStages.lean](../UnfoldingInStages.lean/README.md) · [FourierTransforms.lean](../../../General/Analysis/FourierTransforms.lean/README.md) · [IntegralOperators.lean](../../../General/Measure/IntegralOperators.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Adeles/AdditiveCharacter.lean`](../../Adeles/AdditiveCharacter.lean/README.md) · [`src/Lib/Adelic/Hecke/ClassSums.lean`](../../Hecke/ClassSums.lean/README.md) · [`src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean`](../IwasawaUnfolding.lean/README.md) · [`src/Lib/Adelic/QuotientMeasure/MovingTheQuotient.lean`](../MovingTheQuotient.lean/README.md) · [`src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`](../UnfoldingInStages.lean/README.md) · [`src/Lib/General/Analysis/FourierTransforms.lean`](../../../General/Analysis/FourierTransforms.lean/README.md) · [`src/Lib/General/Measure/IntegralOperators.lean`](../../../General/Measure/IntegralOperators.lean/README.md)
 <!-- /frag:index -->

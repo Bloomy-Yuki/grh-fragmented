@@ -55,7 +55,7 @@
 | 43 | [`nsmul_mem_vanishingCocycles_of_isTight`](43-nsmul_mem_vanishingCocycles_of_isTight.md) | lemma | 1098–1163 | — | — | ⬜ | *not described yet* |
 | 44 | [`exists_detecting_points_component`](44-exists_detecting_points_component.md) | lemma | 1166–1240 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Chebotarev.lean](../../../ClassField/Global/Chebotarev.lean/README.md) · [DerivativeCocycles.lean](../DerivativeCocycles.lean/README.md) · [TestCategory.lean](../../../PadicComparison/Descent/TestCategory.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Global/Chebotarev.lean`](../../../ClassField/Global/Chebotarev.lean/README.md) · [`src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`](../DerivativeCocycles.lean/README.md) · [`src/Lib/PadicComparison/Descent/TestCategory.lean`](../../../PadicComparison/Descent/TestCategory.lean/README.md)
 
-**Used by files:** [OddSha.lean](../../OddSha.lean/README.md)
+**Used by files:** [`src/Lib/Cyclotomic/OddSha.lean`](../../OddSha.lean/README.md)
 <!-- /frag:index -->

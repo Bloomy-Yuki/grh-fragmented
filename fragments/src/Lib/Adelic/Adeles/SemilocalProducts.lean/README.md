@@ -35,7 +35,7 @@
 | 23 | [`instance : ContinuousStar (LocProd S)`](23-instance-ContinuousStar-LocProd-S.md) | instance | 454–456 | — | — | ⬜ | *not described yet* |
 | 24 | [`instance [HasPrimitiveRoot5040 E] : IsAdelic (O : Subring (…`](24-instance-HasPrimitiveRoot5040-E-IsAdelic-O-Subring.md) | instance | 459–482 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Mass.lean](../../../SiegelWeil/Mass.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/Mass.lean`](../../../SiegelWeil/Mass.lean/README.md)
 
-**Used by files:** [Cuspidality.lean](../../AutomorphicForms/Cuspidality.lean/README.md) · [SplitTameCharacters.lean](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/README.md) · [Box.lean](../../../../New/Spanning/RemainingTerms/Box.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`](../../AutomorphicForms/Cuspidality.lean/README.md) · [`src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/README.md) · [`src/New/Spanning/RemainingTerms/Box.lean`](../../../../New/Spanning/RemainingTerms/Box.lean/README.md)
 <!-- /frag:index -->

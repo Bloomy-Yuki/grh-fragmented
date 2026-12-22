@@ -39,18 +39,18 @@ content_hash: fb0027e4a196
 - [`invLastRows`, `firstCols`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/03-invLastRows-and-1-more.md#frag-d5302fd5) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
 
 **Used by:**
-- [`exists_isPathDatum`](../../AuxiliaryForms/Turns.lean/20-exists_isPathDatum.md#frag-1c194b70) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`turned_tupleAction`](../../AuxiliaryForms/Turns.lean/16-turned_tupleAction.md#frag-48d9e66b) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`areMatched_matchOf`](14-areMatched_matchOf.md#frag-a4fc8d5e)
-- [`areMatched_columnFourier`](../../AuxiliaryForms/Turns.lean/15-areMatched_columnFourier.md#frag-b19774b0) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`turned`](../../AuxiliaryForms/Turns.lean/05-oldMatrix-and-9-more.md#frag-ea091f88) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`areMatched_columnFourier`](../../AuxiliaryForms/Turns.lean/15-areMatched_columnFourier.md#frag-b19774b0) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`turned_tupleAction`](../../AuxiliaryForms/Turns.lean/16-turned_tupleAction.md#frag-48d9e66b) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`exists_isPathDatum`](../../AuxiliaryForms/Turns.lean/20-exists_isPathDatum.md#frag-1c194b70) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`areMatched_matchOf`](14-areMatched_matchOf.md#frag-a4fc8d5e)
 <!-- /frag:links -->
 
 <a id="frag-b5df683a"></a>
 ## 1 · `matchOf` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a947a03af858 noted=a947a03af858 -->

@@ -50,7 +50,7 @@ content_hash: a8b9a58d7bde
 ## 1 · `analyticAt_holMinors` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8b5d4af17838 noted=8b5d4af17838 -->

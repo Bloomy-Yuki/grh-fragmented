@@ -41,15 +41,15 @@ content_hash: 266205a4c4e2
 - [`Shape.besselFrame`, `eStar`, `Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`shift_eq_smul_besselCharMatrix`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/07-shift_eq_smul_besselCharMatrix.md#frag-2042e24d) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`trace_besselCharMatrix_mul`](03-trace_besselCharMatrix_mul.md#frag-8713f970)
+- [`shift_eq_smul_besselCharMatrix`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/07-shift_eq_smul_besselCharMatrix.md#frag-2042e24d) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-0a037f3b"></a>
 ## 1 · `besselCharMatrix` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=90742b1c671f noted=90742b1c671f -->

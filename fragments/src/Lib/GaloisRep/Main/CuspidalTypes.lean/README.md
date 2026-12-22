@@ -23,7 +23,7 @@
 | 11 | [`New.GaloisRep.exists_rep_span_diagonal`](11-New.GaloisRep.exists_rep_span_diagonal.md) | lemma | 439–526 | — | — | ⬜ | *not described yet* |
 | 12 | [`New.Period.aeval_cocharacter_eq_zero`](12-New.Period.aeval_cocharacter_eq_zero.md) | lemma | 529–584 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Pseudorepresentations.lean](../../Pseudocharacter/Pseudorepresentations.lean/README.md) · [Characters.lean](../../../PadicHodge/Characters.lean/README.md) · [TraceLimit.lean](../../../PadicHodge/Limit/TraceLimit.lean/README.md) · [HeckeData.lean](../../../Shimura/HeckeTower/HeckeData.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean`](../../Pseudocharacter/Pseudorepresentations.lean/README.md) · [`src/Lib/PadicHodge/Characters.lean`](../../../PadicHodge/Characters.lean/README.md) · [`src/Lib/PadicHodge/Limit/TraceLimit.lean`](../../../PadicHodge/Limit/TraceLimit.lean/README.md) · [`src/Lib/Shimura/HeckeTower/HeckeData.lean`](../../../Shimura/HeckeTower/HeckeData.lean/README.md)
 
-**Used by files:** [SeedRepresentation.lean](../SeedRepresentation.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Main/SeedRepresentation.lean`](../SeedRepresentation.lean/README.md)
 <!-- /frag:index -->

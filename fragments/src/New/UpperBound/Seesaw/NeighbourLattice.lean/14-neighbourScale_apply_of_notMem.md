@@ -50,7 +50,7 @@ content_hash: 7da41f56a765
 ## 1 · `neighbourScale_apply_of_notMem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cd697facc036 noted=cd697facc036 -->

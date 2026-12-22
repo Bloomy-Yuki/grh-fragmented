@@ -44,19 +44,19 @@ content_hash: eb10daf72471
 - [`BesselCoord`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-55f320d9) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`normalizingConst_sq_pos`](11-normalizingConst_sq_pos.md#frag-3308a101)
-- [`sieve_constant_le`](10-sieve_constant_le.md#frag-5e664149)
 - [`prod_poissonConst_eq`](08-prod_poissonConst_eq.md#frag-6fe312ed)
-- [`sum_norm_sum_cosetAmplitude_sq_le`](15-sum_norm_sum_cosetAmplitude_sq_le.md#frag-98a873c5)
-- [`gramScalar_mul_headDensity`](12-gramScalar_mul_headDensity.md#frag-ca1db9d7)
+- [`sieve_constant_le`](10-sieve_constant_le.md#frag-5e664149)
+- [`normalizingConst_sq_pos`](11-normalizingConst_sq_pos.md#frag-3308a101)
+- [`gramScalar_mul_headDensity`](12-gramScalar_mul_headDensity.md#frag-f7316621)
 - [`IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le`](14-IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le.md#frag-d3f91528)
+- [`sum_norm_sum_cosetAmplitude_sq_le`](15-sum_norm_sum_cosetAmplitude_sq_le.md#frag-98a873c5)
 <!-- /frag:links -->
 
 <a id="frag-cf78b537"></a>
 ## 1 · `normalizingConst` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=17556f56f55b noted=17556f56f55b -->

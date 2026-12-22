@@ -41,8 +41,8 @@ content_hash: bf86ad032290
 - [`LongExactSeq.Hom`](03-LongExactSeq.Hom.md#frag-4e90818a)
 
 **Used by:**
-- [`H.pi_bijective`](31-H.pi_bijective.md#frag-2baf8791)
 - [`New.Variety.H.sigma_bijective`](26-New.Variety.H.sigma_bijective.md#frag-65fea554)
+- [`H.pi_bijective`](31-H.pi_bijective.md#frag-2baf8791)
 <!-- /frag:links -->
 
 <a id="frag-f46635f0"></a>

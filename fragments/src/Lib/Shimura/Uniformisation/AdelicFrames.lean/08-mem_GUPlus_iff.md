@@ -51,7 +51,7 @@ content_hash: b50c1a25e854
 ## 1 · `mem_GUPlus_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=838fbc5aa094 noted=838fbc5aa094 -->

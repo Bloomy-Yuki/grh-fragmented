@@ -42,9 +42,9 @@ content_hash: c5b353483c52
 - [`HasPrimitiveRoot5040.exists_add_star_eq_one_mul_star_eq_two`](35-HasPrimitiveRoot5040.exists_add_star_eq_one_mul_star_eq_two.md#frag-3ce795d4)
 
 **Used by:**
-- [`inertiaGroup_le_range_toGalPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/12-inertiaGroup_le_range_toGalPlus.md#frag-1c925ea0) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 - [`exists_isUnit_sub_star_Ô`](../../Witt/WittTheorem.lean/14-exists_isUnit_sub_star_O.md#frag-6871c93c) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`card_neighbourResidues_sq_le`](../../../SiegelWeil/NeighbourLattices.lean/12-card_neighbourResidues_sq_le.md#frag-76ce4fa9) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
+- [`inertiaGroup_le_range_toGalPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/12-inertiaGroup_le_range_toGalPlus.md#frag-1c925ea0) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-308bd7f7"></a>

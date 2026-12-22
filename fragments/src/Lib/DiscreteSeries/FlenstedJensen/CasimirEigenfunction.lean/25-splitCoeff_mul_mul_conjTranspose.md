@@ -46,15 +46,15 @@ content_hash: 1778a984fac1
 - [`flenstedJensen_eq_integral_of_eq_mul_mul_conjTranspose`](19-flenstedJensen_eq_integral_of_eq_mul_mul_conjTranspose.md#frag-b408b35c)
 
 **Used by:**
-- [`splitCoeff_triangular_mul_mul_triangular`](29-splitCoeff_triangular_mul_mul_triangular.md#frag-737f2eb3)
 - [`dsCoeff_eq_integral_of_eq_mul_mul_conjTranspose`](27-dsCoeff_eq_integral_of_eq_mul_mul_conjTranspose.md#frag-8258e702)
+- [`splitCoeff_triangular_mul_mul_triangular`](29-splitCoeff_triangular_mul_mul_triangular.md#frag-737f2eb3)
 <!-- /frag:links -->
 
 <a id="frag-f0912120"></a>
 ## 1 · `splitCoeff_mul_mul_conjTranspose` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=23035374e36a noted=23035374e36a -->

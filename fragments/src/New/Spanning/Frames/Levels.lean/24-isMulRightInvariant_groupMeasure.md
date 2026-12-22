@@ -48,7 +48,7 @@ content_hash: 9156c59e0428
 ## 1 · `isMulRightInvariant_groupMeasure` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=895601480ed1 noted=895601480ed1 -->

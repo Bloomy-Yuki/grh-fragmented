@@ -43,15 +43,15 @@ content_hash: daaf4f38c55d
 - [`quadGen`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
-- [`le_b_of_eq_dualResolutionFactor`](38-le_b_of_eq_dualResolutionFactor.md#frag-2a876418)
 - [`exists_isTightFrame_coprime`](26-exists_isTightFrame_coprime.md#frag-6c57e9a3)
+- [`le_b_of_eq_dualResolutionFactor`](38-le_b_of_eq_dualResolutionFactor.md#frag-2a876418)
 <!-- /frag:links -->
 
 <a id="frag-3195a592"></a>
 ## 1 · `dualResolutionFactor` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ef7f80ed367d noted=ef7f80ed367d -->

@@ -10,7 +10,7 @@
 |---|---|---|---|---|---|
 | [Adeles/](Adeles/README.md) | folder | 231 | 0/231 | — | 231 not described |
 | [AutomorphicForms/](AutomorphicForms/README.md) | folder | 257 | 0/257 | — | 257 not described |
-| [Hecke/](Hecke/README.md) | folder | 29 | 0/29 | — | 29 not described |
+| [Hecke/](Hecke/README.md) | folder | 66 | 0/66 | — | 66 not described |
 | [QuotientMeasure/](QuotientMeasure/README.md) | folder | 82 | 0/82 | — | 82 not described |
 | [Reduction/](Reduction/README.md) | folder | 111 | 0/111 | — | 111 not described |
 | [TraceFormula/](TraceFormula/README.md) | folder | 372 | 0/372 | — | 372 not described |

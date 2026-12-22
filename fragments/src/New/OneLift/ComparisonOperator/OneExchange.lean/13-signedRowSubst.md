@@ -38,16 +38,16 @@ content_hash: 050122ed4ac5
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`modKernelStdSpace_stdEmbFin_mul`](15-modKernelStdSpace_stdEmbFin_mul.md#frag-0319ac50)
-- [`fixesLeft_modKernelStdSpace`](16-fixesLeft_modKernelStdSpace.md#frag-1fb6eaae)
 - [`realPairWeil_ratEmbed_inv_polyVector`](14-realPairWeil_ratEmbed_inv_polyVector.md#frag-662a658d)
+- [`modKernelStdSpace_stdEmbFin_mul`](15-modKernelStdSpace_stdEmbFin_mul.md#frag-3ff9b337)
+- [`fixesLeft_modKernelStdSpace`](16-fixesLeft_modKernelStdSpace.md#frag-1fb6eaae)
 <!-- /frag:links -->
 
 <a id="frag-a67d198b"></a>
 ## 1 · `signedRowSubst` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8af1f081863b noted=8af1f081863b -->

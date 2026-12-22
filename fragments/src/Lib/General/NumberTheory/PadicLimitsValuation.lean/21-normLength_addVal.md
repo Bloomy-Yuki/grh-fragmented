@@ -44,12 +44,12 @@ content_hash: 7caf8db08655
 - [`isUnit_iff_norm_eq_one`](16-ellVal_natCast-and-2-more.md#frag-fa69d138)
 
 **Used by:**
+- [`CoeffRing.normLength_addVal_eval₂`](../CoefficientInclusion.lean/03-CoeffRing.coe_toIntQpBar-and-4-more.md#frag-772a8364) · `src/Lib/General/NumberTheory/CoefficientInclusion.lean`
+- [`normLength_natCast_of_irreducible`](22-normLength_natCast_of_irreducible-and-3-more.md#frag-38997c75)
 - [`normLength_addVal_pow`](../../../../New/Congruences/FirstOrder/RibetElement.lean/05-normLength_addVal_pow.md#frag-0c5b2cf2) · `src/New/Congruences/FirstOrder/RibetElement.lean`
 - [`ellVal_add_le_of_addVal_le`](../../../../New/Congruences/FirstOrder/RibetElement.lean/06-ellVal_add_le_of_addVal_le.md#frag-2d177dc5) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`normLength_natCast_of_irreducible`](22-normLength_natCast_of_irreducible-and-3-more.md#frag-38997c75)
-- [`IsMainSummandLike.normLength_congruenceTerm_le`](../../../../New/Congruences/Selmer/MainSummands.lean/09-IsMainSummandLike.normLength_congruenceTerm_le.md#frag-60a68fe8) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`CoeffRing.normLength_addVal_eval₂`](../CoefficientInclusion.lean/03-CoeffRing.coe_toIntQpBar-and-4-more.md#frag-772a8364) · `src/Lib/General/NumberTheory/CoefficientInclusion.lean`
 - [`exists_boundsSelmer_ellVal_eval_le`](../../../../New/Congruences/Selmer/Line.lean/15-exists_boundsSelmer_ellVal_eval_le.md#frag-a00ebb9a) · `src/New/Congruences/Selmer/Line.lean`
+- [`IsMainSummandLike.normLength_congruenceTerm_le`](../../../../New/Congruences/Selmer/MainSummands.lean/09-IsMainSummandLike.normLength_congruenceTerm_le.md#frag-60a68fe8) · `src/New/Congruences/Selmer/MainSummands.lean`
 - [`IsLatticeIn.normLength_addVal_det_sub_one`](../../../../New/Congruences/Selmer/MainSummands.lean/10-IsLatticeIn.normLength_addVal_det_sub_one.md#frag-cf911d31) · `src/New/Congruences/Selmer/MainSummands.lean`
 <!-- /frag:links -->
 

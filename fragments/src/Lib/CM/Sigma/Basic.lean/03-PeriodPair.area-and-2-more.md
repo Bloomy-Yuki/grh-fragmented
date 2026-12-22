@@ -39,11 +39,11 @@ content_hash: 1279844b1173
 - [`ThetaTori.LatticeForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
+- [`QuadField.area_eq_of_eq_scaledIdeal`](../../GoodReduction.lean/15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-e0948090) · `src/Lib/CM/GoodReduction.lean`
+- [`New.kronecker_limit`](../../KroneckerLimit.lean/22-New.kronecker_limit.md#frag-9f0a0fd0) · `src/Lib/CM/KroneckerLimit.lean`
+- [`area_pos`](04-area_pos.md#frag-e129ebc3)
 - [`exists_isIsogeny_of_mul_mem_lattice`](08-exists_isIsogeny_of_mul_mem_lattice.md#frag-1d09ab3d)
 - [`area_eq_norm_sq_mul_abs_im`](42-area_eq_norm_sq_mul_abs_im.md#frag-910c1dd3)
-- [`New.kronecker_limit`](../../KroneckerLimit.lean/22-New.kronecker_limit.md#frag-9f0a0fd0) · `src/Lib/CM/KroneckerLimit.lean`
-- [`QuadField.area_eq_of_eq_scaledIdeal`](../../GoodReduction.lean/15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-e0948090) · `src/Lib/CM/GoodReduction.lean`
-- [`area_pos`](04-area_pos.md#frag-e129ebc3)
 - [`hermitianForm_apply`](06-sigmaSign_neg-and-5-more.md#frag-ae06c921)
 - [`hermitianForm_mul_of_isIsogeny`](../ThetaSections.lean/26-hermitianForm_mul_of_isIsogeny.md#frag-7c8c0753) · `src/Lib/CM/Sigma/ThetaSections.lean`
 <!-- /frag:links -->

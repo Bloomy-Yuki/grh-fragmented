@@ -43,15 +43,15 @@ content_hash: 26c66f0bb1c4
 - [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
-- [`integralAlgebraicPart_ne_zero`](09-integralAlgebraicPart_ne_zero.md#frag-a87dca1c)
 - [`exists_algPart_eq_mul_L`](07-exists_algPart_eq_mul_L.md#frag-e68620d8)
+- [`integralAlgebraicPart_ne_zero`](09-integralAlgebraicPart_ne_zero.md#frag-a87dca1c)
 <!-- /frag:links -->
 
 <a id="frag-cecc6fe6"></a>
 ## 1 · `algPart_pos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=207e1c3a9bbb noted=207e1c3a9bbb -->

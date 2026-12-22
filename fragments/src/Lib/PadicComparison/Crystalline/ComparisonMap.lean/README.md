@@ -46,7 +46,7 @@
 | 34 | [`bijective_pullₗ_toCrysBaseChange`](34-bijective_pulll_toCrysBaseChange.md) | lemma | 1160–1238 | — | — | ⬜ | *not described yet* |
 | 35 | [`span_range_crysComparison_pull_eq_top`](35-span_range_crysComparison_pull_eq_top.md) | lemma | 1241–1341 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DividedPowerEnvelope.lean](../DividedPowerEnvelope.lean/README.md) · [PeriodCoefficients.lean](../../Primitive/PeriodCoefficients.lean/README.md)
+**Uses files:** [`src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`](../DividedPowerEnvelope.lean/README.md) · [`src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`](../../Primitive/PeriodCoefficients.lean/README.md)
 
-**Used by files:** [CrystallineFrobenius.lean](../../CrystallineFrobenius.lean/README.md)
+**Used by files:** [`src/Lib/PadicComparison/CrystallineFrobenius.lean`](../../CrystallineFrobenius.lean/README.md)
 <!-- /frag:index -->

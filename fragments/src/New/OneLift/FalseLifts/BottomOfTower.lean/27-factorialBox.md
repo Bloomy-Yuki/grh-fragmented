@@ -41,13 +41,13 @@ content_hash: 68e403e63473
 - [`factorialIdele`](25-factorialIdele.md#frag-3ab6d388)
 
 **Used by:**
-- [`mem_factorialBox_iff_exists`](29-mem_factorialBox_iff_exists.md#frag-0ddbbae3)
-- [`isLocallyConstant_cosetIndicator_factorialIdele`](32-isLocallyConstant_cosetIndicator_factorialIdele.md#frag-12fbcb06)
-- [`mem_of_eventually_coset`](35-mem_of_eventually_coset.md#frag-15f9a5b8)
-- [`eventually_const`](34-eventually_const.md#frag-267cb389)
-- [`cosetIndicator_factorialIdele`](31-cosetIndicator_factorialIdele.md#frag-2ab211c0)
-- [`antitone_factorialBox`](33-antitone_factorialBox.md#frag-57c24d6f)
 - [`mem_factorialBox`](28-mem_factorialBox.md#frag-cbd5e87c)
+- [`mem_factorialBox_iff_exists`](29-mem_factorialBox_iff_exists.md#frag-0ddbbae3)
+- [`cosetIndicator_factorialIdele`](31-cosetIndicator_factorialIdele.md#frag-2ab211c0)
+- [`isLocallyConstant_cosetIndicator_factorialIdele`](32-isLocallyConstant_cosetIndicator_factorialIdele.md#frag-12fbcb06)
+- [`antitone_factorialBox`](33-antitone_factorialBox.md#frag-57c24d6f)
+- [`eventually_const`](34-eventually_const.md#frag-267cb389)
+- [`mem_of_eventually_coset`](35-mem_of_eventually_coset.md#frag-15f9a5b8)
 - [`eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio`](72-eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio.md#frag-e3e7f13d)
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 68e403e63473
 ## 1 · `factorialBox` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f4689b5739ac noted=f4689b5739ac -->

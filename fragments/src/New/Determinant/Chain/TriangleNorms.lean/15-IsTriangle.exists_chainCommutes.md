@@ -43,15 +43,15 @@ content_hash: 9b12fa32534c
 
 **Used by:**
 - [`IsTriangle.exists_chainCommutes_and_chainAdjoint`](17-IsTriangle.exists_chainCommutes_and_chainAdjoint.md#frag-9e61f0c9)
-- [`IsTriangle.ne_zero_of_squareCommutes`](20-IsTriangle.ne_zero_of_squareCommutes.md#frag-9ff6e8fe)
 - [`IsTriangle.eq_zero_of_weightedChain_eq_zero`](18-IsTriangle.eq_zero_of_weightedChain_eq_zero.md#frag-b0122d25)
+- [`IsTriangle.ne_zero_of_squareCommutes`](20-IsTriangle.ne_zero_of_squareCommutes.md#frag-9ff6e8fe)
 <!-- /frag:links -->
 
 <a id="frag-8248889d"></a>
 ## 1 · `IsTriangle.exists_chainCommutes` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d979033d08a noted=2d979033d08a -->

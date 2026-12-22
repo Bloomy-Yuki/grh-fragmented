@@ -47,18 +47,19 @@ content_hash: ccd81ca09358
 - [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`fact_embFin_injective`](../../Adeles/StrongApproximation.lean/06-fact_embFin_injective.md#frag-6416660c) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`classAut`, `DoubleCosets`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`exists_transporter`](../../Hecke/ClassSums.lean/08-exists_transporter.md#frag-c6f3a1a7) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`IsLevel.isCompact`](../../Unitary/Defs.lean/28-IsLevel.isCompact.md#frag-ccb40c00) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ext`](../../Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`integral_quotMeasure_integral`](10-integral_quotMeasure_integral.md#frag-6829da91)
 - [`integral_indicator_univ_prod_coset`](11-integral_indicator_univ_prod_coset.md#frag-7c96004a)
 
 **Used by:**
-- [`integral_modKernel_stackedDetProd`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/21-integral_modKernel_stackedDetProd.md#frag-5d42a59d) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`stdClassSum_gramForm_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/06-stdClassSum_gramForm_eq_zero.md#frag-9bb7998f) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`integral_eq_classIntegral_of_isLevel`](../../AutomorphicForms/AutomorphicAsAlgebraic.lean/16-integral_eq_classIntegral_of_isLevel.md#frag-c82cbbfc) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
 - [`classIntegral_eq_integral`](13-classIntegral_eq_integral.md#frag-cd8395d3)
-- [`LValueData.trivialLift_eq_smul_thetaLift`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/07-LValueData.trivialLift_eq_smul_thetaLift.md#frag-db27a3d8) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`integral_modKernel_stackedDetProd`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/21-integral_modKernel_stackedDetProd.md#frag-5d42a59d) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`integral_one_quotMeasure_of_isEmpty`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/26-integral_one_quotMeasure_of_isEmpty.md#frag-fec15c62) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`stdClassSum_gramForm_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/06-stdClassSum_gramForm_eq_zero.md#frag-9bb7998f) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`LValueData.trivialLift_eq_smul_thetaLift`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/07-LValueData.trivialLift_eq_smul_thetaLift.md#frag-db27a3d8) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 <!-- /frag:links -->
 
 <a id="frag-8af5fdad"></a>
@@ -166,7 +167,7 @@ TODO(agent): one line saying what this block is.
         rw [classSum, finsum_eq_sum_of_fintype, Finset.mul_sum]
         exact Finset.sum_congr rfl fun c _ ↦ by rw [mul_smul_comm, inv_natCast_smul_eq ℝ ℚ]
 ```
-<sub>`frag:5be3235c` · L320–380 · uses [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`fact_embFin_injective`](../../Adeles/StrongApproximation.lean/06-fact_embFin_injective.md#frag-6416660c), [`Γf`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`classAut`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`IsLevel.isCompact`](../../Unitary/Defs.lean/28-IsLevel.isCompact.md#frag-ccb40c00) +6 more</sub>
+<sub>`frag:5be3235c` · L320–380 · uses [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`fact_embFin_injective`](../../Adeles/StrongApproximation.lean/06-fact_embFin_injective.md#frag-6416660c), [`Γf`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`classAut`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`exists_transporter`](../../Hecke/ClassSums.lean/08-exists_transporter.md#frag-c6f3a1a7) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

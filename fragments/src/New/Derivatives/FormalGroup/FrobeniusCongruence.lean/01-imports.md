@@ -37,15 +37,14 @@ content_hash: 842398def39e
 
 **Depends on:**
 - [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/CM/FormalGroup/FormalParameter.lean`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-aa4f823b"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4aa2530133af noted=4aa2530133af -->
@@ -56,10 +55,7 @@ import Lib.CM.FormalGroup.FormalParameter
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-5d62b016"></a>

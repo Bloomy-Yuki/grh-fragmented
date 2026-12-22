@@ -41,15 +41,15 @@ content_hash: 987b5aacf7ad
 - [`inclPositive`](03-frameSum-and-4-more.md#frag-8931009c)
 
 **Used by:**
-- [`mem_linkedX₀`](06-mem_linkedX0-and-1-more.md#frag-1cce275e)
 - [`linkVectors_mulVec_eq_zero_iff`](../../RemainingTerms/LinkVectors.lean/04-linkVectors_mulVec_eq_zero_iff.md#frag-8c7377e5) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
+- [`mem_linkedX₀`](06-mem_linkedX0-and-1-more.md#frag-1cce275e)
 <!-- /frag:links -->
 
 <a id="frag-27f9e391"></a>
 ## 1 · `mem_range_inclPositive` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f8cc1f2a9b07 noted=f8cc1f2a9b07 -->

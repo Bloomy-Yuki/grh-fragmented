@@ -39,7 +39,7 @@
 | 27 | [`exists_rep_of_trace_identities`](27-exists_rep_of_trace_identities.md) | lemma | 616–688 | — | — | ⬜ | *not described yet* |
 | 28 | [`GaloisRep.exists_continuous_isTraceNondeg_of_tendsto_trace`](28-GaloisRep.exists_continuous_isTraceNondeg_of_tendsto_trace.md) | lemma | 691–753 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SemisimpleRepresentations.lean](../SemisimpleRepresentations.lean/README.md) · [PadicLimitsValuation.lean](../../../General/NumberTheory/PadicLimitsValuation.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`](../SemisimpleRepresentations.lean/README.md) · [`src/Lib/General/NumberTheory/PadicLimitsValuation.lean`](../../../General/NumberTheory/PadicLimitsValuation.lean/README.md)
 
-**Used by files:** [CuspidalTypes.lean](../../Main/CuspidalTypes.lean/README.md) · [WeightCongruence.lean](../../WeightCongruence.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Main/CuspidalTypes.lean`](../../Main/CuspidalTypes.lean/README.md) · [`src/Lib/GaloisRep/WeightCongruence.lean`](../../WeightCongruence.lean/README.md)
 <!-- /frag:index -->

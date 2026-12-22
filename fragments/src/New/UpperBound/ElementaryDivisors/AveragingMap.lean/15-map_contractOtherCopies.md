@@ -50,8 +50,8 @@ content_hash: 05339bf0754e
 - [`letterRep_mul_frobContraction`](13-letterRep_mul_frobContraction.md#frag-590620cc)
 
 **Used by:**
-- [`partialAverage_univ_mulVec_mem_defectConditions`](23-partialAverage_univ_mulVec_mem_defectConditions.md#frag-1ac677b0)
 - [`conjSubst_contractOtherCopies_one`](17-conjSubst_contractOtherCopies_one.md#frag-997c6015)
+- [`partialAverage_univ_mulVec_mem_defectConditions`](23-partialAverage_univ_mulVec_mem_defectConditions.md#frag-1ac677b0)
 <!-- /frag:links -->
 
 <a id="frag-68672214"></a>

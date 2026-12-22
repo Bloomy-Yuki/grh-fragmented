@@ -49,7 +49,7 @@ content_hash: 03c251572d4b
 ## 1 · `mem_charpolyLocus` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bcc655915e9c noted=bcc655915e9c -->

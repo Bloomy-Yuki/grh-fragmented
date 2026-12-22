@@ -41,16 +41,16 @@ content_hash: 419d87b32af9
 - [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 
 **Used by:**
-- [`exists_totalTiedLength_le`](20-exists_totalTiedLength_le.md#frag-0df55a8c)
 - [`exists_slope_totalTiedLength_lt`](18-exists_slope_totalTiedLength_lt.md#frag-2af16512)
-- [`exists_isTiedPrimes_length_tiedSelmer_le`](19-exists_isTiedPrimes_length_tiedSelmer_le.md#frag-4b898c8e)
+- [`exists_isTiedPrimes_length_tiedSelmer_le`](19-exists_isTiedPrimes_length_tiedSelmer_le.md#frag-64b1c3cc)
+- [`exists_totalTiedLength_le`](20-exists_totalTiedLength_le.md#frag-0df55a8c)
 <!-- /frag:links -->
 
 <a id="frag-de188237"></a>
 ## 1 · `totalTiedLength` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8103f2c8ec3e noted=8103f2c8ec3e -->

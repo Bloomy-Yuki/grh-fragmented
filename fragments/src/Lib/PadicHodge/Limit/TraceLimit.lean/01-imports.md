@@ -35,16 +35,17 @@ content_hash: 5b67da656f49
 <!-- frag:links -->
 **Source:** [`src/Lib/PadicHodge/Limit/TraceLimit.lean` L2–96](../../../../../../src/Lib/PadicHodge/Limit/TraceLimit.lean#L2-L96) · **File overview:** [TraceLimit.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/GaloisRep/Main/LocalConditions.lean`](../../../GaloisRep/Main/LocalConditions.lean/README.md)
+- [`src/Lib/General/LinearAlgebra/TensorChains.lean`](../../../General/LinearAlgebra/TensorChains.lean/README.md)
+- [`src/Lib/PadicHodge/Limit/CrystallineLimit.lean`](../CrystallineLimit.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-9b60f288"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=80682bc1c893 noted=80682bc1c893 -->
@@ -57,10 +58,7 @@ import Lib.PadicHodge.Limit.CrystallineLimit
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-d2eadde2"></a>

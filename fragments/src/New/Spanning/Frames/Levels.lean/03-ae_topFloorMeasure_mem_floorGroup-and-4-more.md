@@ -49,12 +49,12 @@ content_hash: 9984e725b845
 **Used by:**
 - [`ae_floorMeasure_mem`](15-ae_floorMeasure_mem.md#frag-f663dbf5)
 - [`measurePreserving_orbitPoint`](13-measurePreserving_orbitPoint.md#frag-8635b000)
+- [`integrable_inner_scaledOrbitalIntegral`](../TopCorrelation.lean/27-integrable_inner_scaledOrbitalIntegral.md#frag-ff743a88) · `src/New/Spanning/Frames/TopCorrelation.lean`
+- [`sum_headSumNormSq_le_fiberPairing`](../TopFloor.lean/15-sum_headSumNormSq_le_fiberPairing.md#frag-8ede98e5) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`exists_isCompact_fiberPairing_support`](../TopFloor.lean/17-exists_isCompact_fiberPairing_support.md#frag-16bfaaf0) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`eventually_fiberPairing_eq`](../TopFloor.lean/19-eventually_fiberPairing_eq.md#frag-236e3a2f) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`continuous_lastEntryDensity`](../TopFloor.lean/24-continuous_lastEntryDensity.md#frag-7dccfdde) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`sum_headSumNormSq_le_fiberPairing`](../TopFloor.lean/15-sum_headSumNormSq_le_fiberPairing.md#frag-8ede98e5) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`floorForm_top_eq_integral_floorQuadric`](../TopFloor.lean/21-floorForm_top_eq_integral_floorQuadric.md#frag-93409f3e) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`integrable_inner_scaledOrbitalIntegral`](../TopCorrelation.lean/27-integrable_inner_scaledOrbitalIntegral.md#frag-ff743a88) · `src/New/Spanning/Frames/TopCorrelation.lean`
+- [`continuous_lastEntryDensity`](../TopFloor.lean/24-continuous_lastEntryDensity.md#frag-7dccfdde) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`lintegral_floorMeasure_mul_right`](21-lintegral_floorMeasure_mul_right.md#frag-88f029c5)
 - [`PlaceData.fiberPairing_orbitPoint`](../TopFloor.lean/04-PlaceData.fiberPairing_orbitPoint.md#frag-a110d282) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`quotientMeasureFrom_isNear_le`](../Correlations.lean/12-quotientMeasureFrom_isNear_le.md#frag-4184a611) · `src/New/Spanning/Frames/Correlations.lean`

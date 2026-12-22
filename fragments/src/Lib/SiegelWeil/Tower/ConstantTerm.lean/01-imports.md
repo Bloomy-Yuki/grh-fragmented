@@ -41,15 +41,17 @@ content_hash: abf26d32f181
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`](../../SingularForms/UnimodularCoefficients.lean/README.md)
+- [`src/Lib/SiegelWeil/Tower/LineTerms.lean`](../LineTerms.lean/README.md)
+- [`src/Lib/SiegelWeil/Tower/PrincipalIdeles.lean`](../PrincipalIdeles.lean/README.md)
+- [`src/Lib/Weil/DualPair/ThetaIntegrals.lean`](../../../Weil/DualPair/ThetaIntegrals.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-1526e017"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7768f547ebfd noted=7768f547ebfd -->
@@ -63,10 +65,7 @@ import Lib.Weil.DualPair.ThetaIntegrals
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-8a21e5ae"></a>

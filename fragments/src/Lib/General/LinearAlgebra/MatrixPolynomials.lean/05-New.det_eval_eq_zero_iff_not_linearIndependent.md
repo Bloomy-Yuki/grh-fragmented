@@ -39,10 +39,10 @@ content_hash: 7437de828579
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`minorNorm_sq_le_linkDiscSq_mul`](../../../../New/Spanning/RemainingTerms/Cut.lean/08-minorNorm_sq_le_linkDiscSq_mul.md#frag-0a3512af) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`exists_factor_charpoly`](../../../GaloisRep/KillingPolynomials.lean/04-exists_factor_charpoly.md#frag-e4a335e3) · `src/Lib/GaloisRep/KillingPolynomials.lean`
 - [`finite_quotient_pairingKernel`](../../../GaloisRep/Pseudocharacter/Pseudorepresentations.lean/26-finite_quotient_pairingKernel.md#frag-47adb4bb) · `src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean`
 - [`IsCutOut.minors_eq_zero_iff`](../../../Shimura/ThetaModuli/FlatClosure.lean/11-IsCutOut.minors_eq_zero_iff.md#frag-a5109509) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
-- [`exists_factor_charpoly`](../../../GaloisRep/KillingPolynomials.lean/04-exists_factor_charpoly.md#frag-e4a335e3) · `src/Lib/GaloisRep/KillingPolynomials.lean`
+- [`minorNorm_sq_le_linkDiscSq_mul`](../../../../New/Spanning/RemainingTerms/Cut.lean/08-minorNorm_sq_le_linkDiscSq_mul.md#frag-0a3512af) · `src/New/Spanning/RemainingTerms/Cut.lean`
 <!-- /frag:links -->
 
 <a id="frag-b6cb6b93"></a>

@@ -51,7 +51,7 @@ content_hash: 103996029ab7
 ## 1 · `IsSeparated.card_entries` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ff51d7843d4f noted=ff51d7843d4f -->

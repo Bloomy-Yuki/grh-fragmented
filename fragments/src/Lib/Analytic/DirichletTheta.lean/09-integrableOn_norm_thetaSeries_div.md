@@ -42,8 +42,8 @@ content_hash: ea5cabee5128
 
 **Used by:**
 - [`thetaTailIntegral_eq_add`](../QuadraticTwist.lean/03-thetaTailIntegral_eq_add-and-1-more.md#frag-32611ab6) · `src/Lib/Analytic/QuadraticTwist.lean`
-- [`sum_integral_norm_thetaSeries_div_le`](../QuadraticTwist.lean/21-sum_integral_norm_thetaSeries_div_le.md#frag-4e96db82) · `src/Lib/Analytic/QuadraticTwist.lean`
 - [`norm_gaussianMellin_mul_LFunction_le`](../QuadraticTwist.lean/07-norm_gaussianMellin_mul_LFunction_le.md#frag-5a0b2379) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`sum_integral_norm_thetaSeries_div_le`](../QuadraticTwist.lean/21-sum_integral_norm_thetaSeries_div_le.md#frag-4e96db82) · `src/Lib/Analytic/QuadraticTwist.lean`
 <!-- /frag:links -->
 
 <a id="frag-c8a0b179"></a>

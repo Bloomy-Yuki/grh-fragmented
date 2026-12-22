@@ -52,7 +52,7 @@ content_hash: af939a78c029
 ## 1 · `IsForm.realConv_translate` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4adeb425ac48 noted=4adeb425ac48 -->

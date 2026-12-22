@@ -39,16 +39,16 @@ content_hash: 2dab1fbcf893
 - [`New.DiscreteModule`](28-New.DiscreteModule.md#frag-67c35618)
 
 **Used by:**
-- [`devissage_induction`](../../../General/Algebra/CartanMap.lean/11-devissage_induction.md#frag-63aaf9e2) · `src/Lib/General/Algebra/CartanMap.lean`
 - [`isShortExact_submodule`](35-isShortExact_submodule.md#frag-7d924a26)
 - [`DiscreteModule.torsion`](../../GreenbergWiles/RelationsModL.lean/08-DiscreteModule.torsion-and-1-more.md#frag-a35edb9c) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`devissage_induction`](../../../General/Algebra/CartanMap.lean/11-devissage_induction.md#frag-63aaf9e2) · `src/Lib/General/Algebra/CartanMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-1348eb35"></a>
 ## 1 · `submodule` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5871fd2773a3 noted=5871fd2773a3 -->

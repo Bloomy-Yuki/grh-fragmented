@@ -53,7 +53,7 @@ content_hash: a1c8fc582d3c
 ## 1 · `hasCellRank_cellRank_of_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b74b7aa4ddad noted=b74b7aa4ddad -->

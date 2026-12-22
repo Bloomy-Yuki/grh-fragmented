@@ -38,42 +38,42 @@ content_hash: 754afb60d29b
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_freeEntries_unipotentOf_eq_shear`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/11-exists_freeEntries_unipotentOf_eq_shear.md#frag-01164f29) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`exists_measurePreserving_hermBlocks`](../../../DiscreteSeries/Haar/GramCoordinates.lean/27-exists_measurePreserving_hermBlocks.md#frag-04888bee) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
-- [`abs_det_lowerLiePart`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/08-abs_det_lowerLiePart.md#frag-074fe95d) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`abs_det_skewAddHerm_symm_comp`](../../../DiscreteSeries/Haar/GramPolar.lean/10-abs_det_skewAddHerm_symm_comp.md#frag-07fabbdb) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`lintegral_eq_unipotent_coords`](../../../DiscreteSeries/Bessel/FrameFibre.lean/08-lintegral_eq_unipotent_coords.md#frag-1d1e5c64) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
-- [`exists_measurePreserving_linearEquiv_freeEntries`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/10-exists_measurePreserving_linearEquiv_freeEntries.md#frag-28615884) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`abs_det_skew_congruence`](../../../DiscreteSeries/Haar/CayleyChart.lean/09-abs_det_skew_congruence.md#frag-306b833b) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
-- [`continuous_hermOfReal`](../../../DiscreteSeries/Haar/GramCoordinates.lean/17-conjTranspose_hermOfReal-and-4-more.md#frag-383b1d0d) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
-- [`im_sub_re_skewOfReal_swap_div`, `im_skewOfReal_diag`, `re_add_im_skewOfReal_div`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/06-re_add_im_skewOfReal_div-and-2-more.md#frag-39df165f) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
 - [`unipotentOf`](../../../DiscreteSeries/Bessel/Basic.lean/17-unipotentOf.md#frag-43e8e383) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
-- [`skewAddHerm_apply`](../../../DiscreteSeries/Haar/GramCoordinates.lean/22-skewAddHerm_apply-and-1-more.md#frag-4537f711) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
-- [`cayleyDenom`](../../../DiscreteSeries/Haar/CayleyChart.lean/15-cayleyDenom.md#frag-461e6a03) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
-- [`skewOfReal_skewCoords`](../../../DiscreteSeries/Haar/CayleyChart.lean/06-skewOfReal_skewCoords.md#frag-520b055d) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
-- [`norm_sq_skewAddHerm_of_scale`](../../../DiscreteSeries/Haar/GramCoordinates.lean/24-norm_sq_skewAddHerm_of_scale.md#frag-610a84b3) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
-- [`re_hermOfReal_apply_self`, `submatrix_hermOfReal`](../../../../New/Spanning/Bessel/MeanValue.lean/04-re_hermOfReal_apply_self-and-1-more.md#frag-6535b0d4) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`lintegral_eq_det_mul_comp_congruence`](../../../DiscreteSeries/Haar/GramCoordinates.lean/18-lintegral_eq_det_mul_comp_congruence.md#frag-6cccb028) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
-- [`exists_isGramSection`](../../../DiscreteSeries/Haar/GramPolar.lean/06-exists_isGramSection.md#frag-6e5a74b2) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`coe_unipotentOf_eq_eichlerMatrix`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/21-coe_unipotentOf_eq_eichlerMatrix.md#frag-7cce12a6) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`skewCoords_skewOfReal`](../../../DiscreteSeries/Haar/CayleyChart.lean/04-skewCoords_skewOfReal.md#frag-7f27de59) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
-- [`cayleyChart_jacobian`](../../../DiscreteSeries/Haar/CayleyChart.lean/26-cayleyChart_jacobian.md#frag-8ba968df) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
-- [`eichlerScalars_unipotentOf`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/23-continuous_eichlerVectors-and-7-more.md#frag-8cff47be) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`abs_det_logDerivU_unitary_factor`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/14-abs_det_logDerivU_unitary_factor.md#frag-9b6aff3c) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`lintegral_eq_skewOfReal_add_hermOfReal`](../../../DiscreteSeries/Haar/GramCoordinates.lean/26-lintegral_eq_skewOfReal_add_hermOfReal.md#frag-9f94fcb9) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
-- [`conjTranspose_skewOfReal`](../../../DiscreteSeries/Haar/CayleyChart.lean/05-conjTranspose_skewOfReal.md#frag-bd44cf42) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 - [`unipotentOf_mul_dualCols_add`](../../../DiscreteSeries/Bessel/FrameFibre.lean/07-unipotentOf_mul_dualCols_add.md#frag-bf1c584b) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
-- [`logDerivU_cayleyChart`](../../../DiscreteSeries/Haar/CayleyChart.lean/20-logDerivU_cayleyChart.md#frag-e0befed4) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
+- [`lintegral_eq_unipotent_coords`](../../../DiscreteSeries/Bessel/FrameFibre.lean/08-lintegral_eq_unipotent_coords.md#frag-1d1e5c64) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
+- [`exists_measurePreserving_linearEquiv_freeEntries`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/10-exists_measurePreserving_linearEquiv_freeEntries.md#frag-ff56b75a) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`exists_freeEntries_unipotentOf_eq_shear`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/11-exists_freeEntries_unipotentOf_eq_shear.md#frag-01164f29) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`coe_unipotentOf_eq_eichlerMatrix`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/21-coe_unipotentOf_eq_eichlerMatrix.md#frag-7cce12a6) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`eichlerScalars_unipotentOf`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/23-continuous_eichlerVectors-and-7-more.md#frag-8cff47be) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`re_add_im_skewOfReal_div`, `im_sub_re_skewOfReal_swap_div`, `im_skewOfReal_diag`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/06-re_add_im_skewOfReal_div-and-2-more.md#frag-5ce73b13) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`abs_det_lowerLiePart`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/08-abs_det_lowerLiePart.md#frag-26944380) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`abs_det_logDerivU_unitary_factor`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/14-abs_det_logDerivU_unitary_factor.md#frag-9b6aff3c) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`skewCoords_skewOfReal`](../../../DiscreteSeries/Haar/CayleyChart.lean/04-skewCoords_skewOfReal.md#frag-a584af0a) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
+- [`conjTranspose_skewOfReal`](../../../DiscreteSeries/Haar/CayleyChart.lean/05-conjTranspose_skewOfReal.md#frag-bd44cf42) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
+- [`skewOfReal_skewCoords`](../../../DiscreteSeries/Haar/CayleyChart.lean/06-skewOfReal_skewCoords.md#frag-520b055d) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
+- [`abs_det_skew_congruence`](../../../DiscreteSeries/Haar/CayleyChart.lean/09-abs_det_skew_congruence.md#frag-5b819e02) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
+- [`cayleyDenom`](../../../DiscreteSeries/Haar/CayleyChart.lean/15-cayleyDenom.md#frag-461e6a03) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 - [`gram_two_smul_inv_cayleyDenom_sub_one`](../../../DiscreteSeries/Haar/CayleyChart.lean/16-gram_two_smul_inv_cayleyDenom_sub_one.md#frag-ec30218d) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
+- [`logDerivU_cayleyChart`](../../../DiscreteSeries/Haar/CayleyChart.lean/20-logDerivU_cayleyChart.md#frag-e25d1c15) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
+- [`cayleyChart_jacobian`](../../../DiscreteSeries/Haar/CayleyChart.lean/26-cayleyChart_jacobian.md#frag-8ba968df) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 - [`hermOfReal`](../../../DiscreteSeries/Haar/GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-f25100c7) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
+- [`continuous_hermOfReal`](../../../DiscreteSeries/Haar/GramCoordinates.lean/17-conjTranspose_hermOfReal-and-4-more.md#frag-383b1d0d) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
+- [`lintegral_eq_det_mul_comp_congruence`](../../../DiscreteSeries/Haar/GramCoordinates.lean/18-lintegral_eq_det_mul_comp_congruence.md#frag-6cccb028) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
 - [`skewAddHerm`](../../../DiscreteSeries/Haar/GramCoordinates.lean/21-skewAddHerm.md#frag-f8004fda) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
+- [`skewAddHerm_apply`](../../../DiscreteSeries/Haar/GramCoordinates.lean/22-skewAddHerm_apply-and-1-more.md#frag-4537f711) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
+- [`norm_sq_skewAddHerm_of_scale`](../../../DiscreteSeries/Haar/GramCoordinates.lean/24-norm_sq_skewAddHerm_of_scale.md#frag-610a84b3) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
+- [`lintegral_eq_skewOfReal_add_hermOfReal`](../../../DiscreteSeries/Haar/GramCoordinates.lean/26-lintegral_eq_skewOfReal_add_hermOfReal.md#frag-9f94fcb9) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
+- [`exists_measurePreserving_hermBlocks`](../../../DiscreteSeries/Haar/GramCoordinates.lean/27-exists_measurePreserving_hermBlocks.md#frag-04888bee) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
+- [`exists_isGramSection`](../../../DiscreteSeries/Haar/GramPolar.lean/06-exists_isGramSection.md#frag-6e5a74b2) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`abs_det_skewAddHerm_symm_comp`](../../../DiscreteSeries/Haar/GramPolar.lean/10-abs_det_skewAddHerm_symm_comp.md#frag-07fabbdb) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`re_hermOfReal_apply_self`, `submatrix_hermOfReal`](../../../../New/Spanning/Bessel/MeanValue.lean/04-re_hermOfReal_apply_self-and-1-more.md#frag-6535b0d4) · `src/New/Spanning/Bessel/MeanValue.lean`
 <!-- /frag:links -->
 
 <a id="frag-01255770"></a>
 ## 1 · `skewOfReal` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8234c40b4006 noted=8234c40b4006 -->

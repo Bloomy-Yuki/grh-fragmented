@@ -53,8 +53,8 @@ content_hash: 39e453add644
 - [`_root_.New.inner_toLp_rightRegularL2_toLp`](24-_root_.New.inner_toLp_rightRegularL2_toLp.md#frag-1afd8e2a)
 
 **Used by:**
-- [`inner_toL2_dsGenerator_rightRegularL2`](29-inner_toL2_dsGenerator_rightRegularL2.md#frag-37a44107)
 - [`isDerivedAction_toL2`](28-isDerivedAction_toL2.md#frag-a4b8decb)
+- [`inner_toL2_dsGenerator_rightRegularL2`](29-inner_toL2_dsGenerator_rightRegularL2.md#frag-37a44107)
 <!-- /frag:links -->
 
 <a id="frag-a12e99ff"></a>

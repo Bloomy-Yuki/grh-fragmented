@@ -54,19 +54,19 @@ content_hash: c7e3dd3d8099
 **Used by:**
 - [`IsFromU1.apply_idOrConjInv`](38-IsFromU1.apply_idOrConjInv.md#frag-f70a4e95)
 - [`conjGal_mem_inertiaGroup_iff`](36-conjGal_mem_inertiaGroup_iff.md#frag-10145c31)
+- [`instance : IsCMField (stepField χ)`](../../Grunwald.lean/10-instance-IsCMField-stepField.md#frag-c3d47276) · `src/Lib/ClassField/Grunwald.lean`
 - [`New.Selmer.isConjSelfDual_of_attached`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/14-New.Selmer.isConjSelfDual_of_attached.md#frag-1e09b066) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`isFiniteTypeAt_and_hasJumpsAt_of_conjPlace`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/17-isFiniteTypeAt_and_hasJumpsAt_of_conjPlace.md#frag-4c6134ec) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`length_dualSelmer_le`](../../../../New/Congruences/Selmer/Mirror.lean/25-length_dualSelmer_le.md#frag-71c2f98d) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`instance : IsCMField (stepField χ)`](../../Grunwald.lean/10-instance-IsCMField-stepField.md#frag-c3d47276) · `src/Lib/ClassField/Grunwald.lean`
-- [`add_conjGal_mem_evenClasses`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/02-add_conjGal_mem_evenClasses.md#frag-2153ad2b) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
 - [`artinMap_star`](33-artinMap_star.md#frag-4181ea8f)
 - [`IsFrob.conjPlace_conjGal`](35-conjPlace_conjPlace-and-2-more.md#frag-f9449b05)
-- [`mirrorForm_self_eq_zero`](../../../../New/Congruences/Selmer/Mirror.lean/18-mirrorForm_self_eq_zero.md#frag-2bf7897b) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`add_conjGal_mem_evenClasses`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/02-add_conjGal_mem_evenClasses.md#frag-2153ad2b) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
 - [`exists_conj_side_detects`](../../GaloisCohomology/TameSelmerCocycles.lean/12-exists_conj_side_detects.md#frag-5e377751) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
-- [`SelmerDatum.eventually_reduceModPow_idOrConjInv_eq`](../../../../New/Congruences/Selmer/Line.lean/17-SelmerDatum.eventually_reduceModPow_idOrConjInv_eq.md#frag-60a3d302) · `src/New/Congruences/Selmer/Line.lean`
 - [`QZChar.symmetrise`](../../Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada) · `src/Lib/ClassField/Grunwald.lean`
+- [`SelmerDatum.eventually_reduceModPow_idOrConjInv_eq`](../../../../New/Congruences/Selmer/Line.lean/17-SelmerDatum.eventually_reduceModPow_idOrConjInv_eq.md#frag-60a3d302) · `src/New/Congruences/Selmer/Line.lean`
 - [`isOpen_reductionKerInfConj`](../../../../New/Congruences/Selmer/Mirror.lean/06-mem_reductionKerInfConj-and-2-more.md#frag-9885e39b) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`exists_apply_pair_eq_nsmul`](../../../../New/Congruences/Selmer/Mirror.lean/11-exists_apply_pair_eq_nsmul.md#frag-ff5e3a8e) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mirrorForm_self_eq_zero`](../../../../New/Congruences/Selmer/Mirror.lean/18-mirrorForm_self_eq_zero.md#frag-2bf7897b) · `src/New/Congruences/Selmer/Mirror.lean`
 <!-- /frag:links -->
 
 <a id="frag-a2dd4f9f"></a>

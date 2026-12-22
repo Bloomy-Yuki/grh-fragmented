@@ -41,20 +41,20 @@ content_hash: cc2f5f152c0b
 - [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59) · `src/New/UpperBound/Objects/LiftChains.lean`
 
 **Used by:**
-- [`mem_heckeAlgebra`](15-mem_heckeAlgebra.md#frag-357b3b07)
-- [`mem_sphericalAlgebra_of_mem_universalLevelAlgebra`, `mem_sphericalAlgebra`](13-mem_sphericalAlgebra-and-1-more.md#frag-4fa490dc)
 - [`exists_heckeAlgebra_inner_eq_inner_translate`](../EqualMultiplicities.lean/03-exists_heckeAlgebra_inner_eq_inner_translate.md#frag-702ca601) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
-- [`principalHeckeSplit_mem_heckeAlgebra`](18-principalHeckeSplit_mem_heckeAlgebra.md#frag-a59e5845)
-- [`heckeAlgebra`](14-heckeAlgebra.md#frag-cc34bd5b)
 - [`trace_mul_tupleIdem_eq`](../EqualMultiplicities.lean/07-trace_mul_tupleIdem_eq.md#frag-d7f7af86) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`mem_sphericalAlgebra`, `mem_sphericalAlgebra_of_mem_universalLevelAlgebra`](13-mem_sphericalAlgebra-and-1-more.md#frag-f4ded5c0)
+- [`heckeAlgebra`](14-heckeAlgebra.md#frag-cc34bd5b)
+- [`mem_heckeAlgebra`](15-mem_heckeAlgebra.md#frag-357b3b07)
 - [`exists_heckeAlgebra_eq_asAlgebraHom`](16-exists_heckeAlgebra_eq_asAlgebraHom.md#frag-db39a75b)
+- [`principalHeckeSplit_mem_heckeAlgebra`](18-principalHeckeSplit_mem_heckeAlgebra.md#frag-a59e5845)
 <!-- /frag:links -->
 
 <a id="frag-bdf295f6"></a>
 ## 1 · `sphericalAlgebra` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f16a8c6593aa noted=f16a8c6593aa -->

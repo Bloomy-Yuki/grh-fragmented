@@ -43,10 +43,10 @@ content_hash: 8139d1480b85
 - [`decompGroup_le`](../../Places/DecompositionCompletion.lean/37-decompGroup_le.md#frag-1849d7ea) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 
 **Used by:**
-- [`kummer_conj_liftToFixedField`](../SplitPrimeReciprocity.lean/19-kummer_conj_liftToFixedField.md#frag-4856c566) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
-- [`IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_zero`](../SplitPrimeReciprocity.lean/26-IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_z.md#frag-4fe32d2a) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanProjective`](../CocycleCounts.lean/12-New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanPro.md#frag-6ad03e6b) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
 - [`SplitPlaces.liftToSubgroup`](19-SplitPlaces.liftToSubgroup.md#frag-cba3fc81)
+- [`kummer_conj_liftToFixedField`](../SplitPrimeReciprocity.lean/19-kummer_conj_liftToFixedField.md#frag-4856c566) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
+- [`IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_zero`](../SplitPrimeReciprocity.lean/26-IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_z.md#frag-4fe32d2a) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_valuation`](../SplitPrimeReciprocity.lean/27-IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_v.md#frag-e40dfe21) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: 8139d1480b85
 ## 1 · `SplitPlaces.decompGroup_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d9b450b8f974 noted=d9b450b8f974 -->

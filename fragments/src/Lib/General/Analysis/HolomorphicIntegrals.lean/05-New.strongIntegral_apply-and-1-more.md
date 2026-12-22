@@ -41,24 +41,24 @@ content_hash: a5ad736ca5fd
 - [`New.exists_continuousLinearMap_apply_eq_integral`](04-New.exists_continuousLinearMap_apply_eq_integral.md#frag-f926ec2b)
 
 **Used by:**
+- [`mean_coefficient_eq_sum_norm_sq`](../../../DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean/06-mean_coefficient_eq_sum_norm_sq.md#frag-d29e1e73) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`map_integratedRep`](../../../DiscreteSeries/Rigidity/KernelFixes.lean/07-map_integratedRep.md#frag-395f039a) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`exists_integration_by_parts`](../../../DiscreteSeries/Rigidity/KernelFixes.lean/10-exists_integration_by_parts.md#frag-8bacd641) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`New.SiegelWeil.siegel_weil`](../../../SiegelWeil/Formula/WeilRange.lean/16-New.SiegelWeil.siegel_weil.md#frag-b9f90c00) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`isThetaLift_thetaKernel`](../../../Weil/CompactLift/DefiniteThetaLift.lean/07-isThetaLift_thetaKernel.md#frag-614e688c) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`exists_lift`](../../../Weil/Construction/HeisenbergModel.lean/36-exists_lift.md#frag-1794f8e2) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`integral_form_eq_mul_modelInner`](../../../Weil/Construction/HeisenbergModel.lean/37-integral_form_eq_mul_modelInner.md#frag-41977d54) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`map_projOn_eq_integral`](../../../Weil/Construction/VacuumProjections.lean/10-map_projOn_eq_integral.md#frag-23d19eb9) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`Space.exists_eq_subspaceMean`](../../../Weil/DualPair/ShortIsotropicVectors.lean/22-Space.exists_eq_subspaceMean.md#frag-a168ae68) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
+- [`exists_clm_lift`](../../../Weil/DualPair/ThetaLiftConvergence.lean/21-exists_clm_lift.md#frag-f175dda4) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`exists_zeroTerm`](../../../Weil/MixedModel/ZeroTerm.lean/03-exists_zeroTerm.md#frag-870fa522) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`continuous_unfoldStep`](../../../Weil/Periods/ConstantTerm.lean/35-continuous_unfoldStep.md#frag-d8e89edd) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`integral_continuousMap_frameChar_eq_zero`](../../../Weil/Periods/DescentVanishing.lean/38-integral_continuousMap_frameChar_eq_zero.md#frag-32cfc65f) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`New.Exchange.integral_theta_pairWeil_stabilizer_eq_zero`](../../../../New/Determinant/Exchange/NegativeIndices.lean/13-New.Exchange.integral_theta_pairWeil_stabilizer_eq_zero.md#frag-39509f56) · `src/New/Determinant/Exchange/NegativeIndices.lean`
-- [`map_integratedRep`](../../../DiscreteSeries/Rigidity/KernelFixes.lean/07-map_integratedRep.md#frag-395f039a) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`integral_form_eq_mul_modelInner`](../../../Weil/Construction/HeisenbergModel.lean/37-integral_form_eq_mul_modelInner.md#frag-41977d54) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
-- [`isThetaLift_thetaKernel`](../../../Weil/CompactLift/DefiniteThetaLift.lean/07-isThetaLift_thetaKernel.md#frag-614e688c) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
-- [`exists_zeroTerm`](../../../Weil/MixedModel/ZeroTerm.lean/03-exists_zeroTerm.md#frag-870fa522) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`exists_integration_by_parts`](../../../DiscreteSeries/Rigidity/KernelFixes.lean/10-exists_integration_by_parts.md#frag-8bacd641) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`Space.exists_eq_subspaceMean`](../../../Weil/DualPair/ShortIsotropicVectors.lean/22-Space.exists_eq_subspaceMean.md#frag-a168ae68) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 - [`integral_theta_tripleWeil_eq_lift_comp`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/04-integral_theta_tripleWeil_eq_lift_comp.md#frag-a80e8fc3) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`New.SiegelWeil.siegel_weil`](../../../SiegelWeil/Formula/WeilRange.lean/16-New.SiegelWeil.siegel_weil.md#frag-b9f90c00) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`mean_coefficient_eq_sum_norm_sq`](../../../DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean/06-mean_coefficient_eq_sum_norm_sq.md#frag-d29e1e73) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`continuous_unfoldStep`](../../../Weil/Periods/ConstantTerm.lean/35-continuous_unfoldStep.md#frag-d8e89edd) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`exists_clm_lift`](../../../Weil/DualPair/ThetaLiftConvergence.lean/21-exists_clm_lift.md#frag-f175dda4) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`casimir_dsCoeffSmooth`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-64b20e12) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`isAnalyticFamily_of_continuousAt_of_differentiableAt`](10-isAnalyticFamily_of_continuousAt_of_differentiableAt.md#frag-b3d3b684)
 - [`DiscreteSeries.IsAnalyticFamily.analyticAt_integral`](07-DiscreteSeries.IsAnalyticFamily.analyticAt_integral.md#frag-d6d38215)
+- [`isAnalyticFamily_of_continuousAt_of_differentiableAt`](10-isAnalyticFamily_of_continuousAt_of_differentiableAt.md#frag-b3d3b684)
 <!-- /frag:links -->
 
 <a id="frag-2e294b7b"></a>

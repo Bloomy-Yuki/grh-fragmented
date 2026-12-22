@@ -51,7 +51,7 @@ content_hash: 050b7366bfc9
 ## 1 · `eq_zero_of_weightedChain_triangleLift_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2ecd9e100b6f noted=2ecd9e100b6f -->

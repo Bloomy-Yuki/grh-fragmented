@@ -40,18 +40,18 @@ content_hash: 80df87c951cb
 - [`ResiduePlace`](05-ResiduePlace.md#frag-fcf48e6c)
 
 **Used by:**
-- [`mem_fractionGraph_projHom`](23-mem_fractionGraph_projHom.md#frag-4567c8ee)
 - [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-6002022a)
 - [`placeGraph`](16-placeGraph.md#frag-718cb161)
-- [`mem_finiteValueSubring_iff`](22-mem_finiteValueSubring_iff.md#frag-837b75b9)
 - [`placeGraph_map`](17-placeGraph_map.md#frag-e290dc8c)
+- [`mem_finiteValueSubring_iff`](22-mem_finiteValueSubring_iff.md#frag-837b75b9)
+- [`mem_fractionGraph_projHom`](23-mem_fractionGraph_projHom.md#frag-4567c8ee)
 <!-- /frag:links -->
 
 <a id="frag-a4f7a0b3"></a>
 ## 1 · `fractionGraph` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e0d767217f0b noted=e0d767217f0b -->

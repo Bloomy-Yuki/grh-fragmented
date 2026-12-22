@@ -38,18 +38,18 @@ content_hash: 796ef6ddc547
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsAppellHumbert.thetaShift_comm`](21-IsAppellHumbert.thetaShift_comm.md#frag-1e61473b)
 - [`twistedTranslate_comp_mem`](../../../CM/Sigma/ThetaSections.lean/49-twistedTranslate_comp_mem.md#frag-47847633) · `src/Lib/CM/Sigma/ThetaSections.lean`
-- [`IsAppellHumbert.normalizedShift_normalizedShift`](../DimensionFormula.lean/31-IsAppellHumbert.normalizedShift_normalizedShift.md#frag-7c891f16) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
-- [`IsAppellHumbert.thetaShift_mem`](28-IsAppellHumbert.thetaShift_mem.md#frag-94b20bff)
 - [`eq_zero_of_forall_fourierChar_eq_one`](13-eq_zero_of_forall_fourierChar_eq_one.md#frag-c186950f)
+- [`IsAppellHumbert.thetaShift_comm`](21-IsAppellHumbert.thetaShift_comm.md#frag-1e61473b)
+- [`IsAppellHumbert.thetaShift_mem`](28-IsAppellHumbert.thetaShift_mem.md#frag-94b20bff)
+- [`IsAppellHumbert.normalizedShift_normalizedShift`](../DimensionFormula.lean/31-IsAppellHumbert.normalizedShift_normalizedShift.md#frag-7c891f16) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-c64fc033"></a>
 ## 1 · `coe_fourierChar_eq_exp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f7a479061bda noted=f7a479061bda -->

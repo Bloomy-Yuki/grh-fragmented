@@ -47,15 +47,15 @@ content_hash: 2cab15be9a9d
 - [`finHeisenbergOp_mem_finitePart`](../../Construction/VacuumProjections.lean/47-finHeisenbergOp_mem_finitePart.md#frag-2d0b6a93) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
+- [`New.exists_smul_schurCoeffPoly_eq_jointHarmonic`](../DefiniteThetaLift.lean/04-New.exists_smul_schurCoeffPoly_eq_jointHarmonic.md#frag-bae6f4d2) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`dotProduct_schurJet_mulVec`, `eval_schurCoeffPoly`](13-dotProduct_schurJet_mulVec-and-2-more.md#frag-405c0713)
-- [`Parameters.hasConjugateGrowth_schurCoeffPoly`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/33-Parameters.hasConjugateGrowth_schurCoeffPoly.md#frag-5e0976f3) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`realPairWeil_schurCoeffPoly`](14-realPairWeil_schurCoeffPoly.md#frag-d74742dc)
 - [`theta_pairWeil_schurCoeffPoly`](18-theta_pairWeil_schurCoeffPoly.md#frag-5f5579d6)
 - [`thetaKernel`](19-thetaKernel.md#frag-7199e005)
-- [`New.exists_smul_schurCoeffPoly_eq_jointHarmonic`](../DefiniteThetaLift.lean/04-New.exists_smul_schurCoeffPoly_eq_jointHarmonic.md#frag-b0d13fc8) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
-- [`realPairWeil_schurCoeffPoly`](14-realPairWeil_schurCoeffPoly.md#frag-d74742dc)
 - [`fockPoly_eq_schurCoeffPoly`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/17-fockPoly_eq_schurCoeffPoly.md#frag-da50ade5) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`Seesaw.doubleLiftGluing`](../../../../New/UpperBound/Objects/Columns.lean/06-Seesaw.doubleLiftGluing.md#frag-8542a171) · `src/New/UpperBound/Objects/Columns.lean`
+- [`Parameters.hasConjugateGrowth_schurCoeffPoly`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/33-Parameters.hasConjugateGrowth_schurCoeffPoly.md#frag-5e0976f3) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`vacuumProjFinPart_gluedDoubleLiftDatum`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/05-vacuumProjFinPart_gluedDoubleLiftDatum.md#frag-eee71051) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`Seesaw.doubleLiftGluing`](../../../../New/UpperBound/Objects/Columns.lean/06-Seesaw.doubleLiftGluing.md#frag-8542a171) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
 <a id="frag-73c1f9d9"></a>

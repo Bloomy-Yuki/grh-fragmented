@@ -54,7 +54,7 @@ content_hash: 56e235f39dfd
 ## 1 · `densitySum_succ_le_mul_densitySum_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8777e9789ce4 noted=8777e9789ce4 -->

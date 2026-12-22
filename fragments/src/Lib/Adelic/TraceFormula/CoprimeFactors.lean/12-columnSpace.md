@@ -38,19 +38,19 @@ content_hash: 6f6604e3bfc6
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`columnSpace_diagonal`](17-columnSpace_diagonal.md#frag-402ffed9)
-- [`exists_mem_iwasawaSet_semiconjBy`](20-exists_mem_iwasawaSet_semiconjBy.md#frag-6b2f21b0)
-- [`exists_columnSpace_eq_smul_coordProjector`](18-exists_columnSpace_eq_smul_coordProjector.md#frag-7d519166)
-- [`columnSpace_coordProjector_map`](15-columnSpace_coordProjector_map.md#frag-8678ae36)
 - [`columnSpace_eq_smul`](13-columnSpace_eq_smul.md#frag-f8894243)
 - [`mul_eq_of_columnSpace_eq`](14-mul_eq_of_columnSpace_eq.md#frag-f93a15c9)
+- [`columnSpace_coordProjector_map`](15-columnSpace_coordProjector_map.md#frag-8678ae36)
+- [`columnSpace_diagonal`](17-columnSpace_diagonal.md#frag-402ffed9)
+- [`exists_columnSpace_eq_smul_coordProjector`](18-exists_columnSpace_eq_smul_coordProjector.md#frag-95017523)
+- [`exists_mem_iwasawaSet_semiconjBy`](20-exists_mem_iwasawaSet_semiconjBy.md#frag-6b2f21b0)
 <!-- /frag:links -->
 
 <a id="frag-f678965f"></a>
 ## 1 · `columnSpace` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=49ecdaf1cc0d noted=49ecdaf1cc0d -->

@@ -46,7 +46,7 @@ content_hash: 850563f832dd
 ## 1 · `IsNearIsometry.finrank_range_pos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b96eadcd13ef noted=b96eadcd13ef -->

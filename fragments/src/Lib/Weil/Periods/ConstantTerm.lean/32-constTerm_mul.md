@@ -57,7 +57,7 @@ content_hash: 4a24bb471e09
 ## 1 · `constTerm_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe5cd2014e96 noted=fe5cd2014e96 -->

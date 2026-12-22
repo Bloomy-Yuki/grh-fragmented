@@ -41,10 +41,10 @@ content_hash: 1c841c156370
 - [`scalarFin`](03-scalarFin.md#frag-45d9cd0b)
 
 **Used by:**
-- [`filling_fits`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/02-filling_fits.md#frag-2ab1c3ad) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`mem_ramified_of_mem_ramifiedSourceForms`](../../../../New/UpperBound/Divisibility/SetupAtLevel.lean/11-mem_ramified_of_mem_ramifiedSourceForms.md#frag-2b1c5646) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`map_omega`](../GaloisLaw.lean/18-map_omega.md#frag-6ae48ccb) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
 - [`LValueData.commute_algFormRep_scalarFin`](../../../../New/OneLift/HeckeValues/CentralAction.lean/07-LValueData.commute_algFormRep_scalarFin.md#frag-6d6a17f8) · `src/New/OneLift/HeckeValues/CentralAction.lean`
+- [`filling_fits`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/02-filling_fits.md#frag-2ab1c3ad) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`mem_ramified_of_mem_ramifiedSourceForms`](../../../../New/UpperBound/Divisibility/SetupAtLevel.lean/11-mem_ramified_of_mem_ramifiedSourceForms.md#frag-2b1c5646) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`algFormCentralRep`](../../../../New/UpperBound/Size/ShortColumns.lean/13-algFormCentralRep.md#frag-972b40f6) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 1c841c156370
 ## 1 · `Seesaw.commute_scalarFin` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=931458868360 noted=931458868360 -->

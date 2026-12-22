@@ -40,29 +40,29 @@ content_hash: 1266b3eff544
 - [`isChar_monoidHom`](07-IsChar.mul-and-1-more.md#frag-c7f52091)
 
 **Used by:**
-- [`isClassFunction_of_mem_virtualChars`](18-isClassFunction_of_mem_virtualChars.md#frag-08e5856a)
-- [`IsIrreducibleChar.extend_semidirect`](../../../LocalGL/Shintani/CosetRootChoice.lean/11-IsIrreducibleChar.extend_semidirect.md#frag-0c6b9ffd) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
-- [`IsChar.mem_virtualChars`, `isChar_of_mem_virtualChars`](09-isChar_zero-and-6-more.md#frag-0f41534b)
-- [`isIrreducibleChar_and_mem_virtualChars_and_exists_mul`](39-isIrreducibleChar_and_mem_virtualChars_and_exists_mul.md#frag-1a80c5fa)
-- [`Lift.mul`](../../../LocalGL/Shintani/CosetDescent.lean/17-Lift.mul.md#frag-1d955843) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
-- [`induceClassFn_mem_virtualChars`](../../../LocalGL/Shintani/CosetRootChoice.lean/06-induceClassFn_mem_virtualChars.md#frag-2c418a1a) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
-- [`Lift.evalGL_mem_virtualChars`](../../../LocalGL/Shintani/CosetDescent.lean/13-Lift.lift_constOne-and-2-more.md#frag-30aed34a) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
-- [`IsLabel.isIrreducibleChar_labelChar`](../../../LocalGL/Green/LabelCharacters.lean/11-IsLabel.isIrreducibleChar_labelChar.md#frag-30bd3882) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`isChar_of_mem_virtualChars`, `IsChar.mem_virtualChars`](09-isChar_zero-and-6-more.md#frag-2d85b9df)
 - [`IsChar.exists_classInner_eq`](16-IsChar.exists_classInner_eq.md#frag-3c7df94f)
-- [`DescendsTo.induceClassFn_parabolic`](../../../LocalGL/Shintani/CosetDescent.lean/15-DescendsTo.induceClassFn_parabolic.md#frag-4360b538) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
-- [`HasCommonLift`](../../../LocalGL/Shintani/CosetDescent.lean/02-galActionGL-and-5-more.md#frag-5e9b9349) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`comp_mem_virtualChars`](17-comp_mem_virtualChars.md#frag-7dd38ae9)
-- [`lift_brauerLift_pow_of_forall_eq_one`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/09-lift_brauerLift_pow_of_forall_eq_one.md#frag-8d92af93) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`isClassFunction_of_mem_virtualChars`](18-isClassFunction_of_mem_virtualChars.md#frag-08e5856a)
 - [`IsClassFunction.mem_virtualChars`](37-IsClassFunction.mem_virtualChars.md#frag-c222a31d)
+- [`isIrreducibleChar_and_mem_virtualChars_and_exists_mul`](39-isIrreducibleChar_and_mem_virtualChars_and_exists_mul.md#frag-1a80c5fa)
+- [`IsLabel.isIrreducibleChar_labelChar`](../../../LocalGL/Green/LabelCharacters.lean/11-IsLabel.isIrreducibleChar_labelChar.md#frag-30bd3882) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`HasCommonLift`](../../../LocalGL/Shintani/CosetDescent.lean/02-galActionGL-and-5-more.md#frag-5e9b9349) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`Lift.exists_lift_of_descendsTo`](../../../LocalGL/Shintani/CosetDescent.lean/10-Lift.exists_lift_of_descendsTo.md#frag-f1fc3fdc) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`hasCommonLift_of_gal_trivial`](../../../LocalGL/Shintani/CosetDescent.lean/11-hasCommonLift_of_gal_trivial.md#frag-fc2081ee) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`Lift.evalGL_mem_virtualChars`](../../../LocalGL/Shintani/CosetDescent.lean/13-Lift.lift_constOne-and-2-more.md#frag-30aed34a) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`DescendsTo.induceClassFn_parabolic`](../../../LocalGL/Shintani/CosetDescent.lean/15-DescendsTo.induceClassFn_parabolic.md#frag-4360b538) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`Lift.mul`](../../../LocalGL/Shintani/CosetDescent.lean/17-Lift.mul.md#frag-1d955843) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`induceClassFn_mem_virtualChars`](../../../LocalGL/Shintani/CosetRootChoice.lean/06-induceClassFn_mem_virtualChars.md#frag-2c418a1a) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
+- [`IsIrreducibleChar.extend_semidirect`](../../../LocalGL/Shintani/CosetRootChoice.lean/11-IsIrreducibleChar.extend_semidirect.md#frag-0c6b9ffd) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
+- [`lift_brauerLift_pow_of_forall_eq_one`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/09-lift_brauerLift_pow_of_forall_eq_one.md#frag-8d92af93) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-a84b3dc0"></a>
 ## 1 · `virtualChars` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c80fc80aa2c0 noted=c80fc80aa2c0 -->

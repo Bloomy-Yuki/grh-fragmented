@@ -59,7 +59,7 @@ content_hash: a0f095f7436a
 ## 1 · `New.Variety.IsCoefficientSystem` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c18fbfe3e179 noted=c18fbfe3e179 -->

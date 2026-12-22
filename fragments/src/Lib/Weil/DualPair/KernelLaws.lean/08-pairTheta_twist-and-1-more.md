@@ -48,14 +48,14 @@ content_hash: c9657409102e
 
 **Used by:**
 - [`exchange_identity`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/28-exchange_identity.md#frag-d60ac17e) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_mul_stdClassSum_eq_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/24-exists_mul_stdClassSum_eq_integral_modKernel.md#frag-107902ee) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`exists_stdKernel_neg_left`](22-exists_stdKernel_neg_left.md#frag-1a49b2f0)
-- [`modKernel_single_sum_right`](../../../../New/Determinant/Exchange/OneSquare.lean/11-modKernel_single_sum_right.md#frag-557f8530) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`exists_isIntegralMeasure_norm_sq_detPeriod`](../../../../New/Congruences/Selmer/ClassSums.lean/09-exists_isIntegralMeasure_norm_sq_detPeriod.md#frag-55861ca8) · `src/New/Congruences/Selmer/ClassSums.lean`
-- [`exists_mul_stdClassSum_modKernelStdSpace_eq_one`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/06-exists_mul_stdClassSum_modKernelStdSpace_eq_one.md#frag-ae71abce) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`modKernel_single_sum_left`](../../../../New/Determinant/Exchange/OneSquare.lean/10-modKernel_single_sum_left.md#frag-bbcb396a) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`exists_stdClassSum_eq_mul_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/23-exists_stdClassSum_eq_mul_integral_modKernel.md#frag-c44eaca9) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`exists_modKernel_flip_line`](../Flip.lean/20-exists_modKernel_flip_line.md#frag-c648c0b7) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`exists_stdKernel_neg_left`](22-exists_stdKernel_neg_left.md#frag-1a49b2f0)
+- [`exists_isIntegralMeasure_norm_sq_detPeriod`](../../../../New/Congruences/Selmer/ClassSums.lean/09-exists_isIntegralMeasure_norm_sq_detPeriod.md#frag-55861ca8) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`exists_stdClassSum_eq_mul_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/23-exists_stdClassSum_eq_mul_integral_modKernel.md#frag-c44eaca9) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`exists_mul_stdClassSum_eq_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/24-exists_mul_stdClassSum_eq_integral_modKernel.md#frag-107902ee) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`modKernel_single_sum_left`](../../../../New/Determinant/Exchange/OneSquare.lean/10-modKernel_single_sum_left.md#frag-bbcb396a) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`modKernel_single_sum_right`](../../../../New/Determinant/Exchange/OneSquare.lean/11-modKernel_single_sum_right.md#frag-557f8530) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`exists_mul_stdClassSum_modKernelStdSpace_eq_one`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/06-exists_mul_stdClassSum_modKernelStdSpace_eq_one.md#frag-ae71abce) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-79059251"></a>

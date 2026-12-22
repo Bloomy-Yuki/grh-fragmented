@@ -46,10 +46,10 @@ content_hash: 1f94ebd975e7
 - [`targetParameter_eq`](../../../Reduction/Data/LevelAndTwists.lean/11-targetParameter_eq.md#frag-cb3e895b) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
-- [`targetParameter_add_liftWeight_gap`](29-targetParameter_add_liftWeight_gap.md#frag-15df6895)
-- [`gridParam_injective`](37-gridParam_injective.md#frag-1eefeb24)
 - [`hasColumnsBelow_colsPlus`](../../../OneLift/ComparisonOperator/GluingMaps.lean/09-hasColumnsBelow_colsPlus.md#frag-31dd6654) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`targetParameter_add_liftWeight_gap`](29-targetParameter_add_liftWeight_gap.md#frag-15df6895)
 - [`isSeparated_gridCentres`](32-isSeparated_gridCentres.md#frag-cf2f4c05)
+- [`gridParam_injective`](37-gridParam_injective.md#frag-1eefeb24)
 - [`gridSigns_eq_mul_sign`](41-gridSigns_eq_mul_sign.md#frag-f7fe1177)
 <!-- /frag:links -->
 

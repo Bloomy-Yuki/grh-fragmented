@@ -54,8 +54,8 @@ content_hash: c3072df3ac92
 - [`_root_.New.LineBundle.H0.val_eq_zero_of_not_landsIn`](02-_root_.New.LineBundle.H0.isSection_val-and-4-more.md#frag-5c15a3c7)
 
 **Used by:**
-- [`New.ThetaObject.TorusModel.mem_map_span_of_periodic`](../IntegralModel/UniversalFamily.lean/06-New.ThetaObject.TorusModel.mem_map_span_of_periodic.md#frag-456811af) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`exists_section_of_hasThetaCoords`](20-exists_section_of_hasThetaCoords.md#frag-9b02c241)
+- [`New.ThetaObject.TorusModel.mem_map_span_of_periodic`](../IntegralModel/UniversalFamily.lean/06-New.ThetaObject.TorusModel.mem_map_span_of_periodic.md#frag-456811af) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 <!-- /frag:links -->
 
 <a id="frag-9cd91841"></a>

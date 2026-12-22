@@ -54,7 +54,7 @@ content_hash: 8c0b36a4e322
 ## 1 · `IsKolyvaginSystem` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9f0805ad34fa noted=9f0805ad34fa -->

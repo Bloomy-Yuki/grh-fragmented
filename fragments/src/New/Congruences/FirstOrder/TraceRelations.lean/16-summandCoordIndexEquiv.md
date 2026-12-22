@@ -47,7 +47,7 @@ content_hash: c67ac974d7fe
 ## 1 · `summandCoordIndexEquiv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d023377a63a4 noted=d023377a63a4 -->

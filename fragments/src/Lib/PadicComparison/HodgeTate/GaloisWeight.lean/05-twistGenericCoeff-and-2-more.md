@@ -50,8 +50,8 @@ content_hash: 50849e126fa9
 - [`toHodgeTest`](../Map.lean/04-testMap-and-6-more.md#frag-551ddaa1) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 
 **Used by:**
-- [`hodgeTateMap_galois_twist`](07-hodgeTateMap_galois_twist.md#frag-6b082012)
 - [`HodgeTatePair.contractionPow_galTwist`](06-HodgeTatePair.contractionPow_galTwist.md#frag-741b17d5)
+- [`hodgeTateMap_galois_twist`](07-hodgeTateMap_galois_twist.md#frag-6b082012)
 - [`New.Variety.exists_hasHodgeTateWeight`](../PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-f01d5b29) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 <!-- /frag:links -->
 

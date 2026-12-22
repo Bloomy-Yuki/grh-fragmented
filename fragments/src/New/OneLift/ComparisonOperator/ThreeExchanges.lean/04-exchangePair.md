@@ -51,19 +51,19 @@ content_hash: 36349e838aeb
 - [`chiM_hasWeight`](../../../Derivatives/Field/ChosenPlaces.lean/16-chiZero_hasWeight-and-1-more.md#frag-7d4830a3) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 
 **Used by:**
-- [`exists_heckeValueProd_eq_mul_prod_ratio`](../../HeckeValues/TwistedValueHeights.lean/24-exists_heckeValueProd_eq_mul_prod_ratio.md#frag-16a787c3) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`isMainPair_lowerPoint_exchangePair_none`](../../HeckeValues/TwistedValueHeights.lean/21-isMainPair_lowerPoint_exchangePair_none.md#frag-76e478f3) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-8a59476a)
-- [`isRamified_lowerPoint_exchangePair`](../../HeckeValues/TwistedValueHeights.lean/22-isRamified_lowerPoint_exchangePair.md#frag-9a6e7cf1) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`heckeValueProd_eq_mul_prod_ratio_sq`](../../HeckeValues/TwistedValueHeights.lean/23-heckeValueProd_eq_mul_prod_ratio_sq.md#frag-a85b0220) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`heckeValueProd`](05-heckeValueProd.md#frag-e3832ce5)
+- [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-8a59476a)
+- [`isMainPair_lowerPoint_exchangePair_none`](../../HeckeValues/TwistedValueHeights.lean/21-isMainPair_lowerPoint_exchangePair_none.md#frag-76e478f3) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`isRamified_lowerPoint_exchangePair`](../../HeckeValues/TwistedValueHeights.lean/22-isRamified_lowerPoint_exchangePair.md#frag-9a6e7cf1) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`heckeValueProd_eq_mul_prod_ratio_sq`](../../HeckeValues/TwistedValueHeights.lean/23-heckeValueProd_eq_mul_prod_ratio_sq.md#frag-a8cd68c4) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`exists_heckeValueProd_eq_mul_prod_ratio`](../../HeckeValues/TwistedValueHeights.lean/24-exists_heckeValueProd_eq_mul_prod_ratio.md#frag-16a787c3) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-0a7d3e1b"></a>
 ## 1 · `exchangePair` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=baec9de42e9a noted=baec9de42e9a -->

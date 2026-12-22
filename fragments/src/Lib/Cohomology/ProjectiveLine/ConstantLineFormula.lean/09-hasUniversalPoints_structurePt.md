@@ -45,8 +45,8 @@ content_hash: 521edb22cb6d
 - [`locConstCoeff`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`isBijective_restrict_restrictScalars_iff`](../../SmoothBaseChange.lean/06-isBijective_restrict_restrictScalars_iff.md#frag-27a1d264) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [`hasLineFormula_of_lerayHirsch_ne_zero`](14-hasLineFormula_of_lerayHirsch_ne_zero.md#frag-91d68b19)
+- [`isBijective_restrict_restrictScalars_iff`](../../SmoothBaseChange.lean/06-isBijective_restrict_restrictScalars_iff.md#frag-27a1d264) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 <!-- /frag:links -->
 
 <a id="frag-fe337466"></a>

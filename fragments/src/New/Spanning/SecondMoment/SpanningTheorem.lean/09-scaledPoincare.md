@@ -44,19 +44,19 @@ content_hash: 26e747478a6e
 - [`sourceFormCoords`](../../Unfolding/FillingAdmissible.lean/04-sourceFormCoords.md#frag-a5d8780a) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 
 **Used by:**
+- [`hasAmplitudeBlocks_scaledPoincare`](10-hasAmplitudeBlocks_scaledPoincare.md#frag-ac04bba2)
+- [`isNearIsometry_e₀_comp_scaledPoincare`](16-isNearIsometry_e0_comp_scaledPoincare.md#frag-6bd76d6a)
+- [`sum_hilbertSchmidtNorm_scaledPoincare_sq_le`](17-sum_hilbertSchmidtNorm_scaledPoincare_sq_le.md#frag-d562a8fb)
+- [`targetDim_mul_sum_hilbertSchmidtNorm_sq_le`](18-targetDim_mul_sum_hilbertSchmidtNorm_sq_le.md#frag-7d55db2e)
 - [`comap_scaledPoincare_eq_comap_goodPoincare`](20-comap_scaledPoincare_eq_comap_goodPoincare.md#frag-1142d17e)
 - [`isSpread_goodPoincare`](21-isSpread_goodPoincare.md#frag-3408dff8)
-- [`isNearIsometry_e₀_comp_scaledPoincare`](16-isNearIsometry_e0_comp_scaledPoincare.md#frag-6bd76d6a)
-- [`targetDim_mul_sum_hilbertSchmidtNorm_sq_le`](18-targetDim_mul_sum_hilbertSchmidtNorm_sq_le.md#frag-7d55db2e)
-- [`hasAmplitudeBlocks_scaledPoincare`](10-hasAmplitudeBlocks_scaledPoincare.md#frag-ac04bba2)
-- [`sum_hilbertSchmidtNorm_scaledPoincare_sq_le`](17-sum_hilbertSchmidtNorm_scaledPoincare_sq_le.md#frag-d562a8fb)
 <!-- /frag:links -->
 
 <a id="frag-6d78be8c"></a>
 ## 1 · `scaledPoincare` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e032e8896f2d noted=e032e8896f2d -->

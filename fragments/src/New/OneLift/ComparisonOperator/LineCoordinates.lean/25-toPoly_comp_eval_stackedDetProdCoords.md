@@ -58,7 +58,7 @@ content_hash: f3b0157e65cf
 ## 1 · `toPoly_comp_eval_stackedDetProdCoords` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f7a8edc1cf20 noted=f7a8edc1cf20 -->

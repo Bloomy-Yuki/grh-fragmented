@@ -42,15 +42,15 @@ content_hash: 795526e5a446
 - [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`exists_mul_lastPathPeriod_mem_embValRing`](08-exists_mul_lastPathPeriod_mem_embValRing.md#frag-37bb4397)
 - [`liftDenominator_smul_lastPathEdgeDatum_mem_raises`](04-liftDenominator_smul_lastPathEdgeDatum_mem_raises.md#frag-b31ae7f4)
+- [`exists_mul_lastPathPeriod_mem_embValRing`](08-exists_mul_lastPathPeriod_mem_embValRing.md#frag-37bb4397)
 <!-- /frag:links -->
 
 <a id="frag-b21fe219"></a>
 ## 1 · `liftDenominator` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=672b57e54a65 noted=672b57e54a65 -->

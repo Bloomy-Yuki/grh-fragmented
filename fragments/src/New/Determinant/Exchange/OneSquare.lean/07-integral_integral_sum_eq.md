@@ -42,8 +42,8 @@ content_hash: 96810efefbe3
 - [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 
 **Used by:**
-- [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-232a0180)
 - [`integral_integral_sum_downIntegrand`](25-integral_integral_sum_downIntegrand.md#frag-a7fac021)
+- [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-232a0180)
 <!-- /frag:links -->
 
 <a id="frag-4d71772c"></a>

@@ -47,7 +47,7 @@ content_hash: 44c62a706efa
 ## 1 · `IsReductionMod.bijective_rTensor` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=efef0abe1dde noted=efef0abe1dde -->

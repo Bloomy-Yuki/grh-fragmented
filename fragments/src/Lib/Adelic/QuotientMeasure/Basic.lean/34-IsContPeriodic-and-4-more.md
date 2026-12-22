@@ -38,74 +38,74 @@ content_hash: 0a7385712ee6
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsAppellHumbert.exists_injective_to_dual_quotient`](../../../Shimura/ComplexTheta/DimensionFormula.lean/15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-041e1f4d) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
-- [`isContPeriodic_centreCoeff_lineShift`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/23-isContPeriodic_centreCoeff_lineShift.md#frag-0566ab52) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
-- [`mul_quotMean_translate`](../../../General/Analysis/FourierTransforms.lean/08-mul_quotMean_translate.md#frag-13d65d54) · `src/Lib/General/Analysis/FourierTransforms.lean`
-- [`norm_theta_sub_zeroTerm_le`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/06-norm_theta_sub_zeroTerm_le.md#frag-22a40334) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
-- [`quotMean_translate`, `IsContPeriodic.integrable_out`](38-IsContPeriodic.integrable_out-and-1-more.md#frag-2e41a049)
-- [`IsContPeriodic.continuous_out`](37-IsContPeriodic.continuous_out.md#frag-36e75759)
-- [`quotMean_tsum_eq_integral`](42-quotMean_tsum_eq_integral.md#frag-3719ad19)
-- [`isContPeriodic`](../../../Weil/Construction/AdelicRepresentation.lean/29-isContPeriodic.md#frag-3cd4242a) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`zeroTerm_graphSplitting`](../../../SiegelWeil/RallisInner/Doubling.lean/11-zeroTerm_graphSplitting.md#frag-45800bc5) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`average_quotMeasure_eq_quotMean`](41-average_quotMeasure_eq_quotMean.md#frag-51bce845)
-- [`IsDualFamily.quotMean_stdAddChar_mul_integral`](../../Adeles/StrongApproximation.lean/28-IsDualFamily.quotMean_stdAddChar_mul_integral.md#frag-5e6840b9) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
-- [`borderedCentreCoeff_eq_quotMean`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/36-borderedCentreCoeff_eq_quotMean.md#frag-66c3a949) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
-- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`isContPeriodic_pairingIntegrand`](../../../Shimura/ComplexTheta/DimensionFormula.lean/10-isContPeriodic_pairingIntegrand.md#frag-769f0a7e) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
-- [`IsDualFamily.integral_mul_le_of_sum_norm_le`](../../Adeles/StrongApproximation.lean/29-IsDualFamily.integral_mul_le_of_sum_norm_le.md#frag-7c98ea19) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
-- [`integral_add_sub_quotMean_eq_zero`](../../../Weil/Periods/BesselIntegral.lean/11-integral_add_sub_quotMean_eq_zero.md#frag-7e8fb07c) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`exists_sum_normShift_eq_smul`](../../../Shimura/GoodReduction/MultiplicativeNorm.lean/13-exists_sum_normShift_eq_smul.md#frag-91f01d77) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`strong_approximation`](../../Adeles/StrongApproximation.lean/25-strong_approximation.md#frag-94ac736c) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
-- [`integral_besselMeasure_eq_of_mean`](../../../Weil/Periods/BesselIntegral.lean/12-integral_besselMeasure_eq_of_mean.md#frag-960b1d1d) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`quotMean_comp`](40-quotMean_comp.md#frag-9b712ecf)
-- [`Space.subspaceMean_span_range`](../../../Weil/DualPair/ShortIsotropicVectors.lean/19-Space.subspaceMean_span_range.md#frag-9bd86d56) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
-- [`isContPeriodic_radicalCentre`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/03-isContPeriodic_radicalCentre.md#frag-9f1cb013) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
-- [`centreCoeff_eq_mul_of_shiftedMean_eq_smul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/31-centreCoeff_eq_mul_of_shiftedMean_eq_smul.md#frag-9fcbee55) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
-- [`isContPeriodic_mul`](../../../General/Analysis/FourierTransforms.lean/05-apply_ne_zero-and-4-more.md#frag-a66c0be5) · `src/Lib/General/Analysis/FourierTransforms.lean`
+- [`IsDualFamily.quotMean_stdAddChar_mul_integral`](../../Adeles/StrongApproximation.lean/28-IsDualFamily.quotMean_stdAddChar_mul_integral.md#frag-5e6840b9) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
+- [`IsDualFamily.integral_mul_le_of_sum_norm_le`](../../Adeles/StrongApproximation.lean/29-IsDualFamily.integral_mul_le_of_sum_norm_le.md#frag-7c98ea19) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`IsContPeriodic.apply_out_mk`](36-IsContPeriodic.apply_out_mk.md#frag-bec2d76a)
-- [`IsDualFamily`](../../../General/Analysis/FourierTransforms.lean/02-IsDualFamily.md#frag-c8fd4b2c) · `src/Lib/General/Analysis/FourierTransforms.lean`
-- [`isContPeriodic_poincareSeries`](../../../Shimura/GoodReduction/GaussSums.lean/20-isContPeriodic_poincareSeries.md#frag-d0917a6e) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
-- [`isContPeriodic_along_k`](../../../Weil/MixedModel/ZeroTerm.lean/02-isContPeriodic_along_k.md#frag-d7a18b22) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`eq_zero_of_quotMean_mul_eq_zero`](../../../General/Analysis/FourierTransforms.lean/10-eq_zero_of_quotMean_mul_eq_zero.md#frag-e708ff3d) · `src/Lib/General/Analysis/FourierTransforms.lean`
-- [`Space.isContPeriodic_ratPoints`](../../../Weil/DualPair/ShortIsotropicVectors.lean/21-Space.isContPeriodic_ratPoints.md#frag-eb2b8219) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
-- [`constTermAt_smul_k`](../../../SiegelWeil/Tower/ConstantTerm.lean/08-constTermAt_smul_k.md#frag-f43acc0e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`IsContPeriodic.continuous_out`](37-IsContPeriodic.continuous_out.md#frag-36e75759)
+- [`IsContPeriodic.integrable_out`, `quotMean_translate`](38-IsContPeriodic.integrable_out-and-1-more.md#frag-bda0be9d)
 - [`quotMean_quotMean`](39-quotMean_quotMean.md#frag-f6d78e0a)
+- [`quotMean_comp`](40-quotMean_comp.md#frag-9b712ecf)
+- [`average_quotMeasure_eq_quotMean`](41-average_quotMeasure_eq_quotMean.md#frag-51bce845)
+- [`quotMean_tsum_eq_integral`](42-quotMean_tsum_eq_integral.md#frag-3719ad19)
+- [`IsDualFamily`](../../../General/Analysis/FourierTransforms.lean/02-IsDualFamily.md#frag-c8fd4b2c) · `src/Lib/General/Analysis/FourierTransforms.lean`
+- [`isContPeriodic_mul`](../../../General/Analysis/FourierTransforms.lean/05-apply_ne_zero-and-4-more.md#frag-a66c0be5) · `src/Lib/General/Analysis/FourierTransforms.lean`
+- [`mul_quotMean_translate`](../../../General/Analysis/FourierTransforms.lean/08-mul_quotMean_translate.md#frag-13d65d54) · `src/Lib/General/Analysis/FourierTransforms.lean`
 - [`fourier_inversion`](../../../General/Analysis/FourierTransforms.lean/09-fourier_inversion.md#frag-f9b86306) · `src/Lib/General/Analysis/FourierTransforms.lean`
-- [`exists_isThetaFunctional`](../../../Weil/Construction/AdelicRepresentation.lean/35-exists_isThetaFunctional.md#frag-0443393e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`IsThetaFunctional`](../../../Weil/Construction/AdelicRepresentation.lean/25-IsRatInvariant-and-1-more.md#frag-0e4aa9a1) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`pairingMean`](../../../Shimura/ComplexTheta/DimensionFormula.lean/11-pairingMean.md#frag-11fa468b) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
-- [`IsThetaFunctional.comp`](../../../Weil/Construction/AdelicRepresentation.lean/41-IsThetaFunctional.comp.md#frag-13ee3211) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`quotMean_eq_mul_modelInner`](../../../Weil/Construction/AdelicRepresentation.lean/30-quotMean_eq_mul_modelInner.md#frag-1cf63a4e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`IsThetaFunctional.quotMean_eq_one`](../../../Weil/Construction/AdelicRepresentation.lean/26-IsThetaFunctional.isRatInvariant-and-1-more.md#frag-2502b5b8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`Space.exists_norm_sub_subspaceMean_le`](../../../Weil/DualPair/ShortIsotropicVectors.lean/28-Space.exists_norm_sub_subspaceMean_le.md#frag-2b834020) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
-- [`Space.subspaceMean`](../../../Weil/DualPair/ShortIsotropicVectors.lean/18-Space.subspaceMean.md#frag-2e6bab7b) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
-- [`quotMean_eq_ite`](../../../General/Analysis/FourierTransforms.lean/06-quotMean_eq_ite.md#frag-3d393dbb) · `src/Lib/General/Analysis/FourierTransforms.lean`
+- [`eq_zero_of_quotMean_mul_eq_zero`](../../../General/Analysis/FourierTransforms.lean/10-eq_zero_of_quotMean_mul_eq_zero.md#frag-e708ff3d) · `src/Lib/General/Analysis/FourierTransforms.lean`
+- [`isContPeriodic_pairingIntegrand`](../../../Shimura/ComplexTheta/DimensionFormula.lean/10-isContPeriodic_pairingIntegrand.md#frag-769f0a7e) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`IsAppellHumbert.exists_injective_to_dual_quotient`](../../../Shimura/ComplexTheta/DimensionFormula.lean/15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-041e1f4d) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`isContPeriodic_poincareSeries`](../../../Shimura/GoodReduction/GaussSums.lean/20-isContPeriodic_poincareSeries.md#frag-d0917a6e) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`exists_sum_normShift_eq_smul`](../../../Shimura/GoodReduction/MultiplicativeNorm.lean/13-exists_sum_normShift_eq_smul.md#frag-91f01d77) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`zeroTerm_graphSplitting`](../../../SiegelWeil/RallisInner/Doubling.lean/11-zeroTerm_graphSplitting.md#frag-45800bc5) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`isContPeriodic_radicalCentre`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/03-isContPeriodic_radicalCentre.md#frag-9f1cb013) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`isContPeriodic_centreCoeff_lineShift`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/23-isContPeriodic_centreCoeff_lineShift.md#frag-0566ab52) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`centreCoeff_eq_mul_of_shiftedMean_eq_smul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/31-centreCoeff_eq_mul_of_shiftedMean_eq_smul.md#frag-9fcbee55) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`borderedCentreCoeff_eq_quotMean`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/36-borderedCentreCoeff_eq_quotMean.md#frag-66c3a949) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`constTermAt_smul_k`](../../../SiegelWeil/Tower/ConstantTerm.lean/08-constTermAt_smul_k.md#frag-f43acc0e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`isContPeriodic`](../../../Weil/Construction/AdelicRepresentation.lean/29-isContPeriodic.md#frag-3cd4242a) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space.subspaceMean_span_range`](../../../Weil/DualPair/ShortIsotropicVectors.lean/19-Space.subspaceMean_span_range.md#frag-9bd86d56) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
+- [`Space.isContPeriodic_ratPoints`](../../../Weil/DualPair/ShortIsotropicVectors.lean/21-Space.isContPeriodic_ratPoints.md#frag-eb2b8219) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
+- [`isContPeriodic_along_k`](../../../Weil/MixedModel/ZeroTerm.lean/02-isContPeriodic_along_k.md#frag-d7a18b22) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`integral_add_sub_quotMean_eq_zero`](../../../Weil/Periods/BesselIntegral.lean/11-integral_add_sub_quotMean_eq_zero.md#frag-7e8fb07c) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`integral_besselMeasure_eq_of_mean`](../../../Weil/Periods/BesselIntegral.lean/12-integral_besselMeasure_eq_of_mean.md#frag-960b1d1d) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`norm_theta_sub_zeroTerm_le`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/06-norm_theta_sub_zeroTerm_le.md#frag-22a40334) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`IsDualFamily.mul_le_integral_mul_of_le_sum`](../../Adeles/StrongApproximation.lean/30-IsDualFamily.mul_le_integral_mul_of_le_sum.md#frag-4766dbde) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
-- [`exists_theta_identity`](../../../Shimura/GoodReduction/MultiplicativeNorm.lean/16-exists_theta_identity.md#frag-4f7675a6) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`constTerm_mul_of_mem_ratBessel`](../../../Weil/Periods/ConstantTerm.lean/29-constTerm_mul_of_mem_ratBessel.md#frag-5b75e61d) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`quotMean_const`, `quotMean_const_mul`, `norm_quotMean_le`](35-norm_quotMean_le-and-2-more.md#frag-60d51ae2)
-- [`symm_homSource_zeroTerm_eq_integral`](../../../Weil/DualPair/MixedModel.lean/11-symm_homSource_zeroTerm_eq_integral.md#frag-61c4b827) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`norm_quotMean_le`, `quotMean_const_mul`, `quotMean_const`](35-norm_quotMean_le-and-2-more.md#frag-b07e5ef3)
 - [`centreCoeff`](../../Witt/IwasawaDecomposition.lean/18-centreCoeff.md#frag-63156215) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
-- [`zeroTerm_apply`](../../../Weil/MixedModel/ZeroTerm.lean/05-zeroTerm_apply-and-2-more.md#frag-63a78822) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`shiftedMean_rat_add`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/30-shiftedMean_rat_add.md#frag-6ca39a34) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
-- [`tsum_coeff_eq_quotMean`](../../../General/Analysis/FourierTransforms.lean/07-tsum_coeff_eq_quotMean.md#frag-6ebf193a) · `src/Lib/General/Analysis/FourierTransforms.lean`
+- [`quotMean_eq_ite`](../../../General/Analysis/FourierTransforms.lean/06-quotMean_eq_ite.md#frag-3d393dbb) · `src/Lib/General/Analysis/FourierTransforms.lean`
+- [`tsum_coeff_eq_quotMean`](../../../General/Analysis/FourierTransforms.lean/07-tsum_coeff_eq_quotMean.md#frag-f0966a5d) · `src/Lib/General/Analysis/FourierTransforms.lean`
+- [`IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean`](../../../Shimura/ComplexTheta/DimensionFormula.lean/03-IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean.md#frag-db22c1f5) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`pairingMean`](../../../Shimura/ComplexTheta/DimensionFormula.lean/11-pairingMean.md#frag-11fa468b) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`pairingMean_neg`](../../../Shimura/ComplexTheta/DimensionFormula.lean/13-pairingMean_neg.md#frag-7174c8d3) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
-- [`IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean`](../../../Shimura/ComplexTheta/DimensionFormula.lean/03-IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean.md#frag-76b20e4a) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`isSelfAdjoint_quotMean_pow`](../../../Shimura/GoodReduction/GaussSums.lean/23-isSelfAdjoint_quotMean_pow.md#frag-93ea1014) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`exists_theta_identity`](../../../Shimura/GoodReduction/MultiplicativeNorm.lean/16-exists_theta_identity.md#frag-4f7675a6) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`continuous_centreCoeff`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/06-continuous_centreCoeff.md#frag-bf6bb5b2) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`centreCoeff_radicalCentre_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/07-centreCoeff_radicalCentre_mul.md#frag-bdf8fdf7) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`partialMean`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/19-partialMean-and-1-more.md#frag-ae5dc90a) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`continuous_partialMean`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/24-continuous_partialMean.md#frag-fd365f45) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`shiftedMean_rat_add`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/30-shiftedMean_rat_add.md#frag-6ca39a34) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`IsThetaFunctional`](../../../Weil/Construction/AdelicRepresentation.lean/25-IsRatInvariant-and-1-more.md#frag-0e4aa9a1) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`IsThetaFunctional.quotMean_eq_one`](../../../Weil/Construction/AdelicRepresentation.lean/26-IsThetaFunctional.isRatInvariant-and-1-more.md#frag-2502b5b8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`quotMean_eq_mul_modelInner`](../../../Weil/Construction/AdelicRepresentation.lean/30-quotMean_eq_mul_modelInner.md#frag-9e7d3c45) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`hasSum_modelInner`](../../../Weil/Construction/AdelicRepresentation.lean/31-hasSum_modelInner.md#frag-c7141ac4) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`exists_isThetaFunctional`](../../../Weil/Construction/AdelicRepresentation.lean/35-exists_isThetaFunctional.md#frag-0443393e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`exists_eq_apply_smul`](../../../Weil/Construction/AdelicRepresentation.lean/36-exists_eq_apply_smul.md#frag-91dd599f) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`IsThetaFunctional.comp`](../../../Weil/Construction/AdelicRepresentation.lean/41-IsThetaFunctional.comp.md#frag-13ee3211) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`dataInner_eq_quotMean`](../../../Weil/Construction/AdelicRepresentation.lean/49-dataInner_eq_quotMean.md#frag-a8420375) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`symm_homSource_zeroTerm_eq_integral`](../../../Weil/DualPair/MixedModel.lean/11-symm_homSource_zeroTerm_eq_integral.md#frag-61c4b827) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`Space.subspaceMean`](../../../Weil/DualPair/ShortIsotropicVectors.lean/18-Space.subspaceMean.md#frag-2e6bab7b) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
+- [`Space.exists_norm_sub_subspaceMean_le`](../../../Weil/DualPair/ShortIsotropicVectors.lean/28-Space.exists_norm_sub_subspaceMean_le.md#frag-2b834020) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
+- [`exists_zeroTerm`](../../../Weil/MixedModel/ZeroTerm.lean/03-exists_zeroTerm.md#frag-96b1bb00) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`zeroTerm_apply`](../../../Weil/MixedModel/ZeroTerm.lean/05-zeroTerm_apply-and-2-more.md#frag-63a78822) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`hasSum_theta_slice`](../../../Weil/MixedModel/ZeroTerm.lean/25-hasSum_theta_slice.md#frag-c790fd48) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`constTerm`](../../../Weil/Periods/ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-a3054d9a) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`constTerm_congr_rat`](../../../Weil/Periods/ConstantTerm.lean/18-constTerm_congr_rat.md#frag-e50d9074) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`tsum_constTerm_agreesWithStringMap`](../../../Weil/Periods/ConstantTerm.lean/27-tsum_constTerm_agreesWithStringMap.md#frag-8937d89b) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`constTerm_mul_of_mem_ratBessel`](../../../Weil/Periods/ConstantTerm.lean/29-constTerm_mul_of_mem_ratBessel.md#frag-5b75e61d) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`subspaceMean_theta_sub_zeroTerm_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/09-subspaceMean_theta_sub_zeroTerm_eq_zero.md#frag-824b81c4) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/05-DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm.md#frag-832ba33f) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`exists_zeroTerm`](../../../Weil/MixedModel/ZeroTerm.lean/03-exists_zeroTerm.md#frag-870fa522) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`tsum_constTerm_agreesWithStringMap`](../../../Weil/Periods/ConstantTerm.lean/27-tsum_constTerm_agreesWithStringMap.md#frag-8937d89b) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`exists_eq_apply_smul`](../../../Weil/Construction/AdelicRepresentation.lean/36-exists_eq_apply_smul.md#frag-91dd599f) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`isSelfAdjoint_quotMean_pow`](../../../Shimura/GoodReduction/GaussSums.lean/23-isSelfAdjoint_quotMean_pow.md#frag-93ea1014) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
-- [`constTerm`](../../../Weil/Periods/ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-a3054d9a) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`dataInner_eq_quotMean`](../../../Weil/Construction/AdelicRepresentation.lean/49-dataInner_eq_quotMean.md#frag-a8420375) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`partialMean`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/19-partialMean-and-1-more.md#frag-ae5dc90a) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
-- [`centreCoeff_radicalCentre_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/07-centreCoeff_radicalCentre_mul.md#frag-bdf8fdf7) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
-- [`continuous_centreCoeff`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/06-continuous_centreCoeff.md#frag-bf6bb5b2) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
-- [`hasSum_modelInner`](../../../Weil/Construction/AdelicRepresentation.lean/31-hasSum_modelInner.md#frag-c3d34f91) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`hasSum_theta_slice`](../../../Weil/MixedModel/ZeroTerm.lean/25-hasSum_theta_slice.md#frag-c790fd48) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`constTerm_congr_rat`](../../../Weil/Periods/ConstantTerm.lean/18-constTerm_congr_rat.md#frag-e50d9074) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`continuous_partialMean`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/24-continuous_partialMean.md#frag-fd365f45) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-8c95327e"></a>

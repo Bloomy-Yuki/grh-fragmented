@@ -56,7 +56,7 @@ content_hash: 1f808a885c54
 ## 1 · `isAdmissibleCombination_cutSum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=742bc09ec82e noted=742bc09ec82e -->

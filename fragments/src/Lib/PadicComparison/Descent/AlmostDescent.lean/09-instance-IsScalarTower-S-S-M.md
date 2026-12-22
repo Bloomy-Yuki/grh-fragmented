@@ -44,7 +44,7 @@ content_hash: 104949dca54d
 ## 1 · `instance : IsScalarTower S S M` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=724c13de7a32 noted=724c13de7a32 -->

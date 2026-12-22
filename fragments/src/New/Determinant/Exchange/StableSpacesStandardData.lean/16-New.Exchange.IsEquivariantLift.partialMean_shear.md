@@ -51,15 +51,15 @@ content_hash: 7a65febc3b93
 - [`apply_shear`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/22-apply_shear.md#frag-3585d2e2) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 
 **Used by:**
-- [`New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum`](18-New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum.md#frag-6851c794)
 - [`New.Exchange.IsEquivariantLift.exists_linear_partialMean`](17-New.Exchange.IsEquivariantLift.exists_linear_partialMean.md#frag-a28795bc)
+- [`New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum`](18-New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum.md#frag-6851c794)
 <!-- /frag:links -->
 
 <a id="frag-2850abed"></a>
 ## 1 · `New.Exchange.IsEquivariantLift.partialMean_shear` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c346be91ee74 noted=c346be91ee74 -->

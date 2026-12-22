@@ -39,18 +39,18 @@ content_hash: a6bca8d772a0
 - [`New.exists_isHomogeneous_sub_one_dvd_sub`](10-New.exists_isHomogeneous_sub_one_dvd_sub.md#frag-fa25cc75)
 
 **Used by:**
-- [`eq_map_and_flat_of_isCutOut`](../../../Shimura/ThetaModuli/FlatClosure.lean/17-eq_map_and_flat_of_isCutOut.md#frag-1c69b230) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
-- [`New.Variety.exists_fibre_mem_of_isOpenSubfunctor`](../../../Cohomology/PointClass/LinearIndependence.lean/05-New.Variety.exists_fibre_mem_of_isOpenSubfunctor.md#frag-37fccbfc) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`exists_mul_pow_mem_formSpan_of_isSection`](../../Geometry/SerreTheorem.lean/11-exists_mul_pow_mem_formSpan_of_isSection.md#frag-3a139ab0) · `src/Lib/General/Geometry/SerreTheorem.lean`
 - [`New.Variety.injective_aeval_of_isNoetherNormalization`](../../../Cohomology/PointClass/LinearIndependence.lean/04-New.Variety.injective_aeval_of_isNoetherNormalization.md#frag-5f51e5f4) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.exists_fibre_mem_of_isOpenSubfunctor`](../../../Cohomology/PointClass/LinearIndependence.lean/05-New.Variety.exists_fibre_mem_of_isOpenSubfunctor.md#frag-37fccbfc) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`IsCoordsWithUnit.exists_universal_chart`](../../../Cohomology/PointClass/NoetherNormalization.lean/29-IsCoordsWithUnit.exists_universal_chart.md#frag-f2ab8aec) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`exists_mul_pow_mem_formSpan_of_isSection`](../../Geometry/SerreTheorem.lean/11-exists_mul_pow_mem_formSpan_of_isSection.md#frag-3a139ab0) · `src/Lib/General/Geometry/SerreTheorem.lean`
+- [`eq_map_and_flat_of_isCutOut`](../../../Shimura/ThetaModuli/FlatClosure.lean/17-eq_map_and_flat_of_isCutOut.md#frag-1c69b230) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
 <!-- /frag:links -->
 
 <a id="frag-c7838cd7"></a>
 ## 1 · `New.exists_homogenization` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6e7d12747b43 noted=6e7d12747b43 -->

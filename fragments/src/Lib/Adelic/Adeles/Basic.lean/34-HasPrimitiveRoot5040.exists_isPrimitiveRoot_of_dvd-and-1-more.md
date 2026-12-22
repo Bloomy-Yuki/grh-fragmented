@@ -42,19 +42,19 @@ content_hash: 01ea6d20f92a
 - [`star_mul_self_of_isPrimitiveRoot`](33-star_mul_self_of_isPrimitiveRoot.md#frag-b1a20b5b)
 
 **Used by:**
-- [`_root_.New.FinPlace.four_le_q`](../../../SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean/25-_root_.New.FinPlace.four_le_q.md#frag-77b11d19) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
 - [`HasPrimitiveRoot5040.exists_add_star_eq_one_mul_star_eq_two`](35-HasPrimitiveRoot5040.exists_add_star_eq_one_mul_star_eq_two.md#frag-7f6b2486)
-- [`exists_isQuadraticStep`](../../../GaloisRep/Main/QuadraticStep.lean/19-exists_isQuadraticStep.md#frag-16e0a10b) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
-- [`exists_add_star_eq`](../../../SiegelWeil/NeighbourLattices.lean/22-exists_add_star_eq.md#frag-45978c5a) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
+- [`_root_.New.FinPlace.four_le_q`](../../../SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean/25-_root_.New.FinPlace.four_le_q.md#frag-77b11d19) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
 - [`HasPrimitiveRoot5040.exists_mul_self_eq_neg_one_and_mul_star_eq_two`](36-HasPrimitiveRoot5040.exists_mul_self_eq_neg_one_and_mul_star.md#frag-812be00c)
-- [`exists_int_eq_sum_re`](../../../../New/Spanning/RemainingTerms/ColumnLattice.lean/12-exists_int_eq_sum_re.md#frag-848c9c37) · `src/New/Spanning/RemainingTerms/ColumnLattice.lean`
-- [`Filling.exists_fundamental_domain_im_skew`](../../../General/NumberTheory/LatticeCovolumes.lean/27-Filling.exists_fundamental_domain_im_skew.md#frag-9f02ea12) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`HasPrimitiveRoot5040.exists_isUnit_sub_star`](37-HasPrimitiveRoot5040.exists_isUnit_sub_star.md#frag-fbc5a504)
 - [`New.exists_norm_eq_sq_add_sq`](../../Landherr.lean/03-New.exists_norm_eq_sq_add_sq.md#frag-9f373920) · `src/Lib/Adelic/Landherr.lean`
 - [`Core.exists_form_eq_one`](../../Landherr.lean/08-Core.exists_form_eq_one.md#frag-a2e0f250) · `src/Lib/Adelic/Landherr.lean`
+- [`exists_real_twist`](../../../GaloisRep/Main/QuadraticStep.lean/08-exists_real_twist.md#frag-dc7607e1) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
+- [`exists_isQuadraticStep`](../../../GaloisRep/Main/QuadraticStep.lean/19-exists_isQuadraticStep.md#frag-16e0a10b) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
+- [`Filling.exists_fundamental_domain_im_skew`](../../../General/NumberTheory/LatticeCovolumes.lean/27-Filling.exists_fundamental_domain_im_skew.md#frag-9f02ea12) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`exists_add_star_eq`](../../../SiegelWeil/NeighbourLattices.lean/22-exists_add_star_eq.md#frag-45978c5a) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
 - [`exists_unit_mul_zetaInt_sub_real`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/18-exists_unit_mul_zetaInt_sub_real.md#frag-c72c3f16) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`Parameters.exists_mul_star_eq_prime`](../../../../New/Reduction/Data/Existence.lean/13-Parameters.exists_mul_star_eq_prime.md#frag-c9a343c6) · `src/New/Reduction/Data/Existence.lean`
-- [`exists_real_twist`](../../../GaloisRep/Main/QuadraticStep.lean/08-exists_real_twist.md#frag-dc7607e1) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
-- [`HasPrimitiveRoot5040.exists_isUnit_sub_star`](37-HasPrimitiveRoot5040.exists_isUnit_sub_star.md#frag-fbc5a504)
+- [`exists_int_eq_sum_re`](../../../../New/Spanning/RemainingTerms/ColumnLattice.lean/12-exists_int_eq_sum_re.md#frag-848c9c37) · `src/New/Spanning/RemainingTerms/ColumnLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-54f56739"></a>

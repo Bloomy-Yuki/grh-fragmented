@@ -51,11 +51,11 @@ content_hash: 2bb34db62ac6
 - [`multiSeriesRing`](28-multiSeriesRing.md#frag-4926773d)
 - [`exists_mul_eq_one_of_mem_multiSeriesRing`](32-exists_mul_eq_one_of_mem_multiSeriesRing.md#frag-5b722361)
 - [`subst_mem_multiSeriesRing`](36-subst_mem_multiSeriesRing.md#frag-6e6c3e3d)
+- [`rescale_mem_multiSeriesRing`](../../../../New/Derivatives/FormalGroup/Resolution.lean/13-rescale_mem_multiSeriesRing.md#frag-ed12a8c7) · `src/New/Derivatives/FormalGroup/Resolution.lean`
+- [`pderiv_mem_multiSeriesRing`](../../../../New/Derivatives/FormalGroup/Resolution.lean/14-pderiv_mem_multiSeriesRing.md#frag-ada8b40e) · `src/New/Derivatives/FormalGroup/Resolution.lean`
 - [`rescale_mem_range_of_mem_multiSeriesRing`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/14-rescale_mem_range_of_mem_multiSeriesRing.md#frag-7b5b4c45) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`LeastValLE.exists_monomial`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/22-LeastValLE.exists_monomial.md#frag-90a3802c) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
-- [`pderiv_mem_multiSeriesRing`](../../../../New/Derivatives/FormalGroup/Resolution.lean/14-pderiv_mem_multiSeriesRing.md#frag-ada8b40e) · `src/New/Derivatives/FormalGroup/Resolution.lean`
 - [`exists_norm_coeff_le_norm_coeff_prod_pow`](../../../../New/Derivatives/Sharpness/OneCurve.lean/14-exists_norm_coeff_le_norm_coeff_prod_pow.md#frag-b8f609ca) · `src/New/Derivatives/Sharpness/OneCurve.lean`
-- [`rescale_mem_multiSeriesRing`](../../../../New/Derivatives/FormalGroup/Resolution.lean/13-rescale_mem_multiSeriesRing.md#frag-ed12a8c7) · `src/New/Derivatives/FormalGroup/Resolution.lean`
 <!-- /frag:links -->
 
 <a id="frag-2d1af0b0"></a>

@@ -41,17 +41,17 @@ content_hash: 6acd091ed059
 - [`evalAtOne`](10-evalAtOne.md#frag-4950b82e)
 
 **Used by:**
-- [`pow_dvd_pairing_partialAverage_insert_sub`](../AveragingMap.lean/24-pow_dvd_pairing_partialAverage_insert_sub.md#frag-33b98940) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`exists_isAverage`](50-exists_isAverage.md#frag-4b4484c7)
-- [`exists_average_mem_defectConditions_and_dvd_sub`](../AveragingMap.lean/25-exists_average_mem_defectConditions_and_dvd_sub.md#frag-c4577307) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
 - [`partialAverage_univ_mulVec_mem_defectConditions`](../AveragingMap.lean/23-partialAverage_univ_mulVec_mem_defectConditions.md#frag-fe47ae08) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`pow_dvd_pairing_partialAverage_insert_sub`](../AveragingMap.lean/24-pow_dvd_pairing_partialAverage_insert_sub.md#frag-33b98940) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`exists_average_mem_defectConditions_and_dvd_sub`](../AveragingMap.lean/25-exists_average_mem_defectConditions_and_dvd_sub.md#frag-c4577307) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`exists_isAverage`](50-exists_isAverage.md#frag-4b4484c7)
 <!-- /frag:links -->
 
 <a id="frag-75d92545"></a>
 ## 1 · `IsAverage` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d8878ce2b905 noted=d8878ce2b905 -->

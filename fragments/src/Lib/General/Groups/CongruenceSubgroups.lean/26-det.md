@@ -40,24 +40,24 @@ content_hash: da10eb301922
 - [`mem_U`](20-mem_U.md#frag-a5e5dfa5)
 
 **Used by:**
+- [`lintegral_eq_polar`](../../../DiscreteSeries/Bruhat/ComplexPlace.lean/04-lintegral_eq_polar.md#frag-ddd6163d) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
+- [`measurePreserving_floor_block_mulVec`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/44-measurePreserving_floor_block_mulVec.md#frag-79d19c70) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`U.norm_det`](../../LinearAlgebra/HermitianMatrices.lean/18-IsHermitianInvolution.isUnit-and-2-more.md#frag-f2830fa7) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 - [`Gf.finIdeleAbs_det`](../../../Weil/Construction/FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-36a351b9) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`G.det`](../../../Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`modKernel_reindex`](../../../Weil/DualPair/KernelLaws.lean/25-modKernel_reindex.md#frag-7b950482) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`LValueData.centralRep`](../../../../New/OneLift/HeckeValues/CentralAction.lean/02-LValueData.centralRep-and-1-more.md#frag-8edf714b) · `src/New/OneLift/HeckeValues/CentralAction.lean`
+- [`LValueData.coe_centralRep_apply`](../../../../New/OneLift/HeckeValues/CentralAction.lean/03-LValueData.coe_centralRep_apply-and-1-more.md#frag-afec9155) · `src/New/OneLift/HeckeValues/CentralAction.lean`
 - [`LValueData.normalizedCentralOp_kernelForm`](../../../../New/OneLift/HeckeValues/CentralAction.lean/05-LValueData.normalizedCentralOp_kernelForm.md#frag-413cc88e) · `src/New/OneLift/HeckeValues/CentralAction.lean`
 - [`LValueData.normalizedCentralOp_inv_mem_integralForms`](../../../../New/OneLift/HeckeValues/CentralAction.lean/11-LValueData.normalizedCentralOp_inv_mem_integralForms.md#frag-64b7c5ec) · `src/New/OneLift/HeckeValues/CentralAction.lean`
 - [`_root_.New.exists_norm_le_norm_twisted_classSum`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/03-_root_.New.exists_norm_le_norm_twisted_classSum.md#frag-67a5281f) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`measurePreserving_floor_block_mulVec`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/44-measurePreserving_floor_block_mulVec.md#frag-79d19c70) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`modKernel_reindex`](../../../Weil/DualPair/KernelLaws.lean/25-modKernel_reindex.md#frag-7b950482) · `src/Lib/Weil/DualPair/KernelLaws.lean`
-- [`G.det`](../../../Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`LValueData.centralRep`](../../../../New/OneLift/HeckeValues/CentralAction.lean/02-LValueData.centralRep-and-1-more.md#frag-8edf714b) · `src/New/OneLift/HeckeValues/CentralAction.lean`
-- [`LValueData.coe_centralRep_apply`](../../../../New/OneLift/HeckeValues/CentralAction.lean/03-LValueData.coe_centralRep_apply-and-1-more.md#frag-afec9155) · `src/New/OneLift/HeckeValues/CentralAction.lean`
-- [`lintegral_eq_polar`](../../../DiscreteSeries/Bruhat/ComplexPlace.lean/04-lintegral_eq_polar.md#frag-ddd6163d) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
-- [`U.norm_det`](../../LinearAlgebra/HermitianMatrices.lean/18-IsHermitianInvolution.isUnit-and-2-more.md#frag-f2830fa7) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 <!-- /frag:links -->
 
 <a id="frag-6650319c"></a>
 ## 1 · `det` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=39f9db4d4598 noted=39f9db4d4598 -->

@@ -41,17 +41,17 @@ content_hash: e5ce1baf9b2d
 - [`exists_isGreatest_norm_deriv`](08-exists_isGreatest_norm_deriv.md#frag-f18187fb)
 
 **Used by:**
-- [`maxDerivNorm_add_le`](16-maxDerivNorm_add_le.md#frag-2bbfc220)
 - [`maxDerivNorm_nonneg`](11-maxDerivNorm_nonneg.md#frag-b4456829)
-- [`pow_le_maxDerivNorm_of_eq_primeNorm_pow`](19-pow_le_maxDerivNorm_of_eq_primeNorm_pow.md#frag-cbc1e526)
 - [`maxDerivNorm_zero`](13-maxDerivNorm_le_one-and-1-more.md#frag-ef6b78ea)
+- [`maxDerivNorm_add_le`](16-maxDerivNorm_add_le.md#frag-2bbfc220)
+- [`pow_le_maxDerivNorm_of_eq_primeNorm_pow`](19-pow_le_maxDerivNorm_of_eq_primeNorm_pow.md#frag-cbc1e526)
 <!-- /frag:links -->
 
 <a id="frag-91a0dfc7"></a>
 ## 1 · `norm_deriv_le_maxDerivNorm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=446e52c27d03 noted=446e52c27d03 -->

@@ -41,31 +41,31 @@ content_hash: 69b0409b41c6
 - [`isGroupBaseChange_counit`](../../AbelianScheme/Pairings.lean/06-isGroupBaseChange_counit.md#frag-220c984b) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 
 **Used by:**
-- [`ThetaObject.pointOf`](../../IntegralModel/UniversalFamily.lean/12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-02d6c94b) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`comp_toFamily`](13-comp_toFamily.md#frag-0bcbec01)
-- [`isGroupBaseChange`](14-isGroupBaseChange.md#frag-1b2a6899)
+- [`exists_isLieLine`](../../CongruenceRelation/KernelReduction.lean/10-exists_isLieLine.md#frag-f34159b7) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 - [`AgreeModEps`](../../Deformation/TangentBound.lean/02-AgreeModEps.md#frag-1f99da12) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`isProjEmbedding`](07-isProjEmbedding.md#frag-27afe01b)
-- [`levelPoints`](08-levelPoints.md#frag-2f50dd9c)
-- [`thetaConstants`](27-HasSpanningCoords-and-1-more.md#frag-4f131e68)
-- [`exists_torusModel`](../../Uniformisation/ModelExists.lean/11-exists_torusModel.md#frag-6ec621c1) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
-- [`levelPoints_comp_toFamily`](09-levelPoints_comp_toFamily.md#frag-7e96d0dc)
-- [`hasClassLaws`](10-hasClassLaws.md#frag-828fb5ac)
-- [`isThetaStructure`](28-isThetaStructure.md#frag-884c54ab)
-- [`levelPoints_eq_pullSection`](16-levelPoints_eq_pullSection.md#frag-973bfa59)
-- [`isDenseFamily_datumPoint`](../../IntegralModel/UniversalFamily.lean/32-isDenseFamily_datumPoint.md#frag-a3154960) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`schemeMap`](12-IsPullbackAlong-and-1-more.md#frag-ac16edf1)
 - [`drinfeld_lift`](../../Deformation/TangentBound.lean/06-drinfeld_lift.md#frag-b5f56e69) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`UniversalFamily.isHolomorphicImmersionAt_datumPoint`](../../IntegralModel/BallImmersion.lean/07-UniversalFamily.isHolomorphicImmersionAt_datumPoint.md#frag-b99d9269) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`ThetaObject.pointOf`](../../IntegralModel/UniversalFamily.lean/12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-02d6c94b) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`isDenseFamily_datumPoint`](../../IntegralModel/UniversalFamily.lean/32-isDenseFamily_datumPoint.md#frag-a3154960) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`isProjEmbedding`](07-isProjEmbedding.md#frag-27afe01b)
+- [`levelPoints`](08-levelPoints.md#frag-2f50dd9c)
+- [`levelPoints_comp_toFamily`](09-levelPoints_comp_toFamily.md#frag-7e96d0dc)
+- [`hasClassLaws`](10-hasClassLaws.md#frag-828fb5ac)
+- [`schemeMap`](12-IsPullbackAlong-and-1-more.md#frag-ac16edf1)
+- [`comp_toFamily`](13-comp_toFamily.md#frag-0bcbec01)
+- [`isGroupBaseChange`](14-isGroupBaseChange.md#frag-1b2a6899)
+- [`levelPoints_eq_pullSection`](16-levelPoints_eq_pullSection.md#frag-973bfa59)
 - [`exists_isTangentLog`](23-exists_isTangentLog.md#frag-cab1a2f0)
-- [`exists_isLieLine`](../../CongruenceRelation/KernelReduction.lean/10-exists_isLieLine.md#frag-f34159b7) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`thetaConstants`](27-HasSpanningCoords-and-1-more.md#frag-4f131e68)
+- [`isThetaStructure`](28-isThetaStructure.md#frag-884c54ab)
+- [`exists_torusModel`](../../Uniformisation/ModelExists.lean/11-exists_torusModel.md#frag-6ec621c1) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 <!-- /frag:links -->
 
 <a id="frag-5a5662c8"></a>
 ## 1 · `isGroupBaseChange` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d1e5c3c51909 noted=d1e5c3c51909 -->

@@ -39,18 +39,18 @@ content_hash: c36551f59ae8
 - [`root_pow_card_pow_eq_self_iff`, `pow_pred_eq_one_iff`](../../../General/NumberTheory/FrobeniusOrbits.lean/09-pow_pred_eq_one_iff-and-2-more.md#frag-8b1108de) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
 
 **Used by:**
+- [`evalGL_labelChar_mul_det`](../LabelCharacters.lean/23-evalGL_labelChar_mul_det.md#frag-b23176d0) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`rankPart_greenCuspidal_pow`](21-rankPart_greenCuspidal_pow.md#frag-1fb780bb)
-- [`IsPrimitivePolynomial.two_le_card_pow`](../../../../New/UpperBound/Objects/LabelsAndIndexTypes.lean/03-IsPrimitivePolynomial.two_le_card_pow.md#frag-3d7c4605) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`conj_thetaChar_prod_eq_prod_conj_thetaChar`](../../Shintani/LiftingGreenCharacters.lean/07-conj_thetaChar_prod_eq_prod_conj_thetaChar.md#frag-91c97548) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`New.totient_le_mul_card_isPrimitivePolynomial`](../../../../New/Spanning/MainTerm/BadTypes.lean/03-New.totient_le_mul_card_isPrimitivePolynomial.md#frag-93c75eea) · `src/New/Spanning/MainTerm/BadTypes.lean`
-- [`evalGL_labelChar_mul_det`](../LabelCharacters.lean/23-evalGL_labelChar_mul_det.md#frag-b23176d0) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`IsPrimitivePolynomial.two_le_card_pow`](../../../../New/UpperBound/Objects/LabelsAndIndexTypes.lean/03-IsPrimitivePolynomial.two_le_card_pow.md#frag-3d7c4605) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 <!-- /frag:links -->
 
 <a id="frag-99d5893f"></a>
 ## 1 · `root_pow_card_pow_pred_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3f398971c93e noted=3f398971c93e -->

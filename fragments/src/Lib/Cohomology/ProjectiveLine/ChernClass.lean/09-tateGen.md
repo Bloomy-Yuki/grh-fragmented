@@ -44,21 +44,21 @@ content_hash: 5f1f3c7c8baa
 - [`compatibleRootsOfUnity_ofAdd_one`](08-compatibleRootsOfUnity_ofAdd_one-and-1-more.md#frag-bb95e2e0)
 
 **Used by:**
-- [`hasLineFormula_of_isTodaCancellation`](../TiltedLineFormula.lean/20-hasLineFormula_of_isTodaCancellation.md#frag-0577e243) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`isPrimitiveRoot_tateRoot_tateGen`](12-isPrimitiveRoot_tateRoot_tateGen.md#frag-0b534060)
-- [`TorsionCoeff.tateAction_comm`](17-TorsionCoeff.tateAction_comm.md#frag-24bb951e)
-- [`TorsionCoeff.pullbackAlong_tensorPoint_comp_tateAction`](16-TorsionCoeff.pullbackAlong_tensorPoint_comp_tateAction.md#frag-4846fde8)
-- [`isCohomEquiv_tensorPoint_tateGen`](13-isCohomEquiv_tensorPoint_tateGen.md#frag-7081b851)
-- [`exists_isTodaCancellation_etaClass`](../TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-904cf6bb) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`exists_isTodaCancellation_etaClass_of_squares`](../TiltedLineFormula.lean/22-exists_isTodaCancellation_etaClass_of_squares.md#frag-a8a5a4b1) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`isPrimitiveRoot_tateRoot_tateGen`](12-isPrimitiveRoot_tateRoot_tateGen.md#frag-b0330e14)
+- [`isCohomEquiv_tensorPoint_tateGen`](13-isCohomEquiv_tensorPoint_tateGen.md#frag-c7315a7b)
 - [`TorsionCoeff.pullbackAlong_tensorPoint_tateAction`](15-TorsionCoeff.pullbackAlong_tensorPoint_tateAction.md#frag-d9152056)
+- [`TorsionCoeff.pullbackAlong_tensorPoint_comp_tateAction`](16-TorsionCoeff.pullbackAlong_tensorPoint_comp_tateAction.md#frag-4846fde8)
+- [`TorsionCoeff.tateAction_comm`](17-TorsionCoeff.tateAction_comm.md#frag-24bb951e)
+- [`hasLineFormula_of_isTodaCancellation`](../TiltedLineFormula.lean/20-hasLineFormula_of_isTodaCancellation.md#frag-0577e243) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`exists_isTodaCancellation_etaClass_of_squares`](../TiltedLineFormula.lean/22-exists_isTodaCancellation_etaClass_of_squares.md#frag-a8a5a4b1) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`exists_isTodaCancellation_etaClass`](../TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-dae84570) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-e39b790e"></a>
 ## 1 · `tateGen` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6128b02c5661 noted=6128b02c5661 -->

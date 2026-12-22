@@ -60,6 +60,7 @@ content_hash: 1b169ed2a980
 - [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`exists_local_hecke_element`](03-exists_local_hecke_element.md#frag-9762b3d0)
 - [`residuePreimage`](../../../LocalGL/Iwahori/ParahoricStructure.lean/07-residuePreimage.md#frag-af9025e6) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`iwahoriHeckeHom`](../../../LocalGL/Iwahori/ParahoricStructure.lean/27-iwahoriHeckeHom.md#frag-18ff1570) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`commute_conjAtSplit`](../../HeckeTower/Model.lean/06-commute_conjAtSplit.md#frag-2cd122ec) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`spanOn.mul`](../../HeckeTower/HeckeData.lean/09-spanOn.mul.md#frag-ea43f69a) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
@@ -165,7 +166,7 @@ TODO(agent): one line saying what this block is.
     simp [z, dualComponent, invTransposeGL, Equiv.symm, Units.ext_iff, Matrix.map_natCast,
       map_zero]
 ```
-<sub>`frag:85156a80` · L271–323 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`smoothVectorRep`](../../../LocalGL/Iwahori/ParahoricStructure.lean/31-smoothVectors-and-3-more.md#frag-0bf9d7eb), [`conjAtSplit`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`exists_iwahoriHeckeHom_injective`](../../../LocalGL/Iwahori/QuadraticRelation.lean/13-exists_iwahoriHeckeHom_injective.md#frag-b70ddfab), [`v_uniformizer`](../../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87), [`exists_forall_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/53-exists_forall_mul_mem_O.md#frag-149567a6), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +16 more</sub>
+<sub>`frag:85156a80` · L271–323 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`smoothVectorRep`](../../../LocalGL/Iwahori/ParahoricStructure.lean/31-smoothVectors-and-3-more.md#frag-0bf9d7eb), [`conjAtSplit`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`exists_iwahoriHeckeHom_injective`](../../../LocalGL/Iwahori/QuadraticRelation.lean/13-exists_iwahoriHeckeHom_injective.md#frag-b70ddfab), [`v_uniformizer`](../../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87), [`exists_forall_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/53-exists_forall_mul_mem_O.md#frag-149567a6), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

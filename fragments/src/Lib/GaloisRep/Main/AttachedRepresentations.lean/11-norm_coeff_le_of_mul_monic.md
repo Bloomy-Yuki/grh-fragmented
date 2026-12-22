@@ -39,8 +39,8 @@ content_hash: 72c6e813083e
 
 **Used by:**
 - [`New.GaloisRep.Attached.of_trace_sub`](../AllRanks.lean/08-New.GaloisRep.Attached.of_trace_sub.md#frag-4f75d403) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`exists_integral_multiple_eval_one`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/07-exists_integral_multiple_eval_one.md#frag-74c50569) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 - [`norm_coeff_lt_one_of_mul_monic`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/05-norm_coeff_lt_one_of_mul_monic.md#frag-d528cbec) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
+- [`exists_integral_multiple_eval_one`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/07-exists_integral_multiple_eval_one.md#frag-74c50569) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 <!-- /frag:links -->
 
 <a id="frag-bdf60704"></a>

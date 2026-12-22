@@ -46,8 +46,8 @@ content_hash: 1cd7a11b34c6
 
 **Used by:**
 - [`translatedBlockFn_leftMul`](53-translatedBlockFn_leftMul.md#frag-8a74f4c3)
-- [`translatedBlockFn_eq_one_of_hasIntegralBlockRatio`](59-translatedBlockFn_eq_one_of_hasIntegralBlockRatio.md#frag-99b3dc95)
 - [`exists_leftMul_eq_of_translatedBlockFn_ne_zero`](54-exists_leftMul_eq_of_translatedBlockFn_ne_zero.md#frag-d48a33dc)
+- [`translatedBlockFn_eq_one_of_hasIntegralBlockRatio`](59-translatedBlockFn_eq_one_of_hasIntegralBlockRatio.md#frag-99b3dc95)
 <!-- /frag:links -->
 
 <a id="frag-947bd828"></a>

@@ -35,16 +35,15 @@ content_hash: 591a68b68c2e
 <!-- frag:links -->
 **Source:** [`src/New/Determinant/Exchange/MatchingPartners.lean` L2–55](../../../../../../src/New/Determinant/Exchange/MatchingPartners.lean#L2-L55) · **File overview:** [MatchingPartners.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/SiegelWeil/Tower/LineGaussSums.lean`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-956de208"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2bac116be856 noted=2bac116be856 -->
@@ -55,10 +54,7 @@ import Lib.SiegelWeil.Tower.LineGaussSums
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-f88a2a6c"></a>

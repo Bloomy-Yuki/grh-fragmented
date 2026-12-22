@@ -54,7 +54,7 @@ content_hash: f9896bcf5923
 ## 1 · `nonempty_infinitePlace_equiv_chosenPlace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f1abacbfc157 noted=f1abacbfc157 -->

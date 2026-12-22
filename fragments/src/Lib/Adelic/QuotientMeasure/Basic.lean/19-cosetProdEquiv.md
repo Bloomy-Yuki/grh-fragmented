@@ -38,7 +38,7 @@ content_hash: c463a6bad93c
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`cosetProdEquiv_symm_apply_fst`, `cosetProdEquiv_symm_apply_snd`, `cosetProdEquiv_apply`](20-cosetProdEquiv_apply-and-2-more.md#frag-4f0d4f9a)
+- [`cosetProdEquiv_apply`, `cosetProdEquiv_symm_apply_fst`, `cosetProdEquiv_symm_apply_snd`](20-cosetProdEquiv_apply-and-2-more.md#frag-edd4385b)
 - [`exists_levelSpace_tsum_cutBessel_eq`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/28-exists_levelSpace_tsum_cutBessel_eq.md#frag-f354123d) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 <!-- /frag:links -->
 
@@ -46,7 +46,7 @@ content_hash: c463a6bad93c
 ## 1 · `cosetProdEquiv` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4314475962d3 noted=4314475962d3 -->

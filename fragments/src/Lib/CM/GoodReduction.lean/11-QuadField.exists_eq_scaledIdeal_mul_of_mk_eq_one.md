@@ -49,7 +49,7 @@ content_hash: 0593d9e88046
 ## 1 · `QuadField.exists_eq_scaledIdeal_mul_of_mk_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=69d306b92c28 noted=69d306b92c28 -->

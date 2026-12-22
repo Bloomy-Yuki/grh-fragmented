@@ -51,8 +51,8 @@ content_hash: 194f574f9086
 
 **Used by:**
 - [`stringSum_mem_latticePlus_iff`](18-stringSum_mem_latticePlus_iff.md#frag-004d7660)
-- [`exists_place_generates_of_notMem_latticeMinus`](22-exists_place_generates_of_notMem_latticeMinus.md#frag-04f895d1)
 - [`exists_pole_of_notMem_latticeMinus`](20-exists_pole_of_notMem_latticeMinus.md#frag-ee2254d8)
+- [`exists_place_generates_of_notMem_latticeMinus`](22-exists_place_generates_of_notMem_latticeMinus.md#frag-04f895d1)
 <!-- /frag:links -->
 
 <a id="frag-6cbd8543"></a>

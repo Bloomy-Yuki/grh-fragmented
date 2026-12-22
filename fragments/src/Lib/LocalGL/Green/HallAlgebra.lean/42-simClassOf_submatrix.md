@@ -40,17 +40,17 @@ content_hash: 5723d27adc1c
 - [`simClassOf_eq_of_equiv`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-070f6819)
 
 **Used by:**
-- [`classInner_evalGL_prod`](44-classInner_evalGL_prod.md#frag-446b8249)
-- [`descendsTo_comp_reindexGL`](../../Shintani/CosetDescent.lean/04-descendsTo_comp_reindexGL.md#frag-9ed3fb9d) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`simClassOf_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/04-simClassOf_radicalHom.md#frag-ce230c13) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
 - [`HasParahoricType.hasProductLabel`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/13-HasParahoricType.hasProductLabel.md#frag-f724eb0f) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`classInner_evalGL_prod`](44-classInner_evalGL_prod.md#frag-446b8249)
+- [`descendsTo_comp_reindexGL`](../../Shintani/CosetDescent.lean/04-descendsTo_comp_reindexGL.md#frag-9ed3fb9d) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 <!-- /frag:links -->
 
 <a id="frag-a92155e0"></a>
 ## 1 · `simClassOf_submatrix` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=06230e47f942 noted=06230e47f942 -->

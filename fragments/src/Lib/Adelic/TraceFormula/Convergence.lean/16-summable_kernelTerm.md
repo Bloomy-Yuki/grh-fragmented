@@ -54,7 +54,7 @@ content_hash: a40571160942
 ## 1 · `summable_kernelTerm` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=59b72fdf649f noted=59b72fdf649f -->

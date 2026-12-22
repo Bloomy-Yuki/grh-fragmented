@@ -52,8 +52,8 @@ content_hash: f222b59ea38b
 - [`_root_.New.mulVec_finVec`](../../../../Lib/Weil/Construction/VacuumProjections.lean/08-exists_rho_integrated_eq-and-4-more.md#frag-6716b653) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
-- [`exists_zeroTermFin_finHeisenbergOp_add`](17-exists_zeroTermFin_finHeisenbergOp_add.md#frag-0440a1b7)
 - [`exists_sub_orthogonal_of_zeroTermFin_ne_zero`](09-exists_sub_orthogonal_of_zeroTermFin_ne_zero.md#frag-27c07f97)
+- [`exists_zeroTermFin_finHeisenbergOp_add`](17-exists_zeroTermFin_finHeisenbergOp_add.md#frag-0440a1b7)
 - [`finHeisenbergOp_zeroTermFin_vacElem`](19-finHeisenbergOp_zeroTermFin_vacElem.md#frag-e63d24a6)
 <!-- /frag:links -->
 

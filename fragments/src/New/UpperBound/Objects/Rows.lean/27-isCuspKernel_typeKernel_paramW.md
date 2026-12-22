@@ -49,16 +49,16 @@ content_hash: cf24c810b586
 - [`card_rowIndex`](../LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 
 **Used by:**
+- [`goodForms_mem_rapidOfLevel`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/31-goodForms_mem_rapidOfLevel.md#frag-a1f2b93c) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`filling_fits`](../../../Spanning/Unfolding/FillingAdmissible.lean/02-filling_fits.md#frag-2ab1c3ad) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`instance {V : Space D.E D.RowIndex s} : Module.Finite ℂ (D.…`](28-instance-V-Space-D.E-D.RowIndex-s-Module.Finite-C-D.md#frag-65164805)
-- [`goodForms_mem_rapidOfLevel`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/31-goodForms_mem_rapidOfLevel.md#frag-a1f2b93c) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-ce1d13af"></a>
 ## 1 · `isCuspKernel_typeKernel_paramW` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=18495444d439 noted=18495444d439 -->

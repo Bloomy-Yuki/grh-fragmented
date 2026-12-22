@@ -52,7 +52,7 @@ content_hash: d6a54467eea0
 ## 1 · `HasDivisibleSelmerLengthLe.mono` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a36c1465e223 noted=a36c1465e223 -->

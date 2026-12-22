@@ -42,15 +42,15 @@ content_hash: 4485d5e8672b
 - [`star_dotProduct_apply`](02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-07d4cedf)
 
 **Used by:**
-- [`MapsNeighbour.of_polarResidue_eq`](26-MapsNeighbour.of_polarResidue_eq.md#frag-727a2e41)
 - [`IsNeighbourVector.polarResidue_dot_sub_mem`](25-IsNeighbourVector.polarResidue_dot_sub_mem.md#frag-9a52e88f)
+- [`MapsNeighbour.of_polarResidue_eq`](26-MapsNeighbour.of_polarResidue_eq.md#frag-727a2e41)
 <!-- /frag:links -->
 
 <a id="frag-c964aaee"></a>
 ## 1 · `IsNeighbourVector.star_dotProduct_sub_eq_zero_of_ne` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=15761d07f8a8 noted=15761d07f8a8 -->

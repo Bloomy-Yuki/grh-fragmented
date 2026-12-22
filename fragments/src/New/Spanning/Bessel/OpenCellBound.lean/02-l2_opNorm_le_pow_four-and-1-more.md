@@ -44,8 +44,8 @@ content_hash: 01b362e9f3ed
 - [`oneSubNormSqInvCorner`](../GramSection.lean/02-invCorner-and-2-more.md#frag-1de74ea5) · `src/New/Spanning/Bessel/GramSection.lean`
 
 **Used by:**
-- [`New.gramDiscReal_le_pow`](09-New.gramDiscReal_le_pow.md#frag-2cad5b70)
 - [`isBoundedInCell_of_inv_le_gramDiscReal`](03-isBoundedInCell_of_inv_le_gramDiscReal.md#frag-56bda308)
+- [`New.gramDiscReal_le_pow`](09-New.gramDiscReal_le_pow.md#frag-2cad5b70)
 <!-- /frag:links -->
 
 <a id="frag-f209473a"></a>

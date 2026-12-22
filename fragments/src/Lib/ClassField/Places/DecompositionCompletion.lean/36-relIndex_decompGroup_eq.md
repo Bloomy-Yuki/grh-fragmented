@@ -49,7 +49,7 @@ content_hash: a8a5ed49fb7e
 ## 1 · `relIndex_decompGroup_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=25270bc3c3a9 noted=25270bc3c3a9 -->

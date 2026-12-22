@@ -51,7 +51,7 @@ content_hash: 7f74b05bcf3a
 ## 1 · `_root_.New.IsCentralProj.isSymmetricProjection` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4fe0c987db06 noted=4fe0c987db06 -->

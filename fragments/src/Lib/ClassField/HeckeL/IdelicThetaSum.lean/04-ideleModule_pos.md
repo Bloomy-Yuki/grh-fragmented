@@ -40,9 +40,9 @@ content_hash: 06a467236f20
 - [`ideleAbs_pos`](../../../Adelic/Adeles/IdeleModulus.lean/03-ideleAbs_apply-and-4-more.md#frag-db25e654) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 
 **Used by:**
+- [`exists_idele_character`](../ContinuationAtOne.lean/17-exists_idele_character.md#frag-78f4c401) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
 - [`exists_radius_tent_integral_ne_zero`](../ContinuationAtOne.lean/18-exists_radius_tent_integral_ne_zero.md#frag-06ed2a85) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
 - [`exists_analyticAt_one_mul_eulerProd`](../ContinuationAtOne.lean/26-exists_analyticAt_one_mul_eulerProd.md#frag-0bbab9b6) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
-- [`exists_idele_character`](../ContinuationAtOne.lean/17-exists_idele_character.md#frag-78f4c401) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
 <!-- /frag:links -->
 
 <a id="frag-a7420d52"></a>

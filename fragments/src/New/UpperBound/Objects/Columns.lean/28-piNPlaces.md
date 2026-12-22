@@ -41,67 +41,67 @@ content_hash: 59be7bb56789
 - [`piN_ne_zero`](27-piN_ne_zero.md#frag-c2d6e38e)
 
 **Used by:**
-- [`mem_levelX`](../../Size/ShortColumns.lean/20-mem_levelX.md#frag-010d1e9f) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`scalarFin_scalingGenerator_mem_chosenLevel`, `scalarFin_scalingGenerator_mem_maxCompactAt`](../../Size/ShortColumns.lean/27-scalarFin_scalingGenerator_mem_maxCompactAt-and-1-more.md#frag-017c0b2a) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`diagPointN`](../../Divisibility/SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-03603058) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`inclXFin_mem_chosenLevel`](../../Seesaw/UnfoldingStages.lean/14-inclXFin_mem_chosenLevel.md#frag-05c6bac4) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`filling`](../../../Spanning/Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`relIndex_latticeStabilizer`](../../../Spanning/Unfolding/FillingAdmissible.lean/13-relIndex_latticeStabilizer.md#frag-4e38e5a9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`vacuumProjFinPart_translateDatum`](../../Divisibility/ChainDatumExpansion.lean/03-vacuumProjFinPart_translateDatum.md#frag-24585745) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`eq_zero_of_poleColumn_mem_integralBox`](../../Divisibility/ChainDatumExpansion.lean/04-eq_zero_of_poleColumn_mem_integralBox.md#frag-4e34883b) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`vacuumProjFinPart_gluedDoubleLiftDatum`](../../Divisibility/ChainDatumExpansion.lean/05-vacuumProjFinPart_gluedDoubleLiftDatum.md#frag-ee78bb1b) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`heisenbergFinPart_translateDatum_of_disjoint`](../../Divisibility/ChainDatumExpansion.lean/06-heisenbergFinPart_translateDatum_of_disjoint.md#frag-28715dd0) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`gluedDoubleLiftDatum_translateDatum`](../../Divisibility/ChainDatumExpansion.lean/07-gluedDoubleLiftDatum_translateDatum.md#frag-d15061e7) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`GluingClasses`](../../Divisibility/ChainDatumExpansion.lean/08-GluingClasses.md#frag-6c58808c) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`gluingTuple_mem_supportedTranslations`](../../Divisibility/ChainDatumExpansion.lean/12-gluingTuple_mem_supportedTranslations.md#frag-a4d17219) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`card_gluingClasses_le`](../../Divisibility/ChainDatumExpansion.lean/13-card_gluingClasses_le.md#frag-6d4b4ce2) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`IsChainDatum.isInvariant_plainTensor`](../../Divisibility/ChainDatumExpansion.lean/23-IsChainDatum.isInvariant_plainTensor.md#frag-0bc9ea70) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`natCast_notMem_and_star_notMem_piNPlaces_of_ne`](../../Divisibility/ChainValuation.lean/02-natCast_notMem_and_star_notMem_piNPlaces_of_ne.md#frag-1f167741) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
-- [`centralRep_scalingGenerator_pow_eq_one`](../../Size/ShortColumns.lean/32-centralRep_scalingGenerator_pow_eq_one.md#frag-2095a5a4) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`vacuumProjFinPart_translateDatum`](../../Divisibility/ChainDatumExpansion.lean/03-vacuumProjFinPart_translateDatum.md#frag-24585745) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`GaugeLe.restrictToY_of_diag`](../../Divisibility/ChainValuation.lean/11-GaugeLe.restrictToY_of_diag.md#frag-26927144) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
-- [`isShort_ramifyingOp`](../../Size/ShortColumns.lean/48-isShort_ramifyingOp.md#frag-27a3e41f) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`scalingGenerator`](../../Size/ShortColumns.lean/24-scalingGenerator.md#frag-28088f95) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`heisenbergFinPart_translateDatum_of_disjoint`](../../Divisibility/ChainDatumExpansion.lean/06-heisenbergFinPart_translateDatum_of_disjoint.md#frag-28715dd0) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
-- [`isScalingAt_scalingGenerator`, `valuation_scalingGenerator_pow_sub_one_lt_one_iff`](../../Size/ShortColumns.lean/25-isScalingAt_scalingGenerator-and-1-more.md#frag-2a6d0e9b) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`notMem_Q_of_mem_piNPlaces`](../../Seesaw/UnfoldingStages.lean/37-notMem_Q_of_mem_piNPlaces.md#frag-2aa15715) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`mem_ramified_of_mem_ramifiedSourceForms`](../../Divisibility/SetupAtLevel.lean/11-mem_ramified_of_mem_ramifiedSourceForms.md#frag-2b1c5646) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`liftKernel_omega_scaling`](../CharactersAtLevel.lean/04-liftKernel_omega_scaling.md#frag-30e956c3) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
-- [`isAdmissibleEval_doubleLiftEvalY`](../../Seesaw/GoodDatum.lean/08-isAdmissibleEval_doubleLiftEvalY.md#frag-39d388d7) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`isSplitSquarefree_piNIdele`](../Rows.lean/11-isSplitSquarefree_piNIdele.md#frag-3be57554) · `src/New/UpperBound/Objects/Rows.lean`
-- [`directDatum_conj_ne_zero_iff`](../../Divisibility/SetupAtLevel.lean/08-directDatum_conj_ne_zero_iff.md#frag-3bfc1d8b) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`filling`](../../../Spanning/Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
-- [`eq_zero_of_poleColumn_mem_integralBox`](../../Divisibility/ChainDatumExpansion.lean/04-eq_zero_of_poleColumn_mem_integralBox.md#frag-4e34883b) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
-- [`relIndex_latticeStabilizer`](../../../Spanning/Unfolding/FillingAdmissible.lean/13-relIndex_latticeStabilizer.md#frag-4e38e5a9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`ramifyingOp`](../../Size/ShortColumns.lean/35-ramifyingOp.md#frag-528a8cb8) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`liftInPairs_gluedDoubleLiftDatum`](../../Divisibility/ValuationAtLevel.lean/14-liftInPairs_gluedDoubleLiftDatum.md#frag-550698a3) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`ramifyingOp_cons`](../../Size/ShortColumns.lean/44-ramifyingOp_empty-and-1-more.md#frag-5680243c) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`mem_piNPlaces`, `star_mem_piNPlaces_iff`](29-mem_piNPlaces-and-1-more.md#frag-5f2b93e0)
-- [`IsScalingAt`](../../Size/ShortColumns.lean/22-IsScalingAt.md#frag-657b2329) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`exists_eq_sub_scalingGenerator`](../../Size/ShortColumns.lean/38-exists_eq_sub_scalingGenerator.md#frag-662a7ce0) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`exists_isScalingAt_valuation_pow_iff`](../../Size/ShortColumns.lean/23-exists_isScalingAt_valuation_pow_iff.md#frag-6af8486b) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`GluingClasses`](../../Divisibility/ChainDatumExpansion.lean/08-GluingClasses.md#frag-6c58808c) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
-- [`card_gluingClasses_le`](../../Divisibility/ChainDatumExpansion.lean/13-card_gluingClasses_le.md#frag-6d4b4ce2) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`integralFormsAt_one_le`](../../Divisibility/ColengthAtLevel.lean/07-integralFormsAt_one_le.md#frag-7153f1c4) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`algFormCentralRep_scalingGenerator_pow`](../../Size/ShortColumns.lean/31-algFormCentralRep_scalingGenerator_pow.md#frag-723fad76) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub`](../../Size/ShortColumns.lean/37-sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub.md#frag-7b9aae92) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`diagPointN`](../../Divisibility/SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-03603058) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`directDatum_conj_ne_zero_iff`](../../Divisibility/SetupAtLevel.lean/08-directDatum_conj_ne_zero_iff.md#frag-8a910ae3) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`mem_ramified_of_mem_ramifiedSourceForms`](../../Divisibility/SetupAtLevel.lean/11-mem_ramified_of_mem_ramifiedSourceForms.md#frag-2b1c5646) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`gluedFactor`](../../Divisibility/ValuationAtLevel.lean/12-gluedFactor.md#frag-bdb672f8) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`norm_gluedFactor_le`](../../Divisibility/ValuationAtLevel.lean/13-norm_gluedFactor_le.md#frag-bc3fd2a3) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`liftInPairs_gluedDoubleLiftDatum`](../../Divisibility/ValuationAtLevel.lean/14-liftInPairs_gluedDoubleLiftDatum.md#frag-e62560e9) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain`](../../Divisibility/ValuationAtLevel.lean/15-doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain.md#frag-7ddc9e6f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`isSplitLevel_piNPlaces`](30-isSplitLevel_piNPlaces.md#frag-8076e05b)
-- [`scalarFin_scalingGenerator_pow_mem_levelX_iff`](../../Size/ShortColumns.lean/28-scalarFin_scalingGenerator_pow_mem_levelX_iff.md#frag-86ce2a40) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`hasLatticeBounds_of_unfoldStage_ne_zero`](../../Seesaw/UnfoldingStages.lean/39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-97021564) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`finrank_ker_one_sub_scalingGenerator_le`](../../Size/ShortColumns.lean/42-finrank_ker_one_sub_scalingGenerator_le.md#frag-97f694a7) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`scalarFin_mem_maxCompactAt_of_isScalingAt`](../../Size/ShortColumns.lean/26-scalarFin_mem_maxCompactAt_of_isScalingAt.md#frag-9b23b3e4) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`exists_isAdmissibleCombination_evaluatedDatum`](../../Seesaw/GoodDatum.lean/18-exists_isAdmissibleCombination_evaluatedDatum.md#frag-a03e1b1a) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`gluingTuple_mem_supportedTranslations`](../../Divisibility/ChainDatumExpansion.lean/12-gluingTuple_mem_supportedTranslations.md#frag-a4d17219) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
-- [`N_sub_one_le_relIndex_levelX`](../../Size/ShortColumns.lean/40-N_sub_one_le_relIndex_levelX.md#frag-b1912cd6) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`liftKernel_omega_scaling`](../CharactersAtLevel.lean/04-liftKernel_omega_scaling.md#frag-30e956c3) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
+- [`mem_piNPlaces`, `star_mem_piNPlaces_iff`](29-mem_piNPlaces-and-1-more.md#frag-5f2b93e0)
+- [`isSplitLevel_piNPlaces`](30-isSplitLevel_piNPlaces.md#frag-bd5febb1)
 - [`card_piNPlaces`](31-card_piNPlaces.md#frag-b255f9e2)
 - [`gluedDoubleLiftDatum`](48-gluedDoubleLiftDatum-and-8-more.md#frag-b94b522b)
-- [`norm_gluedFactor_le`](../../Divisibility/ValuationAtLevel.lean/13-norm_gluedFactor_le.md#frag-bc3fd2a3) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`gluedFactor`](../../Divisibility/ValuationAtLevel.lean/12-gluedFactor.md#frag-bdb672f8) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`unfoldStage_eq_zero_of_latticeSplitsAt`](../../Seesaw/UnfoldingStages.lean/38-unfoldStage_eq_zero_of_latticeSplitsAt.md#frag-c1dd4697) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`gluedDoubleLiftDatum_translateDatum`](../../Divisibility/ChainDatumExpansion.lean/07-gluedDoubleLiftDatum_translateDatum.md#frag-d15061e7) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`isSplitSquarefree_piNIdele`](../Rows.lean/11-isSplitSquarefree_piNIdele.md#frag-3be57554) · `src/New/UpperBound/Objects/Rows.lean`
+- [`isAdmissibleEval_doubleLiftEvalY`](../../Seesaw/GoodDatum.lean/08-isAdmissibleEval_doubleLiftEvalY.md#frag-39d388d7) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`exists_isAdmissibleCombination_evaluatedDatum`](../../Seesaw/GoodDatum.lean/18-exists_isAdmissibleCombination_evaluatedDatum.md#frag-e3c3258a) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 - [`exists_isAdmissibleCombination_gluedVacuum`](../../Seesaw/GoodDatum.lean/19-exists_isAdmissibleCombination_gluedVacuum.md#frag-d5e8424e) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`finrank_ker_ramifyingOp_le`](../../Size/ShortColumns.lean/45-finrank_ker_ramifyingOp_le.md#frag-d7807d4f) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`ramifiedSourceForms`](../../Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`vacuumProjFinPart_gluedDoubleLiftDatum`](../../Divisibility/ChainDatumExpansion.lean/05-vacuumProjFinPart_gluedDoubleLiftDatum.md#frag-ee78bb1b) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`inclXFin_mem_chosenLevel`](../../Seesaw/UnfoldingStages.lean/14-inclXFin_mem_chosenLevel.md#frag-05c6bac4) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`unfoldStage_eq_zero_of_scalingGenerator`](../../Seesaw/UnfoldingStages.lean/35-unfoldStage_eq_zero_of_scalingGenerator.md#frag-f359b658) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`notMem_Q_of_mem_piNPlaces`](../../Seesaw/UnfoldingStages.lean/37-notMem_Q_of_mem_piNPlaces.md#frag-2aa15715) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`unfoldStage_eq_zero_of_latticeSplitsAt`](../../Seesaw/UnfoldingStages.lean/38-unfoldStage_eq_zero_of_latticeSplitsAt.md#frag-c1dd4697) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`hasLatticeBounds_of_unfoldStage_ne_zero`](../../Seesaw/UnfoldingStages.lean/39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-97021564) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`mem_levelX`](../../Size/ShortColumns.lean/20-mem_levelX.md#frag-010d1e9f) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`IsScalingAt`](../../Size/ShortColumns.lean/22-IsScalingAt.md#frag-657b2329) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`exists_isScalingAt_valuation_pow_iff`](../../Size/ShortColumns.lean/23-exists_isScalingAt_valuation_pow_iff.md#frag-6af8486b) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`scalingGenerator`](../../Size/ShortColumns.lean/24-scalingGenerator.md#frag-28088f95) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`isScalingAt_scalingGenerator`, `valuation_scalingGenerator_pow_sub_one_lt_one_iff`](../../Size/ShortColumns.lean/25-isScalingAt_scalingGenerator-and-1-more.md#frag-2a6d0e9b) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`scalarFin_mem_maxCompactAt_of_isScalingAt`](../../Size/ShortColumns.lean/26-scalarFin_mem_maxCompactAt_of_isScalingAt.md#frag-9b23b3e4) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`scalarFin_scalingGenerator_mem_maxCompactAt`, `scalarFin_scalingGenerator_mem_chosenLevel`](../../Size/ShortColumns.lean/27-scalarFin_scalingGenerator_mem_maxCompactAt-and-1-more.md#frag-ad97070d) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`scalarFin_scalingGenerator_pow_mem_levelX_iff`](../../Size/ShortColumns.lean/28-scalarFin_scalingGenerator_pow_mem_levelX_iff.md#frag-86ce2a40) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`algFormCentralRep_scalingGenerator_pow`](../../Size/ShortColumns.lean/31-algFormCentralRep_scalingGenerator_pow.md#frag-723fad76) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`centralRep_scalingGenerator_pow_eq_one`](../../Size/ShortColumns.lean/32-centralRep_scalingGenerator_pow_eq_one.md#frag-2095a5a4) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`ramifiedSourceForms`](../../Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`ramifyingOp`](../../Size/ShortColumns.lean/35-ramifyingOp.md#frag-528a8cb8) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub`](../../Size/ShortColumns.lean/37-sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub.md#frag-7b9aae92) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`exists_eq_sub_scalingGenerator`](../../Size/ShortColumns.lean/38-exists_eq_sub_scalingGenerator.md#frag-662a7ce0) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`N_sub_one_le_relIndex_levelX`](../../Size/ShortColumns.lean/40-N_sub_one_le_relIndex_levelX.md#frag-b1912cd6) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`finrank_ker_one_sub_scalingGenerator_le`](../../Size/ShortColumns.lean/42-finrank_ker_one_sub_scalingGenerator_le.md#frag-97f694a7) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`ramifyingOp_cons`](../../Size/ShortColumns.lean/44-ramifyingOp_empty-and-1-more.md#frag-5680243c) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`finrank_ker_ramifyingOp_le`](../../Size/ShortColumns.lean/45-finrank_ker_ramifyingOp_le.md#frag-d7807d4f) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`isShort_ramifyingOp`](../../Size/ShortColumns.lean/48-isShort_ramifyingOp.md#frag-27a3e41f) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-83b44058"></a>
 ## 1 · `piNPlaces` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6d1b95ba95f5 noted=6d1b95ba95f5 -->

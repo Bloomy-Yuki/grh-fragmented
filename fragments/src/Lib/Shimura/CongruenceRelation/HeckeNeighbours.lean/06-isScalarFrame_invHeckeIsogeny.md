@@ -53,8 +53,8 @@ content_hash: 911b163553ec
 - [`IsFrameFor.mul_iff`](../../Uniformisation/AdelicFrames.lean/04-IsFrameFor.mul_iff.md#frag-7b5b6d94) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
-- [`New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup`](35-New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup.md#frag-671612ba)
 - [`q_pow_smul_torsionClass_eq_zero`](10-q_pow_smul_torsionClass_eq_zero.md#frag-f6c420ba)
+- [`New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup`](35-New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup.md#frag-671612ba)
 <!-- /frag:links -->
 
 <a id="frag-fa2fb4d4"></a>

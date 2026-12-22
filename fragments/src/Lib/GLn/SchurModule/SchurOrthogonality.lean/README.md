@@ -27,7 +27,7 @@
 | 15 | [`schur_orthogonality`](15-schur_orthogonality.md) | lemma | 305–345 | — | — | ⬜ | *not described yet* |
 | 16 | [`gramForm_highestVector_self`](16-gramForm_highestVector_self.md) | lemma | 348–363 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PsiKTypes.lean](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/README.md) · [GramMatrix.lean](../GramMatrix.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/README.md) · [`src/Lib/GLn/SchurModule/GramMatrix.lean`](../GramMatrix.lean/README.md)
 
-**Used by files:** [SmoothAlgebraicForms.lean](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/README.md) · [WeylCharacterFormula.lean](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/README.md) · [Polarisation.lean](../Polarisation.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/README.md) · [`src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/README.md) · [`src/Lib/GLn/SchurModule/Polarisation.lean`](../Polarisation.lean/README.md)
 <!-- /frag:index -->

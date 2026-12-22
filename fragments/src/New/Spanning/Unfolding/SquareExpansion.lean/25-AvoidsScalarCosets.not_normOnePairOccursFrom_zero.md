@@ -52,7 +52,7 @@ content_hash: 86328d5b466e
 ## 1 · `AvoidsScalarCosets.not_normOnePairOccursFrom_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=20445eeacd61 noted=20445eeacd61 -->

@@ -42,26 +42,26 @@ content_hash: 4ab2c583fe95
 
 **Used by:**
 - [`finMean_labelChar_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/06-finMean_labelChar_radicalHom.md#frag-17ea4ef7) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
-- [`greenTau_eq`](22-greenTau_eq.md#frag-1d8722c4)
 - [`labelChar_X_sub_C`](../LabelCharacters.lean/03-labelChar_X_sub_C.md#frag-2ff00792) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`IsLabel.isIrreducibleChar_labelChar`](../LabelCharacters.lean/11-IsLabel.isIrreducibleChar_labelChar.md#frag-30bd3882) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`rankInner_greenTau`](26-rankInner_greenTau.md#frag-466d6710)
-- [`rankInner_greenTau_mul_mulMoebius`](32-rankInner_greenTau_mul_mulMoebius.md#frag-4bb216f0)
 - [`skew_greenTau_labelChar_eq_zero`](../LabelCharacters.lean/08-skew_greenTau_labelChar_eq_zero.md#frag-6f2606b2) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`labelChar_eq_greenTau`](16-charName_symm_apply-and-3-more.md#frag-94708712)
-- [`labelChar`](07-labelChar.md#frag-98ba994b)
 - [`rankInner_labelChar_mul_constOne`](../LabelCharacters.lean/09-rankInner_labelChar_mul_constOne.md#frag-a2725dcd) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`rankInner_labelChar`](../LabelCharacters.lean/10-rankInner_labelChar.md#frag-c851bb89) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`IsLabel.isIrreducibleChar_labelChar`](../LabelCharacters.lean/11-IsLabel.isIrreducibleChar_labelChar.md#frag-30bd3882) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`labelChar`](07-labelChar.md#frag-98ba994b)
+- [`labelChar_eq_greenTau`](16-charName_symm_apply-and-3-more.md#frag-94708712)
 - [`isCuspidal_greenTau`](17-isCuspidal_greenTau.md#frag-dab225cb)
-- [`exists_rankInner_labelChar_eq_finMean`](../../Shintani/LiftingGreenCharacters.lean/05-exists_rankInner_labelChar_eq_finMean.md#frag-e397a6f4) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`greenTau_eq_zero_of_dim_ne`](18-greenTau_eq_zero_of_dim_ne.md#frag-f0d23b30)
+- [`greenTau_eq`](22-greenTau_eq.md#frag-1d8722c4)
+- [`rankInner_greenTau`](26-rankInner_greenTau.md#frag-466d6710)
+- [`rankInner_greenTau_mul_mulMoebius`](32-rankInner_greenTau_mul_mulMoebius.md#frag-4bb216f0)
+- [`exists_rankInner_labelChar_eq_finMean`](../../Shintani/LiftingGreenCharacters.lean/05-exists_rankInner_labelChar_eq_finMean.md#frag-e397a6f4) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-28e517fb"></a>
 ## 1 · `greenTau` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a6a31f91260d noted=a6a31f91260d -->

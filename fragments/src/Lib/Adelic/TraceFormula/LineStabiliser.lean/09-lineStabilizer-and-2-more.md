@@ -45,45 +45,45 @@ content_hash: 9be6964f03f4
 - [`uniformizer`](../../Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`lineLower_eq_sum`](34-lineLower_eq_sum.md#frag-04b114fb)
-- [`lineTranslate_eq_self`](27-lineTranslate_eq_self.md#frag-07397897)
-- [`lineHeckeLower`, `lineHecke`, `lineRaise`, `lineLower`](24-lineHecke-and-6-more.md#frag-0dfd7241)
-- [`coe_lowerAt_apply`, `coe_raiseAt_apply`, `coe_cutInclusion_meanAt_apply`](../LevelCut.lean/17-coe_raiseAt_apply-and-4-more.md#frag-184110d2) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`lineRaise_eq_sum`](33-lineRaise_eq_sum.md#frag-1f3a8744)
-- [`raiseCosetRep_apply_lineLower`](35-raiseCosetRep_apply_lineLower.md#frag-24b626be)
-- [`lineRaise_mem`, `lineLower_mem`, `asAlgebraHom_lineHeckeLower`, `asAlgebraHom_lineHecke`](25-asAlgebraHom_lineHecke-and-4-more.md#frag-255a5bf5)
-- [`sphericalMean_mem`](31-sphericalMean_mem.md#frag-26580d80)
-- [`lineStabilizer_le_localIntGL`, `isOpen_lineStabilizer`](10-lineStabilizer_le_localIntGL-and-1-more.md#frag-2b1153e4)
-- [`apply_sum_lineTranslate`](29-apply_sum_lineTranslate.md#frag-32316a47)
-- [`coe_offAction_pow_mul_raiseAt_pow_apply`](../LevelCut.lean/19-coe_offAction_pow_mul_raiseAt_pow_apply.md#frag-41ede5b6) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 - [`trace_eq_of_isCuspidalAt`](../CuspidalComparison.lean/04-trace_eq_of_isCuspidalAt.md#frag-46bca3af) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
-- [`inv_mul_mem_lineStabilizer`, `mem_lineStabilizer`, `mul_inv_mem_hyperplaneStabilizer`, `mem_hyperplaneStabilizer`](13-mem_lineStabilizer-and-6-more.md#frag-4b28f9cf)
-- [`lineTranslate_eq_apply_of_col_eq_smul`](26-lineTranslate_eq_apply_of_col_eq_smul.md#frag-4e04e9fc)
-- [`raiseAt`, `lowerAt`](../LevelCut.lean/15-raiseAt-and-1-more.md#frag-613766d7) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`instance : CompactSpace (lineStabilizer w i)`](11-instance-CompactSpace-lineStabilizer-w-i.md#frag-67e24a6f)
-- [`lowerCosetRep_mem_doubleCoset`](20-lowerCosetRep_mem_doubleCoset.md#frag-6d0100ca)
-- [`lineRelation_offAction`](../LevelCut.lean/20-lineRelation_offAction.md#frag-6e0cc975) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`lowerCosetRep_inv_mul_mem_lineStabilizer_iff`](23-lowerCosetRep_inv_mul_mem_lineStabilizer_iff.md#frag-7cd069dd)
-- [`apply_lineTranslate`](28-apply_lineTranslate.md#frag-8213ced9)
-- [`meanAt`](../LevelCut.lean/16-meanAt.md#frag-84570b53) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`inner_lineRaise`](38-inner_lineRaise.md#frag-992dc130)
-- [`raiseCosetRep_mem_doubleCoset`](19-raiseCosetRep_mem_doubleCoset.md#frag-a2755da9)
-- [`lineRaise_lineLower`](37-lineRaise_lineLower.md#frag-a40f8485)
-- [`coe_mem_lineStabilizer`, `isHeckeFunction_indicator_doubleCoset`, `coe_mem_hyperplaneStabilizer`, `coe_lineElement`, `coe_lineElement_inv`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-ab946316)
-- [`raiseCosetRep_inv_mul_mem_lineStabilizer_iff`](22-raiseCosetRep_inv_mul_mem_lineStabilizer_iff.md#frag-b4077443)
-- [`cutInclusion`](../LevelCut.lean/07-cutInclusion.md#frag-b4aa4854) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`conj_lineElement_mem_lineStabilizer_iff`](14-conj_lineElement_mem_lineStabilizer_iff.md#frag-b6c3efc4)
-- [`apply_liftMatrix_eq`](30-apply_liftMatrix_eq-and-2-more.md#frag-c61f2a11)
-- [`lineHecke_pow_mem_spanOn`](44-lineHecke_pow_mem_spanOn.md#frag-cc6fa27f)
-- [`keepsLineMod_of_mem_doubleCoset`](42-keepsLineMod_of_mem_doubleCoset.md#frag-ccc6be45)
 - [`isLevel_cutLevel_lineStabilizer`](../LevelCut.lean/02-cutLevel-and-1-more.md#frag-e6aefca8) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`trace_eq_of_trace_cutLevel_eq`](../LevelCut.lean/21-trace_eq_of_trace_cutLevel_eq.md#frag-e848ddc3) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`sphericalMean_apply_translate`](32-sphericalMean_apply_translate.md#frag-e9936091)
-- [`sum_lineTranslate`](36-sum_lineTranslate.md#frag-f0f04646)
-- [`keepsLineMod_of_mem`](40-KeepsLineMod.mul-and-2-more.md#frag-f4db41c8)
+- [`cutInclusion`](../LevelCut.lean/07-cutInclusion.md#frag-b4aa4854) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`raiseAt`, `lowerAt`](../LevelCut.lean/15-raiseAt-and-1-more.md#frag-613766d7) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`meanAt`](../LevelCut.lean/16-meanAt.md#frag-84570b53) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`coe_raiseAt_apply`, `coe_lowerAt_apply`, `coe_cutInclusion_meanAt_apply`](../LevelCut.lean/17-coe_raiseAt_apply-and-4-more.md#frag-68cb3cd4) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 - [`trace_offAction_mul_mean`](../LevelCut.lean/18-trace_offAction_mul_mean.md#frag-f9ab2138) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`coe_offAction_pow_mul_raiseAt_pow_apply`](../LevelCut.lean/19-coe_offAction_pow_mul_raiseAt_pow_apply.md#frag-41ede5b6) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`lineRelation_offAction`](../LevelCut.lean/20-lineRelation_offAction.md#frag-6e0cc975) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`trace_eq_of_trace_cutLevel_eq`](../LevelCut.lean/21-trace_eq_of_trace_cutLevel_eq.md#frag-e848ddc3) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`lineStabilizer_le_localIntGL`, `isOpen_lineStabilizer`](10-lineStabilizer_le_localIntGL-and-1-more.md#frag-2b1153e4)
+- [`instance : CompactSpace (lineStabilizer w i)`](11-instance-CompactSpace-lineStabilizer-w-i.md#frag-67e24a6f)
+- [`isHeckeFunction_indicator_doubleCoset`, `coe_mem_lineStabilizer`, `coe_mem_hyperplaneStabilizer`, `coe_lineElement`, `coe_lineElement_inv`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-b081c7c2)
+- [`mem_lineStabilizer`, `inv_mul_mem_lineStabilizer`, `mem_hyperplaneStabilizer`, `mul_inv_mem_hyperplaneStabilizer`](13-mem_lineStabilizer-and-6-more.md#frag-54525a2b)
+- [`conj_lineElement_mem_lineStabilizer_iff`](14-conj_lineElement_mem_lineStabilizer_iff.md#frag-b6c3efc4)
+- [`raiseCosetRep_mem_doubleCoset`](19-raiseCosetRep_mem_doubleCoset.md#frag-a2755da9)
+- [`lowerCosetRep_mem_doubleCoset`](20-lowerCosetRep_mem_doubleCoset.md#frag-6d0100ca)
+- [`raiseCosetRep_inv_mul_mem_lineStabilizer_iff`](22-raiseCosetRep_inv_mul_mem_lineStabilizer_iff.md#frag-b4077443)
+- [`lowerCosetRep_inv_mul_mem_lineStabilizer_iff`](23-lowerCosetRep_inv_mul_mem_lineStabilizer_iff.md#frag-7cd069dd)
+- [`lineHecke`, `lineHeckeLower`, `lineRaise`, `lineLower`](24-lineHecke-and-6-more.md#frag-3ce32fee)
+- [`lineRaise_mem`, `lineLower_mem`, `asAlgebraHom_lineHecke`, `asAlgebraHom_lineHeckeLower`](25-asAlgebraHom_lineHecke-and-4-more.md#frag-255a5bf5)
+- [`lineTranslate_eq_apply_of_col_eq_smul`](26-lineTranslate_eq_apply_of_col_eq_smul.md#frag-4e04e9fc)
+- [`lineTranslate_eq_self`](27-lineTranslate_eq_self.md#frag-07397897)
+- [`apply_lineTranslate`](28-apply_lineTranslate.md#frag-8213ced9)
+- [`apply_sum_lineTranslate`](29-apply_sum_lineTranslate.md#frag-32316a47)
+- [`apply_liftMatrix_eq`](30-apply_liftMatrix_eq-and-2-more.md#frag-c61f2a11)
+- [`sphericalMean_mem`](31-sphericalMean_mem.md#frag-26580d80)
+- [`sphericalMean_apply_translate`](32-sphericalMean_apply_translate.md#frag-e9936091)
+- [`lineRaise_eq_sum`](33-lineRaise_eq_sum.md#frag-1f3a8744)
+- [`lineLower_eq_sum`](34-lineLower_eq_sum.md#frag-04b114fb)
+- [`raiseCosetRep_apply_lineLower`](35-raiseCosetRep_apply_lineLower.md#frag-24b626be)
+- [`sum_lineTranslate`](36-sum_lineTranslate.md#frag-f0f04646)
+- [`lineRaise_lineLower`](37-lineRaise_lineLower.md#frag-a40f8485)
+- [`inner_lineRaise`](38-inner_lineRaise.md#frag-992dc130)
+- [`keepsLineMod_of_mem`](40-KeepsLineMod.mul-and-2-more.md#frag-f4db41c8)
+- [`keepsLineMod_of_mem_doubleCoset`](42-keepsLineMod_of_mem_doubleCoset.md#frag-ccc6be45)
+- [`lineHecke_pow_mem_spanOn`](44-lineHecke_pow_mem_spanOn.md#frag-cc6fa27f)
+- [`raiseCosetRep`, `lowerCosetRep`](17-raiseCosetRep-and-1-more.md#frag-de0fe070)
 - [`keepsLineMod_lineElement`](41-keepsLineMod_lineElement.md#frag-428cc0d8)
-- [`lowerCosetRep`, `raiseCosetRep`](17-raiseCosetRep-and-1-more.md#frag-b2c887a5)
 <!-- /frag:links -->
 
 <a id="frag-2701f2e8"></a>

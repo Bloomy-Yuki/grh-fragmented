@@ -47,12 +47,12 @@ content_hash: c81c97a31179
 - [`localGL_mem_localIntGL_iff`](03-localGL_mem_localIntGL_iff.md#frag-38f47940)
 
 **Used by:**
-- [`smul_transpose_map_eq_letterMatrix`](27-smul_transpose_map_eq_letterMatrix.md#frag-04fe31cf)
 - [`conj_blockScaling_mem_localIntGL_iff`](11-conj_blockScaling_mem_localIntGL_iff.md#frag-ad381a21)
-- [`nonempty_heckeEdges`](21-nonempty_heckeEdges.md#frag-a69b4a9b)
+- [`smul_transpose_map_eq_letterMatrix`](27-smul_transpose_map_eq_letterMatrix.md#frag-04fe31cf)
 - [`exists_edgeStep_eq`](17-exists_edgeStep_eq.md#frag-c525aa1e)
-- [`eq_of_origin_eq_of_mem_parahoric`](25-eq_of_origin_eq_of_mem_parahoric.md#frag-2055b69b)
+- [`nonempty_heckeEdges`](21-nonempty_heckeEdges.md#frag-a69b4a9b)
 - [`edgeStep_mem_basicDoubleCoset`](15-edgeStep_mem_basicDoubleCoset.md#frag-a8787937)
+- [`eq_of_origin_eq_of_mem_parahoric`](25-eq_of_origin_eq_of_mem_parahoric.md#frag-2055b69b)
 <!-- /frag:links -->
 
 <a id="frag-5aca6988"></a>

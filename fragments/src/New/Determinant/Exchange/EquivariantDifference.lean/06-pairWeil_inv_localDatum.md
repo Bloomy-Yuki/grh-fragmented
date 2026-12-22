@@ -59,7 +59,7 @@ content_hash: fdf89aff9dc2
 ## 1 · `pairWeil_inv_localDatum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b7ded21a487e noted=b7ded21a487e -->

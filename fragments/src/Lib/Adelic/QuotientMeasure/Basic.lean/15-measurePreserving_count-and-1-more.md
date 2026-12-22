@@ -38,18 +38,18 @@ content_hash: f11b890e29a2
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`hasSum_amplitudeSum_of_cutoff`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/33-hasSum_amplitudeSum_of_cutoff.md#frag-44599912) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`integral_cutoff_swap`](../MovingTheQuotient.lean/03-integral_cutoff_swap.md#frag-7f1d5efc) · `src/Lib/Adelic/QuotientMeasure/MovingTheQuotient.lean`
 - [`New.integral_quotMeasure_stages`](../UnfoldingInStages.lean/03-New.integral_quotMeasure_stages.md#frag-4c2c52c6) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
 - [`exists_circle_thetaIntegral_localDatum_eq_mul`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/05-exists_circle_thetaIntegral_localDatum_eq_mul.md#frag-4eb3aa69) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`integral_cutoff_swap`](../MovingTheQuotient.lean/03-integral_cutoff_swap.md#frag-7f1d5efc) · `src/Lib/Adelic/QuotientMeasure/MovingTheQuotient.lean`
-- [`quotMean_tsum_eq_integral`](42-quotMean_tsum_eq_integral.md#frag-02195e60)
-- [`New.integral_tsum_eq_integral_tsum_block`](../IwasawaUnfolding.lean/09-New.integral_tsum_eq_integral_tsum_block.md#frag-080fb112) · `src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean`
-- [`inner_product_formula`](../../../SiegelWeil/RallisInner/Doubling.lean/24-inner_product_formula.md#frag-4338b91c) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`integral_quotMeasure_tsum_eq`](24-integral_quotMeasure_tsum_eq.md#frag-6b346ee6)
+- [`hasSum_amplitudeSum_of_cutoff`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/33-hasSum_amplitudeSum_of_cutoff.md#frag-44599912) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 - [`integrable_quotMeasure_tsum`](23-integrable_quotMeasure_tsum.md#frag-6cd6f31a)
+- [`integral_quotMeasure_tsum_eq`](24-integral_quotMeasure_tsum_eq.md#frag-6b346ee6)
+- [`quotMean_tsum_eq_integral`](42-quotMean_tsum_eq_integral.md#frag-02195e60)
 - [`New.integrable_tsum_of_lintegral_lt_top`](../IwasawaUnfolding.lean/04-New.integrable_tsum_of_lintegral_lt_top.md#frag-cb12ad36) · `src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean`
-- [`integral_ideleClass_tsum`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/26-integral_ideleClass_tsum.md#frag-e2b05621) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
+- [`New.integral_tsum_eq_integral_tsum_block`](../IwasawaUnfolding.lean/09-New.integral_tsum_eq_integral_tsum_block.md#frag-080fb112) · `src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean`
 - [`IsAppellHumbert.summable_and_analyticAt_tsum`](../../../Shimura/ComplexTheta/DimensionFormula.lean/02-IsAppellHumbert.summable_and_analyticAt_tsum.md#frag-f69ff7ce) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`inner_product_formula`](../../../SiegelWeil/RallisInner/Doubling.lean/24-inner_product_formula.md#frag-4338b91c) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`integral_ideleClass_tsum`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/26-integral_ideleClass_tsum.md#frag-e2b05621) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
 <!-- /frag:links -->
 
 <a id="frag-1994f2d3"></a>

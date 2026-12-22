@@ -49,7 +49,7 @@ content_hash: d63a7862bdc7
 ## 1 · `New.Variety.exists_isStandardSmoothOfRelativeDimension_away` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b75c411376da noted=b75c411376da -->

@@ -49,16 +49,16 @@ content_hash: d404620ee3ce
 - [`Theory.locallyConstant`](../../../Cohomology/TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8) · `src/Lib/Cohomology/TorsionTheories.lean`
 
 **Used by:**
-- [`extendToZeros_naturality`](06-extendToZeros_naturality.md#frag-a5c05433)
-- [`zerosEquiv_extendToZeros`](05-zerosEquiv_extendToZeros.md#frag-a7731e0c)
 - [`extendToZeros`](04-extendToZeros.md#frag-ebc07f1c)
+- [`zerosEquiv_extendToZeros`](05-zerosEquiv_extendToZeros.md#frag-a7731e0c)
+- [`extendToZeros_naturality`](06-extendToZeros_naturality.md#frag-a5c05433)
 <!-- /frag:links -->
 
 <a id="frag-9f510dae"></a>
 ## 1 · `zerosEquiv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=328787a8e696 noted=328787a8e696 -->

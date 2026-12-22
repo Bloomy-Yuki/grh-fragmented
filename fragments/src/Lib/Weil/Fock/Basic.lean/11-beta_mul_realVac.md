@@ -43,10 +43,10 @@ content_hash: ece05d52483e
 - [`holomorphicCoord_eq`](04-holomorphicCoord_eq.md#frag-ba7b1710)
 
 **Used by:**
-- [`entireTheta_eq_integral`](../../MixedModel/RealTheta.lean/07-entireTheta_eq_integral.md#frag-48add9cd) · `src/Lib/Weil/MixedModel/RealTheta.lean`
-- [`exists_hasDerivAt_realHeisenbergOp`](25-exists_hasDerivAt_realHeisenbergOp.md#frag-4bdecd60)
 - [`isVacuum_realVac`](14-isVacuum_realVac.md#frag-b2b56be4)
+- [`exists_hasDerivAt_realHeisenbergOp`](25-exists_hasDerivAt_realHeisenbergOp.md#frag-4bdecd60)
 - [`smul_one_sub_partialKernelOp_apply`](../WeightedNorms.lean/15-smul_one_sub_partialKernelOp_apply.md#frag-cf57c1d6) · `src/Lib/Weil/Fock/WeightedNorms.lean`
+- [`entireTheta_eq_integral`](../../MixedModel/RealTheta.lean/07-entireTheta_eq_integral.md#frag-48add9cd) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 <!-- /frag:links -->
 
 <a id="frag-21d1fc8f"></a>

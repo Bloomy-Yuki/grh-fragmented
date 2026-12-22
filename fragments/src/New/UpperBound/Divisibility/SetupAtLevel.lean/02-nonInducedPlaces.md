@@ -41,39 +41,39 @@ content_hash: d16554a43424
 - [`inducedPlace`](../MarkedPrimes.lean/02-inducedPlace.md#frag-d7cab9e8) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 
 **Used by:**
-- [`schrodingerOpAtN`, `liftAtN`](../ValuationAtLevel.lean/08-schrodingerOpAtN-and-2-more.md#frag-08be8e27) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`formRepAtN`, `dualPointN`, `diagPoint`, `conjEmbedGL`](05-diagPoint-and-4-more.md#frag-1c800936)
-- [`upOperator_mem_sourceForm`](13-upOperator_mem_sourceForm.md#frag-25494853)
-- [`conjEmbedGL_mem_supportedOn`, `conjEmbedGL_mem_levelX`](12-conjEmbedGL_mem_supportedOn-and-1-more.md#frag-30dc5145)
-- [`projOn_translateDatum_mem_standardData`](../ValuationAtLevel.lean/04-projOn_translateDatum_mem_standardData.md#frag-31d938ba) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`exists_mul_dualPointN_mem_integralAbove`](../ColengthAtLevel.lean/08-exists_mul_dualPointN_mem_integralAbove.md#frag-334e1d5c) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`directDatum_conj_ne_zero_iff`](08-directDatum_conj_ne_zero_iff.md#frag-3bfc1d8b)
-- [`omega_schrodingerOpAtN_directDatum`](../ValuationAtLevel.lean/16-omega_schrodingerOpAtN_directDatum.md#frag-3c026d10) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`schrodingerOpAt_directDatum_mem_raises`](../ValuationAtLevel.lean/05-schrodingerOpAt_directDatum_mem_raises.md#frag-436fd60f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`upOperator_mem_integralFormsAt`](../ColengthAtLevel.lean/10-upOperator_mem_integralFormsAt.md#frag-4ec3d2e8) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain`](../ValuationAtLevel.lean/15-doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain.md#frag-4f5f822f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`directDatum_ne_zero_iff`](07-directDatum_ne_zero_iff.md#frag-52a6cde8)
-- [`liftInPairs_gluedDoubleLiftDatum`](../ValuationAtLevel.lean/14-liftInPairs_gluedDoubleLiftDatum.md#frag-550698a3) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`atPlaces_conj_mem_mirabolic`](09-atPlaces_conj_mem_mirabolic.md#frag-55133b88)
-- [`colengthDvd_integralFormsAt_diagPointN`](../ColengthAtLevel.lean/09-colengthDvd_integralFormsAt_diagPointN.md#frag-5e2268a7) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`lift_schrodingerOpAt_comp`](../ValuationAtLevel.lean/07-lift_schrodingerOpAt_comp.md#frag-5f527e35) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`norm_detCharAt_diagN_le`](../ValuationAtLevel.lean/02-norm_detCharAt_diagN_le.md#frag-60063303) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`liftCharAtN`](../ValuationAtLevel.lean/06-liftCharAtN.md#frag-66b1feb8) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`integralFormsAt_one_le`](../ColengthAtLevel.lean/07-integralFormsAt_one_le.md#frag-7153f1c4) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
+- [`exists_mul_dualPointN_mem_integralAbove`](../ColengthAtLevel.lean/08-exists_mul_dualPointN_mem_integralAbove.md#frag-334e1d5c) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
+- [`colengthDvd_integralFormsAt_diagPointN`](../ColengthAtLevel.lean/09-colengthDvd_integralFormsAt_diagPointN.md#frag-5e2268a7) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
+- [`upOperator_mem_integralFormsAt`](../ColengthAtLevel.lean/10-upOperator_mem_integralFormsAt.md#frag-4ec3d2e8) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
 - [`star_inducedPlace_mem_nonInducedPlaces`, `natCast_mem_of_mem_nonInducedPlaces`](03-star_inducedPlace_mem_nonInducedPlaces-and-1-more.md#frag-77145baa)
 - [`isSplitLevel_nonInducedPlaces`](04-isSplitLevel_nonInducedPlaces.md#frag-7a783fd8)
+- [`diagPoint`, `dualPointN`, `conjEmbedGL`, `formRepAtN`](05-diagPoint-and-4-more.md#frag-e748f705)
+- [`directDatum_ne_zero_iff`](07-directDatum_ne_zero_iff.md#frag-52a6cde8)
+- [`directDatum_conj_ne_zero_iff`](08-directDatum_conj_ne_zero_iff.md#frag-8a910ae3)
+- [`atPlaces_conj_mem_mirabolic`](09-atPlaces_conj_mem_mirabolic.md#frag-94712efc)
 - [`mem_levelX_of_mem_mirabolic`](10-mem_levelX_of_mem_mirabolic.md#frag-9e885b87)
-- [`upCommutationFactor`](../ValuationAtLevel.lean/10-upCommutationFactor.md#frag-aa322dcd) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`conjEmbedGL_mem_supportedOn`, `conjEmbedGL_mem_levelX`](12-conjEmbedGL_mem_supportedOn-and-1-more.md#frag-30dc5145)
+- [`upOperator_mem_sourceForm`](13-upOperator_mem_sourceForm.md#frag-25494853)
+- [`norm_detCharAt_diagN_le`](../ValuationAtLevel.lean/02-norm_detCharAt_diagN_le.md#frag-f18db108) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`projOn_translateDatum_mem_standardData`](../ValuationAtLevel.lean/04-projOn_translateDatum_mem_standardData.md#frag-31d938ba) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`schrodingerOpAt_directDatum_mem_raises`](../ValuationAtLevel.lean/05-schrodingerOpAt_directDatum_mem_raises.md#frag-436fd60f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`liftCharAtN`](../ValuationAtLevel.lean/06-liftCharAtN.md#frag-66b1feb8) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`lift_schrodingerOpAt_comp`](../ValuationAtLevel.lean/07-lift_schrodingerOpAt_comp.md#frag-5f527e35) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`schrodingerOpAtN`, `liftAtN`](../ValuationAtLevel.lean/08-schrodingerOpAtN-and-2-more.md#frag-08be8e27) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`liftAtN_apply`](../ValuationAtLevel.lean/09-liftAtN_apply.md#frag-af240e34) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`norm_gluedFactor_le`](../ValuationAtLevel.lean/13-norm_gluedFactor_le.md#frag-bc3fd2a3) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`upCommutationFactor`](../ValuationAtLevel.lean/10-upCommutationFactor.md#frag-aa322dcd) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`gluedFactor`](../ValuationAtLevel.lean/12-gluedFactor.md#frag-bdb672f8) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`norm_gluedFactor_le`](../ValuationAtLevel.lean/13-norm_gluedFactor_le.md#frag-bc3fd2a3) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`liftInPairs_gluedDoubleLiftDatum`](../ValuationAtLevel.lean/14-liftInPairs_gluedDoubleLiftDatum.md#frag-e62560e9) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain`](../ValuationAtLevel.lean/15-doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain.md#frag-4f5f822f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`omega_schrodingerOpAtN_directDatum`](../ValuationAtLevel.lean/16-omega_schrodingerOpAtN_directDatum.md#frag-3c026d10) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-dadef0a9"></a>
 ## 1 · `nonInducedPlaces` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cb9a584f695b noted=cb9a584f695b -->

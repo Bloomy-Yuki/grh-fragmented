@@ -54,7 +54,7 @@
 | 42 | [Short definitions: `repMatrix`, `coordAction`](42-repMatrix-and-1-more.md) | definitions | 715–744 | — | — | ⬜ | *not described yet* |
 | 43 | [`equivFun_tensorAction`](43-equivFun_tensorAction.md) | lemma | 747–766 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DecompositionCompletion.lean](../../../ClassField/Places/DecompositionCompletion.lean/README.md) · [DeRhamPeriods.lean](../../PeriodRings/DeRhamPeriods.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Places/DecompositionCompletion.lean`](../../../ClassField/Places/DecompositionCompletion.lean/README.md) · [`src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`](../../PeriodRings/DeRhamPeriods.lean/README.md)
 
-**Used by files:** [TameInertia.lean](../../../ClassField/Places/TameInertia.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/Places/TameInertia.lean`](../../../ClassField/Places/TameInertia.lean/README.md)
 <!-- /frag:index -->

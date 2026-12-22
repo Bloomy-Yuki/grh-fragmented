@@ -39,16 +39,16 @@ content_hash: 49fa4b849109
 - [`exists_isPrimitive_apply_eq_of_surjective`](03-exists_isPrimitive_apply_eq_of_surjective.md#frag-1329ab08)
 
 **Used by:**
-- [`IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/10-IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing.md#frag-141a6d82) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`exists_isPrimitive_addChar`](../../../Weil/DualPair/Defs.lean/30-exists_isPrimitive_addChar.md#frag-6c4568b7) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`exists_local_gauss_sum`](../../../Weil/TameGaussSum.lean/08-exists_local_gauss_sum.md#frag-ecb27f13) · `src/Lib/Weil/TameGaussSum.lean`
+- [`IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/10-IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing.md#frag-141a6d82) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
 <a id="frag-51cf2b04"></a>
 ## 1 · `exists_primitive_residue_addChar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=97e179705279 noted=97e179705279 -->

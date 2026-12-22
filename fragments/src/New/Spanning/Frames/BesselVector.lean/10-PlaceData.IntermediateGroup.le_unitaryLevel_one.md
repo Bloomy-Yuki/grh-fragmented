@@ -45,19 +45,19 @@ content_hash: c412efd2f0e9
 - [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
+- [`instance : Fintype Z.Cosets`](12-instance-Fintype-Z.Cosets.md#frag-db5fe8f2)
 - [`PlaceData.exists_mem_congruenceSubgroup_of_inner_ne_zero`](15-PlaceData.exists_mem_congruenceSubgroup_of_inner_ne_zero.md#frag-4662fa25)
+- [`massRatio_ne_zero_and_ne_top`](21-massRatio_ne_zero_and_ne_top.md#frag-e66d2b5e)
 - [`setLIntegral_congruenceSubgroup_integral_sq`](22-setLIntegral_congruenceSubgroup_integral_sq.md#frag-5d8c8918)
 - [`ascConv_setOf_mul_mem_le_one`](27-ascConv_setOf_mul_mem_le_one.md#frag-8fcebe1b)
 - [`enorm_integral_extendedBesselChar_eq_enorm_mul`](33-enorm_integral_extendedBesselChar_eq_enorm_mul.md#frag-d6be706f)
-- [`instance : Fintype Z.Cosets`](12-instance-Fintype-Z.Cosets.md#frag-db5fe8f2)
-- [`massRatio_ne_zero_and_ne_top`](21-massRatio_ne_zero_and_ne_top.md#frag-e66d2b5e)
 <!-- /frag:links -->
 
 <a id="frag-e9c1c6a4"></a>
 ## 1 · `PlaceData.IntermediateGroup.le_unitaryLevel_one` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4bb6379304e3 noted=4bb6379304e3 -->

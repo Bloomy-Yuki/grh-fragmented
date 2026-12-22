@@ -52,7 +52,7 @@ content_hash: f5ae0ba72b48
 ## 1 · `CMLattice.thetaProd_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0a0b185a4a42 noted=0a0b185a4a42 -->

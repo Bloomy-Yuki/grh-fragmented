@@ -42,23 +42,23 @@ content_hash: 5ab710ef3c2a
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`IsFrameSet.encard_range_sharedVectors_le`](11-IsFrameSet.encard_range_sharedVectors_le.md#frag-0322ae35)
-- [`encard_setOf_isNearTermAt_and_le_termLattice_le`](19-encard_setOf_isNearTermAt_and_le_termLattice_le.md#frag-1b56b58f)
-- [`IsFrameSet.encard_le`](18-IsFrameSet.encard_le.md#frag-1df2893a)
-- [`IsFrameSet.encard_le_of_framePartX₀_eq`](14-IsFrameSet.encard_le_of_framePartX0_eq.md#frag-2d51bfca)
-- [`IsFrameSet.encard_le_of_sharedVectors_eq`](13-IsFrameSet.encard_le_of_sharedVectors_eq.md#frag-2dacd9ef)
-- [`IsFrameSet.encard_le_of_conjTranspose_mul_eq`](15-IsFrameSet.encard_le_of_conjTranspose_mul_eq.md#frag-4a0c0b94)
-- [`IsFrameSet.encard_range_frameProducts_le`](08-IsFrameSet.encard_range_frameProducts_le.md#frag-4b297781)
 - [`IsFrameSet.mono`, `IsFrameSet.isIntegral_frameProducts`](07-IsFrameSet.mono-and-1-more.md#frag-6d0957a4)
+- [`IsFrameSet.encard_range_frameProducts_le`](08-IsFrameSet.encard_range_frameProducts_le.md#frag-4b297781)
+- [`IsFrameSet.encard_range_sharedVectors_le`](11-IsFrameSet.encard_range_sharedVectors_le.md#frag-0322ae35)
+- [`IsFrameSet.encard_le_of_sharedVectors_eq`](13-IsFrameSet.encard_le_of_sharedVectors_eq.md#frag-2dacd9ef)
+- [`IsFrameSet.encard_le_of_framePartX₀_eq`](14-IsFrameSet.encard_le_of_framePartX0_eq.md#frag-2d51bfca)
+- [`IsFrameSet.encard_le_of_conjTranspose_mul_eq`](15-IsFrameSet.encard_le_of_conjTranspose_mul_eq.md#frag-4a0c0b94)
 - [`IsFrameSet.encard_le_of_le_termLattice`](16-IsFrameSet.encard_le_of_le_termLattice.md#frag-73de3797)
 - [`IsFrameSet.encard_le_of_frameProducts_eq`](17-IsFrameSet.encard_le_of_frameProducts_eq.md#frag-7d2cf7e8)
+- [`IsFrameSet.encard_le`](18-IsFrameSet.encard_le.md#frag-1df2893a)
+- [`encard_setOf_isNearTermAt_and_le_termLattice_le`](19-encard_setOf_isNearTermAt_and_le_termLattice_le.md#frag-1b56b58f)
 <!-- /frag:links -->
 
 <a id="frag-586e3c63"></a>
 ## 1 · `IsFrameSet` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=62e7cbccb2f1 noted=62e7cbccb2f1 -->

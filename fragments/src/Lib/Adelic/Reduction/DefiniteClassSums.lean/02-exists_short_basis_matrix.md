@@ -42,18 +42,18 @@ content_hash: a3aa841213e6
 - [`shortBasisConst`](../FirstMinimumShortBases.lean/39-shortBasisConst.md#frag-809eac6f) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 
 **Used by:**
-- [`pairTheta_decay_of_onto`](../../../Weil/DualPair/KernelDecay.lean/13-pairTheta_decay_of_onto.md#frag-699189fe) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`exists_eq_one_of_norm_sub_one_le`](../../TraceFormula/KernelBound.lean/11-exists_eq_one_of_norm_sub_one_le.md#frag-b14bd573) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
-- [`exists_norm_theta_sub_zeroTerm_le`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/10-exists_norm_theta_sub_zeroTerm_le.md#frag-beca78fc) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`mahler_criterion`](04-mahler_criterion.md#frag-bedf707c)
+- [`exists_eq_one_of_norm_sub_one_le`](../../TraceFormula/KernelBound.lean/11-exists_eq_one_of_norm_sub_one_le.md#frag-b14bd573) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
+- [`pairTheta_decay_of_onto`](../../../Weil/DualPair/KernelDecay.lean/13-pairTheta_decay_of_onto.md#frag-699189fe) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 - [`pairTheta_decay_of_injective`](../../../Weil/DualPair/KernelDecay.lean/14-pairTheta_decay_of_injective.md#frag-e0c941dd) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`exists_norm_theta_sub_zeroTerm_le`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/10-exists_norm_theta_sub_zeroTerm_le.md#frag-beca78fc) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 <!-- /frag:links -->
 
 <a id="frag-a1908a7d"></a>
 ## 1 · `exists_short_basis_matrix` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e431eb711c48 noted=e431eb711c48 -->

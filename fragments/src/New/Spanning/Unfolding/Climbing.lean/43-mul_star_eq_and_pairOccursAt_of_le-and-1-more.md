@@ -46,8 +46,8 @@ content_hash: 7bdb9fe6ec6f
 - [`IsTopIndex`](33-PairOccursInColumnsAt-and-1-more.md#frag-f61f89a3)
 
 **Used by:**
-- [`mul_star_eq_and_ne_zero_and_exists_isTopIndex`](46-mul_star_eq_and_ne_zero_and_exists_isTopIndex.md#frag-0e2468f8)
 - [`CharsAgree.mul_star_ne_zero_of_isTopIndex`](44-CharsAgree.mul_star_ne_zero_of_isTopIndex.md#frag-6f4ab2e0)
+- [`mul_star_eq_and_ne_zero_and_exists_isTopIndex`](46-mul_star_eq_and_ne_zero_and_exists_isTopIndex.md#frag-0e2468f8)
 - [`CharsAgree.exists_coords_ne_zero_of_common_vector`](58-CharsAgree.exists_coords_ne_zero_of_common_vector.md#frag-f9c788e8)
 <!-- /frag:links -->
 

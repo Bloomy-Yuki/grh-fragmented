@@ -40,18 +40,18 @@ content_hash: ca7f44acf862
 - [`restrictAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`toCrysPoints`](../../Crystalline/ComparisonMap.lean/31-toCrysPoints.md#frag-033f9d65) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`frobPowHom`](../../CrystallineFrobenius.lean/13-frobPowHom.md#frag-0ff74cc5) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`span_range_crysComparison_pull_eq_top`](../../Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-28192f31) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`crysBaseChangeAdj`](../../Crystalline/ComparisonMap.lean/33-crysBaseChangeAdj.md#frag-7017ef5f) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`crysComparison`](../../Crystalline/ComparisonMap.lean/30-crysComparison.md#frag-bd159d8b) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`toCrysPoints`](../../Crystalline/ComparisonMap.lean/31-toCrysPoints.md#frag-033f9d65) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`crysBaseChangeAdj`](../../Crystalline/ComparisonMap.lean/33-crysBaseChangeAdj.md#frag-7017ef5f) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`span_range_crysComparison_pull_eq_top`](../../Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-28192f31) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`frobPowHom`](../../CrystallineFrobenius.lean/13-frobPowHom.md#frag-0ff74cc5) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 <!-- /frag:links -->
 
 <a id="frag-8b151e01"></a>
 ## 1 · `CrysTest.restrictScalars` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d4a4e17e9784 noted=d4a4e17e9784 -->

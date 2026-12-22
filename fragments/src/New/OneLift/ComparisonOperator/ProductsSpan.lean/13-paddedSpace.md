@@ -44,9 +44,9 @@ content_hash: 0b7e62b0cabf
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`inv_pow_le_firstMinimum_mul`](17-inv_pow_le_firstMinimum_mul.md#frag-3ca666bc)
 - [`firstMinimum_le_paddedSpace`](14-firstMinimum_le_paddedSpace.md#frag-753147a1)
-- [`exists_sum_choiceFn_eq_integral`](15-exists_sum_choiceFn_eq_integral.md#frag-800893f4)
+- [`exists_sum_choiceFn_eq_integral`](15-exists_sum_choiceFn_eq_integral.md#frag-e070dcf1)
+- [`inv_pow_le_firstMinimum_mul`](17-inv_pow_le_firstMinimum_mul.md#frag-3ca666bc)
 - [`exists_choiceFn_approx`](20-exists_choiceFn_approx.md#frag-c690dd47)
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: 0b7e62b0cabf
 ## 1 · `paddedSpace` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=40721c04b7c3 noted=40721c04b7c3 -->

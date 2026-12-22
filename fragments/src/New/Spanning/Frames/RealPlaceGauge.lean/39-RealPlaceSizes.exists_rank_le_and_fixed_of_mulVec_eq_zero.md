@@ -45,8 +45,8 @@ content_hash: 222cd0ddd7f4
 - [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`RealPlaceSizes.exists_isCommonBound`](41-RealPlaceSizes.exists_isCommonBound.md#frag-babff52a)
 - [`RealPlaceSizes.exists_orthonormal_mul_eq_zero_and_fixed`](40-RealPlaceSizes.exists_orthonormal_mul_eq_zero_and_fixed.md#frag-fe9eaaf7)
+- [`RealPlaceSizes.exists_isCommonBound`](41-RealPlaceSizes.exists_isCommonBound.md#frag-babff52a)
 <!-- /frag:links -->
 
 <a id="frag-f0d74477"></a>

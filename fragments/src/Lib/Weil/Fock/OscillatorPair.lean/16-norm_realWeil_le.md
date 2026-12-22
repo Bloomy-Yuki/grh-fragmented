@@ -50,7 +50,7 @@ content_hash: ccf04854a257
 ## 1 · `norm_realWeil_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3109c545bab2 noted=3109c545bab2 -->

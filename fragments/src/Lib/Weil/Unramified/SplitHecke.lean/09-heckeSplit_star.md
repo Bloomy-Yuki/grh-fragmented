@@ -55,10 +55,10 @@ content_hash: 1b1adf15c2a7
 - [`mem_sphericalAt_iff`](07-mem_sphericalAt_iff-and-1-more.md#frag-c2fb98c6)
 
 **Used by:**
+- [`heckePolyOp_eq_sum`](../HeckeTransfer.lean/06-heckePolyOp_eq_sum.md#frag-f10f032a) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`heckeSplit_dual`](10-heckeSplit_dual.md#frag-6349892d)
 - [`heckeSplit_adjoint`](12-heckeSplit_adjoint.md#frag-a7a8f12f)
 - [`heckeSplit_comm`](15-heckeSplit_comm.md#frag-afdcf7fd)
-- [`heckePolyOp_eq_sum`](../HeckeTransfer.lean/06-heckePolyOp_eq_sum.md#frag-f10f032a) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 <!-- /frag:links -->
 
 <a id="frag-19f8a56a"></a>

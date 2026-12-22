@@ -44,21 +44,21 @@ content_hash: c58417e033e6
 - [`negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e) · `src/Lib/CM/Integrality/LogTheta.lean`
 
 **Used by:**
-- [`exists_functional_equation_exponentSeries`](20-exists_functional_equation_exponentSeries.md#frag-02ffaefd)
-- [`exists_smul_rescale_negLogThetaPart_sub_rescale_eq`](19-exists_smul_rescale_negLogThetaPart_sub_rescale_eq.md#frag-06436e76)
-- [`exists_smul_negLogThetaPart_sub_rescale_eq`](18-exists_smul_negLogThetaPart_sub_rescale_eq.md#frag-2b7a27ec)
+- [`constantCoeff_negLogThetaPart`](13-constantCoeff_negLogThetaPart.md#frag-ccdb1b76)
 - [`expSubst_negLogThetaPart_sub_mem`](14-expSubst_negLogThetaPart_sub_mem.md#frag-2bf83dcc)
 - [`smul_exponentSeries`](15-smul_exponentSeries.md#frag-5dffa58d)
 - [`exists_rescale_theta_eq_mul_expSubst`](16-exists_rescale_theta_eq_mul_expSubst.md#frag-c0dbd609)
-- [`constantCoeff_negLogThetaPart`](13-constantCoeff_negLogThetaPart.md#frag-ccdb1b76)
-- [`CMLattice.norm_coeff_exponentSeries_eq_one`](32-CMLattice.norm_coeff_exponentSeries_eq_one.md#frag-e816203a)
+- [`exists_smul_negLogThetaPart_sub_rescale_eq`](18-exists_smul_negLogThetaPart_sub_rescale_eq.md#frag-b6b48c9f)
+- [`exists_smul_rescale_negLogThetaPart_sub_rescale_eq`](19-exists_smul_rescale_negLogThetaPart_sub_rescale_eq.md#frag-06436e76)
+- [`exists_functional_equation_exponentSeries`](20-exists_functional_equation_exponentSeries.md#frag-02ffaefd)
 - [`coeff_exponentSeries_eq_zero_of_lt`](21-coeff_exponentSeries_eq_zero_of_lt.md#frag-f681b165)
+- [`CMLattice.norm_coeff_exponentSeries_eq_one`](32-CMLattice.norm_coeff_exponentSeries_eq_one.md#frag-e816203a)
 - [`norm_coeff_exponentSeries_sub_le`](22-norm_coeff_exponentSeries_sub_le.md#frag-11b32c2d)
+- [`exists_seriesToCp_eq_exponentSeries_of_inert`](23-exists_seriesToCp_eq_exponentSeries_of_inert.md#frag-e43d484d)
+- [`exists_seriesToCp_eq_exponentSeries_of_ramified`](24-exists_seriesToCp_eq_exponentSeries_of_ramified.md#frag-cdf82c0b)
+- [`CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert`](35-CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert.md#frag-e928376e)
 - [`CMLattice.exists_exponentSeries_tsum_of_ramified`](36-CMLattice.exists_exponentSeries_tsum_of_ramified.md#frag-35e64549)
-- [`CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert`](35-CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert.md#frag-393eb9f9)
-- [`exists_seriesToCp_eq_exponentSeries_of_ramified`](24-exists_seriesToCp_eq_exponentSeries_of_ramified.md#frag-3eff87c2)
 - [`CMLattice.exists_exponent_tsum`](37-CMLattice.exists_exponent_tsum.md#frag-6d2ead36)
-- [`exists_seriesToCp_eq_exponentSeries_of_inert`](23-exists_seriesToCp_eq_exponentSeries_of_inert.md#frag-c31fd4a7)
 <!-- /frag:links -->
 
 <a id="frag-b6365968"></a>

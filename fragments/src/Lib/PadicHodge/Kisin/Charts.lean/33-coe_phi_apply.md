@@ -48,7 +48,7 @@ content_hash: 126f123efe13
 ## 1 · `coe_phi_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ad2be3f279a4 noted=ad2be3f279a4 -->

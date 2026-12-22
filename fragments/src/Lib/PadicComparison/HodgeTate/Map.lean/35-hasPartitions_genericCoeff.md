@@ -51,7 +51,7 @@ content_hash: aa2bba85b485
 ## 1 · `hasPartitions_genericCoeff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7997555d648a noted=7997555d648a -->

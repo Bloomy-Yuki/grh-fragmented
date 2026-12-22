@@ -40,26 +40,26 @@ content_hash: 05271c7020ba
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`zeroTerm_doubleDatum_rho`](../../../SiegelWeil/RallisInner/Doubling.lean/12-zeroTerm_doubleDatum_rho.md#frag-0df48984) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`homTarget_zeroTerm_pairWeil`](16-homTarget_zeroTerm_pairWeil.md#frag-17e7342c)
-- [`mul_eq_zero_of_zeroTerm_ne_zero`](../../../SiegelWeil/RallisInner/Doubling.lean/14-mul_eq_zero_of_zeroTerm_ne_zero.md#frag-2eebbc38) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`homSource_zeroTerm_pairWeil`](15-homSource_zeroTerm_pairWeil.md#frag-3a1a0d8d)
-- [`theta_sub_zeroTerm_rho_ratMap`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/07-theta_sub_zeroTerm_rho_ratMap.md#frag-3e6835ac) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub`](../../../SiegelWeil/Formula/WeilRange.lean/10-New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub.md#frag-4f7ad37b) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`theta_zeroTerm_stdColDatum_eq_zero`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/13-theta_zeroTerm_stdColDatum_eq_zero.md#frag-68e6eea6) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`zeroTerm_doubleDatum_rho`](../../../SiegelWeil/RallisInner/Doubling.lean/12-zeroTerm_doubleDatum_rho.md#frag-0df48984) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`mul_eq_zero_of_zeroTerm_ne_zero`](../../../SiegelWeil/RallisInner/Doubling.lean/14-mul_eq_zero_of_zeroTerm_ne_zero.md#frag-2eebbc38) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`constTermAt_smul_k`](../../../SiegelWeil/Tower/ConstantTerm.lean/08-constTermAt_smul_k.md#frag-f43acc0e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`homSource_kAdelic`, `homTarget_kAdelic`](08-homSource_kAdelic-and-4-more.md#frag-6950fa26)
-- [`frameAt_homTarget`](../../MixedModel/TargetZeroTerm.lean/03-frameAt_homTarget.md#frag-c695a8fa) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`homSlice_rho`](12-homSlice_rho.md#frag-f862fb5b)
+- [`homSource_zeroTerm_pairWeil`](15-homSource_zeroTerm_pairWeil.md#frag-3a1a0d8d)
+- [`homTarget_zeroTerm_pairWeil`](16-homTarget_zeroTerm_pairWeil.md#frag-17e7342c)
 - [`frameAt_homSource`](../../MixedModel/AdaptedSplitting.lean/07-frameAt_homSource-and-1-more.md#frag-ca30e132) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`adaptedTargetBasis`](../../MixedModel/TargetZeroTerm.lean/02-adaptedTargetBasis.md#frag-e4f49095) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
-- [`constTermAt_smul_k`](../../../SiegelWeil/Tower/ConstantTerm.lean/08-constTermAt_smul_k.md#frag-f43acc0e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`homSlice_rho`](12-homSlice_rho.md#frag-f862fb5b)
+- [`frameAt_homTarget`](../../MixedModel/TargetZeroTerm.lean/03-frameAt_homTarget.md#frag-c695a8fa) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`theta_zeroTerm_stdColDatum_eq_zero`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/13-theta_zeroTerm_stdColDatum_eq_zero.md#frag-68e6eea6) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`theta_sub_zeroTerm_rho_ratMap`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/07-theta_sub_zeroTerm_rho_ratMap.md#frag-3e6835ac) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 <!-- /frag:links -->
 
 <a id="frag-70a121db"></a>
 ## 1 · `dualFrame` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c8c69fa77778 noted=c8c69fa77778 -->

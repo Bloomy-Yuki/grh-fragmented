@@ -41,27 +41,27 @@ content_hash: f6915900082f
 - [`matrixToVec`, `vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`translatedBlockFn_leftMul`](53-translatedBlockFn_leftMul.md#frag-340b88cf)
-- [`finite_range_levelTranslate`](57-finite_range_levelTranslate.md#frag-391b74c5)
-- [`exists_leftMul_eq_and_blockAction_eq`](79-exists_leftMul_eq_and_blockAction_eq.md#frag-40f13c30)
-- [`leftMul_mem_integralBox_iff`](40-leftMul_mem_integralBox_iff.md#frag-41b7c0ec)
-- [`eq_smul_translatedBlockFn`](58-eq_smul_translatedBlockFn.md#frag-6e69a840)
-- [`levelTranslate`](55-levelTranslate.md#frag-7fa5f76f)
-- [`descentPairing_levelTranslate`](67-descentPairing_levelTranslate.md#frag-81c78be7)
-- [`cosetIndicator_leftMul_inv_of_fixed`](42-cosetIndicator_leftMul_inv_of_fixed.md#frag-8a0349fa)
-- [`levelTranslate_apply`](56-levelTranslate_apply.md#frag-8e26fb7d)
 - [`leftMul_apply`, `matrixAt_leftMul`](39-leftMul_apply-and-1-more.md#frag-a6e2c9b0)
+- [`leftMul_mem_integralBox_iff`](40-leftMul_mem_integralBox_iff.md#frag-e7158e81)
 - [`cosetIndicator_leftMul_inv`](41-cosetIndicator_leftMul_inv.md#frag-b267346f)
-- [`eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio`](72-eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio.md#frag-e3e7f13d)
+- [`cosetIndicator_leftMul_inv_of_fixed`](42-cosetIndicator_leftMul_inv_of_fixed.md#frag-8a0349fa)
+- [`translatedBlockFn_leftMul`](53-translatedBlockFn_leftMul.md#frag-340b88cf)
 - [`exists_leftMul_eq_of_translatedBlockFn_ne_zero`](54-exists_leftMul_eq_of_translatedBlockFn_ne_zero.md#frag-ea47c3ef)
-- [`descentPairing_translate`](66-descentPairing_translate.md#frag-ec352c43)
+- [`levelTranslate`](55-levelTranslate.md#frag-7fa5f76f)
+- [`levelTranslate_apply`](56-levelTranslate_apply.md#frag-8e26fb7d)
+- [`finite_range_levelTranslate`](57-finite_range_levelTranslate.md#frag-391b74c5)
+- [`eq_smul_translatedBlockFn`](58-eq_smul_translatedBlockFn.md#frag-6e69a840)
+- [`descentPairing_translate`](66-descentPairing_translate.md#frag-f4bf540a)
+- [`descentPairing_levelTranslate`](67-descentPairing_levelTranslate.md#frag-81c78be7)
+- [`eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio`](72-eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio.md#frag-e3e7f13d)
+- [`exists_leftMul_eq_and_blockAction_eq`](79-exists_leftMul_eq_and_blockAction_eq.md#frag-40f13c30)
 <!-- /frag:links -->
 
 <a id="frag-ca7dbe2d"></a>
 ## 1 · `leftMul` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7bd3e2bc0da8 noted=7bd3e2bc0da8 -->

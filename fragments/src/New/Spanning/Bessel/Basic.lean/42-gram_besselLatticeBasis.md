@@ -43,9 +43,9 @@ content_hash: 2102cdc5fe79
 - [`Filling.scaleAt`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-21ce42c5) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
+- [`form_vectorOfLastEntry`](../../Frames/StandardLevel.lean/03-form_vectorOfLastEntry.md#frag-b0119ccd) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`toLatticeBasis`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-87570e10) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`classCoord_conj_splitGram`](../../Unfolding/Terms.lean/25-classCoord_conj_splitGram.md#frag-a68e1812) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`form_vectorOfLastEntry`](../../Frames/StandardLevel.lean/03-form_vectorOfLastEntry.md#frag-b0119ccd) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-39292cb7"></a>

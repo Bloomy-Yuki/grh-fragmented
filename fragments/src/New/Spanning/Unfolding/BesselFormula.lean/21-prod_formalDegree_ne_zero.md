@@ -48,7 +48,7 @@ content_hash: "213975096124"
 ## 1 · `prod_formalDegree_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aaa14b0d1cae noted=aaa14b0d1cae -->

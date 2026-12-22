@@ -57,7 +57,7 @@ content_hash: 78b5217dc15b
 ## 1 · `columnLineKernel_weightFn` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a9dd64ec4702 noted=a9dd64ec4702 -->

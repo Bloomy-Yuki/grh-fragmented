@@ -46,11 +46,11 @@ content_hash: 7c6c07944037
 - [`xi_mul_tau`](../Ainf.lean/13-xi_mul_tau.md#frag-3d54dbb4) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`Bmax.exists_frobEnd_sub_eq_and_coe_eq`](../DeRhamPeriods.lean/24-Bmax.exists_frobEnd_sub_eq_and_coe_eq.md#frag-347be1bb) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`eq_zero_of_map_ainfToBPlus_eq_zero`](../../Kisin/Bicommutant.lean/12-eq_zero_of_map_ainfToBPlus_eq_zero.md#frag-5ecf385e) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
-- [`map_dvd_of_forall_mul_eq_smul_map`](../../Kisin/PeriodMatrixFrame.lean/09-map_dvd_of_forall_mul_eq_smul_map.md#frag-8d820f12) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
 - [`eventually_approx_sum_extendedCoord`](../../Kisin/Bicommutant.lean/23-eventually_approx_sum_extendedCoord.md#frag-96eff7c8) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`map_dvd_of_forall_mul_eq_smul_map`](../../Kisin/PeriodMatrixFrame.lean/09-map_dvd_of_forall_mul_eq_smul_map.md#frag-8d820f12) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
 - [`BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero`](35-BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero.md#frag-f98122db)
+- [`Bmax.exists_frobEnd_sub_eq_and_coe_eq`](../DeRhamPeriods.lean/24-Bmax.exists_frobEnd_sub_eq_and_coe_eq.md#frag-347be1bb) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 <!-- /frag:links -->
 
 <a id="frag-4495ba30"></a>

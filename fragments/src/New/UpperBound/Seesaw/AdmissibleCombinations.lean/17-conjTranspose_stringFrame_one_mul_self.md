@@ -47,7 +47,7 @@ content_hash: 8610638f6b96
 ## 1 · `conjTranspose_stringFrame_one_mul_self` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=de5f97c88236 noted=de5f97c88236 -->

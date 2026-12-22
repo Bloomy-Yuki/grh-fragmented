@@ -42,10 +42,10 @@ content_hash: 4b9d41360af0
 
 **Used by:**
 - [`exists_centreCoeff_ne_zero`](33-exists_centreCoeff_ne_zero.md#frag-b8bcf520)
-- [`shiftedMean_add_of_isIntMatrix`](37-shiftedMean_add_of_isIntMatrix.md#frag-0d51e570)
 - [`isIntMatrix_of_shiftedMean_ne_zero`](36-isIntMatrix_of_shiftedMean_ne_zero.md#frag-271e08d5)
-- [`centreCoeff_eq_zero_of_unimodular`](39-centreCoeff_eq_zero_of_unimodular.md#frag-9adb5105)
+- [`shiftedMean_add_of_isIntMatrix`](37-shiftedMean_add_of_isIntMatrix.md#frag-0d51e570)
 - [`isIntMatrix_inv_siegelBracket`](38-isIntMatrix_inv_siegelBracket.md#frag-ebf52bf6)
+- [`centreCoeff_eq_zero_of_unimodular`](39-centreCoeff_eq_zero_of_unimodular.md#frag-9adb5105)
 <!-- /frag:links -->
 
 <a id="frag-65b6de1c"></a>

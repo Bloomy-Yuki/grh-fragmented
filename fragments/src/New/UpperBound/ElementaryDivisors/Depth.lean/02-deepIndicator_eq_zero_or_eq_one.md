@@ -40,15 +40,15 @@ content_hash: bb327884b63b
 - [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
-- [`exists_le_weight_of_mem_deepForms`](27-exists_le_weight_of_mem_deepForms.md#frag-4de3cda4)
 - [`specializeShallow_polyOfCoeffs_mem_vanishingIdeal_pow`](26-specializeShallow_polyOfCoeffs_mem_vanishingIdeal_pow.md#frag-f12e4688)
+- [`exists_le_weight_of_mem_deepForms`](27-exists_le_weight_of_mem_deepForms.md#frag-4de3cda4)
 <!-- /frag:links -->
 
 <a id="frag-69cd4d89"></a>
 ## 1 · `deepIndicator_eq_zero_or_eq_one` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=27996b729dc4 noted=27996b729dc4 -->

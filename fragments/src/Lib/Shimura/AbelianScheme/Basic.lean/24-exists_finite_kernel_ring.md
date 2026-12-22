@@ -42,10 +42,10 @@ content_hash: 6d08a4708481
 - [`eq_zero_iff_factors_zero_section`](21-eq_zero_iff_factors_zero_section.md#frag-e1d5397e)
 
 **Used by:**
-- [`exists_isAdditive_schemeMap_comp_eq_smul`](../../Deformation/TangentBound.lean/09-exists_isAdditive_schemeMap_comp_eq_smul.md#frag-13a959fb) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`exists_isAdditive_comp_eq_of_isIsogeny`](../IsogenyFlatness.lean/04-exists_isAdditive_comp_eq_of_isIsogeny.md#frag-d6cbfa1f) · `src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean`
 - [`ker_factors_of_points`](../../CongruenceRelation/KernelReduction.lean/04-ker_factors_of_points.md#frag-775c9f25) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 - [`exists_isLocalEquation_pow_sectionCount`](../../CongruenceRelation/KernelReduction.lean/22-exists_isLocalEquation_pow_sectionCount.md#frag-c42348c4) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`exists_isAdditive_comp_eq_of_isIsogeny`](../IsogenyFlatness.lean/04-exists_isAdditive_comp_eq_of_isIsogeny.md#frag-d6cbfa1f) · `src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean`
+- [`exists_isAdditive_schemeMap_comp_eq_smul`](../../Deformation/TangentBound.lean/09-exists_isAdditive_schemeMap_comp_eq_smul.md#frag-13a959fb) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`exists_local_universal_point`](../../Deformation/TangentCount.lean/03-exists_local_universal_point.md#frag-f69999ca) · `src/Lib/Shimura/Deformation/TangentCount.lean`
 <!-- /frag:links -->
 

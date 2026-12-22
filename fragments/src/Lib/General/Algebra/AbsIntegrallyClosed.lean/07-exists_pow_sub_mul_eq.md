@@ -40,15 +40,15 @@ content_hash: 642f0f8393f0
 - [`IsAbsIntegrallyClosed`](02-frobPow-and-2-more.md#frag-bc7e9f28)
 
 **Used by:**
-- [`Witt.artin_schreier_witt`](../../../PadicHodge/PeriodRings/Ainf.lean/35-Witt.artin_schreier_witt-and-2-more.md#frag-5c72f6bb) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`IsAbsIntegrallyClosed.exists_notMem_and_inv_notMem`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/14-IsAbsIntegrallyClosed.exists_notMem_and_inv_notMem.md#frag-e6855047) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
+- [`Witt.artin_schreier_witt`](../../../PadicHodge/PeriodRings/Ainf.lean/35-Witt.artin_schreier_witt-and-2-more.md#frag-5c72f6bb) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 <!-- /frag:links -->
 
 <a id="frag-c1f88cf6"></a>
 ## 1 · `exists_pow_sub_mul_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=30ab5fffed7e noted=30ab5fffed7e -->

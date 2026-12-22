@@ -43,8 +43,8 @@ content_hash: 64d8f15bcef5
 - [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
-- [`lift_piTensor_integratedRep`](../../Lift.lean/20-lift_piTensor_integratedRep.md#frag-493f6067) · `src/Lib/Weil/Lift.lean`
 - [`isThetaLift_thetaKernel`](../../CompactLift/DefiniteThetaLift.lean/07-isThetaLift_thetaKernel.md#frag-614e688c) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
+- [`lift_piTensor_integratedRep`](../../Lift.lean/20-lift_piTensor_integratedRep.md#frag-493f6067) · `src/Lib/Weil/Lift.lean`
 - [`Exchange.IsEdgeFamily.modTransposedLift_formRep_inv_apply`](../../../../New/Determinant/Chain/TriangleLifts.lean/08-Exchange.IsEdgeFamily.modTransposedLift_formRep_inv_apply.md#frag-9b551210) · `src/New/Determinant/Chain/TriangleLifts.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 64d8f15bcef5
 ## 1 · `lift_omega_left` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ffa1c23e9eb3 noted=ffa1c23e9eb3 -->

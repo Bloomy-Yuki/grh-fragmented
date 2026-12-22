@@ -50,7 +50,7 @@ content_hash: cec8a239f9a8
 ## 1 · `smul_idem_smul_mem_lattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b0a627976556 noted=b0a627976556 -->

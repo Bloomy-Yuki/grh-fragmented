@@ -41,15 +41,15 @@ content_hash: 10270f632c64
 - [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`](../ShortIsotropicVectors.lean/README.md)
+- [`src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`](../ThetaLiftConvergence.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-78566789"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc8764be00d0 noted=bc8764be00d0 -->
@@ -61,10 +61,7 @@ import Lib.Weil.DualPair.ThetaLiftConvergence
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-963460db"></a>

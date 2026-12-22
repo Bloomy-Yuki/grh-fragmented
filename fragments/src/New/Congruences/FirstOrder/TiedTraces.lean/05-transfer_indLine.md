@@ -47,7 +47,7 @@ content_hash: 5f656c24726b
 ## 1 · `transfer_indLine` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dbcc238bc538 noted=dbcc238bc538 -->

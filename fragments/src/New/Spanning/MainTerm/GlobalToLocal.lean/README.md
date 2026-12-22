@@ -42,7 +42,7 @@
 | 30 | [`IsFillingData.cosetAmplitude_eq_kloostermanSum_smul`](30-IsFillingData.cosetAmplitude_eq_kloostermanSum_smul.md) | theorem | 885–959 | — | — | ⬜ | *not described yet* |
 | 31 | [`IsFillingData.scaledOrbitalIntegral_smul_eq_cosetAmplitude`](31-IsFillingData.scaledOrbitalIntegral_smul_eq_cosetAmplitude.md) | theorem | 962–996 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TopCorrelation.lean](../../Frames/TopCorrelation.lean/README.md) · [FillingLevel.lean](../FillingLevel.lean/README.md) · [KloostermanSum.lean](../KloostermanSum.lean/README.md) · [AmplitudeSums.lean](../../Unfolding/AmplitudeSums.lean/README.md)
+**Uses files:** [`src/New/Spanning/Frames/TopCorrelation.lean`](../../Frames/TopCorrelation.lean/README.md) · [`src/New/Spanning/MainTerm/FillingLevel.lean`](../FillingLevel.lean/README.md) · [`src/New/Spanning/MainTerm/KloostermanSum.lean`](../KloostermanSum.lean/README.md) · [`src/New/Spanning/Unfolding/AmplitudeSums.lean`](../../Unfolding/AmplitudeSums.lean/README.md)
 
-**Used by files:** [SiegelTopBound.lean](../SiegelTopBound.lean/README.md)
+**Used by files:** [`src/New/Spanning/MainTerm/SiegelTopBound.lean`](../SiegelTopBound.lean/README.md)
 <!-- /frag:index -->

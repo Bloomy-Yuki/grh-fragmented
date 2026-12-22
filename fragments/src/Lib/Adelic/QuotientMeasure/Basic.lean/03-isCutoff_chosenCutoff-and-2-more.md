@@ -39,8 +39,8 @@ content_hash: e06c8ed9533c
 - [`HasCutoff`, `IsCutoff`, `chosenCutoff`](02-Subgroup.IsCocompact-and-5-more.md#frag-c7ea95a2)
 
 **Used by:**
-- [`measurePreserving_orbitMeasure`](12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-30e5a81b)
 - [`identDistrib_orbitMeasure_of_unfold`](06-identDistrib_orbitMeasure_of_unfold.md#frag-5d12fd31)
+- [`measurePreserving_orbitMeasure`](12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-30e5a81b)
 - [`New.lintegral_tsum_block`](../IwasawaUnfolding.lean/07-New.lintegral_tsum_block.md#frag-b2b55c61) · `src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean`
 <!-- /frag:links -->
 

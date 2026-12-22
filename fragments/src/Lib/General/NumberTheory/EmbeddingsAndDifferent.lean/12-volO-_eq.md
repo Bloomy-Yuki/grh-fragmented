@@ -40,22 +40,22 @@ content_hash: fac659e9bde4
 - [`abs_discr_eq_rootDiscr_pow`, `rootDiscr_pos`](05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-92396756)
 
 **Used by:**
-- [`two_pow_mul_pairCountScale_mul_le`](../../../../New/Spanning/RemainingTerms/OrbitSize.lean/11-two_pow_mul_pairCountScale_mul_le.md#frag-0b1ff926) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
+- [`volume_pi_ball_prod_integral`](../../../Adelic/Reduction/MinkowskiTheorems.lean/03-volume_pi_ball_prod_integral.md#frag-693e3d31) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
+- [`New.norm_sub_one_le_of_normDensity_eq`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/20-New.norm_sub_one_le_of_normDensity_eq.md#frag-d0c80e8a) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`New.abs_log_mass_ratio_sub_le`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/21-New.abs_log_mass_ratio_sub_le.md#frag-8596a373) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`scaledSiegelConst_mul_decayConst_le`](../../../../New/Spanning/MainTerm/EnergyEstimate.lean/09-scaledSiegelConst_mul_decayConst_le.md#frag-528f762a) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
 - [`one_le_pow_mul_prod_poissonConst`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/49-one_le_pow_mul_prod_poissonConst.md#frag-57ef0d0e) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`volume_pi_ball_prod_integral`](../../../Adelic/Reduction/MinkowskiTheorems.lean/03-volume_pi_ball_prod_integral.md#frag-693e3d31) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
+- [`two_pow_mul_pairCountScale_mul_le`](../../../../New/Spanning/RemainingTerms/OrbitSize.lean/11-two_pow_mul_pairCountScale_mul_le.md#frag-0b1ff926) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
 - [`pairingBoundConst_le`](../../../../New/Spanning/RemainingTerms/OrbitSize.lean/12-pairingBoundConst_le.md#frag-6a96c674) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
-- [`New.abs_log_mass_ratio_sub_le`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/21-New.abs_log_mass_ratio_sub_le.md#frag-8596a373) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`scaledSiegelConst_le`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/21-scaledSiegelConst_le.md#frag-b270c61d) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`prod_frameMass_mul_openCellConst_eq`](../../../../New/Spanning/Unfolding/FrameMass.lean/20-prod_frameMass_mul_openCellConst_eq.md#frag-b49c5dd7) · `src/New/Spanning/Unfolding/FrameMass.lean`
-- [`New.norm_sub_one_le_of_normDensity_eq`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/20-New.norm_sub_one_le_of_normDensity_eq.md#frag-d0c80e8a) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 <!-- /frag:links -->
 
 <a id="frag-77de2153"></a>
 ## 1 · `volÔ_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7878b1424e51 noted=7878b1424e51 -->

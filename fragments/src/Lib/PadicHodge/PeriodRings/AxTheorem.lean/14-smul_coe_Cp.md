@@ -38,28 +38,28 @@ content_hash: cca31e02b7c2
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.Period.eq_zero_of_smul_eq_cyclotomicGp_zpow_smul`](../../TateSen.lean/05-New.Period.eq_zero_of_smul_eq_cyclotomicGp_zpow_smul.md#frag-0b3334a6) · `src/Lib/PadicHodge/TateSen.lean`
 - [`PadicTest.uniqueLift_comp_eq_uniqueLift_twist`](../../../PadicComparison/HodgeTate/GaloisWeight.lean/03-PadicTest.uniqueLift_comp_eq_uniqueLift_twist.md#frag-14b41a66) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`forall_smul_eq_iff_mem_localFieldOf`](../../TateSen.lean/09-forall_smul_eq_iff_mem_localFieldOf.md#frag-29d08b57) · `src/Lib/PadicHodge/TateSen.lean`
-- [`hodgeTateMaps`](../../Crystalline/Basic.lean/11-hodgeTateMaps.md#frag-2b075868) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
-- [`exists_period_map`](../../../PadicComparison/HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
-- [`toWittResidue_smul_of_isFrob`](../Ainf.lean/49-toWittResidue_smul_of_isFrob.md#frag-4973fc70) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`eq_of_complexEmbeddingOf_localChart_eq`](../../../../New/Congruences/LocalLoss/Basic.lean/23-eq_of_complexEmbeddingOf_localChart_eq.md#frag-4d1d9247) · `src/New/Congruences/LocalLoss/Basic.lean`
-- [`tendsto_jump`](../../Limit/TraceLimit.lean/20-tendsto_jump.md#frag-63a6123f) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`hodgeTateMap_galois_twist`](../../../PadicComparison/HodgeTate/GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-6b082012) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`exists_period_map`](../../../PadicComparison/HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`hodgeTateMaps`](../../Crystalline/Basic.lean/11-hodgeTateMaps.md#frag-2b075868) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`mem_hodgeTateMaps_of_span`](../../Crystalline/HodgeTateForms.lean/04-mem_hodgeTateMaps_of_span.md#frag-c5ba98fd) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
 - [`mem_of_fixed_thetaPhiInvS`](../../Kisin/Charts.lean/48-mem_of_fixed_thetaPhiInvS.md#frag-6c5e2dbe) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`exists_smul_teichmuller_eq`](../../Kisin/KummerChartExistence.lean/10-exists_smul_teichmuller_eq.md#frag-b0e5062e) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`tendsto_jump`](../../Limit/TraceLimit.lean/20-tendsto_jump.md#frag-63a6123f) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`toWittResidue_smul_of_isFrob`](../Ainf.lean/49-toWittResidue_smul_of_isFrob.md#frag-4973fc70) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`axRadius_succ_le_norm_sub_of_mem`](33-axRadius_succ_le_norm_sub_of_mem.md#frag-812651be)
 - [`mu_sq_dvd_smul_mu_sub`](../DeRhamPeriods.lean/04-mu_sq_dvd_smul_mu_sub.md#frag-a629c802) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
+- [`New.Period.eq_zero_of_smul_eq_cyclotomicGp_zpow_smul`](../../TateSen.lean/05-New.Period.eq_zero_of_smul_eq_cyclotomicGp_zpow_smul.md#frag-0b3334a6) · `src/Lib/PadicHodge/TateSen.lean`
 - [`New.Period.le_of_hodgeTate_stable`](../../TateSen.lean/08-New.Period.le_of_hodgeTate_stable.md#frag-a63cac2b) · `src/Lib/PadicHodge/TateSen.lean`
-- [`exists_smul_teichmuller_eq`](../../Kisin/KummerChartExistence.lean/10-exists_smul_teichmuller_eq.md#frag-b0e5062e) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
-- [`mem_hodgeTateMaps_of_span`](../../Crystalline/HodgeTateForms.lean/04-mem_hodgeTateMaps_of_span.md#frag-c5ba98fd) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
+- [`forall_smul_eq_iff_mem_localFieldOf`](../../TateSen.lean/09-forall_smul_eq_iff_mem_localFieldOf.md#frag-29d08b57) · `src/Lib/PadicHodge/TateSen.lean`
+- [`eq_of_complexEmbeddingOf_localChart_eq`](../../../../New/Congruences/LocalLoss/Basic.lean/23-eq_of_complexEmbeddingOf_localChart_eq.md#frag-4d1d9247) · `src/New/Congruences/LocalLoss/Basic.lean`
 <!-- /frag:links -->
 
 <a id="frag-d8be3084"></a>
 ## 1 · `smul_coe_Cp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1491285b094d noted=1491285b094d -->

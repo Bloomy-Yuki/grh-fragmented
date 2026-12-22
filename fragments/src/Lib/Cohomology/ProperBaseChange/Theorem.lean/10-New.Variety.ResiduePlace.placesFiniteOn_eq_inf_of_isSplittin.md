@@ -49,7 +49,7 @@ content_hash: bb9ff28802f2
 ## 1 · `New.Variety.ResiduePlace.placesFiniteOn_eq_inf_of_isSplitting` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=27bc5c88318e noted=27bc5c88318e -->

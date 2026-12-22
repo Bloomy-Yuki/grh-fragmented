@@ -56,7 +56,7 @@ content_hash: 65a06663ce1c
 ## 1 · `heckePolyOp_mul_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3870123678da noted=3870123678da -->

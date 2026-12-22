@@ -50,10 +50,10 @@ content_hash: d7d8abbddea7
 - [`ParamsCorrespond.isEdge_jointHarmonic`](../Lift.lean/25-ParamsCorrespond.isEdge_jointHarmonic.md#frag-09e5f250) · `src/Lib/Weil/Lift.lean`
 
 **Used by:**
-- [`isEdgeFamily_triangleKernel`, `exists_isLeftPair`](../../../New/Determinant/Chain/TriangleLifts.lean/32-isEdgeFamily_triangleKernel-and-1-more.md#frag-18b31996) · `src/New/Determinant/Chain/TriangleLifts.lean`
-- [`isEdgeFamily_grid_succ_right`](../../../New/Determinant/AuxiliaryForms/PathData.lean/18-isEdgeFamily_grid_succ_right.md#frag-2862d1e6) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`isEdgeFamily_grid_succ_left`](../../../New/Determinant/AuxiliaryForms/PathData.lean/17-isEdgeFamily_grid_succ_left.md#frag-7f62d0a1) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`isEdgeFamily_grid_succ_right`](../../../New/Determinant/AuxiliaryForms/PathData.lean/18-isEdgeFamily_grid_succ_right.md#frag-2862d1e6) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`exists_triangleRep_triangleLift_eq_smul`](../../../New/Determinant/Chain/TriangleLifts.lean/20-exists_triangleRep_triangleLift_eq_smul.md#frag-958b4e6b) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`isEdgeFamily_triangleKernel`, `exists_isLeftPair`](../../../New/Determinant/Chain/TriangleLifts.lean/32-isEdgeFamily_triangleKernel-and-1-more.md#frag-18b31996) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`exists_isReversedPair`](../../../New/Determinant/Chain/TriangleLifts.lean/33-exists_isReversedPair.md#frag-d1590c52) · `src/New/Determinant/Chain/TriangleLifts.lean`
 <!-- /frag:links -->
 

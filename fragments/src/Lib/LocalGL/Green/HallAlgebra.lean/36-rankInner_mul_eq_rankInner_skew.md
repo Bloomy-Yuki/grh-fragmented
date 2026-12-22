@@ -53,7 +53,7 @@ content_hash: c5d0448c7c6d
 ## 1 · `rankInner_mul_eq_rankInner_skew` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8f497d96cbe3 noted=8f497d96cbe3 -->

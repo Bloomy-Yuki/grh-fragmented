@@ -41,8 +41,8 @@ content_hash: 7ad963e9244f
 - [`groupMeasure`, `partialGroupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f) · `src/New/Spanning/Frames/Levels.lean`
 
 **Used by:**
-- [`IsCutBessel.norm_floorForm_zero_le`](../RealBandLimits.lean/22-IsCutBessel.norm_floorForm_zero_le.md#frag-1e88ceaa) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`enorm_floorForm_le`](../FiniteShells.lean/16-enorm_floorForm_le.md#frag-4af5f00d) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`IsCutBessel.norm_floorForm_zero_le`](../RealBandLimits.lean/22-IsCutBessel.norm_floorForm_zero_le.md#frag-1e88ceaa) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`floorForm_eq_zero_of_lt`](../RealShells.lean/13-floorForm_eq_zero_of_lt.md#frag-88612d8a) · `src/New/Spanning/Frames/RealShells.lean`
 - [`norm_floorForm_le`](../RealShells.lean/25-norm_floorForm_le.md#frag-c19f8cf1) · `src/New/Spanning/Frames/RealShells.lean`
 <!-- /frag:links -->

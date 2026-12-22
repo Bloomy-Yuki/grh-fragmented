@@ -38,47 +38,47 @@ Defines the index set `New.PrimePadicIso`: pairs $\iota=(l,\ \mathbb{C}\cong\ove
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`Carries.fromBlocks`](../TwistedLattice.lean/05-Carries.fromBlocks.md#frag-01f5bd51) · `src/New/Reduction/Lattices/TwistedLattice.lean`
-- [`IsComparisonOperator.norm_padic_det_liftCompression_le`](../../../OneLift/LiftVolumeHeight.lean/26-IsComparisonOperator.norm_padic_det_liftCompression_le.md#frag-043b5acd) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`IsRegularFamily.heightLe_of_eq_zpow_mul`](../../../OneLift/HeckeValues/TwistedRatio.lean/17-IsRegularFamily.heightLe_of_eq_zpow_mul.md#frag-053c9f5a) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
+- [`New.exists_isRegularFamily`](../../../Congruences/FitTwistsExist.lean/20-New.exists_isRegularFamily.md#frag-d1d2e877) · `src/New/Congruences/FitTwistsExist.lean`
+- [`HasSmallRatios.heightLe_inv_rpow_mul_prod`](../../../Determinant/Chain/Moduli.lean/14-HasSmallRatios.heightLe_inv_rpow_mul_prod.md#frag-3c93e4a5) · `src/New/Determinant/Chain/Moduli.lean`
+- [`HasSmallRatios.heightLe_inv_rpow_mul_prod_quotientRatio`](../../../Determinant/Chain/NormOfChain.lean/17-HasSmallRatios.heightLe_inv_rpow_mul_prod_quotientRatio.md#frag-da77fb10) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`IsDenominatorBound`](../../../Determinant/Twist/FitTwists.lean/09-IsDenominatorBound.md#frag-5a8166df) · `src/New/Determinant/Twist/FitTwists.lean`
+- [`HasSmallRatios`](../../../Determinant/Twist/FitTwists.lean/11-HasSmallRatios.md#frag-877357c2) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`IsRegularFamily`](../../../Determinant/Twist/FitTwists.lean/12-IsRegularFamily.md#frag-0696a4d4) · `src/New/Determinant/Twist/FitTwists.lean`
-- [`inv_const`, `of_le`](08-of_le-and-1-more.md#frag-170b2aac)
+- [`IsAuxiliaryForm`](../../../Determinant/Twist/LongForms.lean/02-IsAuxiliaryForm.md#frag-72e07d13) · `src/New/Determinant/Twist/LongForms.lean`
+- [`HasSmallRatios.heightLe_inv_rpow_mul_prod_turnRatio`](../../../Determinant/Twist/LongForms.lean/04-HasSmallRatios.heightLe_inv_rpow_mul_prod_turnRatio.md#frag-929f3f20) · `src/New/Determinant/Twist/LongForms.lean`
+- [`exists_hasSmallRatios_heightLe_liftDeterminant_div`](../../../Determinant/Twist/LongForms.lean/06-exists_hasSmallRatios_heightLe_liftDeterminant_div.md#frag-5f3b7936) · `src/New/Determinant/Twist/LongForms.lean`
 - [`heightLe_chainDeterminant_one_div`](../../../Determinant/Twist/LongForms.lean/08-heightLe_chainDeterminant_one_div.md#frag-2929c2b2) · `src/New/Determinant/Twist/LongForms.lean`
 - [`integral_forms_long`](../../../Determinant/Twist/LongForms.lean/09-integral_forms_long.md#frag-32e23b36) · `src/New/Determinant/Twist/LongForms.lean`
-- [`heightLe_inv_ratio`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/20-heightLe_inv_ratio.md#frag-3705544e) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`mem_integralVectors_targetLattice`](../../IntegralTargetForms.lean/04-mem_integralVectors_targetLattice-and-2-more.md#frag-3a96f134) · `src/New/Reduction/IntegralTargetForms.lean`
-- [`integralRamified`](../../ShortAndEnough.lean/13-integralRamified.md#frag-3ab339a1) · `src/New/Reduction/ShortAndEnough.lean`
-- [`HasSmallRatios.heightLe_inv_rpow_mul_prod`](../../../Determinant/Chain/Moduli.lean/14-HasSmallRatios.heightLe_inv_rpow_mul_prod.md#frag-3c93e4a5) · `src/New/Determinant/Chain/Moduli.lean`
-- [`covolume_add_index_nonneg`](../TwistedLattice.lean/28-covolume_add_index_nonneg.md#frag-3db6fa83) · `src/New/Reduction/Lattices/TwistedLattice.lean`
 - [`heightLe_norm_trivialLift_sq`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/14-heightLe_norm_trivialLift_sq.md#frag-415e21d2) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
-- [`normalizedPoincare_mem_integralVectors`](../../ShortAndEnough.lean/18-normalizedPoincare_mem_integralVectors.md#frag-42b8ccc8) · `src/New/Reduction/ShortAndEnough.lean`
+- [`IsRegularFamily.heightLe_of_eq_zpow_mul`](../../../OneLift/HeckeValues/TwistedRatio.lean/17-IsRegularFamily.heightLe_of_eq_zpow_mul.md#frag-053c9f5a) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
+- [`heightLe_inv_ratio`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/20-heightLe_inv_ratio.md#frag-de890c6e) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`heightLe_inv_heckeValueProd_div`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/25-heightLe_inv_heckeValueProd_div.md#frag-6b144ee3) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`IsComparisonOperator.norm_padic_det_liftCompression_le`](../../../OneLift/LiftVolumeHeight.lean/26-IsComparisonOperator.norm_padic_det_liftCompression_le.md#frag-043b5acd) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`heightLe_liftDeterminant_ratio`](../../../OneLift/LiftVolumeHeight.lean/29-heightLe_liftDeterminant_ratio.md#frag-bfe1d33f) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`targetLattice`](../../IntegralTargetForms.lean/03-targetLattice.md#frag-441a5056) · `src/New/Reduction/IntegralTargetForms.lean`
+- [`mem_integralVectors_targetLattice`](../../IntegralTargetForms.lean/04-mem_integralVectors_targetLattice-and-2-more.md#frag-3a96f134) · `src/New/Reduction/IntegralTargetForms.lean`
+- [`HeightLe`](03-HeightLe.md#frag-cc0bcb79)
 - [`mono`](05-mono.md#frag-4b59e43a)
 - [`rpow_mul`](06-rpow_mul.md#frag-505c3c03)
-- [`neg_le_of_norm_map_le`](13-neg_le_of_norm_map_le.md#frag-5929bf86)
-- [`IsDenominatorBound`](../../../Determinant/Twist/FitTwists.lean/09-IsDenominatorBound.md#frag-5a8166df) · `src/New/Determinant/Twist/FitTwists.lean`
-- [`exists_hasSmallRatios_heightLe_liftDeterminant_div`](../../../Determinant/Twist/LongForms.lean/06-exists_hasSmallRatios_heightLe_liftDeterminant_div.md#frag-5f3b7936) · `src/New/Determinant/Twist/LongForms.lean`
-- [`mem_integralVectors`](../TwistedLattice.lean/09-mem_integralVectors.md#frag-65d4f2bd) · `src/New/Reduction/Lattices/TwistedLattice.lean`
-- [`heightLe_inv_heckeValueProd_div`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/25-heightLe_inv_heckeValueProd_div.md#frag-6b144ee3) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`IsAuxiliaryForm`](../../../Determinant/Twist/LongForms.lean/02-IsAuxiliaryForm.md#frag-72e07d13) · `src/New/Determinant/Twist/LongForms.lean`
-- [`IndexLe`](../TwistedLattice.lean/10-IndexLe.md#frag-7586ec63) · `src/New/Reduction/Lattices/TwistedLattice.lean`
-- [`heightLe_pow_mul_det_gram`](../TwistedLattice.lean/27-heightLe_pow_mul_det_gram.md#frag-80233f8b) · `src/New/Reduction/Lattices/TwistedLattice.lean`
-- [`HasSmallRatios`](../../../Determinant/Twist/FitTwists.lean/11-HasSmallRatios.md#frag-877357c2) · `src/New/Determinant/Twist/FitTwists.lean`
-- [`HasSmallRatios.heightLe_inv_rpow_mul_prod_turnRatio`](../../../Determinant/Twist/LongForms.lean/04-HasSmallRatios.heightLe_inv_rpow_mul_prod_turnRatio.md#frag-929f3f20) · `src/New/Determinant/Twist/LongForms.lean`
-- [`heightLe_liftDeterminant_ratio`](../../../OneLift/LiftVolumeHeight.lean/29-heightLe_liftDeterminant_ratio.md#frag-938cb516) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`norm_pow_mul_det_gram_le`](../TwistedLattice.lean/26-norm_pow_mul_det_gram_le.md#frag-a786707b) · `src/New/Reduction/Lattices/TwistedLattice.lean`
-- [`code`](../TwistedLattice.lean/01-imports.md#frag-ad02723c) · `src/New/Reduction/Lattices/TwistedLattice.lean`
-- [`conj`](../TwistedLattice.lean/02-conj-and-2-more.md#frag-aed3e2e9) · `src/New/Reduction/Lattices/TwistedLattice.lean`
-- [`exists_matrix_elim_mem_lattice`](../TwistedLattice.lean/25-exists_matrix_elim_mem_lattice.md#frag-b11119ce) · `src/New/Reduction/Lattices/TwistedLattice.lean`
-- [`integralVectors`](../TwistedLattice.lean/08-integralVectors.md#frag-b7d9485c) · `src/New/Reduction/Lattices/TwistedLattice.lean`
-- [`HeightLe`](03-HeightLe.md#frag-cc0bcb79)
-- [`indexLe_of_colengthDvd`](../TwistedLattice.lean/13-indexLe_of_colengthDvd.md#frag-ccf215cd) · `src/New/Reduction/Lattices/TwistedLattice.lean`
-- [`New.exists_isRegularFamily`](../../../Congruences/FitTwistsExist.lean/20-New.exists_isRegularFamily.md#frag-cd182b5e) · `src/New/Congruences/FitTwistsExist.lean`
-- [`prod`](10-prod-and-1-more.md#frag-d1a6774e)
-- [`HasSmallRatios.heightLe_inv_rpow_mul_prod_quotientRatio`](../../../Determinant/Chain/NormOfChain.lean/17-HasSmallRatios.heightLe_inv_rpow_mul_prod_quotientRatio.md#frag-da77fb10) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`of_mul_le`](07-of_mul_le.md#frag-e5804f9c)
+- [`of_le`, `inv_const`](08-of_le-and-1-more.md#frag-c50658e6)
+- [`prod`](10-prod-and-1-more.md#frag-d1a6774e)
+- [`neg_le_of_norm_map_le`](13-neg_le_of_norm_map_le.md#frag-5929bf86)
+- [commands](../TwistedLattice.lean/01-imports.md#frag-ad02723c) · `src/New/Reduction/Lattices/TwistedLattice.lean`
+- [`conj`](../TwistedLattice.lean/02-conj-and-2-more.md#frag-aed3e2e9) · `src/New/Reduction/Lattices/TwistedLattice.lean`
+- [`Carries.fromBlocks`](../TwistedLattice.lean/05-Carries.fromBlocks.md#frag-01f5bd51) · `src/New/Reduction/Lattices/TwistedLattice.lean`
 - [`TwistedLattice`](../TwistedLattice.lean/07-TwistedLattice.md#frag-ed7b945d) · `src/New/Reduction/Lattices/TwistedLattice.lean`
+- [`integralVectors`](../TwistedLattice.lean/08-integralVectors.md#frag-b7d9485c) · `src/New/Reduction/Lattices/TwistedLattice.lean`
+- [`mem_integralVectors`](../TwistedLattice.lean/09-mem_integralVectors.md#frag-65d4f2bd) · `src/New/Reduction/Lattices/TwistedLattice.lean`
+- [`IndexLe`](../TwistedLattice.lean/10-IndexLe.md#frag-7586ec63) · `src/New/Reduction/Lattices/TwistedLattice.lean`
+- [`indexLe_of_colengthDvd`](../TwistedLattice.lean/13-indexLe_of_colengthDvd.md#frag-ccf215cd) · `src/New/Reduction/Lattices/TwistedLattice.lean`
 - [`norm_det_mul_det_gram_le_one`](../TwistedLattice.lean/24-norm_det_mul_det_gram_le_one.md#frag-febeb1ed) · `src/New/Reduction/Lattices/TwistedLattice.lean`
+- [`exists_matrix_elim_mem_lattice`](../TwistedLattice.lean/25-exists_matrix_elim_mem_lattice.md#frag-b11119ce) · `src/New/Reduction/Lattices/TwistedLattice.lean`
+- [`norm_pow_mul_det_gram_le`](../TwistedLattice.lean/26-norm_pow_mul_det_gram_le.md#frag-a786707b) · `src/New/Reduction/Lattices/TwistedLattice.lean`
+- [`heightLe_pow_mul_det_gram`](../TwistedLattice.lean/27-heightLe_pow_mul_det_gram.md#frag-80233f8b) · `src/New/Reduction/Lattices/TwistedLattice.lean`
+- [`covolume_add_index_nonneg`](../TwistedLattice.lean/28-covolume_add_index_nonneg.md#frag-3db6fa83) · `src/New/Reduction/Lattices/TwistedLattice.lean`
+- [`integralRamified`](../../ShortAndEnough.lean/13-integralRamified.md#frag-3ab339a1) · `src/New/Reduction/ShortAndEnough.lean`
+- [`normalizedPoincare_mem_integralVectors`](../../ShortAndEnough.lean/18-normalizedPoincare_mem_integralVectors.md#frag-42b8ccc8) · `src/New/Reduction/ShortAndEnough.lean`
 <!-- /frag:links -->
 
 <a id="frag-a2b7b351"></a>

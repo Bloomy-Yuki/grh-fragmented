@@ -41,20 +41,20 @@ content_hash: aaf84a9417a7
 - [`cupOrthogonal`](08-cupOrthogonal.md#frag-f3db133b)
 
 **Used by:**
-- [`KummerChart.hasCupExponent_sparse_thick`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/17-KummerChart.hasCupExponent_sparse_thick.md#frag-08b25238) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
-- [`normLength_dualDefect_le_of_hasCupExponent`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/04-normLength_dualDefect_le_of_hasCupExponent.md#frag-37c1cfaa) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
 - [`HasCupExponent.mono`](12-HasCupExponent.mono.md#frag-4c1a080a)
 - [`KummerChart.hasCupExponent_any_pattern`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/16-KummerChart.hasCupExponent_any_pattern.md#frag-9b4542f2) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
-- [`New.Selmer.LettersReadThick.hasCupExponent_of_le`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/15-New.Selmer.LettersReadThick.hasCupExponent_of_le.md#frag-a2c7440e) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`KummerChart.hasCupExponent_sparse_thick`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/17-KummerChart.hasCupExponent_sparse_thick.md#frag-08b25238) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 - [`hasCupExponent_of_isTameType`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/23-hasCupExponent_of_isTameType.md#frag-c2909024) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
-- [`New.Selmer.CrystallineSizes.hasCupExponent_of_cube_le`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/16-New.Selmer.CrystallineSizes.hasCupExponent_of_cube_le.md#frag-c7078c4a) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`normLength_dualDefect_le_of_hasCupExponent`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/04-normLength_dualDefect_le_of_hasCupExponent.md#frag-37c1cfaa) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`New.Selmer.LettersReadThick.hasCupExponent_of_le`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/15-New.Selmer.LettersReadThick.hasCupExponent_of_le.md#frag-b8c8de5a) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`New.Selmer.CrystallineSizes.hasCupExponent_of_cube_le`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/16-New.Selmer.CrystallineSizes.hasCupExponent_of_cube_le.md#frag-e111e10d) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
 <!-- /frag:links -->
 
 <a id="frag-05f4021e"></a>
 ## 1 · `HasCupExponent` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a4a27676dfe0 noted=a4a27676dfe0 -->

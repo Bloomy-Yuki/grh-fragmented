@@ -49,7 +49,7 @@ content_hash: 4cc5db7bd7af
 ## 1 · `New.Exchange.integral_norm_mul_indicator` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8dfda258fba0 noted=8dfda258fba0 -->

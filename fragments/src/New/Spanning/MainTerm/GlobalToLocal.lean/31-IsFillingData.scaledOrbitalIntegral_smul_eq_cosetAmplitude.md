@@ -70,7 +70,7 @@ content_hash: 74531132682c
 ## 1 · `IsFillingData.scaledOrbitalIntegral_smul_eq_cosetAmplitude` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d97be9f89b29 noted=d97be9f89b29 -->

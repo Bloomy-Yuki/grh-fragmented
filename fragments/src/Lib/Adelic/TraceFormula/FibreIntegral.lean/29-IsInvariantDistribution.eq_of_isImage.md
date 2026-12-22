@@ -49,7 +49,7 @@ content_hash: fbb6dcd2301c
 ## 1 · `IsInvariantDistribution.eq_of_isImage` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=696f5798ef07 noted=696f5798ef07 -->

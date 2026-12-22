@@ -51,7 +51,7 @@ content_hash: 03a19be607f1
 ## 1 · commands
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c5b5c61f0af5 noted=c5b5c61f0af5 -->

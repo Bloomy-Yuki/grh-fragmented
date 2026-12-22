@@ -47,15 +47,15 @@ content_hash: 7e4f36756d9d
 - [`centralRep_scalingGenerator_pow_eq_one`](32-centralRep_scalingGenerator_pow_eq_one.md#frag-2095a5a4)
 
 **Used by:**
-- [`span_isShort_ramifiedSourceForms_eq_top`](50-span_isShort_ramifiedSourceForms_eq_top.md#frag-5622871f)
 - [`le_finrank_ramifiedSourceForms`](46-le_finrank_ramifiedSourceForms.md#frag-d2a26a9f)
+- [`span_isShort_ramifiedSourceForms_eq_top`](50-span_isShort_ramifiedSourceForms_eq_top.md#frag-5622871f)
 <!-- /frag:links -->
 
 <a id="frag-a3a7ded7"></a>
 ## 1 · `ramifiedSourceForms_eq_range` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4176bf99b9e8 noted=4176bf99b9e8 -->

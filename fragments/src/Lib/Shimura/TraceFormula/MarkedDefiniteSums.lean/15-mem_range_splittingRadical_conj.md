@@ -50,7 +50,7 @@ content_hash: 25565f9d958b
 ## 1 · `mem_range_splittingRadical_conj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=53ee29b84134 noted=53ee29b84134 -->

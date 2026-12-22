@@ -48,7 +48,7 @@ content_hash: e80e945d429f
 ## 1 · `New.norm_det_le_norm_det_of_posSemidef` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=171d5c92d76d noted=171d5c92d76d -->

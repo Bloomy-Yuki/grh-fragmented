@@ -46,17 +46,17 @@ content_hash: 23954295e13d
 - [`linkMatrix_mulVec`](03-linkMatrix_mulVec.md#frag-49fe6fb9)
 
 **Used by:**
-- [`ker_perpToPositive`](42-ker_perpToPositive.md#frag-1e63265e)
-- [`commonIsotropic_le_framePerp`](../TermStructure.lean/15-commonIsotropic_le_framePerp.md#frag-5a2aa250) · `src/New/Spanning/Unfolding/TermStructure.lean`
 - [`finrank_link_add_finrank_commonIsotropic`](32-finrank_link_add_finrank_commonIsotropic.md#frag-71aa6a4a)
 - [`commonIsotropic_le_isotropicPerp`](41-perpToPositive_apply-and-1-more.md#frag-a57a4518)
+- [`ker_perpToPositive`](42-ker_perpToPositive.md#frag-1e63265e)
+- [`commonIsotropic_le_framePerp`](../TermStructure.lean/15-commonIsotropic_le_framePerp.md#frag-5a2aa250) · `src/New/Spanning/Unfolding/TermStructure.lean`
 <!-- /frag:links -->
 
 <a id="frag-ecc4e840"></a>
 ## 1 · `mem_commonIsotropic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d2e16b77bc3c noted=d2e16b77bc3c -->

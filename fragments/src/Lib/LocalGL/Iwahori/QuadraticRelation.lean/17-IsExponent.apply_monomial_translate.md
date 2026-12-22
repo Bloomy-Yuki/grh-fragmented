@@ -45,10 +45,10 @@ content_hash: 832edb5c9454
 - [`IsExponent.apply_diagGL_apply_diagGL_mul_permGL`](16-IsExponent.apply_diagGL_apply_diagGL_mul_permGL.md#frag-b0191d54)
 
 **Used by:**
+- [`IsExponent.apply_partialHecke`](../HeckeDegrees.lean/26-IsExponent.apply_partialHecke.md#frag-9ca155bd) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`IsExponent.apply_permGL_swap_diagGL_compactMean`](../SortedExponents.lean/05-IsExponent.apply_permGL_swap_diagGL_compactMean.md#frag-0a2080fe) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`IsExponent.eventually_apply_diagGL_pow_eq_zero`](../SortedExponents.lean/16-IsExponent.eventually_apply_diagGL_pow_eq_zero.md#frag-7a5c7356) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`New.IsExponent.apply_swap_diagGL_mulSingle`](../SphericalExponents.lean/20-New.IsExponent.apply_swap_diagGL_mulSingle.md#frag-9bcbec83) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
-- [`IsExponent.apply_partialHecke`](../HeckeDegrees.lean/26-IsExponent.apply_partialHecke.md#frag-9ca155bd) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 <!-- /frag:links -->
 
 <a id="frag-e7089759"></a>

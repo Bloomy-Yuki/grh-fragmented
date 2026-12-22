@@ -47,9 +47,9 @@ content_hash: 08836d4de61b
 - [`cast_columnCount_n_succ`](14-cast_columnCount_n_succ.md#frag-3198907a)
 
 **Used by:**
-- [`lastEntry_eq`](20-lastEntry_eq.md#frag-6e17a86c)
 - [`cast_diagramWeight_columnCount`](../Columns.lean/35-card_X-and-2-more.md#frag-c132995a) · `src/New/UpperBound/Objects/Columns.lean`
 - [`weightX_eq`](19-weightX_eq.md#frag-eb2da507)
+- [`lastEntry_eq`](20-lastEntry_eq.md#frag-6e17a86c)
 <!-- /frag:links -->
 
 <a id="frag-9fd51820"></a>

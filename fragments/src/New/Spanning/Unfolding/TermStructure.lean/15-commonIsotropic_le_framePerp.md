@@ -52,7 +52,7 @@ content_hash: 30e8df3197d0
 ## 1 · `commonIsotropic_le_framePerp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bb208db3a05c noted=bb208db3a05c -->

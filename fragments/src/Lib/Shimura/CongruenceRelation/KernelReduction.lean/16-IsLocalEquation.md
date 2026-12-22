@@ -43,15 +43,15 @@ content_hash: 3afbf8e97059
 - [`VanishesAlong`](13-VanishesAlong.md#frag-27e310cd)
 
 **Used by:**
-- [`exists_isLocalEquation_pow_sectionCount`](22-exists_isLocalEquation_pow_sectionCount.md#frag-aac93a98)
 - [`IsTwistedReduction.exists_comp_eq_smul`](../HeckeNeighbours.lean/29-IsTwistedReduction.exists_comp_eq_smul.md#frag-e1db40fb) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`exists_isLocalEquation_pow_sectionCount`](22-exists_isLocalEquation_pow_sectionCount.md#frag-aac93a98)
 <!-- /frag:links -->
 
 <a id="frag-f52535be"></a>
 ## 1 · `IsLocalEquation` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e4f56ed719ec noted=e4f56ed719ec -->

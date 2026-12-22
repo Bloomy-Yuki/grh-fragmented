@@ -46,7 +46,7 @@ content_hash: 56ff55ff95d4
 ## 1 · `New.Variety.det_inv_rev_zpow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5344850444e8 noted=5344850444e8 -->

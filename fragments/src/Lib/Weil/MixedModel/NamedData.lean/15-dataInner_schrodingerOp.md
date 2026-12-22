@@ -48,15 +48,15 @@ content_hash: 7af92a6d3e85
 **Used by:**
 - [`SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_mem_stdLevel_of_notMem`](../../../SiegelWeil/RallisInner/SharpData.lean/19-SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_mem_stdLevel.md#frag-1ef70bd1) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_notMem_stdLevel`](../../../SiegelWeil/RallisInner/SharpData.lean/20-SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_notMem_stdLe.md#frag-281d8040) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`omega_schrodingerOp_of_mem_supportedOn`](24-omega_schrodingerOp_of_mem_supportedOn.md#frag-4ff65f26)
 - [`SiegelWeil.IsSharpFn.isSharp`](../../../SiegelWeil/RallisInner/SharpData.lean/21-SiegelWeil.IsSharpFn.isSharp.md#frag-df36d049) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`omega_schrodingerOp_of_mem_supportedOn`](24-omega_schrodingerOp_of_mem_supportedOn.md#frag-4ff65f26)
 <!-- /frag:links -->
 
 <a id="frag-3f80dab7"></a>
 ## 1 · `dataInner_schrodingerOp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=01df6a408681 noted=01df6a408681 -->

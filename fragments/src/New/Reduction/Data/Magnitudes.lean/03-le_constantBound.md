@@ -44,7 +44,7 @@ $$64,\ q_0,\ d,\ \varphi(q_0)\ \le\ C.$$
 - [`chowlaSelbergConst`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-6306059c) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
-- [`code`](07-HasLogUpper-and-1-more.md#frag-31731534)
+- [commands](07-HasLogUpper-and-1-more.md#frag-31731534)
 - [`q₂_le`](../Sizes.lean/09-q2_le.md#frag-cf74b4f3) · `src/New/Reduction/Data/Sizes.lean`
 - [`a_div_x₁_mem_Icc`](../Sizes.lean/11-a_div_x1_mem_Icc.md#frag-f1ab6bf9) · `src/New/Reduction/Data/Sizes.lean`
 <!-- /frag:links -->

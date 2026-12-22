@@ -41,35 +41,35 @@ content_hash: dee6c2564fff
 - [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
+- [`expSubst_rescale_sub_mem_of_pow_eq_one`](../../FormalGroup/FormalParameter.lean/03-expSubst_rescale_sub_mem_of_pow_eq_one.md#frag-68210c2f) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`constantCoeff_negLogTheta`, `taylorVia_theta_eq_expSubst`, `derivative_taylorVia_theta`, `coeff_one_negLogTheta`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-77a3ba83)
+- [`derivative_derivative_negLogTheta`](11-derivative_derivative_negLogTheta.md#frag-970b9985)
+- [`expSubst_sub_rescale_eq`](12-expSubst_sub_rescale_eq.md#frag-a5fb9fb1)
+- [`expSubst_smul_negLogTheta_sub_rescale_eq`](13-expSubst_smul_negLogTheta_sub_rescale_eq.md#frag-3f840c9e)
+- [`expSubst_sub_rescale_mem_of_mem_quadInt`](16-expSubst_sub_rescale_mem_of_mem_quadInt.md#frag-e0e371e2)
+- [`expSubst_sub_rescale_mem`](19-expSubst_sub_rescale_mem.md#frag-889a8a86)
+- [`mul_coeff_two_negLogTheta_mem_valRingCp`](20-mul_coeff_two_negLogTheta_mem_valRingCp.md#frag-5926b1e3)
+- [`norm_sqrt_mul_coeff_two_negLogTheta_le_one`](21-norm_sqrt_mul_coeff_two_negLogTheta_le_one.md#frag-bd0fa5bb)
+- [`negLogThetaPart`](../../../../New/Derivatives/FormalGroup/Exponent.lean/12-negLogThetaPart-and-1-more.md#frag-b6365968) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`expSubst_negLogThetaPart_sub_mem`](../../../../New/Derivatives/FormalGroup/Exponent.lean/14-expSubst_negLogThetaPart_sub_mem.md#frag-2bf83dcc) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`exists_rescale_theta_eq_mul_expSubst`](../../../../New/Derivatives/FormalGroup/Exponent.lean/16-exists_rescale_theta_eq_mul_expSubst.md#frag-c0dbd609) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`exists_smul_negLogThetaPart_sub_rescale_eq`](../../../../New/Derivatives/FormalGroup/Exponent.lean/18-exists_smul_negLogThetaPart_sub_rescale_eq.md#frag-2b7a27ec) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`CMLattice.norm_coeff_exponentSeries_eq_one`](../../../../New/Derivatives/FormalGroup/Exponent.lean/32-CMLattice.norm_coeff_exponentSeries_eq_one.md#frag-e816203a) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`norm_piPrime_mul_coeff_negLogTheta_le_one`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/09-norm_piPrime_mul_coeff_negLogTheta_le_one.md#frag-0daf30ef) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 - [`norm_coeff_smul_negLogTheta_sub_rescale_le`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/10-norm_coeff_smul_negLogTheta_sub_rescale_le.md#frag-18201773) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`pderiv_mem_jetRing`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/07-pderiv_mem_jetRing.md#frag-2472588c) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
-- [`exists_smul_negLogThetaPart_sub_rescale_eq`](../../../../New/Derivatives/FormalGroup/Exponent.lean/18-exists_smul_negLogThetaPart_sub_rescale_eq.md#frag-2b7a27ec) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`expSubst_negLogThetaPart_sub_mem`](../../../../New/Derivatives/FormalGroup/Exponent.lean/14-expSubst_negLogThetaPart_sub_mem.md#frag-2bf83dcc) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`prod_rescale_theta_mem`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/23-prod_rescale_theta_mem.md#frag-30b4c979) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
-- [`jetRing`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/04-jetRing.md#frag-3225bf5e) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
-- [`norm_sqrt_mul_coeff_two_negLogTheta_le_one`](21-norm_sqrt_mul_coeff_two_negLogTheta_le_one.md#frag-39bdf78e)
 - [`exists_negLogTheta_frobenius_congruence`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/12-exists_negLogTheta_frobenius_congruence.md#frag-3d8c2bd0) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`expSubst_smul_negLogTheta_sub_rescale_eq`](13-expSubst_smul_negLogTheta_sub_rescale_eq.md#frag-3f840c9e)
-- [`expSubst_sub_rescale_eq`](12-expSubst_sub_rescale_eq.md#frag-3fec045b)
+- [`prod_rescale_theta_mem`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/23-prod_rescale_theta_mem.md#frag-30b4c979) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
 - [`smul_derivative_derivative_negLogTheta_mem`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/03-smul_derivative_derivative_negLogTheta_mem.md#frag-42634d05) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
-- [`derivative_derivative_negLogTheta`](11-derivative_derivative_negLogTheta.md#frag-475d4575)
-- [`mul_coeff_two_negLogTheta_mem_valRingCp`](20-mul_coeff_two_negLogTheta_mem_valRingCp.md#frag-4bac2fea)
-- [`derivative_taylorVia_theta`, `constantCoeff_negLogTheta`, `taylorVia_theta_eq_expSubst`, `coeff_one_negLogTheta`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-5495c772)
-- [`expSubst_rescale_sub_mem_of_pow_eq_one`](../../FormalGroup/FormalParameter.lean/03-expSubst_rescale_sub_mem_of_pow_eq_one.md#frag-68210c2f) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
-- [`expSubst_sub_rescale_mem`](19-expSubst_sub_rescale_mem.md#frag-889a8a86)
-- [`negLogThetaPart`](../../../../New/Derivatives/FormalGroup/Exponent.lean/12-negLogThetaPart-and-1-more.md#frag-b6365968) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`exists_rescale_theta_eq_mul_expSubst`](../../../../New/Derivatives/FormalGroup/Exponent.lean/16-exists_rescale_theta_eq_mul_expSubst.md#frag-c0dbd609) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`expSubst_sub_rescale_mem_of_mem_quadInt`](16-expSubst_sub_rescale_mem_of_mem_quadInt.md#frag-e0e371e2)
-- [`CMLattice.norm_coeff_exponentSeries_eq_one`](../../../../New/Derivatives/FormalGroup/Exponent.lean/32-CMLattice.norm_coeff_exponentSeries_eq_one.md#frag-e816203a) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`jetRing`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/04-jetRing.md#frag-3225bf5e) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
 - [`derivative_negLogTheta_mem_jetRing`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/05-mem_jetRing_of_mem_multiSeriesRing-and-4-more.md#frag-fba6db04) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
+- [`pderiv_mem_jetRing`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/07-pderiv_mem_jetRing.md#frag-2472588c) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
 <!-- /frag:links -->
 
 <a id="frag-39b5834e"></a>
 ## 1 · `negLogTheta` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3ac99b6a5110 noted=3ac99b6a5110 -->

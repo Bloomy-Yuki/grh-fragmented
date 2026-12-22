@@ -44,15 +44,15 @@ content_hash: a341830d93bc
 - [`leftMul_mem_integralBox_iff`](40-leftMul_mem_integralBox_iff.md#frag-e7158e81)
 
 **Used by:**
-- [`finite_range_levelTranslate`](57-finite_range_levelTranslate.md#frag-391b74c5)
 - [`cosetIndicator_leftMul_inv_of_fixed`](42-cosetIndicator_leftMul_inv_of_fixed.md#frag-8a0349fa)
+- [`finite_range_levelTranslate`](57-finite_range_levelTranslate.md#frag-391b74c5)
 <!-- /frag:links -->
 
 <a id="frag-b267346f"></a>
 ## 1 · `cosetIndicator_leftMul_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=930c14b1712d noted=930c14b1712d -->

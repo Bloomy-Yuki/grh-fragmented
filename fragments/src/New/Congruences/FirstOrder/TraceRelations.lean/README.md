@@ -41,7 +41,7 @@
 | 29 | [`pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove`](29-pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove.md) | lemma | 907–939 | — | — | ⬜ | *not described yet* |
 | 30 | [`exists_tame_relations`](30-exists_tame_relations.md) | lemma | 942–1033 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [OddSha.lean](../../../../Lib/Cyclotomic/OddSha.lean/README.md) · [TateTwistCocycles.lean](../TateTwistCocycles.lean/README.md) · [RowsAndColumnsFromLabels.lean](../../GaloisRepresentations/RowsAndColumnsFromLabels.lean/README.md) · [CrystallineDefect.lean](../../LocalLoss/CrystallineDefect.lean/README.md) · [LocalLattices.lean](../../LocalLoss/LocalLattices.lean/README.md) · [TateDualBound.lean](../../LocalLoss/TateDualBound.lean/README.md)
+**Uses files:** [`src/Lib/Cyclotomic/OddSha.lean`](../../../../Lib/Cyclotomic/OddSha.lean/README.md) · [`src/New/Congruences/FirstOrder/TateTwistCocycles.lean`](../TateTwistCocycles.lean/README.md) · [`src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`](../../GaloisRepresentations/RowsAndColumnsFromLabels.lean/README.md) · [`src/New/Congruences/LocalLoss/CrystallineDefect.lean`](../../LocalLoss/CrystallineDefect.lean/README.md) · [`src/New/Congruences/LocalLoss/LocalLattices.lean`](../../LocalLoss/LocalLattices.lean/README.md) · [`src/New/Congruences/LocalLoss/TateDualBound.lean`](../../LocalLoss/TateDualBound.lean/README.md)
 
-**Used by files:** [RibetElement.lean](../RibetElement.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/RibetElement.lean`](../RibetElement.lean/README.md)
 <!-- /frag:index -->

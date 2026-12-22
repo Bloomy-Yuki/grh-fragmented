@@ -43,20 +43,20 @@ content_hash: ee131a37cd70
 - [`glue`](../ComparisonOperator/GluingMaps.lean/25-glue.md#frag-de4eadb8) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 
 **Used by:**
-- [`comparisonOp_eq_sum`](16-comparisonOp_eq_sum.md#frag-45107b1c)
-- [`normSqAt_comparisonOp_le`](19-normSqAt_comparisonOp_le.md#frag-5b28362d)
-- [`comparisonOp_mem_integralForms`](17-comparisonOp_mem_integralForms.md#frag-7c280655)
+- [`inner_goodLift_comparisonOp`](11-inner_goodLift_comparisonOp.md#frag-db08f866)
 - [`isOrthogonalToFalseLifts_comparisonOp`](12-isOrthogonalToFalseLifts_comparisonOp.md#frag-88955e68)
+- [`comparisonOp_eq_sum`](16-comparisonOp_eq_sum.md#frag-45107b1c)
+- [`comparisonOp_mem_integralForms`](17-comparisonOp_mem_integralForms.md#frag-7c280655)
+- [`normSqAt_comparisonOp_le`](19-normSqAt_comparisonOp_le.md#frag-5b28362d)
 - [`isComparisonOperator_comparisonOp`](20-isComparisonOperator_comparisonOp.md#frag-8b08a217)
 - [`heightLe_liftDeterminant_ratio`](29-heightLe_liftDeterminant_ratio.md#frag-938cb516)
-- [`inner_goodLift_comparisonOp`](11-inner_goodLift_comparisonOp.md#frag-b1de34a4)
 <!-- /frag:links -->
 
 <a id="frag-76ffadc4"></a>
 ## 1 · `comparisonOp` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=826370e4eea6 noted=826370e4eea6 -->

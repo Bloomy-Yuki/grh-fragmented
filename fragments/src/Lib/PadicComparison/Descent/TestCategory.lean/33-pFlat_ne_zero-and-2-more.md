@@ -45,10 +45,10 @@ content_hash: 15b94659dd33
 - [`IsReductionMod.exact`, `IsReductionMod.surjective`](27-IsReductionMod.surjective-and-2-more.md#frag-9c82d692)
 
 **Used by:**
-- [`tensorPush_quotient_ne_zero`](../AlmostDescent.lean/22-tensorPush_quotient_ne_zero.md#frag-2c83a7ff) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`hasCrysComparison_of_etale`](../../Crystalline/ComparisonMap.lean/14-hasCrysComparison_of_etale.md#frag-756597e3) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`isPerfectTorsionFree_oFlatLocConst`](../../Primitive/Periods.lean/11-isPerfectTorsionFree_oFlatLocConst.md#frag-b10fd158) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`hasLineFormula_locallyConstant`](../../../Cohomology/ProjectiveLine/ConstantLineFormula.lean/15-hasLineFormula_locallyConstant.md#frag-dedec35f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`hasCrysComparison_of_etale`](../../Crystalline/ComparisonMap.lean/14-hasCrysComparison_of_etale.md#frag-756597e3) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`tensorPush_quotient_ne_zero`](../AlmostDescent.lean/22-tensorPush_quotient_ne_zero.md#frag-2c83a7ff) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`isPerfectTorsionFree_oFlatLocConst`](../../Primitive/Periods.lean/11-isPerfectTorsionFree_oFlatLocConst.md#frag-b10fd158) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`isSMulRegular_tensor_witt`](../AlmostDescent.lean/05-isSMulRegular_tensor_witt.md#frag-9cabf6f2) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 <!-- /frag:links -->
 

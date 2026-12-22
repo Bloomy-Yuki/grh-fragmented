@@ -48,19 +48,19 @@ content_hash: 050ea2f9dbe5
 - [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1) · `src/New/UpperBound/Objects/Parameters.lean`
 
 **Used by:**
+- [`lastPathKernel`](27-lastPathKernel-and-4-more.md#frag-b43f6e87)
 - [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-25f1e4a0)
 - [`sqrt_weylNormSq_lastPathKernel_le`](../SpanningForms.lean/10-sqrt_weylNormSq_lastPathKernel_le.md#frag-b1516396) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`lastPathKernel`](27-lastPathKernel-and-4-more.md#frag-b43f6e87)
 - [`gridChar_hasWeight_lastPathDetExp`](26-gridChar_hasWeight_lastPathDetExp.md#frag-083e0905)
-- [`fixedByOuterLevels_lastPathConjDelta`](../SpanningForms.lean/21-fixedByOuterLevels_lastPathConjDelta.md#frag-0f4ca6eb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`lastPathBranching`](14-LastPathVector-and-3-more.md#frag-289268b2)
-- [`boxes_lastPathColumns_le_natB_mul`](23-boxes_lastPathColumns_le_natB_mul.md#frag-528f1bf7)
 - [`isBranchingPairing_lastPathBranching`](15-isBranchingPairing_lastPathBranching.md#frag-79e4da77)
-- [`isDualPairing_dualPairing`](../SpanningForms.lean/14-isDualPairing_dualPairing.md#frag-856d8fb8) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`natAbs_lastPathDetExp_le`](22-card_lastPathIndex_le-and-1-more.md#frag-bcd070f3)
 - [`lastPathToAlgForm`](21-lastPathToAlgForm.md#frag-c13a55bf)
-- [`span_isShort_eq_top_gridLevelForms`](../SpanningForms.lean/27-span_isShort_eq_top_gridLevelForms.md#frag-c89268e1) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`natAbs_lastPathDetExp_le`](22-card_lastPathIndex_le-and-1-more.md#frag-bcd070f3)
+- [`boxes_lastPathColumns_le_natB_mul`](23-boxes_lastPathColumns_le_natB_mul.md#frag-528f1bf7)
 - [`dualPairing`](../SpanningForms.lean/13-DualVector-and-1-more.md#frag-daeda20d) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`isDualPairing_dualPairing`](../SpanningForms.lean/14-isDualPairing_dualPairing.md#frag-856d8fb8) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`fixedByOuterLevels_lastPathConjDelta`](../SpanningForms.lean/21-fixedByOuterLevels_lastPathConjDelta.md#frag-0f4ca6eb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`span_isShort_eq_top_gridLevelForms`](../SpanningForms.lean/27-span_isShort_eq_top_gridLevelForms.md#frag-c89268e1) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-7945d200"></a>

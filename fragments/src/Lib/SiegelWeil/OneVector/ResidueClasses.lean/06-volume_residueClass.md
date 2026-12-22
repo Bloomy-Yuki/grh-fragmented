@@ -42,15 +42,15 @@ content_hash: 30bb9fd09979
 - [`latticeMultiple`](02-latticeMultiple.md#frag-912412f3)
 
 **Used by:**
-- [`IntegralPlace.exists_kernel_isDisintegration_le`](../StandardQuadrics.lean/06-IntegralPlace.exists_kernel_isDisintegration_le.md#frag-249e0c6c) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
 - [`measure_residueClass_le_idealZeta`](../SemilocalDensityBounds.lean/05-measure_residueClass_le_idealZeta.md#frag-a57c877c) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
+- [`IntegralPlace.exists_kernel_isDisintegration_le`](../StandardQuadrics.lean/06-IntegralPlace.exists_kernel_isDisintegration_le.md#frag-249e0c6c) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
 <!-- /frag:links -->
 
 <a id="frag-62fab3d1"></a>
 ## 1 · `volume_residueClass` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d82ec2d6ad1e noted=d82ec2d6ad1e -->

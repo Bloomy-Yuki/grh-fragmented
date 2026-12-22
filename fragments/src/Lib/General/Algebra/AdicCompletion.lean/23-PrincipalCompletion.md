@@ -38,23 +38,23 @@ content_hash: 1de7c96ed18f
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`Envelope`](../../../PadicComparison/Crystalline/DividedPowerEnvelope.lean/12-Envelope.md#frag-07715298) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
-- [`pow_dvd_iff`, `isAdicComplete`](25-exists_approx-and-3-more.md#frag-16b8300e)
-- [`IsReductionMod.comp_algebraMap`](../../../PadicComparison/Completion.lean/20-IsReductionMod.comp_algebraMap.md#frag-2987dc17) · `src/Lib/PadicComparison/Completion.lean`
-- [`exists_cell_over`](../../../PadicComparison/Descent/TestCovers.lean/19-exists_cell_over.md#frag-4dde2827) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
-- [`HasFlatBaseChange.pdReduction_reprBy`](../../../PadicComparison/Crystalline/ComparisonMap.lean/26-HasFlatBaseChange.pdReduction_reprBy.md#frag-6b108506) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`BdRPlus`, `Amax`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`isCompleteTorsionFree_completion`](../../../PadicComparison/Descent/TestCategory.lean/07-isCompleteTorsionFree_completion.md#frag-7cc92df8) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
-- [`algCompletion.of`](../../../PadicComparison/Completion.lean/22-algCompletion.of-and-2-more.md#frag-9085e0ac) · `src/Lib/PadicComparison/Completion.lean`
-- [`isCompletionBijective_completion`, `exists_dvd_sub_algebraMap`](../../../PadicComparison/Completion.lean/18-exists_dvd_sub_algebraMap-and-1-more.md#frag-a5be9201) · `src/Lib/PadicComparison/Completion.lean`
 - [`pow_dvd_iff_evalₐ_eq_zero`](24-pow_dvd_iff_evala_eq_zero.md#frag-ddb28899)
+- [`pow_dvd_iff`, `isAdicComplete`](25-exists_approx-and-3-more.md#frag-16b8300e)
+- [`exists_dvd_sub_algebraMap`, `isCompletionBijective_completion`](../../../PadicComparison/Completion.lean/18-exists_dvd_sub_algebraMap-and-1-more.md#frag-cafcffef) · `src/Lib/PadicComparison/Completion.lean`
+- [`IsReductionMod.comp_algebraMap`](../../../PadicComparison/Completion.lean/20-IsReductionMod.comp_algebraMap.md#frag-48fe2a7e) · `src/Lib/PadicComparison/Completion.lean`
+- [`algCompletion.of`](../../../PadicComparison/Completion.lean/22-algCompletion.of-and-2-more.md#frag-9085e0ac) · `src/Lib/PadicComparison/Completion.lean`
+- [`HasFlatBaseChange.pdReduction_reprBy`](../../../PadicComparison/Crystalline/ComparisonMap.lean/26-HasFlatBaseChange.pdReduction_reprBy.md#frag-6b108506) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`Envelope`](../../../PadicComparison/Crystalline/DividedPowerEnvelope.lean/12-Envelope.md#frag-07715298) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`isCompleteTorsionFree_completion`](../../../PadicComparison/Descent/TestCategory.lean/07-isCompleteTorsionFree_completion.md#frag-7cc92df8) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`exists_cell_over`](../../../PadicComparison/Descent/TestCovers.lean/19-exists_cell_over.md#frag-4dde2827) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`Amax`, `BdRPlus`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 <!-- /frag:links -->
 
 <a id="frag-0791b5da"></a>
 ## 1 · `PrincipalCompletion` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aad4901b361d noted=aad4901b361d -->

@@ -55,7 +55,7 @@ content_hash: 4e0540f2c305
 - [`map_comp`](../../Etale/Basic.lean/33-map_id-and-2-more.md#frag-e1588403) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`map_pointClass_eq_sum_of_isCoincidenceSet`, `exists_map_lift_constMap_eq_pointClass`, `exists_isPointSum_singleton`](22-exists_isPointSum_singleton-and-2-more.md#frag-451c8502)
+- [`exists_isPointSum_singleton`, `exists_map_lift_constMap_eq_pointClass`, `map_pointClass_eq_sum_of_isCoincidenceSet`](22-exists_isPointSum_singleton-and-2-more.md#frag-972cb888)
 <!-- /frag:links -->
 
 <a id="frag-30562c84"></a>

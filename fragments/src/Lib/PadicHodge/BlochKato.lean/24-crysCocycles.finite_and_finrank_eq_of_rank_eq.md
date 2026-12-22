@@ -50,7 +50,7 @@ content_hash: 86df2433498a
 ## 1 · `crysCocycles.finite_and_finrank_eq_of_rank_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=699d91beb55e noted=699d91beb55e -->

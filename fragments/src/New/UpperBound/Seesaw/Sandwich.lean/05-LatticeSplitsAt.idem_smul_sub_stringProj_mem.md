@@ -56,7 +56,7 @@ content_hash: 7ee610c6c7de
 ## 1 · `LatticeSplitsAt.idem_smul_sub_stringProj_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4875ff0b6294 noted=4875ff0b6294 -->

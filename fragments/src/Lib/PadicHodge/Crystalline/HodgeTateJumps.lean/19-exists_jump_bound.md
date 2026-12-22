@@ -42,9 +42,9 @@ content_hash: da3a74c67058
 - [`hodgeTateMaps.mem_span_same_weight`](../HodgeTateForms.lean/06-hodgeTateMaps.mem_span_same_weight.md#frag-34bf31b7) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
 
 **Used by:**
-- [`finite_setOf_jump_ne_zero`](../../Limit/TraceLimit.lean/12-finite_setOf_jump_ne_zero.md#frag-34640d0f) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`Period.IsPotentiallyCrystalline.exists_twist_jump_pos`](../../../ClassField/LocalDuality/CrystallineDuality.lean/28-Period.IsPotentiallyCrystalline.exists_twist_jump_pos.md#frag-edc0b860) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`nonempty_frame`](../../Kisin/FrameTheorem.lean/09-nonempty_frame.md#frag-eff733ea) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`finite_setOf_jump_ne_zero`](../../Limit/TraceLimit.lean/12-finite_setOf_jump_ne_zero.md#frag-34640d0f) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-17886f1f"></a>

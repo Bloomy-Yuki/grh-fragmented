@@ -39,9 +39,9 @@ content_hash: 6a1c3fa87ed1
 - [`C_dvd_iff_forall_dvd_coeff`](16-C_dvd_iff_forall_dvd_coeff.md#frag-91b55fc0)
 
 **Used by:**
+- [`exists_seriesToCp_eq_and_C_dvd_sub`](../../../../New/Derivatives/FormalGroup/Exponent.lean/06-exists_seriesToCp_eq_and_C_dvd_sub.md#frag-8fcd0551) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`map_reducePiPrime_eq_iff`](../../../../New/Derivatives/FormalGroup/Exponent.lean/28-map_reducePiPrime_eq_iff.md#frag-127c2580) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert`](../../../../New/Derivatives/FormalGroup/Exponent.lean/35-CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert.md#frag-393eb9f9) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`exists_seriesToCp_eq_and_C_dvd_sub`](../../../../New/Derivatives/FormalGroup/Exponent.lean/06-exists_seriesToCp_eq_and_C_dvd_sub.md#frag-8fcd0551) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`CMLattice.exists_exponentSeries_tsum_of_ramified`](../../../../New/Derivatives/FormalGroup/Exponent.lean/36-CMLattice.exists_exponentSeries_tsum_of_ramified.md#frag-ce028f63) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 <!-- /frag:links -->
 

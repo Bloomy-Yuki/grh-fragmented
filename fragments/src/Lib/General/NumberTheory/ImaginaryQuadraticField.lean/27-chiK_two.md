@@ -50,7 +50,7 @@ content_hash: 94ee07a3430e
 ## 1 · `chiK_two` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9496ae168b73 noted=9496ae168b73 -->

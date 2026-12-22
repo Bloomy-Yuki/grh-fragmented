@@ -57,8 +57,8 @@ content_hash: e380681fa68e
 - [`four_mul_totient_smul_eq_zero_of_sum_eq`](11-four_mul_totient_smul_eq_zero_of_sum_eq.md#frag-38bf1536)
 
 **Used by:**
-- [`New.OddPart.length_shaOdd_le_of_sq_lt`](18-New.OddPart.length_shaOdd_le_of_sq_lt.md#frag-53d75a72)
 - [`New.OddPart.nsmul_shaOdd_eq_zero_of_isStickelbergerBound`](15-New.OddPart.nsmul_shaOdd_eq_zero_of_isStickelbergerBound.md#frag-8aaa973f)
+- [`New.OddPart.length_shaOdd_le_of_sq_lt`](18-New.OddPart.length_shaOdd_le_of_sq_lt.md#frag-53d75a72)
 <!-- /frag:links -->
 
 <a id="frag-202b4541"></a>

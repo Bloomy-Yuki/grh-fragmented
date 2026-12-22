@@ -45,21 +45,21 @@ content_hash: "378337347605"
 - [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
-- [`instance : Algebra k c.Thickening`](25-instance-Algebra-k-C_-p-and-3-more.md#frag-22e98332)
-- [`existsUnique_lift_thickening`](13-existsUnique_lift_thickening.md#frag-391a86e9)
 - [`thickeningOver.teichmullerLift_epsTilt`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/08-thickeningOver.teichmullerLift_epsTilt.md#frag-48e44c84) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`thickeningOver.mulMu_twist`](../GaloisWeight.lean/04-thickeningOver.mulMu_twist.md#frag-82300ef1) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`existsUnique_lift_thickening`](13-existsUnique_lift_thickening.md#frag-7b0a6e74)
 - [`uniqueLift`](14-uniqueLift.md#frag-562fb62a)
+- [`eq_uniqueLift`, `thickeningProj_uniqueLift`](15-thickeningProj_uniqueLift-and-1-more.md#frag-bf6f0ae9)
 - [`mapThickening`](18-mapThickening.md#frag-62dfeac0)
 - [`thickeningProj_mapThickening`](19-thickeningProj_mapThickening.md#frag-67ba5cb5)
-- [`mulMu_thickeningProj`, `proj_mulMu`](29-mulMu_thickeningProj-and-1-more.md#frag-6f60e315)
-- [`thickeningOver.mulMu_twist`](../GaloisWeight.lean/04-thickeningOver.mulMu_twist.md#frag-82300ef1) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`teichmullerLift`](34-teichmullerLift.md#frag-b0696b1d)
-- [`eq_uniqueLift`, `thickeningProj_uniqueLift`](15-thickeningProj_uniqueLift-and-1-more.md#frag-bf6f0ae9)
+- [`instance : Algebra k c.Thickening`](25-instance-Algebra-k-C_-p-and-3-more.md#frag-22e98332)
 - [`thickeningOver`](26-thickeningOver.md#frag-efd750b9)
-- [`ker_thickeningProj_sq`, `thickeningProj_surjective_and_ker_thetaGeneric`](12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-2d45f10d)
-- [`mulMu`, `proj`](28-proj-and-1-more.md#frag-47675fff)
-- [`mapThickening_uniqueLift`](20-mapThickening_uniqueLift.md#frag-b8f22071)
+- [`mulMu_thickeningProj`, `proj_mulMu`](29-mulMu_thickeningProj-and-1-more.md#frag-6f60e315)
+- [`teichmullerLift`](34-teichmullerLift.md#frag-b0696b1d)
 - [`thickeningProj_surjective`](10-thickeningProj_surjective.md#frag-c185a78f)
+- [`thickeningProj_surjective_and_ker_thetaGeneric`, `ker_thickeningProj_sq`](12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-b01802df)
+- [`mapThickening_uniqueLift`](20-mapThickening_uniqueLift.md#frag-b8f22071)
+- [`proj`, `mulMu`](28-proj-and-1-more.md#frag-c87a9873)
 - [`map_mulMu`](31-map_mulMu.md#frag-d989e4ea)
 - [`exists_periodAlg_iso_genericAlg`](24-exists_periodAlg_iso_genericAlg.md#frag-f561851e)
 <!-- /frag:links -->

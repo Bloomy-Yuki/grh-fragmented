@@ -51,10 +51,10 @@ content_hash: 159b4060ad43
 - [`norm_det_squarePair_halvingPoint`](17-norm_det_squarePair_halvingPoint.md#frag-1bdc211d)
 - [`norm_deriv_translatedX_halvingPoint`](22-norm_deriv_translatedX_halvingPoint.md#frag-af5f2e52)
 - [`norm_torsionValue_sigma_halvingPoint`](19-norm_torsionValue_sigma_halvingPoint.md#frag-67ef7082)
-- [`norm_translatedX_halvingPoint_sub`](21-norm_translatedX_halvingPoint_sub.md#frag-13f1e0e2)
 - [`norm_torsionValue_theta_halvingPoint`](18-norm_torsionValue_theta_halvingPoint.md#frag-87fd3c80)
-- [`norm_coeff_le_one_of_hasIntegralValues`](24-norm_coeff_le_one_of_hasIntegralValues.md#frag-2007ecf9)
+- [`norm_translatedX_halvingPoint_sub`](21-norm_translatedX_halvingPoint_sub.md#frag-13f1e0e2)
 - [`norm_coeff_le_one_of_norm_eval_halvingPoint_le_one`](23-norm_coeff_le_one_of_norm_eval_halvingPoint_le_one.md#frag-d666a79c)
+- [`norm_coeff_le_one_of_hasIntegralValues`](24-norm_coeff_le_one_of_hasIntegralValues.md#frag-2007ecf9)
 <!-- /frag:links -->
 
 <a id="frag-431750bd"></a>

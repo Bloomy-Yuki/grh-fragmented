@@ -45,7 +45,7 @@ content_hash: 9c30a2a8cf2f
 ## 1 · `not_isRoot_one_scaleRoots_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5a55f91793dd noted=5a55f91793dd -->

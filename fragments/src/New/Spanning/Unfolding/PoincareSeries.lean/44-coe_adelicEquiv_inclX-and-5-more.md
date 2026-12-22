@@ -68,8 +68,8 @@ content_hash: 4b3494b38a62
 - [`adelicToInf_inclX`](45-adelicToInf_inclX.md#frag-28da090a)
 - [`exists_ratBessel_mul_mem_coset`](../SeriesPeriod.lean/20-exists_ratBessel_mul_mem_coset.md#frag-acaeea7c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`besselRealToPi_surjective`](../BesselFormula.lean/14-besselRealToPi_surjective.md#frag-6773b2b8) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`exists_eq_unipotent_mul_inclX`](../SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-b0640bf7) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`classPoint_eq_inclXFin`](../SeriesPeriod.lean/10-classPoint_eq_inclXFin-and-3-more.md#frag-f4b751c5) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_eq_unipotent_mul_inclX`](../SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-b0640bf7) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-d0f9daad"></a>

@@ -49,7 +49,7 @@ content_hash: 8564b326f737
 ## 1 · `le_ellVal_one_add_pow_sub_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=de119ea61ac9 noted=de119ea61ac9 -->

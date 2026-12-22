@@ -49,9 +49,9 @@ content_hash: 75cc77576a63
 - [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`paramsCorrespond_neg_gridParam_insert_first`](48-paramsCorrespond_neg_gridParam_insert_first.md#frag-16657d43)
 - [`paramsCorrespond_grid_succ_left`](44-paramsCorrespond_grid_succ_left.md#frag-53f8d096)
 - [`paramsCorrespond_grid_succ_right`](46-paramsCorrespond_grid_succ_right.md#frag-5b003d31)
+- [`paramsCorrespond_neg_gridParam_insert_first`](48-paramsCorrespond_neg_gridParam_insert_first.md#frag-16657d43)
 <!-- /frag:links -->
 
 <a id="frag-5cd10dcc"></a>

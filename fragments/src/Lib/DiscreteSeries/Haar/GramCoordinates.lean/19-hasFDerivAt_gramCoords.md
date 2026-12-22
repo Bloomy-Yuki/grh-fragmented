@@ -40,15 +40,15 @@ content_hash: 55c860fba21b
 - [`skewCoords`](../../../General/LinearAlgebra/HermitianMatrices.lean/17-skewCoords.md#frag-37f8fd77) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`skewCoords_fderiv_gram`](../GramPolar.lean/07-skewCoords_fderiv_gram.md#frag-3229bbd0) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`exists_isGramSection`](../GramPolar.lean/06-exists_isGramSection.md#frag-6e5a74b2) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`skewCoords_fderiv_gram`](../GramPolar.lean/07-skewCoords_fderiv_gram.md#frag-3229bbd0) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 <!-- /frag:links -->
 
 <a id="frag-35b0c67f"></a>
 ## 1 · `hasFDerivAt_gramCoords` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e3fc0b195297 noted=e3fc0b195297 -->

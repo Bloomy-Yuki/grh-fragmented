@@ -49,14 +49,14 @@ content_hash: b239309b8ab7
 - [`dvd_of_untilt_dvd`](07-dvd_of_untilt_dvd.md#frag-9c696265)
 
 **Used by:**
-- [`compatibleRootsAreLines_padicTest`](../../Crystalline/ComparisonMap.lean/24-compatibleRootsAreLines_padicTest.md#frag-0f4b2b77) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`PadicTest.perfectRing_quotient_tiltNearZeros`](../../Primitive/PeriodCoefficients.lean/21-PadicTest.perfectRing_quotient_tiltNearZeros.md#frag-1682d10f) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`isCohomEquiv_gluing_generic`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/24-isCohomEquiv_gluing_generic.md#frag-29f78887) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
-- [`primitivePeriodMap_isBijective`](../../Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`crysThickening`](../../Crystalline/ComparisonMap.lean/06-crysThickening.md#frag-4d52c2d1) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`isLeftRegular_xi`](../../HodgeTate/GenericFibre.lean/32-isLeftRegular_xi.md#frag-b608f99d) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`perfectRing_tensorLeft_tilt`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/15-perfectRing_tensorLeft_tilt.md#frag-d07f11ab) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`isCohomEquiv_gluing_generic`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/24-isCohomEquiv_gluing_generic.md#frag-29f78887) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`crysThickening`](../../Crystalline/ComparisonMap.lean/06-crysThickening.md#frag-4d52c2d1) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`compatibleRootsAreLines_padicTest`](../../Crystalline/ComparisonMap.lean/24-compatibleRootsAreLines_padicTest.md#frag-0f4b2b77) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`isLeftRegular_xi`](../../HodgeTate/GenericFibre.lean/32-isLeftRegular_xi.md#frag-b608f99d) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`PadicTest.perfectRing_quotient_tiltNearZeros`](../../Primitive/PeriodCoefficients.lean/21-PadicTest.perfectRing_quotient_tiltNearZeros.md#frag-1682d10f) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`primitivePeriodMap_isBijective`](../../Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 <!-- /frag:links -->
 
 <a id="frag-817f6dde"></a>

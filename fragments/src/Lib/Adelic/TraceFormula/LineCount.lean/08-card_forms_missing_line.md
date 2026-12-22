@@ -46,7 +46,7 @@ content_hash: 2e827455cb03
 ## 1 · `card_forms_missing_line` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=45077254fb1d noted=45077254fb1d -->

@@ -41,34 +41,34 @@ Parity of $t=5r$: it is odd because $r$ is. Some definitions are also opened to 
 - [`liftWeight_eq`](05-cast_a-and-9-more.md#frag-7abb7ccf)
 
 **Used by:**
-- [`weightX_succ`](../../../UpperBound/Objects/Weights.lean/12-weightX_succ.md#frag-074bcdba) · `src/New/UpperBound/Objects/Weights.lean`
-- [`New.Selmer.hasFewLowJumps_tateDual_of_isMainSummandWeights`](../../../Congruences/LocalLoss/CrystallineDefect.lean/16-New.Selmer.hasFewLowJumps_tateDual_of_isMainSummandWeights.md#frag-07baf6e9) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`New.Selmer.IsMainSummandWeights.le_two_mul_natAbs`](../../../Congruences/LocalLoss/CrystallineDefect.lean/11-New.Selmer.IsMainSummandWeights.le_two_mul_natAbs.md#frag-190556f8) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
+- [`sum_index_mul_defectBound_le`](../../../Congruences/FirstOrder/TraceRelations.lean/27-sum_index_mul_defectBound_le.md#frag-a1cd8e36) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`isLiftSetting_descentPair`](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/03-isLiftSetting_descentPair.md#frag-26b3ecce) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`even_gridParam_add_card_sub_one`](../../../UpperBound/Objects/Parameters.lean/38-even_gridParam_add_card_sub_one.md#frag-316cd125) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`exists_equiv_diagonal_signs`](../../../UpperBound/Objects/Parameters.lean/14-exists_equiv_diagonal_signs.md#frag-38f0e7a4) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`two_mul_weightX`](../../../UpperBound/Objects/Weights.lean/10-two_mul_weightX.md#frag-4018f585) · `src/New/UpperBound/Objects/Weights.lean`
-- [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
-- [`code`](34-k_add_t_add_one_le_halfGap.md#frag-464e2b6a)
 - [`New.Selmer.fitsWindows_and_image_neg_sub_one`](../../../Congruences/LocalLoss/CrystallineDefect.lean/03-New.Selmer.fitsWindows_and_image_neg_sub_one.md#frag-4ba77269) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`card_gridIndex_mod_two`](../../../UpperBound/Objects/Parameters.lean/17-card_gridIndex_mod_two.md#frag-5250598c) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`gridSpace_subdiag`](../../../Determinant/AuxiliaryForms/PathData.lean/20-gridSpace_subdiag.md#frag-58866cf6) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`New.Selmer.IsMainSummandWeights.le_two_mul_natAbs`](../../../Congruences/LocalLoss/CrystallineDefect.lean/11-New.Selmer.IsMainSummandWeights.le_two_mul_natAbs.md#frag-190556f8) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
+- [`New.Selmer.hasFewLowJumps_tateDual_of_isMainSummandWeights`](../../../Congruences/LocalLoss/CrystallineDefect.lean/16-New.Selmer.hasFewLowJumps_tateDual_of_isMainSummandWeights.md#frag-07baf6e9) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
+- [`New.Selmer.normLength_dualDefect_le_of_isSummandClass`](../../../Congruences/LocalLoss/CrystallineDefect.lean/19-New.Selmer.normLength_dualDefect_le_of_isSummandClass.md#frag-d413603f) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 - [`IsMainSummandLike.normLength_congruenceTerm_le`](../../../Congruences/Selmer/MainSummands.lean/09-IsMainSummandLike.normLength_congruenceTerm_le.md#frag-60a68fe8) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`notMem_bPlaces_of_two_partners`](../../../Derivatives/Sharpness/NearPairs.lean/04-notMem_bPlaces_of_two_partners.md#frag-731c11c3) · `src/New/Derivatives/Sharpness/NearPairs.lean`
 - [`modKernel_eq_columnLineKernel_mul`](../../../Determinant/AuxiliaryForms/DiagonalTurns.lean/17-modKernel_eq_columnLineKernel_mul.md#frag-61b20a75) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`rowLineKernel_mul_modKernel`](../../../Determinant/AuxiliaryForms/DiagonalTurns.lean/18-rowLineKernel_mul_modKernel.md#frag-64a0f22b) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`notMem_bPlaces_of_two_partners`](../../../Derivatives/Sharpness/NearPairs.lean/04-notMem_bPlaces_of_two_partners.md#frag-731c11c3) · `src/New/Derivatives/Sharpness/NearPairs.lean`
-- [`hcParameter_descentPair_sub`](../../../UpperBound/Objects/Rows.lean/40-hcParameter_descentPair_sub.md#frag-7a1588ff) · `src/New/UpperBound/Objects/Rows.lean`
-- [`keptColumns_n_sub_one`](../../../UpperBound/Objects/Weights.lean/28-keptColumns_n_sub_one.md#frag-7b52625e) · `src/New/UpperBound/Objects/Weights.lean`
-- [`hcParameter_descentPair`](../../../UpperBound/Objects/Rows.lean/36-hcParameter_descentPair.md#frag-8b403a57) · `src/New/UpperBound/Objects/Rows.lean`
-- [`exists_datum_norm_modKernel_sub_polyMatrixCoeff_le`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/03-exists_datum_norm_modKernel_sub_polyMatrixCoeff_le.md#frag-8eb0c46e) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`gridParam_interlace`](../../../UpperBound/Objects/Parameters.lean/22-gridParam_interlace.md#frag-9e5c1f99) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`sum_index_mul_defectBound_le`](../../../Congruences/FirstOrder/TraceRelations.lean/27-sum_index_mul_defectBound_le.md#frag-a1cd8e36) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`exists_isLiftWeight_isHCParam`](../../../Determinant/AuxiliaryForms/LastPath.lean/11-exists_isLiftWeight_isHCParam.md#frag-a8a707cf) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`sortedParamY_sub_paramX`](../../../UpperBound/Objects/Weights.lean/26-sortedParamY_sub_paramX.md#frag-c5cec054) · `src/New/UpperBound/Objects/Weights.lean`
+- [`gridSpace_subdiag`](../../../Determinant/AuxiliaryForms/PathData.lean/20-gridSpace_subdiag.md#frag-58866cf6) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`exists_datum_norm_modKernel_sub_polyMatrixCoeff_le`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/03-exists_datum_norm_modKernel_sub_polyMatrixCoeff_le.md#frag-8eb0c46e) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`eight_mul_pow_mul_two_pow_le`](../../../OneLift/ComparisonOperator/ThetaKernelEstimates.lean/14-eight_mul_pow_mul_two_pow_le.md#frag-ccfc0da2) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [commands](34-k_add_t_add_one_le_halfGap.md#frag-464e2b6a)
+- [`exists_equiv_diagonal_signs`](../../../UpperBound/Objects/Parameters.lean/14-exists_equiv_diagonal_signs.md#frag-38f0e7a4) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`card_gridIndex_mod_two`](../../../UpperBound/Objects/Parameters.lean/17-card_gridIndex_mod_two.md#frag-5250598c) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`gridParam_interlace`](../../../UpperBound/Objects/Parameters.lean/22-gridParam_interlace.md#frag-9e5c1f99) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`isSeparated_gridCentres`](../../../UpperBound/Objects/Parameters.lean/32-isSeparated_gridCentres.md#frag-cf2f4c05) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`New.Selmer.normLength_dualDefect_le_of_isSummandClass`](../../../Congruences/LocalLoss/CrystallineDefect.lean/19-New.Selmer.normLength_dualDefect_le_of_isSummandClass.md#frag-d413603f) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
+- [`even_gridParam_add_card_sub_one`](../../../UpperBound/Objects/Parameters.lean/38-even_gridParam_add_card_sub_one.md#frag-316cd125) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
+- [`hcParameter_descentPair`](../../../UpperBound/Objects/Rows.lean/36-hcParameter_descentPair.md#frag-8b403a57) · `src/New/UpperBound/Objects/Rows.lean`
+- [`hcParameter_descentPair_sub`](../../../UpperBound/Objects/Rows.lean/40-hcParameter_descentPair_sub.md#frag-7a1588ff) · `src/New/UpperBound/Objects/Rows.lean`
 - [`n_even`](../../../UpperBound/Objects/Weights.lean/06-n_zero-and-7-more.md#frag-fe1f396e) · `src/New/UpperBound/Objects/Weights.lean`
+- [`two_mul_weightX`](../../../UpperBound/Objects/Weights.lean/10-two_mul_weightX.md#frag-4018f585) · `src/New/UpperBound/Objects/Weights.lean`
+- [`weightX_succ`](../../../UpperBound/Objects/Weights.lean/12-weightX_succ.md#frag-074bcdba) · `src/New/UpperBound/Objects/Weights.lean`
+- [`sortedParamY_sub_paramX`](../../../UpperBound/Objects/Weights.lean/26-sortedParamY_sub_paramX.md#frag-c5cec054) · `src/New/UpperBound/Objects/Weights.lean`
+- [`keptColumns_n_sub_one`](../../../UpperBound/Objects/Weights.lean/28-keptColumns_n_sub_one.md#frag-7b52625e) · `src/New/UpperBound/Objects/Weights.lean`
 <!-- /frag:links -->
 
 <a id="frag-e05aa691"></a>

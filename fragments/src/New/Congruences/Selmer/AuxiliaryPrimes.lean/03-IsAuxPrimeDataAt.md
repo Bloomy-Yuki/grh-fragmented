@@ -46,23 +46,23 @@ content_hash: 5bf132090693
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`IsNewAuxiliaryPrime`](../SelmerData.lean/16-IsNewAuxiliaryPrime.md#frag-37d67d01) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`mem_selmerModule_erase`](../Count.lean/09-mem_selmerModule_erase.md#frag-4a2f5bb5) · `src/New/Congruences/Selmer/Count.lean`
-- [`exists_length_localCocycles_tied_le`](../Count.lean/14-exists_length_localCocycles_tied_le.md#frag-4a3e1daa) · `src/New/Congruences/Selmer/Count.lean`
 - [`New.Selmer.exists_isAuxPrimeDataAt`](10-New.Selmer.exists_isAuxPrimeDataAt.md#frag-631f7b14)
 - [`IsTiedPrimes`](12-IsTiedPrimes.md#frag-8348508d)
-- [`IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine`](../Untied.lean/20-IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine.md#frag-9a2e59b0) · `src/New/Congruences/Selmer/Untied.lean`
-- [`sub_one_smul_eq_of_isAuxPrimeDataAt`](../Untied.lean/18-sub_one_smul_eq_of_isAuxPrimeDataAt.md#frag-9bcb930d) · `src/New/Congruences/Selmer/Untied.lean`
-- [`ellVal_one_element_singleton_le`](../StickelbergerLine.lean/23-ellVal_one_element_singleton_le.md#frag-a18ddca3) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
-- [`dualSelmer_frob_add_conj_frob_eq_zero`](../Mirror.lean/17-dualSelmer_frob_add_conj_frob_eq_zero.md#frag-e931d37d) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`coboundary_mem_obeying_tieRelations`](../Count.lean/06-coboundary_mem_obeying_tieRelations.md#frag-f8ccbb84) · `src/New/Congruences/Selmer/Count.lean`
+- [`mem_selmerModule_erase`](../Count.lean/09-mem_selmerModule_erase.md#frag-4a2f5bb5) · `src/New/Congruences/Selmer/Count.lean`
+- [`exists_length_localCocycles_tied_le`](../Count.lean/14-exists_length_localCocycles_tied_le.md#frag-4a3e1daa) · `src/New/Congruences/Selmer/Count.lean`
+- [`dualSelmer_frob_add_conj_frob_eq_zero`](../Mirror.lean/17-dualSelmer_frob_add_conj_frob_eq_zero.md#frag-e931d37d) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`IsNewAuxiliaryPrime`](../SelmerData.lean/16-IsNewAuxiliaryPrime.md#frag-37d67d01) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`ellVal_one_element_singleton_le`](../StickelbergerLine.lean/23-ellVal_one_element_singleton_le.md#frag-a18ddca3) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`sub_one_smul_eq_of_isAuxPrimeDataAt`](../Untied.lean/18-sub_one_smul_eq_of_isAuxPrimeDataAt.md#frag-9bcb930d) · `src/New/Congruences/Selmer/Untied.lean`
+- [`IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine`](../Untied.lean/20-IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine.md#frag-9a2e59b0) · `src/New/Congruences/Selmer/Untied.lean`
 <!-- /frag:links -->
 
 <a id="frag-5fb5edf5"></a>
 ## 1 · `IsAuxPrimeDataAt` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c35f32ae5895 noted=c35f32ae5895 -->

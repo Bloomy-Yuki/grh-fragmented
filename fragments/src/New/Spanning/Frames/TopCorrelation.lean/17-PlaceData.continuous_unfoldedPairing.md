@@ -47,7 +47,7 @@ content_hash: e0eaab740b18
 ## 1 · `PlaceData.continuous_unfoldedPairing` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2fd0dc42e471 noted=2fd0dc42e471 -->

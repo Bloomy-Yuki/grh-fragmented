@@ -55,12 +55,13 @@ content_hash: 4acb3de6f8a7
 - [`New.weylRep`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 - [`Exchange.schur_eq_one`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/05-Exchange.schur_eq_one.md#frag-ee789bb8) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`denomBound_smul_trivialLift_mem_integralForms`](../AlgebraicPartIntegrality.lean/08-denomBound_smul_trivialLift_mem_integralForms.md#frag-1c0dc913) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`smul_classSum_mem`](../../../../Lib/Adelic/Hecke/ClassSums.lean/41-smul_classSum_mem.md#frag-e46569f9) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`card_classAut_dvd_chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/31-card_classAut_dvd_chosenGroupOrder.md#frag-8892ef70) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`levelOf_le_stdLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 
 **Used by:**
-- [`exists_isTestForm_inner_kernelForm_eq`](15-exists_isTestForm_inner_kernelForm_eq.md#frag-080db785)
 - [`isTestForm_trivialLiftClassSum_pointForm`](14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea)
+- [`exists_isTestForm_inner_kernelForm_eq`](15-exists_isTestForm_inner_kernelForm_eq.md#frag-080db785)
 <!-- /frag:links -->
 
 <a id="frag-5f3c755c"></a>
@@ -118,7 +119,7 @@ TODO(agent): one line saying what this block is.
     fun g ↦
     N.smul_mem ⟨_, mul_mem h_quot (h_gram g)⟩ (hF g)
 ```
-<sub>`frag:f4a36dd2` · L233–247 · uses [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c), [`denomBound`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-512c9098), [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137), [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gramForm`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4) +8 more</sub>
+<sub>`frag:f4a36dd2` · L233–247 · uses [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c), [`denomBound`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-512c9098), [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137), [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gramForm`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

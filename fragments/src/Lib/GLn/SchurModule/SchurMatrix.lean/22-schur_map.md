@@ -43,21 +43,21 @@ content_hash: 4732e4169ed9
 
 **Used by:**
 - [`norm_schur_mulVec_le`](../../Dual.lean/26-norm_schur_mulVec_le.md#frag-2c749ff9) · `src/Lib/GLn/Dual.lean`
+- [`map_cartanProduct`](../../Dual.lean/31-map_cartanProduct.md#frag-b7ceebc1) · `src/Lib/GLn/Dual.lean`
+- [`map_schur`](23-map_schur.md#frag-a1e364bc)
 - [`New.continuous_schur`](42-New.continuous_schur.md#frag-301b6d0e)
 - [`weylRep_map`](../SchurNorm.lean/09-weylRep_map.md#frag-544f5124) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
-- [`Parameters.hasConjugateGrowth_schurCoeffPoly`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/33-Parameters.hasConjugateGrowth_schurCoeffPoly.md#frag-5e2d2813) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`stdClassSum_gramForm_kernelVector_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/07-stdClassSum_gramForm_kernelVector_eq_zero.md#frag-7c6eb888) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`map_schur`](23-map_schur.md#frag-a1e364bc)
 - [`twoSidedSubst_firstColsCoord`](../../../../New/OneLift/ComparisonOperator/DeterminantProducts.lean/06-twoSidedSubst_firstColsCoord.md#frag-a48ba792) · `src/New/OneLift/ComparisonOperator/DeterminantProducts.lean`
+- [`stdClassSum_gramForm_kernelVector_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/07-stdClassSum_gramForm_kernelVector_eq_zero.md#frag-7c6eb888) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`exists_schur_eq_map`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/31-exists_schur_eq_map.md#frag-adf2e1ad) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`map_cartanProduct`](../../Dual.lean/31-map_cartanProduct.md#frag-b7ceebc1) · `src/Lib/GLn/Dual.lean`
+- [`Parameters.hasConjugateGrowth_schurCoeffPoly`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/33-Parameters.hasConjugateGrowth_schurCoeffPoly.md#frag-5e2d2813) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-ad737160"></a>
 ## 1 · `schur_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4e62c086360e noted=4e62c086360e -->

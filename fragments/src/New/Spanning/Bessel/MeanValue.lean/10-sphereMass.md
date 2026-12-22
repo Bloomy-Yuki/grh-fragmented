@@ -39,9 +39,9 @@ content_hash: e4fd91c390ef
 - [`sphereDensity`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-815ff690) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 
 **Used by:**
+- [`sphereMass_of_pos`, `measurable_sphereMass`, `continuousAt_sphereMass`](11-sphereMass_of_pos-and-2-more.md#frag-cb6197ce)
+- [`lintegral_neg_single_add_freeCols_mulVec_eq`](12-lintegral_neg_single_add_freeCols_mulVec_eq.md#frag-a55572b7)
 - [`lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram`](13-lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram.md#frag-3bbcf851)
-- [`measurable_sphereMass`, `continuousAt_sphereMass`, `sphereMass_of_pos`](11-sphereMass_of_pos-and-2-more.md#frag-3d089582)
-- [`lintegral_neg_single_add_freeCols_mulVec_eq`](12-lintegral_neg_single_add_freeCols_mulVec_eq.md#frag-558c5f0a)
 - [`lintegral_eq_dualFrameOfGram_mul`](14-lintegral_eq_dualFrameOfGram_mul.md#frag-86390000)
 - [`enorm_det_pow_mul_sphereMass`](22-enorm_det_pow_mul_sphereMass.md#frag-b3ace364)
 - [`leGramFibre_gramSectionMeasure`](24-leGramFibre_gramSectionMeasure.md#frag-da1ecb17)
@@ -51,7 +51,7 @@ content_hash: e4fd91c390ef
 ## 1 · `sphereMass` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0b7693ea2066 noted=0b7693ea2066 -->

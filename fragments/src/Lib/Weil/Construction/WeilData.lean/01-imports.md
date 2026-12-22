@@ -37,15 +37,16 @@ content_hash: 996d3c92158f
 
 **Depends on:**
 - [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Adelic/Unitary/GramMatrix.lean`](../../../Adelic/Unitary/GramMatrix.lean/README.md)
+- [`src/Lib/ClassField/HeckeCharacter/Basic.lean`](../../../ClassField/HeckeCharacter/Basic.lean/README.md)
+- [`src/Lib/Weil/Construction/HeisenbergModel.lean`](../HeisenbergModel.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-1749c693"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=92d6e97560ee noted=92d6e97560ee -->
@@ -58,10 +59,7 @@ import Lib.Weil.Construction.HeisenbergModel
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-12895a84"></a>

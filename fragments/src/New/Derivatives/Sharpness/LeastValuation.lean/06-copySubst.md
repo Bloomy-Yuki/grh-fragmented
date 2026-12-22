@@ -38,27 +38,27 @@ content_hash: 688a403cff30
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_jet_prod_copySubst_couplingSubst`](../Couplings.lean/20-exists_jet_prod_copySubst_couplingSubst.md#frag-0864fd17) · `src/New/Derivatives/Sharpness/Couplings.lean`
-- [`killCompl_copySubst`](10-killCompl_copySubst.md#frag-0bc3bfbb)
-- [`pderiv_prod_copySubst_couplingSubst`](../Couplings.lean/17-pderiv_prod_copySubst_couplingSubst.md#frag-1040c177) · `src/New/Derivatives/Sharpness/Couplings.lean`
-- [`rescale_copySubst`](11-rescale_copySubst.md#frag-2222b551)
-- [`map_copySubst`](09-map_copySubst.md#frag-2c82df98)
-- [`IsCouplingFamily.norm_coeff_pairExponent`](../Couplings.lean/21-IsCouplingFamily.norm_coeff_pairExponent.md#frag-2de38d86) · `src/New/Derivatives/Sharpness/Couplings.lean`
-- [`pderiv_copySubst`](08-pderiv_copySubst.md#frag-47592f6d)
-- [`leastValLE_partnerDegree_of_isCouplingFamily`](../Couplings.lean/27-leastValLE_partnerDegree_of_isCouplingFamily.md#frag-74475a75) · `src/New/Derivatives/Sharpness/Couplings.lean`
-- [`prod_factorial_mul_coeff_copySubst`](13-prod_factorial_mul_coeff_copySubst.md#frag-838f63b5)
-- [`leastValLE_of_copySubst`](20-leastValLE_of_copySubst.md#frag-95264211)
-- [`norm_coeff_copySubst_le`](15-norm_coeff_copySubst_le.md#frag-a3c90784)
-- [`copySubst_apply`](07-hasSubst_sum_smul_X-and-1-more.md#frag-ac6d2e83)
-- [`coeff_copySubst`](14-coeff_copySubst.md#frag-ceddb3c5)
+- [`pderiv_prod_copySubst_couplingSubst`](../Couplings.lean/17-pderiv_prod_copySubst_couplingSubst.md#frag-ac3f77a9) · `src/New/Derivatives/Sharpness/Couplings.lean`
 - [`coeff_prod_copySubst_rescale`](../Couplings.lean/18-coeff_prod_copySubst_rescale.md#frag-e4313923) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`exists_jet_prod_copySubst_couplingSubst`](../Couplings.lean/20-exists_jet_prod_copySubst_couplingSubst.md#frag-0864fd17) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`IsCouplingFamily.norm_coeff_pairExponent`](../Couplings.lean/21-IsCouplingFamily.norm_coeff_pairExponent.md#frag-2de38d86) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`leastValLE_partnerDegree_of_isCouplingFamily`](../Couplings.lean/27-leastValLE_partnerDegree_of_isCouplingFamily.md#frag-74475a75) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`copySubst_apply`](07-hasSubst_sum_smul_X-and-1-more.md#frag-ac6d2e83)
+- [`pderiv_copySubst`](08-pderiv_copySubst.md#frag-47592f6d)
+- [`map_copySubst`](09-map_copySubst.md#frag-2c82df98)
+- [`killCompl_copySubst`](10-killCompl_copySubst.md#frag-0bc3bfbb)
+- [`rescale_copySubst`](11-rescale_copySubst.md#frag-2222b551)
+- [`prod_factorial_mul_coeff_copySubst`](13-prod_factorial_mul_coeff_copySubst.md#frag-ea6ad9bc)
+- [`coeff_copySubst`](14-coeff_copySubst.md#frag-ceddb3c5)
+- [`norm_coeff_copySubst_le`](15-norm_coeff_copySubst_le.md#frag-a3c90784)
+- [`leastValLE_of_copySubst`](20-leastValLE_of_copySubst.md#frag-95264211)
 <!-- /frag:links -->
 
 <a id="frag-14afff71"></a>
 ## 1 · `copySubst` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=29bcb96deaa4 noted=29bcb96deaa4 -->

@@ -50,15 +50,15 @@ content_hash: ce01a7ea865d
 - [`placeGraph_map`](../PlaceSpace.lean/17-placeGraph_map.md#frag-e290dc8c) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 
 **Used by:**
-- [`New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn`](13-New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn.md#frag-260c5eaa)
 - [`New.Variety.ResiduePlace.baseRingMap_valueMap_mk`](07-New.Variety.ResiduePlace.baseRingMap_valueMap_mk.md#frag-e1478956)
+- [`New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn`](13-New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn.md#frag-260c5eaa)
 <!-- /frag:links -->
 
 <a id="frag-96fe71b6"></a>
 ## 1 · `New.Variety.ResiduePlace.valueMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0874c1c45564 noted=0874c1c45564 -->

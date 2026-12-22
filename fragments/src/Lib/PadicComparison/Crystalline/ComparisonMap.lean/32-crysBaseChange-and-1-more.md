@@ -45,9 +45,9 @@ content_hash: d7fb42f42651
 - [`algCompletion.of`](../../Completion.lean/22-algCompletion.of-and-2-more.md#frag-9085e0ac) · `src/Lib/PadicComparison/Completion.lean`
 
 **Used by:**
-- [`span_range_crysComparison_pull_eq_top`](35-span_range_crysComparison_pull_eq_top.md#frag-28192f31)
 - [`crysBaseChangeAdj`](33-crysBaseChangeAdj.md#frag-7017ef5f)
 - [`bijective_pullₗ_toCrysBaseChange`](34-bijective_pulll_toCrysBaseChange.md#frag-80535b54)
+- [`span_range_crysComparison_pull_eq_top`](35-span_range_crysComparison_pull_eq_top.md#frag-28192f31)
 <!-- /frag:links -->
 
 <a id="frag-912c6a7c"></a>

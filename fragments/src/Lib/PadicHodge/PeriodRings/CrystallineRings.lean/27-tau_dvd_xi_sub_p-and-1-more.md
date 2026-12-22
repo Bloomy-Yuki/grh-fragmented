@@ -41,12 +41,12 @@ content_hash: 6cd9c480cfa0
 - [`Ainf`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`theta_zTau_dvd_pow_mul_thetaPhiInv`](../../../../New/Congruences/Lifting/ExponentLattices.lean/06-theta_zTau_dvd_pow_mul_thetaPhiInv.md#frag-37fb0909) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`exists_tPeriod`](../DeRhamPeriods.lean/07-exists_tPeriod.md#frag-9fb4ef35) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`amaxImage.p_pow_mul_mem_of_dvd_mu`](32-amaxImage.p_pow_mul_mem_of_dvd_mu.md#frag-b4b168b7)
+- [`exists_tPeriod`](../DeRhamPeriods.lean/07-exists_tPeriod.md#frag-9fb4ef35) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
+- [`theta_zTau_dvd_pow_mul_thetaPhiInv`](../../../../New/Congruences/Lifting/ExponentLattices.lean/06-theta_zTau_dvd_pow_mul_thetaPhiInv.md#frag-37fb0909) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`BPlus.exists_Ainf_approx`](33-BPlus.exists_Ainf_approx.md#frag-24a62f0c)
-- [`tau_dvd_of_dvd_E_pow_mul`](../../RadiusLemma.lean/02-exists_E_dvd_xi_sub_p_mul-and-3-more.md#frag-6f3dc79f) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`New.Period.exists_Ainf_eq_of_contraction`](53-New.Period.exists_Ainf_eq_of_contraction.md#frag-8b9a52b8)
+- [`tau_dvd_of_dvd_E_pow_mul`](../../RadiusLemma.lean/02-exists_E_dvd_xi_sub_p_mul-and-3-more.md#frag-6f3dc79f) · `src/Lib/PadicHodge/RadiusLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-aa154dca"></a>

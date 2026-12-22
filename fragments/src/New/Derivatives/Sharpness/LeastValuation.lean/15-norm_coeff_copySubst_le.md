@@ -47,7 +47,7 @@ content_hash: f6d4a31ed877
 ## 1 · `norm_coeff_copySubst_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ed00e930297f noted=ed00e930297f -->

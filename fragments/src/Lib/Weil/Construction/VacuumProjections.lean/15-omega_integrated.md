@@ -58,15 +58,15 @@ content_hash: 4d891f129136
 - [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
+- [`projOn_omega`](39-projOn_omega.md#frag-e4ce8864)
+- [`pairWeil_integrated`](../../DualPair/WeilAction.lean/32-pairWeil_integrated.md#frag-2c62897f) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`pairWeil_integrated_fin`](../../DualPair/WeilAction.lean/33-pairWeil_integrated_fin.md#frag-a3c9e4ea) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`pairWeil_integrated_right`](../../DualPair/WeilAction.lean/34-pairWeil_integrated_right.md#frag-6435aa08) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`zeroTermFin_eq`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/03-zeroTermFin_eq.md#frag-ea563af2) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`zeroTermFin_omega`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/05-zeroTermFin_omega.md#frag-0c8ed5b0) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`exists_zeroTerm_rho_integrated_eq`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/07-exists_zeroTerm_rho_integrated_eq.md#frag-2ad776c7) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`zeroTermFin_finHeisenbergOp_stringMap_ne_zero`](../../../../New/UpperBound/Seesaw/Frequency.lean/07-zeroTermFin_finHeisenbergOp_stringMap_ne_zero.md#frag-2b655f9c) · `src/New/UpperBound/Seesaw/Frequency.lean`
-- [`pairWeil_integrated`](../../DualPair/WeilAction.lean/32-pairWeil_integrated.md#frag-2c62897f) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`pairWeil_integrated_right`](../../DualPair/WeilAction.lean/34-pairWeil_integrated_right.md#frag-6435aa08) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`pairWeil_integrated_fin`](../../DualPair/WeilAction.lean/33-pairWeil_integrated_fin.md#frag-a3c9e4ea) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`projOn_omega`](39-projOn_omega.md#frag-e4ce8864)
-- [`zeroTermFin_eq`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/03-zeroTermFin_eq.md#frag-ea563af2) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`finEval_arrowProduct_equivariant`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/51-finEval_arrowProduct_equivariant.md#frag-ecccfaf8) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`zeroTermFin_finHeisenbergOp_stringMap_ne_zero`](../../../../New/UpperBound/Seesaw/Frequency.lean/07-zeroTermFin_finHeisenbergOp_stringMap_ne_zero.md#frag-2b655f9c) · `src/New/UpperBound/Seesaw/Frequency.lean`
 <!-- /frag:links -->
 
 <a id="frag-b43bb4d1"></a>

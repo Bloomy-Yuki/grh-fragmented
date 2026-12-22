@@ -38,15 +38,16 @@ content_hash: 1878c7891774
 **Depends on:**
 - [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`WeilData`](../WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/General/NumberTheory/FrobeniusOrbits.lean`](../../../General/NumberTheory/FrobeniusOrbits.lean/README.md)
+- [`src/Lib/Weil/Construction/FiniteMultiplier.lean`](../FiniteMultiplier.lean/README.md)
+- [`src/Lib/Weil/Construction/WeilOperators.lean`](../WeilOperators.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-e25a406b"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ec5a1325a5e3 noted=ec5a1325a5e3 -->
@@ -59,10 +60,7 @@ import Lib.Weil.Construction.WeilOperators
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-a76b044a"></a>

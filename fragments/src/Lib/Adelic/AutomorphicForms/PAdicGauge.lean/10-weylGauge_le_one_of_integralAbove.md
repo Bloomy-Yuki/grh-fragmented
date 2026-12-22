@@ -45,15 +45,15 @@ content_hash: ca1240f0db28
 - [`weylGauge_le_one_iff`](06-weylGauge_smul-and-2-more.md#frag-0b468001)
 
 **Used by:**
-- [`exists_lowerChain_integral_and_weylNormSq_le`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/26-exists_lowerChain_integral_and_weylNormSq_le.md#frag-0f4792eb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`mem_integralForms_ofIso_iff`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/29-mem_integralForms_ofIso_iff.md#frag-d7656dd3) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_lowerChain_integral_and_weylNormSq_le`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/26-exists_lowerChain_integral_and_weylNormSq_le.md#frag-0f4792eb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-a8c302f5"></a>
 ## 1 · `weylGauge_le_one_of_integralAbove` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7ce2ca6cc207 noted=7ce2ca6cc207 -->

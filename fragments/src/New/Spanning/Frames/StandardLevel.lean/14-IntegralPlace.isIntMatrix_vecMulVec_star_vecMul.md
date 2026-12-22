@@ -49,7 +49,7 @@ content_hash: 542f9f633422
 ## 1 · `IntegralPlace.isIntMatrix_vecMulVec_star_vecMul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b54149b82c16 noted=b54149b82c16 -->

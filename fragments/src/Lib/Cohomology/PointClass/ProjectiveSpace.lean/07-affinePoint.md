@@ -41,26 +41,26 @@ content_hash: ee64f862914c
 - [`projSpace.span_eq_top_of_isUnit`](../../../General/Geometry/EtaleCharts.lean/07-EtaleChart.mem_locus_iff-and-2-more.md#frag-8e5ddaa6) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
 **Used by:**
-- [`exists_eq_map_affinePoint_of_mul_eq_zero`](12-exists_eq_map_affinePoint_of_mul_eq_zero.md#frag-03904dbc)
-- [`New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup`](../ProjectiveNonvanishing.lean/26-New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup.md#frag-09ceecf2) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`projSpace.exists_relative_point_class`](../ProjectiveNonvanishing.lean/12-projSpace.exists_relative_point_class.md#frag-0d5ec070) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`mk_mem_stdChart_iff`](08-mk_mem_stdChart_iff.md#frag-1720f354)
-- [`stdChart`](14-stdChart.md#frag-1a9d5640)
-- [`projSpace.map_unitsExtClass_eq_map_of_comp_eq`](../ProjectiveNonvanishing.lean/20-projSpace.map_unitsExtClass_eq_map_of_comp_eq.md#frag-2f25735f) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`projSpace.exists_hodgeTateMap_pointClass_line`](../ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`projSpace.cutsOutLocus_stdChart_zero_X`](../ProjectiveNonvanishing.lean/10-projSpace.cutsOutLocus_stdChart_zero_X.md#frag-4f684ba6) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`projSpace.exists_map_eq_map_of_isTodaCancellation`](../ProjectiveNonvanishing.lean/21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-633c05bb) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`projSpace.relFreeAb_mk_stdChart_one_eq_zero`](../ProjectiveNonvanishing.lean/11-projSpace.relFreeAb_mk_stdChart_one_eq_zero.md#frag-702b2fea) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`isUnit_and_exists_eq_affinePoint_of_mul_eq_zero`](13-isUnit_and_exists_eq_affinePoint_of_mul_eq_zero.md#frag-d6d71999)
 - [`New.Variety.exists_map_separating_class`](../LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`projSpace.cutsOutLocus_stdChart_zero_X`](../ProjectiveNonvanishing.lean/10-projSpace.cutsOutLocus_stdChart_zero_X.md#frag-4f684ba6) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.relFreeAb_mk_stdChart_one_eq_zero`](../ProjectiveNonvanishing.lean/11-projSpace.relFreeAb_mk_stdChart_one_eq_zero.md#frag-702b2fea) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.exists_relative_point_class`](../ProjectiveNonvanishing.lean/12-projSpace.exists_relative_point_class.md#frag-0d5ec070) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.map_unitsExtClass_eq_map_of_comp_eq`](../ProjectiveNonvanishing.lean/20-projSpace.map_unitsExtClass_eq_map_of_comp_eq.md#frag-2f25735f) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.exists_map_eq_map_of_isTodaCancellation`](../ProjectiveNonvanishing.lean/21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-cc1862f0) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.exists_hodgeTateMap_pointClass_line`](../ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-6815950f) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup`](../ProjectiveNonvanishing.lean/26-New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup.md#frag-b815be7a) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`mk_mem_stdChart_iff`](08-mk_mem_stdChart_iff.md#frag-1720f354)
+- [`exists_eq_map_affinePoint_of_mul_eq_zero`](12-exists_eq_map_affinePoint_of_mul_eq_zero.md#frag-a6131f6d)
+- [`isUnit_and_exists_eq_affinePoint_of_mul_eq_zero`](13-isUnit_and_exists_eq_affinePoint_of_mul_eq_zero.md#frag-d6d71999)
+- [`stdChart`](14-stdChart.md#frag-1a9d5640)
 <!-- /frag:links -->
 
 <a id="frag-692f8d9f"></a>
 ## 1 · `affinePoint` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe942f262277 noted=fe942f262277 -->

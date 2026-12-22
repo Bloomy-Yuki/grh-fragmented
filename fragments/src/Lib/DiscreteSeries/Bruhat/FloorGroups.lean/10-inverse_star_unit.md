@@ -38,20 +38,20 @@ content_hash: 88b057f08b12
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`parseval_heisenbergMeasure_le`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/11-parseval_heisenbergMeasure_le.md#frag-0a897108) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
-- [`form_sub_form_mem_ofSize`](../../../../New/Spanning/Frames/Lengths.lean/21-form_sub_form_mem_ofSize.md#frag-22033832) · `src/New/Spanning/Frames/Lengths.lean`
-- [`star_smul_orthonormalPart_dotProduct`](../../../../New/Spanning/Frames/Depth.lean/25-star_smul_orthonormalPart_dotProduct.md#frag-6c4f3c98) · `src/New/Spanning/Frames/Depth.lean`
-- [`heisenbergMeasure_eq_floorModulus`](../../../../New/Spanning/Frames/StandardLevel.lean/30-heisenbergMeasure_eq_floorModulus.md#frag-819db102) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`continuous_weylElem`](../FloorMeasures.lean/41-continuous_weylElem.md#frag-8ed0ec65) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`GaugesDifferLe.hasMatrixSize_sub_one`](../../../../New/Spanning/Frames/TwoGauges.lean/05-GaugesDifferLe.hasMatrixSize_sub_one.md#frag-9144ea28) · `src/New/Spanning/Frames/TwoGauges.lean`
+- [`star_smul_orthonormalPart_dotProduct`](../../../../New/Spanning/Frames/Depth.lean/25-star_smul_orthonormalPart_dotProduct.md#frag-6c4f3c98) · `src/New/Spanning/Frames/Depth.lean`
+- [`form_sub_form_mem_ofSize`](../../../../New/Spanning/Frames/Lengths.lean/21-form_sub_form_mem_ofSize.md#frag-22033832) · `src/New/Spanning/Frames/Lengths.lean`
+- [`parseval_heisenbergMeasure_le`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/11-parseval_heisenbergMeasure_le.md#frag-0a897108) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [`mem_of_mem_productDifferences`](../../../../New/Spanning/Frames/StandardLevel.lean/24-mem_of_mem_productDifferences.md#frag-b5b6fe43) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`heisenbergMeasure_eq_floorModulus`](../../../../New/Spanning/Frames/StandardLevel.lean/30-heisenbergMeasure_eq_floorModulus.md#frag-819db102) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`GaugesDifferLe.hasMatrixSize_sub_one`](../../../../New/Spanning/Frames/TwoGauges.lean/05-GaugesDifferLe.hasMatrixSize_sub_one.md#frag-9144ea28) · `src/New/Spanning/Frames/TwoGauges.lean`
 <!-- /frag:links -->
 
 <a id="frag-47c738d1"></a>
 ## 1 · `inverse_star_unit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b264a04f22fe noted=b264a04f22fe -->

@@ -46,26 +46,26 @@ content_hash: 4bd05c80721e
 - [`lValueProdInt`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-133c060c) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
 
 **Used by:**
+- [`exists_rowColExchangeIdentity_sum`](../RealVectors.lean/27-exists_rowColExchangeIdentity_sum.md#frag-f7a2fe80) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`exists_rowColExchangeIdentity_of_even_rank`](../TheoremForPartners.lean/11-exists_rowColExchangeIdentity_of_even_rank.md#frag-52080110) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exchange_of_matches`](../TheoremForPartners.lean/12-exchange_of_matches.md#frag-878421e6) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`thetaLargeVanishes_of_equalRankThetaRatio_eq_zero`](../TheoremForPartners.lean/15-thetaLargeVanishes_of_equalRankThetaRatio_eq_zero.md#frag-a4df5d0b) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exists_equalRankThetaRatio_ne_zero`](../TheoremForPartners.lean/16-exists_equalRankThetaRatio_ne_zero.md#frag-0b78a34a) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`equalRankThetaRatio_eq_of_signs_eq`](../TheoremForPartners.lean/23-equalRankThetaRatio_eq_of_signs_eq.md#frag-1f88edf4) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_equalRankThetaRatio_eq_const`](../TheoremForPartners.lean/24-exists_equalRankThetaRatio_eq_const.md#frag-3c54f359) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exists_thetaLarge_eq_mul_quotMeasure`](../TheoremForPartners.lean/18-exists_thetaLarge_eq_mul_quotMeasure.md#frag-5e07f54d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exists_quotMeasure_mul_eq_mul_integral_pairTheta`](../TheoremForPartners.lean/19-exists_quotMeasure_mul_eq_mul_integral_pairTheta.md#frag-e19fbb19) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exists_equalRankThetaRatio_sq_eq`](../TheoremForPartners.lean/20-exists_equalRankThetaRatio_sq_eq.md#frag-415f7a42) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exists_equalRankThetaRatio_const_ne_zero`](../TheoremForPartners.lean/21-exists_equalRankThetaRatio_const_ne_zero.md#frag-45ce4ddd) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_rowColExchangeIdentity_of_even_rank`](../TheoremForPartners.lean/11-exists_rowColExchangeIdentity_of_even_rank.md#frag-52080110) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_thetaLarge_eq_mul_quotMeasure`](../TheoremForPartners.lean/18-exists_thetaLarge_eq_mul_quotMeasure.md#frag-5e07f54d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_quotMeasure_mul_eq_mul_integral_pairTheta`](../TheoremForPartners.lean/19-exists_quotMeasure_mul_eq_mul_integral_pairTheta.md#frag-712face3) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exchange_of_matches`](../TheoremForPartners.lean/12-exchange_of_matches.md#frag-878421e6) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`thetaLargeVanishes_of_equalRankThetaRatio_eq_zero`](../TheoremForPartners.lean/15-thetaLargeVanishes_of_equalRankThetaRatio_eq_zero.md#frag-93d504ac) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exchange_theorem`](../TheoremForPartners.lean/27-exchange_theorem.md#frag-c807551a) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exists_equalRankThetaRatio_add_plane`](../TheoremForPartners.lean/22-exists_equalRankThetaRatio_add_plane.md#frag-e3216684) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_rowColExchangeIdentity_sum`](../RealVectors.lean/27-exists_rowColExchangeIdentity_sum.md#frag-f7a2fe80) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`equalRankThetaRatio_eq_of_signs_eq`](../TheoremForPartners.lean/23-equalRankThetaRatio_eq_of_signs_eq.md#frag-1f88edf4) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exists_equalRankThetaRatio_eq_const`](../TheoremForPartners.lean/24-exists_equalRankThetaRatio_eq_const.md#frag-3c54f359) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exchange_theorem`](../TheoremForPartners.lean/27-exchange_theorem.md#frag-c807551a) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-28677d5d"></a>
 ## 1 · `equalRankThetaRatio` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=48da1befeb90 noted=48da1befeb90 -->

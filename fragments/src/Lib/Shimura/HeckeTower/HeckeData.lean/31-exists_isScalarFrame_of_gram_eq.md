@@ -49,7 +49,7 @@ content_hash: 97bdf41ecdf3
 - [`finIdeleAbs_principalIdele`](../../../Adelic/Adeles/IdeleModulus.lean/12-finIdeleAbs_apply-and-3-more.md#frag-07346665) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 
 **Used by:**
-- [`isScalarFrame_of_gram_eq`, `mem_GU_of_gram_eq`](32-mem_GU_of_gram_eq-and-2-more.md#frag-5e4d38dd)
+- [`mem_GU_of_gram_eq`, `isScalarFrame_of_gram_eq`](32-mem_GU_of_gram_eq-and-2-more.md#frag-82f7a9e2)
 <!-- /frag:links -->
 
 <a id="frag-0ac9e94c"></a>

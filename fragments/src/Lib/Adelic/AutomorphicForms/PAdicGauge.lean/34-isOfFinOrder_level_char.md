@@ -42,19 +42,19 @@ content_hash: 3022c316114a
 
 **Used by:**
 - [`vectorKernel_equivariant`](../../../../New/Determinant/Norms/VectorKernel.lean/06-vectorKernel_equivariant.md#frag-143fcf07) · `src/New/Determinant/Norms/VectorKernel.lean`
-- [`conjKernel_equivariant`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/54-conjKernel_equivariant.md#frag-3c090cb1) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`glue_mem_integralForms`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/33-glue_mem_integralForms.md#frag-c04cf265) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`weylNormSq_evalForm_productForm_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/41-weylNormSq_evalForm_productForm_le.md#frag-6ad78873) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`pointForm_mem_integralForms`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/05-pointForm_mem_integralForms.md#frag-926acee1) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`_root_.New.DescentPair.exists_smul_mem_integralForms_maximal`](../../../../New/OneLift/LiftVolumeHeight.lean/06-_root_.New.DescentPair.exists_smul_mem_integralForms_maximal.md#frag-9b7cf8af) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`glue_mem_integralForms`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/33-glue_mem_integralForms.md#frag-c04cf265) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`inner_classForm`](../../../../New/OneLift/TestedForms.lean/06-inner_classForm.md#frag-c907388a) · `src/New/OneLift/TestedForms.lean`
+- [`conjKernel_equivariant`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/54-conjKernel_equivariant.md#frag-3c090cb1) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-60edef7d"></a>
 ## 1 · `isOfFinOrder_level_char` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4d517a7f66ae noted=4d517a7f66ae -->

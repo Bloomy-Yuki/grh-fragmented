@@ -50,7 +50,7 @@ content_hash: 0b370a4bcadd
 ## 1 · `IsAdmissible.periodTensorMap_mem_span_fixedPeriods` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=664bd8106c9e noted=664bd8106c9e -->

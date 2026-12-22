@@ -46,7 +46,7 @@ content_hash: 08b7a43648c3
 ## 1 · `det_star` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e86682a82ddb noted=e86682a82ddb -->

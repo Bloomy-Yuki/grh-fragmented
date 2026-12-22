@@ -38,8 +38,8 @@ content_hash: 264f74200764
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`integral_indicator_smul_quotient`](10-integral_indicator_smul_quotient.md#frag-44893a3b)
 - [`lintegral_indicator_inv_coverMultiplicity`](09-lintegral_indicator_inv_coverMultiplicity.md#frag-a48230f5)
+- [`integral_indicator_smul_quotient`](10-integral_indicator_smul_quotient.md#frag-44893a3b)
 <!-- /frag:links -->
 
 <a id="frag-391e541a"></a>

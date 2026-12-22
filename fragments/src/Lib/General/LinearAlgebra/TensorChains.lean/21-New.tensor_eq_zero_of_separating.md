@@ -39,8 +39,8 @@ content_hash: 0586037586dc
 
 **Used by:**
 - [`isKilledBy`](../../../PadicHodge/Limit/TraceLimit.lean/25-isKilledBy.md#frag-89ffec65) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`doubleLiftGluing_eq_sum_schrodingerOpAt`](../../../../New/UpperBound/Objects/Columns.lean/26-doubleLiftGluing_eq_sum_schrodingerOpAt.md#frag-be15aa99) · `src/New/UpperBound/Objects/Columns.lean`
 - [`injective_arrowTensor`](../../../Weil/DualPair/TwoEdges.lean/12-injective_arrowTensor.md#frag-c6c46d38) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`doubleLiftGluing_eq_sum_schrodingerOpAt`](../../../../New/UpperBound/Objects/Columns.lean/26-doubleLiftGluing_eq_sum_schrodingerOpAt.md#frag-be15aa99) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
 <a id="frag-00ff36a2"></a>

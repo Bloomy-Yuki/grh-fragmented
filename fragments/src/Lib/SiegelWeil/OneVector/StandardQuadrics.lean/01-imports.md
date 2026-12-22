@@ -37,15 +37,15 @@ content_hash: 46fb2c0ac4b7
 
 **Depends on:**
 - [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/README.md)
+- [`src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`](../SemilocalDensityBounds.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-a93f80d2"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=937e47a8e17e noted=937e47a8e17e -->
@@ -57,10 +57,7 @@ import Lib.SiegelWeil.OneVector.SemilocalDensityBounds
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-449eec3d"></a>

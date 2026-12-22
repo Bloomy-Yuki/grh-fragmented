@@ -36,7 +36,7 @@
 | 24 | [`instance : IsCyclotomicExtension {N} ℚ (cycloField N)`](24-instance-IsCyclotomicExtension-N-Q-cycloField-N.md) | instance | 405–417 | — | — | ⬜ | *not described yet* |
 | 25 | [`cyclotomicCharMod_surjective`](25-cyclotomicCharMod_surjective.md) | lemma | 420–432 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ProfiniteGalois.lean](../ProfiniteGalois.lean/README.md) · [Topology.lean](../../../General/Topology.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Places/ProfiniteGalois.lean`](../ProfiniteGalois.lean/README.md) · [`src/Lib/General/Topology.lean`](../../../General/Topology.lean/README.md)
 
-**Used by files:** [TateIndexFormula.lean](../../GaloisCohomology/TateIndexFormula.lean/README.md) · [LocalFields.lean](../LocalFields.lean/README.md) · [DeRhamPeriods.lean](../../../PadicHodge/PeriodRings/DeRhamPeriods.lean/README.md) · [FieldsAndPlaces.lean](../../../../New/Reduction/Data/FieldsAndPlaces.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/GaloisCohomology/TateIndexFormula.lean`](../../GaloisCohomology/TateIndexFormula.lean/README.md) · [`src/Lib/ClassField/Places/LocalFields.lean`](../LocalFields.lean/README.md) · [`src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`](../../../PadicHodge/PeriodRings/DeRhamPeriods.lean/README.md) · [`src/New/Reduction/Data/FieldsAndPlaces.lean`](../../../../New/Reduction/Data/FieldsAndPlaces.lean/README.md)
 <!-- /frag:index -->

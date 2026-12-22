@@ -40,8 +40,8 @@ content_hash: 4ab334527058
 - [`trace_restrictGenEigenspace_pow_mul`](05-trace_restrictGenEigenspace_pow_mul.md#frag-cd952268)
 
 **Used by:**
-- [`trace_mul_mean_eq`](24-trace_mul_mean_eq.md#frag-5473c9d4)
 - [`trace_restrictGenEigenspace_eq`](09-trace_restrictGenEigenspace_eq.md#frag-c0106778)
+- [`trace_mul_mean_eq`](24-trace_mul_mean_eq.md#frag-5473c9d4)
 <!-- /frag:links -->
 
 <a id="frag-206948e1"></a>

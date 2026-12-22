@@ -51,7 +51,7 @@ content_hash: 83b2d8c03834
 ## 1 · `form_framePerpToX₀` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=da66948114bc noted=da66948114bc -->

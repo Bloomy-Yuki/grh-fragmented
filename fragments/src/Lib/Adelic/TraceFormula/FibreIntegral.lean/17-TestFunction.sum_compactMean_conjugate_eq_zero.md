@@ -39,8 +39,10 @@ content_hash: d47e9f413ee4
 **Depends on:**
 - [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`TestFunction.translate`](../TestFunction.lean/04-TestFunction.translate.md#frag-b057dc30) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
+- [`compactMean`](../../Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`TestFunction.conjugate`](02-TestFunction.conjugate.md#frag-c733df44)
 - [`TestFunction.eval`](04-TestFunction.isSmoothRep_conjugate-and-1-more.md#frag-a43a6b88)
+- [`map_compactMean_of_const`](../../Hecke/ClassSums.lean/35-map_compactMean_of_const.md#frag-02f08227) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`TestFunction.eval_apply`](05-TestFunction.eval_apply-and-3-more.md#frag-78ffcc09)
 - [`TestFunction.conjugate_apply`](03-TestFunction.conjugate_apply.md#frag-a5f829e5)
 - [`TestFunction.translate_apply`](../TestFunction.lean/05-TestFunction.translate_apply.md#frag-10df84d9) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
@@ -66,7 +68,7 @@ lemma TestFunction.sum_compactMean_conjugate_eq_zero [IsTopologicalGroup Γ]
     {φ : TestFunction G} (h_sum : ∀ k ∈ K, ∑ i : ι, translate (1, j (κ i * k)) φ = 0) (x : G) :
     ∑ i : ι, (compactMean (conjugate j) K φ).1 (x * j (κ i)) = 0 := by
 ```
-<sub>`frag:654dc363` · L232–238 · uses [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`TestFunction.translate`](../TestFunction.lean/04-TestFunction.translate.md#frag-b057dc30), [`TestFunction.conjugate`](02-TestFunction.conjugate.md#frag-c733df44)</sub>
+<sub>`frag:654dc363` · L232–238 · uses [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`TestFunction.translate`](../TestFunction.lean/04-TestFunction.translate.md#frag-b057dc30), [`compactMean`](../../Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274), [`TestFunction.conjugate`](02-TestFunction.conjugate.md#frag-c733df44)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
 
 end Mean
 ```
-<sub>`frag:52ad9f7c` · L240–250 · uses [`TestFunction.eval`](04-TestFunction.isSmoothRep_conjugate-and-1-more.md#frag-a43a6b88), [`TestFunction.conjugate`](02-TestFunction.conjugate.md#frag-c733df44), [`TestFunction.translate`](../TestFunction.lean/04-TestFunction.translate.md#frag-b057dc30), [`TestFunction.eval_apply`](05-TestFunction.eval_apply-and-3-more.md#frag-78ffcc09), [`TestFunction.conjugate_apply`](03-TestFunction.conjugate_apply.md#frag-a5f829e5), [`TestFunction.translate_apply`](../TestFunction.lean/05-TestFunction.translate_apply.md#frag-10df84d9)</sub>
+<sub>`frag:52ad9f7c` · L240–250 · uses [`TestFunction.eval`](04-TestFunction.isSmoothRep_conjugate-and-1-more.md#frag-a43a6b88), [`compactMean`](../../Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274), [`TestFunction.conjugate`](02-TestFunction.conjugate.md#frag-c733df44), [`map_compactMean_of_const`](../../Hecke/ClassSums.lean/35-map_compactMean_of_const.md#frag-02f08227), [`TestFunction.translate`](../TestFunction.lean/04-TestFunction.translate.md#frag-b057dc30), [`TestFunction.eval_apply`](05-TestFunction.eval_apply-and-3-more.md#frag-78ffcc09), [`TestFunction.conjugate_apply`](03-TestFunction.conjugate_apply.md#frag-a5f829e5), [`TestFunction.translate_apply`](../TestFunction.lean/05-TestFunction.translate_apply.md#frag-10df84d9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

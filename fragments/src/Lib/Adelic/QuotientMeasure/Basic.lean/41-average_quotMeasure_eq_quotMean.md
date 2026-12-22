@@ -41,11 +41,11 @@ content_hash: 43fcecd0e179
 - [`IsContPeriodic.continuous_out`](37-IsContPeriodic.continuous_out.md#frag-36e75759)
 
 **Used by:**
-- [`quotMean_tsum_eq_integral`](42-quotMean_tsum_eq_integral.md#frag-02195e60)
 - [`IsDualFamily.mul_le_integral_mul_of_le_sum`](../../Adeles/StrongApproximation.lean/30-IsDualFamily.mul_le_integral_mul_of_le_sum.md#frag-4766dbde) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
-- [`integral_add_sub_quotMean_eq_zero`](../../../Weil/Periods/BesselIntegral.lean/11-integral_add_sub_quotMean_eq_zero.md#frag-7e8fb07c) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`quotMean_tsum_eq_integral`](42-quotMean_tsum_eq_integral.md#frag-02195e60)
 - [`constTermAt_eq_integral`](../../../SiegelWeil/Tower/ConstantTerm.lean/05-constTermAt_eq_integral.md#frag-b417561a) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`constTermAt_smul_k`](../../../SiegelWeil/Tower/ConstantTerm.lean/08-constTermAt_smul_k.md#frag-f43acc0e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`integral_add_sub_quotMean_eq_zero`](../../../Weil/Periods/BesselIntegral.lean/11-integral_add_sub_quotMean_eq_zero.md#frag-7e8fb07c) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 <!-- /frag:links -->
 
 <a id="frag-51bce845"></a>

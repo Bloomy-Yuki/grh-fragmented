@@ -46,7 +46,7 @@ content_hash: 3729d5e75f79
 ## 1 · `IsOpenSubfunctor.preimage` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=04a49e6cbfd9 noted=04a49e6cbfd9 -->

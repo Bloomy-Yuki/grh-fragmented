@@ -47,7 +47,7 @@ content_hash: 1e821657aea4
 ## 1 · `map_columnDetProd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ad7c82a08e0f noted=ad7c82a08e0f -->

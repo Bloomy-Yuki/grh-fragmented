@@ -38,9 +38,9 @@ content_hash: 435cdc975d27
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`index_borel_le`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/03-index_borel_le.md#frag-328cfb81) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
-- [`labelChar_degree_bounds`](../TauFunctions.lean/34-labelChar_degree_bounds.md#frag-8afa4495) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`mulMoebius_greenCuspidal_lsmul`](18-mulMoebius_greenCuspidal_lsmul.md#frag-b4ade40b)
+- [`labelChar_degree_bounds`](../TauFunctions.lean/34-labelChar_degree_bounds.md#frag-8afa4495) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`index_borel_le`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/03-index_borel_le.md#frag-328cfb81) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
 <!-- /frag:links -->
 
 <a id="frag-05cade53"></a>

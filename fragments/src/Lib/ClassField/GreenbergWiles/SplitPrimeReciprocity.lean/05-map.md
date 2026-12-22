@@ -41,17 +41,17 @@ content_hash: eab45347486d
 - [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)
 
 **Used by:**
-- [`card_eq_of_isShortExact`](06-card_eq_of_isShortExact.md#frag-13b0ba7e)
-- [`New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_hasFewCocycles`](../CocycleCounts.lean/19-New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_h.md#frag-29f29556) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`hasFewCocycles_of_isShortExact`](11-hasFewCocycles_of_isShortExact.md#frag-42d0c163)
+- [`New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_hasFewCocycles`](../CocycleCounts.lean/19-New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_h.md#frag-6376e704) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
 - [`New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_restrictTo`](../CocycleCounts.lean/20-New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_r.md#frag-94f629bb) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`card_eq_of_isShortExact`](06-card_eq_of_isShortExact.md#frag-13b0ba7e)
+- [`hasFewCocycles_of_isShortExact`](11-hasFewCocycles_of_isShortExact.md#frag-b26827b8)
 <!-- /frag:links -->
 
 <a id="frag-da5a2bc6"></a>
 ## 1 · `map` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1a7a64356c22 noted=1a7a64356c22 -->

@@ -40,8 +40,8 @@ content_hash: e2e7e4a81bd8
 - [`monoidAlg`](03-monoidAlg-and-4-more.md#frag-e68784ea)
 
 **Used by:**
-- [`bijective_glueLinear`](20-bijective_glueLinear.md#frag-937d7ad2)
 - [`glueLinear`](19-glueLinear.md#frag-a55a7b23)
+- [`bijective_glueLinear`](20-bijective_glueLinear.md#frag-937d7ad2)
 - [`isCohomEquiv_tensorCoeff_gluing`](22-isCohomEquiv_tensorCoeff_gluing.md#frag-fa100695)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: e2e7e4a81bd8
 ## 1 · `pairProj` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f1a109edf24f noted=f1a109edf24f -->

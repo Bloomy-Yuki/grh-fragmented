@@ -50,6 +50,8 @@ content_hash: 13ecf7e9f5e5
 - [`gramForm`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`LevelForm.innerAt_eq_stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/27-LevelForm.innerAt_eq_stdClassSum.md#frag-ed91c40c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`trivialLift_apply_eq_sum_smul`](12-trivialLift_apply_eq_sum_smul.md#frag-19306de6)
+- [`classSum_sum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-de94f5ae) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`mul_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/40-classSum_comm-and-2-more.md#frag-62c85a4f) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
 - [`isIntegralMeasure_integralAlgebraicPart`](16-isIntegralMeasure_integralAlgebraicPart.md#frag-1e562d56)
@@ -117,7 +119,7 @@ TODO(agent): one line saying what this block is.
           ← mul_classSum, kernelPairing]
     _ = _ := by simp_rw [c, map_div, Circle.coe_div, div_eq_inv_mul, mul_assoc]
 ```
-<sub>`frag:e09a9fdf` · L343–360 · uses [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`TrivialLiftIndex`](11-TrivialLiftIndex-and-1-more.md#frag-36251e73), [`G.det`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`liftPoint`](11-TrivialLiftIndex-and-1-more.md#frag-829b68cc), [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +4 more</sub>
+<sub>`frag:e09a9fdf` · L343–360 · uses [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`TrivialLiftIndex`](11-TrivialLiftIndex-and-1-more.md#frag-36251e73), [`G.det`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`liftPoint`](11-TrivialLiftIndex-and-1-more.md#frag-829b68cc), [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

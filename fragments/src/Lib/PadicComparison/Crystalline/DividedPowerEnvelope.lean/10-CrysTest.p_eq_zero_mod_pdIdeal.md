@@ -47,7 +47,7 @@ content_hash: 93eb2c002f36
 ## 1 · `CrysTest.p_eq_zero_mod_pdIdeal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d13a7cbe5238 noted=d13a7cbe5238 -->

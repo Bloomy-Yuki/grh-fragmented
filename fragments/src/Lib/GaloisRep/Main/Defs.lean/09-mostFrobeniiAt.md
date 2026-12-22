@@ -41,28 +41,28 @@ content_hash: 45ecdb76c822
 - [`mostFrobenii`](08-mostFrobenii.md#frag-14315735)
 
 **Used by:**
-- [`New.Selmer.TriangleEntry.exists_mayFollow`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/15-New.Selmer.TriangleEntry.exists_mayFollow.md#frag-0144b6a3) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`New.Selmer.TriangleEntry.exists_forall_mayFollow`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/17-New.Selmer.TriangleEntry.exists_forall_mayFollow.md#frag-1bae7a61) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`exists_isMainSummand_of_isRepOfType`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/13-exists_isMainSummand_of_isRepOfType.md#frag-214b0de6) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`exists_eventually_hasRootChain_mostFrobeniiAt`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/10-exists_eventually_hasRootChain_mostFrobeniiAt.md#frag-3719f846) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`New.Selmer.exists_isPrimeTriangle`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/23-New.Selmer.exists_isPrimeTriangle.md#frag-3e76d8f5) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`tendsto_mostFrobeniiAt`](10-tendsto_mostFrobeniiAt-and-2-more.md#frag-54eb6548)
-- [`New.Selmer.TriangleEntry.nonempty`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/16-New.Selmer.TriangleEntry.nonempty.md#frag-706a562b) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 - [`New.GaloisRep.Attached.tendsto_trace_sub`](../AllRanks.lean/07-New.GaloisRep.Attached.tendsto_trace_sub.md#frag-8d3e9945) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`charpoly_coeff_mem_heckeAlgebra`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/16-charpoly_coeff_mem_heckeAlgebra.md#frag-9b22c424) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`New.GaloisRep.exists_attached_of_isApproximatingMonoid`](../SplitCase.lean/05-New.GaloisRep.exists_attached_of_isApproximatingMonoid.md#frag-9d460db0) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.Attached.exists_attached_of_mul_prod`](../AllRanks.lean/09-New.GaloisRep.Attached.exists_attached_of_mul_prod.md#frag-fd2e9470) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`GaloisRep.Attached.tendsto_charpoly_coeff`](../AttachedRepresentations.lean/13-GaloisRep.Attached.tendsto_charpoly_coeff.md#frag-a126dd00) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`New.GaloisRep.Attached.exists_det_eq_avatar`](../AttachedRepresentations.lean/20-New.GaloisRep.Attached.exists_det_eq_avatar.md#frag-b08207ea) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
-- [`exists_taylorWilesPlaces_hasRootChain`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/11-exists_taylorWilesPlaces_hasRootChain.md#frag-f4f3e71b) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`tendsto_mostFrobeniiAt`](10-tendsto_mostFrobeniiAt-and-2-more.md#frag-54eb6548)
 - [`instance {g : Gal(Ω/E)} : NeBot (mostFrobeniiAt E g)`](13-instance-g-Gal-E-NeBot-mostFrobeniiAt-E-g.md#frag-f5959803)
-- [`New.GaloisRep.Attached.exists_attached_of_mul_prod`](../AllRanks.lean/09-New.GaloisRep.Attached.exists_attached_of_mul_prod.md#frag-fd2e9470) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.GaloisRep.exists_attached_of_isApproximatingMonoid`](../SplitCase.lean/05-New.GaloisRep.exists_attached_of_isApproximatingMonoid.md#frag-9d460db0) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`exists_eventually_hasRootChain_mostFrobeniiAt`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/10-exists_eventually_hasRootChain_mostFrobeniiAt.md#frag-cba65b95) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_taylorWilesPlaces_hasRootChain`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/11-exists_taylorWilesPlaces_hasRootChain.md#frag-f4f3e71b) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`charpoly_coeff_mem_heckeAlgebra`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/16-charpoly_coeff_mem_heckeAlgebra.md#frag-9b22c424) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`New.Selmer.TriangleEntry.exists_mayFollow`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/15-New.Selmer.TriangleEntry.exists_mayFollow.md#frag-0144b6a3) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`New.Selmer.TriangleEntry.nonempty`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/16-New.Selmer.TriangleEntry.nonempty.md#frag-706a562b) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`New.Selmer.TriangleEntry.exists_forall_mayFollow`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/17-New.Selmer.TriangleEntry.exists_forall_mayFollow.md#frag-1bae7a61) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`New.Selmer.exists_isPrimeTriangle`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/23-New.Selmer.exists_isPrimeTriangle.md#frag-3e76d8f5) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`exists_isMainSummand_of_isRepOfType`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/13-exists_isMainSummand_of_isRepOfType.md#frag-6a206ae4) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-c2b59a0c"></a>
 ## 1 · `mostFrobeniiAt` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=46c62087ad57 noted=46c62087ad57 -->

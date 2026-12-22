@@ -39,11 +39,11 @@ content_hash: 9c3ebae88aac
 - [`continuous_of_equivariant_emb`](04-continuous_of_equivariant_emb.md#frag-99849dfb)
 
 **Used by:**
-- [`fixedFieldOf_fixingSubgroup`](14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-1c48a568)
+- [`isGalois_fixedFieldOf`](../../GaloisCohomology/KummerCyclicClasses.lean/15-isGalois_fixedFieldOf.md#frag-f0ec4ff9) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`PlaceAboveLevel.bijective_orbits`](../../GreenbergWiles/SelmerLevels.lean/23-PlaceAboveLevel.bijective_orbits.md#frag-58509a90) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`exists_apply_smul_eq_of_comp_algebraMap_eq`](07-exists_apply_smul_eq_of_comp_algebraMap_eq.md#frag-9046f235)
 - [`index_range_eq_finrank_of_smul_eq_smul`](11-index_range_eq_finrank_of_smul_eq_smul.md#frag-ca2c971e)
-- [`isGalois_fixedFieldOf`](../../GaloisCohomology/KummerCyclicClasses.lean/15-isGalois_fixedFieldOf.md#frag-f0ec4ff9) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`fixedFieldOf_fixingSubgroup`](14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-1c48a568)
 <!-- /frag:links -->
 
 <a id="frag-a64121e7"></a>

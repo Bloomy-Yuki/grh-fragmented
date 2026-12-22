@@ -54,7 +54,7 @@ content_hash: eb25b0c2d7e0
 ## 1 · `Isotypic.exists_attached` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6d6ac135e610 noted=6d6ac135e610 -->

@@ -45,15 +45,15 @@ content_hash: 6509627a9882
 - [`height_subdiagMap`](05-reindex_subdiagMap-and-1-more.md#frag-845528f4)
 
 **Used by:**
-- [`rowLineKernel`](09-rowLineKernel.md#frag-77565f44)
 - [`columnLineKernel`](07-columnLineKernel.md#frag-ee76f454)
+- [`rowLineKernel`](09-rowLineKernel.md#frag-77565f44)
 <!-- /frag:links -->
 
 <a id="frag-a0d53fc0"></a>
 ## 1 · `subdiagWeight` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0588b9081240 noted=0588b9081240 -->

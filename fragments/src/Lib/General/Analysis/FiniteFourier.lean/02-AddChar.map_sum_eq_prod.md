@@ -38,17 +38,17 @@ content_hash: 9a7108a0973e
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`sum_addChar_dotProduct`](06-sum_addChar_dotProduct.md#frag-db093711)
+- [`adelicHeisenberg_beta_eq_prod`](../../../Weil/Construction/AdelicRepresentation.lean/15-adelicHeisenberg_beta_eq_prod.md#frag-da37210e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`vacuumFn_eq_prod`](../../../Weil/Construction/AdelicRepresentation.lean/16-vacuumFn_eq_prod.md#frag-02630258) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`charOnPlaces_eq_prod_fibers`](../../../../New/Spanning/Frames/FixedLines.lean/19-charOnPlaces_eq_prod_fibers.md#frag-37ec230a) · `src/New/Spanning/Frames/FixedLines.lean`
-- [`adelicHeisenberg_beta_eq_prod`](../../../Weil/Construction/AdelicRepresentation.lean/15-adelicHeisenberg_beta_eq_prod.md#frag-da37210e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`sum_addChar_dotProduct`](06-sum_addChar_dotProduct.md#frag-db093711)
 <!-- /frag:links -->
 
 <a id="frag-d623fb5b"></a>
 ## 1 · `AddChar.map_sum_eq_prod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=92da2b96cdf1 noted=92da2b96cdf1 -->

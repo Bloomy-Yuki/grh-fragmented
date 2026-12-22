@@ -43,15 +43,15 @@ content_hash: ab34fb465eb8
 - [`card_gridIndex_mod_two`](17-card_gridIndex_mod_two.md#frag-5250598c)
 
 **Used by:**
-- [`paramsCorrespond_neg_gridParam_insert_first`](48-paramsCorrespond_neg_gridParam_insert_first.md#frag-16657d43)
 - [`paramsCorrespond_grid_succ_right`](46-paramsCorrespond_grid_succ_right.md#frag-5b003d31)
+- [`paramsCorrespond_neg_gridParam_insert_first`](48-paramsCorrespond_neg_gridParam_insert_first.md#frag-16657d43)
 <!-- /frag:links -->
 
 <a id="frag-f182507e"></a>
 ## 1 · `gridWeight_not` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ff46dc8f4d61 noted=ff46dc8f4d61 -->

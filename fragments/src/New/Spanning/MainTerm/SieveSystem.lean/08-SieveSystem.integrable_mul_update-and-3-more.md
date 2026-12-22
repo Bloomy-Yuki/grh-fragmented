@@ -43,8 +43,8 @@ content_hash: a3ba4cc0b150
 - [`SieveSystem`](04-SieveSystem.md#frag-99289dff)
 
 **Used by:**
-- [`SieveSystem.norm_integral_mul_sum_update_le`](11-SieveSystem.norm_integral_mul_sum_update_le.md#frag-2b76ac44)
 - [`SieveSystem.pi`](09-SieveSystem.pi.md#frag-9502d03b)
+- [`SieveSystem.norm_integral_mul_sum_update_le`](11-SieveSystem.norm_integral_mul_sum_update_le.md#frag-2b76ac44)
 - [`SieveSystem.integrable_sum_update`, `SieveSystem.integral_sum_update`](10-SieveSystem.integrable_sum_update-and-1-more.md#frag-2f940862)
 <!-- /frag:links -->
 

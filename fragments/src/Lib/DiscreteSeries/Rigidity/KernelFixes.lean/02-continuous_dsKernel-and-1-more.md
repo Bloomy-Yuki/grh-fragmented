@@ -41,10 +41,10 @@ content_hash: f39bcc4fef91
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`integral_fockInner_mul_typeKernel_ne_zero`](../../../Weil/Lift.lean/22-integral_fockInner_mul_typeKernel_ne_zero.md#frag-410a406e) · `src/Lib/Weil/Lift.lean`
 - [`lift_piTensor_integratedRep`](../../../Weil/Lift.lean/20-lift_piTensor_integratedRep.md#frag-493f6067) · `src/Lib/Weil/Lift.lean`
-- [`isConjKernelPair_kernelPair`](../../../Weil/Seesaw.lean/05-isConjKernelPair_kernelPair.md#frag-8334851f) · `src/Lib/Weil/Seesaw.lean`
+- [`integral_fockInner_mul_typeKernel_ne_zero`](../../../Weil/Lift.lean/22-integral_fockInner_mul_typeKernel_ne_zero.md#frag-410a406e) · `src/Lib/Weil/Lift.lean`
 - [`isEdge_of_isJointHarmonic`](../../../Weil/Lift.lean/24-isEdge_of_isJointHarmonic.md#frag-9686c618) · `src/Lib/Weil/Lift.lean`
+- [`isConjKernelPair_kernelPair`](../../../Weil/Seesaw.lean/05-isConjKernelPair_kernelPair.md#frag-8334851f) · `src/Lib/Weil/Seesaw.lean`
 <!-- /frag:links -->
 
 <a id="frag-cd9fcb55"></a>

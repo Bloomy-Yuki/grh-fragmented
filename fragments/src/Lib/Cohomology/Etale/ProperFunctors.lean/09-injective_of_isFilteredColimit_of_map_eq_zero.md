@@ -41,8 +41,8 @@ content_hash: cb7428965331
 - [`forall_gt_of_chain_counterexample`](08-forall_gt_of_chain_counterexample.md#frag-b96db539)
 
 **Used by:**
-- [`New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn`](../../ProperBaseChange/Theorem.lean/13-New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn.md#frag-260c5eaa) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`IsTestCohomEquiv.of_connected`](17-IsTestCohomEquiv.of_connected.md#frag-8e03dff0)
+- [`New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn`](../../ProperBaseChange/Theorem.lean/13-New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn.md#frag-260c5eaa) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-4376dcbd"></a>

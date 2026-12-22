@@ -53,26 +53,26 @@ content_hash: 5466b27b95d2
 - [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 
 **Used by:**
-- [`coe_offAction_pow_mul_raiseAt_pow_apply`](../LevelCut.lean/19-coe_offAction_pow_mul_raiseAt_pow_apply.md#frag-41ede5b6) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 - [`raiseAt`, `lowerAt`](../LevelCut.lean/15-raiseAt-and-1-more.md#frag-613766d7) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`coe_offAction_pow_mul_raiseAt_pow_apply`](../LevelCut.lean/19-coe_offAction_pow_mul_raiseAt_pow_apply.md#frag-41ede5b6) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`trace_eq_of_trace_cutLevel_eq`](../LevelCut.lean/21-trace_eq_of_trace_cutLevel_eq.md#frag-e848ddc3) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 - [`asAlgebraHom_lineHecke`, `asAlgebraHom_lineHeckeLower`, `asAlgebraHom_sphericalMeanElement`, `lineRaise_mem`, `lineLower_mem`](25-asAlgebraHom_lineHecke-and-4-more.md#frag-64934aab)
 - [`lineHecke_pow_mem_spanOn`](44-lineHecke_pow_mem_spanOn.md#frag-cc6fa27f)
-- [`trace_eq_of_trace_cutLevel_eq`](../LevelCut.lean/21-trace_eq_of_trace_cutLevel_eq.md#frag-e848ddc3) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 - [`meanAt`](../LevelCut.lean/16-meanAt.md#frag-84570b53) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 - [`sphericalMean_apply`, `sphericalMean_eq_self`](30-apply_liftMatrix_eq-and-2-more.md#frag-d549e979)
-- [`lineRaise_eq_sum`](33-lineRaise_eq_sum.md#frag-1f3a8744)
 - [`coe_raiseAt_apply`, `coe_lowerAt_apply`, `coe_cutInclusion_meanAt_apply`](../LevelCut.lean/17-coe_raiseAt_apply-and-4-more.md#frag-68cb3cd4) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`lineRaise_lineLower`](37-lineRaise_lineLower.md#frag-9273490d)
+- [`lineRaise_eq_sum`](33-lineRaise_eq_sum.md#frag-1f3a8744)
+- [`lineRaise_lineLower`](37-lineRaise_lineLower.md#frag-a40f8485)
 - [`inner_lineRaise`](38-inner_lineRaise.md#frag-992dc130)
 - [`lineLower_eq_sum`](34-lineLower_eq_sum.md#frag-04b114fb)
 - [`raiseCosetRep_apply_lineLower`](35-raiseCosetRep_apply_lineLower.md#frag-24b626be)
-- [`sum_lineTranslate`](36-sum_lineTranslate.md#frag-1a77b674)
 - [`sphericalMean_mem`](31-sphericalMean_mem.md#frag-26580d80)
 - [`sphericalMean_apply_translate`](32-sphericalMean_apply_translate.md#frag-e9936091)
-- [`lineTranslate_eq_self`](27-lineTranslate_eq_self.md#frag-07397897)
-- [`apply_sum_lineTranslate`](29-apply_sum_lineTranslate.md#frag-32316a47)
+- [`sum_lineTranslate`](36-sum_lineTranslate.md#frag-f0f04646)
 - [`lineTranslate_eq_apply_of_col_eq_smul`](26-lineTranslate_eq_apply_of_col_eq_smul.md#frag-4e04e9fc)
+- [`lineTranslate_eq_self`](27-lineTranslate_eq_self.md#frag-07397897)
 - [`apply_lineTranslate`](28-apply_lineTranslate.md#frag-8213ced9)
+- [`apply_sum_lineTranslate`](29-apply_sum_lineTranslate.md#frag-32316a47)
 <!-- /frag:links -->
 
 <a id="frag-3ce32fee"></a>

@@ -39,15 +39,15 @@ content_hash: 9a7662e25fa1
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_locallyConstant_eq_sub_of_pow_eq_mul`](14-exists_locallyConstant_eq_sub_of_pow_eq_mul.md#frag-31e3cc2d)
 - [`exists_locallyConstant_sub_pow_mem_of_pow_eq_one`](13-exists_locallyConstant_sub_pow_mem_of_pow_eq_one.md#frag-caa623a8)
+- [`exists_locallyConstant_eq_sub_of_pow_eq_mul`](14-exists_locallyConstant_eq_sub_of_pow_eq_mul.md#frag-31e3cc2d)
 <!-- /frag:links -->
 
 <a id="frag-140f23c0"></a>
 ## 1 · `isPrimitiveRoot_map_of_isRoot_cyclotomic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e5e75655fcf3 noted=e5e75655fcf3 -->

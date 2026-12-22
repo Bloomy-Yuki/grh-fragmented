@@ -37,15 +37,15 @@ content_hash: 3af448345b43
 
 **Depends on:**
 - [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/Derivatives/Vacuum/JetIntegrality.lean`](../JetIntegrality.lean/README.md)
+- [`src/New/Derivatives/Vacuum/ShortVectors.lean`](../ShortVectors.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-f0c33fa7"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cb461ee80d39 noted=cb461ee80d39 -->
@@ -57,10 +57,7 @@ import New.Derivatives.Vacuum.ShortVectors
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-a5ae2ced"></a>

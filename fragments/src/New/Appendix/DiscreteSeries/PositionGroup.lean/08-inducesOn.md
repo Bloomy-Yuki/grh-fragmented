@@ -46,8 +46,8 @@ content_hash: d97930799bcc
 - [`formAdjoint_mul_self`, `formAdjoint_mul_vec`, `vec_orthogonal`](../Positions.lean/08-formAdjoint_mul_self-and-5-more.md#frag-023ad59c) · `src/New/Appendix/DiscreteSeries/Positions.lean`
 
 **Used by:**
-- [`IsPosition.exists_conj_inl_eq`](25-IsPosition.exists_conj_inl_eq.md#frag-1b5a5bef)
 - [`formAdjoint_conj_mul`](09-formAdjoint_conj_mul.md#frag-fc567b0f)
+- [`IsPosition.exists_conj_inl_eq`](25-IsPosition.exists_conj_inl_eq.md#frag-1b5a5bef)
 <!-- /frag:links -->
 
 <a id="frag-b53850ea"></a>

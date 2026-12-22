@@ -45,11 +45,11 @@ content_hash: 426736b7e08f
 
 **Used by:**
 - [`Comparison.pull_cup`](34-Comparison.pull_cup.md#frag-4b3e8c17)
-- [`New.Variety.map_scaledGraph_baseChange_cross`](../../WoodsHole.lean/03-New.Variety.map_scaledGraph_baseChange_cross.md#frag-63ac566c) · `src/Lib/Cohomology/WoodsHole.lean`
-- [`New.Variety.pull_cup_along_pair`](../FixedPointFormula.lean/25-New.Variety.pull_cup_along_pair.md#frag-c535fe39) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`pointClass_eq_of_functions_eq`](../FixedPointFormula.lean/24-pointClass_eq_of_functions_eq.md#frag-ebe260ae) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`New.Variety.pull_cup_along_pair`](../FixedPointFormula.lean/25-New.Variety.pull_cup_along_pair.md#frag-c535fe39) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`New.Variety.IsPointSum.cup_pointClass`](../FixedPointFormula.lean/26-New.Variety.IsPointSum.cup_pointClass.md#frag-ed419692) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`kunneth`](../Kunneth.lean/07-kunneth.md#frag-f5f3b829) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`New.Variety.map_scaledGraph_baseChange_cross`](../../WoodsHole.lean/03-New.Variety.map_scaledGraph_baseChange_cross.md#frag-63ac566c) · `src/Lib/Cohomology/WoodsHole.lean`
 <!-- /frag:links -->
 
 <a id="frag-5283c422"></a>

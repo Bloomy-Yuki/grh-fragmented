@@ -51,7 +51,7 @@ content_hash: 6da85dd30183
 ## 1 · `norm_map_inner_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d627a3dd50e7 noted=d627a3dd50e7 -->

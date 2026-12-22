@@ -53,7 +53,7 @@ content_hash: 23bb99ffdf5f
 ## 1 · `fockRowSubst_tensorPoly` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3c4f848f7caa noted=3c4f848f7caa -->

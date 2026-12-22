@@ -45,7 +45,7 @@ content_hash: 333d3d180f35
 ## 1 · `wangRetraction` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=33cb03213429 noted=33cb03213429 -->

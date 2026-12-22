@@ -45,10 +45,10 @@ content_hash: 79a187da265b
 - [`New.GaloisRep.avatarCompatAt_of_isSplit`](../../Avatar/LocalGlobalCompatibility.lean/04-New.GaloisRep.avatarCompatAt_of_isSplit.md#frag-296b99a6) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 - [`inducesPlacePair_mk`](../../../GaloisRep/WeightCongruence.lean/12-inducesPlacePair_mk.md#frag-33d75e3d) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [`GaugeLe.restrictToY_of_diag`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/11-GaugeLe.restrictToY_of_diag.md#frag-6c29516e) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
-- [`map_adeleExtension_diagPoint`](../../../../New/UpperBound/Divisibility/SetupAtLevel.lean/06-map_adeleExtension_diagPoint.md#frag-7383b10d) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`IsMarked.map_ofSplitPlaces_neighborDiagonal`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/11-IsMarked.map_ofSplitPlaces_neighborDiagonal.md#frag-963a1028) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`exists_schur_eq_map`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/31-exists_schur_eq_map.md#frag-adf2e1ad) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 - [`placeOfEmb_embeddingToward`](../../../../New/UpperBound/Divisibility/MarkOperator.lean/06-placeOfEmb_embeddingToward.md#frag-b44b0078) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
+- [`map_adeleExtension_diagPoint`](../../../../New/UpperBound/Divisibility/SetupAtLevel.lean/06-map_adeleExtension_diagPoint.md#frag-7383b10d) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`IsMarked.map_ofSplitPlaces_neighborDiagonal`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/11-IsMarked.map_ofSplitPlaces_neighborDiagonal.md#frag-963a1028) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`IsMarked.norm_baseChange_atUniformizer`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/18-IsMarked.norm_baseChange_atUniformizer.md#frag-bc6ad73b) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 <!-- /frag:links -->
 
@@ -56,7 +56,7 @@ content_hash: 79a187da265b
 ## 1 · `placeOfEmb_comp_star` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c2daef11a153 noted=c2daef11a153 -->

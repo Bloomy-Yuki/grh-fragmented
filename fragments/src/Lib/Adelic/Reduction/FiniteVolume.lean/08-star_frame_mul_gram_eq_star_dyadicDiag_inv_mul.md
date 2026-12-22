@@ -48,7 +48,7 @@ content_hash: eb6e09a0e3ff
 ## 1 · `star_frame_mul_gram_eq_star_dyadicDiag_inv_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c83e3b0999b3 noted=c83e3b0999b3 -->

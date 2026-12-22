@@ -44,15 +44,15 @@ content_hash: ddca37fcd6b2
 - [`PointsIn.eq_of_left_eq`](11-left_comp_hom-and-3-more.md#frag-3ae83761)
 
 **Used by:**
-- [`isAffinelyCovered_algPointsOf`](16-isAffinelyCovered_algPointsOf.md#frag-84d80a35)
 - [`New.Variety.ellAdicCohom.woods_hole`](../../../Cohomology/WoodsHole.lean/05-New.Variety.ellAdicCohom.woods_hole.md#frag-9c0cde14) · `src/Lib/Cohomology/WoodsHole.lean`
+- [`isAffinelyCovered_algPointsOf`](16-isAffinelyCovered_algPointsOf.md#frag-84d80a35)
 <!-- /frag:links -->
 
 <a id="frag-332aaadf"></a>
 ## 1 · `isSeparatedFunctor_algPointsOf` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3cfc3dc6943b noted=3cfc3dc6943b -->

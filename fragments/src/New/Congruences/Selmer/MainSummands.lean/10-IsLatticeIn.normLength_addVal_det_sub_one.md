@@ -46,15 +46,15 @@ content_hash: 01d78f0c9403
 - [`normLength_addVal`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/21-normLength_addVal.md#frag-37addee9) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 
 **Used by:**
-- [`IsMainSummandLike.normLength_firstPrimeTerms_le`](12-IsMainSummandLike.normLength_firstPrimeTerms_le.md#frag-189c6bde)
 - [`IsMainSummandLike.normLength_localTerm_le`](11-IsMainSummandLike.normLength_localTerm_le.md#frag-c3990776)
+- [`IsMainSummandLike.normLength_firstPrimeTerms_le`](12-IsMainSummandLike.normLength_firstPrimeTerms_le.md#frag-189c6bde)
 <!-- /frag:links -->
 
 <a id="frag-cf911d31"></a>
 ## 1 · `IsLatticeIn.normLength_addVal_det_sub_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ae544943fcea noted=ae544943fcea -->

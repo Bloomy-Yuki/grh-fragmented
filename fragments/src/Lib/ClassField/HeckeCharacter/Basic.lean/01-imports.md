@@ -37,15 +37,16 @@ content_hash: 3e24a9927f0d
 
 **Depends on:**
 - [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`](../../GaloisCohomology/KummerCyclicClasses.lean/README.md)
+- [`src/Lib/ClassField/Places/Ideles.lean`](../../Places/Ideles.lean/README.md)
+- [`src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`](../../../GaloisRep/Hilbert90/UnitaryGroups.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-acc79fe3"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b7ae6c412cdf noted=b7ae6c412cdf -->
@@ -58,10 +59,7 @@ import Lib.GaloisRep.Hilbert90.UnitaryGroups
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-7e64cfe5"></a>

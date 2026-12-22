@@ -40,15 +40,15 @@ content_hash: 0540cc9550d7
 - [`dvd_iff_norm_le`](21-dvd_iff_norm_le.md#frag-176ed9e7)
 
 **Used by:**
-- [`dvd_coeff_subst_couplingSum`](../../../../New/Derivatives/Divisibility/NormalForm.lean/14-dvd_coeff_subst_couplingSum.md#frag-204af698) · `src/New/Derivatives/Divisibility/NormalForm.lean`
 - [`C_dvd_of_hasSum`](23-C_dvd_of_hasSum.md#frag-d28b3d21)
+- [`dvd_coeff_subst_couplingSum`](../../../../New/Derivatives/Divisibility/NormalForm.lean/14-dvd_coeff_subst_couplingSum.md#frag-204af698) · `src/New/Derivatives/Divisibility/NormalForm.lean`
 <!-- /frag:links -->
 
 <a id="frag-05f96c73"></a>
 ## 1 · `dvd_of_hasSum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=874fdb3d4102 noted=874fdb3d4102 -->

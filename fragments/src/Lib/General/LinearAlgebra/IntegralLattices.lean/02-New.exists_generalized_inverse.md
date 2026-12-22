@@ -38,16 +38,16 @@ content_hash: baf577faa6a4
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`exists_orthogonal_one_sub`](../../../Adelic/AutomorphicForms/Cuspidality.lean/18-exists_orthogonal_one_sub.md#frag-c32c7612) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`New.exists_mul_add_mul_eq_one`](04-New.exists_mul_add_mul_eq_one.md#frag-05f7281a)
 - [`schrodingerOp`](../../../Weil/MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`exists_orthogonal_one_sub`](../../../Adelic/AutomorphicForms/Cuspidality.lean/18-exists_orthogonal_one_sub.md#frag-c32c7612) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 <!-- /frag:links -->
 
 <a id="frag-464f986f"></a>
 ## 1 · `New.exists_generalized_inverse` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=74efca0ab3a1 noted=74efca0ab3a1 -->

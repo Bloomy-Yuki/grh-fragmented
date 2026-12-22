@@ -45,9 +45,9 @@ content_hash: 21c54eb90279
 - [`theta_eq_zero_of_mem_lattice`](16-theta_eq_zero_of_mem_lattice.md#frag-137c0845)
 
 **Used by:**
-- [`thetaSpace_two_eq_span_sigma`](30-sigma_mem_thetaSpace-and-9-more.md#frag-14834b45)
 - [`IsAppellHumbert.weierstrassPMulSq_ne_zero`](20-IsAppellHumbert.weierstrassPMulSq_ne_zero.md#frag-4742c48b)
 - [`IsAppellHumbert.thetaSpace_two_eq_span`](23-IsAppellHumbert.thetaSpace_two_eq_span.md#frag-a04d92c8)
+- [`thetaSpace_two_eq_span_sigma`](30-sigma_mem_thetaSpace-and-9-more.md#frag-14834b45)
 <!-- /frag:links -->
 
 <a id="frag-e8836747"></a>

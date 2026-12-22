@@ -38,15 +38,15 @@ content_hash: 40b371f45c6f
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`hodge_vanishing_along_diagonal`](../../../Cohomology/Hodge/DepthVanishing.lean/12-hodge_vanishing_along_diagonal.md#frag-e1b2101c) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
 - [`existsUnique_lift_of_etale_polyEval`](31-existsUnique_lift_of_etale_polyEval.md#frag-2117b338)
-- [`hasCrysComparison_chart`](../../../PadicComparison/Crystalline/ComparisonMap.lean/25-hasCrysComparison_chart.md#frag-35ccfba9) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`etale_polyEval_iff`](33-etale_polyEval_iff.md#frag-3ac57bce)
 - [`etale_polyEval_of_existsUnique_lift`](32-etale_polyEval_of_existsUnique_lift.md#frag-67bc7a92)
+- [`etale_polyEval_iff`](33-etale_polyEval_iff.md#frag-3ac57bce)
 - [`EtaleChart.exists_eq_iff_coordinate_eq`](48-EtaleChart.exists_eq_iff_coordinate_eq.md#frag-69f63d59)
 - [`EtaleChart.etale_polyEval_coordinate_add_ite`](53-EtaleChart.etale_polyEval_coordinate_add_ite.md#frag-d770639b)
-- [`hodge_vanishing_along_diagonal`](../../../Cohomology/Hodge/DepthVanishing.lean/12-hodge_vanishing_along_diagonal.md#frag-e1b2101c) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
 - [`HasAtlas.exists_isCharting`](55-HasAtlas.exists_isCharting.md#frag-ff4dceda)
-- [`code`](29-instance-Smooth-k-a.coordRing.md#frag-1ecf8dcc)
+- [`hasCrysComparison_chart`](../../../PadicComparison/Crystalline/ComparisonMap.lean/25-hasCrysComparison_chart.md#frag-ced34bf8) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [commands](29-instance-Smooth-k-a.coordRing.md#frag-1ecf8dcc)
 <!-- /frag:links -->
 
 <a id="frag-9b5e37db"></a>

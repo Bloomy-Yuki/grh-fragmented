@@ -46,19 +46,19 @@ content_hash: be5b76da615f
 - [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 
 **Used by:**
-- [`exists_planeConstantTerm_eq_integral`](29-exists_planeConstantTerm_eq_integral.md#frag-104e9a97)
-- [`analyticOnNhd_integral_zetaIntegrand`](28-analyticOnNhd_integral_zetaIntegrand.md#frag-119c5bcb)
-- [`exists_zetaIntegral`](30-exists_zetaIntegral.md#frag-4b98def3)
 - [`zetaIntegrand_eq_tsum`](13-zetaIntegrand_eq_tsum.md#frag-8b2fe7a4)
-- [`integral_zetaIntegrand_of_one_le`](27-integral_zetaIntegrand_of_one_le.md#frag-ba860bee)
 - [`integral_zetaIntegrand_of_one_lt`](26-integral_zetaIntegrand_of_one_lt.md#frag-e25eb527)
+- [`integral_zetaIntegrand_of_one_le`](27-integral_zetaIntegrand_of_one_le.md#frag-ba860bee)
+- [`analyticOnNhd_integral_zetaIntegrand`](28-analyticOnNhd_integral_zetaIntegrand.md#frag-119c5bcb)
+- [`exists_planeConstantTerm_eq_integral`](29-exists_planeConstantTerm_eq_integral.md#frag-104e9a97)
+- [`exists_zetaIntegral`](30-exists_zetaIntegral.md#frag-4b98def3)
 <!-- /frag:links -->
 
 <a id="frag-4575a5ad"></a>
 ## 1 · `zetaIntegrand` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d6d167ed8bf2 noted=d6d167ed8bf2 -->

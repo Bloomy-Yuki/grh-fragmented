@@ -39,15 +39,15 @@ content_hash: 330393554e7c
 - [`largeWeightSubmodule`](20-leviGeneric-and-8-more.md#frag-1dc99cd8)
 
 **Used by:**
-- [`largeWeightTrace_mem`](48-largeWeightTrace_mem.md#frag-a25f464b)
 - [`averagePart_monomial_eq_zero_of_lt`](47-averagePart_monomial_eq_zero_of_lt.md#frag-e54f9911)
+- [`largeWeightTrace_mem`](48-largeWeightTrace_mem.md#frag-a25f464b)
 <!-- /frag:links -->
 
 <a id="frag-fec92cd8"></a>
 ## 1 · `free_largeWeightSubmodule` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=442db87efa53 noted=442db87efa53 -->

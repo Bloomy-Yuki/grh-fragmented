@@ -55,10 +55,10 @@ content_hash: f50172638702
 - [`star_inducedPlace_mem_nonInducedPlaces`](03-star_inducedPlace_mem_nonInducedPlaces-and-1-more.md#frag-77145baa)
 
 **Used by:**
-- [`gaugeLe_compositeLift_at_N`](../ValuationAtLevel.lean/18-gaugeLe_compositeLift_at_N.md#frag-282f78b6) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`integralFormsAt_one_le`](../ColengthAtLevel.lean/07-integralFormsAt_one_le.md#frag-7153f1c4) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
 - [`colengthDvd_integralFormsAt_diagPointN`](../ColengthAtLevel.lean/09-colengthDvd_integralFormsAt_diagPointN.md#frag-5e2268a7) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
 - [`norm_detCharAt_diagN_le`](../ValuationAtLevel.lean/02-norm_detCharAt_diagN_le.md#frag-60063303) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`integralFormsAt_one_le`](../ColengthAtLevel.lean/07-integralFormsAt_one_le.md#frag-7153f1c4) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
+- [`gaugeLe_compositeLift_at_N`](../ValuationAtLevel.lean/18-gaugeLe_compositeLift_at_N.md#frag-282f78b6) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-18f429a9"></a>

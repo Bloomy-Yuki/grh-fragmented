@@ -41,8 +41,8 @@ content_hash: d63113f21408
 - [`flatColumns`](../../SchurModule/LeadingRows.lean/05-flatColumns.md#frag-b074e762) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
 
 **Used by:**
+- [`leadingWedge_extremalFilling`](13-leadingWedge_extremalFilling.md#frag-f7d71cd4)
 - [`exists_smul_rowSubst_extremalFilling`](15-exists_smul_rowSubst_extremalFilling.md#frag-00c49b1c)
-- [`leadingWedge_extremalFilling`](13-leadingWedge_extremalFilling.md#frag-c7af5d47)
 - [`exists_smul_weylKernel_mul_eq_toPoly`](16-exists_smul_weylKernel_mul_eq_toPoly.md#frag-cd0fdf29)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: d63113f21408
 ## 1 · `extremalFilling` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d359951a2b8 noted=8d359951a2b8 -->

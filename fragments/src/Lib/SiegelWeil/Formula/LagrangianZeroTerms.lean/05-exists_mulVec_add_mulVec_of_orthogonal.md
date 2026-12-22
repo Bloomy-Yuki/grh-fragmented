@@ -42,8 +42,8 @@ content_hash: c2294747f803
 - [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`mem_comap_iff_forall_dot_eq_zero`](17-mem_comap_iff_forall_dot_eq_zero.md#frag-1241c7b9)
 - [`CompleteSplitting.lagrangian`](06-mixedValue-and-1-more.md#frag-91d88c16)
+- [`mem_comap_iff_forall_dot_eq_zero`](17-mem_comap_iff_forall_dot_eq_zero.md#frag-1241c7b9)
 <!-- /frag:links -->
 
 <a id="frag-e525a019"></a>

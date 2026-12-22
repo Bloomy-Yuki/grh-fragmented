@@ -45,8 +45,8 @@ content_hash: cf8b3e51dab9
 - [`IsContPeriodic.apply_out_mk`](../../../Adelic/QuotientMeasure/Basic.lean/36-IsContPeriodic.apply_out_mk.md#frag-bec2d76a) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
-- [`hasSum_theta_slice`](../../../Weil/MixedModel/ZeroTerm.lean/25-hasSum_theta_slice.md#frag-c790fd48) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`eq_zero_of_quotMean_mul_eq_zero`](10-eq_zero_of_quotMean_mul_eq_zero.md#frag-ed8c69f9)
+- [`hasSum_theta_slice`](../../../Weil/MixedModel/ZeroTerm.lean/25-hasSum_theta_slice.md#frag-c790fd48) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-f9b86306"></a>

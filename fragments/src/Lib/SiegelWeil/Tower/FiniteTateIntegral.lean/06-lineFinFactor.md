@@ -48,24 +48,24 @@ content_hash: 6d347f0bbd7c
 **Used by:**
 - [`lineFinFactor_zero`](07-lineFinFactor_zero.md#frag-0dfcdb33)
 - [`exists_lineFinFactor_uniformizer_eq`](08-exists_lineFinFactor_uniformizer_eq.md#frag-0ff99d5d)
+- [`valuation_of_lineFinFactor_ne_zero`](09-valuation_of_lineFinFactor_ne_zero.md#frag-9c63eb26)
 - [`lineFinFactor_mul_finPart`](10-lineFinFactor_mul_finPart.md#frag-332de4f2)
-- [`lineFinFactor_congr`](11-lineFinFactor_congr.md#frag-39a068a7)
-- [`valuation_of_lineFinFactor_ne_zero`](09-valuation_of_lineFinFactor_ne_zero.md#frag-40a6f721)
-- [`exists_zetaIntegral`](../LargeSideConstantTerm.lean/30-exists_zetaIntegral.md#frag-4b98def3) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`lineFinFactor_congr`](11-lineFinFactor_congr.md#frag-86fb405d)
 - [`finTateIntegrand`](12-finTateIntegrand.md#frag-5ab4299b)
-- [`LineValueFactors`](../LargeSideConstantTerm.lean/18-LineValueFactors.md#frag-74ddfc19) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`integral_finTateIntegrand`](14-integral_finTateIntegrand.md#frag-8a5d8387)
-- [`baseChange_mul_lineValue_eq_coneKernel_mul`](../LargeSideConstantTerm.lean/25-baseChange_mul_lineValue_eq_coneKernel_mul.md#frag-aadd13ec) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`integral_zetaIntegrand_of_one_le`](../LargeSideConstantTerm.lean/27-integral_zetaIntegrand_of_one_le.md#frag-ba860bee) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`exists_lineValue_eq`](../LargeSideConstantTerm.lean/16-exists_lineValue_eq.md#frag-cae32059) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`LineValueFactors`](../LargeSideConstantTerm.lean/18-LineValueFactors.md#frag-74ddfc19) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`baseChange_mul_lineValue_eq_coneKernel_mul`](../LargeSideConstantTerm.lean/25-baseChange_mul_lineValue_eq_coneKernel_mul.md#frag-ec30778a) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`integral_zetaIntegrand_of_one_lt`](../LargeSideConstantTerm.lean/26-integral_zetaIntegrand_of_one_lt.md#frag-e25eb527) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`integral_zetaIntegrand_of_one_le`](../LargeSideConstantTerm.lean/27-integral_zetaIntegrand_of_one_le.md#frag-ba860bee) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`exists_zetaIntegral`](../LargeSideConstantTerm.lean/30-exists_zetaIntegral.md#frag-4b98def3) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-822461a9"></a>
 ## 1 · `lineFinFactor` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9c92832b0644 noted=9c92832b0644 -->

@@ -52,7 +52,7 @@ content_hash: 8bf76d5b0648
 ## 1 · `integrable_theta_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=513f8f8de911 noted=513f8f8de911 -->

@@ -49,7 +49,7 @@ content_hash: ec3ce945c02c
 ## 1 · `lowColumns_lowBoxes_bounds` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=85f708855532 noted=85f708855532 -->

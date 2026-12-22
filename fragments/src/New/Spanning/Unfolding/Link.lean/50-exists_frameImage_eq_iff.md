@@ -44,8 +44,8 @@ content_hash: 46966e086c0a
 - [`frameImage_mulVec_eStar_eq_zero`](../Terms.lean/12-frameImage_mulVec_eStar_eq_zero.md#frag-6eb0f71a) · `src/New/Spanning/Unfolding/Terms.lean`
 
 **Used by:**
-- [`termDisc_eq_zero_iff_exists`](52-termDisc_eq_zero_iff_exists.md#frag-81b2ed6f)
 - [`exists_frameImage_eq_of_frameProducts_mulVec_eq_zero`](51-exists_frameImage_eq_of_frameProducts_mulVec_eq_zero.md#frag-db6ec591)
+- [`termDisc_eq_zero_iff_exists`](52-termDisc_eq_zero_iff_exists.md#frag-81b2ed6f)
 <!-- /frag:links -->
 
 <a id="frag-9723bceb"></a>

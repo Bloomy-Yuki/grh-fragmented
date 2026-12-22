@@ -39,17 +39,17 @@ content_hash: 9124c682ead4
 
 **Used by:**
 - [`gram_coord`](18-gram_coord.md#frag-059d12ea)
+- [`isUnimodular`](19-isUnimodular.md#frag-db912f7c)
 - [`exists_isQuotientBasis`](20-exists_isQuotientBasis.md#frag-3f8905a7)
 - [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-449a8003) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`isotropicRowsIndex_mul_dvd_submoduleIndex`](../../../../New/Spanning/RemainingTerms/OrthogonalLifts.lean/19-isotropicRowsIndex_mul_dvd_submoduleIndex.md#frag-99afde7a) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
-- [`isUnimodular`](19-isUnimodular.md#frag-db912f7c)
 <!-- /frag:links -->
 
 <a id="frag-6d9240d0"></a>
 ## 1 · `orthogonal_symm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c45df826e24e noted=c45df826e24e -->

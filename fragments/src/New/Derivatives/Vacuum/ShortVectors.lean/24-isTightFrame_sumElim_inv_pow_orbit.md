@@ -56,7 +56,7 @@ content_hash: 2c17ec8992f0
 ## 1 · `isTightFrame_sumElim_inv_pow_orbit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ec5f7f9639dc noted=ec5f7f9639dc -->

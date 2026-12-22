@@ -50,7 +50,7 @@ content_hash: 84707eacc881
 ## 1 · `continuous_slice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e1a506459870 noted=e1a506459870 -->

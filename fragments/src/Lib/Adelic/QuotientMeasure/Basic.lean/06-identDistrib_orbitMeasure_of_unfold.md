@@ -40,12 +40,12 @@ content_hash: 03ff88160338
 - [`isCutoff_chosenCutoff`](03-isCutoff_chosenCutoff-and-2-more.md#frag-8112671b)
 
 **Used by:**
-- [`New.exists_integral_comp_quotMeasure_eq_smul`](../UnfoldingInStages.lean/02-New.exists_integral_comp_quotMeasure_eq_smul.md#frag-03f3687c) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
+- [`identDistrib_orbitMeasure`](10-identDistrib_orbitMeasure.md#frag-7bd8dcb4)
+- [`New.identDistrib_orbitMeasure_comp`](26-New.identDistrib_orbitMeasure_comp.md#frag-7ad6a986)
 - [`New.integral_quotMeasure_iwasawa`](../IwasawaUnfolding.lean/24-New.integral_quotMeasure_iwasawa.md#frag-2fa18269) · `src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean`
+- [`New.exists_integral_comp_quotMeasure_eq_smul`](../UnfoldingInStages.lean/02-New.exists_integral_comp_quotMeasure_eq_smul.md#frag-03f3687c) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
 - [`New.integral_quotMeasure_stages`](../UnfoldingInStages.lean/03-New.integral_quotMeasure_stages.md#frag-4c2c52c6) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
 - [`RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mul`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/21-RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mu.md#frag-7aa614c4) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`New.identDistrib_orbitMeasure_comp`](26-New.identDistrib_orbitMeasure_comp.md#frag-7ad6a986)
-- [`identDistrib_orbitMeasure`](10-identDistrib_orbitMeasure.md#frag-7bd8dcb4)
 <!-- /frag:links -->
 
 <a id="frag-4dc58941"></a>

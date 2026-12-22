@@ -43,16 +43,16 @@ content_hash: 387d2a37d061
 - [`exteriorMap_smul`](../Site.lean/04-exteriorMap_smul.md#frag-73b95629) · `src/Lib/Cohomology/Hodge/Site.lean`
 
 **Used by:**
+- [`detCocycle`](11-detCocycle.md#frag-c8a37e1a)
 - [`pi_comp_detCocycle`](12-pi_comp_detCocycle.md#frag-32bb4b8e)
 - [`snocRel.detTensor`](33-snocRel.detTensor.md#frag-a4cac604)
-- [`detCocycle`](11-detCocycle.md#frag-c8a37e1a)
 <!-- /frag:links -->
 
 <a id="frag-72e5ac9a"></a>
 ## 1 · `detCochain` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fa9b382033f1 noted=fa9b382033f1 -->

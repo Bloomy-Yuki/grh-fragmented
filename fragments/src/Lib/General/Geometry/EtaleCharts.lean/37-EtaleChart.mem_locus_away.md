@@ -43,8 +43,8 @@ content_hash: f5943fb7294c
 - [`CommAlg.exists_toAway_comp_iff`](25-CommAlg.exists_toAway_comp_iff.md#frag-0c11a2c0)
 
 **Used by:**
-- [`IsOpenSubfunctor.exists_mem_locus_and_point_mem`](38-IsOpenSubfunctor.exists_mem_locus_and_point_mem.md#frag-9765c022)
 - [`New.Variety.exists_etale_projection`](../../../Cohomology/PointClass/LinearIndependence.lean/08-New.Variety.exists_etale_projection.md#frag-b2539fd0) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`IsOpenSubfunctor.exists_mem_locus_and_point_mem`](38-IsOpenSubfunctor.exists_mem_locus_and_point_mem.md#frag-9765c022)
 - [`HasAtlas.exists_isCharting`](55-HasAtlas.exists_isCharting.md#frag-ff4dceda)
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: f5943fb7294c
 ## 1 · `EtaleChart.mem_locus_away` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c9d6ae9bf6db noted=c9d6ae9bf6db -->

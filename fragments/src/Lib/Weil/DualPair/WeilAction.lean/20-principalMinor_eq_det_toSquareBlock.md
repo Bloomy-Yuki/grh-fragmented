@@ -46,7 +46,7 @@ content_hash: 56790243c286
 ## 1 · `principalMinor_eq_det_toSquareBlock` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=222f418b899f noted=222f418b899f -->

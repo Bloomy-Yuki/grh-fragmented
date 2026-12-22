@@ -46,6 +46,7 @@ content_hash: ae3e2bf4f9a3
 - [`New.exists_antitone_of_swap`](../../../General/LinearAlgebra/Eigenvalues.lean/06-New.exists_antitone_of_swap.md#frag-f388557e) · `src/Lib/General/LinearAlgebra/Eigenvalues.lean`
 - [`_root_.Fin.rev_val_eq_rev_val_add_one_of_covBy`](02-_root_.Fin.rev_val_eq_rev_val_add_one_of_covBy.md#frag-a385052f)
 - [`torusChar_comp_swap`](03-torusChar_comp_swap.md#frag-54db6da9)
+- [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`stepTorus`](06-stepTorus.md#frag-4dbef960)
 - [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`stepTorus_mem_dominantTorus`](07-stepTorus_mem_dominantTorus.md#frag-3ee5d61b)
@@ -219,7 +220,7 @@ TODO(agent): one line saying what this block is.
       field, pow_succ, ← sub_eq_iff_eq_add, -Fin.val_rev, normAbsChar] using h_quad
   simp [NeZero.ne, h_root, q] at hf
 ```
-<sub>`frag:d8783dd4` · L363–444 · uses [`New.exists_antitone_of_swap`](../../../General/LinearAlgebra/Eigenvalues.lean/06-New.exists_antitone_of_swap.md#frag-f388557e), [`_root_.Fin.rev_val_eq_rev_val_add_one_of_covBy`](02-_root_.Fin.rev_val_eq_rev_val_add_one_of_covBy.md#frag-a385052f), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`torusChar`](../ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b), [`normAbsChar`](../ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-ef33c99f), [`torusChar_comp_swap`](03-torusChar_comp_swap.md#frag-54db6da9), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) +16 more</sub>
+<sub>`frag:d8783dd4` · L363–444 · uses [`New.exists_antitone_of_swap`](../../../General/LinearAlgebra/Eigenvalues.lean/06-New.exists_antitone_of_swap.md#frag-f388557e), [`_root_.Fin.rev_val_eq_rev_val_add_one_of_covBy`](02-_root_.Fin.rev_val_eq_rev_val_add_one_of_covBy.md#frag-a385052f), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`torusChar`](../ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b), [`normAbsChar`](../ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-ef33c99f), [`torusChar_comp_swap`](03-torusChar_comp_swap.md#frag-54db6da9), [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

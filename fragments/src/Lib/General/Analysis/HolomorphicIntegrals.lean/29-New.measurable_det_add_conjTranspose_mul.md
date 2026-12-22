@@ -38,15 +38,15 @@ content_hash: 5b8321b05153
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`RealPlace.exists_majorant_volumeRatio_inv_pow`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/43-RealPlace.exists_majorant_volumeRatio_inv_pow.md#frag-396890c7) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
 - [`New.lintegral_norm_det_add_inv_pow_le`](30-New.lintegral_norm_det_add_inv_pow_le.md#frag-ab109c9b)
+- [`RealPlace.exists_majorant_volumeRatio_inv_pow`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/43-RealPlace.exists_majorant_volumeRatio_inv_pow.md#frag-396890c7) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
 <!-- /frag:links -->
 
 <a id="frag-9412e7c7"></a>
 ## 1 · `New.measurable_det_add_conjTranspose_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0aede4158726 noted=0aede4158726 -->

@@ -48,7 +48,7 @@ content_hash: a4fee1c0b4ae
 ## 1 · `instance (D : Data P) (ϑ : D.MFoldTwist) : IsLocalHom (redu…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3bbfde64a863 noted=3bbfde64a863 -->

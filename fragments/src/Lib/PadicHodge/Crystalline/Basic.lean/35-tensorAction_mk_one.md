@@ -49,7 +49,7 @@ content_hash: c002634fb82a
 ## 1 · `tensorAction_mk_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=70d6d374ee9a noted=70d6d374ee9a -->

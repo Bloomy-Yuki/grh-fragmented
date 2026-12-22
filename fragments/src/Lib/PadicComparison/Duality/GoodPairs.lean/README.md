@@ -34,7 +34,7 @@
 | 22 | [`isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimage`](22-isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimag.md) | lemma | 654–689 | — | — | ⬜ | *not described yet* |
 | 23 | [`isFiniteLerayHirsch_standard_etale`](23-isFiniteLerayHirsch_standard_etale.md) | lemma | 692–772 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TiltedLineFormula.lean](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/README.md) · [LineIntegration.lean](../LineIntegration.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/README.md) · [`src/Lib/PadicComparison/Duality/LineIntegration.lean`](../LineIntegration.lean/README.md)
 
-**Used by files:** [SmoothBaseChange.lean](../../../Cohomology/SmoothBaseChange.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/SmoothBaseChange.lean`](../../../Cohomology/SmoothBaseChange.lean/README.md)
 <!-- /frag:index -->

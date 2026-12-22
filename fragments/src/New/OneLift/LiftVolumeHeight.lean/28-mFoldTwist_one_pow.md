@@ -47,7 +47,7 @@ content_hash: 15dbbbc20bb5
 ## 1 · `mFoldTwist_one_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=075e14b53d3c noted=075e14b53d3c -->

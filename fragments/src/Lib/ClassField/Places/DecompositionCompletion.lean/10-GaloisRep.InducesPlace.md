@@ -43,14 +43,14 @@ content_hash: 2a81daf3d1e9
 **Used by:**
 - [`exists_inducesPlace`](12-exists_inducesPlace.md#frag-3e659f56)
 - [`PadicPlaceEmbedding`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
-- [`PadicPlaceEmbedding.inducesPlace_comp`](../../../GaloisRep/Main/LocalConditions.lean/12-PadicPlaceEmbedding.inducesPlace_comp.md#frag-ae28b583) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`PadicPlaceEmbedding.inducesPlace_comp`](../../../GaloisRep/Main/LocalConditions.lean/12-PadicPlaceEmbedding.inducesPlace_comp.md#frag-d5280664) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 <!-- /frag:links -->
 
 <a id="frag-a29a8472"></a>
 ## 1 · `GaloisRep.InducesPlace` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1ed71009cfc5 noted=1ed71009cfc5 -->

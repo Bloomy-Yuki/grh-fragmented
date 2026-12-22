@@ -50,7 +50,7 @@
 | 38 | [`isIntMatrix_inv_siegelBracket`](38-isIntMatrix_inv_siegelBracket.md) | lemma | 822–857 | — | — | ⬜ | *not described yet* |
 | 39 | [`centreCoeff_eq_zero_of_unimodular`](39-centreCoeff_eq_zero_of_unimodular.md) | theorem | 860–926 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CentreCoefficients.lean](../CentreCoefficients.lean/README.md) · [AdaptedSplitting.lean](../../../Weil/MixedModel/AdaptedSplitting.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`](../CentreCoefficients.lean/README.md) · [`src/Lib/Weil/MixedModel/AdaptedSplitting.lean`](../../../Weil/MixedModel/AdaptedSplitting.lean/README.md)
 
-**Used by files:** [StrongApproximation.lean](../../Formula/StrongApproximation.lean/README.md) · [ConstantTerm.lean](../../Tower/ConstantTerm.lean/README.md) · [LineGaussSums.lean](../../Tower/LineGaussSums.lean/README.md) · [RealConeIntegral.lean](../../Tower/RealConeIntegral.lean/README.md) · [DescentVanishing.lean](../../../Weil/Periods/DescentVanishing.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/Formula/StrongApproximation.lean`](../../Formula/StrongApproximation.lean/README.md) · [`src/Lib/SiegelWeil/Tower/ConstantTerm.lean`](../../Tower/ConstantTerm.lean/README.md) · [`src/Lib/SiegelWeil/Tower/LineGaussSums.lean`](../../Tower/LineGaussSums.lean/README.md) · [`src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`](../../Tower/RealConeIntegral.lean/README.md) · [`src/Lib/Weil/Periods/DescentVanishing.lean`](../../../Weil/Periods/DescentVanishing.lean/README.md)
 <!-- /frag:index -->

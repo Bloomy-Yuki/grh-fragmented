@@ -38,9 +38,9 @@ content_hash: e354e2069d2e
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`measure_inter_eq_inv_relIndex`](12-measure_inter_eq_inv_relIndex.md#frag-c2415315)
 - [`card_cosets_mul_groupMeasure`](../../../../New/Spanning/Frames/BesselVector.lean/26-card_cosets_mul_groupMeasure.md#frag-16252c56) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`IsFillingData.massIntegral_mul_le_of_relIndex_eq`](../../../../New/Spanning/Frames/FixedLines.lean/15-IsFillingData.massIntegral_mul_le_of_relIndex_eq.md#frag-3abf628c) · `src/New/Spanning/Frames/FixedLines.lean`
-- [`measure_inter_eq_inv_relIndex`](12-measure_inter_eq_inv_relIndex.md#frag-c2415315)
 <!-- /frag:links -->
 
 <a id="frag-3e0bfe8c"></a>

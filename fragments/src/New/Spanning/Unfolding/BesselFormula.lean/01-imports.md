@@ -35,16 +35,16 @@ content_hash: dc2bda4eeb1d
 <!-- frag:links -->
 **Source:** [`src/New/Spanning/Unfolding/BesselFormula.lean` L2–47](../../../../../../src/New/Spanning/Unfolding/BesselFormula.lean#L2-L47) · **File overview:** [BesselFormula.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Weil/Periods/Equivariant.lean`](../../../../Lib/Weil/Periods/Equivariant.lean/README.md)
+- [`src/New/Spanning/Unfolding/PoincareSeries.lean`](../PoincareSeries.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-540390bc"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=987e8b92df00 noted=987e8b92df00 -->
@@ -56,10 +56,7 @@ import New.Spanning.Unfolding.PoincareSeries
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-9ad15bb3"></a>

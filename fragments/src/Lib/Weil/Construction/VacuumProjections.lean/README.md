@@ -66,7 +66,7 @@
 | 54 | [`exists_eq_smul_omega_vacElem`](54-exists_eq_smul_omega_vacElem.md) | lemma | 1018–1036 | — | — | ⬜ | *not described yet* |
 | 55 | [`eventually_omega_eq_self`](55-eventually_omega_eq_self.md) | lemma | 1039–1077 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [AdelicRepresentation.lean](../AdelicRepresentation.lean/README.md) · [PolynomialVectors.lean](../../Fock/PolynomialVectors.lean/README.md) · [SchwartzBruhat.lean](../../MixedModel/SchwartzBruhat.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Construction/AdelicRepresentation.lean`](../AdelicRepresentation.lean/README.md) · [`src/Lib/Weil/Fock/PolynomialVectors.lean`](../../Fock/PolynomialVectors.lean/README.md) · [`src/Lib/Weil/MixedModel/SchwartzBruhat.lean`](../../MixedModel/SchwartzBruhat.lean/README.md)
 
-**Used by files:** [ProductsAndTransport.lean](../ProductsAndTransport.lean/README.md)
+**Used by files:** [`src/Lib/Weil/Construction/ProductsAndTransport.lean`](../ProductsAndTransport.lean/README.md)
 <!-- /frag:index -->

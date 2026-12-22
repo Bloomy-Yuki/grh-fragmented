@@ -27,7 +27,7 @@
 | 15 | [`rescale_thetaProd_eq_mul_expSubst`](15-rescale_thetaProd_eq_mul_expSubst.md) | lemma | 426–458 | — | — | ⬜ | *not described yet* |
 | 16 | [`exists_hasNormalForm`](16-exists_hasNormalForm.md) | lemma | 461–508 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [NormalForm.lean](../../Divisibility/NormalForm.lean/README.md) · [Exponent.lean](../Exponent.lean/README.md) · [Resolution.lean](../Resolution.lean/README.md) · [TightFrames.lean](../../Vacuum/TightFrames.lean/README.md)
+**Uses files:** [`src/New/Derivatives/Divisibility/NormalForm.lean`](../../Divisibility/NormalForm.lean/README.md) · [`src/New/Derivatives/FormalGroup/Exponent.lean`](../Exponent.lean/README.md) · [`src/New/Derivatives/FormalGroup/Resolution.lean`](../Resolution.lean/README.md) · [`src/New/Derivatives/Vacuum/TightFrames.lean`](../../Vacuum/TightFrames.lean/README.md)
 
-**Used by files:** [Count.lean](../../Divisibility/Count.lean/README.md) · [NearPairs.lean](../../Sharpness/NearPairs.lean/README.md) · [OneCurve.lean](../../Sharpness/OneCurve.lean/README.md)
+**Used by files:** [`src/New/Derivatives/Divisibility/Count.lean`](../../Divisibility/Count.lean/README.md) · [`src/New/Derivatives/Sharpness/NearPairs.lean`](../../Sharpness/NearPairs.lean/README.md) · [`src/New/Derivatives/Sharpness/OneCurve.lean`](../../Sharpness/OneCurve.lean/README.md)
 <!-- /frag:index -->

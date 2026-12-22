@@ -42,8 +42,8 @@ content_hash: 519564125f28
 
 **Used by:**
 - [`New.Variety.isProperOver_pointsToBase`](08-New.Variety.isProperOver_pointsToBase.md#frag-0962a7cb)
-- [`New.Variety.exists_cancels_frobPow_locally`](../../../PadicComparison/CrystallineFrobenius.lean/06-New.Variety.exists_cancels_frobPow_locally.md#frag-4b5a36d8) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`isAffinelyCovered_algPointsOf`](16-isAffinelyCovered_algPointsOf.md#frag-84d80a35)
+- [`New.Variety.exists_cancels_frobPow_locally`](../../../PadicComparison/CrystallineFrobenius.lean/06-New.Variety.exists_cancels_frobPow_locally.md#frag-4b5a36d8) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 <!-- /frag:links -->
 
 <a id="frag-f41e9382"></a>

@@ -20,7 +20,7 @@
 | 8 | [`Gauge.IsShell.setLIntegral_le_inv_height`](08-Gauge.IsShell.setLIntegral_le_inv_height.md) | theorem | 178–245 | — | — | ⬜ | *not described yet* |
 | 9 | [`Gauge.lintegral_le_of_shells`](09-Gauge.lintegral_le_of_shells.md) | theorem | 248–297 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Gains.lean](../Gains.lean/README.md)
+**Uses files:** [`src/New/Spanning/Frames/Gains.lean`](../Gains.lean/README.md)
 
-**Used by files:** [FiniteShells.lean](../FiniteShells.lean/README.md) · [RealShells.lean](../RealShells.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/FiniteShells.lean`](../FiniteShells.lean/README.md) · [`src/New/Spanning/Frames/RealShells.lean`](../RealShells.lean/README.md)
 <!-- /frag:index -->

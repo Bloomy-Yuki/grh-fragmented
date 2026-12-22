@@ -55,7 +55,7 @@ content_hash: b9a2a574171d
 ## 1 · `Theory.onElements` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7820317441ff noted=7820317441ff -->

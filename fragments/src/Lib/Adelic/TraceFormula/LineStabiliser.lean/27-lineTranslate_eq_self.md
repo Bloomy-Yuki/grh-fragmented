@@ -52,7 +52,7 @@ content_hash: b2e396b82be2
 ## 1 · `lineTranslate_eq_self` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=14a872b93772 noted=14a872b93772 -->

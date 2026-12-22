@@ -50,7 +50,7 @@ content_hash: 323b562da518
 ## 1 · `coe_twistRep_pointChar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8a86aeff601a noted=8a86aeff601a -->

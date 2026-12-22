@@ -45,17 +45,17 @@ content_hash: bd30ad3c6a09
 - [`gal_smul_letterProj`](22-gal_smul_letterProj.md#frag-59350947)
 
 **Used by:**
+- [`exists_span_formsOfType_mod_pred`](42-exists_span_formsOfType_mod_pred.md#frag-aa73e5ea)
 - [`letterProj_mem_stdOrdersPart`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/19-letterProj_mem_stdOrdersPart.md#frag-0eb1b0ac) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`JumpLattice.letterProj_mem_constantsModE`](../../../../New/Congruences/Lifting/LongGap.lean/08-JumpLattice.letterProj_mem_constantsModE.md#frag-3e99f371) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`mem_withOrders_of_inclKer`](../../../../New/Congruences/Lifting/SidePoints.lean/25-mem_withOrders_of_inclKer.md#frag-69270328) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`exists_span_formsOfType_mod_pred`](42-exists_span_formsOfType_mod_pred.md#frag-aa73e5ea)
 <!-- /frag:links -->
 
 <a id="frag-f17892bd"></a>
 ## 1 · `comp_letterProj_mem_forms` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cb8c0b0453f1 noted=cb8c0b0453f1 -->

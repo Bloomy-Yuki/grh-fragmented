@@ -35,16 +35,18 @@ content_hash: 4058df65f83c
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean` L2–67](../../../../../../src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean#L2-L67) · **File overview:** [SmoothAlgebraicForms.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Reduction/DefiniteClassSums.lean`](../../Reduction/DefiniteClassSums.lean/README.md)
+- [`src/Lib/GLn/SchurModule/SchurOrthogonality.lean`](../../../GLn/SchurModule/SchurOrthogonality.lean/README.md)
+- [`src/Lib/GaloisRep/Main/Defs.lean`](../../../GaloisRep/Main/Defs.lean/README.md)
+- [`src/Lib/Weil/Construction/ThetaJets.lean`](../../../Weil/Construction/ThetaJets.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-83e76861"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1ad0d1bcab51 noted=1ad0d1bcab51 -->
@@ -58,10 +60,7 @@ import Lib.Weil.Construction.ThetaJets
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-98ff4e34"></a>

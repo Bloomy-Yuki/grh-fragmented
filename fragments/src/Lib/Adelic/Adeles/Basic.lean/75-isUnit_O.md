@@ -42,17 +42,17 @@ content_hash: f5c685ca310d
 - [`mem_Ô`](13-mem_O.md#frag-f5d1a4c4)
 
 **Used by:**
-- [`negSource`](../../../Weil/DualPair/FiniteAction.lean/20-negSource.md#frag-570f7310) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`map_negSource_modDatum`](../../../Weil/DualPair/KernelLaws.lean/20-map_negSource_modDatum.md#frag-58801846) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`isUnit_of_forall_isUnit_reduceAt`](../../Witt/WittTheorem.lean/20-isUnit_of_forall_isUnit_reduceAt.md#frag-887e2a9d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`eq_one_of_gauss_sum_of_inert`](../../../Weil/Construction/FiniteCocycle.lean/13-eq_one_of_gauss_sum_of_inert.md#frag-d31f722a) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`negSource`](../../../Weil/DualPair/FiniteAction.lean/20-negSource.md#frag-570f7310) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`map_negSource_modDatum`](../../../Weil/DualPair/KernelLaws.lean/20-map_negSource_modDatum.md#frag-58801846) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 <!-- /frag:links -->
 
 <a id="frag-79de87ec"></a>
 ## 1 · `isUnit_Ô` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8518184e8609 noted=8518184e8609 -->

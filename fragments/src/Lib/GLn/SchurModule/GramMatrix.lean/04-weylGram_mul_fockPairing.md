@@ -53,11 +53,11 @@ content_hash: 630de7cb6853
 - [`weylGram_isSymm`](../WeylKernel.lean/23-weylGramOver_eq_transpose_mul-and-2-more.md#frag-70702407) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 
 **Used by:**
-- [`exists_isDualPairing_of_isHCParam`](../../Dual.lean/41-exists_isDualPairing_of_isHCParam.md#frag-66febdd1) · `src/Lib/GLn/Dual.lean`
 - [`GL.exists_weylGram_mul_eq_hookNumber_dual_smul`](../../Dual.lean/17-GL.exists_weylGram_mul_eq_hookNumber_dual_smul.md#frag-9e0c2452) · `src/Lib/GLn/Dual.lean`
+- [`exists_isDualPairing_of_isHCParam`](../../Dual.lean/41-exists_isDualPairing_of_isHCParam.md#frag-66febdd1) · `src/Lib/GLn/Dual.lean`
+- [`fockPairing_toPoly_nablaBasis`](05-fockPairing_toPoly_nablaBasis-and-1-more.md#frag-daa368f7)
 - [`exists_weylGram_mulVec_eq_hookNumber_smul`](06-exists_weylGram_mulVec_eq_hookNumber_smul.md#frag-cd03b0df)
 - [`exists_toPoly_eq_hookNumber_smul`](22-exists_toPoly_eq_hookNumber_smul.md#frag-d2ab8cca)
-- [`fockPairing_toPoly_nablaBasis`](05-fockPairing_toPoly_nablaBasis-and-1-more.md#frag-daa368f7)
 <!-- /frag:links -->
 
 <a id="frag-d98ba9af"></a>

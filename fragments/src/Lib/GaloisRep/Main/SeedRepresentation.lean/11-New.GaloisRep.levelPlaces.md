@@ -42,18 +42,18 @@ content_hash: 2dcece34ad96
 - [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`New.GaloisRep.mem_and_notMem_of_isSafe`](18-New.GaloisRep.mem_and_notMem_of_isSafe.md#frag-052ea518)
 - [`New.GaloisRep.isSafe_and_mem_of_mem_iff`](16-New.GaloisRep.isSafe_and_mem_of_mem_iff.md#frag-588f63a3)
 - [`New.GaloisRep.isSafe_of_notMem_image_below`](17-New.GaloisRep.isSafe_of_notMem_image_below.md#frag-b9938b18)
-- [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-bae6de01)
+- [`New.GaloisRep.mem_and_notMem_of_isSafe`](18-New.GaloisRep.mem_and_notMem_of_isSafe.md#frag-052ea518)
 - [`New.GaloisRep.exists_levelGU_le_rightStabilizer`](19-New.GaloisRep.exists_levelGU_le_rightStabilizer.md#frag-e43a481c)
+- [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-bae6de01)
 <!-- /frag:links -->
 
 <a id="frag-76999c67"></a>
 ## 1 · `New.GaloisRep.levelPlaces` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6184bbd85eac noted=6184bbd85eac -->

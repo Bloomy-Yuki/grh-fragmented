@@ -51,7 +51,7 @@ content_hash: ce227ae303a7
 ## 1 · `New.Selmer.crystallineSizes_data` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=33eae68d5a58 noted=33eae68d5a58 -->

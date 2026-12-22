@@ -63,19 +63,19 @@ content_hash: db22867f7801
 - [`det_eq_prod_principalMinor`](21-det_eq_prod_principalMinor.md#frag-fbb2ae66)
 
 **Used by:**
-- [`isThetaLift_thetaKernel`](../../CompactLift/DefiniteThetaLift.lean/07-isThetaLift_thetaKernel.md#frag-614e688c) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`realPairWeil_mem_span_pairedDetProd`](../../../SiegelWeil/Reproduction.lean/06-realPairWeil_mem_span_pairedDetProd.md#frag-629ff048) · `src/Lib/SiegelWeil/Reproduction.lean`
-- [`_root_.New.realPairWeil_one_polyVector`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/40-_root_.New.realPairWeil_one_polyVector.md#frag-7cb5c857) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`realPairWeil_vacVector`](30-realPairWeil_vacVector.md#frag-97ed9772)
-- [`realPairWeil_ratEmbed_inv_polyVector`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/14-realPairWeil_ratEmbed_inv_polyVector.md#frag-af12b5be) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
-- [`New.Exchange.realPairWeil_mulSingle_mem_map_homogeneousSubmodule`](../../../../New/Determinant/Exchange/NegativeIndices.lean/10-New.Exchange.realPairWeil_mulSingle_mem_map_homogeneousSubmo.md#frag-b188cd2b) · `src/New/Determinant/Exchange/NegativeIndices.lean`
-- [`exists_mul_eq_circle_mean`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/15-exists_mul_eq_circle_mean.md#frag-c865c617) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`realPairWeil_schurCoeffPoly`](../../CompactLift/ThetaKernelDefs.lean/14-realPairWeil_schurCoeffPoly.md#frag-cd2f51c5) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
-- [`New.Exchange.realPairWeil_rotation_polyVector`](../../../../New/Determinant/Exchange/NegativeIndices.lean/06-New.Exchange.realPairWeil_rotation_polyVector.md#frag-d2031036) · `src/New/Determinant/Exchange/NegativeIndices.lean`
-- [`modKernelStdSpace_embFin_mul`](../../../../New/UpperBound/Kernels/DefiniteKernelSize.lean/02-modKernelStdSpace_embFin_mul.md#frag-e0761bba) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
-- [`realPairWeil_stackedDetProd`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/10-realPairWeil_stackedDetProd.md#frag-e2eb15a4) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`realPairWeil_tateVector`](../../../SiegelWeil/Tower/TestVector.lean/18-realPairWeil_tateVector.md#frag-e60681dc) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`isThetaLift_thetaKernel`](../../CompactLift/DefiniteThetaLift.lean/07-isThetaLift_thetaKernel.md#frag-614e688c) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
+- [`realPairWeil_schurCoeffPoly`](../../CompactLift/ThetaKernelDefs.lean/14-realPairWeil_schurCoeffPoly.md#frag-cd2f51c5) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
+- [`realPairWeil_vacVector`](30-realPairWeil_vacVector.md#frag-97ed9772)
+- [`realPairWeil_stackedDetProd`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/10-realPairWeil_stackedDetProd.md#frag-e2eb15a4) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`realPairWeil_matchedPoly`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/11-realPairWeil_matchedPoly.md#frag-fee59d6f) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`exists_mul_eq_circle_mean`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/15-exists_mul_eq_circle_mean.md#frag-c865c617) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`New.Exchange.realPairWeil_rotation_polyVector`](../../../../New/Determinant/Exchange/NegativeIndices.lean/06-New.Exchange.realPairWeil_rotation_polyVector.md#frag-d2031036) · `src/New/Determinant/Exchange/NegativeIndices.lean`
+- [`New.Exchange.realPairWeil_mulSingle_mem_map_homogeneousSubmodule`](../../../../New/Determinant/Exchange/NegativeIndices.lean/10-New.Exchange.realPairWeil_mulSingle_mem_map_homogeneousSubmo.md#frag-b188cd2b) · `src/New/Determinant/Exchange/NegativeIndices.lean`
+- [`realPairWeil_ratEmbed_inv_polyVector`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/14-realPairWeil_ratEmbed_inv_polyVector.md#frag-af12b5be) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
+- [`modKernelStdSpace_embFin_mul`](../../../../New/UpperBound/Kernels/DefiniteKernelSize.lean/02-modKernelStdSpace_embFin_mul.md#frag-e0761bba) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
+- [`_root_.New.realPairWeil_one_polyVector`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/40-_root_.New.realPairWeil_one_polyVector.md#frag-7cb5c857) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-fff549bb"></a>

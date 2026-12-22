@@ -47,22 +47,22 @@ content_hash: 327fcabf5f34
 - [`isBoxPartitionOfUnity_reducedIndicator`](04-isBoxPartitionOfUnity_reducedIndicator.md#frag-472ba7e2)
 
 **Used by:**
-- [`amplitudeSum_besselS_one_eq_ite`](../AmplitudeSums.lean/37-amplitudeSum_besselS_one_eq_ite.md#frag-3be3395c) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
-- [`hasSum_amplitudeSum_of_cutoff`](../AmplitudeSums.lean/33-hasSum_amplitudeSum_of_cutoff.md#frag-44599912) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
-- [`tsum_classCutoff_realHomeomorph`](../SeriesPeriod.lean/12-tsum_classCutoff_realHomeomorph.md#frag-47a183ce) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`exists_classUnipotent_mul_mem_boxedPoints`](17-exists_classUnipotent_mul_mem_boxedPoints.md#frag-756a07ba)
-- [`amplitudeSum_eq_zero_of_not_charsAgree`](../Climbing.lean/32-amplitudeSum_eq_zero_of_not_charsAgree.md#frag-a5f18b6c) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`tsum_classCutoff_ratToInf_mul_eq_one`](../AmplitudeSums.lean/29-tsum_classCutoff_ratToInf_mul_eq_one.md#frag-c64dd81b) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
-- [`tsum_le_of_le_classCutoff_mul`](16-tsum_le_of_le_classCutoff_mul.md#frag-cd4f4b95)
-- [`tsum_cutBessel_classUnipotent`](../PoincareSeries.lean/21-tsum_cutBessel_classUnipotent.md#frag-eab44c9d) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`hasSum_amplitudeSum_of_cutoff`](../AmplitudeSums.lean/33-hasSum_amplitudeSum_of_cutoff.md#frag-44599912) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`amplitudeSum_besselS_one_eq_ite`](../AmplitudeSums.lean/37-amplitudeSum_besselS_one_eq_ite.md#frag-3be3395c) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`amplitudeSum_eq_zero_of_not_charsAgree`](../Climbing.lean/32-amplitudeSum_eq_zero_of_not_charsAgree.md#frag-a5f18b6c) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`lintegral_classCutoff_eq_measure`](../CutoffIntegral.lean/14-lintegral_classCutoff_eq_measure.md#frag-fff9d8f2) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`tsum_le_of_le_classCutoff_mul`](16-tsum_le_of_le_classCutoff_mul.md#frag-cd4f4b95)
+- [`exists_classUnipotent_mul_mem_boxedPoints`](17-exists_classUnipotent_mul_mem_boxedPoints.md#frag-756a07ba)
+- [`tsum_cutBessel_classUnipotent`](../PoincareSeries.lean/21-tsum_cutBessel_classUnipotent.md#frag-eab44c9d) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`tsum_classCutoff_realHomeomorph`](../SeriesPeriod.lean/12-tsum_classCutoff_realHomeomorph.md#frag-47a183ce) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-2715efd1"></a>
 ## 1 · `tsum_classCutoff_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe1c7c4856c0 noted=fe1c7c4856c0 -->

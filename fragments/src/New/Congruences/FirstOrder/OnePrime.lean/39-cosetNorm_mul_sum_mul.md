@@ -39,8 +39,8 @@ content_hash: d40b3e03fec4
 - [`cosetNorm`, `cosetComponent`](38-cosetNorm-and-3-more.md#frag-7e825004)
 
 **Used by:**
-- [`map_cosetNorm_mul_weightedSum_mul_cosetNormInv`](42-map_cosetNorm_mul_weightedSum_mul_cosetNormInv.md#frag-07cf834a)
 - [`cosetNorm_mul_norm`](40-cosetNorm_mul_norm.md#frag-d9880caf)
+- [`map_cosetNorm_mul_weightedSum_mul_cosetNormInv`](42-map_cosetNorm_mul_weightedSum_mul_cosetNormInv.md#frag-07cf834a)
 <!-- /frag:links -->
 
 <a id="frag-2bd56a5d"></a>

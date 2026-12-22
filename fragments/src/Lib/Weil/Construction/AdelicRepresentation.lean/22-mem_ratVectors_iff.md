@@ -42,19 +42,19 @@ content_hash: 25939159e1b5
 - [`ratVectors`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 
 **Used by:**
-- [`Space.mem_ratVectors_hom`](../../DualPair/FiniteAction.lean/14-Space.mem_ratVectors_hom.md#frag-108d6f55) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`theta_boxProd`](../CanonicalTheta.lean/10-theta_boxProd.md#frag-182baa9e) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
 - [`zeroTerm_graphSplitting`](../../../SiegelWeil/RallisInner/Doubling.lean/11-zeroTerm_graphSplitting.md#frag-45800bc5) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`theta_omega_eq_of_mapsTo_ratVectors`](../CanonicalTheta.lean/05-theta_omega_eq_of_mapsTo_ratVectors.md#frag-5262e52d) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
 - [`instance : CompactSpace ((n → 𝔸 E) ⧸ V.ratVectors)`](23-instance-CompactSpace-n-A-E-V.ratVectors.md#frag-5c5dde8b)
 - [`isDualFamily_beta_sq`](27-isDualFamily_beta_sq.md#frag-657f1da3)
+- [`theta_omega_eq_of_mapsTo_ratVectors`](../CanonicalTheta.lean/05-theta_omega_eq_of_mapsTo_ratVectors.md#frag-5262e52d) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
+- [`theta_boxProd`](../CanonicalTheta.lean/10-theta_boxProd.md#frag-182baa9e) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
+- [`Space.mem_ratVectors_hom`](../../DualPair/FiniteAction.lean/14-Space.mem_ratVectors_hom.md#frag-108d6f55) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 <!-- /frag:links -->
 
 <a id="frag-e12218e0"></a>
 ## 1 · `mem_ratVectors_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=79c0a3b2b686 noted=79c0a3b2b686 -->

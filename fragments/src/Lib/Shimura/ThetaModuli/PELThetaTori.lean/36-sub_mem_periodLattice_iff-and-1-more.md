@@ -43,15 +43,15 @@ content_hash: a4f18f44c0bd
 
 **Used by:**
 - [`riemannPhase_rescaledBeta_eq`](37-riemannPhase_rescaledBeta_eq.md#frag-16ce328f)
-- [`isCutOutAt_reduction`](../../ThetaNormality/RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-7b5c1387) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`thetaCoord_eq_normalizedShift`](48-thetaCoord_eq_normalizedShift.md#frag-912cc168)
+- [`isCutOutAt_reduction`](../../ThetaNormality/RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-7b5c1387) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`expMap_periodPoint_eq_iff`](../../Uniformisation/TorusModel.lean/07-expMap_periodPoint_eq_iff.md#frag-c1ea019f) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`mem_lagrangian_of_bicharacter_sq`](40-mem_lagrangian_of_bicharacter_sq.md#frag-05f11103)
-- [`thetaNorm_thetaCoord`](54-thetaNorm_thetaCoord.md#frag-0d4436b2)
-- [`bicharacter_neg_eq_swap`](39-bicharacter_neg_eq_swap.md#frag-119bc2f7)
-- [`valuation_multiplier_mul_bicharacter_eq_one`](52-valuation_multiplier_mul_bicharacter_eq_one.md#frag-13176866)
-- [`ThetaTori.ThetaTorus.sum_bicharacter_sq_eq_zero`](../FamilyFromPoints.lean/10-ThetaTori.ThetaTorus.sum_bicharacter_sq_eq_zero.md#frag-296e775f) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`ThetaTori.ThetaTorus.thetaCoord_add_torsionLift`](../FamilyFromPoints.lean/09-ThetaTori.ThetaTorus.thetaCoord_add_torsionLift.md#frag-4e586d18) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`ThetaTori.ThetaTorus.sum_bicharacter_sq_eq_zero`](../FamilyFromPoints.lean/10-ThetaTori.ThetaTorus.sum_bicharacter_sq_eq_zero.md#frag-e4d62e1e) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`bicharacter_neg_eq_swap`](39-bicharacter_neg_eq_swap.md#frag-119bc2f7)
+- [`mem_lagrangian_of_bicharacter_sq`](40-mem_lagrangian_of_bicharacter_sq.md#frag-cdc36a4a)
+- [`valuation_multiplier_mul_bicharacter_eq_one`](52-valuation_multiplier_mul_bicharacter_eq_one.md#frag-13176866)
+- [`thetaNorm_thetaCoord`](54-thetaNorm_thetaCoord.md#frag-0d4436b2)
 <!-- /frag:links -->
 
 <a id="frag-7908a596"></a>

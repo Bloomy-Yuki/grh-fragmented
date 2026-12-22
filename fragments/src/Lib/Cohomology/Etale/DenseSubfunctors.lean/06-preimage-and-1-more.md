@@ -42,13 +42,13 @@ content_hash: eed8a417a912
 - [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`IsCohomDense.isCohomEquiv_of_fromPreimage`](26-IsCohomDense.isCohomEquiv_of_fromPreimage.md#frag-5d6e6841)
 - [`trans`](07-trans.md#frag-715f0dce)
+- [`of_preimage_le`, `mono`](08-mono-and-1-more.md#frag-f106eeb4)
+- [`IsCohomDense.isCohomEquiv_of_fromPreimage`](26-IsCohomDense.isCohomEquiv_of_fromPreimage.md#frag-5d6e6841)
 - [`IdealFamily.isDetectedAtPoints_of_proper`](../../ProperBaseChange/Theorem.lean/32-IdealFamily.isDetectedAtPoints_of_proper.md#frag-bf682a54) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`sum_linearFrob_apply_eq_zero`](../../../PadicComparison/CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-c3fbc3cf) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`of_preimage_le`, `mono`](08-mono-and-1-more.md#frag-f106eeb4)
-- [`HasPartitions.hasZariskiDescent`](24-HasPartitions.hasZariskiDescent.md#frag-02719c0d)
 - [`HasPartitions.isCohomDense_partition`](23-HasPartitions.isCohomDense_partition.md#frag-1bf1ea91)
+- [`HasPartitions.hasZariskiDescent`](24-HasPartitions.hasZariskiDescent.md#frag-02719c0d)
 - [`locallyZero`](../RelativeChains.lean/09-zeroSection-and-1-more.md#frag-f09e9e41) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 <!-- /frag:links -->
 

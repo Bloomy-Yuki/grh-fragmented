@@ -43,18 +43,18 @@ content_hash: b52d5778f071
 - [`reduceGL`](04-reduceGL.md#frag-c9a9dd7f)
 
 **Used by:**
-- [`exists_leftMul_eq_and_blockAction_eq`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/79-exists_leftMul_eq_and_blockAction_eq.md#frag-640e647b) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`translatedBlockFn_leftMul`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/53-translatedBlockFn_leftMul.md#frag-8a74f4c3) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`stdLevel.reduceAt_eq_one_of_atPlace`](17-stdLevel.reduceAt_eq_one_of_atPlace.md#frag-c00d23e8)
-- [`exists_leftMul_eq_of_translatedBlockFn_ne_zero`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/54-exists_leftMul_eq_of_translatedBlockFn_ne_zero.md#frag-d48a33dc) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`reduceFamily_ofSplitPlace`](25-reduceFamily_ofSplitPlace.md#frag-e979c911)
+- [`translatedBlockFn_leftMul`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/53-translatedBlockFn_leftMul.md#frag-8a74f4c3) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`exists_leftMul_eq_of_translatedBlockFn_ne_zero`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/54-exists_leftMul_eq_of_translatedBlockFn_ne_zero.md#frag-d48a33dc) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`exists_leftMul_eq_and_blockAction_eq`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/79-exists_leftMul_eq_and_blockAction_eq.md#frag-640e647b) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 <!-- /frag:links -->
 
 <a id="frag-1284afdb"></a>
 ## 1 · `stdLevel.reduceAt_eq_of_atPlace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=858767efb069 noted=858767efb069 -->

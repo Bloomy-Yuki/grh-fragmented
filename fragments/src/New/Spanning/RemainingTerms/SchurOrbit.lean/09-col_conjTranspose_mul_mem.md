@@ -50,7 +50,7 @@ content_hash: 7662b25e095c
 ## 1 · `col_conjTranspose_mul_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3d682c83268a noted=3d682c83268a -->

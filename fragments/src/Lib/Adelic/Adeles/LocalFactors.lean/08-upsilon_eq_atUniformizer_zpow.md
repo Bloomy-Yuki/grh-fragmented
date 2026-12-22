@@ -44,8 +44,8 @@ content_hash: 34090d19b97b
 
 **Used by:**
 - [`upsilon_atUniformizer_mul_star`](09-upsilon_atUniformizer_mul_star.md#frag-4e0de103)
-- [`upsilon_locFullIdele_eq_neg_one_of_star_eq`](../../../ClassField/Global/CMSplittingCharacters.lean/25-upsilon_locFullIdele_eq_neg_one_of_star_eq.md#frag-ad31e63b) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`WeilData.charUnramifiedAt_upsilon`](../../../ClassField/Avatar/HeckeBaseChange.lean/02-WeilData.charUnramifiedAt_upsilon.md#frag-b1cec5a7) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`upsilon_locFullIdele_eq_neg_one_of_star_eq`](../../../ClassField/Global/CMSplittingCharacters.lean/25-upsilon_locFullIdele_eq_neg_one_of_star_eq.md#frag-ad31e63b) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-21fd9e6e"></a>

@@ -41,20 +41,20 @@ content_hash: 878db903cbdc
 - [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum`](../../Divisibility/LocalDivisibility.lean/06-IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum.md#frag-00232a70) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`collisionSum_le`](../../Divisibility/JetExponent.lean/06-collisionSum_le.md#frag-14eef57c) · `src/New/UpperBound/Divisibility/JetExponent.lean`
-- [`le_divisibilityBound`](../../Divisibility/JetExponent.lean/22-le_divisibilityBound.md#frag-46b54f10) · `src/New/UpperBound/Divisibility/JetExponent.lean`
-- [`IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul`](../../Divisibility/LocalDivisibility.lean/07-IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul.md#frag-a4728f93) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
-- [`IsFullMark.collisionSum_placesInducing_eq_zero`](../../Divisibility/MarkedPrimes.lean/26-IsFullMark.collisionSum_placesInducing_eq_zero.md#frag-a70b3899) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`mul_collisionSum_le_loss`](../../Divisibility/JetExponent.lean/07-mul_collisionSum_le_loss.md#frag-a7da12d4) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`le_divisibilityBound`](../../Divisibility/JetExponent.lean/22-le_divisibilityBound.md#frag-bb811147) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum`](../../Divisibility/LocalDivisibility.lean/06-IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum.md#frag-86f2101d) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul`](../../Divisibility/LocalDivisibility.lean/07-IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul.md#frag-a4728f93) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`exists_colengthDvd_gaugeLe_compositeLift`](../../Divisibility/LocalDivisibility.lean/14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-a7e06bf3) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`IsFullMark.collisionSum_placesInducing_eq_zero`](../../Divisibility/MarkedPrimes.lean/26-IsFullMark.collisionSum_placesInducing_eq_zero.md#frag-c8c445a7) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-6303abde"></a>
 ## 1 · `collisionSum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0fcd3051db4c noted=0fcd3051db4c -->

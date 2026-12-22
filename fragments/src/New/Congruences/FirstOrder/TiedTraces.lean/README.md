@@ -44,7 +44,7 @@
 | 32 | [`lineRep_mul_eq_self`](32-lineRep_mul_eq_self.md) | lemma | 769–796 | — | — | ⬜ | *not described yet* |
 | 33 | [`heckeAction_mul_norm_mul_eq_zero`](33-heckeAction_mul_norm_mul_eq_zero.md) | lemma | 799–868 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [IwahoriCompatibility.lean](../../../../Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean/README.md) · [TaylorWiles.lean](../../../../Lib/GaloisRep/TaylorWiles.lean/README.md) · [SphericalChainLemma.lean](../../../../Lib/LocalGL/SphericalChainLemma.lean/README.md) · [OnePrime.lean](../OnePrime.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`](../../../../Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean/README.md) · [`src/Lib/GaloisRep/TaylorWiles.lean`](../../../../Lib/GaloisRep/TaylorWiles.lean/README.md) · [`src/Lib/LocalGL/SphericalChainLemma.lean`](../../../../Lib/LocalGL/SphericalChainLemma.lean/README.md) · [`src/New/Congruences/FirstOrder/OnePrime.lean`](../OnePrime.lean/README.md)
 
-**Used by files:** [AuxiliaryPrimeTie.lean](../AuxiliaryPrimeTie.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`](../AuxiliaryPrimeTie.lean/README.md)
 <!-- /frag:index -->

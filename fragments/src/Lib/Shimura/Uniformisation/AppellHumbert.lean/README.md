@@ -23,7 +23,7 @@
 | 11 | [`New.exists_isAppellHumbert_of_analyticAt`](11-New.exists_isAppellHumbert_of_analyticAt.md) | lemma | 341–409 | — | — | ⬜ | *not described yet* |
 | 12 | [`New.Uniformisation.appell_humbert`](12-New.Uniformisation.appell_humbert.md) | lemma | 412–493 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HolomorphicIntegrals.lean](../../../General/Analysis/HolomorphicIntegrals.lean/README.md) · [Pairings.lean](../../AbelianScheme/Pairings.lean/README.md) · [HolomorphicFamilies.lean](../HolomorphicFamilies.lean/README.md)
+**Uses files:** [`src/Lib/General/Analysis/HolomorphicIntegrals.lean`](../../../General/Analysis/HolomorphicIntegrals.lean/README.md) · [`src/Lib/Shimura/AbelianScheme/Pairings.lean`](../../AbelianScheme/Pairings.lean/README.md) · [`src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`](../HolomorphicFamilies.lean/README.md)
 
-**Used by files:** [TorusModel.lean](../TorusModel.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/Uniformisation/TorusModel.lean`](../TorusModel.lean/README.md)
 <!-- /frag:index -->

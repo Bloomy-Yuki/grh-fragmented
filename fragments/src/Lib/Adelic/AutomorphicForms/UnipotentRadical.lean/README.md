@@ -35,7 +35,7 @@
 | 23 | [Short theorems: `IsIntBounded.star`, `IsIntBounded.nsmul`, `IsIntBounded.mul`](23-IsIntBounded.star-and-2-more.md) | theorems | 495–509 | — | — | ⬜ | *not described yet* |
 | 24 | [`IsIntBounded.sub`](24-IsIntBounded.sub.md) | lemma | 512–519 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [RealConvolution.lean](../RealConvolution.lean/README.md) · [CuspKernel.lean](../../../DiscreteSeries/CuspKernel.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`](../RealConvolution.lean/README.md) · [`src/Lib/DiscreteSeries/CuspKernel.lean`](../../../DiscreteSeries/CuspKernel.lean/README.md)
 
-**Used by files:** [Cuspidality.lean](../Cuspidality.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`](../Cuspidality.lean/README.md)
 <!-- /frag:index -->

@@ -46,7 +46,7 @@ content_hash: f525067ab3a9
 ## 1 · `IsPeriodMap.complexMul` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=56fb7131e516 noted=56fb7131e516 -->

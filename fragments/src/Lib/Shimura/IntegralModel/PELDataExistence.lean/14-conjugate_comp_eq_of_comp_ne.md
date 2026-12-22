@@ -48,7 +48,7 @@ content_hash: aba87e0d3e91
 ## 1 · `conjugate_comp_eq_of_comp_ne` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d86713de1ba6 noted=d86713de1ba6 -->

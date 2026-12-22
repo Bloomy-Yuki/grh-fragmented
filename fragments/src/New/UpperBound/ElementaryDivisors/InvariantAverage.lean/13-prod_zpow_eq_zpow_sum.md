@@ -45,7 +45,7 @@ content_hash: aadaa126f4ba
 ## 1 · `prod_zpow_eq_zpow_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fcda50d5454d noted=fcda50d5454d -->

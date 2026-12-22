@@ -47,10 +47,10 @@ content_hash: 0597bd84ad1a
 - [`card_filter_basisNumber`](32-card_filter_basisNumber.md#frag-30793170)
 
 **Used by:**
-- [`paramsCorrespond_descentPair`](42-paramsCorrespond_descentPair.md#frag-1a3530b3)
 - [`polyMatrixCoeff_paddedMinorProd`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/09-polyMatrixCoeff_paddedMinorProd.md#frag-48d94ccc) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`fitsParams_descentPair`](43-fitsParams_descentPair.md#frag-7e81b391)
 - [`stdClassSum_thirdExchangeKernel_productDatum`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/28-stdClassSum_thirdExchangeKernel_productDatum.md#frag-f51cc626) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`paramsCorrespond_descentPair`](42-paramsCorrespond_descentPair.md#frag-1a3530b3)
+- [`fitsParams_descentPair`](43-fitsParams_descentPair.md#frag-7e81b391)
 <!-- /frag:links -->
 
 <a id="frag-edd72aa3"></a>

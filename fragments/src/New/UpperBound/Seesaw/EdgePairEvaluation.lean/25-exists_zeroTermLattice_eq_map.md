@@ -55,7 +55,7 @@ content_hash: 40bd5dcf2149
 ## 1 · `exists_zeroTermLattice_eq_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ff5c8a03d52b noted=ff5c8a03d52b -->

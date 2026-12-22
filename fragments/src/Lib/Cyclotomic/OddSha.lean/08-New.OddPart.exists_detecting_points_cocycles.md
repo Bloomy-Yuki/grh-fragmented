@@ -61,8 +61,8 @@ content_hash: c96ee102f038
 - [`continuous_of_equivariant_emb`](../../ClassField/Places/ProfiniteGalois.lean/04-continuous_of_equivariant_emb.md#frag-99849dfb) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
 
 **Used by:**
-- [`New.OddPart.length_shaOdd_le_of_le_sq`](17-New.OddPart.length_shaOdd_le_of_le_sq.md#frag-d24c9042)
 - [`New.OddPart.exists_detecting_points_mem_ker`](09-New.OddPart.exists_detecting_points_mem_ker.md#frag-e1408b32)
+- [`New.OddPart.length_shaOdd_le_of_le_sq`](17-New.OddPart.length_shaOdd_le_of_le_sq.md#frag-d24c9042)
 <!-- /frag:links -->
 
 <a id="frag-90648536"></a>

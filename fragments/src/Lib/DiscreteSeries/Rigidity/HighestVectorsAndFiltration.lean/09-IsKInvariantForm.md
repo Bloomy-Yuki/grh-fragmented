@@ -41,20 +41,20 @@ content_hash: 5d2af304c595
 - [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 
 **Used by:**
-- [`New.sum_norm_sq_le_sum_re_inner_lie`](18-New.sum_norm_sq_le_sum_re_inner_lie.md#frag-3ce6c4bf)
 - [`IsKInvariantForm.mul_E`](10-IsKInvariantForm.mul_E.md#frag-4cfe6e57)
-- [`HCParam.IsKHighest.norm_apply_le_mul_norm`](14-HCParam.IsKHighest.norm_apply_le_mul_norm.md#frag-a7bda0bb)
 - [`IsKInvariantForm.sum_inner_casimirK`](11-IsKInvariantForm.sum_inner_casimirK.md#frag-d1db1806)
-- [`New.exists_detecting_family`](21-New.exists_detecting_family.md#frag-d2b0ba5a)
 - [`HCParam.IsKHighest.casimirK_bound_of_highest`](12-HCParam.IsKHighest.casimirK_bound_of_highest.md#frag-ee6f5209)
+- [`HCParam.IsKHighest.norm_apply_le_mul_norm`](14-HCParam.IsKHighest.norm_apply_le_mul_norm.md#frag-a7bda0bb)
+- [`New.sum_norm_sq_le_sum_re_inner_lie`](18-New.sum_norm_sq_le_sum_re_inner_lie.md#frag-3ce6c4bf)
 - [`New.IsDetectingFamily`](19-New.IsDetectingFamily.md#frag-f975009d)
+- [`New.exists_detecting_family`](21-New.exists_detecting_family.md#frag-d2b0ba5a)
 <!-- /frag:links -->
 
 <a id="frag-f94ed6f4"></a>
 ## 1 · `IsKInvariantForm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ce077b5eaa5b noted=ce077b5eaa5b -->

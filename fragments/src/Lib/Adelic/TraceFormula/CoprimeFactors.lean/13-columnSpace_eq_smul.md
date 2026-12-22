@@ -39,17 +39,17 @@ content_hash: 0ee2439482d6
 - [`columnSpace`](12-columnSpace.md#frag-f678965f)
 
 **Used by:**
-- [`exists_mem_iwasawaSet_semiconjBy`](20-exists_mem_iwasawaSet_semiconjBy.md#frag-6b2f21b0)
-- [`exists_columnSpace_eq_smul_coordProjector`](18-exists_columnSpace_eq_smul_coordProjector.md#frag-7d519166)
 - [`columnSpace_coordProjector_map`](15-columnSpace_coordProjector_map.md#frag-8678ae36)
 - [`columnSpace_diagonal`](17-columnSpace_diagonal.md#frag-f81cd354)
+- [`exists_columnSpace_eq_smul_coordProjector`](18-exists_columnSpace_eq_smul_coordProjector.md#frag-7d519166)
+- [`exists_mem_iwasawaSet_semiconjBy`](20-exists_mem_iwasawaSet_semiconjBy.md#frag-6b2f21b0)
 <!-- /frag:links -->
 
 <a id="frag-f8894243"></a>
 ## 1 · `columnSpace_eq_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=016254d283f1 noted=016254d283f1 -->

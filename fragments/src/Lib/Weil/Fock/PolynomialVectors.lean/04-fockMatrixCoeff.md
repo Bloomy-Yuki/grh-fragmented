@@ -40,25 +40,25 @@ content_hash: af910ec4e792
 - [`fockInner`, `realWeil`](../Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46) · `src/Lib/Weil/Fock/Basic.lean`
 
 **Used by:**
-- [`fockInner_lowerOp_eq_of_hasDerivAt`](18-fockInner_lowerOp_eq_of_hasDerivAt.md#frag-0429652a)
-- [`fockMatrixCoeff_heisenbergDeriv_single`](05-fockMatrixCoeff_heisenbergDeriv_single.md#frag-060c2ec9)
-- [`fockMatrixCoeff_X_mul`](../OscillatorPair.lean/09-fockMatrixCoeff_X_mul.md#frag-1f8130e7) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`fockMatrixCoeff_lowerOp`](07-fockMatrixCoeff_lowerOp.md#frag-29f5f3f7)
-- [`fockInner_raiseOp_eq_of_hasDerivAt`](17-fockInner_raiseOp_eq_of_hasDerivAt.md#frag-40307a46)
-- [`fockMatrixCoeff_raiseOp`](06-fockMatrixCoeff_raiseOp.md#frag-5032925e)
-- [`fockMatrixCoeff_eq_fockInner`](../OscillatorPair.lean/11-fockMatrixCoeff_eq_fockInner.md#frag-581ee201) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`fockMatrixCoeff_pderiv`](../OscillatorPair.lean/08-fockMatrixCoeff_pderiv.md#frag-7315f66f) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`fockMatrixCoeff_one_left`](../OscillatorPair.lean/10-fockMatrixCoeff_one_left.md#frag-74f4716f) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`hasDerivAt_realWeil`](19-hasDerivAt_realWeil.md#frag-8277e317)
-- [`fockMatrixCoeff_raiseOp_lowerOp`](08-fockMatrixCoeff_raiseOp_lowerOp.md#frag-842ceefc)
 - [`polyMatrixCoeff_eq_holMinorsPi_mul_conj`](../../../SiegelWeil/Reproduction.lean/04-polyMatrixCoeff_eq_holMinorsPi_mul_conj.md#frag-a093012b) · `src/Lib/SiegelWeil/Reproduction.lean`
+- [`fockMatrixCoeff_pderiv`](../OscillatorPair.lean/08-fockMatrixCoeff_pderiv.md#frag-af4283c2) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`fockMatrixCoeff_X_mul`](../OscillatorPair.lean/09-fockMatrixCoeff_X_mul.md#frag-1f8130e7) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`fockMatrixCoeff_one_left`](../OscillatorPair.lean/10-fockMatrixCoeff_one_left.md#frag-74f4716f) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`fockMatrixCoeff_eq_fockInner`](../OscillatorPair.lean/11-fockMatrixCoeff_eq_fockInner.md#frag-581ee201) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`fockMatrixCoeff_heisenbergDeriv_single`](05-fockMatrixCoeff_heisenbergDeriv_single.md#frag-060c2ec9)
+- [`fockMatrixCoeff_raiseOp`](06-fockMatrixCoeff_raiseOp.md#frag-d1f0c8fd)
+- [`fockMatrixCoeff_lowerOp`](07-fockMatrixCoeff_lowerOp.md#frag-29f5f3f7)
+- [`fockMatrixCoeff_raiseOp_lowerOp`](08-fockMatrixCoeff_raiseOp_lowerOp.md#frag-842ceefc)
+- [`fockInner_raiseOp_eq_of_hasDerivAt`](17-fockInner_raiseOp_eq_of_hasDerivAt.md#frag-40307a46)
+- [`fockInner_lowerOp_eq_of_hasDerivAt`](18-fockInner_lowerOp_eq_of_hasDerivAt.md#frag-0429652a)
+- [`hasDerivAt_realWeil`](19-hasDerivAt_realWeil.md#frag-8277e317)
 <!-- /frag:links -->
 
 <a id="frag-5d5c3af9"></a>
 ## 1 · `fockMatrixCoeff` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2a556872ffaf noted=2a556872ffaf -->

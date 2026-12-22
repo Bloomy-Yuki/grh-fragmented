@@ -42,22 +42,22 @@ content_hash: c68ac1e5bcf8
 - [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
 
 **Used by:**
-- [`Variety.exists_isRegularOn_riemann_coefficient`](../FamilyFromPoints.lean/17-Variety.exists_isRegularOn_riemann_coefficient.md#frag-03795a03) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`New.ThetaTori.ThetaTorus.riemannForm_smul_add_pullForm`](../../GoodReduction/MultiplicativeNorm.lean/26-New.ThetaTori.ThetaTorus.riemannForm_smul_add_pullForm.md#frag-b1defd0b) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`New.ThetaTori.ThetaTorus.isHermitianAction_smul_add_pullForm`](../../GoodReduction/MultiplicativeNorm.lean/27-New.ThetaTori.ThetaTorus.isHermitianAction_smul_add_pullForm.md#frag-13519318) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`Variety.exists_thetaFamily_of_points`](../FamilyFromPoints.lean/28-Variety.exists_thetaFamily_of_points.md#frag-29d0bdf5) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_one`](../../GoodReduction/MultiplicativeNorm.lean/28-New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_on.md#frag-6d5542aa) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`ThetaFamily.IsModelledOn`](../FamilyFromPoints.lean/07-Variety.ThetaNull.IsNonvanishingIndex-and-1-more.md#frag-2d8a4214) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`ThetaTori.ThetaTorus.isCutOutAt_range_thetaCoord`](../FamilyFromPoints.lean/08-ThetaTori.ThetaTorus.isCutOutAt_range_thetaCoord.md#frag-42024f78) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`exists_isCutOutAt_and_hasPeakCharts`](../UniversalFamily.lean/06-exists_isCutOutAt_and_hasPeakCharts.md#frag-6123756c) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`AnalyticFamily`](../../Uniformisation/BallModel.lean/03-AnalyticFamily.md#frag-65703540) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`Variety.exists_isRegularOn_bicharacter`](../FamilyFromPoints.lean/16-Variety.exists_isRegularOn_bicharacter.md#frag-6c17dac3) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_one`](../../GoodReduction/MultiplicativeNorm.lean/28-New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_on.md#frag-6d5542aa) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`Variety.exists_uniformisation_pullback_of_isSeparatingFamily`](../FamilyFromPoints.lean/26-Variety.exists_uniformisation_pullback_of_isSeparatingFamily.md#frag-93051ba8) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`instance : Module (𝓞 E) D.dualTorsion`](../../ThetaNormality/RiemannRelation.lean/02-instance-Module-O-E-D.dualTorsion.md#frag-996bbd1e) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`Variety.exists_isRegularOn_riemann_coefficient`](../FamilyFromPoints.lean/17-Variety.exists_isRegularOn_riemann_coefficient.md#frag-03795a03) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.exists_linearMap_coe_eq_of_comp_eq_torsionLift`](../FamilyFromPoints.lean/23-Variety.exists_linearMap_coe_eq_of_comp_eq_torsionLift.md#frag-aebc04ac) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`New.ThetaTori.ThetaTorus.riemannForm_smul_add_pullForm`](../../GoodReduction/MultiplicativeNorm.lean/26-New.ThetaTori.ThetaTorus.riemannForm_smul_add_pullForm.md#frag-b1defd0b) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`Variety.exists_uniformisation_pullback_of_isSeparatingFamily`](../FamilyFromPoints.lean/26-Variety.exists_uniformisation_pullback_of_isSeparatingFamily.md#frag-93051ba8) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.exists_isLieChart_hasSignature`](../FamilyFromPoints.lean/27-Variety.exists_isLieChart_hasSignature.md#frag-b7d008bb) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`FamilyParameter.torus`](../UniversalFamily.lean/07-FamilyParameter-and-2-more.md#frag-cdd90942) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`Variety.exists_thetaFamily_of_points`](../FamilyFromPoints.lean/28-Variety.exists_thetaFamily_of_points.md#frag-29d0bdf5) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`hasPeakCharts_of_hasGoodReduction`](../UniversalFamily.lean/05-hasPeakCharts_of_hasGoodReduction.md#frag-d4faf784) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`exists_isCutOutAt_and_hasPeakCharts`](../UniversalFamily.lean/06-exists_isCutOutAt_and_hasPeakCharts.md#frag-6123756c) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`FamilyParameter.torus`](../UniversalFamily.lean/07-FamilyParameter-and-2-more.md#frag-cdd90942) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`instance : Module (𝓞 E) D.dualTorsion`](../../ThetaNormality/RiemannRelation.lean/02-instance-Module-O-E-D.dualTorsion.md#frag-996bbd1e) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`AnalyticFamily`](../../Uniformisation/BallModel.lean/03-AnalyticFamily.md#frag-65703540) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`AnalyticFamily.heckeTranslate`](../../Uniformisation/BallModel.lean/21-AnalyticFamily.heckeTranslate.md#frag-fef8af8c) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 <!-- /frag:links -->
 
@@ -65,7 +65,7 @@ content_hash: c68ac1e5bcf8
 ## 1 · `ThetaTorus` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1b64644d8974 noted=1b64644d8974 -->

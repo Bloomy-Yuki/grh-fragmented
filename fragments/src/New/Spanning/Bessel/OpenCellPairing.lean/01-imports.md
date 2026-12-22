@@ -37,15 +37,14 @@ content_hash: 275fa2873c2e
 
 **Depends on:**
 - [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/Spanning/Bessel/OpenCellBound.lean`](../OpenCellBound.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-c8293858"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9b34ee871702 noted=9b34ee871702 -->
@@ -56,10 +55,7 @@ import New.Spanning.Bessel.OpenCellBound
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-dad59d2f"></a>

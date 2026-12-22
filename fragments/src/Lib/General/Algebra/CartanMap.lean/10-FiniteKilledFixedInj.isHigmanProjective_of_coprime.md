@@ -50,7 +50,7 @@ content_hash: 0464a5e7600d
 ## 1 · `FiniteKilledFixedInj.isHigmanProjective_of_coprime` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ed2a80700781 noted=ed2a80700781 -->

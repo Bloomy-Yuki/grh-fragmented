@@ -45,7 +45,7 @@ content_hash: cea4d9a7c95b
 ## 1 · `span_eq_top_of_le_norm_dual` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5bf9dd319e77 noted=5bf9dd319e77 -->

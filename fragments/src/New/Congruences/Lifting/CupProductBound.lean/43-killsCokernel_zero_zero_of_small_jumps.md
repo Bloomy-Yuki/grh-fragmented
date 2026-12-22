@@ -51,7 +51,7 @@ content_hash: 0199d74bef58
 ## 1 · `killsCokernel_zero_zero_of_small_jumps` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dcc087b8b6d0 noted=dcc087b8b6d0 -->

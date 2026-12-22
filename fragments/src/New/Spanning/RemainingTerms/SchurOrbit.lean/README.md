@@ -42,7 +42,7 @@
 | 30 | [`b_pow_div_M_sq_le`](30-b_pow_div_M_sq_le.md) | lemma | 999–1007 | — | — | ⬜ | *not described yet* |
 | 31 | [`tsum_amplitudeMajorant_orbit_le`](31-tsum_amplitudeMajorant_orbit_le.md) | lemma | 1010–1058 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ColumnLattice.lean](../ColumnLattice.lean/README.md) · [FrameParts.lean](../FrameParts.lean/README.md) · [LinkLattice.lean](../LinkLattice.lean/README.md) · [SchurTest.lean](../SchurTest.lean/README.md)
+**Uses files:** [`src/New/Spanning/RemainingTerms/`](../README.md)
 
-**Used by files:** [Size.lean](../Size.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/Size.lean`](../Size.lean/README.md)
 <!-- /frag:index -->

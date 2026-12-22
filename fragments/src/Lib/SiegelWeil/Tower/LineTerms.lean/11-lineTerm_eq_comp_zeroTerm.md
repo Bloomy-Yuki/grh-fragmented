@@ -55,8 +55,8 @@ content_hash: 9a5cfe8fdbbb
 - [`kronecker_mulVec_eq_matrixToVec`](../../../Weil/DualPair/WeilAction.lean/05-kronecker_mulVec_eq_matrixToVec.md#frag-51f9e559) · `src/Lib/Weil/DualPair/WeilAction.lean`
 
 **Used by:**
-- [`lineTerm_eq_slice`](14-lineTerm_eq_slice.md#frag-72b16fc7)
 - [`tsum_lineTerm`](12-tsum_lineTerm.md#frag-a19a38d7)
+- [`lineTerm_eq_slice`](14-lineTerm_eq_slice.md#frag-72b16fc7)
 <!-- /frag:links -->
 
 <a id="frag-8add3670"></a>

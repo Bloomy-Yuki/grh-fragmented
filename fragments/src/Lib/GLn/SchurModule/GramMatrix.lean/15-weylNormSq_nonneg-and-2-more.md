@@ -40,24 +40,24 @@ content_hash: 1e7265eb66ce
 - [`weylGramOver_posDef`](../WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 
 **Used by:**
-- [`weylNormSq_restrictedChain_le`](../../../../New/UpperBound/Size/ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-0677f356) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`exists_lowerChain_integral_and_weylNormSq_le`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/26-exists_lowerChain_integral_and_weylNormSq_le.md#frag-0f4792eb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`IsShort.sub_translate`](../../../../New/UpperBound/Size/ShortColumns.lean/06-IsShort.sub_translate.md#frag-15ce6e13) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`weylNormSq_schur_le`](../SchurNorm.lean/08-weylNormSq_schur_le.md#frag-17c73368) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
 - [`_root_.New.exists_branching_matrix`](../../Branching/IntegralMap.lean/12-_root_.New.exists_branching_matrix.md#frag-37049e1c) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`normSqAt_comparisonOp_le`](../../../../New/OneLift/LiftVolumeHeight.lean/19-normSqAt_comparisonOp_le.md#frag-38a272d8) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`weylNormSq_evalForm_productForm_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/41-weylNormSq_evalForm_productForm_le.md#frag-6ad78873) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`_root_.New.LevelPlaces.LevelForm.normSqAt_nonneg`, `_root_.New.LevelPlaces.LevelForm.normSqAt_smul`](../../../../New/OneLift/LiftVolumeHeight.lean/04-_root_.New.LevelPlaces.LevelForm.normSqAt_smul-and-1-more.md#frag-96b4b16e) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`New.HasWeightNormSqLe.mul`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/05-New.HasWeightNormSqLe.mul.md#frag-9872d393) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`weylNormSq_det_smul_weylRep_mulVec_weylEval_le`](../../../../New/UpperBound/Size/ShortColumns.lean/10-weylNormSq_det_smul_weylRep_mulVec_weylEval_le.md#frag-9c41d8de) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`New.HasWeightNormSqLe.nonneg`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/03-New.HasWeightNormSqLe.nonneg.md#frag-a3f9d6d4) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`sqrt_weylNormSq_le_of_dual`](../../../General/LinearAlgebra/MatrixNormBounds.lean/05-sqrt_weylNormSq_le_of_dual.md#frag-b0e8be82) · `src/Lib/General/LinearAlgebra/MatrixNormBounds.lean`
-- [`exists_isBranchingMap`](../../../../New/UpperBound/Objects/Columns.lean/38-exists_isBranchingMap.md#frag-b307d413) · `src/New/UpperBound/Objects/Columns.lean`
 - [`_root_.New.weylNormSq_le_mul_of_toPoly_eq`](30-_root_.New.weylNormSq_le_mul_of_toPoly_eq.md#frag-c5ecf3c0)
+- [`weylNormSq_schur_le`](../SchurNorm.lean/08-weylNormSq_schur_le.md#frag-17c73368) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
+- [`sqrt_weylNormSq_le_of_dual`](../../../General/LinearAlgebra/MatrixNormBounds.lean/05-sqrt_weylNormSq_le_of_dual.md#frag-b0e8be82) · `src/Lib/General/LinearAlgebra/MatrixNormBounds.lean`
+- [`exists_lowerChain_integral_and_weylNormSq_le`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/26-exists_lowerChain_integral_and_weylNormSq_le.md#frag-0f4792eb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`weylNormSq_evalForm_productForm_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/41-weylNormSq_evalForm_productForm_le.md#frag-6ad78873) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`New.HasWeightNormSqLe.nonneg`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/03-New.HasWeightNormSqLe.nonneg.md#frag-a3f9d6d4) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
+- [`New.HasWeightNormSqLe.mul`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/05-New.HasWeightNormSqLe.mul.md#frag-9872d393) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
+- [`_root_.New.LevelPlaces.LevelForm.normSqAt_nonneg`, `_root_.New.LevelPlaces.LevelForm.normSqAt_smul`](../../../../New/OneLift/LiftVolumeHeight.lean/04-_root_.New.LevelPlaces.LevelForm.normSqAt_smul-and-1-more.md#frag-96b4b16e) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`normSqAt_comparisonOp_le`](../../../../New/OneLift/LiftVolumeHeight.lean/19-normSqAt_comparisonOp_le.md#frag-38a272d8) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`weylNormSq_restrictToY_le`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/13-weylNormSq_restrictToY_le.md#frag-f43f8ed4) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
-- [`normSqAt_normalizedPoincare`](../../../../New/Reduction/ShortAndEnough.lean/15-normSqAt_normalizedPoincare.md#frag-21c8367a) · `src/New/Reduction/ShortAndEnough.lean`
-- [`weylNormSq_stdClassSum_stdClassSum_le`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/15-weylNormSq_stdClassSum_stdClassSum_le.md#frag-d4d71a3a) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`exists_isBranchingMap`](../../../../New/UpperBound/Objects/Columns.lean/38-exists_isBranchingMap.md#frag-b307d413) · `src/New/UpperBound/Objects/Columns.lean`
+- [`weylNormSq_restrictedChain_le`](../../../../New/UpperBound/Size/ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-0677f356) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`IsShort.sub_translate`](../../../../New/UpperBound/Size/ShortColumns.lean/06-IsShort.sub_translate.md#frag-15ce6e13) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`weylNormSq_det_smul_weylRep_mulVec_weylEval_le`](../../../../New/UpperBound/Size/ShortColumns.lean/10-weylNormSq_det_smul_weylRep_mulVec_weylEval_le.md#frag-9c41d8de) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`sqrt_weylNormSq_smul_eval_stackedDetProdCoords_le`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/12-sqrt_weylNormSq_smul_eval_stackedDetProdCoords_le.md#frag-e09b7672) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`weylNormSq_stdClassSum_stdClassSum_le`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/15-weylNormSq_stdClassSum_stdClassSum_le.md#frag-d4d71a3a) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`normSqAt_normalizedPoincare`](../../../../New/Reduction/ShortAndEnough.lean/15-normSqAt_normalizedPoincare.md#frag-21c8367a) · `src/New/Reduction/ShortAndEnough.lean`
 <!-- /frag:links -->
 
 <a id="frag-9e0a4365"></a>

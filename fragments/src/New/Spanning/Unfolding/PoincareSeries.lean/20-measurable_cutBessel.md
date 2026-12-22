@@ -47,7 +47,7 @@ content_hash: 2db2ebed8c3b
 ## 1 · `measurable_cutBessel` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dadeb538b672 noted=dadeb538b672 -->

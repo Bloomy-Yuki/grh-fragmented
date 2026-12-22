@@ -51,7 +51,7 @@ content_hash: 6052514ad297
 ## 1 · `ainfLattice_eq_range_latticeVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4fbd62eb3244 noted=4fbd62eb3244 -->

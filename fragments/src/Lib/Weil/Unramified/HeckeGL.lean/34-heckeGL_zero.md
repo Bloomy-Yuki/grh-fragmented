@@ -49,11 +49,11 @@ content_hash: 1a8c37beb7a3
 - [`mem_levelSpace`](../../../Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
-- [`New.Selmer.coeff_zero_mul_coeff_star`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/13-New.Selmer.coeff_zero_mul_coeff_star.md#frag-203afb89) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`New.Patching.chain_lemma`](../../../LocalGL/SphericalChainLemma.lean/17-New.Patching.chain_lemma.md#frag-5604a985) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 - [`New.HasHeckePolyAt.rightRegular_ofSplitPlace_scalar`](../../../GaloisRep/Main/AttachedRepresentations.lean/18-New.HasHeckePolyAt.rightRegular_ofSplitPlace_scalar.md#frag-90909d7b) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`New.HasHeckePolyAt.isMonicOfDegree`](../../../GaloisRep/Main/Defs.lean/05-New.HasHeckePolyAt.isMonicOfDegree.md#frag-99170a14) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`partialHecke_zero_right`](../../../LocalGL/Iwahori/HeckeDegrees.lean/22-partialHecke_zero_right.md#frag-ec563144) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`New.Patching.chain_lemma`](../../../LocalGL/SphericalChainLemma.lean/17-New.Patching.chain_lemma.md#frag-5604a985) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Selmer.coeff_zero_mul_coeff_star`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/13-New.Selmer.coeff_zero_mul_coeff_star.md#frag-203afb89) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 <!-- /frag:links -->
 
 <a id="frag-24d42bd7"></a>

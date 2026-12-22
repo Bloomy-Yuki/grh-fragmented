@@ -39,27 +39,27 @@ content_hash: 1375a73d4d4b
 - [`RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a)
 
 **Used by:**
-- [`riemannForm_self`, `riemannForm_pullForm`, `riemannForm_swap`](12-differentiable_thetaShift-and-4-more.md#frag-12634edc)
-- [`New.isAppellHumbert_of_double_eq`](../../Uniformisation/AppellHumbert.lean/09-New.isAppellHumbert_of_double_eq.md#frag-1c582f03) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
-- [`ThetaTori.canonicalMultiplier`](../DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`riemannForm_def`](08-riemannForm_def.md#frag-fc5d4edb)
+- [`IsPosRiemann`](10-IsPosRiemann-and-2-more.md#frag-98ceb4fc)
+- [`riemannForm_pullForm`, `riemannForm_swap`, `riemannForm_self`](12-differentiable_thetaShift-and-4-more.md#frag-474ed8ca)
 - [`isPosRiemann_of_re_pos`](14-thetaShift_zero-and-4-more.md#frag-405e150d)
+- [`ThetaTori.canonicalMultiplier`](../DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`New.isAppellHumbert_of_double_eq`](../../Uniformisation/AppellHumbert.lean/09-New.isAppellHumbert_of_double_eq.md#frag-1c582f03) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
 - [`ThetaTori.PeriodMap.multiplier_eq_of_pullback`](../../Uniformisation/TorusModel.lean/03-ThetaTori.PeriodMap.multiplier_eq_of_pullback.md#frag-5ed9e800) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFamily`](../../Uniformisation/TorusModel.lean/04-ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFam.md#frag-93e680ef) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`IsPosRiemann`](10-IsPosRiemann-and-2-more.md#frag-98ceb4fc)
-- [`exists_isIsogenyOfMatrix`](../../Uniformisation/TorusModel.lean/18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`exists_matrix_of_hom`](../../Uniformisation/TorusModel.lean/15-exists_matrix_of_hom.md#frag-d5c0d4d5) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`exists_isIsogenyOfMatrix`](../../Uniformisation/TorusModel.lean/18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`semichar_finiteImage`](../../../Weil/Construction/ThetaJets.lean/14-semichar_finiteImage.md#frag-f56c6df1) · `src/Lib/Weil/Construction/ThetaJets.lean`
-- [`riemannForm_def`](08-riemannForm_def.md#frag-fc5d4edb)
-- [`mem_lagrangian_of_bicharacter_sq`](../../ThetaModuli/PELThetaTori.lean/40-mem_lagrangian_of_bicharacter_sq.md#frag-05f11103) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`bicharacter_neg_eq_swap`](../../ThetaModuli/PELThetaTori.lean/39-bicharacter_neg_eq_swap.md#frag-119bc2f7) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`valuation_multiplier_mul_bicharacter_eq_one`](../../ThetaModuli/PELThetaTori.lean/52-valuation_multiplier_mul_bicharacter_eq_one.md#frag-13176866) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`riemannPhase_rescaledBeta_eq`](../../ThetaModuli/PELThetaTori.lean/37-riemannPhase_rescaledBeta_eq.md#frag-16ce328f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`IsAppellHumbert.thetaShift_comm`](21-IsAppellHumbert.thetaShift_comm.md#frag-1e61473b)
 - [`twistedTranslate_comp_mem`](../../../CM/Sigma/ThetaSections.lean/49-twistedTranslate_comp_mem.md#frag-47847633) · `src/Lib/CM/Sigma/ThetaSections.lean`
-- [`IsAppellHumbert.normalizedShift_normalizedShift`](../DimensionFormula.lean/31-IsAppellHumbert.normalizedShift_normalizedShift.md#frag-7c891f16) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
-- [`IsAppellHumbert.thetaShift_mem`](28-IsAppellHumbert.thetaShift_mem.md#frag-94b20bff)
-- [`bicharacter`](../../ThetaModuli/PELThetaTori.lean/38-bicharacter.md#frag-a492f247) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`IsAppellHumbert.mul_riemannPhase`](20-IsAppellHumbert.mul_riemannPhase.md#frag-db6d9d2b)
+- [`IsAppellHumbert.thetaShift_comm`](21-IsAppellHumbert.thetaShift_comm.md#frag-1e61473b)
+- [`IsAppellHumbert.thetaShift_mem`](28-IsAppellHumbert.thetaShift_mem.md#frag-94b20bff)
+- [`IsAppellHumbert.normalizedShift_normalizedShift`](../DimensionFormula.lean/31-IsAppellHumbert.normalizedShift_normalizedShift.md#frag-7c891f16) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`riemannPhase_rescaledBeta_eq`](../../ThetaModuli/PELThetaTori.lean/37-riemannPhase_rescaledBeta_eq.md#frag-16ce328f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`bicharacter`](../../ThetaModuli/PELThetaTori.lean/38-bicharacter.md#frag-a492f247) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`bicharacter_neg_eq_swap`](../../ThetaModuli/PELThetaTori.lean/39-bicharacter_neg_eq_swap.md#frag-119bc2f7) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`mem_lagrangian_of_bicharacter_sq`](../../ThetaModuli/PELThetaTori.lean/40-mem_lagrangian_of_bicharacter_sq.md#frag-05f11103) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`valuation_multiplier_mul_bicharacter_eq_one`](../../ThetaModuli/PELThetaTori.lean/52-valuation_multiplier_mul_bicharacter_eq_one.md#frag-13176866) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 <!-- /frag:links -->
 
 <a id="frag-ea322f21"></a>

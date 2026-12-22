@@ -38,27 +38,27 @@ content_hash: f3e20098a61e
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`card_mem_signedClasses`](../TraceComparison.lean/18-card_mem_signedClasses.md#frag-018310f6) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`frameClass_mem_signedClasses_iff`](../TraceComparison.lean/15-frameClass_mem_signedClasses_iff.md#frag-25d0b06e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`HasSignType`](05-HasSignType.md#frag-2d7d2901)
-- [`card_perm_posDef`](../TraceComparison.lean/17-card_perm_posDef.md#frag-40259987) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`exists_geometricSide_singleton_eq`](../TraceComparison.lean/20-exists_geometricSide_singleton_eq.md#frag-49b5034f) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`isEllipticSimilitude_mul_aeval_iff`](10-isEllipticSimilitude_mul_aeval_iff.md#frag-5e7eca2d)
-- [`posDef_mul_interpolate_iff`](08-posDef_mul_interpolate_iff.md#frag-65d06041)
-- [`isEllipticSimilitude_of_norm_eq_one`](../TraceComparison.lean/06-isEllipticSimilitude_of_norm_eq_one.md#frag-6cb413c1) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`IsEllipticSimilitude.root_mul_star`](09-IsEllipticSimilitude.root_mul_star.md#frag-767372aa)
-- [`exists_aeval_hasSignType_mul_iff`](15-exists_aeval_hasSignType_mul_iff.md#frag-93da2ab3)
-- [`gram_aeval_eq_map_mul_aeval`](14-gram_aeval_eq_map_mul_aeval.md#frag-9e2f81a0)
-- [`exists_coprime_sign_dvd_norm_sub`](13-exists_coprime_sign_dvd_norm_sub.md#frag-e635c9cb)
 - [`exists_eigenbasis_diag_form`](06-exists_eigenbasis_diag_form.md#frag-e91487de)
 - [`mul_aeval_eq_conjTranspose_mul`](07-mul_aeval_eq_conjTranspose_mul.md#frag-f5cdac85)
+- [`posDef_mul_interpolate_iff`](08-posDef_mul_interpolate_iff.md#frag-65d06041)
+- [`IsEllipticSimilitude.root_mul_star`](09-IsEllipticSimilitude.root_mul_star.md#frag-767372aa)
+- [`isEllipticSimilitude_mul_aeval_iff`](10-isEllipticSimilitude_mul_aeval_iff.md#frag-5e7eca2d)
+- [`exists_coprime_sign_dvd_norm_sub`](13-exists_coprime_sign_dvd_norm_sub.md#frag-e635c9cb)
+- [`gram_aeval_eq_map_mul_aeval`](14-gram_aeval_eq_map_mul_aeval.md#frag-9e2f81a0)
+- [`exists_aeval_hasSignType_mul_iff`](15-exists_aeval_hasSignType_mul_iff.md#frag-93da2ab3)
+- [`isEllipticSimilitude_of_norm_eq_one`](../TraceComparison.lean/06-isEllipticSimilitude_of_norm_eq_one.md#frag-6cb413c1) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`frameClass_mem_signedClasses_iff`](../TraceComparison.lean/15-frameClass_mem_signedClasses_iff.md#frag-25d0b06e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`card_perm_posDef`](../TraceComparison.lean/17-card_perm_posDef.md#frag-40259987) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`card_mem_signedClasses`](../TraceComparison.lean/18-card_mem_signedClasses.md#frag-018310f6) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`exists_geometricSide_singleton_eq`](../TraceComparison.lean/20-exists_geometricSide_singleton_eq.md#frag-49b5034f) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 <!-- /frag:links -->
 
 <a id="frag-0f95bc1d"></a>
 ## 1 · `IsEllipticSimilitude` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ebddb589c759 noted=ebddb589c759 -->

@@ -37,15 +37,16 @@ content_hash: a18161983e36
 
 **Depends on:**
 - [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Adelic/Hecke/ClassSums.lean`](../../../Adelic/Hecke/ClassSums.lean/README.md)
+- [`src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`](../ShapiroCorestriction.lean/README.md)
+- [`src/Lib/ClassField/Places/LocalFields.lean`](../../Places/LocalFields.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-b73dddff"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8b6f3534895f noted=8b6f3534895f -->
@@ -58,10 +59,7 @@ import Lib.ClassField.Places.LocalFields
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-8ba5fd05"></a>

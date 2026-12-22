@@ -66,13 +66,13 @@ content_hash: aaaca5b8b4b8
 - [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
-- [`exists_splitPlaces_frob_mem_coset`](../../GreenbergWiles/SelmerRelations.lean/07-exists_splitPlaces_frob_mem_coset.md#frag-187538c7) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
-- [`exists_isFrob_notMem`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/18-exists_isFrob_notMem.md#frag-1d948bde) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`New.Selmer.exists_isAuxPrimeDataAt`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/10-New.Selmer.exists_isAuxPrimeDataAt.md#frag-32714a6c) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`exists_add_two_primes`](../../GreenbergWiles/RelationsModL.lean/06-exists_add_two_primes.md#frag-436a7b58) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`exists_splitPlaces_frob_mem_coset`](../../GreenbergWiles/SelmerRelations.lean/07-exists_splitPlaces_frob_mem_coset.md#frag-187538c7) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
 - [`grunwald`](../../Grunwald.lean/05-grunwald.md#frag-6589ee0b) · `src/Lib/ClassField/Grunwald.lean`
+- [`exists_isFrob_notMem`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/18-exists_isFrob_notMem.md#frag-1d948bde) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`dense_of_mostFrobenii`](../../../GaloisRep/Main/Defs.lean/12-dense_of_mostFrobenii.md#frag-b0594a68) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`New.GaloisRep.exists_attached_of_open_subgroups`](../../../GaloisRep/Main/OddRank.lean/14-New.GaloisRep.exists_attached_of_open_subgroups.md#frag-f6b87e97) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`New.Selmer.exists_isAuxPrimeDataAt`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/10-New.Selmer.exists_isAuxPrimeDataAt.md#frag-32714a6c) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-4ac437f3"></a>

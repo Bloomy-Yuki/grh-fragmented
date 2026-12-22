@@ -46,20 +46,20 @@ content_hash: b77e6eac61f1
 - [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 
 **Used by:**
-- [`New.Selmer.exists_isPrimeTriangle`](../TrianglePrimes.lean/23-New.Selmer.exists_isPrimeTriangle.md#frag-3e76d8f5) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`relLength_torsionBy_le_length_shaOdd`](../TateTwistCocycles.lean/05-relLength_torsionBy_le_length_shaOdd.md#frag-50f0f291) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
 - [`exists_taylorWilesPlaces_hasRootChain`](../DenominatorBound.lean/11-exists_taylorWilesPlaces_hasRootChain.md#frag-8759a1a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`ribet_columns`](../RibetElement.lean/10-ribet_columns.md#frag-9d81e9ad) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`hasTriangleCost_of_isCharacterCocycle`](../TraceRelations.lean/23-hasTriangleCost_of_isCharacterCocycle.md#frag-c035f6ef) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`exists_isCommonRibetElement_ellVal_le`](../DenominatorBound.lean/16-exists_isCommonRibetElement_ellVal_le.md#frag-d464fe9a) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`ribet_columns`](../RibetElement.lean/10-ribet_columns.md#frag-9d81e9ad) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`relLength_torsionBy_le_length_shaOdd`](../TateTwistCocycles.lean/05-relLength_torsionBy_le_length_shaOdd.md#frag-50f0f291) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
 - [`hasTriangleCost_tateTwist`](../TateTwistCocycles.lean/06-hasTriangleCost_tateTwist.md#frag-fcbb6495) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
+- [`hasTriangleCost_of_isCharacterCocycle`](../TraceRelations.lean/23-hasTriangleCost_of_isCharacterCocycle.md#frag-c035f6ef) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`New.Selmer.exists_isPrimeTriangle`](../TrianglePrimes.lean/23-New.Selmer.exists_isPrimeTriangle.md#frag-3e76d8f5) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-0b8a985b"></a>
 ## 1 · `IsPrimeTriangle` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0483e80f0643 noted=0483e80f0643 -->

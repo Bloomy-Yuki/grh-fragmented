@@ -48,10 +48,10 @@ content_hash: 04ddb6066c1e
 - [`kroneckerPi`](../../../../Lib/General/Groups/BesselGroups.lean/03-kroneckerPi.md#frag-73849197) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`polyAction_map_monomial`](../Edges.lean/15-polyAction_map_monomial.md#frag-15b7bc91) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 - [`FrobeniusCycle.polyAction_powerPacking`](../DefectCount.lean/15-FrobeniusCycle.polyAction_powerPacking.md#frag-6962b26b) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
-- [`pow_add_dvd_of_le_defect`](../Edges.lean/38-pow_add_dvd_of_le_defect.md#frag-cbd65938) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 - [`map_polyOfCoeffs_mem_pow_of_mem_deepForms`](../Depth.lean/09-map_polyOfCoeffs_mem_pow_of_mem_deepForms.md#frag-d21d9220) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
+- [`polyAction_map_monomial`](../Edges.lean/15-polyAction_map_monomial.md#frag-15b7bc91) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`pow_add_dvd_of_le_defect`](../Edges.lean/38-pow_add_dvd_of_le_defect.md#frag-cbd65938) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 <!-- /frag:links -->
 
 <a id="frag-a8c6971c"></a>

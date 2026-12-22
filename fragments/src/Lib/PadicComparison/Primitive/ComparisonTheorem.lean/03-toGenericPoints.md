@@ -46,16 +46,16 @@ content_hash: 6096ede7aed9
 - [`mapGeneric_algebraMap`](../../HodgeTate/GenericFibre.lean/17-mapGeneric_algebraMap.md#frag-e5094e88) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 
 **Used by:**
-- [`finite_and_primitive_comparison`](09-finite_and_primitive_comparison.md#frag-29b3fccd)
 - [`exists_period_map`](../../HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 - [`New.Variety.exists_hasHodgeTateWeight`](../../HodgeTate/PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-f01d5b29) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`finite_and_primitive_comparison`](09-finite_and_primitive_comparison.md#frag-29b3fccd)
 <!-- /frag:links -->
 
 <a id="frag-a6f624b9"></a>
 ## 1 · `toGenericPoints` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=20114a6aab6b noted=20114a6aab6b -->

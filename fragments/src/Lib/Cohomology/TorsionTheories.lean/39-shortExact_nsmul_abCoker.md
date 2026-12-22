@@ -41,17 +41,17 @@ content_hash: 1f5eeeb8786c
 - [`shortExact_of_app`](../Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`isFiniteLerayHirsch_of_retract`](../../PadicComparison/Duality/LineIntegration.lean/28-isFiniteLerayHirsch_of_retract.md#frag-4c88847d) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`isFiniteLerayHirsch_principal_open`](../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-5823de57) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`TorsionCoeff.pullbackAlong_abCoker_pi_surjective`](40-TorsionCoeff.pullbackAlong_abCoker_pi_surjective.md#frag-60b99052)
+- [`isFiniteLerayHirsch_principal_open`](../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-5823de57) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`atSectionMod`](../../PadicComparison/Duality/LineIntegration.lean/02-projLinePow.component-and-3-more.md#frag-a16b7205) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`isFiniteLerayHirsch_of_retract`](../../PadicComparison/Duality/LineIntegration.lean/28-isFiniteLerayHirsch_of_retract.md#frag-4c88847d) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-6a465f92"></a>
 ## 1 · `shortExact_nsmul_abCoker` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0e806af860ba noted=0e806af860ba -->

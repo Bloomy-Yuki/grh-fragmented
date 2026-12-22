@@ -43,11 +43,11 @@ content_hash: 0515582e46b4
 - [`freeAb`, `reprBy`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`IsCharted`](58-IsCharted.md#frag-38af2cd7)
+- [`kunneth`](../../../Cohomology/Hodge/Kunneth.lean/07-kunneth.md#frag-f5f3b829) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
 - [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](../../../Cohomology/SmoothBaseChange.lean/04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-6a6e66e1) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [`HasAtlas.exists_isCharting`](55-HasAtlas.exists_isCharting.md#frag-924b9167)
+- [`IsCharted`](58-IsCharted.md#frag-38af2cd7)
 - [`hasFlatBaseChange_freeAb_pdReduction_of_isCharting`](../../../PadicComparison/Crystalline/ComparisonMap.lean/27-hasFlatBaseChange_freeAb_pdReduction_of_isCharting.md#frag-f4e7fada) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`kunneth`](../../../Cohomology/Hodge/Kunneth.lean/07-kunneth.md#frag-f5f3b829) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
 - [`span_range_crysComparison_pull_eq_top`](../../../PadicComparison/Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-f7600505) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 0515582e46b4
 ## 1 · `IsCharting` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=15620dc8820c noted=15620dc8820c -->

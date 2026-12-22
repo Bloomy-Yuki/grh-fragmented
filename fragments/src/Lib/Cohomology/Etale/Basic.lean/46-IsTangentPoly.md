@@ -40,20 +40,20 @@ content_hash: d2ab791f526d
 - [`SqZeroExt.fst`](45-SqZeroExt.fst-and-2-more.md#frag-07f7c8cb)
 
 **Used by:**
+- [`IsNullFamily`](47-IsNullFamily.md#frag-f810b75b)
+- [`IsTangentPoly.hasJacobianRatio_eval_div`](../../Hodge/FixedPointFormula.lean/09-IsTangentPoly.hasJacobianRatio_eval_div.md#frag-d2e44dac) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`IsTangentPoly.constIfCoincident`](../../Hodge/FixedPointFormula.lean/10-IsTangentPoly.constIfCoincident.md#frag-1cfdb955) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`New.Variety.ellAdicCohom.woods_hole`](../../WoodsHole.lean/05-New.Variety.ellAdicCohom.woods_hole.md#frag-9c0cde14) · `src/Lib/Cohomology/WoodsHole.lean`
-- [`Model.isTangentPoly_localTerm`](../../../Shimura/Transfer/Lefschetz.lean/23-Model.isTangentPoly_localTerm.md#frag-b9ce5ccf) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`IsTangentPoly.hasJacobianRatio_eval_div`](../../Hodge/FixedPointFormula.lean/09-IsTangentPoly.hasJacobianRatio_eval_div.md#frag-d2e44dac) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../../../Shimura/IntegralModel/TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-e7f4a83c) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`IsNullFamily`](47-IsNullFamily.md#frag-f810b75b)
 - [`New.Variety.Model`](../../../Shimura/HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../../../Shimura/IntegralModel/TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-e7f4a83c) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`Model.isTangentPoly_localTerm`](../../../Shimura/Transfer/Lefschetz.lean/23-Model.isTangentPoly_localTerm.md#frag-b9ce5ccf) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 <!-- /frag:links -->
 
 <a id="frag-39b5e7c5"></a>
 ## 1 · `IsTangentPoly` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5c6ba437a9ab noted=5c6ba437a9ab -->

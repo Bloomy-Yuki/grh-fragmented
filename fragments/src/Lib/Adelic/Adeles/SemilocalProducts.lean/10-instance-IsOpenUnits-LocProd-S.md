@@ -45,7 +45,7 @@ content_hash: cb36fc81d1c1
 ## 1 · `instance : IsOpenUnits (LocProd S)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=11962d28da4c noted=11962d28da4c -->

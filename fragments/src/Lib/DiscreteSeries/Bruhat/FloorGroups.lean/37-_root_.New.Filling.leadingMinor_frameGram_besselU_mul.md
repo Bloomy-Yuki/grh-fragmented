@@ -42,20 +42,20 @@ content_hash: b067e2a4a295
 - [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5)
 
 **Used by:**
-- [`enorm_amplitudeSum_le_orbitBound`](../../../../New/Spanning/RemainingTerms/Size.lean/20-enorm_amplitudeSum_le_orbitBound.md#frag-2bb56b08) · `src/New/Spanning/RemainingTerms/Size.lean`
-- [`Filling.isStable_hasCellRank`](../../../../New/Spanning/Unfolding/Link.lean/13-Filling.isStable_hasCellRank.md#frag-75548864) · `src/New/Spanning/Unfolding/Link.lean`
-- [`big_cell_factors_mem_intGL`](../BigCell.lean/16-big_cell_factors_mem_intGL.md#frag-7ffd444f) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`exists_integral_big_cell_decomp`](../BigCell.lean/11-exists_integral_big_cell_decomp.md#frag-81376ec7) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
-- [`entry_mem_entrySet`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/07-entry_mem_entrySet.md#frag-92dd8d29) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`big_cell_factors_mem_intGL`](../BigCell.lean/16-big_cell_factors_mem_intGL.md#frag-7ffd444f) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`leadingMinor_mem_boundedNonzeroIntegers`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/06-leadingMinor_mem_boundedNonzeroIntegers.md#frag-c2d06db3) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`entry_mem_entrySet`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/07-entry_mem_entrySet.md#frag-92dd8d29) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`enorm_amplitudeSum_le_orbitBound`](../../../../New/Spanning/RemainingTerms/Size.lean/20-enorm_amplitudeSum_le_orbitBound.md#frag-2bb56b08) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`Filling.frameDisc_frameGram_inv_mul_mul_of_mem_besselU`](../../../../New/Spanning/Unfolding/Link.lean/12-Filling.frameDisc_frameGram_inv_mul_mul_of_mem_besselU.md#frag-d60cdac2) · `src/New/Spanning/Unfolding/Link.lean`
+- [`Filling.isStable_hasCellRank`](../../../../New/Spanning/Unfolding/Link.lean/13-Filling.isStable_hasCellRank.md#frag-75548864) · `src/New/Spanning/Unfolding/Link.lean`
 <!-- /frag:links -->
 
 <a id="frag-e0c8a09c"></a>
 ## 1 · `_root_.New.Filling.leadingMinor_frameGram_besselU_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d3be4df6ec5 noted=8d3be4df6ec5 -->

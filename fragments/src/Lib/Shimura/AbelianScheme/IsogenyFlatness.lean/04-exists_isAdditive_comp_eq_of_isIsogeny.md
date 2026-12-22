@@ -47,9 +47,9 @@ content_hash: 5e7e9cf29c29
 - [`New.Variety.exists_hom_of_rel`](../../../General/Geometry/PointsOfProperSchemes.lean/17-New.Variety.exists_hom_of_rel.md#frag-90a2f258) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
 
 **Used by:**
-- [`exists_isAdditive_schemeMap_comp_eq_smul`](../../Deformation/TangentBound.lean/09-exists_isAdditive_schemeMap_comp_eq_smul.md#frag-13a959fb) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`exists_factor_of_conj_pow_smul_factors`](../../CongruenceRelation/HeckeNeighbours.lean/20-exists_factor_of_conj_pow_smul_factors.md#frag-c47a779e) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`IsTwistedReduction.exists_comp_eq_smul`](../../CongruenceRelation/HeckeNeighbours.lean/29-IsTwistedReduction.exists_comp_eq_smul.md#frag-e1db40fb) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`exists_isAdditive_schemeMap_comp_eq_smul`](../../Deformation/TangentBound.lean/09-exists_isAdditive_schemeMap_comp_eq_smul.md#frag-13a959fb) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-ba9f42bf"></a>

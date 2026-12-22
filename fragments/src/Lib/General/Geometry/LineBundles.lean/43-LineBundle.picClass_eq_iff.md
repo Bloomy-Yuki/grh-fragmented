@@ -40,25 +40,25 @@ content_hash: c74a3fe1c378
 - [`IsIsomorphic`](07-PointFn.pull-and-8-more.md#frag-fa2a2844)
 
 **Used by:**
-- [`New.Uniformisation.appell_humbert`](../../../Shimura/Uniformisation/AppellHumbert.lean/12-New.Uniformisation.appell_humbert.md#frag-0d50acca) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
-- [`LineBundle.exists_isFrame_of_picClass_eq_zero`](47-LineBundle.picClass_mul-and-3-more.md#frag-26029812)
-- [`LineBundle.picClass_mul_inv`](45-LineBundle.picClass_mul_assoc-and-3-more.md#frag-734c39f9)
-- [`IsSectionLift.picClass_eq`](../../../Shimura/ThetaGroup.lean/06-H0_smul-and-1-more.md#frag-79ab0ea9) · `src/Lib/Shimura/ThetaGroup.lean`
-- [`ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFamily`](../../../Shimura/Uniformisation/TorusModel.lean/04-ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFam.md#frag-93e680ef) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`exists_isSectionLift`](../../../Shimura/ThetaGroup.lean/09-exists_isSectionLift.md#frag-9a36d89e) · `src/Lib/Shimura/ThetaGroup.lean`
-- [`exists_section_of_hasThetaCoords`](../../../Shimura/ArcExtension.lean/20-exists_section_of_hasThetaCoords.md#frag-9b02c241) · `src/Lib/Shimura/ArcExtension.lean`
-- [`multiplier_eq_canonicalMultiplier`](../../../Shimura/Uniformisation/TorusModel.lean/13-multiplier_eq_canonicalMultiplier.md#frag-c50f7b37) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`picClass_eq_of_isHomogeneousCoords`](../ProjectiveSpace.lean/33-picClass_eq_of_isHomogeneousCoords.md#frag-c84ac523) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
-- [`exists_matrix_of_hom`](../../../Shimura/Uniformisation/TorusModel.lean/15-exists_matrix_of_hom.md#frag-d5c0d4d5) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`LineBundle.picClass_eq_of_le`](44-LineBundle.picClass_eq_of_le.md#frag-ee282a1c)
+- [`LineBundle.picClass_mul_inv`](45-LineBundle.picClass_mul_assoc-and-3-more.md#frag-734c39f9)
+- [`LineBundle.exists_isFrame_of_picClass_eq_zero`](47-LineBundle.picClass_mul-and-3-more.md#frag-26029812)
+- [`picClass_eq_of_isHomogeneousCoords`](../ProjectiveSpace.lean/33-picClass_eq_of_isHomogeneousCoords.md#frag-c84ac523) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`New.Variety.eq_pull_zero_section`](../../../Shimura/AbelianScheme/Pairings.lean/15-New.Variety.eq_pull_zero_section.md#frag-f85fcc18) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`exists_section_of_hasThetaCoords`](../../../Shimura/ArcExtension.lean/20-exists_section_of_hasThetaCoords.md#frag-9b02c241) · `src/Lib/Shimura/ArcExtension.lean`
+- [`IsSectionLift.picClass_eq`](../../../Shimura/ThetaGroup.lean/06-H0_smul-and-1-more.md#frag-79ab0ea9) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`exists_isSectionLift`](../../../Shimura/ThetaGroup.lean/09-exists_isSectionLift.md#frag-9a36d89e) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`New.Uniformisation.appell_humbert`](../../../Shimura/Uniformisation/AppellHumbert.lean/12-New.Uniformisation.appell_humbert.md#frag-0d50acca) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
+- [`ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFamily`](../../../Shimura/Uniformisation/TorusModel.lean/04-ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFam.md#frag-93e680ef) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`multiplier_eq_canonicalMultiplier`](../../../Shimura/Uniformisation/TorusModel.lean/13-multiplier_eq_canonicalMultiplier.md#frag-c50f7b37) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`exists_matrix_of_hom`](../../../Shimura/Uniformisation/TorusModel.lean/15-exists_matrix_of_hom.md#frag-d5c0d4d5) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-007ac90a"></a>
 ## 1 · `LineBundle.picClass_eq_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=de33704f5fc6 noted=de33704f5fc6 -->

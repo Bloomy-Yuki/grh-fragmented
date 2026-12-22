@@ -47,17 +47,17 @@ content_hash: d09da91faf6f
 - [`unitaryLevel_open_compact`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/10-unitaryLevel_open_compact.md#frag-36a33136) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 
 **Used by:**
-- [`inv_two_pow_le_groupMeasure`](../FiniteDepth.lean/02-inv_two_pow_le_groupMeasure.md#frag-19b32e1d) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`isCut_besselVector`](23-isCut_besselVector.md#frag-4c4ceacc)
-- [`exists_mem_boxSet_hasMatrixSize_of_inner_ne_zero`](../FiniteDepth.lean/07-exists_mem_boxSet_hasMatrixSize_of_inner_ne_zero.md#frag-4c94eb19) · `src/New/Spanning/Frames/FiniteDepth.lean`
-- [`stableProducts_subset`](../FiniteDepth.lean/04-stableProducts_subset.md#frag-66cf90b9) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`lintegral_inner_besselVector_sq_mul_le`](31-lintegral_inner_besselVector_sq_mul_le.md#frag-ca4cca1b)
+- [`inv_two_pow_le_groupMeasure`](../FiniteDepth.lean/02-inv_two_pow_le_groupMeasure.md#frag-19b32e1d) · `src/New/Spanning/Frames/FiniteDepth.lean`
+- [`stableProducts_subset`](../FiniteDepth.lean/04-stableProducts_subset.md#frag-66cf90b9) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`exists_unit_mem_stableProducts`](../FiniteDepth.lean/06-exists_unit_mem_stableProducts.md#frag-f5419c37) · `src/New/Spanning/Frames/FiniteDepth.lean`
-- [`setLIntegral_congruenceSubgroup_integral_sq`](22-setLIntegral_congruenceSubgroup_integral_sq.md#frag-5d8c8918)
-- [`IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besselVector_apply`](../../MainTerm/KloostermanSum.lean/07-IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besse.md#frag-830c6ffa) · `src/New/Spanning/MainTerm/KloostermanSum.lean`
-- [`enorm_integral_extendedBesselChar_eq_enorm_mul`](33-enorm_integral_extendedBesselChar_eq_enorm_mul.md#frag-d6be706f)
+- [`exists_mem_boxSet_hasMatrixSize_of_inner_ne_zero`](../FiniteDepth.lean/07-exists_mem_boxSet_hasMatrixSize_of_inner_ne_zero.md#frag-4c94eb19) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`massRatio_ne_zero_and_ne_top`](21-massRatio_ne_zero_and_ne_top.md#frag-e66d2b5e)
+- [`setLIntegral_congruenceSubgroup_integral_sq`](22-setLIntegral_congruenceSubgroup_integral_sq.md#frag-5d8c8918)
 - [`pairingNormSq_mul_le_massRatio`](32-pairingNormSq_mul_le_massRatio.md#frag-ecd76509)
+- [`enorm_integral_extendedBesselChar_eq_enorm_mul`](33-enorm_integral_extendedBesselChar_eq_enorm_mul.md#frag-d6be706f)
+- [`IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besselVector_apply`](../../MainTerm/KloostermanSum.lean/07-IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besse.md#frag-830c6ffa) · `src/New/Spanning/MainTerm/KloostermanSum.lean`
 <!-- /frag:links -->
 
 <a id="frag-09db5dc5"></a>

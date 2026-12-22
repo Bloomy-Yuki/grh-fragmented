@@ -38,10 +38,10 @@ content_hash: "565780630977"
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`isRiemannTuple_paddingTuple`](../../ThetaModuli/FamilyFromPoints.lean/13-isRiemannTuple_paddingTuple.md#frag-c9d3db4e) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`isRiemannTuple_paddingTuple_one_zero`](../../ThetaModuli/FamilyFromPoints.lean/14-isRiemannTuple_paddingTuple_one_zero.md#frag-c28aa702) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`paddingTuple_inl`](../../ThetaModuli/FamilyFromPoints.lean/19-paddingTuple_inl.md#frag-8706b5e0) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.exists_add_and_intAction`](../../ThetaModuli/FamilyFromPoints.lean/20-Variety.exists_add_and_intAction.md#frag-9548c720) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`isRiemannTuple_paddingTuple_one_zero`](../../ThetaModuli/FamilyFromPoints.lean/14-isRiemannTuple_paddingTuple_one_zero.md#frag-c28aa702) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`isRiemannTuple_paddingTuple`](../../ThetaModuli/FamilyFromPoints.lean/13-isRiemannTuple_paddingTuple.md#frag-c9d3db4e) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.hasClassLaws_picClass`](../../ThetaModuli/FamilyFromPoints.lean/21-Variety.hasClassLaws_picClass.md#frag-fdd7598a) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: "565780630977"
 ## 1 · `_root_.New.paddingTuple` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7f00d7ab3b67 noted=7f00d7ab3b67 -->

@@ -41,15 +41,15 @@ content_hash: c208a7f29c2d
 - [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`exists_isPullbackVia`](08-exists_isPullbackVia.md#frag-12eabcc8)
 - [`IsSectionLift`](03-IsSectionLift-and-2-more.md#frag-8dead5ab)
+- [`exists_isPullbackVia`](08-exists_isPullbackVia.md#frag-12eabcc8)
 <!-- /frag:links -->
 
 <a id="frag-9b960a77"></a>
 ## 1 · `IsPullbackVia` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=acfbc5af6ae1 noted=acfbc5af6ae1 -->

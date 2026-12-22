@@ -50,7 +50,7 @@ content_hash: fed0918e33df
 ## 1 · `eq_of_polarisationForm_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52199ee77c5d noted=52199ee77c5d -->

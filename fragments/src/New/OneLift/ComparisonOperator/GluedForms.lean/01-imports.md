@@ -40,15 +40,13 @@ content_hash: 3744d82ee047
 - [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`DividedSplitting`](../GluedLattices.lean/08-DividedSplitting.md#frag-85c0d5e6) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`DividedLattice`](../GluedLattices.lean/16-DividedLattice.md#frag-3ebcc43a) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
 
 <a id="frag-4e3f0031"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=020918afd6d3 noted=020918afd6d3 -->
@@ -59,10 +57,7 @@ import New.OneLift.ComparisonOperator.GluedLattices
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-2c454003"></a>

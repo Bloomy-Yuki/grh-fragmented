@@ -47,7 +47,7 @@ content_hash: 2c60db41f9f5
 ## 1 · `normNegOne_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a1f11f125e61 noted=a1f11f125e61 -->

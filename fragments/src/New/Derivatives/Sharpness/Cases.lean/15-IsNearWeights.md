@@ -41,23 +41,23 @@ content_hash: 5b82d48fd7f7
 - [`Φ`, `x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`leastValLE_twelve_localPrimeSumTotal_of_le`](30-leastValLE_twelve_localPrimeSumTotal_of_le.md#frag-0544b81d)
-- [`leastValLE_twelve_of_lt`](27-leastValLE_twelve_of_lt.md#frag-134648c8)
-- [`powerDegree_add_partnerDegree_le_of_isNearPair`](23-powerDegree_add_partnerDegree_le_of_isNearPair.md#frag-424e9000)
-- [`powerDegree_add_partnerDegree_le_of_k_lt`](25-powerDegree_add_partnerDegree_le_of_k_lt.md#frag-6d5f217b)
-- [`leastValLE_twelve`](31-leastValLE_twelve.md#frag-8bb41f83)
-- [`sum_padicValNat_factorial_le_add`](20-sum_padicValNat_factorial_le_add.md#frag-996f1fbb)
-- [`padicValNat_factorial_sub_min_le`](19-padicValNat_factorial_sub_min_le.md#frag-bf9e7965)
 - [`le_two_mul_b`](16-le_two_mul_b.md#frag-d748854d)
 - [`div_le_lossFactorCount`](17-div_le_lossFactorCount.md#frag-e793ca6a)
+- [`padicValNat_factorial_sub_min_le`](19-padicValNat_factorial_sub_min_le.md#frag-bf9e7965)
+- [`sum_padicValNat_factorial_le_add`](20-sum_padicValNat_factorial_le_add.md#frag-996f1fbb)
 - [`gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add`](21-gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add.md#frag-f84aa0b0)
+- [`powerDegree_add_partnerDegree_le_of_isNearPair`](23-powerDegree_add_partnerDegree_le_of_isNearPair.md#frag-424e9000)
+- [`powerDegree_add_partnerDegree_le_of_k_lt`](25-powerDegree_add_partnerDegree_le_of_k_lt.md#frag-6d5f217b)
+- [`leastValLE_twelve_of_lt`](27-leastValLE_twelve_of_lt.md#frag-134648c8)
+- [`leastValLE_twelve_localPrimeSumTotal_of_le`](30-leastValLE_twelve_localPrimeSumTotal_of_le.md#frag-0544b81d)
+- [`leastValLE_twelve`](31-leastValLE_twelve.md#frag-8bb41f83)
 <!-- /frag:links -->
 
 <a id="frag-64903fa4"></a>
 ## 1 · `IsNearWeights` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c16123e25246 noted=c16123e25246 -->

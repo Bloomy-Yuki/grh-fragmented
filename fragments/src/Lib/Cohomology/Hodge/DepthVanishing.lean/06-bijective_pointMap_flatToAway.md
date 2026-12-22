@@ -48,7 +48,7 @@ content_hash: 6168aa26f202
 ## 1 · `bijective_pointMap_flatToAway` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=66df0830beed noted=66df0830beed -->

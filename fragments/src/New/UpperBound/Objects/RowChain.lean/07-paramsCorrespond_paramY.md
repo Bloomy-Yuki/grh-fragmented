@@ -49,7 +49,7 @@ content_hash: 69fced71f20f
 ## 1 · `paramsCorrespond_paramY` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5ab28cbd4081 noted=5ab28cbd4081 -->

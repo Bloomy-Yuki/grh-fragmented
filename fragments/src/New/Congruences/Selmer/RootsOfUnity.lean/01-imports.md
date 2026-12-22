@@ -37,15 +37,14 @@ content_hash: d1dfb7b082cd
 
 **Depends on:**
 - [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/General/NumberTheory/GaussValuation.lean`](../../../../Lib/General/NumberTheory/GaussValuation.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-55188f2a"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=30d6d8b3cdfb noted=30d6d8b3cdfb -->
@@ -56,10 +55,7 @@ import Lib.General.NumberTheory.GaussValuation
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-6110c29a"></a>

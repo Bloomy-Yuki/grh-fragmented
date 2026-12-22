@@ -56,15 +56,15 @@ content_hash: eccae584e1a4
 - [`IsJointlyInvariant.sum_chain_eq_sum_kernelProduct`](../../Objects/LiftChains.lean/13-IsJointlyInvariant.sum_chain_eq_sum_kernelProduct.md#frag-a9ce0501) · `src/New/UpperBound/Objects/LiftChains.lean`
 
 **Used by:**
-- [`weylNormSq_restrictedChain_le`](../../Size/ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-0677f356) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 - [`gaugeLe_chainCombination`](08-gaugeLe_chainCombination.md#frag-5c7c4a60)
+- [`weylNormSq_restrictedChain_le`](../../Size/ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-0677f356) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-89b29738"></a>
 ## 1 · `chainCombination_eq_sum` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4b62dfeb802a noted=4b62dfeb802a -->

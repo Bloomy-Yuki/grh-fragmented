@@ -51,15 +51,15 @@ content_hash: 0547450aae35
 
 **Used by:**
 - [`exists_sum_choiceFn_eq_integral`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/15-exists_sum_choiceFn_eq_integral.md#frag-800893f4) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`mul_choiceFn_mem_rapidOfLevel`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/34-mul_choiceFn_mem_rapidOfLevel.md#frag-b0639740) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`integral_mul_sum_choiceFn_eq_zero`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/23-integral_mul_sum_choiceFn_eq_zero.md#frag-b1a9ee5b) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`mul_choiceFn_mem_rapidOfLevel`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/34-mul_choiceFn_mem_rapidOfLevel.md#frag-b0639740) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-5fc926cc"></a>
 ## 1 · `mul_modKernel_mem_rapidOfLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=49b74ef9f323 noted=49b74ef9f323 -->

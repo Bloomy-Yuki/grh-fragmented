@@ -35,16 +35,17 @@ content_hash: 977a3e87fa0d
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/IntegralModel/TowerExistence.lean` L2–48](../../../../../../src/Lib/Shimura/IntegralModel/TowerExistence.lean#L2-L48) · **File overview:** [TowerExistence.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Combinatorics.lean`](../../../General/Combinatorics.lean/README.md)
+- [`src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`](../../CongruenceRelation/HeckeNeighbours.lean/README.md)
+- [`src/Lib/Shimura/IntegralModel/BallImmersion.lean`](../BallImmersion.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-2587c852"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ea48b0c53e7b noted=ea48b0c53e7b -->
@@ -57,10 +58,7 @@ import Lib.Shimura.IntegralModel.BallImmersion
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-538e91a6"></a>

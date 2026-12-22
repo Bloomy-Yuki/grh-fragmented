@@ -42,7 +42,7 @@ content_hash: 639707dfbf02
 - [`diagGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`IsMarked.exists_eq_mul_neighborDiagonal_mul`](10-IsMarked.exists_eq_mul_neighborDiagonal_mul.md#frag-1ef9741a)
+- [`IsMarked.exists_eq_mul_neighborDiagonal_mul`](10-IsMarked.exists_eq_mul_neighborDiagonal_mul.md#frag-42e8e46d)
 - [`IsMarked.map_ofSplitPlaces_neighborDiagonal`](11-IsMarked.map_ofSplitPlaces_neighborDiagonal.md#frag-59cfbe59)
 - [`IsMarked.ω_ofSplitPlaces_mem_raises`](14-IsMarked.-_ofSplitPlaces_mem_raises.md#frag-f0c9b048)
 <!-- /frag:links -->
@@ -51,7 +51,7 @@ content_hash: 639707dfbf02
 ## 1 · `neighborDiagonal` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=83ae0c4e40b0 noted=83ae0c4e40b0 -->

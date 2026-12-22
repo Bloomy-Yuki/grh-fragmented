@@ -46,7 +46,7 @@ content_hash: d0ac960f2977
 ## 1 · `dvd_of_forall_dvd_mul_inv_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=174f763dab73 noted=174f763dab73 -->

@@ -61,7 +61,7 @@ content_hash: bb987663d87f
 ## 1 · `instance : D.filling.IsAdmissible` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=658717a2bb68 noted=658717a2bb68 -->

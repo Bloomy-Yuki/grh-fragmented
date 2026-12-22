@@ -48,7 +48,7 @@ content_hash: 71b764da6b3e
 ## 1 · `IsShortExact.card_eq_card_mul_card` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4843532559e0 noted=4843532559e0 -->

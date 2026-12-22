@@ -42,12 +42,12 @@ content_hash: c4de20b6de77
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IntegralPlace.exists_kernel_isDisintegration_le`](../../../SiegelWeil/OneVector/StandardQuadrics.lean/06-IntegralPlace.exists_kernel_isDisintegration_le.md#frag-249e0c6c) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
-- [`lintegral_contentIndex_pow_le`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/15-lintegral_contentIndex_pow_le.md#frag-50bc9609) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`modulus_le_volume`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/09-modulus_le_volume-and-1-more.md#frag-9c2cb9f2) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`lintegral_contentIndex_pow_le`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/15-lintegral_contentIndex_pow_le.md#frag-50bc9609) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`volume_latticeMultiple`](../../../SiegelWeil/OneVector/ResidueClasses.lean/05-isCompact_residueClass-and-3-more.md#frag-a6861810) · `src/Lib/SiegelWeil/OneVector/ResidueClasses.lean`
-- [`exists_ideal_depth_eq`](../../../../New/Spanning/Frames/FiniteDepth.lean/05-exists_ideal_depth_eq.md#frag-ac209348) · `src/New/Spanning/Frames/FiniteDepth.lean`
+- [`IntegralPlace.exists_kernel_isDisintegration_le`](../../../SiegelWeil/OneVector/StandardQuadrics.lean/06-IntegralPlace.exists_kernel_isDisintegration_le.md#frag-249e0c6c) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
 - [`HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChart`](../../../../New/Spanning/Frames/FiberMeasures.lean/18-HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChar.md#frag-b6a23de7) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`exists_ideal_depth_eq`](../../../../New/Spanning/Frames/FiniteDepth.lean/05-exists_ideal_depth_eq.md#frag-ac209348) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`exists_unit_mem_stableProducts`](../../../../New/Spanning/Frames/FiniteDepth.lean/06-exists_unit_mem_stableProducts.md#frag-f5419c37) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`hasDeepVector_of_mem_idealShell`](../../../../New/Spanning/Frames/FiniteShells.lean/05-hasDeepVector_of_mem_idealShell.md#frag-e4ada802) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`Place.plancherel_inequality`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/64-Place.plancherel_inequality.md#frag-60e8dc89) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`

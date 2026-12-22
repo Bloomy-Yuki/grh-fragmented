@@ -39,8 +39,8 @@ content_hash: 49471cf4fe46
 - [`splittable`](20-splittable.md#frag-1c1479e7)
 
 **Used by:**
-- [`casimir_dsCoeffSmooth`](36-casimir_dsCoeffSmooth.md#frag-64b20e12)
 - [`analyticOnNhd_splitCoeff`](28-analyticOnNhd_splitCoeff.md#frag-892c26ff)
+- [`casimir_dsCoeffSmooth`](36-casimir_dsCoeffSmooth.md#frag-64b20e12)
 <!-- /frag:links -->
 
 <a id="frag-6202d9dc"></a>

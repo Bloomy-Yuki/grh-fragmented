@@ -41,15 +41,15 @@ content_hash: 888cacc283d7
 - [`coe_embFin`](05-coe_embFin-and-1-more.md#frag-e9e9be6f)
 
 **Used by:**
-- [`integral_quotMeasure_eq_classSum`](../../Reduction/DefiniteClassSums.lean/12-integral_quotMeasure_eq_classSum.md#frag-5be3235c) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
 - [`ratEmbed_injective`](07-ratEmbed_injective.md#frag-d04b831c)
+- [`integral_quotMeasure_eq_classSum`](../../Reduction/DefiniteClassSums.lean/12-integral_quotMeasure_eq_classSum.md#frag-5be3235c) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-6416660c"></a>
 ## 1 · `fact_embFin_injective` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ccc04685f1b5 noted=ccc04685f1b5 -->

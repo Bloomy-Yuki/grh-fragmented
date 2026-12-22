@@ -43,16 +43,16 @@ content_hash: d1a09f558c0e
 
 **Used by:**
 - [`mem_span_rowSubst_unitary`](../Polarisation.lean/03-mem_span_rowSubst_unitary.md#frag-0d784ba8) · `src/Lib/GLn/SchurModule/Polarisation.lean`
+- [`New.toPoly_coeff_nablaBasis`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/34-New.toPoly_coeff_nablaBasis.md#frag-cf5ed071) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`New.HasWeightNormSqLe.mul`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/05-New.HasWeightNormSqLe.mul.md#frag-9872d393) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`integral_mul_sum_choiceFn_eq_zero`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/23-integral_mul_sum_choiceFn_eq_zero.md#frag-b1a9ee5b) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`New.toPoly_coeff_nablaBasis`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/34-New.toPoly_coeff_nablaBasis.md#frag-cf5ed071) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 <!-- /frag:links -->
 
 <a id="frag-882d28b3"></a>
 ## 1 · `range_toPoly` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ee3e68d11d8a noted=ee3e68d11d8a -->

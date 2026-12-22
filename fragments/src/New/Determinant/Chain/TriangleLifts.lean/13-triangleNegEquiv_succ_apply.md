@@ -49,7 +49,7 @@ content_hash: 7da4b74ac618
 ## 1 · `triangleNegEquiv_succ_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ca617928551e noted=ca617928551e -->

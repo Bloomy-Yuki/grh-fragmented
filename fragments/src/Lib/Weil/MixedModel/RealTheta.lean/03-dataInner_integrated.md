@@ -45,9 +45,9 @@ content_hash: 8f890d466f89
 - [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554) · `src/Lib/Weil/Fock/Basic.lean`
 
 **Used by:**
+- [`weilMatrixCoeff_integrated`](../../../SiegelWeil/RallisInner/SharpData.lean/05-weilMatrixCoeff_integrated.md#frag-f4f0f772) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`eq_zero_of_integrated_eq_zero`](04-eq_zero_of_integrated_eq_zero-and-2-more.md#frag-1130de61)
 - [`eq_of_integrated_zeroTerm_eq`](../Slices.lean/05-eq_of_integrated_zeroTerm_eq.md#frag-4c884f40) · `src/Lib/Weil/MixedModel/Slices.lean`
-- [`weilMatrixCoeff_integrated`](../../../SiegelWeil/RallisInner/SharpData.lean/05-weilMatrixCoeff_integrated.md#frag-f4f0f772) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`dataInner_traceChar`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/05-dataInner_traceChar.md#frag-ff0dd5aa) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 

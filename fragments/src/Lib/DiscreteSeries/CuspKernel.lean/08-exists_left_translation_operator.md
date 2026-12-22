@@ -46,7 +46,7 @@ content_hash: 51b3cbda91d7
 ## 1 · `exists_left_translation_operator` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b886381514ad noted=b886381514ad -->

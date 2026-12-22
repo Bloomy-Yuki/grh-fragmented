@@ -42,21 +42,21 @@ content_hash: d40e786c102b
 - [`pairTheta`](../Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`exists_star_leftSideSeries_eq_classSum`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/19-exists_star_leftSideSeries_eq_classSum.md#frag-0c81101f) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
-- [`normalizedDescent_productForm`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/09-normalizedDescent_productForm.md#frag-0d4a8729) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`weylGauge_modKernelBilin_stackedDetProdCoords_le_one`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/08-weylGauge_modKernelBilin_stackedDetProdCoords_le_one.md#frag-3f2b5931) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
-- [`modKernelBilin_stackedDetProdCoords_equivariant`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/06-modKernelBilin_stackedDetProdCoords_equivariant.md#frag-670d964c) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
-- [`exists_isIntegralAndSmall_leftSideSeries`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/20-exists_isIntegralAndSmall_leftSideSeries.md#frag-95532724) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
-- [`exists_linearMap_eq_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/20-exists_linearMap_eq_integral_modKernel.md#frag-c1fa40b6) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`stdClassSum_thirdExchangeKernel_productDatum`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/28-stdClassSum_thirdExchangeKernel_productDatum.md#frag-f51cc626) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`modKernelBilin_apply`](06-modKernelBilin_apply.md#frag-ff2c7a96)
+- [`exists_linearMap_eq_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/20-exists_linearMap_eq_integral_modKernel.md#frag-c1fa40b6) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`modKernelBilin_stackedDetProdCoords_equivariant`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/06-modKernelBilin_stackedDetProdCoords_equivariant.md#frag-a1fcebd2) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`weylGauge_modKernelBilin_stackedDetProdCoords_le_one`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/08-weylGauge_modKernelBilin_stackedDetProdCoords_le_one.md#frag-3f2b5931) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`exists_star_leftSideSeries_eq_classSum`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/19-exists_star_leftSideSeries_eq_classSum.md#frag-0c81101f) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`exists_isIntegralAndSmall_leftSideSeries`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/20-exists_isIntegralAndSmall_leftSideSeries.md#frag-95532724) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`normalizedDescent_productForm`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/09-normalizedDescent_productForm.md#frag-0d4a8729) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`stdClassSum_thirdExchangeKernel_productDatum`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/28-stdClassSum_thirdExchangeKernel_productDatum.md#frag-f51cc626) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-4f873c2d"></a>
 ## 1 · `modKernelBilin` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=62e226a6cc42 noted=62e226a6cc42 -->

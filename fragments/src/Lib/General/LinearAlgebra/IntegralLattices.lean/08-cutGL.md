@@ -38,31 +38,31 @@ content_hash: 016e5cf497bd
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`DividedLattice.exists_reducedInverse_eq`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/19-DividedLattice.exists_reducedInverse_eq.md#frag-0144ab0c) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
-- [`mem_inf_stabilizer_of_integral`](../../../GaloisRep/Main/ThetaLift.lean/03-mem_inf_stabilizer_of_integral.md#frag-04ed6ce7) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`New.Exchange.IsAutFunction.apply_eq_apply_one`](../../../SiegelWeil/Formula/StrongApproximation.lean/04-New.Exchange.IsAutFunction.apply_eq_apply_one.md#frag-0bee8a02) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
-- [`Exchange.detOn_preimage_star`](../../../Weil/DualPair/FiniteAction.lean/02-Exchange.detOn_preimage_star-and-4-more.md#frag-102b7bb6) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`detOn_apply`](../../../Weil/MixedModel/SchwartzBruhat.lean/06-detOn_apply.md#frag-184c09eb) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`map_evalAt_cutGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-44f44a92) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
-- [`omega_schrodingerOp_of_mem_supportedOn`](../../../Weil/MixedModel/NamedData.lean/24-omega_schrodingerOp_of_mem_supportedOn.md#frag-4ff65f26) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`exists_mem_maxCompact_actsOnFrame_and_eq_one`](../../../Adelic/Witt/IwasawaDecomposition.lean/22-exists_mem_maxCompact_actsOnFrame_and_eq_one.md#frag-dd11e5b2) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [`New.cocyclesSplit_and_isMatchingPair_of_congruence`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/10-New.cocyclesSplit_and_isMatchingPair_of_congruence.md#frag-8fae5c43) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`IsStep.isNormRoot_of_one_side`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/02-IsStep.isNormRoot_of_one_side.md#frag-b8438a78) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`mem_inf_stabilizer_of_integral`](../../../GaloisRep/Main/ThetaLift.lean/03-mem_inf_stabilizer_of_integral.md#frag-04ed6ce7) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
+- [`val_mul_cutGL_inv_mul`](09-val_mul_cutGL_inv_mul.md#frag-a2febb89)
 - [`U.cutAt`](10-U.cutAt.md#frag-614776c1)
 - [`New.IsValuationPair.directed_span_pivot`](11-New.IsValuationPair.directed_span_pivot.md#frag-65d7262f)
+- [`New.Exchange.IsAutFunction.apply_eq_apply_one`](../../../SiegelWeil/Formula/StrongApproximation.lean/04-New.Exchange.IsAutFunction.apply_eq_apply_one.md#frag-0bee8a02) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
 - [`adeleMatrix_closurePart`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/07-adeleMatrix_closurePart.md#frag-65f337c3) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`localInner_boxIndicator_mulVec`](../../../Weil/MixedModel/NamedData.lean/09-localInner_boxIndicator_mulVec.md#frag-80ef613b) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`New.cocyclesSplit_and_isMatchingPair_of_congruence`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/10-New.cocyclesSplit_and_isMatchingPair_of_congruence.md#frag-8fae5c43) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`val_mul_cutGL_inv_mul`](09-val_mul_cutGL_inv_mul.md#frag-a2febb89)
-- [`detOn`](../../../Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-abe72652) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
-- [`IsStep.isNormRoot_of_one_side`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/02-IsStep.isNormRoot_of_one_side.md#frag-b8438a78) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
-- [`finMultiplier_eq_of_supportedOn`](../../../Weil/Construction/FiniteMultiplier.lean/56-finMultiplier_eq_of_supportedOn.md#frag-c674c6e7) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
-- [`exists_mem_maxCompact_actsOnFrame_and_eq_one`](../../../Adelic/Witt/IwasawaDecomposition.lean/22-exists_mem_maxCompact_actsOnFrame_and_eq_one.md#frag-dd11e5b2) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`finMultiplier_div_nonneg_of_isSplit`](../../../Weil/Construction/FiniteCocycle.lean/11-finMultiplier_div_nonneg_of_isSplit.md#frag-e9021c8b) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`finMultiplier_eq_of_supportedOn`](../../../Weil/Construction/FiniteMultiplier.lean/56-finMultiplier_eq_of_supportedOn.md#frag-c674c6e7) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`Exchange.detOn_preimage_star`](../../../Weil/DualPair/FiniteAction.lean/02-Exchange.detOn_preimage_star-and-4-more.md#frag-102b7bb6) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`localInner_boxIndicator_mulVec`](../../../Weil/MixedModel/NamedData.lean/09-localInner_boxIndicator_mulVec.md#frag-dd112122) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`omega_schrodingerOp_of_mem_supportedOn`](../../../Weil/MixedModel/NamedData.lean/24-omega_schrodingerOp_of_mem_supportedOn.md#frag-4ff65f26) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`detOn`](../../../Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-abe72652) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
+- [`detOn_apply`](../../../Weil/MixedModel/SchwartzBruhat.lean/06-detOn_apply.md#frag-184c09eb) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
+- [`DividedLattice.exists_reducedInverse_eq`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/19-DividedLattice.exists_reducedInverse_eq.md#frag-0144ab0c) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-ed70c3ae"></a>
 ## 1 · `cutGL` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cbf2aa8e385c noted=cbf2aa8e385c -->

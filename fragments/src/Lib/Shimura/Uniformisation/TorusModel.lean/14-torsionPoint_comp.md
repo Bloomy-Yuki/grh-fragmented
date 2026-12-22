@@ -57,8 +57,8 @@ content_hash: e5a5ea7a0187
 - [`torsionPoint_frameTorsionClass`](09-fullStructure_torsionPoint_apply-and-1-more.md#frag-6864cdc4)
 
 **Used by:**
-- [`exists_isIsogenyOfMatrix`](18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4)
 - [`IsIsogenyOfMatrix`](17-IsIsogenyOfMatrix.md#frag-e9fa1e39)
+- [`exists_isIsogenyOfMatrix`](18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4)
 <!-- /frag:links -->
 
 <a id="frag-0064f977"></a>

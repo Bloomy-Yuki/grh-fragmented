@@ -42,16 +42,16 @@ content_hash: b931f47b27d4
 - [`le_order_coupling`](04-le_order_coupling.md#frag-c99f30d9)
 
 **Used by:**
-- [`rescale_couplingSum`](07-rescale_couplingSum.md#frag-347df845)
-- [`dvd_pderiv_couplingSum_sub`](23-dvd_pderiv_couplingSum_sub.md#frag-6e15c44d)
 - [`hasSum_subst_couplingSum`](06-hasSum_subst_couplingSum.md#frag-6ff42be3)
-- [`dvd_sum_subst_sub_couplingSum`](../../FormalGroup/ThetaProducts.lean/12-dvd_sum_subst_sub_couplingSum.md#frag-92c07701) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`rescale_couplingSum`](07-rescale_couplingSum.md#frag-347df845)
 - [`HasNormalForm.exists_of_norm_eq`](12-HasNormalForm.exists_of_norm_eq.md#frag-baa8b3f7)
+- [`dvd_pderiv_couplingSum_sub`](23-dvd_pderiv_couplingSum_sub.md#frag-6e15c44d)
+- [`dvd_sum_subst_sub_couplingSum`](../../FormalGroup/ThetaProducts.lean/12-dvd_sum_subst_sub_couplingSum.md#frag-92c07701) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`HasNormalForm.of_dvd_sub`](09-HasNormalForm.of_dvd_sub.md#frag-4c27af73)
-- [`leastValLE_partnerDegree_of_isCouplingFamily`](../../Sharpness/Couplings.lean/27-leastValLE_partnerDegree_of_isCouplingFamily.md#frag-74475a75) · `src/New/Derivatives/Sharpness/Couplings.lean`
-- [`IsCouplingFamily.norm_coeff_pairExponent`](../../Sharpness/Couplings.lean/21-IsCouplingFamily.norm_coeff_pairExponent.md#frag-acd5f3ec) · `src/New/Derivatives/Sharpness/Couplings.lean`
 - [`HasNormalForm.exists_subst_eq_mul_expSubst`](10-HasNormalForm.exists_subst_eq_mul_expSubst.md#frag-b84d3662)
 - [`HasNormalForm.norm_coeff_subst_le_one`](15-HasNormalForm.norm_coeff_subst_le_one.md#frag-ff8ccad6)
+- [`IsCouplingFamily.norm_coeff_pairExponent`](../../Sharpness/Couplings.lean/21-IsCouplingFamily.norm_coeff_pairExponent.md#frag-acd5f3ec) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`leastValLE_partnerDegree_of_isCouplingFamily`](../../Sharpness/Couplings.lean/27-leastValLE_partnerDegree_of_isCouplingFamily.md#frag-74475a75) · `src/New/Derivatives/Sharpness/Couplings.lean`
 <!-- /frag:links -->
 
 <a id="frag-b3dc2d28"></a>

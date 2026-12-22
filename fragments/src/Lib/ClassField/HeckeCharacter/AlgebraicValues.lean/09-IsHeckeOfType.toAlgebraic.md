@@ -48,25 +48,25 @@ content_hash: 33f44728b310
 - [`prod_embeddings_eq_prod_pairs`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/15-prod_embeddings_eq_prod_pairs.md#frag-85035bcb) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 
 **Used by:**
-- [`normalisedJumps_eq_map_hcParameter`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/11-normalisedJumps_eq_map_hcParameter.md#frag-16efd6d8) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`chiFinAlgebraic`](19-chiFinAlgebraic.md#frag-1cf8cda0)
+- [`toAlgebraic`](../../Avatar/HeckeBaseChange.lean/09-toAlgebraic.md#frag-973a6519) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`Variety.exists_twist_algHeckeChar`](../../Avatar/HeckeBaseChange.lean/21-Variety.exists_twist_algHeckeChar.md#frag-61a0fb7a) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`IsHeckeOfType.toAlgebraic_locIdele`](10-IsHeckeOfType.toAlgebraic_locIdele.md#frag-8b6bdf30)
 - [`baseChangeAlgebraic`](14-baseChangeAlgebraic.md#frag-2e874a7f)
 - [`baseChangeAlgebraic_exponent`](15-baseChangeAlgebraic_exponent.md#frag-4fc71aff)
-- [`Variety.exists_twist_algHeckeChar`](../../Avatar/HeckeBaseChange.lean/21-Variety.exists_twist_algHeckeChar.md#frag-61a0fb7a) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
-- [`IsRepOfType.isMainSummandLike_twistByChar`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/10-IsRepOfType.isMainSummandLike_twistByChar.md#frag-79d5cfd7) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`exists_baseChangeAlgebraic_apply_eq`](16-exists_baseChangeAlgebraic_apply_eq.md#frag-835cc496)
-- [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../../../GaloisRep/Main/AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`IsHeckeOfType.toAlgebraic_locIdele`](10-IsHeckeOfType.toAlgebraic_locIdele.md#frag-8b6bdf30)
-- [`invAvatar_eq_of_artinMap_eq`](../../../../New/Congruences/Selmer/ClassSums.lean/14-invAvatar_eq_of_artinMap_eq.md#frag-8f14953e) · `src/New/Congruences/Selmer/ClassSums.lean`
-- [`toAlgebraic`](../../Avatar/HeckeBaseChange.lean/09-toAlgebraic.md#frag-973a6519) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`chiFinAlgebraic`](19-chiFinAlgebraic.md#frag-1cf8cda0)
 - [`chiFinAlgebraic_apply`, `chiFinAlgebraic_exponent`](20-chiFinAlgebraic_apply-and-1-more.md#frag-c239a375)
+- [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../../../GaloisRep/Main/AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`normalisedJumps_eq_map_hcParameter`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/11-normalisedJumps_eq_map_hcParameter.md#frag-16efd6d8) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`IsRepOfType.isMainSummandLike_twistByChar`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/10-IsRepOfType.isMainSummandLike_twistByChar.md#frag-79d5cfd7) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`invAvatar_eq_of_artinMap_eq`](../../../../New/Congruences/Selmer/ClassSums.lean/14-invAvatar_eq_of_artinMap_eq.md#frag-8f14953e) · `src/New/Congruences/Selmer/ClassSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-af5ebf62"></a>
 ## 1 · `IsHeckeOfType.toAlgebraic` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f576e97670fb noted=f576e97670fb -->

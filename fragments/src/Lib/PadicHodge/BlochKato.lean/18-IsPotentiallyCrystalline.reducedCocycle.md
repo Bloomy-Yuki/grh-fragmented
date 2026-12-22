@@ -42,18 +42,18 @@ content_hash: 6c98cf5fc13f
 - [`IsPotentiallyCrystalline.comp_mem_Z1`](17-IsPotentiallyCrystalline.comp_mem_Z1.md#frag-31b15e9a)
 
 **Used by:**
-- [`Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_card_dvd`](../../ClassField/LocalDuality/CrystallineDuality.lean/35-Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_.md#frag-4bcdf2c3) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`IsPotentiallyCrystalline.ker_reducedCocycle`](19-IsPotentiallyCrystalline.ker_reducedCocycle.md#frag-c729920a)
 - [`Period.IsPotentiallyCrystalline.card_range_reducedCocycle_mul`](../../ClassField/LocalDuality/CrystallineDuality.lean/30-Period.IsPotentiallyCrystalline.card_range_reducedCocycle_mu.md#frag-d39bb0c9) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`IsPotentiallyCrystalline.holdsCorestrictions`](20-IsPotentiallyCrystalline.holdsCorestrictions.md#frag-d8ec10a8)
+- [`Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_card_dvd`](../../ClassField/LocalDuality/CrystallineDuality.lean/35-Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_.md#frag-4bcdf2c3) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal`](../../ClassField/LocalDuality/CrystallineDuality.lean/36-Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal.md#frag-e6597bd9) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`IsPotentiallyCrystalline.ker_reducedCocycle`](19-IsPotentiallyCrystalline.ker_reducedCocycle.md#frag-c729920a)
+- [`IsPotentiallyCrystalline.holdsCorestrictions`](20-IsPotentiallyCrystalline.holdsCorestrictions.md#frag-d8ec10a8)
 <!-- /frag:links -->
 
 <a id="frag-bc614917"></a>
 ## 1 · `IsPotentiallyCrystalline.reducedCocycle` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=684b15876ebb noted=684b15876ebb -->

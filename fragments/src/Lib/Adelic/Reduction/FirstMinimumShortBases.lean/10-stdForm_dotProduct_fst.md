@@ -43,15 +43,15 @@ content_hash: fbc0648494dd
 
 **Used by:**
 - [`eq_zero_of_isotropic_of_definite`](28-eq_zero_of_isotropic_of_definite.md#frag-1dc3dca6)
-- [`_root_.New.Space.exists_height_mul_inv_le_max`](../../../Weil/DualPair/ThetaLiftConvergence.lean/03-_root_.New.Space.exists_height_mul_inv_le_max.md#frag-62739609) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`New.Rows.IsPeak.le_firstMinimum`](../../../DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/23-New.Rows.IsPeak.le_firstMinimum.md#frag-9cb5be9a) · `src/Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean`
+- [`_root_.New.Space.exists_height_mul_inv_le_max`](../../../Weil/DualPair/ThetaLiftConvergence.lean/03-_root_.New.Space.exists_height_mul_inv_le_max.md#frag-62739609) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 <!-- /frag:links -->
 
 <a id="frag-6d197d1d"></a>
 ## 1 · `stdForm_dotProduct_fst` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=47dfe073fea8 noted=47dfe073fea8 -->

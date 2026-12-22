@@ -47,7 +47,7 @@ content_hash: 315ece4bed14
 ## 1 · `decayConst_nonneg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b7a65c1583b7 noted=b7a65c1583b7 -->

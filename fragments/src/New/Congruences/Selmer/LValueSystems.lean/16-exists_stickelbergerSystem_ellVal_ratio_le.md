@@ -65,7 +65,7 @@ content_hash: da3eac581598
 ## 1 · `exists_stickelbergerSystem_ellVal_ratio_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=211c9c7f4227 noted=211c9c7f4227 -->

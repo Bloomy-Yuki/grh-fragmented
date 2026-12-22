@@ -40,15 +40,15 @@ content_hash: fb61410e63e0
 
 **Used by:**
 - [`IsRootChoice.rangeInKer`](13-IsRootChoice.rangeInKer-and-1-more.md#frag-42d2de30)
-- [`DescendsOnCoset.induce`](21-DescendsOnCoset.induce.md#frag-d95d41cf)
 - [`IsRootChoice.conjCount_root`](20-IsRootChoice.conjCount_root.md#frag-ee49ee51)
+- [`DescendsOnCoset.induce`](21-DescendsOnCoset.induce.md#frag-d95d41cf)
 <!-- /frag:links -->
 
 <a id="frag-5020ebaa"></a>
 ## 1 · `IsRootChoice.apply_emb_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6f73b989f642 noted=6f73b989f642 -->

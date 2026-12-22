@@ -43,8 +43,8 @@ content_hash: b76c72036330
 - [`reduceAt_eq_zero`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-b27a3e56) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`mem_integralU1_of_snd_eq_one`](13-mem_integralU1_of_snd_eq_one.md#frag-533b4f9f)
 - [`isOpen_integralU1`](12-isOpen_integralU1.md#frag-ef13f211)
+- [`mem_integralU1_of_snd_eq_one`](13-mem_integralU1_of_snd_eq_one.md#frag-533b4f9f)
 <!-- /frag:links -->
 
 <a id="frag-0dad0ae0"></a>

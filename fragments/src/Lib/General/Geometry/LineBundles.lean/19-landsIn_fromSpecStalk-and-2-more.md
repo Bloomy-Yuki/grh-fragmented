@@ -47,15 +47,15 @@ content_hash: 5df9495a8b39
 
 **Used by:**
 - [`ofSection_fromSpecStalk`](21-ofSection_fromSpecStalk.md#frag-13169e74)
-- [`HolomorphicAt.exists_isJet`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/24-HolomorphicAt.exists_isJet.md#frag-6efe0559) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`ext_of_dominant_of_isOpenCover`](26-ext_of_dominant_of_isOpenCover.md#frag-f9767386)
-- [`_root_.New.isProjEmbedding_projSpace`](../ProjectiveSpace.lean/30-_root_.New.isProjEmbedding_projSpace.md#frag-85fa59a6) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`HolomorphicAt.exists_isJet`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/24-HolomorphicAt.exists_isJet.md#frag-6efe0559) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`ofSection_map_fromSpec`](20-ofSection_map_fromSpec.md#frag-9a2d8107)
-- [`New.Variety.ofSection_eval₂Hom_eventuallyEq`](../SmoothnessCriterion.lean/16-New.Variety.ofSection_eval2Hom_eventuallyEq.md#frag-ce8d1311) · `src/Lib/General/Geometry/SmoothnessCriterion.lean`
+- [`_root_.New.isProjEmbedding_projSpace`](../ProjectiveSpace.lean/30-_root_.New.isProjEmbedding_projSpace.md#frag-85fa59a6) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`exists_affine_chart`](../ProjectiveSpace.lean/41-exists_affine_chart.md#frag-e94090d7) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
-- [`exists_point_of_relations_eq_zero`](../../../Shimura/Uniformisation/LieExponential.lean/18-exists_point_of_relations_eq_zero.md#frag-3b08ff06) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
-- [`fst_comp`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/21-fst_comp.md#frag-b893a2c7) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`New.Variety.ofSection_eval₂Hom_eventuallyEq`](../SmoothnessCriterion.lean/16-New.Variety.ofSection_eval2Hom_eventuallyEq.md#frag-ce8d1311) · `src/Lib/General/Geometry/SmoothnessCriterion.lean`
 - [`unique`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/19-landsIn-and-3-more.md#frag-bfb3ee7d) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`fst_comp`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/21-fst_comp.md#frag-b893a2c7) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`exists_point_of_relations_eq_zero`](../../../Shimura/Uniformisation/LieExponential.lean/18-exists_point_of_relations_eq_zero.md#frag-3b08ff06) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 - [`exists_holomorphic_chart`](../../../Shimura/Uniformisation/LieExponential.lean/19-exists_holomorphic_chart.md#frag-caa4bc15) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 <!-- /frag:links -->
 

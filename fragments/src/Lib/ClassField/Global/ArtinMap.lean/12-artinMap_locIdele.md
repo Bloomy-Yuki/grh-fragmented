@@ -46,16 +46,16 @@ content_hash: 28c73226b7b4
 **Used by:**
 - [`artinMap_map_adeleNorm`](13-artinMap_map_adeleNorm.md#frag-7b8793e4)
 - [`exists_quadraticIdeleChar_eq_neg_one`](../CMSplittingCharacters.lean/18-exists_quadraticIdeleChar_eq_neg_one.md#frag-8a9ae701) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
-- [`New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/08-New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots.md#frag-98a5cc60) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`artinMap_surjective`](../NormTheorems.lean/03-artinMap_surjective.md#frag-e091d257) · `src/Lib/ClassField/Global/NormTheorems.lean`
 - [`New.GaloisRep.exists_isStepOfLocalChar`](../../Grunwald.lean/27-New.GaloisRep.exists_isStepOfLocalChar.md#frag-f19e2678) · `src/Lib/ClassField/Grunwald.lean`
+- [`New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/08-New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots.md#frag-98a5cc60) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-e649151a"></a>
 ## 1 · `artinMap_locIdele` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=79404f851b20 noted=79404f851b20 -->

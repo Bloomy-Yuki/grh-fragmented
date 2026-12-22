@@ -42,8 +42,8 @@ content_hash: 0e1051aa18c5
 - [`Shape.openCellConst`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-8f2308c7) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
-- [`pairingBoundConst_le_mul`](10-pairingBoundConst_le_mul.md#frag-32f3adfc)
 - [`prod_pairingBoundSq_eq`](08-prod_pairingBoundSq_eq.md#frag-60a90497)
+- [`pairingBoundConst_le_mul`](10-pairingBoundConst_le_mul.md#frag-32f3adfc)
 - [`pairingBoundConst_le`](12-pairingBoundConst_le.md#frag-92b1a761)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 0e1051aa18c5
 ## 1 · `pairingBoundConst` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9aadef39fd1e noted=9aadef39fd1e -->

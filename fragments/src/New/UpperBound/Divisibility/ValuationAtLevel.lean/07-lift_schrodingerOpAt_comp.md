@@ -54,8 +54,8 @@ content_hash: 213464ba9748
 - [`card_X`](../../Objects/Columns.lean/35-card_X-and-2-more.md#frag-d0312750) · `src/New/UpperBound/Objects/Columns.lean`
 
 **Used by:**
-- [`liftInPairs_gluedDoubleLiftDatum`](14-liftInPairs_gluedDoubleLiftDatum.md#frag-550698a3)
 - [`liftLaw_liftAtN`](11-liftLaw_liftAtN.md#frag-9cc686a5)
+- [`liftInPairs_gluedDoubleLiftDatum`](14-liftInPairs_gluedDoubleLiftDatum.md#frag-550698a3)
 <!-- /frag:links -->
 
 <a id="frag-5f527e35"></a>

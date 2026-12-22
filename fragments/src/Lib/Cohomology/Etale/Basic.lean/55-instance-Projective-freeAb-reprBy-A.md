@@ -47,7 +47,7 @@ content_hash: e67f8bd1e6b0
 ## 1 · `instance : Projective (freeAb (reprBy A))` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2dd61ebf1a14 noted=2dd61ebf1a14 -->

@@ -40,9 +40,9 @@ content_hash: 4d85c0d4154a
 - [`New.Period.le_of_hodgeTate_stable`](../../TateSen.lean/08-New.Period.le_of_hodgeTate_stable.md#frag-c82e5ad0) · `src/Lib/PadicHodge/TateSen.lean`
 
 **Used by:**
+- [`card_algHom_eq_finrank`](29-card_algHom_eq_finrank.md#frag-c056df66)
 - [`IsPotentiallyCrystalline.sum_jump_eq_jump_overZp`](30-IsPotentiallyCrystalline.sum_jump_eq_jump_overZp.md#frag-006bc566)
 - [`exists_finite_groupRing_quotient`](../../Limit/CrystallineLimit.lean/09-exists_finite_groupRing_quotient.md#frag-24049729) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
-- [`card_algHom_eq_finrank`](29-card_algHom_eq_finrank.md#frag-c056df66)
 <!-- /frag:links -->
 
 <a id="frag-98a574ee"></a>

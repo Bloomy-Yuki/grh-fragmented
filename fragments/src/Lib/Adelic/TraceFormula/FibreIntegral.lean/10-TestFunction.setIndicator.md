@@ -47,7 +47,7 @@ content_hash: 1cf9db4434c9
 ## 1 · `TestFunction.setIndicator` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e3f7ec577d12 noted=e3f7ec577d12 -->

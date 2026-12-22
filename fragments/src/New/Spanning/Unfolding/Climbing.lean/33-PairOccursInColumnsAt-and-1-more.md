@@ -39,17 +39,17 @@ content_hash: 7c2d47cb3ef6
 
 **Used by:**
 - [`PairOccursInColumnsAt.of_le`](37-PairOccursInColumnsAt.of_le.md#frag-07db398b)
-- [`exists_pairOccursInColumnsAt_top_of_meetsAt`](52-exists_pairOccursInColumnsAt_top_of_meetsAt.md#frag-115524b5)
-- [`reduceAboveM_det_eq_zero_of_meetsAt`](55-reduceAboveM_det_eq_zero_of_meetsAt.md#frag-1ea34c96)
 - [`pairOccursInColumnsAt_of_forall_mul_vecMul_eq`](38-pairOccursInColumnsAt_of_forall_mul_vecMul_eq.md#frag-2f4392f6)
 - [`pairOccursInColumnsAt_succ_of_agree`](51-pairOccursInColumnsAt_succ_of_agree.md#frag-361df716)
-- [`mul_star_eq_and_ne_zero_and_exists_isTopIndex`](46-mul_star_eq_and_ne_zero_and_exists_isTopIndex.md#frag-0e2468f8)
-- [`IsTopIndex.ne_zero_or_ne_zero`](35-IsTopIndex.ne_zero_or_ne_zero.md#frag-107222bc)
+- [`exists_pairOccursInColumnsAt_top_of_meetsAt`](52-exists_pairOccursInColumnsAt_top_of_meetsAt.md#frag-115524b5)
+- [`reduceAboveM_det_eq_zero_of_meetsAt`](55-reduceAboveM_det_eq_zero_of_meetsAt.md#frag-1ea34c96)
 - [`exists_isTopIndex`](34-exists_isTopIndex.md#frag-56a91ec8)
+- [`IsTopIndex.ne_zero_or_ne_zero`](35-IsTopIndex.ne_zero_or_ne_zero.md#frag-107222bc)
+- [`isTopIndex_of_ne_zero`](36-isTopIndex_of_ne_zero.md#frag-b698425e)
 - [`CharsAgree.mul_star_eq_of_isTopIndex`](43-mul_star_eq_and_pairOccursAt_of_le-and-1-more.md#frag-6bf59469)
 - [`CharsAgree.mul_star_ne_zero_of_isTopIndex`](44-CharsAgree.mul_star_ne_zero_of_isTopIndex.md#frag-6f4ab2e0)
 - [`CharsAgree.exists_isTopIndex_apply_eq`](45-CharsAgree.exists_isTopIndex_apply_eq.md#frag-6f69a4da)
-- [`isTopIndex_of_ne_zero`](36-isTopIndex_of_ne_zero.md#frag-b698425e)
+- [`mul_star_eq_and_ne_zero_and_exists_isTopIndex`](46-mul_star_eq_and_ne_zero_and_exists_isTopIndex.md#frag-0e2468f8)
 <!-- /frag:links -->
 
 <a id="frag-413d56a0"></a>

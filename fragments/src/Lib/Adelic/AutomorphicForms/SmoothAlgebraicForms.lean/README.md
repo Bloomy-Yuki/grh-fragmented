@@ -36,7 +36,7 @@
 | 24 | [`IsHCParam.gramForm_conjWeylRep_eq_dsCoeff`](24-IsHCParam.gramForm_conjWeylRep_eq_dsCoeff.md) | lemma | 542–572 | — | — | ⬜ | *not described yet* |
 | 25 | [`IsHCParam.prod_formalDegree`](25-IsHCParam.prod_formalDegree.md) | lemma | 575–613 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DefiniteClassSums.lean](../../Reduction/DefiniteClassSums.lean/README.md) · [SchurOrthogonality.lean](../../../GLn/SchurModule/SchurOrthogonality.lean/README.md) · [Defs.lean](../../../GaloisRep/Main/Defs.lean/README.md) · [ThetaJets.lean](../../../Weil/Construction/ThetaJets.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Reduction/DefiniteClassSums.lean`](../../Reduction/DefiniteClassSums.lean/README.md) · [`src/Lib/GLn/SchurModule/SchurOrthogonality.lean`](../../../GLn/SchurModule/SchurOrthogonality.lean/README.md) · [`src/Lib/GaloisRep/Main/Defs.lean`](../../../GaloisRep/Main/Defs.lean/README.md) · [`src/Lib/Weil/Construction/ThetaJets.lean`](../../../Weil/Construction/ThetaJets.lean/README.md)
 
-**Used by files:** [SchurNorm.lean](../../../GLn/SchurModule/SchurNorm.lean/README.md) · [WeilAction.lean](../../../Weil/DualPair/WeilAction.lean/README.md)
+**Used by files:** [`src/Lib/GLn/SchurModule/SchurNorm.lean`](../../../GLn/SchurModule/SchurNorm.lean/README.md) · [`src/Lib/Weil/DualPair/WeilAction.lean`](../../../Weil/DualPair/WeilAction.lean/README.md)
 <!-- /frag:index -->

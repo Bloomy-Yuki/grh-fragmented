@@ -46,9 +46,9 @@ content_hash: 74532907c41c
 - [`unipotentCovolume`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
+- [`secondMoment_fixer_univ_le`](10-secondMoment_fixer_univ_le.md#frag-b90eae66)
 - [`sum_secondMoment_le`](16-sum_secondMoment_le.md#frag-7e7e494d)
 - [`HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sub_besselTranslate_sq_le`](../Moments.lean/19-HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sub_besselTranslat.md#frag-80be0429) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`secondMoment_fixer_univ_le`](10-secondMoment_fixer_univ_le.md#frag-b90eae66)
 <!-- /frag:links -->
 
 <a id="frag-93cb56b6"></a>

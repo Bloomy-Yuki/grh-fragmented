@@ -44,7 +44,7 @@ content_hash: 590ba53afc3c
 ## 1 · `MonoidHom.IsGeneratorModKer.inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cff3ef23499d noted=cff3ef23499d -->

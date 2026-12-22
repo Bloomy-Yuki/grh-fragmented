@@ -35,16 +35,19 @@ content_hash: 343226b49248
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/HeckeTower/Model.lean` L2–69](../../../../../../src/Lib/Shimura/HeckeTower/Model.lean#L2-L69) · **File overview:** [Model.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean`](../../AbelianScheme/IsogenyFlatness.lean/README.md)
+- [`src/Lib/Shimura/HeckeTower/HeckeData.lean`](../HeckeData.lean/README.md)
+- [`src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`](../../ThetaModuli/ThetaFamilyRigidity.lean/README.md)
+- [`src/Lib/Shimura/Uniformisation/LieExponential.lean`](../../Uniformisation/LieExponential.lean/README.md)
+- [`src/Lib/Weil/Unramified/SplitHecke.lean`](../../../Weil/Unramified/SplitHecke.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-6972cd56"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=74fefff23da3 noted=74fefff23da3 -->
@@ -59,10 +62,7 @@ import Lib.Weil.Unramified.SplitHecke
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-09c9c788"></a>

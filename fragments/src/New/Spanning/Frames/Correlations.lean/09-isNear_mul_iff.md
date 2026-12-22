@@ -48,8 +48,8 @@ content_hash: 0bb44020f547
 
 **Used by:**
 - [`IsNear.of_floorGroup_mul`](10-IsNear.anti-and-1-more.md#frag-3d53f345)
-- [`Gauge.lintegral_indicator_le_of_section`](../Gains.lean/18-Gauge.lintegral_indicator_le_of_section.md#frag-479c06c3) · `src/New/Spanning/Frames/Gains.lean`
 - [`exists_hasMatrixSize_of_isNear`](../Depth.lean/29-exists_hasMatrixSize_of_isNear.md#frag-aa347dd5) · `src/New/Spanning/Frames/Depth.lean`
+- [`Gauge.lintegral_indicator_le_of_section`](../Gains.lean/18-Gauge.lintegral_indicator_le_of_section.md#frag-479c06c3) · `src/New/Spanning/Frames/Gains.lean`
 - [`correlation_support`](../QuadricPlancherel.lean/06-correlation_support.md#frag-e6f82598) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 <!-- /frag:links -->
 

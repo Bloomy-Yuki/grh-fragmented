@@ -42,8 +42,8 @@ content_hash: 9e415827b8aa
 
 **Used by:**
 - [`continuous_adeleMap`](27-adeleMap_apply-and-2-more.md#frag-0ea6884f)
-- [`New.exists_sq_add_sq_quadraticAlgebra`](../../Landherr.lean/05-New.exists_sq_add_sq_quadraticAlgebra.md#frag-37dfb163) · `src/Lib/Adelic/Landherr.lean`
 - [`instance : ContinuousStar (LocProd S)`](../SemilocalProducts.lean/23-instance-ContinuousStar-LocProd-S.md#frag-7d67fa24) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
+- [`New.exists_sq_add_sq_quadraticAlgebra`](../../Landherr.lean/05-New.exists_sq_add_sq_quadraticAlgebra.md#frag-37dfb163) · `src/Lib/Adelic/Landherr.lean`
 - [`_root_.New.IsPadicAt.below`](../../../ClassField/Local/ArtinMap.lean/15-_root_.New.IsPadicAt.below.md#frag-92e6e207) · `src/Lib/ClassField/Local/ArtinMap.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 9e415827b8aa
 ## 1 · `continuous_locMap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0e77bc898333 noted=0e77bc898333 -->

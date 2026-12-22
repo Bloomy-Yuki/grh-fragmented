@@ -47,12 +47,12 @@ content_hash: a3b007585346
 - [`selfDualAddChar_eq_one_of_mem`](../../Construction/FiniteMultiplier.lean/07-selfDualAddChar_eq_one_of_mem-and-1-more.md#frag-cc661e54) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
+- [`fourier_boxIndicator`](../NamedData.lean/10-fourier_boxIndicator.md#frag-b6e2e593) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`omega_schrodingerOp`](../NamedData.lean/23-omega_schrodingerOp.md#frag-a2ec0192) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`ReadsAt.measurePreserving_comp`](../Slices.lean/17-ReadsAt.measurePreserving_comp.md#frag-aac01f8d) · `src/Lib/Weil/MixedModel/Slices.lean`
-- [`fourier_boxIndicator`](../NamedData.lean/10-fourier_boxIndicator.md#frag-b6e2e593) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`instance (y : n → 𝔸f E) : IsSchwartzBruhat S (schrodingerAc…`](25-instance-y-n-Af-E-IsSchwartzBruhat-S-schrodingerAc.md#frag-03a7ac8e)
 - [`isLocallyConstant_rho_finVec`](../../Construction/VacuumProjections.lean/51-isLocallyConstant_rho_finVec.md#frag-425565d3) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`Space.map_eq_zero_of_support_not_orthogonal`](../../DualPair/ShortIsotropicVectors.lean/07-Space.map_eq_zero_of_support_not_orthogonal.md#frag-4733282a) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
+- [`instance (y : n → 𝔸f E) : IsSchwartzBruhat S (schrodingerAc…`](25-instance-y-n-Af-E-IsSchwartzBruhat-S-schrodingerAc.md#frag-03a7ac8e)
 <!-- /frag:links -->
 
 <a id="frag-73332461"></a>

@@ -39,31 +39,31 @@ content_hash: 2c6c2e9dbf4a
 - [`IsCohomDense`](05-fibreProd.snd-and-5-more.md#frag-0c89b1fe)
 
 **Used by:**
-- [`isZariskiLocallyTop_range_rootPairsToProdLine_sup`](../../../PadicComparison/Duality/GoodPairs.lean/20-isZariskiLocallyTop_range_rootPairsToProdLine_sup.md#frag-307e318b) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](../../SmoothBaseChange.lean/04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-4af3d2a0) · `src/Lib/Cohomology/SmoothBaseChange.lean`
-- [`IsChartCovered.pairRestrictBijective`](../../../PadicComparison/HodgeTate/Map.lean/37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`isZariskiLocallyTop_of_open_cover`](../../../General/Geometry/EtaleCharts.lean/20-isZariskiLocallyTop_of_open_cover.md#frag-640e4ada) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`Theory.isZariskiLocallyTop_ker_toZerosCoeff`](../../TorsionTheories.lean/35-Theory.isZariskiLocallyTop_ker_toZerosCoeff.md#frag-6a458d73) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`isZariskiLocallyTop_preimage_topLocus_inf_sup`](../../../PadicComparison/Duality/LineIntegration.lean/07-isZariskiLocallyTop_preimage_topLocus_inf_sup.md#frag-7e773237) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`isZariskiLocallyTop_sameClassLocus_of_injective`](../../../PadicComparison/Duality/GoodPairs.lean/11-isZariskiLocallyTop_sameClassLocus_of_injective.md#frag-921a36b1) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`IsZariskiLocallyTop.whisker`](08-IsZariskiLocallyTop.whisker.md#frag-9d1ec821)
-- [`IdealFamily.isCohomEquiv_constToZeros`](../../TorsionTheories.lean/43-IdealFamily.isCohomEquiv_constToZeros.md#frag-b4143e4a) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`sum_linearFrob_apply_eq_zero`](../../../PadicComparison/CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-c3fbc3cf) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`exists_move_kernel_of_eq_imp_eq`](../../../PadicComparison/Duality/LineIntegration.lean/08-exists_move_kernel_of_eq_imp_eq.md#frag-d8c96b56) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`isFiniteLerayHirsch_standard_etale`](../../../PadicComparison/Duality/GoodPairs.lean/23-isFiniteLerayHirsch_standard_etale.md#frag-e61d713a) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](../../SmoothBaseChange.lean/04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-4af3d2a0) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [`TorsionCoeff.onElements`](../../TorsionTheories.lean/33-TorsionCoeff.onElements.md#frag-f4f6080a) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`isFiniteLerayHirsch_iff_of_locally_bijective`](../../../PadicComparison/Duality/GoodPairs.lean/12-isFiniteLerayHirsch_iff_of_locally_bijective.md#frag-fdc02b37) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`Theory.isZariskiLocallyTop_ker_toZerosCoeff`](../../TorsionTheories.lean/35-Theory.isZariskiLocallyTop_ker_toZerosCoeff.md#frag-6a458d73) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`IdealFamily.isCohomEquiv_constToZeros`](../../TorsionTheories.lean/43-IdealFamily.isCohomEquiv_constToZeros.md#frag-b4143e4a) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`isZariskiLocallyTop_of_open_cover`](../../../General/Geometry/EtaleCharts.lean/20-isZariskiLocallyTop_of_open_cover.md#frag-640e4ada) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsCharting`](../../../General/Geometry/EtaleCharts.lean/52-IsCharting.md#frag-fff605ba) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`isFiniteLerayHirsch_iff_of_isCohomEquiv`](../../../PadicComparison/Duality/LineIntegration.lean/27-isFiniteLerayHirsch_iff_of_isCohomEquiv.md#frag-001f6210) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_injective`](../../PointClass/ProjectiveSpace.lean/25-New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_inj.md#frag-34ce53f5) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`sum_linearFrob_apply_eq_zero`](../../../PadicComparison/CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-c3fbc3cf) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`isZariskiLocallyTop_sameClassLocus_of_injective`](../../../PadicComparison/Duality/GoodPairs.lean/11-isZariskiLocallyTop_sameClassLocus_of_injective.md#frag-921a36b1) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isFiniteLerayHirsch_iff_of_locally_bijective`](../../../PadicComparison/Duality/GoodPairs.lean/12-isFiniteLerayHirsch_iff_of_locally_bijective.md#frag-fdc02b37) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isZariskiLocallyTop_range_rootPairsToProdLine_sup`](../../../PadicComparison/Duality/GoodPairs.lean/20-isZariskiLocallyTop_range_rootPairsToProdLine_sup.md#frag-307e318b) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isFiniteLerayHirsch_standard_etale`](../../../PadicComparison/Duality/GoodPairs.lean/23-isFiniteLerayHirsch_standard_etale.md#frag-e61d713a) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isZariskiLocallyTop_preimage_topLocus_inf_sup`](../../../PadicComparison/Duality/LineIntegration.lean/07-isZariskiLocallyTop_preimage_topLocus_inf_sup.md#frag-7e773237) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`exists_move_kernel_of_eq_imp_eq`](../../../PadicComparison/Duality/LineIntegration.lean/08-exists_move_kernel_of_eq_imp_eq.md#frag-d8c96b56) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`IsChartCovered.pairRestrictBijective`](../../../PadicComparison/HodgeTate/Map.lean/37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`HasPartitions.hasZariskiDescent`](../DenseSubfunctors.lean/24-HasPartitions.hasZariskiDescent.md#frag-4c519938) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`IsCohomDense.of_affine_cover`](../ProperFunctors.lean/19-IsCohomDense.of_affine_cover.md#frag-4debf82f) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`hasZariskiDescent_hodgeCoeff`](../../Hodge/DepthVanishing.lean/13-hasZariskiDescent_hodgeCoeff.md#frag-da760c48) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
+- [`New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_injective`](../../PointClass/ProjectiveSpace.lean/25-New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_inj.md#frag-34ce53f5) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`isCohomEquiv_tensorPoint_tateGen`](../../ProjectiveLine/ChernClass.lean/13-isCohomEquiv_tensorPoint_tateGen.md#frag-c7315a7b) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`etaOneClass_eq_zero_of_hasUniversalPoints`](../../ProjectiveLine/ConstantLineFormula.lean/07-etaOneClass_eq_zero_of_hasUniversalPoints.md#frag-9faec28f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../../PadicComparison/CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-923c4a1d) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`isFiniteLerayHirsch_iff_of_isCohomEquiv`](../../../PadicComparison/Duality/LineIntegration.lean/27-isFiniteLerayHirsch_iff_of_isCohomEquiv.md#frag-001f6210) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`hasZariskiDescent_genericOver`](../../../PadicComparison/HodgeTate/GenericFibre.lean/27-hasZariskiDescent_genericOver.md#frag-98e896db) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
-- [`etaOneClass_eq_zero_of_hasUniversalPoints`](../../ProjectiveLine/ConstantLineFormula.lean/07-etaOneClass_eq_zero_of_hasUniversalPoints.md#frag-9faec28f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`isCohomEquiv_tensorPoint_tateGen`](../../ProjectiveLine/ChernClass.lean/13-isCohomEquiv_tensorPoint_tateGen.md#frag-c7315a7b) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`hasZariskiDescent_hodgeCoeff`](../../Hodge/DepthVanishing.lean/13-hasZariskiDescent_hodgeCoeff.md#frag-da760c48) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
 <!-- /frag:links -->
 
 <a id="frag-d97d6bbd"></a>

@@ -52,20 +52,20 @@ content_hash: a35ffe73da02
 - [`isUnit_Ô`](../../../Adelic/Adeles/Basic.lean/75-isUnit_O.md#frag-79de87ec) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`doubleDatum_apply_fromCols`](../../../SiegelWeil/RallisInner/Doubling.lean/09-doubleDatum_apply_fromCols.md#frag-0bed7925) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`exists_theta_negSource`](25-exists_theta_negSource.md#frag-1af8cf26)
-- [`map_negSource_modDatum`](../KernelLaws.lean/20-map_negSource_modDatum.md#frag-58801846) · `src/Lib/Weil/DualPair/KernelLaws.lean`
-- [`doubleDatum_apply`](../../../SiegelWeil/RallisInner/Doubling.lean/08-doubleDatum_apply-and-2-more.md#frag-85c811aa) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`theta_negSourceFactor_smul`](../../../SiegelWeil/RallisInner/Doubling.lean/03-norm_negSourceFactor-and-1-more.md#frag-9356a6e9) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`doubleDatum`](../../../SiegelWeil/RallisInner/Doubling.lean/04-doubleDatum.md#frag-c5322794) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`pairWeil_negSource`](24-pairWeil_negSource.md#frag-da94e6b3)
+- [`doubleDatum_apply`](../../../SiegelWeil/RallisInner/Doubling.lean/08-doubleDatum_apply-and-2-more.md#frag-85c811aa) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`doubleDatum_apply_fromCols`](../../../SiegelWeil/RallisInner/Doubling.lean/09-doubleDatum_apply_fromCols.md#frag-0bed7925) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`pairWeil_negSource`](24-pairWeil_negSource.md#frag-f0e32eb1)
+- [`exists_theta_negSource`](25-exists_theta_negSource.md#frag-1af8cf26)
+- [`map_negSource_modDatum`](../KernelLaws.lean/20-map_negSource_modDatum.md#frag-da3d134a) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 <!-- /frag:links -->
 
 <a id="frag-570f7310"></a>
 ## 1 · `negSource` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7eff420df76e noted=7eff420df76e -->

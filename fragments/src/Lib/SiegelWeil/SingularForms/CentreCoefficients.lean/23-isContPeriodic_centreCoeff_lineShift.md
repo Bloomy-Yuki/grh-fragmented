@@ -50,18 +50,18 @@ content_hash: 2a6fa3afb754
 - [`actsOnFrame_lineShift_one`](20-shiftedMean_apply_zero-and-3-more.md#frag-082d4326)
 
 **Used by:**
-- [`partialMean_lineShift_symm_mul`](26-partialMean_lineShift_symm_mul.md#frag-6509d0f6)
-- [`borderedCentreCoeff_eq_quotMean`](36-borderedCentreCoeff_eq_quotMean.md#frag-66c3a949)
-- [`centreCoeff_eq_mul_of_shiftedMean_eq_smul`](31-centreCoeff_eq_mul_of_shiftedMean_eq_smul.md#frag-9fcbee55)
-- [`partialMean_add`](25-partialMean_add.md#frag-ca41dcb9)
 - [`continuous_partialMean`](24-continuous_partialMean.md#frag-fd365f45)
+- [`partialMean_add`](25-partialMean_add.md#frag-ca41dcb9)
+- [`partialMean_lineShift_symm_mul`](26-partialMean_lineShift_symm_mul.md#frag-6509d0f6)
+- [`centreCoeff_eq_mul_of_shiftedMean_eq_smul`](31-centreCoeff_eq_mul_of_shiftedMean_eq_smul.md#frag-9fcbee55)
+- [`borderedCentreCoeff_eq_quotMean`](36-borderedCentreCoeff_eq_quotMean.md#frag-66c3a949)
 <!-- /frag:links -->
 
 <a id="frag-0566ab52"></a>
 ## 1 · `isContPeriodic_centreCoeff_lineShift` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd396c1a9bd8 noted=fd396c1a9bd8 -->

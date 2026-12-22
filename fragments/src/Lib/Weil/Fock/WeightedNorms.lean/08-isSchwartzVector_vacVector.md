@@ -42,24 +42,24 @@ content_hash: d54fc5bb975a
 - [`fockMoment_polyVector_ne_top`](07-fockMoment_polyVector_ne_top.md#frag-5f33e898)
 
 **Used by:**
-- [`thetaLarge_eq_apply_one_of_even_rank`](../../../../New/Determinant/Exchange/LargeTriple.lean/11-thetaLarge_eq_apply_one_of_even_rank.md#frag-00ff1b1c) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`MixedModel.exists_fockMoment_slice_le`](../../MixedModel/FockSections.lean/03-MixedModel.exists_fockMoment_slice_le.md#frag-139b2f4a) · `src/Lib/Weil/MixedModel/FockSections.lean`
-- [`denseRange_polyVector`](../PolynomialVectors.lean/12-denseRange_polyVector.md#frag-263e9a6d) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 - [`exists_integrable_fockMoment_coneIntegrand_le`](../../../SiegelWeil/Tower/RealConeIntegral.lean/09-exists_integrable_fockMoment_coneIntegrand_le.md#frag-445aa353) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
-- [`integral_thetaOnRealData_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/13-integral_thetaOnRealData_eq_zero.md#frag-4d22b69d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`denseRange_polyVector`](../PolynomialVectors.lean/12-denseRange_polyVector.md#frag-263e9a6d) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
+- [`MixedModel.exists_fockMoment_slice_le`](../../MixedModel/FockSections.lean/03-MixedModel.exists_fockMoment_slice_le.md#frag-139b2f4a) · `src/Lib/Weil/MixedModel/FockSections.lean`
+- [`thetaLarge_eq_apply_one_of_even_rank`](../../../../New/Determinant/Exchange/LargeTriple.lean/11-thetaLarge_eq_apply_one_of_even_rank.md#frag-00ff1b1c) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`isSchwartzVector_realBoxProd`](../../../../New/Determinant/Exchange/RealVectors.lean/05-isSchwartzVector_realBoxProd.md#frag-57d9d31b) · `src/New/Determinant/Exchange/RealVectors.lean`
-- [`thetaLargeVanishes_of_equalRankThetaRatio_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/15-thetaLargeVanishes_of_equalRankThetaRatio_eq_zero.md#frag-93d504ac) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_thetaLarge_eq_mul_quotMeasure`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/18-exists_thetaLarge_eq_mul_quotMeasure.md#frag-a328a1c7) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`integral_thetaOnRealData_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/13-integral_thetaOnRealData_eq_zero.md#frag-4d22b69d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`isSchwartzVector_realPairWeil`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/14-isSchwartzVector_realPairWeil.md#frag-b1d26d17) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_equalRankThetaRatio_const_ne_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/21-exists_equalRankThetaRatio_const_ne_zero.md#frag-f07d6201) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`thetaLargeVanishes_of_equalRankThetaRatio_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/15-thetaLargeVanishes_of_equalRankThetaRatio_eq_zero.md#frag-93d504ac) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exists_equalRankThetaRatio_ne_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/16-exists_equalRankThetaRatio_ne_zero.md#frag-f3ac2ccb) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exists_thetaLarge_eq_mul_quotMeasure`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/18-exists_thetaLarge_eq_mul_quotMeasure.md#frag-a328a1c7) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exists_equalRankThetaRatio_const_ne_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/21-exists_equalRankThetaRatio_const_ne_zero.md#frag-f07d6201) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-ebba93ca"></a>
 ## 1 · `isSchwartzVector_vacVector` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=046d051e7ddf noted=046d051e7ddf -->

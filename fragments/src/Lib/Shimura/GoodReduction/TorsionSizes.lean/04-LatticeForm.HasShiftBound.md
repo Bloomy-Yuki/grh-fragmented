@@ -39,18 +39,18 @@ content_hash: b8f7ff51a631
 - [`torsionPoints`, `LatticeForm.sizes`](02-torsionPoints-and-5-more.md#frag-a7d03d66)
 
 **Used by:**
-- [`hasMultiplicativeNorm_of_frequently_hasShiftBound`](../MultiplicativeNorm.lean/24-hasMultiplicativeNorm_of_frequently_hasShiftBound.md#frag-3ad984be) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`hasShiftBound_of_torsionAction`](../MultiplicativeNorm.lean/22-hasShiftBound_of_torsionAction.md#frag-59c15d0c) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`eventually_hasShiftBound`](../MultiplicativeNorm.lean/23-eventually_hasShiftBound.md#frag-660a181d) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`LatticeForm.HasShiftBound.of_isPosRiemann_sub`](19-LatticeForm.HasShiftBound.of_isPosRiemann_sub.md#frag-7bf032bd)
 - [`hasShiftBound_one_of_ker`](../MultiplicativeNorm.lean/20-hasShiftBound_one_of_ker.md#frag-ef538bee) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`hasShiftBound_of_torsionAction`](../MultiplicativeNorm.lean/22-hasShiftBound_of_torsionAction.md#frag-f210ea4f) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`eventually_hasShiftBound`](../MultiplicativeNorm.lean/23-eventually_hasShiftBound.md#frag-660a181d) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`hasMultiplicativeNorm_of_frequently_hasShiftBound`](../MultiplicativeNorm.lean/24-hasMultiplicativeNorm_of_frequently_hasShiftBound.md#frag-3ad984be) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`LatticeForm.HasShiftBound.of_isPosRiemann_sub`](19-LatticeForm.HasShiftBound.of_isPosRiemann_sub.md#frag-7bf032bd)
 <!-- /frag:links -->
 
 <a id="frag-e63fb9b8"></a>
 ## 1 · `LatticeForm.HasShiftBound` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5977987d066b noted=5977987d066b -->

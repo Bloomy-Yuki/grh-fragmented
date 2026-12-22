@@ -49,15 +49,15 @@ content_hash: 5e0132b34239
 
 **Used by:**
 - [`exists_lastPathBranching_equivariant`](17-exists_lastPathBranching_equivariant.md#frag-5991e57f)
-- [`exists_integral_eq_lastPathPairing`](19-exists_integral_eq_lastPathPairing.md#frag-6b8446b2)
 - [`norm_dotProduct_lastPathBranching_mulVec_le`](18-norm_dotProduct_lastPathBranching_mulVec_le.md#frag-af2d0e12)
+- [`exists_integral_eq_lastPathPairing`](19-exists_integral_eq_lastPathPairing.md#frag-6b8446b2)
 <!-- /frag:links -->
 
 <a id="frag-79e4da77"></a>
 ## 1 · `isBranchingPairing_lastPathBranching` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=67cf44635c8e noted=67cf44635c8e -->

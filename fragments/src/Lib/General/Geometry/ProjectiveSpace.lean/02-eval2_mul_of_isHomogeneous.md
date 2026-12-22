@@ -38,19 +38,19 @@ content_hash: b2b5fc43135e
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`_root_.New.ProjSpace.surjective_eval₂Hom_coordFraction`](27-_root_.New.ProjSpace.surjective_eval2Hom_coordFraction.md#frag-1f4de77a)
 - [`aeval_smul_of_isHomogeneous`](../../../Cohomology/PointClass/NoetherNormalization.lean/03-aeval_smul_of_isHomogeneous.md#frag-34aead80) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
-- [`exists_mul_pow_mem_formSpan_of_isSection`](../SerreTheorem.lean/11-exists_mul_pow_mem_formSpan_of_isSection.md#frag-3a139ab0) · `src/Lib/General/Geometry/SerreTheorem.lean`
-- [`isCutOutAt_reduction`](../../../Shimura/ThetaNormality/RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-7b5c1387) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
-- [`isSmallForm_iff_forall_eval_map_eq_zero`](../../../Shimura/ThetaNormality/RiemannRelation.lean/15-isSmallForm_iff_forall_eval_map_eq_zero.md#frag-a5549e24) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`_root_.New.ProjSpace.surjective_eval₂Hom_coordFraction`](27-_root_.New.ProjSpace.surjective_eval2Hom_coordFraction.md#frag-1f4de77a)
 - [`eventually_mem_formSpan_of_mul`](../SerreTheorem.lean/08-eventually_mem_formSpan_of_mul.md#frag-b9827292) · `src/Lib/General/Geometry/SerreTheorem.lean`
+- [`exists_mul_pow_mem_formSpan_of_isSection`](../SerreTheorem.lean/11-exists_mul_pow_mem_formSpan_of_isSection.md#frag-3a139ab0) · `src/Lib/General/Geometry/SerreTheorem.lean`
+- [`isSmallForm_iff_forall_eval_map_eq_zero`](../../../Shimura/ThetaNormality/RiemannRelation.lean/15-isSmallForm_iff_forall_eval_map_eq_zero.md#frag-a5549e24) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`isCutOutAt_reduction`](../../../Shimura/ThetaNormality/RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-7b5c1387) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 <!-- /frag:links -->
 
 <a id="frag-0b2f40a0"></a>
 ## 1 · `eval₂_mul_of_isHomogeneous` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8ec4ca4a00e6 noted=8ec4ca4a00e6 -->

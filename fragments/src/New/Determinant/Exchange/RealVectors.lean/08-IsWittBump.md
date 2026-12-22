@@ -39,17 +39,17 @@ content_hash: 51ffffca01f2
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`IsWittBump.isPeriodIdentity`](26-IsWittBump.isPeriodIdentity.md#frag-04e3651a)
-- [`IsWittBump.eventually_bump_frameProjection_ne_zero`](25-IsWittBump.eventually_bump_frameProjection_ne_zero.md#frag-581bc5d7)
-- [`IsWittBump.exists_mul_fromRows_mul_eq_of_ne_zero`](24-IsWittBump.exists_mul_fromRows_mul_eq_of_ne_zero.md#frag-6cca86af)
 - [`exists_contDiff_witt_and_bump`](09-exists_contDiff_witt_and_bump.md#frag-baa40f24)
+- [`IsWittBump.exists_mul_fromRows_mul_eq_of_ne_zero`](24-IsWittBump.exists_mul_fromRows_mul_eq_of_ne_zero.md#frag-6cca86af)
+- [`IsWittBump.eventually_bump_frameProjection_ne_zero`](25-IsWittBump.eventually_bump_frameProjection_ne_zero.md#frag-581bc5d7)
+- [`IsWittBump.isPeriodIdentity`](26-IsWittBump.isPeriodIdentity.md#frag-04e3651a)
 <!-- /frag:links -->
 
 <a id="frag-dab61466"></a>
 ## 1 · `IsWittBump` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e897837e3111 noted=e897837e3111 -->

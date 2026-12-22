@@ -37,15 +37,17 @@ content_hash: 2252757cc5d7
 
 **Depends on:**
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/README.md)
+- [`src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`](../../LinearAlgebra/BlockEmbeddings.lean/README.md)
+- [`src/Lib/Weil/DualPair/KernelDecay.lean`](../../../Weil/DualPair/KernelDecay.lean/README.md)
+- [`src/Lib/Weil/DualPair/KernelLaws.lean`](../../../Weil/DualPair/KernelLaws.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-2278bed0"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=369938e4a790 noted=369938e4a790 -->
@@ -59,10 +61,7 @@ import Lib.Weil.DualPair.KernelLaws
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-3e53ebe4"></a>

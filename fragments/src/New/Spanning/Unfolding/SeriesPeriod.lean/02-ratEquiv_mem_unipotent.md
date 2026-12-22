@@ -47,15 +47,15 @@ content_hash: 54b33735de05
 
 **Used by:**
 - [`ratEquiv_classUnipotent_mem_besselGroup`](10-classPoint_eq_inclXFin-and-3-more.md#frag-638667e3)
-- [`exists_ratBessel_mul_mem_coset`](20-exists_ratBessel_mul_mem_coset.md#frag-acaeea7c)
 - [`classUnipotentToReal`](11-classSection-and-1-more.md#frag-be1d7d4e)
+- [`exists_ratBessel_mul_mem_coset`](20-exists_ratBessel_mul_mem_coset.md#frag-acaeea7c)
 <!-- /frag:links -->
 
 <a id="frag-eaf88b7d"></a>
 ## 1 · `ratEquiv_mem_unipotent` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c4801b45f8c8 noted=c4801b45f8c8 -->

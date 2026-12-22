@@ -45,37 +45,37 @@ content_hash: fcd5c2b695c1
 - [`New.Variety.powers_le_comap_powers`](../../../General/Algebra/CohomologyBaseChange.lean/20-New.Variety.powers_le_comap_powers.md#frag-40e385dc) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 
 **Used by:**
-- [`HodgeTatePair.galTwist`, `HodgeTatePair.twistForms`](../GaloisWeight.lean/05-twistGenericCoeff-and-2-more.md#frag-0051fcdd) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`thickeningOver.teichmullerLift_epsTilt`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/08-thickeningOver.teichmullerLift_epsTilt.md#frag-079da966) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`instance : Algebra k ℂ_[p]`](25-instance-Algebra-k-C_-p-and-3-more.md#frag-1ebff459)
-- [`PairRestrictBijective`](../Map.lean/29-PairRestrictBijective.md#frag-27288c78) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`New.Variety.ellAdicCohom.woods_hole`](../../../Cohomology/WoodsHole.lean/05-New.Variety.ellAdicCohom.woods_hole.md#frag-290e5c25) · `src/Lib/Cohomology/WoodsHole.lean`
-- [`New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero`](../../../Cohomology/WoodsHole.lean/04-New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero.md#frag-2f930d76) · `src/Lib/Cohomology/WoodsHole.lean`
-- [`code`](../Map.lean/01-imports.md#frag-37b92fcc) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`thickeningOver.mulMu_twist`](../GaloisWeight.lean/04-thickeningOver.mulMu_twist.md#frag-39cf7cd8) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_injective`](../../../Cohomology/PointClass/ProjectiveSpace.lean/25-New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_inj.md#frag-40323a21) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
-- [`New.Variety.linearIndepOn_hodgeTateMap_pointClass`](../../../Cohomology/PointClass/LinearIndependence.lean/20-New.Variety.linearIndepOn_hodgeTateMap_pointClass.md#frag-50fabe4d) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`New.Variety.Model.isNullHecke_mul_of_kills_weight`](../../../Shimura/Eigenspace.lean/08-New.Variety.Model.isNullHecke_mul_of_kills_weight.md#frag-5769f996) · `src/Lib/Shimura/Eigenspace.lean`
-- [`hodgeTateMap_galois_twist`](../GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-6b082012) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`HodgeTatePair.contractionPow_galTwist`](../GaloisWeight.lean/06-HodgeTatePair.contractionPow_galTwist.md#frag-741b17d5) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/25-New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne.md#frag-8a6b0b39) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`tiltTheory`](../../Primitive/PeriodCoefficients.lean/23-tiltTheory.md#frag-b101fe2c) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-b7adad86) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet`](../../../Cohomology/PointClass/LinearIndependence.lean/17-New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet.md#frag-c387d5cc) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`code`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/01-imports.md#frag-d5e92dbd) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`PairH`](../Map.lean/15-PairH.md#frag-da28c46b) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`New.Variety.exists_hasHodgeTateWeight`](../PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-efac18c5) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 - [`New.Variety.exists_map_separating_class`](../../../Cohomology/PointClass/LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f81e65ec) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.linearIndepOn_hodgeTateMap_pointClass`](../../../Cohomology/PointClass/LinearIndependence.lean/20-New.Variety.linearIndepOn_hodgeTateMap_pointClass.md#frag-50fabe4d) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [commands](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/01-imports.md#frag-d5e92dbd) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`thickeningOver.teichmullerLift_epsTilt`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/08-thickeningOver.teichmullerLift_epsTilt.md#frag-079da966) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/25-New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne.md#frag-8a6b0b39) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-b7adad86) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_injective`](../../../Cohomology/PointClass/ProjectiveSpace.lean/25-New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_inj.md#frag-40323a21) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero`](../../../Cohomology/WoodsHole.lean/04-New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero.md#frag-2f930d76) · `src/Lib/Cohomology/WoodsHole.lean`
+- [`New.Variety.ellAdicCohom.woods_hole`](../../../Cohomology/WoodsHole.lean/05-New.Variety.ellAdicCohom.woods_hole.md#frag-290e5c25) · `src/Lib/Cohomology/WoodsHole.lean`
+- [`thickeningOver.mulMu_twist`](../GaloisWeight.lean/04-thickeningOver.mulMu_twist.md#frag-39cf7cd8) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`HodgeTatePair.galTwist`, `HodgeTatePair.twistForms`](../GaloisWeight.lean/05-twistGenericCoeff-and-2-more.md#frag-0051fcdd) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`HodgeTatePair.contractionPow_galTwist`](../GaloisWeight.lean/06-HodgeTatePair.contractionPow_galTwist.md#frag-741b17d5) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`hodgeTateMap_galois_twist`](../GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-6b082012) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`instance : Algebra k ℂ_[p]`](25-instance-Algebra-k-C_-p-and-3-more.md#frag-1ebff459)
+- [commands](../Map.lean/01-imports.md#frag-37b92fcc) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`PairH`](../Map.lean/15-PairH.md#frag-da28c46b) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`PairRestrictBijective`](../Map.lean/29-PairRestrictBijective.md#frag-27288c78) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`New.Variety.exists_hasHodgeTateWeight`](../PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-efac18c5) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`tiltTheory`](../../Primitive/PeriodCoefficients.lean/23-tiltTheory.md#frag-b101fe2c) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`New.Variety.Model.isNullHecke_mul_of_kills_weight`](../../../Shimura/Eigenspace.lean/08-New.Variety.Model.isNullHecke_mul_of_kills_weight.md#frag-5769f996) · `src/Lib/Shimura/Eigenspace.lean`
+- [`genericStructureMap_coe`](05-genericStructureMap_coe.md#frag-f74b263a)
 - [`mapGeneric`](16-mapGeneric.md#frag-9c4caab2)
 - [`exists_periodAlg_iso_genericAlg`](24-exists_periodAlg_iso_genericAlg.md#frag-f561851e)
-- [`genericStructureMap_coe`](05-genericStructureMap_coe.md#frag-f74b263a)
-- [`exact_mulMu_proj`](33-exact_mulMu_proj.md#frag-106c1e15)
-- [`thetaGeneric_algebraMap_ainf`](07-thetaGeneric_algebraMap_ainf.md#frag-28e3999e)
-- [`existsUnique_lift_thickening`](13-existsUnique_lift_thickening.md#frag-391a86e9)
-- [`PadicTest.genericStructureMap_twist`](../GaloisWeight.lean/02-PadicTest.genericStructureMap_twist.md#frag-3d6bfe6d) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`thickeningProj_uniqueLift`, `eq_uniqueLift`](15-thickeningProj_uniqueLift-and-1-more.md#frag-7856b331)
 - [`exists_isTodaCancellation_etaClass`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-904cf6bb) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`PadicTest.genericStructureMap_twist`](../GaloisWeight.lean/02-PadicTest.genericStructureMap_twist.md#frag-3d6bfe6d) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`thetaGeneric_algebraMap_ainf`](07-thetaGeneric_algebraMap_ainf.md#frag-28e3999e)
+- [`existsUnique_lift_thickening`](13-existsUnique_lift_thickening.md#frag-7b0a6e74)
+- [`thickeningProj_uniqueLift`, `eq_uniqueLift`](15-thickeningProj_uniqueLift-and-1-more.md#frag-7856b331)
 - [`mapThickening_uniqueLift`](20-mapThickening_uniqueLift.md#frag-b8f22071)
+- [`exact_mulMu_proj`](33-exact_mulMu_proj.md#frag-106c1e15)
 <!-- /frag:links -->
 
 <a id="frag-ab4d2bf5"></a>

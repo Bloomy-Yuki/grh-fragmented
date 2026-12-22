@@ -48,7 +48,7 @@ content_hash: 9f07a8612b98
 ## 1 · `subsingleton_of_mem_span_of_mem_span_one_sub` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e8fec8fee0cc noted=e8fec8fee0cc -->

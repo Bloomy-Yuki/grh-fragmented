@@ -43,15 +43,15 @@ content_hash: 1754febea84b
 - [`exists_idele_classGroup_hom`](12-exists_idele_classGroup_hom.md#frag-9c50f318)
 
 **Used by:**
+- [`hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem`](../../Global/AlbertBrauerHasseNoether.lean/13-hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem.md#frag-fd1373db) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`index_le_finrank_of_adeleNorm_mem`](../../Global/AlbertBrauerHasseNoether.lean/14-index_le_finrank_of_adeleNorm_mem.md#frag-0f25cdc5) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`New.frequently_prime_uniformizer_div_mem_of_adeleNorm_mem`](../../Global/AlbertBrauerHasseNoether.lean/15-New.frequently_prime_uniformizer_div_mem_of_adeleNorm_mem.md#frag-224285cf) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`New.second_inequality`](../../Global/AlbertBrauerHasseNoether.lean/16-New.second_inequality.md#frag-319674ad) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`norm_eq_one`](../../HeckeL/ContinuationAtOne.lean/09-norm_eq_one.md#frag-a5c23274) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
+- [`exists_comp_artinMap`](../../Global/ExistenceTheorem.lean/33-exists_comp_artinMap.md#frag-efd45445) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`isClosed_range_artinMap`](../../Global/NormTheorems.lean/02-isClosed_range_artinMap.md#frag-e2122281) · `src/Lib/ClassField/Global/NormTheorems.lean`
 - [`exists_pow_eq_prod`](../../HeckeCharacter/AlgebraicValues.lean/02-exists_pow_eq_prod.md#frag-ac1bdc04) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
 - [`finite_u1_classGroup`](../../HeckeCharacter/Basic.lean/24-finite_u1_classGroup.md#frag-bc635a99) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
-- [`isClosed_range_artinMap`](../../Global/NormTheorems.lean/02-isClosed_range_artinMap.md#frag-e2122281) · `src/Lib/ClassField/Global/NormTheorems.lean`
-- [`exists_comp_artinMap`](../../Global/ExistenceTheorem.lean/33-exists_comp_artinMap.md#frag-efd45445) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem`](../../Global/AlbertBrauerHasseNoether.lean/13-hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem.md#frag-fd1373db) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`norm_eq_one`](../../HeckeL/ContinuationAtOne.lean/09-norm_eq_one.md#frag-a5c23274) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
 <!-- /frag:links -->
 
 <a id="frag-f5ba8211"></a>

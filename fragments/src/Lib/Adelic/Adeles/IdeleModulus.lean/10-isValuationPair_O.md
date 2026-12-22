@@ -44,19 +44,19 @@ content_hash: 5e7e63378659
 - [`exists_eq_mul_iff_v_le`](../Basic.lean/56-exists_eq_mul_iff_v_le.md#frag-635f71fb) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`exists_eq_mul_diagGL_mul`](../../../Weil/Construction/FiniteMultiplier.lean/26-IsSaturating.mul_of_mem_intGL-and-1-more.md#frag-00813773) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
-- [`exists_basis_hasDegreeGe`](../../../Weil/Periods/GradedLattice.lean/08-exists_basis_hasDegreeGe.md#frag-10aaf7be) · `src/Lib/Weil/Periods/GradedLattice.lean`
-- [`exists_sub_orthogonal_of_zeroTermFin_ne_zero`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/09-exists_sub_orthogonal_of_zeroTermFin_ne_zero.md#frag-27c07f97) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`exists_divisor_assoc_stackOverGenScalar`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/35-exists_divisor_assoc_stackOverGenScalar.md#frag-52d7e9ff) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
-- [`Core.exists_norm_eq_norm_one_add_mul`](../../Landherr.lean/06-Core.exists_norm_eq_norm_one_add_mul.md#frag-53e12b3a) · `src/Lib/Adelic/Landherr.lean`
-- [`exists_isUnit_add_Ô`](../../Witt/WittTheorem.lean/21-exists_isUnit_add_O.md#frag-6c56f1dd) · `src/Lib/Adelic/Witt/WittTheorem.lean`
-- [`exists_isPrimitiveMatrix_basis`](../../../Weil/Periods/PointLattice.lean/16-exists_isPrimitiveMatrix_basis.md#frag-8200a016) · `src/Lib/Weil/Periods/PointLattice.lean`
-- [`isPrimitiveMatrix_of_mulVec_mem_iff`](../../../Weil/Periods/PointLattice.lean/03-isPrimitiveMatrix_of_mulVec_mem_iff.md#frag-97df5f69) · `src/Lib/Weil/Periods/PointLattice.lean`
 - [`map_mulVec_haar_finAdele`](16-map_mulVec_haar_finAdele.md#frag-b38d9ef2)
-- [`isValuationPair_residueRing`](../../../Weil/DualPair/Defs.lean/20-isValuationPair_residueRing.md#frag-d7e9641e) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`encard_le_of_vecMul_mem_smul`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/15-encard_le_of_vecMul_mem_smul.md#frag-e49bcc6e) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
-- [`exists_mem_maxCompact_actsOnFrame`](../../Witt/IwasawaDecomposition.lean/21-exists_mem_maxCompact_actsOnFrame.md#frag-e6a78db5) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`New.isAdelic_Ô`](../LocalFactors.lean/11-New.isAdelic_O.md#frag-fef96a51) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`Core.exists_norm_eq_norm_one_add_mul`](../../Landherr.lean/06-Core.exists_norm_eq_norm_one_add_mul.md#frag-53e12b3a) · `src/Lib/Adelic/Landherr.lean`
+- [`exists_mem_maxCompact_actsOnFrame`](../../Witt/IwasawaDecomposition.lean/21-exists_mem_maxCompact_actsOnFrame.md#frag-e6a78db5) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [`exists_isUnit_add_Ô`](../../Witt/WittTheorem.lean/21-exists_isUnit_add_O.md#frag-6c56f1dd) · `src/Lib/Adelic/Witt/WittTheorem.lean`
+- [`exists_eq_mul_diagGL_mul`](../../../Weil/Construction/FiniteMultiplier.lean/26-IsSaturating.mul_of_mem_intGL-and-1-more.md#frag-00813773) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`isValuationPair_residueRing`](../../../Weil/DualPair/Defs.lean/20-isValuationPair_residueRing.md#frag-d7e9641e) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`exists_basis_hasDegreeGe`](../../../Weil/Periods/GradedLattice.lean/08-exists_basis_hasDegreeGe.md#frag-10aaf7be) · `src/Lib/Weil/Periods/GradedLattice.lean`
+- [`isPrimitiveMatrix_of_mulVec_mem_iff`](../../../Weil/Periods/PointLattice.lean/03-isPrimitiveMatrix_of_mulVec_mem_iff.md#frag-97df5f69) · `src/Lib/Weil/Periods/PointLattice.lean`
+- [`exists_isPrimitiveMatrix_basis`](../../../Weil/Periods/PointLattice.lean/16-exists_isPrimitiveMatrix_basis.md#frag-8200a016) · `src/Lib/Weil/Periods/PointLattice.lean`
+- [`exists_divisor_assoc_stackOverGenScalar`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/35-exists_divisor_assoc_stackOverGenScalar.md#frag-52d7e9ff) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`encard_le_of_vecMul_mem_smul`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/15-encard_le_of_vecMul_mem_smul.md#frag-e49bcc6e) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
+- [`exists_sub_orthogonal_of_zeroTermFin_ne_zero`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/09-exists_sub_orthogonal_of_zeroTermFin_ne_zero.md#frag-27c07f97) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 <!-- /frag:links -->
 
 <a id="frag-22134edc"></a>

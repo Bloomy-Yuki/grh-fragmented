@@ -40,19 +40,19 @@ content_hash: 761dedcb85ed
 - [`BlockIndex.equivSum`](14-BlockIndex.equivSum.md#frag-fc812614)
 
 **Used by:**
-- [`paramsCorrespond_leftPair`](../Parameters.lean/49-paramsCorrespond_leftPair.md#frag-03d72558) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`lastIndexEquiv`](../Columns.lean/34-isLevel_levelX-and-1-more.md#frag-e5ea14d9) · `src/New/UpperBound/Objects/Columns.lean`
 - [`mul_card_gridIndex_add_pow_three_le`](../Parameters.lean/43-mul_card_gridIndex_add_pow_three_le.md#frag-0ae2c9fd) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`paramsCorrespond_grid_succ_left`](../Parameters.lean/44-paramsCorrespond_grid_succ_left.md#frag-53f8d096) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`paramsCorrespond_neg_gridParam_insert_first`](../Parameters.lean/48-paramsCorrespond_neg_gridParam_insert_first.md#frag-a264a5a7) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`lastIndexEquiv`](../Columns.lean/34-isLevel_levelX-and-1-more.md#frag-e5ea14d9) · `src/New/UpperBound/Objects/Columns.lean`
 - [`gridWeight_not`](../Parameters.lean/45-gridWeight_not.md#frag-f182507e) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`paramsCorrespond_neg_gridParam_insert_first`](../Parameters.lean/48-paramsCorrespond_neg_gridParam_insert_first.md#frag-a264a5a7) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`paramsCorrespond_leftPair`](../Parameters.lean/49-paramsCorrespond_leftPair.md#frag-03d72558) · `src/New/UpperBound/Objects/Parameters.lean`
 <!-- /frag:links -->
 
 <a id="frag-4869377e"></a>
 ## 1 · `BlockIndex.card` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4ee5b42576e2 noted=4ee5b42576e2 -->

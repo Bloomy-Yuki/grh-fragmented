@@ -40,39 +40,39 @@ content_hash: 79b77a62e9dd
 - [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`mem_frameBox_of_mem_boxedPoints`](../../RemainingTerms/Box.lean/16-mem_frameBox_of_mem_boxedPoints.md#frag-08516cfb) · `src/New/Spanning/RemainingTerms/Box.lean`
-- [`IsBoxPartitionOfUnity.mem_frameBox`](../../Unfolding/Packing.lean/05-IsBoxPartitionOfUnity.mem_frameBox.md#frag-185d58e0) · `src/New/Spanning/Unfolding/Packing.lean`
-- [`besselLength_le_of_norm_orthoFrame`](34-besselLength_le_of_norm_orthoFrame.md#frag-2fee5ab1)
 - [`norm_add_one_le_of_mem_frameBox`](16-norm_add_one_le_of_mem_frameBox.md#frag-3a7ad99e)
-- [`New.BesselSystem.exists_isOpenCellBound`](../OpenCellBound.lean/23-New.BesselSystem.exists_isOpenCellBound.md#frag-3f040f6e) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`New.norm_le_of_besselLength_gramSection_mul_le`](../OpenCellBound.lean/07-New.norm_le_of_besselLength_gramSection_mul_le.md#frag-3f8dc5ed) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`norm_det_le`](../../RemainingTerms/OneRealPlace.lean/32-norm_det_le.md#frag-4a8713c3) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
+- [`besselLength_le_of_norm_orthoFrame`](34-besselLength_le_of_norm_orthoFrame.md#frag-2fee5ab1)
+- [`New.norm_le_of_besselLength_gramSection_mul_le`](../OpenCellBound.lean/07-New.norm_le_of_besselLength_gramSection_mul_le.md#frag-cc65449b) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`New.norm_inv_mul_le_of_besselLength_le`](../OpenCellBound.lean/18-New.norm_inv_mul_le_of_besselLength_le.md#frag-ec059821) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 - [`New.BesselSystem.IsOpenCellBound`](../OpenCellBound.lean/20-New.BesselSystem.IsOpenCellBound.md#frag-5e02cb0f) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`HasCellRank.norm_sharedVectors_le`](../../RemainingTerms/FrameCount.lean/16-HasCellRank.norm_sharedVectors_le.md#frag-5ef72c0f) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
-- [`norm_sum_div_basisScale_smul_frameVector_le`](../../RemainingTerms/FrameCount.lean/10-norm_sum_div_basisScale_smul_frameVector_le.md#frag-6006ca42) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
-- [`enorm_integral_pairKernel_cut_le`](../OpenCellPairing.lean/09-enorm_integral_pairKernel_cut_le.md#frag-625499ed) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
-- [`exists_isCompact_enorm_integral_piKernel_le`](../OpenCellPairing.lean/05-exists_isCompact_enorm_integral_piKernel_le.md#frag-628be9a9) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
-- [`encard_image_frameImage_le`](../../Unfolding/Packing.lean/15-encard_image_frameImage_le.md#frag-6e277894) · `src/New/Spanning/Unfolding/Packing.lean`
-- [`enorm_integral_besselKernel_le`](../../RemainingTerms/Size.lean/12-enorm_integral_besselKernel_le.md#frag-78941199) · `src/New/Spanning/RemainingTerms/Size.lean`
-- [`New.norm_inv_mul_le_of_besselLength_le`](../OpenCellBound.lean/18-New.norm_inv_mul_le_of_besselLength_le.md#frag-8082848a) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`RealPlace.exists_majorant_volumeRatio_inv_pow`](../../RemainingTerms/OneRealPlace.lean/43-RealPlace.exists_majorant_volumeRatio_inv_pow.md#frag-8510b8d3) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
-- [`mem_frameBox_of_classCutoff_ne_zero`](../../Unfolding/Packing.lean/06-mem_frameBox_of_classCutoff_ne_zero.md#frag-86bef55b) · `src/New/Spanning/Unfolding/Packing.lean`
-- [`IsResidueDomain.mem_frameBox`](../../RemainingTerms/Box.lean/15-IsResidueDomain.mem_frameBox.md#frag-8c9b8262) · `src/New/Spanning/RemainingTerms/Box.lean`
-- [`enorm_amplitudeSum_le_orbitBound_top`](../../RemainingTerms/Size.lean/17-enorm_amplitudeSum_le_orbitBound_top.md#frag-acfca881) · `src/New/Spanning/RemainingTerms/Size.lean`
-- [`HasCellRank.exists_majorant_lintegral_le_kernelBound`](../../RemainingTerms/SchurOrbit.lean/20-HasCellRank.exists_majorant_lintegral_le_kernelBound.md#frag-b0d85ce1) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`frameImage_eq_frameImage_one_of_close`](../../Unfolding/Packing.lean/14-frameImage_eq_frameImage_one_of_close.md#frag-b2d80c75) · `src/New/Spanning/Unfolding/Packing.lean`
-- [`norm_coeff_le_norm_sum_frameVector`](../../RemainingTerms/FrameCount.lean/07-norm_coeff_le_norm_sum_frameVector.md#frag-bca8e9bc) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 - [`New.BesselSystem.IsKernelBound`](../OpenCellBound.lean/21-New.BesselSystem.IsKernelBound.md#frag-bf5b74c9) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`IsBoxPartitionOfUnity`](../../Unfolding/Setup.lean/16-IsBoxPartitionOfUnity.md#frag-c72b28c9) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`New.BesselSystem.exists_isOpenCellBound`](../OpenCellBound.lean/23-New.BesselSystem.exists_isOpenCellBound.md#frag-3f040f6e) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`exists_isCompact_enorm_integral_piKernel_le`](../OpenCellPairing.lean/05-exists_isCompact_enorm_integral_piKernel_le.md#frag-628be9a9) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
 - [`hasCompactSupport_and_enorm_integral_piKernel_le`](../OpenCellPairing.lean/06-hasCompactSupport_and_enorm_integral_piKernel_le.md#frag-ca4f75d4) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
+- [`enorm_integral_pairKernel_cut_le`](../OpenCellPairing.lean/09-enorm_integral_pairKernel_cut_le.md#frag-625499ed) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
+- [`IsResidueDomain.mem_frameBox`](../../RemainingTerms/Box.lean/15-IsResidueDomain.mem_frameBox.md#frag-8c9b8262) · `src/New/Spanning/RemainingTerms/Box.lean`
+- [`mem_frameBox_of_mem_boxedPoints`](../../RemainingTerms/Box.lean/16-mem_frameBox_of_mem_boxedPoints.md#frag-08516cfb) · `src/New/Spanning/RemainingTerms/Box.lean`
+- [`norm_coeff_le_norm_sum_frameVector`](../../RemainingTerms/FrameCount.lean/07-norm_coeff_le_norm_sum_frameVector.md#frag-bca8e9bc) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`norm_sum_div_basisScale_smul_frameVector_le`](../../RemainingTerms/FrameCount.lean/10-norm_sum_div_basisScale_smul_frameVector_le.md#frag-6006ca42) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`HasCellRank.norm_sharedVectors_le`](../../RemainingTerms/FrameCount.lean/16-HasCellRank.norm_sharedVectors_le.md#frag-5ef72c0f) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`norm_det_le`](../../RemainingTerms/OneRealPlace.lean/32-norm_det_le.md#frag-4a8713c3) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
+- [`RealPlace.exists_majorant_volumeRatio_inv_pow`](../../RemainingTerms/OneRealPlace.lean/43-RealPlace.exists_majorant_volumeRatio_inv_pow.md#frag-8510b8d3) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
+- [`HasCellRank.exists_majorant_lintegral_le_kernelBound`](../../RemainingTerms/SchurOrbit.lean/20-HasCellRank.exists_majorant_lintegral_le_kernelBound.md#frag-b0d85ce1) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`enorm_integral_besselKernel_le`](../../RemainingTerms/Size.lean/12-enorm_integral_besselKernel_le.md#frag-78941199) · `src/New/Spanning/RemainingTerms/Size.lean`
+- [`enorm_amplitudeSum_le_orbitBound_top`](../../RemainingTerms/Size.lean/17-enorm_amplitudeSum_le_orbitBound_top.md#frag-acfca881) · `src/New/Spanning/RemainingTerms/Size.lean`
+- [`IsBoxPartitionOfUnity.mem_frameBox`](../../Unfolding/Packing.lean/05-IsBoxPartitionOfUnity.mem_frameBox.md#frag-185d58e0) · `src/New/Spanning/Unfolding/Packing.lean`
+- [`mem_frameBox_of_classCutoff_ne_zero`](../../Unfolding/Packing.lean/06-mem_frameBox_of_classCutoff_ne_zero.md#frag-86bef55b) · `src/New/Spanning/Unfolding/Packing.lean`
+- [`frameImage_eq_frameImage_one_of_close`](../../Unfolding/Packing.lean/14-frameImage_eq_frameImage_one_of_close.md#frag-b2d80c75) · `src/New/Spanning/Unfolding/Packing.lean`
+- [`encard_image_frameImage_le`](../../Unfolding/Packing.lean/15-encard_image_frameImage_le.md#frag-6e277894) · `src/New/Spanning/Unfolding/Packing.lean`
 - [`tsum_le_of_le_classCutoff_mul`](../../Unfolding/Packing.lean/16-tsum_le_of_le_classCutoff_mul.md#frag-cd4f4b95) · `src/New/Spanning/Unfolding/Packing.lean`
+- [`IsBoxPartitionOfUnity`](../../Unfolding/Setup.lean/16-IsBoxPartitionOfUnity.md#frag-c72b28c9) · `src/New/Spanning/Unfolding/Setup.lean`
 <!-- /frag:links -->
 
 <a id="frag-2379eef2"></a>
 ## 1 · `frameBox` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=14373bcc560a noted=14373bcc560a -->

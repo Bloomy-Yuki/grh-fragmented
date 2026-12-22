@@ -49,7 +49,7 @@ content_hash: fe5355280995
 ## 1 · `DescentPair.stdLevelIndex_mul_blockMass` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=61c5954d5c3c noted=61c5954d5c3c -->

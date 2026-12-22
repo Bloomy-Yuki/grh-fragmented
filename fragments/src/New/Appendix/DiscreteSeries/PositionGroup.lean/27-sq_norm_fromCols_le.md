@@ -46,7 +46,7 @@ content_hash: 7acc521cca82
 ## 1 · `sq_norm_fromCols_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d2cc7b8c0391 noted=d2cc7b8c0391 -->

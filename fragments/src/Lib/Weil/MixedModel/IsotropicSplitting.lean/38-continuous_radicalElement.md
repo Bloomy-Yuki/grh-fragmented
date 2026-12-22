@@ -49,7 +49,7 @@ content_hash: 8f09f812b543
 ## 1 · `continuous_radicalElement` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=13b73c2f7e5a noted=13b73c2f7e5a -->

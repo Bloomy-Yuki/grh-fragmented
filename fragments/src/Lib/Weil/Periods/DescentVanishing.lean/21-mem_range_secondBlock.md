@@ -54,9 +54,9 @@ content_hash: 3dc5f385d842
 - [`G.adeleMatrix_sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/26-G.adeleMatrix_sum.md#frag-e7af81d1) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
+- [`movedFrame_secondBlock_mul`](22-movedFrame_secondBlock_mul-and-6-more.md#frag-c3f0dd6a)
 - [`blockPeriod_eq_of_movedFrame_eq`](29-blockPeriod_eq_of_movedFrame_eq.md#frag-6ae292c3)
 - [`mem_map_Gamma_secondBlock`](30-mem_map_Gamma_secondBlock.md#frag-75f4921c)
-- [`movedFrame_secondBlock_mul`](22-movedFrame_secondBlock_mul-and-6-more.md#frag-c3f0dd6a)
 <!-- /frag:links -->
 
 <a id="frag-53d0c837"></a>

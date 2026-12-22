@@ -27,7 +27,7 @@
 | 15 | [`le_one_add_nine_mul_of_le_add`](15-le_one_add_nine_mul_of_le_add.md) | lemma | 456–462 | — | — | ⬜ | *not described yet* |
 | 16 | [`sum_secondMoment_le`](16-sum_secondMoment_le.md) | theorem | 465–546 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [EnergyEstimate.lean](../../MainTerm/EnergyEstimate.lean/README.md) · [PositiveType.lean](../../SecondMoment/PositiveType.lean/README.md) · [SquareExpansion.lean](../SquareExpansion.lean/README.md)
+**Uses files:** [`src/New/Spanning/MainTerm/EnergyEstimate.lean`](../../MainTerm/EnergyEstimate.lean/README.md) · [`src/New/Spanning/SecondMoment/PositiveType.lean`](../../SecondMoment/PositiveType.lean/README.md) · [`src/New/Spanning/Unfolding/SquareExpansion.lean`](../SquareExpansion.lean/README.md)
 
-**Used by files:** [Moments.lean](../Moments.lean/README.md)
+**Used by files:** [`src/New/Spanning/Unfolding/Moments.lean`](../Moments.lean/README.md)
 <!-- /frag:index -->

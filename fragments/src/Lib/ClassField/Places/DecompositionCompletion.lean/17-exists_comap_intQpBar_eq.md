@@ -44,11 +44,11 @@ content_hash: ad0ce505aae1
 - [`smul_eq_comap`](../GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-fd3deb4e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`exists_inertia_cyclotomicChar_eq`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/06-exists_inertia_cyclotomicChar_eq.md#frag-133bba2a) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`localChart`](../../../../New/Congruences/LocalLoss/Basic.lean/17-localChart.md#frag-59340148) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`IsPlaceOver.exists_isCompletionEmb`](20-IsPlaceOver.exists_isCompletionEmb.md#frag-6972bc06)
 - [`maximalIdeal_le_radical_span`](../../../Cohomology/SmoothBaseChange.lean/05-maximalIdeal_le_radical_span.md#frag-e7b3e8e2) · `src/Lib/Cohomology/SmoothBaseChange.lean`
+- [`exists_inertia_cyclotomicChar_eq`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/06-exists_inertia_cyclotomicChar_eq.md#frag-133bba2a) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`New.GaloisRep.exists_place_apart`](../../../GaloisRep/Main/SplitCase.lean/03-New.GaloisRep.exists_place_apart.md#frag-f7495539) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`localChart`](../../../../New/Congruences/LocalLoss/Basic.lean/17-localChart.md#frag-59340148) · `src/New/Congruences/LocalLoss/Basic.lean`
 <!-- /frag:links -->
 
 <a id="frag-d8f56cad"></a>

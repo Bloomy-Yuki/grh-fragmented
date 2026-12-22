@@ -44,9 +44,9 @@ content_hash: 3155f6f5cdb2
 - [`scaledDisc_t`](29-isOrderTwo_t-and-3-more.md#frag-49f4670a)
 
 **Used by:**
+- [`CMLattice.chowla_selberg`](../ChowlaSelberg.lean/20-CMLattice.chowla_selberg.md#frag-dd2c77fa) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`norm_a₁_le_one`](../Integrality/TorsionValues.lean/04-norm_a1_le_one.md#frag-0f32a041) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`norm_squarePair_two_pow_mul`](../Integrality/TorsionValues.lean/24-norm_squarePair_two_pow_mul.md#frag-4177ded0) · `src/Lib/CM/Integrality/TorsionValues.lean`
-- [`CMLattice.chowla_selberg`](../ChowlaSelberg.lean/20-CMLattice.chowla_selberg.md#frag-dd2c77fa) · `src/Lib/CM/ChowlaSelberg.lean`
 <!-- /frag:links -->
 
 <a id="frag-7810ed17"></a>

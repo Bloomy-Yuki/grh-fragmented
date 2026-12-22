@@ -55,7 +55,7 @@ content_hash: e151551f6312
 ## 1 · `PairingSide.exists_lift_pow_smul_of_killsCokernel_stepBack` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ec88d9fd579d noted=ec88d9fd579d -->

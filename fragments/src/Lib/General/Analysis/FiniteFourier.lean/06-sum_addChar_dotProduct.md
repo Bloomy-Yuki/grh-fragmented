@@ -39,17 +39,17 @@ content_hash: 029e16e92781
 - [`AddChar.map_sum_eq_prod`](02-AddChar.map_sum_eq_prod.md#frag-d623fb5b)
 
 **Used by:**
+- [`sum_addChar_trace_mul`](07-sum_addChar_trace_mul.md#frag-f9007b07)
 - [`schrodingerOp_single_eq_mean_translate_projOn`](../../../Weil/DualPair/Defs.lean/35-schrodingerOp_single_eq_mean_translate_projOn.md#frag-3a157154) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`expect_addChar_dotProduct`](../../../../New/Spanning/SecondMoment/PositiveType.lean/04-expect_addChar_dotProduct.md#frag-54bd31cf) · `src/New/Spanning/SecondMoment/PositiveType.lean`
 - [`orthonormal_addChar_div_sqrt`](../../../../New/Spanning/SecondMoment/PositiveType.lean/05-orthonormal_addChar_div_sqrt.md#frag-f4b27e8d) · `src/New/Spanning/SecondMoment/PositiveType.lean`
-- [`sum_addChar_trace_mul`](07-sum_addChar_trace_mul.md#frag-f9007b07)
 <!-- /frag:links -->
 
 <a id="frag-db093711"></a>
 ## 1 · `sum_addChar_dotProduct` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d0a3ce46c187 noted=d0a3ce46c187 -->

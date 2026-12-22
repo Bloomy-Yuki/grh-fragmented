@@ -48,7 +48,7 @@ content_hash: fc0e4b9f383f
 ## 1 · `TestFunction.integrable_prodMk_left` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6779dd998bc1 noted=6779dd998bc1 -->

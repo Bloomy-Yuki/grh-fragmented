@@ -42,18 +42,18 @@ content_hash: 5d125d3965bd
 - [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
+- [`IsAcyclicOver.of_bijective`](../FilteredLimits.lean/11-IsAcyclicOver.of_bijective.md#frag-f8b09141) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`IsRelAffine.hasCohomDenseImage_of_lifts`](../ProperFunctors.lean/18-IsRelAffine.hasCohomDenseImage_of_lifts.md#frag-1947bfe0) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`DepthVanishing.subsingleton_of_isWeaklyRegular`](../../Hodge/DepthVanishing.lean/09-DepthVanishing.subsingleton_of_isWeaklyRegular.md#frag-7e2731cf) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
-- [`IsAffinelyCovered.devissage_bijective`](../../../PadicComparison/Descent/TestCovers.lean/25-IsAffinelyCovered.devissage_bijective.md#frag-8a7d8fc6) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`exists_isPointwiseSurjective_and_isAcyclicAt`](../../../PadicComparison/Descent/AlmostDescent.lean/30-exists_isPointwiseSurjective_and_isAcyclicAt.md#frag-c7e22bc1) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`IsAcyclicOver.of_bijective`](../FilteredLimits.lean/11-IsAcyclicOver.of_bijective.md#frag-f8b09141) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`IsAffinelyCovered.devissage_bijective`](../../../PadicComparison/Descent/TestCovers.lean/25-IsAffinelyCovered.devissage_bijective.md#frag-8a7d8fc6) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 <!-- /frag:links -->
 
 <a id="frag-352fc80c"></a>
 ## 1 · `pointMap_id_bijective_of_fullyFaithful` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1e7dc3e75a13 noted=1e7dc3e75a13 -->

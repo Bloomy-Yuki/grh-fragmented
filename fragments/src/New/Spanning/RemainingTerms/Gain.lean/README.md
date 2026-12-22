@@ -43,7 +43,7 @@
 | 31 | [`pairDiscriminant_sq_le`](31-pairDiscriminant_sq_le.md) | theorem | 863–909 | — | — | ⬜ | *not described yet* |
 | 32 | [`IsNear.levelGauge_le`](32-IsNear.levelGauge_le.md) | lemma | 912–976 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Cut.lean](../Cut.lean/README.md)
+**Uses files:** [`src/New/Spanning/RemainingTerms/Cut.lean`](../Cut.lean/README.md)
 
-**Used by files:** [Count.lean](../Count.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/Count.lean`](../Count.lean/README.md)
 <!-- /frag:index -->

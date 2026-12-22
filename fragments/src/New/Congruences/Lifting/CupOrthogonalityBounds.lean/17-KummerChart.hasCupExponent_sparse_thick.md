@@ -54,7 +54,7 @@ content_hash: 27d9237033ae
 ## 1 · `KummerChart.hasCupExponent_sparse_thick` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=02067216f559 noted=02067216f559 -->

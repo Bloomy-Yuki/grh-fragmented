@@ -45,7 +45,7 @@ content_hash: 2d1ec3601e8e
 ## 1 · `IsNearIsometry.mono` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4b2d4107d24d noted=4b2d4107d24d -->

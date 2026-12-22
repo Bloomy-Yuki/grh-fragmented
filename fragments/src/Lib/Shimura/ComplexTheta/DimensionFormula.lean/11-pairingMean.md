@@ -40,17 +40,17 @@ content_hash: d1a351751231
 - [`pairingIntegrand`](09-pairingIntegrand.md#frag-c59003b5)
 
 **Used by:**
-- [`IsAppellHumbert.exists_injective_to_dual_quotient`](15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-041e1f4d)
-- [`pairingMean_eq_zero_of_eq_zero`](14-pairingMean_eq_zero_of_eq_zero.md#frag-64eca4ca)
-- [`pairingMean_neg`](13-pairingMean_neg.md#frag-7174c8d3)
 - [`differentiable_pairingMean`](12-differentiable_pairingMean.md#frag-85bae621)
+- [`pairingMean_neg`](13-pairingMean_neg.md#frag-f3093c64)
+- [`pairingMean_eq_zero_of_eq_zero`](14-pairingMean_eq_zero_of_eq_zero.md#frag-64eca4ca)
+- [`IsAppellHumbert.exists_injective_to_dual_quotient`](15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-041e1f4d)
 <!-- /frag:links -->
 
 <a id="frag-11fa468b"></a>
 ## 1 · `pairingMean` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3e045764bf8e noted=3e045764bf8e -->

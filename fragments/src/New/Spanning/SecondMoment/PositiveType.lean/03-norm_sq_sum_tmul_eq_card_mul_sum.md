@@ -46,7 +46,7 @@ content_hash: 837ec4c1f394
 ## 1 · `norm_sq_sum_tmul_eq_card_mul_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f38dc99dd0e3 noted=f38dc99dd0e3 -->

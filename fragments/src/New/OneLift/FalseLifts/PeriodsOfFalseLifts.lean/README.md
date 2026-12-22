@@ -26,7 +26,7 @@
 | 14 | [`DividedSplitting.algFormRep_conj_block_eq_self`](14-DividedSplitting.algFormRep_conj_block_eq_self.md) | lemma | 691–728 | — | — | ⬜ | *not described yet* |
 | 15 | [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md) | lemma | 731–796 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HyperbolicPlaneStep.lean](../HyperbolicPlaneStep.lean/README.md)
+**Uses files:** [`src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`](../HyperbolicPlaneStep.lean/README.md)
 
-**Used by files:** [GluingMaps.lean](../../ComparisonOperator/GluingMaps.lean/README.md) · [TwistedValueHeights.lean](../../HeckeValues/TwistedValueHeights.lean/README.md)
+**Used by files:** [`src/New/OneLift/ComparisonOperator/GluingMaps.lean`](../../ComparisonOperator/GluingMaps.lean/README.md) · [`src/New/OneLift/HeckeValues/TwistedValueHeights.lean`](../../HeckeValues/TwistedValueHeights.lean/README.md)
 <!-- /frag:index -->

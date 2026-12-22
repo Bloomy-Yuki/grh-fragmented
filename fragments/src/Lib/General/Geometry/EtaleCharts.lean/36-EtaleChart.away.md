@@ -45,9 +45,9 @@ content_hash: 1b723bfcccf3
 - [`CommAlg.exists_toAway_comp_iff`](25-CommAlg.exists_toAway_comp_iff.md#frag-0c11a2c0)
 
 **Used by:**
+- [`New.Variety.exists_etale_projection`](../../../Cohomology/PointClass/LinearIndependence.lean/08-New.Variety.exists_etale_projection.md#frag-b2539fd0) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`EtaleChart.mem_locus_away`](37-EtaleChart.mem_locus_away.md#frag-11558cd5)
 - [`IsOpenSubfunctor.exists_mem_locus_and_point_mem`](38-IsOpenSubfunctor.exists_mem_locus_and_point_mem.md#frag-9765c022)
-- [`New.Variety.exists_etale_projection`](../../../Cohomology/PointClass/LinearIndependence.lean/08-New.Variety.exists_etale_projection.md#frag-b2539fd0) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`HasAtlas.exists_isCharting`](55-HasAtlas.exists_isCharting.md#frag-ff4dceda)
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 1b723bfcccf3
 ## 1 · `EtaleChart.away` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=473ed4c19c66 noted=473ed4c19c66 -->

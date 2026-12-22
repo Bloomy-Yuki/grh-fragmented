@@ -42,8 +42,8 @@ content_hash: a122385db8a8
 - [`Gauge.one_le_loss`](../Correlations.lean/06-Gauge.one_le_loss.md#frag-424cb138) · `src/New/Spanning/Frames/Correlations.lean`
 
 **Used by:**
-- [`setLIntegral_orthonormalPart_le`](07-setLIntegral_orthonormalPart_le.md#frag-73e6bcc6)
 - [`fourierSqNormLe_floorQuadricMeasure`](../QuadricPlancherel.lean/05-fourierSqNormLe_floorQuadricMeasure.md#frag-928b2325) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
+- [`setLIntegral_orthonormalPart_le`](07-setLIntegral_orthonormalPart_le.md#frag-73e6bcc6)
 <!-- /frag:links -->
 
 <a id="frag-d8b8b1ba"></a>

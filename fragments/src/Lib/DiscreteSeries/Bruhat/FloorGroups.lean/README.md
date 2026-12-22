@@ -66,7 +66,7 @@
 | 54 | [`mem_unitaryLevel_of_besselU_mul`](54-mem_unitaryLevel_of_besselU_mul.md) | lemma | 1074–1107 | — | — | ⬜ | *not described yet* |
 | 55 | [`div_mem_unitaryLevel_of_besselU_mul`](55-div_mem_unitaryLevel_of_besselU_mul.md) | lemma | 1110–1131 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [WittTheorem.lean](../../../Adelic/Witt/WittTheorem.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Witt/WittTheorem.lean`](../../../Adelic/Witt/WittTheorem.lean/README.md)
 
-**Used by files:** [FloorMeasures.lean](../FloorMeasures.lean/README.md) · [QuadricBlocks.lean](../QuadricBlocks.lean/README.md) · [Lengths.lean](../../../../New/Spanning/Frames/Lengths.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`](../FloorMeasures.lean/README.md) · [`src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`](../QuadricBlocks.lean/README.md) · [`src/New/Spanning/Frames/Lengths.lean`](../../../../New/Spanning/Frames/Lengths.lean/README.md)
 <!-- /frag:index -->

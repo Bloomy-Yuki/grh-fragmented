@@ -48,7 +48,7 @@ content_hash: 760fe4270c08
 ## 1 · `card_rootsOfValuation_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=024592c897f1 noted=024592c897f1 -->

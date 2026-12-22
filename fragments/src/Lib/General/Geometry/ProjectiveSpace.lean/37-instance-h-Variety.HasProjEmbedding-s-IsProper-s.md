@@ -46,7 +46,7 @@ content_hash: b00d48187ba7
 ## 1 · `instance [h : Variety.HasProjEmbedding s] : IsProper s` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f355938c7fb9 noted=f355938c7fb9 -->

@@ -45,7 +45,7 @@ content_hash: 2728e1b77288
 ## 1 · `degree_le_order_prod_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2f9107f46f48 noted=2f9107f46f48 -->

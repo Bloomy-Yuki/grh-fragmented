@@ -55,7 +55,7 @@ content_hash: 6e8cf95354df
 ## 1 · `IsResolutionProduct.theta_translate` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f99f48c89e8b noted=f99f48c89e8b -->

@@ -49,7 +49,7 @@ content_hash: 504cb73f2bc4
 ## 1 · `mem_Ô_of_torsionClass_mulVec_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=57d77ad788b2 noted=57d77ad788b2 -->

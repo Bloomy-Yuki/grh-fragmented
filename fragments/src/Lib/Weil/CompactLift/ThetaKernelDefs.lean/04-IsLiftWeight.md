@@ -39,34 +39,34 @@ content_hash: 3becf15fa940
 - [`FitsRanks`](../../../GLn/SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-2105d619) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`omega_mem_raises_of_jet_minorProd_le`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/10-omega_mem_raises_of_jet_minorProd_le.md#frag-20579e26) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
-- [`mem_raises_of_standardData`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/11-mem_raises_of_standardData.md#frag-206d0c5b) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
-- [`omega_mem_raises_of_schurJet_le`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/09-omega_mem_raises_of_schurJet_le.md#frag-2ef81d85) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
-- [`isLiftWeight`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/09-isLiftWeight.md#frag-322bd1e4) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`paramsCorrespond_of_isHCParam`](../../../GaloisRep/Main/ThetaLift.lean/08-paramsCorrespond_of_isHCParam.md#frag-f4623851) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
+- [`New.IsHCParam.paramsCorrespond_iff`](../DefiniteThetaLift.lean/03-New.IsHCParam.paramsCorrespond_iff.md#frag-eda5c460) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
+- [`New.exists_smul_schurCoeffPoly_eq_jointHarmonic`](../DefiniteThetaLift.lean/04-New.exists_smul_schurCoeffPoly_eq_jointHarmonic.md#frag-bae6f4d2) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`New.exists_lift_ofAlgForm_eq_smul`](../DefiniteThetaLift.lean/05-New.exists_lift_ofAlgForm_eq_smul.md#frag-34d677bf) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
-- [`Parameters.hasConjugateGrowth_schurCoeffPoly`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/33-Parameters.hasConjugateGrowth_schurCoeffPoly.md#frag-5e0976f3) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`isThetaLift_thetaKernel`](../DefiniteThetaLift.lean/07-isThetaLift_thetaKernel.md#frag-95fe47cb) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
+- [`map_schurJet`, `eval_schurCoeffPoly`](13-dotProduct_schurJet_mulVec-and-2-more.md#frag-c25c03fc)
+- [`realPairWeil_schurCoeffPoly`](14-realPairWeil_schurCoeffPoly.md#frag-d74742dc)
+- [`schurJet_jetSeries_eq_smul`](17-schurJet_jetSeries_eq_smul.md#frag-cd16c545)
 - [`theta_pairWeil_schurCoeffPoly`](18-theta_pairWeil_schurCoeffPoly.md#frag-5f5579d6)
 - [`thetaKernel`](19-thetaKernel.md#frag-7199e005)
+- [`exists_isLiftWeight_isHCParam`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/11-exists_isLiftWeight_isHCParam.md#frag-afa1694f) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`isLiftWeight_lastPathColumns`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/13-isLiftWeight_lastPathColumns-and-2-more.md#frag-7945d200) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`isThetaLift_thetaKernel`](../DefiniteThetaLift.lean/07-isThetaLift_thetaKernel.md#frag-95fe47cb) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
-- [`isLiftWeight_columnCount`](../../../../New/UpperBound/Objects/Columns.lean/43-isLiftWeight_columnCount.md#frag-a1ca0c9f) · `src/New/UpperBound/Objects/Columns.lean`
-- [`exists_isLiftWeight_isHCParam`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/11-exists_isLiftWeight_isHCParam.md#frag-a8a707cf) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`mem_raises_predictedDivisibility`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/12-mem_raises_predictedDivisibility.md#frag-b134312c) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
-- [`New.exists_smul_schurCoeffPoly_eq_jointHarmonic`](../DefiniteThetaLift.lean/04-New.exists_smul_schurCoeffPoly_eq_jointHarmonic.md#frag-bae6f4d2) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
-- [`map_schurJet`, `eval_schurCoeffPoly`](13-dotProduct_schurJet_mulVec-and-2-more.md#frag-c25c03fc)
-- [`schurJet_jetSeries_eq_smul`](17-schurJet_jetSeries_eq_smul.md#frag-cd16c545)
-- [`realPairWeil_schurCoeffPoly`](14-realPairWeil_schurCoeffPoly.md#frag-d74742dc)
+- [`isLiftWeight`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/09-isLiftWeight.md#frag-322bd1e4) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`Parameters.hasConjugateGrowth_schurCoeffPoly`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/33-Parameters.hasConjugateGrowth_schurCoeffPoly.md#frag-5e0976f3) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`Parameters.sqrt_weylNormSq_schurJet_le_of_isVacuumCombination`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/34-Parameters.sqrt_weylNormSq_schurJet_le_of_isVacuumCombinatio.md#frag-e6f44517) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`New.IsHCParam.paramsCorrespond_iff`](../DefiniteThetaLift.lean/03-New.IsHCParam.paramsCorrespond_iff.md#frag-eda5c460) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
-- [`paramsCorrespond_of_isHCParam`](../../../GaloisRep/Main/ThetaLift.lean/08-paramsCorrespond_of_isHCParam.md#frag-f4623851) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
+- [`omega_mem_raises_of_schurJet_le`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/09-omega_mem_raises_of_schurJet_le.md#frag-2ef81d85) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`omega_mem_raises_of_jet_minorProd_le`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/10-omega_mem_raises_of_jet_minorProd_le.md#frag-20579e26) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`mem_raises_of_standardData`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/11-mem_raises_of_standardData.md#frag-206d0c5b) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`mem_raises_predictedDivisibility`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/12-mem_raises_predictedDivisibility.md#frag-b134312c) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`smul_mem_raises_of_dvd`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/13-smul_mem_raises_of_dvd.md#frag-f4b81c76) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`isLiftWeight_columnCount`](../../../../New/UpperBound/Objects/Columns.lean/43-isLiftWeight_columnCount.md#frag-a1ca0c9f) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
 <a id="frag-55b1a6c5"></a>
 ## 1 · `IsLiftWeight` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4d7fc376256a noted=4d7fc376256a -->

@@ -38,10 +38,10 @@ content_hash: 66fe07db6e93
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`encard_image_frameImage_le`](../../../../New/Spanning/Unfolding/Packing.lean/15-encard_image_frameImage_le.md#frag-077dcc6d) · `src/New/Spanning/Unfolding/Packing.lean`
 - [`measure_ball_le_covering`](../../../DiscreteSeries/Haar/TotalMass.lean/18-measure_ball_le_covering.md#frag-55a6e5e9) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
 - [`tsum_le_of_separated`](03-tsum_le_of_separated.md#frag-7ad618c7)
 - [`encard_le_of_isIntegral_norm_le`](../../../../New/Spanning/RemainingTerms/Box.lean/03-encard_le_of_isIntegral_norm_le.md#frag-7b68f17b) · `src/New/Spanning/RemainingTerms/Box.lean`
+- [`encard_image_frameImage_le`](../../../../New/Spanning/Unfolding/Packing.lean/15-encard_image_frameImage_le.md#frag-077dcc6d) · `src/New/Spanning/Unfolding/Packing.lean`
 <!-- /frag:links -->
 
 <a id="frag-de0fb5e8"></a>

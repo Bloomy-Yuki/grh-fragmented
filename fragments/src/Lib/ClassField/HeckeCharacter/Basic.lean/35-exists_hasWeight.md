@@ -48,9 +48,9 @@ content_hash: 02b0a8ff37fd
 - [`isOpen_integralU1`](12-isOpen_integralU1.md#frag-851ab540)
 
 **Used by:**
-- [`exists_conj`](44-exists_conj.md#frag-a245e354)
 - [`exists_hasWeight_of_prod_eq_one`](36-exists_hasWeight_of_prod_eq_one.md#frag-b90d9a7d)
 - [`exists_mem_tameChars`](38-exists_mem_tameChars.md#frag-f2a4f57e)
+- [`exists_conj`](44-exists_conj.md#frag-a245e354)
 <!-- /frag:links -->
 
 <a id="frag-d7d603d4"></a>

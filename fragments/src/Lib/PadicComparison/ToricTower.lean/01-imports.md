@@ -37,15 +37,14 @@ content_hash: 3bc2168df526
 
 **Depends on:**
 - [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/PadicComparison/Descent/AlmostDescent.lean`](../Descent/AlmostDescent.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-ac8ce3f3"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a47f8900465b noted=a47f8900465b -->
@@ -56,10 +55,7 @@ import Lib.PadicComparison.Descent.AlmostDescent
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-93ef5343"></a>

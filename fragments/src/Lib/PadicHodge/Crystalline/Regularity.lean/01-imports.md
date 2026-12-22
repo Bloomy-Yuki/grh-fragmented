@@ -35,16 +35,15 @@ content_hash: 1c6159213b52
 <!-- frag:links -->
 **Source:** [`src/Lib/PadicHodge/Crystalline/Regularity.lean` L2–2](../../../../../../src/Lib/PadicHodge/Crystalline/Regularity.lean#L2-L2) · **File overview:** [Regularity.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/PadicHodge/Crystalline/FixedRatios.lean`](../FixedRatios.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-0c0adb78"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=44f555a3d21b noted=44f555a3d21b -->
@@ -55,10 +54,7 @@ import Lib.PadicHodge.Crystalline.FixedRatios
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <!-- frag:nav -->

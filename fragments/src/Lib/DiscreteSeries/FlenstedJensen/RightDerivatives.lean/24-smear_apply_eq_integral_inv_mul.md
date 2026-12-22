@@ -49,7 +49,7 @@ content_hash: a95fb4da5d8c
 ## 1 · `smear_apply_eq_integral_inv_mul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0b18bf566eea noted=0b18bf566eea -->

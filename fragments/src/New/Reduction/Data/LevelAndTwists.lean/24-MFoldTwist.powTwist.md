@@ -42,10 +42,10 @@ The defining property of m-fold twists, packaged: for $1\le n\le m$ the power $\
 - [`Twist`](17-TameChar.normQ-and-1-more.md#frag-1e92173a)
 
 **Used by:**
-- [`New.Selmer.exists_mFoldTwist_hasDenominatorsLe`](../../../Congruences/FitTwistsExist.lean/19-New.Selmer.exists_mFoldTwist_hasDenominatorsLe.md#frag-1b18d141) · `src/New/Congruences/FitTwistsExist.lean`
-- [`CriticalPair.isTameFor_inv_mul_pow`](../../../Determinant/Chain/Moduli.lean/25-CriticalPair.isTameFor_inv_mul_pow.md#frag-c26d790e) · `src/New/Determinant/Chain/Moduli.lean`
-- [`New.exists_isRegularFamily`](../../../Congruences/FitTwistsExist.lean/20-New.exists_isRegularFamily.md#frag-cd182b5e) · `src/New/Congruences/FitTwistsExist.lean`
 - [`New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le`](../../../Congruences/FitTwistsExist.lean/16-New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le.md#frag-d8863aa8) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.Selmer.exists_mFoldTwist_hasDenominatorsLe`](../../../Congruences/FitTwistsExist.lean/19-New.Selmer.exists_mFoldTwist_hasDenominatorsLe.md#frag-1b18d141) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.exists_isRegularFamily`](../../../Congruences/FitTwistsExist.lean/20-New.exists_isRegularFamily.md#frag-cd182b5e) · `src/New/Congruences/FitTwistsExist.lean`
+- [`CriticalPair.isTameFor_inv_mul_pow`](../../../Determinant/Chain/Moduli.lean/25-CriticalPair.isTameFor_inv_mul_pow.md#frag-c26d790e) · `src/New/Determinant/Chain/Moduli.lean`
 <!-- /frag:links -->
 
 <a id="frag-5b981a53"></a>

@@ -51,9 +51,9 @@ content_hash: e556bcaa0894
 - [`cyclotomicCharMod_prime_pow_eq`, `pow_dvd_cyclotomicChar_sub_iff`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-4f30a070) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 
 **Used by:**
+- [`IsTameGeneratorFamily.dvd_eval_cyclotomicInv_sub_one`](../RibetElement.lean/04-IsTameGeneratorFamily.dvd_eval_cyclotomicInv_sub_one.md#frag-f1f3ebfd) · `src/New/Congruences/FirstOrder/RibetElement.lean`
 - [`apply_withConjInv_false_eq_neg`](../TateTwistCocycles.lean/03-apply_withConjInv_false_eq_neg.md#frag-1cae676f) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
 - [`isTraceIdeal_withConjInv`](../TraceRelations.lean/12-isTraceIdeal_withConjInv.md#frag-e70449f4) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`IsTameGeneratorFamily.dvd_eval_cyclotomicInv_sub_one`](../RibetElement.lean/04-IsTameGeneratorFamily.dvd_eval_cyclotomicInv_sub_one.md#frag-f1f3ebfd) · `src/New/Congruences/FirstOrder/RibetElement.lean`
 <!-- /frag:links -->
 
 <a id="frag-d2ee9510"></a>

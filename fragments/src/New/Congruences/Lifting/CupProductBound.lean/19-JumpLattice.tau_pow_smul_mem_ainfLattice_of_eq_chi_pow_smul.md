@@ -55,8 +55,8 @@ content_hash: b800593725d3
 - [`mem_withOrders_stdOrders_iff`](../HodgeExpansion.lean/14-mem_withOrders_stdOrders_iff.md#frag-24e40f58) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 
 **Used by:**
-- [`exists_lift_of_mem_liftIdeal`](30-exists_lift_of_mem_liftIdeal.md#frag-4787c0a5)
 - [`JumpLattice.kisinModule_eq_span_of_trivial`](20-JumpLattice.kisinModule_eq_span_of_trivial.md#frag-90e51c69)
+- [`exists_lift_of_mem_liftIdeal`](30-exists_lift_of_mem_liftIdeal.md#frag-4787c0a5)
 <!-- /frag:links -->
 
 <a id="frag-3373ae81"></a>

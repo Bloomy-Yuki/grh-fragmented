@@ -39,19 +39,19 @@ content_hash: 6bffb36252df
 - [`chiK`](02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036)
 
 **Used by:**
-- [`chiK_eq_one_of_dvd`](../../../../New/Reduction/Data/FieldsAndPlaces.lean/11-chiK_eq_one_of_dvd.md#frag-016e32d4) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
-- [`LSeries_lambdaKResidueClass_eq_add_logDerivMean`](../../../../New/Reduction/Zeros/PrimeError.lean/15-LSeries_lambdaKResidueClass_eq_add_logDerivMean.md#frag-281ece85) · `src/New/Reduction/Zeros/PrimeError.lean`
-- [`chiK_eq_pow_of_sq_eq_neg`](28-chiK_eq_pow_of_sq_eq_neg.md#frag-79b485be)
-- [`chiK_two`](27-chiK_two.md#frag-965ecafc)
-- [`one_sub_chiK_mem_Icc`](../../../../New/Reduction/Zeros/PrimeError.lean/03-one_sub_chiK_mem_Icc-and-1-more.md#frag-d377ad0d) · `src/New/Reduction/Zeros/PrimeError.lean`
 - [`eulerProd_one_eq_zeta_mul`](../../../CM/ChowlaSelberg.lean/05-eulerProd_one_eq_zeta_mul.md#frag-e0af8245) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`chiK_two`](27-chiK_two.md#frag-965ecafc)
+- [`chiK_eq_pow_of_sq_eq_neg`](28-chiK_eq_pow_of_sq_eq_neg.md#frag-79b485be)
+- [`chiK_eq_one_of_dvd`](../../../../New/Reduction/Data/FieldsAndPlaces.lean/11-chiK_eq_one_of_dvd.md#frag-016e32d4) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`one_sub_chiK_mem_Icc`](../../../../New/Reduction/Zeros/PrimeError.lean/03-one_sub_chiK_mem_Icc-and-1-more.md#frag-d377ad0d) · `src/New/Reduction/Zeros/PrimeError.lean`
+- [`LSeries_lambdaKResidueClass_eq_add_logDerivMean`](../../../../New/Reduction/Zeros/PrimeError.lean/15-LSeries_lambdaKResidueClass_eq_add_logDerivMean.md#frag-281ece85) · `src/New/Reduction/Zeros/PrimeError.lean`
 <!-- /frag:links -->
 
 <a id="frag-05717fa7"></a>
 ## 1 · `chiK_eq_legendreSym` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cd69f784c7e9 noted=cd69f784c7e9 -->

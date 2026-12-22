@@ -55,8 +55,8 @@ content_hash: 7e2c53f8d802
 
 **Used by:**
 - [`QZChar.eq_zero_of_unramified_off`](09-QZChar.eq_zero_of_unramified_off.md#frag-41ada139)
-- [`OddPart.exists_detecting_points_hom`](36-OddPart.exists_detecting_points_hom.md#frag-635f9f53)
 - [`mem_sup_of_kummerChar_artinMap_eq_one`](25-mem_sup_of_kummerChar_artinMap_eq_one.md#frag-947b035b)
+- [`OddPart.exists_detecting_points_hom`](36-OddPart.exists_detecting_points_hom.md#frag-635f9f53)
 <!-- /frag:links -->
 
 <a id="frag-4cd2a4da"></a>

@@ -54,8 +54,8 @@ content_hash: fb4b548d4baf
 - [`besselLength_besselS_mul`](../Basic.lean/12-besselLength_besselS_mul.md#frag-9759d125) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
-- [`exists_isCutPair_besselAverage`](17-exists_isCutPair_besselAverage.md#frag-2296eaa4)
 - [`exists_isDecayMajorant_besselAverage`](16-exists_isDecayMajorant_besselAverage.md#frag-ab53a581)
+- [`exists_isCutPair_besselAverage`](17-exists_isCutPair_besselAverage.md#frag-2296eaa4)
 - [`IsDecayMajorant.lintegral_sq_besselCut_sub_le`](14-IsDecayMajorant.lintegral_sq_besselCut_sub_le.md#frag-628bae8b)
 <!-- /frag:links -->
 

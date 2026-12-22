@@ -32,7 +32,7 @@
 | 20 | [`dense_smoothLocus_of_isDenseFamily`](20-dense_smoothLocus_of_isDenseFamily.md) | lemma | 457–482 | — | — | ⬜ | *not described yet* |
 | 21 | [`IsSeparatingFamily.prod`](21-IsSeparatingFamily.prod.md) | lemma | 485–528 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../../../Cohomology/Etale/Basic.lean/README.md) · [DenseComplexPoints.lean](../DenseComplexPoints.lean/README.md) · [Basic.lean](../../../Shimura/AbelianScheme/Basic.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Etale/Basic.lean`](../../../Cohomology/Etale/Basic.lean/README.md) · [`src/Lib/General/Geometry/DenseComplexPoints.lean`](../DenseComplexPoints.lean/README.md) · [`src/Lib/Shimura/AbelianScheme/Basic.lean`](../../../Shimura/AbelianScheme/Basic.lean/README.md)
 
-**Used by files:** [ProperFunctors.lean](../../../Cohomology/Etale/ProperFunctors.lean/README.md) · [GaloisCovers.lean](../GaloisCovers.lean/README.md) · [IsogenyFlatness.lean](../../../Shimura/AbelianScheme/IsogenyFlatness.lean/README.md) · [ArcExtension.lean](../../../Shimura/ArcExtension.lean/README.md) · [FlatClosure.lean](../../../Shimura/ThetaModuli/FlatClosure.lean/README.md) · [LieExponential.lean](../../../Shimura/Uniformisation/LieExponential.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/Etale/ProperFunctors.lean`](../../../Cohomology/Etale/ProperFunctors.lean/README.md) · [`src/Lib/General/Geometry/GaloisCovers.lean`](../GaloisCovers.lean/README.md) · [`src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean`](../../../Shimura/AbelianScheme/IsogenyFlatness.lean/README.md) · [`src/Lib/Shimura/ArcExtension.lean`](../../../Shimura/ArcExtension.lean/README.md) · [`src/Lib/Shimura/ThetaModuli/FlatClosure.lean`](../../../Shimura/ThetaModuli/FlatClosure.lean/README.md) · [`src/Lib/Shimura/Uniformisation/LieExponential.lean`](../../../Shimura/Uniformisation/LieExponential.lean/README.md)
 <!-- /frag:index -->

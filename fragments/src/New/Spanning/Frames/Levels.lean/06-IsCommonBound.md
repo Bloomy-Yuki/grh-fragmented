@@ -43,19 +43,19 @@ content_hash: 85ff85d480e7
 - [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
+- [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
+- [`IsCommonBound.depth_le`](../Depth.lean/08-IsCommonBound.depth_le.md#frag-c0087830) · `src/New/Spanning/Frames/Depth.lean`
+- [`floorMassLe_depth_pow`](../Depth.lean/12-floorMassLe_depth_pow.md#frag-d7f171e1) · `src/New/Spanning/Frames/Depth.lean`
 - [`lintegral_depth_pow_section_le`](../Depth.lean/15-lintegral_depth_pow_section_le.md#frag-77cc934a) · `src/New/Spanning/Frames/Depth.lean`
 - [`lintegral_heisenbergMeasure_inv_depth_le`](../Depth.lean/26-lintegral_heisenbergMeasure_inv_depth_le.md#frag-a3bd82cc) · `src/New/Spanning/Frames/Depth.lean`
-- [`IsCommonBound.depth_le`](../Depth.lean/08-IsCommonBound.depth_le.md#frag-c0087830) · `src/New/Spanning/Frames/Depth.lean`
-- [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
 - [`exists_isCommonBound`](../StandardLevel.lean/26-exists_isCommonBound.md#frag-d4d05fc5) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`floorMassLe_depth_pow`](../Depth.lean/12-floorMassLe_depth_pow.md#frag-d7f171e1) · `src/New/Spanning/Frames/Depth.lean`
 <!-- /frag:links -->
 
 <a id="frag-04394471"></a>
 ## 1 · `IsCommonBound` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f6086362e879 noted=f6086362e879 -->

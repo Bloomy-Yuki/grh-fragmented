@@ -49,7 +49,7 @@ content_hash: bfb766b17290
 ## 1 · `exists_frobenius_smul_sub_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=30deee805921 noted=30deee805921 -->

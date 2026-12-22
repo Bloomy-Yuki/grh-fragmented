@@ -42,8 +42,8 @@ content_hash: 5987ebbf07cb
 - [`exists_adic_extension`](30-exists_adic_extension.md#frag-2d5a79e9)
 
 **Used by:**
-- [`exists_adicBasis_coord_eq_self`](../../../PadicHodge/Kisin/Charts.lean/28-exists_adicBasis_coord_eq_self.md#frag-2d5cc960) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`New.free_finite_of_rank_le`](36-New.free_finite_of_rank_le.md#frag-5cfa0a6c)
+- [`exists_adicBasis_coord_eq_self`](../../../PadicHodge/Kisin/Charts.lean/28-exists_adicBasis_coord_eq_self.md#frag-2d5cc960) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`Amax.nonempty_adicBasis`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/51-Amax.nonempty_adicBasis.md#frag-66cb43ca) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 <!-- /frag:links -->
 

@@ -46,7 +46,7 @@ content_hash: 46f920d60e51
 ## 1 · `realHeisenberg_β_eq_fourierChar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ca8826224027 noted=ca8826224027 -->

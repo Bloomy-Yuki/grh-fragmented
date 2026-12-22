@@ -50,7 +50,7 @@ content_hash: 1eab7baa8fd8
 ## 1 · `instance (l : ℕ) : (complexPlace.heisenbergMeasure l : Meas…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=60b2b3591442 noted=60b2b3591442 -->

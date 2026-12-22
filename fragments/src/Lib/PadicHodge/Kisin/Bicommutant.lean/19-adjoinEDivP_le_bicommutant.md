@@ -47,15 +47,15 @@ content_hash: de551051f356
 - [`ainfToBPlus_mem_bicommutant`](07-mem_bicommutant_iff-and-1-more.md#frag-72576fdb)
 
 **Used by:**
-- [`adjoinEDivPClosure_eq_bicommutant`](22-adjoinEDivPClosure_eq_bicommutant.md#frag-71f2f3db)
 - [`extendedCoord_oneIndex_aeval_mem_adjoinEDivP`](21-extendedCoord_oneIndex_aeval_mem_adjoinEDivP.md#frag-7b955786)
+- [`adjoinEDivPClosure_eq_bicommutant`](22-adjoinEDivPClosure_eq_bicommutant.md#frag-71f2f3db)
 <!-- /frag:links -->
 
 <a id="frag-584acbf1"></a>
 ## 1 · `adjoinEDivP_le_bicommutant` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a5bd20b2a018 noted=a5bd20b2a018 -->

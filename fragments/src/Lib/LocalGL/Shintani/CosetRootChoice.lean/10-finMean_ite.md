@@ -47,7 +47,7 @@ content_hash: 719b4d136b61
 ## 1 · `finMean_ite` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3c4f5f5d1265 noted=3c4f5f5d1265 -->

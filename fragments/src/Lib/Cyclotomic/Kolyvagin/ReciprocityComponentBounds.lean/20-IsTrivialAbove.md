@@ -39,18 +39,18 @@ content_hash: a22efa5d017a
 - [`Ω`, `ClosurePlace`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`exists_ne_zero_forall_isTrivialAbove`](31-exists_ne_zero_forall_isTrivialAbove.md#frag-1e6dd169)
-- [`nsmul_mem_vanishingCocycles_of_isTight`](43-nsmul_mem_vanishingCocycles_of_isTight.md#frag-32a146c3)
-- [`mem_vanishingCocycles_of_mem_insert`](32-mem_vanishingCocycles_of_mem_insert.md#frag-60a0278a)
 - [`exists_isFrob_forall_isTrivialAbove`](30-exists_isFrob_forall_isTrivialAbove.md#frag-6d48fd80)
+- [`exists_ne_zero_forall_isTrivialAbove`](31-exists_ne_zero_forall_isTrivialAbove.md#frag-af4b3fe2)
+- [`mem_vanishingCocycles_of_mem_insert`](32-mem_vanishingCocycles_of_mem_insert.md#frag-60a0278a)
 - [`IsTight.insert`](42-IsTight.insert.md#frag-cf15448e)
+- [`nsmul_mem_vanishingCocycles_of_isTight`](43-nsmul_mem_vanishingCocycles_of_isTight.md#frag-32a146c3)
 <!-- /frag:links -->
 
 <a id="frag-ff8b8f07"></a>
 ## 1 · `IsTrivialAbove` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b369ecd9f6a6 noted=b369ecd9f6a6 -->

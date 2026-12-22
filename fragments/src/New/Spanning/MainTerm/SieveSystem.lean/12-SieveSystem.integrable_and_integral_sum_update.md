@@ -48,7 +48,7 @@ content_hash: 50d5d5d1b357
 ## 1 · `SieveSystem.integrable_and_integral_sum_update` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2c626cbb2fb2 noted=2c626cbb2fb2 -->

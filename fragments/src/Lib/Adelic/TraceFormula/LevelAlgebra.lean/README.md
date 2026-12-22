@@ -21,7 +21,7 @@
 | 9 | [`mem_universalLevelAlgebra`](09-mem_universalLevelAlgebra.md) | lemma | 98–105 | — | — | ⬜ | *not described yet* |
 | 10 | [`universalLevelAlgebra_le`](10-universalLevelAlgebra_le.md) | lemma | 108–116 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../../Hecke/Basic.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Hecke/Basic.lean`](../../Hecke/Basic.lean/README.md)
 
-**Used by files:** [LevelCut.lean](../LevelCut.lean/README.md) · [HeckeEigensystems.lean](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/LevelCut.lean`](../LevelCut.lean/README.md) · [`src/New/Spanning/Multiplicities/HeckeEigensystems.lean`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/README.md)
 <!-- /frag:index -->

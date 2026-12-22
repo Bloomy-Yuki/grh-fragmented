@@ -49,8 +49,8 @@ content_hash: 0784e4e6c107
 - [`exists_const_of_frobenius_sub`](16-exists_const_of_frobenius_sub.md#frag-64bc7cb6)
 
 **Used by:**
-- [`Pairing.IsScaledCupCoboundary.of_isSafePath`](../../../New/Congruences/Lifting/CupProductBound.lean/17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-aa8da93c) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`TateTwist.smallPart_spec`](26-TateTwist.smallPart_spec.md#frag-f3f3aab9)
+- [`Pairing.IsScaledCupCoboundary.of_isSafePath`](../../../New/Congruences/Lifting/CupProductBound.lean/17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-aa8da93c) · `src/New/Congruences/Lifting/CupProductBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-7ccac265"></a>

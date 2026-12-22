@@ -42,19 +42,19 @@ content_hash: 75f32b513073
 - [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
+- [`reduceGL_map_locMap`](../ShintaniLift.lean/04-reduceGL_map_locMap.md#frag-97ca89a5) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`exists_mk_reduceGL_pow_eq_mk_reduceGL_twistedNorm`](../ShintaniLift.lean/06-exists_mk_reduceGL_pow_eq_mk_reduceGL_twistedNorm.md#frag-c607ca53) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 - [`isLocalMatching_shintani`](../ShintaniLift.lean/08-isLocalMatching_shintani.md#frag-3129dbb8) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
-- [`reduceGL_map_locMap`](../ShintaniLift.lean/04-reduceGL_map_locMap.md#frag-361669e0) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`heckeSplit_comp_baseChangeGf`](../StepMatchingPairs.lean/03-heckeSplit_comp_baseChangeGf.md#frag-b6c9607e) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`atPlace_baseChangeGf_mem_localIntGL`](../StepMatchingPairs.lean/08-atPlace_baseChangeGf_mem_localIntGL.md#frag-42301953) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`atPlace_iterate_galoisGf_mem_localIntGL`](../StepMatchingPairs.lean/09-atPlace_iterate_galoisGf_mem_localIntGL.md#frag-430912f9) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
-- [`heckeSplit_comp_baseChangeGf`](../StepMatchingPairs.lean/03-heckeSplit_comp_baseChangeGf.md#frag-b6c9607e) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
-- [`exists_mk_reduceGL_pow_eq_mk_reduceGL_twistedNorm`](../ShintaniLift.lean/06-exists_mk_reduceGL_pow_eq_mk_reduceGL_twistedNorm.md#frag-c607ca53) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 <!-- /frag:links -->
 
 <a id="frag-cef8d5b7"></a>
 ## 1 · `map_locMap_mem_intGL_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=91eae9ce3b36 noted=91eae9ce3b36 -->

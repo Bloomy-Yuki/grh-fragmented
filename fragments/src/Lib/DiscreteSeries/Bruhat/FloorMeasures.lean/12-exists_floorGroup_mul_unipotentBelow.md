@@ -41,15 +41,15 @@ content_hash: 36f06dd57edf
 - [`exists_floorGroup_mul_floorUnipotent`](11-exists_floorGroup_mul_floorUnipotent.md#frag-bf3edb41)
 
 **Used by:**
-- [`lintegral_depthWeight_le`](../../../../New/Spanning/Frames/Depth.lean/28-lintegral_depthWeight_le.md#frag-021db6b1) · `src/New/Spanning/Frames/Depth.lean`
-- [`lintegral_invDepthWeight_le`](../../../../New/Spanning/Frames/Depth.lean/17-lintegral_invDepthWeight_le.md#frag-41cd6e8d) · `src/New/Spanning/Frames/Depth.lean`
-- [`Gauge.exists_centre_of_isNear`](../../../../New/Spanning/Frames/OneFrame.lean/19-Gauge.exists_centre_of_isNear.md#frag-4479ffd5) · `src/New/Spanning/Frames/OneFrame.lean`
-- [`existsUnique_prod_of_mem_unipotentBelow`](19-existsUnique_prod_of_mem_unipotentBelow.md#frag-5842cbae)
-- [`unipotentBelow_induction`](15-unipotentBelow_induction.md#frag-7e3b867f)
-- [`lintegral_floorMeasure_mul_right`](../../../../New/Spanning/Frames/Levels.lean/21-lintegral_floorMeasure_mul_right.md#frag-88f029c5) · `src/New/Spanning/Frames/Levels.lean`
 - [`_root_.New.mem_besselS`](13-_root_.New.mem_besselS.md#frag-992606a0)
+- [`unipotentBelow_induction`](15-unipotentBelow_induction.md#frag-7e3b867f)
+- [`existsUnique_prod_of_mem_unipotentBelow`](19-existsUnique_prod_of_mem_unipotentBelow.md#frag-5842cbae)
+- [`lintegral_invDepthWeight_le`](../../../../New/Spanning/Frames/Depth.lean/17-lintegral_invDepthWeight_le.md#frag-41cd6e8d) · `src/New/Spanning/Frames/Depth.lean`
+- [`lintegral_depthWeight_le`](../../../../New/Spanning/Frames/Depth.lean/28-lintegral_depthWeight_le.md#frag-021db6b1) · `src/New/Spanning/Frames/Depth.lean`
 - [`exists_hasMatrixSize_of_isNear`](../../../../New/Spanning/Frames/Depth.lean/29-exists_hasMatrixSize_of_isNear.md#frag-aa347dd5) · `src/New/Spanning/Frames/Depth.lean`
+- [`lintegral_floorMeasure_mul_right`](../../../../New/Spanning/Frames/Levels.lean/21-lintegral_floorMeasure_mul_right.md#frag-88f029c5) · `src/New/Spanning/Frames/Levels.lean`
 - [`fixesLeft_weightedSquare_and_eq_zero`](../../../../New/Spanning/Frames/OneFrame.lean/05-fixesLeft_weightedSquare_and_eq_zero.md#frag-c5639146) · `src/New/Spanning/Frames/OneFrame.lean`
+- [`Gauge.exists_centre_of_isNear`](../../../../New/Spanning/Frames/OneFrame.lean/19-Gauge.exists_centre_of_isNear.md#frag-4479ffd5) · `src/New/Spanning/Frames/OneFrame.lean`
 <!-- /frag:links -->
 
 <a id="frag-578371dd"></a>

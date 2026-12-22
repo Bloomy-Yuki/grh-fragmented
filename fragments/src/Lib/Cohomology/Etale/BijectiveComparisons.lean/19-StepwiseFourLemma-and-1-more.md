@@ -42,11 +42,11 @@ content_hash: 9bdf5b8d07f9
 
 **Used by:**
 - [`cech_descent_step`](22-cech_descent_step.md#frag-3c8c720e)
-- [`Devissage.allBijective_of_allBijective_sigma_reprBy`](../../LerayHirsch.lean/15-Devissage.allBijective_of_allBijective_sigma_reprBy.md#frag-31e6f948) · `src/Lib/Cohomology/LerayHirsch.lean`
-- [`Devissage.allBijective_freeAb_range_of_cech`](23-Devissage.allBijective_freeAb_range_of_cech.md#frag-641d2a9f)
-- [`HasBaseChange.devissage`](../../../General/Algebra/CohomologyBaseChange.lean/14-HasBaseChange.devissage.md#frag-ada0d8f0) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 - [`Comparison.devissage`](20-Comparison.devissage.md#frag-cd85cadb)
+- [`Devissage.allBijective_freeAb_range_of_cech`](23-Devissage.allBijective_freeAb_range_of_cech.md#frag-641d2a9f)
 - [`lerayHirsch.devissage`](../../LerayHirsch.lean/13-lerayHirsch.devissage.md#frag-daaf92e6) · `src/Lib/Cohomology/LerayHirsch.lean`
+- [`Devissage.allBijective_of_allBijective_sigma_reprBy`](../../LerayHirsch.lean/15-Devissage.allBijective_of_allBijective_sigma_reprBy.md#frag-31e6f948) · `src/Lib/Cohomology/LerayHirsch.lean`
+- [`HasBaseChange.devissage`](../../../General/Algebra/CohomologyBaseChange.lean/14-HasBaseChange.devissage.md#frag-ada0d8f0) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 - [`IsAffinelyCovered.devissage_bijective`](../../../PadicComparison/Descent/TestCovers.lean/25-IsAffinelyCovered.devissage_bijective.md#frag-e327b5d8) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 <!-- /frag:links -->
 

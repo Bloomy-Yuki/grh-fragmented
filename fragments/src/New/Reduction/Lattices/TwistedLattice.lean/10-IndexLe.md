@@ -48,13 +48,13 @@ such that for every $\iota\mid l$ some matrix $u$ over $\mathcal{O}_\iota$ with 
 - [`integralVectors`](08-integralVectors.md#frag-b7d9485c)
 
 **Used by:**
-- [`indexLe_card_mul`](15-indexLe_card_mul.md#frag-2ca3ecbd)
-- [`covolume_add_index_nonneg`](28-covolume_add_index_nonneg.md#frag-3db6fa83)
-- [`heightLe_pow_mul_det_gram`](27-heightLe_pow_mul_det_gram.md#frag-80233f8b)
-- [`IndexLe.of_comp_equiv`](12-IndexLe.of_comp_equiv.md#frag-8f4c0382)
-- [`IndexLe.sumElim`](14-IndexLe.sumElim.md#frag-99274a89)
 - [`IndexLe.mono`](11-IndexLe.mono.md#frag-b3bee9c4)
+- [`IndexLe.of_comp_equiv`](12-IndexLe.of_comp_equiv.md#frag-8f4c0382)
 - [`indexLe_of_colengthDvd`](13-indexLe_of_colengthDvd.md#frag-ccf215cd)
+- [`IndexLe.sumElim`](14-IndexLe.sumElim.md#frag-99274a89)
+- [`indexLe_card_mul`](15-indexLe_card_mul.md#frag-2ca3ecbd)
+- [`heightLe_pow_mul_det_gram`](27-heightLe_pow_mul_det_gram.md#frag-80233f8b)
+- [`covolume_add_index_nonneg`](28-covolume_add_index_nonneg.md#frag-3db6fa83)
 <!-- /frag:links -->
 
 <a id="frag-7586ec63"></a>

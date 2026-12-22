@@ -44,9 +44,9 @@ content_hash: 5d80388c4141
 - [`constantCoeff_frobEnd`](../../PeriodRings/Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-c87ce46a) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
+- [`eq_zero_of_forall_thetaPhiInv_eq_zero`](45-eq_zero_of_forall_thetaPhiInv_eq_zero.md#frag-f7d70208)
 - [`eventually_exists_coeff_eq_of_fixed`](49-eventually_exists_coeff_eq_of_fixed.md#frag-06aa09cb)
 - [`not_dvd_det_of_frobenius`](../PeriodMatrixFrame.lean/07-not_dvd_det_of_frobenius.md#frag-7203507b) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
-- [`eq_zero_of_forall_thetaPhiInv_eq_zero`](45-eq_zero_of_forall_thetaPhiInv_eq_zero.md#frag-f7d70208)
 <!-- /frag:links -->
 
 <a id="frag-d49aebd9"></a>

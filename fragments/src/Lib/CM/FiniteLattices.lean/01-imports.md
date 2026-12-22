@@ -35,16 +35,15 @@ content_hash: 6f3b98578c52
 <!-- frag:links -->
 **Source:** [`src/Lib/CM/FiniteLattices.lean` L2–36](../../../../../src/Lib/CM/FiniteLattices.lean#L2-L36) · **File overview:** [FiniteLattices.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/CM/GoodReduction.lean`](../GoodReduction.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-fb8ee03b"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=834bf8ba378f noted=834bf8ba378f -->
@@ -55,10 +54,7 @@ import Lib.CM.GoodReduction
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-787879d5"></a>

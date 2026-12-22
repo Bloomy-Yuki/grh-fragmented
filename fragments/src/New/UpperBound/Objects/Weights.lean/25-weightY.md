@@ -42,9 +42,9 @@ content_hash: 485cf5eb7e47
 - [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`weightY_eq`](30-weightY_eq.md#frag-169180fa)
-- [`weightY_eq_weightX_add`, `two_mul_weightY`](27-twiceBlockEntry_n_sub_one-and-4-more.md#frag-30e892fa)
 - [`isHCParam_paramY`](../Rows.lean/30-isHCParam_paramY.md#frag-7d6dfb8d) · `src/New/UpperBound/Objects/Rows.lean`
+- [`weightY_eq_weightX_add`, `two_mul_weightY`](27-twiceBlockEntry_n_sub_one-and-4-more.md#frag-30e892fa)
+- [`weightY_eq`](30-weightY_eq.md#frag-169180fa)
 - [`branchExponent`](32-branchExponent.md#frag-8fb74b0f)
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 485cf5eb7e47
 ## 1 · `weightY` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=03254de60643 noted=03254de60643 -->

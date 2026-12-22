@@ -39,17 +39,17 @@ content_hash: 16d0bd2fca48
 - [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc)
 
 **Used by:**
-- [`exists_equiv_simClassOf_out`, `Hall.ext`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-2c50f64b)
-- [`eq_simClassOf_zero_of_dim_eq_zero`](37-eq_simClassOf_zero_of_dim_eq_zero.md#frag-62a8f5ec)
-- [`Hall.isUnit_constOne`](24-Hall.isUnit_constOne.md#frag-992d6c06)
 - [`isCuspidal_greenCuspidal`](../CuspidalFunctions.lean/10-isCuspidal_greenCuspidal.md#frag-cd55245f) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
+- [`exists_equiv_simClassOf_out`, `Hall.ext`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-2c50f64b)
+- [`Hall.isUnit_constOne`](24-Hall.isUnit_constOne.md#frag-992d6c06)
+- [`eq_simClassOf_zero_of_dim_eq_zero`](37-eq_simClassOf_zero_of_dim_eq_zero.md#frag-62a8f5ec)
 <!-- /frag:links -->
 
 <a id="frag-854df0bb"></a>
 ## 1 · `simClassOf_out` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=05e65c70c332 noted=05e65c70c332 -->

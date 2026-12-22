@@ -35,16 +35,16 @@ content_hash: c409ecf85e31
 <!-- frag:links -->
 **Source:** [`src/Lib/General/LinearAlgebra/HermitianMatrices.lean` L2–37](../../../../../../src/Lib/General/LinearAlgebra/HermitianMatrices.lean#L2-L37) · **File overview:** [HermitianMatrices.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Analysis/GaussianIntegral.lean`](../../Analysis/GaussianIntegral.lean/README.md)
+- [`src/Lib/General/Groups/CongruenceSubgroups.lean`](../../Groups/CongruenceSubgroups.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-695e57c1"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=53f5e34abb8d noted=53f5e34abb8d -->
@@ -56,10 +56,7 @@ import Lib.General.Groups.CongruenceSubgroups
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-d9403af4"></a>

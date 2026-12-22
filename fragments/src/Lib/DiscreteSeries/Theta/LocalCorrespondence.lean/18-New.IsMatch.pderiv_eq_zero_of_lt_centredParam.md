@@ -53,7 +53,7 @@ content_hash: 581cdf1c7d52
 ## 1 · `New.IsMatch.pderiv_eq_zero_of_lt_centredParam` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4816d40bda12 noted=4816d40bda12 -->

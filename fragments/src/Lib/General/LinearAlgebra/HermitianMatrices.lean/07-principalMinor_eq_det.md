@@ -39,19 +39,19 @@ content_hash: 01009c3a60cf
 - [`principalMinor`](05-principalMinor.md#frag-0640c3e0)
 
 **Used by:**
-- [`principalMinor_fromBlocks`](08-principalMinor_fromBlocks.md#frag-0bd54fb0)
-- [`norm_principalMinor_mul_gain_le`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/06-norm_principalMinor_mul_gain_le.md#frag-1de669b4) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`principalMinor_sign_eq_det`](../../../Weil/Fock/Basic.lean/08-principalMinor_sign_eq_det.md#frag-2682b039) · `src/Lib/Weil/Fock/Basic.lean`
-- [`DiscreteSeries.principalMinor_of_forall_not`, `continuous_principalMinor`, `principalMinor_of_forall`](11-continuous_principalMinor-and-7-more.md#frag-2c27174a)
-- [`principalMinor_eq_ite_det`](../../../../New/Appendix/DiscreteSeries/Localization.lean/18-principalMinor_eq_ite_det.md#frag-2ec0b299) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`prod_weightMinors_toSquareBlock`](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/31-prod_weightMinors_toSquareBlock.md#frag-3974fc6e) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`weightMinors_diagonal_mul`](../MinorProducts.lean/09-weightMinors_diagonal_mul.md#frag-5d8e74ef) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
-- [`principalMinor_eq_det_coordProj`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/03-principalMinor_eq_det_coordProj-and-1-more.md#frag-808001a8) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
 - [`New.Orbital.sq_norm_mul_norm_prod_sub_le`](../../../DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean/09-New.Orbital.sq_norm_mul_norm_prod_sub_le.md#frag-914ca194) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`norm_principalMinor_mul_gain_le`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/06-norm_principalMinor_mul_gain_le.md#frag-1de669b4) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`prod_weightMinors_toSquareBlock`](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/31-prod_weightMinors_toSquareBlock.md#frag-3974fc6e) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`principalMinor_fromBlocks`](08-principalMinor_fromBlocks.md#frag-0bd54fb0)
 - [`principalMinor_blockDiagonal`](09-principalMinor_blockDiagonal.md#frag-968f327c)
 - [`jacobi_complementary_minor`](10-jacobi_complementary_minor.md#frag-9d7a81c7)
-- [`New.Exchange.realPairWeil_rotation_polyVector`](../../../../New/Determinant/Exchange/NegativeIndices.lean/06-New.Exchange.realPairWeil_rotation_polyVector.md#frag-d2031036) · `src/New/Determinant/Exchange/NegativeIndices.lean`
+- [`continuous_principalMinor`, `principalMinor_of_forall`, `DiscreteSeries.principalMinor_of_forall_not`](11-continuous_principalMinor-and-7-more.md#frag-34d9af24)
 - [`analyticAt_weightMinors`](../MinorProducts.lean/05-analyticAt_weightMinors.md#frag-f11b1b45) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
+- [`weightMinors_diagonal_mul`](../MinorProducts.lean/09-weightMinors_diagonal_mul.md#frag-5d8e74ef) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
+- [`principalMinor_sign_eq_det`](../../../Weil/Fock/Basic.lean/08-principalMinor_sign_eq_det.md#frag-2682b039) · `src/Lib/Weil/Fock/Basic.lean`
+- [`principalMinor_eq_ite_det`](../../../../New/Appendix/DiscreteSeries/Localization.lean/18-principalMinor_eq_ite_det.md#frag-2ec0b299) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`principalMinor_eq_det_coordProj`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/03-principalMinor_eq_det_coordProj-and-1-more.md#frag-808001a8) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
+- [`New.Exchange.realPairWeil_rotation_polyVector`](../../../../New/Determinant/Exchange/NegativeIndices.lean/06-New.Exchange.realPairWeil_rotation_polyVector.md#frag-d2031036) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 <!-- /frag:links -->
 
 <a id="frag-cba1b604"></a>

@@ -55,7 +55,7 @@ content_hash: 22f5e3ae2ed3
 ## 1 · `_root_.New.Data.isEigenform_of_hasHeckePolyAt` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ecb7b0215a1e noted=ecb7b0215a1e -->

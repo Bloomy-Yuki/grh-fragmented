@@ -41,12 +41,12 @@ content_hash: 690c2961a258
 - [`ThetaTori.mem_dualLattice_nsmul`](../../ComplexTheta/AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-9faf2eba) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
-- [`range_aeval_thetaCoord_eq_normBall`](../RiemannRelation.lean/14-range_aeval_thetaCoord_eq_normBall.md#frag-2c57165f) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
-- [`normBall_pow_pow`](18-normBall_pow_pow.md#frag-67bae84c)
-- [`isCutOutAt_reduction`](../RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-7b5c1387) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`formSpan_eq_normBall`](../../ThetaModuli/PELThetaTori.lean/55-formSpan_eq_normBall.md#frag-a0ffb851) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`normBall_pow_pow`](18-normBall_pow_pow.md#frag-92d6bdb7)
+- [`range_aeval_thetaCoord_eq_normBall`](../RiemannRelation.lean/14-range_aeval_thetaCoord_eq_normBall.md#frag-2c57165f) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`isSmallForm_iff_forall_eval_map_eq_zero`](../RiemannRelation.lean/15-isSmallForm_iff_forall_eval_map_eq_zero.md#frag-a5549e24) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero`](../RiemannRelation.lean/16-isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero.md#frag-d39a085f) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`isCutOutAt_reduction`](../RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-7b5c1387) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 <!-- /frag:links -->
 
 <a id="frag-f656ad22"></a>

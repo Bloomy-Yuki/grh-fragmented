@@ -51,7 +51,7 @@ content_hash: ade4c899295c
 ## 1 · `Space.adelicCoords_mul_add_mul_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5a681174cddc noted=5a681174cddc -->

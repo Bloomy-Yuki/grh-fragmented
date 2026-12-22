@@ -39,7 +39,7 @@
 | 27 | [`Variety.exists_isLieChart_hasSignature`](27-Variety.exists_isLieChart_hasSignature.md) | lemma | 1027–1061 | — | — | ⬜ | *not described yet* |
 | 28 | [`Variety.exists_thetaFamily_of_points`](28-Variety.exists_thetaFamily_of_points.md) | theorem | 1064–1160 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SerreTheorem.lean](../../../General/Geometry/SerreTheorem.lean/README.md) · [RiemannRelation.lean](../../ThetaNormality/RiemannRelation.lean/README.md) · [TorusModel.lean](../../Uniformisation/TorusModel.lean/README.md)
+**Uses files:** [`src/Lib/General/Geometry/SerreTheorem.lean`](../../../General/Geometry/SerreTheorem.lean/README.md) · [`src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`](../../ThetaNormality/RiemannRelation.lean/README.md) · [`src/Lib/Shimura/Uniformisation/TorusModel.lean`](../../Uniformisation/TorusModel.lean/README.md)
 
-**Used by files:** [UniversalFamily.lean](../UniversalFamily.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`](../UniversalFamily.lean/README.md)
 <!-- /frag:index -->

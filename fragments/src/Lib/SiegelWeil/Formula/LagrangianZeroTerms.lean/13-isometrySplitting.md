@@ -40,19 +40,19 @@ content_hash: 667430ef3b43
 - [`mem_U`](../../../General/Groups/CongruenceSubgroups.lean/20-mem_U.md#frag-a5e5dfa5) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`exists_summable_zeroTerm_bound`](../WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-0e932094) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`zeroTerm_isometrySplitting`](14-zeroTerm_isometrySplitting.md#frag-9536154d)
 - [`zeroTerm_lagrangian_isometrySplitting_comp`](15-zeroTerm_lagrangian_isometrySplitting_comp.md#frag-35878cea)
-- [`zeroTerm_isometrySplitting`](14-zeroTerm_isometrySplitting.md#frag-44266327)
 - [`lagrangian_isometrySplitting_comp_eq`](../WeilRange.lean/07-lagrangian_isometrySplitting_comp_eq.md#frag-91cb8921) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`New.SiegelWeil.siegel_weil`](../WeilRange.lean/16-New.SiegelWeil.siegel_weil.md#frag-b9f90c00) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`exists_summable_zeroTerm_bound`](../WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-0e932094) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm`](../WeilRange.lean/12-New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm.md#frag-e96b43e4) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`New.SiegelWeil.siegel_weil`](../WeilRange.lean/16-New.SiegelWeil.siegel_weil.md#frag-b9f90c00) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 <!-- /frag:links -->
 
 <a id="frag-8e884832"></a>
 ## 1 · `isometrySplitting` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c0eddf5826a0 noted=c0eddf5826a0 -->

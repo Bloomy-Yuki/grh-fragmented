@@ -42,7 +42,7 @@
 | 30 | [`PadicTest.exists_rootSystem_periodicSeq`](30-PadicTest.exists_rootSystem_periodicSeq.md) | lemma | 752–788 | — | — | ⬜ | *not described yet* |
 | 31 | [`PadicTest.isLine_compatibleRoots`](31-PadicTest.isLine_compatibleRoots.md) | lemma | 791–890 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [AlmostDescent.lean](../Descent/AlmostDescent.lean/README.md)
+**Uses files:** [`src/Lib/PadicComparison/Descent/AlmostDescent.lean`](../Descent/AlmostDescent.lean/README.md)
 
-**Used by files:** [DividedPowerEnvelope.lean](../Crystalline/DividedPowerEnvelope.lean/README.md)
+**Used by files:** [`src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`](../Crystalline/DividedPowerEnvelope.lean/README.md)
 <!-- /frag:index -->

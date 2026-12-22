@@ -49,7 +49,7 @@ content_hash: 56c444cf8ea8
 ## 1 · `isSchwartzVector_tateVector` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c2e64eff6aca noted=c2e64eff6aca -->

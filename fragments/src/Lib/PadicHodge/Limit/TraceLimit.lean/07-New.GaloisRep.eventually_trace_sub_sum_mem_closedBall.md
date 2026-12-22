@@ -50,7 +50,7 @@ content_hash: 662f18edfca4
 ## 1 · `New.GaloisRep.eventually_trace_sub_sum_mem_closedBall` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a4ee757d8961 noted=a4ee757d8961 -->

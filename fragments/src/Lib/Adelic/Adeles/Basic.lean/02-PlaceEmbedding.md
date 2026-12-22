@@ -38,34 +38,34 @@ content_hash: 967c2b7c3c19
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`ideleAbs_toAdele`](../IdeleModulus.lean/05-finprod_norm_algebraMap_apply-and-1-more.md#frag-0dbe029f) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
-- [`sum_coset_weight_le`](../../../../New/Spanning/MainTerm/Frequencies.lean/14-sum_coset_weight_le.md#frag-0e0b540a) · `src/New/Spanning/MainTerm/Frequencies.lean`
-- [`isDualFamily_ratAdeles`](../StrongApproximation.lean/21-isDualFamily_ratAdeles.md#frag-12728dca) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
-- [`IsDualFamily.quotMean_stdAddChar_mul_integral`](../StrongApproximation.lean/28-IsDualFamily.quotMean_stdAddChar_mul_integral.md#frag-18cf8e5a) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
-- [`cmSign`](../../../../New/Congruences/LocalLoss/Basic.lean/02-cmSign-and-1-more.md#frag-1bf43c85) · `src/New/Congruences/LocalLoss/Basic.lean`
-- [`IsDualFamily.sum_le_of_fourier`](../StrongApproximation.lean/31-IsDualFamily.sum_le_of_fourier.md#frag-20df49e9) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
-- [`IsHeckeOfType`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
-- [`IsDualFamily.integral_mul_le_of_sum_norm_le`](../StrongApproximation.lean/29-IsDualFamily.integral_mul_le_of_sum_norm_le.md#frag-3b16b72f) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
-- [`CMTypeOver`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/03-CMTypeOver.md#frag-3c216c64) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
-- [`sqrt_genIndex_le_prod_norm`](../SemilocalProducts.lean/17-sqrt_genIndex_le_prod_norm.md#frag-57339fa1) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
-- [`toAdele`, `CMType`, `instance [PlaceEmbedding E] : Coe E (𝔸 E)`, `code`, `instance (priority`](03-instance-priority-and-9-more.md#frag-59bf562b)
-- [`instance : Infinite (FinPlace E)`](../StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-73d52b2c) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
-- [`IsDualFamily.mul_le_integral_mul_of_le_sum`](../StrongApproximation.lean/30-IsDualFamily.mul_le_integral_mul_of_le_sum.md#frag-835c3879) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
-- [`prod_embeddings_eq_prod_pairs`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/15-prod_embeddings_eq_prod_pairs.md#frag-85035bcb) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
-- [`code`](../../../ClassField/HeckeL/ContinuationAtOne.lean/08-isOpen_ker-and-1-more.md#frag-a0ec1678) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
-- [`abs_norm_eq_prod_norm_sq`](../StrongApproximation.lean/14-f_star-and-1-more.md#frag-a2080643) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
-- [`New.eq_zero_of_forall_norm_lt_one`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/07-New.eq_zero_of_forall_norm_lt_one.md#frag-a828a6a1) · `src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`
-- [`encard_le_of_isIntegral_norm_le`](../../../../New/Spanning/RemainingTerms/Box.lean/03-encard_le_of_isIntegral_norm_le.md#frag-ad60d9da) · `src/New/Spanning/RemainingTerms/Box.lean`
-- [`star_toAdele`](67-star_algebraMap_finAdele-and-9-more.md#frag-f0020a54)
 - [`Φ_mk_eq_or_star_eq`](../AdditiveCharacter.lean/14-_mk_eq_or_star_eq.md#frag-f2d61d3c) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`ratAdeles`](../AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-f5e63ad5) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
+- [commands, `instance (priority`, `CMType`, `toAdele`, `instance [PlaceEmbedding E] : Coe E (𝔸 E)`](03-instance-priority-and-9-more.md#frag-caf24abc)
+- [`star_toAdele`](67-star_algebraMap_finAdele-and-9-more.md#frag-f0020a54)
+- [`ideleAbs_toAdele`](../IdeleModulus.lean/05-finprod_norm_algebraMap_apply-and-1-more.md#frag-0dbe029f) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
+- [`sqrt_genIndex_le_prod_norm`](../SemilocalProducts.lean/17-sqrt_genIndex_le_prod_norm.md#frag-57339fa1) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
+- [`abs_norm_eq_prod_norm_sq`](../StrongApproximation.lean/14-f_star-and-1-more.md#frag-a2080643) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
+- [`isDualFamily_ratAdeles`](../StrongApproximation.lean/21-isDualFamily_ratAdeles.md#frag-12728dca) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
+- [`instance : Infinite (FinPlace E)`](../StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-73d52b2c) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
+- [`IsDualFamily.quotMean_stdAddChar_mul_integral`](../StrongApproximation.lean/28-IsDualFamily.quotMean_stdAddChar_mul_integral.md#frag-18cf8e5a) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
+- [`IsDualFamily.integral_mul_le_of_sum_norm_le`](../StrongApproximation.lean/29-IsDualFamily.integral_mul_le_of_sum_norm_le.md#frag-3b16b72f) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
+- [`IsDualFamily.mul_le_integral_mul_of_le_sum`](../StrongApproximation.lean/30-IsDualFamily.mul_le_integral_mul_of_le_sum.md#frag-835c3879) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
+- [`IsDualFamily.sum_le_of_fourier`](../StrongApproximation.lean/31-IsDualFamily.sum_le_of_fourier.md#frag-20df49e9) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
+- [commands](../../../ClassField/HeckeL/ContinuationAtOne.lean/08-isOpen_ker-and-1-more.md#frag-a0ec1678) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
+- [`IsHeckeOfType`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
+- [`CMTypeOver`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/03-CMTypeOver.md#frag-3c216c64) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`prod_embeddings_eq_prod_pairs`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/15-prod_embeddings_eq_prod_pairs.md#frag-85035bcb) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
+- [`New.eq_zero_of_forall_norm_lt_one`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/07-New.eq_zero_of_forall_norm_lt_one.md#frag-a828a6a1) · `src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`
+- [`cmSign`](../../../../New/Congruences/LocalLoss/Basic.lean/02-cmSign-and-1-more.md#frag-1bf43c85) · `src/New/Congruences/LocalLoss/Basic.lean`
+- [`sum_coset_weight_le`](../../../../New/Spanning/MainTerm/Frequencies.lean/14-sum_coset_weight_le.md#frag-0e0b540a) · `src/New/Spanning/MainTerm/Frequencies.lean`
+- [`encard_le_of_isIntegral_norm_le`](../../../../New/Spanning/RemainingTerms/Box.lean/03-encard_le_of_isIntegral_norm_le.md#frag-ad60d9da) · `src/New/Spanning/RemainingTerms/Box.lean`
 <!-- /frag:links -->
 
 <a id="frag-52b243d0"></a>
 ## 1 · `PlaceEmbedding` — class
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1a12ec6288bd noted=1a12ec6288bd -->

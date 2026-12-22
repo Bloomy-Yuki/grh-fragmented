@@ -49,7 +49,7 @@ content_hash: 8f9b70de26e4
 ## 1 · `map_comp_map_point_eq_app_map_of_map_point_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d46dacd52803 noted=d46dacd52803 -->

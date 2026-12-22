@@ -52,7 +52,7 @@ content_hash: f75eaba828a8
 ## 1 · `mul_nStar_le_sum_colsMinus` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4af6d5129ab8 noted=4af6d5129ab8 -->

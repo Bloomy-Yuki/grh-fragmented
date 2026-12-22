@@ -45,10 +45,10 @@ content_hash: 7e4567cc02f4
 - [`IsTest.isComparableRing_of_associated`](24-IsTest.isComparableRing_of_associated.md#frag-b55a4bcf)
 
 **Used by:**
-- [`PadicTest.bijective_locConstAlg_map_algebraMap`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/16-PadicTest.bijective_locConstAlg_map_algebraMap.md#frag-594b6a6a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`PadicTest.le_ker_of_tiltNearZeros_le_ker`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/20-PadicTest.le_ker_of_tiltNearZeros_le_ker.md#frag-645c76bb) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`hasZariskiDescent_genericOver`](../../../PadicComparison/HodgeTate/GenericFibre.lean/27-hasZariskiDescent_genericOver.md#frag-a18c2313) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`PadicTest.bijective_generic_points`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/02-PadicTest.bijective_generic_points.md#frag-ab4ba887) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`PadicTest.bijective_locConstAlg_map_algebraMap`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/16-PadicTest.bijective_locConstAlg_map_algebraMap.md#frag-594b6a6a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`PadicTest.le_ker_of_tiltNearZeros_le_ker`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/20-PadicTest.le_ker_of_tiltNearZeros_le_ker.md#frag-645c76bb) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`IsTest.exists_valuationSubring_atPrime`](26-IsTest.exists_valuationSubring_atPrime.md#frag-44580701)
 <!-- /frag:links -->
 

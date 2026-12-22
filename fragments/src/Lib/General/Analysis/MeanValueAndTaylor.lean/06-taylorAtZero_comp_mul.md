@@ -39,11 +39,11 @@ content_hash: a5b8686f99c7
 - [`taylorAtZero`](../../../CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
-- [`exists_rescale_eq_theta_pow_mul`](../../../CM/Integrality/IsogenyIntegrality.lean/02-exists_rescale_eq_theta_pow_mul.md#frag-0f0460a8) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
-- [`_root_.New.taylorAtZero_prod_comp_mul`](../../../../New/Derivatives/Vacuum/TightFrames.lean/23-_root_.New.taylorAtZero_prod_comp_mul.md#frag-4fd5623b) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`exists_rescale_twistedTranslate_eq_theta_pow_mul`](../../../CM/Integrality/IsogenyIntegrality.lean/07-exists_rescale_twistedTranslate_eq_theta_pow_mul.md#frag-6e3b4810) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
 - [`exists_rescale_sigma_sq_eq`](../../../CM/FormalGroup/InseparableDegree.lean/17-exists_rescale_sigma_sq_eq.md#frag-d7893eb6) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
+- [`exists_rescale_eq_theta_pow_mul`](../../../CM/Integrality/IsogenyIntegrality.lean/02-exists_rescale_eq_theta_pow_mul.md#frag-0f0460a8) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
+- [`exists_rescale_twistedTranslate_eq_theta_pow_mul`](../../../CM/Integrality/IsogenyIntegrality.lean/07-exists_rescale_twistedTranslate_eq_theta_pow_mul.md#frag-6e3b4810) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
 - [`exists_rescale_theta_eq_pow_mul_aeval`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/08-exists_rescale_theta_eq_pow_mul_aeval.md#frag-e5351c31) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`_root_.New.taylorAtZero_prod_comp_mul`](../../../../New/Derivatives/Vacuum/TightFrames.lean/23-_root_.New.taylorAtZero_prod_comp_mul.md#frag-4fd5623b) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 <!-- /frag:links -->
 
 <a id="frag-412d68f1"></a>

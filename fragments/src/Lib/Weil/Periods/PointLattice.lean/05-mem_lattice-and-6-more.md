@@ -52,21 +52,21 @@ content_hash: 62252bc4006d
 - [`gram_xFin`](../Grading.lean/43-gram_xFin.md#frag-ba9c5126) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
+- [`exists_isGraded`](../GradedLattice.lean/12-exists_isGraded.md#frag-f6f074d3) · `src/Lib/Weil/Periods/GradedLattice.lean`
+- [`isOpen_lattice`](../LatticeBounds.lean/02-isOpen_lattice.md#frag-b6876cb7) · `src/Lib/Weil/Periods/LatticeBounds.lean`
 - [`isCompact_lattice`](../LatticeBounds.lean/03-isCompact_lattice.md#frag-0134aace) · `src/Lib/Weil/Periods/LatticeBounds.lean`
+- [`idem_smul_mem_lattice`](../LatticeBounds.lean/04-idem_smul_mem_lattice.md#frag-834b05b3) · `src/Lib/Weil/Periods/LatticeBounds.lean`
+- [`mem_lattice_iff_idem_smul`](../LatticeBounds.lean/07-mem_lattice_iff_idem_smul.md#frag-9b22572c) · `src/Lib/Weil/Periods/LatticeBounds.lean`
+- [`mem_lattice_iff_formFin`](06-mem_lattice_iff_formFin.md#frag-f00d051f)
+- [`mulVec_mem_lattice_mul`](07-mulVec_mem_lattice_mul.md#frag-912c10ab)
+- [`lattice_le_iff`](08-lattice_le_iff.md#frag-bbafe736)
 - [`mem_latticePlus_iff_formFin`](17-mem_latticePlus_iff_formFin.md#frag-4463de53)
+- [`exists_lattice_inclXFin_mul_eq`](20-exists_lattice_inclXFin_mul_eq.md#frag-75d2e22f)
 - [`exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap`](../../../../New/UpperBound/Seesaw/Frequency.lean/09-exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap.md#frag-47e5dfc5) · `src/New/UpperBound/Seesaw/Frequency.lean`
 - [`exists_gradedLatticeBasis_mulVec_eq`](../../../../New/UpperBound/Seesaw/StandardLines.lean/11-exists_gradedLatticeBasis_mulVec_eq.md#frag-5864d74d) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`exists_lattice_inclXFin_mul_eq`](20-exists_lattice_inclXFin_mul_eq.md#frag-75d2e22f)
-- [`idem_smul_mem_lattice`](../LatticeBounds.lean/04-idem_smul_mem_lattice.md#frag-834b05b3) · `src/Lib/Weil/Periods/LatticeBounds.lean`
-- [`mulVec_mem_lattice_mul`](07-mulVec_mem_lattice_mul.md#frag-912c10ab)
-- [`mem_lattice_iff_idem_smul`](../LatticeBounds.lean/07-mem_lattice_iff_idem_smul.md#frag-9b22572c) · `src/Lib/Weil/Periods/LatticeBounds.lean`
-- [`isOpen_lattice`](../LatticeBounds.lean/02-isOpen_lattice.md#frag-b6876cb7) · `src/Lib/Weil/Periods/LatticeBounds.lean`
-- [`lattice_le_iff`](08-lattice_le_iff.md#frag-bbafe736)
-- [`mem_lattice_iff_formFin`](06-mem_lattice_iff_formFin.md#frag-f00d051f)
-- [`exists_isGraded`](../GradedLattice.lean/12-exists_isGraded.md#frag-f6f074d3) · `src/Lib/Weil/Periods/GradedLattice.lean`
 - [`ratCoordMatrixFin_isometry`](11-ratCoordMatrixFin_isometry.md#frag-3da78b38)
-- [`exists_gram_mul_eq_gram_degreeZeroPart`](../GradedLattice.lean/11-exists_gram_mul_eq_gram_degreeZeroPart.md#frag-204c4863) · `src/Lib/Weil/Periods/GradedLattice.lean`
 - [`Space.frame_mul_conjTranspose`](../GradedLattice.lean/06-Space.frame_mul_conjTranspose.md#frag-6ca2c90d) · `src/Lib/Weil/Periods/GradedLattice.lean`
+- [`exists_gram_mul_eq_gram_degreeZeroPart`](../GradedLattice.lean/11-exists_gram_mul_eq_gram_degreeZeroPart.md#frag-204c4863) · `src/Lib/Weil/Periods/GradedLattice.lean`
 - [`formFin_star_smul_mem`](18-formFin_star_smul_mem-and-2-more.md#frag-87fc43cb)
 <!-- /frag:links -->
 

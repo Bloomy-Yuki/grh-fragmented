@@ -44,17 +44,17 @@ content_hash: 561fdd54bce9
 - [`inclHFin_mem_besselH`](../BesselLevelStructure.lean/06-inclHFin_mem_besselH.md#frag-1b918c8c) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 
 **Used by:**
-- [`reducedImageBesselHEquiv_reduction_inclHFin`](31-reducedImageBesselHEquiv_reduction_inclHFin.md#frag-00786332)
-- [`relIndex_comap_principalLevel`](34-relIndex_comap_principalLevel.md#frag-a4974856)
-- [`exists_mulEquiv_reducedImage_besselH`](32-exists_mulEquiv_reducedImage_besselH.md#frag-c25ef72a)
 - [`toReducedImageBesselH`](26-toReducedImageBesselH.md#frag-f4c60f73)
+- [`reducedImageBesselHEquiv_reduction_inclHFin`](31-reducedImageBesselHEquiv_reduction_inclHFin.md#frag-00786332)
+- [`exists_mulEquiv_reducedImage_besselH`](32-exists_mulEquiv_reducedImage_besselH.md#frag-c25ef72a)
+- [`relIndex_comap_principalLevel`](34-relIndex_comap_principalLevel.md#frag-a4974856)
 <!-- /frag:links -->
 
 <a id="frag-746a9225"></a>
 ## 1 · `reduction_inclHFin_mem_reducedImage_besselH` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=32d381c96dce noted=32d381c96dce -->

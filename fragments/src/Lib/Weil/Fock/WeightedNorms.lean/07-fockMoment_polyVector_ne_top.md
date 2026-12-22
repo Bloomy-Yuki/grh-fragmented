@@ -46,15 +46,15 @@ content_hash: 13bd8f347dd1
 - [`norm_holomorphicCoord`](../Basic.lean/15-norm_holomorphicCoord.md#frag-78a709db) · `src/Lib/Weil/Fock/Basic.lean`
 
 **Used by:**
-- [`isRapid_modKernel`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/06-isRapid_modKernel.md#frag-17fe75a1) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
-- [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](../../../../New/Determinant/Exchange/OneSquare.lean/28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-232a0180) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`exists_integral_upIntegrand_eq_mul_integral_lift`](../../../../New/Determinant/Exchange/OneSquare.lean/21-exists_integral_upIntegrand_eq_mul_integral_lift.md#frag-8b10c658) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`integral_integral_sum_downIntegrand`](../../../../New/Determinant/Exchange/OneSquare.lean/25-integral_integral_sum_downIntegrand.md#frag-a7fac021) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`exists_eq_mul_of_forall_polyVector`](../../../../New/Determinant/Exchange/OneSquare.lean/09-exists_eq_mul_of_forall_polyVector.md#frag-b823afab) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`exists_norm_theta_sub_zeroTerm_le`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/10-exists_norm_theta_sub_zeroTerm_le.md#frag-beca78fc) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
-- [`exists_stdClassSum_eq_mul_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/23-exists_stdClassSum_eq_mul_integral_modKernel.md#frag-c44eaca9) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`isSchwartzVector_tateVector`](../../../SiegelWeil/Tower/TestVector.lean/17-isSchwartzVector_tateVector.md#frag-e88f48c6) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`isSchwartzVector_vacVector`](08-isSchwartzVector_vacVector.md#frag-ebba93ca)
+- [`exists_stdClassSum_eq_mul_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/23-exists_stdClassSum_eq_mul_integral_modKernel.md#frag-c44eaca9) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`exists_eq_mul_of_forall_polyVector`](../../../../New/Determinant/Exchange/OneSquare.lean/09-exists_eq_mul_of_forall_polyVector.md#frag-b823afab) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`exists_integral_upIntegrand_eq_mul_integral_lift`](../../../../New/Determinant/Exchange/OneSquare.lean/21-exists_integral_upIntegrand_eq_mul_integral_lift.md#frag-8b10c658) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`integral_integral_sum_downIntegrand`](../../../../New/Determinant/Exchange/OneSquare.lean/25-integral_integral_sum_downIntegrand.md#frag-a7fac021) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](../../../../New/Determinant/Exchange/OneSquare.lean/28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-232a0180) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`isRapid_modKernel`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/06-isRapid_modKernel.md#frag-17fe75a1) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
+- [`exists_norm_theta_sub_zeroTerm_le`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/10-exists_norm_theta_sub_zeroTerm_le.md#frag-beca78fc) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 <!-- /frag:links -->
 
 <a id="frag-5f33e898"></a>

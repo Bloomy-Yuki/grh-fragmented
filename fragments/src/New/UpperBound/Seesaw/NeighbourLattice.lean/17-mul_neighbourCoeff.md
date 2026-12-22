@@ -52,7 +52,7 @@ content_hash: 661627c98bdc
 ## 1 · `mul_neighbourCoeff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c543a07af051 noted=c543a07af051 -->

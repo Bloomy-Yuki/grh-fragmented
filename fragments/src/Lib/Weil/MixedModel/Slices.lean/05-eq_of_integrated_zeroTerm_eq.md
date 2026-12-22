@@ -48,12 +48,12 @@ content_hash: e46529bf7f44
 - [`dataInner_integrated`](../RealTheta.lean/03-dataInner_integrated.md#frag-b54fe6cf) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 
 **Used by:**
-- [`realSlice_zero_comp`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/10-realSlice_zero_comp.md#frag-3e77b38d) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3)
-- [`realSlice_realPairWeil`](../TargetZeroTerm.lean/10-realSlice_realPairWeil.md#frag-566f9568) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
-- [`exists_isSchwartzVector_realSlice_eq`](../../../../New/Determinant/Exchange/RealVectors.lean/02-exists_isSchwartzVector_realSlice_eq.md#frag-b25d31ad) · `src/New/Determinant/Exchange/RealVectors.lean`
-- [`exists_realTargetZeroTerm_realPairWeil`](../TargetZeroTerm.lean/13-exists_realTargetZeroTerm_realPairWeil.md#frag-bd85bcd9) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 - [`lineTermReal_true_eq_realTargetZeroTerm`](../TargetZeroTerm.lean/07-lineTermReal_true_eq_realTargetZeroTerm.md#frag-dc339633) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`realSlice_realPairWeil`](../TargetZeroTerm.lean/10-realSlice_realPairWeil.md#frag-566f9568) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`exists_realTargetZeroTerm_realPairWeil`](../TargetZeroTerm.lean/13-exists_realTargetZeroTerm_realPairWeil.md#frag-bd85bcd9) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`exists_isSchwartzVector_realSlice_eq`](../../../../New/Determinant/Exchange/RealVectors.lean/02-exists_isSchwartzVector_realSlice_eq.md#frag-b25d31ad) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`realSlice_zero_comp`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/10-realSlice_zero_comp.md#frag-3e77b38d) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 <!-- /frag:links -->
 
 <a id="frag-3adf951e"></a>

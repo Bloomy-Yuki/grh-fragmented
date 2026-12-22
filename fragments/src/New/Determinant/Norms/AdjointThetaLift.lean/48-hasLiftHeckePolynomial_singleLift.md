@@ -60,7 +60,7 @@ content_hash: 30a086cb2267
 ## 1 · `hasLiftHeckePolynomial_singleLift` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bcdb1add7dbe noted=bcdb1add7dbe -->

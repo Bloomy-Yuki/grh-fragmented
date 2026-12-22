@@ -49,7 +49,7 @@ content_hash: a36b626b91b4
 ## 1 · `IsLayering.isJointHighest_of_eq_prod_det` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=beadc894fb51 noted=beadc894fb51 -->

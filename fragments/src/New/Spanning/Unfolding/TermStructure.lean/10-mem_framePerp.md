@@ -48,10 +48,10 @@ content_hash: 52fa4a66d01d
 
 **Used by:**
 - [`mulVec_sub_mem_colSpan_isotropicFramePair`](../../RemainingTerms/Gain.lean/20-mulVec_sub_mem_colSpan_isotropicFramePair.md#frag-28b98e21) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`commonIsotropic_le_framePerp`](15-commonIsotropic_le_framePerp.md#frag-5a2aa250)
+- [`linkIsometry_comp_indexX₀`](11-linkIsometry_comp_indexX0.md#frag-9512f4db)
 - [`range_framePerpToX₀`](13-range_framePerpToX0.md#frag-872fc46d)
 - [`form_framePerpToX₀`](14-form_framePerpToX0.md#frag-8e16c855)
-- [`linkIsometry_comp_indexX₀`](11-linkIsometry_comp_indexX0.md#frag-9512f4db)
+- [`commonIsotropic_le_framePerp`](15-commonIsotropic_le_framePerp.md#frag-5a2aa250)
 - [`ker_framePerpToX₀`](16-ker_framePerpToX0.md#frag-f26e0580)
 <!-- /frag:links -->
 

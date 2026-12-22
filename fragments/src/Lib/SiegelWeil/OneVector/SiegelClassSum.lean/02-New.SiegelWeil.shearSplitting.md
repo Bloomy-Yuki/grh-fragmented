@@ -44,9 +44,9 @@ content_hash: a06b2a9e1c0e
 - [`mem_maximalRealSubfield_iff_star_eq`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-e2c4eb4c) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 
 **Used by:**
-- [`New.SiegelWeil.siegel_weil_one_vector`](05-New.SiegelWeil.siegel_weil_one_vector.md#frag-0bc9744e)
 - [`New.SiegelWeil.eq_lagrangian_of_notMem_range_shear`](03-New.SiegelWeil.eq_lagrangian_of_notMem_range_shear.md#frag-18040a4f)
-- [`New.SiegelWeil.zeroTerm_shearSplitting`](04-New.SiegelWeil.zeroTerm_shearSplitting.md#frag-55807b8b)
+- [`New.SiegelWeil.zeroTerm_shearSplitting`](04-New.SiegelWeil.zeroTerm_shearSplitting.md#frag-a1c14905)
+- [`New.SiegelWeil.siegel_weil_one_vector`](05-New.SiegelWeil.siegel_weil_one_vector.md#frag-f520d116)
 - [`New.SiegelWeil.siegel_weil_fourierCoeff`](11-New.SiegelWeil.siegel_weil_fourierCoeff.md#frag-ad87365f)
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: a06b2a9e1c0e
 ## 1 · `New.SiegelWeil.shearSplitting` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c90ac1b96e95 noted=c90ac1b96e95 -->

@@ -47,7 +47,7 @@ content_hash: 41933a6fa00c
 ## 1 · `tensorWith.mk_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9b36b1c51923 noted=9b36b1c51923 -->

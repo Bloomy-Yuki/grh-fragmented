@@ -45,8 +45,8 @@ content_hash: 6195d29b6f3e
 
 **Used by:**
 - [`exists_rescale_piPrime_formalParam_eq`](../FormalParameter.lean/08-exists_rescale_piPrime_formalParam_eq.md#frag-0d2b0089) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
-- [`insepDegree_eq_one`, `insepDegree_mul`](14-insepDegree_mul-and-2-more.md#frag-3caa774b)
 - [`reducedOrder_rescale`](13-reducedOrder_rescale.md#frag-6e52fd26)
+- [`insepDegree_mul`, `insepDegree_eq_one`](14-insepDegree_mul-and-2-more.md#frag-a0dff329)
 - [`insepDegree_le`](21-insepDegree_le.md#frag-ca7b9e3c)
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: 6195d29b6f3e
 ## 1 · `rescale_translatedY_mem_of_mem_quadInt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=590b77254ad7 noted=590b77254ad7 -->

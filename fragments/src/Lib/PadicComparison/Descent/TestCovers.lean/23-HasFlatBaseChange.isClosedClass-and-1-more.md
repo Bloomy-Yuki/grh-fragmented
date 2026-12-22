@@ -47,10 +47,10 @@ content_hash: "1992738e6031"
 - [`reprBy`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`HasFlatBaseChange.pdReduction_reprBy`](../../Crystalline/ComparisonMap.lean/26-HasFlatBaseChange.pdReduction_reprBy.md#frag-6b108506) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`hasFlatBaseChange_of_iso_reprBy`](27-hasFlatBaseChange_of_iso_reprBy.md#frag-b8154f99)
 - [`DepthVanishing.subsingleton_of_isWeaklyRegular`](../../../Cohomology/Hodge/DepthVanishing.lean/09-DepthVanishing.subsingleton_of_isWeaklyRegular.md#frag-b90ea75e) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
+- [`HasFlatBaseChange.pdReduction_reprBy`](../../Crystalline/ComparisonMap.lean/26-HasFlatBaseChange.pdReduction_reprBy.md#frag-6b108506) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`hasFlatBaseChange_freeAb_pdReduction_of_isCharting`](../../Crystalline/ComparisonMap.lean/27-hasFlatBaseChange_freeAb_pdReduction_of_isCharting.md#frag-ee699542) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`hasFlatBaseChange_of_iso_reprBy`](27-hasFlatBaseChange_of_iso_reprBy.md#frag-b8154f99)
 - [`isFiniteLerayHirsch_principal_open`](../../Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-5823de57) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 <!-- /frag:links -->
 

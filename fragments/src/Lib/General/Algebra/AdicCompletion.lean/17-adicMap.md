@@ -38,9 +38,9 @@ content_hash: 46b097a4623e
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`Amax.exists_lift`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/10-Amax.exists_lift.md#frag-20b335aa) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`evalₐ_adicMap`, `adicMap_algebraMap`](18-evala_adicMap-and-1-more.md#frag-64f5ca14)
 - [`algCompletion`](../../../PadicComparison/Descent/TestCategory.lean/18-algCompletion.md#frag-9d08880e) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`Amax.exists_lift`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/10-Amax.exists_lift.md#frag-20b335aa) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`actBdRPlus`](../../../PadicHodge/PeriodRings/DeRhamPeriods.lean/13-actBdRPlus.md#frag-f7113195) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 <!-- /frag:links -->
 

@@ -45,7 +45,7 @@ content_hash: 3334b58a3c28
 ## 1 · `instance : algFunctor.Full` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b9515d23186c noted=b9515d23186c -->

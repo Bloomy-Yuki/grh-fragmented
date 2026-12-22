@@ -51,7 +51,7 @@ content_hash: 08fa6666cefb
 ## 1 · `integralColumns` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=abfffefe1095 noted=abfffefe1095 -->

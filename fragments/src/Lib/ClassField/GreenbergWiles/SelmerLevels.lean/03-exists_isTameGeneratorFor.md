@@ -47,10 +47,10 @@ content_hash: 99d1bedddf92
 - [`isUniformiser_iff`](../../Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-99a3e41d) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
-- [`exists_splitPlaces_forall_exists_mem_relations`](../Relations.lean/20-exists_splitPlaces_forall_exists_mem_relations.md#frag-4b790803) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
 - [`New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanProjective`](../CocycleCounts.lean/12-New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanPro.md#frag-6ad03e6b) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`exists_isTameGeneratorFor_toGalPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/37-exists_isTameGeneratorFor_toGalPlus.md#frag-b992548a) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`exists_splitPlaces_forall_exists_mem_relations`](../Relations.lean/20-exists_splitPlaces_forall_exists_mem_relations.md#frag-4b790803) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
 - [`cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/33-cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiF.md#frag-cbb4e35b) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`exists_isTameGeneratorFor_toGalPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/37-exists_isTameGeneratorFor_toGalPlus.md#frag-b992548a) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 - [`dualSelmer_frob_add_conj_frob_eq_zero`](../../../../New/Congruences/Selmer/Mirror.lean/17-dualSelmer_frob_add_conj_frob_eq_zero.md#frag-e931d37d) · `src/New/Congruences/Selmer/Mirror.lean`
 <!-- /frag:links -->
 

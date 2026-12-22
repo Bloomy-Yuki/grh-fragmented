@@ -61,7 +61,7 @@ content_hash: dfb32a415dc8
 ## 1 · `thetaTerm_stdRowDatum_mul_of_mem_stdLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0178f05edc9e noted=0178f05edc9e -->

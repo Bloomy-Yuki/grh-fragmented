@@ -53,7 +53,7 @@ content_hash: 06cf87ba162e
 ## 1 · `exists_inclGL_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1963a148162d noted=1963a148162d -->

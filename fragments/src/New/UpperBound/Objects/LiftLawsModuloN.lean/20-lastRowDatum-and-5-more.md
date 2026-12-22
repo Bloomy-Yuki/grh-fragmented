@@ -47,39 +47,39 @@ content_hash: 98f23b000a19
 - [`lastBasisVector`, `psiN`](11-diagNInv-and-2-more.md#frag-1a360044)
 
 **Used by:**
-- [`lastRowDatum_conj_diagNInv`](29-lastRowDatum_conj_diagNInv.md#frag-5b6a5df1)
+- [`liftLaw_liftAtN`](../../Divisibility/ValuationAtLevel.lean/11-liftLaw_liftAtN.md#frag-9cc686a5) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`LiftLaw`](23-LiftLaw.md#frag-5de22410)
 - [`lastRowDatum_apply`](27-lastRowDatum_apply.md#frag-98e76463)
-- [`liftLaw_liftAtN`](../../Divisibility/ValuationAtLevel.lean/11-liftLaw_liftAtN.md#frag-9cc686a5) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`mirror_eq_direct_upOperator`](48-mirror_eq_direct_upOperator.md#frag-b4927e32)
+- [`lastRowDatum_conj_diagNInv`](29-lastRowDatum_conj_diagNInv.md#frag-5b6a5df1)
 - [`exists_inclGL_eq_conj_diagNInv`](32-exists_inclGL_eq_conj_diagNInv.md#frag-dfd158e6)
-- [`gluedLift`](54-gluedLift.md#frag-12ca14bb)
-- [`directDatum_mul_mul_of_mem_mirabolic`](33-directDatum_mul_mul_of_mem_mirabolic.md#frag-24da92d4)
-- [`gluedDatum_eq_sum`](21-gluedDatum_eq_sum.md#frag-2af725b7)
-- [`directDatum_ne_zero_of_mem_mirabolic`](31-directDatum_ne_zero_of_mem_mirabolic.md#frag-370d992f)
-- [`omega_schrodingerOpAtN_directDatum`](../../Divisibility/ValuationAtLevel.lean/16-omega_schrodingerOpAtN_directDatum.md#frag-3c026d10) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`doubleLiftGluing_eq_sum_schrodingerOpAt`](../Columns.lean/26-doubleLiftGluing_eq_sum_schrodingerOpAt.md#frag-4006f9ee) · `src/New/UpperBound/Objects/Columns.lean`
-- [`liftInPairs_gluedDoubleLiftDatum`](../../Divisibility/ValuationAtLevel.lean/14-liftInPairs_gluedDoubleLiftDatum.md#frag-550698a3) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`sum_charDatum_lastColDatum`](50-sum_charDatum_lastColDatum.md#frag-7c593818)
-- [`inclGL_lastColDatum`](44-inclGL_lastColDatum.md#frag-8624a137)
-- [`glued_eq_direct_direct_upOperator`](51-glued_eq_direct_direct_upOperator.md#frag-895a3aec)
-- [`mirror_eq_upOperator_direct`](47-mirror_eq_upOperator_direct.md#frag-b415f5cf)
+- [`mirror_eq_direct_upOperator`](48-mirror_eq_direct_upOperator.md#frag-b4927e32)
 - [`directDatum_ne_zero_iff`](../../Divisibility/SetupAtLevel.lean/07-directDatum_ne_zero_iff.md#frag-c2d06369) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`schrodingerOpAt_directDatum_mem_raises`](../../Divisibility/ValuationAtLevel.lean/05-schrodingerOpAt_directDatum_mem_raises.md#frag-ceb83925) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`liftInPairs_gluedDoubleLiftDatum`](../../Divisibility/ValuationAtLevel.lean/14-liftInPairs_gluedDoubleLiftDatum.md#frag-e62560e9) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`omega_schrodingerOpAtN_directDatum`](../../Divisibility/ValuationAtLevel.lean/16-omega_schrodingerOpAtN_directDatum.md#frag-3c026d10) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`doubleLiftGluing_eq_sum_schrodingerOpAt`](../Columns.lean/26-doubleLiftGluing_eq_sum_schrodingerOpAt.md#frag-4006f9ee) · `src/New/UpperBound/Objects/Columns.lean`
+- [`gluedDatum_eq_sum`](21-gluedDatum_eq_sum.md#frag-2af725b7)
+- [`directDatum_ne_zero_of_mem_mirabolic`](31-directDatum_ne_zero_of_mem_mirabolic.md#frag-370d992f)
+- [`directDatum_mul_mul_of_mem_mirabolic`](33-directDatum_mul_mul_of_mem_mirabolic.md#frag-24da92d4)
+- [`inclGL_lastColDatum`](44-inclGL_lastColDatum.md#frag-b01ab4b2)
+- [`mirror_eq_upOperator_direct`](47-mirror_eq_upOperator_direct.md#frag-b415f5cf)
+- [`sum_charDatum_lastColDatum`](50-sum_charDatum_lastColDatum.md#frag-7c593818)
+- [`glued_eq_direct_direct_upOperator`](51-glued_eq_direct_direct_upOperator.md#frag-895a3aec)
+- [`gluedLift`](54-gluedLift.md#frag-12ca14bb)
 - [`sum_translate_eq_gluedDatum`](../Columns.lean/25-sum_translate_eq_gluedDatum.md#frag-3ffc7020) · `src/New/UpperBound/Objects/Columns.lean`
-- [`mirrorDatum_eq_unitCorner`](46-mirrorDatum_eq_unitCorner.md#frag-7bb8c48e)
 - [`mirrorDatum_mul_mul_of_mem_mirabolic`](34-mirrorDatum_mul_mul_of_mem_mirabolic.md#frag-9addf44d)
 - [`charDatum_inclGL`](45-charDatum_inclGL.md#frag-f0a23f22)
-- [`compUpTo_gluedLift_eq_smul`](55-compUpTo_gluedLift_eq_smul.md#frag-1d122a91)
-- [`gaugeLe_compositeLift_at_N`](../../Divisibility/ValuationAtLevel.lean/18-gaugeLe_compositeLift_at_N.md#frag-282f78b6) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`schrodingerOpAtN_directDatum_mem_raises`](../../Divisibility/ValuationAtLevel.lean/17-schrodingerOpAtN_directDatum_mem_raises.md#frag-467cb32f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`upOperator_compUpTo_direct`](53-upOperator_compUpTo_direct.md#frag-47eaf534)
-- [`upOperator_direct`](49-upOperator_direct.md#frag-53cc3bf3)
-- [`atPlaces_conj_mem_mirabolic`](../../Divisibility/SetupAtLevel.lean/09-atPlaces_conj_mem_mirabolic.md#frag-55133b88) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`compUpTo_direct_mem_ramified`](52-compUpTo_direct_mem_ramified.md#frag-716eb9d1)
-- [`doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain`](../../Divisibility/ValuationAtLevel.lean/15-doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain.md#frag-7ddc9e6f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`mirrorDatum_eq_unitCorner`](46-mirrorDatum_eq_unitCorner.md#frag-7bb8c48e)
 - [`directDatum_conj_ne_zero_iff`](../../Divisibility/SetupAtLevel.lean/08-directDatum_conj_ne_zero_iff.md#frag-8a910ae3) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`atPlaces_conj_mem_mirabolic`](../../Divisibility/SetupAtLevel.lean/09-atPlaces_conj_mem_mirabolic.md#frag-55133b88) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain`](../../Divisibility/ValuationAtLevel.lean/15-doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain.md#frag-7ddc9e6f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`schrodingerOpAtN_directDatum_mem_raises`](../../Divisibility/ValuationAtLevel.lean/17-schrodingerOpAtN_directDatum_mem_raises.md#frag-467cb32f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`gaugeLe_compositeLift_at_N`](../../Divisibility/ValuationAtLevel.lean/18-gaugeLe_compositeLift_at_N.md#frag-282f78b6) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`directDatum_apply`](28-directDatum_apply.md#frag-912ee026)
+- [`upOperator_direct`](49-upOperator_direct.md#frag-53cc3bf3)
+- [`compUpTo_direct_mem_ramified`](52-compUpTo_direct_mem_ramified.md#frag-716eb9d1)
+- [`upOperator_compUpTo_direct`](53-upOperator_compUpTo_direct.md#frag-47eaf534)
+- [`compUpTo_gluedLift_eq_smul`](55-compUpTo_gluedLift_eq_smul.md#frag-1d122a91)
 <!-- /frag:links -->
 
 <a id="frag-3729bd76"></a>

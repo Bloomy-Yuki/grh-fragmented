@@ -41,24 +41,24 @@ content_hash: 186a51d492c3
 - [`AbsGal`](04-AbsGal-and-2-more.md#frag-17e7a719)
 
 **Used by:**
-- [`apply_insert_eq_mul_eulerFactor`](../../Selmer/LValueSystems.lean/12-apply_insert_eq_mul_eulerFactor.md#frag-1f14d1cb) · `src/New/Congruences/Selmer/LValueSystems.lean`
-- [`exists_isMainSummand_of_isRepOfType`](../RowsFromEigensystems.lean/13-exists_isMainSummand_of_isRepOfType.md#frag-214b0de6) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`invAvatar_eq_of_isTameExponent`](../RowsAndColumnsFromLabels.lean/17-invAvatar_eq_of_isTameExponent.md#frag-3ed187a8) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`invAvatar_pow`](../../Selmer/TwistingTheorem.lean/09-invAvatar_pow.md#frag-602d95e8) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`exists_groupRingEval_eq_of_isIntegralMeasure`](../../Selmer/LValueSystems.lean/10-exists_groupRingEval_eq_of_isIntegralMeasure.md#frag-8c215644) · `src/New/Congruences/Selmer/LValueSystems.lean`
-- [`invAvatar_eq_of_artinMap_eq`](../../Selmer/ClassSums.lean/14-invAvatar_eq_of_artinMap_eq.md#frag-8f14953e) · `src/New/Congruences/Selmer/ClassSums.lean`
-- [`stickelbergerChar_mul_invAvatar_frob`](../../Selmer/LValueSystems.lean/07-stickelbergerChar_mul_invAvatar_frob.md#frag-a4fe8d5d) · `src/New/Congruences/Selmer/LValueSystems.lean`
-- [`exists_tameChar_invAvatar_eq`](../../Selmer/ClassSums.lean/15-exists_tameChar_invAvatar_eq.md#frag-cb50a505) · `src/New/Congruences/Selmer/ClassSums.lean`
-- [`tamePart_ne_one_of_invAvatar_ne_one`](../../Selmer/TwistingTheorem.lean/10-tamePart_ne_one_of_invAvatar_ne_one.md#frag-e6d13719) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`exists_isMainSummand_of_isRepOfType`](../RowsFromEigensystems.lean/13-exists_isMainSummand_of_isRepOfType.md#frag-214b0de6) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`IsMainSummand`](35-IsMainSummand.md#frag-f2971f4c)
+- [`invAvatar_eq_of_artinMap_eq`](../../Selmer/ClassSums.lean/14-invAvatar_eq_of_artinMap_eq.md#frag-8f14953e) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`exists_tameChar_invAvatar_eq`](../../Selmer/ClassSums.lean/15-exists_tameChar_invAvatar_eq.md#frag-cb50a505) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`stickelbergerChar_mul_invAvatar_frob`](../../Selmer/LValueSystems.lean/07-stickelbergerChar_mul_invAvatar_frob.md#frag-a4fe8d5d) · `src/New/Congruences/Selmer/LValueSystems.lean`
+- [`exists_groupRingEval_eq_of_isIntegralMeasure`](../../Selmer/LValueSystems.lean/10-exists_groupRingEval_eq_of_isIntegralMeasure.md#frag-8c215644) · `src/New/Congruences/Selmer/LValueSystems.lean`
+- [`apply_insert_eq_mul_eulerFactor`](../../Selmer/LValueSystems.lean/12-apply_insert_eq_mul_eulerFactor.md#frag-1f14d1cb) · `src/New/Congruences/Selmer/LValueSystems.lean`
+- [`invAvatar_pow`](../../Selmer/TwistingTheorem.lean/09-invAvatar_pow.md#frag-602d95e8) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`tamePart_ne_one_of_invAvatar_ne_one`](../../Selmer/TwistingTheorem.lean/10-tamePart_ne_one_of_invAvatar_ne_one.md#frag-e6d13719) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-c9f30245"></a>
 ## 1 · `_root_.New.Data.TameChar.invAvatar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=07badeb15e76 noted=07badeb15e76 -->

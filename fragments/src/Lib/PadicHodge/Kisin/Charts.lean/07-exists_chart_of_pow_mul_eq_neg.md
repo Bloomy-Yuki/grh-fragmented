@@ -47,8 +47,8 @@ content_hash: c81224464c63
 - [`theta_eq_zero_iff_xi_dvd`](../../PeriodRings/Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`exists_chart_untilt_varpiFlat_eq`](../../../../New/Congruences/Lifting/TameCharts.lean/11-exists_chart_untilt_varpiFlat_eq.md#frag-05027b75) · `src/New/Congruences/Lifting/TameCharts.lean`
 - [`exists_kummerChart`](../KummerChartExistence.lean/18-exists_kummerChart.md#frag-22e0d18c) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`exists_chart_untilt_varpiFlat_eq`](../../../../New/Congruences/Lifting/TameCharts.lean/11-exists_chart_untilt_varpiFlat_eq.md#frag-05027b75) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-4a0fccf5"></a>

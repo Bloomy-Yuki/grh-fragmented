@@ -43,8 +43,8 @@ content_hash: a0624191397c
 - [`norm_heckeCoeff_le`](10-norm_heckeCoeff_le-and-1-more.md#frag-6904d211)
 
 **Used by:**
-- [`exists_hasPrimeDensity`](30-exists_hasPrimeDensity.md#frag-a39feb20)
 - [`exists_hasPrimeDensity_neg_natCast`](29-exists_hasPrimeDensity_neg_natCast.md#frag-e5b4a734)
+- [`exists_hasPrimeDensity`](30-exists_hasPrimeDensity.md#frag-a39feb20)
 <!-- /frag:links -->
 
 <a id="frag-a26322c7"></a>

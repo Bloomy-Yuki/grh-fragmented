@@ -69,8 +69,8 @@ content_hash: 513e44f80eaf
 - [`isUnitary_localFormRep`](../../../../Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean/06-Space.isUnitary_formTranslation-and-1-more.md#frag-c5fb984b) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
 
 **Used by:**
-- [`prod_X_sub_C_dvd_comp_of_hasHeckePolyAt`](13-prod_X_sub_C_dvd_comp_of_hasHeckePolyAt.md#frag-25ff992b)
 - [`exists_heckePolyOnForms_eq_zero`](../DenominatorBound.lean/18-exists_heckePolyOnForms_eq_zero.md#frag-47aca46e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`prod_X_sub_C_dvd_comp_of_hasHeckePolyAt`](13-prod_X_sub_C_dvd_comp_of_hasHeckePolyAt.md#frag-25ff992b)
 <!-- /frag:links -->
 
 <a id="frag-9a7e71e8"></a>

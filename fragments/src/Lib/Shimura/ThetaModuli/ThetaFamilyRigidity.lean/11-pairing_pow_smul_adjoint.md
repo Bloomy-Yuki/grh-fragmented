@@ -45,8 +45,8 @@ content_hash: 302c0d32fbb3
 - [`one`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-ddc814c8) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`eq_of_lift_star_sub`](../../Deformation/TangentBound.lean/17-eq_of_lift_star_sub.md#frag-6fc8fe1c) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`exists_factor_of_conj_pow_smul_factors`](../../CongruenceRelation/HeckeNeighbours.lean/20-exists_factor_of_conj_pow_smul_factors.md#frag-c47a779e) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`eq_of_lift_star_sub`](../../Deformation/TangentBound.lean/17-eq_of_lift_star_sub.md#frag-6fc8fe1c) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-d2d009d8"></a>

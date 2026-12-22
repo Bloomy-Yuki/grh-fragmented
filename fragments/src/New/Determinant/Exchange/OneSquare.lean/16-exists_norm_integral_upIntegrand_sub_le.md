@@ -56,7 +56,7 @@ content_hash: 1a87d2229be4
 ## 1 · `exists_norm_integral_upIntegrand_sub_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7f01678a8de9 noted=7f01678a8de9 -->

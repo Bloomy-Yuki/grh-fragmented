@@ -39,8 +39,8 @@ content_hash: "047648232444"
 
 **Used by:**
 - [`casimir_dsCoeffSmooth`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-64b20e12) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`exists_contDiff_eventuallyEq_inv`](../../../../New/Determinant/Exchange/RealVectors.lean/06-exists_contDiff_eventuallyEq_inv.md#frag-c59da60b) · `src/New/Determinant/Exchange/RealVectors.lean`
 - [`exists_contDiff_witt`](../../../../New/Determinant/Exchange/RealVectors.lean/04-exists_contDiff_witt.md#frag-e1efe137) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`exists_contDiff_eventuallyEq_inv`](../../../../New/Determinant/Exchange/RealVectors.lean/06-exists_contDiff_eventuallyEq_inv.md#frag-c59da60b) · `src/New/Determinant/Exchange/RealVectors.lean`
 <!-- /frag:links -->
 
 <a id="frag-8f7f75ad"></a>

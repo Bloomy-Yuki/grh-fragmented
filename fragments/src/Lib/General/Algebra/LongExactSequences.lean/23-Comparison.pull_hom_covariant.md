@@ -44,8 +44,8 @@ content_hash: c2d24a7cafd6
 - [`Comparison.pull_apply`](21-Comparison.pull_apply.md#frag-661e1ca9)
 
 **Used by:**
-- [`Comparison.IsBijective.of_mod`](../../../PadicComparison/Completion.lean/14-Comparison.IsBijective.of_mod.md#frag-2eee497b) · `src/Lib/PadicComparison/Completion.lean`
 - [`New.Variety.H.sigma_bijective`](26-New.Variety.H.sigma_bijective.md#frag-65fea554)
+- [`Comparison.IsBijective.of_mod`](../../../PadicComparison/Completion.lean/14-Comparison.IsBijective.of_mod.md#frag-2eee497b) · `src/Lib/PadicComparison/Completion.lean`
 <!-- /frag:links -->
 
 <a id="frag-7a22303b"></a>

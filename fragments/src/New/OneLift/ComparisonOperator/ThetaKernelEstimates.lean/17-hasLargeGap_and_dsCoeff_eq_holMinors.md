@@ -47,16 +47,16 @@ content_hash: cfd31bdeab3a
 - [`dsCoeff_eq_holMinors`](../../../../Lib/DiscreteSeries/Holomorphic/ModelFunction.lean/25-dsCoeff_eq_holMinors.md#frag-b2000c6c) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 
 **Used by:**
-- [`integral_norm_holMinorsPi_mul_pow_le`](23-integral_norm_holMinorsPi_mul_pow_le.md#frag-51ec09b5)
-- [`integral_norm_holMinorsPi_sq_pos`](22-integral_norm_holMinorsPi_sq_pos.md#frag-8407c39c)
 - [`norm_holMinorsPi_mul_pow_le`](19-norm_holMinorsPi_mul_pow_le.md#frag-fadebf89)
+- [`integral_norm_holMinorsPi_sq_pos`](22-integral_norm_holMinorsPi_sq_pos.md#frag-8407c39c)
+- [`integral_norm_holMinorsPi_mul_pow_le`](23-integral_norm_holMinorsPi_mul_pow_le.md#frag-51ec09b5)
 <!-- /frag:links -->
 
 <a id="frag-03fea61b"></a>
 ## 1 · `hasLargeGap_and_dsCoeff_eq_holMinors` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8923823cfd5d noted=8923823cfd5d -->

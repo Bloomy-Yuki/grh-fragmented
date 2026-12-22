@@ -41,7 +41,7 @@ content_hash: 40ac37ac395e
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`lValueProdInt_neg`, `lValueProdInt_succ`, `lValueProd_pos`](05-lValueProd_pos-and-5-more.md#frag-0a61d6c7)
+- [`lValueProd_pos`, `lValueProdInt_succ`, `lValueProdInt_neg`](05-lValueProd_pos-and-5-more.md#frag-c0d75059)
 <!-- /frag:links -->
 
 <a id="frag-e603b6d4"></a>

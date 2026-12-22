@@ -41,10 +41,10 @@ content_hash: 945b37bc795a
 - [`projLinePow`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-03a4d2e8) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 
 **Used by:**
-- [`isFiniteLerayHirsch_of_integrate_params`](29-isFiniteLerayHirsch_of_integrate_params.md#frag-0b5a60f9)
-- [`code`, `NaturalOp`](20-NaturalOp.md#frag-0cad9d30)
+- [commands, `NaturalOp`](20-NaturalOp.md#frag-0cad9d30)
 - [`LineStage.consTautologicalPoint`](21-LineStage.consTautologicalPoint.md#frag-2511693c)
-- [`isFiniteLerayHirsch_of_retract`](28-isFiniteLerayHirsch_of_retract.md#frag-4c88847d)
+- [`isFiniteLerayHirsch_of_retract`](28-isFiniteLerayHirsch_of_retract.md#frag-e2b6ba16)
+- [`isFiniteLerayHirsch_of_integrate_params`](29-isFiniteLerayHirsch_of_integrate_params.md#frag-0b5a60f9)
 - [`isFiniteLerayHirsch_topPoints_of_surjective`](30-isFiniteLerayHirsch_topPoints_of_surjective.md#frag-e4e6b198)
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 945b37bc795a
 ## 1 · `LineStage` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0aa5df6faa06 noted=0aa5df6faa06 -->

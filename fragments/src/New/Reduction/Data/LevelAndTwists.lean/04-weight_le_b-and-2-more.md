@@ -49,13 +49,13 @@ $$\kappa\le b,\qquad \kappa+x^{42}\le 2b,\qquad \kappa\le\kappa_j-\tfrac{\Delta}
 - [`halfGap`, `gap`](../AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
+- [`partnerMinTerm_add_le`](../../../Derivatives/Sharpness/NearPairs.lean/20-partnerMinTerm_add_le.md#frag-6f58be9a) · `src/New/Derivatives/Sharpness/NearPairs.lean`
 - [`logLevelTarget_mem_Icc`](14-logLevelTarget_eq_logLevelMin-and-4-more.md#frag-0847dfdb)
 - [`directionAmount_mem_Icc`](../../PrimeSums.lean/18-directionAmount_mem_Icc.md#frag-34c13525) · `src/New/Reduction/PrimeSums.lean`
-- [`partnerMinTerm_add_le`](../../../Derivatives/Sharpness/NearPairs.lean/20-partnerMinTerm_add_le.md#frag-6f58be9a) · `src/New/Derivatives/Sharpness/NearPairs.lean`
-- [`exists_rpow_neg_localPrimeSumTotal_le_norm_coeff`](../../../Derivatives/Sharpness/BoundAttained.lean/14-exists_rpow_neg_localPrimeSumTotal_le_norm_coeff.md#frag-24abc009) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
-- [`liftWeight_le_two_mul_b`](07-liftWeight_le_weight_add-and-1-more.md#frag-910b283b)
 - [`norm_map_mul_intVacuum_le`](../../../Derivatives/Sharpness/BoundAttained.lean/13-norm_map_mul_intVacuum_le.md#frag-a7b6e4ba) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
+- [`exists_rpow_neg_localPrimeSumTotal_le_norm_coeff`](../../../Derivatives/Sharpness/BoundAttained.lean/14-exists_rpow_neg_localPrimeSumTotal_le_norm_coeff.md#frag-24abc009) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
 - [`le_two_mul_b`](../../../Derivatives/Sharpness/Cases.lean/16-le_two_mul_b.md#frag-d748854d) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`liftWeight_le_two_mul_b`](07-liftWeight_le_weight_add-and-1-more.md#frag-910b283b)
 - [`instance {l : ℝ} [D.HasLogLower (D.weight σ) l] : D.HasLogL…`](08-instance-D.HasLogUpper-D.liftWeight-0-2-D.logB-and-1-more.md#frag-1ff6f655)
 - [`log_filling_besselDegree_mem_Icc`](../../../Spanning/Unfolding/FillingAdmissible.lean/12-log_filling_besselDegree_mem_Icc.md#frag-673e66e9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`mul_weight_le_lowBoxes`](../../../UpperBound/Divisibility/JetExponent.lean/09-mul_weight_le_lowBoxes.md#frag-cb2b6113) · `src/New/UpperBound/Divisibility/JetExponent.lean`

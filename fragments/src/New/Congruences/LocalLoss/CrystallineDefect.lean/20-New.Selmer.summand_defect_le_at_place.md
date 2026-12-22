@@ -66,7 +66,7 @@ content_hash: f80816cc2899
 ## 1 · `New.Selmer.summand_defect_le_at_place` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8e6345675c2f noted=8e6345675c2f -->

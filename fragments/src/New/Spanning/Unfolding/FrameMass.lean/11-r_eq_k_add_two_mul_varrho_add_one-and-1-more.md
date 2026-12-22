@@ -46,8 +46,8 @@ content_hash: 2575a77c2daa
 **Used by:**
 - [`sum_Ico_k_r_cast`](17-sum_Ico_k_r_cast.md#frag-e4203174)
 - [`inv_pow_le_frameMass`](12-inv_pow_le_frameMass.md#frag-3fcafa72)
-- [`log_openCellConst`](19-log_openCellConst.md#frag-45fa5633)
 - [`log_prod_frameMass`](18-log_prod_frameMass.md#frag-66e52da8)
+- [`log_openCellConst`](19-log_openCellConst.md#frag-45fa5633)
 <!-- /frag:links -->
 
 <a id="frag-45d19e6b"></a>

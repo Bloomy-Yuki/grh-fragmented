@@ -43,19 +43,19 @@ content_hash: d5ceb2d19bbb
 - [`leftMul`](38-leftMul.md#frag-ca7dbe2d)
 
 **Used by:**
-- [`finite_range_levelTranslate`](57-finite_range_levelTranslate.md#frag-0cca4de4)
-- [`eq_smul_translatedBlockFn`](58-eq_smul_translatedBlockFn.md#frag-6e69a840)
-- [`descentPairing_levelTranslate`](67-descentPairing_levelTranslate.md#frag-787be0cc)
 - [`levelTranslate_apply`](56-levelTranslate_apply.md#frag-8e26fb7d)
-- [`eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio`](72-eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio.md#frag-e3e7f13d)
+- [`finite_range_levelTranslate`](57-finite_range_levelTranslate.md#frag-0cca4de4)
+- [`eq_smul_translatedBlockFn`](58-eq_smul_translatedBlockFn.md#frag-e71469fd)
+- [`descentPairing_levelTranslate`](67-descentPairing_levelTranslate.md#frag-787be0cc)
 - [`levelTranslate_idem_smul`](71-levelTranslate_idem_smul.md#frag-f8c84a5e)
+- [`eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio`](72-eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio.md#frag-e3e7f13d)
 <!-- /frag:links -->
 
 <a id="frag-7fa5f76f"></a>
 ## 1 · `levelTranslate` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=142af8511cf3 noted=142af8511cf3 -->

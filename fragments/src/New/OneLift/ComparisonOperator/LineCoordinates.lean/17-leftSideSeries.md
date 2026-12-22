@@ -56,12 +56,12 @@ content_hash: 56b3f5c8ba87
 - [`U.blockSumOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-67449981) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`thirdExchangeLeftSide_eq_kernelClassSum`](../ThreeExchanges.lean/30-thirdExchangeLeftSide_eq_kernelClassSum.md#frag-06ef3576) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`exists_star_leftSideSeries_eq_classSum`](../FirstFactors.lean/19-exists_star_leftSideSeries_eq_classSum.md#frag-0c81101f) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`exists_isIntegralAndSmall_leftSideSeries`](../FirstFactors.lean/20-exists_isIntegralAndSmall_leftSideSeries.md#frag-81c4aa10) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`firstFactor`](../GluingMaps.lean/19-firstFactor-and-1-more.md#frag-1945fb65) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`firstFactorPairing_eq_mul_thirdExchangeLeftSide`](../GluingMaps.lean/20-firstFactorPairing_eq_mul_thirdExchangeLeftSide.md#frag-22c349ec) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`exists_isIntegralAndSmall_leftSideSeries`](../FirstFactors.lean/20-exists_isIntegralAndSmall_leftSideSeries.md#frag-81c4aa10) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`stdClassSum_thirdExchangeKernel_productDatum`](../ThreeExchanges.lean/28-stdClassSum_thirdExchangeKernel_productDatum.md#frag-f30d0080) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`thirdExchangeLeftSide_eq_kernelClassSum`](../ThreeExchanges.lean/30-thirdExchangeLeftSide_eq_kernelClassSum.md#frag-06ef3576) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`exists_choiceFn_eq_mul_kernelClassSum`](../ThreeExchanges.lean/33-exists_choiceFn_eq_mul_kernelClassSum.md#frag-f68a0b25) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
@@ -69,7 +69,7 @@ content_hash: 56b3f5c8ba87
 ## 1 · `leftSideSeries` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=554b7662710e noted=554b7662710e -->

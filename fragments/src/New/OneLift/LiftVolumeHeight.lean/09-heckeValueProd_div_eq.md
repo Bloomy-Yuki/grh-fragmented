@@ -50,7 +50,7 @@ content_hash: 72091d145bc0
 ## 1 · `heckeValueProd_div_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e75837a7fea4 noted=e75837a7fea4 -->

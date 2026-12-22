@@ -47,7 +47,7 @@ content_hash: 6e81ecc2c773
 ## 1 · `lintegral_const_mul_rpow_mul_exp_neg_mul_Ioi` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b6d6de05556c noted=b6d6de05556c -->

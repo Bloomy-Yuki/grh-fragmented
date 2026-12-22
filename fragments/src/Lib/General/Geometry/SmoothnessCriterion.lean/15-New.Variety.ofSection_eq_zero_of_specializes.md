@@ -50,7 +50,7 @@ content_hash: a22f25d77082
 ## 1 · `New.Variety.ofSection_eq_zero_of_specializes` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bf5c6468422e noted=bf5c6468422e -->

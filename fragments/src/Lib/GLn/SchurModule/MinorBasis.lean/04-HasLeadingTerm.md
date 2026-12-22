@@ -39,23 +39,23 @@ content_hash: c07f14dffdbf
 - [`columnOrder`](02-columnOrder.md#frag-6cf4e744)
 
 **Used by:**
-- [`nabla_le_span_of_hasLeadingTerm`](24-nabla_le_span_of_hasLeadingTerm.md#frag-0fc8f8e7)
-- [`HasLeadingTerm.degree_le`, `HasLeadingTerm.prod`, `HasLeadingTerm.of_monomial`, `HasLeadingTerm.coeff_eq`, `HasLeadingTerm.mul`](05-HasLeadingTerm.degree_le-and-4-more.md#frag-1ff119d5)
-- [`hasLeadingTerm_rowExpansion_minor_border`](13-hasLeadingTerm_rowExpansion_minor_border.md#frag-25c2fff8)
-- [`exists_isStdMinorFamily`](27-exists_isStdMinorFamily.md#frag-2e894ff5)
-- [`HasLeadingTerm.leadingCoeff_mem_nabla`](20-HasLeadingTerm.leadingCoeff_mem_nabla.md#frag-324e3d3b)
+- [`HasLeadingTerm.degree_le`, `HasLeadingTerm.coeff_eq`, `HasLeadingTerm.mul`, `HasLeadingTerm.of_monomial`, `HasLeadingTerm.prod`](05-HasLeadingTerm.degree_le-and-4-more.md#frag-1ff119d5)
 - [`HasLeadingTerm.sum`](06-HasLeadingTerm.sum.md#frag-5936046e)
-- [`linearIndependent_of_hasLeadingTerm`](23-linearIndependent_of_hasLeadingTerm.md#frag-62ca5f51)
-- [`HasLeadingTerm.rowExpansion_combination`](22-HasLeadingTerm.rowExpansion_combination.md#frag-8a17aa1b)
 - [`HasLeadingTerm.finsuppProd_pow`](07-HasLeadingTerm.finsuppProd_pow.md#frag-b7fcc9d6)
+- [`hasLeadingTerm_rowExpansion_minor_border`](13-hasLeadingTerm_rowExpansion_minor_border.md#frag-25c2fff8)
 - [`exists_bordering`](14-exists_bordering.md#frag-feb6f25a)
+- [`HasLeadingTerm.leadingCoeff_mem_nabla`](20-HasLeadingTerm.leadingCoeff_mem_nabla.md#frag-324e3d3b)
+- [`HasLeadingTerm.rowExpansion_combination`](22-HasLeadingTerm.rowExpansion_combination.md#frag-8a17aa1b)
+- [`linearIndependent_of_hasLeadingTerm`](23-linearIndependent_of_hasLeadingTerm.md#frag-62ca5f51)
+- [`nabla_le_span_of_hasLeadingTerm`](24-nabla_le_span_of_hasLeadingTerm.md#frag-0fc8f8e7)
+- [`exists_isStdMinorFamily`](27-exists_isStdMinorFamily.md#frag-2e894ff5)
 <!-- /frag:links -->
 
 <a id="frag-a24f42cf"></a>
 ## 1 · `HasLeadingTerm` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=abec70675e48 noted=abec70675e48 -->

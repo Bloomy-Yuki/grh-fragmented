@@ -50,16 +50,16 @@ content_hash: b6e82205423e
 - [`commute_offRep_localRep`](05-apply_eq_offRep_localRep-and-2-more.md#frag-7b7e25b4)
 
 **Used by:**
-- [`raiseAt`, `lowerAt`](15-raiseAt-and-1-more.md#frag-613766d7)
-- [`coe_offAction_mul_localAction_apply`](14-coe_offAction_mul_localAction_apply.md#frag-66a249af)
 - [`commute_offAction_localAction`](13-commute_offAction_localAction.md#frag-8b4e6116)
+- [`coe_offAction_mul_localAction_apply`](14-coe_offAction_mul_localAction_apply.md#frag-66a249af)
+- [`raiseAt`, `lowerAt`](15-raiseAt-and-1-more.md#frag-613766d7)
 <!-- /frag:links -->
 
 <a id="frag-cc5664c1"></a>
 ## 1 · `localAction` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=285c151a654e noted=285c151a654e -->

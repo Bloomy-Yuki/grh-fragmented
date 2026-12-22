@@ -38,11 +38,11 @@ content_hash: 6fed41be4ede
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`submoduleZeta_le_of_surjective`](05-submoduleZeta_le_of_surjective.md#frag-07381639)
-- [`tsum_relIndex_range_le_submoduleZeta`](04-tsum_relIndex_range_le_submoduleZeta.md#frag-185fe449)
 - [`submoduleZeta_anti`](03-cardQuot_comap-and-2-more.md#frag-210844e6)
-- [`submoduleZeta_pi_le`](10-submoduleZeta_pi_le.md#frag-48b492fb)
+- [`tsum_relIndex_range_le_submoduleZeta`](04-tsum_relIndex_range_le_submoduleZeta.md#frag-185fe449)
+- [`submoduleZeta_le_of_surjective`](05-submoduleZeta_le_of_surjective.md#frag-07381639)
 - [`submoduleZeta_prod_le`](09-submoduleZeta_prod_le.md#frag-af76a143)
+- [`submoduleZeta_pi_le`](10-submoduleZeta_pi_le.md#frag-e7a8e717)
 - [`tsum_submoduleIndex_colLattice_inv_pow_le`](41-tsum_submoduleIndex_colLattice_inv_pow_le.md#frag-e29230d5)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 6fed41be4ede
 ## 1 · `submoduleZeta` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=221836df2cb4 noted=221836df2cb4 -->

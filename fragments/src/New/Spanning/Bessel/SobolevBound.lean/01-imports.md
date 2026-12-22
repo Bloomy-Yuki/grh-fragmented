@@ -35,16 +35,16 @@ content_hash: 9b1b008692a0
 <!-- frag:links -->
 **Source:** [`src/New/Spanning/Bessel/SobolevBound.lean` L2–54](../../../../../../src/New/Spanning/Bessel/SobolevBound.lean#L2-L54) · **File overview:** [SobolevBound.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/DiscreteSeries/Bessel/SchurBound.lean`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/README.md)
+- [`src/New/Spanning/Bessel/MeanValue.lean`](../MeanValue.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-3b202a3c"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d80264cd698e noted=d80264cd698e -->
@@ -56,10 +56,7 @@ import New.Spanning.Bessel.MeanValue
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-dc078a30"></a>

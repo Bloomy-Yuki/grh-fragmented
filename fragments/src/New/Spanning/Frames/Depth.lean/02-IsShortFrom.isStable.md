@@ -49,7 +49,7 @@ content_hash: d35353b14d4f
 ## 1 · `IsShortFrom.isStable` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=84b3070b8843 noted=84b3070b8843 -->

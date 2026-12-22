@@ -41,28 +41,28 @@ content_hash: fdaf23551f16
 
 **Used by:**
 - [`det_gram_framePair`](47-det_gram_framePair.md#frag-077e2b06)
-- [`exists_eq_mul_gramSection_mul`](../GramSection.lean/31-exists_eq_mul_gramSection_mul.md#frag-0da5675f) · `src/New/Spanning/Bessel/GramSection.lean`
 - [`RealPlace.gramDiscReal`](52-InCut-and-4-more.md#frag-22d8cb8b)
-- [`map_termDisc_eq_norm`](../../Unfolding/Terms.lean/17-map_termDisc_eq_norm.md#frag-29bb92dd) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`Filling.frameDisc_weylElem_mul`](../../Unfolding/Link.lean/14-Filling.frameDisc_weylElem_mul.md#frag-2af20734) · `src/New/Spanning/Unfolding/Link.lean`
-- [`hasCellRank_last`](../../Unfolding/Terms.lean/18-hasCellRank_last.md#frag-3fab984f) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`enorm_integral_pairKernel_cut_le`](../OpenCellPairing.lean/09-enorm_integral_pairKernel_cut_le.md#frag-517b4914) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
-- [`mem_openCell_iff`, `continuous_gramDiscReal`](../GramSection.lean/07-mem_openCell_iff-and-6-more.md#frag-686b0e25) · `src/New/Spanning/Bessel/GramSection.lean`
-- [`termDisc_eq_zero_iff_exists`](../../Unfolding/Link.lean/52-termDisc_eq_zero_iff_exists.md#frag-81b2ed6f) · `src/New/Spanning/Unfolding/Link.lean`
 - [`gramDiscReal_eq_norm_det_sq_mul`](../GramSection.lean/06-gramDiscReal_eq_norm_det_sq_mul.md#frag-8a561999) · `src/New/Spanning/Bessel/GramSection.lean`
-- [`gramDiscReal_realFrameGram_ratToInf`](../../Unfolding/Terms.lean/20-gramDiscReal_realFrameGram_ratToInf.md#frag-8cad9883) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`norm_map_termDisc_le`](../../RemainingTerms/OrbitSize.lean/03-norm_map_termDisc_le.md#frag-8e4ceed7) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
-- [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`HasCellRank.termDisc_eq_mul_linkIsometry_symm`](../../RemainingTerms/LinkVectors.lean/13-HasCellRank.termDisc_eq_mul_linkIsometry_symm.md#frag-c7c82cbc) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
-- [`Filling.frameDisc_frameGram_inv_mul_mul_of_mem_besselU`](../../Unfolding/Link.lean/12-Filling.frameDisc_frameGram_inv_mul_mul_of_mem_besselU.md#frag-d60cdac2) · `src/New/Spanning/Unfolding/Link.lean`
+- [`mem_openCell_iff`, `continuous_gramDiscReal`](../GramSection.lean/07-mem_openCell_iff-and-6-more.md#frag-686b0e25) · `src/New/Spanning/Bessel/GramSection.lean`
+- [`exists_eq_mul_gramSection_mul`](../GramSection.lean/31-exists_eq_mul_gramSection_mul.md#frag-0da5675f) · `src/New/Spanning/Bessel/GramSection.lean`
+- [`enorm_integral_pairKernel_cut_le`](../OpenCellPairing.lean/09-enorm_integral_pairKernel_cut_le.md#frag-517b4914) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
 - [`HasCellRank.inv`](../../RemainingTerms/BorderedDeterminant.lean/25-HasCellRank.inv.md#frag-deb00d44) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`HasCellRank.termDisc_eq_mul_linkIsometry_symm`](../../RemainingTerms/LinkVectors.lean/13-HasCellRank.termDisc_eq_mul_linkIsometry_symm.md#frag-c7c82cbc) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
+- [`norm_map_termDisc_le`](../../RemainingTerms/OrbitSize.lean/03-norm_map_termDisc_le.md#frag-8e4ceed7) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
+- [`Filling.frameDisc_frameGram_inv_mul_mul_of_mem_besselU`](../../Unfolding/Link.lean/12-Filling.frameDisc_frameGram_inv_mul_mul_of_mem_besselU.md#frag-d60cdac2) · `src/New/Spanning/Unfolding/Link.lean`
+- [`Filling.frameDisc_weylElem_mul`](../../Unfolding/Link.lean/14-Filling.frameDisc_weylElem_mul.md#frag-2af20734) · `src/New/Spanning/Unfolding/Link.lean`
+- [`termDisc_eq_zero_iff_exists`](../../Unfolding/Link.lean/52-termDisc_eq_zero_iff_exists.md#frag-81b2ed6f) · `src/New/Spanning/Unfolding/Link.lean`
+- [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`map_termDisc_eq_norm`](../../Unfolding/Terms.lean/17-map_termDisc_eq_norm.md#frag-29bb92dd) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`hasCellRank_last`](../../Unfolding/Terms.lean/18-hasCellRank_last.md#frag-3fab984f) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`gramDiscReal_realFrameGram_ratToInf`](../../Unfolding/Terms.lean/20-gramDiscReal_realFrameGram_ratToInf.md#frag-8cad9883) · `src/New/Spanning/Unfolding/Terms.lean`
 <!-- /frag:links -->
 
 <a id="frag-195e7e5d"></a>
 ## 1 · `frameDisc` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c81d2fed37d9 noted=c81d2fed37d9 -->

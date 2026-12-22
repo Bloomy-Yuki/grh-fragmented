@@ -54,7 +54,7 @@ content_hash: 864d6f82be80
 ## 1 · `exists_integral_realConv_mul_realConv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=35bf76901994 noted=35bf76901994 -->

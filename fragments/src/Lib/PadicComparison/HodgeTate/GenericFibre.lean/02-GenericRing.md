@@ -39,35 +39,35 @@ content_hash: 2101645cbbf0
 - [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
-- [`isLocalization_genericRing`, `thickeningProj`](09-Thickening-and-2-more.md#frag-0930b4d1)
-- [`eq_zero_of_algebraMap_genericRing`](03-eq_zero_of_algebraMap_genericRing.md#frag-0f710823)
-- [`exact_mulMu_proj`](33-exact_mulMu_proj.md#frag-106c1e15)
-- [`genericAlg`](21-genericAlg.md#frag-281dd77c)
-- [`existsUnique_lift_thickening`](13-existsUnique_lift_thickening.md#frag-391a86e9)
-- [`PadicTest.bijective_generic_points`](../../Primitive/ComparisonTheorem.lean/02-PadicTest.bijective_generic_points.md#frag-39983de2) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`thickeningOver.mulMu_twist`](../GaloisWeight.lean/04-thickeningOver.mulMu_twist.md#frag-39cf7cd8) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`thetaGeneric`, `instance : IsScalarTower OC ℂ_[p] c.GenericRing`](06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-3c6229a4)
-- [`PadicTest.bijective_locConstAlg_map_algebraMap`](../../Primitive/PeriodCoefficients.lean/16-PadicTest.bijective_locConstAlg_map_algebraMap.md#frag-425eb91e) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`genericStructureMap`, `algebraGenericRing`](04-EmbeddedInQpBar-and-2-more.md#frag-45999b30)
-- [`PadicTest.tiltNearZeros`](../../Primitive/PeriodCoefficients.lean/17-genericTestOver-and-1-more.md#frag-5443cc5e) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`PadicTest.le_ker_of_tiltNearZeros_le_ker`](../../Primitive/PeriodCoefficients.lean/20-PadicTest.le_ker_of_tiltNearZeros_le_ker.md#frag-645c76bb) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`hodgeTateMap_galois_twist`](../GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-6b082012) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`instance (F : ModuleCat S ⥤ ModuleCat S) [F.Additive] : (mo…`](../../Primitive/PeriodCoefficients.lean/14-instance-F-ModuleCat-S-ModuleCat-S-F.Additive-mo.md#frag-6fee614b) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`exists_isTodaCancellation_etaClass`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-904cf6bb) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`locConstToTilt`](../../Primitive/PeriodCoefficients.lean/18-locConstToTilt.md#frag-919855b2) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`mapGeneric`](16-mapGeneric.md#frag-9c4caab2)
-- [`tiltTheory`](../../Primitive/PeriodCoefficients.lean/23-tiltTheory.md#frag-b101fe2c) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`thickeningProj_surjective`](10-thickeningProj_surjective.md#frag-c185a78f)
-- [`exists_periodAlg_iso_genericAlg`](24-exists_periodAlg_iso_genericAlg.md#frag-ca5422ea)
-- [`mapGeneric_algebraMap`](17-mapGeneric_algebraMap.md#frag-e5094e88)
+- [`thickeningOver.mulMu_twist`](../GaloisWeight.lean/04-thickeningOver.mulMu_twist.md#frag-39cf7cd8) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`hodgeTateMap_galois_twist`](../GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-6b082012) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`eq_zero_of_algebraMap_genericRing`](03-eq_zero_of_algebraMap_genericRing.md#frag-0f710823)
+- [`algebraGenericRing`, `genericStructureMap`](04-EmbeddedInQpBar-and-2-more.md#frag-74c2c775)
 - [`genericStructureMap_coe`](05-genericStructureMap_coe.md#frag-f74b263a)
+- [`instance : IsScalarTower OC ℂ_[p] c.GenericRing`, `thetaGeneric`](06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-93aeac04)
+- [`thickeningProj`, `isLocalization_genericRing`](09-Thickening-and-2-more.md#frag-0d098326)
+- [`thickeningProj_surjective`](10-thickeningProj_surjective.md#frag-c185a78f)
+- [`existsUnique_lift_thickening`](13-existsUnique_lift_thickening.md#frag-391a86e9)
+- [`mapGeneric`](16-mapGeneric.md#frag-9c4caab2)
+- [`mapGeneric_algebraMap`](17-mapGeneric_algebraMap.md#frag-e5094e88)
+- [`genericAlg`](21-genericAlg.md#frag-281dd77c)
+- [`exists_periodAlg_iso_genericAlg`](24-exists_periodAlg_iso_genericAlg.md#frag-ca5422ea)
+- [`exact_mulMu_proj`](33-exact_mulMu_proj.md#frag-106c1e15)
+- [`PadicTest.bijective_generic_points`](../../Primitive/ComparisonTheorem.lean/02-PadicTest.bijective_generic_points.md#frag-39983de2) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`instance (F : ModuleCat S ⥤ ModuleCat S) [F.Additive] : (mo…`](../../Primitive/PeriodCoefficients.lean/14-instance-F-ModuleCat-S-ModuleCat-S-F.Additive-mo.md#frag-6fee614b) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`PadicTest.bijective_locConstAlg_map_algebraMap`](../../Primitive/PeriodCoefficients.lean/16-PadicTest.bijective_locConstAlg_map_algebraMap.md#frag-425eb91e) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`PadicTest.tiltNearZeros`](../../Primitive/PeriodCoefficients.lean/17-genericTestOver-and-1-more.md#frag-5443cc5e) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`locConstToTilt`](../../Primitive/PeriodCoefficients.lean/18-locConstToTilt.md#frag-919855b2) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`PadicTest.le_ker_of_tiltNearZeros_le_ker`](../../Primitive/PeriodCoefficients.lean/20-PadicTest.le_ker_of_tiltNearZeros_le_ker.md#frag-645c76bb) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`tiltTheory`](../../Primitive/PeriodCoefficients.lean/23-tiltTheory.md#frag-b101fe2c) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-0114f308"></a>
 ## 1 · `GenericRing` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=55ebb7962ad9 noted=55ebb7962ad9 -->

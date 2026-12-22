@@ -44,9 +44,9 @@ content_hash: b980ce9f50a6
 
 **Used by:**
 - [`IsHeckeFunction.heckeFun_adjoint`](18-IsHeckeFunction.heckeFun_adjoint.md#frag-2b3eb180)
+- [`IsHeckeFunction.apply_invTransposeGL_inv`](19-IsHeckeFunction.apply_invTransposeGL_inv.md#frag-a5f319a8)
 - [`IsHeckeFunction.heckeFun_comm`](21-IsHeckeFunction.heckeFun_comm.md#frag-2dd6bbb6)
 - [`exists_isCommonCosetRep`](../../../../New/Determinant/Exchange/MatchingPartners.lean/06-exists_isCommonCosetRep.md#frag-3ed36023) · `src/New/Determinant/Exchange/MatchingPartners.lean`
-- [`IsHeckeFunction.apply_invTransposeGL_inv`](19-IsHeckeFunction.apply_invTransposeGL_inv.md#frag-a5f319a8)
 <!-- /frag:links -->
 
 <a id="frag-124944ec"></a>

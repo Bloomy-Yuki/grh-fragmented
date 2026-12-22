@@ -51,14 +51,14 @@ content_hash: f28a809887c1
 - [`mem_stdLevel_iff`](../../Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-51a51d57) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`comparisonOp_mem_integralForms`](../../../../New/OneLift/LiftVolumeHeight.lean/17-comparisonOp_mem_integralForms.md#frag-0c75466a) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`norm_mul_modKernelStdSpace_twistedChiMPow_le_one`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/17-norm_mul_modKernelStdSpace_twistedChiMPow_le_one.md#frag-16acd50d) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
-- [`exists_mul_dualPointN_mem_integralAbove`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/08-exists_mul_dualPointN_mem_integralAbove.md#frag-334e1d5c) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`exists_isIntegralMeasure_norm_sq_detPeriod`](../../../../New/Congruences/Selmer/ClassSums.lean/09-exists_isIntegralMeasure_norm_sq_detPeriod.md#frag-55861ca8) · `src/New/Congruences/Selmer/ClassSums.lean`
-- [`weylGauge_modKernelBilin_stackedDetProdCoords_le_one`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/08-weylGauge_modKernelBilin_stackedDetProdCoords_le_one.md#frag-73a78585) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
-- [`norm_mul_modKernelStdSpace_one_le_one`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/18-norm_mul_modKernelStdSpace_one_le_one.md#frag-a3fe771c) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`weylGauge_le_one_of_integralAbove`](10-weylGauge_le_one_of_integralAbove.md#frag-a8c302f5)
 - [`exists_reps_integralAbove`](12-exists_reps_integralAbove.md#frag-b2b5801c)
+- [`exists_isIntegralMeasure_norm_sq_detPeriod`](../../../../New/Congruences/Selmer/ClassSums.lean/09-exists_isIntegralMeasure_norm_sq_detPeriod.md#frag-55861ca8) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`weylGauge_modKernelBilin_stackedDetProdCoords_le_one`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/08-weylGauge_modKernelBilin_stackedDetProdCoords_le_one.md#frag-73a78585) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`norm_mul_modKernelStdSpace_twistedChiMPow_le_one`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/17-norm_mul_modKernelStdSpace_twistedChiMPow_le_one.md#frag-16acd50d) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`norm_mul_modKernelStdSpace_one_le_one`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/18-norm_mul_modKernelStdSpace_one_le_one.md#frag-a3fe771c) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`comparisonOp_mem_integralForms`](../../../../New/OneLift/LiftVolumeHeight.lean/17-comparisonOp_mem_integralForms.md#frag-0c75466a) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`exists_mul_dualPointN_mem_integralAbove`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/08-exists_mul_dualPointN_mem_integralAbove.md#frag-334e1d5c) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
 - [`exists_edgeStep_eq`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/17-exists_edgeStep_eq.md#frag-c525aa1e) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 - [`omega_mem_raises_of_schurJet_le`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/09-omega_mem_raises_of_schurJet_le.md#frag-d6af93c3) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 <!-- /frag:links -->

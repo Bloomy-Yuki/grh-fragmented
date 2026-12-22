@@ -56,7 +56,7 @@ content_hash: 3d0dd3e7d643
 ## 1 · `coord_mem_hodgeFil_zero_and_mem_valueField` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bde383e31054 noted=bde383e31054 -->

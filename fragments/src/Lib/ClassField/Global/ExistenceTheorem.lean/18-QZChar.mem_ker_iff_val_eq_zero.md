@@ -49,7 +49,7 @@ content_hash: 6731f5efb4e4
 ## 1 · `QZChar.mem_ker_iff_val_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=130e971ccf10 noted=130e971ccf10 -->

@@ -46,12 +46,12 @@ content_hash: 68e13ae876fa
 - [`projOn_mem_finitePart`](../../Construction/VacuumProjections.lean/52-projOn_mem_finitePart.md#frag-c0c5fd04) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
-- [`IsPairEdge.isArrow`](../../Seesaw.lean/10-IsPairEdge.isArrow.md#frag-0885c1ce) · `src/Lib/Weil/Seesaw.lean`
 - [`exists_norm_schrodingerOp_le_of_isShortPair`](../../DualPair/KernelDecay.lean/11-exists_norm_schrodingerOp_le_of_isShortPair.md#frag-11f36ef3) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`vacuumDatum`](../../DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-f51f19f1) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`slice_localDatum`](../Slices.lean/19-slice_localDatum.md#frag-90da110a) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`IsPairEdge.isArrow`](../../Seesaw.lean/10-IsPairEdge.isArrow.md#frag-0885c1ce) · `src/Lib/Weil/Seesaw.lean`
 - [`IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift`](../../Seesaw.lean/18-IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift.md#frag-38ca316a) · `src/Lib/Weil/Seesaw.lean`
 - [`schrodingerOpAt`](../../../../New/UpperBound/Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-70f0f82e) · `src/New/UpperBound/Objects/Columns.lean`
-- [`slice_localDatum`](../Slices.lean/19-slice_localDatum.md#frag-90da110a) · `src/Lib/Weil/MixedModel/Slices.lean`
-- [`vacuumDatum`](../../DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-f51f19f1) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 <!-- /frag:links -->
 
 <a id="frag-9d779c74"></a>

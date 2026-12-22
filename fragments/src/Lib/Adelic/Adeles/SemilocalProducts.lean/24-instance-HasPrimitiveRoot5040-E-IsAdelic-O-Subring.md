@@ -53,7 +53,7 @@ content_hash: cf1562708738
 ## 1 · `instance [HasPrimitiveRoot5040 E] : IsAdelic (O : Subring (…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b13b7bbed6be noted=b13b7bbed6be -->

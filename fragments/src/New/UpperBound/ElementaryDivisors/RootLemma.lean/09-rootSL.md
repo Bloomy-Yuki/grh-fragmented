@@ -40,12 +40,12 @@ content_hash: 602ebb198479
 - [`agreeWithOneOn`](../../../../Lib/General/Groups/BesselGroups.lean/10-agreeWithOneOn.md#frag-595602a9) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`swapTransvection_mem_rootSL`](21-swapTransvection_mem_rootSL.md#frag-7513b5e5)
-- [`rootSL_le_levi`](10-rootSL_le_levi.md#frag-768e6852)
-- [`HasBoundedIncrements.weight_zeroOrder_mul_card_le`](43-HasBoundedIncrements.weight_zeroOrder_mul_card_le.md#frag-a5dcf9af)
-- [`FrobeniusCycle.mem_gaussFiltration_sub_defect_div_three`](47-FrobeniusCycle.mem_gaussFiltration_sub_defect_div_three.md#frag-ac843139)
-- [`FrobeniusCycle.defect_nonpos_of_extreme_term`](44-FrobeniusCycle.defect_nonpos_of_extreme_term.md#frag-b24e0dd9)
 - [`pow_add_dvd_of_le_defect`](../Edges.lean/38-pow_add_dvd_of_le_defect.md#frag-cbd65938) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`rootSL_le_levi`](10-rootSL_le_levi.md#frag-768e6852)
+- [`swapTransvection_mem_rootSL`](21-swapTransvection_mem_rootSL.md#frag-7513b5e5)
+- [`HasBoundedIncrements.weight_zeroOrder_mul_card_le`](43-HasBoundedIncrements.weight_zeroOrder_mul_card_le.md#frag-a5dcf9af)
+- [`FrobeniusCycle.defect_nonpos_of_extreme_term`](44-FrobeniusCycle.defect_nonpos_of_extreme_term.md#frag-b24e0dd9)
+- [`FrobeniusCycle.mem_gaussFiltration_sub_defect_div_three`](47-FrobeniusCycle.mem_gaussFiltration_sub_defect_div_three.md#frag-ac843139)
 - [`FrobeniusCycle.weight_defectWeight_nonpos_of_least`](48-FrobeniusCycle.weight_defectWeight_nonpos_of_least.md#frag-cf422950)
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: 602ebb198479
 ## 1 · `rootSL` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=92f7bc91e2c5 noted=92f7bc91e2c5 -->

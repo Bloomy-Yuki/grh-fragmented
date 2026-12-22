@@ -55,7 +55,7 @@
 | 43 | [`spanOn_mono`](43-spanOn_mono.md) | lemma | 915–917 | — | — | ⬜ | *not described yet* |
 | 44 | [`lineHecke_pow_mem_spanOn`](44-lineHecke_pow_mem_spanOn.md) | theorem | 920–950 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LineCount.lean](../LineCount.lean/README.md) · [TestFunction.lean](../TestFunction.lean/README.md) · [HeckeData.lean](../../../Shimura/HeckeTower/HeckeData.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/TraceFormula/LineCount.lean`](../LineCount.lean/README.md) · [`src/Lib/Adelic/TraceFormula/TestFunction.lean`](../TestFunction.lean/README.md) · [`src/Lib/Shimura/HeckeTower/HeckeData.lean`](../../../Shimura/HeckeTower/HeckeData.lean/README.md)
 
-**Used by files:** [LevelCut.lean](../LevelCut.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/LevelCut.lean`](../LevelCut.lean/README.md)
 <!-- /frag:index -->

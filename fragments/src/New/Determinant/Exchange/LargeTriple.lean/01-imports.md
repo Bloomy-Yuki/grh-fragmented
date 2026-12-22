@@ -40,15 +40,18 @@ content_hash: ce4ab27c322a
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/SiegelWeil/Formula/StrongApproximation.lean`](../../../../Lib/SiegelWeil/Formula/StrongApproximation.lean/README.md)
+- [`src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`](../../../../Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean/README.md)
+- [`src/New/Determinant/Exchange/EquivariantDifference.lean`](../EquivariantDifference.lean/README.md)
+- [`src/New/Determinant/Exchange/NegativeIndices.lean`](../NegativeIndices.lean/README.md)
+- [`src/New/Determinant/Exchange/StableSpacesStandardData.lean`](../StableSpacesStandardData.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-be794702"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e3df7a8d1bfc noted=e3df7a8d1bfc -->
@@ -63,10 +66,7 @@ import New.Determinant.Exchange.StableSpacesStandardData
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-547a6883"></a>

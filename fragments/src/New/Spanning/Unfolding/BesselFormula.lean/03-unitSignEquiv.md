@@ -40,21 +40,21 @@ content_hash: d5e174a94e5c
 - [`signMatrix_one`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-be3289ef) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`besselRealToPi_apply_snd`](12-besselRealToPi_apply_fst-and-1-more.md#frag-1fe15fe7)
-- [`weylBesselEquiv_conjWeylRep`](20-weylBesselEquiv_conjWeylRep.md#frag-4b639704)
-- [`besselRealToPi_surjective`](14-besselRealToPi_surjective.md#frag-6773b2b8)
-- [`besselRealToPi`](11-besselRealToPi.md#frag-9a41567c)
-- [`exists_besselFn_eq_integral`](23-exists_besselFn_eq_integral.md#frag-9ecfff1b)
-- [`prod_besselIntegrand`](22-prod_besselIntegrand.md#frag-ad936fac)
-- [`continuous_besselRealToPi`](13-continuous_besselRealToPi.md#frag-beac4df4)
 - [`adelicToInf_mul_inv_inclX`](10-adelicToInf_mul_inv_inclX.md#frag-db98afa4)
+- [`besselRealToPi`](11-besselRealToPi.md#frag-9a41567c)
+- [`besselRealToPi_apply_snd`](12-besselRealToPi_apply_fst-and-1-more.md#frag-1fe15fe7)
+- [`continuous_besselRealToPi`](13-continuous_besselRealToPi.md#frag-beac4df4)
+- [`besselRealToPi_surjective`](14-besselRealToPi_surjective.md#frag-6773b2b8)
+- [`weylBesselEquiv_conjWeylRep`](20-weylBesselEquiv_conjWeylRep.md#frag-4b639704)
+- [`prod_besselIntegrand`](22-prod_besselIntegrand.md#frag-ad936fac)
+- [`exists_besselFn_eq_integral`](23-exists_besselFn_eq_integral.md#frag-9ecfff1b)
 <!-- /frag:links -->
 
 <a id="frag-8baa9586"></a>
 ## 1 · `unitSignEquiv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7f777d7f195a noted=7f777d7f195a -->

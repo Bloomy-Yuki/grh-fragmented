@@ -44,8 +44,8 @@ content_hash: 70bf790ebbd2
 - [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-6002022a)
 
 **Used by:**
-- [`New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces`](../Theorem.lean/15-New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces.md#frag-06c64278) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn`](../Theorem.lean/13-New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn.md#frag-260c5eaa) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces`](../Theorem.lean/15-New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces.md#frag-06c64278) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre`](../Theorem.lean/16-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre.md#frag-726f0be1) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: 70bf790ebbd2
 ## 1 · `isRelAffine_killingPlaces` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=06f7798bfa79 noted=06f7798bfa79 -->

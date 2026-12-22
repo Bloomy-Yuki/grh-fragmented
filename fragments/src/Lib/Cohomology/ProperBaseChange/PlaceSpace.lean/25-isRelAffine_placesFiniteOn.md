@@ -45,8 +45,8 @@ content_hash: 035aa1f6e93b
 - [`mem_finiteValueSubring_iff`](22-mem_finiteValueSubring_iff.md#frag-0169cec7)
 
 **Used by:**
-- [`New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn`](../Theorem.lean/13-New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn.md#frag-260c5eaa) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`New.Variety.ResiduePlace.isCohomDense_placesFiniteOn_sup_of_isSplitting`](../Theorem.lean/11-New.Variety.ResiduePlace.isCohomDense_placesFiniteOn_sup_of_.md#frag-4375b6bd) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn`](../Theorem.lean/13-New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn.md#frag-260c5eaa) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-e3dc30fd"></a>

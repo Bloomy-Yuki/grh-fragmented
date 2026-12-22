@@ -32,7 +32,7 @@
 | 20 | [`integral_decay_le`](20-integral_decay_le.md) | theorem | 454–493 | — | — | ⬜ | *not described yet* |
 | 21 | [`lintegral_decay_le`](21-lintegral_decay_le.md) | theorem | 496–516 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [WittTheorem.lean](../../../Adelic/Witt/WittTheorem.lean/README.md) · [GramPolar.lean](../GramPolar.lean/README.md) · [PackingAndSobolev.lean](../../../General/Analysis/PackingAndSobolev.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Witt/WittTheorem.lean`](../../../Adelic/Witt/WittTheorem.lean/README.md) · [`src/Lib/DiscreteSeries/Haar/GramPolar.lean`](../GramPolar.lean/README.md) · [`src/Lib/General/Analysis/PackingAndSobolev.lean`](../../../General/Analysis/PackingAndSobolev.lean/README.md)
 
-**Used by files:** [RightDerivatives.lean](../../FlenstedJensen/RightDerivatives.lean/README.md) · [GramFibre.lean](../GramFibre.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`](../../FlenstedJensen/RightDerivatives.lean/README.md) · [`src/Lib/DiscreteSeries/Haar/GramFibre.lean`](../GramFibre.lean/README.md)
 <!-- /frag:index -->

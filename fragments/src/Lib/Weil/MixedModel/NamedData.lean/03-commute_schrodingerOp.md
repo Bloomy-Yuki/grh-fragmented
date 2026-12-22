@@ -48,8 +48,8 @@ content_hash: f170e7eae716
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
 **Used by:**
-- [`commute_rho_schrodingerOp`](05-commute_rho_schrodingerOp.md#frag-6607ba89)
 - [`integrated_schrodingerOp`](04-integrated_schrodingerOp.md#frag-9b41af4f)
+- [`commute_rho_schrodingerOp`](05-commute_rho_schrodingerOp.md#frag-6607ba89)
 <!-- /frag:links -->
 
 <a id="frag-55a8e23a"></a>

@@ -35,7 +35,8 @@ content_hash: ceeb145774b8
 <!-- frag:links -->
 **Source:** [`src/Lib/LocalGL/SphericalChainLemma.lean` L346–374](../../../../../src/Lib/LocalGL/SphericalChainLemma.lean#L346-L374) · **File overview:** [SphericalChainLemma.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`IsSmoothRep`](../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
 - [`New.Patching.chain_lemma_of_adjoint`](16-New.Patching.chain_lemma_of_adjoint.md#frag-a078117d)
@@ -62,7 +63,7 @@ private lemma New.Patching.le_norm_sq_of_pairing {U U' : End ℂ ρ} {x z : ρ} 
     (pair_x : c * B x z * (q ^ (n + 1) - 1) = a * B x x) :
     (q : ℝ) ^ n.succ / q ^ 2 ≤ ‖c‖ ^ 2 := by
 ```
-<sub>`frag:55499ec3` · L346–356</sub>
+<sub>`frag:55499ec3` · L346–356 · uses [`IsSmoothRep`](../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

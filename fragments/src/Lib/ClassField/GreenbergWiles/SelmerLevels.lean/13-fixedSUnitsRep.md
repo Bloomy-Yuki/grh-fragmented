@@ -43,27 +43,27 @@ content_hash: 823e1016e508
 - [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`exists_mem_trivialisedCocycles_of_mem_ker`](../CocycleCounts.lean/09-exists_mem_trivialisedCocycles_of_mem_ker.md#frag-09a256f1) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`exists_three_values`](../SelmerRelations.lean/08-exists_three_values.md#frag-0b394b5d) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
 - [`New.IsLargeLevel.exists_act_torsion_eq_nsmul`](../CocycleCounts.lean/03-New.IsLargeLevel.exists_act_torsion_eq_nsmul.md#frag-111e0940) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`mem_range_symbolIntertwiningMap`](../CocycleCounts.lean/07-mem_range_symbolIntertwiningMap.md#frag-17324173) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_zero`](../SplitPrimeReciprocity.lean/26-IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_z.md#frag-200383e8) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
-- [`symbolIntertwiningMap`](../CocycleCounts.lean/06-symbolIntertwiningMap.md#frag-285e4d6f) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_sum_symbol_mul_eq_zero`](../SplitPrimeReciprocity.lean/28-IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_s.md#frag-33810034) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`exists_act_sub_nsmul_eq_nsmul_of_symbol_eq_zero`](../CocycleCounts.lean/05-exists_act_sub_nsmul_eq_nsmul_of_symbol_eq_zero.md#frag-44e0a93d) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanProjective`](../CocycleCounts.lean/12-New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanPro.md#frag-6ad03e6b) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`IsLargeLevel.SplitPlaces.kummer_frob_liftToFixedField`](../SplitPrimeReciprocity.lean/20-IsLargeLevel.SplitPlaces.kummer_frob_liftToFixedField.md#frag-881332fb) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
+- [`symbolIntertwiningMap`](../CocycleCounts.lean/06-symbolIntertwiningMap.md#frag-285e4d6f) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`mem_range_symbolIntertwiningMap`](../CocycleCounts.lean/07-mem_range_symbolIntertwiningMap.md#frag-601d09ba) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
 - [`torsion_le_ker_of_map_act_eq`](../CocycleCounts.lean/08-torsion_le_ker_of_map_act_eq.md#frag-90b57e3e) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`exists_mem_trivialisedCocycles_of_mem_ker`](../CocycleCounts.lean/09-exists_mem_trivialisedCocycles_of_mem_ker.md#frag-09a256f1) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanProjective`](../CocycleCounts.lean/12-New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanPro.md#frag-6ad03e6b) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`IsLargeLevel.dirichlet_fixedSUnits`](26-IsLargeLevel.dirichlet_fixedSUnits.md#frag-fa54d84c)
+- [`exists_three_values`](../SelmerRelations.lean/08-exists_three_values.md#frag-0b394b5d) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
+- [`IsLargeLevel.SplitPlaces.kummer_frob_liftToFixedField`](../SplitPrimeReciprocity.lean/20-IsLargeLevel.SplitPlaces.kummer_frob_liftToFixedField.md#frag-881332fb) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
+- [`IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_zero`](../SplitPrimeReciprocity.lean/26-IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_z.md#frag-200383e8) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
+- [`IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_sum_symbol_mul_eq_zero`](../SplitPrimeReciprocity.lean/28-IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_s.md#frag-bde9d5fc) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`IsLargeLevel.SplitPlaces.PowerResidueSymbols`](../SplitPrimeReciprocity.lean/29-IsLargeLevel.SplitPlaces.PowerResidueSymbols.md#frag-be897f70) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`IsLargeLevel.SplitPlaces.power_residue_reciprocity`](../SplitPrimeReciprocity.lean/31-IsLargeLevel.SplitPlaces.power_residue_reciprocity.md#frag-e5a5cfce) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
-- [`IsLargeLevel.dirichlet_fixedSUnits`](26-IsLargeLevel.dirichlet_fixedSUnits.md#frag-fa54d84c)
 <!-- /frag:links -->
 
 <a id="frag-46e5f00e"></a>
 ## 1 · `fixedSUnitsRep` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9c01207a84b5 noted=9c01207a84b5 -->

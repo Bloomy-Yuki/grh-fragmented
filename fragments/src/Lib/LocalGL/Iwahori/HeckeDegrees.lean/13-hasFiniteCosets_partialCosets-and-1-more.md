@@ -43,11 +43,11 @@ content_hash: 8e5a4601357d
 - [`heckeGL`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
+- [`partialHecke_mem_levelSpace`](21-partialHecke_mem_levelSpace.md#frag-e885b13a)
 - [`partialHecke_hyperplane_count_of_invariant`](24-partialHecke_hyperplane_count_of_invariant.md#frag-05e4f247)
 - [`partialHecke_dual`](27-partialHecke_dual.md#frag-94ec95ca)
-- [`partialHecke_mem_levelSpace`](21-partialHecke_mem_levelSpace.md#frag-e885b13a)
-- [`New.Patching.chain_lemma`](../../SphericalChainLemma.lean/17-New.Patching.chain_lemma.md#frag-5604a985) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 - [`IsIwahoriEigen.exists_hasHeckePolyAt`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/05-IsIwahoriEigen.exists_hasHeckePolyAt.md#frag-c1fb0bae) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`New.Patching.chain_lemma`](../../SphericalChainLemma.lean/17-New.Patching.chain_lemma.md#frag-5604a985) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-3d28d1c0"></a>

@@ -48,7 +48,7 @@ content_hash: 5c7d7e98e893
 ## 1 · `continuous_adeleNorm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a548545a4d8b noted=a548545a4d8b -->

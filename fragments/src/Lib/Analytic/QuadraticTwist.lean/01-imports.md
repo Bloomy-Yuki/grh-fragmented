@@ -35,16 +35,16 @@ content_hash: 11ecf6b74adf
 <!-- frag:links -->
 **Source:** [`src/Lib/Analytic/QuadraticTwist.lean` L2–59](../../../../../src/Lib/Analytic/QuadraticTwist.lean#L2-L59) · **File overview:** [QuadraticTwist.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Analytic/DirichletTheta.lean`](../DirichletTheta.lean/README.md)
+- [`src/Lib/Analytic/EntireLFunction.lean`](../EntireLFunction.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-e915e046"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ccab72986dfb noted=ccab72986dfb -->
@@ -56,10 +56,7 @@ import Lib.Analytic.EntireLFunction
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-5629eedc"></a>

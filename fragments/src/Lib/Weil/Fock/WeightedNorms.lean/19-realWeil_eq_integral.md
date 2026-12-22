@@ -50,7 +50,7 @@ content_hash: 50bd43665469
 ## 1 · `realWeil_eq_integral` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fdb735029d7b noted=fdb735029d7b -->

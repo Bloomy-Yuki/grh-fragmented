@@ -54,7 +54,7 @@ content_hash: 027bb01257d2
 ## 1 · `IsExceptional.q_eq_pow_orderOf` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=050d03cef987 noted=050d03cef987 -->

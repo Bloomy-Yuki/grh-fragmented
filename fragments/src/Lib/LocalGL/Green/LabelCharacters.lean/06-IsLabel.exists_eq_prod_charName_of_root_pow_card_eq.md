@@ -49,7 +49,7 @@ content_hash: 2eee9b12d4b1
 ## 1 · `IsLabel.exists_eq_prod_charName_of_root_pow_card_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a519bd705c7d noted=a519bd705c7d -->

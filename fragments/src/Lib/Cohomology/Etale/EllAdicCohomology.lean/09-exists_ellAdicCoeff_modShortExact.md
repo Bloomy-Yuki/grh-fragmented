@@ -52,8 +52,8 @@ content_hash: 1e1424aa1431
 - [`wittFunctor`](../../../PadicComparison/Descent/TestCategory.lean/20-wittFunctor.md#frag-2174245b) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
-- [`IsCohomEquiv.bijective_ellAdicPull`](11-IsCohomEquiv.bijective_ellAdicPull.md#frag-23b1ee14)
 - [`finite_H_ellAdicCoeff`](10-finite_H_ellAdicCoeff.md#frag-dedf90e9)
+- [`IsCohomEquiv.bijective_ellAdicPull`](11-IsCohomEquiv.bijective_ellAdicPull.md#frag-23b1ee14)
 <!-- /frag:links -->
 
 <a id="frag-4db9ccb1"></a>

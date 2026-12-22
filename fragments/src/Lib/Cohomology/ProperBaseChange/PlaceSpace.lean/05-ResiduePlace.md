@@ -38,20 +38,20 @@ content_hash: 2b84722c4a1f
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`projHom`, `prodValuationRing`, `toFieldProd`](06-prodValuationRing-and-3-more.md#frag-041ba761)
-- [`projHom_mem_killingPlaces`](24-projHom_mem_killingPlaces.md#frag-396bbc64)
-- [`exists_isLocalHom_eq_projHom_comp`](27-exists_isLocalHom_eq_projHom_comp.md#frag-594e7945)
-- [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-69d0c1ad) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`exists_valuativeLift_hasCohomDenseImage`](../../Etale/ProperFunctors.lean/25-exists_valuativeLift_hasCohomDenseImage.md#frag-86aa2e96) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`prodValuationRing`, `projHom`, `toFieldProd`](06-prodValuationRing-and-3-more.md#frag-1f8121d6)
 - [`fractionGraph`](10-fractionGraph.md#frag-a4f7a0b3)
 - [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-ab617447)
+- [`projHom_mem_killingPlaces`](24-projHom_mem_killingPlaces.md#frag-396bbc64)
+- [`exists_isLocalHom_eq_projHom_comp`](27-exists_isLocalHom_eq_projHom_comp.md#frag-c79ca62f)
+- [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-69d0c1ad) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-fcf48e6c"></a>
 ## 1 · `ResiduePlace` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5632744dc055 noted=5632744dc055 -->

@@ -40,23 +40,23 @@ content_hash: 2f2ded71c4c4
 - [`lieRoots`](28-lieRoots.md#frag-b71b7295)
 
 **Used by:**
-- [`eval_localTerm_eq_mul_det`](../../Uniformisation/BallModel.lean/25-eval_localTerm_eq_mul_det.md#frag-298ee338) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`IsNullHecke`](../../Transfer/Lefschetz.lean/02-IsNullHecke-and-1-more.md#frag-4a27a160) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`eval_one_localTerm_ne_zero`](../../Transfer/Lefschetz.lean/15-eval_one_localTerm_ne_zero.md#frag-6f0fd1d2) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`IsBallFamily`](../../Uniformisation/BallModel.lean/26-IsBallFamily.md#frag-7099d777) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`Model.isNullHecke_of_isNullFamily`](../../Transfer/Lefschetz.lean/25-Model.isNullHecke_of_isNullFamily.md#frag-7e224adb) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`eval_one_localTerm`](../../Transfer/Lefschetz.lean/13-eval_one_localTerm.md#frag-85c09946) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`Model.isTangentPoly_localTerm`](../../Transfer/Lefschetz.lean/23-Model.isTangentPoly_localTerm.md#frag-b9ce5ccf) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../../IntegralModel/TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-e7f4a83c) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`New.Variety.trace_definiteForms_rep_eq_zero_of_isNullHecke`](../../Transfer/WeightOccurs.lean/07-New.Variety.trace_definiteForms_rep_eq_zero_of_isNullHecke.md#frag-f233ec8c) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`New.Variety.Model`](../Model.lean/02-New.Variety.Model.md#frag-fbf5c99a) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../../IntegralModel/TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-e7f4a83c) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`IsNullHecke`](../../Transfer/Lefschetz.lean/02-IsNullHecke-and-1-more.md#frag-4a27a160) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`eval_one_localTerm`](../../Transfer/Lefschetz.lean/13-eval_one_localTerm.md#frag-85c09946) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`eval_one_localTerm_ne_zero`](../../Transfer/Lefschetz.lean/15-eval_one_localTerm_ne_zero.md#frag-6f0fd1d2) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`Model.isTangentPoly_localTerm`](../../Transfer/Lefschetz.lean/23-Model.isTangentPoly_localTerm.md#frag-b9ce5ccf) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`Model.isNullHecke_of_isNullFamily`](../../Transfer/Lefschetz.lean/25-Model.isNullHecke_of_isNullFamily.md#frag-7e224adb) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`New.Variety.trace_definiteForms_rep_eq_zero_of_isNullHecke`](../../Transfer/WeightOccurs.lean/07-New.Variety.trace_definiteForms_rep_eq_zero_of_isNullHecke.md#frag-f233ec8c) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`eval_localTerm_eq_mul_det`](../../Uniformisation/BallModel.lean/25-eval_localTerm_eq_mul_det.md#frag-539943af) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`IsBallFamily`](../../Uniformisation/BallModel.lean/26-IsBallFamily.md#frag-7099d777) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-d026c7ce"></a>
 ## 1 · `localTerm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2bb3e6362832 noted=2bb3e6362832 -->

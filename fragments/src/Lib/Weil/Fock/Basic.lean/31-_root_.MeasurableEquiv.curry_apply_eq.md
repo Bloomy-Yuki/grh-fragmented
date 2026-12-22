@@ -38,16 +38,16 @@ content_hash: a39dd67bb4d8
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`realWeil_piTensor`](39-realWeil_piTensor.md#frag-5cb639ae)
 - [`piTensor`](33-piTensor.md#frag-8746ce8b)
 - [`fockInner_piTensor`](34-piTensor_apply-and-2-more.md#frag-ba641a15)
+- [`realWeil_piTensor`](39-realWeil_piTensor.md#frag-5cb639ae)
 <!-- /frag:links -->
 
 <a id="frag-a8e8811c"></a>
 ## 1 · `_root_.MeasurableEquiv.curry_apply_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ad15266cfa40 noted=ad15266cfa40 -->

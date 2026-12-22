@@ -59,8 +59,8 @@ content_hash: 9220d2ddc79b
 - [`reduceFamily_liftResidue`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/40-liftResidue_mem_supportedOn-and-1-more.md#frag-07e7ac40) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 
 **Used by:**
-- [`exists_leftMul_eq_and_blockAction_eq`](79-exists_leftMul_eq_and_blockAction_eq.md#frag-640e647b)
 - [`hasParahoricType_chosenGLRep`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/02-hasParahoricType_chosenGLRep.md#frag-b2b9b5e5) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`exists_leftMul_eq_and_blockAction_eq`](79-exists_leftMul_eq_and_blockAction_eq.md#frag-640e647b)
 - [`algFormRep_conj_block_apply_eq_self`](../PeriodsOfFalseLifts.lean/12-algFormRep_conj_block_apply_eq_self.md#frag-d2a7dc04) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 

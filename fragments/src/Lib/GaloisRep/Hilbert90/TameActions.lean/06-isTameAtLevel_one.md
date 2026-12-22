@@ -46,7 +46,7 @@ content_hash: fc15824ea493
 ## 1 · `isTameAtLevel_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dd3c4abaa19c noted=dd3c4abaa19c -->

@@ -57,23 +57,23 @@ content_hash: 867ec7b0e92c
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`exists_zeroTerm_rho_integrated_eq`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/07-exists_zeroTerm_rho_integrated_eq.md#frag-2ad776c7) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`exists_rho_vacElem_eq_integrated`](29-exists_rho_vacElem_eq_integrated.md#frag-e2ec28b9)
-- [`zeroTermFin_finHeisenbergOp_finFrameVector`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/08-zeroTermFin_finHeisenbergOp_finFrameVector.md#frag-4a883dd5) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`zeroTermFin_mem_finitePart`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/06-zeroTermFin_mem_finitePart.md#frag-53970cbd) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](../../MixedModel/ZeroTerm.lean/20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-73f28e9e) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`exists_zeroTerm_rho_integrated_eq`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/07-exists_zeroTerm_rho_integrated_eq.md#frag-2ad776c7) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`omega_inv_comp`](../../DualPair/GaloisLaw.lean/12-omega_inv_comp.md#frag-768b63b1) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
 - [`omega_schrodingerOp`](../../MixedModel/NamedData.lean/23-omega_schrodingerOp.md#frag-a2ec0192) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`IsMixedLaw.apply_omega_rho_finFrameVector`](../../MixedModel/ZeroTerm.lean/17-IsMixedLaw.apply_omega_rho_finFrameVector.md#frag-c6482ef0) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](../../MixedModel/ZeroTerm.lean/20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-73f28e9e) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`zeroTermFin_mem_finitePart`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/06-zeroTermFin_mem_finitePart.md#frag-53970cbd) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`zeroTermFin_finHeisenbergOp_finFrameVector`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/08-zeroTermFin_finHeisenbergOp_finFrameVector.md#frag-4a883dd5) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`mem_inf_stabilizer_of_integral`](../../../GaloisRep/Main/ThetaLift.lean/03-mem_inf_stabilizer_of_integral.md#frag-04ed6ce7) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`Parameters.norm_jet_le_of_isVacuumCombination`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/30-Parameters.norm_jet_le_of_isVacuumCombination.md#frag-1462e8ae) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`weilMatrixCoeff_finHeisenbergOp_eq_zero`](../../../GaloisRep/Main/ThetaLift.lean/05-weilMatrixCoeff_finHeisenbergOp_eq_zero.md#frag-41d2fb92) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap`](../../../../New/UpperBound/Seesaw/Frequency.lean/09-exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap.md#frag-47e5dfc5) · `src/New/UpperBound/Seesaw/Frequency.lean`
-- [`map_omega_of_unit`](../../DualPair/GaloisLaw.lean/14-map_omega_of_unit.md#frag-56a2fa32) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
-- [`omega_mem_finitePart`](53-omega_mem_finitePart.md#frag-5a5a914a)
-- [`New.Seesaw.isAdmissibleCombination_weil_vacElem`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/34-New.Seesaw.isAdmissibleCombination_weil_vacElem.md#frag-b2ccf9c9) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`omega_projOn`](37-omega_projOn.md#frag-c926ac71)
+- [`omega_mem_finitePart`](53-omega_mem_finitePart.md#frag-5a5a914a)
 - [`eventually_omega_eq_self`](55-eventually_omega_eq_self.md#frag-e23beb3f)
+- [`map_omega_of_unit`](../../DualPair/GaloisLaw.lean/14-map_omega_of_unit.md#frag-56a2fa32) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
+- [`Parameters.norm_jet_le_of_isVacuumCombination`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/30-Parameters.norm_jet_le_of_isVacuumCombination.md#frag-1462e8ae) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`New.Seesaw.isAdmissibleCombination_weil_vacElem`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/34-New.Seesaw.isAdmissibleCombination_weil_vacElem.md#frag-b2ccf9c9) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
+- [`exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap`](../../../../New/UpperBound/Seesaw/Frequency.lean/09-exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap.md#frag-47e5dfc5) · `src/New/UpperBound/Seesaw/Frequency.lean`
 <!-- /frag:links -->
 
 <a id="frag-a8659b0c"></a>

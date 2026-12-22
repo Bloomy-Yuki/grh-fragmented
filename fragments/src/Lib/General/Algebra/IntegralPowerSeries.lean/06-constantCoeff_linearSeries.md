@@ -39,24 +39,24 @@ content_hash: a40617dd7c4f
 - [`linearSeries`](../../../CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
-- [`rescale_thetaProd_eq_mul_expSubst`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/15-rescale_thetaProd_eq_mul_expSubst.md#frag-10c11d76) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`constantCoeff_translatedY_subst_linearSeries`](../../../CM/Integrality/LogTheta.lean/27-constantCoeff_translatedY_subst_linearSeries-and-1-more.md#frag-2d1af0b0) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`hasSubst_linearSeries`](../../../CM/Integrality/LogTheta.lean/22-mvPowerSeries_constantCoeff_eq-and-3-more.md#frag-39732471) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`norm_constantCoeff_le_of_mem_jetRing`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/06-norm_constantCoeff_le_of_mem_jetRing.md#frag-574ac476) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
-- [`rescale_mem_range_of_mem_multiSeriesRing`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/14-rescale_mem_range_of_mem_multiSeriesRing.md#frag-7b5b4c45) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`CMLattice.thetaProd_smul`](../../../../New/Derivatives/Sharpness/Cases.lean/03-CMLattice.thetaProd_smul.md#frag-7c181e13) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`constantCoeff_translatedY_subst_linearSeries`](../../../CM/Integrality/LogTheta.lean/27-constantCoeff_translatedY_subst_linearSeries-and-1-more.md#frag-2d1af0b0) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`translatedY_add_mem_multiSeriesRing`](../../../CM/Integrality/LogTheta.lean/38-translatedY_add_mem_multiSeriesRing.md#frag-878237c5) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`exists_integral_isThetaFunction_twelveTaylor_eq`](../../../../New/Derivatives/Sharpness/BoundAttained.lean/10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-8dac9625) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
-- [`exists_hasNormalForm`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/16-exists_hasNormalForm.md#frag-a63ee18b) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`New.jet_subst_linearSeries`](09-New.jet_subst_linearSeries.md#frag-dce00c64)
+- [`rescale_mem_range_of_mem_multiSeriesRing`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/14-rescale_mem_range_of_mem_multiSeriesRing.md#frag-7b5b4c45) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`rescale_thetaProd_eq_mul_expSubst`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/15-rescale_thetaProd_eq_mul_expSubst.md#frag-10c11d76) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`exists_hasNormalForm`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/16-exists_hasNormalForm.md#frag-a63ee18b) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`map_subst_linearSeries_copy`](../../../../New/Derivatives/Sharpness/BoundAttained.lean/07-map_subst_linearSeries_copy.md#frag-e6e0ccee) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
+- [`exists_integral_isThetaFunction_twelveTaylor_eq`](../../../../New/Derivatives/Sharpness/BoundAttained.lean/10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-8dac9625) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
+- [`CMLattice.thetaProd_smul`](../../../../New/Derivatives/Sharpness/Cases.lean/03-CMLattice.thetaProd_smul.md#frag-7c181e13) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`norm_constantCoeff_le_of_mem_jetRing`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/06-norm_constantCoeff_le_of_mem_jetRing.md#frag-574ac476) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
 <!-- /frag:links -->
 
 <a id="frag-8e543f80"></a>
 ## 1 · `constantCoeff_linearSeries` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f7af8571bba8 noted=f7af8571bba8 -->

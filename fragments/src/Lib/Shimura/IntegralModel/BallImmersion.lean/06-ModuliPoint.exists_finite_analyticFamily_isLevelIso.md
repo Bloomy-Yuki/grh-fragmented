@@ -50,8 +50,8 @@ content_hash: 8576b3e3e0a6
 - [`realVecAction`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-99437a9c) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
-- [`exists_finite_isDenseFamily`](../../ThetaModuli/UniversalFamily.lean/22-exists_finite_isDenseFamily.md#frag-0458fe0a) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 - [`exists_arc`](09-exists_arc.md#frag-303facdc)
+- [`exists_finite_isDenseFamily`](../../ThetaModuli/UniversalFamily.lean/22-exists_finite_isDenseFamily.md#frag-0458fe0a) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 <!-- /frag:links -->
 
 <a id="frag-c702bd2a"></a>

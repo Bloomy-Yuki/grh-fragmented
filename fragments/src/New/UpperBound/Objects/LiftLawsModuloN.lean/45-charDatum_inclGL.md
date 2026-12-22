@@ -50,7 +50,7 @@ content_hash: a1f72367980c
 ## 1 · `charDatum_inclGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f9f1957fe997 noted=f9f1957fe997 -->

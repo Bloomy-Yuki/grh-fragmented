@@ -50,7 +50,7 @@ content_hash: d462c2d8b62b
 ## 1 · `ringHom_ext_zetaInt_betaKInE` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=20634feadd0f noted=20634feadd0f -->

@@ -40,8 +40,8 @@ content_hash: 508e99f89790
 - [`SieveSystem.integrable_update`, `SieveSystem.integral_update`](08-SieveSystem.integrable_mul_update-and-3-more.md#frag-3106d0ab)
 
 **Used by:**
-- [`SieveSystem.lowerSemicontinuousAt_sum`](14-SieveSystem.lowerSemicontinuousAt_sum.md#frag-2d6c6819)
 - [`SieveSystem.integrable_and_integral_sum_update`](12-SieveSystem.integrable_and_integral_sum_update.md#frag-a291e2b2)
+- [`SieveSystem.lowerSemicontinuousAt_sum`](14-SieveSystem.lowerSemicontinuousAt_sum.md#frag-2d6c6819)
 - [`SieveSystem.sum_nonneg`](13-SieveSystem.sum_nonneg.md#frag-0d8d9fe4)
 <!-- /frag:links -->
 

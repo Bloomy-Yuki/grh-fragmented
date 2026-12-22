@@ -39,15 +39,15 @@ content_hash: b2da87c7753f
 - [`rootCoeffEval`](08-genericSchur-and-1-more.md#frag-b05352ae)
 
 **Used by:**
-- [`New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq`](../../Shimura/Transfer/WeightOccurs.lean/06-New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq.md#frag-034b81a0) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`sum_lagrange_smul_rootCoeffEval`](12-sum_lagrange_smul_rootCoeffEval.md#frag-8659f4e4)
+- [`New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq`](../../Shimura/Transfer/WeightOccurs.lean/06-New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq.md#frag-034b81a0) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 <!-- /frag:links -->
 
 <a id="frag-9f8eff32"></a>
 ## 1 · `rootCoeffEval_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=acf0e78d9aca noted=acf0e78d9aca -->

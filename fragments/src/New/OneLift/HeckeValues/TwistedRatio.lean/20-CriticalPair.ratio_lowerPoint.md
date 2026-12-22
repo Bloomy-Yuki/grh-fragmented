@@ -52,7 +52,7 @@ content_hash: 08060f431bbb
 ## 1 · `CriticalPair.ratio_lowerPoint` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b4bcab503f41 noted=b4bcab503f41 -->

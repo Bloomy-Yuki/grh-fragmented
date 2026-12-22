@@ -38,16 +38,16 @@ content_hash: 11b2450d2635
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IntegralPlace.exists_kernel_isDisintegration_le`](../../../SiegelWeil/OneVector/StandardQuadrics.lean/06-IntegralPlace.exists_kernel_isDisintegration_le.md#frag-249e0c6c) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
 - [`IsDisintegration.isSolvedIn_quadricMeasure`](16-IsDisintegration.isSolvedIn_quadricMeasure.md#frag-553353fb)
 - [`exists_isDisintegration_le_sphereDensity`](../SphereFibres.lean/04-exists_isDisintegration_le_sphereDensity.md#frag-bf79a844) · `src/Lib/DiscreteSeries/Bruhat/SphereFibres.lean`
+- [`IntegralPlace.exists_kernel_isDisintegration_le`](../../../SiegelWeil/OneVector/StandardQuadrics.lean/06-IntegralPlace.exists_kernel_isDisintegration_le.md#frag-249e0c6c) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
 <!-- /frag:links -->
 
 <a id="frag-56f9c4fe"></a>
 ## 1 · `exists_kernel_eq_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7af0862234bf noted=7af0862234bf -->

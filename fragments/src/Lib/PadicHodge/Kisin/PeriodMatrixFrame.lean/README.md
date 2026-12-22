@@ -27,7 +27,7 @@
 | 15 | [`exists_mul_eq_of_mul_eq_smul`](15-exists_mul_eq_of_mul_eq_smul.md) | lemma | 450–468 | — | — | ⬜ | *not described yet* |
 | 16 | [`IsPeriodMatrix.exists_frame`](16-IsPeriodMatrix.exists_frame.md) | lemma | 471–538 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PeriodMatrixBasis.lean](../PeriodMatrixBasis.lean/README.md)
+**Uses files:** [`src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`](../PeriodMatrixBasis.lean/README.md)
 
-**Used by files:** [FrameTheorem.lean](../FrameTheorem.lean/README.md) · [CrystallineLimit.lean](../../Limit/CrystallineLimit.lean/README.md)
+**Used by files:** [`src/Lib/PadicHodge/Kisin/FrameTheorem.lean`](../FrameTheorem.lean/README.md) · [`src/Lib/PadicHodge/Limit/CrystallineLimit.lean`](../../Limit/CrystallineLimit.lean/README.md)
 <!-- /frag:index -->

@@ -42,17 +42,17 @@ content_hash: 11f76d63d59b
 
 **Used by:**
 - [`sum_frame_mul_coord_eq_one`](29-sum_frame_mul_coord_eq_one.md#frag-71890904)
-- [`lineVector_ne_zero`](../../../../New/Determinant/Exchange/ConeImage.lean/02-lineVector_ne_zero-and-1-more.md#frag-a35f2066) · `src/New/Determinant/Exchange/ConeImage.lean`
-- [`exists_real_block_of_actsOnFrame`](../TargetZeroTerm.lean/12-exists_real_block_of_actsOnFrame.md#frag-be4028db) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
-- [`lineVector_isotropic`](../../../../New/Determinant/Exchange/ConeImage.lean/03-lineVector_isotropic.md#frag-c37cc3bd) · `src/New/Determinant/Exchange/ConeImage.lean`
 - [`ActsOnFrame.isUnit`](32-ActsOnFrame.isUnit.md#frag-fb4edca5)
+- [`exists_real_block_of_actsOnFrame`](../TargetZeroTerm.lean/12-exists_real_block_of_actsOnFrame.md#frag-be4028db) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`lineVector_ne_zero`](../../../../New/Determinant/Exchange/ConeImage.lean/02-lineVector_ne_zero-and-1-more.md#frag-a35f2066) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`lineVector_isotropic`](../../../../New/Determinant/Exchange/ConeImage.lean/03-lineVector_isotropic.md#frag-c37cc3bd) · `src/New/Determinant/Exchange/ConeImage.lean`
 <!-- /frag:links -->
 
 <a id="frag-07cf9efc"></a>
 ## 1 · `coord_mul_frame` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=16fba517abb4 noted=16fba517abb4 -->

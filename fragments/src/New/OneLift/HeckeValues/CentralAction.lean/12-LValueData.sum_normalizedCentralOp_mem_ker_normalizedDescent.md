@@ -48,6 +48,7 @@ content_hash: e358ec1ebe34
 - [`LValueData.normalizedCentralOp`](02-LValueData.centralRep-and-1-more.md#frag-e26f531b)
 - [`kernelForm`](../CharacterLift.lean/12-kernelForm.md#frag-ade70b39) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`kernelForm_invariant`](../CharacterLift.lean/14-kernelForm_invariant.md#frag-2a56c04a) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`apply_doubleCoset_out`](../../../../Lib/Adelic/Hecke/ClassSums.lean/12-apply_doubleCoset_out.md#frag-a8c8bd43) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`LValueData.normalizedCentralOp_trivialLift`](06-LValueData.normalizedCentralOp_trivialLift.md#frag-e9f47aad)
@@ -127,7 +128,7 @@ TODO(agent): one line saying what this block is.
         rw [h_translate]
         exact mem_orthogonal_singleton_iff_inner_right.1 hy
 ```
-<sub>`frag:70bbd54a` · L227–248 · uses [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`chosenLevel`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-da6b2bc1), [`kernelForm`](../CharacterLift.lean/12-kernelForm.md#frag-ade70b39), [`kernelForm_invariant`](../CharacterLift.lean/14-kernelForm_invariant.md#frag-2a56c04a), [`trivialLift`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-b03d1e40), [`stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024), [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`LValueData.normalizedCentralOp`](02-LValueData.centralRep-and-1-more.md#frag-e26f531b) +5 more</sub>
+<sub>`frag:70bbd54a` · L227–248 · uses [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`chosenLevel`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-da6b2bc1), [`kernelForm`](../CharacterLift.lean/12-kernelForm.md#frag-ade70b39), [`kernelForm_invariant`](../CharacterLift.lean/14-kernelForm_invariant.md#frag-2a56c04a), [`apply_doubleCoset_out`](../../../../Lib/Adelic/Hecke/ClassSums.lean/12-apply_doubleCoset_out.md#frag-a8c8bd43), [`trivialLift`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-b03d1e40), [`stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024), [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

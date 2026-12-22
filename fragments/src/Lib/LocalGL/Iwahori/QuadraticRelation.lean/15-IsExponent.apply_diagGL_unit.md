@@ -38,22 +38,23 @@ content_hash: fcbd8bc1a6ce
 **Depends on:**
 - [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`map_compactMean_of_factor`](../../../Adelic/Hecke/ClassSums.lean/36-map_compactMean_of_factor.md#frag-249a9496) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`IsExponent.apply_proIwahori`](14-IsExponent.apply_compactMean-and-1-more.md#frag-2ec1fc1a)
 - [`diagGL_conj_mem_proIwahori_of_v_eq_one`](12-diagGL_conj_mem_proIwahori_of_v_eq_one.md#frag-a72201d8)
 
 **Used by:**
 - [`IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero`](../SortedExponents.lean/12-IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero.md#frag-0b06da3d) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`IsExponent.apply_permGL_swap_compactMean_ne_zero`](../SortedExponents.lean/14-IsExponent.apply_permGL_swap_compactMean_ne_zero.md#frag-0d79cfba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`IsExponent.apply_mulSingle_eq_or_apply_permGL_inv_eq_zero`](../SortedExponents.lean/13-IsExponent.apply_mulSingle_eq_or_apply_permGL_inv_eq_zero.md#frag-112c4824) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`New.IsExponent.eq_zero_of_eq_zero_on_spherical`](../SphericalExponents.lean/22-New.IsExponent.eq_zero_of_eq_zero_on_spherical.md#frag-924299b0) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
+- [`IsExponent.apply_permGL_swap_compactMean_ne_zero`](../SortedExponents.lean/14-IsExponent.apply_permGL_swap_compactMean_ne_zero.md#frag-0d79cfba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`IsExponent.exists_sorted`](../SortedExponents.lean/15-IsExponent.exists_sorted.md#frag-d8783dd4) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`New.IsExponent.eq_zero_of_eq_zero_on_spherical`](../SphericalExponents.lean/22-New.IsExponent.eq_zero_of_eq_zero_on_spherical.md#frag-924299b0) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
 <!-- /frag:links -->
 
 <a id="frag-8df59d02"></a>
 ## 1 · `IsExponent.apply_diagGL_unit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c6b342b18f5a noted=c6b342b18f5a -->
@@ -69,7 +70,7 @@ lemma IsExponent.apply_diagGL_unit (hl : IsExponent ρ ξ l) (ht : ∀ a : Fin N
   exact (map_compactMean_of_factor hl.apply_proIwahori fun k hk ↦
     ⟨k, diagGL_conj_mem_proIwahori_of_v_eq_one hk ht, by simp⟩).symm
 ```
-<sub>`frag:8df59d02` · L415–424 · uses [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`IsExponent.apply_proIwahori`](14-IsExponent.apply_compactMean-and-1-more.md#frag-2ec1fc1a), [`diagGL_conj_mem_proIwahori_of_v_eq_one`](12-diagGL_conj_mem_proIwahori_of_v_eq_one.md#frag-a72201d8)</sub>
+<sub>`frag:8df59d02` · L415–424 · uses [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`map_compactMean_of_factor`](../../../Adelic/Hecke/ClassSums.lean/36-map_compactMean_of_factor.md#frag-249a9496), [`IsExponent.apply_proIwahori`](14-IsExponent.apply_compactMean-and-1-more.md#frag-2ec1fc1a), [`diagGL_conj_mem_proIwahori_of_v_eq_one`](12-diagGL_conj_mem_proIwahori_of_v_eq_one.md#frag-a72201d8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

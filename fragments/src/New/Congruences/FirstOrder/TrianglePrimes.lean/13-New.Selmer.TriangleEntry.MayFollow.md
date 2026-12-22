@@ -59,7 +59,7 @@ content_hash: a39120fe4503
 ## 1 · `New.Selmer.TriangleEntry.MayFollow` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c1fed4d4f071 noted=c1fed4d4f071 -->

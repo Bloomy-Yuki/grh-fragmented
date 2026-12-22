@@ -30,7 +30,7 @@
 | 18 | [Short definitions: `diagChar`, `IsBorelMatrix`, `IsKDominant`, `IsPosFirstOrder`, `HasHolGap`, `blockDiagAlg`, `IsHolOfWeight`, `holMinors`, `holMinorsPi`](18-diagChar-and-8-more.md) | definitions | 412–479 | — | — | ⬜ | *not described yet* |
 | 19 | [`diagTorus`](19-diagTorus.md) | def | 482–490 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CayleyChart.lean](../../Haar/CayleyChart.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Haar/CayleyChart.lean`](../../Haar/CayleyChart.lean/README.md)
 
-**Used by files:** [RepresentationsAndCasimirs.lean](../../Rigidity/RepresentationsAndCasimirs.lean/README.md) · [ResidueSums.lean](../../../General/Algebra/ResidueSums.lean/README.md) · [MatricesNearIdentity.lean](../../../General/LinearAlgebra/MatricesNearIdentity.lean/README.md) · [MinorProducts.lean](../../../General/LinearAlgebra/MinorProducts.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`](../../Rigidity/RepresentationsAndCasimirs.lean/README.md) · [`src/Lib/General/Algebra/ResidueSums.lean`](../../../General/Algebra/ResidueSums.lean/README.md) · [`src/Lib/General/LinearAlgebra/MatricesNearIdentity.lean`](../../../General/LinearAlgebra/MatricesNearIdentity.lean/README.md) · [`src/Lib/General/LinearAlgebra/MinorProducts.lean`](../../../General/LinearAlgebra/MinorProducts.lean/README.md)
 <!-- /frag:index -->

@@ -42,19 +42,19 @@ content_hash: 153751dcbb09
 - [`homSigns`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`lineTermReal_tateVector`](20-lineTermReal_tateVector.md#frag-010b22e8)
-- [`exists_analyticOnNhd_eq_L_mul_gammaIntegral`](../FunctionalEquation.lean/17-exists_analyticOnNhd_eq_L_mul_gammaIntegral.md#frag-2ae77972) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
-- [`coneIntegrand_tateVector`](21-coneIntegrand_tateVector.md#frag-3767b233)
-- [`realPairWeil_tateVector`](18-realPairWeil_tateVector.md#frag-9b4c1bc7)
 - [`integral_coneIntegrand_tateVector`](../FunctionalEquation.lean/12-integral_coneIntegrand_tateVector.md#frag-c5dd3e6a) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
+- [`exists_analyticOnNhd_eq_L_mul_gammaIntegral`](../FunctionalEquation.lean/17-exists_analyticOnNhd_eq_L_mul_gammaIntegral.md#frag-2ae77972) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
 - [`isSchwartzVector_tateVector`](17-isSchwartzVector_tateVector.md#frag-e88f48c6)
+- [`realPairWeil_tateVector`](18-realPairWeil_tateVector.md#frag-9b4c1bc7)
+- [`lineTermReal_tateVector`](20-lineTermReal_tateVector.md#frag-010b22e8)
+- [`coneIntegrand_tateVector`](21-coneIntegrand_tateVector.md#frag-3767b233)
 <!-- /frag:links -->
 
 <a id="frag-1a4d78e6"></a>
 ## 1 · `tateVector` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7d57e3d6d38a noted=7d57e3d6d38a -->

@@ -54,7 +54,7 @@ content_hash: fbb16fef86e8
 ## 1 · `DescentPair.isSharp_blockDatum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d260cba7d0d5 noted=d260cba7d0d5 -->

@@ -55,7 +55,7 @@ content_hash: f680d7581ad1
 ## 1 · `exists_cocycle_three_values` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b2b965d9ef57 noted=b2b965d9ef57 -->

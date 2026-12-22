@@ -38,15 +38,15 @@ content_hash: 5392d714c1f5
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`HasPrimitiveRoot5040.exists_add_star_eq_one_mul_star_eq_two`](35-HasPrimitiveRoot5040.exists_add_star_eq_one_mul_star_eq_two.md#frag-7f6b2486)
 - [`HasPrimitiveRoot5040.exists_mul_self_eq_neg_one`](34-HasPrimitiveRoot5040.exists_isPrimitiveRoot_of_dvd-and-1-more.md#frag-a14fb94c)
+- [`HasPrimitiveRoot5040.exists_add_star_eq_one_mul_star_eq_two`](35-HasPrimitiveRoot5040.exists_add_star_eq_one_mul_star_eq_two.md#frag-7f6b2486)
 <!-- /frag:links -->
 
 <a id="frag-b1a20b5b"></a>
 ## 1 · `star_mul_self_of_isPrimitiveRoot` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d6454af8149f noted=d6454af8149f -->

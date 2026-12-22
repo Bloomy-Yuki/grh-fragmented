@@ -51,7 +51,7 @@ content_hash: a57f9d9233f4
 ## 1 · `agreesWithStringMap_congr_rat` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=24386c7462a1 noted=24386c7462a1 -->

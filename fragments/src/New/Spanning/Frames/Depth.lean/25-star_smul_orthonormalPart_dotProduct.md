@@ -52,7 +52,7 @@ content_hash: f9cafda1faaa
 ## 1 · `star_smul_orthonormalPart_dotProduct` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=55adaa091b2d noted=55adaa091b2d -->

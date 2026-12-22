@@ -51,7 +51,7 @@ content_hash: ad3fc90c0e9c
 ## 1 · `mk_out_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eab34dc3634e noted=eab34dc3634e -->

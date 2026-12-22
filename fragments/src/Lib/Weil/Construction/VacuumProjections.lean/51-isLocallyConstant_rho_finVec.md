@@ -49,10 +49,10 @@ content_hash: f157c7bb7b68
 
 **Used by:**
 - [`exists_finiteImage_approx`](../ThetaJets.lean/10-exists_finiteImage_approx.md#frag-34884a2e) · `src/Lib/Weil/Construction/ThetaJets.lean`
-- [`Space.exists_rho_nsmul_eq_self`](../../DualPair/ShortIsotropicVectors.lean/24-Space.exists_rho_nsmul_eq_self.md#frag-503893be) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
-- [`exists_isJetConjugate_translates`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/31-exists_isJetConjugate_translates.md#frag-c015c68a) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`exists_rational_translate_eq`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/29-exists_rational_translate_eq.md#frag-cbc26a00) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`eventually_omega_eq_self`](55-eventually_omega_eq_self.md#frag-e23beb3f)
+- [`Space.exists_rho_nsmul_eq_self`](../../DualPair/ShortIsotropicVectors.lean/24-Space.exists_rho_nsmul_eq_self.md#frag-503893be) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
+- [`exists_rational_translate_eq`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/29-exists_rational_translate_eq.md#frag-cbc26a00) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`exists_isJetConjugate_translates`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/31-exists_isJetConjugate_translates.md#frag-c015c68a) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`New.Space.map_selfDualAddChar_of_isJetConjugate`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/03-New.Space.map_selfDualAddChar_of_isJetConjugate.md#frag-fe37433f) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 

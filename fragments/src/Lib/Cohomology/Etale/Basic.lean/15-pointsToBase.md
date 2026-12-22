@@ -39,19 +39,19 @@ content_hash: 0d979a4dc3c3
 - [`reprBy`, `reprFunctor`](03-H-and-9-more.md#frag-cc596e93)
 
 **Used by:**
-- [`New.Variety.isProperOver_pointsToBase`](../../../General/Geometry/PointsOfProperSchemes.lean/08-New.Variety.isProperOver_pointsToBase.md#frag-0962a7cb) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
 - [`geomPoints`](../EllAdicCohomology.lean/04-geomPoints.md#frag-40e2ced2) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
-- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
-- [`isTestCohomEquiv_baseChangeTransition`](../../SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-66779847) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [`New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints`](../ProperFunctors.lean/28-New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints.md#frag-afcca1dd) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`isTestCohomEquiv_baseChangeTransition`](../../SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-66779847) · `src/Lib/Cohomology/SmoothBaseChange.lean`
+- [`New.Variety.isProperOver_pointsToBase`](../../../General/Geometry/PointsOfProperSchemes.lean/08-New.Variety.isProperOver_pointsToBase.md#frag-29f89807) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
 - [`ellAdicCohom.continuous_galoisAction`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/12-ellAdicCohom.continuous_galoisAction.md#frag-dda74c4c) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 <!-- /frag:links -->
 
 <a id="frag-ca81f928"></a>
 ## 1 · `pointsToBase` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=756375e876cd noted=756375e876cd -->

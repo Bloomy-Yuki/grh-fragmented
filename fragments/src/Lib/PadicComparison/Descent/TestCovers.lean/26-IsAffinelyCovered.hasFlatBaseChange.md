@@ -51,7 +51,7 @@ content_hash: b239380c2159
 ## 1 · `IsAffinelyCovered.hasFlatBaseChange` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8200818a8449 noted=8200818a8449 -->

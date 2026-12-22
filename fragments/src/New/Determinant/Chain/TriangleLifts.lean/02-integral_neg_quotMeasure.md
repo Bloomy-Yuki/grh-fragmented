@@ -51,7 +51,7 @@ content_hash: 34ed818b8f3f
 ## 1 · `integral_neg_quotMeasure` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5bc16943cfe8 noted=5bc16943cfe8 -->

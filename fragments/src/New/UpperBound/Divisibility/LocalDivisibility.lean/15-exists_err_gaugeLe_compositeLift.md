@@ -60,9 +60,9 @@ content_hash: 769b27b15d81
 - [`exists_colengthDvd_gaugeLe_compositeLift`](14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-23b077c2)
 
 **Used by:**
-- [`divisibilityError_eq_zero`, `sum_divisibilityError_mul_log_le`, `divisibilityError_nonneg`](../../../Reduction/ShortAndEnough.lean/03-divisibilityError_nonneg-and-2-more.md#frag-2357ebd2) · `src/New/Reduction/ShortAndEnough.lean`
-- [`exists_colengthDvd_gaugeLe_divisibilityError`](../../../Reduction/ShortAndEnough.lean/04-exists_colengthDvd_gaugeLe_divisibilityError.md#frag-3f62351a) · `src/New/Reduction/ShortAndEnough.lean`
 - [`divisibilityError`](../../../Reduction/ShortAndEnough.lean/02-divisibilityError.md#frag-e9398bc7) · `src/New/Reduction/ShortAndEnough.lean`
+- [`divisibilityError_nonneg`, `divisibilityError_eq_zero`, `sum_divisibilityError_mul_log_le`](../../../Reduction/ShortAndEnough.lean/03-divisibilityError_nonneg-and-2-more.md#frag-6e87e324) · `src/New/Reduction/ShortAndEnough.lean`
+- [`exists_colengthDvd_gaugeLe_divisibilityError`](../../../Reduction/ShortAndEnough.lean/04-exists_colengthDvd_gaugeLe_divisibilityError.md#frag-3f62351a) · `src/New/Reduction/ShortAndEnough.lean`
 <!-- /frag:links -->
 
 <a id="frag-0f498d36"></a>

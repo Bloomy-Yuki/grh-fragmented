@@ -40,33 +40,33 @@ content_hash: 612624f83773
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`blockDatum_val`](../../../OneLift/FalseLifts/BottomOfTower.lean/68-blockDatum_val.md#frag-02c5f556) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`DescentPair.residueBlockDatum_eq_sum`](32-DescentPair.residueBlockDatum_eq_sum.md#frag-1783ae07)
-- [`normalizedDescent_classForm`](../../../OneLift/TestedForms.lean/07-normalizedDescent_classForm.md#frag-1a651a32) · `src/New/OneLift/TestedForms.lean`
-- [`residueBlockDatum_mul`](../../../OneLift/FalseLifts/BottomOfTower.lean/49-residueBlockDatum_mul.md#frag-319d707a) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`LValueData.map_pairWeilFinite_blockDatum`](../../../OneLift/HeckeValues/CharacterLift.lean/31-LValueData.map_pairWeilFinite_blockDatum.md#frag-3215216d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`translatedBlockFn`](../../../OneLift/FalseLifts/BottomOfTower.lean/46-translatedBlockFn.md#frag-3cf9fc98) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`DescentPair.blockFn`](../../../Determinant/Norms/AdjointThetaLift.lean/18-DescentPair.blockFn.md#frag-5d49958b) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`residueBlockDatum_inv_pointLift_mul`](../../../OneLift/TestedForms.lean/13-residueBlockDatum_inv_pointLift_mul.md#frag-60ec458f) · `src/New/OneLift/TestedForms.lean`
-- [`blockDatum`](20-fockPoly-and-6-more.md#frag-664f59f6)
-- [`DescentPair.exists_reductionGL_eq_submatrix_of_blockFn_ne_zero`](../../../Determinant/Norms/AdjointThetaLift.lean/23-DescentPair.exists_reductionGL_eq_submatrix_of_blockFn_ne_ze.md#frag-6fe6f0fe) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`isSchwartzBruhat_residueDatum_residueBlockDatum`](../../../OneLift/FalseLifts/BottomOfTower.lean/47-isSchwartzBruhat_residueDatum_residueBlockDatum.md#frag-709b1a26) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`isTestForm_trivialLiftClassSum_pointForm`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`DescentPair.blockDatum_eq_vacuumDatum`](../../../Determinant/Norms/AdjointThetaLift.lean/19-DescentPair.blockDatum_eq_vacuumDatum.md#frag-7a56bb39) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`instance (A : Gf E r) : IsSchwartzBruhat O.places (O.transl…`](../../../OneLift/FalseLifts/BottomOfTower.lean/48-instance-A-Gf-E-r-IsSchwartzBruhat-O.places-O.transl.md#frag-842bdd67) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`normalizedDescent_classForm_mul`](../../../OneLift/ComparisonOperator/GluedForms.lean/07-normalizedDescent_classForm_mul.md#frag-88306145) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`translatedBlockFn_eq_one_of_hasIntegralBlockRatio`](../../../OneLift/FalseLifts/BottomOfTower.lean/59-translatedBlockFn_eq_one_of_hasIntegralBlockRatio.md#frag-99b3dc95) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`DescentPair.blockFn_normSq`](../../../Determinant/Norms/AdjointThetaLift.lean/22-DescentPair.blockFn_normSq.md#frag-bbb6a5d5) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`DescentPair.residueBlockDatum_inv_mul_mul`](34-DescentPair.residueBlockDatum_inv_mul_mul.md#frag-d20d333c)
+- [`DescentPair.exists_reductionGL_eq_submatrix_of_blockFn_ne_zero`](../../../Determinant/Norms/AdjointThetaLift.lean/23-DescentPair.exists_reductionGL_eq_submatrix_of_blockFn_ne_ze.md#frag-6fe6f0fe) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`normalizedDescent_classForm_mul`](../../../OneLift/ComparisonOperator/GluedForms.lean/07-normalizedDescent_classForm_mul.md#frag-88306145) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`translatedBlockFn`](../../../OneLift/FalseLifts/BottomOfTower.lean/46-translatedBlockFn.md#frag-3cf9fc98) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`isSchwartzBruhat_residueDatum_residueBlockDatum`](../../../OneLift/FalseLifts/BottomOfTower.lean/47-isSchwartzBruhat_residueDatum_residueBlockDatum.md#frag-709b1a26) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`instance (A : Gf E r) : IsSchwartzBruhat O.places (O.transl…`](../../../OneLift/FalseLifts/BottomOfTower.lean/48-instance-A-Gf-E-r-IsSchwartzBruhat-O.places-O.transl.md#frag-842bdd67) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`residueBlockDatum_mul`](../../../OneLift/FalseLifts/BottomOfTower.lean/49-residueBlockDatum_mul.md#frag-319d707a) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`exists_leftMul_eq_of_translatedBlockFn_ne_zero`](../../../OneLift/FalseLifts/BottomOfTower.lean/54-exists_leftMul_eq_of_translatedBlockFn_ne_zero.md#frag-d48a33dc) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`translatedBlockFn_eq_one_of_hasIntegralBlockRatio`](../../../OneLift/FalseLifts/BottomOfTower.lean/59-translatedBlockFn_eq_one_of_hasIntegralBlockRatio.md#frag-99b3dc95) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`blockDatum_val`](../../../OneLift/FalseLifts/BottomOfTower.lean/68-blockDatum_val.md#frag-02c5f556) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`LValueData.map_pairWeilFinite_blockDatum`](../../../OneLift/HeckeValues/CharacterLift.lean/31-LValueData.map_pairWeilFinite_blockDatum.md#frag-3215216d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`inner_pointForm_kernelForm`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/13-inner_pointForm_kernelForm.md#frag-d80bddda) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`isTestForm_trivialLiftClassSum_pointForm`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`normalizedDescent_classForm`](../../../OneLift/TestedForms.lean/07-normalizedDescent_classForm.md#frag-1a651a32) · `src/New/OneLift/TestedForms.lean`
+- [`residueBlockDatum_inv_pointLift_mul`](../../../OneLift/TestedForms.lean/13-residueBlockDatum_inv_pointLift_mul.md#frag-9d94364d) · `src/New/OneLift/TestedForms.lean`
+- [`blockDatum`](20-fockPoly-and-6-more.md#frag-664f59f6)
+- [`DescentPair.residueBlockDatum_eq_sum`](32-DescentPair.residueBlockDatum_eq_sum.md#frag-1783ae07)
+- [`DescentPair.residueBlockDatum_inv_mul_mul`](34-DescentPair.residueBlockDatum_inv_mul_mul.md#frag-fa3bf670)
 <!-- /frag:links -->
 
 <a id="frag-6adfb468"></a>
 ## 1 · `residueBlockDatum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3cb84c1c79fd noted=3cb84c1c79fd -->

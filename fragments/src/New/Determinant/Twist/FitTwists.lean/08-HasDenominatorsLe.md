@@ -44,15 +44,15 @@ content_hash: 7d02b1bce61e
 
 **Used by:**
 - [`New.Selmer.exists_mFoldTwist_hasDenominatorsLe`](../../../Congruences/FitTwistsExist.lean/19-New.Selmer.exists_mFoldTwist_hasDenominatorsLe.md#frag-1b18d141) · `src/New/Congruences/FitTwistsExist.lean`
-- [`IsDenominatorBound`](09-IsDenominatorBound.md#frag-5a8166df)
 - [`New.exists_isRegularFamily`](../../../Congruences/FitTwistsExist.lean/20-New.exists_isRegularFamily.md#frag-cd182b5e) · `src/New/Congruences/FitTwistsExist.lean`
+- [`IsDenominatorBound`](09-IsDenominatorBound.md#frag-5a8166df)
 <!-- /frag:links -->
 
 <a id="frag-db25d06e"></a>
 ## 1 · `HasDenominatorsLe` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=429ed2574522 noted=429ed2574522 -->

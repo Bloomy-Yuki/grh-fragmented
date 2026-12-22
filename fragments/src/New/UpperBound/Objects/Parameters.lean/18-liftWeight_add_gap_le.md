@@ -40,18 +40,18 @@ content_hash: bf8e9e2f4dbb
 - [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`targetParameter_add_liftWeight_le_neg_halfGap`](28-targetParameter_add_liftWeight_le_neg_halfGap.md#frag-526e3d2f)
-- [`code`](19-gridSigns_eq_one.md#frag-5a47faf8)
-- [`three_mul_halfGap_le_abs_targetParameter_add_liftWeight`](36-three_mul_halfGap_le_abs_targetParameter_add_liftWeight.md#frag-6a641974)
+- [commands](../../../Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/01-imports.md#frag-970714e8) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
+- [commands](19-gridSigns_eq_one.md#frag-5a47faf8)
 - [`halfGap_le_targetParameter_add_liftWeight`](27-halfGap_le_targetParameter_add_liftWeight.md#frag-893d032f)
-- [`code`](../../../Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/01-imports.md#frag-970714e8) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
+- [`targetParameter_add_liftWeight_le_neg_halfGap`](28-targetParameter_add_liftWeight_le_neg_halfGap.md#frag-526e3d2f)
+- [`three_mul_halfGap_le_abs_targetParameter_add_liftWeight`](36-three_mul_halfGap_le_abs_targetParameter_add_liftWeight.md#frag-6a641974)
 <!-- /frag:links -->
 
 <a id="frag-22367689"></a>
 ## 1 · `liftWeight_add_gap_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd389c8bc4f7 noted=fd389c8bc4f7 -->

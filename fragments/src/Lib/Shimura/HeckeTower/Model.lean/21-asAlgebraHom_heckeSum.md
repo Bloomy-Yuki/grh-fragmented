@@ -48,9 +48,9 @@ content_hash: cc56d1a6846b
 - [`SafePlace.mem_levelSpace_conjAtSplit`](20-SafePlace.mem_levelSpace_conjAtSplit.md#frag-0daf3deb)
 
 **Used by:**
-- [`asAlgebraHom_tauHecke_comm`](25-asAlgebraHom_tauHecke_comm.md#frag-6eb940ad)
 - [`New.GaloisRep.asAlgebraHom_heckeSum_eq_smul`](../../../GaloisRep/Main/SeedRepresentation.lean/20-New.GaloisRep.asAlgebraHom_heckeSum_eq_smul.md#frag-a08dcb54) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`heckeSum_mem_heckeAlgebra`](22-heckeSum_mem_heckeAlgebra.md#frag-b8bd6bf6)
+- [`asAlgebraHom_tauHecke_comm`](25-asAlgebraHom_tauHecke_comm.md#frag-6eb940ad)
 <!-- /frag:links -->
 
 <a id="frag-2cd01406"></a>

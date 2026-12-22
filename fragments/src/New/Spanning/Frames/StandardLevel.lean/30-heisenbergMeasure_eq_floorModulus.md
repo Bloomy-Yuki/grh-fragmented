@@ -51,8 +51,8 @@ content_hash: 9382d1b6ece4
 - [`card_subtype_succ_le_floorOf_eq`](../Lengths.lean/06-card_subtype_succ_le_floorOf_eq.md#frag-f74d55e4) · `src/New/Spanning/Frames/Lengths.lean`
 
 **Used by:**
-- [`le_partialGroupMeasure_boxSet`](36-le_partialGroupMeasure_boxSet.md#frag-146a5642)
 - [`ascConv_unitaryLevel`](31-ascConv_unitaryLevel.md#frag-dec6b028)
+- [`le_partialGroupMeasure_boxSet`](36-le_partialGroupMeasure_boxSet.md#frag-146a5642)
 <!-- /frag:links -->
 
 <a id="frag-278d2ceb"></a>

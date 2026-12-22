@@ -40,27 +40,27 @@ content_hash: ee383bb9cc95
 - [`LongExactSeq`](02-LongExactSeq.md#frag-d375fc5c)
 
 **Used by:**
-- [`BijectiveUpTo.surjective`, `allBijective_iff_forall_bijectiveUpTo`, `BijectiveUpTo.injective`](08-BijectiveUpTo.injective-and-2-more.md#frag-17142dfa)
-- [`isBijective_of_fibres`](../../../Cohomology/Etale/BijectiveComparisons.lean/41-isBijective_of_fibres.md#frag-25d8ce2e) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`IsCohomContinuous.of_hasCohomDenseImage`](../../../Cohomology/Etale/FilteredLimits.lean/30-IsCohomContinuous.of_hasCohomDenseImage.md#frag-2ad1a2a8) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`StepwiseFourLemma`](../../../Cohomology/Etale/BijectiveComparisons.lean/19-StepwiseFourLemma-and-1-more.md#frag-a334d3bc) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`cech_descent_step`](../../../Cohomology/Etale/BijectiveComparisons.lean/22-cech_descent_step.md#frag-3c8c720e) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`bijectiveUpTo_of_cech_pred`](../../../Cohomology/Etale/BijectiveComparisons.lean/40-bijectiveUpTo_of_cech_pred.md#frag-c4aec608) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`isBijective_of_fibres`](../../../Cohomology/Etale/BijectiveComparisons.lean/41-isBijective_of_fibres.md#frag-25d8ce2e) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`bijectiveUpTo_congr`](../../../Cohomology/Etale/BijectiveComparisons.lean/48-bijectiveUpTo_congr.md#frag-f89e58c4) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`isBijective_congr`](../../../Cohomology/Etale/BijectiveComparisons.lean/49-isBijective_congr.md#frag-6f68a472) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`ContinuousUpTo`](../../../Cohomology/Etale/FilteredLimits.lean/02-IsFilteredColimit-and-2-more.md#frag-4f6d6d4d) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`ContinuousUpTo.of_cech`](../../../Cohomology/Etale/FilteredLimits.lean/04-ContinuousUpTo.of_cech.md#frag-71b258cb) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`IsCohomContinuous.of_hasCohomDenseImage`](../../../Cohomology/Etale/FilteredLimits.lean/30-IsCohomContinuous.of_hasCohomDenseImage.md#frag-2ad1a2a8) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`BijectiveUpTo.injective`, `BijectiveUpTo.surjective`, `allBijective_iff_forall_bijectiveUpTo`](08-BijectiveUpTo.injective-and-2-more.md#frag-7017dbf9)
 - [`BijectiveUpTo.congr`](09-BijectiveUpTo.congr.md#frag-5f6300d5)
 - [`four_lemma`](18-four_lemma.md#frag-62500e4e)
-- [`isBijective_congr`](../../../Cohomology/Etale/BijectiveComparisons.lean/49-isBijective_congr.md#frag-6f68a472) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`ContinuousUpTo.of_cech`](../../../Cohomology/Etale/FilteredLimits.lean/04-ContinuousUpTo.of_cech.md#frag-71b258cb) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
-- [`bijectiveUpTo_of_cech_pred`](../../../Cohomology/Etale/BijectiveComparisons.lean/40-bijectiveUpTo_of_cech_pred.md#frag-813bee78) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`IsAffinelyCovered.devissage_bijective`](../../../PadicComparison/Descent/TestCovers.lean/25-IsAffinelyCovered.devissage_bijective.md#frag-8a7d8fc6) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
-- [`StepwiseFourLemma`](../../../Cohomology/Etale/BijectiveComparisons.lean/19-StepwiseFourLemma-and-1-more.md#frag-a334d3bc) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`five_lemma`](19-five_lemma.md#frag-dfe7d28b)
-- [`bijectiveUpTo_congr`](../../../Cohomology/Etale/BijectiveComparisons.lean/48-bijectiveUpTo_congr.md#frag-f89e58c4) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`IsAffinelyCovered.devissage_bijective`](../../../PadicComparison/Descent/TestCovers.lean/25-IsAffinelyCovered.devissage_bijective.md#frag-8a7d8fc6) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 <!-- /frag:links -->
 
 <a id="frag-ca460487"></a>
 ## 1 · `BijectiveUpTo` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=446b7bf4c21d noted=446b7bf4c21d -->

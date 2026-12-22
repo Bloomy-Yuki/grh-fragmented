@@ -39,10 +39,10 @@ content_hash: ed4e60964731
 - [`IsInfinitesimal`](03-IsSqZeroExt-and-5-more.md#frag-b5de6580)
 
 **Used by:**
-- [`IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_eq_zero`](21-IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_.md#frag-23cc6bf7)
 - [`exists_isLieChart`](20-exists_isLieChart.md#frag-ddae1a81)
-- [`tangentCoords_comp`](15-tangentCoords_comp.md#frag-21345e70)
+- [`IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_eq_zero`](21-IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_.md#frag-23cc6bf7)
 - [`IsInfinitesimal.precomp`](13-IsInfinitesimal.precomp.md#frag-5ec6d02b)
+- [`tangentCoords_comp`](15-tangentCoords_comp.md#frag-21345e70)
 <!-- /frag:links -->
 
 <a id="frag-25537027"></a>

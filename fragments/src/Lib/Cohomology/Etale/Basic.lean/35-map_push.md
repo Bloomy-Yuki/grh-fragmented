@@ -39,20 +39,20 @@ content_hash: 2267e15535f9
 - [`H.map`, `H.push`](03-H-and-9-more.md#frag-e6fcd0ac)
 
 **Used by:**
-- [`Theory.onZeros`](../../TorsionTheories.lean/37-Theory.onZeros.md#frag-0c5cdd15) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`hasFlatBaseChange_freeAb_tiltPointsSum`](../../ProjectiveLine/PerfectLine.lean/17-hasFlatBaseChange_freeAb_tiltPointsSum.md#frag-278d9a95) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
-- [`pull_whiskerRight`](40-pull_whiskerRight.md#frag-3635665a)
-- [`Theory.isCohomDense_botLocus`](../../TorsionTheories.lean/36-Theory.isCohomDense_botLocus.md#frag-97633900) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../../Hodge/FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-c90e86c7) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`ellAdicCohom.continuous_galoisAction`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/12-ellAdicCohom.continuous_galoisAction.md#frag-dda74c4c) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 - [`mapₗ`](36-mapl.md#frag-f1a4bac8)
+- [`pull_whiskerRight`](40-pull_whiskerRight.md#frag-3635665a)
+- [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../../Hodge/FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-c90e86c7) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`hasFlatBaseChange_freeAb_tiltPointsSum`](../../ProjectiveLine/PerfectLine.lean/17-hasFlatBaseChange_freeAb_tiltPointsSum.md#frag-278d9a95) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`Theory.isCohomDense_botLocus`](../../TorsionTheories.lean/36-Theory.isCohomDense_botLocus.md#frag-97633900) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`Theory.onZeros`](../../TorsionTheories.lean/37-Theory.onZeros.md#frag-0c5cdd15) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`ellAdicCohom.continuous_galoisAction`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/12-ellAdicCohom.continuous_galoisAction.md#frag-dda74c4c) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-d89afde6"></a>
 ## 1 · `map_push` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd893f6ece43 noted=fd893f6ece43 -->

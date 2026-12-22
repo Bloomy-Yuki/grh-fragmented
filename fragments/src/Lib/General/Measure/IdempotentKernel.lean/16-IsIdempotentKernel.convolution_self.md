@@ -39,17 +39,17 @@ content_hash: c2efd3ca36b4
 - [`IsIdempotentKernel`](15-IsIdempotentKernel.md#frag-7b8af4e1)
 
 **Used by:**
-- [`integral_mul_kernelTerm`](../../../Adelic/TraceFormula/Convergence.lean/09-integral_mul_kernelTerm.md#frag-1c18ef41) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 - [`Space.exists_form_eq_realConv`](../../../Adelic/AutomorphicForms/RealConvolution.lean/19-Space.exists_form_eq_realConv.md#frag-26460687) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`kernel_operator_idempotent`](../../../DiscreteSeries/CuspKernel.lean/07-kernel_operator_idempotent.md#frag-2b83d546) · `src/Lib/DiscreteSeries/CuspKernel.lean`
+- [`integral_mul_kernelTerm`](../../../Adelic/TraceFormula/Convergence.lean/09-integral_mul_kernelTerm.md#frag-1c18ef41) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 - [`IsIdempotentKernel.apply_one_nonneg`](../../../DiscreteSeries/Bessel/SchurBound.lean/28-IsIdempotentKernel.apply_one_nonneg.md#frag-35954cf6) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`kernel_operator_idempotent`](../../../DiscreteSeries/CuspKernel.lean/07-kernel_operator_idempotent.md#frag-2b83d546) · `src/Lib/DiscreteSeries/CuspKernel.lean`
 <!-- /frag:links -->
 
 <a id="frag-2f4e7bf8"></a>
 ## 1 · `IsIdempotentKernel.convolution_self` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dcd9db9b124c noted=dcd9db9b124c -->

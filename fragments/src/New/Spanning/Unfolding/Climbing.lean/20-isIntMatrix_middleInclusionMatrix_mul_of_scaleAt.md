@@ -54,7 +54,7 @@ content_hash: 60c17915883b
 ## 1 · `isIntMatrix_middleInclusionMatrix_mul_of_scaleAt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0d5a7baa01eb noted=0d5a7baa01eb -->

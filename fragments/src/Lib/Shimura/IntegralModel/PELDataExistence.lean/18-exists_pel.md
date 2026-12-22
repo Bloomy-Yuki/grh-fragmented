@@ -54,7 +54,7 @@ content_hash: 3da7be10341f
 ## 1 · `exists_pel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=54567d33159f noted=54567d33159f -->

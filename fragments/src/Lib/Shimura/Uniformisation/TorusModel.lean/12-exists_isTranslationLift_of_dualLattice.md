@@ -52,7 +52,7 @@ content_hash: 4e3e5b3f3d30
 ## 1 · `exists_isTranslationLift_of_dualLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=44895fc8d555 noted=44895fc8d555 -->

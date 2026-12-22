@@ -46,13 +46,13 @@ content_hash: 19b814e852a0
 - [`diagGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`adelicToInf_inclX`](../PoincareSeries.lean/45-adelicToInf_inclX.md#frag-28da090a) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`mem_unipotent_of_snd_eq_one`](../BesselFormula.lean/09-mem_unipotent_of_snd_eq_one.md#frag-9d278734) · `src/New/Spanning/Unfolding/BesselFormula.lean`
 - [`simpleRootSum_adelicToInf`](../BesselLevelStructure.lean/13-simpleRootSum_adelicToInf.md#frag-9e7879dc) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`adelicToInf_inclX`](../PoincareSeries.lean/45-adelicToInf_inclX.md#frag-28da090a) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`ratTriangle_eq_sum`](../ReducedPoints.lean/15-ratTriangle_eq_sum.md#frag-90f7226b) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 - [`ratToFin_toBesselH`](../BesselLevelStructure.lean/08-ratToFin_toBesselH.md#frag-2771d4dc) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`finite_classUnipotent_inter_compact`](23-finite_classUnipotent_inter_compact.md#frag-4cb299ef)
 - [`coe_translateByClassReps`](../BesselLevelStructure.lean/10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-ba8c9e30) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`finite_classUnipotent_inter_compact`](23-finite_classUnipotent_inter_compact.md#frag-4cb299ef)
 <!-- /frag:links -->
 
 <a id="frag-240a1b91"></a>

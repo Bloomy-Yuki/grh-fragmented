@@ -52,7 +52,7 @@ content_hash: a37797583c7c
 ## 1 · `New.BesselSystem.IsKernelBound` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=22c202803a60 noted=22c202803a60 -->

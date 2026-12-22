@@ -51,7 +51,7 @@
 | 39 | [`isDiag_of_forall_mem_conjProIwahori`](39-isDiag_of_forall_mem_conjProIwahori.md) | lemma | 818–835 | — | — | ⬜ | *not described yet* |
 | 40 | [`exists_inv_mul_mul_map_eq_diagGL_mul`](40-exists_inv_mul_mul_map_eq_diagGL_mul.md) | lemma | 838–883 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ClassSums.lean](../../../Adelic/Hecke/ClassSums.lean/README.md) · [HermiteForm.lean](../../../General/LinearAlgebra/HermiteForm.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Hecke/ClassSums.lean`](../../../Adelic/Hecke/ClassSums.lean/README.md) · [`src/Lib/General/LinearAlgebra/HermiteForm.lean`](../../../General/LinearAlgebra/HermiteForm.lean/README.md)
 
-**Used by files:** [QuadraticRelation.lean](../QuadraticRelation.lean/README.md) · [HeckeGL.lean](../../../Weil/Unramified/HeckeGL.lean/README.md)
+**Used by files:** [`src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`](../QuadraticRelation.lean/README.md) · [`src/Lib/Weil/Unramified/HeckeGL.lean`](../../../Weil/Unramified/HeckeGL.lean/README.md)
 <!-- /frag:index -->

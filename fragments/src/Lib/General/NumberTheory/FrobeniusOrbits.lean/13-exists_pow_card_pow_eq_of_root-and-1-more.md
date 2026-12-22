@@ -39,13 +39,13 @@ content_hash: 6c05ce1dc048
 - [`aroots_eq_frobenius_orbit`](11-aroots_eq_frobenius_orbit.md#frag-73f2c81c)
 
 **Used by:**
-- [`IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynomial`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/11-IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynom.md#frag-79e698f6) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`greenTau_eq`](../../../LocalGL/Green/TauFunctions.lean/22-greenTau_eq.md#frag-bc4b7e35) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`exists_rankInner_labelChar_eq_finMean`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/05-exists_rankInner_labelChar_eq_finMean.md#frag-e397a6f4) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynomial`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/11-IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynom.md#frag-79e698f6) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`shift_indep_of_distribution`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/10-shift_indep_of_distribution.md#frag-54f07ae0) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`telescoping_mem_principalUnits`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/25-telescoping_mem_principalUnits.md#frag-5971c1f2) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`gaussSum_add_sub_gaussSum_mem_centrePrime_of_nsmul_eq_zero`](../../../Cyclotomic/Stickelberger.lean/14-gaussSum_add_sub_gaussSum_mem_centrePrime_of_nsmul_eq_zero.md#frag-b79fedb1) · `src/Lib/Cyclotomic/Stickelberger.lean`
 - [`exists_galUnitsRep_gaussSum_eq`](../../../Cyclotomic/Stickelberger.lean/05-exists_galUnitsRep_gaussSum_eq.md#frag-ec584a3d) · `src/Lib/Cyclotomic/Stickelberger.lean`
+- [`gaussSum_add_sub_gaussSum_mem_centrePrime_of_nsmul_eq_zero`](../../../Cyclotomic/Stickelberger.lean/14-gaussSum_add_sub_gaussSum_mem_centrePrime_of_nsmul_eq_zero.md#frag-b79fedb1) · `src/Lib/Cyclotomic/Stickelberger.lean`
 <!-- /frag:links -->
 
 <a id="frag-a731bf2c"></a>

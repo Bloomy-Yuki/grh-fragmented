@@ -45,26 +45,26 @@ content_hash: ccb204b30522
 - [`deltaFun_map_mul`](15-deltaFun_map_mul.md#frag-63e52397)
 
 **Used by:**
-- [`classSum_deltaForm`](22-classSum_deltaForm.md#frag-085afd53)
-- [`sum_deltaForm_apply_rep`](18-sum_deltaForm_apply_rep.md#frag-5fb85466)
-- [`lastPathDelta`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/19-lastPathDelta-and-1-more.md#frag-66559ec2) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`Rows.weylNormSq_deltaForm_le`](../PAdicGauge.lean/15-Rows.weylNormSq_deltaForm_le.md#frag-6996225c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`span_isShort_eq_top`](../../../../New/UpperBound/Size/ShortColumns.lean/12-span_isShort_eq_top.md#frag-7037d9ae) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`isShort_deltaForm`](../../../../New/UpperBound/Size/ShortColumns.lean/11-isShort_deltaForm.md#frag-7eb16a07) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`classForm`](../../../../New/OneLift/TestedForms.lean/04-classForm.md#frag-7ef00652) · `src/New/OneLift/TestedForms.lean`
-- [`freeLevelEquiv`](19-freeLevelEquiv.md#frag-88a998f3)
-- [`pointForm_mem_integralForms`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/05-pointForm_mem_integralForms.md#frag-926acee1) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`freeLevelEquiv_symm_apply`](21-freeLevelEquiv_symm_apply.md#frag-9d83ca78)
-- [`padicModel_mem_uniformClosure`](../../../GaloisRep/WeightCongruence.lean/20-padicModel_mem_uniformClosure.md#frag-c5055112) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [`deltaForm_apply`](17-deltaForm_apply.md#frag-f2279614)
+- [`sum_deltaForm_apply_rep`](18-sum_deltaForm_apply_rep.md#frag-5fb85466)
+- [`freeLevelEquiv`](19-freeLevelEquiv.md#frag-88a998f3)
+- [`freeLevelEquiv_symm_apply`](21-freeLevelEquiv_symm_apply.md#frag-9d83ca78)
+- [`classSum_deltaForm`](22-classSum_deltaForm.md#frag-085afd53)
 - [`Rows.weylGauge_deltaForm_le`](../PAdicGauge.lean/14-Rows.weylGauge_deltaForm_le.md#frag-fb71e9ca) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`Rows.weylNormSq_deltaForm_le`](../PAdicGauge.lean/15-Rows.weylNormSq_deltaForm_le.md#frag-6996225c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`padicModel_mem_uniformClosure`](../../../GaloisRep/WeightCongruence.lean/20-padicModel_mem_uniformClosure.md#frag-c5055112) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`lastPathDelta`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/19-lastPathDelta-and-1-more.md#frag-66559ec2) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`pointForm_mem_integralForms`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/05-pointForm_mem_integralForms.md#frag-926acee1) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`classForm`](../../../../New/OneLift/TestedForms.lean/04-classForm.md#frag-7ef00652) · `src/New/OneLift/TestedForms.lean`
+- [`isShort_deltaForm`](../../../../New/UpperBound/Size/ShortColumns.lean/11-isShort_deltaForm.md#frag-7eb16a07) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`span_isShort_eq_top`](../../../../New/UpperBound/Size/ShortColumns.lean/12-span_isShort_eq_top.md#frag-7037d9ae) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-8319cd9d"></a>
 ## 1 · `deltaForm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bffd89ded415 noted=bffd89ded415 -->

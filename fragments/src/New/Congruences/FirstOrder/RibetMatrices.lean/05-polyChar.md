@@ -38,33 +38,33 @@ content_hash: 3ea84a6f206b
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_sum_mul_det_of_mem_fittingIdeal_evalRowAtChar`](46-exists_sum_mul_det_of_mem_fittingIdeal_evalRowAtChar.md#frag-057028a8)
-- [`exists_unit_rows_mem_tiedRows`](45-exists_unit_rows_mem_tiedRows.md#frag-112a39c7)
-- [`polyChar_single`](06-polyChar_single.md#frag-226c908b)
-- [`tie_mem_map_tiedRows`](41-tie_mem_map_tiedRows.md#frag-26877c8f)
-- [`exists_mem_fittingIdeal_character`](42-exists_mem_fittingIdeal_character.md#frag-314c96c9)
-- [`nonempty_characterRows`](47-nonempty_characterRows.md#frag-5d6617f5)
-- [`polyChar_coordRows`](08-coordRows_apply-and-4-more.md#frag-67e729e0)
-- [`mem_map_tiedRows_iff`](40-mem_map_tiedRows_iff.md#frag-6cbae444)
-- [`exists_traceIdeal_multiplier_eq_sum_det`](../RibetLemma.lean/09-exists_traceIdeal_multiplier_eq_sum_det.md#frag-7947bde0) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`det_map_polyChar_tame_rows`](43-det_map_polyChar_tame_rows.md#frag-794968ff)
-- [`CharacterRows.sum_prod_coeff_mul_prod_det_tiedMatrix`](../RibetLemma.lean/12-CharacterRows.sum_prod_coeff_mul_prod_det_tiedMatrix.md#frag-8c347788) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`CharacterRows`](44-CharacterRows.md#frag-913687e8)
-- [`exists_character_projector`](../RibetLemma.lean/10-exists_character_projector.md#frag-9d48b3de) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-a9a0e690) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`exists_mulVec_eq_add_mul_of_mem_tiedRows`](../RibetLemma.lean/04-exists_mulVec_eq_add_mul_of_mem_tiedRows.md#frag-c2a5e825) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`isCharacterCocycle_of_tiedRows`](39-isCharacterCocycle_of_tiedRows.md#frag-c9971387)
-- [`augmentationIdeal`](15-augmentationIdeal.md#frag-d3256818)
 - [`polyAction_eq_reindex`](../RibetLemma.lean/02-polyAction_eq_reindex.md#frag-d50b4124) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`evalRowAtChar_apply`](12-evalRowAtChar_apply.md#frag-e6371a43)
+- [`exists_mulVec_eq_add_mul_of_mem_tiedRows`](../RibetLemma.lean/04-exists_mulVec_eq_add_mul_of_mem_tiedRows.md#frag-c2a5e825) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`exists_traceIdeal_multiplier_eq_sum_det`](../RibetLemma.lean/09-exists_traceIdeal_multiplier_eq_sum_det.md#frag-993bdbf1) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`exists_character_projector`](../RibetLemma.lean/10-exists_character_projector.md#frag-d87123fc) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`CharacterRows.sum_prod_coeff_mul_prod_det_tiedMatrix`](../RibetLemma.lean/12-CharacterRows.sum_prod_coeff_mul_prod_det_tiedMatrix.md#frag-8c347788) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-a9a0e690) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`polyChar_single`](06-polyChar_single.md#frag-226c908b)
+- [`polyChar_coordRows`](08-coordRows_apply-and-4-more.md#frag-67e729e0)
 - [`evalRowAtChar`](11-evalRowAtChar.md#frag-ed5ae5e8)
+- [`evalRowAtChar_apply`](12-evalRowAtChar_apply.md#frag-e6371a43)
+- [`augmentationIdeal`](15-augmentationIdeal.md#frag-d3256818)
+- [`isCharacterCocycle_of_tiedRows`](39-isCharacterCocycle_of_tiedRows.md#frag-c9971387)
+- [`mem_map_tiedRows_iff`](40-mem_map_tiedRows_iff.md#frag-6cbae444)
+- [`tie_mem_map_tiedRows`](41-tie_mem_map_tiedRows.md#frag-a50d6c08)
+- [`exists_mem_fittingIdeal_character`](42-exists_mem_fittingIdeal_character.md#frag-b2194a0c)
+- [`det_map_polyChar_tame_rows`](43-det_map_polyChar_tame_rows.md#frag-794968ff)
+- [`CharacterRows`](44-CharacterRows.md#frag-913687e8)
+- [`exists_unit_rows_mem_tiedRows`](45-exists_unit_rows_mem_tiedRows.md#frag-49b1e084)
+- [`exists_sum_mul_det_of_mem_fittingIdeal_evalRowAtChar`](46-exists_sum_mul_det_of_mem_fittingIdeal_evalRowAtChar.md#frag-057028a8)
+- [`nonempty_characterRows`](47-nonempty_characterRows.md#frag-5d6617f5)
 <!-- /frag:links -->
 
 <a id="frag-d46b4779"></a>
 ## 1 · `polyChar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=971c9317d09b noted=971c9317d09b -->

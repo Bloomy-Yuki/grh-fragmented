@@ -38,15 +38,19 @@ content_hash: 414c63929c9a
 **Depends on:**
 - [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Cyclotomic/OddSha.lean`](../../../../Lib/Cyclotomic/OddSha.lean/README.md)
+- [`src/New/Congruences/FirstOrder/TateTwistCocycles.lean`](../TateTwistCocycles.lean/README.md)
+- [`src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`](../../GaloisRepresentations/RowsAndColumnsFromLabels.lean/README.md)
+- [`src/New/Congruences/LocalLoss/CrystallineDefect.lean`](../../LocalLoss/CrystallineDefect.lean/README.md)
+- [`src/New/Congruences/LocalLoss/LocalLattices.lean`](../../LocalLoss/LocalLattices.lean/README.md)
+- [`src/New/Congruences/LocalLoss/TateDualBound.lean`](../../LocalLoss/TateDualBound.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-d37b09bc"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dcd4bf7e699f noted=dcd4bf7e699f -->
@@ -62,10 +66,7 @@ import New.Congruences.LocalLoss.TateDualBound
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-7728bdda"></a>

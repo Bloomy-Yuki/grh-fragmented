@@ -65,8 +65,8 @@ content_hash: 54f1e26107c4
 
 **Used by:**
 - [`sum_heckePolyCoeff_smul_pairWeil_transposeGL`](16-sum_heckePolyCoeff_smul_pairWeil_transposeGL.md#frag-27baca44)
-- [`sum_heckePolyCoeff_smul_modDatum_eq_modDatum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/09-sum_heckePolyCoeff_smul_modDatum_eq_modDatum.md#frag-4685b799) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 - [`sum_heckePolyCoeff_smul_pairWeil_inv`](17-sum_heckePolyCoeff_smul_pairWeil_inv.md#frag-cc83fba5)
+- [`sum_heckePolyCoeff_smul_modDatum_eq_modDatum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/09-sum_heckePolyCoeff_smul_modDatum_eq_modDatum.md#frag-4685b799) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 <!-- /frag:links -->
 
 <a id="frag-ee88145f"></a>

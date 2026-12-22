@@ -45,15 +45,15 @@ content_hash: 662c1bad7a94
 
 **Used by:**
 - [`norm_vacuumCoeff_cosetRep_one`](16-norm_vacuumCoeff_cosetRep_one.md#frag-4d64ab5f)
-- [`exists_steps_q_mul_norm_finMultiplier_le`](37-exists_steps_q_mul_norm_finMultiplier_le.md#frag-7deea2dd)
 - [`summable_norm_vacuumCoeff_union`](24-summable_norm_vacuumCoeff_union.md#frag-bcdb4766)
+- [`exists_steps_q_mul_norm_finMultiplier_le`](37-exists_steps_q_mul_norm_finMultiplier_le.md#frag-7deea2dd)
 <!-- /frag:links -->
 
 <a id="frag-ac23c6c5"></a>
 ## 1 · `finMultiplier_cosetRep_mk` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fbf12bbd5839 noted=fbf12bbd5839 -->

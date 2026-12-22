@@ -41,23 +41,23 @@ content_hash: e48bacbffce1
 - [`rootPowHom`](../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 
 **Used by:**
-- [`Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_card_dvd`](../../ClassField/LocalDuality/CrystallineDuality.lean/35-Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_.md#frag-0c984b8b) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`Period.exists_div_rootOfUnity`](../../ClassField/LocalDuality/CrystallineDuality.lean/25-Period.exists_div_rootOfUnity.md#frag-18637ba3) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`Pairing.isCupCoboundary_of_eq_coboundary`](../../../New/Congruences/Lifting/CupProductBound.lean/12-Pairing.isCupCoboundary_of_eq_coboundary.md#frag-385038be) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`Period.dual_reduction_equivariant`](../../ClassField/LocalDuality/CrystallineDuality.lean/34-Period.dual_reduction_equivariant.md#frag-4c0bd836) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`Pairing.IsCupCoboundary`](../../ClassField/LocalDuality/CrystallineDuality.lean/07-Pairing.modPairing-and-1-more.md#frag-50fb2e7a) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`Period.exists_dual_reduction`](../../ClassField/LocalDuality/CrystallineDuality.lean/24-Period.exists_dual_reduction.md#frag-6a1ede8d) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`nsmul_zmodPowToUnits`](15-nsmul_zmodPowToUnits.md#frag-94dc992d)
-- [`Period.IsPotentiallyCrystalline.cup_mem_B2_of_jump_pos`](../../ClassField/LocalDuality/CrystallineDuality.lean/29-Period.IsPotentiallyCrystalline.cup_mem_B2_of_jump_pos.md#frag-ac19331f) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Period.exists_dual_reduction`](../../ClassField/LocalDuality/CrystallineDuality.lean/24-Period.exists_dual_reduction.md#frag-841c42be) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Period.exists_div_rootOfUnity`](../../ClassField/LocalDuality/CrystallineDuality.lean/25-Period.exists_div_rootOfUnity.md#frag-c078346d) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`Period.cupModPow`](../../ClassField/LocalDuality/CrystallineDuality.lean/26-Period.cupModPow.md#frag-cfebddf0) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Period.IsPotentiallyCrystalline.cup_mem_B2_of_jump_pos`](../../ClassField/LocalDuality/CrystallineDuality.lean/29-Period.IsPotentiallyCrystalline.cup_mem_B2_of_jump_pos.md#frag-ac19331f) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Period.dual_reduction_equivariant`](../../ClassField/LocalDuality/CrystallineDuality.lean/34-Period.dual_reduction_equivariant.md#frag-4c0bd836) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_card_dvd`](../../ClassField/LocalDuality/CrystallineDuality.lean/35-Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_.md#frag-0c984b8b) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal`](../../ClassField/LocalDuality/CrystallineDuality.lean/36-Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal.md#frag-e6597bd9) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`nsmul_zmodPowToUnits`](15-nsmul_zmodPowToUnits.md#frag-94dc992d)
+- [`Pairing.isCupCoboundary_of_eq_coboundary`](../../../New/Congruences/Lifting/CupProductBound.lean/12-Pairing.isCupCoboundary_of_eq_coboundary.md#frag-385038be) · `src/New/Congruences/Lifting/CupProductBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-be6d2435"></a>
 ## 1 · `zmodPowToUnits` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=36300094a5b6 noted=36300094a5b6 -->

@@ -55,8 +55,8 @@ content_hash: 784ec5bdd962
 - [`omega_mem_finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/53-omega_mem_finitePart.md#frag-657b8325) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
-- [`arrowTensor_finEval`](48-arrowTensor_finEval.md#frag-863badc8)
 - [`exists_zeroTermFin_vacElem_eq_sum`](30-exists_zeroTermFin_vacElem_eq_sum.md#frag-e2755334)
+- [`arrowTensor_finEval`](48-arrowTensor_finEval.md#frag-863badc8)
 <!-- /frag:links -->
 
 <a id="frag-270d3d56"></a>

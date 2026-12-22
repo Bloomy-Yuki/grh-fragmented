@@ -45,8 +45,8 @@ content_hash: ac43e5f41558
 
 **Used by:**
 - [`phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms`](19-phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms.md#frag-564de797)
-- [`smul_mem_ainfLattice_of_frobE_smul_mem`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/12-smul_mem_ainfLattice_of_frobE_smul_mem.md#frag-70f0ed44) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`apply_mem_hodgeFil_of_forall_formsOfType`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/06-apply_mem_hodgeFil_of_forall_formsOfType.md#frag-ce9ee5c5) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`smul_mem_ainfLattice_of_frobE_smul_mem`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/12-smul_mem_ainfLattice_of_frobE_smul_mem.md#frag-70f0ed44) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 <!-- /frag:links -->
 
 <a id="frag-97396090"></a>

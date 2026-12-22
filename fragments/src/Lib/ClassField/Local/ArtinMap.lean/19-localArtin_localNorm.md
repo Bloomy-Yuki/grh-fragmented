@@ -47,7 +47,7 @@ content_hash: c84ad1190172
 ## 1 · `localArtin_localNorm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5acbf7feb021 noted=5acbf7feb021 -->

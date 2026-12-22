@@ -38,16 +38,16 @@ content_hash: 404aea8de403
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`inclHFin_mem_latticeStabilizer_of_supportedOn`](22-inclHFin_mem_latticeStabilizer_of_supportedOn.md#frag-b5e98a0e)
 - [`exists_unitriangular_map_eq`](08-exists_unitriangular_map_eq.md#frag-eb0ff164)
 - [`mem_reducedImage_iff_forall_place`](20-mem_reducedImage_iff_forall_place.md#frag-fc878362)
+- [`inclHFin_mem_latticeStabilizer_of_supportedOn`](22-inclHFin_mem_latticeStabilizer_of_supportedOn.md#frag-b5e98a0e)
 <!-- /frag:links -->
 
 <a id="frag-3acbc795"></a>
 ## 1 · `map_matrix_one_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2cf6b83aba6c noted=2cf6b83aba6c -->

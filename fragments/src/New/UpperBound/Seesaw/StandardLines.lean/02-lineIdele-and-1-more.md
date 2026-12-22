@@ -39,18 +39,18 @@ content_hash: "329300268632"
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`exists_place_generates_of_notMem_latticeMinus`](22-exists_place_generates_of_notMem_latticeMinus.md#frag-04f895d1)
-- [`mem_lattice_iff`](12-mem_lattice_iff.md#frag-1ed38362)
-- [`exists_pole_of_notMem_latticeMinus`](20-exists_pole_of_notMem_latticeMinus.md#frag-5744049e)
-- [`mem_latticePlus_iff`](15-mem_latticePlus_iff.md#frag-6cbd8543)
-- [`gradedLatticeBasis_mulVec_apply_inr`](10-gradedLatticeBasis_mulVec_apply_inr.md#frag-87a690f1)
-- [`mem_latticeMinus_iff`](14-mem_latticeMinus_iff.md#frag-a86a80a3)
+- [`lineIdele_divStar_pow`](04-lineIdele_divStar_pow.md#frag-e69415eb)
 - [`Grading.lineIdele_inv_mul_stringSum_mem_iff`](08-Grading.lineIdele_inv_mul_stringSum_mem_iff.md#frag-c64eb6c7)
-- [`lineIdele_divStar_pow`](04-lineIdele_divStar_pow.md#frag-c90a91c0)
-- [`map_stringMapFin_latticePlus`](19-map_stringMapFin_latticePlus.md#frag-3ae18652)
+- [`gradedLatticeBasis_mulVec_apply_inr`](10-gradedLatticeBasis_mulVec_apply_inr.md#frag-87a690f1)
+- [`mem_lattice_iff`](12-mem_lattice_iff.md#frag-c065abd2)
+- [`mem_latticeMinus_iff`](14-mem_latticeMinus_iff.md#frag-a86a80a3)
+- [`mem_latticePlus_iff`](15-mem_latticePlus_iff.md#frag-6cbd8543)
+- [`exists_pole_of_notMem_latticeMinus`](20-exists_pole_of_notMem_latticeMinus.md#frag-5744049e)
+- [`exists_place_generates_of_notMem_latticeMinus`](22-exists_place_generates_of_notMem_latticeMinus.md#frag-04f895d1)
 - [`powerIdele_eq_mul`, `powerIdele_mul_zpow`](03-powerIdele_eq_mul-and-2-more.md#frag-85b16eb9)
-- [`stringSum_mem_latticePlus_iff`](18-stringSum_mem_latticePlus_iff.md#frag-bfeda86f)
 - [`stringSum_mem_latticeMinus_iff`](17-stringSum_mem_latticeMinus_iff.md#frag-d1d5158b)
+- [`stringSum_mem_latticePlus_iff`](18-stringSum_mem_latticePlus_iff.md#frag-bfeda86f)
+- [`map_stringMapFin_latticePlus`](19-map_stringMapFin_latticePlus.md#frag-3ae18652)
 <!-- /frag:links -->
 
 <a id="frag-c5e94e0b"></a>

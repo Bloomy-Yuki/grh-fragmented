@@ -48,7 +48,7 @@ content_hash: 8b1fa076168c
 ## 1 · `lower_mul_lower` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0857284e4b4a noted=0857284e4b4a -->

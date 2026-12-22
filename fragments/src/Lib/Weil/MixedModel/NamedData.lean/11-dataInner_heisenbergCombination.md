@@ -64,8 +64,8 @@ content_hash: 7c415c8a8451
 - [`dataInner_projOn`](../../Construction/VacuumProjections.lean/22-dataInner_projOn.md#frag-619a7001) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
-- [`dataInner_schrodingerOp`](15-dataInner_schrodingerOp.md#frag-3f80dab7)
 - [`schrodingerOp_schrodingerCombination`](12-schrodingerOp_schrodingerCombination.md#frag-cab359ef)
+- [`dataInner_schrodingerOp`](15-dataInner_schrodingerOp.md#frag-3f80dab7)
 <!-- /frag:links -->
 
 <a id="frag-d138295a"></a>

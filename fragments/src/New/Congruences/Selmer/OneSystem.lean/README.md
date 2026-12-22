@@ -35,7 +35,7 @@
 | 23 | [`exists_isLeast_length_selmerAtPoint`](23-exists_isLeast_length_selmerAtPoint.md) | theorem | 469–486 | — | — | ⬜ | *not described yet* |
 | 24 | [`exists_sharp_polynomial`](24-exists_sharp_polynomial.md) | theorem | 489–509 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SharpMinors.lean](../../../../Lib/General/Algebra/SharpMinors.lean/README.md) · [SelmerData.lean](../SelmerData.lean/README.md)
+**Uses files:** [`src/Lib/General/Algebra/SharpMinors.lean`](../../../../Lib/General/Algebra/SharpMinors.lean/README.md) · [`src/New/Congruences/Selmer/SelmerData.lean`](../SelmerData.lean/README.md)
 
-**Used by files:** [Descent.lean](../Descent.lean/README.md) · [StickelbergerLine.lean](../StickelbergerLine.lean/README.md) · [Untied.lean](../Untied.lean/README.md)
+**Used by files:** [`src/New/Congruences/Selmer/Descent.lean`](../Descent.lean/README.md) · [`src/New/Congruences/Selmer/StickelbergerLine.lean`](../StickelbergerLine.lean/README.md) · [`src/New/Congruences/Selmer/Untied.lean`](../Untied.lean/README.md)
 <!-- /frag:index -->

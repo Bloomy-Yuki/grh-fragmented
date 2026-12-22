@@ -43,21 +43,21 @@ content_hash: 2fef6e1c86e7
 - [`_root_.New.Filling.leadingMinor_frameGram_besselU_mul`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/37-_root_.New.Filling.leadingMinor_frameGram_besselU_mul.md#frag-e0c8a09c) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`linkSecondMoment_le_of_le_meetNorm`](../../RemainingTerms/Sum.lean/24-linkSecondMoment_le_of_le_meetNorm.md#frag-257a9e08) · `src/New/Spanning/RemainingTerms/Sum.lean`
-- [`enorm_amplitudeSum_le_orbitBound`](../../RemainingTerms/Size.lean/20-enorm_amplitudeSum_le_orbitBound.md#frag-2bb56b08) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`New.norm_le_of_besselLength_gramSection_mul_le`](../../Bessel/OpenCellBound.lean/07-New.norm_le_of_besselLength_gramSection_mul_le.md#frag-3f8dc5ed) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`mem_termsOfLink_bigCell`](../../MainTerm/GlobalToLocal.lean/15-mem_termsOfLink_bigCell.md#frag-f35ee860) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`exists_amplitudeSum_eq_sum_cosetAmplitude`](../../MainTerm/GlobalToLocal.lean/16-exists_amplitudeSum_eq_sum_cosetAmplitude.md#frag-f17ceeb3) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`enorm_amplitudeSum_le_orbitBound`](../../RemainingTerms/Size.lean/20-enorm_amplitudeSum_le_orbitBound.md#frag-2bb56b08) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`IsStable.inter_piece`](../../RemainingTerms/Sum.lean/18-IsStable.inter_piece.md#frag-4c545e61) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`linkSecondMoment_le_of_le_meetNorm`](../../RemainingTerms/Sum.lean/24-linkSecondMoment_le_of_le_meetNorm.md#frag-257a9e08) · `src/New/Spanning/RemainingTerms/Sum.lean`
 - [`Filling.isStable_hasCellRank`](13-Filling.isStable_hasCellRank.md#frag-75548864)
 - [`isStable_remainingTerms`](../TermStructure.lean/56-mem_remainingTerms_iff-and-2-more.md#frag-da45cbe6) · `src/New/Spanning/Unfolding/TermStructure.lean`
-- [`exists_amplitudeSum_eq_sum_cosetAmplitude`](../../MainTerm/GlobalToLocal.lean/16-exists_amplitudeSum_eq_sum_cosetAmplitude.md#frag-f17ceeb3) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`mem_termsOfLink_bigCell`](../../MainTerm/GlobalToLocal.lean/15-mem_termsOfLink_bigCell.md#frag-f35ee860) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 <!-- /frag:links -->
 
 <a id="frag-d60cdac2"></a>
 ## 1 · `Filling.frameDisc_frameGram_inv_mul_mul_of_mem_besselU` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f643607214e2 noted=f643607214e2 -->

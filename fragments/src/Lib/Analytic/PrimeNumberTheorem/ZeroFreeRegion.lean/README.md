@@ -18,7 +18,7 @@
 | 6 | [`norm_logDeriv_entireL_le`](06-norm_logDeriv_entireL_le.md) | lemma | 167–202 | — | — | ⬜ | *not described yet* |
 | 7 | [`eventually_norm_logDeriv_entireL_le`](07-eventually_norm_logDeriv_entireL_le.md) | theorem | 205–217 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LFunctionGrowth.lean](../LFunctionGrowth.lean/README.md)
+**Uses files:** [`src/Lib/Analytic/PrimeNumberTheorem/LFunctionGrowth.lean`](../LFunctionGrowth.lean/README.md)
 
-**Used by files:** [Primes.lean](../../Primes.lean/README.md) · [PrimeNumberTheorem.lean](../../../../New/Reduction/Zeros/PrimeNumberTheorem.lean/README.md)
+**Used by files:** [`src/Lib/Analytic/Primes.lean`](../../Primes.lean/README.md) · [`src/New/Reduction/Zeros/PrimeNumberTheorem.lean`](../../../../New/Reduction/Zeros/PrimeNumberTheorem.lean/README.md)
 <!-- /frag:index -->

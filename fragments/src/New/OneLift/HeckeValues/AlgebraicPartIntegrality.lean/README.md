@@ -27,7 +27,7 @@
 | 15 | [`mul_kernelPairing_mem_embValRing`](15-mul_kernelPairing_mem_embValRing.md) | lemma | 363–383 | — | — | ⬜ | *not described yet* |
 | 16 | [`isIntegralMeasure_integralAlgebraicPart`](16-isIntegralMeasure_integralAlgebraicPart.md) | lemma | 386–422 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FirstFactors.lean](../../ComparisonOperator/FirstFactors.lean/README.md) · [ChainValuation.lean](../../../UpperBound/Divisibility/ChainValuation.lean/README.md)
+**Uses files:** [`src/New/OneLift/ComparisonOperator/FirstFactors.lean`](../../ComparisonOperator/FirstFactors.lean/README.md) · [`src/New/UpperBound/Divisibility/ChainValuation.lean`](../../../UpperBound/Divisibility/ChainValuation.lean/README.md)
 
-**Used by files:** [ClassSums.lean](../../../Congruences/Selmer/ClassSums.lean/README.md) · [AlgebraicPartSize.lean](../AlgebraicPartSize.lean/README.md)
+**Used by files:** [`src/New/Congruences/Selmer/ClassSums.lean`](../../../Congruences/Selmer/ClassSums.lean/README.md) · [`src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`](../AlgebraicPartSize.lean/README.md)
 <!-- /frag:index -->

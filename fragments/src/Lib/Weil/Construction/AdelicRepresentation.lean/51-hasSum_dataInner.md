@@ -43,15 +43,15 @@ content_hash: 34fe19a62c67
 - [`theta_eq_rawTheta`](43-theta_eq_rawTheta.md#frag-47b02952)
 
 **Used by:**
-- [`New.Parameters.norm_omega_vac_le`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/14-New.Parameters.norm_omega_vac_le.md#frag-0c8ae358) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`exists_norm_modKernel_sub_fockInner_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/12-exists_norm_modKernel_sub_fockInner_le.md#frag-929f4556) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`New.Parameters.norm_omega_vac_le`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/14-New.Parameters.norm_omega_vac_le.md#frag-0c8ae358) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-8af38050"></a>
 ## 1 · `hasSum_dataInner` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dc97ef5f976e noted=dc97ef5f976e -->

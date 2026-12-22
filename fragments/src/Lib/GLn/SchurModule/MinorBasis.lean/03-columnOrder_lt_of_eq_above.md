@@ -39,16 +39,16 @@ content_hash: 517e339e307e
 - [`columnOrder`](02-columnOrder.md#frag-6cf4e744)
 
 **Used by:**
-- [`HasLeadingTerm.leadingCoeff_mem_nabla`](20-HasLeadingTerm.leadingCoeff_mem_nabla.md#frag-324e3d3b)
-- [`columnOrder_lt_of_forall_add_ite_eq`](18-columnOrder_lt_of_forall_add_ite_eq.md#frag-78c7a87d)
 - [`hasLeadingTerm_rowExpansion_minor_border`](13-hasLeadingTerm_rowExpansion_minor_border.md#frag-baa0831b)
+- [`columnOrder_lt_of_forall_add_ite_eq`](18-columnOrder_lt_of_forall_add_ite_eq.md#frag-78c7a87d)
+- [`HasLeadingTerm.leadingCoeff_mem_nabla`](20-HasLeadingTerm.leadingCoeff_mem_nabla.md#frag-324e3d3b)
 <!-- /frag:links -->
 
 <a id="frag-34dc2a69"></a>
 ## 1 · `columnOrder_lt_of_eq_above` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe168d11be42 noted=fe168d11be42 -->

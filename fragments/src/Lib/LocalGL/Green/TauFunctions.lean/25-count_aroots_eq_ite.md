@@ -45,7 +45,7 @@ content_hash: 44559e31c544
 ## 1 · `count_aroots_eq_ite` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=69628163ed4a noted=69628163ed4a -->

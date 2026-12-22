@@ -50,7 +50,7 @@ content_hash: 1ac1f9426864
 ## 1 · `logMinorRemainder_scaleCross_neg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=812954c400a0 noted=812954c400a0 -->

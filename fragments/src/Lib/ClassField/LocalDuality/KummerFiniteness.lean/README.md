@@ -21,7 +21,7 @@
 | 9 | [Short theorems: `finite_ker_natCast_Z1_unitsModule`, `card_ker_natCast_Z1_unitsModule`](09-finite_ker_natCast_Z1_unitsModule-and-1-more.md) | theorems | 344–359 | — | — | ⬜ | *not described yet* |
 | 10 | [`finite_Z1`](10-finite_Z1.md) | lemma | 362–408 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [KummerCyclicClasses.lean](../../GaloisCohomology/KummerCyclicClasses.lean/README.md) · [TateIndexFormula.lean](../../GaloisCohomology/TateIndexFormula.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`](../../GaloisCohomology/KummerCyclicClasses.lean/README.md) · [`src/Lib/ClassField/GaloisCohomology/TateIndexFormula.lean`](../../GaloisCohomology/TateIndexFormula.lean/README.md)
 
-**Used by files:** [InvariantMap.lean](../../Local/InvariantMap.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/Local/InvariantMap.lean`](../../Local/InvariantMap.lean/README.md)
 <!-- /frag:index -->

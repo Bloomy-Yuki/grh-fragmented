@@ -51,7 +51,7 @@ content_hash: b96134f899eb
 ## 1 · `TestCohomology.mayer_vietoris_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=58e77600a440 noted=58e77600a440 -->

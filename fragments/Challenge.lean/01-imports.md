@@ -35,16 +35,15 @@ content_hash: d81cf56d635d
 <!-- frag:links -->
 **Source:** [`Challenge.lean` L2–2](../../Challenge.lean#L2-L2) · **File overview:** [Challenge.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Statements.lean`](../src/Statements.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-8e3fb504"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ec2c96090a9c noted=ec2c96090a9c -->
@@ -55,10 +54,7 @@ import Statements
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <!-- frag:nav -->

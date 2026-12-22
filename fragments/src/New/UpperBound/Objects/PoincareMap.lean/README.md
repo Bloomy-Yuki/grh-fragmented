@@ -27,7 +27,7 @@
 | 15 | [Short theorems: `inner_poincareAt`, `poincareAt_smul`](15-inner_poincareAt-and-1-more.md) | theorems | 212–231 | — | — | ⬜ | *not described yet* |
 | 16 | [`integral_mul_poincareAt`](16-integral_mul_poincareAt.md) | theorem | 234–282 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [EdgePairEvaluation.lean](../../Seesaw/EdgePairEvaluation.lean/README.md)
+**Uses files:** [`src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`](../../Seesaw/EdgePairEvaluation.lean/README.md)
 
-**Used by files:** [SeriesPeriod.lean](../../../Spanning/Unfolding/SeriesPeriod.lean/README.md) · [SeesawIdentity.lean](../../Seesaw/SeesawIdentity.lean/README.md)
+**Used by files:** [`src/New/Spanning/Unfolding/SeriesPeriod.lean`](../../../Spanning/Unfolding/SeriesPeriod.lean/README.md) · [`src/New/UpperBound/Seesaw/SeesawIdentity.lean`](../../Seesaw/SeesawIdentity.lean/README.md)
 <!-- /frag:index -->

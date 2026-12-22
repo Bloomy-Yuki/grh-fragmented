@@ -68,9 +68,9 @@ content_hash: 4e28ff02d145
 - [`pairWeil_modDatum_single`](../../../../Lib/Weil/Seesaw.lean/03-pairWeil_modDatum_single.md#frag-79baf6de) · `src/Lib/Weil/Seesaw.lean`
 
 **Used by:**
-- [`liftWeilFin_pointDatumY`](../../Seesaw/UnfoldingStages.lean/27-liftWeilFin_pointDatumY.md#frag-6f41027c) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`twistedPairWeil_datumY_of_mem_levelY`](../../Seesaw/SeesawIdentity.lean/08-twistedPairWeil_datumY_of_mem_levelY.md#frag-75468f77) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`formRep_liftY`](../RowChain.lean/17-formRep_liftY.md#frag-e2c28cb8) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`twistedPairWeil_datumY_of_mem_levelY`](../../Seesaw/SeesawIdentity.lean/08-twistedPairWeil_datumY_of_mem_levelY.md#frag-75468f77) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`liftWeilFin_pointDatumY`](../../Seesaw/UnfoldingStages.lean/27-liftWeilFin_pointDatumY.md#frag-6f41027c) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-36019bf1"></a>

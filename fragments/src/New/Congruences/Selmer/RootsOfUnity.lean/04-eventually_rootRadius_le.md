@@ -47,7 +47,7 @@ content_hash: bd3990348bc4
 ## 1 · `eventually_rootRadius_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c31c0c9be0ef noted=c31c0c9be0ef -->

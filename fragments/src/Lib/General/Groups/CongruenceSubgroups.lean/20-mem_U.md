@@ -39,60 +39,60 @@ content_hash: 4f4894b2c78d
 - [`U`](19-U-and-1-more.md#frag-99293d36)
 
 **Used by:**
-- [`hasDerivAt_curve`](../../../DiscreteSeries/FlenstedJensen/RightDerivatives.lean/16-hasDerivAt_curve.md#frag-060c0a0d) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
-- [`gramForm_conjWeylRep`](../../../GLn/SchurModule/SchurNorm.lean/13-gramForm_conjWeylRep.md#frag-064d2887) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
-- [`form_mulVec_mulVec`, `form_mul_inv_eq`](22-form_mul_inv_eq-and-4-more.md#frag-0b32633e)
-- [`U_one_mem_unitaryGroup`](32-U_one_mem_unitaryGroup.md#frag-0de8ce34)
 - [`frameClass_eq_iff_mem_orbit`](../../../Adelic/TraceFormula/OrbitalUnfolding.lean/07-frameClass_eq_iff_mem_orbit.md#frag-130830f8) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`conjTranspose_blockDiagPart_mul_blockDiagPart`](../../../../New/Appendix/DiscreteSeries/Localization.lean/29-conjTranspose_blockDiagPart_mul_blockDiagPart.md#frag-158d5851) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`realFrameGram_eq_inner`](../../../../New/Spanning/Bessel/Basic.lean/18-realFrameGram_eq_inner.md#frag-1bc2b6ce) · `src/New/Spanning/Bessel/Basic.lean`
-- [`conjTranspose_mul_signMatrix_mul_curve`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/38-conjTranspose_mul_signMatrix_mul_curve.md#frag-1fd1a209) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`mem_maxCompactU`](../../../DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/06-mem_maxCompactU.md#frag-2357a903) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
-- [`toBesselH`](../../../DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
-- [`eq_one_of_reduceAt_eq_one`](../../../Shimura/HeckeTower/HeckeData.lean/51-eq_one_of_reduceAt_eq_one.md#frag-2c6ac158) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`U.mem_range_sum_right`](../../../Adelic/Unitary/RationalPoints.lean/03-U.mem_range_sum_right.md#frag-33f2835f) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
-- [`U.sum`, `U.reindex`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-34418871) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
-- [`sum_norm_sq_conePoint`](../../../../New/Determinant/Exchange/ConeImage.lean/08-sum_norm_sq_conePoint.md#frag-34c2c350) · `src/New/Determinant/Exchange/ConeImage.lean`
-- [`toFibers_surjective`](../../../../New/Spanning/Frames/FixedLines.lean/22-toFibers_surjective.md#frag-3d1a50c7) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`isEllipticSimilitude_of_norm_eq_one`](../../../Adelic/TraceFormula/TraceComparison.lean/06-isEllipticSimilitude_of_norm_eq_one.md#frag-6cb413c1) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`exists_ratEmbed_eq_diagTorus`](../../../Adelic/TraceFormula/TraceComparison.lean/08-exists_ratEmbed_eq_diagTorus.md#frag-987b8908) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`map_embFin_centralizer_le`](../../../Adelic/TraceFormula/TraceComparison.lean/09-map_embFin_centralizer_le.md#frag-41b994f3) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`exists_isIntegralOff_toPlaces_eq`](../../../../New/Spanning/MainTerm/FillingLevel.lean/10-exists_isIntegralOff_toPlaces_eq.md#frag-47cee502) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`U.sum`, `U.reindex`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-34418871) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`U.mem_range_sum_left`](../../../Adelic/Unitary/RationalPoints.lean/02-U.mem_range_sum_left.md#frag-c6921bda) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
+- [`U.mem_range_sum_right`](../../../Adelic/Unitary/RationalPoints.lean/03-U.mem_range_sum_right.md#frag-33f2835f) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
+- [`New.mem_maxCompact_iff_isOrthoIntegral_adeleMatrix`](../../../Adelic/Witt/IwasawaDecomposition.lean/04-New.mem_maxCompact_iff_isOrthoIntegral_adeleMatrix.md#frag-dd0d52dc) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [`exists_unitary_mul_eq_of_isotropic`](../../../Adelic/Witt/IwasawaDecomposition.lean/20-exists_unitary_mul_eq_of_isotropic.md#frag-bc7000a6) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [`toBesselH`](../../../DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`exists_eq_toBesselH`](../../../DiscreteSeries/Bessel/Basic.lean/04-exists_eq_toBesselH.md#frag-63106655) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`sign_mul_orbital_eq_integral_weightMinors_div`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/10-sign_mul_orbital_eq_integral_weightMinors_div.md#frag-48065dd3) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`abs_det_logDerivU_unitary_factor`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/14-abs_det_logDerivU_unitary_factor.md#frag-9b6aff3c) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
 - [`mem_openOrbit_one`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/16-mem_openOrbit_one.md#frag-4c2aad12) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`signBlocksHom`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/31-signBlocksHom.md#frag-72b05e5d) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`hasDerivAt_curve`](../../../DiscreteSeries/FlenstedJensen/RightDerivatives.lean/16-hasDerivAt_curve.md#frag-060c0a0d) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
+- [`conjTranspose_mul_signMatrix_mul_curve`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/38-conjTranspose_mul_signMatrix_mul_curve.md#frag-1fd1a209) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`conjTranspose_logDerivU`](../../../DiscreteSeries/Haar/CayleyChart.lean/08-conjTranspose_logDerivU.md#frag-9bcb3499) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
+- [`logDerivU_cayleyChart`](../../../DiscreteSeries/Haar/CayleyChart.lean/20-logDerivU_cayleyChart.md#frag-e0befed4) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 - [`instance : (volume (α`](../../../DiscreteSeries/Haar/GramPolar.lean/02-instance-volume.md#frag-4d50a2d5) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`HasGramDensity.lintegral_conjTranspose_mulVec`](../../../DiscreteSeries/Haar/TotalMass.lean/09-HasGramDensity.lintegral_conjTranspose_mulVec.md#frag-4dc4cf99) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
-- [`map_commonPart_le`](../../../../New/Spanning/RemainingTerms/Gain.lean/24-map_commonPart_le.md#frag-5f371e8d) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`U.cutAt`](../../LinearAlgebra/IntegralLattices.lean/10-U.cutAt.md#frag-614776c1) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
-- [`exists_eq_toBesselH`](../../../DiscreteSeries/Bessel/Basic.lean/04-exists_eq_toBesselH.md#frag-63106655) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
-- [`det`](26-det.md#frag-6650319c)
+- [`mem_maxCompactU`](../../../DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/06-mem_maxCompactU.md#frag-2357a903) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
+- [`gramForm_conjWeylRep`](../../../GLn/SchurModule/SchurNorm.lean/13-gramForm_conjWeylRep.md#frag-064d2887) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
+- [`form_mul_inv_eq`, `form_mulVec_mulVec`](22-form_mul_inv_eq-and-4-more.md#frag-79991397)
 - [`map`](23-of-and-1-more.md#frag-6c118214)
-- [`isEllipticSimilitude_of_norm_eq_one`](../../../Adelic/TraceFormula/TraceComparison.lean/06-isEllipticSimilitude_of_norm_eq_one.md#frag-6cb413c1) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`realMultiplier_mul_integral_eq_one`](../../../Weil/Fock/Basic.lean/20-realMultiplier_mul_integral_eq_one.md#frag-6fb48806) · `src/Lib/Weil/Fock/Basic.lean`
-- [`tsum_discriminant_inv_le_of_out_eq`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/10-tsum_discriminant_inv_le_of_out_eq.md#frag-6fde447d) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
-- [`signBlocksHom`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/31-signBlocksHom.md#frag-72b05e5d) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`isometrySplitting`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/13-isometrySplitting.md#frag-8e884832) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`exists_ratEmbed_eq_diagTorus`](../../../Adelic/TraceFormula/TraceComparison.lean/08-exists_ratEmbed_eq_diagTorus.md#frag-987b8908) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`abs_det_logDerivU_unitary_factor`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/14-abs_det_logDerivU_unitary_factor.md#frag-9b6aff3c) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`conjTranspose_logDerivU`](../../../DiscreteSeries/Haar/CayleyChart.lean/08-conjTranspose_logDerivU.md#frag-9bcb3499) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
-- [`gram_framePair`](../../../../New/Spanning/Bessel/Basic.lean/46-gram_framePair.md#frag-a80c5f21) · `src/New/Spanning/Bessel/Basic.lean`
-- [`New.exists_polar`](../../LinearAlgebra/PolarDecomposition.lean/05-New.exists_polar.md#frag-b6626102) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
-- [`submoduleIndex_pairLattice_dvd_torsionIndex`](../../../../New/Spanning/RemainingTerms/Gain.lean/26-submoduleIndex_pairLattice_dvd_torsionIndex.md#frag-b8aefef5) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`one_le_sublatticeDiscriminant_unimodular`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/19-one_le_sublatticeDiscriminant_unimodular.md#frag-b9f49b31) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
-- [`exists_unitary_mul_eq_of_isotropic`](../../../Adelic/Witt/IwasawaDecomposition.lean/20-exists_unitary_mul_eq_of_isotropic.md#frag-bc7000a6) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
-- [`norm_onBlock_gram_sub_one_le`](../../../../New/Appendix/DiscreteSeries/Localization.lean/12-norm_onBlock_gram_sub_one_le.md#frag-bf1324a8) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`U.mem_range_sum_left`](../../../Adelic/Unitary/RationalPoints.lean/02-U.mem_range_sum_left.md#frag-c6921bda) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
-- [`New.Exchange.exists_torus_mul_rational_fixes`](../../../SiegelWeil/Formula/StrongApproximation.lean/03-New.Exchange.exists_torus_mul_rational_fixes.md#frag-d58c81f7) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
-- [`mul_star_dotProduct_eq_last_frameProducts`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/04-mul_star_dotProduct_eq_last_frameProducts.md#frag-d676f507) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`New.mem_maxCompact_iff_isOrthoIntegral_adeleMatrix`](../../../Adelic/Witt/IwasawaDecomposition.lean/04-New.mem_maxCompact_iff_isOrthoIntegral_adeleMatrix.md#frag-dd0d52dc) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
-- [`logDerivU_cayleyChart`](../../../DiscreteSeries/Haar/CayleyChart.lean/20-logDerivU_cayleyChart.md#frag-e0befed4) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 - [`mem_range_map`](24-mem_range_map.md#frag-ed64a114)
+- [`det`](26-det.md#frag-6650319c)
+- [`U_one_mem_unitaryGroup`](32-U_one_mem_unitaryGroup.md#frag-0de8ce34)
+- [`U.cutAt`](../../LinearAlgebra/IntegralLattices.lean/10-U.cutAt.md#frag-614776c1) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`New.exists_polar`](../../LinearAlgebra/PolarDecomposition.lean/05-New.exists_polar.md#frag-b6626102) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
+- [`eq_one_of_reduceAt_eq_one`](../../../Shimura/HeckeTower/HeckeData.lean/51-eq_one_of_reduceAt_eq_one.md#frag-2c6ac158) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`isometrySplitting`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/13-isometrySplitting.md#frag-8e884832) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`New.Exchange.exists_torus_mul_rational_fixes`](../../../SiegelWeil/Formula/StrongApproximation.lean/03-New.Exchange.exists_torus_mul_rational_fixes.md#frag-d58c81f7) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
+- [`realMultiplier_mul_integral_eq_one`](../../../Weil/Fock/Basic.lean/20-realMultiplier_mul_integral_eq_one.md#frag-6fb48806) · `src/Lib/Weil/Fock/Basic.lean`
+- [`norm_onBlock_gram_sub_one_le`](../../../../New/Appendix/DiscreteSeries/Localization.lean/12-norm_onBlock_gram_sub_one_le.md#frag-bf1324a8) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`conjTranspose_blockDiagPart_mul_blockDiagPart`](../../../../New/Appendix/DiscreteSeries/Localization.lean/29-conjTranspose_blockDiagPart_mul_blockDiagPart.md#frag-158d5851) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`sum_norm_sq_conePoint`](../../../../New/Determinant/Exchange/ConeImage.lean/08-sum_norm_sq_conePoint.md#frag-34c2c350) · `src/New/Determinant/Exchange/ConeImage.lean`
 - [`exists_hasPosMellinTransform_mulVec_eq_smul`](../../../../New/Determinant/Exchange/ConeImage.lean/14-exists_hasPosMellinTransform_mulVec_eq_smul.md#frag-f3d4c8da) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`realFrameGram_eq_inner`](../../../../New/Spanning/Bessel/Basic.lean/18-realFrameGram_eq_inner.md#frag-1bc2b6ce) · `src/New/Spanning/Bessel/Basic.lean`
+- [`gram_framePair`](../../../../New/Spanning/Bessel/Basic.lean/46-gram_framePair.md#frag-a80c5f21) · `src/New/Spanning/Bessel/Basic.lean`
+- [`toFibers_surjective`](../../../../New/Spanning/Frames/FixedLines.lean/22-toFibers_surjective.md#frag-3d1a50c7) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`exists_isIntegralOff_toPlaces_eq`](../../../../New/Spanning/MainTerm/FillingLevel.lean/10-exists_isIntegralOff_toPlaces_eq.md#frag-47cee502) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`mul_star_dotProduct_eq_last_frameProducts`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/04-mul_star_dotProduct_eq_last_frameProducts.md#frag-d676f507) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`map_commonPart_le`](../../../../New/Spanning/RemainingTerms/Gain.lean/24-map_commonPart_le.md#frag-5f371e8d) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`submoduleIndex_pairLattice_dvd_torsionIndex`](../../../../New/Spanning/RemainingTerms/Gain.lean/26-submoduleIndex_pairLattice_dvd_torsionIndex.md#frag-b8aefef5) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`tsum_discriminant_inv_le_of_out_eq`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/10-tsum_discriminant_inv_le_of_out_eq.md#frag-6fde447d) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
+- [`one_le_sublatticeDiscriminant_unimodular`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/19-one_le_sublatticeDiscriminant_unimodular.md#frag-b9f49b31) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 <!-- /frag:links -->
 
 <a id="frag-a5e5dfa5"></a>
 ## 1 · `mem_U` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3950cec1738e noted=3950cec1738e -->

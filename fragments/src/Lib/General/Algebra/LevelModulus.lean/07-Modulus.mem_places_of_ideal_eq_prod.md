@@ -48,7 +48,7 @@ content_hash: adaee1a5e4be
 ## 1 · `Modulus.mem_places_of_ideal_eq_prod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6e80863914ac noted=6e80863914ac -->

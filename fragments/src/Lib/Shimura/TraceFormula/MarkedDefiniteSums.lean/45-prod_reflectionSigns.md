@@ -46,7 +46,7 @@ content_hash: d99a0d2e9a8b
 ## 1 · `prod_reflectionSigns` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=815980207f47 noted=815980207f47 -->

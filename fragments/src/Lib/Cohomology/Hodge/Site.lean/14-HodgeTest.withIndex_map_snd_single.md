@@ -48,7 +48,7 @@ content_hash: c7e42ae002d6
 ## 1 · `HodgeTest.withIndex_map_snd_single` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ea6e356b0c7c noted=ea6e356b0c7c -->

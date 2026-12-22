@@ -57,7 +57,7 @@ content_hash: 4729c1023c39
 ## 1 · `New.Selmer.subset_Icc_of_jump_eq_single` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=afdfcfc59c47 noted=afdfcfc59c47 -->

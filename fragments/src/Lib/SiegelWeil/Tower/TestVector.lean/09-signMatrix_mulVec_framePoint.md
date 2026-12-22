@@ -52,7 +52,7 @@ content_hash: 10e3a36bf3b2
 ## 1 · `signMatrix_mulVec_framePoint` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=daf45873a7aa noted=daf45873a7aa -->

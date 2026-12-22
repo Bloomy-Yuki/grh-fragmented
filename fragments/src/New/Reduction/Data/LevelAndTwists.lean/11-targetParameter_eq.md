@@ -44,27 +44,27 @@ $$\text{entry}_i=\frac{\Delta}{2}-\kappa_{\,i+2-k}.$$
 - [`liftWeight`, `shiftedWeight`](../AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`New.Data.exists_isSteep`](../../../Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/03-New.Data.exists_isSteep.md#frag-1ac43a8c) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
-- [`targetParameter_sub_mem_Icc`](../../../Spanning/Unfolding/FillingAdmissible.lean/10-targetParameter_sub_mem_Icc.md#frag-1c8ad671) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`targetParameter_sub_one_add`](../../../UpperBound/Objects/Parameters.lean/20-sum_ite_lt_sub_two_mul-and-3-more.md#frag-25a8f06b) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`targetParameter_k_sub_one_add`](../../../UpperBound/Objects/Weights.lean/21-two_mul_targetParameter_of_lt-and-1-more.md#frag-2d221c16) · `src/New/UpperBound/Objects/Weights.lean`
-- [`card_detIndex_eq_sum`](../../../OneLift/ComparisonOperator/LineCoordinates.lean/18-card_detIndex_eq_sum.md#frag-35f57a51) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`New.Data.card_detIndex_add_firstFactorCharExp`](../../../OneLift/ComparisonOperator/ExchangeData.lean/13-New.Data.card_detIndex_add_firstFactorCharExp.md#frag-3d22a701) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
-- [`colsMinus_le`](../../../OneLift/ComparisonOperator/GluingMaps.lean/34-colsMinus_le-and-1-more.md#frag-3e96fdd0) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`abs_conjHolomorphicWeight_le`](../../../OneLift/ComparisonOperator/ExchangeData.lean/23-abs_conjHolomorphicWeight_le.md#frag-48885956) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
-- [`targetParameter_add_liftWeight_le_neg_halfGap`](../../../UpperBound/Objects/Parameters.lean/28-targetParameter_add_liftWeight_le_neg_halfGap.md#frag-526e3d2f) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`hasWeightNormSqLeIf_stackedDetProd`](../../../OneLift/ComparisonOperator/LineCoordinates.lean/23-hasWeightNormSqLeIf_stackedDetProd.md#frag-582fe4ae) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`log_filling_besselDegree_mem_Icc`](../../../Spanning/Unfolding/FillingAdmissible.lean/12-log_filling_besselDegree_mem_Icc.md#frag-673e66e9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`three_mul_halfGap_le_abs_targetParameter_add_liftWeight`](../../../UpperBound/Objects/Parameters.lean/36-three_mul_halfGap_le_abs_targetParameter_add_liftWeight.md#frag-6a641974) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`sum_ite_targetParameter_sub_sum_ite_mem_Icc`](../../../UpperBound/Objects/Parameters.lean/21-sum_ite_targetParameter_sub_sum_ite_mem_Icc.md#frag-6cc0e63b) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`New.Data.abs_targetParameter_sub_lowestKType_le_and_eq`](../../../Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/02-New.Data.abs_targetParameter_sub_lowestKType_le_and_eq.md#frag-7281c452) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
-- [`halfGap_le_targetParameter_add_liftWeight`](../../../UpperBound/Objects/Parameters.lean/27-halfGap_le_targetParameter_add_liftWeight.md#frag-893d032f) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`abs_descentPair_weight_add_liftWeight_le`](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/03-abs_descentPair_weight_add_liftWeight_le.md#frag-a4b9c530) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`targetParameter_strictAnti`, `two_mul_targetParameter_le`](../../../UpperBound/Objects/Parameters.lean/26-targetParameter_strictAnti-and-3-more.md#frag-b63a552b) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`filling_besselDegree_eq_exp_sum`](../../../Spanning/Unfolding/FillingAdmissible.lean/11-filling_besselDegree_eq_exp_sum.md#frag-d050e1f6) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`gap_le_abs_targetParameter_sub`](../../../UpperBound/Objects/Parameters.lean/35-gap_le_abs_targetParameter_sub.md#frag-d2aeebd2) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`hasWeightNormSqLeIf_stackedDet`](../../../OneLift/ComparisonOperator/LineCoordinates.lean/22-hasWeightNormSqLeIf_stackedDet.md#frag-d44b5488) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`le_natAbs_descentPair_jump_and_le`](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/04-le_natAbs_descentPair_jump_and_le.md#frag-de3932f3) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`New.Data.abs_targetParameter_sub_lowestKType_le_and_eq`](../../../Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/02-New.Data.abs_targetParameter_sub_lowestKType_le_and_eq.md#frag-7281c452) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
+- [`New.Data.exists_isSteep`](../../../Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/03-New.Data.exists_isSteep.md#frag-1ac43a8c) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
+- [`New.Data.card_detIndex_add_firstFactorCharExp`](../../../OneLift/ComparisonOperator/ExchangeData.lean/13-New.Data.card_detIndex_add_firstFactorCharExp.md#frag-3d22a701) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`abs_conjHolomorphicWeight_le`](../../../OneLift/ComparisonOperator/ExchangeData.lean/23-abs_conjHolomorphicWeight_le.md#frag-48885956) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`colsMinus_le`](../../../OneLift/ComparisonOperator/GluingMaps.lean/34-colsMinus_le-and-1-more.md#frag-3e96fdd0) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`card_detIndex_eq_sum`](../../../OneLift/ComparisonOperator/LineCoordinates.lean/18-card_detIndex_eq_sum.md#frag-35f57a51) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
+- [`hasWeightNormSqLeIf_stackedDet`](../../../OneLift/ComparisonOperator/LineCoordinates.lean/22-hasWeightNormSqLeIf_stackedDet.md#frag-d44b5488) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
+- [`hasWeightNormSqLeIf_stackedDetProd`](../../../OneLift/ComparisonOperator/LineCoordinates.lean/23-hasWeightNormSqLeIf_stackedDetProd.md#frag-582fe4ae) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
+- [`targetParameter_sub_mem_Icc`](../../../Spanning/Unfolding/FillingAdmissible.lean/10-targetParameter_sub_mem_Icc.md#frag-1c8ad671) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`filling_besselDegree_eq_exp_sum`](../../../Spanning/Unfolding/FillingAdmissible.lean/11-filling_besselDegree_eq_exp_sum.md#frag-d050e1f6) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`log_filling_besselDegree_mem_Icc`](../../../Spanning/Unfolding/FillingAdmissible.lean/12-log_filling_besselDegree_mem_Icc.md#frag-673e66e9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`targetParameter_sub_one_add`](../../../UpperBound/Objects/Parameters.lean/20-sum_ite_lt_sub_two_mul-and-3-more.md#frag-25a8f06b) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`sum_ite_targetParameter_sub_sum_ite_mem_Icc`](../../../UpperBound/Objects/Parameters.lean/21-sum_ite_targetParameter_sub_sum_ite_mem_Icc.md#frag-6cc0e63b) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`targetParameter_strictAnti`, `two_mul_targetParameter_le`](../../../UpperBound/Objects/Parameters.lean/26-targetParameter_strictAnti-and-3-more.md#frag-b63a552b) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`halfGap_le_targetParameter_add_liftWeight`](../../../UpperBound/Objects/Parameters.lean/27-halfGap_le_targetParameter_add_liftWeight.md#frag-893d032f) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`targetParameter_add_liftWeight_le_neg_halfGap`](../../../UpperBound/Objects/Parameters.lean/28-targetParameter_add_liftWeight_le_neg_halfGap.md#frag-526e3d2f) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`gap_le_abs_targetParameter_sub`](../../../UpperBound/Objects/Parameters.lean/35-gap_le_abs_targetParameter_sub.md#frag-d2aeebd2) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`three_mul_halfGap_le_abs_targetParameter_add_liftWeight`](../../../UpperBound/Objects/Parameters.lean/36-three_mul_halfGap_le_abs_targetParameter_add_liftWeight.md#frag-6a641974) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`targetParameter_k_sub_one_add`](../../../UpperBound/Objects/Weights.lean/21-two_mul_targetParameter_of_lt-and-1-more.md#frag-2d221c16) · `src/New/UpperBound/Objects/Weights.lean`
 <!-- /frag:links -->
 
 <a id="frag-cb3e895b"></a>

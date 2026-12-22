@@ -38,8 +38,8 @@ content_hash: 21988feb99c1
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.Exchange.eval_eq_zero_of_rotation_fixed`](../../../../New/Determinant/Exchange/NegativeIndices.lean/07-New.Exchange.eval_eq_zero_of_rotation_fixed.md#frag-e7e6e733) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 - [`circle_mean_of_isCircleFactorization`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/28-circle_mean_of_isCircleFactorization.md#frag-ff2054a3) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`New.Exchange.eval_eq_zero_of_rotation_fixed`](../../../../New/Determinant/Exchange/NegativeIndices.lean/07-New.Exchange.eval_eq_zero_of_rotation_fixed.md#frag-e7e6e733) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 <!-- /frag:links -->
 
 <a id="frag-1c467d7d"></a>

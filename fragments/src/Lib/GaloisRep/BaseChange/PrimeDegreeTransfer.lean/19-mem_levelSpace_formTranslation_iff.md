@@ -52,7 +52,7 @@ content_hash: d4c4fae898f9
 ## 1 · `mem_levelSpace_formTranslation_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=21458fc49686 noted=21458fc49686 -->

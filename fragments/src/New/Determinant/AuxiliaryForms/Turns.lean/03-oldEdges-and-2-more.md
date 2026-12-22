@@ -44,17 +44,17 @@ content_hash: f67d3988d35e
 - [`edgeChar`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e9f2f923) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
-- [`isSumOfRootsOfUnity_turned`](19-isSumOfRootsOfUnity_turned.md#frag-1b2d2dae)
-- [`columnFourier_tupleAction`](11-columnFourier_tupleAction.md#frag-31fa540a)
 - [`sum_tuplesOn_oldEdges`](08-sum_tuplesOn_oldEdges.md#frag-3d4b9986)
 - [`columnFourier_congr`](10-columnFourier_congr.md#frag-3e79bd23)
-- [`exists_turned_eq`](17-exists_turned_eq.md#frag-40b60d23)
-- [`hasLeftInv_of_columnFourier_ne_zero`](12-hasLeftInv_of_columnFourier_ne_zero.md#frag-46d59554)
-- [`hasLeftInv_of_turned_ne_zero`](18-hasLeftInv_of_turned_ne_zero.md#frag-7083ec85)
-- [`sum_eq_of_squareLaw`](21-sum_eq_of_squareLaw.md#frag-82346da3)
+- [`columnFourier_tupleAction`](11-columnFourier_tupleAction.md#frag-83af1242)
+- [`hasLeftInv_of_columnFourier_ne_zero`](12-hasLeftInv_of_columnFourier_ne_zero.md#frag-b9e601bf)
 - [`areMatched_columnFourier`](15-areMatched_columnFourier.md#frag-b19774b0)
 - [`turned_tupleAction`](16-turned_tupleAction.md#frag-d131b50b)
+- [`exists_turned_eq`](17-exists_turned_eq.md#frag-40b60d23)
+- [`hasLeftInv_of_turned_ne_zero`](18-hasLeftInv_of_turned_ne_zero.md#frag-7083ec85)
+- [`isSumOfRootsOfUnity_turned`](19-isSumOfRootsOfUnity_turned.md#frag-1b2d2dae)
 - [`exists_isPathDatum`](20-exists_isPathDatum.md#frag-e60dfb8e)
+- [`sum_eq_of_squareLaw`](21-sum_eq_of_squareLaw.md#frag-82346da3)
 - [`sum_tuplesOn_newEdges`](09-sum_tuplesOn_newEdges.md#frag-1dac81a2)
 - [`char_diagonalCorner`](../DiagonalTurns.lean/24-char_diagonalCorner-and-1-more.md#frag-6c0ccbd1) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`turned`](05-oldMatrix-and-9-more.md#frag-ea091f88)

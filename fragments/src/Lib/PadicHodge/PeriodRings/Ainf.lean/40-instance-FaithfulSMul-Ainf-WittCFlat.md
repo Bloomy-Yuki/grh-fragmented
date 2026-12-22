@@ -45,7 +45,7 @@ content_hash: b2f1555e14a7
 ## 1 · `instance : FaithfulSMul Ainf WittCFlat` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f508f00f1086 noted=f508f00f1086 -->

@@ -46,8 +46,8 @@ content_hash: 62077d078096
 - [`gridDiagEquiv`](../../../UpperBound/Objects/Parameters.lean/15-gridDiagEquiv.md#frag-ca8d00d5) · `src/New/UpperBound/Objects/Parameters.lean`
 
 **Used by:**
-- [`exists_transfersPeriods_diagonal`](27-exists_transfersPeriods_diagonal.md#frag-94550c99)
 - [`columnPeriod_eq_mul_rowPeriod`](26-columnPeriod_eq_mul_rowPeriod.md#frag-eb988b30)
+- [`exists_transfersPeriods_diagonal`](27-exists_transfersPeriods_diagonal.md#frag-94550c99)
 <!-- /frag:links -->
 
 <a id="frag-aed8d855"></a>

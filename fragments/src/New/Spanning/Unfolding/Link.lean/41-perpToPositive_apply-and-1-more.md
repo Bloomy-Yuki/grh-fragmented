@@ -45,8 +45,8 @@ content_hash: 21f3de694f65
 - [`mem_commonIsotropic`](29-mem_commonIsotropic.md#frag-ecc4e840)
 
 **Used by:**
-- [`perpToPositive_surjective`, `ker_perpToPositive_and_surjective`](43-perpToPositive_surjective-and-1-more.md#frag-1529e5f0)
 - [`ker_perpToPositive`](42-ker_perpToPositive.md#frag-1e63265e)
+- [`perpToPositive_surjective`, `ker_perpToPositive_and_surjective`](43-perpToPositive_surjective-and-1-more.md#frag-1529e5f0)
 - [`exists_mem_isotropicPerp_comp_eq`](../TermStructure.lean/12-exists_mem_isotropicPerp_comp_eq.md#frag-83765881) · `src/New/Spanning/Unfolding/TermStructure.lean`
 - [`ker_framePerpToX₀`](../TermStructure.lean/16-ker_framePerpToX0.md#frag-f26e0580) · `src/New/Spanning/Unfolding/TermStructure.lean`
 <!-- /frag:links -->

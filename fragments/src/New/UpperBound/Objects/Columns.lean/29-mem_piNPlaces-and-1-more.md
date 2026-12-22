@@ -43,10 +43,10 @@ content_hash: e7e03f179f60
 - [`piN_mul_star_eq_N_mul_one`](../LiftChains.lean/19-card_chosenPlace-and-3-more.md#frag-f2c2e2be) · `src/New/UpperBound/Objects/LiftChains.lean`
 
 **Used by:**
-- [`mem_levelX`](../../Size/ShortColumns.lean/20-mem_levelX.md#frag-4b404a99) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`relIndex_latticeStabilizer`](../../../Spanning/Unfolding/FillingAdmissible.lean/13-relIndex_latticeStabilizer.md#frag-4e38e5a9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`isSplitLevel_piNPlaces`](30-isSplitLevel_piNPlaces.md#frag-8076e05b)
 - [`card_piNPlaces`](31-card_piNPlaces.md#frag-b255f9e2)
+- [`mem_levelX`](../../Size/ShortColumns.lean/20-mem_levelX.md#frag-4b404a99) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-5f2b93e0"></a>

@@ -47,7 +47,7 @@ content_hash: 1676f7b221a4
 ## 1 · `mellin_thetaSeries_moebius` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d79c33d9ccf5 noted=d79c33d9ccf5 -->

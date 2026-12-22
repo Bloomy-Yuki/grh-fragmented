@@ -49,9 +49,9 @@ content_hash: e95bdc9dc89d
 - [`unipotentBelow_eq_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-b5e9cea4) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
+- [`unipotentMass_mul_inner_besselVector`](../BesselVector.lean/25-unipotentMass_mul_inner_besselVector.md#frag-db291112) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`ascConv_setOf_mul_mem_le_one`](../BesselVector.lean/27-ascConv_setOf_mul_mem_le_one.md#frag-8fcebe1b) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`lintegral_inner_besselVector_sq_mul_le`](../BesselVector.lean/31-lintegral_inner_besselVector_sq_mul_le.md#frag-ca4cca1b) · `src/New/Spanning/Frames/BesselVector.lean`
-- [`unipotentMass_mul_inner_besselVector`](../BesselVector.lean/25-unipotentMass_mul_inner_besselVector.md#frag-db291112) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`groupMeasure_boxSet_le`](33-groupMeasure_boxSet_le.md#frag-e5f48a67)
 <!-- /frag:links -->
 
@@ -59,7 +59,7 @@ content_hash: e95bdc9dc89d
 ## 1 · `ascConv_mconv_unitaryLevel_coset` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=36a7511c5955 noted=36a7511c5955 -->

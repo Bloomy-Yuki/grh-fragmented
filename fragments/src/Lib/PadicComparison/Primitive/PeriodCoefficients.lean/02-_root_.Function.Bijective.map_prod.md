@@ -44,7 +44,7 @@ content_hash: 8e9632bd98ed
 ## 1 · `_root_.Function.Bijective.map_prod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bcb420879a06 noted=bcb420879a06 -->

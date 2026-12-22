@@ -41,18 +41,18 @@ content_hash: 5f7e3380d250
 - [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
-- [`exists_triangleLift_triangleReversedLift_comm`](../ChainNorms.lean/11-exists_triangleLift_triangleReversedLift_comm.md#frag-16ac2058) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`exists_inner_triangleReversedLift_eq`](../ChainNorms.lean/15-exists_inner_triangleReversedLift_eq.md#frag-3b2a01d1) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_triangleLift_triangleReversedLift_comm`](../ChainNorms.lean/11-exists_triangleLift_triangleReversedLift_comm.md#frag-bd3e0619) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`exists_conj_modKernel_leftPair_eq`](../ChainNorms.lean/13-exists_conj_modKernel_leftPair_eq.md#frag-50c00ae2) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_inner_triangleTransposedLift_eq`](../ChainNorms.lean/14-exists_inner_triangleTransposedLift_eq.md#frag-cd7640a0) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_inner_triangleReversedLift_eq`](../ChainNorms.lean/15-exists_inner_triangleReversedLift_eq.md#frag-3b2a01d1) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`exists_triangleTransposedLift_adjoint_comm`](../ChainNorms.lean/18-exists_triangleTransposedLift_adjoint_comm.md#frag-53bca592) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`exists_inner_triangleTransposedLift_eq`](../ChainNorms.lean/14-exists_inner_triangleTransposedLift_eq.md#frag-7fb7bd91) · `src/New/Determinant/Chain/ChainNorms.lean`
 <!-- /frag:links -->
 
 <a id="frag-81c002cb"></a>
 ## 1 · `fourierDatum` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7d7aa34b60c7 noted=7d7aa34b60c7 -->

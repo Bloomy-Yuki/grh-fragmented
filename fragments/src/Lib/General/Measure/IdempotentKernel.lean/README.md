@@ -27,7 +27,7 @@
 | 15 | [`IsIdempotentKernel`](15-IsIdempotentKernel.md) | structure | 223–238 | — | — | ⬜ | *not described yet* |
 | 16 | [`IsIdempotentKernel.convolution_self`](16-IsIdempotentKernel.convolution_self.md) | lemma | 241–249 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Base.lean](../../../Base.lean/README.md)
+**Uses files:** [`src/Lib/Base.lean`](../../../Base.lean/README.md)
 
-**Used by files:** [Basic.lean](../../../Adelic/QuotientMeasure/Basic.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/QuotientMeasure/Basic.lean`](../../../Adelic/QuotientMeasure/Basic.lean/README.md)
 <!-- /frag:index -->

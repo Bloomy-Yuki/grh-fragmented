@@ -51,8 +51,8 @@ content_hash: 93cc6e7f47a7
 - [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 
 **Used by:**
-- [`riemann_relation`](08-riemann_relation.md#frag-36896159)
 - [`thetaShift_periodPoint_thetaProduct`](07-thetaShift_periodPoint_thetaProduct.md#frag-56691a49)
+- [`riemann_relation`](08-riemann_relation.md#frag-36896159)
 <!-- /frag:links -->
 
 <a id="frag-3633e2bb"></a>

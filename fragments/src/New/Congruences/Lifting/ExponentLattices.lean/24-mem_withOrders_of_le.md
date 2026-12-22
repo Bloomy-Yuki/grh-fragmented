@@ -43,27 +43,27 @@ content_hash: 643c8f8f7a11
 - [`mem_withOrders_of_mem_hodgeFil`](23-mem_withOrders_of_mem_hodgeFil.md#frag-5653fef4)
 
 **Used by:**
-- [`frobEUnit_zpow_smul_mem_withOrders`](29-frobEUnit_zpow_smul_mem_withOrders.md#frag-29de14d2)
-- [`pow_smul_constantAt_mem_deepConstants`](../FewLowJumps.lean/14-pow_smul_constantAt_mem_deepConstants.md#frag-3a0e3c06) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`exists_lift_of_mem_liftIdeal`](../CupProductBound.lean/30-exists_lift_of_mem_liftIdeal.md#frag-4787c0a5) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`mem_pointsOver_of_le`](../SafeMoves.lean/11-mem_pointsOver_of_le.md#frag-49867223) · `src/New/Congruences/Lifting/SafeMoves.lean`
-- [`JumpLattice.mem_withOrders_of_add_E_smul_mem`](../LongGap.lean/06-JumpLattice.mem_withOrders_of_add_E_smul_mem.md#frag-857a90a5) · `src/New/Congruences/Lifting/LongGap.lean`
-- [`JumpLattice.mem_withOrders_shiftedStdOrders_of_le`](../LongGap.lean/03-JumpLattice.mem_withOrders_shiftedStdOrders_of_le-and-2-more.md#frag-8cb9956b) · `src/New/Congruences/Lifting/LongGap.lean`
-- [`exists_isOperatorOfCost_and_mem_deepElements`](../SidePoints.lean/34-exists_isOperatorOfCost_and_mem_deepElements.md#frag-9ae76b47) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`relLength_deepConstants_add_one_le`](../FewLowJumps.lean/15-relLength_deepConstants_add_one_le.md#frag-a79a644b) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`frobEUnit_zpow_smul_mem_withOrders`](29-frobEUnit_zpow_smul_mem_withOrders.md#frag-29de14d2)
 - [`relLength_deepConstants_raiseOrder_le`](../FewLowJumps.lean/08-relLength_deepConstants_raiseOrder_le.md#frag-abd62554) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`relLength_deepConstants_le_sum_cost`](../FewLowJumps.lean/10-relLength_deepConstants_le_sum_cost.md#frag-dd897713) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`pow_smul_constantAt_mem_deepConstants`](../FewLowJumps.lean/14-pow_smul_constantAt_mem_deepConstants.md#frag-3a0e3c06) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`relLength_deepConstants_add_one_le`](../FewLowJumps.lean/15-relLength_deepConstants_add_one_le.md#frag-a79a644b) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`JumpLattice.mem_withOrders_shiftedStdOrders_of_le`](../LongGap.lean/03-JumpLattice.mem_withOrders_shiftedStdOrders_of_le-and-2-more.md#frag-8cb9956b) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`JumpLattice.mem_withOrders_of_add_E_smul_mem`](../LongGap.lean/06-JumpLattice.mem_withOrders_of_add_E_smul_mem.md#frag-857a90a5) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`PairingSide.exists_wittMap_sub_smul_constantAt_mem_of_long_gap`](../LongGap.lean/15-PairingSide.exists_wittMap_sub_smul_constantAt_mem_of_long_g.md#frag-fb26e0ae) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`mem_pointsOver_of_le`](../SafeMoves.lean/11-mem_pointsOver_of_le.md#frag-49867223) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`mem_stopPoints_of_le`](../SafeMoves.lean/14-mem_stopPoints_of_le.md#frag-c4afa3da) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`JumpLattice.mem_withOrders_raisedOrdersAtZero_of_gap`](../SidePoints.lean/10-JumpLattice.mem_withOrders_raisedOrdersAtZero_of_gap.md#frag-d3aac6ca) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`relLength_deepConstants_le_sum_cost`](../FewLowJumps.lean/10-relLength_deepConstants_le_sum_cost.md#frag-dd897713) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`exists_isOperatorOfCost_and_mem_deepElements`](../SidePoints.lean/34-exists_isOperatorOfCost_and_mem_deepElements.md#frag-9ae76b47) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`sub_mem_kerWithOrders_of_pointsOver`](../SidePoints.lean/36-zTauUnit_inv_smul_sub_mem_kerWithOrders-and-1-more.md#frag-e91fe2d4) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`PairingSide.exists_wittMap_sub_smul_constantAt_mem_of_long_gap`](../LongGap.lean/15-PairingSide.exists_wittMap_sub_smul_constantAt_mem_of_long_g.md#frag-fb26e0ae) · `src/New/Congruences/Lifting/LongGap.lean`
 <!-- /frag:links -->
 
 <a id="frag-e556f23c"></a>
 ## 1 · `mem_withOrders_of_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dec9ee9ac888 noted=dec9ee9ac888 -->

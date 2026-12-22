@@ -48,7 +48,7 @@ content_hash: c76847a4220b
 ## 1 · `PairRestrictBijective.injective_restrictToPairs` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f1311ec2736e noted=f1311ec2736e -->

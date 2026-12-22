@@ -45,9 +45,9 @@ content_hash: 6df880b13ddb
 - [`hasCutoff_count`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/21-instance-DiscreteTopology-.subgroupOf-N-and-5-more.md#frag-6125befb) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
-- [`exists_classCutoff_eq_mul`](27-exists_classCutoff_eq_mul.md#frag-98887ba4)
 - [`amplitudeSum_eq_zero_of_not_charsAgree`](../Climbing.lean/32-amplitudeSum_eq_zero_of_not_charsAgree.md#frag-a5f18b6c) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`classCutoff`](26-classCutoff.md#frag-ba711383)
+- [`exists_classCutoff_eq_mul`](27-exists_classCutoff_eq_mul.md#frag-98887ba4)
 <!-- /frag:links -->
 
 <a id="frag-68226984"></a>

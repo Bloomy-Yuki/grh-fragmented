@@ -40,33 +40,33 @@ content_hash: 18db0905ad96
 - [`IsConjApart`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-1779e506) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 
 **Used by:**
-- [`levelPlaces`](../../../../New/UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849) · `src/New/UpperBound/Objects/Rows.lean`
-- [`code`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/01-imports.md#frag-1369a912) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
-- [`LevelForm.algFormRep_eq_self_of_mem`](21-LevelForm.algFormRep_eq_self_of_mem-and-1-more.md#frag-1a9c1976)
-- [`card_levelModulus_residueRing`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/57-card_levelModulus_residueRing.md#frag-2085c50c) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`atPlace_twistPlace_eq_one`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/07-atPlace_twistPlace_eq_one.md#frag-20efbffc) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`isConjApart_chosenPlace`, `LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-22105ade)
+- [`LevelForm.algFormRep_eq_self_of_mem`](21-LevelForm.algFormRep_eq_self_of_mem-and-1-more.md#frag-1a9c1976)
 - [`instance : Fact (χ.comp (levelOf.reduction S.placeAt H) =ᶠ[…`](35-instance-Fact-.comp-levelOf.reduction-S.placeAt-H-f.md#frag-2f340781)
-- [`DescentPair`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`card_GL_levelModulus`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/58-card_GL_levelModulus.md#frag-444c0276) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`LevelPlaces.levelModulus`](../../../General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258) · `src/Lib/General/Algebra/LevelModulus.lean`
+- [commands](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/01-imports.md#frag-1369a912) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`_root_.New.LevelPlaces.chosenModulusSq`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/02-_root_.New.LevelPlaces.chosenModulusSq.md#frag-e5af91b1) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`atPlace_twistPlace_eq_one`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/07-atPlace_twistPlace_eq_one.md#frag-20efbffc) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`rowFixingLevel`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/14-kernelVector-and-1-more.md#frag-ef045309) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`New.Data.exists_log_norm_inner_trivialLift_eq`](../../../../New/OneLift/HeckeValues/AlgebraicPartSize.lean/09-New.Data.exists_log_norm_inner_trivialLift_eq.md#frag-8bec5e02) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`LevelPlaces.LevelForm.inner_eq_petersson`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/02-LevelPlaces.LevelForm.inner_eq_petersson.md#frag-454b80d4) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`LValueData`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/05-LValueData.md#frag-4684ae8e) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`testColumn`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/11-testColumn.md#frag-592fc122) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`LevelPlaces.levelModulus`](../../../General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258) · `src/Lib/General/Algebra/LevelModulus.lean`
-- [`code`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/01-imports.md#frag-5e82e7d3) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`New.Data.exists_log_norm_inner_trivialLift_eq`](../../../../New/OneLift/HeckeValues/AlgebraicPartSize.lean/09-New.Data.exists_log_norm_inner_trivialLift_eq.md#frag-8bec5e02) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`LValueData.map_trivialLift`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/32-LValueData.map_trivialLift.md#frag-90305ea4) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`testColumn`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/11-testColumn.md#frag-592fc122) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [commands](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/01-imports.md#frag-5e82e7d3) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`LevelPlaces.TwistGL`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/26-LevelPlaces.TwistGL-and-2-more.md#frag-d1d75e3e) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`_root_.New.LevelPlaces.chosenModulusSq`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/02-_root_.New.LevelPlaces.chosenModulusSq.md#frag-e5af91b1) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`ker_reductionGL_eq`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/56-ker_reductionGL_eq.md#frag-ec49aeb9) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`rowFixingLevel`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/14-kernelVector-and-1-more.md#frag-ef045309) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`card_levelModulus_residueRing`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/57-card_levelModulus_residueRing.md#frag-2085c50c) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`card_GL_levelModulus`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/58-card_GL_levelModulus.md#frag-444c0276) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`levelPlaces`](../../../../New/UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-eaf50fb1"></a>
 ## 1 · `LevelPlaces` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=912cf9805498 noted=912cf9805498 -->

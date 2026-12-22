@@ -38,7 +38,7 @@
 | 26 | [`IsWittBump.isPeriodIdentity`](26-IsWittBump.isPeriodIdentity.md) | lemma | 688–775 | — | — | ⬜ | *not described yet* |
 | 27 | [`exists_rowColExchangeIdentity_sum`](27-exists_rowColExchangeIdentity_sum.md) | theorem | 778–831 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LargeTriple.lean](../LargeTriple.lean/README.md)
+**Uses files:** [`src/New/Determinant/Exchange/LargeTriple.lean`](../LargeTriple.lean/README.md)
 
-**Used by files:** [TheoremForPartners.lean](../TheoremForPartners.lean/README.md)
+**Used by files:** [`src/New/Determinant/Exchange/TheoremForPartners.lean`](../TheoremForPartners.lean/README.md)
 <!-- /frag:index -->

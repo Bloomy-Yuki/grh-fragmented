@@ -50,8 +50,8 @@ content_hash: f96045821f6c
 - [`commute_inv_conjAtSplit_dualComponent_mul`](11-commute_inv_conjAtSplit_dualComponent_mul.md#frag-9211e77e)
 
 **Used by:**
-- [`exists_local_hecke_element`](../../TraceFormula/TestFunction.lean/03-exists_local_hecke_element.md#frag-a9307e7c) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 - [`heckeSum_mem_heckeAlgebra`](22-heckeSum_mem_heckeAlgebra.md#frag-b8bd6bf6)
+- [`exists_local_hecke_element`](../../TraceFormula/TestFunction.lean/03-exists_local_hecke_element.md#frag-a9307e7c) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-b58cd037"></a>

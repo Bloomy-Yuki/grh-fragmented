@@ -52,7 +52,7 @@ content_hash: 81ee714fe075
 ## 1 · `IsInCornerBlock.conj_sub_one` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2954ceaeb164 noted=2954ceaeb164 -->

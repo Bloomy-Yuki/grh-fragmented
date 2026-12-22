@@ -48,7 +48,7 @@ content_hash: 8b158c7d7c3a
 ## 1 · `conePoint_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=02a84258fffb noted=02a84258fffb -->

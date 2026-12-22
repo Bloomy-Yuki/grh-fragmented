@@ -52,8 +52,8 @@ content_hash: c4de32a8e748
 - [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c) · `src/Lib/Weil/Construction/WeilData.lean`
 
 **Used by:**
-- [`isThetaFunctional_rawTheta`](44-isThetaFunctional_rawTheta.md#frag-2788c67c)
 - [`rawTheta`](42-rawTheta-and-1-more.md#frag-75ebf9b8)
+- [`isThetaFunctional_rawTheta`](44-isThetaFunctional_rawTheta.md#frag-2788c67c)
 <!-- /frag:links -->
 
 <a id="frag-15c689c1"></a>

@@ -48,7 +48,7 @@ content_hash: c41a39980d71
 ## 1 · `ParamsCorrespond.prod_eq_smul_jointHarmonic` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6c1cf04f7a5e noted=6c1cf04f7a5e -->

@@ -50,7 +50,7 @@ content_hash: 12be518a8b9c
 - [`exists_nsmul`](../../GaloisCohomology/KummerCyclicClasses.lean/05-exists_nsmul.md#frag-76664a9e) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 
 **Used by:**
-- [`card_ker_natCast_Z1_unitsModule`, `finite_ker_natCast_Z1_unitsModule`](09-finite_ker_natCast_Z1_unitsModule-and-1-more.md#frag-69d8e4f7)
+- [`finite_ker_natCast_Z1_unitsModule`, `card_ker_natCast_Z1_unitsModule`](09-finite_ker_natCast_Z1_unitsModule-and-1-more.md#frag-c766135c)
 <!-- /frag:links -->
 
 <a id="frag-2015413f"></a>

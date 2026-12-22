@@ -43,19 +43,19 @@ content_hash: 40ebce5e995e
 - [`withOrders`](13-withOrders.md#frag-d076e758)
 
 **Used by:**
+- [`mem_stdOrdersPart_iff`](../HodgeExpansion.lean/15-mem_stdOrdersPart_iff.md#frag-94508d0d) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`letterProj_mem_stdOrdersPart`](../HodgeExpansion.lean/19-letterProj_mem_stdOrdersPart.md#frag-0eb1b0ac) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`JumpLattice.constantsModE`](../LongGap.lean/02-JumpLattice.shiftedStdOrders-and-1-more.md#frag-1b31f388) · `src/New/Congruences/Lifting/LongGap.lean`
-- [`JumpLattice.letterProj_mem_constantsModE`](../LongGap.lean/08-JumpLattice.letterProj_mem_constantsModE.md#frag-3e99f371) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`JumpLattice.wittFq_smul_mem_constantsModE`](../LongGap.lean/04-JumpLattice.wittFq_smul_mem_constantsModE.md#frag-62d6e99e) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`JumpLattice.letterProj_mem_constantsModE`](../LongGap.lean/08-JumpLattice.letterProj_mem_constantsModE.md#frag-3e99f371) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`JumpLattice.exists_taylor_expansion_of_mem_stdOrdersPart`](../LongGap.lean/10-JumpLattice.exists_taylor_expansion_of_mem_stdOrdersPart.md#frag-87e43bbf) · `src/New/Congruences/Lifting/LongGap.lean`
-- [`mem_stdOrdersPart_iff`](../HodgeExpansion.lean/15-mem_stdOrdersPart_iff.md#frag-94508d0d) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 <!-- /frag:links -->
 
 <a id="frag-6e9a6afa"></a>
 ## 1 · `stdOrdersPart` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5dd6e3612120 noted=5dd6e3612120 -->

@@ -35,16 +35,17 @@ content_hash: 70ba4d78165e
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/TraceFormula/LineStabiliser.lean` L2–49](../../../../../../src/Lib/Adelic/TraceFormula/LineStabiliser.lean#L2-L49) · **File overview:** [LineStabiliser.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/TraceFormula/LineCount.lean`](../LineCount.lean/README.md)
+- [`src/Lib/Adelic/TraceFormula/TestFunction.lean`](../TestFunction.lean/README.md)
+- [`src/Lib/Shimura/HeckeTower/HeckeData.lean`](../../../Shimura/HeckeTower/HeckeData.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-0cb0bea0"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aa734ffeafa2 noted=aa734ffeafa2 -->
@@ -57,10 +58,7 @@ import Lib.Shimura.HeckeTower.HeckeData
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-d87df109"></a>

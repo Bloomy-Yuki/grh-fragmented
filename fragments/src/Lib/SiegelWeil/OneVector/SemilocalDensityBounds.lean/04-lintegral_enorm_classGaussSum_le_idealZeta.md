@@ -49,8 +49,8 @@ content_hash: 772ff0b87f05
 - [`modulus_le_one`](../FinitePlaceDensity.lean/09-modulus_le_volume-and-1-more.md#frag-c52ab941) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 
 **Used by:**
-- [`one_add_enorm_measure_intVectors_sub_one_le`](07-one_add_enorm_measure_intVectors_sub_one_le.md#frag-09a96d63)
 - [`measure_residueClass_le_idealZeta`](05-measure_residueClass_le_idealZeta.md#frag-a57c877c)
+- [`one_add_enorm_measure_intVectors_sub_one_le`](07-one_add_enorm_measure_intVectors_sub_one_le.md#frag-09a96d63)
 <!-- /frag:links -->
 
 <a id="frag-ddbcc2fc"></a>

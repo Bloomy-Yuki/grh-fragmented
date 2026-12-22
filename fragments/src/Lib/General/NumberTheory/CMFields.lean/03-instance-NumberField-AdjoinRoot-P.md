@@ -44,7 +44,7 @@ content_hash: 31f60453d36f
 ## 1 · `instance : NumberField (AdjoinRoot P)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4904408c3fe3 noted=4904408c3fe3 -->

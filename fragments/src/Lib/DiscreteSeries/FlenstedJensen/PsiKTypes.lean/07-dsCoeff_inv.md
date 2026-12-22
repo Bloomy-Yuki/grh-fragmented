@@ -47,16 +47,16 @@ content_hash: a59497c2e656
 - [`maxCompactU.coe_inv`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-b5724f1d) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 
 **Used by:**
-- [`integratedRep_fix_of_isKHighest`](../../Rigidity/KernelFixes.lean/18-integratedRep_fix_of_isKHighest.md#frag-08c73f91) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`isKHighest_dsGenerator`](../SquareIntegrability.lean/14-isKHighest_dsGenerator.md#frag-335ae394) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`HCParam.HasLargeGap.exists_bump_conv_dsKernel`](../../Rigidity/KernelFixes.lean/09-HCParam.HasLargeGap.exists_bump_conv_dsKernel.md#frag-3e0c4b2e) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`New.Exchange.norm_prod_conj_dsCoeff_inv_mul_sub_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/02-New.Exchange.norm_prod_conj_dsCoeff_inv_mul_sub_le.md#frag-4fa33331) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`HCParam.HasLargeGap.isIdempotentKernel_dsKernel`](../../Rigidity/KernelFixes.lean/08-HCParam.HasLargeGap.isIdempotentKernel_dsKernel.md#frag-4fb8e993) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`exists_kType_multiplicity`](../../Character/MultiplicityOrbitalIntegral.lean/07-exists_kType_multiplicity.md#frag-7288139f) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`exists_smear_dsCoeffSmooth_eq`](../SquareIntegrability.lean/17-exists_smear_dsCoeffSmooth_eq.md#frag-74eb383a) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`IsHCParam.prod_formalDegree`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/25-IsHCParam.prod_formalDegree.md#frag-77d466d0) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`exists_kType_multiplicity`](../../Character/MultiplicityOrbitalIntegral.lean/07-exists_kType_multiplicity.md#frag-7288139f) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`isKHighest_dsGenerator`](../SquareIntegrability.lean/14-isKHighest_dsGenerator.md#frag-335ae394) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`exists_smear_dsCoeffSmooth_eq`](../SquareIntegrability.lean/17-exists_smear_dsCoeffSmooth_eq.md#frag-74eb383a) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`_root_.New.dsCoeff_schur_orthogonality`](../SquareIntegrability.lean/22-_root_.New.dsCoeff_schur_orthogonality.md#frag-a3166ac3) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`HCParam.HasLargeGap.isIdempotentKernel_dsKernel`](../../Rigidity/KernelFixes.lean/08-HCParam.HasLargeGap.isIdempotentKernel_dsKernel.md#frag-4fb8e993) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`HCParam.HasLargeGap.exists_bump_conv_dsKernel`](../../Rigidity/KernelFixes.lean/09-HCParam.HasLargeGap.exists_bump_conv_dsKernel.md#frag-3e0c4b2e) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`integratedRep_eq_zero_of_notMem_rootCone`](../../Rigidity/KernelFixes.lean/13-integratedRep_eq_zero_of_notMem_rootCone.md#frag-bdc17fa1) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`integratedRep_fix_of_isKHighest`](../../Rigidity/KernelFixes.lean/18-integratedRep_fix_of_isKHighest.md#frag-08c73f91) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`New.Exchange.norm_prod_conj_dsCoeff_inv_mul_sub_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/02-New.Exchange.norm_prod_conj_dsCoeff_inv_mul_sub_le.md#frag-4fa33331) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 <!-- /frag:links -->
 
 <a id="frag-413c5ba0"></a>

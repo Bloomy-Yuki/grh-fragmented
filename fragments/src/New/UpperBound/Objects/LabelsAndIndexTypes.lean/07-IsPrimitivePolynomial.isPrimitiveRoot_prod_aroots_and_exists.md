@@ -48,7 +48,7 @@ content_hash: d06167763f11
 ## 1 · `IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots_and_exists_pow_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e1aefe02a884 noted=e1aefe02a884 -->

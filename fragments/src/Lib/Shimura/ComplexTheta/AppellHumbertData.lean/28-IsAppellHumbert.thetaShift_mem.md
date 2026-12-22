@@ -42,12 +42,12 @@ content_hash: e07cb7da10c3
 - [`coe_fourierChar_eq_exp`](03-coe_fourierChar_eq_exp.md#frag-c64fc033)
 
 **Used by:**
-- [`New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zero`](../DimensionFormula.lean/26-New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zer.md#frag-1671cd88) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
-- [`theta_mem`](../../../CM/Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-9c34ae63) · `src/Lib/CM/Sigma/ThetaSections.lean`
-- [`thetaCoord_mem_thetaSpace_lagrangian`](../../ThetaModuli/PELThetaTori.lean/46-thetaCoord_mem_thetaSpace_lagrangian-and-1-more.md#frag-9c9e8f7c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`IsAppellHumbert.thetaShift_mem_of_mem_dualLattice`](29-IsAppellHumbert.thetaShift_mem_of_mem_dualLattice.md#frag-a2a0d6be)
-- [`normBall_pow`](../../ThetaNormality/NormalGeneration.lean/17-normBall_pow.md#frag-a54f86c3) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`not_even_of_mem_thetaSpace`](../../../CM/Sigma/Basic.lean/26-not_even_of_mem_thetaSpace.md#frag-b725167a) · `src/Lib/CM/Sigma/Basic.lean`
+- [`theta_mem`](../../../CM/Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-9c34ae63) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`IsAppellHumbert.thetaShift_mem_of_mem_dualLattice`](29-IsAppellHumbert.thetaShift_mem_of_mem_dualLattice.md#frag-a2a0d6be)
+- [`New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zero`](../DimensionFormula.lean/26-New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zer.md#frag-1671cd88) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`thetaCoord_mem_thetaSpace_lagrangian`](../../ThetaModuli/PELThetaTori.lean/46-thetaCoord_mem_thetaSpace_lagrangian-and-1-more.md#frag-9c9e8f7c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`normBall_pow`](../../ThetaNormality/NormalGeneration.lean/17-normBall_pow.md#frag-a54f86c3) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 <!-- /frag:links -->
 
 <a id="frag-e7f6d768"></a>

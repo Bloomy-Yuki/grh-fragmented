@@ -40,74 +40,74 @@ content_hash: f0a223f6b5a2
 - [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2)
 
 **Used by:**
+- [`pull_mk₀_comp_contractionPow_one_eq_pull_extClass_oneSubMu`](../../PointClass/ProjectiveNonvanishing.lean/06-pull_mk0_comp_contractionPow_one_eq_pull_extClass_oneSubMu.md#frag-a5e7d597) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`eq_zero_of_cup_eq_zero_of_isTodaCancellation`](../../PointClass/ProjectiveNonvanishing.lean/22-eq_zero_of_cup_eq_zero_of_isTodaCancellation.md#frag-25ea226e) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`pull_mk₀_comp_contractionPow_one_eq_pull_extClass_oneSubMu`](../../PointClass/ProjectiveNonvanishing.lean/06-pull_mk0_comp_contractionPow_one_eq_pull_extClass_oneSubMu.md#frag-a5e7d597) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`HodgeTatePair.galTwist`](../../../PadicComparison/HodgeTate/GaloisWeight.lean/05-twistGenericCoeff-and-2-more.md#frag-0051fcdd) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`TotalH.extClass_sign_comm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/04-TotalH.extClass_sign_comm.md#frag-02777a9d) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
-- [`projLinePow`](../../ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-03a4d2e8) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`mulClassOp`](../../../PadicComparison/Duality/GoodPairs.lean/13-mulClassOp.md#frag-0b9c3b23) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`IsTensorClass`](../../TorsionTheories.lean/05-IsTensorClass.md#frag-0cc5a6e2) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`map_etaAt_onElements`](../../ProjectiveLine/ChernClass.lean/61-map_etaAt_onElements.md#frag-0ddfee67) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`TotalH.pull_twist`](32-TotalH.pull_twist.md#frag-185d251d)
-- [`TorsionCoeff.sliceEquiv_mulClass`](../../ProjectiveLine/TiltedLineFormula.lean/17-TorsionCoeff.sliceEquiv_mulClass.md#frag-1a924904) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`map_pullbackAlong`, `map_extClass`, `naturality`, `map_id`](20-map_pullbackAlong-and-9-more.md#frag-1ce84f66)
-- [`extension`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/10-extension.md#frag-233ae1f8) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
-- [`TorsionCoeff.tateAction_comm`](../../ProjectiveLine/ChernClass.lean/17-TorsionCoeff.tateAction_comm.md#frag-24bb951e) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`comp_restrict_pull_map`](../../ProjectiveLine/ConstantLineFormula.lean/05-comp_restrict_pull_map.md#frag-256d5315) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`IsTodaCancellation.pullbackAlong_comp_map_eq`](../../ProjectiveLine/TiltedLineFormula.lean/14-IsTodaCancellation.pullbackAlong_comp_map_eq.md#frag-2b878d2e) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`lineBasis_naturality`](../../../PadicComparison/Duality/LineIntegration.lean/12-lineBasis_naturality.md#frag-2c5a7193) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`map_homClass`, `map_of`](18-map_of-and-1-more.md#frag-2c6df2ef)
-- [`etaAt_naturality`](../../ProjectiveLine/ChernClass.lean/54-etaAt_naturality.md#frag-2fb61a2d) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`isLerayHirschBasis_lineBasis_of_injective`](../../ProjectiveLine/TiltedLineFormula.lean/19-isLerayHirschBasis_lineBasis_of_injective.md#frag-345aef5a) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`integrate_mul_cupClass`](../../../PadicComparison/Duality/LineIntegration.lean/17-integrate_mul_cupClass.md#frag-37a9e255) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`TorsionCoeff.mulClass_apply`](../../ProjectiveLine/ChernClass.lean/19-TorsionCoeff.mulClass_apply.md#frag-3fff4596) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`IsTodaCancellation`](../../ProjectiveLine/TiltedLineFormula.lean/13-IsTodaCancellation.md#frag-4492070f) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`IdealFamily.topLocus`, `IdealFamily.botLocus`](../../TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-4556a985) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`TorsionCoeff.pullbackAlong_tensorPoint_comp_tateAction`](../../ProjectiveLine/ChernClass.lean/16-TorsionCoeff.pullbackAlong_tensorPoint_comp_tateAction.md#frag-4846fde8) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`mapThenComp_eq_comp_map`](../../ProjectiveLine/ChernClass.lean/50-mapThenComp_eq_comp_map.md#frag-488a76f8) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`IdealFamily.zerosCoeff`](../../TorsionTheories.lean/25-IdealFamily.zerosCoeff.md#frag-4abaee7f) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`TorsionCoeff.mulClass`](../../ProjectiveLine/ChernClass.lean/18-TorsionCoeff.mulClass.md#frag-4bddb45f) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`TorsionCoeff.mulClass_naturality`](../../ProjectiveLine/ChernClass.lean/20-TorsionCoeff.mulClass_naturality.md#frag-516e16ea) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`lerayHirsch_mapRange_comp`](../../LerayHirsch.lean/05-lerayHirsch_mapRange_comp.md#frag-5aa57e88) · `src/Lib/Cohomology/LerayHirsch.lean`
-- [`isFiniteLerayHirsch_of_integrate_params`](../../../PadicComparison/Duality/LineIntegration.lean/29-isFiniteLerayHirsch_of_integrate_params.md#frag-60a7b414) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`topPoints`](../../../PadicComparison/Duality/LineIntegration.lean/02-projLinePow.component-and-3-more.md#frag-6119e1c7) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`map_map`, `map_def`](14-map_def-and-1-more.md#frag-65e69fa0)
-- [`sectionLift`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-6c2699c3) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`hasLineFormula_of_isTodaCancellation`](../../ProjectiveLine/TiltedLineFormula.lean/20-hasLineFormula_of_isTodaCancellation.md#frag-702d7822) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`HodgeTatePair.contractionPow_galTwist`](../../../PadicComparison/HodgeTate/GaloisWeight.lean/06-HodgeTatePair.contractionPow_galTwist.md#frag-741b17d5) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`map_restrictAlong_etaTensorClass`, `etaTensorClass_naturality`](../../ProjectiveLine/ChernClass.lean/43-etaTensorClass_naturality-and-1-more.md#frag-7942d15e) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`mapThenComp_comp`, `map_comp_assoc`](21-smul_eq_comp-and-6-more.md#frag-79bc79d2)
-- [`pullbackAlong_cross_sectionEquiv`](../Kunneth.lean/03-pullbackAlong_cross_sectionEquiv.md#frag-7a9b392d) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
-- [`bijective_totalH_iff_isBijective`](../../TorsionTheories.lean/17-bijective_totalH_iff_isBijective.md#frag-7feee759) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`map_comp`](19-map_comp.md#frag-8349222d)
-- [`Theory.mulClass_congr_of_eq_on_zeros`](../../ProjectiveLine/ChernClass.lean/21-Theory.mulClass_congr_of_eq_on_zeros.md#frag-85a15042) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`killingMaps`](../../TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-8647e036) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`etaTensorClass_of_hasFlatValues`](../../ProjectiveLine/ChernClass.lean/46-etaTensorClass_of_hasFlatValues.md#frag-87fd11e5) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`testUnitLocus`](../../../PadicComparison/Duality/GoodPairs.lean/04-testSpec-and-2-more.md#frag-89991f9d) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`projLine`](../../ProjectiveLine/ChernClass.lean/23-projLine.md#frag-8aee368c) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`map_restrictAlong_etaClass`](../../ProjectiveLine/ChernClass.lean/45-map_restrictAlong_etaClass.md#frag-8b3102e1) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`exists_isLerayHirschBasis_of_isCohomDense`](../../ProjectiveLine/TiltedLineFormula.lean/08-exists_isLerayHirschBasis_of_isCohomDense.md#frag-8bd2abf3) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`rootPairs`](../../../PadicComparison/Duality/GoodPairs.lean/15-rootPairs.md#frag-8bf903f0) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`pullbackAlong_tensorPoint_mulClass`](../../ProjectiveLine/ChernClass.lean/55-pullbackAlong_tensorPoint_mulClass.md#frag-9055e9da) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`comp_etaAt`](../../ProjectiveLine/ChernClass.lean/53-comp_etaAt.md#frag-9580504b) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`TotalH.cup`](27-TotalH.cup.md#frag-9dc12ac0)
-- [`pairAlg`](../../../PadicComparison/HodgeTate/Map.lean/08-pairAlg.md#frag-a1174d6e) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`sliceEquiv`](../../TorsionTheories.lean/18-sliceEquiv.md#frag-a83f1f84) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`map_foldr_etaAt`](../../../PadicComparison/Duality/LineIntegration.lean/11-map_foldr_etaAt.md#frag-ae993cc0) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`pullbackAlong_tensorPoint_comp_eq_self`](../../PointClass/ProjectiveNonvanishing.lean/18-pullbackAlong_tensorPoint_comp_eq_self.md#frag-b763df59) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`NaturalOp.integrate`](../../../PadicComparison/Duality/LineIntegration.lean/22-NaturalOp.integrate.md#frag-bbb0feb9) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`cross_comp_eq_comp_cross`](../Kunneth.lean/05-cross_comp_eq_comp_cross.md#frag-bbcd7888) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
-- [`affineChart`](../../ProjectiveLine/ChernClass.lean/35-affineChart-and-1-more.md#frag-bf63716f) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`exists_isTodaCancellation`](../../ProjectiveLine/TiltedLineFormula.lean/16-exists_isTodaCancellation.md#frag-cb094efe) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`exists_move_kernel_of_eq_imp_eq`](../../../PadicComparison/Duality/LineIntegration.lean/08-exists_move_kernel_of_eq_imp_eq.md#frag-d8c96b56) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`map_def`, `map_map`](14-map_def-and-1-more.md#frag-c0fc2302)
 - [`mapThenComp`](15-mapThenComp.md#frag-e4e0cfdb)
-- [`isFiniteLerayHirsch_topPoints_of_surjective`](../../../PadicComparison/Duality/LineIntegration.lean/30-isFiniteLerayHirsch_topPoints_of_surjective.md#frag-e4e6b198) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`hodgeTateMap_galois_twist`](../../../PadicComparison/HodgeTate/GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-e64c1fe3) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`sameClassLocus`](../../../PadicComparison/Duality/GoodPairs.lean/10-offClosedFibre-and-1-more.md#frag-e6807c90) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`map_of`, `map_homClass`](18-map_of-and-1-more.md#frag-8271682b)
+- [`map_comp`](19-map_comp.md#frag-8349222d)
+- [`map_pullbackAlong`, `map_extClass`, `map_id`, `naturality`](20-map_pullbackAlong-and-9-more.md#frag-1ce84f66)
+- [`map_comp_assoc`, `mapThenComp_comp`](21-smul_eq_comp-and-6-more.md#frag-9330fed4)
+- [`TotalH.cup`](27-TotalH.cup.md#frag-9dc12ac0)
 - [`TotalH.cup_comp_homClass_right`](28-TotalH.cup_comp_homClass_left-and-1-more.md#frag-f2ab90ef)
+- [`TotalH.pull_twist`](32-TotalH.pull_twist.md#frag-185d251d)
+- [`pullbackAlong_cross_sectionEquiv`](../Kunneth.lean/03-pullbackAlong_cross_sectionEquiv.md#frag-7a9b392d) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`cross_comp_eq_comp_cross`](../Kunneth.lean/05-cross_comp_eq_comp_cross.md#frag-d9ea1ac4) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`lerayHirsch_mapRange_comp`](../../LerayHirsch.lean/05-lerayHirsch_mapRange_comp.md#frag-5aa57e88) · `src/Lib/Cohomology/LerayHirsch.lean`
+- [`pullbackAlong_tensorPoint_comp_eq_self`](../../PointClass/ProjectiveNonvanishing.lean/18-pullbackAlong_tensorPoint_comp_eq_self.md#frag-e3fa5ab2) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`TorsionCoeff.pullbackAlong_tensorPoint_comp_tateAction`](../../ProjectiveLine/ChernClass.lean/16-TorsionCoeff.pullbackAlong_tensorPoint_comp_tateAction.md#frag-4846fde8) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`TorsionCoeff.tateAction_comm`](../../ProjectiveLine/ChernClass.lean/17-TorsionCoeff.tateAction_comm.md#frag-30529181) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`TorsionCoeff.mulClass`](../../ProjectiveLine/ChernClass.lean/18-TorsionCoeff.mulClass.md#frag-4bddb45f) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`TorsionCoeff.mulClass_apply`](../../ProjectiveLine/ChernClass.lean/19-TorsionCoeff.mulClass_apply.md#frag-3fff4596) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`TorsionCoeff.mulClass_naturality`](../../ProjectiveLine/ChernClass.lean/20-TorsionCoeff.mulClass_naturality.md#frag-516e16ea) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`Theory.mulClass_congr_of_eq_on_zeros`](../../ProjectiveLine/ChernClass.lean/21-Theory.mulClass_congr_of_eq_on_zeros.md#frag-85a15042) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`projLine`](../../ProjectiveLine/ChernClass.lean/23-projLine.md#frag-8aee368c) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`projLinePow`](../../ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-03a4d2e8) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`affineChart`](../../ProjectiveLine/ChernClass.lean/35-affineChart-and-1-more.md#frag-bf63716f) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`etaTensorClass_naturality`, `map_restrictAlong_etaTensorClass`](../../ProjectiveLine/ChernClass.lean/43-etaTensorClass_naturality-and-1-more.md#frag-aa414d4a) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`map_restrictAlong_etaClass`](../../ProjectiveLine/ChernClass.lean/45-map_restrictAlong_etaClass.md#frag-8b3102e1) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`etaTensorClass_of_hasFlatValues`](../../ProjectiveLine/ChernClass.lean/46-etaTensorClass_of_hasFlatValues.md#frag-87fd11e5) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`mapThenComp_eq_comp_map`](../../ProjectiveLine/ChernClass.lean/50-mapThenComp_eq_comp_map.md#frag-488a76f8) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`comp_etaAt`](../../ProjectiveLine/ChernClass.lean/53-comp_etaAt.md#frag-9580504b) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`etaAt_naturality`](../../ProjectiveLine/ChernClass.lean/54-etaAt_naturality.md#frag-2fb61a2d) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`pullbackAlong_tensorPoint_mulClass`](../../ProjectiveLine/ChernClass.lean/55-pullbackAlong_tensorPoint_mulClass.md#frag-9055e9da) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`map_etaAt_onElements`](../../ProjectiveLine/ChernClass.lean/61-map_etaAt_onElements.md#frag-0ddfee67) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`comp_restrict_pull_map`](../../ProjectiveLine/ConstantLineFormula.lean/05-comp_restrict_pull_map.md#frag-256d5315) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`exists_isLerayHirschBasis_of_isCohomDense`](../../ProjectiveLine/TiltedLineFormula.lean/08-exists_isLerayHirschBasis_of_isCohomDense.md#frag-8bd2abf3) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`IsTodaCancellation`](../../ProjectiveLine/TiltedLineFormula.lean/13-IsTodaCancellation.md#frag-4492070f) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`IsTodaCancellation.pullbackAlong_comp_map_eq`](../../ProjectiveLine/TiltedLineFormula.lean/14-IsTodaCancellation.pullbackAlong_comp_map_eq.md#frag-2b878d2e) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`exists_isTodaCancellation`](../../ProjectiveLine/TiltedLineFormula.lean/16-exists_isTodaCancellation.md#frag-cb094efe) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`TorsionCoeff.sliceEquiv_mulClass`](../../ProjectiveLine/TiltedLineFormula.lean/17-TorsionCoeff.sliceEquiv_mulClass.md#frag-1a924904) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`isLerayHirschBasis_lineBasis_of_injective`](../../ProjectiveLine/TiltedLineFormula.lean/19-isLerayHirschBasis_lineBasis_of_injective.md#frag-345aef5a) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`hasLineFormula_of_isTodaCancellation`](../../ProjectiveLine/TiltedLineFormula.lean/20-hasLineFormula_of_isTodaCancellation.md#frag-702d7822) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`IsTensorClass`](../../TorsionTheories.lean/05-IsTensorClass.md#frag-0cc5a6e2) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`sectionLift`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-6c2699c3) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`bijective_totalH_iff_isBijective`](../../TorsionTheories.lean/17-bijective_totalH_iff_isBijective.md#frag-7feee759) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`sliceEquiv`](../../TorsionTheories.lean/18-sliceEquiv.md#frag-a83f1f84) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`killingMaps`](../../TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-8647e036) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`IdealFamily.botLocus`, `IdealFamily.topLocus`](../../TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-ace728f3) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`IdealFamily.zerosCoeff`](../../TorsionTheories.lean/25-IdealFamily.zerosCoeff.md#frag-4abaee7f) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`TorsionCoeff.onElements`](../../TorsionTheories.lean/33-TorsionCoeff.onElements.md#frag-f4f6080a) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`testUnitLocus`](../../../PadicComparison/Duality/GoodPairs.lean/04-testSpec-and-2-more.md#frag-89991f9d) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`sameClassLocus`](../../../PadicComparison/Duality/GoodPairs.lean/10-offClosedFibre-and-1-more.md#frag-e6807c90) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`mulClassOp`](../../../PadicComparison/Duality/GoodPairs.lean/13-mulClassOp.md#frag-0b9c3b23) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`rootPairs`](../../../PadicComparison/Duality/GoodPairs.lean/15-rootPairs.md#frag-8bf903f0) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`topPoints`](../../../PadicComparison/Duality/LineIntegration.lean/02-projLinePow.component-and-3-more.md#frag-6119e1c7) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`exists_move_kernel_of_eq_imp_eq`](../../../PadicComparison/Duality/LineIntegration.lean/08-exists_move_kernel_of_eq_imp_eq.md#frag-d8c96b56) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`map_restrictAlong_restrictAlong`](../../../PadicComparison/Duality/LineIntegration.lean/10-map_restrictAlong_restrictAlong.md#frag-f68d8636) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`map_foldr_etaAt`](../../../PadicComparison/Duality/LineIntegration.lean/11-map_foldr_etaAt.md#frag-ae993cc0) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`lineBasis_naturality`](../../../PadicComparison/Duality/LineIntegration.lean/12-lineBasis_naturality.md#frag-2c5a7193) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`integrate_mul_cupClass`](../../../PadicComparison/Duality/LineIntegration.lean/17-integrate_mul_cupClass.md#frag-37a9e255) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`NaturalOp.integrate`](../../../PadicComparison/Duality/LineIntegration.lean/22-NaturalOp.integrate.md#frag-bbb0feb9) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`isFiniteLerayHirsch_of_integrate_params`](../../../PadicComparison/Duality/LineIntegration.lean/29-isFiniteLerayHirsch_of_integrate_params.md#frag-60a7b414) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`isFiniteLerayHirsch_topPoints_of_surjective`](../../../PadicComparison/Duality/LineIntegration.lean/30-isFiniteLerayHirsch_topPoints_of_surjective.md#frag-e4e6b198) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`TotalH.extClass_sign_comm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/04-TotalH.extClass_sign_comm.md#frag-02777a9d) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
+- [`extension`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/10-extension.md#frag-233ae1f8) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
+- [`HodgeTatePair.galTwist`](../../../PadicComparison/HodgeTate/GaloisWeight.lean/05-twistGenericCoeff-and-2-more.md#frag-0051fcdd) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`HodgeTatePair.contractionPow_galTwist`](../../../PadicComparison/HodgeTate/GaloisWeight.lean/06-HodgeTatePair.contractionPow_galTwist.md#frag-741b17d5) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`hodgeTateMap_galois_twist`](../../../PadicComparison/HodgeTate/GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-e64c1fe3) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`pairAlg`](../../../PadicComparison/HodgeTate/Map.lean/08-pairAlg.md#frag-a1174d6e) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-24bbc14a"></a>

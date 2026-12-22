@@ -44,15 +44,15 @@ content_hash: e797afd0e2a2
 **Used by:**
 - [`Space.omega_schrodingerOp_of_mem`](../../DualPair/FiniteAction.lean/12-Space.omega_schrodingerOp_of_mem.md#frag-30700888) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`omega_schrodingerOp_of_mem_supportedOn`](24-omega_schrodingerOp_of_mem_supportedOn.md#frag-4ff65f26)
-- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](../ZeroTerm.lean/21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-1255ab3a) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`namedVector_det_fromCols_eq_boxProd`](../../../../New/Determinant/Exchange/LargeTriple.lean/17-namedVector_det_fromCols_eq_boxProd.md#frag-19ad6228) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`pairWeil_basicCosetRep_inv`](../../Unramified/HeckeTransfer.lean/14-pairWeil_basicCosetRep_inv.md#frag-251c9dfb) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`heckePolyOp_pairWeilTarget`](../../Unramified/HeckeTransfer.lean/20-heckePolyOp_pairWeilTarget.md#frag-35c34830) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`namedVector_det_star_eq_vacElem`](../../../../New/Determinant/Exchange/LargeTriple.lean/18-namedVector_det_star_eq_vacElem.md#frag-5b578b1e) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`sum_heckePolyCoeff_smul_pairWeil`](../../Unramified/HeckeTransfer.lean/15-sum_heckePolyCoeff_smul_pairWeil.md#frag-6baccdca) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`pairWeil_transposeGL_basicCosetRep`](../../Unramified/HeckeTransfer.lean/13-pairWeil_transposeGL_basicCosetRep.md#frag-7dd6300b) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`slice_localDatum`](../Slices.lean/19-slice_localDatum.md#frag-90da110a) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`smul_localDatum`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/02-rankTwist_eq_mul_of_splitting-and-1-more.md#frag-a9aea0f0) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`slice_localDatum`](../Slices.lean/19-slice_localDatum.md#frag-90da110a) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](../ZeroTerm.lean/21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-1255ab3a) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`pairWeil_transposeGL_basicCosetRep`](../../Unramified/HeckeTransfer.lean/13-pairWeil_transposeGL_basicCosetRep.md#frag-7dd6300b) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`pairWeil_basicCosetRep_inv`](../../Unramified/HeckeTransfer.lean/14-pairWeil_basicCosetRep_inv.md#frag-251c9dfb) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`sum_heckePolyCoeff_smul_pairWeil`](../../Unramified/HeckeTransfer.lean/15-sum_heckePolyCoeff_smul_pairWeil.md#frag-6baccdca) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`heckePolyOp_pairWeilTarget`](../../Unramified/HeckeTransfer.lean/20-heckePolyOp_pairWeilTarget.md#frag-35c34830) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`namedVector_det_fromCols_eq_boxProd`](../../../../New/Determinant/Exchange/LargeTriple.lean/17-namedVector_det_fromCols_eq_boxProd.md#frag-19ad6228) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`namedVector_det_star_eq_vacElem`](../../../../New/Determinant/Exchange/LargeTriple.lean/18-namedVector_det_star_eq_vacElem.md#frag-5b578b1e) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`exists_localDatum_adjointDatum_eq_smul`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/08-exists_localDatum_adjointDatum_eq_smul.md#frag-d012575e) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 

@@ -46,7 +46,7 @@ content_hash: 9bbde33b6bd5
 ## 1 · `New.sum_inf_eq_sum_of_covBy` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=90c64bbc2075 noted=90c64bbc2075 -->

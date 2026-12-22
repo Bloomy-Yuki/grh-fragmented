@@ -40,10 +40,10 @@ content_hash: 436eef331db2
 - [`taylorAtZero_eval`](09-taylorAtZero_eval.md#frag-394f0c65)
 
 **Used by:**
-- [`rescale_translatedY_mem_integralSeriesRing`](../../../CM/Integrality/IsogenyIntegrality.lean/04-rescale_translatedY_mem_integralSeriesRing.md#frag-077a44f1) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
-- [`taylorVia_eq_of_eq_theta_pow_mul_eval`](../../../CM/Integrality/IntegralSections.lean/11-taylorVia_eq_of_eq_theta_pow_mul_eval.md#frag-0b440c95) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`derivative_taylorVia_theta_sq`](../../../CM/Integrality/LogTheta.lean/10-derivative_taylorVia_theta_sq.md#frag-6197b18d) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`taylorVia_sigma_sq`](../../../CM/FormalGroup/InseparableDegree.lean/18-taylorVia_sigma_sq.md#frag-7bb6d4cf) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
+- [`taylorVia_eq_of_eq_theta_pow_mul_eval`](../../../CM/Integrality/IntegralSections.lean/11-taylorVia_eq_of_eq_theta_pow_mul_eval.md#frag-0b440c95) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`rescale_translatedY_mem_integralSeriesRing`](../../../CM/Integrality/IsogenyIntegrality.lean/04-rescale_translatedY_mem_integralSeriesRing.md#frag-077a44f1) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
+- [`derivative_taylorVia_theta_sq`](../../../CM/Integrality/LogTheta.lean/10-derivative_taylorVia_theta_sq.md#frag-6197b18d) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`taylorAtZero_monomialSection_eq`](../../../CM/Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-e4e73e69) · `src/Lib/CM/Sigma/ThetaSections.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 436eef331db2
 ## 1 · `taylorAtZero_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=858baad2f353 noted=858baad2f353 -->

@@ -49,17 +49,17 @@ content_hash: c2adb532267c
 - [`exists_smul_eq_or_star`](../../../Derivatives/Field/PrimeDecomposition.lean/46-exists_smul_eq_or_star.md#frag-a40dc1a9) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 
 **Used by:**
+- [`directDatum_ne_zero_iff`](07-directDatum_ne_zero_iff.md#frag-c2d06369)
 - [`directDatum_conj_ne_zero_iff`](08-directDatum_conj_ne_zero_iff.md#frag-3bfc1d8b)
 - [`projOn_translateDatum_mem_standardData`](../ValuationAtLevel.lean/04-projOn_translateDatum_mem_standardData.md#frag-3f2bdf18) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`liftInPairs_gluedDoubleLiftDatum`](../ValuationAtLevel.lean/14-liftInPairs_gluedDoubleLiftDatum.md#frag-550698a3) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`directDatum_ne_zero_iff`](07-directDatum_ne_zero_iff.md#frag-c2d06369)
 <!-- /frag:links -->
 
 <a id="frag-7a783fd8"></a>
 ## 1 · `isSplitLevel_nonInducedPlaces` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a44a49176a03 noted=a44a49176a03 -->

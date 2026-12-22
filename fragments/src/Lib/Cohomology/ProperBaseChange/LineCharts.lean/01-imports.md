@@ -35,16 +35,16 @@ content_hash: 747120c1327f
 <!-- frag:links -->
 **Source:** [`src/Lib/Cohomology/ProperBaseChange/LineCharts.lean` L2–46](../../../../../../src/Lib/Cohomology/ProperBaseChange/LineCharts.lean#L2-L46) · **File overview:** [LineCharts.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Algebra/MultivariatePolynomials.lean`](../../../General/Algebra/MultivariatePolynomials.lean/README.md)
+- [`src/Lib/PadicComparison/Descent/TestCategory.lean`](../../../PadicComparison/Descent/TestCategory.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-13dbc65c"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4af38cbfceb2 noted=4af38cbfceb2 -->
@@ -56,10 +56,7 @@ import Lib.PadicComparison.Descent.TestCategory
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-4baf4bb4"></a>

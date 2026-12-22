@@ -55,7 +55,7 @@ content_hash: 7dcd8c3c1773
 ## 1 · `map_cup_symbolClass_eq_map_symbolClass` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=990b64621480 noted=990b64621480 -->

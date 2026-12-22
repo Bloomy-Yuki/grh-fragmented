@@ -49,24 +49,24 @@ content_hash: 33835054a8f0
 - [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 
 **Used by:**
+- [`apply_shear`](../../Tower/LineGaussSums.lean/22-apply_shear.md#frag-3585d2e2) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`centreCoeff_shear`](../../Tower/LineGaussSums.lean/23-centreCoeff_shear.md#frag-10a31d48) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`exists_linear_centreCoeff`](../../Tower/LineGaussSums.lean/24-exists_linear_centreCoeff.md#frag-fdd03d7b) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`comp_mul_mem_ker`](../../Tower/LineGaussSums.lean/25-comp_mul_mem_ker.md#frag-f199c256) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`exists_isEquivariantLift_eq_thetaLarge_sub_smul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/13-exists_isEquivariantLift_eq_thetaLarge_sub_smul.md#frag-c9cccee1) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
+- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_eq_zero`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/11-New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_.md#frag-63677acc) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`New.Exchange.IsEquivariantLift.partialMean_shear`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/16-New.Exchange.IsEquivariantLift.partialMean_shear.md#frag-2850abed) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`New.Exchange.IsEquivariantLift.exists_linear_partialMean`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/17-New.Exchange.IsEquivariantLift.exists_linear_partialMean.md#frag-86e6bef0) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/18-New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum.md#frag-e32c5249) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md#frag-00d3f495) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`thetaLarge_eq_smul_of_areMatched`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/10-thetaLarge_eq_smul_of_areMatched.md#frag-02e8eff6) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`centreCoeff_shear`](../../Tower/LineGaussSums.lean/23-centreCoeff_shear.md#frag-10a31d48) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
-- [`New.Exchange.IsEquivariantLift.partialMean_shear`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/16-New.Exchange.IsEquivariantLift.partialMean_shear.md#frag-2850abed) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`apply_shear`](../../Tower/LineGaussSums.lean/22-apply_shear.md#frag-3585d2e2) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
-- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_eq_zero`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/11-New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_.md#frag-63677acc) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`New.Exchange.IsEquivariantLift.exists_linear_partialMean`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/17-New.Exchange.IsEquivariantLift.exists_linear_partialMean.md#frag-86e6bef0) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`exists_isEquivariantLift_eq_thetaLarge_sub_smul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/13-exists_isEquivariantLift_eq_thetaLarge_sub_smul.md#frag-c9cccee1) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
-- [`New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/18-New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum.md#frag-e32c5249) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`comp_mul_mem_ker`](../../Tower/LineGaussSums.lean/25-comp_mul_mem_ker.md#frag-f199c256) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
-- [`exists_linear_centreCoeff`](../../Tower/LineGaussSums.lean/24-exists_linear_centreCoeff.md#frag-fdd03d7b) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-bf7369a3"></a>
 ## 1 · `IsEquivariantLift` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aa7b6cb0efaa noted=aa7b6cb0efaa -->

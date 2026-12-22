@@ -47,15 +47,15 @@ content_hash: 01d83493b0eb
 - [`heckeSum`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-fdce7bbd) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 
 **Used by:**
-- [`New.Variety.IsCoefficientSystem`](20-New.Variety.IsCoefficientSystem.md#frag-ca976e8b)
 - [`New.Variety.occursInWeight_of_isTestEigenform`](09-New.Variety.occursInWeight_of_isTestEigenform.md#frag-e18faed9)
+- [`New.Variety.IsCoefficientSystem`](20-New.Variety.IsCoefficientSystem.md#frag-ca976e8b)
 <!-- /frag:links -->
 
 <a id="frag-16826602"></a>
 ## 1 · `New.Variety.IsTestEigenform` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=961b64deb071 noted=961b64deb071 -->

@@ -39,15 +39,15 @@ content_hash: b1babdb98e51
 - [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`conj_inl_sub_one_mul`](22-conj_inl_sub_one_mul.md#frag-b8283f0a)
 - [`norm_conj_inl_le`](21-norm_conj_inl_le.md#frag-bb5afe77)
+- [`conj_inl_sub_one_mul`](22-conj_inl_sub_one_mul.md#frag-b8283f0a)
 <!-- /frag:links -->
 
 <a id="frag-19542e77"></a>
 ## 1 · `conj_inl_sub_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4df190cd06af noted=4df190cd06af -->

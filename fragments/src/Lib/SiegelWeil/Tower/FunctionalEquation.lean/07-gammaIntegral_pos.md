@@ -51,7 +51,7 @@ content_hash: e5f1d0134354
 ## 1 · `gammaIntegral_pos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0513c9cbaf70 noted=0513c9cbaf70 -->

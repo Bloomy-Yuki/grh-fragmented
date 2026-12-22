@@ -39,22 +39,22 @@ content_hash: 67c21069b39c
 - [`rootRadius`](02-rootRadius.md#frag-d01ec6fc)
 
 **Used by:**
-- [`exists_ellVal_eval_piecewise_le_add`](24-exists_ellVal_eval_piecewise_le_add.md#frag-07d46849)
-- [`exists_rootOfUnity_eval_le_gaussVal_add`](19-exists_rootOfUnity_eval_le_gaussVal_add.md#frag-14b372f3)
-- [`sum_card_rootsOfValuation_mul_le`](13-sum_card_rootsOfValuation_mul_le.md#frag-1792321d)
-- [`exists_lt_mul_sum_radiusExponents`](07-exists_lt_mul_sum_radiusExponents.md#frag-65a260f5)
-- [`sum_rootRadius_filter_le_min`](12-sum_rootRadius_filter_le_min.md#frag-749da2ea)
-- [`exists_ellVal_eval_update_le_add`](23-exists_ellVal_eval_update_le_add.md#frag-7e3d5bb4)
-- [`exists_card_rootsOfValuation_mul_le`](14-exists_card_rootsOfValuation_mul_le.md#frag-a6bf87ed)
-- [`exists_rootsOfUnity_ellVal_eval_le_add`](25-exists_rootsOfUnity_ellVal_eval_le_add.md#frag-cfb37f19)
 - [`mem_radiusExponents`](06-mem_radiusExponents.md#frag-f738255e)
+- [`exists_lt_mul_sum_radiusExponents`](07-exists_lt_mul_sum_radiusExponents.md#frag-a596f73d)
+- [`sum_rootRadius_filter_le_min`](12-sum_rootRadius_filter_le_min.md#frag-e380d421)
+- [`sum_card_rootsOfValuation_mul_le`](13-sum_card_rootsOfValuation_mul_le.md#frag-8fe5bded)
+- [`exists_card_rootsOfValuation_mul_le`](14-exists_card_rootsOfValuation_mul_le.md#frag-a6bf87ed)
+- [`exists_rootOfUnity_eval_le_gaussVal_add`](19-exists_rootOfUnity_eval_le_gaussVal_add.md#frag-14b372f3)
+- [`exists_ellVal_eval_update_le_add`](23-exists_ellVal_eval_update_le_add.md#frag-aa8985f6)
+- [`exists_ellVal_eval_piecewise_le_add`](24-exists_ellVal_eval_piecewise_le_add.md#frag-07d46849)
+- [`exists_rootsOfUnity_ellVal_eval_le_add`](25-exists_rootsOfUnity_ellVal_eval_le_add.md#frag-cfb37f19)
 <!-- /frag:links -->
 
 <a id="frag-dd42d7fb"></a>
 ## 1 · `radiusExponents` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f2075e1d8fed noted=f2075e1d8fed -->

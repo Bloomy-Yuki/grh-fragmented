@@ -44,7 +44,7 @@ content_hash: 3944137633a5
 ## 1 · `Nat.Coprime.valuation_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=37abc9be6d1f noted=37abc9be6d1f -->

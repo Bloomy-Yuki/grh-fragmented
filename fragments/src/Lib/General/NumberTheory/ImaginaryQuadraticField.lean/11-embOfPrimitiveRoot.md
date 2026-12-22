@@ -48,7 +48,7 @@ content_hash: 3411c88311fb
 ## 1 · `embOfPrimitiveRoot` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=42ffa22b43e3 noted=42ffa22b43e3 -->

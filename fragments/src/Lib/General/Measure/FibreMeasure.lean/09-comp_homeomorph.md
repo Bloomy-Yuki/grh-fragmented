@@ -46,7 +46,7 @@ content_hash: 7aa4c6fb2b63
 ## 1 · `comp_homeomorph` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=19bc784cf61a noted=19bc784cf61a -->

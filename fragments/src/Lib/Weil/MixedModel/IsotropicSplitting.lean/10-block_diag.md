@@ -47,7 +47,7 @@ content_hash: e0cf08508471
 ## 1 · `block_diag` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5a72035f3d27 noted=5a72035f3d27 -->

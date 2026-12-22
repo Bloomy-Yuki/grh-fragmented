@@ -43,15 +43,15 @@ content_hash: 649fd37fd26c
 
 **Used by:**
 - [`prod_unitSphereMass_mul_div_eq`](16-prod_unitSphereMass_mul_div_eq.md#frag-65a103ee)
-- [`scaledSiegelConst_le`](21-scaledSiegelConst_le.md#frag-b270c61d)
 - [`card_mul_card_classes_mul_prod_le`](19-card_mul_card_classes_mul_prod_le.md#frag-cfd4e507)
+- [`scaledSiegelConst_le`](21-scaledSiegelConst_le.md#frag-b270c61d)
 <!-- /frag:links -->
 
 <a id="frag-4d9478c0"></a>
 ## 1 · `prod_frameMass_mul_div_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6311f73b8e58 noted=6311f73b8e58 -->

@@ -20,7 +20,7 @@
 | 8 | [`isLocalMatching_shintani`](08-isLocalMatching_shintani.md) | lemma | 248–349 | — | — | ⬜ | *not described yet* |
 | 9 | [`exists_baseChange_hasLabel`](09-exists_baseChange_hasLabel.md) | lemma | 352–416 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PrimeDegreeTransfer.lean](../PrimeDegreeTransfer.lean/README.md) · [LiftingGreenCharacters.lean](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`](../PrimeDegreeTransfer.lean/README.md) · [`src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/README.md)
 
-**Used by files:** [LabelCompatibility.lean](../../LocalGlobal/LabelCompatibility.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`](../../LocalGlobal/LabelCompatibility.lean/README.md)
 <!-- /frag:index -->

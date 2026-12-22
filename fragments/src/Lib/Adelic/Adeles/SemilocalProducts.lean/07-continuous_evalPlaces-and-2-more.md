@@ -45,10 +45,10 @@ content_hash: 950bf2e57244
 - [`adeleOfLocal_apply`](05-adeleOfLocal_apply.md#frag-a22f60ce)
 
 **Used by:**
-- [`SplitTameChar.readsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
-- [`locProd_O_eq_map_evalPlaces`, `adeleOfLocal_evalPlaces_mul`](09-mem_integralOff-and-7-more.md#frag-1d9683ba)
-- [`adeleOfLocal_star`](22-adeleOfLocal_star.md#frag-3f271a0f)
+- [`adeleOfLocal_evalPlaces_mul`, `locProd_O_eq_map_evalPlaces`](09-mem_integralOff-and-7-more.md#frag-4502158e)
 - [`instance : StarRing (LocProd S)`](20-instance-StarRing-LocProd-S.md#frag-5627e9ea)
+- [`adeleOfLocal_star`](22-adeleOfLocal_star.md#frag-3f271a0f)
+- [`SplitTameChar.readsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`exists_linear_centreCoeff`](../../../SiegelWeil/Tower/LineGaussSums.lean/24-exists_linear_centreCoeff.md#frag-81370522) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`New.Exchange.IsEquivariantLift.exists_linear_partialMean`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/17-New.Exchange.IsEquivariantLift.exists_linear_partialMean.md#frag-a28795bc) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`sub_adelicFrequency_mul_adeleOfLocal`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/05-sub_adelicFrequency_mul_adeleOfLocal.md#frag-fe9aac53) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`

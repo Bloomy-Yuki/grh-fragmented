@@ -39,7 +39,7 @@ content_hash: 2e4818fa74a2
 - [`IsPrimeWithTwistZero`](25-IsPrimeWithTwistZero.md#frag-ea1d297c)
 
 **Used by:**
-- [`zero_density_quadTwist`](28-zero_density_quadTwist.md#frag-6ae4fe6f)
+- [`zero_density_quadTwist`](28-zero_density_quadTwist.md#frag-ac3ef99c)
 - [`exists_entireL_quadTwist_ne_zero`](29-exists_entireL_quadTwist_ne_zero.md#frag-95ed817c)
 <!-- /frag:links -->
 
@@ -47,7 +47,7 @@ content_hash: 2e4818fa74a2
 ## 1 · `IsBadPrime` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=97b706d92059 noted=97b706d92059 -->

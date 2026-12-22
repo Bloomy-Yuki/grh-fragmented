@@ -41,11 +41,11 @@ content_hash: f309104aaf59
 - [`New.Exchange.HasDeepLevelSizes`](03-New.Exchange.HasDeepLevelSizes.md#frag-86849234)
 
 **Used by:**
-- [`New.Exchange.norm_le_half_of_firstMinimum_lt`](10-New.Exchange.norm_le_half_of_firstMinimum_lt.md#frag-03e95203)
-- [`New.Exchange.norm_realConv_translatedCoeff_le`](12-New.Exchange.norm_realConv_translatedCoeff_le.md#frag-1c6f39ac)
-- [`New.Exchange.norm_typeKernel_inv_mul_sub_le`](09-New.Exchange.norm_typeKernel_inv_mul_sub_le.md#frag-79c2e432)
 - [`New.Exchange.HasDeepLevelSizes.pow_places_le_div`](05-New.Exchange.HasDeepLevelSizes.pow_places_le_div.md#frag-83054aa6)
 - [`New.Exchange.HasDeepLevelSizes.sq_le_pow_mul_firstMinimum`](06-New.Exchange.HasDeepLevelSizes.sq_le_pow_mul_firstMinimum.md#frag-d23f9a72)
+- [`New.Exchange.norm_typeKernel_inv_mul_sub_le`](09-New.Exchange.norm_typeKernel_inv_mul_sub_le.md#frag-79c2e432)
+- [`New.Exchange.norm_le_half_of_firstMinimum_lt`](10-New.Exchange.norm_le_half_of_firstMinimum_lt.md#frag-03e95203)
+- [`New.Exchange.norm_realConv_translatedCoeff_le`](12-New.Exchange.norm_realConv_translatedCoeff_le.md#frag-1c6f39ac)
 - [`New.Exchange.norm_le_half_of_le_firstMinimum`](16-New.Exchange.norm_le_half_of_le_firstMinimum.md#frag-e3d4950c)
 <!-- /frag:links -->
 

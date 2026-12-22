@@ -43,15 +43,15 @@ content_hash: a21f35301b37
 - [`IsPairEdge`](../../../../Lib/Weil/Seesaw.lean/07-pairLift-and-2-more.md#frag-91a482f8) · `src/Lib/Weil/Seesaw.lean`
 
 **Used by:**
-- [`equivariant_and_exists_sum_eq_of_areMatched`](29-equivariant_and_exists_sum_eq_of_areMatched.md#frag-93fa1b76)
 - [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-9f83da65)
+- [`equivariant_and_exists_sum_eq_of_areMatched`](29-equivariant_and_exists_sum_eq_of_areMatched.md#frag-93fa1b76)
 <!-- /frag:links -->
 
 <a id="frag-174ad5bc"></a>
 ## 1 · `IsSquare` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d1f50c0e2b9b noted=d1f50c0e2b9b -->

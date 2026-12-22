@@ -42,51 +42,51 @@ content_hash: 9bef00895733
 
 **Used by:**
 - [`New.exists_twisted_root_of_smul_sub_one`](../CongruenceLevelMatching.lean/07-New.exists_twisted_root_of_smul_sub_one.md#frag-06a2695b) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`exists_isTwistedRoot_of_charpoly_eq`](../../Hilbert90/UnitaryGroups.lean/11-exists_isTwistedRoot_of_charpoly_eq.md#frag-188ef24c) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
-- [`isTameAtLevel_one`](../../Hilbert90/TameActions.lean/06-isTameAtLevel_one.md#frag-19bc8134) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
-- [`IsTameAtLevel.exists_fixed_eq_one_add_smul`](../../Hilbert90/TameActions.lean/24-IsTameAtLevel.exists_fixed_eq_one_add_smul.md#frag-2005e8e6) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
-- [`IsTameAtLevel.exists_algHom_semiconj_quotientNatMap`](../../Hilbert90/TameActions.lean/20-IsTameAtLevel.exists_algHom_semiconj_quotientNatMap.md#frag-245f4557) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
-- [`IsTameAtLevel.hilbert90_unit`](../../Hilbert90/TameActions.lean/27-IsTameAtLevel.hilbert90_unit.md#frag-27c67552) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
-- [`exists_fixed_isUnit_pow_mul_one_add_mul_eq_pow`](../../Hilbert90/UnitaryGroups.lean/09-exists_fixed_isUnit_pow_mul_one_add_mul_eq_pow.md#frag-2a548d21) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
-- [`IsTameAtLevel.pos`, `IsTameAtLevel.exists_dvd_sum_sub_one`, `IsTameAtLevel.apply_eq_self`, `IsTameAtLevel.mem_of_forall_sub_mem`, `IsTameAtLevel.pow_eq_one`](../../Hilbert90/TameActions.lean/02-IsTameAtLevel.apply_eq_self-and-4-more.md#frag-2b013638) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
-- [`IsTameAtLevel.exists_fixed_det_notMem`](../../Hilbert90/TameActions.lean/23-IsTameAtLevel.exists_fixed_det_notMem.md#frag-3fe69c8f) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
-- [`isTameAtLevel_adjoinRoot_of_forall_mk_eq_mk_map`](../../Hilbert90/UnitaryGroups.lean/05-isTameAtLevel_adjoinRoot_of_forall_mk_eq_mk_map.md#frag-4391f421) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
-- [`IsTameAtLevel.exists_smul_mem_span_fixedPoints`](../../Hilbert90/TameActions.lean/21-IsTameAtLevel.exists_smul_mem_span_fixedPoints.md#frag-45677264) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
-- [`exists_isTameAtLevel_intAdeleMap`](../CongruenceLevelMatching.lean/34-exists_isTameAtLevel_intAdeleMap.md#frag-5ae3a93f) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`New.cocyclesSplit_and_isMatchingPair_of_congruence`](../CongruenceLevelMatching.lean/10-New.cocyclesSplit_and_isMatchingPair_of_congruence.md#frag-62ddb70c) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`IsTameAtLevel.exists_norm_of_finite`](../../Hilbert90/TameActions.lean/28-IsTameAtLevel.exists_norm_of_finite.md#frag-8eb6c0d6) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
-- [`IsTwistedRoot`](../../Hilbert90/UnitaryGroups.lean/10-IsTwistedRoot.md#frag-90885dba) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
-- [`IsTameAtLevel.exists_prod_range_pow_apply_eq`](../../Hilbert90/TameActions.lean/29-IsTameAtLevel.exists_prod_range_pow_apply_eq.md#frag-96063062) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
-- [`IsTameAtLevel.of_semiconj`](../../Hilbert90/TameActions.lean/13-IsTameAtLevel.of_semiconj.md#frag-98115e01) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
 - [`New.exists_isNormRoot_and_mem_of_mem`](../CongruenceLevelMatching.lean/09-New.exists_isNormRoot_and_mem_of_mem.md#frag-994b0114) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`isTameAtLevel_gal`](../../Hilbert90/TameActions.lean/05-isTameAtLevel_gal.md#frag-9ea86d4b) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
-- [`IsTameAtLevel.of_sq_eq_one_of_isUnit_sub`](../../Hilbert90/TameActions.lean/07-IsTameAtLevel.of_sq_eq_one_of_isUnit_sub.md#frag-a3c7c7c8) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
-- [`isMatchingLevel_congruenceLevel`](../CongruenceLevelMatching.lean/31-isMatchingLevel_congruenceLevel.md#frag-a4ead7ba) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`New.cocyclesSplit_and_isMatchingPair_of_congruence`](../CongruenceLevelMatching.lean/10-New.cocyclesSplit_and_isMatchingPair_of_congruence.md#frag-62ddb70c) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`isMatchingLevel_congruenceLevel`](../CongruenceLevelMatching.lean/31-isMatchingLevel_congruenceLevel.md#frag-b78f1a24) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`exists_isTameAtLevel_intAdeleMap`](../CongruenceLevelMatching.lean/34-exists_isTameAtLevel_intAdeleMap.md#frag-5ae3a93f) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`exists_isBaseChangeLevel`](../CongruenceLevelMatching.lean/35-exists_isBaseChangeLevel.md#frag-b8ff369d) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`IsTameAtLevel.apply_eq_self`, `IsTameAtLevel.exists_dvd_sum_sub_one`, `IsTameAtLevel.pow_eq_one`, `IsTameAtLevel.pos`, `IsTameAtLevel.mem_of_forall_sub_mem`](../../Hilbert90/TameActions.lean/02-IsTameAtLevel.apply_eq_self-and-4-more.md#frag-426221d0) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`isTameAtLevel_gal`](../../Hilbert90/TameActions.lean/05-isTameAtLevel_gal.md#frag-9ea86d4b) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`isTameAtLevel_one`](../../Hilbert90/TameActions.lean/06-isTameAtLevel_one.md#frag-19bc8134) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`IsTameAtLevel.of_sq_eq_one_of_isUnit_sub`](../../Hilbert90/TameActions.lean/07-IsTameAtLevel.of_sq_eq_one_of_isUnit_sub.md#frag-a3c7c7c8) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`IsProfiniteRing.eqLocus`](../../Hilbert90/TameActions.lean/12-IsProfiniteRing.eqLocus.md#frag-dfd083c6) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`IsTameAtLevel.of_semiconj`](../../Hilbert90/TameActions.lean/13-IsTameAtLevel.of_semiconj.md#frag-98115e01) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`isTameAtLevel_quotientNatMap`](../../Hilbert90/TameActions.lean/19-isTameAtLevel_quotientNatMap.md#frag-c2a36b5c) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`IsTameAtLevel.exists_algHom_semiconj_quotientNatMap`](../../Hilbert90/TameActions.lean/20-IsTameAtLevel.exists_algHom_semiconj_quotientNatMap.md#frag-245f4557) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`IsTameAtLevel.exists_smul_mem_span_fixedPoints`](../../Hilbert90/TameActions.lean/21-IsTameAtLevel.exists_smul_mem_span_fixedPoints.md#frag-45677264) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`IsTameAtLevel.exists_fixed_separating`](../../Hilbert90/TameActions.lean/22-IsTameAtLevel.exists_fixed_separating.md#frag-edb45302) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`IsTameAtLevel.exists_fixed_det_notMem`](../../Hilbert90/TameActions.lean/23-IsTameAtLevel.exists_fixed_det_notMem.md#frag-3fe69c8f) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`IsTameAtLevel.exists_fixed_eq_one_add_smul`](../../Hilbert90/TameActions.lean/24-IsTameAtLevel.exists_fixed_eq_one_add_smul.md#frag-2005e8e6) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`IsTameAtLevel.hilbert90_gl_of_isArtinianRing`](../../Hilbert90/TameActions.lean/25-IsTameAtLevel.hilbert90_gl_of_isArtinianRing.md#frag-de1aa6e5) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`IsTameAtLevel.hilbert90_gl`](../../Hilbert90/TameActions.lean/26-IsTameAtLevel.hilbert90_gl.md#frag-f2ac1c83) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`IsTameAtLevel.hilbert90_unit`](../../Hilbert90/TameActions.lean/27-IsTameAtLevel.hilbert90_unit.md#frag-27c67552) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`IsTameAtLevel.exists_norm_of_finite`](../../Hilbert90/TameActions.lean/28-IsTameAtLevel.exists_norm_of_finite.md#frag-8eb6c0d6) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`IsTameAtLevel.exists_prod_range_pow_apply_eq`](../../Hilbert90/TameActions.lean/29-IsTameAtLevel.exists_prod_range_pow_apply_eq.md#frag-96063062) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`isTameAtLevel_adjoinRoot_of_forall_mk_eq_mk_map`](../../Hilbert90/UnitaryGroups.lean/05-isTameAtLevel_adjoinRoot_of_forall_mk_eq_mk_map.md#frag-4391f421) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
+- [`exists_fixed_isUnit_pow_mul_one_add_mul_eq_pow`](../../Hilbert90/UnitaryGroups.lean/09-exists_fixed_isUnit_pow_mul_one_add_mul_eq_pow.md#frag-c3571b7b) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
+- [`IsTwistedRoot`](../../Hilbert90/UnitaryGroups.lean/10-IsTwistedRoot.md#frag-90885dba) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
+- [`exists_isTwistedRoot_of_charpoly_eq`](../../Hilbert90/UnitaryGroups.lean/11-exists_isTwistedRoot_of_charpoly_eq.md#frag-ef2c947c) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
 - [`exists_fixed_orthonormal_frame`](../../Hilbert90/UnitaryGroups.lean/12-exists_fixed_orthonormal_frame.md#frag-bc502cd3) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
 - [`unitary_hilbert90_at_level`](../../Hilbert90/UnitaryGroups.lean/13-unitary_hilbert90_at_level.md#frag-bd405f97) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
-- [`isTameAtLevel_quotientNatMap`](../../Hilbert90/TameActions.lean/19-isTameAtLevel_quotientNatMap.md#frag-c2a36b5c) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
 - [`exists_isRootChoice`](../../../LocalGL/Shintani/CosetRootChoice.lean/07-exists_isRootChoice.md#frag-c8b8fad7) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
-- [`IsTameAtLevel.hilbert90_gl_of_isArtinianRing`](../../Hilbert90/TameActions.lean/25-IsTameAtLevel.hilbert90_gl_of_isArtinianRing.md#frag-de1aa6e5) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
-- [`IsProfiniteRing.eqLocus`](../../Hilbert90/TameActions.lean/12-IsProfiniteRing.eqLocus.md#frag-dfd083c6) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
-- [`IsTameAtLevel.exists_fixed_separating`](../../Hilbert90/TameActions.lean/22-IsTameAtLevel.exists_fixed_separating.md#frag-edb45302) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
-- [`IsTameAtLevel.hilbert90_gl`](../../Hilbert90/TameActions.lean/26-IsTameAtLevel.hilbert90_gl.md#frag-f2ac1c83) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
-- [`IsProfiniteRing.finite_quotient_natCast`](../../Hilbert90/TameActions.lean/18-IsProfiniteRing.finite_quotient_natCast.md#frag-03e8a34b) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
-- [`IsProfiniteRing.of_retract`](../../Hilbert90/TameActions.lean/10-IsProfiniteRing.of_retract.md#frag-2b7719ac) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
-- [`IsProfiniteRing.of_addEquiv_pi`](../../Hilbert90/TameActions.lean/11-IsProfiniteRing.of_addEquiv_pi.md#frag-2cefc636) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
 - [`isProfiniteRing_intAdeles`](../../Hilbert90/TameActions.lean/09-isProfiniteRing_intAdeles.md#frag-3d6cc418) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`IsProfiniteRing.of_retract`](../../Hilbert90/TameActions.lean/10-IsProfiniteRing.of_retract.md#frag-2b7719ac) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`IsProfiniteRing.of_addEquiv_pi`](../../Hilbert90/TameActions.lean/11-IsProfiniteRing.of_addEquiv_pi.md#frag-3f74c234) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
 - [`IsProfiniteRing.exists_algHom_semiconj`](../../Hilbert90/TameActions.lean/17-IsProfiniteRing.exists_algHom_semiconj.md#frag-9674a00e) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`IsProfiniteRing.finite_quotient_natCast`](../../Hilbert90/TameActions.lean/18-IsProfiniteRing.finite_quotient_natCast.md#frag-03e8a34b) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`U.hasse_principle_coboundary`](../../../Adelic/Landherr.lean/17-U.hasse_principle_coboundary.md#frag-f6a95089) · `src/Lib/Adelic/Landherr.lean`
+- [`IsMatchingPair`](10-IsMatchingPair.md#frag-aa37290e)
+- [`galoisGf`](14-baseChangeGf-and-1-more.md#frag-986e42fa)
+- [`IsMatchingPair.mul`](../GlobalRoot.lean/12-IsMatchingPair.mul.md#frag-d53c460f) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`IsRootQuotient.twistedNorm_eq_mul`](../GlobalRoot.lean/13-IsRootQuotient.twistedNorm_eq_mul.md#frag-a41f1b92) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 - [`New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq`](../TwistedTraceIdentity.lean/10-New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq.md#frag-191e43d4) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`New.isBaseChangeMaps`](../TwistedTraceIdentity.lean/17-New.isBaseChangeMaps.md#frag-1b9668b7) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`New.twisted_trace_identity`](../TwistedTraceIdentity.lean/24-New.twisted_trace_identity.md#frag-331c7574) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 - [`New.exists_isRootQuotient_of_isNormRoot`](../TwistedTraceIdentity.lean/13-New.exists_isRootQuotient_of_isNormRoot.md#frag-39ecf9b8) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 - [`New.smul_charpoly_eq_of_semiconjBy`](../TwistedTraceIdentity.lean/16-New.smul_charpoly_eq_of_semiconjBy.md#frag-43528156) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`IsRootQuotient.twistedNorm_eq_mul`](../GlobalRoot.lean/13-IsRootQuotient.twistedNorm_eq_mul.md#frag-4bbd7c36) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
-- [`galoisGf`](14-baseChangeGf-and-1-more.md#frag-986e42fa)
-- [`IsMatchingPair`](10-IsMatchingPair.md#frag-aa37290e)
-- [`IsMatchingPair.mul`](../GlobalRoot.lean/12-IsMatchingPair.mul.md#frag-d53c460f) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`New.isBaseChangeMaps`](../TwistedTraceIdentity.lean/17-New.isBaseChangeMaps.md#frag-1b9668b7) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 - [`New.exists_isMatchingRoots`](../TwistedTraceIdentity.lean/22-New.exists_isMatchingRoots.md#frag-dc8fed19) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`U.hasse_principle_coboundary`](../../../Adelic/Landherr.lean/17-U.hasse_principle_coboundary.md#frag-f6a95089) · `src/Lib/Adelic/Landherr.lean`
+- [`New.twisted_trace_identity`](../TwistedTraceIdentity.lean/24-New.twisted_trace_identity.md#frag-331c7574) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-61374f17"></a>

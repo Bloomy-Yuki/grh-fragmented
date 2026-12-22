@@ -41,19 +41,19 @@ content_hash: 620aaf4b380f
 - [`exists_isPointLift`](03-exists_isPointLift.md#frag-b40cd2e0)
 
 **Used by:**
-- [`residueBlockDatum_inv_pointLift_mul`](13-residueBlockDatum_inv_pointLift_mul.md#frag-60ec458f)
-- [`normalizedDescent_pointForm`](14-normalizedDescent_pointForm.md#frag-7b9aba71)
+- [`stdClassSum_period_eq_zero`](../FalseLifts/PeriodsOfFalseLifts.lean/13-stdClassSum_period_eq_zero.md#frag-db9e39b2) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`pointForm_mem_integralForms`](../HeckeValues/TwistedValueHeights.lean/05-pointForm_mem_integralForms.md#frag-926acee1) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`isPointLift_pointLift`](09-isPointLift_pointLift.md#frag-bc39ccaf)
 - [`pointForm`](10-pointForm.md#frag-c09e3340)
-- [`stdClassSum_period_eq_zero`](../FalseLifts/PeriodsOfFalseLifts.lean/13-stdClassSum_period_eq_zero.md#frag-db9e39b2) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`residueBlockDatum_inv_pointLift_mul`](13-residueBlockDatum_inv_pointLift_mul.md#frag-9d94364d)
+- [`normalizedDescent_pointForm`](14-normalizedDescent_pointForm.md#frag-7b9aba71)
 <!-- /frag:links -->
 
 <a id="frag-9b570b21"></a>
 ## 1 · `pointLift` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1efaadc158fe noted=1efaadc158fe -->

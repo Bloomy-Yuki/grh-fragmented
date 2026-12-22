@@ -36,7 +36,7 @@
 | 24 | [`pow_dvd_pairing_partialAverage_insert_sub`](24-pow_dvd_pairing_partialAverage_insert_sub.md) | lemma | 538–602 | — | — | ⬜ | *not described yet* |
 | 25 | [`exists_average_mem_defectConditions_and_dvd_sub`](25-exists_average_mem_defectConditions_and_dvd_sub.md) | theorem | 605–662 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Edges.lean](../Edges.lean/README.md) · [FrobeniusFactors.lean](../FrobeniusFactors.lean/README.md)
+**Uses files:** [`src/New/UpperBound/ElementaryDivisors/Edges.lean`](../Edges.lean/README.md) · [`src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`](../FrobeniusFactors.lean/README.md)
 
-**Used by files:** [ElementaryDivisorTheorem.lean](../ElementaryDivisorTheorem.lean/README.md)
+**Used by files:** [`src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`](../ElementaryDivisorTheorem.lean/README.md)
 <!-- /frag:index -->

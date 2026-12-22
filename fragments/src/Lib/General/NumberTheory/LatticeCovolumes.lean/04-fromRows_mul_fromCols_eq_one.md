@@ -46,7 +46,7 @@ content_hash: 29fd1267db0b
 ## 1 · `fromRows_mul_fromCols_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=72d6a5d0636d noted=72d6a5d0636d -->

@@ -50,7 +50,7 @@ content_hash: bee5c5813639
 ## 1 · `IsAppellHumbert.weierstrassPMulSq_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a2602223eab8 noted=a2602223eab8 -->

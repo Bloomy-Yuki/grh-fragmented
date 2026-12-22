@@ -44,8 +44,8 @@ content_hash: 0a2cc97ab063
 - [`Pairing.IsSafe`](../CupProductBound.lean/07-Pairing.wittPairing-and-3-more.md#frag-0b641186) · `src/New/Congruences/Lifting/CupProductBound.lean`
 
 **Used by:**
-- [`isSafeMoveSnd_sum`](../SafeMoves.lean/24-isSafeMoveSnd_sum.md#frag-382e56ba) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`isSafeMoveFst_sum`](../SafeMoves.lean/23-isSafeMoveFst_sum.md#frag-3b93568b) · `src/New/Congruences/Lifting/SafeMoves.lean`
+- [`isSafeMoveSnd_sum`](../SafeMoves.lean/24-isSafeMoveSnd_sum.md#frag-382e56ba) · `src/New/Congruences/Lifting/SafeMoves.lean`
 <!-- /frag:links -->
 
 <a id="frag-bdf8b7de"></a>

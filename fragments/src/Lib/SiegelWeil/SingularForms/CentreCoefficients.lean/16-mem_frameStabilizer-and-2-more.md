@@ -49,8 +49,8 @@ content_hash: 1dfcfd44a10c
 - [`G.adeleMatrix_mul`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`AgreesOnClosure.actsOnFrame`](../UnimodularCoefficients.lean/21-AgreesOnClosure.actsOnFrame.md#frag-dd12c361) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 - [`AgreesOnClosure.closurePart_self`](../UnimodularCoefficients.lean/20-AgreesOnClosure.closurePart_self-and-3-more.md#frag-fa438900) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`AgreesOnClosure.actsOnFrame`](../UnimodularCoefficients.lean/21-AgreesOnClosure.actsOnFrame.md#frag-dd12c361) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-51f94b57"></a>

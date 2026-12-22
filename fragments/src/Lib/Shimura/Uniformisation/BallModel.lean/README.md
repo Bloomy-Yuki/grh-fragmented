@@ -38,7 +38,7 @@
 | 26 | [`IsBallFamily`](26-IsBallFamily.md) | structure | 920–945 | — | — | ⬜ | *not described yet* |
 | 27 | [`exists_isBallFamily`](27-exists_isBallFamily.md) | theorem | 948–1042 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PELThetaTori.lean](../../ThetaModuli/PELThetaTori.lean/README.md) · [MarkedPairs.lean](../../Transfer/MarkedPairs.lean/README.md)
+**Uses files:** [`src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`](../../ThetaModuli/PELThetaTori.lean/README.md) · [`src/Lib/Shimura/Transfer/MarkedPairs.lean`](../../Transfer/MarkedPairs.lean/README.md)
 
-**Used by files:** [TorusModel.lean](../TorusModel.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/Uniformisation/TorusModel.lean`](../TorusModel.lean/README.md)
 <!-- /frag:index -->

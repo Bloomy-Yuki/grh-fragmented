@@ -44,16 +44,16 @@ content_hash: 537c34bc47b6
 - [`rho_integrated`](05-rho_integrated.md#frag-c8cee2e8)
 
 **Used by:**
-- [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](../../MixedModel/ZeroTerm.lean/20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-73f28e9e) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`projReal_eq_self_of_mem_finitePart`](50-projReal_eq_self_of_mem_finitePart.md#frag-af9a747b)
 - [`projOn_omega`](39-projOn_omega.md#frag-e4ce8864)
+- [`projReal_eq_self_of_mem_finitePart`](50-projReal_eq_self_of_mem_finitePart.md#frag-af9a747b)
+- [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](../../MixedModel/ZeroTerm.lean/20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-73f28e9e) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-ed3b699d"></a>
 ## 1 · `integrated_finHeisenbergOp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6c5b83708fdc noted=6c5b83708fdc -->

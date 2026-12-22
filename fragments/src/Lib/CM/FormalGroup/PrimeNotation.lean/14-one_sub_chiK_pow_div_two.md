@@ -43,8 +43,8 @@ content_hash: 067b898ffe81
 - [`chiK_cases`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/31-chiK_cases.md#frag-1cbcfa38) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
-- [`localPrimeSum_eq_tsum`](../../../../New/UpperBound/Size/Estimates.lean/03-localPrimeSum_eq_tsum.md#frag-1c06464e) · `src/New/UpperBound/Size/Estimates.lean`
 - [`hasSum_gammaPrime`](15-hasSum_gammaPrime.md#frag-27963b8f)
+- [`localPrimeSum_eq_tsum`](../../../../New/UpperBound/Size/Estimates.lean/03-localPrimeSum_eq_tsum.md#frag-1c06464e) · `src/New/UpperBound/Size/Estimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-f80ae371"></a>

@@ -44,15 +44,15 @@ content_hash: e74cec87eb2b
 - [`FiniteKilledFixedInj.left_of_isShortExact`](07-FiniteKilledFixedInj.left_of_isShortExact.md#frag-450434be)
 
 **Used by:**
-- [`IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective`](31-IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective.md#frag-7c0a01b5)
 - [`apply_restrictAlong_eq_of_inv_mul_mem`](29-apply_restrictAlong_eq_of_inv_mul_mem.md#frag-c82a1419)
+- [`IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective`](31-IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective.md#frag-7c0a01b5)
 <!-- /frag:links -->
 
 <a id="frag-5e51f518"></a>
 ## 1 · `apply_eq_of_equiv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0169e501ef40 noted=0169e501ef40 -->

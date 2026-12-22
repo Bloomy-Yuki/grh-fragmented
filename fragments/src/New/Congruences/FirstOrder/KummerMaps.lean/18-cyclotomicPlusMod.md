@@ -40,19 +40,19 @@ content_hash: edabbd6e8f1e
 - [`cyclotomicPlus`](14-cyclotomicPlus.md#frag-a8140993)
 
 **Used by:**
-- [`cyclotomicKerPlus_le_ker`, `isOpen_ker_cyclotomicPlusMod`, `cyclotomicPlusMod_apply`](19-cyclotomicPlusMod_apply-and-2-more.md#frag-0683fd94)
-- [`tateTwistPlus_ρ`, `cyclotomicPlusMod_eq_one`, `tateTwistPlus_ρ_eq_one`](21-tateTwistPlus_-and-2-more.md#frag-1a716eaf)
-- [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9)
+- [`cyclotomicPlusMod_apply`, `cyclotomicKerPlus_le_ker`, `isOpen_ker_cyclotomicPlusMod`](19-cyclotomicPlusMod_apply-and-2-more.md#frag-f5d7ac69)
 - [`tateTwistPlus`](20-tateTwistPlus.md#frag-3fda279a)
+- [`tateTwistPlus_ρ`, `tateTwistPlus_ρ_eq_one`, `cyclotomicPlusMod_eq_one`](21-tateTwistPlus_-and-2-more.md#frag-1a716eaf)
+- [`cyclotomicPlusMod_eq_one_of_mem_decompGroup`](26-cyclotomicPlusMod_eq_one_of_mem_decompGroup.md#frag-c17accf1)
+- [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9)
 - [`IsKummerMap.hasKummerType`](32-IsKummerMap.hasKummerType.md#frag-5ff3ab72)
-- [`cyclotomicPlusMod_eq_one_of_mem_decompGroup`](26-cyclotomicPlusMod_eq_one_of_mem_decompGroup.md#frag-ba418c2e)
 <!-- /frag:links -->
 
 <a id="frag-a685a62e"></a>
 ## 1 · `cyclotomicPlusMod` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db0077d12628 noted=db0077d12628 -->

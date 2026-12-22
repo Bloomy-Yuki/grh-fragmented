@@ -48,15 +48,15 @@ content_hash: 8f571e9b29c3
 - [`isOfFinOrder_ψf`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/10-isOfFinOrder_-f-and-4-more.md#frag-fe71570c) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 
 **Used by:**
+- [`exists_integral_isThetaFunction_twelveTaylor_eq`](../../Sharpness/BoundAttained.lean/10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-8dac9625) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
 - [`exists_isThetaProduct_cmCurve`](../IntegralVacuum.lean/10-exists_isThetaProduct_cmCurve.md#frag-59c62679) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`mul_neg_sum_mul_conj_mem_cmCurve_lattice`](../StandardDataProducts.lean/13-mul_neg_sum_mul_conj_mem_cmCurve_lattice.md#frag-62d15d21) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 - [`exists_isVacuumExpansion`](../StandardDataProducts.lean/18-exists_isVacuumExpansion.md#frag-770edfdc) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`exists_integral_isThetaFunction_twelveTaylor_eq`](../../Sharpness/BoundAttained.lean/10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-8dac9625) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
-- [`exists_finHeisenbergOp_rho_eq_smul`](../StandardDataProducts.lean/15-exists_finHeisenbergOp_rho_eq_smul.md#frag-1279db96) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 - [`exists_norm_le_norm_indicatorDatum`](../../Sharpness/BoundAttained.lean/11-exists_norm_le_norm_indicatorDatum.md#frag-283388f8) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
-- [`finHeisenbergOp_mem_standardData`](../JetIntegrality.lean/10-finHeisenbergOp_mem_standardData.md#frag-3fbd158f) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
-- [`upOperator_mem_integralFormsAt`](../../../UpperBound/Divisibility/ColengthAtLevel.lean/10-upOperator_mem_integralFormsAt.md#frag-4ec3d2e8) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
 - [`exists_mul_vacElem_integral_bounded`](../IntegralVacuum.lean/13-exists_mul_vacElem_integral_bounded.md#frag-7aaba4f1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`finHeisenbergOp_mem_standardData`](../JetIntegrality.lean/10-finHeisenbergOp_mem_standardData.md#frag-3fbd158f) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
+- [`exists_finHeisenbergOp_rho_eq_smul`](../StandardDataProducts.lean/15-exists_finHeisenbergOp_rho_eq_smul.md#frag-1279db96) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`upOperator_mem_integralFormsAt`](../../../UpperBound/Divisibility/ColengthAtLevel.lean/10-upOperator_mem_integralFormsAt.md#frag-4ec3d2e8) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-0cd3b5e4"></a>

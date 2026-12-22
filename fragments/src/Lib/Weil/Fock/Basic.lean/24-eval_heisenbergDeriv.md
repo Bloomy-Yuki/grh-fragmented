@@ -48,7 +48,7 @@ content_hash: 4997162ff761
 ## 1 · `eval_heisenbergDeriv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=20f6a0242048 noted=20f6a0242048 -->

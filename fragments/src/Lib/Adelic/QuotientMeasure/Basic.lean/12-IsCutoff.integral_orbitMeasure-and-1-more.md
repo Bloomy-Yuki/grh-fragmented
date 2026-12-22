@@ -42,24 +42,24 @@ content_hash: 63d101b4a9bc
 - [`isCutoff_chosenCutoff`](03-isCutoff_chosenCutoff-and-2-more.md#frag-8112671b)
 
 **Used by:**
-- [`integral_besselKernel_eq_zero_of_not_charsAgree`](../../../../New/Spanning/Unfolding/Climbing.lean/31-integral_besselKernel_eq_zero_of_not_charsAgree.md#frag-3f378164) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`hasSum_amplitudeSum_of_cutoff`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/33-hasSum_amplitudeSum_of_cutoff.md#frag-44599912) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 - [`orbitalIntegral_eq_prod_mul`](../../TraceFormula/TraceComparison.lean/07-orbitalIntegral_eq_prod_mul.md#frag-f48f2651) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`hasSum_amplitudeSum_of_cutoff`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/33-hasSum_amplitudeSum_of_cutoff.md#frag-44599912) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`integral_besselKernel_eq_zero_of_not_charsAgree`](../../../../New/Spanning/Unfolding/Climbing.lean/31-integral_besselKernel_eq_zero_of_not_charsAgree.md#frag-3f378164) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`dense_of_ae_orbitMeasure`](13-dense_of_ae_orbitMeasure.md#frag-732c5861)
+- [`lintegral_orbitMeasure_lintegral`](14-lintegral_orbitMeasure_lintegral.md#frag-90e570f6)
+- [`integrable_quotMeasure_tsum`](23-integrable_quotMeasure_tsum.md#frag-6cd6f31a)
+- [`integral_quotMeasure_tsum_eq`](24-integral_quotMeasure_tsum_eq.md#frag-6b346ee6)
+- [`New.identDistrib_orbitMeasure_comp`](26-New.identDistrib_orbitMeasure_comp.md#frag-7ad6a986)
 - [`instance : NeZero (Γ.quotMeasure μ)`](28-instance-NeZero-.quotMeasure.md#frag-0f047de7)
 - [`isFiniteMeasure_quotMeasure_of_cocompact`](32-isFiniteMeasure_quotMeasure_of_cocompact.md#frag-40334f8f)
-- [`measurePreserving_pi_orbitMeasure`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/04-measurePreserving_pi_orbitMeasure.md#frag-4464df1a) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 - [`New.integral_quotMeasure_stages`](../UnfoldingInStages.lean/03-New.integral_quotMeasure_stages.md#frag-4c2c52c6) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
-- [`integral_quotMeasure_integral`](../../Reduction/DefiniteClassSums.lean/10-integral_quotMeasure_integral.md#frag-6829da91) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
-- [`integral_quotMeasure_tsum_eq`](24-integral_quotMeasure_tsum_eq.md#frag-6b346ee6)
-- [`integrable_quotMeasure_tsum`](23-integrable_quotMeasure_tsum.md#frag-6cd6f31a)
-- [`dense_of_ae_orbitMeasure`](13-dense_of_ae_orbitMeasure.md#frag-732c5861)
-- [`New.identDistrib_orbitMeasure_comp`](26-New.identDistrib_orbitMeasure_comp.md#frag-7ad6a986)
-- [`measurePreserving_quotMeasure_unfold`](../../../SiegelWeil/RallisInner/Doubling.lean/22-measurePreserving_quotMeasure_unfold.md#frag-82e06400) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`lintegral_orbitMeasure_lintegral`](14-lintegral_orbitMeasure_lintegral.md#frag-90e570f6)
 - [`New.integral_quotMeasure_eq_integral_cosetMeasure`](../UnfoldingInStages.lean/05-New.integral_quotMeasure_eq_integral_cosetMeasure.md#frag-ccfc2808) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
 - [`New.integral_quotMeasure_eq_integral_cosetMeasure_prod`](../UnfoldingInStages.lean/09-New.integral_quotMeasure_eq_integral_cosetMeasure_prod.md#frag-d9ae16a5) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
-- [`New.Space.hasSum_integral_translates`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/04-New.Space.hasSum_integral_translates.md#frag-e01ecae7) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
+- [`integral_quotMeasure_integral`](../../Reduction/DefiniteClassSums.lean/10-integral_quotMeasure_integral.md#frag-6829da91) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
+- [`measurePreserving_quotMeasure_unfold`](../../../SiegelWeil/RallisInner/Doubling.lean/22-measurePreserving_quotMeasure_unfold.md#frag-82e06400) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`integral_ideleClass_tsum`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/26-integral_ideleClass_tsum.md#frag-e2b05621) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
+- [`New.Space.hasSum_integral_translates`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/04-New.Space.hasSum_integral_translates.md#frag-e01ecae7) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
+- [`measurePreserving_pi_orbitMeasure`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/04-measurePreserving_pi_orbitMeasure.md#frag-4464df1a) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-ee51d200"></a>

@@ -57,9 +57,9 @@ content_hash: 05d42b22ab91
 - [`letterProj_mk_mem_ainfLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/38-mk_one_mem_ainfLattice-and-1-more.md#frag-0f39a876) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
 **Used by:**
-- [`apply_smul_wittPairing_mem_hodgeFil`](21-apply_smul_wittPairing_mem_hodgeFil.md#frag-5cde9003)
 - [`smul_mem_ainfLattice_of_frobE_smul_mem`](12-smul_mem_ainfLattice_of_frobE_smul_mem.md#frag-70f0ed44)
 - [`mem_withOrders_stdOrders_iff`](14-mem_withOrders_stdOrders_iff.md#frag-db92b69f)
+- [`apply_smul_wittPairing_mem_hodgeFil`](21-apply_smul_wittPairing_mem_hodgeFil.md#frag-5cde9003)
 <!-- /frag:links -->
 
 <a id="frag-dad5add4"></a>

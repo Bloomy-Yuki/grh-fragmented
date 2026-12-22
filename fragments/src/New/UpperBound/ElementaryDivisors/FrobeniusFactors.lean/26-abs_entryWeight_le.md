@@ -49,7 +49,7 @@ content_hash: 678f71c6382e
 ## 1 · `abs_entryWeight_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=51061510ba15 noted=51061510ba15 -->

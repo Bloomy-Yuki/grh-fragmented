@@ -46,15 +46,15 @@ content_hash: ccb2ffda4a62
 - [`IsConjKernelPair.form_mem_rapidFunctions`](14-IsConjKernelPair.form_mem_rapidFunctions-and-1-more.md#frag-b2b1d3bb)
 
 **Used by:**
-- [`Exchange.seesaw_periods`](28-Exchange.seesaw_periods.md#frag-0cf3dc1c)
 - [`Exchange.integral_kernel_mul_forms_eq_integral_periodPairing`](26-Exchange.integral_kernel_mul_forms_eq_integral_periodPairing.md#frag-67053100)
+- [`Exchange.seesaw_periods`](28-Exchange.seesaw_periods.md#frag-0cf3dc1c)
 <!-- /frag:links -->
 
 <a id="frag-2a5361b0"></a>
 ## 1 · `Exchange.integrable_mul_weight_mul_forms` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c1ce90566e97 noted=c1ce90566e97 -->

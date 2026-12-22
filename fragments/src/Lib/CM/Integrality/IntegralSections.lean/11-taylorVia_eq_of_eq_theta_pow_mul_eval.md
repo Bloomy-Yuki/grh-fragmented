@@ -52,7 +52,7 @@ content_hash: bcfd36bcf345
 ## 1 · `taylorVia_eq_of_eq_theta_pow_mul_eval` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f39cfaac13aa noted=f39cfaac13aa -->

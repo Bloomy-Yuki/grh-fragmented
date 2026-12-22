@@ -44,11 +44,12 @@ content_hash: 3ded31b799de
 - [`mem_stdRatPoints_iff`](02-mem_stdRatPoints_iff.md#frag-604b8955)
 - [`New.reindex_equiv`](../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`mem_stdLevel`](../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`New.classSum_card_orbit`](../../Adelic/Hecke/ClassSums.lean/28-New.classSum_card_orbit.md#frag-f1c3d2b9) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
 - [`New.mass_eq_mass_succ_mul_normDensity`](../OneVector/SiegelClassSum.lean/19-New.mass_eq_mass_succ_mul_normDensity.md#frag-1e15e9e7) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`card_classes_eq_card_mul_pow_mul_mass`](../../../New/Spanning/Unfolding/FillingAdmissible.lean/14-card_classes_eq_card_mul_pow_mul_mass.md#frag-7becbf62) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`finrank_principalForms_spaceW`](../../../New/Spanning/SecondMoment/SpanningTheorem.lean/03-finrank_principalForms_spaceW.md#frag-cb8cba94) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`card_classes_eq_card_mul_pow_mul_mass`](../../../New/Spanning/Unfolding/FillingAdmissible.lean/14-card_classes_eq_card_mul_pow_mul_mass.md#frag-7becbf62) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 <!-- /frag:links -->
 
 <a id="frag-086279e1"></a>
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
   rw [mass, h_count]
   exact classSum_card_orbit _ _ () ι.toMonoidHom ι.injective h_stab h_rat h_int
 ```
-<sub>`frag:9beef684` · L85–103 · uses [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`U.reindex`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-ac64e60b), [`mem_stdRatPoints_iff`](02-mem_stdRatPoints_iff.md#frag-604b8955), [`New.reindex_equiv`](../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`stdLevel`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`mem_stdLevel`](../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25), [`mass`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-0aedeaa9)</sub>
+<sub>`frag:9beef684` · L85–103 · uses [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`U.reindex`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-ac64e60b), [`mem_stdRatPoints_iff`](02-mem_stdRatPoints_iff.md#frag-604b8955), [`New.reindex_equiv`](../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`stdLevel`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`mem_stdLevel`](../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25), [`mass`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-0aedeaa9), [`New.classSum_card_orbit`](../../Adelic/Hecke/ClassSums.lean/28-New.classSum_card_orbit.md#frag-f1c3d2b9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

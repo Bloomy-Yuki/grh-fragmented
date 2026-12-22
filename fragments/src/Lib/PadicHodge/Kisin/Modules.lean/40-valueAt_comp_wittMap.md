@@ -44,15 +44,15 @@ content_hash: 0421189aa1a4
 - [`Hom.wittMap`](13-kisinModule-and-9-more.md#frag-3dd3297f)
 
 **Used by:**
-- [`mem_withOrders_of_inclKer`](../../../../New/Congruences/Lifting/SidePoints.lean/25-mem_withOrders_of_inclKer.md#frag-69270328) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`Hom.wittMap_mem_withOrders`](../../../../New/Congruences/Lifting/ExponentLattices.lean/26-Hom.wittMap_mem_withOrders.md#frag-74d1598b) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`mem_withOrders_of_inclKer`](../../../../New/Congruences/Lifting/SidePoints.lean/25-mem_withOrders_of_inclKer.md#frag-69270328) · `src/New/Congruences/Lifting/SidePoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-1fe97e37"></a>
 ## 1 · `valueAt_comp_wittMap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=73bf63902fd9 noted=73bf63902fd9 -->

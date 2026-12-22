@@ -46,8 +46,8 @@ content_hash: 751350cb760b
 - [`eq_comp_structureMap_of_ker_le`](../GrothendieckSymbol.lean/02-eq_comp_structureMap_of_ker_le.md#frag-4688c093) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 
 **Used by:**
-- [`New.Variety.ellAdicCohom.woods_hole`](../../WoodsHole.lean/05-New.Variety.ellAdicCohom.woods_hole.md#frag-9c0cde14) · `src/Lib/Cohomology/WoodsHole.lean`
 - [`New.Variety.exists_map_separating_class`](../../PointClass/LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.ellAdicCohom.woods_hole`](../../WoodsHole.lean/05-New.Variety.ellAdicCohom.woods_hole.md#frag-9c0cde14) · `src/Lib/Cohomology/WoodsHole.lean`
 <!-- /frag:links -->
 
 <a id="frag-2b06fc85"></a>

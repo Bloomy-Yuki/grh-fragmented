@@ -39,16 +39,16 @@ content_hash: 27c5f1c15618
 - [`_root_.New.PadicPlace.ofIso`](17-groupAlgAction-and-4-more.md#frag-f31e600f)
 
 **Used by:**
-- [`exists_operator_det_clearingBound`](../../Congruences/FirstOrder/DenominatorBound.lean/38-exists_operator_det_clearingBound.md#frag-79ef2ae2) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`mem_integralForms_ofIso_iff`](../../Congruences/FirstOrder/DenominatorBound.lean/29-mem_integralForms_ofIso_iff.md#frag-d7656dd3) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`exists_operator_ellVal_le_liftValuationBound`](../../Congruences/FirstOrder/DenominatorBound.lean/36-exists_operator_ellVal_le_liftValuationBound.md#frag-ea6629b6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_operator_det_clearingBound`](../../Congruences/FirstOrder/DenominatorBound.lean/38-exists_operator_det_clearingBound.md#frag-79ef2ae2) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-f6320747"></a>
 ## 1 · `_root_.New.PadicPlace.ιₚ_ofIso` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5eb0179b9d21 noted=5eb0179b9d21 -->

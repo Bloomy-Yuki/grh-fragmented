@@ -39,18 +39,18 @@ content_hash: fe9a19216864
 - [`polyAction`](02-polyAction.md#frag-60c39099)
 
 **Used by:**
-- [`tieIdeal_le`](35-tieIdeal_le.md#frag-180b7fea)
-- [`tie_mem_traceLeftIdeal`](34-tie_mem_traceLeftIdeal.md#frag-7d6a267b)
 - [`exists_mulVec_eq_add_mul_of_mem_tiedRows`](../RibetLemma.lean/04-exists_mulVec_eq_add_mul_of_mem_tiedRows.md#frag-afebcad2) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`smul_one_mem_traceLeftIdeal`](33-smul_one_mem_traceLeftIdeal.md#frag-b2e98672)
 - [`mem_traceLeftIdeal_of_forall`](14-mem_traceLeftIdeal_of_forall.md#frag-edde15ff)
+- [`smul_one_mem_traceLeftIdeal`](33-smul_one_mem_traceLeftIdeal.md#frag-b2e98672)
+- [`tie_mem_traceLeftIdeal`](34-tie_mem_traceLeftIdeal.md#frag-7d6a267b)
+- [`tieIdeal_le`](35-tieIdeal_le.md#frag-180b7fea)
 <!-- /frag:links -->
 
 <a id="frag-47113cfb"></a>
 ## 1 · `traceLeftIdeal` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=574738dfd08d noted=574738dfd08d -->

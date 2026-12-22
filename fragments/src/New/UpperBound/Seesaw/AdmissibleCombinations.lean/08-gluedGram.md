@@ -38,17 +38,17 @@ content_hash: 4614075767ec
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`gluedGram_mul_eq_one`](10-gluedGram_mul_eq_one.md#frag-343f4aa2)
-- [`isUnimodular_gradedLatticeBasis_gram`](14-isUnimodular_gradedLatticeBasis_gram.md#frag-71d6180a)
-- [`gram_gradedLatticeBasis_eq_gluedGram`](13-gram_gradedLatticeBasis_eq_gluedGram.md#frag-81e0f464)
 - [`map_gluedGram`](09-eq_rev_iff_of_odd-and-2-more.md#frag-a53657af)
+- [`gluedGram_mul_eq_one`](10-gluedGram_mul_eq_one.md#frag-343f4aa2)
+- [`gram_gradedLatticeBasis_eq_gluedGram`](13-gram_gradedLatticeBasis_eq_gluedGram.md#frag-81e0f464)
+- [`isUnimodular_gradedLatticeBasis_gram`](14-isUnimodular_gradedLatticeBasis_gram.md#frag-71d6180a)
 <!-- /frag:links -->
 
 <a id="frag-846beeb6"></a>
 ## 1 · `gluedGram` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=11ad9b3d929f noted=11ad9b3d929f -->

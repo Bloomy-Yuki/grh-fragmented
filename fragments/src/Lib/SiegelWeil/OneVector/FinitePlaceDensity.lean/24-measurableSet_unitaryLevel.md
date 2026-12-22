@@ -43,21 +43,21 @@ content_hash: 77b6193804d1
 - [`unitaryLevel_open_compact`](10-unitaryLevel_open_compact.md#frag-36a33136)
 
 **Used by:**
-- [`setLIntegral_congruenceSubgroup_integral_sq`](../../../../New/Spanning/Frames/BesselVector.lean/22-setLIntegral_congruenceSubgroup_integral_sq.md#frag-5d8c8918) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`ascConv_mconv_unfolding`](26-ascConv_mconv_unfolding.md#frag-61f4342b)
-- [`sum_headSumNormSq_le_fiberPairing`](../../../../New/Spanning/Frames/TopFloor.lean/15-sum_headSumNormSq_le_fiberPairing.md#frag-8ede98e5) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`IsFillingData.card_reducedImage_mul_measure_congruenceSubgroup_eq`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/24-IsFillingData.card_reducedImage_mul_measure_congruenceSubgro.md#frag-93a08631) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`setLIntegral_congruenceSubgroup_integral_sq`](../../../../New/Spanning/Frames/BesselVector.lean/22-setLIntegral_congruenceSubgroup_integral_sq.md#frag-5d8c8918) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`unipotentMass_mul_inner_besselVector`](../../../../New/Spanning/Frames/BesselVector.lean/25-unipotentMass_mul_inner_besselVector.md#frag-db291112) · `src/New/Spanning/Frames/BesselVector.lean`
-- [`massIntegral_le_main_add_error`](../../../../New/Spanning/Frames/FiniteShells.lean/23-massIntegral_le_main_add_error.md#frag-dd80d92f) · `src/New/Spanning/Frames/FiniteShells.lean`
-- [`isMulLeftInvariant_haar_inv`](../../../../New/Spanning/MainTerm/FillingLevel.lean/19-isMulLeftInvariant_haar_inv.md#frag-e4a1f71e) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 - [`setLIntegral_compl_congruenceSubgroup_le_pow`](../../../../New/Spanning/Frames/FiniteShells.lean/21-setLIntegral_compl_congruenceSubgroup_le_pow.md#frag-ef2487f0) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`massIntegral_le_main_add_error`](../../../../New/Spanning/Frames/FiniteShells.lean/23-massIntegral_le_main_add_error.md#frag-dd80d92f) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`sum_headSumNormSq_le_fiberPairing`](../../../../New/Spanning/Frames/TopFloor.lean/15-sum_headSumNormSq_le_fiberPairing.md#frag-8ede98e5) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`isMulLeftInvariant_haar_inv`](../../../../New/Spanning/MainTerm/FillingLevel.lean/19-isMulLeftInvariant_haar_inv.md#frag-e4a1f71e) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`IsFillingData.card_reducedImage_mul_measure_congruenceSubgroup_eq`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/24-IsFillingData.card_reducedImage_mul_measure_congruenceSubgro.md#frag-93a08631) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 <!-- /frag:links -->
 
 <a id="frag-954a6409"></a>
 ## 1 · `measurableSet_unitaryLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f5a5b159fe36 noted=f5a5b159fe36 -->

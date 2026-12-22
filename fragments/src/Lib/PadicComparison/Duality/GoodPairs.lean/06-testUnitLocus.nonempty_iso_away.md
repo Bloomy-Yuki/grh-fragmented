@@ -49,7 +49,7 @@ content_hash: 03dae2467a12
 ## 1 · `testUnitLocus.nonempty_iso_away` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8aa31bb0c423 noted=8aa31bb0c423 -->

@@ -38,28 +38,28 @@ content_hash: ded1a82dd203
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`choiceFn`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/12-choiceFn.md#frag-1e4e8eaa) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
-- [`matchedPoly_of_isEmpty`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/27-matchedPoly_of_isEmpty.md#frag-2b8fc0a2) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`matchedPoly_constantRows`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/24-matchedPoly_constantRows.md#frag-55827ce2) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`map_pairedDetProd`](../Polarisation.lean/04-map_pairedDetProd.md#frag-9f19d72a) · `src/Lib/GLn/SchurModule/Polarisation.lean`
 - [`pairedDetProd_mem_nablaFamily`](../Polarisation.lean/05-pairedDetProd_mem_nablaFamily.md#frag-6e1113f2) · `src/Lib/GLn/SchurModule/Polarisation.lean`
 - [`rowSubst_pairedDetProd_X`](../Polarisation.lean/06-rowSubst_pairedDetProd_X.md#frag-6e46fb8d) · `src/Lib/GLn/SchurModule/Polarisation.lean`
-- [`exists_mul_stdClassSum_eq_carrierForm`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/08-exists_mul_stdClassSum_eq_carrierForm.md#frag-71767cbb) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`matchedPoly_smul`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/07-matchedPoly_smul.md#frag-72ee9913) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`integral_carrierForm_mul_eq_card_mul_choiceFn`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/25-integral_carrierForm_mul_eq_card_mul_choiceFn.md#frag-775cd889) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`exists_sum_choiceFn_eq_integral`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/15-exists_sum_choiceFn_eq_integral.md#frag-800893f4) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`matchedPoly`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/06-matchedPoly.md#frag-9ade5a38) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`map_pairedDetProd`](../Polarisation.lean/04-map_pairedDetProd.md#frag-9f19d72a) · `src/Lib/GLn/SchurModule/Polarisation.lean`
-- [`exists_stackedDetProd_eq_sum_unitary`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/17-exists_stackedDetProd_eq_sum_unitary.md#frag-b64b647b) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`realPairWeil_mem_span_pairedDetProd`](../../../SiegelWeil/Reproduction.lean/06-realPairWeil_mem_span_pairedDetProd.md#frag-da59abe8) · `src/Lib/SiegelWeil/Reproduction.lean`
 - [`exists_pairedDetProd_eq_sum_unitary`](../Polarisation.lean/07-exists_pairedDetProd_eq_sum_unitary.md#frag-fd513c36) · `src/Lib/GLn/SchurModule/Polarisation.lean`
+- [`realPairWeil_mem_span_pairedDetProd`](../../../SiegelWeil/Reproduction.lean/06-realPairWeil_mem_span_pairedDetProd.md#frag-da59abe8) · `src/Lib/SiegelWeil/Reproduction.lean`
+- [`matchedPoly`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/06-matchedPoly.md#frag-9ade5a38) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`matchedPoly_smul`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/07-matchedPoly_smul.md#frag-72ee9913) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`realPairWeil_matchedPoly`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/11-realPairWeil_matchedPoly.md#frag-fee59d6f) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`exists_stackedDetProd_eq_sum_unitary`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/17-exists_stackedDetProd_eq_sum_unitary.md#frag-b64b647b) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`matchedPoly_of_isEmpty`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/27-matchedPoly_of_isEmpty.md#frag-2b8fc0a2) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`choiceFn`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/12-choiceFn.md#frag-1e4e8eaa) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`exists_sum_choiceFn_eq_integral`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/15-exists_sum_choiceFn_eq_integral.md#frag-800893f4) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`exists_mul_stdClassSum_eq_carrierForm`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/08-exists_mul_stdClassSum_eq_carrierForm.md#frag-71767cbb) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`matchedPoly_constantRows`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/24-matchedPoly_constantRows.md#frag-55827ce2) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`integral_carrierForm_mul_eq_card_mul_choiceFn`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/25-integral_carrierForm_mul_eq_card_mul_choiceFn.md#frag-775cd889) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-01b66073"></a>
 ## 1 · `pairedDetProd` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f5d154e6058f noted=f5d154e6058f -->

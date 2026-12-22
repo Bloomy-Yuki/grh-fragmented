@@ -50,7 +50,7 @@ content_hash: 1514a2480c3d
 ## 1 · `newRow_tupleAction` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fdc6740560ea noted=fdc6740560ea -->

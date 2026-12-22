@@ -48,7 +48,7 @@ content_hash: aa903f06d570
 ## 1 · `formAdjoint_inclMatrix` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=61a0d30a20a8 noted=61a0d30a20a8 -->

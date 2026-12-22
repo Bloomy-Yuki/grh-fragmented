@@ -39,8 +39,8 @@ content_hash: 6549a58c8ed2
 - [`ResField`](../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`residueBlockDatum_inv_pointLift_mul`](13-residueBlockDatum_inv_pointLift_mul.md#frag-60ec458f)
 - [`inner_pointForm_kernelForm`](../HeckeValues/TwistedValueHeights.lean/13-inner_pointForm_kernelForm.md#frag-d80bddda) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`residueBlockDatum_inv_pointLift_mul`](13-residueBlockDatum_inv_pointLift_mul.md#frag-9d94364d)
 - [`normalizedDescent_pointForm`](14-normalizedDescent_pointForm.md#frag-f87a9ad1)
 <!-- /frag:links -->
 
@@ -48,7 +48,7 @@ content_hash: 6549a58c8ed2
 ## 1 · `pointFormDatum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=be5226b9bd96 noted=be5226b9bd96 -->

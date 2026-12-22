@@ -45,7 +45,7 @@ content_hash: ce84d8aa1ec4
 ## 1 · `norm_eval_one_lt_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cd97a5938123 noted=cd97a5938123 -->

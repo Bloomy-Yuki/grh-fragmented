@@ -39,15 +39,15 @@ content_hash: 5586090d2aea
 - [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`New.Variety.finrank_cotangent_le`](10-New.Variety.finrank_cotangent_le.md#frag-7e1f0942)
 - [`New.Variety.exists_span_differentials`](04-New.Variety.exists_span_differentials.md#frag-be6ddbba)
+- [`New.Variety.finrank_cotangent_le`](10-New.Variety.finrank_cotangent_le.md#frag-7e1f0942)
 <!-- /frag:links -->
 
 <a id="frag-181d95ce"></a>
 ## 1 · `New.Variety.span_tmul_differential` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1c86cb5ba6c6 noted=1c86cb5ba6c6 -->

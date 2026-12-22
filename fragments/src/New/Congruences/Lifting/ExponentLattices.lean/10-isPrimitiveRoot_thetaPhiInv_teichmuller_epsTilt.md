@@ -54,7 +54,7 @@ content_hash: c3a0e0a75380
 ## 1 · `isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c409f64b0fe0 noted=c409f64b0fe0 -->

@@ -45,7 +45,7 @@ content_hash: 6ec18c45e030
 ## 1 · `index_comap_lt_of_char_ne_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=54c7ffc7b9a8 noted=54c7ffc7b9a8 -->

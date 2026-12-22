@@ -49,7 +49,7 @@ content_hash: 7a09ff88237e
 ## 1 · `instance : (volume : Measure (Gf E n)).IsMulRightInvariant` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=804cc5eba2e2 noted=804cc5eba2e2 -->

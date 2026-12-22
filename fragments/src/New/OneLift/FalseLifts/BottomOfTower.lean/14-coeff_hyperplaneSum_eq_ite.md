@@ -49,7 +49,7 @@ content_hash: 29b9b9eaa9f9
 ## 1 · `coeff_hyperplaneSum_eq_ite` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bea0ce46398a noted=bea0ce46398a -->

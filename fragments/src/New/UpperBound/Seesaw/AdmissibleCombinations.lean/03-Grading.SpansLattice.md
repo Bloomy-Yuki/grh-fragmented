@@ -44,39 +44,39 @@ content_hash: 817441668a23
 - [`gradedLatticeBasis`](02-gradedLatticeBasis.md#frag-6372767b)
 
 **Used by:**
-- [`liftsNeighbours_middleDoubleLift`](../AdmissibleEvaluation.lean/25-liftsNeighbours_middleDoubleLift.md#frag-11d4cdc2) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`SpansLattice.hasLatticeBounds_or_latticeSplitsAt`](../Sandwich.lean/10-SpansLattice.hasLatticeBounds_or_latticeSplitsAt.md#frag-21b82a21) · `src/New/UpperBound/Seesaw/Sandwich.lean`
-- [`mem_lattice_and_stringProj_eq_zero_iff`](../StandardLines.lean/16-mem_lattice_and_stringProj_eq_zero_iff.md#frag-4aa8cda2) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`odd_and_exists_place_of_notMem_latticeMinus`](../StandardLines.lean/23-odd_and_exists_place_of_notMem_latticeMinus.md#frag-4c898881) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`Grading.inclXFin_mem_levelOf`](../GluedLevel.lean/05-Grading.inclXFin_mem_levelOf.md#frag-4d773ac6) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
-- [`exists_pole_of_notMem_latticeMinus`](../StandardLines.lean/20-exists_pole_of_notMem_latticeMinus.md#frag-5744049e) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`exists_zeroTermFin_splitting_vacElem_eq_sum`](../AdmissibleEvaluation.lean/23-exists_zeroTermFin_splitting_vacElem_eq_sum.md#frag-66a488d0) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`mem_latticePlus_iff`](../StandardLines.lean/15-mem_latticePlus_iff.md#frag-6cbd8543) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`isGraded`](../StandardLines.lean/13-isGraded.md#frag-6fcc2205) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`_root_.New.Grading.isIntMatrix_gradeZeroRows`](../AdmissibleEvaluation.lean/08-_root_.New.Grading.isIntMatrix_gradeZeroRows.md#frag-70610e46) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`Grading.exists_inclXFin_sub_one_eq`](../GluedLevel.lean/02-Grading.exists_inclXFin_sub_one_eq.md#frag-861c24af) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
-- [`liftsNeighbours_lastDoubleLift`](../AdmissibleEvaluation.lean/28-liftsNeighbours_lastDoubleLift.md#frag-8a136d8d) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`exists_place_generates_of_notMem_latticeMinus`](../StandardLines.lean/22-exists_place_generates_of_notMem_latticeMinus.md#frag-93bc96be) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`zeroTermLattice_splitting_eq`](../AdmissibleEvaluation.lean/16-zeroTermLattice_splitting_eq.md#frag-a7f7472b) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`mem_latticeMinus_iff`](../StandardLines.lean/14-mem_latticeMinus_iff.md#frag-a86a80a3) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`map_stringMapFin_latticePlus`](../StandardLines.lean/19-map_stringMapFin_latticePlus.md#frag-abfcc1e0) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`Grading.inclXFin_mem_stdLevel`](../GluedLevel.lean/03-Grading.inclXFin_mem_stdLevel.md#frag-ac240efa) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
-- [`exists_gradedLatticeBasis_mulVec_eq`](../StandardLines.lean/11-exists_gradedLatticeBasis_mulVec_eq.md#frag-b4018aa8) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`isIntMatrix_latticeLift`](../AdmissibleEvaluation.lean/15-isIntMatrix_latticeLift.md#frag-be3d6a58) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`stringSum_mem_latticePlus_iff`](../StandardLines.lean/18-stringSum_mem_latticePlus_iff.md#frag-bfeda86f) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`mem_lattice_iff`](../StandardLines.lean/12-mem_lattice_iff.md#frag-c065abd2) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`stringSum_mem_latticeMinus_iff`](../StandardLines.lean/17-stringSum_mem_latticeMinus_iff.md#frag-d1d5158b) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`isAdmissibleEval_finEval`](../AdmissibleEvaluation.lean/24-isAdmissibleEval_finEval.md#frag-d7f28c65) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`odd_of_notMem_latticeMinus`](../StandardLines.lean/21-odd_of_notMem_latticeMinus.md#frag-de1d40ba) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 - [`inv_xFin_mulVec_mem_of_spansLattice`](../AdmissibleEvaluation.lean/02-inv_xFin_mulVec_mem_of_spansLattice.md#frag-ea81081d) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`_root_.New.Grading.isIntMatrix_gradeZeroRows`](../AdmissibleEvaluation.lean/08-_root_.New.Grading.isIntMatrix_gradeZeroRows.md#frag-70610e46) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`isIntMatrix_latticeLift`](../AdmissibleEvaluation.lean/15-isIntMatrix_latticeLift.md#frag-be3d6a58) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`zeroTermLattice_splitting_eq`](../AdmissibleEvaluation.lean/16-zeroTermLattice_splitting_eq.md#frag-a7f7472b) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`exists_zeroTermFin_splitting_vacElem_eq_sum`](../AdmissibleEvaluation.lean/23-exists_zeroTermFin_splitting_vacElem_eq_sum.md#frag-66a488d0) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`isAdmissibleEval_finEval`](../AdmissibleEvaluation.lean/24-isAdmissibleEval_finEval.md#frag-d7f28c65) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`liftsNeighbours_middleDoubleLift`](../AdmissibleEvaluation.lean/25-liftsNeighbours_middleDoubleLift.md#frag-11d4cdc2) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`liftsNeighbours_lastDoubleLift`](../AdmissibleEvaluation.lean/28-liftsNeighbours_lastDoubleLift.md#frag-8a136d8d) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`Grading.exists_inclXFin_sub_one_eq`](../GluedLevel.lean/02-Grading.exists_inclXFin_sub_one_eq.md#frag-861c24af) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
+- [`Grading.inclXFin_mem_stdLevel`](../GluedLevel.lean/03-Grading.inclXFin_mem_stdLevel.md#frag-ac240efa) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
+- [`Grading.inclXFin_mem_levelOf`](../GluedLevel.lean/05-Grading.inclXFin_mem_levelOf.md#frag-4d773ac6) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
+- [`SpansLattice.hasLatticeBounds_or_latticeSplitsAt`](../Sandwich.lean/10-SpansLattice.hasLatticeBounds_or_latticeSplitsAt.md#frag-21b82a21) · `src/New/UpperBound/Seesaw/Sandwich.lean`
 - [`SpansLattice.hasBoundedOrbit_zero`](../Sandwich.lean/12-SpansLattice.hasBoundedOrbit_zero.md#frag-f803030e) · `src/New/UpperBound/Seesaw/Sandwich.lean`
+- [`exists_gradedLatticeBasis_mulVec_eq`](../StandardLines.lean/11-exists_gradedLatticeBasis_mulVec_eq.md#frag-b4018aa8) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`mem_lattice_iff`](../StandardLines.lean/12-mem_lattice_iff.md#frag-c065abd2) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`isGraded`](../StandardLines.lean/13-isGraded.md#frag-6fcc2205) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`mem_latticeMinus_iff`](../StandardLines.lean/14-mem_latticeMinus_iff.md#frag-a86a80a3) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`mem_latticePlus_iff`](../StandardLines.lean/15-mem_latticePlus_iff.md#frag-6cbd8543) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`mem_lattice_and_stringProj_eq_zero_iff`](../StandardLines.lean/16-mem_lattice_and_stringProj_eq_zero_iff.md#frag-4aa8cda2) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`stringSum_mem_latticeMinus_iff`](../StandardLines.lean/17-stringSum_mem_latticeMinus_iff.md#frag-d1d5158b) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`stringSum_mem_latticePlus_iff`](../StandardLines.lean/18-stringSum_mem_latticePlus_iff.md#frag-bfeda86f) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`map_stringMapFin_latticePlus`](../StandardLines.lean/19-map_stringMapFin_latticePlus.md#frag-abfcc1e0) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`exists_pole_of_notMem_latticeMinus`](../StandardLines.lean/20-exists_pole_of_notMem_latticeMinus.md#frag-5744049e) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`odd_of_notMem_latticeMinus`](../StandardLines.lean/21-odd_of_notMem_latticeMinus.md#frag-de1d40ba) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`exists_place_generates_of_notMem_latticeMinus`](../StandardLines.lean/22-exists_place_generates_of_notMem_latticeMinus.md#frag-93bc96be) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`odd_and_exists_place_of_notMem_latticeMinus`](../StandardLines.lean/23-odd_and_exists_place_of_notMem_latticeMinus.md#frag-4c898881) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 <!-- /frag:links -->
 
 <a id="frag-80843333"></a>
 ## 1 · `Grading.SpansLattice` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=991aa474f124 noted=991aa474f124 -->

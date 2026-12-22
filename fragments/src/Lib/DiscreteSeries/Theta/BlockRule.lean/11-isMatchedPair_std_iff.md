@@ -49,7 +49,7 @@ content_hash: 0ea1bab68b0e
 ## 1 · `isMatchedPair_std_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=898c272787dd noted=898c272787dd -->

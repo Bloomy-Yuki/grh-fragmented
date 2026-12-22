@@ -45,7 +45,7 @@ content_hash: da5782202d31
 ## 1 · `instance : IsProbabilityMeasure (haarK ε)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=68f7c05206e5 noted=68f7c05206e5 -->

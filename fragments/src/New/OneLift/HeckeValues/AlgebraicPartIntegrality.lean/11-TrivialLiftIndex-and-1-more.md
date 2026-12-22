@@ -44,11 +44,11 @@ content_hash: d7294767346f
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`mul_kernelPairing_mem_embValRing`](15-mul_kernelPairing_mem_embValRing.md#frag-1634709b)
-- [`norm_sq_trivialLift_eq_sum`](14-norm_sq_trivialLift_eq_sum.md#frag-1665c189)
 - [`trivialLift_apply_eq_sum_smul`](12-trivialLift_apply_eq_sum_smul.md#frag-19306de6)
-- [`isIntegralMeasure_integralAlgebraicPart`](16-isIntegralMeasure_integralAlgebraicPart.md#frag-1e562d56)
 - [`kernelPairing`](13-kernelPairing.md#frag-9f5ca392)
+- [`norm_sq_trivialLift_eq_sum`](14-norm_sq_trivialLift_eq_sum.md#frag-1665c189)
+- [`mul_kernelPairing_mem_embValRing`](15-mul_kernelPairing_mem_embValRing.md#frag-1634709b)
+- [`isIntegralMeasure_integralAlgebraicPart`](16-isIntegralMeasure_integralAlgebraicPart.md#frag-1e562d56)
 <!-- /frag:links -->
 
 <a id="frag-36251e73"></a>

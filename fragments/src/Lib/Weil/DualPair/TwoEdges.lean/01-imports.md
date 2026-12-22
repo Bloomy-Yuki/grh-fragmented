@@ -43,15 +43,16 @@ content_hash: bb1cb686c1d2
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/General/LinearAlgebra/TensorChains.lean`](../../../General/LinearAlgebra/TensorChains.lean/README.md)
+- [`src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`](../../CompactLift/ThetaKernelDefs.lean/README.md)
+- [`src/Lib/Weil/DualPair/Flip.lean`](../Flip.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-eda727b1"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e44c4de0c0a6 noted=e44c4de0c0a6 -->
@@ -64,10 +65,7 @@ import Lib.Weil.DualPair.Flip
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-77a62098"></a>

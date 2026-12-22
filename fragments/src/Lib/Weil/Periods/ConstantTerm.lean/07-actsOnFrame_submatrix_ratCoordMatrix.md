@@ -51,15 +51,15 @@ content_hash: 9bea2fec8005
 - [`map_inclMatrix`](../../../General/LinearAlgebra/BlockEmbeddings.lean/04-map_inclMatrix-and-3-more.md#frag-cbdaada7) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
 
 **Used by:**
-- [`constTerm_mul_of_mem_ratBessel`](29-constTerm_mul_of_mem_ratBessel.md#frag-5b75e61d)
 - [`zeroTerm_omega_of_inclMatrix`](08-zeroTerm_omega_of_inclMatrix.md#frag-8362d0f2)
+- [`constTerm_mul_of_mem_ratBessel`](29-constTerm_mul_of_mem_ratBessel.md#frag-5b75e61d)
 <!-- /frag:links -->
 
 <a id="frag-aaddb0f1"></a>
 ## 1 · `actsOnFrame_submatrix_ratCoordMatrix` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=885783ad5c79 noted=885783ad5c79 -->

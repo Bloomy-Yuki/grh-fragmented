@@ -48,7 +48,7 @@ content_hash: c68f533511ff
 ## 1 · `reduceLatticeStabilizerH` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=22a3f462d679 noted=22a3f462d679 -->

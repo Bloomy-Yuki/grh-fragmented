@@ -38,19 +38,19 @@ content_hash: 3f81b044c649
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`norm_coeff_one_le_one`](11-norm_constantCoeff_le_one-and-2-more.md#frag-0a232386)
 - [`exists_rescale_piPrime_formalParam_eq`](../FormalParameter.lean/08-exists_rescale_piPrime_formalParam_eq.md#frag-0d2b0089) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
-- [`of_mem`](12-of_mem.md#frag-193c382b)
-- [`mul_coeff_two_negLogTheta_mem_valRingCp`](../../Integrality/LogTheta.lean/20-mul_coeff_two_negLogTheta_mem_valRingCp.md#frag-4bac2fea) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`IsSeriesGenerator.norm_coeff_two_le_one`](../../Integrality/LogTheta.lean/05-IsSeriesGenerator.norm_coeff_two_le_one.md#frag-986fc551) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`reducedOrder_eq_one`](../InseparableDegree.lean/09-reducedOrder_eq_one.md#frag-e6f05fc2) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
+- [`norm_coeff_one_le_one`](11-norm_constantCoeff_le_one-and-2-more.md#frag-0a232386)
+- [`of_mem`](12-of_mem.md#frag-193c382b)
+- [`IsSeriesGenerator.norm_coeff_two_le_one`](../../Integrality/LogTheta.lean/05-IsSeriesGenerator.norm_coeff_two_le_one.md#frag-986fc551) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`mul_coeff_two_negLogTheta_mem_valRingCp`](../../Integrality/LogTheta.lean/20-mul_coeff_two_negLogTheta_mem_valRingCp.md#frag-4bac2fea) · `src/Lib/CM/Integrality/LogTheta.lean`
 <!-- /frag:links -->
 
 <a id="frag-3cd8c67a"></a>
 ## 1 · `coeff_one_subst` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3301c4568049 noted=3301c4568049 -->

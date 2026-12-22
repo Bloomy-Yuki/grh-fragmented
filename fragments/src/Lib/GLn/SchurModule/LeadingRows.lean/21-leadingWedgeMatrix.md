@@ -42,16 +42,16 @@ content_hash: 102a118eb254
 - [`leadingWedge`](06-leadingWedge.md#frag-e3c1d6b5)
 
 **Used by:**
-- [`exists_fillingMatrix_mulVec_eq_leadingWedgeMatrix_mulVec`](25-exists_fillingMatrix_mulVec_eq_leadingWedgeMatrix_mulVec.md#frag-51dd3880)
-- [`leadingWedgeMatrix_mulVec_weylEval`](24-leadingWedgeMatrix_mulVec_weylEval.md#frag-6249ab4e)
 - [`sum_leadingWedgeMatrix_mulVec_smul`](22-sum_leadingWedgeMatrix_mulVec_smul.md#frag-bfca021f)
+- [`leadingWedgeMatrix_mulVec_weylEval`](24-leadingWedgeMatrix_mulVec_weylEval.md#frag-6249ab4e)
+- [`exists_fillingMatrix_mulVec_eq_leadingWedgeMatrix_mulVec`](25-exists_fillingMatrix_mulVec_eq_leadingWedgeMatrix_mulVec.md#frag-81cea3d6)
 <!-- /frag:links -->
 
 <a id="frag-707d63df"></a>
 ## 1 · `leadingWedgeMatrix` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a9269d010cd9 noted=a9269d010cd9 -->

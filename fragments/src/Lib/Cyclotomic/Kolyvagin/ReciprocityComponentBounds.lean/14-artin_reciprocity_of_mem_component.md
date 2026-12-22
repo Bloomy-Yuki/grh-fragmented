@@ -69,8 +69,8 @@ content_hash: efcce39fd792
 - [`apply_conj_eq_smul_of_cyclotomicCharMod_eq`](10-apply_conj_eq_smul_of_cyclotomicCharMod_eq.md#frag-2bbef7bc)
 
 **Used by:**
-- [`nsmul_component_eq_zero`](24-nsmul_component_eq_zero.md#frag-55df35f3)
 - [`reciprocity_mod_ell`](17-reciprocity_mod_ell.md#frag-b983ef6f)
+- [`nsmul_component_eq_zero`](24-nsmul_component_eq_zero.md#frag-55df35f3)
 <!-- /frag:links -->
 
 <a id="frag-bfb361af"></a>

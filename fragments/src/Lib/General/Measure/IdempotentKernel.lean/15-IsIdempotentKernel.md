@@ -38,45 +38,45 @@ content_hash: f1b95d7bd043
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`Space.exists_form_eq_realConv`](../../../Adelic/AutomorphicForms/RealConvolution.lean/19-Space.exists_form_eq_realConv.md#frag-00b74bc0) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`integral_idempotentKernel_mul_eq_zero`](../../../DiscreteSeries/CuspKernel.lean/12-integral_idempotentKernel_mul_eq_zero.md#frag-01f7bdbb) · `src/Lib/DiscreteSeries/CuspKernel.lean`
+- [`IsCuspKernel`](../../../Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`isIdempotentKernel_typeKernel`](../../../Adelic/AutomorphicForms/RealConvolution.lean/06-isIdempotentKernel_typeKernel.md#frag-08776359) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`IsIdempotentKernel.norm_convolve_sq`](../../../DiscreteSeries/Bessel/SchurBound.lean/22-IsIdempotentKernel.norm_convolve_sq.md#frag-093a109d) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
-- [`_root_.New.IsBesselFunction.integral_dsKernel_mul_eq_of_convolve_eq`](../../../../New/Spanning/Bessel/FillingData.lean/13-_root_.New.IsBesselFunction.integral_dsKernel_mul_eq_of_conv.md#frag-0d5e7224) · `src/New/Spanning/Bessel/FillingData.lean`
-- [`Fits`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/02-Fits.md#frag-0d753256) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`IsIdempotentKernel.integral_mul_conj_translate`](../../../DiscreteSeries/Bessel/SchurBound.lean/19-IsIdempotentKernel.integral_mul_conj_translate.md#frag-175baa2a) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`IsIdempotentKernel.realConv_translate_realConv`](../../../Adelic/AutomorphicForms/RealConvolution.lean/15-IsIdempotentKernel.realConv_translate_realConv.md#frag-b9d4fdbf) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`Space.exists_form_eq_realConv`](../../../Adelic/AutomorphicForms/RealConvolution.lean/19-Space.exists_form_eq_realConv.md#frag-00b74bc0) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`petersson_realConv_comm`](../../../Adelic/AutomorphicForms/RealConvolution.lean/24-petersson_realConv_comm.md#frag-b38ad0cd) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`IsForm.petersson_realConv`](../../../Adelic/AutomorphicForms/RealConvolution.lean/25-IsForm.petersson_realConv-and-1-more.md#frag-63c5a4a1) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`New.Space.exists_form_eq_tsum_of_fixesLeft`](../../../Adelic/AutomorphicForms/RealConvolution.lean/29-New.Space.exists_form_eq_tsum_of_fixesLeft.md#frag-4e1dbb8c) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`New.Space.exists_form_eq_tsum`](../../../Adelic/AutomorphicForms/RealConvolution.lean/30-New.Space.exists_form_eq_tsum.md#frag-393c7d5b) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`integral_mul_kernelTerm`](../../../Adelic/TraceFormula/Convergence.lean/09-integral_mul_kernelTerm.md#frag-f35ba79c) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
+- [`realConv_partialKernel`](../../../Adelic/TraceFormula/Convergence.lean/10-realConv_partialKernel.md#frag-d779c757) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 - [`IsIdempotentKernel.integral_inv_mul_translate`](../../../DiscreteSeries/Bessel/SchurBound.lean/06-IsIdempotentKernel.integral_inv_mul_translate.md#frag-24adc938) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
 - [`convolve_star`](../../../DiscreteSeries/Bessel/SchurBound.lean/07-convolve_star.md#frag-28e29695) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
-- [`IsIdempotentKernel.convolution_self`](16-IsIdempotentKernel.convolution_self.md#frag-2f4e7bf8)
-- [`convolve_besselAverage`](../../../../New/Spanning/Bessel/LargeFunction.lean/28-convolve_besselAverage.md#frag-3555bf22) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`IsIdempotentKernel.apply_one_nonneg`](../../../DiscreteSeries/Bessel/SchurBound.lean/28-IsIdempotentKernel.apply_one_nonneg.md#frag-35954cf6) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
-- [`IsIdempotentKernel.inner_convolve_eq`](../../../DiscreteSeries/Bessel/SchurBound.lean/21-IsIdempotentKernel.inner_convolve_eq.md#frag-3696b8f7) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
-- [`IsIdempotentKernel.integral_inner_convolve_mul`](../../../DiscreteSeries/Bessel/SchurBound.lean/24-IsIdempotentKernel.integral_inner_convolve_mul.md#frag-382bb61b) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
-- [`New.Space.exists_form_eq_tsum`](../../../Adelic/AutomorphicForms/RealConvolution.lean/30-New.Space.exists_form_eq_tsum.md#frag-393c7d5b) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`formalDegree_mul_integral_norm_sq_besselAverage`](../../../../New/Spanning/Bessel/LargeFunction.lean/31-formalDegree_mul_integral_norm_sq_besselAverage.md#frag-43695f81) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`IsIdempotentKernel.isBoundedMeasurable_of_inner_eq`](../../../DiscreteSeries/Bessel/SchurBound.lean/20-IsIdempotentKernel.isBoundedMeasurable_of_inner_eq.md#frag-4c079cbf) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
-- [`New.Space.exists_form_eq_tsum_of_fixesLeft`](../../../Adelic/AutomorphicForms/RealConvolution.lean/29-New.Space.exists_form_eq_tsum_of_fixesLeft.md#frag-4e1dbb8c) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`isIdempotentKernel_dsCoeffInFrame`](../../../Weil/Periods/Grading.lean/50-isIdempotentKernel_dsCoeffInFrame.md#frag-5262d207) · `src/Lib/Weil/Periods/Grading.lean`
-- [`IsForm.petersson_realConv`](../../../Adelic/AutomorphicForms/RealConvolution.lean/25-IsForm.petersson_realConv-and-1-more.md#frag-63c5a4a1) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`kernel_operator_idempotent`](../../../DiscreteSeries/CuspKernel.lean/07-kernel_operator_idempotent.md#frag-675b3fd3) · `src/Lib/DiscreteSeries/CuspKernel.lean`
-- [`IsIdempotentKernel.enorm_integral_convolve_sq_le`](../../../DiscreteSeries/Bessel/SchurBound.lean/26-IsIdempotentKernel.enorm_integral_convolve_sq_le.md#frag-8a6a523d) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
-- [`IsIdempotentKernel.integrable_inner_convolve`](../../../DiscreteSeries/Bessel/SchurBound.lean/23-IsIdempotentKernel.integrable_inner_convolve.md#frag-adb89ba4) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
-- [`IsBoundedMeasurable.lintegral_sq_convolve_convolve_le`](../../../DiscreteSeries/Bessel/SchurBound.lean/29-IsBoundedMeasurable.lintegral_sq_convolve_convolve_le.md#frag-b1fde9fa) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
-- [`petersson_realConv_comm`](../../../Adelic/AutomorphicForms/RealConvolution.lean/24-petersson_realConv_comm.md#frag-b38ad0cd) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`IsIdempotentKernel.realConv_translate_realConv`](../../../Adelic/AutomorphicForms/RealConvolution.lean/15-IsIdempotentKernel.realConv_translate_realConv.md#frag-b9d4fdbf) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`IsCuspKernel`](../../../Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`realConv_partialKernel`](../../../Adelic/TraceFormula/Convergence.lean/10-realConv_partialKernel.md#frag-d779c757) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
-- [`HCParam.HasLargeGap.isIdempotentKernel_dsKernel`](../../../DiscreteSeries/Rigidity/KernelFixes.lean/08-HCParam.HasLargeGap.isIdempotentKernel_dsKernel.md#frag-d9952a78) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`convolve_formalDegree_mul_dsCoeffInFrame_self`](../../../../New/Spanning/Bessel/SchurBound.lean/04-convolve_formalDegree_mul_dsCoeffInFrame_self.md#frag-e8de8e64) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`IsBoundedMeasurable.integral_inner_translate`](../../../DiscreteSeries/Bessel/SchurBound.lean/16-IsBoundedMeasurable.integral_inner_translate.md#frag-ec6ddd73) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
-- [`integral_mul_kernelTerm`](../../../Adelic/TraceFormula/Convergence.lean/09-integral_mul_kernelTerm.md#frag-f35ba79c) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
+- [`IsIdempotentKernel.integral_mul_conj_translate`](../../../DiscreteSeries/Bessel/SchurBound.lean/19-IsIdempotentKernel.integral_mul_conj_translate.md#frag-175baa2a) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`IsIdempotentKernel.isBoundedMeasurable_of_inner_eq`](../../../DiscreteSeries/Bessel/SchurBound.lean/20-IsIdempotentKernel.isBoundedMeasurable_of_inner_eq.md#frag-4c079cbf) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`IsIdempotentKernel.inner_convolve_eq`](../../../DiscreteSeries/Bessel/SchurBound.lean/21-IsIdempotentKernel.inner_convolve_eq.md#frag-3696b8f7) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`IsIdempotentKernel.norm_convolve_sq`](../../../DiscreteSeries/Bessel/SchurBound.lean/22-IsIdempotentKernel.norm_convolve_sq.md#frag-093a109d) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`IsIdempotentKernel.integrable_inner_convolve`](../../../DiscreteSeries/Bessel/SchurBound.lean/23-IsIdempotentKernel.integrable_inner_convolve.md#frag-adb89ba4) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`IsIdempotentKernel.integral_inner_convolve_mul`](../../../DiscreteSeries/Bessel/SchurBound.lean/24-IsIdempotentKernel.integral_inner_convolve_mul.md#frag-382bb61b) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`IsIdempotentKernel.enorm_integral_convolve_sq_le`](../../../DiscreteSeries/Bessel/SchurBound.lean/26-IsIdempotentKernel.enorm_integral_convolve_sq_le.md#frag-8a6a523d) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`IsIdempotentKernel.apply_one_nonneg`](../../../DiscreteSeries/Bessel/SchurBound.lean/28-IsIdempotentKernel.apply_one_nonneg.md#frag-35954cf6) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`IsBoundedMeasurable.lintegral_sq_convolve_convolve_le`](../../../DiscreteSeries/Bessel/SchurBound.lean/29-IsBoundedMeasurable.lintegral_sq_convolve_convolve_le.md#frag-b1fde9fa) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`kernel_operator_idempotent`](../../../DiscreteSeries/CuspKernel.lean/07-kernel_operator_idempotent.md#frag-675b3fd3) · `src/Lib/DiscreteSeries/CuspKernel.lean`
+- [`integral_idempotentKernel_mul_eq_zero`](../../../DiscreteSeries/CuspKernel.lean/12-integral_idempotentKernel_mul_eq_zero.md#frag-01f7bdbb) · `src/Lib/DiscreteSeries/CuspKernel.lean`
+- [`HCParam.HasLargeGap.isIdempotentKernel_dsKernel`](../../../DiscreteSeries/Rigidity/KernelFixes.lean/08-HCParam.HasLargeGap.isIdempotentKernel_dsKernel.md#frag-d9952a78) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`IsIdempotentKernel.convolution_self`](16-IsIdempotentKernel.convolution_self.md#frag-2f4e7bf8)
+- [`isIdempotentKernel_dsCoeffInFrame`](../../../Weil/Periods/Grading.lean/50-isIdempotentKernel_dsCoeffInFrame.md#frag-c9af657d) · `src/Lib/Weil/Periods/Grading.lean`
+- [`_root_.New.IsBesselFunction.integral_dsKernel_mul_eq_of_convolve_eq`](../../../../New/Spanning/Bessel/FillingData.lean/13-_root_.New.IsBesselFunction.integral_dsKernel_mul_eq_of_conv.md#frag-0d5e7224) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`convolve_besselAverage`](../../../../New/Spanning/Bessel/LargeFunction.lean/28-convolve_besselAverage.md#frag-3555bf22) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`formalDegree_mul_integral_norm_sq_besselAverage`](../../../../New/Spanning/Bessel/LargeFunction.lean/31-formalDegree_mul_integral_norm_sq_besselAverage.md#frag-43695f81) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`convolve_formalDegree_mul_dsCoeffInFrame_self`](../../../../New/Spanning/Bessel/SchurBound.lean/04-convolve_formalDegree_mul_dsCoeffInFrame_self.md#frag-e8de8e64) · `src/New/Spanning/Bessel/SchurBound.lean`
+- [`Fits`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/02-Fits.md#frag-0d753256) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 <!-- /frag:links -->
 
 <a id="frag-7b8af4e1"></a>
 ## 1 · `IsIdempotentKernel` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=75ef8fae21a7 noted=75ef8fae21a7 -->

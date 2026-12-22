@@ -38,16 +38,16 @@ content_hash: 36523bc5f26c
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`scaleCross_neg`](23-scaleCross_neg.md#frag-0ac494be)
 - [`commute_scaleCross_zero`](22-commute_scaleCross_zero.md#frag-182a9f23)
-- [`norm_sub_crossPart_le`](25-norm_sub_crossPart_le.md#frag-280f5303)
+- [`scaleCross_neg`](23-scaleCross_neg.md#frag-0ac494be)
 - [`norm_crossPart`](24-norm_crossPart.md#frag-f3deae39)
-- [`differentiable_expMinor_scaleCross`](27-differentiable_expMinor_scaleCross.md#frag-1cb5c37f)
-- [`logMinorRemainder_scaleCross_neg`](30-logMinorRemainder_scaleCross_neg.md#frag-264301e4)
-- [`differentiable_logMinorQuadratic_scaleCross`](28-differentiable_logMinorQuadratic_scaleCross.md#frag-573432c9)
-- [`norm_logMinorRemainder_le`](31-norm_logMinorRemainder_le.md#frag-679c4309)
-- [`norm_scaleCross_le`](26-norm_scaleCross_le-and-1-more.md#frag-6cf48915)
+- [`norm_sub_crossPart_le`](25-norm_sub_crossPart_le.md#frag-280f5303)
 - [`scaleCross_one`](21-scaleCross_one.md#frag-e48b035e)
+- [`norm_scaleCross_le`](26-norm_scaleCross_le-and-1-more.md#frag-6cf48915)
+- [`differentiable_expMinor_scaleCross`](27-differentiable_expMinor_scaleCross.md#frag-1cb5c37f)
+- [`differentiable_logMinorQuadratic_scaleCross`](28-differentiable_logMinorQuadratic_scaleCross.md#frag-573432c9)
+- [`logMinorRemainder_scaleCross_neg`](30-logMinorRemainder_scaleCross_neg.md#frag-264301e4)
+- [`norm_logMinorRemainder_le`](31-norm_logMinorRemainder_le.md#frag-679c4309)
 <!-- /frag:links -->
 
 <a id="frag-c9d44a9d"></a>

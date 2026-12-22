@@ -46,7 +46,7 @@ content_hash: 804e25c81f4c
 ## 1 · `mem_amaxImage_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d5aa7b0b8696 noted=d5aa7b0b8696 -->

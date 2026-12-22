@@ -41,20 +41,20 @@ content_hash: 254d611183f0
 - [`inclHFin`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`sum_tsum_discWeightIfRowVanishes_le`](24-sum_tsum_discWeightIfRowVanishes_le.md#frag-09d0acae)
-- [`sum_discriminant_inv_le`](30-sum_discriminant_inv_le.md#frag-13f464f5)
-- [`encard_rowVanishesModPiN_le`](16-encard_rowVanishesModPiN_le.md#frag-20e8a03c)
-- [`exists_sum_discWeightIfRowVanishes_le`](22-exists_sum_discWeightIfRowVanishes_le.md#frag-27002228)
+- [`exists_mk_out_eq_embFin_mul`](11-exists_mk_out_eq_embFin_mul.md#frag-dadcd600)
+- [`encard_rowVanishesModPiN_le`](16-encard_rowVanishesModPiN_le.md#frag-b25c38a5)
 - [`exists_saturatedLattice_encard_rowVanishesModPiN_le`](17-exists_saturatedLattice_encard_rowVanishesModPiN_le.md#frag-a741dcc8)
 - [`sum_discWeightIfRowVanishes_eq_encard_mul`](21-sum_discWeightIfRowVanishes_eq_encard_mul.md#frag-c28fb413)
-- [`exists_mk_out_eq_embFin_mul`](11-exists_mk_out_eq_embFin_mul.md#frag-dadcd600)
+- [`exists_sum_discWeightIfRowVanishes_le`](22-exists_sum_discWeightIfRowVanishes_le.md#frag-9cd809fe)
+- [`sum_tsum_discWeightIfRowVanishes_le`](24-sum_tsum_discWeightIfRowVanishes_le.md#frag-09d0acae)
+- [`sum_discriminant_inv_le`](30-sum_discriminant_inv_le.md#frag-13f464f5)
 <!-- /frag:links -->
 
 <a id="frag-8995ea2c"></a>
 ## 1 · `LatticeStabilizerCoset` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5375f543afdb noted=5375f543afdb -->

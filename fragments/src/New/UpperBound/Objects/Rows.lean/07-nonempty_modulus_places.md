@@ -46,12 +46,12 @@ content_hash: 99ae8730adb5
 
 **Used by:**
 - [`isSharp_pointDatum`](../../../Determinant/Chain/TriangleLifts.lean/21-isSharp_pointDatum.md#frag-055b6fbf) · `src/New/Determinant/Chain/TriangleLifts.lean`
-- [`singleLift_injective`](../../../Determinant/Norms/AdjointThetaLift.lean/44-singleLift_injective.md#frag-640b8939) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`exists_sum_choiceFn_eq_integral`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/15-exists_sum_choiceFn_eq_integral.md#frag-800893f4) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`exists_hasSum_rallisTerm_inner_singleLift`](../../../Determinant/Norms/AdjointThetaLift.lean/45-exists_hasSum_rallisTerm_inner_singleLift.md#frag-a06304be) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`integral_mul_sum_choiceFn_eq_zero`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/23-integral_mul_sum_choiceFn_eq_zero.md#frag-b1a9ee5b) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`isTameFor_of_hasWeight`](../../../OneLift/ComparisonOperator/ExchangeData.lean/32-isTameFor_of_hasWeight.md#frag-c2c55d61) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`exists_principalForms_eq_liftSeries`](../../../Determinant/Norms/AdjointThetaLift.lean/35-exists_principalForms_eq_liftSeries.md#frag-de6e0aae) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`singleLift_injective`](../../../Determinant/Norms/AdjointThetaLift.lean/44-singleLift_injective.md#frag-640b8939) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`exists_hasSum_rallisTerm_inner_singleLift`](../../../Determinant/Norms/AdjointThetaLift.lean/45-exists_hasSum_rallisTerm_inner_singleLift.md#frag-a06304be) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`isTameFor_of_hasWeight`](../../../OneLift/ComparisonOperator/ExchangeData.lean/32-isTameFor_of_hasWeight.md#frag-c2c55d61) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`exists_sum_choiceFn_eq_integral`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/15-exists_sum_choiceFn_eq_integral.md#frag-800893f4) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`integral_mul_sum_choiceFn_eq_zero`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/23-integral_mul_sum_choiceFn_eq_zero.md#frag-b1a9ee5b) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 <!-- /frag:links -->
 
 <a id="frag-dbd2e09e"></a>

@@ -42,19 +42,19 @@ content_hash: 70bef08ceb0e
 - [`e₀`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 
 **Used by:**
-- [`normSqAt_goodProjTranslate_le`](../../../UpperBound/Size/ArchimedeanSize.lean/19-normSqAt_goodProjTranslate_le.md#frag-2e1a30c1) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`goodProjTranslate_mem_integralForms`](../../../UpperBound/Size/ArchimedeanSize.lean/18-goodProjTranslate_mem_integralForms.md#frag-877e8f2a) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`lowerChain_goodProjTranslate_apply`](../../../UpperBound/Size/ArchimedeanSize.lean/17-lowerChain_goodProjTranslate_apply.md#frag-d3aac6cf) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 - [`exists_span_isAuxiliaryForm_eq_top`](../../../Determinant/Twist/LongForms.lean/03-exists_span_isAuxiliaryForm_eq_top.md#frag-d8c5f710) · `src/New/Determinant/Twist/LongForms.lean`
 - [`coe_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/12-coe_normalizedPoincare.md#frag-dbaef752) · `src/New/Reduction/ShortAndEnough.lean`
 - [`goodPoincare`](../../SecondMoment/SpanningTheorem.lean/05-goodPoincare-and-1-more.md#frag-e2ddc9f9) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`lowerChain_goodProjTranslate_apply`](../../../UpperBound/Size/ArchimedeanSize.lean/17-lowerChain_goodProjTranslate_apply.md#frag-d3aac6cf) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`goodProjTranslate_mem_integralForms`](../../../UpperBound/Size/ArchimedeanSize.lean/18-goodProjTranslate_mem_integralForms.md#frag-877e8f2a) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`normSqAt_goodProjTranslate_le`](../../../UpperBound/Size/ArchimedeanSize.lean/19-normSqAt_goodProjTranslate_le.md#frag-9eb49961) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-1f660414"></a>
 ## 1 · `goodProjTranslate` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b1372d4664d2 noted=b1372d4664d2 -->

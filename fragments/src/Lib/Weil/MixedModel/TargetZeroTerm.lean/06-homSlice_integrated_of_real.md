@@ -52,15 +52,15 @@ content_hash: ae78a628df8d
 - [`isAdapted_homSource`](../AdaptedSplitting.lean/09-isAdapted_homSource.md#frag-5096a77c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 
 **Used by:**
-- [`realSlice_realPairWeil`](10-realSlice_realPairWeil.md#frag-566f9568)
 - [`lineTermReal_true_eq_realTargetZeroTerm`](07-lineTermReal_true_eq_realTargetZeroTerm.md#frag-dc339633)
+- [`realSlice_realPairWeil`](10-realSlice_realPairWeil.md#frag-566f9568)
 <!-- /frag:links -->
 
 <a id="frag-0395eb8a"></a>
 ## 1 · `homSlice_integrated_of_real` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e9d7b993029e noted=e9d7b993029e -->

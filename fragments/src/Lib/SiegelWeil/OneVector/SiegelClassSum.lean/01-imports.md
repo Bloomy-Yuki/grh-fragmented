@@ -35,16 +35,17 @@ content_hash: 47bb74e0a84a
 <!-- frag:links -->
 **Source:** [`src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean` L2–64](../../../../../../src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean#L2-L64) · **File overview:** [SiegelClassSum.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Analytic/EntireLFunction.lean`](../../../Analytic/EntireLFunction.lean/README.md)
+- [`src/Lib/SiegelWeil/Formula/WeilRange.lean`](../../Formula/WeilRange.lean/README.md)
+- [`src/Lib/Weil/MixedModel/AdaptedSplitting.lean`](../../../Weil/MixedModel/AdaptedSplitting.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-987c7214"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1afcbc51e327 noted=1afcbc51e327 -->
@@ -57,10 +58,7 @@ import Lib.Weil.MixedModel.AdaptedSplitting
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-1e2539d8"></a>

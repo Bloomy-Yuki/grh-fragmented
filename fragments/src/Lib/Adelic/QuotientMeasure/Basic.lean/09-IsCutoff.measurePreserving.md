@@ -48,7 +48,7 @@ content_hash: fba0f5e4d626
 ## 1 · `IsCutoff.measurePreserving` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ec6c63ab31b5 noted=ec6c63ab31b5 -->

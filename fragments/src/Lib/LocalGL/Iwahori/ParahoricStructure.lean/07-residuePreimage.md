@@ -44,18 +44,18 @@ content_hash: acec42f6adcc
 
 **Used by:**
 - [`blockParahoric`](08-blockParahoric-and-1-more.md#frag-29c97efa)
-- [`reduceGL_mem_iff_mem_residuePreimage`](../../../../New/Congruences/FirstOrder/OnePrime.lean/30-eq_residueUnit-and-4-more.md#frag-57b2c613) · `src/New/Congruences/FirstOrder/OnePrime.lean`
+- [`isCompact_residuePreimage`](09-isCompact_residuePreimage.md#frag-e42c5293)
+- [`proIwahori`](10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df)
 - [`isOpen_proIwahori`](11-isOpen_proIwahori.md#frag-835c013c)
 - [`exists_iwahori_hecke_element`](../../../Shimura/TraceFormula/TestFunction.lean/09-exists_iwahori_hecke_element.md#frag-85156a80) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
-- [`proIwahori`](10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df)
-- [`isCompact_residuePreimage`](09-isCompact_residuePreimage.md#frag-e42c5293)
+- [`reduceGL_mem_iff_mem_residuePreimage`](../../../../New/Congruences/FirstOrder/OnePrime.lean/30-eq_residueUnit-and-4-more.md#frag-57b2c613) · `src/New/Congruences/FirstOrder/OnePrime.lean`
 <!-- /frag:links -->
 
 <a id="frag-af9025e6"></a>
 ## 1 · `residuePreimage` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=186ef041e328 noted=186ef041e328 -->

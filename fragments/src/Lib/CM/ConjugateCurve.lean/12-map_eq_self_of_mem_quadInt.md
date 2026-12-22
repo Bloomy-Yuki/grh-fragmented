@@ -48,7 +48,7 @@ content_hash: a15d5b35a476
 ## 1 · `map_eq_self_of_mem_quadInt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9fb9a86adf3f noted=9fb9a86adf3f -->

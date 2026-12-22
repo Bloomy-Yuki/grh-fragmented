@@ -47,12 +47,12 @@ content_hash: 71cd7d24588f
 
 **Used by:**
 - [`_root_.New.hasHeckePolynomial_toAlgForm_iff`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/15-_root_.New.hasHeckePolynomial_toAlgForm_iff.md#frag-1772bcf6) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
-- [`heckePolyOnForms_eq_smul`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/23-heckePolyOnForms_eq_smul.md#frag-502d4003) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`hecke_transfer_of_pairing`](../HeckeTransfer.lean/22-hecke_transfer_of_pairing.md#frag-5f0c4f68) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`LValueData.centralRep_heckePolyOnForms`](../../../../New/OneLift/HeckeValues/CentralAction.lean/10-LValueData.centralRep_heckePolyOnForms.md#frag-7d7d5205) · `src/New/OneLift/HeckeValues/CentralAction.lean`
+- [`lift_swap_heckePolyOp`](../HeckeTransfer.lean/23-lift_swap_heckePolyOp.md#frag-e3d2c6dc) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`IsLiftSetting.range_typeProjection_mem_invtSubmodule`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/39-IsLiftSetting.range_typeProjection_mem_invtSubmodule.md#frag-85b60508) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`descentsVanish_hyperbolicSum`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/03-descentsVanish_hyperbolicSum.md#frag-dd7500fb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`lift_swap_heckePolyOp`](../HeckeTransfer.lean/23-lift_swap_heckePolyOp.md#frag-e3d2c6dc) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`LValueData.centralRep_heckePolyOnForms`](../../../../New/OneLift/HeckeValues/CentralAction.lean/10-LValueData.centralRep_heckePolyOnForms.md#frag-7d7d5205) · `src/New/OneLift/HeckeValues/CentralAction.lean`
+- [`heckePolyOnForms_eq_smul`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/23-heckePolyOnForms_eq_smul.md#frag-502d4003) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`LevelPlaces.LevelForm.innerAt_heckePolyOnForms`](../../../../New/OneLift/TestedForms.lean/16-LevelPlaces.LevelForm.innerAt_heckePolyOnForms.md#frag-ca4600b7) · `src/New/OneLift/TestedForms.lean`
 <!-- /frag:links -->
 

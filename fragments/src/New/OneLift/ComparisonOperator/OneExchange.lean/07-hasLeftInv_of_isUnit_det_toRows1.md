@@ -47,7 +47,7 @@ content_hash: 222d75937f88
 ## 1 · `hasLeftInv_of_isUnit_det_toRows₁` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=92de15511ef8 noted=92de15511ef8 -->

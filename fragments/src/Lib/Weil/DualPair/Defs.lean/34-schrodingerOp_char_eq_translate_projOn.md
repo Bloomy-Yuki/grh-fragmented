@@ -56,8 +56,8 @@ content_hash: fb838afc78e6
 - [`rho_star_idem_smul_projOn`](33-rho_star_idem_smul_projOn.md#frag-2cbcc9a6)
 
 **Used by:**
-- [`schrodingerOp_single_eq_mean_translate_projOn`](35-schrodingerOp_single_eq_mean_translate_projOn.md#frag-3a157154)
 - [`exists_rho_finVec_vacElem_eq_sum_modDatum`](../../../General/Algebra/LevelModulus.lean/14-exists_rho_finVec_vacElem_eq_sum_modDatum.md#frag-8c6cf82f) · `src/Lib/General/Algebra/LevelModulus.lean`
+- [`schrodingerOp_single_eq_mean_translate_projOn`](35-schrodingerOp_single_eq_mean_translate_projOn.md#frag-3a157154)
 - [`Modulus.flipCoords_map_vacTranslate`](../Flip.lean/17-Modulus.flipCoords_map_vacTranslate.md#frag-9fdeec8c) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`dataInner_traceChar`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/05-dataInner_traceChar.md#frag-ff0dd5aa) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->

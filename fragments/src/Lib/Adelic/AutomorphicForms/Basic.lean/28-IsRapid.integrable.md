@@ -48,7 +48,7 @@ content_hash: 214dc6791a82
 ## 1 · `IsRapid.integrable` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=869801e63e0d noted=869801e63e0d -->

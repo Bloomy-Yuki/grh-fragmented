@@ -46,7 +46,7 @@ content_hash: fe073570f54e
 ## 1 · `exists_forall_isUnit_eval` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6216343ac670 noted=6216343ac670 -->

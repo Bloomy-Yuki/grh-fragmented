@@ -41,7 +41,7 @@ content_hash: 483ed29b5a87
 - [`IsComparableRing`](09-IsPointwiseSurjective-and-3-more.md#frag-bee6ca99)
 
 **Used by:**
-- [`IsTest.quotient`, `IsTest.localization`](25-IsComparableRing.id-and-3-more.md#frag-3a6769da)
+- [`IsTest.localization`, `IsTest.quotient`](25-IsComparableRing.id-and-3-more.md#frag-6604bd3e)
 <!-- /frag:links -->
 
 <a id="frag-b55a4bcf"></a>

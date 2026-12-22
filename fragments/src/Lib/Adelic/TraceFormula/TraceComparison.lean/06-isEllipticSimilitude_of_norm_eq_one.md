@@ -51,7 +51,7 @@ content_hash: 8806ef3a3e1f
 ## 1 · `isEllipticSimilitude_of_norm_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1e3ccdfbd272 noted=1e3ccdfbd272 -->

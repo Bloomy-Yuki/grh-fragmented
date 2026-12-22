@@ -35,16 +35,15 @@ content_hash: e1525c7ea16f
 <!-- frag:links -->
 **Source:** [`src/Lib/General/Measure/IntegralOperators.lean` L2–43](../../../../../../src/Lib/General/Measure/IntegralOperators.lean#L2-L43) · **File overview:** [IntegralOperators.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/QuotientMeasure/Basic.lean`](../../../Adelic/QuotientMeasure/Basic.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-a5e87937"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=87b0113e7220 noted=87b0113e7220 -->
@@ -55,10 +54,7 @@ import Lib.Adelic.QuotientMeasure.Basic
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-bb47fe36"></a>

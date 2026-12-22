@@ -41,11 +41,11 @@ content_hash: 2d71f4e62e72
 - [`chosenIdele`](../../Objects/Rows.lean/08-chosenIdele.md#frag-f3545908) · `src/New/UpperBound/Objects/Rows.lean`
 
 **Used by:**
-- [`v_star_piM_mul_chosenRatio`](04-v_star_piM_mul_chosenRatio.md#frag-1ce1cd28)
 - [`chosenRatio_mul_star`, `chosenRatio_apply_of_N_mem`](03-chosenRatio_mul_star-and-2-more.md#frag-2a1209f9)
-- [`isScalingAtM_lastScaling`, `isScalingAtM_one`](07-isScalingAtM_one-and-2-more.md#frag-35f5d819)
-- [`flipScale_mul_divStar_ideleA`](05-flipScale_mul_divStar_ideleA.md#frag-9460297d)
+- [`v_star_piM_mul_chosenRatio`](04-v_star_piM_mul_chosenRatio.md#frag-48343bbe)
+- [`flipScale_mul_divStar_ideleA`](05-flipScale_mul_divStar_ideleA.md#frag-db46dfb5)
 - [`isScalingAtM_of_eq_one_or_eq`](06-isScalingAtM_of_eq_one_or_eq.md#frag-959b1d90)
+- [`isScalingAtM_one`, `isScalingAtM_lastScaling`](07-isScalingAtM_one-and-2-more.md#frag-78638da3)
 - [`isAdmissibleEval_doubleLiftEvalY`](08-isAdmissibleEval_doubleLiftEvalY.md#frag-b5e07b70)
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: 2d71f4e62e72
 ## 1 · `chosenRatio` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b8695790432d noted=b8695790432d -->

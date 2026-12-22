@@ -42,15 +42,15 @@ content_hash: 2e934ba7154a
 - [`frobenius_pow_congr`](../TwistingData.lean/09-frobenius_pow_congr.md#frag-25a96d0a) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
-- [`exists_eval_entryFormValue_eq_pow_deepOrder`](24-exists_eval_entryFormValue_eq_pow_deepOrder.md#frag-01691bcf)
 - [`exists_eval_entryFormValue_eq_dotProduct`](23-exists_eval_entryFormValue_eq_dotProduct.md#frag-52237245)
+- [`exists_eval_entryFormValue_eq_pow_deepOrder`](24-exists_eval_entryFormValue_eq_pow_deepOrder.md#frag-01691bcf)
 <!-- /frag:links -->
 
 <a id="frag-500a2bd5"></a>
 ## 1 · `entryFormValue_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5af23f75126a noted=5af23f75126a -->

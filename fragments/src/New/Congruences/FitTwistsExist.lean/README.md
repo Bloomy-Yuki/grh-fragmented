@@ -31,7 +31,7 @@
 | 19 | [`New.Selmer.exists_mFoldTwist_hasDenominatorsLe`](19-New.Selmer.exists_mFoldTwist_hasDenominatorsLe.md) | lemma | 502–549 | — | — | ⬜ | *not described yet* |
 | 20 | [`New.exists_isRegularFamily`](20-New.exists_isRegularFamily.md) | lemma | 552–574 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DenominatorBound.lean](../FirstOrder/DenominatorBound.lean/README.md) · [RowsFromEigensystems.lean](../GaloisRepresentations/RowsFromEigensystems.lean/README.md) · [TwistingTheorem.lean](../Selmer/TwistingTheorem.lean/README.md) · [NormOfChain.lean](../../Determinant/Chain/NormOfChain.lean/README.md) · [CentralAction.lean](../../OneLift/HeckeValues/CentralAction.lean/README.md)
+**Uses files:** [`src/New/Congruences/FirstOrder/DenominatorBound.lean`](../FirstOrder/DenominatorBound.lean/README.md) · [`src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`](../GaloisRepresentations/RowsFromEigensystems.lean/README.md) · [`src/New/Congruences/Selmer/TwistingTheorem.lean`](../Selmer/TwistingTheorem.lean/README.md) · [`src/New/Determinant/Chain/NormOfChain.lean`](../../Determinant/Chain/NormOfChain.lean/README.md) · [`src/New/OneLift/HeckeValues/CentralAction.lean`](../../OneLift/HeckeValues/CentralAction.lean/README.md)
 
-**Used by files:** [LongForms.lean](../../Determinant/Twist/LongForms.lean/README.md)
+**Used by files:** [`src/New/Determinant/Twist/LongForms.lean`](../../Determinant/Twist/LongForms.lean/README.md)
 <!-- /frag:index -->

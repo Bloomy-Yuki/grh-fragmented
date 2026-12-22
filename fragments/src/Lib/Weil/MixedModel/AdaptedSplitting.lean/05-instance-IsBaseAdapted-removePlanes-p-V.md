@@ -50,7 +50,7 @@ content_hash: a79a47916e98
 ## 1 · `instance : IsBaseAdapted (removePlanes p V)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=908a9e87ef5d noted=908a9e87ef5d -->

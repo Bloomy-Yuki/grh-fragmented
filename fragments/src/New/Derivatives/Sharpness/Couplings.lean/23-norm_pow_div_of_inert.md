@@ -42,8 +42,8 @@ content_hash: c81be4eab2ed
 - [`norm_p_eq_inv`](../../../../Lib/General/Algebra/AdicCompletion.lean/05-norm_p_eq_inv-and-1-more.md#frag-4a867660) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`leastValLE_partnerDegree_of_isCouplingFamily`](27-leastValLE_partnerDegree_of_isCouplingFamily.md#frag-74475a75)
 - [`one_lt_norm_pow_div_of_inert`](24-one_lt_norm_pow_div_of_inert.md#frag-77655e39)
+- [`leastValLE_partnerDegree_of_isCouplingFamily`](27-leastValLE_partnerDegree_of_isCouplingFamily.md#frag-74475a75)
 <!-- /frag:links -->
 
 <a id="frag-93efdc52"></a>

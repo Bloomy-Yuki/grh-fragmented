@@ -41,25 +41,25 @@ content_hash: b8785a563fed
 - [`realCoord`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-2ded737c) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
-- [`realImage_neg`, `realImage_add`, `realImage_zero`](../ThetaDictionary.lean/07-realImage_add-and-3-more.md#frag-06b85a7f) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`im_traceOne_mul_normSq_realImage`](../ThetaDictionary.lean/26-im_traceOne_mul_normSq_realImage.md#frag-0a61368c) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`resolutionLinearForm_realImage`](../../../../New/Derivatives/Vacuum/TightFrames.lean/31-resolutionLinearForm_realImage.md#frag-193fcac4) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`semichar_finiteImage_eq_exp`](../ThetaDictionary.lean/27-semichar_finiteImage_eq_exp.md#frag-1f260580) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`ratRiemannForm`, `ratShift`](../ThetaDictionary.lean/10-ratShift-and-2-more.md#frag-35df2dc7) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`mem_thetaSpace_iff_isThetaFunction`](../ThetaDictionary.lean/37-mem_thetaSpace_iff_isThetaFunction.md#frag-40c0a0c8) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`vecAtPoint_eq_adelicSum`](11-vecAtPoint_eq_adelicSum.md#frag-67062f80)
-- [`mem_realLattice`](../ThetaDictionary.lean/30-mem_realLattice.md#frag-67fa2953) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`entireTheta_translate_finiteImage`](12-entireTheta_translate_finiteImage.md#frag-6a9c8b6d)
-- [`semichar_finiteImage`](14-semichar_finiteImage.md#frag-6bb3f3f6)
-- [`exp_ratRiemannForm`](../ThetaDictionary.lean/14-exp_ratRiemannForm.md#frag-7a4f7f39) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`realHeisenberg_beta_mul_selfDualAddChar_eq_one`](../ThetaDictionary.lean/13-realHeisenberg_beta_mul_selfDualAddChar_eq_one.md#frag-7ae5d0f1) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`normalizedShift_realImage`](../ThetaDictionary.lean/25-normalizedShift_realImage.md#frag-9564ca92) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`canonicalMultiplier_realImage`](../ThetaDictionary.lean/24-canonicalMultiplier_realImage.md#frag-97ae8987) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 - [`realImage_apply`](../ThetaDictionary.lean/05-realImage_apply-and-1-more.md#frag-a5447372) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`realImage_smul_apply`](13-realImage_smul_apply-and-1-more.md#frag-a813a112)
 - [`realImageHom`](../ThetaDictionary.lean/06-realImageHom.md#frag-afeaa3c6) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`dualLattice_fockForm_le_realLattice`](../ThetaDictionary.lean/39-dualLattice_fockForm_le_realLattice.md#frag-be473a1d) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`realImage_add`, `realImage_neg`, `realImage_zero`](../ThetaDictionary.lean/07-realImage_add-and-3-more.md#frag-5f258818) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`ratShift`, `ratRiemannForm`](../ThetaDictionary.lean/10-ratShift-and-2-more.md#frag-be75cef0) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`realHeisenberg_beta_mul_selfDualAddChar_eq_one`](../ThetaDictionary.lean/13-realHeisenberg_beta_mul_selfDualAddChar_eq_one.md#frag-7ae5d0f1) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`exp_ratRiemannForm`](../ThetaDictionary.lean/14-exp_ratRiemannForm.md#frag-7a4f7f39) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`canonicalMultiplier_realImage`](../ThetaDictionary.lean/24-canonicalMultiplier_realImage.md#frag-97ae8987) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`normalizedShift_realImage`](../ThetaDictionary.lean/25-normalizedShift_realImage.md#frag-9564ca92) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`im_traceOne_mul_normSq_realImage`](../ThetaDictionary.lean/26-im_traceOne_mul_normSq_realImage.md#frag-0a61368c) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`semichar_finiteImage_eq_exp`](../ThetaDictionary.lean/27-semichar_finiteImage_eq_exp.md#frag-1f260580) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`mem_realLattice`](../ThetaDictionary.lean/30-mem_realLattice.md#frag-67fa2953) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`mem_thetaSpace_iff_isThetaFunction`](../ThetaDictionary.lean/37-mem_thetaSpace_iff_isThetaFunction.md#frag-40c0a0c8) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 - [`isAppellHumbert_realLattice`](../ThetaDictionary.lean/38-isAppellHumbert_realLattice.md#frag-c64c1408) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`dualLattice_fockForm_le_realLattice`](../ThetaDictionary.lean/39-dualLattice_fockForm_le_realLattice.md#frag-be473a1d) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`vecAtPoint_eq_adelicSum`](11-vecAtPoint_eq_adelicSum.md#frag-67062f80)
+- [`entireTheta_translate_finiteImage`](12-entireTheta_translate_finiteImage.md#frag-6a9c8b6d)
+- [`realImage_smul_apply`](13-realImage_smul_apply-and-1-more.md#frag-a813a112)
+- [`semichar_finiteImage`](14-semichar_finiteImage.md#frag-6bb3f3f6)
+- [`resolutionLinearForm_realImage`](../../../../New/Derivatives/Vacuum/TightFrames.lean/31-resolutionLinearForm_realImage.md#frag-193fcac4) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`exists_isResolutionProduct_of_isTightFrame`](../../../../New/Derivatives/Vacuum/TightFrames.lean/39-exists_isResolutionProduct_of_isTightFrame.md#frag-dc04d8f7) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 <!-- /frag:links -->
 
@@ -67,7 +67,7 @@ content_hash: b8785a563fed
 ## 1 · `realImage` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4234892fd9b9 noted=4234892fd9b9 -->

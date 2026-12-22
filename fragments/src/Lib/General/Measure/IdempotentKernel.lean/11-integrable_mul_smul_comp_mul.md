@@ -48,7 +48,7 @@ content_hash: 0ec20d3448f7
 ## 1 · `integrable_mul_smul_comp_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cf5cebb9914a noted=cf5cebb9914a -->

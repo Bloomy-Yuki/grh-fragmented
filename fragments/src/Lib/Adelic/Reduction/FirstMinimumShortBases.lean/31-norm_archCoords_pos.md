@@ -47,7 +47,7 @@ content_hash: 6033437aab1c
 ## 1 · `norm_archCoords_pos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=271e4d6ac22d noted=271e4d6ac22d -->

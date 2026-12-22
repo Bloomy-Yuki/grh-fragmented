@@ -45,10 +45,10 @@ content_hash: 3138732fd1b4
 - [`toGeneric`](09-toSqZero-and-4-more.md#frag-c588687c)
 
 **Used by:**
-- [`pairRestrictBijective_relFreeAb_of_isOpenSubfunctor`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/09-pairRestrictBijective_relFreeAb_of_isOpenSubfunctor.md#frag-465d7659) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`pairRestrictBijective_relFreeAb_of_isOpenSubfunctor`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/09-pairRestrictBijective_relFreeAb_of_isOpenSubfunctor.md#frag-f1791300) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`PairRestrictBijective.injective_restrictToPairs`](30-PairRestrictBijective.injective_restrictToPairs.md#frag-e3adb0e8)
 - [`PairRestrictBijective.exists_hodgeTateMap_eq`](32-PairRestrictBijective.exists_hodgeTateMap_eq.md#frag-76a44552)
 - [`IsChartCovered.pairRestrictBijective`](37-IsChartCovered.pairRestrictBijective.md#frag-c8702418)
-- [`PairRestrictBijective.injective_restrictToPairs`](30-PairRestrictBijective.injective_restrictToPairs.md#frag-e3adb0e8)
 - [`New.Variety.exists_hasHodgeTateWeight`](../PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-f01d5b29) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 <!-- /frag:links -->
 
@@ -56,7 +56,7 @@ content_hash: 3138732fd1b4
 ## 1 · `PairRestrictBijective` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d74a11c17eac noted=d74a11c17eac -->

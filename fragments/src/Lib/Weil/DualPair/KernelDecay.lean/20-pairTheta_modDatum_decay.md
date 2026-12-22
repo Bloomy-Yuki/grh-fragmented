@@ -56,8 +56,8 @@ content_hash: b848b8304df9
 - [`isSchwartzBruhat_liftFn`](../Defs.lean/28-isSchwartzBruhat_liftFn.md#frag-01055629) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`isRapid_modKernel`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/06-isRapid_modKernel.md#frag-17fe75a1) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
 - [`integrable_downIntegrand`](../../../../New/Determinant/Exchange/OneSquare.lean/17-integrable_downIntegrand.md#frag-2dd1cf13) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`isRapid_modKernel`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/06-isRapid_modKernel.md#frag-17fe75a1) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
 <!-- /frag:links -->
 
 <a id="frag-ced0ccd1"></a>

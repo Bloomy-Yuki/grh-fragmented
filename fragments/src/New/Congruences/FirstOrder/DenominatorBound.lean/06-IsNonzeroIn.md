@@ -46,21 +46,21 @@ content_hash: 590899f85e79
 - [`columnCount`, `detExp`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
-- [`exists_linearMap_eq_smul_mem_integralForms`](33-exists_linearMap_eq_smul_mem_integralForms.md#frag-15d42d92)
-- [`diagOp_toSmoothForm_typeProjection`](31-diagOp_toSmoothForm_typeProjection.md#frag-21fd62a6)
 - [`typeProjection_sub_starProjection_mem`](19-typeProjection_sub_starProjection_mem.md#frag-456d70e3)
-- [`diagOp_typeProjection_eq_zero_of_mem_span`](32-diagOp_typeProjection_eq_zero_of_mem_span.md#frag-7a4f2d82)
 - [`IsLiftGenerator.typeProjection_eq_zero_or_mem_range`](23-IsLiftGenerator.typeProjection_eq_zero_or_mem_range.md#frag-a3d8e470)
 - [`IsLiftGenerator.exists_isMainSummandLike`](24-IsLiftGenerator.exists_isMainSummandLike.md#frag-a43a1686)
-- [`IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice`](30-IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice.md#frag-e1962efe)
 - [`typeProjection_sub_starProjection_mem_of_isOrthogonalToFalseLifts`](28-typeProjection_sub_starProjection_mem_of_isOrthogonalToFalse.md#frag-e22840b6)
+- [`IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice`](30-IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice.md#frag-e1962efe)
+- [`diagOp_toSmoothForm_typeProjection`](31-diagOp_toSmoothForm_typeProjection.md#frag-21fd62a6)
+- [`diagOp_typeProjection_eq_zero_of_mem_span`](32-diagOp_typeProjection_eq_zero_of_mem_span.md#frag-7a4f2d82)
+- [`exists_linearMap_eq_smul_mem_integralForms`](33-exists_linearMap_eq_smul_mem_integralForms.md#frag-15d42d92)
 <!-- /frag:links -->
 
 <a id="frag-c3c28867"></a>
 ## 1 · `IsNonzeroIn` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a810814969bd noted=a810814969bd -->

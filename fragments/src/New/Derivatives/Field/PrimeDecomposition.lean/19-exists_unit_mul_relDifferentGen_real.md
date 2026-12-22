@@ -45,8 +45,8 @@ content_hash: 1bb041964080
 - [`relDifferentGen_eq_prod_sub`](17-relDifferentGen_dvd_q1-and-5-more.md#frag-796aa27c)
 
 **Used by:**
-- [`star_differentGenPhase_mul_relDifferentGen`, `star_differentGenPhase_mul_self`](21-star_differentGenPhase_mul_self-and-2-more.md#frag-3bca3726)
 - [`differentGenPhase`](20-differentGenPhase.md#frag-3e7ad92c)
+- [`star_differentGenPhase_mul_self`, `star_differentGenPhase_mul_relDifferentGen`](21-star_differentGenPhase_mul_self-and-2-more.md#frag-fd493d31)
 <!-- /frag:links -->
 
 <a id="frag-be4d07ae"></a>

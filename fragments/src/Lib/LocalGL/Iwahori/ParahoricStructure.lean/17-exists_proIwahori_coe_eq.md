@@ -40,15 +40,15 @@ content_hash: daca5a6c6cdf
 - [`exists_proIwahori_coe_eq_of_residue_unitriangular`](16-exists_proIwahori_coe_eq_of_residue_unitriangular.md#frag-ff1775e6)
 
 **Used by:**
-- [`partialHecke_hyperplane_count_of_invariant`](../HeckeDegrees.lean/24-partialHecke_hyperplane_count_of_invariant.md#frag-05e4f247) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul`](../HeckeDegrees.lean/08-heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul.md#frag-8e7f7fb7) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`partialHecke_hyperplane_count_of_invariant`](../HeckeDegrees.lean/24-partialHecke_hyperplane_count_of_invariant.md#frag-05e4f247) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 <!-- /frag:links -->
 
 <a id="frag-2947a4a2"></a>
 ## 1 · `exists_proIwahori_coe_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d41ab885356 noted=2d41ab885356 -->

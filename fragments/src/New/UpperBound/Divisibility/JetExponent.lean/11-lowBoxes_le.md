@@ -47,9 +47,9 @@ content_hash: 9801d456121c
 - [`liftWeight_le_weight_add`](../../../Reduction/Data/LevelAndTwists.lean/07-liftWeight_le_weight_add-and-1-more.md#frag-acab47a7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
-- [`mul_posPart_weight_le`](17-mul_posPart_weight_le.md#frag-25dd729d)
-- [`one_add_logb_boxes_le`](15-one_add_logb_boxes_le.md#frag-55793cbe)
 - [`lowColumns_lowBoxes_bounds`](12-lowColumns_lowBoxes_bounds.md#frag-f3334015)
+- [`one_add_logb_boxes_le`](15-one_add_logb_boxes_le.md#frag-55793cbe)
+- [`mul_posPart_weight_le`](17-mul_posPart_weight_le.md#frag-25dd729d)
 - [`min_longRow_add_lowColumns_add_min_lowBoxes_le`](18-min_longRow_add_lowColumns_add_min_lowBoxes_le.md#frag-fae34a15)
 <!-- /frag:links -->
 

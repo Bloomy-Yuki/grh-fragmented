@@ -45,21 +45,21 @@ content_hash: 3f59d054b7d9
 - [`ofZMod`](../../../../Lib/General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 
 **Used by:**
+- [`IsKummerMap.hasKummerType`](32-IsKummerMap.hasKummerType.md#frag-7d509434)
+- [`IsKummerMap.sum_eq_zero`](36-IsKummerMap.sum_eq_zero.md#frag-65c01213)
+- [`IsKummerMap.nsmul_apply_tameGenerator_eq_zero`](39-IsKummerMap.nsmul_apply_tameGenerator_eq_zero.md#frag-d8ee4d99)
 - [`kummerReductions`](40-reductionModL-and-1-more.md#frag-16375abf)
 - [`finite_kummerReductions`](43-finite_kummerReductions.md#frag-1f821b13)
-- [`New.Selmer.exists_isKummerMap_notMem_span`](../TrianglePrimes.lean/05-New.Selmer.exists_isKummerMap_notMem_span.md#frag-65ae47af) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`IsKummerMap.sum_eq_zero`](36-IsKummerMap.sum_eq_zero.md#frag-65c01213)
-- [`IsKummerMap.hasKummerType`](32-IsKummerMap.hasKummerType.md#frag-7d509434)
 - [`card_reductions_le`](44-card_reductions_le.md#frag-857f39af)
+- [`New.Selmer.exists_isKummerMap_notMem_span`](../TrianglePrimes.lean/05-New.Selmer.exists_isKummerMap_notMem_span.md#frag-65ae47af) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 - [`New.Selmer.TriangleEntry.MayFollow`](../TrianglePrimes.lean/13-New.Selmer.TriangleEntry.MayFollow.md#frag-d6d1e23a) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`IsKummerMap.nsmul_apply_tameGenerator_eq_zero`](39-IsKummerMap.nsmul_apply_tameGenerator_eq_zero.md#frag-d8ee4d99)
 <!-- /frag:links -->
 
 <a id="frag-00df526d"></a>
 ## 1 · `IsKummerMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dc49f60c513c noted=dc49f60c513c -->

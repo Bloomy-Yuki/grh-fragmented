@@ -40,14 +40,14 @@ content_hash: 063b5bf30b66
 - [`inclMatrix_transpose_mul_cancel_left`](04-map_inclMatrix-and-3-more.md#frag-b7226129)
 
 **Used by:**
-- [`submatrix_extendGL`, `extendGL_mul_inclMatrix`, `extendGL_apply_of_notMem_range`, `submatrix_extendGL_and_apply_of_notMem_range`, `extendGL_injective`](07-extendGL_mul_inclMatrix-and-5-more.md#frag-0baf6112)
-- [`firstBlockHom_conj_mem_descentResidueLevel`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/08-firstBlockHom_conj_mem_descentResidueLevel.md#frag-0f26a8a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`index_rangeParabolic_mul_card_GL`](15-index_rangeParabolic_mul_card_GL.md#frag-25c2b58a)
 - [`surjective_reindexGL_comp_blockHom_zero`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/11-surjective_reindexGL_comp_blockHom_zero.md#frag-57d336e3) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
-- [`firstBlockHom_apply_inl`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/04-firstBlockHom_apply_inl-and-1-more.md#frag-5e7af090) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`DescentPair.omega_blockDatum_eq_smul`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/35-DescentPair.omega_blockDatum_eq_smul.md#frag-947fd746) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`extendGL_mul_inclMatrix`, `submatrix_extendGL`, `extendGL_apply_of_notMem_range`, `submatrix_extendGL_and_apply_of_notMem_range`, `extendGL_injective`](07-extendGL_mul_inclMatrix-and-5-more.md#frag-86e36982)
+- [`index_rangeParabolic_mul_card_GL`](15-index_rangeParabolic_mul_card_GL.md#frag-25c2b58a)
 - [`firstBlockHom`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/03-firstBlockHom.md#frag-d7a131f9) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`firstBlockHom_apply_inl`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/04-firstBlockHom_apply_inl-and-1-more.md#frag-5e7af090) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`firstBlockHom_conj_mem_descentResidueLevel`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/08-firstBlockHom_conj_mem_descentResidueLevel.md#frag-0f26a8a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`DescentPair.residueBlockDatum_inv_mul_mul`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/34-DescentPair.residueBlockDatum_inv_mul_mul.md#frag-fa3bf670) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair.omega_blockDatum_eq_smul`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/35-DescentPair.omega_blockDatum_eq_smul.md#frag-947fd746) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`card_GL_dvd_chosenGroupOrder`](../../../../New/UpperBound/Objects/LiftChains.lean/26-isChosen_star_iff-and-1-more.md#frag-ffc7f907) · `src/New/UpperBound/Objects/LiftChains.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 063b5bf30b66
 ## 1 · `extendGL` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=959d219d19cc noted=959d219d19cc -->

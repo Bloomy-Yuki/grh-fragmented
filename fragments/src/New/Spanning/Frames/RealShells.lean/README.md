@@ -36,7 +36,7 @@
 | 24 | [`pi_sq_div_sq_pow_le`](24-pi_sq_div_sq_pow_le.md) | lemma | 686–699 | — | — | ⬜ | *not described yet* |
 | 25 | [`norm_floorForm_le`](25-norm_floorForm_le.md) | lemma | 702–794 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Orthonormality.lean](../../Bessel/Orthonormality.lean/README.md) · [RealPlaceGauge.lean](../RealPlaceGauge.lean/README.md) · [Shells.lean](../Shells.lean/README.md)
+**Uses files:** [`src/New/Spanning/Bessel/Orthonormality.lean`](../../Bessel/Orthonormality.lean/README.md) · [`src/New/Spanning/Frames/RealPlaceGauge.lean`](../RealPlaceGauge.lean/README.md) · [`src/New/Spanning/Frames/Shells.lean`](../Shells.lean/README.md)
 
-**Used by files:** [RealBandLimits.lean](../RealBandLimits.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/RealBandLimits.lean`](../RealBandLimits.lean/README.md)
 <!-- /frag:index -->

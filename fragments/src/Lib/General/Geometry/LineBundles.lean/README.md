@@ -61,7 +61,7 @@
 | 49 | [Short theorems: `pull_picClass`, `pull_comp`, `pull_id`](49-pull_picClass-and-2-more.md) | theorems | 1085–1098 | — | — | ⬜ | *not described yet* |
 | 50 | [`eq_zero_of_isLocalRing`](50-eq_zero_of_isLocalRing.md) | lemma | 1101–1119 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Base.lean](../../../Base.lean/README.md)
+**Uses files:** [`src/Lib/Base.lean`](../../../Base.lean/README.md)
 
-**Used by files:** [ProjectiveSpace.lean](../ProjectiveSpace.lean/README.md) · [Basic.lean](../../../Shimura/AbelianScheme/Basic.lean/README.md)
+**Used by files:** [`src/Lib/General/Geometry/ProjectiveSpace.lean`](../ProjectiveSpace.lean/README.md) · [`src/Lib/Shimura/AbelianScheme/Basic.lean`](../../../Shimura/AbelianScheme/Basic.lean/README.md)
 <!-- /frag:index -->

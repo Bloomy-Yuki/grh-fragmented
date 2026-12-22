@@ -46,7 +46,7 @@ content_hash: 3eb40243041a
 ## 1 · `isAlgClosed_residueField` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5c219c4ef6db noted=5c219c4ef6db -->

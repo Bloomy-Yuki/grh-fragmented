@@ -50,29 +50,29 @@ content_hash: 9d92c2b6e746
 
 **Used by:**
 - [`Lagrangian.zeroTerm`](11-Lagrangian.zeroTerm.md#frag-096c5f7b)
-- [`New.SiegelWeil.siegel_weil_one_vector`](../../OneVector/SiegelClassSum.lean/05-New.SiegelWeil.siegel_weil_one_vector.md#frag-0bc9744e) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`mixedValue_splitWeil`, `hasSum_mixedValue_theta_splitWeil`](20-mixedValue_splitWeil-and-1-more.md#frag-1576c611)
 - [`zeroTerm_lagrangian_eq_theta`](12-zeroTerm_lagrangian_eq_theta.md#frag-3d2a3983)
-- [`New.classSum_eq_mul_normDensity`](../../OneVector/SiegelClassSum.lean/18-New.classSum_eq_mul_normDensity.md#frag-494ffd36) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`mixedValue_splitWeil_levi`](19-mixedValue_splitWeil_levi.md#frag-5a5cb7fc)
-- [`New.SiegelWeil.exists_mixedValue_eq_gaussian_mul`](../../OneVector/SiegelClassSum.lean/13-New.SiegelWeil.exists_mixedValue_eq_gaussian_mul.md#frag-72814e36) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`exists_lagrangian_equiv_containing`](18-exists_lagrangian_equiv_containing.md#frag-8e3a79c9)
-- [`New.SiegelWeil.siegel_weil_fourierCoeff`](../../OneVector/SiegelClassSum.lean/11-New.SiegelWeil.siegel_weil_fourierCoeff.md#frag-9fe9f893) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`New.SiegelWeil.zeroTerm_shearSplitting`](../../OneVector/SiegelClassSum.lean/04-New.SiegelWeil.zeroTerm_shearSplitting.md#frag-a1c14905) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`mixedValue_splitWeil_levi`](19-mixedValue_splitWeil_levi.md#frag-5a5cb7fc)
+- [`mixedValue_splitWeil`, `hasSum_mixedValue_theta_splitWeil`](20-mixedValue_splitWeil-and-1-more.md#frag-1576c611)
 - [`norm_mixedValue_normalisedTorus`](22-normalisedTorus_zero-and-1-more.md#frag-aac60202)
 - [`theta_normalisedTorus_le`](23-theta_normalisedTorus_le.md#frag-b916fb3d)
 - [`New.SiegelWeil.siegel_weil`](../WeilRange.lean/16-New.SiegelWeil.siegel_weil.md#frag-b9f90c00) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`zeroTerm_doubleDatum_rho`](../../RallisInner/Doubling.lean/12-zeroTerm_doubleDatum_rho.md#frag-0df48984) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`exists_summable_zeroTerm_bound`](../WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-0e932094) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`New.SiegelWeil.eq_lagrangian_of_notMem_range_shear`](../../OneVector/SiegelClassSum.lean/03-New.SiegelWeil.eq_lagrangian_of_notMem_range_shear.md#frag-18040a4f) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`exists_zeroTerm_normalisedTorus_le`](28-exists_zeroTerm_normalisedTorus_le.md#frag-26ecb231)
-- [`mul_eq_zero_of_zeroTerm_ne_zero`](../../RallisInner/Doubling.lean/14-mul_eq_zero_of_zeroTerm_ne_zero.md#frag-2eebbc38) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`zeroTerm_lagrangian_isometrySplitting_comp`](15-zeroTerm_lagrangian_isometrySplitting_comp.md#frag-35878cea)
+- [`New.SiegelWeil.zeroTerm_shearSplitting`](../../OneVector/SiegelClassSum.lean/04-New.SiegelWeil.zeroTerm_shearSplitting.md#frag-a1c14905) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`New.SiegelWeil.siegel_weil_one_vector`](../../OneVector/SiegelClassSum.lean/05-New.SiegelWeil.siegel_weil_one_vector.md#frag-f520d116) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`New.SiegelWeil.siegel_weil_fourierCoeff`](../../OneVector/SiegelClassSum.lean/11-New.SiegelWeil.siegel_weil_fourierCoeff.md#frag-9fe9f893) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`New.SiegelWeil.exists_mixedValue_eq_gaussian_mul`](../../OneVector/SiegelClassSum.lean/13-New.SiegelWeil.exists_mixedValue_eq_gaussian_mul.md#frag-fff961f6) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`New.classSum_eq_mul_normDensity`](../../OneVector/SiegelClassSum.lean/18-New.classSum_eq_mul_normDensity.md#frag-494ffd36) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`Lagrangian.exists_completeSplitting`](08-Lagrangian.exists_completeSplitting.md#frag-4ef6b0d7)
-- [`lagrangian_isometrySplitting_comp_eq`](../WeilRange.lean/07-lagrangian_isometrySplitting_comp_eq.md#frag-91cb8921) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`zeroTerm_lagrangian_isometrySplitting_comp`](15-zeroTerm_lagrangian_isometrySplitting_comp.md#frag-35878cea)
 - [`norm_zeroTerm_parabolic_mul`](24-norm_zeroTerm_parabolic_mul.md#frag-a185390c)
 - [`norm_zeroTerm_vacElem_pos`](26-norm_zeroTerm_vacElem_pos.md#frag-b3921505)
+- [`exists_zeroTerm_normalisedTorus_le`](28-exists_zeroTerm_normalisedTorus_le.md#frag-26ecb231)
+- [`lagrangian_isometrySplitting_comp_eq`](../WeilRange.lean/07-lagrangian_isometrySplitting_comp_eq.md#frag-91cb8921) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`exists_summable_zeroTerm_bound`](../WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-0e932094) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm`](../WeilRange.lean/12-New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm.md#frag-e96b43e4) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`New.SiegelWeil.eq_lagrangian_of_notMem_range_shear`](../../OneVector/SiegelClassSum.lean/03-New.SiegelWeil.eq_lagrangian_of_notMem_range_shear.md#frag-18040a4f) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`zeroTerm_doubleDatum_rho`](../../RallisInner/Doubling.lean/12-zeroTerm_doubleDatum_rho.md#frag-0df48984) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`mul_eq_zero_of_zeroTerm_ne_zero`](../../RallisInner/Doubling.lean/14-mul_eq_zero_of_zeroTerm_ne_zero.md#frag-4a42d7a6) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 <!-- /frag:links -->
 
 <a id="frag-ed9c390e"></a>

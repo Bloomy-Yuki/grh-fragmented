@@ -41,8 +41,8 @@ content_hash: 252208ed4756
 - [`deductionTerm_empty`](24-deductionTerm_empty.md#frag-1f461e27)
 
 **Used by:**
-- [`mul_sum_deductionTerm_le`](30-mul_sum_deductionTerm_le.md#frag-041a7f1c)
 - [`mul_tsum_deductionAt`](29-mul_tsum_deductionAt.md#frag-516575a6)
+- [`mul_sum_deductionTerm_le`](30-mul_sum_deductionTerm_le.md#frag-041a7f1c)
 <!-- /frag:links -->
 
 <a id="frag-1549c6f9"></a>

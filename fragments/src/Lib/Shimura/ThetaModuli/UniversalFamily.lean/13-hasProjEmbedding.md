@@ -48,7 +48,7 @@ content_hash: fa012c0c67f5
 ## 1 · `hasProjEmbedding` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=121261229425 noted=121261229425 -->

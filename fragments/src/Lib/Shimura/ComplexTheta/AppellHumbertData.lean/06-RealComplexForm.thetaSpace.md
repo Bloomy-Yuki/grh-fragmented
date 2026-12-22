@@ -39,17 +39,17 @@ content_hash: 0a2e67b03628
 - [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
 
 **Used by:**
+- [`New.exists_linear_logDeriv_of_periodic`](../../Uniformisation/AppellHumbert.lean/07-New.exists_linear_logDeriv_of_periodic.md#frag-67d03fb4) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
 - [`New.Uniformisation.appell_humbert`](../../Uniformisation/AppellHumbert.lean/12-New.Uniformisation.appell_humbert.md#frag-0d50acca) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
 - [`mem_thetaSpace_iff_isThetaFunction`](../../../Weil/Construction/ThetaDictionary.lean/37-mem_thetaSpace_iff_isThetaFunction.md#frag-40c0a0c8) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 - [`finrank_thetaSpace_realLattice`](../../../Weil/Construction/ThetaDictionary.lean/40-finrank_thetaSpace_realLattice.md#frag-5702ea1b) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`New.exists_linear_logDeriv_of_periodic`](../../Uniformisation/AppellHumbert.lean/07-New.exists_linear_logDeriv_of_periodic.md#frag-67d03fb4) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
 <!-- /frag:links -->
 
 <a id="frag-3e28dbfa"></a>
 ## 1 · `RealComplexForm.thetaSpace` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c385c67a634c noted=c385c67a634c -->

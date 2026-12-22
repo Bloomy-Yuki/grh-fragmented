@@ -42,16 +42,16 @@ content_hash: 843530ad641e
 - [`IndexBelow`](19-IndexBelow-and-2-more.md#frag-be1bff7b)
 
 **Used by:**
-- [`enorm_amplitudeSum_le_orbitBound`](../Size.lean/20-enorm_amplitudeSum_le_orbitBound.md#frag-2bb56b08) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`HasCellRank.maxGauge_eq`](36-HasCellRank.maxGauge_eq.md#frag-a25ab143)
 - [`prod_norm_det_gram_linkVectors`](../LinkVectors.lean/18-prod_norm_det_gram_linkVectors.md#frag-a6eadb6c) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
+- [`enorm_amplitudeSum_le_orbitBound`](../Size.lean/20-enorm_amplitudeSum_le_orbitBound.md#frag-2bb56b08) · `src/New/Spanning/RemainingTerms/Size.lean`
 <!-- /frag:links -->
 
 <a id="frag-40a5d406"></a>
 ## 1 · `isotropicRowsIndex_top` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=abb777b6b841 noted=abb777b6b841 -->

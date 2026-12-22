@@ -46,7 +46,7 @@ content_hash: 1f6d814be54a
 ## 1 · `FrobGal.galAct` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=363279456d27 noted=363279456d27 -->

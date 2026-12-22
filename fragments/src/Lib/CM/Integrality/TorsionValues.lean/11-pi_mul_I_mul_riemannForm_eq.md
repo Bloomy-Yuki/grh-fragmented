@@ -40,15 +40,15 @@ content_hash: f7410a9d42c4
 - [`riemannForm_hermitianForm`](../../Sigma/Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-6ddcdb88) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
-- [`norm_torsionValue_twistedTranslate`](13-norm_torsionValue_twistedTranslate.md#frag-01020db9)
 - [`torsionValue_twistedTranslate`](12-torsionValue_twistedTranslate.md#frag-7ac827c8)
+- [`norm_torsionValue_twistedTranslate`](13-norm_torsionValue_twistedTranslate.md#frag-01020db9)
 <!-- /frag:links -->
 
 <a id="frag-8502abf9"></a>
 ## 1 · `pi_mul_I_mul_riemannForm_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b06594a2326c noted=b06594a2326c -->

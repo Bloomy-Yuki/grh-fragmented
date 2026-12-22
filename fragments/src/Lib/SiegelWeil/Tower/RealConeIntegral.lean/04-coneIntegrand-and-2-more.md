@@ -49,30 +49,30 @@ content_hash: 131846064bb0
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`integrable_coneIntegrand`](11-integrable_coneIntegrand.md#frag-057063b1)
-- [`exists_coneIntegrand_eq_smul`](../../../../New/Determinant/Exchange/ConeImage.lean/16-exists_coneIntegrand_eq_smul.md#frag-1b070acf) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`integral_coneIntegrand_tateVector`](../FunctionalEquation.lean/12-integral_coneIntegrand_tateVector.md#frag-c5dd3e6a) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
 - [`exists_analyticOnNhd_eq_L_mul_gammaIntegral`](../FunctionalEquation.lean/17-exists_analyticOnNhd_eq_L_mul_gammaIntegral.md#frag-2ae77972) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
-- [`RowColExchangeIdentity.of_planeConstantTerm_eq`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/16-RowColExchangeIdentity.of_planeConstantTerm_eq.md#frag-2b193d56) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`coneIntegrand_tateVector`](../TestVector.lean/21-coneIntegrand_tateVector.md#frag-3767b233) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
-- [`exists_integrable_fockMoment_coneIntegrand_le`](09-exists_integrable_fockMoment_coneIntegrand_le.md#frag-445aa353)
+- [`integrable_theta_cone`](../LargeSideConstantTerm.lean/08-integrable_theta_cone.md#frag-7f4312e4) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`coneKernel`](../LargeSideConstantTerm.lean/17-coneKernel-and-1-more.md#frag-6eabb009) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`coneKernel_eq`](../LargeSideConstantTerm.lean/20-coneKernel_eq.md#frag-5ce94619) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`integral_coneKernel`](../LargeSideConstantTerm.lean/22-integral_coneKernel.md#frag-8dc17741) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`exists_zetaIntegral`](../LargeSideConstantTerm.lean/30-exists_zetaIntegral.md#frag-77f14320) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`exists_planeConstantTerm_eq_thetaLarge`](../LargeSideConstantTerm.lean/31-exists_planeConstantTerm_eq_thetaLarge.md#frag-61b1094d) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`fockMoment_coneIntegrand`](08-fockMoment_coneIntegrand.md#frag-6e0d396b)
-- [`coneKernel`](../LargeSideConstantTerm.lean/17-coneKernel-and-1-more.md#frag-6eabb009) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`exists_zetaIntegral`](../LargeSideConstantTerm.lean/30-exists_zetaIntegral.md#frag-77f14320) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`integrable_theta_cone`](../LargeSideConstantTerm.lean/08-integrable_theta_cone.md#frag-7f4312e4) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`integral_coneKernel`](../LargeSideConstantTerm.lean/22-integral_coneKernel.md#frag-8dc17741) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`ThetaLargeVanishes.of_add_plane`](../../../../New/Determinant/Exchange/VanishingDescends.lean/05-ThetaLargeVanishes.of_add_plane.md#frag-aaedd76f) · `src/New/Determinant/Exchange/VanishingDescends.lean`
-- [`isSchwartzVector_integral_coneIntegrand`](12-isSchwartzVector_integral_coneIntegrand.md#frag-b0d7c901)
-- [`integral_coneIntegrand_tateVector`](../FunctionalEquation.lean/12-integral_coneIntegrand_tateVector.md#frag-c5dd3e6a) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
-- [`exists_thetaLarge_cone_eq_mul`](../../../../New/Determinant/Exchange/ConeImage.lean/18-exists_thetaLarge_cone_eq_mul.md#frag-cb0cedb9) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`exists_integrable_fockMoment_coneIntegrand_le`](09-exists_integrable_fockMoment_coneIntegrand_le.md#frag-6646e16a)
 - [`continuous_coneIntegrand`](10-continuous_coneIntegrand.md#frag-cd9dc168)
-- [`RowColExchangeIdentity.cone`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/17-RowColExchangeIdentity.cone.md#frag-22778a07) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`integrable_coneIntegrand`](11-integrable_coneIntegrand.md#frag-057063b1)
+- [`isSchwartzVector_integral_coneIntegrand`](12-isSchwartzVector_integral_coneIntegrand.md#frag-b0d7c901)
+- [`coneIntegrand_tateVector`](../TestVector.lean/21-coneIntegrand_tateVector.md#frag-3767b233) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`exists_coneIntegrand_eq_smul`](../../../../New/Determinant/Exchange/ConeImage.lean/16-exists_coneIntegrand_eq_smul.md#frag-cbc310a6) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`exists_thetaLarge_cone_eq_mul`](../../../../New/Determinant/Exchange/ConeImage.lean/18-exists_thetaLarge_cone_eq_mul.md#frag-cb0cedb9) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`RowColExchangeIdentity.of_planeConstantTerm_eq`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/16-RowColExchangeIdentity.of_planeConstantTerm_eq.md#frag-2b193d56) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`ThetaLargeVanishes.of_add_plane`](../../../../New/Determinant/Exchange/VanishingDescends.lean/05-ThetaLargeVanishes.of_add_plane.md#frag-aaedd76f) · `src/New/Determinant/Exchange/VanishingDescends.lean`
 - [`exists_planeConstantTerm_eq_thetaLarge_cone`](../LargeSideConstantTerm.lean/32-exists_planeConstantTerm_eq_thetaLarge_cone.md#frag-60611cb4) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`exists_equalRankThetaRatio_add_plane`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/22-exists_equalRankThetaRatio_add_plane.md#frag-f3a4aee8) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exists_thetaLarge_cone_eq`](../../../../New/Determinant/Exchange/ConeImage.lean/19-exists_thetaLarge_cone_eq.md#frag-f7a0c147) · `src/New/Determinant/Exchange/ConeImage.lean`
-- [`RowColExchangeIdentity.dualCone`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/18-RowColExchangeIdentity.dualCone.md#frag-6d5ba2c2) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`RowColExchangeIdentity.cone`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/17-RowColExchangeIdentity.cone.md#frag-9704d71f) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`exists_equalRankThetaRatio_add_plane`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/22-exists_equalRankThetaRatio_add_plane.md#frag-f3a4aee8) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exists_planeConstantTerm_eq_thetaLarge_dualCone`](../LargeSideConstantTerm.lean/33-exists_planeConstantTerm_eq_thetaLarge_dualCone.md#frag-73f23912) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`RowColExchangeIdentity.dualCone`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/18-RowColExchangeIdentity.dualCone.md#frag-6d5ba2c2) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 <!-- /frag:links -->
 
 <a id="frag-0faa9994"></a>

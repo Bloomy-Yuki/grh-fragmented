@@ -41,17 +41,17 @@ content_hash: ba61e6724680
 - [`schurMap_mem_largeWeightSubmodule`](34-schurMap_mem_largeWeightSubmodule.md#frag-aa6cd888)
 
 **Used by:**
-- [`largeWeightTrace_apply`](39-largeWeightTrace_apply.md#frag-2aa673f1)
-- [`averagePart_monomial_eq_zero_of_lt`](47-averagePart_monomial_eq_zero_of_lt.md#frag-e54f9911)
-- [`averagePart_conjSubst`](42-averagePart_conjSubst.md#frag-e6cfa7a5)
 - [`largeWeightTrace`](38-largeWeightTrace.md#frag-f3a931fd)
+- [`largeWeightTrace_apply`](39-largeWeightTrace_apply.md#frag-2aa673f1)
+- [`averagePart_conjSubst`](42-averagePart_conjSubst.md#frag-e6cfa7a5)
+- [`averagePart_monomial_eq_zero_of_lt`](47-averagePart_monomial_eq_zero_of_lt.md#frag-e54f9911)
 <!-- /frag:links -->
 
 <a id="frag-2a607303"></a>
 ## 1 · `largeWeightRep` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4e7384d2b073 noted=4e7384d2b073 -->

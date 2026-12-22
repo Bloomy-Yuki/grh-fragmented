@@ -50,7 +50,7 @@ content_hash: e0a53c04860a
 ## 1 · `C_monomial_mul_X_mem_iteratedGaussFiltration` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=96496c548027 noted=96496c548027 -->

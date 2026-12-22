@@ -59,7 +59,7 @@ content_hash: 05dbe6a7368d
 ## 1 · `CriticalPair.isTameFor_mul_and_lValueProd_eq` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=044210444680 noted=044210444680 -->

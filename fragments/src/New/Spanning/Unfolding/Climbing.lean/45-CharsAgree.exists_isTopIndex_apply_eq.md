@@ -53,7 +53,7 @@ content_hash: f89a76f4b028
 ## 1 · `CharsAgree.exists_isTopIndex_apply_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fc3d254f891b noted=fc3d254f891b -->

@@ -46,7 +46,7 @@ content_hash: e33f1b359584
 ## 1 · `commute_familyCoeff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bfeecee53001 noted=bfeecee53001 -->

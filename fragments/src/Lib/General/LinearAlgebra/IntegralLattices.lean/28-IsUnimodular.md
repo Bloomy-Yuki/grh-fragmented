@@ -39,48 +39,48 @@ content_hash: cf71af26e19e
 - [`intGL`](../../Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`mem_unitaryLevel`](33-mem_unitaryLevel.md#frag-06213fc8)
-- [`isIntMatrix`, `isUnit_det_and_isIntMatrix_inv`](32-mem_besselU-and-6-more.md#frag-09f014f7)
-- [`one_add_enorm_measure_intVectors_sub_one_le`](../../../SiegelWeil/OneVector/SemilocalDensityBounds.lean/07-one_add_enorm_measure_intVectors_sub_one_le.md#frag-21a39d26) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
-- [`instance [StarRing F] : IsHermitianUnit (S.latticeMiddle F)`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/23-instance-StarRing-F-IsHermitianUnit-S.latticeMiddle-F.md#frag-23ab12d4) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`IntegralPlace.exists_kernel_isDisintegration_le`](../../../SiegelWeil/OneVector/StandardQuadrics.lean/06-IntegralPlace.exists_kernel_isDisintegration_le.md#frag-249e0c6c) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
+- [`New.exists_orthonormal_Ô`](../../../Adelic/Witt/WittTheorem.lean/16-New.exists_orthonormal_O.md#frag-e6b10b97) · `src/Lib/Adelic/Witt/WittTheorem.lean`
+- [`mem_intGL_of_isIntMatrix`](../../../DiscreteSeries/Bruhat/BigCell.lean/06-weylElem_congr-and-1-more.md#frag-c4cbc5e8) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`heisenbergElem_mem_intGL`](../../../DiscreteSeries/Bruhat/BigCell.lean/07-heisenbergElem_mem_intGL.md#frag-27025b32) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
-- [`hasDeepVector_of_notMem_congruenceSubgroup`](../../../../New/Spanning/Frames/FiniteShells.lean/20-hasDeepVector_of_notMem_congruenceSubgroup.md#frag-37a03cb9) · `src/New/Spanning/Frames/FiniteShells.lean`
-- [`enorm_classGaussSum_sq_le`](../../../SiegelWeil/OneVector/ClassGaussSums.lean/07-enorm_classGaussSum_sq_le.md#frag-43b2eddf) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
-- [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-449a8003) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`isUnimodular_latticeMiddleGram`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/19-isUnimodular_latticeMiddleGram.md#frag-625c5eca) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`isUnimodular`](../../NumberTheory/LatticeCovolumes.lean/19-isUnimodular.md#frag-639f0512) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
-- [`big_cell_factors_mem_intGL`](../../../DiscreteSeries/Bruhat/BigCell.lean/16-big_cell_factors_mem_intGL.md#frag-69ccbec9) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
-- [`isUnimodular_latticeMiddle`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/22-isUnimodular_latticeMiddle.md#frag-7bec2837) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`weylOn_mem_intGL`](../../../DiscreteSeries/Bruhat/BigCell.lean/08-weylOn_mem_intGL.md#frag-ffb6f447) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`exists_eq_mul_floorWeyl_mul_of_mem_intGL`](../../../DiscreteSeries/Bruhat/BigCell.lean/10-exists_eq_mul_floorWeyl_mul_of_mem_intGL.md#frag-8bdf33ab) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
-- [`genIndex_sq_mul_abs_norm_eq`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/16-genIndex_sq_mul_abs_norm_eq.md#frag-95580e24) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 - [`exists_integral_big_cell_decomp`](../../../DiscreteSeries/Bruhat/BigCell.lean/11-exists_integral_big_cell_decomp.md#frag-9931bd4b) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
-- [`IntegralPlace.exists_isLatticeData`](../../../../New/Spanning/Frames/StandardLevel.lean/18-IntegralPlace.exists_isLatticeData.md#frag-9a82b04e) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`exists_big_cell_decomp`](../../../DiscreteSeries/Bruhat/BigCell.lean/12-exists_big_cell_decomp.md#frag-e456a887) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
+- [`big_cell_factors_mem_intGL`](../../../DiscreteSeries/Bruhat/BigCell.lean/16-big_cell_factors_mem_intGL.md#frag-69ccbec9) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
+- [`isIntMatrix`, `isUnit_det_and_isIntMatrix_inv`](32-mem_besselU-and-6-more.md#frag-09f014f7)
+- [`mem_unitaryLevel`](33-mem_unitaryLevel.md#frag-06213fc8)
+- [`splitGram`](34-splitGram.md#frag-dad06681)
+- [`genIndex_det_orthogonal_mul_submoduleIndex_sq`](../../NumberTheory/LatticeCovolumes.lean/13-genIndex_det_orthogonal_mul_submoduleIndex_sq.md#frag-e9a3db7a) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`Filling.jacobi_perp_discriminant`](../../NumberTheory/LatticeCovolumes.lean/14-Filling.jacobi_perp_discriminant.md#frag-c9638d63) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`isUnimodular`](../../NumberTheory/LatticeCovolumes.lean/19-isUnimodular.md#frag-639f0512) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`exists_isQuotientBasis`](../../NumberTheory/LatticeCovolumes.lean/20-exists_isQuotientBasis.md#frag-f919ed40) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`smul_mem_intVectors_of_psi_eq_one`](../../../SiegelWeil/OneVector/ClassGaussSums.lean/05-smul_mem_intVectors_of_psi_eq_one.md#frag-b97c6d7a) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
+- [`mem_latticeMultiple_mul_of_psi_eq_one`](../../../SiegelWeil/OneVector/ClassGaussSums.lean/06-mem_latticeMultiple_mul_of_psi_eq_one.md#frag-f84523e8) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
+- [`enorm_classGaussSum_sq_le`](../../../SiegelWeil/OneVector/ClassGaussSums.lean/07-enorm_classGaussSum_sq_le.md#frag-43b2eddf) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
+- [`lintegral_enorm_classGaussSum_le_idealZeta`](../../../SiegelWeil/OneVector/SemilocalDensityBounds.lean/04-lintegral_enorm_classGaussSum_le_idealZeta.md#frag-ddbcc2fc) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
 - [`measure_residueClass_le_idealZeta`](../../../SiegelWeil/OneVector/SemilocalDensityBounds.lean/05-measure_residueClass_le_idealZeta.md#frag-a57c877c) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
-- [`isUnimodular_splitGram`](../../../../New/Spanning/Frames/StandardLevel.lean/21-boxSet_eq-and-3-more.md#frag-ac0eab94) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`classGaussSum_one_zero_eq_one`](../../../SiegelWeil/OneVector/SemilocalDensityBounds.lean/06-classGaussSum_one_zero_eq_one.md#frag-c116ec27) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
+- [`one_add_enorm_measure_intVectors_sub_one_le`](../../../SiegelWeil/OneVector/SemilocalDensityBounds.lean/07-one_add_enorm_measure_intVectors_sub_one_le.md#frag-21a39d26) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
+- [`IntegralPlace.exists_kernel_isDisintegration_le`](../../../SiegelWeil/OneVector/StandardQuadrics.lean/06-IntegralPlace.exists_kernel_isDisintegration_le.md#frag-249e0c6c) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
+- [`hasDeepVector_of_notMem_congruenceSubgroup`](../../../../New/Spanning/Frames/FiniteShells.lean/20-hasDeepVector_of_notMem_congruenceSubgroup.md#frag-37a03cb9) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`IntegralPlace.IsLatticeData`](../../../../New/Spanning/Frames/StandardLevel.lean/07-IntegralPlace.IsLatticeData.md#frag-cf607fa7) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`IntegralPlace.topEichler_mem_unitaryLevel_one`](../../../../New/Spanning/Frames/StandardLevel.lean/16-IntegralPlace.topEichler_mem_unitaryLevel_one.md#frag-b00b20e5) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`IntegralPlace.exists_measure_floorGroup_top`](../../../../New/Spanning/Frames/StandardLevel.lean/17-IntegralPlace.exists_measure_floorGroup_top.md#frag-b56ed1dc) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`smul_mem_intVectors_of_psi_eq_one`](../../../SiegelWeil/OneVector/ClassGaussSums.lean/05-smul_mem_intVectors_of_psi_eq_one.md#frag-b97c6d7a) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
-- [`classGaussSum_one_zero_eq_one`](../../../SiegelWeil/OneVector/SemilocalDensityBounds.lean/06-classGaussSum_one_zero_eq_one.md#frag-c116ec27) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
-- [`mem_intGL_of_isIntMatrix`](../../../DiscreteSeries/Bruhat/BigCell.lean/06-weylElem_congr-and-1-more.md#frag-c4cbc5e8) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
-- [`Filling.jacobi_perp_discriminant`](../../NumberTheory/LatticeCovolumes.lean/14-Filling.jacobi_perp_discriminant.md#frag-c9638d63) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
-- [`IntegralPlace.IsLatticeData`](../../../../New/Spanning/Frames/StandardLevel.lean/07-IntegralPlace.IsLatticeData.md#frag-cf607fa7) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`splitGram`](34-splitGram.md#frag-dad06681)
-- [`lintegral_enorm_classGaussSum_le_idealZeta`](../../../SiegelWeil/OneVector/SemilocalDensityBounds.lean/04-lintegral_enorm_classGaussSum_le_idealZeta.md#frag-ddbcc2fc) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
+- [`IntegralPlace.exists_isLatticeData`](../../../../New/Spanning/Frames/StandardLevel.lean/18-IntegralPlace.exists_isLatticeData.md#frag-9a82b04e) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`isUnimodular_splitGram`](../../../../New/Spanning/Frames/StandardLevel.lean/21-boxSet_eq-and-3-more.md#frag-ac0eab94) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-449a8003) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`genIndex_sq_mul_abs_norm_eq`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/16-genIndex_sq_mul_abs_norm_eq.md#frag-95580e24) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
+- [`isUnimodular_latticeMiddleGram`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/19-isUnimodular_latticeMiddleGram.md#frag-625c5eca) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`isUnimodular_latticeMiddle`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/22-isUnimodular_latticeMiddle.md#frag-7bec2837) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`instance [StarRing F] : IsHermitianUnit (S.latticeMiddle F)`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/23-instance-StarRing-F-IsHermitianUnit-S.latticeMiddle-F.md#frag-23ab12d4) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`isUnimodular_gradedLatticeBasis_gram`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/14-isUnimodular_gradedLatticeBasis_gram.md#frag-de78bd8c) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
-- [`exists_big_cell_decomp`](../../../DiscreteSeries/Bruhat/BigCell.lean/12-exists_big_cell_decomp.md#frag-e456a887) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
-- [`New.exists_orthonormal_Ô`](../../../Adelic/Witt/WittTheorem.lean/16-New.exists_orthonormal_O.md#frag-e6b10b97) · `src/Lib/Adelic/Witt/WittTheorem.lean`
-- [`genIndex_det_orthogonal_mul_submoduleIndex_sq`](../../NumberTheory/LatticeCovolumes.lean/13-genIndex_det_orthogonal_mul_submoduleIndex_sq.md#frag-e9a3db7a) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
-- [`mem_latticeMultiple_mul_of_psi_eq_one`](../../../SiegelWeil/OneVector/ClassGaussSums.lean/06-mem_latticeMultiple_mul_of_psi_eq_one.md#frag-f84523e8) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
-- [`exists_isQuotientBasis`](../../NumberTheory/LatticeCovolumes.lean/20-exists_isQuotientBasis.md#frag-f919ed40) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
-- [`weylOn_mem_intGL`](../../../DiscreteSeries/Bruhat/BigCell.lean/08-weylOn_mem_intGL.md#frag-ffb6f447) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 <!-- /frag:links -->
 
 <a id="frag-980f5ac6"></a>
 ## 1 · `IsUnimodular` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1d24134e8595 noted=1d24134e8595 -->

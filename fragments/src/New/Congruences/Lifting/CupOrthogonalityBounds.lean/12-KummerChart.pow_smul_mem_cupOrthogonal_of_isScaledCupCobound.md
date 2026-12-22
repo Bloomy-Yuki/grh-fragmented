@@ -46,17 +46,17 @@ content_hash: d15f5bc11af0
 - [`cupOrthogonal`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/08-cupOrthogonal.md#frag-f3db133b) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 
 **Used by:**
-- [`KummerChart.hasCupExponent_sparse_thick`](17-KummerChart.hasCupExponent_sparse_thick.md#frag-08b25238)
+- [`KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_jump`](13-KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_ju.md#frag-a5f7d1d6)
 - [`KummerChart.dualDefect_le_of_few_low_weights`](14-KummerChart.dualDefect_le_of_few_low_weights.md#frag-29870343)
 - [`KummerChart.hasCupExponent_any_pattern`](16-KummerChart.hasCupExponent_any_pattern.md#frag-9b4542f2)
-- [`KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_jump`](13-KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_ju.md#frag-a5f7d1d6)
+- [`KummerChart.hasCupExponent_sparse_thick`](17-KummerChart.hasCupExponent_sparse_thick.md#frag-08b25238)
 <!-- /frag:links -->
 
 <a id="frag-cb204329"></a>
 ## 1 · `KummerChart.pow_smul_mem_cupOrthogonal_of_isScaledCupCoboundary` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d304a9453d1d noted=d304a9453d1d -->

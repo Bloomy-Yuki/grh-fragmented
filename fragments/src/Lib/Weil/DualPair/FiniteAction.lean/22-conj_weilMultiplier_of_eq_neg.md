@@ -54,8 +54,8 @@ content_hash: 6286ddd52cd5
 - [`upsilon_mul_finMultiplier`](../../Construction/FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-006ade63) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
-- [`flipCoords_map_omega`](../Flip.lean/05-flipCoords_map_omega.md#frag-3f12cc95) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`pairWeil_negSource`](24-pairWeil_negSource.md#frag-da94e6b3)
+- [`flipCoords_map_omega`](../Flip.lean/05-flipCoords_map_omega.md#frag-3f12cc95) · `src/Lib/Weil/DualPair/Flip.lean`
 <!-- /frag:links -->
 
 <a id="frag-cdb02889"></a>

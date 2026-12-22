@@ -40,8 +40,8 @@ content_hash: f97e4d4683dd
 - [`twoWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-1890969d) · `src/New/Congruences/Lifting/SidePoints.lean`
 
 **Used by:**
-- [`sum_cost_zero_Ico_multiple_le`](../FewLowJumps.lean/19-sum_cost_zero_Ico_multiple_le.md#frag-10e7a837) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`pointsOver_raisedOrdersAtZero_nonempty_of_fitsWindows`](../FewLowJumps.lean/13-pointsOver_raisedOrdersAtZero_nonempty_of_fitsWindows.md#frag-488f2f29) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`sum_cost_zero_Ico_multiple_le`](../FewLowJumps.lean/19-sum_cost_zero_Ico_multiple_le.md#frag-10e7a837) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`isSafeMoveFst_of_negativeWindowDepth`](../FewLowJumps.lean/26-isSafeMoveFst_of_negativeWindowDepth.md#frag-9fa71649) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: f97e4d4683dd
 ## 1 · `mem_twoWindows_union_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dfcc1cc13bfe noted=dfcc1cc13bfe -->

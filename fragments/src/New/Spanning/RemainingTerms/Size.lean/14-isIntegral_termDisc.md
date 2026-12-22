@@ -51,7 +51,7 @@ content_hash: 9229ff7aa8ee
 ## 1 · `isIntegral_termDisc` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b188be24800e noted=b188be24800e -->

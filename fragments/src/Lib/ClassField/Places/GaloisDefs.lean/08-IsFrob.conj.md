@@ -40,10 +40,10 @@ content_hash: 6f18fea0cf06
 - [`conj_mem_decompGroup_smul`, `IsFrob.mem_decompGroup`, `smul_apply_smul_lt_one_iff`, `IsFrob.valuation_sub_pow_lt_one`](06-IsFrob.mem_decompGroup-and-8-more.md#frag-eb85b729)
 
 **Used by:**
-- [`isParahoricCompatible_galRep`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/16-isParahoricCompatible_galRep.md#frag-13f1df8c) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`derivative_sub_frob_mem_principalUnits`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/26-derivative_sub_frob_mem_principalUnits.md#frag-3f0213b5) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`apply_eq_zero_of_mem_obeying_crysRelations`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/04-apply_eq_zero_of_mem_obeying_crysRelations.md#frag-64485dd4) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
 - [`artin_reciprocity_of_mem_component`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/14-artin_reciprocity_of_mem_component.md#frag-f3329d24) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`isParahoricCompatible_galRep`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/16-isParahoricCompatible_galRep.md#frag-13f1df8c) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`apply_eq_zero_of_mem_obeying_crysRelations`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/04-apply_eq_zero_of_mem_obeying_crysRelations.md#frag-64485dd4) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
 <!-- /frag:links -->
 
 <a id="frag-7bee419f"></a>

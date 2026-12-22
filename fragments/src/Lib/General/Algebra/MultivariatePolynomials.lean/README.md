@@ -25,7 +25,7 @@
 | 13 | [`New.exists_mem_colon_of_tangent`](13-New.exists_mem_colon_of_tangent.md) | lemma | 326–400 | — | — | ⬜ | *not described yet* |
 | 14 | [`New.Variety.IsAbsIntegrallyClosedLocal.multivariate_hensel`](14-New.Variety.IsAbsIntegrallyClosedLocal.multivariate_hensel.md) | lemma | 403–463 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../../../Cohomology/Etale/Basic.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Etale/Basic.lean`](../../../Cohomology/Etale/Basic.lean/README.md)
 
-**Used by files:** [FixedPointFormula.lean](../../../Cohomology/Hodge/FixedPointFormula.lean/README.md) · [NoetherNormalization.lean](../../../Cohomology/PointClass/NoetherNormalization.lean/README.md) · [LineCharts.lean](../../../Cohomology/ProperBaseChange/LineCharts.lean/README.md) · [FockDualPair.lean](../../../DiscreteSeries/Theta/FockDualPair.lean/README.md) · [SerreTheorem.lean](../../Geometry/SerreTheorem.lean/README.md) · [FlatClosure.lean](../../../Shimura/ThetaModuli/FlatClosure.lean/README.md) · [Depth.lean](../../../../New/UpperBound/ElementaryDivisors/Depth.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/Hodge/FixedPointFormula.lean`](../../../Cohomology/Hodge/FixedPointFormula.lean/README.md) · [`src/Lib/Cohomology/PointClass/NoetherNormalization.lean`](../../../Cohomology/PointClass/NoetherNormalization.lean/README.md) · [`src/Lib/Cohomology/ProperBaseChange/LineCharts.lean`](../../../Cohomology/ProperBaseChange/LineCharts.lean/README.md) · [`src/Lib/DiscreteSeries/Theta/FockDualPair.lean`](../../../DiscreteSeries/Theta/FockDualPair.lean/README.md) · [`src/Lib/General/Geometry/SerreTheorem.lean`](../../Geometry/SerreTheorem.lean/README.md) · [`src/Lib/Shimura/ThetaModuli/FlatClosure.lean`](../../../Shimura/ThetaModuli/FlatClosure.lean/README.md) · [`src/New/UpperBound/ElementaryDivisors/Depth.lean`](../../../../New/UpperBound/ElementaryDivisors/Depth.lean/README.md)
 <!-- /frag:index -->

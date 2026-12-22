@@ -46,26 +46,26 @@ content_hash: 595dc07ac3fc
 - [`chosenPlace`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 
 **Used by:**
-- [`exists_mem_eigenPart_of_heckeSplit_eq_smul`](33-exists_mem_eigenPart_of_heckeSplit_eq_smul.md#frag-04a38925)
-- [`principalForms_le_sphericalAt`, `heckeSplit_mem_principalForms`](09-principalForms_le_sphericalAt-and-1-more.md#frag-0c357218)
 - [`_root_.New.Data.isEigenform_of_hasHeckePolyAt`](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/15-_root_.New.Data.isEigenform_of_hasHeckePolyAt.md#frag-28bc9393) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`principalHeckeSplit`](10-principalHeckeSplit.md#frag-2d20de70)
-- [`coe_heckeOperator_apply`](20-coe_heckeOperator_apply.md#frag-390b6759)
-- [`iSup_eigenPart_eq_top`](34-iSup_eigenPart_eq_top.md#frag-57eb89d6)
-- [`principalHeckeSplit_mem_heckeAlgebra`](18-principalHeckeSplit_mem_heckeAlgebra.md#frag-730077e6)
 - [`IsSplitOffLevel.star`](06-IsSplitOffLevel.star.md#frag-7b112324)
-- [`exists_asAlgebraHom_eq_heckeSplit`](17-exists_asAlgebraHom_eq_heckeSplit.md#frag-7eb6a3ac)
-- [`heckeOperator`](19-heckeOperator.md#frag-ba915649)
 - [`IsSplitOffLevel.ofSplitPlace_mem`](08-IsSplitOffLevel.ofSplitPlace_mem.md#frag-c4571831)
+- [`principalForms_le_sphericalAt`, `heckeSplit_mem_principalForms`](09-principalForms_le_sphericalAt-and-1-more.md#frag-0c357218)
+- [`principalHeckeSplit`](10-principalHeckeSplit.md#frag-2d20de70)
 - [`coe_principalHeckeSplit_apply`](11-coe_principalHeckeSplit_apply.md#frag-df0634a4)
+- [`exists_asAlgebraHom_eq_heckeSplit`](17-exists_asAlgebraHom_eq_heckeSplit.md#frag-7eb6a3ac)
+- [`principalHeckeSplit_mem_heckeAlgebra`](18-principalHeckeSplit_mem_heckeAlgebra.md#frag-730077e6)
+- [`heckeOperator`](19-heckeOperator.md#frag-ba915649)
+- [`coe_heckeOperator_apply`](20-coe_heckeOperator_apply.md#frag-390b6759)
 - [`hasHeckePolynomial_of_mem_eigenPart`](22-mem_eigenPart-and-2-more.md#frag-e0fa985d)
+- [`exists_mem_eigenPart_of_heckeSplit_eq_smul`](33-exists_mem_eigenPart_of_heckeSplit_eq_smul.md#frag-936df3dc)
+- [`iSup_eigenPart_eq_top`](34-iSup_eigenPart_eq_top.md#frag-57eb89d6)
 <!-- /frag:links -->
 
 <a id="frag-e2d81b5e"></a>
 ## 1 · `IsSplitOffLevel` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=91241762eeeb noted=91241762eeeb -->

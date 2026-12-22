@@ -50,8 +50,8 @@ content_hash: 0a4257ba6624
 **Used by:**
 - [`lintegral_comp_le_haarU`](31-lintegral_comp_le_haarU.md#frag-a62c9828)
 - [`exists_hasFDerivAt_cayleyChart_mul`](../GramPolar.lean/11-exists_hasFDerivAt_cayleyChart_mul.md#frag-aac7eb4f) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`abs_det_skewAddHerm_symm_comp`](../GramPolar.lean/10-abs_det_skewAddHerm_symm_comp.md#frag-07fabbdb) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`lintegral_openOrbit_le`](../../FlenstedJensen/FlagDensities.lean/15-lintegral_openOrbit_le.md#frag-635e19c3) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`abs_det_skewAddHerm_symm_comp`](../GramPolar.lean/10-abs_det_skewAddHerm_symm_comp.md#frag-07fabbdb) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 <!-- /frag:links -->
 
 <a id="frag-5cc49b4c"></a>

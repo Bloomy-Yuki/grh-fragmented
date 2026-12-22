@@ -52,7 +52,7 @@ content_hash: abb182582637
 ## 1 · `upOperator_compUpTo_direct` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=82e54ade7e5d noted=82e54ade7e5d -->

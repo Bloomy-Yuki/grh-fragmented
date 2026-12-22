@@ -49,7 +49,7 @@ content_hash: aa3a9fcc5eb5
 ## 1 · `betaKInE_mul_star_notMem_of_star_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0e628a53c62c noted=0e628a53c62c -->

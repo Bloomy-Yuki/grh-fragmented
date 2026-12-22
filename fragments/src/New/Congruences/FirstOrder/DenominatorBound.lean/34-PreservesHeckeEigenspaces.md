@@ -45,15 +45,15 @@ content_hash: db8f6a572568
 - [`heckePolyOnForms`](../../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
-- [`exists_operator_ellVal_le_liftValuationBound`](36-exists_operator_ellVal_le_liftValuationBound.md#frag-db746cb7)
 - [`preservesHeckeEigenspaces_toLin_diagonal`](35-preservesHeckeEigenspaces_toLin_diagonal.md#frag-f26b5619)
+- [`exists_operator_ellVal_le_liftValuationBound`](36-exists_operator_ellVal_le_liftValuationBound.md#frag-db746cb7)
 <!-- /frag:links -->
 
 <a id="frag-a6543f10"></a>
 ## 1 · `PreservesHeckeEigenspaces` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=17c301389973 noted=17c301389973 -->

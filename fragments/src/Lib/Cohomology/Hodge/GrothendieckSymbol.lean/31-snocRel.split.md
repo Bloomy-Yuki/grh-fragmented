@@ -58,7 +58,7 @@ content_hash: 36f7c13f117c
 ## 1 · `snocRel.split` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e12232579361 noted=e12232579361 -->

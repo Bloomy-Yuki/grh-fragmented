@@ -49,23 +49,23 @@ content_hash: 6382d581101e
 
 **Used by:**
 - [`New.GaloisRep.avatarCompatAt_of_isSplit`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/04-New.GaloisRep.avatarCompatAt_of_isSplit.md#frag-296b99a6) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
-- [`isRoot_hecke_chain`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/12-isRoot_hecke_chain.md#frag-6cd131bf) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
-- [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`IsCompatibleAt.isGoodAt`, `IsCompatibleAt.hasJumpsAt`](05-IsCompatibleAt.isGoodAt-and-1-more.md#frag-8450a243)
-- [`SphericalCompat`](04-SphericalCompat.md#frag-9374c50a)
-- [`New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid`](../SplitCase.lean/10-New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid.md#frag-ae377ca1) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`New.GaloisRep.sphericalCompat_of_odd`](../OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-b1e52741) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`IsCompatibleAt.polyKillsAt`](06-IsCompatibleAt.polyKillsAt.md#frag-c3983111)
 - [`GaloisRep.Attached.local_global_of_eigencharacter_of_unramified`](../../LocalGlobal/IwahoriCompatibility.lean/12-GaloisRep.Attached.local_global_of_eigencharacter_of_unramif.md#frag-c5e4acc0) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`SphericalCompat`](04-SphericalCompat.md#frag-9374c50a)
+- [`IsCompatibleAt.isGoodAt`, `IsCompatibleAt.hasJumpsAt`](05-IsCompatibleAt.isGoodAt-and-1-more.md#frag-8450a243)
+- [`IsCompatibleAt.polyKillsAt`](06-IsCompatibleAt.polyKillsAt.md#frag-c3983111)
 - [`SphericalCompat.isCompatibleAt`](08-SphericalCompat.isCompatibleAt.md#frag-ce4038d2)
 - [`IsWeakBaseChange.isCompatibleAt_of_attached`](../OddRank.lean/11-IsWeakBaseChange.isCompatibleAt_of_attached.md#frag-d71eb481) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`New.GaloisRep.sphericalCompat_of_odd`](../OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-b1e52741) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid`](../SplitCase.lean/10-New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid.md#frag-ae377ca1) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`isRoot_hecke_chain`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/12-isRoot_hecke_chain.md#frag-6cd131bf) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 <!-- /frag:links -->
 
 <a id="frag-74defb55"></a>
 ## 1 · `IsCompatibleAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d1c80ab4f41 noted=2d1c80ab4f41 -->

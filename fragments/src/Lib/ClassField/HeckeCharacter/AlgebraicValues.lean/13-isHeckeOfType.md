@@ -49,7 +49,7 @@ content_hash: ba2d05720932
 ## 1 · `isHeckeOfType` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=da5f712d3727 noted=da5f712d3727 -->

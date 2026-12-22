@@ -40,15 +40,15 @@ content_hash: 6156bd6b542c
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`LValueData.blockMass_eq_blockMeanSquare_div`](18-LValueData.blockMass_eq_blockMeanSquare_div.md#frag-7a8f20e4)
 - [`LValueData.stdLevelIndex_chosenLevel`](15-LValueData.stdLevelIndex_chosenLevel.md#frag-c73fa67f)
+- [`LValueData.blockMass_eq_blockMeanSquare_div`](18-LValueData.blockMass_eq_blockMeanSquare_div.md#frag-7a8f20e4)
 <!-- /frag:links -->
 
 <a id="frag-f0e02445"></a>
 ## 1 · `natCard_GL_unit_resField` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f018e92fc83b noted=f018e92fc83b -->

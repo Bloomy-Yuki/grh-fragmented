@@ -44,15 +44,15 @@ content_hash: faefd0fa914c
 - [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
-- [`IsEdgePairing.edgeHeckeOperator_regroup`](39-IsEdgePairing.edgeHeckeOperator_regroup.md#frag-71f877fb)
 - [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](../../Divisibility/HeckeEdges.lean/36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`IsEdgePairing.edgeHeckeOperator_regroup`](39-IsEdgePairing.edgeHeckeOperator_regroup.md#frag-71f877fb)
 <!-- /frag:links -->
 
 <a id="frag-72564aa0"></a>
 ## 1 · `edgeHeckeOperator_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=84f4e415694a noted=84f4e415694a -->

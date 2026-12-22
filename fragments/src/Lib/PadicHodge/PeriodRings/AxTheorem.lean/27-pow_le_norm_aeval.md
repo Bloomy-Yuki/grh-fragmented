@@ -38,8 +38,8 @@ content_hash: 6264f3f9a5ce
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`axRadius_succ_le_norm_sub_of_mem`](33-axRadius_succ_le_norm_sub_of_mem.md#frag-812651be)
 - [`exists_root_near_one`](../../Characters.lean/26-exists_root_near_one.md#frag-c49544dd) · `src/Lib/PadicHodge/Characters.lean`
+- [`axRadius_succ_le_norm_sub_of_mem`](33-axRadius_succ_le_norm_sub_of_mem.md#frag-812651be)
 <!-- /frag:links -->
 
 <a id="frag-dab2182b"></a>

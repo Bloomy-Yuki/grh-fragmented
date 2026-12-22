@@ -42,17 +42,17 @@ content_hash: b02ca9a24f6f
 - [`area_pos`](04-area_pos.md#frag-e129ebc3)
 
 **Used by:**
-- [`CMLattice.area_eq_of_a₁_eq`](../../../../New/Derivatives/Vacuum/Scale.lean/05-CMLattice.area_eq_of_a1_eq.md#frag-3d71ad14) · `src/New/Derivatives/Vacuum/Scale.lean`
-- [`expSubst_sub_rescale_mem_of_mem_quadInt`](../../Integrality/LogTheta.lean/16-expSubst_sub_rescale_mem_of_mem_quadInt.md#frag-511ace4b) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`norm_le_one_of_mapsTo_lattice`](../../Integrality/IsogenyIntegrality.lean/06-norm_le_one_of_mapsTo_lattice.md#frag-6cfd0d4a) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
-- [`thetaQuotient_eq_one`](../../ConjugateCurve.lean/20-thetaQuotient_eq_one.md#frag-89ec5321) · `src/Lib/CM/ConjugateCurve.lean`
-- [`exists_galConjugate_of_g₂_g₃`](../../ConjugateCurve.lean/13-exists_galConjugate_of_g2_g3.md#frag-90dd55cd) · `src/Lib/CM/ConjugateCurve.lean`
-- [`norm_jet_jetSeries_le_one`](../../../../New/Derivatives/Vacuum/Divisibility.lean/02-norm_jet_jetSeries_le_one.md#frag-92fc07ad) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`rescale_translatedY_mem_of_mem_normPairClosure`](../../Integrality/LogTheta.lean/18-rescale_translatedY_mem_of_mem_normPairClosure.md#frag-a3d943e7) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`exists_forall_apply_mul_eq_pow_mul`](../../ConjugateCurve.lean/26-exists_forall_apply_mul_eq_pow_mul.md#frag-d0aec351) · `src/Lib/CM/ConjugateCurve.lean`
 - [`CMLattice.scaledIdeal_map_mul_galConjugate_le`](../../ChowlaSelberg.lean/14-CMLattice.scaledIdeal_map_mul_galConjugate_le.md#frag-dec3432d) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`QuadField.not_lattice_le_comap_half`](../../GoodReduction.lean/06-QuadField.not_lattice_le_comap_half.md#frag-e8b68240) · `src/Lib/CM/GoodReduction.lean`
+- [`exists_galConjugate_of_g₂_g₃`](../../ConjugateCurve.lean/13-exists_galConjugate_of_g2_g3.md#frag-90dd55cd) · `src/Lib/CM/ConjugateCurve.lean`
+- [`thetaQuotient_eq_one`](../../ConjugateCurve.lean/20-thetaQuotient_eq_one.md#frag-89ec5321) · `src/Lib/CM/ConjugateCurve.lean`
+- [`exists_forall_apply_mul_eq_pow_mul`](../../ConjugateCurve.lean/26-exists_forall_apply_mul_eq_pow_mul.md#frag-d0aec351) · `src/Lib/CM/ConjugateCurve.lean`
 - [`rescale_translatedY_mem_of_mem_quadInt`](../../FormalGroup/InseparableDegree.lean/12-rescale_translatedY_mem_of_mem_quadInt.md#frag-ef41bb74) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
+- [`QuadField.not_lattice_le_comap_half`](../../GoodReduction.lean/06-QuadField.not_lattice_le_comap_half.md#frag-e8b68240) · `src/Lib/CM/GoodReduction.lean`
+- [`norm_le_one_of_mapsTo_lattice`](../../Integrality/IsogenyIntegrality.lean/06-norm_le_one_of_mapsTo_lattice.md#frag-6cfd0d4a) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
+- [`expSubst_sub_rescale_mem_of_mem_quadInt`](../../Integrality/LogTheta.lean/16-expSubst_sub_rescale_mem_of_mem_quadInt.md#frag-511ace4b) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`rescale_translatedY_mem_of_mem_normPairClosure`](../../Integrality/LogTheta.lean/18-rescale_translatedY_mem_of_mem_normPairClosure.md#frag-a3d943e7) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`norm_jet_jetSeries_le_one`](../../../../New/Derivatives/Vacuum/Divisibility.lean/02-norm_jet_jetSeries_le_one.md#frag-92fc07ad) · `src/New/Derivatives/Vacuum/Divisibility.lean`
+- [`CMLattice.area_eq_of_a₁_eq`](../../../../New/Derivatives/Vacuum/Scale.lean/05-CMLattice.area_eq_of_a1_eq.md#frag-3d71ad14) · `src/New/Derivatives/Vacuum/Scale.lean`
 <!-- /frag:links -->
 
 <a id="frag-4829b6cd"></a>

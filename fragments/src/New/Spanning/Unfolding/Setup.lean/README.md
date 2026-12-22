@@ -44,7 +44,7 @@
 | 32 | [`unipotentCovolume_pos`](32-unipotentCovolume_pos.md) | lemma | 804–815 | — | — | ⬜ | *not described yet* |
 | 33 | [Short definitions: `ideleM`, `unipotentChar`, `Agrees`, `IsStable`, `termsOfLink`](33-ideleM-and-4-more.md) | definitions | 818–855 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DefiniteClassSums.lean](../../../../Lib/Adelic/Reduction/DefiniteClassSums.lean/README.md) · [Basic.lean](../../Bessel/Basic.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Reduction/DefiniteClassSums.lean`](../../../../Lib/Adelic/Reduction/DefiniteClassSums.lean/README.md) · [`src/New/Spanning/Bessel/Basic.lean`](../../Bessel/Basic.lean/README.md)
 
-**Used by files:** [Box.lean](../../RemainingTerms/Box.lean/README.md) · [SiegelLemma.lean](../../RemainingTerms/SiegelLemma.lean/README.md) · [BesselLevelStructure.lean](../BesselLevelStructure.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/Box.lean`](../../RemainingTerms/Box.lean/README.md) · [`src/New/Spanning/RemainingTerms/SiegelLemma.lean`](../../RemainingTerms/SiegelLemma.lean/README.md) · [`src/New/Spanning/Unfolding/BesselLevelStructure.lean`](../BesselLevelStructure.lean/README.md)
 <!-- /frag:index -->

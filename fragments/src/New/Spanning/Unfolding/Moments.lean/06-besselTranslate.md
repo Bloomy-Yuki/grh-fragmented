@@ -41,23 +41,23 @@ content_hash: 5556e99e06ca
 - [`unipotentCovolume`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_besselTranslate_sq`](18-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_besselTranslate_sq.md#frag-1ad47d01)
-- [`hilbertSchmidtNorm_besselTranslate_comp`](13-hilbertSchmidtNorm_besselTranslate_comp.md#frag-21a1b998)
-- [`besselTranslate_one`](09-besselTranslate_one.md#frag-37cf4533)
-- [`trace_besselTranslate_eq_mul_reducedChar`](30-trace_besselTranslate_eq_mul_reducedChar.md#frag-4bc608ab)
-- [`besselTranslate_mul`](10-besselTranslate_mul.md#frag-5f40d060)
-- [`adjoint_besselTranslate`](12-adjoint_besselTranslate.md#frag-68e97d03)
-- [`trace_besselTranslate`](14-trace_besselTranslate.md#frag-70c89793)
-- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sum_smul_sub_besselTranslate_sq_le`](25-HasAmplitudeBlocks.hilbertSchmidtNorm_sum_smul_sub_besselTra.md#frag-715077b0)
-- [`re_sum_coeff_mul_trace_besselTranslate_le`](36-re_sum_coeff_mul_trace_besselTranslate_le.md#frag-7f9fc88f)
-- [`HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sub_besselTranslate_sq_le`](19-HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sub_besselTranslat.md#frag-80be0429)
-- [`HasAmplitudeBlocks.adjoint_comp_rep_mul_left`](17-HasAmplitudeBlocks.adjoint_comp_rep_mul_left.md#frag-8e4089e4)
-- [`besselTranslate_mul_left`](11-besselTranslate_mul_left.md#frag-96ff6d79)
-- [`HasAmplitudeBlocks.rep_comp_eq_comp_besselTranslate`](16-HasAmplitudeBlocks.rep_comp_eq_comp_besselTranslate.md#frag-99032eab)
-- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le`](21-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le.md#frag-a7077044)
-- [`HasAmplitudeBlocks.adjoint_comp_rep_mul_right`](15-HasAmplitudeBlocks.adjoint_comp_rep_mul_right.md#frag-b9b02f7d)
-- [`besselTranslate_apply`](08-besselTranslate_apply.md#frag-d47d9670)
 - [`besselTranslate_eq_zero`](07-besselTranslate_eq_zero.md#frag-e29178dc)
+- [`besselTranslate_apply`](08-besselTranslate_apply.md#frag-d47d9670)
+- [`besselTranslate_one`](09-besselTranslate_one.md#frag-37cf4533)
+- [`besselTranslate_mul`](10-besselTranslate_mul.md#frag-5f40d060)
+- [`besselTranslate_mul_left`](11-besselTranslate_mul_left.md#frag-96ff6d79)
+- [`adjoint_besselTranslate`](12-adjoint_besselTranslate.md#frag-68e97d03)
+- [`hilbertSchmidtNorm_besselTranslate_comp`](13-hilbertSchmidtNorm_besselTranslate_comp.md#frag-21a1b998)
+- [`trace_besselTranslate`](14-trace_besselTranslate.md#frag-70c89793)
+- [`HasAmplitudeBlocks.adjoint_comp_rep_mul_right`](15-HasAmplitudeBlocks.adjoint_comp_rep_mul_right.md#frag-b9b02f7d)
+- [`HasAmplitudeBlocks.rep_comp_eq_comp_besselTranslate`](16-HasAmplitudeBlocks.rep_comp_eq_comp_besselTranslate.md#frag-99032eab)
+- [`HasAmplitudeBlocks.adjoint_comp_rep_mul_left`](17-HasAmplitudeBlocks.adjoint_comp_rep_mul_left.md#frag-8e4089e4)
+- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_besselTranslate_sq`](18-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_besselTranslate_sq.md#frag-1ad47d01)
+- [`HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sub_besselTranslate_sq_le`](19-HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sub_besselTranslat.md#frag-80be0429)
+- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le`](21-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le.md#frag-a7077044)
+- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sum_smul_sub_besselTranslate_sq_le`](25-HasAmplitudeBlocks.hilbertSchmidtNorm_sum_smul_sub_besselTra.md#frag-8d152bee)
+- [`trace_besselTranslate_eq_mul_reducedChar`](30-trace_besselTranslate_eq_mul_reducedChar.md#frag-4bc608ab)
+- [`re_sum_coeff_mul_trace_besselTranslate_le`](36-re_sum_coeff_mul_trace_besselTranslate_le.md#frag-e880b505)
 - [`HasAmplitudeBlocks.hilbertSchmidtNorm_asAlgebraHom_comp_sq_le`](37-HasAmplitudeBlocks.hilbertSchmidtNorm_asAlgebraHom_comp_sq_l.md#frag-e4b82158)
 <!-- /frag:links -->
 
@@ -65,7 +65,7 @@ content_hash: 5556e99e06ca
 ## 1 · `besselTranslate` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=75e9d75b6733 noted=75e9d75b6733 -->

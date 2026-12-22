@@ -40,15 +40,15 @@ content_hash: 7b6df1f48229
 - [`IsChar.exists_sum_addChar_zpowers`](11-IsChar.exists_sum_addChar_zpowers.md#frag-6d4e94a9)
 
 **Used by:**
-- [`IsChar.sum_conj_mul_eq_of_block`](30-IsChar.sum_conj_mul_eq_of_block.md#frag-4d2a39a9)
 - [`IsChar.star`](15-IsChar.star.md#frag-b5d3525d)
+- [`IsChar.sum_conj_mul_eq_of_block`](30-IsChar.sum_conj_mul_eq_of_block.md#frag-4d2a39a9)
 <!-- /frag:links -->
 
 <a id="frag-dca5213a"></a>
 ## 1 · `IsChar.apply_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ab35b255cb16 noted=ab35b255cb16 -->

@@ -47,8 +47,10 @@ content_hash: 6b4284716d58
 - [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`exists_finset_card_eq_natDegree`](25-exists_finset_card_eq_natDegree.md#frag-3a1a66f4)
 - [`IsCuspidalAt.exists_sum_translate_eq_zero`](../TestFunction.lean/15-IsCuspidalAt.exists_sum_translate_eq_zero.md#frag-d8bcd8c1) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
+- [`compactMean`](../../Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`TestFunction.conjugate`](../FibreIntegral.lean/02-TestFunction.conjugate.md#frag-c733df44) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
 - [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`apply_compactMean`](../../Hecke/ClassSums.lean/34-map_compactMean-and-2-more.md#frag-c57b9fee) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`TestFunction.conjugate_apply`](../FibreIntegral.lean/03-TestFunction.conjugate_apply.md#frag-a5f829e5) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
 - [`atSplitContinuous_apply`](30-atSplitContinuous_apply.md#frag-5066b233)
 - [`radicalHom`](../../../General/LinearAlgebra/IdempotentRadical.lean/04-radicalHom.md#frag-c2332a7e) · `src/Lib/General/LinearAlgebra/IdempotentRadical.lean`
@@ -161,7 +163,7 @@ end Place
 
 end New
 ```
-<sub>`frag:2726a9b5` · L841–886 · uses [`IsInvariantDistribution`](../FibreIntegral.lean/15-IsInvariantDistribution.md#frag-4db86b89), [`atSplitContinuous`](29-atSplitContinuous.md#frag-7dea351b), [`charpolyLocus`](32-charpolyLocus.md#frag-2eb99d2c), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`exists_finset_card_eq_natDegree`](25-exists_finset_card_eq_natDegree.md#frag-3a1a66f4), [`IsCuspidalAt.exists_sum_translate_eq_zero`](../TestFunction.lean/15-IsCuspidalAt.exists_sum_translate_eq_zero.md#frag-d8bcd8c1), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +21 more</sub>
+<sub>`frag:2726a9b5` · L841–886 · uses [`IsInvariantDistribution`](../FibreIntegral.lean/15-IsInvariantDistribution.md#frag-4db86b89), [`atSplitContinuous`](29-atSplitContinuous.md#frag-7dea351b), [`charpolyLocus`](32-charpolyLocus.md#frag-2eb99d2c), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`exists_finset_card_eq_natDegree`](25-exists_finset_card_eq_natDegree.md#frag-3a1a66f4), [`IsCuspidalAt.exists_sum_translate_eq_zero`](../TestFunction.lean/15-IsCuspidalAt.exists_sum_translate_eq_zero.md#frag-d8bcd8c1), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +23 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

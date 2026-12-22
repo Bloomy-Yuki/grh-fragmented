@@ -42,9 +42,9 @@ content_hash: 7d273673f61e
 - [`Hall.mul_apply_eq_zero_of_dim_lt`](09-Hall.mul_apply_eq_zero_of_dim_lt.md#frag-a3aaf6c4)
 
 **Used by:**
-- [`evalGL_moebius_add_one_sub_constOne_pow_mul`](../../Shintani/CosetDescent.lean/06-evalGL_moebius_add_one_sub_constOne_pow_mul.md#frag-28639939) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
-- [`labelChar_X_sub_C`](../LabelCharacters.lean/03-labelChar_X_sub_C.md#frag-2ff00792) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`Hall.isUnit_constOne`](24-Hall.isUnit_constOne.md#frag-992d6c06)
+- [`labelChar_X_sub_C`](../LabelCharacters.lean/03-labelChar_X_sub_C.md#frag-2ff00792) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`evalGL_moebius_add_one_sub_constOne_pow_mul`](../../Shintani/CosetDescent.lean/06-evalGL_moebius_add_one_sub_constOne_pow_mul.md#frag-28639939) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`exists_lift_brauerLift`](../../Shintani/CosetDescent.lean/27-exists_lift_brauerLift.md#frag-9a4475e8) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 <!-- /frag:links -->
 

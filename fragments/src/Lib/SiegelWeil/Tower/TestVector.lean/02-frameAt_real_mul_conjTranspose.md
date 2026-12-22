@@ -51,7 +51,7 @@ content_hash: 02fa6d8c5dd6
 ## 1 · `frameAt_real_mul_conjTranspose` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5b6d803b6a8e noted=5b6d803b6a8e -->

@@ -55,9 +55,9 @@ content_hash: 6c9541d34b70
 - [`FinPlace.isPlaceOver_placeOver`](../../Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
+- [`exists_map_norm_eq_of_abelianLift_artinAt_eq_one`](../AlbertBrauerHasseNoether.lean/28-exists_map_norm_eq_of_abelianLift_artinAt_eq_one.md#frag-ec95b5f5) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`continuous_artinMap`](11-continuous_artinMap.md#frag-1f13992a)
 - [`abelianLift_artinMap_eq_one_iff`](../NormTheorems.lean/07-abelianLift_artinMap_eq_one_iff.md#frag-7eb57df9) · `src/Lib/ClassField/Global/NormTheorems.lean`
-- [`exists_map_norm_eq_of_abelianLift_artinAt_eq_one`](../AlbertBrauerHasseNoether.lean/28-exists_map_norm_eq_of_abelianLift_artinAt_eq_one.md#frag-ec95b5f5) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 <!-- /frag:links -->
 
 <a id="frag-2ea43f8a"></a>

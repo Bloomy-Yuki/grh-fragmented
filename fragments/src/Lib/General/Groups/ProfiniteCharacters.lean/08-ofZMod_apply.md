@@ -40,9 +40,9 @@ content_hash: 752f91b8901e
 - [`QZ.mk`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f681bdc9) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
-- [`sum_floorDiff`](../../../Cyclotomic/Stickelberger.lean/03-sum_floorDiff.md#frag-08ac2890) · `src/Lib/Cyclotomic/Stickelberger.lean`
 - [`mk_eq_neg_cyclicClass_ofZModCocycle`](../../../ClassField/GaloisCohomology/KummerCyclicClasses.lean/16-mk_eq_neg_cyclicClass_ofZModCocycle.md#frag-9509c4ff) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`sum_floorDiff_dvd`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/22-sum_floorDiff_dvd.md#frag-bff71b9e) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`sum_floorDiff`](../../../Cyclotomic/Stickelberger.lean/03-sum_floorDiff.md#frag-08ac2890) · `src/Lib/Cyclotomic/Stickelberger.lean`
 - [`exists_ofZMod`](10-exists_ofZMod.md#frag-f673e55c)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 752f91b8901e
 ## 1 · `ofZMod_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f7fb625e3590 noted=f7fb625e3590 -->

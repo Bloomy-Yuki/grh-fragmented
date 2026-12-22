@@ -59,32 +59,32 @@ content_hash: 92136f1ada33
 
 **Used by:**
 - [`sqrt_genIndex_le_prod_norm`](17-sqrt_genIndex_le_prod_norm.md#frag-43039487)
-- [`inv_ideleM_mem_integralOff`](../../../../New/Spanning/Unfolding/Moments.lean/34-inv_ideleM_mem_integralOff.md#frag-aa3d1a44) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`mem_of_inv_ideleM_mem_integralOff`](../../../../New/Spanning/Frames/FixedLines.lean/11-mem_of_inv_ideleM_mem_integralOff.md#frag-c6b0414f) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`inv_ideleM_mem_integralOff`](../../../../New/Spanning/Unfolding/Moments.lean/34-inv_ideleM_mem_integralOff.md#frag-aa3d1a44) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`map_evalPlaces_restrict_volume`](12-map_evalPlaces_restrict_volume.md#frag-f1ecb579)
+- [`isMulLeftInvariant_haar_inv`](../../../../New/Spanning/MainTerm/FillingLevel.lean/19-isMulLeftInvariant_haar_inv.md#frag-e4a1f71e) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`integrable_extendToAdeles`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/18-integrable_extendToAdeles.md#frag-947a5add) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`lowerSemicontinuousAt_extendToAdeles`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/19-lowerSemicontinuousAt_extendToAdeles.md#frag-252043d7) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`IsFillingData.siegel_sum_le_lintegral_sphere`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/22-IsFillingData.siegel_sum_le_lintegral_sphere.md#frag-261cd823) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`integral_stdAddChar_mul_extendToAdeles`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/20-integral_stdAddChar_mul_extendToAdeles.md#frag-7b0c6dcf) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`normDensity_indicator_eq_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/08-normDensity_indicator_eq_mul.md#frag-8de40a9e) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`integrable_extendToAdeles`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/18-integrable_extendToAdeles.md#frag-947a5add) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`isMulLeftInvariant_haar_inv`](../../../../New/Spanning/MainTerm/FillingLevel.lean/19-isMulLeftInvariant_haar_inv.md#frag-e4a1f71e) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`map_evalPlaces_restrict_volume`](12-map_evalPlaces_restrict_volume.md#frag-f1ecb579)
+- [`IsFillingData.siegel_sum_le_lintegral_sphere`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/22-IsFillingData.siegel_sum_le_lintegral_sphere.md#frag-261cd823) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`exists_isIntegralOff_toPlaces_eq`](../../../../New/Spanning/MainTerm/FillingLevel.lean/10-exists_isIntegralOff_toPlaces_eq.md#frag-47cee502) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`ψf_quadric_eq_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/07-f_quadric_eq_mul.md#frag-5124fedd) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`forall_charOnPlaces_mul_eq_one_iff`](../../../../New/Spanning/MainTerm/FillingLevel.lean/15-forall_charOnPlaces_mul_eq_one_iff.md#frag-77f26ba8) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`ψf_adelicFrequency_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/06-f_adelicFrequency_mul.md#frag-d27a4647) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`sub_adelicFrequency_mul_adeleOfLocal`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/05-sub_adelicFrequency_mul_adeleOfLocal.md#frag-fe9aac53) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`extendToAdeles_sub_adeleOfLocal_add`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/17-extendToAdeles_sub_adeleOfLocal_add.md#frag-0198fc5b) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`ψf_adelicFrequency_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/06-f_adelicFrequency_mul.md#frag-d27a4647) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`ψf_quadric_eq_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/07-f_quadric_eq_mul.md#frag-5124fedd) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`idealZeta_locProd_le`](11-idealZeta_locProd_le.md#frag-86ecf4be)
+- [`instance [HasPrimitiveRoot5040 E] : IsAdelic (O : Subring (…`](24-instance-HasPrimitiveRoot5040-E-IsAdelic-O-Subring.md#frag-7c2cb267)
 - [`mem_unitaryLevel_iff`](../../../../New/Spanning/MainTerm/FillingLevel.lean/11-mem_unitaryLevel_iff.md#frag-531e0781) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 - [`absNorm_denominator_le`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/08-absNorm_denominator_le.md#frag-67ab6cb6) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`IsFillingData.testFunction_mulVec`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/14-IsFillingData.testFunction_mulVec.md#frag-734f1e39) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`instance [HasPrimitiveRoot5040 E] : IsAdelic (O : Subring (…`](24-instance-HasPrimitiveRoot5040-E-IsAdelic-O-Subring.md#frag-7c2cb267)
+- [`extendToAdeles_sub_adeleOfLocal_add`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/17-extendToAdeles_sub_adeleOfLocal_add.md#frag-0198fc5b) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`isIntegral_headProduct_and_norm_le`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/46-isIntegral_headProduct_and_norm_le.md#frag-83938640) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`idealZeta_locProd_le`](11-idealZeta_locProd_le.md#frag-86ecf4be)
 - [`IsFillingData.modulus_levelUnit`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/22-IsFillingData.modulus_levelUnit.md#frag-dbfa5a97) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`IsFillingData.testFunction_mulVec`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/14-IsFillingData.testFunction_mulVec.md#frag-734f1e39) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`charOnPlaces_evalPlaces`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/04-charOnPlaces_evalPlaces-and-1-more.md#frag-0967a623) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`hasCompactSupport_testFunction`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/13-hasCompactSupport_testFunction.md#frag-360590f1) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`mem_ratIntegralOff_of_transform_ne_zero`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/14-mem_ratIntegralOff_of_transform_ne_zero.md#frag-3755e9e1) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`isStarStable_integralOff`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/08-isStarStable_integralOff.md#frag-fe9ac974) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`hasCompactSupport_testFunction`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/13-hasCompactSupport_testFunction.md#frag-360590f1) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-1f133095"></a>

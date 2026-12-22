@@ -39,17 +39,17 @@ content_hash: 60788ac2d889
 - [`𝔸`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`IsPeriodIdentity`](28-IsPeriodIdentity.md#frag-0db7f948)
-- [`det_eq_realIdele_mul_finIdeleIncl`](27-det_eq_realIdele_mul_finIdeleIncl.md#frag-9d48f5ac)
-- [`exists_integral_thetaTerm_eq_of_periods`](32-exists_integral_thetaTerm_eq_of_periods.md#frag-bacfd4be)
 - [`infiniteDet_apply`](26-infiniteDet_apply.md#frag-e695dc2e)
+- [`det_eq_realIdele_mul_finIdeleIncl`](27-det_eq_realIdele_mul_finIdeleIncl.md#frag-9d48f5ac)
+- [`IsPeriodIdentity`](28-IsPeriodIdentity.md#frag-0db7f948)
+- [`exists_integral_thetaTerm_eq_of_periods`](32-exists_integral_thetaTerm_eq_of_periods.md#frag-bacfd4be)
 <!-- /frag:links -->
 
 <a id="frag-eee2c569"></a>
 ## 1 · `infiniteDet` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4258ccbc16ab noted=4258ccbc16ab -->

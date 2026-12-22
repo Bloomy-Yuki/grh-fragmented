@@ -44,17 +44,17 @@ content_hash: 1a0040d7225d
 - [`IsIntMatrix.mul`](../../../General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-12b7b623) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`areMatched_stdRowDatum_stdColDatum`](09-areMatched_stdRowDatum_stdColDatum.md#frag-85658285)
-- [`match_mul_stdColDatum_translate`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/04-match_mul_stdColDatum_translate.md#frag-9c424f19) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`New.Exchange.map_shear_stdColDatum_eq`](12-New.Exchange.map_shear_stdColDatum_eq.md#frag-9dc504d4)
 - [`isPrimitiveMatrix_of_stdColDatum_ne_zero`](08-isPrimitiveMatrix_of_stdColDatum_ne_zero.md#frag-b5e422a5)
+- [`areMatched_stdRowDatum_stdColDatum`](09-areMatched_stdRowDatum_stdColDatum.md#frag-85658285)
+- [`New.Exchange.map_shear_stdColDatum_eq`](12-New.Exchange.map_shear_stdColDatum_eq.md#frag-9dc504d4)
+- [`match_mul_stdColDatum_translate`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/04-match_mul_stdColDatum_translate.md#frag-9c424f19) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
 <a id="frag-debefdbc"></a>
 ## 1 · `isIntMatrix_of_stdColDatum_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dac61c95f13b noted=dac61c95f13b -->

@@ -47,7 +47,7 @@
 | 35 | [`ax_mem_closure_fixedField`](35-ax_mem_closure_fixedField.md) | lemma | 549–571 | — | — | ⬜ | *not described yet* |
 | 36 | [`exists_algebraic_of_fixed_near_one`](36-exists_algebraic_of_fixed_near_one.md) | lemma | 574–594 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ProfiniteGalois.lean](../../../ClassField/Places/ProfiniteGalois.lean/README.md) · [AbsIntegrallyClosed.lean](../../../General/Algebra/AbsIntegrallyClosed.lean/README.md) · [AdicCompletion.lean](../../../General/Algebra/AdicCompletion.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Places/ProfiniteGalois.lean`](../../../ClassField/Places/ProfiniteGalois.lean/README.md) · [`src/Lib/General/Algebra/AbsIntegrallyClosed.lean`](../../../General/Algebra/AbsIntegrallyClosed.lean/README.md) · [`src/Lib/General/Algebra/AdicCompletion.lean`](../../../General/Algebra/AdicCompletion.lean/README.md)
 
-**Used by files:** [DecompositionCompletion.lean](../../../ClassField/Places/DecompositionCompletion.lean/README.md) · [Ainf.lean](../Ainf.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/Places/DecompositionCompletion.lean`](../../../ClassField/Places/DecompositionCompletion.lean/README.md) · [`src/Lib/PadicHodge/PeriodRings/Ainf.lean`](../Ainf.lean/README.md)
 <!-- /frag:index -->

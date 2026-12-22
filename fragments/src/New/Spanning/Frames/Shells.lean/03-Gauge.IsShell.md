@@ -42,12 +42,12 @@ content_hash: b655fbfa8572
 - [`PlaceData.HasDeepVector`](../Densities.lean/05-PlaceData.HasDeepVector.md#frag-d15bacc6) · `src/New/Spanning/Frames/Densities.lean`
 
 **Used by:**
-- [`Gauge.IsShell.setLIntegral_le_inv_height`](08-Gauge.IsShell.setLIntegral_le_inv_height.md#frag-37278a3d)
-- [`Gauge.IsShell.setLIntegral_formMajorant_le`](07-Gauge.IsShell.setLIntegral_formMajorant_le.md#frag-44c42bdc)
-- [`Gauge.IsShell.subset_positions`](04-Gauge.IsShell.subset_positions.md#frag-7e48eae9)
-- [`Gauge.IsShell.setLIntegral_le`](06-Gauge.IsShell.setLIntegral_le.md#frag-c9ae8057)
-- [`Gauge.IsShell.inv_height_mul_height`](05-Gauge.IsShell.inv_height_mul_height.md#frag-d97933fe)
 - [`isShell_dyadicShell`](../FiniteShells.lean/09-isShell_dyadicShell.md#frag-db5c1fa5) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`Gauge.IsShell.subset_positions`](04-Gauge.IsShell.subset_positions.md#frag-7e48eae9)
+- [`Gauge.IsShell.inv_height_mul_height`](05-Gauge.IsShell.inv_height_mul_height.md#frag-d97933fe)
+- [`Gauge.IsShell.setLIntegral_le`](06-Gauge.IsShell.setLIntegral_le.md#frag-c9ae8057)
+- [`Gauge.IsShell.setLIntegral_formMajorant_le`](07-Gauge.IsShell.setLIntegral_formMajorant_le.md#frag-44c42bdc)
+- [`Gauge.IsShell.setLIntegral_le_inv_height`](08-Gauge.IsShell.setLIntegral_le_inv_height.md#frag-37278a3d)
 - [`Gauge.lintegral_le_of_shells`](09-Gauge.lintegral_le_of_shells.md#frag-dec39db7)
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: b655fbfa8572
 ## 1 · `Gauge.IsShell` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a7dacea19827 noted=a7dacea19827 -->

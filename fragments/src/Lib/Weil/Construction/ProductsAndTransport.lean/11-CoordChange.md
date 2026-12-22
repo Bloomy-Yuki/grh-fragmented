@@ -45,21 +45,21 @@ content_hash: f50669a2b993
 - [`selfDualAddChar`, `half`, `_root_.New.stdLattice`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
-- [`adjointCoords`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/02-adjointCoords.md#frag-09462ecb) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [commands](../CanonicalTheta.lean/01-imports.md#frag-e8a6204d) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
 - [`beta_phi`](12-beta_phi.md#frag-1f097f78)
-- [`flipCoords`](../../DualPair/Flip.lean/03-flipCoords.md#frag-1f5c93d0) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`negSource`](../../DualPair/FiniteAction.lean/20-negSource.md#frag-570f7310) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`flipCoords`](../../DualPair/Flip.lean/03-flipCoords.md#frag-1f5c93d0) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`CoordChange.map_schrodingerOp`](../../MixedModel/NamedData.lean/17-CoordChange.map_schrodingerOp.md#frag-fa113369) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`adjointCoords`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/02-adjointCoords.md#frag-09462ecb) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`IsSchwartzVector.adjointDatum`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/05-IsSchwartzVector.adjointDatum.md#frag-a42c874b) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exists_localDatum_adjointDatum_eq_smul`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/08-exists_localDatum_adjointDatum_eq_smul.md#frag-d012575e) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`code`](../CanonicalTheta.lean/01-imports.md#frag-e8a6204d) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
-- [`CoordChange.map_schrodingerOp`](../../MixedModel/NamedData.lean/17-CoordChange.map_schrodingerOp.md#frag-fa113369) · `src/Lib/Weil/MixedModel/NamedData.lean`
 <!-- /frag:links -->
 
 <a id="frag-1c7d38de"></a>
 ## 1 · `CoordChange` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e3133796dac7 noted=e3133796dac7 -->

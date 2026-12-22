@@ -45,11 +45,11 @@ content_hash: de7c04e3b9a4
 - [`smul_tUnit_zpow`](../../TateSen.lean/16-smul_tUnit_zpow.md#frag-15fd6388) · `src/Lib/PadicHodge/TateSen.lean`
 
 **Used by:**
+- [`IsPotentiallyCrystalline.exists_hodge_basis`](../../BlochKato.lean/06-IsPotentiallyCrystalline.exists_hodge_basis.md#frag-f4ed18ce) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`exists_isHodgeFrame`](09-exists_isHodgeFrame.md#frag-5bcd8a08)
+- [`IsPotentiallyCrystalline.exists_isHodgeTateFrame`](13-IsPotentiallyCrystalline.exists_isHodgeTateFrame.md#frag-e69d6d09)
 - [`_root_.New.Period.HasInvariantColumns.jump_ne_zero`](../../Kisin/PeriodMatrixBasis.lean/33-_root_.New.Period.HasInvariantColumns.jump_ne_zero.md#frag-5ea9a2d6) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame`](../../Limit/TraceLimit.lean/04-New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame.md#frag-d7fc7db0) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`IsPotentiallyCrystalline.exists_isHodgeTateFrame`](13-IsPotentiallyCrystalline.exists_isHodgeTateFrame.md#frag-e69d6d09)
-- [`IsPotentiallyCrystalline.exists_hodge_basis`](../../BlochKato.lean/06-IsPotentiallyCrystalline.exists_hodge_basis.md#frag-f4ed18ce) · `src/Lib/PadicHodge/BlochKato.lean`
 <!-- /frag:links -->
 
 <a id="frag-8d20cb00"></a>

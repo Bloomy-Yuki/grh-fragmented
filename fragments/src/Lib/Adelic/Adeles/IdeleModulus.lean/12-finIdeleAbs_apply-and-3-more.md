@@ -54,8 +54,8 @@ content_hash: c667ed3bb0c7
 **Used by:**
 - [`finIdeleAbs_adeleNorm`](29-finIdeleAbs_adeleNorm.md#frag-4222dac9)
 - [`prod_norm_map_embeddings_eq_inv_finIdeleAbs_pow`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/03-prod_norm_map_embeddings_eq_inv_finIdeleAbs_pow.md#frag-014632f3) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
-- [`exists_isScalarFrame_of_gram_eq`](../../../Shimura/HeckeTower/HeckeData.lean/31-exists_isScalarFrame_of_gram_eq.md#frag-63870bff) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`ideleModule_principal_eq_one`](../../../ClassField/HeckeL/IdelicThetaSum.lean/08-ideleModule_principal_eq_one.md#frag-9935fe7d) · `src/Lib/ClassField/HeckeL/IdelicThetaSum.lean`
+- [`exists_isScalarFrame_of_gram_eq`](../../../Shimura/HeckeTower/HeckeData.lean/31-exists_isScalarFrame_of_gram_eq.md#frag-63870bff) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`norm_localNorm`](30-norm_localNorm.md#frag-a68f5a2b)
 - [`ideleAbs_locFullIdele`](../../../Weil/Construction/FiniteMultiplier.lean/24-IsSaturating.inv_mul_mem-and-9-more.md#frag-b0c8f7a2) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`genIndex_locIdele_of_v_eq_exp_neg_one`](13-genIndex_locIdele_of_v_eq_exp_neg_one.md#frag-1f4f64f1)

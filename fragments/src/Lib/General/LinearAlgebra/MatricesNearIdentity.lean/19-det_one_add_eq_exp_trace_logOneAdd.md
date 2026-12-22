@@ -49,7 +49,7 @@ content_hash: fad8c3d0e1d0
 ## 1 · `det_one_add_eq_exp_trace_logOneAdd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bb1ba03a76a3 noted=bb1ba03a76a3 -->

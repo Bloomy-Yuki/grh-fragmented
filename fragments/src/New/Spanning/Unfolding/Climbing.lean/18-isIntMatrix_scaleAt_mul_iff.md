@@ -43,8 +43,8 @@ content_hash: ea36353c4462
 - [`Filling.scaleAt`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-21ce42c5) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`isIntMatrix_middleInclusionMatrix_mul_of_scaleAt`](20-isIntMatrix_middleInclusionMatrix_mul_of_scaleAt.md#frag-0cf8410d)
 - [`isIntMatrix_middleInclusionMatrix_mul_iff`](19-isIntMatrix_middleInclusionMatrix_mul_iff.md#frag-12711ac0)
+- [`isIntMatrix_middleInclusionMatrix_mul_of_scaleAt`](20-isIntMatrix_middleInclusionMatrix_mul_of_scaleAt.md#frag-0cf8410d)
 - [`isIntMatrix_scaleAt_mul_sub_one_mul_scaleAt`](23-isIntMatrix_scaleAt_mul_sub_one_mul_scaleAt.md#frag-2231e8f5)
 - [`inclHFin_mem_latticeStabilizer_iff`](27-inclHFin_mem_latticeStabilizer_iff.md#frag-29c91f06)
 <!-- /frag:links -->
@@ -53,7 +53,7 @@ content_hash: ea36353c4462
 ## 1 · `isIntMatrix_scaleAt_mul_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9b71b15837da noted=9b71b15837da -->

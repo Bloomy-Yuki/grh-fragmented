@@ -38,24 +38,24 @@ content_hash: b005c2ca6102
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`columnOrder_lt_of_eq_above`](03-columnOrder_lt_of_eq_above.md#frag-34dc2a69)
+- [`HasLeadingTerm`](04-HasLeadingTerm.md#frag-a24f42cf)
+- [`HasLeadingTerm.degree_le`](05-HasLeadingTerm.degree_le-and-4-more.md#frag-1ff119d5)
+- [`HasLeadingTerm.sum`](06-HasLeadingTerm.sum.md#frag-5936046e)
+- [`hasLeadingTerm_rowExpansion_minor_border`](13-hasLeadingTerm_rowExpansion_minor_border.md#frag-baa0831b)
 - [`columnOrder_lt_of_forall_add_ite_eq`](18-columnOrder_lt_of_forall_add_ite_eq.md#frag-0ab19f84)
 - [`degree_rowExpansion_mem_interlacing`](19-degree_rowExpansion_mem_interlacing.md#frag-1bf98663)
-- [`HasLeadingTerm.degree_le`](05-HasLeadingTerm.degree_le-and-4-more.md#frag-1ff119d5)
-- [`HasLeadingTerm.leadingCoeff_mem_nabla`](20-HasLeadingTerm.leadingCoeff_mem_nabla.md#frag-324e3d3b)
-- [`columnOrder_lt_of_eq_above`](03-columnOrder_lt_of_eq_above.md#frag-34dc2a69)
-- [`nabla_le_span_of_hasLeadingTerm`](24-nabla_le_span_of_hasLeadingTerm.md#frag-48d56741)
-- [`HasLeadingTerm.sum`](06-HasLeadingTerm.sum.md#frag-5936046e)
+- [`HasLeadingTerm.leadingCoeff_mem_nabla`](20-HasLeadingTerm.leadingCoeff_mem_nabla.md#frag-e01acc1d)
 - [`HasLeadingTerm.rowExpansion_combination`](22-HasLeadingTerm.rowExpansion_combination.md#frag-983fb998)
-- [`HasLeadingTerm`](04-HasLeadingTerm.md#frag-a24f42cf)
-- [`hasLeadingTerm_rowExpansion_minor_border`](13-hasLeadingTerm_rowExpansion_minor_border.md#frag-baa0831b)
 - [`linearIndependent_of_hasLeadingTerm`](23-linearIndependent_of_hasLeadingTerm.md#frag-d97322d1)
+- [`nabla_le_span_of_hasLeadingTerm`](24-nabla_le_span_of_hasLeadingTerm.md#frag-48d56741)
 <!-- /frag:links -->
 
 <a id="frag-6cf4e744"></a>
 ## 1 · `columnOrder` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=504406e49e6a noted=504406e49e6a -->

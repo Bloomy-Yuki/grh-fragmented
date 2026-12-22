@@ -41,8 +41,8 @@ content_hash: fb87860c3988
 - [`jumps`](03-jumps.md#frag-8d232b8e)
 
 **Used by:**
-- [`normalisedJumps_eq_range_add_map`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/12-normalisedJumps_eq_range_add_map.md#frag-20eb3fd4) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding`](../SeedRepresentation.lean/08-New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding.md#frag-fa8b1c2e) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`normalisedJumps_eq_range_add_map`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/12-normalisedJumps_eq_range_add_map.md#frag-20eb3fd4) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 <!-- /frag:links -->
 
 <a id="frag-f01f11b3"></a>

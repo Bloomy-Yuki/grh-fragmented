@@ -53,7 +53,7 @@ content_hash: "134971020061"
 ## 1 · `exists_frameImage_eq_of_frameProducts_mulVec_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e36432a3aa9a noted=e36432a3aa9a -->

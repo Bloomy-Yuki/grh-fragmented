@@ -55,7 +55,7 @@ content_hash: 923325ddb2ee
 ## 1 · `boxes_sub_boxes_eraseHeightOne` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e9b01c6a7ca0 noted=e9b01c6a7ca0 -->

@@ -48,7 +48,7 @@ content_hash: 3294125f5424
 ## 1 · `sum_glOp_commutator` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a89c36f4f67d noted=a89c36f4f67d -->

@@ -51,15 +51,15 @@ content_hash: eb2f2675bbe1
 - [`not_isChosen_of_N_mem`](../../Size/ShortColumns.lean/19-not_isChosen_of_N_mem.md#frag-e6a25033) · `src/New/UpperBound/Size/ShortColumns.lean`
 
 **Used by:**
-- [`gaugeLe_compositeLift_at_N`](../ValuationAtLevel.lean/18-gaugeLe_compositeLift_at_N.md#frag-282f78b6) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`vacuumProjFinPart_gluedDoubleLiftDatum`](05-vacuumProjFinPart_gluedDoubleLiftDatum.md#frag-eee71051)
+- [`gaugeLe_compositeLift_at_N`](../ValuationAtLevel.lean/18-gaugeLe_compositeLift_at_N.md#frag-282f78b6) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-24585745"></a>
 ## 1 · `vacuumProjFinPart_translateDatum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=44355253c441 noted=44355253c441 -->

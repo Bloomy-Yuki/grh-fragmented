@@ -40,9 +40,9 @@ content_hash: 04ef69da2ca5
 
 **Used by:**
 - [`mem_squares`](11-mem_squares-and-1-more.md#frag-04cc6c01)
-- [`squares_first`, `squares_last`](13-squares_first-and-1-more.md#frag-0cfb8cbc)
-- [`Turn.squares_eq`](14-Turn.squares_eq.md#frag-1a44aa1d)
 - [`squares_subset`](12-squares_subset.md#frag-99ae3c85)
+- [`squares_first`, `squares_last`](13-squares_first-and-1-more.md#frag-0cfb8cbc)
+- [`Turn.squares_eq`](14-Turn.squares_eq.md#frag-6d74b5d5)
 - [`turn_induction`](20-turn_induction.md#frag-9da3c9a9)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 04ef69da2ca5
 ## 1 · `squares` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6e76f29a5c40 noted=6e76f29a5c40 -->

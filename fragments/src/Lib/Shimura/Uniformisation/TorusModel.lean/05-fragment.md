@@ -49,14 +49,14 @@ content_hash: c0e99bdfa586
 - [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
+- [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-5022eb86) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`ThetaFamily.IsPointOf`](../../IntegralModel/UniversalFamily.lean/13-ThetaFamily.IsPointOf.md#frag-ba4f729b) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`ThetaFamily.IsPointOf.of_generic`](../../IntegralModel/UniversalFamily.lean/18-ThetaFamily.IsPointOf.of_generic.md#frag-a2fd8575) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelGU`](../../IntegralModel/UniversalFamily.lean/23-ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelG.md#frag-16282138) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`torsionPoint_comp`](14-torsionPoint_comp.md#frag-0064f977)
 - [`exists_matrix_of_hom`](15-exists_matrix_of_hom.md#frag-07c59310)
-- [`ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelGU`](../../IntegralModel/UniversalFamily.lean/23-ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelG.md#frag-16282138) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-5022eb86) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`ThetaFamily.IsPointOf.of_generic`](../../IntegralModel/UniversalFamily.lean/18-ThetaFamily.IsPointOf.of_generic.md#frag-a2fd8575) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`exists_isIsogenyOfMatrix`](18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4)
-- [`ThetaFamily.IsPointOf`](../../IntegralModel/UniversalFamily.lean/13-ThetaFamily.IsPointOf.md#frag-ba4f729b) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`IsIsogenyOfMatrix`](17-IsIsogenyOfMatrix.md#frag-e9fa1e39)
+- [`exists_isIsogenyOfMatrix`](18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4)
 - [`exists_isogeny`](19-exists_isogeny.md#frag-f91a2665)
 <!-- /frag:links -->
 
@@ -64,7 +64,7 @@ content_hash: c0e99bdfa586
 ## 1 · `π` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7f50a736cc0d noted=7f50a736cc0d -->

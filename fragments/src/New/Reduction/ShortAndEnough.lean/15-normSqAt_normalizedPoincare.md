@@ -45,6 +45,7 @@ $$\lVert\Theta_1(s\mathfrak{p}\varphi)\rVert_\sigma^2=e^{2\log c_B}\,\lVert\Thet
 - [`invGainFactor`](05-gainExponent-and-1-more.md#frag-9591e106)
 - [`invGainFactor_pos`](07-invGainFactor_pos.md#frag-3bbe9a49)
 - [`normSqAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`mul_classSum`](../../../Lib/Adelic/Hecke/ClassSums.lean/40-classSum_comm-and-2-more.md#frag-62c85a4f) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`weylNormSq_comp_smul`](../../../Lib/GLn/SchurModule/GramMatrix.lean/15-weylNormSq_nonneg-and-2-more.md#frag-057b7d28) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 
 **Used by:**
@@ -73,7 +74,7 @@ lemma normSqAt_normalizedPoincare (s : D.chosenGL) (φ : D.ramifiedSourceForms) 
   simp only [normalizedPoincare, LinearMap.smul_apply, map_smul, normSqAt, mul_classSum, ← h_norm]
   exact congrArg _ (funext fun g ↦ weylNormSq_comp_smul _ σ _)
 ```
-<sub>`frag:21c8367a` · L253–264 · uses [`chosenGL`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7), [`Θ`](../../Determinant/Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-0af0119b), [`normalizedPoincare`](11-seesawConst-and-3-more.md#frag-2e504d55), [`invGainFactor`](05-gainExponent-and-1-more.md#frag-9591e106), [`projectedPoincare`](11-seesawConst-and-3-more.md#frag-87ddc623), [`invGainFactor_pos`](07-invGainFactor_pos.md#frag-3bbe9a49), [`normSqAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1) +1 more</sub>
+<sub>`frag:21c8367a` · L253–264 · uses [`chosenGL`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7), [`Θ`](../../Determinant/Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-0af0119b), [`normalizedPoincare`](11-seesawConst-and-3-more.md#frag-2e504d55), [`invGainFactor`](05-gainExponent-and-1-more.md#frag-9591e106), [`projectedPoincare`](11-seesawConst-and-3-more.md#frag-87ddc623), [`invGainFactor_pos`](07-invGainFactor_pos.md#frag-3bbe9a49), [`normSqAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

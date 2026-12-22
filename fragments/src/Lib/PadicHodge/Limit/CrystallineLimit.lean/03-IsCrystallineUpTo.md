@@ -40,23 +40,23 @@ content_hash: a4e1aff267b9
 - [`jump`](../../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`exists_periodTensorMap_eq_and_lift_eq`](../TraceLimit.lean/24-exists_periodTensorMap_eq_and_lift_eq.md#frag-3c4fdf39) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`IsFiniteGroupRingQuotient`](08-IsFiniteGroupRingQuotient.md#frag-47d3cc54)
-- [`New.Period.exists_uniform_trace_sum_eq_jump`](../TraceLimit.lean/06-New.Period.exists_uniform_trace_sum_eq_jump.md#frag-5b14d541) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`tendsto_jump`](../TraceLimit.lean/20-tendsto_jump.md#frag-63a6123f) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`isCrystalline_of_trace_limit`](18-isCrystalline_of_trace_limit.md#frag-731acb55)
-- [`isKilledBy`](../TraceLimit.lean/25-isKilledBy.md#frag-89ffec65) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`periodTensorMap_sum_lTensor_eq`](../TraceLimit.lean/23-periodTensorMap_sum_lTensor_eq.md#frag-adcde6d2) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`exists_isCrystallineUpTo_tateTwistHom`](../TraceLimit.lean/17-exists_isCrystallineUpTo_tateTwistHom.md#frag-b9d9eb02) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`isCrystallineUpTo_tateTwistHom`](../TraceLimit.lean/13-isCrystallineUpTo_tateTwistHom.md#frag-bb97b82b) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`New.Lift.uniform_period_bound`](06-New.Lift.uniform_period_bound.md#frag-fc8d2d58)
+- [`IsFiniteGroupRingQuotient`](08-IsFiniteGroupRingQuotient.md#frag-47d3cc54)
+- [`isCrystalline_of_trace_limit`](18-isCrystalline_of_trace_limit.md#frag-731acb55)
+- [`New.Period.exists_uniform_trace_sum_eq_jump`](../TraceLimit.lean/06-New.Period.exists_uniform_trace_sum_eq_jump.md#frag-5b14d541) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`isCrystallineUpTo_tateTwistHom`](../TraceLimit.lean/13-isCrystallineUpTo_tateTwistHom.md#frag-bb97b82b) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`exists_isCrystallineUpTo_tateTwistHom`](../TraceLimit.lean/17-exists_isCrystallineUpTo_tateTwistHom.md#frag-b9d9eb02) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`tendsto_jump`](../TraceLimit.lean/20-tendsto_jump.md#frag-63a6123f) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`periodTensorMap_sum_lTensor_eq`](../TraceLimit.lean/23-periodTensorMap_sum_lTensor_eq.md#frag-adcde6d2) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`exists_periodTensorMap_eq_and_lift_eq`](../TraceLimit.lean/24-exists_periodTensorMap_eq_and_lift_eq.md#frag-3c4fdf39) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`isKilledBy`](../TraceLimit.lean/25-isKilledBy.md#frag-89ffec65) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-f8d31525"></a>
 ## 1 · `IsCrystallineUpTo` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c026d1350846 noted=c026d1350846 -->

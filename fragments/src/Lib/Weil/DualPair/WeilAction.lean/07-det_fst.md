@@ -42,17 +42,17 @@ content_hash: 8e2f721dbae4
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`multiplierRatio_sq`](../GaloisLaw.lean/04-multiplierRatio_sq.md#frag-80f1c2f1) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
-- [`exists_realTargetZeroTerm_realPairWeil`](../../MixedModel/TargetZeroTerm.lean/13-exists_realTargetZeroTerm_realPairWeil.md#frag-bd85bcd9) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 - [`SiegelWeil.vacuumCoeff_eq_spaceChar`](../../../SiegelWeil/RallisInner/SharpData.lean/25-SiegelWeil.vacuumCoeff_eq_spaceChar.md#frag-dd32d511) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`G.detFin_of_mem_supportedOn`](../FiniteAction.lean/05-G.detFin_of_mem_supportedOn.md#frag-eec2baa6) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`multiplierRatio_sq`](../GaloisLaw.lean/04-multiplierRatio_sq.md#frag-80f1c2f1) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
+- [`exists_realTargetZeroTerm_realPairWeil`](../../MixedModel/TargetZeroTerm.lean/13-exists_realTargetZeroTerm_realPairWeil.md#frag-bd85bcd9) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-4410c0cf"></a>
 ## 1 · `det_fst` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=28cbe93e91b2 noted=28cbe93e91b2 -->

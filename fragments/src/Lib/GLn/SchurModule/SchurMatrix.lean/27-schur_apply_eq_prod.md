@@ -44,12 +44,12 @@ content_hash: fb9328b245ab
 - [`schurDetExp_unit_eq`](26-schurDetExp_unit_eq.md#frag-776ad2de)
 
 **Used by:**
-- [`exists_weylBesselEquiv`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/46-exists_weylBesselEquiv.md#frag-34b0dab0) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq`](../../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/10-New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq.md#frag-4011d192) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`exists_weylRep_eq_submatrix_kronecker`](../../../GaloisRep/WeightCongruence.lean/17-exists_weylRep_eq_submatrix_kronecker.md#frag-fd2325ac) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`schurJet_rename_perm`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/28-schurJet_rename_perm.md#frag-f2d7478b) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`exists_weylBesselEquiv`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/46-exists_weylBesselEquiv.md#frag-34b0dab0) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`exists_weylIndex_equiv`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/30-exists_weylIndex_equiv.md#frag-64df1eac) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 - [`exists_schur_eq_map`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/31-exists_schur_eq_map.md#frag-adf2e1ad) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`schurJet_rename_perm`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/28-schurJet_rename_perm.md#frag-f2d7478b) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`exists_weylRep_eq_submatrix_kronecker`](../../../GaloisRep/WeightCongruence.lean/17-exists_weylRep_eq_submatrix_kronecker.md#frag-fd2325ac) · `src/Lib/GaloisRep/WeightCongruence.lean`
 <!-- /frag:links -->
 
 <a id="frag-207186ed"></a>

@@ -46,7 +46,7 @@ content_hash: 59d072416f8b
 ## 1 · `mem_range_algebraMap_prod_of_inf_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bddca077a4a9 noted=bddca077a4a9 -->

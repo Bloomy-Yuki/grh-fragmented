@@ -37,15 +37,15 @@ content_hash: a849975f1b86
 
 **Depends on:**
 - [`CMBase`](../../Uniformisation/AdelicFrames.lean/02-CMBase.md#frag-92afa7d9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Shimura/ThetaModuli/FlatClosure.lean`](../FlatClosure.lean/README.md)
+- [`src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`](../../ThetaNormality/NormalGeneration.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-ca8e7c56"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c0f6615c3a02 noted=c0f6615c3a02 -->
@@ -58,10 +58,7 @@ import Lib.Shimura.Uniformisation.AdelicFrames
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-8c8e4607"></a>

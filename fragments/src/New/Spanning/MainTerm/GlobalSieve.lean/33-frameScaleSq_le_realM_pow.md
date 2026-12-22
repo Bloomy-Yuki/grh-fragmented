@@ -50,7 +50,7 @@ content_hash: ce5562865c50
 ## 1 · `frameScaleSq_le_realM_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b1bcf647842b noted=b1bcf647842b -->

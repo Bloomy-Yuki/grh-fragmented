@@ -47,7 +47,7 @@ content_hash: 58d829ca9e6a
 ## 1 · `frobModPd` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0a2d61d3bda0 noted=0a2d61d3bda0 -->

@@ -53,14 +53,14 @@ content_hash: c2ef880daf53
 
 **Used by:**
 - [`continuous_besselRealToPi`](../../../../New/Spanning/Unfolding/BesselFormula.lean/13-continuous_besselRealToPi.md#frag-beac4df4) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`isEquivariant_sourceFn`](27-isEquivariant_sourceFn.md#frag-6b3453ed)
-- [`sourceFn_eq_besselChar_mul`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/09-sourceFn_eq_besselChar_mul.md#frag-7a81ba4b) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`besselRealToPi`](../../../../New/Spanning/Unfolding/BesselFormula.lean/11-besselRealToPi.md#frag-9a41567c) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`exists_ratBessel_mul_mem_coset`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/20-exists_ratBessel_mul_mem_coset.md#frag-acaeea7c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`exists_eq_unipotent_mul_inclX`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-b0640bf7) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`leviPart_snd_eq_one`](07-leviPart_snd_eq_one.md#frag-b25ffebb)
-- [`sourceFn_mul_inclX`, `sourceFn_inclX`](26-sourceFn_inclX-and-5-more.md#frag-00bfebc5)
+- [`isEquivariant_sourceFn`](27-isEquivariant_sourceFn.md#frag-6b3453ed)
+- [`besselRealToPi`](../../../../New/Spanning/Unfolding/BesselFormula.lean/11-besselRealToPi.md#frag-9a41567c) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`sourceFn_eq_besselChar_mul`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/09-sourceFn_eq_besselChar_mul.md#frag-7a81ba4b) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_eq_unipotent_mul_inclX`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-b0640bf7) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_ratBessel_mul_mem_coset`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/20-exists_ratBessel_mul_mem_coset.md#frag-acaeea7c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`leviPart_mul_inclX`](04-leviPart_mul_inclX.md#frag-22930081)
+- [`sourceFn_inclX`, `sourceFn_mul_inclX`](26-sourceFn_inclX-and-5-more.md#frag-99ef9766)
 - [`sourceFn_mul_of_mem_stdPrincipalLevel`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/19-sourceFn_mul_of_mem_stdPrincipalLevel.md#frag-cebce67d) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 

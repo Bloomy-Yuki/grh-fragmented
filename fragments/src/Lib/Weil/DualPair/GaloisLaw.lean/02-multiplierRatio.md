@@ -43,21 +43,21 @@ content_hash: 4679125f0fef
 - [`finMultiplier`](../../Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
-- [`LValueData.map_trivialLift`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/32-LValueData.map_trivialLift.md#frag-17a8b108) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`map_omega_of_unit`](14-map_omega_of_unit.md#frag-19b564a6)
-- [`New.Parameters.norm_multiplierRatio`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/05-New.Parameters.norm_multiplierRatio.md#frag-2767f017) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`LValueData.map_pairWeilFinite_blockDatum`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/31-LValueData.map_pairWeilFinite_blockDatum.md#frag-3215216d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`map_omega`](18-map_omega.md#frag-6ae48ccb)
+- [`multiplierRatio_sq`](04-multiplierRatio_sq.md#frag-adf938d1)
 - [`map_finMultiplier_div_norm_sq`](05-map_finMultiplier_div_norm_sq.md#frag-79c13a3d)
-- [`multiplierRatio_sq`](04-multiplierRatio_sq.md#frag-80f1c2f1)
+- [`map_omega_of_unit`](14-map_omega_of_unit.md#frag-19b564a6)
+- [`map_omega`](18-map_omega.md#frag-6db4c32d)
 - [`New.Data.CriticalPair.exists_norm_map_inner_trivialLift_eq_mul`](../../../../New/OneLift/HeckeValues/AlgebraicPartSize.lean/08-New.Data.CriticalPair.exists_norm_map_inner_trivialLift_eq_m.md#frag-bc730f7a) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`LValueData.map_pairWeilFinite_blockDatum`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/31-LValueData.map_pairWeilFinite_blockDatum.md#frag-43271b55) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`LValueData.map_trivialLift`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/32-LValueData.map_trivialLift.md#frag-90305ea4) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`New.Parameters.norm_multiplierRatio`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/05-New.Parameters.norm_multiplierRatio.md#frag-2767f017) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-33c0e639"></a>
 ## 1 · `multiplierRatio` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5d07ae802f3e noted=5d07ae802f3e -->

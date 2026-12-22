@@ -58,7 +58,7 @@ content_hash: eb4469cccad8
 ## 1 · `snocRel.reindexWitness_comp_split` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fa64e09db52e noted=fa64e09db52e -->

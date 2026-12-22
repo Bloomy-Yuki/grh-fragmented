@@ -46,7 +46,7 @@ content_hash: 8a9ef34db454
 ## 1 · `continuous_vectorOfLastEntry` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=53121075af14 noted=53121075af14 -->

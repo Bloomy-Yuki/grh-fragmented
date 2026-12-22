@@ -46,15 +46,15 @@ content_hash: e4d64e9b7087
 - [`supportedOn_le_trivialOn_left`](20-supportedOn_le_trivialOn_left.md#frag-f3a7b47a)
 
 **Used by:**
-- [`summable_norm_vacuumCoeff_union`](24-summable_norm_vacuumCoeff_union.md#frag-bcdb4766)
 - [`rallisSeries_union`](../RallisSeries.lean/15-rallisSeries_union.md#frag-c3ab778c) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`summable_norm_vacuumCoeff_union`](24-summable_norm_vacuumCoeff_union.md#frag-bcdb4766)
 <!-- /frag:links -->
 
 <a id="frag-012c0406"></a>
 ## 1 · `vacuumCoeff_mul_of_disjoint` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=971124a576d3 noted=971124a576d3 -->

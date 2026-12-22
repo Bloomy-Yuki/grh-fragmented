@@ -45,7 +45,7 @@ content_hash: 6454ffa388fd
 ## 1 · `add_inv_pow_mul_mul_pow_le` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e30adb6b3266 noted=e30adb6b3266 -->

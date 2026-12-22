@@ -39,22 +39,22 @@ content_hash: 9c929309ac89
 - [`funModule`](36-funModule-and-1-more.md#frag-a18df1c0)
 
 **Used by:**
-- [`corestrictH0`](../ShapiroCorestriction.lean/06-shapiroZ1-and-2-more.md#frag-18b4fc0f) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 - [`QZChar.exists_eq_cyclicClass_of_resH2_eq_zero`](../KummerCyclicClasses.lean/22-QZChar.exists_eq_cyclicClass_of_resH2_eq_zero.md#frag-24665466) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
-- [`mapH2_sum_eq_index_smul`](../ShapiroCorestriction.lean/12-mapH2_sum_eq_index_smul.md#frag-747668db) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
-- [`DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le`](../../LocalDuality/DualityInequality.lean/03-DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le.md#frag-79971350) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`index_smul_eq_sum_const`](../ShapiroCorestriction.lean/11-index_smul_eq_sum_const.md#frag-97ae4594) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
-- [`HoldsCorestrictions`](../ShapiroCorestriction.lean/17-HoldsCorestrictions.md#frag-a00f36c5) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 - [`QZChar.exists_corestrictH0_eq_of_cyclicClass_eq_zero`](../KummerCyclicClasses.lean/23-QZChar.exists_corestrictH0_eq_of_cyclicClass_eq_zero.md#frag-dbebc713) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`corestrictH0_ofBase_eq_norm`](../KummerCyclicClasses.lean/25-corestrictH0_ofBase_eq_norm.md#frag-e3b56853) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`corestrictH0`](../ShapiroCorestriction.lean/06-shapiroZ1-and-2-more.md#frag-18b4fc0f) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`index_smul_eq_sum_const`](../ShapiroCorestriction.lean/11-index_smul_eq_sum_const.md#frag-97ae4594) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`mapH2_sum_eq_index_smul`](../ShapiroCorestriction.lean/12-mapH2_sum_eq_index_smul.md#frag-747668db) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 - [`cyclicClass_corestrictH0`](../ShapiroCorestriction.lean/13-cyclicClass_corestrictH0.md#frag-fdb54f19) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`HoldsCorestrictions`](../ShapiroCorestriction.lean/17-HoldsCorestrictions.md#frag-a00f36c5) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le`](../../LocalDuality/DualityInequality.lean/03-DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le.md#frag-79971350) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 <!-- /frag:links -->
 
 <a id="frag-2b420b8d"></a>
 ## 1 · `sum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8de732d55a91 noted=8de732d55a91 -->

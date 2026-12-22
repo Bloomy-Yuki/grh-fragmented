@@ -52,7 +52,7 @@ content_hash: 04f5af8bab42
 ## 1 · `cosetIndicator_factorialIdele` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3d471284568a noted=3d471284568a -->

@@ -52,7 +52,7 @@ content_hash: fecc24297d86
 ## 1 · `wittIncludeRight` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5a4a2efd3adc noted=5a4a2efd3adc -->

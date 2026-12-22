@@ -44,17 +44,17 @@ content_hash: 3be3b4860d10
 - [`continuous_ofSplitPlace`](../../Unitary/ComponentsAndBlockSums.lean/16-continuous_ofSplitPlace.md#frag-c1c98a79) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`isImage_blockLocus_smul`](42-isImage_blockLocus_smul.md#frag-027a6a69)
-- [`eq_zero_of_coprime_factors`](48-eq_zero_of_coprime_factors.md#frag-2726a9b5)
 - [`atSplitContinuous_apply`](30-atSplitContinuous_apply.md#frag-5066b233)
 - [`isSlice_blockLocus`](38-isSlice_blockLocus.md#frag-da24987e)
+- [`isImage_blockLocus_smul`](42-isImage_blockLocus_smul.md#frag-027a6a69)
+- [`eq_zero_of_coprime_factors`](48-eq_zero_of_coprime_factors.md#frag-2726a9b5)
 <!-- /frag:links -->
 
 <a id="frag-7dea351b"></a>
 ## 1 · `atSplitContinuous` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=85e03ed39647 noted=85e03ed39647 -->

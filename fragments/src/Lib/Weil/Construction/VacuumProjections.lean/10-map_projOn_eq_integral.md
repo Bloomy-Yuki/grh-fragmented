@@ -47,8 +47,8 @@ content_hash: 7124140d5d4f
 - [`New.strongIntegral_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/05-New.strongIntegral_apply-and-1-more.md#frag-2e294b7b) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
-- [`dataInner_vacElem_smul_vacElem`](16-dataInner_vacElem_smul_vacElem.md#frag-9a27f460)
 - [`projOn_eq_integral`, `map_projOn`](11-projOn_eq_integral-and-1-more.md#frag-9d6850b8)
+- [`dataInner_vacElem_smul_vacElem`](16-dataInner_vacElem_smul_vacElem.md#frag-9a27f460)
 <!-- /frag:links -->
 
 <a id="frag-6d407374"></a>

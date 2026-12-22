@@ -31,7 +31,7 @@
 | 19 | [`New.Variety.exists_map_separating_class`](19-New.Variety.exists_map_separating_class.md) | lemma | 551–655 | — | — | ⬜ | *not described yet* |
 | 20 | [`New.Variety.linearIndepOn_hodgeTateMap_pointClass`](20-New.Variety.linearIndepOn_hodgeTateMap_pointClass.md) | lemma | 658–679 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ProjectiveNonvanishing.lean](../ProjectiveNonvanishing.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`](../ProjectiveNonvanishing.lean/README.md)
 
-**Used by files:** [WoodsHole.lean](../../WoodsHole.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/WoodsHole.lean`](../../WoodsHole.lean/README.md)
 <!-- /frag:index -->

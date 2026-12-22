@@ -40,26 +40,26 @@ content_hash: 143ba6d9514f
 - [`betaK`](16-betaK.md#frag-97775e3a)
 
 **Used by:**
-- [`eq_map_betaK_pow_iff`](29-eq_map_betaK_pow_iff.md#frag-06a886df)
-- [`q_eq_iff_chiK_ne_neg_one`](34-q_eq_iff_chiK_ne_neg_one.md#frag-10689860)
-- [`QuadField.exists_map_eq_and_map_star_eq_pow`](../PadicLimitsValuation.lean/07-QuadField.exists_map_eq_and_map_star_eq_pow.md#frag-2d2b4567) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
+- [`classGroup_sq_bijective`](../../../CM/ChowlaSelberg.lean/03-classGroup_sq_bijective.md#frag-e7ef614c) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`eulerFactor_mul_eq_prod_inv`](../../../CM/ChowlaSelberg.lean/04-eulerFactor_mul_eq_prod_inv.md#frag-358afe27) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`QuadField.star_ne_of_chiK_eq_one`](../../../CM/FormalGroup/PrimeNotation.lean/23-QuadField.star_ne_of_chiK_eq_one.md#frag-5158e09b) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
+- [`New.GaloisRep.isSplitPrimeToDisc_below_of_prime_norm`](../../../GaloisRep/Main/SeedRepresentation.lean/06-New.GaloisRep.isSplitPrimeToDisc_below_of_prime_norm.md#frag-ea341c70) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`sqrtNegDInt_sq`](19-sqrtNegDInt_sq.md#frag-c3e8acec)
+- [`different_eq_span_and_adjoin_betaK`](20-different_eq_span_and_adjoin_betaK.md#frag-beed974b)
+- [`map_sqrtNegDInt_sq`](26-map_sqrtNegDInt_sq.md#frag-f53ea8a1)
+- [`eq_map_betaK_pow_iff`](29-eq_map_betaK_pow_iff.md#frag-39817e28)
+- [`q_eq_iff_chiK_ne_neg_one`](34-q_eq_iff_chiK_ne_neg_one.md#frag-10689860)
 - [`I_mul_sqrt_mem_quadInt`](../PadicLimitsValuation.lean/06-I_mul_sqrt_mem_quadInt.md#frag-52071311) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
-- [`different_eq_span_and_adjoin_betaK`](20-different_eq_span_and_adjoin_betaK.md#frag-6d76de9c)
+- [`QuadField.exists_map_eq_and_map_star_eq_pow`](../PadicLimitsValuation.lean/07-QuadField.exists_map_eq_and_map_star_eq_pow.md#frag-2d2b4567) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 - [`sqrtNegDInE`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-ad30895e) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`coe_sqrtNegDInE`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/08-coe_sqrtNegDInE-and-7-more.md#frag-b068862f) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`sqrtNegDInt_sq`](19-sqrtNegDInt_sq.md#frag-c3e8acec)
-- [`classGroup_sq_bijective`](../../../CM/ChowlaSelberg.lean/03-classGroup_sq_bijective.md#frag-e7ef614c) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`New.GaloisRep.isSplitPrimeToDisc_below_of_prime_norm`](../../../GaloisRep/Main/SeedRepresentation.lean/06-New.GaloisRep.isSplitPrimeToDisc_below_of_prime_norm.md#frag-ea341c70) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`map_sqrtNegDInt_sq`](26-map_sqrtNegDInt_sq.md#frag-f53ea8a1)
 <!-- /frag:links -->
 
 <a id="frag-c49668f4"></a>
 ## 1 · `sqrtNegDInt` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=89357234caff noted=89357234caff -->

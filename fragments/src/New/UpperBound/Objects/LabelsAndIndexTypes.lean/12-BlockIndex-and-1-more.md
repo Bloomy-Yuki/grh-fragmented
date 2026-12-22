@@ -38,27 +38,27 @@ content_hash: 450f8fe0e3ca
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_card_parabolic_blockNumber_eq`](../../../Determinant/Chain/TriangleNorms.lean/04-exists_card_parabolic_blockNumber_eq.md#frag-01dba828) · `src/New/Determinant/Chain/TriangleNorms.lean`
-- [`BlockIndex.nonempty_equiv_sum`](13-BlockIndex.nonempty_equiv_sum.md#frag-128a6b88)
-- [`New.blockNumber`](../RowChain.lean/02-New.blockNumber.md#frag-2191d953) · `src/New/UpperBound/Objects/RowChain.lean`
-- [`code`](../../../Determinant/Chain/ChainNorms.lean/01-imports.md#frag-29fabba1) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`gridIndex_false`, `gridIndex_true`](../Parameters.lean/03-gridIndex_false-and-1-more.md#frag-2ec245e9) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`card_parabolic_blockNumber_succ`](../../../Determinant/Chain/TriangleNorms.lean/03-card_parabolic_blockNumber_succ.md#frag-3e6c84e8) · `src/New/Determinant/Chain/TriangleNorms.lean`
-- [`BlockIndex.card`](17-BlockIndex.card.md#frag-4869377e)
-- [`decEqBlockIndex`, `instFintypeBlockIndex`](16-instFintypeBlockIndex-and-1-more.md#frag-48b9db45)
-- [`firstBlockLift`](../RowChain.lean/22-lowerChainAtLevel-and-1-more.md#frag-6275c3ef) · `src/New/UpperBound/Objects/RowChain.lean`
-- [`BlockIndex.equivSum_zero_apply`](15-BlockIndex.equivSum_zero_apply.md#frag-6793fdfa)
-- [`New.blockNumber_eq_zero_iff`](../RowChain.lean/03-New.blockNumber_eq_zero_iff.md#frag-6860fb06) · `src/New/UpperBound/Objects/RowChain.lean`
-- [`gridNumber`](../Parameters.lean/04-gridNumber-and-1-more.md#frag-761cd520) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`Y`](18-fragment-and-5-more.md#frag-7cb5cf9a)
-- [`code`](../../../Determinant/Chain/TriangleLifts.lean/28-exists_flipPoly_map_conj_eq.md#frag-897bda09) · `src/New/Determinant/Chain/TriangleLifts.lean`
-- [`GridIndex`](../Parameters.lean/02-GridIndex.md#frag-8e6efd31) · `src/New/UpperBound/Objects/Parameters.lean`
+- [commands](../../../Determinant/Chain/ChainNorms.lean/01-imports.md#frag-29fabba1) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [commands](../../../Determinant/Chain/TriangleLifts.lean/28-exists_flipPoly_map_conj_eq.md#frag-897bda09) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`blockTriangular_fromBlocks_blockNumber_succ_iff`](../../../Determinant/Chain/TriangleNorms.lean/02-blockTriangular_fromBlocks_blockNumber_succ_iff.md#frag-dcf2cab1) · `src/New/Determinant/Chain/TriangleNorms.lean`
+- [`card_parabolic_blockNumber_succ`](../../../Determinant/Chain/TriangleNorms.lean/03-card_parabolic_blockNumber_succ.md#frag-3e6c84e8) · `src/New/Determinant/Chain/TriangleNorms.lean`
+- [`exists_card_parabolic_blockNumber_eq`](../../../Determinant/Chain/TriangleNorms.lean/04-exists_card_parabolic_blockNumber_eq.md#frag-01dba828) · `src/New/Determinant/Chain/TriangleNorms.lean`
+- [`BlockIndex.nonempty_equiv_sum`](13-BlockIndex.nonempty_equiv_sum.md#frag-dc739e8c)
 - [`BlockIndex.equivSum`](14-BlockIndex.equivSum.md#frag-fc812614)
-- [`algFormRep_lowerChain`](../RowChain.lean/19-algFormRep_lowerChain.md#frag-25202c9d) · `src/New/UpperBound/Objects/RowChain.lean`
-- [`formRep_lowerChainUpTo_eq_lowerChainUpTo_smul`](../RowChain.lean/18-formRep_lowerChainUpTo_eq_lowerChainUpTo_smul.md#frag-2f806dd6) · `src/New/UpperBound/Objects/RowChain.lean`
-- [`lowerChain_mem_levelSpace`](../RowChain.lean/21-lowerChain_mem_levelSpace.md#frag-68d267a3) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`BlockIndex.equivSum_zero_apply`](15-BlockIndex.equivSum_zero_apply.md#frag-6793fdfa)
+- [`instFintypeBlockIndex`, `decEqBlockIndex`](16-instFintypeBlockIndex-and-1-more.md#frag-bee9aa47)
+- [`BlockIndex.card`](17-BlockIndex.card.md#frag-4869377e)
+- [`Y`](18-fragment-and-5-more.md#frag-7cb5cf9a)
+- [`GridIndex`](../Parameters.lean/02-GridIndex.md#frag-8e6efd31) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`gridIndex_false`, `gridIndex_true`](../Parameters.lean/03-gridIndex_false-and-1-more.md#frag-2ec245e9) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`gridNumber`](../Parameters.lean/04-gridNumber-and-1-more.md#frag-761cd520) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`New.blockNumber`](../RowChain.lean/02-New.blockNumber.md#frag-2191d953) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`New.blockNumber_eq_zero_iff`](../RowChain.lean/03-New.blockNumber_eq_zero_iff.md#frag-6860fb06) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`firstBlockLift`](../RowChain.lean/22-lowerChainAtLevel-and-1-more.md#frag-6275c3ef) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`instance (j : ℕ) : Nonempty (D.Y j)`](../RowChain.lean/04-instance-j-N-Nonempty-D.Y-j-and-1-more.md#frag-82a47535) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`formRep_lowerChainUpTo_eq_lowerChainUpTo_smul`](../RowChain.lean/18-formRep_lowerChainUpTo_eq_lowerChainUpTo_smul.md#frag-2f806dd6) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`algFormRep_lowerChain`](../RowChain.lean/19-algFormRep_lowerChain.md#frag-25202c9d) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`lowerChain_mem_levelSpace`](../RowChain.lean/21-lowerChain_mem_levelSpace.md#frag-68d267a3) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`lowerChain_principalRep`](../RowChain.lean/23-lowerChain_principalRep.md#frag-c1dded81) · `src/New/UpperBound/Objects/RowChain.lean`
 <!-- /frag:links -->
 

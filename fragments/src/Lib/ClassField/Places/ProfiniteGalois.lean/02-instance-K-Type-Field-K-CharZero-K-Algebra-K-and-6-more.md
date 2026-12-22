@@ -41,12 +41,12 @@ content_hash: aeaa86807077
 
 **Used by:**
 - [`exists_eq_principalIdele_mul_adeleNorm`](../../Global/CMSplittingCharacters.lean/12-exists_eq_principalIdele_mul_adeleNorm.md#frag-01128343) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
-- [`prod_Φ_pos_of_principalIdele_mul_norm_eq_one`](../../Global/CMSplittingCharacters.lean/15-prod_-_pos_of_principalIdele_mul_norm_eq_one.md#frag-02972cae) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
-- [`index_pow_local_le`](../../Global/ExistenceTheorem.lean/06-index_pow_local_le.md#frag-2e92e566) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](../../../GaloisRep/BaseChange/GlobalRoot.lean/06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-3311d1ff) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
-- [`hasse_norm`](../../Global/NormTheorems.lean/05-hasse_norm.md#frag-8145ac29) · `src/Lib/ClassField/Global/NormTheorems.lean`
-- [`exists_quadraticIdeleChar_eq_neg_one`](../../Global/CMSplittingCharacters.lean/18-exists_quadraticIdeleChar_eq_neg_one.md#frag-8a9ae701) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`exists_sign_principalIdele_mul_norm_eq_one`](../../Global/CMSplittingCharacters.lean/14-exists_sign_principalIdele_mul_norm_eq_one.md#frag-dba67f7a) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`prod_Φ_pos_of_principalIdele_mul_norm_eq_one`](../../Global/CMSplittingCharacters.lean/15-prod_-_pos_of_principalIdele_mul_norm_eq_one.md#frag-02972cae) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`exists_quadraticIdeleChar_eq_neg_one`](../../Global/CMSplittingCharacters.lean/18-exists_quadraticIdeleChar_eq_neg_one.md#frag-8a9ae701) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`index_pow_local_le`](../../Global/ExistenceTheorem.lean/06-index_pow_local_le.md#frag-2e92e566) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`hasse_norm`](../../Global/NormTheorems.lean/05-hasse_norm.md#frag-8145ac29) · `src/Lib/ClassField/Global/NormTheorems.lean`
+- [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](../../../GaloisRep/BaseChange/GlobalRoot.lean/06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-3311d1ff) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 <!-- /frag:links -->
 
 <a id="frag-8f817695"></a>

@@ -41,10 +41,10 @@ content_hash: 0de7bb61faf4
 - [`isAdditive_of_universal`](08-isAdditive_of_universal.md#frag-40807f7f)
 
 **Used by:**
-- [`instance : ModuleObj R ((pullback b).obj A)`](10-instance-ModuleObj-R-pullback-b-.obj-A.md#frag-9a082401)
 - [`AddObj.smoothOfRelativeDimension_of_fibres`](../../../General/Geometry/GeometricPoints.lean/09-AddObj.smoothOfRelativeDimension_of_fibres.md#frag-d6fae8f3) · `src/Lib/General/Geometry/GeometricPoints.lean`
-- [`smooth_of_allSpecializeTo_isReduced`](../../ThetaModuli/FamilyFromPoints.lean/05-smooth_of_allSpecializeTo_isReduced.md#frag-d873422d) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`instance : ModuleObj R ((pullback b).obj A)`](10-instance-ModuleObj-R-pullback-b-.obj-A.md#frag-9a082401)
 - [`isGroupBaseChange_counit`](../Pairings.lean/06-isGroupBaseChange_counit.md#frag-f666b9ba) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`smooth_of_allSpecializeTo_isReduced`](../../ThetaModuli/FamilyFromPoints.lean/05-smooth_of_allSpecializeTo_isReduced.md#frag-d873422d) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-d7526047"></a>

@@ -35,16 +35,15 @@ content_hash: 073253952c4f
 <!-- frag:links -->
 **Source:** [`src/Lib/DiscreteSeries/Theta/BlockRule.lean` L2–39](../../../../../../src/Lib/DiscreteSeries/Theta/BlockRule.lean#L2-L39) · **File overview:** [BlockRule.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/DiscreteSeries/Theta/FockDualPair.lean`](../FockDualPair.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-b360fbf0"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7adf612d53bc noted=7adf612d53bc -->
@@ -55,10 +54,7 @@ import Lib.DiscreteSeries.Theta.FockDualPair
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-a5d6d3fc"></a>

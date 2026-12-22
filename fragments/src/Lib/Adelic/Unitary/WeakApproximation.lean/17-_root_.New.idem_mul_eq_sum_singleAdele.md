@@ -50,7 +50,7 @@ content_hash: 6ec38e623752
 ## 1 · `_root_.New.idem_mul_eq_sum_singleAdele` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1dd4598e3266 noted=1dd4598e3266 -->

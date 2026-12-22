@@ -51,7 +51,7 @@ content_hash: dc208593a646
 ## 1 · `pointMap_bijective_of_existsUnique` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0d25d522f8f1 noted=0d25d522f8f1 -->

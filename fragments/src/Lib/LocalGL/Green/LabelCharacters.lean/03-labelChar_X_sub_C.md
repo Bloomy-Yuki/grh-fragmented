@@ -52,11 +52,11 @@ content_hash: 202df1b7034b
 - [`Hall.one_sub_constOne_pow_apply_eq_zero`](../HallAlgebra.lean/22-Hall.one_sub_constOne_pow_apply_eq_zero.md#frag-6b0aef5f) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 
 **Used by:**
-- [`trivialLift_mem_range_typeProjection`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/05-trivialLift_mem_range_typeProjection.md#frag-21991730) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`skew_detChar_labelChar_eq_zero`](14-skew_detChar_labelChar_eq_zero.md#frag-748ebdf2)
-- [`coeff_labelIdem_X_sub_one`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/08-coeff_labelIdem_X_sub_one.md#frag-aabbd3f0) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`New.GaloisRep.Attached.isLabelledAt_one`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/11-New.GaloisRep.Attached.isLabelledAt_one.md#frag-db0bc15d) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`skew_detChar_labelChar_eq_zero`](14-skew_detChar_labelChar_eq_zero.md#frag-748ebdf2)
 - [`shintani_lift_labelChar`](../../Shintani/LiftingGreenCharacters.lean/20-shintani_lift_labelChar.md#frag-f7f78bc5) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`trivialLift_mem_range_typeProjection`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/05-trivialLift_mem_range_typeProjection.md#frag-21991730) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`coeff_labelIdem_X_sub_one`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/08-coeff_labelIdem_X_sub_one.md#frag-aabbd3f0) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-f8f1ebdc"></a>

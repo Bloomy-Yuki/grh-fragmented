@@ -57,9 +57,9 @@ content_hash: 9096de12d3c6
 
 **Used by:**
 - [`slice_omega_radicalElement_zero`](15-slice_omega_radicalElement_zero.md#frag-02f95a8c)
-- [`zeroTermFin_omega`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/05-zeroTermFin_omega.md#frag-0c8ed5b0) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`zeroTerm_omega_of_inclMatrix`](../../Periods/ConstantTerm.lean/08-zeroTerm_omega_of_inclMatrix.md#frag-8362d0f2) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`theta_omega_ratEmbed_of_mul_k`](17-theta_omega_ratEmbed_of_mul_k.md#frag-c75f5431)
+- [`zeroTerm_omega_of_inclMatrix`](../../Periods/ConstantTerm.lean/08-zeroTerm_omega_of_inclMatrix.md#frag-8362d0f2) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`zeroTermFin_omega`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/05-zeroTermFin_omega.md#frag-0c8ed5b0) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 <!-- /frag:links -->
 
 <a id="frag-867addb6"></a>

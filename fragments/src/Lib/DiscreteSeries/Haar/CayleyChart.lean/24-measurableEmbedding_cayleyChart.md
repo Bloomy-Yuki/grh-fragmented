@@ -42,16 +42,16 @@ content_hash: 3bb94448322e
 - [`cayleyChart_injOn`](22-cayleyChart_injOn.md#frag-582e736a)
 
 **Used by:**
-- [`ae_isUnit_add_one`](../GramPolar.lean/04-ae_isUnit_add_one.md#frag-44d4c467) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`instance : (volume (α`](33-instance-volume.md#frag-7b474883)
 - [`lintegral_eq_cayleyChart`](25-lintegral_eq_cayleyChart.md#frag-8e9847c3)
+- [`instance : (volume (α`](33-instance-volume.md#frag-7b474883)
+- [`ae_isUnit_add_one`](../GramPolar.lean/04-ae_isUnit_add_one.md#frag-44d4c467) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 <!-- /frag:links -->
 
 <a id="frag-43708ecb"></a>
 ## 1 · `measurableEmbedding_cayleyChart` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a821d43111d noted=3a821d43111d -->

@@ -39,25 +39,25 @@ content_hash: 2edf132673e6
 - [`New.TensorChain`](06-New.TensorChain-and-1-more.md#frag-3f6c5cae)
 
 **Used by:**
-- [`exists_unfoldStage_eq_algFormCoeff_of_sourceFn`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/24-exists_unfoldStage_eq_algFormCoeff_of_sourceFn.md#frag-1b60d530) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`doubleLiftChain`](../../../../New/UpperBound/Objects/LiftChains.lean/06-doubleLiftChain-and-1-more.md#frag-529f7fa4) · `src/New/UpperBound/Objects/LiftChains.lean`
-- [`map_ofPairs`](20-map_ofPairs.md#frag-5d2d73a3)
-- [`compUpTo_liftInPairs_tmul`](17-compUpTo_liftInPairs_tmul.md#frag-88f62dbe)
-- [`isJointlyInvariant_of_plainTensor`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/19-isJointlyInvariant_of_plainTensor.md#frag-a6a604c2) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
-- [`lift_ofPairs`](19-lift_ofPairs.md#frag-caf595c1)
-- [`ofPairs`](18-ofPairs.md#frag-d4d74d87)
-- [`liftInPairs_gluedDoubleLiftDatum`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/14-liftInPairs_gluedDoubleLiftDatum.md#frag-e62560e9) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`liftInPairs_tmul`](16-liftInPairs_tmul.md#frag-ff697fb7)
-- [`exists_linearMap_chain_eq_apply_pure`](../../../../New/UpperBound/Objects/LiftChains.lean/07-exists_linearMap_chain_eq_apply_pure.md#frag-0b267cba) · `src/New/UpperBound/Objects/LiftChains.lean`
-- [`IsJointlyInvariant.sum_chain_eq_sum_kernelProduct`](../../../../New/UpperBound/Objects/LiftChains.lean/13-IsJointlyInvariant.sum_chain_eq_sum_kernelProduct.md#frag-1fe39064) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`compUpTo_liftInPairs_tmul`](17-compUpTo_liftInPairs_tmul.md#frag-88f62dbe)
+- [`ofPairs`](18-ofPairs.md#frag-d4d74d87)
+- [`lift_ofPairs`](19-lift_ofPairs.md#frag-caf595c1)
+- [`map_ofPairs`](20-map_ofPairs.md#frag-5d2d73a3)
+- [`isJointlyInvariant_of_plainTensor`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/19-isJointlyInvariant_of_plainTensor.md#frag-a6a604c2) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`liftInPairs_gluedDoubleLiftDatum`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/14-liftInPairs_gluedDoubleLiftDatum.md#frag-e62560e9) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`doubleLiftChain`](../../../../New/UpperBound/Objects/LiftChains.lean/06-doubleLiftChain-and-1-more.md#frag-529f7fa4) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`exists_unfoldStage_eq_algFormCoeff_of_sourceFn`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/24-exists_unfoldStage_eq_algFormCoeff_of_sourceFn.md#frag-1b60d530) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`lift_zero_apply`, `lift_succ_tmul`, `lift_pure`](09-lift_zero_apply-and-2-more.md#frag-e9e4d3c4)
 - [`lift_sub`](10-lift_sub.md#frag-2db8b9dd)
 - [`map`](11-map.md#frag-443be78f)
-- [`TensorChain.lift_kernelLift_map_omega`](../../../../New/UpperBound/Objects/LiftChains.lean/03-TensorChain.lift_kernelLift_map_omega.md#frag-883ed404) · `src/New/UpperBound/Objects/LiftChains.lean`
-- [`tensorChainLift_eq_zero_of_ramified`](../../../../New/UpperBound/Objects/CharactersAtLevel.lean/09-tensorChainLift_eq_zero_of_ramified.md#frag-8c4d7acc) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
 - [`tensorChainLift_sub_scaling_eq_zero`](../../../../New/UpperBound/Objects/CharactersAtLevel.lean/08-tensorChainLift_sub_scaling_eq_zero.md#frag-adf93fa5) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
-- [`lift_zero_apply`, `lift_pure`, `lift_succ_tmul`](09-lift_zero_apply-and-2-more.md#frag-e9e4d3c4)
-- [`IsJointlyInvariant.sum_chain_mem_nsmul`](../../../../New/UpperBound/Objects/LiftChains.lean/16-IsJointlyInvariant.sum_chain_mem_nsmul.md#frag-f4d4f334) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`tensorChainLift_eq_zero_of_ramified`](../../../../New/UpperBound/Objects/CharactersAtLevel.lean/09-tensorChainLift_eq_zero_of_ramified.md#frag-8c4d7acc) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
+- [`TensorChain.lift_kernelLift_map_omega`](../../../../New/UpperBound/Objects/LiftChains.lean/03-TensorChain.lift_kernelLift_map_omega.md#frag-883ed404) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`TensorChain.lift_algFormRep_of_map_eq`](../../../../New/UpperBound/Objects/LiftChains.lean/04-TensorChain.lift_algFormRep_of_map_eq.md#frag-fe4a3e4e) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`exists_linearMap_chain_eq_apply_pure`](../../../../New/UpperBound/Objects/LiftChains.lean/07-exists_linearMap_chain_eq_apply_pure.md#frag-0b267cba) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`IsJointlyInvariant.sum_chain_eq_sum_kernelProduct`](../../../../New/UpperBound/Objects/LiftChains.lean/13-IsJointlyInvariant.sum_chain_eq_sum_kernelProduct.md#frag-1fe39064) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`IsJointlyInvariant.sum_chain_mem_nsmul`](../../../../New/UpperBound/Objects/LiftChains.lean/16-IsJointlyInvariant.sum_chain_mem_nsmul.md#frag-f4d4f334) · `src/New/UpperBound/Objects/LiftChains.lean`
 <!-- /frag:links -->
 
 <a id="frag-861422f2"></a>

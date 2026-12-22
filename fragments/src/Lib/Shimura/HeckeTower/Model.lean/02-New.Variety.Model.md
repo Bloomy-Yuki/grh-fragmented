@@ -56,22 +56,22 @@ content_hash: 048835b89675
 - [`CongruenceRelation`](../../../Cohomology/Etale/Basic.lean/48-CongruenceRelation.md#frag-e1de53ea) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
+- [`New.Variety.Model.isNullHecke_mul_of_kills_weight`](../../Eigenspace.lean/08-New.Variety.Model.isNullHecke_mul_of_kills_weight.md#frag-d79f3e91) · `src/Lib/Shimura/Eigenspace.lean`
+- [`New.Variety.Model.jumpsRelAt_of_isEigenQuotient`](../../Eigenspace.lean/09-New.Variety.Model.jumpsRelAt_of_isEigenQuotient.md#frag-66391d68) · `src/Lib/Shimura/Eigenspace.lean`
+- [`New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient`](../../Eigenspace.lean/10-New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient.md#frag-6e1fadda) · `src/Lib/Shimura/Eigenspace.lean`
+- [`New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient`](../../Eigenspace.lean/11-New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient.md#frag-6308ece5) · `src/Lib/Shimura/Eigenspace.lean`
 - [`New.Variety.Model.exists_galois_rep`](../../Eigenspace.lean/12-New.Variety.Model.exists_galois_rep.md#frag-060a722a) · `src/Lib/Shimura/Eigenspace.lean`
 - [`Model.legPullback`](26-Model.legPullback.md#frag-3fe98c54)
-- [`New.Variety.exists_model`](../../IntegralModel/TowerExistence.lean/13-New.Variety.exists_model.md#frag-4a348aab) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient`](../../Eigenspace.lean/11-New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient.md#frag-6308ece5) · `src/Lib/Shimura/Eigenspace.lean`
-- [`New.Variety.Model.jumpsRelAt_of_isEigenQuotient`](../../Eigenspace.lean/09-New.Variety.Model.jumpsRelAt_of_isEigenQuotient.md#frag-66391d68) · `src/Lib/Shimura/Eigenspace.lean`
-- [`code`](../../Transfer/Lefschetz.lean/01-imports.md#frag-684539e2) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient`](../../Eigenspace.lean/10-New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient.md#frag-6e1fadda) · `src/Lib/Shimura/Eigenspace.lean`
 - [`Model.eventually_cosetSum_mul_prod_of_legPullback_comp`](28-Model.eventually_cosetSum_mul_prod_of_legPullback_comp.md#frag-d5d4f05a)
-- [`New.Variety.Model.isNullHecke_mul_of_kills_weight`](../../Eigenspace.lean/08-New.Variety.Model.isNullHecke_mul_of_kills_weight.md#frag-d79f3e91) · `src/Lib/Shimura/Eigenspace.lean`
+- [`New.Variety.exists_model`](../../IntegralModel/TowerExistence.lean/13-New.Variety.exists_model.md#frag-4a348aab) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [commands](../../Transfer/Lefschetz.lean/01-imports.md#frag-684539e2) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 <!-- /frag:links -->
 
 <a id="frag-fbf5c99a"></a>
 ## 1 · `New.Variety.Model` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=18721b3d5faa noted=18721b3d5faa -->

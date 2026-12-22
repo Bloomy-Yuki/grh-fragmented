@@ -40,8 +40,8 @@ content_hash: 35961489aedb
 
 **Used by:**
 - [`finiteImage_resolutionVectors_mem`](09-finiteImage_resolutionVectors_mem.md#frag-31c6699c)
-- [`exists_isVacuumExpansion`](18-exists_isVacuumExpansion.md#frag-770edfdc)
 - [`exists_intVacuum_eq_sum_of_isThetaFunction`](17-exists_intVacuum_eq_sum_of_isThetaFunction.md#frag-9563f0cf)
+- [`exists_isVacuumExpansion`](18-exists_isVacuumExpansion.md#frag-770edfdc)
 - [`exists_jetSeries_map_eq_thetaProd_pow_mul`](22-exists_jetSeries_map_eq_thetaProd_pow_mul.md#frag-a6d8596f)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 35961489aedb
 ## 1 · `ne_zero_of_prime_coprime` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bbdf52820e1f noted=bbdf52820e1f -->

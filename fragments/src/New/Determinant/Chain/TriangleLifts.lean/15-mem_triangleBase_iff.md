@@ -40,15 +40,15 @@ content_hash: b079a31f5f83
 - [`triangleBase`, `triangleBaseLevel`](14-triangleBaseLevel-and-1-more.md#frag-9cbc89f7)
 
 **Used by:**
-- [`mem_triangleBase_of_inner_eq_inner_triangleFirstLift`](24-mem_triangleBase_of_inner_eq_inner_triangleFirstLift.md#frag-4c3da045)
 - [`triangleRep_triangleNegEquiv_of_mem_triangleBaseLevel`](18-triangleBaseLevel_le_stdLevel-and-2-more.md#frag-f3f8a03b)
+- [`mem_triangleBase_of_inner_eq_inner_triangleFirstLift`](24-mem_triangleBase_of_inner_eq_inner_triangleFirstLift.md#frag-4c3da045)
 <!-- /frag:links -->
 
 <a id="frag-e9acaa4d"></a>
 ## 1 · `mem_triangleBase_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=85707b4f5642 noted=85707b4f5642 -->

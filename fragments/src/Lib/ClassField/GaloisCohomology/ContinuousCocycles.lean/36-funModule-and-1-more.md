@@ -40,15 +40,15 @@ content_hash: abf8153c5dae
 - [`Hom`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190)
 
 **Used by:**
-- [`shapiroH2`, `shapiroZ1`](../ShapiroCorestriction.lean/06-shapiroZ1-and-2-more.md#frag-162331cf) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 - [`sum`](37-sum.md#frag-2b420b8d)
-- [`shapiro_H0`](../ShapiroCorestriction.lean/08-shapiro_H0.md#frag-3558660b) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
-- [`shapiro_H1`](../ShapiroCorestriction.lean/09-shapiro_H1.md#frag-5f937ad6) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
-- [`mapH2_sum_eq_index_smul`](../ShapiroCorestriction.lean/12-mapH2_sum_eq_index_smul.md#frag-747668db) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 - [`funModule_apply_one`](../ShapiroCorestriction.lean/05-funModule_apply_one.md#frag-7520b901) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
-- [`DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le`](../../LocalDuality/DualityInequality.lean/03-DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le.md#frag-79971350) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`HoldsCorestrictions`](../ShapiroCorestriction.lean/17-HoldsCorestrictions.md#frag-a00f36c5) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`shapiroZ1`, `shapiroH2`](../ShapiroCorestriction.lean/06-shapiroZ1-and-2-more.md#frag-1aaf7035) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`shapiro_H0`](../ShapiroCorestriction.lean/08-shapiro_H0.md#frag-a8f3e101) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`shapiro_H1`](../ShapiroCorestriction.lean/09-shapiro_H1.md#frag-69db1363) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`mapH2_sum_eq_index_smul`](../ShapiroCorestriction.lean/12-mapH2_sum_eq_index_smul.md#frag-747668db) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 - [`cyclicClass_corestrictH0`](../ShapiroCorestriction.lean/13-cyclicClass_corestrictH0.md#frag-fdb54f19) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`HoldsCorestrictions`](../ShapiroCorestriction.lean/17-HoldsCorestrictions.md#frag-a00f36c5) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le`](../../LocalDuality/DualityInequality.lean/03-DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le.md#frag-79971350) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 <!-- /frag:links -->
 
 <a id="frag-a18df1c0"></a>

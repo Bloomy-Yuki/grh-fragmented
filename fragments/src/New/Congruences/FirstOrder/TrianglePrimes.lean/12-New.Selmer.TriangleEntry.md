@@ -44,20 +44,20 @@ content_hash: 0d4ef4ad1570
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
+- [`New.Selmer.TriangleEntry.MayFollow`](13-New.Selmer.TriangleEntry.MayFollow.md#frag-d6d1e23a)
 - [`New.Selmer.TriangleEntry.exists_mayFollow`](15-New.Selmer.TriangleEntry.exists_mayFollow.md#frag-0144b6a3)
+- [`New.Selmer.TriangleEntry.nonempty`](16-New.Selmer.TriangleEntry.nonempty.md#frag-706a562b)
 - [`New.Selmer.TriangleEntry.exists_forall_mayFollow`](17-New.Selmer.TriangleEntry.exists_forall_mayFollow.md#frag-1bae7a61)
 - [`New.Selmer.TriangleEntry.primeBelowPlus_injective_of_mayFollow`](18-New.Selmer.TriangleEntry.primeBelowPlus_injective_of_mayFoll.md#frag-38cc72de)
-- [`New.Selmer.TriangleEntry.nonempty`](16-New.Selmer.TriangleEntry.nonempty.md#frag-706a562b)
-- [`New.Selmer.TriangleEntry.nsmul_tameGenerator_eq_zero_of_mayFollow`](20-New.Selmer.TriangleEntry.nsmul_tameGenerator_eq_zero_of_mayF.md#frag-893a5e46)
-- [`New.Selmer.TriangleEntry.MayFollow`](13-New.Selmer.TriangleEntry.MayFollow.md#frag-d6d1e23a)
 - [`New.Selmer.TriangleEntry.isTameGeneratorFamily`](19-New.Selmer.TriangleEntry.isTameGeneratorFamily.md#frag-fdd410e1)
+- [`New.Selmer.TriangleEntry.nsmul_tameGenerator_eq_zero_of_mayFollow`](20-New.Selmer.TriangleEntry.nsmul_tameGenerator_eq_zero_of_mayF.md#frag-893a5e46)
 <!-- /frag:links -->
 
 <a id="frag-ce155f9e"></a>
 ## 1 · `New.Selmer.TriangleEntry` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9a383eb7e5ba noted=9a383eb7e5ba -->

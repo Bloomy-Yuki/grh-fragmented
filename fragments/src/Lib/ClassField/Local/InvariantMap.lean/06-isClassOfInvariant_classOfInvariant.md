@@ -44,18 +44,18 @@ content_hash: 530d97bfc77c
 
 **Used by:**
 - [`New.IsLocalArtin.exists_frob_of_isUniformiser`](../ArtinMap.lean/08-New.IsLocalArtin.exists_frob_of_isUniformiser.md#frag-04589913) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`Cohomology.char_eq_zero_of_cyclicClass_eq_zero`](../../LocalDuality/DualityInequality.lean/02-Cohomology.char_eq_zero_of_cyclicClass_eq_zero.md#frag-517bc0a7) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`pairMapH2_classOfInvariant_of_ordRat_eq`](07-pairMapH2_classOfInvariant_of_ordRat_eq.md#frag-51eccb9b)
-- [`DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le`](../../LocalDuality/DualityInequality.lean/03-DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le.md#frag-79971350) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`classOfInvariant_bijective`](11-classOfInvariant_bijective.md#frag-81c2d9f7)
 - [`valuation_smul_div_sub_lt_one`](../ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-f1528acf) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`pairMapH2_classOfInvariant_of_ordRat_eq`](07-pairMapH2_classOfInvariant_of_ordRat_eq.md#frag-51eccb9b)
+- [`classOfInvariant_bijective`](11-classOfInvariant_bijective.md#frag-81c2d9f7)
+- [`Cohomology.char_eq_zero_of_cyclicClass_eq_zero`](../../LocalDuality/DualityInequality.lean/02-Cohomology.char_eq_zero_of_cyclicClass_eq_zero.md#frag-517bc0a7) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le`](../../LocalDuality/DualityInequality.lean/03-DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le.md#frag-79971350) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 <!-- /frag:links -->
 
 <a id="frag-a70f2b84"></a>
 ## 1 · `isClassOfInvariant_classOfInvariant` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=33518da372bf noted=33518da372bf -->

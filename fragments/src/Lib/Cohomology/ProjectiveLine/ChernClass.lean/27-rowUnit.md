@@ -41,20 +41,20 @@ content_hash: 779a99d26f44
 - [`exists_unit_smul_unimodularRow`](25-exists_unit_smul_unimodularRow.md#frag-14f59c3e)
 
 **Used by:**
-- [`add_rowUnit_eq`](30-add_rowUnit_eq.md#frag-2e8d72f7)
-- [`exists_etaClass_supported_diagonal`](49-exists_etaClass_supported_diagonal.md#frag-2f850d63)
-- [`cocycle`](36-cocycle.md#frag-3f90edcb)
-- [`isUnit_fst_unimodularRow_map`](34-isUnit_fst_unimodularRow_map.md#frag-795afd6b)
-- [`pullbackAlong_etaClass_eq_zero_of_isUnit`](48-pullbackAlong_etaClass_eq_zero_of_isUnit.md#frag-8359bdc1)
-- [`map_rowDet`](38-map_rowDet.md#frag-b5eb7037)
 - [`unimodularRow_map`](29-unimodularRow_map.md#frag-bc457bbc)
+- [`add_rowUnit_eq`](30-add_rowUnit_eq.md#frag-c00e14e2)
+- [`isUnit_fst_unimodularRow_map`](34-isUnit_fst_unimodularRow_map.md#frag-795afd6b)
+- [`cocycle`](36-cocycle.md#frag-3f90edcb)
+- [`map_rowDet`](38-map_rowDet.md#frag-f6f40304)
+- [`pullbackAlong_etaClass_eq_zero_of_isUnit`](48-pullbackAlong_etaClass_eq_zero_of_isUnit.md#frag-8359bdc1)
+- [`exists_etaClass_supported_diagonal`](49-exists_etaClass_supported_diagonal.md#frag-2f850d63)
 <!-- /frag:links -->
 
 <a id="frag-6598270d"></a>
 ## 1 · `rowUnit` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=93d723e3c45f noted=93d723e3c45f -->

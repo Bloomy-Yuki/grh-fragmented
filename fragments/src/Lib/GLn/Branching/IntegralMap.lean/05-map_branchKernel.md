@@ -53,7 +53,7 @@ content_hash: dfbad17f7670
 ## 1 · `map_branchKernel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6725c54a593a noted=6725c54a593a -->

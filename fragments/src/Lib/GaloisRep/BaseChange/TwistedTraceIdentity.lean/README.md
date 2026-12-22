@@ -35,7 +35,7 @@
 | 23 | [`New.IsMatchingRoots.exists_bijOn_of_ne_zero`](23-New.IsMatchingRoots.exists_bijOn_of_ne_zero.md) | lemma | 891–970 | — | — | ⬜ | *not described yet* |
 | 24 | [`New.twisted_trace_identity`](24-New.twisted_trace_identity.md) | lemma | 973–1070 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HeckeEigenforms.lean](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/README.md) · [Landherr.lean](../../../Adelic/Landherr.lean/README.md) · [GlobalRoot.lean](../GlobalRoot.lean/README.md) · [DefiniteTrace.lean](../../../Shimura/TraceFormula/DefiniteTrace.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/README.md) · [`src/Lib/Adelic/Landherr.lean`](../../../Adelic/Landherr.lean/README.md) · [`src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`](../GlobalRoot.lean/README.md) · [`src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`](../../../Shimura/TraceFormula/DefiniteTrace.lean/README.md)
 
-**Used by files:** [PrimeDegreeTransfer.lean](../PrimeDegreeTransfer.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`](../PrimeDegreeTransfer.lean/README.md)
 <!-- /frag:index -->

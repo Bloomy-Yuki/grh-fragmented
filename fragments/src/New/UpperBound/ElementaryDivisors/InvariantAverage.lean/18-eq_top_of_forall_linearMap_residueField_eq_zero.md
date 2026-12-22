@@ -46,7 +46,7 @@ content_hash: d3541896f727
 ## 1 · `eq_top_of_forall_linearMap_residueField_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b9e578c531e3 noted=b9e578c531e3 -->

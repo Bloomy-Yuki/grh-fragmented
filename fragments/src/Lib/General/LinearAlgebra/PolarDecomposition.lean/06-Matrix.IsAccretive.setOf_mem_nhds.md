@@ -39,8 +39,8 @@ content_hash: 7552864720b2
 - [`Matrix.IsAccretive`](../../Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 
 **Used by:**
-- [`New.eventually_forall_accretive_circleFactorization`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/15-New.eventually_forall_accretive_circleFactorization.md#frag-5b1911f0) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`exists_chart_exp_lowerLiePart_mul_borel`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/10-exists_chart_exp_lowerLiePart_mul_borel.md#frag-f6116091) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`New.eventually_forall_accretive_circleFactorization`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/15-New.eventually_forall_accretive_circleFactorization.md#frag-5b1911f0) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 <!-- /frag:links -->
 
 <a id="frag-c334d3df"></a>

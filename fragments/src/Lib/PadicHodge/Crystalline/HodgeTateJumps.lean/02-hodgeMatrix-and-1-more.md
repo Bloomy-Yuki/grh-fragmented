@@ -42,19 +42,19 @@ content_hash: d13a4e3355e9
 - [`cyclotomicGp`](../../PeriodRings/AxTheorem.lean/20-cyclotomicGp-and-1-more.md#frag-80758b15) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
-- [`IsChartOf.exists_mulVec_extendToBPlus_eq_smul`](../../Kisin/PeriodMatrixBasis.lean/39-IsChartOf.exists_mulVec_extendToBPlus_eq_smul.md#frag-0cc9e27e) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`exists_map_eq_pow_smul_of_hasInvariantColumns`](../../Kisin/PeriodMatrixBasis.lean/36-exists_map_eq_pow_smul_of_hasInvariantColumns.md#frag-35750575) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`exists_isHodgeFrame`](09-exists_isHodgeFrame.md#frag-5bcd8a08)
-- [`_root_.New.Period.HasInvariantColumns.jump_ne_zero`](../../Kisin/PeriodMatrixBasis.lean/33-_root_.New.Period.HasInvariantColumns.jump_ne_zero.md#frag-5ea9a2d6) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`IsHodgeFrame`](04-IsHodgeFrame.md#frag-653a6a85)
-- [`New.Period.map_mulVec_apply_eq_smul_of_isHodgeFrame`](../../Limit/TraceLimit.lean/05-New.Period.map_mulVec_apply_eq_smul_of_isHodgeFrame.md#frag-7e2c3751) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`isHodgeTateFrame_of_hodgeMatrix`](05-isHodgeTateFrame_of_hodgeMatrix.md#frag-8d20cb00)
-- [`hodgeMatrix_mul_map_updateCol`](08-hodgeMatrix_mul_map_updateCol.md#frag-975a16f6)
-- [`exists_eq_hodgeMatrix`](06-exists_eq_hodgeMatrix.md#frag-be3f6d9a)
 - [`IsPotentiallyCrystalline.exists_hodge_basis`](../../BlochKato.lean/06-IsPotentiallyCrystalline.exists_hodge_basis.md#frag-c3e83966) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`IsHodgeFrame`](04-IsHodgeFrame.md#frag-653a6a85)
+- [`isHodgeTateFrame_of_hodgeMatrix`](05-isHodgeTateFrame_of_hodgeMatrix.md#frag-8d20cb00)
+- [`exists_eq_hodgeMatrix`](06-exists_eq_hodgeMatrix.md#frag-be3f6d9a)
+- [`hodgeMatrix_mul_map_updateCol`](08-hodgeMatrix_mul_map_updateCol.md#frag-975a16f6)
+- [`exists_isHodgeFrame`](09-exists_isHodgeFrame.md#frag-5bcd8a08)
 - [`_root_.New.Period.HasInvariantColumns.exists_hodge_frame`](../../Kisin/PeriodMatrixBasis.lean/32-_root_.New.Period.HasInvariantColumns.exists_hodge_frame.md#frag-cd499dbc) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`apply_mem_hodgeFil_of_forall_formsOfType`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/06-apply_mem_hodgeFil_of_forall_formsOfType.md#frag-ce9ee5c5) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`_root_.New.Period.HasInvariantColumns.jump_ne_zero`](../../Kisin/PeriodMatrixBasis.lean/33-_root_.New.Period.HasInvariantColumns.jump_ne_zero.md#frag-5ea9a2d6) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`_root_.New.Period.mem_hodgeFil_of_mul_eq_hodgeMatrix`](../../Kisin/PeriodMatrixBasis.lean/34-_root_.New.Period.mem_hodgeFil_of_mul_eq_hodgeMatrix.md#frag-e4495dc6) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`exists_map_eq_pow_smul_of_hasInvariantColumns`](../../Kisin/PeriodMatrixBasis.lean/36-exists_map_eq_pow_smul_of_hasInvariantColumns.md#frag-35750575) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`IsChartOf.exists_mulVec_extendToBPlus_eq_smul`](../../Kisin/PeriodMatrixBasis.lean/39-IsChartOf.exists_mulVec_extendToBPlus_eq_smul.md#frag-0cc9e27e) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`New.Period.map_mulVec_apply_eq_smul_of_isHodgeFrame`](../../Limit/TraceLimit.lean/05-New.Period.map_mulVec_apply_eq_smul_of_isHodgeFrame.md#frag-7e2c3751) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`apply_mem_hodgeFil_of_forall_formsOfType`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/06-apply_mem_hodgeFil_of_forall_formsOfType.md#frag-ce9ee5c5) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`IsHodgeTateFrame.mulVec_twist`](03-IsHodgeTateFrame.mulVec_twist.md#frag-007105d9)
 - [`inv_mul_apply_of_isHodgeTateFrame`](10-inv_mul_apply_of_isHodgeTateFrame.md#frag-3ec47f31)
 - [`IsPotentiallyCrystalline.exists_isHodgeTateFrame`](13-IsPotentiallyCrystalline.exists_isHodgeTateFrame.md#frag-8ff0385f)

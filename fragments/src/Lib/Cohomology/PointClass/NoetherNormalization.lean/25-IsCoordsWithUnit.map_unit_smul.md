@@ -49,7 +49,7 @@ content_hash: 7da5d5672523
 ## 1 · `IsCoordsWithUnit.map_unit_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=51c1cd5dec57 noted=51c1cd5dec57 -->

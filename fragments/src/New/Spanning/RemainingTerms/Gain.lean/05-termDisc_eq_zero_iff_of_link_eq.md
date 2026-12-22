@@ -47,8 +47,8 @@ content_hash: 6456995417f7
 - [`HasCellRank.finrank_linkedX₀_add_sub`](../../Unfolding/TermStructure.lean/32-HasCellRank.finrank_linkedX0_add_sub.md#frag-2638bc86) · `src/New/Spanning/Unfolding/TermStructure.lean`
 
 **Used by:**
-- [`sum_termSize_mul_not_inSameLinkClass_le`](../Sum.lean/14-sum_termSize_mul_not_inSameLinkClass_le.md#frag-0311410f) · `src/New/Spanning/RemainingTerms/Sum.lean`
 - [`torsionIndex_mul_discriminant_commonPart_le`](18-torsionIndex_mul_discriminant_commonPart_le.md#frag-a537ad11)
+- [`sum_termSize_mul_not_inSameLinkClass_le`](../Sum.lean/14-sum_termSize_mul_not_inSameLinkClass_le.md#frag-0311410f) · `src/New/Spanning/RemainingTerms/Sum.lean`
 <!-- /frag:links -->
 
 <a id="frag-1eed545f"></a>

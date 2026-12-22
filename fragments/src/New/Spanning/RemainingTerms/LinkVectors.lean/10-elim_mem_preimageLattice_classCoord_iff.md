@@ -55,7 +55,7 @@ content_hash: 8305acfcfd7f
 ## 1 · `elim_mem_preimageLattice_classCoord_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=767cdf3bda29 noted=767cdf3bda29 -->

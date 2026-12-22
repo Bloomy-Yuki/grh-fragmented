@@ -40,16 +40,16 @@ content_hash: ba1fd1e18df4
 - [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`New.Variety.exists_twistedWeylRep_scalar`](19-New.Variety.exists_twistedWeylRep_scalar.md#frag-02135556)
 - [`New.Variety.twistedWeylMatrix`](17-New.Variety.twistedWeylMatrix-and-1-more.md#frag-3c8d604a)
 - [`New.Variety.weightRep_entryConj_eq_twistedWeylRep`](18-New.Variety.weightRep_entryConj_eq_twistedWeylRep.md#frag-b569be18)
+- [`New.Variety.exists_twistedWeylRep_scalar`](19-New.Variety.exists_twistedWeylRep_scalar.md#frag-02135556)
 <!-- /frag:links -->
 
 <a id="frag-d2abae02"></a>
 ## 1 · `New.Variety.extendedEmbedding` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=167f3716a489 noted=167f3716a489 -->

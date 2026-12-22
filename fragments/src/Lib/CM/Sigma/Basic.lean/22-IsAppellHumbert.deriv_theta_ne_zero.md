@@ -42,16 +42,16 @@ content_hash: 8b775a5c28aa
 - [`theta_eq_zero_of_mem_lattice`](16-theta_eq_zero_of_mem_lattice.md#frag-137c0845)
 
 **Used by:**
-- [`deriv_sigma_ne_zero`](30-sigma_mem_thetaSpace-and-9-more.md#frag-2dc4f630)
-- [`exists_odd_mem_thetaSpace_deriv_eq_one`](28-exists_odd_mem_thetaSpace_deriv_eq_one.md#frag-7854b104)
 - [`IsAppellHumbert.thetaSpace_two_eq_span`](23-IsAppellHumbert.thetaSpace_two_eq_span.md#frag-a04d92c8)
+- [`exists_odd_mem_thetaSpace_deriv_eq_one`](28-exists_odd_mem_thetaSpace_deriv_eq_one.md#frag-7854b104)
+- [`deriv_sigma_ne_zero`](30-sigma_mem_thetaSpace-and-9-more.md#frag-2dc4f630)
 <!-- /frag:links -->
 
 <a id="frag-d99ec991"></a>
 ## 1 · `IsAppellHumbert.deriv_theta_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5089682f97bb noted=5089682f97bb -->

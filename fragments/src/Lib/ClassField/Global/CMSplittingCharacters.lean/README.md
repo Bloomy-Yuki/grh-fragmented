@@ -51,7 +51,7 @@
 | 39 | [`IsFromU1.eq_one_of_mem_decompGroup`](39-IsFromU1.eq_one_of_mem_decompGroup.md) | lemma | 933–963 | — | — | ⬜ | *not described yet* |
 | 40 | [`IsFromU1.eq_one_of_mem_inertiaAbove`](40-IsFromU1.eq_one_of_mem_inertiaAbove.md) | lemma | 966–991 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [NormTheorems.lean](../NormTheorems.lean/README.md) · [SelmerModules.lean](../../../GaloisRep/Main/SelmerModules.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Global/NormTheorems.lean`](../NormTheorems.lean/README.md) · [`src/Lib/GaloisRep/Main/SelmerModules.lean`](../../../GaloisRep/Main/SelmerModules.lean/README.md)
 
-**Used by files:** [Landherr.lean](../../../Adelic/Landherr.lean/README.md) · [ChangingSigns.lean](../../../Adelic/TraceFormula/ChangingSigns.lean/README.md) · [TameSelmerCocycles.lean](../../GaloisCohomology/TameSelmerCocycles.lean/README.md) · [Grunwald.lean](../../Grunwald.lean/README.md) · [GlobalRoot.lean](../../../GaloisRep/BaseChange/GlobalRoot.lean/README.md) · [AuxiliaryPrimes.lean](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/README.md) · [WeilData.lean](../../../../New/Derivatives/Field/WeilData.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Landherr.lean`](../../../Adelic/Landherr.lean/README.md) · [`src/Lib/Adelic/TraceFormula/ChangingSigns.lean`](../../../Adelic/TraceFormula/ChangingSigns.lean/README.md) · [`src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`](../../GaloisCohomology/TameSelmerCocycles.lean/README.md) · [`src/Lib/ClassField/Grunwald.lean`](../../Grunwald.lean/README.md) · [`src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`](../../../GaloisRep/BaseChange/GlobalRoot.lean/README.md) · [`src/New/Congruences/Selmer/AuxiliaryPrimes.lean`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/README.md) · [`src/New/Derivatives/Field/WeilData.lean`](../../../../New/Derivatives/Field/WeilData.lean/README.md)
 <!-- /frag:index -->

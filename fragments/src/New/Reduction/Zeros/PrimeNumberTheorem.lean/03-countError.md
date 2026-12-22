@@ -43,8 +43,8 @@ $$\mathcal{E}_q(t)=\sum_{n\le t}\lambda(n)-\frac{t}{\varphi(q)} .$$
 **Used by:**
 - [`abs_countError_le`](04-abs_countError_le.md#frag-3cf3251d)
 - [`intervalIntegrable_countError_div_sq`](05-intervalIntegrable_countError_div_sq.md#frag-634ca41c)
-- [`abs_primeRemainder_sub_le`](07-abs_primeRemainder_sub_le.md#frag-7b63654d)
 - [`primeRemainder_eq_integral_countError_sub`](06-primeRemainder_eq_integral_countError_sub.md#frag-82434a15)
+- [`abs_primeRemainder_sub_le`](07-abs_primeRemainder_sub_le.md#frag-7b63654d)
 <!-- /frag:links -->
 
 <a id="frag-d4a3d93a"></a>

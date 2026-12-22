@@ -51,7 +51,7 @@ content_hash: 2afaf9ea2c8c
 ## 1 · `modelInner_heisenbergOp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3dbba507b164 noted=3dbba507b164 -->

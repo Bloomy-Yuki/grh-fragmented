@@ -39,9 +39,9 @@ content_hash: 7228aa1679bb
 - [`setIntegral_add_left_eq_self_of_mem`](03-setIntegral_add_left_eq_self_of_mem.md#frag-d802b39e)
 
 **Used by:**
-- [`_root_.New.Space.mem_range_schrodingerCombination`](../../../Weil/MixedModel/SchwartzBruhat.lean/26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-325198f3) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`exists_gauss_sum_finProjAction`](../../../Weil/Construction/FiniteCocycle.lean/08-exists_gauss_sum_finProjAction.md#frag-7cc735f4) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 - [`omega_vacElem_sum`](../../../Weil/Construction/VacuumProjections.lean/44-omega_vacElem_sum.md#frag-cffe96d8) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`_root_.New.Space.mem_range_schrodingerCombination`](../../../Weil/MixedModel/SchwartzBruhat.lean/26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-325198f3) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 <!-- /frag:links -->
 
 <a id="frag-83c632f2"></a>

@@ -43,10 +43,10 @@ content_hash: 07d9b8fe3e43
 
 **Used by:**
 - [`exists_comap_intQpBar_eq`](17-exists_comap_intQpBar_eq.md#frag-154da835)
-- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`GaloisRep.PolyKillsAt.of_mul_frob_pow`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/04-GaloisRep.PolyKillsAt.of_mul_frob_pow.md#frag-475e9fe7) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`exists_place_above`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/19-exists_place_above.md#frag-7b1ec572) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`GaloisRep.PolyKillsAt.of_mul_frob_pow`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/04-GaloisRep.PolyKillsAt.of_mul_frob_pow.md#frag-475e9fe7) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`exists_isUnit_cyclotomicChar_pow_sub_one`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/02-exists_isUnit_cyclotomicChar_pow_sub_one.md#frag-b641933b) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`valRingBelowEquivPadicInt`](03-valRingBelowEquivPadicInt.md#frag-5852f62c)
 <!-- /frag:links -->
 

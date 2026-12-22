@@ -52,7 +52,7 @@ content_hash: 46b113a1435a
 ## 1 · `exists_isTameGeneratorFor_toGalPlus` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=23d0f54c6465 noted=23d0f54c6465 -->

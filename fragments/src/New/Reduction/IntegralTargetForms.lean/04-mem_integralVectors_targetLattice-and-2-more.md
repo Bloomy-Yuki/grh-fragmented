@@ -54,8 +54,8 @@ $$Z(\vartheta)=\det(\Theta_\vartheta^\ast \Theta_\vartheta).$$
 
 **Used by:**
 - [`normalizedPoincare_mem_integralVectors`](../ShortAndEnough.lean/18-normalizedPoincare_mem_integralVectors.md#frag-5d89f66d) · `src/New/Reduction/ShortAndEnough.lean`
-- [`star_inequality`](../MainInequality.lean/02-star_inequality.md#frag-01ce88ed) · `src/New/Reduction/MainInequality.lean`
 - [`integral_forms_long`](../../Determinant/Twist/LongForms.lean/09-integral_forms_long.md#frag-32e23b36) · `src/New/Determinant/Twist/LongForms.lean`
+- [`star_inequality`](../MainInequality.lean/02-star_inequality.md#frag-01ce88ed) · `src/New/Reduction/MainInequality.lean`
 <!-- /frag:links -->
 
 <a id="frag-3a96f134"></a>

@@ -53,7 +53,7 @@ content_hash: d96f37b6c97b
 ## 1 · `map_colLattice_finAdeleMatrix_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9846281f1761 noted=9846281f1761 -->

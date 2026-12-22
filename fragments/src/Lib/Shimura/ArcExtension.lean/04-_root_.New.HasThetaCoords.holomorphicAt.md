@@ -45,15 +45,15 @@ content_hash: 3b56a880f616
 - [`analyticAt_of_eventually_differentiableAt`](../../General/Analysis/HolomorphicIntegrals.lean/13-analyticAt_of_eventually_differentiableAt.md#frag-68d42b43) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
-- [`ThetaTori.PeriodMap.multiplier_eq_of_pullback`](../Uniformisation/TorusModel.lean/03-ThetaTori.PeriodMap.multiplier_eq_of_pullback.md#frag-901e1811) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`exists_section_of_hasThetaCoords`](20-exists_section_of_hasThetaCoords.md#frag-9b02c241)
+- [`ThetaTori.PeriodMap.multiplier_eq_of_pullback`](../Uniformisation/TorusModel.lean/03-ThetaTori.PeriodMap.multiplier_eq_of_pullback.md#frag-901e1811) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-e3bec7c0"></a>
 ## 1 · `_root_.New.HasThetaCoords.holomorphicAt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4e704f278aa6 noted=4e704f278aa6 -->

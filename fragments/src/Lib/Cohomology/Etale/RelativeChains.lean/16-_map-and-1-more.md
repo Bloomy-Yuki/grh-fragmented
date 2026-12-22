@@ -42,8 +42,8 @@ content_hash: 88e3dd79cc74
 - [`relFreeAb.hom_ext`](../Basic.lean/61-relFreeAb.hom_ext.md#frag-547820d6) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`IsPointSum.map_eq_sum_pointClass`](../../Hodge/GrothendieckSymbol.lean/48-IsPointSum.map_eq_sum_pointClass.md#frag-c829e8c8) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`New.Variety.IsPointSum.cup_pointClass`](../../Hodge/FixedPointFormula.lean/26-New.Variety.IsPointSum.cup_pointClass.md#frag-ed419692) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`IsPointSum.map_eq_sum_pointClass`](../../Hodge/GrothendieckSymbol.lean/48-IsPointSum.map_eq_sum_pointClass.md#frag-c829e8c8) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`exists_isLocalSymbol_of_charts_near_diagonal`](../../Hodge/DiagonalClass.lean/06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-50b9f275) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
 <!-- /frag:links -->
 

@@ -50,7 +50,7 @@ content_hash: eaffb4639f11
 ## 1 · `mem_translatesIn_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d3ef64c5f432 noted=d3ef64c5f432 -->

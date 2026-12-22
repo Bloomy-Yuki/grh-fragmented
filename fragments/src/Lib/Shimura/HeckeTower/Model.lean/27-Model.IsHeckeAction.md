@@ -46,15 +46,15 @@ content_hash: bda236f0c0c2
 - [`tauHecke`](23-tauHecke.md#frag-400edc6f)
 
 **Used by:**
-- [`Model.exists_isHeckeAction`](29-Model.exists_isHeckeAction.md#frag-5235db44)
 - [`New.Variety.Model.jumpsRelAt_of_isEigenQuotient`](../../Eigenspace.lean/09-New.Variety.Model.jumpsRelAt_of_isEigenQuotient.md#frag-66391d68) · `src/Lib/Shimura/Eigenspace.lean`
+- [`Model.exists_isHeckeAction`](29-Model.exists_isHeckeAction.md#frag-5235db44)
 <!-- /frag:links -->
 
 <a id="frag-f365ee14"></a>
 ## 1 · `Model.IsHeckeAction` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dc1d39b6140c noted=dc1d39b6140c -->

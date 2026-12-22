@@ -41,33 +41,33 @@ content_hash: 3d7837eaa3e3
 - [`continuous_v`](15-v_algebraMap_eq_valuation-and-5-more.md#frag-e85ef9fa)
 
 **Used by:**
-- [`residue_eq_zero_iff_valuation_lt_one`, `residue_eq_one_iff_valuation_sub_one_lt_one`](../../../LocalGL/Iwahori/ParahoricStructure.lean/05-residue_eq_zero_iff_valuation_lt_one-and-1-more.md#frag-07e103bd) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
-- [`tendsto_pow_pow_of_residue_eq`](../../../General/NumberTheory/PadicLimitsValuation.lean/05-tendsto_pow_pow_of_residue_eq.md#frag-08d8ad34) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 - [`algebraMap_ResField_surjective`](43-algebraMap_ResField_surjective-and-1-more.md#frag-0f31ffd0)
-- [`IsTameExponent.pow_apply_charName`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/06-IsTameExponent.pow_apply_charName.md#frag-27a937e5) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
-- [`reduceGL_map_locMap`](../../../GaloisRep/BaseChange/ShintaniLift.lean/04-reduceGL_map_locMap.md#frag-361669e0) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
-- [`exists_isTameUnit`](../../../ClassField/Local/ArtinMap.lean/38-exists_isTameUnit.md#frag-546a88f7) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`IsIwahoriEigen.char_pow_q_sub_one_eq_one`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/03-IsIwahoriEigen.char_pow_q_sub_one_eq_one.md#frag-783c32b1) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`exists_isScalingAt_valuation_pow_iff`](../../../../New/UpperBound/Size/ShortColumns.lean/23-exists_isScalingAt_valuation_pow_iff.md#frag-90b4935f) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`instance : CharP (ResidueField (valRingCp p)) p`](../../../General/NumberTheory/PadicLimitsValuation.lean/03-instance-CharP-ResidueField-valRingCp-p-p.md#frag-af6d18e4) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 - [`reduceAt_eq_zero`](74-idem_of_mem-and-3-more.md#frag-b27a3e56)
-- [`exists_tameChar_invAvatar_eq`](../../../../New/Congruences/Selmer/ClassSums.lean/15-exists_tameChar_invAvatar_eq.md#frag-deb1a793) · `src/New/Congruences/Selmer/ClassSums.lean`
 - [`residueAt_eq_zero`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/14-evalPlaces_mem_O-and-2-more.md#frag-e76a9824) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`exists_isTameUnit`](../../../ClassField/Local/ArtinMap.lean/38-exists_isTameUnit.md#frag-546a88f7) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`reduceGL_map_locMap`](../../../GaloisRep/BaseChange/ShintaniLift.lean/04-reduceGL_map_locMap.md#frag-361669e0) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`IsIwahoriEigen.char_pow_q_sub_one_eq_one`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/03-IsIwahoriEigen.char_pow_q_sub_one_eq_one.md#frag-783c32b1) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`IsTameExponent.pow_apply_charName`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/06-IsTameExponent.pow_apply_charName.md#frag-27a937e5) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`instance : CharP (ResidueField (valRingCp p)) p`](../../../General/NumberTheory/PadicLimitsValuation.lean/03-instance-CharP-ResidueField-valRingCp-p-p.md#frag-af6d18e4) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
+- [`tendsto_pow_pow_of_residue_eq`](../../../General/NumberTheory/PadicLimitsValuation.lean/05-tendsto_pow_pow_of_residue_eq.md#frag-08d8ad34) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
+- [`residue_eq_zero_iff_valuation_lt_one`, `residue_eq_one_iff_valuation_sub_one_lt_one`](../../../LocalGL/Iwahori/ParahoricStructure.lean/05-residue_eq_zero_iff_valuation_lt_one-and-1-more.md#frag-07e103bd) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`New.Selmer.exists_discreteLog`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/05-New.Selmer.exists_discreteLog.md#frag-eff62ebf) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`exists_tameChar_invAvatar_eq`](../../../../New/Congruences/Selmer/ClassSums.lean/15-exists_tameChar_invAvatar_eq.md#frag-deb1a793) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`exists_isScalingAt_valuation_pow_iff`](../../../../New/UpperBound/Size/ShortColumns.lean/23-exists_isScalingAt_valuation_pow_iff.md#frag-90b4935f) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`principalLevel_le_levelOf`](../../Unitary/CongruenceLevels.lean/21-inf_trivialOn_le_levelOf-and-1-more.md#frag-ce904af5) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`eulerProd_one_eq_zeta_mul`](../../../CM/ChowlaSelberg.lean/05-eulerProd_one_eq_zeta_mul.md#frag-e0af8245) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`Modulus.charOfTamePart`](../../../ClassField/HeckeCharacter/TameModulus.lean/18-Modulus.charOfTamePart.md#frag-9ef1e76d) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`exists_isTameAtLevel_intAdeleMap`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/34-exists_isTameAtLevel_intAdeleMap.md#frag-0b56b9ab) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`exists_isBaseChangeLevel`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/35-exists_isBaseChangeLevel.md#frag-b8ff369d) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`exists_ne_one_and_frobeniusAlgEquivOfAlgebraic_apply_eq`](../../../GaloisRep/BaseChange/ShintaniLift.lean/07-exists_ne_one_and_frobeniusAlgEquivOfAlgebraic_apply_eq.md#frag-14f15a0b) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
-- [`iterateFrobenius_comp_eq_of_ker_eq`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/12-iterateFrobenius_comp_eq_of_ker_eq.md#frag-23785428) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`exists_resField_hom`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/02-exists_resField_hom.md#frag-46880c2a) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 - [`exists_isTameExponent`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/09-exists_isTameExponent.md#frag-67342b57) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
-- [`Modulus.matrix_eq_iff_map_modulusResidue_eq`](../../../General/Algebra/LevelModulus.lean/08-Modulus.matrix_eq_iff_map_modulusResidue_eq.md#frag-88010c35) · `src/Lib/General/Algebra/LevelModulus.lean`
 - [`IsTameExponent.exists_tower_of_unramified`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/10-IsTameExponent.exists_tower_of_unramified.md#frag-916e533d) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
-- [`Modulus.charOfTamePart`](../../../ClassField/HeckeCharacter/TameModulus.lean/18-Modulus.charOfTamePart.md#frag-9ef1e76d) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
-- [`Rows.modulusResidue`](../../../Weil/DualPair/KernelDecay.lean/15-Rows.modulusResidue.md#frag-aea2eee4) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`exists_isBaseChangeLevel`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/35-exists_isBaseChangeLevel.md#frag-b8ff369d) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`principalLevel_le_levelOf`](../../Unitary/CongruenceLevels.lean/21-inf_trivialOn_le_levelOf-and-1-more.md#frag-ce904af5) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
-- [`IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/09-IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le.md#frag-d164db01) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`Modulus.matrix_eq_iff_map_modulusResidue_eq`](../../../General/Algebra/LevelModulus.lean/08-Modulus.matrix_eq_iff_map_modulusResidue_eq.md#frag-88010c35) · `src/Lib/General/Algebra/LevelModulus.lean`
 - [`exists_residue_torsion_emb`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/02-exists_residue_torsion_emb.md#frag-df6a1124) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`eulerProd_one_eq_zeta_mul`](../../../CM/ChowlaSelberg.lean/05-eulerProd_one_eq_zeta_mul.md#frag-e0af8245) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`iterateFrobenius_comp_eq_of_ker_eq`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/12-iterateFrobenius_comp_eq_of_ker_eq.md#frag-23785428) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`Rows.modulusResidue`](../../../Weil/DualPair/KernelDecay.lean/15-Rows.modulusResidue.md#frag-aea2eee4) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/09-IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le.md#frag-d164db01) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`exists_int_approx`](42-exists_int_approx.md#frag-b695fe79)
 - [`isOpen_integralU1`](../../../ClassField/HeckeCharacter/Basic.lean/12-isOpen_integralU1.md#frag-ef13f211) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 <!-- /frag:links -->

@@ -53,7 +53,7 @@ content_hash: 6d4ebc692023
 ## 1 · `casimirValue_eq_casimirKValue_paramAddRho` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fa450579adb8 noted=fa450579adb8 -->

@@ -48,7 +48,7 @@ content_hash: 3a36953c68d8
 ## 1 · `exists_hasPrimeDensity` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3dd7ff18bd16 noted=3dd7ff18bd16 -->

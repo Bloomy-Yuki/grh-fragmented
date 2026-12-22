@@ -40,15 +40,15 @@ content_hash: "7564685961e7"
 - [`TimesBNat`, `TimesBNat.fst`, `TimesBNat.incl`, `TimesBNat.natWithShift`, `TimesBNat.shiftEnd`](02-TimesBNat-and-5-more.md#frag-6f34d434)
 
 **Used by:**
-- [`TimesBNat.wangPow`](07-TimesBNat.wangSub-and-1-more.md#frag-1911c777)
 - [`TimesBNat.shortExact_induced`](06-TimesBNat.shortExact_induced.md#frag-fcebdfce)
+- [`TimesBNat.wangPow`](07-TimesBNat.wangSub-and-1-more.md#frag-1911c777)
 <!-- /frag:links -->
 
 <a id="frag-a24da9b8"></a>
 ## 1 · `TimesBNat.shiftEnd_naturality` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e8264f553505 noted=e8264f553505 -->

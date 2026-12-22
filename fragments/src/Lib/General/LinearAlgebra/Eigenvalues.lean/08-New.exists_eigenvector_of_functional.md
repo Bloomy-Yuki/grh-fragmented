@@ -39,9 +39,9 @@ content_hash: c3aebf848a10
 - [`New.exists_eigenvector_of_commute`](07-New.exists_eigenvector_of_commute.md#frag-b08095ec)
 
 **Used by:**
-- [`exists_sorted_isIwahoriEigen_of_diagGL_smul`](../../../LocalGL/Iwahori/SortedExponents.lean/19-exists_sorted_isIwahoriEigen_of_diagGL_smul.md#frag-1df567ba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`IsIwahoriEigen.exists_isExponent`](../../../LocalGL/Iwahori/SortedExponents.lean/18-IsIwahoriEigen.exists_isExponent.md#frag-4af2ad51) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`New.Variety.exists_words_comb_eq_zero`](09-New.Variety.exists_words_comb_eq_zero.md#frag-9c4646b4)
+- [`IsIwahoriEigen.exists_isExponent`](../../../LocalGL/Iwahori/SortedExponents.lean/18-IsIwahoriEigen.exists_isExponent.md#frag-4af2ad51) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`exists_sorted_isIwahoriEigen_of_diagGL_smul`](../../../LocalGL/Iwahori/SortedExponents.lean/19-exists_sorted_isIwahoriEigen_of_diagGL_smul.md#frag-1df567ba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 <!-- /frag:links -->
 
 <a id="frag-2e314c80"></a>

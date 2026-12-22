@@ -50,7 +50,7 @@ content_hash: 25f3c329f4a0
 ## 1 · `instance : MulAction (Y.ratBessel × V'.ratParabolic d) (rat…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2ca18a600426 noted=2ca18a600426 -->

@@ -44,16 +44,16 @@ content_hash: f8b090da61dc
 - [`spaceChar_rankTwist`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/06-spaceChar_rankTwist.md#frag-523a6d15) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 
 **Used by:**
-- [`IsWeakChainDatum.exists_heckePolyOp_lift`](../../Divisibility/ValuationAtNonSplitPrimes.lean/20-IsWeakChainDatum.exists_heckePolyOp_lift.md#frag-95826191) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`liftLaw_liftAtN`](../../Divisibility/ValuationAtLevel.lean/11-liftLaw_liftAtN.md#frag-9cc686a5) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`lift_schrodingerOpAt_comp`](../../Divisibility/ValuationAtLevel.lean/07-lift_schrodingerOpAt_comp.md#frag-c52dcc63) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`liftLaw_liftAtN`](../../Divisibility/ValuationAtLevel.lean/11-liftLaw_liftAtN.md#frag-9cc686a5) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`IsWeakChainDatum.exists_heckePolyOp_lift`](../../Divisibility/ValuationAtNonSplitPrimes.lean/20-IsWeakChainDatum.exists_heckePolyOp_lift.md#frag-95826191) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-f66c03fd"></a>
 ## 1 · `spaceChar_rankTwist` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=de5746b873b1 noted=de5746b873b1 -->

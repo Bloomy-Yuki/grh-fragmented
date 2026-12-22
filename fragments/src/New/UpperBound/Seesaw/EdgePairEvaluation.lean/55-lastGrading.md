@@ -44,17 +44,17 @@ content_hash: a2c539cb9dec
 - [`gradedGram`](../../../../Lib/Weil/Periods/Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
-- [`exists_lowerChainUpTo_poincareAt_eq`](../SeesawIdentity.lean/21-exists_lowerChainUpTo_poincareAt_eq.md#frag-7ff744f0) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`exists_integral_eq_mul_inner_restrictToFormY`](../SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-918fb73c) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`doubleLiftEvalY`](56-doubleLiftEvalY.md#frag-a51e6227)
+- [`exists_integral_eq_mul_inner_restrictToFormY`](../SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-918fb73c) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`isInvariant_seesawDatum`](../SeesawIdentity.lean/20-isInvariant_seesawDatum.md#frag-be19b1b9) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`exists_lowerChainUpTo_poincareAt_eq`](../SeesawIdentity.lean/21-exists_lowerChainUpTo_poincareAt_eq.md#frag-7ff744f0) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-14175a38"></a>
 ## 1 · `lastGrading` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9742cfc950d1 noted=9742cfc950d1 -->

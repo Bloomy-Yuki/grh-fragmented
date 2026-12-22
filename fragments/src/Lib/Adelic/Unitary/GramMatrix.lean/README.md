@@ -20,7 +20,7 @@
 | 8 | [`G.ofMatrix`](08-G.ofMatrix.md) | def | 134–145 | — | — | ⬜ | *not described yet* |
 | 9 | [`G.adeleMatrix_ofMatrix`](09-G.adeleMatrix_ofMatrix.md) | lemma | 148–156 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PartnerAlgebra.lean](../../../General/LinearAlgebra/PartnerAlgebra.lean/README.md)
+**Uses files:** [`src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`](../../../General/LinearAlgebra/PartnerAlgebra.lean/README.md)
 
-**Used by files:** [WeakApproximation.lean](../WeakApproximation.lean/README.md) · [WeilData.lean](../../../Weil/Construction/WeilData.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Unitary/WeakApproximation.lean`](../WeakApproximation.lean/README.md) · [`src/Lib/Weil/Construction/WeilData.lean`](../../../Weil/Construction/WeilData.lean/README.md)
 <!-- /frag:index -->

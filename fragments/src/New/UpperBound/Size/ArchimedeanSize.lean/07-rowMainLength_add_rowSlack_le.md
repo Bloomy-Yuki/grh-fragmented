@@ -47,8 +47,8 @@ content_hash: 02e4e98f207d
 - [`firstRowExcess`](../../Objects/Weights.lean/07-firstRowExcess-and-1-more.md#frag-a33dc8ec) · `src/New/UpperBound/Objects/Weights.lean`
 
 **Used by:**
-- [`sum_rowSizeSum_le`](12-sum_rowSizeSum_le.md#frag-24c385de)
 - [`sqrt_weylNormSq_jetMap_le`](09-sqrt_weylNormSq_jetMap_le.md#frag-dce0a014)
+- [`sum_rowSizeSum_le`](12-sum_rowSizeSum_le.md#frag-24c385de)
 <!-- /frag:links -->
 
 <a id="frag-be715717"></a>

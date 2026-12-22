@@ -45,7 +45,7 @@ content_hash: d32ff3ed83ab
 ## 1 · `New.Rows.mul_log_sub_log_nonneg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=93bd1f5ac1de noted=93bd1f5ac1de -->

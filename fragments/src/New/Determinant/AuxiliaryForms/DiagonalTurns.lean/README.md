@@ -40,7 +40,7 @@
 | 28 | [`exists_transfersPeriods_of_turn`](28-exists_transfersPeriods_of_turn.md) | theorem | 665–687 | — | — | ⬜ | *not described yet* |
 | 29 | [`exists_transfersPeriods_first_last`](29-exists_transfersPeriods_first_last.md) | theorem | 690–718 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Turns.lean](../Turns.lean/README.md)
+**Uses files:** [`src/New/Determinant/AuxiliaryForms/Turns.lean`](../Turns.lean/README.md)
 
-**Used by files:** [SpanningForms.lean](../SpanningForms.lean/README.md)
+**Used by files:** [`src/New/Determinant/AuxiliaryForms/SpanningForms.lean`](../SpanningForms.lean/README.md)
 <!-- /frag:index -->

@@ -41,15 +41,15 @@ content_hash: ab0a66920b4e
 - [`aroots_eq_frobenius_orbit`](../../../../Lib/General/NumberTheory/FrobeniusOrbits.lean/11-aroots_eq_frobenius_orbit.md#frag-73f2c81c) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
 
 **Used by:**
-- [`IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots_and_exists_pow_eq`](07-IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots_and_exists.md#frag-6f7cc622)
 - [`IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots`](06-IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots.md#frag-9d294574)
+- [`IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots_and_exists_pow_eq`](07-IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots_and_exists.md#frag-6f7cc622)
 <!-- /frag:links -->
 
 <a id="frag-d927f9d8"></a>
 ## 1 · `IsPrimitivePolynomial.pow_geom_sum_eq_prod_aroots` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=38cd318c4f5c noted=38cd318c4f5c -->

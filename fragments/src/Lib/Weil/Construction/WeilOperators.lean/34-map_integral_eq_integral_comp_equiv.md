@@ -47,7 +47,7 @@ content_hash: 9a3bad79bc1a
 ## 1 · `map_integral_eq_integral_comp_equiv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c94af86a33d1 noted=c94af86a33d1 -->

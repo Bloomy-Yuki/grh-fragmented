@@ -55,7 +55,7 @@ content_hash: 790cc371ae78
 ## 1 · `rescale_translatedY_mem_of_mem_normPairClosure` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d9a6a6983a5c noted=d9a6a6983a5c -->

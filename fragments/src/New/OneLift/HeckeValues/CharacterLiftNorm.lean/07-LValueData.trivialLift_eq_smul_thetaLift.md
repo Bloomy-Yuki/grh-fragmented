@@ -55,10 +55,10 @@ content_hash: 986a6590a75e
 - [`integral_quotMeasure_eq_classSum`](../../../../Lib/Adelic/Reduction/DefiniteClassSums.lean/12-integral_quotMeasure_eq_classSum.md#frag-8af5fdad) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
 
 **Used by:**
-- [`LValueData.hasLiftHeckePolynomial_trivialLift`](09-LValueData.hasLiftHeckePolynomial_trivialLift.md#frag-5419e0eb)
-- [`LValueData.formAction_trivialLift`](../TwistedRatio.lean/14-LValueData.formAction_trivialLift.md#frag-972f3323) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
-- [`LValueData.inner_trivialLift_self_eq_L`](25-LValueData.inner_trivialLift_self_eq_L.md#frag-c1e0c6cd)
 - [`LValueData.lift_fockDatum_const_one`](08-LValueData.lift_fockDatum_const_one.md#frag-fbb29b0b)
+- [`LValueData.hasLiftHeckePolynomial_trivialLift`](09-LValueData.hasLiftHeckePolynomial_trivialLift.md#frag-5419e0eb)
+- [`LValueData.inner_trivialLift_self_eq_L`](25-LValueData.inner_trivialLift_self_eq_L.md#frag-c1e0c6cd)
+- [`LValueData.formAction_trivialLift`](../TwistedRatio.lean/14-LValueData.formAction_trivialLift.md#frag-972f3323) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 <!-- /frag:links -->
 
 <a id="frag-fc09f81f"></a>

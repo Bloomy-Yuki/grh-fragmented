@@ -39,15 +39,15 @@ content_hash: 33ade2ed1951
 - [`CMBase`](../../Uniformisation/AdelicFrames.lean/02-CMBase.md#frag-92afa7d9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`New.HasQuadSubfield`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-90479670) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`New.Variety.Model`](../../HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a) · `src/Lib/Shimura/HeckeTower/Model.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/General/Combinatorics.lean`](../../../General/Combinatorics.lean/README.md)
+- [`src/Lib/Shimura/Transfer/MarkedPairs.lean`](../MarkedPairs.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-c43e3632"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4b5d3bfdfe91 noted=4b5d3bfdfe91 -->
@@ -60,10 +60,7 @@ import Lib.Shimura.Transfer.MarkedPairs
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-684539e2"></a>

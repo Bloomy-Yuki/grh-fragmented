@@ -38,7 +38,7 @@
 | 26 | [`New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup`](26-New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup.md) | lemma | 867–907 | — | — | ⬜ | *not described yet* |
 | 27 | [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md) | lemma | 910–998 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FixedPointFormula.lean](../../Hodge/FixedPointFormula.lean/README.md) · [ProjectiveSpace.lean](../ProjectiveSpace.lean/README.md) · [TiltedLineFormula.lean](../../ProjectiveLine/TiltedLineFormula.lean/README.md) · [Map.lean](../../../PadicComparison/HodgeTate/Map.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Hodge/FixedPointFormula.lean`](../../Hodge/FixedPointFormula.lean/README.md) · [`src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`](../ProjectiveSpace.lean/README.md) · [`src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`](../../ProjectiveLine/TiltedLineFormula.lean/README.md) · [`src/Lib/PadicComparison/HodgeTate/Map.lean`](../../../PadicComparison/HodgeTate/Map.lean/README.md)
 
-**Used by files:** [LinearIndependence.lean](../LinearIndependence.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/PointClass/LinearIndependence.lean`](../LinearIndependence.lean/README.md)
 <!-- /frag:index -->

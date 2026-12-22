@@ -39,8 +39,8 @@ content_hash: 5e203f5c0fb1
 - [`rootPowHom`](21-rootPowHom.md#frag-c5f5f7bf)
 
 **Used by:**
-- [`exists_isTameGeneratorFor`](../../GreenbergWiles/SelmerLevels.lean/03-exists_isTameGeneratorFor.md#frag-70e51321) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`dvd_natCard_ker_powMonoidHom_of_cyclotomicCharMod_eq_one`](../../Global/ExistenceTheorem.lean/22-dvd_natCard_ker_powMonoidHom_of_cyclotomicCharMod_eq_one.md#frag-dfbf6d1f) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`exists_isTameGeneratorFor`](../../GreenbergWiles/SelmerLevels.lean/03-exists_isTameGeneratorFor.md#frag-70e51321) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`IsTameGeneratorFor.exists_apply_eq_nsmul`](../../GreenbergWiles/SplitPrimeReciprocity.lean/13-IsTameGeneratorFor.exists_apply_eq_nsmul.md#frag-fe2e68fc) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 <!-- /frag:links -->
 
@@ -48,7 +48,7 @@ content_hash: 5e203f5c0fb1
 ## 1 · `isPrimitiveRoot_rootPowHom_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cb65070b7532 noted=cb65070b7532 -->

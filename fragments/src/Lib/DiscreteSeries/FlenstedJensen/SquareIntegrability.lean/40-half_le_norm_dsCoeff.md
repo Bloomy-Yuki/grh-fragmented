@@ -41,8 +41,8 @@ content_hash: e1296ea38247
 - [`norm_dsCoeff_sub_le`](39-norm_dsCoeff_sub_le.md#frag-b7b62748)
 
 **Used by:**
-- [`IsLaplaceDatum.one_div_four_le_norm_laplaceIntegrand`](../../../../New/Appendix/DiscreteSeries/Periods.lean/12-IsLaplaceDatum.one_div_four_le_norm_laplaceIntegrand.md#frag-457b6920) · `src/New/Appendix/DiscreteSeries/Periods.lean`
 - [`measure_ball_le_integral_dsCoeff`](41-measure_ball_le_integral_dsCoeff.md#frag-6d53f95a)
+- [`IsLaplaceDatum.one_div_four_le_norm_laplaceIntegrand`](../../../../New/Appendix/DiscreteSeries/Periods.lean/12-IsLaplaceDatum.one_div_four_le_norm_laplaceIntegrand.md#frag-457b6920) · `src/New/Appendix/DiscreteSeries/Periods.lean`
 <!-- /frag:links -->
 
 <a id="frag-8b70b2a5"></a>

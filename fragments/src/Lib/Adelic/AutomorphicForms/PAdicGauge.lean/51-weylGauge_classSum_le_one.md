@@ -43,6 +43,7 @@ content_hash: 77d5da17b5c5
 - [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`weylGauge_add_le_max`](50-weylGauge_add_le_max.md#frag-8e265f2a)
+- [`smul_classSum_mem`](../../Hecke/ClassSums.lean/41-smul_classSum_mem.md#frag-e46569f9) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
 - [`weylGauge_stdClassSum_stdClassSum_le_one`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/14-weylGauge_stdClassSum_stdClassSum_le_one.md#frag-857ca7ea) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
   rw [mul_comm, mul_smul, cast_smul_eq_nsmul]
   exact smul_classSum_mem S hA hf
 ```
-<sub>`frag:f1334305` · L939–947 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041), [`weylGauge_add_le_max`](50-weylGauge_add_le_max.md#frag-8e265f2a)</sub>
+<sub>`frag:f1334305` · L939–947 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041), [`weylGauge_add_le_max`](50-weylGauge_add_le_max.md#frag-8e265f2a), [`smul_classSum_mem`](../../Hecke/ClassSums.lean/41-smul_classSum_mem.md#frag-e46569f9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

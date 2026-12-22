@@ -51,7 +51,7 @@ content_hash: 698e2c1e2ea4
 ## 1 · `asAlgebraHom_tauHecke_mem_levelSpace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=df7817c42a4a noted=df7817c42a4a -->

@@ -49,7 +49,7 @@ content_hash: 1af4887df5bd
 ## 1 · `IsClassFunction.exists_block_eq_algebraMap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c4c5f95e7864 noted=c4c5f95e7864 -->

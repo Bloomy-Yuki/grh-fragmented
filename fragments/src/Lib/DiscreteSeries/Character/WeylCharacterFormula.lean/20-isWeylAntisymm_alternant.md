@@ -41,11 +41,11 @@ content_hash: 06d44afce5a6
 - [`torusEval_alternant`](14-torusEval_alternant.md#frag-a18df422)
 
 **Used by:**
-- [`neg_one_pow_mul_sum_integral_dsKernel`](../FormalDegree.lean/24-neg_one_pow_mul_sum_integral_dsKernel.md#frag-3527dbc6) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
-- [`coeff_alternant`](../MultiplicityOrbitalIntegral.lean/24-coeff_alternant-and-2-more.md#frag-61090293) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`linearCombination_rootProd_mul_apply_conj`](../MultiplicityOrbitalIntegral.lean/18-linearCombination_rootProd_mul_apply_conj.md#frag-6994f845) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`New.Orbital.exists_laurent_orbital_integral`](../MultiplicityOrbitalIntegral.lean/33-New.Orbital.exists_laurent_orbital_integral.md#frag-8f66faf5) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`isWeylAntisymm_pow_mul_alternant`](../FormalDegree.lean/19-isWeylAntisymm_pow_mul_alternant.md#frag-c7992bae) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`neg_one_pow_mul_sum_integral_dsKernel`](../FormalDegree.lean/24-neg_one_pow_mul_sum_integral_dsKernel.md#frag-3527dbc6) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`linearCombination_rootProd_mul_apply_conj`](../MultiplicityOrbitalIntegral.lean/18-linearCombination_rootProd_mul_apply_conj.md#frag-6994f845) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`coeff_alternant`](../MultiplicityOrbitalIntegral.lean/24-coeff_alternant-and-2-more.md#frag-61090293) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`New.Orbital.exists_laurent_orbital_integral`](../MultiplicityOrbitalIntegral.lean/33-New.Orbital.exists_laurent_orbital_integral.md#frag-8f66faf5) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 <!-- /frag:links -->
 
 <a id="frag-334ce1c2"></a>

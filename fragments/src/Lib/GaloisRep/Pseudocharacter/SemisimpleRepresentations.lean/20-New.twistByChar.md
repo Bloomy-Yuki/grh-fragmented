@@ -38,22 +38,22 @@ content_hash: b6a3196c48be
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsRepOfType.twist_avatar`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-1a0a9e38) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`exists_isMainSummand_of_isRepOfType`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/13-exists_isMainSummand_of_isRepOfType.md#frag-214b0de6) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`Variety.exists_twist_algHeckeChar`](../../../ClassField/Avatar/HeckeBaseChange.lean/21-Variety.exists_twist_algHeckeChar.md#frag-61a0fb7a) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
 - [`New.GaloisRep.Attached.twistByChar_of_scaleRoots_eq`](../../Main/AllRanks.lean/10-New.GaloisRep.Attached.twistByChar_of_scaleRoots_eq.md#frag-2200cac7) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../../Main/AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`New.IsTraceNondeg.twist`](21-New.IsTraceNondeg.twist.md#frag-2c40f434)
 - [`isFiniteTypeAt_and_hasJumpsAt_of_conjPlace`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/17-isFiniteTypeAt_and_hasJumpsAt_of_conjPlace.md#frag-4c6134ec) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`normalisedRep`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/32-normalisedRep-and-1-more.md#frag-4ece56e6) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`Variety.exists_twist_algHeckeChar`](../../../ClassField/Avatar/HeckeBaseChange.lean/21-Variety.exists_twist_algHeckeChar.md#frag-61a0fb7a) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`IsRepOfType.twist_avatar`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-1a0a9e38) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`IsRepOfType.isMainSummandLike_twistByChar`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/10-IsRepOfType.isMainSummandLike_twistByChar.md#frag-69019aa0) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../../Main/AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`exists_isMainSummand_of_isRepOfType`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/13-exists_isMainSummand_of_isRepOfType.md#frag-214b0de6) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`normalisedRep`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/32-normalisedRep-and-1-more.md#frag-4ece56e6) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 <!-- /frag:links -->
 
 <a id="frag-ce4104f1"></a>
 ## 1 · `New.twistByChar` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=54406149c6b5 noted=54406149c6b5 -->

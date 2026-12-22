@@ -41,10 +41,10 @@ content_hash: 23ee5ddbac92
 - [`IsAppellHumbert.exists_injective_to_dual_quotient`](15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-2a69631a)
 
 **Used by:**
-- [`IsAppellHumbert.finrank_thetaSpace_sq`](21-IsAppellHumbert.finrank_thetaSpace_sq-and-1-more.md#frag-0d7471ab)
 - [`IsAppellHumbert.finrank_thetaSpace_pos`](17-IsAppellHumbert.finrank_thetaSpace_pos.md#frag-1b57f222)
-- [`IsAppellHumbert.sum_shift_mul_shift`](../../ThetaNormality/NormalGeneration.lean/03-IsAppellHumbert.sum_shift_mul_shift.md#frag-34ac0a56) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`IsAppellHumbert.relIndex_dualLattice_eq_finrank_end`](19-IsAppellHumbert.relIndex_dualLattice_eq_finrank_end.md#frag-a8b37c77)
+- [`IsAppellHumbert.finrank_thetaSpace_sq`](21-IsAppellHumbert.finrank_thetaSpace_sq-and-1-more.md#frag-0d7471ab)
+- [`IsAppellHumbert.sum_shift_mul_shift`](../../ThetaNormality/NormalGeneration.lean/03-IsAppellHumbert.sum_shift_mul_shift.md#frag-34ac0a56) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 <!-- /frag:links -->
 
 <a id="frag-42f59861"></a>

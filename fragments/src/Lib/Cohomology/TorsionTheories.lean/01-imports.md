@@ -37,15 +37,18 @@ content_hash: 1156355f7f77
 
 **Depends on:**
 - [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Adelic/Unitary/Defs.lean`](../../Adelic/Unitary/Defs.lean/README.md)
+- [`src/Lib/Cohomology/Etale/RelativeChains.lean`](../Etale/RelativeChains.lean/README.md)
+- [`src/Lib/Cohomology/LerayHirsch.lean`](../LerayHirsch.lean/README.md)
+- [`src/Lib/General/Algebra/CohomologyBaseChange.lean`](../../General/Algebra/CohomologyBaseChange.lean/README.md)
+- [`src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`](../../PadicComparison/HodgeTate/ExtCocycles.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-8931ee96"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5da63aa6c563 noted=5da63aa6c563 -->
@@ -60,10 +63,7 @@ import Lib.PadicComparison.HodgeTate.ExtCocycles
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-c92c9a82"></a>

@@ -44,7 +44,7 @@
 | 32 | [`exists_box_existsUnique_rowCoords_mem`](32-exists_box_existsUnique_rowCoords_mem.md) | lemma | 691–774 | — | — | ⬜ | *not described yet* |
 | 33 | [`lintegral_classCutoff_eq_unipotentCovolume`](33-lintegral_classCutoff_eq_unipotentCovolume.md) | lemma | 777–806 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [UnipotentHaarMeasure.lean](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/README.md) · [Packing.lean](../Packing.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/README.md) · [`src/New/Spanning/Unfolding/Packing.lean`](../Packing.lean/README.md)
 
-**Used by files:** [AmplitudeSums.lean](../AmplitudeSums.lean/README.md)
+**Used by files:** [`src/New/Spanning/Unfolding/AmplitudeSums.lean`](../AmplitudeSums.lean/README.md)
 <!-- /frag:index -->

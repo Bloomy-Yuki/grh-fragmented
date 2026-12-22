@@ -52,7 +52,7 @@ content_hash: 206b5b572949
 ## 1 · `inv_alpha_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=42d1895b5cf1 noted=42d1895b5cf1 -->

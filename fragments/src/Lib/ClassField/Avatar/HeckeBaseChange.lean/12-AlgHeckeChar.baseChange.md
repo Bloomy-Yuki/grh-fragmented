@@ -43,17 +43,17 @@ content_hash: 5f52a41db89e
 - [`prod_norm_zpow`](11-prod_norm_zpow.md#frag-05c2f4ec)
 
 **Used by:**
-- [`New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040`](../LocalGlobalCompatibility.lean/05-New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040.md#frag-1e7446d3) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 - [`New.GaloisRep.avatar_baseChange`](../LocalGlobalCompatibility.lean/02-New.GaloisRep.avatar_baseChange.md#frag-2f13320c) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
-- [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](../../../GaloisRep/Main/SeedRepresentation.lean/21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-ad418236) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040`](../LocalGlobalCompatibility.lean/05-New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040.md#frag-1e7446d3) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 - [`New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifiedAt`](../../../GaloisRep/Main/SeedRepresentation.lean/10-New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifi.md#frag-cbd7577e) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](../../../GaloisRep/Main/SeedRepresentation.lean/21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-ad418236) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 <!-- /frag:links -->
 
 <a id="frag-17500fb2"></a>
 ## 1 · `AlgHeckeChar.baseChange` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0962be289f31 noted=0962be289f31 -->

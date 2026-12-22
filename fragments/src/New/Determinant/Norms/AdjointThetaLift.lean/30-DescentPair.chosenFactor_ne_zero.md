@@ -46,7 +46,7 @@ content_hash: d92dfc457d19
 ## 1 · `DescentPair.chosenFactor_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7ec767df67e1 noted=7ec767df67e1 -->

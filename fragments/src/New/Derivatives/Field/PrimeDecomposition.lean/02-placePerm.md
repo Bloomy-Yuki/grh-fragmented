@@ -41,26 +41,26 @@ content_hash: da7ea76a89c9
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`New.Parameters.IsJetConjugation`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/02-New.Parameters.IsJetConjugation.md#frag-1518bf43) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`New.Data.CriticalPair.exists_norm_map_inner_trivialLift_eq_mul`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/08-New.Data.CriticalPair.exists_norm_map_inner_trivialLift_eq_m.md#frag-3f6d82fe) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
-- [`map_zetaLinearSeries`](../../Vacuum/IntegralVacuum.lean/28-map_zetaLinearSeries.md#frag-4b25b3a5) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`Parameters.map_jet_eq_integral`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/22-Parameters.map_jet_eq_integral.md#frag-5ed4454f) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`New.Parameters.exists_eq_star_map_star_and_placePerm_eq`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/06-New.Parameters.exists_eq_star_map_star_and_placePerm_eq.md#frag-79dcf752) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
-- [`apply_Phi_eq_Phi_placePerm`](04-apply_Phi_eq_Phi_placePerm.md#frag-883345ac)
-- [`LValueData.map_trivialLift`](../../../OneLift/HeckeValues/CharacterLift.lean/32-LValueData.map_trivialLift.md#frag-90305ea4) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`map_apply_finVec`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/07-map_apply_finVec.md#frag-98803a61) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`New.Data.CriticalPair.exists_log_norm_map_norm_sq_trivialLift_eq_add_sum_jetSize`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/10-New.Data.CriticalPair.exists_log_norm_map_norm_sq_trivialLif.md#frag-ab4c5743) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
-- [`IsThetaProduct.isJetConjugate_of_map_taylorAtZero_eq`](../../Vacuum/IntegralVacuum.lean/30-IsThetaProduct.isJetConjugate_of_map_taylorAtZero_eq.md#frag-b3d5e14b) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`placePerm_apply`](03-placePerm_apply.md#frag-d22bc020)
-- [`Parameters.norm_jet_translate_le`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/23-Parameters.norm_jet_translate_le.md#frag-de53b7b8) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`apply_Phi_eq_Phi_placePerm`](04-apply_Phi_eq_Phi_placePerm.md#frag-883345ac)
+- [`map_zetaLinearSeries`](../../Vacuum/IntegralVacuum.lean/28-map_zetaLinearSeries.md#frag-4b25b3a5) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`IsThetaProduct.isJetConjugate_of_map_taylorAtZero_eq`](../../Vacuum/IntegralVacuum.lean/30-IsThetaProduct.isJetConjugate_of_map_taylorAtZero_eq.md#frag-b3d5e14b) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`New.Parameters.exists_eq_star_map_star_and_placePerm_eq`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/06-New.Parameters.exists_eq_star_map_star_and_placePerm_eq.md#frag-79dcf752) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`New.Data.CriticalPair.exists_norm_map_inner_trivialLift_eq_mul`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/08-New.Data.CriticalPair.exists_norm_map_inner_trivialLift_eq_m.md#frag-3f6d82fe) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`New.Data.CriticalPair.exists_log_norm_map_norm_sq_trivialLift_eq_add_sum_jetSize`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/10-New.Data.CriticalPair.exists_log_norm_map_norm_sq_trivialLif.md#frag-ab4c5743) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`LValueData.map_trivialLift`](../../../OneLift/HeckeValues/CharacterLift.lean/32-LValueData.map_trivialLift.md#frag-90305ea4) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`New.Parameters.IsJetConjugation`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/02-New.Parameters.IsJetConjugation.md#frag-1518bf43) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`New.Parameters.exists_isJetConjugation`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/04-New.Parameters.exists_isJetConjugation.md#frag-f343c5be) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`map_apply_finVec`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/07-map_apply_finVec.md#frag-98803a61) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`Parameters.map_jet_eq_integral`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/22-Parameters.map_jet_eq_integral.md#frag-5ed4454f) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`Parameters.norm_jet_translate_le`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/23-Parameters.norm_jet_translate_le.md#frag-de53b7b8) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-54f9af83"></a>
 ## 1 · `placePerm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=668e6798e76b noted=668e6798e76b -->

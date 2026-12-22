@@ -43,7 +43,7 @@
 | 31 | [`isProperOver_botLocusBaseChange`](31-isProperOver_botLocusBaseChange.md) | lemma | 1133–1160 | — | — | ⬜ | *not described yet* |
 | 32 | [`IdealFamily.isDetectedAtPoints_of_proper`](32-IdealFamily.isDetectedAtPoints_of_proper.md) | lemma | 1163–1254 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ProperFunctors.lean](../../Etale/ProperFunctors.lean/README.md) · [ChernClass.lean](../../ProjectiveLine/ChernClass.lean/README.md) · [SubringSplitting.lean](../SubringSplitting.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Etale/ProperFunctors.lean`](../../Etale/ProperFunctors.lean/README.md) · [`src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`](../../ProjectiveLine/ChernClass.lean/README.md) · [`src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`](../SubringSplitting.lean/README.md)
 
-**Used by files:** [TiltedLineFormula.lean](../../ProjectiveLine/TiltedLineFormula.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`](../../ProjectiveLine/TiltedLineFormula.lean/README.md)
 <!-- /frag:index -->

@@ -41,22 +41,22 @@ content_hash: d72f01a84f14
 - [`heckeSum_mem_heckeAlgebra`](22-heckeSum_mem_heckeAlgebra.md#frag-0339d988)
 
 **Used by:**
-- [`OccursInWeight`](../../Transfer/Lefschetz.lean/02-IsNullHecke-and-1-more.md#frag-12206cee) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`New.Variety.asAlgebraHom_prod_map_tauHecke_apply`](../../Transfer/WeightOccurs.lean/05-New.Variety.asAlgebraHom_prod_map_tauHecke_apply.md#frag-2a3f2d42) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
-- [`asAlgebraHom_tauHecke_mem_levelSpace`](24-asAlgebraHom_tauHecke_mem_levelSpace.md#frag-33ea4691)
-- [`asAlgebraHom_tauHecke_comm`](25-asAlgebraHom_tauHecke_comm.md#frag-6eb940ad)
-- [`New.Variety.prod_map_tauHecke_mem_spanOn`](../../Transfer/WeightOccurs.lean/04-New.Variety.prod_map_tauHecke_mem_spanOn.md#frag-75e77e15) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
-- [`Model.eventually_cosetSum_mul_prod_of_legPullback_comp`](28-Model.eventually_cosetSum_mul_prod_of_legPullback_comp.md#frag-8da22098)
-- [`New.Variety.occursInWeight_of_isTestEigenform`](../../Transfer/WeightOccurs.lean/09-New.Variety.occursInWeight_of_isTestEigenform.md#frag-8df3c4d6) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`New.Variety.Model.isNullHecke_mul_of_kills_weight`](../../Eigenspace.lean/08-New.Variety.Model.isNullHecke_mul_of_kills_weight.md#frag-d79f3e91) · `src/Lib/Shimura/Eigenspace.lean`
+- [`asAlgebraHom_tauHecke_mem_levelSpace`](24-asAlgebraHom_tauHecke_mem_levelSpace.md#frag-33ea4691)
+- [`asAlgebraHom_tauHecke_comm`](25-asAlgebraHom_tauHecke_comm.md#frag-d5dd7c2c)
 - [`Model.IsHeckeAction`](27-Model.IsHeckeAction.md#frag-f365ee14)
+- [`Model.eventually_cosetSum_mul_prod_of_legPullback_comp`](28-Model.eventually_cosetSum_mul_prod_of_legPullback_comp.md#frag-d5d4f05a)
+- [`OccursInWeight`](../../Transfer/Lefschetz.lean/02-IsNullHecke-and-1-more.md#frag-12206cee) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`New.Variety.prod_map_tauHecke_mem_spanOn`](../../Transfer/WeightOccurs.lean/04-New.Variety.prod_map_tauHecke_mem_spanOn.md#frag-75e77e15) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`New.Variety.asAlgebraHom_prod_map_tauHecke_apply`](../../Transfer/WeightOccurs.lean/05-New.Variety.asAlgebraHom_prod_map_tauHecke_apply.md#frag-2a3f2d42) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`New.Variety.occursInWeight_of_isTestEigenform`](../../Transfer/WeightOccurs.lean/09-New.Variety.occursInWeight_of_isTestEigenform.md#frag-8df3c4d6) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 <!-- /frag:links -->
 
 <a id="frag-400edc6f"></a>
 ## 1 · `tauHecke` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8a7094d0b5c9 noted=8a7094d0b5c9 -->

@@ -45,7 +45,7 @@ content_hash: ee24a126b340
 ## 1 · `exists_ne_two_pow_modEq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bdafdd88c836 noted=bdafdd88c836 -->

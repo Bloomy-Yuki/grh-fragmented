@@ -49,7 +49,7 @@ content_hash: b9493fb4e954
 ## 1 · `IsPointSum.map_eq_pointClass` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e695195eda26 noted=e695195eda26 -->

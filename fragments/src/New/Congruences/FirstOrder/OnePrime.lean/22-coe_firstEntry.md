@@ -45,7 +45,7 @@ content_hash: 1c2e3eedbcd4
 ## 1 · `coe_firstEntry` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9e013a00a0f9 noted=9e013a00a0f9 -->

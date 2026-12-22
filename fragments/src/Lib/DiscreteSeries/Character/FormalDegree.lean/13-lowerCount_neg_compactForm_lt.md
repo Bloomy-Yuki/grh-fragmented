@@ -49,7 +49,7 @@ content_hash: 64d5d9feba77
 ## 1 · `lowerCount_neg_compactForm_lt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=50f8d39e649d noted=50f8d39e649d -->

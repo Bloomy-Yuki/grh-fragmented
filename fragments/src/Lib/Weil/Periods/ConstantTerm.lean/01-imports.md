@@ -35,16 +35,19 @@ content_hash: f965b2313ad4
 <!-- frag:links -->
 **Source:** [`src/Lib/Weil/Periods/ConstantTerm.lean` L2–57](../../../../../../src/Lib/Weil/Periods/ConstantTerm.lean#L2-L57) · **File overview:** [ConstantTerm.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/AutomorphicForms/BlockPeriods.lean`](../../../Adelic/AutomorphicForms/BlockPeriods.lean/README.md)
+- [`src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`](../../../General/LinearAlgebra/BlockEmbeddings.lean/README.md)
+- [`src/Lib/Weil/DualPair/MixedModel.lean`](../../DualPair/MixedModel.lean/README.md)
+- [`src/Lib/Weil/Periods/BesselIntegral.lean`](../BesselIntegral.lean/README.md)
+- [`src/Lib/Weil/Periods/Equivariant.lean`](../Equivariant.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-b44f1d96"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aa8e0417f71e noted=aa8e0417f71e -->
@@ -59,10 +62,7 @@ import Lib.Weil.Periods.Equivariant
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-380db550"></a>

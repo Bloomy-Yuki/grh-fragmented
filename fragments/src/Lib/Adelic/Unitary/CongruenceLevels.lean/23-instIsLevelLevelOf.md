@@ -48,7 +48,7 @@ content_hash: 2fb995864563
 ## 1 · `instIsLevelLevelOf` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=20710c653807 noted=20710c653807 -->

@@ -38,30 +38,31 @@ content_hash: fd38b1f9c28e
 **Depends on:**
 - [`SmoothForm`](02-SmoothForm.md#frag-4d0a7a2e)
 - [`rightRegular`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-25912e41) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`smoothFunctions`](../../Hecke/ClassSums.lean/24-smoothFunctions.md#frag-db565f95) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
+- [`levelSpace_smoothFormRep_apply`](../HeckeEigenforms.lean/02-levelSpace_smoothFormRep_apply.md#frag-8cf4e512) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
+- [`levelSpace_ext_doubleCosets`](../HeckeEigenforms.lean/03-levelSpace_ext_doubleCosets.md#frag-7eda67fb) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`evalClassReps`](../HeckeEigenforms.lean/04-evalClassReps.md#frag-0e152f49) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`evalClassReps_apply`](../HeckeEigenforms.lean/05-evalClassReps_apply-and-1-more.md#frag-12689877) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
-- [`formRepAtN`](../../../../New/UpperBound/Divisibility/SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-1c800936) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`liftInPairs_gluedDoubleLiftDatum`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/14-liftInPairs_gluedDoubleLiftDatum.md#frag-550698a3) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`lift_schrodingerOpAt_comp`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/07-lift_schrodingerOpAt_comp.md#frag-5f527e35) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`Space.formTranslation`](07-Space.forms-and-1-more.md#frag-65249098)
-- [`levelSpace_ext_doubleCosets`](../HeckeEigenforms.lean/03-levelSpace_ext_doubleCosets.md#frag-7eda67fb) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`deltaForm`](../HeckeEigenforms.lean/16-deltaForm.md#frag-8319cd9d) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`freeLevelEquiv`](../HeckeEigenforms.lean/19-freeLevelEquiv.md#frag-88a998f3) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
-- [`levelSpace_smoothFormRep_apply`](../HeckeEigenforms.lean/02-levelSpace_smoothFormRep_apply.md#frag-8cf4e512) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
-- [`finite_levelSpace_smoothFormRep`](../HeckeEigenforms.lean/23-finite_levelSpace_smoothFormRep.md#frag-9393ecf8) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`freeLevelEquiv_apply`](../HeckeEigenforms.lean/20-freeLevelEquiv_apply.md#frag-a9d10e39) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
-- [`algFormRep`](04-Space.weightRep-and-6-more.md#frag-aeadf12e)
-- [`liftAtN_apply`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/09-liftAtN_apply.md#frag-af240e34) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`finite_levelSpace_smoothFormRep`](../HeckeEigenforms.lean/23-finite_levelSpace_smoothFormRep.md#frag-9393ecf8) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`finrank_levelSpace_smoothFormRep`](../HeckeEigenforms.lean/24-finrank_levelSpace_smoothFormRep.md#frag-cc3947fb) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
+- [`algFormRep`](04-Space.weightRep-and-6-more.md#frag-aeadf12e)
+- [`Space.formTranslation`](07-Space.forms-and-1-more.md#frag-65249098)
+- [`formRepAtN`](../../../../New/UpperBound/Divisibility/SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-1c800936) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`lift_schrodingerOpAt_comp`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/07-lift_schrodingerOpAt_comp.md#frag-5f527e35) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`liftAtN_apply`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/09-liftAtN_apply.md#frag-af240e34) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`liftInPairs_gluedDoubleLiftDatum`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/14-liftInPairs_gluedDoubleLiftDatum.md#frag-550698a3) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-15e06883"></a>
 ## 1 · `smoothFormRep` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=083c8c4b6b7d noted=083c8c4b6b7d -->
@@ -75,7 +76,7 @@ def smoothFormRep : Representation ℂ G (SmoothForm e ρ) :=
 
 end SmoothForms
 ```
-<sub>`frag:15e06883` · L75–82 · uses [`SmoothForm`](02-SmoothForm.md#frag-4d0a7a2e), [`rightRegular`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-25912e41)</sub>
+<sub>`frag:15e06883` · L75–82 · uses [`SmoothForm`](02-SmoothForm.md#frag-4d0a7a2e), [`rightRegular`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-25912e41), [`smoothFunctions`](../../Hecke/ClassSums.lean/24-smoothFunctions.md#frag-db565f95)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

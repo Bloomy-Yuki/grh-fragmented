@@ -41,9 +41,9 @@ content_hash: bc9c7f8fb816
 - [`ideleAbs_pos`](03-ideleAbs_apply-and-4-more.md#frag-db25e654)
 
 **Used by:**
+- [`lintegral_radicalHaar_conj_lineLevi`](../../../SiegelWeil/Tower/ConstantTerm.lean/20-lintegral_radicalHaar_conj_lineLevi.md#frag-8f56eb90) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`Gf.finIdeleAbs_det`](../../../Weil/Construction/FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-36a351b9) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`chiAdelic_toUnits`](../../../Weil/DualPair/MixedModel.lean/13-upsilonU1_apply-and-1-more.md#frag-63e109d9) · `src/Lib/Weil/DualPair/MixedModel.lean`
-- [`lintegral_radicalHaar_conj_lineLevi`](../../../SiegelWeil/Tower/ConstantTerm.lean/20-lintegral_radicalHaar_conj_lineLevi.md#frag-8f56eb90) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`exists_integral_thetaTerm_eq_of_periods`](../../../../New/Determinant/Exchange/LargeTriple.lean/32-exists_integral_thetaTerm_eq_of_periods.md#frag-bacfd4be) · `src/New/Determinant/Exchange/LargeTriple.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: bc9c7f8fb816
 ## 1 · `ideleAbs_eq_one_of_mem_unitary` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=02667ccc546b noted=02667ccc546b -->

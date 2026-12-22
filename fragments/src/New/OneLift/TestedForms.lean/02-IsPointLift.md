@@ -43,16 +43,16 @@ content_hash: 798b1409c26d
 - [`inclMatrix`](../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`residueBlockDatum_inv_pointLift_mul`](13-residueBlockDatum_inv_pointLift_mul.md#frag-60ec458f)
 - [`exists_isPointLift`](03-exists_isPointLift.md#frag-b40cd2e0)
 - [`isPointLift_pointLift`](09-isPointLift_pointLift.md#frag-bc39ccaf)
+- [`residueBlockDatum_inv_pointLift_mul`](13-residueBlockDatum_inv_pointLift_mul.md#frag-60ec458f)
 <!-- /frag:links -->
 
 <a id="frag-c1c2ae7f"></a>
 ## 1 · `IsPointLift` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9691d962fa17 noted=9691d962fa17 -->

@@ -47,7 +47,7 @@ content_hash: 0c0d974c4e79
 ## 1 · `charP_residueField` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cff72c262ff8 noted=cff72c262ff8 -->

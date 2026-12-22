@@ -52,7 +52,7 @@ content_hash: 1f758663a617
 ## 1 · `ParamsCorrespond.isEdge_jointHarmonic` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=80aea80ab1c0 noted=80aea80ab1c0 -->

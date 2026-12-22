@@ -52,12 +52,12 @@ content_hash: 4174ad128ac2
 - [`normalisedRep`](32-normalisedRep-and-1-more.md#frag-4ece56e6)
 
 **Used by:**
+- [`IsLiftGenerator`](../../FirstOrder/DenominatorBound.lean/20-IsLiftGenerator.md#frag-e608a6ba) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`New.Selmer.exists_isMainSummand_mainPair`](../../FitTwistsExist.lean/14-New.Selmer.exists_isMainSummand_mainPair.md#frag-013d4017) · `src/New/Congruences/FitTwistsExist.lean`
 - [`New.Selmer.denominatorLe_range_goodLift`](../../FitTwistsExist.lean/17-New.Selmer.denominatorLe_range_goodLift.md#frag-383eb90c) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.Selmer.denominatorLe_span_trivialLift`](../../FitTwistsExist.lean/18-New.Selmer.denominatorLe_span_trivialLift.md#frag-84caeac5) · `src/New/Congruences/FitTwistsExist.lean`
 - [`New.Selmer.exists_mFoldTwist_hasDenominatorsLe`](../../FitTwistsExist.lean/19-New.Selmer.exists_mFoldTwist_hasDenominatorsLe.md#frag-5b69adbd) · `src/New/Congruences/FitTwistsExist.lean`
 - [`exists_isMainSummand_of_isRepOfType`](../RowsFromEigensystems.lean/13-exists_isMainSummand_of_isRepOfType.md#frag-6a206ae4) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`New.Selmer.denominatorLe_span_trivialLift`](../../FitTwistsExist.lean/18-New.Selmer.denominatorLe_span_trivialLift.md#frag-84caeac5) · `src/New/Congruences/FitTwistsExist.lean`
-- [`IsLiftGenerator`](../../FirstOrder/DenominatorBound.lean/20-IsLiftGenerator.md#frag-e608a6ba) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`exists_isMainSummand_descentPair`](../RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-eb0ac3a8) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 <!-- /frag:links -->
 
@@ -65,7 +65,7 @@ content_hash: 4174ad128ac2
 ## 1 · `IsMainSummand` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2e59c0893766 noted=2e59c0893766 -->

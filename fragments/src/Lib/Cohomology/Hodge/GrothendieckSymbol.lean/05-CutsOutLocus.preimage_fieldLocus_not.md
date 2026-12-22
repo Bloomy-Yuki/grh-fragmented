@@ -44,9 +44,9 @@ content_hash: a0eb5be60832
 - [`map_eq_top_iff_forall_isField`](../../../General/Geometry/EtaleCharts.lean/08-map_eq_top_iff_forall_isField.md#frag-937b4b1d) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
 **Used by:**
-- [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-0058d610) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`EtaleChart.symbolClass_eq_of_cutsOutLocus`](38-EtaleChart.symbolClass_eq_of_cutsOutLocus.md#frag-31bb6c7d)
 - [`EtaleChart.subsingleton_hodgeH_offDiagonal`](../DiagonalClass.lean/03-EtaleChart.subsingleton_hodgeH_offDiagonal.md#frag-41629b89) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
+- [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-0058d610) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`EtaleChart.symbolClass_eq_of_cutsOutLocus`](38-EtaleChart.symbolClass_eq_of_cutsOutLocus.md#frag-7cf60f5f)
 - [`IsLocalSymbol`](41-IsLocalSymbol.md#frag-69558345)
 <!-- /frag:links -->
 

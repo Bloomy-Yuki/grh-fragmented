@@ -31,7 +31,7 @@
 | 19 | [`singleLift_asAlgebraHom`](19-singleLift_asAlgebraHom.md) | lemma | 496–516 | — | — | ⬜ | *not described yet* |
 | 20 | [`range_goodLift_le`](20-range_goodLift_le.md) | lemma | 519–563 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ChainNorms.lean](../ChainNorms.lean/README.md) · [EqualMultiplicities.lean](../../../Spanning/Multiplicities/EqualMultiplicities.lean/README.md)
+**Uses files:** [`src/New/Determinant/Chain/ChainNorms.lean`](../ChainNorms.lean/README.md) · [`src/New/Spanning/Multiplicities/EqualMultiplicities.lean`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/README.md)
 
-**Used by files:** [FitTwistsExist.lean](../../../Congruences/FitTwistsExist.lean/README.md) · [GluingMaps.lean](../../../OneLift/ComparisonOperator/GluingMaps.lean/README.md) · [IntegralTargetForms.lean](../../../Reduction/IntegralTargetForms.lean/README.md)
+**Used by files:** [`src/New/Congruences/FitTwistsExist.lean`](../../../Congruences/FitTwistsExist.lean/README.md) · [`src/New/OneLift/ComparisonOperator/GluingMaps.lean`](../../../OneLift/ComparisonOperator/GluingMaps.lean/README.md) · [`src/New/Reduction/IntegralTargetForms.lean`](../../../Reduction/IntegralTargetForms.lean/README.md)
 <!-- /frag:index -->

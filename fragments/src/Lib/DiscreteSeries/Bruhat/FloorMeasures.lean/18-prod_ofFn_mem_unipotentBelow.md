@@ -50,7 +50,7 @@ content_hash: 02a9d018eeb5
 ## 1 · `prod_ofFn_mem_unipotentBelow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=305a7c5acf23 noted=305a7c5acf23 -->

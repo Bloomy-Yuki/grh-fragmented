@@ -47,7 +47,7 @@ content_hash: 10a115347361
 ## 1 · `finrank_eq_abelianDim` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4d49f6b43723 noted=4d49f6b43723 -->

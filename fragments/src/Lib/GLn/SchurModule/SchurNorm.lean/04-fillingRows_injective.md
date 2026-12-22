@@ -40,15 +40,15 @@ content_hash: c85914b31c91
 - [`rankAt`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-ed5b8c73) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`dotProduct_weylGram_schur_diagonal_le`](06-dotProduct_weylGram_schur_diagonal_le.md#frag-0e39e219)
 - [`minorsMatrix_diagonal`](05-minorsMatrix_diagonal.md#frag-2f4082c9)
+- [`dotProduct_weylGram_schur_diagonal_le`](06-dotProduct_weylGram_schur_diagonal_le.md#frag-0e39e219)
 <!-- /frag:links -->
 
 <a id="frag-a1a41d16"></a>
 ## 1 · `fillingRows_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=109227686c48 noted=109227686c48 -->

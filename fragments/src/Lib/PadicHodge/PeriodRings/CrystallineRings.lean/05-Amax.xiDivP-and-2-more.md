@@ -39,19 +39,19 @@ content_hash: d8f4edc87e5e
 - [`Amax`, `BPlus`, `Bmax`](02-Amax-and-3-more.md#frag-b456e51d)
 
 **Used by:**
-- [`mem_span_pow_of_p_pow_dvd`](24-mem_span_pow_of_p_pow_dvd.md#frag-00d7dad4)
-- [`Amax.exists_lift`](10-Amax.exists_lift.md#frag-173ac1e8)
 - [`extendedCoord_oneIndex_aeval_mem_adjoinEDivP`](../../Kisin/Bicommutant.lean/21-extendedCoord_oneIndex_aeval_mem_adjoinEDivP.md#frag-1c1e900a) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
-- [`p_pow_dvd_of_dvd_aeval_mul`](22-p_pow_dvd_of_dvd_aeval_mul.md#frag-66cde164)
 - [`adjoinEDivPClosure_eq_bicommutant`](../../Kisin/Bicommutant.lean/22-adjoinEDivPClosure_eq_bicommutant.md#frag-71f2f3db) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
-- [`exists_z_pow_eq`](../../RadiusLemma.lean/09-exists_z_pow_eq.md#frag-72d0a6aa) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`p_mul_X`](08-p_mul_X.md#frag-80f22181)
-- [`exists_reduction_mod_p`](21-exists_reduction_mod_p.md#frag-8150386f)
-- [`BPlus.eq_zero_of_forall_pow_dvd`](37-BPlus.eq_zero_of_forall_pow_dvd.md#frag-929f375a)
-- [`amaxImage.p_pow_mul_mem_of_dvd_mu`](32-amaxImage.p_pow_mul_mem_of_dvd_mu.md#frag-b4b168b7)
-- [`Amax.exists_algebraMap_eq_p_pow_mul_sub`](13-Amax.exists_algebraMap_eq_p_pow_mul_sub.md#frag-bfab072e)
-- [`exists_p_pow_mul_eq_add`](23-exists_p_pow_mul_eq_add.md#frag-e0395fdc)
+- [`Amax.exists_lift`](10-Amax.exists_lift.md#frag-173ac1e8)
 - [`Amax.exists_p_pow_dvd_sub_aeval`](12-Amax.exists_p_pow_dvd_sub_aeval.md#frag-f9f5a8cc)
+- [`Amax.exists_algebraMap_eq_p_pow_mul_sub`](13-Amax.exists_algebraMap_eq_p_pow_mul_sub.md#frag-bfab072e)
+- [`exists_reduction_mod_p`](21-exists_reduction_mod_p.md#frag-8150386f)
+- [`p_pow_dvd_of_dvd_aeval_mul`](22-p_pow_dvd_of_dvd_aeval_mul.md#frag-66cde164)
+- [`exists_p_pow_mul_eq_add`](23-exists_p_pow_mul_eq_add.md#frag-e0395fdc)
+- [`mem_span_pow_of_p_pow_dvd`](24-mem_span_pow_of_p_pow_dvd.md#frag-00d7dad4)
+- [`amaxImage.p_pow_mul_mem_of_dvd_mu`](32-amaxImage.p_pow_mul_mem_of_dvd_mu.md#frag-b4b168b7)
+- [`BPlus.eq_zero_of_forall_pow_dvd`](37-BPlus.eq_zero_of_forall_pow_dvd.md#frag-929f375a)
+- [`exists_z_pow_eq`](../../RadiusLemma.lean/09-exists_z_pow_eq.md#frag-72d0a6aa) · `src/Lib/PadicHodge/RadiusLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-ae64a555"></a>

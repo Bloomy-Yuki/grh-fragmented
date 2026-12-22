@@ -39,8 +39,8 @@ content_hash: 8a2aab4c665d
 - [`New.pderiv_comm`](../../../General/Algebra/MultivariatePolynomials.lean/02-New.pderiv_comm.md#frag-a2766553) · `src/Lib/General/Algebra/MultivariatePolynomials.lean`
 
 **Used by:**
-- [`fockMatrixCoeff_eq_fockInner`](11-fockMatrixCoeff_eq_fockInner.md#frag-c9ef8f9a)
 - [`fockMatrixCoeff_one_left`](10-fockMatrixCoeff_one_left.md#frag-f377d4e1)
+- [`fockMatrixCoeff_eq_fockInner`](11-fockMatrixCoeff_eq_fockInner.md#frag-c9ef8f9a)
 <!-- /frag:links -->
 
 <a id="frag-08d61ad2"></a>

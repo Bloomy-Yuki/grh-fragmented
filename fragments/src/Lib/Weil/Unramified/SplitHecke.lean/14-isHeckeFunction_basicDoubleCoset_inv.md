@@ -51,7 +51,7 @@ content_hash: d259e850b207
 ## 1 · `isHeckeFunction_basicDoubleCoset_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f55391c907df noted=f55391c907df -->

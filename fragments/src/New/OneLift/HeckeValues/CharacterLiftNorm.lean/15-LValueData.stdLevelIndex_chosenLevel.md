@@ -50,7 +50,7 @@ content_hash: f88b86a3b994
 ## 1 · `LValueData.stdLevelIndex_chosenLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=61aa768b5683 noted=61aa768b5683 -->

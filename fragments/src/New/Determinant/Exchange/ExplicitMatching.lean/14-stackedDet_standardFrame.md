@@ -48,7 +48,7 @@ content_hash: fa41ba2d5e1e
 ## 1 · `stackedDet_standardFrame` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8fda4112fb86 noted=8fda4112fb86 -->

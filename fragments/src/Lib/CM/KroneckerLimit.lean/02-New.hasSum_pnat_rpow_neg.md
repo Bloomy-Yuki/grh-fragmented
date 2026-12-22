@@ -45,7 +45,7 @@ content_hash: e0b2f94f2009
 ## 1 · `New.hasSum_pnat_rpow_neg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=801706c7c08a noted=801706c7c08a -->

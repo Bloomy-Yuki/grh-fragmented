@@ -54,14 +54,14 @@ content_hash: 6a803d1316db
 - [`shortExact_nsmul_abCoker`](../../../Cohomology/TorsionTheories.lean/39-shortExact_nsmul_abCoker.md#frag-6a465f92) · `src/Lib/Cohomology/TorsionTheories.lean`
 
 **Used by:**
-- [`isFiniteLerayHirsch_of_integrate_params`](29-isFiniteLerayHirsch_of_integrate_params.md#frag-0b5a60f9)
 - [`isFiniteLerayHirsch_of_prod_projLine`](../GoodPairs.lean/14-isFiniteLerayHirsch_of_prod_projLine.md#frag-7a12cca2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isFiniteLerayHirsch_of_integrate_params`](29-isFiniteLerayHirsch_of_integrate_params.md#frag-0b5a60f9)
 - [`isFiniteLerayHirsch_topPoints_of_surjective`](30-isFiniteLerayHirsch_topPoints_of_surjective.md#frag-e4e6b198)
-- [`exists_move_kernel_of_eq_imp_eq`](08-exists_move_kernel_of_eq_imp_eq.md#frag-06d2c064)
-- [`exists_move_kernel`](09-exists_move_kernel.md#frag-5aa0d187)
+- [`extendToZeros`](04-extendToZeros.md#frag-ebc07f1c)
 - [`zerosEquiv_extendToZeros`](05-zerosEquiv_extendToZeros.md#frag-a7731e0c)
 - [`extendToZeros_naturality`](06-extendToZeros_naturality.md#frag-c48d12ff)
-- [`extendToZeros`](04-extendToZeros.md#frag-ebc07f1c)
+- [`exists_move_kernel_of_eq_imp_eq`](08-exists_move_kernel_of_eq_imp_eq.md#frag-06d2c064)
+- [`exists_move_kernel`](09-exists_move_kernel.md#frag-5aa0d187)
 <!-- /frag:links -->
 
 <a id="frag-ff7bda32"></a>

@@ -62,53 +62,53 @@ content_hash: c45fb59486f6
 - [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`card_besselCoord_mul_factorial_le`](../../Unfolding/FillingAdmissible.lean/09-card_besselCoord_mul_factorial_le.md#frag-0eb9e63e) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`card_sq_mul_mass_mul_prod_le`](../../Unfolding/FillingAdmissible.lean/18-card_sq_mul_mass_mul_prod_le.md#frag-10a0f08b) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`levelRepresentation_apply`, `inner_levelRepresentation`](../../SecondMoment/SpanningTheorem.lean/06-levelRepresentation_apply-and-1-more.md#frag-1358bd05) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`goodIdempotentAbove`](../../SecondMoment/SpanningTheorem.lean/11-goodIdempotentAbove.md#frag-1505a918) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`poincareScale_pos`](../../SecondMoment/SpanningTheorem.lean/08-poincareScale_pos.md#frag-222e5d7e) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`filling_fits`](../../Unfolding/FillingAdmissible.lean/02-filling_fits.md#frag-2ab1c3ad) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`filling_besselDegree_eq_exp_sum`](../../Unfolding/FillingAdmissible.lean/11-filling_besselDegree_eq_exp_sum.md#frag-2dd1f400) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`filling_mainSecondMoment_eq`](../../Unfolding/FillingAdmissible.lean/17-filling_mainSecondMoment_eq-and-1-more.md#frag-2fcf16a6) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`scaledSiegelConst_le`](../../Unfolding/FillingAdmissible.lean/21-scaledSiegelConst_le.md#frag-30989a55) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`exists_poincareAt_eq_poincareMap_comp`](../../Unfolding/SeriesPeriod.lean/28-exists_poincareAt_eq_poincareMap_comp.md#frag-312c1f4c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`isSpread_goodPoincare`](../../SecondMoment/SpanningTheorem.lean/21-isSpread_goodPoincare.md#frag-3408dff8) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`targetDim_le_card_mul_besselDegree_mul_mass`](../../SecondMoment/SpanningTheorem.lean/04-targetDim_le_card_mul_besselDegree_mul_mass.md#frag-389d0f22) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`card_besselCoord_le_pow`](../../Unfolding/FillingAdmissible.lean/08-card_besselCoord_le_pow.md#frag-3dfb0601) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`levelRepresentation`](../../SecondMoment/SpanningTheorem.lean/05-goodPoincare-and-1-more.md#frag-3dfcf2b2) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`mainSecondMoment_div_identitySecondMoment_mem_Icc`](../../Unfolding/FillingAdmissible.lean/25-mainSecondMoment_div_identitySecondMoment_mem_Icc.md#frag-499284fc) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`prod_frameMass_mul_openCellConst_eq`](../../Unfolding/FrameMass.lean/20-prod_frameMass_mul_openCellConst_eq.md#frag-49f0aa4c) · `src/New/Spanning/Unfolding/FrameMass.lean`
-- [`filling_reduction_surjective`](../../Unfolding/FillingAdmissible.lean/22-filling_reduction_surjective.md#frag-4d1af852) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`prod_frameMass_mul_div_eq`](../../Unfolding/FillingAdmissible.lean/15-prod_frameMass_mul_div_eq.md#frag-4d9478c0) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`relIndex_latticeStabilizer`](../../Unfolding/FillingAdmissible.lean/13-relIndex_latticeStabilizer.md#frag-4e38e5a9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`levelX_zero_eq_comap`](19-levelX_zero_eq_comap.md#frag-65106477)
-- [`prod_unitSphereMass_mul_div_eq`](../../Unfolding/FillingAdmissible.lean/16-prod_unitSphereMass_mul_div_eq.md#frag-65a103ee) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`log_filling_besselDegree_mem_Icc`](../../Unfolding/FillingAdmissible.lean/12-log_filling_besselDegree_mem_Icc.md#frag-673e66e9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`scaledPoincare`](../../SecondMoment/SpanningTheorem.lean/09-scaledPoincare.md#frag-6d78be8c) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`targetDim_mul_sum_hilbertSchmidtNorm_sq_le`](../../SecondMoment/SpanningTheorem.lean/18-targetDim_mul_sum_hilbertSchmidtNorm_sq_le.md#frag-6deeb352) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`card_besselSystem_le_pow`](../../Unfolding/FillingAdmissible.lean/07-card_besselSystem_le_pow.md#frag-7a1e59f1) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`card_besselSystem_le_add_pow`](../../Unfolding/FillingAdmissible.lean/06-card_besselSystem_le_add_pow.md#frag-7a2c472b) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`card_classes_eq_card_mul_pow_mul_mass`](../../Unfolding/FillingAdmissible.lean/14-card_classes_eq_card_mul_pow_mul_mass.md#frag-7becbf62) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`card_mul_prod_frameMass_le`](../../Unfolding/FillingAdmissible.lean/20-card_mul_prod_frameMass_le.md#frag-87ec173f) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`abs_log_mainSecondMoment_div_identitySecondMoment_sub_le`](../../Unfolding/FillingAdmissible.lean/24-abs_log_mainSecondMoment_div_identitySecondMoment_sub_le.md#frag-8e47cd9d) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`isDiscreteSeriesBessel_filling_besselSystem`](18-isDiscreteSeriesBessel_filling_besselSystem.md#frag-a1bcf249)
-- [`sourceFormCoords`](../../Unfolding/FillingAdmissible.lean/04-sourceFormCoords.md#frag-a5d8780a) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`mainSecondMoment_div_identitySecondMoment_eq`](../../Unfolding/FillingAdmissible.lean/23-mainSecondMoment_div_identitySecondMoment_eq.md#frag-ab9878ee) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`hasAmplitudeBlocks_scaledPoincare`](../../SecondMoment/SpanningTheorem.lean/10-hasAmplitudeBlocks_scaledPoincare.md#frag-ac04bba2) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`levelRepresentation_goodIdempotentAbove_eq`](../../SecondMoment/SpanningTheorem.lean/13-levelRepresentation_goodIdempotentAbove_eq.md#frag-b5b411c1) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`card_mul_card_classes_mul_prod_le`](../../Unfolding/FillingAdmissible.lean/19-card_mul_card_classes_mul_prod_le.md#frag-cfd4e507) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`sum_hilbertSchmidtNorm_scaledPoincare_sq_le`](../../SecondMoment/SpanningTheorem.lean/17-sum_hilbertSchmidtNorm_scaledPoincare_sq_le.md#frag-d562a8fb) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`levelX_zero_eq_comap`](19-levelX_zero_eq_comap.md#frag-9d6c881d)
+- [`targetDim_le_card_mul_besselDegree_mul_mass`](../../SecondMoment/SpanningTheorem.lean/04-targetDim_le_card_mul_besselDegree_mul_mass.md#frag-389d0f22) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`levelRepresentation`](../../SecondMoment/SpanningTheorem.lean/05-goodPoincare-and-1-more.md#frag-3dfcf2b2) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`levelRepresentation_apply`, `inner_levelRepresentation`](../../SecondMoment/SpanningTheorem.lean/06-levelRepresentation_apply-and-1-more.md#frag-1358bd05) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
 - [`poincareScale`](../../SecondMoment/SpanningTheorem.lean/07-poincareScale.md#frag-f319b87e) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`unitSphereMass_pos`](../../Unfolding/FrameMass.lean/08-unitSphereMass_pos-and-1-more.md#frag-f4578391) · `src/New/Spanning/Unfolding/FrameMass.lean`
-- [`instance : D.filling.IsAdmissible`](../../Unfolding/FillingAdmissible.lean/27-instance-D.filling.IsAdmissible.md#frag-f69222f3) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`poincareScale_pos`](../../SecondMoment/SpanningTheorem.lean/08-poincareScale_pos.md#frag-222e5d7e) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`scaledPoincare`](../../SecondMoment/SpanningTheorem.lean/09-scaledPoincare.md#frag-6d78be8c) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`hasAmplitudeBlocks_scaledPoincare`](../../SecondMoment/SpanningTheorem.lean/10-hasAmplitudeBlocks_scaledPoincare.md#frag-ac04bba2) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`goodIdempotentAbove`](../../SecondMoment/SpanningTheorem.lean/11-goodIdempotentAbove.md#frag-1505a918) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`levelRepresentation_goodIdempotentAbove_eq`](../../SecondMoment/SpanningTheorem.lean/13-levelRepresentation_goodIdempotentAbove_eq.md#frag-b5b411c1) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`sum_hilbertSchmidtNorm_scaledPoincare_sq_le`](../../SecondMoment/SpanningTheorem.lean/17-sum_hilbertSchmidtNorm_scaledPoincare_sq_le.md#frag-d562a8fb) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`targetDim_mul_sum_hilbertSchmidtNorm_sq_le`](../../SecondMoment/SpanningTheorem.lean/18-targetDim_mul_sum_hilbertSchmidtNorm_sq_le.md#frag-7d55db2e) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`isSpread_goodPoincare`](../../SecondMoment/SpanningTheorem.lean/21-isSpread_goodPoincare.md#frag-3408dff8) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`filling_fits`](../../Unfolding/FillingAdmissible.lean/02-filling_fits.md#frag-4a38336f) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`inclXFin_zero_mem_stdLevel_iff`](../../Unfolding/FillingAdmissible.lean/03-inclXFin_zero_mem_stdLevel_iff-and-1-more.md#frag-feeaf298) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`sourceFormCoords`](../../Unfolding/FillingAdmissible.lean/04-sourceFormCoords.md#frag-a5d8780a) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`card_besselSystem_le_add_pow`](../../Unfolding/FillingAdmissible.lean/06-card_besselSystem_le_add_pow.md#frag-7a2c472b) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`card_besselSystem_le_pow`](../../Unfolding/FillingAdmissible.lean/07-card_besselSystem_le_pow.md#frag-7a1e59f1) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`card_besselCoord_le_pow`](../../Unfolding/FillingAdmissible.lean/08-card_besselCoord_le_pow.md#frag-3dfb0601) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`card_besselCoord_mul_factorial_le`](../../Unfolding/FillingAdmissible.lean/09-card_besselCoord_mul_factorial_le.md#frag-a6912fa4) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`filling_besselDegree_eq_exp_sum`](../../Unfolding/FillingAdmissible.lean/11-filling_besselDegree_eq_exp_sum.md#frag-2dd1f400) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`log_filling_besselDegree_mem_Icc`](../../Unfolding/FillingAdmissible.lean/12-log_filling_besselDegree_mem_Icc.md#frag-a612611f) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`relIndex_latticeStabilizer`](../../Unfolding/FillingAdmissible.lean/13-relIndex_latticeStabilizer.md#frag-571fde5e) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`card_classes_eq_card_mul_pow_mul_mass`](../../Unfolding/FillingAdmissible.lean/14-card_classes_eq_card_mul_pow_mul_mass.md#frag-e7083a0c) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`prod_frameMass_mul_div_eq`](../../Unfolding/FillingAdmissible.lean/15-prod_frameMass_mul_div_eq.md#frag-4d9478c0) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`prod_unitSphereMass_mul_div_eq`](../../Unfolding/FillingAdmissible.lean/16-prod_unitSphereMass_mul_div_eq.md#frag-65a103ee) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`filling_mainSecondMoment_eq`](../../Unfolding/FillingAdmissible.lean/17-filling_mainSecondMoment_eq-and-1-more.md#frag-2fcf16a6) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`card_sq_mul_mass_mul_prod_le`](../../Unfolding/FillingAdmissible.lean/18-card_sq_mul_mass_mul_prod_le.md#frag-8eae3428) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`card_mul_card_classes_mul_prod_le`](../../Unfolding/FillingAdmissible.lean/19-card_mul_card_classes_mul_prod_le.md#frag-eece59bf) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`card_mul_prod_frameMass_le`](../../Unfolding/FillingAdmissible.lean/20-card_mul_prod_frameMass_le.md#frag-87ec173f) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`scaledSiegelConst_le`](../../Unfolding/FillingAdmissible.lean/21-scaledSiegelConst_le.md#frag-30989a55) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`filling_reduction_surjective`](../../Unfolding/FillingAdmissible.lean/22-filling_reduction_surjective.md#frag-4d1af852) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`mainSecondMoment_div_identitySecondMoment_eq`](../../Unfolding/FillingAdmissible.lean/23-mainSecondMoment_div_identitySecondMoment_eq.md#frag-cdf94227) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`abs_log_mainSecondMoment_div_identitySecondMoment_sub_le`](../../Unfolding/FillingAdmissible.lean/24-abs_log_mainSecondMoment_div_identitySecondMoment_sub_le.md#frag-8e47cd9d) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`mainSecondMoment_div_identitySecondMoment_mem_Icc`](../../Unfolding/FillingAdmissible.lean/25-mainSecondMoment_div_identitySecondMoment_mem_Icc.md#frag-499284fc) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`instance : D.filling.IsAdmissible`](../../Unfolding/FillingAdmissible.lean/27-instance-D.filling.IsAdmissible.md#frag-f69222f3) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`unitSphereMass_pos`](../../Unfolding/FrameMass.lean/08-unitSphereMass_pos-and-1-more.md#frag-f4578391) · `src/New/Spanning/Unfolding/FrameMass.lean`
+- [`prod_frameMass_mul_openCellConst_eq`](../../Unfolding/FrameMass.lean/20-prod_frameMass_mul_openCellConst_eq.md#frag-49f0aa4c) · `src/New/Spanning/Unfolding/FrameMass.lean`
+- [`exists_poincareAt_eq_poincareMap_comp`](../../Unfolding/SeriesPeriod.lean/28-exists_poincareAt_eq_poincareMap_comp.md#frag-312c1f4c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-4c42e12d"></a>
 ## 1 · `filling` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a1724e45531 noted=3a1724e45531 -->

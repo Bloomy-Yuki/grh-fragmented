@@ -60,7 +60,7 @@ content_hash: d6af6a174131
 ## 1 · `span_isLiftGenerator_mem_invtSubmodule` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2a58f2f1036d noted=2a58f2f1036d -->

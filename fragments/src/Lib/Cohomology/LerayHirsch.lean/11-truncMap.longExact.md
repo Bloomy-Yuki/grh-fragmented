@@ -50,7 +50,7 @@ content_hash: d370d76046ac
 ## 1 · `truncMap.longExact` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b51d41c5c032 noted=b51d41c5c032 -->

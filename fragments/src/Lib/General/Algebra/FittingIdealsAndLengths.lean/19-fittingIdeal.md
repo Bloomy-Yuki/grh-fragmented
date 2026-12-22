@@ -38,17 +38,17 @@ content_hash: 91cf502c70b8
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_sum_mul_det_of_mem_fittingIdeal_evalRowAtChar`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/46-exists_sum_mul_det_of_mem_fittingIdeal_evalRowAtChar.md#frag-057028a8) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 - [`fittingIdeal.sup_smul_top_le`](20-fittingIdeal.sup_smul_top_le.md#frag-10846ff5)
-- [`fittingIdeal.mul_mem_of_smul_mem`](22-fittingIdeal.mul_mem_of_smul_mem.md#frag-18a5f351)
-- [`exists_mul_prod_X_mem_fittingIdeal`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/05-exists_mul_prod_X_mem_fittingIdeal.md#frag-4f547fc5) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
 - [`mul_det_mem_fittingIdeal`](21-mul_det_mem_fittingIdeal.md#frag-4fdfa490)
-- [`nonempty_characterRows`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/47-nonempty_characterRows.md#frag-6b1ae2aa) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
+- [`fittingIdeal.mul_mem_of_smul_mem`](22-fittingIdeal.mul_mem_of_smul_mem.md#frag-cb433509)
+- [`fittingIdeal.exists_ge_mul_prod_mem`](23-fittingIdeal.exists_ge_mul_prod_mem.md#frag-fdcf6744)
+- [`fittingIdeal.exists_addVal_le_relLength`](30-fittingIdeal.exists_addVal_le_relLength.md#frag-ed68e838)
 - [`exists_mem_fittingIdeal_addVal_constantCoeff_le`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/03-exists_mem_fittingIdeal_addVal_constantCoeff_le.md#frag-898f868d) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
+- [`exists_mul_prod_X_mem_fittingIdeal`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/05-exists_mul_prod_X_mem_fittingIdeal.md#frag-f16c582d) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
 - [`exists_sum_mul_det_of_mem_fittingIdeal_map`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/18-exists_sum_mul_det_of_mem_fittingIdeal_map.md#frag-a168d7f0) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
 - [`exists_mem_fittingIdeal_character`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/42-exists_mem_fittingIdeal_character.md#frag-b2194a0c) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
-- [`fittingIdeal.exists_addVal_le_relLength`](30-fittingIdeal.exists_addVal_le_relLength.md#frag-ed68e838)
-- [`fittingIdeal.exists_ge_mul_prod_mem`](23-fittingIdeal.exists_ge_mul_prod_mem.md#frag-fdcf6744)
+- [`exists_sum_mul_det_of_mem_fittingIdeal_evalRowAtChar`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/46-exists_sum_mul_det_of_mem_fittingIdeal_evalRowAtChar.md#frag-057028a8) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
+- [`nonempty_characterRows`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/47-nonempty_characterRows.md#frag-6b1ae2aa) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 <!-- /frag:links -->
 
 <a id="frag-ed147c78"></a>

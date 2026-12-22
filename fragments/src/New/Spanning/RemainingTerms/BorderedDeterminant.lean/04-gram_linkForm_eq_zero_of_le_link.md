@@ -46,9 +46,9 @@ content_hash: ca8ef38d93c9
 - [`_root_.New.mem_link_iff_orthogonal`](../../Unfolding/Link.lean/47-_root_.New.mem_link_iff_orthogonal.md#frag-7f918057) · `src/New/Spanning/Unfolding/Link.lean`
 
 **Used by:**
-- [`LinkSplitting.one_le_mul_linkDiscSq`](../Gain.lean/16-LinkSplitting.one_le_mul_linkDiscSq.md#frag-2aa4063e) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`gram_linkMetric_eq_gram_toRows₁`](../Cut.lean/11-gram_linkMetric_eq_gram_toRows1.md#frag-371076b7) · `src/New/Spanning/RemainingTerms/Cut.lean`
 - [`det_conjTranspose_mul_linkForm_mul_ne_zero`](../Gain.lean/14-det_conjTranspose_mul_linkForm_mul_ne_zero.md#frag-45dcde41) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`LinkSplitting.one_le_mul_linkDiscSq`](../Gain.lean/16-LinkSplitting.one_le_mul_linkDiscSq.md#frag-2aa4063e) · `src/New/Spanning/RemainingTerms/Gain.lean`
 <!-- /frag:links -->
 
 <a id="frag-a66ba604"></a>

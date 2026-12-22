@@ -55,7 +55,7 @@ content_hash: 61cbe0bef7e9
 ## 1 · `EtaleChart.exists_isLocalSymbol` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f576521ed71d noted=f576521ed71d -->

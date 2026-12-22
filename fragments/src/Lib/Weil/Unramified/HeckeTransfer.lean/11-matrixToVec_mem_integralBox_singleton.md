@@ -46,15 +46,15 @@ content_hash: 14972eab12ee
 - [`evalAt_apply`](../../../Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`pairWeil_basicCosetRep_inv`](14-pairWeil_basicCosetRep_inv.md#frag-251c9dfb)
 - [`pairWeil_transposeGL_basicCosetRep`](13-pairWeil_transposeGL_basicCosetRep.md#frag-7dd6300b)
+- [`pairWeil_basicCosetRep_inv`](14-pairWeil_basicCosetRep_inv.md#frag-251c9dfb)
 <!-- /frag:links -->
 
 <a id="frag-ace1b3ab"></a>
 ## 1 · `matrixToVec_mem_integralBox_singleton` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=502af792439d noted=502af792439d -->

@@ -29,7 +29,7 @@
 | 17 | [`length_ribetCocyclesVanishingOn_divisibleQuot_le`](17-length_ribetCocyclesVanishingOn_divisibleQuot_le.md) | lemma | 491–548 | — | — | ⬜ | *not described yet* |
 | 18 | [`exists_isCommonRibetElement_addVal_le`](18-exists_isCommonRibetElement_addVal_le.md) | lemma | 551–715 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [RibetMatrices.lean](../RibetMatrices.lean/README.md) · [RibetMethod.lean](../RibetMethod.lean/README.md)
+**Uses files:** [`src/New/Congruences/FirstOrder/RibetMatrices.lean`](../RibetMatrices.lean/README.md) · [`src/New/Congruences/FirstOrder/RibetMethod.lean`](../RibetMethod.lean/README.md)
 
-**Used by files:** [RibetElement.lean](../RibetElement.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/RibetElement.lean`](../RibetElement.lean/README.md)
 <!-- /frag:index -->

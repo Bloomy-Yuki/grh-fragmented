@@ -44,22 +44,22 @@ content_hash: e8fd387d955c
 - [`cyclotomicChar_eq_one_of_mem_inertiaGroup`](../../Places/DecompositionCyclotomic.lean/16-cyclotomicChar_eq_one_of_mem_inertiaGroup.md#frag-83cb4205) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 
 **Used by:**
-- [`cyclotomicPlus_eq_one_of_mem_inertiaAbove`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/15-cyclotomicPlus_apply-and-3-more.md#frag-063187a5) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
-- [`cyclotomicChar_γ`](../../../../New/Congruences/Selmer/SelmerData.lean/21-_-and-2-more.md#frag-140f7314) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`IsTwistedLattice.cyclotomicChar_eq_one`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/19-IsTwistedLattice.cyclotomicChar_eq_one.md#frag-322bcabe) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`IsTameGeneratorFamily.mem_selmerModule_of_tame_eq_zero`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/09-IsTameGeneratorFamily.mem_selmerModule_of_tame_eq_zero.md#frag-343aaeea) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
 - [`exists_eventually_hasRootChain_mostFrobeniiAt`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/10-exists_eventually_hasRootChain_mostFrobeniiAt.md#frag-3719f846) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`mem_reductionKer_of_mem_inertiaAbove`](../../../../New/Congruences/Selmer/Count.lean/04-mem_reductionKer-and-3-more.md#frag-78404bca) · `src/New/Congruences/Selmer/Count.lean`
 - [`IsTameGeneratorFamily.cyclotomicInv_withConjInv_eq_one_and_dvd`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/08-IsTameGeneratorFamily.cyclotomicInv_withConjInv_eq_one_and_d.md#frag-ab61cd39) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
-- [`IsMainSummandLike.eventually_exists_selmerDatum`](../../../../New/Congruences/Selmer/MainSummands.lean/15-IsMainSummandLike.eventually_exists_selmerDatum.md#frag-c81b418e) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`IsTameGeneratorFamily.mem_selmerModule_of_tame_eq_zero`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/09-IsTameGeneratorFamily.mem_selmerModule_of_tame_eq_zero.md#frag-343aaeea) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
+- [`cyclotomicPlus_eq_one_of_mem_inertiaAbove`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/15-cyclotomicPlus_apply-and-3-more.md#frag-063187a5) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 - [`exists_apply_eq_nsmul_of_mem_evenClasses`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/38-exists_apply_eq_nsmul_of_mem_evenClasses.md#frag-e832409b) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`IsTwistedLattice.cyclotomicChar_eq_one`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/19-IsTwistedLattice.cyclotomicChar_eq_one.md#frag-322bcabe) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`mem_reductionKer_of_mem_inertiaAbove`](../../../../New/Congruences/Selmer/Count.lean/04-mem_reductionKer-and-3-more.md#frag-78404bca) · `src/New/Congruences/Selmer/Count.lean`
+- [`IsMainSummandLike.eventually_exists_selmerDatum`](../../../../New/Congruences/Selmer/MainSummands.lean/15-IsMainSummandLike.eventually_exists_selmerDatum.md#frag-c81b418e) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`cyclotomicChar_γ`](../../../../New/Congruences/Selmer/SelmerData.lean/21-_-and-2-more.md#frag-140f7314) · `src/New/Congruences/Selmer/SelmerData.lean`
 <!-- /frag:links -->
 
 <a id="frag-ee09620f"></a>
 ## 1 · `Selmer.cyclotomicChar_eq_one_of_mem_inertiaAbove` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a0f29fcd420e noted=a0f29fcd420e -->

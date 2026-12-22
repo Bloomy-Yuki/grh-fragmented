@@ -45,6 +45,7 @@ content_hash: 681dca41b0cb
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`weylNormSq`](../../../GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 - [`LevelForm.innerAt_eq_stdClassSum`](27-LevelForm.innerAt_eq_stdClassSum.md#frag-ed91c40c)
+- [`map_classSum`](../../Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-46f7c071) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`gramForm_apply`](../../../GLn/SchurModule/SchurOrthogonality.lean/03-gramForm_apply.md#frag-398246f7) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`LevelForm.eq_zero_of_innerAt_self`](29-LevelForm.eq_zero_of_innerAt_self.md#frag-f8437904)
 
@@ -55,7 +56,7 @@ content_hash: 681dca41b0cb
 ## 1 · `instance : NormedAddCommGroup (S.LevelForm H χ κ e)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9e1f51ed1545 noted=9e1f51ed1545 -->
@@ -76,7 +77,7 @@ instance : NormedAddCommGroup (S.LevelForm H χ κ e) :=
         smul_left := by simp
         definite := LevelForm.eq_zero_of_innerAt_self 1 })
 ```
-<sub>`frag:9fdc2c30` · L636–650 · uses [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`LevelForm.conj_innerAt`](28-LevelForm.conj_innerAt.md#frag-ffc2798f), [`LevelForm.innerAt`](25-LevelForm.innerAt.md#frag-c09dbd4c), [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +4 more</sub>
+<sub>`frag:9fdc2c30` · L636–650 · uses [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`LevelForm.conj_innerAt`](28-LevelForm.conj_innerAt.md#frag-ffc2798f), [`LevelForm.innerAt`](25-LevelForm.innerAt.md#frag-c09dbd4c), [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -45,15 +45,15 @@ content_hash: 5fd0487d92d2
 - [`kernelTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-3491d5b0) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 
 **Used by:**
-- [`exists_geometricSide_singleton_eq`](../TraceComparison.lean/20-exists_geometricSide_singleton_eq.md#frag-49b5034f) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`geometricSide_singleton_eq_zero_of_norm_ne_one`](../TraceComparison.lean/05-geometricSide_singleton_eq_zero_of_norm_ne_one.md#frag-95ebc042) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`exists_geometricSide_singleton_eq`](../TraceComparison.lean/20-exists_geometricSide_singleton_eq.md#frag-49b5034f) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 <!-- /frag:links -->
 
 <a id="frag-6ee4e207"></a>
 ## 1 · `exists_frameClass_eq_of_classIntegral_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6f1669a948d1 noted=6f1669a948d1 -->

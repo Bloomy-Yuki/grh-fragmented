@@ -54,7 +54,7 @@ content_hash: 43ef54d25395
 ## 1 · `repOff_eq_of_mem_trivialOn` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4c743061f2cf noted=4c743061f2cf -->

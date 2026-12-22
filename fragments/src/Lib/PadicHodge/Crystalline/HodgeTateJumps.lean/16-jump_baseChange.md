@@ -44,8 +44,8 @@ content_hash: 8a83dc5d3dfc
 - [`mem_hodgeTateMaps_of_span`](../HodgeTateForms.lean/04-mem_hodgeTateMaps_of_span.md#frag-e9d7cd99) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
 
 **Used by:**
-- [`IsConjSelfDualOfLevel.hasJumps_localLattice`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/09-IsConjSelfDualOfLevel.hasJumps_localLattice.md#frag-1fe75d4f) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
 - [`PadicPlaceEmbedding.jump_decompRep_comap`](../../../GaloisRep/Main/LocalConditions.lean/19-PadicPlaceEmbedding.jump_decompRep_comap.md#frag-7fbdca61) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`IsConjSelfDualOfLevel.hasJumps_localLattice`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/09-IsConjSelfDualOfLevel.hasJumps_localLattice.md#frag-1fe75d4f) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-46a03cc9"></a>

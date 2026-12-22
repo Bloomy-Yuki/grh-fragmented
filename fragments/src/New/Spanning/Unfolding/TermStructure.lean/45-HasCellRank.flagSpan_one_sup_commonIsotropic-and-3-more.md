@@ -54,8 +54,8 @@ content_hash: 62b3c8b28365
 
 **Used by:**
 - [`HasCellRank.linearIndependent_mkQ_frameImage_one_and_sup_eq`](../../RemainingTerms/Denominators.lean/10-HasCellRank.linearIndependent_mkQ_frameImage_one_and_sup_eq.md#frag-cd1cf147) · `src/New/Spanning/RemainingTerms/Denominators.lean`
-- [`CharsAgree.add_finrank_commonIsotropic_eq`](46-CharsAgree.add_finrank_commonIsotropic_eq.md#frag-74f0cc56)
 - [`HasCellRank.linearIndependent_mkQ_frameImage_coe_and_sup_eq`](../../RemainingTerms/Denominators.lean/09-HasCellRank.linearIndependent_mkQ_frameImage_coe_and_sup_eq.md#frag-eef8b574) · `src/New/Spanning/RemainingTerms/Denominators.lean`
+- [`CharsAgree.add_finrank_commonIsotropic_eq`](46-CharsAgree.add_finrank_commonIsotropic_eq.md#frag-74f0cc56)
 <!-- /frag:links -->
 
 <a id="frag-8f81871d"></a>

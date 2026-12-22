@@ -48,7 +48,7 @@ content_hash: 060d4eed974e
 ## 1 · `six_mul_sumInvPow_t` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4ec133889725 noted=4ec133889725 -->

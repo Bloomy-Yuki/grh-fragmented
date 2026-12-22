@@ -51,8 +51,8 @@ content_hash: 6dfba60c1f0d
 - [`Space.height_sum_le`](../../../../Lib/Weil/DualPair/KernelDecay.lean/18-Space.height_sum_le.md#frag-5a84c3d0) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 
 **Used by:**
-- [`integrable_downIntegrand`](17-integrable_downIntegrand.md#frag-2dd1cf13)
 - [`exists_upIntegrand_bound`](14-exists_upIntegrand_bound.md#frag-d47e1c57)
+- [`integrable_downIntegrand`](17-integrable_downIntegrand.md#frag-2dd1cf13)
 <!-- /frag:links -->
 
 <a id="frag-7831a75b"></a>

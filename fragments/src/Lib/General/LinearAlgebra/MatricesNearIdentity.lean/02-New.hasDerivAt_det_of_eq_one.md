@@ -38,9 +38,9 @@ content_hash: 444fca07f6da
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`hasDerivAt_det_posProj_add_mul`](../../../Weil/Fock/PolynomialVectors.lean/13-hasDerivAt_det_posProj_add_mul.md#frag-4b4806dc) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
-- [`isDerivedAction_detTwist`](../../../Weil/Fock/OscillatorPair.lean/18-isDerivedAction_detTwist.md#frag-c3274f90) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 - [`hasDerivAt_det_exp_smul`](14-hasDerivAt_det_exp_smul.md#frag-d5ed8908)
+- [`isDerivedAction_detTwist`](../../../Weil/Fock/OscillatorPair.lean/18-isDerivedAction_detTwist.md#frag-c3274f90) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`hasDerivAt_det_posProj_add_mul`](../../../Weil/Fock/PolynomialVectors.lean/13-hasDerivAt_det_posProj_add_mul.md#frag-4b4806dc) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 <!-- /frag:links -->
 
 <a id="frag-f3d077bc"></a>

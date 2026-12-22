@@ -42,15 +42,15 @@ content_hash: 4d183fe8ac05
 - [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`exists_isQuadraticStep`](19-exists_isQuadraticStep.md#frag-16e0a10b)
 - [`apply_eq_of_mem_inertiaGroup_of_sq_eq`](11-apply_eq_of_mem_inertiaGroup_of_sq_eq.md#frag-f5d28fb4)
+- [`exists_isQuadraticStep`](19-exists_isQuadraticStep.md#frag-16e0a10b)
 <!-- /frag:links -->
 
 <a id="frag-4f8e1895"></a>
 ## 1 · `inertiaGroup_le_decompGroup` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c9bdd94babba noted=c9bdd94babba -->

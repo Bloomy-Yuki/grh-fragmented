@@ -46,10 +46,10 @@ content_hash: 3581b8c04080
 - [`flat_left_of_isPullback_flat`](08-flat_left_of_isPullback_flat.md#frag-75736a6c)
 
 **Used by:**
+- [`exists_isTwistedReduction_isIsogeny`](../../CongruenceRelation/HeckeNeighbours.lean/28-exists_isTwistedReduction_isIsogeny.md#frag-b8a41217) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`exists_isAdditive_schemeMap_comp_eq_smul`](../../Deformation/TangentBound.lean/09-exists_isAdditive_schemeMap_comp_eq_smul.md#frag-13a959fb) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`ThetaObject.isIsogeny_smul_id`](../../HeckeTower/Model.lean/31-ThetaObject.isIsogeny_smul_id.md#frag-ac23d9f8) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`exists_isIsogenyOfMatrix`](../../Uniformisation/TorusModel.lean/18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`exists_isTwistedReduction_isIsogeny`](../../CongruenceRelation/HeckeNeighbours.lean/28-exists_isTwistedReduction_isIsogeny.md#frag-b8a41217) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 <!-- /frag:links -->
 
 <a id="frag-09cc8e9d"></a>

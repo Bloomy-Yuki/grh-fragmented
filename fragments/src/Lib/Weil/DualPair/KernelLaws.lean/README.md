@@ -37,7 +37,7 @@
 | 25 | [`modKernel_reindex`](25-modKernel_reindex.md) | lemma | 525–570 | — | — | ⬜ | *not described yet* |
 | 26 | [`Rows.modKernelStdSpace_block`](26-Rows.modKernelStdSpace_block.md) | lemma | 573–600 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FiniteAction.lean](../FiniteAction.lean/README.md)
+**Uses files:** [`src/Lib/Weil/DualPair/FiniteAction.lean`](../FiniteAction.lean/README.md)
 
-**Used by files:** [TameModulus.lean](../../../ClassField/HeckeCharacter/TameModulus.lean/README.md) · [LevelModulus.lean](../../../General/Algebra/LevelModulus.lean/README.md) · [Flip.lean](../Flip.lean/README.md) · [Seesaw.lean](../../Seesaw.lean/README.md) · [ThetaLiftGauge.lean](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/HeckeCharacter/TameModulus.lean`](../../../ClassField/HeckeCharacter/TameModulus.lean/README.md) · [`src/Lib/General/Algebra/LevelModulus.lean`](../../../General/Algebra/LevelModulus.lean/README.md) · [`src/Lib/Weil/DualPair/Flip.lean`](../Flip.lean/README.md) · [`src/Lib/Weil/Seesaw.lean`](../../Seesaw.lean/README.md) · [`src/New/UpperBound/Kernels/ThetaLiftGauge.lean`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/README.md)
 <!-- /frag:index -->

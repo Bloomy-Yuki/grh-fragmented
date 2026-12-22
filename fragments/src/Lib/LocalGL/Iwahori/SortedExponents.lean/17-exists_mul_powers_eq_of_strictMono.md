@@ -47,7 +47,7 @@ content_hash: c31696cd5b93
 ## 1 · `exists_mul_powers_eq_of_strictMono` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=75464b4feacc noted=75464b4feacc -->

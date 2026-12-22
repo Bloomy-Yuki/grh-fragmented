@@ -23,7 +23,7 @@
 | 11 | [`instance [h : HasGaussianIntegral a q] [h' : HasGaussianInt…`](11-instance-h-HasGaussianIntegral-a-q-h-HasGaussianInt.md) | instance | 219–230 | — | — | ⬜ | *not described yet* |
 | 12 | [`HasGaussianIntegral.pi`](12-HasGaussianIntegral.pi.md) | instance | 233–244 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../../../Adelic/Hecke/Basic.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Hecke/Basic.lean`](../../../Adelic/Hecke/Basic.lean/README.md)
 
-**Used by files:** [CayleyChart.lean](../../../DiscreteSeries/Haar/CayleyChart.lean/README.md) · [HolomorphicIntegrals.lean](../../Analysis/HolomorphicIntegrals.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Haar/CayleyChart.lean`](../../../DiscreteSeries/Haar/CayleyChart.lean/README.md) · [`src/Lib/General/Analysis/HolomorphicIntegrals.lean`](../../Analysis/HolomorphicIntegrals.lean/README.md)
 <!-- /frag:index -->

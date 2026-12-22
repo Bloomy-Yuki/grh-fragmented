@@ -45,15 +45,15 @@ content_hash: c42e4618a679
 
 **Used by:**
 - [`isContPeriodic_centreCoeff_lineShift`](23-isContPeriodic_centreCoeff_lineShift.md#frag-0566ab52)
-- [`ShearInvariant.partialMean_radicalCentre_mul`](38-ShearInvariant.partialMean_radicalCentre_mul.md#frag-a7f5ad0a)
 - [`shiftedMean_rat_add`](30-shiftedMean_rat_add.md#frag-e6f95398)
+- [`ShearInvariant.partialMean_radicalCentre_mul`](38-ShearInvariant.partialMean_radicalCentre_mul.md#frag-a7f5ad0a)
 <!-- /frag:links -->
 
 <a id="frag-3e352d98"></a>
 ## 1 · `centreCoeff_rat_mul_of_actsOnFrame_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a6b9796afd5d noted=a6b9796afd5d -->

@@ -49,8 +49,8 @@ content_hash: 1d9c8f9e51ce
 - [`mem_localLevel`](../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-da456619) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`heckeEigenvalues_mem_heckeAlgebra`](../../../New/Congruences/FirstOrder/TiedTraces.lean/13-heckeEigenvalues_mem_heckeAlgebra.md#frag-419a0679) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`exists_localOperators_aeval_hecke`](33-exists_localOperators_aeval_hecke.md#frag-a720f3ac)
+- [`heckeEigenvalues_mem_heckeAlgebra`](../../../New/Congruences/FirstOrder/TiedTraces.lean/13-heckeEigenvalues_mem_heckeAlgebra.md#frag-419a0679) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 
 <a id="frag-2694e2d0"></a>

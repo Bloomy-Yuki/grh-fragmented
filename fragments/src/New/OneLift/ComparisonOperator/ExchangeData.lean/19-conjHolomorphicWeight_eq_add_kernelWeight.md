@@ -59,8 +59,8 @@ content_hash: c070fb9a0bec
 
 **Used by:**
 - [`conjHolomorphicWeight_of_eq_one`](20-conjHolomorphicWeight_of_eq_one.md#frag-3371886c)
-- [`polyVector_letterPoly_mem_holomorphicData`](../ThreeExchanges.lean/32-polyVector_letterPoly_mem_holomorphicData.md#frag-ad780644) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`conjHolomorphicWeight_of_eq_neg_one`](21-conjHolomorphicWeight_of_eq_neg_one.md#frag-dc8f55ca)
+- [`polyVector_letterPoly_mem_holomorphicData`](../ThreeExchanges.lean/32-polyVector_letterPoly_mem_holomorphicData.md#frag-ad780644) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-ce873f88"></a>

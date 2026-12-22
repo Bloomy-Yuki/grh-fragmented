@@ -51,7 +51,7 @@ content_hash: ee581fd60315
 ## 1 · `IsNeighbourVector.smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f997abf134fc noted=f997abf134fc -->

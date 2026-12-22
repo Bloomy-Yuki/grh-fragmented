@@ -49,17 +49,17 @@ content_hash: e8112b41e998
 - [`mem_unipotent_iff_besselProj_eq_one`](36-mem_unipotent_iff_besselProj_eq_one.md#frag-627b40ab)
 
 **Used by:**
-- [`mul_inv_inclX_leviPart_mem`, `leviPart_eq_one_iff`, `leviPart_mem_Gamma`, `continuous_leviPart`, `leviPart_inclX`](../Equivariant.lean/03-continuous_leviPart-and-4-more.md#frag-27ca2e16) · `src/Lib/Weil/Periods/Equivariant.lean`
 - [`isCocompact_ratBessel`](../BesselIntegral.lean/04-isCocompact_ratBessel.md#frag-4634a575) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 - [`integral_besselMeasure_eq_of_mean`](../BesselIntegral.lean/12-integral_besselMeasure_eq_of_mean.md#frag-e1625916) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 - [`leviPart`](../Equivariant.lean/02-leviPart.md#frag-fb08c153) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`continuous_leviPart`, `mul_inv_inclX_leviPart_mem`, `leviPart_inclX`, `leviPart_eq_one_iff`, `leviPart_mem_Gamma`](../Equivariant.lean/03-continuous_leviPart-and-4-more.md#frag-d9862b7b) · `src/Lib/Weil/Periods/Equivariant.lean`
 <!-- /frag:links -->
 
 <a id="frag-a1d8f13d"></a>
 ## 1 · `exists_besselGroup_proj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=648e089ce2c6 noted=648e089ce2c6 -->

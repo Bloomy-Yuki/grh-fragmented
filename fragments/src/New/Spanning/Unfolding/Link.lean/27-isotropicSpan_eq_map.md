@@ -50,7 +50,7 @@ content_hash: 3932054c6bb9
 ## 1 · `isotropicSpan_eq_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=36538c76f80a noted=36538c76f80a -->

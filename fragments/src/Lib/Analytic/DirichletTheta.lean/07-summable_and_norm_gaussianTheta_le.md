@@ -40,11 +40,11 @@ content_hash: 9c061f94e97f
 - [`norm_gaussianMonomial_le`](06-norm_gaussianMonomial_le.md#frag-7be5dffa)
 
 **Used by:**
-- [`mollifier_differentiableOn_and_bounded`](../QuadraticTwist.lean/04-mollifier_differentiableOn_and_bounded.md#frag-1b963b60) · `src/Lib/Analytic/QuadraticTwist.lean`
 - [`norm_thetaSeries_le`](08-norm_thetaSeries-and-1-more.md#frag-1f96ae29)
-- [`norm_gaussianTheta_char_le`](23-norm_gaussianTheta_char_le.md#frag-22cfcea2)
-- [`sum_sq_thetaSeries_jacobiSym_le`](../QuadraticTwist.lean/20-sum_sq_thetaSeries_jacobiSym_le.md#frag-854d4730) · `src/Lib/Analytic/QuadraticTwist.lean`
 - [`mellin_gaussianTheta`](12-mellin_gaussianTheta.md#frag-90ea9d10)
+- [`norm_gaussianTheta_char_le`](23-norm_gaussianTheta_char_le.md#frag-22cfcea2)
+- [`mollifier_differentiableOn_and_bounded`](../QuadraticTwist.lean/04-mollifier_differentiableOn_and_bounded.md#frag-1b963b60) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`sum_sq_thetaSeries_jacobiSym_le`](../QuadraticTwist.lean/20-sum_sq_thetaSeries_jacobiSym_le.md#frag-854d4730) · `src/Lib/Analytic/QuadraticTwist.lean`
 <!-- /frag:links -->
 
 <a id="frag-025c6b14"></a>

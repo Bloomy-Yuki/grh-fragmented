@@ -33,7 +33,7 @@
 | 21 | [`isVacuumCombination_vacuumDatum`](21-isVacuumCombination_vacuumDatum.md) | lemma | 560–571 | — | — | ⬜ | *not described yet* |
 | 22 | [`isAdmissibleCombination_vacuumDatum_indicator`](22-isAdmissibleCombination_vacuumDatum_indicator.md) | lemma | 574–596 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [KernelLaws.lean](../../../../Lib/Weil/DualPair/KernelLaws.lean/README.md) · [Divisibility.lean](../../../Derivatives/Vacuum/Divisibility.lean/README.md) · [JetConjugatesAndBounds.lean](../JetConjugatesAndBounds.lean/README.md)
+**Uses files:** [`src/Lib/Weil/DualPair/KernelLaws.lean`](../../../../Lib/Weil/DualPair/KernelLaws.lean/README.md) · [`src/New/Derivatives/Vacuum/Divisibility.lean`](../../../Derivatives/Vacuum/Divisibility.lean/README.md) · [`src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`](../JetConjugatesAndBounds.lean/README.md)
 
-**Used by files:** [ChainValuation.lean](../../Divisibility/ChainValuation.lean/README.md) · [DefiniteKernelSize.lean](../DefiniteKernelSize.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Divisibility/ChainValuation.lean`](../../Divisibility/ChainValuation.lean/README.md) · [`src/New/UpperBound/Kernels/DefiniteKernelSize.lean`](../DefiniteKernelSize.lean/README.md)
 <!-- /frag:index -->

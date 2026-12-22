@@ -47,7 +47,7 @@ content_hash: 0ebc2bbc0c0c
 ## 1 · `piTensorElem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=817ca6d520d9 noted=817ca6d520d9 -->

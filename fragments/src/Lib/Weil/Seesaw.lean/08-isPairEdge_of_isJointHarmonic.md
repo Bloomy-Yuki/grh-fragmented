@@ -53,7 +53,7 @@ content_hash: 951d39a3b941
 ## 1 · `isPairEdge_of_isJointHarmonic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc94e7507976 noted=bc94e7507976 -->

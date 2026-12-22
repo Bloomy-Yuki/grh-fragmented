@@ -41,8 +41,8 @@ content_hash: "837880372535"
 
 **Used by:**
 - [`groupRingEval_element_union`](18-groupRingEval_element_union.md#frag-f09f73d5)
-- [`ellVal_one_element_singleton_le`](../StickelbergerLine.lean/23-ellVal_one_element_singleton_le.md#frag-a18ddca3) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`isFromU1_pointChar`](../StickelbergerLine.lean/02-isFromU1_pointChar.md#frag-fb55a8c1) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`ellVal_one_element_singleton_le`](../StickelbergerLine.lean/23-ellVal_one_element_singleton_le.md#frag-a18ddca3) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 <!-- /frag:links -->
 
 <a id="frag-9a240a82"></a>

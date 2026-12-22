@@ -54,7 +54,7 @@ content_hash: 1541f1adf2e8
 ## 1 · `algFormEquiv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1d1afcb98164 noted=1d1afcb98164 -->

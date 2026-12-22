@@ -39,15 +39,15 @@ content_hash: 82f8b871718e
 - [`J₁`, `frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`RealPlace.volumeRatio_eq_norm_det`](12-RealPlace.frameLeftInverse_mul_frameCols-and-3-more.md#frag-5290414a)
+- [`frameVolume_pos`](04-frameVolume_pos.md#frag-fb40649b)
 - [`frameVolume_mul_left`](05-frameVolume_mul_left.md#frag-58ddb814)
-- [`frameVolume_pos`](04-frameVolume_pos.md#frag-c95db84c)
 - [`volumeRatio`](07-volumeRatio.md#frag-ca537f51)
-- [`RealPlace.differenceX₀_eq_add`](37-RealPlace.differenceX0_eq_add.md#frag-134f5b53)
-- [`RealPlace.frameX₀Part_unipotentOf_inv_mul`](44-RealPlace.frameX0Part_unipotentOf_inv_mul.md#frag-4ce4b8b7)
+- [`RealPlace.volumeRatio_eq_norm_det`](12-RealPlace.frameLeftInverse_mul_frameCols-and-3-more.md#frag-5290414a)
+- [`RealPlace.differenceX₀_eq_add`](37-RealPlace.differenceX0_eq_add.md#frag-21357c66)
 - [`RealPlace.exists_majorant_volumeRatio_inv_pow`](43-RealPlace.exists_majorant_volumeRatio_inv_pow.md#frag-8510b8d3)
-- [`frameX₀Part_eichlerShift_inv_mul`](../SchurOrbit.lean/14-frameX0Part_eichlerShift_inv_mul.md#frag-8c301260) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`IsLatticeTranslate.frameX₀Part_eq`](../SchurOrbit.lean/13-IsLatticeTranslate.frameX0Part_eq.md#frag-92c364eb) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`RealPlace.frameX₀Part_unipotentOf_inv_mul`](44-RealPlace.frameX0Part_unipotentOf_inv_mul.md#frag-8f739982)
+- [`IsLatticeTranslate.frameX₀Part_eq`](../SchurOrbit.lean/13-IsLatticeTranslate.frameX0Part_eq.md#frag-d89f9054) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`frameX₀Part_eichlerShift_inv_mul`](../SchurOrbit.lean/14-frameX0Part_eichlerShift_inv_mul.md#frag-abe292d9) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`HasCellRank.exists_majorant_lintegral_le_kernelBound`](../SchurOrbit.lean/20-HasCellRank.exists_majorant_lintegral_le_kernelBound.md#frag-d852ef60) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 <!-- /frag:links -->
 

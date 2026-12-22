@@ -49,14 +49,14 @@ content_hash: 0dbea79ba32c
 - [`cyclotomicInv`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-9ab393c2) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
-- [`isFiniteTypeAt_and_hasJumpsAt_of_conjPlace`](../AttachedRepresentations.lean/17-isFiniteTypeAt_and_hasJumpsAt_of_conjPlace.md#frag-07952081) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`ribet_columns`](../../FirstOrder/RibetElement.lean/10-ribet_columns.md#frag-417810d7) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`IsConjSelfDualOfLevel`](25-IsConjSelfDualOfLevel.md#frag-905cdd3d)
 - [`eventually_exists_twistedLattice_and_block_lattices`](../../FirstOrder/RibetElement.lean/07-eventually_exists_twistedLattice_and_block_lattices.md#frag-a0921f73) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`ribet_columns`](../../FirstOrder/RibetElement.lean/10-ribet_columns.md#frag-417810d7) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`isTraceIdeal_withConjInv`](../../FirstOrder/TraceRelations.lean/12-isTraceIdeal_withConjInv.md#frag-c1b980e0) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`IsTraceIdeal.of_isLatticeIn`](../../FirstOrder/TraceRelations.lean/14-IsTraceIdeal.of_isLatticeIn.md#frag-ba4503a6) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`New.Selmer.isConjSelfDual_of_attached`](../AttachedRepresentations.lean/14-New.Selmer.isConjSelfDual_of_attached.md#frag-bf617947) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`isTraceIdeal_withConjInv`](../../FirstOrder/TraceRelations.lean/12-isTraceIdeal_withConjInv.md#frag-c1b980e0) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`isFiniteTypeAt_and_hasJumpsAt_of_conjPlace`](../AttachedRepresentations.lean/17-isFiniteTypeAt_and_hasJumpsAt_of_conjPlace.md#frag-07952081) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`IsRepOfType.twist_avatar`](../AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-cdc0c372) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`IsConjSelfDualOfLevel`](25-IsConjSelfDualOfLevel.md#frag-905cdd3d)
 <!-- /frag:links -->
 
 <a id="frag-88e78560"></a>

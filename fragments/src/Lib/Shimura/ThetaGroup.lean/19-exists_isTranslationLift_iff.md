@@ -45,9 +45,9 @@ content_hash: 176834b5db3b
 - [`pull_id`](../../General/Geometry/LineBundles.lean/49-pull_picClass-and-2-more.md#frag-b8ad183b) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`eq_zero_of_pairing_eq_zero`](../ThetaModuli/ThetaFamilyRigidity.lean/29-eq_zero_of_pairing_eq_zero.md#frag-193b9ee6) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
-- [`FullLevelStructure.exists_isTranslationLift`](../ThetaModuli/ThetaFamilyRigidity.lean/25-FullLevelStructure.exists_isTranslationLift.md#frag-67ebecbd) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`exists_hom_of_hasThetaCoords`](../ArcExtension.lean/21-exists_hom_of_hasThetaCoords.md#frag-d16ddadc) · `src/Lib/Shimura/ArcExtension.lean`
+- [`FullLevelStructure.exists_isTranslationLift`](../ThetaModuli/ThetaFamilyRigidity.lean/25-FullLevelStructure.exists_isTranslationLift.md#frag-67ebecbd) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`eq_zero_of_pairing_eq_zero`](../ThetaModuli/ThetaFamilyRigidity.lean/29-eq_zero_of_pairing_eq_zero.md#frag-193b9ee6) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 <!-- /frag:links -->
 
 <a id="frag-2d6faf32"></a>

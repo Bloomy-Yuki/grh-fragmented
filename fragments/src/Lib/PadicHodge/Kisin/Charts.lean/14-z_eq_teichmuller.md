@@ -39,21 +39,21 @@ content_hash: efb136e1a5b8
 - [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a)
 
 **Used by:**
-- [`exists_inertia_smul_z_eq_teichmuller`](../../../../New/Congruences/Lifting/TameCharts.lean/12-exists_inertia_smul_z_eq_teichmuller.md#frag-0475fbf2) · `src/New/Congruences/Lifting/TameCharts.lean`
 - [`z_dvd_sub`](../Bicommutant.lean/28-z_dvd_sub.md#frag-0f60d0d9) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
-- [`tau_mul_z_dvd_smul_sub`](../../RadiusLemma.lean/08-tau_mul_z_dvd_smul_sub.md#frag-46ea0f34) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`exists_inertia_smul_z_eq_teichmuller_mul`](../../../../New/Congruences/Lifting/TameCharts.lean/14-exists_inertia_smul_z_eq_teichmuller_mul.md#frag-62e25480) · `src/New/Congruences/Lifting/TameCharts.lean`
 - [`phi_pow_z`](35-phi_pow_z-and-1-more.md#frag-8aae39ec)
 - [`Chart.exists_smul_z_eq_of_transitive`](../KummerChartExistence.lean/15-Chart.exists_smul_z_eq_of_transitive.md#frag-901c1d29) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
-- [`exists_tameChart`](../../../../New/Congruences/Lifting/TameCharts.lean/16-exists_tameChart.md#frag-bbf44b58) · `src/New/Congruences/Lifting/TameCharts.lean`
 - [`frobEnd_pow_ainfToBPlus_z`](../../RadiusLemma.lean/07-frobEnd_pow_ainfToBPlus-and-1-more.md#frag-c91f126c) · `src/Lib/PadicHodge/RadiusLemma.lean`
+- [`tau_mul_z_dvd_smul_sub`](../../RadiusLemma.lean/08-tau_mul_z_dvd_smul_sub.md#frag-46ea0f34) · `src/Lib/PadicHodge/RadiusLemma.lean`
+- [`exists_inertia_smul_z_eq_teichmuller`](../../../../New/Congruences/Lifting/TameCharts.lean/12-exists_inertia_smul_z_eq_teichmuller.md#frag-0475fbf2) · `src/New/Congruences/Lifting/TameCharts.lean`
+- [`exists_inertia_smul_z_eq_teichmuller_mul`](../../../../New/Congruences/Lifting/TameCharts.lean/14-exists_inertia_smul_z_eq_teichmuller_mul.md#frag-62e25480) · `src/New/Congruences/Lifting/TameCharts.lean`
+- [`exists_tameChart`](../../../../New/Congruences/Lifting/TameCharts.lean/16-exists_tameChart.md#frag-bbf44b58) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-00bf65c7"></a>
 ## 1 · `z_eq_teichmuller` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4a71684c0cf7 noted=4a71684c0cf7 -->

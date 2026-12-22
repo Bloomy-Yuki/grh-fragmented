@@ -43,21 +43,21 @@ content_hash: 4ef7de25ede7
 - [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`sortedParamY_block`](24-sortedParamY_block.md#frag-2ddeb842)
-- [`weightY_eq_weightX_add`, `two_mul_weightY`](27-twiceBlockEntry_n_sub_one-and-4-more.md#frag-30e892fa)
 - [`isHCParam_paramY`](../Rows.lean/30-isHCParam_paramY.md#frag-7d6dfb8d) · `src/New/UpperBound/Objects/Rows.lean`
-- [`sum_sortedParamY`](34-sum_sortedParamY.md#frag-7e8c302b)
 - [`sortedParamY_n_sub_one`](23-sortedParamY_n_sub_one.md#frag-8df39ade)
-- [`branchExponent_eq`](35-branchExponent_eq.md#frag-98a70f5c)
-- [`sortedParamY_sub_paramX`](26-sortedParamY_sub_paramX.md#frag-c5cec054)
+- [`sortedParamY_block`](24-sortedParamY_block.md#frag-2ddeb842)
 - [`weightY`](25-weightY.md#frag-f3030c70)
+- [`sortedParamY_sub_paramX`](26-sortedParamY_sub_paramX.md#frag-e1486f07)
+- [`weightY_eq_weightX_add`, `two_mul_weightY`](27-twiceBlockEntry_n_sub_one-and-4-more.md#frag-30e892fa)
+- [`sum_sortedParamY`](34-sum_sortedParamY.md#frag-801d7d32)
+- [`branchExponent_eq`](35-branchExponent_eq.md#frag-98a70f5c)
 <!-- /frag:links -->
 
 <a id="frag-798b2bb7"></a>
 ## 1 · `sortedParamY` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4fb3513890dd noted=4fb3513890dd -->

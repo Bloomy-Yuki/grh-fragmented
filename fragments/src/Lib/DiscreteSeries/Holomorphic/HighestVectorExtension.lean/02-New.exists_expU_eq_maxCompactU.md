@@ -48,8 +48,8 @@ content_hash: b1125003ca06
 
 **Used by:**
 - [`exists_conj_diagTorusK`](../../Character/WeylCharacterFormula.lean/40-exists_conj_diagTorusK.md#frag-133d4326) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`exists_analytic_path`](11-exists_analytic_path.md#frag-6b924328)
 - [`New.exists_eq_expU_mul_expU`](03-New.exists_eq_expU_mul_expU.md#frag-cb063457)
+- [`exists_analytic_path`](11-exists_analytic_path.md#frag-6b924328)
 <!-- /frag:links -->
 
 <a id="frag-85a94368"></a>

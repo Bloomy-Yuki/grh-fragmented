@@ -43,7 +43,7 @@
 | 31 | [`formalDegree_mul_integral_norm_sq_besselAverage`](31-formalDegree_mul_integral_norm_sq_besselAverage.md) | lemma | 732–778 | — | — | ⬜ | *not described yet* |
 | 32 | [`besselBallVolume_le_of_period`](32-besselBallVolume_le_of_period.md) | lemma | 781–825 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SchurBound.lean](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/README.md) · [PositionGroup.lean](../../../Appendix/DiscreteSeries/PositionGroup.lean/README.md) · [Average.lean](../Average.lean/README.md) · [Basic.lean](../Basic.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bessel/SchurBound.lean`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/README.md) · [`src/New/Appendix/DiscreteSeries/PositionGroup.lean`](../../../Appendix/DiscreteSeries/PositionGroup.lean/README.md) · [`src/New/Spanning/Bessel/Average.lean`](../Average.lean/README.md) · [`src/New/Spanning/Bessel/Basic.lean`](../Basic.lean/README.md)
 
-**Used by files:** [CutTailBound.lean](../CutTailBound.lean/README.md) · [SchurBound.lean](../SchurBound.lean/README.md) · [PoincareSeries.lean](../../Unfolding/PoincareSeries.lean/README.md)
+**Used by files:** [`src/New/Spanning/Bessel/CutTailBound.lean`](../CutTailBound.lean/README.md) · [`src/New/Spanning/Bessel/SchurBound.lean`](../SchurBound.lean/README.md) · [`src/New/Spanning/Unfolding/PoincareSeries.lean`](../../Unfolding/PoincareSeries.lean/README.md)
 <!-- /frag:index -->

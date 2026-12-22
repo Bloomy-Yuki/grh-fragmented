@@ -45,15 +45,15 @@ content_hash: 0a53c13b36f6
 **Used by:**
 - [`UniversalFamily.isHolomorphicImmersionAt_datumPoint`](../../IntegralModel/BallImmersion.lean/07-UniversalFamily.isHolomorphicImmersionAt_datumPoint.md#frag-14420723) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`holomorphicAt_point`](../../IntegralModel/BallImmersion.lean/08-holomorphicAt_point.md#frag-48855b44) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
-- [`IsBallFamily`](26-IsBallFamily.md#frag-7099d777)
 - [`AnalyticFamily.exists_ballPoint_eq`](22-AnalyticFamily.exists_ballPoint_eq.md#frag-ff32bde9)
+- [`IsBallFamily`](26-IsBallFamily.md#frag-7099d777)
 <!-- /frag:links -->
 
 <a id="frag-6fce54f3"></a>
 ## 1 · `AnalyticFamily.ballPoint` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c99334012bc0 noted=c99334012bc0 -->

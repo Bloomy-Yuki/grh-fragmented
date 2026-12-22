@@ -49,7 +49,7 @@ content_hash: 4da8141f591e
 ## 1 · `IsForm.comp_mul_right` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=72e545671996 noted=72e545671996 -->

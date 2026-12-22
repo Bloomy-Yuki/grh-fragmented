@@ -45,11 +45,11 @@ content_hash: 76d319a44414
 - [`integrated`](../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
-- [`lift_piTensor_integratedRep`](20-lift_piTensor_integratedRep.md#frag-3ba51528)
 - [`isThetaLift_thetaKernel`](../CompactLift/DefiniteThetaLift.lean/07-isThetaLift_thetaKernel.md#frag-614e688c) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`IsHalfEdge`](14-IsHalfEdge.md#frag-787a78a3)
-- [`IsEdge.isArrow`](28-IsEdge.isArrow.md#frag-b36c767e)
+- [`lift_piTensor_integratedRep`](20-lift_piTensor_integratedRep.md#frag-3ba51528)
 - [`integral_mul_lift_eq_lift_piTensor`](21-integral_mul_lift_eq_lift_piTensor.md#frag-c851d9cc)
+- [`IsEdge.isArrow`](28-IsEdge.isArrow.md#frag-b36c767e)
 - [`IsEdge.exists_petersson_lift_eq_mul`](30-IsEdge.exists_petersson_lift_eq_mul.md#frag-db19c7cd)
 <!-- /frag:links -->
 
@@ -57,7 +57,7 @@ content_hash: 76d319a44414
 ## 1 · `ThetaKernel.HasRealPart` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2627aa08f9fa noted=2627aa08f9fa -->

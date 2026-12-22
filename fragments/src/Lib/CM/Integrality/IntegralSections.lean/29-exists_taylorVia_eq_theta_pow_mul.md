@@ -54,7 +54,7 @@ content_hash: 83ac9e451e62
 ## 1 · `exists_taylorVia_eq_theta_pow_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e0df4e7ab075 noted=e0df4e7ab075 -->

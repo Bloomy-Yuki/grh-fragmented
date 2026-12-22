@@ -40,6 +40,7 @@ content_hash: 5a1c882d9a70
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`Patching.localFormRep`, `Patching.embedAtSplit`](02-Patching.embedAtSplit-and-1-more.md#frag-27047a28)
+- [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`continuous_ofSplitPlace`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/16-continuous_ofSplitPlace.md#frag-c1c98a79) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
@@ -50,7 +51,7 @@ content_hash: 5a1c882d9a70
 ## 1 · `instance : IsSmoothRep (localFormRep V κ hw).ρ` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a7de07399b6e noted=a7de07399b6e -->
@@ -77,7 +78,7 @@ instance : IsSmoothRep (localFormRep V κ hw).ρ := by
   filter_upwards [h_open.mem_nhds (by simp)] with g hg
   exact Subtype.ext (funext hg)
 ```
-<sub>`frag:51366268` · L74–94 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Patching.localFormRep`](02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`Patching.embedAtSplit`](02-Patching.embedAtSplit-and-1-more.md#frag-7f4e6ebd), [`continuous_ofSplitPlace`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/16-continuous_ofSplitPlace.md#frag-c1c98a79), [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51)</sub>
+<sub>`frag:51366268` · L74–94 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Patching.localFormRep`](02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`Patching.embedAtSplit`](02-Patching.embedAtSplit-and-1-more.md#frag-7f4e6ebd), [`continuous_ofSplitPlace`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/16-continuous_ofSplitPlace.md#frag-c1c98a79) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

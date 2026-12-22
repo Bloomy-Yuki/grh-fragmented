@@ -33,7 +33,7 @@
 | 21 | [`exists_openNormalSubgroup_apply_eq`](21-exists_openNormalSubgroup_apply_eq.md) | lemma | 661–685 | — | — | ⬜ | *not described yet* |
 | 22 | [`existsUnique_unramified_char`](22-existsUnique_unramified_char.md) | lemma | 688–738 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DecompositionCyclotomic.lean](../DecompositionCyclotomic.lean/README.md) · [ValuationSubrings.lean](../ValuationSubrings.lean/README.md) · [ProfiniteCharacters.lean](../../../General/Groups/ProfiniteCharacters.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Places/DecompositionCyclotomic.lean`](../DecompositionCyclotomic.lean/README.md) · [`src/Lib/ClassField/Places/ValuationSubrings.lean`](../ValuationSubrings.lean/README.md) · [`src/Lib/General/Groups/ProfiniteCharacters.lean`](../../../General/Groups/ProfiniteCharacters.lean/README.md)
 
-**Used by files:** [KummerCyclicClasses.lean](../../GaloisCohomology/KummerCyclicClasses.lean/README.md) · [DecompositionCompletion.lean](../DecompositionCompletion.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`](../../GaloisCohomology/KummerCyclicClasses.lean/README.md) · [`src/Lib/ClassField/Places/DecompositionCompletion.lean`](../DecompositionCompletion.lean/README.md)
 <!-- /frag:index -->

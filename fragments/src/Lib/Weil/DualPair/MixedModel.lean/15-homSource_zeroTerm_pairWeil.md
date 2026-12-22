@@ -60,9 +60,9 @@ content_hash: f58fa79bc7a3
 - [`det_eq_divStar_mul`](14-det_eq_divStar_mul.md#frag-ef2a6830)
 
 **Used by:**
+- [`lineTerm_pairWeil_levi`](../../../SiegelWeil/Tower/LineTerms.lean/06-lineTerm_pairWeil_levi.md#frag-ec3e4acd) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`homSlice_levi`](17-homSlice_levi.md#frag-09f7b7b4)
 - [`homSlice_radicalElement`](18-homSlice_radicalElement.md#frag-4ca6f116)
-- [`lineTerm_pairWeil_levi`](../../../SiegelWeil/Tower/LineTerms.lean/06-lineTerm_pairWeil_levi.md#frag-ec3e4acd) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 <!-- /frag:links -->
 
 <a id="frag-c088a686"></a>

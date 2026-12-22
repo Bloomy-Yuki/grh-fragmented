@@ -42,18 +42,18 @@ content_hash: 211123e3f18f
 - [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
-- [`length_dualSelmer_le`](../Mirror.lean/25-length_dualSelmer_le.md#frag-71c2f98d) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`mem_conjDualHom_of_apply_eq`](../Mirror.lean/24-mem_conjDualHom_of_apply_eq.md#frag-950841a7) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`length_dualSelmer_le`](../Mirror.lean/25-length_dualSelmer_le.md#frag-71c2f98d) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`congruenceTerm`](03-congruenceTerm-and-3-more.md#frag-e715ffcc)
 - [`smul_apply_eq_zero_of_mem_conjDualHom`](36-smul_apply_eq_zero_of_mem_conjDualHom.md#frag-a521ff2f)
 - [`congruenceTerm_le`](37-congruenceTerm_le.md#frag-d583a8a7)
-- [`congruenceTerm`](03-congruenceTerm-and-3-more.md#frag-e715ffcc)
 <!-- /frag:links -->
 
 <a id="frag-f330bdf5"></a>
 ## 1 · `conjDualHom` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1211b7aeed26 noted=1211b7aeed26 -->

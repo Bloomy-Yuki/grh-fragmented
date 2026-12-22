@@ -46,7 +46,7 @@ content_hash: 2511b41da0be
 - [`relFreeAb.shortExact`](../../Etale/RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-b2a037b4) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 
 **Used by:**
-- [`DepthVanishing.subsingleton_of_isWeaklyRegular`](09-DepthVanishing.subsingleton_of_isWeaklyRegular.md#frag-7e2731cf)
+- [`DepthVanishing.subsingleton_of_isWeaklyRegular`](09-DepthVanishing.subsingleton_of_isWeaklyRegular.md#frag-b90ea75e)
 <!-- /frag:links -->
 
 <a id="frag-ec11b78d"></a>

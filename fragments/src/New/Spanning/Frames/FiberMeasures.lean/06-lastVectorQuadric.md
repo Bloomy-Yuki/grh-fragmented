@@ -41,25 +41,25 @@ content_hash: 4ad894ce2004
 - [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`eventually_fiberPairing_eq`](../TopFloor.lean/19-eventually_fiberPairing_eq.md#frag-236e3a2f) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`IntegralPlace.ae_vectorOfLastEntry_mem_lastVectorQuadric`](15-IntegralPlace.ae_vectorOfLastEntry_mem_lastVectorQuadric.md#frag-247c7bfb)
-- [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](../../MainTerm/SiegelTopBound.lean/24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-34ad38cc) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`integrable_fiberPairing_vectorOfLastEntry`](../TopFloor.lean/25-integrable_fiberPairing_vectorOfLastEntry.md#frag-38ea2ae4) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`mulVec_mem_lastVectorQuadric`](../TopFloor.lean/05-mulVec_mem_lastVectorQuadric.md#frag-4860e682) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`orbitPoint_mem_lastVectorQuadric`](../TopFloor.lean/09-orbitPoint_mem_lastVectorQuadric.md#frag-5b81a8fc) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`continuous_lastEntryDensity`](../TopFloor.lean/24-continuous_lastEntryDensity.md#frag-7dccfdde) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`exists_section_orbitPoint`](../TopFloor.lean/18-exists_section_orbitPoint.md#frag-f5cc4c99) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`eventually_fiberPairing_eq`](../TopFloor.lean/19-eventually_fiberPairing_eq.md#frag-c844a3e4) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`exists_step_function_eqOn_fiberPairing`](../TopFloor.lean/20-exists_step_function_eqOn_fiberPairing.md#frag-7e026e94) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`floorForm_top_eq_integral_floorQuadric`](../TopFloor.lean/21-floorForm_top_eq_integral_floorQuadric.md#frag-c0421b1d) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`integral_lastEntryDensity`](../TopFloor.lean/23-integral_lastEntryDensity.md#frag-de5e708e) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`exists_section_orbitPoint`](../TopFloor.lean/18-exists_section_orbitPoint.md#frag-f5cc4c99) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`continuous_lastEntryDensity`](../TopFloor.lean/24-continuous_lastEntryDensity.md#frag-7dccfdde) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`integrable_fiberPairing_vectorOfLastEntry`](../TopFloor.lean/25-integrable_fiberPairing_vectorOfLastEntry.md#frag-38ea2ae4) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`IsFillingData.exists_step_sum_fiberPairing`](../../MainTerm/SiegelTopBound.lean/18-IsFillingData.exists_step_sum_fiberPairing.md#frag-fc0e7898) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](../../MainTerm/SiegelTopBound.lean/24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-34ad38cc) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-5b4805e1"></a>
 ## 1 · `lastVectorQuadric` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=324ecb30ebd4 noted=324ecb30ebd4 -->

@@ -46,7 +46,7 @@ content_hash: 95821fc5355c
 ## 1 · `instance : Module.Finite ℤ_[ℓ] O` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52ad5dea5074 noted=52ad5dea5074 -->

@@ -60,7 +60,7 @@ content_hash: 35e8ac80cd0f
 ## 1 · `exists_eq_sub_scalingGenerator` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c439026a66f2 noted=c439026a66f2 -->

@@ -47,7 +47,7 @@ content_hash: 2e53e3272172
 ## 1 · `localPrimeSumTotal_nonneg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4728d99b64c2 noted=4728d99b64c2 -->

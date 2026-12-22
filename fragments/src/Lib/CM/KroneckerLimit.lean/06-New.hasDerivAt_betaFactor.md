@@ -39,8 +39,8 @@ content_hash: d8ae6b35a308
 - [`New.betaFactor`](04-New.betaFactor.md#frag-ab3d12c9)
 
 **Used by:**
-- [`New.kronecker_limit`](22-New.kronecker_limit.md#frag-a26d9d9c)
 - [`New.continuousWithinAt_regularPart`](19-New.continuousWithinAt_regularPart.md#frag-dabb0798)
+- [`New.kronecker_limit`](22-New.kronecker_limit.md#frag-a26d9d9c)
 <!-- /frag:links -->
 
 <a id="frag-07995b7f"></a>

@@ -48,10 +48,10 @@ content_hash: a7284a3d8c78
 
 **Used by:**
 - [`New.IsLocalArtin.exists_frob_of_isUniformiser`](../../Local/ArtinMap.lean/08-New.IsLocalArtin.exists_frob_of_isUniformiser.md#frag-04589913) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`New.IsLocalGalois.exists_isFrob`, `New.IsLocalGalois.denseRange_frob_pow_mul_inertia`, `New.IsLocalGalois.isIntegral_valRingBelow`](05-New.IsLocalGalois.exists_isFrob-and-2-more.md#frag-1eeda320)
-- [`pairMapH2_classOfInvariant_of_ordRat_eq`](../../Local/InvariantMap.lean/07-pairMapH2_classOfInvariant_of_ordRat_eq.md#frag-51eccb9b) · `src/Lib/ClassField/Local/InvariantMap.lean`
-- [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-7144f842) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`valuation_smul_div_sub_lt_one`](../../Local/ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-f1528acf) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-7144f842) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`pairMapH2_classOfInvariant_of_ordRat_eq`](../../Local/InvariantMap.lean/07-pairMapH2_classOfInvariant_of_ordRat_eq.md#frag-51eccb9b) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`New.IsLocalGalois.exists_isFrob`, `New.IsLocalGalois.denseRange_frob_pow_mul_inertia`, `New.IsLocalGalois.isIntegral_valRingBelow`](05-New.IsLocalGalois.exists_isFrob-and-2-more.md#frag-1eeda320)
 <!-- /frag:links -->
 
 <a id="frag-407601ca"></a>

@@ -43,8 +43,8 @@ content_hash: 8395b6b3431b
 - [`CoeffRing.eventually_mem`](../../../General/NumberTheory/CoefficientRings.lean/15-CoeffRing.eventually_mem.md#frag-5ea97897) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 
 **Used by:**
-- [`norm_charpoly_coeff_le_one_of_continuous`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/12-norm_charpoly_coeff_le_one_of_continuous.md#frag-21958db2) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`exists_finite_groupRing_quotient`](../../../PadicHodge/Limit/CrystallineLimit.lean/09-exists_finite_groupRing_quotient.md#frag-24049729) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
+- [`norm_charpoly_coeff_le_one_of_continuous`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/12-norm_charpoly_coeff_le_one_of_continuous.md#frag-21958db2) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`eventually_exists_twistedLattice_and_block_lattices`](../../../../New/Congruences/FirstOrder/RibetElement.lean/07-eventually_exists_twistedLattice_and_block_lattices.md#frag-904d5962) · `src/New/Congruences/FirstOrder/RibetElement.lean`
 - [`IsMainSummandLike.eventually_exists_selmerDatum`](../../../../New/Congruences/Selmer/MainSummands.lean/15-IsMainSummandLike.eventually_exists_selmerDatum.md#frag-c81b418e) · `src/New/Congruences/Selmer/MainSummands.lean`
 <!-- /frag:links -->

@@ -49,7 +49,7 @@ content_hash: 3379c867eb2e
 ## 1 · `IntegralPlace.normFiberMeasure_eq_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c7cb6546ba42 noted=c7cb6546ba42 -->

@@ -46,14 +46,14 @@ content_hash: fe3d67595edb
 - [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
 **Used by:**
-- [`SidePairing.exists_stop_of_isLongGap`](21-SidePairing.exists_stop_of_isLongGap.md#frag-071d08fc)
 - [`pointsOver_cutOrders_nonempty`](16-pointsOver_cutOrders_nonempty.md#frag-459a5b33)
+- [`mem_pointsOver_plainDepth_of_cutOrders`](17-mem_pointsOver_plainDepth_of_cutOrders.md#frag-f1b0d86a)
 - [`ruleBound_le_inf_add_longGapDepth`](19-ruleBound_le_inf_add_longGapDepth.md#frag-a112b909)
-- [`mem_pointsOver_plainDepth_of_cutOrders`](17-mem_pointsOver_plainDepth_of_cutOrders.md#frag-b13b5ba6)
 - [`exists_mem_pointsOver_ruleBound_le_of_isLongGap`](20-exists_mem_pointsOver_ruleBound_le_of_isLongGap.md#frag-b4cdaf3b)
+- [`SidePairing.exists_stop_of_isLongGap`](21-SidePairing.exists_stop_of_isLongGap.md#frag-071d08fc)
 - [`SidePairing.isScaledCupCoboundary_of_cut_windows`](24-SidePairing.isScaledCupCoboundary_of_cut_windows.md#frag-ccc32f2a)
-- [`pointsOver_longGapDepth_nonempty`](18-pointsOver_longGapDepth_nonempty.md#frag-8d7d5948)
-- [`CutSizes.sum_cost_windowSteps_le`](11-CutSizes.sum_cost_windowSteps_le.md#frag-7a8096b0)
+- [`pointsOver_longGapDepth_nonempty`](18-pointsOver_longGapDepth_nonempty.md#frag-d6aaeb22)
+- [`CutSizes.sum_cost_windowSteps_le`](11-CutSizes.sum_cost_windowSteps_le.md#frag-c98a4ae9)
 <!-- /frag:links -->
 
 <a id="frag-58a21345"></a>

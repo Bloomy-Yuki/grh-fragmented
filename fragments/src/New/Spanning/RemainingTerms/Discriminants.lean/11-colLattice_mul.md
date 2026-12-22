@@ -41,15 +41,15 @@ content_hash: 190395a9b36c
 **Used by:**
 - [`colLattice_mul_le`](13-colLattice_mul_le.md#frag-194bed01)
 - [`exists_colLattice_mul_eq_of_le`](27-exists_colLattice_mul_eq_of_le.md#frag-6a928a00)
-- [`submoduleIndex_colLattice_mul`](../FrameParts.lean/06-submoduleIndex_colLattice_mul.md#frag-74ef3a0b) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`map_colLattice_finAdeleMatrix_mul`](32-map_colLattice_finAdeleMatrix_mul.md#frag-e00bdf02)
+- [`submoduleIndex_colLattice_mul`](../FrameParts.lean/06-submoduleIndex_colLattice_mul.md#frag-74ef3a0b) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 <!-- /frag:links -->
 
 <a id="frag-61872a5b"></a>
 ## 1 · `colLattice_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2af318a8946a noted=2af318a8946a -->

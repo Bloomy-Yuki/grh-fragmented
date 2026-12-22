@@ -48,7 +48,7 @@ content_hash: 7a496898c842
 ## 1 · `instance (F : ModuleCat S ⥤ ModuleCat S) [F.Additive] : (mo…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=42e8e22eb096 noted=42e8e22eb096 -->

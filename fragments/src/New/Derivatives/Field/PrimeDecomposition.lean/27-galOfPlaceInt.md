@@ -42,19 +42,19 @@ content_hash: 28d1a8f1c360
 - [`galOfPlace`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-80f7bc01) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`norm_iota_vacuumRoot`](../../Vacuum/TightFrames.lean/13-norm_iota_vacuumRoot.md#frag-0a707542) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`map_galOfPlaceInt_zetaInt_inj`](37-map_galOfPlaceInt_zetaInt_inj.md#frag-0d3b77f4)
-- [`map_galOfPlaceInt_eq_pow_iff_eq_frobElem_pow`](38-map_galOfPlaceInt_eq_pow_iff_eq_frobElem_pow.md#frag-14a1dceb)
-- [`eq_of_smul_eq_or_smul_eq_star`](../WeilData.lean/05-eq_of_smul_eq_or_smul_eq_star.md#frag-3e337929) · `src/New/Derivatives/Field/WeilData.lean`
-- [`q_eq_pow_orderOf_frobElem`](42-q_eq_pow_orderOf_frobElem.md#frag-49217068)
-- [`exists_mk_galOfPlaceInt_eq_pow_of_smul_eq`](39-exists_mk_galOfPlaceInt_eq_pow_of_smul_eq.md#frag-49f520c2)
-- [`smul_eq_iff_exists_frobElem_pow`](40-smul_eq_iff_exists_frobElem_pow.md#frag-4cce57f0)
-- [`forall_map_galOfPlaceInt_eq_pow_iff`](35-forall_map_galOfPlaceInt_eq_pow_iff.md#frag-65e6ae71)
-- [`natCast_eq_neg_one_of_star_eq`](52-natCast_eq_neg_one_of_star_eq.md#frag-6fe7f89f)
 - [`mem_asIdeal_smul_iff`](30-mem_asIdeal_smul_iff.md#frag-9cfd4137)
-- [`finiteImage_galOfPlace_mem`](../../Vacuum/ShortVectors.lean/09-finiteImage_galOfPlace_mem.md#frag-ad26a677) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`norm_pow_sub_conj_partner_le`](../../FormalGroup/ThetaProducts.lean/07-norm_pow_sub_conj_partner_le.md#frag-c30514cc) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`forall_map_galOfPlaceInt_eq_pow_iff`](35-forall_map_galOfPlaceInt_eq_pow_iff.md#frag-65e6ae71)
+- [`map_galOfPlaceInt_zetaInt_inj`](37-map_galOfPlaceInt_zetaInt_inj.md#frag-d980b5a8)
+- [`map_galOfPlaceInt_eq_pow_iff_eq_frobElem_pow`](38-map_galOfPlaceInt_eq_pow_iff_eq_frobElem_pow.md#frag-14a1dceb)
+- [`exists_mk_galOfPlaceInt_eq_pow_of_smul_eq`](39-exists_mk_galOfPlaceInt_eq_pow_of_smul_eq.md#frag-b8542672)
+- [`smul_eq_iff_exists_frobElem_pow`](40-smul_eq_iff_exists_frobElem_pow.md#frag-4cce57f0)
+- [`q_eq_pow_orderOf_frobElem`](42-q_eq_pow_orderOf_frobElem.md#frag-49217068)
 - [`natCast_dvd_pow_sub_galOfPlaceInt_star`](49-natCast_dvd_pow_sub_galOfPlaceInt_star.md#frag-d56810f5)
+- [`natCast_eq_neg_one_of_star_eq`](52-natCast_eq_neg_one_of_star_eq.md#frag-6fe7f89f)
+- [`eq_of_smul_eq_or_smul_eq_star`](../WeilData.lean/05-eq_of_smul_eq_or_smul_eq_star.md#frag-3e337929) · `src/New/Derivatives/Field/WeilData.lean`
+- [`norm_pow_sub_conj_partner_le`](../../FormalGroup/ThetaProducts.lean/07-norm_pow_sub_conj_partner_le.md#frag-c30514cc) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`finiteImage_galOfPlace_mem`](../../Vacuum/ShortVectors.lean/09-finiteImage_galOfPlace_mem.md#frag-ad26a677) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`norm_iota_vacuumRoot`](../../Vacuum/TightFrames.lean/13-norm_iota_vacuumRoot.md#frag-0a707542) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`dvd_letterEmbedding_sub_pow`](../../../UpperBound/Divisibility/MarkOperator.lean/10-dvd_letterEmbedding_sub_pow.md#frag-ec3f5def) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
 <!-- /frag:links -->
 

@@ -49,8 +49,8 @@ content_hash: d365d1ffacf8
 - [`floorUnipotent_superdiag_eq_zero`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/22-floorUnipotent_superdiag_eq_zero.md#frag-3cacc52f) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`partialCorrelation_weylRatio_heisenbergElem`](10-partialCorrelation_weylRatio_heisenbergElem.md#frag-5c619285)
 - [`Gauge.lintegral_heisenbergMeasure_le_of_heads`](../Gains.lean/16-Gauge.lintegral_heisenbergMeasure_le_of_heads.md#frag-8d512371) · `src/New/Spanning/Frames/Gains.lean`
+- [`partialCorrelation_weylRatio_heisenbergElem`](10-partialCorrelation_weylRatio_heisenbergElem.md#frag-5c619285)
 <!-- /frag:links -->
 
 <a id="frag-2d090e4e"></a>

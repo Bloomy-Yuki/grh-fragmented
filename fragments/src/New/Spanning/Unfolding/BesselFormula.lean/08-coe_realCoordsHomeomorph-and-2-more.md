@@ -52,8 +52,8 @@ content_hash: a6ff682352f1
 
 **Used by:**
 - [`besselRealToPi_surjective`](14-besselRealToPi_surjective.md#frag-6773b2b8)
-- [`besselRealEquiv`](15-besselRealEquiv.md#frag-30133bd1)
 - [`continuous_besselRealToPi`](13-continuous_besselRealToPi.md#frag-beac4df4)
+- [`besselRealEquiv`](15-besselRealEquiv.md#frag-30133bd1)
 - [`besselRealToPi`](11-besselRealToPi.md#frag-9a41567c)
 <!-- /frag:links -->
 

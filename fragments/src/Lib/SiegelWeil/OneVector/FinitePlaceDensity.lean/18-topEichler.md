@@ -46,18 +46,18 @@ content_hash: 2a6880e2cd7c
 
 **Used by:**
 - [`coe_topEichler`, `topEichler_mem_floorGroup`](19-coe_topEichler-and-1-more.md#frag-24ebf359)
-- [`IntegralPlace.exists_measure_floorGroup_top`](../../../../New/Spanning/Frames/StandardLevel.lean/17-IntegralPlace.exists_measure_floorGroup_top.md#frag-7685be68) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`continuousAt_topEichler`](22-continuousAt_topEichler.md#frag-92124f13)
-- [`topEichler_single`, `measurable_topEichler`](21-topEichler_single-and-1-more.md#frag-9f030e6e)
-- [`IntegralPlace.topEichler_mem_unitaryLevel_one`](../../../../New/Spanning/Frames/StandardLevel.lean/16-IntegralPlace.topEichler_mem_unitaryLevel_one.md#frag-b00b20e5) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`orbitPoint_topEichler`](20-orbitPoint_topEichler.md#frag-cc1308e7)
+- [`topEichler_single`, `measurable_topEichler`](21-topEichler_single-and-1-more.md#frag-9f030e6e)
+- [`continuousAt_topEichler`](22-continuousAt_topEichler.md#frag-92124f13)
+- [`IntegralPlace.topEichler_mem_unitaryLevel_one`](../../../../New/Spanning/Frames/StandardLevel.lean/16-IntegralPlace.topEichler_mem_unitaryLevel_one.md#frag-b00b20e5) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`IntegralPlace.exists_measure_floorGroup_top`](../../../../New/Spanning/Frames/StandardLevel.lean/17-IntegralPlace.exists_measure_floorGroup_top.md#frag-7685be68) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-365e0f57"></a>
 ## 1 · `topEichler` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9b40b2b43bf1 noted=9b40b2b43bf1 -->

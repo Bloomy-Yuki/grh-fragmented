@@ -45,10 +45,10 @@ content_hash: 811f5aa749e9
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`character_apply_of_integral`](18-character_apply_of_integral.md#frag-f4582b40)
+- [`tameLocalChar`](19-tameLocalChar.md#frag-b31147da)
 - [`exists_isEquivariantLift_eq_thetaLarge_sub_smul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/13-exists_isEquivariantLift_eq_thetaLarge_sub_smul.md#frag-8a14a7b9) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 - [`exists_areMatched_modDatum_eq`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/26-exists_areMatched_modDatum_eq.md#frag-8ebf2085) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`tameLocalChar`](19-tameLocalChar.md#frag-b31147da)
-- [`character_apply_of_integral`](18-character_apply_of_integral.md#frag-f4582b40)
 <!-- /frag:links -->
 
 <a id="frag-3ae71b8d"></a>

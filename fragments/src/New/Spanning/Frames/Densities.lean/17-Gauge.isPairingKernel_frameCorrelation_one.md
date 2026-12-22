@@ -45,22 +45,22 @@ content_hash: 17e24498ada2
 - [`Gauge.isPairingKernel_frameCorrelation`](16-Gauge.isPairingKernel_frameCorrelation.md#frag-d7e5a88b)
 
 **Used by:**
-- [`Gauge.formMajorant_zero_sq_le_of_hasDeepVector`](../Gains.lean/13-Gauge.formMajorant_zero_sq_le_of_hasDeepVector.md#frag-1683bf59) · `src/New/Spanning/Frames/Gains.lean`
-- [`Gauge.formIntegrandL1Norm_sq_le_of_heads`](../Gains.lean/22-Gauge.formIntegrandL1Norm_sq_le_of_heads.md#frag-5d994a7c) · `src/New/Spanning/Frames/Gains.lean`
-- [`Gauge.formIntegrandL1Norm_sq_le_of_char`](../Gains.lean/14-Gauge.formIntegrandL1Norm_sq_le_of_char.md#frag-7bb700a5) · `src/New/Spanning/Frames/Gains.lean`
-- [`Gauge.formMajorant_sq_le_of_hasDeepVector`](../Gains.lean/10-Gauge.formMajorant_sq_le_of_hasDeepVector.md#frag-8ca5617c) · `src/New/Spanning/Frames/Gains.lean`
-- [`Gauge.sq_lintegral_le_weightedSquareProduct`](../Gains.lean/03-Gauge.sq_lintegral_le_weightedSquareProduct.md#frag-8cff5ade) · `src/New/Spanning/Frames/Gains.lean`
-- [`PlaceData.integrable_and_integral_succ_eq_mul_floorForm`](20-PlaceData.integrable_and_integral_succ_eq_mul_floorForm.md#frag-959df6bb)
-- [`Gauge.formMajorant_sq_le_of_floorMassLe`](../Gains.lean/09-Gauge.formMajorant_sq_le_of_floorMassLe.md#frag-969be84f) · `src/New/Spanning/Frames/Gains.lean`
-- [`Gauge.headDensity_mul_lintegral_le_mul_pairingNormSq`](../OneFrame.lean/25-Gauge.headDensity_mul_lintegral_le_mul_pairingNormSq.md#frag-a958a7a2) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`PlaceData.partialCorrelationProduct_eq`](18-PlaceData.partialCorrelationProduct_eq.md#frag-b8a3aa83)
+- [`PlaceData.integrable_and_integral_succ_eq_mul_floorForm`](20-PlaceData.integrable_and_integral_succ_eq_mul_floorForm.md#frag-959df6bb)
+- [`Gauge.sq_lintegral_le_weightedSquareProduct`](../Gains.lean/03-Gauge.sq_lintegral_le_weightedSquareProduct.md#frag-8cff5ade) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.formMajorant_sq_le_of_floorMassLe`](../Gains.lean/09-Gauge.formMajorant_sq_le_of_floorMassLe.md#frag-969be84f) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.formMajorant_sq_le_of_hasDeepVector`](../Gains.lean/10-Gauge.formMajorant_sq_le_of_hasDeepVector.md#frag-8ca5617c) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.formMajorant_zero_sq_le_of_hasDeepVector`](../Gains.lean/13-Gauge.formMajorant_zero_sq_le_of_hasDeepVector.md#frag-1683bf59) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.formIntegrandL1Norm_sq_le_of_char`](../Gains.lean/14-Gauge.formIntegrandL1Norm_sq_le_of_char.md#frag-7bb700a5) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.formIntegrandL1Norm_sq_le_of_heads`](../Gains.lean/22-Gauge.formIntegrandL1Norm_sq_le_of_heads.md#frag-5d994a7c) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.headDensity_mul_lintegral_le_mul_pairingNormSq`](../OneFrame.lean/25-Gauge.headDensity_mul_lintegral_le_mul_pairingNormSq.md#frag-a958a7a2) · `src/New/Spanning/Frames/OneFrame.lean`
 <!-- /frag:links -->
 
 <a id="frag-e2128538"></a>
 ## 1 · `Gauge.isPairingKernel_frameCorrelation_one` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=45bbb5809371 noted=45bbb5809371 -->

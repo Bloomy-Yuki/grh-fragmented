@@ -39,16 +39,16 @@ content_hash: 2bcf9fb7cf3a
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`norm_constantCoeff_le_of_mem_jetRing`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/06-norm_constantCoeff_le_of_mem_jetRing.md#frag-574ac476) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
 - [`constantCoeff_subst_eq`](../../../CM/FormalGroup/IntegralParameter.lean/04-constantCoeff_rescale-and-2-more.md#frag-6e71bb4c) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`isUnit_of_rescale_thetaProd_eq`](../../../../New/Derivatives/Sharpness/Couplings.lean/25-isUnit_of_rescale_thetaProd_eq.md#frag-9c10361e) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`norm_constantCoeff_le_of_mem_jetRing`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/06-norm_constantCoeff_le_of_mem_jetRing.md#frag-574ac476) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
 <!-- /frag:links -->
 
 <a id="frag-8e8477c7"></a>
 ## 1 · `constantCoeff_subst_of_constantCoeff_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c29a338c98b6 noted=c29a338c98b6 -->

@@ -56,7 +56,7 @@ content_hash: 26c991a3fb61
 ## 1 · `mem_torsionBySet_of_pow_smul_eq_zero_of_torsionPoint_comp_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ef1395cbb660 noted=ef1395cbb660 -->

@@ -39,9 +39,9 @@ content_hash: e1e86e8d0be3
 - [`GalLattice.tensor`](05-GalLattice.tensor.md#frag-abc46bf6)
 
 **Used by:**
+- [`Pairing.extensionForm_equivariant`](14-Pairing.extensionForm_equivariant.md#frag-a32b5444)
 - [`Pairing.modPairing_rho`](15-Pairing.modPairing_rho.md#frag-37c11ca2)
 - [`map_wittPairing_extensionForm`](../../../../New/Congruences/Lifting/SidePoints.lean/39-map_wittPairing_extensionForm.md#frag-9ef8dbb8) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`Pairing.extensionForm_equivariant`](14-Pairing.extensionForm_equivariant.md#frag-a32b5444)
 <!-- /frag:links -->
 
 <a id="frag-e6919781"></a>

@@ -41,17 +41,17 @@ content_hash: 723cefdfee93
 - [`Ô`](../Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`exists_ψf_eq_fourierChar`, `isOfFinOrder_ψf`, `continuous_ψf`](../StrongApproximation.lean/10-isOfFinOrder_-f-and-4-more.md#frag-4600b86f) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`forall_ψf_mul_eq_one_iff`](../StrongApproximation.lean/11-forall_-f_mul_eq_one_iff.md#frag-0043484b) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`ψf_star`](../StrongApproximation.lean/14-f_star-and-1-more.md#frag-08992e0b) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
-- [`smul_mem_baseLattice_of_trace_int`](../../Reduction/FirstMinimumShortBases.lean/33-smul_mem_baseLattice_of_trace_int.md#frag-1ae82f12) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
-- [`exists_ψf_eq_fourierChar`, `continuous_ψf`, `isOfFinOrder_ψf`](../StrongApproximation.lean/10-isOfFinOrder_-f-and-4-more.md#frag-4600b86f) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
-- [`mem_ratAdeles_of_stdAddChar_eq_one`](../StrongApproximation.lean/18-mem_ratAdeles_of_stdAddChar_eq_one.md#frag-4a3d030a) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`stdAddChar_toAdele`](../StrongApproximation.lean/16-trace_eq_sum_-and-1-more.md#frag-aaf0fc90) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
+- [`mem_ratAdeles_of_stdAddChar_eq_one`](../StrongApproximation.lean/18-mem_ratAdeles_of_stdAddChar_eq_one.md#frag-4a3d030a) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
+- [`smul_mem_baseLattice_of_trace_int`](../../Reduction/FirstMinimumShortBases.lean/33-smul_mem_baseLattice_of_trace_int.md#frag-1ae82f12) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`fourierChar_polarisationForm`](../../../Shimura/ThetaModuli/PELThetaTori.lean/16-fourierChar_polarisationForm.md#frag-d1541e5a) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`exists_map_eq_and_eq_polarisationForm_of_fourierChar_eq`](../../../Shimura/Uniformisation/ModelExists.lean/03-exists_map_eq_and_eq_polarisationForm_of_fourierChar_eq.md#frag-fc464181) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`New.isOpen_selfAdjointCodifferent`](../StrongApproximation.lean/33-New.isOpen_selfAdjointCodifferent.md#frag-95c710f8) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`exists_unit_on_roots_of_unity`](../../../Shimura/Uniformisation/TorusModel.lean/06-exists_unit_on_roots_of_unity.md#frag-1e1e123a) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`isOpen_characterKernel`](../../../SiegelWeil/Mass.lean/14-isOpen_characterKernel.md#frag-3e0b9923) · `src/Lib/SiegelWeil/Mass.lean`
-- [`New.isOpen_selfAdjointCodifferent`](../StrongApproximation.lean/33-New.isOpen_selfAdjointCodifferent.md#frag-95c710f8) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`New.exists_fundamentalDomain_real`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/06-New.exists_fundamentalDomain_real.md#frag-961af397) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 <!-- /frag:links -->
 

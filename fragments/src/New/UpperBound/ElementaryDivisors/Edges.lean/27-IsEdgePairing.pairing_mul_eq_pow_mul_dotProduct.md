@@ -49,7 +49,7 @@ content_hash: 64472bdbd28b
 ## 1 · `IsEdgePairing.pairing_mul_eq_pow_mul_dotProduct` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=42c57a66b2a2 noted=42c57a66b2a2 -->

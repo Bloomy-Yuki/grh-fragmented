@@ -54,7 +54,7 @@ content_hash: d70a06e6e451
 ## 1 · `relFreeAb.exists_glued_class` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9c000a415efd noted=9c000a415efd -->

@@ -54,20 +54,20 @@ content_hash: 4db95ff5cd1e
 - [`entireTheta`](../../../../Lib/Weil/MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 
 **Used by:**
-- [`exists_isThetaProduct_cmCurve`](10-exists_isThetaProduct_cmCurve.md#frag-59c62679)
-- [`exists_mul_vacElem_integral_bounded`](13-exists_mul_vacElem_integral_bounded.md#frag-7aaba4f1)
 - [`IsThetaProduct.theta_eq_one`](08-IsThetaProduct.theta_eq_one.md#frag-803b9e46)
 - [`exists_isThetaProduct`](09-exists_isThetaProduct.md#frag-a8d9c5bc)
+- [`exists_isThetaProduct_cmCurve`](10-exists_isThetaProduct_cmCurve.md#frag-59c62679)
+- [`IsThetaProduct.exists_smul_vacElem_eq_sum`](11-IsThetaProduct.exists_smul_vacElem_eq_sum.md#frag-de8e50d5)
+- [`exists_mul_vacElem_integral_bounded`](13-exists_mul_vacElem_integral_bounded.md#frag-7aaba4f1)
 - [`IsThetaProduct.isJetConjugate_of_map_taylorAtZero_eq`](30-IsThetaProduct.isJetConjugate_of_map_taylorAtZero_eq.md#frag-b3d5e14b)
 - [`exists_isJetConjugate_translates`](31-exists_isJetConjugate_translates.md#frag-c015c68a)
-- [`IsThetaProduct.exists_smul_vacElem_eq_sum`](11-IsThetaProduct.exists_smul_vacElem_eq_sum.md#frag-de8e50d5)
 <!-- /frag:links -->
 
 <a id="frag-b270e041"></a>
 ## 1 · `IsThetaProduct` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=df26d087f606 noted=df26d087f606 -->

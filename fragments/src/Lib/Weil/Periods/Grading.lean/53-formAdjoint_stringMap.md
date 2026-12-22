@@ -44,8 +44,8 @@ content_hash: 590d7ecf44d3
 - [`star_toAdele`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-f0020a54) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`stringMap_mul_formAdjoint_stringMap_eq_shift`](55-stringMap_mul_formAdjoint_stringMap_eq_shift.md#frag-73b42606)
 - [`formAdjoint_stringMap_mul_stringMap_eq_shift`](54-formAdjoint_stringMap_mul_stringMap_eq_shift.md#frag-e9983622)
+- [`stringMap_mul_formAdjoint_stringMap_eq_shift`](55-stringMap_mul_formAdjoint_stringMap_eq_shift.md#frag-73b42606)
 <!-- /frag:links -->
 
 <a id="frag-5efa5e36"></a>

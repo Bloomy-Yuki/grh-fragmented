@@ -36,7 +36,7 @@
 | 24 | [`Gf.supportedOn_le_trivialOn`](24-Gf.supportedOn_le_trivialOn.md) | lemma | 596–600 | — | — | ⬜ | *not described yet* |
 | 25 | [`exists_remaining_places`](25-exists_remaining_places.md) | lemma | 603–685 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HeckeData.lean](../../../Shimura/HeckeTower/HeckeData.lean/README.md) · [SplitHecke.lean](../../../Weil/Unramified/SplitHecke.lean/README.md)
+**Uses files:** [`src/Lib/Shimura/HeckeTower/HeckeData.lean`](../../../Shimura/HeckeTower/HeckeData.lean/README.md) · [`src/Lib/Weil/Unramified/SplitHecke.lean`](../../../Weil/Unramified/SplitHecke.lean/README.md)
 
-**Used by files:** [Grunwald.lean](../../../ClassField/Grunwald.lean/README.md) · [CongruenceLevelMatching.lean](../CongruenceLevelMatching.lean/README.md) · [GlobalRoot.lean](../GlobalRoot.lean/README.md) · [StepMatchingPairs.lean](../StepMatchingPairs.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/Grunwald.lean`](../../../ClassField/Grunwald.lean/README.md) · [`src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`](../CongruenceLevelMatching.lean/README.md) · [`src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`](../GlobalRoot.lean/README.md) · [`src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`](../StepMatchingPairs.lean/README.md)
 <!-- /frag:index -->

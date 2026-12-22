@@ -54,7 +54,7 @@ content_hash: 736cd0adc7df
 ## 1 · `TameChar.M_mul_normQ_notMem_of_N_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8e5191c48491 noted=8e5191c48491 -->

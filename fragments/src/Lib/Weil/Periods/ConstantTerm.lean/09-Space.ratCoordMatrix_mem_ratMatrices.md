@@ -59,7 +59,7 @@ content_hash: 38ee0ded0bab
 ## 1 · `Space.ratCoordMatrix_mem_ratMatrices` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=efa8701db072 noted=efa8701db072 -->

@@ -44,17 +44,17 @@ content_hash: 25b6623dd741
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`exists_iwahori_hecke_element`](09-exists_iwahori_hecke_element.md#frag-345f9407)
 - [`mul_mem_strictlyDominantAt`](06-mul_mem_strictlyDominantAt.md#frag-4a0a58c9)
-- [`isRegularHecke_pow_succ_of_strictlyDominantAt`](08-isRegularHecke_pow_succ_of_strictlyDominantAt.md#frag-8a91c509)
 - [`isRegularHecke_of_strictlyDominantAt`](07-isRegularHecke_of_strictlyDominantAt.md#frag-e6f82adf)
+- [`isRegularHecke_pow_succ_of_strictlyDominantAt`](08-isRegularHecke_pow_succ_of_strictlyDominantAt.md#frag-8a91c509)
+- [`exists_iwahori_hecke_element`](09-exists_iwahori_hecke_element.md#frag-345f9407)
 <!-- /frag:links -->
 
 <a id="frag-33e0edb9"></a>
 ## 1 · `strictlyDominantAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=74a1bc0c9d73 noted=74a1bc0c9d73 -->

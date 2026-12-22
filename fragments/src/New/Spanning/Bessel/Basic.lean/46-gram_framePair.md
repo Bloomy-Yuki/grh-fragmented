@@ -43,8 +43,8 @@ content_hash: 655c58c1ef17
 - [`mem_U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/20-mem_U.md#frag-a5e5dfa5) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`abs_norm_det_gram_eq_abs_norm_subframeMinor_sq`](../../RemainingTerms/OrthogonalLifts.lean/14-abs_norm_det_gram_eq_abs_norm_subframeMinor_sq.md#frag-37378393) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
 - [`det_gram_framePair`](47-det_gram_framePair.md#frag-451aae5d)
+- [`abs_norm_det_gram_eq_abs_norm_subframeMinor_sq`](../../RemainingTerms/OrthogonalLifts.lean/14-abs_norm_det_gram_eq_abs_norm_subframeMinor_sq.md#frag-37378393) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-53e42f3f"></a>

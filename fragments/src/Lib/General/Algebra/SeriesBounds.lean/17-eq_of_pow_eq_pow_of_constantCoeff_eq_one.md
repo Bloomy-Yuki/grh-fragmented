@@ -46,7 +46,7 @@ content_hash: faa21bea47ad
 ## 1 · `eq_of_pow_eq_pow_of_constantCoeff_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ea329732d932 noted=ea329732d932 -->

@@ -47,8 +47,8 @@ content_hash: 487e73e4f350
 - [`QZ.fracRep_mk`](../ContinuousCocycles.lean/10-QZ.mk_fracRep-and-3-more.md#frag-fd66f39f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
-- [`eq_zero_of_evalCup_eq_zero_of_trivialOn`](../../LocalDuality/DualityInequality.lean/05-eq_zero_of_evalCup_eq_zero_of_trivialOn.md#frag-a516dbb0) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 - [`valuation_smul_div_sub_lt_one`](../../Local/ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-f1528acf) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`eq_zero_of_evalCup_eq_zero_of_trivialOn`](../../LocalDuality/DualityInequality.lean/05-eq_zero_of_evalCup_eq_zero_of_trivialOn.md#frag-a516dbb0) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 <!-- /frag:links -->
 
 <a id="frag-8a5345f5"></a>

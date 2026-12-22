@@ -44,8 +44,8 @@ content_hash: 952c63b1f0dc
 - [`OC.toPadicIntAlgHom`](07-OC.toPadicIntAlgHom.md#frag-d8a7e435)
 
 **Used by:**
-- [`BdRPlus.isUnit_iff`](44-BdRPlus.isUnit_iff.md#frag-0b7f0b7e)
 - [`thetaEquiv`](40-thetaEquiv-and-1-more.md#frag-a160ed43)
+- [`BdRPlus.isUnit_iff`](44-BdRPlus.isUnit_iff.md#frag-0b7f0b7e)
 <!-- /frag:links -->
 
 <a id="frag-b716534b"></a>

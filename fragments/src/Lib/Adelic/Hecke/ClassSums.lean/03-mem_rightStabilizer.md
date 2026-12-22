@@ -39,8 +39,8 @@ content_hash: 7907127b747b
 - [`rightStabilizer`](02-rightStabilizer.md#frag-3cc86b51)
 
 **Used by:**
-- [`exists_padic_field_of_form_values`](../../../GaloisRep/WeightCongruence.lean/05-exists_padic_field_of_form_values.md#frag-0667fb4e) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [`New.GaloisRep.sphericalCompat_of_split`](../../../GaloisRep/Main/SplitCase.lean/17-New.GaloisRep.sphericalCompat_of_split.md#frag-649093d4) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`exists_padic_field_of_form_values`](../../../GaloisRep/WeightCongruence.lean/05-exists_padic_field_of_form_values.md#frag-0667fb4e) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [`Kernel.integrand_mem_smoothInvariants`](../../../Weil/CompactLift/ThetaKernelDefs.lean/09-Kernel.integrand_mem_smoothInvariants.md#frag-ae255e93) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 <!-- /frag:links -->
 
@@ -48,7 +48,7 @@ content_hash: 7907127b747b
 ## 1 · `mem_rightStabilizer` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ca291f9d3a7c noted=ca291f9d3a7c -->

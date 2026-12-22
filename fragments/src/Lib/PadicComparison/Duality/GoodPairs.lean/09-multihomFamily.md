@@ -52,7 +52,7 @@ content_hash: 146bc7d26a7b
 ## 1 · `multihomFamily` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e0fe6639c808 noted=e0fe6639c808 -->

@@ -39,15 +39,16 @@ content_hash: 1b750ab4c64c
 - [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/Determinant/AuxiliaryForms/GridPaths.lean`](../../AuxiliaryForms/GridPaths.lean/README.md)
+- [`src/New/OneLift/ComparisonOperator/ExchangeData.lean`](../../../OneLift/ComparisonOperator/ExchangeData.lean/README.md)
+- [`src/New/OneLift/HeckeValues/TwistedRatio.lean`](../../../OneLift/HeckeValues/TwistedRatio.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-534d8634"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b3c6b17a8790 noted=b3c6b17a8790 -->
@@ -60,10 +61,7 @@ import New.OneLift.HeckeValues.TwistedRatio
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-de60b728"></a>

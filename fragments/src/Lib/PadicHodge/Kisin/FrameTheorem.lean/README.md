@@ -55,7 +55,7 @@
 | 43 | [`conjForm_mem_forms`](43-conjForm_mem_forms.md) | lemma | 1116–1122 | — | — | ⬜ | *not described yet* |
 | 44 | [`smul_mem_kisinAinf`](44-smul_mem_kisinAinf.md) | lemma | 1125–1146 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Modules.lean](../Modules.lean/README.md) · [PeriodMatrixFrame.lean](../PeriodMatrixFrame.lean/README.md) · [RadiusLemma.lean](../../RadiusLemma.lean/README.md)
+**Uses files:** [`src/Lib/PadicHodge/Kisin/Modules.lean`](../Modules.lean/README.md) · [`src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`](../PeriodMatrixFrame.lean/README.md) · [`src/Lib/PadicHodge/RadiusLemma.lean`](../../RadiusLemma.lean/README.md)
 
-**Used by files:** [ExponentLattices.lean](../../../../New/Congruences/Lifting/ExponentLattices.lean/README.md)
+**Used by files:** [`src/New/Congruences/Lifting/ExponentLattices.lean`](../../../../New/Congruences/Lifting/ExponentLattices.lean/README.md)
 <!-- /frag:index -->

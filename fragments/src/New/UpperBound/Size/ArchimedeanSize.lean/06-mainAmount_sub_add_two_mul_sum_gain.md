@@ -54,7 +54,7 @@ content_hash: 04f4286915e0
 ## 1 · `mainAmount_sub_add_two_mul_sum_gain` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4a84636d004e noted=4a84636d004e -->

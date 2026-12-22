@@ -39,18 +39,18 @@ content_hash: 684795a4e61a
 - [`MatrixPoly`, `nabla`, `borelMul`](02-borelMul-and-9-more.md#frag-bf23200b)
 
 **Used by:**
-- [`exists_int_branching_of_weylKernel`](../../Branching/IntegralMap.lean/10-exists_int_branching_of_weylKernel.md#frag-0984c797) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`toPoly_weylEval`](../WeylKernel.lean/18-toPoly_weylEval.md#frag-1abc9097) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 - [`branchKernel_borelMul`](../../Branching/IntegralMap.lean/06-branchKernel_borelMul.md#frag-1b465241) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`rowSubst_mem_nabla`](27-rowSubst_mem_nabla.md#frag-1ff208e7)
-- [`HasLeadingTerm.leadingCoeff_mem_nabla`](../MinorBasis.lean/20-HasLeadingTerm.leadingCoeff_mem_nabla.md#frag-324e3d3b) · `src/Lib/GLn/SchurModule/MinorBasis.lean`
-- [`minor_mem_nabla`](26-minor_mem_nabla.md#frag-5f8a00ba)
-- [`exists_equiv_schur_one_row_eq_symPowMatrix`](../SchurMatrix.lean/41-exists_equiv_schur_one_row_eq_symPowMatrix.md#frag-8202d604) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
-- [`exists_isStdMinorFamily_of_isEmpty`](../MinorBasis.lean/26-exists_isStdMinorFamily_of_isEmpty.md#frag-a1f1c85a) · `src/Lib/GLn/SchurModule/MinorBasis.lean`
-- [`degree_rowExpansion_mem_interlacing`](../MinorBasis.lean/19-degree_rowExpansion_mem_interlacing.md#frag-aae285e4) · `src/Lib/GLn/SchurModule/MinorBasis.lean`
-- [`New.Rows.exists_int_weylRep_invariant_fockPoly_eq_smul_monomial`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/36-New.Rows.exists_int_weylRep_invariant_fockPoly_eq_smul_monom.md#frag-d2ad0da4) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
-- [`weylKernel_borelMul`](../WeylKernel.lean/12-weylKernel_borelMul.md#frag-e8bc4511) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`exists_int_branching_of_weylKernel`](../../Branching/IntegralMap.lean/10-exists_int_branching_of_weylKernel.md#frag-0984c797) · `src/Lib/GLn/Branching/IntegralMap.lean`
 - [`instance : SetLike.GradedMonoid (nabla R c)`](25-instance-SetLike.GradedMonoid-nabla-R-c.md#frag-fc43b70a)
+- [`minor_mem_nabla`](26-minor_mem_nabla.md#frag-5f8a00ba)
+- [`rowSubst_mem_nabla`](27-rowSubst_mem_nabla.md#frag-1ff208e7)
+- [`degree_rowExpansion_mem_interlacing`](../MinorBasis.lean/19-degree_rowExpansion_mem_interlacing.md#frag-aae285e4) · `src/Lib/GLn/SchurModule/MinorBasis.lean`
+- [`HasLeadingTerm.leadingCoeff_mem_nabla`](../MinorBasis.lean/20-HasLeadingTerm.leadingCoeff_mem_nabla.md#frag-324e3d3b) · `src/Lib/GLn/SchurModule/MinorBasis.lean`
+- [`exists_isStdMinorFamily_of_isEmpty`](../MinorBasis.lean/26-exists_isStdMinorFamily_of_isEmpty.md#frag-a1f1c85a) · `src/Lib/GLn/SchurModule/MinorBasis.lean`
+- [`exists_equiv_schur_one_row_eq_symPowMatrix`](../SchurMatrix.lean/41-exists_equiv_schur_one_row_eq_symPowMatrix.md#frag-8202d604) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
+- [`weylKernel_borelMul`](../WeylKernel.lean/12-weylKernel_borelMul.md#frag-e8bc4511) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`toPoly_weylEval`](../WeylKernel.lean/18-toPoly_weylEval.md#frag-1abc9097) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`New.Rows.exists_int_weylRep_invariant_fockPoly_eq_smul_monomial`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/36-New.Rows.exists_int_weylRep_invariant_fockPoly_eq_smul_monom.md#frag-d2ad0da4) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 <!-- /frag:links -->
 
 <a id="frag-d3596730"></a>

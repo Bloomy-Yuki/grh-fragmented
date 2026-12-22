@@ -43,16 +43,16 @@ content_hash: 167276082a0d
 - [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f)
 
 **Used by:**
-- [`hodgeTateMap_scale`](../../../PadicComparison/HodgeTate/Map.lean/21-hodgeTateMap_scale.md#frag-491ad733) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne`](../../PointClass/ProjectiveNonvanishing.lean/25-New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne.md#frag-69f555d7) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`New.Variety.map_scaledGraph_baseChange_cross`](../../WoodsHole.lean/03-New.Variety.map_scaledGraph_baseChange_cross.md#frag-6a3af70f) · `src/Lib/Cohomology/WoodsHole.lean`
+- [`hodgeTateMap_scale`](../../../PadicComparison/HodgeTate/Map.lean/21-hodgeTateMap_scale.md#frag-491ad733) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-196d5ade"></a>
 ## 1 · `HodgeH.scale` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=69a521f32de0 noted=69a521f32de0 -->

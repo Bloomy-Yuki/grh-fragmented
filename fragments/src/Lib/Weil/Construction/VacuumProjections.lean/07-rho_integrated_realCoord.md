@@ -50,8 +50,8 @@ content_hash: a0b39852bea5
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`Space.exists_rho_eq_realHeisenbergOp`](../../DualPair/ShortIsotropicVectors.lean/25-Space.exists_rho_eq_realHeisenbergOp.md#frag-9667809b) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 - [`exists_rho_integrated_eq`](08-exists_rho_integrated_eq-and-4-more.md#frag-a8659b0c)
+- [`Space.exists_rho_eq_realHeisenbergOp`](../../DualPair/ShortIsotropicVectors.lean/25-Space.exists_rho_eq_realHeisenbergOp.md#frag-9667809b) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 - [`dataInner_traceChar`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/05-dataInner_traceChar.md#frag-ff0dd5aa) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 
@@ -59,7 +59,7 @@ content_hash: a0b39852bea5
 ## 1 · `rho_integrated_realCoord` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8fc21f259b04 noted=8fc21f259b04 -->

@@ -33,7 +33,7 @@
 | 21 | [`New.sub_one_mul_tsum_norm_mul_add_rpow`](21-New.sub_one_mul_tsum_norm_mul_add_rpow.md) | lemma | 329–361 | — | — | ⬜ | *not described yet* |
 | 22 | [`New.kronecker_limit`](22-New.kronecker_limit.md) | lemma | 364–433 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../Sigma/Basic.lean/README.md)
+**Uses files:** [`src/Lib/CM/Sigma/Basic.lean`](../Sigma/Basic.lean/README.md)
 
-**Used by files:** [ChowlaSelberg.lean](../ChowlaSelberg.lean/README.md)
+**Used by files:** [`src/Lib/CM/ChowlaSelberg.lean`](../ChowlaSelberg.lean/README.md)
 <!-- /frag:index -->

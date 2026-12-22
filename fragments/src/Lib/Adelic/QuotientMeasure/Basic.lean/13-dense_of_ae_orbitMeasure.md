@@ -40,8 +40,8 @@ content_hash: f837269a0e04
 - [`measurePreserving_orbitMeasure`](12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-30e5a81b)
 
 **Used by:**
-- [`New.dense_eq_zero_of_integral_cosetMeasure_eq_zero`](../UnfoldingInStages.lean/06-New.dense_eq_zero_of_integral_cosetMeasure_eq_zero.md#frag-98534cdb) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
 - [`IsAutomorphic.eq_zero_of_petersson_self`](../../AutomorphicForms/Basic.lean/10-IsAutomorphic.eq_zero_of_petersson_self.md#frag-f5bb4445) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`New.dense_eq_zero_of_integral_cosetMeasure_eq_zero`](../UnfoldingInStages.lean/06-New.dense_eq_zero_of_integral_cosetMeasure_eq_zero.md#frag-98534cdb) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-7fd9531e"></a>

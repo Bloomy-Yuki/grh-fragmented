@@ -47,7 +47,7 @@ content_hash: 1ff3d6f9069a
 ## 1 · `exists_sum_smul_addChar_trace_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e383cf00663e noted=e383cf00663e -->

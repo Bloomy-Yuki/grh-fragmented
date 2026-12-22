@@ -51,7 +51,7 @@ content_hash: 254dd60feb79
 ## 1 · `eventually_mem_spanOn_atPlace_mem_localIntGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3dd6d3eeef9b noted=3dd6d3eeef9b -->

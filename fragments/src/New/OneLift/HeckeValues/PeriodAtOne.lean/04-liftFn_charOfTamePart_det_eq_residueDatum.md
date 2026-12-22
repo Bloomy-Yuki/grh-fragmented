@@ -55,7 +55,7 @@ content_hash: 1f71881c6311
 ## 1 · `liftFn_charOfTamePart_det_eq_residueDatum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1a58956eb092 noted=1a58956eb092 -->

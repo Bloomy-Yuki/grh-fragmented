@@ -46,23 +46,23 @@ content_hash: de4d64353696
 - [`exists_comap_intQpBar_eq`](../../../../Lib/ClassField/Places/DecompositionCompletion.lean/17-exists_comap_intQpBar_eq.md#frag-d8f56cad) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 
 **Used by:**
-- [`hasJumps_localLattice_summandRep`](../../FirstOrder/TraceRelations.lean/26-hasJumps_localLattice_summandRep.md#frag-04d7c165) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`IsMainSummandLike.sum_finrank_crysCocyclesAt_le`](../../Selmer/MainSummands.lean/08-IsMainSummandLike.sum_finrank_crysCocyclesAt_le.md#frag-15086610) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`eventually_exists_inClass_sum_dualDefect_le`](../../FirstOrder/TraceRelations.lean/28-eventually_exists_inClass_sum_dualDefect_le.md#frag-3cb4d27f) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`sum_index_mul_defectBound_le`](../../FirstOrder/TraceRelations.lean/27-sum_index_mul_defectBound_le.md#frag-3e784149) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`eq_of_complexEmbeddingOf_localChart_eq`](23-eq_of_complexEmbeddingOf_localChart_eq.md#frag-4d1d9247)
 - [`apply_eq_zero_of_mem_obeying_crysRelations`](../../FirstOrder/TateTwistCocycles.lean/04-apply_eq_zero_of_mem_obeying_crysRelations.md#frag-64485dd4) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
-- [`crystallineColength_le_sum_dualDefect`](../../FirstOrder/TraceRelations.lean/25-crystallineColength_le_sum_dualDefect.md#frag-720bc173) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`isTameType_of_mem_placesAboveM`](../../FirstOrder/TraceRelations.lean/24-isTameType_of_mem_placesAboveM.md#frag-8c0d5bae) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`crystallineColength_le_sum_dualDefect`](../../FirstOrder/TraceRelations.lean/25-crystallineColength_le_sum_dualDefect.md#frag-720bc173) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`hasJumps_localLattice_summandRep`](../../FirstOrder/TraceRelations.lean/26-hasJumps_localLattice_summandRep.md#frag-04d7c165) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`sum_index_mul_defectBound_le`](../../FirstOrder/TraceRelations.lean/27-sum_index_mul_defectBound_le.md#frag-3e784149) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`eventually_exists_inClass_sum_dualDefect_le`](../../FirstOrder/TraceRelations.lean/28-eventually_exists_inClass_sum_dualDefect_le.md#frag-3cb4d27f) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`eq_of_complexEmbeddingOf_localChart_eq`](23-eq_of_complexEmbeddingOf_localChart_eq.md#frag-f7f9d61d)
 - [`sum_complexEmbeddingOf_le`](24-sum_complexEmbeddingOf_le.md#frag-98b22be7)
 - [`complexEmbeddingAt`](../LocalLattices.lean/08-complexEmbeddingAt-and-3-more.md#frag-b10c0fef) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
+- [`IsMainSummandLike.sum_finrank_crysCocyclesAt_le`](../../Selmer/MainSummands.lean/08-IsMainSummandLike.sum_finrank_crysCocyclesAt_le.md#frag-15086610) · `src/New/Congruences/Selmer/MainSummands.lean`
 <!-- /frag:links -->
 
 <a id="frag-59340148"></a>
 ## 1 · `localChart` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e7378891165a noted=e7378891165a -->

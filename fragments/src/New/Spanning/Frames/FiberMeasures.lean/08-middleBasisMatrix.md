@@ -41,8 +41,8 @@ content_hash: b495eadd2354
 - [`middleInclusionMatrix`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-b45f6a03) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
-- [`vectorOfLastEntry_eq_mulVec`](10-vectorOfLastEntry_eq_mulVec.md#frag-93cc6af4)
-- [`gram_middleBasisMatrix`](09-gram_middleBasisMatrix.md#frag-96114cdc)
+- [`gram_middleBasisMatrix`](09-gram_middleBasisMatrix.md#frag-b2a18106)
+- [`vectorOfLastEntry_eq_mulVec`](10-vectorOfLastEntry_eq_mulVec.md#frag-bbd8313b)
 - [`HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChart`](18-HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChar.md#frag-b6a23de7)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: b495eadd2354
 ## 1 · `middleBasisMatrix` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=efd3d489c3bf noted=efd3d489c3bf -->

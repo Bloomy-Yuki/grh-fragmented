@@ -43,8 +43,8 @@ content_hash: 6612a7ed3c76
 - [`absNorm_span_eq_mul_star`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/15-absNorm_span_eq_mul_star.md#frag-0c673767) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
-- [`exists_comp_eq_and_eq_of_sectionCount_eq`](34-exists_comp_eq_and_eq_of_sectionCount_eq.md#frag-ad9a8de3)
 - [`exists_apply_eq_conj_pow_smul_of_comp_eq_zero`](31-exists_apply_eq_conj_pow_smul_of_comp_eq_zero.md#frag-c6d90852)
+- [`exists_comp_eq_and_eq_of_sectionCount_eq`](34-exists_comp_eq_and_eq_of_sectionCount_eq.md#frag-ad9a8de3)
 <!-- /frag:links -->
 
 <a id="frag-706d8ba1"></a>

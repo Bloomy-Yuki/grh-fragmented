@@ -32,7 +32,7 @@
 | 20 | [`norm_det_fromCols_one_submatrix`](20-norm_det_fromCols_one_submatrix.md) | lemma | 441–461 | — | — | ⬜ | *not described yet* |
 | 21 | [`sum_norm_det_fromCols_sq_le`](21-sum_norm_det_fromCols_sq_le.md) | theorem | 464–515 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Defs.lean](../../../DiscreteSeries/FlenstedJensen/Defs.lean/README.md) · [HolomorphicIntegrals.lean](../../Analysis/HolomorphicIntegrals.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/README.md) · [`src/Lib/General/Analysis/HolomorphicIntegrals.lean`](../../Analysis/HolomorphicIntegrals.lean/README.md)
 
-**Used by files:** [MaximalCompactMinors.lean](../../../DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/README.md) · [TensorModel.lean](../../../GLn/SchurModule/TensorModel.lean/README.md) · [GramDeterminant.lean](../GramDeterminant.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`](../../../DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/README.md) · [`src/Lib/GLn/SchurModule/TensorModel.lean`](../../../GLn/SchurModule/TensorModel.lean/README.md) · [`src/Lib/General/LinearAlgebra/GramDeterminant.lean`](../GramDeterminant.lean/README.md)
 <!-- /frag:index -->

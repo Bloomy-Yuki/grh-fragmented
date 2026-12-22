@@ -43,8 +43,8 @@ content_hash: 0b370868b693
 - [`frameDisc`](../../Bessel/Basic.lean/41-frameDisc.md#frag-195e7e5d) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
-- [`sq_tsum_amplitudeMajorant_doubleCoset_le`](../SchurOrbit.lean/28-sq_tsum_amplitudeMajorant_doubleCoset_le.md#frag-07032774) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`HasCellRank.linearIndependent_mkQ_frameImage_one_and_sup_eq`](../Denominators.lean/10-HasCellRank.linearIndependent_mkQ_frameImage_one_and_sup_eq.md#frag-cd1cf147) · `src/New/Spanning/RemainingTerms/Denominators.lean`
+- [`sq_tsum_amplitudeMajorant_doubleCoset_le`](../SchurOrbit.lean/28-sq_tsum_amplitudeMajorant_doubleCoset_le.md#frag-07032774) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 <!-- /frag:links -->
 
 <a id="frag-12408d4e"></a>

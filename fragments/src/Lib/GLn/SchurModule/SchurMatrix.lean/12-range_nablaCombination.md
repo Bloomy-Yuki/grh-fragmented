@@ -42,11 +42,11 @@ content_hash: 1279165ea4df
 
 **Used by:**
 - [`GL.exists_toPoly_eq_hookNumber_dual_smul`](../../Dual.lean/18-GL.exists_toPoly_eq_hookNumber_dual_smul.md#frag-5a19b716) · `src/Lib/GLn/Dual.lean`
+- [`exists_toPoly_eq_hookNumber_smul`](../GramMatrix.lean/22-exists_toPoly_eq_hookNumber_smul.md#frag-d2ab8cca) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`sum_coords_nablaBasis`](13-sum_coords_nablaBasis-and-1-more.md#frag-c0119d3a)
 - [`span_fillingPoly`](../TensorModel.lean/16-span_fillingPoly.md#frag-65fb0334) · `src/Lib/GLn/SchurModule/TensorModel.lean`
 - [`range_toPoly`](../WeylKernel.lean/29-range_toPoly.md#frag-882d28b3) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 - [`exists_isHomogeneousOverEntries_smul_stackedDetProdCoords`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/32-exists_isHomogeneousOverEntries_smul_stackedDetProdCoords.md#frag-8c78fb21) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`sum_coords_nablaBasis`](13-sum_coords_nablaBasis-and-1-more.md#frag-c0119d3a)
-- [`exists_toPoly_eq_hookNumber_smul`](../GramMatrix.lean/22-exists_toPoly_eq_hookNumber_smul.md#frag-d2ab8cca) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 <!-- /frag:links -->
 
 <a id="frag-cbb20b50"></a>

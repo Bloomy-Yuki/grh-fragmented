@@ -50,7 +50,7 @@ content_hash: fb7c234e2cb3
 ## 1 · `New.eval_heckePoly` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1b96ae20b658 noted=1b96ae20b658 -->

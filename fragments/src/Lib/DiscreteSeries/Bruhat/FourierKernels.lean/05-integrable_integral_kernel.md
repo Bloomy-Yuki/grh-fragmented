@@ -38,15 +38,15 @@ content_hash: 4b6fd7a1919a
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`lintegral_lintegral_fourier_integral_kernel_le`](12-lintegral_lintegral_fourier_integral_kernel_le.md#frag-3a0ee6cd)
 - [`enorm_integral_prod_compProd_sq_le`](06-enorm_integral_prod_compProd_sq_le.md#frag-92703c1a)
+- [`lintegral_lintegral_fourier_integral_kernel_le`](12-lintegral_lintegral_fourier_integral_kernel_le.md#frag-3a0ee6cd)
 <!-- /frag:links -->
 
 <a id="frag-d3f87064"></a>
 ## 1 · `integrable_integral_kernel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ee6eef07b374 noted=ee6eef07b374 -->

@@ -40,16 +40,16 @@ content_hash: fd2af7751782
 - [`twoRho`](04-weightMinors-and-9-more.md#frag-a30e80a4)
 
 **Used by:**
-- [`gapWeightedNormSq_neg_paramAddRho_le`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/12-gapWeightedNormSq_neg_paramAddRho_le.md#frag-3b60714e) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
 - [`abs_lowestKType_le`](15-abs_lowestKType_le.md#frag-4e6330c3)
-- [`HCParam.IsKHighest.sum_card_sq_add_mul_nonneg`](../../Rigidity/RepresentationsAndCasimirs.lean/23-HCParam.IsKHighest.sum_card_sq_add_mul_nonneg.md#frag-50f8a319) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
-- [`integrable_tail_and_integral_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/18-integrable_tail_and_integral_le.md#frag-a4f9b039) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 - [`HCParam.IsKHighest.norm_apply_le_mul_norm`](../../Rigidity/HighestVectorsAndFiltration.lean/14-HCParam.IsKHighest.norm_apply_le_mul_norm.md#frag-a7bda0bb) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`HCParam.IsKHighest.sum_card_sq_add_mul_nonneg`](../../Rigidity/RepresentationsAndCasimirs.lean/23-HCParam.IsKHighest.sum_card_sq_add_mul_nonneg.md#frag-50f8a319) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`norm_trace_paramAddRho_sub_trace_lowestKType_le`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/11-norm_trace_paramAddRho_sub_trace_lowestKType_le.md#frag-c9d18fae) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
-- [`dsCoeff_neg`](../PsiKTypes.lean/08-dsCoeff_neg.md#frag-0790ac3d) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`integratedRep_dsKernel_casimir`](../../Rigidity/KernelFixes.lean/11-integratedRep_dsKernel_casimir.md#frag-5057346b) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`gapWeightedNormSq_neg_paramAddRho_le`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/12-gapWeightedNormSq_neg_paramAddRho_le.md#frag-3b60714e) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`integrable_tail_and_integral_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/18-integrable_tail_and_integral_le.md#frag-a4f9b039) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 - [`casimirValue_eq_casimirKValue_paramAddRho`](../CasimirEigenfunction.lean/33-casimirValue_eq_casimirKValue_paramAddRho.md#frag-61678608) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`lowestKType_neg`](17-lowestKType_neg.md#frag-c4d4b32a)
+- [`dsCoeff_neg`](../PsiKTypes.lean/08-dsCoeff_neg.md#frag-0790ac3d) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`integratedRep_dsKernel_casimir`](../../Rigidity/KernelFixes.lean/11-integratedRep_dsKernel_casimir.md#frag-5057346b) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 <!-- /frag:links -->
 
 <a id="frag-88321cfd"></a>

@@ -47,15 +47,15 @@ content_hash: 93a7baaf7af9
 - [`TorsionCoeff.tateAction`](14-TorsionCoeff.tateAction.md#frag-5d62c9c2)
 
 **Used by:**
-- [`mulClass_eq_comp_etaAt`](56-mulClass_eq_comp_etaAt.md#frag-8577d6dc)
 - [`pullbackAlong_tensorPoint_mulClass`](55-pullbackAlong_tensorPoint_mulClass.md#frag-9055e9da)
+- [`mulClass_eq_comp_etaAt`](56-mulClass_eq_comp_etaAt.md#frag-8577d6dc)
 <!-- /frag:links -->
 
 <a id="frag-3fff4596"></a>
 ## 1 · `TorsionCoeff.mulClass_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8ae6392a6fe7 noted=8ae6392a6fe7 -->

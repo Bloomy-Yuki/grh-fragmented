@@ -42,10 +42,10 @@ content_hash: d8d44a1cbee1
 **Used by:**
 - [`IsHCParam.eq_hcParameter`](19-IsHCParam.eq_hcParameter.md#frag-0740d663)
 - [`decreasingPosition_paramV`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/46-decreasingPosition_paramV.md#frag-8a3374ee) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`isHCParam_paramV`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/37-isHCParam_paramV.md#frag-200955cd) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`isThetaLift_thetaKernel`](../../../Weil/CompactLift/DefiniteThetaLift.lean/07-isThetaLift_thetaKernel.md#frag-614e688c) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`exists_theta_lift_heckePoly`](../../../GaloisRep/Main/ThetaLift.lean/13-exists_theta_lift_heckePoly.md#frag-a1da43b4) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
+- [`isThetaLift_thetaKernel`](../../../Weil/CompactLift/DefiniteThetaLift.lean/07-isThetaLift_thetaKernel.md#frag-614e688c) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`exists_besselSystem`](../../../../New/Spanning/Bessel/FillingData.lean/14-exists_besselSystem.md#frag-c65938ee) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`isHCParam_paramV`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/37-isHCParam_paramV.md#frag-200955cd) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-9d910148"></a>

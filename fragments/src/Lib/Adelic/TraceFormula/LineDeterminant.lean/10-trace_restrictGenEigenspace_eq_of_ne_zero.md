@@ -42,15 +42,15 @@ content_hash: ac0cb9146bc3
 - [`trace_restrictGenEigenspace_eq`](09-trace_restrictGenEigenspace_eq.md#frag-c0106778)
 
 **Used by:**
-- [`finrank_range_restrictGenEigenspace_eq`](23-finrank_range_restrictGenEigenspace_eq.md#frag-51cb3406)
 - [`charpoly_eq_of_trace_pow_succ_eq`](14-charpoly_eq_of_trace_pow_succ_eq.md#frag-bd074cab)
+- [`finrank_range_restrictGenEigenspace_eq`](23-finrank_range_restrictGenEigenspace_eq.md#frag-51cb3406)
 <!-- /frag:links -->
 
 <a id="frag-17e67d7f"></a>
 ## 1 · `trace_restrictGenEigenspace_eq_of_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9e157367004a noted=9e157367004a -->

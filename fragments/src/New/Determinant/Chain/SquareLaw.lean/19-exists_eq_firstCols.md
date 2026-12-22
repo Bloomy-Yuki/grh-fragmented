@@ -50,7 +50,7 @@ content_hash: aa22aba3fbe2
 ## 1 · `exists_eq_firstCols` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=facced811d8d noted=facced811d8d -->

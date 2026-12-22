@@ -39,22 +39,22 @@ content_hash: 03b278882e35
 
 **Used by:**
 - [`doublingForms_smul`](09-doublingForms_smul.md#frag-10f031a3)
-- [`map_iterate_doublingForms`, `map_doublingForms`](11-map_doublingForms-and-1-more.md#frag-12074282)
-- [`norm_doublingForms_eq_one`](15-norm_doublingForms_eq_one.md#frag-16a78780)
 - [`iterate_doublingForms_smul`](10-iterate_doublingForms_smul.md#frag-1851c3e3)
-- [`norm_det_squarePair_halvingPoint`](../IntegralSections.lean/17-norm_det_squarePair_halvingPoint.md#frag-1bdc211d) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`squarePair_two_pow_mul`](../TorsionValues.lean/23-squarePair_two_pow_mul.md#frag-223fb4b1) · `src/Lib/CM/Integrality/TorsionValues.lean`
+- [`map_doublingForms`, `map_iterate_doublingForms`](11-map_doublingForms-and-1-more.md#frag-f8d91a8e)
 - [`eq_zero_of_doublingForms_eq_zero`](12-eq_zero_of_doublingForms_eq_zero.md#frag-53657d1d)
-- [`norm_det_eq_one_of_iterate_doublingForms`](17-norm_det_eq_one_of_iterate_doublingForms.md#frag-58b19981)
+- [`norm_doublingForms_eq_one`](15-norm_doublingForms_eq_one.md#frag-16a78780)
 - [`norm_doublingForms`](16-norm_doublingForms.md#frag-65a4ba77)
+- [`norm_det_eq_one_of_iterate_doublingForms`](17-norm_det_eq_one_of_iterate_doublingForms.md#frag-58b19981)
+- [`norm_det_squarePair_halvingPoint`](../IntegralSections.lean/17-norm_det_squarePair_halvingPoint.md#frag-1bdc211d) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`squarePair_two_mul`](../TorsionValues.lean/22-squarePair_two_mul.md#frag-f3d3d6c8) · `src/Lib/CM/Integrality/TorsionValues.lean`
+- [`squarePair_two_pow_mul`](../TorsionValues.lean/23-squarePair_two_pow_mul.md#frag-223fb4b1) · `src/Lib/CM/Integrality/TorsionValues.lean`
 <!-- /frag:links -->
 
 <a id="frag-c5df0817"></a>
 ## 1 · `doublingForms` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=43e76d37bfaf noted=43e76d37bfaf -->

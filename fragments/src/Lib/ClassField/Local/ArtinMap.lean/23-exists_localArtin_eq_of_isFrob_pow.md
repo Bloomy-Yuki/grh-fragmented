@@ -61,8 +61,8 @@ content_hash: 7a742336187d
 - [`denseRange_localArtin`](20-denseRange_localArtin.md#frag-a0a07ec5)
 
 **Used by:**
+- [`exists_localArtin_eq_of_mem_inertiaGroup`, `exists_localArtin_eq_of_isFrob`, `exists_localArtin_eq`](24-exists_localArtin_eq_of_mem_inertiaGroup-and-2-more.md#frag-987ba4ce)
 - [`normalizingAvatar_eq_of_isFrob_inv`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/31-normalizingAvatar_eq_of_isFrob_inv.md#frag-37817735) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`exists_localArtin_eq`, `exists_localArtin_eq_of_isFrob`, `exists_localArtin_eq_of_mem_inertiaGroup`](24-exists_localArtin_eq_of_mem_inertiaGroup-and-2-more.md#frag-3eee7406)
 <!-- /frag:links -->
 
 <a id="frag-ff63a9f8"></a>

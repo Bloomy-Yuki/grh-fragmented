@@ -49,8 +49,8 @@ content_hash: 725dda45eba9
 - [`simpleRootSum_adelicToInf`](13-simpleRootSum_adelicToInf.md#frag-ff9bdfaa)
 
 **Used by:**
-- [`exists_eq_unipotent_mul_inclX`](../SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-b0640bf7) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`prod_wave_simpleRootSum_ratToInf`](15-prod_wave_simpleRootSum_ratToInf.md#frag-c6883921)
+- [`exists_eq_unipotent_mul_inclX`](../SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-b0640bf7) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-89d860dc"></a>

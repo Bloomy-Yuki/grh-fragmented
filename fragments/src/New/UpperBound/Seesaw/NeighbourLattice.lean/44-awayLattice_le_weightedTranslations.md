@@ -57,7 +57,7 @@ content_hash: 725a3d0bcaf2
 ## 1 · `awayLattice_le_weightedTranslations` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1747e6fe57c3 noted=1747e6fe57c3 -->

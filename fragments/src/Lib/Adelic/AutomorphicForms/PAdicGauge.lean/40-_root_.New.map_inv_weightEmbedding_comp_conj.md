@@ -51,7 +51,7 @@ content_hash: 813a9985f543
 ## 1 · `_root_.New.map_inv_weightEmbedding_comp_conj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2e149c314c6e noted=2e149c314c6e -->

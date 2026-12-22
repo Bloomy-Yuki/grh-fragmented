@@ -43,8 +43,8 @@ content_hash: a4aacde418c1
 - [`gram_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-f5d263f1) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`New.Variety.doubleCoset_mk_eq_of_isFrameFor`](../../TraceFormula/DefiniteTrace.lean/07-New.Variety.doubleCoset_mk_eq_of_isFrameFor.md#frag-4be7227a) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
 - [`isScalarFrame_invHeckeIsogeny`](../../CongruenceRelation/HeckeNeighbours.lean/06-isScalarFrame_invHeckeIsogeny.md#frag-f310713b) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`New.Variety.doubleCoset_mk_eq_of_isFrameFor`](../../TraceFormula/DefiniteTrace.lean/07-New.Variety.doubleCoset_mk_eq_of_isFrameFor.md#frag-4be7227a) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
 <!-- /frag:links -->
 
 <a id="frag-7b5b6d94"></a>

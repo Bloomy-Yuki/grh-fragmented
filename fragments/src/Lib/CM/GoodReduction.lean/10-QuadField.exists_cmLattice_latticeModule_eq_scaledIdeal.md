@@ -52,11 +52,11 @@ content_hash: 7cea8ca7ce58
 - [`weierstrassP_mul_eq_of_mul_mem_iff`](07-weierstrassP_mul_eq_of_mul_mem_iff.md#frag-96af4154)
 
 **Used by:**
-- [`cmPeriod`, `cmCurve`](../../../New/Derivatives/Vacuum/TightFrames.lean/02-cmCurve-and-1-more.md#frag-592a470f) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`latticeModule_cmCurve`](../../../New/Derivatives/Vacuum/TightFrames.lean/03-latticeModule_cmCurve.md#frag-a4773964) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`finite_range_latticeModule`](../FiniteLattices.lean/07-finite_range_latticeModule.md#frag-ab1993e9) · `src/Lib/CM/FiniteLattices.lean`
 - [`CMLattice.exists_latticeModule_eq_scaledIdeal_mul`](13-CMLattice.exists_latticeModule_eq_scaledIdeal_mul.md#frag-e37c4b1b)
 - [`exists_forall_isInClass`](36-exists_forall_isInClass.md#frag-f378fe5c)
+- [`cmCurve`, `cmPeriod`](../../../New/Derivatives/Vacuum/TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`latticeModule_cmCurve`](../../../New/Derivatives/Vacuum/TightFrames.lean/03-latticeModule_cmCurve.md#frag-a4773964) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 <!-- /frag:links -->
 
 <a id="frag-96b1e3bd"></a>

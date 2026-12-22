@@ -55,7 +55,7 @@ content_hash: 59cbce697ef8
 ## 1 · `slice_omega_levi` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8eb8e81eaea2 noted=8eb8e81eaea2 -->

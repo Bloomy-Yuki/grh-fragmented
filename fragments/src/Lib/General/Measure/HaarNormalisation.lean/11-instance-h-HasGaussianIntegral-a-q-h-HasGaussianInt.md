@@ -45,7 +45,7 @@ content_hash: f440b55685f4
 ## 1 · `instance [h : HasGaussianIntegral a q] [h' : HasGaussianInt…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e5a838f5b854 noted=e5a838f5b854 -->

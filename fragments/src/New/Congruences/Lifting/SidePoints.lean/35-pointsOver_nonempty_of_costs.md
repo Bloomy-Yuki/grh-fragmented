@@ -50,9 +50,9 @@ content_hash: 2f35724e792e
 - [`constantAt`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-03c16b50) · `src/New/Congruences/Lifting/CupProductBound.lean`
 
 **Used by:**
-- [`pointsOver_nonempty_of_steps_level_zero`](../DeepPoints.lean/04-pointsOver_nonempty_of_steps_level_zero.md#frag-77fc7ef8) · `src/New/Congruences/Lifting/DeepPoints.lean`
-- [`pointsOver_cutOrders_nonempty`](../CutExponentBounds.lean/16-pointsOver_cutOrders_nonempty.md#frag-b6a162ea) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
 - [`pointsOver_nonempty_of_sum_cost_le`](../CutExponentBounds.lean/15-pointsOver_nonempty_of_sum_cost_le.md#frag-d8dccb2d) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
+- [`pointsOver_cutOrders_nonempty`](../CutExponentBounds.lean/16-pointsOver_cutOrders_nonempty.md#frag-b6a162ea) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
+- [`pointsOver_nonempty_of_steps_level_zero`](../DeepPoints.lean/04-pointsOver_nonempty_of_steps_level_zero.md#frag-77fc7ef8) · `src/New/Congruences/Lifting/DeepPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-364e2e08"></a>

@@ -51,7 +51,7 @@ content_hash: 4ccabf1984eb
 ## 1 · `IsDetectedAtPoints.isCohomEquiv_of_isField` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=05a5982206cd noted=05a5982206cd -->

@@ -41,15 +41,15 @@ content_hash: cf141ce700ad
 - [`IsAppellHumbert.finite_thetaSpace`](16-IsAppellHumbert.finite_thetaSpace.md#frag-42f59861)
 
 **Used by:**
-- [`IsAppellHumbert.exists_nsmul_mem_of_mem_dualLattice`](24-IsAppellHumbert.exists_nsmul_mem_of_mem_dualLattice.md#frag-29c4cb84)
 - [`IsAppellHumbert.finrank_sq_eq_relIndex`](21-IsAppellHumbert.finrank_thetaSpace_sq-and-1-more.md#frag-950a0165)
+- [`IsAppellHumbert.exists_nsmul_mem_of_mem_dualLattice`](24-IsAppellHumbert.exists_nsmul_mem_of_mem_dualLattice.md#frag-29c4cb84)
 <!-- /frag:links -->
 
 <a id="frag-1b57f222"></a>
 ## 1 · `IsAppellHumbert.finrank_thetaSpace_pos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cfd4b24f6d88 noted=cfd4b24f6d88 -->

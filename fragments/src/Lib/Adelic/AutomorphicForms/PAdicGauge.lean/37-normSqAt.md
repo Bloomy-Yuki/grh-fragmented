@@ -45,24 +45,24 @@ content_hash: 12a22e5e8788
 - [`weylNormSq`](../../../GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 
 **Used by:**
+- [`norm_map_inner_le`](38-norm_map_inner_le.md#frag-5b7d3603)
+- [`normSqAt_eq_re_valueCoord`](49-normSqAt_eq_re_valueCoord.md#frag-ebf7853e)
 - [`normSqAt_glue_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/43-normSqAt_glue_le.md#frag-0acd3f44) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`_root_.New.LevelPlaces.LevelForm.normSqAt_smul`, `_root_.New.LevelPlaces.LevelForm.normSqAt_nonneg`](../../../../New/OneLift/LiftVolumeHeight.lean/04-_root_.New.LevelPlaces.LevelForm.normSqAt_smul-and-1-more.md#frag-a3a62406) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`normSqAt_starProjection_range_goodLift_le`](../../../../New/OneLift/LiftVolumeHeight.lean/23-normSqAt_starProjection_range_goodLift_le.md#frag-cf5c2b79) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`IsComparisonOperator.norm_map_det_liftCompression_le`](../../../../New/OneLift/LiftVolumeHeight.lean/27-IsComparisonOperator.norm_map_det_liftCompression_le.md#frag-c929bd04) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`normSqAt_eq_re_innerAt`](../../../../New/OneLift/TestedForms.lean/28-normSqAt_eq_re_innerAt.md#frag-e2518969) · `src/New/OneLift/TestedForms.lean`
+- [`normSqAt_le_add_of_innerAt_eq_zero`](../../../../New/OneLift/TestedForms.lean/29-normSqAt_le_add_of_innerAt_eq_zero.md#frag-83d4233f) · `src/New/OneLift/TestedForms.lean`
 - [`normSqAt_starProjection_le`](../../../../New/OneLift/TestedForms.lean/31-normSqAt_starProjection_le.md#frag-1f8bf037) · `src/New/OneLift/TestedForms.lean`
 - [`normSqAt_normalizedPoincare`](../../../../New/Reduction/ShortAndEnough.lean/15-normSqAt_normalizedPoincare.md#frag-21c8367a) · `src/New/Reduction/ShortAndEnough.lean`
 - [`normSqAt_goodProjTranslate_le`](../../../../New/UpperBound/Size/ArchimedeanSize.lean/19-normSqAt_goodProjTranslate_le.md#frag-2e1a30c1) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`norm_map_inner_le`](38-norm_map_inner_le.md#frag-5b7d3603)
-- [`normSqAt_le_add_of_innerAt_eq_zero`](../../../../New/OneLift/TestedForms.lean/29-normSqAt_le_add_of_innerAt_eq_zero.md#frag-83d4233f) · `src/New/OneLift/TestedForms.lean`
-- [`_root_.New.LevelPlaces.LevelForm.normSqAt_nonneg`, `_root_.New.LevelPlaces.LevelForm.normSqAt_smul`](../../../../New/OneLift/LiftVolumeHeight.lean/04-_root_.New.LevelPlaces.LevelForm.normSqAt_smul-and-1-more.md#frag-96b4b16e) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`IsComparisonOperator.norm_map_det_liftCompression_le`](../../../../New/OneLift/LiftVolumeHeight.lean/27-IsComparisonOperator.norm_map_det_liftCompression_le.md#frag-c929bd04) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`normSqAt_starProjection_range_goodLift_le`](../../../../New/OneLift/LiftVolumeHeight.lean/23-normSqAt_starProjection_range_goodLift_le.md#frag-cf5c2b79) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`normSqAt_eq_re_innerAt`](../../../../New/OneLift/TestedForms.lean/28-normSqAt_eq_re_innerAt.md#frag-e2518969) · `src/New/OneLift/TestedForms.lean`
-- [`normSqAt_eq_re_valueCoord`](49-normSqAt_eq_re_valueCoord.md#frag-ebf7853e)
 <!-- /frag:links -->
 
 <a id="frag-76109ed1"></a>
 ## 1 · `normSqAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d07f6cf9c290 noted=d07f6cf9c290 -->

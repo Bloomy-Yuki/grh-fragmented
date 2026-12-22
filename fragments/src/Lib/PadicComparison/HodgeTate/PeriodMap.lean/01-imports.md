@@ -44,15 +44,17 @@ content_hash: da8e55306881
 - [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`periodAlg`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-92b22a1b) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/GaloisRep/Main/LocalConditions.lean`](../../../GaloisRep/Main/LocalConditions.lean/README.md)
+- [`src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`](../GaloisWeight.lean/README.md)
+- [`src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`](../../Primitive/ComparisonTheorem.lean/README.md)
+- [`src/Lib/PadicComparison/Primitive/Periods.lean`](../../Primitive/Periods.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-65fce0ed"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=41957b24613f noted=41957b24613f -->
@@ -66,10 +68,7 @@ import Lib.PadicComparison.Primitive.Periods
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-11a8c072"></a>

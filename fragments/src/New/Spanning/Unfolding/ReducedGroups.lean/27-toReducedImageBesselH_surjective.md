@@ -43,15 +43,15 @@ content_hash: 0fcca0db4099
 - [`inclHFin_mem_latticeStabilizer_iff`](../Climbing.lean/27-inclHFin_mem_latticeStabilizer_iff.md#frag-9e55ddf0) · `src/New/Spanning/Unfolding/Climbing.lean`
 
 **Used by:**
-- [`reducedImageBesselHEquiv_reduction_inclHFin`](31-reducedImageBesselHEquiv_reduction_inclHFin.md#frag-00786332)
 - [`reducedImageBesselHEquiv`](30-reducedImageBesselHEquiv.md#frag-60e62b46)
+- [`reducedImageBesselHEquiv_reduction_inclHFin`](31-reducedImageBesselHEquiv_reduction_inclHFin.md#frag-00786332)
 <!-- /frag:links -->
 
 <a id="frag-d65ddc26"></a>
 ## 1 · `toReducedImageBesselH_surjective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2e7bc471d9cb noted=2e7bc471d9cb -->

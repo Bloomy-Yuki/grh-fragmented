@@ -53,7 +53,7 @@ content_hash: a1ef4d4cdea1
 ## 1 · `prod_norm_basisScale_sq_div_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b7cc9ea7796f noted=b7cc9ea7796f -->

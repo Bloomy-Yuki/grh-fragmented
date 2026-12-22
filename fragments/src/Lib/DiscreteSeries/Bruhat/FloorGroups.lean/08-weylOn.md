@@ -44,28 +44,28 @@ content_hash: f5748ead7ddc
 - [`splitGram_eq_ite_oppositeIndex`](07-splitGram_eq_ite_oppositeIndex.md#frag-3f3f3394)
 
 **Used by:**
-- [`frameGram_floorWeyl`, `weylElem_update`](34-weylElem_update-and-7-more.md#frag-1cc5312a)
-- [`measurable_floorWeyl`](../FloorMeasures.lean/42-measurable_floorWeyl.md#frag-21fe6b53) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`hasMatrixSize_weylElem_inv`](../../../../New/Spanning/Frames/TwoGauges.lean/10-hasMatrixSize_weylElem_inv.md#frag-376dfe0d) · `src/New/Spanning/Frames/TwoGauges.lean`
-- [`floorWeyl`, `weylElem`](09-weylElem-and-1-more.md#frag-42a98a79)
-- [`volume_intUnits_le_weylLaw_boxSet`](../../../../New/Spanning/Frames/StandardLevel.lean/35-volume_intUnits_le_weylLaw_boxSet.md#frag-5df0f1c2) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`weylElem`, `floorWeyl`](09-weylElem-and-1-more.md#frag-f246c221)
+- [`weylElem_succ`](33-weylElem_succ.md#frag-cf00713d)
+- [`weylElem_update`, `frameGram_floorWeyl`](34-weylElem_update-and-7-more.md#frag-d7338a86)
 - [`leadingMinor_frameGram_weylElem`](38-leadingMinor_frameGram_weylElem.md#frag-847e7e27)
 - [`continuous_weylElem`](../FloorMeasures.lean/41-continuous_weylElem.md#frag-8ed0ec65) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`weylElem_mulVec_eStar`](../../../../New/Spanning/Frames/QuadricVolumes.lean/18-weylElem_mulVec_eStar.md#frag-9a2d1339) · `src/New/Spanning/Frames/QuadricVolumes.lean`
-- [`weylRatio_succ_mul_floorWeyl_inv`](../../../../New/Spanning/Frames/Levels.lean/19-weylRatio_succ_mul_floorWeyl_inv.md#frag-b9919f52) · `src/New/Spanning/Frames/Levels.lean`
+- [`measurable_floorWeyl`](../FloorMeasures.lean/42-measurable_floorWeyl.md#frag-21fe6b53) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`coe_weylRatio`](../../../../New/Spanning/Frames/Lengths.lean/04-coe_weylRatio.md#frag-c543046d) · `src/New/Spanning/Frames/Lengths.lean`
-- [`orbitPoint_floorWeyl_inv_mul`](../../../../New/Spanning/Frames/QuadricVolumes.lean/13-orbitPoint_floorWeyl_inv_mul.md#frag-c6bb391c) · `src/New/Spanning/Frames/QuadricVolumes.lean`
-- [`weylElem_succ`](33-weylElem_succ.md#frag-cf00713d)
-- [`orbitPoint_weylElem_mul`](../../../../New/Spanning/Frames/QuadricVolumes.lean/19-orbitPoint_weylElem_mul.md#frag-e25968b2) · `src/New/Spanning/Frames/QuadricVolumes.lean`
-- [`head_prod_mul_dual_mem_ofSize`](../../../../New/Spanning/Frames/TwoGauges.lean/06-head_prod_mul_dual_mem_ofSize.md#frag-f8ccea07) · `src/New/Spanning/Frames/TwoGauges.lean`
 - [`inclMatrix_mulVec_flatChart_eq_heisenbergElem_mulVec`](../../../../New/Spanning/Frames/Levels.lean/12-inclMatrix_mulVec_flatChart_eq_heisenbergElem_mulVec.md#frag-fe501cc1) · `src/New/Spanning/Frames/Levels.lean`
+- [`weylRatio_succ_mul_floorWeyl_inv`](../../../../New/Spanning/Frames/Levels.lean/19-weylRatio_succ_mul_floorWeyl_inv.md#frag-b9919f52) · `src/New/Spanning/Frames/Levels.lean`
+- [`orbitPoint_floorWeyl_inv_mul`](../../../../New/Spanning/Frames/QuadricVolumes.lean/13-orbitPoint_floorWeyl_inv_mul.md#frag-c6bb391c) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`weylElem_mulVec_eStar`](../../../../New/Spanning/Frames/QuadricVolumes.lean/18-weylElem_mulVec_eStar.md#frag-9a2d1339) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`orbitPoint_weylElem_mul`](../../../../New/Spanning/Frames/QuadricVolumes.lean/19-orbitPoint_weylElem_mul.md#frag-e25968b2) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`volume_intUnits_le_weylLaw_boxSet`](../../../../New/Spanning/Frames/StandardLevel.lean/35-volume_intUnits_le_weylLaw_boxSet.md#frag-5df0f1c2) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`head_prod_mul_dual_mem_ofSize`](../../../../New/Spanning/Frames/TwoGauges.lean/06-head_prod_mul_dual_mem_ofSize.md#frag-f8ccea07) · `src/New/Spanning/Frames/TwoGauges.lean`
+- [`hasMatrixSize_weylElem_inv`](../../../../New/Spanning/Frames/TwoGauges.lean/10-hasMatrixSize_weylElem_inv.md#frag-376dfe0d) · `src/New/Spanning/Frames/TwoGauges.lean`
 <!-- /frag:links -->
 
 <a id="frag-80ae30c5"></a>
 ## 1 · `weylOn` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6f0df40ea090 noted=6f0df40ea090 -->

@@ -66,8 +66,8 @@ content_hash: 8182ed259806
 - [`cyclicClass_eq_zero_iff_norm`](../../GaloisCohomology/KummerCyclicClasses.lean/26-cyclicClass_eq_zero_iff_norm.md#frag-36e71151) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 
 **Used by:**
-- [`artinAt_eq_of_localArtin_eq`](25-artinAt_eq_of_localArtin_eq.md#frag-9c0a4090)
 - [`localArtin_localNorm`](19-localArtin_localNorm.md#frag-bf1342ea)
+- [`artinAt_eq_of_localArtin_eq`](25-artinAt_eq_of_localArtin_eq.md#frag-9c0a4090)
 <!-- /frag:links -->
 
 <a id="frag-29320d7e"></a>

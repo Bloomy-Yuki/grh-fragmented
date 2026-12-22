@@ -37,15 +37,15 @@ content_hash: 0803aa0eaaf9
 
 **Depends on:**
 - [`IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/ClassField/Places/ProfiniteGalois.lean`](../ProfiniteGalois.lean/README.md)
+- [`src/Lib/General/Topology.lean`](../../../General/Topology.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-f7f9da4e"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=524c23470239 noted=524c23470239 -->
@@ -57,10 +57,7 @@ import Lib.General.Topology
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-c1195203"></a>

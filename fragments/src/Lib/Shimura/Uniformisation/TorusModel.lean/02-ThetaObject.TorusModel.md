@@ -49,29 +49,29 @@ content_hash: 454a91eb1915
 - [`torsionLift`, `periodLattice`](../../ThetaModuli/PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-c34e8c85) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
 **Used by:**
-- [`torsionPoint_comp`](14-torsionPoint_comp.md#frag-0064f977)
-- [`New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/09-New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPul.md#frag-01cac1c9) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta`](../../IntegralModel/UniversalFamily.lean/05-New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta.md#frag-051dfb6b) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`π`](05-fragment.md#frag-052511df)
-- [`exists_matrix_of_hom`](15-exists_matrix_of_hom.md#frag-07c59310)
-- [`ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelGU`](../../IntegralModel/UniversalFamily.lean/23-ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelG.md#frag-16282138) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`New.ThetaObject.TorusModel.sum_pullSections_translation_mem_map_span`](../../IntegralModel/UniversalFamily.lean/07-New.ThetaObject.TorusModel.sum_pullSections_translation_mem_.md#frag-1b047dc5) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`New.ThetaObject.TorusModel.mem_map_span_of_periodic`](../../IntegralModel/UniversalFamily.lean/06-New.ThetaObject.TorusModel.mem_map_span_of_periodic.md#frag-296c3654) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`ThetaFamily.IsModelledOn`](../../ThetaModuli/FamilyFromPoints.lean/07-Variety.ThetaNull.IsNonvanishingIndex-and-1-more.md#frag-2d8a4214) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-5022eb86) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`exists_torusModel`](../ModelExists.lean/11-exists_torusModel.md#frag-55712098) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
-- [`atGeneric_comp_nsmul`](../../IntegralModel/UniversalFamily.lean/03-atGeneric_comp_nsmul.md#frag-6a167a1c) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`exists_torusModel_of_isPeriodMap`](../ModelExists.lean/04-exists_torusModel_of_isPeriodMap.md#frag-6b912161) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 - [`AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt`](../../IntegralModel/BallImmersion.lean/05-AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt.md#frag-964a9300) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
-- [`exists_isIsogenyOfMatrix`](18-exists_isIsogenyOfMatrix.md#frag-a1d87910)
-- [`ThetaFamily.IsPointOf.of_generic`](../../IntegralModel/UniversalFamily.lean/18-ThetaFamily.IsPointOf.of_generic.md#frag-a2fd8575) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`baseHom_eq_baseHom`](16-baseHom_eq_baseHom.md#frag-ba239d2a)
-- [`ThetaFamily.IsPointOf`](../../IntegralModel/UniversalFamily.lean/13-ThetaFamily.IsPointOf.md#frag-ba4f729b) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-5022eb86) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`atGeneric_comp_nsmul`](../../IntegralModel/UniversalFamily.lean/03-atGeneric_comp_nsmul.md#frag-6a167a1c) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`New.ThetaObject.TorusModel.exists_mem_thetaSpace_of_periodic`](../../IntegralModel/UniversalFamily.lean/04-New.ThetaObject.TorusModel.exists_mem_thetaSpace_of_periodic.md#frag-d79d1550) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta`](../../IntegralModel/UniversalFamily.lean/05-New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta.md#frag-051dfb6b) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`New.ThetaObject.TorusModel.mem_map_span_of_periodic`](../../IntegralModel/UniversalFamily.lean/06-New.ThetaObject.TorusModel.mem_map_span_of_periodic.md#frag-296c3654) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`New.ThetaObject.TorusModel.sum_pullSections_translation_mem_map_span`](../../IntegralModel/UniversalFamily.lean/07-New.ThetaObject.TorusModel.sum_pullSections_translation_mem_.md#frag-1b047dc5) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/09-New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPul.md#frag-01cac1c9) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp_eq`](../../IntegralModel/UniversalFamily.lean/10-New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp.md#frag-c0153338) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`Variety.UniversalFamily`](../../IntegralModel/UniversalFamily.lean/11-Variety.UniversalFamily.md#frag-c3a3f954) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`ThetaFamily.IsPointOf`](../../IntegralModel/UniversalFamily.lean/13-ThetaFamily.IsPointOf.md#frag-ba4f729b) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`ThetaFamily.IsPointOf.of_generic`](../../IntegralModel/UniversalFamily.lean/18-ThetaFamily.IsPointOf.of_generic.md#frag-a2fd8575) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelGU`](../../IntegralModel/UniversalFamily.lean/23-ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelG.md#frag-16282138) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`ThetaFamily.IsModelledOn`](../../ThetaModuli/FamilyFromPoints.lean/07-Variety.ThetaNull.IsNonvanishingIndex-and-1-more.md#frag-2d8a4214) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`holomorphicAt_uniformisation`](../../ThetaModuli/UniversalFamily.lean/19-holomorphicAt_uniformisation.md#frag-c9801a45) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`New.ThetaObject.TorusModel.exists_mem_thetaSpace_of_periodic`](../../IntegralModel/UniversalFamily.lean/04-New.ThetaObject.TorusModel.exists_mem_thetaSpace_of_periodic.md#frag-d79d1550) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`exists_torusModel_of_isPeriodMap`](../ModelExists.lean/04-exists_torusModel_of_isPeriodMap.md#frag-6b912161) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`exists_torusModel`](../ModelExists.lean/11-exists_torusModel.md#frag-55712098) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`π`](05-fragment.md#frag-052511df)
+- [`torsionPoint_comp`](14-torsionPoint_comp.md#frag-0064f977)
+- [`exists_matrix_of_hom`](15-exists_matrix_of_hom.md#frag-07c59310)
+- [`baseHom_eq_baseHom`](16-baseHom_eq_baseHom.md#frag-ba239d2a)
 - [`IsIsogenyOfMatrix`](17-IsIsogenyOfMatrix.md#frag-e9fa1e39)
+- [`exists_isIsogenyOfMatrix`](18-exists_isIsogenyOfMatrix.md#frag-a1d87910)
 - [`exists_isogeny`](19-exists_isogeny.md#frag-f91a2665)
 <!-- /frag:links -->
 
@@ -79,7 +79,7 @@ content_hash: 454a91eb1915
 ## 1 · `ThetaObject.TorusModel` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e6d473d2e077 noted=e6d473d2e077 -->

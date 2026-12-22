@@ -54,7 +54,7 @@ content_hash: f79a77ddc0de
 ## 1 · `Filling.jacobi_perp_discriminant` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=df352152186f noted=df352152186f -->

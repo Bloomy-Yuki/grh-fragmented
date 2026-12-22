@@ -40,35 +40,35 @@ content_hash: fde448e0efb7
 - [`intGL.toMatrix`](13-intGL.toMatrix.md#frag-7eb650cc)
 
 **Used by:**
-- [`Fits`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/02-Fits.md#frag-0d753256) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`intGL_map_reduceAboveM`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/30-intGL_map_reduceAboveM.md#frag-12bd8308) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`exists_eichler_mem_latticeStabilizer`](../../../../New/Spanning/Unfolding/Climbing.lean/49-exists_eichler_mem_latticeStabilizer.md#frag-1b763989) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`reduction_finiteEquiv_iff`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/14-reduction_finiteEquiv_iff.md#frag-24d647e0) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`intGL.map_apply`, `intGL.map_eq_one`](16-intGL.map_apply-and-2-more.md#frag-37f10607)
-- [`New.apply_eq_prod_smul_of_valuation_lt_one`](../../../LocalGL/Iwahori/SortedExponents.lean/26-New.apply_eq_prod_smul_of_valuation_lt_one.md#frag-38ced7d1) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`reduceParahoric`](../../../LocalGL/Iwahori/SphericalExponents.lean/05-reduceParahoric-and-1-more.md#frag-4077911b) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
-- [`New.reindexGL_apply_eq_prod_smul_of_blockTriangular`](../../../LocalGL/Iwahori/SortedExponents.lean/24-New.reindexGL_apply_eq_prod_smul_of_blockTriangular.md#frag-4d8c51a1) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`actionAt_reduction`](../../../../New/Spanning/Unfolding/Climbing.lean/47-actionAt_reduction-and-3-more.md#frag-5eaad4b2) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`stdLevel.map`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-629b4e1c) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`reduction_eq_one_iff`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/35-reduction_eq_one_iff.md#frag-7463fed2) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`exists_coe_finiteEquiv_eq_conj`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/12-exists_coe_finiteEquiv_eq_conj.md#frag-7e1476de) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`meetNorm_le_genIndex_det`](../../../../New/Spanning/Unfolding/Climbing.lean/56-meetNorm_le_genIndex_det.md#frag-80aaf945) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`New.exists_reindexGL_apply_eq_smul_of_finsum_ne_zero`](../../../LocalGL/Iwahori/SortedExponents.lean/22-New.exists_reindexGL_apply_eq_smul_of_finsum_ne_zero.md#frag-863413de) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`New.blockTriangular_intGL_map_reindexGL_symm_of_valuation_lt_one`](../../../LocalGL/Iwahori/SortedExponents.lean/23-New.blockTriangular_intGL_map_reindexGL_symm_of_valuation_lt.md#frag-869a5e35) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`exists_spaceY_xFin_eq`](../../../../New/UpperBound/Objects/Rows.lean/16-exists_spaceY_xFin_eq.md#frag-90bc5b0b) · `src/New/UpperBound/Objects/Rows.lean`
-- [`exists_space_isStd_of_le_and_gram_eq_of_lt`](../../../../New/UpperBound/Objects/Rows.lean/13-exists_space_isStd_of_le_and_gram_eq_of_lt.md#frag-98c09117) · `src/New/UpperBound/Objects/Rows.lean`
-- [`New.exists_sorted_of_detChar`](../../../LocalGL/Iwahori/SortedExponents.lean/29-New.exists_sorted_of_detChar.md#frag-a276d939) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`residuePreimage`](../../../LocalGL/Iwahori/ParahoricStructure.lean/07-residuePreimage.md#frag-af9025e6) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`reduceGL`](../../../Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
-- [`reduction`](../../../../New/Spanning/Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`stdLevel.map`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-629b4e1c) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`intGL.map_apply`, `intGL.map_eq_one`](16-intGL.map_apply-and-2-more.md#frag-37f10607)
+- [`residuePreimage`](../../../LocalGL/Iwahori/ParahoricStructure.lean/07-residuePreimage.md#frag-af9025e6) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`isCompact_residuePreimage`](../../../LocalGL/Iwahori/ParahoricStructure.lean/09-isCompact_residuePreimage.md#frag-e42c5293) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`New.exists_reindexGL_apply_eq_smul_of_finsum_ne_zero`](../../../LocalGL/Iwahori/SortedExponents.lean/22-New.exists_reindexGL_apply_eq_smul_of_finsum_ne_zero.md#frag-a8181127) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`New.blockTriangular_intGL_map_reindexGL_symm_of_valuation_lt_one`](../../../LocalGL/Iwahori/SortedExponents.lean/23-New.blockTriangular_intGL_map_reindexGL_symm_of_valuation_lt.md#frag-869a5e35) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`New.reindexGL_apply_eq_prod_smul_of_blockTriangular`](../../../LocalGL/Iwahori/SortedExponents.lean/24-New.reindexGL_apply_eq_prod_smul_of_blockTriangular.md#frag-9c6da483) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`New.apply_eq_prod_smul_of_valuation_lt_one`](../../../LocalGL/Iwahori/SortedExponents.lean/26-New.apply_eq_prod_smul_of_valuation_lt_one.md#frag-991ee80e) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`New.exists_sorted_of_detChar`](../../../LocalGL/Iwahori/SortedExponents.lean/29-New.exists_sorted_of_detChar.md#frag-a276d939) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`reduceParahoric`](../../../LocalGL/Iwahori/SphericalExponents.lean/05-reduceParahoric-and-1-more.md#frag-4077911b) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
+- [`intGL_map_reduceAboveM`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/30-intGL_map_reduceAboveM.md#frag-8360b092) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`reduction_eq_one_iff`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/35-reduction_eq_one_iff.md#frag-7463fed2) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`actionAt_reduction`](../../../../New/Spanning/Unfolding/Climbing.lean/47-actionAt_reduction-and-3-more.md#frag-5eaad4b2) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`exists_eichler_mem_latticeStabilizer`](../../../../New/Spanning/Unfolding/Climbing.lean/49-exists_eichler_mem_latticeStabilizer.md#frag-1b763989) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`meetNorm_le_genIndex_det`](../../../../New/Spanning/Unfolding/Climbing.lean/56-meetNorm_le_genIndex_det.md#frag-80aaf945) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`Fits`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/02-Fits.md#frag-0d753256) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`exists_coe_finiteEquiv_eq_conj`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/12-exists_coe_finiteEquiv_eq_conj.md#frag-7e1476de) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`reduction_finiteEquiv_iff`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/14-reduction_finiteEquiv_iff.md#frag-24d647e0) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`reduction`](../../../../New/Spanning/Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`exists_space_isStd_of_le_and_gram_eq_of_lt`](../../../../New/UpperBound/Objects/Rows.lean/13-exists_space_isStd_of_le_and_gram_eq_of_lt.md#frag-da5b8d01) · `src/New/UpperBound/Objects/Rows.lean`
+- [`exists_spaceY_xFin_eq`](../../../../New/UpperBound/Objects/Rows.lean/16-exists_spaceY_xFin_eq.md#frag-90bc5b0b) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-4d385437"></a>
 ## 1 · `intGL.map` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=25432eadcfbd noted=25432eadcfbd -->

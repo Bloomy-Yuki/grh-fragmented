@@ -49,7 +49,7 @@ content_hash: 94ee6b76ca89
 ## 1 · `of_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0f2fa18a97c0 noted=0f2fa18a97c0 -->

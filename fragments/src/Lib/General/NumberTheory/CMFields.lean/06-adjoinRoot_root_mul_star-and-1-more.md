@@ -44,8 +44,8 @@ content_hash: 1782f73439c5
 **Used by:**
 - [`exists_coprime_sign_dvd_norm_sub`](../../../Adelic/TraceFormula/ChangingSigns.lean/13-exists_coprime_sign_dvd_norm_sub.md#frag-3721ebf1) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
 - [`adjoinRoot_cm_presentation`](12-adjoinRoot_cm_presentation.md#frag-b99e6feb)
-- [`aeval_root_finAdele_map_conj_comp`](10-aeval_root_finAdele_map_conj_comp.md#frag-c2e4a6b1)
 - [`aeval_root_finAdele_eq_zero_iff`](09-aeval_root_finAdele_eq_zero_iff.md#frag-fd1f6dfa)
+- [`aeval_root_finAdele_map_conj_comp`](10-aeval_root_finAdele_map_conj_comp.md#frag-c2e4a6b1)
 <!-- /frag:links -->
 
 <a id="frag-29b4f161"></a>

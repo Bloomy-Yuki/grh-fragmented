@@ -46,7 +46,7 @@ content_hash: a61adffffe18
 ## 1 · `one_add_inv_pow_twelve_sq_add_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=91e076e4ad8c noted=91e076e4ad8c -->

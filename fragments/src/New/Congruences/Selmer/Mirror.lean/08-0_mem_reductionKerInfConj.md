@@ -45,15 +45,15 @@ content_hash: 7999b12749ee
 - [`mem_reductionKerInfConj_of_mem_inertiaGroup`](07-mem_reductionKerInfConj_of_mem_inertiaGroup.md#frag-a0d31d7f)
 
 **Used by:**
-- [`mirrorForm_self_eq_zero`](18-mirrorForm_self_eq_zero.md#frag-2bf7897b)
 - [`exists_isNewAuxiliaryPrime`](10-exists_isNewAuxiliaryPrime.md#frag-63b1181f)
+- [`mirrorForm_self_eq_zero`](18-mirrorForm_self_eq_zero.md#frag-2bf7897b)
 <!-- /frag:links -->
 
 <a id="frag-5cf2e9b1"></a>
 ## 1 · `γ₀_mem_reductionKerInfConj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=58f4e0098c35 noted=58f4e0098c35 -->

@@ -34,7 +34,7 @@
 | 22 | [`PadicTest.mem_nearZeros_of_rTensor_eq_zero`](22-PadicTest.mem_nearZeros_of_rTensor_eq_zero.md) | lemma | 654–675 | — | — | ⬜ | *not described yet* |
 | 23 | [`tiltTheory`](23-tiltTheory.md) | def | 678–733 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TorsionTheories.lean](../../../Cohomology/TorsionTheories.lean/README.md) · [AlmostDescent.lean](../../Descent/AlmostDescent.lean/README.md) · [GenericFibre.lean](../../HodgeTate/GenericFibre.lean/README.md) · [ArtinSchreierSequence.lean](../../../PadicHodge/ArtinSchreierSequence.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/TorsionTheories.lean`](../../../Cohomology/TorsionTheories.lean/README.md) · [`src/Lib/PadicComparison/Descent/AlmostDescent.lean`](../../Descent/AlmostDescent.lean/README.md) · [`src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`](../../HodgeTate/GenericFibre.lean/README.md) · [`src/Lib/PadicHodge/ArtinSchreierSequence.lean`](../../../PadicHodge/ArtinSchreierSequence.lean/README.md)
 
-**Used by files:** [ProjectiveSpace.lean](../../../Cohomology/PointClass/ProjectiveSpace.lean/README.md) · [PerfectLine.lean](../../../Cohomology/ProjectiveLine/PerfectLine.lean/README.md) · [ComparisonMap.lean](../../Crystalline/ComparisonMap.lean/README.md) · [Map.lean](../../HodgeTate/Map.lean/README.md) · [Periods.lean](../Periods.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`](../../../Cohomology/PointClass/ProjectiveSpace.lean/README.md) · [`src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/README.md) · [`src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`](../../Crystalline/ComparisonMap.lean/README.md) · [`src/Lib/PadicComparison/HodgeTate/Map.lean`](../../HodgeTate/Map.lean/README.md) · [`src/Lib/PadicComparison/Primitive/Periods.lean`](../Periods.lean/README.md)
 <!-- /frag:index -->

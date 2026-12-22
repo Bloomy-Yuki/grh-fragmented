@@ -49,7 +49,7 @@ content_hash: 90cd3610112f
 ## 1 · `rowSubst_fillingPoly` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c8b2f10d8f69 noted=c8b2f10d8f69 -->

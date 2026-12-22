@@ -46,16 +46,16 @@ content_hash: b146844d6d5c
 - [`SidePairing.isScaledCupCoboundary_of_stops`](26-SidePairing.isScaledCupCoboundary_of_stops.md#frag-eb757df1)
 
 **Used by:**
+- [`SidePairing.isScaledCupCoboundary_of_gap`](../DeepPoints.lean/07-SidePairing.isScaledCupCoboundary_of_gap.md#frag-f5c8bbeb) · `src/New/Congruences/Lifting/DeepPoints.lean`
 - [`SidePairing.isScaledCupCoboundary_of_jumps_nonpos`](../DeepPoints.lean/12-SidePairing.isScaledCupCoboundary_of_jumps_nonpos.md#frag-abbce3fc) · `src/New/Congruences/Lifting/DeepPoints.lean`
 - [`exists_relLength_le_and_isScaledCupCoboundary`](../FewLowJumps.lean/28-exists_relLength_le_and_isScaledCupCoboundary.md#frag-d0c4b184) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`SidePairing.isScaledCupCoboundary_of_gap`](../DeepPoints.lean/07-SidePairing.isScaledCupCoboundary_of_gap.md#frag-f5c8bbeb) · `src/New/Congruences/Lifting/DeepPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-dd69ab00"></a>
 ## 1 · `SidePairing.isScaledCupCoboundary_of_stops_at_all_letters` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d2c8297cc3e5 noted=d2c8297cc3e5 -->

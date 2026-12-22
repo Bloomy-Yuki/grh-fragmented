@@ -55,7 +55,7 @@ content_hash: 66e53a6567ba
 ## 1 · `isIntegral_inv_mul_apply_eStar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=def41d3c06cc noted=def41d3c06cc -->

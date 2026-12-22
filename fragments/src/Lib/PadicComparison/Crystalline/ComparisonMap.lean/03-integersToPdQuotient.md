@@ -45,27 +45,27 @@ content_hash: 164af3e3d54f
 - [`theta_eq_zero_iff_xi_dvd`](../../../PadicHodge/PeriodRings/Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`frobPowHom`](../../CrystallineFrobenius.lean/13-frobPowHom.md#frag-0ff74cc5) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`map_J_tensorAction_eq_pull`](../../CrystallineFrobenius.lean/16-map_J_tensorAction_eq_pull.md#frag-1557dd4b) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`testToPdReduction`](08-testToPdReduction.md#frag-1ea87536)
-- [`exists_crysPeriodAlgebra`](05-exists_crysPeriodAlgebra.md#frag-447f7ae0)
-- [`bijective_frobPowHom_zero_app`](../../CrystallineFrobenius.lean/14-bijective_frobPowHom_zero_app.md#frag-6795de93) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`compatibleRootsAreLines_crysTest`](21-compatibleRootsAreLines_crysTest.md#frag-7a83fcef)
-- [`lineEnvelope.point`](18-lineEnvelope.point.md#frag-7f146d80)
-- [`toRingHom_algebraMap_witt_eq`](../../CrystallineFrobenius.lean/15-toRingHom_algebraMap_witt_eq.md#frag-88ad5b2e) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`integersToPdQuotient_untilt`](04-integersToPdQuotient_untilt.md#frag-8b4516bb)
-- [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-923c4a1d) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd`](15-CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd.md#frag-aa605063)
-- [`crysComparison`](30-crysComparison.md#frag-bd159d8b)
-- [`sum_linearFrob_apply_eq_zero`](../../CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-cb2e49da) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`exists_crysPeriodAlgebra`](05-exists_crysPeriodAlgebra.md#frag-447f7ae0)
 - [`toPdReduction`](07-toPdReduction.md#frag-e83e7412)
+- [`testToPdReduction`](08-testToPdReduction.md#frag-1ea87536)
+- [`CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd`](15-CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd.md#frag-aa605063)
+- [`lineEnvelope.point`](18-lineEnvelope.point.md#frag-7f146d80)
+- [`compatibleRootsAreLines_crysTest`](21-compatibleRootsAreLines_crysTest.md#frag-e023efc6)
+- [`crysComparison`](30-crysComparison.md#frag-bd159d8b)
+- [`frobPowHom`](../../CrystallineFrobenius.lean/13-frobPowHom.md#frag-0ff74cc5) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`bijective_frobPowHom_zero_app`](../../CrystallineFrobenius.lean/14-bijective_frobPowHom_zero_app.md#frag-6795de93) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`toRingHom_algebraMap_witt_eq`](../../CrystallineFrobenius.lean/15-toRingHom_algebraMap_witt_eq.md#frag-88ad5b2e) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`map_J_tensorAction_eq_pull`](../../CrystallineFrobenius.lean/16-map_J_tensorAction_eq_pull.md#frag-1557dd4b) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`sum_linearFrob_apply_eq_zero`](../../CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-cb2e49da) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-923c4a1d) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 <!-- /frag:links -->
 
 <a id="frag-8886e53e"></a>
 ## 1 · `integersToPdQuotient` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe5a1bf49fac noted=fe5a1bf49fac -->

@@ -41,19 +41,19 @@ content_hash: 1a8990207fe0
 - [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
-- [`sum_ellVal_twist_tameGenerator_sub_one_le`](../../../../New/Congruences/Selmer/GeneralTheorem.lean/11-sum_ellVal_twist_tameGenerator_sub_one_le.md#frag-19a60c66) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
-- [`exists_map_eq_map_pow_of_isTameGenerator`](../../../../New/Congruences/Selmer/GeneralTheorem.lean/05-exists_map_eq_map_pow_of_isTameGenerator.md#frag-36997260) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
-- [`exists_eq_pow_and_apply_conj_eq_pow`](35-exists_eq_pow_and_apply_conj_eq_pow.md#frag-c2ea7977)
 - [`isTameGenerator_tameGenerator`](34-exists_isPrimitiveRoot_tameGenerator_smul_div-and-1-more.md#frag-dc9becc5)
-- [`ellVal_twist_tameGenerator_sub_one_le`](../../../../New/Congruences/Selmer/GeneralTheorem.lean/10-ellVal_twist_tameGenerator_sub_one_le.md#frag-df08f339) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
+- [`exists_eq_pow_and_apply_conj_eq_pow`](35-exists_eq_pow_and_apply_conj_eq_pow.md#frag-c2ea7977)
 - [`IsSmallTwist`](../../../../New/Congruences/Selmer/GeneralTheorem.lean/02-IsSmallTwist.md#frag-df387def) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
+- [`exists_map_eq_map_pow_of_isTameGenerator`](../../../../New/Congruences/Selmer/GeneralTheorem.lean/05-exists_map_eq_map_pow_of_isTameGenerator.md#frag-36997260) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
+- [`ellVal_twist_tameGenerator_sub_one_le`](../../../../New/Congruences/Selmer/GeneralTheorem.lean/10-ellVal_twist_tameGenerator_sub_one_le.md#frag-df08f339) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
+- [`sum_ellVal_twist_tameGenerator_sub_one_le`](../../../../New/Congruences/Selmer/GeneralTheorem.lean/11-sum_ellVal_twist_tameGenerator_sub_one_le.md#frag-19a60c66) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-b0e5265e"></a>
 ## 1 · `IsTameGenerator` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=63a89eda88a2 noted=63a89eda88a2 -->

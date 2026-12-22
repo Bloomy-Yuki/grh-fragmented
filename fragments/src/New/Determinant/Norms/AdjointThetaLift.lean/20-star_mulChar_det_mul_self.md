@@ -45,7 +45,7 @@ content_hash: fc99954620cf
 ## 1 · `star_mulChar_det_mul_self` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=603cfcf90a30 noted=603cfcf90a30 -->

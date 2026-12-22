@@ -47,15 +47,15 @@ content_hash: 32580b973081
 **Used by:**
 - [`map_inner_self_eq`](36-map_inner_self_eq.md#frag-4a7d9f5b)
 - [`norm_map_inner_le`](38-norm_map_inner_le.md#frag-5b7d3603)
-- [`inner_eq_valueCoord`](48-inner_eq_valueCoord.md#frag-af71574e)
 - [`norm_nsmul_inner_le_one`](43-norm_nsmul_inner_le_one.md#frag-cd6b8910)
+- [`inner_eq_valueCoord`](48-inner_eq_valueCoord.md#frag-af71574e)
 <!-- /frag:links -->
 
 <a id="frag-1e08835b"></a>
 ## 1 · `LevelForm.inner_eq_stdClassSum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2164bcba2e21 noted=2164bcba2e21 -->

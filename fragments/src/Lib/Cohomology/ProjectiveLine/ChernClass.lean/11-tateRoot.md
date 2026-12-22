@@ -41,7 +41,7 @@ content_hash: c28f041c2c3f
 - [`tateModule_apply_inv_mem_rootsOfUnity`](10-tateModule_apply_inv_mem_rootsOfUnity.md#frag-ffc3d97e)
 
 **Used by:**
-- [`isPrimitiveRoot_tateRoot_tateGen`](12-isPrimitiveRoot_tateRoot_tateGen.md#frag-0b534060)
+- [`isPrimitiveRoot_tateRoot_tateGen`](12-isPrimitiveRoot_tateRoot_tateGen.md#frag-b0330e14)
 - [`isCohomEquiv_tensorPoint_tateGen`](13-isCohomEquiv_tensorPoint_tateGen.md#frag-7081b851)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: c28f041c2c3f
 ## 1 · `tateRoot` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fa2289ef1271 noted=fa2289ef1271 -->

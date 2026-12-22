@@ -52,15 +52,15 @@ content_hash: 5ec63549fdab
 - [`rallisSeries`](../../../../Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean/10-rallisSeries.md#frag-b169a956) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
 
 **Used by:**
-- [`exists_rallisTerm_eq_inner`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/04-exists_rallisTerm_eq_inner.md#frag-012b7593) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
-- [`exists_heckeAlgebra_eq_mul_inner_of_hasSum_rallisTerm`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/05-exists_heckeAlgebra_eq_mul_inner_of_hasSum_rallisTerm.md#frag-4aaf6e06) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`exists_hasSum_rallisTerm_inner_singleLift`](45-exists_hasSum_rallisTerm_inner_singleLift.md#frag-a6dcaeb6)
 - [`exists_hasSum_inner_singleLift`](46-exists_hasSum_inner_singleLift.md#frag-4e97b381)
+- [`exists_rallisTerm_eq_inner`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/04-exists_rallisTerm_eq_inner.md#frag-012b7593) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`exists_heckeAlgebra_eq_mul_inner_of_hasSum_rallisTerm`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/05-exists_heckeAlgebra_eq_mul_inner_of_hasSum_rallisTerm.md#frag-c27b4428) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`exists_hecke_eq_rallisOperator`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/09-exists_hecke_eq_rallisOperator.md#frag-9ec0dc3b) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
-- [`exists_hasSum_rallisTerm_inner_singleLift`](45-exists_hasSum_rallisTerm_inner_singleLift.md#frag-a06304be)
+- [`exists_principalForms_eq_liftSeries`](35-exists_principalForms_eq_liftSeries.md#frag-ad900c73)
+- [`hasSum_cosetTerm_of_eq_liftSeries`](36-hasSum_cosetTerm_of_eq_liftSeries.md#frag-98bd3940)
 - [`exists_end_eq_liftSeries`](37-exists_end_eq_liftSeries.md#frag-65a7ca2c)
 - [`coe_rallisOperator_apply`](39-coe_rallisOperator_apply-and-2-more.md#frag-8999c237)
-- [`hasSum_cosetTerm_of_eq_liftSeries`](36-hasSum_cosetTerm_of_eq_liftSeries.md#frag-96e3f9e8)
-- [`exists_principalForms_eq_liftSeries`](35-exists_principalForms_eq_liftSeries.md#frag-ad900c73)
 <!-- /frag:links -->
 
 <a id="frag-99b2c5a4"></a>

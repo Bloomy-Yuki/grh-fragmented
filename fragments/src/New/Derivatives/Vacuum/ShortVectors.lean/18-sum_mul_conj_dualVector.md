@@ -51,7 +51,7 @@ content_hash: 741e2e89c598
 ## 1 · `sum_mul_conj_dualVector` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4b74f4584735 noted=4b74f4584735 -->

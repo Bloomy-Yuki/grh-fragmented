@@ -49,7 +49,7 @@ content_hash: d830894c914c
 ## 1 · `doubleCosetSum_mem_spanOn` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=80669a481b61 noted=80669a481b61 -->

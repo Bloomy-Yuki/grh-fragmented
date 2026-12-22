@@ -56,9 +56,9 @@ content_hash: 66d1feaf518e
 - [`heckeAlgebra`](14-heckeAlgebra.md#frag-cc34bd5b)
 
 **Used by:**
-- [`exists_mem_eigenPart_of_heckeSplit_eq_smul`](33-exists_mem_eigenPart_of_heckeSplit_eq_smul.md#frag-04a38925)
-- [`principalRep_mem_eigenPart`](32-coe_heckeOnGood_apply-and-3-more.md#frag-8df1d206)
 - [`exists_isMainSummand_descentPair`](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`principalRep_mem_eigenPart`](32-coe_heckeOnGood_apply-and-3-more.md#frag-8df1d206)
+- [`exists_mem_eigenPart_of_heckeSplit_eq_smul`](33-exists_mem_eigenPart_of_heckeSplit_eq_smul.md#frag-04a38925)
 - [`hasLiftHeckePolynomial_singleLift`](../../../Determinant/Norms/AdjointThetaLift.lean/48-hasLiftHeckePolynomial_singleLift.md#frag-baee841c) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`exists_hecke_proj_eigenPart`](23-exists_hecke_proj_eigenPart.md#frag-3b3205a2)
 <!-- /frag:links -->

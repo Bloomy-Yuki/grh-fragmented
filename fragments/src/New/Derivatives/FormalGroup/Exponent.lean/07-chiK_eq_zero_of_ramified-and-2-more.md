@@ -44,10 +44,10 @@ content_hash: 58f230b6d004
 - [`ne_two_of_chiK_ne_one`](../FrobeniusCongruence.lean/02-ne_two_of_chiK_ne_one-and-2-more.md#frag-ca6a1f2d) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 
 **Used by:**
-- [`exists_seriesToCp_eq_exponentSeries_of_ramified`](24-exists_seriesToCp_eq_exponentSeries_of_ramified.md#frag-3eff87c2)
-- [`CMLattice.exists_exponent_tsum`](37-CMLattice.exists_exponent_tsum.md#frag-6d2ead36)
 - [`exists_seriesToCp_eq_exponentSeries_of_inert`](23-exists_seriesToCp_eq_exponentSeries_of_inert.md#frag-c31fd4a7)
+- [`exists_seriesToCp_eq_exponentSeries_of_ramified`](24-exists_seriesToCp_eq_exponentSeries_of_ramified.md#frag-3eff87c2)
 - [`CMLattice.exists_exponentSeries_tsum_of_ramified`](36-CMLattice.exists_exponentSeries_tsum_of_ramified.md#frag-ce028f63)
+- [`CMLattice.exists_exponent_tsum`](37-CMLattice.exists_exponent_tsum.md#frag-6d2ead36)
 - [`add_one_modEq_leastFlatDegree`](08-add_one_modEq_leastFlatDegree.md#frag-1c98b153)
 - [`norm_piPrime_mul_pow_leastFlatDegree_div`](09-norm_piPrime_mul_pow_leastFlatDegree_div.md#frag-a4b81823)
 - [`norm_piPrime_pow_div_le`](11-norm_piPrime_pow_div_le.md#frag-f70e51d5)

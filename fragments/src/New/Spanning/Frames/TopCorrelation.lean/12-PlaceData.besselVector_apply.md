@@ -50,7 +50,7 @@ content_hash: 3c2f8ce3dbf7
 ## 1 · `PlaceData.besselVector_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0084f6a5d226 noted=0084f6a5d226 -->

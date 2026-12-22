@@ -47,8 +47,8 @@ content_hash: 1929f07fbf7f
 - [`fockForm_apply`](03-fockForm_apply-and-2-more.md#frag-7826874e)
 
 **Used by:**
-- [`semichar_finiteImage_eq_exp`](27-semichar_finiteImage_eq_exp.md#frag-1f260580)
 - [`normalizedShift_realImage`](25-normalizedShift_realImage.md#frag-9564ca92)
+- [`semichar_finiteImage_eq_exp`](27-semichar_finiteImage_eq_exp.md#frag-1f260580)
 - [`isAppellHumbert_realLattice`](38-isAppellHumbert_realLattice.md#frag-c64c1408)
 <!-- /frag:links -->
 
@@ -56,7 +56,7 @@ content_hash: 1929f07fbf7f
 ## 1 · `canonicalMultiplier_realImage` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=57585f137929 noted=57585f137929 -->

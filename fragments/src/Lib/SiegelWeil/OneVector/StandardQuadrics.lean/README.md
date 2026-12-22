@@ -17,7 +17,7 @@
 | 5 | [`IntegralPlace.isDisintegration_of_hyperbolic_basis`](05-IntegralPlace.isDisintegration_of_hyperbolic_basis.md) | lemma | 128–142 | — | — | ⬜ | *not described yet* |
 | 6 | [`IntegralPlace.exists_kernel_isDisintegration_le`](06-IntegralPlace.exists_kernel_isDisintegration_le.md) | theorem | 145–191 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [QuadricBlocks.lean](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/README.md) · [SemilocalDensityBounds.lean](../SemilocalDensityBounds.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/README.md) · [`src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`](../SemilocalDensityBounds.lean/README.md)
 
-**Used by files:** [StandardLevel.lean](../../../../New/Spanning/Frames/StandardLevel.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/StandardLevel.lean`](../../../../New/Spanning/Frames/StandardLevel.lean/README.md)
 <!-- /frag:index -->

@@ -40,22 +40,22 @@ content_hash: 8b73230ff164
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`Fits`](../../../Spanning/Unfolding/PoincareSeries.lean/02-Fits.md#frag-0d753256) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`New.Shape.submatrix_fromBlocks_besselIndexEquiv`](../../../Spanning/Unfolding/PoincareSeries.lean/39-New.Shape.submatrix_fromBlocks_besselIndexEquiv.md#frag-1ebcc3fc) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`filling_fits`](../../../Spanning/Unfolding/FillingAdmissible.lean/02-filling_fits.md#frag-2ab1c3ad) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`unitarySignFrameY`](../../../Spanning/Bessel/FillingData.lean/03-unitarySignFrameY.md#frag-3821db1e) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`filling_fits`](../../../Spanning/Unfolding/FillingAdmissible.lean/02-filling_fits.md#frag-2ab1c3ad) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`Fits`](../../../Spanning/Unfolding/PoincareSeries.lean/02-Fits.md#frag-0d753256) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`J_eq_ratGram`](../../../Spanning/Unfolding/PoincareSeries.lean/04-J_eq_ratGram.md#frag-dedba45f) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`New.Shape.submatrix_fromBlocks_besselIndexEquiv`](../../../Spanning/Unfolding/PoincareSeries.lean/39-New.Shape.submatrix_fromBlocks_besselIndexEquiv.md#frag-1ebcc3fc) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`gradeOf_eq_two_mul_sub_level`](../../../Spanning/Unfolding/PoincareSeries.lean/41-gradeOf_eq_two_mul_sub_level.md#frag-e166cdb3) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`mem_besselGroup_iff_mem_besselS`](../../../Spanning/Unfolding/PoincareSeries.lean/43-mem_besselGroup_iff_mem_besselS.md#frag-c9a5c201) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`adelicEquiv_inclX`](../../../Spanning/Unfolding/SeriesPeriod.lean/05-adelicEquiv_inclX.md#frag-a25770ac) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`shift_eq_smul_besselCharMatrix`](../../../Spanning/Unfolding/SeriesPeriod.lean/07-shift_eq_smul_besselCharMatrix.md#frag-b2598ddc) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`mem_besselGroup_iff_mem_besselS`](../../../Spanning/Unfolding/PoincareSeries.lean/43-mem_besselGroup_iff_mem_besselS.md#frag-c9a5c201) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`J_eq_ratGram`](../../../Spanning/Unfolding/PoincareSeries.lean/04-J_eq_ratGram.md#frag-dedba45f) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`gradeOf_eq_two_mul_sub_level`](../../../Spanning/Unfolding/PoincareSeries.lean/41-gradeOf_eq_two_mul_sub_level.md#frag-e166cdb3) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 <!-- /frag:links -->
 
 <a id="frag-4b562424"></a>
 ## 1 · `New.Shape.besselIndexEquiv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=800a999f5d70 noted=800a999f5d70 -->

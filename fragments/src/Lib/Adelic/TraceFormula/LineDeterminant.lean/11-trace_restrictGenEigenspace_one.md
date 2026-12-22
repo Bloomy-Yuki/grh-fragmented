@@ -47,7 +47,7 @@ content_hash: 38afe6e16276
 ## 1 · `trace_restrictGenEigenspace_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=887e6c76b9c8 noted=887e6c76b9c8 -->

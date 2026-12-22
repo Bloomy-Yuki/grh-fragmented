@@ -55,8 +55,8 @@ content_hash: afc09c7f1c70
 - [`LevelForm.innerAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/25-LevelForm.innerAt.md#frag-c09dbd4c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 
 **Used by:**
-- [`innerAt_formAction`](21-innerAt_formAction.md#frag-42953a63)
 - [`LevelPlaces.LevelForm.innerAt_heckePolyOnForms`](16-LevelPlaces.LevelForm.innerAt_heckePolyOnForms.md#frag-ca4600b7)
+- [`innerAt_formAction`](21-innerAt_formAction.md#frag-42953a63)
 <!-- /frag:links -->
 
 <a id="frag-670c1e6c"></a>

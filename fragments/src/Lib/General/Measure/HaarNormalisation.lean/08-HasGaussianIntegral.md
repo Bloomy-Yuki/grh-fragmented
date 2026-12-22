@@ -39,20 +39,20 @@ content_hash: 3228fac3af1a
 
 **Used by:**
 - [`complexPlace`](../../../DiscreteSeries/Bruhat/ComplexPlace.lean/02-complexPlace.md#frag-0b0e72b3) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
-- [`lintegral_inv_add_rpow`](09-lintegral_inv_add_rpow.md#frag-0c289834)
-- [`integral_exp_neg_inv_mul_normalizedVolume`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/18-integral_exp_neg_inv_mul_normalizedVolume.md#frag-1f604b0d) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`instance : (volume (α`, `instance {m : Type} [Fintype m] : HasGaussianIntegral (V`](../../../DiscreteSeries/Haar/CayleyChart.lean/11-instance-volume-and-2-more.md#frag-2cb80c38) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
-- [`instance : HasGaussianIntegral (1 / 2) fun x : ℝ ↦ x ^ 2`, `instance : HasGaussianIntegral 1 fun z : ℂ ↦ ‖z‖ ^ 2`](10-instance-HasGaussianIntegral-1-2-fun-x-R-x-2-and-1-more.md#frag-3c205774)
 - [`HasGaussianIntegral.measurePreserving`](../../../DiscreteSeries/Haar/CayleyChart.lean/13-HasGaussianIntegral.measurePreserving.md#frag-5fbe4857) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
+- [`lintegral_inv_add_rpow`](09-lintegral_inv_add_rpow.md#frag-0c289834)
+- [`instance : HasGaussianIntegral (1 / 2) fun x : ℝ ↦ x ^ 2`, `instance : HasGaussianIntegral 1 fun z : ℂ ↦ ‖z‖ ^ 2`](10-instance-HasGaussianIntegral-1-2-fun-x-R-x-2-and-1-more.md#frag-3c205774)
 - [`instance [h : HasGaussianIntegral a q] [h' : HasGaussianInt…`](11-instance-h-HasGaussianIntegral-a-q-h-HasGaussianInt.md#frag-6198c5f9)
 - [`HasGaussianIntegral.pi`](12-HasGaussianIntegral.pi.md#frag-e8e4fa3d)
+- [`integral_exp_neg_inv_mul_normalizedVolume`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/18-integral_exp_neg_inv_mul_normalizedVolume.md#frag-1f604b0d) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-b722006d"></a>
 ## 1 · `HasGaussianIntegral` — class
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4c3d0efeba96 noted=4c3d0efeba96 -->

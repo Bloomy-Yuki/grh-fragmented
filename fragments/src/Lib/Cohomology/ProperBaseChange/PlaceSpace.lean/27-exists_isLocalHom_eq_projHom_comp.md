@@ -50,9 +50,9 @@ content_hash: a0ee2c273088
 - [`numerator`, `denominator`](08-denominator-and-1-more.md#frag-c691d6ed)
 
 **Used by:**
-- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre`](../Theorem.lean/16-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre.md#frag-726f0be1) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`exists_valuationSubring_eq_finiteValueSubring`](29-exists_valuationSubring_eq_finiteValueSubring.md#frag-86ba9fc8)
 - [`isProperOver_placeSpace`](28-isProperOver_placeSpace.md#frag-fafcde14)
+- [`exists_valuationSubring_eq_finiteValueSubring`](29-exists_valuationSubring_eq_finiteValueSubring.md#frag-86ba9fc8)
+- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre`](../Theorem.lean/16-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre.md#frag-726f0be1) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-c79ca62f"></a>

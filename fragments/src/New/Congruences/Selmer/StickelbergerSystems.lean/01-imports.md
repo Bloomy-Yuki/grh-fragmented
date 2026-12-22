@@ -39,15 +39,16 @@ content_hash: 992c4ba7c85a
 - [`EmbeddedNumberField`](../../../../Lib/ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/GaloisRep/Main/AttachedRepresentations.lean`](../../../../Lib/GaloisRep/Main/AttachedRepresentations.lean/README.md)
+- [`src/Lib/General/NumberTheory/GaussValuation.lean`](../../../../Lib/General/NumberTheory/GaussValuation.lean/README.md)
+- [`src/New/Congruences/Selmer/AuxiliaryPrimes.lean`](../AuxiliaryPrimes.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-e74bfa85"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=92c5719fb092 noted=92c5719fb092 -->
@@ -60,10 +61,7 @@ import New.Congruences.Selmer.AuxiliaryPrimes
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-2666cc16"></a>

@@ -34,7 +34,7 @@
 | 22 | [`Gauge.sectionPoint_mem_vecsOfSize_of_isNear`](22-Gauge.sectionPoint_mem_vecsOfSize_of_isNear.md) | lemma | 526–552 | — | — | ⬜ | *not described yet* |
 | 23 | [`Gauge.setLIntegral_sectionMeasure_le`](23-Gauge.setLIntegral_sectionMeasure_le.md) | lemma | 555–596 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FourierKernels.lean](../../../../Lib/DiscreteSeries/Bruhat/FourierKernels.lean/README.md) · [Correlations.lean](../Correlations.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`](../../../../Lib/DiscreteSeries/Bruhat/FourierKernels.lean/README.md) · [`src/New/Spanning/Frames/Correlations.lean`](../Correlations.lean/README.md)
 
-**Used by files:** [QuadricPlancherel.lean](../QuadricPlancherel.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/QuadricPlancherel.lean`](../QuadricPlancherel.lean/README.md)
 <!-- /frag:index -->

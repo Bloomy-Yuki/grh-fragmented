@@ -52,7 +52,7 @@ content_hash: b53d1900789b
 ## 1 · `exists_chainDeterminant_one_div_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c8bea03d9164 noted=c8bea03d9164 -->

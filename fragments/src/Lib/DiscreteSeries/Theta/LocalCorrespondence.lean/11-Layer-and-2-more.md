@@ -38,7 +38,7 @@ content_hash: 8f47937f072a
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`sign_layerCol_eq`, `varEquiv_layerRow_layerCol`](12-varEquiv_layerRow_layerCol-and-1-more.md#frag-84a89fac)
+- [`varEquiv_layerRow_layerCol`, `sign_layerCol_eq`](12-varEquiv_layerRow_layerCol-and-1-more.md#frag-fc32d734)
 - [`IsMatch.isLayering`](13-IsMatch.isLayering.md#frag-f45b20be)
 - [`IsMatch.exists_isJointHarmonic`](14-IsMatch.exists_isJointHarmonic.md#frag-c94d5ad1)
 <!-- /frag:links -->

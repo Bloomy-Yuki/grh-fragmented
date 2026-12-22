@@ -41,41 +41,41 @@ content_hash: 35f3b4fadcff
 
 **Used by:**
 - [`singleAdele_same`, `singleAdele_of_ne`](11-singleAdele_same-and-1-more.md#frag-0567b0e0)
-- [`finite_and_localNorm_eq_norm`](../../../ClassField/Local/ArtinMap.lean/14-finite_and_localNorm_eq_norm.md#frag-068b982d) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`_root_.New.idem_mul_eq_sum_singleAdele`](../../Unitary/WeakApproximation.lean/17-_root_.New.idem_mul_eq_sum_singleAdele.md#frag-06d84ec5) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
-- [`locFullIdele`, `locIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-1f95a2e4) · `src/Lib/ClassField/Places/Ideles.lean`
-- [`q_mul_norm_finMultiplier_mul_sq_le`](../../../SiegelWeil/NeighbourLattices.lean/29-q_mul_norm_finMultiplier_mul_sq_le.md#frag-2b062cd5) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
-- [`locMap_surjective_of_comap_ne`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/10-locMap_surjective_of_comap_ne.md#frag-2dd824a5) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
-- [`IsNeighbourVector.exists_mul_add_eq_one`](../../../SiegelWeil/NeighbourLattices.lean/20-IsNeighbourVector.exists_mul_add_eq_one.md#frag-2e24695c) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
-- [`exists_local_norm_eq`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/14-exists_local_norm_eq.md#frag-2f865d60) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`singleAdele_mem_Ô`, `singleAdele_one_mul`](../../../SiegelWeil/NeighbourLattices.lean/02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-377403c5) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
-- [`evalAt_singleGL_of_ne`](../../Unitary/Defs.lean/07-evalAt_singleGL_of_ne.md#frag-408e158a) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`singleGL`](../../Unitary/Defs.lean/05-singleGL.md#frag-54bc06f7) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`mem_range_locMap_of_locMap_eq_self`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/16-mem_range_locMap_of_locMap_eq_self.md#frag-56f1b569) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`map_heckeSplit_comap`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/06-map_heckeSplit_comap.md#frag-594b16b3) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`continuous_singleAdele`](49-continuous_singleAdele.md#frag-5e98c96a)
-- [`v_eq_one_of_map_selfDualAddChar`](../../../Weil/DualPair/GaloisLaw.lean/06-v_eq_one_of_map_selfDualAddChar.md#frag-77668b8b) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
-- [`IsNeighbourVector.residue_eq_of_smul_mem`](../../../SiegelWeil/NeighbourLattices.lean/19-IsNeighbourVector.residue_eq_of_smul_mem.md#frag-8297bdda) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
-- [`IsNeighbourVector.exists_smul_sub_mem`](../../../SiegelWeil/NeighbourLattices.lean/16-IsNeighbourVector.exists_smul_sub_mem.md#frag-8e5a78f7) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
-- [`exists_family_mapsNeighbour`](../../../SiegelWeil/NeighbourLattices.lean/27-exists_family_mapsNeighbour.md#frag-a4692fe0) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
-- [`IsNeighbourVector.smul`](../../../SiegelWeil/NeighbourLattices.lean/15-IsNeighbourVector.smul.md#frag-a5e2b7fa) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
-- [`MapsNeighbour.of_smul`](../../../SiegelWeil/NeighbourLattices.lean/24-MapsNeighbour.of_smul.md#frag-a9c12983) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
+- [`continuous_singleAdele`](49-continuous_singleAdele.md#frag-aff20126)
 - [`star_singleAdele`](78-star_singleAdele.md#frag-abcfd64b)
 - [`continuous_ofSplitPlace`](../../Unitary/ComponentsAndBlockSums.lean/16-continuous_ofSplitPlace.md#frag-b2dba606) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
-- [`CharUnramifiedAt.apply_locFullIdele`](../../../Weil/Unramified/HeckeTransfer.lean/04-CharUnramifiedAt.apply_locFullIdele.md#frag-b80559ac) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`exists_isNeighbourVector_mulVec`](../../../SiegelWeil/NeighbourLattices.lean/28-exists_isNeighbourVector_mulVec.md#frag-ba928e2a) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
-- [`isMatchingPairAbove_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/20-isMatchingPairAbove_proIwahori.md#frag-bda5e7ef) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`exists_residue_torsion_emb`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/02-exists_residue_torsion_emb.md#frag-df6a1124) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`locMap_pow_finrank_eq_one`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/15-locMap_pow_finrank_eq_one.md#frag-e71b33a6) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`IsNeighbourVector.exists_mapsNeighbour`](../../../SiegelWeil/NeighbourLattices.lean/23-IsNeighbourVector.exists_mapsNeighbour.md#frag-eb468d9a) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
+- [`singleGL`](../../Unitary/Defs.lean/05-singleGL.md#frag-54bc06f7) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`evalAt_singleGL`](../../Unitary/Defs.lean/06-evalAt_singleGL.md#frag-ebe92c12) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`evalAt_singleGL_of_ne`](../../Unitary/Defs.lean/07-evalAt_singleGL_of_ne.md#frag-408e158a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`_root_.New.idem_mul_eq_sum_singleAdele`](../../Unitary/WeakApproximation.lean/17-_root_.New.idem_mul_eq_sum_singleAdele.md#frag-06d84ec5) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
+- [`finite_and_localNorm_eq_norm`](../../../ClassField/Local/ArtinMap.lean/14-finite_and_localNorm_eq_norm.md#frag-068b982d) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`locIdele`, `locFullIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
+- [`exists_local_norm_eq`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/14-exists_local_norm_eq.md#frag-2f865d60) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`locMap_pow_finrank_eq_one`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/15-locMap_pow_finrank_eq_one.md#frag-e71b33a6) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`mem_range_locMap_of_locMap_eq_self`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/16-mem_range_locMap_of_locMap_eq_self.md#frag-56f1b569) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`isMatchingPairAbove_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/20-isMatchingPairAbove_proIwahori.md#frag-bda5e7ef) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`map_heckeSplit_comap`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/06-map_heckeSplit_comap.md#frag-594b16b3) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`locMap_surjective_of_comap_ne`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/10-locMap_surjective_of_comap_ne.md#frag-2dd824a5) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`exists_residue_torsion_emb`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/02-exists_residue_torsion_emb.md#frag-df6a1124) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`singleAdele_mem_Ô`, `singleAdele_one_mul`](../../../SiegelWeil/NeighbourLattices.lean/02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-377403c5) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
+- [`IsNeighbourVector.smul`](../../../SiegelWeil/NeighbourLattices.lean/15-IsNeighbourVector.smul.md#frag-a5e2b7fa) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
+- [`IsNeighbourVector.exists_smul_sub_mem`](../../../SiegelWeil/NeighbourLattices.lean/16-IsNeighbourVector.exists_smul_sub_mem.md#frag-8e5a78f7) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
+- [`IsNeighbourVector.residue_eq_of_smul_mem`](../../../SiegelWeil/NeighbourLattices.lean/19-IsNeighbourVector.residue_eq_of_smul_mem.md#frag-8297bdda) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
+- [`IsNeighbourVector.exists_mul_add_eq_one`](../../../SiegelWeil/NeighbourLattices.lean/20-IsNeighbourVector.exists_mul_add_eq_one.md#frag-2e24695c) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
+- [`IsNeighbourVector.exists_mapsNeighbour`](../../../SiegelWeil/NeighbourLattices.lean/23-IsNeighbourVector.exists_mapsNeighbour.md#frag-eb468d9a) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
+- [`MapsNeighbour.of_smul`](../../../SiegelWeil/NeighbourLattices.lean/24-MapsNeighbour.of_smul.md#frag-b961a9da) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
+- [`exists_family_mapsNeighbour`](../../../SiegelWeil/NeighbourLattices.lean/27-exists_family_mapsNeighbour.md#frag-a4692fe0) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
+- [`exists_isNeighbourVector_mulVec`](../../../SiegelWeil/NeighbourLattices.lean/28-exists_isNeighbourVector_mulVec.md#frag-ba928e2a) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
+- [`q_mul_norm_finMultiplier_mul_sq_le`](../../../SiegelWeil/NeighbourLattices.lean/29-q_mul_norm_finMultiplier_mul_sq_le.md#frag-2b062cd5) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
+- [`v_eq_one_of_map_selfDualAddChar`](../../../Weil/DualPair/GaloisLaw.lean/06-v_eq_one_of_map_selfDualAddChar.md#frag-77668b8b) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
+- [`CharUnramifiedAt.apply_locFullIdele`](../../../Weil/Unramified/HeckeTransfer.lean/04-CharUnramifiedAt.apply_locFullIdele.md#frag-b80559ac) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 <!-- /frag:links -->
 
 <a id="frag-93d587ab"></a>
 ## 1 · `singleAdele` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=68d6e283c740 noted=68d6e283c740 -->

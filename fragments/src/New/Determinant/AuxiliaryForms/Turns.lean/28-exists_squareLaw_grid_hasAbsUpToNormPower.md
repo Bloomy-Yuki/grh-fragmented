@@ -70,8 +70,8 @@ content_hash: 8292b0f28a2e
 - [`edgeChar_columnEdge_mul_rowEdge`](25-edgeChar_columnEdge_mul_rowEdge.md#frag-d5011777)
 
 **Used by:**
-- [`exists_transfersPeriods_off_diagonal`](36-exists_transfersPeriods_off_diagonal.md#frag-1d587efe)
 - [`exists_transfersPeriods_diagonal`](../DiagonalTurns.lean/27-exists_transfersPeriods_diagonal.md#frag-94550c99) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`exists_transfersPeriods_off_diagonal`](36-exists_transfersPeriods_off_diagonal.md#frag-1d587efe)
 <!-- /frag:links -->
 
 <a id="frag-27b4f146"></a>

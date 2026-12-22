@@ -45,21 +45,21 @@ content_hash: b646fb1445a6
 - [`pull`](07-PointFn.pull-and-8-more.md#frag-adda6357)
 
 **Used by:**
+- [`exists_isSection_eq_mul`](29-exists_isSection_eq_mul.md#frag-19bbe833)
 - [`IsFrame.inv`](35-IsFrame.inv.md#frag-12ab8f3b)
 - [`IsFrame.exists_eq_mul`](39-IsFrame.exists_eq_mul.md#frag-174630ec)
-- [`exists_isSection_eq_mul`](29-exists_isSection_eq_mul.md#frag-19bbe833)
-- [`isSectionLift_pullSections`](../../../Shimura/ThetaGroup.lean/12-isSectionLift_pullSections.md#frag-161d587d) · `src/Lib/Shimura/ThetaGroup.lean`
-- [`exists_hom_isHomogeneousCoords_of_cover`](../ProjectiveSpace.lean/31-exists_hom_isHomogeneousCoords_of_cover.md#frag-19e1e127) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`IsCoordsWithUnit.exists_chart_coords`](../../../Cohomology/PointClass/NoetherNormalization.lean/23-IsCoordsWithUnit.exists_chart_coords.md#frag-5a2f17be) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
-- [`IsLinearSystem.isSection`](../ProjectiveSpace.lean/15-IsLinearSystem.isSection.md#frag-8412c71b) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`IsIsomorphic.refl`](33-IsIsomorphic.refl.md#frag-953e3170)
+- [`IsLinearSystem.isSection`](../ProjectiveSpace.lean/15-IsLinearSystem.isSection.md#frag-8412c71b) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`exists_hom_isHomogeneousCoords_of_cover`](../ProjectiveSpace.lean/31-exists_hom_isHomogeneousCoords_of_cover.md#frag-19e1e127) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`exists_picClass_eq_pull_hyperplane`](../ProjectiveSpace.lean/34-exists_picClass_eq_pull_hyperplane.md#frag-ca0c4be4) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`isSectionLift_pullSections`](../../../Shimura/ThetaGroup.lean/12-isSectionLift_pullSections.md#frag-161d587d) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`exists_map_of_coords`](../DenseComplexPoints.lean/08-exists_map_of_coords.md#frag-30d8cc65) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
-- [`New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPullbackAlong`](../../../Shimura/IntegralModel/UniversalFamily.lean/09-New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPul.md#frag-3851083f) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`Variety.exists_maps_of_riemann_relation`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/18-Variety.exists_maps_of_riemann_relation.md#frag-54f03cef) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`IsLinearSystem.exists_hom_projSpace`](../ProjectiveSpace.lean/35-IsLinearSystem.exists_hom_projSpace.md#frag-5fbd362b) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`exists_isClosedImmersion`](../ProjectiveSpace.lean/40-exists_isClosedImmersion.md#frag-75e0fde6) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`New.Variety.eq_pull_zero_section`](../../../Shimura/AbelianScheme/Pairings.lean/15-New.Variety.eq_pull_zero_section.md#frag-f85fcc18) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPullbackAlong`](../../../Shimura/IntegralModel/UniversalFamily.lean/09-New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPul.md#frag-3851083f) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`Variety.exists_maps_of_riemann_relation`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/18-Variety.exists_maps_of_riemann_relation.md#frag-54f03cef) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.hasClassLaws_picClass`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/21-Variety.hasClassLaws_picClass.md#frag-fdd7598a) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 <!-- /frag:links -->
 

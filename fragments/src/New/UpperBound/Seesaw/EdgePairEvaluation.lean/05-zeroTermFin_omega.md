@@ -57,7 +57,7 @@ content_hash: 67ff6b90135d
 ## 1 · `zeroTermFin_omega` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=37ee97fa9875 noted=37ee97fa9875 -->

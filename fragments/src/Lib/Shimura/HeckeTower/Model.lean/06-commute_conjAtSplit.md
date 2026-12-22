@@ -43,15 +43,15 @@ content_hash: 49d558e31818
 - [`conj_conjAtSplit`](05-conj_conjAtSplit.md#frag-92f13251)
 
 **Used by:**
-- [`exists_iwahori_hecke_element`](../../TraceFormula/TestFunction.lean/09-exists_iwahori_hecke_element.md#frag-85156a80) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 - [`commute_inv_conjAtSplit_dualComponent_mul`](11-commute_inv_conjAtSplit_dualComponent_mul.md#frag-9211e77e)
+- [`exists_iwahori_hecke_element`](../../TraceFormula/TestFunction.lean/09-exists_iwahori_hecke_element.md#frag-85156a80) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-2cd122ec"></a>
 ## 1 · `commute_conjAtSplit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db392ada3f4e noted=db392ada3f4e -->

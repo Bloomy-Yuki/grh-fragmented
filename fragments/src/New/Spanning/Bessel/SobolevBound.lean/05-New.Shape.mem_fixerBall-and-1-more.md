@@ -43,8 +43,8 @@ content_hash: 47d9f6fec83c
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`New.RealPlace.lintegral_gramSection_le_of_hasDerivWords`](14-New.RealPlace.lintegral_gramSection_le_of_hasDerivWords.md#frag-ab9fb01c)
 - [`New.BesselSystem.isL2Contraction_gramSection`](../OpenCellBound.lean/15-New.BesselSystem.isL2Contraction_gramSection.md#frag-e4e1cfbb) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`New.RealPlace.lintegral_gramSection_le_of_hasDerivWords`](14-New.RealPlace.lintegral_gramSection_le_of_hasDerivWords.md#frag-ab9fb01c)
 <!-- /frag:links -->
 
 <a id="frag-e8356fa8"></a>

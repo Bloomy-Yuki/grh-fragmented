@@ -57,10 +57,10 @@ content_hash: 7e84ab4058ee
 
 **Used by:**
 - [`exists_baseLevel`](../BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-4e0cbf49) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`IsRepOfType.twist_avatar`](../AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-cdc0c372) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`isRepOfType_of_hasProductLabel`](../AttachedRepresentations.lean/20-isRepOfType_of_hasProductLabel.md#frag-4db5655f) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynomial`](../RowsAndColumnsFromLabels.lean/11-IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynom.md#frag-79e698f6) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`IsLiftSetting.exists_isCommonRootPower_of_eq_X_sub_one`](../RowsAndColumnsFromLabels.lean/12-IsLiftSetting.exists_isCommonRootPower_of_eq_X_sub_one.md#frag-b736e954) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`IsRepOfType.twist_avatar`](../AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-cdc0c372) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`typeProjection_sub_starProjection_mem`](../../FirstOrder/DenominatorBound.lean/19-typeProjection_sub_starProjection_mem.md#frag-cf331387) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 <!-- /frag:links -->
 

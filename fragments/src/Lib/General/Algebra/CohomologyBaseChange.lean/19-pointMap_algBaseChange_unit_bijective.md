@@ -44,8 +44,8 @@ content_hash: 9f3baed09827
 - [`algBaseChangeAdj`](17-algBaseChangeAdj.md#frag-37d628f5)
 
 **Used by:**
-- [`hasCrysComparison_of_witt`](../../../PadicComparison/Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](../../../Cohomology/SmoothBaseChange.lean/04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-4af3d2a0) · `src/Lib/Cohomology/SmoothBaseChange.lean`
+- [`hasCrysComparison_of_witt`](../../../PadicComparison/Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`hasCrysComparison_of_etale`](../../../PadicComparison/Crystalline/ComparisonMap.lean/14-hasCrysComparison_of_etale.md#frag-756597e3) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`hasFlatBaseChange_freeAb_pdReduction_of_isCharting`](../../../PadicComparison/Crystalline/ComparisonMap.lean/27-hasFlatBaseChange_freeAb_pdReduction_of_isCharting.md#frag-ee699542) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 <!-- /frag:links -->
@@ -54,7 +54,7 @@ content_hash: 9f3baed09827
 ## 1 · `pointMap_algBaseChange_unit_bijective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=30594cb5e8e9 noted=30594cb5e8e9 -->

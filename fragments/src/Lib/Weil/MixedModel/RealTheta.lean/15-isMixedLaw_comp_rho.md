@@ -45,8 +45,8 @@ content_hash: 335d8be4d375
 - [`beta_eq_coords`](14-beta_eq_coords.md#frag-6b774123)
 
 **Used by:**
-- [`isMixedLaw_slice`](../ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-5ade4038) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`exists_zeroTerm_omega_eq_smul`](../ThetaInvariance.lean/07-exists_zeroTerm_omega_eq_smul.md#frag-901eee99) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`isMixedLaw_slice`](../ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-5ade4038) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-b5d0051e"></a>

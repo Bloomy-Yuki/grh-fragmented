@@ -46,7 +46,7 @@ content_hash: 8500114c21ee
 ## 1 · `New.analyticOnNhd_sub_mul_sum_term` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1e8bcf2ae6b1 noted=1e8bcf2ae6b1 -->

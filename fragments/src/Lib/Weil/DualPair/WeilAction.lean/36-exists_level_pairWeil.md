@@ -52,10 +52,10 @@ content_hash: ec3cfa9bf0ae
 - [`pairWeil_apply`](11-pairChar_apply-and-2-more.md#frag-fe02d217)
 
 **Used by:**
-- [`thetaKernel`](../../CompactLift/ThetaKernelDefs.lean/19-thetaKernel.md#frag-7199e005) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
-- [`normalizedDescent_eq_smul_star_lift_swap`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/55-normalizedDescent_eq_smul_star_lift_swap.md#frag-8c8b5b15) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`New.exists_lift_ofAlgForm_eq_smul`](../../CompactLift/DefiniteThetaLift.lean/05-New.exists_lift_ofAlgForm_eq_smul.md#frag-96d89f4a) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
+- [`thetaKernel`](../../CompactLift/ThetaKernelDefs.lean/19-thetaKernel.md#frag-7199e005) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`IsEdge.isArrow`](../../Lift.lean/28-IsEdge.isArrow.md#frag-b36c767e) · `src/Lib/Weil/Lift.lean`
+- [`normalizedDescent_eq_smul_star_lift_swap`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/55-normalizedDescent_eq_smul_star_lift_swap.md#frag-8c8b5b15) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-1faffcc1"></a>

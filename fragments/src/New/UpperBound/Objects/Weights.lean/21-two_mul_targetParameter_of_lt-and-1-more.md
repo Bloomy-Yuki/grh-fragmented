@@ -45,8 +45,8 @@ content_hash: f41a5aae06b8
 - [`targetParameter_eq`](../../../Reduction/Data/LevelAndTwists.lean/11-targetParameter_eq.md#frag-cb3e895b) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
-- [`sum_sortedParamY`](34-sum_sortedParamY.md#frag-7e8c302b)
 - [`sortedParamY_sub_paramX`](26-sortedParamY_sub_paramX.md#frag-c5cec054)
+- [`sum_sortedParamY`](34-sum_sortedParamY.md#frag-7e8c302b)
 <!-- /frag:links -->
 
 <a id="frag-ba8a3873"></a>

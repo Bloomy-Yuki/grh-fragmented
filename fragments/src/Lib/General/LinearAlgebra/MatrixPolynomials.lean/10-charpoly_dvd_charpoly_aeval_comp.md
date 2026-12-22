@@ -40,12 +40,12 @@ content_hash: 7e2c5598368d
 
 **Used by:**
 - [`New.exists_det_one_add_smul_eq`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/03-New.exists_det_one_add_smul_eq.md#frag-074115da) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`New.IsRootQuotient.charpoly_dvd_pow`](../../../GaloisRep/BaseChange/GlobalRoot.lean/21-New.IsRootQuotient.charpoly_dvd_pow.md#frag-3d28144f) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
-- [`charpoly_eq_pow_of_isNilpotent`](../../../LocalGL/Green/CuspidalFunctions.lean/11-charpoly_eq_pow_of_isNilpotent.md#frag-4b11254e) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
-- [`isUnit_aeval_iff_isCoprime`](11-isUnit_aeval_iff_isCoprime.md#frag-5a42765a)
 - [`New.aeval_charpoly_dvd_of_smul_sub_one`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/04-New.aeval_charpoly_dvd_of_smul_sub_one.md#frag-70bdd697) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`New.IsRootQuotient.charpoly_dvd_pow`](../../../GaloisRep/BaseChange/GlobalRoot.lean/21-New.IsRootQuotient.charpoly_dvd_pow.md#frag-3d28144f) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 - [`dvd_map_comp_X_mul_neg_pow_of_charpoly_eq`](../../../GaloisRep/Hilbert90/UnitaryGroups.lean/06-dvd_map_comp_X_mul_neg_pow_of_charpoly_eq.md#frag-7d209ce7) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
 - [`isRoot_of_isRoot_charpoly`](../../../GaloisRep/Main/AttachedRepresentations.lean/09-isRoot_of_isRoot_charpoly.md#frag-f8f7f032) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
+- [`isUnit_aeval_iff_isCoprime`](11-isUnit_aeval_iff_isCoprime.md#frag-5a42765a)
+- [`charpoly_eq_pow_of_isNilpotent`](../../../LocalGL/Green/CuspidalFunctions.lean/11-charpoly_eq_pow_of_isNilpotent.md#frag-4b11254e) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
 <!-- /frag:links -->
 
 <a id="frag-47bade6c"></a>

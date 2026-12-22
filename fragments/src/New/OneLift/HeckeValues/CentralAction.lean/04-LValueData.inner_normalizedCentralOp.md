@@ -44,10 +44,10 @@ content_hash: 21a77674f939
 - [`detFin`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`Selmer.DenominatorLe.norm_card_mul_inner_starProjection_le`](14-Selmer.DenominatorLe.norm_card_mul_inner_starProjection_le.md#frag-1a72d772)
-- [`LValueData.isOrthogonalToFalseLifts_sum_normalizedCentralOp_inv`](13-LValueData.isOrthogonalToFalseLifts_sum_normalizedCentralOp_.md#frag-461d61f6)
-- [`CriticalPair.smul_apply_trivialLiftClassSum`](../TwistedValueHeights.lean/08-CriticalPair.smul_apply_trivialLiftClassSum.md#frag-6445269f) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent`](12-LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent.md#frag-70bbd54a)
+- [`LValueData.isOrthogonalToFalseLifts_sum_normalizedCentralOp_inv`](13-LValueData.isOrthogonalToFalseLifts_sum_normalizedCentralOp_.md#frag-461d61f6)
+- [`Selmer.DenominatorLe.norm_card_mul_inner_starProjection_le`](14-Selmer.DenominatorLe.norm_card_mul_inner_starProjection_le.md#frag-1a72d772)
+- [`CriticalPair.smul_apply_trivialLiftClassSum`](../TwistedValueHeights.lean/08-CriticalPair.smul_apply_trivialLiftClassSum.md#frag-6445269f) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-0dadcd0c"></a>

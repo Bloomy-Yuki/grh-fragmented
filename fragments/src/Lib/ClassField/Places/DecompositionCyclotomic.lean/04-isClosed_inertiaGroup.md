@@ -41,15 +41,15 @@ content_hash: 47d13db66967
 
 **Used by:**
 - [`New.IsLocalArtin.exists_frob_of_isUniformiser`](../../Local/ArtinMap.lean/08-New.IsLocalArtin.exists_frob_of_isUniformiser.md#frag-04589913) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`exists_inertia_cyclotomicGp_eq`](../TameInertia.lean/19-exists_inertia_cyclotomicGp_eq.md#frag-5a7c74c7) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`exists_tameGenerator`](../../Local/ArtinMap.lean/32-exists_tameGenerator.md#frag-d3e030be) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`exists_inertia_cyclotomicGp_eq`](../TameInertia.lean/19-exists_inertia_cyclotomicGp_eq.md#frag-5a7c74c7) · `src/Lib/ClassField/Places/TameInertia.lean`
 <!-- /frag:links -->
 
 <a id="frag-2a2e0190"></a>
 ## 1 · `isClosed_inertiaGroup` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9ea6d7ac0219 noted=9ea6d7ac0219 -->

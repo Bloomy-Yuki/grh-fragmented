@@ -60,7 +60,7 @@ content_hash: 20cf99f237a1
 ## 1 · `instance : Module.Finite ℂ ((cyclicSpan (localFormRep V κ h…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=64e398a4d170 noted=64e398a4d170 -->

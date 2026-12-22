@@ -44,8 +44,8 @@ content_hash: c81c26163fdf
 - [`norm_finMultiplier_sq`, `finMultiplier_ne_zero`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-b6a0afbc) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
-- [`instance (hπ : IsSplitSquarefree P (N : E) π) (hκ : IsScali…`](../NeighbourLattice.lean/41-instance-h-IsSplitSquarefree-P-N-E-h-IsScali.md#frag-19edfc6e) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`relIndex_zeroTermLattice_ne_zero`](29-relIndex_zeroTermLattice_ne_zero.md#frag-3d64af2b)
+- [`instance (hπ : IsSplitSquarefree P (N : E) π) (hκ : IsScali…`](../NeighbourLattice.lean/41-instance-h-IsSplitSquarefree-P-N-E-h-IsScali.md#frag-19edfc6e) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-214fa43c"></a>

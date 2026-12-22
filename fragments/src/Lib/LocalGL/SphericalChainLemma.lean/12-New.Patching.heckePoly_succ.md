@@ -39,15 +39,15 @@ content_hash: 5a7f43748b7c
 - [`heckePoly`](../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-637e9040) · `src/Lib/GaloisRep/Main/Defs.lean`
 
 **Used by:**
-- [`New.Patching.exists_mul_eq_sub_eval_and_apply`](14-New.Patching.exists_mul_eq_sub_eval_and_apply.md#frag-62f4504f)
 - [`New.Patching.aeval_heckePoly_apply`](13-New.Patching.aeval_heckePoly_apply.md#frag-dd838fea)
+- [`New.Patching.exists_mul_eq_sub_eval_and_apply`](14-New.Patching.exists_mul_eq_sub_eval_and_apply.md#frag-62f4504f)
 <!-- /frag:links -->
 
 <a id="frag-2636c81b"></a>
 ## 1 · `New.Patching.heckePoly_succ` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=46c422d1fcb0 noted=46c422d1fcb0 -->

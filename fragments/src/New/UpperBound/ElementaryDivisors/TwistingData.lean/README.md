@@ -31,7 +31,7 @@
 | 19 | [`sum_P_pow_le`](19-sum_P_pow_le.md) | lemma | 432–450 | — | — | ⬜ | *not described yet* |
 | 20 | [`abs_weight_defectWeight_le`](20-abs_weight_defectWeight_le.md) | lemma | 453–492 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../../../../Lib/GLn/SchurModule/Basic.lean/README.md) · [BesselGroups.lean](../../../../Lib/General/Groups/BesselGroups.lean/README.md)
+**Uses files:** [`src/Lib/GLn/SchurModule/Basic.lean`](../../../../Lib/GLn/SchurModule/Basic.lean/README.md) · [`src/Lib/General/Groups/BesselGroups.lean`](../../../../Lib/General/Groups/BesselGroups.lean/README.md)
 
-**Used by files:** [Depth.lean](../Depth.lean/README.md) · [RootLemma.lean](../RootLemma.lean/README.md)
+**Used by files:** [`src/New/UpperBound/ElementaryDivisors/Depth.lean`](../Depth.lean/README.md) · [`src/New/UpperBound/ElementaryDivisors/RootLemma.lean`](../RootLemma.lean/README.md)
 <!-- /frag:index -->

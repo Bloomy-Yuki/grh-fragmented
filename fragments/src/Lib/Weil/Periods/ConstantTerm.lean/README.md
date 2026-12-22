@@ -48,7 +48,7 @@
 | 36 | [`unfoldStep_rat_mul`](36-unfoldStep_rat_mul.md) | lemma | 934–938 | — | — | ⬜ | *not described yet* |
 | 37 | [`isEquivariant_unfoldStep`](37-isEquivariant_unfoldStep.md) | lemma | 941–976 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [BlockPeriods.lean](../../../Adelic/AutomorphicForms/BlockPeriods.lean/README.md) · [BlockEmbeddings.lean](../../../General/LinearAlgebra/BlockEmbeddings.lean/README.md) · [MixedModel.lean](../../DualPair/MixedModel.lean/README.md) · [BesselIntegral.lean](../BesselIntegral.lean/README.md) · [Equivariant.lean](../Equivariant.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/AutomorphicForms/BlockPeriods.lean`](../../../Adelic/AutomorphicForms/BlockPeriods.lean/README.md) · [`src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`](../../../General/LinearAlgebra/BlockEmbeddings.lean/README.md) · [`src/Lib/Weil/DualPair/MixedModel.lean`](../../DualPair/MixedModel.lean/README.md) · [`src/Lib/Weil/Periods/BesselIntegral.lean`](../BesselIntegral.lean/README.md) · [`src/Lib/Weil/Periods/Equivariant.lean`](../Equivariant.lean/README.md)
 
-**Used by files:** [Unfolding.lean](../Unfolding.lean/README.md) · [EdgePairEvaluation.lean](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/README.md)
+**Used by files:** [`src/Lib/Weil/Periods/Unfolding.lean`](../Unfolding.lean/README.md) · [`src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/README.md)
 <!-- /frag:index -->

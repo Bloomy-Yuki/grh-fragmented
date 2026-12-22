@@ -48,15 +48,15 @@ content_hash: 9dab077b2c75
 - [`framePair_translateByClassReps_mul_classCoord`](../BorderedDeterminant.lean/17-framePair_translateByClassReps_mul_classCoord.md#frag-fb95c6b2) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 
 **Used by:**
-- [`HasLevelLifts.discriminant_sq_le`](12-HasLevelLifts.discriminant_sq_le.md#frag-0a6f8d2a)
 - [`HasIntegralLifts.le_genIndex_det_zRowBlockDiagonal`](06-HasIntegralLifts.le_genIndex_det_zRowBlockDiagonal.md#frag-0c310f64)
+- [`HasLevelLifts.discriminant_sq_le`](12-HasLevelLifts.discriminant_sq_le.md#frag-0a6f8d2a)
 <!-- /frag:links -->
 
 <a id="frag-f25716a0"></a>
 ## 1 · `zRowBlockDiagonal_mul_linkMatrix_mul_classCoord` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d486fbf8b24e noted=d486fbf8b24e -->

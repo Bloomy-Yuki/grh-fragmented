@@ -43,29 +43,29 @@ content_hash: 14dcd1baaaf3
 - [`norm_piPrime_lt_one`](18-norm_piPrime_lt_one.md#frag-28614247)
 
 **Used by:**
-- [`exists_rescale_piPrime_formalParam_eq`](../FormalParameter.lean/08-exists_rescale_piPrime_formalParam_eq.md#frag-021cffa9) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
-- [`map_reducePiPrime_eq_iff`](../../../../New/Derivatives/FormalGroup/Exponent.lean/28-map_reducePiPrime_eq_iff.md#frag-127c2580) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`C_dvd_pow_sub_primePowerSeries_odd_mul_even`](../../../../New/Derivatives/FormalGroup/Exponent.lean/30-C_dvd_pow_sub_primePowerSeries_odd_mul_even.md#frag-230ecf8a) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`isUnit_of_piPrimeInt_dvd_sub`](../../../../New/Derivatives/FormalGroup/Exponent.lean/33-isUnit_of_piPrimeInt_dvd_sub.md#frag-325e2f9f) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`CMLattice.exists_exponentSeries_tsum_of_ramified`](../../../../New/Derivatives/FormalGroup/Exponent.lean/36-CMLattice.exists_exponentSeries_tsum_of_ramified.md#frag-35e64549) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert`](../../../../New/Derivatives/FormalGroup/Exponent.lean/35-CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert.md#frag-393eb9f9) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`exists_seriesToCp_eq_exponentSeries_of_ramified`](../../../../New/Derivatives/FormalGroup/Exponent.lean/24-exists_seriesToCp_eq_exponentSeries_of_ramified.md#frag-3eff87c2) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`exists_scaled_formalParam`](../FormalParameter.lean/09-exists_scaled_formalParam.md#frag-50111827) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
-- [`reducePiPrime_eq_iff`](../../../../New/Derivatives/FormalGroup/Exponent.lean/26-reducePiPrime_eq_iff.md#frag-522c8798) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`piPrimeInt_dvd_sum_linearSeries_sub_coupling`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/11-piPrimeInt_dvd_sum_linearSeries_sub_coupling.md#frag-5d8559e0) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`CMLattice.exists_exponent_tsum`](../../../../New/Derivatives/FormalGroup/Exponent.lean/37-CMLattice.exists_exponent_tsum.md#frag-6d2ead36) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`piPrimeInt_dvd_iff`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/04-piPrimeInt_dvd_iff.md#frag-8a9ac0e9) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`norm_conj_pow_sub_partner_le`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/08-norm_conj_pow_sub_partner_le.md#frag-8cd050b3) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`C_dvd_sq_sub_primePowerSeries_univ_sq`](../../../../New/Derivatives/FormalGroup/Exponent.lean/31-C_dvd_sq_sub_primePowerSeries_univ_sq.md#frag-a058cc1f) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`isUnit_coeff_primeNorm_of_rescale_formalParam_eq`](../FormalParameter.lean/07-isUnit_coeff_primeNorm_of_rescale_formalParam_eq.md#frag-a5de7311) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
-- [`exists_hasNormalForm`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/16-exists_hasNormalForm.md#frag-a63ee18b) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`norm_jet_minorProd_le_of_isChargeExponent`](../../../../New/Derivatives/Divisibility/Count.lean/31-norm_jet_minorProd_le_of_isChargeExponent.md#frag-a6bc1a94) · `src/New/Derivatives/Divisibility/Count.lean`
-- [`reducePiPrime`](../../../../New/Derivatives/FormalGroup/Exponent.lean/25-reducePiPrime.md#frag-b4254f26) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`dvd_pow_sub_sum_partner`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/09-dvd_pow_sub_sum_partner.md#frag-c02fb93e) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`map_reducePiPrime_eq_primePowerSeries`](../../../../New/Derivatives/FormalGroup/Exponent.lean/29-map_reducePiPrime_eq_primePowerSeries.md#frag-c1ad4f95) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`norm_pow_sub_conj_partner_le`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/07-norm_pow_sub_conj_partner_le.md#frag-c30514cc) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`exists_seriesToCp_eq_exponentSeries_of_inert`](../../../../New/Derivatives/FormalGroup/Exponent.lean/23-exists_seriesToCp_eq_exponentSeries_of_inert.md#frag-c31fd4a7) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`exists_rescale_piPrime_formalParam_eq`](../FormalParameter.lean/08-exists_rescale_piPrime_formalParam_eq.md#frag-021cffa9) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`exists_scaled_formalParam`](../FormalParameter.lean/09-exists_scaled_formalParam.md#frag-f371b04c) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`piPrimeInt_dvd_natCast`](22-piPrimeInt_dvd_natCast.md#frag-dddf7962)
+- [`norm_jet_minorProd_le_of_isChargeExponent`](../../../../New/Derivatives/Divisibility/Count.lean/31-norm_jet_minorProd_le_of_isChargeExponent.md#frag-a6bc1a94) · `src/New/Derivatives/Divisibility/Count.lean`
+- [`exists_seriesToCp_eq_exponentSeries_of_inert`](../../../../New/Derivatives/FormalGroup/Exponent.lean/23-exists_seriesToCp_eq_exponentSeries_of_inert.md#frag-e43d484d) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`exists_seriesToCp_eq_exponentSeries_of_ramified`](../../../../New/Derivatives/FormalGroup/Exponent.lean/24-exists_seriesToCp_eq_exponentSeries_of_ramified.md#frag-cdf82c0b) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`reducePiPrime`](../../../../New/Derivatives/FormalGroup/Exponent.lean/25-reducePiPrime.md#frag-b4254f26) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`reducePiPrime_eq_iff`](../../../../New/Derivatives/FormalGroup/Exponent.lean/26-reducePiPrime_eq_iff.md#frag-522c8798) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`map_reducePiPrime_eq_iff`](../../../../New/Derivatives/FormalGroup/Exponent.lean/28-map_reducePiPrime_eq_iff.md#frag-127c2580) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`map_reducePiPrime_eq_primePowerSeries`](../../../../New/Derivatives/FormalGroup/Exponent.lean/29-map_reducePiPrime_eq_primePowerSeries.md#frag-c1ad4f95) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`C_dvd_pow_sub_primePowerSeries_odd_mul_even`](../../../../New/Derivatives/FormalGroup/Exponent.lean/30-C_dvd_pow_sub_primePowerSeries_odd_mul_even.md#frag-230ecf8a) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`C_dvd_sq_sub_primePowerSeries_univ_sq`](../../../../New/Derivatives/FormalGroup/Exponent.lean/31-C_dvd_sq_sub_primePowerSeries_univ_sq.md#frag-a058cc1f) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`isUnit_of_piPrimeInt_dvd_sub`](../../../../New/Derivatives/FormalGroup/Exponent.lean/33-isUnit_of_piPrimeInt_dvd_sub.md#frag-325e2f9f) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert`](../../../../New/Derivatives/FormalGroup/Exponent.lean/35-CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert.md#frag-e928376e) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`CMLattice.exists_exponentSeries_tsum_of_ramified`](../../../../New/Derivatives/FormalGroup/Exponent.lean/36-CMLattice.exists_exponentSeries_tsum_of_ramified.md#frag-35e64549) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`CMLattice.exists_exponent_tsum`](../../../../New/Derivatives/FormalGroup/Exponent.lean/37-CMLattice.exists_exponent_tsum.md#frag-a4483a40) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`piPrimeInt_dvd_iff`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/04-piPrimeInt_dvd_iff.md#frag-8a9ac0e9) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`norm_pow_sub_conj_partner_le`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/07-norm_pow_sub_conj_partner_le.md#frag-c30514cc) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`norm_conj_pow_sub_partner_le`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/08-norm_conj_pow_sub_partner_le.md#frag-8cd050b3) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`dvd_pow_sub_sum_partner`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/09-dvd_pow_sub_sum_partner.md#frag-cbf262f9) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`piPrimeInt_dvd_sum_linearSeries_sub_coupling`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/11-piPrimeInt_dvd_sum_linearSeries_sub_coupling.md#frag-b9e84d2f) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`exists_hasNormalForm`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/16-exists_hasNormalForm.md#frag-a63ee18b) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`norm_coeff_formalParam_of_eq_primeNorm_pow`](../../../../New/Derivatives/Sharpness/OneCurve.lean/18-norm_coeff_formalParam_of_eq_primeNorm_pow.md#frag-ede0cc7f) · `src/New/Derivatives/Sharpness/OneCurve.lean`
 <!-- /frag:links -->
 
@@ -73,7 +73,7 @@ content_hash: 14dcd1baaaf3
 ## 1 · `piPrimeInt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4fb41e6d458f noted=4fb41e6d458f -->

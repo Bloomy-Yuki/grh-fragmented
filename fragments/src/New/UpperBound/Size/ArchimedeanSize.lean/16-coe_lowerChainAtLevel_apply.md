@@ -49,8 +49,8 @@ content_hash: b4e16106b04f
 - [`lowerChain`](../../Objects/RowChain.lean/14-lastLevel-and-2-more.md#frag-53848d34) · `src/New/UpperBound/Objects/RowChain.lean`
 
 **Used by:**
-- [`normSqAt_goodProjTranslate_le`](19-normSqAt_goodProjTranslate_le.md#frag-2e1a30c1)
 - [`goodProjTranslate_mem_integralForms`](18-goodProjTranslate_mem_integralForms.md#frag-f88085c8)
+- [`normSqAt_goodProjTranslate_le`](19-normSqAt_goodProjTranslate_le.md#frag-2e1a30c1)
 <!-- /frag:links -->
 
 <a id="frag-8097b5a6"></a>

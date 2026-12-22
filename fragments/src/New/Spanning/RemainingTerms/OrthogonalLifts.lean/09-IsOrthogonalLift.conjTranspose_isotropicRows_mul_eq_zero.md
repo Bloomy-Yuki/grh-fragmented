@@ -55,7 +55,7 @@ content_hash: 5cd3be449bac
 ## 1 · `IsOrthogonalLift.conjTranspose_isotropicRows_mul_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9c87d0b07664 noted=9c87d0b07664 -->

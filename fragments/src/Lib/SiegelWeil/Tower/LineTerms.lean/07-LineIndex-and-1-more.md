@@ -38,16 +38,16 @@ content_hash: 6a329ed7f621
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`stdRowDatum_frameAt_lineTermSplitting`](../LineGaussSums.lean/19-stdRowDatum_frameAt_lineTermSplitting.md#frag-0214f0f2) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
-- [`lineTermBasis`, `lineTermSplitting`](13-lineTermSplitting-and-1-more.md#frag-1865a3e2)
-- [`exists_lineTerm_localDatum`](../LineGaussSums.lean/20-exists_lineTerm_localDatum.md#frag-560d85b1) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`triangularForm`](../LineGaussSums.lean/16-triangularForm.md#frag-649f4846) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`mul_stdColDatum_triangularForm`](../LineGaussSums.lean/17-mul_stdColDatum_triangularForm.md#frag-7a571ffe) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
-- [`lineTermReal_tateVector`](../TestVector.lean/20-lineTermReal_tateVector.md#frag-8941b05d) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`stdRowDatum_frameAt_lineTermSplitting`](../LineGaussSums.lean/19-stdRowDatum_frameAt_lineTermSplitting.md#frag-0214f0f2) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`exists_lineTerm_localDatum`](../LineGaussSums.lean/20-exists_lineTerm_localDatum.md#frag-560d85b1) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`lineTermSplitting`, `lineTermBasis`](13-lineTermSplitting-and-1-more.md#frag-f4321768)
 - [`isAdapted_lineTermSplitting`](16-isAdapted_lineTermSplitting.md#frag-95c2280e)
-- [`framePoint_lineTermSplitting_diag`](../TestVector.lean/19-framePoint_lineTermSplitting_diag.md#frag-c8615c3e) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
-- [`lineTermReal_true_eq_realTargetZeroTerm`](../../../Weil/MixedModel/TargetZeroTerm.lean/07-lineTermReal_true_eq_realTargetZeroTerm.md#frag-dc339633) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 - [`exists_fockMoment_lineTermReal_le`](../RealConeIntegral.lean/07-exists_fockMoment_lineTermReal_le.md#frag-f0230253) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
+- [`framePoint_lineTermSplitting_diag`](../TestVector.lean/19-framePoint_lineTermSplitting_diag.md#frag-c8615c3e) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`lineTermReal_tateVector`](../TestVector.lean/20-lineTermReal_tateVector.md#frag-8941b05d) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`lineTermReal_true_eq_realTargetZeroTerm`](../../../Weil/MixedModel/TargetZeroTerm.lean/07-lineTermReal_true_eq_realTargetZeroTerm.md#frag-dc339633) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-521ed842"></a>

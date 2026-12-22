@@ -49,7 +49,7 @@ content_hash: 1e20a5dc5010
 ## 1 · `posDef_valueMetric` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e53fdad17756 noted=e53fdad17756 -->

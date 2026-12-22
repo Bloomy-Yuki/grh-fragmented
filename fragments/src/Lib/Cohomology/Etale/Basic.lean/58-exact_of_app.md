@@ -38,11 +38,11 @@ content_hash: 3e22fb10cb4e
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`shortExact_of_app`](59-shortExact_of_app.md#frag-881f5032)
+- [`ContinuousUpTo.of_cech`](../FilteredLimits.lean/04-ContinuousUpTo.of_cech.md#frag-71b258cb) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`relFreeAb.shortExact`](../RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-b2a037b4) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`instance [HasFlatValues F] : IsExactFunctor (abTensor F)`](../../Hodge/CupProduct.lean/07-instance-HasFlatValues-F-IsExactFunctor-abTensor-F.md#frag-079dcac2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`instance [HasFlatValues F] : IsExactFunctor (abTensor.flip…`](../../Hodge/CupProduct.lean/08-instance-HasFlatValues-F-IsExactFunctor-abTensor.flip.md#frag-2c54ac5e) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
-- [`ContinuousUpTo.of_cech`](../FilteredLimits.lean/04-ContinuousUpTo.of_cech.md#frag-71b258cb) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
-- [`shortExact_of_app`](59-shortExact_of_app.md#frag-881f5032)
-- [`relFreeAb.shortExact`](../RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-b2a037b4) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 <!-- /frag:links -->
 
 <a id="frag-62481dd8"></a>

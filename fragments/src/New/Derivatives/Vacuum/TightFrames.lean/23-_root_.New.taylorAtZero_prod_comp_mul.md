@@ -47,7 +47,7 @@ content_hash: af1c74b93707
 ## 1 · `_root_.New.taylorAtZero_prod_comp_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4f7c7685418c noted=4f7c7685418c -->

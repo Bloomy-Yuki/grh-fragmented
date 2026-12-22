@@ -45,7 +45,7 @@ content_hash: 1401761d632f
 ## 1 · `map` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1428b5f830b5 noted=1428b5f830b5 -->

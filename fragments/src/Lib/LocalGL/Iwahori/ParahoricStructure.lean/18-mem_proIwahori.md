@@ -41,22 +41,22 @@ content_hash: 184974d401d6
 - [`exists_proIwahori_coe_eq_of_residue_unitriangular`](16-exists_proIwahori_coe_eq_of_residue_unitriangular.md#frag-ff1775e6)
 
 **Used by:**
-- [`exists_clear_first_row`](../SphericalExponents.lean/15-exists_clear_first_row.md#frag-021bff9f) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
-- [`diagGL_mem_proIwahori`](32-diagGL_mem_proIwahori.md#frag-10685682)
-- [`map_mem_conjProIwahori_iff`](37-map_mem_conjProIwahori_iff.md#frag-18d546f6)
-- [`diagGL_conj_mem_proIwahori`](23-diagGL_conj_mem_proIwahori.md#frag-1c5c63f7)
-- [`mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/09-mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm.md#frag-25447036) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`exists_row_reduction`](21-exists_row_reduction.md#frag-37613081)
-- [`v_diag_eq_one_of_mem_proIwahori`](20-transvectionGL_mem_proIwahori-and-2-more.md#frag-428768ab)
-- [`isDiag_of_forall_mem_conjProIwahori`](39-isDiag_of_forall_mem_conjProIwahori.md#frag-4f63c3e5)
-- [`existsUnique_inv_mul_mem_proIwahori`](../HeckeDegrees.lean/07-existsUnique_inv_mul_mem_proIwahori.md#frag-5e366c27) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`map_mem_proIwahori_iff_of_isEquiv`](33-map_mem_proIwahori_iff_of_isEquiv.md#frag-658b7b9a)
-- [`New.Patching.compactMean_apply_inv_partialHecke_one_succ`](../../SphericalChainLemma.lean/06-New.Patching.compactMean_apply_inv_partialHecke_one_succ.md#frag-75f0d4b6) · `src/Lib/LocalGL/SphericalChainLemma.lean`
-- [`exists_swap_conj_mem_proIwahori`](../QuadraticRelation.lean/09-exists_swap_conj_mem_proIwahori.md#frag-7e2f096b) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
-- [`exists_inv_mul_mul_map_eq_diagGL_mul`](40-exists_inv_mul_mul_map_eq_diagGL_mul.md#frag-91fd2672)
 - [`exists_coboundary_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/03-exists_coboundary_proIwahori.md#frag-a3230380) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`exists_iwasawa_bruhat`](22-exists_iwasawa_bruhat.md#frag-d64975ad)
+- [`mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/09-mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm.md#frag-25447036) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`existsUnique_inv_mul_mem_proIwahori`](../HeckeDegrees.lean/07-existsUnique_inv_mul_mem_proIwahori.md#frag-5e366c27) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`mem_proIwahori_iff_of_unitriangular`](19-mem_proIwahori_iff_of_unitriangular.md#frag-d7c8d257)
+- [`v_diag_eq_one_of_mem_proIwahori`](20-transvectionGL_mem_proIwahori-and-2-more.md#frag-428768ab)
+- [`exists_row_reduction`](21-exists_row_reduction.md#frag-37613081)
+- [`exists_iwasawa_bruhat`](22-exists_iwasawa_bruhat.md#frag-d64975ad)
+- [`diagGL_conj_mem_proIwahori`](23-diagGL_conj_mem_proIwahori.md#frag-1c5c63f7)
+- [`diagGL_mem_proIwahori`](32-diagGL_mem_proIwahori.md#frag-10685682)
+- [`map_mem_proIwahori_iff_of_isEquiv`](33-map_mem_proIwahori_iff_of_isEquiv.md#frag-658b7b9a)
+- [`map_mem_conjProIwahori_iff`](37-map_mem_conjProIwahori_iff.md#frag-18d546f6)
+- [`isDiag_of_forall_mem_conjProIwahori`](39-isDiag_of_forall_mem_conjProIwahori.md#frag-4f63c3e5)
+- [`exists_inv_mul_mul_map_eq_diagGL_mul`](40-exists_inv_mul_mul_map_eq_diagGL_mul.md#frag-91fd2672)
+- [`exists_swap_conj_mem_proIwahori`](../QuadraticRelation.lean/09-exists_swap_conj_mem_proIwahori.md#frag-7e2f096b) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
+- [`exists_clear_first_row`](../SphericalExponents.lean/15-exists_clear_first_row.md#frag-021bff9f) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
+- [`New.Patching.compactMean_apply_inv_partialHecke_one_succ`](../../SphericalChainLemma.lean/06-New.Patching.compactMean_apply_inv_partialHecke_one_succ.md#frag-75f0d4b6) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-b147059e"></a>

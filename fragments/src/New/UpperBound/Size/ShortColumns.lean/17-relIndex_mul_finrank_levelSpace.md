@@ -42,6 +42,8 @@ content_hash: 5ae0b7a1cadc
 - [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`finrank_levelSpace_smoothFormRep`](../../../../Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean/24-finrank_levelSpace_smoothFormRep.md#frag-cc3947fb) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
+- [`card_classes_eq_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/14-card_classes_eq_classSum-and-1-more.md#frag-7b716dec) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`classSum_one_of_le`](../../../../Lib/Adelic/Hecke/ClassSums.lean/19-classSum_one_of_le.md#frag-a4ad8e08) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
 - [`finrank_ker_one_sub_scalingGenerator_le`](42-finrank_ker_one_sub_scalingGenerator_le.md#frag-c52aa7b5)
@@ -51,7 +53,7 @@ content_hash: 5ae0b7a1cadc
 ## 1 · `relIndex_mul_finrank_levelSpace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b7c3d84e4945 noted=b7c3d84e4945 -->
@@ -70,7 +72,7 @@ lemma relIndex_mul_finrank_levelSpace {K K' : Subgroup (Gf E n)} [IsLevel K] [Is
     Nat.cast_mul, mul_assoc, card_classes_eq_classSum K_free, card_classes_eq_classSum K'_free,
     classSum_one_of_le h_le]
 ```
-<sub>`frag:ae6d1837` · L550–562 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`classAut`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`finrank_levelSpace_smoothFormRep`](../../../../Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean/24-finrank_levelSpace_smoothFormRep.md#frag-cc3947fb)</sub>
+<sub>`frag:ae6d1837` · L550–562 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`classAut`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`finrank_levelSpace_smoothFormRep`](../../../../Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean/24-finrank_levelSpace_smoothFormRep.md#frag-cc3947fb), [`card_classes_eq_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/14-card_classes_eq_classSum-and-1-more.md#frag-7b716dec) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

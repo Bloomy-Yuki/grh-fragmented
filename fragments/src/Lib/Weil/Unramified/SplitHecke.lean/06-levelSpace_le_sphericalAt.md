@@ -44,12 +44,12 @@ content_hash: acb288d3d87f
 - [`levelSpace_anti`](../../../Adelic/Hecke/Basic.lean/14-heckeFun_eq_sum_toFinset-and-2-more.md#frag-0edd7c92) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
-- [`New.GaloisRep.IsTypeLevel.levelSpace_le_span`](../../../GaloisRep/Main/SplitCase.lean/14-New.GaloisRep.IsTypeLevel.levelSpace_le_span.md#frag-27b562a4) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`exists_baseLevel`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-4e0cbf49) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`le_span_isSphericalOff`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/31-le_span_isSphericalOff.md#frag-937c381c) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
-- [`formsOfLevel_le_of_eigensystem`](../../../GaloisRep/TaylorWiles.lean/19-formsOfLevel_le_of_eigensystem.md#frag-a6942502) · `src/Lib/GaloisRep/TaylorWiles.lean`
-- [`New.GaloisRep.sphericalCompat_of_odd`](../../../GaloisRep/Main/OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-bc2367c8) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`New.GaloisRep.exists_eigenform_rank_one`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/03-New.GaloisRep.exists_eigenform_rank_one.md#frag-f687e888) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
+- [`New.GaloisRep.sphericalCompat_of_odd`](../../../GaloisRep/Main/OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-bc2367c8) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`New.GaloisRep.IsTypeLevel.levelSpace_le_span`](../../../GaloisRep/Main/SplitCase.lean/14-New.GaloisRep.IsTypeLevel.levelSpace_le_span.md#frag-27b562a4) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`formsOfLevel_le_of_eigensystem`](../../../GaloisRep/TaylorWiles.lean/19-formsOfLevel_le_of_eigensystem.md#frag-a6942502) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`exists_baseLevel`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-4e0cbf49) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 <!-- /frag:links -->
 
 <a id="frag-9318f9b9"></a>

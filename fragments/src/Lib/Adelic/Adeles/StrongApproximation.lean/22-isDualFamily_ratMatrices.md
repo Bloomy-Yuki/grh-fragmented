@@ -46,18 +46,18 @@ content_hash: 8cdc71ef7ad4
 - [`isDualFamily_ratAdeles`](21-isDualFamily_ratAdeles.md#frag-12728dca)
 
 **Used by:**
-- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_eq_zero`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/11-New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_.md#frag-35004703) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`borderedCentreCoeff_eq_quotMean`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/36-borderedCentreCoeff_eq_quotMean.md#frag-66c3a949) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
-- [`centreCoeff_integral_eq_tsum`](../../../Weil/Periods/DescentVanishing.lean/15-centreCoeff_integral_eq_tsum.md#frag-a88a7a68) · `src/Lib/Weil/Periods/DescentVanishing.lean`
-- [`tsum_constTerm_agreesWithStringMap`](../../../Weil/Periods/ConstantTerm.lean/27-tsum_constTerm_agreesWithStringMap.md#frag-ade08f18) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`constTermAt_eq_integral`](../../../SiegelWeil/Tower/ConstantTerm.lean/05-constTermAt_eq_integral.md#frag-b417561a) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`tsum_constTerm_agreesWithStringMap`](../../../Weil/Periods/ConstantTerm.lean/27-tsum_constTerm_agreesWithStringMap.md#frag-ade08f18) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`centreCoeff_integral_eq_tsum`](../../../Weil/Periods/DescentVanishing.lean/15-centreCoeff_integral_eq_tsum.md#frag-a88a7a68) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_eq_zero`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/11-New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_.md#frag-35004703) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
 <a id="frag-4aecb82d"></a>
 ## 1 · `isDualFamily_ratMatrices` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e053f7ee4c94 noted=e053f7ee4c94 -->

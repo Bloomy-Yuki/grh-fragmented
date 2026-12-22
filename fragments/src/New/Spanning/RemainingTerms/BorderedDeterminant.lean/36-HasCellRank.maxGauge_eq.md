@@ -50,17 +50,17 @@ content_hash: d32a0e853d97
 - [`isotropicRowsIndex_top`](23-isotropicRowsIndex_top.md#frag-40a5d406)
 
 **Used by:**
-- [`tsum_amplitudeMajorant_orbit_le`](../SchurOrbit.lean/31-tsum_amplitudeMajorant_orbit_le.md#frag-20231538) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`nonempty_linkSplitting`](../Cut.lean/17-nonempty_linkSplitting.md#frag-ee14c3e6) · `src/New/Spanning/RemainingTerms/Cut.lean`
 - [`IsNear.levelGauge_le`](../Gain.lean/32-IsNear.levelGauge_le.md#frag-a5619866) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`maxGauge_pos`](../LinkLattice.lean/14-maxGauge_pos.md#frag-c1d55a0f) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`nonempty_linkSplitting`](../Cut.lean/17-nonempty_linkSplitting.md#frag-ee14c3e6) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`tsum_amplitudeMajorant_orbit_le`](../SchurOrbit.lean/31-tsum_amplitudeMajorant_orbit_le.md#frag-20231538) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 <!-- /frag:links -->
 
 <a id="frag-a25ab143"></a>
 ## 1 · `HasCellRank.maxGauge_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9c6dbe857987 noted=9c6dbe857987 -->

@@ -51,7 +51,7 @@ content_hash: 88725699a051
 ## 1 · `IsPeriodMatrixOf` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6aa0366bcbf2 noted=6aa0366bcbf2 -->

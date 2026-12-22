@@ -61,10 +61,10 @@ content_hash: deb1ba1f3260
 
 **Used by:**
 - [`hasSum_besselOrbitalIntegral_cosetAmplitude`](../../MainTerm/GlobalToLocal.lean/25-hasSum_besselOrbitalIntegral_cosetAmplitude.md#frag-0cd90fac) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`amplitudeSum_besselS_one_eq_ite`](37-amplitudeSum_besselS_one_eq_ite.md#frag-3be3395c)
-- [`amplitudeSum_eq_zero_of_not_charsAgree`](../Climbing.lean/32-amplitudeSum_eq_zero_of_not_charsAgree.md#frag-a5f18b6c) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`enorm_amplitudeSum_le_orbitBound_top`](../../RemainingTerms/Size.lean/17-enorm_amplitudeSum_le_orbitBound_top.md#frag-acfca881) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`amplitudeSum_mul_mul_inv`](34-amplitudeSum_mul_mul_inv.md#frag-d0c00937)
+- [`amplitudeSum_besselS_one_eq_ite`](37-amplitudeSum_besselS_one_eq_ite.md#frag-3be3395c)
+- [`amplitudeSum_eq_zero_of_not_charsAgree`](../Climbing.lean/32-amplitudeSum_eq_zero_of_not_charsAgree.md#frag-a5f18b6c) · `src/New/Spanning/Unfolding/Climbing.lean`
 <!-- /frag:links -->
 
 <a id="frag-04e35212"></a>

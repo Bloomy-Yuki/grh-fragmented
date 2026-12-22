@@ -50,7 +50,7 @@ content_hash: 6e6d1912c2d1
 ## 1 · `dvd_of_untilt_dvd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7b45de42310f noted=7b45de42310f -->

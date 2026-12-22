@@ -41,19 +41,19 @@ content_hash: 30939d2c4f12
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
+- [`_root_.New.Rows.apply_eq_evalForm`](23-_root_.New.Rows.apply_eq_evalForm.md#frag-6ac8ca4c)
+- [`valueCoord`](44-ValueIndex-and-2-more.md#frag-317485e1)
+- [`weylNormSq_evalForm_productForm_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/41-weylNormSq_evalForm_productForm_le.md#frag-a58c9670) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`normSqAt_glue_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/43-normSqAt_glue_le.md#frag-0acd3f44) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`LValueData.map_trivialLift`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/32-LValueData.map_trivialLift.md#frag-17a8b108) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`valueCoord`](44-ValueIndex-and-2-more.md#frag-317485e1)
-- [`_root_.New.Rows.apply_eq_evalForm`](23-_root_.New.Rows.apply_eq_evalForm.md#frag-6ac8ca4c)
 - [`isTestForm_trivialLiftClassSum_pointForm`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`weylNormSq_evalForm_productForm_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/41-weylNormSq_evalForm_productForm_le.md#frag-a58c9670) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-58a72ebb"></a>
 ## 1 · `_root_.New.Rows.evalForm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=13f7bfc039a3 noted=13f7bfc039a3 -->

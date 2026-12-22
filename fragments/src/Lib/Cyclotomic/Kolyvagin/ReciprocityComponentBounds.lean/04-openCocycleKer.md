@@ -40,12 +40,12 @@ content_hash: 084fff51c484
 - [`cocycleKer`](../../../ClassField/Places/DecompositionCompletion.lean/21-cocycleKer.md#frag-0fcfb68b) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 
 **Used by:**
-- [`nsmul_mem_vanishingCocycles_of_isTight`](43-nsmul_mem_vanishingCocycles_of_isTight.md#frag-32a146c3)
 - [`not_cycloGalGroup_le_openCocycleKer`](05-not_cycloGalGroup_le_openCocycleKer.md#frag-4f6281a9)
-- [`not_cycloGalGroup_le_openCocycleKer_of_ne_zero`](36-not_cycloGalGroup_le_openCocycleKer_of_ne_zero.md#frag-4fb2f7a1)
 - [`nsmul_component_eq_zero`](24-nsmul_component_eq_zero.md#frag-55df35f3)
-- [`exists_finset_forall_exists_isFrob`](37-exists_finset_forall_exists_isFrob.md#frag-745db7fd)
 - [`exists_isFrob_forall_isTrivialAbove`](30-exists_isFrob_forall_isTrivialAbove.md#frag-c14bf173)
+- [`not_cycloGalGroup_le_openCocycleKer_of_ne_zero`](36-not_cycloGalGroup_le_openCocycleKer_of_ne_zero.md#frag-4fb2f7a1)
+- [`exists_finset_forall_exists_isFrob`](37-exists_finset_forall_exists_isFrob.md#frag-efd33094)
+- [`nsmul_mem_vanishingCocycles_of_isTight`](43-nsmul_mem_vanishingCocycles_of_isTight.md#frag-74cbe195)
 - [`exists_detecting_points_component`](44-exists_detecting_points_component.md#frag-c58e93ac)
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: 084fff51c484
 ## 1 · `openCocycleKer` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a633e73679a3 noted=a633e73679a3 -->

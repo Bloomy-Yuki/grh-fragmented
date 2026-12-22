@@ -51,7 +51,7 @@ content_hash: 28334694e67a
 ## 1 · `besselTranslate_mul_left` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=84273bc19562 noted=84273bc19562 -->

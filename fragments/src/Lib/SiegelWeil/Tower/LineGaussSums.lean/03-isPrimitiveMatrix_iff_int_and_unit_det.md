@@ -42,22 +42,22 @@ content_hash: 5c0f29a62093
 - [`IsIntegralUnit`](../../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-9d5f0150) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
 **Used by:**
-- [`IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/10-IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing.md#frag-141a6d82) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`exists_lineTerm_localDatum`](20-exists_lineTerm_localDatum.md#frag-560d85b1)
-- [`isLocallyConstant_comp_transpose`](../../../../New/Determinant/Exchange/MatchingPartners.lean/25-isLocallyConstant_comp_transpose.md#frag-78513985) · `src/New/Determinant/Exchange/MatchingPartners.lean`
-- [`areMatched_stdRowDatum_stdColDatum`](09-areMatched_stdRowDatum_stdColDatum.md#frag-85658285)
-- [`isClopen_setOf_isPrimitiveMatrix`](../../../../New/Determinant/Exchange/MatchingPartners.lean/19-isClopen_setOf_isPrimitiveMatrix.md#frag-961741e8) · `src/New/Determinant/Exchange/MatchingPartners.lean`
-- [`match_mul_stdColDatum_translate`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/04-match_mul_stdColDatum_translate.md#frag-9c424f19) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`IntegralFrame.exists_stdRowDatum_eq_stdDatum`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/02-IntegralFrame.exists_stdRowDatum_eq_stdDatum.md#frag-9efa8800) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md#frag-dc068af8) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`isIntMatrix_of_stdColDatum_ne_zero`](07-isIntMatrix_of_stdColDatum_ne_zero.md#frag-debefdbc)
+- [`areMatched_stdRowDatum_stdColDatum`](09-areMatched_stdRowDatum_stdColDatum.md#frag-85658285)
+- [`exists_lineTerm_localDatum`](20-exists_lineTerm_localDatum.md#frag-560d85b1)
+- [`isClopen_setOf_isPrimitiveMatrix`](../../../../New/Determinant/Exchange/MatchingPartners.lean/19-isClopen_setOf_isPrimitiveMatrix.md#frag-961741e8) · `src/New/Determinant/Exchange/MatchingPartners.lean`
+- [`isLocallyConstant_comp_transpose`](../../../../New/Determinant/Exchange/MatchingPartners.lean/25-isLocallyConstant_comp_transpose.md#frag-78513985) · `src/New/Determinant/Exchange/MatchingPartners.lean`
+- [`IntegralFrame.exists_stdRowDatum_eq_stdDatum`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/02-IntegralFrame.exists_stdRowDatum_eq_stdDatum.md#frag-9efa8800) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`match_mul_stdColDatum_translate`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/04-match_mul_stdColDatum_translate.md#frag-9c424f19) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/10-IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing.md#frag-141a6d82) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md#frag-dc068af8) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
 <a id="frag-6e92a773"></a>
 ## 1 · `isPrimitiveMatrix_iff_int_and_unit_det` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c916bccfb9f7 noted=c916bccfb9f7 -->

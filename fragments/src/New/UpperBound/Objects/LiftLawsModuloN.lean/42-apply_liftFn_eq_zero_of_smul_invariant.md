@@ -50,7 +50,7 @@ content_hash: 8b3650a9c01e
 ## 1 · `apply_liftFn_eq_zero_of_smul_invariant` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8e26a2e09a75 noted=8e26a2e09a75 -->

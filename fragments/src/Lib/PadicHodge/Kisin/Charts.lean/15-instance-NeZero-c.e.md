@@ -44,7 +44,7 @@ content_hash: 096a0c342d34
 ## 1 · `instance : NeZero c.e` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2855869d91b0 noted=2855869d91b0 -->

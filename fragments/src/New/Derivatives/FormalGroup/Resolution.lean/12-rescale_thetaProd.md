@@ -49,7 +49,7 @@ content_hash: 2ccc1ad73598
 ## 1 · `rescale_thetaProd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1e5a8d755a67 noted=1e5a8d755a67 -->

@@ -44,8 +44,8 @@ content_hash: 777c3544eac0
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`exists_idele_classGroup_hom`](12-exists_idele_classGroup_hom.md#frag-9c50f318)
 - [`integral_mul_finIdeleAbs_rpow_eq_eulerProd_mul`](../../HeckeL/ContinuationAtOne.lean/13-integral_mul_finIdeleAbs_rpow_eq_eulerProd_mul.md#frag-bf8cf37c) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
+- [`exists_idele_classGroup_hom`](12-exists_idele_classGroup_hom.md#frag-9c50f318)
 <!-- /frag:links -->
 
 <a id="frag-80c13887"></a>

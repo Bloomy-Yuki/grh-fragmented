@@ -42,48 +42,48 @@ content_hash: 7c4ca0b974de
 - [`DiscreteSeries.diagonal_mem_blockDiagAlg`](02-DiscreteSeries.mem_blockDiagAlg_iff_commute-and-1-more.md#frag-70b8847c)
 
 **Used by:**
-- [`exists_apply_conj_eq`](../../Character/MultiplicityOrbitalIntegral.lean/19-exists_apply_conj_eq.md#frag-0b25e10c) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`integral_conj_kTypeChar`](../../Character/MultiplicityOrbitalIntegral.lean/03-integral_conj_kTypeChar.md#frag-0dfae24f) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`New.Orbital.mem_closure_of_conj_eq`](../../Character/MultiplicityOrbitalIntegral.lean/14-New.Orbital.mem_closure_of_conj_eq.md#frag-14c1d329) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`kTypeChar_diagTorusK_eq_trace_schur`](../../Character/WeylCharacterFormula.lean/32-kTypeChar_diagTorusK_eq_trace_schur.md#frag-1cf213ca) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`torusEval_rootProd_mul_kTypeChar_eq_alternant`](../../Character/WeylCharacterFormula.lean/37-torusEval_rootProd_mul_kTypeChar_eq_alternant.md#frag-1f0ca108) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`New.Orbital.IsWeylFamily`](../../Character/MultiplicityOrbitalIntegral.lean/15-New.Orbital.IsWeylFamily.md#frag-208895e4) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`harish_chandra_degree_and_orbital`](../../Character/FormalDegree.lean/25-harish_chandra_degree_and_orbital.md#frag-21832b82) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
-- [`weyl_denominator`](../../Character/WeylCharacterFormula.lean/39-weyl_denominator.md#frag-2a05ecbd) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`torusEval_linearCombination_alternant`](../../Character/MultiplicityOrbitalIntegral.lean/22-torusEval_linearCombination_alternant.md#frag-2c04e967) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`sum_prod_integral_dsKernel`](../../../Adelic/TraceFormula/TraceComparison.lean/19-sum_prod_integral_dsKernel.md#frag-38575b04) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`integrable_dsCoeff_conj`](../../Character/FormalDegree.lean/23-integrable_dsCoeff_conj.md#frag-38b968e3) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
-- [`apply_comp_perm_of_conj_invariant`](../../Character/WeylCharacterFormula.lean/21-apply_comp_perm_of_conj_invariant.md#frag-3c6a81df) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`exists_geometricSide_singleton_eq`](../../../Adelic/TraceFormula/TraceComparison.lean/20-exists_geometricSide_singleton_eq.md#frag-49b5034f) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`New.Orbital.exists_alternant_eq_rootProd_mul`](../../Character/MultiplicityOrbitalIntegral.lean/13-New.Orbital.exists_alternant_eq_rootProd_mul.md#frag-6645ebec) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`exists_kTypeChar_diagTorusK_eq_torusEval`](../../Character/WeylCharacterFormula.lean/36-exists_kTypeChar_diagTorusK_eq_torusEval.md#frag-6e1a2adf) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`exists_kTypeChar_diagTorusK_eq_trace_schur`](../../Character/WeylCharacterFormula.lean/35-exists_kTypeChar_diagTorusK_eq_trace_schur.md#frag-70bf4991) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`New.eventually_integral_conj_weightMinors_mul_dsCoeff`](../../FlenstedJensen/PsiKTypes.lean/17-New.eventually_integral_conj_weightMinors_mul_dsCoeff.md#frag-78ea3ce5) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`New.Orbital.inner_virtualChar_formalDegree_smul_integral`](../../Character/MultiplicityOrbitalIntegral.lean/29-New.Orbital.inner_virtualChar_formalDegree_smul_integral.md#frag-861e103e) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`New.Orbital.integrable_mul_dsCoeff_conj`](../../Character/MultiplicityOrbitalIntegral.lean/10-New.Orbital.integrable_mul_dsCoeff_conj.md#frag-8a0b8849) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`New.Orbital.exists_classFun_orbital_integral`](../../Character/MultiplicityOrbitalIntegral.lean/32-New.Orbital.exists_classFun_orbital_integral.md#frag-8d8645e6) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`neg_one_pow_mul_sum_integral_dsKernel`](../../Character/FormalDegree.lean/24-neg_one_pow_mul_sum_integral_dsKernel.md#frag-8f179434) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
-- [`New.Orbital.exists_laurent_orbital_integral`](../../Character/MultiplicityOrbitalIntegral.lean/33-New.Orbital.exists_laurent_orbital_integral.md#frag-8f66faf5) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`eq_linearCombination`](../../Character/MultiplicityOrbitalIntegral.lean/21-eq_linearCombination.md#frag-b4bb4d61) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`linearCombination_rootProd_mul_apply_conj`](../../Character/MultiplicityOrbitalIntegral.lean/18-linearCombination_rootProd_mul_apply_conj.md#frag-b81a8612) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`weyl_character_kTypeChar`](../../Character/WeylCharacterFormula.lean/38-weyl_character_kTypeChar.md#frag-bc345908) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`inner_toLp_mul`](../../Character/MultiplicityOrbitalIntegral.lean/20-inner_toLp_mul.md#frag-be5d57e2) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`exists_geometricSide_singleton_eq`](../../../Adelic/TraceFormula/TraceComparison.lean/20-exists_geometricSide_singleton_eq.md#frag-59e1ecd3) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`torusEval_rootProd_mul_kTypeChar`](../../Character/FormalDegree.lean/16-torusEval_rootProd_mul_kTypeChar.md#frag-c5660d9f) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
-- [`IsHolOfWeight.integral_mul_conj_weightMinors`](../HighestVectorExtension.lean/30-IsHolOfWeight.integral_mul_conj_weightMinors.md#frag-d1aad90a) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
-- [`New.weyl_dimension_formula`](../../Character/WeylCharacterFormula.lean/42-New.weyl_dimension_formula.md#frag-d84c5278) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`New.Orbital.integral_mul_dsCoeff_apply_conj`](../../Character/MultiplicityOrbitalIntegral.lean/28-New.Orbital.integral_mul_dsCoeff_apply_conj.md#frag-db392e65) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`exists_conj_diagTorusK`](../../Character/WeylCharacterFormula.lean/40-exists_conj_diagTorusK.md#frag-dd2a6fce) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`orbital_eq_char_sub_offOrbitIntegral`](../../Character/OpenOrbitIntegral.lean/15-orbital_eq_char_sub_offOrbitIntegral.md#frag-ee8f38ac) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`New.integral_circle_weightMinors_div`](../../FlenstedJensen/PsiKTypes.lean/14-New.integral_circle_weightMinors_div.md#frag-efc762a9) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent`](../../Character/FormalDegree.lean/21-formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent.md#frag-f78c6e52) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`integrable_dsCoeff_conj`](../../Character/FormalDegree.lean/23-integrable_dsCoeff_conj.md#frag-38b968e3) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`neg_one_pow_mul_sum_integral_dsKernel`](../../Character/FormalDegree.lean/24-neg_one_pow_mul_sum_integral_dsKernel.md#frag-8f179434) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`harish_chandra_degree_and_orbital`](../../Character/FormalDegree.lean/25-harish_chandra_degree_and_orbital.md#frag-21832b82) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`integral_conj_kTypeChar`](../../Character/MultiplicityOrbitalIntegral.lean/03-integral_conj_kTypeChar.md#frag-0dfae24f) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`New.Orbital.integrable_mul_dsCoeff_conj`](../../Character/MultiplicityOrbitalIntegral.lean/10-New.Orbital.integrable_mul_dsCoeff_conj.md#frag-8a0b8849) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`New.Orbital.exists_alternant_eq_rootProd_mul`](../../Character/MultiplicityOrbitalIntegral.lean/13-New.Orbital.exists_alternant_eq_rootProd_mul.md#frag-6645ebec) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`New.Orbital.mem_closure_of_conj_eq`](../../Character/MultiplicityOrbitalIntegral.lean/14-New.Orbital.mem_closure_of_conj_eq.md#frag-68ccf023) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`New.Orbital.IsWeylFamily`](../../Character/MultiplicityOrbitalIntegral.lean/15-New.Orbital.IsWeylFamily.md#frag-208895e4) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`linearCombination_apply_conj`](../../Character/MultiplicityOrbitalIntegral.lean/17-linearCombination_apply_conj.md#frag-fe59c873) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`linearCombination_rootProd_mul_apply_conj`](../../Character/MultiplicityOrbitalIntegral.lean/18-linearCombination_rootProd_mul_apply_conj.md#frag-b81a8612) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`exists_apply_conj_eq`](../../Character/MultiplicityOrbitalIntegral.lean/19-exists_apply_conj_eq.md#frag-0b25e10c) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`inner_toLp_mul`](../../Character/MultiplicityOrbitalIntegral.lean/20-inner_toLp_mul.md#frag-eb34d931) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`eq_linearCombination`](../../Character/MultiplicityOrbitalIntegral.lean/21-eq_linearCombination.md#frag-b4bb4d61) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`torusEval_linearCombination_alternant`](../../Character/MultiplicityOrbitalIntegral.lean/22-torusEval_linearCombination_alternant.md#frag-2c04e967) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`New.Orbital.integral_mul_dsCoeff_apply_conj`](../../Character/MultiplicityOrbitalIntegral.lean/28-New.Orbital.integral_mul_dsCoeff_apply_conj.md#frag-db392e65) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`New.Orbital.inner_virtualChar_formalDegree_smul_integral`](../../Character/MultiplicityOrbitalIntegral.lean/29-New.Orbital.inner_virtualChar_formalDegree_smul_integral.md#frag-861e103e) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`New.Orbital.exists_classFun_orbital_integral`](../../Character/MultiplicityOrbitalIntegral.lean/32-New.Orbital.exists_classFun_orbital_integral.md#frag-8d8645e6) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`New.Orbital.exists_laurent_orbital_integral`](../../Character/MultiplicityOrbitalIntegral.lean/33-New.Orbital.exists_laurent_orbital_integral.md#frag-8f66faf5) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`orbital_eq_char_sub_offOrbitIntegral`](../../Character/OpenOrbitIntegral.lean/15-orbital_eq_char_sub_offOrbitIntegral.md#frag-ee8f38ac) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`apply_comp_perm_of_conj_invariant`](../../Character/WeylCharacterFormula.lean/21-apply_comp_perm_of_conj_invariant.md#frag-3c6a81df) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`kTypeChar_diagTorusK_eq_trace_schur`](../../Character/WeylCharacterFormula.lean/32-kTypeChar_diagTorusK_eq_trace_schur.md#frag-1cf213ca) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`exists_kTypeChar_diagTorusK_eq_trace_schur`](../../Character/WeylCharacterFormula.lean/35-exists_kTypeChar_diagTorusK_eq_trace_schur.md#frag-70bf4991) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`exists_kTypeChar_diagTorusK_eq_torusEval`](../../Character/WeylCharacterFormula.lean/36-exists_kTypeChar_diagTorusK_eq_torusEval.md#frag-6e1a2adf) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`torusEval_rootProd_mul_kTypeChar_eq_alternant`](../../Character/WeylCharacterFormula.lean/37-torusEval_rootProd_mul_kTypeChar_eq_alternant.md#frag-1f0ca108) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`weyl_character_kTypeChar`](../../Character/WeylCharacterFormula.lean/38-weyl_character_kTypeChar.md#frag-bc345908) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`weyl_denominator`](../../Character/WeylCharacterFormula.lean/39-weyl_denominator.md#frag-2a05ecbd) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`exists_conj_diagTorusK`](../../Character/WeylCharacterFormula.lean/40-exists_conj_diagTorusK.md#frag-dd2a6fce) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`New.weyl_dimension_formula`](../../Character/WeylCharacterFormula.lean/42-New.weyl_dimension_formula.md#frag-d84c5278) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`New.integral_circle_weightMinors_div`](../../FlenstedJensen/PsiKTypes.lean/14-New.integral_circle_weightMinors_div.md#frag-efc762a9) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`New.eventually_integral_conj_weightMinors_mul_dsCoeff`](../../FlenstedJensen/PsiKTypes.lean/17-New.eventually_integral_conj_weightMinors_mul_dsCoeff.md#frag-78ea3ce5) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`IsHolOfWeight.integral_mul_conj_weightMinors`](../HighestVectorExtension.lean/30-IsHolOfWeight.integral_mul_conj_weightMinors.md#frag-d1aad90a) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 <!-- /frag:links -->
 
 <a id="frag-c7ca2758"></a>
 ## 1 · `diagTorusK` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=36c7fd2fd8a2 noted=36c7fd2fd8a2 -->

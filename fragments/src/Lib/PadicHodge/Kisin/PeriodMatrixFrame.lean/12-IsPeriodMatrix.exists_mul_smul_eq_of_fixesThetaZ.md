@@ -48,8 +48,8 @@ content_hash: 44be091791c0
 - [`mul_smul_mul_smul_eq_smul_map_of_mul_eq`](08-mul_smul_mul_smul_eq_smul_map_of_mul_eq.md#frag-4df0b71e)
 
 **Used by:**
-- [`IsPeriodMatrix.exists_frame`](16-IsPeriodMatrix.exists_frame.md#frag-19e038cb)
 - [`IsPeriodMatrix.exists_eq_mul_smul_of_forall_smul_eq`](14-IsPeriodMatrix.exists_eq_mul_smul_of_forall_smul_eq.md#frag-41f02377)
+- [`IsPeriodMatrix.exists_frame`](16-IsPeriodMatrix.exists_frame.md#frag-19e038cb)
 <!-- /frag:links -->
 
 <a id="frag-85c801dc"></a>

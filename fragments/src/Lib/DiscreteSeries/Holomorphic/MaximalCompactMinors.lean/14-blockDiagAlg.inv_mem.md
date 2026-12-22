@@ -41,20 +41,20 @@ content_hash: 336e6bd903d9
 
 **Used by:**
 - [`fderiv_splittingIntegral_eq_zero`](../../FlenstedJensen/CasimirEigenfunction.lean/16-fderiv_splittingIntegral_eq_zero.md#frag-3b687a14) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`flenstedJensen_eq_integral_of_eq_mul_mul_conjTranspose`](../../FlenstedJensen/CasimirEigenfunction.lean/19-flenstedJensen_eq_integral_of_eq_mul_mul_conjTranspose.md#frag-c2e0fae5) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`mem_splittable_iff`](../../FlenstedJensen/CasimirEigenfunction.lean/21-mem_splittable_iff.md#frag-4016e1a5) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`eventually_exists_eq_corner_mul_mul_corner`](../ModelFunction.lean/16-eventually_exists_eq_corner_mul_mul_corner.md#frag-5fde0b5c) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
-- [`IsInCornerBlock.conj_sub_one`](../ModelFunction.lean/12-IsInCornerBlock.conj_sub_one.md#frag-62048dfe) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 - [`exists_borel_chart`](../HighestVectorExtension.lean/06-exists_borel_chart.md#frag-9f3fa9ba) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`IsInCornerBlock.conj_sub_one`](../ModelFunction.lean/12-IsInCornerBlock.conj_sub_one.md#frag-62048dfe) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
+- [`eventually_exists_eq_corner_mul_mul_corner`](../ModelFunction.lean/16-eventually_exists_eq_corner_mul_mul_corner.md#frag-5fde0b5c) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 - [`realPairWeil_polyVector`](../../../Weil/DualPair/WeilAction.lean/29-realPairWeil_polyVector.md#frag-a0e2d909) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`norm_trace_conj_coordProj_mul_sub_le`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/15-norm_trace_conj_coordProj_mul_sub_le.md#frag-ab0210bd) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`flenstedJensen_eq_integral_of_eq_mul_mul_conjTranspose`](../../FlenstedJensen/CasimirEigenfunction.lean/19-flenstedJensen_eq_integral_of_eq_mul_mul_conjTranspose.md#frag-c2e0fae5) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-5eecdf5c"></a>
 ## 1 · `blockDiagAlg.inv_mem` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=35f12de9db78 noted=35f12de9db78 -->

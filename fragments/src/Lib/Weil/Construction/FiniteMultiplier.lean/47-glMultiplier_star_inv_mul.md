@@ -50,7 +50,7 @@ content_hash: c132b2fa56d6
 ## 1 · `glMultiplier_star_inv_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c87c69eddfc5 noted=c87c69eddfc5 -->

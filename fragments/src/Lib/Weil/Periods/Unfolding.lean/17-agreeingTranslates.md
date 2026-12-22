@@ -44,8 +44,8 @@ content_hash: 71b27c0d4bf5
 
 **Used by:**
 - [`tsum_agreeingTranslates`](20-tsum_agreeingTranslates.md#frag-0b6f6e07)
+- [`exists_equiv_agreeingTranslates`](22-exists_equiv_agreeingTranslates.md#frag-d00a96fe)
 - [`hasSum_unfoldStep`](23-hasSum_unfoldStep.md#frag-13e6949d)
-- [`exists_equiv_agreeingTranslates`](22-exists_equiv_agreeingTranslates.md#frag-7f7a88d5)
 - [`exists_tsum_enorm_unfoldStep_mul_le`](25-exists_tsum_enorm_unfoldStep_mul_le.md#frag-e87c7a4f)
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: 71b27c0d4bf5
 ## 1 · `agreeingTranslates` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f17ad7e69941 noted=f17ad7e69941 -->

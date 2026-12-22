@@ -50,7 +50,7 @@ content_hash: d8ff17de3bca
 ## 1 · `KummerChart.linearFrob_comp_subtype` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9ee1b1cc7559 noted=9ee1b1cc7559 -->

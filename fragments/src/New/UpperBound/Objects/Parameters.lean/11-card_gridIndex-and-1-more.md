@@ -45,25 +45,25 @@ content_hash: 788f3152fcc3
 - [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`card_gridIndex_add_card_gridIndex`](../../../Determinant/Chain/ChainNorms.lean/04-card_gridIndex_add_card_gridIndex.md#frag-0d7188a7) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`card_gridIndex_square`](../../../Determinant/AuxiliaryForms/Turns.lean/24-isRamified_squarePair-and-4-more.md#frag-1730dc04) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`exists_squareLaw_grid_hasAbsUpToNormPower`](../../../Determinant/AuxiliaryForms/Turns.lean/28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-2502717f) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`exists_equiv_diagonal_signs`](14-exists_equiv_diagonal_signs.md#frag-38f0e7a4)
-- [`card_gridIndex_le`](24-card_gridIndex_le.md#frag-3aa64cae)
-- [`negCount_gridSigns_add_lt`](../../../Determinant/Chain/ChainNorms.lean/03-negCount_gridSigns_add_lt.md#frag-3beb25f7) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`card_gridIndex_mod_two`](17-card_gridIndex_mod_two.md#frag-5250598c)
-- [`gridSpace_subdiag`](../../../Determinant/AuxiliaryForms/PathData.lean/20-gridSpace_subdiag.md#frag-58866cf6) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`modKernel_eq_columnLineKernel_mul`](../../../Determinant/AuxiliaryForms/DiagonalTurns.lean/17-modKernel_eq_columnLineKernel_mul.md#frag-61b20a75) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`rowLineKernel_mul_modKernel`](../../../Determinant/AuxiliaryForms/DiagonalTurns.lean/18-rowLineKernel_mul_modKernel.md#frag-64a0f22b) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`exists_isLiftWeight_isHCParam`](../../../Determinant/AuxiliaryForms/LastPath.lean/11-exists_isLiftWeight_isHCParam.md#frag-a8a707cf) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`two_mul_card_gridIndex_zero_lt`](../../../Determinant/Chain/TriangleLifts.lean/23-two_mul_card_gridIndex_zero_lt.md#frag-b035f60f) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`gridSpace_subdiag`](../../../Determinant/AuxiliaryForms/PathData.lean/20-gridSpace_subdiag.md#frag-58866cf6) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`card_gridIndex_square`](../../../Determinant/AuxiliaryForms/Turns.lean/24-isRamified_squarePair-and-4-more.md#frag-1730dc04) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`gridChar_mul_gridChar_eq_rankTwist`](../../../Determinant/AuxiliaryForms/Turns.lean/26-gridChar_mul_gridChar_eq_rankTwist.md#frag-d4638675) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`isParam_gridParam`](42-isParam_gridParam.md#frag-d8420130)
-- [`exists_squareLaw_triangleTransposedLift`](../../../Determinant/Chain/ChainNorms.lean/07-exists_squareLaw_triangleTransposedLift.md#frag-edf6e80e) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_squareLaw_grid_hasAbsUpToNormPower`](../../../Determinant/AuxiliaryForms/Turns.lean/28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-2502717f) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`negCount_gridSigns_add_lt`](../../../Determinant/Chain/ChainNorms.lean/03-negCount_gridSigns_add_lt.md#frag-3beb25f7) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`card_gridIndex_add_card_gridIndex`](../../../Determinant/Chain/ChainNorms.lean/04-card_gridIndex_add_card_gridIndex.md#frag-0d7188a7) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`card_gridIndex_le_quotientPair_negWeight`](../../../Determinant/Chain/ChainNorms.lean/05-card_gridIndex_le_quotientPair_negWeight.md#frag-ef23e517) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_squareLaw_triangleTransposedLift`](../../../Determinant/Chain/ChainNorms.lean/07-exists_squareLaw_triangleTransposedLift.md#frag-edf6e80e) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`two_mul_card_gridIndex_zero_lt`](../../../Determinant/Chain/TriangleLifts.lean/23-two_mul_card_gridIndex_zero_lt.md#frag-b035f60f) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`exists_equiv_diagonal_signs`](14-exists_equiv_diagonal_signs.md#frag-38f0e7a4)
+- [`card_gridIndex_mod_two`](17-card_gridIndex_mod_two.md#frag-5250598c)
+- [`card_gridIndex_le`](24-card_gridIndex_le.md#frag-3aa64cae)
 - [`instance : Nonempty (D.GridIndex z i j)`](25-instance-Nonempty-D.GridIndex-z-i-j.md#frag-fd177d30)
-- [`negCount_gridSigns`](12-negCount_gridSigns.md#frag-1f2a23fa)
+- [`isParam_gridParam`](42-isParam_gridParam.md#frag-d8420130)
 - [`negCount_gridSigns_add`](../../../Determinant/Chain/ChainNorms.lean/02-negCount_gridSigns_add.md#frag-f2b1ed00) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`negCount_gridSigns`](12-negCount_gridSigns.md#frag-1f2a23fa)
 <!-- /frag:links -->
 
 <a id="frag-0956a170"></a>

@@ -41,10 +41,10 @@ content_hash: 589f2e121c65
 - [`offWeight`, `halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-07dedb3b) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`diagramWeight_le_rowMainLength_add_rowSlack`](11-diagramWeight_le_rowMainLength_add_rowSlack.md#frag-19e14bbc)
+- [`rowMainLength_add_rowSlack_le`](../ArchimedeanSize.lean/07-rowMainLength_add_rowSlack_le.md#frag-be715717) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`sum_range_jetSize_add_eq`](../ArchimedeanSize.lean/11-sum_range_jetSize_add_eq.md#frag-f632853b) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 - [`sum_rowSizeSum_le`](../ArchimedeanSize.lean/12-sum_rowSizeSum_le.md#frag-24c385de) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`rowMainLength_add_rowSlack_le`](../ArchimedeanSize.lean/07-rowMainLength_add_rowSlack_le.md#frag-8bd36f0d) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`sum_range_jetSize_add_eq`](../ArchimedeanSize.lean/11-sum_range_jetSize_add_eq.md#frag-a0a455aa) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`diagramWeight_le_rowMainLength_add_rowSlack`](11-diagramWeight_le_rowMainLength_add_rowSlack.md#frag-733b85d7)
 <!-- /frag:links -->
 
 <a id="frag-c8ae236c"></a>

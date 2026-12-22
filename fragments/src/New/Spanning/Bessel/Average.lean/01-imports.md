@@ -37,15 +37,15 @@ content_hash: 060076dee163
 
 **Depends on:**
 - [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/README.md)
+- [`src/Lib/Weil/Periods/Grading.lean`](../../../../Lib/Weil/Periods/Grading.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-6bb4a57d"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9482bdbf39ac noted=9482bdbf39ac -->
@@ -57,10 +57,7 @@ import Lib.Weil.Periods.Grading
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-c997ffbf"></a>

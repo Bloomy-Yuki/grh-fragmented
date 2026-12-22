@@ -44,17 +44,17 @@ content_hash: a3c65e8e17ec
 - [`finAdeleIncl_adeleNorm_eq_mul_star`](02-finAdeleIncl_adeleNorm_eq_mul_star.md#frag-999524de)
 
 **Used by:**
-- [`prod_Φ_pos_of_principalIdele_mul_norm_eq_one`](15-prod_-_pos_of_principalIdele_mul_norm_eq_one.md#frag-02972cae)
 - [`exists_eq_principalIdele_mul_mul_star_of_star_eq`](13-exists_eq_principalIdele_mul_mul_star_of_star_eq.md#frag-0ff3f04b)
-- [`exists_quadraticIdeleChar_eq_neg_one`](18-exists_quadraticIdeleChar_eq_neg_one.md#frag-8a9ae701)
 - [`exists_sign_principalIdele_mul_norm_eq_one`](14-exists_sign_principalIdele_mul_norm_eq_one.md#frag-dba67f7a)
+- [`prod_Φ_pos_of_principalIdele_mul_norm_eq_one`](15-prod_-_pos_of_principalIdele_mul_norm_eq_one.md#frag-02972cae)
+- [`exists_quadraticIdeleChar_eq_neg_one`](18-exists_quadraticIdeleChar_eq_neg_one.md#frag-8a9ae701)
 <!-- /frag:links -->
 
 <a id="frag-a7ff35a6"></a>
 ## 1 · `map_finAdeleIncl_principalIdele_mul_adeleNorm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f85998a5b53d noted=f85998a5b53d -->

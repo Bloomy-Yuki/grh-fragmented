@@ -37,7 +37,7 @@
 | 25 | [`ReadsAt.mem_Ô_iff`](25-ReadsAt.mem_O-_iff.md) | lemma | 592–604 | — | — | ⬜ | *not described yet* |
 | 26 | [`ReadsAt.homSlice_localDatum`](26-ReadsAt.homSlice_localDatum.md) | lemma | 607–686 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LineTerms.lean](../../../SiegelWeil/Tower/LineTerms.lean/README.md) · [ThetaIntegrals.lean](../../DualPair/ThetaIntegrals.lean/README.md) · [FockSections.lean](../FockSections.lean/README.md) · [TameGaussSum.lean](../../TameGaussSum.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/Tower/LineTerms.lean`](../../../SiegelWeil/Tower/LineTerms.lean/README.md) · [`src/Lib/Weil/DualPair/ThetaIntegrals.lean`](../../DualPair/ThetaIntegrals.lean/README.md) · [`src/Lib/Weil/MixedModel/FockSections.lean`](../FockSections.lean/README.md) · [`src/Lib/Weil/TameGaussSum.lean`](../../TameGaussSum.lean/README.md)
 
-**Used by files:** [LineGaussSums.lean](../../../SiegelWeil/Tower/LineGaussSums.lean/README.md) · [RealConeIntegral.lean](../../../SiegelWeil/Tower/RealConeIntegral.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/Tower/LineGaussSums.lean`](../../../SiegelWeil/Tower/LineGaussSums.lean/README.md) · [`src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`](../../../SiegelWeil/Tower/RealConeIntegral.lean/README.md)
 <!-- /frag:index -->

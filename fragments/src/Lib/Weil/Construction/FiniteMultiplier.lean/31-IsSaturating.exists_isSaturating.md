@@ -44,16 +44,16 @@ content_hash: 3cb98fd20bb9
 
 **Used by:**
 - [`saturatingElem`](32-saturatingElem.md#frag-6c2104cf)
-- [`latticeMeasure_inter_eq_glMultiplier`](50-latticeMeasure_inter_eq_glMultiplier.md#frag-8b94a3c4)
 - [`glMultiplier_mul_of_mem`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-d90ec73e)
 - [`glMultiplier_mul_of_map_evalAt_eq_one`](44-glMultiplier_mul_of_map_evalAt_eq_one.md#frag-db68d88c)
+- [`latticeMeasure_inter_eq_glMultiplier`](50-latticeMeasure_inter_eq_glMultiplier.md#frag-8b94a3c4)
 <!-- /frag:links -->
 
 <a id="frag-d87f4cdf"></a>
 ## 1 · `IsSaturating.exists_isSaturating` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eeefa24397fc noted=eeefa24397fc -->

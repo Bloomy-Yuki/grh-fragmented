@@ -18,7 +18,7 @@
 | 6 | [`index_ker_abelianLift_comp_artinMap`](06-index_ker_abelianLift_comp_artinMap.md) | lemma | 170–182 | — | — | ⬜ | *not described yet* |
 | 7 | [`abelianLift_artinMap_eq_one_iff`](07-abelianLift_artinMap_eq_one_iff.md) | lemma | 185–252 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ArtinReciprocity.lean](../ArtinReciprocity.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Global/ArtinReciprocity.lean`](../ArtinReciprocity.lean/README.md)
 
-**Used by files:** [CMSplittingCharacters.lean](../CMSplittingCharacters.lean/README.md) · [Chebotarev.lean](../Chebotarev.lean/README.md) · [ExistenceTheorem.lean](../ExistenceTheorem.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/Global/CMSplittingCharacters.lean`](../CMSplittingCharacters.lean/README.md) · [`src/Lib/ClassField/Global/Chebotarev.lean`](../Chebotarev.lean/README.md) · [`src/Lib/ClassField/Global/ExistenceTheorem.lean`](../ExistenceTheorem.lean/README.md)
 <!-- /frag:index -->

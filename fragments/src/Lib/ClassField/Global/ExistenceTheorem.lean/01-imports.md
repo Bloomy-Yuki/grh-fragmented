@@ -35,16 +35,15 @@ content_hash: c37dcc567d83
 <!-- frag:links -->
 **Source:** [`src/Lib/ClassField/Global/ExistenceTheorem.lean` L2–44](../../../../../../src/Lib/ClassField/Global/ExistenceTheorem.lean#L2-L44) · **File overview:** [ExistenceTheorem.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/ClassField/Global/NormTheorems.lean`](../NormTheorems.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-f2a79e91"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=de1bc04b7080 noted=de1bc04b7080 -->
@@ -55,10 +54,7 @@ import Lib.ClassField.Global.NormTheorems
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-e8a3ec08"></a>

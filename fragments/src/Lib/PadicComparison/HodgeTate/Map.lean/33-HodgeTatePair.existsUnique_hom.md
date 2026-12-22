@@ -50,7 +50,7 @@ content_hash: bb5feec0922b
 ## 1 · `HodgeTatePair.existsUnique_hom` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=211fbc8d81a4 noted=211fbc8d81a4 -->

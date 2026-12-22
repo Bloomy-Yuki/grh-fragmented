@@ -42,22 +42,22 @@ content_hash: b09b85838380
 - [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`weightX_succ`](12-weightX_succ.md#frag-074bcdba)
-- [`weightY_eq_weightX_add`](27-twiceBlockEntry_n_sub_one-and-4-more.md#frag-30e892fa)
 - [`two_mul_weightX`](10-two_mul_weightX.md#frag-4018f585)
-- [`weightX_eq`](19-weightX_eq.md#frag-569b8202)
+- [`liftDiagram`](11-liftDiagram.md#frag-f88fc49a)
+- [`weightX_succ`](12-weightX_succ.md#frag-46ac3191)
 - [`liftDiagram_zero`](13-liftDiagram_zero-and-4-more.md#frag-685f8175)
+- [`weightX_eq`](19-weightX_eq.md#frag-569b8202)
 - [`lastEntry_eq`](20-lastEntry_eq.md#frag-6e17a86c)
+- [`weightY_eq_weightX_add`](27-twiceBlockEntry_n_sub_one-and-4-more.md#frag-30e892fa)
 - [`branchExponent`](32-branchExponent.md#frag-8fb74b0f)
 - [`branchExponent_eq_sum_columns`](36-branchExponent_eq_sum_columns.md#frag-bed07dd0)
-- [`liftDiagram`](11-liftDiagram.md#frag-f88fc49a)
 <!-- /frag:links -->
 
 <a id="frag-6673a386"></a>
 ## 1 · `weightX` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=99b164353ec2 noted=99b164353ec2 -->

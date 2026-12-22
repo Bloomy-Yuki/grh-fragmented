@@ -51,11 +51,11 @@ content_hash: 017d78f642d2
 - [`isConjApart_chosenPlace`](../../../UpperBound/Objects/LiftChains.lean/27-isConjApart_chosenPlace.md#frag-1e00254d) · `src/New/UpperBound/Objects/LiftChains.lean`
 
 **Used by:**
-- [`absNorm_piM`](../../../UpperBound/Seesaw/LevelIdeles.lean/02-absNorm_piM.md#frag-07d60796) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
-- [`piM_mul_normQ_mem_ideal`](../../../UpperBound/Seesaw/GoodDatum.lean/13-piM_mul_normQ_mem_ideal.md#frag-0b8ceafc) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 - [`ideal_untwistedModulus_eq_span`](06-ideal_untwistedModulus_eq_span.md#frag-4cf6815a)
-- [`valued_twistIdele`](../../../UpperBound/Seesaw/UnfoldingStages.lean/33-valued_twistIdele.md#frag-bca9ca75) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`normQ_mul_M_pow_mem_modulus`](../FirstFactors.lean/03-normQ_mul_M_pow_mem_modulus.md#frag-bcb682d8) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`piM_mul_normQ_mem_ideal`](../../../UpperBound/Seesaw/GoodDatum.lean/13-piM_mul_normQ_mem_ideal.md#frag-0b8ceafc) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`absNorm_piM`](../../../UpperBound/Seesaw/LevelIdeles.lean/02-absNorm_piM.md#frag-07d60796) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
+- [`valued_twistIdele`](../../../UpperBound/Seesaw/UnfoldingStages.lean/33-valued_twistIdele.md#frag-bca9ca75) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-af848270"></a>

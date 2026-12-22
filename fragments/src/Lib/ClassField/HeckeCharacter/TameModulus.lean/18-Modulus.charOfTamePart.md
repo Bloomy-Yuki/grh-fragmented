@@ -44,29 +44,29 @@ content_hash: 02a2ffd1881f
 - [`algebraMap_ResField_eq_zero`](../../../Adelic/Adeles/Basic.lean/41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-2333189b) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`sum_heckePolyCoeff_smul_modDatum_eq_modDatum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/09-sum_heckePolyCoeff_smul_modDatum_eq_modDatum.md#frag-0a0bed2c) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
-- [`isTameFor_twistedChiMPow`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/33-isTameFor_twistedChiMPow.md#frag-13fcf867) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
-- [`detPeriod_eq_stdClassSum_sum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/07-detPeriod_eq_stdClassSum_sum.md#frag-1436c3ff) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
-- [`liftFn_charOfTamePart_det_eq_residueDatum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/04-liftFn_charOfTamePart_det_eq_residueDatum.md#frag-1d5dd1f9) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
-- [`kernelClassSum`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/15-kernelClassSum.md#frag-211fbfc6) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
-- [`CriticalPair.isTameFor_mul_and_lValueProd_eq`](../../../../New/Determinant/Chain/Moduli.lean/24-CriticalPair.isTameFor_mul_and_lValueProd_eq.md#frag-29f72ba2) · `src/New/Determinant/Chain/Moduli.lean`
-- [`normalizedDescent_productForm`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/09-normalizedDescent_productForm.md#frag-2bf6a369) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`Exchange.IsTameFor`](19-Exchange.IsTameFor.md#frag-30469a25)
-- [`detPeriod_insert`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/10-detPeriod_insert.md#frag-35fdc629) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
-- [`exists_areMatched_modDatum_eq`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/26-exists_areMatched_modDatum_eq.md#frag-5d00db04) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`CriticalPair.isTameFor_mul_inv`, `CriticalPair.isTameFor_mul`](../../../../New/Determinant/Chain/Moduli.lean/22-CriticalPair.isTameFor_mul-and-1-more.md#frag-784cb6bc) · `src/New/Determinant/Chain/Moduli.lean`
-- [`isTameFor_of_hasWeight`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/32-isTameFor_of_hasWeight.md#frag-9cc94010) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
-- [`prod_twist_det_eq_inv_mul_charOfTamePart`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/08-prod_twist_det_eq_inv_mul_charOfTamePart.md#frag-9f6c1015) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`CriticalPair.isTameFor_inv_mul_pow`](../../../../New/Determinant/Chain/Moduli.lean/25-CriticalPair.isTameFor_inv_mul_pow.md#frag-c26d790e) · `src/New/Determinant/Chain/Moduli.lean`
 - [`AutChar.HasWeight.apply_det_eq_charOfTamePart`](20-AutChar.HasWeight.apply_det_eq_charOfTamePart.md#frag-d41fc52b)
+- [`CriticalPair.isTameFor_mul`, `CriticalPair.isTameFor_mul_inv`](../../../../New/Determinant/Chain/Moduli.lean/22-CriticalPair.isTameFor_mul-and-1-more.md#frag-84d66c52) · `src/New/Determinant/Chain/Moduli.lean`
+- [`CriticalPair.isTameFor_mul_and_lValueProd_eq`](../../../../New/Determinant/Chain/Moduli.lean/24-CriticalPair.isTameFor_mul_and_lValueProd_eq.md#frag-29f72ba2) · `src/New/Determinant/Chain/Moduli.lean`
+- [`CriticalPair.isTameFor_inv_mul_pow`](../../../../New/Determinant/Chain/Moduli.lean/25-CriticalPair.isTameFor_inv_mul_pow.md#frag-c26d790e) · `src/New/Determinant/Chain/Moduli.lean`
+- [`exists_areMatched_modDatum_eq`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/26-exists_areMatched_modDatum_eq.md#frag-5d00db04) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`isTameFor_of_hasWeight`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/32-isTameFor_of_hasWeight.md#frag-9cc94010) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`isTameFor_twistedChiMPow`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/33-isTameFor_twistedChiMPow.md#frag-13fcf867) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`prod_twist_det_eq_inv_mul_charOfTamePart`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/08-prod_twist_det_eq_inv_mul_charOfTamePart.md#frag-c4d55940) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`normalizedDescent_productForm`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/09-normalizedDescent_productForm.md#frag-2bf6a369) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`kernelClassSum`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/15-kernelClassSum.md#frag-211fbfc6) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`detPeriod`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/02-detKernel-and-1-more.md#frag-dcdc2e09) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
+- [`liftFn_charOfTamePart_det_eq_residueDatum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/04-liftFn_charOfTamePart_det_eq_residueDatum.md#frag-1d5dd1f9) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
+- [`detPeriod_eq_stdClassSum_sum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/07-detPeriod_eq_stdClassSum_sum.md#frag-1436c3ff) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
+- [`sum_heckePolyCoeff_smul_modDatum_eq_modDatum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/09-sum_heckePolyCoeff_smul_modDatum_eq_modDatum.md#frag-0a0bed2c) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
+- [`detPeriod_insert`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/10-detPeriod_insert.md#frag-35fdc629) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 <!-- /frag:links -->
 
 <a id="frag-9ef1e76d"></a>
 ## 1 · `Modulus.charOfTamePart` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1f54b5ba5aee noted=1f54b5ba5aee -->

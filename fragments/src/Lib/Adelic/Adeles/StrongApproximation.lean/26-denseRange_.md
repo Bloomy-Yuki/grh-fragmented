@@ -41,9 +41,9 @@ content_hash: b0dd3746b89b
 
 **Used by:**
 - [`exists_maximalRealSubfield_sign_eq`](../../../ClassField/Global/CMSplittingCharacters.lean/09-exists_maximalRealSubfield_sign_eq.md#frag-68ec9c88) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
-- [`norm_dataInner_self_le`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/22-norm_dataInner_self_le.md#frag-cb2a1f22) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`ne_one`](../../../ClassField/HeckeL/ContinuationAtOne.lean/11-ne_one.md#frag-cf6ef932) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
 - [`denseRange_toRealVectors`](../../../Shimura/Uniformisation/AdelicFrames.lean/23-map_cmEmbedding_mulVec_apply-and-1-more.md#frag-e214fcf4) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`norm_dataInner_self_le`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/22-norm_dataInner_self_le.md#frag-cb2a1f22) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`denseRange_conjColumnsAtInfinity`](../../../../New/Spanning/RemainingTerms/ColumnLattice.lean/04-denseRange_conjColumnsAtInfinity.md#frag-f55a493c) · `src/New/Spanning/RemainingTerms/ColumnLattice.lean`
 <!-- /frag:links -->
 

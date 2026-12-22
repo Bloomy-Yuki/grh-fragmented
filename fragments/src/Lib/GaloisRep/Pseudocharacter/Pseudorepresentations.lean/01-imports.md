@@ -35,16 +35,16 @@ content_hash: e8e8d1594f9e
 <!-- frag:links -->
 **Source:** [`src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean` L2–63](../../../../../../src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean#L2-L63) · **File overview:** [Pseudorepresentations.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`](../SemisimpleRepresentations.lean/README.md)
+- [`src/Lib/General/NumberTheory/PadicLimitsValuation.lean`](../../../General/NumberTheory/PadicLimitsValuation.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-b5f50b8d"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d30112cf99da noted=d30112cf99da -->
@@ -56,10 +56,7 @@ import Lib.General.NumberTheory.PadicLimitsValuation
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-017a09de"></a>

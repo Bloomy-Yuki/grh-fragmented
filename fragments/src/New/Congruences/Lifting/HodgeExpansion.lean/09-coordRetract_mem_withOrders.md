@@ -46,15 +46,15 @@ content_hash: 3116d80c70bb
 
 **Used by:**
 - [`exists_lift_of_mem_liftIdeal`](../CupProductBound.lean/30-exists_lift_of_mem_liftIdeal.md#frag-4787c0a5) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`depthOperator_mem_withOrders`](../SidePoints.lean/30-depthOperator_apply-and-1-more.md#frag-a2498f9f) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`exists_sum_smul_mem_locKisinPart_sup`](30-exists_sum_smul_mem_locKisinPart_sup.md#frag-c2614a6e)
+- [`depthOperator_mem_withOrders`](../SidePoints.lean/30-depthOperator_apply-and-1-more.md#frag-a2498f9f) · `src/New/Congruences/Lifting/SidePoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-776a19d0"></a>
 ## 1 · `coordRetract_mem_withOrders` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=70c87f271bcb noted=70c87f271bcb -->

@@ -44,33 +44,33 @@ content_hash: 18344f55b51b
 
 **Used by:**
 - [`linSubst_variableMinor`](../../../SiegelWeil/Reproduction.lean/02-linSubst_variableMinor.md#frag-041735eb) · `src/Lib/SiegelWeil/Reproduction.lean`
-- [`polyMatrixCoeff_paddedMinorProd_ne_zero_and_bounded`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/05-polyMatrixCoeff_paddedMinorProd_ne_zero_and_bounded.md#frag-0ccceef4) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`pairWeil_integrated`](32-pairWeil_integrated.md#frag-2c62897f)
-- [`exists_slice_eq_smul_realPairWeil`](../../../../New/Determinant/Exchange/ConeImage.lean/15-exists_slice_eq_smul_realPairWeil.md#frag-379b40bc) · `src/New/Determinant/Exchange/ConeImage.lean`
-- [`exists_integrable_fockMoment_coneIntegrand_le`](../../../SiegelWeil/Tower/RealConeIntegral.lean/09-exists_integrable_fockMoment_coneIntegrand_le.md#frag-445aa353) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
-- [`_root_.New.norm_realPairWeil_le`](../ThetaLiftConvergence.lean/06-_root_.New.norm_realPairWeil_le.md#frag-472e8254) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
-- [`polyMatrixCoeff_paddedMinorProd`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/09-polyMatrixCoeff_paddedMinorProd.md#frag-48d94ccc) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`exists_isSchwartzVector_exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/17-exists_isSchwartzVector_exchangeSection.md#frag-53ce74ec) · `src/New/Determinant/Exchange/RealVectors.lean`
-- [`pairWeil_integrated_right`](34-pairWeil_integrated_right.md#frag-6435aa08)
-- [`prod_mem_holomorphicData`](../HolomorphicData.lean/03-prod_mem_holomorphicData.md#frag-64ea4518) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
-- [`realPairWeil`](18-realPairWeil.md#frag-68263323)
-- [`fockMoment_coneIntegrand`](../../../SiegelWeil/Tower/RealConeIntegral.lean/08-fockMoment_coneIntegrand.md#frag-6e0d396b) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
-- [`norm_pairHomInf_le_mul`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/06-norm_pairHomInf_le_mul.md#frag-84c17944) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`polyMatrixCoeff_eq_holMinorsPi_mul_conj`](../../../SiegelWeil/Reproduction.lean/04-polyMatrixCoeff_eq_holMinorsPi_mul_conj.md#frag-8a0bdd3d) · `src/Lib/SiegelWeil/Reproduction.lean`
-- [`exists_norm_modKernel_sub_fockInner_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/12-exists_norm_modKernel_sub_fockInner_le.md#frag-929f4556) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`isEdge_of_isJointHarmonic`](../../Lift.lean/24-isEdge_of_isJointHarmonic.md#frag-9686c618) · `src/Lib/Weil/Lift.lean`
 - [`principalMinor_pairHomInf_neg`](../../../SiegelWeil/Reproduction.lean/03-principalMinor_pairHomInf_neg.md#frag-9e9ca5e9) · `src/Lib/SiegelWeil/Reproduction.lean`
-- [`realPairWeil_polyVector`](29-realPairWeil_polyVector.md#frag-a0e2d909)
-- [`isSchwartzVector_realPairWeil`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/14-isSchwartzVector_realPairWeil.md#frag-b1d26d17) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`fockInner_realPairWeil_variableMinor_pow_eq_self`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/10-fockInner_realPairWeil_variableMinor_pow_eq_self.md#frag-d7321fcc) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`polyMatrixCoeff_eq_holMinorsPi_mul_conj`](../../../SiegelWeil/Reproduction.lean/04-polyMatrixCoeff_eq_holMinorsPi_mul_conj.md#frag-8a0bdd3d) · `src/Lib/SiegelWeil/Reproduction.lean`
 - [`realConv_holMinorsPi_eq_zero_of_lift_eq_zero`](../../../SiegelWeil/Reproduction.lean/08-realConv_holMinorsPi_eq_zero_of_lift_eq_zero.md#frag-db9a637a) · `src/Lib/SiegelWeil/Reproduction.lean`
+- [`fockMoment_coneIntegrand`](../../../SiegelWeil/Tower/RealConeIntegral.lean/08-fockMoment_coneIntegrand.md#frag-6e0d396b) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
+- [`exists_integrable_fockMoment_coneIntegrand_le`](../../../SiegelWeil/Tower/RealConeIntegral.lean/09-exists_integrable_fockMoment_coneIntegrand_le.md#frag-445aa353) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
+- [`prod_mem_holomorphicData`](../HolomorphicData.lean/03-prod_mem_holomorphicData.md#frag-64ea4518) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
+- [`_root_.New.norm_realPairWeil_le`](../ThetaLiftConvergence.lean/06-_root_.New.norm_realPairWeil_le.md#frag-472e8254) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`realPairWeil`](18-realPairWeil.md#frag-68263323)
+- [`realPairWeil_polyVector`](29-realPairWeil_polyVector.md#frag-a0e2d909)
+- [`pairWeil_integrated`](32-pairWeil_integrated.md#frag-2c62897f)
+- [`pairWeil_integrated_right`](34-pairWeil_integrated_right.md#frag-6435aa08)
+- [`isEdge_of_isJointHarmonic`](../../Lift.lean/24-isEdge_of_isJointHarmonic.md#frag-9686c618) · `src/Lib/Weil/Lift.lean`
+- [`exists_slice_eq_smul_realPairWeil`](../../../../New/Determinant/Exchange/ConeImage.lean/15-exists_slice_eq_smul_realPairWeil.md#frag-379b40bc) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`exists_isSchwartzVector_exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/17-exists_isSchwartzVector_exchangeSection.md#frag-53ce74ec) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`isSchwartzVector_realPairWeil`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/14-isSchwartzVector_realPairWeil.md#frag-b1d26d17) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`polyMatrixCoeff_paddedMinorProd_ne_zero_and_bounded`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/05-polyMatrixCoeff_paddedMinorProd_ne_zero_and_bounded.md#frag-0ccceef4) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`polyMatrixCoeff_paddedMinorProd`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/09-polyMatrixCoeff_paddedMinorProd.md#frag-48d94ccc) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`norm_pairHomInf_le_mul`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/06-norm_pairHomInf_le_mul.md#frag-84c17944) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`exists_norm_modKernel_sub_fockInner_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/12-exists_norm_modKernel_sub_fockInner_le.md#frag-929f4556) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`fockInner_realPairWeil_variableMinor_pow_eq_self`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/10-fockInner_realPairWeil_variableMinor_pow_eq_self.md#frag-d7321fcc) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-a1f8e9e6"></a>
 ## 1 · `pairHomInf` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=812c29074200 noted=812c29074200 -->

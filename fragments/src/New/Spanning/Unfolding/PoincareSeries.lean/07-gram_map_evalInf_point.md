@@ -53,7 +53,7 @@ content_hash: 5be3f3406aee
 ## 1 · `gram_map_evalInf_point` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0b1cd132d062 noted=0b1cd132d062 -->

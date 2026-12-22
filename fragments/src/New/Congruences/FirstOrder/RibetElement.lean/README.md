@@ -21,7 +21,7 @@
 | 9 | [`exists_length_le_loss_add_crystallineSelmerLength`](09-exists_length_le_loss_add_crystallineSelmerLength.md) | lemma | 211–279 | — | — | ⬜ | *not described yet* |
 | 10 | [`ribet_columns`](10-ribet_columns.md) | lemma | 282–436 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [RibetLemma.lean](../RibetLemma.lean/README.md) · [TraceRelations.lean](../TraceRelations.lean/README.md)
+**Uses files:** [`src/New/Congruences/FirstOrder/RibetLemma.lean`](../RibetLemma.lean/README.md) · [`src/New/Congruences/FirstOrder/TraceRelations.lean`](../TraceRelations.lean/README.md)
 
-**Used by files:** [DenominatorBound.lean](../DenominatorBound.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/DenominatorBound.lean`](../DenominatorBound.lean/README.md)
 <!-- /frag:index -->

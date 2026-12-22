@@ -52,7 +52,7 @@ content_hash: 9623cf77deda
 ## 1 · `hasMellin_thetaSeries_char` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7160b1a2e624 noted=7160b1a2e624 -->

@@ -46,11 +46,11 @@ content_hash: 5c07262b751b
 - [`rank_add_finrank_isotropicPerp`](31-rank_add_finrank_isotropicPerp.md#frag-0fc998df)
 
 **Used by:**
-- [`finrank_linkedX₀_add_finrank_inf_le`](../TermStructure.lean/23-finrank_linkedX0_add_finrank_inf_le.md#frag-2c45fa36) · `src/New/Spanning/Unfolding/TermStructure.lean`
-- [`bijective_domRestrict_link`](34-bijective_domRestrict_link.md#frag-319f8952)
-- [`exists_lifts_linkDiscSq_le`](../../RemainingTerms/LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`linkCorank_eq_zero_iff`](../../RemainingTerms/Gain.lean/03-linkCorank_eq_zero_iff.md#frag-d2065c56) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`nonempty_linkSplitting`](../../RemainingTerms/Cut.lean/17-nonempty_linkSplitting.md#frag-ee14c3e6) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`linkCorank_eq_zero_iff`](../../RemainingTerms/Gain.lean/03-linkCorank_eq_zero_iff.md#frag-d2065c56) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`exists_lifts_linkDiscSq_le`](../../RemainingTerms/LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`bijective_domRestrict_link`](34-bijective_domRestrict_link.md#frag-319f8952)
+- [`finrank_linkedX₀_add_finrank_inf_le`](../TermStructure.lean/23-finrank_linkedX0_add_finrank_inf_le.md#frag-2c45fa36) · `src/New/Spanning/Unfolding/TermStructure.lean`
 <!-- /frag:links -->
 
 <a id="frag-77baf999"></a>

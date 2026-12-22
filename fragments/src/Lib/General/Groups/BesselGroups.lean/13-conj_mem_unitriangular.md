@@ -41,12 +41,12 @@ content_hash: 6fbd21b13028
 - [`parabolic`](08-BesselIndex.level-and-6-more.md#frag-78670901)
 
 **Used by:**
-- [`existsUnique_inv_mul_mem_proIwahori`](../../../LocalGL/Iwahori/HeckeDegrees.lean/07-existsUnique_inv_mul_mem_proIwahori.md#frag-5e366c27) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`adelicToInf_mem_besselU`](../../../../New/Spanning/Unfolding/BesselFormula.lean/08-coe_realCoordsHomeomorph-and-2-more.md#frag-5e9140a6) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`toLatticeBasis_mem_besselU`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/04-toLatticeBasis_mem_besselU.md#frag-6348f023) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`conj_mem_unipotentBelow`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/23-conj_mem_unipotentBelow.md#frag-724dd6a5) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`besselS_le_normalizer_besselU`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/48-besselS_le_normalizer_besselU.md#frag-bfd9573c) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`existsUnique_inv_mul_mem_proIwahori`](../../../LocalGL/Iwahori/HeckeDegrees.lean/07-existsUnique_inv_mul_mem_proIwahori.md#frag-5e366c27) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`Gauge.isPairingKernel_frameCorrelation`](../../../../New/Spanning/Frames/Densities.lean/16-Gauge.isPairingKernel_frameCorrelation.md#frag-f08aa4dc) · `src/New/Spanning/Frames/Densities.lean`
+- [`adelicToInf_mem_besselU`](../../../../New/Spanning/Unfolding/BesselFormula.lean/08-coe_realCoordsHomeomorph-and-2-more.md#frag-5e9140a6) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`toLatticeBasis_mem_besselU`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/04-toLatticeBasis_mem_besselU.md#frag-6348f023) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`besselFn_adelicToInf_mul_eq_prod_wave_smul`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/16-besselFn_adelicToInf_mul_eq_prod_wave_smul.md#frag-f42a0b23) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 <!-- /frag:links -->
 

@@ -42,16 +42,16 @@ content_hash: 4affdf146223
 - [`map_homogeneousSubmodule_eq_formSpan`](../NormalGeneration.lean/07-map_homogeneousSubmodule_eq_formSpan.md#frag-d3ea8b85) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 
 **Used by:**
-- [`isCutOutAt_reduction`](17-isCutOutAt_reduction.md#frag-7b5c1387)
 - [`isSmallForm_iff_forall_eval_map_eq_zero`](15-isSmallForm_iff_forall_eval_map_eq_zero.md#frag-a5549e24)
 - [`isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero`](16-isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero.md#frag-d39a085f)
+- [`isCutOutAt_reduction`](17-isCutOutAt_reduction.md#frag-7b5c1387)
 <!-- /frag:links -->
 
 <a id="frag-2c57165f"></a>
 ## 1 · `range_aeval_thetaCoord_eq_normBall` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a3c7594a78d2 noted=a3c7594a78d2 -->

@@ -41,15 +41,15 @@ content_hash: 8a9eae246610
 - [`pos_of_mem_spectrum_add_star`](27-pos_of_mem_spectrum_add_star.md#frag-54cdd174)
 
 **Used by:**
-- [`flenstedJensen_reducedExp`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/10-flenstedJensen_reducedExp.md#frag-54d8c354) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
 - [`exists_norm_dsCoeff_div_cexp_sub_le`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/16-exists_norm_dsCoeff_div_cexp_sub_le.md#frag-bd480bb1) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`flenstedJensen_reducedExp`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/10-flenstedJensen_reducedExp.md#frag-54d8c354) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
 <!-- /frag:links -->
 
 <a id="frag-1afdaba9"></a>
 ## 1 · `isAccretive_of_norm_sub_one_lt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2fe7aaab43d4 noted=2fe7aaab43d4 -->

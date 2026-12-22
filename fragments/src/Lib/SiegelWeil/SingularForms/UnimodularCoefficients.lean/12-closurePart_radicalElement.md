@@ -46,8 +46,8 @@ content_hash: 8a3bf41c236f
 - [`star_idemAdele_conjClosure`, `idemAdele_conjClosure_mul_self`](05-mem_closureIntegers_iff-and-3-more.md#frag-72aaa5e5)
 
 **Used by:**
-- [`New.Exchange.IsAutFunction.apply_eq_apply_one`](../../Formula/StrongApproximation.lean/04-New.Exchange.IsAutFunction.apply_eq_apply_one.md#frag-0bee8a02) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
 - [`New.Exchange.exists_torus_mul_quasiReflection_fixes`](../../Formula/StrongApproximation.lean/02-New.Exchange.exists_torus_mul_quasiReflection_fixes.md#frag-7c85c5d0) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
+- [`New.Exchange.IsAutFunction.apply_eq_apply_one`](../../Formula/StrongApproximation.lean/04-New.Exchange.IsAutFunction.apply_eq_apply_one.md#frag-0bee8a02) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
 - [`exists_straightPoint`](35-exists_straightPoint.md#frag-88f1fc1e)
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 8a3bf41c236f
 ## 1 · `closurePart_radicalElement` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5b38a7ea7408 noted=5b38a7ea7408 -->

@@ -44,15 +44,15 @@ content_hash: ba397995985d
 - [`continuous_piKernel`](03-continuous_piKernel-and-2-more.md#frag-09a48ec0)
 
 **Used by:**
-- [`hasCompactSupport_and_enorm_integral_piKernel_le`](06-hasCompactSupport_and_enorm_integral_piKernel_le.md#frag-22c6e064)
 - [`exists_isCompact_enorm_integral_piKernel_le`](05-exists_isCompact_enorm_integral_piKernel_le.md#frag-bbf74fab)
+- [`hasCompactSupport_and_enorm_integral_piKernel_le`](06-hasCompactSupport_and_enorm_integral_piKernel_le.md#frag-22c6e064)
 <!-- /frag:links -->
 
 <a id="frag-5950695f"></a>
 ## 1 · `integrableOn_smul_piKernel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9054afe5a16d noted=9054afe5a16d -->

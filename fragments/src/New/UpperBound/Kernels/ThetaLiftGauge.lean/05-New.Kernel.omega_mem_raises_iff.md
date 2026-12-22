@@ -51,7 +51,7 @@ content_hash: 903127c5fe00
 ## 1 · `New.Kernel.omega_mem_raises_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0193a027802b noted=0193a027802b -->

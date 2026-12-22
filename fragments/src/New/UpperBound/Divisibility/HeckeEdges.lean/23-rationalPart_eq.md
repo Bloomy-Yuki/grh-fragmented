@@ -51,7 +51,7 @@ content_hash: 2dd2e18fe5cd
 ## 1 · `rationalPart_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bed42e85b2b1 noted=bed42e85b2b1 -->

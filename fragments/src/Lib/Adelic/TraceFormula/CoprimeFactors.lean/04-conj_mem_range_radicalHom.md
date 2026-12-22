@@ -42,15 +42,15 @@ content_hash: 62180b882af1
 - [`mul_mem_upperBlocks_right`, `mul_mem_upperBlocks_left`](../../../General/LinearAlgebra/IdempotentRadical.lean/03-mem_upperBlocks_iff-and-4-more.md#frag-4cc4631b) · `src/Lib/General/LinearAlgebra/IdempotentRadical.lean`
 
 **Used by:**
-- [`mul_mem_iwasawaSet_iff`](09-mul_mem_iwasawaSet_iff.md#frag-18a52c0d)
 - [`mem_intGL_of_mul_radical`](06-mem_intGL_of_mul_radical.md#frag-18f622d6)
+- [`mul_mem_iwasawaSet_iff`](09-mul_mem_iwasawaSet_iff.md#frag-18a52c0d)
 <!-- /frag:links -->
 
 <a id="frag-cc163378"></a>
 ## 1 · `conj_mem_range_radicalHom` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b4d73bd49ea9 noted=b4d73bd49ea9 -->

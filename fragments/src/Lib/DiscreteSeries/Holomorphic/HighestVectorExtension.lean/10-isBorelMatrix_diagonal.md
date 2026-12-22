@@ -47,7 +47,7 @@ content_hash: 8b8fa15f46c0
 ## 1 · `isBorelMatrix_diagonal` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=86ac0dc742d3 noted=86ac0dc742d3 -->

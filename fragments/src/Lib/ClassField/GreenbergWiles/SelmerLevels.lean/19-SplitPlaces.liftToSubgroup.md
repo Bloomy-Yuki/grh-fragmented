@@ -45,16 +45,16 @@ content_hash: 26b1f6813fba
 - [`SplitPlaces.decompGroup_le`](18-SplitPlaces.decompGroup_le.md#frag-097277a6)
 
 **Used by:**
-- [`IsLargeLevel.SplitPlaces.kummer_frob_liftToFixedField`](../SplitPrimeReciprocity.lean/20-IsLargeLevel.SplitPlaces.kummer_frob_liftToFixedField.md#frag-881332fb) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`New.IsLargeLevel.SplitPlaces.card_trivialised_restrict_of_isHigmanProjective`](../CocycleCounts.lean/16-New.IsLargeLevel.SplitPlaces.card_trivialised_restrict_of_is.md#frag-a685c8bf) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
 - [`liftToFixedField`](../SplitPrimeReciprocity.lean/18-IsKummerMap-and-1-more.md#frag-b25b002d) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
+- [`IsLargeLevel.SplitPlaces.kummer_frob_liftToFixedField`](../SplitPrimeReciprocity.lean/20-IsLargeLevel.SplitPlaces.kummer_frob_liftToFixedField.md#frag-881332fb) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 <!-- /frag:links -->
 
 <a id="frag-cba3fc81"></a>
 ## 1 · `SplitPlaces.liftToSubgroup` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b3c120ef94e4 noted=b3c120ef94e4 -->

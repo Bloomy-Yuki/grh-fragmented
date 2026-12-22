@@ -54,6 +54,7 @@ content_hash: 6ada105ce6c0
 - [`gridKernel_zero_true_eq_star`](08-gridKernel_zero_true_eq_star.md#frag-11145338)
 - [`IsCuspKernel`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`isConjKernelPair_gridKernel`](../PathData.lean/15-isConjKernelPair_gridKernel.md#frag-b9420410) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`IsSmoothRep`](../../../../Lib/Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`finite_levelSpace`](../../../../Lib/Adelic/AutomorphicForms/Cuspidality.lean/35-finite_levelSpace.md#frag-aeadde18) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`isOpen_levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/22-isOpen_levelOf.md#frag-6ef8b3dc) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -78,6 +79,9 @@ content_hash: 6ada105ce6c0
 - [`Space.mem_levelSpace_formRep_iff`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/08-Space.formRep_apply-and-2-more.md#frag-663415da) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`diagonalPeriodForm_formRep`](06-diagonalPeriodForm_formRep.md#frag-3e82f2e6)
 - [`formRep_block_one_eq_self`](07-formRep_block_one_eq_self.md#frag-a7483395)
+- [`compactMean`](../../../../Lib/Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`map_compactMean_of_const`](../../../../Lib/Adelic/Hecke/ClassSums.lean/35-map_compactMean_of_const.md#frag-02f08227) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`compactMean_mem_levelSpace`](../../../../Lib/Adelic/Hecke/ClassSums.lean/37-compactMean_mem_levelSpace-and-1-more.md#frag-a0482dde) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
 - [`exists_isFlatRestriction`](../FirstPath.lean/12-exists_isFlatRestriction.md#frag-3867b39c) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
@@ -191,7 +195,7 @@ TODO(agent): one line saying what this block is.
     _ = conjPeriod φ (compactMean ρ D.chosenLevel y) := h_repr φ ⟨_, compactMean_mem_levelSpace y⟩
     _ = _ := map_compactMean_of_const _ h_period
 ```
-<sub>`frag:a37f9fd2` · L215–275 · uses [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d), [`gridKernel`](../PathData.lean/10-gridKernel-and-2-more.md#frag-511795e9), [`IsCuspKernel`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`isConjKernelPair_gridKernel`](../PathData.lean/15-isConjKernelPair_gridKernel.md#frag-b9420410), [`gridKernel_zero_true_eq_star`](08-gridKernel_zero_true_eq_star.md#frag-11145338), [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59), [`finite_levelSpace`](../../../../Lib/Adelic/AutomorphicForms/Cuspidality.lean/35-finite_levelSpace.md#frag-aeadde18) +32 more</sub>
+<sub>`frag:a37f9fd2` · L215–275 · uses [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d), [`gridKernel`](../PathData.lean/10-gridKernel-and-2-more.md#frag-511795e9), [`IsCuspKernel`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`isConjKernelPair_gridKernel`](../PathData.lean/15-isConjKernelPair_gridKernel.md#frag-b9420410), [`gridKernel_zero_true_eq_star`](08-gridKernel_zero_true_eq_star.md#frag-11145338), [`IsSmoothRep`](../../../../Lib/Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59) +36 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

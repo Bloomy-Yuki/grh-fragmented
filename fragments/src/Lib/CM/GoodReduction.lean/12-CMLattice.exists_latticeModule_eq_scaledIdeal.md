@@ -46,9 +46,9 @@ content_hash: 00f43f1486f3
 - [`betaK`](../../General/NumberTheory/ImaginaryQuadraticField.lean/16-betaK.md#frag-97775e3a) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
-- [`area_eq_of_latticeModule_eq`](../FiniteLattices.lean/08-area_eq_of_latticeModule_eq.md#frag-79ad274d) · `src/Lib/CM/FiniteLattices.lean`
-- [`finite_range_latticeModule`](../FiniteLattices.lean/07-finite_range_latticeModule.md#frag-ab1993e9) · `src/Lib/CM/FiniteLattices.lean`
 - [`CMLattice.exists_latticeModule_eq_scaledIdeal_sq`](../ChowlaSelberg.lean/06-CMLattice.exists_latticeModule_eq_scaledIdeal_sq.md#frag-b50f977e) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`finite_range_latticeModule`](../FiniteLattices.lean/07-finite_range_latticeModule.md#frag-ab1993e9) · `src/Lib/CM/FiniteLattices.lean`
+- [`area_eq_of_latticeModule_eq`](../FiniteLattices.lean/08-area_eq_of_latticeModule_eq.md#frag-79ad274d) · `src/Lib/CM/FiniteLattices.lean`
 - [`CMLattice.exists_latticeModule_eq_scaledIdeal_mul`](13-CMLattice.exists_latticeModule_eq_scaledIdeal_mul.md#frag-e37c4b1b)
 - [`exists_forall_isInClass`](36-exists_forall_isInClass.md#frag-f378fe5c)
 <!-- /frag:links -->

@@ -42,37 +42,37 @@ content_hash: 10d4cf8c6dc4
 - [`_root_.New.single_mul_single_sub_single_mul_single`](17-_root_.New.single_mul_single_sub_single_mul_single.md#frag-310b9892)
 
 **Used by:**
-- [`DiscreteSeries.polarisation_self_eq_smul_of_isCompactPrimitive`](../FockJointHarmonics.lean/12-DiscreteSeries.polarisation_self_eq_smul_of_isCompactPrimiti.md#frag-10369214) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
-- [`DiscreteSeries.polarisation_eq_zero_of_isCompactPrimitive`](../FockJointHarmonics.lean/11-DiscreteSeries.polarisation_eq_zero_of_isCompactPrimitive.md#frag-14fa5ac5) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
-- [`IsJointHarmonic.exists_eq_smul_of_row_weight`](../FockJointHarmonics.lean/28-IsJointHarmonic.exists_eq_smul_of_row_weight.md#frag-1b8d2f76) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
-- [`New.IsJointHarmonic.howe_argument`](../LocalCorrespondence.lean/19-New.IsJointHarmonic.howe_argument.md#frag-1d2d8432) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`_root_.New.OscillatorRep`](../../../Weil/Fock/OscillatorPair.lean/20-_root_.New.OscillatorRep.md#frag-26218bcc) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`integratedRep_oscRows_eq_zero`](../LocalCorrespondence.lean/25-integratedRep_oscRows_eq_zero.md#frag-343e6b2a) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`exists_bump_integratedRep_eq`](../LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`IsJointHarmonic.exists_eq_smul_of_column_weight`](../FockJointHarmonics.lean/29-IsJointHarmonic.exists_eq_smul_of_column_weight.md#frag-4c2610c8) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
-- [`DiscreteSeries.polarisation_eq_of_isCompactPrimitive`](../FockJointHarmonics.lean/13-DiscreteSeries.polarisation_eq_of_isCompactPrimitive.md#frag-4d66f8b8) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
-- [`centredCasimir_swap_oscRows_eq_add`](../CasimirComparison.lean/24-centredCasimir_swap_oscRows_eq_add.md#frag-4f15e6be) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
-- [`mapsTo_perpInDegree`](42-mapsTo_perpInDegree.md#frag-502b963b)
+- [`oscRows_E_sub_centre`](../CasimirComparison.lean/20-oscRows_E_sub_centre.md#frag-e4eddd81) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
 - [`centredCasimir_oscRows`](../CasimirComparison.lean/22-centredCasimir_oscRows.md#frag-6dd1840c) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
-- [`isLaplaceHarmonic_of_isKHighest`](41-isLaplaceHarmonic_of_isKHighest.md#frag-890be9ae)
-- [`DiscreteSeries.polarisation_one_eq_of_lt`](../FockJointHarmonics.lean/09-DiscreteSeries.polarisation_one_eq_of_lt.md#frag-9029e81c) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
-- [`oscRows_E_eq_polarisation_sub`](31-oscRows_E_eq_polarisation_sub.md#frag-90924b3a)
-- [`integratedRep_integratedRep_eq_self`](../LocalCorrespondence.lean/24-integratedRep_integratedRep_eq_self.md#frag-9a584939) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`oscRows_E_sub_centre`](../CasimirComparison.lean/20-oscRows_E_sub_centre.md#frag-9d45326d) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
+- [`centredCasimir_swap_oscRows_eq_add`](../CasimirComparison.lean/24-centredCasimir_swap_oscRows_eq_add.md#frag-4f15e6be) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
 - [`oscRows_apply`, `oscRows_E`](19-oscRows_apply-and-1-more.md#frag-a0d3a3d6)
-- [`IsJointHighest`](22-IsJointHighest.md#frag-b5ca0ab5)
 - [`IsPreJointHarmonic`](21-IsPreJointHarmonic.md#frag-c69b3405)
+- [`IsJointHighest`](22-IsJointHighest.md#frag-b5ca0ab5)
+- [`oscRows_E_eq_polarisation_sub`](31-oscRows_E_eq_polarisation_sub.md#frag-90924b3a)
 - [`fockLaplacian_eq_zero`](40-fockLaplacian_eq_zero.md#frag-d2b4e537)
+- [`isLaplaceHarmonic_of_isKHighest`](41-isLaplaceHarmonic_of_isKHighest.md#frag-890be9ae)
+- [`mapsTo_perpInDegree`](42-mapsTo_perpInDegree.md#frag-f423826b)
+- [`DiscreteSeries.polarisation_one_eq_of_lt`](../FockJointHarmonics.lean/09-DiscreteSeries.polarisation_one_eq_of_lt.md#frag-9029e81c) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
+- [`DiscreteSeries.inner_polarisation_eq_zero`](../FockJointHarmonics.lean/10-DiscreteSeries.inner_polarisation_eq_zero.md#frag-f094a6a2) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
+- [`DiscreteSeries.polarisation_eq_zero_of_isCompactPrimitive`](../FockJointHarmonics.lean/11-DiscreteSeries.polarisation_eq_zero_of_isCompactPrimitive.md#frag-14fa5ac5) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
+- [`DiscreteSeries.polarisation_self_eq_smul_of_isCompactPrimitive`](../FockJointHarmonics.lean/12-DiscreteSeries.polarisation_self_eq_smul_of_isCompactPrimiti.md#frag-10369214) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
+- [`DiscreteSeries.polarisation_eq_of_isCompactPrimitive`](../FockJointHarmonics.lean/13-DiscreteSeries.polarisation_eq_of_isCompactPrimitive.md#frag-4d66f8b8) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
+- [`IsJointHarmonic.exists_eq_smul_of_row_weight`](../FockJointHarmonics.lean/28-IsJointHarmonic.exists_eq_smul_of_row_weight.md#frag-1b8d2f76) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
+- [`IsJointHarmonic.exists_eq_smul_of_column_weight`](../FockJointHarmonics.lean/29-IsJointHarmonic.exists_eq_smul_of_column_weight.md#frag-4c2610c8) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
 - [`IsLayering.isKHighest_and_isTermwiseHarmonic`](../LocalCorrespondence.lean/06-IsLayering.isKHighest_and_isTermwiseHarmonic.md#frag-e0e964f0) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`New.IsMatch.pderiv_eq_zero_of_lt_centredParam`](../LocalCorrespondence.lean/18-New.IsMatch.pderiv_eq_zero_of_lt_centredParam.md#frag-e569a0c7) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`DiscreteSeries.inner_polarisation_eq_zero`](../FockJointHarmonics.lean/10-DiscreteSeries.inner_polarisation_eq_zero.md#frag-f094a6a2) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
+- [`New.IsJointHarmonic.howe_argument`](../LocalCorrespondence.lean/19-New.IsJointHarmonic.howe_argument.md#frag-1d2d8432) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`integratedRep_integratedRep_eq_self`](../LocalCorrespondence.lean/24-integratedRep_integratedRep_eq_self.md#frag-9a584939) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`integratedRep_oscRows_eq_zero`](../LocalCorrespondence.lean/25-integratedRep_oscRows_eq_zero.md#frag-343e6b2a) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`exists_bump_integratedRep_eq`](../LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`_root_.New.OscillatorRep`](../../../Weil/Fock/OscillatorPair.lean/20-_root_.New.OscillatorRep.md#frag-26218bcc) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-c3940438"></a>
 ## 1 · `oscRows` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=402384426d35 noted=402384426d35 -->

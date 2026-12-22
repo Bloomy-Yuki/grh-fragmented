@@ -50,7 +50,7 @@
 | 38 | [`integral_continuousMap_frameChar_eq_zero`](38-integral_continuousMap_frameChar_eq_zero.md) | lemma | 944–985 | — | — | ⬜ | *not described yet* |
 | 39 | [`integral_blockEmb_eq_zero_of_descentsVanish`](39-integral_blockEmb_eq_zero_of_descentsVanish.md) | lemma | 988–1052 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [UnfoldingInStages.lean](../../../Adelic/QuotientMeasure/UnfoldingInStages.lean/README.md) · [UnimodularCoefficients.lean](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/README.md) · [ThetaIntegrals.lean](../../DualPair/ThetaIntegrals.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`](../../../Adelic/QuotientMeasure/UnfoldingInStages.lean/README.md) · [`src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/README.md) · [`src/Lib/Weil/DualPair/ThetaIntegrals.lean`](../../DualPair/ThetaIntegrals.lean/README.md)
 
-**Used by files:** [NegativeIndices.lean](../../../../New/Determinant/Exchange/NegativeIndices.lean/README.md) · [BottomOfTower.lean](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/README.md)
+**Used by files:** [`src/New/Determinant/Exchange/NegativeIndices.lean`](../../../../New/Determinant/Exchange/NegativeIndices.lean/README.md) · [`src/New/OneLift/FalseLifts/BottomOfTower.lean`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/README.md)
 <!-- /frag:index -->

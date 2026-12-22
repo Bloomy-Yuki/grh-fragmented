@@ -42,31 +42,31 @@ content_hash: 765329e5993c
 - [`mapGeneric`](16-mapGeneric.md#frag-9c4caab2)
 
 **Used by:**
-- [`eq_zero_of_cup_eq_zero_of_isTodaCancellation`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/22-eq_zero_of_cup_eq_zero_of_isTodaCancellation.md#frag-25ea226e) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`code`](../Map.lean/06-map_base_add_mulMu_mul.md#frag-27157b9a) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`code`](../Map.lean/03-instance-Category-HodgeTatePair.md#frag-2a55460c) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`projSpace.exists_hodgeTateMap_pointClass_line`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`code`](../Map.lean/13-act_comp_contractionPow.md#frag-4be9f0ba) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`HodgeTatePair.cross`](../Map.lean/22-HodgeTatePair.cross.md#frag-586db465) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`genericTest`](22-genericTest.md#frag-618015bf)
-- [`genericTestOver`](../../Primitive/PeriodCoefficients.lean/17-genericTestOver-and-1-more.md#frag-825a29b7) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`code`](../Map.lean/10-contractionCocycle.md#frag-92f06f37) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`thickeningOver.shortExact_oneSubMu`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/05-thickeningOver.shortExact_oneSubMu.md#frag-9a02555d) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`toGenericPoints`](../../Primitive/ComparisonTheorem.lean/03-toGenericPoints.md#frag-a6f624b9) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`eq_zero_of_cup_eq_zero_of_isTodaCancellation`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/22-eq_zero_of_cup_eq_zero_of_isTodaCancellation.md#frag-288c8bd1) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.exists_hodgeTateMap_pointClass_line`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-6815950f) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`genericTest`](22-genericTest.md#frag-618015bf)
 - [`genericCoeff`](23-genericCoeff.md#frag-abf4cf87)
-- [`code`](../Map.lean/08-pairAlg.md#frag-af9701b0) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`exists_periodAlg_iso_genericAlg`](24-exists_periodAlg_iso_genericAlg.md#frag-ca5422ea)
-- [`code`](../Map.lean/07-map_fst_add_mulMu_add.md#frag-cb88c96a) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`genericOver`](25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6)
-- [`code`](../Map.lean/14-scaleModule_comp_contractionPow.md#frag-fefd5722) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [commands](../Map.lean/03-instance-Category-HodgeTatePair.md#frag-2a55460c) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [commands](../Map.lean/06-map_base_add_mulMu_mul.md#frag-27157b9a) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [commands](../Map.lean/07-map_fst_add_mulMu_add.md#frag-cb88c96a) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [commands](../Map.lean/08-pairAlg.md#frag-af9701b0) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [commands](../Map.lean/10-contractionCocycle.md#frag-92f06f37) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [commands](../Map.lean/13-act_comp_contractionPow.md#frag-4be9f0ba) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [commands](../Map.lean/14-scaleModule_comp_contractionPow.md#frag-fefd5722) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`HodgeTatePair.cross`](../Map.lean/22-HodgeTatePair.cross.md#frag-586db465) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`toGenericPoints`](../../Primitive/ComparisonTheorem.lean/03-toGenericPoints.md#frag-a6f624b9) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`genericTestOver`](../../Primitive/PeriodCoefficients.lean/17-genericTestOver-and-1-more.md#frag-825a29b7) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-281dd77c"></a>
 ## 1 · `genericAlg` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d24c683cf43f noted=d24c683cf43f -->

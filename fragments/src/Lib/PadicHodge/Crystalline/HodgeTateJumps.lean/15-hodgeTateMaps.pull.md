@@ -42,12 +42,12 @@ content_hash: 9a6b1d8f52ee
 - [`hodgeTateMaps`](../Basic.lean/11-hodgeTateMaps.md#frag-2b075868) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`jump_baseChange`](16-jump_baseChange.md#frag-7c619d28)
 - [`New.GaloisRep.jump_eq_zero_of_jump_eq_zero_of_trace_eq_one`](../../../GaloisRep/Main/CuspidalTypes.lean/10-New.GaloisRep.jump_eq_zero_of_jump_eq_zero_of_trace_eq_one.md#frag-94eb035d) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
-- [`exists_jump_of_linearIndependent`](25-exists_jump_of_linearIndependent.md#frag-9e0784ef)
-- [`IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zero`](../../../Shimura/Eigenspace.lean/06-IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zer.md#frag-b021cbed) · `src/Lib/Shimura/Eigenspace.lean`
-- [`New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame`](../../Limit/TraceLimit.lean/04-New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame.md#frag-d7fc7db0) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`jump_extensionRep_le`](../../BlochKato.lean/09-jump_extensionRep_le.md#frag-d9583bc6) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`jump_baseChange`](16-jump_baseChange.md#frag-7c619d28)
+- [`exists_jump_of_linearIndependent`](25-exists_jump_of_linearIndependent.md#frag-9e0784ef)
+- [`New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame`](../../Limit/TraceLimit.lean/04-New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame.md#frag-d7fc7db0) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zero`](../../../Shimura/Eigenspace.lean/06-IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zer.md#frag-b021cbed) · `src/Lib/Shimura/Eigenspace.lean`
 <!-- /frag:links -->
 
 <a id="frag-9a2e2886"></a>

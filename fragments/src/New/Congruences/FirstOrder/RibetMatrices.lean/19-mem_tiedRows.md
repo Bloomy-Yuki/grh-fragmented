@@ -41,17 +41,17 @@ content_hash: 99b42b0b5bc9
 - [`tieIdeal`](16-tieIdeal.md#frag-cf6e9ab8)
 
 **Used by:**
-- [`sub_one_smul_normaliserRow_mem_tiedRows`](31-sub_one_smul_normaliserRow_mem_tiedRows.md#frag-1dc8623e)
+- [`mem_tiedRows_of_forall_eq_zero`](24-polyAction_rowValue_coordRows_of_areCoordinates-and-2-more.md#frag-f1886122)
 - [`smul_mem_tiedRows`](28-smul_mem_tiedRows.md#frag-3c4688b3)
 - [`coordRows_tau_sub_mem_tiedRows`](29-coordRows_tau_sub_mem_tiedRows.md#frag-60899dbe)
-- [`mem_tiedRows_of_forall_eq_zero`](24-polyAction_rowValue_coordRows_of_areCoordinates-and-2-more.md#frag-f1886122)
+- [`sub_one_smul_normaliserRow_mem_tiedRows`](31-sub_one_smul_normaliserRow_mem_tiedRows.md#frag-1dc8623e)
 <!-- /frag:links -->
 
 <a id="frag-2ddb469a"></a>
 ## 1 · `mem_tiedRows` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4e015ff6e896 noted=4e015ff6e896 -->

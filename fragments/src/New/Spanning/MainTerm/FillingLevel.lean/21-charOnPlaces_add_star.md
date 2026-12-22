@@ -52,7 +52,7 @@ content_hash: 9636b0896d18
 ## 1 · `charOnPlaces_add_star` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=16b7bb3bfcd3 noted=16b7bb3bfcd3 -->

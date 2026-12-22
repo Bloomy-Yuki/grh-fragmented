@@ -49,7 +49,7 @@ content_hash: 8c1f7250daa0
 ## 1 · `IsNullFamily` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8cbdb8235d7d noted=8cbdb8235d7d -->

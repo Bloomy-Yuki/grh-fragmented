@@ -40,16 +40,16 @@ content_hash: 9b74911e5901
 - [`injective_arrowTensor`](12-injective_arrowTensor.md#frag-d418e842)
 
 **Used by:**
-- [`isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRep`](../../../../New/UpperBound/Seesaw/NeighbourVacuum.lean/15-isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRe.md#frag-0f53b8e0) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
 - [`arrowTensor_finEval`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/48-arrowTensor_finEval.md#frag-863badc8) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`finEval_arrowProduct_equivariant`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/51-finEval_arrowProduct_equivariant.md#frag-ecccfaf8) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRep`](../../../../New/UpperBound/Seesaw/NeighbourVacuum.lean/15-isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRe.md#frag-0f53b8e0) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
 <!-- /frag:links -->
 
 <a id="frag-a4870cae"></a>
 ## 1 · `leftInverse_arrowTensor` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=48bbee4e9d6c noted=48bbee4e9d6c -->

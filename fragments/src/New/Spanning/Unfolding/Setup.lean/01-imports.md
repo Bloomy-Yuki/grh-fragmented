@@ -35,16 +35,16 @@ content_hash: 207b81dfff21
 <!-- frag:links -->
 **Source:** [`src/New/Spanning/Unfolding/Setup.lean` L2–48](../../../../../../src/New/Spanning/Unfolding/Setup.lean#L2-L48) · **File overview:** [Setup.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Reduction/DefiniteClassSums.lean`](../../../../Lib/Adelic/Reduction/DefiniteClassSums.lean/README.md)
+- [`src/New/Spanning/Bessel/Basic.lean`](../../Bessel/Basic.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-84135da2"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52002f339825 noted=52002f339825 -->
@@ -56,10 +56,7 @@ import New.Spanning.Bessel.Basic
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-21e2b202"></a>

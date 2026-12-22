@@ -50,7 +50,7 @@ content_hash: e57b316869a1
 ## 1 · `OrthogonalSum.tmul_vacElem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b5bee307078b noted=b5bee307078b -->

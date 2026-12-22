@@ -41,20 +41,20 @@ content_hash: 573ff175e019
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`sum_norm_sq_conePoint`](../../../../New/Determinant/Exchange/ConeImage.lean/08-sum_norm_sq_conePoint.md#frag-34c2c350) · `src/New/Determinant/Exchange/ConeImage.lean`
-- [`pow_mul_realVac_mul_realVac_mul_exp_le`](../../../Weil/Fock/WeightedNorms.lean/13-pow_mul_realVac_mul_realVac_mul_exp_le.md#frag-728e3196) · `src/Lib/Weil/Fock/WeightedNorms.lean`
-- [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](../../../Weil/MixedModel/ZeroTerm.lean/20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-73f28e9e) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`lineTermReal_tateVector`](../../../SiegelWeil/Tower/TestVector.lean/20-lineTermReal_tateVector.md#frag-8941b05d) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`isVacuum_realVac`](../../../Weil/Fock/Basic.lean/14-isVacuum_realVac.md#frag-b2b56be4) · `src/Lib/Weil/Fock/Basic.lean`
+- [`pow_mul_realVac_mul_realVac_mul_exp_le`](../../../Weil/Fock/WeightedNorms.lean/13-pow_mul_realVac_mul_realVac_mul_exp_le.md#frag-728e3196) · `src/Lib/Weil/Fock/WeightedNorms.lean`
+- [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](../../../Weil/MixedModel/ZeroTerm.lean/20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-73f28e9e) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`sum_norm_sq_conePoint`](../../../../New/Determinant/Exchange/ConeImage.lean/08-sum_norm_sq_conePoint.md#frag-34c2c350) · `src/New/Determinant/Exchange/ConeImage.lean`
 - [`norm_realVac`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/20-norm_realVac.md#frag-b638ca9a) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`MixedModel.exists_fockMoment_slice_le`](../../../Weil/MixedModel/FockSections.lean/03-MixedModel.exists_fockMoment_slice_le.md#frag-139b2f4a) · `src/Lib/Weil/MixedModel/FockSections.lean`
-- [`exists_orthonormal_ker_lintegral_le`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/29-exists_orthonormal_ker_lintegral_le.md#frag-85ea863e) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`volume_map_normSq_Iio`](../../../DiscreteSeries/Haar/TotalMass.lean/03-volume_map_normSq_Iio.md#frag-c7cc8beb) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
-- [`RealPlaceSizes.norm_sq_mulVec_of_fixed`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/31-RealPlaceSizes.norm_sq_mulVec_of_fixed.md#frag-cf504c56) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`MixedModel.exists_fockMoment_slice_le`](../../../Weil/MixedModel/FockSections.lean/03-MixedModel.exists_fockMoment_slice_le.md#frag-139b2f4a) · `src/Lib/Weil/MixedModel/FockSections.lean`
 - [`New.Fock.norm_fockInner_realHeisenbergOp_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/03-New.Fock.norm_fockInner_realHeisenbergOp_le.md#frag-f73a6a1a) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`exists_orthonormal_ker_lintegral_le`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/29-exists_orthonormal_ker_lintegral_le.md#frag-85ea863e) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`RealPlaceSizes.norm_sq_mulVec_of_fixed`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/31-RealPlaceSizes.norm_sq_mulVec_of_fixed.md#frag-cf504c56) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`integrable_exp_mul_realVac`](../../../Weil/Fock/Basic.lean/12-integrable_exp_mul_realVac.md#frag-272f3c37) · `src/Lib/Weil/Fock/Basic.lean`
-- [`pow_mul_realVac_le`](../../../Weil/Fock/WeightedNorms.lean/12-pow_mul_realVac_le.md#frag-6816c85b) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`differentiableAt_integral_smul_realHeisenbergOp`](../../../Weil/Fock/Basic.lean/23-differentiableAt_integral_smul_realHeisenbergOp.md#frag-7fc8cb7e) · `src/Lib/Weil/Fock/Basic.lean`
+- [`pow_mul_realVac_le`](../../../Weil/Fock/WeightedNorms.lean/12-pow_mul_realVac_le.md#frag-6816c85b) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`IsAdapted.exists_apply_zero_omega_integrated_eq`](../../../Weil/MixedModel/RealTheta.lean/18-IsAdapted.exists_apply_zero_omega_integrated_eq.md#frag-a5f75906) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 <!-- /frag:links -->
 

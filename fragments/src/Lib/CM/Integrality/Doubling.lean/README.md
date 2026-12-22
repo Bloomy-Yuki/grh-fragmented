@@ -28,7 +28,7 @@
 | 16 | [`norm_doublingForms`](16-norm_doublingForms.md) | lemma | 342–356 | — | — | ⬜ | *not described yet* |
 | 17 | [`norm_det_eq_one_of_iterate_doublingForms`](17-norm_det_eq_one_of_iterate_doublingForms.md) | lemma | 359–399 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ThetaSections.lean](../../Sigma/ThetaSections.lean/README.md) · [IntegralPowerSeries.lean](../../../General/Algebra/IntegralPowerSeries.lean/README.md)
+**Uses files:** [`src/Lib/CM/Sigma/ThetaSections.lean`](../../Sigma/ThetaSections.lean/README.md) · [`src/Lib/General/Algebra/IntegralPowerSeries.lean`](../../../General/Algebra/IntegralPowerSeries.lean/README.md)
 
-**Used by files:** [TorsionValues.lean](../TorsionValues.lean/README.md)
+**Used by files:** [`src/Lib/CM/Integrality/TorsionValues.lean`](../TorsionValues.lean/README.md)
 <!-- /frag:index -->

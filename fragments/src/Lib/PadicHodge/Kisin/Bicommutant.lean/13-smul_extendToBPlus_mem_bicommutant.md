@@ -50,8 +50,8 @@ content_hash: 248ca4398220
 - [`eq_zero_of_map_ainfToBPlus_eq_zero`](12-eq_zero_of_map_ainfToBPlus_eq_zero.md#frag-445cd2f8)
 
 **Used by:**
-- [`frobEnd_mem_bicommutant`](24-frobEnd_mem_bicommutant.md#frag-6358c709)
 - [`extendedCoord_mem_bicommutant`](14-extendedCoord_mem_bicommutant.md#frag-95212cfb)
+- [`frobEnd_mem_bicommutant`](24-frobEnd_mem_bicommutant.md#frag-6358c709)
 <!-- /frag:links -->
 
 <a id="frag-a7a50db2"></a>

@@ -42,7 +42,7 @@
 | 30 | [`IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSolution`](30-IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSo.md) | lemma | 796–836 | — | — | ⬜ | *not described yet* |
 | 31 | [`IsCoordsWithUnit.exists_mem_open_of_isUnit`](31-IsCoordsWithUnit.exists_mem_open_of_isUnit.md) | lemma | 839–868 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MultivariatePolynomials.lean](../../../General/Algebra/MultivariatePolynomials.lean/README.md) · [PointsOfProperSchemes.lean](../../../General/Geometry/PointsOfProperSchemes.lean/README.md) · [ProjectiveSpace.lean](../../../General/Geometry/ProjectiveSpace.lean/README.md) · [TestCategory.lean](../../../PadicComparison/Descent/TestCategory.lean/README.md)
+**Uses files:** [`src/Lib/General/Algebra/MultivariatePolynomials.lean`](../../../General/Algebra/MultivariatePolynomials.lean/README.md) · [`src/Lib/General/Geometry/PointsOfProperSchemes.lean`](../../../General/Geometry/PointsOfProperSchemes.lean/README.md) · [`src/Lib/General/Geometry/ProjectiveSpace.lean`](../../../General/Geometry/ProjectiveSpace.lean/README.md) · [`src/Lib/PadicComparison/Descent/TestCategory.lean`](../../../PadicComparison/Descent/TestCategory.lean/README.md)
 
-**Used by files:** [ProjectiveSpace.lean](../ProjectiveSpace.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`](../ProjectiveSpace.lean/README.md)
 <!-- /frag:index -->

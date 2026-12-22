@@ -42,26 +42,26 @@ content_hash: d233a8133232
 - [`isAdapted_lineTermSplitting`](../../../SiegelWeil/Tower/LineTerms.lean/16-isAdapted_lineTermSplitting.md#frag-282c17d4) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 
 **Used by:**
-- [`lineTermReal_tateVector`](../../../SiegelWeil/Tower/TestVector.lean/20-lineTermReal_tateVector.md#frag-010b22e8) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
-- [`coneIntegrand`](../../../SiegelWeil/Tower/RealConeIntegral.lean/04-coneIntegrand-and-2-more.md#frag-0faa9994) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
-- [`exists_coneIntegrand_eq_smul`](../../../../New/Determinant/Exchange/ConeImage.lean/16-exists_coneIntegrand_eq_smul.md#frag-1b070acf) · `src/New/Determinant/Exchange/ConeImage.lean`
-- [`lineTermReal_true_eq_realTargetZeroTerm`](../TargetZeroTerm.lean/07-lineTermReal_true_eq_realTargetZeroTerm.md#frag-41a556fc) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
-- [`exists_integrable_fockMoment_coneIntegrand_le`](../../../SiegelWeil/Tower/RealConeIntegral.lean/09-exists_integrable_fockMoment_coneIntegrand_le.md#frag-445aa353) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
-- [`exists_lineTerm_localDatum`](../../../SiegelWeil/Tower/LineGaussSums.lean/20-exists_lineTerm_localDatum.md#frag-560d85b1) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
-- [`coneKernel_eq`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/20-coneKernel_eq.md#frag-5ce94619) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`fockMoment_coneIntegrand`](../../../SiegelWeil/Tower/RealConeIntegral.lean/08-fockMoment_coneIntegrand.md#frag-6e0d396b) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
-- [`LineValueFactors`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/18-LineValueFactors.md#frag-74ddfc19) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`exists_fockMoment_lineTermReal_le`](../../../SiegelWeil/Tower/RealConeIntegral.lean/07-exists_fockMoment_lineTermReal_le.md#frag-7b426b07) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
-- [`baseChange_mul_lineValue_eq_coneKernel_mul`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/25-baseChange_mul_lineValue_eq_coneKernel_mul.md#frag-aadd13ec) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`exists_lineValue_eq`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/16-exists_lineValue_eq.md#frag-cae32059) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`LineValueFactors`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/18-LineValueFactors.md#frag-74ddfc19) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`coneKernel_eq`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/20-coneKernel_eq.md#frag-5ce94619) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`baseChange_mul_lineValue_eq_coneKernel_mul`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/25-baseChange_mul_lineValue_eq_coneKernel_mul.md#frag-aadd13ec) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`exists_lineTerm_localDatum`](../../../SiegelWeil/Tower/LineGaussSums.lean/20-exists_lineTerm_localDatum.md#frag-98552bc2) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`coneIntegrand`](../../../SiegelWeil/Tower/RealConeIntegral.lean/04-coneIntegrand-and-2-more.md#frag-0faa9994) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
+- [`exists_fockMoment_lineTermReal_le`](../../../SiegelWeil/Tower/RealConeIntegral.lean/07-exists_fockMoment_lineTermReal_le.md#frag-7b426b07) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
+- [`fockMoment_coneIntegrand`](../../../SiegelWeil/Tower/RealConeIntegral.lean/08-fockMoment_coneIntegrand.md#frag-6e0d396b) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
+- [`exists_integrable_fockMoment_coneIntegrand_le`](../../../SiegelWeil/Tower/RealConeIntegral.lean/09-exists_integrable_fockMoment_coneIntegrand_le.md#frag-445aa353) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
 - [`continuous_coneIntegrand`](../../../SiegelWeil/Tower/RealConeIntegral.lean/10-continuous_coneIntegrand.md#frag-faa12318) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
+- [`lineTermReal_tateVector`](../../../SiegelWeil/Tower/TestVector.lean/20-lineTermReal_tateVector.md#frag-010b22e8) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`lineTermReal_true_eq_realTargetZeroTerm`](../TargetZeroTerm.lean/07-lineTermReal_true_eq_realTargetZeroTerm.md#frag-41a556fc) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`exists_coneIntegrand_eq_smul`](../../../../New/Determinant/Exchange/ConeImage.lean/16-exists_coneIntegrand_eq_smul.md#frag-1b070acf) · `src/New/Determinant/Exchange/ConeImage.lean`
 <!-- /frag:links -->
 
 <a id="frag-25f5f9b8"></a>
 ## 1 · `lineTermReal` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0d2c4876b247 noted=0d2c4876b247 -->

@@ -43,8 +43,8 @@ content_hash: 0de3867904e0
 - [`lintegral_eq_abs_det_mul_comp`](14-lintegral_eq_abs_det_mul_comp.md#frag-adf92b2c)
 
 **Used by:**
-- [`lintegral_eq_cayleyChart_mul`](../GramPolar.lean/16-lintegral_eq_cayleyChart_mul.md#frag-49ba7d07) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`lintegral_eq_skewOfReal_add_hermOfReal`](26-lintegral_eq_skewOfReal_add_hermOfReal.md#frag-9f94fcb9)
+- [`lintegral_eq_cayleyChart_mul`](../GramPolar.lean/16-lintegral_eq_cayleyChart_mul.md#frag-49ba7d07) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 <!-- /frag:links -->
 
 <a id="frag-993ff5a1"></a>

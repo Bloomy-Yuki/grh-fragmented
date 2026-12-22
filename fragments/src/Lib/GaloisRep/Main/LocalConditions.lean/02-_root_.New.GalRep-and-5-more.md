@@ -54,185 +54,185 @@ content_hash: 5a1290cec02e
 - [`IsKilledBy`](../../../PadicHodge/Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`New.Selmer.exists_isMainSummand_mainPair`](../../../../New/Congruences/FitTwistsExist.lean/14-New.Selmer.exists_isMainSummand_mainPair.md#frag-013d4017) · `src/New/Congruences/FitTwistsExist.lean`
-- [`New.GaloisRep.exists_rep_span_diagonal`](../CuspidalTypes.lean/11-New.GaloisRep.exists_rep_span_diagonal.md#frag-030eb6a1) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
-- [`exists_baseLevel`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-047c0b8f) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`hasJumps_localLattice_summandRep`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/26-hasJumps_localLattice_summandRep.md#frag-04d7c165) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-05bd067e) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`New.GaloisRep.Attached.of_trace_sub`](../AllRanks.lean/08-New.GaloisRep.Attached.of_trace_sub.md#frag-072162ed) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`isFiniteTypeAt_and_hasJumpsAt_of_conjPlace`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/17-isFiniteTypeAt_and_hasJumpsAt_of_conjPlace.md#frag-07952081) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`New.Selmer.isRepOfType_one`](../../../../New/Congruences/FitTwistsExist.lean/13-New.Selmer.isRepOfType_one.md#frag-0a119b4e) · `src/New/Congruences/FitTwistsExist.lean`
-- [`tameTrace_smul_eq_diamond_sub_one`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/24-tameTrace_smul_eq_diamond_sub_one.md#frag-0bac9935) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`New.GaloisRep.sphericalCompat_of_split`](../SplitCase.lean/17-New.GaloisRep.sphericalCompat_of_split.md#frag-0cfa1b8b) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`eventually_exists_inClass_sum_dualDefect_le`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/28-eventually_exists_inClass_sum_dualDefect_le.md#frag-11dd2813) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`IsRepOfType.isMainSummandLike`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/16-IsRepOfType.isMainSummandLike.md#frag-14d230c6) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`GaloisRep.PolyKillsAt.of_mul_frob_pow`](../../LocalGlobal/IwahoriCompatibility.lean/04-GaloisRep.PolyKillsAt.of_mul_frob_pow.md#frag-156e2542) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`IsRepOfType.twist_avatar`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-1a0a9e38) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`PolyKillsAt.twist`](../../../PadicHodge/Characters.lean/15-PolyKillsAt.twist.md#frag-1b12076e) · `src/Lib/PadicHodge/Characters.lean`
-- [`New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSmallRelations`](../SeedRepresentation.lean/07-New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSma.md#frag-1ba62a73) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`IsFiniteTypeAt.aeval_eq_zero_of_roots`](../../../PadicHodge/Characters.lean/06-IsFiniteTypeAt.aeval_eq_zero_of_roots.md#frag-1d2d7c26) · `src/Lib/PadicHodge/Characters.lean`
 - [`New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/05-New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040.md#frag-1e7446d3) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
-- [`Isotypic.exists_attached`](../AllRanks.lean/27-Isotypic.exists_attached.md#frag-1e9bef50) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`GaloisRep.PolyKillsAt.of_mul_frob_pow`](../../LocalGlobal/IwahoriCompatibility.lean/04-GaloisRep.PolyKillsAt.of_mul_frob_pow.md#frag-156e2542) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`GaloisRep.Attached.local_global_of_eigencharacter_of_unramified`](../../LocalGlobal/IwahoriCompatibility.lean/12-GaloisRep.Attached.local_global_of_eigencharacter_of_unramif.md#frag-a64fe39f) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-a0147c3a) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`GaloisRep.Attached.local_global_of_eigencharacter`](../../LocalGlobal/IwahoriCompatibility.lean/14-GaloisRep.Attached.local_global_of_eigencharacter.md#frag-31f4edcf) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`New.GaloisRep.Attached.isLabelledAt_one`](../../LocalGlobal/LabelCompatibility.lean/11-New.GaloisRep.Attached.isLabelledAt_one.md#frag-559cc97a) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one`](../../LocalGlobal/LabelCompatibility.lean/14-New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one.md#frag-9f7f8ed2) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 - [`New.GaloisRep.Attached.isLabelledAt`](../../LocalGlobal/LabelCompatibility.lean/15-New.GaloisRep.Attached.isLabelledAt.md#frag-20ef6880) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`New.GaloisRep.isGoodAt_hasJumpsAt_of_trace_eq_sub`](../AllRanks.lean/04-New.GaloisRep.isGoodAt_hasJumpsAt_of_trace_eq_sub.md#frag-a90e7198) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.GaloisRep.PolyKillsAt.add`](../AllRanks.lean/05-New.GaloisRep.PolyKillsAt.add.md#frag-e2f061cf) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.GaloisRep.PolyKillsAt.of_mul_of_isCoprime`](../AllRanks.lean/06-New.GaloisRep.PolyKillsAt.of_mul_of_isCoprime.md#frag-737438d2) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.GaloisRep.Attached.tendsto_trace_sub`](../AllRanks.lean/07-New.GaloisRep.Attached.tendsto_trace_sub.md#frag-8d3e9945) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.GaloisRep.Attached.of_trace_sub`](../AllRanks.lean/08-New.GaloisRep.Attached.of_trace_sub.md#frag-072162ed) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.GaloisRep.Attached.exists_attached_of_mul_prod`](../AllRanks.lean/09-New.GaloisRep.Attached.exists_attached_of_mul_prod.md#frag-8e08a8a1) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`New.GaloisRep.Attached.twistByChar_of_scaleRoots_eq`](../AllRanks.lean/10-New.GaloisRep.Attached.twistByChar_of_scaleRoots_eq.md#frag-2200cac7) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-d1852d3c) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.GaloisRep.sphericalCompat_std`](../AllRanks.lean/12-New.GaloisRep.sphericalCompat_std.md#frag-bb84a44b) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`Isotypic.attached_galRep_of_exists`](../AllRanks.lean/26-Isotypic.attached_galRep_of_exists.md#frag-885fad71) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`Isotypic.exists_attached`](../AllRanks.lean/27-Isotypic.exists_attached.md#frag-1e9bef50) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`IsCompatibleAt`](../AttachedRepresentations.lean/03-IsCompatibleAt.md#frag-74defb55) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
+- [`SphericalCompat`](../AttachedRepresentations.lean/04-SphericalCompat.md#frag-9374c50a) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
+- [`IsCompatibleAt.isGoodAt`, `IsCompatibleAt.hasJumpsAt`](../AttachedRepresentations.lean/05-IsCompatibleAt.isGoodAt-and-1-more.md#frag-8450a243) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
+- [`IsCompatibleAt.polyKillsAt`](../AttachedRepresentations.lean/06-IsCompatibleAt.polyKillsAt.md#frag-c3983111) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
+- [`SphericalCompat.exists_attached`](../AttachedRepresentations.lean/07-SphericalCompat.exists_attached.md#frag-8657f76c) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
+- [`SphericalCompat.isCompatibleAt`](../AttachedRepresentations.lean/08-SphericalCompat.isCompatibleAt.md#frag-ce4038d2) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
+- [`New.GaloisRep.Attached.exists_det_eq_avatar`](../AttachedRepresentations.lean/20-New.GaloisRep.Attached.exists_det_eq_avatar.md#frag-8ca37852) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`New.GaloisRep.exists_continuous_isTraceNondeg_trace_eq_sum`](../CuspidalTypes.lean/09-New.GaloisRep.exists_continuous_isTraceNondeg_trace_eq_sum.md#frag-244267ed) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
 - [`New.GaloisRep.jump_eq_zero_of_jump_eq_zero_of_trace_eq_one`](../CuspidalTypes.lean/10-New.GaloisRep.jump_eq_zero_of_jump_eq_zero_of_trace_eq_one.md#frag-248f0a6b) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
-- [`HasDivisibleSelmerLengthLe.hasTwistedLattice`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/23-HasDivisibleSelmerLengthLe.hasTwistedLattice.md#frag-2803ae6d) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`IsConjSelfDualOfLevel.hasJumps_localLattice`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/09-IsConjSelfDualOfLevel.hasJumps_localLattice.md#frag-2c6e3319) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
-- [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-3118872d) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`HasDivisibleSelmerLengthLe`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/21-HasDivisibleSelmerLengthLe.md#frag-31232e75) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`exists_blockDiagonal_lattice`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/18-exists_blockDiagonal_lattice.md#frag-312cbc1f) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`GaloisRep.Attached.local_global_of_eigencharacter`](../../LocalGlobal/IwahoriCompatibility.lean/14-GaloisRep.Attached.local_global_of_eigencharacter.md#frag-31f4edcf) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`IsLatticeIn.det_one_sub`](../../../../New/Congruences/FirstOrder/RibetElement.lean/08-IsLatticeIn.det_one_sub.md#frag-33364494) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/09-IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le.md#frag-383671e4) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`New.Selmer.denominatorLe_range_goodLift`](../../../../New/Congruences/FitTwistsExist.lean/17-New.Selmer.denominatorLe_range_goodLift.md#frag-383eb90c) · `src/New/Congruences/FitTwistsExist.lean`
-- [`IsFormOfType.isRepOfType_normalisedRep`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/20-IsFormOfType.isRepOfType_normalisedRep.md#frag-3c38ac56) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`New.GaloisRep.exists_rep_span_diagonal`](../CuspidalTypes.lean/11-New.GaloisRep.exists_rep_span_diagonal.md#frag-030eb6a1) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
+- [`apply_mem_decompGroup_iff`](09-Matrix.eq_zero_of_mulVec_eq_zero_of_mul_eq_one-and-1-more.md#frag-843ef4d4)
+- [`New.GaloisRep.local_clauses_of_retract`](24-New.GaloisRep.local_clauses_of_retract.md#frag-847cc4aa)
+- [commands](../OddRank.lean/01-imports.md#frag-beb569ee) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`GaloisRep.DescendsAt`](../OddRank.lean/05-GaloisRep.DescendsAt.md#frag-c48bbef0) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`IsWeakBaseChange.descendsAt`](../OddRank.lean/10-IsWeakBaseChange.descendsAt.md#frag-3c4acab1) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`HasDivisibleSelmerLengthLe.mono`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/24-HasDivisibleSelmerLengthLe.mono.md#frag-3c71e846) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`heckeEigenvalues_mem_heckeAlgebra`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/13-heckeEigenvalues_mem_heckeAlgebra.md#frag-4025ed09) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`exists_selmerData_isTorsionLevel`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/11-exists_selmerData_isTorsionLevel.md#frag-41c1cbeb) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`IsWeakBaseChange.isCompatibleAt_of_attached`](../OddRank.lean/11-IsWeakBaseChange.isCompatibleAt_of_attached.md#frag-d71eb481) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`New.GaloisRep.exists_attached_of_open_subgroups`](../OddRank.lean/14-New.GaloisRep.exists_attached_of_open_subgroups.md#frag-4265d546) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/29-pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove.md#frag-43d1bc41) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`IsConjSelfDualOfLevel.inClass_localLattice`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/10-IsConjSelfDualOfLevel.inClass_localLattice.md#frag-4b8718d2) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
-- [`IsMainSummandLike.eventually_lattice_unique`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/29-IsMainSummandLike.eventually_lattice_unique.md#frag-4d3eb7c2) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`normalisedRep`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/32-normalisedRep-and-1-more.md#frag-4ece56e6) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le`](../../../../New/Congruences/FitTwistsExist.lean/16-New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le.md#frag-4fa667e9) · `src/New/Congruences/FitTwistsExist.lean`
-- [`New.GaloisRep.Attached.isLabelledAt_one`](../../LocalGlobal/LabelCompatibility.lean/11-New.GaloisRep.Attached.isLabelledAt_one.md#frag-559cc97a) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
-- [`IsTwistedLattice.twistRep_apply_eq_of_eq_one`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/20-IsTwistedLattice.twistRep_apply_eq_of_eq_one.md#frag-55cc50d2) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`tameTrace_smul_eq_aevalHecke`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/26-tameTrace_smul_eq_aevalHecke.md#frag-5a139a95) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`New.Selmer.exists_mFoldTwist_hasDenominatorsLe`](../../../../New/Congruences/FitTwistsExist.lean/19-New.Selmer.exists_mFoldTwist_hasDenominatorsLe.md#frag-5b69adbd) · `src/New/Congruences/FitTwistsExist.lean`
-- [`_root_.New.Period.nonempty_adicBasis_span_natCast`](../../../PadicHodge/Limit/TraceLimit.lean/15-_root_.New.Period.nonempty_adicBasis_span_natCast-and-1-more.md#frag-5b6a5579) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`hasJumps_and_inClass_localLattice`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/11-hasJumps_and_inClass_localLattice.md#frag-5cc497f7) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
-- [`IsLatticeIn.exists_equivariant_embedding`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/04-IsLatticeIn.exists_equivariant_embedding.md#frag-607a9045) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
+- [`New.GaloisRep.sphericalCompat_of_odd`](../OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-b1e52741) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSmallRelations`](../SeedRepresentation.lean/07-New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSma.md#frag-1ba62a73) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding`](../SeedRepresentation.lean/08-New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding.md#frag-c2d0aabd) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.exists_rep_of_cuspidal_type`](../SeedRepresentation.lean/22-New.GaloisRep.exists_rep_of_cuspidal_type.md#frag-a8047fa2) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.exists_attached_of_isApproximatingMonoid`](../SplitCase.lean/05-New.GaloisRep.exists_attached_of_isApproximatingMonoid.md#frag-d942af78) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid`](../SplitCase.lean/10-New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid.md#frag-ae377ca1) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.exists_rep_of_free_weight`](../SplitCase.lean/15-New.GaloisRep.exists_rep_of_free_weight.md#frag-b6b343d6) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.exists_attached_of_coeff_mem`](../SplitCase.lean/16-New.GaloisRep.exists_attached_of_coeff_mem.md#frag-8c4c30a8) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.sphericalCompat_of_split`](../SplitCase.lean/17-New.GaloisRep.sphericalCompat_of_split.md#frag-0cfa1b8b) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`IsFiniteTypeAt.aeval_eq_zero_of_roots`](../../../PadicHodge/Characters.lean/06-IsFiniteTypeAt.aeval_eq_zero_of_roots.md#frag-1d2d7c26) · `src/Lib/PadicHodge/Characters.lean`
+- [`twistPairing`](../../../PadicHodge/Characters.lean/10-twistPairing.md#frag-c40f9eac) · `src/Lib/PadicHodge/Characters.lean`
+- [`PolyKillsAt.twist`](../../../PadicHodge/Characters.lean/15-PolyKillsAt.twist.md#frag-1b12076e) · `src/Lib/PadicHodge/Characters.lean`
+- [`jump_twist`](../../../PadicHodge/Characters.lean/16-jump_twist.md#frag-e7163aa1) · `src/Lib/PadicHodge/Characters.lean`
+- [`JumpsRelAt.congr`](../../../PadicHodge/Characters.lean/43-JumpsRelAt.congr.md#frag-cf953a0b) · `src/Lib/PadicHodge/Characters.lean`
+- [`localConditions_char_of_finite_image_inertia`](../../../PadicHodge/Characters.lean/45-localConditions_char_of_finite_image_inertia.md#frag-c7d1202c) · `src/Lib/PadicHodge/Characters.lean`
+- [`AvatarCompatAt`](../../../PadicHodge/Characters.lean/46-AvatarCompatAt.md#frag-cf5a2518) · `src/Lib/PadicHodge/Characters.lean`
 - [`IsTraceLimit`](../../../PadicHodge/Limit/TraceLimit.lean/14-IsTraceLimit.md#frag-65ef39b6) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`_root_.New.Period.nonempty_adicBasis_span_natCast`](../../../PadicHodge/Limit/TraceLimit.lean/15-_root_.New.Period.nonempty_adicBasis_span_natCast-and-1-more.md#frag-5b6a5579) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`local_clauses_of_trace_limit`](../../../PadicHodge/Limit/TraceLimit.lean/27-local_clauses_of_trace_limit.md#frag-d69ea8fb) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`integralEnd_mul_apply`](../../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/02-integralEnd_mul_apply.md#frag-be17e9fd) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`IsLiftWithTwistedLattice`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/07-IsLiftWithTwistedLattice.md#frag-de46d34e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_eventually_hasRootChain_mostFrobeniiAt`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/10-exists_eventually_hasRootChain_mostFrobeniiAt.md#frag-cba65b95) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_taylorWilesPlaces_hasRootChain`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/11-exists_taylorWilesPlaces_hasRootChain.md#frag-8759a1a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-3118872d) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`IsLiftGenerator`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/20-IsLiftGenerator.md#frag-e608a6ba) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`IsLiftGenerator.exists_isMainSummandLike`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/24-IsLiftGenerator.exists_isMainSummandLike.md#frag-a43a1686) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/30-IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice.md#frag-e1962efe) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`eventually_exists_twistedLattice_and_block_lattices`](../../../../New/Congruences/FirstOrder/RibetElement.lean/07-eventually_exists_twistedLattice_and_block_lattices.md#frag-a0921f73) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`IsLatticeIn.det_one_sub`](../../../../New/Congruences/FirstOrder/RibetElement.lean/08-IsLatticeIn.det_one_sub.md#frag-33364494) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`ribet_columns`](../../../../New/Congruences/FirstOrder/RibetElement.lean/10-ribet_columns.md#frag-9d81e9ad) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`heckeEigenvalues_mem_heckeAlgebra`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/13-heckeEigenvalues_mem_heckeAlgebra.md#frag-4025ed09) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`IsGalRepTwist`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/14-IsGalRepTwist.md#frag-6f73d247) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`tameTrace_smul_eq_diamond_sub_one`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/24-tameTrace_smul_eq_diamond_sub_one.md#frag-0bac9935) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`tameTrace_smul_eq_aevalHecke`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/26-tameTrace_smul_eq_aevalHecke.md#frag-5a139a95) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`isTraceIdeal_withConjInv`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/12-isTraceIdeal_withConjInv.md#frag-c1b980e0) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`IsTraceIdeal.of_isLatticeIn`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/14-IsTraceIdeal.of_isLatticeIn.md#frag-ba4503a6) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`exists_blockDiagonal_lattice`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/18-exists_blockDiagonal_lattice.md#frag-312cbc1f) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`exists_blockDiagonal_lattices`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/19-exists_blockDiagonal_lattices.md#frag-686127f1) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`IsTwistedLattice.twistRep_apply_eq_of_eq_one`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/20-IsTwistedLattice.twistRep_apply_eq_of_eq_one.md#frag-55cc50d2) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`isTameType_of_mem_placesAboveM`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/24-isTameType_of_mem_placesAboveM.md#frag-7ce878c1) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`hasJumps_localLattice_summandRep`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/26-hasJumps_localLattice_summandRep.md#frag-04d7c165) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`eventually_exists_inClass_sum_dualDefect_le`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/28-eventually_exists_inClass_sum_dualDefect_le.md#frag-11dd2813) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/29-pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove.md#frag-43d1bc41) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`exists_tame_relations`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/30-exists_tame_relations.md#frag-97c55d28) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`New.Selmer.isRepOfType_one`](../../../../New/Congruences/FitTwistsExist.lean/13-New.Selmer.isRepOfType_one.md#frag-0a119b4e) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.Selmer.exists_isMainSummand_mainPair`](../../../../New/Congruences/FitTwistsExist.lean/14-New.Selmer.exists_isMainSummand_mainPair.md#frag-013d4017) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le`](../../../../New/Congruences/FitTwistsExist.lean/16-New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le.md#frag-d8863aa8) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.Selmer.denominatorLe_range_goodLift`](../../../../New/Congruences/FitTwistsExist.lean/17-New.Selmer.denominatorLe_range_goodLift.md#frag-383eb90c) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.Selmer.denominatorLe_span_trivialLift`](../../../../New/Congruences/FitTwistsExist.lean/18-New.Selmer.denominatorLe_span_trivialLift.md#frag-84caeac5) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.Selmer.exists_mFoldTwist_hasDenominatorsLe`](../../../../New/Congruences/FitTwistsExist.lean/19-New.Selmer.exists_mFoldTwist_hasDenominatorsLe.md#frag-5b69adbd) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.Selmer.isConjSelfDual_of_attached`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/14-New.Selmer.isConjSelfDual_of_attached.md#frag-bf617947) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`isTraceNondeg_transpose_inv`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/15-isTraceNondeg_transpose_inv.md#frag-a7b6d76d) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`isFiniteTypeAt_and_hasJumpsAt_of_conjPlace`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/17-isFiniteTypeAt_and_hasJumpsAt_of_conjPlace.md#frag-07952081) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`IsRepOfType.twist_avatar`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-1a0a9e38) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`isRepOfType_of_hasProductLabel`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/20-isRepOfType_of_hasProductLabel.md#frag-a69098b8) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`isRepOfType_normalisedRep`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/10-isRepOfType_normalisedRep.md#frag-bb163f26) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`IsFormOfType.isRepOfType_normalisedRep`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/20-IsFormOfType.isRepOfType_normalisedRep.md#frag-3c38ac56) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`exists_baseLevel`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-047c0b8f) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`IsInertiaSpectrum`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/05-IsInertiaSpectrum.md#frag-ea170485) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`exists_isInertiaSpectrum_chosenPlace`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/07-exists_isInertiaSpectrum_chosenPlace.md#frag-fdaea98e) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/09-IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le.md#frag-383671e4) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsRepOfType.exists_inertia_isRoot_charpoly`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/14-IsRepOfType.exists_inertia_isRoot_charpoly.md#frag-d0483de0) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`eventually_span_eq_top_and_exists_scalar_of_tame_pair`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/15-eventually_span_eq_top_and_exists_scalar_of_tame_pair.md#frag-b5335384) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsRepOfType.isMainSummandLike`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/16-IsRepOfType.isMainSummandLike.md#frag-14d230c6) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`IsRepOfType.isMainSummandLike_twistByChar`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/10-IsRepOfType.isMainSummandLike_twistByChar.md#frag-69019aa0) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`exists_isMainSummand_of_isRepOfType`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/13-exists_isMainSummand_of_isRepOfType.md#frag-6a206ae4) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`IsGalRepTwist`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/14-IsGalRepTwist.md#frag-6f73d247) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`New.GaloisRep.PolyKillsAt.of_mul_of_isCoprime`](../AllRanks.lean/06-New.GaloisRep.PolyKillsAt.of_mul_of_isCoprime.md#frag-737438d2) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`IsCompatibleAt`](../AttachedRepresentations.lean/03-IsCompatibleAt.md#frag-74defb55) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
-- [`isTameType_of_mem_placesAboveM`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/24-isTameType_of_mem_placesAboveM.md#frag-7ce878c1) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`apply_mem_decompGroup_iff`](09-Matrix.eq_zero_of_mulVec_eq_zero_of_mul_eq_one-and-1-more.md#frag-843ef4d4)
-- [`IsCompatibleAt.isGoodAt`, `IsCompatibleAt.hasJumpsAt`](../AttachedRepresentations.lean/05-IsCompatibleAt.isGoodAt-and-1-more.md#frag-8450a243) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
-- [`New.GaloisRep.local_clauses_of_retract`](24-New.GaloisRep.local_clauses_of_retract.md#frag-847cc4aa)
-- [`New.Selmer.denominatorLe_span_trivialLift`](../../../../New/Congruences/FitTwistsExist.lean/18-New.Selmer.denominatorLe_span_trivialLift.md#frag-84caeac5) · `src/New/Congruences/FitTwistsExist.lean`
-- [`SphericalCompat.exists_attached`](../AttachedRepresentations.lean/07-SphericalCompat.exists_attached.md#frag-8657f76c) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
-- [`exists_taylorWilesPlaces_hasRootChain`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/11-exists_taylorWilesPlaces_hasRootChain.md#frag-8759a1a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`Isotypic.attached_galRep_of_exists`](../AllRanks.lean/26-Isotypic.attached_galRep_of_exists.md#frag-885fad71) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`code`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/15-IsConjSelfDual.md#frag-88e78560) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`New.GaloisRep.exists_attached_of_coeff_mem`](../SplitCase.lean/16-New.GaloisRep.exists_attached_of_coeff_mem.md#frag-8c4c30a8) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`New.GaloisRep.Attached.exists_det_eq_avatar`](../AttachedRepresentations.lean/20-New.GaloisRep.Attached.exists_det_eq_avatar.md#frag-8ca37852) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
-- [`New.GaloisRep.Attached.tendsto_trace_sub`](../AllRanks.lean/07-New.GaloisRep.Attached.tendsto_trace_sub.md#frag-8d3e9945) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`New.GaloisRep.Attached.exists_attached_of_mul_prod`](../AllRanks.lean/09-New.GaloisRep.Attached.exists_attached_of_mul_prod.md#frag-8e08a8a1) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`SphericalCompat`](../AttachedRepresentations.lean/04-SphericalCompat.md#frag-9374c50a) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
-- [`KillsAboveM`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/08-complexEmbeddingAt-and-3-more.md#frag-957213e2) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
-- [`IsMainSummandLike.nonempty`](../../../../New/Congruences/Selmer/MainSummands.lean/03-ne_top_of_normLength_le-and-1-more.md#frag-968a5b9c) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`exists_tame_relations`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/30-exists_tame_relations.md#frag-97c55d28) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`New.GaloisRep.exists_attached_of_isApproximatingMonoid`](../SplitCase.lean/05-New.GaloisRep.exists_attached_of_isApproximatingMonoid.md#frag-9d460db0) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`ribet_columns`](../../../../New/Congruences/FirstOrder/RibetElement.lean/10-ribet_columns.md#frag-9d81e9ad) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one`](../../LocalGlobal/LabelCompatibility.lean/14-New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one.md#frag-9f7f8ed2) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
-- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-a0147c3a) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`eventually_exists_twistedLattice_and_block_lattices`](../../../../New/Congruences/FirstOrder/RibetElement.lean/07-eventually_exists_twistedLattice_and_block_lattices.md#frag-a0921f73) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`IsLiftGenerator.exists_isMainSummandLike`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/24-IsLiftGenerator.exists_isMainSummandLike.md#frag-a43a1686) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`GaloisRep.Attached.local_global_of_eigencharacter_of_unramified`](../../LocalGlobal/IwahoriCompatibility.lean/12-GaloisRep.Attached.local_global_of_eigencharacter_of_unramif.md#frag-a64fe39f) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`isRepOfType_of_hasProductLabel`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/20-isRepOfType_of_hasProductLabel.md#frag-a69098b8) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`isTraceNondeg_transpose_inv`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/15-isTraceNondeg_transpose_inv.md#frag-a7b6d76d) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`New.GaloisRep.exists_rep_of_cuspidal_type`](../SeedRepresentation.lean/22-New.GaloisRep.exists_rep_of_cuspidal_type.md#frag-a8047fa2) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`New.GaloisRep.isGoodAt_hasJumpsAt_of_trace_eq_sub`](../AllRanks.lean/04-New.GaloisRep.isGoodAt_hasJumpsAt_of_trace_eq_sub.md#frag-a90e7198) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`IsLatticeIn.isAdmissible_localLattice`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/05-IsLatticeIn.isAdmissible_localLattice.md#frag-aa99d3d5) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
-- [`New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid`](../SplitCase.lean/10-New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid.md#frag-ae377ca1) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`New.GaloisRep.sphericalCompat_of_odd`](../OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-b1e52741) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`eventually_span_eq_top_and_exists_scalar_of_tame_pair`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/15-eventually_span_eq_top_and_exists_scalar_of_tame_pair.md#frag-b5335384) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`New.GaloisRep.exists_rep_of_free_weight`](../SplitCase.lean/15-New.GaloisRep.exists_rep_of_free_weight.md#frag-b6b343d6) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`IsTraceIdeal.of_isLatticeIn`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/14-IsTraceIdeal.of_isLatticeIn.md#frag-ba4503a6) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`isRepOfType_normalisedRep`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/10-isRepOfType_normalisedRep.md#frag-bb163f26) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`New.GaloisRep.sphericalCompat_std`](../AllRanks.lean/12-New.GaloisRep.sphericalCompat_std.md#frag-bb84a44b) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`integralEnd_mul_apply`](../../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/02-integralEnd_mul_apply.md#frag-be17e9fd) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`code`](../OddRank.lean/01-imports.md#frag-beb569ee) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`New.Selmer.isConjSelfDual_of_attached`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/14-New.Selmer.isConjSelfDual_of_attached.md#frag-bf617947) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`isTraceIdeal_withConjInv`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/12-isTraceIdeal_withConjInv.md#frag-c1b980e0) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding`](../SeedRepresentation.lean/08-New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding.md#frag-c2d0aabd) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`IsCompatibleAt.polyKillsAt`](../AttachedRepresentations.lean/06-IsCompatibleAt.polyKillsAt.md#frag-c3983111) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
-- [`twistPairing`](../../../PadicHodge/Characters.lean/10-twistPairing.md#frag-c40f9eac) · `src/Lib/PadicHodge/Characters.lean`
-- [`GaloisRep.DescendsAt`](../OddRank.lean/05-GaloisRep.DescendsAt.md#frag-c48bbef0) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`localConditions_char_of_finite_image_inertia`](../../../PadicHodge/Characters.lean/45-localConditions_char_of_finite_image_inertia.md#frag-c7d1202c) · `src/Lib/PadicHodge/Characters.lean`
-- [`IsLatticeIn.isKilledBy_localLattice`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/06-IsLatticeIn.isKilledBy_localLattice.md#frag-cb2da5d5) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
-- [`exists_eventually_hasRootChain_mostFrobeniiAt`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/10-exists_eventually_hasRootChain_mostFrobeniiAt.md#frag-cba65b95) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`SphericalCompat.isCompatibleAt`](../AttachedRepresentations.lean/08-SphericalCompat.isCompatibleAt.md#frag-ce4038d2) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
-- [`AvatarCompatAt`](../../../PadicHodge/Characters.lean/46-AvatarCompatAt.md#frag-cf5a2518) · `src/Lib/PadicHodge/Characters.lean`
-- [`JumpsRelAt.congr`](../../../PadicHodge/Characters.lean/43-JumpsRelAt.congr.md#frag-cf953a0b) · `src/Lib/PadicHodge/Characters.lean`
-- [`IsRepOfType.exists_inertia_isRoot_charpoly`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/14-IsRepOfType.exists_inertia_isRoot_charpoly.md#frag-d0483de0) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`local_clauses_of_trace_limit`](../../../PadicHodge/Limit/TraceLimit.lean/27-local_clauses_of_trace_limit.md#frag-d69ea8fb) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`IsWeakBaseChange.isCompatibleAt_of_attached`](../OddRank.lean/11-IsWeakBaseChange.isCompatibleAt_of_attached.md#frag-d71eb481) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`IsLiftWithTwistedLattice`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/07-IsLiftWithTwistedLattice.md#frag-de46d34e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_isMainSummand_descentPair`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-eb0ac3a8) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [commands](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/15-IsConjSelfDual.md#frag-88e78560) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`HasDivisibleSelmerLengthLe`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/21-HasDivisibleSelmerLengthLe.md#frag-31232e75) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`HasDivisibleSelmerLengthLe.hasTwistedLattice`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/23-HasDivisibleSelmerLengthLe.hasTwistedLattice.md#frag-2803ae6d) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`HasDivisibleSelmerLengthLe.mono`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/24-HasDivisibleSelmerLengthLe.mono.md#frag-3c71e846) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`IsMainSummandLike.eventually_lattice_unique`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/29-IsMainSummandLike.eventually_lattice_unique.md#frag-4d3eb7c2) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`normalisedRep`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/32-normalisedRep-and-1-more.md#frag-4ece56e6) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`HasLiftTrace`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/34-typeProjection-and-1-more.md#frag-e0bcfd76) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`exists_isMainSummand_descentPair`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/30-IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice.md#frag-e1962efe) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`New.GaloisRep.PolyKillsAt.add`](../AllRanks.lean/05-New.GaloisRep.PolyKillsAt.add.md#frag-e2f061cf) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`IsLiftGenerator`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/20-IsLiftGenerator.md#frag-e608a6ba) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`jump_twist`](../../../PadicHodge/Characters.lean/16-jump_twist.md#frag-e7163aa1) · `src/Lib/PadicHodge/Characters.lean`
-- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-e8afec2b) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`IsInertiaSpectrum`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/05-IsInertiaSpectrum.md#frag-ea170485) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`IsConjSelfDualOfLevel.eq_one_of_mem_inertiaAbove`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/07-IsConjSelfDualOfLevel.eq_one_of_mem_inertiaAbove.md#frag-f03cf532) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
 - [`IsMainSummand`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/35-IsMainSummand.md#frag-f2971f4c) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`exists_isInertiaSpectrum_chosenPlace`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/07-exists_isInertiaSpectrum_chosenPlace.md#frag-fdaea98e) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`jumpsRelAt_of_retract`](22-jumpsRelAt_of_retract.md#frag-016fc3fe)
+- [`IsLatticeIn.exists_equivariant_embedding`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/04-IsLatticeIn.exists_equivariant_embedding.md#frag-607a9045) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
+- [`IsLatticeIn.isAdmissible_localLattice`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/05-IsLatticeIn.isAdmissible_localLattice.md#frag-aa99d3d5) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
+- [`IsLatticeIn.isKilledBy_localLattice`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/06-IsLatticeIn.isKilledBy_localLattice.md#frag-cb2da5d5) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
+- [`IsConjSelfDualOfLevel.eq_one_of_mem_inertiaAbove`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/07-IsConjSelfDualOfLevel.eq_one_of_mem_inertiaAbove.md#frag-f03cf532) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
+- [`KillsAboveM`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/08-complexEmbeddingAt-and-3-more.md#frag-957213e2) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
+- [`IsConjSelfDualOfLevel.hasJumps_localLattice`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/09-IsConjSelfDualOfLevel.hasJumps_localLattice.md#frag-2c6e3319) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
+- [`IsConjSelfDualOfLevel.inClass_localLattice`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/10-IsConjSelfDualOfLevel.inClass_localLattice.md#frag-4b8718d2) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
+- [`hasJumps_and_inClass_localLattice`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/11-hasJumps_and_inClass_localLattice.md#frag-5cc497f7) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
+- [`IsMainSummandLike.nonempty`](../../../../New/Congruences/Selmer/MainSummands.lean/03-ne_top_of_normLength_le-and-1-more.md#frag-968a5b9c) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-05bd067e) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`exists_selmerData_isTorsionLevel`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/11-exists_selmerData_isTorsionLevel.md#frag-41c1cbeb) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-e8afec2b) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 - [`decompRep_scalarRep_cyclotomicCharIn_pow_mul`](../../../ClassField/Avatar/HeckeBaseChange.lean/15-decompRep_scalarRep_cyclotomicCharIn_pow_mul.md#frag-24fbc662) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
-- [`isFrob_iff`](06-isFrob_iff.md#frag-2f5e6bfd)
-- [`eventually_eq_one_of_isWeilPair_zero`, `isOpenEmbedding_toGp`](../../../PadicHodge/Characters.lean/40-isOpenEmbedding_toGp-and-1-more.md#frag-30f066e8) · `src/Lib/PadicHodge/Characters.lean`
-- [`PadicPlaceEmbedding.isOpenEmbedding_comp`](13-PadicPlaceEmbedding.isOpenEmbedding_comp.md#frag-318e2106)
-- [`PolyKillsAt.isKilledBy_of_roots`](../../../PadicHodge/Characters.lean/07-PolyKillsAt.isKilledBy_of_roots.md#frag-34eb4063) · `src/Lib/PadicHodge/Characters.lean`
-- [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../../PadicComparison/CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-39048671) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`exists_periodTensorMap_eq_and_lift_eq`](../../../PadicHodge/Limit/TraceLimit.lean/24-exists_periodTensorMap_eq_and_lift_eq.md#frag-3c4fdf39) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`PadicPlaceEmbedding.comap`](14-PadicPlaceEmbedding.comap.md#frag-47202dc8)
-- [`PadicPlaceEmbedding.isKilledBy_decompRep_of_comap`](18-PadicPlaceEmbedding.isKilledBy_decompRep_of_comap.md#frag-4f8c44b1)
-- [`tendsto_jump`](../../../PadicHodge/Limit/TraceLimit.lean/20-tendsto_jump.md#frag-56f9b205) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`localChart`](../../../../New/Congruences/LocalLoss/Basic.lean/17-localChart.md#frag-59340148) · `src/New/Congruences/LocalLoss/Basic.lean`
-- [`PadicPlaceEmbedding.isPotentiallyCrystalline_decompRep_of_comap`](17-PadicPlaceEmbedding.isPotentiallyCrystalline_decompRep_of_co.md#frag-595b4fed)
-- [`polyKillsAt_of_retract`](23-polyKillsAt_of_retract.md#frag-6e66b2c5)
-- [`viaGroupRing_tateTwistHom`](../../../PadicHodge/Limit/TraceLimit.lean/11-viaGroupRing_tateTwistHom.md#frag-7d9bea9e) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`isFiniteTypeAt_of_retract`](21-isFiniteTypeAt_of_retract.md#frag-7dc35c8c)
-- [`PadicPlaceEmbedding.jump_decompRep_comap`](19-PadicPlaceEmbedding.jump_decompRep_comap.md#frag-7fbdca61)
 - [`decompRep_scalarRep_eq_cyclotomicCharIn_pow_mul`](../../../ClassField/Avatar/HeckeBaseChange.lean/16-decompRep_scalarRep_eq_cyclotomicCharIn_pow_mul.md#frag-822f807f) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
-- [`isKilledBy`](../../../PadicHodge/Limit/TraceLimit.lean/25-isKilledBy.md#frag-8c3fe63a) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul`](../../../ClassField/Avatar/HeckeBaseChange.lean/19-polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-d1ef6d86) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`JumpsRelAt`](03-JumpsRelAt.md#frag-dcd27ca1)
+- [`isFrob_iff`](06-isFrob_iff.md#frag-2f5e6bfd)
+- [`PadicPlaceEmbedding.inducesPlace_comp`](12-PadicPlaceEmbedding.inducesPlace_comp.md#frag-d5280664)
+- [`PadicPlaceEmbedding.isOpenEmbedding_comp`](13-PadicPlaceEmbedding.isOpenEmbedding_comp.md#frag-318e2106)
+- [`PadicPlaceEmbedding.comap`](14-PadicPlaceEmbedding.comap.md#frag-47202dc8)
+- [`PadicPlaceEmbedding.map_nearOne_comap`, `toLin'_decompRep_comp_of_mem`](15-PadicPlaceEmbedding.map_nearOne_comap-and-1-more.md#frag-cf45adc3)
+- [`PadicPlaceEmbedding.eventually_toLin'_decompRep`](16-PadicPlaceEmbedding.eventually_toLin-_decompRep.md#frag-d9bf18c4)
+- [`PadicPlaceEmbedding.isPotentiallyCrystalline_decompRep_of_comap`](17-PadicPlaceEmbedding.isPotentiallyCrystalline_decompRep_of_co.md#frag-595b4fed)
+- [`PadicPlaceEmbedding.isKilledBy_decompRep_of_comap`](18-PadicPlaceEmbedding.isKilledBy_decompRep_of_comap.md#frag-4f8c44b1)
+- [`PadicPlaceEmbedding.jump_decompRep_comap`](19-PadicPlaceEmbedding.jump_decompRep_comap.md#frag-da6ecac9)
+- [`isFiniteTypeAt_of_retract`](21-isFiniteTypeAt_of_retract.md#frag-7dc35c8c)
+- [`jumpsRelAt_of_retract`](22-jumpsRelAt_of_retract.md#frag-016fc3fe)
+- [`polyKillsAt_of_retract`](23-polyKillsAt_of_retract.md#frag-6e66b2c5)
+- [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../../PadicComparison/CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-39048671) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`New.Variety.exists_hasHodgeTateWeight`](../../../PadicComparison/HodgeTate/PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-efac18c5) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`PolyKillsAt.isKilledBy_of_roots`](../../../PadicHodge/Characters.lean/07-PolyKillsAt.isKilledBy_of_roots.md#frag-34eb4063) · `src/Lib/PadicHodge/Characters.lean`
+- [`isOpenEmbedding_toGp`, `eventually_eq_one_of_isWeilPair_zero`](../../../PadicHodge/Characters.lean/40-isOpenEmbedding_toGp-and-1-more.md#frag-b9484b7b) · `src/Lib/PadicHodge/Characters.lean`
+- [`hasJumpsAt_zero_of_finite_image_inertia`](../../../PadicHodge/Characters.lean/44-hasJumpsAt_zero_of_finite_image_inertia.md#frag-c36dd39d) · `src/Lib/PadicHodge/Characters.lean`
 - [`tateTwistHom`](../../../PadicHodge/Limit/TraceLimit.lean/10-tateTwistHom.md#frag-965c5766) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`periodTensorMap_sum_lTensor_eq`](../../../PadicHodge/Limit/TraceLimit.lean/23-periodTensorMap_sum_lTensor_eq.md#frag-adcde6d2) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`viaGroupRing_tateTwistHom`](../../../PadicHodge/Limit/TraceLimit.lean/11-viaGroupRing_tateTwistHom.md#frag-7d9bea9e) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`finite_setOf_jump_approx_ne_zero`](../../../PadicHodge/Limit/TraceLimit.lean/16-finite_setOf_jump_approx_ne_zero.md#frag-b0a42758) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`exists_isCrystallineUpTo_tateTwistHom`](../../../PadicHodge/Limit/TraceLimit.lean/17-exists_isCrystallineUpTo_tateTwistHom.md#frag-b9d9eb02) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`hasJumpsAt_zero_of_finite_image_inertia`](../../../PadicHodge/Characters.lean/44-hasJumpsAt_zero_of_finite_image_inertia.md#frag-c36dd39d) · `src/Lib/PadicHodge/Characters.lean`
-- [`PadicPlaceEmbedding.map_nearOne_comap`, `toLin'_decompRep_comp_of_mem`](15-PadicPlaceEmbedding.map_nearOne_comap-and-1-more.md#frag-cf45adc3)
-- [`polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul`](../../../ClassField/Avatar/HeckeBaseChange.lean/19-polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-d1ef6d86) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
-- [`PadicPlaceEmbedding.inducesPlace_comp`](12-PadicPlaceEmbedding.inducesPlace_comp.md#frag-d5280664)
 - [`isCrystalline`](../../../PadicHodge/Limit/TraceLimit.lean/18-isCrystalline.md#frag-d6c89dfa) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`tendsto_jump`](../../../PadicHodge/Limit/TraceLimit.lean/20-tendsto_jump.md#frag-56f9b205) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`periodTensorMap_sum_lTensor_eq`](../../../PadicHodge/Limit/TraceLimit.lean/23-periodTensorMap_sum_lTensor_eq.md#frag-adcde6d2) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`exists_periodTensorMap_eq_and_lift_eq`](../../../PadicHodge/Limit/TraceLimit.lean/24-exists_periodTensorMap_eq_and_lift_eq.md#frag-3c4fdf39) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`isKilledBy`](../../../PadicHodge/Limit/TraceLimit.lean/25-isKilledBy.md#frag-8c3fe63a) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`New.Variety.Model.isNullHecke_mul_of_kills_weight`](../../../Shimura/Eigenspace.lean/08-New.Variety.Model.isNullHecke_mul_of_kills_weight.md#frag-d79f3e91) · `src/Lib/Shimura/Eigenspace.lean`
-- [`PadicPlaceEmbedding.eventually_toLin'_decompRep`](16-PadicPlaceEmbedding.eventually_toLin-_decompRep.md#frag-d9bf18c4)
-- [`JumpsRelAt`](03-JumpsRelAt.md#frag-dcd27ca1)
+- [`localChart`](../../../../New/Congruences/LocalLoss/Basic.lean/17-localChart.md#frag-59340148) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`tateTwist_smul`](../../../../New/Congruences/LocalLoss/Basic.lean/21-tateTwist_smul-and-1-more.md#frag-e46c1472) · `src/New/Congruences/LocalLoss/Basic.lean`
-- [`New.Variety.exists_hasHodgeTateWeight`](../../../PadicComparison/HodgeTate/PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-efac18c5) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 - [`isGoodAt_iff`](../../../PadicHodge/Characters.lean/09-isGoodAt_iff.md#frag-0bd3a82f) · `src/Lib/PadicHodge/Characters.lean`
-- [`isAdmissible_twist`](../../../PadicHodge/Characters.lean/12-isAdmissible_twist.md#frag-0e14cb4e) · `src/Lib/PadicHodge/Characters.lean`
-- [`New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/11-New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient.md#frag-6308ece5) · `src/Lib/Shimura/Eigenspace.lean`
-- [`isCrystallineUpTo_tateTwistHom`](../../../PadicHodge/Limit/TraceLimit.lean/13-isCrystallineUpTo_tateTwistHom.md#frag-bb97b82b) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`JumpsRelAt.twist`](../../../PadicHodge/Characters.lean/17-JumpsRelAt.twist.md#frag-d2d75dc3) · `src/Lib/PadicHodge/Characters.lean`
-- [`finite_setOf_jump_ne_zero`](../../../PadicHodge/Limit/TraceLimit.lean/12-finite_setOf_jump_ne_zero.md#frag-d8d402cd) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`polyKillsAt_X_sub_C_of_finite_image_inertia`](../../../PadicHodge/Characters.lean/42-polyKillsAt_X_sub_C_of_finite_image_inertia.md#frag-e0cb97b4) · `src/Lib/PadicHodge/Characters.lean`
 - [`twistPairing_decompRep`](../../../PadicHodge/Characters.lean/11-twistPairing_decompRep.md#frag-e2123cb6) · `src/Lib/PadicHodge/Characters.lean`
-- [`Variety.exists_twist_algHeckeChar`](../../../ClassField/Avatar/HeckeBaseChange.lean/21-Variety.exists_twist_algHeckeChar.md#frag-61a0fb7a) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`isAdmissible_twist`](../../../PadicHodge/Characters.lean/12-isAdmissible_twist.md#frag-0e14cb4e) · `src/Lib/PadicHodge/Characters.lean`
+- [`JumpsRelAt.twist`](../../../PadicHodge/Characters.lean/17-JumpsRelAt.twist.md#frag-d2d75dc3) · `src/Lib/PadicHodge/Characters.lean`
+- [`polyKillsAt_X_sub_C_of_finite_image_inertia`](../../../PadicHodge/Characters.lean/42-polyKillsAt_X_sub_C_of_finite_image_inertia.md#frag-e0cb97b4) · `src/Lib/PadicHodge/Characters.lean`
+- [`finite_setOf_jump_ne_zero`](../../../PadicHodge/Limit/TraceLimit.lean/12-finite_setOf_jump_ne_zero.md#frag-d8d402cd) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`isCrystallineUpTo_tateTwistHom`](../../../PadicHodge/Limit/TraceLimit.lean/13-isCrystallineUpTo_tateTwistHom.md#frag-bb97b82b) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/11-New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient.md#frag-6308ece5) · `src/Lib/Shimura/Eigenspace.lean`
 - [`isGoodAt_scalarRep_cyclotomicCharIn_pow_mul`](../../../ClassField/Avatar/HeckeBaseChange.lean/17-isGoodAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-62d2c8e8) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`Variety.exists_twist_algHeckeChar`](../../../ClassField/Avatar/HeckeBaseChange.lean/21-Variety.exists_twist_algHeckeChar.md#frag-61a0fb7a) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
 - [`IsSphericalAbove`](05-IsSphericalAbove.md#frag-67d2bbd2)
-- [`isGoodAt`](../../../PadicHodge/Limit/TraceLimit.lean/19-isGoodAt.md#frag-71493e2e) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`IsConjSelfDualOfLevel`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/25-IsConjSelfDualOfLevel.md#frag-905cdd3d) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`IsGoodAt.twist`, `IsFiniteTypeAt.twist`](../../../PadicHodge/Characters.lean/13-twist_apply_eq_one-and-2-more.md#frag-aa4bb196) · `src/Lib/PadicHodge/Characters.lean`
 - [`localConditions_twist`](../../../PadicHodge/Characters.lean/18-localConditions_twist.md#frag-f4c59612) · `src/Lib/PadicHodge/Characters.lean`
-- [`isParahoricCompatible_galRep`](../../LocalGlobal/IwahoriCompatibility.lean/16-isParahoricCompatible_galRep.md#frag-13f1df8c) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`isGoodAt`](../../../PadicHodge/Limit/TraceLimit.lean/19-isGoodAt.md#frag-71493e2e) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`IsConjSelfDualOfLevel`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/25-IsConjSelfDualOfLevel.md#frag-905cdd3d) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`New.GaloisRep.avatarCompatAt_of_isSplit`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/04-New.GaloisRep.avatarCompatAt_of_isSplit.md#frag-296b99a6) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
-- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-38538784) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`isParahoricCompatible_galRep`](../../LocalGlobal/IwahoriCompatibility.lean/16-isParahoricCompatible_galRep.md#frag-13f1df8c) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`IsFiniteTypeAt.scalar_of_finite_image_inertia`](../../../PadicHodge/Characters.lean/41-IsFiniteTypeAt.scalar_of_finite_image_inertia.md#frag-42233500) · `src/Lib/PadicHodge/Characters.lean`
+- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-38538784) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`PolyKillsAt.of_dvd`](../../../PadicHodge/Characters.lean/08-PolyKillsAt.of_dvd.md#frag-c9206951) · `src/Lib/PadicHodge/Characters.lean`
+- [`polyKillsAt`](../../../PadicHodge/Limit/TraceLimit.lean/26-polyKillsAt.md#frag-64d91794) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`isLabelledAt_avatar`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/12-isLabelledAt_avatar.md#frag-4814da36) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`IsRepOfType`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/36-IsRepOfType.md#frag-5ba53108) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`polyKillsAt`](../../../PadicHodge/Limit/TraceLimit.lean/26-polyKillsAt.md#frag-64d91794) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`PolyKillsAt.of_dvd`](../../../PadicHodge/Characters.lean/08-PolyKillsAt.of_dvd.md#frag-c9206951) · `src/Lib/PadicHodge/Characters.lean`
 <!-- /frag:links -->
 
 <a id="frag-35bd62fc"></a>

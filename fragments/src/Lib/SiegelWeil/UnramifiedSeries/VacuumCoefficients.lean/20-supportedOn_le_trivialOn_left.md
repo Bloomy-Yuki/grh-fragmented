@@ -42,15 +42,15 @@ content_hash: 0eeec3151701
 - [`Gf.mem_trivialOn`, `Gf.mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-9136df59) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`vacuumCoeff_mul_of_disjoint`](23-vacuumCoeff_mul_of_disjoint.md#frag-012c0406)
 - [`mk_mul_eq_mk_iff`](21-mk_mul_eq_mk_iff.md#frag-a02f6898)
+- [`vacuumCoeff_mul_of_disjoint`](23-vacuumCoeff_mul_of_disjoint.md#frag-012c0406)
 <!-- /frag:links -->
 
 <a id="frag-f3a7b47a"></a>
 ## 1 · `supportedOn_le_trivialOn_left` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d08152abdcc6 noted=d08152abdcc6 -->

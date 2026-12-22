@@ -46,7 +46,7 @@ content_hash: 94a35f9b3b07
 ## 1 · `eval_linearExtension_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d338586d6922 noted=d338586d6922 -->

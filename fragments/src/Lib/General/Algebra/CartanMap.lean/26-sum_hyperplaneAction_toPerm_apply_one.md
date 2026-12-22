@@ -49,7 +49,7 @@ content_hash: c9a212b93c61
 ## 1 · `sum_hyperplaneAction_toPerm_apply_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=73e37b0e1629 noted=73e37b0e1629 -->

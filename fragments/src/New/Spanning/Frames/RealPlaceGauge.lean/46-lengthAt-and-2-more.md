@@ -42,16 +42,16 @@ content_hash: 61ad5a326dc2
 - [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
+- [`lengthAt_nonneg`, `lengthAt_smul`, `inducedLength_nonneg`, `realDepth_nonneg`](47-lengthAt_nonneg-and-3-more.md#frag-410b6184)
 - [`inducedLength_sq_lt_iff`](48-inducedLength_sq_lt_iff.md#frag-01646455)
-- [`RealPlaceSizes.mem_stableProducts_iff`](50-RealPlaceSizes.mem_stableProducts_iff.md#frag-17f8208b)
-- [`RealPlaceSizes.lengthAt_le_of_lengthLeAt`](54-RealPlaceSizes.lengthAt_le_of_lengthLeAt.md#frag-2400da0a)
-- [`lengthAt_smul`, `lengthAt_nonneg`, `inducedLength_nonneg`, `realDepth_nonneg`](47-lengthAt_nonneg-and-3-more.md#frag-24098a39)
 - [`realDepth_lt_iff`](49-realDepth_lt_iff.md#frag-61dced70)
-- [`RealPlaceSizes.lengthLeAt_of_lengthAt_le`](53-RealPlaceSizes.lengthLeAt_of_lengthAt_le.md#frag-6a83d563)
+- [`RealPlaceSizes.mem_stableProducts_iff`](50-RealPlaceSizes.mem_stableProducts_iff.md#frag-17f8208b)
 - [`RealPlaceSizes.stableProducts_eq`](51-RealPlaceSizes.stableProducts_eq.md#frag-cd134a96)
-- [`RealPlaceSizes.depth_eq`](52-RealPlaceSizes.depth_eq.md#frag-3824f41d)
-- [`hasDeepVector_of_notMem`](../RealShells.lean/15-hasDeepVector_of_notMem.md#frag-42b22ccc) · `src/New/Spanning/Frames/RealShells.lean`
+- [`RealPlaceSizes.lengthLeAt_of_lengthAt_le`](53-RealPlaceSizes.lengthLeAt_of_lengthAt_le.md#frag-6a83d563)
+- [`RealPlaceSizes.lengthAt_le_of_lengthLeAt`](54-RealPlaceSizes.lengthAt_le_of_lengthLeAt.md#frag-2400da0a)
+- [`RealPlaceSizes.depth_eq`](52-RealPlaceSizes.depth_eq.md#frag-9f476d5b)
 - [`exists_sq_le_realDepth`](../RealShells.lean/14-exists_sq_le_realDepth.md#frag-e8eb3bff) · `src/New/Spanning/Frames/RealShells.lean`
+- [`hasDeepVector_of_notMem`](../RealShells.lean/15-hasDeepVector_of_notMem.md#frag-42b22ccc) · `src/New/Spanning/Frames/RealShells.lean`
 <!-- /frag:links -->
 
 <a id="frag-ecc5369b"></a>

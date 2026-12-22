@@ -47,7 +47,7 @@ content_hash: 425e6344dc55
 ## 1 · `measurePreserving_pair_sumElim` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=00d883dcf432 noted=00d883dcf432 -->

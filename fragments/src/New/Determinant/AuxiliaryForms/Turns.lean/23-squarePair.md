@@ -45,18 +45,18 @@ content_hash: 590e5dc92462
 - [`liftWeight_le_two_mul_b`](../../../Reduction/Data/LevelAndTwists.lean/07-liftWeight_le_weight_add-and-1-more.md#frag-910b283b) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
-- [`exists_squareLaw_grid_hasAbsUpToNormPower`](28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-2502717f)
-- [`isRamifiedRatio_turnRatio`, `isRamified_squarePair`](24-isRamified_squarePair-and-4-more.md#frag-39bb692a)
-- [`card_gridIndex_square_le`](27-card_gridIndex_square_le.md#frag-b5d14fef)
-- [`gridChar_mul_gridChar_eq_rankTwist`](26-gridChar_mul_gridChar_eq_rankTwist.md#frag-b8363dbe)
+- [`isRamified_squarePair`, `isRamifiedRatio_turnRatio`](24-isRamified_squarePair-and-4-more.md#frag-576618fc)
 - [`edgeChar_columnEdge_mul_rowEdge`](25-edgeChar_columnEdge_mul_rowEdge.md#frag-d5011777)
+- [`gridChar_mul_gridChar_eq_rankTwist`](26-gridChar_mul_gridChar_eq_rankTwist.md#frag-b8363dbe)
+- [`card_gridIndex_square_le`](27-card_gridIndex_square_le.md#frag-b5d14fef)
+- [`exists_squareLaw_grid_hasAbsUpToNormPower`](28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-2502717f)
 <!-- /frag:links -->
 
 <a id="frag-611c0c83"></a>
 ## 1 · `squarePair` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9d9d29a2e96a noted=9d9d29a2e96a -->

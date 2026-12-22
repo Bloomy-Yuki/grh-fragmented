@@ -46,7 +46,7 @@ content_hash: cb741cd0781c
 ## 1 · `measurable_enorm_integral_fourier_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c242baa49fd7 noted=c242baa49fd7 -->

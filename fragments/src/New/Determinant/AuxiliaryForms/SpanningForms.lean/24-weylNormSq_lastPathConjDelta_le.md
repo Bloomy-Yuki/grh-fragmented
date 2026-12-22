@@ -57,7 +57,7 @@ content_hash: b34b17cc1a1d
 ## 1 · `weylNormSq_lastPathConjDelta_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=57498ef0fa05 noted=57498ef0fa05 -->

@@ -41,9 +41,9 @@ content_hash: bc6260a3a5ac
 - [`isUnit_teichmuller_sub`](06-phi_smul_oFlat-and-4-more.md#frag-cfdeaa78)
 
 **Used by:**
-- [`isTameType_of_roots`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/02-isTameType_of_roots.md#frag-1050c666) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
-- [`exists_kummerChart`](18-exists_kummerChart.md#frag-22e0d18c)
 - [`fixes_roots_iff_fixesLambda`](09-fixes_roots_iff_fixesLambda.md#frag-28e507a3)
+- [`exists_kummerChart`](18-exists_kummerChart.md#frag-22e0d18c)
+- [`isTameType_of_roots`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/02-isTameType_of_roots.md#frag-1050c666) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-faf9fd6f"></a>

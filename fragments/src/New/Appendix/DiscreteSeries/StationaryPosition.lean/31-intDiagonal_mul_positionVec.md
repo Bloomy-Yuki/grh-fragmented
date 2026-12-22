@@ -53,7 +53,7 @@ content_hash: da2e114d32da
 ## 1 · `intDiagonal_mul_positionVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d0a6e71f6d4b noted=d0a6e71f6d4b -->

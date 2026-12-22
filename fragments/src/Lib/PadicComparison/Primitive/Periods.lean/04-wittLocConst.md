@@ -42,24 +42,24 @@ content_hash: 950f5afda31b
 - [`wittFunctor`](../../Descent/TestCategory.lean/20-wittFunctor.md#frag-2174245b) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
-- [`wittLocConstCancelIso`](08-wittLocConstCancelIso.md#frag-1074f3cc)
-- [`exists_primitive_period_comparison`](14-exists_primitive_period_comparison.md#frag-22f839d7)
-- [`primitivePeriodMap_app_tmul`](10-primitivePeriodMap_app_tmul.md#frag-28aec163)
-- [`primitivePeriodMap_isBijective`](13-primitivePeriodMap_isBijective.md#frag-345cf9a7)
-- [`exists_period_map`](../../HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
-- [`primitivePeriodMap`](09-wittToPeriodAlg-and-1-more.md#frag-3dba3cb7)
-- [`wittLocConstToPeriodAlg`](07-wittLocConstToPeriodAlg.md#frag-8fbe32a2)
-- [`IsReductionMod.comp_wittLocConstBaseChange`](12-IsReductionMod.comp_wittLocConstBaseChange.md#frag-a23332bb)
 - [`coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed`](../../HodgeTate/PeriodMap.lean/04-coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed.md#frag-c764669c) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
-- [`wittLocConstBaseChange`](06-wittLocConstBaseChange.md#frag-e6322951)
+- [`exists_period_map`](../../HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 - [`wittIncludeRight`](05-wittIncludeRight.md#frag-ee6c135e)
+- [`wittLocConstBaseChange`](06-wittLocConstBaseChange.md#frag-e6322951)
+- [`wittLocConstToPeriodAlg`](07-wittLocConstToPeriodAlg.md#frag-8fbe32a2)
+- [`wittLocConstCancelIso`](08-wittLocConstCancelIso.md#frag-1074f3cc)
+- [`primitivePeriodMap`](09-wittToPeriodAlg-and-1-more.md#frag-3dba3cb7)
+- [`primitivePeriodMap_app_tmul`](10-primitivePeriodMap_app_tmul.md#frag-28aec163)
+- [`IsReductionMod.comp_wittLocConstBaseChange`](12-IsReductionMod.comp_wittLocConstBaseChange.md#frag-a23332bb)
+- [`primitivePeriodMap_isBijective`](13-primitivePeriodMap_isBijective.md#frag-345cf9a7)
+- [`exists_primitive_period_comparison`](14-exists_primitive_period_comparison.md#frag-22f839d7)
 <!-- /frag:links -->
 
 <a id="frag-0dd5adb7"></a>
 ## 1 · `wittLocConst` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0d8491b7ddb0 noted=0d8491b7ddb0 -->

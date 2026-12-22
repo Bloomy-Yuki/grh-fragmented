@@ -59,7 +59,7 @@ content_hash: 73f8bc048c12
 ## 1 · `frobE_pow_mul_apply_smul_n` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6693b948a287 noted=6693b948a287 -->

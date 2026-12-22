@@ -49,17 +49,17 @@ content_hash: 28c88e9544fa
 - [`mem_stdLevel_iff`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-51a51d57) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`omega_schrodingerOpAtN_directDatum`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/16-omega_schrodingerOpAtN_directDatum.md#frag-3c026d10) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`pairWeil_modDatum_stdLevel`](../KernelLaws.lean/09-pairWeil_modDatum_stdLevel.md#frag-860d28c1) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`ReadsAt.pairWeil_localDatum_of_mem_stdLevel`](../ThetaIntegrals.lean/17-ReadsAt.pairWeil_localDatum_of_mem_stdLevel.md#frag-c68a17a9) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [`descentPairing_translate`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/66-descentPairing_translate.md#frag-ec352c43) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`omega_schrodingerOpAtN_directDatum`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/16-omega_schrodingerOpAtN_directDatum.md#frag-3c026d10) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-eb8a9c22"></a>
 ## 1 · `pairWeil_schrodingerOp_of_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7451f3621d65 noted=7451f3621d65 -->

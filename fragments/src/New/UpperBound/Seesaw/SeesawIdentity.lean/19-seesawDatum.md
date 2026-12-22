@@ -43,17 +43,17 @@ content_hash: bf8423657494
 - [`evaluatedTensor`](17-evaluatedTensor.md#frag-807f90e7)
 
 **Used by:**
-- [`exists_isAdmissibleCombination_seesawDatum`](22-exists_isAdmissibleCombination_seesawDatum.md#frag-28481b82)
+- [`isInvariant_seesawDatum`](20-isInvariant_seesawDatum.md#frag-ddda22a3)
 - [`exists_lowerChainUpTo_poincareAt_eq`](21-exists_lowerChainUpTo_poincareAt_eq.md#frag-2da4408b)
+- [`exists_isAdmissibleCombination_seesawDatum`](22-exists_isAdmissibleCombination_seesawDatum.md#frag-28481b82)
 - [`seesaw_identity`](23-seesaw_identity.md#frag-883a758a)
-- [`isInvariant_seesawDatum`](20-isInvariant_seesawDatum.md#frag-be19b1b9)
 <!-- /frag:links -->
 
 <a id="frag-b11c02f5"></a>
 ## 1 · `seesawDatum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=30e3d6ba247c noted=30e3d6ba247c -->

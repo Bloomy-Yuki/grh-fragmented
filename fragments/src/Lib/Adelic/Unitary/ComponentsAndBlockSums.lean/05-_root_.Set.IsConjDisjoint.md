@@ -38,20 +38,20 @@ content_hash: c53af9448ef4
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_norm_schrodingerOp_le_of_isShortPair`](../../../Weil/DualPair/KernelDecay.lean/11-exists_norm_schrodingerOp_le_of_isShortPair.md#frag-0312c98d) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`pairTheta_decay_of_injective`](../../../Weil/DualPair/KernelDecay.lean/14-pairTheta_decay_of_injective.md#frag-03b6c443) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`hasIntegrableTerms_integrated_schrodingerOp`](../../../Weil/DualPair/ThetaIntegrals.lean/11-hasIntegrableTerms_integrated_schrodingerOp.md#frag-0de5ef91) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
-- [`pairTheta_decay_of_onto`](../../../Weil/DualPair/KernelDecay.lean/13-pairTheta_decay_of_onto.md#frag-2105172b) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`schrodingerOp_union`](../../../Weil/MixedModel/NamedData.lean/21-schrodingerOp_union.md#frag-23658e76) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`flipCoords_map_schrodingerOp`](../../../Weil/DualPair/Flip.lean/09-flipCoords_map_schrodingerOp.md#frag-53baca8f) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`Space.map_eq_zero_of_support_not_orthogonal`](../../../Weil/DualPair/ShortIsotropicVectors.lean/07-Space.map_eq_zero_of_support_not_orthogonal.md#frag-5b00b2c2) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
-- [`isConjDisjoint`](../../../../New/UpperBound/Objects/Columns.lean/10-embedGL_mem_supportedOn-and-2-more.md#frag-5fee434d) · `src/New/UpperBound/Objects/Columns.lean`
 - [`New.SiegelWeil.exists_zeroTerm_transferPoint_eq`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/36-New.SiegelWeil.exists_zeroTerm_transferPoint_eq.md#frag-6a91f151) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`exists_norm_pairWeil_schrodingerOp_mul_pow_le`](../../../Weil/DualPair/KernelDecay.lean/12-exists_norm_pairWeil_schrodingerOp_mul_pow_le.md#frag-74c10af4) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`map_schrodingerOp_eq_zero_of_invariant`](../../../Weil/DualPair/ShortIsotropicVectors.lean/09-map_schrodingerOp_eq_zero_of_invariant.md#frag-886bf185) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
-- [`G.detFin_of_mem_supportedOn`](../../../Weil/DualPair/FiniteAction.lean/05-G.detFin_of_mem_supportedOn.md#frag-b30f867c) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`finMultiplier_eq_of_supportedOn`](../../../Weil/Construction/FiniteMultiplier.lean/56-finMultiplier_eq_of_supportedOn.md#frag-c674c6e7) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`G.detFin_of_mem_supportedOn`](../../../Weil/DualPair/FiniteAction.lean/05-G.detFin_of_mem_supportedOn.md#frag-b30f867c) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`flipCoords_map_schrodingerOp`](../../../Weil/DualPair/Flip.lean/09-flipCoords_map_schrodingerOp.md#frag-53baca8f) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`exists_norm_schrodingerOp_le_of_isShortPair`](../../../Weil/DualPair/KernelDecay.lean/11-exists_norm_schrodingerOp_le_of_isShortPair.md#frag-0312c98d) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`exists_norm_pairWeil_schrodingerOp_mul_pow_le`](../../../Weil/DualPair/KernelDecay.lean/12-exists_norm_pairWeil_schrodingerOp_mul_pow_le.md#frag-74c10af4) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`pairTheta_decay_of_onto`](../../../Weil/DualPair/KernelDecay.lean/13-pairTheta_decay_of_onto.md#frag-2105172b) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`pairTheta_decay_of_injective`](../../../Weil/DualPair/KernelDecay.lean/14-pairTheta_decay_of_injective.md#frag-03b6c443) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`Space.map_eq_zero_of_support_not_orthogonal`](../../../Weil/DualPair/ShortIsotropicVectors.lean/07-Space.map_eq_zero_of_support_not_orthogonal.md#frag-5b00b2c2) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
+- [`map_schrodingerOp_eq_zero_of_invariant`](../../../Weil/DualPair/ShortIsotropicVectors.lean/09-map_schrodingerOp_eq_zero_of_invariant.md#frag-886bf185) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 - [`exists_tsum_thetaTerm_schrodingerOp_le`](../../../Weil/DualPair/ThetaIntegrals.lean/10-exists_tsum_thetaTerm_schrodingerOp_le.md#frag-c6afe3f3) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`hasIntegrableTerms_integrated_schrodingerOp`](../../../Weil/DualPair/ThetaIntegrals.lean/11-hasIntegrableTerms_integrated_schrodingerOp.md#frag-0de5ef91) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`schrodingerOp_union`](../../../Weil/MixedModel/NamedData.lean/21-schrodingerOp_union.md#frag-23658e76) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`isConjDisjoint`](../../../../New/UpperBound/Objects/Columns.lean/10-embedGL_mem_supportedOn-and-2-more.md#frag-5fee434d) · `src/New/UpperBound/Objects/Columns.lean`
 - [`IsSplitSquarefree.isConjDisjoint`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-db0443bc) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 <!-- /frag:links -->
 
@@ -59,7 +59,7 @@ content_hash: c53af9448ef4
 ## 1 · `_root_.Set.IsConjDisjoint` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=71d3f1775e49 noted=71d3f1775e49 -->

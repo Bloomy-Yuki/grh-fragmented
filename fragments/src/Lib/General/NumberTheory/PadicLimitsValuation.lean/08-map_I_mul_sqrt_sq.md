@@ -41,19 +41,19 @@ content_hash: 4486b0a965ab
 - [`sqrtNegD_sq`](../ImaginaryQuadraticField.lean/07-sqrtNegD_sq-and-1-more.md#frag-3cd7073b) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
-- [`piPrime_sq_of_ramified`](../../../../New/Derivatives/FormalGroup/Exponent.lean/10-piPrime_sq_of_ramified.md#frag-1cbaa8a2) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`norm_piPrime_le_norm_sqrt_neg`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/05-norm_piPrime_le_norm_sqrt_neg.md#frag-27b4f2c3) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`norm_primeNorm`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/03-norm_primeNorm.md#frag-2ad1ef87) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 - [`norm_piPrime`](../../../CM/FormalGroup/PrimeNotation.lean/17-norm_piPrime.md#frag-926045b2) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
-- [`smul_derivative_derivative_negLogTheta_mem`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/03-smul_derivative_derivative_negLogTheta_mem.md#frag-c7bf7816) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
 - [`piPrimeInt_dvd_natCast`](../../../CM/FormalGroup/PrimeNotation.lean/22-piPrimeInt_dvd_natCast.md#frag-dddf7962) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
+- [`piPrime_sq_of_ramified`](../../../../New/Derivatives/FormalGroup/Exponent.lean/10-piPrime_sq_of_ramified.md#frag-1cbaa8a2) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`norm_primeNorm`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/03-norm_primeNorm.md#frag-2ad1ef87) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`norm_piPrime_le_norm_sqrt_neg`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/05-norm_piPrime_le_norm_sqrt_neg.md#frag-27b4f2c3) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`smul_derivative_derivative_negLogTheta_mem`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/03-smul_derivative_derivative_negLogTheta_mem.md#frag-c7bf7816) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
 <!-- /frag:links -->
 
 <a id="frag-aa30b57a"></a>
 ## 1 · `map_I_mul_sqrt_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=728014c5e608 noted=728014c5e608 -->

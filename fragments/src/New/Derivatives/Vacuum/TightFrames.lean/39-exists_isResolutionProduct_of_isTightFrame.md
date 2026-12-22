@@ -76,9 +76,9 @@ content_hash: cf421bd754b4
 - [`thetaShift_prod`](../../../../Lib/Shimura/ComplexTheta/DimensionFormula.lean/28-thetaShift_prod.md#frag-5a44ced8) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 
 **Used by:**
+- [`exists_integral_isThetaFunction_twelveTaylor_eq`](../../Sharpness/BoundAttained.lean/10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-8dac9625) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
 - [`exists_isThetaProduct`](../IntegralVacuum.lean/09-exists_isThetaProduct.md#frag-4a38a739) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`exists_isVacuumExpansion`](../StandardDataProducts.lean/18-exists_isVacuumExpansion.md#frag-770edfdc) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`exists_integral_isThetaFunction_twelveTaylor_eq`](../../Sharpness/BoundAttained.lean/10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-8dac9625) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
 <!-- /frag:links -->
 
 <a id="frag-5aab8b7c"></a>

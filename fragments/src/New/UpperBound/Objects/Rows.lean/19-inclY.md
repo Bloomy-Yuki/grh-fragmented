@@ -42,10 +42,10 @@ content_hash: c041775b79ca
 - [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 
 **Used by:**
-- [`thetaKernelY_omega_pointDatumY_eq_smul`](24-thetaKernelY_omega_pointDatumY_eq_smul.md#frag-2cdeeb95)
 - [`formRep_liftY`](../RowChain.lean/17-formRep_liftY.md#frag-a48deedd) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`formRep_lowerChainUpTo_eq_lowerChainUpTo_smul`](../RowChain.lean/18-formRep_lowerChainUpTo_eq_lowerChainUpTo_smul.md#frag-bfac8735) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`pointDatumY`](23-LevelReductionsY-and-3-more.md#frag-cb14cb15)
+- [`thetaKernelY_omega_pointDatumY_eq_smul`](24-thetaKernelY_omega_pointDatumY_eq_smul.md#frag-36019bf1)
 - [`isAdmissibleCombination_pointDatumY`](../../Seesaw/GoodDatum.lean/14-isAdmissibleCombination_pointDatumY.md#frag-e25ef83b) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 <!-- /frag:links -->
 

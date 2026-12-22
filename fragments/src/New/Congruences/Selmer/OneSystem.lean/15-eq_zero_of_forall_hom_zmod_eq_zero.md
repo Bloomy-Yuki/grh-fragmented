@@ -50,7 +50,7 @@ content_hash: 6e1cb9625df7
 ## 1 · `eq_zero_of_forall_hom_zmod_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3bbb3768d4a1 noted=3bbb3768d4a1 -->

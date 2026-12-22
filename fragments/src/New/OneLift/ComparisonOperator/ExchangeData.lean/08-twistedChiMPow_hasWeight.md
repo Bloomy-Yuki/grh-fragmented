@@ -41,16 +41,16 @@ content_hash: 8d60d4e39876
 - [`chiM_hasWeight`](../../../Derivatives/Field/ChosenPlaces.lean/16-chiZero_hasWeight-and-1-more.md#frag-7d4830a3) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 
 **Used by:**
-- [`exists_isIntegralAndSmall_leftSideSeries`](../FirstFactors.lean/20-exists_isIntegralAndSmall_leftSideSeries.md#frag-138a91f3) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`isTameFor_twistedChiMPow`](33-isTameFor_twistedChiMPow.md#frag-13fcf867)
 - [`norm_mul_modKernelStdSpace_twistedChiMPow_le_one`](../FirstFactors.lean/17-norm_mul_modKernelStdSpace_twistedChiMPow_le_one.md#frag-16acd50d) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`exists_isIntegralAndSmall_leftSideSeries`](../FirstFactors.lean/20-exists_isIntegralAndSmall_leftSideSeries.md#frag-138a91f3) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 <!-- /frag:links -->
 
 <a id="frag-e4939fea"></a>
 ## 1 · `twistedChiMPow_hasWeight` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c2dba7bcf0a0 noted=c2dba7bcf0a0 -->

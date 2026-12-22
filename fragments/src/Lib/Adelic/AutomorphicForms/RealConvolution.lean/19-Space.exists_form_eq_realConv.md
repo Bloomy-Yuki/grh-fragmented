@@ -50,9 +50,9 @@ content_hash: 91264da5de78
 - [`Space.mem_levelSpace_formRep_iff`, `hasLevel_realConv`](08-Space.formRep_apply-and-2-more.md#frag-663415da)
 
 **Used by:**
-- [`New.Space.exists_kernel_form`](../../TraceFormula/OrbitalUnfolding.lean/02-New.Space.exists_kernel_form.md#frag-2e74c1a0) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`New.Space.exists_form_eq_tsum_of_fixesLeft`](29-New.Space.exists_form_eq_tsum_of_fixesLeft.md#frag-770efb04)
 - [`isForm_realConv`](../Cuspidality.lean/36-isForm_realConv.md#frag-f69eaa89) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`New.Space.exists_form_eq_tsum_of_fixesLeft`](29-New.Space.exists_form_eq_tsum_of_fixesLeft.md#frag-770efb04)
+- [`New.Space.exists_kernel_form`](../../TraceFormula/OrbitalUnfolding.lean/02-New.Space.exists_kernel_form.md#frag-2e74c1a0) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 <!-- /frag:links -->
 
 <a id="frag-00b74bc0"></a>

@@ -42,12 +42,12 @@ content_hash: 78fc6f46f034
 
 **Used by:**
 - [`IntegralFrame.isIntMatrix_iff_blocks`](../MixedModel/Slices.lean/21-IntegralFrame.isIntMatrix_iff_blocks.md#frag-072a32c7) · `src/Lib/Weil/MixedModel/Slices.lean`
-- [`IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/10-IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing.md#frag-141a6d82) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`IntegralFrame.stdColDatum_shear_of_isIntMatrix`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/06-IntegralFrame.stdColDatum_shear_of_isIntMatrix.md#frag-18aa3eeb) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`IntegralFrame.stdColDatum_mul_sub_smul`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/09-IntegralFrame.stdColDatum_mul_sub_smul.md#frag-88174e37) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`IntegralFrame.exists_stdRowDatum_eq_stdDatum`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/02-IntegralFrame.exists_stdRowDatum_eq_stdDatum.md#frag-9efa8800) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`IntegralFrame.blocks_mul_K`](../MixedModel/Slices.lean/22-IntegralFrame.blocks_mul_K.md#frag-ceee1d87) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`IntegralFrame.stdDatum_blocks`](../MixedModel/Slices.lean/23-IntegralFrame.stdDatum_blocks.md#frag-e75c9b71) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`IntegralFrame.exists_stdRowDatum_eq_stdDatum`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/02-IntegralFrame.exists_stdRowDatum_eq_stdDatum.md#frag-9efa8800) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`IntegralFrame.stdColDatum_shear_of_isIntMatrix`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/06-IntegralFrame.stdColDatum_shear_of_isIntMatrix.md#frag-18aa3eeb) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`IntegralFrame.stdColDatum_mul_sub_smul`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/09-IntegralFrame.stdColDatum_mul_sub_smul.md#frag-88174e37) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/10-IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing.md#frag-141a6d82) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
 <a id="frag-e9977ffe"></a>

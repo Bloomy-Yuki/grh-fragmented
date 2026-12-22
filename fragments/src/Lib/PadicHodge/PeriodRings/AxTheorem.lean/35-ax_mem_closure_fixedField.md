@@ -43,8 +43,8 @@ content_hash: 220f4ccaf93e
 
 **Used by:**
 - [`eventually_exists_coeff_eq_of_fixed`](../../Kisin/Charts.lean/49-eventually_exists_coeff_eq_of_fixed.md#frag-06aa09cb) · `src/Lib/PadicHodge/Kisin/Charts.lean`
-- [`New.Period.eq_zero_of_smul_eq_cyclotomicGp_zpow_smul`](../../TateSen.lean/05-New.Period.eq_zero_of_smul_eq_cyclotomicGp_zpow_smul.md#frag-0b3334a6) · `src/Lib/PadicHodge/TateSen.lean`
 - [`exists_algebraic_of_fixed_near_one`](36-exists_algebraic_of_fixed_near_one.md#frag-4694b580)
+- [`New.Period.eq_zero_of_smul_eq_cyclotomicGp_zpow_smul`](../../TateSen.lean/05-New.Period.eq_zero_of_smul_eq_cyclotomicGp_zpow_smul.md#frag-0b3334a6) · `src/Lib/PadicHodge/TateSen.lean`
 <!-- /frag:links -->
 
 <a id="frag-75cb241c"></a>

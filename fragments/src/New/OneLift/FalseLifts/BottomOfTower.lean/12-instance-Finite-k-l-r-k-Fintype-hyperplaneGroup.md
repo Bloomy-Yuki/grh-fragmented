@@ -45,7 +45,7 @@ content_hash: 452ae142ab5d
 ## 1 · `instance [Finite k] (l : r → k) : Fintype (hyperplaneGroup…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bb7c7280c80c noted=bb7c7280c80c -->

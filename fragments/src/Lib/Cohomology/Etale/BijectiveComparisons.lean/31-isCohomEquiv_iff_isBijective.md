@@ -40,15 +40,15 @@ content_hash: 6c7f462159f8
 - [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048)
 
 **Used by:**
+- [commands](32-H.push_bijective_of_isIso-and-1-more.md#frag-a83ee4ee)
 - [`isBijective_restrict_restrictScalars_iff`](../../SmoothBaseChange.lean/06-isBijective_restrict_restrictScalars_iff.md#frag-27a1d264) · `src/Lib/Cohomology/SmoothBaseChange.lean`
-- [`code`](32-H.push_bijective_of_isIso-and-1-more.md#frag-a83ee4ee)
 <!-- /frag:links -->
 
 <a id="frag-f1f6751a"></a>
 ## 1 · `isCohomEquiv_iff_isBijective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7d7288125b9f noted=7d7288125b9f -->

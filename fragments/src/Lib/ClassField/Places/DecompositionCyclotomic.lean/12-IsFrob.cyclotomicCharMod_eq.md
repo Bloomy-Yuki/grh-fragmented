@@ -41,20 +41,20 @@ content_hash: 331a9f05460c
 - [`eq_of_val_sub_lt_one`](06-eq_of_val_sub_lt_one-and-1-more.md#frag-03091369)
 
 **Used by:**
-- [`IsFrob.cyclotomicChar_eq`](15-IsFrob.cyclotomicChar_eq.md#frag-1073615c)
 - [`exists_reciprocity_character`](../../Global/ArtinReciprocity.lean/08-exists_reciprocity_character.md#frag-3066efb3) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
-- [`IsLocalGalois.map_conj_eq_pow_of_isFrob`](../TameInertia.lean/14-IsLocalGalois.map_conj_eq_pow_of_isFrob.md#frag-4f6f5a28) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`IsFrob.mem_ker_cyclotomicCharMod_iff`](13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-a97cdd7f)
-- [`sum_mul_commutatorLog_eq_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/37-sum_mul_commutatorLog_eq_of_isJacobiFamily.md#frag-b1cf1bd9) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`IsFrob.cyclotomicChar_eq`](15-IsFrob.cyclotomicChar_eq.md#frag-1073615c)
+- [`IsLocalGalois.map_conj_eq_pow_of_isFrob`](../TameInertia.lean/14-IsLocalGalois.map_conj_eq_pow_of_isFrob.md#frag-4f6f5a28) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`apply_eq_pow_of_isFrob`](../TameInertia.lean/16-isUniformiser_ell-and-2-more.md#frag-c652e741) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`exponent_eq_of_inertia`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/24-exponent_eq_of_inertia.md#frag-cf3223d1) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`sum_mul_commutatorLog_eq_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/37-sum_mul_commutatorLog_eq_of_isJacobiFamily.md#frag-b1cf1bd9) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 <!-- /frag:links -->
 
 <a id="frag-9676c5c1"></a>
 ## 1 · `IsFrob.cyclotomicCharMod_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4831c8319a7a noted=4831c8319a7a -->

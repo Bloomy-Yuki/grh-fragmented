@@ -46,7 +46,7 @@ content_hash: ab57a5745084
 ## 1 · `conjTranspose_skewSolution` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a1734c498646 noted=a1734c498646 -->

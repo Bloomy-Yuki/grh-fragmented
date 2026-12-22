@@ -51,7 +51,7 @@ content_hash: 707d17fb16fa
 ## 1 · `cast_columnCount_n_succ` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=82718461546e noted=82718461546e -->

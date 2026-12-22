@@ -27,7 +27,7 @@
 | 15 | [`exists_heckeAlgebra_ribetElement`](15-exists_heckeAlgebra_ribetElement.md) | lemma | 576–650 | — | — | ⬜ | *not described yet* |
 | 16 | [`exists_diagOp_mem_ellIntegralForms`](16-exists_diagOp_mem_ellIntegralForms.md) | lemma | 653–743 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FittingBlock.lean](../FittingBlock.lean/README.md) · [TiedTraces.lean](../TiedTraces.lean/README.md)
+**Uses files:** [`src/New/Congruences/FirstOrder/FittingBlock.lean`](../FittingBlock.lean/README.md) · [`src/New/Congruences/FirstOrder/TiedTraces.lean`](../TiedTraces.lean/README.md)
 
-**Used by files:** [DenominatorBound.lean](../DenominatorBound.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/DenominatorBound.lean`](../DenominatorBound.lean/README.md)
 <!-- /frag:index -->

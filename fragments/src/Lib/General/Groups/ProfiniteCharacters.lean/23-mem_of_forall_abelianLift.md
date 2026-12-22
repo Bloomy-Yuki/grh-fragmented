@@ -43,11 +43,11 @@ content_hash: 125291a4fb89
 - [`abelianLift_mk`](17-abelianLift_mk-and-2-more.md#frag-f40847b9)
 
 **Used by:**
+- [`artinMap_surjective`](../../../ClassField/Global/NormTheorems.lean/03-artinMap_surjective.md#frag-e091d257) · `src/Lib/ClassField/Global/NormTheorems.lean`
 - [`New.IsLocalArtin.exists_frob_of_isUniformiser`](../../../ClassField/Local/ArtinMap.lean/08-New.IsLocalArtin.exists_frob_of_isUniformiser.md#frag-04589913) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`abelianization_ext`](24-abelianization_ext.md#frag-9078de42)
 - [`denseRange_localArtin`](../../../ClassField/Local/ArtinMap.lean/20-denseRange_localArtin.md#frag-c2c6242b) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`exists_localArtin_eq_of_isFrob_pow`](../../../ClassField/Local/ArtinMap.lean/23-exists_localArtin_eq_of_isFrob_pow.md#frag-ca0e4062) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`artinMap_surjective`](../../../ClassField/Global/NormTheorems.lean/03-artinMap_surjective.md#frag-e091d257) · `src/Lib/ClassField/Global/NormTheorems.lean`
+- [`abelianization_ext`](24-abelianization_ext.md#frag-9078de42)
 <!-- /frag:links -->
 
 <a id="frag-e2958dad"></a>

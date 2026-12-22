@@ -48,6 +48,7 @@ content_hash: bdff05b2cfb3
 - [`U.mem_range_sum_left`](../../Adelic/Unitary/RationalPoints.lean/02-U.mem_range_sum_left.md#frag-be7e7ef7) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`mem_stdRatPoints_iff`](02-mem_stdRatPoints_iff.md#frag-604b8955)
 - [`mem_stdLevel`](../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`New.classSum_card_orbit`](../../Adelic/Hecke/ClassSums.lean/28-New.classSum_card_orbit.md#frag-f1c3d2b9) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
 - [`New.mass_eq_mass_succ_mul_normDensity`](../OneVector/SiegelClassSum.lean/19-New.mass_eq_mass_succ_mul_normDensity.md#frag-1e15e9e7) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
@@ -124,7 +125,7 @@ end New
 
 end MassBasic
 ```
-<sub>`frag:82396b57` · L200–229 · uses [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`normOneLatticeVectors`](05-normOneLatticeVectors.md#frag-2f2ba49d), [`stdLevel`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`image_normOneLatticeVectors_eq_orbit_inter`](07-image_normOneLatticeVectors_eq_orbit_inter.md#frag-2b6c78ce), [`U.blockSumOne`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-67449981), [`U.mem_range_sum_left`](../../Adelic/Unitary/RationalPoints.lean/02-U.mem_range_sum_left.md#frag-be7e7ef7), [`mem_stdRatPoints_iff`](02-mem_stdRatPoints_iff.md#frag-604b8955) +3 more</sub>
+<sub>`frag:82396b57` · L200–229 · uses [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`normOneLatticeVectors`](05-normOneLatticeVectors.md#frag-2f2ba49d), [`stdLevel`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`image_normOneLatticeVectors_eq_orbit_inter`](07-image_normOneLatticeVectors_eq_orbit_inter.md#frag-2b6c78ce), [`U.blockSumOne`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-67449981), [`U.mem_range_sum_left`](../../Adelic/Unitary/RationalPoints.lean/02-U.mem_range_sum_left.md#frag-be7e7ef7), [`mem_stdRatPoints_iff`](02-mem_stdRatPoints_iff.md#frag-604b8955) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

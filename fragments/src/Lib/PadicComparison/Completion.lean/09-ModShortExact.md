@@ -39,12 +39,12 @@ content_hash: fbade65f8dfa
 - [`moduleCoeff`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`modShortExact_of_isSMulRegular_of_isReductionMod`](10-modShortExact_of_isSMulRegular_of_isReductionMod.md#frag-0dbe9f6b)
-- [`HasFlatBaseChange.isBijective_of_isReductionMod`](21-HasFlatBaseChange.isBijective_of_isReductionMod.md#frag-204097de)
-- [`exists_ellAdicCoeff_modShortExact`](../../Cohomology/Etale/EllAdicCohomology.lean/09-exists_ellAdicCoeff_modShortExact.md#frag-4db9ccb1) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
-- [`Comparison.IsBijective.of_mod`](14-Comparison.IsBijective.of_mod.md#frag-6cf68600)
-- [`ModShortExact.exists_smul_eq_of_push_eq_zero`, `modShortExact_of_isReductionMod`](11-modShortExact_of_isReductionMod-and-1-more.md#frag-93a7ba54)
 - [`exists_ellAdicCoeff_modShortExact_pow`](../../Cohomology/Etale/EllAdicCohomology.lean/08-exists_ellAdicCoeff_modShortExact_pow.md#frag-c7b7c8b0) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
+- [`exists_ellAdicCoeff_modShortExact`](../../Cohomology/Etale/EllAdicCohomology.lean/09-exists_ellAdicCoeff_modShortExact.md#frag-4db9ccb1) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
+- [`modShortExact_of_isSMulRegular_of_isReductionMod`](10-modShortExact_of_isSMulRegular_of_isReductionMod.md#frag-0dbe9f6b)
+- [`modShortExact_of_isReductionMod`, `ModShortExact.exists_smul_eq_of_push_eq_zero`](11-modShortExact_of_isReductionMod-and-1-more.md#frag-ff42d016)
+- [`Comparison.IsBijective.of_mod`](14-Comparison.IsBijective.of_mod.md#frag-6cf68600)
+- [`HasFlatBaseChange.isBijective_of_isReductionMod`](21-HasFlatBaseChange.isBijective_of_isReductionMod.md#frag-204097de)
 - [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d1f4ab1a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: fbade65f8dfa
 ## 1 · `ModShortExact` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=53f27229e638 noted=53f27229e638 -->

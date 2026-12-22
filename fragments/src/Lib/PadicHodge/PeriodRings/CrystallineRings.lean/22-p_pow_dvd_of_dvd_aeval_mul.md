@@ -51,7 +51,7 @@ content_hash: 269c7e08a840
 ## 1 · `p_pow_dvd_of_dvd_aeval_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=697ef44e30a6 noted=697ef44e30a6 -->

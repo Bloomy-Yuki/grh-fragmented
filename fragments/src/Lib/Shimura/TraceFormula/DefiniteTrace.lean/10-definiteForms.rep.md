@@ -46,17 +46,17 @@ content_hash: a4252867a7a6
 
 **Used by:**
 - [`finite_definiteForms_and_trace_eq_finsum_definiteClass`](24-finite_definiteForms_and_trace_eq_finsum_definiteClass.md#frag-0ef0c25e)
-- [`trace_definiteForms_eq_finsum_countTerm`](26-trace_definiteForms_eq_finsum_countTerm.md#frag-61fbd089)
-- [`New.Variety.occursInWeight_of_isTestEigenform`](../../Transfer/WeightOccurs.lean/09-New.Variety.occursInWeight_of_isTestEigenform.md#frag-8df3c4d6) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`trace_definiteForms_eq_finsum_definiteClass`](25-finite_definiteForms-and-1-more.md#frag-9b28983d)
+- [`trace_definiteForms_eq_finsum_countTerm`](26-trace_definiteForms_eq_finsum_countTerm.md#frag-61fbd089)
 - [`New.Variety.trace_definiteForms_rep_eq_zero_of_isNullHecke`](../../Transfer/WeightOccurs.lean/07-New.Variety.trace_definiteForms_rep_eq_zero_of_isNullHecke.md#frag-cf53a7eb) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`New.Variety.occursInWeight_of_isTestEigenform`](../../Transfer/WeightOccurs.lean/09-New.Variety.occursInWeight_of_isTestEigenform.md#frag-8df3c4d6) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 <!-- /frag:links -->
 
 <a id="frag-744bb9b0"></a>
 ## 1 · `definiteForms.rep` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b219b8271381 noted=b219b8271381 -->

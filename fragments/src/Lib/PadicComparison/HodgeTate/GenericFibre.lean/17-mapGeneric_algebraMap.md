@@ -42,18 +42,18 @@ content_hash: b35da64a155f
 - [`GenericRing`](02-GenericRing.md#frag-0114f308)
 
 **Used by:**
-- [`PadicTest.le_ker_of_tiltNearZeros_le_ker`](../../Primitive/PeriodCoefficients.lean/20-PadicTest.le_ker_of_tiltNearZeros_le_ker.md#frag-645c76bb) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`exists_isTodaCancellation_etaClass`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-904cf6bb) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`exists_periodAlg_iso_genericAlg`](24-exists_periodAlg_iso_genericAlg.md#frag-f561851e)
 - [`hasZariskiDescent_genericOver`](27-hasZariskiDescent_genericOver.md#frag-a18c2313)
 - [`toGenericPoints`](../../Primitive/ComparisonTheorem.lean/03-toGenericPoints.md#frag-a6f624b9) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`exists_periodAlg_iso_genericAlg`](24-exists_periodAlg_iso_genericAlg.md#frag-f561851e)
+- [`PadicTest.le_ker_of_tiltNearZeros_le_ker`](../../Primitive/PeriodCoefficients.lean/20-PadicTest.le_ker_of_tiltNearZeros_le_ker.md#frag-645c76bb) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-e5094e88"></a>
 ## 1 · `mapGeneric_algebraMap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d41ad25011b7 noted=d41ad25011b7 -->

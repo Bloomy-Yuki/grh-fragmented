@@ -39,16 +39,16 @@ content_hash: 87f1e4ecad4c
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_eigenvector_of_trace_identity`](24-exists_eigenvector_of_trace_identity.md#frag-45041bee)
-- [`exists_eigenvector_of_trace_mul_eq`](23-exists_eigenvector_of_trace_mul_eq.md#frag-6645e740)
 - [`apply_mem_inf_iInf_maxGenEigenspace_of_commute_restrict`](17-apply_mem_inf_iInf_maxGenEigenspace_of_commute_restrict.md#frag-eca8a5b0)
+- [`exists_eigenvector_of_trace_mul_eq`](23-exists_eigenvector_of_trace_mul_eq.md#frag-6645e740)
+- [`exists_eigenvector_of_trace_identity`](24-exists_eigenvector_of_trace_identity.md#frag-45041bee)
 <!-- /frag:links -->
 
 <a id="frag-259f7c46"></a>
 ## 1 · `apply_mem_iInf_maxGenEigenspace_of_commute` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8645a1106002 noted=8645a1106002 -->

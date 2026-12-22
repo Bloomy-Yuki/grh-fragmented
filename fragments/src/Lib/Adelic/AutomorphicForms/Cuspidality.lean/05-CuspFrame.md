@@ -40,16 +40,16 @@ content_hash: 966b5956a4d3
 - [`latticeBall`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-0719ed8a) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 
 **Used by:**
-- [`Space.CuspFrame.radicalCovered`](20-Space.CuspFrame.radicalCovered.md#frag-2397e0de)
-- [`Space.exists_cuspFrame`](21-Space.exists_cuspFrame.md#frag-809fcbcd)
 - [`Space.nonempty_cuspFrame`](12-Space.nonempty_cuspFrame.md#frag-9894bd7a)
+- [`Space.CuspFrame.radicalCovered`](20-Space.CuspFrame.radicalCovered.md#frag-2397e0de)
+- [`Space.exists_cuspFrame`](21-Space.exists_cuspFrame.md#frag-c7acf2e5)
 <!-- /frag:links -->
 
 <a id="frag-e456cb68"></a>
 ## 1 · `CuspFrame` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5a95d1a4832e noted=5a95d1a4832e -->

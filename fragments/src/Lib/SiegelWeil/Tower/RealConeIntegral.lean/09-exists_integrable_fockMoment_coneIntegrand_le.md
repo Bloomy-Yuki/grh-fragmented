@@ -59,8 +59,8 @@ content_hash: 7732c0893538
 - [`fockMoment_realWeil_le`](../../../Weil/Fock/WeightedNorms.lean/20-fockMoment_realWeil_le.md#frag-86354491) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 
 **Used by:**
-- [`integrable_coneIntegrand`](11-integrable_coneIntegrand.md#frag-057063b1)
 - [`integrable_theta_cone`](../LargeSideConstantTerm.lean/08-integrable_theta_cone.md#frag-fa1b89e7) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`integrable_coneIntegrand`](11-integrable_coneIntegrand.md#frag-057063b1)
 <!-- /frag:links -->
 
 <a id="frag-6646e16a"></a>

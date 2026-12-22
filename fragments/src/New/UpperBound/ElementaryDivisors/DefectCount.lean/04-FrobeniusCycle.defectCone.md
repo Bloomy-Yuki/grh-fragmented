@@ -40,22 +40,22 @@ content_hash: 3ac98fbcbe10
 - [`defectWeight`](../TwistingData.lean/05-P-and-9-more.md#frag-ebf857df) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
-- [`FrobeniusCycle.finrank_defectConditions_mul_pow_le`](26-FrobeniusCycle.finrank_defectConditions_mul_pow_le.md#frag-041ff79d)
-- [`FrobeniusCycle.permStep_mem_defectCone_iff`](32-FrobeniusCycle.permStep_mem_defectCone_iff.md#frag-0b0817b6)
-- [`FrobeniusCycle.exists_finrank_defectConditions_le_volume`](27-FrobeniusCycle.exists_finrank_defectConditions_le_volume.md#frag-1c50b830)
+- [`FrobeniusCycle.convex_defectCone_inter_degreeSlab`](05-FrobeniusCycle.convex_defectCone_inter_degreeSlab.md#frag-99b30c8f)
+- [`FrobeniusCycle.exists_mem_defectCone_sum_le`](23-FrobeniusCycle.exists_mem_defectCone_sum_le.md#frag-d7151d04)
 - [`FrobeniusCycle.smul_add_mem_defectCone_inter_degreeSlab`](24-FrobeniusCycle.smul_add_mem_defectCone_inter_degreeSlab.md#frag-2fa92466)
+- [`FrobeniusCycle.div_mem_defectCone_inter_degreeSlab`](25-FrobeniusCycle.div_mem_defectCone_inter_degreeSlab.md#frag-a60ea6e6)
+- [`FrobeniusCycle.finrank_defectConditions_mul_pow_le`](26-FrobeniusCycle.finrank_defectConditions_mul_pow_le.md#frag-1832e9a5)
+- [`FrobeniusCycle.exists_finrank_defectConditions_le_volume`](27-FrobeniusCycle.exists_finrank_defectConditions_le_volume.md#frag-1c50b830)
+- [`FrobeniusCycle.permStep_mem_defectCone_iff`](32-FrobeniusCycle.permStep_mem_defectCone_iff.md#frag-0b0817b6)
 - [`FrobeniusCycle.prod_mul_volume_defectCone_inter_degreeSlab`](33-FrobeniusCycle.prod_mul_volume_defectCone_inter_degreeSlab.md#frag-7f839771)
 - [`FrobeniusCycle.index_mul_finrank_defectConditions_le`](34-FrobeniusCycle.index_mul_finrank_defectConditions_le.md#frag-8248c1ef)
-- [`FrobeniusCycle.convex_defectCone_inter_degreeSlab`](05-FrobeniusCycle.convex_defectCone_inter_degreeSlab.md#frag-99b30c8f)
-- [`FrobeniusCycle.div_mem_defectCone_inter_degreeSlab`](25-FrobeniusCycle.div_mem_defectCone_inter_degreeSlab.md#frag-a60ea6e6)
-- [`FrobeniusCycle.exists_mem_defectCone_sum_le`](23-FrobeniusCycle.exists_mem_defectCone_sum_le.md#frag-d7151d04)
 <!-- /frag:links -->
 
 <a id="frag-1df1539d"></a>
 ## 1 · `FrobeniusCycle.defectCone` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=446f12b84fff noted=446f12b84fff -->

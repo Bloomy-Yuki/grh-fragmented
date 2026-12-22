@@ -49,7 +49,7 @@ content_hash: d77bbf9bd09a
 ## 1 · `matchedPoly_of_isEmpty` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=df582bbe6670 noted=df582bbe6670 -->

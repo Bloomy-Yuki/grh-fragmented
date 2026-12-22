@@ -47,7 +47,7 @@ content_hash: da3654bb6031
 ## 1 · `smul_mem_span_of_forall_smul_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d7f309f79025 noted=d7f309f79025 -->

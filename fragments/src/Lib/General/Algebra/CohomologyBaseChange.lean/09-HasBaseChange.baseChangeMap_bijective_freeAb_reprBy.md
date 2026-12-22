@@ -50,10 +50,10 @@ content_hash: a0d54d481c1c
 - [`Comparison.bijective_iff_of_comm_sq`](../LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-0b085fb7) · `src/Lib/General/Algebra/LongExactSequences.lean`
 
 **Used by:**
-- [`one_tmul_eq_zero_of_tensorPush`](../../../PadicComparison/Descent/AlmostDescent.lean/17-one_tmul_eq_zero_of_tensorPush.md#frag-034f5b4f) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`IsAffinelyCovered.hasFlatBaseChange`](../../../PadicComparison/Descent/TestCovers.lean/26-IsAffinelyCovered.hasFlatBaseChange.md#frag-1b49dc2a) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`hasFlatBaseChange_freeAb_reprBy`](10-hasFlatBaseChange_freeAb_reprBy.md#frag-3e24a0b8)
 - [`HasFlatBaseChange.pdReduction_reprBy`](../../../PadicComparison/Crystalline/ComparisonMap.lean/26-HasFlatBaseChange.pdReduction_reprBy.md#frag-6b108506) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`one_tmul_eq_zero_of_tensorPush`](../../../PadicComparison/Descent/AlmostDescent.lean/17-one_tmul_eq_zero_of_tensorPush.md#frag-034f5b4f) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`IsAffinelyCovered.hasFlatBaseChange`](../../../PadicComparison/Descent/TestCovers.lean/26-IsAffinelyCovered.hasFlatBaseChange.md#frag-1b49dc2a) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 <!-- /frag:links -->
 
 <a id="frag-cf2d1875"></a>

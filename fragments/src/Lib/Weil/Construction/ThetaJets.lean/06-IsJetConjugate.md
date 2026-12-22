@@ -43,19 +43,19 @@ content_hash: 47254e066b9f
 - [`Space.jetSeries`](02-Space.IsStd-and-3-more.md#frag-b39ef381)
 
 **Used by:**
+- [`IsThetaProduct.isJetConjugate_of_map_taylorAtZero_eq`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/30-IsThetaProduct.isJetConjugate_of_map_taylorAtZero_eq.md#frag-b3d5e14b) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`New.Parameters.IsJetConjugation`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/02-New.Parameters.IsJetConjugation.md#frag-1518bf43) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`Parameters.map_jet_eq_integral`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/22-Parameters.map_jet_eq_integral.md#frag-5ed4454f) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`New.Space.map_selfDualAddChar_of_isJetConjugate`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/03-New.Space.map_selfDualAddChar_of_isJetConjugate.md#frag-987e9701) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`map_apply_finVec`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/07-map_apply_finVec.md#frag-98803a61) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`IsThetaProduct.isJetConjugate_of_map_taylorAtZero_eq`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/30-IsThetaProduct.isJetConjugate_of_map_taylorAtZero_eq.md#frag-aa5104a1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`New.Parameters.exists_isJetConjugation`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/04-New.Parameters.exists_isJetConjugation.md#frag-f343c5be) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`map_apply_finVec`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/07-map_apply_finVec.md#frag-98803a61) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`Parameters.map_jet_eq_integral`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/22-Parameters.map_jet_eq_integral.md#frag-5ed4454f) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-a2820de0"></a>
 ## 1 · `IsJetConjugate` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fc84f3fec4f0 noted=fc84f3fec4f0 -->

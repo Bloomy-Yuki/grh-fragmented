@@ -51,7 +51,7 @@ content_hash: 24c655fec877
 ## 1 · `exists_sum_one_eq_mul_mul_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b848cde225fd noted=b848cde225fd -->

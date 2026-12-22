@@ -40,15 +40,15 @@ content_hash: 58e2dbe6585c
 - [`atGeneric`](06-atGeneric.md#frag-51ef456b)
 
 **Used by:**
-- [`exists_expMap_apply_cmEmbedding_eq_smul`](../ModelExists.lean/06-exists_expMap_apply_cmEmbedding_eq_smul.md#frag-48fbb760) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 - [`New.Uniformisation.isPosRiemann_of_hasThetaCoords`](../AppellHumbert.lean/10-New.Uniformisation.isPosRiemann_of_hasThetaCoords.md#frag-66adc946) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
+- [`exists_expMap_apply_cmEmbedding_eq_smul`](../ModelExists.lean/06-exists_expMap_apply_cmEmbedding_eq_smul.md#frag-48fbb760) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 <!-- /frag:links -->
 
 <a id="frag-f52da819"></a>
 ## 1 · `atGeneric_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aac2b015ef4c noted=aac2b015ef4c -->

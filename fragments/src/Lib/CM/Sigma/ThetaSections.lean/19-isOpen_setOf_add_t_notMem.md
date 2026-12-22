@@ -40,15 +40,15 @@ content_hash: fac2d93d897b
 
 **Used by:**
 - [`mul_sigma_mul_deriv_sigma_eq_of_mul_sigma_sq_eq`](20-mul_sigma_mul_deriv_sigma_eq_of_mul_sigma_sq_eq.md#frag-3b57b422)
-- [`taylorAtZero_congr`](50-constantCoeff_taylorVia-and-3-more.md#frag-463de27f)
 - [`sigma_sq_eq_translatedX_mul_theta_sq`](21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-c74322c4)
+- [`taylorAtZero_congr`](50-constantCoeff_taylorVia-and-3-more.md#frag-463de27f)
 <!-- /frag:links -->
 
 <a id="frag-c96adb28"></a>
 ## 1 · `isOpen_setOf_add_t_notMem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dd68e1a518d7 noted=dd68e1a518d7 -->

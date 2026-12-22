@@ -55,7 +55,7 @@ content_hash: c201fa199ef7
 ## 1 · `comp_ofGalPlus_mem_Z1` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=939698446ef6 noted=939698446ef6 -->

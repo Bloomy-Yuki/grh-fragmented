@@ -39,16 +39,16 @@ content_hash: 2c2dada82e87
 - [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`realSlice_eq_slice_placeMatrices_symm`](13-realSlice_eq_slice_placeMatrices_symm.md#frag-81eb72d2)
 - [`exists_isSchwartzVector_realSlice_bump`](16-exists_isSchwartzVector_realSlice_bump.md#frag-4f43b95b)
 - [`exists_isSchwartzVector_exchangeSection`](17-exists_isSchwartzVector_exchangeSection.md#frag-53ce74ec)
-- [`realSlice_eq_slice_placeMatrices_symm`](13-realSlice_eq_slice_placeMatrices_symm.md#frag-81eb72d2)
 <!-- /frag:links -->
 
 <a id="frag-d5a0c540"></a>
 ## 1 · `placeMatrices` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2b8e33fe849e noted=2b8e33fe849e -->

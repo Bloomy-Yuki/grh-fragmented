@@ -42,20 +42,20 @@ content_hash: 43b48a92adc8
 - [`SqZeroExt.fst`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-07f7c8cb) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
+- [`IsTangentPoly.hasJacobianRatio_eval_div`](09-IsTangentPoly.hasJacobianRatio_eval_div.md#frag-d2e44dac)
 - [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-0058d610)
+- [`exists_diagonal_local_terms`](19-exists_diagonal_local_terms.md#frag-f625b94b)
+- [`exists_diagonal_map_scaledGraph_eq_sum_pointClass`](20-exists_diagonal_map_scaledGraph_eq_sum_pointClass.md#frag-d7e46406)
 - [`exists_diagonal_pointClass`](21-exists_diagonal_pointClass.md#frag-274033e2)
 - [`New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne`](../../PointClass/ProjectiveNonvanishing.lean/25-New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne.md#frag-69f555d7) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`New.Variety.ellAdicCohom.woods_hole`](../../WoodsHole.lean/05-New.Variety.ellAdicCohom.woods_hole.md#frag-9c0cde14) · `src/Lib/Cohomology/WoodsHole.lean`
-- [`IsTangentPoly.hasJacobianRatio_eval_div`](09-IsTangentPoly.hasJacobianRatio_eval_div.md#frag-d2e44dac)
-- [`exists_diagonal_map_scaledGraph_eq_sum_pointClass`](20-exists_diagonal_map_scaledGraph_eq_sum_pointClass.md#frag-d7e46406)
-- [`exists_diagonal_local_terms`](19-exists_diagonal_local_terms.md#frag-f625b94b)
 <!-- /frag:links -->
 
 <a id="frag-1d2b5ae2"></a>
 ## 1 · `HasJacobianRatio` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1633bd1cf82c noted=1633bd1cf82c -->

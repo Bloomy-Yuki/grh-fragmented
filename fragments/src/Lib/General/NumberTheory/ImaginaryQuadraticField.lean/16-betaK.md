@@ -40,44 +40,44 @@ content_hash: bb02392d7779
 - [`sqrtNegD_sq`](07-sqrtNegD_sq-and-1-more.md#frag-3cd7073b)
 
 **Used by:**
-- [`eq_map_betaK_pow_iff`](29-eq_map_betaK_pow_iff.md#frag-06a886df)
-- [`mem_torsionBySet_of_pow_smul_eq_zero_of_torsionClass_inv_mulVec_eq_zero`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/08-mem_torsionBySet_of_pow_smul_eq_zero_of_torsionClass_inv_mul.md#frag-07db0e61) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`pel_good_of_safe`](../../../Shimura/IntegralModel/PELDataExistence.lean/07-pel_good_of_safe.md#frag-1009d6c1) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
-- [`q_eq_iff_chiK_ne_neg_one`](34-q_eq_iff_chiK_ne_neg_one.md#frag-10689860)
-- [`CMLattice.exists_latticeModule_eq_scaledIdeal`](../../../CM/GoodReduction.lean/12-CMLattice.exists_latticeModule_eq_scaledIdeal.md#frag-147d82bb) · `src/Lib/CM/GoodReduction.lean`
-- [`adjoin_betaKInE_zetaInt_eq_top`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/14-differentIdeal_eq_span_derivative_cyclotomic-and-2-more.md#frag-1a72b140) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`betaKInE`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`New.GaloisRep.exists_padicRep_of_pel`](../../../GaloisRep/Main/SeedRepresentation.lean/15-New.GaloisRep.exists_padicRep_of_pel.md#frag-20611e7c) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`QuadField.exists_map_eq_and_map_star_eq_pow`](../PadicLimitsValuation.lean/07-QuadField.exists_map_eq_and_map_star_eq_pow.md#frag-2d2b4567) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
-- [`New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/35-New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup.md#frag-2f6a2a93) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q`](../../../Shimura/HeckeTower/HeckeData.lean/11-New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q.md#frag-31cdee30) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`torsionPoint_comp_of_heckeIsogeny`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/17-torsionPoint_comp_of_heckeIsogeny.md#frag-3233c3a2) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`IsSplitPrimeToDisc.of_mem`](../../../GaloisRep/Main/QuadraticStep.lean/09-IsSplitPrimeToDisc.of_mem.md#frag-3a180ed5) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
-- [`isCoprime_of_pow_add_conj_pow_eq`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/21-isCoprime_of_pow_add_conj_pow_eq.md#frag-43101de5) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`New.Variety.exists_model`](../../../Shimura/IntegralModel/TowerExistence.lean/13-New.Variety.exists_model.md#frag-4a348aab) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`QuadField.star_ne_of_chiK_eq_one`](../../../CM/FormalGroup/PrimeNotation.lean/23-QuadField.star_ne_of_chiK_eq_one.md#frag-5158e09b) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
-- [`New.Variety.UniversalFamily.GraphClosure.congruenceRelation`](../../../Shimura/IntegralModel/TowerExistence.lean/03-New.Variety.UniversalFamily.GraphClosure.congruenceRelation.md#frag-59a94b8b) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`pow_smul_conj_pow_smul_eq_zero`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/11-pow_smul_conj_pow_smul_eq_zero.md#frag-706d8ba1) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`CMLattice.quadGen_mem_quadInt`](../SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-7b172497) · `src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`
-- [`star_betaK`, `betaK_mul_one_sub`](17-coe_betaK-and-2-more.md#frag-84680850)
-- [`exists_forall_dvd_exists_isSafeGoodPEL`](../../../Shimura/IntegralModel/PELDataExistence.lean/17-exists_forall_dvd_exists_isSafeGoodPEL.md#frag-928c641f) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
-- [`IsSafeGoodPEL`](../../../Shimura/IntegralModel/PELDataExistence.lean/16-IsSafeGoodPEL.md#frag-a4f4373b) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
-- [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](../../../CM/GoodReduction.lean/10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-b57a6a64) · `src/Lib/CM/GoodReduction.lean`
-- [`sqrtNegDInt`](18-sqrtNegDInt.md#frag-c49668f4)
 - [`QuadField.linearIndependent_mul_basis`](../../../CM/GoodReduction.lean/05-QuadField.linearIndependent_mul_basis.md#frag-c5091cba) · `src/Lib/CM/GoodReduction.lean`
-- [`exists_apply_eq_conj_pow_smul_of_comp_eq_zero`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/31-exists_apply_eq_conj_pow_smul_of_comp_eq_zero.md#frag-c6d90852) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`mem_torsionBySet_of_pow_smul_eq_zero_of_torsionPoint_comp_eq_zero`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/16-mem_torsionBySet_of_pow_smul_eq_zero_of_torsionPoint_comp_eq.md#frag-c7168a3c) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](../../../CM/GoodReduction.lean/10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-b57a6a64) · `src/Lib/CM/GoodReduction.lean`
+- [`CMLattice.exists_latticeModule_eq_scaledIdeal`](../../../CM/GoodReduction.lean/12-CMLattice.exists_latticeModule_eq_scaledIdeal.md#frag-147d82bb) · `src/Lib/CM/GoodReduction.lean`
 - [`QuadField.area_eq_of_eq_scaledIdeal`](../../../CM/GoodReduction.lean/15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-e0948090) · `src/Lib/CM/GoodReduction.lean`
-- [`exists_comp_eq_and_eq_of_sectionCount_eq`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/34-exists_comp_eq_and_eq_of_sectionCount_eq.md#frag-e77fe6e7) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`IsSplitPrimeToDisc.of_mem`](../../../GaloisRep/Main/QuadraticStep.lean/09-IsSplitPrimeToDisc.of_mem.md#frag-3a180ed5) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 - [`New.GaloisRep.isSplitPrimeToDisc_below_of_prime_norm`](../../../GaloisRep/Main/SeedRepresentation.lean/06-New.GaloisRep.isSplitPrimeToDisc_below_of_prime_norm.md#frag-ea341c70) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.exists_padicRep_of_pel`](../../../GaloisRep/Main/SeedRepresentation.lean/15-New.GaloisRep.exists_padicRep_of_pel.md#frag-20611e7c) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`star_betaK`, `betaK_mul_one_sub`](17-coe_betaK-and-2-more.md#frag-84680850)
+- [`sqrtNegDInt`](18-sqrtNegDInt.md#frag-c49668f4)
+- [`eq_map_betaK_pow_iff`](29-eq_map_betaK_pow_iff.md#frag-39817e28)
+- [`q_eq_iff_chiK_ne_neg_one`](34-q_eq_iff_chiK_ne_neg_one.md#frag-10689860)
+- [`QuadField.exists_map_eq_and_map_star_eq_pow`](../PadicLimitsValuation.lean/07-QuadField.exists_map_eq_and_map_star_eq_pow.md#frag-2d2b4567) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
+- [`CMLattice.quadGen_mem_quadInt`](../SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-7b172497) · `src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`
+- [`mem_torsionBySet_of_pow_smul_eq_zero_of_torsionClass_inv_mulVec_eq_zero`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/08-mem_torsionBySet_of_pow_smul_eq_zero_of_torsionClass_inv_mul.md#frag-418fcfe3) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`pow_smul_conj_pow_smul_eq_zero`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/11-pow_smul_conj_pow_smul_eq_zero.md#frag-706d8ba1) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`mem_torsionBySet_of_pow_smul_eq_zero_of_torsionPoint_comp_eq_zero`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/16-mem_torsionBySet_of_pow_smul_eq_zero_of_torsionPoint_comp_eq.md#frag-c7168a3c) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`torsionPoint_comp_of_heckeIsogeny`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/17-torsionPoint_comp_of_heckeIsogeny.md#frag-3233c3a2) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`exists_apply_eq_conj_pow_smul_of_comp_eq_zero`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/31-exists_apply_eq_conj_pow_smul_of_comp_eq_zero.md#frag-c6d90852) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`exists_comp_eq_and_eq_of_sectionCount_eq`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/34-exists_comp_eq_and_eq_of_sectionCount_eq.md#frag-e77fe6e7) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/35-New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup.md#frag-2f6a2a93) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`New.GaloisRep.IsSplitPrimeToDisc`](../../../Shimura/HeckeTower/HeckeData.lean/10-New.GaloisRep.IsSplitPrimeToDisc.md#frag-ef8a72c0) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q`](../../../Shimura/HeckeTower/HeckeData.lean/11-New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q.md#frag-31cdee30) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`pel_good_of_safe`](../../../Shimura/IntegralModel/PELDataExistence.lean/07-pel_good_of_safe.md#frag-1009d6c1) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
+- [`IsSafeGoodPEL`](../../../Shimura/IntegralModel/PELDataExistence.lean/16-IsSafeGoodPEL.md#frag-a4f4373b) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
+- [`exists_forall_dvd_exists_isSafeGoodPEL`](../../../Shimura/IntegralModel/PELDataExistence.lean/17-exists_forall_dvd_exists_isSafeGoodPEL.md#frag-928c641f) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
+- [`New.Variety.UniversalFamily.GraphClosure.congruenceRelation`](../../../Shimura/IntegralModel/TowerExistence.lean/03-New.Variety.UniversalFamily.GraphClosure.congruenceRelation.md#frag-59a94b8b) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`New.Variety.exists_model`](../../../Shimura/IntegralModel/TowerExistence.lean/13-New.Variety.exists_model.md#frag-4a348aab) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`betaKInE`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`adjoin_betaKInE_zetaInt_eq_top`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/14-differentIdeal_eq_span_derivative_cyclotomic-and-2-more.md#frag-1a72b140) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`isCoprime_of_pow_add_conj_pow_eq`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/21-isCoprime_of_pow_add_conj_pow_eq.md#frag-43101de5) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 <!-- /frag:links -->
 
 <a id="frag-97775e3a"></a>
 ## 1 · `betaK` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=87f0c225a8a4 noted=87f0c225a8a4 -->

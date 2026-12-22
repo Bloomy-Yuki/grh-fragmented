@@ -47,7 +47,7 @@ content_hash: ce98b91c8d59
 ## 1 · `isIntegralAbove_of_isIntegral_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a24beff9f4a6 noted=a24beff9f4a6 -->

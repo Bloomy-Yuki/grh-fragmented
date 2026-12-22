@@ -45,9 +45,9 @@ $$27s\lt l_0(s)\leq81s\qquad(\text{upper bound for }s\geq1).$$
 - [`tsum_partnerMinTerm_add_le`](../../../Derivatives/Sharpness/NearPairs.lean/22-tsum_partnerMinTerm_add_le.md#frag-55a37f1e) · `src/New/Derivatives/Sharpness/NearPairs.lean`
 - [`Parameters.exists_large_isSparse`](../Existence.lean/07-Parameters.exists_large_isSparse.md#frag-a4706a87) · `src/New/Reduction/Data/Existence.lean`
 - [`m_pow_le_two_pow_l₀`](../Sizes.lean/06-r_le_two_mul_k-and-2-more.md#frag-f5102932) · `src/New/Reduction/Data/Sizes.lean`
-- [`x₁_pow_le_sqrt_b`](../Sizes.lean/05-x1_pow_le_sqrt_b.md#frag-5e5dc723) · `src/New/Reduction/Data/Sizes.lean`
 - [`error_le_padicValNat_lossProduct`](../../../Derivatives/Sharpness/NearPairs.lean/25-error_le_padicValNat_lossProduct.md#frag-abc03a9c) · `src/New/Derivatives/Sharpness/NearPairs.lean`
 - [`Parameters.exists_isSparse_of_ranks`](../Existence.lean/22-Parameters.exists_isSparse_of_ranks.md#frag-c1e948eb) · `src/New/Reduction/Data/Existence.lean`
+- [`x₁_pow_le_sqrt_b`](../Sizes.lean/05-x1_pow_le_sqrt_b.md#frag-5e5dc723) · `src/New/Reduction/Data/Sizes.lean`
 <!-- /frag:links -->
 
 <a id="frag-a6cce66e"></a>

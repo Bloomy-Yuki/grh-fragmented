@@ -45,19 +45,19 @@ content_hash: e67ca651896b
 - [`splittingV`](11-splittingV.md#frag-d6b1297e)
 
 **Used by:**
-- [`normSqAt_glue_le`](43-normSqAt_glue_le.md#frag-0acd3f44)
-- [`inner_adjoint_glue`](26-inner_adjoint_glue.md#frag-4a9053d3)
-- [`principalLevel_le_gluingLevel`](39-principalLevel_le_gluingLevel.md#frag-4b7e53f2)
 - [`classAut_gluingLevel_eq_bot`](13-classAut_gluingLevel_eq_bot.md#frag-72072e77)
-- [`conj_normalizedDescent_glue`](29-conj_normalizedDescent_glue.md#frag-dd13aa6a)
 - [`glue`](25-glue.md#frag-de4eadb8)
+- [`inner_adjoint_glue`](26-inner_adjoint_glue.md#frag-4a9053d3)
+- [`conj_normalizedDescent_glue`](29-conj_normalizedDescent_glue.md#frag-dd13aa6a)
+- [`principalLevel_le_gluingLevel`](39-principalLevel_le_gluingLevel.md#frag-4b7e53f2)
+- [`normSqAt_glue_le`](43-normSqAt_glue_le.md#frag-0acd3f44)
 <!-- /frag:links -->
 
 <a id="frag-72b3f3b7"></a>
 ## 1 · `gluingLevel` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=97e2d073af73 noted=97e2d073af73 -->

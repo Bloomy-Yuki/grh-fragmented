@@ -46,9 +46,9 @@ content_hash: 4f0f1cc7334d
 - [`index_smul_eq_sum_const`](11-index_smul_eq_sum_const.md#frag-97ae4594)
 
 **Used by:**
-- [`DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le`](../../LocalDuality/DualityInequality.lean/03-DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le.md#frag-79971350) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`index_smul_eq_zero_of_resH2`](14-index_smul_eq_zero_of_resH2.md#frag-f9a58d47)
 - [`cyclicClass_corestrictH0`](13-cyclicClass_corestrictH0.md#frag-fdb54f19)
+- [`index_smul_eq_zero_of_resH2`](14-index_smul_eq_zero_of_resH2.md#frag-f9a58d47)
+- [`DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le`](../../LocalDuality/DualityInequality.lean/03-DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le.md#frag-79971350) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 <!-- /frag:links -->
 
 <a id="frag-747668db"></a>

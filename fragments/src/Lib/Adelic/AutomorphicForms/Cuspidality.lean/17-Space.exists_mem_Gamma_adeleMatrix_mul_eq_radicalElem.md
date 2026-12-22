@@ -53,8 +53,8 @@ content_hash: f3240a297e99
 - [`G.adeleMatrix_mul`](../../Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`Space.CuspFrame.radicalCovered`](20-Space.CuspFrame.radicalCovered.md#frag-13eea91d)
 - [`Space.isCocompact_radical`](19-Space.isCocompact_radical.md#frag-8a70766b)
+- [`Space.CuspFrame.radicalCovered`](20-Space.CuspFrame.radicalCovered.md#frag-13eea91d)
 <!-- /frag:links -->
 
 <a id="frag-89679618"></a>

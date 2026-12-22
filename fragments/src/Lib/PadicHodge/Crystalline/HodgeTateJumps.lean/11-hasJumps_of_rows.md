@@ -45,12 +45,12 @@ content_hash: 9fed387a3817
 
 **Used by:**
 - [`InClass.tensor`](../../../ClassField/LocalDuality/CrystallineDuality.lean/20-InClass.tensor.md#frag-52a419f0) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`_root_.New.Period.HasInvariantColumns.jump_ne_zero`](../../Kisin/PeriodMatrixBasis.lean/33-_root_.New.Period.HasInvariantColumns.jump_ne_zero.md#frag-5ea9a2d6) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`hasJumps_of_cyclotomicGp_zpow`](21-hasJumps_of_cyclotomicGp_zpow.md#frag-b13de93c)
-- [`New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame`](../../Limit/TraceLimit.lean/04-New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame.md#frag-d7fc7db0) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`IsPotentiallyCrystalline.exists_isHodgeTateFrame`](13-IsPotentiallyCrystalline.exists_isHodgeTateFrame.md#frag-e69d6d09)
 - [`IsPotentiallyCrystalline.exists_hodge_basis`](../../BlochKato.lean/06-IsPotentiallyCrystalline.exists_hodge_basis.md#frag-f4ed18ce) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`IsPotentiallyCrystalline.exists_isHodgeTateFrame`](13-IsPotentiallyCrystalline.exists_isHodgeTateFrame.md#frag-e69d6d09)
 - [`jump_eq_of_pairing`](20-jump_eq_of_pairing.md#frag-fcc3ebea)
+- [`hasJumps_of_cyclotomicGp_zpow`](21-hasJumps_of_cyclotomicGp_zpow.md#frag-b13de93c)
+- [`_root_.New.Period.HasInvariantColumns.jump_ne_zero`](../../Kisin/PeriodMatrixBasis.lean/33-_root_.New.Period.HasInvariantColumns.jump_ne_zero.md#frag-5ea9a2d6) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame`](../../Limit/TraceLimit.lean/04-New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame.md#frag-d7fc7db0) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-d40550c3"></a>

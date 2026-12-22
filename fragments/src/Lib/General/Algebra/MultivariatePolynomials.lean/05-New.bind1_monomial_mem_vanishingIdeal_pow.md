@@ -46,7 +46,7 @@ content_hash: 0b942c5c124b
 ## 1 · `New.bind₁_monomial_mem_vanishingIdeal_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5c5013285b81 noted=5c5013285b81 -->

@@ -45,15 +45,15 @@ content_hash: c9f7528c6d15
 - [`liftWeilFin_pointDatumY`](27-liftWeilFin_pointDatumY.md#frag-6f41027c)
 
 **Used by:**
-- [`isInvariant_seesawDatum`](../SeesawIdentity.lean/20-isInvariant_seesawDatum.md#frag-be19b1b9) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`evaluatedTensor_mk`](../SeesawIdentity.lean/18-evaluatedTensor_mk.md#frag-e6a5598e) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`isInvariant_seesawDatum`](../SeesawIdentity.lean/20-isInvariant_seesawDatum.md#frag-be19b1b9) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-24674e23"></a>
 ## 1 · `evaluatedDatum_out` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3d950b03edf3 noted=3d950b03edf3 -->

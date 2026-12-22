@@ -51,7 +51,7 @@ content_hash: b144692117e5
 ## 1 · `IsLocalGalois.exists_map_eq_pow_of_isPrimitiveRoot` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0a2e9ec9c900 noted=0a2e9ec9c900 -->

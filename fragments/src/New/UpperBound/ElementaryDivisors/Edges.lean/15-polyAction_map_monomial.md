@@ -44,15 +44,15 @@ content_hash: e413b3544c9f
 - [`letterRep_map`](../TwistingData.lean/17-letterRep_map-and-3-more.md#frag-8ebe016c) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
-- [`polyAction_mem_dividedPowerLattice`](17-polyAction_mem_dividedPowerLattice.md#frag-581e62fe)
 - [`polyAction_mem_monomialLattice`](16-polyAction_mem_monomialLattice.md#frag-8d5a4778)
+- [`polyAction_mem_dividedPowerLattice`](17-polyAction_mem_dividedPowerLattice.md#frag-581e62fe)
 <!-- /frag:links -->
 
 <a id="frag-15b7bc91"></a>
 ## 1 · `polyAction_map_monomial` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9252ded0ae03 noted=9252ded0ae03 -->

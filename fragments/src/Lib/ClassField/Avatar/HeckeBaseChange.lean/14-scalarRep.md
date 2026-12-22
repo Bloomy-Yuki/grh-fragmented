@@ -40,18 +40,18 @@ content_hash: 17e6798cfdad
 
 **Used by:**
 - [`decompRep_scalarRep_cyclotomicCharIn_pow_mul`](15-decompRep_scalarRep_cyclotomicCharIn_pow_mul.md#frag-24fbc662)
-- [`Variety.exists_twist_algHeckeChar`](21-Variety.exists_twist_algHeckeChar.md#frag-61a0fb7a)
-- [`isGoodAt_scalarRep_cyclotomicCharIn_pow_mul`](17-isGoodAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-62d2c8e8)
 - [`decompRep_scalarRep_eq_cyclotomicCharIn_pow_mul`](16-decompRep_scalarRep_eq_cyclotomicCharIn_pow_mul.md#frag-822f807f)
-- [`polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul`](19-polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-8739d054)
+- [`isGoodAt_scalarRep_cyclotomicCharIn_pow_mul`](17-isGoodAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-62d2c8e8)
 - [`hasJumpsAt_scalarRep_cyclotomicCharIn_pow_mul`](18-hasJumpsAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-aa444a5e)
+- [`polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul`](19-polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-8739d054)
+- [`Variety.exists_twist_algHeckeChar`](21-Variety.exists_twist_algHeckeChar.md#frag-61a0fb7a)
 <!-- /frag:links -->
 
 <a id="frag-386847d6"></a>
 ## 1 · `scalarRep` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cc8e116465d7 noted=cc8e116465d7 -->

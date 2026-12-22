@@ -47,7 +47,7 @@ content_hash: 3516d4ca4ca0
 ## 1 · `blockMatrix_preserves_signMatrix` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8bfc24f5e357 noted=8bfc24f5e357 -->

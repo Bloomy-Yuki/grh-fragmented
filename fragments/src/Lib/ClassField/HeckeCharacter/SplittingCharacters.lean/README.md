@@ -22,7 +22,7 @@
 | 10 | [`spaceChar_rankTwist_eq_ite`](10-spaceChar_rankTwist_eq_ite.md) | theorem | 179–192 | — | — | ⬜ | *not described yet* |
 | 11 | [`inv_spaceChar_rankTwist_inv`](11-inv_spaceChar_rankTwist_inv.md) | theorem | 195–210 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SplitTameCharacters.lean](../SplitTameCharacters.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`](../SplitTameCharacters.lean/README.md)
 
-**Used by files:** [TameModulus.lean](../TameModulus.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/HeckeCharacter/TameModulus.lean`](../TameModulus.lean/README.md)
 <!-- /frag:index -->

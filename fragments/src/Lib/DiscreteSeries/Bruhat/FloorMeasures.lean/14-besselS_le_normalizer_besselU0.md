@@ -46,8 +46,8 @@ content_hash: 782423b52854
 - [`frameMatrix_mul`](../../../Adelic/Witt/WittTheorem.lean/30-frameMatrix_mul.md#frag-7222b0bb) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`lintegral_fixerHaar_eq_inv`](../../../../New/Spanning/Bessel/MeanValue.lean/03-lintegral_fixerHaar_eq_inv.md#frag-08302b96) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`isUnimodularHaar_besselHaar₀`](../../Bessel/UnipotentHaarMeasure.lean/15-isUnimodularHaar_besselHaar0.md#frag-ce337fbc) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`lintegral_fixerHaar_eq_inv`](../../../../New/Spanning/Bessel/MeanValue.lean/03-lintegral_fixerHaar_eq_inv.md#frag-08302b96) · `src/New/Spanning/Bessel/MeanValue.lean`
 <!-- /frag:links -->
 
 <a id="frag-78cad825"></a>

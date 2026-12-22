@@ -43,18 +43,18 @@ content_hash: 38038e1caf6f
 - [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
+- [`FockDualPair.IsJointHighest.isPreJointHarmonic`](../FockJointHarmonics.lean/15-FockDualPair.IsJointHighest.isPreJointHarmonic.md#frag-3912c8bb) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
+- [`FockDualPair.IsPreJointHarmonic.sub_smul`](../FockJointHarmonics.lean/16-FockDualPair.IsPreJointHarmonic.sub_smul.md#frag-6dc46465) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
+- [`IsMatch.eval_matchingPoint_ne_zero`](../FockJointHarmonics.lean/26-IsMatch.eval_matchingPoint_ne_zero.md#frag-4b55137d) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
 - [`IsMatch.unique`](../FockJointHarmonics.lean/27-IsMatch.unique.md#frag-17302380) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
 - [`IsJointHarmonic.exists_eq_smul_of_row_weight`](../FockJointHarmonics.lean/28-IsJointHarmonic.exists_eq_smul_of_row_weight.md#frag-1b8d2f76) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
-- [`FockDualPair.IsJointHighest.isPreJointHarmonic`](../FockJointHarmonics.lean/15-FockDualPair.IsJointHighest.isPreJointHarmonic.md#frag-3912c8bb) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
-- [`IsMatch.eval_matchingPoint_ne_zero`](../FockJointHarmonics.lean/26-IsMatch.eval_matchingPoint_ne_zero.md#frag-4b55137d) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
-- [`FockDualPair.IsPreJointHarmonic.sub_smul`](../FockJointHarmonics.lean/16-FockDualPair.IsPreJointHarmonic.sub_smul.md#frag-6dc46465) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
 <!-- /frag:links -->
 
 <a id="frag-c69b3405"></a>
 ## 1 · `IsPreJointHarmonic` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bd3621b0a566 noted=bd3621b0a566 -->

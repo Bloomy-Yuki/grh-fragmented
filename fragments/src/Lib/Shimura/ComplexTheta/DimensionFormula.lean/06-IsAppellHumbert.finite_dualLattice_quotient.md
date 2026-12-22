@@ -40,18 +40,18 @@ content_hash: 163a03140cbb
 - [`IsAppellHumbert.le_dualLattice`](../AppellHumbertData.lean/23-IsAppellHumbert.le_dualLattice.md#frag-3ff687e4) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
-- [`IsAppellHumbert.exists_proportional_orbit_lattice`](../../ThetaNormality/NormalGeneration.lean/05-IsAppellHumbert.exists_proportional_orbit_lattice.md#frag-5a74caf0) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`IsAppellHumbert.finite_thetaSpace`](16-IsAppellHumbert.finite_thetaSpace.md#frag-b38c6732)
+- [`IsAppellHumbert.relIndex_dualLattice_eq_finrank_end`](19-IsAppellHumbert.relIndex_dualLattice_eq_finrank_end.md#frag-a8b37c77)
 - [`IsAppellHumbert.span_range_thetaShiftEnd_eq_top`](20-IsAppellHumbert.span_range_thetaShiftEnd_eq_top.md#frag-89958e49)
 - [`IsAppellHumbert.isUnit_natCard_dualLattice_quotient_of_nsmul_mem`](../../ThetaNormality/NormalGeneration.lean/04-IsAppellHumbert.isUnit_natCard_dualLattice_quotient_of_nsmul.md#frag-89f3aa37) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`IsAppellHumbert.relIndex_dualLattice_eq_finrank_end`](19-IsAppellHumbert.relIndex_dualLattice_eq_finrank_end.md#frag-a8b37c77)
-- [`IsAppellHumbert.finite_thetaSpace`](16-IsAppellHumbert.finite_thetaSpace.md#frag-b38c6732)
+- [`IsAppellHumbert.exists_proportional_orbit_lattice`](../../ThetaNormality/NormalGeneration.lean/05-IsAppellHumbert.exists_proportional_orbit_lattice.md#frag-5a74caf0) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 <!-- /frag:links -->
 
 <a id="frag-cecec5ea"></a>
 ## 1 · `IsAppellHumbert.finite_dualLattice_quotient` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b3b676ec208f noted=b3b676ec208f -->

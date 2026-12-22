@@ -37,20 +37,21 @@ content_hash: 40b2ee825008
 **Source:** [`src/Lib/LocalGL/Iwahori/QuadraticRelation.lean` L293–317](../../../../../../src/Lib/LocalGL/Iwahori/QuadraticRelation.lean#L293-L317) · **File overview:** [QuadraticRelation.lean](README.md)
 
 **Depends on:**
+- [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`diagGL_conj_mem_proIwahori`](../ParahoricStructure.lean/23-diagGL_conj_mem_proIwahori.md#frag-2912f504) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 
 **Used by:**
-- [`IsExponent.apply_diagGL_unit`](15-IsExponent.apply_diagGL_unit.md#frag-8df59d02)
 - [`exists_iwahoriHeckeHom_injective`](13-exists_iwahoriHeckeHom_injective.md#frag-fa02cb11)
+- [`IsExponent.apply_diagGL_unit`](15-IsExponent.apply_diagGL_unit.md#frag-8df59d02)
 <!-- /frag:links -->
 
 <a id="frag-a72201d8"></a>
 ## 1 · `diagGL_conj_mem_proIwahori_of_v_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9803226ed28d noted=9803226ed28d -->
@@ -81,7 +82,7 @@ lemma diagGL_conj_mem_proIwahori_of_v_eq_one {t : Fin N → Fˣ} {k : GL (Fin N)
   -- All entries of `t` have the same valuation, so every matrix is block triangular for it.
   exact diagGL_conj_mem_proIwahori hk fun i j hij ↦ by simp [ht] at hij
 ```
-<sub>`frag:a72201d8` · L293–317 · uses [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`diagGL_conj_mem_proIwahori`](../ParahoricStructure.lean/23-diagGL_conj_mem_proIwahori.md#frag-2912f504)</sub>
+<sub>`frag:a72201d8` · L293–317 · uses [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`diagGL_conj_mem_proIwahori`](../ParahoricStructure.lean/23-diagGL_conj_mem_proIwahori.md#frag-2912f504)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

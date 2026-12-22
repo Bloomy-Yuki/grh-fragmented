@@ -52,7 +52,7 @@ content_hash: f7897144a8c1
 ## 1 · `instance : Module (𝓞 E) D.dualTorsion` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a878b2c485c7 noted=a878b2c485c7 -->

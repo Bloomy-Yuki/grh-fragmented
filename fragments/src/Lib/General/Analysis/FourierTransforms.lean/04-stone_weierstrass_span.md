@@ -38,8 +38,8 @@ content_hash: 9021f0600f44
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`integral_continuousMap_frameChar_eq_zero`](../../../Weil/Periods/DescentVanishing.lean/38-integral_continuousMap_frameChar_eq_zero.md#frag-32cfc65f) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`fourier_inversion`](09-fourier_inversion.md#frag-bee5ffbc)
+- [`integral_continuousMap_frameChar_eq_zero`](../../../Weil/Periods/DescentVanishing.lean/38-integral_continuousMap_frameChar_eq_zero.md#frag-32cfc65f) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 <!-- /frag:links -->
 
 <a id="frag-875d4d3d"></a>

@@ -46,8 +46,8 @@ content_hash: 39f146024a63
 
 **Used by:**
 - [`injective_measurePreserving_freeEntries₀`](14-injective_measurePreserving_freeEntries0.md#frag-1e290065)
-- [`injective_freeEntries_besselU`](16-injective_freeEntries_besselU.md#frag-5d1dd162)
 - [`isUnimodularHaar_besselHaar₀`](15-isUnimodularHaar_besselHaar0.md#frag-ce337fbc)
+- [`injective_freeEntries_besselU`](16-injective_freeEntries_besselU.md#frag-5d1dd162)
 <!-- /frag:links -->
 
 <a id="frag-e0527302"></a>

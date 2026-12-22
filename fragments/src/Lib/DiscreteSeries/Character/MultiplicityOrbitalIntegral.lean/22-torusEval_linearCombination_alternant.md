@@ -51,7 +51,7 @@ content_hash: af22e10b57e5
 ## 1 · `torusEval_linearCombination_alternant` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4c76a6f36446 noted=4c76a6f36446 -->

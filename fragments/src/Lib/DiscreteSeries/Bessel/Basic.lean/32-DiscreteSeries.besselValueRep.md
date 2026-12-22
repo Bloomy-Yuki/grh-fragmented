@@ -39,19 +39,19 @@ content_hash: 3a81f5089cf6
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`isBesselFunction_besselAverage`](../../../../New/Spanning/Bessel/LargeFunction.lean/27-isBesselFunction_besselAverage.md#frag-06122f0f) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`besselBallVolume_le_of_period`](../../../../New/Spanning/Bessel/LargeFunction.lean/32-besselBallVolume_le_of_period.md#frag-26a84ba2) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`besselAverage_mul`](../../../../New/Spanning/Bessel/LargeFunction.lean/26-besselAverage_mul.md#frag-35908930) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`enorm_integral_besselS_mul`](../SchurBound.lean/30-enorm_integral_besselS_mul.md#frag-3fad292a) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
 - [`besselIntegrand`](../../../../New/Spanning/Bessel/Average.lean/12-besselIntegrand.md#frag-97ab9153) · `src/New/Spanning/Bessel/Average.lean`
 - [`exists_unitary_schur_rep`](../../../../New/Spanning/Bessel/FillingData.lean/04-exists_unitary_schur_rep.md#frag-bc6391ea) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`besselAverage_mul`](../../../../New/Spanning/Bessel/LargeFunction.lean/26-besselAverage_mul.md#frag-a963c8eb) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`isBesselFunction_besselAverage`](../../../../New/Spanning/Bessel/LargeFunction.lean/27-isBesselFunction_besselAverage.md#frag-06122f0f) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`besselBallVolume_le_of_period`](../../../../New/Spanning/Bessel/LargeFunction.lean/32-besselBallVolume_le_of_period.md#frag-26a84ba2) · `src/New/Spanning/Bessel/LargeFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-f79d5a19"></a>
 ## 1 · `DiscreteSeries.besselValueRep` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cf56f71503c8 noted=cf56f71503c8 -->

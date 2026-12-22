@@ -49,10 +49,10 @@ content_hash: 69f8b6b55b4c
 - [`v_det_saturatingElem_eq_one`](33-IsSaturating.v_det_saturatingElem-and-1-more.md#frag-ee34b247)
 
 **Used by:**
-- [`finMultiplier_eq_of_supportedOn`](56-finMultiplier_eq_of_supportedOn.md#frag-493d91a5)
 - [`vacuumCoeff_ofSplitPlace_uniformizer_zpow`](../../../SiegelWeil/RallisInner/SharpData.lean/31-vacuumCoeff_ofSplitPlace_uniformizer_zpow.md#frag-517f9bb3) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`mem_cocycleRadical`](../FiniteCocycle.lean/14-mem_cocycleRadical.md#frag-7967f4d5) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 - [`finMultiplier_mul_of_forall_atPlace_eq_one_or`](../../../SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean/02-finMultiplier_mul_mul_of_mem_stdLevel-and-1-more.md#frag-7d1e8024) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
+- [`mem_cocycleRadical`](../FiniteCocycle.lean/14-mem_cocycleRadical.md#frag-7967f4d5) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`finMultiplier_eq_of_supportedOn`](56-finMultiplier_eq_of_supportedOn.md#frag-493d91a5)
 <!-- /frag:links -->
 
 <a id="frag-a6816320"></a>

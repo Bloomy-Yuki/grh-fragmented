@@ -47,7 +47,7 @@ content_hash: 09699179c9ba
 ## 1 · `snd_invDifferentIdele` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fcc35688329f noted=fcc35688329f -->

@@ -41,24 +41,24 @@ content_hash: b6551f53e79d
 - [`classLattice`](17-classLattice.md#frag-8b652a7f)
 
 **Used by:**
-- [`realVecAction_mem_frameLattice`](22-realVecAction_mem_frameLattice.md#frag-0aea0b30)
 - [`ThetaFamily.IsPointOf.eq_iff`](../../IntegralModel/UniversalFamily.lean/24-ThetaFamily.IsPointOf.eq_iff.md#frag-2439ad38) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`Model.point_comp_deck_injective`](../../Transfer/Lefschetz.lean/07-Model.point_comp_deck_injective.md#frag-2b1c5736) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`IsFixedPair.conj`](../../Transfer/Lefschetz.lean/11-IsFixedPair.conj.md#frag-47f9bc99) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 - [`relIndex_comap_one_sub_two_smul`](../../Transfer/Lefschetz.lean/04-relIndex_comap_one_sub_two_smul.md#frag-5bcd7393) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`ModuliPoint.IsLevelIso`](20-ModuliPoint.IsLevelIso.md#frag-60c7ce2b)
-- [`frameLattice_le_solutionLattice_and_card`](../../Transfer/Lefschetz.lean/09-frameLattice_le_solutionLattice_and_card.md#frag-762abc35) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`Model.point_comp_deck_injective`](../../Transfer/Lefschetz.lean/07-Model.point_comp_deck_injective.md#frag-2b1c5736) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 - [`solutionLattice`, `SolutionQuotient`](../../Transfer/Lefschetz.lean/08-solutionLattice-and-1-more.md#frag-a605bf21) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`frameLattice_le_solutionLattice_and_card`](../../Transfer/Lefschetz.lean/09-frameLattice_le_solutionLattice_and_card.md#frag-762abc35) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`IsFixedPair.conj`](../../Transfer/Lefschetz.lean/11-IsFixedPair.conj.md#frag-47f9bc99) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`ModuliPoint.IsLevelIso`](20-ModuliPoint.IsLevelIso.md#frag-60c7ce2b)
+- [`realVecAction_mem_frameLattice`](22-realVecAction_mem_frameLattice.md#frag-0aea0b30)
 - [`exists_isIsogenyOfMatrix`](../TorusModel.lean/18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`isPeriodMap_formReflection_of_apply_eq_ballPeriod`](../BallModel.lean/16-isPeriodMap_formReflection_of_apply_eq_ballPeriod.md#frag-04b90447) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`IsPeriodMap.finrank_eq_abelianDim`](29-IsPeriodMap.finrank_eq_abelianDim.md#frag-ea65bdda)
+- [`IsPeriodMap.ratConj_eq`](30-IsPeriodMap.ratConj_eq.md#frag-b1dbdaf9)
+- [`IsPeriodMap.complexMul`](31-IsPeriodMap.complexMul.md#frag-9e29f284)
+- [`isPeriodMap_formReflection_of_apply_eq_ballPeriod`](../BallModel.lean/16-isPeriodMap_formReflection_of_apply_eq_ballPeriod.md#frag-04b90447) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`exists_analyticFamily_positiveBall`](../BallModel.lean/17-exists_analyticFamily_positiveBall.md#frag-670ecc74) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`exists_torusModel_of_isPeriodMap`](../ModelExists.lean/04-exists_torusModel_of_isPeriodMap.md#frag-6b912161) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
-- [`exists_torusModel`](../ModelExists.lean/11-exists_torusModel.md#frag-6ec621c1) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
-- [`IsPeriodMap.complexMul`](31-IsPeriodMap.complexMul.md#frag-9e29f284)
 - [`isPeriodMap_vecMulVec_sub_one_of_sub_smul_eq`](../ModelExists.lean/10-isPeriodMap_vecMulVec_sub_one_of_sub_smul_eq.md#frag-a9dfb177) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
-- [`IsPeriodMap.ratConj_eq`](30-IsPeriodMap.ratConj_eq.md#frag-b1dbdaf9)
-- [`IsPeriodMap.finrank_eq_abelianDim`](29-IsPeriodMap.finrank_eq_abelianDim.md#frag-ea65bdda)
+- [`exists_torusModel`](../ModelExists.lean/11-exists_torusModel.md#frag-6ec621c1) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 <!-- /frag:links -->
 
 <a id="frag-ad6da5cf"></a>

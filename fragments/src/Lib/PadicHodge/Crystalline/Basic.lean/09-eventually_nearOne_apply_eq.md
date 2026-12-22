@@ -41,8 +41,8 @@ content_hash: 0b430b42c308
 - [`isLocallyConstant_smul`](../../../ClassField/Places/ProfiniteGalois.lean/03-isLocallyConstant_smul-and-1-more.md#frag-e984a3ad) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
 
 **Used by:**
-- [`hodgeTateMaps`](11-hodgeTateMaps.md#frag-2b075868)
 - [`jump_eq_jump_one_of_period`](../../Characters.lean/31-jump_eq_jump_one_of_period.md#frag-a145b33f) · `src/Lib/PadicHodge/Characters.lean`
+- [`hodgeTateMaps`](11-hodgeTateMaps.md#frag-2b075868)
 - [`mem_hodgeTateMaps_of_span`](../HodgeTateForms.lean/04-mem_hodgeTateMaps_of_span.md#frag-c5ba98fd) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
 - [`IsPotentiallyCrystalline.top_le_span_fixed`](../HodgeTateJumps.lean/12-IsPotentiallyCrystalline.top_le_span_fixed.md#frag-ed5fc5f7) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 <!-- /frag:links -->
@@ -51,7 +51,7 @@ content_hash: 0b430b42c308
 ## 1 · `eventually_nearOne_apply_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3d77fae88883 noted=3d77fae88883 -->

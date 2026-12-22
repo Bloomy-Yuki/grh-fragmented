@@ -42,20 +42,20 @@ content_hash: 911a9873ef3b
 - [`genIndex_eq_card`](16-genIndex_eq_card.md#frag-948204c9)
 
 **Used by:**
-- [`HasIntegralLifts.le_genIndex_det_zRowBlockDiagonal`](../../../../New/Spanning/RemainingTerms/Cut.lean/06-HasIntegralLifts.le_genIndex_det_zRowBlockDiagonal.md#frag-0c310f64) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`two_div_modulus_pow_le_mul_sqrt_genIndex_pow`](../../../../New/Spanning/Frames/FiniteDepth.lean/10-two_div_modulus_pow_le_mul_sqrt_genIndex_pow.md#frag-15828770) · `src/New/Spanning/Frames/FiniteDepth.lean`
-- [`one_le_pairDiscriminant`](../../../../New/Spanning/RemainingTerms/Gain.lean/29-one_le_pairDiscriminant.md#frag-22cab543) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`one_le_mul_linkDiscSq`](../../../../New/Spanning/RemainingTerms/Gain.lean/13-one_le_mul_linkDiscSq.md#frag-81732ca3) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`min_sqrt_genIndex_pow_le`](../../../../New/Spanning/Frames/FiniteShells.lean/15-min_sqrt_genIndex_pow_le.md#frag-9a24040f) · `src/New/Spanning/Frames/FiniteShells.lean`
-- [`one_le_sublatticeDiscriminant`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/38-one_le_sublatticeDiscriminant.md#frag-a6145e90) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 - [`modulus_le_one`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/09-modulus_le_volume-and-1-more.md#frag-c52ab941) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`two_div_modulus_pow_le_mul_sqrt_genIndex_pow`](../../../../New/Spanning/Frames/FiniteDepth.lean/10-two_div_modulus_pow_le_mul_sqrt_genIndex_pow.md#frag-15828770) · `src/New/Spanning/Frames/FiniteDepth.lean`
+- [`min_sqrt_genIndex_pow_le`](../../../../New/Spanning/Frames/FiniteShells.lean/15-min_sqrt_genIndex_pow_le.md#frag-9a24040f) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`HasIntegralLifts.le_genIndex_det_zRowBlockDiagonal`](../../../../New/Spanning/RemainingTerms/Cut.lean/06-HasIntegralLifts.le_genIndex_det_zRowBlockDiagonal.md#frag-0c310f64) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`one_le_sublatticeDiscriminant`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/38-one_le_sublatticeDiscriminant.md#frag-a6145e90) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`one_le_mul_linkDiscSq`](../../../../New/Spanning/RemainingTerms/Gain.lean/13-one_le_mul_linkDiscSq.md#frag-81732ca3) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`one_le_pairDiscriminant`](../../../../New/Spanning/RemainingTerms/Gain.lean/29-one_le_pairDiscriminant.md#frag-22cab543) · `src/New/Spanning/RemainingTerms/Gain.lean`
 <!-- /frag:links -->
 
 <a id="frag-e581f745"></a>
 ## 1 · `one_le_genIndex` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b6f1132693d2 noted=b6f1132693d2 -->

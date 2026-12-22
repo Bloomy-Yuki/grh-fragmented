@@ -46,7 +46,7 @@ content_hash: 6141a6db288a
 ## 1 · `exists_coset_section` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2b23abadba00 noted=2b23abadba00 -->

@@ -40,8 +40,8 @@ content_hash: 435bf383e5b3
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_kernel_operator`](06-exists_kernel_operator.md#frag-716092df)
 - [`norm_integral_mul_translate_sub_le`](04-norm_integral_mul_translate_sub_le.md#frag-c6314327)
+- [`exists_kernel_operator`](06-exists_kernel_operator.md#frag-716092df)
 <!-- /frag:links -->
 
 <a id="frag-3e152211"></a>

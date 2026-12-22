@@ -47,7 +47,7 @@ content_hash: 8b975b9bfdff
 ## 1 · `form_middlePower` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f099b63ccad7 noted=f099b63ccad7 -->

@@ -49,7 +49,7 @@ content_hash: e00f835a9bbd
 ## 1 · `isStd_signedSpace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3c7d0cf8b44f noted=3c7d0cf8b44f -->

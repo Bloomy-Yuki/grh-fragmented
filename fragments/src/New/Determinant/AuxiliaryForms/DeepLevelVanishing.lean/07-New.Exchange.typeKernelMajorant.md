@@ -41,9 +41,9 @@ content_hash: 5b0b135ed138
 - [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`New.Exchange.norm_le_half_of_firstMinimum_lt`](10-New.Exchange.norm_le_half_of_firstMinimum_lt.md#frag-03e95203)
-- [`New.Exchange.norm_typeKernel_inv_mul_sub_le`](09-New.Exchange.norm_typeKernel_inv_mul_sub_le.md#frag-487e52dd)
 - [`New.Exchange.integral_typeKernelMajorant_le`](08-New.Exchange.integral_typeKernelMajorant_le.md#frag-962d17bc)
+- [`New.Exchange.norm_typeKernel_inv_mul_sub_le`](09-New.Exchange.norm_typeKernel_inv_mul_sub_le.md#frag-487e52dd)
+- [`New.Exchange.norm_le_half_of_firstMinimum_lt`](10-New.Exchange.norm_le_half_of_firstMinimum_lt.md#frag-03e95203)
 - [`New.Exchange.norm_le_half_of_le_firstMinimum`](16-New.Exchange.norm_le_half_of_le_firstMinimum.md#frag-e3d4950c)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 5b0b135ed138
 ## 1 · `New.Exchange.typeKernelMajorant` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=01f32d1121b1 noted=01f32d1121b1 -->

@@ -50,7 +50,7 @@ content_hash: 649e21cb207c
 ## 1 · `mul_congruenceGroup_eq_smul_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eb3aa01b3d17 noted=eb3aa01b3d17 -->

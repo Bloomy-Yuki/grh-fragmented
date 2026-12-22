@@ -45,26 +45,26 @@ content_hash: 27eed9703daa
 - [`cyclotomicInv`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-9ab393c2) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
-- [`exists_baseLevel`](../BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-047c0b8f) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`trivialLift_mem_range_typeProjection`](../AttachedRepresentations.lean/05-trivialLift_mem_range_typeProjection.md#frag-0869f86e) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`typeProjection_sub_starProjection_mem_of_isOrthogonalToFalseLifts`](../../FirstOrder/DenominatorBound.lean/28-typeProjection_sub_starProjection_mem_of_isOrthogonalToFalse.md#frag-0cee474b) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms`](../BaseLevelOfLabel.lean/07-chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms.md#frag-1185ebe9) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`exists_linearMap_eq_smul_mem_integralForms`](../../FirstOrder/DenominatorBound.lean/33-exists_linearMap_eq_smul_mem_integralForms.md#frag-15d42d92) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`span_isLiftGenerator_mem_invtSubmodule`](../../FirstOrder/DenominatorBound.lean/27-span_isLiftGenerator_mem_invtSubmodule.md#frag-19203bc2) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`IsLiftGenerator.typeProjection_eq_zero_or_mem_range`](../../FirstOrder/DenominatorBound.lean/23-IsLiftGenerator.typeProjection_eq_zero_or_mem_range.md#frag-1c1cbb4f) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`diagOp_toSmoothForm_typeProjection`](../../FirstOrder/DenominatorBound.lean/31-diagOp_toSmoothForm_typeProjection.md#frag-21fd62a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`toSmoothForm_typeProjection`](../BaseLevelOfLabel.lean/06-toSmoothForm_typeProjection.md#frag-27441991) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`New.Selmer.range_goodLift_le_span_hasLiftHeckePolynomial`](../../FitTwistsExist.lean/15-New.Selmer.range_goodLift_le_span_hasLiftHeckePolynomial.md#frag-2b8a4167) · `src/New/Congruences/FitTwistsExist.lean`
-- [`diagOp_typeProjection_eq_zero_of_mem_span`](../../FirstOrder/DenominatorBound.lean/32-diagOp_typeProjection_eq_zero_of_mem_span.md#frag-32e09be8) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`span_isLiftGenerator_mem_invtSubmodule_typeProjection`](../../FirstOrder/DenominatorBound.lean/26-span_isLiftGenerator_mem_invtSubmodule_typeProjection.md#frag-3d816209) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`IsLiftSetting.typeProjection_eq_self_of_mem_range`](38-IsLiftSetting.typeProjection_eq_self_of_mem_range.md#frag-4157861b)
 - [`typeProjection_sub_starProjection_mem`](../../FirstOrder/DenominatorBound.lean/19-typeProjection_sub_starProjection_mem.md#frag-456d70e3) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`IsLiftSetting.isSymmetric_typeProjection`](37-IsLiftSetting.card_le-and-2-more.md#frag-712673ba)
-- [`IsLiftSetting.range_typeProjection_mem_invtSubmodule`](39-IsLiftSetting.range_typeProjection_mem_invtSubmodule.md#frag-7d9f2a36)
 - [`IsLiftGenerator`](../../FirstOrder/DenominatorBound.lean/20-IsLiftGenerator.md#frag-e608a6ba) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`IsLiftGenerator.typeProjection_eq_zero_or_mem_range`](../../FirstOrder/DenominatorBound.lean/23-IsLiftGenerator.typeProjection_eq_zero_or_mem_range.md#frag-a3d8e470) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`span_isLiftGenerator_mem_invtSubmodule_typeProjection`](../../FirstOrder/DenominatorBound.lean/26-span_isLiftGenerator_mem_invtSubmodule_typeProjection.md#frag-a461a5d6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`span_isLiftGenerator_mem_invtSubmodule`](../../FirstOrder/DenominatorBound.lean/27-span_isLiftGenerator_mem_invtSubmodule.md#frag-19203bc2) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`typeProjection_sub_starProjection_mem_of_isOrthogonalToFalseLifts`](../../FirstOrder/DenominatorBound.lean/28-typeProjection_sub_starProjection_mem_of_isOrthogonalToFalse.md#frag-e22840b6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`diagOp_toSmoothForm_typeProjection`](../../FirstOrder/DenominatorBound.lean/31-diagOp_toSmoothForm_typeProjection.md#frag-21fd62a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`diagOp_typeProjection_eq_zero_of_mem_span`](../../FirstOrder/DenominatorBound.lean/32-diagOp_typeProjection_eq_zero_of_mem_span.md#frag-7a4f2d82) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_linearMap_eq_smul_mem_integralForms`](../../FirstOrder/DenominatorBound.lean/33-exists_linearMap_eq_smul_mem_integralForms.md#frag-15d42d92) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`New.Selmer.range_goodLift_le_span_hasLiftHeckePolynomial`](../../FitTwistsExist.lean/15-New.Selmer.range_goodLift_le_span_hasLiftHeckePolynomial.md#frag-2b8a4167) · `src/New/Congruences/FitTwistsExist.lean`
+- [`trivialLift_mem_range_typeProjection`](../AttachedRepresentations.lean/05-trivialLift_mem_range_typeProjection.md#frag-0869f86e) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`toSmoothForm_typeProjection`](../BaseLevelOfLabel.lean/06-toSmoothForm_typeProjection.md#frag-b311be68) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms`](../BaseLevelOfLabel.lean/07-chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms.md#frag-1185ebe9) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`exists_baseLevel`](../BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-047c0b8f) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`IsLiftSetting.isSymmetric_typeProjection`](37-IsLiftSetting.card_le-and-2-more.md#frag-712673ba)
+- [`IsLiftSetting.typeProjection_eq_self_of_mem_range`](38-IsLiftSetting.typeProjection_eq_self_of_mem_range.md#frag-4157861b)
+- [`IsLiftSetting.range_typeProjection_mem_invtSubmodule`](39-IsLiftSetting.range_typeProjection_mem_invtSubmodule.md#frag-7d9f2a36)
+- [`IsLiftWithTwistedLattice`](../../FirstOrder/DenominatorBound.lean/07-IsLiftWithTwistedLattice.md#frag-de46d34e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`exists_taylorWilesPlaces_hasRootChain`](../../FirstOrder/DenominatorBound.lean/11-exists_taylorWilesPlaces_hasRootChain.md#frag-8759a1a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`IsLiftGenerator.exists_isMainSummandLike`](../../FirstOrder/DenominatorBound.lean/24-IsLiftGenerator.exists_isMainSummandLike.md#frag-a43a1686) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`IsLiftWithTwistedLattice`](../../FirstOrder/DenominatorBound.lean/07-IsLiftWithTwistedLattice.md#frag-de46d34e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice`](../../FirstOrder/DenominatorBound.lean/30-IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice.md#frag-e1962efe) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`IsMainSummand`](35-IsMainSummand.md#frag-f2971f4c)
 <!-- /frag:links -->

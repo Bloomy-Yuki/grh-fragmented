@@ -35,9 +35,9 @@ Opening of the file on the existence of the data. The proof works with a large p
 <!-- frag:links -->
 **Source:** [`src/New/Reduction/Data/Existence.lean` L2–57](../../../../../../src/New/Reduction/Data/Existence.lean#L2-L57) · **File overview:** [Existence.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Analytic/Primes.lean`](../../../../Lib/Analytic/Primes.lean/README.md)
+- [`src/New/Reduction/Data/AdmissibleData.lean`](../AdmissibleData.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-ce1398ea"></a>

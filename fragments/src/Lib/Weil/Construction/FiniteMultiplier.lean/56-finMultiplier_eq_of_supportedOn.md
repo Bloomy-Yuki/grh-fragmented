@@ -56,8 +56,8 @@ content_hash: 95836edde42c
 - [`glMultiplier_star_inv_mul`](47-glMultiplier_star_inv_mul.md#frag-2070e61e)
 
 **Used by:**
-- [`omega_schrodingerOp_of_mem_supportedOn`](../../MixedModel/NamedData.lean/24-omega_schrodingerOp_of_mem_supportedOn.md#frag-4ff65f26) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`finMultiplier_div_nonneg_of_isSplit`](../FiniteCocycle.lean/11-finMultiplier_div_nonneg_of_isSplit.md#frag-e9021c8b) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`omega_schrodingerOp_of_mem_supportedOn`](../../MixedModel/NamedData.lean/24-omega_schrodingerOp_of_mem_supportedOn.md#frag-4ff65f26) · `src/Lib/Weil/MixedModel/NamedData.lean`
 <!-- /frag:links -->
 
 <a id="frag-c674c6e7"></a>

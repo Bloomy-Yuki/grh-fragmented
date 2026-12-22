@@ -39,17 +39,17 @@ content_hash: 2765fa74ae42
 - [`StableSubspace`](04-StableSubspace-and-3-more.md#frag-3000f6fc)
 
 **Used by:**
-- [`simClassOf_endOnQuot_comap`](17-simClassOf_endOnQuot_comap.md#frag-22bd0488)
 - [`isSemisimple_of_moebius_ne_zero`](../CuspidalFunctions.lean/04-isSemisimple_of_moebius_ne_zero.md#frag-41a235d6) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
-- [`blockAverage_mul`](29-blockAverage_mul.md#frag-a6a4fcb9)
 - [`simClassOf_endOnSub_comap`](15-simClassOf_endOnSub_comap.md#frag-ee1733df)
+- [`simClassOf_endOnQuot_comap`](17-simClassOf_endOnQuot_comap.md#frag-51cbf4c9)
+- [`blockAverage_mul`](29-blockAverage_mul.md#frag-a6a4fcb9)
 <!-- /frag:links -->
 
 <a id="frag-65b73d33"></a>
 ## 1 · `StableSubspace.comap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e1aa11a56504 noted=e1aa11a56504 -->

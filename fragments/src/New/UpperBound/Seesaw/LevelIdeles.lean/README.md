@@ -18,7 +18,7 @@
 | 6 | [`spansLattice_gradingY`](06-spansLattice_gradingY.md) | lemma | 125–141 | — | — | ⬜ | *not described yet* |
 | 7 | [`chosenLevel_inf_trivialOn_le`](07-chosenLevel_inf_trivialOn_le.md) | lemma | 144–165 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ExchangeData.lean](../../../OneLift/ComparisonOperator/ExchangeData.lean/README.md) · [EdgePairEvaluation.lean](../EdgePairEvaluation.lean/README.md)
+**Uses files:** [`src/New/OneLift/ComparisonOperator/ExchangeData.lean`](../../../OneLift/ComparisonOperator/ExchangeData.lean/README.md) · [`src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`](../EdgePairEvaluation.lean/README.md)
 
-**Used by files:** [GridFirstColumns.lean](../../../Determinant/AuxiliaryForms/GridFirstColumns.lean/README.md) · [GoodDatum.lean](../GoodDatum.lean/README.md) · [UnfoldingStages.lean](../UnfoldingStages.lean/README.md)
+**Used by files:** [`src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`](../../../Determinant/AuxiliaryForms/GridFirstColumns.lean/README.md) · [`src/New/UpperBound/Seesaw/GoodDatum.lean`](../GoodDatum.lean/README.md) · [`src/New/UpperBound/Seesaw/UnfoldingStages.lean`](../UnfoldingStages.lean/README.md)
 <!-- /frag:index -->

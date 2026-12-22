@@ -52,7 +52,7 @@ content_hash: e12c030ae6f2
 ## 1 · `instance {S : Filling E 𝔰} {c : S.Classes} [HasPrimitiveRoo…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0360d1ed301c noted=0360d1ed301c -->

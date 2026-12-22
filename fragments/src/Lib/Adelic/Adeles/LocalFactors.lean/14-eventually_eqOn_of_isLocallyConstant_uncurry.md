@@ -46,7 +46,7 @@ content_hash: 01d3ac2c53d5
 ## 1 · `eventually_eqOn_of_isLocallyConstant_uncurry` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c7b1bad9a43c noted=c7b1bad9a43c -->

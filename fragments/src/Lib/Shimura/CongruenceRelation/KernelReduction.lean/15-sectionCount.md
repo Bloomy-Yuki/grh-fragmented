@@ -41,11 +41,11 @@ content_hash: 308cec74c5bf
 - [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 
 **Used by:**
-- [`New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup`](../HeckeNeighbours.lean/35-New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup.md#frag-671612ba) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`pow_mul_sectionCount_eq_of_sup_span_eq`](../HeckeNeighbours.lean/33-pow_mul_sectionCount_eq_of_sup_span_eq.md#frag-737e6db7) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`IsTwistedReduction.exists_comp_eq_smul`](../HeckeNeighbours.lean/29-IsTwistedReduction.exists_comp_eq_smul.md#frag-a49f5a9f) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`pow_mul_sectionCount_eq_of_sup_span_eq`](../HeckeNeighbours.lean/33-pow_mul_sectionCount_eq_of_sup_span_eq.md#frag-8f2a6cd9) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`exists_comp_eq_and_eq_of_sectionCount_eq`](../HeckeNeighbours.lean/34-exists_comp_eq_and_eq_of_sectionCount_eq.md#frag-e77fe6e7) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup`](../HeckeNeighbours.lean/35-New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup.md#frag-671612ba) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`exists_isLocalEquation_pow_sectionCount`](22-exists_isLocalEquation_pow_sectionCount.md#frag-aac93a98)
-- [`exists_comp_eq_and_eq_of_sectionCount_eq`](../HeckeNeighbours.lean/34-exists_comp_eq_and_eq_of_sectionCount_eq.md#frag-ad9a8de3) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`exists_param_pow_card_eq_zero`](26-exists_param_pow_card_eq_zero.md#frag-b14b77e4)
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: 308cec74c5bf
 ## 1 · `sectionCount` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=38069baeb96b noted=38069baeb96b -->

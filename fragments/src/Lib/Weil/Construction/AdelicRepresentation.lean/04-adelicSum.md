@@ -54,38 +54,38 @@ content_hash: 5b30b85f540d
 - [`mem_stdLattice`](../FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-9a8bb12b) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
+- [`adeleMatrix_mulVec_adelicSum`](05-adeleMatrix_mulVec_adelicSum.md#frag-9170ee9f)
+- [`vacuumMeasure`, `isVacuum_vacuumFn`](06-weilMultiplier-and-3-more.md#frag-cabd9388)
+- [`adelicAction`](09-adelicAction.md#frag-9c3e95d9)
+- [`adelicSum_real_eq_realVec`](14-adelicSum_real_eq_realVec-and-1-more.md#frag-265dab17)
+- [`dataInner_vacElem_rho_vacElem`](17-dataInner_apply-and-8-more.md#frag-c8273ecb)
 - [`integrated`](45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819)
 - [`CoordChange`](../ProductsAndTransport.lean/11-CoordChange.md#frag-1c7d38de) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`beta_phi`](../ProductsAndTransport.lean/12-beta_phi.md#frag-1f097f78) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
-- [`flipCoords`](../../DualPair/Flip.lean/03-flipCoords.md#frag-1f5c93d0) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`adelicSum_real_eq_realVec`](14-adelicSum_real_eq_realVec-and-1-more.md#frag-265dab17)
-- [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../../MixedModel/Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
-- [`negSource`](../../DualPair/FiniteAction.lean/20-negSource.md#frag-570f7310) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`adelicSum_equiv_zero_fst`](../ProductsAndTransport.lean/14-adelicSum_equiv_zero_fst-and-1-more.md#frag-5aa9ebba) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`vacuumFn_apply`](../ProductsAndTransport.lean/13-vacuumFn_apply.md#frag-601bb1d3) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`adelicSum_equiv_zero_fst`](../ProductsAndTransport.lean/14-adelicSum_equiv_zero_fst-and-1-more.md#frag-5aa9ebba) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`vecAtPoint_eq_adelicSum`](../ThetaJets.lean/11-vecAtPoint_eq_adelicSum.md#frag-67062f80) · `src/Lib/Weil/Construction/ThetaJets.lean`
-- [`isVacuum_vacuumFn`, `vacuumMeasure`](06-weilMultiplier-and-3-more.md#frag-6a9ce06a)
-- [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](../../MixedModel/ZeroTerm.lean/20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-73f28e9e) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`dataInner_integrated`](../../MixedModel/RealTheta.lean/03-dataInner_integrated.md#frag-795261ad) · `src/Lib/Weil/MixedModel/RealTheta.lean`
-- [`vacuumFn_mulVec_of_mem_maxCompact`](../../DualPair/WeilAction.lean/24-vacuumFn_mulVec_of_mem_maxCompact.md#frag-7a11123a) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`adeleMatrix_mulVec_adelicSum`](05-adeleMatrix_mulVec_adelicSum.md#frag-9170ee9f)
-- [`dataInner_vacElem_smul_vacElem`](../VacuumProjections.lean/16-dataInner_vacElem_smul_vacElem.md#frag-9a27f460) · `src/Lib/Weil/Construction/VacuumProjections.lean`
-- [`adelicAction`](09-adelicAction.md#frag-9c3e95d9)
-- [`omega_integrated`](../VacuumProjections.lean/15-omega_integrated.md#frag-a081f1ce) · `src/Lib/Weil/Construction/VacuumProjections.lean`
-- [`exists_isSchwartzVector_realSlice_eq`](../../../../New/Determinant/Exchange/RealVectors.lean/02-exists_isSchwartzVector_realSlice_eq.md#frag-b25d31ad) · `src/New/Determinant/Exchange/RealVectors.lean`
-- [`dataInner_finHeisenbergOp_vacElem_vacElem`](../VacuumProjections.lean/24-dataInner_finHeisenbergOp_vacElem_vacElem.md#frag-b5d354f5) · `src/Lib/Weil/Construction/VacuumProjections.lean`
-- [`integrated_integrated`](../VacuumProjections.lean/14-integrated_integrated.md#frag-b9284621) · `src/Lib/Weil/Construction/VacuumProjections.lean`
-- [`IsAdapted.omega_projReal_of_isMixedLaw`](../../MixedModel/RealTheta.lean/17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-bb37be17) · `src/Lib/Weil/MixedModel/RealTheta.lean`
-- [`dataInner_vacElem_rho_vacElem`](17-dataInner_apply-and-8-more.md#frag-c8273ecb)
 - [`entireTheta_translate_finiteImage`](../ThetaJets.lean/12-entireTheta_translate_finiteImage.md#frag-ea4c022e) · `src/Lib/Weil/Construction/ThetaJets.lean`
-- [`heisenbergRep_right_rho`, `heisenbergRep_left_rho`](../VacuumProjections.lean/02-heisenbergRep_left_rho-and-2-more.md#frag-ee952b41) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`heisenbergRep_left_rho`, `heisenbergRep_right_rho`](../VacuumProjections.lean/02-heisenbergRep_left_rho-and-2-more.md#frag-f077ee79) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`integrated_integrated`](../VacuumProjections.lean/14-integrated_integrated.md#frag-b9284621) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`omega_integrated`](../VacuumProjections.lean/15-omega_integrated.md#frag-a081f1ce) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`dataInner_vacElem_smul_vacElem`](../VacuumProjections.lean/16-dataInner_vacElem_smul_vacElem.md#frag-9a27f460) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`dataInner_finHeisenbergOp_vacElem_vacElem`](../VacuumProjections.lean/24-dataInner_finHeisenbergOp_vacElem_vacElem.md#frag-b5d354f5) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`negSource`](../../DualPair/FiniteAction.lean/20-negSource.md#frag-570f7310) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`flipCoords`](../../DualPair/Flip.lean/03-flipCoords.md#frag-1f5c93d0) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`vacuumFn_mulVec_of_mem_maxCompact`](../../DualPair/WeilAction.lean/24-vacuumFn_mulVec_of_mem_maxCompact.md#frag-7a11123a) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`dataInner_integrated`](../../MixedModel/RealTheta.lean/03-dataInner_integrated.md#frag-795261ad) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`IsAdapted.omega_projReal_of_isMixedLaw`](../../MixedModel/RealTheta.lean/17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-bb37be17) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../../MixedModel/Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](../../MixedModel/ZeroTerm.lean/20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-73f28e9e) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`exists_isSchwartzVector_realSlice_eq`](../../../../New/Determinant/Exchange/RealVectors.lean/02-exists_isSchwartzVector_realSlice_eq.md#frag-b25d31ad) · `src/New/Determinant/Exchange/RealVectors.lean`
 <!-- /frag:links -->
 
 <a id="frag-6dd420eb"></a>
 ## 1 · `adelicSum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d214bc0b388a noted=d214bc0b388a -->

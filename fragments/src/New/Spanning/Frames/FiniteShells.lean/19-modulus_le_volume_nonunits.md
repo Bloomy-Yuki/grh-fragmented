@@ -50,7 +50,7 @@ content_hash: 97bb9a420457
 ## 1 · `modulus_le_volume_nonunits` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7cc1fc94b30d noted=7cc1fc94b30d -->

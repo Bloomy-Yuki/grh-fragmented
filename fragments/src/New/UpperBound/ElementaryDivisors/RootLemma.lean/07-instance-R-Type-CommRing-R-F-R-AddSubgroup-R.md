@@ -47,7 +47,7 @@ content_hash: 72783b7cf734
 ## 1 · `instance {σ R : Type} [CommRing R] {F : ℝ → AddSubgroup R}…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c0be47e584ec noted=c0be47e584ec -->

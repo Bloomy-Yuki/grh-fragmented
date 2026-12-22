@@ -20,7 +20,7 @@
 | 8 | [`addVal_le_length_torsionBy`](08-addVal_le_length_torsionBy.md) | lemma | 137–162 | — | — | ⬜ | *not described yet* |
 | 9 | [`exists_rows_addVal_det_le_of_divisible`](09-exists_rows_addVal_det_le_of_divisible.md) | lemma | 165–195 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FittingIdealsAndLengths.lean](../FittingIdealsAndLengths.lean/README.md)
+**Uses files:** [`src/Lib/General/Algebra/FittingIdealsAndLengths.lean`](../FittingIdealsAndLengths.lean/README.md)
 
-**Used by files:** [DivisibleSelmerModules.lean](../../../GaloisRep/Main/DivisibleSelmerModules.lean/README.md) · [FittingBlock.lean](../../../../New/Congruences/FirstOrder/FittingBlock.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Main/DivisibleSelmerModules.lean`](../../../GaloisRep/Main/DivisibleSelmerModules.lean/README.md) · [`src/New/Congruences/FirstOrder/FittingBlock.lean`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/README.md)
 <!-- /frag:index -->

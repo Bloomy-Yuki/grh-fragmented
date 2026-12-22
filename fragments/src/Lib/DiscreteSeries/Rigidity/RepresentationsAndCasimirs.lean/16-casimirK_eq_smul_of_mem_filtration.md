@@ -43,9 +43,9 @@ content_hash: c104933edb0d
 - [`commute_E_casimirK`](12-commute_E_casimirK.md#frag-c5c5a206)
 
 **Used by:**
-- [`casimirK_generatedModule`](18-casimirK_generatedModule.md#frag-429e2df5)
 - [`HCParam.IsKHighest.finite_filtration`](../HighestVectorsAndFiltration.lean/08-HCParam.IsKHighest.finite_filtration.md#frag-a9e83c81) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`New.exists_detecting_family`](../HighestVectorsAndFiltration.lean/21-New.exists_detecting_family.md#frag-d2b0ba5a) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`casimirK_generatedModule`](18-casimirK_generatedModule.md#frag-429e2df5)
 <!-- /frag:links -->
 
 <a id="frag-9f42f50e"></a>

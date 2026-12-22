@@ -39,15 +39,15 @@ content_hash: 4d6eb0f95142
 - [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`exists_seriesToCp_eq_of_rescale_eq`](33-exists_seriesToCp_eq_of_rescale_eq.md#frag-32e08f8c)
 - [`reducedOrder_subst_translatedY`](../InseparableDegree.lean/05-reducedOrder_subst_translatedY.md#frag-8669dbfc) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
+- [`exists_seriesToCp_eq_of_rescale_eq`](33-exists_seriesToCp_eq_of_rescale_eq.md#frag-32e08f8c)
 <!-- /frag:links -->
 
 <a id="frag-bf212caa"></a>
 ## 1 · `seriesToCp_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7d5ce4419b47 noted=7d5ce4419b47 -->

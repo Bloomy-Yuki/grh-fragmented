@@ -49,8 +49,8 @@ content_hash: c094551b92ad
 - [`multiplier_mul_of_isIsogeny`](32-multiplier_mul_of_isIsogeny.md#frag-47d3c223)
 
 **Used by:**
-- [`exists_rescale_twistedTranslate_eq_theta_pow_mul`](../../Integrality/IsogenyIntegrality.lean/07-exists_rescale_twistedTranslate_eq_theta_pow_mul.md#frag-6e3b4810) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
 - [`twistedTranslate_theta_comp_intCast_mul_mem`](../../ConjugateCurve.lean/25-twistedTranslate_theta_comp_intCast_mul_mem.md#frag-776751da) · `src/Lib/CM/ConjugateCurve.lean`
+- [`exists_rescale_twistedTranslate_eq_theta_pow_mul`](../../Integrality/IsogenyIntegrality.lean/07-exists_rescale_twistedTranslate_eq_theta_pow_mul.md#frag-6e3b4810) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
 <!-- /frag:links -->
 
 <a id="frag-2d908c17"></a>

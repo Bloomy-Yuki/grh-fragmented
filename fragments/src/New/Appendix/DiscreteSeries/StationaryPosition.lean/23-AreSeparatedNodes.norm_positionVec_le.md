@@ -50,7 +50,7 @@ content_hash: b671aced4dd9
 ## 1 · `AreSeparatedNodes.norm_positionVec_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a123f7e677eb noted=a123f7e677eb -->

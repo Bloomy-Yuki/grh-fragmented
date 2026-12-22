@@ -58,7 +58,7 @@ content_hash: 751ade2769a9
 ## 1 · `le_genIndex_det_of_le_meetNorm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=08947059051b noted=08947059051b -->

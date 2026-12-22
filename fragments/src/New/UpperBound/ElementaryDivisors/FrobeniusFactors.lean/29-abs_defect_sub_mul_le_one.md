@@ -51,7 +51,7 @@ content_hash: f6f43cc9842f
 ## 1 · `abs_defect_sub_mul_le_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3d2f7b16225a noted=3d2f7b16225a -->

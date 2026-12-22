@@ -47,45 +47,45 @@ content_hash: 7003dbd2b4da
 - [`IsPosRiemann`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
-- [`mem_torsionPoints`, `sizeAt_eq_normShift`](../MultiplicativeNorm.lean/05-sizeAt_eq_normShift-and-1-more.md#frag-0b68171f) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`mul_le_iSup_of_hasShiftBound`](17-mul_le_iSup_of_hasShiftBound.md#frag-139ccb57)
-- [`LatticeForm.HasShiftBound.of_isPosRiemann_sub`](19-LatticeForm.HasShiftBound.of_isPosRiemann_sub.md#frag-1798a74f)
-- [`le_iSup_of_mem_sizes`](16-le_iSup_of_mem_sizes.md#frag-1d808af9)
-- [`hasShiftBound_one_of_ker`](../MultiplicativeNorm.lean/20-hasShiftBound_one_of_ker.md#frag-1e82d6cb) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`hasMultiplicativeNorm_of_frequently_hasShiftBound`](../MultiplicativeNorm.lean/24-hasMultiplicativeNorm_of_frequently_hasShiftBound.md#frag-3ad984be) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`_root_.New.IsAppellHumbert.sizeAt_thetaShift`](07-_root_.New.IsAppellHumbert.sizeAt_thetaShift.md#frag-4e906c45)
-- [`isHermitianAction_pullForm`](../MultiplicativeNorm.lean/21-isHermitianAction_pullForm.md#frag-51e3bdc7) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`hasGoodReduction_one`](../../ThetaModuli/PELThetaTori.lean/53-hasGoodReduction_one.md#frag-58f9bdaa) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`hasShiftBound_of_torsionAction`](../MultiplicativeNorm.lean/22-hasShiftBound_of_torsionAction.md#frag-59c15d0c) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`eq_zero_of_torsionPoints`](13-eq_zero_of_torsionPoints.md#frag-5ef23740)
-- [`eventually_hasShiftBound`](../MultiplicativeNorm.lean/23-eventually_hasShiftBound.md#frag-62b0adbe) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`bddAbove_of_mem_sizes`](15-bddAbove_of_mem_sizes.md#frag-62dae216)
-- [`IsAmpleType.thetaNorm_thetaShift`](../../ThetaNormality/NormalGeneration.lean/10-IsAmpleType.thetaNorm_thetaShift.md#frag-63d3031b) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`factorsThrough_mkQ_of_mem_sizes`](08-factorsThrough_mkQ_of_mem_sizes.md#frag-67ce3f96)
-- [`mul_shift_mem_sizes`](09-mul_shift_mem_sizes.md#frag-76b69db7)
-- [`exists_forall_valuation_thetaCoord_zero_le`](../../ThetaNormality/RiemannRelation.lean/11-exists_forall_valuation_thetaCoord_zero_le.md#frag-85084357) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
-- [`sizeAt_mul`, `sizeAt_pow`](05-sizeAt_mul-and-2-more.md#frag-8a6f367a)
-- [`normBall`](../../ThetaNormality/NormalGeneration.lean/11-normBall.md#frag-985d1b41) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`_root_.New.IsAppellHumbert.valuation_exp_riemannForm`](06-_root_.New.IsAppellHumbert.valuation_exp_riemannForm.md#frag-9db8c63e)
-- [`LatticeForm.HasShiftBound.of_doubling`](14-LatticeForm.HasShiftBound.of_doubling.md#frag-a4a5ce1c)
-- [`finite_range_nsmul_torsion`](10-finite_range_nsmul_torsion.md#frag-a8012491)
-- [`IsAmpleType.thetaNorm_pos`, `IsAmpleType.nsmul`](18-IsAmpleType.nsmul-and-1-more.md#frag-d217bf78)
-- [`sizeAt_add`](../MultiplicativeNorm.lean/04-sizeAt_add.md#frag-d4246b29) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`LatticeForm.HasShiftBound`](04-LatticeForm.HasShiftBound.md#frag-e63fb9b8)
 - [`torsionAction`](../MultiplicativeNorm.lean/02-torsionAction.md#frag-eda86673) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`sizeAt_add`](../MultiplicativeNorm.lean/04-sizeAt_add.md#frag-d4246b29) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`sizeAt_eq_normShift`, `mem_torsionPoints`](../MultiplicativeNorm.lean/05-sizeAt_eq_normShift-and-1-more.md#frag-b0cc46db) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`hasShiftBound_one_of_ker`](../MultiplicativeNorm.lean/20-hasShiftBound_one_of_ker.md#frag-ef538bee) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`isHermitianAction_pullForm`](../MultiplicativeNorm.lean/21-isHermitianAction_pullForm.md#frag-51e3bdc7) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`hasShiftBound_of_torsionAction`](../MultiplicativeNorm.lean/22-hasShiftBound_of_torsionAction.md#frag-f210ea4f) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`eventually_hasShiftBound`](../MultiplicativeNorm.lean/23-eventually_hasShiftBound.md#frag-660a181d) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`hasMultiplicativeNorm_of_frequently_hasShiftBound`](../MultiplicativeNorm.lean/24-hasMultiplicativeNorm_of_frequently_hasShiftBound.md#frag-3ad984be) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`LatticeForm.HasShiftBound`](04-LatticeForm.HasShiftBound.md#frag-e63fb9b8)
+- [`sizeAt_mul`, `sizeAt_pow`](05-sizeAt_mul-and-2-more.md#frag-8a6f367a)
+- [`_root_.New.IsAppellHumbert.valuation_exp_riemannForm`](06-_root_.New.IsAppellHumbert.valuation_exp_riemannForm.md#frag-9db8c63e)
+- [`_root_.New.IsAppellHumbert.sizeAt_thetaShift`](07-_root_.New.IsAppellHumbert.sizeAt_thetaShift.md#frag-4e906c45)
+- [`factorsThrough_mkQ_of_mem_sizes`](08-factorsThrough_mkQ_of_mem_sizes.md#frag-c75d5e16)
+- [`mul_shift_mem_sizes`](09-mul_shift_mem_sizes.md#frag-76b69db7)
+- [`finite_range_nsmul_torsion`](10-finite_range_nsmul_torsion.md#frag-a8012491)
+- [`eq_zero_of_torsionPoints`](13-eq_zero_of_torsionPoints.md#frag-5ef23740)
+- [`LatticeForm.HasShiftBound.of_doubling`](14-LatticeForm.HasShiftBound.of_doubling.md#frag-a4a5ce1c)
+- [`bddAbove_of_mem_sizes`](15-bddAbove_of_mem_sizes.md#frag-62dae216)
+- [`le_iSup_of_mem_sizes`](16-le_iSup_of_mem_sizes.md#frag-1d808af9)
+- [`mul_le_iSup_of_hasShiftBound`](17-mul_le_iSup_of_hasShiftBound.md#frag-d3180382)
+- [`IsAmpleType.thetaNorm_pos`, `IsAmpleType.nsmul`](18-IsAmpleType.nsmul-and-1-more.md#frag-d217bf78)
+- [`LatticeForm.HasShiftBound.of_isPosRiemann_sub`](19-LatticeForm.HasShiftBound.of_isPosRiemann_sub.md#frag-7bf032bd)
+- [`hasGoodReduction_one`](../../ThetaModuli/PELThetaTori.lean/53-hasGoodReduction_one.md#frag-58f9bdaa) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`IsAmpleType.thetaNorm_thetaShift`](../../ThetaNormality/NormalGeneration.lean/10-IsAmpleType.thetaNorm_thetaShift.md#frag-63d3031b) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`normBall`](../../ThetaNormality/NormalGeneration.lean/11-normBall.md#frag-985d1b41) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`mul_sizeAt_le_inf_mul_thetaNorm_pow`](../../ThetaNormality/RiemannRelation.lean/10-mul_sizeAt_le_inf_mul_thetaNorm_pow.md#frag-fe14231e) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
-- [`pow`](../../ThetaNormality/NormalGeneration.lean/14-pow.md#frag-21d23e7d) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`HasGoodReduction`](03-HasGoodReduction.md#frag-548bfe94)
+- [`exists_forall_valuation_thetaCoord_zero_le`](../../ThetaNormality/RiemannRelation.lean/11-exists_forall_valuation_thetaCoord_zero_le.md#frag-85084357) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`isAmpleType`](../MultiplicativeNorm.lean/03-normShift_comm-and-2-more.md#frag-578d184d) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`HasGoodReduction`](03-HasGoodReduction.md#frag-548bfe94)
 - [`IsAmpleType.eventually_isPosRiemann_smul_sub`](20-IsAmpleType.eventually_isPosRiemann_smul_sub.md#frag-9a192966)
-- [`thetaNorm_zero`, `thetaNorm_smul`, `thetaNorm_pow`](../../ThetaNormality/NormalGeneration.lean/09-thetaNorm_smul-and-3-more.md#frag-1b294e26) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`exists_smul_thetaNorm_eq`](../../ThetaNormality/NormalGeneration.lean/15-exists_smul_thetaNorm_eq.md#frag-21149ac1) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`exists_eq_smul_normBall`](../../ThetaNormality/NormalGeneration.lean/19-exists_eq_smul_normBall.md#frag-475abc37) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`normBall_pow`](../../ThetaNormality/NormalGeneration.lean/17-normBall_pow.md#frag-a54f86c3) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`thetaNorm_lt_iff_coords`](../../ThetaNormality/NormalGeneration.lean/21-thetaNorm_lt_iff_coords.md#frag-b00a0fdf) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`finrank_reduction_eq`](../../ThetaNormality/NormalGeneration.lean/20-finrank_reduction_eq.md#frag-b73a6926) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero`](../../ThetaNormality/RiemannRelation.lean/16-isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero.md#frag-d39a085f) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`pow`](../../ThetaNormality/NormalGeneration.lean/14-pow.md#frag-21d23e7d) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`thetaNorm_smul`, `thetaNorm_zero`, `thetaNorm_pow`](../../ThetaNormality/NormalGeneration.lean/09-thetaNorm_smul-and-3-more.md#frag-a0579466) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`mem_normBall`](../../ThetaNormality/NormalGeneration.lean/12-mem_normBall.md#frag-f79cb8bf) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`exists_smul_thetaNorm_eq`](../../ThetaNormality/NormalGeneration.lean/15-exists_smul_thetaNorm_eq.md#frag-21149ac1) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`normBall_pow`](../../ThetaNormality/NormalGeneration.lean/17-normBall_pow.md#frag-a54f86c3) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`exists_eq_smul_normBall`](../../ThetaNormality/NormalGeneration.lean/19-exists_eq_smul_normBall.md#frag-475abc37) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`finrank_reduction_eq`](../../ThetaNormality/NormalGeneration.lean/20-finrank_reduction_eq.md#frag-b73a6926) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`thetaNorm_lt_iff_coords`](../../ThetaNormality/NormalGeneration.lean/21-thetaNorm_lt_iff_coords.md#frag-b00a0fdf) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero`](../../ThetaNormality/RiemannRelation.lean/16-isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero.md#frag-d39a085f) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`_root_.New.ThetaTori.hasMultiplicativeNorm_of_expanding`](../MultiplicativeNorm.lean/25-_root_.New.ThetaTori.hasMultiplicativeNorm_of_expanding.md#frag-93150a4c) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_one`](../MultiplicativeNorm.lean/28-New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_on.md#frag-a1510bb2) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 <!-- /frag:links -->

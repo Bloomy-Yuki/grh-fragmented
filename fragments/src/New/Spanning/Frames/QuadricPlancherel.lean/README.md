@@ -22,7 +22,7 @@
 | 10 | [`partialCorrelation_weylRatio_heisenbergElem`](10-partialCorrelation_weylRatio_heisenbergElem.md) | lemma | 323–344 | — | — | ⬜ | *not described yet* |
 | 11 | [`parseval_heisenbergMeasure_le`](11-parseval_heisenbergMeasure_le.md) | lemma | 347–439 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [QuadricVolumes.lean](../QuadricVolumes.lean/README.md)
+**Uses files:** [`src/New/Spanning/Frames/QuadricVolumes.lean`](../QuadricVolumes.lean/README.md)
 
-**Used by files:** [Depth.lean](../Depth.lean/README.md) · [StandardLevel.lean](../StandardLevel.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/Depth.lean`](../Depth.lean/README.md) · [`src/New/Spanning/Frames/StandardLevel.lean`](../StandardLevel.lean/README.md)
 <!-- /frag:index -->

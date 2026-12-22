@@ -47,7 +47,7 @@
 | 35 | [`twoRho_subtype`](35-twoRho_subtype.md) | theorem | 766–781 | — | — | ⬜ | *not described yet* |
 | 36 | [`integral_haarK_mul_left_of_density`](36-integral_haarK_mul_left_of_density.md) | theorem | 784–861 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HighestVectorExtension.lean](../../Holomorphic/HighestVectorExtension.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`](../../Holomorphic/HighestVectorExtension.lean/README.md)
 
-**Used by files:** [CasimirEigenfunction.lean](../CasimirEigenfunction.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`](../CasimirEigenfunction.lean/README.md)
 <!-- /frag:index -->

@@ -43,12 +43,12 @@ content_hash: e86d1b3bc2c6
 - [`norm_embedH_mul`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/19-norm_embedH_mul.md#frag-5096fbb0) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`frameImage_eq_frameImage_one_of_close`](../../Unfolding/Packing.lean/14-frameImage_eq_frameImage_one_of_close.md#frag-0823c14a) · `src/New/Spanning/Unfolding/Packing.lean`
-- [`isCut_complexData`](../../Frames/RealShells.lean/09-isCut_complexData-and-7-more.md#frag-2a8eae77) · `src/New/Spanning/Frames/RealShells.lean`
 - [`norm_orthoFrame_mem_Icc`](29-norm_orthoFrame_mem_Icc.md#frag-374e4310)
 - [`New.norm_le_of_besselLength_gramSection_mul_le`](../OpenCellBound.lean/07-New.norm_le_of_besselLength_gramSection_mul_le.md#frag-3f8dc5ed) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`norm_last_le`](../../RemainingTerms/OneRealPlace.lean/40-norm_last_le.md#frag-6941a078) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
+- [`isCut_complexData`](../../Frames/RealShells.lean/09-isCut_complexData-and-7-more.md#frag-2a8eae77) · `src/New/Spanning/Frames/RealShells.lean`
 - [`norm_coeff_le_norm_sum_frameVector`](../../RemainingTerms/FrameCount.lean/07-norm_coeff_le_norm_sum_frameVector.md#frag-dca15b4e) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`norm_last_le`](../../RemainingTerms/OneRealPlace.lean/40-norm_last_le.md#frag-6941a078) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
+- [`frameImage_eq_frameImage_one_of_close`](../../Unfolding/Packing.lean/14-frameImage_eq_frameImage_one_of_close.md#frag-0823c14a) · `src/New/Spanning/Unfolding/Packing.lean`
 <!-- /frag:links -->
 
 <a id="frag-2f30626f"></a>

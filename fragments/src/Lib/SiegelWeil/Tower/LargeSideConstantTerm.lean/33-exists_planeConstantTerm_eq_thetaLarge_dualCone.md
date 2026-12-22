@@ -60,7 +60,7 @@ content_hash: ab93d53ba877
 ## 1 · `exists_planeConstantTerm_eq_thetaLarge_dualCone` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=44f3cdcde355 noted=44f3cdcde355 -->

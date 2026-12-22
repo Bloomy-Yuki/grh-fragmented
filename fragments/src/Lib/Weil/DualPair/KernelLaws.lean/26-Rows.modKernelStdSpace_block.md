@@ -58,7 +58,7 @@ content_hash: b965dd97d2ef
 ## 1 · `Rows.modKernelStdSpace_block` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=df248d820632 noted=df248d820632 -->

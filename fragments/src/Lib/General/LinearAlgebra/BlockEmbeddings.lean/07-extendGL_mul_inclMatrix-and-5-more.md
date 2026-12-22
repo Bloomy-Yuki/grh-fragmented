@@ -46,15 +46,15 @@ content_hash: 859bc59c7ee3
 - [`inclMatrix`](../../Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`firstBlockHom_conj_mem_descentResidueLevel`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/08-firstBlockHom_conj_mem_descentResidueLevel.md#frag-0f26a8a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`index_rangeParabolic_mul_card_GL`](15-index_rangeParabolic_mul_card_GL.md#frag-25c2b58a)
 - [`smul_chosenGLRep_eq_apply_of_triangular`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/60-smul_chosenGLRep_eq_apply_of_triangular.md#frag-8e490a00) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`firstBlockHom_conj_mem_descentResidueLevel`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/08-firstBlockHom_conj_mem_descentResidueLevel.md#frag-0f26a8a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`lowerChain_principalRep`](../../../../New/UpperBound/Objects/RowChain.lean/23-lowerChain_principalRep.md#frag-c1dded81) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`surjective_reindexGL_comp_blockHom_zero`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/11-surjective_reindexGL_comp_blockHom_zero.md#frag-57d336e3) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
 - [`card_GL_dvd_chosenGroupOrder`](../../../../New/UpperBound/Objects/LiftChains.lean/26-isChosen_star_iff-and-1-more.md#frag-ffc7f907) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`mem_levelGroup_of_reduceAt`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/45-mem_levelGroup_of_reduceAt.md#frag-e204e4b4) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`residueBlockDatum_mul`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/49-residueBlockDatum_mul.md#frag-2f31f8a3) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`isTestForm_trivialLiftClassSum_pointForm`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`mem_levelGroup_of_reduceAt`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/45-mem_levelGroup_of_reduceAt.md#frag-e204e4b4) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`mem_descentResidueLevel_iff`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/06-mem_descentResidueLevel_iff.md#frag-ecb40e63) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 

@@ -46,7 +46,7 @@ content_hash: 1c0686c944ea
 ## 1 · `conjTranspose_skewOfReal` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8370c185cb7a noted=8370c185cb7a -->

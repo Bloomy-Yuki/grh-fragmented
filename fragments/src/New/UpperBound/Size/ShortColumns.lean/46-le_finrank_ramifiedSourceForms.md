@@ -47,8 +47,8 @@ content_hash: c129645749cb
 - [`finrank_ker_ramifyingOp_le`](45-finrank_ker_ramifyingOp_le.md#frag-d7807d4f)
 
 **Used by:**
-- [`exists_le_finrank_iSup_range_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/24-exists_le_finrank_iSup_range_normalizedPoincare.md#frag-333bed3c) · `src/New/Reduction/ShortAndEnough.lean`
 - [`finrank_sourceForm_le_two_mul`](../../../Reduction/ShortAndEnough.lean/17-finrank_sourceForm_le_two_mul.md#frag-789fc8c4) · `src/New/Reduction/ShortAndEnough.lean`
+- [`exists_le_finrank_iSup_range_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/24-exists_le_finrank_iSup_range_normalizedPoincare.md#frag-333bed3c) · `src/New/Reduction/ShortAndEnough.lean`
 <!-- /frag:links -->
 
 <a id="frag-9bec19f5"></a>

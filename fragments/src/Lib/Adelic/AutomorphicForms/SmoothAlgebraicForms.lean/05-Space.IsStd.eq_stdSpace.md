@@ -42,9 +42,9 @@ content_hash: 8139f5736bc0
 - [`ext`](../../Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
 **Used by:**
+- [`Space.IsStd.std_induction`](06-Space.IsStd.std_induction.md#frag-713368ce)
 - [`isParahoricCompatible_galRep`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/16-isParahoricCompatible_galRep.md#frag-13f1df8c) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`Isotypic.exists_attached`](../../../GaloisRep/Main/AllRanks.lean/27-Isotypic.exists_attached.md#frag-1e9bef50) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`Space.IsStd.std_induction`](06-Space.IsStd.std_induction.md#frag-713368ce)
 - [`exists_isBranchingPairing`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/08-exists_isBranchingPairing.md#frag-f82fc897) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 8139f5736bc0
 ## 1 · `Space.IsStd.eq_stdSpace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c29a7bab28c5 noted=c29a7bab28c5 -->

@@ -54,7 +54,7 @@ content_hash: 4a7ed3058547
 ## 1 · `finite_u1_classGroup` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=53450ea541fa noted=53450ea541fa -->

@@ -48,10 +48,10 @@ content_hash: 8a2535b01aed
 - [`mem_Gamma_iff_range`](../../../Adelic/Unitary/RationalPoints.lean/07-mem_Gamma_iff_range.md#frag-8db04251) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
 **Used by:**
-- [`New.Exchange.IsAutFunction.apply_eq_apply_one`](../../../SiegelWeil/Formula/StrongApproximation.lean/04-New.Exchange.IsAutFunction.apply_eq_apply_one.md#frag-0bee8a02) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
-- [`exists_isCompact_rat_mul_radicalElement_mem`](56-exists_isCompact_rat_mul_radicalElement_mem.md#frag-2cf7de0e)
 - [`radicalCentre_mem`](../../../Adelic/Witt/IwasawaDecomposition.lean/16-radicalCentre_mem.md#frag-613cab0c) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [`New.Exchange.IsAutFunction.apply_eq_apply_one`](../../../SiegelWeil/Formula/StrongApproximation.lean/04-New.Exchange.IsAutFunction.apply_eq_apply_one.md#frag-0bee8a02) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
 - [`borderedCentreCoeff_radicalElement_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/40-borderedCentreCoeff_radicalElement_mul.md#frag-f4b23d02) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`exists_isCompact_rat_mul_radicalElement_mem`](56-exists_isCompact_rat_mul_radicalElement_mem.md#frag-2cf7de0e)
 <!-- /frag:links -->
 
 <a id="frag-be7fb4b6"></a>

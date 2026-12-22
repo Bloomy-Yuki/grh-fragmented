@@ -43,8 +43,8 @@ content_hash: 9c5b43d1bee0
 - [`continuous_signBlocks`](30-continuous_signBlocks.md#frag-e5a9d320)
 
 **Used by:**
-- [`integral_haarK_mul_left_of_density`](36-integral_haarK_mul_left_of_density.md#frag-780c2836)
 - [`signBlocksHom_surjective`](33-signBlocksHom_surjective.md#frag-ee334cc9)
+- [`integral_haarK_mul_left_of_density`](36-integral_haarK_mul_left_of_density.md#frag-780c2836)
 - [`measurePreserving_signBlocksHom`](34-measurePreserving_signBlocksHom-and-1-more.md#frag-e5193453)
 <!-- /frag:links -->
 

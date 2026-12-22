@@ -51,7 +51,7 @@ content_hash: b3035c92e60f
 ## 1 · `wittPairing_wittFst_eq_zero_of_ne` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1bda00be648f noted=1bda00be648f -->

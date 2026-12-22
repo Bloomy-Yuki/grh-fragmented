@@ -50,8 +50,8 @@ content_hash: 7d49c56f4e10
 - [`weylNormSq_nonneg`](../../SchurModule/GramMatrix.lean/15-weylNormSq_nonneg-and-2-more.md#frag-9e0a4365) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 
 **Used by:**
-- [`exists_isBranchingMap`](../../../../New/UpperBound/Objects/Columns.lean/38-exists_isBranchingMap.md#frag-b307d413) · `src/New/UpperBound/Objects/Columns.lean`
 - [`exists_isBranchingPairing`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/08-exists_isBranchingPairing.md#frag-f82fc897) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`exists_isBranchingMap`](../../../../New/UpperBound/Objects/Columns.lean/38-exists_isBranchingMap.md#frag-b307d413) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
 <a id="frag-0a23f75a"></a>

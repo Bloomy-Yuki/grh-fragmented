@@ -49,7 +49,7 @@ content_hash: c11829555d88
 ## 1 · `edgeCharProd_last` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1181bb05988c noted=1181bb05988c -->

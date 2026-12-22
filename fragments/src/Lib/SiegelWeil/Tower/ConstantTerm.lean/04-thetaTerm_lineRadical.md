@@ -50,8 +50,8 @@ content_hash: 5192ad31fc88
 - [`beta_zero_left`](../../../Weil/Construction/HeisenbergModel.lean/06-beta_ne_zero-and-7-more.md#frag-aab90ee9) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
-- [`hasSum_constTermAt`](06-hasSum_constTermAt.md#frag-60070b85)
 - [`constTermAt_eq_integral`](05-constTermAt_eq_integral.md#frag-b417561a)
+- [`hasSum_constTermAt`](06-hasSum_constTermAt.md#frag-60070b85)
 - [`constTermAt_smul_k`](08-constTermAt_smul_k.md#frag-f43acc0e)
 <!-- /frag:links -->
 
@@ -59,7 +59,7 @@ content_hash: 5192ad31fc88
 ## 1 · `thetaTerm_lineRadical` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a94ab0e07730 noted=a94ab0e07730 -->

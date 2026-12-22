@@ -43,16 +43,16 @@ content_hash: 2568c0897aa2
 - [`submoduleIndex_inf_of_le`](20-submoduleIndex_inf-and-1-more.md#frag-7cc2c974)
 
 **Used by:**
-- [`exists_basis_mulVec_mem_ideleM_smul`](25-exists_basis_mulVec_mem_ideleM_smul.md#frag-97764962)
-- [`submoduleIndex_pairLattice_dvd_torsionIndex`](../Gain.lean/26-submoduleIndex_pairLattice_dvd_torsionIndex.md#frag-b8aefef5) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`submoduleIndex_termLattice`](../Cut.lean/09-submoduleIndex_termLattice.md#frag-d8680861) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`submoduleIndex_pairLattice_dvd_torsionIndex`](../Gain.lean/26-submoduleIndex_pairLattice_dvd_torsionIndex.md#frag-b8aefef5) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`exists_basis_mulVec_mem_ideleM_smul`](25-exists_basis_mulVec_mem_ideleM_smul.md#frag-97764962)
 <!-- /frag:links -->
 
 <a id="frag-5b108afd"></a>
 ## 1 · `submoduleIndex_inf_comap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1503956b6e69 noted=1503956b6e69 -->

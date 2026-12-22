@@ -51,17 +51,17 @@ content_hash: 06b54681576e
 - [`PadicTest.bijective_locConstAlg_map_algebraMap`](16-PadicTest.bijective_locConstAlg_map_algebraMap.md#frag-425eb91e)
 
 **Used by:**
-- [`exists_primitive_period_comparison`](../Periods.lean/14-exists_primitive_period_comparison.md#frag-22f839d7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`primitivePeriodMap_app_tmul`](../Periods.lean/10-primitivePeriodMap_app_tmul.md#frag-28aec163) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed`](../../HodgeTate/PeriodMap.lean/04-coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed.md#frag-c764669c) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 - [`primitiveMap`](19-oFlatLocConst-and-1-more.md#frag-9970f707)
-- [`coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed`](../../HodgeTate/PeriodMap.lean/04-coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed.md#frag-9f227d75) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`primitivePeriodMap_app_tmul`](../Periods.lean/10-primitivePeriodMap_app_tmul.md#frag-28aec163) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`exists_primitive_period_comparison`](../Periods.lean/14-exists_primitive_period_comparison.md#frag-22f839d7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 <!-- /frag:links -->
 
 <a id="frag-919855b2"></a>
 ## 1 · `locConstToTilt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6be9b33f3735 noted=6be9b33f3735 -->

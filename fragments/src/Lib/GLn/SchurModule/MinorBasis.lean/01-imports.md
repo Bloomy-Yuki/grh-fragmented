@@ -35,16 +35,15 @@ content_hash: c4be09b6477d
 <!-- frag:links -->
 **Source:** [`src/Lib/GLn/SchurModule/MinorBasis.lean` L2–65](../../../../../../src/Lib/GLn/SchurModule/MinorBasis.lean#L2-L65) · **File overview:** [MinorBasis.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/GLn/SchurModule/Basic.lean`](../Basic.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-7f8bf2fa"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e1fd331a0f74 noted=e1fd331a0f74 -->
@@ -55,10 +54,7 @@ import Lib.GLn.SchurModule.Basic
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-ec070092"></a>

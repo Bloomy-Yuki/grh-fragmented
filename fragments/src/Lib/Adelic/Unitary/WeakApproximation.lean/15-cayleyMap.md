@@ -46,7 +46,7 @@ content_hash: b5ce94606800
 - [`conjTranspose_formSkewPart_mul`](13-conjTranspose_formSkewPart_mul.md#frag-576345ad)
 
 **Used by:**
-- [`eventually_tendsto_cayleyMap`](16-eventually_tendsto_cayleyMap.md#frag-0f2cf096)
+- [`eventually_tendsto_cayleyMap`](16-eventually_tendsto_cayleyMap.md#frag-dc0231d8)
 - [`weak_approximation`](19-weak_approximation.md#frag-352a40c5)
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: b5ce94606800
 ## 1 · `cayleyMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ad337c126c54 noted=ad337c126c54 -->

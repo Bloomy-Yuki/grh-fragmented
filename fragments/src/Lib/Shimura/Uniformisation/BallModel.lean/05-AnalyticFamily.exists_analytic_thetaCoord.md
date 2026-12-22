@@ -48,8 +48,8 @@ content_hash: f7624b381ff3
 - [`eventually_isUnit_of_analyticAt_of_apply_ne_zero`](04-eventually_isUnit_of_analyticAt_of_apply_ne_zero.md#frag-27f289d8)
 
 **Used by:**
-- [`holomorphicAt_uniformisation`](../../ThetaModuli/UniversalFamily.lean/19-holomorphicAt_uniformisation.md#frag-3f2dd963) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 - [`holomorphicAt_complexPoint`](../../ThetaModuli/UniversalFamily.lean/18-holomorphicAt_complexPoint.md#frag-7b37b75c) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`holomorphicAt_uniformisation`](../../ThetaModuli/UniversalFamily.lean/19-holomorphicAt_uniformisation.md#frag-3f2dd963) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 <!-- /frag:links -->
 
 <a id="frag-5a4affa1"></a>

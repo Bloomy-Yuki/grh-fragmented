@@ -42,7 +42,7 @@ content_hash: f91354cd78b9
 - [`DetIndex`, `FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-f309a0a9) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 
 **Used by:**
-- [`polyMatrixCoeff_paddedMinorProd`](09-polyMatrixCoeff_paddedMinorProd.md#frag-48d94ccc)
+- [`polyMatrixCoeff_paddedMinorProd`](09-polyMatrixCoeff_paddedMinorProd.md#frag-7f57ffbd)
 - [`integral_mul_polyMatrixCoeff_paddedMinorProd`](19-integral_mul_polyMatrixCoeff_paddedMinorProd.md#frag-f3e9621b)
 - [`exists_choiceFn_approx`](20-exists_choiceFn_approx.md#frag-c690dd47)
 <!-- /frag:links -->

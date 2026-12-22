@@ -53,11 +53,11 @@ content_hash: 7d8dfd85322c
 - [`map_splitGram_ratMiddle`](../Setup.lean/05-map_splitGram_ratMiddle.md#frag-148b04ef) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`exists_hasLevelLifts_linkDiscSq_le`](../../RemainingTerms/LinkLattice.lean/26-exists_hasLevelLifts_linkDiscSq_le.md#frag-04e61e24) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`isIntegral_frameProducts`](37-isIntegral_frameProducts.md#frag-4ac60188)
-- [`exists_isLift`](../../RemainingTerms/FrameParts.lean/18-exists_isLift.md#frag-6519d064) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`exists_leadingMinor_reduceAt_eq`](../../MainTerm/EnergyEstimate.lean/03-exists_leadingMinor_reduceAt_eq.md#frag-6f15c83b) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
+- [`exists_isLift`](../../RemainingTerms/FrameParts.lean/18-exists_isLift.md#frag-6519d064) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`exists_hasLevelLifts_linkDiscSq_le`](../../RemainingTerms/LinkLattice.lean/26-exists_hasLevelLifts_linkDiscSq_le.md#frag-04e61e24) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`tsum_orbit_le_of_isLatticeTranslate`](../../RemainingTerms/SchurOrbit.lean/18-tsum_orbit_le_of_isLatticeTranslate.md#frag-e62a5152) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`isIntegral_frameProducts`](37-isIntegral_frameProducts.md#frag-4ac60188)
 <!-- /frag:links -->
 
 <a id="frag-800bd46e"></a>

@@ -52,16 +52,16 @@ content_hash: f2df319af390
 
 **Used by:**
 - [`polarResidue_eq_of_add_mul_eq`](11-polarResidue_eq_of_add_mul_eq.md#frag-01f8d421)
-- [`IsNeighbourVector.exists_mul_add_eq_one`](20-IsNeighbourVector.exists_mul_add_eq_one.md#frag-2e24695c)
 - [`IsNeighbourVector.exists_smul_sub_mem`](16-IsNeighbourVector.exists_smul_sub_mem.md#frag-5d3c6c81)
+- [`IsNeighbourVector.exists_mul_add_eq_one`](20-IsNeighbourVector.exists_mul_add_eq_one.md#frag-2e24695c)
 - [`MapsNeighbour.of_polarResidue_eq`](26-MapsNeighbour.of_polarResidue_eq.md#frag-727a2e41)
-- [`q_mul_norm_finMultiplier_mul_sq_le`](29-q_mul_norm_finMultiplier_mul_sq_le.md#frag-2b062cd5)
 - [`IsNeighbourVector.smul`](15-IsNeighbourVector.smul.md#frag-a5e2b7fa)
+- [`IsNeighbourVector.exists_mapsNeighbour`](23-IsNeighbourVector.exists_mapsNeighbour.md#frag-eb468d9a)
 - [`MapsNeighbour.of_smul`](24-MapsNeighbour.of_smul.md#frag-a9c12983)
 - [`exists_isNeighbourVector_mulVec`](28-exists_isNeighbourVector_mulVec.md#frag-ba928e2a)
-- [`IsNeighbourVector.exists_mapsNeighbour`](23-IsNeighbourVector.exists_mapsNeighbour.md#frag-eb468d9a)
-- [`IsNeighbourVector.v_star_dotProduct_le`](18-IsNeighbourVector.v_star_dotProduct_le.md#frag-32a07d4b)
+- [`q_mul_norm_finMultiplier_mul_sq_le`](29-q_mul_norm_finMultiplier_mul_sq_le.md#frag-2b062cd5)
 - [`IsNeighbourVector.star_dotProduct_sub_eq_zero_of_ne`](17-IsNeighbourVector.star_dotProduct_sub_eq_zero_of_ne.md#frag-c964aaee)
+- [`IsNeighbourVector.v_star_dotProduct_le`](18-IsNeighbourVector.v_star_dotProduct_le.md#frag-32a07d4b)
 <!-- /frag:links -->
 
 <a id="frag-e1566513"></a>

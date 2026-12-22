@@ -53,7 +53,7 @@ content_hash: 8f215e5882f4
 ## 1 · `hasGap_paramW` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eda9c0a56f49 noted=eda9c0a56f49 -->

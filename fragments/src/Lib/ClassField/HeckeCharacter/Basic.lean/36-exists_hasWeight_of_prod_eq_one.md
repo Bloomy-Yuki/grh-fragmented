@@ -52,8 +52,8 @@ content_hash: fdc9e3c96ff0
 - [`exists_hasWeight`](35-exists_hasWeight.md#frag-d7d603d4)
 
 **Used by:**
-- [`exists_char_hasWeight`](../../../../New/Derivatives/Field/ChosenPlaces.lean/14-exists_char_hasWeight.md#frag-29ee8101) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`New.AutChar.exists_pair_heckeCoeff_ne`](../../../GaloisRep/Main/AllRanks.lean/03-New.AutChar.exists_pair_heckeCoeff_ne.md#frag-85568bf7) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`exists_char_hasWeight`](../../../../New/Derivatives/Field/ChosenPlaces.lean/14-exists_char_hasWeight.md#frag-29ee8101) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 <!-- /frag:links -->
 
 <a id="frag-7a5359f4"></a>

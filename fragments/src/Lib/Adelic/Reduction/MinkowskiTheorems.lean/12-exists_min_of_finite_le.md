@@ -45,7 +45,7 @@ content_hash: 3eb588f255d8
 ## 1 · `exists_min_of_finite_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4b42c781b570 noted=4b42c781b570 -->

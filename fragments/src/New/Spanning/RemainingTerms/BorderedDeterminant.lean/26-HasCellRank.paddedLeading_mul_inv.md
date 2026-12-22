@@ -43,17 +43,17 @@ content_hash: 146d60299657
 - [`paddedLeading`](19-IndexBelow-and-2-more.md#frag-aec2cb6c)
 
 **Used by:**
-- [`IsOrthogonalLift.eq_mul_of_isotropicRows_mul_eq_zero`](../LinkLattice.lean/23-IsOrthogonalLift.eq_mul_of_isotropicRows_mul_eq_zero.md#frag-ab178763) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`HasCellRank.exists_isLatticeTranslate`](../SchurOrbit.lean/17-HasCellRank.exists_isLatticeTranslate.md#frag-bca6b809) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`HasCellRank.abs_norm_det_updateRow_paddedLeading`](32-HasCellRank.abs_norm_det_updateRow_paddedLeading.md#frag-d4204116)
 - [`HasCellRank.mulVec_eStar_eq_zero_and_sum_indexX₀_le`](../FrameCount.lean/02-HasCellRank.mulVec_eStar_eq_zero_and_sum_indexX0_le.md#frag-e74944df) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`IsOrthogonalLift.eq_mul_of_isotropicRows_mul_eq_zero`](../LinkLattice.lean/23-IsOrthogonalLift.eq_mul_of_isotropicRows_mul_eq_zero.md#frag-ab178763) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`HasCellRank.exists_isLatticeTranslate`](../SchurOrbit.lean/17-HasCellRank.exists_isLatticeTranslate.md#frag-bca6b809) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 <!-- /frag:links -->
 
 <a id="frag-a04d25e0"></a>
 ## 1 · `HasCellRank.paddedLeading_mul_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7f31c0bc9f81 noted=7f31c0bc9f81 -->

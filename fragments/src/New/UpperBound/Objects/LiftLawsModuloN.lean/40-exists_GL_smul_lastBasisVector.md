@@ -51,7 +51,7 @@ content_hash: a0be5d040296
 ## 1 · `exists_GL_smul_lastBasisVector` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d03e0dbce8e3 noted=d03e0dbce8e3 -->

@@ -63,7 +63,7 @@ content_hash: 0023eaa33d20
 ## 1 · `IsFormOfType` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f294504af631 noted=f294504af631 -->

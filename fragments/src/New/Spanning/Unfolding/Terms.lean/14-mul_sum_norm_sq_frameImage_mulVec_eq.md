@@ -47,9 +47,9 @@ content_hash: 1c98998a4229
 - [`neg_mul_frameImage_mulVec_z_eq`](13-neg_mul_frameImage_mulVec_z_eq.md#frag-42079606)
 
 **Used by:**
-- [`map_termDisc_eq_norm`](17-map_termDisc_eq_norm.md#frag-29bb92dd)
 - [`HasCellRank.mulVec_eStar_eq_zero_and_sum_indexX₀_le`](../../RemainingTerms/FrameCount.lean/02-HasCellRank.mulVec_eStar_eq_zero_and_sum_indexX0_le.md#frag-e74944df) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 - [`norm_sq_middle_part_eq`](16-norm_sq_middle_part_eq.md#frag-ff6e96ab)
+- [`map_termDisc_eq_norm`](17-map_termDisc_eq_norm.md#frag-29bb92dd)
 <!-- /frag:links -->
 
 <a id="frag-2b94ce77"></a>

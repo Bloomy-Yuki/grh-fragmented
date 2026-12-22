@@ -47,8 +47,8 @@ content_hash: 6950c1a9823f
 
 **Used by:**
 - [`IsFlatRestriction.integral_lowerChainUpTo`](../../../Determinant/AuxiliaryForms/FirstPath.lean/14-IsFlatRestriction.integral_lowerChainUpTo.md#frag-39c6ca14) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`card_GL_levelModulus`](58-card_GL_levelModulus.md#frag-444c0276)
 - [`levelOfSubgroup_bot_le_triangleBaseLevel`](../../../Determinant/Chain/TriangleLifts.lean/18-triangleBaseLevel_le_stdLevel-and-2-more.md#frag-e6c5eafb) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`card_GL_levelModulus`](58-card_GL_levelModulus.md#frag-444c0276)
 <!-- /frag:links -->
 
 <a id="frag-ec49aeb9"></a>

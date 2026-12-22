@@ -45,7 +45,7 @@ content_hash: e9d8f71da51a
 ## 1 · `instance {J : Matrix n n ℂ} : SigmaCompactSpace (U J)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=49c9441b9cd9 noted=49c9441b9cd9 -->

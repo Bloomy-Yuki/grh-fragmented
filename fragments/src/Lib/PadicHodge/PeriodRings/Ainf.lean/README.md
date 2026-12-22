@@ -78,7 +78,7 @@
 | 66 | [`Ainf.isAdicComplete_span_singleton`](66-Ainf.isAdicComplete_span_singleton.md) | lemma | 1157–1158 | — | — | ⬜ | *not described yet* |
 | 67 | [`instance : IsAdicComplete (span {↑p, xi}) Ainf`](67-instance-IsAdicComplete-span-p-xi-Ainf.md) | instance | 1161–1169 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [AxTheorem.lean](../AxTheorem.lean/README.md)
+**Uses files:** [`src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`](../AxTheorem.lean/README.md)
 
-**Used by files:** [TestCategory.lean](../../../PadicComparison/Descent/TestCategory.lean/README.md) · [CrystallineRings.lean](../CrystallineRings.lean/README.md)
+**Used by files:** [`src/Lib/PadicComparison/Descent/TestCategory.lean`](../../../PadicComparison/Descent/TestCategory.lean/README.md) · [`src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`](../CrystallineRings.lean/README.md)
 <!-- /frag:index -->

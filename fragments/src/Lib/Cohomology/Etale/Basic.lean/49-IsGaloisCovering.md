@@ -39,15 +39,15 @@ content_hash: 57f9a7f47606
 
 **Used by:**
 - [`New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints`](../ProperFunctors.lean/28-New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints.md#frag-262a3bfb) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`IsGaloisCovering.exists_apply_eq_of_apply_eq`](../../../General/Geometry/GaloisCovers.lean/19-IsGaloisCovering.exists_apply_eq_of_apply_eq.md#frag-3cbb9721) · `src/Lib/General/Geometry/GaloisCovers.lean`
-- [`IsGaloisCovering.finite_preimage_singleton`](../../../General/Geometry/GaloisCovers.lean/20-IsGaloisCovering.finite_preimage_singleton.md#frag-4c3496cc) · `src/Lib/General/Geometry/GaloisCovers.lean`
-- [`IsGaloisCovering.etale_of_isPullback`](../../../General/Geometry/GaloisCovers.lean/28-IsGaloisCovering.etale_of_isPullback.md#frag-56ed41e0) · `src/Lib/General/Geometry/GaloisCovers.lean`
+- [`New.Variety.IsGaloisCovering.isCohomDense_permutedPairs`](../ProperFunctors.lean/29-New.Variety.IsGaloisCovering.isCohomDense_permutedPairs.md#frag-ada1b900) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`New.Variety.ellAdicCohom.transfer`](../ProperFunctors.lean/30-New.Variety.ellAdicCohom.transfer.md#frag-76eb0daa) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`isGaloisCovering_of_complex_points`](../../../General/Geometry/GaloisCovers.lean/18-isGaloisCovering_of_complex_points.md#frag-7e392d3d) · `src/Lib/General/Geometry/GaloisCovers.lean`
-- [`IsGaloisCovering.smoothOfRelativeDimension_baseChange`](../../../General/Geometry/GaloisCovers.lean/31-IsGaloisCovering.smoothOfRelativeDimension_baseChange.md#frag-ac6d4acf) · `src/Lib/General/Geometry/GaloisCovers.lean`
-- [`New.Variety.IsGaloisCovering.isCohomDense_permutedPairs`](../ProperFunctors.lean/29-New.Variety.IsGaloisCovering.isCohomDense_permutedPairs.md#frag-ada1b900) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`IsGaloisCovering.isNilpotent_of_forall_mem`](../../../General/Geometry/GaloisCovers.lean/26-IsGaloisCovering.isNilpotent_of_forall_mem.md#frag-b338314e) · `src/Lib/General/Geometry/GaloisCovers.lean`
+- [`IsGaloisCovering.exists_apply_eq_of_apply_eq`](../../../General/Geometry/GaloisCovers.lean/19-IsGaloisCovering.exists_apply_eq_of_apply_eq.md#frag-3cbb9721) · `src/Lib/General/Geometry/GaloisCovers.lean`
+- [`IsGaloisCovering.finite_preimage_singleton`](../../../General/Geometry/GaloisCovers.lean/20-IsGaloisCovering.finite_preimage_singleton.md#frag-4c3496cc) · `src/Lib/General/Geometry/GaloisCovers.lean`
 - [`IsGaloisCovering.exists_simply_transitive_action`](../../../General/Geometry/GaloisCovers.lean/22-IsGaloisCovering.exists_simply_transitive_action.md#frag-d96bef3f) · `src/Lib/General/Geometry/GaloisCovers.lean`
+- [`IsGaloisCovering.isNilpotent_of_forall_mem`](../../../General/Geometry/GaloisCovers.lean/26-IsGaloisCovering.isNilpotent_of_forall_mem.md#frag-b338314e) · `src/Lib/General/Geometry/GaloisCovers.lean`
+- [`IsGaloisCovering.etale_of_isPullback`](../../../General/Geometry/GaloisCovers.lean/28-IsGaloisCovering.etale_of_isPullback.md#frag-56ed41e0) · `src/Lib/General/Geometry/GaloisCovers.lean`
+- [`IsGaloisCovering.smoothOfRelativeDimension_baseChange`](../../../General/Geometry/GaloisCovers.lean/31-IsGaloisCovering.smoothOfRelativeDimension_baseChange.md#frag-ac6d4acf) · `src/Lib/General/Geometry/GaloisCovers.lean`
 - [`New.Variety.Model`](../../../Shimura/HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a) · `src/Lib/Shimura/HeckeTower/Model.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 57f9a7f47606
 ## 1 · `IsGaloisCovering` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c2c772a1f99d noted=c2c772a1f99d -->

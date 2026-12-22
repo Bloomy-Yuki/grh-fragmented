@@ -43,19 +43,19 @@ content_hash: c920b400520d
 - [`exists_end_eq_liftSeries`](37-exists_end_eq_liftSeries.md#frag-65a7ca2c)
 
 **Used by:**
+- [`coe_rallisOperator_apply`, `hasSum_inner_rallisOperator`](39-coe_rallisOperator_apply-and-2-more.md#frag-8999c237)
 - [`exists_adjoint_singleLift_comp_eq`](47-exists_adjoint_singleLift_comp_eq.md#frag-0052a6f7)
-- [`hasSum_inner_rallisOperator`, `coe_rallisOperator_apply`](39-coe_rallisOperator_apply-and-2-more.md#frag-43aeedcb)
-- [`rallisOnGood`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/10-rallisOnGood.md#frag-4fdfb8c9) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
-- [`det_rallisOnGood_eq`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/12-det_rallisOnGood_eq.md#frag-72d942cd) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`exists_hecke_eq_rallisOperator`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/09-exists_hecke_eq_rallisOperator.md#frag-8dbeddfa) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`rallisOnGood`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/10-rallisOnGood.md#frag-4fdfb8c9) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`coe_rallisOnGood_apply`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/11-coe_rallisOnGood_apply.md#frag-cbc3d268) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`det_rallisOnGood_eq`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/12-det_rallisOnGood_eq.md#frag-72d942cd) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 <!-- /frag:links -->
 
 <a id="frag-c798e34c"></a>
 ## 1 · `rallisOperator` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8be61434c686 noted=8be61434c686 -->

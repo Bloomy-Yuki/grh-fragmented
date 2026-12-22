@@ -42,36 +42,36 @@ Names the two halves of the bound class: an upper bound $|F|\le e^{l}$ and a low
 - [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)
 
 **Used by:**
-- [`hasLogUpper_of_abs_le`, `hasLogUpper_of_le_of_nonneg`](18-hasLogUpper_of_abs_le-and-1-more.md#frag-0214d6a4)
-- [`instance : D.HasLogUpper P.constantBound (Real.log D.logB)`](22-instance-HasLogBound-D-u-if-u-then-4-else-0-and-3-more.md#frag-0be537e9)
-- [`instance [D.HasLogUpper (|log F| + |log G|) l] : D.HasLogUp…`, `instance [D.HasLogUpper (A * Real.log A) l] : D.HasLogUpper…`, `instance [D.HasLogUpper (A * log F) l] : D.HasLogUpper (Rea…`](30-instance-D.HasLogUpper-log-F-log-G-l-D.HasLogUp-and-2-more.md#frag-0f5b417c)
-- [`instance [D.HasLogUpper (|F| + 1) c] : HasLogBound D u ⌈F⌉₊…`, `instance [D.HasLogUpper F l] [D.HasLogLower F l'] : D.HasLo…`, `instance : D.HasLogUpper D.towerExp (Real.log D.logX₁)`, `instance [D.HasLogLower F l] : D.HasLogUpper F⁻¹ (-l)`](17-instance-D.HasLogLower-F-l-D.HasLogUpper-F-1-l-and-9-more.md#frag-127b7057)
-- [`exists_isTightFrame`](../../../Derivatives/Vacuum/ShortVectors.lean/40-exists_isTightFrame.md#frag-1ebf13ef) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`hasLogUpper_iff`, `HasLogBound.pos`, `hasLogLower_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c)
-- [`lt_of_hasLogBound`, `hasLogUpper_of_le`, `hasLogLower_of_le`](21-hasLogUpper_of_le-and-5-more.md#frag-2719c0f7)
-- [`instance (priority`](20-instance-priority.md#frag-3414fb62)
-- [`HasLogBound.of_lower_of_upper`](10-HasLogBound.of_lower_of_upper.md#frag-34a8c390)
-- [`instance {l : ℝ} [D.HasLogUpper D.t l] : D.HasLogUpper p.z l`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/04-instance-l-R-D.HasLogUpper-D.t-l-D.HasLogUpper-p.z-and-2-more.md#frag-39490509) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
-- [`instance [D.HasLogUpper F l] : D.HasLogUpper |F| l`, `instance [D.HasLogUpper F l] [D.HasLogUpper G l'] : D.HasLo…`](19-instance-D.HasLogUpper-F-l-D.HasLogUpper-F-l-and-1-more.md#frag-43279730)
-- [`IsMarked.mul_sum_heckeScalingExponent_le_loss`](../../../UpperBound/Divisibility/LocalDivisibility.lean/09-IsMarked.mul_sum_heckeScalingExponent_le_loss.md#frag-45e22aff) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
-- [`le_divisibilityBound`](../../../UpperBound/Divisibility/JetExponent.lean/22-le_divisibilityBound.md#frag-46b54f10) · `src/New/UpperBound/Divisibility/JetExponent.lean`
-- [`instance : D.HasLogUpper (D.ceilLogLifts p) (Real.log D.log…`](../../../UpperBound/Divisibility/MarkedPrimes.lean/07-instance-D.HasLogUpper-D.ceilLogLifts-p-Real.log-D.log.md#frag-47e7d81a) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
-- [`instance : D.HasLogUpper (log D.chosenGroupOrder) (32 * D.l…`](../../../UpperBound/Objects/LiftChains.lean/36-instance-D.HasLogUpper-log-D.chosenGroupOrder-32-D.l.md#frag-4e749e7a) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`hasLogUpper_pow_ceilLogQ₁`](../../../Derivatives/Vacuum/ShortVectors.lean/37-hasLogUpper_pow_ceilLogQ1.md#frag-5177f15c) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`instance : D.HasLogUpper (P.q₂ D.towerExp) (D.logB / 9)`](../../../UpperBound/Objects/LiftChains.lean/34-instance-D.HasLogUpper-P.q2-D.towerExp-D.logB-9.md#frag-68a405d1) · `src/New/UpperBound/Objects/LiftChains.lean`
-- [`New.Data.exists_eq_zero_of_orthogonal_gridLevelForms`](../../../Determinant/AuxiliaryForms/DeepLevelVanishing.lean/20-New.Data.exists_eq_zero_of_orthogonal_gridLevelForms.md#frag-698bc3f9) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`le_b_of_eq_dualResolutionFactor`](../../../Derivatives/Vacuum/ShortVectors.lean/38-le_b_of_eq_dualResolutionFactor.md#frag-6a720d62) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`exists_isTightFrame`](../../../Derivatives/Vacuum/ShortVectors.lean/40-exists_isTightFrame.md#frag-1ebf13ef) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`New.Data.exists_eq_zero_of_orthogonal_gridLevelForms`](../../../Determinant/AuxiliaryForms/DeepLevelVanishing.lean/20-New.Data.exists_eq_zero_of_orthogonal_gridLevelForms.md#frag-698bc3f9) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`instance {l : ℝ} [D.HasLogUpper D.t l] : D.HasLogUpper p.z l`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/04-instance-l-R-D.HasLogUpper-D.t-l-D.HasLogUpper-p.z-and-2-more.md#frag-39490509) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`instance : D.HasLogUpper (D.liftWeight 0 σ) (2 + D.logB)`, `instance {l : ℝ} [D.HasLogLower (D.weight σ) l] : D.HasLogL…`](../LevelAndTwists.lean/08-instance-D.HasLogUpper-D.liftWeight-0-2-D.logB-and-1-more.md#frag-785431a7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`hasLogUpper_iff`, `hasLogLower_iff`, `HasLogBound.pos`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c)
 - [`HasLogBound.of_mem_Icc`](09-HasLogBound.of_mem_Icc.md#frag-8277aec0)
-- [`IsMarked.card_mul_transferExponent_add_sum_lowColumns_le`](../../../UpperBound/Divisibility/MarkedPrimes.lean/27-IsMarked.card_mul_transferExponent_add_sum_lowColumns_le.md#frag-9cdf5724) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
-- [`instance {S : Finset D.Φ} [D.HasLogUpper D.f l] : D.HasLogU…`](26-hasLogBound_f-and-3-more.md#frag-aab0febc)
-- [`bigOmega_le_one`](../Sizes.lean/12-levelPrime_mem_Ioo-and-1-more.md#frag-b4b275c1) · `src/New/Reduction/Data/Sizes.lean`
-- [`isLargeDegree_of_le_card`](../../../UpperBound/Divisibility/MarkOperator.lean/02-isLargeDegree_of_le_card.md#frag-bb335539) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
+- [`HasLogBound.of_lower_of_upper`](10-HasLogBound.of_lower_of_upper.md#frag-34a8c390)
+- [`instance [D.HasLogLower F l] : D.HasLogUpper F⁻¹ (-l)`, `instance [D.HasLogUpper F l] [D.HasLogLower F l'] : D.HasLo…`, `instance [D.HasLogUpper (|F| + 1) c] : HasLogBound D u ⌈F⌉₊…`, `instance : D.HasLogUpper D.towerExp (Real.log D.logX₁)`](17-instance-D.HasLogLower-F-l-D.HasLogUpper-F-1-l-and-9-more.md#frag-d2e577f6)
+- [`hasLogUpper_of_abs_le`, `hasLogUpper_of_le_of_nonneg`](18-hasLogUpper_of_abs_le-and-1-more.md#frag-0214d6a4)
+- [`instance [D.HasLogUpper F l] : D.HasLogUpper |F| l`, `instance [D.HasLogUpper F l] [D.HasLogUpper G l'] : D.HasLo…`](19-instance-D.HasLogUpper-F-l-D.HasLogUpper-F-l-and-1-more.md#frag-43279730)
+- [`instance (priority`](20-instance-priority.md#frag-3414fb62)
+- [`hasLogUpper_of_le`, `lt_of_hasLogBound`, `hasLogLower_of_le`](21-hasLogUpper_of_le-and-5-more.md#frag-6fc90faf)
+- [`instance : D.HasLogUpper P.constantBound (Real.log D.logB)`](22-instance-HasLogBound-D-u-if-u-then-4-else-0-and-3-more.md#frag-0be537e9)
 - [`instance : HasLogBound D u (towerDeg D.towerExp) (11 * D.lo…`](25-instance-HasLogBound-D-u-towerDeg-D.towerExp-11-D.lo.md#frag-db0359b2)
-- [`sqrt_weylNormSq_jetMap_le`](../../../UpperBound/Size/ArchimedeanSize.lean/09-sqrt_weylNormSq_jetMap_le.md#frag-dce0a014) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`instance {S : Finset D.Φ} [D.HasLogUpper D.f l] : D.HasLogU…`](26-hasLogBound_f-and-3-more.md#frag-aab0febc)
 - [`instance {κ : Type*} {S : Finset κ} {v : κ → ℝ} [D.HasLogUp…`](29-instance-Type-S-Finset-v-R-D.HasLogUp.md#frag-f4adb50a)
-- [`instance : D.HasLogLower (ofNat(2) ^ D.ϱ) (10 * D.logB)`](../../../Spanning/Bessel/FillingData.lean/16-instance-D.HasLogLower-ofNat-2-D.-10-D.logB.md#frag-77eb6755) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`instance [D.HasLogUpper (|log F| + |log G|) l] : D.HasLogUp…`, `instance [D.HasLogUpper (A * log F) l] : D.HasLogUpper (Rea…`, `instance [D.HasLogUpper (A * Real.log A) l] : D.HasLogUpper…`](30-instance-D.HasLogUpper-log-F-log-G-l-D.HasLogUp-and-2-more.md#frag-0f5b417c)
+- [`bigOmega_le_one`](../Sizes.lean/12-levelPrime_mem_Ioo-and-1-more.md#frag-b4b275c1) · `src/New/Reduction/Data/Sizes.lean`
+- [`le_divisibilityBound`](../../../UpperBound/Divisibility/JetExponent.lean/22-le_divisibilityBound.md#frag-46b54f10) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`IsMarked.mul_sum_heckeScalingExponent_le_loss`](../../../UpperBound/Divisibility/LocalDivisibility.lean/09-IsMarked.mul_sum_heckeScalingExponent_le_loss.md#frag-45e22aff) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`isLargeDegree_of_le_card`](../../../UpperBound/Divisibility/MarkOperator.lean/02-isLargeDegree_of_le_card.md#frag-bb335539) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
+- [`instance : D.HasLogUpper (D.ceilLogLifts p) (Real.log D.log…`](../../../UpperBound/Divisibility/MarkedPrimes.lean/07-instance-D.HasLogUpper-D.ceilLogLifts-p-Real.log-D.log.md#frag-47e7d81a) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`IsMarked.card_mul_transferExponent_add_sum_lowColumns_le`](../../../UpperBound/Divisibility/MarkedPrimes.lean/27-IsMarked.card_mul_transferExponent_add_sum_lowColumns_le.md#frag-9cdf5724) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`instance : D.HasLogUpper (P.q₂ D.towerExp) (D.logB / 9)`](../../../UpperBound/Objects/LiftChains.lean/34-instance-D.HasLogUpper-P.q2-D.towerExp-D.logB-9.md#frag-68a405d1) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`instance : D.HasLogUpper (log D.chosenGroupOrder) (32 * D.l…`](../../../UpperBound/Objects/LiftChains.lean/36-instance-D.HasLogUpper-log-D.chosenGroupOrder-32-D.l.md#frag-4e749e7a) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`sqrt_weylNormSq_jetMap_le`](../../../UpperBound/Size/ArchimedeanSize.lean/09-sqrt_weylNormSq_jetMap_le.md#frag-dce0a014) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 - [`instance : D.HasLogLower D.N (101 * D.logB)`](../LevelAndTwists.lean/15-instance-u-Bool-D.HasLogBound-u-Real.log-D.N-D.log-and-2-more.md#frag-8149e5b0) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`instance : D.HasLogLower (ofNat(2) ^ D.ϱ) (10 * D.logB)`](../../../Spanning/Bessel/FillingData.lean/16-instance-D.HasLogLower-ofNat-2-D.-10-D.logB.md#frag-77eb6755) · `src/New/Spanning/Bessel/FillingData.lean`
 <!-- /frag:links -->
 
 <a id="frag-31731534"></a>

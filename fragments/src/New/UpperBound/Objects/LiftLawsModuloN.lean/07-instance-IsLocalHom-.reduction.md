@@ -45,7 +45,7 @@ content_hash: 453f43143e13
 ## 1 · `instance : IsLocalHom Λ.reduction` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=59dd20837ce6 noted=59dd20837ce6 -->

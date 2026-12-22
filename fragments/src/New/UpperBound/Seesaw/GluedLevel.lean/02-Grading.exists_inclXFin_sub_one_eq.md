@@ -54,8 +54,8 @@ content_hash: d160d782dcc6
 - [`ratCoordMatrixFin_inclXFin`](../../../../Lib/Weil/Periods/Grading.lean/45-ratCoordMatrixFin_inclXFin-and-1-more.md#frag-fc501482) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
-- [`Grading.inclXFin_mem_levelOf`](05-Grading.inclXFin_mem_levelOf.md#frag-3e59cc50)
 - [`Grading.inclXFin_mem_stdLevel`](03-Grading.inclXFin_mem_stdLevel.md#frag-af892651)
+- [`Grading.inclXFin_mem_levelOf`](05-Grading.inclXFin_mem_levelOf.md#frag-3e59cc50)
 <!-- /frag:links -->
 
 <a id="frag-861c24af"></a>

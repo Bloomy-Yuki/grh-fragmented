@@ -46,16 +46,16 @@ content_hash: e3ca564380ff
 - [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500)
 
 **Used by:**
-- [`heckeGL_zero`](34-heckeGL_zero.md#frag-1eec708e)
 - [`finrank_residueKer`](23-finrank_residueKer.md#frag-34928f87)
 - [`heckeFun_basicDoubleCoset_inv`](30-heckeFun_basicDoubleCoset_inv.md#frag-565b3e18)
+- [`heckeGL_zero`](34-heckeGL_zero.md#frag-1eec708e)
 - [`mem_torsionBySet_of_pow_smul_eq_zero_of_torsionClass_inv_mulVec_eq_zero`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/08-mem_torsionBySet_of_pow_smul_eq_zero_of_torsionClass_inv_mul.md#frag-07db0e61) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`sum_heckePolyCoeff_mul_ite_integral_eq`](../HeckeTransfer.lean/10-sum_heckePolyCoeff_mul_ite_integral_eq.md#frag-1e8830af) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`invHeckeIsogeny_mem_GUPlus`](../../../Shimura/HeckeTower/Model.lean/19-invHeckeIsogeny_mem_GUPlus.md#frag-23391fa4) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`pairWeil_basicCosetRep_inv`](../HeckeTransfer.lean/14-pairWeil_basicCosetRep_inv.md#frag-251c9dfb) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`New.SiegelWeil.exists_zeroTerm_transferPoint_eq`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/36-New.SiegelWeil.exists_zeroTerm_transferPoint_eq.md#frag-6a91f151) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`pairWeil_transposeGL_basicCosetRep`](../HeckeTransfer.lean/13-pairWeil_transposeGL_basicCosetRep.md#frag-7dd6300b) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`torsionPoint_comp_eq_zero_iff_mem`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/18-torsionPoint_comp_eq_zero_iff_mem.md#frag-8f334477) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`invHeckeIsogeny_mem_GUPlus`](../../../Shimura/HeckeTower/Model.lean/19-invHeckeIsogeny_mem_GUPlus.md#frag-23391fa4) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`New.SiegelWeil.exists_zeroTerm_transferPoint_eq`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/36-New.SiegelWeil.exists_zeroTerm_transferPoint_eq.md#frag-6a91f151) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`sum_heckePolyCoeff_mul_ite_integral_eq`](../HeckeTransfer.lean/10-sum_heckePolyCoeff_mul_ite_integral_eq.md#frag-1e8830af) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`pairWeil_transposeGL_basicCosetRep`](../HeckeTransfer.lean/13-pairWeil_transposeGL_basicCosetRep.md#frag-7dd6300b) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`pairWeil_basicCosetRep_inv`](../HeckeTransfer.lean/14-pairWeil_basicCosetRep_inv.md#frag-251c9dfb) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`SiegelWeil.hasHeckePolynomial_of_apply_eq_smul_det`](../HeckeTransfer.lean/26-SiegelWeil.hasHeckePolynomial_of_apply_eq_smul_det.md#frag-cc097974) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 <!-- /frag:links -->
 

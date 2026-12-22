@@ -40,9 +40,9 @@ content_hash: 0f03dee6a914
 - [`mem_nabla`](24-mem_nabla.md#frag-d3596730)
 
 **Used by:**
+- [`minorProduct_mem_nabla`](../MinorBasis.lean/12-minorProduct_mem_nabla.md#frag-59a3c3ed) · `src/Lib/GLn/SchurModule/MinorBasis.lean`
 - [`pairedDetProd_mem_nablaFamily`](../Polarisation.lean/05-pairedDetProd_mem_nablaFamily.md#frag-356e3361) · `src/Lib/GLn/SchurModule/Polarisation.lean`
 - [`New.mem_uniformClosure_weylRep_coeff`](../../../GaloisRep/WeightCongruence.lean/10-New.mem_uniformClosure_weylRep_coeff.md#frag-4eaa9783) · `src/Lib/GaloisRep/WeightCongruence.lean`
-- [`minorProduct_mem_nabla`](../MinorBasis.lean/12-minorProduct_mem_nabla.md#frag-59a3c3ed) · `src/Lib/GLn/SchurModule/MinorBasis.lean`
 <!-- /frag:links -->
 
 <a id="frag-c0544dea"></a>

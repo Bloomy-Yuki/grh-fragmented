@@ -62,8 +62,8 @@ content_hash: 0cd3d0e24577
 - [`abelianLift_artinMap_eq_one_iff`](../Global/NormTheorems.lean/07-abelianLift_artinMap_eq_one_iff.md#frag-23aa0401) · `src/Lib/ClassField/Global/NormTheorems.lean`
 
 **Used by:**
-- [`exists_isQuadraticStep`](../../GaloisRep/Main/QuadraticStep.lean/19-exists_isQuadraticStep.md#frag-16e0a10b) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 - [`New.GaloisRep.exists_isStepOfLocalChar`](27-New.GaloisRep.exists_isStepOfLocalChar.md#frag-f19e2678)
+- [`exists_isQuadraticStep`](../../GaloisRep/Main/QuadraticStep.lean/19-exists_isQuadraticStep.md#frag-16e0a10b) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 <!-- /frag:links -->
 
 <a id="frag-54c0a896"></a>

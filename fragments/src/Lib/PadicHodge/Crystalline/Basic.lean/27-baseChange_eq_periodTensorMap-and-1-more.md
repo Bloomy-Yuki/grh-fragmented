@@ -41,12 +41,12 @@ content_hash: dc2c852d4c31
 
 **Used by:**
 - [`baseChange_linearFrob`](../Regularity.lean/18-baseChange_linearFrob.md#frag-4953bb04) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`mem_of_smul_mem`](../../BlochKato.lean/05-mem_of_smul_mem.md#frag-eb7fb395) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`equivFun_tensorAction`](43-equivFun_tensorAction.md#frag-befe345e)
 - [`IsAdmissible.exists_basis`](../Regularity.lean/10-IsAdmissible.exists_basis.md#frag-509938fc) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`linearFrob_apply`](../Regularity.lean/14-linearFrob_apply.md#frag-ab0de1b0) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia_fixes`](../Regularity.lean/28-New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia.md#frag-b5d33ca9) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
-- [`equivFun_tensorAction`](43-equivFun_tensorAction.md#frag-befe345e)
 - [`isCrystalline_of_trace_limit`](../../Limit/CrystallineLimit.lean/18-isCrystalline_of_trace_limit.md#frag-cc40d147) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
-- [`mem_of_smul_mem`](../../BlochKato.lean/05-mem_of_smul_mem.md#frag-eb7fb395) · `src/Lib/PadicHodge/BlochKato.lean`
 <!-- /frag:links -->
 
 <a id="frag-3df65cec"></a>

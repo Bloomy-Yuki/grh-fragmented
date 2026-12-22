@@ -47,15 +47,15 @@ content_hash: 6797c283a6f7
 - [`v_ideleM_lt_one`](09-v_ideleM_lt_one.md#frag-5fa034c6)
 
 **Used by:**
-- [`IsFillingData.reduction_eq_one`](12-IsFillingData.reduction_eq_one.md#frag-c3a1394b)
 - [`mem_of_inv_ideleM_mem_integralOff`](11-mem_of_inv_ideleM_mem_integralOff.md#frag-c6b0414f)
+- [`IsFillingData.reduction_eq_one`](12-IsFillingData.reduction_eq_one.md#frag-c3a1394b)
 <!-- /frag:links -->
 
 <a id="frag-fa961142"></a>
 ## 1 · `reduceAt_eq_zero_of_inv_ideleM_smul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd6e18879bf6 noted=fd6e18879bf6 -->

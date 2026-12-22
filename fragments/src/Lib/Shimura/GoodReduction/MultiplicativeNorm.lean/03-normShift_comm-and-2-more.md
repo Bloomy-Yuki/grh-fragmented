@@ -47,15 +47,15 @@ content_hash: 33d7159fcfe3
 
 **Used by:**
 - [`averagedPullback_normShift_of_mem_dualLattice`](11-averagedPullback_normShift_of_mem_dualLattice.md#frag-55fbd8d1)
-- [`mul_normShift_eq_mul_normShift_sub_sum`](19-mul_normShift_eq_mul_normShift_sub_sum.md#frag-836c1903)
 - [`sum_normShift_eq_zero`](14-sum_normShift_eq_zero.md#frag-f5ad68e5)
+- [`mul_normShift_eq_mul_normShift_sub_sum`](19-mul_normShift_eq_mul_normShift_sub_sum.md#frag-836c1903)
 - [`hasShiftBound_of_torsionAction`](22-hasShiftBound_of_torsionAction.md#frag-59c15d0c)
 - [`eventually_hasShiftBound`](23-eventually_hasShiftBound.md#frag-62b0adbe)
-- [`hasShiftBound_one_of_ker`](20-hasShiftBound_one_of_ker.md#frag-1e82d6cb)
+- [`exists_averagedPullback_eq_smul`](12-exists_averagedPullback_eq_smul.md#frag-f933e3b9)
 - [`exists_theta_identity`](16-exists_theta_identity.md#frag-4f7675a6)
+- [`hasShiftBound_one_of_ker`](20-hasShiftBound_one_of_ker.md#frag-1e82d6cb)
 - [`hasMultiplicativeNorm_of_frequently_hasShiftBound`](24-hasMultiplicativeNorm_of_frequently_hasShiftBound.md#frag-c2774eef)
 - [`_root_.New.ThetaTori.hasMultiplicativeNorm_of_expanding`](25-_root_.New.ThetaTori.hasMultiplicativeNorm_of_expanding.md#frag-ede4b46a)
-- [`exists_averagedPullback_eq_smul`](12-exists_averagedPullback_eq_smul.md#frag-f933e3b9)
 <!-- /frag:links -->
 
 <a id="frag-70b50a27"></a>

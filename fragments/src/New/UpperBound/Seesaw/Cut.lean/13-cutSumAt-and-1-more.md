@@ -43,12 +43,12 @@ content_hash: 7b3393d8e940
 - [`cutPoints`](06-cutPoints.md#frag-8b21d353)
 
 **Used by:**
-- [`cutSumAt_smul`](15-cutSumAt_smul.md#frag-10839c1b)
 - [`map_cutSum`](14-map_cutSum.md#frag-409559c4)
-- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](../SeesawIdentity.lean/16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`cutSumAt_smul`](15-cutSumAt_smul.md#frag-10839c1b)
 - [`isAdmissibleCombination_cutSum`](18-isAdmissibleCombination_cutSum.md#frag-f18aff2d)
-- [`exists_lowerChainUpTo_poincareAt_eq`](../SeesawIdentity.lean/21-exists_lowerChainUpTo_poincareAt_eq.md#frag-7ff744f0) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](../SeesawIdentity.lean/16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`seesawDatum`](../SeesawIdentity.lean/19-seesawDatum.md#frag-b11c02f5) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`exists_lowerChainUpTo_poincareAt_eq`](../SeesawIdentity.lean/21-exists_lowerChainUpTo_poincareAt_eq.md#frag-7ff744f0) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-81881594"></a>

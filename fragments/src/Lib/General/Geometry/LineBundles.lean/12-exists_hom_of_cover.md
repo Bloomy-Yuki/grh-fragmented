@@ -42,8 +42,8 @@ content_hash: d7768e38b25e
 - [`landsIn_comp_incl`](10-LandsIn.mono-and-9-more.md#frag-eef5fa07)
 
 **Used by:**
-- [`exists_hom_isHomogeneousCoords_of_cover`](../ProjectiveSpace.lean/31-exists_hom_isHomogeneousCoords_of_cover.md#frag-19e1e127) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`exists_ofSection_glue`](24-exists_ofSection_glue.md#frag-a1acdc3f)
+- [`exists_hom_isHomogeneousCoords_of_cover`](../ProjectiveSpace.lean/31-exists_hom_isHomogeneousCoords_of_cover.md#frag-19e1e127) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`exists_absFrobenius`](../SerreTheorem.lean/03-exists_absFrobenius.md#frag-ff0019c6) · `src/Lib/General/Geometry/SerreTheorem.lean`
 <!-- /frag:links -->
 

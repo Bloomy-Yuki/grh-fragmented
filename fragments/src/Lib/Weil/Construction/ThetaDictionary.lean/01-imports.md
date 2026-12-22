@@ -35,16 +35,16 @@ content_hash: bbd496492dae
 <!-- frag:links -->
 **Source:** [`src/Lib/Weil/Construction/ThetaDictionary.lean` L2–52](../../../../../../src/Lib/Weil/Construction/ThetaDictionary.lean#L2-L52) · **File overview:** [ThetaDictionary.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Shimura/Uniformisation/AdelicFrames.lean`](../../../Shimura/Uniformisation/AdelicFrames.lean/README.md)
+- [`src/Lib/Weil/Construction/ThetaJets.lean`](../ThetaJets.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-4a5d9c24"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0b114c62e707 noted=0b114c62e707 -->
@@ -56,10 +56,7 @@ import Lib.Weil.Construction.ThetaJets
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-1299309f"></a>

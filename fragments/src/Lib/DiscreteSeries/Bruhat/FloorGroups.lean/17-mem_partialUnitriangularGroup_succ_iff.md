@@ -48,10 +48,10 @@ content_hash: a16ae1ba8e8e
 - [`mem_floorGroup`](13-mem_floorGroup.md#frag-065e3ac3)
 
 **Used by:**
-- [`exists_isCompact_fiberPairing_support`](../../../../New/Spanning/Frames/TopFloor.lean/17-exists_isCompact_fiberPairing_support.md#frag-16bfaaf0) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`inv_mul_mem_of_orbitPoint_eq`](18-inv_mul_mem_of_orbitPoint_eq.md#frag-8c72e192)
 - [`mul_heisenbergElem`](../FloorMeasures.lean/05-mul_heisenbergElem.md#frag-5ac033ef) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`frameGram_diag_mul`](../../../../New/Spanning/Frames/Densities.lean/07-frameGram_diag_mul.md#frag-6c0bc192) · `src/New/Spanning/Frames/Densities.lean`
-- [`inv_mul_mem_of_orbitPoint_eq`](18-inv_mul_mem_of_orbitPoint_eq.md#frag-8c72e192)
+- [`exists_isCompact_fiberPairing_support`](../../../../New/Spanning/Frames/TopFloor.lean/17-exists_isCompact_fiberPairing_support.md#frag-16bfaaf0) · `src/New/Spanning/Frames/TopFloor.lean`
 <!-- /frag:links -->
 
 <a id="frag-faab3b29"></a>

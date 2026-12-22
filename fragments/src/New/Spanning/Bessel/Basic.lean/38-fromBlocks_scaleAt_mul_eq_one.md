@@ -46,7 +46,7 @@ content_hash: d9b591a80654
 ## 1 · `fromBlocks_scaleAt_mul_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e2c7b53b15a5 noted=e2c7b53b15a5 -->

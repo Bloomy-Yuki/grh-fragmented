@@ -40,18 +40,18 @@ Upper bounds pass to smaller quantities: if $|F|\le e^{l}$ and $|G|\le F$, then 
 - [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c)
 
 **Used by:**
-- [`instance (priority`](20-instance-priority.md#frag-3414fb62)
 - [`instance [D.HasLogUpper F l] [D.HasLogUpper G l'] : D.HasLo…`](19-instance-D.HasLogUpper-F-l-D.HasLogUpper-F-l-and-1-more.md#frag-71d4d1e6)
+- [`instance (priority`](20-instance-priority.md#frag-3414fb62)
 - [`instance {κ : Type*} {S : Finset κ} {v : κ → ℝ} [D.HasLogUp…`](29-instance-Type-S-Finset-v-R-D.HasLogUp.md#frag-f4adb50a)
-- [`IsMarked.mul_sum_heckeScalingExponent_le_loss`](../../../UpperBound/Divisibility/LocalDivisibility.lean/09-IsMarked.mul_sum_heckeScalingExponent_le_loss.md#frag-45e22aff) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
-- [`le_divisibilityBound`](../../../UpperBound/Divisibility/JetExponent.lean/22-le_divisibilityBound.md#frag-46b54f10) · `src/New/UpperBound/Divisibility/JetExponent.lean`
-- [`instance : D.HasLogUpper (log D.chosenGroupOrder) (32 * D.l…`](../../../UpperBound/Objects/LiftChains.lean/36-instance-D.HasLogUpper-log-D.chosenGroupOrder-32-D.l.md#frag-4e749e7a) · `src/New/UpperBound/Objects/LiftChains.lean`
-- [`instance : D.HasLogUpper (P.q₂ D.towerExp) (D.logB / 9)`](../../../UpperBound/Objects/LiftChains.lean/34-instance-D.HasLogUpper-P.q2-D.towerExp-D.logB-9.md#frag-68a405d1) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`New.Data.exists_eq_zero_of_orthogonal_gridLevelForms`](../../../Determinant/AuxiliaryForms/DeepLevelVanishing.lean/20-New.Data.exists_eq_zero_of_orthogonal_gridLevelForms.md#frag-698bc3f9) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`instance [D.HasLogUpper (A * Real.log A) l] : D.HasLogUpper…`](30-instance-D.HasLogUpper-log-F-log-G-l-D.HasLogUp-and-2-more.md#frag-6b5ed549)
-- [`hasLogUpper_of_le`](21-hasLogUpper_of_le-and-5-more.md#frag-6fc90faf)
 - [`instance : D.HasLogUpper (D.liftWeight 0 σ) (2 + D.logB)`](../LevelAndTwists.lean/08-instance-D.HasLogUpper-D.liftWeight-0-2-D.logB-and-1-more.md#frag-785431a7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`hasLogUpper_of_le`](21-hasLogUpper_of_le-and-5-more.md#frag-6fc90faf)
+- [`instance [D.HasLogUpper (A * Real.log A) l] : D.HasLogUpper…`](30-instance-D.HasLogUpper-log-F-log-G-l-D.HasLogUp-and-2-more.md#frag-6b5ed549)
+- [`le_divisibilityBound`](../../../UpperBound/Divisibility/JetExponent.lean/22-le_divisibilityBound.md#frag-46b54f10) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`IsMarked.mul_sum_heckeScalingExponent_le_loss`](../../../UpperBound/Divisibility/LocalDivisibility.lean/09-IsMarked.mul_sum_heckeScalingExponent_le_loss.md#frag-45e22aff) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`IsMarked.card_mul_transferExponent_add_sum_lowColumns_le`](../../../UpperBound/Divisibility/MarkedPrimes.lean/27-IsMarked.card_mul_transferExponent_add_sum_lowColumns_le.md#frag-9cdf5724) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`instance : D.HasLogUpper (P.q₂ D.towerExp) (D.logB / 9)`](../../../UpperBound/Objects/LiftChains.lean/34-instance-D.HasLogUpper-P.q2-D.towerExp-D.logB-9.md#frag-68a405d1) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`instance : D.HasLogUpper (log D.chosenGroupOrder) (32 * D.l…`](../../../UpperBound/Objects/LiftChains.lean/36-instance-D.HasLogUpper-log-D.chosenGroupOrder-32-D.l.md#frag-4e749e7a) · `src/New/UpperBound/Objects/LiftChains.lean`
 <!-- /frag:links -->
 
 <a id="frag-0214d6a4"></a>

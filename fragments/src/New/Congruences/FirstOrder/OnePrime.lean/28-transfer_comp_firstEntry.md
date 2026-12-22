@@ -47,7 +47,7 @@ content_hash: 4fadfe8071ac
 ## 1 · `transfer_comp_firstEntry` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=11d9a95aca1c noted=11d9a95aca1c -->

@@ -39,16 +39,16 @@ content_hash: 4ece134b3cda
 - [`tensorInl`, `tensorInr`](39-tensorInl-and-1-more.md#frag-272fb0c8)
 
 **Used by:**
-- [`EtaleChart.prod`](42-EtaleChart.prod.md#frag-5cb13e21)
 - [`exists_basis_forms_lerayHirsch`](../../../Cohomology/Hodge/Kunneth.lean/04-exists_basis_forms_lerayHirsch.md#frag-c3d80c53) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
 - [`range_pointMap_prod`](41-range_pointMap_prod.md#frag-deb0807b)
+- [`EtaleChart.prod`](42-EtaleChart.prod.md#frag-5cb13e21)
 <!-- /frag:links -->
 
 <a id="frag-46e92472"></a>
 ## 1 · `existsUnique_tensor_desc` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=84b8d95e480a noted=84b8d95e480a -->

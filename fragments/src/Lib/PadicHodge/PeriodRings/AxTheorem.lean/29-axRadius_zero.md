@@ -46,7 +46,7 @@ content_hash: 33c608588fc1
 ## 1 · `axRadius_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9299b3905b62 noted=9299b3905b62 -->

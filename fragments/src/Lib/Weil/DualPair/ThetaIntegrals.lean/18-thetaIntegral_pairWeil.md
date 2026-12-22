@@ -44,14 +44,14 @@ content_hash: 3eff2884df99
 - [`isAutomorphic_const`](../../../Adelic/AutomorphicForms/Basic.lean/05-isAutomorphic_const.md#frag-8cee2deb) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
 **Used by:**
-- [`thetaSmall_translate_mul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/08-thetaSmall_translate_mul.md#frag-10225bd9) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
-- [`thetaLarge_realPairWeil`](../../../../New/Determinant/Exchange/ConeImage.lean/17-thetaLarge_realPairWeil.md#frag-334b183e) · `src/New/Determinant/Exchange/ConeImage.lean`
-- [`exists_linear_thetaLarge`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/12-exists_linear_thetaLarge.md#frag-56df9d00) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
-- [`thetaLarge_mul_of_mem_stdLevel`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/09-thetaLarge_mul_of_mem_stdLevel.md#frag-5a43fc06) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
-- [`exists_stdClassSum_eq_of_exchange`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/22-exists_stdClassSum_eq_of_exchange.md#frag-64fc6e66) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`New.SiegelWeil.siegel_weil`](../../../SiegelWeil/Formula/WeilRange.lean/16-New.SiegelWeil.siegel_weil.md#frag-b9f90c00) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`thetaLarge_realPairWeil`](../../../../New/Determinant/Exchange/ConeImage.lean/17-thetaLarge_realPairWeil.md#frag-334b183e) · `src/New/Determinant/Exchange/ConeImage.lean`
 - [`thetaLarge_translate_mul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/07-thetaLarge_translate_mul.md#frag-db9b83b8) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
+- [`thetaSmall_translate_mul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/08-thetaSmall_translate_mul.md#frag-10225bd9) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
+- [`thetaLarge_mul_of_mem_stdLevel`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/09-thetaLarge_mul_of_mem_stdLevel.md#frag-5a43fc06) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 - [`thetaSmall_mul_of_mem_stdLevel`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/10-thetaSmall_mul_of_mem_stdLevel.md#frag-f5b8998a) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
+- [`exists_linear_thetaLarge`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/12-exists_linear_thetaLarge.md#frag-56df9d00) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
+- [`exists_stdClassSum_eq_of_exchange`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/22-exists_stdClassSum_eq_of_exchange.md#frag-64fc6e66) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 <!-- /frag:links -->
 
 <a id="frag-777a1c0f"></a>

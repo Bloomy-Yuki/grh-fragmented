@@ -56,7 +56,7 @@ content_hash: d0e198d10e52
 ## 1 · `LevelPlaces.LevelForm.innerAt_heckePolyOnForms` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a835b53195dc noted=a835b53195dc -->

@@ -17,7 +17,7 @@
 | 5 | [Short definitions: `subOnePair`, `_root_.New.HCParam.laplaceIntegrand`](05-subOnePair-and-1-more.md) | definitions | 93–103 | — | — | ⬜ | *not described yet* |
 | 6 | [`IsLaplaceDatum`](06-IsLaplaceDatum.md) | structure | 106–137 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MatricesNearIdentity.lean](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/README.md)
+**Uses files:** [`src/Lib/General/LinearAlgebra/MatricesNearIdentity.lean`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/README.md)
 
-**Used by files:** [Localization.lean](../Localization.lean/README.md) · [Positions.lean](../Positions.lean/README.md) · [DeepLevelPoincarePeriod.lean](../../../Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/README.md)
+**Used by files:** [`src/New/Appendix/DiscreteSeries/Localization.lean`](../Localization.lean/README.md) · [`src/New/Appendix/DiscreteSeries/Positions.lean`](../Positions.lean/README.md) · [`src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`](../../../Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/README.md)
 <!-- /frag:index -->

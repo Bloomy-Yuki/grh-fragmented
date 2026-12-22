@@ -48,15 +48,15 @@ content_hash: cf4d0af31a1e
 
 **Used by:**
 - [`constTermAtStringMap_movedDatum`](17-constTermAtStringMap_movedDatum.md#frag-5a04f39f)
-- [`hasLatticeBounds_of_unfoldStage_ne_zero`](39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-97021564)
 - [`integral_unfoldStageOn`](22-integral_unfoldStageOn.md#frag-afe49671)
+- [`hasLatticeBounds_of_unfoldStage_ne_zero`](39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-97021564)
 <!-- /frag:links -->
 
 <a id="frag-e4b345f8"></a>
 ## 1 · `twistedPairWeil_movedDatum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=041a700db5f9 noted=041a700db5f9 -->

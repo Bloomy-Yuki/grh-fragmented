@@ -51,17 +51,17 @@ content_hash: 4c8793df234d
 - [`stdLevel.reduceAt`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`detPeriod_eq_stdClassSum_sum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/07-detPeriod_eq_stdClassSum_sum.md#frag-1436c3ff) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 - [`SiegelWeil.isSharpFn_of_mul_eq_one`](../../../SiegelWeil/RallisInner/SharpData.lean/22-SiegelWeil.isSharpFn_of_mul_eq_one.md#frag-2686e27a) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`modKernel_mul_of_reductionGL_eq_one`](../../../Weil/DualPair/HolomorphicData.lean/09-modKernel_mul_of_reductionGL_eq_one.md#frag-8c32eeb2) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 - [`integral_mul_modKernel_sum_translates`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/11-integral_mul_modKernel_sum_translates.md#frag-d44ba19d) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
+- [`detPeriod_eq_stdClassSum_sum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/07-detPeriod_eq_stdClassSum_sum.md#frag-1436c3ff) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 <!-- /frag:links -->
 
 <a id="frag-d41fc52b"></a>
 ## 1 · `AutChar.HasWeight.apply_det_eq_charOfTamePart` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3c80a0465cca noted=3c80a0465cca -->

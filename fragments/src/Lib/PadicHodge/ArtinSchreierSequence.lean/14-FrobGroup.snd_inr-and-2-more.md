@@ -40,8 +40,8 @@ content_hash: 2360227e8cc6
 - [`FrobGroup.snd`, `FrobGroup.inr`, `FrobGroup.φ`, `FrobGroup`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-354fa0c4) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 
 **Used by:**
-- [`Pairing.phi_smul_sub_mem_smallPart`](../../../New/Congruences/Lifting/CupProductBound.lean/15-Pairing.phi_smul_sub_mem_smallPart.md#frag-b5e41f07) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`smul_mem_kisinAinf`](../Kisin/FrameTheorem.lean/44-smul_mem_kisinAinf.md#frag-da95811f) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`Pairing.phi_smul_sub_mem_smallPart`](../../../New/Congruences/Lifting/CupProductBound.lean/15-Pairing.phi_smul_sub_mem_smallPart.md#frag-b5e41f07) · `src/New/Congruences/Lifting/CupProductBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-f3a97577"></a>

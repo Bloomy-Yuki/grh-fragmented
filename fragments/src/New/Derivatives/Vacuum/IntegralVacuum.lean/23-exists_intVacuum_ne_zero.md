@@ -51,7 +51,7 @@ content_hash: a4b85b918f0b
 ## 1 · `exists_intVacuum_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=50066d80e628 noted=50066d80e628 -->

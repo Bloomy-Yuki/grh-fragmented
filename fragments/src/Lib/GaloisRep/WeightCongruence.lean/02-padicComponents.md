@@ -44,21 +44,21 @@ content_hash: d9dab2359bc6
 - [`continuous_adeleExtension`](../../ClassField/Places/ValuationSubrings.lean/33-adeleExtension_algebraMap-and-3-more.md#frag-5cec0587) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
-- [`GaloisRep.exists_padicModel_hecke_contraction`](15-GaloisRep.exists_padicModel_hecke_contraction.md#frag-06d3f4d9)
-- [`padicModel_mem_uniformClosure`](20-padicModel_mem_uniformClosure.md#frag-0f447fce)
+- [`New.padicModel_one_ne_zero`](../Main/SplitCase.lean/06-New.padicModel_one_ne_zero.md#frag-e38162c0) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`padicModel`](03-padicModel.md#frag-5a6f6035)
+- [`comp_weightRep_eq_weylRep_mulVec`](04-comp_weightRep_eq_weylRep_mulVec.md#frag-8e9d18ae)
 - [`padicComponents_ofSplitPlace`](13-padicComponents_ofSplitPlace.md#frag-40c2368d)
 - [`InducesPlacePair.atPlace_eq_one`](14-InducesPlacePair.atPlace_eq_one.md#frag-4b28c59d)
-- [`comp_weightRep_eq_weylRep_mulVec`](04-comp_weightRep_eq_weylRep_mulVec.md#frag-59d583cf)
-- [`padicModel`](03-padicModel.md#frag-5a6f6035)
+- [`GaloisRep.exists_padicModel_hecke_contraction`](15-GaloisRep.exists_padicModel_hecke_contraction.md#frag-daf30c83)
 - [`padicComponents_apply_mem_iSup_adjoin`](19-padicComponents_apply_mem_iSup_adjoin.md#frag-612d0eab)
-- [`New.padicModel_one_ne_zero`](../Main/SplitCase.lean/06-New.padicModel_one_ne_zero.md#frag-e38162c0) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`padicModel_mem_uniformClosure`](20-padicModel_mem_uniformClosure.md#frag-0f447fce)
 <!-- /frag:links -->
 
 <a id="frag-ee6954db"></a>
 ## 1 · `padicComponents` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2cd541868ac3 noted=2cd541868ac3 -->

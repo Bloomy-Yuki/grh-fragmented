@@ -39,26 +39,26 @@ content_hash: 2c29994807d5
 - [`freeAb`, `reprBy`](03-H-and-9-more.md#frag-c9e99bdd)
 
 **Used by:**
+- [`map_constMap_eq_of_forall_affine_eq`](../../Hodge/FixedPointFormula.lean/23-map_constMap_eq_of_forall_affine_eq.md#frag-dbc13143) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`New.Variety.H.sigma_bijective`](../../../General/Algebra/LongExactSequences.lean/26-New.Variety.H.sigma_bijective.md#frag-65fea554) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`exists_acyclic_cover`](../../../General/Algebra/LongExactSequences.lean/29-exists_acyclic_cover.md#frag-d314f325) · `src/Lib/General/Algebra/LongExactSequences.lean`
-- [`map_constMap_eq_of_forall_affine_eq`](../../Hodge/FixedPointFormula.lean/23-map_constMap_eq_of_forall_affine_eq.md#frag-dbc13143) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`instance : Projective (freeAb (reprBy A))`](55-instance-Projective-freeAb-reprBy-A.md#frag-00dee72a)
-- [`HasBaseChange.baseChangeMap_bijective_freeAb_reprBy`](../../../General/Algebra/CohomologyBaseChange.lean/09-HasBaseChange.baseChangeMap_bijective_freeAb_reprBy.md#frag-047832ab) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
-- [`push_homReprEquiv_symm`](../../../General/Algebra/CohomologyBaseChange.lean/06-push_homReprEquiv_symm.md#frag-14d25550) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
-- [`homOfValue`](../BijectiveComparisons.lean/35-homOfValue.md#frag-1a727daf) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`HasBaseChange.yonedaEquiv₀`](../../../General/Algebra/CohomologyBaseChange.lean/07-HasBaseChange.yonedaEquiv0.md#frag-1de488c6) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
-- [`isBijective_reprBy_iff`](../BijectiveComparisons.lean/37-isBijective_reprBy_iff.md#frag-3fb7ddd9) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`homReprEquiv_comp`](54-homReprEquiv_comp.md#frag-4e5aa5b7)
-- [`TotalH.comp_homClass_sectionEquiv`](../../ProjectiveLine/TiltedLineFormula.lean/06-TotalH.comp_homClass_sectionEquiv.md#frag-5be5a1bf) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`HasBaseChange.yonedaEquiv₀_apply`](../../../General/Algebra/CohomologyBaseChange.lean/08-HasBaseChange.yonedaEquiv0_apply.md#frag-67f1b324) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
-- [`pullbackAlong_cross_sectionEquiv`](../../Hodge/Kunneth.lean/03-pullbackAlong_cross_sectionEquiv.md#frag-7a9b392d) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`instance : Projective (freeAb (reprBy A))`](55-instance-Projective-freeAb-reprBy-A.md#frag-00dee72a)
 - [`projective_and_eval_bijective`](../BijectiveComparisons.lean/33-projective_and_eval_bijective.md#frag-84974a61) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`homOfValue`](../BijectiveComparisons.lean/35-homOfValue.md#frag-1a727daf) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`isBijective_reprBy_iff`](../BijectiveComparisons.lean/37-isBijective_reprBy_iff.md#frag-3fb7ddd9) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`sectionEquiv`](../../Hodge/CupProduct.lean/25-sectionEquiv.md#frag-9640fa5c) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
-- [`Theory.isCohomDense_botLocus`](../../TorsionTheories.lean/36-Theory.isCohomDense_botLocus.md#frag-97633900) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`exists_basis_forms_lerayHirsch`](../../Hodge/Kunneth.lean/04-exists_basis_forms_lerayHirsch.md#frag-a453de62) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
-- [`surjective_restrict_of_quotient_sieve`](../../TorsionTheories.lean/07-surjective_restrict_of_quotient_sieve.md#frag-acc7b469) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`bijective_lerayHirsch_reprBy`](../../Hodge/Kunneth.lean/06-bijective_lerayHirsch_reprBy.md#frag-c45b324a) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
 - [`formOfExteriorPower`](../../Hodge/GrothendieckSymbol.lean/17-formOfExteriorPower-and-1-more.md#frag-e45803ae) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`pullbackAlong_cross_sectionEquiv`](../../Hodge/Kunneth.lean/03-pullbackAlong_cross_sectionEquiv.md#frag-7a9b392d) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`exists_basis_forms_lerayHirsch`](../../Hodge/Kunneth.lean/04-exists_basis_forms_lerayHirsch.md#frag-a453de62) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`bijective_lerayHirsch_reprBy`](../../Hodge/Kunneth.lean/06-bijective_lerayHirsch_reprBy.md#frag-c45b324a) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`TotalH.comp_homClass_sectionEquiv`](../../ProjectiveLine/TiltedLineFormula.lean/06-TotalH.comp_homClass_sectionEquiv.md#frag-5be5a1bf) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`surjective_restrict_of_quotient_sieve`](../../TorsionTheories.lean/07-surjective_restrict_of_quotient_sieve.md#frag-acc7b469) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`Theory.isCohomDense_botLocus`](../../TorsionTheories.lean/36-Theory.isCohomDense_botLocus.md#frag-97633900) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`push_homReprEquiv_symm`](../../../General/Algebra/CohomologyBaseChange.lean/06-push_homReprEquiv_symm.md#frag-14d25550) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
+- [`HasBaseChange.yonedaEquiv₀`](../../../General/Algebra/CohomologyBaseChange.lean/07-HasBaseChange.yonedaEquiv0.md#frag-1de488c6) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
+- [`HasBaseChange.yonedaEquiv₀_apply`](../../../General/Algebra/CohomologyBaseChange.lean/08-HasBaseChange.yonedaEquiv0_apply.md#frag-67f1b324) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
+- [`HasBaseChange.baseChangeMap_bijective_freeAb_reprBy`](../../../General/Algebra/CohomologyBaseChange.lean/09-HasBaseChange.baseChangeMap_bijective_freeAb_reprBy.md#frag-047832ab) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 <!-- /frag:links -->
 
 <a id="frag-9877034a"></a>

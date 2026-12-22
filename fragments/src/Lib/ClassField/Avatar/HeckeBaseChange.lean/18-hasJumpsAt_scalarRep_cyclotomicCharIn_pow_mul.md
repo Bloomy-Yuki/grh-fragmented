@@ -53,7 +53,7 @@ content_hash: "5240145211e2"
 ## 1 · `hasJumpsAt_scalarRep_cyclotomicCharIn_pow_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c3c75756a384 noted=c3c75756a384 -->

@@ -55,7 +55,7 @@ content_hash: 6d191a03c4f2
 ## 1 · `modKernel_div_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=469ffcce0a39 noted=469ffcce0a39 -->

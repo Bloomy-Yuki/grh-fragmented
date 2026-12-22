@@ -42,19 +42,19 @@ content_hash: 9214ace8239d
 - [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`mul_card_gridIndex_add_pow_three_le`](43-mul_card_gridIndex_add_pow_three_le.md#frag-0ae2c9fd)
-- [`card_matrix_le_edgeMatrixCountBound`](../../../Determinant/AuxiliaryForms/PathData.lean/37-card_matrix_le_edgeMatrixCountBound.md#frag-25e6c0b8) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`card_column_le_vectorCountBound`](../../../Determinant/AuxiliaryForms/DiagonalTurns.lean/24-char_diagonalCorner-and-1-more.md#frag-3f96a9b6) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`card_lastPathIndex_le`](../../../Determinant/AuxiliaryForms/LastPath.lean/22-card_lastPathIndex_le-and-1-more.md#frag-9f7b34e7) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`card_gridIndex_square_le`](../../../Determinant/AuxiliaryForms/Turns.lean/27-card_gridIndex_square_le.md#frag-b5d14fef) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`isConjKernelPair_gridKernel`](../../../Determinant/AuxiliaryForms/PathData.lean/15-isConjKernelPair_gridKernel.md#frag-b9420410) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`card_matrix_le_edgeMatrixCountBound`](../../../Determinant/AuxiliaryForms/PathData.lean/37-card_matrix_le_edgeMatrixCountBound.md#frag-25e6c0b8) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`card_gridIndex_square_le`](../../../Determinant/AuxiliaryForms/Turns.lean/27-card_gridIndex_square_le.md#frag-b5d14fef) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`mul_card_gridIndex_add_pow_three_le`](43-mul_card_gridIndex_add_pow_three_le.md#frag-0ae2c9fd)
 <!-- /frag:links -->
 
 <a id="frag-3aa64cae"></a>
 ## 1 · `card_gridIndex_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=195d3d82dadd noted=195d3d82dadd -->

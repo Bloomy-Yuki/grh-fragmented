@@ -38,21 +38,21 @@ content_hash: 8a89cf81a546
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`commute_asAlgebraHom_mapDomain_trivialOn`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/03-commute_asAlgebraHom_mapDomain_trivialOn.md#frag-2840e25e) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
-- [`exists_asAlgebraHom_eq_heckeSplit`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/17-exists_asAlgebraHom_eq_heckeSplit.md#frag-3279a08b) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
-- [`mapDomain_mem_universalLevelAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/04-mapDomain_mem_universalLevelAlgebra.md#frag-4c3df712) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
-- [`coe_offAction_mul_localAction_apply`](../LevelCut.lean/14-coe_offAction_mul_localAction_apply.md#frag-66a249af) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`exists_heckeAlgebra_inner_eq_inner_translate`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/03-exists_heckeAlgebra_inner_eq_inner_translate.md#frag-702ca601) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
-- [`coe_localAction_apply`, `coe_offAction_apply`](../LevelCut.lean/12-coe_offAction_apply-and-1-more.md#frag-8a7c6409) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 - [`offAction`](../LevelCut.lean/10-offAction.md#frag-9de24d9e) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 - [`localAction`](../LevelCut.lean/11-localAction.md#frag-cc5664c1) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`coe_offAction_apply`, `coe_localAction_apply`](../LevelCut.lean/12-coe_offAction_apply-and-1-more.md#frag-b169b6da) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`coe_offAction_mul_localAction_apply`](../LevelCut.lean/14-coe_offAction_mul_localAction_apply.md#frag-66a249af) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`exists_heckeAlgebra_inner_eq_inner_translate`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/03-exists_heckeAlgebra_inner_eq_inner_translate.md#frag-702ca601) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`commute_asAlgebraHom_mapDomain_trivialOn`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/03-commute_asAlgebraHom_mapDomain_trivialOn.md#frag-2840e25e) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
+- [`mapDomain_mem_universalLevelAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/04-mapDomain_mem_universalLevelAlgebra.md#frag-4c3df712) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
+- [`exists_asAlgebraHom_eq_heckeSplit`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/17-exists_asAlgebraHom_eq_heckeSplit.md#frag-3279a08b) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-35c04be5"></a>
 ## 1 · `asAlgebraHom_mapDomain` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6e46f5b96fcc noted=6e46f5b96fcc -->

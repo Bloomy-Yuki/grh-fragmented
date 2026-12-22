@@ -44,7 +44,7 @@ content_hash: f622f7a9679e
 ## 1 · `instance : FaithfulSMul ℤ_[p] (WittVector p k)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=66d22fbd8fcd noted=66d22fbd8fcd -->

@@ -44,17 +44,17 @@ content_hash: 036417f3fc52
 - [`_root_.New.stdSpace_embFin`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/05-coe_embFin-and-1-more.md#frag-ae936056) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 
 **Used by:**
-- [`eq_of_origin_eq_of_mem_parahoric`](25-eq_of_origin_eq_of_mem_parahoric.md#frag-2055b69b)
+- [`exists_edgeStep_eq`](17-exists_edgeStep_eq.md#frag-c525aa1e)
 - [`nonempty_heckeEdges`](21-nonempty_heckeEdges.md#frag-a69b4a9b)
 - [`localGL_rationalPart_mem_localIntGL`](24-localGL_rationalPart_mem_localIntGL.md#frag-c028d4db)
-- [`exists_edgeStep_eq`](17-exists_edgeStep_eq.md#frag-c525aa1e)
+- [`eq_of_origin_eq_of_mem_parahoric`](25-eq_of_origin_eq_of_mem_parahoric.md#frag-2055b69b)
 <!-- /frag:links -->
 
 <a id="frag-87c3264c"></a>
 ## 1 · `atPlace_embFin` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=22e7e7450c0d noted=22e7e7450c0d -->

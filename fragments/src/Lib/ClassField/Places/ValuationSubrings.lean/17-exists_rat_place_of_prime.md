@@ -46,19 +46,19 @@ content_hash: e52339b8d515
 - [`valuation_ratPlace`, `isPlaceOver_ratPlace_of_valuation_lt_one`](16-valuation_ratPlace-and-1-more.md#frag-0dc06822)
 
 **Used by:**
-- [`exists_comap_intQpBar_eq`](../DecompositionCompletion.lean/17-exists_comap_intQpBar_eq.md#frag-154da835) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
-- [`exists_isPlaceOver_prime`](../../../GaloisRep/Main/SelmerModules.lean/17-exists_isPlaceOver_prime.md#frag-3f14575e) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`artin_reciprocity_cyclotomic`](../../Global/ArtinReciprocity.lean/05-artin_reciprocity_cyclotomic.md#frag-5a5079a4) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`exists_comap_intQpBar_eq`](../DecompositionCompletion.lean/17-exists_comap_intQpBar_eq.md#frag-154da835) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`artin_reciprocity_of_mem_component`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/14-artin_reciprocity_of_mem_component.md#frag-f3329d24) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`exists_isFrob_forall_isTrivialAbove`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/30-exists_isFrob_forall_isTrivialAbove.md#frag-c14bf173) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`isOfFinAddOrder_distribution`](../../../Cyclotomic/Stickelberger.lean/08-isOfFinAddOrder_distribution.md#frag-e76fd161) · `src/Lib/Cyclotomic/Stickelberger.lean`
-- [`artin_reciprocity_of_mem_component`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/14-artin_reciprocity_of_mem_component.md#frag-f3329d24) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`exists_isPlaceOver_prime`](../../../GaloisRep/Main/SelmerModules.lean/17-exists_isPlaceOver_prime.md#frag-3f14575e) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 <!-- /frag:links -->
 
 <a id="frag-642d6fe0"></a>
 ## 1 · `exists_rat_place_of_prime` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cb749e80886f noted=cb749e80886f -->

@@ -21,7 +21,7 @@
 | 9 | [`integral_classGaussSum`](09-integral_classGaussSum.md) | lemma | 216–247 | — | — | ⬜ | *not described yet* |
 | 10 | [`measure_residueClass_le_lintegral`](10-measure_residueClass_le_lintegral.md) | lemma | 250–274 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ResidueClasses.lean](../ResidueClasses.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/OneVector/ResidueClasses.lean`](../ResidueClasses.lean/README.md)
 
-**Used by files:** [SemilocalDensityBounds.lean](../SemilocalDensityBounds.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`](../SemilocalDensityBounds.lean/README.md)
 <!-- /frag:index -->

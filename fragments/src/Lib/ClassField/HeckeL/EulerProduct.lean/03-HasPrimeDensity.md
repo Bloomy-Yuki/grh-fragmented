@@ -41,23 +41,23 @@ content_hash: 631a61d8746e
 
 **Used by:**
 - [`New.exists_hasPrimeDensity_addChar_uniformizer`](../../Global/AlbertBrauerHasseNoether.lean/11-New.exists_hasPrimeDensity_addChar_uniformizer.md#frag-030c852c) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`hasPrimeDensity_of_tendsto`](15-hasPrimeDensity_of_tendsto.md#frag-09bcaba1)
 - [`index_re_le_sum_of_hasPrimeDensity`](../../Global/AlbertBrauerHasseNoether.lean/12-index_re_le_sum_of_hasPrimeDensity.md#frag-16d758fc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`hasPrimeDensity_const`](20-hasPrimeDensity_const.md#frag-54fe3e4f)
-- [`exists_hasPrimeDensity_neg_natCast`](../ContinuationAtOne.lean/29-exists_hasPrimeDensity_neg_natCast.md#frag-562213d1) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
-- [`hasPrimeDensity_card_degree_one`](22-hasPrimeDensity_card_degree_one.md#frag-5ce3e311)
-- [`eulerProd_ne_zero`](../ContinuationAtOne.lean/31-eulerProd_ne_zero.md#frag-7f3671d7) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
-- [`HasPrimeDensity.re_le_re`](19-HasPrimeDensity.re_le_re.md#frag-8c91f493)
 - [`hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem`](../../Global/AlbertBrauerHasseNoether.lean/13-hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem.md#frag-96b20d10) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`exists_hasPrimeDensity_neg_natCast`](../ContinuationAtOne.lean/29-exists_hasPrimeDensity_neg_natCast.md#frag-562213d1) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
 - [`exists_hasPrimeDensity`](../ContinuationAtOne.lean/30-exists_hasPrimeDensity.md#frag-a39feb20) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
+- [`eulerProd_ne_zero`](../ContinuationAtOne.lean/31-eulerProd_ne_zero.md#frag-7f3671d7) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
+- [`hasPrimeDensity_of_tendsto`](15-hasPrimeDensity_of_tendsto.md#frag-09bcaba1)
 - [`HasPrimeDensity.sum`](18-HasPrimeDensity.sum.md#frag-c563dbe2)
+- [`HasPrimeDensity.re_le_re`](19-HasPrimeDensity.re_le_re.md#frag-8c91f493)
+- [`hasPrimeDensity_const`](20-hasPrimeDensity_const.md#frag-54fe3e4f)
+- [`hasPrimeDensity_card_degree_one`](22-hasPrimeDensity_card_degree_one.md#frag-afff7a94)
 <!-- /frag:links -->
 
 <a id="frag-ce90bead"></a>
 ## 1 · `HasPrimeDensity` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e4920f7192e7 noted=e4920f7192e7 -->

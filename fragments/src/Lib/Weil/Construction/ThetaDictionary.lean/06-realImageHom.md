@@ -40,9 +40,9 @@ content_hash: 630be4945ca3
 - [`realImage_apply`](05-realImage_apply-and-1-more.md#frag-a5447372)
 
 **Used by:**
-- [`realImage_neg`, `realImage_add`, `injective_realImageHom`, `realImage_zero`](07-realImage_add-and-3-more.md#frag-06b85a7f)
-- [`realLattice`](29-realLattice.md#frag-35e72033)
 - [`relIndex_map_nsmul_idealLattice`](../FourierInversion.lean/11-relIndex_map_nsmul_idealLattice.md#frag-cc951ccd) · `src/Lib/Weil/Construction/FourierInversion.lean`
+- [`realImage_add`, `realImage_neg`, `realImage_zero`, `injective_realImageHom`](07-realImage_add-and-3-more.md#frag-5f258818)
+- [`realLattice`](29-realLattice.md#frag-35e72033)
 - [`instance : IsFullRankLattice (realLattice E n)`](31-instance-IsFullRankLattice-realLattice-E-n.md#frag-faf5a0be)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 630be4945ca3
 ## 1 · `realImageHom` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ddff0096b0f4 noted=ddff0096b0f4 -->

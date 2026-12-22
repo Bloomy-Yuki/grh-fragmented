@@ -57,6 +57,7 @@ content_hash: 769ca91043f6
 - [`mem_universalLevelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/09-mem_universalLevelAlgebra.md#frag-cc750e69) · `src/Lib/Adelic/TraceFormula/LevelAlgebra.lean`
 - [`mem_levelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/05-mem_levelAlgebra.md#frag-bbe5dd1c) · `src/Lib/Adelic/TraceFormula/LevelAlgebra.lean`
 - [`mem_levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`New.sum_mul_out`](../../../../Lib/Adelic/Hecke/ClassSums.lean/39-New.sum_mul_out.md#frag-fdfbb690) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`exists_heckeAlgebra_eq_asAlgebraHom`](../HeckeEigensystems.lean/16-exists_heckeAlgebra_eq_asAlgebraHom.md#frag-db39a75b) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 - [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`mem_levelSpace_iff_forall_apply_eq`](../HeckeEigensystems.lean/02-mem_levelSpace_iff_forall_apply_eq.md#frag-d644c454) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
@@ -152,7 +153,7 @@ TODO(agent): one line saying what this block is.
     simp [π, g, h_term]
   exact (inner_smul_right z (p.val W y) _).trans <| by simp [h_sum, Fintype.card_ne_zero]
 ```
-<sub>`frag:702ca601` · L79–124 · uses [`offLevelGroup`](../HeckeEigensystems.lean/07-offLevelGroup.md#frag-880f1b17), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`chosenPlace`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a), [`Gf.mem_trivialOn`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-9136df59), [`Gf.continuous_atPlace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-fec86399) +16 more</sub>
+<sub>`frag:702ca601` · L79–124 · uses [`offLevelGroup`](../HeckeEigensystems.lean/07-offLevelGroup.md#frag-880f1b17), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`chosenPlace`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a), [`Gf.mem_trivialOn`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-9136df59), [`Gf.continuous_atPlace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-fec86399) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

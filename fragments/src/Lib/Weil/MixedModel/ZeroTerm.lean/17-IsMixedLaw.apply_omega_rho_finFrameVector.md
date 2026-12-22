@@ -55,8 +55,8 @@ content_hash: 6052b96ccd3a
 - [`omega_rho`](../../Construction/AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-7f558400) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
-- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-1255ab3a)
 - [`IsAdapted.omega_projOn_of_isMixedLaw`](18-IsAdapted.omega_projOn_of_isMixedLaw.md#frag-94265ff4)
+- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-1255ab3a)
 <!-- /frag:links -->
 
 <a id="frag-9c5d2207"></a>

@@ -53,7 +53,7 @@ content_hash: bfc01682c5ff
 ## 1 · `TameChar.IsIntegralMeasure` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=821adad1712e noted=821adad1712e -->

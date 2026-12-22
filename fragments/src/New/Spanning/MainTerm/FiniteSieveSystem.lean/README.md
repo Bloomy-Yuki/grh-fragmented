@@ -21,7 +21,7 @@
 | 9 | [`IsFillingData.posSemidef_lastEntryDensity`](09-IsFillingData.posSemidef_lastEntryDensity.md) | lemma | 250–277 | — | — | ⬜ | *not described yet* |
 | 10 | [`IsFillingData.exists_intermediateGroup_sieveSystem`](10-IsFillingData.exists_intermediateGroup_sieveSystem.md) | lemma | 280–351 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FixedLines.lean](../../Frames/FixedLines.lean/README.md) · [SiegelTopBound.lean](../SiegelTopBound.lean/README.md)
+**Uses files:** [`src/New/Spanning/Frames/FixedLines.lean`](../../Frames/FixedLines.lean/README.md) · [`src/New/Spanning/MainTerm/SiegelTopBound.lean`](../SiegelTopBound.lean/README.md)
 
-**Used by files:** [EnergyEstimate.lean](../EnergyEstimate.lean/README.md)
+**Used by files:** [`src/New/Spanning/MainTerm/EnergyEstimate.lean`](../EnergyEstimate.lean/README.md)
 <!-- /frag:index -->

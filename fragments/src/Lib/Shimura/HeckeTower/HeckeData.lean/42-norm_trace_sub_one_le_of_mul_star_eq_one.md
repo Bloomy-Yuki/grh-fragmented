@@ -46,7 +46,7 @@ content_hash: 708af4299139
 ## 1 · `norm_trace_sub_one_le_of_mul_star_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=891d9c6bec76 noted=891d9c6bec76 -->

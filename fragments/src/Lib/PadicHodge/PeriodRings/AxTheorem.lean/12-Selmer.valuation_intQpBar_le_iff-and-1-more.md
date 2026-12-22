@@ -39,10 +39,10 @@ content_hash: f77a9852da0e
 - [`Gp`, `intQpBar`](11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a)
 
 **Used by:**
-- [`toWittResidue_smul_of_isFrob`](../Ainf.lean/49-toWittResidue_smul_of_isFrob.md#frag-4973fc70) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`exists_inertia_cyclotomicGp_eq`](../../../ClassField/Places/TameInertia.lean/19-exists_inertia_cyclotomicGp_eq.md#frag-5a7c74c7) · `src/Lib/ClassField/Places/TameInertia.lean`
-- [`norm_natCast_le_norm_sub_of_pow_eq_one`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/07-norm_natCast_le_norm_sub_of_pow_eq_one.md#frag-e0219f81) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`isUniformiser_ell`, `valuation_natCast_eq_one`](../../../ClassField/Places/TameInertia.lean/16-isUniformiser_ell-and-2-more.md#frag-ece24975) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`exists_inertia_cyclotomicGp_eq`](../../../ClassField/Places/TameInertia.lean/19-exists_inertia_cyclotomicGp_eq.md#frag-5a7c74c7) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`toWittResidue_smul_of_isFrob`](../Ainf.lean/49-toWittResidue_smul_of_isFrob.md#frag-4973fc70) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`norm_natCast_le_norm_sub_of_pow_eq_one`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/07-norm_natCast_le_norm_sub_of_pow_eq_one.md#frag-e0219f81) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 <!-- /frag:links -->
 
 <a id="frag-884a07a2"></a>

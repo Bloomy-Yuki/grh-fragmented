@@ -54,7 +54,7 @@ content_hash: 313ae1a77779
 ## 1 · `exists_gramSchmidtMatrix_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=18510422e79d noted=18510422e79d -->

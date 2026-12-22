@@ -41,21 +41,21 @@ content_hash: ec4b8686ed2e
 - [`stdLevel.reduceAt_eq_of_atPlace`](16-stdLevel.reduceAt_eq_of_atPlace.md#frag-1284afdb)
 
 **Used by:**
-- [`toSmoothForm_mem_levelSpace_componentOn`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/05-toSmoothForm_mem_levelSpace_componentOn.md#frag-2add23f7) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`chosenLevel_inf_trivialOn_le`](../../../../New/UpperBound/Seesaw/LevelIdeles.lean/07-chosenLevel_inf_trivialOn_le.md#frag-784f5387) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
-- [`exists_higman_operator`](../../../GaloisRep/TaylorWiles.lean/35-exists_higman_operator.md#frag-7d6a86e9) · `src/Lib/GaloisRep/TaylorWiles.lean`
-- [`prod_twist_det_eq_inv_mul_charOfTamePart`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/08-prod_twist_det_eq_inv_mul_charOfTamePart.md#frag-9f6c1015) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`inf_trivialOn_le_levelOf`](21-inf_trivialOn_le_levelOf-and-1-more.md#frag-b1dfc331)
-- [`algFormRep_conj_block_apply_eq_self`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/12-algFormRep_conj_block_apply_eq_self.md#frag-d2a7dc04) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`reduceFamily_ofSplitPlace`](25-reduceFamily_ofSplitPlace.md#frag-e979c911)
 - [`apply_det_eq_one_of_supportedOn`](../../../ClassField/HeckeCharacter/TameModulus.lean/04-apply_det_eq_one_of_supportedOn.md#frag-f65df807) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`exists_higman_operator`](../../../GaloisRep/TaylorWiles.lean/35-exists_higman_operator.md#frag-7d6a86e9) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`toSmoothForm_mem_levelSpace_componentOn`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/05-toSmoothForm_mem_levelSpace_componentOn.md#frag-2add23f7) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`prod_twist_det_eq_inv_mul_charOfTamePart`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/08-prod_twist_det_eq_inv_mul_charOfTamePart.md#frag-9f6c1015) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`algFormRep_conj_block_apply_eq_self`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/12-algFormRep_conj_block_apply_eq_self.md#frag-d2a7dc04) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`chosenLevel_inf_trivialOn_le`](../../../../New/UpperBound/Seesaw/LevelIdeles.lean/07-chosenLevel_inf_trivialOn_le.md#frag-784f5387) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
 <!-- /frag:links -->
 
 <a id="frag-c00d23e8"></a>
 ## 1 · `stdLevel.reduceAt_eq_one_of_atPlace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8e77e1127bae noted=8e77e1127bae -->

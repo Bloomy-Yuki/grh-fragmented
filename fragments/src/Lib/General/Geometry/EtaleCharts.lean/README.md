@@ -69,7 +69,7 @@
 | 57 | [`Comparison.IsBijectiveOn`](57-Comparison.IsBijectiveOn.md) | abbrev | 1137–1140 | — | — | ⬜ | *not described yet* |
 | 58 | [`IsCharted`](58-IsCharted.md) | class | 1143–1154 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DenseSubfunctors.lean](../../../Cohomology/Etale/DenseSubfunctors.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Etale/DenseSubfunctors.lean`](../../../Cohomology/Etale/DenseSubfunctors.lean/README.md)
 
-**Used by files:** [Site.lean](../../../Cohomology/Hodge/Site.lean/README.md) · [PointsOfProperSchemes.lean](../PointsOfProperSchemes.lean/README.md) · [TestCovers.lean](../../../PadicComparison/Descent/TestCovers.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/Hodge/Site.lean`](../../../Cohomology/Hodge/Site.lean/README.md) · [`src/Lib/General/Geometry/PointsOfProperSchemes.lean`](../PointsOfProperSchemes.lean/README.md) · [`src/Lib/PadicComparison/Descent/TestCovers.lean`](../../../PadicComparison/Descent/TestCovers.lean/README.md)
 <!-- /frag:index -->

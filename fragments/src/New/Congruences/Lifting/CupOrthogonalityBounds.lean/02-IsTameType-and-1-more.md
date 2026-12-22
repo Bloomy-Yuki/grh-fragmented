@@ -40,24 +40,24 @@ content_hash: 8676083bc57f
 - [`theta`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
+- [`isTameType_of_mem_placesAboveM`](../../FirstOrder/TraceRelations.lean/24-isTameType_of_mem_placesAboveM.md#frag-7ce878c1) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`hasCupExponent_of_isTameType`](23-hasCupExponent_of_isTameType.md#frag-c2909024)
+- [`New.Selmer.IsSummandClass`](../../LocalLoss/CrystallineDefect.lean/14-New.Selmer.IsSummandClass.md#frag-86e06bf3) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
+- [`New.Selmer.normLength_dualDefect_le_defectBound_of_isTameType`](../../LocalLoss/CrystallineDefect.lean/18-New.Selmer.normLength_dualDefect_le_defectBound_of_isTameTyp.md#frag-cad0fe99) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 - [`New.Selmer.summand_defect_le_at_place`](../../LocalLoss/CrystallineDefect.lean/20-New.Selmer.summand_defect_le_at_place.md#frag-360fb7a1) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 - [`isTameType_of_roots`](../../LocalLoss/LocalLattices.lean/02-isTameType_of_roots.md#frag-76eeccdd) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
-- [`isTameType_of_mem_placesAboveM`](../../FirstOrder/TraceRelations.lean/24-isTameType_of_mem_placesAboveM.md#frag-7ce878c1) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`New.Selmer.IsSummandClass`](../../LocalLoss/CrystallineDefect.lean/14-New.Selmer.IsSummandClass.md#frag-86e06bf3) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`hasCupExponent_of_isTameType`](23-hasCupExponent_of_isTameType.md#frag-8ce50565)
-- [`New.Selmer.normLength_dualDefect_le_defectBound_of_isTameType`](../../LocalLoss/CrystallineDefect.lean/18-New.Selmer.normLength_dualDefect_le_defectBound_of_isTameTyp.md#frag-cad0fe99) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`KummerChart.hasCupExponent_sparse_thick`](17-KummerChart.hasCupExponent_sparse_thick.md#frag-08b25238)
 - [`KummerChart.universalSide`](03-KummerChart.universalSide.md#frag-47d7fc50)
 - [`KummerChart.mem_letterJumps`, `KummerChart.fitsWindows_letterJumps`](04-KummerChart.mem_letterJumps-and-1-more.md#frag-5685b425)
-- [`KummerChart.hasCupExponent_any_pattern`](16-KummerChart.hasCupExponent_any_pattern.md#frag-9b4542f2)
-- [`New.Selmer.normLength_dualDefect_le_of_noMultipleNear`](../../LocalLoss/CrystallineCocycles.lean/18-New.Selmer.normLength_dualDefect_le_of_noMultipleNear.md#frag-9e6cd1b7) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
-- [`KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_jump`](13-KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_ju.md#frag-a5f7d1d6)
-- [`New.Selmer.LettersReadThick.hasCupExponent_of_le`](../../LocalLoss/CrystallineCocycles.lean/15-New.Selmer.LettersReadThick.hasCupExponent_of_le.md#frag-b8c8de5a) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
-- [`New.Selmer.normLength_dualDefect_le_of_crystallineSizes`](../../LocalLoss/CrystallineCocycles.lean/19-New.Selmer.normLength_dualDefect_le_of_crystallineSizes.md#frag-d16e9b1b) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
-- [`KummerChart.dualDefect_eq_zero_and_dualDefect_le`](15-KummerChart.dualDefect_eq_zero_and_dualDefect_le.md#frag-da63efff)
-- [`New.Selmer.CrystallineSizes.hasCupExponent_of_cube_le`](../../LocalLoss/CrystallineCocycles.lean/16-New.Selmer.CrystallineSizes.hasCupExponent_of_cube_le.md#frag-e111e10d) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
-- [`New.Selmer.fitsWindows_letterJumps`](../../LocalLoss/CrystallineCocycles.lean/13-New.Selmer.fitsWindows_letterJumps.md#frag-e34ea71d) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_jump`](13-KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_ju.md#frag-b157f9f4)
 - [`KummerChart.dualDefect_le_of_few_low_weights`](14-KummerChart.dualDefect_le_of_few_low_weights.md#frag-e38e1e0d)
+- [`KummerChart.dualDefect_eq_zero_and_dualDefect_le`](15-KummerChart.dualDefect_eq_zero_and_dualDefect_le.md#frag-da63efff)
+- [`KummerChart.hasCupExponent_any_pattern`](16-KummerChart.hasCupExponent_any_pattern.md#frag-9b4542f2)
+- [`KummerChart.hasCupExponent_sparse_thick`](17-KummerChart.hasCupExponent_sparse_thick.md#frag-08b25238)
+- [`New.Selmer.fitsWindows_letterJumps`](../../LocalLoss/CrystallineCocycles.lean/13-New.Selmer.fitsWindows_letterJumps.md#frag-e34ea71d) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`New.Selmer.LettersReadThick.hasCupExponent_of_le`](../../LocalLoss/CrystallineCocycles.lean/15-New.Selmer.LettersReadThick.hasCupExponent_of_le.md#frag-b8c8de5a) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`New.Selmer.CrystallineSizes.hasCupExponent_of_cube_le`](../../LocalLoss/CrystallineCocycles.lean/16-New.Selmer.CrystallineSizes.hasCupExponent_of_cube_le.md#frag-e111e10d) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`New.Selmer.normLength_dualDefect_le_of_noMultipleNear`](../../LocalLoss/CrystallineCocycles.lean/18-New.Selmer.normLength_dualDefect_le_of_noMultipleNear.md#frag-9e6cd1b7) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`New.Selmer.normLength_dualDefect_le_of_crystallineSizes`](../../LocalLoss/CrystallineCocycles.lean/19-New.Selmer.normLength_dualDefect_le_of_crystallineSizes.md#frag-d16e9b1b) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
 <!-- /frag:links -->
 
 <a id="frag-6a860a11"></a>

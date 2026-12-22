@@ -43,15 +43,15 @@ content_hash: 149a24ccd6e6
 - [`card_gridIndex`](../../../UpperBound/Objects/Parameters.lean/11-card_gridIndex-and-1-more.md#frag-0956a170) · `src/New/UpperBound/Objects/Parameters.lean`
 
 **Used by:**
-- [`exists_squareLaw_triangleReversedLift`](09-exists_squareLaw_triangleReversedLift.md#frag-83153d1c)
 - [`exists_squareLaw_triangleTransposedLift`](07-exists_squareLaw_triangleTransposedLift.md#frag-edf6e80e)
+- [`exists_squareLaw_triangleReversedLift`](09-exists_squareLaw_triangleReversedLift.md#frag-83153d1c)
 <!-- /frag:links -->
 
 <a id="frag-0d7188a7"></a>
 ## 1 · `card_gridIndex_add_card_gridIndex` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1dbbf8288a4d noted=1dbbf8288a4d -->

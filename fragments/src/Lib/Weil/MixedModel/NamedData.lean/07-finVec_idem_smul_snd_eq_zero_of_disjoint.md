@@ -50,7 +50,7 @@ content_hash: d25cdcbaef58
 ## 1 · `finVec_idem_smul_snd_eq_zero_of_disjoint` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e58f8f1b6410 noted=e58f8f1b6410 -->

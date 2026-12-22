@@ -43,15 +43,15 @@ content_hash: 988eacd967a2
 
 **Used by:**
 - [`New.Exchange.integral_typeKernelMajorant_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/08-New.Exchange.integral_typeKernelMajorant_le.md#frag-8a76ead0) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`lintegral_formalDegree_mul_decay_le`](../../../../New/Spanning/Bessel/CutTailBound.lean/03-lintegral_formalDegree_mul_decay_le.md#frag-9c08419e) · `src/New/Spanning/Bessel/CutTailBound.lean`
 - [`integrable_tail_and_integral_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/18-integrable_tail_and_integral_le.md#frag-a4f9b039) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`lintegral_formalDegree_mul_decay_le`](../../../../New/Spanning/Bessel/CutTailBound.lean/03-lintegral_formalDegree_mul_decay_le.md#frag-9c08419e) · `src/New/Spanning/Bessel/CutTailBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-27aeddb0"></a>
 ## 1 · `integral_tail_le` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc06f588d550 noted=bc06f588d550 -->

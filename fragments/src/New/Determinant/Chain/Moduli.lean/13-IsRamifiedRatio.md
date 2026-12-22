@@ -43,18 +43,18 @@ content_hash: 197ece936aa0
 - [`lRatioProd`](03-lRatioProd.md#frag-aa5e4413)
 
 **Used by:**
-- [`isRamifiedRatio_quotientRatio`](20-isRamifiedRatio_quotientRatio.md#frag-027812b1)
-- [`IsRamifiedRatio.apply_one`, `IsRamifiedRatio.nonneg`](15-IsRamifiedRatio.nonneg-and-1-more.md#frag-162634b7)
-- [`isRamifiedRatio_of_mem_sigma`](../NormOfChain.lean/11-isRamifiedRatio_of_mem_sigma-and-3-more.md#frag-219d6eab) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`isRamifiedRatio_turnRatio`, `isRamifiedRatio_turnRatio_of_mem`](../../AuxiliaryForms/Turns.lean/24-isRamified_squarePair-and-4-more.md#frag-39bb692a) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`HasSmallRatios.heightLe_inv_rpow_mul_prod`](14-HasSmallRatios.heightLe_inv_rpow_mul_prod.md#frag-3c93e4a5)
+- [`IsRamifiedRatio.nonneg`, `IsRamifiedRatio.apply_one`](15-IsRamifiedRatio.nonneg-and-1-more.md#frag-f5cbb8e7)
+- [`isRamifiedRatio_quotientRatio`](20-isRamifiedRatio_quotientRatio.md#frag-027812b1)
+- [`isRamifiedRatio_of_mem_sigma`](../NormOfChain.lean/11-isRamifiedRatio_of_mem_sigma-and-3-more.md#frag-219d6eab) · `src/New/Determinant/Chain/NormOfChain.lean`
 <!-- /frag:links -->
 
 <a id="frag-3fe065e2"></a>
 ## 1 · `IsRamifiedRatio` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2fdffca00d14 noted=2fdffca00d14 -->

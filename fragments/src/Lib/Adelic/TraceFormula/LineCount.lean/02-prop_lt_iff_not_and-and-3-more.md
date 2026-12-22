@@ -43,14 +43,14 @@ content_hash: 29dac5e6e3eb
 - [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`mem_lineStabilizer`, `mem_hyperplaneStabilizer`](../LineStabiliser.lean/13-mem_lineStabilizer-and-6-more.md#frag-54525a2b) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`lineRaise_eq_sum`](../LineStabiliser.lean/33-lineRaise_eq_sum.md#frag-9b56f469) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`raiseCosetRep_mem_doubleCoset`](../LineStabiliser.lean/19-raiseCosetRep_mem_doubleCoset.md#frag-a2755da9) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`inv_mul_mem_parabolic_ne`](04-inv_mul_mem_parabolic_ne.md#frag-d6c13b7d)
 - [`keepsLine_of_mem_parabolic`](18-keepsLine_of_mem_parabolic.md#frag-e9f2b29d)
-- [`lineLower_eq_sum`](../LineStabiliser.lean/34-lineLower_eq_sum.md#frag-3a756ed6) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`lowerCosetRep_mem_doubleCoset`](../LineStabiliser.lean/20-lowerCosetRep_mem_doubleCoset.md#frag-6d0100ca) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`mem_lineStabilizer`, `mem_hyperplaneStabilizer`](../LineStabiliser.lean/13-mem_lineStabilizer-and-6-more.md#frag-54525a2b) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`raiseCosetRep_mem_doubleCoset`](../LineStabiliser.lean/19-raiseCosetRep_mem_doubleCoset.md#frag-a2755da9) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`lineRaise_eq_sum`](../LineStabiliser.lean/33-lineRaise_eq_sum.md#frag-9b56f469) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`mul_inv_mem_parabolic_eq`](05-mul_inv_mem_parabolic_eq.md#frag-d969d35d)
+- [`lowerCosetRep_mem_doubleCoset`](../LineStabiliser.lean/20-lowerCosetRep_mem_doubleCoset.md#frag-6d0100ca) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`lineLower_eq_sum`](../LineStabiliser.lean/34-lineLower_eq_sum.md#frag-3a756ed6) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 <!-- /frag:links -->
 
 <a id="frag-122449b7"></a>

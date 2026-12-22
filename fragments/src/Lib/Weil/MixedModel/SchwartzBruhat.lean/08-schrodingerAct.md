@@ -44,29 +44,29 @@ content_hash: ce9a68ef2664
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`schrodingerOp_schrodingerAct_boxIndicator`, `schrodingerOp_boxIndicator`](../NamedData.lean/13-schrodingerOp_schrodingerAct_boxIndicator-and-1-more.md#frag-02be2fb2) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`instance (y : n → 𝔸f E) : IsSchwartzBruhat S (schrodingerAc…`](25-instance-y-n-Af-E-IsSchwartzBruhat-S-schrodingerAc.md#frag-03a7ac8e)
-- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](../ZeroTerm.lean/21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-1255ab3a) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`sum_translate_eq_gluedDatum`](../../../../New/UpperBound/Objects/Columns.lean/25-sum_translate_eq_gluedDatum.md#frag-14c7fffb) · `src/New/UpperBound/Objects/Columns.lean`
-- [`dataInner_heisenbergCombination`](../NamedData.lean/11-dataInner_heisenbergCombination.md#frag-19da9132) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`_root_.New.map_schrodingerAct_boxIndicator`](../../DualPair/GaloisLaw.lean/15-_root_.New.map_schrodingerAct_boxIndicator.md#frag-20f4078b) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
-- [`schrodingerOp_union`](../NamedData.lean/21-schrodingerOp_union.md#frag-23658e76) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`_root_.New.Space.mem_range_schrodingerCombination`](26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-325198f3)
-- [`schrodingerAct_schrodingerAct`](20-schrodingerAct_schrodingerAct.md#frag-403703ed)
-- [`schrodingerCombination`](10-schrodingerCombination-and-1-more.md#frag-40efe9e7)
-- [`rho_schrodingerOp`](../NamedData.lean/14-rho_schrodingerOp.md#frag-5189dc29) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`schrodingerAct_boxIndicator`](22-schrodingerAct_boxIndicator.md#frag-58c2ed2e)
-- [`Space.boxProd_schrodingerOp`](../NamedData.lean/20-Space.boxProd_schrodingerOp.md#frag-5c3935ac) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`schrodingerAct_apply`](09-schrodingerAct_apply.md#frag-69e012ee)
-- [`CoordChange.map_schrodingerOp`](../NamedData.lean/17-CoordChange.map_schrodingerOp.md#frag-7f6dd11d) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`omega_schrodingerOp`](../NamedData.lean/23-omega_schrodingerOp.md#frag-a2ec0192) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`schrodingerAct_star_idem_smul`](24-schrodingerAct_star_idem_smul.md#frag-a778923e)
-- [`semichar_smul_schrodingerAct`](21-semichar_smul_schrodingerAct.md#frag-a9049e9b)
-- [`map_schrodingerOp_of_map_vacElem`](../../DualPair/GaloisLaw.lean/16-map_schrodingerOp_of_map_vacElem.md#frag-af1577e6) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
-- [`doubleLiftGluing_eq_sum_schrodingerOpAt`](../../../../New/UpperBound/Objects/Columns.lean/26-doubleLiftGluing_eq_sum_schrodingerOpAt.md#frag-be15aa99) · `src/New/UpperBound/Objects/Columns.lean`
 - [`rho_star_idem_smul_projOn`](../../DualPair/Defs.lean/33-rho_star_idem_smul_projOn.md#frag-f051c13f) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`DescentsVanish.of_schrodingerOp`](../../Periods/DescentVanishing.lean/04-DescentsVanish.of_schrodingerOp.md#frag-f4f7ecea) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`_root_.New.map_schrodingerAct_boxIndicator`](../../DualPair/GaloisLaw.lean/15-_root_.New.map_schrodingerAct_boxIndicator.md#frag-6ad1fbb4) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
+- [`map_schrodingerOp_of_map_vacElem`](../../DualPair/GaloisLaw.lean/16-map_schrodingerOp_of_map_vacElem.md#frag-af1577e6) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
+- [`dataInner_heisenbergCombination`](../NamedData.lean/11-dataInner_heisenbergCombination.md#frag-19da9132) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`schrodingerOp_schrodingerAct_boxIndicator`, `schrodingerOp_boxIndicator`](../NamedData.lean/13-schrodingerOp_schrodingerAct_boxIndicator-and-1-more.md#frag-02be2fb2) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`rho_schrodingerOp`](../NamedData.lean/14-rho_schrodingerOp.md#frag-5189dc29) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`CoordChange.map_schrodingerOp`](../NamedData.lean/17-CoordChange.map_schrodingerOp.md#frag-7f6dd11d) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`Space.boxProd_schrodingerOp`](../NamedData.lean/20-Space.boxProd_schrodingerOp.md#frag-5c3935ac) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`schrodingerOp_union`](../NamedData.lean/21-schrodingerOp_union.md#frag-23658e76) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`omega_schrodingerOp`](../NamedData.lean/23-omega_schrodingerOp.md#frag-a2ec0192) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`schrodingerAct_apply`](09-schrodingerAct_apply.md#frag-69e012ee)
+- [`schrodingerCombination`](10-schrodingerCombination-and-1-more.md#frag-40efe9e7)
+- [`schrodingerAct_schrodingerAct`](20-schrodingerAct_schrodingerAct.md#frag-403703ed)
+- [`semichar_smul_schrodingerAct`](21-semichar_smul_schrodingerAct.md#frag-a9049e9b)
+- [`schrodingerAct_boxIndicator`](22-schrodingerAct_boxIndicator.md#frag-58c2ed2e)
 - [`schrodingerAct_idem`](23-schrodingerAct_idem.md#frag-fde5188d)
+- [`schrodingerAct_star_idem_smul`](24-schrodingerAct_star_idem_smul.md#frag-a778923e)
+- [`instance (y : n → 𝔸f E) : IsSchwartzBruhat S (schrodingerAc…`](25-instance-y-n-Af-E-IsSchwartzBruhat-S-schrodingerAc.md#frag-03a7ac8e)
+- [`_root_.New.Space.mem_range_schrodingerCombination`](26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-325198f3)
+- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](../ZeroTerm.lean/21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-1255ab3a) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`DescentsVanish.of_schrodingerOp`](../../Periods/DescentVanishing.lean/04-DescentsVanish.of_schrodingerOp.md#frag-f4f7ecea) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`sum_translate_eq_gluedDatum`](../../../../New/UpperBound/Objects/Columns.lean/25-sum_translate_eq_gluedDatum.md#frag-14c7fffb) · `src/New/UpperBound/Objects/Columns.lean`
+- [`doubleLiftGluing_eq_sum_schrodingerOpAt`](../../../../New/UpperBound/Objects/Columns.lean/26-doubleLiftGluing_eq_sum_schrodingerOpAt.md#frag-be15aa99) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
 <a id="frag-99e42f7f"></a>

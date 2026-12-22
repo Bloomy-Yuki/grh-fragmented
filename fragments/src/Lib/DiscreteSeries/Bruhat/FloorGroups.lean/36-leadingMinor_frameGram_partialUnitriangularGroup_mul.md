@@ -44,8 +44,8 @@ content_hash: 10dab2e46a98
 - [`leadingMinor_submatrix_mul_of_mem_partialUnitriangularGroup`](35-leadingMinor_submatrix_mul_of_mem_partialUnitriangularGroup.md#frag-96a949a5)
 
 **Used by:**
-- [`leadingMinor_mem_ofSize`](../../../../New/Spanning/Frames/TwoGauges.lean/02-leadingMinor_mem_ofSize.md#frag-91b3baf0) · `src/New/Spanning/Frames/TwoGauges.lean`
 - [`_root_.New.Filling.leadingMinor_frameGram_besselU_mul`](37-_root_.New.Filling.leadingMinor_frameGram_besselU_mul.md#frag-e0c8a09c)
+- [`leadingMinor_mem_ofSize`](../../../../New/Spanning/Frames/TwoGauges.lean/02-leadingMinor_mem_ofSize.md#frag-91b3baf0) · `src/New/Spanning/Frames/TwoGauges.lean`
 <!-- /frag:links -->
 
 <a id="frag-d4eeb3ba"></a>

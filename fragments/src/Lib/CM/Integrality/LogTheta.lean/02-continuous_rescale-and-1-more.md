@@ -41,8 +41,8 @@ content_hash: 94b82af926b3
 - [`continuous_subst`](../../FormalGroup/IntegralParameter.lean/07-continuous_subst.md#frag-1e59f45e) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 
 **Used by:**
-- [`expSubst_sub_rescale_mem`](19-expSubst_sub_rescale_mem.md#frag-889a8a86)
 - [`rescale_translatedY_mem_of_mem_normPairClosure`](18-rescale_translatedY_mem_of_mem_normPairClosure.md#frag-a3d943e7)
+- [`expSubst_sub_rescale_mem`](19-expSubst_sub_rescale_mem.md#frag-889a8a86)
 <!-- /frag:links -->
 
 <a id="frag-41634c06"></a>

@@ -35,16 +35,15 @@ content_hash: fa6207763882
 <!-- frag:links -->
 **Source:** [`src/Lib/General/Analysis/PackingAndSobolev.lean` L2–38](../../../../../../src/Lib/General/Analysis/PackingAndSobolev.lean#L2-L38) · **File overview:** [PackingAndSobolev.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Measure/IntegralOperators.lean`](../../Measure/IntegralOperators.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-ca8d144e"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=16f39e5aceff noted=16f39e5aceff -->
@@ -55,10 +54,7 @@ import Lib.General.Measure.IntegralOperators
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-ba29563a"></a>

@@ -52,9 +52,9 @@ content_hash: 48ca9b1d0cf3
 - [`Gf.atPlace_componentOn`](../ComponentsAndBlockSums.lean/12-Gf.atPlace_componentOn-and-2-more.md#frag-c088d0e9) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
+- [`exists_mul_mem_integralAbove`](../../AutomorphicForms/PAdicGauge.lean/03-exists_mul_mem_integralAbove.md#frag-6c3ed286) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`New.Exchange.IsAutFunction.apply_eq_apply_one`](../../../SiegelWeil/Formula/StrongApproximation.lean/04-New.Exchange.IsAutFunction.apply_eq_apply_one.md#frag-0bee8a02) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
 - [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_eq_zero`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/11-New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_.md#frag-35004703) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`exists_mul_mem_integralAbove`](../../AutomorphicForms/PAdicGauge.lean/03-exists_mul_mem_integralAbove.md#frag-6c3ed286) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 <!-- /frag:links -->
 
 <a id="frag-c2c5950e"></a>

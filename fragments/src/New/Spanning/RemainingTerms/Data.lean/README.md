@@ -18,7 +18,7 @@
 | 6 | [`isIntMatrix_conjTranspose_mul_of_classCoordX₀`](06-isIntMatrix_conjTranspose_mul_of_classCoordX0.md) | lemma | 142–159 | — | — | ⬜ | *not described yet* |
 | 7 | [`one_le_latticeDisc`](07-one_le_latticeDisc.md) | lemma | 162–173 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [BorderedDeterminant.lean](../BorderedDeterminant.lean/README.md) · [Discriminants.lean](../Discriminants.lean/README.md) · [OrbitSize.lean](../OrbitSize.lean/README.md)
+**Uses files:** [`src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`](../BorderedDeterminant.lean/README.md) · [`src/New/Spanning/RemainingTerms/Discriminants.lean`](../Discriminants.lean/README.md) · [`src/New/Spanning/RemainingTerms/OrbitSize.lean`](../OrbitSize.lean/README.md)
 
-**Used by files:** [FrameParts.lean](../FrameParts.lean/README.md) · [LinkVectors.lean](../LinkVectors.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/FrameParts.lean`](../FrameParts.lean/README.md) · [`src/New/Spanning/RemainingTerms/LinkVectors.lean`](../LinkVectors.lean/README.md)
 <!-- /frag:index -->

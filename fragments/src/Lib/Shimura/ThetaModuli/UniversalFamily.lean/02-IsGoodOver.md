@@ -41,19 +41,19 @@ content_hash: 69c7be527404
 - [`IsGoodAt`](../PELThetaTori.lean/08-IsGoodAt.md#frag-5b7f7773) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
 **Used by:**
-- [`exists_finite_isDenseFamily`](22-exists_finite_isDenseFamily.md#frag-2c4acfcc)
-- [`exists_arc_isGoodAt`](15-exists_arc_isGoodAt.md#frag-523f9933)
 - [`isUnit_star_sub_and_card_of_isGoodOver`](03-isUnit_star_sub_and_card_of_isGoodOver.md#frag-6471b7fb)
-- [`point_eq_of_isLevelIso`](20-point_eq_of_isLevelIso.md#frag-93868f8b)
-- [`nonempty_universalFamily`](24-nonempty_universalFamily.md#frag-a40026e2)
+- [`exists_arc_isGoodAt`](15-exists_arc_isGoodAt.md#frag-523f9933)
 - [`exists_hasThetaFibres`](17-exists_hasThetaFibres.md#frag-e3ac118a)
+- [`point_eq_of_isLevelIso`](20-point_eq_of_isLevelIso.md#frag-93868f8b)
+- [`exists_finite_isDenseFamily`](22-exists_finite_isDenseFamily.md#frag-2c4acfcc)
+- [`nonempty_universalFamily`](24-nonempty_universalFamily.md#frag-a40026e2)
 <!-- /frag:links -->
 
 <a id="frag-c454b926"></a>
 ## 1 · `IsGoodOver` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=396923f80791 noted=396923f80791 -->

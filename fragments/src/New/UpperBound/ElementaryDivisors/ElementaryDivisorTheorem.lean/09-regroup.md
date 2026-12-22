@@ -46,7 +46,7 @@ content_hash: f9023a92d742
 ## 1 · `regroup` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d3b094350b3c noted=d3b094350b3c -->

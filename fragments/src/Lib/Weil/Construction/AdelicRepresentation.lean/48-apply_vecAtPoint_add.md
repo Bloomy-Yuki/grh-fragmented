@@ -43,18 +43,18 @@ content_hash: 82fc6d1acf96
 - [`rho_apply`](46-apply_eq_rawTheta-and-6-more.md#frag-1806e3a2)
 
 **Used by:**
+- [`entireTheta_translate_finiteImage`](../ThetaJets.lean/12-entireTheta_translate_finiteImage.md#frag-ea4c022e) · `src/Lib/Weil/Construction/ThetaJets.lean`
+- [`apply_vecAtPoint`](../../DualPair/ShortIsotropicVectors.lean/06-apply_vecAtPoint.md#frag-cee6d0a3) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 - [`eq_zero_of_apply_realVec_eq_zero`](../../MixedModel/RealTheta.lean/06-eq_zero_of_apply_realVec_eq_zero.md#frag-28328831) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`exists_zeroTerm`](../../MixedModel/ZeroTerm.lean/03-exists_zeroTerm.md#frag-870fa522) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`norm_dataInner_self_le`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/22-norm_dataInner_self_le.md#frag-cb2a1f22) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`apply_vecAtPoint`](../../DualPair/ShortIsotropicVectors.lean/06-apply_vecAtPoint.md#frag-cee6d0a3) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
-- [`entireTheta_translate_finiteImage`](../ThetaJets.lean/12-entireTheta_translate_finiteImage.md#frag-ea4c022e) · `src/Lib/Weil/Construction/ThetaJets.lean`
 <!-- /frag:links -->
 
 <a id="frag-c5e5bfbd"></a>
 ## 1 · `apply_vecAtPoint_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=008385017814 noted=008385017814 -->

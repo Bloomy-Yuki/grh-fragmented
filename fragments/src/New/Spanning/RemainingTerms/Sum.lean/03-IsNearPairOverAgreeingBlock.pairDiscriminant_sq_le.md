@@ -55,7 +55,7 @@ content_hash: 3c2bdabcdcc3
 ## 1 · `IsNearPairOverAgreeingBlock.pairDiscriminant_sq_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c9f9c1cb9b9f noted=c9f9c1cb9b9f -->

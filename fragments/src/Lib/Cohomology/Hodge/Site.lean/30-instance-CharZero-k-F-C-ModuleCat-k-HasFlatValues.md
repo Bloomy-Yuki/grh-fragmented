@@ -46,7 +46,7 @@ content_hash: 6d6889d92623
 ## 1 · `instance [CharZero k] (F : C ⥤ ModuleCat k) : HasFlatValues…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=72b8d2367f5f noted=72b8d2367f5f -->

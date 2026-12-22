@@ -42,10 +42,10 @@ content_hash: a7e4b5457e33
 - [`adeleMap_apply`](../../Adeles/Basic.lean/27-adeleMap_apply-and-2-more.md#frag-987c1407) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`DividedLattice.exists_reducedInverse_eq`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/19-DividedLattice.exists_reducedInverse_eq.md#frag-0144ab0c) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`Gf.atPlace_star`](../ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-0ee17f47) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
-- [`finMultiplier_eq_of_supportedOn`](../../../Weil/Construction/FiniteMultiplier.lean/56-finMultiplier_eq_of_supportedOn.md#frag-493d91a5) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`evalAt_star_singleGL`](14-evalAt_star_singleGL.md#frag-89812487)
+- [`finMultiplier_eq_of_supportedOn`](../../../Weil/Construction/FiniteMultiplier.lean/56-finMultiplier_eq_of_supportedOn.md#frag-493d91a5) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`DividedLattice.exists_reducedInverse_eq`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/19-DividedLattice.exists_reducedInverse_eq.md#frag-0144ab0c) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-c0c56d6d"></a>

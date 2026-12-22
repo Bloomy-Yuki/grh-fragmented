@@ -48,7 +48,7 @@ content_hash: ab7531412b00
 ## 1 · `card_nsmul_mem_of_mem_dualLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c8579909de57 noted=c8579909de57 -->

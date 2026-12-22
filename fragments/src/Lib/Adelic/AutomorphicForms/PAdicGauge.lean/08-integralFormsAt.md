@@ -43,22 +43,22 @@ content_hash: 920144fa24d7
 
 **Used by:**
 - [`integralForms`](42-integralForms.md#frag-0f8b24eb)
-- [`IsShort.sub_translate`](../../../../New/UpperBound/Size/ShortColumns.lean/06-IsShort.sub_translate.md#frag-15ce6e13) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`colengthDvd_integralFormsAt_diagPointN`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/09-colengthDvd_integralFormsAt_diagPointN.md#frag-560624ff) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`upIntegralForms`](../../../../New/UpperBound/Divisibility/SetupAtLevel.lean/14-upIntegralForms.md#frag-58606ed6) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`integralSourceForms`](../../../../New/UpperBound/Divisibility/MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-79dcc2fb) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
-- [`exists_colengthDvd_upIntegralForms_pow`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/12-exists_colengthDvd_upIntegralForms_pow.md#frag-80070469) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
 - [`integralFormsAt_one_le`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/07-integralFormsAt_one_le.md#frag-932713fc) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`exists_colengthDvd_gaugeLe_compositeLift`](../../../../New/UpperBound/Divisibility/LocalDivisibility.lean/14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-a7e06bf3) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
-- [`colengthDvd_comap_upOperator_pow`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/11-colengthDvd_comap_upOperator_pow.md#frag-ce7bec0f) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
+- [`colengthDvd_integralFormsAt_diagPointN`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/09-colengthDvd_integralFormsAt_diagPointN.md#frag-560624ff) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
 - [`upOperator_mem_integralFormsAt`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/10-upOperator_mem_integralFormsAt.md#frag-ee886458) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
+- [`colengthDvd_comap_upOperator_pow`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/11-colengthDvd_comap_upOperator_pow.md#frag-ce7bec0f) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
+- [`exists_colengthDvd_upIntegralForms_pow`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/12-exists_colengthDvd_upIntegralForms_pow.md#frag-80070469) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
+- [`exists_colengthDvd_gaugeLe_compositeLift`](../../../../New/UpperBound/Divisibility/LocalDivisibility.lean/14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-a7e06bf3) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`integralSourceForms`](../../../../New/UpperBound/Divisibility/MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-79dcc2fb) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`upIntegralForms`](../../../../New/UpperBound/Divisibility/SetupAtLevel.lean/14-upIntegralForms.md#frag-58606ed6) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`IsShort.sub_translate`](../../../../New/UpperBound/Size/ShortColumns.lean/06-IsShort.sub_translate.md#frag-15ce6e13) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-d355b77f"></a>
 ## 1 · `integralFormsAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=37066f64e6fe noted=37066f64e6fe -->

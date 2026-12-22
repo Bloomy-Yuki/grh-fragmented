@@ -40,7 +40,7 @@
 | 28 | [`exists_taylorVia_eq_theta_pow_mul_of_mem_span`](28-exists_taylorVia_eq_theta_pow_mul_of_mem_span.md) | lemma | 540–570 | — | — | ⬜ | *not described yet* |
 | 29 | [`exists_taylorVia_eq_theta_pow_mul`](29-exists_taylorVia_eq_theta_pow_mul.md) | lemma | 573–588 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [IntegralParameter.lean](../../FormalGroup/IntegralParameter.lean/README.md)
+**Uses files:** [`src/Lib/CM/FormalGroup/IntegralParameter.lean`](../../FormalGroup/IntegralParameter.lean/README.md)
 
-**Used by files:** [IsogenyIntegrality.lean](../IsogenyIntegrality.lean/README.md)
+**Used by files:** [`src/Lib/CM/Integrality/IsogenyIntegrality.lean`](../IsogenyIntegrality.lean/README.md)
 <!-- /frag:index -->

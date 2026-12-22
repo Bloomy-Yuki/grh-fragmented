@@ -38,15 +38,16 @@ content_hash: 7910fc001c94
 **Depends on:**
 - [`CMType`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`](../HeckeEigenforms.lean/README.md)
+- [`src/Lib/General/LinearAlgebra/MatrixNormBounds.lean`](../../../General/LinearAlgebra/MatrixNormBounds.lean/README.md)
+- [`src/Lib/PadicComparison/Descent/TestCategory.lean`](../../../PadicComparison/Descent/TestCategory.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-76e90884"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e132b1736c98 noted=e132b1736c98 -->
@@ -59,10 +60,7 @@ import Lib.PadicComparison.Descent.TestCategory
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-a6efef22"></a>

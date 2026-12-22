@@ -47,7 +47,7 @@ content_hash: b3ba3bcb1a72
 ## 1 · `besselLength_nonneg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2639d0c012de noted=2639d0c012de -->

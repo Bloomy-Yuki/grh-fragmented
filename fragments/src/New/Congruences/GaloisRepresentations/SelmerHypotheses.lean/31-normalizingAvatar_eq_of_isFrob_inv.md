@@ -59,10 +59,10 @@ content_hash: 429a055e7e72
 - [`avatar_localArtin`](../../../../Lib/PadicHodge/Characters.lean/05-avatar_localArtin.md#frag-306c4849) · `src/Lib/PadicHodge/Characters.lean`
 
 **Used by:**
-- [`eventually_trace_frob_eq_of_hasLiftHeckePolynomial`](../RowsFromEigensystems.lean/12-eventually_trace_frob_eq_of_hasLiftHeckePolynomial.md#frag-89f184a7) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`normalizingAvatar_tameGenerator`](../../FirstOrder/DenominatorBound.lean/15-exists_dvd_prime_pow_succ-and-1-more.md#frag-8e17c0e8) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`normalizingAvatar_eq_of_isFrob`](../../FirstOrder/HeckeStrings.lean/11-normalizingAvatar_eq_of_isFrob.md#frag-a6e9034b) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 - [`normalisedRep_quadratic_on_inertia`](../RowsAndColumnsFromLabels.lean/22-normalisedRep_quadratic_on_inertia.md#frag-c0e688a4) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`eventually_trace_frob_eq_of_hasLiftHeckePolynomial`](../RowsFromEigensystems.lean/12-eventually_trace_frob_eq_of_hasLiftHeckePolynomial.md#frag-89f184a7) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-e8a913e2"></a>

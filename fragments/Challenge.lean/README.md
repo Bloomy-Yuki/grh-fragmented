@@ -13,5 +13,5 @@
 | 1 | [Imports](01-imports.md) | imports | 2–2 | — | — | ⬜ | *not described yet* |
 | 2 | [Short theorems: `riemannHypothesis`, `riemannZeta_eq_zero_re`, `LFunction_ne_zero_of_half_lt_re`, `LFunction_eq_zero_re`, `LFunction_eq_zero_re_of_isPrimitive`](02-riemannHypothesis-and-4-more.md) | theorems | 5–26 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Statements.lean](../src/Statements.lean/README.md)
+**Uses files:** [`src/Statements.lean`](../src/Statements.lean/README.md)
 <!-- /frag:index -->

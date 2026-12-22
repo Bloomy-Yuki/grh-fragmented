@@ -46,8 +46,8 @@ content_hash: f371133b22eb
 - [`map_zeta_eq_zpow_cmSign`](08-map_zeta_eq_zpow_cmSign.md#frag-de0add8e)
 
 **Used by:**
-- [`cmSign_eq_of_mem_bPlaces`](11-cmSign_eq_of_mem_bPlaces.md#frag-a8f643f3)
 - [`notMem_bPlaces_of_short_arc`](10-notMem_bPlaces_of_short_arc.md#frag-eea92b5b)
+- [`cmSign_eq_of_mem_bPlaces`](11-cmSign_eq_of_mem_bPlaces.md#frag-a8f643f3)
 <!-- /frag:links -->
 
 <a id="frag-bef59141"></a>

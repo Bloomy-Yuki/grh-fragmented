@@ -39,17 +39,17 @@ content_hash: 3e93096346b2
 - [`CMType`, `𝔸f`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`New.integral_gaussian_mul_stdAddChar`](16-New.integral_gaussian_mul_stdAddChar.md#frag-3e7add9b)
-- [`New.classSum_eq_mul_normDensity`](18-New.classSum_eq_mul_normDensity.md#frag-494ffd36)
+- [`New.exists_isAddFundamentalDomain_realAdele`](08-New.exists_isAddFundamentalDomain_realAdele.md#frag-bc4d2569)
 - [`New.SiegelWeil.siegel_weil_fourierCoeff`](11-New.SiegelWeil.siegel_weil_fourierCoeff.md#frag-9fe9f893)
-- [`New.exists_isAddFundamentalDomain_realAdele`](08-New.exists_isAddFundamentalDomain_realAdele.md#frag-b9c5cd1e)
+- [`New.integral_gaussian_mul_stdAddChar`](16-New.integral_gaussian_mul_stdAddChar.md#frag-b81ba357)
+- [`New.classSum_eq_mul_normDensity`](18-New.classSum_eq_mul_normDensity.md#frag-494ffd36)
 <!-- /frag:links -->
 
 <a id="frag-eb42956f"></a>
 ## 1 · `New.realAdele` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=73963a7c41f5 noted=73963a7c41f5 -->

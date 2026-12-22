@@ -41,38 +41,38 @@ content_hash: 3c22a975eb0a
 - [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`integral_typeKernel_smul_piTensor`](../../../Weil/Lift.lean/18-integral_typeKernel_smul_piTensor.md#frag-0488c790) · `src/Lib/Weil/Lift.lean`
-- [`FitsParams.exists_isJointHarmonic`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/51-FitsParams.exists_isJointHarmonic.md#frag-0e8e2965) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`ParamsCorrespond.prod_eq_smul_jointHarmonic`](../../../Weil/Lift.lean/12-ParamsCorrespond.prod_eq_smul_jointHarmonic.md#frag-12076125) · `src/Lib/Weil/Lift.lean`
-- [`IsJointHarmonic.exists_eq_smul_of_row_weight`](../FockJointHarmonics.lean/28-IsJointHarmonic.exists_eq_smul_of_row_weight.md#frag-1b8d2f76) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
-- [`FitsParams.lowestKType_eq_staircaseWeight`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/49-FitsParams.lowestKType_eq_staircaseWeight.md#frag-1cd222d2) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`New.IsJointHarmonic.howe_argument`](../LocalCorrespondence.lean/19-New.IsJointHarmonic.howe_argument.md#frag-1d2d8432) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`isEdge_of_isJointHarmonic`](../../../Weil/Lift.lean/24-isEdge_of_isJointHarmonic.md#frag-220057c9) · `src/Lib/Weil/Lift.lean`
-- [`integratedRep_oscRows_eq_zero`](../LocalCorrespondence.lean/25-integratedRep_oscRows_eq_zero.md#frag-343e6b2a) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`lift_piTensor_integratedRep`](../../../Weil/Lift.lean/20-lift_piTensor_integratedRep.md#frag-3ba51528) · `src/Lib/Weil/Lift.lean`
-- [`isJointHarmonic_jointHarmonicAt`](../../../Weil/Lift.lean/11-ParamsCorrespond.isMatch-and-3-more.md#frag-472633a9) · `src/Lib/Weil/Lift.lean`
-- [`IsJointHarmonic.exists_eq_smul_of_column_weight`](../FockJointHarmonics.lean/29-IsJointHarmonic.exists_eq_smul_of_column_weight.md#frag-4c2610c8) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
-- [`re_inner_integratedRep_pos`](../LocalCorrespondence.lean/23-re_inner_integratedRep_pos.md#frag-69806621) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`IsMatch.exists_isJointHarmonic`](../LocalCorrespondence.lean/14-IsMatch.exists_isJointHarmonic.md#frag-75d8ec8e) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`map_integratedRep_dsKernel`](../LocalCorrespondence.lean/21-map_integratedRep_dsKernel.md#frag-75df46ee) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`FitsParams.isJointHarmonic_productOfMinors`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/50-FitsParams.isJointHarmonic_productOfMinors.md#frag-791f3a1d) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`jointHarmonicAt`](../../../Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-86b450c0) · `src/Lib/Weil/Lift.lean`
-- [`isPairEdge_of_isJointHarmonic`](../../../Weil/Seesaw.lean/08-isPairEdge_of_isJointHarmonic.md#frag-9e637287) · `src/Lib/Weil/Seesaw.lean`
-- [`integratedRep_integratedRep_eq_self`](../LocalCorrespondence.lean/24-integratedRep_integratedRep_eq_self.md#frag-9eb8b081) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`isDerivedAction_integratedRep`](../LocalCorrespondence.lean/22-isDerivedAction_integratedRep.md#frag-a10ea7ca) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`isCuspKernel_typeKernel_neg_of_isJointHarmonic`](../../../Weil/Lift.lean/19-isCuspKernel_typeKernel_neg_of_isJointHarmonic.md#frag-a2478a77) · `src/Lib/Weil/Lift.lean`
-- [`integral_fockInner_mul_typeKernel_ne_zero`](../../../Weil/Lift.lean/22-integral_fockInner_mul_typeKernel_ne_zero.md#frag-a6cde36c) · `src/Lib/Weil/Lift.lean`
-- [`integral_mul_lift_eq_lift_piTensor`](../../../Weil/Lift.lean/21-integral_mul_lift_eq_lift_piTensor.md#frag-c851d9cc) · `src/Lib/Weil/Lift.lean`
 - [`IsJointHarmonic.swap`](30-IsJointHarmonic.swap.md#frag-e8bb1ec6)
+- [`IsJointHarmonic.exists_eq_smul_of_row_weight`](../FockJointHarmonics.lean/28-IsJointHarmonic.exists_eq_smul_of_row_weight.md#frag-1b8d2f76) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
+- [`IsJointHarmonic.exists_eq_smul_of_column_weight`](../FockJointHarmonics.lean/29-IsJointHarmonic.exists_eq_smul_of_column_weight.md#frag-4c2610c8) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
+- [`IsMatch.exists_isJointHarmonic`](../LocalCorrespondence.lean/14-IsMatch.exists_isJointHarmonic.md#frag-75d8ec8e) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`New.IsJointHarmonic.howe_argument`](../LocalCorrespondence.lean/19-New.IsJointHarmonic.howe_argument.md#frag-1d2d8432) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`map_integratedRep_dsKernel`](../LocalCorrespondence.lean/21-map_integratedRep_dsKernel.md#frag-75df46ee) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`isDerivedAction_integratedRep`](../LocalCorrespondence.lean/22-isDerivedAction_integratedRep.md#frag-a10ea7ca) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`re_inner_integratedRep_pos`](../LocalCorrespondence.lean/23-re_inner_integratedRep_pos.md#frag-69806621) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`integratedRep_integratedRep_eq_self`](../LocalCorrespondence.lean/24-integratedRep_integratedRep_eq_self.md#frag-9eb8b081) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`integratedRep_oscRows_eq_zero`](../LocalCorrespondence.lean/25-integratedRep_oscRows_eq_zero.md#frag-343e6b2a) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`exists_bump_integratedRep_eq`](../LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-ed69ba6b) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`jointHarmonicAt`](../../../Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-86b450c0) · `src/Lib/Weil/Lift.lean`
+- [`isJointHarmonic_jointHarmonicAt`](../../../Weil/Lift.lean/11-ParamsCorrespond.isMatch-and-3-more.md#frag-472633a9) · `src/Lib/Weil/Lift.lean`
+- [`ParamsCorrespond.prod_eq_smul_jointHarmonic`](../../../Weil/Lift.lean/12-ParamsCorrespond.prod_eq_smul_jointHarmonic.md#frag-12076125) · `src/Lib/Weil/Lift.lean`
+- [`integral_typeKernel_smul_piTensor`](../../../Weil/Lift.lean/18-integral_typeKernel_smul_piTensor.md#frag-0488c790) · `src/Lib/Weil/Lift.lean`
+- [`isCuspKernel_typeKernel_neg_of_isJointHarmonic`](../../../Weil/Lift.lean/19-isCuspKernel_typeKernel_neg_of_isJointHarmonic.md#frag-a2478a77) · `src/Lib/Weil/Lift.lean`
+- [`lift_piTensor_integratedRep`](../../../Weil/Lift.lean/20-lift_piTensor_integratedRep.md#frag-3ba51528) · `src/Lib/Weil/Lift.lean`
+- [`integral_mul_lift_eq_lift_piTensor`](../../../Weil/Lift.lean/21-integral_mul_lift_eq_lift_piTensor.md#frag-c851d9cc) · `src/Lib/Weil/Lift.lean`
+- [`integral_fockInner_mul_typeKernel_ne_zero`](../../../Weil/Lift.lean/22-integral_fockInner_mul_typeKernel_ne_zero.md#frag-a6cde36c) · `src/Lib/Weil/Lift.lean`
 - [`isHalfEdge_of_oscillatorPair`](../../../Weil/Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-f94b9e1b) · `src/Lib/Weil/Lift.lean`
+- [`isEdge_of_isJointHarmonic`](../../../Weil/Lift.lean/24-isEdge_of_isJointHarmonic.md#frag-220057c9) · `src/Lib/Weil/Lift.lean`
+- [`isPairEdge_of_isJointHarmonic`](../../../Weil/Seesaw.lean/08-isPairEdge_of_isJointHarmonic.md#frag-9e637287) · `src/Lib/Weil/Seesaw.lean`
+- [`FitsParams.lowestKType_eq_staircaseWeight`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/49-FitsParams.lowestKType_eq_staircaseWeight.md#frag-1cd222d2) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`FitsParams.isJointHarmonic_productOfMinors`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/50-FitsParams.isJointHarmonic_productOfMinors.md#frag-791f3a1d) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`FitsParams.exists_isJointHarmonic`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/51-FitsParams.exists_isJointHarmonic.md#frag-0e8e2965) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-cf6dfc8c"></a>
 ## 1 · `IsJointHarmonic` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8ad2f483502b noted=8ad2f483502b -->

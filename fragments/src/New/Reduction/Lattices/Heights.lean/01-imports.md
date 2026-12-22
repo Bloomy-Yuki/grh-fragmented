@@ -35,9 +35,8 @@ Introduces a height for families of complex numbers $y_\iota$, one for each pair
 <!-- frag:links -->
 **Source:** [`src/New/Reduction/Lattices/Heights.lean` L2–29](../../../../../../src/New/Reduction/Lattices/Heights.lean#L2-L29) · **File overview:** [Heights.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/NumberTheory/PadicLimitsValuation.lean`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-b97d3fb1"></a>

@@ -46,15 +46,15 @@ content_hash: fc37a20a8ba0
 - [`splitCoeff_triangular_mul_mul_triangular`](29-splitCoeff_triangular_mul_mul_triangular.md#frag-8741896a)
 
 **Used by:**
-- [`flenstedJensen_reducedExp`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/10-flenstedJensen_reducedExp.md#frag-54d8c354) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
 - [`eventually_flenstedJensen_eq_holMinors_of_mem_blockDiagAlg`](../../Holomorphic/ModelFunction.lean/23-eventually_flenstedJensen_eq_holMinors_of_mem_blockDiagAlg.md#frag-f1bcafe5) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
+- [`flenstedJensen_reducedExp`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/10-flenstedJensen_reducedExp.md#frag-54d8c354) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
 <!-- /frag:links -->
 
 <a id="frag-9ce3f76e"></a>
 ## 1 · `flenstedJensen_triangular_mul_mul_triangular` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9eedbd5d0a32 noted=9eedbd5d0a32 -->

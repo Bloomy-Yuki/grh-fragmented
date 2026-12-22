@@ -39,24 +39,24 @@ content_hash: 6fad76cb9fce
 
 **Used by:**
 - [`isParahoricCompatible_galRep`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/16-isParahoricCompatible_galRep.md#frag-13f1df8c) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`exists_sorted_isIwahoriEigen_of_diagGL_smul`](../SortedExponents.lean/19-exists_sorted_isIwahoriEigen_of_diagGL_smul.md#frag-1df567ba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`self_mem_cyclicSpan`, `apply_mem_cyclicSpan`](29-self_mem_cyclicSpan-and-1-more.md#frag-1eae14cb)
-- [`IsEigenform.of_mem_cyclicSpan`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/07-IsEigenform.of_mem_cyclicSpan.md#frag-41cd3571) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
-- [`IsIwahoriEigen.exists_isExponent`](../SortedExponents.lean/18-IsIwahoriEigen.exists_isExponent.md#frag-4af2ad51) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`IsExponent.eventually_apply_diagGL_pow_eq_zero`](../SortedExponents.lean/16-IsExponent.eventually_apply_diagGL_pow_eq_zero.md#frag-5b03ce40) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`New.GaloisRep.exists_central_eigenform`](../../../GaloisRep/Main/SeedRepresentation.lean/05-New.GaloisRep.exists_central_eigenform.md#frag-7cc0c743) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`New.exists_sorted_of_detChar`](../SortedExponents.lean/29-New.exists_sorted_of_detChar.md#frag-a276d939) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`New.exists_reindexGL_apply_eq_smul_of_finsum_ne_zero`](../SortedExponents.lean/22-New.exists_reindexGL_apply_eq_smul_of_finsum_ne_zero.md#frag-a8181127) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`compactMean_mem_cyclicSpan`](30-compactMean_mem_cyclicSpan.md#frag-ceea8090)
 - [`New.GaloisRep.Attached.isLabelledAt_one`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/11-New.GaloisRep.Attached.isLabelledAt_one.md#frag-db0bc15d) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 - [`instance : Module.Finite ℂ ((cyclicSpan (localFormRep V κ h…`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/04-instance-Module.Finite-C-cyclicSpan-localFormRep-V-h.md#frag-ff5865e3) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`IsEigenform.of_mem_cyclicSpan`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/07-IsEigenform.of_mem_cyclicSpan.md#frag-41cd3571) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`New.GaloisRep.exists_central_eigenform`](../../../GaloisRep/Main/SeedRepresentation.lean/05-New.GaloisRep.exists_central_eigenform.md#frag-7cc0c743) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`self_mem_cyclicSpan`, `apply_mem_cyclicSpan`](29-self_mem_cyclicSpan-and-1-more.md#frag-1eae14cb)
+- [`compactMean_mem_cyclicSpan`](30-compactMean_mem_cyclicSpan.md#frag-ceea8090)
+- [`IsExponent.eventually_apply_diagGL_pow_eq_zero`](../SortedExponents.lean/16-IsExponent.eventually_apply_diagGL_pow_eq_zero.md#frag-5b03ce40) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`IsIwahoriEigen.exists_isExponent`](../SortedExponents.lean/18-IsIwahoriEigen.exists_isExponent.md#frag-fdec9961) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`exists_sorted_isIwahoriEigen_of_diagGL_smul`](../SortedExponents.lean/19-exists_sorted_isIwahoriEigen_of_diagGL_smul.md#frag-b8814e6d) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`New.exists_reindexGL_apply_eq_smul_of_finsum_ne_zero`](../SortedExponents.lean/22-New.exists_reindexGL_apply_eq_smul_of_finsum_ne_zero.md#frag-a8181127) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`New.exists_sorted_of_detChar`](../SortedExponents.lean/29-New.exists_sorted_of_detChar.md#frag-a276d939) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 <!-- /frag:links -->
 
 <a id="frag-4b81bee6"></a>
 ## 1 · `cyclicSpan` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=023e1d978b8d noted=023e1d978b8d -->

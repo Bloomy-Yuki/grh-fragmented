@@ -46,7 +46,7 @@ content_hash: 0dd9230ade50
 ## 1 · `New.Variety.injective_of_subalgebra_of_charZero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db16f5dc1788 noted=db16f5dc1788 -->

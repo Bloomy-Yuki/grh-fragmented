@@ -35,16 +35,17 @@ content_hash: 6fc6f48a757d
 <!-- frag:links -->
 **Source:** [`src/Lib/ClassField/Local/ArtinMap.lean` L2–70](../../../../../../src/Lib/ClassField/Local/ArtinMap.lean#L2-L70) · **File overview:** [ArtinMap.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Adeles/IdeleModulus.lean`](../../../Adelic/Adeles/IdeleModulus.lean/README.md)
+- [`src/Lib/ClassField/LocalDuality/DualityInequality.lean`](../../LocalDuality/DualityInequality.lean/README.md)
+- [`src/Lib/ClassField/Places/TameInertia.lean`](../../Places/TameInertia.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-ab39ef72"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8cc7499876a1 noted=8cc7499876a1 -->
@@ -57,10 +58,7 @@ import Lib.ClassField.Places.TameInertia
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-25af19c2"></a>

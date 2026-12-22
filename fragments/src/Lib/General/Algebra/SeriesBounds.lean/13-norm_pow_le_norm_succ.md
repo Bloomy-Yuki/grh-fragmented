@@ -46,7 +46,7 @@ content_hash: e2796b7f7e3c
 ## 1 · `norm_pow_le_norm_succ` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e9ca49a9572e noted=e9ca49a9572e -->

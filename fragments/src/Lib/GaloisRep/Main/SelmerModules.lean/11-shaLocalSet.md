@@ -41,23 +41,23 @@ content_hash: baf9cedf1ff0
 - [`cyclotomicChar`](../../../ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`add_conjGal_mem_evenClasses`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/02-add_conjGal_mem_evenClasses.md#frag-0646dc4b) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
-- [`shaOdd`](12-shaOdd.md#frag-32464a5f)
-- [`relLength_torsionBy_le_length_shaOdd`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/05-relLength_torsionBy_le_length_shaOdd.md#frag-50f0f291) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
-- [`evenClasses`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/02-evenClasses-and-2-more.md#frag-6ff95433) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
 - [`pow_sub_one_smul_apply_eq_zero_of_mem_decompGroup`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/09-pow_sub_one_smul_apply_eq_zero_of_mem_decompGroup.md#frag-78fe7ff8) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-949f0c32) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
-- [`component`](16-inertiaOff-and-3-more.md#frag-b1f8deee)
+- [`shaOdd`](12-shaOdd.md#frag-32464a5f)
 - [`mem_shaOdd`](13-mem_shaOdd.md#frag-c91ab9c3)
-- [`hasTriangleCost_tateTwist`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/06-hasTriangleCost_tateTwist.md#frag-d7897b14) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
+- [`component`](16-inertiaOff-and-3-more.md#frag-b1f8deee)
+- [`evenClasses`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/02-evenClasses-and-2-more.md#frag-6ff95433) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
+- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-949f0c32) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`add_conjGal_mem_evenClasses`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/02-add_conjGal_mem_evenClasses.md#frag-0646dc4b) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
 - [`apply_eq_zero_of_mem_obeying_crysRelations`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/04-apply_eq_zero_of_mem_obeying_crysRelations.md#frag-f9a4e1cd) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
+- [`relLength_torsionBy_le_length_shaOdd`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/05-relLength_torsionBy_le_length_shaOdd.md#frag-50f0f291) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
+- [`hasTriangleCost_tateTwist`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/06-hasTriangleCost_tateTwist.md#frag-d7897b14) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
 <!-- /frag:links -->
 
 <a id="frag-83e46158"></a>
 ## 1 · `shaLocalSet` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd5613de6624 noted=fd5613de6624 -->

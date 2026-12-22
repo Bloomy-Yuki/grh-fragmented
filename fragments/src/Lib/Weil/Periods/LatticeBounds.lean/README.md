@@ -21,7 +21,7 @@
 | 9 | [`HasLatticeBounds.latticeMinus_componentOn`](09-HasLatticeBounds.latticeMinus_componentOn.md) | lemma | 159–198 | — | — | ⬜ | *not described yet* |
 | 10 | [`exists_finite_representatives`](10-exists_finite_representatives.md) | lemma | 201–241 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PointLattice.lean](../PointLattice.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Periods/PointLattice.lean`](../PointLattice.lean/README.md)
 
-**Used by files:** [Cut.lean](../../../../New/UpperBound/Seesaw/Cut.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Seesaw/Cut.lean`](../../../../New/UpperBound/Seesaw/Cut.lean/README.md)
 <!-- /frag:index -->

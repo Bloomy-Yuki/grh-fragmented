@@ -42,17 +42,17 @@ content_hash: 83a1b71b51f3
 - [`partner`](../../../Derivatives/FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 
 **Used by:**
-- [`le_divisibilityBound`](22-le_divisibilityBound.md#frag-46b54f10)
-- [`localPrimeSum_add_le_mul_tsum_partnerTerm_add`](21-localPrimeSum_add_le_mul_tsum_partnerTerm_add.md#frag-46f26dd7)
-- [`sub_le_predictedDivisibility`](19-sub_le_predictedDivisibility.md#frag-8f6ab8ca)
 - [`summable_partnerTerm`](04-summable_partnerTerm.md#frag-bebf8cb8)
+- [`sub_le_predictedDivisibility`](19-sub_le_predictedDivisibility.md#frag-8f6ab8ca)
+- [`localPrimeSum_add_le_mul_tsum_partnerTerm_add`](21-localPrimeSum_add_le_mul_tsum_partnerTerm_add.md#frag-b46a55e1)
+- [`le_divisibilityBound`](22-le_divisibilityBound.md#frag-46b54f10)
 <!-- /frag:links -->
 
 <a id="frag-ff2dc145"></a>
 ## 1 · `partnerTerm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=251f175ad9e8 noted=251f175ad9e8 -->

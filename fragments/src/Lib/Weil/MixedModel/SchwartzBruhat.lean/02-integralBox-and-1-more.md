@@ -41,69 +41,69 @@ content_hash: 27531b690b2c
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](../ZeroTerm.lean/21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-1255ab3a) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`mem_integralBox`, `isOpen_integralBox`, `boxIndicator_apply`](05-boxIndicator_apply-and-2-more.md#frag-155480a7)
-- [`eq_sum_cosetIndicator`](15-eq_sum_cosetIndicator.md#frag-1d8a9985)
-- [`isSchwartzBruhat_boxIndicator`](12-isSchwartzBruhat_boxIndicator.md#frag-1ebe1078)
-- [`_root_.New.map_schrodingerAct_boxIndicator`](../../DualPair/GaloisLaw.lean/15-_root_.New.map_schrodingerAct_boxIndicator.md#frag-20f4078b) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
-- [`exists_eq_map_of_mem_integralBox`, `residueDatum_of_notMem`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/52-exists_eq_map_of_mem_integralBox-and-1-more.md#frag-2409c8bb) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`pairWeil_basicCosetRep_inv`](../../Unramified/HeckeTransfer.lean/14-pairWeil_basicCosetRep_inv.md#frag-251c9dfb) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`_root_.New.Gf.mulVec_mem_integralBox`](../../Construction/VacuumProjections.lean/09-_root_.New.Gf.mulVec_mem_integralBox.md#frag-25b1870b) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`projOn_finHeisenbergOp_vacElem`](../../Construction/VacuumProjections.lean/30-projOn_finHeisenbergOp_vacElem.md#frag-25bd2772) · `src/Lib/Weil/Construction/VacuumProjections.lean`
-- [`modDatum_factor`](../../DualPair/KernelLaws.lean/23-modDatum_factor.md#frag-2d14107b) · `src/Lib/Weil/DualPair/KernelLaws.lean`
-- [`_root_.New.Space.mem_range_schrodingerCombination`](26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-325198f3)
-- [`liftFn_single`](../../DualPair/Defs.lean/24-liftFn_single.md#frag-351cacfc) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`leftMul_mem_integralBox_iff`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/40-leftMul_mem_integralBox_iff.md#frag-41b7c0ec) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`eq_zero_of_poleColumn_mem_integralBox`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/04-eq_zero_of_poleColumn_mem_integralBox.md#frag-4e34883b) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
-- [`schrodingerAct_boxIndicator`](22-schrodingerAct_boxIndicator.md#frag-58c2ed2e)
-- [`namedVector_det_star_eq_vacElem`](../../../../New/Determinant/Exchange/LargeTriple.lean/18-namedVector_det_star_eq_vacElem.md#frag-5b578b1e) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`localInner_liftFn`](../../DualPair/Defs.lean/29-localInner_liftFn.md#frag-6e9dcfb5) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`integralBox_compl_inter`](11-integralBox_compl_inter-and-1-more.md#frag-73332461)
-- [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](../ZeroTerm.lean/20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-73f28e9e) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`projOn_val`](../../Construction/VacuumProjections.lean/33-projOn_val.md#frag-78ff0a76) · `src/Lib/Weil/Construction/VacuumProjections.lean`
-- [`mem_of_cosets`](17-mem_of_cosets.md#frag-7af44df7)
-- [`pairWeil_transposeGL_basicCosetRep`](../../Unramified/HeckeTransfer.lean/13-pairWeil_transposeGL_basicCosetRep.md#frag-7dd6300b) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`CoordChange.map_schrodingerOp`](../NamedData.lean/17-CoordChange.map_schrodingerOp.md#frag-7f6dd11d) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`exists_add_neighbourTranslation_mem_iff`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/37-exists_add_neighbourTranslation_mem_iff.md#frag-8595ccde) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`translatedBlockFn_leftMul`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/53-translatedBlockFn_leftMul.md#frag-8a74f4c3) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`factorialBox`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/27-factorialBox.md#frag-8df631f1) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`IsAdapted.omega_projOn_of_isMixedLaw`](../ZeroTerm.lean/18-IsAdapted.omega_projOn_of_isMixedLaw.md#frag-94265ff4) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`IsAdapted.finFrameVector_mem_integralBox`](../ZeroTerm.lean/16-IsAdapted.finFrameVector_mem_integralBox.md#frag-97ede009) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`sliceDatum`](../ZeroTerm.lean/11-finFrameVector-and-1-more.md#frag-a7d8da92) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`neighbourTranslation_mem_neighbourLattice`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/46-neighbourTranslation_mem_neighbourLattice.md#frag-a984cac4) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`matrixToVec_mem_integralBox_singleton`](../../Unramified/HeckeTransfer.lean/11-matrixToVec_mem_integralBox_singleton.md#frag-ace1b3ab) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`existsUnique_add_neighbourTranslation_mem`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/48-existsUnique_add_neighbourTranslation_mem.md#frag-afdf8781) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`mem_factorialBox`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/28-mem_factorialBox.md#frag-cbd5e87c) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`exists_leftMul_eq_of_translatedBlockFn_ne_zero`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/54-exists_leftMul_eq_of_translatedBlockFn_ne_zero.md#frag-d48a33dc) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`map_eq_zero_of_map_integrated_eq_zero`](../../Construction/VacuumProjections.lean/38-map_eq_zero_of_map_integrated_eq_zero.md#frag-d8fe71a6) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`liftFn_single`](../../DualPair/Defs.lean/24-liftFn_single.md#frag-351cacfc) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`localInner_liftFn`](../../DualPair/Defs.lean/29-localInner_liftFn.md#frag-6e9dcfb5) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`_root_.New.map_schrodingerAct_boxIndicator`](../../DualPair/GaloisLaw.lean/15-_root_.New.map_schrodingerAct_boxIndicator.md#frag-20f4078b) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
+- [`modDatum_factor`](../../DualPair/KernelLaws.lean/23-modDatum_factor.md#frag-2d14107b) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`CoordChange.map_schrodingerOp`](../NamedData.lean/17-CoordChange.map_schrodingerOp.md#frag-7f6dd11d) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`boxIndicator_apply`, `mem_integralBox`, `isOpen_integralBox`](05-boxIndicator_apply-and-2-more.md#frag-8b4d167b)
 - [`localInner`, `schrodingerCombination`](10-schrodingerCombination-and-1-more.md#frag-e35b52d9)
-- [`schrodingerOp_schrodingerAct_boxIndicator`, `schrodingerOp_boxIndicator`](../NamedData.lean/13-schrodingerOp_schrodingerAct_boxIndicator-and-1-more.md#frag-02be2fb2) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`schrodingerOp_vacElem_of_isEmpty`](../../../SiegelWeil/Tower/FunctionalEquation.lean/10-schrodingerOp_vacElem_of_isEmpty.md#frag-0a7ed2e9) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
-- [`Modulus.vacTranslate_eq_schrodingerOp_boxIndicator`](../../DualPair/Flip.lean/14-Modulus.vacTranslate_eq_schrodingerOp_boxIndicator.md#frag-1204986a) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`sum_translate_eq_gluedDatum`](../../../../New/UpperBound/Objects/Columns.lean/25-sum_translate_eq_gluedDatum.md#frag-14c7fffb) · `src/New/UpperBound/Objects/Columns.lean`
-- [`dataInner_heisenbergCombination`](../NamedData.lean/11-dataInner_heisenbergCombination.md#frag-19da9132) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`schrodingerOp_union`](../NamedData.lean/21-schrodingerOp_union.md#frag-23658e76) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`fourier_boxIndicator`](../NamedData.lean/10-fourier_boxIndicator.md#frag-2618c711) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`integralBox_compl_inter`](11-integralBox_compl_inter-and-1-more.md#frag-73332461)
+- [`isSchwartzBruhat_boxIndicator`](12-isSchwartzBruhat_boxIndicator.md#frag-1ebe1078)
+- [`eq_sum_cosetIndicator`](15-eq_sum_cosetIndicator.md#frag-1d8a9985)
+- [`mem_of_cosets`](17-mem_of_cosets.md#frag-7af44df7)
+- [`schrodingerAct_boxIndicator`](22-schrodingerAct_boxIndicator.md#frag-58c2ed2e)
+- [`_root_.New.Space.mem_range_schrodingerCombination`](26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-325198f3)
+- [`sliceDatum`](../ZeroTerm.lean/11-finFrameVector-and-1-more.md#frag-a7d8da92) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`IsAdapted.finFrameVector_mem_integralBox`](../ZeroTerm.lean/16-IsAdapted.finFrameVector_mem_integralBox.md#frag-caceaf46) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`IsAdapted.omega_projOn_of_isMixedLaw`](../ZeroTerm.lean/18-IsAdapted.omega_projOn_of_isMixedLaw.md#frag-94265ff4) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](../ZeroTerm.lean/20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-73f28e9e) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](../ZeroTerm.lean/21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-1255ab3a) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`matrixToVec_mem_integralBox_singleton`](../../Unramified/HeckeTransfer.lean/11-matrixToVec_mem_integralBox_singleton.md#frag-ace1b3ab) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`pairWeil_transposeGL_basicCosetRep`](../../Unramified/HeckeTransfer.lean/13-pairWeil_transposeGL_basicCosetRep.md#frag-7dd6300b) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`pairWeil_basicCosetRep_inv`](../../Unramified/HeckeTransfer.lean/14-pairWeil_basicCosetRep_inv.md#frag-251c9dfb) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`namedVector_det_star_eq_vacElem`](../../../../New/Determinant/Exchange/LargeTriple.lean/18-namedVector_det_star_eq_vacElem.md#frag-5b578b1e) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`factorialBox`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/27-factorialBox.md#frag-8df631f1) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`mem_factorialBox`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/28-mem_factorialBox.md#frag-cbd5e87c) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`leftMul_mem_integralBox_iff`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/40-leftMul_mem_integralBox_iff.md#frag-e7158e81) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`exists_eq_map_of_mem_integralBox`, `residueDatum_of_notMem`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/52-exists_eq_map_of_mem_integralBox-and-1-more.md#frag-2409c8bb) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`translatedBlockFn_leftMul`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/53-translatedBlockFn_leftMul.md#frag-8a74f4c3) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`exists_leftMul_eq_of_translatedBlockFn_ne_zero`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/54-exists_leftMul_eq_of_translatedBlockFn_ne_zero.md#frag-d48a33dc) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`eq_zero_of_poleColumn_mem_integralBox`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/04-eq_zero_of_poleColumn_mem_integralBox.md#frag-4e34883b) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`exists_add_neighbourTranslation_mem_iff`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/37-exists_add_neighbourTranslation_mem_iff.md#frag-8595ccde) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`neighbourTranslation_mem_neighbourLattice`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/46-neighbourTranslation_mem_neighbourLattice.md#frag-a984cac4) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`existsUnique_add_neighbourTranslation_mem`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/48-existsUnique_add_neighbourTranslation_mem.md#frag-df7a8ca9) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`New.SiegelWeil.exists_zeroTerm_omega_schrodingerOp_eq_smul`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/35-New.SiegelWeil.exists_zeroTerm_omega_schrodingerOp_eq_smul.md#frag-284cd305) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`rho_star_idem_smul_projOn`](../../DualPair/Defs.lean/33-rho_star_idem_smul_projOn.md#frag-2cbcc9a6) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`Space.omega_schrodingerOp_of_mem`](../../DualPair/FiniteAction.lean/12-Space.omega_schrodingerOp_of_mem.md#frag-30700888) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`IsAdapted.omega_projOn_adelic_of_isMixedLaw`](../ZeroTerm.lean/19-IsAdapted.omega_projOn_adelic_of_isMixedLaw.md#frag-31bbaa27) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`schrodingerOp_char_eq_translate_projOn`](../../DualPair/Defs.lean/34-schrodingerOp_char_eq_translate_projOn.md#frag-3b7ced50) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`cosetIndicator`](04-detOn-and-1-more.md#frag-3cc17f35)
-- [`omega_schrodingerOp_of_mem_supportedOn`](../NamedData.lean/24-omega_schrodingerOp_of_mem_supportedOn.md#frag-4ff65f26) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`boxIndicator_eq_integral_selfDualAddChar`](../../Construction/VacuumProjections.lean/27-boxIndicator_eq_integral_selfDualAddChar.md#frag-52601538) · `src/Lib/Weil/Construction/VacuumProjections.lean`
-- [`omega_schrodingerOp`](../NamedData.lean/23-omega_schrodingerOp.md#frag-5a27710f) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`Space.boxProd_schrodingerOp`](../NamedData.lean/20-Space.boxProd_schrodingerOp.md#frag-5c3935ac) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`New.SiegelWeil.exists_zeroTerm_transferPoint_eq`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/36-New.SiegelWeil.exists_zeroTerm_transferPoint_eq.md#frag-6a91f151) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`map_schrodingerOp_of_map_vacElem`](../../DualPair/GaloisLaw.lean/16-map_schrodingerOp_of_map_vacElem.md#frag-af1577e6) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
+- [`schrodingerOp_vacElem_of_isEmpty`](../../../SiegelWeil/Tower/FunctionalEquation.lean/10-schrodingerOp_vacElem_of_isEmpty.md#frag-0a7ed2e9) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
+- [`boxIndicator_eq_integral_selfDualAddChar`](../../Construction/VacuumProjections.lean/27-boxIndicator_eq_integral_selfDualAddChar.md#frag-52601538) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`projOn_finHeisenbergOp`](../../Construction/VacuumProjections.lean/28-projOn_finHeisenbergOp.md#frag-b5a71178) · `src/Lib/Weil/Construction/VacuumProjections.lean`
-- [`Modulus.exists_pairWeil_vacTranslate`](../../DualPair/Flip.lean/16-Modulus.exists_pairWeil_vacTranslate.md#frag-bd2687ab) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`doubleLiftGluing_eq_sum_schrodingerOpAt`](../../../../New/UpperBound/Objects/Columns.lean/26-doubleLiftGluing_eq_sum_schrodingerOpAt.md#frag-be15aa99) · `src/New/UpperBound/Objects/Columns.lean`
 - [`liftFn_one`](../../DualPair/Defs.lean/23-reduction_idem_mul-and-1-more.md#frag-c5834421) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`projOn_homSlice_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/04-projOn_homSlice_zero.md#frag-d0c9c583) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`rho_star_idem_smul_projOn`](../../DualPair/Defs.lean/33-rho_star_idem_smul_projOn.md#frag-2cbcc9a6) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`schrodingerOp_char_eq_translate_projOn`](../../DualPair/Defs.lean/34-schrodingerOp_char_eq_translate_projOn.md#frag-3b7ced50) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space.omega_schrodingerOp_of_mem`](../../DualPair/FiniteAction.lean/12-Space.omega_schrodingerOp_of_mem.md#frag-30700888) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`Modulus.vacTranslate_eq_schrodingerOp_boxIndicator`](../../DualPair/Flip.lean/14-Modulus.vacTranslate_eq_schrodingerOp_boxIndicator.md#frag-1204986a) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`Modulus.exists_pairWeil_vacTranslate`](../../DualPair/Flip.lean/16-Modulus.exists_pairWeil_vacTranslate.md#frag-bd2687ab) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`map_schrodingerOp_of_map_vacElem`](../../DualPair/GaloisLaw.lean/16-map_schrodingerOp_of_map_vacElem.md#frag-af1577e6) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
 - [`localInner_boxIndicator_mulVec`](../NamedData.lean/09-localInner_boxIndicator_mulVec.md#frag-dd112122) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`vacuumProjFinPart_gluedDoubleLiftDatum`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/05-vacuumProjFinPart_gluedDoubleLiftDatum.md#frag-eee71051) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`fourier_boxIndicator`](../NamedData.lean/10-fourier_boxIndicator.md#frag-2618c711) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`dataInner_heisenbergCombination`](../NamedData.lean/11-dataInner_heisenbergCombination.md#frag-19da9132) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`schrodingerOp_schrodingerAct_boxIndicator`, `schrodingerOp_boxIndicator`](../NamedData.lean/13-schrodingerOp_schrodingerAct_boxIndicator-and-1-more.md#frag-02be2fb2) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`Space.boxProd_schrodingerOp`](../NamedData.lean/20-Space.boxProd_schrodingerOp.md#frag-5c3935ac) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`schrodingerOp_union`](../NamedData.lean/21-schrodingerOp_union.md#frag-23658e76) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`omega_schrodingerOp`](../NamedData.lean/23-omega_schrodingerOp.md#frag-5a27710f) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`omega_schrodingerOp_of_mem_supportedOn`](../NamedData.lean/24-omega_schrodingerOp_of_mem_supportedOn.md#frag-4ff65f26) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`cosetIndicator`](04-detOn-and-1-more.md#frag-3cc17f35)
+- [`IsAdapted.omega_projOn_adelic_of_isMixedLaw`](../ZeroTerm.lean/19-IsAdapted.omega_projOn_adelic_of_isMixedLaw.md#frag-31bbaa27) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`DescentsVanish.of_schrodingerOp`](../../Periods/DescentVanishing.lean/04-DescentsVanish.of_schrodingerOp.md#frag-f4f7ecea) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`projOn_homSlice_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/04-projOn_homSlice_zero.md#frag-d0c9c583) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`vacuumProjFinPart_gluedDoubleLiftDatum`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/05-vacuumProjFinPart_gluedDoubleLiftDatum.md#frag-eee71051) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`sum_translate_eq_gluedDatum`](../../../../New/UpperBound/Objects/Columns.lean/25-sum_translate_eq_gluedDatum.md#frag-14c7fffb) · `src/New/UpperBound/Objects/Columns.lean`
+- [`doubleLiftGluing_eq_sum_schrodingerOpAt`](../../../../New/UpperBound/Objects/Columns.lean/26-doubleLiftGluing_eq_sum_schrodingerOpAt.md#frag-be15aa99) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
 <a id="frag-657d618a"></a>

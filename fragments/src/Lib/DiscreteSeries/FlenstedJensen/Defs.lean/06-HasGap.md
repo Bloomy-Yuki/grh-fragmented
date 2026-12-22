@@ -38,96 +38,96 @@ content_hash: dbd64fcca0d3
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`isBlockRule_iff_of_offsets`](../../Theta/BlockRule.lean/22-isBlockRule_iff_of_offsets.md#frag-0063beb6) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
-- [`norm_det_blockDiagPart_pow_le`](../SquareIntegrability.lean/09-norm_det_blockDiagPart_pow_le.md#frag-04af7177) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`IsBlockRule`](../../Theta/BlockRule.lean/03-IsBlockRule.md#frag-128da08a) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
-- [`two_mul_paramAddRho`](13-two_mul_paramAddRho.md#frag-13548a7e)
-- [`flenstedJensen_corner_mul_mul_corner`](../../Holomorphic/ModelFunction.lean/22-flenstedJensen_corner_mul_mul_corner.md#frag-175c127b) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
-- [`IsMatch`](../../Theta/FockDualPair.lean/25-IsMatch.md#frag-1829e459) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
-- [`isBlockRule_iff_of_character`](../../Theta/BlockRule.lean/23-isBlockRule_iff_of_character.md#frag-250a3b35) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
-- [`exists_norm_offOrbitIntegral_le`](../../Character/OpenOrbitIntegral.lean/19-exists_norm_offOrbitIntegral_le.md#frag-25849104) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`HCParam.IsKHighest.filtration_le_of_word_mem`](../../Rigidity/HighestVectorsAndFiltration.lean/07-HCParam.IsKHighest.filtration_le_of_word_mem.md#frag-29776ca5) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`even_shiftedEntry_add_sub_one`, `shiftedEntry_injective`](../../Theta/BlockRule.lean/09-shiftedEntry_injective-and-1-more.md#frag-2be8ef46) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
-- [`splittingIntegral_mul_conjTranspose_mul`](../CasimirEigenfunction.lean/13-splittingIntegral_mul_conjTranspose_mul.md#frag-2fcb4b5e) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`IsBlockRule.shift`](../../Theta/BlockRule.lean/20-IsBlockRule.shift.md#frag-3372026e) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
-- [`New.integral_conj_weightMinors_lowestKType_mul_dsCoeff`](../PsiKTypes.lean/19-New.integral_conj_weightMinors_lowestKType_mul_dsCoeff.md#frag-3914d25a) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`dsCoeff_polar`](../PsiKTypes.lean/06-dsCoeff_polar.md#frag-3da6f764) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`HCParam.HasGap.mono`, `HCParam.HasGap.neg`, `HCParam.HasGap.signs_one`](16-HCParam.HasGap.mono-and-2-more.md#frag-3f7a74dd)
-- [`dsCoeff_inv`](../PsiKTypes.lean/07-dsCoeff_inv.md#frag-413c5ba0) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`HCParam.IsKHighest.coeffMap_eq_zero`](../../Rigidity/HighestVectorsAndFiltration.lean/23-HCParam.IsKHighest.coeffMap_eq_zero.md#frag-41f386d2) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`abs_lowestKType_le`](15-abs_lowestKType_le.md#frag-4e6330c3)
-- [`HCParam.HasGap.two_mul_sum_lowestKType`](../../Theta/CasimirComparison.lean/06-HCParam.HasGap.two_mul_sum_lowestKType.md#frag-5015afec) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
-- [`add_smul_lowerCount_lt`](../../Character/FormalDegree.lean/09-add_smul_lowerCount_lt.md#frag-523c1746) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
-- [`isKDominant_neg_compactForm_lowestKType`](../../Character/OpenOrbitIntegral.lean/09-isKDominant_neg_compactForm_lowestKType.md#frag-55dfb649) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`HCParam.HasGap.isKDominant_lowestKType_of_order`](../../Holomorphic/ModelFunction.lean/21-HCParam.HasGap.isKDominant_lowestKType_of_order.md#frag-5781258a) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
-- [`dsCoeff_of_mem_maxCompactU`](../PsiKTypes.lean/10-dsCoeff_of_mem_maxCompactU.md#frag-5937106d) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`DiscreteSeries.norm_dsCoeff_le_pow`](../SquareIntegrability.lean/11-DiscreteSeries.norm_dsCoeff_le_pow.md#frag-5af1def7) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`coeff_pow_mul_alternant_one_of_level_le`](../../Character/FormalDegree.lean/18-coeff_pow_mul_alternant_one_of_level_le.md#frag-5c37a93f) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
-- [`coeff_eq_zero_of_low_level`](../../Character/OpenOrbitIntegral.lean/20-coeff_eq_zero_of_low_level.md#frag-5fce0bf9) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`casimirValue_eq_casimirKValue_paramAddRho`](../CasimirEigenfunction.lean/33-casimirValue_eq_casimirKValue_paramAddRho.md#frag-61678608) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`New.eventually_integral_conj_weightMinors_mul_dsCoeff`](../PsiKTypes.lean/17-New.eventually_integral_conj_weightMinors_mul_dsCoeff.md#frag-6511e39d) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`New.integral_conj_weightMinors_mul_dsCoeff_eq_zero`](../PsiKTypes.lean/20-New.integral_conj_weightMinors_mul_dsCoeff_eq_zero.md#frag-65ab5998) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`splitCoeff_eq_dsCoeff`](../CasimirEigenfunction.lean/26-splitCoeff_eq_dsCoeff.md#frag-67c32407) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`kTypeNormSq_mul_kTypeChar_eq_integral`](../../Character/OpenOrbitIntegral.lean/12-kTypeNormSq_mul_kTypeChar_eq_integral.md#frag-6aa6a2e5) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`IsMatch.sign_mul_relWeight_nonneg`](../../Theta/FockJointHarmonics.lean/08-IsMatch.sign_mul_relWeight_nonneg.md#frag-6d260250) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
-- [`HCParam.HasGap.isKDominant_neg_paramAddRho`, `HCParam.HasGap.paramAddRho_lt_iff`](../CasimirEigenfunction.lean/07-HCParam.HasGap.paramAddRho_lt_iff-and-1-more.md#frag-6dd71c65) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`conj_dsKernel_neg`](../../Rigidity/KernelFixes.lean/02-continuous_dsKernel-and-1-more.md#frag-725a100e) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`flenstedJensen_eq_of_accretive`](../CasimirEigenfunction.lean/17-flenstedJensen_eq_of_accretive.md#frag-74a6771f) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`isKHighest_dsGenerator`](../SquareIntegrability.lean/14-isKHighest_dsGenerator.md#frag-79e92a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`splittingIntegrand_mul_borel`](../CasimirEigenfunction.lean/12-splittingIntegrand_mul_borel.md#frag-7ca1a4f7) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`HCParam.IsKHighest.finite_filtration`](../../Rigidity/HighestVectorsAndFiltration.lean/08-HCParam.IsKHighest.finite_filtration.md#frag-7ca20b42) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`fderiv_splittingIntegral_eq_zero`](../CasimirEigenfunction.lean/16-fderiv_splittingIntegral_eq_zero.md#frag-7dc255d0) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`two_mul_numeratorExponent`](../../Character/FormalDegree.lean/15-two_mul_numeratorExponent.md#frag-7ed1efda) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
 - [`prod_noncompact_neg`](../../Character/FormalDegree.lean/07-prod_noncompact_neg.md#frag-823a441b) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
-- [`dsCoeff_eq_integral_of_eq_mul_mul_conjTranspose`](../CasimirEigenfunction.lean/27-dsCoeff_eq_integral_of_eq_mul_mul_conjTranspose.md#frag-8258e702) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`isBlockRule_iff_of_character_conj`](../../Theta/BlockRule.lean/24-isBlockRule_iff_of_character_conj.md#frag-83861480) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
-- [`HCParam.IsKHighest.integral_conj_weightMinors_mul`](../../Rigidity/KernelFixes.lean/05-HCParam.IsKHighest.integral_conj_weightMinors_mul.md#frag-84886a4e) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`splitCoeff_triangular_mul_mul_triangular`](../CasimirEigenfunction.lean/29-splitCoeff_triangular_mul_mul_triangular.md#frag-8741896a) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`sign_mul_orbital_eq_integral_weightMinors_div`](../../Character/OpenOrbitIntegral.lean/10-sign_mul_orbital_eq_integral_weightMinors_div.md#frag-989306b2) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`level_add_lt_of_coeff_ne_zero`](../../Character/FormalDegree.lean/17-level_add_lt_of_coeff_ne_zero.md#frag-98b9d9b0) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
-- [`flenstedJensen_triangular_mul_mul_triangular`](../CasimirEigenfunction.lean/30-flenstedJensen_triangular_mul_mul_triangular.md#frag-9ce3f76e) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`integral_weightMinors_inv_mul_mul_weightMinors`](../../Character/OpenOrbitIntegral.lean/11-integral_weightMinors_inv_mul_mul_weightMinors.md#frag-9e7d01f9) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`dsCoeff_neg`](../PsiKTypes.lean/08-dsCoeff_neg.md#frag-a223b31b) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`analyticOnNhd_splitCoeff`](../CasimirEigenfunction.lean/28-analyticOnNhd_splitCoeff.md#frag-a5494df7) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`IsParam.hasGap`](../../../../New/UpperBound/Objects/InsertBlock.lean/15-IsParam.hasGap.md#frag-a5f33c57) · `src/New/UpperBound/Objects/InsertBlock.lean`
-- [`dsCoeff_eq_flenstedJensen`](../CasimirEigenfunction.lean/18-dsCoeff_eq_flenstedJensen.md#frag-adce149a) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`eventually_flenstedJensen_eq_holMinors_of_mem_blockDiagAlg`](../../Holomorphic/ModelFunction.lean/23-eventually_flenstedJensen_eq_holMinors_of_mem_blockDiagAlg.md#frag-ae1b71d3) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
-- [`HCParam.HasGap.isKDominant_lowestKType`](../CasimirEigenfunction.lean/08-HCParam.HasGap.isKDominant_lowestKType.md#frag-afac8021) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`HCParam.IsKHighest.norm_apply_le_of_mem_filtration`](../../Rigidity/HighestVectorsAndFiltration.lean/15-HCParam.IsKHighest.norm_apply_le_of_mem_filtration.md#frag-b25a09e7) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`flenstedJensen_eq_integral_of_eq_mul_mul_conjTranspose`](../CasimirEigenfunction.lean/19-flenstedJensen_eq_integral_of_eq_mul_mul_conjTranspose.md#frag-b408b35c) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`HasLargeGap`](07-HasLargeGap-and-6-more.md#frag-b67e65a2)
-- [`norm_dsCoeff_sq_mul_det_pow_le_one`](../SquareIntegrability.lean/10-norm_dsCoeff_sq_mul_det_pow_le_one.md#frag-b6a7085c) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`flenstedJensen_reducedExp`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/10-flenstedJensen_reducedExp.md#frag-bb7a09bc) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`two_mul_lowestKType`](14-two_mul_lowestKType.md#frag-bc38a68d)
-- [`lowestKType_neg`](17-lowestKType_neg.md#frag-c4d4b32a)
+- [`add_smul_lowerCount_lt`](../../Character/FormalDegree.lean/09-add_smul_lowerCount_lt.md#frag-523c1746) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`two_mul_numeratorExponent`](../../Character/FormalDegree.lean/15-two_mul_numeratorExponent.md#frag-7ed1efda) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
 - [`torusEval_rootProd_mul_kTypeChar`](../../Character/FormalDegree.lean/16-torusEval_rootProd_mul_kTypeChar.md#frag-c5660d9f) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
-- [`isMatch_std_iff`](../../Theta/BlockRule.lean/12-isMatch_std_iff.md#frag-c99d8ee6) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
-- [`splitCoeff_eq_flenstedJensen`](../CasimirEigenfunction.lean/24-splitCoeff_eq_flenstedJensen.md#frag-d326c3d5) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`HCParam.IsKHighest.sum_card_sq_add_mul_nonneg`](../../Rigidity/RepresentationsAndCasimirs.lean/23-HCParam.IsKHighest.sum_card_sq_add_mul_nonneg.md#frag-d74f7ed0) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
-- [`dsCoeff_eq_holMinors_lowestKType`](../../Holomorphic/ModelFunction.lean/24-dsCoeff_eq_holMinors_lowestKType.md#frag-da261ba2) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
-- [`New.injective_and_lt_of_reverses_order`](../PsiKTypes.lean/12-New.injective_and_lt_of_reverses_order.md#frag-dccd79d4) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`casimir_dsCoeffSmooth`](../CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-e49a3e5d) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`New.integral_conj_weightMinors_mul_dsCoeff_eq_mul_ite`](../PsiKTypes.lean/18-New.integral_conj_weightMinors_mul_dsCoeff_eq_mul_ite.md#frag-eb7a6e5a) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`HCParam.IsKHighest.casimirK_bound_of_highest`](../../Rigidity/HighestVectorsAndFiltration.lean/12-HCParam.IsKHighest.casimirK_bound_of_highest.md#frag-ee6f5209) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`orbital_eq_char_sub_offOrbitIntegral`](../../Character/OpenOrbitIntegral.lean/15-orbital_eq_char_sub_offOrbitIntegral.md#frag-ee8f38ac) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`New.weyl_dimension_formula`](../../Character/WeylCharacterFormula.lean/42-New.weyl_dimension_formula.md#frag-eeaec4b6) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`HCParam.IsKHighest.casimirK_eq_smul`](../../Rigidity/RepresentationsAndCasimirs.lean/21-HCParam.IsKHighest.casimirK_eq_smul.md#frag-eec20a53) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
-- [`DiscreteSeries.norm_dsCoeff_le_one`](../SquareIntegrability.lean/15-DiscreteSeries.norm_dsCoeff_le_one.md#frag-efc3681f) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`splitCoeff_mul_mul_conjTranspose`](../CasimirEigenfunction.lean/25-splitCoeff_mul_mul_conjTranspose.md#frag-f0912120) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`level_add_lt_of_coeff_ne_zero`](../../Character/FormalDegree.lean/17-level_add_lt_of_coeff_ne_zero.md#frag-98b9d9b0) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`coeff_pow_mul_alternant_one_of_level_le`](../../Character/FormalDegree.lean/18-coeff_pow_mul_alternant_one_of_level_le.md#frag-5c37a93f) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
 - [`formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent`](../../Character/FormalDegree.lean/21-formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent.md#frag-f78c6e52) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
-- [`dsCoeff_neg_mul_borel_inv`](../SquareIntegrability.lean/13-dsCoeff_neg_mul_borel_inv.md#frag-f83a6c01) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`isKDominant_neg_compactForm_lowestKType`](../../Character/OpenOrbitIntegral.lean/09-isKDominant_neg_compactForm_lowestKType.md#frag-55dfb649) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`sign_mul_orbital_eq_integral_weightMinors_div`](../../Character/OpenOrbitIntegral.lean/10-sign_mul_orbital_eq_integral_weightMinors_div.md#frag-989306b2) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`integral_weightMinors_inv_mul_mul_weightMinors`](../../Character/OpenOrbitIntegral.lean/11-integral_weightMinors_inv_mul_mul_weightMinors.md#frag-9e7d01f9) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`kTypeNormSq_mul_kTypeChar_eq_integral`](../../Character/OpenOrbitIntegral.lean/12-kTypeNormSq_mul_kTypeChar_eq_integral.md#frag-6aa6a2e5) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`orbital_eq_char_sub_offOrbitIntegral`](../../Character/OpenOrbitIntegral.lean/15-orbital_eq_char_sub_offOrbitIntegral.md#frag-ee8f38ac) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`exists_norm_offOrbitIntegral_le`](../../Character/OpenOrbitIntegral.lean/19-exists_norm_offOrbitIntegral_le.md#frag-25849104) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`coeff_eq_zero_of_low_level`](../../Character/OpenOrbitIntegral.lean/20-coeff_eq_zero_of_low_level.md#frag-5fce0bf9) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`New.weyl_dimension_formula`](../../Character/WeylCharacterFormula.lean/42-New.weyl_dimension_formula.md#frag-eeaec4b6) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`HCParam.HasGap.paramAddRho_lt_iff`, `HCParam.HasGap.isKDominant_neg_paramAddRho`](../CasimirEigenfunction.lean/07-HCParam.HasGap.paramAddRho_lt_iff-and-1-more.md#frag-b9a9322b) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`HCParam.HasGap.isKDominant_lowestKType`](../CasimirEigenfunction.lean/08-HCParam.HasGap.isKDominant_lowestKType.md#frag-afac8021) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`splittingIntegrand_mul_borel`](../CasimirEigenfunction.lean/12-splittingIntegrand_mul_borel.md#frag-7ca1a4f7) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`splittingIntegral_mul_conjTranspose_mul`](../CasimirEigenfunction.lean/13-splittingIntegral_mul_conjTranspose_mul.md#frag-2fcb4b5e) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`fderiv_splittingIntegral_eq_zero`](../CasimirEigenfunction.lean/16-fderiv_splittingIntegral_eq_zero.md#frag-7dc255d0) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`flenstedJensen_eq_of_accretive`](../CasimirEigenfunction.lean/17-flenstedJensen_eq_of_accretive.md#frag-74a6771f) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`dsCoeff_eq_flenstedJensen`](../CasimirEigenfunction.lean/18-dsCoeff_eq_flenstedJensen.md#frag-adce149a) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`flenstedJensen_eq_integral_of_eq_mul_mul_conjTranspose`](../CasimirEigenfunction.lean/19-flenstedJensen_eq_integral_of_eq_mul_mul_conjTranspose.md#frag-b408b35c) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`splitCoeff_eq_flenstedJensen`](../CasimirEigenfunction.lean/24-splitCoeff_eq_flenstedJensen.md#frag-d326c3d5) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`splitCoeff_mul_mul_conjTranspose`](../CasimirEigenfunction.lean/25-splitCoeff_mul_mul_conjTranspose.md#frag-f0912120) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`splitCoeff_eq_dsCoeff`](../CasimirEigenfunction.lean/26-splitCoeff_eq_dsCoeff.md#frag-67c32407) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`dsCoeff_eq_integral_of_eq_mul_mul_conjTranspose`](../CasimirEigenfunction.lean/27-dsCoeff_eq_integral_of_eq_mul_mul_conjTranspose.md#frag-8258e702) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`analyticOnNhd_splitCoeff`](../CasimirEigenfunction.lean/28-analyticOnNhd_splitCoeff.md#frag-a5494df7) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`splitCoeff_triangular_mul_mul_triangular`](../CasimirEigenfunction.lean/29-splitCoeff_triangular_mul_mul_triangular.md#frag-8741896a) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`flenstedJensen_triangular_mul_mul_triangular`](../CasimirEigenfunction.lean/30-flenstedJensen_triangular_mul_mul_triangular.md#frag-9ce3f76e) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`casimirValue_eq_casimirKValue_paramAddRho`](../CasimirEigenfunction.lean/33-casimirValue_eq_casimirKValue_paramAddRho.md#frag-61678608) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`casimir_dsCoeffSmooth`](../CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-e49a3e5d) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`HasLargeGap`](07-HasLargeGap-and-6-more.md#frag-b67e65a2)
+- [`two_mul_paramAddRho`](13-two_mul_paramAddRho.md#frag-13548a7e)
+- [`two_mul_lowestKType`](14-two_mul_lowestKType.md#frag-bc38a68d)
+- [`abs_lowestKType_le`](15-abs_lowestKType_le.md#frag-4e6330c3)
+- [`HCParam.HasGap.mono`, `HCParam.HasGap.signs_one`, `HCParam.HasGap.neg`](16-HCParam.HasGap.mono-and-2-more.md#frag-3f7a74dd)
+- [`lowestKType_neg`](17-lowestKType_neg.md#frag-c4d4b32a)
+- [`dsCoeff_polar`](../PsiKTypes.lean/06-dsCoeff_polar.md#frag-3da6f764) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`dsCoeff_inv`](../PsiKTypes.lean/07-dsCoeff_inv.md#frag-413c5ba0) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`dsCoeff_neg`](../PsiKTypes.lean/08-dsCoeff_neg.md#frag-a223b31b) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`dsCoeff_of_mem_blockDiagAlg`](../PsiKTypes.lean/09-dsCoeff_of_mem_blockDiagAlg.md#frag-fd25fe2b) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`dsCoeff_of_mem_maxCompactU`](../PsiKTypes.lean/10-dsCoeff_of_mem_maxCompactU.md#frag-5937106d) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`New.injective_and_lt_of_reverses_order`](../PsiKTypes.lean/12-New.injective_and_lt_of_reverses_order.md#frag-dccd79d4) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`New.exists_order_isKDominant_dotProduct_eq_natCast`](../PsiKTypes.lean/16-New.exists_order_isKDominant_dotProduct_eq_natCast.md#frag-fdb2a371) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`exists_weightMinors_neg_paramAddRho_eq_cexp`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/13-exists_weightMinors_neg_paramAddRho_eq_cexp.md#frag-fdbf3ea4) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`New.eventually_integral_conj_weightMinors_mul_dsCoeff`](../PsiKTypes.lean/17-New.eventually_integral_conj_weightMinors_mul_dsCoeff.md#frag-6511e39d) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`New.integral_conj_weightMinors_mul_dsCoeff_eq_mul_ite`](../PsiKTypes.lean/18-New.integral_conj_weightMinors_mul_dsCoeff_eq_mul_ite.md#frag-eb7a6e5a) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`New.integral_conj_weightMinors_lowestKType_mul_dsCoeff`](../PsiKTypes.lean/19-New.integral_conj_weightMinors_lowestKType_mul_dsCoeff.md#frag-3914d25a) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`New.integral_conj_weightMinors_mul_dsCoeff_eq_zero`](../PsiKTypes.lean/20-New.integral_conj_weightMinors_mul_dsCoeff_eq_zero.md#frag-65ab5998) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`norm_det_blockDiagPart_pow_le`](../SquareIntegrability.lean/09-norm_det_blockDiagPart_pow_le.md#frag-04af7177) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`norm_dsCoeff_sq_mul_det_pow_le_one`](../SquareIntegrability.lean/10-norm_dsCoeff_sq_mul_det_pow_le_one.md#frag-b6a7085c) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`DiscreteSeries.norm_dsCoeff_le_pow`](../SquareIntegrability.lean/11-DiscreteSeries.norm_dsCoeff_le_pow.md#frag-5af1def7) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`dsCoeff_neg_mul_borel_inv`](../SquareIntegrability.lean/13-dsCoeff_neg_mul_borel_inv.md#frag-f83a6c01) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`isKHighest_dsGenerator`](../SquareIntegrability.lean/14-isKHighest_dsGenerator.md#frag-79e92a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`DiscreteSeries.norm_dsCoeff_le_one`](../SquareIntegrability.lean/15-DiscreteSeries.norm_dsCoeff_le_one.md#frag-efc3681f) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`HCParam.HasGap.isKDominant_lowestKType_of_order`](../../Holomorphic/ModelFunction.lean/21-HCParam.HasGap.isKDominant_lowestKType_of_order.md#frag-5781258a) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
+- [`flenstedJensen_corner_mul_mul_corner`](../../Holomorphic/ModelFunction.lean/22-flenstedJensen_corner_mul_mul_corner.md#frag-175c127b) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
+- [`eventually_flenstedJensen_eq_holMinors_of_mem_blockDiagAlg`](../../Holomorphic/ModelFunction.lean/23-eventually_flenstedJensen_eq_holMinors_of_mem_blockDiagAlg.md#frag-ae1b71d3) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
+- [`dsCoeff_eq_holMinors_lowestKType`](../../Holomorphic/ModelFunction.lean/24-dsCoeff_eq_holMinors_lowestKType.md#frag-da261ba2) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
+- [`HCParam.IsKHighest.filtration_le_of_word_mem`](../../Rigidity/HighestVectorsAndFiltration.lean/07-HCParam.IsKHighest.filtration_le_of_word_mem.md#frag-29776ca5) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`HCParam.IsKHighest.finite_filtration`](../../Rigidity/HighestVectorsAndFiltration.lean/08-HCParam.IsKHighest.finite_filtration.md#frag-7ca20b42) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`HCParam.IsKHighest.casimirK_bound_of_highest`](../../Rigidity/HighestVectorsAndFiltration.lean/12-HCParam.IsKHighest.casimirK_bound_of_highest.md#frag-ee6f5209) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`HCParam.IsKHighest.norm_apply_le_of_mem_filtration`](../../Rigidity/HighestVectorsAndFiltration.lean/15-HCParam.IsKHighest.norm_apply_le_of_mem_filtration.md#frag-b25a09e7) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`HCParam.IsKHighest.coeffMap_eq_zero`](../../Rigidity/HighestVectorsAndFiltration.lean/23-HCParam.IsKHighest.coeffMap_eq_zero.md#frag-41f386d2) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`conj_dsKernel_neg`](../../Rigidity/KernelFixes.lean/02-continuous_dsKernel-and-1-more.md#frag-725a100e) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`HCParam.IsKHighest.integral_conj_weightMinors_mul`](../../Rigidity/KernelFixes.lean/05-HCParam.IsKHighest.integral_conj_weightMinors_mul.md#frag-84886a4e) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`HCParam.IsKHighest.casimirK_eq_smul`](../../Rigidity/RepresentationsAndCasimirs.lean/21-HCParam.IsKHighest.casimirK_eq_smul.md#frag-eec20a53) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`HCParam.IsKHighest.sum_card_sq_add_mul_nonneg`](../../Rigidity/RepresentationsAndCasimirs.lean/23-HCParam.IsKHighest.sum_card_sq_add_mul_nonneg.md#frag-d74f7ed0) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`IsBlockRule`](../../Theta/BlockRule.lean/03-IsBlockRule.md#frag-128da08a) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
+- [`shiftedEntry_injective`, `even_shiftedEntry_add_sub_one`](../../Theta/BlockRule.lean/09-shiftedEntry_injective-and-1-more.md#frag-4135e85c) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
+- [`isMatch_std_iff`](../../Theta/BlockRule.lean/12-isMatch_std_iff.md#frag-c99d8ee6) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
+- [`IsBlockRule.shift`](../../Theta/BlockRule.lean/20-IsBlockRule.shift.md#frag-3372026e) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
+- [`isBlockRule_iff_of_offsets`](../../Theta/BlockRule.lean/22-isBlockRule_iff_of_offsets.md#frag-0063beb6) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
+- [`isBlockRule_iff_of_character`](../../Theta/BlockRule.lean/23-isBlockRule_iff_of_character.md#frag-250a3b35) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
+- [`isBlockRule_iff_of_character_conj`](../../Theta/BlockRule.lean/24-isBlockRule_iff_of_character_conj.md#frag-83861480) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
+- [`HCParam.HasGap.two_mul_sum_lowestKType`](../../Theta/CasimirComparison.lean/06-HCParam.HasGap.two_mul_sum_lowestKType.md#frag-5015afec) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
+- [`IsMatch`](../../Theta/FockDualPair.lean/25-IsMatch.md#frag-1829e459) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`HCParam.HasGap.two_mul_relWeight`](../../Theta/FockJointHarmonics.lean/03-HCParam.HasGap.two_mul_relWeight.md#frag-ff91cd11) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
+- [`IsMatch.sign_mul_relWeight_nonneg`](../../Theta/FockJointHarmonics.lean/08-IsMatch.sign_mul_relWeight_nonneg.md#frag-6d260250) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
+- [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`exists_weightMinors_neg_paramAddRho_eq_cexp`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/13-exists_weightMinors_neg_paramAddRho_eq_cexp.md#frag-fdbf3ea4) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`flenstedJensen_reducedExp`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/10-flenstedJensen_reducedExp.md#frag-bb7a09bc) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
+- [`IsParam.hasGap`](../../../../New/UpperBound/Objects/InsertBlock.lean/15-IsParam.hasGap.md#frag-a5f33c57) · `src/New/UpperBound/Objects/InsertBlock.lean`
 <!-- /frag:links -->
 
 <a id="frag-7c793ca7"></a>
 ## 1 · `HasGap` — class
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2df52fd37e26 noted=2df52fd37e26 -->

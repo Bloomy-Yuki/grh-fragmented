@@ -43,15 +43,15 @@ content_hash: c9b3a59b1e6c
 
 **Used by:**
 - [`norm_vacuumCoeff_cosetRep_one`](16-norm_vacuumCoeff_cosetRep_one.md#frag-4d64ab5f)
-- [`norm_vacuumCoeff_le_of_mul_sq_le`](38-norm_vacuumCoeff_le_of_mul_sq_le.md#frag-8893a32d)
 - [`summable_norm_vacuumCoeff_union`](24-summable_norm_vacuumCoeff_union.md#frag-bcdb4766)
+- [`norm_vacuumCoeff_le_of_mul_sq_le`](38-norm_vacuumCoeff_le_of_mul_sq_le.md#frag-8893a32d)
 <!-- /frag:links -->
 
 <a id="frag-6681fd51"></a>
 ## 1 · `norm_vacuumCoeff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=171e62d90b7d noted=171e62d90b7d -->

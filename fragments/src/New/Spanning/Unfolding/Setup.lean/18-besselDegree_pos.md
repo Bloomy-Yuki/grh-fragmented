@@ -39,9 +39,9 @@ content_hash: cf8b4cea12a2
 - [`besselDegree`](17-besselFn-and-3-more.md#frag-d3272cd0)
 
 **Used by:**
-- [`pairingBoundConst_le`](../../RemainingTerms/OrbitSize.lean/12-pairingBoundConst_le.md#frag-6a96c674) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
-- [`pairingBoundConst_le_mul`](../../RemainingTerms/OrbitSize.lean/10-pairingBoundConst_le_mul.md#frag-71e9bc07) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
 - [`sieve_constant_le`](../../MainTerm/EnergyEstimate.lean/10-sieve_constant_le.md#frag-90dafd23) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
+- [`pairingBoundConst_le_mul`](../../RemainingTerms/OrbitSize.lean/10-pairingBoundConst_le_mul.md#frag-71e9bc07) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
+- [`pairingBoundConst_le`](../../RemainingTerms/OrbitSize.lean/12-pairingBoundConst_le.md#frag-6a96c674) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
 - [`mainSecondMoment_nonneg`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dc83ac6b) · `src/New/Spanning/Unfolding/Terms.lean`
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: cf8b4cea12a2
 ## 1 · `besselDegree_pos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db754ee20f95 noted=db754ee20f95 -->

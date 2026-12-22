@@ -53,8 +53,8 @@ content_hash: 1d3214284a70
 - [`reducedOrder_mul`](06-reducedOrder_mul.md#frag-1622a7e5)
 
 **Used by:**
-- [`insepDegree_le`](21-insepDegree_le.md#frag-ca7b9e3c)
 - [`reducedOrder_aeval_translatedX_le`](20-reducedOrder_aeval_translatedX_le.md#frag-d189666c)
+- [`insepDegree_le`](21-insepDegree_le.md#frag-ca7b9e3c)
 <!-- /frag:links -->
 
 <a id="frag-41093e7f"></a>

@@ -46,7 +46,7 @@ content_hash: fccf2df204fa
 ## 1 · `isLowestTerm_zero_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=302f9ec3b808 noted=302f9ec3b808 -->

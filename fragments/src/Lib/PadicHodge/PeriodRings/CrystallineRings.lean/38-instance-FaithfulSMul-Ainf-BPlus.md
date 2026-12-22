@@ -49,7 +49,7 @@ content_hash: aa4abc30c767
 ## 1 · `instance : FaithfulSMul Ainf BPlus` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=646113326acb noted=646113326acb -->

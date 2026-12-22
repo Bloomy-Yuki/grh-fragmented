@@ -48,8 +48,8 @@ content_hash: 31a10f7b8e62
 - [`hasMatrixSize_of_isHead`](../TwoGauges.lean/12-hasMatrixSize_of_isHead.md#frag-1d3fea80) · `src/New/Spanning/Frames/TwoGauges.lean`
 
 **Used by:**
-- [`eventually_scaledOrbitalIntegral_mul_eq_self`](../TopCorrelation.lean/21-eventually_scaledOrbitalIntegral_mul_eq_self.md#frag-0dfd080f) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`Gauge.inner_besselOrbitalIntegral`](15-Gauge.inner_besselOrbitalIntegral.md#frag-39242b11)
+- [`eventually_scaledOrbitalIntegral_mul_eq_self`](../TopCorrelation.lean/21-eventually_scaledOrbitalIntegral_mul_eq_self.md#frag-0dfd080f) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`exists_isCompact_scaledOrbitalIntegral_support`](../TopCorrelation.lean/22-exists_isCompact_scaledOrbitalIntegral_support.md#frag-6d36ccb5) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`hasMatrixSize_of_unfoldedPairing_ne_zero`](../TopCorrelation.lean/24-hasMatrixSize_of_unfoldedPairing_ne_zero.md#frag-7f6842df) · `src/New/Spanning/Frames/TopCorrelation.lean`
 <!-- /frag:links -->

@@ -47,8 +47,8 @@ content_hash: 4ef1621f4b0e
 - [`realHeisenberg_beta_mul_selfDualAddChar_eq_one`](13-realHeisenberg_beta_mul_selfDualAddChar_eq_one.md#frag-7ae5d0f1)
 
 **Used by:**
-- [`semichar_finiteImage_add`](20-semichar_finiteImage_add.md#frag-8f367ce4)
 - [`ratPhase_eq`](15-ratPhase_eq-and-3-more.md#frag-dba32969)
+- [`semichar_finiteImage_add`](20-semichar_finiteImage_add.md#frag-8f367ce4)
 <!-- /frag:links -->
 
 <a id="frag-8979b43c"></a>

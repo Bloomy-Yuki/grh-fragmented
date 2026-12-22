@@ -53,8 +53,8 @@ content_hash: 0f872ad90d4c
 - [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
-- [`exists_circle_thetaIntegral_localDatum_eq_mul`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/05-exists_circle_thetaIntegral_localDatum_eq_mul.md#frag-4eb3aa69) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`exists_pairTheta_flip`](../Flip.lean/10-exists_pairTheta_flip.md#frag-51cbfce9) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`exists_circle_thetaIntegral_localDatum_eq_mul`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/05-exists_circle_thetaIntegral_localDatum_eq_mul.md#frag-4eb3aa69) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 <!-- /frag:links -->
 
 <a id="frag-3bd23593"></a>

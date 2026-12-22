@@ -43,15 +43,15 @@ content_hash: "1630826e8389"
 - [`Gf.componentOn_mem_stdLevel`, `Gf.componentOn_mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/12-Gf.atPlace_componentOn-and-2-more.md#frag-897fb8ee) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`exists_straightPoint`](35-exists_straightPoint.md#frag-88f1fc1e)
 - [`isIntMatrix_siegelBracket`](25-isIntMatrix_siegelBracket.md#frag-f87f4a86)
+- [`exists_straightPoint`](35-exists_straightPoint.md#frag-88f1fc1e)
 <!-- /frag:links -->
 
 <a id="frag-687847c5"></a>
 ## 1 · `centreCoeff_mul_closurePart` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6795a9ad57a5 noted=6795a9ad57a5 -->

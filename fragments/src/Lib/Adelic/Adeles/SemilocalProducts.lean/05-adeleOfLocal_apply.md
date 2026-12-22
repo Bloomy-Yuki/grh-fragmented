@@ -41,16 +41,16 @@ content_hash: f3c312b065b8
 - [`adeleOfLocal`](04-adeleOfLocal.md#frag-d5624d68)
 
 **Used by:**
+- [`adeleOfLocal_evalPlaces`](07-continuous_evalPlaces-and-2-more.md#frag-b1a7c8d5)
 - [`adeleOfLocal_mem_integralOff`](09-mem_integralOff-and-7-more.md#frag-1786c96d)
 - [`charOnPlaces_eq_prod_fibers`](../../../../New/Spanning/Frames/FixedLines.lean/19-charOnPlaces_eq_prod_fibers.md#frag-37ec230a) · `src/New/Spanning/Frames/FixedLines.lean`
-- [`adeleOfLocal_evalPlaces`](07-continuous_evalPlaces-and-2-more.md#frag-b1a7c8d5)
 <!-- /frag:links -->
 
 <a id="frag-a22f60ce"></a>
 ## 1 · `adeleOfLocal_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4e2e24f577e0 noted=4e2e24f577e0 -->

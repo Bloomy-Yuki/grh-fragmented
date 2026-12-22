@@ -51,8 +51,8 @@ content_hash: bc5b185e8062
 - [`vacuumCoeff_mul_of_disjoint`](../VacuumCoefficients.lean/23-vacuumCoeff_mul_of_disjoint.md#frag-012c0406) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
 
 **Used by:**
-- [`vacuumSum_union`](24-vacuumSum_union.md#frag-758e5b80)
 - [`eq_zero_of_rallisSeries_eq_zero`](19-eq_zero_of_rallisSeries_eq_zero.md#frag-af454cfe)
+- [`vacuumSum_union`](24-vacuumSum_union.md#frag-758e5b80)
 <!-- /frag:links -->
 
 <a id="frag-837d2eac"></a>

@@ -49,8 +49,8 @@ content_hash: 506eaa930f57
 
 **Used by:**
 - [`exists_mem_inertiaAbove_twist_eq`](09-exists_mem_inertiaAbove_twist_eq.md#frag-16c566b3)
-- [`isSmallTwist_twist`](12-isSmallTwist_twist.md#frag-198c65e4)
 - [`ellVal_twist_tameGenerator_sub_one_le`](10-ellVal_twist_tameGenerator_sub_one_le.md#frag-6277cc12)
+- [`isSmallTwist_twist`](12-isSmallTwist_twist.md#frag-198c65e4)
 <!-- /frag:links -->
 
 <a id="frag-d24c8173"></a>

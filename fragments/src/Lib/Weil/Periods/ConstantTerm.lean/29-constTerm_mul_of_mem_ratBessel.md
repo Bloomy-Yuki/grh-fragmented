@@ -60,9 +60,9 @@ content_hash: 1a2edc0e7354
 - [`pairWeil_of_mem_Gamma`](../../DualPair/WeilAction.lean/14-pairWeil_of_mem_Gamma.md#frag-158ffae8) · `src/Lib/Weil/DualPair/WeilAction.lean`
 
 **Used by:**
+- [`constTerm_mul`](32-constTerm_mul.md#frag-d51da9ad)
 - [`constTermAtStringMap_rat_mul`](34-constTermAtStringMap_rat_mul.md#frag-31132dde)
 - [`classTerm_smul`](../Unfolding.lean/10-classTerm_smul.md#frag-74c5f141) · `src/Lib/Weil/Periods/Unfolding.lean`
-- [`constTerm_mul`](32-constTerm_mul.md#frag-d51da9ad)
 <!-- /frag:links -->
 
 <a id="frag-a6f3146e"></a>

@@ -40,8 +40,8 @@ content_hash: dd4450a95af5
 - [`New.pderiv_comm`](../../../General/Algebra/MultivariatePolynomials.lean/02-New.pderiv_comm.md#frag-a2766553) · `src/Lib/General/Algebra/MultivariatePolynomials.lean`
 
 **Used by:**
-- [`_root_.New.Fock.glOp_commutator`](11-_root_.New.Fock.glOp_commutator.md#frag-2523f7b9)
 - [`Fock.canonical_commutation`](05-Fock.canonical_commutation.md#frag-86e4e410)
+- [`_root_.New.Fock.glOp_commutator`](11-_root_.New.Fock.glOp_commutator.md#frag-2523f7b9)
 - [`isLaplaceHarmonic_of_isKHighest`](41-isLaplaceHarmonic_of_isKHighest.md#frag-d6eb61c9)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: dd4450a95af5
 ## 1 · `Fock.lowerOp_raiseOp` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=84af5933ad38 noted=84af5933ad38 -->

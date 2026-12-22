@@ -40,9 +40,9 @@ content_hash: cbd683ef3a65
 - [`IsVacuum.norm_mul_beta_mul_le`](11-IsVacuum.norm_mul_beta_mul_le.md#frag-909a97a8)
 
 **Used by:**
+- [`modelInner`](21-modelInner.md#frag-90af4dad)
 - [`integrable_norm_sq`](23-integrable_norm_sq.md#frag-1309e090)
 - [`OrthogonalSum.exists_restriction`](../WeilOperators.lean/32-OrthogonalSum.exists_restriction.md#frag-6e578590) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`modelInner`](21-modelInner.md#frag-90af4dad)
 - [`norm_pairHom_le`](../../Fock/OscillatorPair.lean/14-norm_pairHom_le.md#frag-f8175b6e) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: cbd683ef3a65
 ## 1 · `norm_apply_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=334b3af663b8 noted=334b3af663b8 -->

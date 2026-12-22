@@ -46,7 +46,7 @@ content_hash: f3ed525cd073
 ## 1 · `scaleCross_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=69da12a65ee0 noted=69da12a65ee0 -->

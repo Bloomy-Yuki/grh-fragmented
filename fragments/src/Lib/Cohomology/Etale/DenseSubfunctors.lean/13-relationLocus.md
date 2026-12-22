@@ -40,9 +40,9 @@ content_hash: f9f607af684f
 
 **Used by:**
 - [`relationLocus_sum_eq_zero`](14-relationLocus_sum_eq_zero-and-1-more.md#frag-248d3d3d)
-- [`H.sum_map_eq_zero_of_relationLocus`](15-H.sum_map_eq_zero_of_relationLocus.md#frag-2f3f6f3f)
-- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
+- [`H.sum_map_eq_zero_of_relationLocus`](15-H.sum_map_eq_zero_of_relationLocus.md#frag-991e7fec)
 - [`sum_linearFrob_apply_eq_zero`](../../../PadicComparison/CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-c3fbc3cf) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 <!-- /frag:links -->
 
 <a id="frag-07463ef7"></a>

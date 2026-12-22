@@ -48,7 +48,7 @@
 | 36 | [`smul_apply_eq_zero_of_mem_conjDualHom`](36-smul_apply_eq_zero_of_mem_conjDualHom.md) | lemma | 737–752 | — | — | ⬜ | *not described yet* |
 | 37 | [`congruenceTerm_le`](37-congruenceTerm_le.md) | lemma | 755–788 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TameSelmerCocycles.lean](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/README.md) · [SelmerLevels.lean](../../../../Lib/ClassField/GreenbergWiles/SelmerLevels.lean/README.md) · [CoefficientRings.lean](../../../../Lib/General/NumberTheory/CoefficientRings.lean/README.md) · [AuxiliaryPrimes.lean](../AuxiliaryPrimes.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/README.md) · [`src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`](../../../../Lib/ClassField/GreenbergWiles/SelmerLevels.lean/README.md) · [`src/Lib/General/NumberTheory/CoefficientRings.lean`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/README.md) · [`src/New/Congruences/Selmer/AuxiliaryPrimes.lean`](../AuxiliaryPrimes.lean/README.md)
 
-**Used by files:** [Count.lean](../Count.lean/README.md) · [MainSummands.lean](../MainSummands.lean/README.md) · [OneSystem.lean](../OneSystem.lean/README.md)
+**Used by files:** [`src/New/Congruences/Selmer/Count.lean`](../Count.lean/README.md) · [`src/New/Congruences/Selmer/MainSummands.lean`](../MainSummands.lean/README.md) · [`src/New/Congruences/Selmer/OneSystem.lean`](../OneSystem.lean/README.md)
 <!-- /frag:index -->

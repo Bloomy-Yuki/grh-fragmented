@@ -44,18 +44,18 @@ content_hash: 5d26b44e631a
 - [`IsClassFunction.exists_eq_mul_groupAlgElem_mul`](38-IsClassFunction.exists_eq_mul_groupAlgElem_mul.md#frag-535a1172)
 
 **Used by:**
-- [`induceClassFn_mem_virtualChars`](../../../LocalGL/Shintani/CosetRootChoice.lean/06-induceClassFn_mem_virtualChars.md#frag-2807274e) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
-- [`IsLabel.isIrreducibleChar_labelChar`](../../../LocalGL/Green/LabelCharacters.lean/11-IsLabel.isIrreducibleChar_labelChar.md#frag-30bd3882) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`lift_brauerLift_pow_of_forall_eq_one`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/09-lift_brauerLift_pow_of_forall_eq_one.md#frag-8d92af93) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`exists_baseChange_hasLabel`](../../../GaloisRep/BaseChange/ShintaniLift.lean/09-exists_baseChange_hasLabel.md#frag-f4fdb9b5) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`IsLabel.isIrreducibleChar_labelChar`](../../../LocalGL/Green/LabelCharacters.lean/11-IsLabel.isIrreducibleChar_labelChar.md#frag-30bd3882) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`induceClassFn_mem_virtualChars`](../../../LocalGL/Shintani/CosetRootChoice.lean/06-induceClassFn_mem_virtualChars.md#frag-2807274e) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
 - [`IsIrreducibleChar.extend_semidirect`](../../../LocalGL/Shintani/CosetRootChoice.lean/11-IsIrreducibleChar.extend_semidirect.md#frag-f6613d31) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
+- [`lift_brauerLift_pow_of_forall_eq_one`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/09-lift_brauerLift_pow_of_forall_eq_one.md#frag-8d92af93) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-1a80c5fa"></a>
 ## 1 · `isIrreducibleChar_and_mem_virtualChars_and_exists_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0d737f1c560c noted=0d737f1c560c -->

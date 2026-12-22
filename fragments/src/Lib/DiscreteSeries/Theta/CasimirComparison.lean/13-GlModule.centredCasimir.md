@@ -41,15 +41,15 @@ content_hash: cd40f1a22b78
 
 **Used by:**
 - [`GlModule.centredCasimir_apply`](14-GlModule.centredCasimir_apply.md#frag-5c21a857)
-- [`centredCasimir_swap_oscRows`](23-centredCasimir_swap_oscRows.md#frag-85543ec6)
 - [`centredCasimir_oscRows`](22-centredCasimir_oscRows.md#frag-8bce72f4)
+- [`centredCasimir_swap_oscRows`](23-centredCasimir_swap_oscRows.md#frag-85543ec6)
 <!-- /frag:links -->
 
 <a id="frag-9e467b4b"></a>
 ## 1 · `GlModule.centredCasimir` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b253c8aa6dd1 noted=b253c8aa6dd1 -->

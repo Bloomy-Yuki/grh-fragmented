@@ -33,7 +33,7 @@
 | 21 | [`IsTriangle.inner_weightedChain_succ`](21-IsTriangle.inner_weightedChain_succ.md) | lemma | 434–467 | — | — | ⬜ | *not described yet* |
 | 22 | [`IsTriangle.exists_inner_weightedChain_eq`](22-IsTriangle.exists_inner_weightedChain_eq.md) | lemma | 470–537 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [RowChain.lean](../../../UpperBound/Objects/RowChain.lean/README.md)
+**Uses files:** [`src/New/UpperBound/Objects/RowChain.lean`](../../../UpperBound/Objects/RowChain.lean/README.md)
 
-**Used by files:** [ChainNorms.lean](../ChainNorms.lean/README.md)
+**Used by files:** [`src/New/Determinant/Chain/ChainNorms.lean`](../ChainNorms.lean/README.md)
 <!-- /frag:index -->

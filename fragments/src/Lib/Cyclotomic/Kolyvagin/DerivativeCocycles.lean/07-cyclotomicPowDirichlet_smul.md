@@ -43,11 +43,11 @@ content_hash: 498faec74aeb
 - [`cyclotomicCharMod_eq_of_dvd`](../../../ClassField/Places/DecompositionCyclotomic.lean/09-cyclotomicCharMod_eq_of_dvd-and-1-more.md#frag-773a8d75) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 
 **Used by:**
-- [`cyclotomicPowDirichlet_smul_eq_self`](../ReciprocityComponentBounds.lean/03-cyclotomicPowDirichlet_smul_eq_self.md#frag-01027c0f) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily`](34-derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily.md#frag-1bd0b674)
-- [`sub_one_smul_sum_eq_zero`](18-sub_one_smul_sum_eq_zero.md#frag-5fb7ff98)
-- [`apply_conj_eq_smul_of_cyclotomicCharMod_eq`](../ReciprocityComponentBounds.lean/10-apply_conj_eq_smul_of_cyclotomicCharMod_eq.md#frag-7d172771) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`cyclotomicPowDirichlet_smul_derivativeSum`](14-cyclotomicPowDirichlet_smul_derivativeSum.md#frag-a901a6c1)
+- [`sub_one_smul_sum_eq_zero`](18-sub_one_smul_sum_eq_zero.md#frag-5fb7ff98)
+- [`derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily`](34-derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily.md#frag-1bd0b674)
+- [`cyclotomicPowDirichlet_smul_eq_self`](../ReciprocityComponentBounds.lean/03-cyclotomicPowDirichlet_smul_eq_self.md#frag-01027c0f) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`apply_conj_eq_smul_of_cyclotomicCharMod_eq`](../ReciprocityComponentBounds.lean/10-apply_conj_eq_smul_of_cyclotomicCharMod_eq.md#frag-7d172771) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`reciprocity_mod_ell`](../ReciprocityComponentBounds.lean/17-reciprocity_mod_ell.md#frag-b983ef6f) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 <!-- /frag:links -->
 

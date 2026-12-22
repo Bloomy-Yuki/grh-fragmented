@@ -44,16 +44,16 @@ content_hash: c302630901a9
 
 **Used by:**
 - [`isAdelicHol_star_goodForms`](../ProductsSpan.lean/22-isAdelicHol_star_goodForms.md#frag-91884ed5) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`polyVector_letterPoly_mem_holomorphicData`](../ThreeExchanges.lean/32-polyVector_letterPoly_mem_holomorphicData.md#frag-ad780644) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`integral_mul_sum_choiceFn_eq_zero`](../ProductsSpan.lean/23-integral_mul_sum_choiceFn_eq_zero.md#frag-b1a9ee5b) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`eq_zero_of_integral_choiceFn_thetaKernelPairing`](../ProductsSpan.lean/24-eq_zero_of_integral_choiceFn_thetaKernelPairing.md#frag-fbfa1b9f) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`polyVector_letterPoly_mem_holomorphicData`](../ThreeExchanges.lean/32-polyVector_letterPoly_mem_holomorphicData.md#frag-ad780644) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-d7812df4"></a>
 ## 1 · `isPosFirstOrder_orderW` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5e658efb4d4d noted=5e658efb4d4d -->

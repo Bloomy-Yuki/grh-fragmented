@@ -39,17 +39,17 @@ content_hash: e41e4ebbbcc8
 - [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`mem_integralBelow`, `X_mul_mem_integralBelow`, `integralBelow_anti`, `subst_seriesToCp_mem_integralBelow`](27-mem_integralBelow-and-4-more.md#frag-3c955898)
-- [`norm_coeff_le_one_of_lt`](../FormalParameter.lean/11-norm_coeff_le_one_of_lt.md#frag-516e998d) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
-- [`mem_range_seriesToCp_of_rescale_eq`](28-mem_range_seriesToCp_of_rescale_eq.md#frag-8475cbc0)
 - [`rescale_mem_range_seriesToCp`](../FormalParameter.lean/10-rescale_mem_range_seriesToCp.md#frag-a5c60edc) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`norm_coeff_le_one_of_lt`](../FormalParameter.lean/11-norm_coeff_le_one_of_lt.md#frag-516e998d) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`mem_integralBelow`, `X_mul_mem_integralBelow`, `subst_seriesToCp_mem_integralBelow`, `integralBelow_anti`](27-mem_integralBelow-and-4-more.md#frag-3c955898)
+- [`mem_range_seriesToCp_of_rescale_eq`](28-mem_range_seriesToCp_of_rescale_eq.md#frag-8475cbc0)
 <!-- /frag:links -->
 
 <a id="frag-d449dadc"></a>
 ## 1 · `integralBelow` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=96fded8c3877 noted=96fded8c3877 -->

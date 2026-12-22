@@ -46,8 +46,8 @@ content_hash: c48888597ab1
 - [`realDepth_nonneg`](../RealPlaceGauge.lean/47-lengthAt_nonneg-and-3-more.md#frag-616691ad) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 
 **Used by:**
-- [`formConst_mul_setLIntegral_compl_positionBall_le`](21-formConst_mul_setLIntegral_compl_positionBall_le.md#frag-5a4f2df4)
 - [`isShell_dyadicShell`](19-isShell_dyadicShell.md#frag-db3204ba)
+- [`formConst_mul_setLIntegral_compl_positionBall_le`](21-formConst_mul_setLIntegral_compl_positionBall_le.md#frag-5a4f2df4)
 <!-- /frag:links -->
 
 <a id="frag-e47f890c"></a>

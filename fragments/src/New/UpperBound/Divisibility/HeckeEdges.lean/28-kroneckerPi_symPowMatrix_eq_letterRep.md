@@ -59,7 +59,7 @@ content_hash: ef50503e64e3
 ## 1 · `kroneckerPi_symPowMatrix_eq_letterRep` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=47a6d79f37f4 noted=47a6d79f37f4 -->

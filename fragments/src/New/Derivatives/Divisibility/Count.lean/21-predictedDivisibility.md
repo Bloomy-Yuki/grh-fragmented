@@ -41,24 +41,24 @@ content_hash: 769c64686a12
 - [`positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-3469fc96) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 
 **Used by:**
-- [`norm_jet_minorProd_le_of_hasNormalForm`](33-norm_jet_minorProd_le_of_hasNormalForm.md#frag-00980006)
-- [`norm_schurJet_jetSeries_le_of_charges`](../../Vacuum/Divisibility.lean/07-norm_schurJet_jetSeries_le_of_charges.md#frag-00d3217e) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`mem_raises_neg_divisibilityBound`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/03-mem_raises_neg_divisibilityBound.md#frag-34ad32ba) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`le_divisibilityBound`](../../../UpperBound/Divisibility/JetExponent.lean/22-le_divisibilityBound.md#frag-46b54f10) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 - [`mul_tsum_deductionAt`](29-mul_tsum_deductionAt.md#frag-4875c66a)
-- [`norm_jet_minorProd_jetSeries_le`](../../Vacuum/Divisibility.lean/06-norm_jet_minorProd_jetSeries_le.md#frag-60d2063a) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`sub_le_predictedDivisibility`](../../../UpperBound/Divisibility/JetExponent.lean/19-sub_le_predictedDivisibility.md#frag-8f6ab8ca) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 - [`mul_sum_deductionTerm_le`](30-mul_sum_deductionTerm_le.md#frag-9938233a)
-- [`mem_raises_predictedDivisibility`](../../../UpperBound/Kernels/ThetaLiftGauge.lean/12-mem_raises_predictedDivisibility.md#frag-b134312c) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
-- [`divisibilityBound`](../../../UpperBound/Divisibility/JetExponent.lean/02-lowColumns-and-3-more.md#frag-d7a13817) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 - [`norm_jet_minorProd_le_of_charges`](32-norm_jet_minorProd_le_of_charges.md#frag-e8919968)
+- [`norm_jet_minorProd_le_of_hasNormalForm`](33-norm_jet_minorProd_le_of_hasNormalForm.md#frag-00980006)
+- [`norm_jet_minorProd_jetSeries_le`](../../Vacuum/Divisibility.lean/06-norm_jet_minorProd_jetSeries_le.md#frag-60d2063a) · `src/New/Derivatives/Vacuum/Divisibility.lean`
+- [`norm_schurJet_jetSeries_le_of_charges`](../../Vacuum/Divisibility.lean/07-norm_schurJet_jetSeries_le_of_charges.md#frag-00d3217e) · `src/New/Derivatives/Vacuum/Divisibility.lean`
+- [`divisibilityBound`](../../../UpperBound/Divisibility/JetExponent.lean/02-lowColumns-and-3-more.md#frag-d7a13817) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`sub_le_predictedDivisibility`](../../../UpperBound/Divisibility/JetExponent.lean/19-sub_le_predictedDivisibility.md#frag-8f6ab8ca) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`le_divisibilityBound`](../../../UpperBound/Divisibility/JetExponent.lean/22-le_divisibilityBound.md#frag-46b54f10) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`mem_raises_neg_divisibilityBound`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/03-mem_raises_neg_divisibilityBound.md#frag-34ad32ba) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`mem_raises_predictedDivisibility`](../../../UpperBound/Kernels/ThetaLiftGauge.lean/12-mem_raises_predictedDivisibility.md#frag-b134312c) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 <!-- /frag:links -->
 
 <a id="frag-ad04f1be"></a>
 ## 1 · `predictedDivisibility` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=421b287e0047 noted=421b287e0047 -->

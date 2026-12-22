@@ -45,15 +45,15 @@ content_hash: a7360650c670
 
 **Used by:**
 - [`exists_lift_of_mem_liftIdeal`](../CupProductBound.lean/30-exists_lift_of_mem_liftIdeal.md#frag-4787c0a5) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`coordRetract_of_mem_kisinLoc`](48-coordRetract_of_mem_kisinLoc.md#frag-c5b6d0c5)
 - [`coordRetract_sum`](47-coordRetract_sum.md#frag-eef5772d)
+- [`coordRetract_of_mem_kisinLoc`](48-coordRetract_of_mem_kisinLoc.md#frag-c5b6d0c5)
 <!-- /frag:links -->
 
 <a id="frag-a7c32ab0"></a>
 ## 1 · `coordRetract_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f1333efefcf9 noted=f1333efefcf9 -->

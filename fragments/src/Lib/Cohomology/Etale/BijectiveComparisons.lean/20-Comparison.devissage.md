@@ -45,10 +45,10 @@ content_hash: 9ec57352080d
 - [`H.subsingleton_of_id_eq_zero`](18-IsClosedClass.iff_of_isIso-and-1-more.md#frag-32150de6)
 
 **Used by:**
-- [`one_tmul_eq_zero_of_tensorPush`](../../../PadicComparison/Descent/AlmostDescent.lean/17-one_tmul_eq_zero_of_tensorPush.md#frag-034f5b4f) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`Comparison.isClosedClass`](../../../General/Geometry/EtaleCharts.lean/56-Comparison.isClosedClass.md#frag-20e3f767) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`bijectiveUpTo_of_cech_pred`](40-bijectiveUpTo_of_cech_pred.md#frag-813bee78)
 - [`sliceEquiv`](../../TorsionTheories.lean/18-sliceEquiv.md#frag-a83f1f84) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`Comparison.isClosedClass`](../../../General/Geometry/EtaleCharts.lean/56-Comparison.isClosedClass.md#frag-20e3f767) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`one_tmul_eq_zero_of_tensorPush`](../../../PadicComparison/Descent/AlmostDescent.lean/17-one_tmul_eq_zero_of_tensorPush.md#frag-034f5b4f) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 <!-- /frag:links -->
 
 <a id="frag-cd85cadb"></a>

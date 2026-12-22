@@ -46,17 +46,17 @@ content_hash: fdf75cb340f5
 - [`normalizedDescent_eq_inner_vectorKernelForm`](../../../Determinant/Norms/VectorKernel.lean/10-normalizedDescent_eq_inner_vectorKernelForm.md#frag-f2a2e25c) · `src/New/Determinant/Norms/VectorKernel.lean`
 
 **Used by:**
-- [`CriticalPair.smul_apply_trivialLiftClassSum`](../TwistedValueHeights.lean/08-CriticalPair.smul_apply_trivialLiftClassSum.md#frag-6445269f) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent`](../CentralAction.lean/12-LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent.md#frag-70bbd54a) · `src/New/OneLift/HeckeValues/CentralAction.lean`
 - [`inner_trivialLift`](22-inner_trivialLift.md#frag-ae5d3fb9)
 - [`LValueData.trivialLift_eq_smul_thetaLift`](../CharacterLiftNorm.lean/07-LValueData.trivialLift_eq_smul_thetaLift.md#frag-db27a3d8) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`CriticalPair.smul_apply_trivialLiftClassSum`](../TwistedValueHeights.lean/08-CriticalPair.smul_apply_trivialLiftClassSum.md#frag-6445269f) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-997f1010"></a>
 ## 1 · `normalizedDescent_eq_inner_kernelForm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4501e59531f5 noted=4501e59531f5 -->

@@ -41,16 +41,16 @@ content_hash: 9f7c7d7d8a9a
 - [`chosenPlacesAndConj`](02-chosenPlacesAndConj.md#frag-40c46a51)
 
 **Used by:**
+- [`b_pow_ten_le_q`](04-b_pow_ten_le_q.md#frag-d9f49c09)
 - [`IsFillingData.exists_intermediateGroup_one_place`](16-IsFillingData.exists_intermediateGroup_one_place.md#frag-5b0a6fa3)
 - [`sum_norm_reducedCharMean_sq_le`](../../Unfolding/Moments.lean/35-sum_norm_reducedCharMean_sq_le.md#frag-5b71d86c) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`b_pow_ten_le_q`](04-b_pow_ten_le_q.md#frag-d9f49c09)
 <!-- /frag:links -->
 
 <a id="frag-1600ecd2"></a>
 ## 1 · `mem_chosenPlacesAndConj` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c5857bc2a18d noted=c5857bc2a18d -->

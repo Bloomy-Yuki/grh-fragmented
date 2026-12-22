@@ -48,28 +48,28 @@ content_hash: 9950ca2289f2
 - [`principalMinor_eq_det`](07-principalMinor_eq_det.md#frag-6d9ef95e)
 
 **Used by:**
-- [`weightMinors_eq_det_zpow_mul_prod`](../MinorProducts.lean/04-weightMinors_eq_det_zpow_mul_prod.md#frag-245cae8c) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
-- [`norm_det_blockDiagPart_pow_le`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/09-norm_det_blockDiagPart_pow_le.md#frag-6f38fb8b) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`principalMinor_posBlockEmb_eq_one`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/05-principalMinor_posBlockEmb_eq_one-and-2-more.md#frag-7a057d8d) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`weightMinors_unitary_inv`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/02-weightMinors_unitary_inv.md#frag-a86079e7) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`realPairWeil_ratEmbed_inv_polyVector`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/14-realPairWeil_ratEmbed_inv_polyVector.md#frag-af12b5be) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
-- [`exists_mul_eq_circle_mean`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/15-exists_mul_eq_circle_mean.md#frag-c865c617) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`norm_det_blockDiagPart_pow_le`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/09-norm_det_blockDiagPart_pow_le.md#frag-6f38fb8b) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`weightMinors_eq_det_zpow_mul_prod`](../MinorProducts.lean/04-weightMinors_eq_det_zpow_mul_prod.md#frag-245cae8c) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 - [`realPairWeil_schurCoeffPoly`](../../../Weil/CompactLift/ThetaKernelDefs.lean/14-realPairWeil_schurCoeffPoly.md#frag-cd2f51c5) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`principalMinor_posBlockEmb_eq_det`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/04-principalMinor_posBlockEmb_eq_det.md#frag-de707717) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`modKernelStdSpace_embFin_mul`](../../../../New/UpperBound/Kernels/DefiniteKernelSize.lean/02-modKernelStdSpace_embFin_mul.md#frag-e0761bba) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
+- [`principalMinor_posBlockEmb_eq_one`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/05-principalMinor_posBlockEmb_eq_one-and-2-more.md#frag-7a057d8d) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`realPairWeil_stackedDetProd`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/10-realPairWeil_stackedDetProd.md#frag-e2eb15a4) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`exists_mul_eq_circle_mean`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/15-exists_mul_eq_circle_mean.md#frag-c865c617) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`realPairWeil_ratEmbed_inv_polyVector`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/14-realPairWeil_ratEmbed_inv_polyVector.md#frag-af12b5be) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
+- [`modKernelStdSpace_embFin_mul`](../../../../New/UpperBound/Kernels/DefiniteKernelSize.lean/02-modKernelStdSpace_embFin_mul.md#frag-e0761bba) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
 - [`weightMinors_add_ite`](../MinorProducts.lean/07-weightMinors_add_ite.md#frag-1ee9a06f) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 - [`_root_.New.realPairWeil_one_polyVector`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/40-_root_.New.realPairWeil_one_polyVector.md#frag-7cb5c857) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`U.principalMinor_coe_inv`](12-U.principalMinor_coe_inv.md#frag-5d9e3d56)
-- [`Fock.realMultiplier_of_mem_blockDiagAlg`](../../../Weil/DualPair/WeilAction.lean/22-Fock.realMultiplier_of_mem_blockDiagAlg.md#frag-b266e091) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`realPairWeil_tateVector`](../../../SiegelWeil/Tower/TestVector.lean/18-realPairWeil_tateVector.md#frag-e60681dc) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`Fock.realMultiplier_of_mem_blockDiagAlg`](../../../Weil/DualPair/WeilAction.lean/22-Fock.realMultiplier_of_mem_blockDiagAlg.md#frag-b266e091) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`flipCoords_map_omega`](../../../Weil/DualPair/Flip.lean/05-flipCoords_map_omega.md#frag-3f12cc95) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`weightMinors_mul_eq_of_zero_weight_block`](../../../../New/Appendix/DiscreteSeries/Localization.lean/19-weightMinors_mul_eq_of_zero_weight_block.md#frag-35bbc4f6) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`New.Orbital.sq_norm_mul_norm_prod_sub_le`](../../../DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean/09-New.Orbital.sq_norm_mul_norm_prod_sub_le.md#frag-914ca194) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`IsKDominant.weightMinors_mul_borel`](../../../DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/17-IsKDominant.weightMinors_mul_borel.md#frag-42572cf3) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`weightMinors_diagonal_mul`](../MinorProducts.lean/09-weightMinors_diagonal_mul.md#frag-5d8e74ef) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
-- [`New.Orbital.sq_norm_mul_norm_prod_sub_le`](../../../DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean/09-New.Orbital.sq_norm_mul_norm_prod_sub_le.md#frag-914ca194) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`weilMultiplier_mul_of_mem_maxCompact`](../../../Weil/DualPair/WeilAction.lean/25-weilMultiplier_mul_of_mem_maxCompact.md#frag-9ab6db03) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`realPairWeil_polyVector`](../../../Weil/DualPair/WeilAction.lean/29-realPairWeil_polyVector.md#frag-a0e2d909) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`weightMinors_mul_eq_of_zero_weight_block`](../../../../New/Appendix/DiscreteSeries/Localization.lean/19-weightMinors_mul_eq_of_zero_weight_block.md#frag-35bbc4f6) · `src/New/Appendix/DiscreteSeries/Localization.lean`
 - [`_root_.New.weilMultiplier_fromBlocks`](../../../Weil/Construction/ProductsAndTransport.lean/09-_root_.New.weilMultiplier_fromBlocks.md#frag-8501958b) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`principalMinor_kronecker_one`](../../../Weil/Fock/OscillatorPair.lean/26-principalMinor_kronecker_one.md#frag-8ec980b4) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 <!-- /frag:links -->

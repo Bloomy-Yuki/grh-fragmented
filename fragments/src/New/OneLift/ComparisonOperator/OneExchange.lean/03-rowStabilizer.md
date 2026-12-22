@@ -40,17 +40,17 @@ content_hash: 5e368123878b
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
+- [`rowFixingLevel`](../GluedLattices.lean/14-kernelVector-and-1-more.md#frag-ef045309) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`columnDatum_mul_ite_eq_ite_mem_rowStabilizer`](05-columnDatum_mul_ite_eq_ite_mem_rowStabilizer.md#frag-2e74e120)
 - [`stdClassSum_rowStabilizer_eq`](17-stdClassSum_rowStabilizer_eq.md#frag-3e748f3f)
 - [`stdClassSum_thirdExchangeKernel_eq_productDatum`](../ThreeExchanges.lean/29-stdClassSum_thirdExchangeKernel_eq_productDatum.md#frag-e46fb787) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`rowFixingLevel`](../GluedLattices.lean/14-kernelVector-and-1-more.md#frag-ef045309) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-d97c92d6"></a>
 ## 1 · `rowStabilizer` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e8788e7abaec noted=e8788e7abaec -->

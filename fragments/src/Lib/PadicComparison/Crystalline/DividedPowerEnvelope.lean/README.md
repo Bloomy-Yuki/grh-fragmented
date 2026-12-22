@@ -31,7 +31,7 @@
 | 19 | [`koszulExact_baseChange_of_sub_comp_eq_smul`](19-koszulExact_baseChange_of_sub_comp_eq_smul.md) | lemma | 472–515 | — | — | ⬜ | *not described yet* |
 | 20 | [`koszulExact_pd_line`](20-koszulExact_pd_line.md) | lemma | 518–616 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Completion.lean](../../Completion.lean/README.md) · [ToricTower.lean](../../ToricTower.lean/README.md)
+**Uses files:** [`src/Lib/PadicComparison/Completion.lean`](../../Completion.lean/README.md) · [`src/Lib/PadicComparison/ToricTower.lean`](../../ToricTower.lean/README.md)
 
-**Used by files:** [ComparisonMap.lean](../ComparisonMap.lean/README.md)
+**Used by files:** [`src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`](../ComparisonMap.lean/README.md)
 <!-- /frag:index -->

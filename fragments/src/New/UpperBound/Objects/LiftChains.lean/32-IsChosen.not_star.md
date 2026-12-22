@@ -50,7 +50,7 @@ content_hash: 4722dc1ea7a2
 ## 1 · `IsChosen.not_star` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ff7ca3dcd8b3 noted=ff7ca3dcd8b3 -->

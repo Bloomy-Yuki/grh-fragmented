@@ -37,10 +37,12 @@ content_hash: 3a42d4b3aff6
 
 **Depends on:**
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsUnitary`](../../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`sphericalAt`](04-sphericalAt.md#frag-c4595a11)
 - [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008)
+- [`IsUnitary.le_span_joint_eigenvectors`](17-IsUnitary.le_span_joint_eigenvectors.md#frag-2db571de)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -49,7 +51,7 @@ content_hash: 3a42d4b3aff6
 ## 1 · `IsUnitary.le_span_hecke_eigenvectors` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=95af6888a57e noted=95af6888a57e -->
@@ -75,7 +77,7 @@ lemma IsUnitary.le_span_hecke_eigenvectors [Module ℂ W] {π : Representation �
 
 end SplitHecke
 ```
-<sub>`frag:404e9099` · L368–387 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`sphericalAt`](04-sphericalAt.md#frag-c4595a11), [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008)</sub>
+<sub>`frag:404e9099` · L368–387 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsUnitary`](../../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`sphericalAt`](04-sphericalAt.md#frag-c4595a11), [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`IsUnitary.le_span_joint_eigenvectors`](17-IsUnitary.le_span_joint_eigenvectors.md#frag-2db571de)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

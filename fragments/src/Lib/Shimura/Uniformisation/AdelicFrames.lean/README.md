@@ -43,7 +43,7 @@
 | 31 | [`IsPeriodMap.complexMul`](31-IsPeriodMap.complexMul.md) | def | 658–678 | — | — | ⬜ | *not described yet* |
 | 32 | [`New.Variety.exists_matrix_torsionClass_eq`](32-New.Variety.exists_matrix_torsionClass_eq.md) | lemma | 681–742 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [StrongApproximation.lean](../../../Adelic/Adeles/StrongApproximation.lean/README.md) · [Basic.lean](../../../Cohomology/Etale/Basic.lean/README.md) · [HaarModulus.lean](../../../General/Measure/HaarModulus.lean/README.md) · [AppellHumbertData.lean](../../ComplexTheta/AppellHumbertData.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Adeles/StrongApproximation.lean`](../../../Adelic/Adeles/StrongApproximation.lean/README.md) · [`src/Lib/Cohomology/Etale/Basic.lean`](../../../Cohomology/Etale/Basic.lean/README.md) · [`src/Lib/General/Measure/HaarModulus.lean`](../../../General/Measure/HaarModulus.lean/README.md) · [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`](../../ComplexTheta/AppellHumbertData.lean/README.md)
 
-**Used by files:** [LatticeCovolumes.lean](../../../General/NumberTheory/LatticeCovolumes.lean/README.md) · [HeckeData.lean](../../HeckeTower/HeckeData.lean/README.md) · [PELThetaTori.lean](../../ThetaModuli/PELThetaTori.lean/README.md) · [ThetaDictionary.lean](../../../Weil/Construction/ThetaDictionary.lean/README.md)
+**Used by files:** [`src/Lib/General/NumberTheory/LatticeCovolumes.lean`](../../../General/NumberTheory/LatticeCovolumes.lean/README.md) · [`src/Lib/Shimura/HeckeTower/HeckeData.lean`](../../HeckeTower/HeckeData.lean/README.md) · [`src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`](../../ThetaModuli/PELThetaTori.lean/README.md) · [`src/Lib/Weil/Construction/ThetaDictionary.lean`](../../../Weil/Construction/ThetaDictionary.lean/README.md)
 <!-- /frag:index -->

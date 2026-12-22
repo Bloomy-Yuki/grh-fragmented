@@ -54,7 +54,7 @@ content_hash: f041420089e7
 ## 1 · `even_gridParam_add_card_sub_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e0c07fce51a4 noted=e0c07fce51a4 -->

@@ -40,16 +40,16 @@ content_hash: 6854e9867c92
 - [`oppositeIndex_oppositeIndex`](../FloorGroups.lean/04-floorOf_level_cases-and-2-more.md#frag-03dfa5c6) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`leFibreMeasure_dualPoint`](18-leFibreMeasure_dualPoint.md#frag-5a184796)
 - [`range_oppositeIndex_val`](05-range_oppositeIndex_val.md#frag-a4edcbca)
 - [`leFibreMeasure_frameVector`](14-leFibreMeasure_frameVector.md#frag-dbd8ece9)
+- [`leFibreMeasure_dualPoint`](18-leFibreMeasure_dualPoint.md#frag-5a184796)
 <!-- /frag:links -->
 
 <a id="frag-3673c6a0"></a>
 ## 1 · `involutive_oppositeIndex` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=16a387969e64 noted=16a387969e64 -->

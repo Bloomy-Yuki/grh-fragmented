@@ -35,16 +35,15 @@ content_hash: 484b9ee13b19
 <!-- frag:links -->
 **Source:** [`src/New/Spanning/Unfolding/ReducedGroups.lean` L2–30](../../../../../../src/New/Spanning/Unfolding/ReducedGroups.lean#L2-L30) · **File overview:** [ReducedGroups.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Spanning/Unfolding/Climbing.lean`](../Climbing.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-9d5c5d90"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eedf2b4e7ce6 noted=eedf2b4e7ce6 -->
@@ -55,10 +54,7 @@ import New.Spanning.Unfolding.Climbing
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-a8b3678b"></a>

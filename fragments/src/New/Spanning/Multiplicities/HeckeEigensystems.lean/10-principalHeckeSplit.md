@@ -47,16 +47,16 @@ content_hash: fe8d4e14c656
 - [`heckeSplit_mem_principalForms`](09-principalForms_le_sphericalAt-and-1-more.md#frag-ba2f30c5)
 
 **Used by:**
+- [`coe_principalHeckeSplit_apply`](11-coe_principalHeckeSplit_apply.md#frag-df0634a4)
 - [`principalHeckeSplit_mem_heckeAlgebra`](18-principalHeckeSplit_mem_heckeAlgebra.md#frag-730077e6)
 - [`heckeOperator`](19-heckeOperator.md#frag-ba915649)
-- [`coe_principalHeckeSplit_apply`](11-coe_principalHeckeSplit_apply.md#frag-df0634a4)
 <!-- /frag:links -->
 
 <a id="frag-2d20de70"></a>
 ## 1 · `principalHeckeSplit` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3b4f5f1db2ef noted=3b4f5f1db2ef -->

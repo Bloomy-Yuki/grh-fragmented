@@ -39,7 +39,7 @@
 | 27 | [`pos_of_mem_spectrum_add_star`](27-pos_of_mem_spectrum_add_star.md) | lemma | 424–442 | — | — | ⬜ | *not described yet* |
 | 28 | [`isAccretive_of_norm_sub_one_lt`](28-isAccretive_of_norm_sub_one_lt.md) | lemma | 445–456 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Defs.lean](../../../DiscreteSeries/FlenstedJensen/Defs.lean/README.md) · [AppellHumbertData.lean](../../../Shimura/ComplexTheta/AppellHumbertData.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/README.md) · [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/README.md)
 
-**Used by files:** [PolynomialVectors.lean](../../../Weil/Fock/PolynomialVectors.lean/README.md) · [MinorSecondOrder.lean](../../../../New/Appendix/DiscreteSeries/MinorSecondOrder.lean/README.md) · [SteepParameters.lean](../../../../New/Appendix/DiscreteSeries/SteepParameters.lean/README.md)
+**Used by files:** [`src/Lib/Weil/Fock/PolynomialVectors.lean`](../../../Weil/Fock/PolynomialVectors.lean/README.md) · [`src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`](../../../../New/Appendix/DiscreteSeries/MinorSecondOrder.lean/README.md) · [`src/New/Appendix/DiscreteSeries/SteepParameters.lean`](../../../../New/Appendix/DiscreteSeries/SteepParameters.lean/README.md)
 <!-- /frag:index -->

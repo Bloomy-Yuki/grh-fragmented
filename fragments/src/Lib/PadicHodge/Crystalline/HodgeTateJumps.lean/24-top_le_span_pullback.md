@@ -39,8 +39,8 @@ content_hash: 8f97dc8c7d18
 - [`evalOnBasis`](../HodgeTateForms.lean/02-evalOnBasis-and-1-more.md#frag-1f73b894) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
 
 **Used by:**
-- [`IsPotentiallyCrystalline.sum_jump_eq_jump_overZp`](30-IsPotentiallyCrystalline.sum_jump_eq_jump_overZp.md#frag-006bc566)
 - [`exists_jump_of_linearIndependent`](25-exists_jump_of_linearIndependent.md#frag-9e0784ef)
+- [`IsPotentiallyCrystalline.sum_jump_eq_jump_overZp`](30-IsPotentiallyCrystalline.sum_jump_eq_jump_overZp.md#frag-006bc566)
 <!-- /frag:links -->
 
 <a id="frag-0444300b"></a>

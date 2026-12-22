@@ -41,7 +41,7 @@
 | 29 | [`IsHolOfWeight.circle_mean_weightMinors`](29-IsHolOfWeight.circle_mean_weightMinors.md) | theorem | 724–788 | — | — | ⬜ | *not described yet* |
 | 30 | [`IsHolOfWeight.integral_mul_conj_weightMinors`](30-IsHolOfWeight.integral_mul_conj_weightMinors.md) | theorem | 791–828 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MeanValueAndTaylor.lean](../../../General/Analysis/MeanValueAndTaylor.lean/README.md) · [PolarDecomposition.lean](../../../General/LinearAlgebra/PolarDecomposition.lean/README.md)
+**Uses files:** [`src/Lib/General/Analysis/MeanValueAndTaylor.lean`](../../../General/Analysis/MeanValueAndTaylor.lean/README.md) · [`src/Lib/General/LinearAlgebra/PolarDecomposition.lean`](../../../General/LinearAlgebra/PolarDecomposition.lean/README.md)
 
-**Used by files:** [FlagDensities.lean](../../FlenstedJensen/FlagDensities.lean/README.md) · [HighestVectorsAndFiltration.lean](../../Rigidity/HighestVectorsAndFiltration.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`](../../FlenstedJensen/FlagDensities.lean/README.md) · [`src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`](../../Rigidity/HighestVectorsAndFiltration.lean/README.md)
 <!-- /frag:index -->

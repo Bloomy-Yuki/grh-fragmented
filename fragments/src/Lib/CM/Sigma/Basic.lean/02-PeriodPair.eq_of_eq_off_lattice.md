@@ -44,7 +44,7 @@ content_hash: 88bb41590d28
 ## 1 · `PeriodPair.eq_of_eq_off_lattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a25ab03bb221 noted=a25ab03bb221 -->

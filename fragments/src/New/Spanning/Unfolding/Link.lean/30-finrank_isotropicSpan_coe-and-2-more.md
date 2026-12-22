@@ -49,8 +49,8 @@ content_hash: d4f69fc04a0a
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`isotropicSpan_eq_iff_finrank`](../TermStructure.lean/54-isotropicSpan_eq_iff_finrank.md#frag-597e7db6) · `src/New/Spanning/Unfolding/TermStructure.lean`
 - [`CharsAgree.add_finrank_commonIsotropic_eq`](../TermStructure.lean/46-CharsAgree.add_finrank_commonIsotropic_eq.md#frag-74f0cc56) · `src/New/Spanning/Unfolding/TermStructure.lean`
+- [`isotropicSpan_eq_iff_finrank`](../TermStructure.lean/54-isotropicSpan_eq_iff_finrank.md#frag-597e7db6) · `src/New/Spanning/Unfolding/TermStructure.lean`
 - [`mulVec_sub_mem_colSpan_isotropicFramePair`](../../RemainingTerms/Gain.lean/20-mulVec_sub_mem_colSpan_isotropicFramePair.md#frag-28b98e21) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`finrank_link`](33-finrank_link.md#frag-682aca38)
 <!-- /frag:links -->

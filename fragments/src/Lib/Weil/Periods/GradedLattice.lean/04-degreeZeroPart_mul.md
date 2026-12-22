@@ -41,8 +41,8 @@ content_hash: 086a24e1849d
 - [`degreeZeroPart_apply`](03-degreeZeroPart_apply-and-3-more.md#frag-1bde37e7)
 
 **Used by:**
-- [`exists_gram_mul_eq_gram_degreeZeroPart`](11-exists_gram_mul_eq_gram_degreeZeroPart.md#frag-204c4863)
 - [`exists_gram_eq_degreeZeroPart`](07-exists_gram_eq_degreeZeroPart.md#frag-49cecb78)
+- [`exists_gram_mul_eq_gram_degreeZeroPart`](11-exists_gram_mul_eq_gram_degreeZeroPart.md#frag-204c4863)
 - [`exists_isGraded`](12-exists_isGraded.md#frag-f6f074d3)
 <!-- /frag:links -->
 

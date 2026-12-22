@@ -41,18 +41,18 @@ content_hash: 4ec8f7ab165a
 - [`genIndex_eq_card`](16-genIndex_eq_card.md#frag-948204c9)
 
 **Used by:**
-- [`HasLevelLifts.exists_orthogonal_split`](../../../../New/Spanning/RemainingTerms/Cut.lean/05-HasLevelLifts.exists_orthogonal_split.md#frag-06e74d76) · `src/New/Spanning/RemainingTerms/Cut.lean`
 - [`inv_distribHaarChar_GL_eq_genIndex_det`](20-inv_distribHaarChar_GL_eq_genIndex_det.md#frag-189906e0)
 - [`genIndex_det_conj_of_isIntMatrix`](../../NumberTheory/LatticeCovolumes.lean/07-genIndex_det_conj_of_isIntMatrix.md#frag-37d28bf7) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
 - [`genIndex_det_orthogonal_mul_submoduleIndex_sq`](../../NumberTheory/LatticeCovolumes.lean/13-genIndex_det_orthogonal_mul_submoduleIndex_sq.md#frag-85a9fd2c) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
 - [`modulus_det_eq_one`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/11-modulus_det_eq_one.md#frag-96650366) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`HasLevelLifts.exists_orthogonal_split`](../../../../New/Spanning/RemainingTerms/Cut.lean/05-HasLevelLifts.exists_orthogonal_split.md#frag-06e74d76) · `src/New/Spanning/RemainingTerms/Cut.lean`
 <!-- /frag:links -->
 
 <a id="frag-3cecdb72"></a>
 ## 1 · `genIndex_det_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6a1537f4bae9 noted=6a1537f4bae9 -->

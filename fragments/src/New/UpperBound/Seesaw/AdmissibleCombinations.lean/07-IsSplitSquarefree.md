@@ -39,69 +39,69 @@ content_hash: 172dd91106d9
 - [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`neighbourCosetRep_mem_neighbourLattice`](../NeighbourLattice.lean/51-neighbourCosetRep_mem_neighbourLattice.md#frag-0044a2a2) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`semichar_eq_one_of_smul_eq`](../NeighbourVacuum.lean/05-semichar_eq_one_of_smul_eq.md#frag-05071915) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
-- [`idem_conjClosure_mul_neighbourCoeff`](../NeighbourLattice.lean/20-idem_conjClosure_mul_neighbourCoeff.md#frag-0707a39d) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`idem_conjClosure_smul_neighbourTranslation`](../NeighbourLattice.lean/49-idem_conjClosure_smul_neighbourTranslation.md#frag-09e66eed) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`exists_class_star_idem_mul_mem_iff`](../NeighbourLattice.lean/36-exists_class_star_idem_mul_mem_iff.md#frag-102554ab) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`IsSplitSquarefree.one_sub_idem_mul_inv_mem`, `IsSplitSquarefree.natCast_eq_mul_star`, `IsSplitSquarefree.star_mem_integralAdeles`, `IsSplitSquarefree.isConjDisjoint`, `IsSplitSquarefree.mem_integralAdeles`](../NeighbourLattice.lean/11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-11593ad9) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`star_neighbourTranslation_dotProduct_eq_zero`](../NeighbourVacuum.lean/06-star_neighbourTranslation_dotProduct_eq_zero.md#frag-12348647) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
-- [`neighbourCosetRep`](../NeighbourLattice.lean/50-neighbourCosetRep.md#frag-14417a34) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`instance (hπ : IsSplitSquarefree P (N : E) π) (hκ : IsScali…`](../NeighbourLattice.lean/41-instance-h-IsSplitSquarefree-P-N-E-h-IsScali.md#frag-19edfc6e) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`AwayLatticeQuotient`, `awayLattice`, `neighbourLattice`, `latticeUnitary`](../NeighbourLattice.lean/31-kroneckerOne-and-4-more.md#frag-1afdb33c) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`SpansLattice.hasLatticeBounds_or_latticeSplitsAt`](../Sandwich.lean/10-SpansLattice.hasLatticeBounds_or_latticeSplitsAt.md#frag-21b82a21) · `src/New/UpperBound/Seesaw/Sandwich.lean`
-- [`star_idem_mul_neighbour_add_translation`](../NeighbourLattice.lean/35-star_idem_mul_neighbour_add_translation.md#frag-27f33dd7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`latticeUnitary_smul_of_mem_vanishingAbove`](../NeighbourLattice.lean/42-latticeUnitary_smul_of_mem_vanishingAbove.md#frag-2c76a7c2) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRep`](../NeighbourVacuum.lean/15-isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRe.md#frag-2f2298ad) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
-- [`awayLattice_le_weightedTranslations`](../NeighbourLattice.lean/44-awayLattice_le_weightedTranslations.md#frag-34476ac9) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`isSplitSquarefree_piNIdele`](../../Objects/Rows.lean/11-isSplitSquarefree_piNIdele.md#frag-3be57554) · `src/New/UpperBound/Objects/Rows.lean`
-- [`coe_neighbourUnitary`](../NeighbourLattice.lean/25-coe_neighbourUnitary.md#frag-42e22ada) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`mem_lattice_and_stringProj_eq_zero_iff`](../StandardLines.lean/16-mem_lattice_and_stringProj_eq_zero_iff.md#frag-4aa8cda2) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`odd_and_exists_place_of_notMem_latticeMinus`](../StandardLines.lean/23-odd_and_exists_place_of_notMem_latticeMinus.md#frag-4c898881) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`Grading.inclXFin_mem_levelOf`](../GluedLevel.lean/05-Grading.inclXFin_mem_levelOf.md#frag-4d773ac6) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
-- [`exists_finEval_finHeisenbergOp_vacElem`](../AdmissibleEvaluation.lean/22-exists_finEval_finHeisenbergOp_vacElem.md#frag-4f045daa) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`mem_neighbourLattice_iff_of_mem_vanishingAbove`](../NeighbourLattice.lean/43-mem_neighbourLattice_iff_of_mem_vanishingAbove.md#frag-56342f12) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`exists_pole_of_notMem_latticeMinus`](../StandardLines.lean/20-exists_pole_of_notMem_latticeMinus.md#frag-5744049e) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`arrowTensor_doubleLiftGluing`](../NeighbourVacuum.lean/13-arrowTensor_doubleLiftGluing.md#frag-5b35f126) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
-- [`neighbourUnitary`](../NeighbourLattice.lean/24-neighbourUnitary.md#frag-5bb61096) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`star_normNegOne_mul_neighbourCoeff_sub_lastTarget`](../NeighbourLattice.lean/19-star_normNegOne_mul_neighbourCoeff_sub_lastTarget.md#frag-5cff23e0) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`isNeighbourVector_col_neighbourMatrix`](../NeighbourLattice.lean/21-isNeighbourVector_col_neighbourMatrix.md#frag-60d85b96) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`coe_latticeUnitary`, `latticeUnitary_smul`](../NeighbourLattice.lean/40-coe_latticeUnitary-and-1-more.md#frag-6178db30) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`Seesaw.IsSplitSquarefree.v_algebraMap`](../StandardLines.lean/06-Seesaw.IsSplitSquarefree.v_algebraMap.md#frag-623f4179) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`star_mul_neighbourScale_mem`](../NeighbourLattice.lean/13-star_mul_neighbourScale_mem.md#frag-627c3565) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`exists_zeroTermFin_splitting_vacElem_eq_sum`](../AdmissibleEvaluation.lean/23-exists_zeroTermFin_splitting_vacElem_eq_sum.md#frag-66a488d0) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`conjTranspose_iFin_mulVec_mem`](../AdmissibleEvaluation.lean/21-conjTranspose_iFin_mulVec_mem.md#frag-6a1dd367) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`mem_latticePlus_iff`](../StandardLines.lean/15-mem_latticePlus_iff.md#frag-6cbd8543) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`exists_sum_finHeisenbergOp_neighbourTranslation_eq`](../NeighbourVacuum.lean/14-exists_sum_finHeisenbergOp_neighbourTranslation_eq.md#frag-7849da83) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
-- [`exists_add_neighbourTranslation_mem_iff`](../NeighbourLattice.lean/37-exists_add_neighbourTranslation_mem_iff.md#frag-8595ccde) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`exists_place_generates_of_notMem_latticeMinus`](../StandardLines.lean/22-exists_place_generates_of_notMem_latticeMinus.md#frag-93bc96be) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`idem_mul_neighbour_add_translation_mem`](../NeighbourLattice.lean/47-idem_mul_neighbour_add_translation_mem.md#frag-9faf0ae8) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`neighbourTranslation_mem_neighbourLattice`](../NeighbourLattice.lean/46-neighbourTranslation_mem_neighbourLattice.md#frag-a0ff3a58) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`zeroTermLattice_splitting_eq`](../AdmissibleEvaluation.lean/16-zeroTermLattice_splitting_eq.md#frag-a7f7472b) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`latticeUnitary_mulVec_conjTranspose_latticeLift_mulVec`](../AdmissibleEvaluation.lean/20-latticeUnitary_mulVec_conjTranspose_latticeLift_mulVec.md#frag-a8dbb6de) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`map_stringMapFin_latticePlus`](../StandardLines.lean/19-map_stringMapFin_latticePlus.md#frag-abfcc1e0) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`Grading.inclXFin_mem_stdLevel`](../GluedLevel.lean/03-Grading.inclXFin_mem_stdLevel.md#frag-ac240efa) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
-- [`neighbourCoeff_sub_lastSource`](../NeighbourLattice.lean/18-neighbourCoeff_sub_lastSource.md#frag-af2b9516) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`latticeLift_eq_latticeUnitary_add_isotropic`](../AdmissibleEvaluation.lean/14-latticeLift_eq_latticeUnitary_add_isotropic.md#frag-b77d72f3) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 - [`isIntMatrix_latticeLift`](../AdmissibleEvaluation.lean/15-isIntMatrix_latticeLift.md#frag-be3d6a58) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`stringSum_mem_latticePlus_iff`](../StandardLines.lean/18-stringSum_mem_latticePlus_iff.md#frag-bfeda86f) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`Seesaw.IsSplitSquarefree.algebraMap_mem_Ô`](../StandardLines.lean/07-Seesaw.IsSplitSquarefree.algebraMap_mem_O.md#frag-cb1abd17) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`zeroTermLattice_splitting_eq`](../AdmissibleEvaluation.lean/16-zeroTermLattice_splitting_eq.md#frag-a7f7472b) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`latticeUnitary_mulVec_conjTranspose_latticeLift_mulVec`](../AdmissibleEvaluation.lean/20-latticeUnitary_mulVec_conjTranspose_latticeLift_mulVec.md#frag-a8dbb6de) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`conjTranspose_iFin_mulVec_mem`](../AdmissibleEvaluation.lean/21-conjTranspose_iFin_mulVec_mem.md#frag-6a1dd367) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`exists_finEval_finHeisenbergOp_vacElem`](../AdmissibleEvaluation.lean/22-exists_finEval_finHeisenbergOp_vacElem.md#frag-4f045daa) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`exists_zeroTermFin_splitting_vacElem_eq_sum`](../AdmissibleEvaluation.lean/23-exists_zeroTermFin_splitting_vacElem_eq_sum.md#frag-66a488d0) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 - [`isAdmissibleEval_finEval`](../AdmissibleEvaluation.lean/24-isAdmissibleEval_finEval.md#frag-d7f28c65) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`Grading.inclXFin_mem_stdLevel`](../GluedLevel.lean/03-Grading.inclXFin_mem_stdLevel.md#frag-ac240efa) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
+- [`Grading.inclXFin_mem_levelOf`](../GluedLevel.lean/05-Grading.inclXFin_mem_levelOf.md#frag-4d773ac6) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
+- [`IsSplitSquarefree.isConjDisjoint`, `IsSplitSquarefree.natCast_eq_mul_star`, `IsSplitSquarefree.mem_integralAdeles`, `IsSplitSquarefree.star_mem_integralAdeles`, `IsSplitSquarefree.one_sub_idem_mul_inv_mem`](../NeighbourLattice.lean/11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-db0443bc) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`star_mul_neighbourScale_mem`](../NeighbourLattice.lean/13-star_mul_neighbourScale_mem.md#frag-627c3565) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`star_one_add_neighbourScale_mul`](../NeighbourLattice.lean/15-star_one_add_neighbourScale_mul.md#frag-d929c314) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`odd_of_notMem_latticeMinus`](../StandardLines.lean/21-odd_of_notMem_latticeMinus.md#frag-de1d40ba) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`existsUnique_add_neighbourTranslation_mem`](../NeighbourLattice.lean/48-existsUnique_add_neighbourTranslation_mem.md#frag-df7a8ca9) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`finHeisenbergOp_comm_neighbourTranslation`](../NeighbourVacuum.lean/08-finHeisenbergOp_comm_neighbourTranslation.md#frag-e6b109d4) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
-- [`card_awayLatticeQuotient_dvd`](../NeighbourLattice.lean/45-card_awayLatticeQuotient_dvd.md#frag-f78c0abb) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`finHeisenbergOp_neighbourTranslation_add`](../NeighbourVacuum.lean/07-finHeisenbergOp_neighbourTranslation_add.md#frag-f870114f) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`neighbourCoeff_sub_lastSource`](../NeighbourLattice.lean/18-neighbourCoeff_sub_lastSource.md#frag-af2b9516) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`star_normNegOne_mul_neighbourCoeff_sub_lastTarget`](../NeighbourLattice.lean/19-star_normNegOne_mul_neighbourCoeff_sub_lastTarget.md#frag-5cff23e0) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`idem_conjClosure_mul_neighbourCoeff`](../NeighbourLattice.lean/20-idem_conjClosure_mul_neighbourCoeff.md#frag-0707a39d) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`isNeighbourVector_col_neighbourMatrix`](../NeighbourLattice.lean/21-isNeighbourVector_col_neighbourMatrix.md#frag-60d85b96) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`star_neighbourAxis_dotProduct_self`](../NeighbourLattice.lean/22-star_neighbourAxis_dotProduct-and-1-more.md#frag-fcaa0d31) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`neighbourUnitary`](../NeighbourLattice.lean/24-neighbourUnitary.md#frag-5bb61096) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`coe_neighbourUnitary`](../NeighbourLattice.lean/25-coe_neighbourUnitary.md#frag-42e22ada) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`latticeUnitary`, `neighbourLattice`, `awayLattice`, `AwayLatticeQuotient`](../NeighbourLattice.lean/31-kroneckerOne-and-4-more.md#frag-f77fdad4) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`star_idem_mul_neighbour_add_translation`](../NeighbourLattice.lean/35-star_idem_mul_neighbour_add_translation.md#frag-27f33dd7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`exists_class_star_idem_mul_mem_iff`](../NeighbourLattice.lean/36-exists_class_star_idem_mul_mem_iff.md#frag-102554ab) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`exists_add_neighbourTranslation_mem_iff`](../NeighbourLattice.lean/37-exists_add_neighbourTranslation_mem_iff.md#frag-8595ccde) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`coe_latticeUnitary`, `latticeUnitary_smul`](../NeighbourLattice.lean/40-coe_latticeUnitary-and-1-more.md#frag-6178db30) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`instance (hπ : IsSplitSquarefree P (N : E) π) (hκ : IsScali…`](../NeighbourLattice.lean/41-instance-h-IsSplitSquarefree-P-N-E-h-IsScali.md#frag-19edfc6e) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`latticeUnitary_smul_of_mem_vanishingAbove`](../NeighbourLattice.lean/42-latticeUnitary_smul_of_mem_vanishingAbove.md#frag-2c76a7c2) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`mem_neighbourLattice_iff_of_mem_vanishingAbove`](../NeighbourLattice.lean/43-mem_neighbourLattice_iff_of_mem_vanishingAbove.md#frag-56342f12) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`awayLattice_le_weightedTranslations`](../NeighbourLattice.lean/44-awayLattice_le_weightedTranslations.md#frag-34476ac9) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`card_awayLatticeQuotient_dvd`](../NeighbourLattice.lean/45-card_awayLatticeQuotient_dvd.md#frag-f78c0abb) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`neighbourTranslation_mem_neighbourLattice`](../NeighbourLattice.lean/46-neighbourTranslation_mem_neighbourLattice.md#frag-a0ff3a58) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`idem_mul_neighbour_add_translation_mem`](../NeighbourLattice.lean/47-idem_mul_neighbour_add_translation_mem.md#frag-9faf0ae8) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`existsUnique_add_neighbourTranslation_mem`](../NeighbourLattice.lean/48-existsUnique_add_neighbourTranslation_mem.md#frag-df7a8ca9) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`idem_conjClosure_smul_neighbourTranslation`](../NeighbourLattice.lean/49-idem_conjClosure_smul_neighbourTranslation.md#frag-09e66eed) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`neighbourCosetRep`](../NeighbourLattice.lean/50-neighbourCosetRep.md#frag-14417a34) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`neighbourCosetRep_mem_neighbourLattice`](../NeighbourLattice.lean/51-neighbourCosetRep_mem_neighbourLattice.md#frag-0044a2a2) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`existsUnique_sub_neighbourCosetRep_mem`](../NeighbourLattice.lean/52-existsUnique_sub_neighbourCosetRep_mem.md#frag-fec1f472) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`semichar_eq_one_of_smul_eq`](../NeighbourVacuum.lean/05-semichar_eq_one_of_smul_eq.md#frag-05071915) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`star_neighbourTranslation_dotProduct_eq_zero`](../NeighbourVacuum.lean/06-star_neighbourTranslation_dotProduct_eq_zero.md#frag-12348647) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`finHeisenbergOp_neighbourTranslation_add`](../NeighbourVacuum.lean/07-finHeisenbergOp_neighbourTranslation_add.md#frag-f870114f) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`finHeisenbergOp_comm_neighbourTranslation`](../NeighbourVacuum.lean/08-finHeisenbergOp_comm_neighbourTranslation.md#frag-e6b109d4) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`arrowTensor_doubleLiftGluing`](../NeighbourVacuum.lean/13-arrowTensor_doubleLiftGluing.md#frag-5b35f126) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`exists_sum_finHeisenbergOp_neighbourTranslation_eq`](../NeighbourVacuum.lean/14-exists_sum_finHeisenbergOp_neighbourTranslation_eq.md#frag-7849da83) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRep`](../NeighbourVacuum.lean/15-isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRe.md#frag-2f2298ad) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`SpansLattice.hasLatticeBounds_or_latticeSplitsAt`](../Sandwich.lean/10-SpansLattice.hasLatticeBounds_or_latticeSplitsAt.md#frag-21b82a21) · `src/New/UpperBound/Seesaw/Sandwich.lean`
+- [`Seesaw.IsSplitSquarefree.v_algebraMap`](../StandardLines.lean/06-Seesaw.IsSplitSquarefree.v_algebraMap.md#frag-623f4179) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`Seesaw.IsSplitSquarefree.algebraMap_mem_Ô`](../StandardLines.lean/07-Seesaw.IsSplitSquarefree.algebraMap_mem_O.md#frag-cb1abd17) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`mem_latticePlus_iff`](../StandardLines.lean/15-mem_latticePlus_iff.md#frag-6cbd8543) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`mem_lattice_and_stringProj_eq_zero_iff`](../StandardLines.lean/16-mem_lattice_and_stringProj_eq_zero_iff.md#frag-4aa8cda2) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`stringSum_mem_latticePlus_iff`](../StandardLines.lean/18-stringSum_mem_latticePlus_iff.md#frag-bfeda86f) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`map_stringMapFin_latticePlus`](../StandardLines.lean/19-map_stringMapFin_latticePlus.md#frag-abfcc1e0) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`exists_pole_of_notMem_latticeMinus`](../StandardLines.lean/20-exists_pole_of_notMem_latticeMinus.md#frag-5744049e) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`odd_of_notMem_latticeMinus`](../StandardLines.lean/21-odd_of_notMem_latticeMinus.md#frag-de1d40ba) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`exists_place_generates_of_notMem_latticeMinus`](../StandardLines.lean/22-exists_place_generates_of_notMem_latticeMinus.md#frag-93bc96be) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`odd_and_exists_place_of_notMem_latticeMinus`](../StandardLines.lean/23-odd_and_exists_place_of_notMem_latticeMinus.md#frag-4c898881) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 <!-- /frag:links -->
 
 <a id="frag-2e2e8685"></a>
 ## 1 · `IsSplitSquarefree` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=39434c0ee1e8 noted=39434c0ee1e8 -->

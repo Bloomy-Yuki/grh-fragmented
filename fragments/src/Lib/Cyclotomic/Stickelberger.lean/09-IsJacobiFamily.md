@@ -45,27 +45,27 @@ content_hash: afc4f3d7ebf2
 - [`floorDiff`](02-floorDiff.md#frag-d994fe55)
 
 **Used by:**
-- [`nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob`](../Kolyvagin/DerivativeCocycles.lean/32-nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob.md#frag-33d5ee42) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`nsmul_component_eq_zero`](../Kolyvagin/ReciprocityComponentBounds.lean/24-nsmul_component_eq_zero.md#frag-55df35f3) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiFamily`](../Kolyvagin/DerivativeCocycles.lean/33-cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiF.md#frag-6fb65caf) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`derivativeSum_commutatorLog_self_eq_zero_of_isJacobiFamily`](../Kolyvagin/DerivativeCocycles.lean/35-derivativeSum_commutatorLog_self_eq_zero_of_isJacobiFamily.md#frag-7811ed7a) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`nsmul_galUnitsRep_sub_eq_zero_of_isJacobiFamily`](../Kolyvagin/DerivativeCocycles.lean/28-nsmul_galUnitsRep_sub_eq_zero_of_isJacobiFamily.md#frag-fc2cb9bc) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`rootPowHom_commutatorLog_of_isJacobiFamily`](../Kolyvagin/DerivativeCocycles.lean/29-rootPowHom_commutatorLog_of_isJacobiFamily.md#frag-7cc2d929) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`exists_isJacobiFamily`](15-exists_isJacobiFamily.md#frag-9b8b7e78)
 - [`sum_commutatorLog_add_ofZMod_eq_of_isJacobiFamily`](../Kolyvagin/DerivativeCocycles.lean/30-sum_commutatorLog_add_ofZMod_eq_of_isJacobiFamily.md#frag-a1414282) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`derivativeSum_commutatorLog_eq_of_isJacobiFamily`](../Kolyvagin/DerivativeCocycles.lean/31-derivativeSum_commutatorLog_eq_of_isJacobiFamily.md#frag-bd97977d) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`exists_mem_inertiaGroup_derivativeSum_insert_eq_of_isJacobiFamily`](../Kolyvagin/DerivativeCocycles.lean/38-exists_mem_inertiaGroup_derivativeSum_insert_eq_of_isJacobiF.md#frag-c8a704f4) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`exists_isKolyvaginSystem`](../Kolyvagin/DerivativeCocycles.lean/39-exists_isKolyvaginSystem.md#frag-cd350c0c) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob`](../Kolyvagin/DerivativeCocycles.lean/32-nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob.md#frag-33d5ee42) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiFamily`](../Kolyvagin/DerivativeCocycles.lean/33-cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiF.md#frag-6fb65caf) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily`](../Kolyvagin/DerivativeCocycles.lean/34-derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily.md#frag-d776d689) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`derivativeSum_commutatorLog_self_eq_zero_of_isJacobiFamily`](../Kolyvagin/DerivativeCocycles.lean/35-derivativeSum_commutatorLog_self_eq_zero_of_isJacobiFamily.md#frag-7811ed7a) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacobiFamily`](../Kolyvagin/DerivativeCocycles.lean/36-derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacob.md#frag-daf5876e) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`sum_mul_commutatorLog_eq_of_isJacobiFamily`](../Kolyvagin/DerivativeCocycles.lean/37-sum_mul_commutatorLog_eq_of_isJacobiFamily.md#frag-ddfa07b9) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`nsmul_galUnitsRep_sub_eq_zero_of_isJacobiFamily`](../Kolyvagin/DerivativeCocycles.lean/28-nsmul_galUnitsRep_sub_eq_zero_of_isJacobiFamily.md#frag-fc2cb9bc) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`exists_mem_inertiaGroup_derivativeSum_insert_eq_of_isJacobiFamily`](../Kolyvagin/DerivativeCocycles.lean/38-exists_mem_inertiaGroup_derivativeSum_insert_eq_of_isJacobiF.md#frag-c8a704f4) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`exists_isKolyvaginSystem`](../Kolyvagin/DerivativeCocycles.lean/39-exists_isKolyvaginSystem.md#frag-cd350c0c) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`nsmul_component_eq_zero`](../Kolyvagin/ReciprocityComponentBounds.lean/24-nsmul_component_eq_zero.md#frag-55df35f3) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`exists_isJacobiFamily`](15-exists_isJacobiFamily.md#frag-9b8b7e78)
 <!-- /frag:links -->
 
 <a id="frag-339700a2"></a>
 ## 1 · `IsJacobiFamily` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f4cdb4165a90 noted=f4cdb4165a90 -->

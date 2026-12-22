@@ -46,8 +46,8 @@ content_hash: 854b53adcefe
 - [`le_firstMinimum_iff`](../../Reduction/FirstMinimumShortBases.lean/16-le_firstMinimum_iff.md#frag-e12e248b) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 
 **Used by:**
-- [`IsRapid.comp_mul_right`](27-IsRapid.comp_mul_right.md#frag-7da59b6d)
 - [`exists_mul_height_pow_le`](24-exists_mul_height_pow_le.md#frag-c6d175d9)
+- [`IsRapid.comp_mul_right`](27-IsRapid.comp_mul_right.md#frag-7da59b6d)
 <!-- /frag:links -->
 
 <a id="frag-46bcb77d"></a>

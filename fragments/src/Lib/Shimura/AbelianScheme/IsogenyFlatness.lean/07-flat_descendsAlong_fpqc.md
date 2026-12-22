@@ -45,7 +45,7 @@ content_hash: ad377e9d14d4
 ## 1 · `flat_descendsAlong_fpqc` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=986cfa401d1d noted=986cfa401d1d -->

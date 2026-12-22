@@ -45,44 +45,44 @@ content_hash: ec9dbd0c799b
 
 **Used by:**
 - [`star_inequality`](../../../Reduction/MainInequality.lean/02-star_inequality.md#frag-01ce88ed) · `src/New/Reduction/MainInequality.lean`
-- [`doubleLiftChain_eq_zero_of_ramified`](../../Objects/CharactersAtLevel.lean/10-doubleLiftChain_eq_zero_of_ramified.md#frag-0e34b837) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
-- [`exists_err_gaugeLe_compositeLift`](../../Divisibility/LocalDivisibility.lean/15-exists_err_gaugeLe_compositeLift.md#frag-0f498d36) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
-- [`span_isShort_ramifiedSourceForms_eq_top`](50-span_isShort_ramifiedSourceForms_eq_top.md#frag-11b577e6)
-- [`coe_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/12-coe_normalizedPoincare.md#frag-1917d645) · `src/New/Reduction/ShortAndEnough.lean`
-- [`normSqAt_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/15-normSqAt_normalizedPoincare.md#frag-21c8367a) · `src/New/Reduction/ShortAndEnough.lean`
-- [`exists_colengthDvd_gaugeLe_compositeLift`](../../Divisibility/LocalDivisibility.lean/14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-23b077c2) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
-- [`exists_lowerChainUpTo_poincareAt_eq`](../../Seesaw/SeesawIdentity.lean/21-exists_lowerChainUpTo_poincareAt_eq.md#frag-2da4408b) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`normalizedPoincare`, `scaledInclusion`, `projectedPoincare`](../../../Reduction/ShortAndEnough.lean/11-seesawConst-and-3-more.md#frag-2e504d55) · `src/New/Reduction/ShortAndEnough.lean`
-- [`exists_le_finrank_iSup_range_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/24-exists_le_finrank_iSup_range_normalizedPoincare.md#frag-333bed3c) · `src/New/Reduction/ShortAndEnough.lean`
-- [`integralRamified`](../../../Reduction/ShortAndEnough.lean/13-integralRamified.md#frag-3ab339a1) · `src/New/Reduction/ShortAndEnough.lean`
 - [`exists_colengthDvd_gaugeLe_divisibilityError`](../../../Reduction/ShortAndEnough.lean/04-exists_colengthDvd_gaugeLe_divisibilityError.md#frag-3f62351a) · `src/New/Reduction/ShortAndEnough.lean`
-- [`normalizedPoincare_mem_integralVectors`](../../../Reduction/ShortAndEnough.lean/18-normalizedPoincare_mem_integralVectors.md#frag-42b8ccc8) · `src/New/Reduction/ShortAndEnough.lean`
-- [`mem_ramified_of_mem_ramifiedSourceForms`](../../Divisibility/SetupAtLevel.lean/11-mem_ramified_of_mem_ramifiedSourceForms.md#frag-4c6a7652) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`hasLatticeBounds_of_unfoldStage_ne_zero`](../../Seesaw/UnfoldingStages.lean/39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-5997472d) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`span_short_integralRamified_eq_top`](../../../Reduction/ShortAndEnough.lean/16-span_short_integralRamified_eq_top.md#frag-60945be7) · `src/New/Reduction/ShortAndEnough.lean`
-- [`exists_eq_sub_scalingGenerator`](38-exists_eq_sub_scalingGenerator.md#frag-662a7ce0)
-- [`range_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/21-range_normalizedPoincare.md#frag-714bbaa7) · `src/New/Reduction/ShortAndEnough.lean`
-- [`finrank_sourceForm_le_two_mul`](../../../Reduction/ShortAndEnough.lean/17-finrank_sourceForm_le_two_mul.md#frag-789fc8c4) · `src/New/Reduction/ShortAndEnough.lean`
-- [`doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain`](../../Divisibility/ValuationAtLevel.lean/15-doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain.md#frag-7ddc9e6f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`tensorChainLift_eq_zero_of_ramified`](../../Objects/CharactersAtLevel.lean/09-tensorChainLift_eq_zero_of_ramified.md#frag-8c4d7acc) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
-- [`indexLe_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/20-indexLe_normalizedPoincare.md#frag-935cf12a) · `src/New/Reduction/ShortAndEnough.lean`
-- [`le_finrank_ramifiedSourceForms`](46-le_finrank_ramifiedSourceForms.md#frag-9bec19f5)
-- [`ramifiedSourceForms_eq_range`](36-ramifiedSourceForms_eq_range.md#frag-a3a7ded7)
-- [`gaugeLe_compositeLift_at_N`](../../Divisibility/ValuationAtLevel.lean/18-gaugeLe_compositeLift_at_N.md#frag-ab17c9cd) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`enough_forms`](../../../Reduction/ShortAndEnough.lean/25-enough_forms.md#frag-b480b736) · `src/New/Reduction/ShortAndEnough.lean`
-- [`unfoldStage_eq_zero_of_latticeSplitsAt`](../../Seesaw/UnfoldingStages.lean/38-unfoldStage_eq_zero_of_latticeSplitsAt.md#frag-c1dd4697) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`indexLe_of_mem_image_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/19-indexLe_of_mem_image_normalizedPoincare.md#frag-ca21031b) · `src/New/Reduction/ShortAndEnough.lean`
+- [`scaledInclusion`, `projectedPoincare`, `normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/11-seesawConst-and-3-more.md#frag-6a2f96e1) · `src/New/Reduction/ShortAndEnough.lean`
+- [`coe_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/12-coe_normalizedPoincare.md#frag-1917d645) · `src/New/Reduction/ShortAndEnough.lean`
+- [`integralRamified`](../../../Reduction/ShortAndEnough.lean/13-integralRamified.md#frag-3ab339a1) · `src/New/Reduction/ShortAndEnough.lean`
 - [`exists_lowerChain_poincare_eq`](../../../Reduction/ShortAndEnough.lean/14-exists_lowerChain_poincare_eq.md#frag-cff6c078) · `src/New/Reduction/ShortAndEnough.lean`
+- [`normSqAt_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/15-normSqAt_normalizedPoincare.md#frag-21c8367a) · `src/New/Reduction/ShortAndEnough.lean`
+- [`span_short_integralRamified_eq_top`](../../../Reduction/ShortAndEnough.lean/16-span_short_integralRamified_eq_top.md#frag-60945be7) · `src/New/Reduction/ShortAndEnough.lean`
+- [`finrank_sourceForm_le_two_mul`](../../../Reduction/ShortAndEnough.lean/17-finrank_sourceForm_le_two_mul.md#frag-789fc8c4) · `src/New/Reduction/ShortAndEnough.lean`
+- [`normalizedPoincare_mem_integralVectors`](../../../Reduction/ShortAndEnough.lean/18-normalizedPoincare_mem_integralVectors.md#frag-42b8ccc8) · `src/New/Reduction/ShortAndEnough.lean`
+- [`indexLe_of_mem_image_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/19-indexLe_of_mem_image_normalizedPoincare.md#frag-ca21031b) · `src/New/Reduction/ShortAndEnough.lean`
+- [`indexLe_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/20-indexLe_normalizedPoincare.md#frag-935cf12a) · `src/New/Reduction/ShortAndEnough.lean`
+- [`range_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/21-range_normalizedPoincare.md#frag-714bbaa7) · `src/New/Reduction/ShortAndEnough.lean`
+- [`exists_le_finrank_iSup_range_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/24-exists_le_finrank_iSup_range_normalizedPoincare.md#frag-46a6d043) · `src/New/Reduction/ShortAndEnough.lean`
+- [`enough_forms`](../../../Reduction/ShortAndEnough.lean/25-enough_forms.md#frag-b480b736) · `src/New/Reduction/ShortAndEnough.lean`
+- [`exists_colengthDvd_gaugeLe_compositeLift`](../../Divisibility/LocalDivisibility.lean/14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-23b077c2) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`exists_err_gaugeLe_compositeLift`](../../Divisibility/LocalDivisibility.lean/15-exists_err_gaugeLe_compositeLift.md#frag-0f498d36) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`mem_ramified_of_mem_ramifiedSourceForms`](../../Divisibility/SetupAtLevel.lean/11-mem_ramified_of_mem_ramifiedSourceForms.md#frag-4c6a7652) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain`](../../Divisibility/ValuationAtLevel.lean/15-doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain.md#frag-7ddc9e6f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`gaugeLe_compositeLift_at_N`](../../Divisibility/ValuationAtLevel.lean/18-gaugeLe_compositeLift_at_N.md#frag-ab17c9cd) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`tensorChainLift_eq_zero_of_ramified`](../../Objects/CharactersAtLevel.lean/09-tensorChainLift_eq_zero_of_ramified.md#frag-8c4d7acc) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
+- [`doubleLiftChain_eq_zero_of_ramified`](../../Objects/CharactersAtLevel.lean/10-doubleLiftChain_eq_zero_of_ramified.md#frag-0e34b837) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
+- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](../../Seesaw/SeesawIdentity.lean/16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-f6e22836) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`exists_lowerChainUpTo_poincareAt_eq`](../../Seesaw/SeesawIdentity.lean/21-exists_lowerChainUpTo_poincareAt_eq.md#frag-2da4408b) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`seesaw_identity`](../../Seesaw/SeesawIdentity.lean/23-seesaw_identity.md#frag-d548da35) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`unfoldStage_eq_zero_of_scalingGenerator`](../../Seesaw/UnfoldingStages.lean/35-unfoldStage_eq_zero_of_scalingGenerator.md#frag-f359b658) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](../../Seesaw/SeesawIdentity.lean/16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-f6e22836) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`unfoldStage_eq_zero_of_latticeSplitsAt`](../../Seesaw/UnfoldingStages.lean/38-unfoldStage_eq_zero_of_latticeSplitsAt.md#frag-c1dd4697) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`hasLatticeBounds_of_unfoldStage_ne_zero`](../../Seesaw/UnfoldingStages.lean/39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-5997472d) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`ramifiedSourceForms_eq_range`](36-ramifiedSourceForms_eq_range.md#frag-a3a7ded7)
+- [`exists_eq_sub_scalingGenerator`](38-exists_eq_sub_scalingGenerator.md#frag-662a7ce0)
+- [`le_finrank_ramifiedSourceForms`](46-le_finrank_ramifiedSourceForms.md#frag-9bec19f5)
+- [`span_isShort_ramifiedSourceForms_eq_top`](50-span_isShort_ramifiedSourceForms_eq_top.md#frag-11b577e6)
 <!-- /frag:links -->
 
 <a id="frag-dbacd0b7"></a>
 ## 1 · `ramifiedSourceForms` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b307b3cac36c noted=b307b3cac36c -->

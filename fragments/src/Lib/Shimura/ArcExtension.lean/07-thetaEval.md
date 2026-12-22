@@ -44,20 +44,20 @@ content_hash: 378d21d62b47
 - [`ValuativeArc`](../Uniformisation/HolomorphicFamilies.lean/02-ValuativeArc.md#frag-b89c4b85) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 
 **Used by:**
-- [`exists_theta_evaluation`](12-exists_theta_evaluation.md#frag-060360c3)
-- [`exists_thetaEval_eq_smul_thetaShift`](11-exists_thetaEval_eq_smul_thetaShift.md#frag-14e34086)
+- [`thetaEval_eq_iff`](08-thetaEval_eq_iff.md#frag-904bd150)
 - [`thetaEval_coordSection`](09-thetaEval_coordSection.md#frag-2100faf3)
-- [`exists_sections_of_translation_stable`](14-exists_sections_of_translation_stable.md#frag-23459141)
 - [`thetaEval_injective`](10-thetaEval_injective.md#frag-2d9d708d)
-- [`thetaEval_eq_iff`](08-thetaEval_eq_iff.md#frag-30f9a518)
+- [`exists_thetaEval_eq_smul_thetaShift`](11-exists_thetaEval_eq_smul_thetaShift.md#frag-14e34086)
+- [`exists_theta_evaluation`](12-exists_theta_evaluation.md#frag-060360c3)
 - [`lift_commutator_iff_weil_pairing`](13-lift_commutator_iff_weil_pairing.md#frag-4ae61a55)
+- [`exists_sections_of_translation_stable`](14-exists_sections_of_translation_stable.md#frag-23459141)
 <!-- /frag:links -->
 
 <a id="frag-357482b5"></a>
 ## 1 · `thetaEval` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=339a7f27ccf4 noted=339a7f27ccf4 -->

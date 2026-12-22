@@ -41,18 +41,18 @@ content_hash: 5e0b31c289ba
 - [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 
 **Used by:**
-- [`hasShiftBound_one_of_ker`](20-hasShiftBound_one_of_ker.md#frag-1e82d6cb)
-- [`hasShiftBound_of_torsionAction`](22-hasShiftBound_of_torsionAction.md#frag-59c15d0c)
-- [`hasMultiplicativeNorm_of_frequently_hasShiftBound`](24-hasMultiplicativeNorm_of_frequently_hasShiftBound.md#frag-c2774eef)
 - [`sizeAt_add`](04-sizeAt_add.md#frag-d4246b29)
 - [`torsionAction_surjective`](06-torsionAction_surjective.md#frag-f61d95e9)
+- [`hasShiftBound_one_of_ker`](20-hasShiftBound_one_of_ker.md#frag-1e82d6cb)
+- [`hasShiftBound_of_torsionAction`](22-hasShiftBound_of_torsionAction.md#frag-f210ea4f)
+- [`hasMultiplicativeNorm_of_frequently_hasShiftBound`](24-hasMultiplicativeNorm_of_frequently_hasShiftBound.md#frag-c2774eef)
 <!-- /frag:links -->
 
 <a id="frag-eda86673"></a>
 ## 1 · `torsionAction` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=392237b19925 noted=392237b19925 -->

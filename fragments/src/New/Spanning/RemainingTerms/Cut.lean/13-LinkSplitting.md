@@ -53,17 +53,17 @@ content_hash: 6336601c1c32
 - [`linkDiscSq`](../BorderedDeterminant.lean/05-linkMetric-and-1-more.md#frag-1013b464) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 
 **Used by:**
-- [`isLatticeOfRank_and_pairDiscriminant_le`](../Gain.lean/27-isLatticeOfRank_and_pairDiscriminant_le.md#frag-47d751ee) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`nonempty_linkSplitting`](17-nonempty_linkSplitting.md#frag-4e9272a0)
 - [`LinkSplitting.one_le_mul_linkDiscSq`](../Gain.lean/16-LinkSplitting.one_le_mul_linkDiscSq.md#frag-7f7ec3f2) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`torsionIndex_mul_discriminant_commonPart_le`](../Gain.lean/18-torsionIndex_mul_discriminant_commonPart_le.md#frag-a537ad11) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`isLatticeOfRank_and_pairDiscriminant_le`](../Gain.lean/27-isLatticeOfRank_and_pairDiscriminant_le.md#frag-47d751ee) · `src/New/Spanning/RemainingTerms/Gain.lean`
 <!-- /frag:links -->
 
 <a id="frag-20251d27"></a>
 ## 1 · `LinkSplitting` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=569ad14ae703 noted=569ad14ae703 -->

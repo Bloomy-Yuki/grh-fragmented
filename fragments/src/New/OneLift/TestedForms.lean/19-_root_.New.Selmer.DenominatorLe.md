@@ -43,12 +43,12 @@ content_hash: 58eefe05d2c4
 - [`PadicPlace`](../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`New.Selmer.denominatorLe_range_goodLift`](../../Congruences/FitTwistsExist.lean/17-New.Selmer.denominatorLe_range_goodLift.md#frag-383eb90c) · `src/New/Congruences/FitTwistsExist.lean`
 - [`denominatorLe_clearingBound`](../../Congruences/FirstOrder/DenominatorBound.lean/39-denominatorLe_clearingBound.md#frag-3b87e94f) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`New.Selmer.DenominatorLe.clearsProjection`](../../Congruences/FitTwistsExist.lean/02-New.Selmer.DenominatorLe.clearsProjection.md#frag-92afbfa5) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.Selmer.denominatorLe_range_goodLift`](../../Congruences/FitTwistsExist.lean/17-New.Selmer.denominatorLe_range_goodLift.md#frag-383eb90c) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.Selmer.denominatorLe_span_trivialLift`](../../Congruences/FitTwistsExist.lean/18-New.Selmer.denominatorLe_span_trivialLift.md#frag-84caeac5) · `src/New/Congruences/FitTwistsExist.lean`
 - [`New.Selmer.exists_mFoldTwist_hasDenominatorsLe`](../../Congruences/FitTwistsExist.lean/19-New.Selmer.exists_mFoldTwist_hasDenominatorsLe.md#frag-5b69adbd) · `src/New/Congruences/FitTwistsExist.lean`
 - [`Selmer.DenominatorLe.norm_card_mul_inner_starProjection_le`](../HeckeValues/CentralAction.lean/14-Selmer.DenominatorLe.norm_card_mul_inner_starProjection_le.md#frag-70a0623f) · `src/New/OneLift/HeckeValues/CentralAction.lean`
-- [`New.Selmer.denominatorLe_span_trivialLift`](../../Congruences/FitTwistsExist.lean/18-New.Selmer.denominatorLe_span_trivialLift.md#frag-84caeac5) · `src/New/Congruences/FitTwistsExist.lean`
-- [`New.Selmer.DenominatorLe.clearsProjection`](../../Congruences/FitTwistsExist.lean/02-New.Selmer.DenominatorLe.clearsProjection.md#frag-92afbfa5) · `src/New/Congruences/FitTwistsExist.lean`
 - [`Selmer.DenominatorLe.norm_inner_starProjection_le`](../HeckeValues/CentralAction.lean/15-Selmer.DenominatorLe.norm_inner_starProjection_le.md#frag-a7753198) · `src/New/OneLift/HeckeValues/CentralAction.lean`
 <!-- /frag:links -->
 
@@ -56,7 +56,7 @@ content_hash: 58eefe05d2c4
 ## 1 · `_root_.New.Selmer.DenominatorLe` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=29e23ba0b32c noted=29e23ba0b32c -->

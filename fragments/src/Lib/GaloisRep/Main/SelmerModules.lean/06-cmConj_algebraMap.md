@@ -42,9 +42,9 @@ content_hash: 1f3a238c29b7
 - [`map_star_complex`](../../../Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-4fcc3324) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`exists_isQuadraticStep`](../QuadraticStep.lean/19-exists_isQuadraticStep.md#frag-16e0a10b) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 - [`artinMap_star`](../../../ClassField/Global/CMSplittingCharacters.lean/33-artinMap_star.md#frag-4181ea8f) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`IsPlaceOver.conjPlace_star`](../../../ClassField/Global/CMSplittingCharacters.lean/35-conjPlace_conjPlace-and-2-more.md#frag-c3c4ff3e) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`exists_isQuadraticStep`](../QuadraticStep.lean/19-exists_isQuadraticStep.md#frag-16e0a10b) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 - [`conjPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/05-conjPlus.md#frag-e674c026) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 1f3a238c29b7
 ## 1 · `cmConj_algebraMap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6452af63a4d2 noted=6452af63a4d2 -->

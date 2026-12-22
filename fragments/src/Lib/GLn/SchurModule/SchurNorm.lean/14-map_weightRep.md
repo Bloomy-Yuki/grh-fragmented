@@ -44,16 +44,16 @@ content_hash: 7a0e870842c7
 
 **Used by:**
 - [`weylGauge_embFin`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/04-weylGauge_embFin.md#frag-3a3da943) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`gramForm_map_weightRep`](15-gramForm_map_weightRep.md#frag-f1f6b27a)
 - [`comp_weightRep_eq_weylRep_mulVec`](../../../GaloisRep/WeightCongruence.lean/04-comp_weightRep_eq_weylRep_mulVec.md#frag-59d583cf) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [`modKernelBilin_stackedDetProdCoords_equivariant`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/06-modKernelBilin_stackedDetProdCoords_equivariant.md#frag-670d964c) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
-- [`gramForm_map_weightRep`](15-gramForm_map_weightRep.md#frag-f1f6b27a)
 <!-- /frag:links -->
 
 <a id="frag-e1e193c0"></a>
 ## 1 · `map_weightRep` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e313bbb88abd noted=e313bbb88abd -->

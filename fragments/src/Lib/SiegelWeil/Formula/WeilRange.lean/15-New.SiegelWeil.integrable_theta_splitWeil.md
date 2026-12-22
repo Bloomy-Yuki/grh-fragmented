@@ -55,7 +55,7 @@ content_hash: 01d7dfe7b28a
 ## 1 · `New.SiegelWeil.integrable_theta_splitWeil` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8afd30938381 noted=8afd30938381 -->

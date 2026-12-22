@@ -39,10 +39,10 @@ content_hash: cdc726455a2c
 - [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
 **Used by:**
-- [`thetaShift_thetaProduct`](06-thetaShift_thetaProduct.md#frag-3633e2bb)
-- [`riemann_relation`](08-riemann_relation.md#frag-36896159)
 - [`IsRiemannTuple.sum_star_fst_mul_fst`, `IsRiemannTuple.sum_star_fst_mul_snd`](04-IsRiemannTuple.sum_star_fst_mul_fst-and-1-more.md#frag-856c9c93)
+- [`thetaShift_thetaProduct`](06-thetaShift_thetaProduct.md#frag-3633e2bb)
 - [`thetaShift_periodPoint_thetaProduct`](07-thetaShift_periodPoint_thetaProduct.md#frag-e3ee192f)
+- [`riemann_relation`](08-riemann_relation.md#frag-e70adafb)
 - [`mul_sizeAt_le_inf_mul_thetaNorm_pow`](10-mul_sizeAt_le_inf_mul_thetaNorm_pow.md#frag-ee790891)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: cdc726455a2c
 ## 1 · `IsRiemannTuple` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e6f8090c6883 noted=e6f8090c6883 -->

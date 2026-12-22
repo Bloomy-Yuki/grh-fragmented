@@ -50,7 +50,7 @@ content_hash: 49561f8bfae8
 ## 1 · `Space.IsCuspidal` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=31d3783fc406 noted=31d3783fc406 -->

@@ -38,15 +38,15 @@ content_hash: 14e3391102b5
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`norm_fderiv_sectionMatrix_le`](../../../../New/Spanning/Bessel/GramSection.lean/15-norm_fderiv_sectionMatrix_le.md#frag-3bdee4a6) · `src/New/Spanning/Bessel/GramSection.lean`
 - [`New.eventually_differentiableAt_integral`](18-New.eventually_differentiableAt_integral.md#frag-65d4f990)
+- [`norm_fderiv_sectionMatrix_le`](../../../../New/Spanning/Bessel/GramSection.lean/15-norm_fderiv_sectionMatrix_le.md#frag-3bdee4a6) · `src/New/Spanning/Bessel/GramSection.lean`
 <!-- /frag:links -->
 
 <a id="frag-a755a931"></a>
 ## 1 · `New.norm_sub_le_of_holomorphic_bdd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=82ed528f0b4d noted=82ed528f0b4d -->

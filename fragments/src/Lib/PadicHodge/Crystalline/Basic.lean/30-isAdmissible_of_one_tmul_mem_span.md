@@ -41,18 +41,18 @@ content_hash: 7ccb279e4f6d
 - [`fixedPeriods`, `IsAdmissible`](04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-2faa8575)
 
 **Used by:**
-- [`IsAdmissible.of_bilinear`](../Regularity.lean/25-IsAdmissible.of_bilinear.md#frag-bd5400bc) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
-- [`IsEigenQuotient.isCrystalline`](../../../Shimura/Eigenspace.lean/04-IsEigenQuotient.isCrystalline.md#frag-c957bd02) · `src/Lib/Shimura/Eigenspace.lean`
-- [`isCrystalline_of_trace_limit`](../../Limit/CrystallineLimit.lean/18-isCrystalline_of_trace_limit.md#frag-cc40d147) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
-- [`isAdmissible_of_cyclotomicGp_zpow`](39-IsCrystalline.isPotentiallyCrystalline-and-2-more.md#frag-d9cb0395)
 - [`isAdmissible_extensionRep`](../../BlochKato.lean/08-isAdmissible_extensionRep.md#frag-efce7cb9) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`isAdmissible_of_cyclotomicGp_zpow`](39-IsCrystalline.isPotentiallyCrystalline-and-2-more.md#frag-d9cb0395)
+- [`IsAdmissible.of_bilinear`](../Regularity.lean/25-IsAdmissible.of_bilinear.md#frag-bd5400bc) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`isCrystalline_of_trace_limit`](../../Limit/CrystallineLimit.lean/18-isCrystalline_of_trace_limit.md#frag-cc40d147) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
+- [`IsEigenQuotient.isCrystalline`](../../../Shimura/Eigenspace.lean/04-IsEigenQuotient.isCrystalline.md#frag-c957bd02) · `src/Lib/Shimura/Eigenspace.lean`
 <!-- /frag:links -->
 
 <a id="frag-9fedc526"></a>
 ## 1 · `isAdmissible_of_one_tmul_mem_span` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5862f528151c noted=5862f528151c -->

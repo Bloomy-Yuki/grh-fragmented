@@ -54,8 +54,8 @@ content_hash: db07c89c6f27
 - [`WeilData.charUnramifiedAt_upsilon`](../../../../Lib/ClassField/Avatar/HeckeBaseChange.lean/02-WeilData.charUnramifiedAt_upsilon.md#frag-b1cec5a7) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
 
 **Used by:**
-- [`invAvatar_eq_of_isTameExponent`](../RowsAndColumnsFromLabels.lean/17-invAvatar_eq_of_isTameExponent.md#frag-3ed187a8) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`IsRepOfType.twist_avatar`](../AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-cdc0c372) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`invAvatar_eq_of_isTameExponent`](../RowsAndColumnsFromLabels.lean/17-invAvatar_eq_of_isTameExponent.md#frag-3ed187a8) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 <!-- /frag:links -->
 
 <a id="frag-4814da36"></a>

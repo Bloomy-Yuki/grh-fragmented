@@ -38,7 +38,7 @@
 | 26 | [`IsAffinelyCovered.hasFlatBaseChange`](26-IsAffinelyCovered.hasFlatBaseChange.md) | lemma | 638–644 | — | — | ⬜ | *not described yet* |
 | 27 | [`hasFlatBaseChange_of_iso_reprBy`](27-hasFlatBaseChange_of_iso_reprBy.md) | lemma | 647–659 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FilteredLimits.lean](../../../Cohomology/Etale/FilteredLimits.lean/README.md) · [CohomologyBaseChange.lean](../../../General/Algebra/CohomologyBaseChange.lean/README.md) · [EtaleCharts.lean](../../../General/Geometry/EtaleCharts.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Etale/FilteredLimits.lean`](../../../Cohomology/Etale/FilteredLimits.lean/README.md) · [`src/Lib/General/Algebra/CohomologyBaseChange.lean`](../../../General/Algebra/CohomologyBaseChange.lean/README.md) · [`src/Lib/General/Geometry/EtaleCharts.lean`](../../../General/Geometry/EtaleCharts.lean/README.md)
 
-**Used by files:** [PerfectAlgebras.lean](../../../General/Algebra/PerfectAlgebras.lean/README.md) · [GenericFibre.lean](../../HodgeTate/GenericFibre.lean/README.md)
+**Used by files:** [`src/Lib/General/Algebra/PerfectAlgebras.lean`](../../../General/Algebra/PerfectAlgebras.lean/README.md) · [`src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`](../../HodgeTate/GenericFibre.lean/README.md)
 <!-- /frag:index -->

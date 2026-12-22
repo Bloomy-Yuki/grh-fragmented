@@ -43,8 +43,8 @@ content_hash: 7304ecdf0d83
 - [`untilt_dvd_iff`](../AxTheorem.lean/07-untilt_dvd_iff.md#frag-0ae50fcb) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
-- [`theta_eq_zero_iff_xi_dvd`](50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba)
 - [`exists_chart_of_pow_mul_eq_neg`](../../Kisin/Charts.lean/07-exists_chart_of_pow_mul_eq_neg.md#frag-bed9ccba) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`theta_eq_zero_iff_xi_dvd`](50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba)
 <!-- /frag:links -->
 
 <a id="frag-34d55da6"></a>

@@ -50,8 +50,8 @@ content_hash: 69edd23430dc
 **Used by:**
 - [`GaloisRep.PolyKillsAt.of_mul_frob_pow`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/04-GaloisRep.PolyKillsAt.of_mul_frob_pow.md#frag-475e9fe7) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`linearFrob_pow`](17-linearFrob_pow.md#frag-847409fa)
-- [`TameChart.linearFrob_eq_one`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/19-TameChart.linearFrob_eq_one.md#frag-d8c505fe) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 - [`IsAdmissible.of_pairing`](27-IsAdmissible.of_pairing.md#frag-f3835dc8)
+- [`TameChart.linearFrob_eq_one`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/19-TameChart.linearFrob_eq_one.md#frag-d8c505fe) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-fb337b60"></a>

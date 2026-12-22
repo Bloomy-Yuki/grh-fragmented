@@ -45,17 +45,17 @@ content_hash: 3c6bd2d6ee45
 - [`zTauUnit_inv_smul_sub_mem_kisinLocAinf`](../ExponentLattices.lean/37-zTauUnit_inv_smul_sub_mem_kisinLocAinf.md#frag-9d4d394b) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 
 **Used by:**
-- [`depthOperator_mem_kerWithOrders`](32-depthOperator_mem_kerWithOrders.md#frag-48690133)
+- [`depthOperator_apply`, `depthOperator_mem_withOrders`](30-depthOperator_apply-and-1-more.md#frag-e2e7f740)
 - [`projTrivial_depthOperator_eq_zero`](31-projTrivial_depthOperator_eq_zero.md#frag-5b4e64fa)
+- [`depthOperator_mem_kerWithOrders`](32-depthOperator_mem_kerWithOrders.md#frag-48690133)
 - [`exists_isOperatorOfCost_mem_hodgeFil_succ`](33-exists_isOperatorOfCost_mem_hodgeFil_succ.md#frag-76677653)
-- [`depthOperator_mem_withOrders`, `depthOperator_apply`](30-depthOperator_apply-and-1-more.md#frag-a2498f9f)
 <!-- /frag:links -->
 
 <a id="frag-7c0070ff"></a>
 ## 1 · `depthOperator` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cadd7b97ccd6 noted=cadd7b97ccd6 -->

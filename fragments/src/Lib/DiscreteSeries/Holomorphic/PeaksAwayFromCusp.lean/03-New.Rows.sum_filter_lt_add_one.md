@@ -38,16 +38,16 @@ content_hash: "625783293218"
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.Rows.exists_unitary_mul_triangular`](11-New.Rows.exists_unitary_mul_triangular.md#frag-816cee8a)
 - [`New.Rows.exists_unitary_mul_triangular_of_pos`](05-New.Rows.exists_unitary_mul_triangular_of_pos.md#frag-d69e0831)
 - [`New.Rows.sum_log_sub_log_eq`](09-New.Rows.sum_log_sub_log_eq.md#frag-f2164eb7)
+- [`New.Rows.exists_unitary_mul_triangular`](11-New.Rows.exists_unitary_mul_triangular.md#frag-816cee8a)
 <!-- /frag:links -->
 
 <a id="frag-7e9f2008"></a>
 ## 1 · `New.Rows.sum_filter_lt_add_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5d0f171b1584 noted=5d0f171b1584 -->

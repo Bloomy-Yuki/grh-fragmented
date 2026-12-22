@@ -47,7 +47,7 @@ content_hash: 65fb79ddf167
 ## 1 · `norm_realVac` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f1d3b7108a1a noted=f1d3b7108a1a -->

@@ -52,7 +52,7 @@ content_hash: 6f47cf554c14
 ## 1 · `IsRadiusFactorization` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=946f9efcce1f noted=946f9efcce1f -->

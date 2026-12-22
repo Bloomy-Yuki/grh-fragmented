@@ -53,7 +53,7 @@ content_hash: 59d7f21941be
 ## 1 · `oscillatorPair_detTwist` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=91b639814ea6 noted=91b639814ea6 -->

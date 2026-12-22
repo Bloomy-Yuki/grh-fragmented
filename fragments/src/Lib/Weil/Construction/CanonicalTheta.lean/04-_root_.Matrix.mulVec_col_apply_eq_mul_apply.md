@@ -45,7 +45,7 @@ content_hash: 40c7f92a56af
 ## 1 · `_root_.Matrix.mulVec_col_apply_eq_mul_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8a03620aa7fb noted=8a03620aa7fb -->

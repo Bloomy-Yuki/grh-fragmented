@@ -47,16 +47,16 @@ content_hash: a4ae61bc0b5e
 - [`New.rep_apply_apply`](../../../../Lib/General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
-- [`exists_zeroTerm_rho_integrated_eq`](07-exists_zeroTerm_rho_integrated_eq.md#frag-2ad776c7)
-- [`zeroTermFin_mem_finitePart`](06-zeroTermFin_mem_finitePart.md#frag-53970cbd)
 - [`exists_zeroTermFin_ne_zero`](04-exists_zeroTermFin_ne_zero.md#frag-ebeb818e)
+- [`zeroTermFin_mem_finitePart`](06-zeroTermFin_mem_finitePart.md#frag-53970cbd)
+- [`exists_zeroTerm_rho_integrated_eq`](07-exists_zeroTerm_rho_integrated_eq.md#frag-2ad776c7)
 <!-- /frag:links -->
 
 <a id="frag-ea563af2"></a>
 ## 1 · `zeroTermFin_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2fd622d958c1 noted=2fd622d958c1 -->

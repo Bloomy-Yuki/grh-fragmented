@@ -45,9 +45,9 @@ content_hash: ebc367e85018
 - [`G.adeleMatrix_ofMatrix`](../../../Adelic/Unitary/GramMatrix.lean/09-G.adeleMatrix_ofMatrix.md#frag-4d11aa9a) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 
 **Used by:**
+- [`radicalPoint_mul`](14-radicalPoint_mul.md#frag-d6d98d67)
 - [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786)
 - [`mem_radicalSubgroup_iff`](16-mem_radicalSubgroup_iff-and-2-more.md#frag-ccc0bcde)
-- [`radicalPoint_mul`](14-radicalPoint_mul.md#frag-d6d98d67)
 <!-- /frag:links -->
 
 <a id="frag-b44864c0"></a>

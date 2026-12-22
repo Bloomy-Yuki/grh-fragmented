@@ -50,15 +50,15 @@ content_hash: b27d3d9ba3ad
 
 **Used by:**
 - [`smul_sub_mem_hodgeFil_of_valueField`](25-smul_sub_mem_hodgeFil_of_valueField.md#frag-0698650e)
-- [`smul_sub_phiInvToBdR_mul_mem_hodgeFil_succ`](../../../../New/Congruences/Lifting/ExponentLattices.lean/60-smul_sub_phiInvToBdR_mul_mem_hodgeFil_succ.md#frag-350980c8) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`smul_sub_mem_withOrders`](../../../../New/Congruences/Lifting/ExponentLattices.lean/34-smul_sub_mem_withOrders.md#frag-4f44d5d4) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`valueAt_smul_sub_mem_hodgeFil_of_sub_const_mem`](../../../../New/Congruences/Lifting/ExponentLattices.lean/56-valueAt_smul_sub_mem_hodgeFil_of_sub_const_mem.md#frag-c19d3809) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`smul_sub_phiInvToBdR_mul_mem_hodgeFil_succ`](../../../../New/Congruences/Lifting/ExponentLattices.lean/60-smul_sub_phiInvToBdR_mul_mem_hodgeFil_succ.md#frag-350980c8) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`tau_dvd_of_forall_crysForms`](../FrameTheorem.lean/23-tau_dvd_of_forall_crysForms.md#frag-3414b93d) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`exists_comb_eq_of_exists_comb_eq_tau_pow_smul`](../FrameTheorem.lean/24-exists_comb_eq_of_exists_comb_eq_tau_pow_smul.md#frag-a0d53037) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`mul_mem_hodgeFil_iff_of_not_frobE_dvd`](16-mul_mem_hodgeFil_iff_of_not_frobE_dvd.md#frag-f4a1b4e5)
 - [`exists_valueAt_depthStepOperator_sub_smul_mem`](../../../../New/Congruences/Lifting/ExponentLattices.lean/63-exists_valueAt_depthStepOperator_sub_smul_mem.md#frag-693c16f8) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`smul_mem_ainfLattice_of_frobE_smul_mem`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/12-smul_mem_ainfLattice_of_frobE_smul_mem.md#frag-70f0ed44) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`phi_pow_smul_mem_pointsOver`](../../../../New/Congruences/Lifting/SidePoints.lean/37-phi_pow_smul_mem_pointsOver.md#frag-98162e44) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`exists_comb_eq_of_exists_comb_eq_tau_pow_smul`](../FrameTheorem.lean/24-exists_comb_eq_of_exists_comb_eq_tau_pow_smul.md#frag-a0d53037) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`mul_mem_hodgeFil_iff_of_not_frobE_dvd`](16-mul_mem_hodgeFil_iff_of_not_frobE_dvd.md#frag-f4a1b4e5)
 <!-- /frag:links -->
 
 <a id="frag-b2e6720c"></a>

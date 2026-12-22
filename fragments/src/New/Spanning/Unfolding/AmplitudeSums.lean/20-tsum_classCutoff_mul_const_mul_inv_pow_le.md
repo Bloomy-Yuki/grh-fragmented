@@ -56,7 +56,7 @@ content_hash: 97bb54e75743
 ## 1 · `tsum_classCutoff_mul_const_mul_inv_pow_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=96f6ab1d52d5 noted=96f6ab1d52d5 -->

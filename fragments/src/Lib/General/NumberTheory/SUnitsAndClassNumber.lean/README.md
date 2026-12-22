@@ -20,7 +20,7 @@
 | 8 | [`New.minkowski_bound_le_two_pow_mul_discr`](08-New.minkowski_bound_le_two_pow_mul_discr.md) | lemma | 232–253 | — | — | ⬜ | *not described yet* |
 | 9 | [`New.classNumber_le`](09-New.classNumber_le.md) | lemma | 256–296 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../../../CM/Sigma/Basic.lean/README.md) · [Ideles.lean](../../../ClassField/Places/Ideles.lean/README.md)
+**Uses files:** [`src/Lib/CM/Sigma/Basic.lean`](../../../CM/Sigma/Basic.lean/README.md) · [`src/Lib/ClassField/Places/Ideles.lean`](../../../ClassField/Places/Ideles.lean/README.md)
 
-**Used by files:** [FiniteVolume.lean](../../../Adelic/Reduction/FiniteVolume.lean/README.md) · [FirstMinimumShortBases.lean](../../../Adelic/Reduction/FirstMinimumShortBases.lean/README.md) · [ThetaSections.lean](../../../CM/Sigma/ThetaSections.lean/README.md) · [AlbertBrauerHasseNoether.lean](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/README.md) · [MultiplicativeNorm.lean](../../../Shimura/GoodReduction/MultiplicativeNorm.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Reduction/FiniteVolume.lean`](../../../Adelic/Reduction/FiniteVolume.lean/README.md) · [`src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/README.md) · [`src/Lib/CM/Sigma/ThetaSections.lean`](../../../CM/Sigma/ThetaSections.lean/README.md) · [`src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/README.md) · [`src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`](../../../Shimura/GoodReduction/MultiplicativeNorm.lean/README.md)
 <!-- /frag:index -->

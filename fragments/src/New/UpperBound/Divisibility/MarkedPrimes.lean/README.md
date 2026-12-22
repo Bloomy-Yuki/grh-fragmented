@@ -38,7 +38,7 @@
 | 26 | [`IsFullMark.collisionSum_placesInducing_eq_zero`](26-IsFullMark.collisionSum_placesInducing_eq_zero.md) | lemma | 536–558 | — | — | ⬜ | *not described yet* |
 | 27 | [`IsMarked.card_mul_transferExponent_add_sum_lowColumns_le`](27-IsMarked.card_mul_transferExponent_add_sum_lowColumns_le.md) | lemma | 561–615 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [JetExponent.lean](../JetExponent.lean/README.md)
+**Uses files:** [`src/New/UpperBound/Divisibility/JetExponent.lean`](../JetExponent.lean/README.md)
 
-**Used by files:** [ChainValuation.lean](../ChainValuation.lean/README.md) · [HeckeEdges.lean](../HeckeEdges.lean/README.md) · [SetupAtLevel.lean](../SetupAtLevel.lean/README.md) · [CharactersAtLevel.lean](../../Objects/CharactersAtLevel.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Divisibility/ChainValuation.lean`](../ChainValuation.lean/README.md) · [`src/New/UpperBound/Divisibility/HeckeEdges.lean`](../HeckeEdges.lean/README.md) · [`src/New/UpperBound/Divisibility/SetupAtLevel.lean`](../SetupAtLevel.lean/README.md) · [`src/New/UpperBound/Objects/CharactersAtLevel.lean`](../../Objects/CharactersAtLevel.lean/README.md)
 <!-- /frag:index -->

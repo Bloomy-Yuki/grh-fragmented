@@ -45,9 +45,9 @@ $$\prod_{v}\Phi_v(y)=N_{E/K}(y)\qquad(y\in E).$$
 - [`phi_algebraMap`](22-phi_algebraMap.md#frag-fc3d6126)
 
 **Used by:**
+- [`prod_phi_zeta_pow_pow_liftWeight_zero_eq_one`](../../../Derivatives/Field/ChosenPlaces.lean/13-prod_phi_zeta_pow_pow_liftWeight_zero_eq_one.md#frag-c680637c) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`exists_unit_prod_phi_eq_one_and_mul_star_eq`](../../../Derivatives/Field/WeilData.lean/23-exists_unit_prod_phi_eq_one_and_mul_star_eq.md#frag-16a91604) · `src/New/Derivatives/Field/WeilData.lean`
 - [`exists_chiFin_alpha_pow_mem`](../../../Derivatives/Field/WeilData.lean/29-vacuumRoot_pow_numInfPlaces-and-2-more.md#frag-782097d3) · `src/New/Derivatives/Field/WeilData.lean`
-- [`prod_phi_zeta_pow_pow_liftWeight_zero_eq_one`](../../../Derivatives/Field/ChosenPlaces.lean/13-prod_phi_zeta_pow_pow_liftWeight_zero_eq_one.md#frag-c680637c) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 <!-- /frag:links -->
 
 <a id="frag-59bf9181"></a>

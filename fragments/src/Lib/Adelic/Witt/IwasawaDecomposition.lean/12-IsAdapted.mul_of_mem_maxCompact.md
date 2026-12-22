@@ -53,7 +53,7 @@ content_hash: 668216e97ef4
 ## 1 · `IsAdapted.mul_of_mem_maxCompact` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c3210b1ca4ee noted=c3210b1ca4ee -->

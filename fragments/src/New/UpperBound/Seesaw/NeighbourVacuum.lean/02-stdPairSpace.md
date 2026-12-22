@@ -43,19 +43,19 @@ content_hash: b0cb9be62c80
 - [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 
 **Used by:**
-- [`isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRep`](15-isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRe.md#frag-0f53b8e0)
 - [`exists_finEval_finHeisenbergOp_vacElem`](../AdmissibleEvaluation.lean/22-exists_finEval_finHeisenbergOp_vacElem.md#frag-4f045daa) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`arrowTensor_doubleLiftGluing`](13-arrowTensor_doubleLiftGluing.md#frag-5b35f126)
 - [`exists_zeroTermFin_splitting_vacElem_eq_sum`](../AdmissibleEvaluation.lean/23-exists_zeroTermFin_splitting_vacElem_eq_sum.md#frag-66a488d0) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`exists_sum_finHeisenbergOp_neighbourTranslation_eq`](14-exists_sum_finHeisenbergOp_neighbourTranslation_eq.md#frag-7849da83)
 - [`isAdmissibleEval_finEval`](../AdmissibleEvaluation.lean/24-isAdmissibleEval_finEval.md#frag-f1a1e662) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`arrowTensor_doubleLiftGluing`](13-arrowTensor_doubleLiftGluing.md#frag-5b35f126)
+- [`exists_sum_finHeisenbergOp_neighbourTranslation_eq`](14-exists_sum_finHeisenbergOp_neighbourTranslation_eq.md#frag-7849da83)
+- [`isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRep`](15-isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRe.md#frag-2f2298ad)
 <!-- /frag:links -->
 
 <a id="frag-ba56e1f0"></a>
 ## 1 · `stdPairSpace` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2efca58e2ec6 noted=2efca58e2ec6 -->

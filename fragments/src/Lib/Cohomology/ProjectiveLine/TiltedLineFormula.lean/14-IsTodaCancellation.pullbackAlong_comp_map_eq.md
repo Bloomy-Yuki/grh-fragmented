@@ -55,7 +55,7 @@ content_hash: 70ec392bbadb
 ## 1 · `IsTodaCancellation.pullbackAlong_comp_map_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=67d99a3100cd noted=67d99a3100cd -->

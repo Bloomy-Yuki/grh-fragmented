@@ -35,16 +35,17 @@ content_hash: df008e927516
 <!-- frag:links -->
 **Source:** [`src/New/Spanning/MainTerm/GlobalSieve.lean` L2–62](../../../../../../src/New/Spanning/MainTerm/GlobalSieve.lean#L2-L62) · **File overview:** [GlobalSieve.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Spanning/MainTerm/Frequencies.lean`](../Frequencies.lean/README.md)
+- [`src/New/Spanning/RemainingTerms/Box.lean`](../../RemainingTerms/Box.lean/README.md)
+- [`src/New/Spanning/Unfolding/BesselLevelStructure.lean`](../../Unfolding/BesselLevelStructure.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-474a95d3"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f3cf6b3853d4 noted=f3cf6b3853d4 -->
@@ -57,10 +58,7 @@ import New.Spanning.Unfolding.BesselLevelStructure
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-b05bf6de"></a>

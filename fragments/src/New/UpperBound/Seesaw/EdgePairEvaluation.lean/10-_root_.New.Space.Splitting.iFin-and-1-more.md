@@ -41,16 +41,16 @@ content_hash: e0438e16ed4f
 - [`iAdelic`, `kAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
-- [`exists_zeroTermFin_finHeisenbergOp_add`](17-exists_zeroTermFin_finHeisenbergOp_add.md#frag-0440a1b7)
-- [`exists_isIntMatrix_iFin_mul_add_isotropicBasisFin_mul`](24-exists_isIntMatrix_iFin_mul_add_isotropicBasisFin_mul.md#frag-20263eea)
-- [`map_stdLattice_le_zeroTermLattice`](22-map_stdLattice_le_zeroTermLattice.md#frag-30dc1ee3)
-- [`conjTranspose_mulVec_iFin_add_isotropicBasisFin`](21-conjTranspose_mulVec_iFin_add_isotropicBasisFin.md#frag-4d288e85)
-- [`exists_zeroTermFin_finHeisenbergOp_eq_smul`](31-exists_zeroTermFin_finHeisenbergOp_eq_smul.md#frag-614de069)
+- [`zeroTermLattice`](11-zeroTermLattice.md#frag-f3734f74)
+- [`finFrameVector_zero`](12-finFrameVector_zero.md#frag-9bec8ab8)
 - [`exists_eq_iFin_add_isotropicBasisFin_of_mulVec_eq_zero`](14-exists_eq_iFin_add_isotropicBasisFin_of_mulVec_eq_zero.md#frag-6626586d)
 - [`exists_eq_add_of_zeroTermFin_ne_zero`](15-exists_eq_add_of_zeroTermFin_ne_zero.md#frag-9bd3a299)
-- [`finFrameVector_zero`](12-finFrameVector_zero.md#frag-9bec8ab8)
+- [`exists_zeroTermFin_finHeisenbergOp_add`](17-exists_zeroTermFin_finHeisenbergOp_add.md#frag-eff2842c)
+- [`conjTranspose_mulVec_iFin_add_isotropicBasisFin`](21-conjTranspose_mulVec_iFin_add_isotropicBasisFin.md#frag-4d288e85)
+- [`map_stdLattice_le_zeroTermLattice`](22-map_stdLattice_le_zeroTermLattice.md#frag-30dc1ee3)
 - [`mem_zeroTermLattice_iff`](23-mem_zeroTermLattice_iff.md#frag-dff9871c)
-- [`zeroTermLattice`](11-zeroTermLattice.md#frag-f3734f74)
+- [`exists_isIntMatrix_iFin_mul_add_isotropicBasisFin_mul`](24-exists_isIntMatrix_iFin_mul_add_isotropicBasisFin_mul.md#frag-20263eea)
+- [`exists_zeroTermFin_finHeisenbergOp_eq_smul`](31-exists_zeroTermFin_finHeisenbergOp_eq_smul.md#frag-8b97e3bd)
 - [`Space.Splitting.conjTranspose_isotropicBasisFin`](../Frequency.lean/02-Space.Splitting.conjTranspose_isotropicBasisFin.md#frag-72e388e3) · `src/New/UpperBound/Seesaw/Frequency.lean`
 <!-- /frag:links -->
 

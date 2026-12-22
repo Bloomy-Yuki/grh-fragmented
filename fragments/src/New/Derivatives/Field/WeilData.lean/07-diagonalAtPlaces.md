@@ -41,8 +41,8 @@ content_hash: 415447a6315c
 - [`idem_mul_self`](../../../../Lib/Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`diagonalAtPlaces_apply`](09-diagonalAtPlaces_apply.md#frag-2044a3c1)
 - [`diagonalAtPlaces_eq`](08-diagonalAtPlaces_eq.md#frag-2fd71741)
+- [`diagonalAtPlaces_apply`](09-diagonalAtPlaces_apply.md#frag-2044a3c1)
 - [`α`](13-fragment.md#frag-ada03329)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 415447a6315c
 ## 1 · `diagonalAtPlaces` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cefd9b2f16d0 noted=cefd9b2f16d0 -->

@@ -52,10 +52,10 @@ content_hash: 914ac9fde694
 
 **Used by:**
 - [`IsPairEdge.exists_lift_eq_realConv`](12-IsPairEdge.exists_lift_eq_realConv.md#frag-1bede62b)
-- [`pairTransposedLift_comp_pairLift_mul`](../../../New/Determinant/Exchange/OneSquare.lean/22-pairTransposedLift_comp_pairLift_mul.md#frag-3265fbdc) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`integral_transposedLift_mul_transposedLift`](../../../New/Determinant/Exchange/OneSquare.lean/24-integral_transposedLift_mul_transposedLift.md#frag-54fa38ab) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`exists_integral_upIntegrand_eq_mul_integral_lift`](../../../New/Determinant/Exchange/OneSquare.lean/21-exists_integral_upIntegrand_eq_mul_integral_lift.md#frag-8b10c658) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`pairTransposedLift_comp_pairLift_mul`](../../../New/Determinant/Exchange/OneSquare.lean/22-pairTransposedLift_comp_pairLift_mul.md#frag-3265fbdc) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`pairLift_comp_pairTransposedLift_mul`](../../../New/Determinant/Exchange/OneSquare.lean/23-pairLift_comp_pairTransposedLift_mul.md#frag-c91d8792) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`integral_transposedLift_mul_transposedLift`](../../../New/Determinant/Exchange/OneSquare.lean/24-integral_transposedLift_mul_transposedLift.md#frag-54fa38ab) · `src/New/Determinant/Exchange/OneSquare.lean`
 <!-- /frag:links -->
 
 <a id="frag-69abc71c"></a>

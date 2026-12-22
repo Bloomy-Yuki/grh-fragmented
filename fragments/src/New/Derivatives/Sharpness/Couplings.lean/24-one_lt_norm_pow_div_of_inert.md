@@ -49,7 +49,7 @@ content_hash: 3e900db827ac
 ## 1 · `one_lt_norm_pow_div_of_inert` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9495da7df79e noted=9495da7df79e -->

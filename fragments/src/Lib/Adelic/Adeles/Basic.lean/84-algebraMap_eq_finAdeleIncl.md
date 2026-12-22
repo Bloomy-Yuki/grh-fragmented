@@ -41,16 +41,16 @@ content_hash: f97d2ac2f0e8
 
 **Used by:**
 - [`New.IsStep.exists_isSelfAdjoint_principalIdele_of_dvd_pow`](../../../GaloisRep/BaseChange/GlobalRoot.lean/29-New.IsStep.exists_isSelfAdjoint_principalIdele_of_dvd_pow.md#frag-a425174c) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
-- [`aeval_root_finAdele_map_conj_comp`](../../../General/NumberTheory/CMFields.lean/10-aeval_root_finAdele_map_conj_comp.md#frag-c2e4a6b1) · `src/Lib/General/NumberTheory/CMFields.lean`
-- [`aeval_root_finAdele_map`](../../../General/NumberTheory/CMFields.lean/06-adjoinRoot_root_mul_star-and-1-more.md#frag-ccc4ecbf) · `src/Lib/General/NumberTheory/CMFields.lean`
 - [`New.exists_isSelfAdjoint_principalIdele_of_forall_minimalPeriod`](../../../GaloisRep/BaseChange/GlobalRoot.lean/30-New.exists_isSelfAdjoint_principalIdele_of_forall_minimalPer.md#frag-f698f5b2) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`aeval_root_finAdele_map`](../../../General/NumberTheory/CMFields.lean/06-adjoinRoot_root_mul_star-and-1-more.md#frag-ccc4ecbf) · `src/Lib/General/NumberTheory/CMFields.lean`
+- [`aeval_root_finAdele_map_conj_comp`](../../../General/NumberTheory/CMFields.lean/10-aeval_root_finAdele_map_conj_comp.md#frag-c2e4a6b1) · `src/Lib/General/NumberTheory/CMFields.lean`
 <!-- /frag:links -->
 
 <a id="frag-9ee858c8"></a>
 ## 1 · `algebraMap_eq_finAdeleIncl` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=89c54c3f55c1 noted=89c54c3f55c1 -->

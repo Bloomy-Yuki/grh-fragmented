@@ -42,23 +42,23 @@ content_hash: 1454e5ff6d9c
 - [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
-- [`mem_zeroTermLattice_iff_selfDualAddChar`, `zeroTermLattice_eq_map_of_le`](27-mem_zeroTermLattice_iff_selfDualAddChar-and-1-more.md#frag-1533c105)
-- [`map_stdLattice_le_zeroTermLattice`](22-map_stdLattice_le_zeroTermLattice.md#frag-30dc1ee3)
-- [`relIndex_zeroTermLattice_ne_zero`](29-relIndex_zeroTermLattice_ne_zero.md#frag-3d64af2b)
-- [`exists_zeroTermLattice_eq_map`](25-exists_zeroTermLattice_eq_map.md#frag-4511f244)
-- [`exists_zeroTermFin_finHeisenbergOp_eq_smul`](31-exists_zeroTermFin_finHeisenbergOp_eq_smul.md#frag-614de069)
-- [`exists_zeroTermFin_splitting_vacElem_eq_sum`](../AdmissibleEvaluation.lean/23-exists_zeroTermFin_splitting_vacElem_eq_sum.md#frag-66a488d0) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`exists_zeroTermFin_vacElem_eq_sum`](30-exists_zeroTermFin_vacElem_eq_sum.md#frag-965bc972)
 - [`zeroTermLattice_splitting_eq`](../AdmissibleEvaluation.lean/16-zeroTermLattice_splitting_eq.md#frag-a7f7472b) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`mem_zeroTermLattice_iff`](23-mem_zeroTermLattice_iff.md#frag-dff9871c)
+- [`exists_zeroTermFin_splitting_vacElem_eq_sum`](../AdmissibleEvaluation.lean/23-exists_zeroTermFin_splitting_vacElem_eq_sum.md#frag-66a488d0) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 - [`finHeisenbergOp_zeroTermFin_vacElem`](19-finHeisenbergOp_zeroTermFin_vacElem.md#frag-e63d24a6)
+- [`map_stdLattice_le_zeroTermLattice`](22-map_stdLattice_le_zeroTermLattice.md#frag-30dc1ee3)
+- [`mem_zeroTermLattice_iff`](23-mem_zeroTermLattice_iff.md#frag-dff9871c)
+- [`exists_zeroTermLattice_eq_map`](25-exists_zeroTermLattice_eq_map.md#frag-4511f244)
+- [`mem_zeroTermLattice_iff_selfDualAddChar`, `zeroTermLattice_eq_map_of_le`](27-mem_zeroTermLattice_iff_selfDualAddChar-and-1-more.md#frag-1533c105)
+- [`relIndex_zeroTermLattice_ne_zero`](29-relIndex_zeroTermLattice_ne_zero.md#frag-3d64af2b)
+- [`exists_zeroTermFin_vacElem_eq_sum`](30-exists_zeroTermFin_vacElem_eq_sum.md#frag-965bc972)
+- [`exists_zeroTermFin_finHeisenbergOp_eq_smul`](31-exists_zeroTermFin_finHeisenbergOp_eq_smul.md#frag-614de069)
 <!-- /frag:links -->
 
 <a id="frag-f3734f74"></a>
 ## 1 · `zeroTermLattice` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7ec05fbc2ac9 noted=7ec05fbc2ac9 -->

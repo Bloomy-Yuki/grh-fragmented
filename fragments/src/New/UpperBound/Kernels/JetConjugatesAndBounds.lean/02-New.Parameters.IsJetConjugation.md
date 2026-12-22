@@ -49,9 +49,9 @@ content_hash: 09fd6d65df65
 - [`jetScale`](../../../Derivatives/Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 
 **Used by:**
-- [`map_apply_finVec`](07-map_apply_finVec.md#frag-106e4874)
 - [`New.Parameters.exists_isJetConjugation`](04-New.Parameters.exists_isJetConjugation.md#frag-2d7d16cd)
 - [`eq_zero_of_map_eq_zero`](06-eq_zero_of_map_eq_zero.md#frag-41a9dc3d)
+- [`map_apply_finVec`](07-map_apply_finVec.md#frag-106e4874)
 - [`exists_map_schrodingerOp`](08-exists_map_schrodingerOp.md#frag-b4e04a4b)
 - [`norm_map_intVacuum_le`](15-norm_map_intVacuum_le.md#frag-fb13c34f)
 <!-- /frag:links -->
@@ -60,7 +60,7 @@ content_hash: 09fd6d65df65
 ## 1 · `New.Parameters.IsJetConjugation` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aafa33c78982 noted=aafa33c78982 -->

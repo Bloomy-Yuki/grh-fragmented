@@ -48,9 +48,9 @@ content_hash: a71217317ac2
 - [`abs_det_skew_congruence`](09-abs_det_skew_congruence.md#frag-5b819e02)
 
 **Used by:**
+- [`abs_det_skewCoords_comp_logDerivU_cayleyChart`](27-differentiableAtU_cayleyChart-and-2-more.md#frag-fec81f98)
 - [`Haar.lintegral_chart_rotate_le`](30-Haar.lintegral_chart_rotate_le.md#frag-40203937)
 - [`lintegral_comp_le_haarU`](31-lintegral_comp_le_haarU.md#frag-a62c9828)
-- [`abs_det_skewCoords_comp_logDerivU_cayleyChart`](27-differentiableAtU_cayleyChart-and-2-more.md#frag-fec81f98)
 <!-- /frag:links -->
 
 <a id="frag-325e2dfa"></a>

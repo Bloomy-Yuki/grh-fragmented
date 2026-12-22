@@ -42,7 +42,7 @@ content_hash: 794ef746efd5
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
 **Used by:**
-- [`code`](04-forall_colSpan_dot_eq_zero_iff.md#frag-20120f5d)
+- [commands](04-forall_colSpan_dot_eq_zero_iff.md#frag-20120f5d)
 - [`New.SiegelWeil.zeroTerm_shearSplitting`](../../OneVector/SiegelClassSum.lean/04-New.SiegelWeil.zeroTerm_shearSplitting.md#frag-55807b8b) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`DescentsVanish.bddAbove_lift`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/11-DescentsVanish.bddAbove_lift.md#frag-a46604e0) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 <!-- /frag:links -->
@@ -51,7 +51,7 @@ content_hash: 794ef746efd5
 ## 1 · `homSlice_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=abce59acd86b noted=abce59acd86b -->

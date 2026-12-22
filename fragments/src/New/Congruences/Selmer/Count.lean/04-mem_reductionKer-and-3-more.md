@@ -56,19 +56,19 @@ content_hash: ae2b62682bec
 - [`cyclotomicCharMod_prime_pow_eq`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-4f30a070) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 
 **Used by:**
-- [`exists_isNewAuxiliaryPrime`](../Mirror.lean/10-exists_isNewAuxiliaryPrime.md#frag-63b1181f) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`tiedSetting`](10-tiedSetting.md#frag-798b5c1b)
-- [`mirrorForm_conj_γ_right`](../Mirror.lean/21-mirrorForm_conj_-_right.md#frag-16886565) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`exists_isNewAuxiliaryPrime`](../Mirror.lean/10-exists_isNewAuxiliaryPrime.md#frag-63b1181f) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`exists_apply_pair_eq_nsmul`](../Mirror.lean/11-exists_apply_pair_eq_nsmul.md#frag-ff5e3a8e) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`mirrorForm_self_eq_zero`](../Mirror.lean/18-mirrorForm_self_eq_zero.md#frag-2bf7897b) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`mirrorForm_add_swap_eq_zero`](../Mirror.lean/19-mirrorForm_add_swap_eq_zero.md#frag-58a04048) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`mirrorForm_conj_γ_left`](../Mirror.lean/20-mirrorForm_conj_-_left.md#frag-c0201310) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`exists_apply_pair_eq_nsmul`](../Mirror.lean/11-exists_apply_pair_eq_nsmul.md#frag-ff5e3a8e) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mirrorForm_conj_γ_right`](../Mirror.lean/21-mirrorForm_conj_-_right.md#frag-16886565) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`exists_length_cocycles_le`](16-exists_length_cocycles_le.md#frag-06c84d5c)
-- [`mem_conjDualHom_of_apply_eq`](../Mirror.lean/24-mem_conjDualHom_of_apply_eq.md#frag-def3904a) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`sahGroup_le_reductionKerInfConj`](../Mirror.lean/06-mem_reductionKerInfConj-and-2-more.md#frag-eaa4e1ec) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`eq_zero_of_mem_dualSelmer_of_forall_sahGroup`](../Mirror.lean/16-eq_zero_of_mem_dualSelmer_of_forall_sahGroup.md#frag-f5bcfca1) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`mem_reductionKerInfConj_of_mem_inertiaGroup`](../Mirror.lean/07-mem_reductionKerInfConj_of_mem_inertiaGroup.md#frag-a0d31d7f) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mem_conjDualHom_of_apply_eq`](../Mirror.lean/24-mem_conjDualHom_of_apply_eq.md#frag-def3904a) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`tiedSetting_avoids`](12-tiedSetting_avoids.md#frag-d4c7a65b)
+- [`mem_reductionKerInfConj_of_mem_inertiaGroup`](../Mirror.lean/07-mem_reductionKerInfConj_of_mem_inertiaGroup.md#frag-a0d31d7f) · `src/New/Congruences/Selmer/Mirror.lean`
 <!-- /frag:links -->
 
 <a id="frag-f9e494c5"></a>

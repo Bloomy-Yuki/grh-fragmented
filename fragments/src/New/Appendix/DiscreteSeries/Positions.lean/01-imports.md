@@ -35,16 +35,16 @@ content_hash: 57a6714016cf
 <!-- frag:links -->
 **Source:** [`src/New/Appendix/DiscreteSeries/Positions.lean` L2–30](../../../../../../src/New/Appendix/DiscreteSeries/Positions.lean#L2-L30) · **File overview:** [Positions.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Witt/WittTheorem.lean`](../../../../Lib/Adelic/Witt/WittTheorem.lean/README.md)
+- [`src/New/Appendix/DiscreteSeries/SteepParameters.lean`](../SteepParameters.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-6b1cbc18"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b2ae097b458d noted=b2ae097b458d -->
@@ -56,10 +56,7 @@ import New.Appendix.DiscreteSeries.SteepParameters
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-44d40bc0"></a>

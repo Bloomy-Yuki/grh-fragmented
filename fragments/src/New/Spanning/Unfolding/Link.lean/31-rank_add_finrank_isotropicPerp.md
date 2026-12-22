@@ -53,7 +53,7 @@ content_hash: f8585d47f816
 ## 1 · `rank_add_finrank_isotropicPerp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a1d3a303a310 noted=a1d3a303a310 -->

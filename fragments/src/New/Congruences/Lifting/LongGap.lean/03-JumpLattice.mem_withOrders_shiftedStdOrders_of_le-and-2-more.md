@@ -48,10 +48,10 @@ content_hash: 69adf5a73072
 - [`frobEUnit_zpow_smul_mem_withOrders`](../ExponentLattices.lean/29-frobEUnit_zpow_smul_mem_withOrders.md#frag-29de14d2) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 
 **Used by:**
-- [`JumpLattice.mem_withOrders_of_expansion_mem`](07-JumpLattice.mem_withOrders_of_expansion_mem.md#frag-2a52453e)
 - [`JumpLattice.mem_withOrders_of_add_E_smul_mem`](06-JumpLattice.mem_withOrders_of_add_E_smul_mem.md#frag-857a90a5)
-- [`PairingSide.pointsOver_nonempty_of_long_gap`](16-PairingSide.pointsOver_nonempty_of_long_gap.md#frag-d070ad24)
+- [`JumpLattice.mem_withOrders_of_expansion_mem`](07-JumpLattice.mem_withOrders_of_expansion_mem.md#frag-2a52453e)
 - [`PairingSide.exists_wittMap_sub_smul_constantAt_mem_of_long_gap`](15-PairingSide.exists_wittMap_sub_smul_constantAt_mem_of_long_g.md#frag-fb26e0ae)
+- [`PairingSide.pointsOver_nonempty_of_long_gap`](16-PairingSide.pointsOver_nonempty_of_long_gap.md#frag-d070ad24)
 <!-- /frag:links -->
 
 <a id="frag-8cb9956b"></a>

@@ -66,7 +66,7 @@
 | 54 | [`gluedLift`](54-gluedLift.md) | abbrev | 959–969 | — | — | ⬜ | *not described yet* |
 | 55 | [`compUpTo_gluedLift_eq_smul`](55-compUpTo_gluedLift_eq_smul.md) | lemma | 972–1025 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SplitTameCharacters.lean](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/README.md) · [TensorChains.lean](../../../../Lib/General/LinearAlgebra/TensorChains.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/README.md) · [`src/Lib/General/LinearAlgebra/TensorChains.lean`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/README.md)
 
-**Used by files:** [LiftChains.lean](../LiftChains.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Objects/LiftChains.lean`](../LiftChains.lean/README.md)
 <!-- /frag:index -->

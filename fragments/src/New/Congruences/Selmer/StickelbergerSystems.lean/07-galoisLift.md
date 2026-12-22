@@ -42,17 +42,17 @@ content_hash: ca722b7b158a
 - [`divStarClass_surjective`](06-divStarClass_surjective.md#frag-a2731ee3)
 
 **Used by:**
+- [`exists_groupRingEval_eq_of_isIntegralMeasure`](../LValueSystems.lean/10-exists_groupRingEval_eq_of_isIntegralMeasure.md#frag-eced120c) · `src/New/Congruences/Selmer/LValueSystems.lean`
 - [`_root_.New.IsFromU1.apply_galoisLift`](08-_root_.New.IsFromU1.apply_galoisLift.md#frag-5ded41b1)
 - [`groupRingEval`](09-groupRingEval.md#frag-677fc6da)
 - [`groupRingEval_sum_single`](10-map_groupRingEval-and-1-more.md#frag-76b6ecd9)
-- [`exists_groupRingEval_eq_of_isIntegralMeasure`](../LValueSystems.lean/10-exists_groupRingEval_eq_of_isIntegralMeasure.md#frag-eced120c) · `src/New/Congruences/Selmer/LValueSystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-cb25a03f"></a>
 ## 1 · `galoisLift` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=01911b663994 noted=01911b663994 -->

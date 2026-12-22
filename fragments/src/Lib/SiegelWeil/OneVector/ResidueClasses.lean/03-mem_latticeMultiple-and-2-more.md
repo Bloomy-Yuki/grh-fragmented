@@ -43,12 +43,12 @@ content_hash: 1f6da82d893a
 - [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 
 **Used by:**
+- [`smul_mem_intVectors_of_psi_eq_one`](../ClassGaussSums.lean/05-smul_mem_intVectors_of_psi_eq_one.md#frag-bc401c9a) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
+- [`mem_latticeMultiple_mul_of_psi_eq_one`](../ClassGaussSums.lean/06-mem_latticeMultiple_mul_of_psi_eq_one.md#frag-a156b36f) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
+- [`classGaussSum_one_zero_eq_one`](../SemilocalDensityBounds.lean/06-classGaussSum_one_zero_eq_one.md#frag-f9a3d503) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
 - [`one_add_enorm_measure_intVectors_sub_one_le`](../SemilocalDensityBounds.lean/07-one_add_enorm_measure_intVectors_sub_one_le.md#frag-09a96d63) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
 - [`IntegralPlace.exists_kernel_isDisintegration_le`](../StandardQuadrics.lean/06-IntegralPlace.exists_kernel_isDisintegration_le.md#frag-249e0c6c) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
-- [`mem_latticeMultiple_mul_of_psi_eq_one`](../ClassGaussSums.lean/06-mem_latticeMultiple_mul_of_psi_eq_one.md#frag-a156b36f) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
-- [`smul_mem_intVectors_of_psi_eq_one`](../ClassGaussSums.lean/05-smul_mem_intVectors_of_psi_eq_one.md#frag-bc401c9a) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
-- [`classGaussSum_one_zero_eq_one`](../SemilocalDensityBounds.lean/06-classGaussSum_one_zero_eq_one.md#frag-f9a3d503) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
-- [`volume_latticeMultiple`, `isOpen_latticeMultiple`, `isCompact_residueClass`](05-isCompact_residueClass-and-3-more.md#frag-a6861810)
+- [`isOpen_latticeMultiple`, `volume_latticeMultiple`, `isCompact_residueClass`](05-isCompact_residueClass-and-3-more.md#frag-fd70a505)
 - [`enorm_classGaussSum_sq_le`](../ClassGaussSums.lean/07-enorm_classGaussSum_sq_le.md#frag-29b53466) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
 <!-- /frag:links -->
 

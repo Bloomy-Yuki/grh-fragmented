@@ -58,7 +58,7 @@ content_hash: 2d655277db70
 ## 1 · `IsMainSummandLike.normLength_firstPrimeTerms_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d30ccdb4feb1 noted=d30ccdb4feb1 -->

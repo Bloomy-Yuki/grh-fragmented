@@ -45,9 +45,9 @@ content_hash: 2e4d2f5d2682
 - [`Model.integral_mul_beta_mul_eq`](15-add_apply-and-6-more.md#frag-a7cefe0c)
 
 **Used by:**
-- [`modelInner_weilOp`](../WeilOperators.lean/10-modelInner_weilOp.md#frag-489e6904) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`map_eq_integral_dataInner`, `dataInner_vacElem_rho_vacElem`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-d58ca480) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`modelInner_vacElem`](../WeilOperators.lean/04-map_integrated_moveBy-and-1-more.md#frag-8c6f3329) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`dataInner_vacElem_rho_vacElem`, `map_eq_integral_dataInner`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-c8273ecb) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`modelInner_weilOp`](../WeilOperators.lean/10-modelInner_weilOp.md#frag-489e6904) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`smul_one_sub_partialKernelOp_apply`](../../Fock/WeightedNorms.lean/15-smul_one_sub_partialKernelOp_apply.md#frag-cf57c1d6) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 2e4d2f5d2682
 ## 1 · `modelInner_heisenbergOp_vacElem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ad34906e61b2 noted=ad34906e61b2 -->

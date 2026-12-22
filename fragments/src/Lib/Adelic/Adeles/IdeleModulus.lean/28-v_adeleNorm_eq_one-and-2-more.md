@@ -46,11 +46,11 @@ content_hash: d805e22a1a68
 
 **Used by:**
 - [`finIdeleAbs_adeleNorm`](29-finIdeleAbs_adeleNorm.md#frag-4222dac9)
-- [`New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le`](../../../GaloisRep/Main/OddRank.lean/13-New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le.md#frag-70a243d3) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`exists_map_norm_eq_of_abelianLift_artinAt_eq_one`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/28-exists_map_norm_eq_of_abelianLift_artinAt_eq_one.md#frag-ec95b5f5) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le`](../../../GaloisRep/Main/OddRank.lean/13-New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le.md#frag-70a243d3) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`New.nonempty_splittingChar_of_cmTypeOver`](../../../ClassField/Grunwald.lean/18-New.nonempty_splittingChar_of_cmTypeOver.md#frag-8026c42f) · `src/Lib/ClassField/Grunwald.lean`
-- [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](../../../GaloisRep/BaseChange/GlobalRoot.lean/06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-3311d1ff) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 - [`IsStepUnramifiedPlace.of_star`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/15-IsStepUnramifiedPlace.of_star.md#frag-dbe8f917) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](../../../GaloisRep/BaseChange/GlobalRoot.lean/06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-3311d1ff) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 <!-- /frag:links -->
 
 <a id="frag-9265c1f9"></a>

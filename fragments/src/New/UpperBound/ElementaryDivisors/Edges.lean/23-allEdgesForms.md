@@ -41,23 +41,23 @@ content_hash: f77ac2eb806a
 - [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
-- [`allEdgesForms_le_defectConditions`](40-allEdgesForms_le_defectConditions.md#frag-0340d35e)
-- [`depthScaling_mulVec_mem_allEdgesForms`](24-depthScaling_mulVec_mem_allEdgesForms.md#frag-1830d363)
 - [`pow_dvd_pairing_partialAverage_insert_sub`](../AveragingMap.lean/24-pow_dvd_pairing_partialAverage_insert_sub.md#frag-33b98940) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`IsEdgeCondition.exists_finset_smul_top_le_range_sup_span`](../ElementaryDivisorTheorem.lean/44-IsEdgeCondition.exists_finset_smul_top_le_range_sup_span.md#frag-466fff61) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`IsEdgeCondition`](../ElementaryDivisorTheorem.lean/31-IsEdgeCondition.md#frag-5f283d9d) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`IsEdgePairing.pow_dvd_pairing_letterRep`](41-IsEdgePairing.pow_dvd_pairing_letterRep.md#frag-762e9eeb)
+- [`exists_average_mem_defectConditions_and_dvd_sub`](../AveragingMap.lean/25-exists_average_mem_defectConditions_and_dvd_sub.md#frag-cc42cd6d) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`depthScaling_mulVec_mem_allEdgesForms`](24-depthScaling_mulVec_mem_allEdgesForms.md#frag-1830d363)
 - [`apply_mem_allEdgesForms`](34-apply_mem_allEdgesForms.md#frag-adf78ee6)
 - [`pow_dvd_letterRep_mulVec_of_mem_allEdgesForms`](39-pow_dvd_letterRep_mulVec_of_mem_allEdgesForms.md#frag-cb589f66)
-- [`exists_average_mem_defectConditions_and_dvd_sub`](../AveragingMap.lean/25-exists_average_mem_defectConditions_and_dvd_sub.md#frag-cc42cd6d) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`allEdgesForms_le_defectConditions`](40-allEdgesForms_le_defectConditions.md#frag-0340d35e)
+- [`IsEdgePairing.pow_dvd_pairing_letterRep`](41-IsEdgePairing.pow_dvd_pairing_letterRep.md#frag-762e9eeb)
+- [`IsEdgeCondition`](../ElementaryDivisorTheorem.lean/31-IsEdgeCondition.md#frag-5f283d9d) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 - [`IsEdgeCondition.pow_dvd_mul_sub_smul_one`](../ElementaryDivisorTheorem.lean/43-IsEdgeCondition.pow_dvd_mul_sub_smul_one.md#frag-e097fb7f) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`IsEdgeCondition.exists_finset_smul_top_le_range_sup_span`](../ElementaryDivisorTheorem.lean/44-IsEdgeCondition.exists_finset_smul_top_le_range_sup_span.md#frag-466fff61) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-8ed8e087"></a>
 ## 1 · `allEdgesForms` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8aa0ca5aaf7c noted=8aa0ca5aaf7c -->

@@ -41,30 +41,30 @@ content_hash: 5ece90fe1509
 - [`homAtPoint`](37-homAtPoint-and-2-more.md#frag-e2263a63)
 
 **Used by:**
-- [`DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/05-DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm.md#frag-40fdbd4a) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`exists_splitting_constTerm`](../../Periods/ConstantTerm.lean/17-exists_splitting_constTerm.md#frag-45c06217) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap`](../../../../New/UpperBound/Seesaw/Frequency.lean/09-exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap.md#frag-47e5dfc5) · `src/New/UpperBound/Seesaw/Frequency.lean`
 - [`homHeisenbergOp_arrowProduct`](../TwoEdges.lean/06-homHeisenbergOp_arrowProduct.md#frag-636a1184) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`pairWeil_homHeisenbergOp`](../../Periods/ConstantTerm.lean/03-pairWeil_homHeisenbergOp.md#frag-970ddbfa) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`constTerm`](../../Periods/ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-a3054d9a) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`constTerm_eq_theta_zeroTerm`](../../Periods/ConstantTerm.lean/16-constTerm_eq_theta_zeroTerm.md#frag-6aac0ed5) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`exists_splitting_constTerm`](../../Periods/ConstantTerm.lean/17-exists_splitting_constTerm.md#frag-45c06217) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`constTerm_congr_rat`](../../Periods/ConstantTerm.lean/18-constTerm_congr_rat.md#frag-e50d9074) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`constTerm_eq_homBicharacter_mul`](../../Periods/ConstantTerm.lean/21-constTerm_eq_homBicharacter_mul.md#frag-940dfe04) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`exists_equiv_constTerm_eq_theta_slice`](../../Periods/ConstantTerm.lean/22-exists_equiv_constTerm_eq_theta_slice.md#frag-841024fe) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`tsum_constTerm_agreesWithStringMap`](../../Periods/ConstantTerm.lean/27-tsum_constTerm_agreesWithStringMap.md#frag-8937d89b) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`constTerm_mul_of_zeroTerm_eq`](../../Periods/ConstantTerm.lean/28-constTerm_mul_of_zeroTerm_eq.md#frag-8cd3694f) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`constTerm_eq_homBicharacter_mul`](../../Periods/ConstantTerm.lean/21-constTerm_eq_homBicharacter_mul.md#frag-940dfe04) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`pairWeil_homHeisenbergOp`](../../Periods/ConstantTerm.lean/03-pairWeil_homHeisenbergOp.md#frag-970ddbfa) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`constTerm`](../../Periods/ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-a3054d9a) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`zeroTermFin_finHeisenbergOp_stringMap_ne_zero`](../../../../New/UpperBound/Seesaw/Frequency.lean/07-zeroTermFin_finHeisenbergOp_stringMap_ne_zero.md#frag-a36e97aa) · `src/New/UpperBound/Seesaw/Frequency.lean`
-- [`DoubleLiftData.zeroTerm_stackedStringMap_planes`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/12-DoubleLiftData.zeroTerm_stackedStringMap_planes.md#frag-ad379ba5) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`exists_zeroTerm_eq_integrated`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/23-exists_zeroTerm_eq_integrated.md#frag-b4503ec7) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`continuous_unfoldStep`](../../Periods/ConstantTerm.lean/35-continuous_unfoldStep.md#frag-d8e89edd) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`constTerm_congr_rat`](../../Periods/ConstantTerm.lean/18-constTerm_congr_rat.md#frag-e50d9074) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`zeroTermFin_finHeisenbergOp_stringMap_ne_zero`](../../../../New/UpperBound/Seesaw/Frequency.lean/07-zeroTermFin_finHeisenbergOp_stringMap_ne_zero.md#frag-a36e97aa) · `src/New/UpperBound/Seesaw/Frequency.lean`
+- [`exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap`](../../../../New/UpperBound/Seesaw/Frequency.lean/09-exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap.md#frag-47e5dfc5) · `src/New/UpperBound/Seesaw/Frequency.lean`
+- [`DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/05-DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm.md#frag-40fdbd4a) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`DoubleLiftData.zeroTerm_stackedStringMap_planes`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/12-DoubleLiftData.zeroTerm_stackedStringMap_planes.md#frag-ad379ba5) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-9bc9aef5) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`exists_zeroTerm_eq_integrated`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/23-exists_zeroTerm_eq_integrated.md#frag-b4503ec7) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-f7046f21"></a>
 ## 1 · `homHeisenbergOp` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dd03fe700b32 noted=dd03fe700b32 -->

@@ -42,8 +42,8 @@ content_hash: 0ad2e681b94a
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`heckeAction_mul_norm_mul_eq_zero`](../TiedTraces.lean/33-heckeAction_mul_norm_mul_eq_zero.md#frag-da9d9237) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`norm_mul_traceElement_tameGenerator_eq_zero`](../TiedTraces.lean/28-norm_mul_traceElement_tameGenerator_eq_zero.md#frag-f0e38fb9) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`heckeAction_mul_norm_mul_eq_zero`](../TiedTraces.lean/33-heckeAction_mul_norm_mul_eq_zero.md#frag-da9d9237) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`exists_mul_traceElement_tameGenerator_eq_frob`](../AuxiliaryPrimeTie.lean/05-exists_mul_traceElement_tameGenerator_eq_frob.md#frag-64820d73) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
 - [`exists_map_pow_mul_family_eq_mul_norm`](18-exists_map_pow_mul_family_eq_mul_norm.md#frag-b62efe7d)
 - [`exists_map_nsmul_mul_sub_one_eq_sum_mul`](46-exists_map_nsmul_mul_sub_one_eq_sum_mul.md#frag-665a22b6)

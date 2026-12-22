@@ -43,9 +43,9 @@ content_hash: c896df1bc5ee
 - [`mem_O_locProd`](../../../Adelic/Adeles/LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
 **Used by:**
+- [`localChar_apply_of_isUnit`](17-localChar_apply_of_isUnit.md#frag-98e970b6)
 - [`SplitTameChar.invOnUnits_mul_finPart_div_star_eq_one`](../TameModulus.lean/23-SplitTameChar.invOnUnits_mul_finPart_div_star_eq_one.md#frag-39cea522) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`valuation_of_lineFinFactor_ne_zero`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/09-valuation_of_lineFinFactor_ne_zero.md#frag-40a6f721) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
-- [`localChar_apply_of_isUnit`](17-localChar_apply_of_isUnit.md#frag-98e970b6)
 - [`detCharAt_inclGL`](../../../../New/UpperBound/Objects/Columns.lean/18-detCharAt_inclGL.md#frag-fa91b482) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 

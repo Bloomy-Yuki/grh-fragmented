@@ -48,17 +48,17 @@ content_hash: b3bec303b9a6
 - [`extendToBPlus`](../Bicommutant.lean/09-extendToBPlus.md#frag-ff22ca14) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 
 **Used by:**
-- [`IsPeriodMatrix.exists_eq_mul_smul_of_forall_smul_eq`](../PeriodMatrixFrame.lean/14-IsPeriodMatrix.exists_eq_mul_smul_of_forall_smul_eq.md#frag-0f3530a0) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
-- [`exists_basis`](26-exists_basis.md#frag-4186f29b)
-- [`exists_frobenius_preimage`](20-exists_frobenius_preimage.md#frag-47b671e1)
 - [`mulVec_injective`, `exists_mulVec_mulVec_eq_smul`](18-mulVec_injective-and-1-more.md#frag-72e683e4)
-- [`exists_dotProduct_pow_smul_sub_mul_mem_span_pow`](24-exists_dotProduct_pow_smul_sub_mul_mem_span_pow.md#frag-7410a58a)
-- [`exists_spanning_matrix`](22-exists_spanning_matrix.md#frag-80e005cb)
-- [`IsPeriodMatrix.exists_mul_smul_eq_of_fixesThetaZ`](../PeriodMatrixFrame.lean/12-IsPeriodMatrix.exists_mul_smul_eq_of_fixesThetaZ.md#frag-85c801dc) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
-- [`IsPeriodMatrixOf`](28-IsPeriodMatrixOf.md#frag-ad19fd77)
-- [`exists_ainfToBPlus_eq_pow_mul`](21-exists_ainfToBPlus_eq_pow_mul.md#frag-af147317)
 - [`exists_pow_mul_mem_amaxImage`](19-exists_pow_mul_mem_amaxImage.md#frag-bb4e20ae)
+- [`exists_frobenius_preimage`](20-exists_frobenius_preimage.md#frag-47b671e1)
+- [`exists_ainfToBPlus_eq_pow_mul`](21-exists_ainfToBPlus_eq_pow_mul.md#frag-af147317)
+- [`exists_spanning_matrix`](22-exists_spanning_matrix.md#frag-80e005cb)
+- [`exists_dotProduct_pow_smul_sub_mul_mem_span_pow`](24-exists_dotProduct_pow_smul_sub_mul_mem_span_pow.md#frag-7410a58a)
 - [`dvd_dotProduct_of_spanning`](25-dvd_dotProduct_of_spanning.md#frag-e7048d11)
+- [`exists_basis`](26-exists_basis.md#frag-4186f29b)
+- [`IsPeriodMatrixOf`](28-IsPeriodMatrixOf.md#frag-ad19fd77)
+- [`IsPeriodMatrix.exists_mul_smul_eq_of_fixesThetaZ`](../PeriodMatrixFrame.lean/12-IsPeriodMatrix.exists_mul_smul_eq_of_fixesThetaZ.md#frag-85c801dc) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
+- [`IsPeriodMatrix.exists_eq_mul_smul_of_forall_smul_eq`](../PeriodMatrixFrame.lean/14-IsPeriodMatrix.exists_eq_mul_smul_of_forall_smul_eq.md#frag-0f3530a0) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
 - [`IsPeriodMatrix.exists_frame`](../PeriodMatrixFrame.lean/16-IsPeriodMatrix.exists_frame.md#frag-fd1c1674) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
 <!-- /frag:links -->
 
@@ -66,7 +66,7 @@ content_hash: b3bec303b9a6
 ## 1 · `IsPeriodMatrix` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe4547697e0d noted=fe4547697e0d -->

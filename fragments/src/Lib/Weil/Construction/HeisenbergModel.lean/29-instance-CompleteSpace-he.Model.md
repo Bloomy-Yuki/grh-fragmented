@@ -49,7 +49,7 @@ content_hash: 1e16c591d47f
 ## 1 · `instance : CompleteSpace he.Model` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b7bcfa2392c3 noted=b7bcfa2392c3 -->

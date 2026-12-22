@@ -40,26 +40,26 @@ content_hash: 169d4b89bd9a
 - [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 
 **Used by:**
-- [`Space.CuspFrame.radicalCovered`](20-Space.CuspFrame.radicalCovered.md#frag-13eea91d)
 - [`one_le_cuspConst`](03-one_le_cuspConst-and-1-more.md#frag-1e0964ae)
-- [`New.Exchange.norm_le_half_of_le_firstMinimum`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/16-New.Exchange.norm_le_half_of_le_firstMinimum.md#frag-33abc42a) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`exists_cuspFrame_of_height`](32-exists_cuspFrame_of_height.md#frag-42634a26)
-- [`New.Data.exists_eq_zero_of_orthogonal_gridLevelForms`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/20-New.Data.exists_eq_zero_of_orthogonal_gridLevelForms.md#frag-698bc3f9) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`New.Exchange.norm_le_half_of_firstMinimum_lt`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/10-New.Exchange.norm_le_half_of_firstMinimum_lt.md#frag-7109156f) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`New.Exchange.HasDeepLevelSizes.sq_le_pow_mul_firstMinimum`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/06-New.Exchange.HasDeepLevelSizes.sq_le_pow_mul_firstMinimum.md#frag-74f951ac) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`Space.exists_cuspFrame`](21-Space.exists_cuspFrame.md#frag-809fcbcd)
-- [`New.Exchange.HasDeepLevelSizes`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/03-New.Exchange.HasDeepLevelSizes.md#frag-86849234) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`New.Exchange.eq_zero_of_petersson_translate_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/17-New.Exchange.eq_zero_of_petersson_translate_eq_zero.md#frag-9fd372d3) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`New.Exchange.exists_forall_eq_zero_of_petersson_restrict_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/18-New.Exchange.exists_forall_eq_zero_of_petersson_restrict_eq_.md#frag-e1e8c5cc) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`Space.CuspFrame.radicalCovered`](20-Space.CuspFrame.radicalCovered.md#frag-2397e0de)
+- [`Space.exists_cuspFrame`](21-Space.exists_cuspFrame.md#frag-c7acf2e5)
 - [`Space.IsCuspidal.norm_le_of_firstMinimum_lt`](26-Space.IsCuspidal.norm_le_of_firstMinimum_lt.md#frag-e948b796)
 - [`Space.IsForm.norm_le_of_firstMinimum_lt`](27-Space.IsForm.norm_le_of_firstMinimum_lt.md#frag-e981458b)
+- [`exists_cuspFrame_of_height`](32-exists_cuspFrame_of_height.md#frag-42634a26)
+- [`New.Exchange.HasDeepLevelSizes`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/03-New.Exchange.HasDeepLevelSizes.md#frag-86849234) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.HasDeepLevelSizes.sq_le_pow_mul_firstMinimum`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/06-New.Exchange.HasDeepLevelSizes.sq_le_pow_mul_firstMinimum.md#frag-74f951ac) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.norm_le_half_of_firstMinimum_lt`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/10-New.Exchange.norm_le_half_of_firstMinimum_lt.md#frag-7109156f) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.norm_le_half_of_le_firstMinimum`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/16-New.Exchange.norm_le_half_of_le_firstMinimum.md#frag-33abc42a) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.eq_zero_of_petersson_translate_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/17-New.Exchange.eq_zero_of_petersson_translate_eq_zero.md#frag-9fd372d3) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.exists_forall_eq_zero_of_petersson_restrict_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/18-New.Exchange.exists_forall_eq_zero_of_petersson_restrict_eq_.md#frag-e1e8c5cc) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Data.exists_eq_zero_of_orthogonal_gridLevelForms`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/20-New.Data.exists_eq_zero_of_orthogonal_gridLevelForms.md#frag-698bc3f9) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 <!-- /frag:links -->
 
 <a id="frag-22242793"></a>
 ## 1 · `cuspConst` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4343f8316287 noted=4343f8316287 -->

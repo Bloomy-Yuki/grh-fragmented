@@ -50,7 +50,7 @@ content_hash: cbb6ab46dab4
 ## 1 · `_root_.New.AutChar.HasWeight.isUnramifiedOn` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d0473ad6e9d noted=2d0473ad6e9d -->

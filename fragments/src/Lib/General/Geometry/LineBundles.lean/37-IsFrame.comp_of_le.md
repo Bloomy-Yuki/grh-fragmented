@@ -46,7 +46,7 @@ content_hash: b4f71cc9d7ab
 ## 1 · `IsFrame.comp_of_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8339962c2a56 noted=8339962c2a56 -->

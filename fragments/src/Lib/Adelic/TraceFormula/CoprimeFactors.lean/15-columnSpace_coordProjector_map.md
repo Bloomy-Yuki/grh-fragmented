@@ -49,7 +49,7 @@ content_hash: 8f79a0a1d6b1
 ## 1 · `columnSpace_coordProjector_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e30e96f24d7e noted=e30e96f24d7e -->

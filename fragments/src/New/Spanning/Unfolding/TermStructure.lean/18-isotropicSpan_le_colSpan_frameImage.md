@@ -52,7 +52,7 @@ content_hash: 28efd8be18da
 ## 1 · `isotropicSpan_le_colSpan_frameImage` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=50c644adce5c noted=50c644adce5c -->

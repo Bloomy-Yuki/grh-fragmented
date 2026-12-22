@@ -52,7 +52,7 @@ content_hash: bb1992f779b2
 ## 1 · `IsTight.mem_vanishingCocycles_of_nsmul_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c6fa398ab09c noted=c6fa398ab09c -->

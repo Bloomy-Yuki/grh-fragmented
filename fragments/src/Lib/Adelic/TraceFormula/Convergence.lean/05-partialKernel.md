@@ -42,13 +42,13 @@ content_hash: 6eb87ef98fba
 - [`kernelTerm`](03-kernelTerm-and-2-more.md#frag-3491d5b0)
 
 **Used by:**
-- [`exists_norm_partialKernel_spanStabilizer_le`](20-exists_norm_partialKernel_spanStabilizer_le.md#frag-01053e3b)
-- [`realConv_partialKernel`](10-realConv_partialKernel.md#frag-12351260)
-- [`hasLevel_partialKernel`](08-hasLevel_partialKernel.md#frag-173d3c73)
-- [`partialKernel_convIndicator_eq_sum`](../OrbitalUnfolding.lean/13-partialKernel_convIndicator_eq_sum.md#frag-23af06e6) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`New.Space.exists_kernel_form`](../OrbitalUnfolding.lean/02-New.Space.exists_kernel_form.md#frag-2e74c1a0) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`partialKernel_ratEmbed_mul`](07-partialKernel_ratEmbed_mul.md#frag-573b48a6)
+- [`hasLevel_partialKernel`](08-hasLevel_partialKernel.md#frag-173d3c73)
+- [`realConv_partialKernel`](10-realConv_partialKernel.md#frag-d779c757)
+- [`exists_norm_partialKernel_spanStabilizer_le`](20-exists_norm_partialKernel_spanStabilizer_le.md#frag-01053e3b)
 - [`exists_norm_tsum_polyTerm_le`](21-exists_norm_tsum_polyTerm_le.md#frag-61d53c08)
+- [`New.Space.exists_kernel_form`](../OrbitalUnfolding.lean/02-New.Space.exists_kernel_form.md#frag-2e74c1a0) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`partialKernel_convIndicator_eq_sum`](../OrbitalUnfolding.lean/13-partialKernel_convIndicator_eq_sum.md#frag-23af06e6) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`volume_mul_trace_eq`](../OrbitalUnfolding.lean/14-volume_mul_trace_eq.md#frag-d22fbce9) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 <!-- /frag:links -->
 
@@ -56,7 +56,7 @@ content_hash: 6eb87ef98fba
 ## 1 · `partialKernel` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=039e8ab6df34 noted=039e8ab6df34 -->

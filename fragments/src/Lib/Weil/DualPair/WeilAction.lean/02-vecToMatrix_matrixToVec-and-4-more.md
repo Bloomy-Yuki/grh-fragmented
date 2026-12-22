@@ -45,20 +45,20 @@ content_hash: 0032c30b5203
 
 **Used by:**
 - [`mem_inf_stabilizer_of_integral`](../../../GaloisRep/Main/ThetaLift.lean/03-mem_inf_stabilizer_of_integral.md#frag-04ed6ce7) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`isSchwartzBruhat_liftFn_mul`](../../../../New/UpperBound/Objects/Columns.lean/16-isSchwartzBruhat_liftFn_mul.md#frag-3223923f) · `src/New/UpperBound/Objects/Columns.lean`
+- [`constTermAt_smul_k`](../../../SiegelWeil/Tower/ConstantTerm.lean/08-constTermAt_smul_k.md#frag-f43acc0e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`lineTerm_pairWeil_levi`](../../../SiegelWeil/Tower/LineTerms.lean/06-lineTerm_pairWeil_levi.md#frag-ec3e4acd) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`lineTerm_eq_comp_zeroTerm`](../../../SiegelWeil/Tower/LineTerms.lean/11-lineTerm_eq_comp_zeroTerm.md#frag-d3930a2c) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`homHeisenbergOp_arrowProduct`](../TwoEdges.lean/06-homHeisenbergOp_arrowProduct.md#frag-636a1184) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`theta_zeroTerm_stdColDatum_eq_zero`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/13-theta_zeroTerm_stdColDatum_eq_zero.md#frag-68e6eea6) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`isAdmissibleCombination_vacuumDatum_indicator`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/22-isAdmissibleCombination_vacuumDatum_indicator.md#frag-6a884cc9) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
-- [`lineTerm_eq_comp_zeroTerm`](../../../SiegelWeil/Tower/LineTerms.lean/11-lineTerm_eq_comp_zeroTerm.md#frag-d3930a2c) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
-- [`lineTerm_pairWeil_levi`](../../../SiegelWeil/Tower/LineTerms.lean/06-lineTerm_pairWeil_levi.md#frag-ec3e4acd) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
-- [`xFin_mulVec_finCoord_homAtPoint_sub`](../../../../New/UpperBound/Seesaw/Frequency.lean/08-xFin_mulVec_finCoord_homAtPoint_sub.md#frag-f0cb700f) · `src/New/UpperBound/Seesaw/Frequency.lean`
-- [`constTermAt_smul_k`](../../../SiegelWeil/Tower/ConstantTerm.lean/08-constTermAt_smul_k.md#frag-f43acc0e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`isSchwartzBruhat_liftFn_mul`](../../../../New/UpperBound/Objects/Columns.lean/16-isSchwartzBruhat_liftFn_mul.md#frag-3223923f) · `src/New/UpperBound/Objects/Columns.lean`
 - [`conjTranspose_latticeLift_mulVec_stackedStringMapFin`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/13-conjTranspose_latticeLift_mulVec_stackedStringMapFin.md#frag-fba0bf14) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`xFin_mulVec_finCoord_homAtPoint_sub`](../../../../New/UpperBound/Seesaw/Frequency.lean/08-xFin_mulVec_finCoord_homAtPoint_sub.md#frag-f0cb700f) · `src/New/UpperBound/Seesaw/Frequency.lean`
 - [`kronecker_mulVec_eq_matrixToVec`](05-kronecker_mulVec_eq_matrixToVec.md#frag-10a31118)
-- [`realSlice_zero_comp`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/10-realSlice_zero_comp.md#frag-3e77b38d) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`constTermAt_zero`](../../../SiegelWeil/Tower/ConstantTerm.lean/07-constTermAt_zero.md#frag-84231b7c) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`realSlice_zero_congr`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/09-realSlice_zero_congr.md#frag-d61c21f8) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`lineTermReal_true_eq_realTargetZeroTerm`](../../MixedModel/TargetZeroTerm.lean/07-lineTermReal_true_eq_realTargetZeroTerm.md#frag-dc339633) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`realSlice_zero_congr`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/09-realSlice_zero_congr.md#frag-d61c21f8) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`realSlice_zero_comp`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/10-realSlice_zero_comp.md#frag-3e77b38d) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`flipCoords_map_omega`](../Flip.lean/05-flipCoords_map_omega.md#frag-3f12cc95) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`exists_theta_flipCoords_map_eq_mul`](../Flip.lean/08-exists_theta_flipCoords_map_eq_mul.md#frag-e84cf2eb) · `src/Lib/Weil/DualPair/Flip.lean`
 <!-- /frag:links -->

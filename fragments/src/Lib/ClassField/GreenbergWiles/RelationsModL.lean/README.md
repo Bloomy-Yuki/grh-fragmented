@@ -28,7 +28,7 @@
 | 16 | [`card_torsionBy_cocycles_mul_pow_le`](16-card_torsionBy_cocycles_mul_pow_le.md) | lemma | 410–462 | — | — | ⬜ | *not described yet* |
 | 17 | [`exists_pow_le_card_reductions`](17-exists_pow_le_card_reductions.md) | theorem | 465–502 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Relations.lean](../Relations.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/GreenbergWiles/Relations.lean`](../Relations.lean/README.md)
 
-**Used by files:** [KummerMaps.lean](../../../../New/Congruences/FirstOrder/KummerMaps.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/KummerMaps.lean`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/README.md)
 <!-- /frag:index -->

@@ -59,8 +59,8 @@ content_hash: fea24175014b
 - [`circleChar_inv_apply`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/02-circleChar_inv_apply.md#frag-56e2dc81) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:**
-- [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](../OneSquare.lean/28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-232a0180) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`exists_stdClassSum_eq_mul_integral_modKernel`](../ExplicitMatching.lean/23-exists_stdClassSum_eq_mul_integral_modKernel.md#frag-c44eaca9) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](../OneSquare.lean/28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-232a0180) · `src/New/Determinant/Exchange/OneSquare.lean`
 <!-- /frag:links -->
 
 <a id="frag-c3d766f0"></a>

@@ -38,15 +38,17 @@ content_hash: c496243f5ba0
 **Depends on:**
 - [`DVR`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-7c4b175a) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`EmbeddedNumberField`](../../../../Lib/ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/General/NumberTheory/CoefficientInclusion.lean`](../../../../Lib/General/NumberTheory/CoefficientInclusion.lean/README.md)
+- [`src/New/Congruences/Selmer/Descent.lean`](../Descent.lean/README.md)
+- [`src/New/Congruences/Selmer/StickelbergerLine.lean`](../StickelbergerLine.lean/README.md)
+- [`src/New/Congruences/Selmer/Untied.lean`](../Untied.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-e8f5d79f"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0b875036abbe noted=0b875036abbe -->
@@ -60,10 +62,7 @@ import New.Congruences.Selmer.Untied
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-763f3515"></a>

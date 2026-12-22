@@ -38,10 +38,10 @@ content_hash: eee6d0c96476
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsPotentiallyCrystalline.sum_jump_eq_jump_overZp`](../HodgeTateJumps.lean/30-IsPotentiallyCrystalline.sum_jump_eq_jump_overZp.md#frag-006bc566) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`hasJumps_of_rows`](../HodgeTateJumps.lean/11-hasJumps_of_rows.md#frag-2dada78f) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
-- [`top_le_span_pullback`](../HodgeTateJumps.lean/24-top_le_span_pullback.md#frag-780a4846) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`jump_baseChange`](../HodgeTateJumps.lean/16-jump_baseChange.md#frag-7c619d28) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`top_le_span_pullback`](../HodgeTateJumps.lean/24-top_le_span_pullback.md#frag-780a4846) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`IsPotentiallyCrystalline.sum_jump_eq_jump_overZp`](../HodgeTateJumps.lean/30-IsPotentiallyCrystalline.sum_jump_eq_jump_overZp.md#frag-006bc566) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 <!-- /frag:links -->
 
 <a id="frag-1f73b894"></a>

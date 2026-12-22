@@ -49,7 +49,7 @@ content_hash: 8383f71e3a2c
 ## 1 · `algebraMap_ainf_eq_algebraMap_bicommutant` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e40706460fc1 noted=e40706460fc1 -->

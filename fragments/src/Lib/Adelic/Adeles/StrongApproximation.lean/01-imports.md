@@ -38,15 +38,15 @@ content_hash: 43be6f40efe6
 **Depends on:**
 - [`CMType`](../Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/General/Analysis/FourierTransforms.lean`](../../../General/Analysis/FourierTransforms.lean/README.md)
+- [`src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-24fab748"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d502398a090 noted=2d502398a090 -->
@@ -59,10 +59,7 @@ import Lib.General.NumberTheory.EmbeddingsAndDifferent
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-73b3b9f6"></a>

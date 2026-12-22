@@ -39,9 +39,9 @@ content_hash: f0deda002c3c
 - [`fillingMatrixOver`, `fillingMatrix`](11-fillingMatrix-and-1-more.md#frag-f260fa38)
 
 **Used by:**
-- [`exists_fillingMatrix_leftInverse`](17-exists_fillingMatrix_leftInverse.md#frag-4a83b3d8)
-- [`exists_toPoly_eq_hookNumber_smul_leadingWedge`](../LeadingRows.lean/26-exists_toPoly_eq_hookNumber_smul_leadingWedge.md#frag-8a57f042) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
 - [`fillingMatrix_mulVec_weylEval_int`](../LeadingRows.lean/23-fillingMatrix_mulVec_weylEval_int.md#frag-95702bda) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
+- [`exists_toPoly_eq_hookNumber_smul_leadingWedge`](../LeadingRows.lean/26-exists_toPoly_eq_hookNumber_smul_leadingWedge.md#frag-8a57f042) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
+- [`exists_fillingMatrix_leftInverse`](17-exists_fillingMatrix_leftInverse.md#frag-4a83b3d8)
 - [`fillingMatrix_transpose_mul_self`](../WeylKernel.lean/22-fillingMatrix_transpose_mul_self.md#frag-ff85d027) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: f0deda002c3c
 ## 1 · `fillingMatrixOver_int` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ebc36d8f7cb6 noted=ebc36d8f7cb6 -->

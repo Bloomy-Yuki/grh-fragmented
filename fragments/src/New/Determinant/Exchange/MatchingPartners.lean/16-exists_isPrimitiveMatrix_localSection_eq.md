@@ -51,7 +51,7 @@ content_hash: 24ab99e4fe4e
 ## 1 · `exists_isPrimitiveMatrix_localSection_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1f2c66433c9c noted=1f2c66433c9c -->

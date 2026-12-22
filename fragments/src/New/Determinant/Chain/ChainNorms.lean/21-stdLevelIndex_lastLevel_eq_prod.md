@@ -60,7 +60,7 @@ content_hash: 53f9da6f80c8
 ## 1 · `stdLevelIndex_lastLevel_eq_prod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=86118ccd389f noted=86118ccd389f -->

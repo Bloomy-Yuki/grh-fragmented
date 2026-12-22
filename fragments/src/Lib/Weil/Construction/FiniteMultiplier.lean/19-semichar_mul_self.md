@@ -43,15 +43,15 @@ content_hash: 9dfb497b38a9
 - [`finVac_add`](18-finVac_add.md#frag-ca98a675)
 
 **Used by:**
-- [`isVacuum_finVac`](22-isVacuum_finVac.md#frag-8009b44b)
 - [`cocycleIntegrand_eq`](../FiniteCocycle.lean/03-cocycleIntegrand_eq.md#frag-9714d218) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`isVacuum_finVac`](22-isVacuum_finVac.md#frag-8009b44b)
 <!-- /frag:links -->
 
 <a id="frag-b642f484"></a>
 ## 1 · `semichar_mul_self` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1caafc8acb1c noted=1caafc8acb1c -->

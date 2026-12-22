@@ -40,15 +40,15 @@ content_hash: 06517ac436b0
 - [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`Ω`, `ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/ClassField/Global/Chebotarev.lean`](../../Global/Chebotarev.lean/README.md)
+- [`src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`](../SplitPrimeReciprocity.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-305017c4"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7acd07c9e0ea noted=7acd07c9e0ea -->
@@ -60,10 +60,7 @@ import Lib.ClassField.GreenbergWiles.SplitPrimeReciprocity
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-b07f79d7"></a>

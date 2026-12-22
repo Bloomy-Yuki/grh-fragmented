@@ -48,8 +48,8 @@ content_hash: 4e290fe18b30
 
 **Used by:**
 - [`New.GaloisRep.avatarCompatAt_of_isSplit`](../../ClassField/Avatar/LocalGlobalCompatibility.lean/04-New.GaloisRep.avatarCompatAt_of_isSplit.md#frag-2e908929) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
-- [`avatarCompatAt_of_type_eq_zero`](49-avatarCompatAt_of_type_eq_zero.md#frag-8790d446)
 - [`New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040`](../../ClassField/Avatar/LocalGlobalCompatibility.lean/05-New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040.md#frag-97df2669) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
+- [`avatarCompatAt_of_type_eq_zero`](49-avatarCompatAt_of_type_eq_zero.md#frag-8790d446)
 - [`AvatarCompatAt.isSphericalAbove_of_unramified`](50-AvatarCompatAt.isSphericalAbove_of_unramified.md#frag-9dba32c4)
 - [`IsRepOfType.twist_avatar`](../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-cdc0c372) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 <!-- /frag:links -->
@@ -58,7 +58,7 @@ content_hash: 4e290fe18b30
 ## 1 · `AvatarCompatAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1ce3d2c674df noted=1ce3d2c674df -->

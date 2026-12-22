@@ -43,11 +43,11 @@ content_hash: e7466c823f34
 - [`mk_mem_stdChart_iff`](08-mk_mem_stdChart_iff.md#frag-1720f354)
 
 **Used by:**
+- [`projSpace.cutsOutLocus_stdChart_zero_X`](../ProjectiveNonvanishing.lean/10-projSpace.cutsOutLocus_stdChart_zero_X.md#frag-4f684ba6) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.relFreeAb_mk_stdChart_one_eq_zero`](../ProjectiveNonvanishing.lean/11-projSpace.relFreeAb_mk_stdChart_one_eq_zero.md#frag-702b2fea) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`projSpace.exists_relative_point_class`](../ProjectiveNonvanishing.lean/12-projSpace.exists_relative_point_class.md#frag-0d5ec070) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`projSpace.map_unitsExtClass_eq_map_of_comp_eq`](../ProjectiveNonvanishing.lean/20-projSpace.map_unitsExtClass_eq_map_of_comp_eq.md#frag-2f25735f) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`projSpace.cutsOutLocus_stdChart_zero_X`](../ProjectiveNonvanishing.lean/10-projSpace.cutsOutLocus_stdChart_zero_X.md#frag-4f684ba6) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`projSpace.exists_map_eq_map_of_isTodaCancellation`](../ProjectiveNonvanishing.lean/21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-633c05bb) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`projSpace.relFreeAb_mk_stdChart_one_eq_zero`](../ProjectiveNonvanishing.lean/11-projSpace.relFreeAb_mk_stdChart_one_eq_zero.md#frag-702b2fea) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.exists_map_eq_map_of_isTodaCancellation`](../ProjectiveNonvanishing.lean/21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-cc1862f0) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`hasAtlas`](15-hasAtlas.md#frag-a3ed1368)
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: e7466c823f34
 ## 1 · `stdChart` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d055dcc91551 noted=d055dcc91551 -->

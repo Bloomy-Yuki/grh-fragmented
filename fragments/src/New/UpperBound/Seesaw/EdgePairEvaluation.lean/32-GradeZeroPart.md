@@ -42,22 +42,22 @@ content_hash: 52dcb2dbd8dc
 - [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
-- [`GradeZeroPart.splitting`](38-GradeZeroPart.splitting.md#frag-1b04d482)
-- [`homZeroPart`](46-homZeroPart-and-1-more.md#frag-31fc680b)
-- [`GradeZeroPart.hom`](39-GradeZeroPart.hom.md#frag-381093f0)
-- [`GradeZeroPart.card_pos_eq_card_neg`](37-GradeZeroPart.card_pos_eq_card_neg.md#frag-411d0bb0)
-- [`GradeZeroPart.proj_pos_mul_J`](35-GradeZeroPart.proj_pos_mul_J.md#frag-71bb0dbe)
-- [`_root_.New.Seesaw.GradeZeroPart.zeroTerm_hom_omega`](49-_root_.New.Seesaw.GradeZeroPart.zeroTerm_hom_omega.md#frag-b62bc667)
-- [`GradeZeroPart.inv_J_apply_eq_zero_of_pos`](36-GradeZeroPart.inv_J_apply_eq_zero_of_pos.md#frag-bce04ab9)
 - [`GradeZeroPart.J_eq_zero_of_add_ne_zero`](34-GradeZeroPart.J_eq_zero_of_add_ne_zero.md#frag-db3dfd88)
+- [`GradeZeroPart.proj_pos_mul_J`](35-GradeZeroPart.proj_pos_mul_J.md#frag-71bb0dbe)
+- [`GradeZeroPart.inv_J_apply_eq_zero_of_pos`](36-GradeZeroPart.inv_J_apply_eq_zero_of_pos.md#frag-bce04ab9)
+- [`GradeZeroPart.card_pos_eq_card_neg`](37-GradeZeroPart.card_pos_eq_card_neg.md#frag-411d0bb0)
+- [`GradeZeroPart.splitting`](38-GradeZeroPart.splitting.md#frag-1b04d482)
+- [`GradeZeroPart.hom`](39-GradeZeroPart.hom.md#frag-381093f0)
 - [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be)
+- [`homZeroPart`](46-homZeroPart-and-1-more.md#frag-31fc680b)
+- [`_root_.New.Seesaw.GradeZeroPart.zeroTerm_hom_omega`](49-_root_.New.Seesaw.GradeZeroPart.zeroTerm_hom_omega.md#frag-b62bc667)
 <!-- /frag:links -->
 
 <a id="frag-85d27978"></a>
 ## 1 · `GradeZeroPart` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5594163866c3 noted=5594163866c3 -->

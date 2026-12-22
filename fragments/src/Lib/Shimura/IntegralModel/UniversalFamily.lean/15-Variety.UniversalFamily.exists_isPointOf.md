@@ -53,7 +53,7 @@ content_hash: 43e88d7ca576
 ## 1 · `Variety.UniversalFamily.exists_isPointOf` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ad24b835fbc2 noted=ad24b835fbc2 -->

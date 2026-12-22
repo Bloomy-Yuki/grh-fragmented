@@ -45,10 +45,10 @@ content_hash: aed4daf977ad
 - [`New.G.inlLine`](08-New.G.inlLine.md#frag-40b9ca3e)
 
 **Used by:**
-- [`New.Space.IsLastColumn.norm_archCoords_one_le`](14-New.Space.IsLastColumn.norm_archCoords_one_le.md#frag-1775d1b5)
-- [`New.Space.IsLastColumn.inv_mul_mem_range`](12-New.Space.IsLastColumn.inv_mul_mem_range.md#frag-5344098f)
 - [`New.Space.exists_isLastColumn`](11-New.Space.exists_isLastColumn.md#frag-5d05033a)
+- [`New.Space.IsLastColumn.inv_mul_mem_range`](12-New.Space.IsLastColumn.inv_mul_mem_range.md#frag-5344098f)
 - [`New.Space.IsLastColumn.le_norm_archCoords_sub`](13-New.Space.IsLastColumn.le_norm_archCoords_sub.md#frag-6c9e67dd)
+- [`New.Space.IsLastColumn.norm_archCoords_one_le`](14-New.Space.IsLastColumn.norm_archCoords_one_le.md#frag-1775d1b5)
 - [`New.Space.IsLastColumn.norm_archCoords_le`](15-New.Space.IsLastColumn.norm_archCoords_le.md#frag-bae72d74)
 - [`New.Exchange.norm_poincare_period_sub_le`](25-New.Exchange.norm_poincare_period_sub_le.md#frag-f9f5fe4c)
 <!-- /frag:links -->
@@ -57,7 +57,7 @@ content_hash: aed4daf977ad
 ## 1 · `New.Space.IsLastColumn` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5d101dc03763 noted=5d101dc03763 -->

@@ -21,7 +21,7 @@
 | 9 | [`trivialised_mem_selmer`](09-trivialised_mem_selmer.md) | lemma | 410–444 | — | — | ⬜ | *not described yet* |
 | 10 | [`card_relations_ge`](10-card_relations_ge.md) | lemma | 447–507 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Chebotarev.lean](../../Global/Chebotarev.lean/README.md) · [SplitPrimeReciprocity.lean](../SplitPrimeReciprocity.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Global/Chebotarev.lean`](../../Global/Chebotarev.lean/README.md) · [`src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`](../SplitPrimeReciprocity.lean/README.md)
 
-**Used by files:** [Relations.lean](../Relations.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/GreenbergWiles/Relations.lean`](../Relations.lean/README.md)
 <!-- /frag:index -->

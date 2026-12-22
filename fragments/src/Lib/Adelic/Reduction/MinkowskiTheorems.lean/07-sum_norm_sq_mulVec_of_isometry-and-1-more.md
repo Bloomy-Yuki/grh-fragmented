@@ -45,8 +45,8 @@ content_hash: cf4a93fd2508
 - [`sum_norm_sq_mulVec_lt_of_blockTriangular`](19-sum_norm_sq_mulVec_lt_of_blockTriangular.md#frag-6fc4687a)
 - [`norm_archCoords_mulVec`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/18-norm_archCoords_mulVec.md#frag-a73b0e4e) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 - [`ideleAbs_det_mul_prod_eq`](23-ideleAbs_det_mul_prod_eq.md#frag-77e6a32b)
-- [`one_le_ideleAbs_det_mul_sqrt`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/17-one_le_ideleAbs_det_mul_sqrt.md#frag-ada46fe7) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 - [`exists_fundamental_domain_classLattice`](../../../General/NumberTheory/LatticeCovolumes.lean/22-exists_fundamental_domain_classLattice.md#frag-de6ed506) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`one_le_ideleAbs_det_mul_sqrt`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/17-one_le_ideleAbs_det_mul_sqrt.md#frag-ada46fe7) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-1f223f2a"></a>

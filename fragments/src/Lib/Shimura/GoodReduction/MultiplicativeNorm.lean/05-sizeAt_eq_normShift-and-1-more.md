@@ -46,8 +46,8 @@ content_hash: c427bdcc4f29
 **Used by:**
 - [`hasShiftBound_one_of_ker`](20-hasShiftBound_one_of_ker.md#frag-1e82d6cb)
 - [`hasShiftBound_of_torsionAction`](22-hasShiftBound_of_torsionAction.md#frag-59c15d0c)
-- [`eventually_hasShiftBound`](23-eventually_hasShiftBound.md#frag-62b0adbe)
 - [`torsionAction_surjective`](06-torsionAction_surjective.md#frag-cf3ea9ca)
+- [`eventually_hasShiftBound`](23-eventually_hasShiftBound.md#frag-62b0adbe)
 <!-- /frag:links -->
 
 <a id="frag-b0cc46db"></a>

@@ -40,22 +40,22 @@ content_hash: 048a66b061f9
 - [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`IsTameExponent.pow_apply_charName`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/06-IsTameExponent.pow_apply_charName.md#frag-27a937e5) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
-- [`IsPlaceOver.exists_smul`](22-IsPlaceOver.exists_smul.md#frag-2a9f5cf3)
-- [`valuation_gaussSum_eq_one_of_valuation_eq_one`](../../../Cyclotomic/Stickelberger.lean/11-valuation_gaussSum_eq_one_of_valuation_eq_one.md#frag-41a6156b) · `src/Lib/Cyclotomic/Stickelberger.lean`
+- [`of_le_centrePrime`, `centrePrime_liesOver`](08-of_le_centrePrime-and-2-more.md#frag-90e2ce08)
 - [`isPlaceOver_ratPlace_of_valuation_lt_one`](16-valuation_ratPlace-and-1-more.md#frag-4c3ea247)
 - [`finite_ramified`](20-finite_ramified.md#frag-67179da3)
-- [`of_le_centrePrime`, `centrePrime_liesOver`](08-of_le_centrePrime-and-2-more.md#frag-90e2ce08)
-- [`stickelberger`](../../../Cyclotomic/Stickelberger.lean/07-stickelberger.md#frag-b8a9fa44) · `src/Lib/Cyclotomic/Stickelberger.lean`
+- [`IsPlaceOver.exists_smul`](22-IsPlaceOver.exists_smul.md#frag-2a9f5cf3)
 - [`mk_centrePrime_eq_one_of_pow_eq_one`](../../../Cyclotomic/Stickelberger.lean/06-mk_centrePrime_eq_one_of_pow_eq_one.md#frag-cf933f9f) · `src/Lib/Cyclotomic/Stickelberger.lean`
+- [`stickelberger`](../../../Cyclotomic/Stickelberger.lean/07-stickelberger.md#frag-b8a9fa44) · `src/Lib/Cyclotomic/Stickelberger.lean`
+- [`valuation_gaussSum_eq_one_of_valuation_eq_one`](../../../Cyclotomic/Stickelberger.lean/11-valuation_gaussSum_eq_one_of_valuation_eq_one.md#frag-41a6156b) · `src/Lib/Cyclotomic/Stickelberger.lean`
 - [`exists_isJacobiFamily`](../../../Cyclotomic/Stickelberger.lean/15-exists_isJacobiFamily.md#frag-dd4ee4f3) · `src/Lib/Cyclotomic/Stickelberger.lean`
+- [`IsTameExponent.pow_apply_charName`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/06-IsTameExponent.pow_apply_charName.md#frag-27a937e5) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 <!-- /frag:links -->
 
 <a id="frag-249c5bcd"></a>
 ## 1 · `mem_centrePrime` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ffb25e05c222 noted=ffb25e05c222 -->

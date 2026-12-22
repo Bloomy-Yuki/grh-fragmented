@@ -50,7 +50,7 @@ content_hash: 1d60b2f86cce
 ## 1 · `frobEUnit_zpow_smul_mem_withOrders_add_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=80dbc03a16cf noted=80dbc03a16cf -->

@@ -51,8 +51,8 @@ content_hash: f77bbe71ebf9
 - [`colLattice_mul`](../Discriminants.lean/11-colLattice_mul.md#frag-61872a5b) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 
 **Used by:**
-- [`exists_saturatedLattice_encard_rowVanishesModPiN_le`](../LatticesOfCorank.lean/17-exists_saturatedLattice_encard_rowVanishesModPiN_le.md#frag-3d7b9ab8) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 - [`submoduleIndex_smul_saturatedLattice`](09-submoduleIndex_smul_saturatedLattice.md#frag-3e069f32)
+- [`exists_saturatedLattice_encard_rowVanishesModPiN_le`](../LatticesOfCorank.lean/17-exists_saturatedLattice_encard_rowVanishesModPiN_le.md#frag-3d7b9ab8) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 <!-- /frag:links -->
 
 <a id="frag-7ae45cc8"></a>

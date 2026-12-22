@@ -52,7 +52,7 @@ content_hash: 28ac89c06311
 ## 1 · `norm_adeleExtension_le_one_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ef4448111928 noted=ef4448111928 -->

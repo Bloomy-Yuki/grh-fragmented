@@ -43,10 +43,10 @@ content_hash: b087cb52f6ad
 - [`encard_le_of_separated`](../../../../Lib/General/Analysis/PackingAndSobolev.lean/02-encard_le_of_separated.md#frag-de0fb5e8) · `src/Lib/General/Analysis/PackingAndSobolev.lean`
 
 **Used by:**
-- [`IsFrameSet.encard_range_frameProducts_le`](../FramesOverLattice.lean/08-IsFrameSet.encard_range_frameProducts_le.md#frag-7308cc45) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 - [`sum_globalWeight_le`](../../MainTerm/GlobalSieve.lean/48-sum_globalWeight_le.md#frag-a9efd7ce) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`IsFrameSet.encard_range_sharedVectors_le`](../FramesOverLattice.lean/11-IsFrameSet.encard_range_sharedVectors_le.md#frag-e042e3c7) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 - [`finite_setOf_levelMultiples_add_le`](05-finite_setOf_levelMultiples_add_le.md#frag-fdabc715)
+- [`IsFrameSet.encard_range_frameProducts_le`](../FramesOverLattice.lean/08-IsFrameSet.encard_range_frameProducts_le.md#frag-7308cc45) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`IsFrameSet.encard_range_sharedVectors_le`](../FramesOverLattice.lean/11-IsFrameSet.encard_range_sharedVectors_le.md#frag-e042e3c7) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 - [`New.Space.card_stdClasses_le`](../../../UpperBound/Size/ClassCount.lean/06-New.Space.card_stdClasses_le.md#frag-fe620112) · `src/New/UpperBound/Size/ClassCount.lean`
 <!-- /frag:links -->
 

@@ -43,7 +43,7 @@ content_hash: ad15e1514549
 - [`ideleAt`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff) · `src/Lib/ClassField/Places/Ideles.lean`
 
 **Used by:**
-- [`relIndex_ker_localSymbols_pow_mul_pow`](27-relIndex_ker_localSymbols_pow_mul_pow.md#frag-7fcb839d)
+- [`relIndex_ker_localSymbols_pow_mul_pow`](27-relIndex_ker_localSymbols_pow_mul_pow.md#frag-cecfd76f)
 - [`exists_map_norm_eq_of_abelianLift_artinAt_eq_one`](28-exists_map_norm_eq_of_abelianLift_artinAt_eq_one.md#frag-ec95b5f5)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: ad15e1514549
 ## 1 · `localSymbols` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=431ae0e73dd9 noted=431ae0e73dd9 -->

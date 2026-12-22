@@ -35,16 +35,18 @@ content_hash: 568722ec264e
 <!-- frag:links -->
 **Source:** [`src/Lib/GaloisRep/BaseChange/GlobalRoot.lean` L2–52](../../../../../../src/Lib/GaloisRep/BaseChange/GlobalRoot.lean#L2-L52) · **File overview:** [GlobalRoot.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/ClassField/Global/CMSplittingCharacters.lean`](../../../ClassField/Global/CMSplittingCharacters.lean/README.md)
+- [`src/Lib/ClassField/Global/ExistenceTheorem.lean`](../../../ClassField/Global/ExistenceTheorem.lean/README.md)
+- [`src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`](../CommutingHeckeFamilies.lean/README.md)
+- [`src/Lib/General/NumberTheory/CMFields.lean`](../../../General/NumberTheory/CMFields.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-4f5bbd43"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=946e3487f360 noted=946e3487f360 -->
@@ -58,10 +60,7 @@ import Lib.General.NumberTheory.CMFields
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-9ed1c1f9"></a>

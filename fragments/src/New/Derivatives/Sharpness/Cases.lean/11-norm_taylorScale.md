@@ -43,15 +43,15 @@ content_hash: 51747c9b8c96
 - [`not_dvd_q₁_mul_M`](08-not_dvd_q1_mul_M.md#frag-91c7d385)
 
 **Used by:**
-- [`exists_hasNormalForm_resolutionForms`](13-exists_hasNormalForm_resolutionForms.md#frag-4ecce95c)
 - [`leastValLE_six_zero_of_inert`](12-leastValLE_six_zero_of_inert.md#frag-81df9a9a)
+- [`exists_hasNormalForm_resolutionForms`](13-exists_hasNormalForm_resolutionForms.md#frag-4ecce95c)
 <!-- /frag:links -->
 
 <a id="frag-9748fd59"></a>
 ## 1 · `norm_taylorScale` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=59a0fb2981f4 noted=59a0fb2981f4 -->

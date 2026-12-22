@@ -42,10 +42,10 @@ content_hash: ee2fbece0cd4
 - [`galoisLift`](07-galoisLift.md#frag-cb25a03f)
 
 **Used by:**
-- [`norm_groupRingEval_one_element_le_one`](16-norm_groupRingEval_one_element_le_one.md#frag-466349df)
 - [`coe_eval_groupRingEval_universalChar`](../StickelbergerLine.lean/03-coe_eval_groupRingEval_universalChar.md#frag-8f56a095) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`eval_single_groupRingEval_universalChar`](../StickelbergerLine.lean/15-eval_single_groupRingEval_universalChar.md#frag-c7ab94a7) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`coe_eval_groupRingEval`](../StickelbergerLine.lean/16-coe_eval_groupRingEval.md#frag-efd5d8d2) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`norm_groupRingEval_one_element_le_one`](16-norm_groupRingEval_one_element_le_one.md#frag-466349df)
 - [`exists_groupRingEval_eq_of_isIntegralMeasure`](../LValueSystems.lean/10-exists_groupRingEval_eq_of_isIntegralMeasure.md#frag-eced120c) · `src/New/Congruences/Selmer/LValueSystems.lean`
 <!-- /frag:links -->
 

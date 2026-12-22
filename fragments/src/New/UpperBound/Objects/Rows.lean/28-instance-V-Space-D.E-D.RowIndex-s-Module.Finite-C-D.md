@@ -56,7 +56,7 @@ content_hash: e184fc3a812b
 ## 1 · `instance {V : Space D.E D.RowIndex s} : Module.Finite ℂ (D.…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8a16082711c6 noted=8a16082711c6 -->

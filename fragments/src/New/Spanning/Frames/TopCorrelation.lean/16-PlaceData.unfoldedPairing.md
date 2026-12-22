@@ -41,22 +41,22 @@ content_hash: 60ada5ad969f
 - [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`hasMatrixSize_of_unfoldedPairing_ne_zero`](24-hasMatrixSize_of_unfoldedPairing_ne_zero.md#frag-21cde7c2)
 - [`PlaceData.continuous_unfoldedPairing`](17-PlaceData.continuous_unfoldedPairing.md#frag-2e693162)
-- [`_root_.New.Floors.PlaceData.unfoldedPairing_mul_inv`](28-_root_.New.Floors.PlaceData.unfoldedPairing_mul_inv.md#frag-3d847197)
 - [`inner_scaledOrbitalIntegral`](23-inner_scaledOrbitalIntegral.md#frag-4635cd11)
+- [`hasMatrixSize_of_unfoldedPairing_ne_zero`](24-hasMatrixSize_of_unfoldedPairing_ne_zero.md#frag-21cde7c2)
+- [`exists_lintegral_enorm_unfoldedPairing_le`](25-exists_lintegral_enorm_unfoldedPairing_le.md#frag-956d7f0a)
+- [`integrable_unfoldedPairing`](26-integrable_unfoldedPairing.md#frag-ea86f7ba)
+- [`integrable_inner_scaledOrbitalIntegral`](27-integrable_inner_scaledOrbitalIntegral.md#frag-ff743a88)
+- [`_root_.New.Floors.PlaceData.unfoldedPairing_mul_inv`](28-_root_.New.Floors.PlaceData.unfoldedPairing_mul_inv.md#frag-ede96041)
 - [`identDistrib_unfoldedPairing`](29-identDistrib_unfoldedPairing.md#frag-5a72efcd)
 - [`floorForm_top_eq_integral`](31-floorForm_top_eq_integral.md#frag-692d9b1b)
-- [`exists_lintegral_enorm_unfoldedPairing_le`](25-exists_lintegral_enorm_unfoldedPairing_le.md#frag-956d7f0a)
-- [`integrable_unfoldedPairing`](26-integrable_unfoldedPairing.md#frag-e975d27f)
-- [`integrable_inner_scaledOrbitalIntegral`](27-integrable_inner_scaledOrbitalIntegral.md#frag-ff743a88)
 <!-- /frag:links -->
 
 <a id="frag-a2f96321"></a>
 ## 1 · `PlaceData.unfoldedPairing` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dc940ed0ffa6 noted=dc940ed0ffa6 -->

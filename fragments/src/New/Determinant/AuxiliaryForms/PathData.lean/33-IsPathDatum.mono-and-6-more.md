@@ -50,8 +50,8 @@ content_hash: a24dbb4e6f85
 
 **Used by:**
 - [`firstPathDatum_invariant`](../GridFirstColumns.lean/25-firstPathDatum_invariant.md#frag-cce6e8a2) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`IsPathDatum.sum_lastPathPairing_omega_invariant`](../LastPath.lean/32-IsPathDatum.sum_lastPathPairing_omega_invariant.md#frag-01d0f733) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`isPathDatum_firstPathDatum`](../GridFirstColumns.lean/27-isPathDatum_firstPathDatum.md#frag-aba71ddf) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`IsPathDatum.sum_lastPathPairing_omega_invariant`](../LastPath.lean/32-IsPathDatum.sum_lastPathPairing_omega_invariant.md#frag-01d0f733) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`sum_tuplesOn_tupleAction`](35-sum_tuplesOn_tupleAction.md#frag-45638906)
 - [`areMatched_columnFourier`](../Turns.lean/15-areMatched_columnFourier.md#frag-882afbb6) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`sum_tuplesOn_union`](../GridFirstColumns.lean/12-sum_tuplesOn_union.md#frag-31f52c33) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`

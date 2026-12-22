@@ -55,7 +55,7 @@ content_hash: 0df39d60b4b8
 ## 1 · `FitsParams.isJointHarmonic_productOfMinors` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=75bf5f027403 noted=75bf5f027403 -->

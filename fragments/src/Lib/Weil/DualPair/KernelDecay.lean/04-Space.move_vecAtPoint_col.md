@@ -52,7 +52,7 @@ content_hash: 748d6aac43e9
 ## 1 · `Space.move_vecAtPoint_col` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f4ba3d646a8d noted=f4ba3d646a8d -->

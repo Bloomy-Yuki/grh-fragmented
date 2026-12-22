@@ -47,23 +47,23 @@ content_hash: 9813cd891952
 - [`contractionCocycle`](10-contractionCocycle.md#frag-fb36739c)
 
 **Used by:**
-- [`HodgeTatePair.contractionPow_cup`](27-HodgeTatePair.contractionPow_cup.md#frag-320b860c)
-- [`scaleModule_comp_contractionPow`](14-scaleModule_comp_contractionPow.md#frag-61ff2d29)
-- [`HodgeTatePair.contractionPow_galTwist`](../GaloisWeight.lean/06-HodgeTatePair.contractionPow_galTwist.md#frag-67ab02bd) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`hodgeTateMap`](16-hodgeTateMap.md#frag-6a86489d)
-- [`act_comp_contractionPow`](13-act_comp_contractionPow.md#frag-9ebfd2b5)
-- [`pull_mk₀_comp_contractionPow_one_eq_pull_extClass_oneSubMu`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/06-pull_mk0_comp_contractionPow_one_eq_pull_extClass_oneSubMu.md#frag-a5e7d597) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`hodgeTateMap_cup`](28-hodgeTateMap_cup.md#frag-b79007e3)
-- [`hodgeTateMap_map`](20-hodgeTateMap_map.md#frag-c7b36a58)
-- [`HodgeTatePair.exists_contractionPow_eq_directSum_of`](31-HodgeTatePair.exists_contractionPow_eq_directSum_of.md#frag-d53d098a)
+- [`pull_mk₀_comp_contractionPow_one_eq_pull_extClass_oneSubMu`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/06-pull_mk0_comp_contractionPow_one_eq_pull_extClass_oneSubMu.md#frag-a84404ae) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`HodgeTatePair.contractionPow_galTwist`](../GaloisWeight.lean/06-HodgeTatePair.contractionPow_galTwist.md#frag-741b17d5) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
 - [`hodgeTateMap_galois_twist`](../GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-e64c1fe3) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`act_comp_contractionPow`](13-act_comp_contractionPow.md#frag-9ebfd2b5)
+- [`scaleModule_comp_contractionPow`](14-scaleModule_comp_contractionPow.md#frag-61ff2d29)
+- [`hodgeTateMap`](16-hodgeTateMap.md#frag-6a86489d)
+- [`hodgeTateMap_map`](20-hodgeTateMap_map.md#frag-c7b36a58)
+- [`HodgeTatePair.contractionPow_cup`](27-HodgeTatePair.contractionPow_cup.md#frag-4ccf511c)
+- [`hodgeTateMap_cup`](28-hodgeTateMap_cup.md#frag-b79007e3)
+- [`HodgeTatePair.exists_contractionPow_eq_directSum_of`](31-HodgeTatePair.exists_contractionPow_eq_directSum_of.md#frag-d53d098a)
 <!-- /frag:links -->
 
 <a id="frag-979713fa"></a>
 ## 1 · `contractionPow` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d9ba872ce272 noted=d9ba872ce272 -->

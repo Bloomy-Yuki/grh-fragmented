@@ -51,7 +51,7 @@ content_hash: 24381209e6fa
 ## 1 · `lintegral_eq_lintegral_orbit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=afd221c20f07 noted=afd221c20f07 -->

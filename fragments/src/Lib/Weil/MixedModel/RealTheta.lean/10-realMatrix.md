@@ -44,17 +44,17 @@ content_hash: 4e1fd5b05126
 - [`evalInf`](../../../Adelic/Unitary/Defs.lean/03-evalInf.md#frag-1c345c59) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`conjTranspose_realMatrix_mul_self`](13-conjTranspose_realMatrix_mul_self.md#frag-8d3d2738)
-- [`IsAdapted.exists_apply_zero_omega_integrated_eq`](18-IsAdapted.exists_apply_zero_omega_integrated_eq.md#frag-a5f75906)
-- [`IsAdapted.omega_projReal_of_isMixedLaw`](17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-bb37be17)
 - [`realVec_realMatrix_mulVec`](12-realVec_realMatrix_mulVec.md#frag-f2af15ad)
+- [`conjTranspose_realMatrix_mul_self`](13-conjTranspose_realMatrix_mul_self.md#frag-8d3d2738)
+- [`IsAdapted.omega_projReal_of_isMixedLaw`](17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-bb37be17)
+- [`IsAdapted.exists_apply_zero_omega_integrated_eq`](18-IsAdapted.exists_apply_zero_omega_integrated_eq.md#frag-a5f75906)
 <!-- /frag:links -->
 
 <a id="frag-03b5c7a0"></a>
 ## 1 · `realMatrix` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c076e4d6ca5a noted=c076e4d6ca5a -->

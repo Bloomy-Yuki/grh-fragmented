@@ -35,16 +35,16 @@ content_hash: 84ef50da41b1
 <!-- frag:links -->
 **Source:** [`src/Lib/GLn/SchurModule/TensorModel.lean` L2–51](../../../../../../src/Lib/GLn/SchurModule/TensorModel.lean#L2-L51) · **File overview:** [TensorModel.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/GLn/SchurModule/SchurMatrix.lean`](../SchurMatrix.lean/README.md)
+- [`src/Lib/General/LinearAlgebra/MinorProducts.lean`](../../../General/LinearAlgebra/MinorProducts.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-1718fbbe"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=914cd6692322 noted=914cd6692322 -->
@@ -56,10 +56,7 @@ import Lib.General.LinearAlgebra.MinorProducts
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-9186f351"></a>

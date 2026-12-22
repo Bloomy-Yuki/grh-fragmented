@@ -39,10 +39,10 @@ content_hash: 092d15a0f2e1
 - [`mem_range_of_isIntegralElem`](../../../General/Algebra/AbsIntegrallyClosed.lean/11-mem_range_of_isIntegralElem.md#frag-771c4631) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 
 **Used by:**
-- [`coe_wittToQpBar`](../../Kisin/KummerChartExistence.lean/03-coe_wittToQpBar-and-1-more.md#frag-9eda34f3) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
-- [`wittToQpBar`](../../Kisin/KummerChartExistence.lean/02-wittToQpBar.md#frag-bbc795f1) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`mem_hodgeTateMaps_of_span`](04-mem_hodgeTateMaps_of_span.md#frag-c5ba98fd)
 - [`IsPotentiallyCrystalline.exists_isHodgeTateFrame`](../HodgeTateJumps.lean/13-IsPotentiallyCrystalline.exists_isHodgeTateFrame.md#frag-e69d6d09) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`wittToQpBar`](../../Kisin/KummerChartExistence.lean/02-wittToQpBar.md#frag-bbc795f1) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`coe_wittToQpBar`](../../Kisin/KummerChartExistence.lean/03-coe_wittToQpBar-and-1-more.md#frag-9eda34f3) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 <!-- /frag:links -->
 
 <a id="frag-57869a17"></a>

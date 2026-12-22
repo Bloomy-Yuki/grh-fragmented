@@ -43,13 +43,13 @@ content_hash: d931100494c1
 
 **Used by:**
 - [`exists_int_branching_of_weylKernel`](../../Branching/IntegralMap.lean/10-exists_int_branching_of_weylKernel.md#frag-0984c797) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`New.exists_toPoly_single_eq`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/11-New.exists_toPoly_single_eq.md#frag-20905da0) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`weylEval_dotProduct_weylGram_mulVec_weylEval`](../../Branching/NormBound.lean/25-weylEval_dotProduct_weylGram_mulVec_weylEval.md#frag-4b4861f1) · `src/Lib/GLn/Branching/NormBound.lean`
 - [`New.exists_smul_schurCoeffPoly_eq_jointHarmonic`](../../../Weil/CompactLift/DefiniteThetaLift.lean/04-New.exists_smul_schurCoeffPoly_eq_jointHarmonic.md#frag-b0d13fc8) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
-- [`GL.schur_conjTranspose_weylGram_schur`](../SchurNorm.lean/02-GL.schur_conjTranspose_weylGram_schur.md#frag-3a75c3ea) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
-- [`GL.exists_toPoly_eq_hookNumber_dual_smul`](../../Dual.lean/18-GL.exists_toPoly_eq_hookNumber_dual_smul.md#frag-5a19b716) · `src/Lib/GLn/Dual.lean`
+- [`New.exists_toPoly_single_eq`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/11-New.exists_toPoly_single_eq.md#frag-20905da0) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`spansBranchingMaps_of_equivariant`](../../Branching/IntegralMap.lean/11-spansBranchingMaps_of_equivariant.md#frag-7b29b61e) · `src/Lib/GLn/Branching/IntegralMap.lean`
+- [`GL.exists_toPoly_eq_hookNumber_dual_smul`](../../Dual.lean/18-GL.exists_toPoly_eq_hookNumber_dual_smul.md#frag-5a19b716) · `src/Lib/GLn/Dual.lean`
 - [`comulMatrix_isometry`](../GramMatrix.lean/26-comulMatrix_isometry.md#frag-b5ce59a2) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`GL.schur_conjTranspose_weylGram_schur`](../SchurNorm.lean/02-GL.schur_conjTranspose_weylGram_schur.md#frag-3a75c3ea) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
 <!-- /frag:links -->
 
 <a id="frag-612d5996"></a>

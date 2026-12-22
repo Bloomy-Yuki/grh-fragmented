@@ -45,19 +45,19 @@ content_hash: 4b480a78c269
 - [`relFreeAb.mk_eq_zero`](02-relFreeAb.shortExact-and-2-more.md#frag-49c298c3)
 
 **Used by:**
-- [`symbolClass_succ`](../../Hodge/GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`New.Variety.pull_cup_along_pair`](../../Hodge/FixedPointFormula.lean/25-New.Variety.pull_cup_along_pair.md#frag-c535fe39) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`New.Variety.IsPointSum.cup_pointClass`](../../Hodge/FixedPointFormula.lean/26-New.Variety.IsPointSum.cup_pointClass.md#frag-ed419692) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`symbolClass_succ`](../../Hodge/GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-f9a8e63f) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`map_cup_symbolClass_eq_map_symbolClass`](../../Hodge/GrothendieckSymbol.lean/36-map_cup_symbolClass_eq_map_symbolClass.md#frag-7314dcdb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`isFiniteLerayHirsch_of_prod_projLine`](../../../PadicComparison/Duality/GoodPairs.lean/14-isFiniteLerayHirsch_of_prod_projLine.md#frag-7a12cca2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`New.Variety.pull_cup_along_pair`](../../Hodge/FixedPointFormula.lean/25-New.Variety.pull_cup_along_pair.md#frag-c535fe39) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`exists_move_kernel_of_eq_imp_eq`](../../../PadicComparison/Duality/LineIntegration.lean/08-exists_move_kernel_of_eq_imp_eq.md#frag-d8c96b56) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`New.Variety.IsPointSum.cup_pointClass`](../../Hodge/FixedPointFormula.lean/26-New.Variety.IsPointSum.cup_pointClass.md#frag-ed419692) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-4bad2638"></a>
 ## 1 · `relFreeAb.prod` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e32e018995d4 noted=e32e018995d4 -->

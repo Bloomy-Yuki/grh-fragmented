@@ -52,7 +52,7 @@ content_hash: 4f47fc878712
 ## 1 · `norm_embedH_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ffc9451e56d1 noted=ffc9451e56d1 -->

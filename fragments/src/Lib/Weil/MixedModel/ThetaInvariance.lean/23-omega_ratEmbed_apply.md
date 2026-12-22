@@ -53,7 +53,7 @@ content_hash: 7ed40e01d145
 ## 1 · `omega_ratEmbed_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=069792e8324e noted=069792e8324e -->

@@ -66,76 +66,76 @@ content_hash: b25638cea018
 - [`_root_.New.towerDeg`](../../../Reduction/Data/FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`localPrimeSum_eq_zero`](../Estimates.lean/05-localPrimeSum_eq_zero.md#frag-0c247aee) · `src/New/UpperBound/Size/Estimates.lean`
-- [`primeSum_eq_sum_localPrimeSum`](../Estimates.lean/07-primeSum_eq_sum_localPrimeSum.md#frag-0d74c342) · `src/New/UpperBound/Size/Estimates.lean`
-- [`localPrimeSum_eq_tsum`](../Estimates.lean/03-localPrimeSum_eq_tsum.md#frag-1c06464e) · `src/New/UpperBound/Size/Estimates.lean`
-- [`posPart_le_localPrimeSum`](../../../Derivatives/Sharpness/Cases.lean/18-posPart_le_localPrimeSum.md#frag-3cab8849) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`le_divisibilityBound`](../../Divisibility/JetExponent.lean/22-le_divisibilityBound.md#frag-46b54f10) · `src/New/UpperBound/Divisibility/JetExponent.lean`
-- [`localPrimeSum_add_le_mul_tsum_partnerTerm_add`](../../Divisibility/JetExponent.lean/21-localPrimeSum_add_le_mul_tsum_partnerTerm_add.md#frag-46f26dd7) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`posPart_le_localPrimeSum`](../../../Derivatives/Sharpness/Cases.lean/18-posPart_le_localPrimeSum.md#frag-a3443dd0) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`padicValNat_factorial_sub_min_le`](../../../Derivatives/Sharpness/Cases.lean/19-padicValNat_factorial_sub_min_le.md#frag-bf9e7965) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`leastValLE_twelve_of_split`](../../../Derivatives/Sharpness/Cases.lean/26-leastValLE_twelve_of_split.md#frag-4f3017c6) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`mul_sum_weight_sub_localPrimeSumTotal`](../../../Derivatives/Sharpness/NearPairs.lean/18-mul_sum_weight_sub_localPrimeSumTotal.md#frag-910c07b4) · `src/New/Derivatives/Sharpness/NearPairs.lean`
-- [`sum_localPrimeSumTotal_mul_log_le`](../Estimates.lean/09-sum_localPrimeSumTotal_mul_log_le.md#frag-93ac7e1e) · `src/New/UpperBound/Size/Estimates.lean`
+- [`localPrimeSum_add_le_mul_tsum_partnerTerm_add`](../../Divisibility/JetExponent.lean/21-localPrimeSum_add_le_mul_tsum_partnerTerm_add.md#frag-b46a55e1) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`le_divisibilityBound`](../../Divisibility/JetExponent.lean/22-le_divisibilityBound.md#frag-46b54f10) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 - [`two_mul_sum_gain_mul_log`](../ArchimedeanSize.lean/05-two_mul_sum_gain_mul_log.md#frag-a8ee741a) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`localPrimeSum_eq_tsum`](../Estimates.lean/03-localPrimeSum_eq_tsum.md#frag-1f86977d) · `src/New/UpperBound/Size/Estimates.lean`
+- [`localPrimeSum_eq_zero`](../Estimates.lean/05-localPrimeSum_eq_zero.md#frag-0c247aee) · `src/New/UpperBound/Size/Estimates.lean`
 - [`gain_eq_zero`](../Estimates.lean/06-gain_eq_zero.md#frag-bb8434b6) · `src/New/UpperBound/Size/Estimates.lean`
-- [`padicValNat_factorial_sub_min_le`](../../../Derivatives/Sharpness/Cases.lean/19-padicValNat_factorial_sub_min_le.md#frag-bf9e7965) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`leastValLE_twelve_localPrimeSumTotal_of_le`](../../../Derivatives/Sharpness/Cases.lean/30-leastValLE_twelve_localPrimeSumTotal_of_le.md#frag-0544b81d) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`exists_isTestForm_le_norm_inner_trivialLift`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/19-exists_isTestForm_le_norm_inner_trivialLift.md#frag-0bf1f6c6) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`primeSum_eq_sum_localPrimeSum`](../Estimates.lean/07-primeSum_eq_sum_localPrimeSum.md#frag-0d74c342) · `src/New/UpperBound/Size/Estimates.lean`
+- [`sum_localPrimeSumTotal_mul_log_le`](../Estimates.lean/09-sum_localPrimeSumTotal_mul_log_le.md#frag-93ac7e1e) · `src/New/UpperBound/Size/Estimates.lean`
+- [`exists_rpow_neg_localPrimeSumTotal_le_norm_coeff`](../../../Derivatives/Sharpness/BoundAttained.lean/14-exists_rpow_neg_localPrimeSumTotal_le_norm_coeff.md#frag-85e8c85d) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
+- [`gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add`](../../../Derivatives/Sharpness/Cases.lean/21-gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add.md#frag-f84aa0b0) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`leastValLE_twelve_of_lt`](../../../Derivatives/Sharpness/Cases.lean/27-leastValLE_twelve_of_lt.md#frag-134648c8) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`exists_rpow_neg_localPrimeSumTotal_le_norm_coeff`](../../../Derivatives/Sharpness/BoundAttained.lean/14-exists_rpow_neg_localPrimeSumTotal_le_norm_coeff.md#frag-24abc009) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
+- [`leastValLE_twelve_localPrimeSumTotal_of_le`](../../../Derivatives/Sharpness/Cases.lean/30-leastValLE_twelve_localPrimeSumTotal_of_le.md#frag-0544b81d) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`leastValLE_twelve`](../../../Derivatives/Sharpness/Cases.lean/31-leastValLE_twelve.md#frag-8bb41f83) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`exists_isTestForm_le_norm_inner_trivialLift`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/19-exists_isTestForm_le_norm_inner_trivialLift.md#frag-f634f924) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`heightLe_inv_ratio`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/20-heightLe_inv_ratio.md#frag-3705544e) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`localPrimeSumTotal_nonneg`](../Estimates.lean/08-localPrimeSumTotal_nonneg.md#frag-6ed88a1a) · `src/New/UpperBound/Size/Estimates.lean`
-- [`gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add`](../../../Derivatives/Sharpness/Cases.lean/21-gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add.md#frag-7ffcdbed) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`leastValLE_twelve`](../../../Derivatives/Sharpness/Cases.lean/31-leastValLE_twelve.md#frag-8bb41f83) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum`](../../Divisibility/LocalDivisibility.lean/06-IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum.md#frag-00232a70) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
-- [`weylNormSq_restrictedChain_le`](../ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-0677f356) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`exists_err_gaugeLe_compositeLift`](../../Divisibility/LocalDivisibility.lean/15-exists_err_gaugeLe_compositeLift.md#frag-0f498d36) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
-- [`IsWeakChainDatum.gaugeLe_restrictedChain_of_isFullMark`](../../Divisibility/LocalDivisibility.lean/08-IsWeakChainDatum.gaugeLe_restrictedChain_of_isFullMark.md#frag-0fd0dab2) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
-- [`exists_colengthDvd_gaugeLe_compositeLift`](../../Divisibility/LocalDivisibility.lean/14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-23b077c2) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`exists_colengthDvd_gaugeLe_divisibilityError`](../../../Reduction/ShortAndEnough.lean/04-exists_colengthDvd_gaugeLe_divisibilityError.md#frag-3f62351a) · `src/New/Reduction/ShortAndEnough.lean`
-- [`log_invGainFactor_le`](../../../Reduction/ShortAndEnough.lean/09-log_invGainFactor_le.md#frag-4178d27f) · `src/New/Reduction/ShortAndEnough.lean`
-- [`normalizedPoincare_mem_integralVectors`](../../../Reduction/ShortAndEnough.lean/18-normalizedPoincare_mem_integralVectors.md#frag-42b8ccc8) · `src/New/Reduction/ShortAndEnough.lean`
-- [`IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul`](../../Divisibility/LocalDivisibility.lean/07-IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul.md#frag-4a5163b9) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
-- [`span_short_integralRamified_eq_top`](../../../Reduction/ShortAndEnough.lean/16-span_short_integralRamified_eq_top.md#frag-60945be7) · `src/New/Reduction/ShortAndEnough.lean`
-- [`chainSize_sub_le`](../ArchimedeanSize.lean/13-chainSize_sub_le.md#frag-6a7a1ac4) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 - [`gainExponent`](../../../Reduction/ShortAndEnough.lean/05-gainExponent-and-1-more.md#frag-824f6625) · `src/New/Reduction/ShortAndEnough.lean`
-- [`weylNormSq_compositeLift_le`](../ArchimedeanSize.lean/15-weylNormSq_compositeLift_le.md#frag-86bf4644) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`log_invGainFactor_le`](../../../Reduction/ShortAndEnough.lean/09-log_invGainFactor_le.md#frag-bfc6de64) · `src/New/Reduction/ShortAndEnough.lean`
+- [`span_short_integralRamified_eq_top`](../../../Reduction/ShortAndEnough.lean/16-span_short_integralRamified_eq_top.md#frag-60945be7) · `src/New/Reduction/ShortAndEnough.lean`
+- [`normalizedPoincare_mem_integralVectors`](../../../Reduction/ShortAndEnough.lean/18-normalizedPoincare_mem_integralVectors.md#frag-42b8ccc8) · `src/New/Reduction/ShortAndEnough.lean`
+- [`IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum`](../../Divisibility/LocalDivisibility.lean/06-IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum.md#frag-86f2101d) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul`](../../Divisibility/LocalDivisibility.lean/07-IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul.md#frag-4a5163b9) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`IsWeakChainDatum.gaugeLe_restrictedChain_of_isFullMark`](../../Divisibility/LocalDivisibility.lean/08-IsWeakChainDatum.gaugeLe_restrictedChain_of_isFullMark.md#frag-0fd0dab2) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`IsChainDatum.gaugeLe_compositeLift_of_isFullMark`](../../Divisibility/LocalDivisibility.lean/13-IsChainDatum.gaugeLe_compositeLift_of_isFullMark.md#frag-88b46014) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`exists_colengthDvd_gaugeLe_compositeLift`](../../Divisibility/LocalDivisibility.lean/14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-23b077c2) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`exists_err_gaugeLe_compositeLift`](../../Divisibility/LocalDivisibility.lean/15-exists_err_gaugeLe_compositeLift.md#frag-0f498d36) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`mainAmount_sub_add_two_mul_sum_gain`](../ArchimedeanSize.lean/06-mainAmount_sub_add_two_mul_sum_gain.md#frag-c9c92100) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`chainSize_sub_le`](../ArchimedeanSize.lean/13-chainSize_sub_le.md#frag-6a7a1ac4) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`weylNormSq_restrictedChain_le`](../ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-66c22e86) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`weylNormSq_compositeLift_le`](../ArchimedeanSize.lean/15-weylNormSq_compositeLift_le.md#frag-86bf4644) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`mul_collisionSum_le_loss`](../../Divisibility/JetExponent.lean/07-mul_collisionSum_le_loss.md#frag-a7da12d4) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`posPart_sub_weight_le_posPart_longRow`](../../Divisibility/JetExponent.lean/16-posPart_sub_weight_le_posPart_longRow.md#frag-75f41873) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`mem_smallNonsplitPrimes_iff_isSmallNonsplit`](../../Divisibility/LocalDivisibility.lean/11-mem_smallNonsplitPrimes_iff_isSmallNonsplit.md#frag-fe151ad5) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`IsMarked.isOntoUpToColength_scaledHeckeOperator`](../../Divisibility/MarkOperator.lean/13-IsMarked.isOntoUpToColength_scaledHeckeOperator.md#frag-bf4ca9f4) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
 - [`IsMarked`](../../Divisibility/MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`IsSmallNonsplit.not_dvd_M_mul_N`](../../Divisibility/MarkedPrimes.lean/12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-39d2fa12) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
-- [`posPart_sub_weight_le_posPart_longRow`](../../Divisibility/JetExponent.lean/16-posPart_sub_weight_le_posPart_longRow.md#frag-75f41873) · `src/New/UpperBound/Divisibility/JetExponent.lean`
-- [`mul_collisionSum_le_loss`](../../Divisibility/JetExponent.lean/07-mul_collisionSum_le_loss.md#frag-a7da12d4) · `src/New/UpperBound/Divisibility/JetExponent.lean`
-- [`IsMarked.isOntoUpToColength_scaledHeckeOperator`](../../Divisibility/MarkOperator.lean/13-IsMarked.isOntoUpToColength_scaledHeckeOperator.md#frag-bf4ca9f4) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
-- [`mem_smallNonsplitPrimes_iff_isSmallNonsplit`](../../Divisibility/LocalDivisibility.lean/11-mem_smallNonsplitPrimes_iff_isSmallNonsplit.md#frag-fe151ad5) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`IsExceptional.m_dvd_orderOf`](../../Divisibility/MarkedPrimes.lean/09-IsExceptional.m_dvd_orderOf.md#frag-e89ca058) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`exists_mul_sub_one_eq_or_mul_add_one_eq`](../Estimates.lean/18-exists_mul_sub_one_eq_or_mul_add_one_eq.md#frag-b5648cb7) · `src/New/UpperBound/Size/Estimates.lean`
 - [`sum_allowedLoss_mul_log_le`](../Estimates.lean/19-sum_allowedLoss_mul_log_le.md#frag-73cbe6b0) · `src/New/UpperBound/Size/Estimates.lean`
 - [`IsExceptional`](03-IsExceptional-and-1-more.md#frag-991a1b05)
-- [`exists_mul_sub_one_eq_or_mul_add_one_eq`](../Estimates.lean/18-exists_mul_sub_one_eq_or_mul_add_one_eq.md#frag-b5648cb7) · `src/New/UpperBound/Size/Estimates.lean`
-- [`IsExceptional.m_dvd_orderOf`](../../Divisibility/MarkedPrimes.lean/09-IsExceptional.m_dvd_orderOf.md#frag-e89ca058) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
-- [`allowedLoss`](../Estimates.lean/16-allowedLoss.md#frag-2320ce59) · `src/New/UpperBound/Size/Estimates.lean`
+- [`le_loss`, `placeOfInt_mul_mem_aPlaces_iff`, `IsCollision.ne_and_odd_and_dvd`](../../Divisibility/JetExponent.lean/05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-4abc11ce) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`IsMarked.mul_sum_heckeScalingExponent_le_loss`](../../Divisibility/LocalDivisibility.lean/09-IsMarked.mul_sum_heckeScalingExponent_le_loss.md#frag-9712c6e9) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`IsMarked.isOntoUpToColength_prod_scaledHeckeOperator_pow`](../../Divisibility/LocalDivisibility.lean/10-IsMarked.isOntoUpToColength_prod_scaledHeckeOperator_pow.md#frag-31d7c8f9) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
-- [`allowedLoss_nonneg`](../Estimates.lean/17-allowedLoss_nonneg.md#frag-44581745) · `src/New/UpperBound/Size/Estimates.lean`
-- [`IsMarked.mul_sum_heckeScalingExponent_le_loss`](../../Divisibility/LocalDivisibility.lean/09-IsMarked.mul_sum_heckeScalingExponent_le_loss.md#frag-45e22aff) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
-- [`le_loss`, `IsCollision.ne_and_odd_and_dvd`, `placeOfInt_mul_mem_aPlaces_iff`](../../Divisibility/JetExponent.lean/05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-4abc11ce) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 - [`IsMarked.card_mul_transferExponent_add_sum_lowColumns_le`](../../Divisibility/MarkedPrimes.lean/27-IsMarked.card_mul_transferExponent_add_sum_lowColumns_le.md#frag-98b9589c) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
-- [`liftLoss`](../../Divisibility/ValuationAtNonSplitPrimes.lean/02-liftLoss.md#frag-141da442) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`IsWeakChainDatum.exists_sum_heckeSplit_chain_eq_pow_smul`](../../Divisibility/ValuationAtNonSplitPrimes.lean/25-IsWeakChainDatum.exists_sum_heckeSplit_chain_eq_pow_smul.md#frag-15226a4c) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`ceilLogLifts_le_towerExp`, `ceilLogLifts_le_l₀`, `IsExceptional.odd_o₀`](../../Divisibility/MarkedPrimes.lean/06-IsExceptional.chiK_eq_neg_one-and-3-more.md#frag-34cac474) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
-- [`IsWeakChainDatum.exists_hecke_transfer`](../../Divisibility/ValuationAtNonSplitPrimes.lean/28-IsWeakChainDatum.exists_hecke_transfer.md#frag-38ea8a00) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`IsWeakChainDatum.exists_sum_heckeSplit_lift_eq_pow_smul`](../../Divisibility/ValuationAtNonSplitPrimes.lean/24-IsWeakChainDatum.exists_sum_heckeSplit_lift_eq_pow_smul.md#frag-3ab34871) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`IsMarked.exists_eq_mul_neighborDiagonal_mul`](../../Divisibility/ValuationAtNonSplitPrimes.lean/10-IsMarked.exists_eq_mul_neighborDiagonal_mul.md#frag-42e8e46d) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`instance : D.HasLogUpper (D.ceilLogLifts p) (Real.log D.log…`](../../Divisibility/MarkedPrimes.lean/07-instance-D.HasLogUpper-D.ceilLogLifts-p-Real.log-D.log.md#frag-47e7d81a) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
-- [`IsMarked.scaledHeckeOperator`](../../Divisibility/MarkedPrimes.lean/25-IsMarked.scaledHeckeOperator.md#frag-496f09f3) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`allowedLoss`](../Estimates.lean/16-allowedLoss.md#frag-2320ce59) · `src/New/UpperBound/Size/Estimates.lean`
+- [`allowedLoss_nonneg`](../Estimates.lean/17-allowedLoss_nonneg.md#frag-44581745) · `src/New/UpperBound/Size/Estimates.lean`
+- [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](../../Divisibility/HeckeEdges.lean/36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-f8a6b7f2) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`isLargeDegree_of_le_card`](../../Divisibility/MarkOperator.lean/02-isLargeDegree_of_le_card.md#frag-e50d165f) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
 - [`three_mul_divisorConstant_le`](../../Divisibility/MarkOperator.lean/03-three_mul_divisorConstant_le.md#frag-4c8e9790) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
-- [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](../../Divisibility/ValuationAtNonSplitPrimes.lean/33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-5150dffc) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`mul_le_transferExponent`](../../Divisibility/ValuationAtNonSplitPrimes.lean/26-mul_le_transferExponent.md#frag-6113731c) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`IsMarked.ω_ofSplitPlaces_mem_raises`](../../Divisibility/ValuationAtNonSplitPrimes.lean/14-IsMarked.-_ofSplitPlaces_mem_raises.md#frag-8635ce71) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`ceilLogLifts_le_towerExp`, `ceilLogLifts_le_l₀`, `IsExceptional.odd_o₀`](../../Divisibility/MarkedPrimes.lean/06-IsExceptional.chiK_eq_neg_one-and-3-more.md#frag-34cac474) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`instance : D.HasLogUpper (D.ceilLogLifts p) (Real.log D.log…`](../../Divisibility/MarkedPrimes.lean/07-instance-D.HasLogUpper-D.ceilLogLifts-p-Real.log-D.log.md#frag-47e7d81a) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`HasExceptionalOrbits`](../../Divisibility/MarkedPrimes.lean/15-HasExceptionalOrbits.md#frag-a2549a1f) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
-- [`isLargeDegree_of_le_card`](../../Divisibility/MarkOperator.lean/02-isLargeDegree_of_le_card.md#frag-bb335539) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
-- [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](../../Divisibility/HeckeEdges.lean/36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`IsMarked.scaledHeckeOperator`](../../Divisibility/MarkedPrimes.lean/25-IsMarked.scaledHeckeOperator.md#frag-496f09f3) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`liftLoss`](../../Divisibility/ValuationAtNonSplitPrimes.lean/02-liftLoss.md#frag-141da442) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsMarked.exists_eq_mul_neighborDiagonal_mul`](../../Divisibility/ValuationAtNonSplitPrimes.lean/10-IsMarked.exists_eq_mul_neighborDiagonal_mul.md#frag-42e8e46d) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsMarked.ω_ofSplitPlaces_mem_raises`](../../Divisibility/ValuationAtNonSplitPrimes.lean/14-IsMarked.-_ofSplitPlaces_mem_raises.md#frag-8635ce71) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsWeakChainDatum.exists_sum_heckeSplit_lift_eq_pow_smul`](../../Divisibility/ValuationAtNonSplitPrimes.lean/24-IsWeakChainDatum.exists_sum_heckeSplit_lift_eq_pow_smul.md#frag-3ab34871) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsWeakChainDatum.exists_sum_heckeSplit_chain_eq_pow_smul`](../../Divisibility/ValuationAtNonSplitPrimes.lean/25-IsWeakChainDatum.exists_sum_heckeSplit_chain_eq_pow_smul.md#frag-88754baf) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`mul_le_transferExponent`](../../Divisibility/ValuationAtNonSplitPrimes.lean/26-mul_le_transferExponent.md#frag-6113731c) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsWeakChainDatum.exists_hecke_transfer`](../../Divisibility/ValuationAtNonSplitPrimes.lean/28-IsWeakChainDatum.exists_hecke_transfer.md#frag-38ea8a00) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](../../Divisibility/ValuationAtNonSplitPrimes.lean/33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-e8b8a702) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow`](../../Divisibility/ValuationAtNonSplitPrimes.lean/34-IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow.md#frag-760155fd) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`exists_isFullMark`](../../Divisibility/MarkedPrimes.lean/13-exists_isFullMark.md#frag-51598e38) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`exists_orbit_of_mem_aPlaces`](../../Divisibility/MarkOperator.lean/04-exists_orbit_of_mem_aPlaces.md#frag-590127c8) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
-- [`IsMarked.exists_frobeniusCycle`](../../Divisibility/MarkOperator.lean/12-IsMarked.exists_frobeniusCycle.md#frag-b3f6ef88) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
+- [`IsMarked.exists_frobeniusCycle`](../../Divisibility/MarkOperator.lean/12-IsMarked.exists_frobeniusCycle.md#frag-c48934a4) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
+- [`exists_isFullMark`](../../Divisibility/MarkedPrimes.lean/13-exists_isFullMark.md#frag-51598e38) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`IsMarked.notMem_bPlaces`](../../Divisibility/MarkedPrimes.lean/18-IsMarked.notMem_bPlaces.md#frag-f4bcff7e) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 <!-- /frag:links -->
 

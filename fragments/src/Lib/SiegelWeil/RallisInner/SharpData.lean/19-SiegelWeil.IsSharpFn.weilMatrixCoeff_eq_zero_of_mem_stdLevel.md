@@ -57,7 +57,7 @@ content_hash: d6a5b68d0baa
 ## 1 · `SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_mem_stdLevel_of_notMem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e9d19d6ecf3d noted=e9d19d6ecf3d -->

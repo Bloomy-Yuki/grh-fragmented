@@ -47,9 +47,9 @@ content_hash: 2eaeb91f33ef
 - [`star_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`map_le_and_rowVanishesModPiN_of_out_eq`](../../RemainingTerms/LatticesOfCorank.lean/09-map_le_and_rowVanishesModPiN_of_out_eq.md#frag-c8f9593b) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 - [`isIntMatrix_middleInclusionMatrix_mul_of_scaleAt`](20-isIntMatrix_middleInclusionMatrix_mul_of_scaleAt.md#frag-0cf8410d)
 - [`inclHFin_mem_latticeStabilizer_iff`](27-inclHFin_mem_latticeStabilizer_iff.md#frag-29c91f06)
-- [`map_le_and_rowVanishesModPiN_of_out_eq`](../../RemainingTerms/LatticesOfCorank.lean/09-map_le_and_rowVanishesModPiN_of_out_eq.md#frag-c8f9593b) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 <!-- /frag:links -->
 
 <a id="frag-ce890a8e"></a>

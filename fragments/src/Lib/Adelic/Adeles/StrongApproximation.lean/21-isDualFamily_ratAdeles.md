@@ -46,16 +46,16 @@ content_hash: d1e42c83a016
 
 **Used by:**
 - [`isDualFamily_ratMatrices`](22-isDualFamily_ratMatrices.md#frag-4aecb82d)
+- [`strong_approximation`](25-strong_approximation.md#frag-94ac736c)
 - [`IsDualFamily.quotMean_stdAddChar_mul_integral`](28-IsDualFamily.quotMean_stdAddChar_mul_integral.md#frag-5e6840b9)
 - [`IsDualFamily.integral_mul_le_of_sum_norm_le`](29-IsDualFamily.integral_mul_le_of_sum_norm_le.md#frag-7c98ea19)
-- [`strong_approximation`](25-strong_approximation.md#frag-94ac736c)
 <!-- /frag:links -->
 
 <a id="frag-12728dca"></a>
 ## 1 · `isDualFamily_ratAdeles` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9348f29a47b1 noted=9348f29a47b1 -->

@@ -39,24 +39,24 @@ content_hash: 28eb34a3c0c4
 - [`IsIntMatrix`](../../LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`IsOrthogonalLift.exists_mul_classOf_eq_and_linkMatrix_mul_eq`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/07-IsOrthogonalLift.exists_mul_classOf_eq_and_linkMatrix_mul_eq.md#frag-0ed66c40) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`isotropicRowsIndex_mul_dvd_submoduleIndex`](../../../../New/Spanning/RemainingTerms/OrthogonalLifts.lean/19-isotropicRowsIndex_mul_dvd_submoduleIndex.md#frag-1c7ce0f1) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
-- [`gram_classOf`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/05-gram_classOf.md#frag-21f1e326) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`mul_basis_mul_coord`](17-mul_basis_mul_coord.md#frag-85d22dcc)
 - [`gram_coord`](18-gram_coord.md#frag-373afdbf)
 - [`isUnimodular`](19-isUnimodular.md#frag-639f0512)
-- [`mul_basis_mul_coord`](17-mul_basis_mul_coord.md#frag-85d22dcc)
-- [`exists_lifts_linkDiscSq_le`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`exists_isQuotientBasis`](20-exists_isQuotientBasis.md#frag-f919ed40)
+- [`gram_classOf`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/05-gram_classOf.md#frag-21f1e326) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`IsOrthogonalLift.exists_mul_classOf_eq_and_linkMatrix_mul_eq`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/07-IsOrthogonalLift.exists_mul_classOf_eq_and_linkMatrix_mul_eq.md#frag-0ed66c40) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`IsOrthogonalLift.gram_classOf_add_border`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/09-IsOrthogonalLift.gram_classOf_add_border.md#frag-a3cf5e5b) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-a60931cb) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`exists_lifts_linkDiscSq_le`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`torsionIndex_dvd_submoduleIndex`](../../../../New/Spanning/RemainingTerms/OrthogonalLifts.lean/18-torsionIndex_dvd_submoduleIndex.md#frag-ed0b26fc) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
-- [`exists_isQuotientBasis`](20-exists_isQuotientBasis.md#frag-f919ed40)
+- [`isotropicRowsIndex_mul_dvd_submoduleIndex`](../../../../New/Spanning/RemainingTerms/OrthogonalLifts.lean/19-isotropicRowsIndex_mul_dvd_submoduleIndex.md#frag-1c7ce0f1) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-972e6139"></a>
 ## 1 · `IsQuotientBasis` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ab7ba1b4b49b noted=ab7ba1b4b49b -->

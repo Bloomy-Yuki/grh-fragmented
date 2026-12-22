@@ -41,18 +41,18 @@ content_hash: 1776c4f3e562
 - [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`lintegral_dualColumnGaussian_inv_besselHaar`](09-lintegral_dualColumnGaussian_inv_besselHaar.md#frag-3c628a0d)
-- [`ascConv_heisenbergMeasure_eq_besselHaar`](10-ascConv_heisenbergMeasure_eq_besselHaar.md#frag-733934de)
-- [`dualColumnGaussian_inv`](08-dualColumnGaussian_inv.md#frag-b4e3f685)
+- [`dualColumnGaussian_succ_mul_heisenbergElem`](05-dualColumnGaussian_succ_mul_heisenbergElem.md#frag-e22d7465)
 - [`lintegral_dualColumnGaussian_ascConv`](07-lintegral_dualColumnGaussian_ascConv.md#frag-cbea1a09)
-- [`dualColumnGaussian_succ_mul_heisenbergElem`](05-dualColumnGaussian_succ_mul_heisenbergElem.md#frag-cee7fba0)
+- [`dualColumnGaussian_inv`](08-dualColumnGaussian_inv.md#frag-b4e3f685)
+- [`lintegral_dualColumnGaussian_inv_besselHaar`](09-lintegral_dualColumnGaussian_inv_besselHaar.md#frag-b2ae413a)
+- [`ascConv_heisenbergMeasure_eq_besselHaar`](10-ascConv_heisenbergMeasure_eq_besselHaar.md#frag-733934de)
 <!-- /frag:links -->
 
 <a id="frag-3eb501a8"></a>
 ## 1 · `dualColumnGaussian` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=71a535e934ce noted=71a535e934ce -->

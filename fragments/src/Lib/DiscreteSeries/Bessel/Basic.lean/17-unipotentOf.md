@@ -43,36 +43,36 @@ content_hash: c4f03a30af76
 - [`J₁_eq`, `inclMatrix_gram_mul_eq_self`, `inclMatrix_gram_mul_eq_zero`](16-inclMatrix_gram_eq_zero-and-6-more.md#frag-756fe51b)
 
 **Used by:**
-- [`eichlerVectors_unipotentOf`, `eichlerScalars_unipotentOf`](../UnipotentHaarMeasure.lean/23-continuous_eichlerVectors-and-7-more.md#frag-02a22d71) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`exists_eq_mul_gramSection_mul`](../../../../New/Spanning/Bessel/GramSection.lean/31-exists_eq_mul_gramSection_mul.md#frag-0da5675f) · `src/New/Spanning/Bessel/GramSection.lean`
-- [`mem_besselU0_iff_unipotentOf`](29-mem_besselU0_iff_unipotentOf.md#frag-2257007a)
-- [`lintegral_fixerHaar_eq_unipotentOf`](../../../../New/Spanning/Bessel/MeanValue.lean/02-lintegral_fixerHaar-and-1-more.md#frag-25ad16a4) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`leFibreMeasure_dualCols`](../FrameFibre.lean/09-leFibreMeasure_dualCols.md#frag-2adc2aee) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
-- [`_root_.New.Shape.besselHaar₀`](30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b)
-- [`exists_mul_unipotentOf_dualCols_eq`](26-exists_mul_unipotentOf_dualCols_eq.md#frag-2d95a108)
-- [`besselLength_le_of_norm_orthoFrame`](../../../../New/Spanning/Bessel/Basic.lean/34-besselLength_le_of_norm_orthoFrame.md#frag-2fee5ab1) · `src/New/Spanning/Bessel/Basic.lean`
-- [`besselHaar₀_homogeneousBall`](../UnipotentHaarMeasure.lean/27-besselHaar0_homogeneousBall.md#frag-35cfa94f) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`measurePreserving_freeEntries_besselHaar₀`](../UnipotentHaarMeasure.lean/13-measurePreserving_freeEntries_besselHaar0.md#frag-3bf69c0c) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`RealPlace.frameX₀Part_unipotentOf_inv_mul`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/44-RealPlace.frameX0Part_unipotentOf_inv_mul.md#frag-4ce4b8b7) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
-- [`lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram`](../../../../New/Spanning/Bessel/MeanValue.lean/13-lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram.md#frag-53b61b14) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`lintegral_neg_single_add_freeCols_mulVec_eq`](../../../../New/Spanning/Bessel/MeanValue.lean/12-lintegral_neg_single_add_freeCols_mulVec_eq.md#frag-558c5f0a) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`code`](21-coe_embedH.md#frag-60f56008)
-- [`New.exists_mul_eq_mul_gramSection_mul`](../../../../New/Spanning/Bessel/OpenCellBound.lean/19-New.exists_mul_eq_mul_gramSection_mul.md#frag-6be1ed3d) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`coe_unipotentOf_eq_eichlerMatrix`](../UnipotentHaarMeasure.lean/21-coe_unipotentOf_eq_eichlerMatrix.md#frag-7cce12a6) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`exists_embedH_eq_of_fix_frameCols`](27-exists_embedH_eq_of_fix_frameCols.md#frag-80b69d3e)
-- [`frameX₀Part_eichlerShift_inv_mul`](../../../../New/Spanning/RemainingTerms/SchurOrbit.lean/14-frameX0Part_eichlerShift_inv_mul.md#frag-8c301260) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`continuous_unipotentOf`](../UnipotentHaarMeasure.lean/08-continuous_unipotentOf-and-3-more.md#frag-a509d5cf) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`unipotentOf_mul_dualCols_add`](../FrameFibre.lean/07-unipotentOf_mul_dualCols_add.md#frag-bf1c584b) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
+- [commands](21-coe_embedH.md#frag-60f56008)
 - [`unipotentOf_mem_besselU0`](22-unipotentOf_mem_besselU0.md#frag-c373db73)
+- [`exists_mul_unipotentOf_dualCols_eq`](26-exists_mul_unipotentOf_dualCols_eq.md#frag-f4eb4356)
+- [`exists_embedH_eq_of_fix_frameCols`](27-exists_embedH_eq_of_fix_frameCols.md#frag-80b69d3e)
+- [`mem_besselU0_iff_unipotentOf`](29-mem_besselU0_iff_unipotentOf.md#frag-2257007a)
+- [`_root_.New.Shape.besselHaar₀`](30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b)
+- [`unipotentOf_mul_dualCols_add`](../FrameFibre.lean/07-unipotentOf_mul_dualCols_add.md#frag-bf1c584b) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
 - [`lintegral_eq_unipotent_coords`](../FrameFibre.lean/08-lintegral_eq_unipotent_coords.md#frag-d97caa2a) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
+- [`leFibreMeasure_dualCols`](../FrameFibre.lean/09-leFibreMeasure_dualCols.md#frag-2adc2aee) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
+- [`continuous_unipotentOf`](../UnipotentHaarMeasure.lean/08-continuous_unipotentOf-and-3-more.md#frag-a509d5cf) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`measurePreserving_freeEntries_besselHaar₀`](../UnipotentHaarMeasure.lean/13-measurePreserving_freeEntries_besselHaar0.md#frag-3bf69c0c) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`coe_unipotentOf_eq_eichlerMatrix`](../UnipotentHaarMeasure.lean/21-coe_unipotentOf_eq_eichlerMatrix.md#frag-7cce12a6) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`eichlerVectors_unipotentOf`, `eichlerScalars_unipotentOf`](../UnipotentHaarMeasure.lean/23-continuous_eichlerVectors-and-7-more.md#frag-02a22d71) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`besselHaar₀_homogeneousBall`](../UnipotentHaarMeasure.lean/27-besselHaar0_homogeneousBall.md#frag-35cfa94f) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`besselLength_le_of_norm_orthoFrame`](../../../../New/Spanning/Bessel/Basic.lean/34-besselLength_le_of_norm_orthoFrame.md#frag-2fee5ab1) · `src/New/Spanning/Bessel/Basic.lean`
+- [`exists_eq_mul_gramSection_mul`](../../../../New/Spanning/Bessel/GramSection.lean/31-exists_eq_mul_gramSection_mul.md#frag-0ef9ea8a) · `src/New/Spanning/Bessel/GramSection.lean`
+- [`lintegral_fixerHaar_eq_unipotentOf`](../../../../New/Spanning/Bessel/MeanValue.lean/02-lintegral_fixerHaar-and-1-more.md#frag-25ad16a4) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`lintegral_neg_single_add_freeCols_mulVec_eq`](../../../../New/Spanning/Bessel/MeanValue.lean/12-lintegral_neg_single_add_freeCols_mulVec_eq.md#frag-a55572b7) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram`](../../../../New/Spanning/Bessel/MeanValue.lean/13-lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram.md#frag-53b61b14) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`New.exists_mul_eq_mul_gramSection_mul`](../../../../New/Spanning/Bessel/OpenCellBound.lean/19-New.exists_mul_eq_mul_gramSection_mul.md#frag-6be1ed3d) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`RealPlace.frameX₀Part_unipotentOf_inv_mul`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/44-RealPlace.frameX0Part_unipotentOf_inv_mul.md#frag-8f739982) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
 - [`eichlerShift`](../../../../New/Spanning/RemainingTerms/SchurOrbit.lean/10-initialIsotropicIndex-and-3-more.md#frag-eeedb049) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`frameX₀Part_eichlerShift_inv_mul`](../../../../New/Spanning/RemainingTerms/SchurOrbit.lean/14-frameX0Part_eichlerShift_inv_mul.md#frag-8c301260) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 <!-- /frag:links -->
 
 <a id="frag-43e8e383"></a>
 ## 1 · `unipotentOf` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=23662530196c noted=23662530196c -->

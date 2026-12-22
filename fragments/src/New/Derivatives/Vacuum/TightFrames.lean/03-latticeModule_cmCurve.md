@@ -41,20 +41,20 @@ content_hash: aa47fc293c1b
 - [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](../../../../Lib/CM/GoodReduction.lean/10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-96b1e3bd) · `src/Lib/CM/GoodReduction.lean`
 
 **Used by:**
-- [`cmPeriod_mem_cmCurve_lattice`](28-cmPeriod_mem_cmCurve_lattice-and-1-more.md#frag-0cd3b5e4)
-- [`exists_isThetaProduct_cmCurve`](../IntegralVacuum.lean/10-exists_isThetaProduct_cmCurve.md#frag-59c62679) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`exists_isVacuumExpansion`](../StandardDataProducts.lean/18-exists_isVacuumExpansion.md#frag-770edfdc) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 - [`exists_integral_isThetaFunction_twelveTaylor_eq`](../../Sharpness/BoundAttained.lean/10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-8dac9625) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
-- [`norm_jetScale_sq`](../Scale.lean/07-norm_jetScale_sq.md#frag-b1ca885c) · `src/New/Derivatives/Vacuum/Scale.lean`
 - [`exists_norm_gal_torsion_value_le`](../IntegralVacuum.lean/02-exists_norm_gal_torsion_value_le.md#frag-be76ebba) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`exists_isThetaProduct_cmCurve`](../IntegralVacuum.lean/10-exists_isThetaProduct_cmCurve.md#frag-59c62679) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`exists_isJetConjugate_translates`](../IntegralVacuum.lean/31-exists_isJetConjugate_translates.md#frag-c015c68a) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`norm_jetScale_sq`](../Scale.lean/07-norm_jetScale_sq.md#frag-b1ca885c) · `src/New/Derivatives/Vacuum/Scale.lean`
+- [`exists_isVacuumExpansion`](../StandardDataProducts.lean/18-exists_isVacuumExpansion.md#frag-770edfdc) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`cmPeriod_mem_cmCurve_lattice`](28-cmPeriod_mem_cmCurve_lattice-and-1-more.md#frag-0cd3b5e4)
 <!-- /frag:links -->
 
 <a id="frag-a4773964"></a>
 ## 1 · `latticeModule_cmCurve` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1b55832bb4ba noted=1b55832bb4ba -->

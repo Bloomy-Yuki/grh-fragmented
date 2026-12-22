@@ -50,7 +50,7 @@ content_hash: 0580b96747e5
 ## 1 · `globalWeight_nonneg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bce87ecd2648 noted=bce87ecd2648 -->

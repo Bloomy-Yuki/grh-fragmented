@@ -45,8 +45,8 @@ content_hash: 4de12d03e4f1
 **Used by:**
 - [`smul_eq_self_iff_exists_frobElem_pow`, `smul_eq_star_iff_exists_frobElem_pow`](41-smul_eq_self_iff_exists_frobElem_pow-and-1-more.md#frag-2793bcb4)
 - [`q_eq_pow_orderOf_frobElem`](42-q_eq_pow_orderOf_frobElem.md#frag-49217068)
-- [`natCast_eq_neg_one_of_star_eq`](52-natCast_eq_neg_one_of_star_eq.md#frag-6fe7f89f)
 - [`natCast_dvd_pow_sub_galOfPlaceInt_star`](49-natCast_dvd_pow_sub_galOfPlaceInt_star.md#frag-fc5c5577)
+- [`natCast_eq_neg_one_of_star_eq`](52-natCast_eq_neg_one_of_star_eq.md#frag-6fe7f89f)
 - [`map_galOfPlaceInt_eq_pow_iff_eq_frobElem_pow`](38-map_galOfPlaceInt_eq_pow_iff_eq_frobElem_pow.md#frag-7907a5e8)
 <!-- /frag:links -->
 

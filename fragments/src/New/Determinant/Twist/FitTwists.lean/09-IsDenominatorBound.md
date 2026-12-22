@@ -51,7 +51,7 @@ content_hash: a0e79a6cba23
 ## 1 · `IsDenominatorBound` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=39dadd466e5b noted=39dadd466e5b -->

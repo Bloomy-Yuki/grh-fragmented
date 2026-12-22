@@ -49,10 +49,10 @@ content_hash: 9bc9f9823189
 - [`hasDegreeGe_zero_of_mem_besselGroup`](30-hasDegreeGe_zero_of_mem_besselGroup.md#frag-f08cd2cb)
 
 **Used by:**
+- [`agreesWithStringMap_mul_iff`](../BesselIntegral.lean/16-agreesWithStringMap_mul_iff.md#frag-e8b0f97b) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 - [`constTermAtStringMap_rat_mul`](../ConstantTerm.lean/34-constTermAtStringMap_rat_mul.md#frag-31132dde) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`tsum_integral_classTerm_agreeingClasses`](../Unfolding.lean/21-tsum_integral_classTerm_agreeingClasses.md#frag-a96adf11) · `src/Lib/Weil/Periods/Unfolding.lean`
 - [`hasDegreeGe_zero_mul_mul_sub`](../../../../New/UpperBound/Seesaw/Frequency.lean/06-hasDegreeGe_zero_mul_mul_sub.md#frag-b5a46e3c) · `src/New/UpperBound/Seesaw/Frequency.lean`
-- [`agreesWithStringMap_mul_iff`](../BesselIntegral.lean/16-agreesWithStringMap_mul_iff.md#frag-e8b0f97b) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 <!-- /frag:links -->
 
 <a id="frag-bfb31baf"></a>

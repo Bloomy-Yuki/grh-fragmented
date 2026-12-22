@@ -48,7 +48,7 @@ content_hash: c8cff6453dd8
 ## 1 · `divStar_eq_of_eq_mul_star` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2585215c1204 noted=2585215c1204 -->

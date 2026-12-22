@@ -52,8 +52,8 @@ content_hash: 202189822f1b
 - [`TorsionCoeff.tateAction_comm`](17-TorsionCoeff.tateAction_comm.md#frag-30529181)
 
 **Used by:**
-- [`mulClassOp`](../../../PadicComparison/Duality/GoodPairs.lean/13-mulClassOp.md#frag-0b9c3b23) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`TorsionCoeff.sliceEquiv_mulClass`](../TiltedLineFormula.lean/17-TorsionCoeff.sliceEquiv_mulClass.md#frag-b94a34c9) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`mulClassOp`](../../../PadicComparison/Duality/GoodPairs.lean/13-mulClassOp.md#frag-0b9c3b23) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`exists_move_kernel_of_eq_imp_eq`](../../../PadicComparison/Duality/LineIntegration.lean/08-exists_move_kernel_of_eq_imp_eq.md#frag-d8c96b56) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 

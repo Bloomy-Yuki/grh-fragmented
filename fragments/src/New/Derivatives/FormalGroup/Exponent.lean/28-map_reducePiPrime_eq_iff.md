@@ -51,7 +51,7 @@ content_hash: 08c21cad1da1
 ## 1 · `map_reducePiPrime_eq_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e49e5ffe6502 noted=e49e5ffe6502 -->

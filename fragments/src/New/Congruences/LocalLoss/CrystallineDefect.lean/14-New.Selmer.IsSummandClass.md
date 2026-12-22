@@ -57,7 +57,7 @@ content_hash: 227b6355b418
 ## 1 · `New.Selmer.IsSummandClass` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5f0c4c68c74a noted=5f0c4c68c74a -->

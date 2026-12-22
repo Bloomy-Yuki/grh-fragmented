@@ -46,15 +46,15 @@ content_hash: f1c63ff3847f
 - [`SiegelWeil.hasHeckePolynomial_of_apply_eq_smul_det`](26-SiegelWeil.hasHeckePolynomial_of_apply_eq_smul_det.md#frag-dc69e8ca)
 
 **Used by:**
-- [`LValueData.hasLiftHeckePolynomial_trivialLift`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/09-LValueData.hasLiftHeckePolynomial_trivialLift.md#frag-5419e0eb) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/31-New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum.md#frag-a7efe6e1) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`LValueData.hasLiftHeckePolynomial_trivialLift`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/09-LValueData.hasLiftHeckePolynomial_trivialLift.md#frag-5419e0eb) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 <!-- /frag:links -->
 
 <a id="frag-2f4a4a03"></a>
 ## 1 · `SiegelWeil.hasHeckePolynomial_qPochhammer` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d98723f91ad2 noted=d98723f91ad2 -->

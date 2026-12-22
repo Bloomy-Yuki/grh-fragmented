@@ -57,20 +57,20 @@ content_hash: 38f77e9253ff
 - [`IsAdapted.omega_projReal_of_isMixedLaw`](../RealTheta.lean/17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-e28f182c) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 
 **Used by:**
-- [`slice_polyVector_apply`](../../../SiegelWeil/Tower/TestVector.lean/15-slice_polyVector_apply.md#frag-02059018) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`continuous_coneIntegrand`](../../../SiegelWeil/Tower/RealConeIntegral.lean/10-continuous_coneIntegrand.md#frag-faa12318) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
 - [`framePoint`](../../../SiegelWeil/Tower/TestVector.lean/05-framePoint.md#frag-079e6685) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
-- [`slice_integrated`](08-slice_integrated.md#frag-280ad750)
 - [`exists_framePoint_eq_of_posProj_eq`](../../../SiegelWeil/Tower/TestVector.lean/12-exists_framePoint_eq_of_posProj_eq.md#frag-8ef55360) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`slice_realHeisenbergOp_vacElem_apply`](../../../SiegelWeil/Tower/TestVector.lean/13-slice_realHeisenbergOp_vacElem_apply.md#frag-aa52fe28) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`slice_polyVector_apply`](../../../SiegelWeil/Tower/TestVector.lean/15-slice_polyVector_apply.md#frag-02059018) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`zeroTerm_integrated`](07-zeroTerm_integrated.md#frag-b6afc2a0)
-- [`continuous_coneIntegrand`](../../../SiegelWeil/Tower/RealConeIntegral.lean/10-continuous_coneIntegrand.md#frag-faa12318) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
+- [`slice_integrated`](08-slice_integrated.md#frag-280ad750)
 <!-- /frag:links -->
 
 <a id="frag-3ea8a5b3"></a>
 ## 1 · `_root_.New.Space.Splitting.IsAdapted.mixedModel` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=10e5fe78cc52 noted=10e5fe78cc52 -->

@@ -39,16 +39,16 @@ content_hash: 0b677112962f
 - [`lower`, `raise`](15-centre-and-4-more.md#frag-74f6e16b)
 
 **Used by:**
-- [`centredCasimir_swap_oscRows`](23-centredCasimir_swap_oscRows.md#frag-85543ec6)
-- [`centredCasimir_oscRows`](22-centredCasimir_oscRows.md#frag-8bce72f4)
 - [`swap_oscRows_E_sub_centre`](21-swap_oscRows_E_sub_centre.md#frag-d0aebecf)
+- [`centredCasimir_oscRows`](22-centredCasimir_oscRows.md#frag-8bce72f4)
+- [`centredCasimir_swap_oscRows`](23-centredCasimir_swap_oscRows.md#frag-85543ec6)
 <!-- /frag:links -->
 
 <a id="frag-3ff9c966"></a>
 ## 1 · `lower_mul_raise` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6f50256a7c52 noted=6f50256a7c52 -->

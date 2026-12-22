@@ -49,14 +49,14 @@ content_hash: 2db122e14f81
 - [`jetScale`](../../../Derivatives/Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 
 **Used by:**
-- [`weylGauge_denomBound_smul_pointKernel_le_one`](07-weylGauge_denomBound_smul_pointKernel_le_one.md#frag-4ef20dd9)
 - [`smul_kernelForm_apply`](05-smul_kernelForm_apply.md#frag-dd9e4a1b)
-- [`trivialLift_apply_eq_sum_smul`](12-trivialLift_apply_eq_sum_smul.md#frag-19306de6)
-- [`New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le`](../AlgebraicPartSize.lean/02-New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le.md#frag-201e92a3) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`weylGauge_denomBound_smul_pointKernel_le_one`](07-weylGauge_denomBound_smul_pointKernel_le_one.md#frag-4ef20dd9)
 - [`trivialLift_apply`](06-trivialLift_apply.md#frag-531a9cd7)
-- [`New.Data.CriticalPair.normSqAt_trivialLift_le`](../AlgebraicPartSize.lean/03-New.Data.CriticalPair.normSqAt_trivialLift_le.md#frag-5d86a0c2) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`trivialLift_apply_eq_sum_smul`](12-trivialLift_apply_eq_sum_smul.md#frag-19306de6)
 - [`kernelPairing`](13-kernelPairing.md#frag-9f5ca392)
 - [`mul_kernelPairing_mem_embValRing`](15-mul_kernelPairing_mem_embValRing.md#frag-a808a441)
+- [`New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le`](../AlgebraicPartSize.lean/02-New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le.md#frag-201e92a3) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`New.Data.CriticalPair.normSqAt_trivialLift_le`](../AlgebraicPartSize.lean/03-New.Data.CriticalPair.normSqAt_trivialLift_le.md#frag-5d86a0c2) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-39490509"></a>

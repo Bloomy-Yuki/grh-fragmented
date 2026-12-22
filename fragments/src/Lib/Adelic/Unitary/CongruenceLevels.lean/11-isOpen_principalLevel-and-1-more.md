@@ -41,20 +41,20 @@ content_hash: 2ba4bb3e311c
 - [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`gridLevelForms_eq_map_transposedChain`](../../../../New/Determinant/AuxiliaryForms/FirstPath.lean/09-gridLevelForms_eq_map_transposedChain.md#frag-1e34b3e0) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`New.Exchange.integrable_mul_indicator`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/18-New.Exchange.integrable_mul_indicator.md#frag-237001cb) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
-- [`isLevel_levelX`](../../../../New/UpperBound/Objects/Columns.lean/34-isLevel_levelX-and-1-more.md#frag-2412cb7a) · `src/New/UpperBound/Objects/Columns.lean`
-- [`TestFunction.exists_isLevel_invariant`](../../TraceFormula/KernelBound.lean/03-TestFunction.exists_isLevel_invariant.md#frag-4232cd28) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
 - [`Space.IsCuspidal.norm_le_of_firstMinimum_lt`](../../AutomorphicForms/Cuspidality.lean/26-Space.IsCuspidal.norm_le_of_firstMinimum_lt.md#frag-4643176d) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`New.Exchange.integral_norm_mul_indicator`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/19-New.Exchange.integral_norm_mul_indicator.md#frag-55d43872) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
+- [`TestFunction.exists_isLevel_invariant`](../../TraceFormula/KernelBound.lean/03-TestFunction.exists_isLevel_invariant.md#frag-4232cd28) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
 - [`instance [Fact (a ≠ 0)] : IsLevel (principalLevel n a)`](12-instance-Fact-a-0-IsLevel-principalLevel-n-a.md#frag-7808d2b7)
 - [`instance : NonarchimedeanGroup (Gf E n)`](15-instance-NonarchimedeanGroup-Gf-E-n.md#frag-b868887b)
-- [`instance : IsLevel (𝔪.levelOfSubgroup H)`](../../../ClassField/HeckeCharacter/TameModulus.lean/16-instance-IsLevel-m.levelOfSubgroup-H.md#frag-cbfc4e90) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
-- [`New.Exchange.integral_mul_indicator_mul_eq_smul_realConv`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/20-New.Exchange.integral_mul_indicator_mul_eq_smul_realConv.md#frag-d417fd9c) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
 - [`isOpen_levelOf`](22-isOpen_levelOf.md#frag-d590d291)
-- [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-2552c71f) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`firstFactorSize_sq_le_exp`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/05-firstFactorSize_sq_le_exp.md#frag-5bfdf778) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`instance : IsLevel (𝔪.levelOfSubgroup H)`](../../../ClassField/HeckeCharacter/TameModulus.lean/16-instance-IsLevel-m.levelOfSubgroup-H.md#frag-cbfc4e90) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`New.Exchange.integrable_mul_indicator`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/18-New.Exchange.integrable_mul_indicator.md#frag-237001cb) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
+- [`New.Exchange.integral_norm_mul_indicator`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/19-New.Exchange.integral_norm_mul_indicator.md#frag-55d43872) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
+- [`New.Exchange.integral_mul_indicator_mul_eq_smul_realConv`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/20-New.Exchange.integral_mul_indicator_mul_eq_smul_realConv.md#frag-d417fd9c) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
+- [`gridLevelForms_eq_map_transposedChain`](../../../../New/Determinant/AuxiliaryForms/FirstPath.lean/09-gridLevelForms_eq_map_transposedChain.md#frag-1e34b3e0) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`isLevel_levelX`](../../../../New/UpperBound/Objects/Columns.lean/34-isLevel_levelX-and-1-more.md#frag-2412cb7a) · `src/New/UpperBound/Objects/Columns.lean`
 - [`triangleBaseLevel_le_stdLevel`](../../../../New/Determinant/Chain/TriangleLifts.lean/18-triangleBaseLevel_le_stdLevel-and-2-more.md#frag-d759e79a) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`firstFactorSize_sq_le_exp`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/05-firstFactorSize_sq_le_exp.md#frag-5bfdf778) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-2552c71f) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-72710739"></a>

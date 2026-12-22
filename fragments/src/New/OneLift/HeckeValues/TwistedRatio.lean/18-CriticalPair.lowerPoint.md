@@ -39,18 +39,18 @@ content_hash: 2c4efdb7ee15
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 
 **Used by:**
-- [`CriticalPair.lValueProd_eq_mul_prod_ratio_sq`](21-CriticalPair.lValueProd_eq_mul_prod_ratio_sq.md#frag-290d6e95)
-- [`CriticalPair.lRatioProd_one_pow`](../../../Determinant/Chain/Moduli.lean/06-CriticalPair.lRatioProd_one_pow.md#frag-2ca30fb0) · `src/New/Determinant/Chain/Moduli.lean`
 - [`exists_isTwistMeasure_of_z_eq_one`](../../../Congruences/Selmer/ClassSums.lean/10-exists_isTwistMeasure_of_z_eq_one.md#frag-c77f17dc) · `src/New/Congruences/Selmer/ClassSums.lean`
 - [`CriticalPair.ofReal_lRatioProd`](../../../Determinant/Chain/Moduli.lean/04-CriticalPair.L_inv-and-4-more.md#frag-d3219afa) · `src/New/Determinant/Chain/Moduli.lean`
+- [`CriticalPair.lRatioProd_one_pow`](../../../Determinant/Chain/Moduli.lean/06-CriticalPair.lRatioProd_one_pow.md#frag-2ca30fb0) · `src/New/Determinant/Chain/Moduli.lean`
 - [`CriticalPair.ratio_lowerPoint`](20-CriticalPair.ratio_lowerPoint.md#frag-d72cd528)
+- [`CriticalPair.lValueProd_eq_mul_prod_ratio_sq`](21-CriticalPair.lValueProd_eq_mul_prod_ratio_sq.md#frag-e071c5c4)
 <!-- /frag:links -->
 
 <a id="frag-30c349aa"></a>
 ## 1 · `CriticalPair.lowerPoint` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=13d9c0eecfc6 noted=13d9c0eecfc6 -->

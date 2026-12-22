@@ -38,11 +38,11 @@ content_hash: ef64d6959673
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`tau_pow_mul_z_pow_dvd_of_dvd_E_pow_mul`](../../../PadicHodge/RadiusLemma.lean/03-tau_pow_mul_z_pow_dvd_of_dvd_E_pow_mul.md#frag-1dc0986e) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`New.Period.xi_pow_dvd_of_algebraMap_BPlus_dvd`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/52-New.Period.xi_pow_dvd_of_algebraMap_BPlus_dvd.md#frag-2ba3b563) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`p_pow_dvd_of_dvd_aeval_mul`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/22-p_pow_dvd_of_dvd_aeval_mul.md#frag-66cde164) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`tau_pow_dvd_of_frobEnd_tau_pow_dvd`](../../../PadicHodge/Kisin/PeriodMatrixBasis.lean/05-tau_pow_dvd_of_frobEnd_tau_pow_dvd.md#frag-9e083542) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`exists_isCompletionBijective_witt_tensor`](../../../PadicComparison/Crystalline/ComparisonMap.lean/13-exists_isCompletionBijective_witt_tensor.md#frag-eecc3f52) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`tau_pow_dvd_of_frobEnd_tau_pow_dvd`](../../../PadicHodge/Kisin/PeriodMatrixBasis.lean/05-tau_pow_dvd_of_frobEnd_tau_pow_dvd.md#frag-9e083542) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`p_pow_dvd_of_dvd_aeval_mul`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/22-p_pow_dvd_of_dvd_aeval_mul.md#frag-66cde164) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`New.Period.xi_pow_dvd_of_algebraMap_BPlus_dvd`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/52-New.Period.xi_pow_dvd_of_algebraMap_BPlus_dvd.md#frag-2ba3b563) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`tau_pow_mul_z_pow_dvd_of_dvd_E_pow_mul`](../../../PadicHodge/RadiusLemma.lean/03-tau_pow_mul_z_pow_dvd_of_dvd_E_pow_mul.md#frag-1dc0986e) · `src/Lib/PadicHodge/RadiusLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-e94052c4"></a>

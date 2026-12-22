@@ -43,15 +43,15 @@ content_hash: 0a7e7ebac67e
 - [`traceOneAdele_mem`](../../Construction/FiniteMultiplier.lean/06-traceOneAdele_mem-and-3-more.md#frag-a48525c3) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
-- [`exists_isAdapted_and_frame_eq`](53-exists_isAdapted_and_frame_eq.md#frag-6f9de384)
 - [`Exchange.isOrthoIntegral_hyperbolicSpace`](08-Exchange.isOrthoIntegral_hyperbolicSpace-and-4-more.md#frag-99cb3924)
+- [`exists_isAdapted_and_frame_eq`](53-exists_isAdapted_and_frame_eq.md#frag-6f9de384)
 <!-- /frag:links -->
 
 <a id="frag-03441c91"></a>
 ## 1 · `Exchange.isOrthoIntegral_hyperbolicSpace_x_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=decddfdae08b noted=decddfdae08b -->

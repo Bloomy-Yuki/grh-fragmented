@@ -61,7 +61,7 @@
 | 49 | [`exists_besselS_mem_termsOver`](49-exists_besselS_mem_termsOver.md) | lemma | 975–1004 | — | — | ⬜ | *not described yet* |
 | 50 | [`eq_one_of_reduceAt_eq_one`](50-eq_one_of_reduceAt_eq_one.md) | lemma | 1007–1038 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LocalFactors.lean](../../../../Lib/Adelic/Adeles/LocalFactors.lean/README.md) · [HeckeData.lean](../../../../Lib/Shimura/HeckeTower/HeckeData.lean/README.md) · [Setup.lean](../Setup.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Adeles/LocalFactors.lean`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/README.md) · [`src/Lib/Shimura/HeckeTower/HeckeData.lean`](../../../../Lib/Shimura/HeckeTower/HeckeData.lean/README.md) · [`src/New/Spanning/Unfolding/Setup.lean`](../Setup.lean/README.md)
 
-**Used by files:** [StandardLevel.lean](../../Frames/StandardLevel.lean/README.md) · [GlobalSieve.lean](../../MainTerm/GlobalSieve.lean/README.md) · [Terms.lean](../Terms.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/StandardLevel.lean`](../../Frames/StandardLevel.lean/README.md) · [`src/New/Spanning/MainTerm/GlobalSieve.lean`](../../MainTerm/GlobalSieve.lean/README.md) · [`src/New/Spanning/Unfolding/Terms.lean`](../Terms.lean/README.md)
 <!-- /frag:index -->

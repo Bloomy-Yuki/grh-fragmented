@@ -48,7 +48,7 @@ content_hash: 0f1992a149e3
 ## 1 · `intAdeleMap_iterate` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5dda01031acd noted=5dda01031acd -->

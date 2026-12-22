@@ -48,10 +48,10 @@ content_hash: 61c489af8d22
 - [`setIntegral_add_left_eq_self_of_mem`](../../../General/Measure/HaarNormalisation.lean/03-setIntegral_add_left_eq_self_of_mem.md#frag-d802b39e) · `src/Lib/General/Measure/HaarNormalisation.lean`
 
 **Used by:**
+- [`dataInner_projOn`](22-dataInner_projOn.md#frag-f7766fa6)
+- [`projOn_finHeisenbergOp`](28-projOn_finHeisenbergOp.md#frag-b5a71178)
 - [`dataInner_heisenbergCombination`](../../MixedModel/NamedData.lean/11-dataInner_heisenbergCombination.md#frag-19da9132) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`IsAdapted.omega_projOn_of_isMixedLaw`](../../MixedModel/ZeroTerm.lean/18-IsAdapted.omega_projOn_of_isMixedLaw.md#frag-94265ff4) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`projOn_finHeisenbergOp`](28-projOn_finHeisenbergOp.md#frag-b5a71178)
-- [`dataInner_projOn`](22-dataInner_projOn.md#frag-f7766fa6)
 <!-- /frag:links -->
 
 <a id="frag-77590dcd"></a>

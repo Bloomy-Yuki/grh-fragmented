@@ -41,12 +41,12 @@ content_hash: 2a2acad418c6
 
 **Used by:**
 - [`cocycle_eq_zero_on_inertia_of_tameGenerator`](07-cocycle_eq_zero_on_inertia_of_tameGenerator.md#frag-cc0d6e50)
-- [`apply_withConjInv_false_eq_neg`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/03-apply_withConjInv_false_eq_neg.md#frag-1cae676f) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
-- [`mirrorForm_self_eq_zero`](../../../../New/Congruences/Selmer/Mirror.lean/18-mirrorForm_self_eq_zero.md#frag-2bf7897b) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`exists_conj_side_detects`](12-exists_conj_side_detects.md#frag-5e377751)
-- [`inv_sub_one_smul_eq`](../../../../New/Congruences/Selmer/Untied.lean/07-inv_sub_one_smul_eq.md#frag-aec4cedd) · `src/New/Congruences/Selmer/Untied.lean`
-- [`cocycle_conj_of_fixed`](../../../../New/Congruences/Selmer/SelmerData.lean/28-bijective_-_smul_sub-and-1-more.md#frag-ce9b7bf0) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`apply_withConjInv_false_eq_neg`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/03-apply_withConjInv_false_eq_neg.md#frag-1cae676f) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
 - [`New.Selmer.TriangleEntry.nsmul_tameGenerator_eq_zero_of_mayFollow`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/20-New.Selmer.TriangleEntry.nsmul_tameGenerator_eq_zero_of_mayF.md#frag-fbb6c0cf) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`mirrorForm_self_eq_zero`](../../../../New/Congruences/Selmer/Mirror.lean/18-mirrorForm_self_eq_zero.md#frag-2bf7897b) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`cocycle_conj_of_fixed`](../../../../New/Congruences/Selmer/SelmerData.lean/28-bijective_-_smul_sub-and-1-more.md#frag-ce9b7bf0) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`inv_sub_one_smul_eq`](../../../../New/Congruences/Selmer/Untied.lean/07-inv_sub_one_smul_eq.md#frag-aec4cedd) · `src/New/Congruences/Selmer/Untied.lean`
 <!-- /frag:links -->
 
 <a id="frag-b5e1d03e"></a>

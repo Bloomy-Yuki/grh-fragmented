@@ -48,7 +48,7 @@ content_hash: 8112302613d5
 ## 1 · `exists_mul_eq_invLastRows_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1cb6cf54ff32 noted=1cb6cf54ff32 -->

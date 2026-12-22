@@ -51,7 +51,7 @@ content_hash: bfc8ebf5981c
 ## 1 · `quotientRatio_add_eq_lRatioProd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=11f8bfed3a4e noted=11f8bfed3a4e -->

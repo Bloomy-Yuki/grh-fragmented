@@ -46,7 +46,7 @@ content_hash: 2aa6f0e0d6a5
 ## 1 · `New.coe_principalIdele` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1014dd931dd6 noted=1014dd931dd6 -->

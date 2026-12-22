@@ -38,39 +38,39 @@ content_hash: ee753ac8c871
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`partialHecke_hyperplane_count_of_invariant`](../../../LocalGL/Iwahori/HeckeDegrees.lean/24-partialHecke_hyperplane_count_of_invariant.md#frag-05e4f247) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`isHeckeFunction_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/28-isHeckeFunction_basicDoubleCoset.md#frag-0d4dcf45) · `src/Lib/Weil/Unramified/HeckeGL.lean`
-- [`map_heckeFun`, `heckeFun_eq_sum_toFinset`](14-heckeFun_eq_sum_toFinset-and-2-more.md#frag-24437dbb)
-- [`heckeSplit_star`](../../../Weil/Unramified/SplitHecke.lean/09-heckeSplit_star.md#frag-2ad41c4f) · `src/Lib/Weil/Unramified/SplitHecke.lean`
-- [`IsHeckeFunction.heckeFun_adjoint`](../../../General/LinearAlgebra/IntegralLattices.lean/18-IsHeckeFunction.heckeFun_adjoint.md#frag-2b3eb180) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
-- [`asAlgebraHom_doubleCosetSum`](../../TraceFormula/LineStabiliser.lean/05-asAlgebraHom_doubleCosetSum-and-2-more.md#frag-344454ff) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`hasFiniteCosets_partialCosets`](../../../LocalGL/Iwahori/HeckeDegrees.lean/13-hasFiniteCosets_partialCosets-and-1-more.md#frag-3d28d1c0) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`isCommutingHeckeFamily_of_isLocalRetraction`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/21-isCommutingHeckeFamily_of_isLocalRetraction.md#frag-48c7d831) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
-- [`IsOperatorOf.heckeFun_mul`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/15-IsOperatorOf.heckeFun_mul.md#frag-824df982) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
-- [`heckeFun_comp`](18-heckeFun_comp.md#frag-92f0053c)
-- [`exists_isHeckeFunctionRelation`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/22-exists_isHeckeFunctionRelation.md#frag-958cca0b) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
-- [`heckeFun_eq_sum_pullback`](17-heckeFun_eq_sum_pullback.md#frag-97b0c824)
+- [`heckeFun_eq_sum_toFinset`, `map_heckeFun`](14-heckeFun_eq_sum_toFinset-and-2-more.md#frag-36c3258d)
 - [`heckeFun_eq_sum`](16-heckeFun_eq_sum.md#frag-9a838135)
-- [`doubleCosetSum_mem_spanOn`](../../TraceFormula/LineStabiliser.lean/04-doubleCosetSum_mem_spanOn.md#frag-a0a61e8d) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`doubleCosetSum_eq_sum`](../../TraceFormula/LineStabiliser.lean/03-doubleCosetSum_eq_sum.md#frag-b28afe57) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`heckeSplit_comp_baseChangeGf`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/03-heckeSplit_comp_baseChangeGf.md#frag-b6c9607e) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`heckeFun_eq_sum_pullback`](17-heckeFun_eq_sum_pullback.md#frag-97b0c824)
+- [`heckeFun_comp`](18-heckeFun_comp.md#frag-92f0053c)
+- [`HasFiniteCosets.comp_inv_mul`](19-HasFiniteCosets.comp_inv_mul.md#frag-f7276b23)
 - [`heckeFun_comp_inv_mul`](20-heckeFun_comp_inv_mul.md#frag-bea1a549)
 - [`heckeFun_heckeFun`](21-heckeFun_heckeFun.md#frag-d6d7db05)
 - [`heckeFun_mem_levelSpace`](22-heckeFun_mem_levelSpace.md#frag-dafa085a)
-- [`HasFiniteCosets.comp_inv_mul`](19-HasFiniteCosets.comp_inv_mul.md#frag-f7276b23)
-- [`IsTransferLevel.exists_isCommutingHeckeFamily_comap`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/25-IsTransferLevel.exists_isCommutingHeckeFamily_comap.md#frag-3363a44f) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`IsHeckeFunction.heckeFun_mem`](23-IsHeckeFunction.heckeFun_mem.md#frag-76d28c55)
-- [`IsHeckeFunction.apply_invTransposeGL_inv`](../../../General/LinearAlgebra/IntegralLattices.lean/19-IsHeckeFunction.apply_invTransposeGL_inv.md#frag-a5f319a8) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
-- [`heckeFun_iwahoriDoubleCoset_eq_card_smul`](../../../LocalGL/Iwahori/HeckeDegrees.lean/04-heckeFun_iwahoriDoubleCoset_eq_card_smul.md#frag-a6fa66da) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`IsHeckeFunction.heckeFun_comm`](../../../General/LinearAlgebra/IntegralLattices.lean/21-IsHeckeFunction.heckeFun_comm.md#frag-b07424a4) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
-- [`isHeckeFunction_indicator_doubleCoset`](../../TraceFormula/LineStabiliser.lean/12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-b081c7c2) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`isHeckeFunction_basicDoubleCoset_inv`](../../../Weil/Unramified/SplitHecke.lean/14-isHeckeFunction_basicDoubleCoset_inv.md#frag-bbd80649) · `src/Lib/Weil/Unramified/SplitHecke.lean`
+- [`doubleCosetSum_eq_sum`](../../TraceFormula/LineStabiliser.lean/03-doubleCosetSum_eq_sum.md#frag-b28afe57) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`doubleCosetSum_mem_spanOn`](../../TraceFormula/LineStabiliser.lean/04-doubleCosetSum_mem_spanOn.md#frag-a0a61e8d) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`asAlgebraHom_doubleCosetSum`](../../TraceFormula/LineStabiliser.lean/05-asAlgebraHom_doubleCosetSum-and-2-more.md#frag-344454ff) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`IsOperatorOf.heckeFun_mul`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/15-IsOperatorOf.heckeFun_mul.md#frag-824df982) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`isCommutingHeckeFamily_of_isLocalRetraction`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/21-isCommutingHeckeFamily_of_isLocalRetraction.md#frag-48c7d831) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`exists_isHeckeFunctionRelation`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/22-exists_isHeckeFunctionRelation.md#frag-958cca0b) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`heckeSplit_comp_baseChangeGf`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/03-heckeSplit_comp_baseChangeGf.md#frag-b6c9607e) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`IsHeckeFunction.heckeFun_adjoint`](../../../General/LinearAlgebra/IntegralLattices.lean/18-IsHeckeFunction.heckeFun_adjoint.md#frag-2b3eb180) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`hasFiniteCosets_partialCosets`](../../../LocalGL/Iwahori/HeckeDegrees.lean/13-hasFiniteCosets_partialCosets-and-1-more.md#frag-3d28d1c0) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`partialHecke_hyperplane_count_of_invariant`](../../../LocalGL/Iwahori/HeckeDegrees.lean/24-partialHecke_hyperplane_count_of_invariant.md#frag-05e4f247) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`isHeckeFunction_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/28-isHeckeFunction_basicDoubleCoset.md#frag-0d4dcf45) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`heckeSplit_star`](../../../Weil/Unramified/SplitHecke.lean/09-heckeSplit_star.md#frag-2ad41c4f) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`isHeckeFunction_doubleCoset`](15-isHeckeFunction_doubleCoset.md#frag-bd2a1df9)
-- [`IsIwahoriEigen.exists_hasHeckePolyAt`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/05-IsIwahoriEigen.exists_hasHeckePolyAt.md#frag-c1fb0bae) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`IsHeckeFunction.heckeFun_heckeFun_eq_finsum`](../../../General/LinearAlgebra/IntegralLattices.lean/20-IsHeckeFunction.heckeFun_heckeFun_eq_finsum.md#frag-cf7d2596) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`IsHeckeFunction.heckeFun_mem`](23-IsHeckeFunction.heckeFun_mem.md#frag-76d28c55)
+- [`isHeckeFunction_indicator_doubleCoset`](../../TraceFormula/LineStabiliser.lean/12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-b081c7c2) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`IsLocalMatching`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/03-IsLocalMatching.md#frag-d92ba5f9) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`isLocalMatching_empty`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/04-isLocalMatching_empty.md#frag-d97d0544) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`IsTransferLevel.exists_isCommutingHeckeFamily_comap`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/25-IsTransferLevel.exists_isCommutingHeckeFamily_comap.md#frag-3363a44f) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`exists_eigenvector_of_isTransferLevel`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/27-exists_eigenvector_of_isTransferLevel.md#frag-fbf6a207) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`IsIwahoriEigen.exists_hasHeckePolyAt`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/05-IsIwahoriEigen.exists_hasHeckePolyAt.md#frag-c1fb0bae) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`IsHeckeFunction.apply_invTransposeGL_inv`](../../../General/LinearAlgebra/IntegralLattices.lean/19-IsHeckeFunction.apply_invTransposeGL_inv.md#frag-a5f319a8) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`IsHeckeFunction.heckeFun_heckeFun_eq_finsum`](../../../General/LinearAlgebra/IntegralLattices.lean/20-IsHeckeFunction.heckeFun_heckeFun_eq_finsum.md#frag-cf7d2596) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`IsHeckeFunction.heckeFun_comm`](../../../General/LinearAlgebra/IntegralLattices.lean/21-IsHeckeFunction.heckeFun_comm.md#frag-b07424a4) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`heckeFun_iwahoriDoubleCoset_eq_card_smul`](../../../LocalGL/Iwahori/HeckeDegrees.lean/04-heckeFun_iwahoriDoubleCoset_eq_card_smul.md#frag-a6fa66da) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`isHeckeFunction_basicDoubleCoset_inv`](../../../Weil/Unramified/SplitHecke.lean/14-isHeckeFunction_basicDoubleCoset_inv.md#frag-bbd80649) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 <!-- /frag:links -->
 
 <a id="frag-5dd8219a"></a>

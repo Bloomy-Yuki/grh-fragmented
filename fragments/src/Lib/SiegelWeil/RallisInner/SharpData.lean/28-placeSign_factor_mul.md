@@ -49,7 +49,7 @@ content_hash: 0e0725f461b6
 ## 1 · `placeSign_factor_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=649e554a0f8f noted=649e554a0f8f -->

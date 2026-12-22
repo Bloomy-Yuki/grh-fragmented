@@ -41,17 +41,17 @@ content_hash: e48fd54c7a48
 - [`apply_eq_exp_pow_thetaExponent`](03-apply_eq_exp_pow_thetaExponent.md#frag-a1a0a1f3)
 
 **Used by:**
-- [`eq_one_of_thetaChar_algebraMap_eq_one`](14-eq_one_of_thetaChar_algebraMap_eq_one.md#frag-4d69e0a0)
-- [`thetaChar_eq_apply_norm_pow`](13-thetaChar_eq_apply_norm_pow.md#frag-6f5e0531)
-- [`thetaChar_mul`](12-thetaChar_mul.md#frag-7ab0a61c)
 - [`thetaChar_apply_pow`](11-thetaChar_apply_pow.md#frag-a8040be7)
+- [`thetaChar_mul`](12-thetaChar_mul.md#frag-7ab0a61c)
+- [`thetaChar_eq_apply_norm_pow`](13-thetaChar_eq_apply_norm_pow.md#frag-6f5e0531)
+- [`eq_one_of_thetaChar_algebraMap_eq_one`](14-eq_one_of_thetaChar_algebraMap_eq_one.md#frag-4d69e0a0)
 <!-- /frag:links -->
 
 <a id="frag-b47eb729"></a>
 ## 1 · `exists_thetaChar_eq_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0cf1d97a66f9 noted=0cf1d97a66f9 -->

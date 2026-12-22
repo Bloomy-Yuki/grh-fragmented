@@ -27,7 +27,7 @@
 | 15 | [`prod_embeddings_eq_prod_pairs`](15-prod_embeddings_eq_prod_pairs.md) | lemma | 280–289 | — | — | ⬜ | *not described yet* |
 | 16 | [`roots_map_conjugate`](16-roots_map_conjugate.md) | lemma | 292–303 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [AdditiveCharacter.lean](../../../Adelic/Adeles/AdditiveCharacter.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Adeles/AdditiveCharacter.lean`](../../../Adelic/Adeles/AdditiveCharacter.lean/README.md)
 
-**Used by files:** [StrongApproximation.lean](../../../Adelic/Adeles/StrongApproximation.lean/README.md) · [ImaginaryQuadraticField.lean](../ImaginaryQuadraticField.lean/README.md) · [Pairings.lean](../../../Shimura/AbelianScheme/Pairings.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Adeles/StrongApproximation.lean`](../../../Adelic/Adeles/StrongApproximation.lean/README.md) · [`src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`](../ImaginaryQuadraticField.lean/README.md) · [`src/Lib/Shimura/AbelianScheme/Pairings.lean`](../../../Shimura/AbelianScheme/Pairings.lean/README.md)
 <!-- /frag:index -->

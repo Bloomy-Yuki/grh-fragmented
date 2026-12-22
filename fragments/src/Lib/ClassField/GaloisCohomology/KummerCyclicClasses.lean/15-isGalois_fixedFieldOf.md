@@ -49,7 +49,7 @@ content_hash: 24d6a429e464
 ## 1 · `isGalois_fixedFieldOf` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5191611ad6d2 noted=5191611ad6d2 -->

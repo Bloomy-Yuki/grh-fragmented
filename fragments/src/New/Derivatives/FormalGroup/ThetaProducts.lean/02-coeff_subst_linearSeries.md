@@ -43,11 +43,11 @@ content_hash: 1f7892f28a28
 - [`jet_monomial`](../../../../Lib/GLn/SchurModule/Basic.lean/08-GL.genericMatrixAt_map_evalMatrix-and-2-more.md#frag-15573194) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`coeff_subst_mul_subst`](../../Sharpness/OneCurve.lean/06-coeff_subst_mul_subst.md#frag-05735015) · `src/New/Derivatives/Sharpness/OneCurve.lean`
 - [`rescale_subst_linearSeries`](03-rescale_subst_linearSeries.md#frag-35d4cbfb)
 - [`leastValLE_of_unit_coefficients`](../../Sharpness/LeastValuation.lean/30-leastValLE_of_unit_coefficients.md#frag-b927e36c) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
 - [`leastValLE_zero_of_span`](../../Sharpness/LeastValuation.lean/31-leastValLE_zero_of_span.md#frag-d2bf53ad) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
 - [`factorial_mul_coeff_subst_add`](../../Sharpness/OneCurve.lean/05-factorial_mul_coeff_subst_add.md#frag-ef464096) · `src/New/Derivatives/Sharpness/OneCurve.lean`
+- [`coeff_subst_mul_subst`](../../Sharpness/OneCurve.lean/06-coeff_subst_mul_subst.md#frag-05735015) · `src/New/Derivatives/Sharpness/OneCurve.lean`
 <!-- /frag:links -->
 
 <a id="frag-9f409d9e"></a>

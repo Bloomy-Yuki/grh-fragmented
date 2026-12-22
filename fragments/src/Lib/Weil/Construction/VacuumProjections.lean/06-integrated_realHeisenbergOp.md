@@ -43,10 +43,10 @@ content_hash: 46f84291473f
 - [`realHeisenbergOp`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5) · `src/Lib/Weil/Fock/Basic.lean`
 
 **Used by:**
-- [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../../MixedModel/Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
-- [`entireTheta_eq_integral`](../../MixedModel/RealTheta.lean/07-entireTheta_eq_integral.md#frag-48add9cd) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`rho_integrated_realCoord`](07-rho_integrated_realCoord.md#frag-619f28c7)
+- [`entireTheta_eq_integral`](../../MixedModel/RealTheta.lean/07-entireTheta_eq_integral.md#frag-48add9cd) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`IsAdapted.exists_apply_zero_omega_integrated_eq`](../../MixedModel/RealTheta.lean/18-IsAdapted.exists_apply_zero_omega_integrated_eq.md#frag-a5f75906) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../../MixedModel/Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`slice_integrated`](../../MixedModel/Slices.lean/08-slice_integrated.md#frag-abfb1a7b) · `src/Lib/Weil/MixedModel/Slices.lean`
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: 46f84291473f
 ## 1 · `integrated_realHeisenbergOp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4d4c22485428 noted=4d4c22485428 -->

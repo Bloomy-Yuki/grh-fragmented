@@ -46,7 +46,7 @@ content_hash: ad471533d233
 ## 1 · `exists_pow_add_pow_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f4e749926288 noted=f4e749926288 -->

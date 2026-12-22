@@ -39,8 +39,8 @@ content_hash: 724f6e82f246
 - [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66)
 
 **Used by:**
-- [`bddAbove_of_mem_sizes`](15-bddAbove_of_mem_sizes.md#frag-62dae216)
 - [`hasMultiplicativeNorm_of_frequently_hasShiftBound`](../MultiplicativeNorm.lean/24-hasMultiplicativeNorm_of_frequently_hasShiftBound.md#frag-c2774eef) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`bddAbove_of_mem_sizes`](15-bddAbove_of_mem_sizes.md#frag-62dae216)
 <!-- /frag:links -->
 
 <a id="frag-a8012491"></a>

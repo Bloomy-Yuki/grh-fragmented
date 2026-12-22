@@ -42,9 +42,9 @@ content_hash: d7f2d8cfe1b4
 - [`Exchange.matrixFourier_eq_and_star_mul_eq`](12-Exchange.matrixFourier_eq_and_star_mul_eq.md#frag-5db41dc2)
 
 **Used by:**
-- [`sum_mul_addChar_lift_eq_zero`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/07-sum_mul_addChar_lift_eq_zero.md#frag-48300d04) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`exists_sum_matrixFourier_nextDatum_eq`](../../../../New/Determinant/Chain/SquareLaw.lean/21-exists_sum_matrixFourier_nextDatum_eq.md#frag-5965cc58) · `src/New/Determinant/Chain/SquareLaw.lean`
 - [`exists_local_gauss_sum`](../../../Weil/TameGaussSum.lean/08-exists_local_gauss_sum.md#frag-ecb27f13) · `src/Lib/Weil/TameGaussSum.lean`
+- [`exists_sum_matrixFourier_nextDatum_eq`](../../../../New/Determinant/Chain/SquareLaw.lean/21-exists_sum_matrixFourier_nextDatum_eq.md#frag-5965cc58) · `src/New/Determinant/Chain/SquareLaw.lean`
+- [`sum_mul_addChar_lift_eq_zero`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/07-sum_mul_addChar_lift_eq_zero.md#frag-48300d04) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
 <a id="frag-ac409a63"></a>

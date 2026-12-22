@@ -52,7 +52,7 @@ content_hash: 218c5ea8aa89
 ## 1 · `CMLattice.IsComplexMultiplicationData` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=67b6cfbc7432 noted=67b6cfbc7432 -->

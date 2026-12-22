@@ -48,7 +48,7 @@ content_hash: 71ca0b24f621
 ## 1 · `instance : NormedAddCommGroup (MvPolynomial ι ℂ)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f893c0c23d58 noted=f893c0c23d58 -->

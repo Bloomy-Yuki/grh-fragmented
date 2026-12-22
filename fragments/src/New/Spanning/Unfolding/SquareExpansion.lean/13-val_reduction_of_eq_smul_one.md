@@ -51,7 +51,7 @@ content_hash: c9f4c03cd09b
 ## 1 · `val_reduction_of_eq_smul_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=05d59a1ae868 noted=05d59a1ae868 -->

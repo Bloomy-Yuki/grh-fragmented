@@ -49,8 +49,8 @@ content_hash: 566f0d8bfd3c
 - [`exists_residueKer_eq_and_inv_mul_mem_localIntGL`](18-exists_residueKer_eq_and_inv_mul_mem_localIntGL.md#frag-260a1bd6)
 
 **Used by:**
-- [`residueKer_basicCosetRep`, `basicCosetRep_mem_basicDoubleCoset`](22-basicCosetRep_mem_basicDoubleCoset-and-2-more.md#frag-24cb4744)
 - [`basicCosetRep`](21-basicCosetRep.md#frag-5520d580)
+- [`basicCosetRep_mem_basicDoubleCoset`, `residueKer_basicCosetRep`](22-basicCosetRep_mem_basicDoubleCoset-and-2-more.md#frag-6e78553c)
 <!-- /frag:links -->
 
 <a id="frag-48927531"></a>

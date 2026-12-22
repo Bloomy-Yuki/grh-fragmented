@@ -47,7 +47,7 @@ content_hash: f9b1c5e58079
 ## 1 · `CharacterRows.addVal_constantCoeff_prod_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b3a0655d24ab noted=b3a0655d24ab -->

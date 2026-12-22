@@ -58,8 +58,8 @@ content_hash: d811d875206d
 - [`map_extClass`](../../../Cohomology/Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-63149e9c) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
-- [`isFiniteLerayHirsch_of_integrate_params`](29-isFiniteLerayHirsch_of_integrate_params.md#frag-60a7b414)
 - [`isFiniteLerayHirsch_of_prod_projLine`](../GoodPairs.lean/14-isFiniteLerayHirsch_of_prod_projLine.md#frag-7a12cca2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isFiniteLerayHirsch_of_integrate_params`](29-isFiniteLerayHirsch_of_integrate_params.md#frag-60a7b414)
 <!-- /frag:links -->
 
 <a id="frag-5287d260"></a>

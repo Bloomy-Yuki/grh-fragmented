@@ -45,8 +45,8 @@ content_hash: c6ce83b4607d
 - [`Gf.mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-945044fc) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`inf_supportedOn_le_chosenLevel`](../../../../New/UpperBound/Size/ShortColumns.lean/21-inf_supportedOn_le_chosenLevel.md#frag-4093f036) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`IsMarked.maxCompactAt_le_levelX`](../../../../New/UpperBound/Divisibility/MarkedPrimes.lean/24-IsMarked.maxCompactAt_le_levelX.md#frag-7c1aa338) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`inf_supportedOn_le_chosenLevel`](../../../../New/UpperBound/Size/ShortColumns.lean/21-inf_supportedOn_le_chosenLevel.md#frag-4093f036) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-f9d224e3"></a>

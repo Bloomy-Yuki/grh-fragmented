@@ -50,7 +50,7 @@ content_hash: aa6d846f84eb
 ## 1 · `exists_chart_untilt_varpiFlat_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7a29ac47816d noted=7a29ac47816d -->

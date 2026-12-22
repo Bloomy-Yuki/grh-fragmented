@@ -41,18 +41,18 @@ content_hash: c4b107681ead
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`lintegral_depthWeight_le`](../Depth.lean/28-lintegral_depthWeight_le.md#frag-021db6b1) · `src/New/Spanning/Frames/Depth.lean`
-- [`Gauge.lintegral_weightedSquare_le`](../OneFrame.lean/22-Gauge.lintegral_weightedSquare_le.md#frag-11c9d4c3) · `src/New/Spanning/Frames/OneFrame.lean`
-- [`Gauge.lintegral_cutSquare_le`](../OneFrame.lean/20-Gauge.lintegral_cutSquare_le.md#frag-5caee7ae) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`lintegral_depthWeight_succ_le`](../Depth.lean/27-lintegral_depthWeight_succ_le.md#frag-8ec0259a) · `src/New/Spanning/Frames/Depth.lean`
+- [`lintegral_depthWeight_le`](../Depth.lean/28-lintegral_depthWeight_le.md#frag-021db6b1) · `src/New/Spanning/Frames/Depth.lean`
 - [`Gauge.measurable_cutSquare`](../OneFrame.lean/18-Gauge.measurable_cutSquare.md#frag-ce454156) · `src/New/Spanning/Frames/OneFrame.lean`
+- [`Gauge.lintegral_cutSquare_le`](../OneFrame.lean/20-Gauge.lintegral_cutSquare_le.md#frag-5caee7ae) · `src/New/Spanning/Frames/OneFrame.lean`
+- [`Gauge.lintegral_weightedSquare_le`](../OneFrame.lean/22-Gauge.lintegral_weightedSquare_le.md#frag-11c9d4c3) · `src/New/Spanning/Frames/OneFrame.lean`
 <!-- /frag:links -->
 
 <a id="frag-d75b962b"></a>
 ## 1 · `measurableSet_positionsOfSize` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=212731608c3a noted=212731608c3a -->

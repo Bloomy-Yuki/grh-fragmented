@@ -50,7 +50,7 @@ content_hash: 97ffd89d6a5a
 ## 1 · `exists_smul_frobE_eq_mul_and_zTau_mul_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=261f1ccb75bd noted=261f1ccb75bd -->

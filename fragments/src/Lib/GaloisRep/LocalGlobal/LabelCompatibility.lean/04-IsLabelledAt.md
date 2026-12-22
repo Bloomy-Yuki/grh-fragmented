@@ -43,12 +43,12 @@ content_hash: 5333233c1dba
 - [`IsTameExponent`](03-IsTameExponent.md#frag-0c42e5f4)
 
 **Used by:**
-- [`New.GaloisRep.Attached.isLabelledAt`](15-New.GaloisRep.Attached.isLabelledAt.md#frag-20ef6880)
-- [`isLabelledAt_avatar`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/12-isLabelledAt_avatar.md#frag-4814da36) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`isRepOfType_of_hasProductLabel`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/20-isRepOfType_of_hasProductLabel.md#frag-4db5655f) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`New.GaloisRep.Attached.isLabelledAt_one`](11-New.GaloisRep.Attached.isLabelledAt_one.md#frag-559cc97a)
-- [`IsRepOfType`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/36-IsRepOfType.md#frag-5ba53108) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one`](14-New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one.md#frag-9f7f8ed2)
+- [`New.GaloisRep.Attached.isLabelledAt`](15-New.GaloisRep.Attached.isLabelledAt.md#frag-20ef6880)
+- [`isRepOfType_of_hasProductLabel`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/20-isRepOfType_of_hasProductLabel.md#frag-4db5655f) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`isLabelledAt_avatar`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/12-isLabelledAt_avatar.md#frag-4814da36) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`IsRepOfType`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/36-IsRepOfType.md#frag-5ba53108) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 <!-- /frag:links -->
 
 <a id="frag-1014252e"></a>

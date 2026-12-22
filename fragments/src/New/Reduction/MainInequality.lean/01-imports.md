@@ -40,9 +40,9 @@ up to errors. The main amount cancels, which leaves an upper bound for $m\cdot\m
 <!-- frag:links -->
 **Source:** [`src/New/Reduction/MainInequality.lean` L2–82](../../../../../src/New/Reduction/MainInequality.lean#L2-L82) · **File overview:** [MainInequality.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Determinant/Twist/LongForms.lean`](../../Determinant/Twist/LongForms.lean/README.md)
+- [`src/New/Reduction/ShortAndEnough.lean`](../ShortAndEnough.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-bf370f87"></a>

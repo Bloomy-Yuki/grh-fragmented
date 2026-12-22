@@ -45,16 +45,16 @@ content_hash: db386eb9d63c
 - [`adeleNorm_mem_closure`](18-adeleNorm_mem_closure.md#frag-5a731620)
 
 **Used by:**
+- [`exists_quadraticIdeleChar_eq_neg_one`](../CMSplittingCharacters.lean/18-exists_quadraticIdeleChar_eq_neg_one.md#frag-8a9ae701) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`New.chebotarev`](../Chebotarev.lean/02-New.chebotarev.md#frag-39929866) · `src/Lib/ClassField/Global/Chebotarev.lean`
 - [`abelianLift_artinMap_eq_one_iff`](../NormTheorems.lean/07-abelianLift_artinMap_eq_one_iff.md#frag-7eb57df9) · `src/Lib/ClassField/Global/NormTheorems.lean`
-- [`exists_quadraticIdeleChar_eq_neg_one`](../CMSplittingCharacters.lean/18-exists_quadraticIdeleChar_eq_neg_one.md#frag-8a9ae701) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-c706df25"></a>
 ## 1 · `abelianLift_artinMap_adeleNorm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9478a2cc0ab9 noted=9478a2cc0ab9 -->

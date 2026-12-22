@@ -47,8 +47,8 @@ content_hash: 76f2049edeb4
 - [`glueFactor_ne_zero`](51-glueFactor_ne_zero.md#frag-bf2dfed0)
 
 **Used by:**
-- [`isComparisonOperator_comparisonOp`](../../LiftVolumeHeight.lean/20-isComparisonOperator_comparisonOp.md#frag-892183dd) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`twistFactor_ne_zero`](57-twistFactor_ne_zero.md#frag-9fba7815)
+- [`isComparisonOperator_comparisonOp`](../../LiftVolumeHeight.lean/20-isComparisonOperator_comparisonOp.md#frag-892183dd) · `src/New/OneLift/LiftVolumeHeight.lean`
 <!-- /frag:links -->
 
 <a id="frag-f63d35ad"></a>

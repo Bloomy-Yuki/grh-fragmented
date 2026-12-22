@@ -35,16 +35,15 @@ content_hash: 3edca21aa74d
 <!-- frag:links -->
 **Source:** [`src/New/UpperBound/Objects/RowChain.lean` L2–38](../../../../../../src/New/UpperBound/Objects/RowChain.lean#L2-L38) · **File overview:** [RowChain.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/UpperBound/Objects/Rows.lean`](../Rows.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-92c91928"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=34551e15fbfa noted=34551e15fbfa -->
@@ -55,10 +54,7 @@ import New.UpperBound.Objects.Rows
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-a39a3667"></a>

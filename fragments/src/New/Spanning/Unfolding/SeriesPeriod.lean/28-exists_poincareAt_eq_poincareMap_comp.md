@@ -61,7 +61,7 @@ content_hash: a3b10ade7af1
 - [`inner_poincareAt`](../../../UpperBound/Objects/PoincareMap.lean/15-inner_poincareAt-and-1-more.md#frag-b35a2c9c) · `src/New/UpperBound/Objects/PoincareMap.lean`
 
 **Used by:**
-- [`besselForm`, `besselPoint`](29-besselPoint-and-2-more.md#frag-11ea7d35)
+- [`besselPoint`, `besselForm`](29-besselPoint-and-2-more.md#frag-665c3aca)
 - [`poincare_eq_poincareMap_comp`](30-poincare_eq_poincareMap_comp.md#frag-66bbe1da)
 <!-- /frag:links -->
 

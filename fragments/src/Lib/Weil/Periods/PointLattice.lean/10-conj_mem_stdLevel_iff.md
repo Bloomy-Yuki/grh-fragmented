@@ -51,7 +51,7 @@ content_hash: d56abb658f6b
 ## 1 · `conj_mem_stdLevel_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4847a19f7530 noted=4847a19f7530 -->

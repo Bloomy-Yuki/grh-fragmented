@@ -50,8 +50,8 @@ content_hash: a4d51e2e2f8c
 - [`toAutChar_one_and_toTwist_one_and_Q_one`](../../Twist/FitTwists.lean/02-Twist.toAutChar_one-and-3-more.md#frag-c31547c7) · `src/New/Determinant/Twist/FitTwists.lean`
 
 **Used by:**
-- [`exists_squareLaw_triangleReversedLift`](09-exists_squareLaw_triangleReversedLift.md#frag-83153d1c)
 - [`exists_squareLaw_triangleTransposedLift`](07-exists_squareLaw_triangleTransposedLift.md#frag-edf6e80e)
+- [`exists_squareLaw_triangleReversedLift`](09-exists_squareLaw_triangleReversedLift.md#frag-83153d1c)
 <!-- /frag:links -->
 
 <a id="frag-bd775584"></a>

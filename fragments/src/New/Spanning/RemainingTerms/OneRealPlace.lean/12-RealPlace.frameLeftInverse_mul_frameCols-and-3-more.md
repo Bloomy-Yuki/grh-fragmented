@@ -52,8 +52,8 @@ content_hash: d2bc0a459695
 **Used by:**
 - [`RealPlace.IsNegativeBasis.volumeRatio_eq`](23-RealPlace.IsNegativeBasis.volumeRatio_eq.md#frag-3686aa95)
 - [`RealPlace.exists_isTriangularBasis`](27-RealPlace.exists_isTriangularBasis.md#frag-3bfd3d42)
-- [`RealPlace.exists_common_vector_of_normOnePairOccursFrom`](38-RealPlace.exists_common_vector_of_normOnePairOccursFrom.md#frag-4b5c80f5)
 - [`RealPlace.conjTranspose_realFrameGram_mulVec`](13-RealPlace.conjTranspose_realFrameGram_mulVec.md#frag-8c2c1621)
+- [`RealPlace.exists_common_vector_of_normOnePairOccursFrom`](38-RealPlace.exists_common_vector_of_normOnePairOccursFrom.md#frag-4b5c80f5)
 - [`norm_last_sq_eq_one_add_dotProduct_differenceX₀`](41-norm_last_sq_eq_one_add_dotProduct_differenceX0.md#frag-e978c132)
 - [`RealPlace.frameCols_mul_mul_subframeCols`](25-RealPlace.inclMatrix_mul_dualProducts-and-1-more.md#frag-45b82616)
 <!-- /frag:links -->

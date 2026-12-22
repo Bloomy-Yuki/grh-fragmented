@@ -49,19 +49,19 @@ content_hash: 59964d5aa4fd
 - [`IsTameGenerator`](../../../../Lib/ClassField/Local/ArtinMap.lean/31-IsTameGenerator.md#frag-b0e5265e) · `src/Lib/ClassField/Local/ArtinMap.lean`
 
 **Used by:**
-- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`isSmallTwist_twist`](12-isSmallTwist_twist.md#frag-51fba7f5)
-- [`exists_anticyclotomic_twist`](14-exists_anticyclotomic_twist.md#frag-795533e1)
 - [`IsSmallTwist.mono`](03-IsSmallTwist.mono.md#frag-881f6afb)
 - [`IsSmallTwist.sum_ellVal_tameGenerator_sub_one_le`](04-IsSmallTwist.sum_ellVal_tameGenerator_sub_one_le.md#frag-c7e48b88)
+- [`isSmallTwist_twist`](12-isSmallTwist_twist.md#frag-51fba7f5)
+- [`exists_anticyclotomic_twist`](14-exists_anticyclotomic_twist.md#frag-795533e1)
 - [`IsSmallTwist.isAuxTwist`](../TwistingTheorem.lean/04-IsSmallTwist.isAuxTwist.md#frag-ff6e1a47) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-df387def"></a>
 ## 1 · `IsSmallTwist` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e42dc03de31d noted=e42dc03de31d -->

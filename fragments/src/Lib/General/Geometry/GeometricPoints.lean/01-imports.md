@@ -35,16 +35,17 @@ content_hash: 6055d4fb6380
 <!-- frag:links -->
 **Source:** [`src/Lib/General/Geometry/GeometricPoints.lean` L2–54](../../../../../../src/Lib/General/Geometry/GeometricPoints.lean#L2-L54) · **File overview:** [GeometricPoints.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Cohomology/Etale/Basic.lean`](../../../Cohomology/Etale/Basic.lean/README.md)
+- [`src/Lib/General/Geometry/DenseComplexPoints.lean`](../DenseComplexPoints.lean/README.md)
+- [`src/Lib/Shimura/AbelianScheme/Basic.lean`](../../../Shimura/AbelianScheme/Basic.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-66ecbe4a"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fa15430339ed noted=fa15430339ed -->
@@ -57,10 +58,7 @@ import Lib.Shimura.AbelianScheme.Basic
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-942e7d3b"></a>

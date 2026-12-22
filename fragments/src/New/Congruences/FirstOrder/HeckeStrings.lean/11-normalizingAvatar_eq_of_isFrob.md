@@ -52,15 +52,15 @@ content_hash: d82149599245
 - [`normalizingAvatar_eq_of_isFrob_inv`](../../GaloisRepresentations/SelmerHypotheses.lean/31-normalizingAvatar_eq_of_isFrob_inv.md#frag-e8a913e2) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 
 **Used by:**
-- [`prod_X_sub_C_dvd_comp_of_hasHeckePolyAt`](13-prod_X_sub_C_dvd_comp_of_hasHeckePolyAt.md#frag-25ff992b)
 - [`isRoot_hecke_chain`](12-isRoot_hecke_chain.md#frag-6cd131bf)
+- [`prod_X_sub_C_dvd_comp_of_hasHeckePolyAt`](13-prod_X_sub_C_dvd_comp_of_hasHeckePolyAt.md#frag-25ff992b)
 <!-- /frag:links -->
 
 <a id="frag-a6e9034b"></a>
 ## 1 · `normalizingAvatar_eq_of_isFrob` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=318ae3e76ffc noted=318ae3e76ffc -->

@@ -52,7 +52,7 @@ content_hash: d9326a5e6b57
 ## 1 · `orbitPoint_floorWeyl_inv_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=34037fdfc206 noted=34037fdfc206 -->

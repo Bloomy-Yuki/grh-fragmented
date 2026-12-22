@@ -35,9 +35,8 @@ This file links prime counting to zeros of $L$-functions. It studies the remaind
 <!-- frag:links -->
 **Source:** [`src/New/Reduction/Zeros/PrimeError.lean` L2–41](../../../../../../src/New/Reduction/Zeros/PrimeError.lean#L2-L41) · **File overview:** [PrimeError.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Analytic/EntireLFunction.lean`](../../../../Lib/Analytic/EntireLFunction.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-29fd55c7"></a>

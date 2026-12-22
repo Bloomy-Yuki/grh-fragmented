@@ -57,8 +57,8 @@ content_hash: 62b7fd20d5cc
 - [`Space.jet_jetSeries_of_isHomogeneous`](../../../Derivatives/Vacuum/Scale.lean/03-Space.jet_jetSeries_of_isHomogeneous.md#frag-57748e7e) · `src/New/Derivatives/Vacuum/Scale.lean`
 
 **Used by:**
-- [`norm_modKernelScale_mul_modKernelStdSpace_le`](12-norm_modKernelScale_mul_modKernelStdSpace_le.md#frag-59123c27)
 - [`norm_modKernelScale_mul_modKernelStdSpace_le_one`](07-norm_modKernelScale_mul_modKernelStdSpace_le_one.md#frag-d22cbd20)
+- [`norm_modKernelScale_mul_modKernelStdSpace_le`](12-norm_modKernelScale_mul_modKernelStdSpace_le.md#frag-59123c27)
 <!-- /frag:links -->
 
 <a id="frag-dee27878"></a>

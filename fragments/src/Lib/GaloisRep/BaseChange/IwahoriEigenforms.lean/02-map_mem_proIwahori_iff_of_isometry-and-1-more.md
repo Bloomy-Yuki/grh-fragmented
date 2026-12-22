@@ -40,11 +40,11 @@ content_hash: 6b98793e95cd
 - [`map_mem_proIwahori_iff_of_isEquiv`](../../../LocalGL/Iwahori/ParahoricStructure.lean/33-map_mem_proIwahori_iff_of_isEquiv.md#frag-658b7b9a) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 
 **Used by:**
-- [`mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm`](09-mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm.md#frag-25447036)
-- [`isLocalMatching_proIwahori`](21-isLocalMatching_proIwahori.md#frag-482253d0)
 - [`exists_coboundary_proIwahori`](03-exists_coboundary_proIwahori.md#frag-a3230380)
-- [`isMatchingPairAbove_proIwahori`](20-isMatchingPairAbove_proIwahori.md#frag-bda5e7ef)
+- [`mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm`](09-mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm.md#frag-25447036)
 - [`inv_mul_mem_proIwahori_of_twisted_conj`](10-inv_mul_mem_proIwahori_of_twisted_conj.md#frag-cd8c316c)
+- [`isMatchingPairAbove_proIwahori`](20-isMatchingPairAbove_proIwahori.md#frag-bda5e7ef)
+- [`isLocalMatching_proIwahori`](21-isLocalMatching_proIwahori.md#frag-482253d0)
 - [`eq_of_prod_ringHom_pow_apply_eq`](06-eq_of_prod_ringHom_pow_apply_eq.md#frag-1a98cff0)
 <!-- /frag:links -->
 

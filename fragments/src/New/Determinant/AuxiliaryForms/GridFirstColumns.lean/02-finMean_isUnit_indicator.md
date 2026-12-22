@@ -46,7 +46,7 @@ content_hash: 0b84f42aebbc
 ## 1 · `finMean_isUnit_indicator` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e1dcb9062c8b noted=e1dcb9062c8b -->

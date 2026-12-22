@@ -44,15 +44,15 @@ content_hash: ae9ffd864f47
 - [`vacuumCoeff_cosetRep_mk`](21-rallisSeries_const-and-2-more.md#frag-fd2e7ac5)
 
 **Used by:**
-- [`vacuumSum_empty`](23-vacuumSum_empty.md#frag-8361c7a4)
 - [`vacuumSum_pair`](../../RallisInner/SharpData.lean/33-vacuumSum_pair.md#frag-cc9718e3) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`vacuumSum_empty`](23-vacuumSum_empty.md#frag-8361c7a4)
 <!-- /frag:links -->
 
 <a id="frag-a5d7cfa8"></a>
 ## 1 · `vacuumSum_eq_tsum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=58fe2320f2f0 noted=58fe2320f2f0 -->

@@ -43,16 +43,16 @@ content_hash: 20690a056938
 - [`Witt.p_dvd_iff`](33-Witt.p_dvd_iff-and-1-more.md#frag-67fffd72)
 
 **Used by:**
-- [`associated_smul_tau`](63-Ainf.prime_xi-and-1-more.md#frag-06032463)
 - [`tau_dvd_of_forall_crysForms`](../../Kisin/FrameTheorem.lean/23-tau_dvd_of_forall_crysForms.md#frag-3414b93d) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`tau_mul_z_dvd_smul_sub`](../../RadiusLemma.lean/08-tau_mul_z_dvd_smul_sub.md#frag-46ea0f34) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`tau_pow_dvd_of_frobEnd_tau_pow_dvd`](../../Kisin/PeriodMatrixBasis.lean/05-tau_pow_dvd_of_frobEnd_tau_pow_dvd.md#frag-9e083542) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`associated_smul_tau`](63-Ainf.prime_xi-and-1-more.md#frag-06032463)
+- [`tau_mul_z_dvd_smul_sub`](../../RadiusLemma.lean/08-tau_mul_z_dvd_smul_sub.md#frag-46ea0f34) · `src/Lib/PadicHodge/RadiusLemma.lean`
+- [`zTauUnit`](../../Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-9c13fba2) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`dvd_of_forall_exists_sub_mem_span_pow`](61-dvd_of_forall_exists_sub_mem_span_pow.md#frag-379f026d)
 - [`Ainf.isAdicComplete_span_pair`](65-Ainf.isAdicComplete_span_pair.md#frag-43a5810b)
 - [`instance : IsAdicComplete (span {↑p, xi}) Ainf`](67-instance-IsAdicComplete-span-p-xi-Ainf.md#frag-456b7cc7)
-- [`dvd_of_algebraMap_BPlus_dvd`](../CrystallineRings.lean/31-dvd_of_algebraMap_BPlus_dvd.md#frag-7a3fe29e) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`zTauUnit`](../../Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-9c13fba2) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`Amax.p_mem_nonZeroDivisors`](../CrystallineRings.lean/09-Amax.p_mem_nonZeroDivisors.md#frag-d2be1459) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`dvd_of_algebraMap_BPlus_dvd`](../CrystallineRings.lean/31-dvd_of_algebraMap_BPlus_dvd.md#frag-7a3fe29e) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 <!-- /frag:links -->
 
 <a id="frag-7f0e620d"></a>

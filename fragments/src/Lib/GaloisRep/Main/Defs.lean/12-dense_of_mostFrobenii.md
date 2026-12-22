@@ -45,11 +45,11 @@ content_hash: f070a495e16d
 - [`New.chebotarev`](../../../ClassField/Global/Chebotarev.lean/02-New.chebotarev.md#frag-4ac437f3) · `src/Lib/ClassField/Global/Chebotarev.lean`
 
 **Used by:**
+- [`New.GaloisRep.avatar_baseChange`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/02-New.GaloisRep.avatar_baseChange.md#frag-ec1b66af) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 - [`card_eq_and_charpoly_eq`](../../KillingPolynomials.lean/16-card_eq_and_charpoly_eq.md#frag-5e334399) · `src/Lib/GaloisRep/KillingPolynomials.lean`
 - [`New.GaloisRep.sphericalCompat_std`](../AllRanks.lean/12-New.GaloisRep.sphericalCompat_std.md#frag-bb84a44b) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`avatar_conjGal_mul_avatar`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/11-avatar_conjGal_mul_avatar.md#frag-e337c09f) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`New.GaloisRep.avatar_baseChange`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/02-New.GaloisRep.avatar_baseChange.md#frag-ec1b66af) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 - [`instance {g : Gal(Ω/E)} : NeBot (mostFrobeniiAt E g)`](13-instance-g-Gal-E-NeBot-mostFrobeniiAt-E-g.md#frag-f5959803)
+- [`avatar_conjGal_mul_avatar`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/11-avatar_conjGal_mul_avatar.md#frag-e337c09f) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 <!-- /frag:links -->
 
 <a id="frag-3377c269"></a>

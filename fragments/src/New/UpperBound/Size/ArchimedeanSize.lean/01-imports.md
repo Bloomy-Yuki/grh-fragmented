@@ -35,16 +35,19 @@ content_hash: 1ab3333dacc1
 <!-- frag:links -->
 **Source:** [`src/New/UpperBound/Size/ArchimedeanSize.lean` L2–65](../../../../../../src/New/UpperBound/Size/ArchimedeanSize.lean#L2-L65) · **File overview:** [ArchimedeanSize.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Reduction/PrimeSums.lean`](../../../Reduction/PrimeSums.lean/README.md)
+- [`src/New/Spanning/Unfolding/FillingAdmissible.lean`](../../../Spanning/Unfolding/FillingAdmissible.lean/README.md)
+- [`src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`](../../Divisibility/ChainDatumExpansion.lean/README.md)
+- [`src/New/UpperBound/Objects/RowChain.lean`](../../Objects/RowChain.lean/README.md)
+- [`src/New/UpperBound/Size/Estimates.lean`](../Estimates.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-c629316c"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c4a0c2fc9adf noted=c4a0c2fc9adf -->
@@ -59,10 +62,7 @@ import New.UpperBound.Size.Estimates
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-fbd346e9"></a>

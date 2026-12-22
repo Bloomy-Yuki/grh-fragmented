@@ -45,10 +45,10 @@ content_hash: 29bd7213a688
 - [`placeGraph`](16-placeGraph.md#frag-718cb161)
 
 **Used by:**
-- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killingPlaces`](../Theorem.lean/14-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killin.md#frag-572099a9) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-69d0c1ad) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`New.Variety.ResiduePlace.extendedIdeal_le_ker_residueValue_comp`](../Theorem.lean/05-New.Variety.ResiduePlace.extendedIdeal_le_ker_residueValue_c.md#frag-975d39a6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`isProperOver_placeSpace`](28-isProperOver_placeSpace.md#frag-fafcde14)
+- [`New.Variety.ResiduePlace.extendedIdeal_le_ker_residueValue_comp`](../Theorem.lean/05-New.Variety.ResiduePlace.extendedIdeal_le_ker_residueValue_c.md#frag-975d39a6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-69d0c1ad) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killingPlaces`](../Theorem.lean/14-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killin.md#frag-572099a9) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-8576050a"></a>

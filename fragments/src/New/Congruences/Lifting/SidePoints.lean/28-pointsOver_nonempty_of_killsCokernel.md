@@ -53,14 +53,14 @@ content_hash: c1ce3979b6af
 - [`val_frobE`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/03-val_frobE-and-1-more.md#frag-6eb1f0d7) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 
 **Used by:**
-- [`SidePairing.isSafeMoveFst_of_killsCokernel`](../SafeMoves.lean/16-SidePairing.isSafeMoveFst_of_killsCokernel.md#frag-20050ada) · `src/New/Congruences/Lifting/SafeMoves.lean`
-- [`SidePairing.isSafeMoveSnd_of_killsCokernel`](../SafeMoves.lean/17-SidePairing.isSafeMoveSnd_of_killsCokernel.md#frag-29661348) · `src/New/Congruences/Lifting/SafeMoves.lean`
-- [`pointsOver_raisedOrdersAtZero_nonempty`](../FewLowJumps.lean/12-pointsOver_raisedOrdersAtZero_nonempty.md#frag-4482f36a) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`pointsOver_nonempty_of_jumps_nonpos`](../DeepPoints.lean/10-pointsOver_nonempty_of_jumps_nonpos.md#frag-500f5c27) · `src/New/Congruences/Lifting/DeepPoints.lean`
-- [`pointsOver_nonempty_of_fitsWindows`](../DeepPoints.lean/09-pointsOver_nonempty_of_fitsWindows.md#frag-7991ed37) · `src/New/Congruences/Lifting/DeepPoints.lean`
 - [`pointsOver_cutOrders_nonempty`](../CutExponentBounds.lean/16-pointsOver_cutOrders_nonempty.md#frag-b6a162ea) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
 - [`pointsOver_nonempty_of_gap`](../DeepPoints.lean/06-pointsOver_nonempty_of_gap.md#frag-f429314d) · `src/New/Congruences/Lifting/DeepPoints.lean`
+- [`pointsOver_nonempty_of_fitsWindows`](../DeepPoints.lean/09-pointsOver_nonempty_of_fitsWindows.md#frag-7991ed37) · `src/New/Congruences/Lifting/DeepPoints.lean`
+- [`pointsOver_nonempty_of_jumps_nonpos`](../DeepPoints.lean/10-pointsOver_nonempty_of_jumps_nonpos.md#frag-500f5c27) · `src/New/Congruences/Lifting/DeepPoints.lean`
+- [`pointsOver_raisedOrdersAtZero_nonempty`](../FewLowJumps.lean/12-pointsOver_raisedOrdersAtZero_nonempty.md#frag-4482f36a) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`PairingSide.exists_wittMap_sub_smul_constantAt_mem_of_long_gap`](../LongGap.lean/15-PairingSide.exists_wittMap_sub_smul_constantAt_mem_of_long_g.md#frag-fb26e0ae) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`SidePairing.isSafeMoveFst_of_killsCokernel`](../SafeMoves.lean/16-SidePairing.isSafeMoveFst_of_killsCokernel.md#frag-20050ada) · `src/New/Congruences/Lifting/SafeMoves.lean`
+- [`SidePairing.isSafeMoveSnd_of_killsCokernel`](../SafeMoves.lean/17-SidePairing.isSafeMoveSnd_of_killsCokernel.md#frag-29661348) · `src/New/Congruences/Lifting/SafeMoves.lean`
 <!-- /frag:links -->
 
 <a id="frag-5a9d3b71"></a>

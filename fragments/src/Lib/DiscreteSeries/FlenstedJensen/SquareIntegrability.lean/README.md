@@ -55,7 +55,7 @@
 | 43 | [`integral_formalDegree_mul_two_div_norm_pow_le`](43-integral_formalDegree_mul_two_div_norm_pow_le.md) | theorem | 983–1016 | — | — | ⬜ | *not described yet* |
 | 44 | [`integral_tail_le`](44-integral_tail_le.md) | theorem | 1019–1032 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PsiKTypes.lean](../PsiKTypes.lean/README.md) · [HighestVectorsAndFiltration.lean](../../Rigidity/HighestVectorsAndFiltration.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`](../PsiKTypes.lean/README.md) · [`src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`](../../Rigidity/HighestVectorsAndFiltration.lean/README.md)
 
-**Used by files:** [ModelFunction.lean](../../Holomorphic/ModelFunction.lean/README.md) · [KernelFixes.lean](../../Rigidity/KernelFixes.lean/README.md) · [GaussianShape.lean](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/README.md) · [Localization.lean](../../../../New/Appendix/DiscreteSeries/Localization.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`](../../Holomorphic/ModelFunction.lean/README.md) · [`src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`](../../Rigidity/KernelFixes.lean/README.md) · [`src/New/Appendix/DiscreteSeries/GaussianShape.lean`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/README.md) · [`src/New/Appendix/DiscreteSeries/Localization.lean`](../../../../New/Appendix/DiscreteSeries/Localization.lean/README.md)
 <!-- /frag:index -->

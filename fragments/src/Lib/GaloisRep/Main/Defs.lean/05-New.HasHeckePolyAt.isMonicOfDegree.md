@@ -51,7 +51,7 @@ content_hash: 68c5131a12fc
 ## 1 · `New.HasHeckePolyAt.isMonicOfDegree` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=74cda83988bf noted=74cda83988bf -->

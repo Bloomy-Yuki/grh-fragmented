@@ -39,24 +39,24 @@ content_hash: 222fd5f7cb94
 - [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
-- [`New.Selmer.normLength_dualDefect_le_of_isSummandClass`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/19-New.Selmer.normLength_dualDefect_le_of_isSummandClass.md#frag-2f30c520) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`New.Selmer.notMem_bPlaces_of_coefficientEmbedding_eq_pow`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/08-New.Selmer.notMem_bPlaces_of_coefficientEmbedding_eq_pow.md#frag-3020083e) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`New.Selmer.summand_defect_le_at_place`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/20-New.Selmer.summand_defect_le_at_place.md#frag-360fb7a1) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`IsCompletionGroup.complexEmbeddingOf_eq_iff`](../../../../New/Congruences/LocalLoss/Basic.lean/21-tateTwist_smul-and-1-more.md#frag-5d2be111) · `src/New/Congruences/LocalLoss/Basic.lean`
-- [`New.Selmer.mem_range_of_modEq_one`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/10-New.Selmer.mem_range_of_modEq_one.md#frag-67b97dd1) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/06-New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq.md#frag-699f7ded) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 - [`GaloisRep.InducesPlace`](10-GaloisRep.InducesPlace.md#frag-a29a8472)
+- [`IsCompletionGroup.complexEmbeddingOf_eq_iff`](../../../../New/Congruences/LocalLoss/Basic.lean/21-tateTwist_smul-and-1-more.md#frag-5d2be111) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`IsCompletionGroup.index_eq_card_range`](../../../../New/Congruences/LocalLoss/Basic.lean/22-IsCompletionGroup.index_eq_card_range.md#frag-af61f37e) · `src/New/Congruences/LocalLoss/Basic.lean`
-- [`New.Selmer.eventually_exists_lettersReadThick`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/09-New.Selmer.eventually_exists_lettersReadThick.md#frag-b6f4e7d7) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`New.Selmer.normLength_dualDefect_le_defectBound_of_isTameType`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/18-New.Selmer.normLength_dualDefect_le_defectBound_of_isTameTyp.md#frag-cad0fe99) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 - [`finrank_crysCocycles_eq_add_neg_jumps`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/03-finrank_crysCocycles_eq_add_neg_jumps.md#frag-f1d72243) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/06-New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq.md#frag-699f7ded) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
+- [`New.Selmer.notMem_bPlaces_of_coefficientEmbedding_eq_pow`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/08-New.Selmer.notMem_bPlaces_of_coefficientEmbedding_eq_pow.md#frag-3020083e) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
+- [`New.Selmer.eventually_exists_lettersReadThick`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/09-New.Selmer.eventually_exists_lettersReadThick.md#frag-b6f4e7d7) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
+- [`New.Selmer.mem_range_of_modEq_one`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/10-New.Selmer.mem_range_of_modEq_one.md#frag-67b97dd1) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
+- [`New.Selmer.normLength_dualDefect_le_defectBound_of_isTameType`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/18-New.Selmer.normLength_dualDefect_le_defectBound_of_isTameTyp.md#frag-cad0fe99) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
+- [`New.Selmer.normLength_dualDefect_le_of_isSummandClass`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/19-New.Selmer.normLength_dualDefect_le_of_isSummandClass.md#frag-2f30c520) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
+- [`New.Selmer.summand_defect_le_at_place`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/20-New.Selmer.summand_defect_le_at_place.md#frag-360fb7a1) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 <!-- /frag:links -->
 
 <a id="frag-70ad898e"></a>
 ## 1 · `Selmer.IsCompletionGroup` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=80fb955038e7 noted=80fb955038e7 -->

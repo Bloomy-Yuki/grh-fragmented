@@ -43,8 +43,8 @@ content_hash: 26d26378271d
 - [`abelianization_ext`](24-abelianization_ext.md#frag-9078de42)
 
 **Used by:**
-- [`continuous_artinMap`](../../../ClassField/Global/ArtinMap.lean/11-continuous_artinMap.md#frag-1f13992a) · `src/Lib/ClassField/Global/ArtinMap.lean`
 - [`QZChar.eventually_artinAt_eq_one`](../../../ClassField/Global/ArtinMap.lean/09-QZChar.eventually_artinAt_eq_one.md#frag-280dbd1c) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`continuous_artinMap`](../../../ClassField/Global/ArtinMap.lean/11-continuous_artinMap.md#frag-1f13992a) · `src/Lib/ClassField/Global/ArtinMap.lean`
 - [`New.chebotarev`](../../../ClassField/Global/Chebotarev.lean/02-New.chebotarev.md#frag-39929866) · `src/Lib/ClassField/Global/Chebotarev.lean`
 - [`isStep_stepField`](../../../ClassField/Grunwald.lean/15-isStep_stepField.md#frag-42c9851a) · `src/Lib/ClassField/Grunwald.lean`
 - [`continuous_hom_locField_units`](../../../ClassField/Local/ArtinMap.lean/10-continuous_hom_locField_units.md#frag-735d5fc5) · `src/Lib/ClassField/Local/ArtinMap.lean`

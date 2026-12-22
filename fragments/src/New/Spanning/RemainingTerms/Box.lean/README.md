@@ -28,7 +28,7 @@
 | 16 | [`mem_frameBox_of_mem_boxedPoints`](16-mem_frameBox_of_mem_boxedPoints.md) | lemma | 338–356 | — | — | ⬜ | *not described yet* |
 | 17 | [`measurableSet_boxedPoints`](17-measurableSet_boxedPoints.md) | lemma | 359–367 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SemilocalProducts.lean](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/README.md) · [Setup.lean](../../Unfolding/Setup.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Adeles/SemilocalProducts.lean`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/README.md) · [`src/New/Spanning/Unfolding/Setup.lean`](../../Unfolding/Setup.lean/README.md)
 
-**Used by files:** [GlobalSieve.lean](../../MainTerm/GlobalSieve.lean/README.md) · [Terms.lean](../../Unfolding/Terms.lean/README.md) · [ClassCount.lean](../../../UpperBound/Size/ClassCount.lean/README.md)
+**Used by files:** [`src/New/Spanning/MainTerm/GlobalSieve.lean`](../../MainTerm/GlobalSieve.lean/README.md) · [`src/New/Spanning/Unfolding/Terms.lean`](../../Unfolding/Terms.lean/README.md) · [`src/New/UpperBound/Size/ClassCount.lean`](../../../UpperBound/Size/ClassCount.lean/README.md)
 <!-- /frag:index -->

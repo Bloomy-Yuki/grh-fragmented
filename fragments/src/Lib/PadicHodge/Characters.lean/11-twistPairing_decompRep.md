@@ -49,7 +49,7 @@ content_hash: ea4cf2611c4d
 ## 1 · `twistPairing_decompRep` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5d94a714b862 noted=5d94a714b862 -->

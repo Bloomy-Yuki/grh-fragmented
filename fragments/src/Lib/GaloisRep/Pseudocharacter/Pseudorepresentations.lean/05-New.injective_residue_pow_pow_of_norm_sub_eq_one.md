@@ -49,7 +49,7 @@ content_hash: 92539371497b
 ## 1 · `New.injective_residue_pow_pow_of_norm_sub_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=26c91b86af3d noted=26c91b86af3d -->

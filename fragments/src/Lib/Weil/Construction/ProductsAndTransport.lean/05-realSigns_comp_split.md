@@ -41,21 +41,21 @@ content_hash: 782946b759c9
 - [`realSigns`](../AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
+- [`boxProd_integrated`](08-boxProd_integrated.md#frag-6826db5c)
+- [`realVec_realCoordSum`](../../MixedModel/RealTheta.lean/11-realVec_realCoordSum.md#frag-7fe80271) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`IsAdapted.omega_projReal_of_isMixedLaw`](../../MixedModel/RealTheta.lean/17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-bb37be17) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`thetaOnRealData_boxProd_eq_mul`](../../../../New/Determinant/Exchange/LargeTriple.lean/10-thetaOnRealData_boxProd_eq_mul.md#frag-95944ad3) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/15-exchangeSection.md#frag-76123cd3) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`exists_isSchwartzVector_exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/17-exists_isSchwartzVector_exchangeSection.md#frag-53ce74ec) · `src/New/Determinant/Exchange/RealVectors.lean`
 - [`realPairWeil_exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/21-realPairWeil_exchangeSection.md#frag-29dc693e) · `src/New/Determinant/Exchange/RealVectors.lean`
 - [`integral_thetaOnRealData_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/13-integral_thetaOnRealData_eq_zero.md#frag-4d22b69d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_isSchwartzVector_exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/17-exists_isSchwartzVector_exchangeSection.md#frag-53ce74ec) · `src/New/Determinant/Exchange/RealVectors.lean`
-- [`boxProd_integrated`](08-boxProd_integrated.md#frag-6826db5c)
-- [`exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/15-exchangeSection.md#frag-76123cd3) · `src/New/Determinant/Exchange/RealVectors.lean`
-- [`realVec_realCoordSum`](../../MixedModel/RealTheta.lean/11-realVec_realCoordSum.md#frag-7fe80271) · `src/Lib/Weil/MixedModel/RealTheta.lean`
-- [`thetaOnRealData_boxProd_eq_mul`](../../../../New/Determinant/Exchange/LargeTriple.lean/10-thetaOnRealData_boxProd_eq_mul.md#frag-95944ad3) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`IsAdapted.omega_projReal_of_isMixedLaw`](../../MixedModel/RealTheta.lean/17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-bb37be17) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 <!-- /frag:links -->
 
 <a id="frag-ea56b89b"></a>
 ## 1 · `realSigns_comp_split` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=654437bfdca0 noted=654437bfdca0 -->

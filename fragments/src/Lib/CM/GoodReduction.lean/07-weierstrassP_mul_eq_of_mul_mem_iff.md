@@ -45,7 +45,7 @@ content_hash: 54387dff3efe
 ## 1 · `weierstrassP_mul_eq_of_mul_mem_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=150c495629db noted=150c495629db -->

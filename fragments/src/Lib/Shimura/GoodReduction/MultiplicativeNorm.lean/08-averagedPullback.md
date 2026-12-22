@@ -40,17 +40,17 @@ content_hash: 621f93f64449
 - [`MulKernel`, `normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 
 **Used by:**
-- [`averagedPullback_normShift_of_mem_dualLattice`](11-averagedPullback_normShift_of_mem_dualLattice.md#frag-0dc43002)
 - [`averagedPullback_apply`](09-averagedPullback_apply.md#frag-1ebfbad1)
-- [`exists_averagedPullback_eq_smul`](12-exists_averagedPullback_eq_smul.md#frag-91e6d705)
 - [`averagedPullback_mem_thetaSpace`](10-averagedPullback_mem_thetaSpace.md#frag-9b272e98)
+- [`averagedPullback_normShift_of_mem_dualLattice`](11-averagedPullback_normShift_of_mem_dualLattice.md#frag-0dc43002)
+- [`exists_averagedPullback_eq_smul`](12-exists_averagedPullback_eq_smul.md#frag-91e6d705)
 <!-- /frag:links -->
 
 <a id="frag-192414c6"></a>
 ## 1 · `averagedPullback` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d4748f89ce5e noted=d4748f89ce5e -->

@@ -42,11 +42,11 @@ content_hash: 295ab7c53bdb
 - [`heckeFun_eq_sum_toFinset`](14-heckeFun_eq_sum_toFinset-and-2-more.md#frag-36c3258d)
 
 **Used by:**
-- [`heckeGL_eq_sum`](../../../Weil/Unramified/HeckeGL.lean/31-heckeGL_eq_sum.md#frag-290281da) · `src/Lib/Weil/Unramified/HeckeGL.lean`
-- [`heckeSplit_star`](../../../Weil/Unramified/SplitHecke.lean/09-heckeSplit_star.md#frag-2ad41c4f) · `src/Lib/Weil/Unramified/SplitHecke.lean`
-- [`partialHecke_dual`](../../../LocalGL/Iwahori/HeckeDegrees.lean/27-partialHecke_dual.md#frag-94ec95ca) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`heckeSplit_comp_baseChangeGf`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/03-heckeSplit_comp_baseChangeGf.md#frag-b6c9607e) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`hasHeckePolyAt_iff_localFormRep`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/08-hasHeckePolyAt_iff_localFormRep.md#frag-eeaae258) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`partialHecke_dual`](../../../LocalGL/Iwahori/HeckeDegrees.lean/27-partialHecke_dual.md#frag-94ec95ca) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`heckeGL_eq_sum`](../../../Weil/Unramified/HeckeGL.lean/31-heckeGL_eq_sum.md#frag-290281da) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`heckeSplit_star`](../../../Weil/Unramified/SplitHecke.lean/09-heckeSplit_star.md#frag-2ad41c4f) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 <!-- /frag:links -->
 
 <a id="frag-92f0053c"></a>

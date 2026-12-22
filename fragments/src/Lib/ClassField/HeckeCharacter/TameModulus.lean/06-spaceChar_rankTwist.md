@@ -44,12 +44,12 @@ content_hash: be628a875541
 
 **Used by:**
 - [`theta_lineTerm_levi`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/10-theta_lineTerm_levi.md#frag-179e8518) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`pairWeil_inv_localDatum`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/06-pairWeil_inv_localDatum.md#frag-4f432216) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
-- [`eventually_trace_frob_eq_of_hasLiftHeckePolynomial`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/12-eventually_trace_frob_eq_of_hasLiftHeckePolynomial.md#frag-89f184a7) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`exists_realTargetZeroTerm_realPairWeil`](../../../Weil/MixedModel/TargetZeroTerm.lean/13-exists_realTargetZeroTerm_realPairWeil.md#frag-bd85bcd9) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
-- [`spaceChar_mul_spaceChar_eq_iff`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/25-spaceChar_mul_spaceChar_eq_iff.md#frag-c31c3580) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_stdClassSum_eq_mul_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/23-exists_stdClassSum_eq_mul_integral_modKernel.md#frag-c44eaca9) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`eventually_trace_frob_eq_of_hasLiftHeckePolynomial`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/12-eventually_trace_frob_eq_of_hasLiftHeckePolynomial.md#frag-89f184a7) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`pairWeil_inv_localDatum`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/06-pairWeil_inv_localDatum.md#frag-4f432216) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 - [`thetaLarge_translate_mul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/07-thetaLarge_translate_mul.md#frag-db9b83b8) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
+- [`exists_stdClassSum_eq_mul_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/23-exists_stdClassSum_eq_mul_integral_modKernel.md#frag-c44eaca9) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`spaceChar_mul_spaceChar_eq_iff`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/25-spaceChar_mul_spaceChar_eq_iff.md#frag-c31c3580) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`spaceChar_rankTwist`](../../../../New/UpperBound/Objects/CharactersAtLevel.lean/03-spaceChar_rankTwist.md#frag-f66c03fd) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
 <!-- /frag:links -->
 
@@ -57,7 +57,7 @@ content_hash: be628a875541
 ## 1 · `spaceChar_rankTwist` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=20b5898c310d noted=20b5898c310d -->

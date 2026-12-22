@@ -43,15 +43,15 @@ content_hash: e5546b7dfb8f
 
 **Used by:**
 - [`lintegral_formalDegree_mul_decay_le`](03-lintegral_formalDegree_mul_decay_le.md#frag-9c08419e)
-- [`exists_isDecayMajorant_besselAverage`](16-exists_isDecayMajorant_besselAverage.md#frag-ab53a581)
 - [`scaledBesselLength_pow_mul_enorm_besselAverage_le`](07-scaledBesselLength_pow_mul_enorm_besselAverage_le.md#frag-f28ee18a)
+- [`exists_isDecayMajorant_besselAverage`](16-exists_isDecayMajorant_besselAverage.md#frag-ab53a581)
 <!-- /frag:links -->
 
 <a id="frag-394d38e6"></a>
 ## 1 · `norm_frameEquiv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5fa2d0c35987 noted=5fa2d0c35987 -->

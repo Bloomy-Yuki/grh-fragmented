@@ -43,22 +43,22 @@ content_hash: 8ad9accfbd33
 - [`lastGrading`](55-lastGrading.md#frag-14175a38)
 
 **Used by:**
-- [`exists_unfoldStage_eq_algFormCoeff_of_sourceFn`](../UnfoldingStages.lean/24-exists_unfoldStage_eq_algFormCoeff_of_sourceFn.md#frag-1b60d530) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`isAdmissibleEval_doubleLiftEvalY`](../GoodDatum.lean/08-isAdmissibleEval_doubleLiftEvalY.md#frag-39d388d7) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 - [`evaluatedDatum`](58-evaluatedDatum.md#frag-4a7f453a)
-- [`exists_unfoldStage_eq_algFormCoeff`](../UnfoldingStages.lean/26-exists_unfoldStage_eq_algFormCoeff.md#frag-8072d705) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`map_evaluatedDatum_of_conj_mem`](../UnfoldingStages.lean/30-map_evaluatedDatum_of_conj_mem.md#frag-9ab0f64d) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`isAdmissibleEval_doubleLiftEvalY`](../GoodDatum.lean/08-isAdmissibleEval_doubleLiftEvalY.md#frag-39d388d7) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 - [`exists_isAdmissibleCombination_evaluatedDatum`](../GoodDatum.lean/18-exists_isAdmissibleCombination_evaluatedDatum.md#frag-a03e1b1a) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`exists_zeroTerm_eq_integrated`](../UnfoldingStages.lean/23-exists_zeroTerm_eq_integrated.md#frag-b4503ec7) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`isInvariant_seesawDatum`](../SeesawIdentity.lean/20-isInvariant_seesawDatum.md#frag-be19b1b9) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`exists_zeroTerm_eq_integrated`](../UnfoldingStages.lean/23-exists_zeroTerm_eq_integrated.md#frag-b4503ec7) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`exists_unfoldStage_eq_algFormCoeff_of_sourceFn`](../UnfoldingStages.lean/24-exists_unfoldStage_eq_algFormCoeff_of_sourceFn.md#frag-1b60d530) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`exists_unfoldStage_eq_algFormCoeff`](../UnfoldingStages.lean/26-exists_unfoldStage_eq_algFormCoeff.md#frag-8072d705) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`doubleLiftEvalY_inclXFin`](../UnfoldingStages.lean/28-doubleLiftEvalY_inclXFin.md#frag-db98bf8a) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`map_evaluatedDatum_of_conj_mem`](../UnfoldingStages.lean/30-map_evaluatedDatum_of_conj_mem.md#frag-9ab0f64d) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-a51e6227"></a>
 ## 1 · `doubleLiftEvalY` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=69361d6c2ce5 noted=69361d6c2ce5 -->

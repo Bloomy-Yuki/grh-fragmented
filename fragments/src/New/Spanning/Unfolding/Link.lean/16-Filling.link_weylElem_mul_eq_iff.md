@@ -45,8 +45,8 @@ content_hash: 55b5ebe73c4e
 - [`coe_weylElem_mul`](../../../../Lib/DiscreteSeries/Bruhat/BigCell.lean/02-coe_weylElem_mul.md#frag-54a59eb3) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 
 **Used by:**
-- [`exists_amplitudeSum_eq_sum_cosetAmplitude`](../../MainTerm/GlobalToLocal.lean/16-exists_amplitudeSum_eq_sum_cosetAmplitude.md#frag-f17ceeb3) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`mem_termsOfLink_bigCell`](../../MainTerm/GlobalToLocal.lean/15-mem_termsOfLink_bigCell.md#frag-f35ee860) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`exists_amplitudeSum_eq_sum_cosetAmplitude`](../../MainTerm/GlobalToLocal.lean/16-exists_amplitudeSum_eq_sum_cosetAmplitude.md#frag-f17ceeb3) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 <!-- /frag:links -->
 
 <a id="frag-e5c4d9bb"></a>

@@ -46,27 +46,27 @@ content_hash: 72d542f5bb58
 - [`mu`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`compatibleRootsAreLines_padicTest`](24-compatibleRootsAreLines_padicTest.md#frag-3d49b62d)
-- [`koszulExact_lineEnvelope`](20-koszulExact_lineEnvelope.md#frag-6519221e)
-- [`hasCrysComparison_of_etale`](14-hasCrysComparison_of_etale.md#frag-756597e3)
-- [`compatibleRootsAreLines_crysTest`](21-compatibleRootsAreLines_crysTest.md#frag-7a83fcef)
 - [`HasCrysComparison`](10-HasCrysComparison.md#frag-e438270e)
-- [`frobPowHom`](../../CrystallineFrobenius.lean/13-frobPowHom.md#frag-0ff74cc5) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`map_J_tensorAction_eq_pull`](../../CrystallineFrobenius.lean/16-map_J_tensorAction_eq_pull.md#frag-1557dd4b) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`periodCoeff`](../../CrystallineFrobenius.lean/12-teichReduction-and-2-more.md#frag-36da600e) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`bijective_pointMap_lineEnvelope_point`](19-bijective_pointMap_lineEnvelope_point.md#frag-402cbdbf)
+- [`hasCrysComparison_of_etale`](14-hasCrysComparison_of_etale.md#frag-756597e3)
+- [`koszulExact_lineEnvelope`](20-koszulExact_lineEnvelope.md#frag-6519221e)
+- [`compatibleRootsAreLines_crysTest`](21-compatibleRootsAreLines_crysTest.md#frag-e023efc6)
+- [`compatibleRootsAreLines_padicTest`](24-compatibleRootsAreLines_padicTest.md#frag-3d49b62d)
+- [`integersToPdQuotient`](03-integersToPdQuotient.md#frag-8886e53e)
+- [`integersToPdQuotient_untilt`](04-integersToPdQuotient_untilt.md#frag-8b4516bb)
 - [`exists_crysPeriodAlgebra`](05-exists_crysPeriodAlgebra.md#frag-447f7ae0)
 - [`crysThickening`](06-crysThickening.md#frag-4d52c2d1)
-- [`bijective_frobPowHom_zero_app`](../../CrystallineFrobenius.lean/14-bijective_frobPowHom_zero_app.md#frag-6795de93) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd`](15-CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd.md#frag-7382acb4)
 - [`lineEnvelope.point`](18-lineEnvelope.point.md#frag-7f146d80)
-- [`integersToPdQuotient`](03-integersToPdQuotient.md#frag-8886e53e)
-- [`toRingHom_algebraMap_witt_eq`](../../CrystallineFrobenius.lean/15-toRingHom_algebraMap_witt_eq.md#frag-88ad5b2e) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`integersToPdQuotient_untilt`](04-integersToPdQuotient_untilt.md#frag-8b4516bb)
-- [`crysComparison`](30-crysComparison.md#frag-bd159d8b)
-- [`sum_linearFrob_apply_eq_zero`](../../CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-cb2e49da) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`bijective_pointMap_lineEnvelope_point`](19-bijective_pointMap_lineEnvelope_point.md#frag-402cbdbf)
 - [`hasCrysComparison_chart`](25-hasCrysComparison_chart.md#frag-ced34bf8)
+- [`crysComparison`](30-crysComparison.md#frag-bd159d8b)
 - [`exists_period_twist`](../../CrystallineFrobenius.lean/09-exists_period_twist.md#frag-dc17dd81) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`periodCoeff`](../../CrystallineFrobenius.lean/12-teichReduction-and-2-more.md#frag-36da600e) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`frobPowHom`](../../CrystallineFrobenius.lean/13-frobPowHom.md#frag-0ff74cc5) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`bijective_frobPowHom_zero_app`](../../CrystallineFrobenius.lean/14-bijective_frobPowHom_zero_app.md#frag-6795de93) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`toRingHom_algebraMap_witt_eq`](../../CrystallineFrobenius.lean/15-toRingHom_algebraMap_witt_eq.md#frag-88ad5b2e) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`map_J_tensorAction_eq_pull`](../../CrystallineFrobenius.lean/16-map_J_tensorAction_eq_pull.md#frag-1557dd4b) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`sum_linearFrob_apply_eq_zero`](../../CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-cb2e49da) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 <!-- /frag:links -->
 
 <a id="frag-37c55afb"></a>

@@ -43,13 +43,13 @@ content_hash: 61fbdda33aa2
 
 **Used by:**
 - [`FinPlace.exists_gal_comap_eq`](81-FinPlace.exists_gal_comap_eq.md#frag-7d2d815a)
+- [`mem_range_finAdeleIncl_iff`](91-mem_range_finAdeleIncl_iff.md#frag-f0ae6447)
 - [`map_heckeSplit_comap`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/06-map_heckeSplit_comap.md#frag-594b16b3) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`adeleMap_gal_pow`](../../../GaloisRep/Hilbert90/UnitaryGroups.lean/14-adeleMap_gal_pow.md#frag-c626c7ca) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
-- [`mem_range_finAdeleIncl_iff`](91-mem_range_finAdeleIncl_iff.md#frag-f0ae6447)
 - [`exists_map_finAdeleIncl_eq_of_star_eq`](../../../ClassField/Global/CMSplittingCharacters.lean/05-exists_map_finAdeleIncl_eq_of_star_eq.md#frag-1a06ded8) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`adeleMap_pow_finrank_eq_one`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/12-adeleMap_pow_finrank_eq_one.md#frag-34b0cff3) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`locMap_surjective_of_comap_ne`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/10-locMap_surjective_of_comap_ne.md#frag-2dd824a5) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`New.twisted_trace_identity`](../../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/24-New.twisted_trace_identity.md#frag-331c7574) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`adeleMap_pow_finrank_eq_one`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/12-adeleMap_pow_finrank_eq_one.md#frag-34b0cff3) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 <!-- /frag:links -->
 
 <a id="frag-fc4c3227"></a>

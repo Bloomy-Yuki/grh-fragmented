@@ -41,8 +41,8 @@ content_hash: 1874c16151f1
 - [`H`, `H.push`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`symbolClass_succ`](../../Hodge/GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`symbolClass_one`](../../Hodge/GrothendieckSymbol.lean/23-symbolClass_one.md#frag-dc6946d4) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`symbolClass_succ`](../../Hodge/GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 <!-- /frag:links -->
 
 <a id="frag-303d8d9c"></a>

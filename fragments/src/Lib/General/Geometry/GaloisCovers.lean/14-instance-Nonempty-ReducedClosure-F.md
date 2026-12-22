@@ -46,7 +46,7 @@ content_hash: a028e904face
 ## 1 · `instance : Nonempty (ReducedClosure F)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1d793bfa52c9 noted=1d793bfa52c9 -->

@@ -48,22 +48,22 @@ content_hash: 0b9561fb315a
 - [`lastEntrySphereIndex`](../FiberMeasures.lean/03-Place.normFiberMeasure-and-1-more.md#frag-cde87387) · `src/New/Spanning/Frames/FiberMeasures.lean`
 
 **Used by:**
-- [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](../../MainTerm/SiegelTopBound.lean/24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-34ad38cc) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`integral_lastEntryDensity`](23-integral_lastEntryDensity.md#frag-e2da9931)
 - [`continuous_lastEntryDensity`](24-continuous_lastEntryDensity.md#frag-50145beb)
-- [`IsFillingData.exists_intermediateGroup_sieveSystem`](../../MainTerm/FiniteSieveSystem.lean/10-IsFillingData.exists_intermediateGroup_sieveSystem.md#frag-ad6b4b09) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
-- [`IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le`](../../MainTerm/EnergyEstimate.lean/14-IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le.md#frag-b41c17c0) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
 - [`_root_.New.Floors.PlaceData.sum_lastEntryDensity_eq`](26-_root_.New.Floors.PlaceData.sum_lastEntryDensity_eq.md#frag-b8c43ce7)
-- [`IsFillingData.posSemidef_lastEntryDensity`](../../MainTerm/FiniteSieveSystem.lean/09-IsFillingData.posSemidef_lastEntryDensity.md#frag-c0153fb8) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
-- [`sum_lastEntryDensity_nonneg_and_eq_inv_mul_lintegral`](28-sum_lastEntryDensity_nonneg_and_eq_inv_mul_lintegral.md#frag-d375e4ba)
-- [`integral_lastEntryDensity`](23-integral_lastEntryDensity.md#frag-de5e708e)
 - [`sum_lastEntryDensity_nonneg`](27-sum_lastEntryDensity_nonneg.md#frag-fbcd6ab7)
+- [`sum_lastEntryDensity_nonneg_and_eq_inv_mul_lintegral`](28-sum_lastEntryDensity_nonneg_and_eq_inv_mul_lintegral.md#frag-d375e4ba)
+- [`IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le`](../../MainTerm/EnergyEstimate.lean/14-IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le.md#frag-d3f91528) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
+- [`IsFillingData.posSemidef_lastEntryDensity`](../../MainTerm/FiniteSieveSystem.lean/09-IsFillingData.posSemidef_lastEntryDensity.md#frag-c0153fb8) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
+- [`IsFillingData.exists_intermediateGroup_sieveSystem`](../../MainTerm/FiniteSieveSystem.lean/10-IsFillingData.exists_intermediateGroup_sieveSystem.md#frag-ad6b4b09) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
+- [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](../../MainTerm/SiegelTopBound.lean/24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-d200321f) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-bda2aba2"></a>
 ## 1 · `PlaceData.lastEntryDensity` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=981bef826732 noted=981bef826732 -->

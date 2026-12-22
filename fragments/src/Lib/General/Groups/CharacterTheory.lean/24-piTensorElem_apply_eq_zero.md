@@ -48,7 +48,7 @@ content_hash: d26236be5ed3
 ## 1 · `piTensorElem_apply_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a0e8c797a144 noted=a0e8c797a144 -->

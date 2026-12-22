@@ -40,20 +40,20 @@ content_hash: bedf91636306
 - [`measurePreserving_orbitMeasure`](12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-30e5a81b)
 
 **Used by:**
-- [`New.lintegral_mul_le_of_frameMatrix_le`](../../../../New/Spanning/Bessel/SobolevBound.lean/03-New.lintegral_mul_le_of_frameMatrix_le.md#frag-203b0918) · `src/New/Spanning/Bessel/SobolevBound.lean`
-- [`New.ofReal_mul_lintegral_quotMeasure_tsum`](../IwasawaUnfolding.lean/23-New.ofReal_mul_lintegral_quotMeasure_tsum.md#frag-84911ca6) · `src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean`
-- [`lintegral_levi_unfold`](../../../SiegelWeil/Tower/ConstantTerm.lean/22-lintegral_levi_unfold.md#frag-9b8347e9) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`New.lintegral_tsum_block`](../IwasawaUnfolding.lean/07-New.lintegral_tsum_block.md#frag-b2b55c61) · `src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean`
-- [`integrable_cutBessel`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/23-integrable_cutBessel.md#frag-bd341596) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`lintegral_unfold_besselGraphMeasure`](../../../../New/Spanning/Bessel/LargeFunction.lean/04-lintegral_unfold_besselGraphMeasure.md#frag-c41d627a) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`New.ofReal_mul_lintegral_quotMeasure_tsum`](../IwasawaUnfolding.lean/23-New.ofReal_mul_lintegral_quotMeasure_tsum.md#frag-84911ca6) · `src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean`
 - [`Space.lintegral_ne_top_of_le_encard_profileBases`](../../Reduction/FiniteVolume.lean/23-Space.lintegral_ne_top_of_le_encard_profileBases.md#frag-e6a76e45) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`lintegral_levi_unfold`](../../../SiegelWeil/Tower/ConstantTerm.lean/22-lintegral_levi_unfold.md#frag-9b8347e9) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`lintegral_unfold_besselGraphMeasure`](../../../../New/Spanning/Bessel/LargeFunction.lean/04-lintegral_unfold_besselGraphMeasure.md#frag-c41d627a) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`New.lintegral_mul_le_of_frameMatrix_le`](../../../../New/Spanning/Bessel/SobolevBound.lean/03-New.lintegral_mul_le_of_frameMatrix_le.md#frag-203b0918) · `src/New/Spanning/Bessel/SobolevBound.lean`
+- [`integrable_cutBessel`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/23-integrable_cutBessel.md#frag-bd341596) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 <!-- /frag:links -->
 
 <a id="frag-90e570f6"></a>
 ## 1 · `lintegral_orbitMeasure_lintegral` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bff5ff8dd978 noted=bff5ff8dd978 -->

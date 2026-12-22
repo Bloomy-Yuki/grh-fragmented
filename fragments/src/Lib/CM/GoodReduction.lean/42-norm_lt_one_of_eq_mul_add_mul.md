@@ -45,7 +45,7 @@ content_hash: 0e9744f8030f
 ## 1 · `norm_lt_one_of_eq_mul_add_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=46641ee35e16 noted=46641ee35e16 -->

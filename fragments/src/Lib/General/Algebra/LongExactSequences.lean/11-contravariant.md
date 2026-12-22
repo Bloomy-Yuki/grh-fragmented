@@ -42,28 +42,28 @@ content_hash: 2d9bb9b9ae54
 - [`H.map`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`isCohomEquiv_quotient_of_acyclic`](25-isCohomEquiv_quotient_of_acyclic.md#frag-0e870ede)
-- [`Comparison.pull_hom_contravariant`](22-Comparison.pull_hom_contravariant.md#frag-1259dd5a)
-- [`TestCohomology.mayer_vietoris_injective_of_sub_surjective`](../../../Cohomology/Etale/ProperFunctors.lean/05-TestCohomology.mayer_vietoris_injective_of_sub_surjective.md#frag-154af160) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`isCohomEquiv_iff_subsingleton`](24-isCohomEquiv_iff_subsingleton.md#frag-2b3e0708)
-- [`exists_isTensorClass`](../../../Cohomology/TorsionTheories.lean/06-exists_isTensorClass.md#frag-47e6210b) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`ContinuousUpTo.of_cech`](../../../Cohomology/Etale/FilteredLimits.lean/04-ContinuousUpTo.of_cech.md#frag-71b258cb) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`Comparison.devissage`](../../../Cohomology/Etale/BijectiveComparisons.lean/20-Comparison.devissage.md#frag-75fea74b) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`ContinuousUpTo.of_cech`](../../../Cohomology/Etale/FilteredLimits.lean/04-ContinuousUpTo.of_cech.md#frag-71b258cb) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`TestCohomology.mayer_vietoris_injective_of_sub_surjective`](../../../Cohomology/Etale/ProperFunctors.lean/05-TestCohomology.mayer_vietoris_injective_of_sub_surjective.md#frag-154af160) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`cohomology_eq_zero_of_locallyZero`](../../../Cohomology/Etale/RelativeChains.lean/10-cohomology_eq_zero_of_locallyZero.md#frag-76d59e3b) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
-- [`IsLine.of_acyclic`](../../../PadicComparison/ToricTower.lean/12-IsLine.of_acyclic.md#frag-77b9e596) · `src/Lib/PadicComparison/ToricTower.lean`
 - [`relFreeAb.eq_zero_and_exists_glued_of_iSup`](../../../Cohomology/Etale/RelativeChains.lean/23-relFreeAb.eq_zero_and_exists_glued_of_iSup.md#frag-834dd891) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
-- [`HasBaseChange.devissage`](../CohomologyBaseChange.lean/14-HasBaseChange.devissage.md#frag-8726581b) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
-- [`exists_acyclic_cover`](29-exists_acyclic_cover.md#frag-87dae775)
-- [`HasBaseChange.tensoredSeq`](../CohomologyBaseChange.lean/13-HasBaseChange.tensoredSeq.md#frag-a153e9bc) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
-- [`IsPointSum.map_eq_sum_pointClass`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/48-IsPointSum.map_eq_sum_pointClass.md#frag-c829e8c8) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`exact_triangle`](../../../Cohomology/Hodge/CupProduct.lean/23-exact_triangle.md#frag-ca3540ad) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`IsPointSum.map_eq_sum_pointClass`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/48-IsPointSum.map_eq_sum_pointClass.md#frag-c829e8c8) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`exists_isTensorClass`](../../../Cohomology/TorsionTheories.lean/06-exists_isTensorClass.md#frag-47e6210b) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`HasBaseChange.tensoredSeq`](../CohomologyBaseChange.lean/13-HasBaseChange.tensoredSeq.md#frag-a153e9bc) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
+- [`HasBaseChange.devissage`](../CohomologyBaseChange.lean/14-HasBaseChange.devissage.md#frag-8726581b) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
+- [`Comparison.pull_hom_contravariant`](22-Comparison.pull_hom_contravariant.md#frag-1259dd5a)
+- [`isCohomEquiv_iff_subsingleton`](24-isCohomEquiv_iff_subsingleton.md#frag-2b3e0708)
+- [`isCohomEquiv_quotient_of_acyclic`](25-isCohomEquiv_quotient_of_acyclic.md#frag-0e870ede)
+- [`exists_acyclic_cover`](29-exists_acyclic_cover.md#frag-87dae775)
+- [`IsLine.of_acyclic`](../../../PadicComparison/ToricTower.lean/12-IsLine.of_acyclic.md#frag-77b9e596) · `src/Lib/PadicComparison/ToricTower.lean`
 <!-- /frag:links -->
 
 <a id="frag-751c2904"></a>
 ## 1 · `contravariant` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bbba9e47a3d2 noted=bbba9e47a3d2 -->

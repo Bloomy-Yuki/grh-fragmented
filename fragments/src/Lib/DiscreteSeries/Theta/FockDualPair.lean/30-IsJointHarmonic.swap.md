@@ -41,16 +41,16 @@ content_hash: 119cc75c30b5
 - [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720)
 
 **Used by:**
-- [`exists_bump_integratedRep_eq`](../LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`IsJointHarmonic.exists_eq_smul_of_column_weight`](../FockJointHarmonics.lean/29-IsJointHarmonic.exists_eq_smul_of_column_weight.md#frag-4c2610c8) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
 - [`integratedRep_integratedRep_eq_self`](../LocalCorrespondence.lean/24-integratedRep_integratedRep_eq_self.md#frag-9a584939) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`exists_bump_integratedRep_eq`](../LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 <!-- /frag:links -->
 
 <a id="frag-e8bb1ec6"></a>
 ## 1 · `IsJointHarmonic.swap` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0a564592b163 noted=0a564592b163 -->

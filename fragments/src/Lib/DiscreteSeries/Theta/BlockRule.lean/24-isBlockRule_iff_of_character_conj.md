@@ -49,7 +49,7 @@ content_hash: 478659bc3f28
 ## 1 · `isBlockRule_iff_of_character_conj` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=80b6aa1864e2 noted=80b6aa1864e2 -->

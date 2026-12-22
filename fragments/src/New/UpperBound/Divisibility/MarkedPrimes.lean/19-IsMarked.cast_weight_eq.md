@@ -52,7 +52,7 @@ content_hash: d0dd0407c260
 ## 1 · `IsMarked.cast_weight_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2f24189fa7ba noted=2f24189fa7ba -->

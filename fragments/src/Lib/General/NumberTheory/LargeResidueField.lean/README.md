@@ -18,7 +18,7 @@
 | 6 | [`exists_mul_add_one_lt_pow_sub_one`](06-exists_mul_add_one_lt_pow_sub_one.md) | lemma | 121–129 | — | — | ⬜ | *not described yet* |
 | 7 | [`frequently_lt_card_residueField`](07-frequently_lt_card_residueField.md) | lemma | 132–176 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PadicLimitsValuation.lean](../PadicLimitsValuation.lean/README.md)
+**Uses files:** [`src/Lib/General/NumberTheory/PadicLimitsValuation.lean`](../PadicLimitsValuation.lean/README.md)
 
-**Used by files:** [TwistingTheorem.lean](../../../../New/Congruences/Selmer/TwistingTheorem.lean/README.md)
+**Used by files:** [`src/New/Congruences/Selmer/TwistingTheorem.lean`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/README.md)
 <!-- /frag:index -->

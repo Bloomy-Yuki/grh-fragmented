@@ -46,8 +46,8 @@ content_hash: e451b6f8a36d
 - [`prod_frameMass_mul_le`](../FrameMass.lean/16-prod_frameMass_mul_le.md#frag-6aea2752) · `src/New/Spanning/Unfolding/FrameMass.lean`
 
 **Used by:**
-- [`card_mul_prod_frameMass_le`](20-card_mul_prod_frameMass_le.md#frag-87ec173f)
 - [`card_mul_card_classes_mul_prod_le`](19-card_mul_card_classes_mul_prod_le.md#frag-cfd4e507)
+- [`card_mul_prod_frameMass_le`](20-card_mul_prod_frameMass_le.md#frag-87ec173f)
 <!-- /frag:links -->
 
 <a id="frag-8eae3428"></a>

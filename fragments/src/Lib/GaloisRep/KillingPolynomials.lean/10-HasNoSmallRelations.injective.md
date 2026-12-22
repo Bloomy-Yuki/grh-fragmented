@@ -46,7 +46,7 @@ content_hash: 90feaa447363
 ## 1 · `HasNoSmallRelations.injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe6fcca5b49b noted=fe6fcca5b49b -->

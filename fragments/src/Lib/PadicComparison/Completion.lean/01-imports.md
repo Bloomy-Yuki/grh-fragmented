@@ -38,15 +38,14 @@ content_hash: 5575bca6227d
 **Depends on:**
 - [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`moduleCoeff`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/General/Algebra/CohomologyBaseChange.lean`](../../General/Algebra/CohomologyBaseChange.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-4a79c44e"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c4b4c23c2047 noted=c4b4c23c2047 -->
@@ -57,10 +56,7 @@ import Lib.General.Algebra.CohomologyBaseChange
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-36e0508a"></a>

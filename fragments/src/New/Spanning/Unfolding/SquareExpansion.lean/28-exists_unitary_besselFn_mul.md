@@ -52,8 +52,8 @@ content_hash: c06f7ec7a25f
 
 **Used by:**
 - [`besselTranslate_mul`](../Moments.lean/10-besselTranslate_mul.md#frag-b4e60e4b) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`amplitudeSum_besselS_inv`](30-amplitudeSum_besselS_inv.md#frag-d037a57f)
 - [`HasAmplitudeBlocks.adjoint_comp_rep_mul_right`](../Moments.lean/15-HasAmplitudeBlocks.adjoint_comp_rep_mul_right.md#frag-f6944590) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`amplitudeSum_besselS_inv`](30-amplitudeSum_besselS_inv.md#frag-d037a57f)
 <!-- /frag:links -->
 
 <a id="frag-45047f8a"></a>

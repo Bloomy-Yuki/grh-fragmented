@@ -41,21 +41,21 @@ content_hash: 1a2f475b53af
 
 **Used by:**
 - [`exists_transfersPeriods_of_turn`](../DiagonalTurns.lean/28-exists_transfersPeriods_of_turn.md#frag-04589cb7) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`Turn.mem_product`](15-Turn.mem_product.md#frag-14918974)
-- [`Turn.exists_half_true_eq_of_gt`](17-Turn.exists_half_true_eq_of_gt.md#frag-2e2f9251)
-- [`Turn.exists_corner_of_lt`](16-Turn.exists_corner_of_lt.md#frag-61816d21)
-- [`Turn.squares_eq`](14-Turn.squares_eq.md#frag-6d74b5d5)
-- [`Turn.exists_eq_down_and_eq_right`](18-Turn.exists_eq_down_and_eq_right.md#frag-98b48b64)
-- [`turn_induction`](20-turn_induction.md#frag-9da3c9a9)
 - [`exists_transfersPeriods_first_last`](../DiagonalTurns.lean/29-exists_transfersPeriods_first_last.md#frag-b792b05a) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`Turn.squares_eq`](14-Turn.squares_eq.md#frag-6d74b5d5)
+- [`Turn.mem_product`](15-Turn.mem_product.md#frag-14918974)
+- [`Turn.exists_corner_of_lt`](16-Turn.exists_corner_of_lt.md#frag-61816d21)
+- [`Turn.exists_half_true_eq_of_gt`](17-Turn.exists_half_true_eq_of_gt.md#frag-2e2f9251)
+- [`Turn.exists_eq_down_and_eq_right`](18-Turn.exists_eq_down_and_eq_right.md#frag-98b48b64)
 - [`exists_turn`](19-exists_turn.md#frag-e52a21e0)
+- [`turn_induction`](20-turn_induction.md#frag-9eab5bb0)
 <!-- /frag:links -->
 
 <a id="frag-3deba320"></a>
 ## 1 · `Turn` — inductive
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9704a7bc17fb noted=9704a7bc17fb -->

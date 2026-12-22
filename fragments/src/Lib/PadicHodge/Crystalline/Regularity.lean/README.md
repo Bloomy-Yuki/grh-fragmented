@@ -39,7 +39,7 @@
 | 27 | [`IsAdmissible.of_pairing`](27-IsAdmissible.of_pairing.md) | lemma | 672–750 | — | — | ⬜ | *not described yet* |
 | 28 | [`New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia_fixes`](28-New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia.md) | lemma | 753–835 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FixedRatios.lean](../FixedRatios.lean/README.md)
+**Uses files:** [`src/Lib/PadicHodge/Crystalline/FixedRatios.lean`](../FixedRatios.lean/README.md)
 
-**Used by files:** [CrystallineDuality.lean](../../../ClassField/LocalDuality/CrystallineDuality.lean/README.md) · [LocalConditions.lean](../../../GaloisRep/Main/LocalConditions.lean/README.md) · [PeriodMatrixBasis.lean](../../Kisin/PeriodMatrixBasis.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`](../../../ClassField/LocalDuality/CrystallineDuality.lean/README.md) · [`src/Lib/GaloisRep/Main/LocalConditions.lean`](../../../GaloisRep/Main/LocalConditions.lean/README.md) · [`src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`](../../Kisin/PeriodMatrixBasis.lean/README.md)
 <!-- /frag:index -->

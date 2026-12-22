@@ -39,8 +39,8 @@ content_hash: 49ae45ab9dec
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective`](31-IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective.md#frag-7c0a01b5)
 - [`exists_diagonalPermModule_isHigmanProjective`](17-exists_diagonalPermModule_isHigmanProjective.md#frag-7c62df94)
+- [`IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective`](31-IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective.md#frag-7c0a01b5)
 <!-- /frag:links -->
 
 <a id="frag-96ff5ca2"></a>

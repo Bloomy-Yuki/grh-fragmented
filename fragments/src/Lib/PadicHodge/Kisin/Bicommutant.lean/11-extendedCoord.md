@@ -43,27 +43,27 @@ content_hash: e33d6a70e8a4
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`exists_mul_eq_one_add_z_smul`](../../RadiusLemma.lean/18-exists_mul_eq_one_add_z_smul.md#frag-057dffc3) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`extendedCoord_oneIndex_eq_self`](17-extendedCoord_oneIndex_eq_self.md#frag-0cedde05)
-- [`extendedCoord_oneIndex_aeval_mem_adjoinEDivP`](21-extendedCoord_oneIndex_aeval_mem_adjoinEDivP.md#frag-1c1e900a)
-- [`eventually_approx_sum_extendedCoord`](23-eventually_approx_sum_extendedCoord.md#frag-5698e186)
-- [`rank_le_card_of_sum_smul_eq_zero_iff`](../PeriodMatrixBasis.lean/16-rank_le_card_of_sum_smul_eq_zero_iff.md#frag-668bdb55) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`adjoinEDivPClosure_eq_bicommutant`](22-adjoinEDivPClosure_eq_bicommutant.md#frag-71f2f3db)
-- [`extendedCoord_mem_bicommutant`](14-extendedCoord_mem_bicommutant.md#frag-95212cfb)
-- [`eventually_exists_pow_mul_eq_add_z_mul`](27-eventually_exists_pow_mul_eq_add_z_mul.md#frag-9aa8634d)
-- [`Lift.Chart.IsChartOf.extendedCoord_eq_mul_of_eq_mul`](../../Crystalline/FixedRatios.lean/07-Lift.Chart.IsChartOf.extendedCoord_eq_mul_of_eq_mul.md#frag-a8bf373c) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
-- [`extendedCoord_oneIndex_ev`](../../RadiusLemma.lean/11-extendedCoord_oneIndex_ev.md#frag-ab823ec2) · `src/Lib/PadicHodge/RadiusLemma.lean`
+- [`Lift.Chart.IsChartOf.extendedCoord_eq_mul_of_eq_mul`](../../Crystalline/FixedRatios.lean/07-Lift.Chart.IsChartOf.extendedCoord_eq_mul_of_eq_mul.md#frag-dfea5378) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
 - [`Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf`](../../Crystalline/FixedRatios.lean/10-Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf.md#frag-afa5839b) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
+- [`extendedCoord_mem_bicommutant`](14-extendedCoord_mem_bicommutant.md#frag-95212cfb)
+- [`extendedCoord_oneIndex_eq_self`](17-extendedCoord_oneIndex_eq_self.md#frag-e1403f17)
+- [`extendedCoord_oneIndex_aeval_mem_adjoinEDivP`](21-extendedCoord_oneIndex_aeval_mem_adjoinEDivP.md#frag-1c1e900a)
+- [`adjoinEDivPClosure_eq_bicommutant`](22-adjoinEDivPClosure_eq_bicommutant.md#frag-71f2f3db)
+- [`eventually_approx_sum_extendedCoord`](23-eventually_approx_sum_extendedCoord.md#frag-5698e186)
+- [`exists_pow_mul_extendedCoord_eq_add`](26-exists_pow_mul_extendedCoord_eq_add.md#frag-f13c0921)
+- [`eventually_exists_pow_mul_eq_add_z_mul`](27-eventually_exists_pow_mul_eq_add_z_mul.md#frag-9aa8634d)
+- [`rank_le_card_of_sum_smul_eq_zero_iff`](../PeriodMatrixBasis.lean/16-rank_le_card_of_sum_smul_eq_zero_iff.md#frag-668bdb55) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`exists_dotProduct_pow_smul_sub_mul_mem_span_pow`](../PeriodMatrixBasis.lean/24-exists_dotProduct_pow_smul_sub_mul_mem_span_pow.md#frag-d2a9e24a) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`exists_pow_mul_extendedCoord_eq_add`](26-exists_pow_mul_extendedCoord_eq_add.md#frag-d2d4fa76)
+- [`extendedCoord_oneIndex_ev`](../../RadiusLemma.lean/11-extendedCoord_oneIndex_ev.md#frag-ab823ec2) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`exists_ainfToBPlus_eq_p_pow_mul_sub_z_mul`](../../RadiusLemma.lean/15-exists_ainfToBPlus_eq_p_pow_mul_sub_z_mul.md#frag-fd6f7cf7) · `src/Lib/PadicHodge/RadiusLemma.lean`
+- [`exists_mul_eq_one_add_z_smul`](../../RadiusLemma.lean/18-exists_mul_eq_one_add_z_smul.md#frag-057dffc3) · `src/Lib/PadicHodge/RadiusLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-81fdb5e9"></a>
 ## 1 · `extendedCoord` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=699fcbddf6d9 noted=699fcbddf6d9 -->

@@ -48,15 +48,15 @@ content_hash: d7af7956cb7d
 - [`α`](../../Field/WeilData.lean/13-fragment.md#frag-ada03329) · `src/New/Derivatives/Field/WeilData.lean`
 
 **Used by:**
-- [`finiteImage_dualVector_mem`](20-finiteImage_dualVector_mem.md#frag-66f93328)
 - [`finiteImage_galOfPlace_mem`](09-finiteImage_galOfPlace_mem.md#frag-ad26a677)
+- [`finiteImage_dualVector_mem`](20-finiteImage_dualVector_mem.md#frag-66f93328)
 <!-- /frag:links -->
 
 <a id="frag-d4c72456"></a>
 ## 1 · `finiteImage_mem_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1bddfbec7660 noted=1bddfbec7660 -->

@@ -42,8 +42,8 @@ content_hash: f55360953d2f
 - [`WeylIndexFamily`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`exists_int_branching_of_weylKernel`](../../Branching/IntegralMap.lean/10-exists_int_branching_of_weylKernel.md#frag-0984c797) · `src/Lib/GLn/Branching/IntegralMap.lean`
 - [`exists_cyclic_lower_triangular`](../../Branching/IntegralMap.lean/03-exists_cyclic_lower_triangular.md#frag-4b16d312) · `src/Lib/GLn/Branching/IntegralMap.lean`
+- [`exists_int_branching_of_weylKernel`](../../Branching/IntegralMap.lean/10-exists_int_branching_of_weylKernel.md#frag-0984c797) · `src/Lib/GLn/Branching/IntegralMap.lean`
 - [`mem_range_scalar_of_commute_schur`](33-mem_range_scalar_of_commute_schur.md#frag-7c4d4566)
 - [`exists_isHomogeneousOverEntries_smul_stackedDetProdCoords`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/32-exists_isHomogeneousOverEntries_smul_stackedDetProdCoords.md#frag-8c78fb21) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 <!-- /frag:links -->

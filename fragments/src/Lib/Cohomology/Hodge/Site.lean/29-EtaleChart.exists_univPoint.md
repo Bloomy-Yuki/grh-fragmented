@@ -53,7 +53,7 @@ content_hash: fd592ab330b5
 ## 1 · `EtaleChart.exists_univPoint` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=26b2f5eb46e5 noted=26b2f5eb46e5 -->

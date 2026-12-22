@@ -42,9 +42,9 @@ content_hash: 45e7832c9496
 **Used by:**
 - [`squares_subset`](12-squares_subset.md#frag-0e8cfd31)
 - [`Turn.squares_eq`](14-Turn.squares_eq.md#frag-1a44aa1d)
-- [`exists_transfersPeriods_off_diagonal`](../Turns.lean/36-exists_transfersPeriods_off_diagonal.md#frag-1d587efe) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`gridPeriod`](../PathData.lean/47-PeriodTriple-and-1-more.md#frag-9d10aee8) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`card_tuplesOn_edges_le`](../PathData.lean/45-card_tuplesOn_edges_le.md#frag-a46e3c3c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`gridPeriod`](../PathData.lean/47-PeriodTriple-and-1-more.md#frag-9d10aee8) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`exists_transfersPeriods_off_diagonal`](../Turns.lean/36-exists_transfersPeriods_off_diagonal.md#frag-1d587efe) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 <!-- /frag:links -->
 
 <a id="frag-04cc6c01"></a>

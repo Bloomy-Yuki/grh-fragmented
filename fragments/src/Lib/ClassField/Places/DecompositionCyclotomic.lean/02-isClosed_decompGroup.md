@@ -47,7 +47,7 @@ content_hash: 809d1fdc9879
 ## 1 · `isClosed_decompGroup` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7f4286377fc3 noted=7f4286377fc3 -->

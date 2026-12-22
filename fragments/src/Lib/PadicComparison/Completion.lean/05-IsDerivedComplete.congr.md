@@ -46,7 +46,7 @@ content_hash: 4ce765a89a02
 ## 1 · `IsDerivedComplete.congr` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=40eac0bdb81b noted=40eac0bdb81b -->

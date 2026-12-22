@@ -56,9 +56,9 @@ content_hash: 30c8989908af
 - [`_root_.New.Rows.apply_eq_evalForm`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/23-_root_.New.Rows.apply_eq_evalForm.md#frag-6ac8ca4c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 
 **Used by:**
-- [`New.Data.CriticalPair.normSqAt_trivialLift_le`](../AlgebraicPartSize.lean/03-New.Data.CriticalPair.normSqAt_trivialLift_le.md#frag-39e1071f) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`denomBound_smul_trivialLift_mem_integralForms`](08-denomBound_smul_trivialLift_mem_integralForms.md#frag-55f4e6e7)
 - [`trivialLift_apply_eq_sum_smul`](12-trivialLift_apply_eq_sum_smul.md#frag-7fab8e9f)
+- [`New.Data.CriticalPair.normSqAt_trivialLift_le`](../AlgebraicPartSize.lean/03-New.Data.CriticalPair.normSqAt_trivialLift_le.md#frag-39e1071f) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-531a9cd7"></a>

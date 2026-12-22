@@ -41,12 +41,12 @@ content_hash: c00d12e50fe5
 - [`hasJumps_of_rows`](11-hasJumps_of_rows.md#frag-d40550c3)
 
 **Used by:**
-- [`hasJumps_localLattice_summandRep`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/26-hasJumps_localLattice_summandRep.md#frag-2618536f) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`IsPotentiallyCrystalline.exists_coboundary_eq_smul`](../../BlochKato.lean/31-IsPotentiallyCrystalline.exists_coboundary_eq_smul.md#frag-28aac951) · `src/Lib/PadicHodge/BlochKato.lean`
-- [`JumpLattice.tau_pow_smul_mem_ainfLattice_of_eq_chi_pow_smul`](../../../../New/Congruences/Lifting/CupProductBound.lean/19-JumpLattice.tau_pow_smul_mem_ainfLattice_of_eq_chi_pow_smul.md#frag-66888d96) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`hasJumpsAt_zero_of_finite_image_inertia`](../../Characters.lean/44-hasJumpsAt_zero_of_finite_image_inertia.md#frag-c36dd39d) · `src/Lib/PadicHodge/Characters.lean`
-- [`crysCocycles.apply_eq_zero_of_cyclotomicGp`](../../BlochKato.lean/32-crysCocycles.apply_eq_zero_of_cyclotomicGp.md#frag-cc2d81ba) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`InClass.of_cyclotomic_pow`](../../../ClassField/LocalDuality/CrystallineDuality.lean/17-InClass.of_cyclotomic_pow-and-1-more.md#frag-cf88894f) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`IsPotentiallyCrystalline.exists_coboundary_eq_smul`](../../BlochKato.lean/31-IsPotentiallyCrystalline.exists_coboundary_eq_smul.md#frag-28aac951) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`crysCocycles.apply_eq_zero_of_cyclotomicGp`](../../BlochKato.lean/32-crysCocycles.apply_eq_zero_of_cyclotomicGp.md#frag-cc2d81ba) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`hasJumpsAt_zero_of_finite_image_inertia`](../../Characters.lean/44-hasJumpsAt_zero_of_finite_image_inertia.md#frag-c36dd39d) · `src/Lib/PadicHodge/Characters.lean`
+- [`hasJumps_localLattice_summandRep`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/26-hasJumps_localLattice_summandRep.md#frag-2618536f) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`JumpLattice.tau_pow_smul_mem_ainfLattice_of_eq_chi_pow_smul`](../../../../New/Congruences/Lifting/CupProductBound.lean/19-JumpLattice.tau_pow_smul_mem_ainfLattice_of_eq_chi_pow_smul.md#frag-66888d96) · `src/New/Congruences/Lifting/CupProductBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-973378ea"></a>

@@ -47,8 +47,8 @@ content_hash: 8930ecce626f
 - [`thetaSpace.pow`](../../ComplexTheta/AppellHumbertData.lean/32-thetaSpace.pow.md#frag-94332a8a) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
-- [`isCutOutAt_reduction`](17-isCutOutAt_reduction.md#frag-7b5c1387)
 - [`isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero`](16-isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero.md#frag-d39a085f)
+- [`isCutOutAt_reduction`](17-isCutOutAt_reduction.md#frag-7b5c1387)
 <!-- /frag:links -->
 
 <a id="frag-3202544a"></a>

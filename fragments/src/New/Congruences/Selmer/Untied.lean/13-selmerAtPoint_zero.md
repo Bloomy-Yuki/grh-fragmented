@@ -45,15 +45,15 @@ content_hash: f7ccb9e0604f
 - [`universalChar`](../OneSystem.lean/03-universalChar.md#frag-c545f587) · `src/New/Congruences/Selmer/OneSystem.lean`
 
 **Used by:**
-- [`selmerOnLine_zero`](14-selmerOnLine_zero.md#frag-17b718d5)
 - [`exists_boundsSelmer_and_eval_dvd`](../Line.lean/13-exists_boundsSelmer_and_eval_dvd.md#frag-e43bd7bd) · `src/New/Congruences/Selmer/Line.lean`
+- [`selmerOnLine_zero`](14-selmerOnLine_zero.md#frag-17b718d5)
 <!-- /frag:links -->
 
 <a id="frag-68d8e465"></a>
 ## 1 · `selmerAtPoint_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6714b9263726 noted=6714b9263726 -->

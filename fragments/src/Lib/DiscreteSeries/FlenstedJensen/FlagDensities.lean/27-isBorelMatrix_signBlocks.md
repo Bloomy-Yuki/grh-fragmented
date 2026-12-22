@@ -49,7 +49,7 @@ content_hash: "516834538411"
 ## 1 · `isBorelMatrix_signBlocks` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=afae2892d29e noted=afae2892d29e -->

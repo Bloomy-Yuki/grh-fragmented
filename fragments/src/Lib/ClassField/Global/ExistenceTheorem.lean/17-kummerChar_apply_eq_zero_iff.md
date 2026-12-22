@@ -43,8 +43,8 @@ content_hash: 62b665a105bd
 - [`rootPowHom_kummerChar`](16-rootPowHom_kummerChar.md#frag-712007d5)
 
 **Used by:**
-- [`mem_range_powMonoidHom_of_kummerChar_eq_zero`](23-mem_range_powMonoidHom_of_kummerChar_eq_zero.md#frag-0415729b)
 - [`kummerChar_ofBase_apply_eq_zero_of_mem_inertiaGroup`](20-kummerChar_ofBase_apply_eq_zero_of_mem_inertiaGroup.md#frag-192ec5f1)
+- [`mem_range_powMonoidHom_of_kummerChar_eq_zero`](23-mem_range_powMonoidHom_of_kummerChar_eq_zero.md#frag-0415729b)
 - [`subgroupOf_comap_idelesPowAt_le_range_powMonoidHom`](24-subgroupOf_comap_idelesPowAt_le_range_powMonoidHom.md#frag-4f91f1da)
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 62b665a105bd
 ## 1 · `kummerChar_apply_eq_zero_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d2106332c181 noted=d2106332c181 -->

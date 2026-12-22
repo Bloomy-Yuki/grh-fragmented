@@ -39,19 +39,19 @@ content_hash: 9f9fbc7e6603
 - [`levelSpace`, `heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
-- [`New.GaloisRep.exists_weak_baseChange`](../../Main/OddRank.lean/12-New.GaloisRep.exists_weak_baseChange.md#frag-2657b7fc) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`mem_heckeGenEigenspace`](08-mem_heckeGenEigenspace.md#frag-fbcfd870)
 - [`trace_restrict_heckeFamily_ne_zero_of_hasNonzeroTraceAround`](18-trace_restrict_heckeFamily_ne_zero_of_hasNonzeroTraceAround.md#frag-46b4504a)
+- [`exists_eigenvector_of_isTransferLevel`](27-exists_eigenvector_of_isTransferLevel.md#frag-fbf6a207)
 - [`exists_isWeakBaseChange_of_matching`](28-exists_isWeakBaseChange_of_matching.md#frag-74c118c6)
 - [`exists_baseChange_hasLabel`](../ShintaniLift.lean/09-exists_baseChange_hasLabel.md#frag-f4fdb9b5) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
-- [`mem_heckeGenEigenspace`](08-mem_heckeGenEigenspace.md#frag-fbcfd870)
-- [`exists_eigenvector_of_isTransferLevel`](27-exists_eigenvector_of_isTransferLevel.md#frag-fbf6a207)
+- [`New.GaloisRep.exists_weak_baseChange`](../../Main/OddRank.lean/12-New.GaloisRep.exists_weak_baseChange.md#frag-2657b7fc) · `src/Lib/GaloisRep/Main/OddRank.lean`
 <!-- /frag:links -->
 
 <a id="frag-6f4e4f87"></a>
 ## 1 · `heckeGenEigenspace` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=42d0fcb1449f noted=42d0fcb1449f -->

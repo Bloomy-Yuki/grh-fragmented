@@ -51,7 +51,7 @@ content_hash: 1e69f25326e1
 ## 1 · `re_inner_integratedRep_pos` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3835aa4d5ce0 noted=3835aa4d5ce0 -->

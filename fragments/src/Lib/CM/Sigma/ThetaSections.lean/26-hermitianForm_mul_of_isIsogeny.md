@@ -50,7 +50,7 @@ content_hash: 0c82a90ad573
 ## 1 · `hermitianForm_mul_of_isIsogeny` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7426143e4a0e noted=7426143e4a0e -->

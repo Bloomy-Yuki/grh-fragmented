@@ -47,7 +47,7 @@ content_hash: df9fce1ea309
 ## 1 · `weilMultiplier_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=af3879b15184 noted=af3879b15184 -->

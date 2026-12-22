@@ -38,15 +38,15 @@ content_hash: 1350b8179ee9
 **Depends on:**
 - [`CMType`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`WeilData`](../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Weil/DualPair/KernelLaws.lean`](../DualPair/KernelLaws.lean/README.md)
+- [`src/Lib/Weil/Lift.lean`](../Lift.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-9bfcac5d"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=12de9ebe0a8a noted=12de9ebe0a8a -->
@@ -58,10 +58,7 @@ import Lib.Weil.Lift
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-6fdaf2e9"></a>

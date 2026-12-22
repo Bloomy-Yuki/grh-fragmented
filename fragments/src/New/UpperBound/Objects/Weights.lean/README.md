@@ -48,7 +48,7 @@
 | 36 | [`branchExponent_eq_sum_columns`](36-branchExponent_eq_sum_columns.md) | lemma | 701–720 | — | — | ⬜ | *not described yet* |
 | 37 | [`sum_branchExponent`](37-sum_branchExponent.md) | lemma | 723–735 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LevelAndTwists.lean](../../../Reduction/Data/LevelAndTwists.lean/README.md)
+**Uses files:** [`src/New/Reduction/Data/LevelAndTwists.lean`](../../../Reduction/Data/LevelAndTwists.lean/README.md)
 
-**Used by files:** [Columns.lean](../Columns.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Objects/Columns.lean`](../Columns.lean/README.md)
 <!-- /frag:index -->

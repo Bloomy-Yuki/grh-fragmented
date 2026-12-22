@@ -45,9 +45,9 @@ content_hash: 2bb07c638aa0
 - [`coordRetract_smul`](46-coordRetract_smul.md#frag-a7c32ab0)
 
 **Used by:**
-- [`valueAt_coordRetract_sub_mem_hodgeFil`](../HodgeExpansion.lean/07-valueAt_coordRetract_sub_mem_hodgeFil.md#frag-12c4935e) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`JumpLattice.kisinModule_eq_span_of_trivial`](../CupProductBound.lean/20-JumpLattice.kisinModule_eq_span_of_trivial.md#frag-90e51c69) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`Hom.wittMap_coordRetract`](49-Hom.wittMap_coordRetract.md#frag-a7fd03af)
+- [`valueAt_coordRetract_sub_mem_hodgeFil`](../HodgeExpansion.lean/07-valueAt_coordRetract_sub_mem_hodgeFil.md#frag-12c4935e) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`exists_sum_smul_mem_locKisinPart_sup`](../HodgeExpansion.lean/30-exists_sum_smul_mem_locKisinPart_sup.md#frag-c2614a6e) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 2bb07c638aa0
 ## 1 · `coordRetract_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dd0fefe67068 noted=dd0fefe67068 -->

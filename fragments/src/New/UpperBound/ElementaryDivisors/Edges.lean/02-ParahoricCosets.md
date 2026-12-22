@@ -40,32 +40,32 @@ content_hash: bc1ee510716f
 - [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
-- [`IsLargeDegree.exists_basis_det_dvd`](../ElementaryDivisorTheorem.lean/41-IsLargeDegree.exists_basis_det_dvd.md#frag-122295cc) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`rationalPart_eq`](../../Divisibility/HeckeEdges.lean/23-rationalPart_eq.md#frag-12896e4a) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`HeckeEdges`](../../Divisibility/HeckeEdges.lean/19-HeckeEdges.md#frag-287c7fd4) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`edgeHeckeOperator`, `depthPower`](../ElementaryDivisorTheorem.lean/36-depthPower-and-1-more.md#frag-532c306a) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 - [`ClassEdges`](../../Divisibility/HeckeEdges.lean/18-ClassEdges.md#frag-5d8d5fc9) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`elementary_divisors`](../ElementaryDivisorTheorem.lean/47-elementary_divisors.md#frag-6efa2d7e) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`IsEdgePairing.transpose_mul_diagonal_mul`](../ElementaryDivisorTheorem.lean/38-IsEdgePairing.transpose_mul_diagonal_mul.md#frag-6feb5fec) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](../ElementaryDivisorTheorem.lean/45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-71937a64) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`IsEdgePairing.edgeHeckeOperator_regroup`](../ElementaryDivisorTheorem.lean/39-IsEdgePairing.edgeHeckeOperator_regroup.md#frag-71f877fb) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`edgeHeckeOperator_apply`](../ElementaryDivisorTheorem.lean/37-edgeHeckeOperator_apply.md#frag-72564aa0) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`HeckeEdges`](../../Divisibility/HeckeEdges.lean/19-HeckeEdges.md#frag-287c7fd4) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 - [`embFin_rationalPart`](../../Divisibility/HeckeEdges.lean/22-embFin_rationalPart.md#frag-933a6b36) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`_root_.New.EdgeCoordinates.surjective_origin_originBasisChange`](../ElementaryDivisorTheorem.lean/46-_root_.New.EdgeCoordinates.surjective_origin_originBasisChan.md#frag-a1aca339) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`heckeSplit_apply_rep`](../../Divisibility/HeckeEdges.lean/26-heckeSplit_apply_rep.md#frag-a33c8026) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`EdgeCoordinates`](../ElementaryDivisorTheorem.lean/16-EdgeCoordinates.md#frag-a5e01c5a) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`exists_originFunctions_factorization_det_dvd`](36-exists_originFunctions_factorization_det_dvd.md#frag-a759e476)
-- [`apply_mem_allEdgesForms`](34-apply_mem_allEdgesForms.md#frag-adf78ee6)
-- [`elementary_divisors_length`](../ElementaryDivisorTheorem.lean/48-elementary_divisors_length.md#frag-b345a07e) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`dvd_depthScaling_mulVec_of_dvd_edgeRestriction`](33-dvd_depthScaling_mulVec_of_dvd_edgeRestriction.md#frag-dddfa781)
+- [`rationalPart_eq`](../../Divisibility/HeckeEdges.lean/23-rationalPart_eq.md#frag-12896e4a) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`heckeSplit_apply_rep`](../../Divisibility/HeckeEdges.lean/26-heckeSplit_apply_rep.md#frag-edf7139d) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 - [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](../../Divisibility/HeckeEdges.lean/36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`dvd_depthScaling_mulVec_of_dvd_edgeRestriction`](33-dvd_depthScaling_mulVec_of_dvd_edgeRestriction.md#frag-dddfa781)
+- [`apply_mem_allEdgesForms`](34-apply_mem_allEdgesForms.md#frag-adf78ee6)
+- [`exists_originFunctions_factorization_det_dvd`](36-exists_originFunctions_factorization_det_dvd.md#frag-a759e476)
+- [`EdgeCoordinates`](../ElementaryDivisorTheorem.lean/16-EdgeCoordinates.md#frag-a5e01c5a) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`depthPower`, `edgeHeckeOperator`](../ElementaryDivisorTheorem.lean/36-depthPower-and-1-more.md#frag-b5f21ab8) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`edgeHeckeOperator_apply`](../ElementaryDivisorTheorem.lean/37-edgeHeckeOperator_apply.md#frag-72564aa0) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`IsEdgePairing.transpose_mul_diagonal_mul`](../ElementaryDivisorTheorem.lean/38-IsEdgePairing.transpose_mul_diagonal_mul.md#frag-6feb5fec) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`IsEdgePairing.edgeHeckeOperator_regroup`](../ElementaryDivisorTheorem.lean/39-IsEdgePairing.edgeHeckeOperator_regroup.md#frag-b564ad29) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`IsLargeDegree.exists_basis_det_dvd`](../ElementaryDivisorTheorem.lean/41-IsLargeDegree.exists_basis_det_dvd.md#frag-122295cc) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](../ElementaryDivisorTheorem.lean/45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-71937a64) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`_root_.New.EdgeCoordinates.surjective_origin_originBasisChange`](../ElementaryDivisorTheorem.lean/46-_root_.New.EdgeCoordinates.surjective_origin_originBasisChan.md#frag-a1aca339) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`elementary_divisors`](../ElementaryDivisorTheorem.lean/47-elementary_divisors.md#frag-6efa2d7e) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`elementary_divisors_length`](../ElementaryDivisorTheorem.lean/48-elementary_divisors_length.md#frag-b345a07e) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-775f9a6c"></a>
 ## 1 · `ParahoricCosets` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=77b4818bc605 noted=77b4818bc605 -->

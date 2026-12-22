@@ -56,7 +56,7 @@ content_hash: b5b382a89a10
 ## 1 · `adelicToInf_inclX` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5a61ac82f8d2 noted=5a61ac82f8d2 -->

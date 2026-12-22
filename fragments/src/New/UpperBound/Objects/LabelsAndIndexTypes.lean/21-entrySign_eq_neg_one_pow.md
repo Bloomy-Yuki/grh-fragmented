@@ -39,8 +39,8 @@ content_hash: f8be43ac2a89
 - [`entrySign`](20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-29f10488)
 
 **Used by:**
-- [`gridSigns_eq_one`](../Parameters.lean/19-gridSigns_eq_one.md#frag-7fdb679e) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`entrySign_eq_ite`](../Parameters.lean/05-entrySign_eq_ite.md#frag-9743bb1f) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`gridSigns_eq_one`](../Parameters.lean/19-gridSigns_eq_one.md#frag-7fdb679e) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`entrySign_eq_mul_sign`](../Parameters.lean/33-entrySign_eq_mul_sign.md#frag-d0a5b88b) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`gridSigns_eq_mul_sign`](../Parameters.lean/41-gridSigns_eq_mul_sign.md#frag-f7fe1177) · `src/New/UpperBound/Objects/Parameters.lean`
 <!-- /frag:links -->

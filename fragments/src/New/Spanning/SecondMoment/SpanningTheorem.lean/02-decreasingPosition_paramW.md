@@ -51,7 +51,7 @@ content_hash: 4fcb30929759
 ## 1 · `decreasingPosition_paramW` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ca6176213223 noted=ca6176213223 -->

@@ -38,33 +38,33 @@ content_hash: d19108e4b907
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`pdQuotientMk`, `pdQuotientMap`](04-pdQuotientMk-and-3-more.md#frag-026bebcd)
-- [`teichReduction`](../../CrystallineFrobenius.lean/12-teichReduction-and-2-more.md#frag-05c750e9) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`pdIdeal_le_comap`](03-pdIdeal_le_comap.md#frag-20ee07f3)
-- [`IsCompleteTorsionFree.monoidHom_lift_bijective`](../../Crystalline/DividedPowerEnvelope.lean/05-IsCompleteTorsionFree.monoidHom_lift_bijective.md#frag-2f9c9ea0) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
-- [`frobModPd`](../../Crystalline/DividedPowerEnvelope.lean/02-frobModPd.md#frag-337b4f51) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
-- [`IsCompleteTorsionFree.existsUnique_witt_lift`](../../Crystalline/DividedPowerEnvelope.lean/06-IsCompleteTorsionFree.existsUnique_witt_lift.md#frag-4201e260) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
-- [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`bijective_pointMap_lineEnvelope_point`](../../Crystalline/ComparisonMap.lean/19-bijective_pointMap_lineEnvelope_point.md#frag-5e802e3e) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`HasFlatBaseChange.pdReduction_reprBy`](../../Crystalline/ComparisonMap.lean/26-HasFlatBaseChange.pdReduction_reprBy.md#frag-6b108506) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`CrysTest.p_eq_zero_mod_pdIdeal`](../../Crystalline/DividedPowerEnvelope.lean/10-CrysTest.p_eq_zero_mod_pdIdeal.md#frag-7188bb71) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
-- [`IsCompleteTorsionFree.p_mem_pdIdeal`](../../Crystalline/DividedPowerEnvelope.lean/03-IsCompleteTorsionFree.p_mem_pdIdeal.md#frag-8414b58d) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 - [`integersToPdQuotient`](../../Crystalline/ComparisonMap.lean/03-integersToPdQuotient.md#frag-8886e53e) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`toRingHom_algebraMap_witt_eq`](../../CrystallineFrobenius.lean/15-toRingHom_algebraMap_witt_eq.md#frag-88ad5b2e) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`bijective_comp_toPdReduction_app`](../../Crystalline/ComparisonMap.lean/11-bijective_comp_toPdReduction_app.md#frag-d6d5ae48) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`pdQuotientMk_lineEnvelope_var_ofAdd_one`](../../Crystalline/ComparisonMap.lean/17-pdQuotientMk_lineEnvelope_var_ofAdd_one.md#frag-912bcb22) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-923c4a1d) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`pdReduction`](05-pdReduction.md#frag-9cd689ae)
+- [`bijective_pointMap_lineEnvelope_point`](../../Crystalline/ComparisonMap.lean/19-bijective_pointMap_lineEnvelope_point.md#frag-5e802e3e) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`HasFlatBaseChange.pdReduction_reprBy`](../../Crystalline/ComparisonMap.lean/26-HasFlatBaseChange.pdReduction_reprBy.md#frag-eb8cba08) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`frobModPd`](../../Crystalline/DividedPowerEnvelope.lean/02-frobModPd.md#frag-337b4f51) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`IsCompleteTorsionFree.p_mem_pdIdeal`](../../Crystalline/DividedPowerEnvelope.lean/03-IsCompleteTorsionFree.p_mem_pdIdeal.md#frag-8414b58d) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`IsCompleteTorsionFree.monoidHom_lift_bijective`](../../Crystalline/DividedPowerEnvelope.lean/05-IsCompleteTorsionFree.monoidHom_lift_bijective.md#frag-6a149e19) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`IsCompleteTorsionFree.existsUnique_witt_lift`](../../Crystalline/DividedPowerEnvelope.lean/06-IsCompleteTorsionFree.existsUnique_witt_lift.md#frag-79bd89d5) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`CrysTest.p_eq_zero_mod_pdIdeal`](../../Crystalline/DividedPowerEnvelope.lean/10-CrysTest.p_eq_zero_mod_pdIdeal.md#frag-7188bb71) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 - [`Envelope.existsUnique_lift`](../../Crystalline/DividedPowerEnvelope.lean/13-Envelope.existsUnique_lift.md#frag-ae7c7d4d) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 - [`Envelope.algebraMap_mem_pdIdeal`](../../Crystalline/DividedPowerEnvelope.lean/14-Envelope.algebraMap_mem_pdIdeal.md#frag-c2c74292) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
-- [`bijective_comp_toPdReduction_app`](../../Crystalline/ComparisonMap.lean/11-bijective_comp_toPdReduction_app.md#frag-d6d5ae48) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`exists_map_dividedPow_succ`](../../Crystalline/DividedPowerEnvelope.lean/16-exists_map_dividedPow_succ.md#frag-e88bc678) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`teichReduction`](../../CrystallineFrobenius.lean/12-teichReduction-and-2-more.md#frag-05c750e9) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`toRingHom_algebraMap_witt_eq`](../../CrystallineFrobenius.lean/15-toRingHom_algebraMap_witt_eq.md#frag-88ad5b2e) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-923c4a1d) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`pdIdeal_le_comap`](03-pdIdeal_le_comap.md#frag-20ee07f3)
+- [`pdQuotientMk`, `pdQuotientMap`](04-pdQuotientMk-and-3-more.md#frag-026bebcd)
+- [`pdReduction`](05-pdReduction.md#frag-9cd689ae)
 <!-- /frag:links -->
 
 <a id="frag-84ed1747"></a>
 ## 1 · `pdIdeal` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=35e1c8e49d4c noted=35e1c8e49d4c -->

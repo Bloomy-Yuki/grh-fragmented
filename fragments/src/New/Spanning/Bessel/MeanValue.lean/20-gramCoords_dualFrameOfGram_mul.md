@@ -54,7 +54,7 @@ content_hash: 487891e4b97b
 ## 1 · `gramCoords_dualFrameOfGram_mul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=66edaffa918b noted=66edaffa918b -->

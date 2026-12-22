@@ -46,7 +46,7 @@ content_hash: 4b387f738393
 ## 1 · `one_sub_le_re_and_norm_le_of_mem_closedBall` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=114127261e74 noted=114127261e74 -->

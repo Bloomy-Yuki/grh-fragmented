@@ -51,7 +51,7 @@ content_hash: 41e21e4e80a1
 ## 1 · `Cohomology.isClassOfInvariant_classOfInvariant_of_exists` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=906ea3832839 noted=906ea3832839 -->

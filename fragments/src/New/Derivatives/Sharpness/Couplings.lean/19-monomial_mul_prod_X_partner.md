@@ -47,7 +47,7 @@ content_hash: dcc88e65f5ff
 ## 1 · `monomial_mul_prod_X_partner` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c7467c3700ef noted=c7467c3700ef -->

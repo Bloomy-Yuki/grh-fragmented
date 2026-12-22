@@ -50,7 +50,7 @@ content_hash: ac5ddb627f7b
 ## 1 · `IsNear.mul_of_mem_besselU0` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e8bb33f82548 noted=e8bb33f82548 -->

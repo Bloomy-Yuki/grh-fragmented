@@ -47,24 +47,24 @@ content_hash: 25d3e67d801d
 - [`maxGauge`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-940a37e2) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 
 **Used by:**
-- [`sum_termSize_mul_le`](../Sum.lean/10-sum_termSize_mul_le.md#frag-054c01fc) · `src/New/Spanning/RemainingTerms/Sum.lean`
-- [`secondMoment_remainingTerms_le`](../Sum.lean/23-secondMoment_remainingTerms_le.md#frag-100adf61) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`exists_isLabelledPair_of_isNearPairOverAgreeingBlock`](../Count.lean/05-exists_isLabelledPair_of_isNearPairOverAgreeingBlock.md#frag-6575a371) · `src/New/Spanning/RemainingTerms/Count.lean`
 - [`boundedDiscNearPairs`](../Count.lean/07-boundedDiscNearPairs.md#frag-12ee57a6) · `src/New/Spanning/RemainingTerms/Count.lean`
-- [`linkSecondMoment_le_of_le_meetNorm`](../Sum.lean/24-linkSecondMoment_le_of_le_meetNorm.md#frag-257a9e08) · `src/New/Spanning/RemainingTerms/Sum.lean`
-- [`IsNearPairOverAgreeingBlock.corank_le_and_pairDiscriminant_le`](../Sum.lean/04-IsNearPairOverAgreeingBlock.corank_le_and_pairDiscriminant_l.md#frag-47036f94) · `src/New/Spanning/RemainingTerms/Sum.lean`
 - [`IsNearPairOverAgreeingBlock.one_le_pairDiscriminant`](../Sum.lean/02-eq_of_mem_termsOver-and-1-more.md#frag-4a397568) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`IsNearPairOverAgreeingBlock.pairDiscriminant_sq_le`](../Sum.lean/03-IsNearPairOverAgreeingBlock.pairDiscriminant_sq_le.md#frag-94e93f0e) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`IsNearPairOverAgreeingBlock.corank_le_and_pairDiscriminant_le`](../Sum.lean/04-IsNearPairOverAgreeingBlock.corank_le_and_pairDiscriminant_l.md#frag-47036f94) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`IsNearPairOverAgreeingBlock.mem_boundedDiscNearPairs`](../Sum.lean/05-IsNearPairOverAgreeingBlock.mem_boundedDiscNearPairs.md#frag-8b72b860) · `src/New/Spanning/RemainingTerms/Sum.lean`
 - [`IsNearPairOverAgreeingBlock.termSize_mul_le`](../Sum.lean/07-IsNearPairOverAgreeingBlock.termSize_mul_le.md#frag-50fd6bed) · `src/New/Spanning/RemainingTerms/Sum.lean`
 - [`IsNearPairOverAgreeingBlock.ofReal_termSize_mul_le`](../Sum.lean/08-IsNearPairOverAgreeingBlock.ofReal_termSize_mul_le.md#frag-55497ef5) · `src/New/Spanning/RemainingTerms/Sum.lean`
-- [`exists_isLabelledPair_of_isNearPairOverAgreeingBlock`](../Count.lean/05-exists_isLabelledPair_of_isNearPairOverAgreeingBlock.md#frag-6575a371) · `src/New/Spanning/RemainingTerms/Count.lean`
-- [`IsNearPairOverAgreeingBlock.mem_boundedDiscNearPairs`](../Sum.lean/05-IsNearPairOverAgreeingBlock.mem_boundedDiscNearPairs.md#frag-8b72b860) · `src/New/Spanning/RemainingTerms/Sum.lean`
-- [`IsNearPairOverAgreeingBlock.pairDiscriminant_sq_le`](../Sum.lean/03-IsNearPairOverAgreeingBlock.pairDiscriminant_sq_le.md#frag-94e93f0e) · `src/New/Spanning/RemainingTerms/Sum.lean`
-- [`sum_termSize_mul_inSameLinkClass_le`](../Sum.lean/15-sum_termSize_mul_inSameLinkClass_le.md#frag-d4ce8370) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`sum_termSize_mul_le`](../Sum.lean/10-sum_termSize_mul_le.md#frag-200150a1) · `src/New/Spanning/RemainingTerms/Sum.lean`
 - [`sum_termSize_mul_not_inSameLinkClass_le`](../Sum.lean/14-sum_termSize_mul_not_inSameLinkClass_le.md#frag-ddb73aa0) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`sum_termSize_mul_inSameLinkClass_le`](../Sum.lean/15-sum_termSize_mul_inSameLinkClass_le.md#frag-d4ce8370) · `src/New/Spanning/RemainingTerms/Sum.lean`
 - [`isNearPairOverAgreeingBlock_of_mem_nearRepresentativesOver`](../Sum.lean/20-isNearPairOverAgreeingBlock_of_mem_nearRepresentativesOver.md#frag-ddf3408a) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`secondMoment_remainingTerms_le`](../Sum.lean/23-secondMoment_remainingTerms_le.md#frag-100adf61) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`linkSecondMoment_le_of_le_meetNorm`](../Sum.lean/24-linkSecondMoment_le_of_le_meetNorm.md#frag-257a9e08) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`enorm_amplitudeSum_le_tsum_termSize`](../Size.lean/24-enorm_amplitudeSum_le_tsum_termSize.md#frag-e5cc0be1) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`termSize_sq_le`](../Sum.lean/06-termSize_sq_le.md#frag-2eae71a2) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`enorm_amplitudeSum_mul_le`](../Sum.lean/21-enorm_amplitudeSum_mul_le.md#frag-df4bc5d8) · `src/New/Spanning/RemainingTerms/Sum.lean`
 - [`enorm_amplitudeSum_sq_le`](../Sum.lean/22-enorm_amplitudeSum_sq_le.md#frag-6241eead) · `src/New/Spanning/RemainingTerms/Sum.lean`
-- [`enorm_amplitudeSum_le_tsum_termSize`](../Size.lean/24-enorm_amplitudeSum_le_tsum_termSize.md#frag-87cb955a) · `src/New/Spanning/RemainingTerms/Size.lean`
-- [`enorm_amplitudeSum_mul_le`](../Sum.lean/21-enorm_amplitudeSum_mul_le.md#frag-d1f07ae4) · `src/New/Spanning/RemainingTerms/Sum.lean`
 - [`mem_of_mem_nearRepresentativesOver`, `mem_termsOver_of_mem_nearRepresentativesOver`](../Sum.lean/19-mem_of_mem_nearRepresentativesOver-and-1-more.md#frag-36c25c94) · `src/New/Spanning/RemainingTerms/Sum.lean`
 <!-- /frag:links -->
 

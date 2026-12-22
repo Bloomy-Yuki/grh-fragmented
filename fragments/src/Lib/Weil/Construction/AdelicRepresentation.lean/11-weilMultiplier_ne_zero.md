@@ -47,7 +47,7 @@ content_hash: 88c8af429686
 ## 1 · `weilMultiplier_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cbfbf3d5b186 noted=cbfbf3d5b186 -->

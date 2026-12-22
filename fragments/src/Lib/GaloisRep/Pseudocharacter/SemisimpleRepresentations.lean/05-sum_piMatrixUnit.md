@@ -39,15 +39,15 @@ content_hash: cbf1b38888f9
 - [`PiMatrix`](02-PiMatrix.md#frag-584dfbd8)
 
 **Used by:**
-- [`exists_piMatrix_retract`](13-exists_piMatrix_retract.md#frag-7ae87c01)
 - [`New.GaloisRep.jump_eq_zero_of_jump_eq_zero_of_trace_eq_one`](../../Main/CuspidalTypes.lean/10-New.GaloisRep.jump_eq_zero_of_jump_eq_zero_of_trace_eq_one.md#frag-94eb035d) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
+- [`exists_piMatrix_retract`](13-exists_piMatrix_retract.md#frag-7ae87c01)
 <!-- /frag:links -->
 
 <a id="frag-de3aa485"></a>
 ## 1 · `sum_piMatrixUnit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=200dbd149d4e noted=200dbd149d4e -->

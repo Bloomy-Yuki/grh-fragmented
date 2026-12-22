@@ -38,15 +38,15 @@ content_hash: 6edc7599644f
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`HasUniversalPoints.isBijective_of_isPullback`](44-HasUniversalPoints.isBijective_of_isPullback.md#frag-160257e9)
 - [`HasUniversalPoints`](43-HasUniversalPoints.md#frag-3f5593a0)
+- [`HasUniversalPoints.isBijective_of_isPullback`](44-HasUniversalPoints.isBijective_of_isPullback.md#frag-160257e9)
 <!-- /frag:links -->
 
 <a id="frag-64837f24"></a>
 ## 1 · `IsUnivPoint` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a683ac6be132 noted=a683ac6be132 -->

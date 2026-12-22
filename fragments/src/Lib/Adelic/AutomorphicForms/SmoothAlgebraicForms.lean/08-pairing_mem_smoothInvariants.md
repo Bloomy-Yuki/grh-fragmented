@@ -41,6 +41,7 @@ content_hash: d41137dc41db
 - [`Space.weightRep`](04-Space.weightRep-and-6-more.md#frag-20ed14ca)
 - [`Space.forms`](07-Space.forms-and-1-more.md#frag-b8d69e42)
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`smoothInvariants`](../../Hecke/ClassSums.lean/07-smoothInvariants.md#frag-3840e413) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`Γf`, `embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rightStabilizer`](../../Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
@@ -71,7 +72,7 @@ lemma pairing_mem_smoothInvariants
     (φ ψ : V.forms κ) :
     (fun g : Gf E n ↦ B (φ.val g) (ψ.val g)) ∈ smoothInvariants V.Γf := by
 ```
-<sub>`frag:8120cbbd` · L228–239 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space.weightRep`](04-Space.weightRep-and-6-more.md#frag-20ed14ca), [`Space.forms`](07-Space.forms-and-1-more.md#frag-b8d69e42), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Γf`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c)</sub>
+<sub>`frag:8120cbbd` · L228–239 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space.weightRep`](04-Space.weightRep-and-6-more.md#frag-20ed14ca), [`Space.forms`](07-Space.forms-and-1-more.md#frag-b8d69e42), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`smoothInvariants`](../../Hecke/ClassSums.lean/07-smoothInvariants.md#frag-3840e413), [`Γf`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

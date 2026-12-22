@@ -29,7 +29,7 @@
 | 17 | [`KummerChart.IsChartFor`](17-KummerChart.IsChartFor.md) | structure | 370–382 | — | — | ⬜ | *not described yet* |
 | 18 | [`exists_kummerChart`](18-exists_kummerChart.md) | lemma | 385–495 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HodgeTateForms.lean](../../Crystalline/HodgeTateForms.lean/README.md) · [Charts.lean](../Charts.lean/README.md)
+**Uses files:** [`src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`](../../Crystalline/HodgeTateForms.lean/README.md) · [`src/Lib/PadicHodge/Kisin/Charts.lean`](../Charts.lean/README.md)
 
-**Used by files:** [ArtinSchreierSequence.lean](../../ArtinSchreierSequence.lean/README.md) · [FixedRatios.lean](../../Crystalline/FixedRatios.lean/README.md)
+**Used by files:** [`src/Lib/PadicHodge/ArtinSchreierSequence.lean`](../../ArtinSchreierSequence.lean/README.md) · [`src/Lib/PadicHodge/Crystalline/FixedRatios.lean`](../../Crystalline/FixedRatios.lean/README.md)
 <!-- /frag:index -->

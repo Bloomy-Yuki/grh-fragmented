@@ -39,11 +39,11 @@ content_hash: 36b5a6cc0a2d
 - [`relFreeAb`, `relFreeAb.mk`](../Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`isFiniteLerayHirsch_iff_of_locally_bijective`](../../../PadicComparison/Duality/GoodPairs.lean/12-isFiniteLerayHirsch_iff_of_locally_bijective.md#frag-005d33b9) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`cohomology_eq_zero_of_locallyZero`](10-cohomology_eq_zero_of_locallyZero.md#frag-76d59e3b)
-- [`Theory.mulClass_congr_of_eq_on_zeros`](../../ProjectiveLine/ChernClass.lean/21-Theory.mulClass_congr_of_eq_on_zeros.md#frag-85a15042) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`shortExact_triple`](17-shortExact_triple.md#frag-8e016249)
+- [`Theory.mulClass_congr_of_eq_on_zeros`](../../ProjectiveLine/ChernClass.lean/21-Theory.mulClass_congr_of_eq_on_zeros.md#frag-85a15042) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`IdealFamily.isCohomEquiv_constToZeros`](../../TorsionTheories.lean/43-IdealFamily.isCohomEquiv_constToZeros.md#frag-b4143e4a) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`isFiniteLerayHirsch_iff_of_locally_bijective`](../../../PadicComparison/Duality/GoodPairs.lean/12-isFiniteLerayHirsch_iff_of_locally_bijective.md#frag-005d33b9) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`exists_move_kernel_of_eq_imp_eq`](../../../PadicComparison/Duality/LineIntegration.lean/08-exists_move_kernel_of_eq_imp_eq.md#frag-d8c96b56) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 36b5a6cc0a2d
 ## 1 · `relFreeAb.mem_of_mk_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=34cd8ef6cb41 noted=34cd8ef6cb41 -->

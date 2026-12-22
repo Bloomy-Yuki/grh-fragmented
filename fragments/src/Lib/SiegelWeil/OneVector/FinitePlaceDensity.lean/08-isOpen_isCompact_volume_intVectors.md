@@ -41,10 +41,10 @@ content_hash: d4fc3619e505
 - [`isOpen_intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/36-liftIntegralFn_map_subtype-and-2-more.md#frag-07321f0c) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`exists_step_function_extension`](../../../../New/Spanning/Frames/TopCorrelation.lean/06-exists_step_function_extension.md#frag-24ed0710) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`measurable_contentIndex`](14-measurable_contentIndex.md#frag-2f4d65ac)
 - [`IntegralPlace.isOpen_congruentPairs_and_isCompact_closure`](../../../../New/Spanning/Frames/StandardLevel.lean/06-IntegralPlace.isOpen_congruentPairs_and_isCompact_closure.md#frag-6ad14045) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`IntegralPlace.exists_measure_floorGroup_top`](../../../../New/Spanning/Frames/StandardLevel.lean/17-IntegralPlace.exists_measure_floorGroup_top.md#frag-7685be68) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`exists_step_function_extension`](../../../../New/Spanning/Frames/TopCorrelation.lean/06-exists_step_function_extension.md#frag-24ed0710) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`normDensity_indicator_eq_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/08-normDensity_indicator_eq_mul.md#frag-8de40a9e) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: d4fc3619e505
 ## 1 · `isOpen_isCompact_volume_intVectors` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cdb991f40e48 noted=cdb991f40e48 -->

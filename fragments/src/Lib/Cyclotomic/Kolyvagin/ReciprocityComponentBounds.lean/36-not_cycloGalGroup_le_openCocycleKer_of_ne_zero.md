@@ -56,7 +56,7 @@ content_hash: 1a0a4a605557
 ## 1 · `not_cycloGalGroup_le_openCocycleKer_of_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=285c59bf0b72 noted=285c59bf0b72 -->

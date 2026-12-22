@@ -47,21 +47,21 @@ content_hash: 0e3e7d2cc5fb
 - [`heckeSplit_comm_of_atPlace_mem`](11-heckeSplit_comm_of_atPlace_mem.md#frag-09741d43)
 
 **Used by:**
-- [`New.GaloisRep.IsTypeLevel.levelSpace_le_span`](../../../GaloisRep/Main/SplitCase.lean/14-New.GaloisRep.IsTypeLevel.levelSpace_le_span.md#frag-27b562a4) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.exists_eigenform_rank_one`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/03-New.GaloisRep.exists_eigenform_rank_one.md#frag-f687e888) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 - [`isCommutingHeckeFamily_of_isLocalRetraction`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/21-isCommutingHeckeFamily_of_isLocalRetraction.md#frag-48c7d831) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
-- [`IsMarked.scaledHeckeOperator`](../../../../New/UpperBound/Divisibility/MarkedPrimes.lean/25-IsMarked.scaledHeckeOperator.md#frag-496f09f3) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
-- [`principalHeckeSplit_mem_heckeAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/18-principalHeckeSplit_mem_heckeAlgebra.md#frag-a59e5845) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
-- [`heckePolyOnForms`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`New.GaloisRep.IsTypeLevel.levelSpace_le_span`](../../../GaloisRep/Main/SplitCase.lean/14-New.GaloisRep.IsTypeLevel.levelSpace_le_span.md#frag-27b562a4) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 - [`heckeSplit_comm`](15-heckeSplit_comm.md#frag-afdcf7fd)
 - [`heckeSplit_mem_principalForms`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/09-principalForms_le_sphericalAt-and-1-more.md#frag-ba2f30c5) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
-- [`New.GaloisRep.exists_eigenform_rank_one`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/03-New.GaloisRep.exists_eigenform_rank_one.md#frag-f687e888) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
+- [`principalHeckeSplit_mem_heckeAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/18-principalHeckeSplit_mem_heckeAlgebra.md#frag-a59e5845) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
+- [`IsMarked.scaledHeckeOperator`](../../../../New/UpperBound/Divisibility/MarkedPrimes.lean/25-IsMarked.scaledHeckeOperator.md#frag-496f09f3) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`heckePolyOnForms`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-6b3648f0"></a>
 ## 1 · `heckeSplit_mem_levelSpace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=07a64b3bd20f noted=07a64b3bd20f -->

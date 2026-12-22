@@ -39,8 +39,8 @@ content_hash: cac341c956f2
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_eq_of_blowup_glue_eq`](20-exists_eq_of_blowup_glue_eq.md#frag-6a9c3169)
 - [`surjective_blowup_difference`](19-surjective_blowup_difference.md#frag-fd90aacd)
+- [`exists_eq_of_blowup_glue_eq`](20-exists_eq_of_blowup_glue_eq.md#frag-6a9c3169)
 <!-- /frag:links -->
 
 <a id="frag-b36d3291"></a>

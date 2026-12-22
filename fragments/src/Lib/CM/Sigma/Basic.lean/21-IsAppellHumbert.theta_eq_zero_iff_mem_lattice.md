@@ -52,7 +52,7 @@ content_hash: 6881fd28f117
 ## 1 · `IsAppellHumbert.theta_eq_zero_iff_mem_lattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a1f5b5ed257c noted=a1f5b5ed257c -->

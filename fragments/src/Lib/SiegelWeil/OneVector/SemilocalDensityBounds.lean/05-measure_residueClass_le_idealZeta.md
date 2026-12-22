@@ -53,7 +53,7 @@ content_hash: 8f96cf4b9c97
 ## 1 · `measure_residueClass_le_idealZeta` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9f4716699e43 noted=9f4716699e43 -->

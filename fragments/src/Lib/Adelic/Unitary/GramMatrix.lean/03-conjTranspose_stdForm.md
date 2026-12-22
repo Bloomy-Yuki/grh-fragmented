@@ -40,8 +40,8 @@ content_hash: e653dbf46c0b
 - [`stdForm`](../Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`Space.isCocompact_radical`](../../AutomorphicForms/Cuspidality.lean/19-Space.isCocompact_radical.md#frag-8a70766b) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`Space.exists_mem_Gamma_adeleMatrix_mul_eq_radicalElem`](../../AutomorphicForms/Cuspidality.lean/17-Space.exists_mem_Gamma_adeleMatrix_mul_eq_radicalElem.md#frag-e7314a73) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`Space.isCocompact_radical`](../../AutomorphicForms/Cuspidality.lean/19-Space.isCocompact_radical.md#frag-8a70766b) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`isClosedEmbedding_radicalPoint`](../../../SiegelWeil/Tower/ConstantTerm.lean/13-isClosedEmbedding_radicalPoint.md#frag-f9c07629) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: e653dbf46c0b
 ## 1 · `conjTranspose_stdForm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5c63deffad08 noted=5c63deffad08 -->

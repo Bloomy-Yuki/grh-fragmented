@@ -38,17 +38,17 @@ content_hash: 356681e6dd92
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`entries_insert`, `IsSeparated.subset`](06-IsSeparated.subset-and-2-more.md#frag-07a82c54)
-- [`descentCentres`](../Rows.lean/37-descentCentres.md#frag-bd6bc47d) · `src/New/UpperBound/Objects/Rows.lean`
 - [`block`](03-block-and-6-more.md#frag-cb428f69)
+- [`IsSeparated.subset`, `entries_insert`](06-IsSeparated.subset-and-2-more.md#frag-0a7620a1)
 - [`gridCentres`](../Parameters.lean/30-gridCentres-and-1-more.md#frag-e15cb84e) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`descentCentres`](../Rows.lean/37-descentCentres.md#frag-bd6bc47d) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-9f0f3b5f"></a>
 ## 1 · `CentreSystem` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=efc2725b5e73 noted=efc2725b5e73 -->

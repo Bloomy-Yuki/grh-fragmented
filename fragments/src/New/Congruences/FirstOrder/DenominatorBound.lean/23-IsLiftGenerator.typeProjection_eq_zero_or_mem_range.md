@@ -59,9 +59,9 @@ content_hash: 9d3e83695ec8
 - [`span_mem_invtSubmodule_heckePolyOnForms`](22-span_mem_invtSubmodule_heckePolyOnForms.md#frag-dcda62a9)
 
 **Used by:**
-- [`exists_linearMap_eq_smul_mem_integralForms`](33-exists_linearMap_eq_smul_mem_integralForms.md#frag-15d42d92)
-- [`diagOp_typeProjection_eq_zero_of_mem_span`](32-diagOp_typeProjection_eq_zero_of_mem_span.md#frag-32e09be8)
 - [`span_isLiftGenerator_mem_invtSubmodule_typeProjection`](26-span_isLiftGenerator_mem_invtSubmodule_typeProjection.md#frag-3d816209)
+- [`diagOp_typeProjection_eq_zero_of_mem_span`](32-diagOp_typeProjection_eq_zero_of_mem_span.md#frag-32e09be8)
+- [`exists_linearMap_eq_smul_mem_integralForms`](33-exists_linearMap_eq_smul_mem_integralForms.md#frag-15d42d92)
 <!-- /frag:links -->
 
 <a id="frag-a3d8e470"></a>

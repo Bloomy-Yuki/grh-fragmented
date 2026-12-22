@@ -46,7 +46,7 @@ content_hash: 325cc94f2239
 ## 1 · `_root_.New.Fock.glOp_neg` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=050daedf57a5 noted=050daedf57a5 -->

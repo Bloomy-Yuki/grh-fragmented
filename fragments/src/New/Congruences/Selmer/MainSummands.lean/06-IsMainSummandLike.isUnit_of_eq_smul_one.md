@@ -48,7 +48,7 @@ content_hash: e5b57342a71a
 ## 1 · `IsMainSummandLike.isUnit_of_eq_smul_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8afbdf0706ab noted=8afbdf0706ab -->

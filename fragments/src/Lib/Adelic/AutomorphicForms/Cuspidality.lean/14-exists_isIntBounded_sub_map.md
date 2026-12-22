@@ -51,7 +51,7 @@ content_hash: 06f4b8c98b9b
 ## 1 · `exists_isIntBounded_sub_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=624c05acb092 noted=624c05acb092 -->

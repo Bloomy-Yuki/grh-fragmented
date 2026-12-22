@@ -43,15 +43,15 @@ content_hash: 28d0b98fa612
 - [`IsTameAtLevel.of_semiconj`](../TameActions.lean/13-IsTameAtLevel.of_semiconj.md#frag-98115e01) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
 
 **Used by:**
-- [`exists_isTwistedRoot_of_charpoly_eq`](11-exists_isTwistedRoot_of_charpoly_eq.md#frag-188ef24c)
 - [`exists_fixed_isUnit_pow_mul_one_add_mul_eq_pow`](09-exists_fixed_isUnit_pow_mul_one_add_mul_eq_pow.md#frag-2a548d21)
+- [`exists_isTwistedRoot_of_charpoly_eq`](11-exists_isTwistedRoot_of_charpoly_eq.md#frag-188ef24c)
 <!-- /frag:links -->
 
 <a id="frag-4391f421"></a>
 ## 1 · `isTameAtLevel_adjoinRoot_of_forall_mk_eq_mk_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=af172694b28f noted=af172694b28f -->

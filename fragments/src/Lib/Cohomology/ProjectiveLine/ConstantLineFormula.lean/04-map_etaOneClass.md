@@ -51,7 +51,7 @@ content_hash: e0202d05d62d
 ## 1 · `map_etaOneClass` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1fd57ccd25f2 noted=1fd57ccd25f2 -->

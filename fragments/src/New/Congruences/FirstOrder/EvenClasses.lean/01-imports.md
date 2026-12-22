@@ -38,15 +38,16 @@ content_hash: 87e40f4f8979
 **Depends on:**
 - [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`CMFieldWithRoot5040`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-8e7c1403) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/README.md)
+- [`src/Lib/General/NumberTheory/PadicLimitsValuation.lean`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/README.md)
+- [`src/New/Congruences/Selmer/AuxiliaryPrimes.lean`](../../Selmer/AuxiliaryPrimes.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-30e802ca"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f63515ef91e2 noted=f63515ef91e2 -->
@@ -59,10 +60,7 @@ import New.Congruences.Selmer.AuxiliaryPrimes
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-ba3c4e18"></a>

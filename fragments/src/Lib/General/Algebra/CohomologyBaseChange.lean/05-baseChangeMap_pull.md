@@ -53,7 +53,7 @@ content_hash: 2fe11ef56154
 ## 1 · `baseChangeMap_pull` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b4e3c6cb92da noted=b4e3c6cb92da -->

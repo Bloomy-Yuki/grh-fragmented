@@ -30,7 +30,7 @@
 | 18 | [`torsionIndex_dvd_submoduleIndex`](18-torsionIndex_dvd_submoduleIndex.md) | lemma | 405–444 | — | — | ⬜ | *not described yet* |
 | 19 | [`isotropicRowsIndex_mul_dvd_submoduleIndex`](19-isotropicRowsIndex_mul_dvd_submoduleIndex.md) | lemma | 447–537 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [BorderedDeterminant.lean](../BorderedDeterminant.lean/README.md)
+**Uses files:** [`src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`](../BorderedDeterminant.lean/README.md)
 
-**Used by files:** [LinkLattice.lean](../LinkLattice.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/LinkLattice.lean`](../LinkLattice.lean/README.md)
 <!-- /frag:index -->

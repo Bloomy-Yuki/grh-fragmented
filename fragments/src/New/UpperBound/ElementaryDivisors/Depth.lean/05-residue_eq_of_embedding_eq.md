@@ -46,7 +46,7 @@ content_hash: f7fe038c7bb7
 ## 1 · `residue_eq_of_embedding_eq` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f9cfee6b78be noted=f9cfee6b78be -->

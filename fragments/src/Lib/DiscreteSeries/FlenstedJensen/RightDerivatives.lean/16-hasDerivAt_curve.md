@@ -49,9 +49,9 @@ content_hash: 566bd9c41ea0
 - [`smoothMatrixFunctions.differentiable_coe`](03-smoothMatrixFunctions.differentiable_coe-and-4-more.md#frag-06f4d9ce)
 
 **Used by:**
+- [`hasDerivAt_rightDeriv_expU`](17-hasDerivAt_rightDeriv_expU.md#frag-d57f678c)
 - [`hasDerivAt_smear`](25-hasDerivAt_smear.md#frag-5f4b229c)
 - [`norm_dsCoeff_sub_le`](../SquareIntegrability.lean/39-norm_dsCoeff_sub_le.md#frag-90f79e7e) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`hasDerivAt_rightDeriv_expU`](17-hasDerivAt_rightDeriv_expU.md#frag-d57f678c)
 <!-- /frag:links -->
 
 <a id="frag-d942dc6c"></a>

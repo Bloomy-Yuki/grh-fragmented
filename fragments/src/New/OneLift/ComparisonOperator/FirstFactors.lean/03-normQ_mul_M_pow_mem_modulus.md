@@ -48,20 +48,20 @@ content_hash: fa9a0331a260
 - [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`weylGauge_denomBound_smul_pointKernel_le_one`](../../HeckeValues/AlgebraicPartIntegrality.lean/07-weylGauge_denomBound_smul_pointKernel_le_one.md#frag-4ef20dd9) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`exists_isIntegralMeasure_norm_sq_detPeriod`](../../../Congruences/Selmer/ClassSums.lean/09-exists_isIntegralMeasure_norm_sq_detPeriod.md#frag-55861ca8) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`liftDenominator_smul_lastPathEdgeDatum_mem_raises`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/04-liftDenominator_smul_lastPathEdgeDatum_mem_raises.md#frag-bde0a2bb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`generator_inv_mul_normQ_mul_star_mem`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/05-generator_inv_mul_normQ_mul_star_mem.md#frag-a29d48fb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`card_stdClasses_lastPathLevel_le`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/09-card_stdClasses_lastPathLevel_le.md#frag-c7924fea) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`firstFactorSize_sq_le_exp`](05-firstFactorSize_sq_le_exp.md#frag-5bfdf778)
 - [`exists_isIntegralAndSmall_leftSideSeries`](20-exists_isIntegralAndSmall_leftSideSeries.md#frag-95532724)
-- [`generator_inv_mul_normQ_mul_star_mem`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/05-generator_inv_mul_normQ_mul_star_mem.md#frag-a29d48fb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`liftDenominator_smul_lastPathEdgeDatum_mem_raises`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/04-liftDenominator_smul_lastPathEdgeDatum_mem_raises.md#frag-bde0a2bb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`card_stdClasses_lastPathLevel_le`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/09-card_stdClasses_lastPathLevel_le.md#frag-c7924fea) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`weylGauge_denomBound_smul_pointKernel_le_one`](../../HeckeValues/AlgebraicPartIntegrality.lean/07-weylGauge_denomBound_smul_pointKernel_le_one.md#frag-4ef20dd9) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 <!-- /frag:links -->
 
 <a id="frag-bcb682d8"></a>
 ## 1 · `normQ_mul_M_pow_mem_modulus` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=37662a3d1006 noted=37662a3d1006 -->

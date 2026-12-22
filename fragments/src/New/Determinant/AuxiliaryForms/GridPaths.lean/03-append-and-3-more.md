@@ -39,20 +39,20 @@ content_hash: 1fb490c72e6b
 - [`GridPath`](02-GridPath.md#frag-ed0c5eca)
 
 **Used by:**
-- [`squares_append`, `squares_row`, `bounds_of_mem_squares`, `squares_right_down_append`, `notMem_squares_down_right_append`](06-squares_append-and-4-more.md#frag-6e93f5ff)
-- [`formMap_append`, `edges_append`](../PathData.lean/40-edges_append-and-1-more.md#frag-86c2754e) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
-- [`edges_column`](../GridFirstColumns.lean/13-edges_column-and-1-more.md#frag-027d0a0e) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`column_of_lt`, `column_self`](04-column_self-and-2-more.md#frag-2136dcb6)
-- [`diagonalPeriodForm_tupleAction`](../GridFirstColumns.lean/11-diagonalPeriodForm_tupleAction.md#frag-2523fc6d) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`sum_firstPathDatum_mul`](../GridFirstColumns.lean/28-sum_firstPathDatum_mul.md#frag-46ed0cd7) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`formRep_formMap_column_tupleAction`](../GridFirstColumns.lean/10-formRep_formMap_column_tupleAction.md#frag-4dedebb1) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`transposedChain_eq_sum`](../GridFirstColumns.lean/19-transposedChain_eq_sum.md#frag-59363e1b) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`exists_diagonalPeriodForm_transposedChain_eq`](../GridFirstColumns.lean/30-exists_diagonalPeriodForm_transposedChain_eq.md#frag-6490664b) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`squares_append`, `squares_row`, `bounds_of_mem_squares`, `notMem_squares_down_right_append`, `squares_right_down_append`](06-squares_append-and-4-more.md#frag-6e93f5ff)
+- [`edges_append`, `formMap_append`](../PathData.lean/40-edges_append-and-1-more.md#frag-bc6ce3e7) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`disjoint_edges_column`](../GridFirstColumns.lean/03-disjoint_edges_column.md#frag-9cf9d905) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`formRep_formMap_column_tupleAction`](../GridFirstColumns.lean/10-formRep_formMap_column_tupleAction.md#frag-7fd5850d) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`diagonalPeriodForm_tupleAction`](../GridFirstColumns.lean/11-diagonalPeriodForm_tupleAction.md#frag-2523fc6d) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`edges_column`](../GridFirstColumns.lean/13-edges_column-and-1-more.md#frag-027d0a0e) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`transposedChain_eq_sum`](../GridFirstColumns.lean/19-transposedChain_eq_sum.md#frag-59363e1b) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`pairing_transposedChain_eq_sum`](../GridFirstColumns.lean/21-pairing_transposedChain_eq_sum.md#frag-d6a63806) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`sum_firstPathDatum_mul`](../GridFirstColumns.lean/28-sum_firstPathDatum_mul.md#frag-46ed0cd7) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`exists_diagonalPeriodForm_transposedChain_eq`](../GridFirstColumns.lean/30-exists_diagonalPeriodForm_transposedChain_eq.md#frag-6490664b) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`column_self`, `column_of_lt`](04-column_self-and-2-more.md#frag-88f24617)
+- [`eq_row`](05-eq_row.md#frag-749c7873)
 - [`edges_last`](../LastPath.lean/29-edges_last.md#frag-002a39b0) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`eq_row`](05-eq_row.md#frag-255516a8)
-- [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](../LastPath.lean/36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-25f1e4a0) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](../LastPath.lean/36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-fc929b26) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`isProportional_lastPathPeriod`](../LastPath.lean/37-isProportional_lastPathPeriod.md#frag-55abd114) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`Turn.squares_eq`](14-Turn.squares_eq.md#frag-1a44aa1d)
 <!-- /frag:links -->

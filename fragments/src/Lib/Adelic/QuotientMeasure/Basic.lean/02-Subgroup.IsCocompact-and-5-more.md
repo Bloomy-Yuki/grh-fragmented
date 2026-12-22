@@ -45,51 +45,51 @@ content_hash: d524bc8f9a13
 
 **Used by:**
 - [`fixesLeft_weightedSquareSum_and_eq_zero`](../../../../New/Spanning/Frames/OneFrame.lean/06-fixesLeft_weightedSquareSum_and_eq_zero.md#frag-a6529691) · `src/New/Spanning/Frames/OneFrame.lean`
-- [`exists_classIntegral_eq`](../../TraceFormula/TraceComparison.lean/11-exists_classIntegral_eq.md#frag-17097c80) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`integral_besselKernel_eq_zero_of_not_charsAgree`](../../../../New/Spanning/Unfolding/Climbing.lean/31-integral_besselKernel_eq_zero_of_not_charsAgree.md#frag-1e68bdb1) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`quotMeasure_bot`](22-quotMeasure_bot.md#frag-2119f985)
-- [`hasSum_amplitudeSum_of_cutoff`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/33-hasSum_amplitudeSum_of_cutoff.md#frag-44599912) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
-- [`IsCutoff.ae_cutoff_lt_top`](11-IsCutoff.ae_cutoff_lt_top.md#frag-4ba9d081)
+- [`isCutoff_chosenCutoff`, `lintegral_chosenCutoff_smul`, `measurable_chosenCutoff`](03-isCutoff_chosenCutoff-and-2-more.md#frag-8112671b)
 - [`identDistrib_orbitMeasure_of_unfold`](06-identDistrib_orbitMeasure_of_unfold.md#frag-5d12fd31)
-- [`exists_cutoff_classUnipotent`](../../../../New/Spanning/Unfolding/Setup.lean/25-exists_cutoff_classUnipotent.md#frag-68226984) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsCutoff.measurePreserving`](09-IsCutoff.measurePreserving.md#frag-79c06237)
 - [`identDistrib_orbitMeasure`](10-identDistrib_orbitMeasure.md#frag-7bd8dcb4)
-- [`integral_cutoff_swap`](../MovingTheQuotient.lean/03-integral_cutoff_swap.md#frag-7f1d5efc) · `src/Lib/Adelic/QuotientMeasure/MovingTheQuotient.lean`
-- [`isCutoff_chosenCutoff`, `lintegral_chosenCutoff_smul`, `measurable_chosenCutoff`](03-isCutoff_chosenCutoff-and-2-more.md#frag-8112671b)
-- [`isCutoff_sum_classWeight`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/24-isCutoff_sum_classWeight.md#frag-90150e76) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`lintegral_mul_eq_of_isCutoff`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/32-lintegral_mul_eq_of_isCutoff.md#frag-9d924922) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
-- [`amplitudeSum_eq_zero_of_not_charsAgree`](../../../../New/Spanning/Unfolding/Climbing.lean/32-amplitudeSum_eq_zero_of_not_charsAgree.md#frag-a5f18b6c) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`IsCutoff.integrable_orbitMeasure_iff`](../MovingTheQuotient.lean/02-IsCutoff.integrable_orbitMeasure_iff.md#frag-ab6a7152) · `src/Lib/Adelic/QuotientMeasure/MovingTheQuotient.lean`
-- [`exists_integral_besselMeasure_eq_sum`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/25-exists_integral_besselMeasure_eq_sum.md#frag-ade2d467) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`New.lintegral_tsum_block`](../IwasawaUnfolding.lean/07-New.lintegral_tsum_block.md#frag-b2b55c61) · `src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean`
-- [`sigmaFinite_orbitMeasure`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/03-sigmaFinite_orbitMeasure.md#frag-c963218a) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
-- [`orbitalIntegral_eq_prod_mul`](../../TraceFormula/TraceComparison.lean/07-orbitalIntegral_eq_prod_mul.md#frag-d14b2407) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`IsCutoff.ae_cutoff_lt_top`](11-IsCutoff.ae_cutoff_lt_top.md#frag-4ba9d081)
 - [`IsCutoff.integral_orbitMeasure`, `measurePreserving_orbitMeasure`](12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-ee51d200)
-- [`lintegral_eq_lintegral_orbit`](../../../../New/Spanning/RemainingTerms/SchurTest.lean/10-lintegral_eq_lintegral_orbit.md#frag-02958000) · `src/New/Spanning/RemainingTerms/SchurTest.lean`
-- [`New.cosetMeasure`](../UnfoldingInStages.lean/04-New.cosetMeasure.md#frag-0e0f5976) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
-- [`measurePreserving_pi_orbitMeasure`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/04-measurePreserving_pi_orbitMeasure.md#frag-4464df1a) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`quotMeasure_bot`](22-quotMeasure_bot.md#frag-2119f985)
+- [`New.lintegral_tsum_block`](../IwasawaUnfolding.lean/07-New.lintegral_tsum_block.md#frag-b2b55c61) · `src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean`
+- [`IsCutoff.integrable_orbitMeasure_iff`](../MovingTheQuotient.lean/02-IsCutoff.integrable_orbitMeasure_iff.md#frag-ab6a7152) · `src/Lib/Adelic/QuotientMeasure/MovingTheQuotient.lean`
+- [`integral_cutoff_swap`](../MovingTheQuotient.lean/03-integral_cutoff_swap.md#frag-7f1d5efc) · `src/Lib/Adelic/QuotientMeasure/MovingTheQuotient.lean`
+- [`orbitalIntegral_eq_prod_mul`](../../TraceFormula/TraceComparison.lean/07-orbitalIntegral_eq_prod_mul.md#frag-d14b2407) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`exists_classIntegral_eq`](../../TraceFormula/TraceComparison.lean/11-exists_classIntegral_eq.md#frag-17097c80) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`sigmaFinite_orbitMeasure`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/03-sigmaFinite_orbitMeasure.md#frag-c963218a) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`lintegral_mul_eq_of_isCutoff`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/32-lintegral_mul_eq_of_isCutoff.md#frag-9d924922) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`hasSum_amplitudeSum_of_cutoff`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/33-hasSum_amplitudeSum_of_cutoff.md#frag-44599912) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`integral_besselKernel_eq_zero_of_not_charsAgree`](../../../../New/Spanning/Unfolding/Climbing.lean/31-integral_besselKernel_eq_zero_of_not_charsAgree.md#frag-1e68bdb1) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`amplitudeSum_eq_zero_of_not_charsAgree`](../../../../New/Spanning/Unfolding/Climbing.lean/32-amplitudeSum_eq_zero_of_not_charsAgree.md#frag-a5f18b6c) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`isCutoff_sum_classWeight`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/24-isCutoff_sum_classWeight.md#frag-90150e76) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_integral_besselMeasure_eq_sum`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/25-exists_integral_besselMeasure_eq_sum.md#frag-ade2d467) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_cutoff_classUnipotent`](../../../../New/Spanning/Unfolding/Setup.lean/25-exists_cutoff_classUnipotent.md#frag-68226984) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`_root_.Subgroup.quotMeasure`](05-_root_.Subgroup.quotMeasure.md#frag-569ff6ed)
-- [`_root_.New.besselQuotMeasure`](../../../DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
-- [`IsBoundedMeasurable.identDistrib_norm_translate`](../../../DiscreteSeries/Bessel/SchurBound.lean/13-IsBoundedMeasurable.identDistrib_norm_translate.md#frag-71bba917) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
-- [`dense_of_ae_orbitMeasure`](13-dense_of_ae_orbitMeasure.md#frag-732c5861)
-- [`RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mul`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/21-RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mu.md#frag-7aa614c4) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`New.identDistrib_orbitMeasure_comp`](26-New.identDistrib_orbitMeasure_comp.md#frag-7ad6a986)
+- [`dense_of_ae_orbitMeasure`](13-dense_of_ae_orbitMeasure.md#frag-7fd9531e)
 - [`lintegral_orbitMeasure_lintegral`](14-lintegral_orbitMeasure_lintegral.md#frag-90e570f6)
+- [`New.identDistrib_orbitMeasure_comp`](26-New.identDistrib_orbitMeasure_comp.md#frag-c822b257)
 - [`New.identDistrib_orbitMeasure_mul_right`](27-New.identDistrib_orbitMeasure_mul_right.md#frag-adf9c6bc)
-- [`IsBoundedMeasurable.lintegral_sq_convolve_convolve_le`](../../../DiscreteSeries/Bessel/SchurBound.lean/29-IsBoundedMeasurable.lintegral_sq_convolve_convolve_le.md#frag-b1fde9fa) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
-- [`IsBoundedMeasurable.integrable_prod_translate`](../../../DiscreteSeries/Bessel/SchurBound.lean/14-IsBoundedMeasurable.integrable_prod_translate.md#frag-b47af70d) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`New.cosetMeasure`](../UnfoldingInStages.lean/04-New.cosetMeasure.md#frag-0e0f5976) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
 - [`New.integral_quotMeasure_eq_integral_cosetMeasure`](../UnfoldingInStages.lean/05-New.integral_quotMeasure_eq_integral_cosetMeasure.md#frag-ccfc2808) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
 - [`New.integral_quotMeasure_eq_integral_cosetMeasure_prod`](../UnfoldingInStages.lean/09-New.integral_quotMeasure_eq_integral_cosetMeasure_prod.md#frag-d9ae16a5) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
-- [`IsBoundedMeasurable.integral_inner_translate`](../../../DiscreteSeries/Bessel/SchurBound.lean/16-IsBoundedMeasurable.integral_inner_translate.md#frag-ec6ddd73) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`_root_.New.besselQuotMeasure`](../../../DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`IsBoundedMeasurable.identDistrib_norm_translate`](../../../DiscreteSeries/Bessel/SchurBound.lean/13-IsBoundedMeasurable.identDistrib_norm_translate.md#frag-71bba917) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`IsBoundedMeasurable.integrable_prod_translate`](../../../DiscreteSeries/Bessel/SchurBound.lean/14-IsBoundedMeasurable.integrable_prod_translate.md#frag-b47af70d) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
 - [`IsBoundedMeasurable.integral_inner_convolve`](../../../DiscreteSeries/Bessel/SchurBound.lean/15-IsBoundedMeasurable.integral_inner_convolve.md#frag-ef0ef428) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
-- [`_root_.New.Grading.exists_integral_eq_sum_over_cut`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/14-_root_.New.Grading.exists_integral_eq_sum_over_cut.md#frag-3c1fae5a) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
+- [`IsBoundedMeasurable.integral_inner_translate`](../../../DiscreteSeries/Bessel/SchurBound.lean/16-IsBoundedMeasurable.integral_inner_translate.md#frag-ec6ddd73) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`IsBoundedMeasurable.lintegral_sq_convolve_convolve_le`](../../../DiscreteSeries/Bessel/SchurBound.lean/29-IsBoundedMeasurable.lintegral_sq_convolve_convolve_le.md#frag-b1fde9fa) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mul`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/21-RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mu.md#frag-7aa614c4) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`lintegral_eq_lintegral_orbit`](../../../../New/Spanning/RemainingTerms/SchurTest.lean/10-lintegral_eq_lintegral_orbit.md#frag-02958000) · `src/New/Spanning/RemainingTerms/SchurTest.lean`
+- [`measurePreserving_pi_orbitMeasure`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/04-measurePreserving_pi_orbitMeasure.md#frag-4464df1a) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`hasCutoff_of_proper`](17-hasCutoff_of_proper.md#frag-a453c3e8)
 - [`hasCutoff_count`](21-instance-DiscreteTopology-.subgroupOf-N-and-5-more.md#frag-6125befb)
-- [`lintegral_enorm_sq`](../../../DiscreteSeries/Bessel/SchurBound.lean/05-lintegral_enorm_sq.md#frag-66a6c77b) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
 - [`New.lintegral_iwasawa`](../IwasawaUnfolding.lean/22-New.lintegral_iwasawa.md#frag-6ed7d740) · `src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean`
 - [`New.dense_eq_zero_of_integral_cosetMeasure_eq_zero`](../UnfoldingInStages.lean/06-New.dense_eq_zero_of_integral_cosetMeasure_eq_zero.md#frag-98534cdb) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
-- [`hasCutoff_of_proper`](17-hasCutoff_of_proper.md#frag-a453c3e8)
-- [`IsUnimodularHaar`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/03-IsUnimodularHaar.md#frag-f5d81281) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 - [`New.integral_quotMeasure_eq_zero_of_mean`](../UnfoldingInStages.lean/11-New.integral_quotMeasure_eq_zero_of_mean.md#frag-fcda5b26) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
+- [`lintegral_enorm_sq`](../../../DiscreteSeries/Bessel/SchurBound.lean/05-lintegral_enorm_sq.md#frag-66a6c77b) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`IsUnimodularHaar`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/03-IsUnimodularHaar.md#frag-f5d81281) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`_root_.New.Grading.exists_integral_eq_sum_over_cut`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/14-_root_.New.Grading.exists_integral_eq_sum_over_cut.md#frag-3c1fae5a) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
 <!-- /frag:links -->
 
 <a id="frag-b130f41b"></a>

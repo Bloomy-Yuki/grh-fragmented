@@ -45,7 +45,12 @@ content_hash: e4913b3d04f7
 - [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`proIwahori_le_blockParahoric`](../QuadraticRelation.lean/07-proIwahori_le_blockParahoric.md#frag-5203584b) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
 - [`isCompact_residuePreimage`](../ParahoricStructure.lean/09-isCompact_residuePreimage.md#frag-e42c5293) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`conj_diagGL_mulSingle_zero_mem_blockParahoric`](17-conj_diagGL_mulSingle_zero_mem_blockParahoric.md#frag-2b4aea47)
+- [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`compactMean_eq_self`, `compactMean_mem_levelSpace`](../../../Adelic/Hecke/ClassSums.lean/37-compactMean_mem_levelSpace-and-1-more.md#frag-3c0d57f8) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`apply_compactMean`](../../../Adelic/Hecke/ClassSums.lean/34-map_compactMean-and-2-more.md#frag-c57b9fee) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`map_compactMean_of_const`](../../../Adelic/Hecke/ClassSums.lean/35-map_compactMean_of_const.md#frag-02f08227) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`exists_clear_first_row`](15-exists_clear_first_row.md#frag-33fdea20)
 - [`heckeCoset_mulSingle_zero_eq`](../HeckeDegrees.lean/10-heckeCoset_mulSingle_zero_eq.md#frag-c77fbf0e) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 
@@ -150,7 +155,7 @@ end New.Patching
 
 end HeckeOnLineStabiliser
 ```
-<sub>`frag:b450de12` · L428–483 · uses [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`proIwahori_le_blockParahoric`](../QuadraticRelation.lean/07-proIwahori_le_blockParahoric.md#frag-5203584b), [`isCompact_residuePreimage`](../ParahoricStructure.lean/09-isCompact_residuePreimage.md#frag-e42c5293), [`conj_diagGL_mulSingle_zero_mem_blockParahoric`](17-conj_diagGL_mulSingle_zero_mem_blockParahoric.md#frag-2b4aea47), [`exists_clear_first_row`](15-exists_clear_first_row.md#frag-33fdea20), [`heckeCoset_mulSingle_zero_eq`](../HeckeDegrees.lean/10-heckeCoset_mulSingle_zero_eq.md#frag-c77fbf0e)</sub>
+<sub>`frag:b450de12` · L428–483 · uses [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`proIwahori_le_blockParahoric`](../QuadraticRelation.lean/07-proIwahori_le_blockParahoric.md#frag-5203584b), [`isCompact_residuePreimage`](../ParahoricStructure.lean/09-isCompact_residuePreimage.md#frag-e42c5293), [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`conj_diagGL_mulSingle_zero_mem_blockParahoric`](17-conj_diagGL_mulSingle_zero_mem_blockParahoric.md#frag-2b4aea47), [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

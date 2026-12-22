@@ -35,16 +35,15 @@ content_hash: f8a87748cddb
 <!-- frag:links -->
 **Source:** [`src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean` L2–59](../../../../../../src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean#L2-L59) · **File overview:** [FlagDensities.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`](../../Holomorphic/HighestVectorExtension.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-1fddeef9"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=54a7304106b2 noted=54a7304106b2 -->
@@ -55,10 +54,7 @@ import Lib.DiscreteSeries.Holomorphic.HighestVectorExtension
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-9f6a637b"></a>

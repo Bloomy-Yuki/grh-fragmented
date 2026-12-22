@@ -40,13 +40,13 @@ content_hash: a25da227edbb
 - [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
 
 **Used by:**
-- [`isProportional_of_columnPeriod`](19-isProportional_of_columnPeriod.md#frag-0f96092e)
 - [`edges_downPath`, `edges_rightPath`](13-edges_downPath-and-1-more.md#frag-68744bc5)
-- [`exists_transfersPeriods_diagonal`](27-exists_transfersPeriods_diagonal.md#frag-96f4b73b)
 - [`columnPeriod`](14-columnPeriod.md#frag-a737d22b)
+- [`isProportional_of_columnPeriod`](19-isProportional_of_columnPeriod.md#frag-0f96092e)
 - [`columnPeriod_eq_mul_rowPeriod`](26-columnPeriod_eq_mul_rowPeriod.md#frag-eb988b30)
-- [`IsProportional.exists_rowPeriod_eq_mul`](20-IsProportional.exists_rowPeriod_eq_mul.md#frag-3363b0d3)
+- [`exists_transfersPeriods_diagonal`](27-exists_transfersPeriods_diagonal.md#frag-96f4b73b)
 - [`rowPeriod`](15-rowPeriod.md#frag-e0591bfb)
+- [`IsProportional.exists_rowPeriod_eq_mul`](20-IsProportional.exists_rowPeriod_eq_mul.md#frag-3363b0d3)
 <!-- /frag:links -->
 
 <a id="frag-aa985d5e"></a>

@@ -42,76 +42,76 @@ content_hash: 5a1aea7551df
 - [`map_id`, `map_comp`](../../Etale/Basic.lean/33-map_id-and-2-more.md#frag-d4746a98) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`etaAt_swap`](../../ProjectiveLine/TiltedLineFormula.lean/18-etaAt_swap.md#frag-01f4732c) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`hasLineFormula_of_isTodaCancellation`](../../ProjectiveLine/TiltedLineFormula.lean/20-hasLineFormula_of_isTodaCancellation.md#frag-0577e243) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`instance [HasFlatValues F] : IsExactFunctor (abTensor F)`](07-instance-HasFlatValues-F-IsExactFunctor-abTensor-F.md#frag-079dcac2)
-- [`mulClassOp`](../../../PadicComparison/Duality/GoodPairs.lean/13-mulClassOp.md#frag-0b9c3b23) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`instance {C : Type 1} [Category C] {F A : AbFunctor C} [Has…`](../../ProjectiveLine/PerfectLine.lean/02-instance-C-Type-1-Category-C-F-A-AbFunctor-C-Has.md#frag-0c847353) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
-- [`IsTensorClass`](../../TorsionTheories.lean/05-IsTensorClass.md#frag-0cc5a6e2) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`snocRel.reindexWitness_comp_split`](../GrothendieckSymbol.lean/32-snocRel.reindexWitness_comp_split.md#frag-0fb45353) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`Comparison.pull_cup`](34-Comparison.pull_cup.md#frag-12c2b611)
-- [`comp_etaAt`](../../ProjectiveLine/ChernClass.lean/53-comp_etaAt.md#frag-22c8bb7d) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`eq_zero_of_cup_eq_zero_of_isTodaCancellation`](../../PointClass/ProjectiveNonvanishing.lean/22-eq_zero_of_cup_eq_zero_of_isTodaCancellation.md#frag-25ea226e) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`instance [HasFlatValues F] : IsExactFunctor (abTensor.flip…`](08-instance-HasFlatValues-F-IsExactFunctor-abTensor.flip.md#frag-2c54ac5e)
-- [`etaAt_naturality`](../../ProjectiveLine/ChernClass.lean/54-etaAt_naturality.md#frag-2fb61a2d) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`TorsionCoeff.tateAction_comm`](../../ProjectiveLine/ChernClass.lean/17-TorsionCoeff.tateAction_comm.md#frag-30529181) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`isLerayHirschBasis_lineBasis_of_injective`](../../ProjectiveLine/TiltedLineFormula.lean/19-isLerayHirschBasis_lineBasis_of_injective.md#frag-345aef5a) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`TotalH.cup_comp_homClass_left`, `TotalH.cup_comp_homClass_right`](28-TotalH.cup_comp_homClass_left-and-1-more.md#frag-356d269c)
-- [`Theory.mulClass_congr_of_eq_on_zeros`](../../ProjectiveLine/ChernClass.lean/21-Theory.mulClass_congr_of_eq_on_zeros.md#frag-357fe474) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`_root_.CategoryTheory.Functor.mulPairing`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-3711217f) · `src/Lib/Cohomology/Hodge/Site.lean`
-- [`isLerayHirschBasis_lineBasis_of_basis`](../../ProjectiveLine/ConstantLineFormula.lean/02-isLerayHirschBasis_lineBasis_of_basis.md#frag-39a15332) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`TorsionCoeff.mulClass_apply`](../../ProjectiveLine/ChernClass.lean/19-TorsionCoeff.mulClass_apply.md#frag-3fff4596) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`exists_isTensorClass`](../../TorsionTheories.lean/06-exists_isTensorClass.md#frag-47e6210b) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`TorsionCoeff.pullbackAlong_tensorPoint_comp_tateAction`](../../ProjectiveLine/ChernClass.lean/16-TorsionCoeff.pullbackAlong_tensorPoint_comp_tateAction.md#frag-4846fde8) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`symbolClass_succ`](../GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`relFreeAb.prod`](../../Etale/RelativeChains.lean/25-relFreeAb.prod.md#frag-4bad2638) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
-- [`TorsionCoeff.mulClass`](../../ProjectiveLine/ChernClass.lean/18-TorsionCoeff.mulClass.md#frag-4bddb45f) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`instance : (abTensor.flip F).Additive`, `instance : (abTensor F).Additive`](06-HasFlatValues-and-3-more.md#frag-4e561b0d)
-- [`cup_map`](31-cup_map.md#frag-5283c422)
 - [`freeAb.prod`](../../Etale/RelativeChains.lean/06-freeAb.prod.md#frag-55c08af3) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
-- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`HodgeTatePair.cross`](../../../PadicComparison/HodgeTate/Map.lean/22-HodgeTatePair.cross.md#frag-586db465) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`TorsionCoeff.tateAction`](../../ProjectiveLine/ChernClass.lean/14-TorsionCoeff.tateAction.md#frag-5d62c9c2) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_true`](../../../PadicComparison/HodgeTate/Map.lean/24-HodgeTatePair.cup_comp_tensorContractionCocycle_-_true.md#frag-68602604) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`snocRel.split`](../GrothendieckSymbol.lean/31-snocRel.split.md#frag-686ca244) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`pullbackAlong_cross_sectionEquiv`](../Kunneth.lean/03-pullbackAlong_cross_sectionEquiv.md#frag-7a9b392d) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
-- [`tensorPoint`](../../TorsionTheories.lean/03-tensorPoint.md#frag-7dea7f1f) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`TorsionCoeff.etaTensor`](../../ProjectiveLine/ChernClass.lean/40-etaClass-and-1-more.md#frag-81533347) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_false`](../../../PadicComparison/HodgeTate/Map.lean/25-HodgeTatePair.cup_comp_tensorContractionCocycle_-_false.md#frag-8603ae28) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`etaTensorClass_of_hasFlatValues`](../../ProjectiveLine/ChernClass.lean/46-etaTensorClass_of_hasFlatValues.md#frag-87fd11e5) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`HodgeTatePair.tensorContractionCocycle`](../../../PadicComparison/HodgeTate/Map.lean/23-HodgeTatePair.tensorContractionCocycle.md#frag-89fdd9f5) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`abTensor_shortExact`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/06-abTensor_shortExact.md#frag-8b5eea04) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
-- [`pullbackAlong_tensorPoint_mulClass`](../../ProjectiveLine/ChernClass.lean/55-pullbackAlong_tensorPoint_mulClass.md#frag-9055e9da) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`hasLineFormula_of_lerayHirsch_ne_zero`](../../ProjectiveLine/ConstantLineFormula.lean/14-hasLineFormula_of_lerayHirsch_ne_zero.md#frag-91d68b19) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`etaTensorClass`](../../ProjectiveLine/ChernClass.lean/42-etaTensorClass.md#frag-9d8f1344) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`TotalH.cup`](27-TotalH.cup.md#frag-9dc12ac0)
-- [`exists_basis_forms_lerayHirsch`](../Kunneth.lean/04-exists_basis_forms_lerayHirsch.md#frag-a453de62) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
-- [`snocRel.detTensor`](../GrothendieckSymbol.lean/33-snocRel.detTensor.md#frag-a4cac604) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`sliceEquiv`](../../TorsionTheories.lean/18-sliceEquiv.md#frag-a83f1f84) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`etaTensorClass_naturality`](../../ProjectiveLine/ChernClass.lean/43-etaTensorClass_naturality-and-1-more.md#frag-aa414d4a) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`TorsionCoeff.mulClass_naturality`](../../ProjectiveLine/ChernClass.lean/20-TorsionCoeff.mulClass_naturality.md#frag-b06a048b) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`TotalH.cup_of`](30-TotalH.cup_of.md#frag-b0acb4be)
-- [`snocRel.exists_detTensor_boundary_eq`](../GrothendieckSymbol.lean/34-snocRel.exists_detTensor_boundary_eq.md#frag-b2c86dd7) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`TensorClassFamily`](../../TorsionTheories.lean/04-TensorClassFamily.md#frag-b4641183) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`hodgeTateMap_cup`](../../../PadicComparison/HodgeTate/Map.lean/28-hodgeTateMap_cup.md#frag-b79007e3) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`relFreeAb.prod`](../../Etale/RelativeChains.lean/25-relFreeAb.prod.md#frag-4bad2638) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`abTensor_hom_ext`](05-abTensor_hom_ext.md#frag-babb4b55)
-- [`cross_comp_eq_comp_cross`](../Kunneth.lean/05-cross_comp_eq_comp_cross.md#frag-bbcd7888) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
-- [`bijective_lerayHirsch_reprBy`](../Kunneth.lean/06-bijective_lerayHirsch_reprBy.md#frag-c45b324a) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
-- [`abTensor_flip_map_app_comp_eq_zero`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/05-abTensor_flip_map_app_comp_eq_zero.md#frag-c4a20879) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
-- [`subsingleton_H_cokernel_gluing`](../../ProjectiveLine/PerfectLine.lean/25-subsingleton_H_cokernel_gluing.md#frag-d4b52e46) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
-- [`HodgeTatePair.tensorContractionCocycle_comp_wedgePairing`](../../../PadicComparison/HodgeTate/Map.lean/26-HodgeTatePair.tensorContractionCocycle_comp_wedgePairing.md#frag-d9258207) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`pullbackAlong_tensorPoint_comp_eq_self`](../../PointClass/ProjectiveNonvanishing.lean/18-pullbackAlong_tensorPoint_comp_eq_self.md#frag-e3fa5ab2) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`hasLineFormula_tiltTheory`](../../ProjectiveLine/TiltedLineFormula.lean/24-hasLineFormula_tiltTheory.md#frag-ecf7052f) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`kunneth`](../Kunneth.lean/07-kunneth.md#frag-f5f3b829) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`instance : (abTensor F).Additive`, `instance : (abTensor.flip F).Additive`](06-HasFlatValues-and-3-more.md#frag-641eabd3)
+- [`instance [HasFlatValues F] : IsExactFunctor (abTensor F)`](07-instance-HasFlatValues-F-IsExactFunctor-abTensor-F.md#frag-079dcac2)
+- [`instance [HasFlatValues F] : IsExactFunctor (abTensor.flip…`](08-instance-HasFlatValues-F-IsExactFunctor-abTensor.flip.md#frag-2c54ac5e)
+- [`TotalH.cup`](27-TotalH.cup.md#frag-9dc12ac0)
+- [`TotalH.cup_comp_homClass_left`, `TotalH.cup_comp_homClass_right`](28-TotalH.cup_comp_homClass_left-and-1-more.md#frag-356d269c)
 - [`cup`](29-cup.md#frag-ff232eb4)
+- [`TotalH.cup_of`](30-TotalH.cup_of.md#frag-b0acb4be)
+- [`cup_map`](31-cup_map.md#frag-5283c422)
+- [`Comparison.pull_cup`](34-Comparison.pull_cup.md#frag-12c2b611)
+- [`snocRel.split`](../GrothendieckSymbol.lean/31-snocRel.split.md#frag-686ca244) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`snocRel.reindexWitness_comp_split`](../GrothendieckSymbol.lean/32-snocRel.reindexWitness_comp_split.md#frag-0fb45353) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`snocRel.detTensor`](../GrothendieckSymbol.lean/33-snocRel.detTensor.md#frag-a4cac604) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`snocRel.exists_detTensor_boundary_eq`](../GrothendieckSymbol.lean/34-snocRel.exists_detTensor_boundary_eq.md#frag-b2c86dd7) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`symbolClass_succ`](../GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`pullbackAlong_cross_sectionEquiv`](../Kunneth.lean/03-pullbackAlong_cross_sectionEquiv.md#frag-7a9b392d) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`exists_basis_forms_lerayHirsch`](../Kunneth.lean/04-exists_basis_forms_lerayHirsch.md#frag-a453de62) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`cross_comp_eq_comp_cross`](../Kunneth.lean/05-cross_comp_eq_comp_cross.md#frag-d9ea1ac4) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`bijective_lerayHirsch_reprBy`](../Kunneth.lean/06-bijective_lerayHirsch_reprBy.md#frag-d6d3f44d) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`kunneth`](../Kunneth.lean/07-kunneth.md#frag-f5f3b829) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`_root_.CategoryTheory.Functor.mulPairing`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-3711217f) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`pullbackAlong_tensorPoint_comp_eq_self`](../../PointClass/ProjectiveNonvanishing.lean/18-pullbackAlong_tensorPoint_comp_eq_self.md#frag-e3fa5ab2) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`eq_zero_of_cup_eq_zero_of_isTodaCancellation`](../../PointClass/ProjectiveNonvanishing.lean/22-eq_zero_of_cup_eq_zero_of_isTodaCancellation.md#frag-25ea226e) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`TorsionCoeff.tateAction`](../../ProjectiveLine/ChernClass.lean/14-TorsionCoeff.tateAction.md#frag-5d62c9c2) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`TorsionCoeff.pullbackAlong_tensorPoint_comp_tateAction`](../../ProjectiveLine/ChernClass.lean/16-TorsionCoeff.pullbackAlong_tensorPoint_comp_tateAction.md#frag-4846fde8) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`TorsionCoeff.tateAction_comm`](../../ProjectiveLine/ChernClass.lean/17-TorsionCoeff.tateAction_comm.md#frag-30529181) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`TorsionCoeff.mulClass`](../../ProjectiveLine/ChernClass.lean/18-TorsionCoeff.mulClass.md#frag-4bddb45f) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`TorsionCoeff.mulClass_apply`](../../ProjectiveLine/ChernClass.lean/19-TorsionCoeff.mulClass_apply.md#frag-3fff4596) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`TorsionCoeff.mulClass_naturality`](../../ProjectiveLine/ChernClass.lean/20-TorsionCoeff.mulClass_naturality.md#frag-b06a048b) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`Theory.mulClass_congr_of_eq_on_zeros`](../../ProjectiveLine/ChernClass.lean/21-Theory.mulClass_congr_of_eq_on_zeros.md#frag-357fe474) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`TorsionCoeff.etaTensor`](../../ProjectiveLine/ChernClass.lean/40-etaClass-and-1-more.md#frag-81533347) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`etaTensorClass`](../../ProjectiveLine/ChernClass.lean/42-etaTensorClass.md#frag-9d8f1344) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`etaTensorClass_naturality`](../../ProjectiveLine/ChernClass.lean/43-etaTensorClass_naturality-and-1-more.md#frag-aa414d4a) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`etaTensorClass_of_hasFlatValues`](../../ProjectiveLine/ChernClass.lean/46-etaTensorClass_of_hasFlatValues.md#frag-87fd11e5) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`comp_etaAt`](../../ProjectiveLine/ChernClass.lean/53-comp_etaAt.md#frag-22c8bb7d) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`etaAt_naturality`](../../ProjectiveLine/ChernClass.lean/54-etaAt_naturality.md#frag-2fb61a2d) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`pullbackAlong_tensorPoint_mulClass`](../../ProjectiveLine/ChernClass.lean/55-pullbackAlong_tensorPoint_mulClass.md#frag-9055e9da) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`isLerayHirschBasis_lineBasis_of_basis`](../../ProjectiveLine/ConstantLineFormula.lean/02-isLerayHirschBasis_lineBasis_of_basis.md#frag-39a15332) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`hasLineFormula_of_lerayHirsch_ne_zero`](../../ProjectiveLine/ConstantLineFormula.lean/14-hasLineFormula_of_lerayHirsch_ne_zero.md#frag-91d68b19) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`instance {C : Type 1} [Category C] {F A : AbFunctor C} [Has…`](../../ProjectiveLine/PerfectLine.lean/02-instance-C-Type-1-Category-C-F-A-AbFunctor-C-Has.md#frag-0c847353) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`subsingleton_H_cokernel_gluing`](../../ProjectiveLine/PerfectLine.lean/25-subsingleton_H_cokernel_gluing.md#frag-d4b52e46) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`etaAt_swap`](../../ProjectiveLine/TiltedLineFormula.lean/18-etaAt_swap.md#frag-46d03939) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`isLerayHirschBasis_lineBasis_of_injective`](../../ProjectiveLine/TiltedLineFormula.lean/19-isLerayHirschBasis_lineBasis_of_injective.md#frag-345aef5a) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`hasLineFormula_of_isTodaCancellation`](../../ProjectiveLine/TiltedLineFormula.lean/20-hasLineFormula_of_isTodaCancellation.md#frag-0577e243) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`hasLineFormula_tiltTheory`](../../ProjectiveLine/TiltedLineFormula.lean/24-hasLineFormula_tiltTheory.md#frag-ecf7052f) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`tensorPoint`](../../TorsionTheories.lean/03-tensorPoint.md#frag-7dea7f1f) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`TensorClassFamily`](../../TorsionTheories.lean/04-TensorClassFamily.md#frag-b4641183) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`IsTensorClass`](../../TorsionTheories.lean/05-IsTensorClass.md#frag-0cc5a6e2) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`exists_isTensorClass`](../../TorsionTheories.lean/06-exists_isTensorClass.md#frag-47e6210b) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`sliceEquiv`](../../TorsionTheories.lean/18-sliceEquiv.md#frag-a83f1f84) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`mulClassOp`](../../../PadicComparison/Duality/GoodPairs.lean/13-mulClassOp.md#frag-0b9c3b23) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`abTensor_flip_map_app_comp_eq_zero`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/05-abTensor_flip_map_app_comp_eq_zero.md#frag-c4a20879) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
+- [`abTensor_shortExact`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/06-abTensor_shortExact.md#frag-8b5eea04) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
 - [`wedgePairing`](../../../PadicComparison/HodgeTate/Map.lean/12-wedgePairing.md#frag-ff73f22f) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`HodgeTatePair.cross`](../../../PadicComparison/HodgeTate/Map.lean/22-HodgeTatePair.cross.md#frag-586db465) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`HodgeTatePair.tensorContractionCocycle`](../../../PadicComparison/HodgeTate/Map.lean/23-HodgeTatePair.tensorContractionCocycle.md#frag-89fdd9f5) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_true`](../../../PadicComparison/HodgeTate/Map.lean/24-HodgeTatePair.cup_comp_tensorContractionCocycle_-_true.md#frag-68602604) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_false`](../../../PadicComparison/HodgeTate/Map.lean/25-HodgeTatePair.cup_comp_tensorContractionCocycle_-_false.md#frag-8603ae28) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`HodgeTatePair.tensorContractionCocycle_comp_wedgePairing`](../../../PadicComparison/HodgeTate/Map.lean/26-HodgeTatePair.tensorContractionCocycle_comp_wedgePairing.md#frag-d9258207) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`hodgeTateMap_cup`](../../../PadicComparison/HodgeTate/Map.lean/28-hodgeTateMap_cup.md#frag-bf67d518) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-4cb1b054"></a>
 ## 1 · `abTensor` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c03d65f50e52 noted=c03d65f50e52 -->

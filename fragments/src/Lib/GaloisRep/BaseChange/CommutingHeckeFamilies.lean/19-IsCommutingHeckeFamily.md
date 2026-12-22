@@ -42,17 +42,17 @@ content_hash: 920e2fa34a52
 - [`heckeFamily`](18-IsHeckeProduct-and-1-more.md#frag-875cf702)
 
 **Used by:**
-- [`IsTransferLevel.exists_isCommutingHeckeFamily_comap`](../PrimeDegreeTransfer.lean/25-IsTransferLevel.exists_isCommutingHeckeFamily_comap.md#frag-3363a44f) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`trace_restrict_heckeFamily_ne_zero_of_hasNonzeroTraceAround`](../PrimeDegreeTransfer.lean/18-trace_restrict_heckeFamily_ne_zero_of_hasNonzeroTraceAround.md#frag-46b4504a) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`isCommutingHeckeFamily_of_isLocalRetraction`](21-isCommutingHeckeFamily_of_isLocalRetraction.md#frag-84013210)
-- [`exists_isHeckeFunctionRelation`](22-exists_isHeckeFunctionRelation.md#frag-958cca0b)
+- [`exists_isHeckeFunctionRelation`](22-exists_isHeckeFunctionRelation.md#frag-fabf0689)
+- [`trace_restrict_heckeFamily_ne_zero_of_hasNonzeroTraceAround`](../PrimeDegreeTransfer.lean/18-trace_restrict_heckeFamily_ne_zero_of_hasNonzeroTraceAround.md#frag-46b4504a) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`IsTransferLevel.exists_isCommutingHeckeFamily_comap`](../PrimeDegreeTransfer.lean/25-IsTransferLevel.exists_isCommutingHeckeFamily_comap.md#frag-3363a44f) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 <!-- /frag:links -->
 
 <a id="frag-e1c1b1a2"></a>
 ## 1 · `IsCommutingHeckeFamily` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c7955070fd31 noted=c7955070fd31 -->

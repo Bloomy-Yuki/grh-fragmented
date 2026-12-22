@@ -40,8 +40,8 @@ content_hash: daab22085690
 - [`weightedSum_apply`](35-weightedSum_apply-and-1-more.md#frag-7cb28241)
 
 **Used by:**
-- [`weightedSum_indLine_mem_levelSpace`](../TiedTraces.lean/29-weightedSum_indLine_mem_levelSpace.md#frag-0ca4e89c) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`map_sub_one_mul_weightedSum_valMinAbs`](43-map_sub_one_mul_weightedSum_valMinAbs.md#frag-7bfc5651)
+- [`weightedSum_indLine_mem_levelSpace`](../TiedTraces.lean/29-weightedSum_indLine_mem_levelSpace.md#frag-0ca4e89c) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`lineRep_mul_eq_self`](../TiedTraces.lean/32-lineRep_mul_eq_self.md#frag-ad75036e) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: daab22085690
 ## 1 · `mul_weightedSum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8448825a620c noted=8448825a620c -->

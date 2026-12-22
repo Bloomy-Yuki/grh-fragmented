@@ -44,8 +44,8 @@ content_hash: f0827ec0c7df
 - [`mem_unipotent`](15-mem_unipotent.md#frag-3a78f48a)
 
 **Used by:**
-- [`IsEquivariant.eq_sourceFn`](../Equivariant.lean/28-IsEquivariant.eq_sourceFn.md#frag-2bb1de2c) · `src/Lib/Weil/Periods/Equivariant.lean`
 - [`isEquivariant_sourceFn`](../Equivariant.lean/27-isEquivariant_sourceFn.md#frag-6b3453ed) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`IsEquivariant.eq_sourceFn`](../Equivariant.lean/28-IsEquivariant.eq_sourceFn.md#frag-2bb1de2c) · `src/Lib/Weil/Periods/Equivariant.lean`
 - [`mul_constTermAtStringMap_unipotent_mul`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/11-mul_constTermAtStringMap_unipotent_mul.md#frag-a20ee373) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: f0827ec0c7df
 ## 1 · `hasDegreeGe_two_of_odd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d9f2aa27dcd5 noted=d9f2aa27dcd5 -->

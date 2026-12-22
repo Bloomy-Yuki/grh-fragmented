@@ -54,15 +54,15 @@ content_hash: 153b175cde3f
 - [`IsIntMatrix.mul`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-12b7b623) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`integral_thetaSmall_lineRadical_eq_mul_thetaSmall`](14-integral_thetaSmall_lineRadical_eq_mul_thetaSmall.md#frag-2a86b3cb)
 - [`homSlice_localDatum_stdColDatum`](12-homSlice_localDatum_stdColDatum.md#frag-5af3d834)
+- [`integral_thetaSmall_lineRadical_eq_mul_thetaSmall`](14-integral_thetaSmall_lineRadical_eq_mul_thetaSmall.md#frag-2a86b3cb)
 <!-- /frag:links -->
 
 <a id="frag-5223d7f7"></a>
 ## 1 · `stdColDatum_mul_transpose_mem_schwartzBruhat` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3e0aa7ef9f07 noted=3e0aa7ef9f07 -->

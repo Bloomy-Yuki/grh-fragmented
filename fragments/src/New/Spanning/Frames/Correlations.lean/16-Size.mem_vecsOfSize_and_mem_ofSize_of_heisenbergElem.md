@@ -56,7 +56,7 @@ content_hash: 3b9639b358ff
 ## 1 · `Size.mem_vecsOfSize_and_mem_ofSize_of_heisenbergElem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c58676d9f365 noted=c58676d9f365 -->

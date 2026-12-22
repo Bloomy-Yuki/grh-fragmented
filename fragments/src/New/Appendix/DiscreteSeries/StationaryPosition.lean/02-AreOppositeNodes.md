@@ -38,25 +38,25 @@ content_hash: 0916e8679b61
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`AreOppositeNodes.linearIndependent_positionVec`](27-AreOppositeNodes.linearIndependent_positionVec.md#frag-14be9f1e)
-- [`alternatingSignForm_polyVec_X_pow_mul_X_pow_mul`](07-alternatingSignForm_polyVec_X_pow_mul_X_pow_mul.md#frag-25050da3)
-- [`eval_nodal_ne_zero`, `polyVec_nodal_ne_zero`, `eval_nodal_pos`, `neg_one_pow_mul_eval_nodal_pos`](04-mul_polyVec-and-7-more.md#frag-2a514901)
-- [`IsSteep.gram_positionIsometry_inr`](29-IsSteep.gram_positionIsometry_inr.md#frag-31f37cc7)
+- [`neg_one_pow_mul_eval_nodal_pos`, `eval_nodal_ne_zero`, `eval_nodal_pos`, `polyVec_nodal_ne_zero`](04-mul_polyVec-and-7-more.md#frag-fb1f9fde)
 - [`alternatingSignForm_polyVec`](05-alternatingSignForm_polyVec.md#frag-8e5b8762)
-- [`isometryScale_mul_alternatingSignForm`](10-isometryScale_mul_alternatingSignForm.md#frag-99f6ee1d)
 - [`alternatingSignForm_polyVec_X_pow_mul`](06-alternatingSignForm_polyVec_X_pow_mul.md#frag-a9e5e7c3)
-- [`IsSteep.exists_isStationary`](35-IsSteep.exists_isStationary.md#frag-d5c6be1e)
-- [`alternatingSignForm_polyVec_nodal_erase`](09-alternatingSignForm_polyVec_nodal_erase.md#frag-e5bab32b)
-- [`IsSteep.isPosition`](30-IsSteep.isPosition.md#frag-ed27cca5)
+- [`alternatingSignForm_polyVec_X_pow_mul_X_pow_mul`](07-alternatingSignForm_polyVec_X_pow_mul_X_pow_mul.md#frag-25050da3)
 - [`alternatingSignForm_polyVec_erase_X_pow_mul`](08-alternatingSignForm_polyVec_erase_X_pow_mul.md#frag-f64ba819)
+- [`alternatingSignForm_polyVec_nodal_erase`](09-alternatingSignForm_polyVec_nodal_erase.md#frag-e5bab32b)
+- [`isometryScale_mul_alternatingSignForm`](10-isometryScale_mul_alternatingSignForm.md#frag-99f6ee1d)
+- [`AreOppositeNodes.linearIndependent_positionVec`](27-AreOppositeNodes.linearIndependent_positionVec.md#frag-14be9f1e)
 - [`IsSteep.gram_positionVec`](28-IsSteep.gram_positionVec.md#frag-fdda6cad)
+- [`IsSteep.gram_positionIsometry_inr`](29-IsSteep.gram_positionIsometry_inr.md#frag-31f37cc7)
+- [`IsSteep.isPosition`](30-IsSteep.isPosition.md#frag-ed27cca5)
+- [`IsSteep.exists_isStationary`](35-IsSteep.exists_isStationary.md#frag-d5c6be1e)
 <!-- /frag:links -->
 
 <a id="frag-db3d5de4"></a>
 ## 1 · `AreOppositeNodes` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=612455403806 noted=612455403806 -->

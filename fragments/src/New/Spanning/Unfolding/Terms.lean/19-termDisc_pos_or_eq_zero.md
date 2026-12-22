@@ -42,16 +42,16 @@ content_hash: 8a494c8c61db
 - [`map_termDisc_eq_norm`](17-map_termDisc_eq_norm.md#frag-3fc77b32)
 
 **Used by:**
+- [`HasCellRank.termDisc_eq_mul_linkIsometry_symm`](../../RemainingTerms/LinkVectors.lean/13-HasCellRank.termDisc_eq_mul_linkIsometry_symm.md#frag-c7c82cbc) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
 - [`eq_one_of_mul_eq_mul_of_termDisc_ne_zero`](../../RemainingTerms/Size.lean/10-eq_one_of_mul_eq_mul_of_termDisc_ne_zero.md#frag-24531b73) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`termDisc_eq_zero_iff_exists`](../Link.lean/52-termDisc_eq_zero_iff_exists.md#frag-81b2ed6f) · `src/New/Spanning/Unfolding/Link.lean`
-- [`HasCellRank.termDisc_eq_mul_linkIsometry_symm`](../../RemainingTerms/LinkVectors.lean/13-HasCellRank.termDisc_eq_mul_linkIsometry_symm.md#frag-c7c82cbc) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
 <!-- /frag:links -->
 
 <a id="frag-bb292f64"></a>
 ## 1 · `termDisc_pos_or_eq_zero` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9de14f1d7c8b noted=9de14f1d7c8b -->

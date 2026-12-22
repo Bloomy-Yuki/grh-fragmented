@@ -50,7 +50,7 @@ content_hash: c8be04718c2c
 ## 1 · `instance : Fact (χ.comp (levelOf.reduction S.placeAt H) =ᶠ[…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=488f422719cd noted=488f422719cd -->

@@ -53,7 +53,7 @@ content_hash: f630fa961834
 ## 1 · `card_le_gap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b9218cd25d21 noted=b9218cd25d21 -->

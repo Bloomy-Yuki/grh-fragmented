@@ -44,16 +44,16 @@ content_hash: d555bdd57040
 - [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`filling_fits`](../../../Spanning/Unfolding/FillingAdmissible.lean/02-filling_fits.md#frag-2ab1c3ad) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`exists_poincareAt_eq_poincareMap_comp`](../../../Spanning/Unfolding/SeriesPeriod.lean/28-exists_poincareAt_eq_poincareMap_comp.md#frag-312c1f4c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`exists_spaceY_xFin_eq`](16-exists_spaceY_xFin_eq.md#frag-90bc5b0b)
-- [`exists_space_isStd_of_le_and_gram_eq_of_lt`](13-exists_space_isStd_of_le_and_gram_eq_of_lt.md#frag-98c09117)
+- [`filling_fits`](../../../Spanning/Unfolding/FillingAdmissible.lean/02-filling_fits.md#frag-4a38336f) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`sourceFormCoords`](../../../Spanning/Unfolding/FillingAdmissible.lean/04-sourceFormCoords.md#frag-a5d8780a) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`exists_poincareAt_eq_poincareMap_comp`](../../../Spanning/Unfolding/SeriesPeriod.lean/28-exists_poincareAt_eq_poincareMap_comp.md#frag-312c1f4c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_space_isStd_of_le_and_gram_eq_of_lt`](13-exists_space_isStd_of_le_and_gram_eq_of_lt.md#frag-da5b8d01)
+- [`exists_spaceY_xFin_eq`](16-exists_spaceY_xFin_eq.md#frag-90bc5b0b)
+- [`latticeScale_two_mul`](../../Seesaw/GoodDatum.lean/07-isScalingAtM_one-and-2-more.md#frag-e0e4bfbb) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 - [`isAdmissibleEval_doubleLiftEvalY`](../../Seesaw/GoodDatum.lean/08-isAdmissibleEval_doubleLiftEvalY.md#frag-b5e07b70) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 - [`spansLattice_gradingY`](../../Seesaw/LevelIdeles.lean/06-spansLattice_gradingY.md#frag-c828a529) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
-- [`latticeScale_two_mul`](../../Seesaw/GoodDatum.lean/07-isScalingAtM_one-and-2-more.md#frag-e0e4bfbb) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`gradingY`](../../Seesaw/EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`spaceY_gram_eq`](15-isStd_spaceY_of_le-and-1-more.md#frag-7f37684d)
+- [`gradingY`](../../Seesaw/EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 <!-- /frag:links -->
 
 <a id="frag-76c8572d"></a>

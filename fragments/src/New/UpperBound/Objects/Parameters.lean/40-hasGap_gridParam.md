@@ -43,19 +43,19 @@ content_hash: 8833577c6f3e
 - [`two_mul_gap_le_abs_gridParam_sub`](39-two_mul_gap_le_abs_gridParam_sub.md#frag-d50489da)
 
 **Used by:**
-- [`hasGap_signsY_paramW`](../Rows.lean/25-instance-D.spaceW-D.m-.IsStd-and-1-more.md#frag-21c09565) · `src/New/UpperBound/Objects/Rows.lean`
-- [`New.Data.exists_eq_zero_of_orthogonal_gridLevelForms`](../../../Determinant/AuxiliaryForms/DeepLevelVanishing.lean/20-New.Data.exists_eq_zero_of_orthogonal_gridLevelForms.md#frag-698bc3f9) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`New.Data.abs_targetParameter_sub_lowestKType_le_and_eq`](../../../Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/02-New.Data.abs_targetParameter_sub_lowestKType_le_and_eq.md#frag-7281c452) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
-- [`isHCParam_paramY`](../Rows.lean/30-isHCParam_paramY.md#frag-7d6dfb8d) · `src/New/UpperBound/Objects/Rows.lean`
+- [`New.Data.exists_eq_zero_of_orthogonal_gridLevelForms`](../../../Determinant/AuxiliaryForms/DeepLevelVanishing.lean/20-New.Data.exists_eq_zero_of_orthogonal_gridLevelForms.md#frag-698bc3f9) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`exists_isLiftWeight_isHCParam`](../../../Determinant/AuxiliaryForms/LastPath.lean/11-exists_isLiftWeight_isHCParam.md#frag-a8a707cf) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`isConjKernelPair_gridKernel`](../../../Determinant/AuxiliaryForms/PathData.lean/15-isConjKernelPair_gridKernel.md#frag-b9420410) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`hasGap_signsY_paramW`](../Rows.lean/25-instance-D.spaceW-D.m-.IsStd-and-1-more.md#frag-21c09565) · `src/New/UpperBound/Objects/Rows.lean`
+- [`isHCParam_paramY`](../Rows.lean/30-isHCParam_paramY.md#frag-7d6dfb8d) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-4b9ed18d"></a>
 ## 1 · `hasGap_gridParam` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7dae694fffbc noted=7dae694fffbc -->

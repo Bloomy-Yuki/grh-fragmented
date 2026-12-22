@@ -52,29 +52,29 @@ content_hash: b1be67336238
 - [`H.smul_eq_push`](../../../Cohomology/Etale/Basic.lean/28-H.smul_eq_push.md#frag-b3261c7d) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`New.Variety.linearIndepOn_hodgeTateMap_pointClass`](../../../Cohomology/PointClass/LinearIndependence.lean/20-New.Variety.linearIndepOn_hodgeTateMap_pointClass.md#frag-08da7e1a) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`projSpace.exists_relative_point_class`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/12-projSpace.exists_relative_point_class.md#frag-0d5ec070) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`hodgeTateMap_symbolClass`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/07-hodgeTateMap_symbolClass.md#frag-26af07b5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`New.Variety.ellAdicCohom.woods_hole`](../../../Cohomology/WoodsHole.lean/05-New.Variety.ellAdicCohom.woods_hole.md#frag-290e5c25) · `src/Lib/Cohomology/WoodsHole.lean`
-- [`New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero`](../../../Cohomology/WoodsHole.lean/04-New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero.md#frag-2e40cb1c) · `src/Lib/Cohomology/WoodsHole.lean`
-- [`hodgeTateMap_scale`](21-hodgeTateMap_scale.md#frag-491ad733)
-- [`hodgeTateMap_map`](20-hodgeTateMap_map.md#frag-549c3870)
-- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`projSpace.exists_hodgeTateMap_pointClass_line`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-6815950f) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/25-New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne.md#frag-69f555d7) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`hodgeTateMap_galois_twist`](../GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-6b082012) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`PairRestrictBijective.exists_hodgeTateMap_eq`](32-PairRestrictBijective.exists_hodgeTateMap_eq.md#frag-76a44552)
-- [`New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet`](../../../Cohomology/PointClass/LinearIndependence.lean/17-New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet.md#frag-9f2d6803) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`hodgeTateMap_cup`](28-hodgeTateMap_cup.md#frag-bf67d518)
-- [`New.Variety.exists_hasHodgeTateWeight`](../PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-efac18c5) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet`](../../../Cohomology/PointClass/LinearIndependence.lean/17-New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet.md#frag-c387d5cc) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`New.Variety.exists_map_separating_class`](../../../Cohomology/PointClass/LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f81e65ec) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.linearIndepOn_hodgeTateMap_pointClass`](../../../Cohomology/PointClass/LinearIndependence.lean/20-New.Variety.linearIndepOn_hodgeTateMap_pointClass.md#frag-50fabe4d) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`hodgeTateMap_symbolClass`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/07-hodgeTateMap_symbolClass.md#frag-9687f2db) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.exists_relative_point_class`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/12-projSpace.exists_relative_point_class.md#frag-0d5ec070) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.exists_hodgeTateMap_pointClass_line`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-6815950f) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/25-New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne.md#frag-8a6b0b39) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-b7adad86) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero`](../../../Cohomology/WoodsHole.lean/04-New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero.md#frag-2f930d76) · `src/Lib/Cohomology/WoodsHole.lean`
+- [`New.Variety.ellAdicCohom.woods_hole`](../../../Cohomology/WoodsHole.lean/05-New.Variety.ellAdicCohom.woods_hole.md#frag-290e5c25) · `src/Lib/Cohomology/WoodsHole.lean`
+- [`hodgeTateMap_galois_twist`](../GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-6b082012) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`hodgeTateMap_map`](20-hodgeTateMap_map.md#frag-549c3870)
+- [`hodgeTateMap_scale`](21-hodgeTateMap_scale.md#frag-491ad733)
+- [`hodgeTateMap_cup`](28-hodgeTateMap_cup.md#frag-bf67d518)
+- [`PairRestrictBijective.exists_hodgeTateMap_eq`](32-PairRestrictBijective.exists_hodgeTateMap_eq.md#frag-76a44552)
+- [`New.Variety.exists_hasHodgeTateWeight`](../PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-efac18c5) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-6a86489d"></a>
 ## 1 · `hodgeTateMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eac2ea70ef75 noted=eac2ea70ef75 -->

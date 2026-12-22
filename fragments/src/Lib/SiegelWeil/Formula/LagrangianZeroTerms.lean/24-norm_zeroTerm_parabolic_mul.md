@@ -51,9 +51,9 @@ content_hash: 562679d63070
 - [`zeroTerm_lagrangian_eq_theta`](12-zeroTerm_lagrangian_eq_theta.md#frag-1e63eca7)
 
 **Used by:**
+- [`exists_zeroTerm_normalisedTorus_le`](28-exists_zeroTerm_normalisedTorus_le.md#frag-fdc354bc)
 - [`exists_summable_zeroTerm_bound`](../WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-40493978) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm`](../WeilRange.lean/12-New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm.md#frag-e96b43e4) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`exists_zeroTerm_normalisedTorus_le`](28-exists_zeroTerm_normalisedTorus_le.md#frag-fdc354bc)
 <!-- /frag:links -->
 
 <a id="frag-a185390c"></a>

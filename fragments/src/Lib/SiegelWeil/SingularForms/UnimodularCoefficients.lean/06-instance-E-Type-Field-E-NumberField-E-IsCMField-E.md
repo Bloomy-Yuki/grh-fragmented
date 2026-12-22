@@ -48,7 +48,7 @@ content_hash: 252f2e74d26a
 ## 1 · `instance {E : Type} [Field E] [NumberField E] [IsCMField E]…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e2f15a2e0d47 noted=e2f15a2e0d47 -->

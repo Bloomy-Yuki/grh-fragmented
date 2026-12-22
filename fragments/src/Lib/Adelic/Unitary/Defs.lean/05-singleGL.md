@@ -41,22 +41,22 @@ content_hash: e136fa7de44b
 - [`singleAdele`](../../Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`evalAt_singleGL_of_ne`](07-evalAt_singleGL_of_ne.md#frag-408e158a)
+- [`evalAt_star_singleGL`](14-evalAt_star_singleGL.md#frag-89812487)
+- [`singleGL_mul_star_singleGL_inv_mem_U`](16-singleGL_mul_star_singleGL_inv_mem_U.md#frag-d7bc0918)
+- [`ofSplitPlace`](17-ofSplitPlace.md#frag-e556a9c1)
+- [`New.scalarFin_divStar_locIdele`](../../../GaloisRep/Main/AttachedRepresentations.lean/16-New.continuous_scalarFin_divStar-and-1-more.md#frag-e47bfc7f) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`val_inv_conjAtSplit`](../../../Shimura/HeckeTower/Model.lean/18-val_inv_centralScalar-and-1-more.md#frag-096ff1e5) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`invHeckeIsogeny_mem_GUPlus`](../../../Shimura/HeckeTower/Model.lean/19-invHeckeIsogeny_mem_GUPlus.md#frag-23391fa4) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`singleGL_mul_star_singleGL_inv_mem_U`](16-singleGL_mul_star_singleGL_inv_mem_U.md#frag-2b789d02)
-- [`evalAt_singleGL_of_ne`](07-evalAt_singleGL_of_ne.md#frag-408e158a)
-- [`vacuumCoeff_ofSplitPlace_uniformizer_zpow`](../../../SiegelWeil/RallisInner/SharpData.lean/31-vacuumCoeff_ofSplitPlace_uniformizer_zpow.md#frag-517f9bb3) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`evalAt_star_singleGL`](14-evalAt_star_singleGL.md#frag-89812487)
 - [`glMultiplier_singleGL_uniformizer_zpow`](../../../SiegelWeil/RallisInner/SharpData.lean/29-glMultiplier_singleGL_uniformizer_zpow.md#frag-b6239941) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`New.scalarFin_divStar_locIdele`](../../../GaloisRep/Main/AttachedRepresentations.lean/16-New.continuous_scalarFin_divStar-and-1-more.md#frag-e47bfc7f) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
-- [`ofSplitPlace`](17-ofSplitPlace.md#frag-e556a9c1)
+- [`vacuumCoeff_ofSplitPlace_uniformizer_zpow`](../../../SiegelWeil/RallisInner/SharpData.lean/31-vacuumCoeff_ofSplitPlace_uniformizer_zpow.md#frag-517f9bb3) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 <!-- /frag:links -->
 
 <a id="frag-54bc06f7"></a>
 ## 1 · `singleGL` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e49757d4aa90 noted=e49757d4aa90 -->

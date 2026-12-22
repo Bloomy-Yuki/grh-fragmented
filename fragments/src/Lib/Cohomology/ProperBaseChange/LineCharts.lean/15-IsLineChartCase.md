@@ -48,7 +48,7 @@ content_hash: bf4ad2857cdf
 ## 1 · `IsLineChartCase` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=46d063316880 noted=46d063316880 -->

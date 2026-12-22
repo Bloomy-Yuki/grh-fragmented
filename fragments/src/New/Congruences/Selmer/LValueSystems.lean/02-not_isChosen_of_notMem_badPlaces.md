@@ -56,7 +56,7 @@ content_hash: 3cf4f92b8f67
 ## 1 · `not_isChosen_of_notMem_badPlaces` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d96c476ec77b noted=d96c476ec77b -->

@@ -47,10 +47,10 @@ content_hash: 3c99da782732
 - [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
+- [`IsThetaProduct`](07-IsThetaProduct.md#frag-b270e041)
+- [`IsThetaProduct.theta_eq_one`](08-IsThetaProduct.theta_eq_one.md#frag-803b9e46)
 - [`exists_isThetaProduct`](09-exists_isThetaProduct.md#frag-4a38a739)
 - [`exists_mul_vacElem_integral_bounded`](13-exists_mul_vacElem_integral_bounded.md#frag-7aaba4f1)
-- [`IsThetaProduct.theta_eq_one`](08-IsThetaProduct.theta_eq_one.md#frag-803b9e46)
-- [`IsThetaProduct`](07-IsThetaProduct.md#frag-b270e041)
 - [`IsThetaProduct.isJetConjugate_of_map_taylorAtZero_eq`](30-IsThetaProduct.isJetConjugate_of_map_taylorAtZero_eq.md#frag-b3d5e14b)
 - [`exists_isJetConjugate_translates`](31-exists_isJetConjugate_translates.md#frag-c015c68a)
 - [`map_zetaLinearSeries`](28-map_zetaLinearSeries.md#frag-4b25b3a5)

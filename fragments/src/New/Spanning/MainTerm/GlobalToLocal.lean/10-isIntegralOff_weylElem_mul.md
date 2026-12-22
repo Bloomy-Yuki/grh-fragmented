@@ -52,7 +52,7 @@ content_hash: f1ecea4593d9
 ## 1 · `isIntegralOff_weylElem_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dc263e0cb45a noted=dc263e0cb45a -->

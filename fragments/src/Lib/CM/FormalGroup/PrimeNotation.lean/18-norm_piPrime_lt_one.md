@@ -43,23 +43,23 @@ content_hash: 3337a16684e2
 - [`piPrimeValuation_pos`](05-piPrimeValuation_self-and-6-more.md#frag-3eea94f4)
 
 **Used by:**
-- [`norm_eq_one_of_piPrimeInt_dvd_sub_one`](../../../../New/Derivatives/Sharpness/OneCurve.lean/17-norm_eq_one_of_piPrimeInt_dvd_sub_one.md#frag-02fb0467) · `src/New/Derivatives/Sharpness/OneCurve.lean`
-- [`norm_coeff_exponentSeries_sub_le`](../../../../New/Derivatives/FormalGroup/Exponent.lean/22-norm_coeff_exponentSeries_sub_le.md#frag-11b32c2d) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`norm_piPrime_le_norm_natCast`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/06-norm_piPrime_le_norm_natCast.md#frag-15fbfb1c) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`norm_piPrime_le_norm_sqrt_neg`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/05-norm_piPrime_le_norm_sqrt_neg.md#frag-27b4f2c3) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 - [`not_isUnit_piPrimeInt`](../FormalParameter.lean/02-mem_normPairClosure_of_pow_eq_one-and-3-more.md#frag-3f645673) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`exists_scaled_formalParam`](../FormalParameter.lean/09-exists_scaled_formalParam.md#frag-50111827) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
-- [`instance : Nontrivial (valRingCp p ⧸ Ideal.span {(piPrimeIn…`](../../../../New/Derivatives/FormalGroup/Exponent.lean/27-instance-Nontrivial-valRingCp-p-Ideal.span-piPrime-and-1-more.md#frag-85e658cb) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`norm_coeff_smul_negLogTheta_sub_rescale_le`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/10-norm_coeff_smul_negLogTheta_sub_rescale_le.md#frag-b8281ec2) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`norm_piPrime_pow_div_le`](../../../../New/Derivatives/FormalGroup/Exponent.lean/11-norm_piPrime_pow_div_le.md#frag-f70e51d5) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`piPrimeInt`](20-piPrimeInt.md#frag-fdc0cb97)
+- [`norm_piPrime_pow_div_le`](../../../../New/Derivatives/FormalGroup/Exponent.lean/11-norm_piPrime_pow_div_le.md#frag-f70e51d5) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`norm_coeff_exponentSeries_sub_le`](../../../../New/Derivatives/FormalGroup/Exponent.lean/22-norm_coeff_exponentSeries_sub_le.md#frag-11b32c2d) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`instance : Nontrivial (valRingCp p ⧸ Ideal.span {(piPrimeIn…`](../../../../New/Derivatives/FormalGroup/Exponent.lean/27-instance-Nontrivial-valRingCp-p-Ideal.span-piPrime-and-1-more.md#frag-85e658cb) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`norm_piPrime_le_norm_sqrt_neg`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/05-norm_piPrime_le_norm_sqrt_neg.md#frag-27b4f2c3) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`norm_piPrime_le_norm_natCast`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/06-norm_piPrime_le_norm_natCast.md#frag-15fbfb1c) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`norm_coeff_smul_negLogTheta_sub_rescale_le`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/10-norm_coeff_smul_negLogTheta_sub_rescale_le.md#frag-b8281ec2) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`norm_eq_one_of_piPrimeInt_dvd_sub_one`](../../../../New/Derivatives/Sharpness/OneCurve.lean/17-norm_eq_one_of_piPrimeInt_dvd_sub_one.md#frag-02fb0467) · `src/New/Derivatives/Sharpness/OneCurve.lean`
 <!-- /frag:links -->
 
 <a id="frag-28614247"></a>
 ## 1 · `norm_piPrime_lt_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ed73a008ea7d noted=ed73a008ea7d -->

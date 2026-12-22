@@ -46,7 +46,7 @@ content_hash: 51990df95420
 ## 1 · `IsCompleteTorsionFree.isLocalHom_pdQuotientMk` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=46b8f37bfe32 noted=46b8f37bfe32 -->

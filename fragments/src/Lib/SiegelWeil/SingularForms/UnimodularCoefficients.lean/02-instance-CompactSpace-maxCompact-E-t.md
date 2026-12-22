@@ -46,7 +46,7 @@ content_hash: 401c5128e286
 ## 1 · `instance : CompactSpace (maxCompact E t)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=392b6e760f88 noted=392b6e760f88 -->

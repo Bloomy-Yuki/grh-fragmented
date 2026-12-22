@@ -41,8 +41,8 @@ content_hash: 55fd4638505b
 - [`reduction`, `principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`mem_reducedImage_besselU_iff_exists_termsOver`](48-mem_reducedImage_besselU_iff_exists_termsOver.md#frag-022e8d1c)
 - [`prod_wave_eq_star_unipotentChar`](45-prod_wave_eq_star_unipotentChar.md#frag-864216b7)
+- [`mem_reducedImage_besselU_iff_exists_termsOver`](48-mem_reducedImage_besselU_iff_exists_termsOver.md#frag-022e8d1c)
 - [`exists_besselS_mem_termsOver`](49-exists_besselS_mem_termsOver.md#frag-f9a44890)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 55fd4638505b
 ## 1 · `mem_termsOver_reduction_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=16e9383a6757 noted=16e9383a6757 -->

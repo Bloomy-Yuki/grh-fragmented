@@ -41,11 +41,11 @@ content_hash: cf0caccea226
 - [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)
 
 **Used by:**
-- [`singleAdele_mem_Ô`](../../../SiegelWeil/NeighbourLattices.lean/02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-377403c5) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
-- [`map_heckeSplit_comap`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/06-map_heckeSplit_comap.md#frag-594b16b3) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`evalAt_singleGL`](../../Unitary/Defs.lean/06-evalAt_singleGL.md#frag-ebe92c12) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`IsNeighbourVector.exists_mul_add_eq_one`](../../../SiegelWeil/NeighbourLattices.lean/20-IsNeighbourVector.exists_mul_add_eq_one.md#frag-2e24695c) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
+- [`map_heckeSplit_comap`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/06-map_heckeSplit_comap.md#frag-594b16b3) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`singleAdele_mem_Ô`](../../../SiegelWeil/NeighbourLattices.lean/02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-377403c5) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
 - [`evalAt_singleGL_of_ne`](../../Unitary/Defs.lean/07-evalAt_singleGL_of_ne.md#frag-408e158a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsNeighbourVector.exists_mul_add_eq_one`](../../../SiegelWeil/NeighbourLattices.lean/20-IsNeighbourVector.exists_mul_add_eq_one.md#frag-2e24695c) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
 - [`IsNeighbourVector.exists_mapsNeighbour`](../../../SiegelWeil/NeighbourLattices.lean/23-IsNeighbourVector.exists_mapsNeighbour.md#frag-eb468d9a) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
 <!-- /frag:links -->
 

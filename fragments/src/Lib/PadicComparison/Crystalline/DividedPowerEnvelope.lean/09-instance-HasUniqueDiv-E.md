@@ -44,7 +44,7 @@ content_hash: 1fccc4e081f7
 ## 1 · `instance : HasUniqueDiv E` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=139872724a7b noted=139872724a7b -->

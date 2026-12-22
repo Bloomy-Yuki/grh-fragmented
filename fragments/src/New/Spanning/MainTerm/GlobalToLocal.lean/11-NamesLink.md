@@ -45,15 +45,15 @@ content_hash: 9dc293869428
 - [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`exists_amplitudeSum_eq_sum_cosetAmplitude`](16-exists_amplitudeSum_eq_sum_cosetAmplitude.md#frag-b03ee9ef)
 - [`linkSecondMoment_isOpenElement_le`](../EnergyEstimate.lean/16-linkSecondMoment_isOpenElement_le.md#frag-f8f0d6ab) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
+- [`exists_amplitudeSum_eq_sum_cosetAmplitude`](16-exists_amplitudeSum_eq_sum_cosetAmplitude.md#frag-b03ee9ef)
 <!-- /frag:links -->
 
 <a id="frag-d8499601"></a>
 ## 1 · `NamesLink` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=68d19a335c5f noted=68d19a335c5f -->

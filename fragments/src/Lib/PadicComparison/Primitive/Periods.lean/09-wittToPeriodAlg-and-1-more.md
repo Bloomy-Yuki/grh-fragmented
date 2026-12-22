@@ -48,9 +48,9 @@ content_hash: 0c01f85d73e5
 - [`primitiveMap`](../PeriodCoefficients.lean/19-oFlatLocConst-and-1-more.md#frag-9970f707) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 
 **Used by:**
-- [`exists_primitive_period_comparison`](14-exists_primitive_period_comparison.md#frag-22f839d7)
-- [`primitivePeriodMap_app_tmul`](10-primitivePeriodMap_app_tmul.md#frag-28aec163)
 - [`coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed`](../../HodgeTate/PeriodMap.lean/04-coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed.md#frag-c764669c) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`primitivePeriodMap_app_tmul`](10-primitivePeriodMap_app_tmul.md#frag-28aec163)
+- [`exists_primitive_period_comparison`](14-exists_primitive_period_comparison.md#frag-22f839d7)
 - [`primitivePeriodMap_isBijective`](13-primitivePeriodMap_isBijective.md#frag-d0be4651)
 <!-- /frag:links -->
 

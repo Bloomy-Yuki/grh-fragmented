@@ -50,7 +50,7 @@ content_hash: 561fba4953f1
 ## 1 · `apply_colVector` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=733989cd7f61 noted=733989cd7f61 -->

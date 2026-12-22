@@ -38,19 +38,19 @@ content_hash: 4eeafd94bc59
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`mul_toCol`](11-joinCol_inl-and-7-more.md#frag-51677770)
 - [`toCol_apply`, `measurePreserving_toCol`](07-toCol_apply-and-1-more.md#frag-639f6cb1)
+- [`toCorner`](08-toCorner.md#frag-ef875fd3)
 - [`toCorner_apply`](09-toCorner_apply-and-1-more.md#frag-6d528b35)
 - [`joinCol`](10-joinCol.md#frag-cbfc6846)
+- [`mul_toCol`](11-joinCol_inl-and-7-more.md#frag-51677770)
 - [`LeGramFibre.append_vector`](../GramFibre.lean/13-LeGramFibre.append_vector.md#frag-e180a52f) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
-- [`toCorner`](08-toCorner.md#frag-ef875fd3)
 <!-- /frag:links -->
 
 <a id="frag-7c72c346"></a>
 ## 1 · `toCol` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0f679fa0b69f noted=0f679fa0b69f -->

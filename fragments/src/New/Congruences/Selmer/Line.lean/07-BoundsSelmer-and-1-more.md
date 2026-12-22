@@ -43,10 +43,10 @@ content_hash: 3c8d493b1f75
 - [`selmerAtPoint`](../OneSystem.lean/21-selmerAtPoint.md#frag-c29df41b) · `src/New/Congruences/Selmer/OneSystem.lean`
 
 **Used by:**
-- [`twistedLengthLe_pointChar`](16-twistedLengthLe_pointChar.md#frag-1841537d)
 - [`exists_boundsSelmer_and_eval_dvd`](13-exists_boundsSelmer_and_eval_dvd.md#frag-702e2ced)
 - [`divisibleLength_pointChar_le`](14-divisibleLength_pointChar_le.md#frag-88941198)
-- [`exists_boundsSelmer_ellVal_eval_le`](15-exists_boundsSelmer_ellVal_eval_le.md#frag-a00ebb9a)
+- [`exists_boundsSelmer_ellVal_eval_le`](15-exists_boundsSelmer_ellVal_eval_le.md#frag-d98f79bb)
+- [`twistedLengthLe_pointChar`](16-twistedLengthLe_pointChar.md#frag-1841537d)
 - [`nonempty_twistPolynomials_of_isTiedPrimes`](20-nonempty_twistPolynomials_of_isTiedPrimes.md#frag-e9c36238)
 - [`eval₂_restrictToLine`](08-eval2_restrictToLine.md#frag-b05a0a4c)
 <!-- /frag:links -->

@@ -63,7 +63,7 @@ content_hash: 58c4038c8706
 ## 1 · `IsEdge.isForm_star_lift_swap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9809637a104b noted=9809637a104b -->

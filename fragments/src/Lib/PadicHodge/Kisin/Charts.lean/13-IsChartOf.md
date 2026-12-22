@@ -40,23 +40,23 @@ content_hash: ef98ac02031e
 - [`FixesThetaZ`](11-FixesLambda-and-4-more.md#frag-762add4d)
 
 **Used by:**
-- [`IsChartOf.exists_isPeriodMatrixOf`](../PeriodMatrixBasis.lean/40-IsChartOf.exists_isPeriodMatrixOf.md#frag-16e78454) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`IsChartOf.exists_mem_bicommutant_of_fixed`](../PeriodMatrixBasis.lean/37-IsChartOf.exists_mem_bicommutant_of_fixed.md#frag-44fb7c7c) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`exists_kummerChart`](../KummerChartExistence.lean/18-exists_kummerChart.md#frag-8e613668) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
-- [`finite_free_of_fixed_periods`](../../Limit/CrystallineLimit.lean/12-finite_free_of_fixed_periods.md#frag-a7414baf) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`Lift.Chart.IsChartOf.dvd_extendToBPlus`](../../Crystalline/FixedRatios.lean/05-Lift.Chart.IsChartOf.dvd_extendToBPlus.md#frag-b0f135e8) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
-- [`Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf`](../../Crystalline/FixedRatios.lean/10-Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf.md#frag-d4ba4551) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
-- [`linearIndependent_of_mem_fixedPeriods`](../../Limit/CrystallineLimit.lean/11-linearIndependent_of_mem_fixedPeriods.md#frag-dd42cc35) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
-- [`IsChartOf.exists_transition_matrix`](../PeriodMatrixBasis.lean/38-IsChartOf.exists_transition_matrix.md#frag-dfbc7ce1) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`Lift.Chart.IsChartOf.extendedCoord_eq_mul_of_eq_mul`](../../Crystalline/FixedRatios.lean/07-Lift.Chart.IsChartOf.extendedCoord_eq_mul_of_eq_mul.md#frag-dfea5378) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
+- [`Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf`](../../Crystalline/FixedRatios.lean/10-Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf.md#frag-d4ba4551) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
+- [`exists_kummerChart`](../KummerChartExistence.lean/18-exists_kummerChart.md#frag-8e613668) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`IsChartOf.exists_mem_bicommutant_of_fixed`](../PeriodMatrixBasis.lean/37-IsChartOf.exists_mem_bicommutant_of_fixed.md#frag-44fb7c7c) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`IsChartOf.exists_transition_matrix`](../PeriodMatrixBasis.lean/38-IsChartOf.exists_transition_matrix.md#frag-dfbc7ce1) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`IsChartOf.exists_mulVec_extendToBPlus_eq_smul`](../PeriodMatrixBasis.lean/39-IsChartOf.exists_mulVec_extendToBPlus_eq_smul.md#frag-e15faa59) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`IsChartOf.exists_isPeriodMatrixOf`](../PeriodMatrixBasis.lean/40-IsChartOf.exists_isPeriodMatrixOf.md#frag-16e78454) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`linearIndependent_of_mem_fixedPeriods`](../../Limit/CrystallineLimit.lean/11-linearIndependent_of_mem_fixedPeriods.md#frag-dd42cc35) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
+- [`finite_free_of_fixed_periods`](../../Limit/CrystallineLimit.lean/12-finite_free_of_fixed_periods.md#frag-a7414baf) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-03e8c09a"></a>
 ## 1 · `IsChartOf` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dffee803b9da noted=dffee803b9da -->

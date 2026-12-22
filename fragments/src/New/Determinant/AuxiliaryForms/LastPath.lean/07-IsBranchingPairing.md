@@ -55,15 +55,15 @@ content_hash: 4df71742b736
 - [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`isBranchingPairing_lastPathBranching`](15-isBranchingPairing_lastPathBranching.md#frag-79e4da77)
 - [`exists_isBranchingPairing`](08-exists_isBranchingPairing.md#frag-e618f98a)
+- [`isBranchingPairing_lastPathBranching`](15-isBranchingPairing_lastPathBranching.md#frag-79e4da77)
 <!-- /frag:links -->
 
 <a id="frag-8be0bb84"></a>
 ## 1 · `IsBranchingPairing` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b1edabb7b740 noted=b1edabb7b740 -->

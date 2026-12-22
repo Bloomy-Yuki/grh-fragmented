@@ -42,8 +42,8 @@ content_hash: 42315355fb51
 - [`diagramWeight_apply`](../../../../Lib/GLn/SchurModule/Basic.lean/32-diagramWeight_apply-and-4-more.md#frag-ffa56f9e) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`exists_isHCParam_of_hasGap`](07-exists_isHCParam_of_hasGap.md#frag-3a01f2e8)
 - [`exists_isLiftWeight_isHCParam`](../LastPath.lean/11-exists_isLiftWeight_isHCParam.md#frag-a8a707cf) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`exists_isHCParam_of_hasGap`](07-exists_isHCParam_of_hasGap.md#frag-3a01f2e8)
 <!-- /frag:links -->
 
 <a id="frag-63656fc0"></a>

@@ -43,10 +43,10 @@ content_hash: d917ac35a1e3
 
 **Used by:**
 - [`trace_heckeOnGood_eq_sum`](../EqualMultiplicities.lean/06-trace_heckeOnGood_eq_sum.md#frag-47de7889) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`trace_heckeOnGood_eq`, `charpoly_heckeOnGood_eq`, `det_heckeOnGood_eq`](../EqualMultiplicities.lean/08-trace_heckeOnGood_eq-and-2-more.md#frag-7a87e65b) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`rallisOnGood`](../EqualMultiplicities.lean/10-rallisOnGood.md#frag-4fdfb8c9) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`det_rallisOnGood_eq`](../EqualMultiplicities.lean/12-det_rallisOnGood_eq.md#frag-72d942cd) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
-- [`trace_heckeOnGood_eq_finrank`](../EqualMultiplicities.lean/13-trace_heckeOnGood_eq_finrank.md#frag-78cce34a) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
-- [`trace_heckeOnGood_eq`, `charpoly_heckeOnGood_eq`, `det_heckeOnGood_eq`](../EqualMultiplicities.lean/08-trace_heckeOnGood_eq-and-2-more.md#frag-7a87e65b) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`trace_heckeOnGood_eq_finrank`](../EqualMultiplicities.lean/13-trace_heckeOnGood_eq_finrank.md#frag-988c131d) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`coe_heckeOnGood_apply`](32-coe_heckeOnGood_apply-and-3-more.md#frag-ccb6c89a)
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: d917ac35a1e3
 ## 1 · `heckeOnGood` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dc255a43f736 noted=dc255a43f736 -->

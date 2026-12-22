@@ -42,7 +42,7 @@ content_hash: 77795e2467af
 - [`markedIndices`](04-markedIndices.md#frag-6e121c08)
 
 **Used by:**
-- [`IsMarked.neighborCharge_ne_zero_or_partner`](09-IsMarked.neighborCharge_ne_zero_or_partner.md#frag-7eecf8fb)
+- [`IsMarked.neighborCharge_ne_zero_or_partner`](09-IsMarked.neighborCharge_ne_zero_or_partner.md#frag-d580ccfd)
 - [`IsMarked.sum_neighborExponent_add_neighborCharge_le`](13-IsMarked.sum_neighborExponent_add_neighborCharge_le.md#frag-a74e84b7)
 - [`IsMarked.ω_ofSplitPlaces_mem_raises`](14-IsMarked.-_ofSplitPlaces_mem_raises.md#frag-f0c9b048)
 <!-- /frag:links -->
@@ -51,7 +51,7 @@ content_hash: 77795e2467af
 ## 1 · `neighborCharge` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4063dde2ecd7 noted=4063dde2ecd7 -->

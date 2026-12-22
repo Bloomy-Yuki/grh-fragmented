@@ -47,7 +47,7 @@ content_hash: 1c241b179b1c
 ## 1 · `dvd_det_of_forall_row_mem_span` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=569e8c18327a noted=569e8c18327a -->

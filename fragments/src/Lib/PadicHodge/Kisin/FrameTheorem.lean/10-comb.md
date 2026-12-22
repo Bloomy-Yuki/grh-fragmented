@@ -43,28 +43,28 @@ content_hash: 781e646249e2
 - [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 
 **Used by:**
-- [`tau_dvd_of_forall_crysForms`](23-tau_dvd_of_forall_crysForms.md#frag-3414b93d)
-- [`exists_smul_comb_eq_of_dvd`, `comb_phi_pow_smul`](22-exists_smul_comb_eq_of_dvd-and-1-more.md#frag-43f5f1cf)
-- [`phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms`](19-phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms.md#frag-564de797)
-- [`frobEUnit_pow_smul_phi_smul_mem_kisinModule`](32-frobEUnit_pow_smul_phi_smul_mem_kisinModule.md#frag-57da4c1a)
-- [`mem_smul_kisinAinf_of_forall_crysForms`](30-mem_smul_kisinAinf_of_forall_crysForms.md#frag-5a0ae8be)
-- [`frobE_pow_smul_apply_comb`](15-frobE_pow_smul_apply_comb.md#frag-692a693f)
-- [`exists_comb_eq_tau_pow_smul_of_mem_ainfLattice`](20-exists_comb_eq_tau_pow_smul_of_mem_ainfLattice.md#frag-69f6ba08)
-- [`frobE_pow_mul_apply_smul_n`](16-frobE_pow_mul_apply_smul_n.md#frag-78ae0db1)
 - [`smul_comb_eq_latticeVec`](11-smul_comb_eq_latticeVec.md#frag-8e9ac8bc)
-- [`exists_comb_eq_of_exists_comb_eq_tau_pow_smul`](24-exists_comb_eq_of_exists_comb_eq_tau_pow_smul.md#frag-a0d53037)
-- [`comb_zero_apply`, `linearIndependent_n`](27-linearIndependent_n-and-2-more.md#frag-a9545a38)
-- [`sum_map_smul_eq_zero_of_sum_smul_eq_zero`](21-sum_map_smul_eq_zero_of_sum_smul_eq_zero.md#frag-b33bbd42)
-- [`pow_smul_mem_span_of_mem_valueFieldPoints`](28-pow_smul_mem_span_of_mem_valueFieldPoints.md#frag-b6e79942)
 - [`tau_pow_smul_sum_eq_latticeVec`](12-tau_pow_smul_sum_eq_latticeVec.md#frag-c4f825cf)
+- [`frobE_pow_smul_apply_comb`](15-frobE_pow_smul_apply_comb.md#frag-692a693f)
+- [`frobE_pow_mul_apply_smul_n`](16-frobE_pow_mul_apply_smul_n.md#frag-78ae0db1)
+- [`phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms`](19-phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms.md#frag-780ff8b2)
+- [`exists_comb_eq_tau_pow_smul_of_mem_ainfLattice`](20-exists_comb_eq_tau_pow_smul_of_mem_ainfLattice.md#frag-69f6ba08)
+- [`sum_map_smul_eq_zero_of_sum_smul_eq_zero`](21-sum_map_smul_eq_zero_of_sum_smul_eq_zero.md#frag-b33bbd42)
+- [`exists_smul_comb_eq_of_dvd`, `comb_phi_pow_smul`](22-exists_smul_comb_eq_of_dvd-and-1-more.md#frag-43f5f1cf)
+- [`tau_dvd_of_forall_crysForms`](23-tau_dvd_of_forall_crysForms.md#frag-a8042d61)
+- [`exists_comb_eq_of_exists_comb_eq_tau_pow_smul`](24-exists_comb_eq_of_exists_comb_eq_tau_pow_smul.md#frag-f39f9643)
 - [`span_n_eq_kisinAinf`](25-span_n_eq_kisinAinf.md#frag-fb28bee6)
+- [`linearIndependent_n`, `comb_zero_apply`](27-linearIndependent_n-and-2-more.md#frag-ef0cc761)
+- [`pow_smul_mem_span_of_mem_valueFieldPoints`](28-pow_smul_mem_span_of_mem_valueFieldPoints.md#frag-b6e79942)
+- [`mem_smul_kisinAinf_of_forall_crysForms`](30-mem_smul_kisinAinf_of_forall_crysForms.md#frag-5a0ae8be)
+- [`frobEUnit_pow_smul_phi_smul_mem_kisinModule`](32-frobEUnit_pow_smul_phi_smul_mem_kisinModule.md#frag-57da4c1a)
 <!-- /frag:links -->
 
 <a id="frag-cb481266"></a>
 ## 1 · `comb` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=275d336de393 noted=275d336de393 -->

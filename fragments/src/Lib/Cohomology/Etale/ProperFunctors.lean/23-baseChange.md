@@ -43,16 +43,16 @@ content_hash: 94d084f7b023
 - [`isPullback_fibreProd`](../BijectiveComparisons.lean/28-isPullback_fibreProd.md#frag-efdf03e0) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
 **Used by:**
-- [`isProperOver_botLocusBaseChange`](../../ProperBaseChange/Theorem.lean/31-isProperOver_botLocusBaseChange.md#frag-6a971da8) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](../../ProperBaseChange/Theorem.lean/24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-973e6988) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`IsProperOver.injective_map_residue`](../../ProperBaseChange/Theorem.lean/19-IsProperOver.injective_map_residue.md#frag-c1c80480) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](../../ProperBaseChange/Theorem.lean/24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-973e6988) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`isProperOver_botLocusBaseChange`](../../ProperBaseChange/Theorem.lean/31-isProperOver_botLocusBaseChange.md#frag-6a971da8) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-3ba3fe52"></a>
 ## 1 · `baseChange` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5691f2d85a74 noted=5691f2d85a74 -->

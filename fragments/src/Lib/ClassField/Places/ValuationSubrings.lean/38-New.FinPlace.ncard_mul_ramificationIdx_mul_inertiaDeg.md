@@ -41,9 +41,9 @@ content_hash: bfbb9578ddd7
 - [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`New.GaloisRep.exists_isStepOfLocalChar_inert`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/12-New.GaloisRep.exists_isStepOfLocalChar_inert.md#frag-089e5eb7) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
-- [`q_eq_and_comap_ne_self_of_decompGroup_le`](../../Global/ArtinMap.lean/04-q_eq_and_comap_ne_self_of_decompGroup_le.md#frag-4828f289) · `src/Lib/ClassField/Global/ArtinMap.lean`
 - [`ncard_above_mul_relIndex_eq_finrank`](../../Global/ArtinMap.lean/03-ncard_above_mul_relIndex_eq_finrank.md#frag-b331339c) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`q_eq_and_comap_ne_self_of_decompGroup_le`](../../Global/ArtinMap.lean/04-q_eq_and_comap_ne_self_of_decompGroup_le.md#frag-4828f289) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`New.GaloisRep.exists_isStepOfLocalChar_inert`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/12-New.GaloisRep.exists_isStepOfLocalChar_inert.md#frag-089e5eb7) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 <!-- /frag:links -->
 
 <a id="frag-dd6f0ab7"></a>

@@ -44,8 +44,8 @@ content_hash: f0da56c9125e
 
 **Used by:**
 - [`New.Data.exists_eq_zero_of_orthogonal_gridLevelForms`](../../../Determinant/AuxiliaryForms/DeepLevelVanishing.lean/20-New.Data.exists_eq_zero_of_orthogonal_gridLevelForms.md#frag-01065ecc) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`gridSpace`](../../../Determinant/AuxiliaryForms/PathData.lean/09-gridSpace.md#frag-0b41185d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`exists_forall_diagonalPeriodForm_ne_zero`](../../../Determinant/AuxiliaryForms/FirstPath.lean/10-exists_forall_diagonalPeriodForm_ne_zero.md#frag-7472beaa) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`gridSpace`](../../../Determinant/AuxiliaryForms/PathData.lean/09-gridSpace.md#frag-0b41185d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`sumElim_gridSigns_comp_gridDiagEquiv_symm`](16-sumElim_gridSigns_comp_gridDiagEquiv_symm.md#frag-cc378619)
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: f0da56c9125e
 ## 1 · `gridSigns_true_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b083481323e1 noted=b083481323e1 -->

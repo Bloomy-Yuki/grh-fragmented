@@ -52,8 +52,8 @@ content_hash: 2789ff944911
 - [`map_heckePolyOp`](../../../Weil/Unramified/SplitHecke.lean/21-HasHeckePolynomial.smul-and-2-more.md#frag-f190443e) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 
 **Used by:**
-- [`DescentPair.hasHeckePolynomial_thetaLift`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/09-DescentPair.hasHeckePolynomial_thetaLift.md#frag-3ee7edc6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`exists_theta_lift_heckePoly`](../../../GaloisRep/Main/ThetaLift.lean/13-exists_theta_lift_heckePoly.md#frag-a1da43b4) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
+- [`DescentPair.hasHeckePolynomial_thetaLift`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/09-DescentPair.hasHeckePolynomial_thetaLift.md#frag-3ee7edc6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 <!-- /frag:links -->
 
 <a id="frag-03ddfa7b"></a>

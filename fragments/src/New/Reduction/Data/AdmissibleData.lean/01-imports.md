@@ -35,9 +35,9 @@ Introduces the objects `New.Data P` that grow with the length $x$ of the prime s
 <!-- frag:links -->
 **Source:** [`src/New/Reduction/Data/AdmissibleData.lean` L2–46](../../../../../../src/New/Reduction/Data/AdmissibleData.lean#L2-L46) · **File overview:** [AdmissibleData.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Derivatives/Vacuum/IntegralVacuum.lean`](../../../Derivatives/Vacuum/IntegralVacuum.lean/README.md)
+- [`src/New/Reduction/Zeros/PrimeError.lean`](../../Zeros/PrimeError.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-5934f80c"></a>

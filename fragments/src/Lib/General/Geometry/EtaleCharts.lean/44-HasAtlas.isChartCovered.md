@@ -47,7 +47,7 @@ content_hash: c4536da54f08
 ## 1 · `HasAtlas.isChartCovered` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1b29084c62e3 noted=1b29084c62e3 -->

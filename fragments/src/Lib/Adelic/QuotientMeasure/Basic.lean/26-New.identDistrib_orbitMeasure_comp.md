@@ -41,11 +41,11 @@ content_hash: 8993b21d1e2e
 - [`identDistrib_orbitMeasure_of_unfold`](06-identDistrib_orbitMeasure_of_unfold.md#frag-4dc58941)
 
 **Used by:**
-- [`exists_circle_thetaIntegral_localDatum_eq_mul`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/05-exists_circle_thetaIntegral_localDatum_eq_mul.md#frag-4eb3aa69) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`New.identDistrib_orbitMeasure_mul_right`](27-New.identDistrib_orbitMeasure_mul_right.md#frag-adf9c6bc)
-- [`New.IsBesselFunction.integral_mul_conj_embedH_mul`](../../../../New/Spanning/Bessel/Orthonormality.lean/02-New.IsBesselFunction.integral_mul_conj_embedH_mul.md#frag-b6fe0687) · `src/New/Spanning/Bessel/Orthonormality.lean`
 - [`isMulRightInvariant_of_finite_covolume`](29-isMulRightInvariant_of_finite_covolume.md#frag-d1b9f962)
 - [`New.integral_quotMeasure_eq_zero_of_mean`](../UnfoldingInStages.lean/11-New.integral_quotMeasure_eq_zero_of_mean.md#frag-fcda5b26) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
+- [`exists_circle_thetaIntegral_localDatum_eq_mul`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/05-exists_circle_thetaIntegral_localDatum_eq_mul.md#frag-4eb3aa69) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`New.IsBesselFunction.integral_mul_conj_embedH_mul`](../../../../New/Spanning/Bessel/Orthonormality.lean/02-New.IsBesselFunction.integral_mul_conj_embedH_mul.md#frag-b6fe0687) · `src/New/Spanning/Bessel/Orthonormality.lean`
 <!-- /frag:links -->
 
 <a id="frag-c822b257"></a>

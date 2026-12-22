@@ -46,8 +46,8 @@ content_hash: 715ba527dfd8
 - [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
-- [`formRep_formLift`](../../Lift.lean/32-coe_formLift-and-3-more.md#frag-25166935) · `src/Lib/Weil/Lift.lean`
 - [`lift_omega_left`](17-lift_omega_left.md#frag-ba997fef)
+- [`formRep_formLift`](../../Lift.lean/32-coe_formLift-and-3-more.md#frag-25166935) · `src/Lib/Weil/Lift.lean`
 <!-- /frag:links -->
 
 <a id="frag-f36dc7d4"></a>

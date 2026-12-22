@@ -39,20 +39,20 @@ content_hash: 2f556160cdce
 - [`IsLabel`](../../../../Lib/LocalGL/Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 
 **Used by:**
-- [`New.one_sub_le_card_allowed_mul`](../../../Spanning/MainTerm/BadTypes.lean/04-New.one_sub_le_card_allowed_mul.md#frag-1bd6f2c1) · `src/New/Spanning/MainTerm/BadTypes.lean`
 - [`isLiftSetting_descentPair`](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/03-isLiftSetting_descentPair.md#frag-26b3ecce) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`IsAllowedPolynomial.isLabel`, `IsAllowedPolynomial.not_isRoot`](09-IsAllowedPolynomial.isLabel-and-1-more.md#frag-3349c7f8)
-- [`New.card_not_isAllowedPolynomial_le`](../../../Spanning/MainTerm/BadTypes.lean/02-New.card_not_isAllowedPolynomial_le.md#frag-51b7f74a) · `src/New/Spanning/MainTerm/BadTypes.lean`
-- [`mem_goodTuples`](11-mem_goodTuples.md#frag-940ee384)
+- [`New.card_not_isAllowedPolynomial_le`](../../../Spanning/MainTerm/BadTypes.lean/02-New.card_not_isAllowedPolynomial_le.md#frag-b3d870e0) · `src/New/Spanning/MainTerm/BadTypes.lean`
+- [`New.one_sub_le_card_allowed_mul`](../../../Spanning/MainTerm/BadTypes.lean/04-New.one_sub_le_card_allowed_mul.md#frag-5f2b3890) · `src/New/Spanning/MainTerm/BadTypes.lean`
 - [`New.re_coeff_one_sub_sum_tupleIdem_le`](../../../Spanning/MainTerm/BadTypes.lean/07-New.re_coeff_one_sub_sum_tupleIdem_le.md#frag-a7700a4a) · `src/New/Spanning/MainTerm/BadTypes.lean`
+- [`IsAllowedPolynomial.isLabel`, `IsAllowedPolynomial.not_isRoot`](09-IsAllowedPolynomial.isLabel-and-1-more.md#frag-3349c7f8)
 - [`goodTuples`](10-goodTuples.md#frag-ae96b52a)
+- [`mem_goodTuples`](11-mem_goodTuples.md#frag-940ee384)
 <!-- /frag:links -->
 
 <a id="frag-2723834a"></a>
 ## 1 · `IsAllowedPolynomial` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=08da3d91f066 noted=08da3d91f066 -->

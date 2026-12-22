@@ -42,17 +42,17 @@ content_hash: 665cc5b95adb
 - [`fockPairing_tableauPoly_le`](05-fockPairing_tableauPoly_le.md#frag-18c56305)
 
 **Used by:**
-- [`hookNumberMinus_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/36-hookNumberMinus_le.md#frag-0dfb32f0) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`exists_isHomogeneousOverEntries_smul_stackedDetProdCoords`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/32-exists_isHomogeneousOverEntries_smul_stackedDetProdCoords.md#frag-8c78fb21) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`exists_smul_weylKernel_mul_eq_toPoly`](../../Branching/NormBound.lean/16-exists_smul_weylKernel_mul_eq_toPoly.md#frag-cd0fdf29) · `src/Lib/GLn/Branching/NormBound.lean`
 - [`dualHook_mul_exp_le`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/16-dualHook_mul_exp_le.md#frag-f7733070) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`hookNumberMinus_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/36-hookNumberMinus_le.md#frag-0dfb32f0) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`exists_isHomogeneousOverEntries_smul_stackedDetProdCoords`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/32-exists_isHomogeneousOverEntries_smul_stackedDetProdCoords.md#frag-8c78fb21) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 <!-- /frag:links -->
 
 <a id="frag-23c7aac4"></a>
 ## 1 · `hookNumber_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=684b7130e5c6 noted=684b7130e5c6 -->

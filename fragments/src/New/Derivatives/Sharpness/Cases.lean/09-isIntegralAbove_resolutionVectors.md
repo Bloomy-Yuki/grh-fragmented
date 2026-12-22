@@ -58,8 +58,8 @@ content_hash: faaec8261a76
 - [`phi_algebraMap`](../../../Reduction/Data/FieldsAndPlaces.lean/22-phi_algebraMap.md#frag-fc3d6126) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`exists_hasNormalForm_resolutionForms`](13-exists_hasNormalForm_resolutionForms.md#frag-4ecce95c)
 - [`leastValLE_six_zero_of_inert`](12-leastValLE_six_zero_of_inert.md#frag-81df9a9a)
+- [`exists_hasNormalForm_resolutionForms`](13-exists_hasNormalForm_resolutionForms.md#frag-4ecce95c)
 <!-- /frag:links -->
 
 <a id="frag-4de1a4a0"></a>

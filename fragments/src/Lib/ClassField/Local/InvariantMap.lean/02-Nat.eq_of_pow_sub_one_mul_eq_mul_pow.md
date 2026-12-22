@@ -45,7 +45,7 @@ content_hash: c78628ac2da4
 ## 1 · `Nat.eq_of_pow_sub_one_mul_eq_mul_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a8819b1be127 noted=a8819b1be127 -->

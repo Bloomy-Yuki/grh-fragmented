@@ -40,15 +40,15 @@ content_hash: 5a068a127ed6
 - [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`kummerChar_apply_eq_zero_iff`](17-kummerChar_apply_eq_zero_iff.md#frag-1f48e258)
 - [`exists_kummer_hom`](14-exists_kummer_hom.md#frag-2bb2e681)
+- [`kummerChar_apply_eq_zero_iff`](17-kummerChar_apply_eq_zero_iff.md#frag-1f48e258)
 <!-- /frag:links -->
 
 <a id="frag-510ab41c"></a>
 ## 1 · `rootPowHom_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e67f11acc4ca noted=e67f11acc4ca -->

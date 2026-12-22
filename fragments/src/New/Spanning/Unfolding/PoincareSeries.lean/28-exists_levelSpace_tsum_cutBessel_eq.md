@@ -54,8 +54,8 @@ content_hash: 4a3a535c8389
 - [`New.Space.exists_form_eq_tsum`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/30-New.Space.exists_form_eq_tsum.md#frag-393c7d5b) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 
 **Used by:**
-- [`coe_poincareMap`](30-coe_poincareMap.md#frag-0aff0c6f)
 - [`poincareMap`](29-poincareMap.md#frag-bf4df300)
+- [`coe_poincareMap`](30-coe_poincareMap.md#frag-0aff0c6f)
 <!-- /frag:links -->
 
 <a id="frag-d665aca6"></a>

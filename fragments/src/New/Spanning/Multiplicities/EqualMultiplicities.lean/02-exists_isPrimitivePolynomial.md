@@ -51,7 +51,7 @@ content_hash: db5e9f04ce92
 ## 1 · `exists_isPrimitivePolynomial` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d3ee4bdcb1f noted=2d3ee4bdcb1f -->

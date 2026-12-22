@@ -46,11 +46,11 @@ content_hash: b07bc31d8dd8
 - [`forgetTwist`](15-stackedDetProdCoords-and-1-more.md#frag-9176810a)
 
 **Used by:**
-- [`exists_star_leftSideSeries_eq_classSum`](../FirstFactors.lean/19-exists_star_leftSideSeries_eq_classSum.md#frag-0c81101f) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`addedDatum_mem_integralAway`](../FirstFactors.lean/09-addedDatum_mem_integralAway.md#frag-10240a49) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
-- [`leftSideSeries`](17-leftSideSeries.md#frag-3d372ead)
-- [`exists_isIntegralAndSmall_leftSideSeries`](../FirstFactors.lean/20-exists_isIntegralAndSmall_leftSideSeries.md#frag-95532724) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`norm_map_addedDatum_le`](../FirstFactors.lean/10-norm_map_addedDatum_le.md#frag-dff554e9) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`exists_star_leftSideSeries_eq_classSum`](../FirstFactors.lean/19-exists_star_leftSideSeries_eq_classSum.md#frag-0c81101f) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`exists_isIntegralAndSmall_leftSideSeries`](../FirstFactors.lean/20-exists_isIntegralAndSmall_leftSideSeries.md#frag-95532724) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`leftSideSeries`](17-leftSideSeries.md#frag-3d372ead)
 - [`stdClassSum_thirdExchangeKernel_productDatum`](../ThreeExchanges.lean/28-stdClassSum_thirdExchangeKernel_productDatum.md#frag-f51cc626) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
@@ -58,7 +58,7 @@ content_hash: b07bc31d8dd8
 ## 1 · `addedDatum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0773ed5b063c noted=0773ed5b063c -->

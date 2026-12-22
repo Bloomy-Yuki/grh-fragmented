@@ -38,15 +38,15 @@ content_hash: f8269a9b5ec2
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.sum_inf_eq_sum_of_covBy`](05-New.sum_inf_eq_sum_of_covBy.md#frag-9df3b22a)
 - [`New.finrank_eq_finrank_inf_add_one_of_covBy`](04-New.finrank_eq_finrank_inf_add_one_of_covBy.md#frag-d48d0ff0)
+- [`New.sum_inf_eq_sum_of_covBy`](05-New.sum_inf_eq_sum_of_covBy.md#frag-9df3b22a)
 <!-- /frag:links -->
 
 <a id="frag-7581ba33"></a>
 ## 1 · `New.inf_sup_span_singleton_of_covBy` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4b2826de970e noted=4b2826de970e -->

@@ -43,19 +43,19 @@ content_hash: "8e6067773929"
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
+- [`formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent`](../FormalDegree.lean/21-formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent.md#frag-f78c6e52) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`orbital_eq_char_sub_offOrbitIntegral`](15-orbital_eq_char_sub_offOrbitIntegral.md#frag-ee8f38ac)
+- [`analyticAt_offOrbitIntegral`](16-analyticAt_offOrbitIntegral.md#frag-c9797807)
+- [`eq_mul_offOrbitIntegral_of_pos`](17-eq_mul_offOrbitIntegral_of_pos.md#frag-7ec1ab22)
 - [`exists_norm_offOrbitIntegral_le`](19-exists_norm_offOrbitIntegral_le.md#frag-25849104)
 - [`coeff_eq_zero_of_low_level`](20-coeff_eq_zero_of_low_level.md#frag-5fce0bf9)
-- [`eq_mul_offOrbitIntegral_of_pos`](17-eq_mul_offOrbitIntegral_of_pos.md#frag-7ec1ab22)
-- [`orbital_eq_char_sub_offOrbitIntegral`](15-orbital_eq_char_sub_offOrbitIntegral.md#frag-90befe24)
-- [`analyticAt_offOrbitIntegral`](16-analyticAt_offOrbitIntegral.md#frag-c9797807)
-- [`formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent`](../FormalDegree.lean/21-formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent.md#frag-f78c6e52) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
 <!-- /frag:links -->
 
 <a id="frag-75664d8e"></a>
 ## 1 · `offOrbitIntegral` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=67ee4f97b935 noted=67ee4f97b935 -->

@@ -39,15 +39,15 @@ content_hash: 231b65ceea9f
 
 **Used by:**
 - [`IsShortExact.card_eq_card_mul_card`](40-IsShortExact.card_eq_card_mul_card.md#frag-51df26b0)
-- [`card_eq_of_isShortExact`](../../GreenbergWiles/SplitPrimeReciprocity.lean/06-card_eq_of_isShortExact.md#frag-7b1d518c) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`Hom.card_eq_card_comap_mul_card_map`](42-Hom.card_eq_card_comap_mul_card_map.md#frag-e3193981)
+- [`card_eq_of_isShortExact`](../../GreenbergWiles/SplitPrimeReciprocity.lean/06-card_eq_of_isShortExact.md#frag-7b1d518c) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 <!-- /frag:links -->
 
 <a id="frag-cadc4e60"></a>
 ## 1 · `card_eq_mul_of_exact` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a549d033d816 noted=a549d033d816 -->

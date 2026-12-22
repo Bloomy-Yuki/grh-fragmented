@@ -42,15 +42,15 @@ content_hash: 1f9376a87741
 - [`linkSource`, `linkTarget`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc)
 
 **Used by:**
-- [`mem_link_iff_linkIsometry`](44-mem_link_iff_linkIsometry.md#frag-3a144ae2)
 - [`eq_zero_of_linkSource_or_linkTarget_eq_zero`](25-eq_zero_of_linkSource_or_linkTarget_eq_zero.md#frag-bb4a5586)
+- [`mem_link_iff_linkIsometry`](44-mem_link_iff_linkIsometry.md#frag-3a144ae2)
 <!-- /frag:links -->
 
 <a id="frag-48212b85"></a>
 ## 1 · `eq_of_linkSource_eq_of_linkTarget_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc0953335781 noted=bc0953335781 -->

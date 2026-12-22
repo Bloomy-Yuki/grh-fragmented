@@ -41,10 +41,10 @@ content_hash: ba5ff5f5413f
 - [`le_firstMinimum_iff`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/16-le_firstMinimum_iff.md#frag-e12e248b) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 
 **Used by:**
-- [`exists_tsum_thetaTerm_schrodingerOp_le`](../ThetaIntegrals.lean/10-exists_tsum_thetaTerm_schrodingerOp_le.md#frag-56c04f4a) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [`pairTheta_decay_of_onto`](../KernelDecay.lean/13-pairTheta_decay_of_onto.md#frag-699189fe) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`exists_col_k_mem_latticeBall`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/08-exists_col_k_mem_latticeBall.md#frag-cde84e7f) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`pairTheta_decay_of_injective`](../KernelDecay.lean/14-pairTheta_decay_of_injective.md#frag-e0c941dd) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`exists_tsum_thetaTerm_schrodingerOp_le`](../ThetaIntegrals.lean/10-exists_tsum_thetaTerm_schrodingerOp_le.md#frag-56c04f4a) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`exists_col_k_mem_latticeBall`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/08-exists_col_k_mem_latticeBall.md#frag-cde84e7f) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 <!-- /frag:links -->
 
 <a id="frag-0dc94776"></a>

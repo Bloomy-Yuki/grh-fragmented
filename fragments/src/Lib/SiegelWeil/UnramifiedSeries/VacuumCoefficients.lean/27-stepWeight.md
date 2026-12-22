@@ -42,27 +42,27 @@ content_hash: 0e315d9f068b
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`tsum_ofReal_norm_vacuumCoeff_le`](39-tsum_ofReal_norm_vacuumCoeff_le.md#frag-01d5495b)
-- [`stepWeight_le_of_isSplit`](30-stepWeight_le_of_isSplit.md#frag-0fe0da20)
-- [`stepWeight_le_two_mul_inv`](33-stepWeight_le_two_mul_inv.md#frag-13372092)
-- [`eq_zero_of_rallisSeries_eq_zero_of_tsum_le`](../RallisSeries.lean/17-eq_zero_of_rallisSeries_eq_zero_of_tsum_le.md#frag-1ac4b19c) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
-- [`summable_stepWeight`](36-summable_stepWeight.md#frag-1c7155a0)
-- [`tsum_stepWeight_conjClosure_singleton_le`](32-tsum_stepWeight_conjClosure_singleton_le.md#frag-4c1b909c)
-- [`stepWeight_le_two_mul_rpow_of_isSplit`](34-stepWeight_le_two_mul_rpow_of_isSplit.md#frag-55489824)
-- [`stepWeight_le`](31-stepWeight_le.md#frag-5e5c04a3)
-- [`stepWeight_le_card_div`](29-stepWeight_le_card_div.md#frag-687d69fc)
 - [`induction_on_stepWeight`](../RallisSeries.lean/02-induction_on_stepWeight.md#frag-6d5f779b) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
 - [`tsum_compl_one_norm_vacuumCoeff_le`](../RallisSeries.lean/16-tsum_compl_one_norm_vacuumCoeff_le.md#frag-7421ad1b) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
-- [`stepWeight_nonneg`](28-stepWeight_nonneg.md#frag-75eee94b)
+- [`eq_zero_of_rallisSeries_eq_zero_of_tsum_le`](../RallisSeries.lean/17-eq_zero_of_rallisSeries_eq_zero_of_tsum_le.md#frag-1ac4b19c) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
 - [`eq_zero_of_rallisSeries_eq_zero`](../RallisSeries.lean/19-eq_zero_of_rallisSeries_eq_zero.md#frag-af454cfe) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`stepWeight_nonneg`](28-stepWeight_nonneg.md#frag-75eee94b)
+- [`stepWeight_le_card_div`](29-stepWeight_le_card_div.md#frag-f45305d2)
+- [`stepWeight_le_of_isSplit`](30-stepWeight_le_of_isSplit.md#frag-0fe0da20)
+- [`stepWeight_le`](31-stepWeight_le.md#frag-de30b966)
+- [`tsum_stepWeight_conjClosure_singleton_le`](32-tsum_stepWeight_conjClosure_singleton_le.md#frag-4c1b909c)
+- [`stepWeight_le_two_mul_inv`](33-stepWeight_le_two_mul_inv.md#frag-13372092)
+- [`stepWeight_le_two_mul_rpow_of_isSplit`](34-stepWeight_le_two_mul_rpow_of_isSplit.md#frag-aaa5011a)
 - [`stepWeight_le_two_mul_inv_minFac_sq`](35-stepWeight_le_two_mul_inv_minFac_sq.md#frag-bf972439)
+- [`summable_stepWeight`](36-summable_stepWeight.md#frag-1c7155a0)
+- [`tsum_ofReal_norm_vacuumCoeff_le`](39-tsum_ofReal_norm_vacuumCoeff_le.md#frag-01d5495b)
 <!-- /frag:links -->
 
 <a id="frag-571159d0"></a>
 ## 1 · `stepWeight` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7481d87a0aed noted=7481d87a0aed -->

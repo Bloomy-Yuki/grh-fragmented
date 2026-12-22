@@ -41,11 +41,11 @@ content_hash: f8ce5c11846c
 - [`inducedPlace`](../MarkedPrimes.lean/02-inducedPlace.md#frag-d7cab9e8) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 
 **Used by:**
-- [`IsMarked.sum_neighborExponent_mul_lastEntry_eq_zero`](12-IsMarked.sum_neighborExponent_mul_lastEntry_eq_zero.md#frag-1423b6e0)
-- [`IsMarked.neighborCharge_ne_zero_or_partner`](09-IsMarked.neighborCharge_ne_zero_or_partner.md#frag-7eecf8fb)
-- [`IsMarked.map_ofSplitPlaces_neighborDiagonal`](11-IsMarked.map_ofSplitPlaces_neighborDiagonal.md#frag-963a1028)
 - [`neighborExponent`](05-neighborExponent.md#frag-c7574747)
 - [`neighborCharge`](06-neighborCharge.md#frag-d77b5d09)
+- [`IsMarked.neighborCharge_ne_zero_or_partner`](09-IsMarked.neighborCharge_ne_zero_or_partner.md#frag-7eecf8fb)
+- [`IsMarked.map_ofSplitPlaces_neighborDiagonal`](11-IsMarked.map_ofSplitPlaces_neighborDiagonal.md#frag-963a1028)
+- [`IsMarked.sum_neighborExponent_mul_lastEntry_eq_zero`](12-IsMarked.sum_neighborExponent_mul_lastEntry_eq_zero.md#frag-1423b6e0)
 - [`IsMarked.sum_neighborExponent_add_neighborCharge_le`](13-IsMarked.sum_neighborExponent_add_neighborCharge_le.md#frag-f3effc42)
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: f8ce5c11846c
 ## 1 · `markedIndices` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=712fd59e8110 noted=712fd59e8110 -->

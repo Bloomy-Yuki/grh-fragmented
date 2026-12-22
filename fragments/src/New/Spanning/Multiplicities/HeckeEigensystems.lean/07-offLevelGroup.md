@@ -43,25 +43,25 @@ content_hash: 75ea798562f4
 - [`chosenPlace`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 
 **Used by:**
-- [`exists_asAlgebraHom_eq_heckeSplit`](17-exists_asAlgebraHom_eq_heckeSplit.md#frag-3279a08b)
-- [`mem_heckeAlgebra`](15-mem_heckeAlgebra.md#frag-357b3b07)
 - [`exists_heckeAlgebra_inner_eq_inner_translate`](../EqualMultiplicities.lean/03-exists_heckeAlgebra_inner_eq_inner_translate.md#frag-396cec66) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`exists_rallisTerm_eq_inner`](../EqualMultiplicities.lean/04-exists_rallisTerm_eq_inner.md#frag-41ffa82d) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
-- [`mem_sphericalAlgebra_of_mem_universalLevelAlgebra`, `mem_sphericalAlgebra`](13-mem_sphericalAlgebra-and-1-more.md#frag-4fa490dc)
-- [`commute_heckeAlgebra_principalRep`](30-commute_heckeAlgebra_principalRep.md#frag-748f5230)
-- [`exists_heckeAlgebra_eq_asAlgebraHom`](16-exists_heckeAlgebra_eq_asAlgebraHom.md#frag-98238cf1)
-- [`principalHeckeSplit_mem_heckeAlgebra`](18-principalHeckeSplit_mem_heckeAlgebra.md#frag-a59e5845)
-- [`sphericalAlgebra`](12-sphericalAlgebra.md#frag-bdf295f6)
-- [`IsSplitOffLevel.ofSplitPlace_mem`](08-IsSplitOffLevel.ofSplitPlace_mem.md#frag-c4571831)
-- [`heckeAlgebra`](14-heckeAlgebra.md#frag-cc34bd5b)
 - [`trace_mul_tupleIdem_eq`](../EqualMultiplicities.lean/07-trace_mul_tupleIdem_eq.md#frag-d7f7af86) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`IsSplitOffLevel.ofSplitPlace_mem`](08-IsSplitOffLevel.ofSplitPlace_mem.md#frag-c4571831)
+- [`sphericalAlgebra`](12-sphericalAlgebra.md#frag-bdf295f6)
+- [`mem_sphericalAlgebra`, `mem_sphericalAlgebra_of_mem_universalLevelAlgebra`](13-mem_sphericalAlgebra-and-1-more.md#frag-f4ded5c0)
+- [`heckeAlgebra`](14-heckeAlgebra.md#frag-cc34bd5b)
+- [`mem_heckeAlgebra`](15-mem_heckeAlgebra.md#frag-357b3b07)
+- [`exists_heckeAlgebra_eq_asAlgebraHom`](16-exists_heckeAlgebra_eq_asAlgebraHom.md#frag-db39a75b)
+- [`exists_asAlgebraHom_eq_heckeSplit`](17-exists_asAlgebraHom_eq_heckeSplit.md#frag-7eb6a3ac)
+- [`principalHeckeSplit_mem_heckeAlgebra`](18-principalHeckeSplit_mem_heckeAlgebra.md#frag-a59e5845)
+- [`commute_heckeAlgebra_principalRep`](30-commute_heckeAlgebra_principalRep.md#frag-748f5230)
 <!-- /frag:links -->
 
 <a id="frag-880f1b17"></a>
 ## 1 · `offLevelGroup` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=643d27d9bd75 noted=643d27d9bd75 -->

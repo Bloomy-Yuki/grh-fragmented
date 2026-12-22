@@ -42,72 +42,72 @@ content_hash: 591ecac1d73f
 - [`epsTilt`](../../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`KummerChart.hasCupExponent_sparse_thick`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/17-KummerChart.hasCupExponent_sparse_thick.md#frag-08b25238) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
-- [`tateDualSide_jump_near`](../../../../New/Congruences/Lifting/FewLowJumps.lean/23-tateDualSide_jump_near.md#frag-08e01ae9) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`code`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/01-imports.md#frag-091cb158) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
-- [`New.Selmer.normLength_dualDefect_le_of_crystallineSizes`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/19-New.Selmer.normLength_dualDefect_le_of_crystallineSizes.md#frag-0dfe9a6d) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
-- [`relLength_constantAt_deepConstants_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/22-relLength_constantAt_deepConstants_le.md#frag-129174f0) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`sum_cost_zero_eq_padicValNat_factorial`](../../../../New/Congruences/Lifting/FewLowJumps.lean/17-sum_cost_zero_eq_padicValNat_factorial.md#frag-1adbdcf7) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`code`](../../../../New/Congruences/Lifting/SafeMoves.lean/01-imports.md#frag-1bf294fa) · `src/New/Congruences/Lifting/SafeMoves.lean`
-- [`sum_cost_zero_Ico_multiple_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/19-sum_cost_zero_Ico_multiple_le.md#frag-225959e2) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`relLength_deepConstants_negativeWindowDepth_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/21-relLength_deepConstants_negativeWindowDepth_le.md#frag-24965e0b) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`isSafeMoveFst_of_negativeWindowDepth`](../../../../New/Congruences/Lifting/FewLowJumps.lean/26-isSafeMoveFst_of_negativeWindowDepth.md#frag-2585e6f5) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`code`](../KummerChartDeRham.lean/01-imports.md#frag-27d5a384) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
-- [`KummerChart.differentBound`](13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63)
-- [`sum_cost_zero_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/18-sum_cost_zero_le.md#frag-31e4b856) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`JumpLattice.tau_pow_smul_mem_ainfLattice_of_eq_chi_pow_smul`](../../../../New/Congruences/Lifting/CupProductBound.lean/19-JumpLattice.tau_pow_smul_mem_ainfLattice_of_eq_chi_pow_smul.md#frag-3373ae81) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`KummerChart.IsChartFor`](17-KummerChart.IsChartFor.md#frag-3e1b2fd4)
+- [commands](../FrameTheorem.lean/01-imports.md#frag-ff2835a0) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`pow_smul_gal_sub_mem_span_of_dvd`](../FrameTheorem.lean/42-pow_smul_gal_sub_mem_span_of_dvd.md#frag-57855bf9) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [commands](../KummerChartDeRham.lean/01-imports.md#frag-27d5a384) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`phiInvToBdR`](../KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-3fcd5eac) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
-- [`code`](../../../../New/Congruences/Lifting/LongGap.lean/01-imports.md#frag-41999682) · `src/New/Congruences/Lifting/LongGap.lean`
-- [`New.Selmer.CrystallineSizes.differentBound_mul_add_log_le`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/14-New.Selmer.CrystallineSizes.differentBound_mul_add_log_le.md#frag-42441110) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
-- [`New.Selmer.LettersReadThick`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/12-New.Selmer.LettersReadThick.md#frag-42e65dd8) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`phiInvToBdR_eq_zero_iff`](../KummerChartDeRham.lean/13-phiInvToBdR_eq_zero_iff-and-1-more.md#frag-99a4930c) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`KummerChart.differentBound`](13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63)
+- [`KummerChart.IsChartFor`](17-KummerChart.IsChartFor.md#frag-3e1b2fd4)
+- [`exists_kummerChart`](18-exists_kummerChart.md#frag-cd8592b2)
+- [commands](../Modules.lean/01-imports.md#frag-4ef08c1f) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Hom.wittMap_smul`](../Modules.lean/16-Hom.wittMap_smul-and-2-more.md#frag-f8f288dd) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [commands](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/01-imports.md#frag-091cb158) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`KummerChart.sum_card_algHom_le_finrank`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/07-KummerChart.sum_card_algHom_le_finrank.md#frag-b2439ffb) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`KummerChart.pow_smul_mem_cupOrthogonal_of_isScaledCupCoboundary`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/12-KummerChart.pow_smul_mem_cupOrthogonal_of_isScaledCupCobound.md#frag-cb204329) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_jump`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/13-KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_ju.md#frag-b157f9f4) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`KummerChart.dualDefect_le_of_few_low_weights`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/14-KummerChart.dualDefect_le_of_few_low_weights.md#frag-e38e1e0d) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`KummerChart.dualDefect_eq_zero_and_dualDefect_le`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/15-KummerChart.dualDefect_eq_zero_and_dualDefect_le.md#frag-da63efff) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`KummerChart.hasCupExponent_any_pattern`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/16-KummerChart.hasCupExponent_any_pattern.md#frag-9b4542f2) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`KummerChart.hasCupExponent_sparse_thick`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/17-KummerChart.hasCupExponent_sparse_thick.md#frag-08b25238) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [commands](../../../../New/Congruences/Lifting/CupProductBound.lean/01-imports.md#frag-9ddf945e) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`JumpLattice.tau_pow_smul_mem_ainfLattice_of_eq_chi_pow_smul`](../../../../New/Congruences/Lifting/CupProductBound.lean/19-JumpLattice.tau_pow_smul_mem_ainfLattice_of_eq_chi_pow_smul.md#frag-3373ae81) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [commands](../../../../New/Congruences/Lifting/CutExponentBounds.lean/01-imports.md#frag-5d0c2db1) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
+- [`CutSizes`](../../../../New/Congruences/Lifting/CutExponentBounds.lean/08-CutSizes.md#frag-cd5c4787) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
+- [commands](../../../../New/Congruences/Lifting/DeepPoints.lean/01-imports.md#frag-e9bb3dd9) · `src/New/Congruences/Lifting/DeepPoints.lean`
+- [commands](../../../../New/Congruences/Lifting/ExponentLattices.lean/01-imports.md#frag-93e42768) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt`](../../../../New/Congruences/Lifting/ExponentLattices.lean/10-isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt.md#frag-a3fe2aac) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`instance : Module ℤ_[p] L.kisinLoc`](../../../../New/Congruences/Lifting/ExponentLattices.lean/52-instance-Module-Z_-p-L.kisinLoc-and-2-more.md#frag-ba091fe5) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [commands](../../../../New/Congruences/Lifting/FewLowJumps.lean/01-imports.md#frag-cc52464a) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`pointsOver_raisedOrdersAtZero_nonempty`](../../../../New/Congruences/Lifting/FewLowJumps.lean/12-pointsOver_raisedOrdersAtZero_nonempty.md#frag-4482f36a) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`pointsOver_raisedOrdersAtZero_nonempty_of_fitsWindows`](../../../../New/Congruences/Lifting/FewLowJumps.lean/13-pointsOver_raisedOrdersAtZero_nonempty_of_fitsWindows.md#frag-488f2f29) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`code`](../Modules.lean/01-imports.md#frag-4ef08c1f) · `src/Lib/PadicHodge/Kisin/Modules.lean`
-- [`exists_relLength_le_and_isScaledCupCoboundary`](../../../../New/Congruences/Lifting/FewLowJumps.lean/28-exists_relLength_le_and_isScaledCupCoboundary.md#frag-53460d4f) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`pow_smul_gal_sub_mem_span_of_dvd`](../FrameTheorem.lean/42-pow_smul_gal_sub_mem_span_of_dvd.md#frag-57855bf9) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`sum_cost_one_Ico_negativeWindowDepth_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/20-sum_cost_one_Ico_negativeWindowDepth_le.md#frag-58316850) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`code`](../../../../New/Congruences/Lifting/CutExponentBounds.lean/01-imports.md#frag-5d0c2db1) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
-- [`New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/06-New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq.md#frag-699f7ded) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`tateDualSide_jump_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/24-tateDualSide_jump_le.md#frag-73cfddaa) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`TameChart`](../../../../New/Congruences/Lifting/TameCharts.lean/02-TameChart.md#frag-8aaf4750) · `src/New/Congruences/Lifting/TameCharts.lean`
-- [`tateLattice`](../../../../New/Congruences/Lifting/SidePoints.lean/09-tateLattice.md#frag-8b75fb5f) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`code`](../../../../New/Congruences/Lifting/ExponentLattices.lean/01-imports.md#frag-93e42768) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`phiInvToBdR_eq_zero_iff`](../KummerChartDeRham.lean/13-phiInvToBdR_eq_zero_iff-and-1-more.md#frag-99a4930c) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
-- [`KummerChart.hasCupExponent_any_pattern`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/16-KummerChart.hasCupExponent_any_pattern.md#frag-9b4542f2) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
-- [`code`](../../../../New/Congruences/Lifting/CupProductBound.lean/01-imports.md#frag-9ddf945e) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`New.Selmer.normLength_dualDefect_le_of_noMultipleNear`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/18-New.Selmer.normLength_dualDefect_le_of_noMultipleNear.md#frag-9e6cd1b7) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
-- [`isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt`](../../../../New/Congruences/Lifting/ExponentLattices.lean/10-isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt.md#frag-a3fe2aac) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`relLength_constantAt_range_deepConstants_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/16-relLength_constantAt_range_deepConstants_le.md#frag-abeb4b2b) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`relLength_deepConstants_add_one_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/15-relLength_deepConstants_add_one_le.md#frag-adabae14) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_jump`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/13-KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_ju.md#frag-b157f9f4) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
-- [`KummerChart.sum_card_algHom_le_finrank`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/07-KummerChart.sum_card_algHom_le_finrank.md#frag-b2439ffb) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
-- [`raiseOrder`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/25-raiseOrder-and-1-more.md#frag-b344f00b) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`New.Selmer.eventually_exists_lettersReadThick`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/09-New.Selmer.eventually_exists_lettersReadThick.md#frag-b6f4e7d7) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`New.Selmer.LettersReadThick.hasCupExponent_of_le`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/15-New.Selmer.LettersReadThick.hasCupExponent_of_le.md#frag-b8c8de5a) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
-- [`instance : Module ℤ_[p] L.kisinLoc`](../../../../New/Congruences/Lifting/ExponentLattices.lean/52-instance-Module-Z_-p-L.kisinLoc-and-2-more.md#frag-ba091fe5) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`exists_tameChart`](../../../../New/Congruences/Lifting/TameCharts.lean/16-exists_tameChart.md#frag-bbf44b58) · `src/New/Congruences/Lifting/TameCharts.lean`
-- [`KummerChart.pow_smul_mem_cupOrthogonal_of_isScaledCupCoboundary`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/12-KummerChart.pow_smul_mem_cupOrthogonal_of_isScaledCupCobound.md#frag-cb204329) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
-- [`code`](../../../../New/Congruences/Lifting/FewLowJumps.lean/01-imports.md#frag-cc52464a) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`CutSizes`](../../../../New/Congruences/Lifting/CutExponentBounds.lean/08-CutSizes.md#frag-cd5c4787) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
-- [`exists_kummerChart`](18-exists_kummerChart.md#frag-cd8592b2)
 - [`pow_smul_constantAt_mem_deepConstants`](../../../../New/Congruences/Lifting/FewLowJumps.lean/14-pow_smul_constantAt_mem_deepConstants.md#frag-d8fbe5d9) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`KummerChart.dualDefect_eq_zero_and_dualDefect_le`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/15-KummerChart.dualDefect_eq_zero_and_dualDefect_le.md#frag-da63efff) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
-- [`code`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/01-imports.md#frag-dc93e47d) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`New.Selmer.CrystallineSizes.hasCupExponent_of_cube_le`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/16-New.Selmer.CrystallineSizes.hasCupExponent_of_cube_le.md#frag-e111e10d) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
-- [`New.Selmer.fitsWindows_letterJumps`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/13-New.Selmer.fitsWindows_letterJumps.md#frag-e34ea71d) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
-- [`KummerChart.dualDefect_le_of_few_low_weights`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/14-KummerChart.dualDefect_le_of_few_low_weights.md#frag-e38e1e0d) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
-- [`code`](../../../../New/Congruences/Lifting/DeepPoints.lean/01-imports.md#frag-e9bb3dd9) · `src/New/Congruences/Lifting/DeepPoints.lean`
+- [`relLength_deepConstants_add_one_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/15-relLength_deepConstants_add_one_le.md#frag-adabae14) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`relLength_constantAt_range_deepConstants_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/16-relLength_constantAt_range_deepConstants_le.md#frag-abeb4b2b) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`sum_cost_zero_eq_padicValNat_factorial`](../../../../New/Congruences/Lifting/FewLowJumps.lean/17-sum_cost_zero_eq_padicValNat_factorial.md#frag-1adbdcf7) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`sum_cost_zero_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/18-sum_cost_zero_le.md#frag-31e4b856) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`sum_cost_zero_Ico_multiple_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/19-sum_cost_zero_Ico_multiple_le.md#frag-225959e2) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`sum_cost_one_Ico_negativeWindowDepth_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/20-sum_cost_one_Ico_negativeWindowDepth_le.md#frag-58316850) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`relLength_deepConstants_negativeWindowDepth_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/21-relLength_deepConstants_negativeWindowDepth_le.md#frag-24965e0b) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`relLength_constantAt_deepConstants_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/22-relLength_constantAt_deepConstants_le.md#frag-129174f0) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`tateDualSide_jump_near`](../../../../New/Congruences/Lifting/FewLowJumps.lean/23-tateDualSide_jump_near.md#frag-08e01ae9) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`tateDualSide_jump_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/24-tateDualSide_jump_le.md#frag-73cfddaa) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`isSafeMoveFst_of_negativeWindowDepth`](../../../../New/Congruences/Lifting/FewLowJumps.lean/26-isSafeMoveFst_of_negativeWindowDepth.md#frag-2585e6f5) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`relLength_iInf_comap_deepConstants_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/27-relLength_iInf_comap_deepConstants_le.md#frag-f49792e3) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`Hom.wittMap_smul`](../Modules.lean/16-Hom.wittMap_smul-and-2-more.md#frag-f8f288dd) · `src/Lib/PadicHodge/Kisin/Modules.lean`
-- [`code`](../FrameTheorem.lean/01-imports.md#frag-ff2835a0) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`exists_relLength_le_and_isScaledCupCoboundary`](../../../../New/Congruences/Lifting/FewLowJumps.lean/28-exists_relLength_le_and_isScaledCupCoboundary.md#frag-53460d4f) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [commands](../../../../New/Congruences/Lifting/HodgeExpansion.lean/01-imports.md#frag-dc93e47d) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`raiseOrder`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/25-raiseOrder-and-1-more.md#frag-b344f00b) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [commands](../../../../New/Congruences/Lifting/LongGap.lean/01-imports.md#frag-41999682) · `src/New/Congruences/Lifting/LongGap.lean`
+- [commands](../../../../New/Congruences/Lifting/SafeMoves.lean/01-imports.md#frag-1bf294fa) · `src/New/Congruences/Lifting/SafeMoves.lean`
+- [`tateLattice`](../../../../New/Congruences/Lifting/SidePoints.lean/09-tateLattice.md#frag-8b75fb5f) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`TameChart`](../../../../New/Congruences/Lifting/TameCharts.lean/02-TameChart.md#frag-8aaf4750) · `src/New/Congruences/Lifting/TameCharts.lean`
+- [`exists_tameChart`](../../../../New/Congruences/Lifting/TameCharts.lean/16-exists_tameChart.md#frag-bbf44b58) · `src/New/Congruences/Lifting/TameCharts.lean`
+- [`New.Selmer.LettersReadThick`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/12-New.Selmer.LettersReadThick.md#frag-42e65dd8) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`New.Selmer.fitsWindows_letterJumps`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/13-New.Selmer.fitsWindows_letterJumps.md#frag-e34ea71d) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`New.Selmer.CrystallineSizes.differentBound_mul_add_log_le`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/14-New.Selmer.CrystallineSizes.differentBound_mul_add_log_le.md#frag-42441110) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`New.Selmer.LettersReadThick.hasCupExponent_of_le`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/15-New.Selmer.LettersReadThick.hasCupExponent_of_le.md#frag-b8c8de5a) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`New.Selmer.CrystallineSizes.hasCupExponent_of_cube_le`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/16-New.Selmer.CrystallineSizes.hasCupExponent_of_cube_le.md#frag-e111e10d) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`New.Selmer.normLength_dualDefect_le_of_noMultipleNear`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/18-New.Selmer.normLength_dualDefect_le_of_noMultipleNear.md#frag-9e6cd1b7) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`New.Selmer.normLength_dualDefect_le_of_crystallineSizes`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/19-New.Selmer.normLength_dualDefect_le_of_crystallineSizes.md#frag-0dfe9a6d) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/06-New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq.md#frag-699f7ded) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
+- [`New.Selmer.eventually_exists_lettersReadThick`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/09-New.Selmer.eventually_exists_lettersReadThick.md#frag-b6f4e7d7) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 <!-- /frag:links -->
 
 <a id="frag-5bee81e8"></a>
 ## 1 · `KummerChart` — class
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ff129523ae56 noted=ff129523ae56 -->

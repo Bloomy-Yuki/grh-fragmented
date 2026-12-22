@@ -59,7 +59,7 @@ content_hash: 23203e75b464
 ## 1 · `isSchwartzBruhat_liftFn_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=398a78a4502f noted=398a78a4502f -->

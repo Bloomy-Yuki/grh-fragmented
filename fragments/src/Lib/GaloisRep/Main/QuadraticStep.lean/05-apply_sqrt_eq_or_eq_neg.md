@@ -40,16 +40,16 @@ content_hash: 34806434cffc
 - [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
+- [`exists_qzChar_of_sq_eq`](06-exists_qzChar_of_sq_eq.md#frag-530a3bda)
 - [`apply_sqrt_eq_self_of_mem_pow`](07-apply_sqrt_eq_self_of_mem_pow.md#frag-1e642fc7)
 - [`symmetrise_apply_eq_zero_iff`](14-symmetrise_apply_eq_zero_iff.md#frag-51442c5c)
-- [`exists_qzChar_of_sq_eq`](06-exists_qzChar_of_sq_eq.md#frag-530a3bda)
 <!-- /frag:links -->
 
 <a id="frag-a5037380"></a>
 ## 1 · `apply_sqrt_eq_or_eq_neg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=68c2a09f8243 noted=68c2a09f8243 -->

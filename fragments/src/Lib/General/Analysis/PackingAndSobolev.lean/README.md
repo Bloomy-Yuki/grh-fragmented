@@ -18,7 +18,7 @@
 | 6 | [`New.lintegral_sobolev_trace`](06-New.lintegral_sobolev_trace.md) | lemma | 164–191 | — | — | ⬜ | *not described yet* |
 | 7 | [`New.sobolev_trace_cube`](07-New.sobolev_trace_cube.md) | lemma | 194–275 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [IntegralOperators.lean](../../Measure/IntegralOperators.lean/README.md)
+**Uses files:** [`src/Lib/General/Measure/IntegralOperators.lean`](../../Measure/IntegralOperators.lean/README.md)
 
-**Used by files:** [TotalMass.lean](../../../DiscreteSeries/Haar/TotalMass.lean/README.md) · [Frequencies.lean](../../../../New/Spanning/MainTerm/Frequencies.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Haar/TotalMass.lean`](../../../DiscreteSeries/Haar/TotalMass.lean/README.md) · [`src/New/Spanning/MainTerm/Frequencies.lean`](../../../../New/Spanning/MainTerm/Frequencies.lean/README.md)
 <!-- /frag:index -->

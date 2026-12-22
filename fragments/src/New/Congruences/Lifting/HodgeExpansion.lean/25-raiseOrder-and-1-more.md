@@ -45,15 +45,15 @@ content_hash: 23848ba7dcd2
 - [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
 **Used by:**
-- [`exists_sum_smul_mem_locKisinPart_sup`](30-exists_sum_smul_mem_locKisinPart_sup.md#frag-135e7a6d)
-- [`sigma_Ico_raiseOrder`](../FewLowJumps.lean/09-sigma_Ico_raiseOrder.md#frag-281a9e8d) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`exists_sub_mem_deepElements_of_smul_sub_mem`](../FewLowJumps.lean/05-exists_sub_mem_deepElements_of_smul_sub_mem.md#frag-2add412f) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`relLength_deepConstants_raiseOrder_le`](../FewLowJumps.lean/08-relLength_deepConstants_raiseOrder_le.md#frag-2c9fc126) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`exists_sum_smul_sub_mem_deepElements`](../FewLowJumps.lean/07-exists_sum_smul_sub_mem_deepElements.md#frag-4a82741c) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`exists_sub_mem_deepElements_of_smul_sub_mem`](../FewLowJumps.lean/05-exists_sub_mem_deepElements_of_smul_sub_mem.md#frag-63df756c) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`exists_isOperatorOfCost_mem_deepElements_raiseOrder`](../FewLowJumps.lean/06-exists_isOperatorOfCost_mem_deepElements_raiseOrder.md#frag-75fc9862) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`exists_sub_sum_smul_mem_withOrders_raiseOrder`](27-exists_sub_sum_smul_mem_withOrders_raiseOrder.md#frag-8cf255ca)
-- [`relLength_deepConstants_add_one_le`](../FewLowJumps.lean/15-relLength_deepConstants_add_one_le.md#frag-a79a644b) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`exists_sum_smul_sub_mem_deepElements`](../FewLowJumps.lean/07-exists_sum_smul_sub_mem_deepElements.md#frag-4a82741c) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`relLength_deepConstants_raiseOrder_le`](../FewLowJumps.lean/08-relLength_deepConstants_raiseOrder_le.md#frag-2c9fc126) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`sigma_Ico_raiseOrder`](../FewLowJumps.lean/09-sigma_Ico_raiseOrder.md#frag-281a9e8d) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`relLength_deepConstants_le_sum_cost`](../FewLowJumps.lean/10-relLength_deepConstants_le_sum_cost.md#frag-dd897713) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`relLength_deepConstants_add_one_le`](../FewLowJumps.lean/15-relLength_deepConstants_add_one_le.md#frag-a79a644b) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`exists_sub_sum_smul_mem_withOrders_raiseOrder`](27-exists_sub_sum_smul_mem_withOrders_raiseOrder.md#frag-8cf255ca)
+- [`exists_sum_smul_mem_locKisinPart_sup`](30-exists_sum_smul_mem_locKisinPart_sup.md#frag-135e7a6d)
 - [`exists_isOperatorOfCost_zero_mem_deepElements`](../FewLowJumps.lean/04-exists_isOperatorOfCost_zero_mem_deepElements.md#frag-de50ff0f) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 <!-- /frag:links -->
 

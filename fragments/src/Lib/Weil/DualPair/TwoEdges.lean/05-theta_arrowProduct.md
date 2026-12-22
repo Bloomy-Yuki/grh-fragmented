@@ -48,9 +48,9 @@ content_hash: a37e8e5197a0
 - [`theta_boxProd_target`](../FiniteAction.lean/16-homSigns_sum_source-and-2-more.md#frag-9adb9222) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 
 **Used by:**
-- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`integral_theta_tripleWeil_eq_lift_comp`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/04-integral_theta_tripleWeil_eq_lift_comp.md#frag-a80e8fc3) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`injective_arrowTensor`](12-injective_arrowTensor.md#frag-c6c46d38)
+- [`integral_theta_tripleWeil_eq_lift_comp`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/04-integral_theta_tripleWeil_eq_lift_comp.md#frag-a80e8fc3) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-9ba3d17e"></a>

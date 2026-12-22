@@ -43,8 +43,8 @@ content_hash: dfec0af97b76
 - [`DiscreteUnits.ofBase_bijective`](../../Places/ProfiniteGalois.lean/06-DiscreteUnits.ofBase_bijective.md#frag-5d68df92) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
 
 **Used by:**
-- [`mem_range_powMonoidHom_of_kummerChar_eq_zero`](23-mem_range_powMonoidHom_of_kummerChar_eq_zero.md#frag-0415729b)
 - [`dvd_natCard_ker_powMonoidHom_of_cyclotomicCharMod_eq_one`](22-dvd_natCard_ker_powMonoidHom_of_cyclotomicCharMod_eq_one.md#frag-dfbf6d1f)
+- [`mem_range_powMonoidHom_of_kummerChar_eq_zero`](23-mem_range_powMonoidHom_of_kummerChar_eq_zero.md#frag-0415729b)
 <!-- /frag:links -->
 
 <a id="frag-4d6142a1"></a>

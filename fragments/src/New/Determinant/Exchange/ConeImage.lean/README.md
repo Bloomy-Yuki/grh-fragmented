@@ -30,7 +30,7 @@
 | 18 | [`exists_thetaLarge_cone_eq_mul`](18-exists_thetaLarge_cone_eq_mul.md) | theorem | 424–471 | — | — | ⬜ | *not described yet* |
 | 19 | [`exists_thetaLarge_cone_eq`](19-exists_thetaLarge_cone_eq.md) | theorem | 474–506 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SmoothWitt.lean](../../../../Lib/Adelic/Witt/SmoothWitt.lean/README.md) · [LargeSideConstantTerm.lean](../../../../Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean/README.md) · [TargetZeroTerm.lean](../../../../Lib/Weil/MixedModel/TargetZeroTerm.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Witt/SmoothWitt.lean`](../../../../Lib/Adelic/Witt/SmoothWitt.lean/README.md) · [`src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`](../../../../Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean/README.md) · [`src/Lib/Weil/MixedModel/TargetZeroTerm.lean`](../../../../Lib/Weil/MixedModel/TargetZeroTerm.lean/README.md)
 
-**Used by files:** [VanishingDescends.lean](../VanishingDescends.lean/README.md)
+**Used by files:** [`src/New/Determinant/Exchange/VanishingDescends.lean`](../VanishingDescends.lean/README.md)
 <!-- /frag:index -->

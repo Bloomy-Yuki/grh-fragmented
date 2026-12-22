@@ -41,15 +41,15 @@ content_hash: 3fa13a61b98b
 - [`map`](../../../General/Geometry/PointsOfProperSchemes.lean/02-map.md#frag-57e53949) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
 
 **Used by:**
-- [`IsLieLine.exists_detects_tangent`](11-IsLieLine.exists_detects_tangent.md#frag-bdf14297)
 - [`exists_isLieLine`](10-exists_isLieLine.md#frag-ee3bd82d)
+- [`IsLieLine.exists_detects_tangent`](11-IsLieLine.exists_detects_tangent.md#frag-bdf14297)
 <!-- /frag:links -->
 
 <a id="frag-4058a348"></a>
 ## 1 · `IsLieLine` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2545d5fc10b6 noted=2545d5fc10b6 -->

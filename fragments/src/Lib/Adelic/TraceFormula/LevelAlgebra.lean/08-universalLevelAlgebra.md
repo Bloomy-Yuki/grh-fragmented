@@ -39,22 +39,22 @@ content_hash: eb5183f93912
 - [`levelAlgebra`](04-levelAlgebra.md#frag-7c471df5)
 
 **Used by:**
-- [`liftGroupAlgebra_mem_universalLevelAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/29-liftGroupAlgebra_mem_universalLevelAlgebra.md#frag-39cd84dc) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
-- [`mem_sphericalAlgebra_of_mem_universalLevelAlgebra`, `mem_sphericalAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/13-mem_sphericalAlgebra-and-1-more.md#frag-4fa490dc) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
-- [`universalLevelAlgebra_le`](10-universalLevelAlgebra_le.md#frag-88e97e46)
-- [`sphericalAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/12-sphericalAlgebra.md#frag-bdf295f6) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 - [`trace_eq_of_isCuspidalAt`](../CuspidalComparison.lean/04-trace_eq_of_isCuspidalAt.md#frag-bf6c731a) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
 - [`mem_universalLevelAlgebra`](09-mem_universalLevelAlgebra.md#frag-cc750e69)
+- [`universalLevelAlgebra_le`](10-universalLevelAlgebra_le.md#frag-88e97e46)
+- [`trace_eq_of_trace_cutLevel_eq`](../LevelCut.lean/21-trace_eq_of_trace_cutLevel_eq.md#frag-e848ddc3) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 - [`trace_mul_tupleIdem_eq`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/07-trace_mul_tupleIdem_eq.md#frag-d7f7af86) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`mapDomain_mem_universalLevelAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/04-mapDomain_mem_universalLevelAlgebra.md#frag-e2606d17) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
-- [`trace_eq_of_trace_cutLevel_eq`](../LevelCut.lean/21-trace_eq_of_trace_cutLevel_eq.md#frag-e848ddc3) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`sphericalAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/12-sphericalAlgebra.md#frag-bdf295f6) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
+- [`mem_sphericalAlgebra`, `mem_sphericalAlgebra_of_mem_universalLevelAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/13-mem_sphericalAlgebra-and-1-more.md#frag-f4ded5c0) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
+- [`liftGroupAlgebra_mem_universalLevelAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/29-liftGroupAlgebra_mem_universalLevelAlgebra.md#frag-39cd84dc) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-d5989ffc"></a>
 ## 1 · `universalLevelAlgebra` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=af95795077b6 noted=af95795077b6 -->

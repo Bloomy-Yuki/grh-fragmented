@@ -48,23 +48,23 @@ content_hash: 8006cb76e02a
 - [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
-- [`frameGram_translateByClassReps`](27-frameGram_translateByClassReps.md#frag-06eb490b)
 - [`classCoord_mul_framePair`](../../RemainingTerms/BorderedDeterminant.lean/16-card_eq_finrank_colSpan-and-2-more.md#frag-0854cd2f) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
-- [`exists_frameMatrix_classUnipotent_eq_mul`](../ReducedPoints.lean/09-exists_frameMatrix_classUnipotent_eq_mul.md#frag-21507ec4) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`col_frameMiddle_sub_mem`](../../RemainingTerms/SchurOrbit.lean/05-col_frameMiddle_sub_mem.md#frag-2923f866) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`frameMiddle_translateByClassReps`](../../RemainingTerms/FrameParts.lean/14-frameMiddle_translateByClassReps.md#frag-44a69b85) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`apply_besselFrame_zero_mem_Ô`](../SquareExpansion.lean/12-apply_besselFrame_zero_mem_O.md#frag-7578de06) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
-- [`termsOver.inv_mul_mem_reducedImage`](35-termsOver.inv_mul_mem_reducedImage.md#frag-81047343)
-- [`sub_one_mulVec_mem_colSpan_isotropicFramePair`](../../RemainingTerms/Gain.lean/23-sub_one_mulVec_mem_colSpan_isotropicFramePair.md#frag-917a5202) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`exists_frameImage_mul_eq_of_sub_mem`](../../RemainingTerms/FramesOverLattice.lean/12-exists_frameImage_mul_eq_of_sub_mem.md#frag-c309b2be) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 - [`isIntegral_sharedVectors`](../../RemainingTerms/FramesOverLattice.lean/10-isIntegral_sharedVectors.md#frag-fe652af0) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`exists_frameImage_mul_eq_of_sub_mem`](../../RemainingTerms/FramesOverLattice.lean/12-exists_frameImage_mul_eq_of_sub_mem.md#frag-c309b2be) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`sub_one_mulVec_mem_colSpan_isotropicFramePair`](../../RemainingTerms/Gain.lean/23-sub_one_mulVec_mem_colSpan_isotropicFramePair.md#frag-917a5202) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`col_frameMiddle_sub_mem`](../../RemainingTerms/SchurOrbit.lean/05-col_frameMiddle_sub_mem.md#frag-2923f866) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`exists_frameMatrix_classUnipotent_eq_mul`](../ReducedPoints.lean/09-exists_frameMatrix_classUnipotent_eq_mul.md#frag-21507ec4) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`apply_besselFrame_zero_mem_Ô`](../SquareExpansion.lean/12-apply_besselFrame_zero_mem_O.md#frag-7578de06) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`frameGram_translateByClassReps`](27-frameGram_translateByClassReps.md#frag-06eb490b)
+- [`termsOver.inv_mul_mem_reducedImage`](35-termsOver.inv_mul_mem_reducedImage.md#frag-81047343)
 <!-- /frag:links -->
 
 <a id="frag-b9d468df"></a>
 ## 1 · `frameImage_translateByClassReps` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=baedb229721c noted=baedb229721c -->

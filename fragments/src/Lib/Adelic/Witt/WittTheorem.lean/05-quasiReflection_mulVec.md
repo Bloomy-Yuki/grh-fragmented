@@ -47,7 +47,7 @@ content_hash: 00b97e4edafb
 ## 1 · `quasiReflection_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ccaee69bed8e noted=ccaee69bed8e -->

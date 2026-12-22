@@ -46,8 +46,8 @@ content_hash: 824de7d6e7c7
 - [`rightDerivMatrix_apply_apply`](12-rightDerivMatrix_apply_apply.md#frag-44085d76)
 
 **Used by:**
-- [`rightDeriv_restrictU`](15-rightDeriv_restrictU-and-1-more.md#frag-bc5a004d)
 - [`rightDeriv`](14-rightDeriv.md#frag-ea69a1bf)
+- [`rightDeriv_restrictU`](15-rightDeriv_restrictU-and-1-more.md#frag-bc5a004d)
 <!-- /frag:links -->
 
 <a id="frag-a09b9de9"></a>

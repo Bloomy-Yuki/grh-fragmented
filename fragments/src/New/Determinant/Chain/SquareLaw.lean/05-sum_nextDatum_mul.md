@@ -40,16 +40,16 @@ content_hash: 7dc5e08a9127
 - [`sum_eq_sum_fromBlocks`](04-sum_eq_sum_fromRows-and-3-more.md#frag-90333ca9)
 
 **Used by:**
-- [`exists_sum_matrixFourier_nextDatum_eq`](21-exists_sum_matrixFourier_nextDatum_eq.md#frag-5965cc58)
-- [`matrixFourier_nextDatum_fromBlocks`](20-matrixFourier_nextDatum_fromBlocks.md#frag-c0b6bfe8)
 - [`SquareLaw.sum_eq_nextDatum`](09-SquareLaw.sum_eq_nextDatum.md#frag-cf1c4994)
+- [`matrixFourier_nextDatum_fromBlocks`](20-matrixFourier_nextDatum_fromBlocks.md#frag-c0b6bfe8)
+- [`exists_sum_matrixFourier_nextDatum_eq`](21-exists_sum_matrixFourier_nextDatum_eq.md#frag-5965cc58)
 <!-- /frag:links -->
 
 <a id="frag-0bbf7665"></a>
 ## 1 · `sum_nextDatum_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=46e18982b170 noted=46e18982b170 -->

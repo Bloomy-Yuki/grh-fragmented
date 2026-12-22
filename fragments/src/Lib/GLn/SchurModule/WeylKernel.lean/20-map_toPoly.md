@@ -40,16 +40,16 @@ content_hash: 1f863fc00ff0
 
 **Used by:**
 - [`exists_eval_detPowToPoly_eq_mul_branchKernel`](../../Branching/IntegralMap.lean/09-exists_eval_detPowToPoly_eq_mul_branchKernel.md#frag-0f14e891) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`LValueData.fockPairing_fockPoly_highestVector`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/13-LValueData.fockPairing_fockPoly_highestVector.md#frag-77d691e1) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`exists_isHomogeneousOverEntries_smul_stackedDetProdCoords`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/32-exists_isHomogeneousOverEntries_smul_stackedDetProdCoords.md#frag-8c78fb21) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`toPoly_stackedDetProdCoords`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/28-toPoly_stackedDetProdCoords.md#frag-a5e21a22) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
+- [`exists_isHomogeneousOverEntries_smul_stackedDetProdCoords`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/32-exists_isHomogeneousOverEntries_smul_stackedDetProdCoords.md#frag-8c78fb21) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
+- [`LValueData.fockPairing_fockPoly_highestVector`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/13-LValueData.fockPairing_fockPoly_highestVector.md#frag-77d691e1) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 <!-- /frag:links -->
 
 <a id="frag-050898ef"></a>
 ## 1 · `map_toPoly` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=206367f19158 noted=206367f19158 -->

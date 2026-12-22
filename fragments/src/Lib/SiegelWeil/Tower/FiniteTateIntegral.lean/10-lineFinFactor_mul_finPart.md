@@ -51,7 +51,7 @@ content_hash: 3dcb7cb8b083
 ## 1 · `lineFinFactor_mul_finPart` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=628d2c126c4a noted=628d2c126c4a -->

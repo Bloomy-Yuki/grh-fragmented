@@ -47,18 +47,18 @@ content_hash: f7ae289f4b99
 - [`integrated_schrodingerOp`](../../../Weil/MixedModel/NamedData.lean/04-integrated_schrodingerOp.md#frag-9b41af4f) · `src/Lib/Weil/MixedModel/NamedData.lean`
 
 **Used by:**
-- [`thetaKernelY_omega_pointDatumY_eq_smul`](../../../../New/UpperBound/Objects/Rows.lean/24-thetaKernelY_omega_pointDatumY_eq_smul.md#frag-2cdeeb95) · `src/New/UpperBound/Objects/Rows.lean`
-- [`DescentPair.blockDatum_eq_sum_modDatum`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/33-DescentPair.blockDatum_eq_sum_modDatum.md#frag-5d2abd74) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`lastPathKernel_omega_lastPathEdgeDatum`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/31-lastPathKernel_omega_lastPathEdgeDatum.md#frag-83638785) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`exists_rho_finVec_vacElem_eq_sum_modDatum`](14-exists_rho_finVec_vacElem_eq_sum_modDatum.md#frag-8c6cf82f)
+- [`lastPathKernel_omega_lastPathEdgeDatum`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/31-lastPathKernel_omega_lastPathEdgeDatum.md#frag-83638785) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`DescentPair.blockDatum_eq_sum_modDatum`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/33-DescentPair.blockDatum_eq_sum_modDatum.md#frag-5d2abd74) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`DescentPair.omega_blockDatum_eq_smul`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/35-DescentPair.omega_blockDatum_eq_smul.md#frag-947fd746) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`thetaKernelY_omega_pointDatumY_eq_smul`](../../../../New/UpperBound/Objects/Rows.lean/24-thetaKernelY_omega_pointDatumY_eq_smul.md#frag-2cdeeb95) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-b781acc6"></a>
 ## 1 · `modDatum_vacVector` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e63a0b9832e3 noted=e63a0b9832e3 -->

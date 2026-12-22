@@ -49,7 +49,7 @@ content_hash: 42d349c35700
 ## 1 · `isCentralProj_goodIdempotentAbove` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=83ff59762b2f noted=83ff59762b2f -->

@@ -38,18 +38,18 @@ content_hash: 2b6e8ab019fa
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`mem_integralClosureAdjoin`, `isAbsIntegrallyClosed_integralClosureAdjoin`, `le_integralClosureAdjoin`, `integralClosureAdjoin_le_iff`](16-integralClosureAdjoin_le_iff-and-3-more.md#frag-10e5d5d4)
-- [`absIntegrallyClosedSubrings.isSplitting_of_integralClosureAdjoin`](27-absIntegrallyClosedSubrings.isSplitting_of_integralClosureAd.md#frag-4bbb3260)
+- [`integralClosureAdjoin_le_iff`, `isAbsIntegrallyClosed_integralClosureAdjoin`, `le_integralClosureAdjoin`, `mem_integralClosureAdjoin`](16-integralClosureAdjoin_le_iff-and-3-more.md#frag-e49eec28)
 - [`IsAbsIntegrallyClosed.isLocalization_away_integralClosureAdjoin`](17-IsAbsIntegrallyClosed.isLocalization_away_integralClosureAdj.md#frag-879f6b26)
+- [`isIntegral_adjoin_pair_of_le_sup`](18-isIntegral_adjoin_pair_of_le_sup.md#frag-cca93dfe)
+- [`absIntegrallyClosedSubrings.isSplitting_of_integralClosureAdjoin`](27-absIntegrallyClosedSubrings.isSplitting_of_integralClosureAd.md#frag-988fecac)
 - [`absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietorisExact`](30-absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietor.md#frag-9badc9a3)
-- [`isIntegral_adjoin_pair_of_le_sup`](18-isIntegral_adjoin_pair_of_le_sup.md#frag-a961825d)
 <!-- /frag:links -->
 
 <a id="frag-28f44f32"></a>
 ## 1 · `integralClosureAdjoin` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f0b2841d1aa2 noted=f0b2841d1aa2 -->

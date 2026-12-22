@@ -45,30 +45,30 @@ content_hash: 1829ca412408
 - [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
-- [`exists_operator_det_clearingBound`](../DenominatorBound.lean/38-exists_operator_det_clearingBound.md#frag-08761229) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`New.Selmer.denominatorLe_range_goodLift`](../../FitTwistsExist.lean/17-New.Selmer.denominatorLe_range_goodLift.md#frag-383eb90c) · `src/New/Congruences/FitTwistsExist.lean`
-- [`denominatorLe_clearingBound`](../DenominatorBound.lean/39-denominatorLe_clearingBound.md#frag-3b87e94f) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`invAvatar_eq_one_of_mem_inertiaAbove`](../DenominatorBound.lean/09-invAvatar_eq_one_of_mem_inertiaAbove.md#frag-51ab0926) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`New.Selmer.denominatorLe_span_trivialLift`](../../FitTwistsExist.lean/18-New.Selmer.denominatorLe_span_trivialLift.md#frag-84caeac5) · `src/New/Congruences/FitTwistsExist.lean`
-- [`exists_taylorWilesPlaces_hasRootChain`](../DenominatorBound.lean/11-exists_taylorWilesPlaces_hasRootChain.md#frag-8759a1a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`exists_tame_relations`](../TraceRelations.lean/30-exists_tame_relations.md#frag-97c55d28) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`ribet_columns`](../RibetElement.lean/10-ribet_columns.md#frag-9d81e9ad) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`exists_linearMap_eq_smul_mem_integralForms`](../DenominatorBound.lean/33-exists_linearMap_eq_smul_mem_integralForms.md#frag-b53a8931) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](../DenominatorBound.lean/17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-bd468a3b) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`exists_eventually_hasRootChain_mostFrobeniiAt`](../DenominatorBound.lean/10-exists_eventually_hasRootChain_mostFrobeniiAt.md#frag-cba65b95) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_taylorWilesPlaces_hasRootChain`](../DenominatorBound.lean/11-exists_taylorWilesPlaces_hasRootChain.md#frag-8759a1a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`exists_isCommonRibetElement_ellVal_le`](../DenominatorBound.lean/16-exists_isCommonRibetElement_ellVal_le.md#frag-d464fe9a) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le`](../../FitTwistsExist.lean/16-New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le.md#frag-d8863aa8) · `src/New/Congruences/FitTwistsExist.lean`
-- [`exists_operator_ellVal_le_liftValuationBound`](../DenominatorBound.lean/36-exists_operator_ellVal_le_liftValuationBound.md#frag-db746cb7) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](../DenominatorBound.lean/17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-bd468a3b) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`typeProjection_sub_starProjection_mem_of_isOrthogonalToFalseLifts`](../DenominatorBound.lean/28-typeProjection_sub_starProjection_mem_of_isOrthogonalToFalse.md#frag-e22840b6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../../Selmer/TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-e8afec2b) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`exists_linearMap_eq_smul_mem_integralForms`](../DenominatorBound.lean/33-exists_linearMap_eq_smul_mem_integralForms.md#frag-b53a8931) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_operator_ellVal_le_liftValuationBound`](../DenominatorBound.lean/36-exists_operator_ellVal_le_liftValuationBound.md#frag-db746cb7) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_operator_det_clearingBound`](../DenominatorBound.lean/38-exists_operator_det_clearingBound.md#frag-08761229) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`denominatorLe_clearingBound`](../DenominatorBound.lean/39-denominatorLe_clearingBound.md#frag-3b87e94f) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`ribet_columns`](../RibetElement.lean/10-ribet_columns.md#frag-9d81e9ad) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`exists_tame_relations`](../TraceRelations.lean/30-exists_tame_relations.md#frag-97c55d28) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le`](../../FitTwistsExist.lean/16-New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le.md#frag-d8863aa8) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.Selmer.denominatorLe_range_goodLift`](../../FitTwistsExist.lean/17-New.Selmer.denominatorLe_range_goodLift.md#frag-383eb90c) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.Selmer.denominatorLe_span_trivialLift`](../../FitTwistsExist.lean/18-New.Selmer.denominatorLe_span_trivialLift.md#frag-84caeac5) · `src/New/Congruences/FitTwistsExist.lean`
 - [`IsSmallTwist.isAuxTwist`](../../Selmer/TwistingTheorem.lean/04-IsSmallTwist.isAuxTwist.md#frag-ff6e1a47) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../../Selmer/TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-e8afec2b) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-3b1febb4"></a>
 ## 1 · `IsAuxTwist` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=61f21f7cccc0 noted=61f21f7cccc0 -->

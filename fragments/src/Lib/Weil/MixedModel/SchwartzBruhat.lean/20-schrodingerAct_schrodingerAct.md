@@ -50,8 +50,8 @@ content_hash: e842a0ce2d02
 
 **Used by:**
 - [`dataInner_heisenbergCombination`](../NamedData.lean/11-dataInner_heisenbergCombination.md#frag-19da9132) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`_root_.New.Space.mem_range_schrodingerCombination`](26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-325198f3)
 - [`rho_schrodingerOp`](../NamedData.lean/14-rho_schrodingerOp.md#frag-5189dc29) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`_root_.New.Space.mem_range_schrodingerCombination`](26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-325198f3)
 <!-- /frag:links -->
 
 <a id="frag-403703ed"></a>

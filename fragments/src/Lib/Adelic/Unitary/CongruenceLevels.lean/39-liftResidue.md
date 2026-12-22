@@ -42,42 +42,42 @@ content_hash: 4b05a36b9b86
 - [`exists_reduceFamily_eq`](26-exists_reduceFamily_eq.md#frag-af551788)
 
 **Used by:**
-- [`residueRep`](../../../GaloisRep/TaylorWiles.lean/26-residueRep.md#frag-04509f30) · `src/Lib/GaloisRep/TaylorWiles.lean`
-- [`reduceFamily_liftResidue`, `liftResidue_mem_supportedOn`](40-liftResidue_mem_supportedOn-and-1-more.md#frag-07e7ac40)
-- [`DescentPair.omega_fockDatum_eq_inv_prod_smul`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/02-DescentPair.omega_fockDatum_eq_inv_prod_smul.md#frag-24ff4737) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`toSmoothForm_typeProjection`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/06-toSmoothForm_typeProjection.md#frag-27441991) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`convIndicator_mapDomain_liftResidue`](../../TraceFormula/CuspidalType.lean/09-convIndicator_mapDomain_liftResidue.md#frag-2dfd0f36) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
-- [`innerAt_formAction`](../../../../New/OneLift/TestedForms.lean/21-innerAt_formAction.md#frag-42953a63) · `src/New/OneLift/TestedForms.lean`
 - [`convIndicator_mapDomain_liftResidue_of_notMem`](../../TraceFormula/CuspidalType.lean/10-convIndicator_mapDomain_liftResidue_of_notMem.md#frag-4cd9b0b3) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
-- [`filling_reduction_surjective`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/22-filling_reduction_surjective.md#frag-4d1af852) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`liftGroupAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/25-liftGroupAlgebra.md#frag-4e745b03) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
-- [`mem_formsOfLevel_empty_iff_residueRep_fixed`](../../../GaloisRep/TaylorWiles.lean/28-mem_formsOfLevel_empty_iff_residueRep_fixed.md#frag-54d628f2) · `src/Lib/GaloisRep/TaylorWiles.lean`
-- [`firstBlockLift`](../../../../New/UpperBound/Objects/RowChain.lean/22-lowerChainAtLevel-and-1-more.md#frag-6275c3ef) · `src/New/UpperBound/Objects/RowChain.lean`
-- [`coe_principalRep_apply`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/24-coe_principalRep_apply.md#frag-6d739c7d) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
-- [`commute_heckeAlgebra_principalRep`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/30-commute_heckeAlgebra_principalRep.md#frag-748f5230) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
-- [`DescentPair.coe_formAction`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/03-DescentPair.coe_formAction.md#frag-76d32471) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`exists_higman_operator`](../../../GaloisRep/TaylorWiles.lean/35-exists_higman_operator.md#frag-7d6a86e9) · `src/Lib/GaloisRep/TaylorWiles.lean`
-- [`map_liftResidue_mem_levelSpace`](42-map_liftResidue_mem_levelSpace.md#frag-8350a672)
-- [`LevelPlaces.twistResidueLift`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/28-LevelPlaces.twistResidueLift.md#frag-84535cc9) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`isCuspidalAt_convIndicator_tupleIdem`](../../TraceFormula/CuspidalType.lean/12-isCuspidalAt_convIndicator_tupleIdem.md#frag-84ff730a) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
-- [`IsLiftSetting.range_typeProjection_mem_invtSubmodule`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/39-IsLiftSetting.range_typeProjection_mem_invtSubmodule.md#frag-85b60508) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`residueRep_apply_coe`](../../../GaloisRep/TaylorWiles.lean/27-residueRep_apply_coe.md#frag-8ad83edf) · `src/Lib/GaloisRep/TaylorWiles.lean`
-- [`smul_chosenGLRep_eq_apply_of_triangular`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/60-smul_chosenGLRep_eq_apply_of_triangular.md#frag-8e490a00) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`liftResidue_apply_mem_levelSpace`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/28-liftResidue_apply_mem_levelSpace.md#frag-8ff11acd) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
-- [`exists_space_isStd_of_le_and_gram_eq_of_lt`](../../../../New/UpperBound/Objects/Rows.lean/13-exists_space_isStd_of_le_and_gram_eq_of_lt.md#frag-98c09117) · `src/New/UpperBound/Objects/Rows.lean`
-- [`coe_asAlgebraHom_chosenGLRep_apply`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/03-coe_asAlgebraHom_chosenGLRep_apply.md#frag-aad84380) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`liftResidue_mem_supportedOn`, `reduceFamily_liftResidue`](40-liftResidue_mem_supportedOn-and-1-more.md#frag-4e4a2114)
+- [`map_liftResidue_mem_levelSpace`](42-map_liftResidue_mem_levelSpace.md#frag-8350a672)
 - [`levelRep`](43-levelRep.md#frag-acdca9ee)
-- [`formRep_lowerChainUpTo_eq_lowerChainUpTo_smul`](../../../../New/UpperBound/Objects/RowChain.lean/18-formRep_lowerChainUpTo_eq_lowerChainUpTo_smul.md#frag-bfac8735) · `src/New/UpperBound/Objects/RowChain.lean`
-- [`DescentPair.normalizedDescent_mul_eq_normalizedDescent_formAction`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/04-DescentPair.normalizedDescent_mul_eq_normalizedDescent_formA.md#frag-ec473cd1) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`residueRep`](../../../GaloisRep/TaylorWiles.lean/26-residueRep.md#frag-04509f30) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`residueRep_apply_coe`](../../../GaloisRep/TaylorWiles.lean/27-residueRep_apply_coe.md#frag-8ad83edf) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`mem_formsOfLevel_empty_iff_residueRep_fixed`](../../../GaloisRep/TaylorWiles.lean/28-mem_formsOfLevel_empty_iff_residueRep_fixed.md#frag-54d628f2) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`exists_higman_operator`](../../../GaloisRep/TaylorWiles.lean/35-exists_higman_operator.md#frag-7d6a86e9) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`coe_asAlgebraHom_chosenGLRep_apply`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/03-coe_asAlgebraHom_chosenGLRep_apply.md#frag-aad84380) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`toSmoothForm_typeProjection`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/06-toSmoothForm_typeProjection.md#frag-b311be68) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/07-chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms.md#frag-ed98481f) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`IsLiftSetting.range_typeProjection_mem_invtSubmodule`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/39-IsLiftSetting.range_typeProjection_mem_invtSubmodule.md#frag-85b60508) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`DescentPair.omega_fockDatum_eq_inv_prod_smul`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/02-DescentPair.omega_fockDatum_eq_inv_prod_smul.md#frag-24ff4737) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`DescentPair.coe_formAction`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/03-DescentPair.coe_formAction.md#frag-76d32471) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`DescentPair.normalizedDescent_mul_eq_normalizedDescent_formAction`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/04-DescentPair.normalizedDescent_mul_eq_normalizedDescent_formA.md#frag-ec473cd1) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.thetaLift_formRep`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/08-DescentPair.thetaLift_formRep.md#frag-fc71a5ed) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`smul_chosenGLRep_eq_apply_of_triangular`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/60-smul_chosenGLRep_eq_apply_of_triangular.md#frag-8e490a00) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`innerAt_formAction`](../../../../New/OneLift/TestedForms.lean/21-innerAt_formAction.md#frag-42953a63) · `src/New/OneLift/TestedForms.lean`
+- [`coe_principalRep_apply`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/24-coe_principalRep_apply.md#frag-6d739c7d) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
+- [`liftGroupAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/25-liftGroupAlgebra.md#frag-4e745b03) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
+- [`liftResidue_apply_mem_levelSpace`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/28-liftResidue_apply_mem_levelSpace.md#frag-8ff11acd) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
+- [`commute_heckeAlgebra_principalRep`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/30-commute_heckeAlgebra_principalRep.md#frag-748f5230) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
+- [`filling_reduction_surjective`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/22-filling_reduction_surjective.md#frag-4d1af852) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`LevelPlaces.twistResidueLift`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/28-LevelPlaces.twistResidueLift.md#frag-84535cc9) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`formRep_lowerChainUpTo_eq_lowerChainUpTo_smul`](../../../../New/UpperBound/Objects/RowChain.lean/18-formRep_lowerChainUpTo_eq_lowerChainUpTo_smul.md#frag-bfac8735) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`firstBlockLift`](../../../../New/UpperBound/Objects/RowChain.lean/22-lowerChainAtLevel-and-1-more.md#frag-6275c3ef) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`exists_space_isStd_of_le_and_gram_eq_of_lt`](../../../../New/UpperBound/Objects/Rows.lean/13-exists_space_isStd_of_le_and_gram_eq_of_lt.md#frag-98c09117) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-5c7cc126"></a>
 ## 1 · `liftResidue` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9223a6140dad noted=9223a6140dad -->

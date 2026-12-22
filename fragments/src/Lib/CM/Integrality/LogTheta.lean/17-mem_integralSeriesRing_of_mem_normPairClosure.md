@@ -43,15 +43,15 @@ content_hash: d3a8f39667b6
 - [`isSeriesGenerator_translatedY`](../../FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 
 **Used by:**
-- [`expSubst_sub_rescale_mem`](19-expSubst_sub_rescale_mem.md#frag-889a8a86)
 - [`rescale_translatedY_mem_of_mem_normPairClosure`](18-rescale_translatedY_mem_of_mem_normPairClosure.md#frag-a3d943e7)
+- [`expSubst_sub_rescale_mem`](19-expSubst_sub_rescale_mem.md#frag-889a8a86)
 <!-- /frag:links -->
 
 <a id="frag-ad3a3a60"></a>
 ## 1 · `mem_integralSeriesRing_of_mem_normPairClosure` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e079b37ca8ba noted=e079b37ca8ba -->

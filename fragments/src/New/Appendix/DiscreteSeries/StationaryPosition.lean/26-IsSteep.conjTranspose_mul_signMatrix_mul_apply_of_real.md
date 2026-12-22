@@ -42,16 +42,16 @@ content_hash: b57026cd0a24
 - [`IsSteep.conjTranspose_mul_signMatrix_mul_apply`](25-IsSteep.conjTranspose_mul_signMatrix_mul_apply.md#frag-28553273)
 
 **Used by:**
-- [`IsSteep.isPosition`](30-IsSteep.isPosition.md#frag-551a7f31)
-- [`IsSteep.gram_positionIsometry_inr`](29-IsSteep.gram_positionIsometry_inr.md#frag-c61cf49a)
 - [`IsSteep.gram_positionVec`](28-IsSteep.gram_positionVec.md#frag-c9b0aafe)
+- [`IsSteep.gram_positionIsometry_inr`](29-IsSteep.gram_positionIsometry_inr.md#frag-c61cf49a)
+- [`IsSteep.isPosition`](30-IsSteep.isPosition.md#frag-551a7f31)
 <!-- /frag:links -->
 
 <a id="frag-4adb65e8"></a>
 ## 1 · `IsSteep.conjTranspose_mul_signMatrix_mul_apply_of_real` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0169e061e4e2 noted=0169e061e4e2 -->

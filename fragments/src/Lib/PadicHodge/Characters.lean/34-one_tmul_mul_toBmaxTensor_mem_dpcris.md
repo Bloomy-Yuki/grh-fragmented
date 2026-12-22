@@ -55,7 +55,7 @@ content_hash: e021f5b937d5
 ## 1 · `one_tmul_mul_toBmaxTensor_mem_dpcris` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=00b844cc4079 noted=00b844cc4079 -->

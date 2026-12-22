@@ -50,7 +50,7 @@ content_hash: b409cdb82701
 ## 1 · `HasIntegralValues.norm_le_one_of_eq_theta_pow_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d873b6b4b28e noted=d873b6b4b28e -->

@@ -48,7 +48,7 @@ content_hash: 914669217b84
 ## 1 · `instance : CompactSpace ((n → 𝔸 E) ⧸ V.ratVectors)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=74e0fb2e3d51 noted=74e0fb2e3d51 -->

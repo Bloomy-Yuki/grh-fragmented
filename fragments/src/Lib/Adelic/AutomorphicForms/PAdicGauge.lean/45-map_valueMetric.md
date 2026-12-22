@@ -49,7 +49,7 @@ content_hash: 69221a83f891
 ## 1 · `map_valueMetric` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c610adfa40c8 noted=c610adfa40c8 -->

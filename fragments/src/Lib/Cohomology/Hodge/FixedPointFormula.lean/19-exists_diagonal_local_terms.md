@@ -66,9 +66,9 @@ content_hash: fcc2573f3604
 - [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-0058d610)
 
 **Used by:**
+- [`exists_diagonal_map_scaledGraph_eq_sum_pointClass`](20-exists_diagonal_map_scaledGraph_eq_sum_pointClass.md#frag-d7e46406)
 - [`exists_diagonal_pointClass`](21-exists_diagonal_pointClass.md#frag-274033e2)
 - [`New.Variety.ellAdicCohom.woods_hole`](../../WoodsHole.lean/05-New.Variety.ellAdicCohom.woods_hole.md#frag-9c0cde14) · `src/Lib/Cohomology/WoodsHole.lean`
-- [`exists_diagonal_map_scaledGraph_eq_sum_pointClass`](20-exists_diagonal_map_scaledGraph_eq_sum_pointClass.md#frag-d7e46406)
 <!-- /frag:links -->
 
 <a id="frag-f625b94b"></a>

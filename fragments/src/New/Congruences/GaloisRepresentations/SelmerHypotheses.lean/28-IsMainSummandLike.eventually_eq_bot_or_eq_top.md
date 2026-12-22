@@ -51,7 +51,7 @@ content_hash: 930bfe05017c
 ## 1 · `IsMainSummandLike.eventually_eq_bot_or_eq_top` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=087470ae2704 noted=087470ae2704 -->

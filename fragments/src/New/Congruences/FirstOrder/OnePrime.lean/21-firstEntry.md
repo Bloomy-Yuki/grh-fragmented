@@ -41,22 +41,22 @@ content_hash: 73c619839568
 
 **Used by:**
 - [`firstEntry_conj_diagGL`](23-firstEntry_conj_diagGL.md#frag-0d6bacf9)
-- [`firstEntry_reduceGL`](30-eq_residueUnit-and-4-more.md#frag-224bbca2)
+- [`transfer_firstEntry_diagGL`](24-transfer_firstEntry_diagGL.md#frag-e0d7404c)
 - [`transfer_firstEntry_diagGL_mulSingle`](26-transfer_firstEntry_diagGL_mulSingle.md#frag-610022bc)
-- [`transfer_firstEntry`](27-transfer_firstEntry.md#frag-683039af)
-- [`mem_levelSpace_proIwahori`](../TiedTraces.lean/10-mem_levelSpace_proIwahori.md#frag-69b98946) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`indLine`](../TiedTraces.lean/04-indLine-and-2-more.md#frag-716cb5a7) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`mem_parahoricEigenspace_line`](../TiedTraces.lean/11-mem_parahoricEigenspace_line.md#frag-784f7f50) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`det_firstEntry_reduceGL_eq_one_of_mem_proIwahori`](31-det_firstEntry_reduceGL_eq_one_of_mem_proIwahori.md#frag-7aad5461)
-- [`transfer_firstEntry_diagGL`](24-transfer_firstEntry_diagGL.md#frag-cfcf148b)
+- [`transfer_firstEntry`](27-transfer_firstEntry.md#frag-fa2e9ea6)
 - [`transfer_comp_firstEntry`](28-transfer_comp_firstEntry.md#frag-d2feead7)
+- [`firstEntry_reduceGL`](30-eq_residueUnit-and-4-more.md#frag-224bbca2)
+- [`det_firstEntry_reduceGL_eq_one_of_mem_proIwahori`](31-det_firstEntry_reduceGL_eq_one_of_mem_proIwahori.md#frag-7aad5461)
+- [`indLine`](../TiedTraces.lean/04-indLine-and-2-more.md#frag-716cb5a7) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`mem_levelSpace_proIwahori`](../TiedTraces.lean/10-mem_levelSpace_proIwahori.md#frag-69b98946) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`mem_parahoricEigenspace_line`](../TiedTraces.lean/11-mem_parahoricEigenspace_line.md#frag-784f7f50) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 
 <a id="frag-237e64bc"></a>
 ## 1 · `firstEntry` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=761b4dd00de9 noted=761b4dd00de9 -->

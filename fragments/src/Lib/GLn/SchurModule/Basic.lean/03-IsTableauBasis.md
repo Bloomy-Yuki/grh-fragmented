@@ -39,17 +39,17 @@ content_hash: be0f519a25f1
 - [`Tableau`, `tableauPoly`, `GL.alternant`](02-borelMul-and-9-more.md#frag-74a14c99)
 
 **Used by:**
-- [`sum_basisTableau_mul_alternant`](../SchurMatrix.lean/05-sum_basisTableau_mul_alternant.md#frag-0cc56606) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
-- [`IsTableauBasis.mem_span`, `IsTableauBasis.weyl_character_formula`, `IsTableauBasis.linearIndepOn`](04-IsTableauBasis.linearIndepOn-and-2-more.md#frag-35671d31)
-- [`exists_isTableauBasis`](../SchurMatrix.lean/03-exists_isTableauBasis.md#frag-d238c867) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
+- [`IsTableauBasis.linearIndepOn`, `IsTableauBasis.mem_span`, `IsTableauBasis.weyl_character_formula`](04-IsTableauBasis.linearIndepOn-and-2-more.md#frag-ce6c5526)
 - [`IsTableauBasis.of_linearIndepOn_of_mem_span_of_character`](05-IsTableauBasis.of_linearIndepOn_of_mem_span_of_character.md#frag-fdb859c8)
+- [`exists_isTableauBasis`](../SchurMatrix.lean/03-exists_isTableauBasis.md#frag-d238c867) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
+- [`sum_basisTableau_mul_alternant`](../SchurMatrix.lean/05-sum_basisTableau_mul_alternant.md#frag-0cc56606) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 <!-- /frag:links -->
 
 <a id="frag-1c09d59a"></a>
 ## 1 · `IsTableauBasis` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8c3f5d3162da noted=8c3f5d3162da -->

@@ -46,7 +46,7 @@ content_hash: 0bd8c46ead1a
 ## 1 · `instance : IsGrothendieckAbelian.{1} (AbFunctor C)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dcfe2a88e1c0 noted=dcfe2a88e1c0 -->

@@ -54,7 +54,7 @@ content_hash: a85894d667b0
 ## 1 · `IsEdgeFamily.isArrow_modDatum` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cf9fa62b8162 noted=cf9fa62b8162 -->

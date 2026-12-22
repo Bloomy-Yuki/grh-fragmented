@@ -41,16 +41,16 @@ content_hash: 580da6ece418
 - [`PrincipalCompletion`](../../General/Algebra/AdicCompletion.lean/23-PrincipalCompletion.md#frag-0791b5da) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
+- [`moduleCompletionIso`](23-moduleCompletionIso.md#frag-99bab0ec)
 - [`testToPdReduction`](../Crystalline/ComparisonMap.lean/08-testToPdReduction.md#frag-1ea87536) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`hasCrysComparison_of_witt`](../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`wittLocConstToPeriodAlg`](../Primitive/Periods.lean/07-wittLocConstToPeriodAlg.md#frag-8fbe32a2) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`moduleCompletionIso`](23-moduleCompletionIso.md#frag-99bab0ec)
 - [`toCrysBaseChange`](../Crystalline/ComparisonMap.lean/32-crysBaseChange-and-1-more.md#frag-e78696c0) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`exists_periodAlg_iso_genericAlg`](../HodgeTate/GenericFibre.lean/24-exists_periodAlg_iso_genericAlg.md#frag-f561851e) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`wittLocConstToPeriodAlg`](../Primitive/Periods.lean/07-wittLocConstToPeriodAlg.md#frag-8fbe32a2) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`hasPartitions_periodAlg`](../Primitive/PeriodCoefficients.lean/06-hasPartitions_periodAlg.md#frag-83eec0e9) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`CoeffCompBijective.periodAlg_of_almostCoeff`](../Primitive/PeriodCoefficients.lean/13-CoeffCompBijective.periodAlg_of_almostCoeff.md#frag-bc4bb9a3) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d6cf10ec) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`nonempty_completion_wittOfMaxIdeal_iso`](../Primitive/PeriodCoefficients.lean/12-nonempty_completion_wittOfMaxIdeal_iso.md#frag-d1b55445) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d1f4ab1a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`CoeffCompBijective.periodAlg_of_almostCoeff`](../Primitive/PeriodCoefficients.lean/13-CoeffCompBijective.periodAlg_of_almostCoeff.md#frag-bc4bb9a3) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-9085e0ac"></a>

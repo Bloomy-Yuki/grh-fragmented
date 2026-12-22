@@ -59,7 +59,7 @@ content_hash: 1f88f9aebe35
 ## 1 · `smooth_and_isDenseFamily_and_exists_comp_eq_act` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=df1615ca2159 noted=df1615ca2159 -->

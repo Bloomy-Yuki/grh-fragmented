@@ -36,7 +36,7 @@
 | 24 | [Short theorems: `C_dvd_iff_dvd_coeff`, `dvd_sub_smul_of_dvd_sub`](24-C_dvd_iff_dvd_coeff-and-1-more.md) | theorems | 395–415 | — | — | ⬜ | *not described yet* |
 | 25 | [`norm_sub_le_of_norm_one_sub_mul_sub_le`](25-norm_sub_le_of_norm_one_sub_mul_sub_le.md) | lemma | 418–435 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [AdicCompletion.lean](../AdicCompletion.lean/README.md)
+**Uses files:** [`src/Lib/General/Algebra/AdicCompletion.lean`](../AdicCompletion.lean/README.md)
 
-**Used by files:** [NormalForm.lean](../../../../New/Derivatives/Divisibility/NormalForm.lean/README.md) · [NullFrames.lean](../../../../New/Derivatives/Divisibility/NullFrames.lean/README.md) · [Exponent.lean](../../../../New/Derivatives/FormalGroup/Exponent.lean/README.md)
+**Used by files:** [`src/New/Derivatives/Divisibility/NormalForm.lean`](../../../../New/Derivatives/Divisibility/NormalForm.lean/README.md) · [`src/New/Derivatives/Divisibility/NullFrames.lean`](../../../../New/Derivatives/Divisibility/NullFrames.lean/README.md) · [`src/New/Derivatives/FormalGroup/Exponent.lean`](../../../../New/Derivatives/FormalGroup/Exponent.lean/README.md)
 <!-- /frag:index -->

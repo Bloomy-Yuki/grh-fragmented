@@ -37,9 +37,11 @@ content_hash: bc05f2de2c9f
 **Source:** [`src/Lib/LocalGL/Iwahori/SphericalExponents.lean` L551–623](../../../../../../src/Lib/LocalGL/Iwahori/SphericalExponents.lean#L551-L623) · **File overview:** [SphericalExponents.lean](README.md)
 
 **Depends on:**
+- [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`torusChar`](../ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`exists_compactMean_and_swap_eq_sum`](14-exists_compactMean_and_swap_eq_sum.md#frag-435df1bf)
@@ -76,7 +78,7 @@ lemma New.IsExponent.eq_zero_of_apply_permGL_swap_eq_zero {F : Type*} [Field F] 
     (h_swap : ∀ i : Fin N, j ≤ i.castSucc → l (ρ (permGL (Equiv.swap m i)) x) = 0) :
     l x = 0 := by
 ```
-<sub>`frag:cb55c805` · L551–565 · uses [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5), [`torusChar`](../ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b), [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed)</sub>
+<sub>`frag:cb55c805` · L551–565 · uses [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5), [`torusChar`](../ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b), [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -153,7 +155,7 @@ TODO(agent): one line saying what this block is.
       grind
     simpa [h_root, hq, hq_lt.not_ge] using hθ_anti hmj
 ```
-<sub>`frag:df333667` · L567–623 · uses [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`exists_compactMean_and_swap_eq_sum`](14-exists_compactMean_and_swap_eq_sum.md#frag-435df1bf), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`New.IsExponent.apply_swap_diagGL_mulSingle`](20-New.IsExponent.apply_swap_diagGL_mulSingle.md#frag-4c420bc8), [`New.conj_diagGL_mulSingle_mem_blockParahoric`](19-New.conj_diagGL_mulSingle_mem_blockParahoric.md#frag-57150a1c)</sub>
+<sub>`frag:df333667` · L567–623 · uses [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274), [`exists_compactMean_and_swap_eq_sum`](14-exists_compactMean_and_swap_eq_sum.md#frag-435df1bf), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`New.IsExponent.apply_swap_diagGL_mulSingle`](20-New.IsExponent.apply_swap_diagGL_mulSingle.md#frag-4c420bc8), [`New.conj_diagGL_mulSingle_mem_blockParahoric`](19-New.conj_diagGL_mulSingle_mem_blockParahoric.md#frag-57150a1c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -50,9 +50,9 @@ content_hash: 328eef67704a
 - [`isPrimitiveRoot_zetaInt`](06-coe_zetaInt-and-1-more.md#frag-aef9ba3b)
 
 **Used by:**
-- [`valuation_map_relDifferentGen`](../WeilData.lean/10-valuation_map_relDifferentGen.md#frag-5b9de8ec) · `src/New/Derivatives/Field/WeilData.lean`
-- [`differentIdeal_eq_span_relDifferentGen`](17-relDifferentGen_dvd_q1-and-5-more.md#frag-e7491d23)
 - [`relDifferent_spec`](15-relDifferent_spec.md#frag-e90044ac)
+- [`differentIdeal_eq_span_relDifferentGen`](17-relDifferentGen_dvd_q1-and-5-more.md#frag-e7491d23)
+- [`valuation_map_relDifferentGen`](../WeilData.lean/10-valuation_map_relDifferentGen.md#frag-5b9de8ec) · `src/New/Derivatives/Field/WeilData.lean`
 - [`ringHom_ext_zetaInt_betaKInE`](33-ringHom_ext_zetaInt_betaKInE.md#frag-3def1e7c)
 <!-- /frag:links -->
 

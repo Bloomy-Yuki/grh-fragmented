@@ -38,19 +38,19 @@ content_hash: 55fd8c7d4a26
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`natDegree_minpoly_le_of_pow_eq_one`](../../../General/NumberTheory/LargeResidueField.lean/04-natDegree_minpoly_le_of_pow_eq_one.md#frag-ef576c03) · `src/Lib/General/NumberTheory/LargeResidueField.lean`
 - [`frequently_lt_card_residueField`](../../../General/NumberTheory/LargeResidueField.lean/07-frequently_lt_card_residueField.md#frag-1a4ab8a3) · `src/Lib/General/NumberTheory/LargeResidueField.lean`
 - [`exists_kummerChart`](../../../PadicHodge/Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-22e0d18c) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`exists_normal_fixer_index_coprime`](../../../../New/Congruences/Lifting/TameCharts.lean/10-exists_normal_fixer_index_coprime.md#frag-8fc06dea) · `src/New/Congruences/Lifting/TameCharts.lean`
 - [`fixesLambda_of_mem_inertiaGroup`](../../../../New/Congruences/Lifting/TameCharts.lean/13-fixesLambda_of_mem_inertiaGroup.md#frag-b31f80bb) · `src/New/Congruences/Lifting/TameCharts.lean`
 - [`exists_tameChart`](../../../../New/Congruences/Lifting/TameCharts.lean/16-exists_tameChart.md#frag-bbf44b58) · `src/New/Congruences/Lifting/TameCharts.lean`
-- [`natDegree_minpoly_le_of_pow_eq_one`](../../../General/NumberTheory/LargeResidueField.lean/04-natDegree_minpoly_le_of_pow_eq_one.md#frag-ef576c03) · `src/Lib/General/NumberTheory/LargeResidueField.lean`
 <!-- /frag:links -->
 
 <a id="frag-33186b07"></a>
 ## 1 · `not_dvd_pow_sub_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1711ce681419 noted=1711ce681419 -->

@@ -49,8 +49,8 @@ content_hash: e05d212b4b6f
 - [`integral_mul_kernelTerm`](09-integral_mul_kernelTerm.md#frag-f35ba79c)
 
 **Used by:**
-- [`New.Space.exists_kernel_form`](../OrbitalUnfolding.lean/02-New.Space.exists_kernel_form.md#frag-2e74c1a0) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`exists_norm_partialKernel_spanStabilizer_le`](20-exists_norm_partialKernel_spanStabilizer_le.md#frag-45dc65f0)
+- [`New.Space.exists_kernel_form`](../OrbitalUnfolding.lean/02-New.Space.exists_kernel_form.md#frag-2e74c1a0) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 <!-- /frag:links -->
 
 <a id="frag-d779c757"></a>

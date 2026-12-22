@@ -39,26 +39,26 @@ content_hash: 7f191cd9aa34
 - [`algebraMap_ringOfIntegers_mem`](02-algebraMap_ringOfIntegers_mem.md#frag-e3147c0d)
 
 **Used by:**
-- [`placeOfEmb`](24-placeOfEmb.md#frag-0567ebc1)
-- [`IsTameExponent`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/03-IsTameExponent.md#frag-0c42e5f4) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 - [`mem_centrePrime`](04-mem_centrePrime.md#frag-249c5bcd)
-- [`exists_ringHom_centrePrime_le_ker`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/08-exists_ringHom_centrePrime_le_ker.md#frag-26acb425) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
-- [`IsTameExponent.pow_apply_charName`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/06-IsTameExponent.pow_apply_charName.md#frag-27a937e5) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
-- [`IsPlaceOver.exists_smul`](22-IsPlaceOver.exists_smul.md#frag-2a9f5cf3)
-- [`finite_ramified`](20-finite_ramified.md#frag-67179da3)
-- [`exists_isPlaceOver_of_val_ne_one`](19-exists_isPlaceOver_of_val_ne_one.md#frag-733c8dd0)
-- [`of_le_centrePrime`, `centrePrime_liesOver`](08-of_le_centrePrime-and-2-more.md#frag-90e2ce08)
-- [`gaussSum_add_sub_gaussSum_mem_centrePrime_of_nsmul_eq_zero`](../../../Cyclotomic/Stickelberger.lean/14-gaussSum_add_sub_gaussSum_mem_centrePrime_of_nsmul_eq_zero.md#frag-b79fedb1) · `src/Lib/Cyclotomic/Stickelberger.lean`
-- [`stickelberger`](../../../Cyclotomic/Stickelberger.lean/07-stickelberger.md#frag-b8a9fa44) · `src/Lib/Cyclotomic/Stickelberger.lean`
-- [`mk_centrePrime_eq_one_of_pow_eq_one`](../../../Cyclotomic/Stickelberger.lean/06-mk_centrePrime_eq_one_of_pow_eq_one.md#frag-cf933f9f) · `src/Lib/Cyclotomic/Stickelberger.lean`
 - [`instance : (centrePrime K A).IsPrime`](07-instance-centrePrime-K-A-.IsPrime.md#frag-f4ef70a8)
+- [`of_le_centrePrime`, `centrePrime_liesOver`](08-of_le_centrePrime-and-2-more.md#frag-90e2ce08)
+- [`exists_isPlaceOver_of_val_ne_one`](19-exists_isPlaceOver_of_val_ne_one.md#frag-733c8dd0)
+- [`finite_ramified`](20-finite_ramified.md#frag-67179da3)
+- [`IsPlaceOver.exists_smul`](22-IsPlaceOver.exists_smul.md#frag-2a9f5cf3)
+- [`placeOfEmb`](24-placeOfEmb.md#frag-0567ebc1)
+- [`mk_centrePrime_eq_one_of_pow_eq_one`](../../../Cyclotomic/Stickelberger.lean/06-mk_centrePrime_eq_one_of_pow_eq_one.md#frag-cf933f9f) · `src/Lib/Cyclotomic/Stickelberger.lean`
+- [`stickelberger`](../../../Cyclotomic/Stickelberger.lean/07-stickelberger.md#frag-b8a9fa44) · `src/Lib/Cyclotomic/Stickelberger.lean`
+- [`gaussSum_add_sub_gaussSum_mem_centrePrime_of_nsmul_eq_zero`](../../../Cyclotomic/Stickelberger.lean/14-gaussSum_add_sub_gaussSum_mem_centrePrime_of_nsmul_eq_zero.md#frag-b79fedb1) · `src/Lib/Cyclotomic/Stickelberger.lean`
+- [`IsTameExponent`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/03-IsTameExponent.md#frag-0c42e5f4) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`IsTameExponent.pow_apply_charName`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/06-IsTameExponent.pow_apply_charName.md#frag-27a937e5) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`exists_ringHom_centrePrime_le_ker`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/08-exists_ringHom_centrePrime_le_ker.md#frag-5fa1ca21) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 <!-- /frag:links -->
 
 <a id="frag-d30be1da"></a>
 ## 1 · `centrePrime` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=85818bfb9e4d noted=85818bfb9e4d -->

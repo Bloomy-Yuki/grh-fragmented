@@ -45,16 +45,16 @@ content_hash: 30af6c9be629
 - [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 
 **Used by:**
+- [`isSignedFrame_one_iff`](18-isSignedFrame_one_iff.md#frag-fa01f3d7)
 - [`support_countTerm_subset_range_orbit`](22-support_countTerm_subset_range_orbit.md#frag-62bbfd54)
 - [`finite_definiteForms_and_trace_eq_finsum_definiteClass`](24-finite_definiteForms_and_trace_eq_finsum_definiteClass.md#frag-6862dffd)
-- [`isSignedFrame_one_iff`](18-isSignedFrame_one_iff.md#frag-fa01f3d7)
 <!-- /frag:links -->
 
 <a id="frag-12a570e9"></a>
 ## 1 · `coset_eq_mk_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0d5b3aed6dfa noted=0d5b3aed6dfa -->

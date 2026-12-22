@@ -51,7 +51,7 @@ content_hash: e4bbf67c2a8d
 ## 1 · `isLeast_length_matrixKernel` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=443dcb3c2f99 noted=443dcb3c2f99 -->

@@ -44,16 +44,16 @@ content_hash: 05f00608db39
 - [`detFin`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`LValueData.centralRep_heckePolyOnForms`](10-LValueData.centralRep_heckePolyOnForms.md#frag-084331b8)
-- [`LValueData.centralRep_mem_range_groupAlgAction`](09-LValueData.centralRep_mem_range_groupAlgAction.md#frag-12c16cc3)
 - [`LValueData.coe_centralRep_apply`, `LValueData.inner_centralRep_centralRep`](03-LValueData.coe_centralRep_apply-and-1-more.md#frag-afec9155)
 - [`LValueData.inner_normalizedCentralOp`](04-LValueData.inner_normalizedCentralOp.md#frag-ced84b21)
-- [`Selmer.DenominatorLe.norm_card_mul_inner_starProjection_le`](14-Selmer.DenominatorLe.norm_card_mul_inner_starProjection_le.md#frag-1a72d772)
-- [`LValueData.isOrthogonalToFalseLifts_sum_normalizedCentralOp_inv`](13-LValueData.isOrthogonalToFalseLifts_sum_normalizedCentralOp_.md#frag-3347d88a)
+- [`LValueData.centralRep_mem_range_groupAlgAction`](09-LValueData.centralRep_mem_range_groupAlgAction.md#frag-12c16cc3)
+- [`LValueData.centralRep_heckePolyOnForms`](10-LValueData.centralRep_heckePolyOnForms.md#frag-084331b8)
 - [`LValueData.normalizedCentralOp_kernelForm`](05-LValueData.normalizedCentralOp_kernelForm.md#frag-4b43f4f1)
-- [`LValueData.normalizedCentralOp_inv_mem_integralForms`](11-LValueData.normalizedCentralOp_inv_mem_integralForms.md#frag-64b7c5ec)
-- [`LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent`](12-LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent.md#frag-70bbd54a)
 - [`LValueData.normalizedCentralOp_trivialLift`](06-LValueData.normalizedCentralOp_trivialLift.md#frag-e9f47aad)
+- [`LValueData.normalizedCentralOp_inv_mem_integralForms`](11-LValueData.normalizedCentralOp_inv_mem_integralForms.md#frag-b18ee361)
+- [`LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent`](12-LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent.md#frag-7619b30f)
+- [`LValueData.isOrthogonalToFalseLifts_sum_normalizedCentralOp_inv`](13-LValueData.isOrthogonalToFalseLifts_sum_normalizedCentralOp_.md#frag-3347d88a)
+- [`Selmer.DenominatorLe.norm_card_mul_inner_starProjection_le`](14-Selmer.DenominatorLe.norm_card_mul_inner_starProjection_le.md#frag-1a72d772)
 <!-- /frag:links -->
 
 <a id="frag-8edf714b"></a>

@@ -48,10 +48,10 @@ content_hash: 3c28efac621c
 - [`preimageLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-c1c9903e) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`sum_tsum_discWeightIfRowVanishes_le`](24-sum_tsum_discWeightIfRowVanishes_le.md#frag-09d0acae)
-- [`sum_discriminant_inv_le`](30-sum_discriminant_inv_le.md#frag-13f464f5)
 - [`tsum_discriminant_inv_le_of_out_eq`](10-tsum_discriminant_inv_le_of_out_eq.md#frag-1540e8f9)
 - [`exists_sum_discWeightIfRowVanishes_le`](22-exists_sum_discWeightIfRowVanishes_le.md#frag-9cd809fe)
+- [`sum_tsum_discWeightIfRowVanishes_le`](24-sum_tsum_discWeightIfRowVanishes_le.md#frag-09d0acae)
+- [`sum_discriminant_inv_le`](30-sum_discriminant_inv_le.md#frag-13f464f5)
 - [`map_le_and_rowVanishesModPiN_of_out_eq`](09-map_le_and_rowVanishesModPiN_of_out_eq.md#frag-2faff2de)
 - [`exists_saturatedLattice_encard_rowVanishesModPiN_le`](17-exists_saturatedLattice_encard_rowVanishesModPiN_le.md#frag-a741dcc8)
 <!-- /frag:links -->

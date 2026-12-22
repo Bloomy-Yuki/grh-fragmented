@@ -52,7 +52,7 @@ content_hash: b47132c0c49e
 ## 1 · `snd_trivialisedCocycles_eq_zero_of_isComplexConj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=061270149b46 noted=061270149b46 -->

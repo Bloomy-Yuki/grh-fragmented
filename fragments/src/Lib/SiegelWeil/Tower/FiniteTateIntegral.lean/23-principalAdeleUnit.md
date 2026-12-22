@@ -41,15 +41,15 @@ content_hash: df52aa686de3
 **Used by:**
 - [`exists_equiv_principalAdeleUnits`](24-exists_equiv_principalAdeleUnits.md#frag-22fa617b)
 - [`integral_ideleClass_tsum`](26-integral_ideleClass_tsum.md#frag-5d452984)
-- [`integral_zetaIntegrand_of_one_lt`](../LargeSideConstantTerm.lean/26-integral_zetaIntegrand_of_one_lt.md#frag-6d0c7f81) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`zetaIntegrand_eq_tsum`](../LargeSideConstantTerm.lean/13-zetaIntegrand_eq_tsum.md#frag-8b2fe7a4) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`integral_zetaIntegrand_of_one_lt`](../LargeSideConstantTerm.lean/26-integral_zetaIntegrand_of_one_lt.md#frag-6d0c7f81) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-fd2a2a2a"></a>
 ## 1 · `principalAdeleUnit` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0636756dcd61 noted=0636756dcd61 -->

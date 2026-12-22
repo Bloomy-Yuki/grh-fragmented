@@ -48,7 +48,7 @@ content_hash: c8bced30409b
 ## 1 · `even_gradeOf` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=14dfe9885449 noted=14dfe9885449 -->

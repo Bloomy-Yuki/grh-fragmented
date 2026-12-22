@@ -43,17 +43,17 @@ content_hash: 487889e487f1
 - [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
-- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d)
+- [`exists_familyPlace_eq`, `isPlaceOver_familyPlace`, `exists_isFrob_familyPlace`](23-exists_familyPlace_eq-and-2-more.md#frag-82e74e19)
+- [`cyclotomicPlusMod_eq_one_of_mem_decompGroup`](26-cyclotomicPlusMod_eq_one_of_mem_decompGroup.md#frag-c17accf1)
 - [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9)
-- [`isPlaceOver_familyPlace`, `exists_familyPlace_eq`, `exists_isFrob_familyPlace`](23-exists_familyPlace_eq-and-2-more.md#frag-4a360c97)
-- [`cyclotomicPlusMod_eq_one_of_mem_decompGroup`](26-cyclotomicPlusMod_eq_one_of_mem_decompGroup.md#frag-ba418c2e)
+- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d)
 <!-- /frag:links -->
 
 <a id="frag-0d2ab79a"></a>
 ## 1 · `familyPlace` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8497e143ba30 noted=8497e143ba30 -->

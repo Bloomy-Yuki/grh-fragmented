@@ -40,15 +40,15 @@ content_hash: 27d1e0af0adc
 - [`exists_isUnit_coord_of_mul_eq_zero`](10-exists_isUnit_coord_of_mul_eq_zero.md#frag-08e6ebb5)
 
 **Used by:**
-- [`span_range_cons_mul_eq_top`](16-span_range_cons_mul_eq_top.md#frag-760d467e)
 - [`isUnit_and_exists_eq_affinePoint_of_mul_eq_zero`](13-isUnit_and_exists_eq_affinePoint_of_mul_eq_zero.md#frag-d6d71999)
+- [`span_range_cons_mul_eq_top`](16-span_range_cons_mul_eq_top.md#frag-760d467e)
 <!-- /frag:links -->
 
 <a id="frag-062b1c2d"></a>
 ## 1 · `isUnit_mul_sum_of_mul_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=09cceb387fdc noted=09cceb387fdc -->

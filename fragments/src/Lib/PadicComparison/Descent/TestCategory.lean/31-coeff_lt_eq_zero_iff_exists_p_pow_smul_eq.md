@@ -47,7 +47,7 @@ content_hash: 5c6d291ea963
 ## 1 · `coeff_lt_eq_zero_iff_exists_p_pow_smul_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3346e73c1e68 noted=3346e73c1e68 -->

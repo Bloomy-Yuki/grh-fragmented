@@ -44,16 +44,16 @@ content_hash: 7ddf9a57a5fa
 - [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
+- [`agreesWithStringMap_mul_iff`](../BesselIntegral.lean/16-agreesWithStringMap_mul_iff.md#frag-e8b0f97b) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 - [`unipotent_le_besselGroup`](19-unipotent_le_besselGroup.md#frag-4bb91a09)
 - [`mem_besselGroup_iff`](29-mem_besselGroup_iff.md#frag-5c2e32a0)
-- [`agreesWithStringMap_mul_iff`](../BesselIntegral.lean/16-agreesWithStringMap_mul_iff.md#frag-e8b0f97b) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 <!-- /frag:links -->
 
 <a id="frag-9ef11650"></a>
 ## 1 · `mem_besselGroup_iff_sub_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a913b6d2d9bc noted=a913b6d2d9bc -->

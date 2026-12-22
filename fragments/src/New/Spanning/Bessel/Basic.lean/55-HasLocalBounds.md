@@ -56,7 +56,7 @@ content_hash: f8b52d24612c
 ## 1 · `HasLocalBounds` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ad2d6ef882ba noted=ad2d6ef882ba -->

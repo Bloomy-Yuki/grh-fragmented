@@ -45,15 +45,16 @@ content_hash: 0fb03b20b93d
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/General/Algebra/LevelModulus.lean`](../../../General/Algebra/LevelModulus.lean/README.md)
+- [`src/Lib/SiegelWeil/RallisInner/Doubling.lean`](../Doubling.lean/README.md)
+- [`src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`](../../UnramifiedSeries/RallisSeries.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-751d07c2"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8c4cf15c9ac5 noted=8c4cf15c9ac5 -->
@@ -66,10 +67,7 @@ import Lib.SiegelWeil.UnramifiedSeries.RallisSeries
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-e0e6f839"></a>

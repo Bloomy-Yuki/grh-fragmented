@@ -54,8 +54,8 @@ content_hash: 30330c566c56
 - [`mem_sphericalAt_iff`](../../../Weil/Unramified/SplitHecke.lean/07-mem_sphericalAt_iff-and-1-more.md#frag-c2fb98c6) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 
 **Used by:**
-- [`isRoot_hecke_chain`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/12-isRoot_hecke_chain.md#frag-6cd131bf) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 - [`IsIwahoriEigen.exists_hasHeckePolyAt`](../IwahoriCompatibility.lean/05-IsIwahoriEigen.exists_hasHeckePolyAt.md#frag-c1fb0bae) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`isRoot_hecke_chain`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/12-isRoot_hecke_chain.md#frag-6cd131bf) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 - [`heckeAction_mul_norm_mul_eq_zero`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/33-heckeAction_mul_norm_mul_eq_zero.md#frag-da9d9237) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 

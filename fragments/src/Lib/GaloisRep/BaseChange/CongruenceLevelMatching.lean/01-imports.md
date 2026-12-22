@@ -35,16 +35,16 @@ content_hash: 4161d1d2f5b0
 <!-- frag:links -->
 **Source:** [`src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean` L2–50](../../../../../../src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean#L2-L50) · **File overview:** [CongruenceLevelMatching.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/README.md)
+- [`src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`](../CommutingHeckeFamilies.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-23da4c8e"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4f34970c3a48 noted=4f34970c3a48 -->
@@ -56,10 +56,7 @@ import Lib.GaloisRep.BaseChange.CommutingHeckeFamilies
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-c51083da"></a>

@@ -38,41 +38,41 @@ content_hash: 47c91b8f3352
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`measurable_gaussianTheta`, `measurable_thetaSeries`](03-measurable_gaussianTheta-and-1-more.md#frag-433beea3)
+- [`norm_gaussianMonomial_le`](06-norm_gaussianMonomial_le.md#frag-7be5dffa)
 - [`summable_and_norm_gaussianTheta_le`](07-summable_and_norm_gaussianTheta_le.md#frag-025c6b14)
 - [`gaussianMellin_eq`](11-gaussianMellin_eq.md#frag-339775e4)
-- [`poisson_summation_gaussianMonomial`](16-poisson_summation_gaussianMonomial.md#frag-42d88041)
-- [`measurable_gaussianTheta`, `measurable_thetaSeries`](03-measurable_gaussianTheta-and-1-more.md#frag-433beea3)
-- [`exists_mul_abs_gaussianMonomial_mul_le`](../QuadraticTwist.lean/16-exists_mul_abs_gaussianMonomial_mul_le.md#frag-58ded7e6) · `src/Lib/Analytic/QuadraticTwist.lean`
-- [`gaussianTheta_poisson_summation`](21-gaussianTheta_poisson_summation.md#frag-6543375c)
-- [`hasSum_invDFT_mul_gaussianMonomial`](20-hasSum_invDFT_mul_gaussianMonomial.md#frag-761a3107)
-- [`hasSum_mul_gaussianMonomial_of_classes`](19-hasSum_mul_gaussianMonomial_of_classes.md#frag-777e76d6)
-- [`exists_summable_mul_norm_sum_jacobiSym_le`](../QuadraticTwist.lean/19-exists_summable_mul_norm_sum_jacobiSym_le.md#frag-79ac88f1) · `src/Lib/Analytic/QuadraticTwist.lean`
-- [`norm_gaussianMonomial_le`](06-norm_gaussianMonomial_le.md#frag-7be5dffa)
-- [`sum_sq_thetaSeries_jacobiSym_le`](../QuadraticTwist.lean/20-sum_sq_thetaSeries_jacobiSym_le.md#frag-854d4730) · `src/Lib/Analytic/QuadraticTwist.lean`
 - [`mellin_gaussianTheta`](12-mellin_gaussianTheta.md#frag-90ea9d10)
 - [`two_mul_gaussianTheta`](15-two_mul_gaussianTheta.md#frag-b5a7ac18)
+- [`poisson_summation_gaussianMonomial`](16-poisson_summation_gaussianMonomial.md#frag-7ff6699c)
+- [`hasSum_mul_gaussianMonomial_of_classes`](19-hasSum_mul_gaussianMonomial_of_classes.md#frag-777e76d6)
+- [`hasSum_invDFT_mul_gaussianMonomial`](20-hasSum_invDFT_mul_gaussianMonomial.md#frag-761a3107)
+- [`gaussianTheta_poisson_summation`](21-gaussianTheta_poisson_summation.md#frag-6543375c)
 - [`exists_abs_gaussianMonomial_le_rpow`](../QuadraticTwist.lean/15-exists_abs_gaussianMonomial_le_rpow.md#frag-b9d891a8) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`exists_mul_abs_gaussianMonomial_mul_le`](../QuadraticTwist.lean/16-exists_mul_abs_gaussianMonomial_mul_le.md#frag-58ded7e6) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`exists_summable_mul_norm_sum_jacobiSym_le`](../QuadraticTwist.lean/19-exists_summable_mul_norm_sum_jacobiSym_le.md#frag-79ac88f1) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`sum_sq_thetaSeries_jacobiSym_le`](../QuadraticTwist.lean/20-sum_sq_thetaSeries_jacobiSym_le.md#frag-854d4730) · `src/Lib/Analytic/QuadraticTwist.lean`
 - [`norm_thetaSeries`, `norm_thetaSeries_le`](08-norm_thetaSeries-and-1-more.md#frag-07a54d88)
-- [`three_lines_bound_of_LFunction_eq_zero`](../QuadraticTwist.lean/08-three_lines_bound_of_LFunction_eq_zero.md#frag-0dd6b165) · `src/Lib/Analytic/QuadraticTwist.lean`
-- [`norm_thetaSeries_inv`](22-norm_thetaSeries_inv.md#frag-200084f1)
-- [`norm_gaussianTheta_char_le`](23-norm_gaussianTheta_char_le.md#frag-22cfcea2)
-- [`exists_card_zero_quadTwist_le`](../QuadraticTwist.lean/26-exists_card_zero_quadTwist_le.md#frag-7f63cb2c) · `src/Lib/Analytic/QuadraticTwist.lean`
 - [`cpow_smul_thetaSeries`, `mellin_thetaSeries_sub_half`](10-cpow_smul_thetaSeries-and-2-more.md#frag-ac08d54f)
-- [`integral_norm_thetaSeries_div`](27-integral_norm_thetaSeries_div.md#frag-00afe1f3)
-- [`thetaTailIntegral_eq_add`, `integral_norm_thetaSeries_div_nonneg`](../QuadraticTwist.lean/03-thetaTailIntegral_eq_add-and-1-more.md#frag-32611ab6) · `src/Lib/Analytic/QuadraticTwist.lean`
-- [`thetaTailIntegral`, `mollifier`](../QuadraticTwist.lean/02-thetaTailIntegral-and-1-more.md#frag-4b86a269) · `src/Lib/Analytic/QuadraticTwist.lean`
-- [`sum_integral_norm_thetaSeries_div_le`](../QuadraticTwist.lean/21-sum_integral_norm_thetaSeries_div_le.md#frag-4e96db82) · `src/Lib/Analytic/QuadraticTwist.lean`
-- [`norm_gaussianMellin_mul_LFunction_le`](../QuadraticTwist.lean/07-norm_gaussianMellin_mul_LFunction_le.md#frag-5a0b2379) · `src/Lib/Analytic/QuadraticTwist.lean`
-- [`norm_mul_mollifier_sub_le`](../QuadraticTwist.lean/06-norm_mul_mollifier_sub_le.md#frag-6330c17d) · `src/Lib/Analytic/QuadraticTwist.lean`
-- [`integrableOn_norm_thetaSeries_div`](09-integrableOn_norm_thetaSeries_div.md#frag-9121d9ab)
+- [`norm_thetaSeries_inv`](22-norm_thetaSeries_inv.md#frag-200084f1)
+- [`norm_gaussianTheta_char_le`](23-norm_gaussianTheta_char_le.md#frag-856739f2)
+- [`three_lines_bound_of_LFunction_eq_zero`](../QuadraticTwist.lean/08-three_lines_bound_of_LFunction_eq_zero.md#frag-0dd6b165) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`exists_card_zero_quadTwist_le`](../QuadraticTwist.lean/26-exists_card_zero_quadTwist_le.md#frag-7f63cb2c) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`integrableOn_norm_thetaSeries_div`](09-integrableOn_norm_thetaSeries_div.md#frag-c8a0b179)
 - [`mellin_thetaSeries`](13-mellin_thetaSeries-and-1-more.md#frag-9e1fa2d1)
-- [`norm_cpow_smul_thetaSeries_le`, `norm_integral_cpow_smul_thetaSeries_le`](../QuadraticTwist.lean/05-norm_integral_cpow_smul_thetaSeries_le-and-2-more.md#frag-bfbe2164) · `src/Lib/Analytic/QuadraticTwist.lean`
-- [`eventually_rpow_lt_thetaTailIntegral`](../QuadraticTwist.lean/09-eventually_rpow_lt_thetaTailIntegral.md#frag-7b579dde) · `src/Lib/Analytic/QuadraticTwist.lean`
-- [`gaussianMellin_differentiableOn_and_bdd`](17-gaussianMellin_differentiableOn_and_bdd.md#frag-9a48d5bd)
-- [`mellin_gaussianTheta_char`](24-mellin_gaussianTheta_char.md#frag-9aa814d6)
+- [`integral_norm_thetaSeries_div`](27-integral_norm_thetaSeries_div.md#frag-57bfd929)
+- [`thetaTailIntegral`, `mollifier`](../QuadraticTwist.lean/02-thetaTailIntegral-and-1-more.md#frag-4b86a269) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`thetaTailIntegral_eq_add`, `integral_norm_thetaSeries_div_nonneg`](../QuadraticTwist.lean/03-thetaTailIntegral_eq_add-and-1-more.md#frag-32611ab6) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`norm_integral_cpow_smul_thetaSeries_le`, `norm_cpow_smul_thetaSeries_le`](../QuadraticTwist.lean/05-norm_integral_cpow_smul_thetaSeries_le-and-2-more.md#frag-ffc4217c) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`norm_mul_mollifier_sub_le`](../QuadraticTwist.lean/06-norm_mul_mollifier_sub_le.md#frag-6330c17d) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`norm_gaussianMellin_mul_LFunction_le`](../QuadraticTwist.lean/07-norm_gaussianMellin_mul_LFunction_le.md#frag-5a0b2379) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`sum_integral_norm_thetaSeries_div_le`](../QuadraticTwist.lean/21-sum_integral_norm_thetaSeries_div_le.md#frag-dbb7bb47) · `src/Lib/Analytic/QuadraticTwist.lean`
 - [`mellin_thetaSeries_moebius`](14-mellin_thetaSeries_moebius.md#frag-a47059fd)
+- [`gaussianMellin_differentiableOn_and_bdd`](17-gaussianMellin_differentiableOn_and_bdd.md#frag-9a48d5bd)
 - [`exists_pos_le_norm_gaussianMellin`](18-exists_pos_le_norm_gaussianMellin.md#frag-ab619e10)
+- [`mellin_gaussianTheta_char`](24-mellin_gaussianTheta_char.md#frag-ab0fa231)
 - [`hasMellin_thetaSeries_char`](25-hasMellin_thetaSeries_char.md#frag-f2e5a43d)
+- [`eventually_rpow_lt_thetaTailIntegral`](../QuadraticTwist.lean/09-eventually_rpow_lt_thetaTailIntegral.md#frag-7b579dde) · `src/Lib/Analytic/QuadraticTwist.lean`
 <!-- /frag:links -->
 
 <a id="frag-bd853694"></a>

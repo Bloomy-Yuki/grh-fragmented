@@ -44,20 +44,20 @@ content_hash: 56e64010a970
 - [`datumY`](../../Objects/RowChain.lean/06-datumY.md#frag-c38f9e9e) · `src/New/UpperBound/Objects/RowChain.lean`
 
 **Used by:**
-- [`unfoldStage_update`](21-unfoldStage_update-and-3-more.md#frag-29a46dbe)
+- [`twistedPairWeil_movedDatum`](16-twistedPairWeil_movedDatum.md#frag-e4b345f8)
 - [`constTermAtStringMap_movedDatum`](17-constTermAtStringMap_movedDatum.md#frag-5a04f39f)
 - [`unfoldStageOn`, `unfoldStage`](18-unfoldStageOn-and-1-more.md#frag-5df21ae6)
 - [`unfoldStageOn_update`](20-unfoldStageOn_update.md#frag-809ef2f4)
-- [`hasLatticeBounds_of_unfoldStage_ne_zero`](39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-97021564)
+- [`unfoldStage_update`](21-unfoldStage_update-and-3-more.md#frag-29a46dbe)
 - [`integral_unfoldStageOn`](22-integral_unfoldStageOn.md#frag-afe49671)
-- [`twistedPairWeil_movedDatum`](16-twistedPairWeil_movedDatum.md#frag-e4b345f8)
+- [`hasLatticeBounds_of_unfoldStage_ne_zero`](39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-97021564)
 <!-- /frag:links -->
 
 <a id="frag-e2910b24"></a>
 ## 1 · `movedDatum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bbe9ba4722fd noted=bbe9ba4722fd -->

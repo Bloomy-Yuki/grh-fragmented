@@ -52,7 +52,7 @@ content_hash: 3e1afa5337a6
 ## 1 · `locIdele_mem_idelesUnitOff_of_mem_or_v_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8ea95e9f1810 noted=8ea95e9f1810 -->

@@ -40,23 +40,23 @@ content_hash: 10eec1e52c93
 - [`isUnit_natCast_finAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-a1e2ef81) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`finite_range_levelTranslate`](57-finite_range_levelTranslate.md#frag-0cca4de4)
-- [`mem_factorialBox_iff_exists`](29-mem_factorialBox_iff_exists.md#frag-0ddbbae3)
-- [`mem_of_eventually_coset`](35-mem_of_eventually_coset.md#frag-15f9a5b8)
-- [`descentsVanish_of_hyperplaneSumsAnnihilate`](81-descentsVanish_of_hyperplaneSumsAnnihilate.md#frag-1e49737f)
-- [`cosetIndicator_factorialIdele`](31-cosetIndicator_factorialIdele.md#frag-2ab211c0)
-- [`isOpen_factorialBox`](30-isOpen_factorialBox.md#frag-5f83a8c2)
 - [`factorialBox`](27-factorialBox.md#frag-8df631f1)
-- [`isLocallyConstant_cosetIndicator_factorialIdele`](32-isLocallyConstant_cosetIndicator_factorialIdele.md#frag-b0336f0d)
-- [`eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio`](72-eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio.md#frag-bf911697)
 - [`mem_factorialBox`](28-mem_factorialBox.md#frag-cbd5e87c)
+- [`mem_factorialBox_iff_exists`](29-mem_factorialBox_iff_exists.md#frag-0ddbbae3)
+- [`isOpen_factorialBox`](30-isOpen_factorialBox.md#frag-5f83a8c2)
+- [`cosetIndicator_factorialIdele`](31-cosetIndicator_factorialIdele.md#frag-2ab211c0)
+- [`isLocallyConstant_cosetIndicator_factorialIdele`](32-isLocallyConstant_cosetIndicator_factorialIdele.md#frag-b0336f0d)
+- [`mem_of_eventually_coset`](35-mem_of_eventually_coset.md#frag-4ccd7984)
+- [`finite_range_levelTranslate`](57-finite_range_levelTranslate.md#frag-0cca4de4)
+- [`eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio`](72-eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio.md#frag-bf911697)
+- [`descentsVanish_of_hyperplaneSumsAnnihilate`](81-descentsVanish_of_hyperplaneSumsAnnihilate.md#frag-1e49737f)
 <!-- /frag:links -->
 
 <a id="frag-3ab6d388"></a>
 ## 1 · `factorialIdele` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d60c98ca5886 noted=d60c98ca5886 -->

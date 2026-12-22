@@ -54,9 +54,9 @@ content_hash: f1200a8d259a
 - [`columnFourier_tupleAction`](11-columnFourier_tupleAction.md#frag-83af1242)
 
 **Used by:**
-- [`exists_isPathDatum`](20-exists_isPathDatum.md#frag-1c194b70)
-- [`exists_turned_eq`](17-exists_turned_eq.md#frag-40b60d23)
 - [`turned_tupleAction`](16-turned_tupleAction.md#frag-48d9e66b)
+- [`exists_turned_eq`](17-exists_turned_eq.md#frag-40b60d23)
+- [`exists_isPathDatum`](20-exists_isPathDatum.md#frag-1c194b70)
 <!-- /frag:links -->
 
 <a id="frag-b19774b0"></a>

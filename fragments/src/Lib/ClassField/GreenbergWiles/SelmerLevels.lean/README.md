@@ -37,7 +37,7 @@
 | 25 | [`ordRat_inv_smul`](25-ordRat_inv_smul.md) | lemma | 605–612 | — | — | ⬜ | *not described yet* |
 | 26 | [`IsLargeLevel.dirichlet_fixedSUnits`](26-IsLargeLevel.dirichlet_fixedSUnits.md) | lemma | 615–694 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ExistenceTheorem.lean](../../Global/ExistenceTheorem.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Global/ExistenceTheorem.lean`](../../Global/ExistenceTheorem.lean/README.md)
 
-**Used by files:** [SplitPrimeReciprocity.lean](../SplitPrimeReciprocity.lean/README.md) · [DerivativeCocycles.lean](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/README.md) · [SelmerData.lean](../../../../New/Congruences/Selmer/SelmerData.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`](../SplitPrimeReciprocity.lean/README.md) · [`src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/README.md) · [`src/New/Congruences/Selmer/SelmerData.lean`](../../../../New/Congruences/Selmer/SelmerData.lean/README.md)
 <!-- /frag:index -->

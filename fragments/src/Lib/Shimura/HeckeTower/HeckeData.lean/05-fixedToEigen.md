@@ -39,26 +39,26 @@ content_hash: e74ddc0508af
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
-- [`heckeCosetFn_conjAtSplit_mul`](../../TraceFormula/MarkedDefiniteSums.lean/34-heckeCosetFn_conjAtSplit_mul.md#frag-098d5d34) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
-- [`exists_iwahori_hecke_element`](../../TraceFormula/TestFunction.lean/09-exists_iwahori_hecke_element.md#frag-345f9407) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
-- [`finsum_tripleBlock_eq_zero`](../../TraceFormula/MarkedDefiniteSums.lean/41-finsum_tripleBlock_eq_zero.md#frag-632a22b4) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 - [`heckeAlgebra`](24-heckeAlgebra.md#frag-6b2736b9)
-- [`finsum_markedTerm_eq_finsum_definiteTerm`](../../TraceFormula/MarkedDefiniteSums.lean/50-finsum_markedTerm_eq_finsum_definiteTerm.md#frag-74747585) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
-- [`New.Variety.occursInWeight_of_isTestEigenform`](../../Transfer/WeightOccurs.lean/09-New.Variety.occursInWeight_of_isTestEigenform.md#frag-8df3c4d6) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`heckeAlgebra.val_mem_fixedToEigen`](25-levelGU_le_GU-and-2-more.md#frag-f68604a1)
+- [`mem_heckeAlgebra_of_mem_fixedToEigen`](../Model.lean/13-mem_heckeAlgebra_of_mem_fixedToEigen.md#frag-b58cd037) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`heckeCosetFn_conjAtSplit_mul`](../../TraceFormula/MarkedDefiniteSums.lean/34-heckeCosetFn_conjAtSplit_mul.md#frag-098d5d34) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`finsum_tripleBlock_eq_zero`](../../TraceFormula/MarkedDefiniteSums.lean/41-finsum_tripleBlock_eq_zero.md#frag-632a22b4) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 - [`finsum_countTerm_eq_zero_of_reducible`](../../TraceFormula/MarkedDefiniteSums.lean/42-finsum_countTerm_eq_zero_of_reducible.md#frag-8e5776ac) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`finsum_markedTerm_eq_finsum_definiteTerm`](../../TraceFormula/MarkedDefiniteSums.lean/50-finsum_markedTerm_eq_finsum_definiteTerm.md#frag-74747585) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 - [`finsum_countTerm_marked_eq_definite`](../../TraceFormula/MarkedDefiniteSums.lean/51-finsum_countTerm_marked_eq_definite.md#frag-9108c35d) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 - [`exists_local_hecke_element`](../../TraceFormula/TestFunction.lean/03-exists_local_hecke_element.md#frag-9762b3d0) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
-- [`mem_heckeAlgebra_of_mem_fixedToEigen`](../Model.lean/13-mem_heckeAlgebra_of_mem_fixedToEigen.md#frag-b58cd037) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`New.Variety.trace_definiteForms_rep_eq_zero_of_isNullHecke`](../../Transfer/WeightOccurs.lean/07-New.Variety.trace_definiteForms_rep_eq_zero_of_isNullHecke.md#frag-cf53a7eb) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`exists_iwahori_hecke_element`](../../TraceFormula/TestFunction.lean/09-exists_iwahori_hecke_element.md#frag-345f9407) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 - [`exists_test_function`](../../TraceFormula/TestFunction.lean/11-exists_test_function.md#frag-d3d09422) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
-- [`heckeAlgebra.val_mem_fixedToEigen`](25-levelGU_le_GU-and-2-more.md#frag-f68604a1)
+- [`New.Variety.trace_definiteForms_rep_eq_zero_of_isNullHecke`](../../Transfer/WeightOccurs.lean/07-New.Variety.trace_definiteForms_rep_eq_zero_of_isNullHecke.md#frag-cf53a7eb) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`New.Variety.occursInWeight_of_isTestEigenform`](../../Transfer/WeightOccurs.lean/09-New.Variety.occursInWeight_of_isTestEigenform.md#frag-8df3c4d6) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 <!-- /frag:links -->
 
 <a id="frag-b15aa0d2"></a>
 ## 1 · `fixedToEigen` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b0bc187e1c4c noted=b0bc187e1c4c -->

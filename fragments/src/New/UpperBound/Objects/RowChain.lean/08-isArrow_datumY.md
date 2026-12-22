@@ -45,7 +45,7 @@ content_hash: ae0dc1b06bad
 - [`paramsCorrespond_paramY`](07-paramsCorrespond_paramY.md#frag-23c6a594)
 
 **Used by:**
-- [`isArrow_swap_thetaKernelY_datumY`, `isArrow_thetaKernelY_datumY`](09-isArrow_thetaKernelY_datumY-and-1-more.md#frag-5626c7cc)
+- [`isArrow_thetaKernelY_datumY`, `isArrow_swap_thetaKernelY_datumY`](09-isArrow_thetaKernelY_datumY-and-1-more.md#frag-b4b6849e)
 - [`integral_mul_liftY`](../../Seesaw/SeesawIdentity.lean/07-integral_mul_liftY.md#frag-74ae7b31) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: ae0dc1b06bad
 ## 1 · `isArrow_datumY` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f59ff935f654 noted=f59ff935f654 -->

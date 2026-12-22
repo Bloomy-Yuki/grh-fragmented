@@ -39,7 +39,7 @@
 | 27 | [`Space.exists_norm_le_of_differences`](27-Space.exists_norm_le_of_differences.md) | lemma | 525–574 | — | — | ⬜ | *not described yet* |
 | 28 | [`Space.exists_norm_sub_subspaceMean_le`](28-Space.exists_norm_sub_subspaceMean_le.md) | theorem | 577–640 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FirstMinimumShortBases.lean](../../../Adelic/Reduction/FirstMinimumShortBases.lean/README.md) · [Defs.lean](../Defs.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/README.md) · [`src/Lib/Weil/DualPair/Defs.lean`](../Defs.lean/README.md)
 
-**Used by files:** [KernelDecay.lean](../KernelDecay.lean/README.md)
+**Used by files:** [`src/Lib/Weil/DualPair/KernelDecay.lean`](../KernelDecay.lean/README.md)
 <!-- /frag:index -->

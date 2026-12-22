@@ -50,7 +50,7 @@ content_hash: 1b8d7c3406ab
 ## 1 · `map_sqrtNegDInE_eq_cmSign_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=27ddefd17ccc noted=27ddefd17ccc -->

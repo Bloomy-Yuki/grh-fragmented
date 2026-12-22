@@ -45,7 +45,7 @@ content_hash: 6542bf7ed149
 ## 1 · `three_mul_sum_range_two_mul_sub_sq` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=649e054be2aa noted=649e054be2aa -->

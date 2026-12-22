@@ -49,7 +49,7 @@ content_hash: 16a10592e816
 ## 1 · `map_tensorDualExcept` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=501deaf5aba1 noted=501deaf5aba1 -->

@@ -39,12 +39,12 @@ content_hash: 999f5870ce24
 - [`ellVal`](../../../GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
-- [`ellVal_eulerFactor_le`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/08-ellVal_eulerFactor_le.md#frag-3666f02a) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`exists_isCommonRibetElement_ellVal_le`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/16-exists_isCommonRibetElement_ellVal_le.md#frag-78e1791e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`exists_operator_det_clearingBound`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/38-exists_operator_det_clearingBound.md#frag-79ef2ae2) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`ellVal_one_element_singleton_le`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/23-ellVal_one_element_singleton_le.md#frag-a18ddca3) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`ellVal_det_sub_one_le_card_mul`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/03-ellVal_det_sub_one_le_card_mul.md#frag-f05d063f) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`ellVal_one_sub_mul_one_sub_inv_le`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/07-ellVal_one_sub_mul_one_sub_inv_le.md#frag-fd3bf0a1) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`ellVal_eulerFactor_le`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/08-ellVal_eulerFactor_le.md#frag-3666f02a) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`ellVal_one_element_singleton_le`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/23-ellVal_one_element_singleton_le.md#frag-a18ddca3) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 <!-- /frag:links -->
 
 <a id="frag-3c420f4d"></a>

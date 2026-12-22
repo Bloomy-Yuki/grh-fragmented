@@ -51,7 +51,7 @@ content_hash: 205484f2c33a
 ## 1 · `mem_dilationGroup_of_eq_radicalElem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=70861499f2b9 noted=70861499f2b9 -->

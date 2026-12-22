@@ -56,7 +56,7 @@ content_hash: 3c2a318816aa
 ## 1 · `countTerm_orbit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=afb09ee75801 noted=afb09ee75801 -->

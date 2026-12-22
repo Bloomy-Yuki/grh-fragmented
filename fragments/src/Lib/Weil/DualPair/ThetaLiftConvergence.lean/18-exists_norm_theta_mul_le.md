@@ -45,9 +45,9 @@ content_hash: e66f929218bd
 - [`height_pos`](../../../Adelic/AutomorphicForms/Basic.lean/22-one_le_height-and-1-more.md#frag-9393128f) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
 **Used by:**
+- [`isModerate_lift`](23-isModerate_lift.md#frag-848f1b91)
 - [`integrable_prod_weightFn`](25-integrable_prod_weightFn.md#frag-06b2f4f6)
 - [`lift_piTensor_integratedRep`](../../Lift.lean/20-lift_piTensor_integratedRep.md#frag-493f6067) · `src/Lib/Weil/Lift.lean`
-- [`isModerate_lift`](23-isModerate_lift.md#frag-848f1b91)
 <!-- /frag:links -->
 
 <a id="frag-8731c3e2"></a>

@@ -57,7 +57,7 @@ content_hash: f54f8680837d
 ## 1 · `isSchwartzVector_realPairWeil` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ae1e07ce23b6 noted=ae1e07ce23b6 -->

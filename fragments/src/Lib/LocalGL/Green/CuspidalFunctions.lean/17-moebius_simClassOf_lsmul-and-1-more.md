@@ -41,8 +41,8 @@ content_hash: 701f7dca0ce6
 - [`moebius_and_greenCuspidal_lsmul`](16-moebius_and_greenCuspidal_lsmul.md#frag-4f292869)
 
 **Used by:**
-- [`labelChar_degree_bounds`](../TauFunctions.lean/34-labelChar_degree_bounds.md#frag-8afa4495) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`mulMoebius_greenCuspidal_lsmul`](18-mulMoebius_greenCuspidal_lsmul.md#frag-b4ade40b)
+- [`labelChar_degree_bounds`](../TauFunctions.lean/34-labelChar_degree_bounds.md#frag-8afa4495) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 <!-- /frag:links -->
 
 <a id="frag-11543deb"></a>

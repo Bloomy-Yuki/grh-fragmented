@@ -43,9 +43,9 @@ content_hash: 67ccad9ac87c
 - [`weylOn`](08-weylOn.md#frag-80ae30c5)
 
 **Used by:**
-- [`PlaceData.invDepthWeight_weylElem_of_isNear_succ`](../../../../New/Spanning/Frames/Gains.lean/17-PlaceData.invDepthWeight_weylElem_of_isNear_succ.md#frag-41e9c79c) · `src/New/Spanning/Frames/Gains.lean`
 - [`Gauge.integral_weight_mul_floorForm_succ`](../../../../New/Spanning/Frames/Densities.lean/21-Gauge.integral_weight_mul_floorForm_succ.md#frag-6ac07fe4) · `src/New/Spanning/Frames/Densities.lean`
 - [`lintegral_invDepthWeight_succ_le`](../../../../New/Spanning/Frames/Depth.lean/16-lintegral_invDepthWeight_succ_le.md#frag-bf69f77b) · `src/New/Spanning/Frames/Depth.lean`
+- [`PlaceData.invDepthWeight_weylElem_of_isNear_succ`](../../../../New/Spanning/Frames/Gains.lean/17-PlaceData.invDepthWeight_weylElem_of_isNear_succ.md#frag-41e9c79c) · `src/New/Spanning/Frames/Gains.lean`
 <!-- /frag:links -->
 
 <a id="frag-debe1aaf"></a>

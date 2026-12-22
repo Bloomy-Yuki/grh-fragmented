@@ -56,8 +56,8 @@ content_hash: 05a02c7f979b
 
 **Used by:**
 - [`integral_classCutoff_integral_mul`](16-integral_classCutoff_integral_mul.md#frag-60b17543)
-- [`exists_integral_poincareSeries_eq_period`](27-exists_integral_poincareSeries_eq_period.md#frag-ab918dda)
 - [`isCutoff_sum_classWeight`](24-isCutoff_sum_classWeight.md#frag-de8b60dd)
+- [`exists_integral_poincareSeries_eq_period`](27-exists_integral_poincareSeries_eq_period.md#frag-ab918dda)
 <!-- /frag:links -->
 
 <a id="frag-24873b59"></a>

@@ -58,7 +58,7 @@ content_hash: ebc186100f76
 ## 1 · `apply_eq_zero_of_mem_inertiaGroup_of_valuation_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c69db44207e5 noted=c69db44207e5 -->

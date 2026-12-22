@@ -50,7 +50,7 @@ content_hash: 849d3be8e68e
 ## 1 · `relIndex_zeroTermLattice_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=491efe65ef88 noted=491efe65ef88 -->

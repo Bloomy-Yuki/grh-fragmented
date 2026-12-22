@@ -40,26 +40,26 @@ content_hash: b31ae4583360
 - [`IsCharting`](52-IsCharting.md#frag-fff605ba)
 
 **Used by:**
-- [`New.Variety.Model.jumpsRelAt_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/09-New.Variety.Model.jumpsRelAt_of_isEigenQuotient.md#frag-11aa88dc) · `src/Lib/Shimura/Eigenspace.lean`
-- [`finite_and_primitive_comparison`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-29b3fccd) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../../PadicComparison/CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-39048671) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`New.Variety.Model.isNullHecke_mul_of_kills_weight`](../../../Shimura/Eigenspace.lean/08-New.Variety.Model.isNullHecke_mul_of_kills_weight.md#frag-5769f996) · `src/Lib/Shimura/Eigenspace.lean`
 - [`isTestCohomEquiv_baseChangeTransition`](../../../Cohomology/SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-66779847) · `src/Lib/Cohomology/SmoothBaseChange.lean`
-- [`code`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/01-imports.md#frag-9ca05354) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
-- [`New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/11-New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient.md#frag-a3498b16) · `src/Lib/Shimura/Eigenspace.lean`
-- [`finite_padic_cohomology`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/10-finite_padic_cohomology.md#frag-a87a7461) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 - [`sum_linearFrob_apply_eq_zero`](../../../PadicComparison/CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-cb2e49da) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/10-New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient.md#frag-d203476d) · `src/Lib/Shimura/Eigenspace.lean`
-- [`New.Variety.Model.exists_galois_rep`](../../../Shimura/Eigenspace.lean/12-New.Variety.Model.exists_galois_rep.md#frag-e984c15f) · `src/Lib/Shimura/Eigenspace.lean`
-- [`New.Variety.exists_hasHodgeTateWeight`](../../../PadicComparison/HodgeTate/PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-efac18c5) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../../PadicComparison/CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-39048671) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`IsPadicPeriodMap`](../../../PadicComparison/HodgeTate/PeriodMap.lean/03-IsPadicPeriodMap.md#frag-fc0f1a30) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`New.Variety.exists_hasHodgeTateWeight`](../../../PadicComparison/HodgeTate/PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-efac18c5) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`finite_and_primitive_comparison`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-29b3fccd) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`finite_padic_cohomology`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/10-finite_padic_cohomology.md#frag-a87a7461) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [commands](../../../Shimura/CongruenceRelation/EichlerShimura.lean/01-imports.md#frag-9ca05354) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
+- [`New.Variety.Model.isNullHecke_mul_of_kills_weight`](../../../Shimura/Eigenspace.lean/08-New.Variety.Model.isNullHecke_mul_of_kills_weight.md#frag-5769f996) · `src/Lib/Shimura/Eigenspace.lean`
+- [`New.Variety.Model.jumpsRelAt_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/09-New.Variety.Model.jumpsRelAt_of_isEigenQuotient.md#frag-11aa88dc) · `src/Lib/Shimura/Eigenspace.lean`
+- [`New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/10-New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient.md#frag-d203476d) · `src/Lib/Shimura/Eigenspace.lean`
+- [`New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/11-New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient.md#frag-a3498b16) · `src/Lib/Shimura/Eigenspace.lean`
+- [`New.Variety.Model.exists_galois_rep`](../../../Shimura/Eigenspace.lean/12-New.Variety.Model.exists_galois_rep.md#frag-e984c15f) · `src/Lib/Shimura/Eigenspace.lean`
 <!-- /frag:links -->
 
 <a id="frag-38af2cd7"></a>
 ## 1 · `IsCharted` — class
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fdc8b8d44f40 noted=fdc8b8d44f40 -->

@@ -44,15 +44,15 @@ content_hash: 65921fbd7dc0
 - [`varpiValuation_of_inert`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/07-varpiValuation_of_split-and-4-more.md#frag-55cbf8ea) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 
 **Used by:**
-- [`leastValLE_six_of_isCouplingFamily`](28-leastValLE_six_of_isCouplingFamily.md#frag-00d7c6a0)
 - [`norm_pow_div_of_inert`](23-norm_pow_div_of_inert.md#frag-3898c6eb)
+- [`leastValLE_six_of_isCouplingFamily`](28-leastValLE_six_of_isCouplingFamily.md#frag-00d7c6a0)
 <!-- /frag:links -->
 
 <a id="frag-cbd65351"></a>
 ## 1 · `varpiValuation_mul_add_one_of_inert` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7f946be258e5 noted=7f946be258e5 -->

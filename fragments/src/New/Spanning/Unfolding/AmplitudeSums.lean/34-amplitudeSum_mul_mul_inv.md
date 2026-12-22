@@ -49,9 +49,9 @@ content_hash: fb7ca2e7fee0
 - [`mem_termsOver_iff_mul_mul_inv_mem`](28-mem_termsOver_iff_mul_mul_inv_mem.md#frag-61374c34)
 
 **Used by:**
+- [`amplitudeSum_besselU_mul`](35-amplitudeSum_besselU_mul.md#frag-e94ddbc3)
 - [`amplitudeSum_besselS_apply`](../SquareExpansion.lean/29-amplitudeSum_besselS_apply.md#frag-45dc3e0a) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 - [`amplitudeSum_mul_inv_apply`](../SquareExpansion.lean/31-amplitudeSum_mul_inv_apply.md#frag-4bb5f695) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
-- [`amplitudeSum_besselU_mul`](35-amplitudeSum_besselU_mul.md#frag-e94ddbc3)
 <!-- /frag:links -->
 
 <a id="frag-21c3116f"></a>

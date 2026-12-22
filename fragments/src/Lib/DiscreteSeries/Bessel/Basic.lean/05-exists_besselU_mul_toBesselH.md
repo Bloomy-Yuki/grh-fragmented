@@ -45,23 +45,23 @@ content_hash: a72936b96a27
 - [`exists_eq_toBesselH`](04-exists_eq_toBesselH.md#frag-2b10304c)
 
 **Used by:**
-- [`measurePreserving_conj_bessel`](../UnipotentHaarMeasure.lean/05-measurePreserving_conj_bessel.md#frag-19d2e4e5) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`gramSchmidtMatrix_besselS_mul`](../../../../New/Spanning/Bessel/Basic.lean/31-gramSchmidtMatrix_besselS_mul.md#frag-1bb2d79b) · `src/New/Spanning/Bessel/Basic.lean`
 - [`enorm_integral_besselS_mul`](../SchurBound.lean/30-enorm_integral_besselS_mul.md#frag-3fad292a) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`measurePreserving_conj_bessel`](../UnipotentHaarMeasure.lean/05-measurePreserving_conj_bessel.md#frag-19d2e4e5) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 - [`RealPlace.exists_norm_le_of_besselLength_le`](../../../../New/Spanning/Bessel/Basic.lean/11-RealPlace.exists_norm_le_of_besselLength_le.md#frag-5231aea5) · `src/New/Spanning/Bessel/Basic.lean`
+- [`orthoFrame_besselS_mul`](../../../../New/Spanning/Bessel/Basic.lean/25-orthoFrame_besselS_mul.md#frag-f075ac48) · `src/New/Spanning/Bessel/Basic.lean`
+- [`gramSchmidtMatrix_besselS_mul`](../../../../New/Spanning/Bessel/Basic.lean/31-gramSchmidtMatrix_besselS_mul.md#frag-1bb2d79b) · `src/New/Spanning/Bessel/Basic.lean`
 - [`lintegral_besselGraph_mul_eq`](../../../../New/Spanning/Bessel/CutTailBound.lean/15-lintegral_besselGraph_mul_eq.md#frag-6479bfa7) · `src/New/Spanning/Bessel/CutTailBound.lean`
+- [`exists_besselGraph_fst_eq`](../../../../New/Spanning/Bessel/LargeFunction.lean/07-exists_besselGraph_fst_eq.md#frag-9fb56867) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`eq_and_mem_classUnipotent_of_besselS`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/46-eq_and_mem_classUnipotent_of_besselS.md#frag-8116b4fe) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`mem_besselU_of_reduction_eq_one`](../../../../New/Spanning/Unfolding/Moments.lean/27-mem_besselU_of_reduction_eq_one.md#frag-8787b5d4) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`exists_besselGraph_fst_eq`](../../../../New/Spanning/Bessel/LargeFunction.lean/07-exists_besselGraph_fst_eq.md#frag-9fb56867) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`translateByClassReps_mem_besselS`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/11-translateByClassReps_mem_besselS.md#frag-a7ba4056) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
-- [`orthoFrame_besselS_mul`](../../../../New/Spanning/Bessel/Basic.lean/25-orthoFrame_besselS_mul.md#frag-f075ac48) · `src/New/Spanning/Bessel/Basic.lean`
 <!-- /frag:links -->
 
 <a id="frag-8887ec03"></a>
 ## 1 · `exists_besselU_mul_toBesselH` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b6f124e62414 noted=b6f124e62414 -->

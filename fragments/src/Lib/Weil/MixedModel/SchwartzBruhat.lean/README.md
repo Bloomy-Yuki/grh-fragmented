@@ -37,7 +37,7 @@
 | 25 | [`instance (y : n → 𝔸f E) : IsSchwartzBruhat S (schrodingerAc…`](25-instance-y-n-Af-E-IsSchwartzBruhat-S-schrodingerAc.md) | instance | 551–568 | — | — | ⬜ | *not described yet* |
 | 26 | [`_root_.New.Space.mem_range_schrodingerCombination`](26-_root_.New.Space.mem_range_schrodingerCombination.md) | lemma | 571–668 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FiniteMultiplier.lean](../../Construction/FiniteMultiplier.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Construction/FiniteMultiplier.lean`](../../Construction/FiniteMultiplier.lean/README.md)
 
-**Used by files:** [VacuumProjections.lean](../../Construction/VacuumProjections.lean/README.md)
+**Used by files:** [`src/Lib/Weil/Construction/VacuumProjections.lean`](../../Construction/VacuumProjections.lean/README.md)
 <!-- /frag:index -->

@@ -44,8 +44,8 @@ content_hash: 0fbfa263e25f
 - [`one_le_cast_z`, `neg_negWeight_ne_zero`](03-cast_chosenGroupOrder_mul_denomBound_sq_ne_zero-and-5-more.md#frag-7ed3b1a1)
 
 **Used by:**
-- [`exists_isTestForm_le_norm_inner_trivialLift`](../TwistedValueHeights.lean/19-exists_isTestForm_le_norm_inner_trivialLift.md#frag-0bf1f6c6) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`ratio_ne_zero_and_real`](13-star_ratio-and-1-more.md#frag-23e07917)
+- [`exists_isTestForm_le_norm_inner_trivialLift`](../TwistedValueHeights.lean/19-exists_isTestForm_le_norm_inner_trivialLift.md#frag-0bf1f6c6) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-5de40d7c"></a>

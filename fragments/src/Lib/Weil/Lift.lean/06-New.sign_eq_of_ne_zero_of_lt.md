@@ -45,7 +45,7 @@ content_hash: 633e3aed809b
 ## 1 · `New.sign_eq_of_ne_zero_of_lt` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=943c39ab6343 noted=943c39ab6343 -->

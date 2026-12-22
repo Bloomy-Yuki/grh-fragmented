@@ -49,11 +49,11 @@ content_hash: 64c3ac8a5708
 - [`FitsParams.isEdge`](../../../UpperBound/Objects/AuxiliaryPair.lean/52-FitsParams.isEdge.md#frag-50f5d6ab) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
-- [`DescentPair.inner_thetaLift`](12-DescentPair.inner_thetaLift.md#frag-3b03af88)
-- [`DescentPair.hasHeckePolynomial_thetaLift`](09-DescentPair.hasHeckePolynomial_thetaLift.md#frag-3ee7edc6)
-- [`DescentPair.thetaLift_eq_integral`](16-DescentPair.thetaLift_eq_integral.md#frag-6402cd93)
 - [`DescentPair.thetaLift`](06-DescentPair.thetaLift.md#frag-f3106f31)
 - [`DescentPair.thetaLift_formRep`](08-DescentPair.thetaLift_formRep.md#frag-fc71a5ed)
+- [`DescentPair.hasHeckePolynomial_thetaLift`](09-DescentPair.hasHeckePolynomial_thetaLift.md#frag-3ee7edc6)
+- [`DescentPair.inner_thetaLift`](12-DescentPair.inner_thetaLift.md#frag-3b03af88)
+- [`DescentPair.thetaLift_eq_integral`](16-DescentPair.thetaLift_eq_integral.md#frag-6402cd93)
 <!-- /frag:links -->
 
 <a id="frag-e8a506f1"></a>

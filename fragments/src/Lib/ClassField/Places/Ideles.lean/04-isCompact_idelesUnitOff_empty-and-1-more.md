@@ -43,21 +43,21 @@ content_hash: fb93b2cfa0a0
 - [`isCompact_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-3b5e70ed) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`eventually_mem_kerCompNorm_of_apply_localNorm_eq_one`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/19-eventually_mem_kerCompNorm_of_apply_localNorm_eq_one.md#frag-45e7df67) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`instance : NonarchimedeanGroup (𝔸f K)ˣ`](17-instance-NonarchimedeanGroup-Af-K-x.md#frag-4d1850e6)
-- [`exists_level`](../../HeckeL/ContinuationAtOne.lean/16-exists_level.md#frag-6263adb7) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
-- [`abelianLift_artinMap_eq_one_iff`](../../Global/NormTheorems.lean/07-abelianLift_artinMap_eq_one_iff.md#frag-7eb57df9) · `src/Lib/ClassField/Global/NormTheorems.lean`
-- [`measureReal_idelesUnitOff_empty_pos`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/13-measureReal_idelesUnitOff_empty_pos.md#frag-8d768776) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
-- [`measureReal_idelesUnitOff_empty_inter_ne_zero`](../../HeckeL/ContinuationAtOne.lean/03-measureReal_idelesUnitOff_empty_inter_ne_zero.md#frag-ba87f09b) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
-- [`finiteIndex_idele_subgroup_of_isOpen`](16-finiteIndex_idele_subgroup_of_isOpen.md#frag-be04fd3b)
-- [`exists_localArtin_eq_of_isFrob_pow`](../../Local/ArtinMap.lean/23-exists_localArtin_eq_of_isFrob_pow.md#frag-ca0e4062) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`isClosed_range_artinMap`](../../Global/NormTheorems.lean/02-isClosed_range_artinMap.md#frag-e2122281) · `src/Lib/ClassField/Global/NormTheorems.lean`
-- [`avatarCompatAt_of_type_eq_zero`](../../../PadicHodge/Characters.lean/49-avatarCompatAt_of_type_eq_zero.md#frag-e93235d4) · `src/Lib/PadicHodge/Characters.lean`
+- [`abelianLift_artinMap_eq_one_iff`](../../Global/NormTheorems.lean/07-abelianLift_artinMap_eq_one_iff.md#frag-7eb57df9) · `src/Lib/ClassField/Global/NormTheorems.lean`
+- [`measureReal_idelesUnitOff_empty_inter_ne_zero`](../../HeckeL/ContinuationAtOne.lean/03-measureReal_idelesUnitOff_empty_inter_ne_zero.md#frag-ba87f09b) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
+- [`exists_level`](../../HeckeL/ContinuationAtOne.lean/16-exists_level.md#frag-6263adb7) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
+- [`exists_localArtin_eq_of_isFrob_pow`](../../Local/ArtinMap.lean/23-exists_localArtin_eq_of_isFrob_pow.md#frag-ca0e4062) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`exists_finset_cover_mulSupport_ideleAt`](05-exists_finset_cover_mulSupport_ideleAt.md#frag-eaf25530)
-- [`New.Selmer.exists_ideleClassChar_of_local`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/07-New.Selmer.exists_ideleClassChar_of_local.md#frag-3cc99268) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
-- [`grunwald`](../../Grunwald.lean/05-grunwald.md#frag-6589ee0b) · `src/Lib/ClassField/Grunwald.lean`
+- [`finiteIndex_idele_subgroup_of_isOpen`](16-finiteIndex_idele_subgroup_of_isOpen.md#frag-be04fd3b)
+- [`instance : NonarchimedeanGroup (𝔸f K)ˣ`](17-instance-NonarchimedeanGroup-Af-K-x.md#frag-4d1850e6)
+- [`eventually_mem_kerCompNorm_of_apply_localNorm_eq_one`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/19-eventually_mem_kerCompNorm_of_apply_localNorm_eq_one.md#frag-45e7df67) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`avatarCompatAt_of_type_eq_zero`](../../../PadicHodge/Characters.lean/49-avatarCompatAt_of_type_eq_zero.md#frag-e93235d4) · `src/Lib/PadicHodge/Characters.lean`
+- [`measureReal_idelesUnitOff_empty_pos`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/13-measureReal_idelesUnitOff_empty_pos.md#frag-8d768776) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
 - [`exists_map_norm_eq_of_abelianLift_artinAt_eq_one`](../../Global/AlbertBrauerHasseNoether.lean/28-exists_map_norm_eq_of_abelianLift_artinAt_eq_one.md#frag-ec95b5f5) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`index_sup_idelesPowAt_le`](../../Global/ExistenceTheorem.lean/12-index_sup_idelesPowAt_le.md#frag-fb654e0f) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`grunwald`](../../Grunwald.lean/05-grunwald.md#frag-6589ee0b) · `src/Lib/ClassField/Grunwald.lean`
+- [`New.Selmer.exists_ideleClassChar_of_local`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/07-New.Selmer.exists_ideleClassChar_of_local.md#frag-3cc99268) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-693f7a5e"></a>

@@ -43,7 +43,7 @@ content_hash: 6639e3db36df
 - [`IsEdgeFamily`, `IsConjKernelPair`](04-IsConjKernelPair-and-1-more.md#frag-29573692)
 
 **Used by:**
-- [`Exchange.seesaw_periods`](28-Exchange.seesaw_periods.md#frag-0cf3dc1c)
+- [`Exchange.seesaw_periods`](28-Exchange.seesaw_periods.md#frag-530d2ac5)
 <!-- /frag:links -->
 
 <a id="frag-bed15bc1"></a>

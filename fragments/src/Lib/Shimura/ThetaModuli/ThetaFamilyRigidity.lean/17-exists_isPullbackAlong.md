@@ -40,18 +40,18 @@ content_hash: 41b1063dd6a9
 - [`IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4)
 
 **Used by:**
-- [`eq_zero_of_pairing_eq_zero`](29-eq_zero_of_pairing_eq_zero.md#frag-193b9ee6)
-- [`eq_zero_of_forall_snd_logarithm_eq_zero`](../../Deformation/TangentBound.lean/19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-6491eabe) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`ker_factors_of_torsionPoint`](../../CongruenceRelation/KernelReduction.lean/08-ker_factors_of_torsionPoint.md#frag-b7cc78be) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 - [`exists_isTwistedReduction_isIsogeny`](../../CongruenceRelation/HeckeNeighbours.lean/28-exists_isTwistedReduction_isIsogeny.md#frag-b8a41217) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`ker_factors_of_torsionPoint`](../../CongruenceRelation/KernelReduction.lean/08-ker_factors_of_torsionPoint.md#frag-b7cc78be) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`eq_zero_of_forall_snd_logarithm_eq_zero`](../../Deformation/TangentBound.lean/19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-6491eabe) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`point_surjective`](../../IntegralModel/BallImmersion.lean/11-point_surjective.md#frag-beb3210e) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`eq_zero_of_pairing_eq_zero`](29-eq_zero_of_pairing_eq_zero.md#frag-193b9ee6)
 <!-- /frag:links -->
 
 <a id="frag-dc0b05a4"></a>
 ## 1 · `exists_isPullbackAlong` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4289873b9b74 noted=4289873b9b74 -->

@@ -38,7 +38,7 @@ content_hash: 082534d52faa
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`gram_stringFrame_eq_signMatrix`](16-gram_stringFrame_eq_signMatrix.md#frag-0dc2aabd)
+- [`gram_stringFrame_eq_signMatrix`](16-gram_stringFrame_eq_signMatrix.md#frag-6e08da8a)
 - [`conjTranspose_stringFrame_one_mul_self`](17-conjTranspose_stringFrame_one_mul_self.md#frag-46b370b6)
 - [`exists_conjTranspose_mul_gradedGram_mul_eq_signMatrix`](18-exists_conjTranspose_mul_gradedGram_mul_eq_signMatrix.md#frag-946befcf)
 <!-- /frag:links -->

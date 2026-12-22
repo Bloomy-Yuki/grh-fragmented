@@ -35,16 +35,15 @@ content_hash: 05c3b9d705d8
 <!-- frag:links -->
 **Source:** [`src/Lib/CM/FormalGroup/IntegralParameter.lean` L2–60](../../../../../../src/Lib/CM/FormalGroup/IntegralParameter.lean#L2-L60) · **File overview:** [IntegralParameter.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/CM/Integrality/TorsionValues.lean`](../../Integrality/TorsionValues.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-82ac16b4"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=13ff28ea4dcf noted=13ff28ea4dcf -->
@@ -55,10 +54,7 @@ import Lib.CM.Integrality.TorsionValues
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-3cc20424"></a>

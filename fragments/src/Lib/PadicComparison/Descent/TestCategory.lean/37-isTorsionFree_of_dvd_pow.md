@@ -39,15 +39,15 @@ content_hash: 8e3b979562c2
 
 **Used by:**
 - [`span_range_crysComparison_pull_eq_top`](../../Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-28192f31) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`primitivePeriodMap_isBijective`](../../Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`isSMulRegular_tensor_witt`](../AlmostDescent.lean/05-isSMulRegular_tensor_witt.md#frag-9cabf6f2) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`primitivePeriodMap_isBijective`](../../Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 <!-- /frag:links -->
 
 <a id="frag-e4eb7ccc"></a>
 ## 1 · `isTorsionFree_of_dvd_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b7069fed022f noted=b7069fed022f -->

@@ -42,49 +42,49 @@ content_hash: a2cfcd0356fd
 - [`Shape.embedH_conj_mem_besselU_iff`](02-Shape.embedH_mem_besselS-and-1-more.md#frag-90979619)
 
 **Used by:**
-- [`measurePreserving_unfold_besselGraphMeasure`](../LargeFunction.lean/18-measurePreserving_unfold_besselGraphMeasure.md#frag-06740be9) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`Shape.mem_besselGraph_iff_mul_inv_mem`, `Shape.mem_besselGraph`](04-Shape.mem_besselGraph-and-1-more.md#frag-08e3e33f)
-- [`besselBallVolume_le_of_period`](../LargeFunction.lean/32-besselBallVolume_le_of_period.md#frag-168f8a40) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`besselBallVolume_ne_zero`](../LargeFunction.lean/20-besselBallVolume_ne_top-and-1-more.md#frag-292f6ad4) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`besselRealEquiv`](../../Unfolding/BesselFormula.lean/15-besselRealEquiv.md#frag-30133bd1) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`exists_sub_one_mul_frameCols_eq`](../LargeFunction.lean/05-exists_sub_one_mul_frameCols_eq.md#frag-32d3d6c6) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`convolve_besselAverage`](../LargeFunction.lean/28-convolve_besselAverage.md#frag-3555bf22) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`besselAverage_mul`](../LargeFunction.lean/26-besselAverage_mul.md#frag-35908930) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`besselBallVolume`](../LargeFunction.lean/19-besselBallVolume.md#frag-39084609) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`subOnePair_besselPairHom_snd`, `isProperMap_besselPairHom_fst`, `besselPairHom_snd_val`, `subOnePair_besselPairHom_fst`](../LargeFunction.lean/09-isProperMap_besselPairHom_fst-and-3-more.md#frag-3b08c63d) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`integrable_besselAverage`](../LargeFunction.lean/30-integrable_besselAverage.md#frag-41981a6f) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`formalDegree_mul_integral_norm_sq_besselAverage`](../LargeFunction.lean/31-formalDegree_mul_integral_norm_sq_besselAverage.md#frag-43695f81) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`exists_integral_pi_eq`](../../Unfolding/BesselFormula.lean/16-exists_integral_pi_eq.md#frag-44a51e08) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`lintegral_besselGraph_mul_eq`](../CutTailBound.lean/15-lintegral_besselGraph_mul_eq.md#frag-6479bfa7) · `src/New/Spanning/Bessel/CutTailBound.lean`
-- [`instance : SecondCountableTopology 𝔰.besselGraph`, `instance : IsClosed (SetLike.coe 𝔰.besselGraph)`](05-instance-IsClosed-SetLike.coe-s.besselGraph-and-1-more.md#frag-70a40bd8)
-- [`lintegral_unfold_besselGraphMeasure`](../LargeFunction.lean/04-lintegral_unfold_besselGraphMeasure.md#frag-73dafbba) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`enorm_besselIntegrand`, `continuous_besselIntegrand`](../LargeFunction.lean/23-continuous_besselIntegrand-and-1-more.md#frag-9069039a) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`lintegral_enorm_besselIntegrand_le`](../LargeFunction.lean/24-lintegral_enorm_besselIntegrand_le.md#frag-956bac54) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`besselIntegrand`](12-besselIntegrand.md#frag-97ab9153)
-- [`lintegral_decay_le_besselBallVolume`](../LargeFunction.lean/21-lintegral_decay_le_besselBallVolume.md#frag-98954319) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`besselRealToPi`](../../Unfolding/BesselFormula.lean/11-besselRealToPi.md#frag-9a41567c) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`exists_besselFn_eq_integral`](../../Unfolding/BesselFormula.lean/23-exists_besselFn_eq_integral.md#frag-9ecfff1b) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`Shape.mem_besselGraph`, `Shape.mem_besselGraph_iff_mul_inv_mem`](04-Shape.mem_besselGraph-and-1-more.md#frag-7de23412)
+- [`instance : IsClosed (SetLike.coe 𝔰.besselGraph)`, `instance : SecondCountableTopology 𝔰.besselGraph`](05-instance-IsClosed-SetLike.coe-s.besselGraph-and-1-more.md#frag-7a17d3d8)
+- [`Shape.besselGraphChart`](06-Shape.besselGraphChart.md#frag-d2ebbc08)
+- [`Shape.besselGraphMeasure`](07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935)
 - [`besselGraph_fst_mem_besselS`](11-besselGraph_fst_mem_besselS.md#frag-c446f948)
-- [`besselPairHom`](../LargeFunction.lean/08-besselPairHom.md#frag-c737290b) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`IsSteep.exists_stationary_point`](../LargeFunction.lean/17-IsSteep.exists_stationary_point.md#frag-c9508548) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`besselIntegrand`](12-besselIntegrand.md#frag-97ab9153)
+- [`besselAverage`](13-besselAverage.md#frag-d5059acd)
+- [`besselLength_div_le_half_norm`](../CutTailBound.lean/06-besselLength_div_le_half_norm.md#frag-e053872c) · `src/New/Spanning/Bessel/CutTailBound.lean`
+- [`scaledBesselLength_pow_mul_enorm_besselAverage_le`](../CutTailBound.lean/07-scaledBesselLength_pow_mul_enorm_besselAverage_le.md#frag-e93cd39b) · `src/New/Spanning/Bessel/CutTailBound.lean`
+- [`lintegral_besselGraph_mul_eq`](../CutTailBound.lean/15-lintegral_besselGraph_mul_eq.md#frag-6479bfa7) · `src/New/Spanning/Bessel/CutTailBound.lean`
+- [`lintegral_unfold_besselGraphMeasure`](../LargeFunction.lean/04-lintegral_unfold_besselGraphMeasure.md#frag-73dafbba) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`exists_sub_one_mul_frameCols_eq`](../LargeFunction.lean/05-exists_sub_one_mul_frameCols_eq.md#frag-32d3d6c6) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`exists_sub_one_mul_definiteCols_eq`](../LargeFunction.lean/06-exists_sub_one_mul_definiteCols_eq.md#frag-cd827f8c) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`exists_besselGraph_fst_eq`](../LargeFunction.lean/07-exists_besselGraph_fst_eq.md#frag-d19986f4) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`Shape.besselGraphChart`](06-Shape.besselGraphChart.md#frag-d2ebbc08)
-- [`besselAverage`](13-besselAverage.md#frag-d5059acd)
-- [`Shape.besselGraphMeasure`](07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935)
-- [`besselLength_div_le_half_norm`](../CutTailBound.lean/06-besselLength_div_le_half_norm.md#frag-e053872c) · `src/New/Spanning/Bessel/CutTailBound.lean`
+- [`besselPairHom`](../LargeFunction.lean/08-besselPairHom.md#frag-c737290b) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`isProperMap_besselPairHom_fst`, `subOnePair_besselPairHom_fst`, `besselPairHom_snd_val`, `subOnePair_besselPairHom_snd`](../LargeFunction.lean/09-isProperMap_besselPairHom_fst-and-3-more.md#frag-6ceed0b0) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`lowersFlag_besselPairHom`](../LargeFunction.lean/13-lowersFlag_besselPairHom.md#frag-e28fcdc2) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`scaledBesselLength_pow_mul_enorm_besselAverage_le`](../CutTailBound.lean/07-scaledBesselLength_pow_mul_enorm_besselAverage_le.md#frag-e93cd39b) · `src/New/Spanning/Bessel/CutTailBound.lean`
-- [`enorm_besselAverage_le`](../LargeFunction.lean/29-enorm_besselAverage_le.md#frag-f3faa253) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`inducesOn_besselPairHom`](../LargeFunction.lean/14-inducesOn_besselPairHom.md#frag-f696b89b) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`exists_besselPairHom_fst_eq`](../LargeFunction.lean/15-exists_besselPairHom_fst_eq.md#frag-fb370cf8) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`exists_besselPairHom_fst_eq`](../LargeFunction.lean/15-exists_besselPairHom_fst_eq.md#frag-ff46f0f5) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`IsSteep.exists_stationary_point`](../LargeFunction.lean/17-IsSteep.exists_stationary_point.md#frag-c9508548) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`measurePreserving_unfold_besselGraphMeasure`](../LargeFunction.lean/18-measurePreserving_unfold_besselGraphMeasure.md#frag-06740be9) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`besselBallVolume`](../LargeFunction.lean/19-besselBallVolume.md#frag-39084609) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`besselBallVolume_ne_zero`](../LargeFunction.lean/20-besselBallVolume_ne_top-and-1-more.md#frag-292f6ad4) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`lintegral_decay_le_besselBallVolume`](../LargeFunction.lean/21-lintegral_decay_le_besselBallVolume.md#frag-fb3bbb87) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`continuous_besselIntegrand`, `enorm_besselIntegrand`](../LargeFunction.lean/23-continuous_besselIntegrand-and-1-more.md#frag-954e1119) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`lintegral_enorm_besselIntegrand_le`](../LargeFunction.lean/24-lintegral_enorm_besselIntegrand_le.md#frag-956bac54) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`besselAverage_mul`](../LargeFunction.lean/26-besselAverage_mul.md#frag-a963c8eb) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`convolve_besselAverage`](../LargeFunction.lean/28-convolve_besselAverage.md#frag-3555bf22) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`enorm_besselAverage_le`](../LargeFunction.lean/29-enorm_besselAverage_le.md#frag-f3faa253) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`integrable_besselAverage`](../LargeFunction.lean/30-integrable_besselAverage.md#frag-41981a6f) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`formalDegree_mul_integral_norm_sq_besselAverage`](../LargeFunction.lean/31-formalDegree_mul_integral_norm_sq_besselAverage.md#frag-43695f81) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`besselBallVolume_le_of_period`](../LargeFunction.lean/32-besselBallVolume_le_of_period.md#frag-26a84ba2) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`besselRealToPi`](../../Unfolding/BesselFormula.lean/11-besselRealToPi.md#frag-9a41567c) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`besselRealEquiv`](../../Unfolding/BesselFormula.lean/15-besselRealEquiv.md#frag-30133bd1) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`exists_integral_pi_eq`](../../Unfolding/BesselFormula.lean/16-exists_integral_pi_eq.md#frag-4a7d8a11) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`exists_besselFn_eq_integral`](../../Unfolding/BesselFormula.lean/23-exists_besselFn_eq_integral.md#frag-9ecfff1b) · `src/New/Spanning/Unfolding/BesselFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-60b751c4"></a>
 ## 1 · `Shape.besselGraph` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a92d2efa194f noted=a92d2efa194f -->

@@ -40,16 +40,16 @@ content_hash: 06e64ae9f5b9
 - [`sigma_mem_thetaSpace`](../Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-7c78afee) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
+- [`theta_add_t`](../../Integrality/Doubling.lean/03-theta_add_t.md#frag-b709456d) · `src/Lib/CM/Integrality/Doubling.lean`
 - [`sigma_two_mul_eq`](../../Integrality/Doubling.lean/06-sigma_two_mul_eq.md#frag-021f3c54) · `src/Lib/CM/Integrality/Doubling.lean`
 - [`theta_neg`](10-theta_neg.md#frag-9cc86e7a)
-- [`theta_add_t`](../../Integrality/Doubling.lean/03-theta_add_t.md#frag-b709456d) · `src/Lib/CM/Integrality/Doubling.lean`
 <!-- /frag:links -->
 
 <a id="frag-895a713b"></a>
 ## 1 · `sigma_add_two_t` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=32557bca3110 noted=32557bca3110 -->

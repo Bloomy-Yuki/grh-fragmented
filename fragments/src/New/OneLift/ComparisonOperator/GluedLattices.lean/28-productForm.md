@@ -46,18 +46,18 @@ content_hash: d160c9933440
 - [`cartanProduct`](../../../../Lib/GLn/Dual.lean/29-cartanProduct.md#frag-581653ca) · `src/Lib/GLn/Dual.lean`
 
 **Used by:**
-- [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-2552c71f) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`sum_slice_eq_zero_of_mem_falseLiftsAt`](../GluingMaps.lean/48-sum_slice_eq_zero_of_mem_falseLiftsAt.md#frag-2be2719d) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`normalizedDescent_productForm`](../GluedForms.lean/09-normalizedDescent_productForm.md#frag-2bf6a369) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`normalizedDescent_stdClassSum_productForm`](../GluedForms.lean/10-normalizedDescent_stdClassSum_productForm.md#frag-40cc59b1) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`inner_adjoint_glue`](../GluingMaps.lean/26-inner_adjoint_glue.md#frag-468fdbe6) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`sum_slice_eq_zero_of_mem_falseLiftsAt`](../GluingMaps.lean/48-sum_slice_eq_zero_of_mem_falseLiftsAt.md#frag-2be2719d) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-399b7956) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-5bd8c007"></a>
 ## 1 · `productForm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ad2dadd2af20 noted=ad2dadd2af20 -->

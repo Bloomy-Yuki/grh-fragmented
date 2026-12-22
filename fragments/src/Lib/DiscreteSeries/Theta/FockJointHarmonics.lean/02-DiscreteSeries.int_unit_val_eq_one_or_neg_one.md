@@ -39,15 +39,15 @@ content_hash: a4fa8a409b89
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.IsMatch.centredParam_lt_or_lt`](../LocalCorrespondence.lean/16-New.IsMatch.centredParam_lt_or_lt.md#frag-5e82be9b) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`IsMatch.exists_isJointHarmonic`](../LocalCorrespondence.lean/14-IsMatch.exists_isJointHarmonic.md#frag-c94d5ad1) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`New.IsMatch.centredParam_lt_or_lt`](../LocalCorrespondence.lean/16-New.IsMatch.centredParam_lt_or_lt.md#frag-5e82be9b) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 <!-- /frag:links -->
 
 <a id="frag-139265bd"></a>
 ## 1 · `DiscreteSeries.int_unit_val_eq_one_or_neg_one` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f85ebf60eed9 noted=f85ebf60eed9 -->

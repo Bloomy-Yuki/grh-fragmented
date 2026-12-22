@@ -44,15 +44,15 @@ content_hash: bf2d48e03c8e
 - [`reduceAboveM_false`, `reduceAboveM_true`](../BesselLevelStructure.lean/28-reduceAboveM_false-and-1-more.md#frag-6c1df04d) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 
 **Used by:**
-- [`mem_reducedImage_besselU`](../ReducedGroups.lean/17-mem_reducedImage_besselU.md#frag-dceb2ffb) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
 - [`meetNorm_le_genIndex_star`](53-meetNorm_le_genIndex_star.md#frag-e8e115d0)
+- [`mem_reducedImage_besselU`](../ReducedGroups.lean/17-mem_reducedImage_besselU.md#frag-dceb2ffb) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
 <!-- /frag:links -->
 
 <a id="frag-d503b1cd"></a>
 ## 1 · `exists_reduceAboveM_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e28e8e2fc570 noted=e28e8e2fc570 -->

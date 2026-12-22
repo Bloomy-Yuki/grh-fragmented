@@ -46,8 +46,8 @@ content_hash: 933113d6da82
 **Used by:**
 - [`exists_unitary_sub_one_eq_inclMatrix`](13-exists_unitary_sub_one_eq_inclMatrix.md#frag-a7ffb02b)
 - [`norm_onBlock_gram_sub_one_le`](12-norm_onBlock_gram_sub_one_le.md#frag-bf1324a8)
-- [`IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le`](32-IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le.md#frag-50a2c09e)
 - [`norm_noncompactPart_inv`](07-norm_noncompactPart_inv.md#frag-a025f947)
+- [`IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le`](32-IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le.md#frag-50a2c09e)
 <!-- /frag:links -->
 
 <a id="frag-3f17edb6"></a>

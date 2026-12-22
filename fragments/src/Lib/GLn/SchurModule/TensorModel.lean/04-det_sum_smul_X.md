@@ -42,9 +42,9 @@ content_hash: 299217fe88ba
 - [`det_mul_eq_sum_increasing`](03-det_mul_eq_sum_increasing.md#frag-9c183773)
 
 **Used by:**
-- [`weylKernel_eq_sum_fillingPoly`](../WeylKernel.lean/21-weylKernel_eq_sum_fillingPoly.md#frag-11a4e800) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 - [`pairedDetProd_mem_nablaFamily`](../Polarisation.lean/05-pairedDetProd_mem_nablaFamily.md#frag-356e3361) · `src/Lib/GLn/SchurModule/Polarisation.lean`
 - [`rowSubst_minor_comp_sigmaMk`](08-rowSubst_minor_comp_sigmaMk.md#frag-a49e2ff7)
+- [`weylKernel_eq_sum_fillingPoly`](../WeylKernel.lean/21-weylKernel_eq_sum_fillingPoly.md#frag-11a4e800) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 <!-- /frag:links -->
 
 <a id="frag-662b7723"></a>

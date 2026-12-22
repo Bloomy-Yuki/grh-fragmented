@@ -40,24 +40,24 @@ content_hash: c67f7613b7fe
 - [`exists_isPrimitive_addChar`](30-exists_isPrimitive_addChar.md#frag-6c4568b7)
 
 **Used by:**
-- [`primAddChar_reduction`, `isPrimitive_primAddChar`](32-primAddChar_reduction-and-1-more.md#frag-0e82a532)
-- [`Exchange.exists_conj_modKernel_eq_swap`](../Flip.lean/19-Exchange.exists_conj_modKernel_eq_swap.md#frag-16947485) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`Modulus.flipCoords_map_vacTranslate`](../Flip.lean/17-Modulus.flipCoords_map_vacTranslate.md#frag-35e8db50) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`schrodingerOp_single_eq_mean_translate_projOn`](35-schrodingerOp_single_eq_mean_translate_projOn.md#frag-3a157154)
-- [`schrodingerOp_char_eq_translate_projOn`](34-schrodingerOp_char_eq_translate_projOn.md#frag-3b7ced50)
-- [`Modulus.exists_modKernel_flip`](../Flip.lean/18-Modulus.exists_modKernel_flip.md#frag-466a4644) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`isAdmissibleCombination_schrodingerOp_of_reduction`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/37-isAdmissibleCombination_schrodingerOp_of_reduction.md#frag-552cf96c) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`exists_rho_finVec_vacElem_eq_sum_modDatum`](../../../General/Algebra/LevelModulus.lean/14-exists_rho_finVec_vacElem_eq_sum_modDatum.md#frag-8c6cf82f) · `src/Lib/General/Algebra/LevelModulus.lean`
-- [`traceChar`](../HolomorphicData.lean/02-traceChar-and-4-more.md#frag-b727762e) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
+- [`primAddChar_reduction`, `isPrimitive_primAddChar`](32-primAddChar_reduction-and-1-more.md#frag-0e82a532)
+- [`schrodingerOp_char_eq_translate_projOn`](34-schrodingerOp_char_eq_translate_projOn.md#frag-a770bd29)
+- [`schrodingerOp_single_eq_mean_translate_projOn`](35-schrodingerOp_single_eq_mean_translate_projOn.md#frag-d0fe9d77)
+- [`Modulus.flipCoords_map_vacTranslate`](../Flip.lean/17-Modulus.flipCoords_map_vacTranslate.md#frag-35e8db50) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`Modulus.exists_modKernel_flip`](../Flip.lean/18-Modulus.exists_modKernel_flip.md#frag-466a4644) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`Exchange.exists_conj_modKernel_eq_swap`](../Flip.lean/19-Exchange.exists_conj_modKernel_eq_swap.md#frag-cc579a30) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`exists_modKernel_flip_line`](../Flip.lean/20-exists_modKernel_flip_line.md#frag-c648c0b7) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`traceChar`](../HolomorphicData.lean/02-traceChar-and-4-more.md#frag-b727762e) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 - [`dataInner_traceChar`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/05-dataInner_traceChar.md#frag-ff0dd5aa) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`isAdmissibleCombination_schrodingerOp_of_reduction`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/37-isAdmissibleCombination_schrodingerOp_of_reduction.md#frag-552cf96c) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 <!-- /frag:links -->
 
 <a id="frag-48ae9dcc"></a>
 ## 1 · `primAddChar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=45da1e272dba noted=45da1e272dba -->

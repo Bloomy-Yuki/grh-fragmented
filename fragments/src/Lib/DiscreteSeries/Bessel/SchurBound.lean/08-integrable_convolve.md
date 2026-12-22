@@ -40,15 +40,15 @@ content_hash: e8d61035896f
 - [`integral_skew_product`](../../../General/Measure/IdempotentKernel.lean/10-integral_skew_product.md#frag-e8d15fdd) · `src/Lib/General/Measure/IdempotentKernel.lean`
 
 **Used by:**
-- [`exists_derivative_kernels`](../../../../New/Spanning/Bessel/SchurBound.lean/07-exists_derivative_kernels.md#frag-35bcd227) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`IsBoundedMeasurable.lintegral_sq_convolve_convolve_le`](29-IsBoundedMeasurable.lintegral_sq_convolve_convolve_le.md#frag-7b9a2df6)
+- [`exists_derivative_kernels`](../../../../New/Spanning/Bessel/SchurBound.lean/07-exists_derivative_kernels.md#frag-35bcd227) · `src/New/Spanning/Bessel/SchurBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-602e94bd"></a>
 ## 1 · `integrable_convolve` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=857bf1e78a72 noted=857bf1e78a72 -->

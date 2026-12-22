@@ -41,28 +41,28 @@ content_hash: 2a8b7ff2bfc3
 - [`TotalH.comp_def`](11-TotalH.comp_def.md#frag-5f44a29f)
 
 **Used by:**
-- [`pullbackAlong_eq_map`, `homClass_comp`](20-map_pullbackAlong-and-9-more.md#frag-1e44603a)
-- [`degreeTrunc_comp_lerayHirsch`, `degreeTrunc_comp_precomp`](../../LerayHirsch.lean/07-degreeTrunc_comp_precomp-and-1-more.md#frag-2469ee69) · `src/Lib/Cohomology/LerayHirsch.lean`
-- [`TotalH.extClass_sign_comm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/04-TotalH.extClass_sign_comm.md#frag-2f680fae) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
-- [`HodgeTatePair.contractionPow_cup`](../../../PadicComparison/HodgeTate/Map.lean/27-HodgeTatePair.contractionPow_cup.md#frag-320b860c) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`exists_isTensorClass`](../../TorsionTheories.lean/06-exists_isTensorClass.md#frag-47e6210b) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`toTotalH_etaAt`](../../ProjectiveLine/ChernClass.lean/52-toTotalH_etaAt.md#frag-489e3c82) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`symbolClass_succ`](../GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`comp_assoc`](16-comp_assoc.md#frag-566e17f4)
-- [`cohomClass_comp_eq_extClass`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/13-cohomClass_comp_eq_extClass.md#frag-6901b5e6) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
-- [`PairRestrictBijective.exists_hodgeTateMap_eq`](../../../PadicComparison/HodgeTate/Map.lean/32-PairRestrictBijective.exists_hodgeTateMap_eq.md#frag-76a44552) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`map_comp`](19-map_comp.md#frag-7bca3605)
+- [`homClass_comp`, `pullbackAlong_eq_map`](20-map_pullbackAlong-and-9-more.md#frag-724bccf2)
 - [`exact_precomp`](22-exact_precomp.md#frag-8705256d)
-- [`exists_isTodaCancellation`](../../ProjectiveLine/TiltedLineFormula.lean/16-exists_isTodaCancellation.md#frag-cb094efe) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`HodgeTatePair.exists_contractionPow_eq_directSum_of`](../../../PadicComparison/HodgeTate/Map.lean/31-HodgeTatePair.exists_contractionPow_eq_directSum_of.md#frag-dfaf9210) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`symbolClass_succ`](../GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`kunneth`](../Kunneth.lean/07-kunneth.md#frag-f5f3b829) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`degreeTrunc_comp_precomp`, `degreeTrunc_comp_lerayHirsch`](../../LerayHirsch.lean/07-degreeTrunc_comp_precomp-and-1-more.md#frag-b1bd9661) · `src/Lib/Cohomology/LerayHirsch.lean`
+- [`toTotalH_etaAt`](../../ProjectiveLine/ChernClass.lean/52-toTotalH_etaAt.md#frag-489e3c82) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`exists_isTodaCancellation`](../../ProjectiveLine/TiltedLineFormula.lean/16-exists_isTodaCancellation.md#frag-cb094efe) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`exists_isTensorClass`](../../TorsionTheories.lean/06-exists_isTensorClass.md#frag-47e6210b) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`TotalH.extClass_sign_comm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/04-TotalH.extClass_sign_comm.md#frag-2f680fae) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
+- [`cohomClass_comp_eq_extClass`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/13-cohomClass_comp_eq_extClass.md#frag-6901b5e6) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
+- [`HodgeTatePair.contractionPow_cup`](../../../PadicComparison/HodgeTate/Map.lean/27-HodgeTatePair.contractionPow_cup.md#frag-320b860c) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`HodgeTatePair.exists_contractionPow_eq_directSum_of`](../../../PadicComparison/HodgeTate/Map.lean/31-HodgeTatePair.exists_contractionPow_eq_directSum_of.md#frag-dfaf9210) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`PairRestrictBijective.exists_hodgeTateMap_eq`](../../../PadicComparison/HodgeTate/Map.lean/32-PairRestrictBijective.exists_hodgeTateMap_eq.md#frag-76a44552) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-3a0fa2cc"></a>
 ## 1 · `TotalH.comp_of` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=159ef8c7a67a noted=159ef8c7a67a -->

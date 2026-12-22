@@ -41,19 +41,19 @@ content_hash: a2ee96c49c98
 - [`conjTranspose_J`](../../../Adelic/Unitary/GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-51c50bc2) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 
 **Used by:**
-- [`frameAt_lineTermSplitting`](15-frameAt_lineTermSplitting.md#frag-524c78a6)
 - [`planeSplitting_iAdelic_mul_planeModel_lAdelic`](10-planeSplitting_iAdelic_mul_planeModel_lAdelic.md#frag-7089b88b)
-- [`lineTerm_eq_slice`](14-lineTerm_eq_slice.md#frag-72b16fc7)
 - [`lineTerm_eq_comp_zeroTerm`](11-lineTerm_eq_comp_zeroTerm.md#frag-8add3670)
 - [`tsum_lineTerm`](12-tsum_lineTerm.md#frag-a19a38d7)
 - [`lineTermSplitting`](13-lineTermSplitting-and-1-more.md#frag-f4321768)
+- [`lineTerm_eq_slice`](14-lineTerm_eq_slice.md#frag-72b16fc7)
+- [`frameAt_lineTermSplitting`](15-frameAt_lineTermSplitting.md#frag-524c78a6)
 <!-- /frag:links -->
 
 <a id="frag-1e39848e"></a>
 ## 1 · `planeSplitting` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=38ce45706dec noted=38ce45706dec -->

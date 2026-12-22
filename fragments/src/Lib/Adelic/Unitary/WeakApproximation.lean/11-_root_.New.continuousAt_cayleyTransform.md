@@ -45,7 +45,7 @@ content_hash: 1cadfeaaf45c
 ## 1 · `_root_.New.continuousAt_cayleyTransform` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9eff9b624b38 noted=9eff9b624b38 -->

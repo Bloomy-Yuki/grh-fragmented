@@ -49,8 +49,8 @@ content_hash: e5bc841e1135
 - [`map_push`](../Etale/Basic.lean/35-map_push.md#frag-d89afde6) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`Theory.onZeros`](37-Theory.onZeros.md#frag-0c5cdd15)
 - [`Theory.mulClass_congr_of_eq_on_zeros`](../ProjectiveLine/ChernClass.lean/21-Theory.mulClass_congr_of_eq_on_zeros.md#frag-85a15042) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`Theory.onZeros`](37-Theory.onZeros.md#frag-0c5cdd15)
 <!-- /frag:links -->
 
 <a id="frag-86db49e9"></a>

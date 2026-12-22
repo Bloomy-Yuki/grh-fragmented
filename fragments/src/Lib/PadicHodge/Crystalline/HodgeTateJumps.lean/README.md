@@ -41,7 +41,7 @@
 | 29 | [`card_algHom_eq_finrank`](29-card_algHom_eq_finrank.md) | lemma | 855–862 | — | — | ⬜ | *not described yet* |
 | 30 | [`IsPotentiallyCrystalline.sum_jump_eq_jump_overZp`](30-IsPotentiallyCrystalline.sum_jump_eq_jump_overZp.md) | lemma | 865–940 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HodgeTateForms.lean](../HodgeTateForms.lean/README.md)
+**Uses files:** [`src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`](../HodgeTateForms.lean/README.md)
 
-**Used by files:** [LocalConditions.lean](../../../GaloisRep/Main/LocalConditions.lean/README.md) · [BlochKato.lean](../../BlochKato.lean/README.md) · [PeriodMatrixBasis.lean](../../Kisin/PeriodMatrixBasis.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Main/LocalConditions.lean`](../../../GaloisRep/Main/LocalConditions.lean/README.md) · [`src/Lib/PadicHodge/BlochKato.lean`](../../BlochKato.lean/README.md) · [`src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`](../../Kisin/PeriodMatrixBasis.lean/README.md)
 <!-- /frag:index -->

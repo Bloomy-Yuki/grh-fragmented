@@ -41,18 +41,18 @@ content_hash: d5fafcff8dc4
 - [`Cohomology.isReal_comp_algebraMap`](03-Cohomology.isReal_comp_algebraMap.md#frag-f1eccc23)
 
 **Used by:**
+- [`abelianLift_artinMap_eq_one_iff_prod_pos`](../CMSplittingCharacters.lean/10-abelianLift_artinMap_eq_one_iff_prod_pos.md#frag-92d420a6) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`subgroupOf_comap_idelesPowAt_le_range_powMonoidHom`](../ExistenceTheorem.lean/24-subgroupOf_comap_idelesPowAt_le_range_powMonoidHom.md#frag-4f91f1da) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`OddPart.exists_detecting_points_hom`](../ExistenceTheorem.lean/36-OddPart.exists_detecting_points_hom.md#frag-635f9f53) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`mem_selmerZ1_of_mem_selmerModule`](../../../../New/Congruences/Selmer/SelmerData.lean/15-mem_selmerZ1_of_mem_selmerModule.md#frag-8032753b) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`abelianLift_artinMap_eq_one_iff_prod_pos`](../CMSplittingCharacters.lean/10-abelianLift_artinMap_eq_one_iff_prod_pos.md#frag-92d420a6) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`notMem_range_toGalPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/06-isOpenEmbedding_toGalPlus-and-8-more.md#frag-b30b402a) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`mem_selmerZ1_of_mem_selmerModule`](../../../../New/Congruences/Selmer/SelmerData.lean/15-mem_selmerZ1_of_mem_selmerModule.md#frag-8032753b) · `src/New/Congruences/Selmer/SelmerData.lean`
 <!-- /frag:links -->
 
 <a id="frag-a57c8e47"></a>
 ## 1 · `IsComplexConj.false_of_isTotallyComplex` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=be375c0ae31a noted=be375c0ae31a -->

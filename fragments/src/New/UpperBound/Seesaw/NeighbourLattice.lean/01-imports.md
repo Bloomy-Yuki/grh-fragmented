@@ -35,16 +35,15 @@ content_hash: 4d1628cc637a
 <!-- frag:links -->
 **Source:** [`src/New/UpperBound/Seesaw/NeighbourLattice.lean` L2–43](../../../../../../src/New/UpperBound/Seesaw/NeighbourLattice.lean#L2-L43) · **File overview:** [NeighbourLattice.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`](../EdgePairEvaluation.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-d2001c37"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8bf87b523fbb noted=8bf87b523fbb -->
@@ -55,10 +54,7 @@ import New.UpperBound.Seesaw.EdgePairEvaluation
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-d65e88bf"></a>

@@ -39,25 +39,25 @@ content_hash: cbfd7dab7e61
 
 **Used by:**
 - [`norm_frame_conj_single`](../../../../New/Spanning/Bessel/SchurBound.lean/02-isBoundedMeasurable_formalDegree_mul_dsCoeffInFram-and-1-more.md#frag-98205ed6) · `src/New/Spanning/Bessel/SchurBound.lean`
-- [`norm_adjugate_le`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/05-norm_adjugate_le.md#frag-4cbbc104) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
-- [`isBoundedInCell_of_inv_le_gramDiscReal`](../../../../New/Spanning/Bessel/OpenCellBound.lean/03-isBoundedInCell_of_inv_le_gramDiscReal.md#frag-56bda308) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`firstMinimum_mul_le_hom`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/04-firstMinimum_mul_le_hom.md#frag-73d20e81) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`exists_isIntBounded_sub_map`](../../../Adelic/AutomorphicForms/Cuspidality.lean/14-exists_isIntBounded_sub_map.md#frag-930bddd7) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`weylNormSq_det_smul_weylRep_mulVec_weylEval_le`](../../../../New/UpperBound/Size/ShortColumns.lean/10-weylNormSq_det_smul_weylRep_mulVec_weylEval_le.md#frag-9c41d8de) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`isIntBounded_adelicCoords`](../../../Adelic/AutomorphicForms/Cuspidality.lean/06-adelicCoords_gram-and-5-more.md#frag-af23af2b) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`sq_norm_fromCols_le`](../../../../New/Appendix/DiscreteSeries/PositionGroup.lean/27-sq_norm_fromCols_le.md#frag-b7eb333b) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`IsCutBessel.norm_le_of_mem_positionBall`](../../../../New/Spanning/Frames/RealBandLimits.lean/16-IsCutBessel.norm_le_of_mem_positionBall.md#frag-ceba0004) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`exists_isIntBounded_sub_map`](../../../Adelic/AutomorphicForms/Cuspidality.lean/14-exists_isIntBounded_sub_map.md#frag-930bddd7) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`exists_dilation`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/04-exists_dilation.md#frag-dba634e4) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`sq_norm_fromCols_le`](../../../../New/Appendix/DiscreteSeries/PositionGroup.lean/27-sq_norm_fromCols_le.md#frag-b7eb333b) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`firstMinimum_mul_le_hom`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/04-firstMinimum_mul_le_hom.md#frag-73d20e81) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 - [`l2_opNorm_le_pow_four`](../../../../New/Spanning/Bessel/OpenCellBound.lean/02-l2_opNorm_le_pow_four-and-1-more.md#frag-f209473a) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`isBoundedInCell_of_inv_le_gramDiscReal`](../../../../New/Spanning/Bessel/OpenCellBound.lean/03-isBoundedInCell_of_inv_le_gramDiscReal.md#frag-56bda308) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 - [`New.RealPlace.exists_real_coordinates`](../../../../New/Spanning/Bessel/SobolevBound.lean/06-New.RealPlace.exists_real_coordinates.md#frag-f4401307) · `src/New/Spanning/Bessel/SobolevBound.lean`
-- [`RealPlaceSizes.gauge`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/44-RealPlaceSizes.gauge.md#frag-05586070) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`New.RealPlace.norm_frameMatrix_le_of_isBoundedInCell`](../../../../New/Spanning/Bessel/SobolevBound.lean/08-New.RealPlace.norm_frameMatrix_le_of_isBoundedInCell.md#frag-062d79e6) · `src/New/Spanning/Bessel/SobolevBound.lean`
-- [`New.RealPlace.hasDerivWords_integral`](../../../../New/Spanning/Bessel/SobolevBound.lean/18-New.RealPlace.hasDerivWords_integral.md#frag-308fdca3) · `src/New/Spanning/Bessel/SobolevBound.lean`
+- [`IsCutBessel.norm_le_of_mem_positionBall`](../../../../New/Spanning/Frames/RealBandLimits.lean/16-IsCutBessel.norm_le_of_mem_positionBall.md#frag-ceba0004) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`norm_adjugate_le`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/05-norm_adjugate_le.md#frag-4cbbc104) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`weylNormSq_det_smul_weylRep_mulVec_weylEval_le`](../../../../New/UpperBound/Size/ShortColumns.lean/10-weylNormSq_det_smul_weylRep_mulVec_weylEval_le.md#frag-9c41d8de) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`HCParam.IsKHighest.norm_apply_le_mul_norm`](../../../DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean/14-HCParam.IsKHighest.norm_apply_le_mul_norm.md#frag-a7bda0bb) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`IsBoundedInCell.mul_oneSubNormSqInvCorner_le`](../../../../New/Spanning/Bessel/GramSection.lean/19-IsBoundedInCell.mul_oneSubNormSqInvCorner_le.md#frag-b3dc5d5d) · `src/New/Spanning/Bessel/GramSection.lean`
 - [`New.norm_le_of_besselLength_gramSection_mul_le`](../../../../New/Spanning/Bessel/OpenCellBound.lean/07-New.norm_le_of_besselLength_gramSection_mul_le.md#frag-3f8dc5ed) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 - [`New.BesselSystem.lintegral_indicator_mul_enorm_sq_le`](../../../../New/Spanning/Bessel/OpenCellBound.lean/12-New.BesselSystem.lintegral_indicator_mul_enorm_sq_le.md#frag-908b9a8f) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`HCParam.IsKHighest.norm_apply_le_mul_norm`](../../../DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean/14-HCParam.IsKHighest.norm_apply_le_mul_norm.md#frag-a7bda0bb) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`New.RealPlace.norm_frameMatrix_le_of_isBoundedInCell`](../../../../New/Spanning/Bessel/SobolevBound.lean/08-New.RealPlace.norm_frameMatrix_le_of_isBoundedInCell.md#frag-062d79e6) · `src/New/Spanning/Bessel/SobolevBound.lean`
 - [`New.RealPlace.norm_convolutionWeight_le`](../../../../New/Spanning/Bessel/SobolevBound.lean/17-New.RealPlace.norm_convolutionWeight_le.md#frag-b311a441) · `src/New/Spanning/Bessel/SobolevBound.lean`
-- [`IsBoundedInCell.mul_oneSubNormSqInvCorner_le`](../../../../New/Spanning/Bessel/GramSection.lean/19-IsBoundedInCell.mul_oneSubNormSqInvCorner_le.md#frag-b3dc5d5d) · `src/New/Spanning/Bessel/GramSection.lean`
+- [`New.RealPlace.hasDerivWords_integral`](../../../../New/Spanning/Bessel/SobolevBound.lean/18-New.RealPlace.hasDerivWords_integral.md#frag-308fdca3) · `src/New/Spanning/Bessel/SobolevBound.lean`
+- [`RealPlaceSizes.gauge`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/44-RealPlaceSizes.gauge.md#frag-05586070) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`exists_mem_dyadicShell`](../../../../New/Spanning/Frames/RealShells.lean/06-exists_mem_dyadicShell.md#frag-c7366cc7) · `src/New/Spanning/Frames/RealShells.lean`
 <!-- /frag:links -->
 

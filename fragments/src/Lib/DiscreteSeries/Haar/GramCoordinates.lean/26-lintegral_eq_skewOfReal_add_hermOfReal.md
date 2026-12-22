@@ -51,7 +51,7 @@ content_hash: 9587f8f774af
 ## 1 · `lintegral_eq_skewOfReal_add_hermOfReal` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e8162542b05e noted=e8162542b05e -->

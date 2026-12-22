@@ -40,18 +40,18 @@ content_hash: 9a77d1aeb146
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
-- [`degreePart_one`](11-degreePart_one.md#frag-512c41b0)
 - [`degreePart_apply`](09-degreePart_apply.md#frag-70acedd3)
-- [`trace_shift_mul`](14-trace_shift_mul.md#frag-846d46a1)
 - [`degreePart_eq_zero`](10-degreePart_eq_zero.md#frag-ac5f719b)
+- [`degreePart_one`](11-degreePart_one.md#frag-512c41b0)
 - [`degreePart_two_ratCoordMatrix_mul`](12-degreePart_two_ratCoordMatrix_mul.md#frag-bf76b407)
+- [`trace_shift_mul`](14-trace_shift_mul.md#frag-846d46a1)
 <!-- /frag:links -->
 
 <a id="frag-da80e5c7"></a>
 ## 1 · `degreePart` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bbc584ac6f2d noted=bbc584ac6f2d -->

@@ -41,16 +41,16 @@ content_hash: e2faf54c092d
 
 **Used by:**
 - [`norm_realFrameGram_le_mul`](20-realFrameGram_eq_frameMatrix_mul-and-1-more.md#frag-351fb368)
-- [`norm_Φ_frameProducts_sub_le`](../../Unfolding/Packing.lean/10-norm_-_frameProducts_sub_le.md#frag-a4358ac5) · `src/New/Spanning/Unfolding/Packing.lean`
 - [`besselLength_le_of_dual`](35-besselLength_le_of_dual.md#frag-cce82366)
 - [`RealPlaceSizes.norm_le_of_mem_productDifferences`](../../Frames/RealPlaceGauge.lean/32-RealPlaceSizes.norm_le_of_mem_productDifferences.md#frag-d5d626a0) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`norm_Φ_frameProducts_sub_le`](../../Unfolding/Packing.lean/10-norm_-_frameProducts_sub_le.md#frag-a4358ac5) · `src/New/Spanning/Unfolding/Packing.lean`
 <!-- /frag:links -->
 
 <a id="frag-2f868719"></a>
 ## 1 · `norm_inner_J₁_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f84b1f410be8 noted=f84b1f410be8 -->

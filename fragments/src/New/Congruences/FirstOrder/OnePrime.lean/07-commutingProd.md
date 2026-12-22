@@ -38,18 +38,18 @@ content_hash: 85ccf755f48d
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`commutingProd_sum`](09-commutingProd_sum.md#frag-3b0cf28f)
-- [`familyCoeff_empty`](12-familyCoeff_empty.md#frag-58077999)
-- [`familyCoeff`](10-familyCoeff.md#frag-5f35ae6c)
-- [`exists_familyCoeff_eq_mul`](13-exists_familyCoeff_eq_mul.md#frag-ca930071)
 - [`commutingProd_update`](08-commutingProd_update.md#frag-d9f97616)
+- [`commutingProd_sum`](09-commutingProd_sum.md#frag-3b0cf28f)
+- [`familyCoeff`](10-familyCoeff.md#frag-5f35ae6c)
+- [`familyCoeff_empty`](12-familyCoeff_empty.md#frag-58077999)
+- [`exists_familyCoeff_eq_mul`](13-exists_familyCoeff_eq_mul.md#frag-ca930071)
 <!-- /frag:links -->
 
 <a id="frag-816f867e"></a>
 ## 1 · `commutingProd` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=222c53b7674d noted=222c53b7674d -->

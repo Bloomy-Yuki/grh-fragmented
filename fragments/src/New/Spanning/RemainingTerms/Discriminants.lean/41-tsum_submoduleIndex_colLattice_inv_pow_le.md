@@ -56,7 +56,7 @@ content_hash: 739c5d7d2f3f
 ## 1 · `tsum_submoduleIndex_colLattice_inv_pow_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1e2574937d3c noted=1e2574937d3c -->

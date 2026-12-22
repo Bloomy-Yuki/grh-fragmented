@@ -50,15 +50,15 @@ content_hash: c38018ecf459
 - [`inv_mul_mem_of_orbitPoint_eq`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/18-inv_mul_mem_of_orbitPoint_eq.md#frag-dbcd38ab) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`sum_headSumNormSq_le_fiberPairing`](15-sum_headSumNormSq_le_fiberPairing.md#frag-8ede98e5)
 - [`PlaceData.fiberPairing_orbitPoint`](04-PlaceData.fiberPairing_orbitPoint.md#frag-a110d282)
+- [`sum_headSumNormSq_le_fiberPairing`](15-sum_headSumNormSq_le_fiberPairing.md#frag-8ede98e5)
 <!-- /frag:links -->
 
 <a id="frag-4b08928e"></a>
 ## 1 · `mul_inv_mem_besselH_of_orbitPoint_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=04aff82827d0 noted=04aff82827d0 -->

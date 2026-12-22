@@ -51,8 +51,8 @@ content_hash: ab72d66d57e2
 - [`comap_apply_lt_one_iff`](../../Places/GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-e09b1d08) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`IsIwahoriEigen.eq_of_localArtin_eq`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/08-IsIwahoriEigen.eq_of_localArtin_eq.md#frag-1111ae90) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`exists_isTameUnit`](38-exists_isTameUnit.md#frag-546a88f7)
+- [`IsIwahoriEigen.eq_of_localArtin_eq`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/08-IsIwahoriEigen.eq_of_localArtin_eq.md#frag-1111ae90) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 <!-- /frag:links -->
 
 <a id="frag-145420fe"></a>

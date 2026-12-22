@@ -46,7 +46,7 @@ content_hash: 7028a344faba
 ## 1 · `quotientNatMap_mk` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e5bb7bbb02f9 noted=e5bb7bbb02f9 -->

@@ -64,7 +64,7 @@
 | 52 | [`New.Period.xi_pow_dvd_of_algebraMap_BPlus_dvd`](52-New.Period.xi_pow_dvd_of_algebraMap_BPlus_dvd.md) | lemma | 1099–1113 | — | — | ⬜ | *not described yet* |
 | 53 | [`New.Period.exists_Ainf_eq_of_contraction`](53-New.Period.exists_Ainf_eq_of_contraction.md) | lemma | 1116–1193 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Ainf.lean](../Ainf.lean/README.md)
+**Uses files:** [`src/Lib/PadicHodge/PeriodRings/Ainf.lean`](../Ainf.lean/README.md)
 
-**Used by files:** [GenericFibre.lean](../../../PadicComparison/HodgeTate/GenericFibre.lean/README.md) · [DeRhamPeriods.lean](../DeRhamPeriods.lean/README.md)
+**Used by files:** [`src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`](../../../PadicComparison/HodgeTate/GenericFibre.lean/README.md) · [`src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`](../DeRhamPeriods.lean/README.md)
 <!-- /frag:index -->

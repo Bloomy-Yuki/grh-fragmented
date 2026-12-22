@@ -33,7 +33,7 @@
 | 21 | [`New.Variety.trace_twistedWeylRep_inv`](21-New.Variety.trace_twistedWeylRep_inv.md) | lemma | 648–661 | — | — | ⬜ | *not described yet* |
 | 22 | [`New.Variety.exists_isCoefficientSystem`](22-New.Variety.exists_isCoefficientSystem.md) | lemma | 664–746 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [WeylCharacterFormula.lean](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/README.md) · [SchurNorm.lean](../../../GLn/SchurModule/SchurNorm.lean/README.md) · [DefiniteTrace.lean](../../TraceFormula/DefiniteTrace.lean/README.md) · [MarkedDefiniteSums.lean](../../TraceFormula/MarkedDefiniteSums.lean/README.md) · [TestFunction.lean](../../TraceFormula/TestFunction.lean/README.md) · [Lefschetz.lean](../Lefschetz.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/README.md) · [`src/Lib/GLn/SchurModule/SchurNorm.lean`](../../../GLn/SchurModule/SchurNorm.lean/README.md) · [`src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`](../../TraceFormula/DefiniteTrace.lean/README.md) · [`src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`](../../TraceFormula/MarkedDefiniteSums.lean/README.md) · [`src/Lib/Shimura/TraceFormula/TestFunction.lean`](../../TraceFormula/TestFunction.lean/README.md) · [`src/Lib/Shimura/Transfer/Lefschetz.lean`](../Lefschetz.lean/README.md)
 
-**Used by files:** [SeedRepresentation.lean](../../../GaloisRep/Main/SeedRepresentation.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Main/SeedRepresentation.lean`](../../../GaloisRep/Main/SeedRepresentation.lean/README.md)
 <!-- /frag:index -->

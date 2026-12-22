@@ -49,12 +49,12 @@ content_hash: f777045df3de
 - [`reduceFamily_ofSplitPlace`](25-reduceFamily_ofSplitPlace.md#frag-e979c911)
 
 **Used by:**
-- [`reduceFamily_liftResidue`, `liftResidue_mem_supportedOn`](40-liftResidue_mem_supportedOn-and-1-more.md#frag-07e7ac40)
-- [`liftResidue`](39-liftResidue.md#frag-5c7cc126)
-- [`DescentPair.exists_reductionGL_eq_submatrix_of_blockFn_ne_zero`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/23-DescentPair.exists_reductionGL_eq_submatrix_of_blockFn_ne_ze.md#frag-6fe6f0fe) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`reduceLatticeStabilizerH_surjective`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/29-reduceLatticeStabilizerH_surjective-and-1-more.md#frag-7705c16e) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
-- [`exists_isPointLift`](../../../../New/OneLift/TestedForms.lean/03-exists_isPointLift.md#frag-e3031a54) · `src/New/OneLift/TestedForms.lean`
 - [`relIndex_levelOf`](27-relIndex_levelOf.md#frag-fd788cd7)
+- [`liftResidue`](39-liftResidue.md#frag-5c7cc126)
+- [`liftResidue_mem_supportedOn`, `reduceFamily_liftResidue`](40-liftResidue_mem_supportedOn-and-1-more.md#frag-4e4a2114)
+- [`DescentPair.exists_reductionGL_eq_submatrix_of_blockFn_ne_zero`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/23-DescentPair.exists_reductionGL_eq_submatrix_of_blockFn_ne_ze.md#frag-6fe6f0fe) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`exists_isPointLift`](../../../../New/OneLift/TestedForms.lean/03-exists_isPointLift.md#frag-e3031a54) · `src/New/OneLift/TestedForms.lean`
+- [`reduceLatticeStabilizerH_surjective`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/29-reduceLatticeStabilizerH_surjective-and-1-more.md#frag-7705c16e) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
 <!-- /frag:links -->
 
 <a id="frag-af551788"></a>

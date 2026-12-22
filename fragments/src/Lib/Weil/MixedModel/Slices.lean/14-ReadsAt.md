@@ -41,20 +41,20 @@ content_hash: 9242e02c173f
 - [`ReadsAt.lift`](12-ReadsAt.lift.md#frag-a9cfe178)
 
 **Used by:**
-- [`slice_localDatum`](19-slice_localDatum.md#frag-05f25adc)
-- [`ReadsAt.psi_apply`](15-ReadsAt.psi_apply.md#frag-1136e64f)
-- [`ReadsAt.homSlice_localDatum`](26-ReadsAt.homSlice_localDatum.md#frag-1428af14)
-- [`ReadsAt.sliceDatum_eq_prod_setIntegral_smul`](18-ReadsAt.sliceDatum_eq_prod_setIntegral_smul.md#frag-25e557ad)
-- [`ReadsAt.hasIntegralConductor_psi`](16-ReadsAt.hasIntegralConductor_psi.md#frag-531a24c1)
 - [`exists_lineTerm_localDatum`](../../../SiegelWeil/Tower/LineGaussSums.lean/20-exists_lineTerm_localDatum.md#frag-560d85b1) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`ReadsAt.psi_apply`](15-ReadsAt.psi_apply.md#frag-1136e64f)
+- [`ReadsAt.hasIntegralConductor_psi`](16-ReadsAt.hasIntegralConductor_psi.md#frag-531a24c1)
+- [`ReadsAt.sliceDatum_eq_prod_setIntegral_smul`](18-ReadsAt.sliceDatum_eq_prod_setIntegral_smul.md#frag-25e557ad)
+- [`slice_localDatum`](19-slice_localDatum.md#frag-05f25adc)
 - [`ReadsAt.setIntegral_psi_mul`](24-ReadsAt.setIntegral_psi_mul.md#frag-cfb54b7c)
+- [`ReadsAt.homSlice_localDatum`](26-ReadsAt.homSlice_localDatum.md#frag-1428af14)
 <!-- /frag:links -->
 
 <a id="frag-3ce72ff0"></a>
 ## 1 · `ReadsAt.ψ` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=28c5bd8a2105 noted=28c5bd8a2105 -->

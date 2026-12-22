@@ -43,9 +43,9 @@ content_hash: b2d45ad4a9d4
 - [`star_toAdele`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-f0020a54) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`exists_hasWeight_of_prod_eq_one`](36-exists_hasWeight_of_prod_eq_one.md#frag-b90d9a7d)
 - [`HasWeight.exists_pow_eq_prod`](43-HasWeight.exists_pow_eq_prod.md#frag-491f333c)
 - [`exists_conj`](44-exists_conj.md#frag-a245e354)
-- [`exists_hasWeight_of_prod_eq_one`](36-exists_hasWeight_of_prod_eq_one.md#frag-b90d9a7d)
 - [`exists_tameChar_invAvatar_eq`](../../../../New/Congruences/Selmer/ClassSums.lean/15-exists_tameChar_invAvatar_eq.md#frag-deb1a793) · `src/New/Congruences/Selmer/ClassSums.lean`
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: b2d45ad4a9d4
 ## 1 · `exists_unitary_of_mem_rationalU1` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=16ae86ffd917 noted=16ae86ffd917 -->

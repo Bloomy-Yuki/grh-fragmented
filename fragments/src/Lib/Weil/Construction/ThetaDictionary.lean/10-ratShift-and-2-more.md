@@ -40,28 +40,28 @@ content_hash: 7d595eb3f5b3
 - [`realImage`](../ThetaJets.lean/08-realImage.md#frag-45726507) · `src/Lib/Weil/Construction/ThetaJets.lean`
 
 **Used by:**
-- [`signedShift`](18-signedShift.md#frag-076a498f)
-- [`Space.entireTheta_rho`](33-Space.entireThetaHom_apply-and-3-more.md#frag-34be6901)
-- [`IsThetaFunction.ratShift`, `ratShift_neg_ratShift`, `ratPhase_swap`](../FourierInversion.lean/07-relIndex_map_nsmul_toAddSubgroup-and-3-more.md#frag-3648865f) · `src/Lib/Weil/Construction/FourierInversion.lean`
-- [`Space.exists_smul_entireTheta_vacElem_eq`](../FourierInversion.lean/19-Space.exists_smul_entireTheta_vacElem_eq.md#frag-6918a529) · `src/Lib/Weil/Construction/FourierInversion.lean`
-- [`Space.range_apply_finVec_eq_range_ratShift_entireTheta`](34-Space.range_apply_finVec_eq_range_ratShift_entireTheta.md#frag-6cb95603)
-- [`ratShift_comm`](12-ratShift_comm.md#frag-7a62b5ab)
-- [`exists_mul_vacElem_integral_bounded`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/13-exists_mul_vacElem_integral_bounded.md#frag-7aaba4f1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`ratShift_neg_ratShift`, `IsThetaFunction.ratShift`, `ratPhase_swap`](../FourierInversion.lean/07-relIndex_map_nsmul_toAddSubgroup-and-3-more.md#frag-65fa43a6) · `src/Lib/Weil/Construction/FourierInversion.lean`
 - [`IsThetaFunction.sum_ratShift_sum_signedShift`](../FourierInversion.lean/18-IsThetaFunction.sum_ratShift_sum_signedShift.md#frag-92e5e2db) · `src/Lib/Weil/Construction/FourierInversion.lean`
-- [`normalizedShift_realImage`](25-normalizedShift_realImage.md#frag-9564ca92)
-- [`signedShift_apply`](19-signedShift_apply.md#frag-977f05d3)
+- [`Space.exists_smul_entireTheta_vacElem_eq`](../FourierInversion.lean/19-Space.exists_smul_entireTheta_vacElem_eq.md#frag-fb8303f9) · `src/Lib/Weil/Construction/FourierInversion.lean`
 - [`ratShift_zero`, `ratShift_ratShift`, `ratRiemannForm_swap`](11-ratShift_zero-and-2-more.md#frag-b17b5901)
+- [`ratShift_comm`](12-ratShift_comm.md#frag-7a62b5ab)
+- [`signedShift`](18-signedShift.md#frag-076a498f)
+- [`signedShift_apply`](19-signedShift_apply.md#frag-977f05d3)
+- [`normalizedShift_realImage`](25-normalizedShift_realImage.md#frag-9564ca92)
+- [`Space.entireTheta_rho`](33-Space.entireThetaHom_apply-and-3-more.md#frag-34be6901)
+- [`Space.range_apply_finVec_eq_range_ratShift_entireTheta`](34-Space.range_apply_finVec_eq_range_ratShift_entireTheta.md#frag-6cb95603)
+- [`exists_mul_vacElem_integral_bounded`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/13-exists_mul_vacElem_integral_bounded.md#frag-7aaba4f1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`exp_ratRiemannForm`](14-exp_ratRiemannForm.md#frag-8979b43c)
+- [`semichar_finiteImage_add`](20-semichar_finiteImage_add.md#frag-ef64f5fd)
 - [`exists_semichar_finiteImage_eq_neg_one_zpow`](28-exists_semichar_finiteImage_eq_neg_one_zpow.md#frag-45c4f249)
-- [`exp_ratRiemannForm`](14-exp_ratRiemannForm.md#frag-7a4f7f39)
-- [`semichar_finiteImage_add`](20-semichar_finiteImage_add.md#frag-8f367ce4)
-- [`dualLattice_fockForm_le_realLattice`](39-dualLattice_fockForm_le_realLattice.md#frag-be473a1d)
 - [`isAppellHumbert_realLattice`](38-isAppellHumbert_realLattice.md#frag-c64c1408)
-- [`mem_star_smul_idealLattice_iff`](17-mem_star_smul_idealLattice_iff.md#frag-0b49bdf8)
-- [`ratPhase_add_left`, `ratPhase_smul_left`, `ratPhase_eq`, `ratPhase_add_right`](15-ratPhase_eq-and-3-more.md#frag-14bea2b8)
+- [`dualLattice_fockForm_le_realLattice`](39-dualLattice_fockForm_le_realLattice.md#frag-be473a1d)
 - [`sum_ratPhase_inv_smul`](../FourierInversion.lean/14-sum_ratPhase_inv_smul.md#frag-50a828ef) · `src/Lib/Weil/Construction/FourierInversion.lean`
-- [`card_representatives_inv_smul_eq_card_star_smul`](../FourierInversion.lean/16-card_representatives_inv_smul_eq_card_star_smul.md#frag-65e5e633) · `src/Lib/Weil/Construction/FourierInversion.lean`
-- [`mem_idealLattice_iff_ratPhase`](16-mem_idealLattice_iff_ratPhase.md#frag-94e15b3f)
 - [`sum_ratPhase_star_smul`](../FourierInversion.lean/15-sum_ratPhase_star_smul.md#frag-a6ed52db) · `src/Lib/Weil/Construction/FourierInversion.lean`
+- [`card_representatives_inv_smul_eq_card_star_smul`](../FourierInversion.lean/16-card_representatives_inv_smul_eq_card_star_smul.md#frag-65e5e633) · `src/Lib/Weil/Construction/FourierInversion.lean`
+- [`ratPhase_eq`, `ratPhase_add_right`, `ratPhase_add_left`, `ratPhase_smul_left`](15-ratPhase_eq-and-3-more.md#frag-dba32969)
+- [`mem_idealLattice_iff_ratPhase`](16-mem_idealLattice_iff_ratPhase.md#frag-94e15b3f)
+- [`mem_star_smul_idealLattice_iff`](17-mem_star_smul_idealLattice_iff.md#frag-0b49bdf8)
 <!-- /frag:links -->
 
 <a id="frag-be75cef0"></a>

@@ -47,7 +47,7 @@ content_hash: c296624f8c5e
 ## 1 · `q_ratPlace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ee814c06cbb9 noted=ee814c06cbb9 -->

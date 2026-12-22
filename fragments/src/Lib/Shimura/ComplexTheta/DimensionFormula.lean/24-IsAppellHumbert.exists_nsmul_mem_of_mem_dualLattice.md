@@ -49,7 +49,7 @@ content_hash: 30786e7c1b09
 ## 1 · `IsAppellHumbert.exists_nsmul_mem_of_mem_dualLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a948baf28073 noted=a948baf28073 -->

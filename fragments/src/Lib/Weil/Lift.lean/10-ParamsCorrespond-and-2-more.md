@@ -41,27 +41,27 @@ content_hash: 2f3b27caf2a8
 - [`IsJointHarmonic`](../../DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 
 **Used by:**
-- [`FitsParams`](../../../New/UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`paramsCorrespond_leftPair`](../../../New/UpperBound/Objects/Parameters.lean/49-paramsCorrespond_leftPair.md#frag-03d72558) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`ParamsCorrespond.isEdge_jointHarmonic`](25-ParamsCorrespond.isEdge_jointHarmonic.md#frag-09e5f250)
-- [`ParamsCorrespond.prod_eq_smul_jointHarmonic`](12-ParamsCorrespond.prod_eq_smul_jointHarmonic.md#frag-12076125)
-- [`paramsCorrespond_neg_gridParam_insert_first`](../../../New/UpperBound/Objects/Parameters.lean/48-paramsCorrespond_neg_gridParam_insert_first.md#frag-16657d43) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`paramsCorrespond_paramY`](../../../New/UpperBound/Objects/RowChain.lean/07-paramsCorrespond_paramY.md#frag-23c6a594) · `src/New/UpperBound/Objects/RowChain.lean`
-- [`LValueData.fitsParams_descentPair`](../../../New/OneLift/HeckeValues/CharacterLift.lean/26-LValueData.fitsParams_descentPair.md#frag-3537a6a4) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`ParamsCorrespond.isMatch`, `ParamsCorrespond.neg`, `ParamsCorrespond.symm`, `isJointHarmonic_jointHarmonicAt`](11-ParamsCorrespond.isMatch-and-3-more.md#frag-41f6573a)
-- [`paramsCorrespond_descentPair`](../../../New/UpperBound/Objects/Rows.lean/42-paramsCorrespond_descentPair.md#frag-7f4a0e0b) · `src/New/UpperBound/Objects/Rows.lean`
-- [`le_div_two_add_of_paramsCorrespond`](../../../New/Determinant/AuxiliaryForms/LastPath.lean/09-le_div_two_add_of_paramsCorrespond.md#frag-9833f47a) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`paramsCorrespond_of_isHCParam`](../../GaloisRep/Main/ThetaLift.lean/08-paramsCorrespond_of_isHCParam.md#frag-a6b9fd3a) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`exists_isLiftWeight_isHCParam`](../../../New/Determinant/AuxiliaryForms/LastPath.lean/11-exists_isLiftWeight_isHCParam.md#frag-a8a707cf) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`paramsCorrespond_grid`](../../../New/UpperBound/Objects/Parameters.lean/47-paramsCorrespond_grid.md#frag-abeedbb2) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`paramsCorrespond_grid_succ_right`](../../../New/UpperBound/Objects/Parameters.lean/46-paramsCorrespond_grid_succ_right.md#frag-d11420fa) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`paramsCorrespond_grid_succ_left`](../../../New/UpperBound/Objects/Parameters.lean/44-paramsCorrespond_grid_succ_left.md#frag-e646c08b) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`isEdgeFamily_of_paramsCorrespond`](../Seesaw.lean/06-isEdgeFamily_of_paramsCorrespond.md#frag-e80d72bc) · `src/Lib/Weil/Seesaw.lean`
 - [`New.IsHCParam.paramsCorrespond_iff`](../CompactLift/DefiniteThetaLift.lean/03-New.IsHCParam.paramsCorrespond_iff.md#frag-eda5c460) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
+- [`ParamsCorrespond.isMatch`, `ParamsCorrespond.symm`, `ParamsCorrespond.neg`, `isJointHarmonic_jointHarmonicAt`](11-ParamsCorrespond.isMatch-and-3-more.md#frag-41f6573a)
+- [`ParamsCorrespond.prod_eq_smul_jointHarmonic`](12-ParamsCorrespond.prod_eq_smul_jointHarmonic.md#frag-12076125)
+- [`ParamsCorrespond.isEdge_jointHarmonic`](25-ParamsCorrespond.isEdge_jointHarmonic.md#frag-09e5f250)
+- [`isEdgeFamily_of_paramsCorrespond`](../Seesaw.lean/06-isEdgeFamily_of_paramsCorrespond.md#frag-e80d72bc) · `src/Lib/Weil/Seesaw.lean`
+- [`le_div_two_add_of_paramsCorrespond`](../../../New/Determinant/AuxiliaryForms/LastPath.lean/09-le_div_two_add_of_paramsCorrespond.md#frag-9833f47a) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`exists_isLiftWeight_isHCParam`](../../../New/Determinant/AuxiliaryForms/LastPath.lean/11-exists_isLiftWeight_isHCParam.md#frag-a8a707cf) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`LValueData.fitsParams_descentPair`](../../../New/OneLift/HeckeValues/CharacterLift.lean/26-LValueData.fitsParams_descentPair.md#frag-3537a6a4) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`FitsParams`](../../../New/UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`paramsCorrespond_grid_succ_left`](../../../New/UpperBound/Objects/Parameters.lean/44-paramsCorrespond_grid_succ_left.md#frag-e646c08b) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`paramsCorrespond_grid_succ_right`](../../../New/UpperBound/Objects/Parameters.lean/46-paramsCorrespond_grid_succ_right.md#frag-d11420fa) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`paramsCorrespond_grid`](../../../New/UpperBound/Objects/Parameters.lean/47-paramsCorrespond_grid.md#frag-abeedbb2) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`paramsCorrespond_neg_gridParam_insert_first`](../../../New/UpperBound/Objects/Parameters.lean/48-paramsCorrespond_neg_gridParam_insert_first.md#frag-a264a5a7) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`paramsCorrespond_leftPair`](../../../New/UpperBound/Objects/Parameters.lean/49-paramsCorrespond_leftPair.md#frag-03d72558) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`paramsCorrespond_paramY`](../../../New/UpperBound/Objects/RowChain.lean/07-paramsCorrespond_paramY.md#frag-23c6a594) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`paramsCorrespond_descentPair`](../../../New/UpperBound/Objects/Rows.lean/42-paramsCorrespond_descentPair.md#frag-7f4a0e0b) · `src/New/UpperBound/Objects/Rows.lean`
 - [`New.exists_smul_schurCoeffPoly_eq_jointHarmonic`](../CompactLift/DefiniteThetaLift.lean/04-New.exists_smul_schurCoeffPoly_eq_jointHarmonic.md#frag-b0d13fc8) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
-- [`gridHarmonic`](../../../New/UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1f1c35a6) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`New.exists_lift_ofAlgForm_eq_smul`](../CompactLift/DefiniteThetaLift.lean/05-New.exists_lift_ofAlgForm_eq_smul.md#frag-34d677bf) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`isThetaLift_thetaKernel`](../CompactLift/DefiniteThetaLift.lean/07-isThetaLift_thetaKernel.md#frag-614e688c) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
+- [`gridHarmonic`](../../../New/UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1f1c35a6) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`harmonicY`](../../../New/UpperBound/Objects/RowChain.lean/05-harmonicY.md#frag-68db77c8) · `src/New/UpperBound/Objects/RowChain.lean`
 <!-- /frag:links -->
 

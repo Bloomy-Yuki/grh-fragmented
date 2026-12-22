@@ -66,8 +66,10 @@ content_hash: 1340ff865fec
 - [`IsPathDatum.sum_lastPathPairing_omega_invariant`](32-IsPathDatum.sum_lastPathPairing_omega_invariant.md#frag-cb2535f2)
 - [`exists_linearMap_chain_eq_apply_pure`](../../../UpperBound/Objects/LiftChains.lean/07-exists_linearMap_chain_eq_apply_pure.md#frag-0b267cba) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`classIntegral`](../../../../Lib/Adelic/Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`classIntegral_sum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/22-classIntegral_sum.md#frag-168773f2) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`lastPathPairing_lastPathChain_mem_smoothInvariants`](33-lastPathPairing_lastPathChain_mem_smoothInvariants.md#frag-a26f8e5e)
 - [`card_tuplesOn_edges_le`](../PathData.lean/45-card_tuplesOn_edges_le.md#frag-dd41f3df) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`classIntegral_mem_nsmul`](../../../../Lib/Adelic/Hecke/ClassSums.lean/14-card_classes_eq_classSum-and-1-more.md#frag-3ee4c418) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`IsPathDatum.sum_lastPathPairing_mul_level`](34-IsPathDatum.sum_lastPathPairing_mul_level.md#frag-6a8ef583)
 
 **Used by:**
@@ -242,7 +244,7 @@ TODO(agent): one line saying what this block is.
 
 end LastPathPairingTerms
 ```
-<sub>`frag:d4816b52` · L974–1059 · uses [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`tuplesOn`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-7e697bf2), [`last`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-30a3e58d), [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`lastPathLevel`](24-lastPathLevel.md#frag-38fec8f9), [`New.TensorChain`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae), [`LastPathFiniteDatum`](14-LastPathVector-and-3-more.md#frag-f430748d), [`pure`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-53f5f5de) +27 more</sub>
+<sub>`frag:d4816b52` · L974–1059 · uses [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`tuplesOn`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-7e697bf2), [`last`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-30a3e58d), [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`lastPathLevel`](24-lastPathLevel.md#frag-38fec8f9), [`New.TensorChain`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae), [`LastPathFiniteDatum`](14-LastPathVector-and-3-more.md#frag-f430748d), [`pure`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-53f5f5de) +29 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

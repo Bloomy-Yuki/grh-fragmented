@@ -39,11 +39,11 @@ content_hash: f2e7f15b80b2
 - [`P`](05-P-and-9-more.md#frag-5dc3fdac)
 
 **Used by:**
-- [`p_dvd_embedding_of_mem_maximalIdeal`](11-p_dvd_embedding_of_mem_maximalIdeal.md#frag-140dcb49)
-- [`p_dvd_letterConj_pow_sub`](../FrobeniusFactors.lean/19-p_dvd_letterConj_pow_sub.md#frag-1ea3a70a) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
-- [`entryFormValue_pow`](../Depth.lean/20-entryFormValue_pow.md#frag-500a2bd5) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
 - [`FrobeniusCycle.embedding_pow_q_pow`](../DefectCount.lean/06-FrobeniusCycle.embedding_pow_q_pow.md#frag-665c8df1) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`entryFormValue_pow`](../Depth.lean/20-entryFormValue_pow.md#frag-500a2bd5) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
+- [`p_dvd_letterConj_pow_sub`](../FrobeniusFactors.lean/19-p_dvd_letterConj_pow_sub.md#frag-1ea3a70a) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
 - [`frobeniusError_mul_X_mem`](../RootLemma.lean/32-frobeniusError_mul_X_mem.md#frag-8af3261a) · `src/New/UpperBound/ElementaryDivisors/RootLemma.lean`
+- [`p_dvd_embedding_of_mem_maximalIdeal`](11-p_dvd_embedding_of_mem_maximalIdeal.md#frag-140dcb49)
 <!-- /frag:links -->
 
 <a id="frag-25a96d0a"></a>

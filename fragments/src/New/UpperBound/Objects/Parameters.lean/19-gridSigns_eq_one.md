@@ -45,11 +45,11 @@ content_hash: cebb48cd445b
 - [`entrySign_eq_neg_one_pow`](../LabelsAndIndexTypes.lean/21-entrySign_eq_neg_one_pow.md#frag-40dad382) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 
 **Used by:**
+- [`exists_isLiftWeight_isHCParam`](../../../Determinant/AuxiliaryForms/LastPath.lean/11-exists_isLiftWeight_isHCParam.md#frag-a8a707cf) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`lastPathBranching`](../../../Determinant/AuxiliaryForms/LastPath.lean/14-LastPathVector-and-3-more.md#frag-289268b2) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`isBranchingPairing_lastPathBranching`](../../../Determinant/AuxiliaryForms/LastPath.lean/15-isBranchingPairing_lastPathBranching.md#frag-79e4da77) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`isStd_gridSpace_last`](../../../Determinant/AuxiliaryForms/LastPath.lean/20-isStd_gridSpace_last.md#frag-8ff72a6d) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`exists_space_isStd_of_le_and_gram_eq_of_lt`](../Rows.lean/13-exists_space_isStd_of_le_and_gram_eq_of_lt.md#frag-98c09117) · `src/New/UpperBound/Objects/Rows.lean`
-- [`exists_isLiftWeight_isHCParam`](../../../Determinant/AuxiliaryForms/LastPath.lean/11-exists_isLiftWeight_isHCParam.md#frag-a8a707cf) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 <!-- /frag:links -->
 
 <a id="frag-5a47faf8"></a>

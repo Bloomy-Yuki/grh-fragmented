@@ -45,17 +45,17 @@ content_hash: b163a6f63cbb
 - [`exists_cocycle_three_values`](11-exists_cocycle_three_values.md#frag-04a31598)
 
 **Used by:**
-- [`isRelation_ite_form`](16-isRelation_ite_form.md#frag-8570b533)
 - [`form_one_eq_zero`](13-form_one_eq_zero.md#frag-ac4b5eb1)
-- [`form_frobenius_eq`](17-form_frobenius_eq.md#frag-bafdd40f)
 - [`form_eq_zero_of_mem_inertiaGroup`](14-form_eq_zero_of_mem_inertiaGroup.md#frag-d776c249)
+- [`isRelation_ite_form`](16-isRelation_ite_form.md#frag-8570b533)
+- [`form_frobenius_eq`](17-form_frobenius_eq.md#frag-bafdd40f)
 <!-- /frag:links -->
 
 <a id="frag-34cf9cda"></a>
 ## 1 · `form_eq_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fa0adaaa8cfe noted=fa0adaaa8cfe -->

@@ -53,7 +53,7 @@ content_hash: 9cb4d050f167
 ## 1 · `two_mul_numeratorExponent` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f8572409e5a0 noted=f8572409e5a0 -->

@@ -45,8 +45,8 @@ content_hash: f5ed5cefb760
 - [`specMap`](../LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`isAffinelyCovered_algPointsOf`](16-isAffinelyCovered_algPointsOf.md#frag-84d80a35)
 - [`hasAtlas_algPointsOf`](15-hasAtlas_algPointsOf.md#frag-9d4cab9e)
+- [`isAffinelyCovered_algPointsOf`](16-isAffinelyCovered_algPointsOf.md#frag-84d80a35)
 - [`isSeparatedFunctor_algPointsOf`](12-isSeparatedFunctor_algPointsOf.md#frag-332aaadf)
 - [`exists_etaleChart_of_smooth`](14-exists_etaleChart_of_smooth.md#frag-b3364e89)
 <!-- /frag:links -->

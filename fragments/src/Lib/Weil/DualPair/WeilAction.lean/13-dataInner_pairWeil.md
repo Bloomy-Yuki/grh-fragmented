@@ -48,7 +48,7 @@ content_hash: 7d239d0668e8
 ## 1 · `dataInner_pairWeil` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=84894f33bad3 noted=84894f33bad3 -->

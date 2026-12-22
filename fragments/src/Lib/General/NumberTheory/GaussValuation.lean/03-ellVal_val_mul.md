@@ -41,16 +41,16 @@ content_hash: 781552a37177
 - [`ellVal_zero`, `norm_coe_le_one`](02-norm_coe_le_one-and-3-more.md#frag-b62f30a1)
 
 **Used by:**
-- [`gaussVal_zero_comp_C_mul_X`, `gaussVal_le_eval`](11-gaussVal_le_coeff-and-5-more.md#frag-0244f6fb)
-- [`sum_min_ellVal_sub_le`](../../../../New/Congruences/Selmer/RootsOfUnity.lean/15-sum_min_ellVal_sub_le.md#frag-19875238) · `src/New/Congruences/Selmer/RootsOfUnity.lean`
-- [`exists_forall_ellVal_eval_eq_gaussVal`](14-exists_forall_ellVal_eval_eq_gaussVal.md#frag-259dd98c)
 - [`ellAddVal`](05-ellAddVal.md#frag-2c5c612f)
-- [`ellVal_eval_eq_add_sum_roots`](21-ellVal_eval_eq_add_sum_roots.md#frag-2ef73495)
 - [`ellVal_multiset_prod`](06-ellAddVal_apply-and-9-more.md#frag-34d0f1d0)
+- [`gaussVal_le_eval`, `gaussVal_zero_comp_C_mul_X`](11-gaussVal_le_coeff-and-5-more.md#frag-410fe8f1)
+- [`exists_forall_ellVal_eval_eq_gaussVal`](14-exists_forall_ellVal_eval_eq_gaussVal.md#frag-259dd98c)
+- [`gaussVal_mul`](15-gaussVal_one-and-3-more.md#frag-c3a37be3)
+- [`ellVal_eval_eq_add_sum_roots`](21-ellVal_eval_eq_add_sum_roots.md#frag-2ef73495)
 - [`le_ellVal_geom_sum`](24-le_ellVal_geom_sum.md#frag-3d2199c9)
 - [`ellVal_le_of_norm_eq_mul_pow`](../../../../New/Congruences/Selmer/LValueSystems.lean/15-ellVal_le_of_norm_eq_mul_pow.md#frag-4dc0875a) · `src/New/Congruences/Selmer/LValueSystems.lean`
 - [`exists_boundsSelmer_ellVal_eval_le`](../../../../New/Congruences/Selmer/Line.lean/15-exists_boundsSelmer_ellVal_eval_le.md#frag-a00ebb9a) · `src/New/Congruences/Selmer/Line.lean`
-- [`gaussVal_mul`](15-gaussVal_one-and-3-more.md#frag-c3a37be3)
+- [`sum_min_ellVal_sub_le`](../../../../New/Congruences/Selmer/RootsOfUnity.lean/15-sum_min_ellVal_sub_le.md#frag-19875238) · `src/New/Congruences/Selmer/RootsOfUnity.lean`
 <!-- /frag:links -->
 
 <a id="frag-136631f7"></a>

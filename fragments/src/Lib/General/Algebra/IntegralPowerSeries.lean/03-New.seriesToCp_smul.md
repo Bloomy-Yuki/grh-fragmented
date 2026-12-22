@@ -41,15 +41,15 @@ content_hash: 4356a5b88919
 
 **Used by:**
 - [`exists_seriesToCp_eq_of_rescale_eq`](../../../CM/FormalGroup/IntegralParameter.lean/33-exists_seriesToCp_eq_of_rescale_eq.md#frag-32e08f8c) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
-- [`HasNormalForm.exists_of_norm_eq`](../../../../New/Derivatives/Divisibility/NormalForm.lean/12-HasNormalForm.exists_of_norm_eq.md#frag-baa8b3f7) · `src/New/Derivatives/Divisibility/NormalForm.lean`
 - [`norm_jet_columnDetProd_subst`](../../../../New/Derivatives/Divisibility/Count.lean/19-norm_jet_columnDetProd_subst.md#frag-c96c6173) · `src/New/Derivatives/Divisibility/Count.lean`
+- [`HasNormalForm.exists_of_norm_eq`](../../../../New/Derivatives/Divisibility/NormalForm.lean/12-HasNormalForm.exists_of_norm_eq.md#frag-baa8b3f7) · `src/New/Derivatives/Divisibility/NormalForm.lean`
 <!-- /frag:links -->
 
 <a id="frag-3de8aa1c"></a>
 ## 1 · `New.seriesToCp_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d2aab9d3c8f4 noted=d2aab9d3c8f4 -->

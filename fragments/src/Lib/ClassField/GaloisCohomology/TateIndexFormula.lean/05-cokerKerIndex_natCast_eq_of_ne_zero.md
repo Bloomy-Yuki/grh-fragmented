@@ -40,8 +40,8 @@ content_hash: e7a2a26bdd2d
 - [`cokerKerIndex_comp`](03-cokerKerIndex_comp.md#frag-f708272f)
 
 **Used by:**
-- [`New.cokerKerIndex_local_units`](../../LocalDuality/KummerFiniteness.lean/07-New.cokerKerIndex_local_units.md#frag-7836cf57) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
 - [`cokerKerIndex_natCast_eq_pow_finrank`](06-cokerKerIndex_natCast_eq_pow_finrank.md#frag-9e8af0da)
+- [`New.cokerKerIndex_local_units`](../../LocalDuality/KummerFiniteness.lean/07-New.cokerKerIndex_local_units.md#frag-7836cf57) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
 <!-- /frag:links -->
 
 <a id="frag-7886aae2"></a>

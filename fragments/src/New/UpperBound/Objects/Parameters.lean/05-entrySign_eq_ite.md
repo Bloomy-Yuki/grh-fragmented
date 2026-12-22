@@ -40,19 +40,19 @@ content_hash: 63454280aed4
 - [`entrySign_eq_neg_one_pow`](../LabelsAndIndexTypes.lean/21-entrySign_eq_neg_one_pow.md#frag-40dad382) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 
 **Used by:**
-- [`New.Data.exists_isSteep`](../../../Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/03-New.Data.exists_isSteep.md#frag-1ac43a8c) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
-- [`negCount_gridSigns`](12-negCount_gridSigns.md#frag-1f2a23fa)
-- [`three_mul_halfGap_le_abs_targetParameter_add_liftWeight`](36-three_mul_halfGap_le_abs_targetParameter_add_liftWeight.md#frag-6a641974)
 - [`New.Data.abs_targetParameter_sub_lowestKType_le_and_eq`](../../../Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/02-New.Data.abs_targetParameter_sub_lowestKType_le_and_eq.md#frag-7281c452) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
-- [`gridSigns_true_zero`](13-gridSigns_true_zero.md#frag-e7ed9e4c)
+- [`New.Data.exists_isSteep`](../../../Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/03-New.Data.exists_isSteep.md#frag-1ac43a8c) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
 - [`negCount_gridSigns_add`](../../../Determinant/Chain/ChainNorms.lean/02-negCount_gridSigns_add.md#frag-f2b1ed00) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`negCount_gridSigns`](12-negCount_gridSigns.md#frag-1f2a23fa)
+- [`gridSigns_true_zero`](13-gridSigns_true_zero.md#frag-e7ed9e4c)
+- [`three_mul_halfGap_le_abs_targetParameter_add_liftWeight`](36-three_mul_halfGap_le_abs_targetParameter_add_liftWeight.md#frag-6a641974)
 <!-- /frag:links -->
 
 <a id="frag-9743bb1f"></a>
 ## 1 · `entrySign_eq_ite` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8848c37c9bda noted=8848c37c9bda -->

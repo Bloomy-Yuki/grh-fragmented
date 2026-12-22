@@ -50,7 +50,7 @@ content_hash: 62399e2d05d2
 ## 1 · `spaceChar_rankTwist_eq_ite` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=514a4838b087 noted=514a4838b087 -->

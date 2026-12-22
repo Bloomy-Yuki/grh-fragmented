@@ -55,7 +55,7 @@ content_hash: "278894289332"
 ## 1 · `inner_formLift_adjoint` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d616c6441aa7 noted=d616c6441aa7 -->

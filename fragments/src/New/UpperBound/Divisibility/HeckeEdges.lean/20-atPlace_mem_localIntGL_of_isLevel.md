@@ -44,16 +44,16 @@ content_hash: "2298e3416261"
 - [`mem_stdLevel_iff`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-51a51d57) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`eq_of_origin_eq_of_mem_parahoric`](25-eq_of_origin_eq_of_mem_parahoric.md#frag-2055b69b)
 - [`nonempty_heckeEdges`](21-nonempty_heckeEdges.md#frag-a69b4a9b)
 - [`localGL_rationalPart_mem_localIntGL`](24-localGL_rationalPart_mem_localIntGL.md#frag-c028d4db)
+- [`eq_of_origin_eq_of_mem_parahoric`](25-eq_of_origin_eq_of_mem_parahoric.md#frag-2055b69b)
 <!-- /frag:links -->
 
 <a id="frag-32ea6285"></a>
 ## 1 · `atPlace_mem_localIntGL_of_isLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0c2b69632331 noted=0c2b69632331 -->

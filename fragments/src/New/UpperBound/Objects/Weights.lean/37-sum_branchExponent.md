@@ -51,7 +51,7 @@ content_hash: cca6b1eee052
 ## 1 · `sum_branchExponent` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f7380f7cba31 noted=f7380f7cba31 -->

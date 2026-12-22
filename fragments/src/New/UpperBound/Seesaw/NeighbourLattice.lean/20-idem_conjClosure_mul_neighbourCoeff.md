@@ -54,7 +54,7 @@ content_hash: a8624435dd05
 ## 1 · `idem_conjClosure_mul_neighbourCoeff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=62f41ecf5e00 noted=62f41ecf5e00 -->

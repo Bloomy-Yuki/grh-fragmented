@@ -38,8 +38,8 @@ content_hash: 19d75b193456
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_C_of_toLaurent_sub_invert_eq`](15-exists_C_of_toLaurent_sub_invert_eq.md#frag-705c3da6)
 - [`New.Variety.projSpace.pointClass_eq_pointClass_affinePoint`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/24-New.Variety.projSpace.pointClass_eq_pointClass_affinePoint.md#frag-a14351c2) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`exists_C_of_toLaurent_sub_invert_eq`](15-exists_C_of_toLaurent_sub_invert_eq.md#frag-705c3da6)
 <!-- /frag:links -->
 
 <a id="frag-a9f85aa9"></a>

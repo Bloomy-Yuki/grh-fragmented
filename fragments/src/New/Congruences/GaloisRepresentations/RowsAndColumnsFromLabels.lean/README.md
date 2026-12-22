@@ -33,7 +33,7 @@
 | 21 | [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md) | lemma | 699–768 | — | — | ⬜ | *not described yet* |
 | 22 | [`normalisedRep_quadratic_on_inertia`](22-normalisedRep_quadratic_on_inertia.md) | lemma | 771–799 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [AttachedRepresentations.lean](../AttachedRepresentations.lean/README.md) · [AuxiliaryPrimes.lean](../../Selmer/AuxiliaryPrimes.lean/README.md)
+**Uses files:** [`src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`](../AttachedRepresentations.lean/README.md) · [`src/New/Congruences/Selmer/AuxiliaryPrimes.lean`](../../Selmer/AuxiliaryPrimes.lean/README.md)
 
-**Used by files:** [TraceRelations.lean](../../FirstOrder/TraceRelations.lean/README.md) · [BaseLevelOfLabel.lean](../BaseLevelOfLabel.lean/README.md) · [RowsFromEigensystems.lean](../RowsFromEigensystems.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/TraceRelations.lean`](../../FirstOrder/TraceRelations.lean/README.md) · [`src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`](../BaseLevelOfLabel.lean/README.md) · [`src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`](../RowsFromEigensystems.lean/README.md)
 <!-- /frag:index -->

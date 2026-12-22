@@ -39,13 +39,13 @@ content_hash: 23e4fe800d42
 - [`submoduleIndex`](../../LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`submoduleIndex_ideleM_smul_isotropicRows_dvd`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/22-submoduleIndex_ideleM_smul_isotropicRows_dvd.md#frag-2611ecee) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`torsionIndex_dvd_submoduleIndex`](../../../../New/Spanning/RemainingTerms/OrthogonalLifts.lean/18-torsionIndex_dvd_submoduleIndex.md#frag-63a839e1) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
-- [`sublatticeDiscriminant_mul_index_sq_le`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/13-sublatticeDiscriminant_mul_index_sq_le.md#frag-86b11267) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
-- [`exists_basis_mulVec_mem_ideleM_smul`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/25-exists_basis_mulVec_mem_ideleM_smul.md#frag-97764962) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`isotropicRowsIndex_mul_dvd_submoduleIndex`](../../../../New/Spanning/RemainingTerms/OrthogonalLifts.lean/19-isotropicRowsIndex_mul_dvd_submoduleIndex.md#frag-99afde7a) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
-- [`submoduleIndex_colLattice_dvd_preimageLattice`](../../../../New/Spanning/RemainingTerms/OrthogonalLifts.lean/15-submoduleIndex_colLattice_dvd_preimageLattice.md#frag-ad0e2263) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
 - [`submoduleIndex_pairLattice_dvd_torsionIndex`](../../../../New/Spanning/RemainingTerms/Gain.lean/26-submoduleIndex_pairLattice_dvd_torsionIndex.md#frag-b8aefef5) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`submoduleIndex_ideleM_smul_isotropicRows_dvd`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/22-submoduleIndex_ideleM_smul_isotropicRows_dvd.md#frag-2611ecee) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`exists_basis_mulVec_mem_ideleM_smul`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/25-exists_basis_mulVec_mem_ideleM_smul.md#frag-97764962) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`submoduleIndex_colLattice_dvd_preimageLattice`](../../../../New/Spanning/RemainingTerms/OrthogonalLifts.lean/15-submoduleIndex_colLattice_dvd_preimageLattice.md#frag-ad0e2263) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
+- [`torsionIndex_dvd_submoduleIndex`](../../../../New/Spanning/RemainingTerms/OrthogonalLifts.lean/18-torsionIndex_dvd_submoduleIndex.md#frag-63a839e1) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
+- [`isotropicRowsIndex_mul_dvd_submoduleIndex`](../../../../New/Spanning/RemainingTerms/OrthogonalLifts.lean/19-isotropicRowsIndex_mul_dvd_submoduleIndex.md#frag-99afde7a) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
+- [`sublatticeDiscriminant_mul_index_sq_le`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/13-sublatticeDiscriminant_mul_index_sq_le.md#frag-86b11267) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-707c4c7d"></a>

@@ -47,35 +47,35 @@ content_hash: 85ce8cc04523
 
 **Used by:**
 - [`isPerfectTorsionFree_oFlatLocConst`](../../Primitive/Periods.lean/11-isPerfectTorsionFree_oFlatLocConst.md#frag-b10fd158) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`exists_faithfullyFlat_padicTest`](../AlmostDescent.lean/08-exists_faithfullyFlat_padicTest.md#frag-034106cf) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`tensorPush_quotient_ne_zero`](../AlmostDescent.lean/22-tensorPush_quotient_ne_zero.md#frag-2c83a7ff) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`isCover_of_points`](../AlmostDescent.lean/27-isCover_of_points.md#frag-2f812614) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`isPerfectTorsionFree_tilt`](../TestCovers.lean/08-isPerfectTorsionFree_tilt.md#frag-4328941c) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`hasLineFormula_locallyConstant`](../../../Cohomology/ProjectiveLine/ConstantLineFormula.lean/15-hasLineFormula_locallyConstant.md#frag-dedec35f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`pFlat_ne_zero`, `not_isUnit_pFlat`, `IsReductionMod.lTensor`](33-pFlat_ne_zero-and-2-more.md#frag-673a6bfc)
 - [`hasCrysComparison_of_etale`](../../Crystalline/ComparisonMap.lean/14-hasCrysComparison_of_etale.md#frag-756597e3) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`isSMulRegular_tensor_witt`](../AlmostDescent.lean/05-isSMulRegular_tensor_witt.md#frag-9cabf6f2) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`exists_faithfullyFlat_padicTest`](../AlmostDescent.lean/08-exists_faithfullyFlat_padicTest.md#frag-034106cf) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`tensorPush_quotient_ne_zero`](../AlmostDescent.lean/22-tensorPush_quotient_ne_zero.md#frag-92ead70e) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`isCover_of_points`](../AlmostDescent.lean/27-isCover_of_points.md#frag-2f812614) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`isAcyclicAt_perfectTilt`](../AlmostDescent.lean/31-isAcyclicAt_perfectTilt.md#frag-bf0e90ef) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`isAcyclicOnPerfect_almostCoeff`](../AlmostDescent.lean/32-isAcyclicOnPerfect_almostCoeff.md#frag-9e8730db) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`pFlat_ne_zero`, `not_isUnit_pFlat`, `IsReductionMod.lTensor`](33-pFlat_ne_zero-and-2-more.md#frag-673a6bfc)
+- [`isPerfectTorsionFree_tilt`](../TestCovers.lean/08-isPerfectTorsionFree_tilt.md#frag-4328941c) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`isLeftRegular_xi`](../../HodgeTate/GenericFibre.lean/32-isLeftRegular_xi.md#frag-b608f99d) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`IsPeriodRingPair.pFlat_smul_eq_zero`](../../Primitive/PeriodCoefficients.lean/07-IsPeriodRingPair.pFlat_smul_eq_zero.md#frag-b81b02cd) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`isAcyclicAt_perfectTilt`](../AlmostDescent.lean/31-isAcyclicAt_perfectTilt.md#frag-bf0e90ef) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`hasLineFormula_locallyConstant`](../../../Cohomology/ProjectiveLine/ConstantLineFormula.lean/15-hasLineFormula_locallyConstant.md#frag-dedec35f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d6cf10ec) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`CoeffCompBijective.periodAlg_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/13-CoeffCompBijective.periodAlg_of_almostCoeff.md#frag-bad35617) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d1f4ab1a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`exists_isReductionMod_wittOfMaxIdeal`](../../Primitive/PeriodCoefficients.lean/09-exists_isReductionMod_wittOfMaxIdeal.md#frag-0644f7a5) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`modShortExact_of_isSMulRegular_of_isReductionMod`](../../Completion.lean/10-modShortExact_of_isSMulRegular_of_isReductionMod.md#frag-0dbe9f6b) · `src/Lib/PadicComparison/Completion.lean`
-- [`HasFlatBaseChange.isBijective_of_isReductionMod`](../../Completion.lean/21-HasFlatBaseChange.isBijective_of_isReductionMod.md#frag-204097de) · `src/Lib/PadicComparison/Completion.lean`
-- [`primitivePeriodMap_isBijective`](../../Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`IsReductionMod.bijective_rTensor`](34-IsReductionMod.bijective_rTensor.md#frag-36655d62)
-- [`IsReductionMod.comp_of_exact_of_comp`](../../Primitive/Periods.lean/03-IsReductionMod.comp_of_exact_of_comp.md#frag-3f65b2d8) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`modShortExact_of_isReductionMod`](../../Completion.lean/11-modShortExact_of_isReductionMod-and-1-more.md#frag-ff42d016) · `src/Lib/PadicComparison/Completion.lean`
 - [`IsReductionMod.comp_algebraMap`](../../Completion.lean/20-IsReductionMod.comp_algebraMap.md#frag-48fe2a7e) · `src/Lib/PadicComparison/Completion.lean`
+- [`HasFlatBaseChange.isBijective_of_isReductionMod`](../../Completion.lean/21-HasFlatBaseChange.isBijective_of_isReductionMod.md#frag-4cbbd94a) · `src/Lib/PadicComparison/Completion.lean`
+- [`exists_isCompletionBijective_witt_tensor`](../../Crystalline/ComparisonMap.lean/13-exists_isCompletionBijective_witt_tensor.md#frag-eecc3f52) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`IsReductionMod.surjective`, `IsReductionMod.exact`](27-IsReductionMod.surjective-and-2-more.md#frag-5b76e0bc)
-- [`IsReductionMod.comp_wittLocConstBaseChange`](../../Primitive/Periods.lean/12-IsReductionMod.comp_wittLocConstBaseChange.md#frag-9fe3eebb) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`isSMulRegular_tensor_of_flat_mod`](38-isSMulRegular_tensor_of_flat_mod.md#frag-a48025e0)
 - [`isReductionMod_constantCoeff`](28-isReductionMod_constantCoeff.md#frag-c28065b3)
 - [`isReductionMod_constantCoeff_and_isCompleteTorsionFree`](32-isReductionMod_constantCoeff_and_isCompleteTorsionFree.md#frag-e234f6f2)
-- [`exists_isCompletionBijective_witt_tensor`](../../Crystalline/ComparisonMap.lean/13-exists_isCompletionBijective_witt_tensor.md#frag-eecc3f52) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`modShortExact_of_isReductionMod`](../../Completion.lean/11-modShortExact_of_isReductionMod-and-1-more.md#frag-ff42d016) · `src/Lib/PadicComparison/Completion.lean`
+- [`IsReductionMod.bijective_rTensor`](34-IsReductionMod.bijective_rTensor.md#frag-36655d62)
+- [`isSMulRegular_tensor_of_flat_mod`](38-isSMulRegular_tensor_of_flat_mod.md#frag-a48025e0)
+- [`exists_isReductionMod_wittOfMaxIdeal`](../../Primitive/PeriodCoefficients.lean/09-exists_isReductionMod_wittOfMaxIdeal.md#frag-0644f7a5) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`IsReductionMod.comp_of_exact_of_comp`](../../Primitive/Periods.lean/03-IsReductionMod.comp_of_exact_of_comp.md#frag-3f65b2d8) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`IsReductionMod.comp_wittLocConstBaseChange`](../../Primitive/Periods.lean/12-IsReductionMod.comp_wittLocConstBaseChange.md#frag-9fe3eebb) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`primitivePeriodMap_isBijective`](../../Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 <!-- /frag:links -->
 
 <a id="frag-5123a578"></a>

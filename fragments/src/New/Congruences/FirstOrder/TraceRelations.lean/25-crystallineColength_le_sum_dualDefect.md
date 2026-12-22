@@ -59,7 +59,7 @@ content_hash: 73a7426913f7
 ## 1 · `crystallineColength_le_sum_dualDefect` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ae0fd2f3d369 noted=ae0fd2f3d369 -->

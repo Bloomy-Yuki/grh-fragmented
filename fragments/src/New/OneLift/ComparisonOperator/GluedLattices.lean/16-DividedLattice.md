@@ -45,30 +45,30 @@ content_hash: 7b3c3e9e91cc
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`reducedInverse_mul_eq_iff`](32-reducedInverse_mul_eq_iff.md#frag-001d0fb7)
-- [`IsGlued`](26-IsGlued.md#frag-0919a024)
+- [commands](../GluedForms.lean/01-imports.md#frag-27710c65) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`norm_schur_inv_cols_le_weylGauge`](../GluedForms.lean/13-norm_schur_inv_cols_le_weylGauge.md#frag-1d198d9d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`code`](../GluedForms.lean/01-imports.md#frag-27710c65) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`DividedLattice.reduceAt_conj_eq_one`](18-DividedLattice.reduceAt_conj_eq_one.md#frag-2e7cd47e)
-- [`DividedSplitting.algFormRep_conj_block_eq_self`](../../FalseLifts/PeriodsOfFalseLifts.lean/14-DividedSplitting.algFormRep_conj_block_eq_self.md#frag-30b34e3d) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`DividedLattice.weilScalar`, `DividedLattice.reducedInverse`](17-DividedLattice.reducedInverse-and-1-more.md#frag-371fea57)
-- [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-399b7956) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`isBlockNormalised_mul_iff`](34-isBlockNormalised_mul_iff.md#frag-49658c63)
-- [`DividedLattice.exists_reducedInverse_eq`](19-DividedLattice.exists_reducedInverse_eq.md#frag-57f1701d)
-- [`productForm`](28-productForm.md#frag-5bd8c007)
 - [`weylGauge_cartanProduct_le`](../GluedForms.lean/14-weylGauge_cartanProduct_le.md#frag-6ef99819) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`exists_isGlued`](38-exists_isGlued.md#frag-864c45e4)
-- [`sum_slice_eq_zero_of_mem_falseLiftsAt`](../GluingMaps.lean/48-sum_slice_eq_zero_of_mem_falseLiftsAt.md#frag-8b638348) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`DividedLattice.reducedInverse`, `DividedLattice.weilScalar`](17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352)
+- [`DividedLattice.reduceAt_conj_eq_one`](18-DividedLattice.reduceAt_conj_eq_one.md#frag-2e7cd47e)
+- [`DividedLattice.exists_reducedInverse_eq`](19-DividedLattice.exists_reducedInverse_eq.md#frag-57f1701d)
+- [`IsGlued`](26-IsGlued.md#frag-0919a024)
 - [`IsGlued.indicator_eq_sum`](27-IsGlued.indicator_eq_sum.md#frag-9cd11dab)
+- [`productForm`](28-productForm.md#frag-5bd8c007)
+- [`reducedInverse_mul_eq_iff`](32-reducedInverse_mul_eq_iff.md#frag-001d0fb7)
+- [`isBlockNormalised_mul_iff`](34-isBlockNormalised_mul_iff.md#frag-49658c63)
+- [`exists_isGlued`](38-exists_isGlued.md#frag-9e627cc0)
 - [`glueLattice`](../GluingMaps.lean/14-glueLattice.md#frag-af6a45a4) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`isGlued_splittingV_of_isGlued`](../GluingMaps.lean/15-isGlued_splittingV_of_isGlued.md#frag-e83f23b6) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`sum_slice_eq_zero_of_mem_falseLiftsAt`](../GluingMaps.lean/48-sum_slice_eq_zero_of_mem_falseLiftsAt.md#frag-8b638348) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`DividedSplitting.algFormRep_conj_block_eq_self`](../../FalseLifts/PeriodsOfFalseLifts.lean/14-DividedSplitting.algFormRep_conj_block_eq_self.md#frag-30b34e3d) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-399b7956) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-3ebcc43a"></a>
 ## 1 · `DividedLattice` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b6f4b4473417 noted=b6f4b4473417 -->

@@ -43,18 +43,18 @@ content_hash: 8104217847b6
 - [`tateTwist`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-56d006e3) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
-- [`eventually_exists_inClass_sum_dualDefect_le`](../../FirstOrder/TraceRelations.lean/28-eventually_exists_inClass_sum_dualDefect_le.md#frag-11dd2813) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`exists_blockDiagonal_lattice`](../../FirstOrder/TraceRelations.lean/18-exists_blockDiagonal_lattice.md#frag-312cbc1f) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`sum_index_mul_defectBound_le`](../../FirstOrder/TraceRelations.lean/27-sum_index_mul_defectBound_le.md#frag-3e784149) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`ribet_columns`](../../FirstOrder/RibetElement.lean/10-ribet_columns.md#frag-417810d7) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le`](../../FitTwistsExist.lean/16-New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le.md#frag-4fa667e9) · `src/New/Congruences/FitTwistsExist.lean`
-- [`exists_blockDiagonal_lattices`](../../FirstOrder/TraceRelations.lean/19-exists_blockDiagonal_lattices.md#frag-686127f1) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`summandCoordIndexEquiv`](../../FirstOrder/TraceRelations.lean/16-summandCoordIndexEquiv.md#frag-84028532) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`eventually_exists_twistedLattice_and_block_lattices`](../../FirstOrder/RibetElement.lean/07-eventually_exists_twistedLattice_and_block_lattices.md#frag-a0921f73) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`ribet_columns`](../../FirstOrder/RibetElement.lean/10-ribet_columns.md#frag-417810d7) · `src/New/Congruences/FirstOrder/RibetElement.lean`
 - [`summandRep_some_apply`](../../FirstOrder/TraceRelations.lean/15-summandRep_some_apply.md#frag-ed902d90) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`hasJumps_localLattice_summandRep`](../../FirstOrder/TraceRelations.lean/26-hasJumps_localLattice_summandRep.md#frag-04d7c165) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`summandCoordIndexEquiv`](../../FirstOrder/TraceRelations.lean/16-summandCoordIndexEquiv.md#frag-84028532) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`exists_blockDiagonal_lattice`](../../FirstOrder/TraceRelations.lean/18-exists_blockDiagonal_lattice.md#frag-312cbc1f) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`exists_blockDiagonal_lattices`](../../FirstOrder/TraceRelations.lean/19-exists_blockDiagonal_lattices.md#frag-686127f1) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`sum_index_mul_defectBound_le`](../../FirstOrder/TraceRelations.lean/27-sum_index_mul_defectBound_le.md#frag-3e784149) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`eventually_exists_inClass_sum_dualDefect_le`](../../FirstOrder/TraceRelations.lean/28-eventually_exists_inClass_sum_dualDefect_le.md#frag-11dd2813) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le`](../../FitTwistsExist.lean/16-New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le.md#frag-4fa667e9) · `src/New/Congruences/FitTwistsExist.lean`
 - [`exists_length_le_loss_add_crystallineSelmerLength`](../../FirstOrder/RibetElement.lean/09-exists_length_le_loss_add_crystallineSelmerLength.md#frag-2036c938) · `src/New/Congruences/FirstOrder/RibetElement.lean`
 - [`blockDiagonal'_summandRep`](../../FirstOrder/TraceRelations.lean/17-blockDiagonal-_summandRep.md#frag-9e4e7602) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`hasJumps_localLattice_summandRep`](../../FirstOrder/TraceRelations.lean/26-hasJumps_localLattice_summandRep.md#frag-04d7c165) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 <!-- /frag:links -->
 
 <a id="frag-2c2b71ee"></a>

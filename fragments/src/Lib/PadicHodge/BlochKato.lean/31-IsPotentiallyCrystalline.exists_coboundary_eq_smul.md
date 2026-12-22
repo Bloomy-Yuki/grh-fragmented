@@ -49,8 +49,8 @@ content_hash: c0ced0db6656
 - [`hasJumps_of_cyclotomicGp_zpow`](../Crystalline/HodgeTateJumps.lean/21-hasJumps_of_cyclotomicGp_zpow.md#frag-973378ea) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 
 **Used by:**
-- [`crysCocycles.apply_eq_zero_of_cyclotomicGp`](32-crysCocycles.apply_eq_zero_of_cyclotomicGp.md#frag-cc2d81ba)
 - [`Period.IsPotentiallyCrystalline.cup_mem_B2_of_jump_pos`](../../ClassField/LocalDuality/CrystallineDuality.lean/29-Period.IsPotentiallyCrystalline.cup_mem_B2_of_jump_pos.md#frag-d44e328e) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`crysCocycles.apply_eq_zero_of_cyclotomicGp`](32-crysCocycles.apply_eq_zero_of_cyclotomicGp.md#frag-cc2d81ba)
 <!-- /frag:links -->
 
 <a id="frag-3b2f64df"></a>

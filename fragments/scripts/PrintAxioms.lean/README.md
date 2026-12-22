@@ -12,5 +12,5 @@
 |---|---|---|---|---|---|---|---|
 | 1 | [Imports and module setup](01-imports.md) | imports | 2–9 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Main.lean](../../src/Main.lean/README.md)
+**Uses files:** [`src/Main.lean`](../../src/Main.lean/README.md)
 <!-- /frag:index -->

@@ -46,10 +46,10 @@ content_hash: fec18b6eb893
 - [`liftIdeal_le_of_p_pow_mem`](25-liftIdeal_le_of_p_pow_mem.md#frag-d7ea6836)
 
 **Used by:**
-- [`pointsOver_raisedOrdersAtZero_nonempty`](../FewLowJumps.lean/12-pointsOver_raisedOrdersAtZero_nonempty.md#frag-4482f36a) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_jump`](../CupOrthogonalityBounds.lean/13-KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_ju.md#frag-a5f7d1d6) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 - [`killsCokernel_of_isKillingCut`](../CutExponentBounds.lean/14-killsCokernel_of_isKillingCut.md#frag-69b74ab8) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
 - [`pointsOver_longGapDepth_nonempty`](../CutExponentBounds.lean/18-pointsOver_longGapDepth_nonempty.md#frag-8d7d5948) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
-- [`KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_jump`](../CupOrthogonalityBounds.lean/13-KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_ju.md#frag-a5f7d1d6) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`pointsOver_raisedOrdersAtZero_nonempty`](../FewLowJumps.lean/12-pointsOver_raisedOrdersAtZero_nonempty.md#frag-4482f36a) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`exists_relLength_le_and_isScaledCupCoboundary`](../FewLowJumps.lean/28-exists_relLength_le_and_isScaledCupCoboundary.md#frag-d0c4b184) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 <!-- /frag:links -->
 

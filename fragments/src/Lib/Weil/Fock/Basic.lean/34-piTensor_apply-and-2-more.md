@@ -44,8 +44,8 @@ content_hash: ee0373c1d1a2
 - [`_root_.MeasurableEquiv.curry_apply_eq`](31-_root_.MeasurableEquiv.curry_apply_eq.md#frag-a8e8811c)
 
 **Used by:**
-- [`isHalfEdge_of_oscillatorPair`](../../Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-5dd51ee9) · `src/Lib/Weil/Lift.lean`
 - [`prod_mem_holomorphicData`](../../DualPair/HolomorphicData.lean/03-prod_mem_holomorphicData.md#frag-64ea4518) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
+- [`isHalfEdge_of_oscillatorPair`](../../Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-5dd51ee9) · `src/Lib/Weil/Lift.lean`
 - [`isEdge_of_isJointHarmonic`](../../Lift.lean/24-isEdge_of_isJointHarmonic.md#frag-9686c618) · `src/Lib/Weil/Lift.lean`
 - [`integral_fockInner_mul_typeKernel_ne_zero`](../../Lift.lean/22-integral_fockInner_mul_typeKernel_ne_zero.md#frag-410a406e) · `src/Lib/Weil/Lift.lean`
 <!-- /frag:links -->

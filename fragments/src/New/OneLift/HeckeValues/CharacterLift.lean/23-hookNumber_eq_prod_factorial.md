@@ -47,15 +47,15 @@ content_hash: d4f51bb28e1c
 - [`hookNumber_one_row`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/11-hookNumber_one_row.md#frag-df8f886e) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 
 **Used by:**
-- [`New.Data.exists_log_norm_inner_trivialLift_eq`](../AlgebraicPartSize.lean/09-New.Data.exists_log_norm_inner_trivialLift_eq.md#frag-517426db) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`New.Rows.exists_int_weylRep_invariant_fockPoly_eq_smul_monomial`](../../ComparisonOperator/ExchangeData.lean/36-New.Rows.exists_int_weylRep_invariant_fockPoly_eq_smul_monom.md#frag-d2ad0da4) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`New.Data.exists_log_norm_inner_trivialLift_eq`](../AlgebraicPartSize.lean/09-New.Data.exists_log_norm_inner_trivialLift_eq.md#frag-517426db) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-a4ea9b88"></a>
 ## 1 · `hookNumber_eq_prod_factorial` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=757cf24611f1 noted=757cf24611f1 -->

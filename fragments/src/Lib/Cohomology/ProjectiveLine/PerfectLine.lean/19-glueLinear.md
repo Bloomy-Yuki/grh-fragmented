@@ -51,7 +51,7 @@ content_hash: 8f667a20f559
 ## 1 · `glueLinear` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=24ad410f5f97 noted=24ad410f5f97 -->

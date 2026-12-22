@@ -39,15 +39,15 @@ content_hash: 08f83f8c404c
 - [`thetaSeries`](../DirichletTheta.lean/02-gaussianMonomial-and-3-more.md#frag-a351369c) · `src/Lib/Analytic/DirichletTheta.lean`
 
 **Used by:**
+- [`thetaTailIntegral_eq_add`](03-thetaTailIntegral_eq_add-and-1-more.md#frag-32611ab6)
 - [`norm_mollifier_le`](05-norm_integral_cpow_smul_thetaSeries_le-and-2-more.md#frag-015ed8c4)
+- [`norm_gaussianMellin_mul_LFunction_le`](07-norm_gaussianMellin_mul_LFunction_le.md#frag-e33dc988)
 - [`three_lines_bound_of_LFunction_eq_zero`](08-three_lines_bound_of_LFunction_eq_zero.md#frag-04a664dc)
 - [`eventually_rpow_lt_thetaTailIntegral`](09-eventually_rpow_lt_thetaTailIntegral.md#frag-168f6d19)
-- [`thetaTailIntegral_eq_add`](03-thetaTailIntegral_eq_add-and-1-more.md#frag-32611ab6)
 - [`sum_thetaTailIntegral_le`](22-sum_thetaTailIntegral_le.md#frag-4053a054)
-- [`norm_gaussianMellin_mul_LFunction_le`](07-norm_gaussianMellin_mul_LFunction_le.md#frag-5a0b2379)
 - [`exists_card_zero_quadTwist_le`](26-exists_card_zero_quadTwist_le.md#frag-7f63cb2c)
-- [`mollifier_differentiableOn_and_bounded`](04-mollifier_differentiableOn_and_bounded.md#frag-1b963b60)
-- [`norm_mul_mollifier_sub_le`](06-norm_mul_mollifier_sub_le.md#frag-6330c17d)
+- [`mollifier_differentiableOn_and_bounded`](04-mollifier_differentiableOn_and_bounded.md#frag-8dd3ff7b)
+- [`norm_mul_mollifier_sub_le`](06-norm_mul_mollifier_sub_le.md#frag-f8809d40)
 <!-- /frag:links -->
 
 <a id="frag-4b86a269"></a>

@@ -40,21 +40,21 @@ content_hash: 82861f74a282
 - [`exists_galConjugate`](14-exists_galConjugate.md#frag-c22a55e7)
 
 **Used by:**
-- [`CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta`](../ChowlaSelberg.lean/07-CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta.md#frag-00d794bd) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`CMLattice.complex_multiplication_theta`](../ChowlaSelberg.lean/09-CMLattice.complex_multiplication_theta.md#frag-451127b7) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`galConjugate_a₁`](16-galConjugate_a1.md#frag-57395dab)
-- [`CMLattice.prod_area_mul_norm_disc_galConjugate`](../ChowlaSelberg.lean/19-CMLattice.prod_area_mul_norm_disc_galConjugate.md#frag-6adf6815) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`CMLattice.latticeModule_galConjugate_eq_mul`](../ChowlaSelberg.lean/15-CMLattice.latticeModule_galConjugate_eq_mul.md#frag-77556591) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta`](../ChowlaSelberg.lean/07-CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta.md#frag-4b0da0e2) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`CMLattice.IsComplexMultiplicationData`](../ChowlaSelberg.lean/08-CMLattice.IsComplexMultiplicationData.md#frag-8fe5d06b) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`CMLattice.chowla_selberg`](../ChowlaSelberg.lean/20-CMLattice.chowla_selberg.md#frag-b1fc1043) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`CMLattice.complex_multiplication_theta`](../ChowlaSelberg.lean/09-CMLattice.complex_multiplication_theta.md#frag-451127b7) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`CMLattice.scaledIdeal_map_mul_galConjugate_le`](../ChowlaSelberg.lean/14-CMLattice.scaledIdeal_map_mul_galConjugate_le.md#frag-dec3432d) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`CMLattice.latticeModule_galConjugate_eq_mul`](../ChowlaSelberg.lean/15-CMLattice.latticeModule_galConjugate_eq_mul.md#frag-77556591) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`CMLattice.prod_area_mul_norm_disc_galConjugate`](../ChowlaSelberg.lean/19-CMLattice.prod_area_mul_norm_disc_galConjugate.md#frag-6adf6815) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`CMLattice.chowla_selberg`](../ChowlaSelberg.lean/20-CMLattice.chowla_selberg.md#frag-b1fc1043) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`galConjugate_a₁`](16-galConjugate_a1.md#frag-57395dab)
 <!-- /frag:links -->
 
 <a id="frag-288d0a40"></a>
 ## 1 · `galConjugate` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9edbdc891223 noted=9edbdc891223 -->

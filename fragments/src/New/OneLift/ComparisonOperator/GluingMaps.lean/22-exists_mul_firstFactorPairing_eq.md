@@ -51,8 +51,8 @@ content_hash: 793fd4dece59
 - [`firstFactorPairing_eq_mul_thirdExchangeLeftSide`](20-firstFactorPairing_eq_mul_thirdExchangeLeftSide.md#frag-36f7fc7e)
 
 **Used by:**
-- [`twistFactor_mul_firstFactorPairing`, `exists_norm_twistFactor_sq_eq`](24-exists_norm_twistFactor_sq_eq-and-4-more.md#frag-763ba3a0)
 - [`twistFactor`](23-twistFactor.md#frag-8b8753ad)
+- [`exists_norm_twistFactor_sq_eq`, `twistFactor_mul_firstFactorPairing`](24-exists_norm_twistFactor_sq_eq-and-4-more.md#frag-ca23458e)
 <!-- /frag:links -->
 
 <a id="frag-b6b74729"></a>

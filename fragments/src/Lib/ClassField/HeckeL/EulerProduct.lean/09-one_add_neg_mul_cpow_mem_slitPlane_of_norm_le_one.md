@@ -43,16 +43,16 @@ content_hash: 5a8ca06bcc02
 - [`FinPlace.one_lt_q`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-ce6d4d8c) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`eulerProd_eq_exp`](11-eulerProd_eq_exp.md#frag-ee83a386)
 - [`hasProd_eulerProd`](13-hasProd_eulerProd.md#frag-0de36a83)
 - [`eulerProd_erase`](14-eulerProd_erase.md#frag-743cc46a)
-- [`eulerProd_eq_exp`](11-eulerProd_eq_exp.md#frag-ee83a386)
 <!-- /frag:links -->
 
 <a id="frag-0843b275"></a>
 ## 1 · `one_add_neg_mul_cpow_mem_slitPlane_of_norm_le_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5b9e3b203714 noted=5b9e3b203714 -->

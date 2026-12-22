@@ -45,12 +45,12 @@ content_hash: 95e49977c7ce
 - [`formAdjoint_mul_self`, `formAdjoint_mul_vec`](08-formAdjoint_mul_self-and-5-more.md#frag-023ad59c)
 
 **Used by:**
-- [`trace_mul_eq_trace_add_sum_of_inducesOn`](13-trace_mul_eq_trace_add_sum_of_inducesOn.md#frag-3ed035f6)
-- [`lowersFlag_unique`](14-lowersFlag_unique.md#frag-50dea563)
 - [`isClosed_positionGroup`](../PositionGroup.lean/06-isClosed_positionGroup.md#frag-99f6926f) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 - [`exists_eq_of_orthogonal`](11-exists_eq_of_orthogonal.md#frag-f18fda65)
-- [`IsPosition.exists_mul_eq_frameCols_and_besselLength_le`](../../../Spanning/Bessel/LargeFunction.lean/11-IsPosition.exists_mul_eq_frameCols_and_besselLength_le.md#frag-7de835bc) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`trace_mul_eq_trace_add_sum_of_inducesOn`](13-trace_mul_eq_trace_add_sum_of_inducesOn.md#frag-3ed035f6)
+- [`lowersFlag_unique`](14-lowersFlag_unique.md#frag-50dea563)
 - [`trace_mul_eq_of_mul_initCols_eq_zero`](12-trace_mul_eq_of_mul_initCols_eq_zero.md#frag-b7a672bd)
+- [`IsPosition.exists_mul_eq_frameCols_and_besselLength_le`](../../../Spanning/Bessel/LargeFunction.lean/11-IsPosition.exists_mul_eq_frameCols_and_besselLength_le.md#frag-7de835bc) · `src/New/Spanning/Bessel/LargeFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-57b89d27"></a>

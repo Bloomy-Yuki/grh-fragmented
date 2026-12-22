@@ -54,7 +54,7 @@ content_hash: a4cd0c2369f0
 ## 1 · `liftResidue_apply_mem_levelSpace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=04196af413ff noted=04196af413ff -->

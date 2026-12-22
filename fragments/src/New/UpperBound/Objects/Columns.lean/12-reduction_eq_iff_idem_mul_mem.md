@@ -49,15 +49,15 @@ content_hash: 1664dc6d5057
 - [`idem_mul_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`sum_translate_eq_gluedDatum`](25-sum_translate_eq_gluedDatum.md#frag-3ffc7020)
 - [`exists_sub_residueOverN_mem_iff`](21-exists_sub_residueOverN_mem_iff.md#frag-eb85693f)
+- [`sum_translate_eq_gluedDatum`](25-sum_translate_eq_gluedDatum.md#frag-3ffc7020)
 <!-- /frag:links -->
 
 <a id="frag-bf9652cc"></a>
 ## 1 · `reduction_eq_iff_idem_mul_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3caa251e9352 noted=3caa251e9352 -->

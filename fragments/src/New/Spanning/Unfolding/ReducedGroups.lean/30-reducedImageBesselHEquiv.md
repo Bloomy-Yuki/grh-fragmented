@@ -52,7 +52,7 @@ content_hash: b7f761a37acd
 ## 1 · `reducedImageBesselHEquiv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8256406d940e noted=8256406d940e -->

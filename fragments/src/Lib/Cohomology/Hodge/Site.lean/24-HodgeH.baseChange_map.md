@@ -42,16 +42,16 @@ content_hash: f6036a56d804
 - [`map_pull_eq_pull_map`](../../Etale/Basic.lean/41-map_pull_eq_pull_map.md#frag-9fdbbfc1) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`New.Variety.map_scaledGraph_baseChange_cross`](../../WoodsHole.lean/03-New.Variety.map_scaledGraph_baseChange_cross.md#frag-63ac566c) · `src/Lib/Cohomology/WoodsHole.lean`
 - [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-c90e86c7) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`exists_diagonal_local_terms`](../FixedPointFormula.lean/19-exists_diagonal_local_terms.md#frag-fa4036e3) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`New.Variety.map_scaledGraph_baseChange_cross`](../../WoodsHole.lean/03-New.Variety.map_scaledGraph_baseChange_cross.md#frag-63ac566c) · `src/Lib/Cohomology/WoodsHole.lean`
 <!-- /frag:links -->
 
 <a id="frag-82ae20dd"></a>
 ## 1 · `HodgeH.baseChange_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c7acf707aa67 noted=c7acf707aa67 -->

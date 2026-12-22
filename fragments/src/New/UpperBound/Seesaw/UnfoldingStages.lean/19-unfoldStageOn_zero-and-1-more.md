@@ -41,9 +41,9 @@ content_hash: 3a0c1ce86d1e
 - [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 
 **Used by:**
+- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](../SeesawIdentity.lean/16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`exists_unfoldStage_eq_algFormCoeff_of_sourceFn`](24-exists_unfoldStage_eq_algFormCoeff_of_sourceFn.md#frag-71fd4f26)
 - [`unfoldStage_eq_zero_of_scalingGenerator`](35-unfoldStage_eq_zero_of_scalingGenerator.md#frag-7bc0094d)
-- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](../SeesawIdentity.lean/16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-8c1b5f62"></a>

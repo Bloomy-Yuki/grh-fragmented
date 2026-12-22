@@ -52,7 +52,7 @@ content_hash: 22f9d9f3569d
 ## 1 · `FrobeniusCycle.weight_defectWeight_nonpos_of_least` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0f67fa107b93 noted=0f67fa107b93 -->

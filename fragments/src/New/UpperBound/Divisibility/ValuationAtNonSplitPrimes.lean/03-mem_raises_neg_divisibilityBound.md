@@ -63,7 +63,7 @@ content_hash: 18daa0bb8fa2
 ## 1 · `mem_raises_neg_divisibilityBound` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fea8d1406602 noted=fea8d1406602 -->

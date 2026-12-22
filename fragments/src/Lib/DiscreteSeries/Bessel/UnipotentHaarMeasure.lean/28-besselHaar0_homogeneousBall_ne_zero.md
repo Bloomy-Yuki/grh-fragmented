@@ -51,7 +51,7 @@ content_hash: 43a2f9e6390d
 ## 1 · `besselHaar₀_homogeneousBall_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c5e78ef9e9b1 noted=c5e78ef9e9b1 -->

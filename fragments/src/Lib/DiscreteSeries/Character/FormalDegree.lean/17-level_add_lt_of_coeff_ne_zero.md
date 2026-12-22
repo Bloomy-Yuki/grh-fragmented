@@ -51,7 +51,7 @@ content_hash: 456e943ee95d
 ## 1 · `level_add_lt_of_coeff_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7ecbab30ec18 noted=7ecbab30ec18 -->

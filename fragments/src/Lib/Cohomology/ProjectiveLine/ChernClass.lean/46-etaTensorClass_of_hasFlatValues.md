@@ -55,7 +55,7 @@ content_hash: 8cba038831c7
 ## 1 · `etaTensorClass_of_hasFlatValues` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=54214b1185ad noted=54214b1185ad -->

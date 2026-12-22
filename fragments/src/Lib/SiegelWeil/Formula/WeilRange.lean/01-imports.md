@@ -40,15 +40,14 @@ content_hash: b4b6a175e65c
 - [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`CompleteSplitting`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Weil/DualPair/ThetaIntegrals.lean`](../../../Weil/DualPair/ThetaIntegrals.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-18dcf056"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=45c3c77e71e6 noted=45c3c77e71e6 -->
@@ -60,10 +59,7 @@ import Lib.Weil.DualPair.ThetaIntegrals
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-d40af974"></a>

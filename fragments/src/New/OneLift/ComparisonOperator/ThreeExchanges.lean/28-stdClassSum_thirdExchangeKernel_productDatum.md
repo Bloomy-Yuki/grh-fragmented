@@ -59,6 +59,8 @@ content_hash: 154527e556b2
 - [`leftSideSeries`](../LineCoordinates.lean/17-leftSideSeries.md#frag-3d372ead) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`modKernelBilin_apply`](../../../../Lib/Weil/DualPair/KernelLaws.lean/06-modKernelBilin_apply.md#frag-ff2c7a96) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`firstFactorChar_mul_upsilonU1_pow`](22-firstFactorChar_mul_upsilonU1_pow.md#frag-89e32c10)
+- [`mul_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/40-classSum_comm-and-2-more.md#frag-62c85a4f) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`classSum_sum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-de94f5ae) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`modKernel`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`modKernel_sum_left`](../../../../Lib/Weil/DualPair/KernelLaws.lean/16-modKernel_sum_left.md#frag-8b5c1103) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`modKernel_reindex`](../../../../Lib/Weil/DualPair/KernelLaws.lean/25-modKernel_reindex.md#frag-75ab385e) · `src/Lib/Weil/DualPair/KernelLaws.lean`
@@ -193,7 +195,7 @@ TODO(agent): one line saying what this block is.
     simp [← ext_iff, Prod.ext_iff, funext_iff, New.U.sum, regroupEquiv, Matrix.one_apply]
     aesop (add simp regroupEquiv)
 ```
-<sub>`frag:f51cc626` · L887–923 · uses [`leftSideSeries`](../LineCoordinates.lean/17-leftSideSeries.md#frag-3d372ead), [`modKernelStdSpace`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-ad496f2b), [`modKernelBilin_apply`](../../../../Lib/Weil/DualPair/KernelLaws.lean/06-modKernelBilin_apply.md#frag-ff2c7a96), [`thirdExchangeKernel`](20-thirdExchangeKernel.md#frag-eaad09d7), [`firstFactorChar_mul_upsilonU1_pow`](22-firstFactorChar_mul_upsilonU1_pow.md#frag-89e32c10), [`modKernel`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704), [`modKernel_sum_left`](../../../../Lib/Weil/DualPair/KernelLaws.lean/16-modKernel_sum_left.md#frag-8b5c1103), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789) +17 more</sub>
+<sub>`frag:f51cc626` · L887–923 · uses [`leftSideSeries`](../LineCoordinates.lean/17-leftSideSeries.md#frag-3d372ead), [`modKernelStdSpace`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-ad496f2b), [`modKernelBilin_apply`](../../../../Lib/Weil/DualPair/KernelLaws.lean/06-modKernelBilin_apply.md#frag-ff2c7a96), [`thirdExchangeKernel`](20-thirdExchangeKernel.md#frag-eaad09d7), [`firstFactorChar_mul_upsilonU1_pow`](22-firstFactorChar_mul_upsilonU1_pow.md#frag-89e32c10), [`mul_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/40-classSum_comm-and-2-more.md#frag-62c85a4f), [`classSum_sum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-de94f5ae), [`modKernel`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

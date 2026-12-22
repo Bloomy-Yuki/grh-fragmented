@@ -46,15 +46,15 @@ content_hash: 18d03f20cb88
 - [`IsGoodAt`](../../ThetaModuli/PELThetaTori.lean/08-IsGoodAt.md#frag-5b7f7773) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
 **Used by:**
-- [`exists_pel`](18-exists_pel.md#frag-5cbad584)
 - [`exists_forall_dvd_exists_isSafeGoodPEL`](17-exists_forall_dvd_exists_isSafeGoodPEL.md#frag-9733c997)
+- [`exists_pel`](18-exists_pel.md#frag-5cbad584)
 <!-- /frag:links -->
 
 <a id="frag-a4f4373b"></a>
 ## 1 · `IsSafeGoodPEL` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=71b704df4bad noted=71b704df4bad -->

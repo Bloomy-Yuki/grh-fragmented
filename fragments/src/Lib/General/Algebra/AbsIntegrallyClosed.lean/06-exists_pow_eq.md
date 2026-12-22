@@ -40,20 +40,20 @@ content_hash: 0b8b54be80f4
 - [`IsAbsIntegrallyClosed`](02-frobPow-and-2-more.md#frag-bc7e9f28)
 
 **Used by:**
+- [`exists_locallyConstant_eq_sub_of_pow_eq_mul`](../../../Cohomology/ProperBaseChange/LineCharts.lean/14-exists_locallyConstant_eq_sub_of_pow_eq_mul.md#frag-31e3cc2d) · `src/Lib/Cohomology/ProperBaseChange/LineCharts.lean`
+- [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../../../Cohomology/ProperBaseChange/Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-69d0c1ad) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`exists_isQuadraticStep`](../../../GaloisRep/Main/QuadraticStep.lean/19-exists_isQuadraticStep.md#frag-16e0a10b) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 - [`exists_dvd_pow_and_pow_dvd`](../../../PadicComparison/CrystallineFrobenius.lean/10-exists_dvd_pow_and_pow_dvd.md#frag-1f5a5c5a) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`untilt_surjective_of_isAbsIntegrallyClosed`](../../../PadicHodge/PeriodRings/AxTheorem.lean/09-untilt_surjective_of_isAbsIntegrallyClosed.md#frag-20ed59f3) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
-- [`exists_locallyConstant_eq_sub_of_pow_eq_mul`](../../../Cohomology/ProperBaseChange/LineCharts.lean/14-exists_locallyConstant_eq_sub_of_pow_eq_mul.md#frag-31e3cc2d) · `src/Lib/Cohomology/ProperBaseChange/LineCharts.lean`
-- [`New.Selmer.exists_isAuxPrimeDataAt`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/10-New.Selmer.exists_isAuxPrimeDataAt.md#frag-32714a6c) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
-- [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../../../Cohomology/ProperBaseChange/Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-69d0c1ad) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`exists_compatible_roots`](../../../PadicComparison/Descent/TestCategory.lean/22-exists_compatible_roots.md#frag-ada60d44) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`untilt_surjective_of_isAbsIntegrallyClosed`](../../../PadicHodge/PeriodRings/AxTheorem.lean/09-untilt_surjective_of_isAbsIntegrallyClosed.md#frag-20ed59f3) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
+- [`New.Selmer.exists_isAuxPrimeDataAt`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/10-New.Selmer.exists_isAuxPrimeDataAt.md#frag-32714a6c) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-21a745a1"></a>
 ## 1 · `exists_pow_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aa1f6fe782c1 noted=aa1f6fe782c1 -->

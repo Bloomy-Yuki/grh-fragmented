@@ -38,8 +38,8 @@ content_hash: 218bccabf270
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`evalGL_labelChar_map`](../../Shintani/LiftingGreenCharacters.lean/12-evalGL_labelChar_map.md#frag-bbcb4358) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`greenTau_eq`](22-greenTau_eq.md#frag-bc4b7e35)
+- [`evalGL_labelChar_map`](../../Shintani/LiftingGreenCharacters.lean/12-evalGL_labelChar_map.md#frag-bbcb4358) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-58a5191e"></a>

@@ -38,14 +38,14 @@ content_hash: 64a5d5602b03
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`isHeckeFunction_doubleCoset`](15-isHeckeFunction_doubleCoset.md#frag-eee5e6c3)
 - [`hasFiniteType_of_isLevel`](../../Reduction/DefiniteClassSums.lean/06-hasFiniteType_of_isLevel.md#frag-14308542) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
 - [`isLocalMatching_shintani`](../../../GaloisRep/BaseChange/ShintaniLift.lean/08-isLocalMatching_shintani.md#frag-3129dbb8) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
-- [`finite_range_inter_support`](../../../Shimura/TraceFormula/MarkedDefiniteSums.lean/08-finite_range_inter_support.md#frag-45885f5f) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
-- [`exists_finset_coverMultiplicity_dvd_pow`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/08-exists_finset_coverMultiplicity_dvd_pow.md#frag-67c07d55) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
-- [`cutPoints`](../../../../New/UpperBound/Seesaw/Cut.lean/06-cutPoints.md#frag-8b21d353) · `src/New/UpperBound/Seesaw/Cut.lean`
-- [`New.Variety.finite_isSignedFrame_classes`](../../../Shimura/TraceFormula/DefiniteTrace.lean/08-New.Variety.finite_isSignedFrame_classes.md#frag-ca73edd8) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
 - [`avatarCompatAt_of_type_eq_zero`](../../../PadicHodge/Characters.lean/49-avatarCompatAt_of_type_eq_zero.md#frag-e93235d4) · `src/Lib/PadicHodge/Characters.lean`
-- [`isHeckeFunction_doubleCoset`](15-isHeckeFunction_doubleCoset.md#frag-eee5e6c3)
+- [`New.Variety.finite_isSignedFrame_classes`](../../../Shimura/TraceFormula/DefiniteTrace.lean/08-New.Variety.finite_isSignedFrame_classes.md#frag-ca73edd8) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
+- [`finite_range_inter_support`](../../../Shimura/TraceFormula/MarkedDefiniteSums.lean/08-finite_range_inter_support.md#frag-45885f5f) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`cutPoints`](../../../../New/UpperBound/Seesaw/Cut.lean/06-cutPoints.md#frag-8b21d353) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`exists_finset_coverMultiplicity_dvd_pow`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/08-exists_finset_coverMultiplicity_dvd_pow.md#frag-67c07d55) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
 <!-- /frag:links -->
 
 <a id="frag-525a584e"></a>

@@ -51,7 +51,7 @@ content_hash: b4538ce204a9
 ## 1 · `realPairWeil_vacVector` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=37bc16f7c37d noted=37bc16f7c37d -->

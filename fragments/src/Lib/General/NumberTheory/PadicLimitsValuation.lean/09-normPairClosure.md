@@ -39,19 +39,19 @@ content_hash: 045a56553887
 - [`quadInt`](../../../CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
+- [`mem_normPairClosure_of_pow_eq_one`](../../../CM/FormalGroup/FormalParameter.lean/02-mem_normPairClosure_of_pow_eq_one-and-3-more.md#frag-707fd286) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`mem_integralSeriesRing_of_mem_normPairClosure`](../../../CM/Integrality/LogTheta.lean/17-mem_integralSeriesRing_of_mem_normPairClosure.md#frag-ad3a3a60) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`rescale_translatedY_mem_of_mem_normPairClosure`](../../../CM/Integrality/LogTheta.lean/18-rescale_translatedY_mem_of_mem_normPairClosure.md#frag-a3d943e7) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`expSubst_sub_rescale_mem`](../../../CM/Integrality/LogTheta.lean/19-expSubst_sub_rescale_mem.md#frag-889a8a86) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`mem_normPairClosure_of_pow_eq`](10-mem_normPairClosure_of_pow_eq.md#frag-11e0fba5)
 - [`prod_rescale_theta_mem`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/23-prod_rescale_theta_mem.md#frag-30b4c979) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
-- [`mem_normPairClosure_of_pow_eq_one`](../../../CM/FormalGroup/FormalParameter.lean/02-mem_normPairClosure_of_pow_eq_one-and-3-more.md#frag-707fd286) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
-- [`expSubst_sub_rescale_mem`](../../../CM/Integrality/LogTheta.lean/19-expSubst_sub_rescale_mem.md#frag-889a8a86) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`rescale_translatedY_mem_of_mem_normPairClosure`](../../../CM/Integrality/LogTheta.lean/18-rescale_translatedY_mem_of_mem_normPairClosure.md#frag-a3d943e7) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`mem_integralSeriesRing_of_mem_normPairClosure`](../../../CM/Integrality/LogTheta.lean/17-mem_integralSeriesRing_of_mem_normPairClosure.md#frag-ad3a3a60) · `src/Lib/CM/Integrality/LogTheta.lean`
 <!-- /frag:links -->
 
 <a id="frag-e0fcbcba"></a>
 ## 1 · `normPairClosure` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=02e76deb71ff noted=02e76deb71ff -->

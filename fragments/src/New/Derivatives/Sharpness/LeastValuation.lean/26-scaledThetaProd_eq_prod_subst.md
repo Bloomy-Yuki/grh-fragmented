@@ -54,7 +54,7 @@ content_hash: 69ac73b37b67
 ## 1 · `scaledThetaProd_eq_prod_subst` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=54a609ac4c06 noted=54a609ac4c06 -->

@@ -46,7 +46,7 @@
 | 34 | [`exists_comp_eq_and_eq_of_sectionCount_eq`](34-exists_comp_eq_and_eq_of_sectionCount_eq.md) | lemma | 901–995 | — | — | ⬜ | *not described yet* |
 | 35 | [`New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup`](35-New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup.md) | lemma | 998–1109 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [KernelReduction.lean](../KernelReduction.lean/README.md) · [UniversalFamily.lean](../../IntegralModel/UniversalFamily.lean/README.md)
+**Uses files:** [`src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`](../KernelReduction.lean/README.md) · [`src/Lib/Shimura/IntegralModel/UniversalFamily.lean`](../../IntegralModel/UniversalFamily.lean/README.md)
 
-**Used by files:** [TowerExistence.lean](../../IntegralModel/TowerExistence.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/IntegralModel/TowerExistence.lean`](../../IntegralModel/TowerExistence.lean/README.md)
 <!-- /frag:index -->

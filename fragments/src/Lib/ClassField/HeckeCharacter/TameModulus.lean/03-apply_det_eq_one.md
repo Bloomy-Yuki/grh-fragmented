@@ -53,7 +53,7 @@ content_hash: e0076f44a4d4
 ## 1 · `apply_det_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f4d76e7da449 noted=f4d76e7da449 -->

@@ -42,8 +42,8 @@ content_hash: e1c6ab7f6e4f
 - [`New.Variety.ResiduePlace.residueValue`](03-New.Variety.ResiduePlace.residueValue.md#frag-d8f0cfee)
 
 **Used by:**
-- [`New.Variety.ResiduePlace.valueMap`](06-New.Variety.ResiduePlace.valueMap.md#frag-96fe71b6)
 - [`New.Variety.ResiduePlace.extendedIdeal_le_ker_residueValue_comp`](05-New.Variety.ResiduePlace.extendedIdeal_le_ker_residueValue_c.md#frag-975d39a6)
+- [`New.Variety.ResiduePlace.valueMap`](06-New.Variety.ResiduePlace.valueMap.md#frag-96fe71b6)
 - [`New.Variety.ResiduePlace.baseRingMap_valueMap_mk`](07-New.Variety.ResiduePlace.baseRingMap_valueMap_mk.md#frag-e1478956)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: e1c6ab7f6e4f
 ## 1 · `New.Variety.ResiduePlace.residueValue_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9b47a369d751 noted=9b47a369d751 -->

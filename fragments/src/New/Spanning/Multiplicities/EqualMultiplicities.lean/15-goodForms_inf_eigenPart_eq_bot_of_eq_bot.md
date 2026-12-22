@@ -54,7 +54,7 @@ content_hash: fb3b24e0870a
 ## 1 · `goodForms_inf_eigenPart_eq_bot_of_eq_bot` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=27e1b0b87199 noted=27e1b0b87199 -->

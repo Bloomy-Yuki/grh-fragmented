@@ -48,27 +48,27 @@ content_hash: ec353d87d364
 - [`exists_locConst_eq_const`](30-exists_locConst_eq_const.md#frag-61905323)
 
 **Used by:**
-- [`etaOneClass_eq_zero_of_hasUniversalPoints`](../ProjectiveLine/ConstantLineFormula.lean/07-etaOneClass_eq_zero_of_hasUniversalPoints.md#frag-2473c8de) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`etaOneClass`](../ProjectiveLine/ConstantLineFormula.lean/03-etaOneClass.md#frag-3ee0a4d7) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`isFiniteLerayHirsch_of_retract`](../../PadicComparison/Duality/LineIntegration.lean/28-isFiniteLerayHirsch_of_retract.md#frag-4c88847d) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`hasLineFormula_of_lerayHirsch_ne_zero`](../ProjectiveLine/ConstantLineFormula.lean/14-hasLineFormula_of_lerayHirsch_ne_zero.md#frag-58df4113) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst`](../ProjectiveLine/ConstantLineFormula.lean/06-comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst.md#frag-5b03c5c1) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`zerosEquiv`](../../PadicComparison/Duality/LineIntegration.lean/03-zerosEquiv.md#frag-9f510dae) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`etaOneClass_eq_zero_of_hasUniversalPoints`](../ProjectiveLine/ConstantLineFormula.lean/07-etaOneClass_eq_zero_of_hasUniversalPoints.md#frag-9faec28f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`hasUniversalPoints_structurePt`](../ProjectiveLine/ConstantLineFormula.lean/09-hasUniversalPoints_structurePt.md#frag-fe337466) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`hasLineFormula_of_lerayHirsch_ne_zero`](../ProjectiveLine/ConstantLineFormula.lean/14-hasLineFormula_of_lerayHirsch_ne_zero.md#frag-58df4113) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`hasLineFormula_locallyConstant`](../ProjectiveLine/ConstantLineFormula.lean/15-hasLineFormula_locallyConstant.md#frag-a96d34a7) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`isTestCohomEquiv_baseChangeTransition`](../SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-c686dcaa) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [`IdealFamily.constToZeros`](41-IdealFamily.constToZeros.md#frag-c6a3dfbe)
-- [`isFiniteLerayHirsch_topPoints_of_surjective`](../../PadicComparison/Duality/LineIntegration.lean/30-isFiniteLerayHirsch_topPoints_of_surjective.md#frag-e4e6b198) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`isFiniteLerayHirsch_principal_open`](../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-ff996b0c) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`zerosEquiv`](../../PadicComparison/Duality/LineIntegration.lean/03-zerosEquiv.md#frag-9f510dae) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`ComparedTheory`](../../PadicComparison/Duality/LineIntegration.lean/18-ComparedTheory.md#frag-f80e9b25) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`isFiniteLerayHirsch_iff_of_isCohomEquiv`](../../PadicComparison/Duality/LineIntegration.lean/27-isFiniteLerayHirsch_iff_of_isCohomEquiv.md#frag-fd0eb7e0) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`hasUniversalPoints_structurePt`](../ProjectiveLine/ConstantLineFormula.lean/09-hasUniversalPoints_structurePt.md#frag-fe337466) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`isFiniteLerayHirsch_principal_open`](../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-ff996b0c) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isFiniteLerayHirsch_of_retract`](../../PadicComparison/Duality/LineIntegration.lean/28-isFiniteLerayHirsch_of_retract.md#frag-4c88847d) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`isFiniteLerayHirsch_topPoints_of_surjective`](../../PadicComparison/Duality/LineIntegration.lean/30-isFiniteLerayHirsch_topPoints_of_surjective.md#frag-e4e6b198) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-2195e6c8"></a>
 ## 1 · `Theory.locallyConstant` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d94e4540fbb8 noted=d94e4540fbb8 -->

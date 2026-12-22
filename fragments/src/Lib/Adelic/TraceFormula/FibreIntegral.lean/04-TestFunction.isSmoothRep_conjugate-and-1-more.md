@@ -36,13 +36,14 @@ content_hash: 1c00590a41d8
 **Source:** [`src/Lib/Adelic/TraceFormula/FibreIntegral.lean` L53–70](../../../../../../src/Lib/Adelic/TraceFormula/FibreIntegral.lean#L53-L70) · **File overview:** [FibreIntegral.lean](README.md)
 
 **Depends on:**
+- [`IsSmoothRep`](../../Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`TestFunction.conjugate`](02-TestFunction.conjugate.md#frag-c733df44)
 - [`TestFunction.translate`](../TestFunction.lean/04-TestFunction.translate.md#frag-b057dc30) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 
 **Used by:**
-- [`TestFunction.sum_compactMean_conjugate_eq_zero`](17-TestFunction.sum_compactMean_conjugate_eq_zero.md#frag-52ad9f7c)
 - [`TestFunction.eval_apply`](05-TestFunction.eval_apply-and-3-more.md#frag-78ffcc09)
+- [`TestFunction.sum_compactMean_conjugate_eq_zero`](17-TestFunction.sum_compactMean_conjugate_eq_zero.md#frag-52ad9f7c)
 <!-- /frag:links -->
 
 <a id="frag-1cbe07dd"></a>
@@ -62,7 +63,7 @@ instance TestFunction.isSmoothRep_conjugate [WeaklyLocallyCompactSpace G] (j : �
     ((j.continuous.prodMk j.continuous).tendsto' 1 1 (Prod.ext (map_one j) (map_one j))).eventually
       (IsSmoothRep.eventually_fixed (ρ := TestFunction.translate) f)
 ```
-<sub>`frag:1cbe07dd` · L53–59 · uses [`TestFunction.conjugate`](02-TestFunction.conjugate.md#frag-c733df44), [`TestFunction.translate`](../TestFunction.lean/04-TestFunction.translate.md#frag-b057dc30)</sub>
+<sub>`frag:1cbe07dd` · L53–59 · uses [`IsSmoothRep`](../../Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`TestFunction.conjugate`](02-TestFunction.conjugate.md#frag-c733df44), [`TestFunction.translate`](../TestFunction.lean/04-TestFunction.translate.md#frag-b057dc30)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

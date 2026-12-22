@@ -61,7 +61,7 @@ content_hash: 21fcc8b385fa
 ## 1 · `isAdmissibleCombination_arrowProduct_translatedPointDatumY` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=20fcfca569de noted=20fcfca569de -->

@@ -43,8 +43,8 @@ content_hash: 8c5beb96c039
 - [`form_mul_inv_eq`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-79991397) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`frameProducts_mul_of_mem_besselU0`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/14-frameProducts_mul_of_mem_besselU0.md#frag-ac854f20) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 - [`realFrameGram_eq_frameMatrix_mul`](../../../../New/Spanning/Bessel/Basic.lean/20-realFrameGram_eq_frameMatrix_mul-and-1-more.md#frag-f47847c3) · `src/New/Spanning/Bessel/Basic.lean`
+- [`frameProducts_mul_of_mem_besselU0`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/14-frameProducts_mul_of_mem_besselU0.md#frag-ac854f20) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 - [`frameProducts_eq_of_mem_doubleCoset`](../../../../New/Spanning/RemainingTerms/SchurOrbit.lean/03-frameProducts_eq_of_mem_doubleCoset.md#frag-f9c07dc2) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 <!-- /frag:links -->
 

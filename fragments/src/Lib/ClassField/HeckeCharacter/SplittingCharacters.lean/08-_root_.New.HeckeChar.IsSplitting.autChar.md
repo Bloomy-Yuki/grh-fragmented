@@ -48,7 +48,7 @@ content_hash: e0a72fd9acd8
 ## 1 · `_root_.New.HeckeChar.IsSplitting.autChar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fcb5f1d11c0a noted=fcb5f1d11c0a -->

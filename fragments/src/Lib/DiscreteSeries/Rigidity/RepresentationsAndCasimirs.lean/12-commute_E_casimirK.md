@@ -50,7 +50,7 @@ content_hash: 3375bb8c4840
 ## 1 · `commute_E_casimirK` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=60b53b03e853 noted=60b53b03e853 -->

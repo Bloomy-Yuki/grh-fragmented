@@ -35,16 +35,15 @@ content_hash: 41f157f47b2c
 <!-- frag:links -->
 **Source:** [`src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean` L2–62](../../../../../../src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean#L2-L62) · **File overview:** [ContinuousCocycles.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/ClassField/Places/GaloisDefs.lean`](../../Places/GaloisDefs.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-8dc68fc8"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8f6d2e1fe5e1 noted=8f6d2e1fe5e1 -->
@@ -55,10 +54,7 @@ import Lib.ClassField.Places.GaloisDefs
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-fca224f2"></a>

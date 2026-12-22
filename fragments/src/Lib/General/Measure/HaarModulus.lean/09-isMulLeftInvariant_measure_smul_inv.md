@@ -49,7 +49,7 @@ content_hash: 7cbaaab8da4a
 ## 1 · `isMulLeftInvariant_measure_smul_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=466ea50d67e9 noted=466ea50d67e9 -->

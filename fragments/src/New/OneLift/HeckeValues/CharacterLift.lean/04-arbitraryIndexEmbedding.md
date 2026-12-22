@@ -39,8 +39,8 @@ content_hash: e1446bea6154
 - [`nonempty_unit_embedding`](03-nonempty_unit_embedding.md#frag-e685ac15)
 
 **Used by:**
-- [`twistRow`](../TwistedValueHeights.lean/10-twistRow.md#frag-22ba9114) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`descentPair`](06-descentPair.md#frag-47fa366d)
+- [`twistRow`](../TwistedValueHeights.lean/10-twistRow.md#frag-22ba9114) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`testColumn`](../TwistedValueHeights.lean/11-testColumn.md#frag-592fc122) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
@@ -48,7 +48,7 @@ content_hash: e1446bea6154
 ## 1 · `arbitraryIndexEmbedding` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5965494a3986 noted=5965494a3986 -->

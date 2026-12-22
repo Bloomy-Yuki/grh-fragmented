@@ -53,10 +53,10 @@ content_hash: f6d24159e1a4
 - [`coefficientEmbedding_surjective`](../Basic.lean/20-coefficientEmbedding_surjective.md#frag-f9fa4c2e) · `src/New/Congruences/LocalLoss/Basic.lean`
 
 **Used by:**
-- [`IsMainSummandLike.sum_finrank_crysCocyclesAt_le`](../../Selmer/MainSummands.lean/08-IsMainSummandLike.sum_finrank_crysCocyclesAt_le.md#frag-15086610) · `src/New/Congruences/Selmer/MainSummands.lean`
 - [`IsConjSelfDualOfLevel.hasJumps_localLattice`](09-IsConjSelfDualOfLevel.hasJumps_localLattice.md#frag-2c6e3319)
 - [`IsConjSelfDualOfLevel.inClass_localLattice`](10-IsConjSelfDualOfLevel.inClass_localLattice.md#frag-2c796895)
 - [`hasJumps_and_inClass_localLattice`](11-hasJumps_and_inClass_localLattice.md#frag-5cc497f7)
+- [`IsMainSummandLike.sum_finrank_crysCocyclesAt_le`](../../Selmer/MainSummands.lean/08-IsMainSummandLike.sum_finrank_crysCocyclesAt_le.md#frag-15086610) · `src/New/Congruences/Selmer/MainSummands.lean`
 <!-- /frag:links -->
 
 <a id="frag-b10c0fef"></a>

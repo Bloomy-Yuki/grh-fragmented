@@ -53,7 +53,7 @@ content_hash: f68abcb4d62e
 ## 1 · `mem_range_leadingWedge_of_aeval_blockArray_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=846783935f55 noted=846783935f55 -->

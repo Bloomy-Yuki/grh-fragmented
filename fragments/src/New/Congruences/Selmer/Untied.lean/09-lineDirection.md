@@ -42,17 +42,17 @@ content_hash: 8d3221d94d0b
 - [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 
 **Used by:**
-- [`selmerOnLine`](10-selmerOnLine-and-1-more.md#frag-33dd8daa)
 - [`exists_boundsSelmer_and_eval_dvd`](../Line.lean/13-exists_boundsSelmer_and_eval_dvd.md#frag-702e2ced) · `src/New/Congruences/Selmer/Line.lean`
-- [`IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine`](20-IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine.md#frag-9a2e59b0)
 - [`exists_boundsSelmer_ellVal_eval_le`](../Line.lean/15-exists_boundsSelmer_ellVal_eval_le.md#frag-a00ebb9a) · `src/New/Congruences/Selmer/Line.lean`
+- [`selmerOnLine`](10-selmerOnLine-and-1-more.md#frag-33dd8daa)
+- [`IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine`](20-IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine.md#frag-9a2e59b0)
 <!-- /frag:links -->
 
 <a id="frag-2ba63149"></a>
 ## 1 · `lineDirection` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d8b0675f917 noted=8d8b0675f917 -->

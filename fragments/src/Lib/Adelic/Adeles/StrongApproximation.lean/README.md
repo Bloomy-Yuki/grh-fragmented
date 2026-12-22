@@ -47,7 +47,7 @@
 | 35 | [Short definitions: `instance : MeasureSpace (selfAdjoint (𝔸f E))`, `instance : IsAddHaarMeasure (volume : Measure (selfAdjoint…`](35-instance-MeasureSpace-selfAdjoint-Af-E-and-1-more.md) | definitions | 806–816 | — | — | ⬜ | *not described yet* |
 | 36 | [`New.volume_selfAdjointCodifferent_one`](36-New.volume_selfAdjointCodifferent_one.md) | lemma | 819–826 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Defs.lean](../../Unitary/Defs.lean/README.md) · [FourierTransforms.lean](../../../General/Analysis/FourierTransforms.lean/README.md) · [EmbeddingsAndDifferent.lean](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Unitary/Defs.lean`](../../Unitary/Defs.lean/README.md) · [`src/Lib/General/Analysis/FourierTransforms.lean`](../../../General/Analysis/FourierTransforms.lean/README.md) · [`src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/README.md)
 
-**Used by files:** [Ideles.lean](../../../ClassField/Places/Ideles.lean/README.md) · [AdelicFrames.lean](../../../Shimura/Uniformisation/AdelicFrames.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/Places/Ideles.lean`](../../../ClassField/Places/Ideles.lean/README.md) · [`src/Lib/Shimura/Uniformisation/AdelicFrames.lean`](../../../Shimura/Uniformisation/AdelicFrames.lean/README.md)
 <!-- /frag:index -->

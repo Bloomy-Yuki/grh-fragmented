@@ -47,26 +47,26 @@ content_hash: a5f7c09a7994
 - [`ψf_star`](../../../Adelic/Adeles/StrongApproximation.lean/14-f_star-and-1-more.md#frag-08992e0b) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 
 **Used by:**
-- [`semichar_eq_ψf`](09-semichar_eq_-f.md#frag-45d80bbc)
 - [`stdAddChar_idemAdele_mul`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/14-stdAddChar_idemAdele_mul.md#frag-48c6d6d7) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`isAdmissibleCombination_schrodingerOp_of_reduction`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/37-isAdmissibleCombination_schrodingerOp_of_reduction.md#frag-552cf96c) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
-- [`dataInner_finHeisenbergOp`](../VacuumProjections.lean/04-dataInner_finHeisenbergOp-and-4-more.md#frag-5e558ce0) · `src/Lib/Weil/Construction/VacuumProjections.lean`
-- [`adelicSum`](../AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`exists_linear_centreCoeff`](../../../SiegelWeil/Tower/LineGaussSums.lean/24-exists_linear_centreCoeff.md#frag-81370522) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`adelicSum`](../AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`forall_selfDualAddChar_mul_eq_one_iff`](05-forall_selfDualAddChar_mul_eq_one_iff.md#frag-9dd869c8)
-- [`dataInner_finHeisenbergOp_vacElem_vacElem`](../VacuumProjections.lean/24-dataInner_finHeisenbergOp_vacElem_vacElem.md#frag-b5d354f5) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`semichar_eq_ψf`](09-semichar_eq_-f.md#frag-45d80bbc)
 - [`isOfFinOrder_semichar`](10-isOfFinOrder_semichar-and-1-more.md#frag-bea6c7f6)
+- [`dataInner_finHeisenbergOp`](../VacuumProjections.lean/04-dataInner_finHeisenbergOp-and-4-more.md#frag-5e558ce0) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`dataInner_finHeisenbergOp_vacElem_vacElem`](../VacuumProjections.lean/24-dataInner_finHeisenbergOp_vacElem_vacElem.md#frag-b5d354f5) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`IsMixedLaw.apply_omega_rho_finFrameVector`](../../MixedModel/ZeroTerm.lean/17-IsMixedLaw.apply_omega_rho_finFrameVector.md#frag-c6482ef0) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`dataInner_traceChar`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/05-dataInner_traceChar.md#frag-ff0dd5aa) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`finHeisenberg`](13-finHeisenberg.md#frag-16b28c25)
+- [`isAdmissibleCombination_schrodingerOp_of_reduction`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/37-isAdmissibleCombination_schrodingerOp_of_reduction.md#frag-552cf96c) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`eq_one_of_gauss_sum_of_inert`](../FiniteCocycle.lean/13-eq_one_of_gauss_sum_of_inert.md#frag-d31f722a) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`finHeisenberg`](13-finHeisenberg.md#frag-16b28c25)
 - [`exists_gauss_sum_finProjAction`](../FiniteCocycle.lean/08-exists_gauss_sum_finProjAction.md#frag-7cc735f4) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 - [`ReadsAt.hasIntegralConductor_psi`](../../MixedModel/Slices.lean/16-ReadsAt.hasIntegralConductor_psi.md#frag-eb036352) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`selfDualAddChar_congr`](07-selfDualAddChar_eq_one_of_mem-and-1-more.md#frag-0cb23f83)
-- [`flipCoords`](../../DualPair/Flip.lean/03-flipCoords.md#frag-1f5c93d0) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`_root_.New.Space.mem_range_schrodingerCombination`](../../MixedModel/SchwartzBruhat.lean/26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-325198f3) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`_root_.New.integral_selfDualAddChar_stdLattice`](21-_root_.New.integral_selfDualAddChar_stdLattice.md#frag-791ba169)
 - [`finHeisenbergOp_comm`](../VacuumProjections.lean/18-finHeisenbergOp_comm.md#frag-84aac04a) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`flipCoords`](../../DualPair/Flip.lean/03-flipCoords.md#frag-1f5c93d0) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`_root_.New.Space.mem_range_schrodingerCombination`](../../MixedModel/SchwartzBruhat.lean/26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-325198f3) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 <!-- /frag:links -->
 
 <a id="frag-d2c492e4"></a>

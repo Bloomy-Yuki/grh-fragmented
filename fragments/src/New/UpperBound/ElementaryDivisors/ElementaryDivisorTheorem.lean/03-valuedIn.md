@@ -39,16 +39,16 @@ content_hash: e5ea9cd99602
 
 **Used by:**
 - [`mem_valuedIn`](04-mem_valuedIn.md#frag-051b5aed)
-- [`IsEdgeCondition.exists_finset_smul_top_le_range_sup_span`](44-IsEdgeCondition.exists_finset_smul_top_le_range_sup_span.md#frag-466fff61)
 - [`exists_finset_card_le_smul_top_le_sup_span`](07-exists_finset_card_le_smul_top_le_sup_span.md#frag-4e14e0e9)
 - [`IsEdgeCondition.pow_dvd_mul_sub_smul_one`](43-IsEdgeCondition.pow_dvd_mul_sub_smul_one.md#frag-e097fb7f)
+- [`IsEdgeCondition.exists_finset_smul_top_le_range_sup_span`](44-IsEdgeCondition.exists_finset_smul_top_le_range_sup_span.md#frag-466fff61)
 <!-- /frag:links -->
 
 <a id="frag-1e94ffee"></a>
 ## 1 · `valuedIn` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a511865a7f0e noted=a511865a7f0e -->

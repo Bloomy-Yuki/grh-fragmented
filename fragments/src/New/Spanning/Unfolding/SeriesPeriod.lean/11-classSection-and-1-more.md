@@ -51,13 +51,13 @@ content_hash: 086df6e5ab5f
 - [`ratEquiv_mem_unipotent`](02-ratEquiv_mem_unipotent.md#frag-eaf88b7d)
 
 **Used by:**
-- [`sourceFn_classSection`](14-sourceFn_classSection.md#frag-0924589c)
+- [`sourceFn_classSection`](14-sourceFn_classSection.md#frag-a082f426)
 - [`exists_dotProduct_besselFn_eq_integral`](15-exists_dotProduct_besselFn_eq_integral.md#frag-48f3b752)
 - [`exists_integral_besselMeasure_eq_sum`](25-exists_integral_besselMeasure_eq_sum.md#frag-a8a0e44d)
 - [`exists_integral_poincareSeries_eq_period`](27-exists_integral_poincareSeries_eq_period.md#frag-ab918dda)
-- [`integral_classCutoff_integral_mul`](16-integral_classCutoff_integral_mul.md#frag-1477598b)
-- [`exists_ratEquiv_mul_classPoint`](13-exists_ratEquiv_mul_classPoint.md#frag-24873b59)
 - [`tsum_classCutoff_realHomeomorph`](12-tsum_classCutoff_realHomeomorph.md#frag-47a183ce)
+- [`exists_ratEquiv_mul_classPoint`](13-exists_ratEquiv_mul_classPoint.md#frag-24873b59)
+- [`integral_classCutoff_integral_mul`](16-integral_classCutoff_integral_mul.md#frag-1477598b)
 - [`isCutoff_sum_classWeight`](24-isCutoff_sum_classWeight.md#frag-de8b60dd)
 <!-- /frag:links -->
 

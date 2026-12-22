@@ -40,19 +40,19 @@ content_hash: 668b80d64358
 - [`IsRelation`](05-IsRelation.md#frag-56dd6625)
 
 **Used by:**
-- [`exists_card_cocycles_le`](21-exists_card_cocycles_le.md#frag-04aae6bf)
+- [`mem_relations`](07-mem_relations.md#frag-aa2cb9c4)
+- [`finite_relations`](08-finite_relations.md#frag-7f6df0ff)
 - [`exists_splitPlaces_forall_exists_mem_relations`](20-exists_splitPlaces_forall_exists_mem_relations.md#frag-1250c8f2)
+- [`exists_card_cocycles_le`](21-exists_card_cocycles_le.md#frag-0b7593da)
 - [`reductions`](../RelationsModL.lean/03-reductions-and-1-more.md#frag-1f6e0647) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
 - [`pow_le_card_reductions_mul`](../RelationsModL.lean/05-pow_le_card_reductions_mul.md#frag-571a85d7) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
-- [`finite_relations`](08-finite_relations.md#frag-7f6df0ff)
-- [`mem_relations`](07-mem_relations.md#frag-aa2cb9c4)
 <!-- /frag:links -->
 
 <a id="frag-68488549"></a>
 ## 1 · `relations` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=624a04d07c82 noted=624a04d07c82 -->

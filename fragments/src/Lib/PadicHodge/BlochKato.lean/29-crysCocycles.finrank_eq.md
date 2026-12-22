@@ -61,9 +61,9 @@ content_hash: 0c508a430d4f
 - [`finrank_fixedFieldOf`](../../ClassField/Places/ProfiniteGalois.lean/14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-51dd5ddf) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
 
 **Used by:**
-- [`IsPotentiallyCrystalline.exists_coboundary_eq_smul`](31-IsPotentiallyCrystalline.exists_coboundary_eq_smul.md#frag-28aac951)
-- [`crysCocycles.fg`](30-crysCocycles.fg.md#frag-e08ea1f8)
 - [`Period.IsPotentiallyCrystalline.index_mul_index_dual`](../../ClassField/LocalDuality/CrystallineDuality.lean/23-Period.IsPotentiallyCrystalline.index_mul_index_dual.md#frag-fa7a4d3b) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`crysCocycles.fg`](30-crysCocycles.fg.md#frag-e08ea1f8)
+- [`IsPotentiallyCrystalline.exists_coboundary_eq_smul`](31-IsPotentiallyCrystalline.exists_coboundary_eq_smul.md#frag-28aac951)
 <!-- /frag:links -->
 
 <a id="frag-f460ad4b"></a>

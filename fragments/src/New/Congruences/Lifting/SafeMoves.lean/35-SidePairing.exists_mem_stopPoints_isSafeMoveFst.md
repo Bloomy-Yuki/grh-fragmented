@@ -56,7 +56,7 @@ content_hash: cb704cac4bf7
 ## 1 · `SidePairing.exists_mem_stopPoints_isSafeMoveFst` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e2e4b159b7b7 noted=e2e4b159b7b7 -->

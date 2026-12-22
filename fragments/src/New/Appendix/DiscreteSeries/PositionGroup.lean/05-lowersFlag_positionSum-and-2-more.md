@@ -48,9 +48,9 @@ content_hash: 458e63715ffb
 **Used by:**
 - [`IsStationary.isLaplaceDatum`](16-IsStationary.isLaplaceDatum.md#frag-654129fd)
 - [`IsStationary.period_lower_bound_of_surjective`](18-IsStationary.period_lower_bound_of_surjective.md#frag-eb91385b)
-- [`IsPosition.exists_conj_inl_eq`](25-IsPosition.exists_conj_inl_eq.md#frag-1b5a5bef)
 - [`vec_orthogonal_sub_one_mul`](07-vec_orthogonal_sub_one_mul.md#frag-3aaf9890)
 - [`formAdjoint_conj_mul`](09-formAdjoint_conj_mul.md#frag-fc567b0f)
+- [`IsPosition.exists_conj_inl_eq`](25-IsPosition.exists_conj_inl_eq.md#frag-1b5a5bef)
 <!-- /frag:links -->
 
 <a id="frag-0c595747"></a>

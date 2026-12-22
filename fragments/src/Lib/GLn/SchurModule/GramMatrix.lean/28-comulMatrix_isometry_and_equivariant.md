@@ -51,7 +51,7 @@ content_hash: 7e0828fda81f
 ## 1 · `comulMatrix_isometry_and_equivariant` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=533cf8d1a378 noted=533cf8d1a378 -->

@@ -38,8 +38,8 @@ content_hash: 20f4a44c008f
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`eq_one_of_reduceAt_eq_one`](../../../Shimura/HeckeTower/HeckeData.lean/51-eq_one_of_reduceAt_eq_one.md#frag-2c6ac158) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`Modulus.matrix_eq_iff_map_modulusResidue_eq`](../../../General/Algebra/LevelModulus.lean/08-Modulus.matrix_eq_iff_map_modulusResidue_eq.md#frag-88010c35) · `src/Lib/General/Algebra/LevelModulus.lean`
+- [`eq_one_of_reduceAt_eq_one`](../../../Shimura/HeckeTower/HeckeData.lean/51-eq_one_of_reduceAt_eq_one.md#frag-2c6ac158) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`New.Rows.span_piM`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/02-New.Rows.span_piM.md#frag-89391b2a) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 <!-- /frag:links -->
 
@@ -47,7 +47,7 @@ content_hash: 20f4a44c008f
 ## 1 · `mem_prod_finPlace_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=411a701f582b noted=411a701f582b -->

@@ -41,20 +41,20 @@ content_hash: f572bbddd2b0
 - [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`Space.CuspFrame.radicalCovered`](../Cuspidality.lean/20-Space.CuspFrame.radicalCovered.md#frag-13eea91d) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`IsIntBounded.mul`, `IsIntBounded.nsmul`, `IsIntBounded.star`](23-IsIntBounded.star-and-2-more.md#frag-4e31e912)
 - [`Reduction.IsIntBounded.mono`](../Cuspidality.lean/03-one_le_cuspConst-and-1-more.md#frag-743886b0) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`dist_le_and_mem_principalLevel_of_adeleMatrix_eq`](../Cuspidality.lean/13-dist_le_and_mem_principalLevel_of_adeleMatrix_eq.md#frag-87aa1f75) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`IsIntBounded.sub`](24-IsIntBounded.sub.md#frag-8f3b5e5d)
-- [`exists_isIntBounded_sub_map`](../Cuspidality.lean/14-exists_isIntBounded_sub_map.md#frag-930bddd7) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`isIntBounded_adelicCoords`](../Cuspidality.lean/06-adelicCoords_gram-and-5-more.md#frag-af23af2b) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`dist_le_and_mem_principalLevel_of_adeleMatrix_eq`](../Cuspidality.lean/13-dist_le_and_mem_principalLevel_of_adeleMatrix_eq.md#frag-cb5645eb) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`exists_isIntBounded_sub_map`](../Cuspidality.lean/14-exists_isIntBounded_sub_map.md#frag-930bddd7) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`Space.CuspFrame.radicalCovered`](../Cuspidality.lean/20-Space.CuspFrame.radicalCovered.md#frag-13eea91d) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`IsIntBounded.star`, `IsIntBounded.nsmul`, `IsIntBounded.mul`](23-IsIntBounded.star-and-2-more.md#frag-eb2362db)
+- [`IsIntBounded.sub`](24-IsIntBounded.sub.md#frag-8f3b5e5d)
 <!-- /frag:links -->
 
 <a id="frag-66df750c"></a>
 ## 1 · `IsIntBounded` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dd5355f64d44 noted=dd5355f64d44 -->

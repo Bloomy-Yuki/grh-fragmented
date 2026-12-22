@@ -45,15 +45,15 @@ content_hash: 3c5f729bfc40
 - [`EtaleChart.eq_comp_of_map_point_eq`](07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4d04ee1a)
 
 **Used by:**
-- [`EtaleChart.exists_locus_eq_inf`](46-EtaleChart.exists_locus_eq_inf.md#frag-47ac7382)
 - [`EtaleChart.away`](36-EtaleChart.away.md#frag-a2ddeef5)
+- [`EtaleChart.exists_locus_eq_inf`](46-EtaleChart.exists_locus_eq_inf.md#frag-47ac7382)
 <!-- /frag:links -->
 
 <a id="frag-4611ea3c"></a>
 ## 1 · `EtaleChart.restrict` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=55ecd7239721 noted=55ecd7239721 -->

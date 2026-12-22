@@ -39,7 +39,7 @@
 | 27 | [`integral_mul_norm_apply_one_mul_le`](27-integral_mul_norm_apply_one_mul_le.md) | lemma | 978–1011 | — | — | ⬜ | *not described yet* |
 | 28 | [`norm_apply_one_le_of_forall_isPeak`](28-norm_apply_one_le_of_forall_isPeak.md) | theorem | 1014–1103 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ModelFunction.lean](../../../../Lib/DiscreteSeries/Holomorphic/ModelFunction.lean/README.md) · [PeaksAwayFromCusp.lean](../../../../Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/README.md) · [ExchangeData.lean](../ExchangeData.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`](../../../../Lib/DiscreteSeries/Holomorphic/ModelFunction.lean/README.md) · [`src/Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean`](../../../../Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/README.md) · [`src/New/OneLift/ComparisonOperator/ExchangeData.lean`](../ExchangeData.lean/README.md)
 
-**Used by files:** [ProductsSpan.lean](../ProductsSpan.lean/README.md)
+**Used by files:** [`src/New/OneLift/ComparisonOperator/ProductsSpan.lean`](../ProductsSpan.lean/README.md)
 <!-- /frag:index -->

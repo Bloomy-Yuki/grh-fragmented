@@ -48,7 +48,7 @@ content_hash: 68f0eb70d852
 ## 1 · `card_residueRing_pi_dvd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=566575ada981 noted=566575ada981 -->

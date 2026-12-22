@@ -48,7 +48,7 @@ content_hash: 69e98e957510
 ## 1 · `exists_pos_le_norm_gaussianMellin` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=70acc7db47ed noted=70acc7db47ed -->

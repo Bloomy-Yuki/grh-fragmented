@@ -45,16 +45,16 @@ content_hash: fd272b32ce39
 - [`mem_upperBlocks_iff`](03-mem_upperBlocks_iff-and-4-more.md#frag-9a605b3c)
 
 **Used by:**
+- [`mem_range_radicalHom`](../../../Adelic/TraceFormula/CoprimeFactors.lean/03-mem_blockDiagonalGroup-and-1-more.md#frag-f367d8f1) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`simClassOf_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/04-simClassOf_radicalHom.md#frag-ce230c13) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
+- [`radicalHom_mul_mul_sub_mem_upperBlocks`](09-radicalHom_mul_mul_sub_mem_upperBlocks.md#frag-6baae3ab)
 - [`mem_range_splittingRadical_conj`](../../../Shimura/TraceFormula/MarkedDefiniteSums.lean/15-mem_range_splittingRadical_conj.md#frag-431b9fa7) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 - [`splittingRadical_aeval_conj`](../../../Shimura/TraceFormula/MarkedDefiniteSums.lean/16-splittingRadical_aeval_conj.md#frag-5555cb9f) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
-- [`radicalHom_mul_mul_sub_mem_upperBlocks`](09-radicalHom_mul_mul_sub_mem_upperBlocks.md#frag-6baae3ab)
-- [`simClassOf_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/04-simClassOf_radicalHom.md#frag-ce230c13) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
-- [`mem_range_radicalHom`](../../../Adelic/TraceFormula/CoprimeFactors.lean/03-mem_blockDiagonalGroup-and-1-more.md#frag-f367d8f1) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
 - [`semiconjBy_radicalHom_sub`](../../../Adelic/TraceFormula/CoprimeFactors.lean/10-semiconjBy_radicalHom_sub.md#frag-2d1676ad) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`semiconjBy_radicalHom_aeval_sub`](10-semiconjBy_radicalHom_aeval_sub.md#frag-3fe3dabc)
 - [`radicalHom_sub_eq`](../../../Adelic/TraceFormula/CoprimeFactors.lean/11-radicalHom_sub_eq.md#frag-874452a2) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`finite_tripleBlock_inter_support`](../../../Shimura/TraceFormula/MarkedDefiniteSums.lean/40-finite_tripleBlock_inter_support.md#frag-3d9acfa7) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`semiconjBy_radicalHom_aeval_sub`](10-semiconjBy_radicalHom_aeval_sub.md#frag-3fe3dabc)
 - [`exists_testFunction_eq_indicator`](../../../Adelic/TraceFormula/CoprimeFactors.lean/40-exists_testFunction_eq_indicator.md#frag-4c08b1f2) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`finite_tripleBlock_inter_support`](../../../Shimura/TraceFormula/MarkedDefiniteSums.lean/40-finite_tripleBlock_inter_support.md#frag-3d9acfa7) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-f7ee93fc"></a>

@@ -50,7 +50,7 @@ content_hash: f034cd35204c
 ## 1 · `integral_mul_sum_const_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b3f86a1fb8e4 noted=b3f86a1fb8e4 -->

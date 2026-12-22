@@ -43,9 +43,9 @@ content_hash: df0a9746801c
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`SquareLaw.card_mul_apply_fromRows_eq`](08-SquareLaw.card_mul_apply_fromRows_eq.md#frag-4b5ee3ac)
-- [`sum_tuplesOn_newEdges`](../../AuxiliaryForms/Turns.lean/09-sum_tuplesOn_newEdges.md#frag-6af0fcdc) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`sum_tuplesOn_oldEdges`](../../AuxiliaryForms/Turns.lean/08-sum_tuplesOn_oldEdges.md#frag-f43aef59) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`sum_tuplesOn_newEdges`](../../AuxiliaryForms/Turns.lean/09-sum_tuplesOn_newEdges.md#frag-6af0fcdc) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`SquareLaw.card_mul_apply_fromRows_eq`](08-SquareLaw.card_mul_apply_fromRows_eq.md#frag-4b5ee3ac)
 - [`sum_nextDatum_mul`](05-sum_nextDatum_mul.md#frag-0bbf7665)
 - [`exists_sum_matrixFourier_nextDatum_eq`](21-exists_sum_matrixFourier_nextDatum_eq.md#frag-5965cc58)
 - [`exists_triangleRep_triangleLift_eq_smul`](../TriangleLifts.lean/20-exists_triangleRep_triangleLift_eq_smul.md#frag-958b4e6b) · `src/New/Determinant/Chain/TriangleLifts.lean`

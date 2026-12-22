@@ -44,23 +44,23 @@ content_hash: d217576d7561
 - [`IsHead`](15-vecsOfSize-and-8-more.md#frag-fcbad233)
 
 **Used by:**
-- [`HasMatrixSize.mono`, `sub_mem_ofSize`](18-sub_mem_ofSize-and-4-more.md#frag-03445f4e)
-- [`exists_unit_formIntegrandL1Norm_sq_le`](../FiniteShells.lean/13-exists_unit_formIntegrandL1Norm_sq_le.md#frag-0f3622f1) · `src/New/Spanning/Frames/FiniteShells.lean`
-- [`Gauge.sectionPoint_mem_vecsOfSize_of_isNear`](../QuadricVolumes.lean/22-Gauge.sectionPoint_mem_vecsOfSize_of_isNear.md#frag-0f427076) · `src/New/Spanning/Frames/QuadricVolumes.lean`
-- [`form_mem_ofSize`, `mem_vecsOfSize_mono`](20-HasMatrixSize.mulVec-and-8-more.md#frag-11296e65)
-- [`det_mem_ofSize_of_last_row`](23-det_mem_ofSize_of_last_row.md#frag-11cef3c6)
-- [`form_sub_form_mem_ofSize`](21-form_sub_form_mem_ofSize.md#frag-22033832)
 - [`exists_lift_of_mem_closeBelow`](../Depth.lean/23-exists_lift_of_mem_closeBelow.md#frag-2e0230bc) · `src/New/Spanning/Frames/Depth.lean`
 - [`exists_unit_mem_stableProducts_of_isHead`](../Depth.lean/33-exists_unit_mem_stableProducts_of_isHead.md#frag-30572d60) · `src/New/Spanning/Frames/Depth.lean`
 - [`exists_mem_boxSet_hasMatrixSize_of_inner_ne_zero`](../FiniteDepth.lean/07-exists_mem_boxSet_hasMatrixSize_of_inner_ne_zero.md#frag-4c94eb19) · `src/New/Spanning/Frames/FiniteDepth.lean`
-- [`adjoint_apply_mem_ofSize`](24-adjoint_apply_mem_ofSize.md#frag-51cf2235)
-- [`head_entries_mem_ofSize`](../TwoGauges.lean/09-head_entries_mem_ofSize.md#frag-5b8339a9) · `src/New/Spanning/Frames/TwoGauges.lean`
-- [`leadingMinor_mem_ofSize`](../TwoGauges.lean/02-leadingMinor_mem_ofSize.md#frag-91b3baf0) · `src/New/Spanning/Frames/TwoGauges.lean`
+- [`exists_unit_formIntegrandL1Norm_sq_le`](../FiniteShells.lean/13-exists_unit_formIntegrandL1Norm_sq_le.md#frag-0f3622f1) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`HasMatrixSize.mono`, `sub_mem_ofSize`](18-sub_mem_ofSize-and-4-more.md#frag-03445f4e)
+- [`mem_vecsOfSize_mono`, `form_mem_ofSize`](20-HasMatrixSize.mulVec-and-8-more.md#frag-9a6c9523)
+- [`form_sub_form_mem_ofSize`](21-form_sub_form_mem_ofSize.md#frag-22033832)
 - [`det_mem_ofSize`](22-det_mem_ofSize.md#frag-ac889b02)
+- [`det_mem_ofSize_of_last_row`](23-det_mem_ofSize_of_last_row.md#frag-11cef3c6)
+- [`adjoint_apply_mem_ofSize`](24-adjoint_apply_mem_ofSize.md#frag-51cf2235)
 - [`skewMeasure_le_of_sub_mem_ofSize`](../QuadricVolumes.lean/08-skewMeasure_le_of_sub_mem_ofSize.md#frag-e20ee549) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`Gauge.sectionPoint_mem_vecsOfSize_of_isNear`](../QuadricVolumes.lean/22-Gauge.sectionPoint_mem_vecsOfSize_of_isNear.md#frag-0f427076) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`leadingMinor_mem_ofSize`](../TwoGauges.lean/02-leadingMinor_mem_ofSize.md#frag-91b3baf0) · `src/New/Spanning/Frames/TwoGauges.lean`
 - [`head_prod_mul_dual_mem_ofSize`](../TwoGauges.lean/06-head_prod_mul_dual_mem_ofSize.md#frag-f8ccea07) · `src/New/Spanning/Frames/TwoGauges.lean`
-- [`GaugesDifferLe.hasMatrixSize_sub_one`](../TwoGauges.lean/05-GaugesDifferLe.hasMatrixSize_sub_one.md#frag-9144ea28) · `src/New/Spanning/Frames/TwoGauges.lean`
+- [`head_entries_mem_ofSize`](../TwoGauges.lean/09-head_entries_mem_ofSize.md#frag-5b8339a9) · `src/New/Spanning/Frames/TwoGauges.lean`
 - [`GaugesDifferLe.of_succ`](../TwoGauges.lean/03-GaugesDifferLe.of_succ.md#frag-ba7a111a) · `src/New/Spanning/Frames/TwoGauges.lean`
+- [`GaugesDifferLe.hasMatrixSize_sub_one`](../TwoGauges.lean/05-GaugesDifferLe.hasMatrixSize_sub_one.md#frag-9144ea28) · `src/New/Spanning/Frames/TwoGauges.lean`
 - [`hasMatrixSize_inv_of_mem_unipotentBelow`](../TwoGauges.lean/11-hasMatrixSize_inv_of_mem_unipotentBelow.md#frag-e3af8ba4) · `src/New/Spanning/Frames/TwoGauges.lean`
 - [`hasMatrixSize_weylElem_inv`](../TwoGauges.lean/10-hasMatrixSize_weylElem_inv.md#frag-376dfe0d) · `src/New/Spanning/Frames/TwoGauges.lean`
 <!-- /frag:links -->

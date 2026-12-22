@@ -50,7 +50,7 @@ content_hash: e31dadaa5f43
 ## 1 · `IsBoundedInCell.norm_sectionMatrix_le_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd5ab4b6f94a noted=fd5ab4b6f94a -->

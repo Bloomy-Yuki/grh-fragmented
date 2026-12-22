@@ -53,7 +53,7 @@ content_hash: 473f82cf6dcd
 ## 1 · `galActionGL_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4d51df8cb12a noted=4d51df8cb12a -->

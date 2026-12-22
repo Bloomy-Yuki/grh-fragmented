@@ -46,8 +46,8 @@ content_hash: 9ed9a20a8912
 - [`v_eq_one_of_map_selfDualAddChar`](06-v_eq_one_of_map_selfDualAddChar.md#frag-223865b7)
 
 **Used by:**
-- [`exists_map_schrodingerOp`](19-exists_map_schrodingerOp.md#frag-0c820ed0)
 - [`map_omega`](18-map_omega.md#frag-6ae48ccb)
+- [`exists_map_schrodingerOp`](19-exists_map_schrodingerOp.md#frag-0c820ed0)
 <!-- /frag:links -->
 
 <a id="frag-1c2db0b8"></a>

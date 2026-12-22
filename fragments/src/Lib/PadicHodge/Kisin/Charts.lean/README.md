@@ -60,7 +60,7 @@
 | 48 | [`mem_of_fixed_thetaPhiInvS`](48-mem_of_fixed_thetaPhiInvS.md) | lemma | 803–839 | — | — | ⬜ | *not described yet* |
 | 49 | [`eventually_exists_coeff_eq_of_fixed`](49-eventually_exists_coeff_eq_of_fixed.md) | lemma | 842–917 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DeRhamPeriods.lean](../../PeriodRings/DeRhamPeriods.lean/README.md)
+**Uses files:** [`src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`](../../PeriodRings/DeRhamPeriods.lean/README.md)
 
-**Used by files:** [Bicommutant.lean](../Bicommutant.lean/README.md) · [KummerChartExistence.lean](../KummerChartExistence.lean/README.md)
+**Used by files:** [`src/Lib/PadicHodge/Kisin/Bicommutant.lean`](../Bicommutant.lean/README.md) · [`src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`](../KummerChartExistence.lean/README.md)
 <!-- /frag:index -->

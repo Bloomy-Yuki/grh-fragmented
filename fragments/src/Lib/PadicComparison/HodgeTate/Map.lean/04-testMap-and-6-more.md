@@ -50,32 +50,32 @@ content_hash: eef755012044
 - [`proj`](../GenericFibre.lean/28-proj-and-1-more.md#frag-c87a9873) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 
 **Used by:**
+- [`proj_map_fst`](05-proj_map_fst.md#frag-63aa00fa)
+- [`map_base_add_mulMu_mul`](06-map_base_add_mulMu_mul.md#frag-95f6c668)
 - [`map_fst_add_mulMu_add`](07-map_fst_add_mulMu_add.md#frag-21a12efc)
 - [`HodgeTatePair.existsUnique_hom`](33-HodgeTatePair.existsUnique_hom.md#frag-241f2cb7)
-- [`map_base_add_mulMu_mul`](06-map_base_add_mulMu_mul.md#frag-3e188e30)
-- [`proj_map_fst`](05-proj_map_fst.md#frag-63aa00fa)
-- [`HodgeTatePair.hasPartitions_scalarCoeff`](36-HodgeTatePair.hasPartitions_scalarCoeff.md#frag-1b1e265e)
-- [`PairRestrictBijective`](29-PairRestrictBijective.md#frag-27288c78)
+- [`pull_mk₀_comp_contractionPow_one_eq_pull_extClass_oneSubMu`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/06-pull_mk0_comp_contractionPow_one_eq_pull_extClass_oneSubMu.md#frag-a84404ae) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`pairRestrictBijective_relFreeAb_of_isOpenSubfunctor`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/09-pairRestrictBijective_relFreeAb_of_isOpenSubfunctor.md#frag-465d7659) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`HodgeTatePair.cross`](22-HodgeTatePair.cross.md#frag-586db465)
-- [`IsChartCovered.pairRestrictBijective`](37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a)
 - [`HodgeTatePair.contractionPow_galTwist`](../GaloisWeight.lean/06-HodgeTatePair.contractionPow_galTwist.md#frag-741b17d5) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`scalarCoeff`, `toGeneric`, `toSqZero`, `formCoeff`](09-toSqZero-and-4-more.md#frag-79401dfe)
-- [`restrictToPairs`](18-restrictToPairs.md#frag-951ec312)
-- [`pull_mk₀_comp_contractionPow_one_eq_pull_extClass_oneSubMu`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/06-pull_mk0_comp_contractionPow_one_eq_pull_extClass_oneSubMu.md#frag-a5e7d597) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`hodgeTateMap_galois_twist`](../GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-e64c1fe3) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`toGeneric`, `scalarCoeff`, `toSqZero`, `formCoeff`](09-toSqZero-and-4-more.md#frag-c588687c)
+- [`restrictToPairs`](18-restrictToPairs.md#frag-951ec312)
+- [`HodgeTatePair.cross`](22-HodgeTatePair.cross.md#frag-586db465)
+- [`PairRestrictBijective`](29-PairRestrictBijective.md#frag-27288c78)
+- [`HodgeTatePair.hasPartitions_scalarCoeff`](36-HodgeTatePair.hasPartitions_scalarCoeff.md#frag-1b1e265e)
+- [`IsChartCovered.pairRestrictBijective`](37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a)
+- [`HodgeTatePair.twistForms`](../GaloisWeight.lean/05-twistGenericCoeff-and-2-more.md#frag-7035b5d5) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`pairAlg`](08-pairAlg.md#frag-a1174d6e)
+- [`contractionPow`](11-contractionPow.md#frag-979713fa)
+- [`wedgePairing`](12-wedgePairing.md#frag-ff73f22f)
+- [`act_comp_contractionPow`](13-act_comp_contractionPow.md#frag-9ebfd2b5)
 - [`scaleModule_comp_contractionPow`](14-scaleModule_comp_contractionPow.md#frag-61ff2d29)
 - [`hodgeTateMap`](16-hodgeTateMap.md#frag-6a86489d)
-- [`HodgeTatePair.twistForms`](../GaloisWeight.lean/05-twistGenericCoeff-and-2-more.md#frag-7035b5d5) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`PairRestrictBijective.exists_hodgeTateMap_eq`](32-PairRestrictBijective.exists_hodgeTateMap_eq.md#frag-76a44552)
-- [`contractionPow`](11-contractionPow.md#frag-979713fa)
-- [`act_comp_contractionPow`](13-act_comp_contractionPow.md#frag-9ebfd2b5)
-- [`pairAlg`](08-pairAlg.md#frag-a1174d6e)
-- [`hodgeTateMap_cup`](28-hodgeTateMap_cup.md#frag-b79007e3)
 - [`hodgeTateMap_map`](20-hodgeTateMap_map.md#frag-c7b36a58)
 - [`HodgeTatePair.tensorContractionCocycle_comp_wedgePairing`](26-HodgeTatePair.tensorContractionCocycle_comp_wedgePairing.md#frag-d9258207)
-- [`wedgePairing`](12-wedgePairing.md#frag-ff73f22f)
+- [`hodgeTateMap_cup`](28-hodgeTateMap_cup.md#frag-b79007e3)
+- [`PairRestrictBijective.exists_hodgeTateMap_eq`](32-PairRestrictBijective.exists_hodgeTateMap_eq.md#frag-76a44552)
 <!-- /frag:links -->
 
 <a id="frag-202011d5"></a>

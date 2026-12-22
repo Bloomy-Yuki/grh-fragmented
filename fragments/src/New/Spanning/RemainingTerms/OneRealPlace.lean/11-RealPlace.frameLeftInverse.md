@@ -40,18 +40,18 @@ content_hash: d1899883b763
 - [`Shape.n`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
+- [`RealPlace.frameLeftInverse_mul_frameCols`, `RealPlace.volumeRatio_eq_norm_det`](12-RealPlace.frameLeftInverse_mul_frameCols-and-3-more.md#frag-f3aa2002)
 - [`RealPlace.J₁_mul_frameLeftInverse_conjTranspose`](15-RealPlace.J1_mul_frameLeftInverse_conjTranspose.md#frag-2d6bbbcf)
+- [`RealPlace.eq_mul_of_J₁_mul_eq_neg`](17-RealPlace.eq_mul_of_J1_mul_eq_neg.md#frag-817e42a2)
 - [`RealPlace.IsNegativeBasis.volumeRatio_eq`](23-RealPlace.IsNegativeBasis.volumeRatio_eq.md#frag-3686aa95)
 - [`RealPlace.exists_isTriangularBasis`](27-RealPlace.exists_isTriangularBasis.md#frag-3bfd3d42)
-- [`RealPlace.volumeRatio_eq_norm_det`, `RealPlace.frameLeftInverse_mul_frameCols`](12-RealPlace.frameLeftInverse_mul_frameCols-and-3-more.md#frag-5290414a)
-- [`RealPlace.eq_mul_of_J₁_mul_eq_neg`](17-RealPlace.eq_mul_of_J1_mul_eq_neg.md#frag-817e42a2)
 <!-- /frag:links -->
 
 <a id="frag-bfe58368"></a>
 ## 1 · `RealPlace.frameLeftInverse` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8641517ebcdd noted=8641517ebcdd -->

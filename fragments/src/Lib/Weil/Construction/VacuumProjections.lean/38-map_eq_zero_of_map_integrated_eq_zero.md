@@ -53,10 +53,10 @@ content_hash: a3f3871ad778
 - [`finHeisenbergOp_finHeisenbergOp`](03-finHeisenbergOp_finHeisenbergOp.md#frag-1ec5f5fb)
 
 **Used by:**
-- [`New.Exchange.integral_theta_pairWeil_stabilizer_eq_zero`](../../../../New/Determinant/Exchange/NegativeIndices.lean/13-New.Exchange.integral_theta_pairWeil_stabilizer_eq_zero.md#frag-39509f56) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 - [`New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/38-New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm.md#frag-9f0e665b) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`projOn_omega`](39-projOn_omega.md#frag-e4ce8864)
 - [`DescentsVanish.of_schrodingerOp`](../../Periods/DescentVanishing.lean/04-DescentsVanish.of_schrodingerOp.md#frag-f4f7ecea) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`New.Exchange.integral_theta_pairWeil_stabilizer_eq_zero`](../../../../New/Determinant/Exchange/NegativeIndices.lean/13-New.Exchange.integral_theta_pairWeil_stabilizer_eq_zero.md#frag-39509f56) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 <!-- /frag:links -->
 
 <a id="frag-80fc0a7b"></a>

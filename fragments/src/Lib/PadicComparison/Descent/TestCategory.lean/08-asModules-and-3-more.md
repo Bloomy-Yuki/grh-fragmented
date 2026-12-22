@@ -42,55 +42,55 @@ content_hash: c5f6b9c0e045
 - [`H.map`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`code`](../../Primitive/Periods.lean/01-imports.md#frag-1012db2e) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`wittLocConstCancelIso`](../../Primitive/Periods.lean/08-wittLocConstCancelIso.md#frag-1074f3cc) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`code`](../../HodgeTate/PeriodMap.lean/01-imports.md#frag-11a8c072) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
-- [`coeffCompBijective_counitCoeff`](../../Crystalline/ComparisonMap.lean/29-coeffCompBijective_counitCoeff.md#frag-1cd1d9a5) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`HasFlatBaseChange.isBijective_of_isReductionMod`](../../Completion.lean/21-HasFlatBaseChange.isBijective_of_isReductionMod.md#frag-204097de) · `src/Lib/PadicComparison/Completion.lean`
-- [`exists_primitive_period_comparison`](../../Primitive/Periods.lean/14-exists_primitive_period_comparison.md#frag-22f839d7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`finite_and_primitive_comparison`](../../Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-27fb3d60) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`span_range_crysComparison_pull_eq_top`](../../Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-28192f31) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`isCohomEquiv_gluing_generic`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/24-isCohomEquiv_gluing_generic.md#frag-29f78887) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
-- [`primitivePeriodMap_isBijective`](../../Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`periodCoeff`, `crysClasses`](../../CrystallineFrobenius.lean/12-teichReduction-and-2-more.md#frag-36da600e) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`exists_period_map`](../../HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 - [`ellAdicCoeff`](../../../Cohomology/Etale/EllAdicCohomology.lean/02-ellAdicCoeff-and-1-more.md#frag-3b92a486) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
-- [`primitivePeriodMap`](../../Primitive/Periods.lean/09-wittToPeriodAlg-and-1-more.md#frag-3dba3cb7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`tensorCoeff`](../AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`bijective_pullₗ_toCrysBaseChange`](../../Crystalline/ComparisonMap.lean/34-bijective_pulll_toCrysBaseChange.md#frag-80535b54) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`hasPartitions_periodAlg`](../../Primitive/PeriodCoefficients.lean/06-hasPartitions_periodAlg.md#frag-83eec0e9) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`wittLocConstToPeriodAlg`](../../Primitive/Periods.lean/07-wittLocConstToPeriodAlg.md#frag-8fbe32a2) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`moduleCompletionIso`](../../Completion.lean/23-moduleCompletionIso.md#frag-99bab0ec) · `src/Lib/PadicComparison/Completion.lean`
-- [`glueLinear`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/19-glueLinear.md#frag-a55a7b23) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
-- [`genericCoeff`](../../HodgeTate/GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
-- [`counitCoeff`](../../Crystalline/ComparisonMap.lean/28-counitCoeff.md#frag-b657da2a) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`DepthVanishing.subsingleton_of_isWeaklyRegular`](../../../Cohomology/Hodge/DepthVanishing.lean/09-DepthVanishing.subsingleton_of_isWeaklyRegular.md#frag-b90ea75e) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
-- [`CoeffCompBijective.periodAlg_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/13-CoeffCompBijective.periodAlg_of_almostCoeff.md#frag-bad35617) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`crysComparison`](../../Crystalline/ComparisonMap.lean/30-crysComparison.md#frag-bd159d8b) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed`](../../HodgeTate/PeriodMap.lean/04-coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed.md#frag-c764669c) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
-- [`exists_periodAlg_iso_genericAlg`](../../HodgeTate/GenericFibre.lean/24-exists_periodAlg_iso_genericAlg.md#frag-ca5422ea) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
-- [`crysPeriodCoeff`](../../Crystalline/ComparisonMap.lean/02-instance-Module.Flat-Amax-Bmax-and-2-more.md#frag-cba3dd55) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`nonempty_completion_wittOfMaxIdeal_iso`](../../Primitive/PeriodCoefficients.lean/12-nonempty_completion_wittOfMaxIdeal_iso.md#frag-d1b55445) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d1f4ab1a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`bijective_prod_tilt`](../../Primitive/PeriodCoefficients.lean/03-bijective_prod_tilt.md#frag-f040b7ab) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`glueLinear`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/19-glueLinear.md#frag-a55a7b23) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
 - [`isCohomEquiv_tensorCoeff_gluing`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/22-isCohomEquiv_tensorCoeff_gluing.md#frag-fa100695) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
-- [`one_tmul_eq_zero_of_tensorPush`](../AlmostDescent.lean/17-one_tmul_eq_zero_of_tensorPush.md#frag-034f5b4f) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`HasBaseChange.baseChangeMap_bijective_freeAb_reprBy`](../../../General/Algebra/CohomologyBaseChange.lean/09-HasBaseChange.baseChangeMap_bijective_freeAb_reprBy.md#frag-047832ab) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
-- [`baseChangeMap`](11-baseChangeMap.md#frag-09a5b542)
-- [`tensorPush_apply`, `tensorCoeffMap_id`](../AlmostDescent.lean/13-tensorCoeffMap_comp-and-3-more.md#frag-154a4995) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`exists_tensorPush_ne_zero_and_dvd_total`](../AlmostDescent.lean/25-exists_tensorPush_ne_zero_and_dvd_total.md#frag-2d844634) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`isCover_reprMap_of_forall_subsingleton`](../AlmostDescent.lean/26-isCover_reprMap_of_forall_subsingleton.md#frag-3e23e50a) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`Comparison.IsBijective.baseChangeMap_bijective_iff`](../../../General/Algebra/CohomologyBaseChange.lean/16-Comparison.IsBijective.baseChangeMap_bijective_iff.md#frag-54fd8591) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
-- [`faithfullyFlat_descent`](../AlmostDescent.lean/23-faithfullyFlat_descent.md#frag-565cf2a5) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`isCohomEquiv_gluing_generic`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/24-isCohomEquiv_gluing_generic.md#frag-29f78887) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`HasFlatBaseChange.isBijective_of_isReductionMod`](../../Completion.lean/21-HasFlatBaseChange.isBijective_of_isReductionMod.md#frag-4cbbd94a) · `src/Lib/PadicComparison/Completion.lean`
+- [`moduleCompletionIso`](../../Completion.lean/23-moduleCompletionIso.md#frag-99bab0ec) · `src/Lib/PadicComparison/Completion.lean`
+- [`crysPeriodCoeff`](../../Crystalline/ComparisonMap.lean/02-instance-Module.Flat-Amax-Bmax-and-2-more.md#frag-cba3dd55) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`counitCoeff`](../../Crystalline/ComparisonMap.lean/28-counitCoeff.md#frag-b657da2a) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`coeffCompBijective_counitCoeff`](../../Crystalline/ComparisonMap.lean/29-coeffCompBijective_counitCoeff.md#frag-1cd1d9a5) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`crysComparison`](../../Crystalline/ComparisonMap.lean/30-crysComparison.md#frag-bd159d8b) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`bijective_pullₗ_toCrysBaseChange`](../../Crystalline/ComparisonMap.lean/34-bijective_pulll_toCrysBaseChange.md#frag-80535b54) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`span_range_crysComparison_pull_eq_top`](../../Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-f7600505) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`periodCoeff`, `crysClasses`](../../CrystallineFrobenius.lean/12-teichReduction-and-2-more.md#frag-36da600e) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`tensorCoeff`](../AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`genericCoeff`](../../HodgeTate/GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`exists_periodAlg_iso_genericAlg`](../../HodgeTate/GenericFibre.lean/24-exists_periodAlg_iso_genericAlg.md#frag-ca5422ea) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [commands](../../HodgeTate/PeriodMap.lean/01-imports.md#frag-11a8c072) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed`](../../HodgeTate/PeriodMap.lean/04-coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed.md#frag-c764669c) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`exists_period_map`](../../HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`finite_and_primitive_comparison`](../../Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-27fb3d60) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`bijective_prod_tilt`](../../Primitive/PeriodCoefficients.lean/03-bijective_prod_tilt.md#frag-f040b7ab) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`hasPartitions_periodAlg`](../../Primitive/PeriodCoefficients.lean/06-hasPartitions_periodAlg.md#frag-ab288656) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d6cf10ec) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`nonempty_completion_wittOfMaxIdeal_iso`](../../Primitive/PeriodCoefficients.lean/12-nonempty_completion_wittOfMaxIdeal_iso.md#frag-d1b55445) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`CoeffCompBijective.periodAlg_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/13-CoeffCompBijective.periodAlg_of_almostCoeff.md#frag-bad35617) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [commands](../../Primitive/Periods.lean/01-imports.md#frag-1012db2e) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`wittLocConstToPeriodAlg`](../../Primitive/Periods.lean/07-wittLocConstToPeriodAlg.md#frag-8fbe32a2) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`wittLocConstCancelIso`](../../Primitive/Periods.lean/08-wittLocConstCancelIso.md#frag-1074f3cc) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`primitivePeriodMap`](../../Primitive/Periods.lean/09-wittToPeriodAlg-and-1-more.md#frag-3dba3cb7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`primitivePeriodMap_isBijective`](../../Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-d0be4651) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`exists_primitive_period_comparison`](../../Primitive/Periods.lean/14-exists_primitive_period_comparison.md#frag-22f839d7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`tensorWith.whiskerLeft_mk_comp_coeffHom`](../../../General/Algebra/CohomologyBaseChange.lean/04-Comparison.pulll_apply-and-1-more.md#frag-65c774d9) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 - [`baseChangeMap_pull`](../../../General/Algebra/CohomologyBaseChange.lean/05-baseChangeMap_pull.md#frag-6c9f432d) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
-- [`code`](../AlmostDescent.lean/06-commands.md#frag-73203913) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`tensorPush`](../AlmostDescent.lean/10-tensorPush.md#frag-848bdd72) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`HasBaseChange.baseChangeMap_bijective_freeAb_reprBy`](../../../General/Algebra/CohomologyBaseChange.lean/09-HasBaseChange.baseChangeMap_bijective_freeAb_reprBy.md#frag-047832ab) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 - [`HasBaseChange.devissage`](../../../General/Algebra/CohomologyBaseChange.lean/14-HasBaseChange.devissage.md#frag-8726581b) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
-- [`eq_of_tensorPush_eq`](../AlmostDescent.lean/14-eq_of_tensorPush_eq.md#frag-b0e8daee) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`exists_tensorPush_ne_zero_of_isChain`](../AlmostDescent.lean/19-exists_tensorPush_ne_zero_of_isChain.md#frag-b9816f77) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`Comparison.IsBijective.baseChangeMap_bijective_iff`](../../../General/Algebra/CohomologyBaseChange.lean/16-Comparison.IsBijective.baseChangeMap_bijective_iff.md#frag-c4a29450) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
+- [commands](../AlmostDescent.lean/06-commands.md#frag-73203913) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`tensorPush`](../AlmostDescent.lean/10-tensorPush.md#frag-848bdd72) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`tensorCoeffMap`](../AlmostDescent.lean/12-tensorCoeffMap.md#frag-be87eaa3) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`tensorCoeffMap_id`, `tensorPush_apply`](../AlmostDescent.lean/13-tensorCoeffMap_comp-and-3-more.md#frag-b0403ce7) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`eq_of_tensorPush_eq`](../AlmostDescent.lean/14-eq_of_tensorPush_eq.md#frag-b0e8daee) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`one_tmul_eq_zero_of_tensorPush`](../AlmostDescent.lean/17-one_tmul_eq_zero_of_tensorPush.md#frag-c96534dc) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`exists_tensorPush_ne_zero_of_isChain`](../AlmostDescent.lean/19-exists_tensorPush_ne_zero_of_isChain.md#frag-b9816f77) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`faithfullyFlat_descent`](../AlmostDescent.lean/23-faithfullyFlat_descent.md#frag-565cf2a5) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`exists_tensorPush_ne_zero_and_dvd_total`](../AlmostDescent.lean/25-exists_tensorPush_ne_zero_and_dvd_total.md#frag-2d844634) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`isCover_reprMap_of_forall_subsingleton`](../AlmostDescent.lean/26-isCover_reprMap_of_forall_subsingleton.md#frag-3e23e50a) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`baseChangeMap`](11-baseChangeMap.md#frag-09a5b542)
 - [`baseChangeMap_tmul`](../../../General/Algebra/CohomologyBaseChange.lean/02-baseChangeMap_tmul.md#frag-3076a6fe) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 - [`tensorWith.mk_add`](09-tensorWith.mk_add.md#frag-6562bbaa)
 - [`tensorWith.mk_smul`](10-tensorWith.mk_smul.md#frag-e9e9e030)

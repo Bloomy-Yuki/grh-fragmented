@@ -41,15 +41,15 @@ content_hash: 6296b9adaf79
 - [`bijective_quot_Ô`](33-bijective_quot_O.md#frag-aec20dfe)
 
 **Used by:**
-- [`absNorm_pow_mul_card_dvd_residueMatrixCount_pow`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/16-absNorm_pow_mul_card_dvd_residueMatrixCount_pow.md#frag-5ae3a2a0) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 - [`relIndex_principalLevel_le`](37-relIndex_principalLevel_le.md#frag-c56dbcf3)
+- [`absNorm_pow_mul_card_dvd_residueMatrixCount_pow`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/16-absNorm_pow_mul_card_dvd_residueMatrixCount_pow.md#frag-5ae3a2a0) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 <!-- /frag:links -->
 
 <a id="frag-0f6b12e7"></a>
 ## 1 · `card_Ô_quot_span` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=747d00316847 noted=747d00316847 -->

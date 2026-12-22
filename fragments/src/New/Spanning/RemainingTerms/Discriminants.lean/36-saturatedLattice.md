@@ -42,25 +42,25 @@ content_hash: e6b8af2f654c
 - [`sublatticeBasis`](../SiegelLemma.lean/07-sublatticeBasis.md#frag-8ecc1994) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 
 **Used by:**
-- [`HasLevelLifts.discriminant_sq_le`](../Cut.lean/12-HasLevelLifts.discriminant_sq_le.md#frag-0a6f8d2a) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`exists_sum_discWeightIfRowVanishes_le`](../LatticesOfCorank.lean/22-exists_sum_discWeightIfRowVanishes_le.md#frag-27002228) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
-- [`sum_tsum_discWeightIfRowVanishes_le`](../LatticesOfCorank.lean/24-sum_tsum_discWeightIfRowVanishes_le.md#frag-2eb2be56) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
+- [`submoduleIndex_termLattice`](../Cut.lean/09-submoduleIndex_termLattice.md#frag-d8680861) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`HasLevelLifts.discriminant_sq_le`](../Cut.lean/12-HasLevelLifts.discriminant_sq_le.md#frag-cfdfd395) · `src/New/Spanning/RemainingTerms/Cut.lean`
 - [`commonPart`, `pairLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-33f826c6) · `src/New/Spanning/RemainingTerms/Data.lean`
+- [`saturatedLattice_le`, `isLatticeOfRank_saturatedLattice`, `discriminant_saturatedLattice`](37-saturatedLattice_le-and-2-more.md#frag-82af6b32)
 - [`coe_mem_saturatedLattice`](../FrameParts.lean/08-coe_mem_saturatedLattice.md#frag-39b3b2e0) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`submoduleIndex_smul_saturatedLattice`](../FrameParts.lean/09-submoduleIndex_smul_saturatedLattice.md#frag-3cbfceff) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`exists_saturatedLattice_encard_rowVanishesModPiN_le`](../LatticesOfCorank.lean/17-exists_saturatedLattice_encard_rowVanishesModPiN_le.md#frag-3d7b9ab8) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 - [`complementLattice`](../FrameParts.lean/22-complementLattice.md#frag-4557c5aa) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`saturatedLattice_le`, `isLatticeOfRank_saturatedLattice`, `discriminant_saturatedLattice`](37-saturatedLattice_le-and-2-more.md#frag-82af6b32)
-- [`tsum_index_saturatedLattice_le`](../LatticesOfCorank.lean/23-tsum_index_saturatedLattice_le.md#frag-90b56baf) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 - [`sub_one_mulVec_mem_colSpan_isotropicFramePair`](../Gain.lean/23-sub_one_mulVec_mem_colSpan_isotropicFramePair.md#frag-c75d06a8) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`submoduleIndex_termLattice`](../Cut.lean/09-submoduleIndex_termLattice.md#frag-d8680861) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`exists_saturatedLattice_encard_rowVanishesModPiN_le`](../LatticesOfCorank.lean/17-exists_saturatedLattice_encard_rowVanishesModPiN_le.md#frag-a741dcc8) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
+- [`exists_sum_discWeightIfRowVanishes_le`](../LatticesOfCorank.lean/22-exists_sum_discWeightIfRowVanishes_le.md#frag-9cd809fe) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
+- [`tsum_index_saturatedLattice_le`](../LatticesOfCorank.lean/23-tsum_index_saturatedLattice_le.md#frag-90b56baf) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
+- [`sum_tsum_discWeightIfRowVanishes_le`](../LatticesOfCorank.lean/24-sum_tsum_discWeightIfRowVanishes_le.md#frag-2eb2be56) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 <!-- /frag:links -->
 
 <a id="frag-2b7ee42c"></a>
 ## 1 · `saturatedLattice` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f2a4a20dd665 noted=f2a4a20dd665 -->

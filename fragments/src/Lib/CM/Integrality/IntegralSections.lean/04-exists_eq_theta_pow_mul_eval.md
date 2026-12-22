@@ -44,8 +44,8 @@ content_hash: c1e2e0e0b28a
 - [`monomialSection_eq`](../../Sigma/ThetaSections.lean/38-monomialSection_eq.md#frag-b479b566) · `src/Lib/CM/Sigma/ThetaSections.lean`
 
 **Used by:**
-- [`mem_span_monomialSection`](25-mem_span_monomialSection.md#frag-1670a3c5)
 - [`exists_eq_theta_pow_mul_eval_of_even`](07-exists_eq_theta_pow_mul_eval_of_even-and-2-more.md#frag-5fbe04f4)
+- [`mem_span_monomialSection`](25-mem_span_monomialSection.md#frag-1670a3c5)
 <!-- /frag:links -->
 
 <a id="frag-d0802d8d"></a>

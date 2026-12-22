@@ -67,7 +67,7 @@
 | 55 | [`formSpan_eq_normBall`](55-formSpan_eq_normBall.md) | lemma | 1159–1200 | — | — | ⬜ | *not described yet* |
 | 56 | [`thetaCoord_vector_ne_zero`](56-thetaCoord_vector_ne_zero.md) | lemma | 1203–1243 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FlatClosure.lean](../FlatClosure.lean/README.md) · [NormalGeneration.lean](../../ThetaNormality/NormalGeneration.lean/README.md) · [AdelicFrames.lean](../../Uniformisation/AdelicFrames.lean/README.md)
+**Uses files:** [`src/Lib/Shimura/ThetaModuli/FlatClosure.lean`](../FlatClosure.lean/README.md) · [`src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`](../../ThetaNormality/NormalGeneration.lean/README.md) · [`src/Lib/Shimura/Uniformisation/AdelicFrames.lean`](../../Uniformisation/AdelicFrames.lean/README.md)
 
-**Used by files:** [MultiplicativeNorm.lean](../../GoodReduction/MultiplicativeNorm.lean/README.md) · [ThetaFamilyRigidity.lean](../ThetaFamilyRigidity.lean/README.md) · [RiemannRelation.lean](../../ThetaNormality/RiemannRelation.lean/README.md) · [BallModel.lean](../../Uniformisation/BallModel.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`](../../GoodReduction/MultiplicativeNorm.lean/README.md) · [`src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`](../ThetaFamilyRigidity.lean/README.md) · [`src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`](../../ThetaNormality/RiemannRelation.lean/README.md) · [`src/Lib/Shimura/Uniformisation/BallModel.lean`](../../Uniformisation/BallModel.lean/README.md)
 <!-- /frag:index -->

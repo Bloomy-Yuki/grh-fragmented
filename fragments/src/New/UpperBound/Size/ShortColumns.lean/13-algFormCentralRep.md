@@ -45,18 +45,18 @@ content_hash: 3c3477eb75ed
 - [`Seesaw.commute_scalarFin`](../../../../Lib/Weil/DualPair/FiniteAction.lean/04-Seesaw.commute_scalarFin.md#frag-8b4f633b) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 
 **Used by:**
-- [`sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub`](37-sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub.md#frag-0891b7a2)
+- [`LValueData.centralRep`](../../../OneLift/HeckeValues/CentralAction.lean/02-LValueData.centralRep-and-1-more.md#frag-8edf714b) · `src/New/OneLift/HeckeValues/CentralAction.lean`
 - [`coe_algFormCentralRep_apply`](14-coe_algFormCentralRep_apply.md#frag-1383749f)
 - [`centralRep`](29-centralRep.md#frag-4f15abe0)
 - [`algFormCentralRep_scalingGenerator_pow`](31-algFormCentralRep_scalingGenerator_pow.md#frag-723fad76)
-- [`LValueData.centralRep`](../../../OneLift/HeckeValues/CentralAction.lean/02-LValueData.centralRep-and-1-more.md#frag-8edf714b) · `src/New/OneLift/HeckeValues/CentralAction.lean`
+- [`sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub`](37-sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub.md#frag-0891b7a2)
 <!-- /frag:links -->
 
 <a id="frag-972b40f6"></a>
 ## 1 · `algFormCentralRep` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=15ab4ba949db noted=15ab4ba949db -->

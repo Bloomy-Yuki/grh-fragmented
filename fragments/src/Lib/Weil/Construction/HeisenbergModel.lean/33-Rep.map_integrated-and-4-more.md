@@ -51,20 +51,20 @@ content_hash: f847863a9804
 - [`heisenbergOp_apply`, `vacElem_apply`](22-valueAt_apply-and-2-more.md#frag-1d8c8658)
 
 **Used by:**
-- [`integrated_moveBy_vacElem_eq_smul`](../WeilOperators.lean/05-integrated_moveBy_vacElem_eq_smul.md#frag-27b78588) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`integrated_moveBy_integrated`](../WeilOperators.lean/03-integrated_moveBy_integrated.md#frag-32b458fe) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`OrthogonalSum.exists_restriction`](../WeilOperators.lean/32-OrthogonalSum.exists_restriction.md#frag-6e578590) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`eq_smul_one_of_commute`](35-eq_smul_one_of_commute.md#frag-8ed90631)
-- [`weilRep_apply_eq_integral`](../WeilOperators.lean/14-weilRep_heisenbergOp-and-2-more.md#frag-9d195e48) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`integrated_moveBy_integrated`](../WeilOperators.lean/03-integrated_moveBy_integrated.md#frag-32b458fe) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`integrated_moveBy_vacElem_eq_smul`](../WeilOperators.lean/05-integrated_moveBy_vacElem_eq_smul.md#frag-27b78588) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`OrthogonalSum.exists_restriction`](../WeilOperators.lean/32-OrthogonalSum.exists_restriction.md#frag-6e578590) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`integrated_eq_smul`](34-integrated_eq_smul.md#frag-af608f49)
-- [`exists_lift`](36-exists_lift.md#frag-1794f8e2)
-- [`exists_tendsto_fockMoment`](../../Fock/WeightedNorms.lean/17-exists_tendsto_fockMoment.md#frag-22221df9) · `src/Lib/Weil/Fock/WeightedNorms.lean`
-- [`integral_form_eq_mul_modelInner`](37-integral_form_eq_mul_modelInner.md#frag-41977d54)
-- [`integral_thetaOnRealData_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/13-integral_thetaOnRealData_eq_zero.md#frag-4d22b69d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`weilRep_apply_eq_integral`](../WeilOperators.lean/14-weilRep_heisenbergOp-and-2-more.md#frag-9d195e48) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`map_eq_integral_dataInner`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-d58ca480) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`exists_lift`](36-exists_lift.md#frag-1794f8e2)
+- [`integral_form_eq_mul_modelInner`](37-integral_form_eq_mul_modelInner.md#frag-41977d54)
 - [`enorm_le_mul_fockMoment`](../../Fock/WeightedNorms.lean/06-enorm_le_mul_fockMoment.md#frag-e0aa68ca) · `src/Lib/Weil/Fock/WeightedNorms.lean`
-- [`denseRange_polyVector`](../../Fock/PolynomialVectors.lean/12-denseRange_polyVector.md#frag-263e9a6d) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
+- [`exists_tendsto_fockMoment`](../../Fock/WeightedNorms.lean/17-exists_tendsto_fockMoment.md#frag-22221df9) · `src/Lib/Weil/Fock/WeightedNorms.lean`
+- [`integral_thetaOnRealData_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/13-integral_thetaOnRealData_eq_zero.md#frag-4d22b69d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`weilOp_one`](../WeilOperators.lean/08-weilOp_one.md#frag-3b7accce) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`denseRange_polyVector`](../../Fock/PolynomialVectors.lean/12-denseRange_polyVector.md#frag-263e9a6d) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 <!-- /frag:links -->
 
 <a id="frag-1ca3d092"></a>

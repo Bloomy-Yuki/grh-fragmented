@@ -38,10 +38,10 @@ content_hash: 0944221333dc
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`enorm_cutBessel_ratEquiv_mul_le`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/18-enorm_cutBessel_ratEquiv_mul_le.md#frag-5e796e67) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`amplitudeSum_apply_eq_integral_tsum`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/37-amplitudeSum_apply_eq_integral_tsum.md#frag-71e3051d) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`sum_norm_amplitudeSum_sub_cut_le`](../../../../New/Spanning/RemainingTerms/Size.lean/07-sum_norm_amplitudeSum_sub_cut_le.md#frag-8de9c243) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`enorm_amplitude_le`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/04-enorm_amplitude_le.md#frag-b551edca) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`enorm_cutBessel_ratEquiv_mul_le`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/18-enorm_cutBessel_ratEquiv_mul_le.md#frag-5e796e67) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`amplitudeSum_apply_eq_integral_tsum`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/37-amplitudeSum_apply_eq_integral_tsum.md#frag-71e3051d) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`hasSum_amplitudeSum_of_cutoff`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/33-hasSum_amplitudeSum_of_cutoff.md#frag-44599912) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 <!-- /frag:links -->
 

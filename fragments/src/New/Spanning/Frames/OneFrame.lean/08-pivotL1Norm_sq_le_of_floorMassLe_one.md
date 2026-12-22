@@ -45,15 +45,15 @@ content_hash: c99eb8c02a38
 - [`pivotL1Norm_sq_le`](07-pivotL1Norm_sq_le.md#frag-64f7c335)
 
 **Used by:**
-- [`Gauge.lintegral_cutSquare_le`](20-Gauge.lintegral_cutSquare_le.md#frag-5caee7ae)
 - [`Gauge.formMajorant_sq_le_of_floorMassLe`](../Gains.lean/09-Gauge.formMajorant_sq_le_of_floorMassLe.md#frag-969be84f) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.lintegral_cutSquare_le`](20-Gauge.lintegral_cutSquare_le.md#frag-5caee7ae)
 <!-- /frag:links -->
 
 <a id="frag-c2be24b8"></a>
 ## 1 · `pivotL1Norm_sq_le_of_floorMassLe_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=02b67cfab5f1 noted=02b67cfab5f1 -->

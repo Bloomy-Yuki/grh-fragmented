@@ -41,9 +41,9 @@ content_hash: 64ad1728a1d0
 
 **Used by:**
 - [`map_mem_conjProIwahori_iff`](37-map_mem_conjProIwahori_iff.md#frag-18d546f6)
-- [`exists_inv_mul_mul_map_eq_diagGL_mul`](40-exists_inv_mul_mul_map_eq_diagGL_mul.md#frag-91fd2672)
+- [`exists_twistedConj_mem_conjProIwahori`](38-exists_twistedConj_mem_conjProIwahori.md#frag-fbcc3a56)
 - [`isDiag_of_forall_mem_conjProIwahori`](39-isDiag_of_forall_mem_conjProIwahori.md#frag-a6e2dec2)
-- [`exists_twistedConj_mem_conjProIwahori`](38-exists_twistedConj_mem_conjProIwahori.md#frag-b337b2e8)
+- [`exists_inv_mul_mul_map_eq_diagGL_mul`](40-exists_inv_mul_mul_map_eq_diagGL_mul.md#frag-91fd2672)
 <!-- /frag:links -->
 
 <a id="frag-fc959b83"></a>

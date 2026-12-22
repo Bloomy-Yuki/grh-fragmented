@@ -43,8 +43,8 @@ content_hash: "682581533078"
 - [`v_algebraMap_eq_valuation`](15-v_algebraMap_eq_valuation-and-5-more.md#frag-0e3c9ab2)
 
 **Used by:**
-- [`v_locMap_eq_of_isUnit_log`](23-v_locMap_eq_of_isUnit_log.md#frag-c711b560)
 - [`v_locMap_le_one_iff`](22-v_locMap_le_one_iff-and-1-more.md#frag-ffc79fc3)
+- [`v_locMap_eq_of_isUnit_log`](23-v_locMap_eq_of_isUnit_log.md#frag-c711b560)
 <!-- /frag:links -->
 
 <a id="frag-2d87d1dc"></a>

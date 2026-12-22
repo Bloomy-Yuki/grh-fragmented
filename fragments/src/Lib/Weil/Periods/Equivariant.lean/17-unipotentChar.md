@@ -43,25 +43,25 @@ content_hash: 8e382e8386b7
 - [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
-- [`unipotentChar_conj`](21-unipotentChar_conj.md#frag-05928309)
+- [`IsEquivariant.unipotent_mul_constTerm`](../ConstantTerm.lean/33-IsEquivariant.unipotent_mul_constTerm.md#frag-4812e48d) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`isEquivariant_unfoldStep`](../ConstantTerm.lean/37-isEquivariant_unfoldStep.md#frag-1ac1f872) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`continuous_unipotentChar`](18-continuous_unipotentChar.md#frag-2a31a91b)
 - [`unipotentChar_mul`](19-unipotentChar_mul.md#frag-3c87f074)
-- [`IsEquivariant.unipotent_mul_constTerm`](../ConstantTerm.lean/33-IsEquivariant.unipotent_mul_constTerm.md#frag-4812e48d) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`IsEquivariant`](22-IsEquivariant.md#frag-56c1fe8e)
 - [`unipotentChar_of_mem_Gamma`](20-unipotentChar_of_mem_Gamma.md#frag-689a4046)
-- [`isEquivariant_sourceFn`](27-isEquivariant_sourceFn.md#frag-6b3453ed)
-- [`besselChar_eq_unipotentChar`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/08-besselChar_eq_unipotentChar.md#frag-8668b8b2) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`sourceFn_gramForm_mul_inclX`](25-sourceFn_gramForm_mul_inclX.md#frag-ad63e90a)
+- [`unipotentChar_conj`](21-unipotentChar_conj.md#frag-05928309)
+- [`IsEquivariant`](22-IsEquivariant.md#frag-56c1fe8e)
 - [`sourceFn`](23-sourceFn.md#frag-b6e5873a)
 - [`sourceFn_mul`](24-sourceFn_mul.md#frag-dbc35ae4)
+- [`sourceFn_gramForm_mul_inclX`](25-sourceFn_gramForm_mul_inclX.md#frag-ad63e90a)
+- [`isEquivariant_sourceFn`](27-isEquivariant_sourceFn.md#frag-6b3453ed)
+- [`besselChar_eq_unipotentChar`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/08-besselChar_eq_unipotentChar.md#frag-aa44a078) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-00c140cc"></a>
 ## 1 · `unipotentChar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=53b5c5f0043a noted=53b5c5f0043a -->

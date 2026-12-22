@@ -46,15 +46,15 @@ content_hash: d0fc28f342ba
 
 **Used by:**
 - [`exists_frobenius_preimage`](../PeriodMatrixBasis.lean/20-exists_frobenius_preimage.md#frag-37cdfd4a) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`tau_mul_z_dvd_smul_sub`](../../RadiusLemma.lean/08-tau_mul_z_dvd_smul_sub.md#frag-46ea0f34) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`exists_mul_map_eq_frobenius_smul`](../PeriodMatrixFrame.lean/11-exists_mul_map_eq_frobenius_smul.md#frag-5867f83f) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
+- [`tau_mul_z_dvd_smul_sub`](../../RadiusLemma.lean/08-tau_mul_z_dvd_smul_sub.md#frag-46ea0f34) · `src/Lib/PadicHodge/RadiusLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-6358c709"></a>
 ## 1 · `frobEnd_mem_bicommutant` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=00c814a958e6 noted=00c814a958e6 -->

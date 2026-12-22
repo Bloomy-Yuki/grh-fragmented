@@ -50,7 +50,7 @@ content_hash: 9aa1ce040412
 ## 1 · `realPairWeil_target_eq_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f9370e50da2d noted=f9370e50da2d -->

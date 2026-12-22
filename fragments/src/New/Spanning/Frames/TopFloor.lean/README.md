@@ -39,7 +39,7 @@
 | 27 | [`sum_lastEntryDensity_nonneg`](27-sum_lastEntryDensity_nonneg.md) | lemma | 737–753 | — | — | ⬜ | *not described yet* |
 | 28 | [`sum_lastEntryDensity_nonneg_and_eq_inv_mul_lintegral`](28-sum_lastEntryDensity_nonneg_and_eq_inv_mul_lintegral.md) | lemma | 756–792 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FiberMeasures.lean](../FiberMeasures.lean/README.md) · [TopCorrelation.lean](../TopCorrelation.lean/README.md)
+**Uses files:** [`src/New/Spanning/Frames/FiberMeasures.lean`](../FiberMeasures.lean/README.md) · [`src/New/Spanning/Frames/TopCorrelation.lean`](../TopCorrelation.lean/README.md)
 
-**Used by files:** [SiegelTopBound.lean](../../MainTerm/SiegelTopBound.lean/README.md)
+**Used by files:** [`src/New/Spanning/MainTerm/SiegelTopBound.lean`](../../MainTerm/SiegelTopBound.lean/README.md)
 <!-- /frag:index -->

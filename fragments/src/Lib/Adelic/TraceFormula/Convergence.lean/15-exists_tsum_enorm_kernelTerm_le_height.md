@@ -48,18 +48,18 @@ content_hash: f9e207b23c40
 - [`le_prod_opNorm`](../../AutomorphicForms/RealConvolution.lean/03-le_prod_opNorm.md#frag-47ede995) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 
 **Used by:**
+- [`summable_kernelTerm`](16-summable_kernelTerm.md#frag-fcdd684e)
 - [`exists_tsum_enorm_irreducibleTerm_le`](19-exists_tsum_enorm_irreducibleTerm_le.md#frag-0b09145c)
-- [`New.Space.exists_kernel_form`](../OrbitalUnfolding.lean/02-New.Space.exists_kernel_form.md#frag-2e74c1a0) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`exists_norm_partialKernel_spanStabilizer_le`](20-exists_norm_partialKernel_spanStabilizer_le.md#frag-45dc65f0)
 - [`exists_norm_tsum_polyTerm_le`](21-exists_norm_tsum_polyTerm_le.md#frag-61d53c08)
-- [`summable_kernelTerm`](16-summable_kernelTerm.md#frag-fcdd684e)
+- [`New.Space.exists_kernel_form`](../OrbitalUnfolding.lean/02-New.Space.exists_kernel_form.md#frag-2e74c1a0) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 <!-- /frag:links -->
 
 <a id="frag-c04ada32"></a>
 ## 1 · `exists_tsum_enorm_kernelTerm_le_height` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c98c1d761425 noted=c98c1d761425 -->

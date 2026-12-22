@@ -52,7 +52,7 @@ content_hash: c227887bdfbf
 ## 1 · `torsionValue_sigma_two_mul_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cdc0b0d79005 noted=cdc0b0d79005 -->

@@ -44,19 +44,19 @@ content_hash: b66263ad9def
 - [`forgetTwist`](../LineCoordinates.lean/15-stackedDetProdCoords-and-1-more.md#frag-9176810a) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 
 **Used by:**
-- [`productDatum`](27-productDatum.md#frag-1afdea23)
-- [`stdClassSum_thirdExchangeKernel_eq_productDatum`](29-stdClassSum_thirdExchangeKernel_eq_productDatum.md#frag-1d962016)
 - [`invariantTraceChar_mul`](18-invariantTraceChar_mul.md#frag-3468223d)
-- [`integral_carrierForm_mul_eq_card_mul_choiceFn`](25-integral_carrierForm_mul_eq_card_mul_choiceFn.md#frag-775cd889)
 - [`thirdExchangeLeftSide`](21-thirdExchangeLeftSide.md#frag-ab6be91e)
+- [`integral_carrierForm_mul_eq_card_mul_choiceFn`](25-integral_carrierForm_mul_eq_card_mul_choiceFn.md#frag-775cd889)
+- [`productDatum`](27-productDatum.md#frag-1afdea23)
 - [`stdClassSum_thirdExchangeKernel_productDatum`](28-stdClassSum_thirdExchangeKernel_productDatum.md#frag-f51cc626)
+- [`stdClassSum_thirdExchangeKernel_eq_productDatum`](29-stdClassSum_thirdExchangeKernel_eq_productDatum.md#frag-1d962016)
 <!-- /frag:links -->
 
 <a id="frag-6ae7db5a"></a>
 ## 1 · `invariantTraceChar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2753106f72d5 noted=2753106f72d5 -->

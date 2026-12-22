@@ -50,8 +50,8 @@ content_hash: c0411321e41f
 - [`mem_Gamma_iff_range`](../../../Adelic/Unitary/RationalPoints.lean/07-mem_Gamma_iff_range.md#frag-8db04251) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
 **Used by:**
-- [`New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/15-New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal.md#frag-5e4e3258) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`lineLevi_mem_lineStabilizer`](../../../SiegelWeil/Tower/ConstantTerm.lean/28-lineLevi_mem_lineStabilizer.md#frag-8e73774f) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/15-New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal.md#frag-5e4e3258) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
 <a id="frag-ba67e1ff"></a>

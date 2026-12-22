@@ -48,7 +48,7 @@
 | 36 | [`exists_thetaLarge_eq_smul_of_isPeriodIdentity`](36-exists_thetaLarge_eq_smul_of_isPeriodIdentity.md) | lemma | 1145–1205 | — | — | ⬜ | *not described yet* |
 | 37 | [`rowColExchangeIdentity_of_periods`](37-rowColExchangeIdentity_of_periods.md) | lemma | 1208–1243 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [StrongApproximation.lean](../../../../Lib/SiegelWeil/Formula/StrongApproximation.lean/README.md) · [LargeSideConstantTerm.lean](../../../../Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean/README.md) · [EquivariantDifference.lean](../EquivariantDifference.lean/README.md) · [NegativeIndices.lean](../NegativeIndices.lean/README.md) · [StableSpacesStandardData.lean](../StableSpacesStandardData.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/Formula/StrongApproximation.lean`](../../../../Lib/SiegelWeil/Formula/StrongApproximation.lean/README.md) · [`src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`](../../../../Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean/README.md) · [`src/New/Determinant/Exchange/EquivariantDifference.lean`](../EquivariantDifference.lean/README.md) · [`src/New/Determinant/Exchange/NegativeIndices.lean`](../NegativeIndices.lean/README.md) · [`src/New/Determinant/Exchange/StableSpacesStandardData.lean`](../StableSpacesStandardData.lean/README.md)
 
-**Used by files:** [RealVectors.lean](../RealVectors.lean/README.md) · [RemovingPlanes.lean](../RemovingPlanes.lean/README.md)
+**Used by files:** [`src/New/Determinant/Exchange/RealVectors.lean`](../RealVectors.lean/README.md) · [`src/New/Determinant/Exchange/RemovingPlanes.lean`](../RemovingPlanes.lean/README.md)
 <!-- /frag:index -->

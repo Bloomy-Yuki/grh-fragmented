@@ -51,7 +51,7 @@ content_hash: 386e9fb8a260
 ## 1 · `Period.IsCupOrthogonal` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a3dfc43ad8d1 noted=a3dfc43ad8d1 -->

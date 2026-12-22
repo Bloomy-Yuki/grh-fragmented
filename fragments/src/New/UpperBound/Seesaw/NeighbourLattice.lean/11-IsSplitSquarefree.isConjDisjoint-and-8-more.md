@@ -61,26 +61,26 @@ content_hash: 2261e39e924e
 - [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
 **Used by:**
-- [`semichar_eq_one_of_smul_eq`](../NeighbourVacuum.lean/05-semichar_eq_one_of_smul_eq.md#frag-05071915) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
-- [`idem_conjClosure_mul_neighbourCoeff`](20-idem_conjClosure_mul_neighbourCoeff.md#frag-0707a39d)
-- [`idem_conjClosure_smul_neighbourTranslation`](49-idem_conjClosure_smul_neighbourTranslation.md#frag-09e66eed)
-- [`latticeUnitary_smul_of_mem_vanishingAbove`](42-latticeUnitary_smul_of_mem_vanishingAbove.md#frag-4ce1485d)
 - [`star_one_add_neighbourScale_mul`](15-star_one_add_neighbourScale_mul.md#frag-520ccd52)
-- [`existsUnique_add_neighbourTranslation_mem`](48-existsUnique_add_neighbourTranslation_mem.md#frag-afdf8781)
-- [`star_idem_mul_neighbour_add_translation`](35-star_idem_mul_neighbour_add_translation.md#frag-be125f34)
-- [`idem_mul_neighbour_add_translation_mem`](47-idem_mul_neighbour_add_translation_mem.md#frag-d4953678)
-- [`exists_class_star_idem_mul_mem_iff`](36-exists_class_star_idem_mul_mem_iff.md#frag-e1262fb4)
 - [`neighbourCoeff_sub_lastSource`](18-neighbourCoeff_sub_lastSource.md#frag-e5f4b815)
 - [`star_normNegOne_mul_neighbourCoeff_sub_lastTarget`](19-star_normNegOne_mul_neighbourCoeff_sub_lastTarget.md#frag-f15756ed)
+- [`idem_conjClosure_mul_neighbourCoeff`](20-idem_conjClosure_mul_neighbourCoeff.md#frag-0707a39d)
 - [`star_neighbourAxis_dotProduct_self`](22-star_neighbourAxis_dotProduct-and-1-more.md#frag-fcaa0d31)
+- [`star_idem_mul_neighbour_add_translation`](35-star_idem_mul_neighbour_add_translation.md#frag-be125f34)
+- [`exists_class_star_idem_mul_mem_iff`](36-exists_class_star_idem_mul_mem_iff.md#frag-e1262fb4)
+- [`latticeUnitary_smul_of_mem_vanishingAbove`](42-latticeUnitary_smul_of_mem_vanishingAbove.md#frag-4ce1485d)
+- [`idem_mul_neighbour_add_translation_mem`](47-idem_mul_neighbour_add_translation_mem.md#frag-d4953678)
+- [`existsUnique_add_neighbourTranslation_mem`](48-existsUnique_add_neighbourTranslation_mem.md#frag-afdf8781)
+- [`idem_conjClosure_smul_neighbourTranslation`](49-idem_conjClosure_smul_neighbourTranslation.md#frag-09e66eed)
+- [`semichar_eq_one_of_smul_eq`](../NeighbourVacuum.lean/05-semichar_eq_one_of_smul_eq.md#frag-05071915) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
 - [`star_mul_neighbourScale_mem`](13-star_mul_neighbourScale_mem.md#frag-ceb6687e)
 - [`isNeighbourVector_col_neighbourMatrix`](21-isNeighbourVector_col_neighbourMatrix.md#frag-f0128750)
-- [`awayLattice_le_weightedTranslations`](44-awayLattice_le_weightedTranslations.md#frag-34476ac9)
-- [`card_awayLatticeQuotient_dvd`](45-card_awayLatticeQuotient_dvd.md#frag-4bf7c325)
 - [`scalingUnitary`](29-scalingUnitary-and-1-more.md#frag-d84ce415)
 - [`mem_neighbourLattice_iff_of_mem_vanishingAbove`](43-mem_neighbourLattice_iff_of_mem_vanishingAbove.md#frag-de33ad50)
-- [`IsScalingAtM.idem_mul_apply`](26-IsScalingAtM.idem_mul_apply.md#frag-ab853823)
+- [`awayLattice_le_weightedTranslations`](44-awayLattice_le_weightedTranslations.md#frag-34476ac9)
+- [`card_awayLatticeQuotient_dvd`](45-card_awayLatticeQuotient_dvd.md#frag-4bf7c325)
 - [`mul_neighbourCoeff`](17-mul_neighbourCoeff.md#frag-d91a2801)
+- [`IsScalingAtM.idem_mul_apply`](26-IsScalingAtM.idem_mul_apply.md#frag-ab853823)
 <!-- /frag:links -->
 
 <a id="frag-db0443bc"></a>

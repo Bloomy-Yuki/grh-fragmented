@@ -43,8 +43,8 @@ content_hash: 4ad512e80ca7
 
 **Used by:**
 - [`kummerChar_ofBase_apply_eq_zero_of_mem_inertiaGroup`](../../Global/ExistenceTheorem.lean/20-kummerChar_ofBase_apply_eq_zero_of_mem_inertiaGroup.md#frag-192ec5f1) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`smul_root_eq_ratio_mul`](04-ne_zero_of_tame_root-and-1-more.md#frag-c052eac3)
 - [`form_eq_zero_of_mem_inertiaGroup`](../../GreenbergWiles/Relations.lean/14-form_eq_zero_of_mem_inertiaGroup.md#frag-d776c249) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
+- [`smul_root_eq_ratio_mul`](04-ne_zero_of_tame_root-and-1-more.md#frag-c052eac3)
 - [`mem_cycloGalGroup_of_mem_inertiaGroup`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/05-mem_cycloGalGroup_of_mem_inertiaGroup.md#frag-e48b6bdb) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`apply_eq_of_mem_inertiaGroup_of_sq_eq`](../../../GaloisRep/Main/QuadraticStep.lean/11-apply_eq_of_mem_inertiaGroup_of_sq_eq.md#frag-f5d28fb4) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 - [`New.Selmer.mem_ker_inf_stabilizer_of_mem_normalClosure`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/09-New.Selmer.mem_ker_inf_stabilizer_of_mem_normalClosure.md#frag-fa7139f0) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
@@ -54,7 +54,7 @@ content_hash: 4ad512e80ca7
 ## 1 · `inertia_fixes_root_of_unit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9b666417c424 noted=9b666417c424 -->

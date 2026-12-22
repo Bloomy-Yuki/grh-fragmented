@@ -35,16 +35,15 @@ content_hash: 30835d44e77c
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean` L2–52](../../../../../../src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean#L2-L52) · **File overview:** [UnfoldingInStages.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/QuotientMeasure/Basic.lean`](../Basic.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-7f8904c7"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=87b0113e7220 noted=87b0113e7220 -->
@@ -55,10 +54,7 @@ import Lib.Adelic.QuotientMeasure.Basic
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-54e4d493"></a>

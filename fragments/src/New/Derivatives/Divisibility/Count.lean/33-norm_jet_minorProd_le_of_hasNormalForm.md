@@ -61,7 +61,7 @@ content_hash: 45a181692a17
 ## 1 · `norm_jet_minorProd_le_of_hasNormalForm` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3ab3580e23ad noted=3ab3580e23ad -->

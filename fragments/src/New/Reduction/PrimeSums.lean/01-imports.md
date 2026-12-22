@@ -35,9 +35,8 @@ Opening of the file on prime sums: it introduces the three quantities compared i
 <!-- frag:links -->
 **Source:** [`src/New/Reduction/PrimeSums.lean` L2–36](../../../../../src/New/Reduction/PrimeSums.lean#L2-L36) · **File overview:** [PrimeSums.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Reduction/Data/Sizes.lean`](../Data/Sizes.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-2707ba16"></a>

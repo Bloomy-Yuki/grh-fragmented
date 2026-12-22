@@ -47,14 +47,14 @@ content_hash: d51eb5f43c40
 
 **Used by:**
 - [`length_ribetCocyclesVanishingOn_le`](../../FirstOrder/TraceRelations.lean/22-length_ribetCocyclesVanishingOn_le.md#frag-0404231a) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`length_selmerCocycles_le_crystallineSelmerLength`](22-length_selmerCocycles_le_crystallineSelmerLength.md#frag-1cf9291e)
+- [`length_selmerCocycles_le_crystallineSelmerLength`](22-length_selmerCocycles_le_crystallineSelmerLength.md#frag-93f65ff6)
 <!-- /frag:links -->
 
 <a id="frag-9edb9a10"></a>
 ## 1 · `selmerCocycles` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e0a1bb2eda6c noted=e0a1bb2eda6c -->

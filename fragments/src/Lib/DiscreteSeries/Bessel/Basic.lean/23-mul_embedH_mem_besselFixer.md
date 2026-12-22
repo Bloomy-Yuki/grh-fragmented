@@ -43,16 +43,16 @@ content_hash: fa749aa27538
 - [`toBesselH_mem`](03-toBesselH_mem.md#frag-07072f5c)
 
 **Used by:**
+- [`New.norm_inv_mul_le_of_besselLength_le`](../../../../New/Spanning/Bessel/OpenCellBound.lean/18-New.norm_inv_mul_le_of_besselLength_le.md#frag-8082848a) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 - [`New.exists_mul_eq_mul_gramSection_mul`](../../../../New/Spanning/Bessel/OpenCellBound.lean/19-New.exists_mul_eq_mul_gramSection_mul.md#frag-6be1ed3d) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 - [`New.RealPlace.lintegral_lintegral_gramSection_le`](../../../../New/Spanning/Bessel/SobolevBound.lean/09-New.RealPlace.lintegral_lintegral_gramSection_le.md#frag-78c0acc0) · `src/New/Spanning/Bessel/SobolevBound.lean`
-- [`New.norm_inv_mul_le_of_besselLength_le`](../../../../New/Spanning/Bessel/OpenCellBound.lean/18-New.norm_inv_mul_le_of_besselLength_le.md#frag-8082848a) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-a0623a0c"></a>
 ## 1 · `mul_embedH_mem_besselFixer` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=115b64e58599 noted=115b64e58599 -->

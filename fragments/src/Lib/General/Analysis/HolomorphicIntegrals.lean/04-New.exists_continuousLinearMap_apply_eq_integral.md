@@ -39,8 +39,8 @@ content_hash: 8b16f353c428
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`Exchange.exists_continuousLinearMap_eq_integral_kernel_mul_forms`](../../../Weil/Seesaw.lean/24-Exchange.exists_continuousLinearMap_eq_integral_kernel_mul_f.md#frag-210acf19) · `src/Lib/Weil/Seesaw.lean`
 - [`New.strongIntegral_apply`](05-New.strongIntegral_apply-and-1-more.md#frag-2e294b7b)
+- [`Exchange.exists_continuousLinearMap_eq_integral_kernel_mul_forms`](../../../Weil/Seesaw.lean/24-Exchange.exists_continuousLinearMap_eq_integral_kernel_mul_f.md#frag-210acf19) · `src/Lib/Weil/Seesaw.lean`
 <!-- /frag:links -->
 
 <a id="frag-f926ec2b"></a>

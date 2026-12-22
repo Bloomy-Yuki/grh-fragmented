@@ -46,7 +46,7 @@ content_hash: b80a5d89a862
 ## 1 · `exists_linearMap_eq_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=57821c5d05a5 noted=57821c5d05a5 -->

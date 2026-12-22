@@ -38,20 +38,20 @@ content_hash: 760a2de0f348
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`polyVec_sq_le`](14-polyVec_sq_le.md#frag-f3a2f489)
+- [`abs_polyVec_le`](15-abs_polyVec_le.md#frag-c87a4450)
+- [`abs_isometryScale_mul_le`](16-abs_isometryScale_mul_le.md#frag-85976da8)
 - [`AreSeparatedNodes.norm_positionVec_le`](23-AreSeparatedNodes.norm_positionVec_le.md#frag-65a1765d)
 - [`AreSeparatedNodes.norm_positionIsometry_le`](24-AreSeparatedNodes.norm_positionIsometry_le.md#frag-67a044b9)
-- [`abs_isometryScale_mul_le`](16-abs_isometryScale_mul_le.md#frag-85976da8)
 - [`AreSeparatedNodes.norm_pow_mulVec_positionVec_le`](32-AreSeparatedNodes.norm_pow_mulVec_positionVec_le.md#frag-8c5fd13b)
-- [`abs_polyVec_le`](15-abs_polyVec_le.md#frag-c87a4450)
 - [`IsSteep.exists_isStationary`](35-IsSteep.exists_isStationary.md#frag-d5c6be1e)
-- [`polyVec_sq_le`](14-polyVec_sq_le.md#frag-f3a2f489)
 <!-- /frag:links -->
 
 <a id="frag-d54c2c4e"></a>
 ## 1 · `AreSeparatedNodes` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b46a65cc752c noted=b46a65cc752c -->

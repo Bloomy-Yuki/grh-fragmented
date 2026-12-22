@@ -33,7 +33,7 @@
 | 21 | [`insepDegree_le`](21-insepDegree_le.md) | lemma | 359–394 | — | — | ⬜ | *not described yet* |
 | 22 | [`insepDegree_piPrime_le`](22-insepDegree_piPrime_le.md) | lemma | 397–424 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PrimeNotation.lean](../PrimeNotation.lean/README.md) · [IsogenyIntegrality.lean](../../Integrality/IsogenyIntegrality.lean/README.md)
+**Uses files:** [`src/Lib/CM/FormalGroup/PrimeNotation.lean`](../PrimeNotation.lean/README.md) · [`src/Lib/CM/Integrality/IsogenyIntegrality.lean`](../../Integrality/IsogenyIntegrality.lean/README.md)
 
-**Used by files:** [FormalParameter.lean](../FormalParameter.lean/README.md)
+**Used by files:** [`src/Lib/CM/FormalGroup/FormalParameter.lean`](../FormalParameter.lean/README.md)
 <!-- /frag:index -->

@@ -44,16 +44,16 @@ content_hash: 42db50200ec6
 
 **Used by:**
 - [`exists_eq_principalIdele_mul_adeleNorm`](12-exists_eq_principalIdele_mul_adeleNorm.md#frag-01128343)
+- [`exists_sign_principalIdele_mul_norm_eq_one`](14-exists_sign_principalIdele_mul_norm_eq_one.md#frag-dba67f7a)
 - [`prod_Φ_pos_of_principalIdele_mul_norm_eq_one`](15-prod_-_pos_of_principalIdele_mul_norm_eq_one.md#frag-02972cae)
 - [`exists_quadraticIdeleChar_eq_neg_one`](18-exists_quadraticIdeleChar_eq_neg_one.md#frag-8a9ae701)
-- [`exists_sign_principalIdele_mul_norm_eq_one`](14-exists_sign_principalIdele_mul_norm_eq_one.md#frag-dba67f7a)
 <!-- /frag:links -->
 
 <a id="frag-9bd6e34b"></a>
 ## 1 · `exists_char_isProGalois_ker` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=72fb6c334b92 noted=72fb6c334b92 -->

@@ -42,16 +42,16 @@ content_hash: dfd0671e782d
 - [`pointMap_comp`](../../../Cohomology/Etale/BijectiveComparisons.lean/32-H.push_bijective_of_isIso-and-1-more.md#frag-4df56409) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
 **Used by:**
-- [`IsChartCovered.comap`](51-IsChartCovered.comap.md#frag-1ed4380e)
 - [`New.Variety.isChartCovered_graph_projection`](../../../Cohomology/PointClass/LinearIndependence.lean/11-New.Variety.isChartCovered_graph_projection.md#frag-cdbd5dec) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`EtaleChart.comap`](50-EtaleChart.comap.md#frag-d0e215ed)
+- [`IsChartCovered.comap`](51-IsChartCovered.comap.md#frag-1ed4380e)
 <!-- /frag:links -->
 
 <a id="frag-70ec8248"></a>
 ## 1 · `EtaleChart.range_pointMap_eq_preimage_locus` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ad664ca7fe8e noted=ad664ca7fe8e -->

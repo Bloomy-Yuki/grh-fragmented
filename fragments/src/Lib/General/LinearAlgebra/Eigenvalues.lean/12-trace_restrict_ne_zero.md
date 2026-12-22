@@ -38,8 +38,8 @@ content_hash: f2a0bcf0d855
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.GaloisRep.exists_weak_baseChange`](../../../GaloisRep/Main/OddRank.lean/12-New.GaloisRep.exists_weak_baseChange.md#frag-2657b7fc) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`exists_baseChange_isIwahoriEigen`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/23-exists_baseChange_isIwahoriEigen.md#frag-c6963010) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`New.GaloisRep.exists_weak_baseChange`](../../../GaloisRep/Main/OddRank.lean/12-New.GaloisRep.exists_weak_baseChange.md#frag-2657b7fc) · `src/Lib/GaloisRep/Main/OddRank.lean`
 <!-- /frag:links -->
 
 <a id="frag-148063d4"></a>

@@ -54,7 +54,7 @@ content_hash: 3095c3dd201e
 ## 1 · `exists_map_eq_pow_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d8c630cabb4b noted=d8c630cabb4b -->

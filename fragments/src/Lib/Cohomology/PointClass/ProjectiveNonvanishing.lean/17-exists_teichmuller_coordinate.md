@@ -58,7 +58,7 @@ content_hash: e4c0feb6c8d0
 ## 1 · `exists_teichmuller_coordinate` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0535592dcaff noted=0535592dcaff -->

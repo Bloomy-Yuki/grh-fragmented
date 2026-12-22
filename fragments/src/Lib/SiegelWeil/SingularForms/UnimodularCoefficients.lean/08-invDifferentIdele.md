@@ -42,17 +42,17 @@ content_hash: d5e30c85978a
 - [`scaleIdele`](../../../Weil/Construction/WeilData.lean/04-scaleIdele-and-1-more.md#frag-b518e7dd) · `src/Lib/Weil/Construction/WeilData.lean`
 
 **Used by:**
-- [`smul_eq_of_frameChar_eq`](../../../Weil/Periods/DescentVanishing.lean/25-smul_eq_of_frameChar_eq.md#frag-0b5f8e9f) · `src/Lib/Weil/Periods/DescentVanishing.lean`
-- [`shiftedMean_add_of_isIntMatrix`](37-shiftedMean_add_of_isIntMatrix.md#frag-0d51e570)
-- [`invDifferentIdele_mul_siegelBracket_apply`](23-invDifferentIdele_mul_siegelBracket_apply.md#frag-1a715f8e)
 - [`snd_invDifferentIdele`](09-snd_invDifferentIdele.md#frag-2f167812)
-- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_eq_zero`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/11-New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_.md#frag-35004703) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`stdAddChar_idemAdele_mul`](14-stdAddChar_idemAdele_mul.md#frag-48c6d6d7)
-- [`exists_theta_homSlice_eq_mul_frameChar`](../../../Weil/Periods/DescentVanishing.lean/33-exists_theta_homSlice_eq_mul_frameChar.md#frag-514f4a17) · `src/Lib/Weil/Periods/DescentVanishing.lean`
-- [`frameChar`](../../../Weil/Periods/DescentVanishing.lean/19-firstFrame-and-5-more.md#frag-7b191201) · `src/Lib/Weil/Periods/DescentVanishing.lean`
-- [`exists_linear_centreCoeff`](../../Tower/LineGaussSums.lean/24-exists_linear_centreCoeff.md#frag-81370522) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
-- [`star_invDifferentIdele_inv`](11-star_invDifferentIdele_inv.md#frag-86fc39f7)
 - [`siegelBracket`](10-siegelBracket.md#frag-8bfb2b66)
+- [`star_invDifferentIdele_inv`](11-star_invDifferentIdele_inv.md#frag-86fc39f7)
+- [`stdAddChar_idemAdele_mul`](14-stdAddChar_idemAdele_mul.md#frag-48c6d6d7)
+- [`invDifferentIdele_mul_siegelBracket_apply`](23-invDifferentIdele_mul_siegelBracket_apply.md#frag-1a715f8e)
+- [`shiftedMean_add_of_isIntMatrix`](37-shiftedMean_add_of_isIntMatrix.md#frag-0d51e570)
+- [`exists_linear_centreCoeff`](../../Tower/LineGaussSums.lean/24-exists_linear_centreCoeff.md#frag-fdd03d7b) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`frameChar`](../../../Weil/Periods/DescentVanishing.lean/19-firstFrame-and-5-more.md#frag-7b191201) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`smul_eq_of_frameChar_eq`](../../../Weil/Periods/DescentVanishing.lean/25-smul_eq_of_frameChar_eq.md#frag-0b5f8e9f) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`exists_theta_homSlice_eq_mul_frameChar`](../../../Weil/Periods/DescentVanishing.lean/33-exists_theta_homSlice_eq_mul_frameChar.md#frag-514f4a17) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_eq_zero`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/11-New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_.md#frag-63677acc) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md#frag-dc068af8) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
@@ -60,7 +60,7 @@ content_hash: d5e30c85978a
 ## 1 · `invDifferentIdele` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ce891cf89eba noted=ce891cf89eba -->

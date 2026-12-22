@@ -40,8 +40,8 @@ content_hash: 55b3c8abfce3
 - [`g₃_eq`](12-g3_eq-and-4-more.md#frag-7ef3081d)
 
 **Used by:**
-- [`eq_zero_of_even_of_eq_theta_pow_mul_eval`](../../Integrality/IntegralSections.lean/06-eq_zero_of_even_of_eq_theta_pow_mul_eval.md#frag-553fb9b8) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`sigma_two_mul_sq`](../../Integrality/Doubling.lean/07-sigma_two_mul_sq.md#frag-6800fe18) · `src/Lib/CM/Integrality/Doubling.lean`
+- [`eq_zero_of_even_of_eq_theta_pow_mul_eval`](../../Integrality/IntegralSections.lean/06-eq_zero_of_even_of_eq_theta_pow_mul_eval.md#frag-553fb9b8) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`weierstrass_equation`](15-weierstrass_equation.md#frag-8139a0b5)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 55b3c8abfce3
 ## 1 · `deriv_translatedX_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e23f1293b3b4 noted=e23f1293b3b4 -->

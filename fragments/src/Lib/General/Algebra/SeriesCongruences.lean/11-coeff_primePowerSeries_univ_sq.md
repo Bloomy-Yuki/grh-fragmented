@@ -48,7 +48,7 @@ content_hash: cbbf69ac6d61
 ## 1 · `coeff_primePowerSeries_univ_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1fbe8da65903 noted=1fbe8da65903 -->

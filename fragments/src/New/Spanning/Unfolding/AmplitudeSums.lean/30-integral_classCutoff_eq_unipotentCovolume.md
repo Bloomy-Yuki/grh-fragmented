@@ -54,7 +54,7 @@ content_hash: 452b0b69368f
 ## 1 · `integral_classCutoff_eq_unipotentCovolume` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1c42f0645a51 noted=1c42f0645a51 -->

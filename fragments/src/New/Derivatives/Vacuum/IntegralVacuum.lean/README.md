@@ -42,7 +42,7 @@
 | 30 | [`IsThetaProduct.isJetConjugate_of_map_taylorAtZero_eq`](30-IsThetaProduct.isJetConjugate_of_map_taylorAtZero_eq.md) | lemma | 605–635 | — | — | ⬜ | *not described yet* |
 | 31 | [`exists_isJetConjugate_translates`](31-exists_isJetConjugate_translates.md) | lemma | 638–708 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FiniteLattices.lean](../../../../Lib/CM/FiniteLattices.lean/README.md) · [CanonicalTheta.lean](../../../../Lib/Weil/Construction/CanonicalTheta.lean/README.md) · [TightFrames.lean](../TightFrames.lean/README.md)
+**Uses files:** [`src/Lib/CM/FiniteLattices.lean`](../../../../Lib/CM/FiniteLattices.lean/README.md) · [`src/Lib/Weil/Construction/CanonicalTheta.lean`](../../../../Lib/Weil/Construction/CanonicalTheta.lean/README.md) · [`src/New/Derivatives/Vacuum/TightFrames.lean`](../TightFrames.lean/README.md)
 
-**Used by files:** [JetIntegrality.lean](../JetIntegrality.lean/README.md) · [Scale.lean](../Scale.lean/README.md) · [AdmissibleData.lean](../../../Reduction/Data/AdmissibleData.lean/README.md)
+**Used by files:** [`src/New/Derivatives/Vacuum/JetIntegrality.lean`](../JetIntegrality.lean/README.md) · [`src/New/Derivatives/Vacuum/Scale.lean`](../Scale.lean/README.md) · [`src/New/Reduction/Data/AdmissibleData.lean`](../../../Reduction/Data/AdmissibleData.lean/README.md)
 <!-- /frag:index -->

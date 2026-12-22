@@ -47,7 +47,7 @@ content_hash: 1238c86e86a0
 ## 1 · `deltaE_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ee2aa6c77065 noted=ee2aa6c77065 -->

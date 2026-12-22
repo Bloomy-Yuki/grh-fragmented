@@ -53,7 +53,7 @@
 | 41 | [`mem_Z1_of_injective_of_comp_mem_Z1`](41-mem_Z1_of_injective_of_comp_mem_Z1.md) | lemma | 754–769 | — | — | ⬜ | *not described yet* |
 | 42 | [`Hom.card_eq_card_comap_mul_card_map`](42-Hom.card_eq_card_comap_mul_card_map.md) | lemma | 772–802 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [GaloisDefs.lean](../../Places/GaloisDefs.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Places/GaloisDefs.lean`](../../Places/GaloisDefs.lean/README.md)
 
-**Used by files:** [ProfiniteGalois.lean](../../Places/ProfiniteGalois.lean/README.md) · [CartanMap.lean](../../../General/Algebra/CartanMap.lean/README.md) · [ProfiniteCharacters.lean](../../../General/Groups/ProfiniteCharacters.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/Places/ProfiniteGalois.lean`](../../Places/ProfiniteGalois.lean/README.md) · [`src/Lib/General/Algebra/CartanMap.lean`](../../../General/Algebra/CartanMap.lean/README.md) · [`src/Lib/General/Groups/ProfiniteCharacters.lean`](../../../General/Groups/ProfiniteCharacters.lean/README.md)
 <!-- /frag:index -->

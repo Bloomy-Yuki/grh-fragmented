@@ -41,15 +41,15 @@ content_hash: f265fc500a2c
 - [`CoeffRing.norm_le_one`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/08-CoeffRing.exists_mem_iff-and-1-more.md#frag-84f0a021) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 
 **Used by:**
-- [`ribet_columns`](../RibetElement.lean/10-ribet_columns.md#frag-0b7ca73d) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`IsTraceIdeal.of_isLatticeIn`](14-IsTraceIdeal.of_isLatticeIn.md#frag-89a9ae40)
+- [`ribet_columns`](../RibetElement.lean/10-ribet_columns.md#frag-417810d7) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`IsTraceIdeal.of_isLatticeIn`](14-IsTraceIdeal.of_isLatticeIn.md#frag-ba4503a6)
 <!-- /frag:links -->
 
 <a id="frag-bab204d4"></a>
 ## 1 · `restrictToCoeffRing` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ac43985d25a2 noted=ac43985d25a2 -->

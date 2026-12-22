@@ -42,17 +42,17 @@ content_hash: 3c22f9a6d4fc
 - [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 
 **Used by:**
-- [`exists_theta_identity`](16-exists_theta_identity.md#frag-4f7675a6)
-- [`averagedPullback_normShift_of_mem_dualLattice`](11-averagedPullback_normShift_of_mem_dualLattice.md#frag-55fbd8d1)
-- [`mul_normShift_eq_mul_normShift_sub_sum`](19-mul_normShift_eq_mul_normShift_sub_sum.md#frag-836c1903)
 - [`averagedPullback_mem_thetaSpace`](10-averagedPullback_mem_thetaSpace.md#frag-f289f03c)
+- [`averagedPullback_normShift_of_mem_dualLattice`](11-averagedPullback_normShift_of_mem_dualLattice.md#frag-55fbd8d1)
+- [`exists_theta_identity`](16-exists_theta_identity.md#frag-4f7675a6)
+- [`mul_normShift_eq_mul_normShift_sub_sum`](19-mul_normShift_eq_mul_normShift_sub_sum.md#frag-836c1903)
 <!-- /frag:links -->
 
 <a id="frag-3cea2a2f"></a>
 ## 1 · `normShift_comp_inverse_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a31972b1faf0 noted=a31972b1faf0 -->

@@ -41,11 +41,11 @@ $$r+6\le t.$$
 - [`t`](../AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`negCount_gridSigns_add_lt`](../../../Determinant/Chain/ChainNorms.lean/03-negCount_gridSigns_add_lt.md#frag-3beb25f7) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`code`](34-k_add_t_add_one_le_halfGap.md#frag-464e2b6a)
 - [`abs_descentPair_weight_add_liftWeight_le`](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/03-abs_descentPair_weight_add_liftWeight_le.md#frag-a4b9c530) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`k_add_six_le_t`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/03-k_add_six_le_t-and-6-more.md#frag-b46aea4b) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`negCount_gridSigns_add_lt`](../../../Determinant/Chain/ChainNorms.lean/03-negCount_gridSigns_add_lt.md#frag-3beb25f7) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`card_gridIndex_le_quotientPair_negWeight`](../../../Determinant/Chain/ChainNorms.lean/05-card_gridIndex_le_quotientPair_negWeight.md#frag-ef23e517) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`k_add_six_le_t`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/03-k_add_six_le_t-and-6-more.md#frag-b46aea4b) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [commands](34-k_add_t_add_one_le_halfGap.md#frag-464e2b6a)
 <!-- /frag:links -->
 
 <a id="frag-10eab6fc"></a>

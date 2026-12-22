@@ -40,8 +40,8 @@ content_hash: a6290548dc78
 - [`exists_common_unit_row`](13-exists_common_unit_row.md#frag-4cd05dff)
 
 **Used by:**
-- [`nonempty_characterRows`](../RibetMatrices.lean/47-nonempty_characterRows.md#frag-6b1ae2aa) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 - [`exists_relations_det_eq_pow_mul_det`](15-exists_relations_det_eq_pow_mul_det.md#frag-fbc21851)
+- [`nonempty_characterRows`](../RibetMatrices.lean/47-nonempty_characterRows.md#frag-6b1ae2aa) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 <!-- /frag:links -->
 
 <a id="frag-5af0300b"></a>

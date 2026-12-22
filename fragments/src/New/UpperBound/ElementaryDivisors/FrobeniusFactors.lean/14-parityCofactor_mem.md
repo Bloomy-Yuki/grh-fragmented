@@ -48,7 +48,7 @@ content_hash: 36d5b3d1204e
 ## 1 · `parityCofactor_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fadaa8328af7 noted=fadaa8328af7 -->

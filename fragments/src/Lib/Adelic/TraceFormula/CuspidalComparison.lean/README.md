@@ -15,7 +15,7 @@
 | 3 | [`exists_auxiliary_place`](03-exists_auxiliary_place.md) | lemma | 42–61 | — | — | ⬜ | *not described yet* |
 | 4 | [`trace_eq_of_isCuspidalAt`](04-trace_eq_of_isCuspidalAt.md) | theorem | 64–121 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HeckeEigenforms.lean](../../AutomorphicForms/HeckeEigenforms.lean/README.md) · [LevelCut.lean](../LevelCut.lean/README.md) · [TraceComparison.lean](../TraceComparison.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`](../../AutomorphicForms/HeckeEigenforms.lean/README.md) · [`src/Lib/Adelic/TraceFormula/LevelCut.lean`](../LevelCut.lean/README.md) · [`src/Lib/Adelic/TraceFormula/TraceComparison.lean`](../TraceComparison.lean/README.md)
 
-**Used by files:** [EqualMultiplicities.lean](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/README.md)
+**Used by files:** [`src/New/Spanning/Multiplicities/EqualMultiplicities.lean`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/README.md)
 <!-- /frag:index -->

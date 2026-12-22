@@ -48,7 +48,7 @@ content_hash: 08f0cefd59ba
 ## 1 · `rowCoords_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4e9a6b7b99fb noted=4e9a6b7b99fb -->

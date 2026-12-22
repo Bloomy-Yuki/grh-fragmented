@@ -54,7 +54,7 @@ content_hash: e78c48a93685
 ## 1 · `edgeChar_columnEdge_mul_rowEdge` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6fc04e65f023 noted=6fc04e65f023 -->

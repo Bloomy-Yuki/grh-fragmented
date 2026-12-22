@@ -43,10 +43,10 @@ content_hash: 2d560cd642fb
 - [`boundary_comp_boundary`](03-boundary_comp_boundary.md#frag-244d6359)
 
 **Used by:**
-- [`boundaryFromCoker_comp_π`, `shortExact_boundaryFromCoker_π`](09-boundaryFromCoker_comp_-and-1-more.md#frag-6e655b2c)
-- [`shortExact_boundaryFromCoker`](08-shortExact_boundaryFromCoker.md#frag-818ad8bf)
-- [`map_cocycleClass`](15-map_cocycleClass.md#frag-b37964c9)
 - [`proj_comp_boundaryFromCoker`](05-proj_comp_boundaryFromCoker.md#frag-c4d9116f)
+- [`shortExact_boundaryFromCoker`](08-shortExact_boundaryFromCoker.md#frag-818ad8bf)
+- [`boundaryFromCoker_comp_π`, `shortExact_boundaryFromCoker_π`](09-boundaryFromCoker_comp_-and-1-more.md#frag-6e655b2c)
+- [`map_cocycleClass`](15-map_cocycleClass.md#frag-b37964c9)
 - [`cech_descent_step`](22-cech_descent_step.md#frag-f48cbfa4)
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: 2d560cd642fb
 ## 1 · `boundaryFromCoker` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9f5f7f1adb10 noted=9f5f7f1adb10 -->

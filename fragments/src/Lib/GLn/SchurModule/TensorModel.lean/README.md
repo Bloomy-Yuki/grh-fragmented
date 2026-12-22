@@ -30,7 +30,7 @@
 | 18 | [`range_fillingMatrixOver_eq_span`](18-range_fillingMatrixOver_eq_span.md) | lemma | 325–348 | — | — | ⬜ | *not described yet* |
 | 19 | [`exists_fillingMatrix_mulVec_eq_iff_mem_span`](19-exists_fillingMatrix_mulVec_eq_iff_mem_span.md) | lemma | 351–378 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SchurMatrix.lean](../SchurMatrix.lean/README.md) · [MinorProducts.lean](../../../General/LinearAlgebra/MinorProducts.lean/README.md)
+**Uses files:** [`src/Lib/GLn/SchurModule/SchurMatrix.lean`](../SchurMatrix.lean/README.md) · [`src/Lib/General/LinearAlgebra/MinorProducts.lean`](../../../General/LinearAlgebra/MinorProducts.lean/README.md)
 
-**Used by files:** [WeylKernel.lean](../WeylKernel.lean/README.md)
+**Used by files:** [`src/Lib/GLn/SchurModule/WeylKernel.lean`](../WeylKernel.lean/README.md)
 <!-- /frag:index -->

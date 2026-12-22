@@ -38,8 +38,8 @@ content_hash: 85f147609cda
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_hasDerivAt_realHeisenbergOp`](../../../Weil/Fock/Basic.lean/25-exists_hasDerivAt_realHeisenbergOp.md#frag-4bdecd60) · `src/Lib/Weil/Fock/Basic.lean`
 - [`surjective_fderiv_relations`](../../../Shimura/Uniformisation/LieExponential.lean/16-surjective_fderiv_relations.md#frag-65621d60) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
+- [`exists_hasDerivAt_realHeisenbergOp`](../../../Weil/Fock/Basic.lean/25-exists_hasDerivAt_realHeisenbergOp.md#frag-4bdecd60) · `src/Lib/Weil/Fock/Basic.lean`
 <!-- /frag:links -->
 
 <a id="frag-5a4c39ca"></a>

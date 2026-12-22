@@ -45,10 +45,10 @@ content_hash: ef13860c26b7
 - [`torusEval_rootProd_noncompact`](22-torusEval_rootProd_noncompact.md#frag-745cf844)
 
 **Used by:**
-- [`integrable_dsCoeff_conj`](../FormalDegree.lean/23-integrable_dsCoeff_conj.md#frag-38b968e3) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
-- [`New.Orbital.exists_classFun_orbital_integral`](../MultiplicityOrbitalIntegral.lean/32-New.Orbital.exists_classFun_orbital_integral.md#frag-9054e9f0) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`coeff_top_of_isConeSeriesMultiple`](../FormalDegree.lean/05-coeff_top_of_isConeSeriesMultiple.md#frag-94f38a42) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
 - [`isWeylAntisymm_pow_mul_alternant`](../FormalDegree.lean/19-isWeylAntisymm_pow_mul_alternant.md#frag-c7992bae) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`integrable_dsCoeff_conj`](../FormalDegree.lean/23-integrable_dsCoeff_conj.md#frag-38b968e3) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`New.Orbital.exists_classFun_orbital_integral`](../MultiplicityOrbitalIntegral.lean/32-New.Orbital.exists_classFun_orbital_integral.md#frag-9054e9f0) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 <!-- /frag:links -->
 
 <a id="frag-2ac1ef50"></a>

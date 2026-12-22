@@ -47,7 +47,7 @@ content_hash: 5f6f711b6892
 ## 1 · `continuous_frameVector` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a482e3d31786 noted=a482e3d31786 -->

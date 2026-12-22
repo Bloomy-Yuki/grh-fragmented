@@ -41,9 +41,9 @@ content_hash: 13ab176a9004
 
 **Used by:**
 - [`New.analyticOnNhd_integral_mul_rpow`](19-New.analyticOnNhd_integral_mul_rpow.md#frag-24083ed5)
-- [`differentiable_entireTheta`](../../../Weil/MixedModel/RealTheta.lean/08-differentiable_entireTheta.md#frag-708cbf92) · `src/Lib/Weil/MixedModel/RealTheta.lean`
-- [`differentiableAt_integral_smul_realHeisenbergOp`](../../../Weil/Fock/Basic.lean/23-differentiableAt_integral_smul_realHeisenbergOp.md#frag-7fc8cb7e) · `src/Lib/Weil/Fock/Basic.lean`
 - [`IsAppellHumbert.summable_and_analyticAt_tsum`](../../../Shimura/ComplexTheta/DimensionFormula.lean/02-IsAppellHumbert.summable_and_analyticAt_tsum.md#frag-f69ff7ce) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`differentiableAt_integral_smul_realHeisenbergOp`](../../../Weil/Fock/Basic.lean/23-differentiableAt_integral_smul_realHeisenbergOp.md#frag-7fc8cb7e) · `src/Lib/Weil/Fock/Basic.lean`
+- [`differentiable_entireTheta`](../../../Weil/MixedModel/RealTheta.lean/08-differentiable_entireTheta.md#frag-708cbf92) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 <!-- /frag:links -->
 
 <a id="frag-3ce3777d"></a>

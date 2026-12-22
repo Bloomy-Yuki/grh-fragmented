@@ -49,16 +49,16 @@ content_hash: 47edf939c98d
 
 **Used by:**
 - [`SidePairing.exists_stop_of_hasSignBefore`](../CutExponentBounds.lean/22-SidePairing.exists_stop_of_hasSignBefore.md#frag-22ebc31c) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
+- [`SidePairing.isScaledCupCoboundary_of_gap`](../DeepPoints.lean/07-SidePairing.isScaledCupCoboundary_of_gap.md#frag-f5c8bbeb) · `src/New/Congruences/Lifting/DeepPoints.lean`
 - [`SidePairing.isScaledCupCoboundary_of_jumps_nonpos`](../DeepPoints.lean/12-SidePairing.isScaledCupCoboundary_of_jumps_nonpos.md#frag-abbce3fc) · `src/New/Congruences/Lifting/DeepPoints.lean`
 - [`exists_relLength_le_and_isScaledCupCoboundary`](../FewLowJumps.lean/28-exists_relLength_le_and_isScaledCupCoboundary.md#frag-d0c4b184) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`SidePairing.isScaledCupCoboundary_of_gap`](../DeepPoints.lean/07-SidePairing.isScaledCupCoboundary_of_gap.md#frag-f5c8bbeb) · `src/New/Congruences/Lifting/DeepPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-94f81c94"></a>
 ## 1 · `SidePairing.exists_mem_stopPoints_isSafeMoveSnd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cb808ae6a7fb noted=cb808ae6a7fb -->

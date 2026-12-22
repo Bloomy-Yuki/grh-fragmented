@@ -44,18 +44,18 @@ content_hash: 9cfdfc683c36
 **Used by:**
 - [`radical`](../Cuspidality.lean/04-adelicCoords-and-2-more.md#frag-25247116) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`mem_unipotentRadical_iff`](05-mem_unipotentRadical_iff.md#frag-45e33957)
-- [`integral_unipotentRadical_eq_zero`](12-integral_unipotentRadical_eq_zero.md#frag-4ca75b3e)
-- [`norm_le_of_integral_eq_zero`](14-norm_le_of_integral_eq_zero.md#frag-80791cac)
-- [`norm_le_of_dist_le`](15-norm_le_of_dist_le.md#frag-95c20994)
-- [`isFiniteMeasure_quotMeasure_of_isCompact`](13-isFiniteMeasure_quotMeasure_of_isCompact.md#frag-9df8754c)
 - [`mk_one_mem_unipotentRadical`](07-mk_one_mem_unipotentRadical.md#frag-cb32aeb8)
+- [`integral_unipotentRadical_eq_zero`](12-integral_unipotentRadical_eq_zero.md#frag-7164d0ed)
+- [`isFiniteMeasure_quotMeasure_of_isCompact`](13-isFiniteMeasure_quotMeasure_of_isCompact.md#frag-9df8754c)
+- [`norm_le_of_integral_eq_zero`](14-norm_le_of_integral_eq_zero.md#frag-eb882b5c)
+- [`norm_le_of_dist_le`](15-norm_le_of_dist_le.md#frag-95c20994)
 <!-- /frag:links -->
 
 <a id="frag-12ffb742"></a>
 ## 1 · `unipotentRadical` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=149b1a1db1a8 noted=149b1a1db1a8 -->

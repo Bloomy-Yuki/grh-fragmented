@@ -38,12 +38,12 @@ content_hash: 05a042dc76f8
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.exists_eigencharacter_of_ne_bot`](10-New.exists_eigencharacter_of_ne_bot.md#frag-26c355cf)
-- [`exists_pow_sub_smul_mul_eq_zero_of_commute`](14-exists_pow_sub_smul_mul_eq_zero_of_commute.md#frag-43b6bc1b)
-- [`IsUnitary.le_span_joint_eigenvectors`](../../../Weil/Unramified/SplitHecke.lean/17-IsUnitary.le_span_joint_eigenvectors.md#frag-4e2976ab) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`HCParam.exists_highest_vector`](../../../DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean/04-HCParam.exists_highest_vector.md#frag-98d4051f) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`New.exists_eigenvector_of_functional`](08-New.exists_eigenvector_of_functional.md#frag-a98e3de0)
+- [`New.exists_eigencharacter_of_ne_bot`](10-New.exists_eigencharacter_of_ne_bot.md#frag-26c355cf)
+- [`exists_pow_sub_smul_mul_eq_zero_of_commute`](14-exists_pow_sub_smul_mul_eq_zero_of_commute.md#frag-43b6bc1b)
 - [`exists_eigenvector_mem_range_of_commute`](15-exists_eigenvector_mem_range_of_commute.md#frag-d281f1f3)
+- [`IsUnitary.le_span_joint_eigenvectors`](../../../Weil/Unramified/SplitHecke.lean/17-IsUnitary.le_span_joint_eigenvectors.md#frag-4e2976ab) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 <!-- /frag:links -->
 
 <a id="frag-b08095ec"></a>

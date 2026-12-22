@@ -65,7 +65,7 @@ content_hash: 71594b4e3b1c
 ## 1 · `exists_zeroTermFin_splitting_vacElem_eq_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=29bdc53ef3c6 noted=29bdc53ef3c6 -->

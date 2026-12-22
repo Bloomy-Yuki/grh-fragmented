@@ -47,7 +47,7 @@ content_hash: c6c11a3a2da9
 ## 1 · `isBounded_degreeSlab` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ac9f93721617 noted=ac9f93721617 -->

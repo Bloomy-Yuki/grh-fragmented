@@ -44,15 +44,15 @@ content_hash: f3d4030d52b3
 - [`localAut`](22-localAut.md#frag-9d0e056a)
 
 **Used by:**
+- [`tripleBlock_eq_range_blockPoint`, `blockPoint_eq_iff`](39-tripleBlock_eq_range_blockPoint-and-1-more.md#frag-9c59ac83)
 - [`finite_tripleBlock_inter_support`](40-finite_tripleBlock_inter_support.md#frag-3d9acfa7)
-- [`blockPoint_eq_iff`, `tripleBlock_eq_range_blockPoint`](39-tripleBlock_eq_range_blockPoint-and-1-more.md#frag-3ff9f6e1)
 <!-- /frag:links -->
 
 <a id="frag-cbb358cd"></a>
 ## 1 · `blockPoint` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2ce5463bdc21 noted=2ce5463bdc21 -->

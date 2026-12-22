@@ -55,7 +55,7 @@ content_hash: d36653ef0bc4
 ## 1 · `schrodingerOpAtN_directDatum_mem_raises` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=093e5798a2e2 noted=093e5798a2e2 -->

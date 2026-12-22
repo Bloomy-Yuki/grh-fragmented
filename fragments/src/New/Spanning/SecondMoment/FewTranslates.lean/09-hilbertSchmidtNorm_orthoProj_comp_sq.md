@@ -50,7 +50,7 @@ content_hash: 11a3afb55b9b
 ## 1 · `hilbertSchmidtNorm_orthoProj_comp_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ec2849a78fe4 noted=ec2849a78fe4 -->

@@ -53,9 +53,9 @@ content_hash: 280697a665d2
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`vecMul_frameImage_dotProduct_cons_init_eq_of_agrees`](50-vecMul_frameImage_dotProduct_cons_init_eq_of_agrees.md#frag-e0c72c07)
 - [`reduceAboveM_det_eq_zero_of_meetsAt`](55-reduceAboveM_det_eq_zero_of_meetsAt.md#frag-1ea34c96)
 - [`meetsAt_of_eq_of_mem_reducedImage`](../SquareExpansion.lean/17-meetsAt_of_eq_of_mem_reducedImage.md#frag-44d426be) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
-- [`vecMul_frameImage_dotProduct_cons_init_eq_of_agrees`](50-vecMul_frameImage_dotProduct_cons_init_eq_of_agrees.md#frag-e0c72c07)
 <!-- /frag:links -->
 
 <a id="frag-5eaad4b2"></a>

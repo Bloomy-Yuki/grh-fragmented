@@ -41,16 +41,16 @@ content_hash: fadc81dd4502
 - [`coe_frobPow_one`](04-natCast_eq_zero_of_algebra_oFlat-and-3-more.md#frag-a20e8028)
 
 **Used by:**
-- [`PadicTest.perfectRing_quotient_tiltNearZeros`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/21-PadicTest.perfectRing_quotient_tiltNearZeros.md#frag-1682d10f) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`exists_tensorPush_ne_zero_of_isChain`](../../../PadicComparison/Descent/AlmostDescent.lean/19-exists_tensorPush_ne_zero_of_isChain.md#frag-56ea00de) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`exists_perfect_valuationRing_factor`](../../../PadicComparison/Descent/AlmostDescent.lean/21-exists_perfect_valuationRing_factor.md#frag-cda2da3c) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`PadicTest.perfectRing_quotient_tiltNearZeros`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/21-PadicTest.perfectRing_quotient_tiltNearZeros.md#frag-1682d10f) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-dfaa33a8"></a>
 ## 1 · `perfectRing_of_pow_surjective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a7a1c8045317 noted=a7a1c8045317 -->

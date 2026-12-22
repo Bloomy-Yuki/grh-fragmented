@@ -46,8 +46,8 @@ content_hash: f12675b32124
 - [`eq_of_linkSource_eq_of_linkTarget_eq`](20-eq_of_linkSource_eq_of_linkTarget_eq.md#frag-48212b85)
 
 **Used by:**
+- [`linkSourceEquiv`, `linkTargetEquiv`](35-linkSourceEquiv-and-1-more.md#frag-cb395364)
 - [`ker_perpToPositive`](42-ker_perpToPositive.md#frag-1e63265e)
-- [`linkTargetEquiv`, `linkSourceEquiv`](35-linkSourceEquiv-and-1-more.md#frag-745b1b2d)
 - [`finrank_commonLink`](../TermStructure.lean/22-finrank_commonLink.md#frag-977c236a) · `src/New/Spanning/Unfolding/TermStructure.lean`
 <!-- /frag:links -->
 

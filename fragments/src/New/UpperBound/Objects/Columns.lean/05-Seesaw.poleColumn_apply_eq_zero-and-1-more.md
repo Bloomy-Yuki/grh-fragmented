@@ -41,8 +41,8 @@ content_hash: 65aae845e10f
 - [`Seesaw.poleColumn`, `Seesaw.poleRow`](04-Seesaw.poleColumn-and-1-more.md#frag-5def1ecb)
 
 **Used by:**
-- [`gluingTuple_mem_supportedTranslations`](../../Divisibility/ChainDatumExpansion.lean/12-gluingTuple_mem_supportedTranslations.md#frag-a4d17219) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`gluedDoubleLiftDatum_translateDatum`](../../Divisibility/ChainDatumExpansion.lean/07-gluedDoubleLiftDatum_translateDatum.md#frag-d15061e7) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`gluingTuple_mem_supportedTranslations`](../../Divisibility/ChainDatumExpansion.lean/12-gluingTuple_mem_supportedTranslations.md#frag-a4d17219) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 <!-- /frag:links -->
 
 <a id="frag-237bf03c"></a>

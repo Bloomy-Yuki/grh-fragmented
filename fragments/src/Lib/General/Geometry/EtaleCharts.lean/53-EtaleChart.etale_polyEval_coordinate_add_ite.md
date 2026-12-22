@@ -48,7 +48,7 @@ content_hash: f7a98fbff1be
 ## 1 · `EtaleChart.etale_polyEval_coordinate_add_ite` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6d3ef8c8ec11 noted=6d3ef8c8ec11 -->

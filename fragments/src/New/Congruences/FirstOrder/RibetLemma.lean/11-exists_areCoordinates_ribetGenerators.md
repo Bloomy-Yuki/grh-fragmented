@@ -41,8 +41,8 @@ content_hash: a27b34a4b124
 - [`AreCoordinates`, `ribetGenerators`](../RibetMatrices.lean/22-ribetGenerators-and-1-more.md#frag-e694d9ce) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 
 **Used by:**
-- [`exists_isCommonRibetElement_addVal_le`](18-exists_isCommonRibetElement_addVal_le.md#frag-a9a0e690)
 - [`exists_smul_eq_zero_of_mem_ribetCocyclesIn`](16-exists_smul_eq_zero_of_mem_ribetCocyclesIn.md#frag-dda601d8)
+- [`exists_isCommonRibetElement_addVal_le`](18-exists_isCommonRibetElement_addVal_le.md#frag-a9a0e690)
 <!-- /frag:links -->
 
 <a id="frag-137c8498"></a>

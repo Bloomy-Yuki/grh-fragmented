@@ -46,11 +46,11 @@ content_hash: 8adc6be73187
 - [`descentPair_colsPlus_apply`](07-descentPair_colsPlus_apply.md#frag-7caad7e8)
 
 **Used by:**
-- [`LValueData.hasLiftHeckePolynomial_trivialLift`](../CharacterLiftNorm.lean/09-LValueData.hasLiftHeckePolynomial_trivialLift.md#frag-5419e0eb) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`LValueData.formAction_trivialLift`](../TwistedRatio.lean/14-LValueData.formAction_trivialLift.md#frag-972f3323) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
-- [`LValueData.inner_thetaLift_constForm_self`](../CharacterLiftNorm.lean/22-LValueData.inner_thetaLift_constForm_self.md#frag-9ee465f1) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`LValueData.trivialLift_eq_smul_thetaLift`](../CharacterLiftNorm.lean/07-LValueData.trivialLift_eq_smul_thetaLift.md#frag-db27a3d8) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`LValueData.trivialLift_eq_smul_thetaLift`](../CharacterLiftNorm.lean/07-LValueData.trivialLift_eq_smul_thetaLift.md#frag-fc09f81f) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`LValueData.lift_fockDatum_const_one`](../CharacterLiftNorm.lean/08-LValueData.lift_fockDatum_const_one.md#frag-fbb29b0b) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`LValueData.hasLiftHeckePolynomial_trivialLift`](../CharacterLiftNorm.lean/09-LValueData.hasLiftHeckePolynomial_trivialLift.md#frag-5419e0eb) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`LValueData.inner_thetaLift_constForm_self`](../CharacterLiftNorm.lean/22-LValueData.inner_thetaLift_constForm_self.md#frag-9ee465f1) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`LValueData.formAction_trivialLift`](../TwistedRatio.lean/14-LValueData.formAction_trivialLift.md#frag-972f3323) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 <!-- /frag:links -->
 
 <a id="frag-876c0f07"></a>

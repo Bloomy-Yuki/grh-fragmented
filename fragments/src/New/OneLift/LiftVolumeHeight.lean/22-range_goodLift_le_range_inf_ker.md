@@ -55,7 +55,7 @@ content_hash: 65bbda403cfc
 ## 1 · `range_goodLift_le_range_inf_ker` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0928d5232f6d noted=0928d5232f6d -->

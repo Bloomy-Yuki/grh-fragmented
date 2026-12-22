@@ -44,17 +44,17 @@ content_hash: cce229733da7
 **Used by:**
 - [`New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_injective`](../../../Cohomology/PointClass/ProjectiveSpace.lean/25-New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_inj.md#frag-34ce53f5) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 - [`New.Variety.exists_cancels_frobPow_locally`](../../CrystallineFrobenius.lean/06-New.Variety.exists_cancels_frobPow_locally.md#frag-4b5a36d8) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`PadicTest.bijective_locConstAlg_map_algebraMap`](../../Primitive/PeriodCoefficients.lean/16-PadicTest.bijective_locConstAlg_map_algebraMap.md#frag-594b6a6a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`genericTest`](../../HodgeTate/GenericFibre.lean/22-genericTest.md#frag-618015bf) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
-- [`PadicTest.le_ker_of_tiltNearZeros_le_ker`](../../Primitive/PeriodCoefficients.lean/20-PadicTest.le_ker_of_tiltNearZeros_le_ker.md#frag-645c76bb) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`instance : IsAbsIntegrallyClosed c.ProdRing`](04-instance-IsAbsIntegrallyClosed-c.ProdRing.md#frag-6b73004b)
+- [`genericTest`](../../HodgeTate/GenericFibre.lean/22-genericTest.md#frag-618015bf) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`PadicTest.bijective_locConstAlg_map_algebraMap`](../../Primitive/PeriodCoefficients.lean/16-PadicTest.bijective_locConstAlg_map_algebraMap.md#frag-594b6a6a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`PadicTest.le_ker_of_tiltNearZeros_le_ker`](../../Primitive/PeriodCoefficients.lean/20-PadicTest.le_ker_of_tiltNearZeros_le_ker.md#frag-645c76bb) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-4e69a022"></a>
 ## 1 · `isTest` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=627313c259e9 noted=627313c259e9 -->

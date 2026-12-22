@@ -41,8 +41,8 @@ content_hash: 5f773165fdaa
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`inducesOn_besselPairHom`](14-inducesOn_besselPairHom.md#frag-7b67d13c)
 - [`lowersFlag_besselPairHom`](13-lowersFlag_besselPairHom.md#frag-e28fcdc2)
+- [`inducesOn_besselPairHom`](14-inducesOn_besselPairHom.md#frag-7b67d13c)
 - [`exists_besselPairHom_fst_eq`](15-exists_besselPairHom_fst_eq.md#frag-fb370cf8)
 <!-- /frag:links -->
 

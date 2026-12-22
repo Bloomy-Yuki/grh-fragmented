@@ -44,13 +44,13 @@ content_hash: a8efb9536c52
 - [`powerCoeff`, `stringPower`](02-powerCoeff-and-1-more.md#frag-8c62c8c0)
 
 **Used by:**
-- [`middlePower_eq_single`](08-middlePower_eq_single.md#frag-4b6ed850)
 - [`shift_factor_mul_powerCoeff`](04-shift_factor_mul_powerCoeff.md#frag-608540d3)
 - [`form_stringPower`](06-form_stringPower.md#frag-8154b070)
+- [`middlePower_eq_single`](08-middlePower_eq_single.md#frag-4b6ed850)
 - [`stringMap_factor_mul_powerCoeff`](11-stringMap_factor_mul_powerCoeff.md#frag-c42f7fb4)
 - [`exists_stringSum_eq`](15-exists_stringSum_eq.md#frag-5468d8a0)
-- [`stringMap_mulVec_stringPower`](12-stringMap_mulVec_stringPower.md#frag-8cc0d14d)
 - [`shift_mulVec_stringPower`](05-shift_mulVec_stringPower.md#frag-d09abcac)
+- [`stringMap_mulVec_stringPower`](12-stringMap_mulVec_stringPower.md#frag-8cc0d14d)
 - [`stringMapFin_stringSum`](17-stringMapFin_stringSum.md#frag-aaff7b1b)
 <!-- /frag:links -->
 

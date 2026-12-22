@@ -39,8 +39,8 @@ content_hash: da736e9091ce
 - [`New.measurePreserving_sigma`](02-New.measurePreserving_sigma.md#frag-1bc254bd)
 
 **Used by:**
-- [`volume_degreeSlab_le`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/29-volume_degreeSlab_le.md#frag-25ea3409) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
 - [`pi_normalizedVolume`](../../../Weil/Fock/Basic.lean/32-pi_normalizedVolume.md#frag-ea77257c) · `src/Lib/Weil/Fock/Basic.lean`
+- [`volume_degreeSlab_le`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/29-volume_degreeSlab_le.md#frag-25ea3409) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
 - [`measurePreserving_rowCoords`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/13-measurePreserving_rowCoords.md#frag-b20516f0) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
 <!-- /frag:links -->
 

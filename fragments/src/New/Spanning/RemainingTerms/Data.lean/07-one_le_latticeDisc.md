@@ -49,7 +49,7 @@ content_hash: 5b688efda1de
 ## 1 · `one_le_latticeDisc` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b02fc1f2bd01 noted=b02fc1f2bd01 -->

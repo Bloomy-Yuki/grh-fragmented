@@ -43,15 +43,15 @@ content_hash: 34a2753973fb
 - [`jump_eq_jump_one_of_period`](31-jump_eq_jump_one_of_period.md#frag-0fecbb45)
 
 **Used by:**
-- [`hasJumpsAt_zero_of_finite_image_inertia`](44-hasJumpsAt_zero_of_finite_image_inertia.md#frag-c36dd39d)
 - [`isPotentiallyCrystalline_of_unramified_char`](38-isPotentiallyCrystalline_of_unramified_char.md#frag-db4d8f45)
+- [`hasJumpsAt_zero_of_finite_image_inertia`](44-hasJumpsAt_zero_of_finite_image_inertia.md#frag-c36dd39d)
 <!-- /frag:links -->
 
 <a id="frag-3c084fb3"></a>
 ## 1 · `jump_eq_jump_one_of_unramified_char` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8b18cd072499 noted=8b18cd072499 -->

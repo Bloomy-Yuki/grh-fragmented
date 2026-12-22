@@ -40,15 +40,15 @@ content_hash: 27572156b174
 - [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be)
 
 **Used by:**
-- [`homZeroPart`](46-homZeroPart-and-1-more.md#frag-31fc680b)
 - [`isIntMatrix_latticeLift`](../AdmissibleEvaluation.lean/15-isIntMatrix_latticeLift.md#frag-be3d6a58) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`homZeroPart`](46-homZeroPart-and-1-more.md#frag-31fc680b)
 <!-- /frag:links -->
 
 <a id="frag-aea786dc"></a>
 ## 1 · `even_length_middle` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b8603df8064e noted=b8603df8064e -->

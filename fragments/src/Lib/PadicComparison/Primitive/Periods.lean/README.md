@@ -25,7 +25,7 @@
 | 13 | [`primitivePeriodMap_isBijective`](13-primitivePeriodMap_isBijective.md) | lemma | 244–316 | — | — | ⬜ | *not described yet* |
 | 14 | [`exists_primitive_period_comparison`](14-exists_primitive_period_comparison.md) | lemma | 319–341 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [EllAdicCohomology.lean](../../../Cohomology/Etale/EllAdicCohomology.lean/README.md) · [PeriodCoefficients.lean](../PeriodCoefficients.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Etale/EllAdicCohomology.lean`](../../../Cohomology/Etale/EllAdicCohomology.lean/README.md) · [`src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`](../PeriodCoefficients.lean/README.md)
 
-**Used by files:** [PeriodMap.lean](../../HodgeTate/PeriodMap.lean/README.md)
+**Used by files:** [`src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`](../../HodgeTate/PeriodMap.lean/README.md)
 <!-- /frag:index -->

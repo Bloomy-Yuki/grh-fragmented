@@ -35,16 +35,16 @@ content_hash: 93dd6c844ffc
 <!-- frag:links -->
 **Source:** [`src/Lib/General/LinearAlgebra/MinorProducts.lean` L2–42](../../../../../../src/Lib/General/LinearAlgebra/MinorProducts.lean#L2-L42) · **File overview:** [MinorProducts.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/README.md)
+- [`src/Lib/General/Analysis/HolomorphicIntegrals.lean`](../../Analysis/HolomorphicIntegrals.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-f3a92da4"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=61204299a04b noted=61204299a04b -->
@@ -56,10 +56,7 @@ import Lib.General.Analysis.HolomorphicIntegrals
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-8c19ae14"></a>

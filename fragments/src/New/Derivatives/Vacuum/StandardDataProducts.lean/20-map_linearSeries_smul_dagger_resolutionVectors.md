@@ -52,7 +52,7 @@ content_hash: 78c32273331b
 ## 1 · `map_linearSeries_smul_dagger_resolutionVectors` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=21c56cea41e8 noted=21c56cea41e8 -->

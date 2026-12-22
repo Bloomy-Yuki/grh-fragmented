@@ -50,15 +50,15 @@ content_hash: 8eba92ad1b55
 - [`finHeisenbergOp_mem_finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/47-finHeisenbergOp_mem_finitePart.md#frag-2d0b6a93) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
-- [`exists_zeroTerm_eq_integrated`](../UnfoldingStages.lean/23-exists_zeroTerm_eq_integrated.md#frag-b95f637b) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`finEval_arrowProduct_equivariant`](51-finEval_arrowProduct_equivariant.md#frag-ecccfaf8)
+- [`exists_zeroTerm_eq_integrated`](../UnfoldingStages.lean/23-exists_zeroTerm_eq_integrated.md#frag-b95f637b) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-863badc8"></a>
 ## 1 · `arrowTensor_finEval` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9eacf1f1d8fd noted=9eacf1f1d8fd -->

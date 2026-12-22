@@ -40,20 +40,20 @@ content_hash: 9604e40dd11d
 - [`polyVec`](03-polyVec-and-2-more.md#frag-67a1d91e)
 
 **Used by:**
+- [`AreSeparatedNodes.norm_positionVec_le`](23-AreSeparatedNodes.norm_positionVec_le.md#frag-65a1765d)
+- [`AreOppositeNodes.linearIndependent_positionVec`](27-AreOppositeNodes.linearIndependent_positionVec.md#frag-1f1ca545)
+- [`IsSteep.gram_positionVec`](28-IsSteep.gram_positionVec.md#frag-c9b0aafe)
+- [`IsSteep.isPosition`](30-IsSteep.isPosition.md#frag-551a7f31)
+- [`intDiagonal_mul_positionVec`](31-intDiagonal_mul_positionVec.md#frag-e192b853)
 - [`AreSeparatedNodes.norm_pow_mulVec_positionVec_le`](32-AreSeparatedNodes.norm_pow_mulVec_positionVec_le.md#frag-11382808)
 - [`exists_intDiagonal_mul_positionIsometry`](33-exists_intDiagonal_mul_positionIsometry.md#frag-1f072cf3)
-- [`AreOppositeNodes.linearIndependent_positionVec`](27-AreOppositeNodes.linearIndependent_positionVec.md#frag-1f1ca545)
-- [`IsSteep.isPosition`](30-IsSteep.isPosition.md#frag-551a7f31)
-- [`AreSeparatedNodes.norm_positionVec_le`](23-AreSeparatedNodes.norm_positionVec_le.md#frag-65a1765d)
-- [`IsSteep.gram_positionVec`](28-IsSteep.gram_positionVec.md#frag-c9b0aafe)
-- [`intDiagonal_mul_positionVec`](31-intDiagonal_mul_positionVec.md#frag-e192b853)
 <!-- /frag:links -->
 
 <a id="frag-518f7d3a"></a>
 ## 1 · `positionVec_apply_inr` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc3775de1462 noted=bc3775de1462 -->

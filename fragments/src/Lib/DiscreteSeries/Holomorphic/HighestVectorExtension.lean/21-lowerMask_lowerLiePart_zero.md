@@ -47,7 +47,7 @@ content_hash: 163659ac95e0
 ## 1 · `lowerMask_lowerLiePart_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f25b0e16142d noted=f25b0e16142d -->

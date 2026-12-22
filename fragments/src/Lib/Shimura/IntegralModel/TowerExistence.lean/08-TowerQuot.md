@@ -43,18 +43,18 @@ content_hash: 06dc7509f196
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
 **Used by:**
-- [`UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq`](12-UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq.md#frag-3d840f0c)
-- [`UniversalFamily.GraphClosure.point_comp_proj_towerPairs`](10-UniversalFamily.GraphClosure.point_comp_proj_towerPairs.md#frag-65c73f67)
-- [`New.Variety.exists_model`](13-New.Variety.exists_model.md#frag-857ea4e3)
-- [`UniversalFamily.GraphClosure.exists_deck_towerPairs`](11-UniversalFamily.GraphClosure.exists_deck_towerPairs.md#frag-a44e5f23)
 - [`towerPairs`](09-towerPairs.md#frag-fc7fd4db)
+- [`UniversalFamily.GraphClosure.point_comp_proj_towerPairs`](10-UniversalFamily.GraphClosure.point_comp_proj_towerPairs.md#frag-65c73f67)
+- [`UniversalFamily.GraphClosure.exists_deck_towerPairs`](11-UniversalFamily.GraphClosure.exists_deck_towerPairs.md#frag-a44e5f23)
+- [`UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq`](12-UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq.md#frag-3d840f0c)
+- [`New.Variety.exists_model`](13-New.Variety.exists_model.md#frag-857ea4e3)
 <!-- /frag:links -->
 
 <a id="frag-73a3858a"></a>
 ## 1 · `TowerQuot` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0839aef9b350 noted=0839aef9b350 -->

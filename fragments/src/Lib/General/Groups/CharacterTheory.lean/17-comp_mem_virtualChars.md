@@ -39,12 +39,12 @@ content_hash: b3109989f9e1
 - [`virtualChars`](08-virtualChars.md#frag-a84b3dc0)
 
 **Used by:**
-- [`Lift.mul`](../../../LocalGL/Shintani/CosetDescent.lean/17-Lift.mul.md#frag-1d955843) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`Lift.hasCommonLift`](../../../LocalGL/Shintani/CosetDescent.lean/05-Lift.hasCommonLift-and-4-more.md#frag-6a739510) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`Lift.exists_lift_of_descendsTo`](../../../LocalGL/Shintani/CosetDescent.lean/10-Lift.exists_lift_of_descendsTo.md#frag-c3444321) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`hasCommonLift_of_gal_trivial`](../../../LocalGL/Shintani/CosetDescent.lean/11-hasCommonLift_of_gal_trivial.md#frag-8ba5ba89) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`Lift.evalGL_mem_virtualChars`](../../../LocalGL/Shintani/CosetDescent.lean/13-Lift.lift_constOne-and-2-more.md#frag-30aed34a) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`DescendsTo.induceClassFn_parabolic`](../../../LocalGL/Shintani/CosetDescent.lean/15-DescendsTo.induceClassFn_parabolic.md#frag-586e4caa) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
-- [`Lift.hasCommonLift`](../../../LocalGL/Shintani/CosetDescent.lean/05-Lift.hasCommonLift-and-4-more.md#frag-6a739510) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
-- [`hasCommonLift_of_gal_trivial`](../../../LocalGL/Shintani/CosetDescent.lean/11-hasCommonLift_of_gal_trivial.md#frag-8ba5ba89) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
-- [`Lift.exists_lift_of_descendsTo`](../../../LocalGL/Shintani/CosetDescent.lean/10-Lift.exists_lift_of_descendsTo.md#frag-c3444321) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`Lift.mul`](../../../LocalGL/Shintani/CosetDescent.lean/17-Lift.mul.md#frag-1d955843) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`sum_evalGL_prod_eq_zero_iff`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/02-sum_evalGL_prod_eq_zero_iff.md#frag-ea0dfa44) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: b3109989f9e1
 ## 1 · `comp_mem_virtualChars` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b95b33245680 noted=b95b33245680 -->

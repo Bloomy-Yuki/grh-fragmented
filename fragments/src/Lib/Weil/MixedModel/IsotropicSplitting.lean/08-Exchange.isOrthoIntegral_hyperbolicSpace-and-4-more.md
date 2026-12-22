@@ -52,13 +52,13 @@ content_hash: b303eb791e0e
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`exists_theta_homSlice_eq_mul_frameChar`](../../Periods/DescentVanishing.lean/33-exists_theta_homSlice_eq_mul_frameChar.md#frag-514f4a17) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`instance : IsBaseAdapted (removePlanes p V)`](../AdaptedSplitting.lean/05-instance-IsBaseAdapted-removePlanes-p-V.md#frag-53a62833) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`exists_isBaseAdapted_comp_removePlanes`](../AdaptedSplitting.lean/13-exists_isBaseAdapted_comp_removePlanes.md#frag-86e636a3) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`exists_hyperbolic_levi_multiplier_nonneg`](../ThetaInvariance.lean/04-exists_hyperbolic_levi_multiplier_nonneg.md#frag-97c3fdec) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`of_eq_submatrix_mul_of_injective`](11-of_eq_submatrix_mul_of_injective.md#frag-18c981b2)
+- [`exists_theta_homSlice_eq_mul_frameChar`](../../Periods/DescentVanishing.lean/33-exists_theta_homSlice_eq_mul_frameChar.md#frag-514f4a17) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`mul`](09-mul.md#frag-49726327)
 - [`block_diag`](10-block_diag.md#frag-7c3c4788)
+- [`of_eq_submatrix_mul_of_injective`](11-of_eq_submatrix_mul_of_injective.md#frag-18c981b2)
 <!-- /frag:links -->
 
 <a id="frag-99cb3924"></a>

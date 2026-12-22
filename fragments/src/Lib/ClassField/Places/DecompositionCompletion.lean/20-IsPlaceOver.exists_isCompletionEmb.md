@@ -51,13 +51,13 @@ content_hash: f715f5d02a33
 - [`nonempty_isCompletionEmb_of_isPadicAt`](18-nonempty_isCompletionEmb_of_isPadicAt.md#frag-36078038)
 
 **Used by:**
-- [`exists_isFrob_localArtin_eq_inv`](../../Local/ArtinMap.lean/21-exists_isFrob_localArtin_eq_inv.md#frag-006e4c1a) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`valuation_sub_lt_one_iff_of_localArtin_eq`](../../Local/ArtinMap.lean/30-valuation_sub_lt_one_iff_of_localArtin_eq.md#frag-051a2d57) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`abelianLift_artinAt_principal`](../../Local/ArtinMap.lean/27-abelianLift_artinAt_principal.md#frag-31792331) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`IsPlaceOver.smul_root_eq_of_local_pow`](../../Global/ExistenceTheorem.lean/11-IsPlaceOver.smul_root_eq_of_local_pow.md#frag-5a389083) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-9dc30dd5)
-- [`denseRange_localArtin`](../../Local/ArtinMap.lean/20-denseRange_localArtin.md#frag-c2c6242b) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`isNormCompatible`](../../Local/ArtinMap.lean/18-isNormCompatible.md#frag-d7d9c9db) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`denseRange_localArtin`](../../Local/ArtinMap.lean/20-denseRange_localArtin.md#frag-c2c6242b) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`exists_isFrob_localArtin_eq_inv`](../../Local/ArtinMap.lean/21-exists_isFrob_localArtin_eq_inv.md#frag-006e4c1a) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`abelianLift_artinAt_principal`](../../Local/ArtinMap.lean/27-abelianLift_artinAt_principal.md#frag-31792331) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`valuation_sub_lt_one_iff_of_localArtin_eq`](../../Local/ArtinMap.lean/30-valuation_sub_lt_one_iff_of_localArtin_eq.md#frag-051a2d57) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-9dc30dd5)
 <!-- /frag:links -->
 
 <a id="frag-e13a4d53"></a>

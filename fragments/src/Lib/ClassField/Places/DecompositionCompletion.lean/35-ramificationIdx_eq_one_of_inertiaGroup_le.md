@@ -51,7 +51,7 @@ content_hash: b5d507dd79f5
 ## 1 · `ramificationIdx_eq_one_of_inertiaGroup_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=123f7e2d27e0 noted=123f7e2d27e0 -->

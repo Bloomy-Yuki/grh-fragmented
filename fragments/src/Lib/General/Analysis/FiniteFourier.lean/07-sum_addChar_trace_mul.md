@@ -39,16 +39,16 @@ content_hash: 053667e7528a
 - [`sum_addChar_dotProduct`](06-sum_addChar_dotProduct.md#frag-db093711)
 
 **Used by:**
-- [`sum_dataInner_traceChar_div_card`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/10-sum_dataInner_traceChar_div_card.md#frag-1c2a0771) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`matrixFourier_nextDatum_fromBlocks`](../../../../New/Determinant/Chain/SquareLaw.lean/20-matrixFourier_nextDatum_fromBlocks.md#frag-c0b6bfe8) · `src/New/Determinant/Chain/SquareLaw.lean`
 - [`Exchange.matrixFourier_matrixFourier`](08-Exchange.matrixFourier_matrixFourier.md#frag-df36d8b9)
+- [`matrixFourier_nextDatum_fromBlocks`](../../../../New/Determinant/Chain/SquareLaw.lean/20-matrixFourier_nextDatum_fromBlocks.md#frag-c0b6bfe8) · `src/New/Determinant/Chain/SquareLaw.lean`
+- [`sum_dataInner_traceChar_div_card`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/10-sum_dataInner_traceChar_div_card.md#frag-1c2a0771) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-f9007b07"></a>
 ## 1 · `sum_addChar_trace_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2b74e6f2df0e noted=2b74e6f2df0e -->

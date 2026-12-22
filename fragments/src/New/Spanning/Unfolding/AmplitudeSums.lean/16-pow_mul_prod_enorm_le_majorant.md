@@ -45,15 +45,15 @@ content_hash: d5506201a063
 - [`one_le_scaledBesselLengthProd`](12-one_le_scaledBesselLengthProd-and-1-more.md#frag-eaf854be)
 
 **Used by:**
-- [`tsum_amplitudeMajorant_lt_top`](25-tsum_amplitudeMajorant_lt_top.md#frag-2b837d19)
 - [`enorm_besselKernel_sub_cut_le`](18-enorm_besselKernel_sub_cut_le.md#frag-ce189669)
+- [`tsum_amplitudeMajorant_lt_top`](25-tsum_amplitudeMajorant_lt_top.md#frag-2b837d19)
 <!-- /frag:links -->
 
 <a id="frag-4410fcd8"></a>
 ## 1 · `pow_mul_prod_enorm_le_majorant` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=376a33d6381a noted=376a33d6381a -->

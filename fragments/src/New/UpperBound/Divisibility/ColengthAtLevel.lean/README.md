@@ -23,7 +23,7 @@
 | 11 | [`colengthDvd_comap_upOperator_pow`](11-colengthDvd_comap_upOperator_pow.md) | lemma | 264–285 | — | — | ⬜ | *not described yet* |
 | 12 | [`exists_colengthDvd_upIntegralForms_pow`](12-exists_colengthDvd_upIntegralForms_pow.md) | lemma | 288–316 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Colength.lean](../../../Reduction/Lattices/Colength.lean/README.md) · [SetupAtLevel.lean](../SetupAtLevel.lean/README.md) · [Rows.lean](../../Objects/Rows.lean/README.md)
+**Uses files:** [`src/New/Reduction/Lattices/Colength.lean`](../../../Reduction/Lattices/Colength.lean/README.md) · [`src/New/UpperBound/Divisibility/SetupAtLevel.lean`](../SetupAtLevel.lean/README.md) · [`src/New/UpperBound/Objects/Rows.lean`](../../Objects/Rows.lean/README.md)
 
-**Used by files:** [LocalDivisibility.lean](../LocalDivisibility.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Divisibility/LocalDivisibility.lean`](../LocalDivisibility.lean/README.md)
 <!-- /frag:index -->

@@ -41,23 +41,23 @@ content_hash: a2c0f3cd827d
 - [`Floors.hyperbolicGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-ba0b4a82) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`HyperbolicBasis.measurePreserving_inclMatrix_flatChart`](../../../../New/Spanning/Frames/FiberMeasures.lean/16-HyperbolicBasis.measurePreserving_inclMatrix_flatChart.md#frag-06dc8804) · `src/New/Spanning/Frames/FiberMeasures.lean`
-- [`IntegralPlace.isIntMatrix_floorBasis`](../../../../New/Spanning/Frames/StandardLevel.lean/11-IntegralPlace.isIntMatrix_floorBasis.md#frag-1d24c7ce) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`IntegralPlace.exists_isIntMatrix_hyperbolicBasis`](../../../../New/Spanning/Frames/StandardLevel.lean/10-IntegralPlace.exists_isIntMatrix_hyperbolicBasis.md#frag-21ae290b) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`HyperbolicBasis.floorBasis_mulVec_eq_zero`](../../../../New/Spanning/Frames/StandardLevel.lean/12-HyperbolicBasis.floorBasis_mulVec_eq_zero.md#frag-32b54f11) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`HyperbolicBasis.integral_floorQuadricMeasure_top`](../../../../New/Spanning/Frames/FiberMeasures.lean/19-HyperbolicBasis.integral_floorQuadricMeasure_top.md#frag-41783ee9) · `src/New/Spanning/Frames/FiberMeasures.lean`
-- [`HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChart`](../../../../New/Spanning/Frames/FiberMeasures.lean/18-HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChar.md#frag-670a80b0) · `src/New/Spanning/Frames/FiberMeasures.lean`
 - [`complexBasis`](../ComplexPlace.lean/03-complexBasis.md#frag-90e63c62) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
-- [`IntegralPlace.exists_measure_floorGroup_top`](../../../../New/Spanning/Frames/StandardLevel.lean/17-IntegralPlace.exists_measure_floorGroup_top.md#frag-b56ed1dc) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`PlaceData`](../../../../New/Spanning/Frames/Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`Place.weylLaw`](26-Place.weylLaw.md#frag-d806b5d4)
+- [`HyperbolicBasis.measurePreserving_inclMatrix_flatChart`](../../../../New/Spanning/Frames/FiberMeasures.lean/16-HyperbolicBasis.measurePreserving_inclMatrix_flatChart.md#frag-06dc8804) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChart`](../../../../New/Spanning/Frames/FiberMeasures.lean/18-HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChar.md#frag-670a80b0) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`HyperbolicBasis.integral_floorQuadricMeasure_top`](../../../../New/Spanning/Frames/FiberMeasures.lean/19-HyperbolicBasis.integral_floorQuadricMeasure_top.md#frag-41783ee9) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`PlaceData`](../../../../New/Spanning/Frames/Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`IntegralPlace.exists_isIntMatrix_hyperbolicBasis`](../../../../New/Spanning/Frames/StandardLevel.lean/10-IntegralPlace.exists_isIntMatrix_hyperbolicBasis.md#frag-21ae290b) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`IntegralPlace.isIntMatrix_floorBasis`](../../../../New/Spanning/Frames/StandardLevel.lean/11-IntegralPlace.isIntMatrix_floorBasis.md#frag-1d24c7ce) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`HyperbolicBasis.floorBasis_mulVec_eq_zero`](../../../../New/Spanning/Frames/StandardLevel.lean/12-HyperbolicBasis.floorBasis_mulVec_eq_zero.md#frag-32b54f11) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`IntegralPlace.exists_measure_floorGroup_top`](../../../../New/Spanning/Frames/StandardLevel.lean/17-IntegralPlace.exists_measure_floorGroup_top.md#frag-b56ed1dc) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-31ba82be"></a>
 ## 1 · `HyperbolicBasis` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=97792c7d0e80 noted=97792c7d0e80 -->

@@ -41,9 +41,9 @@ content_hash: cf0b843d8571
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
+- [`exists_mem_dyadicShell`](06-exists_mem_dyadicShell.md#frag-c07d57fe)
 - [`notMem_positionBall_of_mem_dyadicShell`](07-notMem_positionBall_of_mem_dyadicShell.md#frag-0e90570d)
 - [`isShell_dyadicShell`](19-isShell_dyadicShell.md#frag-bf5417e1)
-- [`exists_mem_dyadicShell`](06-exists_mem_dyadicShell.md#frag-c07d57fe)
 - [`formConst_mul_lintegral_le`](20-formConst_mul_lintegral_le.md#frag-c766e231)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: cf0b843d8571
 ## 1 · `dyadicShell` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8e53fd82fd44 noted=8e53fd82fd44 -->

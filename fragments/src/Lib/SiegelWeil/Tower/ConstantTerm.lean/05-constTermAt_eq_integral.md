@@ -50,8 +50,8 @@ content_hash: a9224916cbe0
 
 **Used by:**
 - [`hasSum_constTermAt`](06-hasSum_constTermAt.md#frag-60070b85)
-- [`measurable_lineSum`](35-measurable_lineSum.md#frag-899c7ffe)
 - [`lineSum_smul`](34-lineSum_smul.md#frag-d8658c69)
+- [`measurable_lineSum`](35-measurable_lineSum.md#frag-899c7ffe)
 <!-- /frag:links -->
 
 <a id="frag-f7d5ab9a"></a>

@@ -48,7 +48,7 @@ content_hash: 99bfc8548668
 ## 1 · `IsKernelExtension.card_add_eq_finrank` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ad2abadb4fc1 noted=ad2abadb4fc1 -->

@@ -48,13 +48,13 @@ content_hash: 67c6ee35fe20
 - [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
-- [`tsum_integral_eq_of_not_survives`](../Unfolding.lean/16-tsum_integral_eq_of_not_survives.md#frag-34363273) · `src/Lib/Weil/Periods/Unfolding.lean`
-- [`integral_tsum_classTerm_eq_zero`](../Unfolding.lean/15-integral_tsum_classTerm_eq_zero.md#frag-6f60b4d7) · `src/Lib/Weil/Periods/Unfolding.lean`
-- [`exists_agreesWithStringMap`](19-exists_agreesWithStringMap.md#frag-83d5fc8d)
-- [`hasLeftInv_submatrix_of_survives`](18-hasLeftInv_submatrix_of_survives.md#frag-8917711c)
-- [`exists_classTerm_mul_eq_of_not_survives`](../Unfolding.lean/14-exists_classTerm_mul_eq_of_not_survives.md#frag-92b8bc2f) · `src/Lib/Weil/Periods/Unfolding.lean`
-- [`hasDegreeGe_of_survives`](17-hasDegreeGe_of_survives.md#frag-98d817a2)
 - [`formAdjoint_mul_self_mulVec_apply_eq_of_survives`](14-formAdjoint_mul_self_mulVec_apply_eq_of_survives.md#frag-c18f5d53)
+- [`hasDegreeGe_of_survives`](17-hasDegreeGe_of_survives.md#frag-98d817a2)
+- [`hasLeftInv_submatrix_of_survives`](18-hasLeftInv_submatrix_of_survives.md#frag-8917711c)
+- [`exists_agreesWithStringMap`](19-exists_agreesWithStringMap.md#frag-e01fc959)
+- [`exists_classTerm_mul_eq_of_not_survives`](../Unfolding.lean/14-exists_classTerm_mul_eq_of_not_survives.md#frag-92b8bc2f) · `src/Lib/Weil/Periods/Unfolding.lean`
+- [`integral_tsum_classTerm_eq_zero`](../Unfolding.lean/15-integral_tsum_classTerm_eq_zero.md#frag-6f60b4d7) · `src/Lib/Weil/Periods/Unfolding.lean`
+- [`tsum_integral_eq_of_not_survives`](../Unfolding.lean/16-tsum_integral_eq_of_not_survives.md#frag-34363273) · `src/Lib/Weil/Periods/Unfolding.lean`
 - [`tsum_agreeingTranslates`](../Unfolding.lean/20-tsum_agreeingTranslates.md#frag-e15579b6) · `src/Lib/Weil/Periods/Unfolding.lean`
 <!-- /frag:links -->
 
@@ -62,7 +62,7 @@ content_hash: 67c6ee35fe20
 ## 1 · `Survives` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6a44f6c9d7a9 noted=6a44f6c9d7a9 -->

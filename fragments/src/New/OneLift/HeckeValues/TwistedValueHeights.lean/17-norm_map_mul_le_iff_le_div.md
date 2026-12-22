@@ -45,7 +45,7 @@ content_hash: 42f72b6ed9e1
 ## 1 · `norm_map_mul_le_iff_le_div` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=98bc55755bfb noted=98bc55755bfb -->

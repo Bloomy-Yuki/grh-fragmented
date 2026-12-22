@@ -38,9 +38,9 @@ content_hash: 7d7c9f810944
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`U.hasse_principle_coboundary`](../../../Adelic/Landherr.lean/17-U.hasse_principle_coboundary.md#frag-630b41d3) · `src/Lib/Adelic/Landherr.lean`
 - [`mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/09-mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm.md#frag-25447036) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`exists_isRootChoice_GL`](../../../LocalGL/Shintani/CosetDescent.lean/08-exists_isRootChoice_GL.md#frag-3d6459fb) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
-- [`U.hasse_principle_coboundary`](../../../Adelic/Landherr.lean/17-U.hasse_principle_coboundary.md#frag-630b41d3) · `src/Lib/Adelic/Landherr.lean`
 <!-- /frag:links -->
 
 <a id="frag-073aa4bf"></a>

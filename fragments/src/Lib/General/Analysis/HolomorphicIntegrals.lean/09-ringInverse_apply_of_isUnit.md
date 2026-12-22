@@ -45,7 +45,7 @@ content_hash: c219e1bd1c25
 ## 1 · `ringInverse_apply_of_isUnit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3fd999e91dad noted=3fd999e91dad -->

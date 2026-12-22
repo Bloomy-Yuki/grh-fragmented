@@ -50,7 +50,7 @@ content_hash: 3985f4444773
 ## 1 · `continuous_realPairWeil` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=819add7af755 noted=819add7af755 -->

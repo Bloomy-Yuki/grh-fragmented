@@ -48,7 +48,7 @@ content_hash: 6cdf812b0c7f
 ## 1 · `summable_norm_slice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=adbfd907db13 noted=adbfd907db13 -->

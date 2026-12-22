@@ -40,8 +40,8 @@ content_hash: 73bdc4da75f0
 - [`New.deriv_derivWeierstrassP`](../Basic.lean/37-New.deriv_derivWeierstrassP.md#frag-e141854a) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
-- [`derivative_taylorVia_translatedY`](53-derivative_taylorVia_translatedY.md#frag-2e05e3d4)
 - [`deriv_translatedY_zero`](17-analyticAt_translatedX_zero-and-2-more.md#frag-6c497d17)
+- [`derivative_taylorVia_translatedY`](53-derivative_taylorVia_translatedY.md#frag-2e05e3d4)
 <!-- /frag:links -->
 
 <a id="frag-ad1d763c"></a>

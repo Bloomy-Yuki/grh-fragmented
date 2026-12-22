@@ -24,7 +24,7 @@
 | 12 | [`norm_taylorCoeff_dslope_le_inv_pow`](12-norm_taylorCoeff_dslope_le_inv_pow.md) | lemma | 309–335 | — | — | ⬜ | *not described yet* |
 | 13 | [`eventually_abs_le_inv_pow_of_transform`](13-eventually_abs_le_inv_pow_of_transform.md) | theorem | 338–402 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [EntireLFunction.lean](../../EntireLFunction.lean/README.md)
+**Uses files:** [`src/Lib/Analytic/EntireLFunction.lean`](../../EntireLFunction.lean/README.md)
 
-**Used by files:** [PrimeNumberTheorem.lean](../../../../New/Reduction/Zeros/PrimeNumberTheorem.lean/README.md)
+**Used by files:** [`src/New/Reduction/Zeros/PrimeNumberTheorem.lean`](../../../../New/Reduction/Zeros/PrimeNumberTheorem.lean/README.md)
 <!-- /frag:index -->

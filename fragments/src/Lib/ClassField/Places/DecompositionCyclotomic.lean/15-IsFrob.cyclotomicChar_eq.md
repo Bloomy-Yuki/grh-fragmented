@@ -50,7 +50,7 @@ content_hash: bde06f5fe33f
 ## 1 · `IsFrob.cyclotomicChar_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=19f061cc30b0 noted=19f061cc30b0 -->

@@ -44,20 +44,20 @@ content_hash: 27b239ed3c44
 - [`finMean_equiv`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-5b0faccb) · `src/Lib/General/Groups/CharacterTheory.lean`
 
 **Used by:**
-- [`descendsTo_induceClassFn_greenCuspidal_mulMoebius`](../../Shintani/CosetDescent.lean/24-descendsTo_induceClassFn_greenCuspidal_mulMoebius.md#frag-1c188956) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
-- [`DescendsTo.card_mul_classInner`](../../Shintani/LiftingGreenCharacters.lean/18-DescendsTo.card_mul_classInner.md#frag-2aa37add) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`classInner_evalGL_prod`](44-classInner_evalGL_prod.md#frag-446b8249)
 - [`IsLabel.isIrreducibleChar_labelChar`](../LabelCharacters.lean/11-IsLabel.isIrreducibleChar_labelChar.md#frag-30bd3882) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`labelIdem_orthogonal`](../LabelCharacters.lean/15-labelIdem_orthogonal.md#frag-3826d885) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`classInner_evalGL_prod`](44-classInner_evalGL_prod.md#frag-446b8249)
-- [`lift_labelChar_of_not_isRoot_one`](../../Shintani/LiftingGreenCharacters.lean/19-lift_labelChar_of_not_isRoot_one.md#frag-6a78e718) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`descendsTo_induceClassFn_greenCuspidal_mulMoebius`](../../Shintani/CosetDescent.lean/24-descendsTo_induceClassFn_greenCuspidal_mulMoebius.md#frag-1c188956) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`descendsTo_induceClassFn_of_rankInner_eq`](../../Shintani/CosetDescent.lean/25-descendsTo_induceClassFn_of_rankInner_eq.md#frag-d9e041f8) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`DescendsTo.card_mul_classInner`](../../Shintani/LiftingGreenCharacters.lean/18-DescendsTo.card_mul_classInner.md#frag-2aa37add) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`lift_labelChar_of_not_isRoot_one`](../../Shintani/LiftingGreenCharacters.lean/19-lift_labelChar_of_not_isRoot_one.md#frag-6a78e718) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-29a43d31"></a>
 ## 1 · `classInner_evalGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4eef8d018206 noted=4eef8d018206 -->

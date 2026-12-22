@@ -42,24 +42,24 @@ content_hash: 493a2f5aea21
 - [`selmerModule`](../../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
-- [`localTerm`](../../../../New/Congruences/Selmer/SelmerData.lean/03-congruenceTerm-and-3-more.md#frag-02a5006e) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`length_localCocycles_le`](09-length_localCocycles_le.md#frag-92b20e63)
+- [`tiedSetting`](../../../../New/Congruences/Selmer/Count.lean/10-tiedSetting.md#frag-798b5c1b) · `src/New/Congruences/Selmer/Count.lean`
 - [`exists_length_localCocycles_tied_le`](../../../../New/Congruences/Selmer/Count.lean/14-exists_length_localCocycles_tied_le.md#frag-0d32b85d) · `src/New/Congruences/Selmer/Count.lean`
-- [`sum_length_localCocycles_placeOver_le`](../../../../New/Congruences/Selmer/Count.lean/18-sum_length_localCocycles_placeOver_le.md#frag-25f3f152) · `src/New/Congruences/Selmer/Count.lean`
+- [`exists_length_cocycles_le`](../../../../New/Congruences/Selmer/Count.lean/16-exists_length_cocycles_le.md#frag-c90f2441) · `src/New/Congruences/Selmer/Count.lean`
 - [`sum_length_localCocycles_placesDividing_le`](../../../../New/Congruences/Selmer/Count.lean/17-sum_length_localCocycles_placesDividing_le.md#frag-34edb84a) · `src/New/Congruences/Selmer/Count.lean`
+- [`sum_length_localCocycles_placeOver_le`](../../../../New/Congruences/Selmer/Count.lean/18-sum_length_localCocycles_placeOver_le.md#frag-a1601776) · `src/New/Congruences/Selmer/Count.lean`
+- [`exists_sum_length_localCocycles_tied_le`](../../../../New/Congruences/Selmer/Count.lean/19-exists_sum_length_localCocycles_tied_le.md#frag-b41f6a53) · `src/New/Congruences/Selmer/Count.lean`
+- [`exists_length_tiedSelmer_le`](../../../../New/Congruences/Selmer/Count.lean/20-exists_length_tiedSelmer_le.md#frag-4f005df6) · `src/New/Congruences/Selmer/Count.lean`
+- [`localTerm`](../../../../New/Congruences/Selmer/SelmerData.lean/03-congruenceTerm-and-3-more.md#frag-02a5006e) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`length_localCocycles_le_finrank_mul`](../../../../New/Congruences/Selmer/SelmerData.lean/10-length_localCocycles_le_finrank_mul.md#frag-36a77006) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`mem_selmerZ1_of_mem_selmerModule`](../../../../New/Congruences/Selmer/SelmerData.lean/15-mem_selmerZ1_of_mem_selmerModule.md#frag-478f6b00) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`exists_length_tiedSelmer_le`](../../../../New/Congruences/Selmer/Count.lean/20-exists_length_tiedSelmer_le.md#frag-4f005df6) · `src/New/Congruences/Selmer/Count.lean`
-- [`exists_sum_length_localCocycles_tied_le`](../../../../New/Congruences/Selmer/Count.lean/19-exists_sum_length_localCocycles_tied_le.md#frag-6160ec81) · `src/New/Congruences/Selmer/Count.lean`
-- [`length_localCocycles_le`](09-length_localCocycles_le.md#frag-7037e816)
-- [`tiedSetting`](../../../../New/Congruences/Selmer/Count.lean/10-tiedSetting.md#frag-798b5c1b) · `src/New/Congruences/Selmer/Count.lean`
-- [`exists_length_cocycles_le`](../../../../New/Congruences/Selmer/Count.lean/16-exists_length_cocycles_le.md#frag-c90f2441) · `src/New/Congruences/Selmer/Count.lean`
-- [`sub_one_smul_eq_of_commute`](../../../../New/Congruences/Selmer/Untied.lean/06-sub_one_smul_eq_of_commute.md#frag-169a269a) · `src/New/Congruences/Selmer/Untied.lean`
-- [`commute_affineAction`](../../../../New/Congruences/Selmer/Untied.lean/05-commute_affineAction.md#frag-3f4ba56c) · `src/New/Congruences/Selmer/Untied.lean`
 - [`affineAction_apply_eq`](06-affineAction_apply_eq-and-1-more.md#frag-b5e1d03e)
-- [`affineAction_pow_apply`](../../../../New/Congruences/Selmer/Untied.lean/03-affineAction_pow_apply.md#frag-b76e388b) · `src/New/Congruences/Selmer/Untied.lean`
 - [`cocycle_eq_zero_on_inertia_of_tameGenerator`](07-cocycle_eq_zero_on_inertia_of_tameGenerator.md#frag-cc0d6e50)
 - [`affineAction_apply`](../../../../New/Congruences/Selmer/Untied.lean/02-affineAction_apply.md#frag-d0bf91da) · `src/New/Congruences/Selmer/Untied.lean`
+- [`affineAction_pow_apply`](../../../../New/Congruences/Selmer/Untied.lean/03-affineAction_pow_apply.md#frag-b76e388b) · `src/New/Congruences/Selmer/Untied.lean`
 - [`affineAction_pow_eq_one`](../../../../New/Congruences/Selmer/Untied.lean/04-affineAction_pow_eq_one.md#frag-e10ebfec) · `src/New/Congruences/Selmer/Untied.lean`
+- [`commute_affineAction`](../../../../New/Congruences/Selmer/Untied.lean/05-commute_affineAction.md#frag-3f4ba56c) · `src/New/Congruences/Selmer/Untied.lean`
+- [`sub_one_smul_eq_of_commute`](../../../../New/Congruences/Selmer/Untied.lean/06-sub_one_smul_eq_of_commute.md#frag-169a269a) · `src/New/Congruences/Selmer/Untied.lean`
 <!-- /frag:links -->
 
 <a id="frag-d9cf12f2"></a>

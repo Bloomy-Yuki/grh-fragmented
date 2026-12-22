@@ -30,7 +30,7 @@
 | 18 | [`lintegral_gauss_sum_le_idealZeta`](18-lintegral_gauss_sum_le_idealZeta.md) | lemma | 387–444 | — | — | ⬜ | *not described yet* |
 | 19 | [`idealZeta_intAdeles_pow_le`](19-idealZeta_intAdeles_pow_le.md) | lemma | 447–493 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DefiniteClassSums.lean](../../Adelic/Reduction/DefiniteClassSums.lean/README.md) · [EulerProduct.lean](../../ClassField/HeckeL/EulerProduct.lean/README.md) · [FiniteMultiplier.lean](../../Weil/Construction/FiniteMultiplier.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Reduction/DefiniteClassSums.lean`](../../Adelic/Reduction/DefiniteClassSums.lean/README.md) · [`src/Lib/ClassField/HeckeL/EulerProduct.lean`](../../ClassField/HeckeL/EulerProduct.lean/README.md) · [`src/Lib/Weil/Construction/FiniteMultiplier.lean`](../../Weil/Construction/FiniteMultiplier.lean/README.md)
 
-**Used by files:** [SemilocalProducts.lean](../../Adelic/Adeles/SemilocalProducts.lean/README.md) · [FinitePlaceDensity.lean](../OneVector/FinitePlaceDensity.lean/README.md) · [Discriminants.lean](../../../New/Spanning/RemainingTerms/Discriminants.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Adeles/SemilocalProducts.lean`](../../Adelic/Adeles/SemilocalProducts.lean/README.md) · [`src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`](../OneVector/FinitePlaceDensity.lean/README.md) · [`src/New/Spanning/RemainingTerms/Discriminants.lean`](../../../New/Spanning/RemainingTerms/Discriminants.lean/README.md)
 <!-- /frag:index -->

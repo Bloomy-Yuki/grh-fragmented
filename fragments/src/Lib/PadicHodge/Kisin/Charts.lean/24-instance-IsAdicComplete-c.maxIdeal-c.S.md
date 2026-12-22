@@ -50,7 +50,7 @@ content_hash: 72b3e54987a8
 ## 1 · `instance : IsAdicComplete c.maxIdeal c.S` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=42b64243f662 noted=42b64243f662 -->

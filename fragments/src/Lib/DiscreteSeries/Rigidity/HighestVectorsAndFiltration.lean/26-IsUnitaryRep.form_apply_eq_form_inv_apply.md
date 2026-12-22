@@ -42,17 +42,17 @@ content_hash: 78c1de225dbb
 - [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
-- [`integratedRep_fix_of_isKHighest`](../KernelFixes.lean/18-integratedRep_fix_of_isKHighest.md#frag-08c73f91) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`IsDerivedAction.form_E_eq_sign_mul`](27-IsDerivedAction.form_E_eq_sign_mul.md#frag-7dd94130)
 - [`integratedRep_eq_zero_of_notMem_rootCone`](../KernelFixes.lean/13-integratedRep_eq_zero_of_notMem_rootCone.md#frag-bdc17fa1) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`re_integratedRep_dsKernel_pos`](../KernelFixes.lean/14-re_integratedRep_dsKernel_pos.md#frag-f163ee5c) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`integratedRep_fix_of_isKHighest`](../KernelFixes.lean/18-integratedRep_fix_of_isKHighest.md#frag-08c73f91) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 <!-- /frag:links -->
 
 <a id="frag-edd495e0"></a>
 ## 1 · `IsUnitaryRep.form_apply_eq_form_inv_apply` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=626434f73340 noted=626434f73340 -->

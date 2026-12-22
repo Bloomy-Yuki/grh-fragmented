@@ -52,7 +52,7 @@ content_hash: 97e51942acb8
 ## 1 · `principalLevel_subgroupOf_stdLevel_eq_ker` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9990d3f5dc2f noted=9990d3f5dc2f -->

@@ -49,7 +49,7 @@ content_hash: fbb3391292e7
 ## 1 · `tensorPoly_vecMulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9386ccf526e7 noted=9386ccf526e7 -->

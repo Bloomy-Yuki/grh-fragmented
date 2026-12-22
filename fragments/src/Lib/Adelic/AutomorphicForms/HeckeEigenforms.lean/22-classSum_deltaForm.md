@@ -43,11 +43,12 @@ content_hash: c75617eadf53
 - [`mem_transporter`](10-mem_transporter.md#frag-d1bf125b)
 - [`DoubleCosets`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-6c28be37) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`card_transporter`](11-card_transporter.md#frag-50ceaf44)
+- [`card_classAut_out`](../../Hecke/ClassSums.lean/09-card_classAut_out.md#frag-a949d45e) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
-- [`normalizedDescent_classForm`](../../../../New/OneLift/TestedForms.lean/07-normalizedDescent_classForm.md#frag-1a651a32) · `src/New/OneLift/TestedForms.lean`
 - [`integral_lastPathConjDelta_mul`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/22-integral_lastPathConjDelta_mul.md#frag-c2b8d46b) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`inner_classForm`](../../../../New/OneLift/TestedForms.lean/06-inner_classForm.md#frag-c907388a) · `src/New/OneLift/TestedForms.lean`
+- [`normalizedDescent_classForm`](../../../../New/OneLift/TestedForms.lean/07-normalizedDescent_classForm.md#frag-1a651a32) · `src/New/OneLift/TestedForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-085afd53"></a>
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
   · exact fun c hc ↦ by
       rw [h_value, card_transporter, ite_eq_right (by rwa [h_class, eq_comm]), zero_smul, smul_zero]
 ```
-<sub>`frag:0b8b1aa6` · L310–325 · uses [`deltaForm`](16-deltaForm.md#frag-8319cd9d), [`transporter`](08-transporter.md#frag-f62d3e9e), [`deltaForm_apply`](17-deltaForm_apply.md#frag-f2279614), [`mem_transporter`](10-mem_transporter.md#frag-d1bf125b), [`DoubleCosets`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-6c28be37), [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`card_transporter`](11-card_transporter.md#frag-50ceaf44)</sub>
+<sub>`frag:0b8b1aa6` · L310–325 · uses [`deltaForm`](16-deltaForm.md#frag-8319cd9d), [`transporter`](08-transporter.md#frag-f62d3e9e), [`deltaForm_apply`](17-deltaForm_apply.md#frag-f2279614), [`mem_transporter`](10-mem_transporter.md#frag-d1bf125b), [`DoubleCosets`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-6c28be37), [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`card_transporter`](11-card_transporter.md#frag-50ceaf44), [`card_classAut_out`](../../Hecke/ClassSums.lean/09-card_classAut_out.md#frag-a949d45e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,8 +40,8 @@ content_hash: 6a01e359a8c0
 - [`reindexGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-4107d7fd) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`New.apply_eq_prod_smul_of_valuation_lt_one`](26-New.apply_eq_prod_smul_of_valuation_lt_one.md#frag-38ced7d1)
 - [`New.blockTriangular_intGL_map_reindexGL_symm_of_valuation_lt_one`](23-New.blockTriangular_intGL_map_reindexGL_symm_of_valuation_lt.md#frag-869a5e35)
+- [`New.apply_eq_prod_smul_of_valuation_lt_one`](26-New.apply_eq_prod_smul_of_valuation_lt_one.md#frag-38ced7d1)
 - [`New.exists_sorted_of_detChar`](29-New.exists_sorted_of_detChar.md#frag-d92a1aa9)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 6a01e359a8c0
 ## 1 · `New.reindexGL_symm_mem_intGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=70662b3d860c noted=70662b3d860c -->

@@ -37,15 +37,20 @@ content_hash: f1092b7a1496
 
 **Depends on:**
 - [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/CM/Sigma/Basic.lean`](../../../../Lib/CM/Sigma/Basic.lean/README.md)
+- [`src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/README.md)
+- [`src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`](../../../../Lib/DiscreteSeries/Bruhat/FloorFibre.lean/README.md)
+- [`src/Lib/DiscreteSeries/Bruhat/SphereFibres.lean`](../../../../Lib/DiscreteSeries/Bruhat/SphereFibres.lean/README.md)
+- [`src/Lib/Weil/Construction/HeisenbergModel.lean`](../../../../Lib/Weil/Construction/HeisenbergModel.lean/README.md)
+- [`src/New/Spanning/Bessel/Basic.lean`](../../Bessel/Basic.lean/README.md)
+- [`src/New/Spanning/Frames/Correlations.lean`](../Correlations.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-45c719a8"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a235e1a25b7e noted=a235e1a25b7e -->
@@ -62,10 +67,7 @@ import New.Spanning.Frames.Correlations
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-7e10186e"></a>

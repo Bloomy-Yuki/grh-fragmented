@@ -53,7 +53,7 @@ content_hash: 43cb5388d7a6
 ## 1 · `unitaryLevel_eq_comap_toFibers` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f4b2c1268e53 noted=f4b2c1268e53 -->

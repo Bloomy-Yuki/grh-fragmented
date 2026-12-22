@@ -41,17 +41,17 @@ content_hash: 2bad8166209d
 - [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)
 
 **Used by:**
-- [`HCParam.IsKHighest.sum_card_sq_add_mul_nonneg`](23-HCParam.IsKHighest.sum_card_sq_add_mul_nonneg.md#frag-50f8a319)
-- [`HCParam.IsKHighest.norm_apply_le_mul_norm`](../HighestVectorsAndFiltration.lean/14-HCParam.IsKHighest.norm_apply_le_mul_norm.md#frag-a7bda0bb) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`HCParam.IsKHighest.finite_filtration`](../HighestVectorsAndFiltration.lean/08-HCParam.IsKHighest.finite_filtration.md#frag-a9e83c81) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`HCParam.IsKHighest.norm_apply_le_mul_norm`](../HighestVectorsAndFiltration.lean/14-HCParam.IsKHighest.norm_apply_le_mul_norm.md#frag-a7bda0bb) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`New.exists_detecting_family`](../HighestVectorsAndFiltration.lean/21-New.exists_detecting_family.md#frag-d2b0ba5a) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`HCParam.IsKHighest.sum_card_sq_add_mul_nonneg`](23-HCParam.IsKHighest.sum_card_sq_add_mul_nonneg.md#frag-50f8a319)
 <!-- /frag:links -->
 
 <a id="frag-16658e65"></a>
 ## 1 · `IsUnitaryCasimirGe.inner_casimir` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=13fb60fc4ad6 noted=13fb60fc4ad6 -->

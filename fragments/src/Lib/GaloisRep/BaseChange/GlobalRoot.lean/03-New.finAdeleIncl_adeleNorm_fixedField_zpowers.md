@@ -43,15 +43,15 @@ content_hash: 2ec71b47a9e8
 - [`finAdeleIncl_adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/24-adeleNorm_finAdeleIncl-and-1-more.md#frag-ad416c9e) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 
 **Used by:**
-- [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-3311d1ff)
 - [`New.exists_principalIdele_div_mul_adeleMap_eq`](04-New.exists_principalIdele_div_mul_adeleMap_eq.md#frag-ab707590)
+- [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-3311d1ff)
 <!-- /frag:links -->
 
 <a id="frag-de7d99d6"></a>
 ## 1 · `New.finAdeleIncl_adeleNorm_fixedField_zpowers` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3368e6b54aa9 noted=3368e6b54aa9 -->

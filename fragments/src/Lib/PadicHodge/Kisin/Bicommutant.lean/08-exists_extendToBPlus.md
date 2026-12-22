@@ -48,8 +48,8 @@ content_hash: ebd52138def6
 - [`exists_adic_extension`](../../../General/Algebra/AdicCompletion.lean/30-exists_adic_extension.md#frag-2d5a79e9) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`extendToBPlus_ainfToBPlus`, `extendToBPlus_mem_amaxImage`](10-extendToBPlus_ainfToBPlus-and-2-more.md#frag-2e9c1210)
 - [`extendToBPlus`](09-extendToBPlus.md#frag-ff22ca14)
+- [`extendToBPlus_ainfToBPlus`, `extendToBPlus_mem_amaxImage`](10-extendToBPlus_ainfToBPlus-and-2-more.md#frag-2e9c1210)
 <!-- /frag:links -->
 
 <a id="frag-a5495425"></a>

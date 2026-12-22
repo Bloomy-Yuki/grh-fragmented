@@ -35,16 +35,15 @@ content_hash: 6d4a1764d919
 <!-- frag:links -->
 **Source:** [`src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean` L2–61](../../../../../../src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean#L2-L61) · **File overview:** [OpenOrbitIntegral.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`](../WeylCharacterFormula.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-62741b61"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=93653dee35ad noted=93653dee35ad -->
@@ -55,10 +54,7 @@ import Lib.DiscreteSeries.Character.WeylCharacterFormula
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-6f391e7a"></a>

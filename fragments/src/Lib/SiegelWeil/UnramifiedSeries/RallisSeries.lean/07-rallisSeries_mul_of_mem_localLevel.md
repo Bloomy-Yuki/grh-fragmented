@@ -51,8 +51,8 @@ content_hash: c541136574cc
 - [`vacuumCoeff_mul_apply_cosetRep`](../VacuumCoefficients.lean/13-vacuumCoeff_mul_apply_cosetRep.md#frag-0b9c14cc) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
 
 **Used by:**
-- [`isAutomorphic_rallisSeries`](12-isAutomorphic_rallisSeries.md#frag-2ad652ab)
 - [`hasLevel_rallisSeries`](08-hasLevel_rallisSeries.md#frag-d8774748)
+- [`isAutomorphic_rallisSeries`](12-isAutomorphic_rallisSeries.md#frag-2ad652ab)
 <!-- /frag:links -->
 
 <a id="frag-a0ecfa9a"></a>

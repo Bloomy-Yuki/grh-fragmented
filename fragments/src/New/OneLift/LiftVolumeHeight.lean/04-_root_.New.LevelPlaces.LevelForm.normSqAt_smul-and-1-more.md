@@ -43,6 +43,7 @@ content_hash: c81d96cccd7a
 - [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`normSqAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`mul_classSum`](../../../Lib/Adelic/Hecke/ClassSums.lean/40-classSum_comm-and-2-more.md#frag-62c85a4f) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`weylNormSq_comp_smul`, `weylNormSq_nonneg`](../../../Lib/GLn/SchurModule/GramMatrix.lean/15-weylNormSq_nonneg-and-2-more.md#frag-057b7d28) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 - [`classSum`](../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789) · `src/Lib/Adelic/Hecke/Basic.lean`
 
@@ -68,7 +69,7 @@ lemma _root_.New.LevelPlaces.LevelForm.normSqAt_smul {E r n : Type} [Field E] [C
   rw [normSqAt, normSqAt, mul_classSum]
   exact congrArg _ (funext fun g ↦ weylNormSq_comp_smul (φ g) σ c)
 ```
-<sub>`frag:a3a62406` · L93–100 · uses [`CMType`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`normSqAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1), [`weylNormSq_comp_smul`](../../../Lib/GLn/SchurModule/GramMatrix.lean/15-weylNormSq_nonneg-and-2-more.md#frag-057b7d28)</sub>
+<sub>`frag:a3a62406` · L93–100 · uses [`CMType`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`normSqAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1), [`mul_classSum`](../../../Lib/Adelic/Hecke/ClassSums.lean/40-classSum_comm-and-2-more.md#frag-62c85a4f), [`weylNormSq_comp_smul`](../../../Lib/GLn/SchurModule/GramMatrix.lean/15-weylNormSq_nonneg-and-2-more.md#frag-057b7d28)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

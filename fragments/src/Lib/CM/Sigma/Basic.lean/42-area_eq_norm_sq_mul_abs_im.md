@@ -46,7 +46,7 @@ content_hash: 8bd8db587a47
 ## 1 · `area_eq_norm_sq_mul_abs_im` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0f54119b98c9 noted=0f54119b98c9 -->

@@ -52,21 +52,21 @@ content_hash: 9956837a3d9b
 - [`adelicEquiv`](../PoincareSeries.lean/05-ratEquiv-and-1-more.md#frag-2330e45a) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 
 **Used by:**
-- [`besselChar_inl_inv`](18-besselChar_inl_inv.md#frag-0d493e32)
-- [`coe_realCoordsHomeomorph`, `isEmbedding_realCoords`](08-coe_realCoordsHomeomorph-and-2-more.md#frag-0ea58922)
 - [`realCoords_mul_realHomeomorph`](06-realCoords_mul_realHomeomorph.md#frag-0edc6f1f)
-- [`besselRealToPi_surjective`](14-besselRealToPi_surjective.md#frag-6773b2b8)
+- [`coe_realCoordsHomeomorph`, `isEmbedding_realCoords`](08-coe_realCoordsHomeomorph-and-2-more.md#frag-0ea58922)
+- [`adelicToInf_mul_inv_inclX`](10-adelicToInf_mul_inv_inclX.md#frag-db98afa4)
 - [`besselRealToPi`](11-besselRealToPi.md#frag-9a41567c)
 - [`besselRealToPi_apply_fst`](12-besselRealToPi_apply_fst-and-1-more.md#frag-bb1ecf60)
 - [`continuous_besselRealToPi`](13-continuous_besselRealToPi.md#frag-beac4df4)
-- [`adelicToInf_mul_inv_inclX`](10-adelicToInf_mul_inv_inclX.md#frag-db98afa4)
+- [`besselRealToPi_surjective`](14-besselRealToPi_surjective.md#frag-6773b2b8)
+- [`besselChar_inl_inv`](18-besselChar_inl_inv.md#frag-0d493e32)
 <!-- /frag:links -->
 
 <a id="frag-4d0477f8"></a>
 ## 1 · `realCoords` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=acb556d6a0d1 noted=acb556d6a0d1 -->

@@ -33,7 +33,7 @@
 | 21 | [`Gauge.integral_weight_mul_floorForm_succ`](21-Gauge.integral_weight_mul_floorForm_succ.md) | theorem | 686–737 | — | — | ⬜ | *not described yet* |
 | 22 | [`Gauge.integral_psi_mul_floorForm_succ`](22-Gauge.integral_psi_mul_floorForm_succ.md) | theorem | 740–759 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../../Bessel/Basic.lean/README.md) · [Depth.lean](../Depth.lean/README.md)
+**Uses files:** [`src/New/Spanning/Bessel/Basic.lean`](../../Bessel/Basic.lean/README.md) · [`src/New/Spanning/Frames/Depth.lean`](../Depth.lean/README.md)
 
-**Used by files:** [BesselVector.lean](../BesselVector.lean/README.md) · [OneFrame.lean](../OneFrame.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/BesselVector.lean`](../BesselVector.lean/README.md) · [`src/New/Spanning/Frames/OneFrame.lean`](../OneFrame.lean/README.md)
 <!-- /frag:index -->

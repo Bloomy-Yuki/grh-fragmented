@@ -38,19 +38,19 @@ content_hash: 68de2439c086
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`rowCoords_snd_mem_imSkewLattice`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/30-rowCoords_snd_mem_imSkewLattice.md#frag-1d9d4178) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
-- [`Filling.mem_imSkewLattice_iff_exists_real`](26-Filling.mem_imSkewLattice_iff_exists_real.md#frag-2cab8d69)
-- [`exists_box_existsUnique_rowCoords_mem`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/32-exists_box_existsUnique_rowCoords_mem.md#frag-608041bd) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
 - [`Filling.mem_imSkewLattice`](25-Filling.mem_imSkewLattice.md#frag-7e6ffc0f)
+- [`Filling.mem_imSkewLattice_iff_exists_real`](26-Filling.mem_imSkewLattice_iff_exists_real.md#frag-2cab8d69)
+- [`Filling.exists_fundamental_domain_im_skew`](27-Filling.exists_fundamental_domain_im_skew.md#frag-dfc68c94)
+- [`rowCoords_snd_mem_imSkewLattice`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/30-rowCoords_snd_mem_imSkewLattice.md#frag-1d9d4178) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
 - [`exists_rowCoords_snd_eq`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/31-exists_rowCoords_snd_eq.md#frag-99005b72) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
-- [`Filling.exists_fundamental_domain_im_skew`](27-Filling.exists_fundamental_domain_im_skew.md#frag-9f02ea12)
+- [`exists_box_existsUnique_rowCoords_mem`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/32-exists_box_existsUnique_rowCoords_mem.md#frag-608041bd) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
 <!-- /frag:links -->
 
 <a id="frag-1c326ce9"></a>
 ## 1 · `Filling.imSkewLattice` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c1a23a66fb73 noted=c1a23a66fb73 -->

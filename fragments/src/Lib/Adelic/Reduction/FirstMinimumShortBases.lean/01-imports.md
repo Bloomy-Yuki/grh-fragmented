@@ -35,16 +35,16 @@ content_hash: 339bcd2e302b
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean` L2–71](../../../../../../src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean#L2-L71) · **File overview:** [FirstMinimumShortBases.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Unitary/RationalPoints.lean`](../../Unitary/RationalPoints.lean/README.md)
+- [`src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-da75c849"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d23dd25bdea5 noted=d23dd25bdea5 -->
@@ -56,10 +56,7 @@ import Lib.General.NumberTheory.SUnitsAndClassNumber
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-73571974"></a>

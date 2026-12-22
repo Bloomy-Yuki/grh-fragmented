@@ -40,11 +40,11 @@ content_hash: 18d97598c14e
 - [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`PolyKillsAt.twist`](../../Characters.lean/15-PolyKillsAt.twist.md#frag-1b12076e) · `src/Lib/PadicHodge/Characters.lean`
 - [`GaloisRep.PolyKillsAt.of_mul_frob_pow`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/04-GaloisRep.PolyKillsAt.of_mul_frob_pow.md#frag-475e9fe7) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`IsPotentiallyCrystalline.eventually_linearFrob_eq_one`](23-IsPotentiallyCrystalline.eventually_linearFrob_eq_one.md#frag-8aa468ac)
-- [`PolyKillsAt.of_dvd`](../../Characters.lean/08-PolyKillsAt.of_dvd.md#frag-c9206951) · `src/Lib/PadicHodge/Characters.lean`
 - [`PolyKillsAt.isKilledBy_of_roots`](../../Characters.lean/07-PolyKillsAt.isKilledBy_of_roots.md#frag-e75fe0e6) · `src/Lib/PadicHodge/Characters.lean`
+- [`PolyKillsAt.of_dvd`](../../Characters.lean/08-PolyKillsAt.of_dvd.md#frag-c9206951) · `src/Lib/PadicHodge/Characters.lean`
+- [`PolyKillsAt.twist`](../../Characters.lean/15-PolyKillsAt.twist.md#frag-1b12076e) · `src/Lib/PadicHodge/Characters.lean`
+- [`IsPotentiallyCrystalline.eventually_linearFrob_eq_one`](23-IsPotentiallyCrystalline.eventually_linearFrob_eq_one.md#frag-8aa468ac)
 - [`IsAdmissible.of_pairing`](27-IsAdmissible.of_pairing.md#frag-f3835dc8)
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 18d97598c14e
 ## 1 · `commute_coeffEnd_linearFrob` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d29aa78cc98 noted=8d29aa78cc98 -->

@@ -44,7 +44,7 @@ content_hash: 2874a1388905
 ## 1 · `instance {S : Subgroup H} : MeasurableSMul₂ S X` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1ca96ca63e11 noted=1ca96ca63e11 -->

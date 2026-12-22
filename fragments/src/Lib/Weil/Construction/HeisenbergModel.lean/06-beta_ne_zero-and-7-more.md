@@ -52,11 +52,11 @@ content_hash: 574663f5f64c
 - [`thetaTerm_lineRadical`](../../../SiegelWeil/Tower/ConstantTerm.lean/04-thetaTerm_lineRadical.md#frag-f0ee6b20) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`weilOp_inv_mul_weilOp_mul_weilOp`](../WeilOperators.lean/06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-622e0045) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`isVacuum_realVac`](../../Fock/Basic.lean/14-isVacuum_realVac.md#frag-b2b56be4) · `src/Lib/Weil/Fock/Basic.lean`
-- [`negSource`](../../DualPair/FiniteAction.lean/20-negSource.md#frag-570f7310) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`modelInner_heisenbergOp_vacElem`](26-modelInner_heisenbergOp_vacElem.md#frag-6814432f)
-- [`thetaOnRealData_boxProd_eq_mul`](../../../../New/Determinant/Exchange/LargeTriple.lean/10-thetaOnRealData_boxProd_eq_mul.md#frag-49c72eed) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`Space.exists_rho_nsmul_eq_self`](../../DualPair/ShortIsotropicVectors.lean/24-Space.exists_rho_nsmul_eq_self.md#frag-503893be) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
+- [`negSource`](../../DualPair/FiniteAction.lean/20-negSource.md#frag-570f7310) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`constTermAt_zero`](../../../SiegelWeil/Tower/ConstantTerm.lean/07-constTermAt_zero.md#frag-84231b7c) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`Space.exists_rho_nsmul_eq_self`](../../DualPair/ShortIsotropicVectors.lean/24-Space.exists_rho_nsmul_eq_self.md#frag-503893be) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
+- [`thetaOnRealData_boxProd_eq_mul`](../../../../New/Determinant/Exchange/LargeTriple.lean/10-thetaOnRealData_boxProd_eq_mul.md#frag-49c72eed) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`New.Fock.norm_fockInner_realHeisenbergOp_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/03-New.Fock.norm_fockInner_realHeisenbergOp_le.md#frag-f73a6a1a) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 

@@ -45,8 +45,8 @@ content_hash: ed978997776f
 - [`killsCokernel_of_isUnramified`](../CupProductBound.lean/44-killsCokernel_of_isUnramified.md#frag-ff6cbe16) · `src/New/Congruences/Lifting/CupProductBound.lean`
 
 **Used by:**
-- [`pointsOver_longGapDepth_nonempty`](18-pointsOver_longGapDepth_nonempty.md#frag-8d7d5948)
 - [`pointsOver_cutOrders_nonempty`](16-pointsOver_cutOrders_nonempty.md#frag-b6a162ea)
+- [`pointsOver_longGapDepth_nonempty`](18-pointsOver_longGapDepth_nonempty.md#frag-8d7d5948)
 - [`SidePairing.isScaledCupCoboundary_of_cut_windows`](24-SidePairing.isScaledCupCoboundary_of_cut_windows.md#frag-ccc32f2a)
 <!-- /frag:links -->
 

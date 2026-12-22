@@ -42,72 +42,72 @@ content_hash: 4b8cc6f001ee
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsFrameFor.conj_iff`](../../../Shimura/Uniformisation/AdelicFrames.lean/10-IsReflection.conj-and-1-more.md#frag-137c4ba0) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
-- [`exists_eigenbasis_diag_form`](../../../Adelic/TraceFormula/ChangingSigns.lean/06-exists_eigenbasis_diag_form.md#frag-276a12db) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
-- [`toFibers_surjective`](../../../../New/Spanning/Frames/FixedLines.lean/22-toFibers_surjective.md#frag-3d1a50c7) · `src/New/Spanning/Frames/FixedLines.lean`
-- [`frameClass_mem_signedClasses_iff`](../../../Adelic/TraceFormula/TraceComparison.lean/15-frameClass_mem_signedClasses_iff.md#frag-455b82ca) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`U.hasse_principle_coboundary`](../../../Adelic/Landherr.lean/17-U.hasse_principle_coboundary.md#frag-630b41d3) · `src/Lib/Adelic/Landherr.lean`
-- [`map`](23-of-and-1-more.md#frag-6c118214)
-- [`gram_map_evalInf`](../../../Adelic/TraceFormula/TraceComparison.lean/16-gram_map_evalInf.md#frag-740b003a) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`exists_eigenbasis_diag_form`](../../../Adelic/TraceFormula/ChangingSigns.lean/06-exists_eigenbasis_diag_form.md#frag-276a12db) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
 - [`mem_U_one_iff_gram_eq`](../../../Adelic/TraceFormula/OrbitalUnfolding.lean/06-mem_U_one_iff_gram_eq.md#frag-7c731d45) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`IsSignedFrameFor.conjTranspose_mul_mul_eq_smul`](../../../Shimura/HeckeTower/HeckeData.lean/39-IsSignedFrameFor.conjTranspose_mul_mul_eq_smul.md#frag-84da863a) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`eq_one_of_conjTranspose_mul_mul_eq_of_trace_eq`](../../../Shimura/HeckeTower/HeckeData.lean/45-eq_one_of_conjTranspose_mul_mul_eq_of_trace_eq.md#frag-97a67ca6) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`exists_isIsogenyOfMatrix`](../../../Shimura/Uniformisation/TorusModel.lean/18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`frameClass_mem_signedClasses_iff`](../../../Adelic/TraceFormula/TraceComparison.lean/15-frameClass_mem_signedClasses_iff.md#frag-455b82ca) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`gram_map_evalInf`](../../../Adelic/TraceFormula/TraceComparison.lean/16-gram_map_evalInf.md#frag-740b003a) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`New.exists_orthonormal_Ô`](../../../Adelic/Witt/WittTheorem.lean/16-New.exists_orthonormal_O.md#frag-d420cc04) · `src/Lib/Adelic/Witt/WittTheorem.lean`
-- [`exists_matrix_of_hom`](../../../Shimura/Uniformisation/TorusModel.lean/15-exists_matrix_of_hom.md#frag-d5c0d4d5) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`IsSignedFrameFor.similitude_and_root_norm`](../../../Shimura/HeckeTower/HeckeData.lean/40-IsSignedFrameFor.similitude_and_root_norm.md#frag-d9e4d20f) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`exists_isBallFamily`](../../../Shimura/Uniformisation/BallModel.lean/27-exists_isBallFamily.md#frag-e255d1c4) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`map`](23-of-and-1-more.md#frag-6c118214)
 - [`mem_range_map`](24-mem_range_map.md#frag-ed64a114)
+- [`IsSignedFrameFor.conjTranspose_mul_mul_eq_smul`](../../../Shimura/HeckeTower/HeckeData.lean/39-IsSignedFrameFor.conjTranspose_mul_mul_eq_smul.md#frag-84da863a) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`IsSignedFrameFor.similitude_and_root_norm`](../../../Shimura/HeckeTower/HeckeData.lean/40-IsSignedFrameFor.similitude_and_root_norm.md#frag-d9e4d20f) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`eq_one_of_conjTranspose_mul_mul_eq_of_trace_eq`](../../../Shimura/HeckeTower/HeckeData.lean/45-eq_one_of_conjTranspose_mul_mul_eq_of_trace_eq.md#frag-97a67ca6) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`IsFrameFor.conj_iff`](../../../Shimura/Uniformisation/AdelicFrames.lean/10-IsReflection.conj-and-1-more.md#frag-137c4ba0) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`IsSignedFrame.mul`](../../../Shimura/Uniformisation/AdelicFrames.lean/11-IsSignedFrame.mul.md#frag-fc5b3bf4) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`exists_isBallFamily`](../../../Shimura/Uniformisation/BallModel.lean/27-exists_isBallFamily.md#frag-e255d1c4) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`exists_matrix_of_hom`](../../../Shimura/Uniformisation/TorusModel.lean/15-exists_matrix_of_hom.md#frag-d5c0d4d5) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`exists_isIsogenyOfMatrix`](../../../Shimura/Uniformisation/TorusModel.lean/18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`toFibers_surjective`](../../../../New/Spanning/Frames/FixedLines.lean/22-toFibers_surjective.md#frag-3d1a50c7) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`exists_aeval_hasSignType_mul_iff`](../../../Adelic/TraceFormula/ChangingSigns.lean/15-exists_aeval_hasSignType_mul_iff.md#frag-93da2ab3) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
 - [`iwasawa_of_witt`](../../../Adelic/Witt/IwasawaDecomposition.lean/19-iwasawa_of_witt.md#frag-083dd904) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
-- [`mul_gram_inv_mul_of_isUnit_det`](../../../../New/Determinant/Exchange/RealVectors.lean/10-mul_gram_inv_mul_of_isUnit_det.md#frag-14f57b57) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`leFibreMeasure_definiteCols`](../../../DiscreteSeries/Bessel/FrameFibre.lean/03-leFibreMeasure_definiteCols.md#frag-f071aa6b) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
+- [`HyperbolicBasis.gram_floorBasis`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/34-HyperbolicBasis.gram_floorBasis.md#frag-76edcbff) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`HyperbolicBasis.measurePreserving_mulVec`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/35-HyperbolicBasis.measurePreserving_mulVec.md#frag-f88bf092) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`conjTranspose_mul_signMatrix_mul_curve`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/38-conjTranspose_mul_signMatrix_mul_curve.md#frag-1fd1a209) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`exists_gram_mul_eq_gram_degreeZeroPart`](../../../Weil/Periods/GradedLattice.lean/11-exists_gram_mul_eq_gram_degreeZeroPart.md#frag-204c4863) · `src/Lib/Weil/Periods/GradedLattice.lean`
 - [`IsFrameFor.mul_iff`](../../../Shimura/Uniformisation/AdelicFrames.lean/04-IsFrameFor.mul_iff.md#frag-310444ba) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`exists_siegel_set`](../../../SiegelWeil/Formula/WeilRange.lean/04-exists_siegel_set.md#frag-3ad3749d) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-449a8003) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`exists_isAdapted_and_frame_eq`](../../../Weil/MixedModel/IsotropicSplitting.lean/53-exists_isAdapted_and_frame_eq.md#frag-6f9de384) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`HyperbolicBasis.gram_floorBasis`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/34-HyperbolicBasis.gram_floorBasis.md#frag-76edcbff) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`IsPosition.exists_mul_eq_frameCols_and_besselLength_le`](../../../../New/Spanning/Bessel/LargeFunction.lean/11-IsPosition.exists_mul_eq_frameCols_and_besselLength_le.md#frag-7de835bc) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`IntegralPlace.exists_isIntMatrix_hyperbolicBasis`](../../../../New/Spanning/Frames/StandardLevel.lean/10-IntegralPlace.exists_isIntMatrix_hyperbolicBasis.md#frag-824f6b0c) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`exists_aeval_hasSignType_mul_iff`](../../../Adelic/TraceFormula/ChangingSigns.lean/15-exists_aeval_hasSignType_mul_iff.md#frag-93da2ab3) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
-- [`exists_mul_mul_eq_and_gram_eq`](../../../../New/Determinant/Exchange/RealVectors.lean/07-exists_mul_mul_eq_and_gram_eq.md#frag-9dbfffd5) · `src/New/Determinant/Exchange/RealVectors.lean`
-- [`HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChart`](../../../../New/Spanning/Frames/FiberMeasures.lean/18-HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChar.md#frag-b6a23de7) · `src/New/Spanning/Frames/FiberMeasures.lean`
-- [`centreCoeff_thetaIntegral_localDatum_eq_zero`](../../../../New/Determinant/Exchange/LargeTriple.lean/08-centreCoeff_thetaIntegral_localDatum_eq_zero.md#frag-ba896c39) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`Place.isDisintegration_map_quadricMeasure`](../../../SiegelWeil/OneVector/StandardQuadrics.lean/02-Place.isDisintegration_map_quadricMeasure.md#frag-c17ca76c) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
-- [`RepresentedBy.of_conjTranspose_mul_mul`](../../../../New/Determinant/Exchange/LargeTriple.lean/03-RepresentedBy.of_conjTranspose_mul_mul.md#frag-cc7bccbc) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`gramCoords_dualFrameOfGram_mul`](../../../../New/Spanning/Bessel/MeanValue.lean/20-gramCoords_dualFrameOfGram_mul.md#frag-cf16b32f) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`col_eq_zero_of_norm_lt_one`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/03-col_eq_zero_of_norm_lt_one.md#frag-dbf5f8d8) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
-- [`leFibreMeasure_definiteCols`](../../../DiscreteSeries/Bessel/FrameFibre.lean/03-leFibreMeasure_definiteCols.md#frag-f071aa6b) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
+- [`exists_isAdapted_and_frame_eq`](../../../Weil/MixedModel/IsotropicSplitting.lean/53-exists_isAdapted_and_frame_eq.md#frag-6f9de384) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`exists_gram_mul_eq_gram_degreeZeroPart`](../../../Weil/Periods/GradedLattice.lean/11-exists_gram_mul_eq_gram_degreeZeroPart.md#frag-204c4863) · `src/Lib/Weil/Periods/GradedLattice.lean`
 - [`exists_isGraded`](../../../Weil/Periods/GradedLattice.lean/12-exists_isGraded.md#frag-f6f074d3) · `src/Lib/Weil/Periods/GradedLattice.lean`
-- [`HyperbolicBasis.measurePreserving_mulVec`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/35-HyperbolicBasis.measurePreserving_mulVec.md#frag-f88bf092) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`ratCoordMatrixFin_isometry`](../../../Weil/Periods/PointLattice.lean/11-ratCoordMatrixFin_isometry.md#frag-3da78b38) · `src/Lib/Weil/Periods/PointLattice.lean`
-- [`exists_gram_eq_degreeZeroPart`](../../../Weil/Periods/GradedLattice.lean/07-exists_gram_eq_degreeZeroPart.md#frag-49cecb78) · `src/Lib/Weil/Periods/GradedLattice.lean`
+- [`RepresentedBy.of_conjTranspose_mul_mul`](../../../../New/Determinant/Exchange/LargeTriple.lean/03-RepresentedBy.of_conjTranspose_mul_mul.md#frag-cc7bccbc) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`centreCoeff_thetaIntegral_localDatum_eq_zero`](../../../../New/Determinant/Exchange/LargeTriple.lean/08-centreCoeff_thetaIntegral_localDatum_eq_zero.md#frag-ba896c39) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`exists_mul_mul_eq_and_gram_eq`](../../../../New/Determinant/Exchange/RealVectors.lean/07-exists_mul_mul_eq_and_gram_eq.md#frag-9dbfffd5) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`mul_gram_inv_mul_of_isUnit_det`](../../../../New/Determinant/Exchange/RealVectors.lean/10-mul_gram_inv_mul_of_isUnit_det.md#frag-14f57b57) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`IsPosition.exists_mul_eq_frameCols_and_besselLength_le`](../../../../New/Spanning/Bessel/LargeFunction.lean/11-IsPosition.exists_mul_eq_frameCols_and_besselLength_le.md#frag-7de835bc) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`gramCoords_dualFrameOfGram_mul`](../../../../New/Spanning/Bessel/MeanValue.lean/20-gramCoords_dualFrameOfGram_mul.md#frag-cf16b32f) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChart`](../../../../New/Spanning/Frames/FiberMeasures.lean/18-HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChar.md#frag-b6a23de7) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`IntegralPlace.exists_isIntMatrix_hyperbolicBasis`](../../../../New/Spanning/Frames/StandardLevel.lean/10-IntegralPlace.exists_isIntMatrix_hyperbolicBasis.md#frag-824f6b0c) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`col_eq_zero_of_norm_lt_one`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/03-col_eq_zero_of_norm_lt_one.md#frag-dbf5f8d8) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-449a8003) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`Space.landherr`](../../../Adelic/Landherr.lean/12-Space.landherr.md#frag-d97f4fe6) · `src/Lib/Adelic/Landherr.lean`
+- [`Space.exists_x_eq_and_ratEmbed_conj_eq`](../../../Adelic/Landherr.lean/13-Space.exists_x_eq_and_ratEmbed_conj_eq.md#frag-bf118cb0) · `src/Lib/Adelic/Landherr.lean`
+- [`exists_isCompact_of_bounded_frame`](../../../Adelic/Reduction/DefiniteClassSums.lean/03-exists_isCompact_of_bounded_frame.md#frag-bbc1a73a) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
 - [`exists_compact_gram_entry`](../../../Adelic/Reduction/FiniteVolume.lean/04-exists_compact_gram_entry.md#frag-5239dee0) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
-- [`gram_xFin_mul_eq_one`, `gram_frame_inv`](../../../Weil/Periods/PointLattice.lean/05-mem_lattice-and-6-more.md#frag-9327fad9) · `src/Lib/Weil/Periods/PointLattice.lean`
-- [`exists_space_isStd_of_le_and_gram_eq_of_lt`](../../../../New/UpperBound/Objects/Rows.lean/13-exists_space_isStd_of_le_and_gram_eq_of_lt.md#frag-98c09117) · `src/New/UpperBound/Objects/Rows.lean`
+- [`Space.encard_profileBases_mul_le_lintegral`](../../../Adelic/Reduction/FiniteVolume.lean/22-Space.encard_profileBases_mul_le_lintegral.md#frag-e9145391) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`card_perm_posDef`](../../../Adelic/TraceFormula/TraceComparison.lean/17-card_perm_posDef.md#frag-cde7a38e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`U`](19-U-and-1-more.md#frag-99293d36)
+- [`conj`](25-conj.md#frag-d2a63b72)
+- [`exists_gram_eq_degreeZeroPart`](../../../Weil/Periods/GradedLattice.lean/07-exists_gram_eq_degreeZeroPart.md#frag-49cecb78) · `src/Lib/Weil/Periods/GradedLattice.lean`
+- [`gram_xFin_mul_eq_one`, `gram_frame_inv`](../../../Weil/Periods/PointLattice.lean/05-mem_lattice-and-6-more.md#frag-9327fad9) · `src/Lib/Weil/Periods/PointLattice.lean`
+- [`ratCoordMatrixFin_isometry`](../../../Weil/Periods/PointLattice.lean/11-ratCoordMatrixFin_isometry.md#frag-3da78b38) · `src/Lib/Weil/Periods/PointLattice.lean`
 - [`realHomeomorph`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/08-realHomeomorph.md#frag-a5fa7383) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`classCoord_conj_splitGram`](../../../../New/Spanning/Unfolding/Terms.lean/25-classCoord_conj_splitGram.md#frag-a68e1812) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`exists_isCompact_of_bounded_frame`](../../../Adelic/Reduction/DefiniteClassSums.lean/03-exists_isCompact_of_bounded_frame.md#frag-bbc1a73a) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
-- [`Space.exists_x_eq_and_ratEmbed_conj_eq`](../../../Adelic/Landherr.lean/13-Space.exists_x_eq_and_ratEmbed_conj_eq.md#frag-bf118cb0) · `src/Lib/Adelic/Landherr.lean`
+- [`exists_space_isStd_of_le_and_gram_eq_of_lt`](../../../../New/UpperBound/Objects/Rows.lean/13-exists_space_isStd_of_le_and_gram_eq_of_lt.md#frag-98c09117) · `src/New/UpperBound/Objects/Rows.lean`
 - [`New.Space.stdClasses_eq_of_gram_eq`](../../../../New/UpperBound/Size/ClassCount.lean/05-New.Space.stdClasses_eq_of_gram_eq.md#frag-bf1ad497) · `src/New/UpperBound/Size/ClassCount.lean`
-- [`card_perm_posDef`](../../../Adelic/TraceFormula/TraceComparison.lean/17-card_perm_posDef.md#frag-cde7a38e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`conj`](25-conj.md#frag-d2a63b72)
-- [`Space.landherr`](../../../Adelic/Landherr.lean/12-Space.landherr.md#frag-d97f4fe6) · `src/Lib/Adelic/Landherr.lean`
-- [`Space.encard_profileBases_mul_le_lintegral`](../../../Adelic/Reduction/FiniteVolume.lean/22-Space.encard_profileBases_mul_le_lintegral.md#frag-e9145391) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
-- [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
-- [`IsFrameFor.unique`](../../../Shimura/HeckeTower/HeckeData.lean/38-IsFrameFor.unique.md#frag-4089d606) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`map_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
+- [`measurePreserving_haarU`](../../../DiscreteSeries/Haar/CayleyChart.lean/32-measurePreserving_haarU.md#frag-6e676fba) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
+- [`q_pow_smul_torsionClass_eq_zero`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/10-q_pow_smul_torsionClass_eq_zero.md#frag-f6c420ba) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`IsFrameFor.isHermitian_map`](../../../Shimura/HeckeTower/HeckeData.lean/33-IsFrameFor.isHermitian_map.md#frag-4f4d4545) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`IsFrameFor.exists_intCast_eq`](../../../Shimura/HeckeTower/HeckeData.lean/35-IsFrameFor.exists_intCast_eq.md#frag-9e321fad) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`IsFrameFor.unique`](../../../Shimura/HeckeTower/HeckeData.lean/38-IsFrameFor.unique.md#frag-4089d606) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`fourierChar_polarisationForm`](../../../Shimura/ThetaModuli/PELThetaTori.lean/16-fourierChar_polarisationForm.md#frag-d1541e5a) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`exists_iwahori_hecke_element`](../../../Shimura/TraceFormula/TestFunction.lean/09-exists_iwahori_hecke_element.md#frag-85156a80) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 - [`exists_torusModel_of_isPeriodMap`](../../../Shimura/Uniformisation/ModelExists.lean/04-exists_torusModel_of_isPeriodMap.md#frag-59023d61) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 - [`New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/15-New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal.md#frag-5e4e3258) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`measurePreserving_haarU`](../../../DiscreteSeries/Haar/CayleyChart.lean/32-measurePreserving_haarU.md#frag-6e676fba) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 - [`Space.Splitting.conjTranspose_isotropicBasisFin`](../../../../New/UpperBound/Seesaw/Frequency.lean/02-Space.Splitting.conjTranspose_isotropicBasisFin.md#frag-72e388e3) · `src/New/UpperBound/Seesaw/Frequency.lean`
-- [`exists_iwahori_hecke_element`](../../../Shimura/TraceFormula/TestFunction.lean/09-exists_iwahori_hecke_element.md#frag-85156a80) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
-- [`IsFrameFor.exists_intCast_eq`](../../../Shimura/HeckeTower/HeckeData.lean/35-IsFrameFor.exists_intCast_eq.md#frag-9e321fad) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`fourierChar_polarisationForm`](../../../Shimura/ThetaModuli/PELThetaTori.lean/16-fourierChar_polarisationForm.md#frag-d1541e5a) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`q_pow_smul_torsionClass_eq_zero`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/10-q_pow_smul_torsionClass_eq_zero.md#frag-f6c420ba) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 <!-- /frag:links -->
 
 <a id="frag-e0ecec14"></a>

@@ -42,18 +42,18 @@ content_hash: "697114213340"
 - [`IsPotentiallyCrystalline.exists_isHodgeTateFrame`](13-IsPotentiallyCrystalline.exists_isHodgeTateFrame.md#frag-8ff0385f)
 
 **Used by:**
+- [`Period.IsPotentiallyCrystalline.index_mul_index_dual`](../../../ClassField/LocalDuality/CrystallineDuality.lean/23-Period.IsPotentiallyCrystalline.index_mul_index_dual.md#frag-fa7a4d3b) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`crysCocycles.fg`](../../BlochKato.lean/30-crysCocycles.fg.md#frag-e08ea1f8) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`IsPotentiallyCrystalline.exists_coboundary_eq_smul`](../../BlochKato.lean/31-IsPotentiallyCrystalline.exists_coboundary_eq_smul.md#frag-28aac951) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`finrank_crysCocycles_eq_add_neg_jumps`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/03-finrank_crysCocycles_eq_add_neg_jumps.md#frag-5b3935e7) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
 - [`normLength_dualDefect_le_of_hasCupExponent`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/04-normLength_dualDefect_le_of_hasCupExponent.md#frag-7edaac51) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
-- [`crysCocycles.fg`](../../BlochKato.lean/30-crysCocycles.fg.md#frag-e08ea1f8) · `src/Lib/PadicHodge/BlochKato.lean`
-- [`Period.IsPotentiallyCrystalline.index_mul_index_dual`](../../../ClassField/LocalDuality/CrystallineDuality.lean/23-Period.IsPotentiallyCrystalline.index_mul_index_dual.md#frag-fa7a4d3b) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 <!-- /frag:links -->
 
 <a id="frag-6d153f70"></a>
 ## 1 · `IsPotentiallyCrystalline.exists_hasJumps` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9b1282587a62 noted=9b1282587a62 -->

@@ -50,7 +50,7 @@ content_hash: ff35e33e17f8
 ## 1 · `exists_sharp_polynomial` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bccf82ddd2e5 noted=bccf82ddd2e5 -->

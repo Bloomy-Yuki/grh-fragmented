@@ -44,14 +44,14 @@ content_hash: f833bfa840c4
 - [`pow`](../../../ClassField/Places/TameInertia.lean/20-mul-and-1-more.md#frag-c58838d1) · `src/Lib/ClassField/Places/TameInertia.lean`
 
 **Used by:**
-- [`periodTensorMap_sum_lTensor_eq`](../../Limit/TraceLimit.lean/23-periodTensorMap_sum_lTensor_eq.md#frag-0570ba1e) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`exists_isKilledBy_tateDual_tensor`](../../../ClassField/LocalDuality/CrystallineDuality.lean/21-exists_isKilledBy_tateDual_tensor.md#frag-112cb1c6) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`IsEigenQuotient.isKilledBy`](../../../Shimura/Eigenspace.lean/05-IsEigenQuotient.isKilledBy.md#frag-38a08194) · `src/Lib/Shimura/Eigenspace.lean`
 - [`GaloisRep.PolyKillsAt.of_mul_frob_pow`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/04-GaloisRep.PolyKillsAt.of_mul_frob_pow.md#frag-475e9fe7) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`TameChart.linearFrob_eq_one`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/19-TameChart.linearFrob_eq_one.md#frag-d8c505fe) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 - [`PolyKillsAt.isKilledBy_of_roots`](../../Characters.lean/07-PolyKillsAt.isKilledBy_of_roots.md#frag-e75fe0e6) · `src/Lib/PadicHodge/Characters.lean`
-- [`sum_coeff_smul_conjForm_apply_eq_zero`](../../../../New/Congruences/Lifting/TameCharts.lean/04-sum_coeff_smul_conjForm_apply_eq_zero.md#frag-e9f0994f) · `src/New/Congruences/Lifting/TameCharts.lean`
 - [`IsAdmissible.of_pairing`](27-IsAdmissible.of_pairing.md#frag-f3835dc8)
+- [`periodTensorMap_sum_lTensor_eq`](../../Limit/TraceLimit.lean/23-periodTensorMap_sum_lTensor_eq.md#frag-0570ba1e) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`IsEigenQuotient.isKilledBy`](../../../Shimura/Eigenspace.lean/05-IsEigenQuotient.isKilledBy.md#frag-38a08194) · `src/Lib/Shimura/Eigenspace.lean`
+- [`TameChart.linearFrob_eq_one`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/19-TameChart.linearFrob_eq_one.md#frag-d8c505fe) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`sum_coeff_smul_conjForm_apply_eq_zero`](../../../../New/Congruences/Lifting/TameCharts.lean/04-sum_coeff_smul_conjForm_apply_eq_zero.md#frag-e9f0994f) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-90c4df31"></a>

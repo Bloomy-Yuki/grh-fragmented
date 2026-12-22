@@ -47,7 +47,7 @@
 | 35 | [`apply_casimirK_rightDeriv_of_lowest_weight`](35-apply_casimirK_rightDeriv_of_lowest_weight.md) | theorem | 808–848 | — | — | ⬜ | *not described yet* |
 | 36 | [`casimir_dsCoeffSmooth`](36-casimir_dsCoeffSmooth.md) | theorem | 851–908 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FlagDensities.lean](../FlagDensities.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`](../FlagDensities.lean/README.md)
 
-**Used by files:** [PsiKTypes.lean](../PsiKTypes.lean/README.md) · [CasimirComparison.lean](../../Theta/CasimirComparison.lean/README.md) · [OneMinor.lean](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`](../PsiKTypes.lean/README.md) · [`src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`](../../Theta/CasimirComparison.lean/README.md) · [`src/New/Appendix/DiscreteSeries/OneMinor.lean`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/README.md)
 <!-- /frag:index -->

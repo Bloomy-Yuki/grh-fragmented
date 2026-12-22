@@ -51,12 +51,12 @@ content_hash: 1649ffc67e03
 - [`congruencePart_congruencePart`](../IntegralParameter.lean/22-coeff_congruencePart-and-3-more.md#frag-93f53035) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 
 **Used by:**
-- [`exists_rescale_piPrime_formalParam_eq`](08-exists_rescale_piPrime_formalParam_eq.md#frag-0d2b0089)
-- [`exists_congruencePart_eq_smul_formalParam_pow_add`](../../../../New/Derivatives/FormalGroup/Exponent.lean/17-exists_congruencePart_eq_smul_formalParam_pow_add.md#frag-319e8a42) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`exists_scaled_formalParam`](09-exists_scaled_formalParam.md#frag-50111827)
-- [`norm_coeff_le_one_of_lt`](11-norm_coeff_le_one_of_lt.md#frag-516e998d)
-- [`rescale_mem_range_seriesToCp`](10-rescale_mem_range_seriesToCp.md#frag-a5c60edc)
 - [`isUnit_coeff_primeNorm_of_rescale_formalParam_eq`](07-isUnit_coeff_primeNorm_of_rescale_formalParam_eq.md#frag-af86985f)
+- [`exists_rescale_piPrime_formalParam_eq`](08-exists_rescale_piPrime_formalParam_eq.md#frag-0d2b0089)
+- [`exists_scaled_formalParam`](09-exists_scaled_formalParam.md#frag-50111827)
+- [`rescale_mem_range_seriesToCp`](10-rescale_mem_range_seriesToCp.md#frag-a5c60edc)
+- [`norm_coeff_le_one_of_lt`](11-norm_coeff_le_one_of_lt.md#frag-516e998d)
+- [`exists_congruencePart_eq_smul_formalParam_pow_add`](../../../../New/Derivatives/FormalGroup/Exponent.lean/17-exists_congruencePart_eq_smul_formalParam_pow_add.md#frag-319e8a42) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 <!-- /frag:links -->
 
 <a id="frag-8b0ba9e8"></a>

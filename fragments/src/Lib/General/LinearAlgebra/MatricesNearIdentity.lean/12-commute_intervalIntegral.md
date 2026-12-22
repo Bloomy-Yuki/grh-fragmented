@@ -46,7 +46,7 @@ content_hash: 0d48cdec6072
 ## 1 · `commute_intervalIntegral` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d3904c0d34a noted=2d3904c0d34a -->

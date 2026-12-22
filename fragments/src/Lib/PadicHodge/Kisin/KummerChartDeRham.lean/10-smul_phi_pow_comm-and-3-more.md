@@ -49,16 +49,16 @@ content_hash: 5cad57856fd1
 - [`theta_z_ne_zero`](../Bicommutant.lean/05-theta_z_dvd_p-and-1-more.md#frag-702de7d1) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 
 **Used by:**
-- [`phi_pow_smul_mem_pointsOver`](../../../../New/Congruences/Lifting/SidePoints.lean/37-phi_pow_smul_mem_pointsOver.md#frag-98162e44) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`smul_phiInvToBdR`](15-smul_phiInvToBdR-and-2-more.md#frag-b2e6720c)
-- [`valueAt_smul_sub`](../../../../New/Congruences/Lifting/ExponentLattices.lean/33-valueAt_smul_sub.md#frag-c67b9658) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`exists_isDepthStep`](../../../../New/Congruences/Lifting/ExponentLattices.lean/08-exists_isDepthStep.md#frag-d9c8b1ee) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`natCast_dvd_frobE_zero_pow_sub_frobE`](../../../../New/Congruences/Lifting/FewLowJumps.lean/03-mem_locKisinPart_kerWithOrders_iff-and-2-more.md#frag-1725d735) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`JumpLattice.exists_isMonicOfDegree_aeval_smul_mem`](../../../../New/Congruences/Lifting/LongGap.lean/12-JumpLattice.exists_isMonicOfDegree_aeval_smul_mem.md#frag-8408be68) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`valueAt_smul_sub`](../../../../New/Congruences/Lifting/ExponentLattices.lean/33-valueAt_smul_sub.md#frag-c67b9658) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`phi_pow_smul_mem_pointsOver`](../../../../New/Congruences/Lifting/SidePoints.lean/37-phi_pow_smul_mem_pointsOver.md#frag-98162e44) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`p_pow_mul_z_pow_mem_liftIdeal_iff`](../../../../New/Congruences/Lifting/CupProductBound.lean/29-p_pow_mul_z_pow_mem_liftIdeal_iff.md#frag-bc254383) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`exists_frobE_dvd_smul_sum_sub_sum`](../../../../New/Congruences/Lifting/ExponentLattices.lean/12-exists_frobE_dvd_smul_sum_sub_sum.md#frag-f5417e84) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`exists_valueAt_depthStepOperator_sub_smul_mem`](../../../../New/Congruences/Lifting/ExponentLattices.lean/63-exists_valueAt_depthStepOperator_sub_smul_mem.md#frag-693c16f8) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`natCast_dvd_frobE_zero_pow_sub_frobE`](../../../../New/Congruences/Lifting/FewLowJumps.lean/03-mem_locKisinPart_kerWithOrders_iff-and-2-more.md#frag-1725d735) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`JumpLattice.exists_isMonicOfDegree_aeval_smul_mem`](../../../../New/Congruences/Lifting/LongGap.lean/12-JumpLattice.exists_isMonicOfDegree_aeval_smul_mem.md#frag-8408be68) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`zTauUnit_inv_smul_sub_mem_withOrders`](../../../../New/Congruences/Lifting/ExponentLattices.lean/51-zTauUnit_inv_smul_sub_mem_withOrders.md#frag-b8a07429) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`exists_valueAt_depthStepOperator_sub_smul_mem`](../../../../New/Congruences/Lifting/ExponentLattices.lean/63-exists_valueAt_depthStepOperator_sub_smul_mem.md#frag-693c16f8) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`mem_withOrders_stdOrders_iff`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/14-mem_withOrders_stdOrders_iff.md#frag-db92b69f) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 <!-- /frag:links -->
 

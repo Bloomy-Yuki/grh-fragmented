@@ -48,7 +48,7 @@ content_hash: d5eb0a436bea
 ## 1 · `MaxIdealTensor.isTorsionFree_of_isReduced` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cf83b8fe8335 noted=cf83b8fe8335 -->

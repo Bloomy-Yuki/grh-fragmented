@@ -41,9 +41,9 @@ content_hash: 6d4928984514
 - [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`isUniformiser_iff`](10-valuationVia_eq_one_iff-and-6-more.md#frag-99a3e41d)
-- [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](../DecompositionCompletion.lean/24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-9dc30dd5) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`IsPadicAt.isUniformiser_iff`](../DecompositionCompletion.lean/19-IsPadicAt.residueCard_eq-and-1-more.md#frag-d77d1dd0) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](../DecompositionCompletion.lean/24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-9dc30dd5) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`isUniformiser_iff`](10-valuationVia_eq_one_iff-and-6-more.md#frag-99a3e41d)
 <!-- /frag:links -->
 
 <a id="frag-bb35dda7"></a>

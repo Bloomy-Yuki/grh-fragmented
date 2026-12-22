@@ -41,16 +41,16 @@ content_hash: fcc1a87ba252
 - [`relFreeAb.mk_eq_zero`](../../Etale/RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-49c298c3) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 
 **Used by:**
+- [`snocRel.split`](31-snocRel.split.md#frag-686ca244)
 - [`snocRel.reindexWitness_comp_split`](32-snocRel.reindexWitness_comp_split.md#frag-0fb45353)
 - [`symbolClass_succ`](35-symbolClass_succ.md#frag-490ceaeb)
-- [`snocRel.split`](31-snocRel.split.md#frag-686ca244)
 <!-- /frag:links -->
 
 <a id="frag-53d7983f"></a>
 ## 1 · `relFreeAb.tmul_mk_congr` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fb03418a8fcd noted=fb03418a8fcd -->

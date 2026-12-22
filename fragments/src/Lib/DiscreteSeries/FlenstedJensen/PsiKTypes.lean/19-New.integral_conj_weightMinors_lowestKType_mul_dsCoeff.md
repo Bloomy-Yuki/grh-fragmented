@@ -46,16 +46,16 @@ content_hash: a11a8a355dfd
 
 **Used by:**
 - [`exists_kType_multiplicity`](../../Character/MultiplicityOrbitalIntegral.lean/07-exists_kType_multiplicity.md#frag-7288139f) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`integral_mul_dsCoeff_translate`](../SquareIntegrability.lean/16-integral_mul_dsCoeff_translate.md#frag-a5b3f1ae) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`exists_smear_dsCoeffSmooth_eq`](../SquareIntegrability.lean/17-exists_smear_dsCoeffSmooth_eq.md#frag-74eb383a) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`_root_.New.dsCoeff_schur_orthogonality`](../SquareIntegrability.lean/22-_root_.New.dsCoeff_schur_orthogonality.md#frag-a3166ac3) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`integral_mul_dsCoeff_translate`](../SquareIntegrability.lean/16-integral_mul_dsCoeff_translate.md#frag-a5b3f1ae) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 <!-- /frag:links -->
 
 <a id="frag-3914d25a"></a>
 ## 1 · `New.integral_conj_weightMinors_lowestKType_mul_dsCoeff` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4191842532d0 noted=4191842532d0 -->

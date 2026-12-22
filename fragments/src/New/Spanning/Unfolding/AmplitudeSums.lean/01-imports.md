@@ -40,15 +40,15 @@ content_hash: 1098f550e2bb
 - [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/Spanning/Bessel/Orthonormality.lean`](../../Bessel/Orthonormality.lean/README.md)
+- [`src/New/Spanning/Unfolding/CutoffIntegral.lean`](../CutoffIntegral.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-1fe2e889"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=91fa7e1e699d noted=91fa7e1e699d -->
@@ -60,10 +60,7 @@ import New.Spanning.Unfolding.CutoffIntegral
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-0b6ad93c"></a>

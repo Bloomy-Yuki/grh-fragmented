@@ -40,17 +40,17 @@ content_hash: 81f3bccd469f
 - [`polyChar`](05-polyChar.md#frag-d46b4779)
 
 **Used by:**
+- [`isCharacterCocycle_of_tiedRows`](39-isCharacterCocycle_of_tiedRows.md#frag-c9971387)
+- [`mem_map_tiedRows_iff`](40-mem_map_tiedRows_iff.md#frag-a04ead95)
 - [`tie_mem_map_tiedRows`](41-tie_mem_map_tiedRows.md#frag-26877c8f)
 - [`exists_mem_fittingIdeal_character`](42-exists_mem_fittingIdeal_character.md#frag-314c96c9)
-- [`mem_map_tiedRows_iff`](40-mem_map_tiedRows_iff.md#frag-a04ead95)
-- [`isCharacterCocycle_of_tiedRows`](39-isCharacterCocycle_of_tiedRows.md#frag-c9971387)
 <!-- /frag:links -->
 
 <a id="frag-e6371a43"></a>
 ## 1 · `evalRowAtChar_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bbbc4e3ec24c noted=bbbc4e3ec24c -->

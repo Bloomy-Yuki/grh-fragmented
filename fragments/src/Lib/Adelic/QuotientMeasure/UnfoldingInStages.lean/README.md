@@ -23,7 +23,7 @@
 | 11 | [`New.integral_quotMeasure_eq_zero_of_mean`](11-New.integral_quotMeasure_eq_zero_of_mean.md) | lemma | 312–380 | — | — | ⬜ | *not described yet* |
 | 12 | [`New.integral_quotMeasure_eq_zero_of_twist`](12-New.integral_quotMeasure_eq_zero_of_twist.md) | lemma | 383–417 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../Basic.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/QuotientMeasure/Basic.lean`](../Basic.lean/README.md)
 
-**Used by files:** [BesselIntegral.lean](../../../Weil/Periods/BesselIntegral.lean/README.md) · [DescentVanishing.lean](../../../Weil/Periods/DescentVanishing.lean/README.md) · [Climbing.lean](../../../../New/Spanning/Unfolding/Climbing.lean/README.md)
+**Used by files:** [`src/Lib/Weil/Periods/BesselIntegral.lean`](../../../Weil/Periods/BesselIntegral.lean/README.md) · [`src/Lib/Weil/Periods/DescentVanishing.lean`](../../../Weil/Periods/DescentVanishing.lean/README.md) · [`src/New/Spanning/Unfolding/Climbing.lean`](../../../../New/Spanning/Unfolding/Climbing.lean/README.md)
 <!-- /frag:index -->

@@ -38,37 +38,37 @@ content_hash: 9999543df656
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`ker_le_tieIdeal`](17-ker_le_tieIdeal-and-3-more.md#frag-03f19271)
+- [`polyAction_eq_reindex`](../RibetLemma.lean/02-polyAction_eq_reindex.md#frag-d50b4124) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
 - [`det_polyAction_rowValue`](../RibetLemma.lean/03-det_polyAction_rowValue.md#frag-08ff21b0) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`sub_one_smul_normaliserRow_mem_tiedRows`](31-sub_one_smul_normaliserRow_mem_tiedRows.md#frag-1dc8623e)
+- [`exists_mulVec_eq_add_mul_of_mem_tiedRows`](../RibetLemma.lean/04-exists_mulVec_eq_add_mul_of_mem_tiedRows.md#frag-c2a5e825) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
 - [`coeff_charpoly_map_polyAction_single`](../RibetLemma.lean/06-coeff_charpoly_map_polyAction_single.md#frag-2652dd2d) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`tieIdeal_le`](35-tieIdeal_le.md#frag-36b6e95c)
+- [`C_det_linearCombination_mem`](../RibetLemma.lean/07-C_det_linearCombination_mem.md#frag-7d2736ac) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`exists_traceIdeal_multiplier_eq_sum_det`](../RibetLemma.lean/09-exists_traceIdeal_multiplier_eq_sum_det.md#frag-993bdbf1) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`exists_character_projector`](../RibetLemma.lean/10-exists_character_projector.md#frag-d87123fc) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-a9a0e690) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`polyAction_single`](03-polyAction_single.md#frag-7d263c7d)
+- [`polyAction_aeval`](04-polyAction_aeval.md#frag-db2a888c)
+- [`polyActionAtZero`](07-coordRows-and-1-more.md#frag-b3182542)
 - [`traceLeftIdeal`](13-traceLeftIdeal.md#frag-47113cfb)
+- [`mem_traceLeftIdeal_of_forall`](14-mem_traceLeftIdeal_of_forall.md#frag-edde15ff)
+- [`tieIdeal`](16-tieIdeal.md#frag-cf6e9ab8)
+- [`ker_le_tieIdeal`](17-ker_le_tieIdeal-and-3-more.md#frag-03f19271)
+- [`polyAction_rowValue_coordRows`](23-polyAction_rowValue_coordRows.md#frag-ecfd6a5f)
+- [`polyAction_rowValue_coordRows_of_areCoordinates`, `mem_tiedRows_of_forall_eq_zero`](24-polyAction_rowValue_coordRows_of_areCoordinates-and-2-more.md#frag-cbb7d0af)
 - [`coordRows_cocycle_mem_tiedRows`](25-coordRows_cocycle_mem_tiedRows.md#frag-512c9b2a)
 - [`coordRows_tau_sub_mem_tiedRows`](29-coordRows_tau_sub_mem_tiedRows.md#frag-60899dbe)
 - [`polyAction_rowValue_normaliserRow`](30-polyAction_rowValue_normaliserRow.md#frag-76cf4f3f)
-- [`exists_traceIdeal_multiplier_eq_sum_det`](../RibetLemma.lean/09-exists_traceIdeal_multiplier_eq_sum_det.md#frag-7947bde0) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`polyAction_single`](03-polyAction_single.md#frag-7d263c7d)
-- [`C_det_linearCombination_mem`](../RibetLemma.lean/07-C_det_linearCombination_mem.md#frag-7d2736ac) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`exists_character_projector`](../RibetLemma.lean/10-exists_character_projector.md#frag-9d48b3de) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-a9a0e690) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`sub_one_smul_normaliserRow_mem_tiedRows`](31-sub_one_smul_normaliserRow_mem_tiedRows.md#frag-1dc8623e)
 - [`smul_one_mem_traceLeftIdeal`](33-smul_one_mem_traceLeftIdeal.md#frag-b2e98672)
-- [`polyActionAtZero`](07-coordRows-and-1-more.md#frag-b3182542)
-- [`exists_mulVec_eq_add_mul_of_mem_tiedRows`](../RibetLemma.lean/04-exists_mulVec_eq_add_mul_of_mem_tiedRows.md#frag-c2a5e825) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`polyAction_rowValue_coordRows_of_areCoordinates`, `mem_tiedRows_of_forall_eq_zero`](24-polyAction_rowValue_coordRows_of_areCoordinates-and-2-more.md#frag-cbb7d0af)
-- [`tieIdeal`](16-tieIdeal.md#frag-cf6e9ab8)
-- [`polyAction_eq_reindex`](../RibetLemma.lean/02-polyAction_eq_reindex.md#frag-d50b4124) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`polyAction_aeval`](04-polyAction_aeval.md#frag-db2a888c)
 - [`tie_mem_traceLeftIdeal`](34-tie_mem_traceLeftIdeal.md#frag-e7af396a)
-- [`polyAction_rowValue_coordRows`](23-polyAction_rowValue_coordRows.md#frag-ecfd6a5f)
-- [`mem_traceLeftIdeal_of_forall`](14-mem_traceLeftIdeal_of_forall.md#frag-edde15ff)
+- [`tieIdeal_le`](35-tieIdeal_le.md#frag-36b6e95c)
 <!-- /frag:links -->
 
 <a id="frag-60c39099"></a>
 ## 1 · `polyAction` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a86f65546ab7 noted=a86f65546ab7 -->

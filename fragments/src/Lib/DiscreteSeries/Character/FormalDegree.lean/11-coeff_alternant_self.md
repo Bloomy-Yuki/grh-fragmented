@@ -47,7 +47,7 @@ content_hash: b1522d3ca385
 ## 1 · `coeff_alternant_self` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=60a9b7c1acad noted=60a9b7c1acad -->

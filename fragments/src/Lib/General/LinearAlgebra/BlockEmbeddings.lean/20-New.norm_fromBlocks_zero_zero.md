@@ -39,8 +39,8 @@ content_hash: 7b5e56900fe2
 
 **Used by:**
 - [`norm_coe_sum_eq_max`](../../../../New/Appendix/DiscreteSeries/Periods.lean/09-norm_coe_sum_eq_max.md#frag-963fe500) · `src/New/Appendix/DiscreteSeries/Periods.lean`
-- [`norm_conj_inl_le`](../../../../New/Appendix/DiscreteSeries/PositionGroup.lean/21-norm_conj_inl_le.md#frag-bb5afe77) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 - [`norm_sum_sub_one`](../../../../New/Appendix/DiscreteSeries/Periods.lean/10-norm_sum_sub_one.md#frag-d1e29738) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`norm_conj_inl_le`](../../../../New/Appendix/DiscreteSeries/PositionGroup.lean/21-norm_conj_inl_le.md#frag-bb5afe77) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 <!-- /frag:links -->
 
 <a id="frag-63724565"></a>

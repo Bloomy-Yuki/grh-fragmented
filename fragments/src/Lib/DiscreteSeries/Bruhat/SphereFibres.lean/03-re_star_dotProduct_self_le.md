@@ -45,7 +45,7 @@ content_hash: c7730e8c0ac4
 ## 1 · `re_star_dotProduct_self_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9c2e5573304e noted=9c2e5573304e -->

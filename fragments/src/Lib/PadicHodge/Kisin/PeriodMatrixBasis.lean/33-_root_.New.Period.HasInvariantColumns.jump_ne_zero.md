@@ -52,7 +52,7 @@ content_hash: 3a9fa69c461f
 ## 1 · `_root_.New.Period.HasInvariantColumns.jump_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=618031de613a noted=618031de613a -->

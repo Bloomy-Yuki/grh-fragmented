@@ -42,7 +42,7 @@
 | 30 | [`ThetaTori.isAppellHumbert_canonicalMultiplier`](30-ThetaTori.isAppellHumbert_canonicalMultiplier.md) | lemma | 788–809 | — | — | ⬜ | *not described yet* |
 | 31 | [`IsAppellHumbert.normalizedShift_normalizedShift`](31-IsAppellHumbert.normalizedShift_normalizedShift.md) | lemma | 812–841 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HolomorphicIntegrals.lean](../../../General/Analysis/HolomorphicIntegrals.lean/README.md) · [AppellHumbertData.lean](../AppellHumbertData.lean/README.md)
+**Uses files:** [`src/Lib/General/Analysis/HolomorphicIntegrals.lean`](../../../General/Analysis/HolomorphicIntegrals.lean/README.md) · [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`](../AppellHumbertData.lean/README.md)
 
-**Used by files:** [Basic.lean](../../../CM/Sigma/Basic.lean/README.md) · [TorsionSizes.lean](../../GoodReduction/TorsionSizes.lean/README.md) · [ThetaJets.lean](../../../Weil/Construction/ThetaJets.lean/README.md)
+**Used by files:** [`src/Lib/CM/Sigma/Basic.lean`](../../../CM/Sigma/Basic.lean/README.md) · [`src/Lib/Shimura/GoodReduction/TorsionSizes.lean`](../../GoodReduction/TorsionSizes.lean/README.md) · [`src/Lib/Weil/Construction/ThetaJets.lean`](../../../Weil/Construction/ThetaJets.lean/README.md)
 <!-- /frag:index -->

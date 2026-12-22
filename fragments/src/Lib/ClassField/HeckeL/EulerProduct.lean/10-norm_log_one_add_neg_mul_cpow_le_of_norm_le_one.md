@@ -51,7 +51,7 @@ content_hash: 9579ac900f46
 ## 1 · `norm_log_one_add_neg_mul_cpow_le_of_norm_le_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b0ddc8a35eba noted=b0ddc8a35eba -->

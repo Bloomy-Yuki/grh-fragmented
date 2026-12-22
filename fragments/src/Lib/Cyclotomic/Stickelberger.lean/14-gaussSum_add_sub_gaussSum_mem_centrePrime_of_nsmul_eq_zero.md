@@ -50,7 +50,7 @@ content_hash: 3fc25920371b
 ## 1 · `gaussSum_add_sub_gaussSum_mem_centrePrime_of_nsmul_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=79e54494773e noted=79e54494773e -->

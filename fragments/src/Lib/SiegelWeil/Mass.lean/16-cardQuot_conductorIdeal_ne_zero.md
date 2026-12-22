@@ -49,7 +49,7 @@ content_hash: 96ba1bdd1126
 ## 1 · `cardQuot_conductorIdeal_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d99e82ca1479 noted=d99e82ca1479 -->

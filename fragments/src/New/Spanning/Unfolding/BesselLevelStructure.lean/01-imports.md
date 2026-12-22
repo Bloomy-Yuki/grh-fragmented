@@ -44,15 +44,15 @@ content_hash: 5e91b39154f4
 - [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436) · `src/New/Spanning/Bessel/Basic.lean`
 - [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5) · `src/New/Spanning/Bessel/Basic.lean`
 - [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Adelic/Adeles/LocalFactors.lean`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/README.md)
+- [`src/Lib/Shimura/HeckeTower/HeckeData.lean`](../../../../Lib/Shimura/HeckeTower/HeckeData.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-13c4419a"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0d87cd3f7dd5 noted=0d87cd3f7dd5 -->
@@ -65,10 +65,7 @@ import New.Spanning.Unfolding.Setup
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-0a5ba3e3"></a>

@@ -38,16 +38,16 @@ content_hash: 6350cf522d7f
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`forall_ψf_mul_eq_one_iff`](../StrongApproximation.lean/11-forall_-f_mul_eq_one_iff.md#frag-0043484b) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
-- [`mem_lagrangian_of_bicharacter_sq`](../../../Shimura/ThetaModuli/PELThetaTori.lean/40-mem_lagrangian_of_bicharacter_sq.md#frag-05f11103) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`riemannPhase_rescaledBeta_eq`](../../../Shimura/ThetaModuli/PELThetaTori.lean/37-riemannPhase_rescaledBeta_eq.md#frag-16ce328f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`smul_mem_baseLattice_of_trace_int`](../../Reduction/FirstMinimumShortBases.lean/33-smul_mem_baseLattice_of_trace_int.md#frag-1ae82f12) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`fourierChar_trace_eq_one`](05-mk_algebraMap_surjective-and-1-more.md#frag-403fddc7)
+- [`forall_ψf_mul_eq_one_iff`](../StrongApproximation.lean/11-forall_-f_mul_eq_one_iff.md#frag-0043484b) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`mem_ratAdeles_of_stdAddChar_eq_one`](../StrongApproximation.lean/18-mem_ratAdeles_of_stdAddChar_eq_one.md#frag-4a3d030a) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
+- [`smul_mem_baseLattice_of_trace_int`](../../Reduction/FirstMinimumShortBases.lean/33-smul_mem_baseLattice_of_trace_int.md#frag-1ae82f12) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`IsPosRiemann.isDualFamily`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/38-IsPosRiemann.isDualFamily.md#frag-8ef14380) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
-- [`thetaCoord_eq_normalizedShift`](../../../Shimura/ThetaModuli/PELThetaTori.lean/48-thetaCoord_eq_normalizedShift.md#frag-912cc168) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`dualLattice_inf_latticeOver_top`](../../../Shimura/ThetaModuli/PELThetaTori.lean/25-dualLattice_inf_latticeOver_top.md#frag-b9a88681) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`sum_normShift_eq_zero`](../../../Shimura/GoodReduction/MultiplicativeNorm.lean/14-sum_normShift_eq_zero.md#frag-f5ad68e5) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`dualLattice_inf_latticeOver_top`](../../../Shimura/ThetaModuli/PELThetaTori.lean/25-dualLattice_inf_latticeOver_top.md#frag-b9a88681) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`riemannPhase_rescaledBeta_eq`](../../../Shimura/ThetaModuli/PELThetaTori.lean/37-riemannPhase_rescaledBeta_eq.md#frag-16ce328f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`mem_lagrangian_of_bicharacter_sq`](../../../Shimura/ThetaModuli/PELThetaTori.lean/40-mem_lagrangian_of_bicharacter_sq.md#frag-05f11103) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`thetaCoord_eq_normalizedShift`](../../../Shimura/ThetaModuli/PELThetaTori.lean/48-thetaCoord_eq_normalizedShift.md#frag-912cc168) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`exists_map_eq_and_eq_polarisationForm_of_fourierChar_eq`](../../../Shimura/Uniformisation/ModelExists.lean/03-exists_map_eq_and_eq_polarisationForm_of_fourierChar_eq.md#frag-fc464181) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 6350cf522d7f
 ## 1 · `fourierChar_eq_one_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d122167993f noted=8d122167993f -->

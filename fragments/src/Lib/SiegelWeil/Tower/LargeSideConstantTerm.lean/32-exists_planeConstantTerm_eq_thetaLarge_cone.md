@@ -62,7 +62,7 @@ content_hash: f1c9444166a4
 ## 1 · `exists_planeConstantTerm_eq_thetaLarge_cone` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aee9f7510351 noted=aee9f7510351 -->

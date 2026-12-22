@@ -44,20 +44,20 @@ content_hash: 84172a0cafda
 - [`conjKernel`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-ebf2556c) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
-- [`gramForm_vectorKernel`](04-gramForm_vectorKernel.md#frag-0d77b7ef)
-- [`vectorKernel_equivariant`](06-vectorKernel_equivariant.md#frag-143fcf07)
-- [`vectorKernelForm_apply`](09-vectorKernelForm_apply.md#frag-389e3508)
-- [`vectorKernel_rational_mul`, `vectorKernel_mul_level`](07-vectorKernel_rational_mul-and-1-more.md#frag-541c42d9)
 - [`DescentPair.ofAlgForm_vectorKernelForm`](../AdjointThetaLift.lean/15-DescentPair.ofAlgForm_vectorKernelForm.md#frag-97a838ab) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`gramForm_vectorKernel`](04-gramForm_vectorKernel.md#frag-f3e29d53)
 - [`gramForm_vectorKernel_left`](05-gramForm_vectorKernel_left.md#frag-bb94226d)
+- [`vectorKernel_equivariant`](06-vectorKernel_equivariant.md#frag-d1b250e7)
+- [`vectorKernel_rational_mul`, `vectorKernel_mul_level`](07-vectorKernel_rational_mul-and-1-more.md#frag-541c42d9)
 - [`vectorKernelForm`](08-vectorKernelForm.md#frag-c0738374)
+- [`vectorKernelForm_apply`](09-vectorKernelForm_apply.md#frag-389e3508)
 <!-- /frag:links -->
 
 <a id="frag-a993023f"></a>
 ## 1 · `vectorKernel` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e22cb4b63b5b noted=e22cb4b63b5b -->

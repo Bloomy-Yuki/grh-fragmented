@@ -55,7 +55,7 @@ content_hash: bc0b6a4d7fc0
 ## 1 · `realSlice_eq_slice_placeMatrices_symm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9d93f14b2d85 noted=9d93f14b2d85 -->

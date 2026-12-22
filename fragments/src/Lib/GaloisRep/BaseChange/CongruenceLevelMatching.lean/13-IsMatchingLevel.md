@@ -45,16 +45,16 @@ content_hash: c505130efb75
 - [`IsMatchingPairAbove`](../CommutingHeckeFamilies.lean/08-IsMatchingPairAbove.md#frag-179b61d5) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 
 **Used by:**
-- [`exists_isTransferLevel`](../PrimeDegreeTransfer.lean/23-exists_isTransferLevel.md#frag-25ffd2a2) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`IsBaseChangeLevel`](14-IsBaseChangeLevel.md#frag-54317900)
 - [`isMatchingLevel_congruenceLevel`](31-isMatchingLevel_congruenceLevel.md#frag-b78f1a24)
+- [`exists_isTransferLevel`](../PrimeDegreeTransfer.lean/23-exists_isTransferLevel.md#frag-25ffd2a2) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 <!-- /frag:links -->
 
 <a id="frag-24e17753"></a>
 ## 1 · `IsMatchingLevel` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a63b8bf65931 noted=a63b8bf65931 -->

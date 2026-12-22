@@ -40,15 +40,15 @@ content_hash: cf6bb6707370
 - [`integral_count_eq_tsum`](15-measurePreserving_count-and-1-more.md#frag-46b6b6cc)
 
 **Used by:**
-- [`integral_mul_tsum_cutBessel`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/25-integrable_mul_cutBessel-and-6-more.md#frag-5d20792d) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`integral_quotMeasure_tsum`](25-integral_quotMeasure_tsum.md#frag-d2cef9b5)
+- [`integral_mul_tsum_cutBessel`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/25-integrable_mul_cutBessel-and-6-more.md#frag-5d20792d) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 <!-- /frag:links -->
 
 <a id="frag-6b346ee6"></a>
 ## 1 · `integral_quotMeasure_tsum_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=491996d1b6a7 noted=491996d1b6a7 -->

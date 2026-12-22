@@ -47,30 +47,30 @@ content_hash: 56ef3a9c662a
 - [`toLatticeBasis`, `inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-87570e10) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`cutBessel`](16-cutBessel.md#frag-0d25475c)
-- [`finiteEquiv_mem_latticeStabilizer_iff`](13-finiteEquiv_mem_latticeStabilizer_iff.md#frag-161fb258)
-- [`reduction_finiteEquiv_iff`](14-reduction_finiteEquiv_iff.md#frag-24d647e0)
-- [`exists_tsum_enorm_cutBessel_le`](22-exists_tsum_enorm_cutBessel_le.md#frag-4022ae43)
-- [`finiteEquiv_eq_conj_adelicToFin`](11-finiteEquiv_eq_conj_adelicToFin.md#frag-5b5d707d)
 - [`besselRealToPi_surjective`](../BesselFormula.lean/14-besselRealToPi_surjective.md#frag-6773b2b8) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`inv_classPoint_mul_mem_iff`](../SeriesPeriod.lean/10-classPoint_eq_inclXFin-and-3-more.md#frag-6ebb696f) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`finiteEquiv_eq_conj_adelicToFin`](11-finiteEquiv_eq_conj_adelicToFin.md#frag-5b5d707d)
 - [`exists_coe_finiteEquiv_eq_conj`](12-exists_coe_finiteEquiv_eq_conj.md#frag-7e1476de)
-- [`tsum_cutBessel_classUnipotent`](21-tsum_cutBessel_classUnipotent.md#frag-85fdfe1a)
+- [`finiteEquiv_mem_latticeStabilizer_iff`](13-finiteEquiv_mem_latticeStabilizer_iff.md#frag-161fb258)
+- [`reduction_finiteEquiv_iff`](14-reduction_finiteEquiv_iff.md#frag-8edac9d8)
 - [`mem_stdPrincipalLevel_iff`](15-mem_stdPrincipalLevel_iff.md#frag-9902847c)
-- [`cutBessel_ratEquiv_mul`](17-cutBessel_ratEquiv_mul.md#frag-99fe47d8)
-- [`classPoint`](32-classPoint.md#frag-9dace67d)
-- [`exists_ratBessel_mul_mem_coset`](../SeriesPeriod.lean/20-exists_ratBessel_mul_mem_coset.md#frag-acaeea7c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`exists_eq_unipotent_mul_inclX`](../SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-b0640bf7) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`finiteEquiv_inclXFin`, `finiteEquiv_inclX`](44-coe_adelicEquiv_inclX-and-5-more.md#frag-dc850eba)
-- [`cutBessel_eq_mul_indicator`](33-cutBessel_eq_mul_indicator.md#frag-e71824b9)
+- [`cutBessel`](16-cutBessel.md#frag-0d25475c)
+- [`cutBessel_ratEquiv_mul`](17-cutBessel_ratEquiv_mul.md#frag-e828b8c5)
+- [`tsum_cutBessel_classUnipotent`](21-tsum_cutBessel_classUnipotent.md#frag-85fdfe1a)
+- [`exists_tsum_enorm_cutBessel_le`](22-exists_tsum_enorm_cutBessel_le.md#frag-4022ae43)
 - [`realConv_tsum_cutBessel_classUnipotent`](27-realConv_tsum_cutBessel_classUnipotent.md#frag-ecba6f7e)
+- [`classPoint`](32-classPoint.md#frag-9dace67d)
+- [`cutBessel_eq_mul_indicator`](33-cutBessel_eq_mul_indicator.md#frag-e71824b9)
+- [`finiteEquiv_inclX`, `finiteEquiv_inclXFin`](44-coe_adelicEquiv_inclX-and-5-more.md#frag-f929346b)
+- [`inv_classPoint_mul_mem_iff`](../SeriesPeriod.lean/10-classPoint_eq_inclXFin-and-3-more.md#frag-6ebb696f) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_eq_unipotent_mul_inclX`](../SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-b0640bf7) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_ratBessel_mul_mem_coset`](../SeriesPeriod.lean/20-exists_ratBessel_mul_mem_coset.md#frag-acaeea7c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-16ea3d9f"></a>
 ## 1 · `finiteEquiv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4a6c0e8847f2 noted=4a6c0e8847f2 -->

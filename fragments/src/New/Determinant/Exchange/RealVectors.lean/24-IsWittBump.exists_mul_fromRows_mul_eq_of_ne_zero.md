@@ -53,7 +53,7 @@ content_hash: 12a0a9c0fcb6
 ## 1 · `IsWittBump.exists_mul_fromRows_mul_eq_of_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b5d802b820ef noted=b5d802b820ef -->

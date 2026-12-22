@@ -53,7 +53,7 @@ content_hash: 2a09b91f014c
 ## 1 · `ofSplitPlaces_mem_stdLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=54b3d6ff83ae noted=54b3d6ff83ae -->

@@ -36,7 +36,7 @@
 | 24 | [`exists_inv_sublatticeDiscriminant_pow_le_prod`](24-exists_inv_sublatticeDiscriminant_pow_le_prod.md) | lemma | 624–667 | — | — | ⬜ | *not described yet* |
 | 25 | [`tsum_sublatticeDiscriminant_inv_le`](25-tsum_sublatticeDiscriminant_inv_le.md) | lemma | 670–730 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LocalFactors.lean](../../../../Lib/Adelic/Adeles/LocalFactors.lean/README.md) · [LatticeCovolumes.lean](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/README.md) · [Setup.lean](../../Unfolding/Setup.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Adeles/LocalFactors.lean`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/README.md) · [`src/Lib/General/NumberTheory/LatticeCovolumes.lean`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/README.md) · [`src/New/Spanning/Unfolding/Setup.lean`](../../Unfolding/Setup.lean/README.md)
 
-**Used by files:** [Discriminants.lean](../Discriminants.lean/README.md) · [Terms.lean](../../Unfolding/Terms.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/Discriminants.lean`](../Discriminants.lean/README.md) · [`src/New/Spanning/Unfolding/Terms.lean`](../../Unfolding/Terms.lean/README.md)
 <!-- /frag:index -->

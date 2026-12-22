@@ -48,7 +48,7 @@ content_hash: 894c64308c62
 ## 1 · `sum_eval_div_eval_derivative_nodal` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=542b4cd94eb1 noted=542b4cd94eb1 -->

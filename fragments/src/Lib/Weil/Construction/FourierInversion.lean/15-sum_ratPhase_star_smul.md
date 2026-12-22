@@ -53,7 +53,7 @@ content_hash: 88688507bf87
 ## 1 · `sum_ratPhase_star_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=74bf3680e0a8 noted=74bf3680e0a8 -->

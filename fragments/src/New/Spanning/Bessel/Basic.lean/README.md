@@ -70,7 +70,7 @@
 | 58 | [`IsCutPair`](58-IsCutPair.md) | structure | 1082–1105 | — | — | ⬜ | *not described yet* |
 | 59 | [`BesselSystem`](59-BesselSystem.md) | structure | 1108–1157 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/README.md) · [SieveSystem.lean](../../MainTerm/SieveSystem.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bessel/Basic.lean`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/README.md) · [`src/New/Spanning/MainTerm/SieveSystem.lean`](../../MainTerm/SieveSystem.lean/README.md)
 
-**Used by files:** [GramSection.lean](../GramSection.lean/README.md) · [LargeFunction.lean](../LargeFunction.lean/README.md) · [Orthonormality.lean](../Orthonormality.lean/README.md) · [Densities.lean](../../Frames/Densities.lean/README.md) · [RealPlaceGauge.lean](../../Frames/RealPlaceGauge.lean/README.md) · [Setup.lean](../../Unfolding/Setup.lean/README.md)
+**Used by files:** [`src/New/Spanning/Bessel/GramSection.lean`](../GramSection.lean/README.md) · [`src/New/Spanning/Bessel/LargeFunction.lean`](../LargeFunction.lean/README.md) · [`src/New/Spanning/Bessel/Orthonormality.lean`](../Orthonormality.lean/README.md) · [`src/New/Spanning/Frames/Densities.lean`](../../Frames/Densities.lean/README.md) · [`src/New/Spanning/Frames/RealPlaceGauge.lean`](../../Frames/RealPlaceGauge.lean/README.md) · [`src/New/Spanning/Unfolding/Setup.lean`](../../Unfolding/Setup.lean/README.md)
 <!-- /frag:index -->

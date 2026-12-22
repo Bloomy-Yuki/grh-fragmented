@@ -44,8 +44,8 @@ content_hash: 2a023e75c02b
 - [`lowBoxes`](02-lowColumns-and-3-more.md#frag-542ee1f4)
 
 **Used by:**
-- [`one_add_logb_boxes_le`](15-one_add_logb_boxes_le.md#frag-55793cbe)
 - [`boxes_sub_boxes_eraseHeightOne`](14-boxes_sub_boxes_eraseHeightOne.md#frag-623f644a)
+- [`one_add_logb_boxes_le`](15-one_add_logb_boxes_le.md#frag-55793cbe)
 <!-- /frag:links -->
 
 <a id="frag-85001c10"></a>

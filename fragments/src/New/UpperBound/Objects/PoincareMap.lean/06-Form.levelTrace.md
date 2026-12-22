@@ -41,16 +41,16 @@ content_hash: 005eb5ca5871
 - [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
 **Used by:**
-- [`Form.integral_levelTrace_mul`](09-Form.integral_levelTrace_mul.md#frag-06c084c3)
-- [`Form.hasLevel_levelTrace`](08-Form.hasLevel_levelTrace.md#frag-a664ff21)
 - [`Form.levelTrace_apply`](07-Form.levelTrace_apply.md#frag-fae17c3c)
+- [`Form.hasLevel_levelTrace`](08-Form.hasLevel_levelTrace.md#frag-a664ff21)
+- [`Form.integral_levelTrace_mul`](09-Form.integral_levelTrace_mul.md#frag-06c084c3)
 <!-- /frag:links -->
 
 <a id="frag-f865d9cd"></a>
 ## 1 · `Form.levelTrace` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a7a4b2011b0 noted=3a7a4b2011b0 -->

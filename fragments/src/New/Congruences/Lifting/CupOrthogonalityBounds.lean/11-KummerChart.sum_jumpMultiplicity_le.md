@@ -51,7 +51,7 @@ content_hash: d4f3d814eaaa
 ## 1 · `KummerChart.sum_jumpMultiplicity_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd4c98a19d21 noted=fd4c98a19d21 -->

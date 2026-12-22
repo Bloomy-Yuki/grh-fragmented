@@ -43,15 +43,15 @@ content_hash: 91919a5e86cb
 - [`numerator`, `denominator`](08-denominator-and-1-more.md#frag-c691d6ed)
 
 **Used by:**
-- [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-69d0c1ad) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`isProperOver_placeSpace`](28-isProperOver_placeSpace.md#frag-fafcde14)
+- [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-69d0c1ad) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-4567c8ee"></a>
 ## 1 · `mem_fractionGraph_projHom` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0382db8f8fb2 noted=0382db8f8fb2 -->

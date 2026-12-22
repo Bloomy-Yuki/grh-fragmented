@@ -39,46 +39,46 @@ content_hash: 3116d8587b1d
 - [`GridPath`](02-GridPath.md#frag-ed0c5eca)
 
 **Used by:**
+- [`downPath`, `rightPath`](../DiagonalTurns.lean/12-downPath-and-1-more.md#frag-aa985d5e) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`exists_transfersPeriods_of_turn`](../DiagonalTurns.lean/28-exists_transfersPeriods_of_turn.md#frag-04589cb7) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`exists_transfersPeriods_off_diagonal`](../Turns.lean/36-exists_transfersPeriods_off_diagonal.md#frag-1d587efe) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`Turn`](09-Turn.md#frag-3deba320)
-- [`TwoGridPath.edges`](../PathData.lean/44-TwoGridPath.edges.md#frag-3f5690c2) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
-- [`TransfersPeriods.trans`](../Turns.lean/31-TransfersPeriods.trans.md#frag-52d5179c) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`TransfersPeriods`](../Turns.lean/29-TransfersPeriods.md#frag-54443c2a) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`edges_eq_oldEdges_innerCorner`, `edges_update_eq_newEdges_innerCorner`](../Turns.lean/34-edges_eq_oldEdges_innerCorner-and-1-more.md#frag-562f7b21) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`rightPath`, `downPath`](../DiagonalTurns.lean/12-downPath-and-1-more.md#frag-641f1c99) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`diagonalIndex_le`](11-mem_squares-and-1-more.md#frag-66829c74)
-- [`TransfersPeriods.refl`, `TransfersPeriods.mono`](../Turns.lean/30-TransfersPeriods.refl-and-1-more.md#frag-80c62d9b) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`IsProportional`](../PathData.lean/48-IsProportional.md#frag-8cc42427) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
-- [`squares_subset`](12-squares_subset.md#frag-99ae3c85)
-- [`gridPeriod`](../PathData.lean/47-PeriodTriple-and-1-more.md#frag-9d10aee8) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
-- [`turn_induction`](20-turn_induction.md#frag-9da3c9a9)
 - [`exists_transfersPeriods_first_last`](../DiagonalTurns.lean/29-exists_transfersPeriods_first_last.md#frag-b792b05a) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`Turn`](09-Turn.md#frag-3deba320)
 - [`squares`](10-squares.md#frag-d7b54218)
-- [`card_tuplesOn_edges_le`](../PathData.lean/45-card_tuplesOn_edges_le.md#frag-dd41f3df) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`diagonalIndex_le`](11-mem_squares-and-1-more.md#frag-66829c74)
+- [`squares_subset`](12-squares_subset.md#frag-99ae3c85)
 - [`exists_turn`](19-exists_turn.md#frag-e52a21e0)
-- [`squares_first`, `squares_last`](13-squares_first-and-1-more.md#frag-0cfb8cbc)
-- [`diagonalPeriodForm_tupleAction`](../GridFirstColumns.lean/11-diagonalPeriodForm_tupleAction.md#frag-2523fc6d) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`sum_firstPathDatum_mul`](../GridFirstColumns.lean/28-sum_firstPathDatum_mul.md#frag-46ed0cd7) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`firstPointDatum_invariant`](../GridFirstColumns.lean/23-firstPointDatum_invariant.md#frag-496ee684) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`exists_isPathDatum_diagonalPeriodForm_eq`](../GridFirstColumns.lean/31-exists_isPathDatum_diagonalPeriodForm_eq.md#frag-4acde41c) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`exists_isPathDatum_first`](../FirstPath.lean/16-exists_isPathDatum_first.md#frag-56141574) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`exists_diagonalPeriodForm_transposedChain_eq`](../GridFirstColumns.lean/30-exists_diagonalPeriodForm_transposedChain_eq.md#frag-6490664b) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`firstPathDatum`](../GridFirstColumns.lean/24-fintypeQuotientNodeLevel-and-4-more.md#frag-7729e0cc) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`isPathDatum_firstPathDatum`](../GridFirstColumns.lean/27-isPathDatum_firstPathDatum.md#frag-9cc09314) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`pairing_transposedChain_eq_sum`](../GridFirstColumns.lean/21-pairing_transposedChain_eq_sum.md#frag-a4b760d6) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`firstPathDatum_invariant`](../GridFirstColumns.lean/25-firstPathDatum_invariant.md#frag-b4bddb14) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`mem_edges_first`](../GridFirstColumns.lean/13-edges_column-and-1-more.md#frag-d5440262) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`turn_induction`](20-turn_induction.md#frag-9eab5bb0)
+- [`TwoGridPath.edges`](../PathData.lean/44-TwoGridPath.edges.md#frag-3f5690c2) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`card_tuplesOn_edges_le`](../PathData.lean/45-card_tuplesOn_edges_le.md#frag-dd41f3df) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`gridPeriod`](../PathData.lean/47-PeriodTriple-and-1-more.md#frag-9d10aee8) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`IsProportional`](../PathData.lean/48-IsProportional.md#frag-8cc42427) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`TransfersPeriods`](../Turns.lean/29-TransfersPeriods.md#frag-54443c2a) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`TransfersPeriods.refl`, `TransfersPeriods.mono`](../Turns.lean/30-TransfersPeriods.refl-and-1-more.md#frag-80c62d9b) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`TransfersPeriods.trans`](../Turns.lean/31-TransfersPeriods.trans.md#frag-52d5179c) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`edges_eq_oldEdges_innerCorner`, `edges_update_eq_newEdges_innerCorner`](../Turns.lean/34-edges_eq_oldEdges_innerCorner-and-1-more.md#frag-562f7b21) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`exists_transfersPeriods_off_diagonal`](../Turns.lean/36-exists_transfersPeriods_off_diagonal.md#frag-e7a86eb4) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`exists_isPathDatum_integral_eq`](../FirstPath.lean/15-exists_isPathDatum_integral_eq.md#frag-f058c4fa) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`IsPathDatum.sum_lastPathPairing_omega_invariant`](../LastPath.lean/32-IsPathDatum.sum_lastPathPairing_omega_invariant.md#frag-01d0f733) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`exists_isPathDatum_first`](../FirstPath.lean/16-exists_isPathDatum_first.md#frag-56141574) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`diagonalPeriodForm_tupleAction`](../GridFirstColumns.lean/11-diagonalPeriodForm_tupleAction.md#frag-2523fc6d) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`mem_edges_first`](../GridFirstColumns.lean/13-edges_column-and-1-more.md#frag-d5440262) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`pairing_transposedChain_eq_sum`](../GridFirstColumns.lean/21-pairing_transposedChain_eq_sum.md#frag-d6a63806) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`firstPointDatum_invariant`](../GridFirstColumns.lean/23-firstPointDatum_invariant.md#frag-496ee684) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`firstPathDatum`](../GridFirstColumns.lean/24-fintypeQuotientNodeLevel-and-4-more.md#frag-7729e0cc) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`firstPathDatum_invariant`](../GridFirstColumns.lean/25-firstPathDatum_invariant.md#frag-b4bddb14) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`isPathDatum_firstPathDatum`](../GridFirstColumns.lean/27-isPathDatum_firstPathDatum.md#frag-9cc09314) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`sum_firstPathDatum_mul`](../GridFirstColumns.lean/28-sum_firstPathDatum_mul.md#frag-46ed0cd7) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`exists_diagonalPeriodForm_transposedChain_eq`](../GridFirstColumns.lean/30-exists_diagonalPeriodForm_transposedChain_eq.md#frag-6490664b) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`exists_isPathDatum_diagonalPeriodForm_eq`](../GridFirstColumns.lean/31-exists_isPathDatum_diagonalPeriodForm_eq.md#frag-4acde41c) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`squares_first`, `squares_last`](13-squares_first-and-1-more.md#frag-0cfb8cbc)
 - [`lastPathPeriod`](../LastPath.lean/28-lastPathPeriod.md#frag-1866b89d) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`edges_last`](../LastPath.lean/29-edges_last.md#frag-55bb4832) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`edgeCharProd_last`](../LastPath.lean/30-edgeCharProd_last.md#frag-c9e8a196) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`IsPathDatum.sum_lastPathPairing_omega_invariant`](../LastPath.lean/32-IsPathDatum.sum_lastPathPairing_omega_invariant.md#frag-cb2535f2) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`IsPathDatum.sum_lastPathPairing_mul_level`](../LastPath.lean/34-IsPathDatum.sum_lastPathPairing_mul_level.md#frag-6a8ef583) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`exists_lastPathPeriod_mem_smul_norm_le`](../LastPath.lean/35-exists_lastPathPeriod_mem_smul_norm_le.md#frag-fb801df6) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`exists_mul_lastPathPeriod_mem_embValRing`](../SpanningForms.lean/08-exists_mul_lastPathPeriod_mem_embValRing.md#frag-28ad4160) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`norm_lastPathPeriod_le`](../SpanningForms.lean/11-norm_lastPathPeriod_le.md#frag-46d085ca) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`edges_last`](../LastPath.lean/29-edges_last.md#frag-55bb4832) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`IsPathDatum.sum_lastPathPairing_mul_level`](../LastPath.lean/34-IsPathDatum.sum_lastPathPairing_mul_level.md#frag-6a8ef583) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`exists_integral_lowerChainUpTo_eq_lastPathPeriod`](../SpanningForms.lean/12-exists_integral_lowerChainUpTo_eq_lastPathPeriod.md#frag-7a9b83cb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`edgeCharProd_last`](../LastPath.lean/30-edgeCharProd_last.md#frag-c9e8a196) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`exists_lastPathPeriod_mem_smul_norm_le`](../LastPath.lean/35-exists_lastPathPeriod_mem_smul_norm_le.md#frag-d4816b52) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`exists_dualPairing_eq_mul_lastPathPeriod`](../SpanningForms.lean/25-exists_dualPairing_eq_mul_lastPathPeriod.md#frag-f53e87a6) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 <!-- /frag:links -->
 

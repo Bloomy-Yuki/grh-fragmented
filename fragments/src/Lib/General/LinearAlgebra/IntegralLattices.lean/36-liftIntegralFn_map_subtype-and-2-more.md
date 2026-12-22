@@ -44,14 +44,14 @@ content_hash: a7f91d25cf1d
 
 **Used by:**
 - [`liftIntegralFn_mul`](39-liftIntegralFn_mul.md#frag-02af2418)
-- [`IsFillingData.siegel_sum_le_lintegral_sphere`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/22-IsFillingData.siegel_sum_le_lintegral_sphere.md#frag-261cd823) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`exists_integral_form_besselFrame`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/07-exists_integral_form_besselFrame.md#frag-325ce0e3) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`distribHaarChar_eq_one_of_mem_intGL`](../../Measure/HaarModulus.lean/18-distribHaarChar_eq_one_of_mem_intGL.md#frag-8bb14212) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`submoduleIndex_colLattice_div`](../../Measure/HaarModulus.lean/25-submoduleIndex_colLattice_div.md#frag-425454cc) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`isOpen_isCompact_volume_intVectors`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/08-isOpen_isCompact_volume_intVectors.md#frag-7d3ffb41) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
-- [`distribHaarChar_eq_one_of_mem_intGL`](../../Measure/HaarModulus.lean/18-distribHaarChar_eq_one_of_mem_intGL.md#frag-8bb14212) · `src/Lib/General/Measure/HaarModulus.lean`
-- [`normDensity_indicator_eq_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/08-normDensity_indicator_eq_mul.md#frag-8de40a9e) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`isOpen_lattice`](../../../Weil/Periods/LatticeBounds.lean/02-isOpen_lattice.md#frag-b6876cb7) · `src/Lib/Weil/Periods/LatticeBounds.lean`
 - [`isOpen_stdLattice`](../../../Weil/Construction/FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-c497f194) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`isOpen_lattice`](../../../Weil/Periods/LatticeBounds.lean/02-isOpen_lattice.md#frag-b6876cb7) · `src/Lib/Weil/Periods/LatticeBounds.lean`
+- [`normDensity_indicator_eq_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/08-normDensity_indicator_eq_mul.md#frag-8de40a9e) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`IsFillingData.siegel_sum_le_lintegral_sphere`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/22-IsFillingData.siegel_sum_le_lintegral_sphere.md#frag-261cd823) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`exists_integral_form_besselFrame`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/07-exists_integral_form_besselFrame.md#frag-325ce0e3) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-2b4a72b2"></a>

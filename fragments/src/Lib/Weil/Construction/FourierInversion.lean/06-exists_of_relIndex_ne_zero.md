@@ -47,7 +47,7 @@ content_hash: 78a23048ce76
 ## 1 · `exists_of_relIndex_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ca3077cac2a8 noted=ca3077cac2a8 -->

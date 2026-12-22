@@ -39,9 +39,9 @@ content_hash: 877b28201330
 - [`sign`, `swapVar`](12-varX-and-9-more.md#frag-0464364e)
 
 **Used by:**
+- [`crossSign_varX`, `crossSign_varY`](16-crossSign_varX-and-8-more.md#frag-a8995aff)
 - [`crossSign_eq_zero`](17-crossSign_eq_zero.md#frag-4d71ba05)
 - [`IsFixed.swapVar_merge_eq_self_and_weights_eq_zero`](18-IsFixed.swapVar_merge_eq_self_and_weights_eq_zero.md#frag-6232c6c2)
-- [`crossSign_varX`, `crossSign_varY`](16-crossSign_varX-and-8-more.md#frag-a8995aff)
 - [`crossSubst`](27-mainSubst-and-2-more.md#frag-bedb1f31)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 877b28201330
 ## 1 · `crossSign` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ac79519534be noted=ac79519534be -->

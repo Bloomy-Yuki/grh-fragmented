@@ -42,15 +42,15 @@ content_hash: 791901cd94c7
 **Used by:**
 - [`map_integratedRep`](07-map_integratedRep.md#frag-395f039a)
 - [`exists_integration_by_parts`](10-exists_integration_by_parts.md#frag-8bacd641)
-- [`integral_piTensor_eq_integratedRep`](../../../Weil/Lift.lean/17-integral_piTensor_eq_integratedRep.md#frag-b830682c) · `src/Lib/Weil/Lift.lean`
 - [`re_integratedRep_dsKernel_pos`](14-re_integratedRep_dsKernel_pos.md#frag-f163ee5c)
+- [`integral_piTensor_eq_integratedRep`](../../../Weil/Lift.lean/17-integral_piTensor_eq_integratedRep.md#frag-b830682c) · `src/Lib/Weil/Lift.lean`
 <!-- /frag:links -->
 
 <a id="frag-a86c2296"></a>
 ## 1 · `integrable_smul_rep` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2a8cc2fc4f6f noted=2a8cc2fc4f6f -->

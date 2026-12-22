@@ -39,22 +39,22 @@ content_hash: 18974dc5cc1e
 - [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)
 
 **Used by:**
-- [`exists_card_cocycles_le`](../Relations.lean/21-exists_card_cocycles_le.md#frag-04aae6bf) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
-- [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](../CocycleCounts.lean/22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md#frag-0682f6ea) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`card_mul_pow_le`](../SelmerRelations.lean/03-card_mul_pow_le.md#frag-399570b6) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
-- [`hasFewCocycles_of_isShortExact`](11-hasFewCocycles_of_isShortExact.md#frag-42d0c163)
 - [`New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanProjective`](../CocycleCounts.lean/12-New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanPro.md#frag-4d39e35a) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_hasFewCocycles`](../CocycleCounts.lean/19-New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_h.md#frag-6376e704) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`card_relations_ge`](../SelmerRelations.lean/10-card_relations_ge.md#frag-6ac059b1) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
 - [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_isHigmanProjective`](../CocycleCounts.lean/13-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_isHigmanProje.md#frag-6f58a421) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
 - [`New.IsLargeLevel.SplitPlaces.card_trivialised_restrict_of_isHigmanProjective`](../CocycleCounts.lean/16-New.IsLargeLevel.SplitPlaces.card_trivialised_restrict_of_is.md#frag-9ffa47ae) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_hasFewCocycles`](../CocycleCounts.lean/19-New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_h.md#frag-6376e704) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](../CocycleCounts.lean/22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md#frag-c8a03a7c) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`exists_card_cocycles_le`](../Relations.lean/21-exists_card_cocycles_le.md#frag-04aae6bf) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
+- [`card_mul_pow_le`](../SelmerRelations.lean/03-card_mul_pow_le.md#frag-399570b6) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
+- [`card_relations_ge`](../SelmerRelations.lean/10-card_relations_ge.md#frag-6ac059b1) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
+- [`hasFewCocycles_of_isShortExact`](11-hasFewCocycles_of_isShortExact.md#frag-b26827b8)
 <!-- /frag:links -->
 
 <a id="frag-520639d9"></a>
 ## 1 · `HasFewCocycles` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dc8e6b8c143d noted=dc8e6b8c143d -->

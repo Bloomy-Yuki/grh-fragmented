@@ -37,7 +37,7 @@
 | 25 | [`hasDerivAt_smear`](25-hasDerivAt_smear.md) | theorem | 475–524 | — | — | ⬜ | *not described yet* |
 | 26 | [`rightDeriv_smear`](26-rightDeriv_smear.md) | theorem | 527–550 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TotalMass.lean](../../Haar/TotalMass.lean/README.md) · [RepresentationsAndCasimirs.lean](../../Rigidity/RepresentationsAndCasimirs.lean/README.md) · [HolomorphicIntegrals.lean](../../../General/Analysis/HolomorphicIntegrals.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Haar/TotalMass.lean`](../../Haar/TotalMass.lean/README.md) · [`src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`](../../Rigidity/RepresentationsAndCasimirs.lean/README.md) · [`src/Lib/General/Analysis/HolomorphicIntegrals.lean`](../../../General/Analysis/HolomorphicIntegrals.lean/README.md)
 
-**Used by files:** [UnipotentHaarMeasure.lean](../../Bessel/UnipotentHaarMeasure.lean/README.md) · [MaximalCompactMinors.lean](../../Holomorphic/MaximalCompactMinors.lean/README.md) · [OscillatorPair.lean](../../../Weil/Fock/OscillatorPair.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`](../../Bessel/UnipotentHaarMeasure.lean/README.md) · [`src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`](../../Holomorphic/MaximalCompactMinors.lean/README.md) · [`src/Lib/Weil/Fock/OscillatorPair.lean`](../../../Weil/Fock/OscillatorPair.lean/README.md)
 <!-- /frag:index -->

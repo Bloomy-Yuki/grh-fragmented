@@ -40,9 +40,9 @@ content_hash: e49f784b35b8
 - [`copySubst_apply`, `hasSubst_sum_smul_X`](07-hasSubst_sum_smul_X-and-1-more.md#frag-ac6d2e83)
 
 **Used by:**
-- [`leastValLE_of_rescale`](21-leastValLE_of_rescale.md#frag-023c2ccc)
-- [`IsCouplingFamily.norm_coeff_pairExponent`](../Couplings.lean/21-IsCouplingFamily.norm_coeff_pairExponent.md#frag-acd5f3ec) · `src/New/Derivatives/Sharpness/Couplings.lean`
 - [`exists_jet_prod_copySubst_couplingSubst`](../Couplings.lean/20-exists_jet_prod_copySubst_couplingSubst.md#frag-d98ae0f5) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`IsCouplingFamily.norm_coeff_pairExponent`](../Couplings.lean/21-IsCouplingFamily.norm_coeff_pairExponent.md#frag-acd5f3ec) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`leastValLE_of_rescale`](21-leastValLE_of_rescale.md#frag-023c2ccc)
 <!-- /frag:links -->
 
 <a id="frag-0bc3bfbb"></a>

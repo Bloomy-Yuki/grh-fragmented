@@ -58,7 +58,7 @@ content_hash: 9c4839315e00
 ## 1 · `weightRep_column_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e531a6db745d noted=e531a6db745d -->

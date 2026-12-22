@@ -53,7 +53,7 @@ content_hash: a25fc05edd72
 ## 1 · `tateDualSide_jump_near` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bf5a782dd14c noted=bf5a782dd14c -->

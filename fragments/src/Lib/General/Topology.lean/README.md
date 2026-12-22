@@ -22,7 +22,7 @@
 | 10 | [`MonoidHom.IsGeneratorModKer.pow_sub_one_dvd`](10-MonoidHom.IsGeneratorModKer.pow_sub_one_dvd.md) | lemma | 160–176 | — | — | ⬜ | *not described yet* |
 | 11 | [`New.Selmer.exists_isGeneratorModKer`](11-New.Selmer.exists_isGeneratorModKer.md) | lemma | 179–194 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Base.lean](../../Base.lean/README.md)
+**Uses files:** [`src/Lib/Base.lean`](../../Base.lean/README.md)
 
-**Used by files:** [Defs.lean](../../Adelic/Unitary/Defs.lean/README.md) · [DecompositionCyclotomic.lean](../../ClassField/Places/DecompositionCyclotomic.lean/README.md) · [ValuationSubrings.lean](../../ClassField/Places/ValuationSubrings.lean/README.md) · [HolomorphicIntegrals.lean](../Analysis/HolomorphicIntegrals.lean/README.md) · [ProfiniteCharacters.lean](../Groups/ProfiniteCharacters.lean/README.md) · [AppellHumbertData.lean](../../Shimura/ComplexTheta/AppellHumbertData.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Unitary/Defs.lean`](../../Adelic/Unitary/Defs.lean/README.md) · [`src/Lib/ClassField/Places/DecompositionCyclotomic.lean`](../../ClassField/Places/DecompositionCyclotomic.lean/README.md) · [`src/Lib/ClassField/Places/ValuationSubrings.lean`](../../ClassField/Places/ValuationSubrings.lean/README.md) · [`src/Lib/General/Analysis/HolomorphicIntegrals.lean`](../Analysis/HolomorphicIntegrals.lean/README.md) · [`src/Lib/General/Groups/ProfiniteCharacters.lean`](../Groups/ProfiniteCharacters.lean/README.md) · [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`](../../Shimura/ComplexTheta/AppellHumbertData.lean/README.md)
 <!-- /frag:index -->

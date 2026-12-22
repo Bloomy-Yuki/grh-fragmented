@@ -52,7 +52,7 @@ content_hash: fab89f2b7cc0
 ## 1 · `splitCoeff_eq_dsCoeff` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1095ceb6cacc noted=1095ceb6cacc -->

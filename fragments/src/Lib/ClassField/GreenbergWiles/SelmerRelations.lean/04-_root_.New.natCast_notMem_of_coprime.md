@@ -39,15 +39,15 @@ content_hash: c533a83ca114
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`exists_isTiedPrimes_singleton`](../../../../New/Congruences/Selmer/Descent.lean/08-exists_isTiedPrimes_singleton.md#frag-34e5c770) · `src/New/Congruences/Selmer/Descent.lean`
 - [`exists_splitPlaces_forall_exists_mem_relations`](../Relations.lean/20-exists_splitPlaces_forall_exists_mem_relations.md#frag-4b790803) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
+- [`exists_isTiedPrimes_singleton`](../../../../New/Congruences/Selmer/Descent.lean/08-exists_isTiedPrimes_singleton.md#frag-34e5c770) · `src/New/Congruences/Selmer/Descent.lean`
 <!-- /frag:links -->
 
 <a id="frag-385237c2"></a>
 ## 1 · `_root_.New.natCast_notMem_of_coprime` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ae9dfbcc14e3 noted=ae9dfbcc14e3 -->

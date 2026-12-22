@@ -66,7 +66,7 @@ content_hash: d4a1ffacde87
 ## 1 · `exists_integral_eq_lastPathPairing` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=469139d21624 noted=469139d21624 -->

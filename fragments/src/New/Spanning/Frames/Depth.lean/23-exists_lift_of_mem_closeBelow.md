@@ -50,8 +50,8 @@ content_hash: 2c3fc9af6e16
 - [`mem_ofSize_mono`](../Lengths.lean/16-IsHead.star_head-and-4-more.md#frag-579ea20b) · `src/New/Spanning/Frames/Lengths.lean`
 
 **Used by:**
-- [`Gauge.exists_centre_of_isNear`](../OneFrame.lean/19-Gauge.exists_centre_of_isNear.md#frag-4479ffd5) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`lintegral_heisenbergMeasure_inv_depth_le`](26-lintegral_heisenbergMeasure_inv_depth_le.md#frag-a3bd82cc)
+- [`Gauge.exists_centre_of_isNear`](../OneFrame.lean/19-Gauge.exists_centre_of_isNear.md#frag-4479ffd5) · `src/New/Spanning/Frames/OneFrame.lean`
 <!-- /frag:links -->
 
 <a id="frag-82e03f31"></a>

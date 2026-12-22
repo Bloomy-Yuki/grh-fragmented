@@ -41,16 +41,16 @@ content_hash: 2ce5a3bc6383
 - [`adeleMap_id`](../../../Adelic/Adeles/Basic.lean/79-FinPlace.mem_comap-and-2-more.md#frag-3100ee01) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`New.twistedNorm_inv_mul_mul_galoisGf`](../TwistedTraceIdentity.lean/11-New.twistedNorm_inv_mul_mul_galoisGf.md#frag-0705eae2) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 - [`exists_isTameAtLevel_intAdeleMap`](../CongruenceLevelMatching.lean/34-exists_isTameAtLevel_intAdeleMap.md#frag-0b56b9ab) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`locMap_pow_finrank_eq_one`](../IwahoriEigenforms.lean/15-locMap_pow_finrank_eq_one.md#frag-e71b33a6) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`New.twistedNorm_inv_mul_mul_galoisGf`](../TwistedTraceIdentity.lean/11-New.twistedNorm_inv_mul_mul_galoisGf.md#frag-0705eae2) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-34b0cff3"></a>
 ## 1 · `adeleMap_pow_finrank_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cf90782c0c64 noted=cf90782c0c64 -->

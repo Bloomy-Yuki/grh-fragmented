@@ -48,58 +48,58 @@ content_hash: 924d6a7eeda2
 - [`New.isUnit_of_mapMatrix`](../../../General/LinearAlgebra/PartnerAlgebra.lean/02-New.isUnit_of_mapMatrix.md#frag-387d82fd) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
 
 **Used by:**
+- [`isHermitian_J`](06-isHermitian_J-and-1-more.md#frag-8b3ef262)
 - [`eventually_tendsto_cayleyMap`](../WeakApproximation.lean/16-eventually_tendsto_cayleyMap.md#frag-0f2cf096) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
 - [`zeroTerm_doubleDatum_rho`](../../../SiegelWeil/RallisInner/Doubling.lean/12-zeroTerm_doubleDatum_rho.md#frag-20c485ea) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`frameAt_lineTermSplitting`](../../../SiegelWeil/Tower/LineTerms.lean/15-frameAt_lineTermSplitting.md#frag-524c78a6) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
-- [`planeSplitting_iAdelic_mul_planeModel_lAdelic`](../../../SiegelWeil/Tower/LineTerms.lean/10-planeSplitting_iAdelic_mul_planeModel_lAdelic.md#frag-7089b88b) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
-- [`isHermitian_J`](06-isHermitian_J-and-1-more.md#frag-8b3ef262)
-- [`exists_radicalElement_eq_mul_lineLevi`](../../../SiegelWeil/Tower/ConstantTerm.lean/29-exists_radicalElement_eq_mul_lineLevi.md#frag-c064b58e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`exists_theta_flipCoords_map_eq_mul`](../../../Weil/DualPair/Flip.lean/08-exists_theta_flipCoords_map_eq_mul.md#frag-e84cf2eb) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`constTermAt_smul_k`](../../../SiegelWeil/Tower/ConstantTerm.lean/08-constTermAt_smul_k.md#frag-f43acc0e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`Space.gram_at_point_eq_map`](../../../Weil/MixedModel/IsotropicSplitting.lean/13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-13c6bb95) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`homSource_iAdelic`, `homSource_kAdelic`, `homSource_lAdelic`, `homTarget_kAdelic`](../../../Weil/DualPair/MixedModel.lean/08-homSource_kAdelic-and-4-more.md#frag-17df8cfc) · `src/Lib/Weil/DualPair/MixedModel.lean`
-- [`stdForm_vecAtPoint`](../RationalPoints.lean/09-stdForm_vecAtPoint.md#frag-1857e15a) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
-- [`ext`](../RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
-- [`radicalElement_mem_Gamma`](../../../Weil/MixedModel/IsotropicSplitting.lean/55-radicalElement_mem_Gamma.md#frag-330505ae) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`levi_mem_Gamma`](../../../Weil/MixedModel/IsotropicSplitting.lean/54-levi_mem_Gamma.md#frag-33a93727) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`theta_sub_zeroTerm_rho_ratMap`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/07-theta_sub_zeroTerm_rho_ratMap.md#frag-3e6835ac) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
-- [`zeroTerm_graphSplitting`](../../../SiegelWeil/RallisInner/Doubling.lean/11-zeroTerm_graphSplitting.md#frag-45800bc5) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`coordMatrix_rankOneMaps`](../../../Weil/DualPair/KernelDecay.lean/06-coordMatrix_rankOneMaps.md#frag-5419a8a7) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`Space.map_radicalElem`](../../AutomorphicForms/Cuspidality.lean/16-Space.map_radicalElem-and-1-more.md#frag-550f795c) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`firstMinimum_le_norm_of_inner_int`](../../Reduction/FirstMinimumShortBases.lean/35-firstMinimum_le_norm_of_inner_int.md#frag-580648d2) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
-- [`New.Rows.ofMatrix_transvection_mem_Gamma`](../../../DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/21-New.Rows.ofMatrix_transvection_mem_Gamma.md#frag-5f2930a6) · `src/Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean`
-- [`homHeisenbergOp_arrowProduct`](../../../Weil/DualPair/TwoEdges.lean/06-homHeisenbergOp_arrowProduct.md#frag-636a1184) · `src/Lib/Weil/DualPair/TwoEdges.lean`
-- [`New.Exchange.exists_torus_mul_quasiReflection_fixes`](../../../SiegelWeil/Formula/StrongApproximation.lean/02-New.Exchange.exists_torus_mul_quasiReflection_fixes.md#frag-7c85c5d0) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
+- [`exists_radicalElement_eq_mul_lineLevi`](../../../SiegelWeil/Tower/ConstantTerm.lean/29-exists_radicalElement_eq_mul_lineLevi.md#frag-c064b58e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`planeSplitting_iAdelic_mul_planeModel_lAdelic`](../../../SiegelWeil/Tower/LineTerms.lean/10-planeSplitting_iAdelic_mul_planeModel_lAdelic.md#frag-7089b88b) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`frameAt_lineTermSplitting`](../../../SiegelWeil/Tower/LineTerms.lean/15-frameAt_lineTermSplitting.md#frag-524c78a6) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`exists_theta_flipCoords_map_eq_mul`](../../../Weil/DualPair/Flip.lean/08-exists_theta_flipCoords_map_eq_mul.md#frag-e84cf2eb) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`adelicCoords_gram`](../../AutomorphicForms/Cuspidality.lean/06-adelicCoords_gram-and-5-more.md#frag-83539528) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`Space.adelicCoords_mul_add_mul_eq_one`](../../AutomorphicForms/Cuspidality.lean/15-Space.adelicCoords_mul_add_mul_eq_one.md#frag-f395cd24) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`Space.map_radicalElem`](../../AutomorphicForms/Cuspidality.lean/16-Space.map_radicalElem-and-1-more.md#frag-550f795c) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`firstMinimum_le_norm_of_inner_int`](../../Reduction/FirstMinimumShortBases.lean/35-firstMinimum_le_norm_of_inner_int.md#frag-580648d2) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`ext`](../RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
+- [`stdForm_vecAtPoint`](../RationalPoints.lean/09-stdForm_vecAtPoint.md#frag-1857e15a) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
+- [`New.Rows.ofMatrix_transvection_mem_Gamma`](../../../DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/21-New.Rows.ofMatrix_transvection_mem_Gamma.md#frag-5f2930a6) · `src/Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean`
+- [`New.Exchange.exists_torus_mul_quasiReflection_fixes`](../../../SiegelWeil/Formula/StrongApproximation.lean/02-New.Exchange.exists_torus_mul_quasiReflection_fixes.md#frag-7c85c5d0) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
+- [`zeroTerm_graphSplitting`](../../../SiegelWeil/RallisInner/Doubling.lean/11-zeroTerm_graphSplitting.md#frag-45800bc5) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`borderedCentreCoeff_radicalElement_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/40-borderedCentreCoeff_radicalElement_mul.md#frag-f4b23d02) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`coordMatrix_rankOneMaps`](../../../Weil/DualPair/KernelDecay.lean/06-coordMatrix_rankOneMaps.md#frag-5419a8a7) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`homSource_kAdelic`, `homSource_lAdelic`, `homSource_iAdelic`, `homTarget_kAdelic`](../../../Weil/DualPair/MixedModel.lean/08-homSource_kAdelic-and-4-more.md#frag-6950fa26) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`homHeisenbergOp_arrowProduct`](../../../Weil/DualPair/TwoEdges.lean/06-homHeisenbergOp_arrowProduct.md#frag-636a1184) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`homBicharacter_eq`](../../../Weil/DualPair/WeilAction.lean/38-homBicharacter_eq-and-1-more.md#frag-fe92f672) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`Space.gram_at_point_eq_map`](../../../Weil/MixedModel/IsotropicSplitting.lean/13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-13c6bb95) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`levi_mem_Gamma`](../../../Weil/MixedModel/IsotropicSplitting.lean/54-levi_mem_Gamma.md#frag-33a93727) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`radicalElement_mem_Gamma`](../../../Weil/MixedModel/IsotropicSplitting.lean/55-radicalElement_mem_Gamma.md#frag-330505ae) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`theta_sub_zeroTerm_rho_ratMap`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/07-theta_sub_zeroTerm_rho_ratMap.md#frag-3e6835ac) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`Space.one_le_norm_mul_of_span_eq_top`](../../AutomorphicForms/Cuspidality.lean/11-Space.one_le_norm_mul_of_span_eq_top.md#frag-2e12e8e1) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`Space.nonempty_cuspFrame`](../../AutomorphicForms/Cuspidality.lean/12-Space.nonempty_cuspFrame.md#frag-92d7c5ed) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`Space.ideleAbs_det_x`](../../Reduction/FiniteVolume.lean/15-Space.ideleAbs_det_x.md#frag-b0275a0f) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`Space.exists_perm_natAbs_add_le`](../../Reduction/FiniteVolume.lean/20-Space.exists_perm_natAbs_add_le.md#frag-2e69d79e) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`CuspFrame.isIsotropicFrame`](../../TraceFormula/Convergence.lean/11-CuspFrame.isIsotropicFrame-and-1-more.md#frag-0dfd1ff2) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 - [`mem_Gamma_iff_range`](../RationalPoints.lean/07-mem_Gamma_iff_range.md#frag-18112665) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
-- [`Space.one_le_norm_mul_of_span_eq_top`](../../AutomorphicForms/Cuspidality.lean/11-Space.one_le_norm_mul_of_span_eq_top.md#frag-2e12e8e1) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`Space.exists_perm_natAbs_add_le`](../../Reduction/FiniteVolume.lean/20-Space.exists_perm_natAbs_add_le.md#frag-2e69d79e) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
-- [`exists_siegel_set`](../../../SiegelWeil/Formula/WeilRange.lean/04-exists_siegel_set.md#frag-3ad3749d) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`mem_map_sum_iff_fixes_cols`](../../../../New/Determinant/Exchange/LargeTriple.lean/14-mem_map_sum_iff_fixes_cols.md#frag-3bdc0eb9) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`conjTranspose_formSkewPart_mul`](../WeakApproximation.lean/13-conjTranspose_formSkewPart_mul.md#frag-576345ad) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
-- [`Space.frame_mul_conjTranspose`](../../../Weil/Periods/GradedLattice.lean/06-Space.frame_mul_conjTranspose.md#frag-6ca2c90d) · `src/Lib/Weil/Periods/GradedLattice.lean`
-- [`instance : Invertible V.J`](../../../Weil/DualPair/Defs.lean/37-instance-Invertible-V.J.md#frag-6dbd570a) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`stringProj_eq_of_formFin_eq`](../../../Weil/Periods/PointLattice.lean/15-stringProj_eq_of_formFin_eq.md#frag-80d89ea8) · `src/Lib/Weil/Periods/PointLattice.lean`
-- [`subspaceMean_theta_sub_zeroTerm_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/09-subspaceMean_theta_sub_zeroTerm_eq_zero.md#frag-824b81c4) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`cayleyMap`](../WeakApproximation.lean/15-cayleyMap.md#frag-84facd93) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
-- [`Space.nonempty_cuspFrame`](../../AutomorphicForms/Cuspidality.lean/12-Space.nonempty_cuspFrame.md#frag-92d7c5ed) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`isotropic_span_rankOneMaps`](../../../Weil/DualPair/KernelDecay.lean/08-isotropic_span_rankOneMaps.md#frag-94212281) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 - [`New.Space.card_eq_of_perp_subset`](../../Witt/IwasawaDecomposition.lean/09-New.Space.card_eq_of_perp_subset.md#frag-9c36b779) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
-- [`Space.ideleAbs_det_x`](../../Reduction/FiniteVolume.lean/15-Space.ideleAbs_det_x.md#frag-b0275a0f) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
-- [`exists_mulVec_add_mulVec_of_orthogonal`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/05-exists_mulVec_add_mulVec_of_orthogonal.md#frag-b275b68a) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`diagonalSplitting`](../../../Weil/MixedModel/ThetaInvariance.lean/19-diagonalSplitting.md#frag-b97650ed) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`New.Space.exists_splitting_of_perp_eq`](../../Witt/IwasawaDecomposition.lean/10-New.Space.exists_splitting_of_perp_eq.md#frag-d2711e22) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
-- [`exists_centreCoeff_eq_mul_of_isPeriodIdentity`](../../../../New/Determinant/Exchange/LargeTriple.lean/35-exists_centreCoeff_eq_mul_of_isPeriodIdentity.md#frag-dfba0cd9) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`exists_mulVec_add_mulVec_of_orthogonal`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/05-exists_mulVec_add_mulVec_of_orthogonal.md#frag-b275b68a) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`exists_siegel_set`](../../../SiegelWeil/Formula/WeilRange.lean/04-exists_siegel_set.md#frag-3ad3749d) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`instance : Invertible V.J`](../../../Weil/DualPair/Defs.lean/37-instance-Invertible-V.J.md#frag-6dbd570a) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`isotropic_span_rankOneMaps`](../../../Weil/DualPair/KernelDecay.lean/08-isotropic_span_rankOneMaps.md#frag-94212281) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 - [`exists_mem_siegelParabolic_mul_l_eq`](../../../Weil/MixedModel/IsotropicSplitting.lean/61-exists_mem_siegelParabolic_mul_l_eq.md#frag-f6db0e9a) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`diagonalSplitting`](../../../Weil/MixedModel/ThetaInvariance.lean/19-diagonalSplitting.md#frag-b97650ed) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`Space.frame_mul_conjTranspose`](../../../Weil/Periods/GradedLattice.lean/06-Space.frame_mul_conjTranspose.md#frag-6ca2c90d) · `src/Lib/Weil/Periods/GradedLattice.lean`
+- [`stringProj_eq_of_formFin_eq`](../../../Weil/Periods/PointLattice.lean/15-stringProj_eq_of_formFin_eq.md#frag-80d89ea8) · `src/Lib/Weil/Periods/PointLattice.lean`
+- [`mem_map_sum_iff_fixes_cols`](../../../../New/Determinant/Exchange/LargeTriple.lean/14-mem_map_sum_iff_fixes_cols.md#frag-3bdc0eb9) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`exists_centreCoeff_eq_mul_of_isPeriodIdentity`](../../../../New/Determinant/Exchange/LargeTriple.lean/35-exists_centreCoeff_eq_mul_of_isPeriodIdentity.md#frag-dfba0cd9) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`subspaceMean_theta_sub_zeroTerm_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/09-subspaceMean_theta_sub_zeroTerm_eq_zero.md#frag-824b81c4) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`map_J_inv`](05-map_J_inv.md#frag-20ee0a53)
+- [`formAdjoint_mul_self_mulVec_apply_eq_of_survives`](../../../Weil/Periods/BesselIntegral.lean/14-formAdjoint_mul_self_mulVec_apply_eq_of_survives.md#frag-9c05684a) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`exists_agreesWithStringMap`](../../../Weil/Periods/BesselIntegral.lean/19-exists_agreesWithStringMap.md#frag-83d5fc8d) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 - [`Space.formAdjoint_formAdjoint`](../../../Weil/Periods/Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-2c7d9e02) · `src/Lib/Weil/Periods/Grading.lean`
 - [`mem_besselGroup_iff`](../../../Weil/Periods/Grading.lean/29-mem_besselGroup_iff.md#frag-5c2e32a0) · `src/Lib/Weil/Periods/Grading.lean`
-- [`exists_agreesWithStringMap`](../../../Weil/Periods/BesselIntegral.lean/19-exists_agreesWithStringMap.md#frag-83d5fc8d) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`formAdjoint_mul_self_mulVec_apply_eq_of_survives`](../../../Weil/Periods/BesselIntegral.lean/14-formAdjoint_mul_self_mulVec_apply_eq_of_survives.md#frag-9c05684a) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 <!-- /frag:links -->
 
 <a id="frag-a7022917"></a>

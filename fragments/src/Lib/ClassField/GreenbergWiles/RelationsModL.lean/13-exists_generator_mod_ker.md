@@ -41,15 +41,15 @@ content_hash: 66b8585d8257
 - [`New.Selmer.exists_procyclic_generator`](../../../General/Topology.lean/06-New.Selmer.exists_procyclic_generator.md#frag-3c2f1fbd) · `src/Lib/General/Topology.lean`
 
 **Used by:**
-- [`exists_hasFewCocycles_torsion`](15-exists_hasFewCocycles_torsion.md#frag-8e6f2d62)
 - [`card_allowedTorsion_le`](14-card_allowedTorsion_le.md#frag-acfdfce3)
+- [`exists_hasFewCocycles_torsion`](15-exists_hasFewCocycles_torsion.md#frag-8e6f2d62)
 <!-- /frag:links -->
 
 <a id="frag-fd5c0304"></a>
 ## 1 · `exists_generator_mod_ker` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ae777292efde noted=ae777292efde -->

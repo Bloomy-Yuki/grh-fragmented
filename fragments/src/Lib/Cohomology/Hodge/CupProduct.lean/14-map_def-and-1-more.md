@@ -44,10 +44,10 @@ content_hash: 9633a9e52de5
 **Used by:**
 - [`map_of`](18-map_of-and-1-more.md#frag-8271682b)
 - [`TotalH.pull_twist`](32-TotalH.pull_twist.md#frag-ba9b8437)
-- [`hasLineFormula_of_isTodaCancellation`](../../ProjectiveLine/TiltedLineFormula.lean/20-hasLineFormula_of_isTodaCancellation.md#frag-702d7822) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`TorsionCoeff.mulClass_naturality`](../../ProjectiveLine/ChernClass.lean/20-TorsionCoeff.mulClass_naturality.md#frag-b06a048b) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`map_restrictAlong_restrictAlong`](../../../PadicComparison/Duality/LineIntegration.lean/10-map_restrictAlong_restrictAlong.md#frag-f68d8636) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`isLerayHirschBasis_lineBasis_of_injective`](../../ProjectiveLine/TiltedLineFormula.lean/19-isLerayHirschBasis_lineBasis_of_injective.md#frag-f9390980) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`hasLineFormula_of_isTodaCancellation`](../../ProjectiveLine/TiltedLineFormula.lean/20-hasLineFormula_of_isTodaCancellation.md#frag-702d7822) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`map_restrictAlong_restrictAlong`](../../../PadicComparison/Duality/LineIntegration.lean/10-map_restrictAlong_restrictAlong.md#frag-f68d8636) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-c0fc2302"></a>

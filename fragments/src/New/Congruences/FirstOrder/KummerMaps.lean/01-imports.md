@@ -38,15 +38,16 @@ content_hash: 99058073573b
 **Depends on:**
 - [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`CMFieldWithRoot5040`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-8e7c1403) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`](../../../../Lib/ClassField/GreenbergWiles/RelationsModL.lean/README.md)
+- [`src/Lib/GaloisRep/Main/Defs.lean`](../../../../Lib/GaloisRep/Main/Defs.lean/README.md)
+- [`src/New/Congruences/FirstOrder/EvenClasses.lean`](../EvenClasses.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-012dbdf3"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b78235f55c4b noted=b78235f55c4b -->
@@ -59,10 +60,7 @@ import New.Congruences.FirstOrder.EvenClasses
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-8eaf1413"></a>

@@ -47,15 +47,15 @@ content_hash: 1f91c85d9310
 - [`GL.schur_conjTranspose_weylGram_schur`](02-GL.schur_conjTranspose_weylGram_schur.md#frag-97549916)
 
 **Used by:**
-- [`vectorKernel_equivariant`](../../../../New/Determinant/Norms/VectorKernel.lean/06-vectorKernel_equivariant.md#frag-143fcf07) · `src/New/Determinant/Norms/VectorKernel.lean`
 - [`star_ofAlgForm`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/19-star_ofAlgForm.md#frag-7522eef0) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
 - [`exists_isUnitary_formTranslation`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/25-exists_isUnitary_formTranslation.md#frag-87baffa4) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
-- [`DescentPair.ofAlgForm_vectorKernelForm`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/15-DescentPair.ofAlgForm_vectorKernelForm.md#frag-97a838ab) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`stdClassSum_gramForm_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/06-stdClassSum_gramForm_eq_zero.md#frag-9bb7998f) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`sourceFn_gramForm_mul_inclX`](../../../Weil/Periods/Equivariant.lean/25-sourceFn_gramForm_mul_inclX.md#frag-ad63e90a) · `src/Lib/Weil/Periods/Equivariant.lean`
-- [`inner_classForm`](../../../../New/OneLift/TestedForms.lean/06-inner_classForm.md#frag-c907388a) · `src/New/OneLift/TestedForms.lean`
-- [`descentsVanish_hyperbolicSum`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/03-descentsVanish_hyperbolicSum.md#frag-dd7500fb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`gramForm_map_weightRep`](15-gramForm_map_weightRep.md#frag-f1f6b27a)
+- [`sourceFn_gramForm_mul_inclX`](../../../Weil/Periods/Equivariant.lean/25-sourceFn_gramForm_mul_inclX.md#frag-ad63e90a) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`DescentPair.ofAlgForm_vectorKernelForm`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/15-DescentPair.ofAlgForm_vectorKernelForm.md#frag-97a838ab) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`vectorKernel_equivariant`](../../../../New/Determinant/Norms/VectorKernel.lean/06-vectorKernel_equivariant.md#frag-143fcf07) · `src/New/Determinant/Norms/VectorKernel.lean`
+- [`descentsVanish_hyperbolicSum`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/03-descentsVanish_hyperbolicSum.md#frag-dd7500fb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`stdClassSum_gramForm_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/06-stdClassSum_gramForm_eq_zero.md#frag-9bb7998f) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`inner_classForm`](../../../../New/OneLift/TestedForms.lean/06-inner_classForm.md#frag-c907388a) · `src/New/OneLift/TestedForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-1ade3cab"></a>

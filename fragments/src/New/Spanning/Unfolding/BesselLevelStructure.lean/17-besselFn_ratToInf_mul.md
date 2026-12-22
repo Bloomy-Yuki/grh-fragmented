@@ -56,7 +56,7 @@ content_hash: a7ab55358725
 ## 1 · `besselFn_ratToInf_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cd26b083f2d2 noted=cd26b083f2d2 -->

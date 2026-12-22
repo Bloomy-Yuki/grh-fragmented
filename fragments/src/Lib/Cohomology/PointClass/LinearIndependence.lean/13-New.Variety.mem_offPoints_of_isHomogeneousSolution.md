@@ -58,7 +58,7 @@ content_hash: 7f2f79b59369
 ## 1 · `New.Variety.mem_offPoints_of_isHomogeneousSolution` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c2603636e2a8 noted=c2603636e2a8 -->

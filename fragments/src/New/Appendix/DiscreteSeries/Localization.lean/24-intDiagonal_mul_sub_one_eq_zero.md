@@ -49,7 +49,7 @@ content_hash: 521283c10c5f
 ## 1 · `intDiagonal_mul_sub_one_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=55bff8421d4e noted=55bff8421d4e -->

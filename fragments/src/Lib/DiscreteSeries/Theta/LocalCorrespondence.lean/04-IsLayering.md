@@ -42,20 +42,20 @@ content_hash: 208385b2a424
 
 **Used by:**
 - [`IsLayering.polarisation_prod_det`](05-IsLayering.polarisation_prod_det.md#frag-1f73dad0)
+- [`IsLayering.isKHighest_and_isTermwiseHarmonic`](06-IsLayering.isKHighest_and_isTermwiseHarmonic.md#frag-e0e964f0)
 - [`IsLayering.isJointHighest_prod_det`](07-IsLayering.isJointHighest_prod_det.md#frag-280a202a)
-- [`IsMatch.isLayering`](13-IsMatch.isLayering.md#frag-594a6fc0)
 - [`IsLayering.isJointHighest_of_eq_prod_det`](08-IsLayering.isJointHighest_of_eq_prod_det.md#frag-6acc9914)
+- [`IsMatch.isLayering`](13-IsMatch.isLayering.md#frag-594a6fc0)
+- [`IsMatch.exists_isJointHarmonic`](14-IsMatch.exists_isJointHarmonic.md#frag-c94d5ad1)
 - [`prod_variableMinor_mem_holomorphicData`](../../../SiegelWeil/Reproduction.lean/05-prod_variableMinor_mem_holomorphicData.md#frag-8960f04e) · `src/Lib/SiegelWeil/Reproduction.lean`
 - [`New.isJointHighest_prod_det_pow_staircaseWeight`](../../../Weil/Lift.lean/07-New.isJointHighest_prod_det_pow_staircaseWeight.md#frag-b0e0e0c2) · `src/Lib/Weil/Lift.lean`
-- [`IsMatch.exists_isJointHarmonic`](14-IsMatch.exists_isJointHarmonic.md#frag-c94d5ad1)
-- [`IsLayering.isKHighest_and_isTermwiseHarmonic`](06-IsLayering.isKHighest_and_isTermwiseHarmonic.md#frag-e0e964f0)
 <!-- /frag:links -->
 
 <a id="frag-ca1ef5f0"></a>
 ## 1 · `IsLayering` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5b45d7edc75e noted=5b45d7edc75e -->

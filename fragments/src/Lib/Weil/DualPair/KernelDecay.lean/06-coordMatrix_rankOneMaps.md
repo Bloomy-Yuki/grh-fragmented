@@ -51,8 +51,8 @@ content_hash: e690f43cbe3d
 - [`G.adeleMatrix_onHom`](../WeilAction.lean/06-G.adeleMatrix_onHom-and-9-more.md#frag-64ea980c) · `src/Lib/Weil/DualPair/WeilAction.lean`
 
 **Used by:**
-- [`exists_norm_schrodingerOp_le_of_isShortPair`](11-exists_norm_schrodingerOp_le_of_isShortPair.md#frag-11f36ef3)
 - [`col_rankOneMaps_mem_latticeBall`](07-col_rankOneMaps_mem_latticeBall.md#frag-4e5d9392)
+- [`exists_norm_schrodingerOp_le_of_isShortPair`](11-exists_norm_schrodingerOp_le_of_isShortPair.md#frag-11f36ef3)
 <!-- /frag:links -->
 
 <a id="frag-01ab07a1"></a>

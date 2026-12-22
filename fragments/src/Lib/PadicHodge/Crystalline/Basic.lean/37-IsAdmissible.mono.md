@@ -47,7 +47,7 @@ content_hash: 2860bb546959
 ## 1 · `IsAdmissible.mono` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=304f96bb9db5 noted=304f96bb9db5 -->

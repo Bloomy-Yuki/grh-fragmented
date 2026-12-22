@@ -48,7 +48,7 @@ content_hash: 634b7015ae3d
 ## 1 · `New.regularPart_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=602e4a2d300f noted=602e4a2d300f -->

@@ -55,8 +55,8 @@ content_hash: e91801094e13
 - [`dist_conj_one_le`](28-dist_conj_one_le.md#frag-e0ff07ed)
 
 **Used by:**
-- [`exists_norm_partialKernel_spanStabilizer_le`](../../TraceFormula/Convergence.lean/20-exists_norm_partialKernel_spanStabilizer_le.md#frag-45dc65f0) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 - [`exists_norm_mul_height_pow_le`](33-exists_norm_mul_height_pow_le.md#frag-e640bb7b)
+- [`exists_norm_partialKernel_spanStabilizer_le`](../../TraceFormula/Convergence.lean/20-exists_norm_partialKernel_spanStabilizer_le.md#frag-45dc65f0) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 <!-- /frag:links -->
 
 <a id="frag-5317fa57"></a>

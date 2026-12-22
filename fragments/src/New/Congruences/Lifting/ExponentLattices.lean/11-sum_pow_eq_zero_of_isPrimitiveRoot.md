@@ -46,7 +46,7 @@ content_hash: 2955ba89ad59
 ## 1 · `sum_pow_eq_zero_of_isPrimitiveRoot` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=888cbcc6f9d0 noted=888cbcc6f9d0 -->

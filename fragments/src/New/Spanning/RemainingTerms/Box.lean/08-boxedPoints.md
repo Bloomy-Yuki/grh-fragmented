@@ -42,30 +42,30 @@ content_hash: 84cc00e84460
 - [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
+- [`leadingMinor_mem_boundedNonzeroIntegers`](../../MainTerm/GlobalToLocal.lean/06-leadingMinor_mem_boundedNonzeroIntegers.md#frag-c2d06db3) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`inCut_of_mem_boxedPoints`, `mem_boxedPoints_of_reducedIndicator_ne_zero`](09-inCut_of_mem_boxedPoints-and-1-more.md#frag-f92f1eea)
+- [`mul_mem_boxedPoints_iff`](10-mul_mem_boxedPoints_iff.md#frag-a3205fdb)
 - [`mem_frameBox_of_mem_boxedPoints`](16-mem_frameBox_of_mem_boxedPoints.md#frag-08516cfb)
 - [`measurableSet_boxedPoints`](17-measurableSet_boxedPoints.md#frag-293d9559)
 - [`tsum_schurWeight_fibre_le`](../SchurOrbit.lean/19-tsum_schurWeight_fibre_le.md#frag-2f13a687) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`tsum_schurIntegral_le`](../SchurOrbit.lean/27-tsum_schurIntegral_le.md#frag-38b6b3bb) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`exists_classUnipotent_mul_mem_boxedPoints`](../../Unfolding/Packing.lean/17-exists_classUnipotent_mul_mem_boxedPoints.md#frag-910c495d) · `src/New/Spanning/Unfolding/Packing.lean`
-- [`boxCutoff`](../SchurTest.lean/02-boxCutoff-and-3-more.md#frag-96fe1ece) · `src/New/Spanning/RemainingTerms/SchurTest.lean`
-- [`mem_boxedPoints_of_reducedIndicator_ne_zero`, `inCut_of_mem_boxedPoints`](09-inCut_of_mem_boxedPoints-and-1-more.md#frag-a317ec94)
-- [`mul_mem_boxedPoints_iff`](10-mul_mem_boxedPoints_iff.md#frag-a3205fdb)
-- [`IsNear.mul_of_mem_besselU0`](../../Unfolding/Terms.lean/28-IsNear.mul_of_mem_besselU0.md#frag-ae09a3b8) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`lintegral_boxCutoff_le_of_average`](../SchurTest.lean/11-lintegral_boxCutoff_le_of_average.md#frag-b1972480) · `src/New/Spanning/RemainingTerms/SchurTest.lean`
-- [`leadingMinor_mem_boundedNonzeroIntegers`](../../MainTerm/GlobalToLocal.lean/06-leadingMinor_mem_boundedNonzeroIntegers.md#frag-c2d06db3) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`IsNear`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`enorm_integral_besselKernel_le`](../Size.lean/12-enorm_integral_besselKernel_le.md#frag-ce47f42b) · `src/New/Spanning/RemainingTerms/Size.lean`
-- [`exists_isNearRepresentative_of_besselKernel_ne_zero`](../Size.lean/13-exists_isNearRepresentative_of_besselKernel_ne_zero.md#frag-ce8a3cd7) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`HasCellRank.exists_majorant_lintegral_le_kernelBound`](../SchurOrbit.lean/20-HasCellRank.exists_majorant_lintegral_le_kernelBound.md#frag-d852ef60) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`exists_tsum_schurWeight_le`](../SchurOrbit.lean/21-exists_tsum_schurWeight_le.md#frag-e2c6aa3c) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`tsum_schurIntegral_le`](../SchurOrbit.lean/27-tsum_schurIntegral_le.md#frag-38b6b3bb) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`boxCutoff`](../SchurTest.lean/02-boxCutoff-and-3-more.md#frag-96fe1ece) · `src/New/Spanning/RemainingTerms/SchurTest.lean`
+- [`lintegral_boxCutoff_le_of_average`](../SchurTest.lean/11-lintegral_boxCutoff_le_of_average.md#frag-c15ac729) · `src/New/Spanning/RemainingTerms/SchurTest.lean`
+- [`enorm_integral_besselKernel_le`](../Size.lean/12-enorm_integral_besselKernel_le.md#frag-ce47f42b) · `src/New/Spanning/RemainingTerms/Size.lean`
+- [`exists_isNearRepresentative_of_besselKernel_ne_zero`](../Size.lean/13-exists_isNearRepresentative_of_besselKernel_ne_zero.md#frag-ce8a3cd7) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`mem_boxedPoints_of_classCutoff_ne_zero`](../../Unfolding/Packing.lean/07-mem_boxedPoints_of_classCutoff_ne_zero.md#frag-fa64effa) · `src/New/Spanning/Unfolding/Packing.lean`
+- [`exists_classUnipotent_mul_mem_boxedPoints`](../../Unfolding/Packing.lean/17-exists_classUnipotent_mul_mem_boxedPoints.md#frag-910c495d) · `src/New/Spanning/Unfolding/Packing.lean`
+- [`IsNear`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`IsNear.mul_of_mem_besselU0`](../../Unfolding/Terms.lean/28-IsNear.mul_of_mem_besselU0.md#frag-ae09a3b8) · `src/New/Spanning/Unfolding/Terms.lean`
 <!-- /frag:links -->
 
 <a id="frag-794c8159"></a>
 ## 1 · `boxedPoints` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eabcd3449378 noted=eabcd3449378 -->

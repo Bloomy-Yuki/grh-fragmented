@@ -46,16 +46,16 @@ content_hash: 1e9748e0779b
 - [`genericStructureMap_coe`](05-genericStructureMap_coe.md#frag-f74b263a)
 
 **Used by:**
-- [`exact_mulMu_proj`](33-exact_mulMu_proj.md#frag-106c1e15)
-- [`existsUnique_lift_thickening`](13-existsUnique_lift_thickening.md#frag-391a86e9)
 - [`thetaGeneric_mu`](08-thetaGeneric_mu.md#frag-c3b3791f)
+- [`existsUnique_lift_thickening`](13-existsUnique_lift_thickening.md#frag-391a86e9)
+- [`exact_mulMu_proj`](33-exact_mulMu_proj.md#frag-106c1e15)
 <!-- /frag:links -->
 
 <a id="frag-28e3999e"></a>
 ## 1 · `thetaGeneric_algebraMap_ainf` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=14b0717d6967 noted=14b0717d6967 -->

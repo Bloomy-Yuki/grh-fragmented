@@ -45,9 +45,9 @@ content_hash: 4115479fef54
 
 **Used by:**
 - [`EtaleChart.exists_chart_near_diagonal`](../../../Cohomology/Hodge/DiagonalClass.lean/05-EtaleChart.exists_chart_near_diagonal.md#frag-2412fb8b) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
+- [`New.Variety.IsPointSum.cup_pointClass`](../../../Cohomology/Hodge/FixedPointFormula.lean/26-New.Variety.IsPointSum.cup_pointClass.md#frag-ed419692) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`EtaleChart.prod`](42-EtaleChart.prod.md#frag-5cb13e21)
 - [`EtaleChart.mem_locus_prod_iff`](43-EtaleChart.mem_locus_prod_iff.md#frag-e3b9173d)
-- [`New.Variety.IsPointSum.cup_pointClass`](../../../Cohomology/Hodge/FixedPointFormula.lean/26-New.Variety.IsPointSum.cup_pointClass.md#frag-ed419692) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-2e0ac04b"></a>

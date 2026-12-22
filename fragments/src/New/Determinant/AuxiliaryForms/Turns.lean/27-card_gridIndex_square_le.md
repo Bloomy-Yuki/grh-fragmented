@@ -54,7 +54,7 @@ content_hash: 28f64b06d38b
 ## 1 · `card_gridIndex_square_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe3a2edd4bf1 noted=fe3a2edd4bf1 -->

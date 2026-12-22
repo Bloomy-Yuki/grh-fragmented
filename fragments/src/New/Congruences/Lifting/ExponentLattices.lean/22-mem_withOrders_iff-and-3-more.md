@@ -48,24 +48,24 @@ content_hash: 4f61b1ef2580
 - [`hodgeFil`](../../../../Lib/PadicHodge/TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e) · `src/Lib/PadicHodge/TateSen.lean`
 
 **Used by:**
-- [`frobEUnit_zpow_smul_mem_withOrders_add`](28-frobEUnit_zpow_smul_mem_withOrders_add.md#frag-0b258cb0)
-- [`mem_withOrders_improvedOrders`](58-mem_withOrders_improvedOrders.md#frag-0bca506f)
-- [`smul_sub_mem_withOrders_of_stdOrders_one`](../CupProductBound.lean/31-smul_sub_mem_withOrders_of_stdOrders_one.md#frag-1587d088) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`mem_withOrders_of_smul`](27-mem_withOrders_of_smul.md#frag-1bcd5da2)
 - [`exists_lift_of_mem_liftIdeal`](../CupProductBound.lean/30-exists_lift_of_mem_liftIdeal.md#frag-4787c0a5) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`smul_sub_mem_withOrders`](34-smul_sub_mem_withOrders.md#frag-4f44d5d4)
+- [`smul_sub_mem_withOrders_of_stdOrders_one`](../CupProductBound.lean/31-smul_sub_mem_withOrders_of_stdOrders_one.md#frag-1587d088) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`mem_withOrders_of_mem_hodgeFil`](23-mem_withOrders_of_mem_hodgeFil.md#frag-5653fef4)
 - [`Hom.wittMap_mem_withOrders`](26-Hom.wittMap_mem_withOrders.md#frag-74d1598b)
+- [`mem_withOrders_of_smul`](27-mem_withOrders_of_smul.md#frag-1bcd5da2)
+- [`frobEUnit_zpow_smul_mem_withOrders_add`](28-frobEUnit_zpow_smul_mem_withOrders_add.md#frag-0b258cb0)
+- [`smul_sub_mem_withOrders`](34-smul_sub_mem_withOrders.md#frag-4f44d5d4)
 - [`mem_invariantsMod_withOrders_iff`](57-mem_invariantsMod_withOrders_iff.md#frag-8372a3f7)
-- [`letterProj_mem_stdOrdersPart`](../HodgeExpansion.lean/19-letterProj_mem_stdOrdersPart.md#frag-0eb1b0ac) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`mem_withOrders_improvedOrders`](58-mem_withOrders_improvedOrders.md#frag-0bca506f)
+- [`valueAt_mem_of_hodgeFil_le`](50-valueAt_mem_of_hodgeFil_le.md#frag-d358ed77)
 - [`exists_sub_mem_deepElements_of_smul_sub_mem`](../FewLowJumps.lean/05-exists_sub_mem_deepElements_of_smul_sub_mem.md#frag-2add412f) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`smul_mem_ainfLattice_of_frobE_smul_mem`](../HodgeExpansion.lean/12-smul_mem_ainfLattice_of_frobE_smul_mem.md#frag-70f0ed44) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`mem_saturateBy_powers_of_mem_withOrders`](../HodgeExpansion.lean/13-mem_saturateBy_powers_of_mem_withOrders.md#frag-7c63893c) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`wittPairing_mem_withOrders`](../HodgeExpansion.lean/24-wittPairing_mem_withOrders.md#frag-9417896f) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`mem_stdOrdersPart_iff`](../HodgeExpansion.lean/15-mem_stdOrdersPart_iff.md#frag-94508d0d) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`exists_sum_smul_mem_locKisinPart_sup`](../HodgeExpansion.lean/30-exists_sum_smul_mem_locKisinPart_sup.md#frag-c2614a6e) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`valueAt_mem_of_hodgeFil_le`](50-valueAt_mem_of_hodgeFil_le.md#frag-d358ed77)
 - [`mem_withOrders_stdOrders_iff`](../HodgeExpansion.lean/14-mem_withOrders_stdOrders_iff.md#frag-db92b69f) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`mem_stdOrdersPart_iff`](../HodgeExpansion.lean/15-mem_stdOrdersPart_iff.md#frag-94508d0d) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`letterProj_mem_stdOrdersPart`](../HodgeExpansion.lean/19-letterProj_mem_stdOrdersPart.md#frag-0eb1b0ac) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`wittPairing_mem_withOrders`](../HodgeExpansion.lean/24-wittPairing_mem_withOrders.md#frag-9417896f) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`exists_sum_smul_mem_locKisinPart_sup`](../HodgeExpansion.lean/30-exists_sum_smul_mem_locKisinPart_sup.md#frag-c2614a6e) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 <!-- /frag:links -->
 
 <a id="frag-aa604738"></a>

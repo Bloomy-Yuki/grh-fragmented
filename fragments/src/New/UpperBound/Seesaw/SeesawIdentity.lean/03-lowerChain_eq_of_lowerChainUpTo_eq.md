@@ -55,7 +55,7 @@ content_hash: aa77b7257918
 ## 1 · `lowerChain_eq_of_lowerChainUpTo_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=682df93ee79a noted=682df93ee79a -->

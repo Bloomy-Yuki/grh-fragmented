@@ -49,7 +49,7 @@ content_hash: 679b5c7893c1
 ## 1 · `mul_mem_strictlyDominantAt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e64a342b9f69 noted=e64a342b9f69 -->

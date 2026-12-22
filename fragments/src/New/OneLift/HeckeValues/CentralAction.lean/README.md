@@ -26,7 +26,7 @@
 | 14 | [`Selmer.DenominatorLe.norm_card_mul_inner_starProjection_le`](14-Selmer.DenominatorLe.norm_card_mul_inner_starProjection_le.md) | lemma | 287–338 | — | — | ⬜ | *not described yet* |
 | 15 | [`Selmer.DenominatorLe.norm_inner_starProjection_le`](15-Selmer.DenominatorLe.norm_inner_starProjection_le.md) | lemma | 341–376 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [GluedLattices.lean](../../ComparisonOperator/GluedLattices.lean/README.md) · [CharacterLiftNorm.lean](../CharacterLiftNorm.lean/README.md) · [ShortColumns.lean](../../../UpperBound/Size/ShortColumns.lean/README.md)
+**Uses files:** [`src/New/OneLift/ComparisonOperator/GluedLattices.lean`](../../ComparisonOperator/GluedLattices.lean/README.md) · [`src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`](../CharacterLiftNorm.lean/README.md) · [`src/New/UpperBound/Size/ShortColumns.lean`](../../../UpperBound/Size/ShortColumns.lean/README.md)
 
-**Used by files:** [FitTwistsExist.lean](../../../Congruences/FitTwistsExist.lean/README.md) · [TwistedValueHeights.lean](../TwistedValueHeights.lean/README.md)
+**Used by files:** [`src/New/Congruences/FitTwistsExist.lean`](../../../Congruences/FitTwistsExist.lean/README.md) · [`src/New/OneLift/HeckeValues/TwistedValueHeights.lean`](../TwistedValueHeights.lean/README.md)
 <!-- /frag:index -->

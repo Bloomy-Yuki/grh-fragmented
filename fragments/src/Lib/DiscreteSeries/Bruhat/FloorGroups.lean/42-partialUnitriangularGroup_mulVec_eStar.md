@@ -43,16 +43,16 @@ content_hash: 48e0171a6bca
 
 **Used by:**
 - [`isBalanced_of_isNear`](../../../../New/Spanning/Frames/Correlations.lean/18-isBalanced_of_isNear.md#frag-32fccd8a) · `src/New/Spanning/Frames/Correlations.lean`
-- [`IsOrthogonalBelow.mulVec`](../../../../New/Spanning/Frames/Lengths.lean/08-le_level_eStar-and-9-more.md#frag-4f9f6a32) · `src/New/Spanning/Frames/Lengths.lean`
-- [`stableProducts_subset`](../../../../New/Spanning/Frames/FiniteDepth.lean/04-stableProducts_subset.md#frag-66cf90b9) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`stableProducts_mul_left`](../../../../New/Spanning/Frames/Depth.lean/04-stableProducts_mul_left.md#frag-9bd4a42f) · `src/New/Spanning/Frames/Depth.lean`
+- [`stableProducts_subset`](../../../../New/Spanning/Frames/FiniteDepth.lean/04-stableProducts_subset.md#frag-66cf90b9) · `src/New/Spanning/Frames/FiniteDepth.lean`
+- [`IsOrthogonalBelow.mulVec`](../../../../New/Spanning/Frames/Lengths.lean/08-le_level_eStar-and-9-more.md#frag-4f9f6a32) · `src/New/Spanning/Frames/Lengths.lean`
 <!-- /frag:links -->
 
 <a id="frag-67f27ecc"></a>
 ## 1 · `partialUnitriangularGroup_mulVec_eStar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d4cead8cdffb noted=d4cead8cdffb -->

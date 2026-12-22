@@ -50,13 +50,13 @@ content_hash: 7d85c3f71481
 
 **Used by:**
 - [`mem_GU_centralScalar`, `isScalarFrame_centralScalar`](../Model.lean/16-mem_GU_centralScalar-and-3-more.md#frag-00e255ef) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq`](../../IntegralModel/TowerExistence.lean/12-UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq.md#frag-3d840f0c) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`UniversalFamily.GraphClosure.point_comp_proj_towerPairs`](../../IntegralModel/TowerExistence.lean/10-UniversalFamily.GraphClosure.point_comp_proj_towerPairs.md#frag-65c73f67) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`UniversalFamily.GraphClosure.exists_deck_towerPairs`](../../IntegralModel/TowerExistence.lean/11-UniversalFamily.GraphClosure.exists_deck_towerPairs.md#frag-a44e5f23) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`IsScalarFrame.eq_one_of_mem_levelGU`](36-IsScalarFrame.eq_one_of_mem_levelGU.md#frag-a73cf7b0)
-- [`heckeAlgebra.mem_GUPlus_of_ne_zero`](../../Transfer/MarkedPairs.lean/10-heckeAlgebra.mem_GUPlus_of_ne_zero.md#frag-cd9368bc) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
 - [`New.Variety.UniversalFamily.GraphClosure.exists_point_act_eq`](../../IntegralModel/TowerExistence.lean/05-New.Variety.UniversalFamily.GraphClosure.exists_point_act_eq.md#frag-df61824a) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`towerPairs`](../../IntegralModel/TowerExistence.lean/09-towerPairs.md#frag-fc7fd4db) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`UniversalFamily.GraphClosure.point_comp_proj_towerPairs`](../../IntegralModel/TowerExistence.lean/10-UniversalFamily.GraphClosure.point_comp_proj_towerPairs.md#frag-65c73f67) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`UniversalFamily.GraphClosure.exists_deck_towerPairs`](../../IntegralModel/TowerExistence.lean/11-UniversalFamily.GraphClosure.exists_deck_towerPairs.md#frag-a44e5f23) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq`](../../IntegralModel/TowerExistence.lean/12-UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq.md#frag-3d840f0c) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`heckeAlgebra.mem_GUPlus_of_ne_zero`](../../Transfer/MarkedPairs.lean/10-heckeAlgebra.mem_GUPlus_of_ne_zero.md#frag-cd9368bc) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
 <!-- /frag:links -->
 
 <a id="frag-82f7a9e2"></a>

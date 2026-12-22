@@ -41,10 +41,10 @@ content_hash: 8b7ab12d598b
 - [`IsContPeriodic.integrable_out`](38-IsContPeriodic.integrable_out-and-1-more.md#frag-bda0be9d)
 
 **Used by:**
-- [`zeroTerm_comp`](../../../Weil/MixedModel/ZeroTerm.lean/08-zeroTerm_comp.md#frag-057baaf9) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`borderedCentreCoeff_eq_quotMean`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/36-borderedCentreCoeff_eq_quotMean.md#frag-66c3a949) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
-- [`DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/05-DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm.md#frag-832ba33f) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`quotMean_comp`](40-quotMean_comp.md#frag-fe1b9c99)
+- [`borderedCentreCoeff_eq_quotMean`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/36-borderedCentreCoeff_eq_quotMean.md#frag-66c3a949) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`zeroTerm_comp`](../../../Weil/MixedModel/ZeroTerm.lean/08-zeroTerm_comp.md#frag-057baaf9) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/05-DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm.md#frag-832ba33f) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-f6d78e0a"></a>

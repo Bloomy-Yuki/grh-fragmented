@@ -34,7 +34,7 @@
 | 22 | [`exists_place_generates_of_notMem_latticeMinus`](22-exists_place_generates_of_notMem_latticeMinus.md) | lemma | 546–590 | — | — | ⬜ | *not described yet* |
 | 23 | [`odd_and_exists_place_of_notMem_latticeMinus`](23-odd_and_exists_place_of_notMem_latticeMinus.md) | lemma | 593–609 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [StringPowers.lean](../../../../Lib/Weil/Periods/StringPowers.lean/README.md) · [AdmissibleCombinations.lean](../AdmissibleCombinations.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Periods/StringPowers.lean`](../../../../Lib/Weil/Periods/StringPowers.lean/README.md) · [`src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`](../AdmissibleCombinations.lean/README.md)
 
-**Used by files:** [Sandwich.lean](../Sandwich.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Seesaw/Sandwich.lean`](../Sandwich.lean/README.md)
 <!-- /frag:index -->

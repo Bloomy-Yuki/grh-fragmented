@@ -40,11 +40,11 @@ content_hash: b8e06ea0bfa9
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
 **Used by:**
-- [`theta_omega_eq_of_mapsTo_ratVectors`](../CanonicalTheta.lean/05-theta_omega_eq_of_mapsTo_ratVectors.md#frag-5262e52d) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
 - [`hasSum_dataInner`](51-hasSum_dataInner.md#frag-8af38050)
+- [`_root_.New.CoordChange.exists_theta_omega_map`](../CanonicalTheta.lean/02-_root_.New.CoordChange.exists_theta_omega_map.md#frag-dcf571a9) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
+- [`theta_omega_eq_of_mapsTo_ratVectors`](../CanonicalTheta.lean/05-theta_omega_eq_of_mapsTo_ratVectors.md#frag-5262e52d) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
 - [`exists_theta_boxProd_eq_mul`](../../MixedModel/ThetaInvariance.lean/20-exists_theta_boxProd_eq_mul.md#frag-bcc9e941) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`hasSum_theta_slice`](../../MixedModel/ZeroTerm.lean/25-hasSum_theta_slice.md#frag-c790fd48) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`_root_.New.CoordChange.exists_theta_omega_map`](../CanonicalTheta.lean/02-_root_.New.CoordChange.exists_theta_omega_map.md#frag-dcf571a9) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
 - [`constTerm_congr_rat`](../../Periods/ConstantTerm.lean/18-constTerm_congr_rat.md#frag-e50d9074) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: b8e06ea0bfa9
 ## 1 · `theta_eq_rawTheta` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ea324b8642ff noted=ea324b8642ff -->

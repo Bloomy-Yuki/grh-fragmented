@@ -41,10 +41,10 @@ content_hash: 3bbfcd768680
 - [`map_map_structureMap`](../../../General/Geometry/EtaleCharts.lean/16-map_map_structureMap.md#frag-f5aad43c) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
 **Used by:**
+- [`exists_diagonal_local_terms`](../FixedPointFormula.lean/19-exists_diagonal_local_terms.md#frag-fa4036e3) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`exists_isOpenSubfunctor_le_offPoints`](44-exists_isOpenSubfunctor_le_offPoints.md#frag-374c20a8)
 - [`IsPointSum.map_eq_sum_pointClass`](48-IsPointSum.map_eq_sum_pointClass.md#frag-c829e8c8)
 - [`New.Variety.exists_map_separating_class`](../../PointClass/LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`exists_diagonal_local_terms`](../FixedPointFormula.lean/19-exists_diagonal_local_terms.md#frag-fa4036e3) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-0b53539d"></a>

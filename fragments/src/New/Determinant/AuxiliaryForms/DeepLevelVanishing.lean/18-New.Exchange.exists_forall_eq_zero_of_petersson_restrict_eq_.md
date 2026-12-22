@@ -65,7 +65,7 @@ content_hash: 5397b9b8aac8
 ## 1 · `New.Exchange.exists_forall_eq_zero_of_petersson_restrict_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b3ad1170fae6 noted=b3ad1170fae6 -->

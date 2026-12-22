@@ -46,8 +46,8 @@ content_hash: 1af0ce6ec8af
 - [`DiscreteSeries.measurePreserving_frameEquiv`](../../../../Lib/Weil/Periods/Grading.lean/49-continuous_dsCoeffInFrame-and-2-more.md#frag-f0358ab3) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
-- [`formalDegree_mul_volume_ball_le`](05-formalDegree_mul_volume_ball_le.md#frag-aac8f98f)
 - [`formalDegree_mul_lintegral_decay_le`](04-formalDegree_mul_lintegral_decay_le.md#frag-de8c2037)
+- [`formalDegree_mul_volume_ball_le`](05-formalDegree_mul_volume_ball_le.md#frag-aac8f98f)
 <!-- /frag:links -->
 
 <a id="frag-6109b838"></a>

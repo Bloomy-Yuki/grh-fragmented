@@ -48,22 +48,22 @@ content_hash: cc55a646d45d
 - [`residueLevelChar_firstBlockHom_conj`](15-residueLevelChar_firstBlockHom_conj.md#frag-f427096d)
 
 **Used by:**
-- [`IsFormOfType`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/19-IsFormOfType.md#frag-196be7fa) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`hasParahoricType_chosenGLRep`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/02-hasParahoricType_chosenGLRep.md#frag-1ce11e54) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`exists_mem_levelSpace_chosenGLRep_map_eq`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/17-exists_mem_levelSpace_chosenGLRep_map_eq.md#frag-4732c974) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`exists_baseLevel`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-4e0cbf49) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`smul_chosenGLRep_eq_apply_of_triangular`](../../../OneLift/FalseLifts/BottomOfTower.lean/60-smul_chosenGLRep_eq_apply_of_triangular.md#frag-8e490a00) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`coe_asAlgebraHom_chosenGLRep_apply`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/03-coe_asAlgebraHom_chosenGLRep_apply.md#frag-aad84380) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`IsFormOfType.isRepOfType_normalisedRep`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/20-IsFormOfType.isRepOfType_normalisedRep.md#frag-abcf7ba8) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`formAction`](18-formAction-and-1-more.md#frag-ce760b0b)
 - [`hasProductLabel_of_tupleIdem_apply_ne_zero`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/14-hasProductLabel_of_tupleIdem_apply_ne_zero.md#frag-d8bf6436) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`exists_mem_levelSpace_chosenGLRep_map_eq`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/17-exists_mem_levelSpace_chosenGLRep_map_eq.md#frag-4732c974) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`IsFormOfType`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/19-IsFormOfType.md#frag-196be7fa) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`IsFormOfType.isRepOfType_normalisedRep`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/20-IsFormOfType.isRepOfType_normalisedRep.md#frag-abcf7ba8) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`exists_baseLevel`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-4e0cbf49) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`smul_chosenGLRep_eq_apply_of_triangular`](../../../OneLift/FalseLifts/BottomOfTower.lean/60-smul_chosenGLRep_eq_apply_of_triangular.md#frag-cb83ed51) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`formAction`](18-formAction-and-1-more.md#frag-ce760b0b)
 <!-- /frag:links -->
 
 <a id="frag-3e57cecc"></a>
 ## 1 · `chosenGLRep` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6e300f50bd57 noted=6e300f50bd57 -->

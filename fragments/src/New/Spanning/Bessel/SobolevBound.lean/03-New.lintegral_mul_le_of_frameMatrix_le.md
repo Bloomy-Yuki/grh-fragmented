@@ -50,8 +50,8 @@ content_hash: 3bb7111d929f
 - [`lintegral_orbitMeasure_lintegral`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/14-lintegral_orbitMeasure_lintegral.md#frag-90e570f6) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
-- [`New.RealPlace.lintegral_lintegral_gramSection_le`](09-New.RealPlace.lintegral_lintegral_gramSection_le.md#frag-78c0acc0)
 - [`New.BesselSystem.lintegral_indicator_mul_enorm_sq_le`](../OpenCellBound.lean/12-New.BesselSystem.lintegral_indicator_mul_enorm_sq_le.md#frag-908b9a8f) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`New.RealPlace.lintegral_lintegral_gramSection_le`](09-New.RealPlace.lintegral_lintegral_gramSection_le.md#frag-78c0acc0)
 <!-- /frag:links -->
 
 <a id="frag-07e418cc"></a>

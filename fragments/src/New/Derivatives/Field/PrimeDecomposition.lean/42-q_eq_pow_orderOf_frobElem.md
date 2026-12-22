@@ -47,8 +47,8 @@ content_hash: a2a4fc6b6686
 - [`isIdOrConjWithSign_refl`](32-isIdOrConjWithSign_refl-and-2-more.md#frag-dd22275f)
 
 **Used by:**
-- [`q_eq_of_modEq_one`](../WeilData.lean/02-smul_eq_self_iff_eq_one-and-1-more.md#frag-96e143e9) · `src/New/Derivatives/Field/WeilData.lean`
 - [`q_eq_pow_lcm_of_inert`](53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-eb3bd038)
+- [`q_eq_of_modEq_one`](../WeilData.lean/02-smul_eq_self_iff_eq_one-and-1-more.md#frag-96e143e9) · `src/New/Derivatives/Field/WeilData.lean`
 <!-- /frag:links -->
 
 <a id="frag-dd500353"></a>

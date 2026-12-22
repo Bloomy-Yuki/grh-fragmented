@@ -40,11 +40,11 @@ content_hash: 9ce2d3ce33f3
 - [`coeff_taylorAtZero`](05-coeff_taylorAtZero-and-2-more.md#frag-b3fb235e)
 
 **Used by:**
-- [`rescale_translatedY_mem_integralSeriesRing`](../../../CM/Integrality/IsogenyIntegrality.lean/04-rescale_translatedY_mem_integralSeriesRing.md#frag-077a44f1) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
-- [`taylorVia_eq_of_eq_theta_pow_mul_eval`](../../../CM/Integrality/IntegralSections.lean/11-taylorVia_eq_of_eq_theta_pow_mul_eval.md#frag-0b440c95) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`derivative_taylorVia_theta_sq`](../../../CM/Integrality/LogTheta.lean/10-derivative_taylorVia_theta_sq.md#frag-6197b18d) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`exists_taylorVia_eq_theta_pow_mul_of_mem_span`](../../../CM/Integrality/IntegralSections.lean/28-exists_taylorVia_eq_theta_pow_mul_of_mem_span.md#frag-7a843ec9) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`taylorVia_sigma_sq`](../../../CM/FormalGroup/InseparableDegree.lean/18-taylorVia_sigma_sq.md#frag-7bb6d4cf) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
+- [`taylorVia_eq_of_eq_theta_pow_mul_eval`](../../../CM/Integrality/IntegralSections.lean/11-taylorVia_eq_of_eq_theta_pow_mul_eval.md#frag-0b440c95) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`exists_taylorVia_eq_theta_pow_mul_of_mem_span`](../../../CM/Integrality/IntegralSections.lean/28-exists_taylorVia_eq_theta_pow_mul_of_mem_span.md#frag-7a843ec9) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`rescale_translatedY_mem_integralSeriesRing`](../../../CM/Integrality/IsogenyIntegrality.lean/04-rescale_translatedY_mem_integralSeriesRing.md#frag-077a44f1) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
+- [`derivative_taylorVia_theta_sq`](../../../CM/Integrality/LogTheta.lean/10-derivative_taylorVia_theta_sq.md#frag-6197b18d) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`taylorAtZero_monomialSection_eq`](../../../CM/Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-e4e73e69) · `src/Lib/CM/Sigma/ThetaSections.lean`
 <!-- /frag:links -->
 

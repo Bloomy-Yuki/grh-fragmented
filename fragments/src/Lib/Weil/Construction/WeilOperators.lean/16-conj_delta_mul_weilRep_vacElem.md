@@ -49,8 +49,8 @@ content_hash: 43fe4122d286
 - [`vacElem_apply`](../HeisenbergModel.lean/22-valueAt_apply-and-2-more.md#frag-54358e97) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
-- [`realWeil_vacVector_apply_zero`](../../Fock/PolynomialVectors.lean/03-realWeil_vacVector_apply_zero.md#frag-5cb636d3) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 - [`dataInner_vacElem_omega_vacElem`](../AdelicRepresentation.lean/18-dataInner_vacElem_omega_vacElem.md#frag-b4c16f73) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`realWeil_vacVector_apply_zero`](../../Fock/PolynomialVectors.lean/03-realWeil_vacVector_apply_zero.md#frag-5cb636d3) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 - [`exists_tsum_slice_le`](../../MixedModel/ZeroTerm.lean/22-exists_tsum_slice_le.md#frag-e9c5bef2) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 <!-- /frag:links -->
 

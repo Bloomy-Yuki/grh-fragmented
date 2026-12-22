@@ -40,15 +40,15 @@ content_hash: 7f01f465261c
 - [`IsBoundedMeasurable.comp`](../../../General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-b8d8f5cf) · `src/Lib/General/Measure/IdempotentKernel.lean`
 
 **Used by:**
-- [`IsBoundedMeasurable.inner_convolve`](17-IsBoundedMeasurable.integral_smul_convolve-and-1-more.md#frag-8728fa84)
 - [`IsBoundedMeasurable.integral_inner_convolve`](15-IsBoundedMeasurable.integral_inner_convolve.md#frag-94804574)
+- [`IsBoundedMeasurable.inner_convolve`](17-IsBoundedMeasurable.integral_smul_convolve-and-1-more.md#frag-8728fa84)
 <!-- /frag:links -->
 
 <a id="frag-528ec258"></a>
 ## 1 · `IsBoundedMeasurable.integrable_smul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=182ab14b2f97 noted=182ab14b2f97 -->

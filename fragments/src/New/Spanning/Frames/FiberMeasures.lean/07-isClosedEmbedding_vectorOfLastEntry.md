@@ -39,9 +39,9 @@ content_hash: 6b5cf8a81a95
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsFillingData.siegel_sum_le_lintegral_sphere`](../../MainTerm/SiegelTopBound.lean/22-IsFillingData.siegel_sum_le_lintegral_sphere.md#frag-261cd823) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`integrable_fiberPairing_vectorOfLastEntry`](../TopFloor.lean/25-integrable_fiberPairing_vectorOfLastEntry.md#frag-38ea2ae4) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`continuous_lastEntryDensity`](../TopFloor.lean/24-continuous_lastEntryDensity.md#frag-7dccfdde) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`integrable_fiberPairing_vectorOfLastEntry`](../TopFloor.lean/25-integrable_fiberPairing_vectorOfLastEntry.md#frag-38ea2ae4) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`IsFillingData.siegel_sum_le_lintegral_sphere`](../../MainTerm/SiegelTopBound.lean/22-IsFillingData.siegel_sum_le_lintegral_sphere.md#frag-261cd823) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-de31047b"></a>

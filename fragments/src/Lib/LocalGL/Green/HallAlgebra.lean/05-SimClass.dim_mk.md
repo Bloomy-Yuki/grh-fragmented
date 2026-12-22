@@ -47,7 +47,7 @@ content_hash: ae9d446f7c28
 ## 1 · `SimClass.dim_mk` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e8238a05499d noted=e8238a05499d -->

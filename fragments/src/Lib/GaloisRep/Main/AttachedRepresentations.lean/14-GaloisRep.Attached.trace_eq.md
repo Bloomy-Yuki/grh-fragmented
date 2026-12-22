@@ -49,7 +49,7 @@ content_hash: 9620b2722217
 ## 1 · `GaloisRep.Attached.trace_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=60eb28af86e6 noted=60eb28af86e6 -->

@@ -50,7 +50,7 @@ content_hash: 374ae1f2f28f
 ## 1 · `continuous_lintegral_and_lt_top` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=576d56cdb3cc noted=576d56cdb3cc -->

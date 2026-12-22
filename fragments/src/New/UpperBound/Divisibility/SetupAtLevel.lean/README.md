@@ -25,7 +25,7 @@
 | 13 | [`upOperator_mem_sourceForm`](13-upOperator_mem_sourceForm.md) | lemma | 313–346 | — | — | ⬜ | *not described yet* |
 | 14 | [`upIntegralForms`](14-upIntegralForms.md) | abbrev | 349–361 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MarkedPrimes.lean](../MarkedPrimes.lean/README.md)
+**Uses files:** [`src/New/UpperBound/Divisibility/MarkedPrimes.lean`](../MarkedPrimes.lean/README.md)
 
-**Used by files:** [ColengthAtLevel.lean](../ColengthAtLevel.lean/README.md) · [ValuationAtLevel.lean](../ValuationAtLevel.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Divisibility/ColengthAtLevel.lean`](../ColengthAtLevel.lean/README.md) · [`src/New/UpperBound/Divisibility/ValuationAtLevel.lean`](../ValuationAtLevel.lean/README.md)
 <!-- /frag:index -->

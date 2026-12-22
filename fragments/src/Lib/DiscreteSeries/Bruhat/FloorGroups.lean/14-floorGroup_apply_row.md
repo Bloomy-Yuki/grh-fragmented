@@ -44,15 +44,15 @@ content_hash: 591b216243cf
 - [`oppositeIndex_oppositeIndex`, `floorOf_oppositeIndex`](04-floorOf_level_cases-and-2-more.md#frag-03dfa5c6)
 
 **Used by:**
-- [`mem_partialUnitriangularGroup_succ_iff`](17-mem_partialUnitriangularGroup_succ_iff.md#frag-47745304)
 - [`apply_eq_one_apply_of_mem_floorGroup`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-4898efa9)
+- [`mem_partialUnitriangularGroup_succ_iff`](17-mem_partialUnitriangularGroup_succ_iff.md#frag-47745304)
 <!-- /frag:links -->
 
 <a id="frag-f0a9188f"></a>
 ## 1 · `floorGroup_apply_row` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f45b4417d3bc noted=f45b4417d3bc -->

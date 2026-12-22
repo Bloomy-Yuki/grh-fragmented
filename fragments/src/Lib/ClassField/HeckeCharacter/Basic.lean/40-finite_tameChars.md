@@ -48,7 +48,7 @@ content_hash: cb17f42ddd1a
 ## 1 · `finite_tameChars` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bcca3e5ab0e9 noted=bcca3e5ab0e9 -->

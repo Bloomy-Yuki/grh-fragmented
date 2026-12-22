@@ -55,8 +55,8 @@ content_hash: 8ea89c64d63f
 - [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/04-isGroupBaseChange.md#frag-5a5662c8) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 
 **Used by:**
-- [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-4082c9dd) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`holomorphicAt_point`](08-holomorphicAt_point.md#frag-ad21d77a)
+- [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-4082c9dd) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 <!-- /frag:links -->
 
 <a id="frag-14420723"></a>

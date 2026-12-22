@@ -40,37 +40,37 @@ content_hash: a8de2eaf896f
 - [`Weight`](02-Weight-and-5-more.md#frag-7dd1322a)
 
 **Used by:**
-- [`isFiniteTypeAt_and_hasJumpsAt_of_conjPlace`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/17-isFiniteTypeAt_and_hasJumpsAt_of_conjPlace.md#frag-07952081) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid`](../SplitCase.lean/10-New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid.md#frag-08e5bdb3) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`New.GaloisRep.sphericalCompat_of_split`](../SplitCase.lean/17-New.GaloisRep.sphericalCompat_of_split.md#frag-0cfa1b8b) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-145e1124) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`normalisedJumps_eq_map_hcParameter`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/11-normalisedJumps_eq_map_hcParameter.md#frag-16efd6d8) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSmallRelations`](../SeedRepresentation.lean/07-New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSma.md#frag-1ba62a73) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`normalisedJumps_eq_range_add_map`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/12-normalisedJumps_eq_range_add_map.md#frag-20eb3fd4) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`New.GaloisRep.Attached.isLabelledAt`](../../LocalGlobal/LabelCompatibility.lean/15-New.GaloisRep.Attached.isLabelledAt.md#frag-20ef6880) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 - [`New.GaloisRep.avatarCompatAt_of_isSplit`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/04-New.GaloisRep.avatarCompatAt_of_isSplit.md#frag-296b99a6) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
-- [`GaloisRep.Attached.local_global_of_eigencharacter`](../../LocalGlobal/IwahoriCompatibility.lean/14-GaloisRep.Attached.local_global_of_eigencharacter.md#frag-31f4edcf) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`count_jumps_comp_star`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/16-count_jumps_comp_star.md#frag-46e5b04f) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`isRepOfType_of_hasProductLabel`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/20-isRepOfType_of_hasProductLabel.md#frag-4db5655f) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`New.GaloisRep.Attached.isLabelledAt_one`](../../LocalGlobal/LabelCompatibility.lean/11-New.GaloisRep.Attached.isLabelledAt_one.md#frag-559cc97a) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
-- [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](../SeedRepresentation.lean/21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-59573c49) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`IsCompatibleAt`](../AttachedRepresentations.lean/03-IsCompatibleAt.md#frag-74defb55) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
-- [`IsWeakBaseChange.descendsAt`](../OddRank.lean/10-IsWeakBaseChange.descendsAt.md#frag-768a6322) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`map_jumps_sub_eq_map_targetParameter`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/14-map_jumps_sub_eq_map_targetParameter.md#frag-82df9650) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`New.HasNoSmallRelations.exists_mem_jumps`](../SplitCase.lean/08-New.HasNoSmallRelations.exists_mem_jumps.md#frag-8510cd97) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one`](../../LocalGlobal/LabelCompatibility.lean/14-New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one.md#frag-9f7f8ed2) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 - [`GaloisRep.Attached.local_global_of_eigencharacter_of_unramified`](../../LocalGlobal/IwahoriCompatibility.lean/12-GaloisRep.Attached.local_global_of_eigencharacter_of_unramif.md#frag-a64fe39f) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`New.GaloisRep.exists_rep_of_cuspidal_type`](../SeedRepresentation.lean/22-New.GaloisRep.exists_rep_of_cuspidal_type.md#frag-a8047fa2) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-a0147c3a) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`GaloisRep.Attached.local_global_of_eigencharacter`](../../LocalGlobal/IwahoriCompatibility.lean/14-GaloisRep.Attached.local_global_of_eigencharacter.md#frag-31f4edcf) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`New.GaloisRep.Attached.isLabelledAt_one`](../../LocalGlobal/LabelCompatibility.lean/11-New.GaloisRep.Attached.isLabelledAt_one.md#frag-559cc97a) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one`](../../LocalGlobal/LabelCompatibility.lean/14-New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one.md#frag-9f7f8ed2) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`New.GaloisRep.Attached.isLabelledAt`](../../LocalGlobal/LabelCompatibility.lean/15-New.GaloisRep.Attached.isLabelledAt.md#frag-20ef6880) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-d1852d3c) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`IsCompatibleAt`](../AttachedRepresentations.lean/03-IsCompatibleAt.md#frag-74defb55) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`IsCompatibleAt.hasJumpsAt`](../AttachedRepresentations.lean/05-IsCompatibleAt.isGoodAt-and-1-more.md#frag-a872fddb) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
-- [`normalisedJumps`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/09-normalisedJumps.md#frag-acdd6228) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`New.GaloisRep.exists_rep_of_free_weight`](../SplitCase.lean/15-New.GaloisRep.exists_rep_of_free_weight.md#frag-b6b343d6) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`New.Variety.exists_isCoefficientSystem`](../../../Shimura/Transfer/WeightOccurs.lean/22-New.Variety.exists_isCoefficientSystem.md#frag-bb998e00) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
-- [`New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding`](../SeedRepresentation.lean/08-New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding.md#frag-c2d0aabd) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.Weight.nodup_jumps`](06-New.Weight.nodup_jumps.md#frag-f01f11b3)
 - [`GaloisRep.DescendsAt`](../OddRank.lean/05-GaloisRep.DescendsAt.md#frag-c48bbef0) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`IsWeakBaseChange.descendsAt`](../OddRank.lean/10-IsWeakBaseChange.descendsAt.md#frag-768a6322) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSmallRelations`](../SeedRepresentation.lean/07-New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSma.md#frag-1ba62a73) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding`](../SeedRepresentation.lean/08-New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding.md#frag-c2d0aabd) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](../SeedRepresentation.lean/21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-59573c49) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.exists_rep_of_cuspidal_type`](../SeedRepresentation.lean/22-New.GaloisRep.exists_rep_of_cuspidal_type.md#frag-a8047fa2) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.HasNoSmallRelations.exists_mem_jumps`](../SplitCase.lean/08-New.HasNoSmallRelations.exists_mem_jumps.md#frag-d70e9c72) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid`](../SplitCase.lean/10-New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid.md#frag-ae377ca1) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.exists_rep_of_free_weight`](../SplitCase.lean/15-New.GaloisRep.exists_rep_of_free_weight.md#frag-b6b343d6) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.sphericalCompat_of_split`](../SplitCase.lean/17-New.GaloisRep.sphericalCompat_of_split.md#frag-0cfa1b8b) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 - [`New.Variety.IsCoefficientSystem`](../../../Shimura/Transfer/WeightOccurs.lean/20-New.Variety.IsCoefficientSystem.md#frag-ca976e8b) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
-- [`New.Weight.nodup_jumps`](06-New.Weight.nodup_jumps.md#frag-cfa98593)
+- [`New.Variety.exists_isCoefficientSystem`](../../../Shimura/Transfer/WeightOccurs.lean/22-New.Variety.exists_isCoefficientSystem.md#frag-bb998e00) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`count_jumps_comp_star`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/16-count_jumps_comp_star.md#frag-46e5b04f) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`isFiniteTypeAt_and_hasJumpsAt_of_conjPlace`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/17-isFiniteTypeAt_and_hasJumpsAt_of_conjPlace.md#frag-07952081) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`isRepOfType_of_hasProductLabel`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/20-isRepOfType_of_hasProductLabel.md#frag-a69098b8) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`normalisedJumps`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/09-normalisedJumps.md#frag-acdd6228) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`isRepOfType_normalisedRep`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/10-isRepOfType_normalisedRep.md#frag-d204b6d7) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`normalisedJumps_eq_map_hcParameter`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/11-normalisedJumps_eq_map_hcParameter.md#frag-16efd6d8) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`normalisedJumps_eq_range_add_map`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/12-normalisedJumps_eq_range_add_map.md#frag-20eb3fd4) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`map_jumps_sub_eq_map_targetParameter`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/14-map_jumps_sub_eq_map_targetParameter.md#frag-e835f0bc) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`exists_isMainSummand_descentPair`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 <!-- /frag:links -->
 
@@ -78,7 +78,7 @@ content_hash: a8de2eaf896f
 ## 1 · `jumps` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=184d8b2b457e noted=184d8b2b457e -->

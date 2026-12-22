@@ -44,11 +44,11 @@ content_hash: 1febedab5d44
 
 **Used by:**
 - [`pairTheta_source_zero`](../../../SiegelWeil/Tower/FunctionalEquation.lean/15-pairTheta_source_zero.md#frag-3ae4e2a7) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
-- [`zeroTermFin_mem_finitePart`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/06-zeroTermFin_mem_finitePart.md#frag-53970cbd) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`taylor_line_eq_subst_jetSeries`](../../../../New/Derivatives/Vacuum/TightFrames.lean/21-taylor_line_eq_subst_jetSeries.md#frag-6ef5aacb) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`slice_localDatum`](../../MixedModel/Slices.lean/19-slice_localDatum.md#frag-90da110a) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`thetaLarge_stdSpace_empty_vacVector_one`](../../../SiegelWeil/Tower/FunctionalEquation.lean/16-thetaLarge_stdSpace_empty_vacVector_one.md#frag-a0b5261c) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
 - [`exists_eq_smul_omega_vacElem`](54-exists_eq_smul_omega_vacElem.md#frag-c087d4ea)
+- [`slice_localDatum`](../../MixedModel/Slices.lean/19-slice_localDatum.md#frag-90da110a) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`taylor_line_eq_subst_jetSeries`](../../../../New/Derivatives/Vacuum/TightFrames.lean/21-taylor_line_eq_subst_jetSeries.md#frag-6ef5aacb) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`zeroTermFin_mem_finitePart`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/06-zeroTermFin_mem_finitePart.md#frag-53970cbd) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 <!-- /frag:links -->
 
 <a id="frag-07eff353"></a>

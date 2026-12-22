@@ -42,8 +42,8 @@ content_hash: ff7e20c95a91
 - [`riemannForm_swap`](../AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
-- [`isAppellHumbert_of_le`](../../ThetaModuli/PELThetaTori.lean/31-isAppellHumbert_of_le.md#frag-39fcf4a1) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`isAppellHumbert`](../../GoodReduction/GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`isAppellHumbert_of_le`](../../ThetaModuli/PELThetaTori.lean/31-isAppellHumbert_of_le.md#frag-39fcf4a1) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 <!-- /frag:links -->
 
 <a id="frag-0f2636a2"></a>

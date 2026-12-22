@@ -37,9 +37,9 @@
 | 25 | [`tendsto_vacuumSum_inter`](25-tendsto_vacuumSum_inter.md) | lemma | 609–654 | — | — | ⬜ | *not described yet* |
 | 26 | [`vacuumSum_eq_of_hasProd`](26-vacuumSum_eq_of_hasProd.md) | lemma | 657–712 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [VacuumCoefficients.lean](../VacuumCoefficients.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`](../VacuumCoefficients.lean/README.md)
 
-**Used by files:** [SharpData.lean](../../RallisInner/SharpData.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/RallisInner/SharpData.lean`](../../RallisInner/SharpData.lean/README.md)
 
 **External packages:** `Mathlib`
 <!-- /frag:index -->

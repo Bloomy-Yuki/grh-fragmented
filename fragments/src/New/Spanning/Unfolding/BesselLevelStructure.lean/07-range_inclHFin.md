@@ -44,9 +44,9 @@ content_hash: e5f1df3b3a29
 - [`exists_eq_toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/04-exists_eq_toBesselH.md#frag-2b10304c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`relIndex_comap_principalLevel`](../ReducedGroups.lean/34-relIndex_comap_principalLevel.md#frag-a4974856) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
-- [`toReducedImageBesselH_surjective`](../ReducedGroups.lean/27-toReducedImageBesselH_surjective.md#frag-d65ddc26) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
 - [`exists_besselS_mem_termsOver`](49-exists_besselS_mem_termsOver.md#frag-f9a44890)
+- [`toReducedImageBesselH_surjective`](../ReducedGroups.lean/27-toReducedImageBesselH_surjective.md#frag-d65ddc26) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
+- [`relIndex_comap_principalLevel`](../ReducedGroups.lean/34-relIndex_comap_principalLevel.md#frag-a4974856) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
 <!-- /frag:links -->
 
 <a id="frag-bb2bb92d"></a>

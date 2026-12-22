@@ -45,7 +45,7 @@ content_hash: 1c9938d3d8ff
 ## 1 · `New.volume_selfAdjointCodifferent_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db9ba4192fe1 noted=db9ba4192fe1 -->

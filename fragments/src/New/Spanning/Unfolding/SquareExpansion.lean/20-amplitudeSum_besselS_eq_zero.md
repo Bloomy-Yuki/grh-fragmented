@@ -44,8 +44,8 @@ content_hash: 3bed0615722d
 - [`translateByClassReps_mem_besselS`](11-translateByClassReps_mem_besselS.md#frag-44f5fddb)
 
 **Used by:**
-- [`besselTranslate_eq_zero`](../Moments.lean/07-besselTranslate_eq_zero.md#frag-e29178dc) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`secondMoment_univ_eq_secondMoment_compl_besselS`](../MomentBounds.lean/03-secondMoment_univ_eq_secondMoment_compl_besselS.md#frag-f6a8039c) · `src/New/Spanning/Unfolding/MomentBounds.lean`
+- [`besselTranslate_eq_zero`](../Moments.lean/07-besselTranslate_eq_zero.md#frag-e29178dc) · `src/New/Spanning/Unfolding/Moments.lean`
 <!-- /frag:links -->
 
 <a id="frag-36fc493b"></a>

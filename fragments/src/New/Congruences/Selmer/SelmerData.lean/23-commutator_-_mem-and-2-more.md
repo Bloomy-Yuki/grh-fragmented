@@ -45,13 +45,13 @@ content_hash: 17dbe26f3b22
 
 **Used by:**
 - [`exists_length_cocycles_le`](../Count.lean/16-exists_length_cocycles_le.md#frag-06c84d5c) · `src/New/Congruences/Selmer/Count.lean`
-- [`cocycle_commutator_γ`](29-cocycle_commutator_.md#frag-1d4a0619)
-- [`conjGal_mem_sahGroup`, `map_eq_one_of_mem_sahGroup`](25-conjGal_mem_sahGroup-and-1-more.md#frag-43d8e153)
-- [`instance : T.sahGroup.Normal`](24-instance-T.sahGroup.Normal.md#frag-9d706d22)
-- [`cocycle_eq_zero_of_sahGroup`](30-cocycle_eq_zero_of_sahGroup.md#frag-b0c7947f)
 - [`eq_zero_of_mem_dualSelmer_of_forall_sahGroup`](../Mirror.lean/16-eq_zero_of_mem_dualSelmer_of_forall_sahGroup.md#frag-f5bcfca1) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`sahGroup_le_normalClosure`](27-sahGroup_le_normalClosure.md#frag-07fc0dcd)
+- [`instance : T.sahGroup.Normal`](24-instance-T.sahGroup.Normal.md#frag-9d706d22)
+- [`conjGal_mem_sahGroup`, `map_eq_one_of_mem_sahGroup`](25-conjGal_mem_sahGroup-and-1-more.md#frag-43d8e153)
+- [`cocycle_commutator_γ`](29-cocycle_commutator_.md#frag-1d4a0619)
+- [`cocycle_eq_zero_of_sahGroup`](30-cocycle_eq_zero_of_sahGroup.md#frag-b0c7947f)
 - [`ρ_eq_one_of_mem_sahGroup`](26-_eq_one_of_mem_sahGroup.md#frag-5073f6dc)
+- [`sahGroup_le_normalClosure`](27-sahGroup_le_normalClosure.md#frag-07fc0dcd)
 <!-- /frag:links -->
 
 <a id="frag-2cfcaa58"></a>

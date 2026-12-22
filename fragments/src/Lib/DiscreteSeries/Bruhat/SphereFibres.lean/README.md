@@ -15,9 +15,9 @@
 | 3 | [`re_star_dotProduct_self_le`](03-re_star_dotProduct_self_le.md) | lemma | 39–48 | — | — | ⬜ | *not described yet* |
 | 4 | [`exists_isDisintegration_le_sphereDensity`](04-exists_isDisintegration_le_sphereDensity.md) | theorem | 51–136 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ComplexPlace.lean](../ComplexPlace.lean/README.md) · [QuadricBlocks.lean](../QuadricBlocks.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`](../ComplexPlace.lean/README.md) · [`src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`](../QuadricBlocks.lean/README.md)
 
-**Used by files:** [RealPlaceGauge.lean](../../../../New/Spanning/Frames/RealPlaceGauge.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/RealPlaceGauge.lean`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/README.md)
 
 **External packages:** `Mathlib`
 <!-- /frag:index -->

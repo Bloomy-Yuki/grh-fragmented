@@ -41,17 +41,17 @@ content_hash: 7053ebc06fee
 - [`Comparison.id`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-ea07a652) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`exists_isLocalSymbol_of_charts_near_diagonal`](../../Hodge/DiagonalClass.lean/06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-50b9f275) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
 - [`relFreeAb.shortExact_restrict_of_inf_eq`](21-relFreeAb.shortExact_restrict_of_inf_eq.md#frag-60e0d569)
-- [`relFreeAb.eq_zero_and_exists_glued_of_iSup`](23-relFreeAb.eq_zero_and_exists_glued_of_iSup.md#frag-834dd891)
+- [`relFreeAb.eq_zero_and_exists_glued_of_iSup`](23-relFreeAb.eq_zero_and_exists_glued_of_iSup.md#frag-c334a79e)
 - [`relFreeAb.exists_glued_class`](24-relFreeAb.exists_glued_class.md#frag-9050090d)
+- [`exists_isLocalSymbol_of_charts_near_diagonal`](../../Hodge/DiagonalClass.lean/06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-50b9f275) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
 <!-- /frag:links -->
 
 <a id="frag-2701c177"></a>
 ## 1 · `relFreeAb.restrict` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e3f1a6413684 noted=e3f1a6413684 -->

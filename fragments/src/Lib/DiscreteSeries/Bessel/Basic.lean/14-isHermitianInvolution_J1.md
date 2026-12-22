@@ -47,7 +47,7 @@ content_hash: a0836f4fd87a
 ## 1 · `isHermitianInvolution_J₁` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3eda3633f589 noted=3eda3633f589 -->

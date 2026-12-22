@@ -41,16 +41,16 @@ content_hash: 1dffa23cb28d
 - [`isIntegralUnit_iff_isUnit`](../../Adelic/Adeles/LocalFactors.lean/20-isIntegralUnit_iff_isUnit.md#frag-b721b66c) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
 **Used by:**
-- [`namedVector_det_fromCols_eq_boxProd`](../../../New/Determinant/Exchange/LargeTriple.lean/17-namedVector_det_fromCols_eq_boxProd.md#frag-19ad6228) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`mul_stdColDatum_triangularForm`](../../SiegelWeil/Tower/LineGaussSums.lean/17-mul_stdColDatum_triangularForm.md#frag-78200f87) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`stdColDatum_one_mul_mul`](../../SiegelWeil/Tower/LineGaussSums.lean/15-stdColDatum_one_mul_mul.md#frag-dc6b508e) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`mul_stdColDatum_triangularForm`](../../SiegelWeil/Tower/LineGaussSums.lean/17-mul_stdColDatum_triangularForm.md#frag-78200f87) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`namedVector_det_fromCols_eq_boxProd`](../../../New/Determinant/Exchange/LargeTriple.lean/17-namedVector_det_fromCols_eq_boxProd.md#frag-19ad6228) · `src/New/Determinant/Exchange/LargeTriple.lean`
 <!-- /frag:links -->
 
 <a id="frag-8b98d524"></a>
 ## 1 · `New.invOnUnits_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c6b63e701763 noted=c6b63e701763 -->

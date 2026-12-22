@@ -46,7 +46,7 @@ content_hash: 4ff1d589e8aa
 ## 1 · `New.fixesLeft_map_stabilizer` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c172d69c7bfa noted=c172d69c7bfa -->

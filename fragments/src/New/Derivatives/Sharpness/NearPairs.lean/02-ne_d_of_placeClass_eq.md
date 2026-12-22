@@ -46,8 +46,8 @@ content_hash: f31f752182f7
 - [`d_pow_ne_neg_one`](../../../Reduction/Data/FieldsAndPlaces.lean/30-d_pow_ne_neg_one.md#frag-b3ef0bcb) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`IsCollision.ne_and_odd_and_dvd`](../../../UpperBound/Divisibility/JetExponent.lean/05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-3b054de1) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 - [`IsNearPair.ne_d`](06-IsNearPair.ne_d-and-6-more.md#frag-c5b47602)
+- [`IsCollision.ne_and_odd_and_dvd`](../../../UpperBound/Divisibility/JetExponent.lean/05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-3b054de1) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 - [`min_longRow_add_lowColumns_add_min_lowBoxes_le`](../../../UpperBound/Divisibility/JetExponent.lean/18-min_longRow_add_lowColumns_add_min_lowBoxes_le.md#frag-fae34a15) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 <!-- /frag:links -->
 

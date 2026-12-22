@@ -53,7 +53,7 @@ content_hash: 89e7b9b813df
 ## 1 · `norm_le_of_dist_le` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=005055c0234d noted=005055c0234d -->

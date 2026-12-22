@@ -39,16 +39,16 @@ content_hash: 8371973eb554
 - [`twistedNorm`](02-twistedNorm.md#frag-36398821)
 
 **Used by:**
-- [`mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm`](../IwahoriEigenforms.lean/09-mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm.md#frag-25447036) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`New.cocyclesSplit_and_isMatchingPair_of_congruence`](../CongruenceLevelMatching.lean/10-New.cocyclesSplit_and_isMatchingPair_of_congruence.md#frag-8fae5c43) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`exists_coboundary_proIwahori`](../IwahoriEigenforms.lean/03-exists_coboundary_proIwahori.md#frag-a3230380) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm`](../IwahoriEigenforms.lean/09-mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm.md#frag-25447036) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 <!-- /frag:links -->
 
 <a id="frag-1062c6a3"></a>
 ## 1 · `twistedNorm_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=23396b8f5ba8 noted=23396b8f5ba8 -->

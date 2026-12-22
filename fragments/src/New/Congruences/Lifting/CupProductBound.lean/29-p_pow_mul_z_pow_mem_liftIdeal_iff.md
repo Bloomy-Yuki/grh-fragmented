@@ -53,7 +53,7 @@ content_hash: 52b089bb8658
 ## 1 · `p_pow_mul_z_pow_mem_liftIdeal_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4afa21087af7 noted=4afa21087af7 -->

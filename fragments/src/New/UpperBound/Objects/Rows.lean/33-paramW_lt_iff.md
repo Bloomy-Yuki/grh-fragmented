@@ -42,17 +42,17 @@ content_hash: c7019a90bc5b
 - [`targetParameter_strictAnti`](../Parameters.lean/26-targetParameter_strictAnti-and-3-more.md#frag-b63a552b) · `src/New/UpperBound/Objects/Parameters.lean`
 
 **Used by:**
-- [`decreasingPosition_paramW`](../../../Spanning/SecondMoment/SpanningTheorem.lean/02-decreasingPosition_paramW.md#frag-10c2b210) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`fitsParams_descentPair`](43-fitsParams_descentPair.md#frag-7e81b391)
-- [`filling_besselDegree_eq_exp_sum`](../../../Spanning/Unfolding/FillingAdmissible.lean/11-filling_besselDegree_eq_exp_sum.md#frag-d050e1f6) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`paramW_lt_of_orderW_lt`](../../../OneLift/ComparisonOperator/ExchangeData.lean/29-paramW_lt_of_orderW_lt.md#frag-faf8b3aa) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`decreasingPosition_paramW`](../../../Spanning/SecondMoment/SpanningTheorem.lean/02-decreasingPosition_paramW.md#frag-10c2b210) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`filling_besselDegree_eq_exp_sum`](../../../Spanning/Unfolding/FillingAdmissible.lean/11-filling_besselDegree_eq_exp_sum.md#frag-d050e1f6) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`fitsParams_descentPair`](43-fitsParams_descentPair.md#frag-7e81b391)
 <!-- /frag:links -->
 
 <a id="frag-37990e36"></a>
 ## 1 · `paramW_lt_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f06cf236cee1 noted=f06cf236cee1 -->

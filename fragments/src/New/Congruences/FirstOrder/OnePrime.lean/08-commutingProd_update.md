@@ -39,15 +39,15 @@ content_hash: 624784a7885a
 - [`commutingProd`](07-commutingProd.md#frag-816f867e)
 
 **Used by:**
-- [`exists_familyCoeff_eq_mul`](13-exists_familyCoeff_eq_mul.md#frag-ca930071)
 - [`commutingProd_sum`](09-commutingProd_sum.md#frag-facb0f0b)
+- [`exists_familyCoeff_eq_mul`](13-exists_familyCoeff_eq_mul.md#frag-ca930071)
 <!-- /frag:links -->
 
 <a id="frag-d9f97616"></a>
 ## 1 · `commutingProd_update` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=af3f3c629159 noted=af3f3c629159 -->

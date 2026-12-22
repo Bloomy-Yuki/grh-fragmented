@@ -40,15 +40,15 @@ content_hash: afe6290dcff1
 - [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/Spanning/RemainingTerms/Data.lean`](../Data.lean/README.md)
+- [`src/New/Spanning/Unfolding/TermStructure.lean`](../../Unfolding/TermStructure.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-01c52b27"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c3901e3fca9e noted=c3901e3fca9e -->
@@ -60,10 +60,7 @@ import New.Spanning.Unfolding.TermStructure
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-cf16dd59"></a>

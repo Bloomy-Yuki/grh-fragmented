@@ -43,10 +43,10 @@ content_hash: 7e6090ee95a5
 - [`ρ_γ`, `ρ_conjGal_γ_inv`](21-_-and-2-more.md#frag-1228ad33)
 
 **Used by:**
-- [`cocycle_commutator_γ`](29-cocycle_commutator_.md#frag-1d4a0619)
 - [`mem_reductionKer_of_mem_sahGroup`](../Count.lean/04-mem_reductionKer-and-3-more.md#frag-3b5a38fd) · `src/New/Congruences/Selmer/Count.lean`
-- [`span_image_sahGroup_eq_top`](32-span_image_sahGroup_eq_top.md#frag-532d8b30)
 - [`mem_conjDualHom_of_apply_eq`](../Mirror.lean/24-mem_conjDualHom_of_apply_eq.md#frag-def3904a) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`cocycle_commutator_γ`](29-cocycle_commutator_.md#frag-1d4a0619)
+- [`span_image_sahGroup_eq_top`](32-span_image_sahGroup_eq_top.md#frag-532d8b30)
 <!-- /frag:links -->
 
 <a id="frag-a80305f5"></a>

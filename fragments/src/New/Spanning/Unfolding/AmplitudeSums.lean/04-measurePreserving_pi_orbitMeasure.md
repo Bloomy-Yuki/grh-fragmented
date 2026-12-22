@@ -52,7 +52,7 @@ content_hash: 5f44daa256a2
 ## 1 · `measurePreserving_pi_orbitMeasure` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=09bf0766bc82 noted=09bf0766bc82 -->

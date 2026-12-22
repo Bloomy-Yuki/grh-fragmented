@@ -48,7 +48,7 @@ content_hash: ba36649406a6
 ## 1 · `of_eq_submatrix_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=92fd626a476c noted=92fd626a476c -->

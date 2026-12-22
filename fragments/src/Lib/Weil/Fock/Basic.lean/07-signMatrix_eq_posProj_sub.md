@@ -40,17 +40,17 @@ content_hash: 42b0f5386a39
 - [`posProj`](03-realVac-and-2-more.md#frag-c4bbd79c)
 
 **Used by:**
-- [`realMultiplier_mul_integral_eq_one`](20-realMultiplier_mul_integral_eq_one.md#frag-6fb48806)
 - [`posProj_eq`](../../../SiegelWeil/Tower/TestVector.lean/04-posProj_eq.md#frag-79f776c8) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
-- [`beta_mul_realVac`](11-beta_mul_realVac.md#frag-bfa5b820)
 - [`signMatrix_mulVec_framePoint`](../../../SiegelWeil/Tower/TestVector.lean/09-signMatrix_mulVec_framePoint.md#frag-f491afd9) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`beta_mul_realVac`](11-beta_mul_realVac.md#frag-bfa5b820)
+- [`realMultiplier_mul_integral_eq_one`](20-realMultiplier_mul_integral_eq_one.md#frag-6fb48806)
 <!-- /frag:links -->
 
 <a id="frag-1e7b8f8c"></a>
 ## 1 · `signMatrix_eq_posProj_sub` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=552bb6bad6e0 noted=552bb6bad6e0 -->

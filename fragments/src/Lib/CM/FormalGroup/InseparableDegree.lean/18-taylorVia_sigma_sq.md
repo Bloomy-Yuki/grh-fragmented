@@ -52,7 +52,7 @@ content_hash: edd77d3b35fb
 ## 1 · `taylorVia_sigma_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=274572881f53 noted=274572881f53 -->

@@ -43,8 +43,8 @@ content_hash: 6bd2f1a45446
 
 **Used by:**
 - [`IntegralPlace.setIntegral_eq_slab`](28-IntegralPlace.setIntegral_eq_slab.md#frag-668055a8)
-- [`heisenbergMeasure_eq_floorModulus`](../../../../New/Spanning/Frames/StandardLevel.lean/30-heisenbergMeasure_eq_floorModulus.md#frag-819db102) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`IntegralPlace.tendsto_average_skew`](30-IntegralPlace.tendsto_average_skew.md#frag-f9c38d53)
+- [`heisenbergMeasure_eq_floorModulus`](../../../../New/Spanning/Frames/StandardLevel.lean/30-heisenbergMeasure_eq_floorModulus.md#frag-819db102) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-fe11ebcd"></a>

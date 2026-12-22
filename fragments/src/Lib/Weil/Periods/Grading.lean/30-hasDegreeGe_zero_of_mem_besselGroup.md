@@ -45,20 +45,20 @@ content_hash: e497096a83f0
 - [`mem_besselGroup_iff`](29-mem_besselGroup_iff.md#frag-9763ce49)
 
 **Used by:**
+- [`agreesWithStringMap_mul_iff`](../BesselIntegral.lean/16-agreesWithStringMap_mul_iff.md#frag-e8b0f97b) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`constTerm_mul_of_mem_ratBessel`](../ConstantTerm.lean/29-constTerm_mul_of_mem_ratBessel.md#frag-5b75e61d) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`constTermAtStringMap_rat_mul`](../ConstantTerm.lean/34-constTermAtStringMap_rat_mul.md#frag-31132dde) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`hasDegreeGe_conj`](../Equivariant.lean/16-hasDegreeGe_conj.md#frag-46ce7340) · `src/Lib/Weil/Periods/Equivariant.lean`
-- [`constTerm_mul_of_mem_ratBessel`](../ConstantTerm.lean/29-constTerm_mul_of_mem_ratBessel.md#frag-5b75e61d) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`nonnegMaps_le_comap_ratSubst`](../Unfolding.lean/04-nonnegMaps_le_comap_ratSubst.md#frag-a1cb82f4) · `src/Lib/Weil/Periods/Unfolding.lean`
 - [`hasDegreeGe_zero_mul_stringMap_mul_sub`](52-hasDegreeGe_zero_mul_stringMap_mul_sub.md#frag-a4e0b7be)
+- [`nonnegMaps_le_comap_ratSubst`](../Unfolding.lean/04-nonnegMaps_le_comap_ratSubst.md#frag-a1cb82f4) · `src/Lib/Weil/Periods/Unfolding.lean`
 - [`hasDegreeGe_zero_ratCoordMatrixFin`](../../../../New/UpperBound/Seesaw/Frequency.lean/05-stringMapFin_stringProj-and-2-more.md#frag-e823e642) · `src/New/UpperBound/Seesaw/Frequency.lean`
-- [`agreesWithStringMap_mul_iff`](../BesselIntegral.lean/16-agreesWithStringMap_mul_iff.md#frag-e8b0f97b) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 <!-- /frag:links -->
 
 <a id="frag-f08cd2cb"></a>
 ## 1 · `hasDegreeGe_zero_of_mem_besselGroup` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=97e3f0967a12 noted=97e3f0967a12 -->

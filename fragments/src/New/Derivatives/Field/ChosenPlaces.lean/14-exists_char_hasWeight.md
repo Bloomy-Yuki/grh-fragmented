@@ -55,8 +55,8 @@ content_hash: 4b6d4213fd7e
 - [`chiMLocal_apply_eq_one_of_pow_q₁_eq_one`](11-chiMLocal_apply_eq_one_of_pow_q1_eq_one.md#frag-fbdb0ef3)
 
 **Used by:**
-- [`chiM`, `chiZero`](15-chiZero-and-1-more.md#frag-1e251fbd)
-- [`chiM_hasWeight`, `chiZero_hasWeight`](16-chiZero_hasWeight-and-1-more.md#frag-7d4830a3)
+- [`chiZero`, `chiM`](15-chiZero-and-1-more.md#frag-7278d9d3)
+- [`chiZero_hasWeight`, `chiM_hasWeight`](16-chiZero_hasWeight-and-1-more.md#frag-9f33ccb2)
 <!-- /frag:links -->
 
 <a id="frag-945ada89"></a>

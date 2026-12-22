@@ -46,7 +46,7 @@ content_hash: bd5048024127
 ## 1 · `instance : Nonempty (D.GridIndex z i j)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7bb08f09e264 noted=7bb08f09e264 -->

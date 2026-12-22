@@ -53,7 +53,7 @@ content_hash: a3b7691e0ef2
 ## 1 · `signMatrix_mul_frameAt_real` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0b2aa521c9e8 noted=0b2aa521c9e8 -->

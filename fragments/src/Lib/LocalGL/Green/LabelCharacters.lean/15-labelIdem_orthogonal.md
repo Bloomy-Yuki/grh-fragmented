@@ -47,7 +47,7 @@ content_hash: 3f9a880c8c82
 - [`isClassFunction_evalGL`](../../Shintani/CosetDescent.lean/05-Lift.hasCommonLift-and-4-more.md#frag-daf992b5) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 
 **Used by:**
-- [`tupleIdem_orthogonal`, `isCentralProj_tupleIdem`](19-isCentralProj_tupleIdem-and-2-more.md#frag-3c281b69)
+- [`isCentralProj_tupleIdem`, `tupleIdem_orthogonal`](19-isCentralProj_tupleIdem-and-2-more.md#frag-5e326609)
 <!-- /frag:links -->
 
 <a id="frag-f6cb4023"></a>

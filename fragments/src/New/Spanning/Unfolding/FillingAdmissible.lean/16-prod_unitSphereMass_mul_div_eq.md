@@ -51,7 +51,7 @@ content_hash: 5122b38eefd6
 ## 1 · `prod_unitSphereMass_mul_div_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b08ab5bc6a12 noted=b08ab5bc6a12 -->

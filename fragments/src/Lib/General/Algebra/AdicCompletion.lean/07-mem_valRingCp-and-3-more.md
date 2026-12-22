@@ -43,17 +43,17 @@ content_hash: b175c41afd17
 - [`valRingCp`](06-valRingCp.md#frag-c2af6b31)
 
 **Used by:**
-- [`New.Period.exists_norm_thetaBdR_mul_le`](../../../PadicHodge/Limit/TraceLimit.lean/02-New.Period.exists_norm_thetaBdR_mul_le.md#frag-02c41807) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`eventually_exists_coeff_eq_of_fixed`](../../../PadicHodge/Kisin/Charts.lean/49-eventually_exists_coeff_eq_of_fixed.md#frag-06aa09cb) · `src/Lib/PadicHodge/Kisin/Charts.lean`
-- [`toWittResidue_smul_of_isFrob`](../../../PadicHodge/PeriodRings/Ainf.lean/49-toWittResidue_smul_of_isFrob.md#frag-4973fc70) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`New.Period.exists_norm_thetaBdR_mul_le`](../../../PadicHodge/Limit/TraceLimit.lean/02-New.Period.exists_norm_thetaBdR_mul_le.md#frag-02c41807) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`exists_tilt_lift_of_character`](../../../PadicHodge/PeriodRings/Ainf.lean/07-exists_tilt_lift_of_character.md#frag-dfe82542) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`toWittResidue_smul_of_isFrob`](../../../PadicHodge/PeriodRings/Ainf.lean/49-toWittResidue_smul_of_isFrob.md#frag-4973fc70) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../../PadicComparison/CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-923c4a1d) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`eventually_coeff_smul_eq`](../../../PadicHodge/ArtinSchreierSequence.lean/04-eventually_coeff_smul_eq.md#frag-3f832322) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`z_dvd_sub`](../../../PadicHodge/Kisin/Bicommutant.lean/28-z_dvd_sub.md#frag-0f60d0d9) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
-- [`instance : IsAdicComplete (span {(p : OC)}) OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/23-instance-IsAdicComplete-span-p-OC-OC.md#frag-140b492c) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
+- [`exists_derivative_dvd_p_pow`](../../../PadicHodge/Kisin/KummerChartDeRham.lean/06-exists_derivative_dvd_p_pow.md#frag-48c69eab) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`instance : Fact ¬IsUnit (p : OC)`](../../../PadicHodge/PeriodRings/AxTheorem.lean/20-cyclotomicGp-and-1-more.md#frag-397cf9be) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`OC.exists_dvd_pow`](../../../PadicHodge/PeriodRings/AxTheorem.lean/21-OC.exists_dvd_pow.md#frag-3b1cb052) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
-- [`eventually_coeff_smul_eq`](../../../PadicHodge/ArtinSchreierSequence.lean/04-eventually_coeff_smul_eq.md#frag-3f832322) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
-- [`exists_derivative_dvd_p_pow`](../../../PadicHodge/Kisin/KummerChartDeRham.lean/06-exists_derivative_dvd_p_pow.md#frag-48c69eab) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
-- [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../../PadicComparison/CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-923c4a1d) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`instance : IsAdicComplete (span {(p : OC)}) OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/23-instance-IsAdicComplete-span-p-OC-OC.md#frag-140b492c) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-fe7682b9"></a>

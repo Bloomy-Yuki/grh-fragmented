@@ -49,7 +49,7 @@ content_hash: "199039e56487"
 ## 1 · `poincare_eq_poincareMap_comp` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=31c919976dd4 noted=31c919976dd4 -->

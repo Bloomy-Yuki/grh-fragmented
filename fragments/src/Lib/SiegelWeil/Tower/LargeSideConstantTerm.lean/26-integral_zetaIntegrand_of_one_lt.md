@@ -60,8 +60,8 @@ content_hash: 81ac746b7831
 - [`baseChange_mul_lineValue_eq_coneKernel_mul`](25-baseChange_mul_lineValue_eq_coneKernel_mul.md#frag-ec30778a)
 
 **Used by:**
-- [`exists_zetaIntegral`](30-exists_zetaIntegral.md#frag-4b98def3)
 - [`integral_zetaIntegrand_of_one_le`](27-integral_zetaIntegrand_of_one_le.md#frag-c305cf41)
+- [`exists_zetaIntegral`](30-exists_zetaIntegral.md#frag-4b98def3)
 <!-- /frag:links -->
 
 <a id="frag-e25eb527"></a>

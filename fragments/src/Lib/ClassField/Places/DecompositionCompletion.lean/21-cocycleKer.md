@@ -38,21 +38,21 @@ content_hash: dd4f26dddb5d
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
-- [`openCocycleKer`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/04-openCocycleKer.md#frag-21219cd7) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`mirrorForm_self_eq_zero`](../../../../New/Congruences/Selmer/Mirror.lean/18-mirrorForm_self_eq_zero.md#frag-2bf7897b) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`DiscreteModule.Z1.eq_zero_on_decompGroup`](../../GreenbergWiles/SelmerLevels.lean/06-DiscreteModule.Z1.eq_zero_on_decompGroup.md#frag-4e2265dc) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
-- [`card_allowedTorsion_le`](../../GreenbergWiles/RelationsModL.lean/14-card_allowedTorsion_le.md#frag-acfdfce3) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
-- [`finite_cocycles_unramified_outside`](../../GreenbergWiles/SelmerLevels.lean/08-finite_cocycles_unramified_outside.md#frag-cc5cbe23) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
-- [`New.OddPart.exists_detecting_points_mem_ker`](../../../Cyclotomic/OddSha.lean/09-New.OddPart.exists_detecting_points_mem_ker.md#frag-e1408b32) · `src/Lib/Cyclotomic/OddSha.lean`
 - [`eq_zero_on_decompGroup`](../../GaloisCohomology/TameSelmerCocycles.lean/08-eq_zero_on_decompGroup.md#frag-e885e7f4) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
+- [`card_allowedTorsion_le`](../../GreenbergWiles/RelationsModL.lean/14-card_allowedTorsion_le.md#frag-acfdfce3) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`DiscreteModule.Z1.eq_zero_on_decompGroup`](../../GreenbergWiles/SelmerLevels.lean/06-DiscreteModule.Z1.eq_zero_on_decompGroup.md#frag-4e2265dc) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`finite_cocycles_unramified_outside`](../../GreenbergWiles/SelmerLevels.lean/08-finite_cocycles_unramified_outside.md#frag-cc5cbe23) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`openCocycleKer`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/04-openCocycleKer.md#frag-21219cd7) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`New.OddPart.exists_detecting_points_mem_ker`](../../../Cyclotomic/OddSha.lean/09-New.OddPart.exists_detecting_points_mem_ker.md#frag-e1408b32) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`mirrorForm_self_eq_zero`](../../../../New/Congruences/Selmer/Mirror.lean/18-mirrorForm_self_eq_zero.md#frag-2bf7897b) · `src/New/Congruences/Selmer/Mirror.lean`
 <!-- /frag:links -->
 
 <a id="frag-0fcfb68b"></a>
 ## 1 · `cocycleKer` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0140bd222640 noted=0140bd222640 -->

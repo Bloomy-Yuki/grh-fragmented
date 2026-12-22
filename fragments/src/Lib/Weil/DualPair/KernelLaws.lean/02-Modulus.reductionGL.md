@@ -42,42 +42,42 @@ content_hash: 062593d69660
 - [`stdLevel.map`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-629b4e1c) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
+- [`Rows.exists_reductionGL_eq`](../../../ClassField/HeckeCharacter/TameModulus.lean/11-Rows.exists_reductionGL_eq.md#frag-d525d4e7) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`Rows.reductionGL_liftMod`, `Rows.reductionGL_surjective`](../../../ClassField/HeckeCharacter/TameModulus.lean/13-Rows.reductionGL_liftMod-and-1-more.md#frag-1c731449) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
-- [`SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_mem_stdLevel_of_notMem`](../../../SiegelWeil/RallisInner/SharpData.lean/19-SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_mem_stdLevel.md#frag-1ef70bd1) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`modKernel_mul_stdLevel_left`](10-modKernel_mul_stdLevel_left.md#frag-20da2cc7)
-- [`SiegelWeil.isSharpFn_of_mul_eq_one`](../../../SiegelWeil/RallisInner/SharpData.lean/22-SiegelWeil.isSharpFn_of_mul_eq_one.md#frag-2686e27a) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`DividedSplitting.algFormRep_conj_block_eq_self`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/14-DividedSplitting.algFormRep_conj_block_eq_self.md#frag-3471d0cb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`pairWeil_modDatum_single`](../../Seesaw.lean/03-pairWeil_modDatum_single.md#frag-508bbb2e) · `src/Lib/Weil/Seesaw.lean`
-- [`integral_modKernel_stackedDetProd`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/21-integral_modKernel_stackedDetProd.md#frag-5d42a59d) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`mul_modKernel_mem_rapidOfLevel`](../HolomorphicData.lean/11-mul_modKernel_mem_rapidOfLevel.md#frag-5fc926cc) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
-- [`norm_schur_inv_cols_le_weylGauge`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/13-norm_schur_inv_cols_le_weylGauge.md#frag-68be0f2d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`Modulus.levelOfSubgroup`](../../../ClassField/HeckeCharacter/TameModulus.lean/14-Modulus.levelOfSubgroup.md#frag-692a6cb3) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
-- [`Rows.reductionGL_map_modulusResidue`](../../../General/Algebra/LevelModulus.lean/09-Rows.reductionGL_map_modulusResidue.md#frag-754b6287) · `src/Lib/General/Algebra/LevelModulus.lean`
-- [`stdClassSum_gramForm_kernelVector_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/07-stdClassSum_gramForm_kernelVector_eq_zero.md#frag-7c6eb888) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`SiegelWeil.IsSharpFn.eq_zero_or_eq_zero`](../../../SiegelWeil/RallisInner/SharpData.lean/17-SiegelWeil.IsSharpFn.eq_zero_or_eq_zero.md#frag-80b4d8a2) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`pairWeil_modDatum_stdLevel`](09-pairWeil_modDatum_stdLevel.md#frag-860d28c1)
-- [`modKernel_mul_of_reductionGL_eq_one`](../HolomorphicData.lean/09-modKernel_mul_of_reductionGL_eq_one.md#frag-8c32eeb2) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
-- [`SiegelWeil.IsSharpFn.isPrimitiveMatrix`](../../../SiegelWeil/RallisInner/SharpData.lean/16-SiegelWeil.IsSharpFn.isPrimitiveMatrix.md#frag-8ce58332) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`Modulus.principalLevel_le_levelOfSubgroup`](../../../ClassField/HeckeCharacter/TameModulus.lean/15-Modulus.principalLevel_le_levelOfSubgroup.md#frag-dd2d0da0) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`Modulus.mem_principalLevel_iff`](../../../ClassField/HeckeCharacter/TameModulus.lean/17-Modulus.stdLevelIndex_levelOfSubgroup-and-1-more.md#frag-b81869a4) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`AutChar.HasWeight.apply_det_eq_charOfTamePart`](../../../ClassField/HeckeCharacter/TameModulus.lean/20-AutChar.HasWeight.apply_det_eq_charOfTamePart.md#frag-d41fc52b) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`apply_det`](../../../ClassField/HeckeCharacter/TameModulus.lean/22-apply_det.md#frag-f7b5d7e3) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`Rows.reductionGL_map_modulusResidue`](../../../General/Algebra/LevelModulus.lean/09-Rows.reductionGL_map_modulusResidue.md#frag-754b6287) · `src/Lib/General/Algebra/LevelModulus.lean`
+- [`SiegelWeil.IsSharpFn`](../../../SiegelWeil/RallisInner/SharpData.lean/15-SiegelWeil.IsSharpFn.md#frag-f4234bb5) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`SiegelWeil.IsSharpFn.isPrimitiveMatrix`](../../../SiegelWeil/RallisInner/SharpData.lean/16-SiegelWeil.IsSharpFn.isPrimitiveMatrix.md#frag-8ce58332) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`SiegelWeil.IsSharpFn.eq_zero_or_eq_zero`](../../../SiegelWeil/RallisInner/SharpData.lean/17-SiegelWeil.IsSharpFn.eq_zero_or_eq_zero.md#frag-d3a431f8) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_mem_stdLevel_of_notMem`](../../../SiegelWeil/RallisInner/SharpData.lean/19-SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_mem_stdLevel.md#frag-1ef70bd1) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`SiegelWeil.isSharpFn_of_mul_eq_one`](../../../SiegelWeil/RallisInner/SharpData.lean/22-SiegelWeil.isSharpFn_of_mul_eq_one.md#frag-2686e27a) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`modKernel_mul_of_reductionGL_eq_one`](../HolomorphicData.lean/09-modKernel_mul_of_reductionGL_eq_one.md#frag-8c32eeb2) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
+- [`mul_modKernel_mem_rapidFunctions`](../HolomorphicData.lean/10-mul_modKernel_mem_rapidFunctions.md#frag-fee57dcb) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
+- [`mul_modKernel_mem_rapidOfLevel`](../HolomorphicData.lean/11-mul_modKernel_mem_rapidOfLevel.md#frag-5fc926cc) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
+- [`Modulus.factor_reductionGL`](03-Modulus.factor_reductionGL.md#frag-c95cb9b6)
+- [`pairWeil_modDatum_stdLevel`](09-pairWeil_modDatum_stdLevel.md#frag-d7a990b2)
+- [`modKernel_mul_stdLevel_left`](10-modKernel_mul_stdLevel_left.md#frag-20da2cc7)
+- [`modKernel_mul_stdLevel_right`](11-modKernel_mul_stdLevel_right.md#frag-c9ef8aa9)
+- [`pairWeil_modDatum_single`](../../Seesaw.lean/03-pairWeil_modDatum_single.md#frag-79baf6de) · `src/Lib/Weil/Seesaw.lean`
 - [`diagonalPeriodForm_tupleAction`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/11-diagonalPeriodForm_tupleAction.md#frag-bab14e72) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`IsPathDatum.sum_lastPathPairing_mul_level`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/34-IsPathDatum.sum_lastPathPairing_mul_level.md#frag-bd14faa0) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`Modulus.factor_reductionGL`](03-Modulus.factor_reductionGL.md#frag-c95cb9b6)
-- [`modKernel_mul_stdLevel_right`](11-modKernel_mul_stdLevel_right.md#frag-c9ef8aa9)
-- [`AutChar.HasWeight.apply_det_eq_charOfTamePart`](../../../ClassField/HeckeCharacter/TameModulus.lean/20-AutChar.HasWeight.apply_det_eq_charOfTamePart.md#frag-d41fc52b) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
-- [`Rows.exists_reductionGL_eq`](../../../ClassField/HeckeCharacter/TameModulus.lean/11-Rows.exists_reductionGL_eq.md#frag-d525d4e7) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
-- [`stdClassSum_period_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/13-stdClassSum_period_eq_zero.md#frag-db9e39b2) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`Modulus.principalLevel_le_levelOfSubgroup`](../../../ClassField/HeckeCharacter/TameModulus.lean/15-Modulus.principalLevel_le_levelOfSubgroup.md#frag-dd2d0da0) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`integral_modKernel_stackedDetProd`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/21-integral_modKernel_stackedDetProd.md#frag-5d42a59d) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`norm_schur_inv_cols_le_weylGauge`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/13-norm_schur_inv_cols_le_weylGauge.md#frag-68be0f2d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`stdClassSum_rowStabilizer_eq`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/17-stdClassSum_rowStabilizer_eq.md#frag-de0124a1) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
-- [`SiegelWeil.IsSharpFn`](../../../SiegelWeil/RallisInner/SharpData.lean/15-SiegelWeil.IsSharpFn.md#frag-f4234bb5) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`apply_det`](../../../ClassField/HeckeCharacter/TameModulus.lean/22-apply_det.md#frag-f7b5d7e3) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
-- [`mul_modKernel_mem_rapidFunctions`](../HolomorphicData.lean/10-mul_modKernel_mem_rapidFunctions.md#frag-fee57dcb) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
+- [`stdClassSum_gramForm_kernelVector_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/07-stdClassSum_gramForm_kernelVector_eq_zero.md#frag-d76b5a65) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`stdClassSum_period_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/13-stdClassSum_period_eq_zero.md#frag-ffd45bbb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`DividedSplitting.algFormRep_conj_block_eq_self`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/14-DividedSplitting.algFormRep_conj_block_eq_self.md#frag-3471d0cb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-36880f64"></a>
 ## 1 · `Modulus.reductionGL` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d10ad1fb7fe1 noted=d10ad1fb7fe1 -->

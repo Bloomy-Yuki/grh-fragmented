@@ -39,15 +39,15 @@ content_hash: 97388536b60d
 - [`ClosurePlace`, `Ω`, `DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`](../../../ClassField/GreenbergWiles/SelmerLevels.lean/README.md)
+- [`src/Lib/Cyclotomic/Stickelberger.lean`](../../Stickelberger.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-8742a954"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=37af4c780fb4 noted=37af4c780fb4 -->
@@ -59,10 +59,7 @@ import Lib.Cyclotomic.Stickelberger
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-fba64dcf"></a>

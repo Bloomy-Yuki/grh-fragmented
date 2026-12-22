@@ -38,21 +38,21 @@ content_hash: 19c33a4d1c2c
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`sum_inv_det_hyperplaneGroup_eq_zero`](13-sum_inv_det_hyperplaneGroup_eq_zero.md#frag-05a3f30a)
-- [`sum_formAction_mulSingle_eq_zero`](74-sum_formAction_mulSingle_eq_zero.md#frag-304a20b7)
-- [`exists_leftMul_eq_and_blockAction_eq`](79-exists_leftMul_eq_and_blockAction_eq.md#frag-40f13c30)
 - [`mem_hyperplaneGroup`](11-mem_hyperplaneGroup.md#frag-859f7cf0)
 - [`instance [Finite k] (l : r → k) : Fintype (hyperplaneGroup…`](12-instance-Finite-k-l-r-k-Fintype-hyperplaneGroup.md#frag-b1ab1708)
-- [`descentPairing_eq_zero_of_not_hasIntegralBlockRatio`](80-descentPairing_eq_zero_of_not_hasIntegralBlockRatio.md#frag-d74da50c)
-- [`sum_blockAction_eq_zero`](78-sum_blockAction_eq_zero.md#frag-eb85a249)
+- [`sum_inv_det_hyperplaneGroup_eq_zero`](13-sum_inv_det_hyperplaneGroup_eq_zero.md#frag-065baf54)
 - [`coeff_hyperplaneSum_eq_ite`](14-coeff_hyperplaneSum_eq_ite.md#frag-fd854c49)
+- [`sum_formAction_mulSingle_eq_zero`](74-sum_formAction_mulSingle_eq_zero.md#frag-304a20b7)
+- [`sum_blockAction_eq_zero`](78-sum_blockAction_eq_zero.md#frag-eb85a249)
+- [`exists_leftMul_eq_and_blockAction_eq`](79-exists_leftMul_eq_and_blockAction_eq.md#frag-40f13c30)
+- [`descentPairing_eq_zero_of_not_hasIntegralBlockRatio`](80-descentPairing_eq_zero_of_not_hasIntegralBlockRatio.md#frag-d74da50c)
 <!-- /frag:links -->
 
 <a id="frag-6cb34dbf"></a>
 ## 1 · `hyperplaneGroup` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f1bac48948de noted=f1bac48948de -->

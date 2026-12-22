@@ -45,16 +45,16 @@ content_hash: d82925c17c99
 - [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 
 **Used by:**
-- [`IsFrameSet.encard_le_of_le_termLattice`](../FramesOverLattice.lean/16-IsFrameSet.encard_le_of_le_termLattice.md#frag-1a36d844) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
-- [`IsLift.exists_conjTranspose_framePartX₀_mul_eq_neg`](21-IsLift.exists_conjTranspose_framePartX0_mul_eq_neg.md#frag-2d1fd0f0)
 - [`exists_isLift`](18-exists_isLift.md#frag-82329421)
+- [`IsLift.exists_conjTranspose_framePartX₀_mul_eq_neg`](21-IsLift.exists_conjTranspose_framePartX0_mul_eq_neg.md#frag-2d1fd0f0)
+- [`IsFrameSet.encard_le_of_le_termLattice`](../FramesOverLattice.lean/16-IsFrameSet.encard_le_of_le_termLattice.md#frag-1a36d844) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-89cfd7e4"></a>
 ## 1 · `IsLift` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=25af8052dad7 noted=25af8052dad7 -->

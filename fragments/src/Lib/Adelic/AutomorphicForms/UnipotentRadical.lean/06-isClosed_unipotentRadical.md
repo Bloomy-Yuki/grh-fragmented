@@ -47,7 +47,7 @@ content_hash: c0facbd9202d
 ## 1 · `isClosed_unipotentRadical` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f529914ce853 noted=f529914ce853 -->

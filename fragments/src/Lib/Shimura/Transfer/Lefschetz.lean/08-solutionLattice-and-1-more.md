@@ -42,14 +42,14 @@ content_hash: ce015ebc7391
 - [`realVecAction`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-99437a9c) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
-- [`IsFixedPair.conj`](11-IsFixedPair.conj.md#frag-47f9bc99)
-- [`Model.point_mem_range_of_class_eq`](19-Model.point_mem_range_of_class_eq.md#frag-630eab68)
-- [`isLevelIso_act_iff`](14-isLevelIso_act_iff.md#frag-6e1756cd)
 - [`frameLattice_le_solutionLattice_and_card`](09-frameLattice_le_solutionLattice_and_card.md#frag-762abc35)
-- [`Model.isNullHecke_of_isNullFamily`](25-Model.isNullHecke_of_isNullFamily.md#frag-7e224adb)
 - [`IsFixedPair`](10-IsFixedPair.md#frag-97d1cfbf)
+- [`IsFixedPair.conj`](11-IsFixedPair.conj.md#frag-47f9bc99)
 - [`existsUnique_isFixedPair`](12-existsUnique_isFixedPair.md#frag-d576fd31)
+- [`isLevelIso_act_iff`](14-isLevelIso_act_iff.md#frag-6e1756cd)
+- [`Model.point_mem_range_of_class_eq`](19-Model.point_mem_range_of_class_eq.md#frag-630eab68)
 - [`Model.bijOn_points_setOf_class_eq`](24-Model.bijOn_points_setOf_class_eq.md#frag-e17a16f8)
+- [`Model.isNullHecke_of_isNullFamily`](25-Model.isNullHecke_of_isNullFamily.md#frag-7e224adb)
 - [`eval_one_localTerm`](13-eval_one_localTerm.md#frag-85c09946)
 - [`Model.exists_isFixedPair_of_point_eq`](20-Model.exists_isFixedPair_of_point_eq.md#frag-c521fab5)
 <!-- /frag:links -->

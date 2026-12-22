@@ -38,9 +38,9 @@ content_hash: 14f648da11d2
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`thetaShift_thetaProduct`](06-thetaShift_thetaProduct.md#frag-2afd412b)
-- [`riemann_relation`](08-riemann_relation.md#frag-36896159)
+- [`thetaShift_thetaProduct`](06-thetaShift_thetaProduct.md#frag-3633e2bb)
 - [`thetaShift_periodPoint_thetaProduct`](07-thetaShift_periodPoint_thetaProduct.md#frag-e3ee192f)
+- [`riemann_relation`](08-riemann_relation.md#frag-e70adafb)
 - [`mul_sizeAt_le_inf_mul_thetaNorm_pow`](10-mul_sizeAt_le_inf_mul_thetaNorm_pow.md#frag-ee790891)
 <!-- /frag:links -->
 

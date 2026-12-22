@@ -43,18 +43,18 @@ content_hash: 97507c7b2b85
 - [`latticePlus`, `latticeMinus`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-2486e290) · `src/Lib/Weil/Periods/PointLattice.lean`
 
 **Used by:**
-- [`LatticeSplitsAt.conj_scalarFin_mem`](07-LatticeSplitsAt.conj_scalarFin_mem.md#frag-001b290e)
-- [`SpansLattice.hasLatticeBounds_or_latticeSplitsAt`](10-SpansLattice.hasLatticeBounds_or_latticeSplitsAt.md#frag-21b82a21)
-- [`LatticeSplitsAt.idem_smul_sub_stringProj_mem`](05-LatticeSplitsAt.idem_smul_sub_stringProj_mem.md#frag-2a65e80f)
-- [`latticeSplitsAt_of_generates`](09-latticeSplitsAt_of_generates.md#frag-7a0e5a06)
 - [`LatticeSplitsAt.conj`](03-LatticeSplitsAt.conj.md#frag-815706d4)
+- [`LatticeSplitsAt.idem_smul_sub_stringProj_mem`](05-LatticeSplitsAt.idem_smul_sub_stringProj_mem.md#frag-2a65e80f)
+- [`LatticeSplitsAt.conj_scalarFin_mem`](07-LatticeSplitsAt.conj_scalarFin_mem.md#frag-001b290e)
+- [`latticeSplitsAt_of_generates`](09-latticeSplitsAt_of_generates.md#frag-7a0e5a06)
+- [`SpansLattice.hasLatticeBounds_or_latticeSplitsAt`](10-SpansLattice.hasLatticeBounds_or_latticeSplitsAt.md#frag-21b82a21)
 <!-- /frag:links -->
 
 <a id="frag-9a76bd48"></a>
 ## 1 · `LatticeSplitsAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5266a0167ec5 noted=5266a0167ec5 -->

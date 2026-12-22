@@ -47,7 +47,7 @@ content_hash: a650f023e4ec
 ## 1 · `IsInfinitesimal.eq_zero_of_nsmul_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d14ee82ba20a noted=d14ee82ba20a -->

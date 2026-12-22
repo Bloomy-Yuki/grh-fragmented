@@ -46,7 +46,7 @@ content_hash: 96a54af13d35
 ## 1 · `relationMatrix_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=013ef99671a0 noted=013ef99671a0 -->

@@ -23,7 +23,7 @@
 | 11 | [`sum_coeff_tupleIdem_radicalHom`](11-sum_coeff_tupleIdem_radicalHom.md) | lemma | 226–250 | — | — | ⬜ | *not described yet* |
 | 12 | [`isCuspidalAt_convIndicator_tupleIdem`](12-isCuspidalAt_convIndicator_tupleIdem.md) | theorem | 253–291 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TestFunction.lean](../TestFunction.lean/README.md) · [LabelCharacters.lean](../../../LocalGL/Green/LabelCharacters.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/TraceFormula/TestFunction.lean`](../TestFunction.lean/README.md) · [`src/Lib/LocalGL/Green/LabelCharacters.lean`](../../../LocalGL/Green/LabelCharacters.lean/README.md)
 
-**Used by files:** [EqualMultiplicities.lean](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/README.md)
+**Used by files:** [`src/New/Spanning/Multiplicities/EqualMultiplicities.lean`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/README.md)
 <!-- /frag:index -->

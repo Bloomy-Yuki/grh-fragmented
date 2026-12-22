@@ -50,7 +50,7 @@ content_hash: 4b0abdabfcbb
 ## 1 · `frameImage_sub_mul_adjugate_apply_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=373c437b2a52 noted=373c437b2a52 -->

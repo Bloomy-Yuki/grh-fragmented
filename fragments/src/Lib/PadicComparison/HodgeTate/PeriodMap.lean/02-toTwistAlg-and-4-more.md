@@ -48,9 +48,9 @@ content_hash: d96ea1a9fc1b
 
 **Used by:**
 - [`map_J_tensorAction_eq_pull`](../../CrystallineFrobenius.lean/16-map_J_tensorAction_eq_pull.md#frag-d7f2a486) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`IsPadicPeriodMap`](03-IsPadicPeriodMap.md#frag-fc0f1a30)
 - [`exists_period_map`](05-exists_period_map.md#frag-372d0bf1)
 - [`New.Variety.exists_hasHodgeTateWeight`](06-New.Variety.exists_hasHodgeTateWeight.md#frag-f01d5b29)
-- [`IsPadicPeriodMap`](03-IsPadicPeriodMap.md#frag-fc0f1a30)
 - [`coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed`](04-coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed.md#frag-9f227d75)
 <!-- /frag:links -->
 

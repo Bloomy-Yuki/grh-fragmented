@@ -58,7 +58,7 @@ content_hash: d28fb88be037
 ## 1 · `isVacuum_finVac` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=56a7797803b5 noted=56a7797803b5 -->

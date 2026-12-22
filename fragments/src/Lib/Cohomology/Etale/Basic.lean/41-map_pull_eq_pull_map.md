@@ -41,24 +41,24 @@ content_hash: 78533135ef59
 - [`Comparison.pull`](04-CoeffAction-and-9-more.md#frag-afb04ac7)
 
 **Used by:**
-- [`isBijective_of_fibres`](../BijectiveComparisons.lean/41-isBijective_of_fibres.md#frag-25d8ce2e) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`exists_period_map`](../../../PadicComparison/HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
-- [`smul_grothendieckSymbol_eq_fractionClass`](../../Hodge/GrothendieckSymbol.lean/18-smul_grothendieckSymbol_eq_fractionClass.md#frag-5322a0ce) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`HasUniversalPoints.isCohomEquiv_incl_iff`](../BijectiveComparisons.lean/46-HasUniversalPoints.isCohomEquiv_incl_iff.md#frag-646458a3) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`bijectiveUpTo_of_cech_pred`](../BijectiveComparisons.lean/40-bijectiveUpTo_of_cech_pred.md#frag-813bee78) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`HodgeH.baseChange_map`](../../Hodge/Site.lean/24-HodgeH.baseChange_map.md#frag-82ae20dd) · `src/Lib/Cohomology/Hodge/Site.lean`
-- [`ellAdicPull_frobEnd`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/04-ellAdicPull_frobEnd.md#frag-d14c29e4) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
-- [`map_J_tensorAction_eq_pull`](../../../PadicComparison/CrystallineFrobenius.lean/16-map_J_tensorAction_eq_pull.md#frag-d7f2a486) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`Theory.onElements`](../../TorsionTheories.lean/34-Theory.onElements.md#frag-e8a6de4e) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`New.Variety.exists_hasHodgeTateWeight`](../../../PadicComparison/HodgeTate/PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-f01d5b29) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`isBijective_of_fibres`](../BijectiveComparisons.lean/41-isBijective_of_fibres.md#frag-25d8ce2e) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`HasUniversalPoints.isCohomEquiv_incl_iff`](../BijectiveComparisons.lean/46-HasUniversalPoints.isCohomEquiv_incl_iff.md#frag-646458a3) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`bijectiveUpTo_congr`](../BijectiveComparisons.lean/48-bijectiveUpTo_congr.md#frag-f89e58c4) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`smul_grothendieckSymbol_eq_fractionClass`](../../Hodge/GrothendieckSymbol.lean/18-smul_grothendieckSymbol_eq_fractionClass.md#frag-5322a0ce) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`HodgeH.baseChange_map`](../../Hodge/Site.lean/24-HodgeH.baseChange_map.md#frag-82ae20dd) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`Theory.onElements`](../../TorsionTheories.lean/34-Theory.onElements.md#frag-e8a6de4e) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`map_J_tensorAction_eq_pull`](../../../PadicComparison/CrystallineFrobenius.lean/16-map_J_tensorAction_eq_pull.md#frag-d7f2a486) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`exists_period_map`](../../../PadicComparison/HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`New.Variety.exists_hasHodgeTateWeight`](../../../PadicComparison/HodgeTate/PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-f01d5b29) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`ellAdicPull_frobEnd`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/04-ellAdicPull_frobEnd.md#frag-d14c29e4) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 <!-- /frag:links -->
 
 <a id="frag-9fdbbfc1"></a>
 ## 1 · `map_pull_eq_pull_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=88e3f6734ec7 noted=88e3f6734ec7 -->

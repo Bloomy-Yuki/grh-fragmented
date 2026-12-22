@@ -46,9 +46,9 @@ content_hash: 0ce5d918688f
 - [`unimodularRow_map`](29-unimodularRow_map.md#frag-bc457bbc)
 
 **Used by:**
-- [`exists_isTodaCancellation_etaClass_of_squares`](../TiltedLineFormula.lean/22-exists_isTodaCancellation_etaClass_of_squares.md#frag-00776d78) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`map_etaClass_eq_zero_of_coboundary`](47-map_etaClass_eq_zero_of_coboundary.md#frag-00bd5423)
 - [`etaClass`](40-etaClass-and-1-more.md#frag-20ad7154)
+- [`map_etaClass_eq_zero_of_coboundary`](47-map_etaClass_eq_zero_of_coboundary.md#frag-00bd5423)
+- [`exists_isTodaCancellation_etaClass_of_squares`](../TiltedLineFormula.lean/22-exists_isTodaCancellation_etaClass_of_squares.md#frag-a8a5a4b1) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`exists_isTodaCancellation_etaClass`](../TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-904cf6bb) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 <!-- /frag:links -->
 
@@ -56,7 +56,7 @@ content_hash: 0ce5d918688f
 ## 1 · `cocycle` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=56d20ffd2280 noted=56d20ffd2280 -->

@@ -57,7 +57,7 @@ content_hash: 5b27b3f60fd2
 ## 1 · `isRegularHecke_pow_succ_of_strictlyDominantAt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=de551f0cab55 noted=de551f0cab55 -->

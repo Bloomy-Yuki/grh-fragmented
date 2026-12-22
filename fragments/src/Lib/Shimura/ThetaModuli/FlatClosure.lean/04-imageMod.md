@@ -38,20 +38,20 @@ content_hash: 8dde51450a96
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsCutOut.map_cofactorForm_mem`](13-IsCutOut.map_cofactorForm_mem.md#frag-1adca9fe)
-- [`eq_map_and_flat_of_isCutOut`](17-eq_map_and_flat_of_isCutOut.md#frag-1c69b230)
-- [`exists_independent_monomials`](10-exists_independent_monomials.md#frag-2a2f6d48)
-- [`IsCutOut.ncard_diff_leadingExponents_le`](15-IsCutOut.ncard_diff_leadingExponents_le.md#frag-33c2bff0)
-- [`eq_zero_of_ncard_le_finrank`](09-eq_zero_of_ncard_le_finrank.md#frag-7d371ee5)
 - [`IsCutOut`](05-IsCutOut.md#frag-9e81f47f)
 - [`imageMod_homogeneousSubmodule_eq`](08-imageMod_homogeneousSubmodule_eq.md#frag-e68219c5)
+- [`eq_zero_of_ncard_le_finrank`](09-eq_zero_of_ncard_le_finrank.md#frag-7d371ee5)
+- [`exists_independent_monomials`](10-exists_independent_monomials.md#frag-2a2f6d48)
+- [`IsCutOut.map_cofactorForm_mem`](13-IsCutOut.map_cofactorForm_mem.md#frag-1adca9fe)
+- [`IsCutOut.ncard_diff_leadingExponents_le`](15-IsCutOut.ncard_diff_leadingExponents_le.md#frag-33c2bff0)
+- [`eq_map_and_flat_of_isCutOut`](17-eq_map_and_flat_of_isCutOut.md#frag-1c69b230)
 <!-- /frag:links -->
 
 <a id="frag-e779ed56"></a>
 ## 1 · `imageMod` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c33c8e25317f noted=c33c8e25317f -->

@@ -59,13 +59,13 @@ content_hash: a257c74378c8
 - [`New.GaloisRep.isGoodAt_hasJumpsAt_of_trace_eq_sub`](04-New.GaloisRep.isGoodAt_hasJumpsAt_of_trace_eq_sub.md#frag-a90e7198)
 
 **Used by:**
-- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-145e1124) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`Isotypic.exists_attached`](27-Isotypic.exists_attached.md#frag-1e9bef50)
-- [`isRepOfType_of_hasProductLabel`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/20-isRepOfType_of_hasProductLabel.md#frag-4db5655f) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`isRoot_hecke_chain`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/12-isRoot_hecke_chain.md#frag-6cd131bf) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 - [`GaloisRep.Attached.local_global_of_eigencharacter_of_unramified`](../../LocalGlobal/IwahoriCompatibility.lean/12-GaloisRep.Attached.local_global_of_eigencharacter_of_unramif.md#frag-c5e4acc0) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`exists_isMainSummand_descentPair`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-145e1124) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one`](../../LocalGlobal/LabelCompatibility.lean/14-New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one.md#frag-f82f84b6) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`Isotypic.exists_attached`](27-Isotypic.exists_attached.md#frag-1e9bef50)
+- [`isRoot_hecke_chain`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/12-isRoot_hecke_chain.md#frag-6cd131bf) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
+- [`isRepOfType_of_hasProductLabel`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/20-isRepOfType_of_hasProductLabel.md#frag-4db5655f) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`exists_isMainSummand_descentPair`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-f5c011d5"></a>

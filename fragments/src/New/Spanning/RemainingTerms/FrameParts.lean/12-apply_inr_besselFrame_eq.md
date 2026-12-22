@@ -51,7 +51,7 @@ content_hash: 06cf81daa26c
 ## 1 · `apply_inr_besselFrame_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8dc4ddfad132 noted=8dc4ddfad132 -->

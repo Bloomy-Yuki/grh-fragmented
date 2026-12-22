@@ -55,8 +55,8 @@ content_hash: 0dba8a10dc52
 - [`IsOrthogonalBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa) · `src/New/Spanning/Frames/Lengths.lean`
 
 **Used by:**
-- [`lintegral_heisenbergMeasure_inv_depth_le`](26-lintegral_heisenbergMeasure_inv_depth_le.md#frag-a3bd82cc)
 - [`floorMassLe_depth_pow`](12-floorMassLe_depth_pow.md#frag-d7f171e1)
+- [`lintegral_heisenbergMeasure_inv_depth_le`](26-lintegral_heisenbergMeasure_inv_depth_le.md#frag-a3bd82cc)
 <!-- /frag:links -->
 
 <a id="frag-ee4f7cfe"></a>

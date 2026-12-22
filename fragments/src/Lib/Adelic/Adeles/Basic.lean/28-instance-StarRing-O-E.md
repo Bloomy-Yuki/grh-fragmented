@@ -45,7 +45,7 @@ content_hash: c1eaab216e2b
 ## 1 · `instance : StarRing (𝓞 E)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9d4253b4770c noted=9d4253b4770c -->

@@ -51,8 +51,8 @@ content_hash: 3a2e4871e50e
 
 **Used by:**
 - [`IsFillingData.exists_injective_mem_besselU_and_isIntegralOff`](../../MainTerm/GlobalToLocal.lean/27-IsFillingData.exists_injective_mem_besselU_and_isIntegralOff.md#frag-01ed0471) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`mem_reducedImage_besselU_iff_exists_termsOver`](48-mem_reducedImage_besselU_iff_exists_termsOver.md#frag-022e8d1c)
 - [`amplitudeSum_besselU_mul`](../AmplitudeSums.lean/35-amplitudeSum_besselU_mul.md#frag-e94ddbc3) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`mem_reducedImage_besselU_iff_exists_termsOver`](48-mem_reducedImage_besselU_iff_exists_termsOver.md#frag-022e8d1c)
 <!-- /frag:links -->
 
 <a id="frag-209d9a98"></a>

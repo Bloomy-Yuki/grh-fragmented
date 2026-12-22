@@ -40,26 +40,26 @@ content_hash: e32eb1538551
 - [`scaledBesselLength`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-70d6529b) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
-- [`tsum_classCutoff_mul_inv_pow_le`](13-tsum_classCutoff_mul_inv_pow_le.md#frag-233c7f82)
-- [`tsum_lintegral_classCutoff_mul_majorant_le`](21-tsum_lintegral_classCutoff_mul_majorant_le.md#frag-27a6341d)
-- [`tsum_amplitudeMajorant_lt_top`](25-tsum_amplitudeMajorant_lt_top.md#frag-2b837d19)
-- [`enorm_besselKernel_sub_cut_le`](18-enorm_besselKernel_sub_cut_le.md#frag-2f77e532)
-- [`exists_tsum_classCutoff_mul_prod_enorm_le`](24-exists_tsum_classCutoff_mul_prod_enorm_le.md#frag-3d2adbbd)
-- [`pow_mul_prod_enorm_le_majorant`](16-pow_mul_prod_enorm_le_majorant.md#frag-4410fcd8)
-- [`le_scaledBesselLengthProd_mul`](14-le_scaledBesselLengthProd_mul.md#frag-4f73b27a)
-- [`pow_mul_prod_enorm_le_bound`](17-pow_mul_prod_enorm_le_bound.md#frag-868641c0)
-- [`le_scaledBesselLengthProd_pow_mul`](23-le_scaledBesselLengthProd_pow_mul.md#frag-9e3ea961)
-- [`tsum_lintegral_enorm_besselKernel_sub_cut_le`](26-tsum_lintegral_enorm_besselKernel_sub_cut_le.md#frag-9ec2bf72)
-- [`tsum_classCutoff_mul_const_mul_inv_pow_le`](20-tsum_classCutoff_mul_const_mul_inv_pow_le.md#frag-dc852705)
-- [`pow_mul_pow_mul_prod_enorm_le`](15-pow_mul_pow_mul_prod_enorm_le.md#frag-dddaf988)
 - [`one_le_scaledBesselLengthProd`, `scaledBesselLength_le_scaledBesselLengthProd`](12-one_le_scaledBesselLengthProd-and-1-more.md#frag-eaf854be)
+- [`tsum_classCutoff_mul_inv_pow_le`](13-tsum_classCutoff_mul_inv_pow_le.md#frag-fbf08de3)
+- [`le_scaledBesselLengthProd_mul`](14-le_scaledBesselLengthProd_mul.md#frag-bc5ee8e4)
+- [`pow_mul_pow_mul_prod_enorm_le`](15-pow_mul_pow_mul_prod_enorm_le.md#frag-e338b452)
+- [`pow_mul_prod_enorm_le_majorant`](16-pow_mul_prod_enorm_le_majorant.md#frag-4410fcd8)
+- [`pow_mul_prod_enorm_le_bound`](17-pow_mul_prod_enorm_le_bound.md#frag-868641c0)
+- [`enorm_besselKernel_sub_cut_le`](18-enorm_besselKernel_sub_cut_le.md#frag-2f77e532)
+- [`tsum_classCutoff_mul_const_mul_inv_pow_le`](20-tsum_classCutoff_mul_const_mul_inv_pow_le.md#frag-dc852705)
+- [`tsum_lintegral_classCutoff_mul_majorant_le`](21-tsum_lintegral_classCutoff_mul_majorant_le.md#frag-62458eb8)
+- [`le_scaledBesselLengthProd_pow_mul`](23-le_scaledBesselLengthProd_pow_mul.md#frag-9e3ea961)
+- [`exists_tsum_classCutoff_mul_prod_enorm_le`](24-exists_tsum_classCutoff_mul_prod_enorm_le.md#frag-3d2adbbd)
+- [`tsum_amplitudeMajorant_lt_top`](25-tsum_amplitudeMajorant_lt_top.md#frag-2b837d19)
+- [`tsum_lintegral_enorm_besselKernel_sub_cut_le`](26-tsum_lintegral_enorm_besselKernel_sub_cut_le.md#frag-9ec2bf72)
 <!-- /frag:links -->
 
 <a id="frag-bebabf3e"></a>
 ## 1 · `scaledBesselLengthProd` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1b734dc77f80 noted=1b734dc77f80 -->

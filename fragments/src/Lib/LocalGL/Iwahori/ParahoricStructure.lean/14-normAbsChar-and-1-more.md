@@ -38,32 +38,32 @@ content_hash: 029c715ea746
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero`](../SortedExponents.lean/12-IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero.md#frag-0b06da3d) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-145e1124) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`exists_sorted_isIwahoriEigen_of_diagGL_smul`](../SortedExponents.lean/19-exists_sorted_isIwahoriEigen_of_diagGL_smul.md#frag-1df567ba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`coe_normAbsChar_locField`](../HeckeDegrees.lean/09-coe_normAbsChar_locField.md#frag-3b1948fd) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`IsIwahoriEigen.apply_eq_one_of_principal_unit`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/02-IsIwahoriEigen.apply_eq_one_of_principal_unit.md#frag-3e17bd98) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`torusChar_comp_swap`](../SortedExponents.lean/03-torusChar_comp_swap.md#frag-54db6da9) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`IsIwahoriEigen.finiteIndex_comap_zpowers`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/07-IsIwahoriEigen.finiteIndex_comap_zpowers.md#frag-54e31d28) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`New.IsExponent.eq_zero_of_eq_zero_on_spherical`](../SphericalExponents.lean/22-New.IsExponent.eq_zero_of_eq_zero_on_spherical.md#frag-924299b0) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
 - [`IsIwahoriEigen.char_pow_q_sub_one_eq_one`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/03-IsIwahoriEigen.char_pow_q_sub_one_eq_one.md#frag-99e8cb15) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`New.IsExponent.apply_swap_diagGL_mulSingle`](../SphericalExponents.lean/20-New.IsExponent.apply_swap_diagGL_mulSingle.md#frag-9bcbec83) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
-- [`torusChar_mulSingle`](15-torusChar_mulSingle.md#frag-a8766d61)
-- [`IsExponent.exists_sorted`](../SortedExponents.lean/15-IsExponent.exists_sorted.md#frag-d8783dd4) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`IsIwahoriEigen.finiteIndex_comap_zpowers`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/07-IsIwahoriEigen.finiteIndex_comap_zpowers.md#frag-54e31d28) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`IsIwahoriEigen.eq_of_localArtin_eq`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/08-IsIwahoriEigen.eq_of_localArtin_eq.md#frag-ea59a592) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`IsIwahoriEigen.order_eq_one_and_unramified`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/09-IsIwahoriEigen.order_eq_one_and_unramified.md#frag-f8df164b) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`isParahoricCompatible_galRep`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/16-isParahoricCompatible_galRep.md#frag-13f1df8c) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-145e1124) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`coe_normAbsChar_locField`](../HeckeDegrees.lean/09-coe_normAbsChar_locField.md#frag-3b1948fd) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`torusChar_mulSingle`](15-torusChar_mulSingle.md#frag-a8766d61)
+- [`torusChar_comp_swap`](../SortedExponents.lean/03-torusChar_comp_swap.md#frag-54db6da9) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero`](../SortedExponents.lean/12-IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero.md#frag-0b06da3d) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`IsExponent.exists_sorted`](../SortedExponents.lean/15-IsExponent.exists_sorted.md#frag-d8783dd4) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`exists_sorted_isIwahoriEigen_of_diagGL_smul`](../SortedExponents.lean/19-exists_sorted_isIwahoriEigen_of_diagGL_smul.md#frag-1df567ba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`New.IsExponent.apply_swap_diagGL_mulSingle`](../SphericalExponents.lean/20-New.IsExponent.apply_swap_diagGL_mulSingle.md#frag-9bcbec83) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
+- [`New.IsExponent.eq_zero_of_eq_zero_on_spherical`](../SphericalExponents.lean/22-New.IsExponent.eq_zero_of_eq_zero_on_spherical.md#frag-924299b0) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
 - [`IsIwahoriEigen.exists_hasHeckePolyAt`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/05-IsIwahoriEigen.exists_hasHeckePolyAt.md#frag-2283c312) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`GaloisRep.Attached.local_global_of_eigencharacter`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/14-GaloisRep.Attached.local_global_of_eigencharacter.md#frag-31f4edcf) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`hecke_eq_frob_on_parahoricEigenspace`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/18-hecke_eq_frob_on_parahoricEigenspace.md#frag-4a0b6faa) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`IsExponent.eventually_apply_diagGL_pow_eq_zero`](../SortedExponents.lean/16-IsExponent.eventually_apply_diagGL_pow_eq_zero.md#frag-5b03ce40) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`IsExponent.apply_partialHecke`](../HeckeDegrees.lean/26-IsExponent.apply_partialHecke.md#frag-822e5f37) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`IsIwahoriEigen.antitone_norm`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/06-IsIwahoriEigen.antitone_norm.md#frag-93d6b167) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`IsParahoricCompatible`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/15-IsParahoricCompatible.md#frag-9ec2c836) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`New.exists_sorted_of_detChar`](../SortedExponents.lean/29-New.exists_sorted_of_detChar.md#frag-a276d939) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`GaloisRep.Attached.local_global_of_eigencharacter_of_unramified`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/12-GaloisRep.Attached.local_global_of_eigencharacter_of_unramif.md#frag-a64fe39f) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`New.IsExponent.eq_zero_of_apply_permGL_swap_eq_zero`](../SphericalExponents.lean/21-New.IsExponent.eq_zero_of_apply_permGL_swap_eq_zero.md#frag-cb55c805) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
+- [`GaloisRep.Attached.local_global_of_eigencharacter`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/14-GaloisRep.Attached.local_global_of_eigencharacter.md#frag-31f4edcf) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`IsParahoricCompatible`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/15-IsParahoricCompatible.md#frag-9ec2c836) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`isParahoricCompatible_galRep`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/16-isParahoricCompatible_galRep.md#frag-13f1df8c) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`hecke_eq_frob_on_parahoricEigenspace`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/18-hecke_eq_frob_on_parahoricEigenspace.md#frag-4a0b6faa) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`New.GaloisRep.Attached.isLabelledAt_one`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/11-New.GaloisRep.Attached.isLabelledAt_one.md#frag-db0bc15d) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`IsExponent.apply_partialHecke`](../HeckeDegrees.lean/26-IsExponent.apply_partialHecke.md#frag-822e5f37) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`IsExponent.eventually_apply_diagGL_pow_eq_zero`](../SortedExponents.lean/16-IsExponent.eventually_apply_diagGL_pow_eq_zero.md#frag-5b03ce40) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`New.exists_sorted_of_detChar`](../SortedExponents.lean/29-New.exists_sorted_of_detChar.md#frag-a276d939) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`New.IsExponent.eq_zero_of_apply_permGL_swap_eq_zero`](../SphericalExponents.lean/21-New.IsExponent.eq_zero_of_apply_permGL_swap_eq_zero.md#frag-cb55c805) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
 <!-- /frag:links -->
 
 <a id="frag-ef33c99f"></a>

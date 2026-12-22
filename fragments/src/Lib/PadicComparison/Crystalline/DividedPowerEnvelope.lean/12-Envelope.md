@@ -42,17 +42,17 @@ content_hash: 95e8fedf528a
 - [`isCompleteTorsionFree_completion`](../../Descent/TestCategory.lean/07-isCompleteTorsionFree_completion.md#frag-7cc92df8) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
-- [`Envelope.existsUnique_lift`](13-Envelope.existsUnique_lift.md#frag-5b313246)
-- [`HasFlatBaseChange.pdReduction_reprBy`](../ComparisonMap.lean/26-HasFlatBaseChange.pdReduction_reprBy.md#frag-6b108506) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`Envelope.algebraMap_mem_pdIdeal`](14-Envelope.algebraMap_mem_pdIdeal.md#frag-c2c74292)
 - [`lineEnvelope`](../ComparisonMap.lean/16-_root_.NNRat.equivIcoProdNat-and-4-more.md#frag-f23d4975) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`HasFlatBaseChange.pdReduction_reprBy`](../ComparisonMap.lean/26-HasFlatBaseChange.pdReduction_reprBy.md#frag-6b108506) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`Envelope.existsUnique_lift`](13-Envelope.existsUnique_lift.md#frag-ae7c7d4d)
+- [`Envelope.algebraMap_mem_pdIdeal`](14-Envelope.algebraMap_mem_pdIdeal.md#frag-c2c74292)
 <!-- /frag:links -->
 
 <a id="frag-07715298"></a>
 ## 1 · `Envelope` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=77b84f3b9cb4 noted=77b84f3b9cb4 -->

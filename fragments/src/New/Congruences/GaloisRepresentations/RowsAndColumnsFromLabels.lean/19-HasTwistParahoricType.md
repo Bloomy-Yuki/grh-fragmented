@@ -45,16 +45,16 @@ content_hash: c25455f9bb6d
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`normalisedRep_quadratic_on_inertia`](22-normalisedRep_quadratic_on_inertia.md#frag-0dc01518)
-- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-38538784)
 - [`hasTwistParahoricType_levelSpace`](../BaseLevelOfLabel.lean/15-hasTwistParahoricType_levelSpace.md#frag-38d3d9c4) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-38538784)
+- [`normalisedRep_quadratic_on_inertia`](22-normalisedRep_quadratic_on_inertia.md#frag-0dc01518)
 <!-- /frag:links -->
 
 <a id="frag-b35e62bc"></a>
 ## 1 · `HasTwistParahoricType` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7df0f9ce8e11 noted=7df0f9ce8e11 -->

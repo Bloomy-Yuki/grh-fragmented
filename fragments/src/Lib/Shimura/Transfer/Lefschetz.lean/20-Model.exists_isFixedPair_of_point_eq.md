@@ -54,7 +54,7 @@ content_hash: 5b45a05f8b13
 ## 1 · `Model.exists_isFixedPair_of_point_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1892cc916b3d noted=1892cc916b3d -->

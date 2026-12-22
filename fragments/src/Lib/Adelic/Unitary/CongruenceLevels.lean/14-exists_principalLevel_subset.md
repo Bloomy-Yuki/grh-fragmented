@@ -41,8 +41,8 @@ content_hash: 4ed1f043ff19
 - [`New.exists_congruenceGL_subset`](02-New.exists_congruenceGL_subset.md#frag-3937cf8f)
 
 **Used by:**
-- [`TestFunction.exists_isLevel_invariant`](../../TraceFormula/KernelBound.lean/03-TestFunction.exists_isLevel_invariant.md#frag-4232cd28) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
 - [`exists_cuspFrame_of_height`](../../AutomorphicForms/Cuspidality.lean/32-exists_cuspFrame_of_height.md#frag-42634a26) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`TestFunction.exists_isLevel_invariant`](../../TraceFormula/KernelBound.lean/03-TestFunction.exists_isLevel_invariant.md#frag-4232cd28) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
 - [`instance : NonarchimedeanGroup (Gf E n)`](15-instance-NonarchimedeanGroup-Gf-E-n.md#frag-b868887b)
 - [`exists_isSharp_of_two_mul_card_le`](../../../GaloisRep/Main/ThetaLift.lean/06-exists_isSharp_of_two_mul_card_le.md#frag-c9737421) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
 <!-- /frag:links -->
@@ -51,7 +51,7 @@ content_hash: 4ed1f043ff19
 ## 1 · `exists_principalLevel_subset` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4fdcc18d92d8 noted=4fdcc18d92d8 -->

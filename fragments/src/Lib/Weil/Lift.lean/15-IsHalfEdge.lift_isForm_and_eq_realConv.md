@@ -58,7 +58,7 @@ content_hash: 9aec3293ab91
 ## 1 · `IsHalfEdge.lift_isForm_and_eq_realConv` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a460b688b96a noted=a460b688b96a -->

@@ -44,25 +44,25 @@ content_hash: 0c1f609945e6
 - [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
-- [`code`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/01-imports.md#frag-6cd17220) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
-- [`New.Kernel.omega_mem_raises_iff`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/05-New.Kernel.omega_mem_raises_iff.md#frag-6f73b55f) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
-- [`thetaKernel`](19-thetaKernel.md#frag-7199e005)
-- [`Kernel.omega_omega`](08-Kernel.omega_omega.md#frag-76184eff)
 - [`New.exists_lift_ofAlgForm_eq_smul`](../DefiniteThetaLift.lean/05-New.exists_lift_ofAlgForm_eq_smul.md#frag-96d89f4a) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
-- [`New.Kernel.smul_mem_raises`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/04-New.Kernel.smul_mem_raises.md#frag-a3d46500) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
-- [`code`](../../../../New/UpperBound/Objects/LiftChains.lean/01-imports.md#frag-b09e3c7e) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`Kernel.omega_omega`](08-Kernel.omega_omega.md#frag-76184eff)
+- [`thetaKernel`](19-thetaKernel.md#frag-7199e005)
 - [`lastPathKernel`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/27-lastPathKernel-and-4-more.md#frag-b43f6e87) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`liftKernel`](../../../../New/UpperBound/Objects/Columns.lean/45-liftKernel.md#frag-b607e60f) · `src/New/UpperBound/Objects/Columns.lean`
-- [`omega_mem_raises_of_schurJet_le`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/09-omega_mem_raises_of_schurJet_le.md#frag-d6af93c3) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`liftKernel`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/10-charW_hasWeight-and-2-more.md#frag-e4525317) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-e8b8a702) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [commands](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/01-imports.md#frag-6cd17220) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`New.Kernel.smul_mem_raises`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/04-New.Kernel.smul_mem_raises.md#frag-a3d46500) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`New.Kernel.omega_mem_raises_iff`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/05-New.Kernel.omega_mem_raises_iff.md#frag-6f73b55f) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`omega_mem_raises_of_schurJet_le`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/09-omega_mem_raises_of_schurJet_le.md#frag-d6af93c3) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`liftKernel`](../../../../New/UpperBound/Objects/Columns.lean/45-liftKernel.md#frag-b607e60f) · `src/New/UpperBound/Objects/Columns.lean`
+- [commands](../../../../New/UpperBound/Objects/LiftChains.lean/01-imports.md#frag-b09e3c7e) · `src/New/UpperBound/Objects/LiftChains.lean`
 <!-- /frag:links -->
 
 <a id="frag-62f79daf"></a>
 ## 1 · `Kernel` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9373c37fc5a5 noted=9373c37fc5a5 -->

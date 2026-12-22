@@ -39,17 +39,17 @@ content_hash: 40f313ed5569
 - [`StableSubspace`](04-StableSubspace-and-3-more.md#frag-3000f6fc)
 
 **Used by:**
-- [`sum_blockAverage_mul_blockAverage_eq`](28-sum_blockAverage_mul_blockAverage_eq.md#frag-03a74632)
-- [`blockAverage_mulMoebius`](../CuspidalFunctions.lean/06-blockAverage_mulMoebius.md#frag-0a2f4a82) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
-- [`finMean_labelChar_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/06-finMean_labelChar_radicalHom.md#frag-17ea4ef7) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
-- [`hyperplaneSum_mul_labelIdem`](../LabelCharacters.lean/17-hyperplaneSum_mul_labelIdem.md#frag-3491f50f) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`blockAverage_of_dim_eq_zero`](30-blockAverage_of_dim_eq_zero.md#frag-3f4b3bef)
-- [`blockAverage`](25-blockAverage-and-7-more.md#frag-6b99b793)
 - [`simClassOf_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/04-simClassOf_radicalHom.md#frag-906f3db2) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
-- [`rankInner_mul_eq_sum_skew`](35-rankInner_mul_eq_sum_skew.md#frag-9e261334)
-- [`blockAverage_mul`](29-blockAverage_mul.md#frag-a6a4fcb9)
+- [`finMean_labelChar_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/06-finMean_labelChar_radicalHom.md#frag-17ea4ef7) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
+- [`blockAverage_mulMoebius`](../CuspidalFunctions.lean/06-blockAverage_mulMoebius.md#frag-0a2f4a82) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
 - [`Hall.IsCuspidal.exists_charpoly_eq_pow`](../CuspidalFunctions.lean/12-Hall.IsCuspidal.exists_charpoly_eq_pow.md#frag-b890c2ce) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
+- [`blockAverage`](25-blockAverage-and-7-more.md#frag-6b99b793)
 - [`blockAverage_simClassOf`](26-blockAverage_simClassOf.md#frag-e7e0e014)
+- [`sum_blockAverage_mul_blockAverage_eq`](28-sum_blockAverage_mul_blockAverage_eq.md#frag-03a74632)
+- [`blockAverage_mul`](29-blockAverage_mul.md#frag-a6a4fcb9)
+- [`blockAverage_of_dim_eq_zero`](30-blockAverage_of_dim_eq_zero.md#frag-3f4b3bef)
+- [`rankInner_mul_eq_sum_skew`](35-rankInner_mul_eq_sum_skew.md#frag-9e261334)
+- [`hyperplaneSum_mul_labelIdem`](../LabelCharacters.lean/17-hyperplaneSum_mul_labelIdem.md#frag-3491f50f) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`isSemisimple_of_moebius_ne_zero`](../CuspidalFunctions.lean/04-isSemisimple_of_moebius_ne_zero.md#frag-41a235d6) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
 <!-- /frag:links -->
 

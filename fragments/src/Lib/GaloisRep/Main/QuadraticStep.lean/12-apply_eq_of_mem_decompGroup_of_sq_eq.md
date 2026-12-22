@@ -52,7 +52,7 @@ content_hash: 8d5aed676c00
 ## 1 · `apply_eq_of_mem_decompGroup_of_sq_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=57e0a436afd6 noted=57e0a436afd6 -->

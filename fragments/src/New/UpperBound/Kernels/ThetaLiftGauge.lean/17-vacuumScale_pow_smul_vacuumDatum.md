@@ -47,15 +47,15 @@ content_hash: 310b0f66b421
 - [`intVacuum`](../../../Derivatives/Vacuum/IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-e0079d18) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 
 **Used by:**
-- [`isAdmissibleCombination_vacuumDatum_of_sum_le`](19-isAdmissibleCombination_vacuumDatum_of_sum_le.md#frag-41a21cd0)
 - [`smul_vacuumDatum_mem_standardData`](18-smul_vacuumDatum_mem_standardData.md#frag-46dfec71)
+- [`isAdmissibleCombination_vacuumDatum_of_sum_le`](19-isAdmissibleCombination_vacuumDatum_of_sum_le.md#frag-41a21cd0)
 <!-- /frag:links -->
 
 <a id="frag-dbdc3c0d"></a>
 ## 1 · `vacuumScale_pow_smul_vacuumDatum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3861d765ba91 noted=3861d765ba91 -->

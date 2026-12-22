@@ -51,8 +51,8 @@ content_hash: 955ff9eda3d6
 - [`integral_tsum_classTerm_eq_zero`](15-integral_tsum_classTerm_eq_zero.md#frag-6f60b4d7)
 
 **Used by:**
-- [`tsum_integral_classTerm_agreeingClasses`](21-tsum_integral_classTerm_agreeingClasses.md#frag-a96adf11)
 - [`tsum_agreeingTranslates`](20-tsum_agreeingTranslates.md#frag-e15579b6)
+- [`tsum_integral_classTerm_agreeingClasses`](21-tsum_integral_classTerm_agreeingClasses.md#frag-a96adf11)
 <!-- /frag:links -->
 
 <a id="frag-34363273"></a>

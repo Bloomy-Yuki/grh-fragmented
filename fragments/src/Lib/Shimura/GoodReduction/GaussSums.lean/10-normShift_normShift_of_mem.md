@@ -43,15 +43,15 @@ content_hash: a506363c4591
 - [`riemannPhase_eq_one`](09-riemannPhase_eq_one.md#frag-ab0a6946)
 
 **Used by:**
-- [`normShift_sum_eq_char_smul`](16-normShift_sum_eq_char_smul.md#frag-10055537)
 - [`normShift_map_out`](11-normShift_map_out.md#frag-d63768b7)
+- [`normShift_sum_eq_char_smul`](16-normShift_sum_eq_char_smul.md#frag-10055537)
 <!-- /frag:links -->
 
 <a id="frag-66eb297e"></a>
 ## 1 · `normShift_normShift_of_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9b525bf27a56 noted=9b525bf27a56 -->

@@ -45,7 +45,7 @@ content_hash: e4bc64101fbc
 ## 1 · `instance : LocallyCompactSpace (maxCompact E t)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=413cc71a880f noted=413cc71a880f -->

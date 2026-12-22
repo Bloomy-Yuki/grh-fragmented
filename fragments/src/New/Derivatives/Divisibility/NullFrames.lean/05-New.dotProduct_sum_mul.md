@@ -45,7 +45,7 @@ content_hash: 6607c66d04e4
 ## 1 · `New.dotProduct_sum_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=896dd996a4ef noted=896dd996a4ef -->

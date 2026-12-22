@@ -39,17 +39,17 @@ content_hash: 2dac93ede47f
 - [`valuedIn`](03-valuedIn.md#frag-1e94ffee)
 
 **Used by:**
-- [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-3b06e852)
-- [`IsEdgeCondition.exists_finset_smul_top_le_range_sup_span`](44-IsEdgeCondition.exists_finset_smul_top_le_range_sup_span.md#frag-c38e0f48)
 - [`exists_finset_card_le_smul_top_le_sup_span`](07-exists_finset_card_le_smul_top_le_sup_span.md#frag-d39c4888)
 - [`IsEdgeCondition.pow_dvd_mul_sub_smul_one`](43-IsEdgeCondition.pow_dvd_mul_sub_smul_one.md#frag-f7c84a4c)
+- [`IsEdgeCondition.exists_finset_smul_top_le_range_sup_span`](44-IsEdgeCondition.exists_finset_smul_top_le_range_sup_span.md#frag-c38e0f48)
+- [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-3b06e852)
 <!-- /frag:links -->
 
 <a id="frag-051b5aed"></a>
 ## 1 · `mem_valuedIn` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2c1356cca1fe noted=2c1356cca1fe -->

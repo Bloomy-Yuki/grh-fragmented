@@ -55,8 +55,8 @@ content_hash: a53a637955cf
 - [`exists_classBasis_eq_fromBlocks`](06-exists_classBasis_eq_fromBlocks.md#frag-ea7a11ae)
 
 **Used by:**
-- [`rowCoords_fst_mem_freeLattice`](28-rowCoords_fst_mem_freeLattice.md#frag-2eb8c35e)
 - [`isIntegral_inv_mul_apply_eStar`](16-isIntegral_inv_mul_apply_eStar.md#frag-db16eddc)
+- [`rowCoords_fst_mem_freeLattice`](28-rowCoords_fst_mem_freeLattice.md#frag-2eb8c35e)
 <!-- /frag:links -->
 
 <a id="frag-9654a6fb"></a>

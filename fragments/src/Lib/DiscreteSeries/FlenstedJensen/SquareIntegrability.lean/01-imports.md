@@ -35,16 +35,16 @@ content_hash: 93de19644874
 <!-- frag:links -->
 **Source:** [`src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean` L2–61](../../../../../../src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean#L2-L61) · **File overview:** [SquareIntegrability.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`](../PsiKTypes.lean/README.md)
+- [`src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`](../../Rigidity/HighestVectorsAndFiltration.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-fedeaa08"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a99882b47e95 noted=a99882b47e95 -->
@@ -56,10 +56,7 @@ import Lib.DiscreteSeries.Rigidity.HighestVectorsAndFiltration
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-4f49438d"></a>

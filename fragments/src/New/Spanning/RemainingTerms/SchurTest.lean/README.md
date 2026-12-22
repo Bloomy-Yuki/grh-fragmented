@@ -22,7 +22,7 @@
 | 10 | [`lintegral_eq_lintegral_orbit`](10-lintegral_eq_lintegral_orbit.md) | lemma | 245–261 | — | — | ⬜ | *not described yet* |
 | 11 | [`lintegral_boxCutoff_le_of_average`](11-lintegral_boxCutoff_le_of_average.md) | lemma | 264–349 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [OneRealPlace.lean](../OneRealPlace.lean/README.md) · [AmplitudeSums.lean](../../Unfolding/AmplitudeSums.lean/README.md)
+**Uses files:** [`src/New/Spanning/RemainingTerms/OneRealPlace.lean`](../OneRealPlace.lean/README.md) · [`src/New/Spanning/Unfolding/AmplitudeSums.lean`](../../Unfolding/AmplitudeSums.lean/README.md)
 
-**Used by files:** [SchurOrbit.lean](../SchurOrbit.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/SchurOrbit.lean`](../SchurOrbit.lean/README.md)
 <!-- /frag:index -->

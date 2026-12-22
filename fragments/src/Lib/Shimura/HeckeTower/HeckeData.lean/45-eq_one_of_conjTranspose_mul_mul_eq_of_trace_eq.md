@@ -49,7 +49,7 @@ content_hash: daa23bc639a3
 ## 1 · `eq_one_of_conjTranspose_mul_mul_eq_of_trace_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2b55b3aee318 noted=2b55b3aee318 -->

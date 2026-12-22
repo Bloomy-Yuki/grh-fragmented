@@ -57,8 +57,8 @@ content_hash: 8c520410fb38
 
 **Used by:**
 - [`ParamsCorrespond.isEdge_jointHarmonic`](25-ParamsCorrespond.isEdge_jointHarmonic.md#frag-09e5f250)
-- [`FitsParams.isEdge`](../../../New/UpperBound/Objects/AuxiliaryPair.lean/52-FitsParams.isEdge.md#frag-50f5d6ab) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`isPairEdge_of_isJointHarmonic`](../Seesaw.lean/08-isPairEdge_of_isJointHarmonic.md#frag-9e637287) · `src/Lib/Weil/Seesaw.lean`
+- [`FitsParams.isEdge`](../../../New/UpperBound/Objects/AuxiliaryPair.lean/52-FitsParams.isEdge.md#frag-50f5d6ab) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-220057c9"></a>

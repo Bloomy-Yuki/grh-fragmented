@@ -45,7 +45,7 @@ content_hash: 0202dd2cdd3c
 ## 1 · `Selmer.det_comp_map_eq_mul_prod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5cab9967f118 noted=5cab9967f118 -->

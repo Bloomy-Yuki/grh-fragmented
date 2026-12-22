@@ -40,20 +40,20 @@ content_hash: fc5fe8f6a90a
 - [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9)
 
 **Used by:**
-- [`exists_transfersPeriods_off_diagonal`](../Turns.lean/36-exists_transfersPeriods_off_diagonal.md#frag-1d587efe) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`edges_downPath`, `edges_rightPath`](../DiagonalTurns.lean/13-edges_downPath-and-1-more.md#frag-68744bc5) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`mem_edges_first`](../GridFirstColumns.lean/13-edges_column-and-1-more.md#frag-d5440262) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`card_tuplesOn_edges_le`](45-card_tuplesOn_edges_le.md#frag-dd41f3df)
+- [`gridPeriod`](47-PeriodTriple-and-1-more.md#frag-9d10aee8)
 - [`TransfersPeriods`](../Turns.lean/29-TransfersPeriods.md#frag-54443c2a) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`edges_eq_oldEdges_innerCorner`, `edges_update_eq_newEdges_innerCorner`](../Turns.lean/34-edges_eq_oldEdges_innerCorner-and-1-more.md#frag-562f7b21) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`edges_downPath`, `edges_rightPath`](../DiagonalTurns.lean/13-edges_downPath-and-1-more.md#frag-68744bc5) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`gridPeriod`](47-PeriodTriple-and-1-more.md#frag-9d10aee8)
-- [`card_tuplesOn_edges_le`](45-card_tuplesOn_edges_le.md#frag-a46e3c3c)
-- [`mem_edges_first`](../GridFirstColumns.lean/13-edges_column-and-1-more.md#frag-d5440262) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`exists_transfersPeriods_off_diagonal`](../Turns.lean/36-exists_transfersPeriods_off_diagonal.md#frag-1d587efe) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 <!-- /frag:links -->
 
 <a id="frag-3f5690c2"></a>
 ## 1 · `TwoGridPath.edges` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a3ae19a7088d noted=a3ae19a7088d -->

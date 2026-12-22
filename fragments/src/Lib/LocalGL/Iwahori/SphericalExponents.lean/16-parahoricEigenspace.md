@@ -42,20 +42,20 @@ content_hash: 964ed53b9b59
 - [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 
 **Used by:**
-- [`tameTrace_smul_eq_diamond_sub_one`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/24-tameTrace_smul_eq_diamond_sub_one.md#frag-24460afc) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`isParahoricCompatible_galRep`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/16-isParahoricCompatible_galRep.md#frag-25425f45) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`hecke_eq_frob_on_parahoricEigenspace`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/18-hecke_eq_frob_on_parahoricEigenspace.md#frag-4a0b6faa) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`mem_parahoricEigenspace_line`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/11-mem_parahoricEigenspace_line.md#frag-759e1a31) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`lineRep_mul_eq_self`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/32-lineRep_mul_eq_self.md#frag-ad75036e) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`mem_parahoricEigenspace_det`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/12-mem_parahoricEigenspace_det.md#frag-e1fa5341) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`hecke_eq_frob_on_parahoricEigenspace`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/18-hecke_eq_frob_on_parahoricEigenspace.md#frag-93af9719) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`parahoricEigenspace_mem_invtSubmodule`](18-parahoricEigenspace_mem_invtSubmodule.md#frag-fa64ecb0)
+- [`mem_parahoricEigenspace_line`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/11-mem_parahoricEigenspace_line.md#frag-759e1a31) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`mem_parahoricEigenspace_det`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/12-mem_parahoricEigenspace_det.md#frag-e1fa5341) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`tameTrace_smul_eq_diamond_sub_one`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/24-tameTrace_smul_eq_diamond_sub_one.md#frag-24460afc) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`lineRep_mul_eq_self`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/32-lineRep_mul_eq_self.md#frag-ad75036e) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 
 <a id="frag-85e1964e"></a>
 ## 1 · `parahoricEigenspace` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c214f0ba9c32 noted=c214f0ba9c32 -->

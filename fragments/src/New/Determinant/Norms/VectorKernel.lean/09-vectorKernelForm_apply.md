@@ -49,7 +49,7 @@ content_hash: 13e5b9e7c163
 ## 1 · `vectorKernelForm_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=076956b9674a noted=076956b9674a -->

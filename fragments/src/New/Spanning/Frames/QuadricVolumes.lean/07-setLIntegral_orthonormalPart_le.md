@@ -51,10 +51,10 @@ content_hash: 6f8c820d50f2
 - [`volume_pow_mul_le`](05-volume_pow_mul_le.md#frag-d8b8b1ba)
 
 **Used by:**
-- [`lintegral_heisenbergMeasure_inv_depth_le`](../Depth.lean/26-lintegral_heisenbergMeasure_inv_depth_le.md#frag-a3bd82cc) · `src/New/Spanning/Frames/Depth.lean`
-- [`Gauge.setLIntegral_sectionMeasure_le`](23-Gauge.setLIntegral_sectionMeasure_le.md#frag-afb35939)
-- [`floorMassLe_one`](../QuadricPlancherel.lean/04-floorMassLe_one.md#frag-b1fcbe72) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [`floorMassLe_depth_pow`](../Depth.lean/12-floorMassLe_depth_pow.md#frag-d7f171e1) · `src/New/Spanning/Frames/Depth.lean`
+- [`lintegral_heisenbergMeasure_inv_depth_le`](../Depth.lean/26-lintegral_heisenbergMeasure_inv_depth_le.md#frag-a3bd82cc) · `src/New/Spanning/Frames/Depth.lean`
+- [`floorMassLe_one`](../QuadricPlancherel.lean/04-floorMassLe_one.md#frag-b1fcbe72) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
+- [`Gauge.setLIntegral_sectionMeasure_le`](23-Gauge.setLIntegral_sectionMeasure_le.md#frag-afb35939)
 <!-- /frag:links -->
 
 <a id="frag-098c089a"></a>

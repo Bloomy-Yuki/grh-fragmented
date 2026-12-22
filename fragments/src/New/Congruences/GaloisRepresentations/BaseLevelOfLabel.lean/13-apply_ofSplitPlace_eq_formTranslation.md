@@ -49,15 +49,15 @@ content_hash: 16e94428b936
 - [`ofSplitPlace_mem_supportedOn`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-22391ddb) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`hasTwistParahoricType_levelSpace`](15-hasTwistParahoricType_levelSpace.md#frag-51e295e5)
 - [`hasProductLabel_of_tupleIdem_apply_ne_zero`](14-hasProductLabel_of_tupleIdem_apply_ne_zero.md#frag-5a5a19d3)
+- [`hasTwistParahoricType_levelSpace`](15-hasTwistParahoricType_levelSpace.md#frag-51e295e5)
 <!-- /frag:links -->
 
 <a id="frag-1e9fc09f"></a>
 ## 1 · `apply_ofSplitPlace_eq_formTranslation` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a74027a53ff2 noted=a74027a53ff2 -->

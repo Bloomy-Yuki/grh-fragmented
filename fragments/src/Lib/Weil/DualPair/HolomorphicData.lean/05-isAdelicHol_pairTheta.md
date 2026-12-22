@@ -56,8 +56,8 @@ content_hash: 486c6df7cc2e
 
 **Used by:**
 - [`isAdelicHol_star_goodForms`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/22-isAdelicHol_star_goodForms.md#frag-91884ed5) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`isAdelicHol_choiceFn`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/35-isAdelicHol_choiceFn.md#frag-b85a35fa) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`carrierForm_mem_rapidOfLevel_and_isAdelicHol`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/09-carrierForm_mem_rapidOfLevel_and_isAdelicHol.md#frag-ef516697) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`isAdelicHol_choiceFn`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/35-isAdelicHol_choiceFn.md#frag-b85a35fa) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-00af171c"></a>

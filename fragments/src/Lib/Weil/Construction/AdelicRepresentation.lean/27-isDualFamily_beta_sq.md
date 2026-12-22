@@ -54,8 +54,8 @@ content_hash: a9afd03e201d
 - [`vecAtPoint_injective`](../../../Adelic/Unitary/RationalPoints.lean/10-vecAtPoint_injective.md#frag-daae7a44) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
 **Used by:**
-- [`exists_isThetaFunctional`](35-exists_isThetaFunctional.md#frag-0443393e)
 - [`hasSum_modelInner`](31-hasSum_modelInner.md#frag-c3d34f91)
+- [`exists_isThetaFunctional`](35-exists_isThetaFunctional.md#frag-0443393e)
 <!-- /frag:links -->
 
 <a id="frag-d72ec835"></a>

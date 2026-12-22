@@ -39,8 +39,8 @@ content_hash: 5f6466368612
 - [`IsPrimitiveMatrix`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`apply_invLastRows_eq_of_isPrimitiveMatrix`](../../../../New/Determinant/Exchange/MatchingPartners.lean/23-apply_invLastRows_eq_of_isPrimitiveMatrix.md#frag-0d3d1fc3) · `src/New/Determinant/Exchange/MatchingPartners.lean`
 - [`exists_lineTerm_localDatum`](../../../SiegelWeil/Tower/LineGaussSums.lean/20-exists_lineTerm_localDatum.md#frag-560d85b1) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`apply_invLastRows_eq_of_isPrimitiveMatrix`](../../../../New/Determinant/Exchange/MatchingPartners.lean/23-apply_invLastRows_eq_of_isPrimitiveMatrix.md#frag-0d3d1fc3) · `src/New/Determinant/Exchange/MatchingPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-69c090c2"></a>

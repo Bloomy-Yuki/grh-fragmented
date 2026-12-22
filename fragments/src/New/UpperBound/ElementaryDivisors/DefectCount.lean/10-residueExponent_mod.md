@@ -46,7 +46,7 @@ content_hash: efa55283bbe8
 ## 1 · `residueExponent_mod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e37be6107f5c noted=e37be6107f5c -->

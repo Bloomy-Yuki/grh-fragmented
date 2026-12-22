@@ -45,8 +45,8 @@ content_hash: aedf3dcaf770
 - [`Pairing.extensionForm_equivariant`](14-Pairing.extensionForm_equivariant.md#frag-a32b5444)
 
 **Used by:**
-- [`Pairing.isCupCoboundary_of_eq_coboundary`](../../../../New/Congruences/Lifting/CupProductBound.lean/12-Pairing.isCupCoboundary_of_eq_coboundary.md#frag-385038be) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`Pairing.smul_wittPairing`](../../../../New/Congruences/Lifting/CupProductBound.lean/11-Pairing.smul_wittPairing.md#frag-763f43d4) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.isCupCoboundary_of_eq_coboundary`](../../../../New/Congruences/Lifting/CupProductBound.lean/12-Pairing.isCupCoboundary_of_eq_coboundary.md#frag-385038be) · `src/New/Congruences/Lifting/CupProductBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-ae988028"></a>

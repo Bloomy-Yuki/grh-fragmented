@@ -49,15 +49,15 @@ content_hash: 39befd2764b1
 **Used by:**
 - [`map`](15-map.md#frag-0ebb22f8)
 - [`map_rho`](16-map_rho.md#frag-720def31)
+- [`norm_map`, `map_vacElem`](17-norm_map-and-1-more.md#frag-d551513b)
 - [`map_omega`](18-map_omega.md#frag-9070c3be)
-- [`map_vacElem`, `norm_map`](17-norm_map-and-1-more.md#frag-ad50280c)
 <!-- /frag:links -->
 
 <a id="frag-1f097f78"></a>
 ## 1 · `beta_phi` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dc76f93609fa noted=dc76f93609fa -->

@@ -43,22 +43,22 @@ content_hash: 4c99c28c5534
 - [`conj_mem_unitriangular`](../../../General/Groups/BesselGroups.lean/13-conj_mem_unitriangular.md#frag-49dd2a07) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`exists_lift_of_mem_closeBelow`](../../../../New/Spanning/Frames/Depth.lean/23-exists_lift_of_mem_closeBelow.md#frag-2e0230bc) · `src/New/Spanning/Frames/Depth.lean`
-- [`Gauge.exists_centre_of_isNear`](../../../../New/Spanning/Frames/OneFrame.lean/19-Gauge.exists_centre_of_isNear.md#frag-4479ffd5) · `src/New/Spanning/Frames/OneFrame.lean`
-- [`lintegral_floorMeasure_mul_right`](../../../../New/Spanning/Frames/Levels.lean/21-lintegral_floorMeasure_mul_right.md#frag-88f029c5) · `src/New/Spanning/Frames/Levels.lean`
+- [`conj_mem_floorUnipotent`](24-conj_mem_floorUnipotent.md#frag-c9975780)
 - [`superdiag_conj_eq`](25-superdiag_conj_eq.md#frag-8fdbb892)
 - [`_root_.New.mem_besselS`](../FloorMeasures.lean/13-_root_.New.mem_besselS.md#frag-992606a0) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`exists_hasMatrixSize_of_isNear`](../../../../New/Spanning/Frames/Depth.lean/29-exists_hasMatrixSize_of_isNear.md#frag-aa347dd5) · `src/New/Spanning/Frames/Depth.lean`
-- [`conj_mem_floorUnipotent`](24-conj_mem_floorUnipotent.md#frag-c9975780)
-- [`correlation_support`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/06-correlation_support.md#frag-e6f82598) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [`Gauge.isPairingKernel_frameCorrelation`](../../../../New/Spanning/Frames/Densities.lean/16-Gauge.isPairingKernel_frameCorrelation.md#frag-f08aa4dc) · `src/New/Spanning/Frames/Densities.lean`
+- [`exists_lift_of_mem_closeBelow`](../../../../New/Spanning/Frames/Depth.lean/23-exists_lift_of_mem_closeBelow.md#frag-2e0230bc) · `src/New/Spanning/Frames/Depth.lean`
+- [`exists_hasMatrixSize_of_isNear`](../../../../New/Spanning/Frames/Depth.lean/29-exists_hasMatrixSize_of_isNear.md#frag-aa347dd5) · `src/New/Spanning/Frames/Depth.lean`
+- [`lintegral_floorMeasure_mul_right`](../../../../New/Spanning/Frames/Levels.lean/21-lintegral_floorMeasure_mul_right.md#frag-88f029c5) · `src/New/Spanning/Frames/Levels.lean`
+- [`Gauge.exists_centre_of_isNear`](../../../../New/Spanning/Frames/OneFrame.lean/19-Gauge.exists_centre_of_isNear.md#frag-4479ffd5) · `src/New/Spanning/Frames/OneFrame.lean`
+- [`correlation_support`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/06-correlation_support.md#frag-e6f82598) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 <!-- /frag:links -->
 
 <a id="frag-724dd6a5"></a>
 ## 1 · `conj_mem_unipotentBelow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8951df008123 noted=8951df008123 -->

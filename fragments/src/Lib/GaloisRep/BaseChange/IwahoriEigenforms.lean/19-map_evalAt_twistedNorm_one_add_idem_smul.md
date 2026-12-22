@@ -55,7 +55,7 @@ content_hash: d413d20621ec
 ## 1 · `map_evalAt_twistedNorm_one_add_idem_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e9652acb86d4 noted=e9652acb86d4 -->

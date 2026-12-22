@@ -54,7 +54,7 @@ content_hash: c84de5695f08
 ## 1 · `sub_adelicFrequency_mul_adeleOfLocal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=358010d9a354 noted=358010d9a354 -->

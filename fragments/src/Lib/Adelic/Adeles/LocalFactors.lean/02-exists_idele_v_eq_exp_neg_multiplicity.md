@@ -48,7 +48,7 @@ content_hash: cecf3976218c
 ## 1 · `exists_idele_v_eq_exp_neg_multiplicity` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4ee31f19fb7e noted=4ee31f19fb7e -->

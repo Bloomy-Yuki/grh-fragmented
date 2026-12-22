@@ -44,13 +44,13 @@ content_hash: 5ecc1d16c58a
 - [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 
 **Used by:**
-- [`JumpLattice.kisinModule_eq_span_of_trivial`](../../../../New/Congruences/Lifting/CupProductBound.lean/20-JumpLattice.kisinModule_eq_span_of_trivial.md#frag-90e51c69) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`wittPairing_mem_ainfLattice`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/22-wittPairing_mem_ainfLattice.md#frag-a06d4dee) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`exists_forall_z_pow_mem_liftIdeal`](../../../../New/Congruences/Lifting/CupProductBound.lean/41-exists_forall_z_pow_mem_liftIdeal.md#frag-f7aef677) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`equivariant_iff_basisValues`](../FrameTheorem.lean/03-equivariant_iff_basisValues.md#frag-fc8faeb0) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`mem_withOrders_of_inclKer`](../../../../New/Congruences/Lifting/SidePoints.lean/25-mem_withOrders_of_inclKer.md#frag-69270328) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`apply_mem_hodgeFil_of_forall_formsOfType`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/06-apply_mem_hodgeFil_of_forall_formsOfType.md#frag-ce9ee5c5) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`JumpLattice.kisinModule_eq_span_of_trivial`](../../../../New/Congruences/Lifting/CupProductBound.lean/20-JumpLattice.kisinModule_eq_span_of_trivial.md#frag-90e51c69) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`exists_forall_z_pow_mem_liftIdeal`](../../../../New/Congruences/Lifting/CupProductBound.lean/41-exists_forall_z_pow_mem_liftIdeal.md#frag-f7aef677) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`wittPairing_mem_ainfLattice`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/22-wittPairing_mem_ainfLattice.md#frag-a06d4dee) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`comp_letterProj_mem_forms`](39-comp_letterProj_mem_forms.md#frag-f17892bd)
+- [`apply_mem_hodgeFil_of_forall_formsOfType`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/06-apply_mem_hodgeFil_of_forall_formsOfType.md#frag-ce9ee5c5) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`mem_withOrders_of_inclKer`](../../../../New/Congruences/Lifting/SidePoints.lean/25-mem_withOrders_of_inclKer.md#frag-69270328) · `src/New/Congruences/Lifting/SidePoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-e1f4becf"></a>

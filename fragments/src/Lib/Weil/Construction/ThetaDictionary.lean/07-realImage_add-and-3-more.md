@@ -41,12 +41,12 @@ content_hash: e78bf7fe3804
 - [`realImage_apply`, `scaleIdele_fst_ne_zero`](05-realImage_apply-and-1-more.md#frag-a5447372)
 
 **Used by:**
-- [`isAppellHumbert_realLattice`](38-isAppellHumbert_realLattice.md#frag-c64c1408)
 - [`ratShift_ratShift`, `ratShift_zero`](11-ratShift_zero-and-2-more.md#frag-edfd2bfa)
-- [`Space.entireTheta_rho`](33-Space.entireThetaHom_apply-and-3-more.md#frag-34be6901)
-- [`exists_semichar_finiteImage_eq_neg_one_zpow`](28-exists_semichar_finiteImage_eq_neg_one_zpow.md#frag-45c4f249)
+- [`isAppellHumbert_realLattice`](38-isAppellHumbert_realLattice.md#frag-c64c1408)
 - [`ratShift_neg_ratShift`, `ratPhase_swap`](../FourierInversion.lean/07-relIndex_map_nsmul_toAddSubgroup-and-3-more.md#frag-65fa43a6) · `src/Lib/Weil/Construction/FourierInversion.lean`
 - [`canonicalMultiplier_realImage`](24-canonicalMultiplier_realImage.md#frag-97ae8987)
+- [`exists_semichar_finiteImage_eq_neg_one_zpow`](28-exists_semichar_finiteImage_eq_neg_one_zpow.md#frag-45c4f249)
+- [`Space.entireTheta_rho`](33-Space.entireThetaHom_apply-and-3-more.md#frag-34be6901)
 - [`relIndex_map_nsmul_idealLattice`](../FourierInversion.lean/11-relIndex_map_nsmul_idealLattice.md#frag-cc951ccd) · `src/Lib/Weil/Construction/FourierInversion.lean`
 <!-- /frag:links -->
 

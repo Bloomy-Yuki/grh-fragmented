@@ -44,9 +44,9 @@ content_hash: e2b6f773d818
 - [`chiFinAlgebraic`](19-chiFinAlgebraic.md#frag-1cf8cda0)
 
 **Used by:**
-- [`Parameters.norm_finMultiplier_eq_one`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/21-Parameters.norm_finMultiplier_eq_one.md#frag-4c240180) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`exists_chiFin_pow_eq_prod`](21-exists_chiFin_pow_eq_prod.md#frag-a1023ab7)
 - [`norm_map_chiFin`](22-norm_map_chiFin.md#frag-aebc74b5)
+- [`Parameters.norm_finMultiplier_eq_one`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/21-Parameters.norm_finMultiplier_eq_one.md#frag-4c240180) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 <!-- /frag:links -->
 
 <a id="frag-c239a375"></a>

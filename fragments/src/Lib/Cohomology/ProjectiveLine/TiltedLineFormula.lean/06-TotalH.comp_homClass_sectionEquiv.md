@@ -53,7 +53,7 @@ content_hash: db84144347ee
 ## 1 · `TotalH.comp_homClass_sectionEquiv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=17a351f55341 noted=17a351f55341 -->

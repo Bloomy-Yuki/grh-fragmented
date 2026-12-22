@@ -47,8 +47,8 @@ content_hash: b511982fd70f
 - [`Floors.hyperbolicGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-ba0b4a82) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`setLIntegral_orthonormalPart_le`](07-setLIntegral_orthonormalPart_le.md#frag-73e6bcc6)
 - [`fourierSqNormLe_floorQuadricMeasure`](../QuadricPlancherel.lean/05-fourierSqNormLe_floorQuadricMeasure.md#frag-928b2325) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
+- [`setLIntegral_orthonormalPart_le`](07-setLIntegral_orthonormalPart_le.md#frag-73e6bcc6)
 <!-- /frag:links -->
 
 <a id="frag-4fd19cc1"></a>

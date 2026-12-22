@@ -47,42 +47,42 @@ content_hash: a121e609b798
 
 **Used by:**
 - [`ideleAbs_toAdele`](05-finprod_norm_algebraMap_apply-and-1-more.md#frag-0dbe029f)
-- [`finIdeleAbs_apply`](12-finIdeleAbs_apply-and-3-more.md#frag-5902387d)
 - [`ideleAbs_star`](06-ideleAbs_star.md#frag-d8130f88)
-- [`ideleAbs_alpha_eq_prod`](../../../../New/Derivatives/Field/WeilData.lean/30-ideleAbs_alpha_eq_prod.md#frag-67d741f9) · `src/New/Derivatives/Field/WeilData.lean`
-- [`norm_gal_vacuumRoot`](../../../../New/Derivatives/Field/WeilData.lean/31-norm_gal_vacuumRoot.md#frag-8bbd8502) · `src/New/Derivatives/Field/WeilData.lean`
+- [`finIdeleAbs_apply`](12-finIdeleAbs_apply-and-3-more.md#frag-5902387d)
+- [`exists_zeroTerm_normalisedTorus_le`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/28-exists_zeroTerm_normalisedTorus_le.md#frag-fdc354bc) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`lintegral_radicalHaar_conj_lineLevi`](../../../SiegelWeil/Tower/ConstantTerm.lean/20-lintegral_radicalHaar_conj_lineLevi.md#frag-8f56eb90) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`lineTerm_pairWeil_levi`](../../../SiegelWeil/Tower/LineTerms.lean/06-lineTerm_pairWeil_levi.md#frag-ec3e4acd) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
-- [`exists_zeroTerm_normalisedTorus_le`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/28-exists_zeroTerm_normalisedTorus_le.md#frag-fdc354bc) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`exists_ne_zero_inv_mulVec_mem`](../../Reduction/MinkowskiTheorems.lean/05-exists_ne_zero_inv_mulVec_mem.md#frag-0b4c26ae) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
-- [`analyticOnNhd_gammaIntegral`](../../../SiegelWeil/Tower/FunctionalEquation.lean/08-analyticOnNhd_gammaIntegral.md#frag-0e16a312) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
-- [`theta_lineTerm_levi`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/10-theta_lineTerm_levi.md#frag-179e8518) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`ideleAbs_alpha_eq_prod`](../../../../New/Derivatives/Field/WeilData.lean/30-ideleAbs_alpha_eq_prod.md#frag-67d741f9) · `src/New/Derivatives/Field/WeilData.lean`
+- [`norm_gal_vacuumRoot`](../../../../New/Derivatives/Field/WeilData.lean/31-norm_gal_vacuumRoot.md#frag-8bbd8502) · `src/New/Derivatives/Field/WeilData.lean`
 - [`ideleAbs_eq_one_of_mem_unitary`](07-ideleAbs_eq_one_of_mem_unitary.md#frag-2f3ebc47)
-- [`exists_analytic_extension_functional_equation`](../../../SiegelWeil/Tower/FunctionalEquation.lean/19-exists_analytic_extension_functional_equation.md#frag-3c521bd6) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
-- [`analyticOnNhd_integral_zetaIntegrand`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/28-analyticOnNhd_integral_zetaIntegrand.md#frag-3eba35ff) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`finIdeleAbs_adeleNorm`](29-finIdeleAbs_adeleNorm.md#frag-4222dac9)
-- [`exists_zetaIntegral`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/30-exists_zetaIntegral.md#frag-4b98def3) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`exists_ne_zero_inv_mulVec_mem`](../../Reduction/MinkowskiTheorems.lean/05-exists_ne_zero_inv_mulVec_mem.md#frag-0b4c26ae) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
 - [`_root_.New.exists_basis_frameLength_le_two_zpow`](../../Reduction/MinkowskiTheorems.lean/26-_root_.New.exists_basis_frameLength_le_two_zpow.md#frag-5bd9184b) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
-- [`hasPosMellinTransform_comp_conePoint`](../../../../New/Determinant/Exchange/ConeImage.lean/13-hasPosMellinTransform_comp_conePoint.md#frag-6e6c3608) · `src/New/Determinant/Exchange/ConeImage.lean`
-- [`exists_planeConstantTerm_eq_thetaLarge`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/31-exists_planeConstantTerm_eq_thetaLarge.md#frag-710a5ae2) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`tsum_lineValue_poisson`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/11-tsum_lineValue_poisson.md#frag-7ecf208c) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`analyticAt_ideleAbs_rpow_mul_prod_rpow`](../../../SiegelWeil/Tower/FunctionalEquation.lean/18-analyticAt_ideleAbs_rpow_mul_prod_rpow.md#frag-9d6730d0) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
-- [`baseChange_mul_lineValue_eq_coneKernel_mul`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/25-baseChange_mul_lineValue_eq_coneKernel_mul.md#frag-aadd13ec) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`ThetaLargeVanishes.of_add_plane`](../../../../New/Determinant/Exchange/VanishingDescends.lean/05-ThetaLargeVanishes.of_add_plane.md#frag-aaedd76f) · `src/New/Determinant/Exchange/VanishingDescends.lean`
-- [`ideleModule_pos`](../../../ClassField/HeckeL/IdelicThetaSum.lean/04-ideleModule_pos.md#frag-be0c880d) · `src/Lib/ClassField/HeckeL/IdelicThetaSum.lean`
-- [`integral_zetaIntegrand_of_one_le`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/27-integral_zetaIntegrand_of_one_le.md#frag-c305cf41) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`exists_integral_lineStabilizer`](../../../SiegelWeil/Tower/ConstantTerm.lean/31-exists_integral_lineStabilizer.md#frag-c94ff944) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`continuousOn_integral_coneKernel`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/23-continuousOn_integral_coneKernel.md#frag-c9710930) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`norm_map_eq_sqrt_finIdeleAbs_zpow`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/04-norm_map_eq_sqrt_finIdeleAbs_zpow.md#frag-ca02ca3c) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
-- [`exists_thetaLarge_cone_eq_mul`](../../../../New/Determinant/Exchange/ConeImage.lean/18-exists_thetaLarge_cone_eq_mul.md#frag-cb0cedb9) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`ideleModule_pos`](../../../ClassField/HeckeL/IdelicThetaSum.lean/04-ideleModule_pos.md#frag-be0c880d) · `src/Lib/ClassField/HeckeL/IdelicThetaSum.lean`
+- [`exists_integral_lineStabilizer`](../../../SiegelWeil/Tower/ConstantTerm.lean/31-exists_integral_lineStabilizer.md#frag-c94ff944) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`gammaIntegral_pos`](../../../SiegelWeil/Tower/FunctionalEquation.lean/07-gammaIntegral_pos.md#frag-d27d6d04) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
+- [`analyticOnNhd_gammaIntegral`](../../../SiegelWeil/Tower/FunctionalEquation.lean/08-analyticOnNhd_gammaIntegral.md#frag-0e16a312) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
+- [`analyticAt_ideleAbs_rpow_mul_prod_rpow`](../../../SiegelWeil/Tower/FunctionalEquation.lean/18-analyticAt_ideleAbs_rpow_mul_prod_rpow.md#frag-9d6730d0) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
+- [`exists_analytic_extension_functional_equation`](../../../SiegelWeil/Tower/FunctionalEquation.lean/19-exists_analytic_extension_functional_equation.md#frag-3c521bd6) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
+- [`theta_lineTerm_levi`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/10-theta_lineTerm_levi.md#frag-179e8518) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`tsum_lineValue_poisson`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/11-tsum_lineValue_poisson.md#frag-7ecf208c) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`zetaIntegrand_eq_tsum`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/13-zetaIntegrand_eq_tsum.md#frag-e7224f45) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`continuousOn_integral_coneKernel`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/23-continuousOn_integral_coneKernel.md#frag-c9710930) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`baseChange_mul_lineValue_eq_coneKernel_mul`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/25-baseChange_mul_lineValue_eq_coneKernel_mul.md#frag-aadd13ec) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`integral_zetaIntegrand_of_one_le`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/27-integral_zetaIntegrand_of_one_le.md#frag-c305cf41) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`analyticOnNhd_integral_zetaIntegrand`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/28-analyticOnNhd_integral_zetaIntegrand.md#frag-3eba35ff) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`exists_zetaIntegral`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/30-exists_zetaIntegral.md#frag-4b98def3) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`exists_planeConstantTerm_eq_thetaLarge`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/31-exists_planeConstantTerm_eq_thetaLarge.md#frag-710a5ae2) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`HasPosMellinTransform.mul_sqrt_pow`](../../../../New/Determinant/Exchange/ConeImage.lean/12-HasPosMellinTransform.mul_sqrt_pow.md#frag-ec500c97) · `src/New/Determinant/Exchange/ConeImage.lean`
-- [`prod_conj_pow_eq_norm_div`](../../../../New/Determinant/Exchange/RealVectors.lean/20-prod_conj_pow_eq_norm_div.md#frag-12320c45) · `src/New/Determinant/Exchange/RealVectors.lean`
-- [`exists_isScalarFrame_of_gram_eq`](../../../Shimura/HeckeTower/HeckeData.lean/31-exists_isScalarFrame_of_gram_eq.md#frag-63870bff) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`hasPosMellinTransform_comp_conePoint`](../../../../New/Determinant/Exchange/ConeImage.lean/13-hasPosMellinTransform_comp_conePoint.md#frag-6e6c3608) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`exists_thetaLarge_cone_eq_mul`](../../../../New/Determinant/Exchange/ConeImage.lean/18-exists_thetaLarge_cone_eq_mul.md#frag-cb0cedb9) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`ThetaLargeVanishes.of_add_plane`](../../../../New/Determinant/Exchange/VanishingDescends.lean/05-ThetaLargeVanishes.of_add_plane.md#frag-aaedd76f) · `src/New/Determinant/Exchange/VanishingDescends.lean`
 - [`integral_mul_finIdeleAbs_rpow_eq_eulerProd_mul`](../../../ClassField/HeckeL/ContinuationAtOne.lean/13-integral_mul_finIdeleAbs_rpow_eq_eulerProd_mul.md#frag-bf8cf37c) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
-- [`prod_norm_map_embeddings_eq_inv_finIdeleAbs_pow`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/03-prod_norm_map_embeddings_eq_inv_finIdeleAbs_pow.md#frag-014632f3) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
+- [`exists_isScalarFrame_of_gram_eq`](../../../Shimura/HeckeTower/HeckeData.lean/31-exists_isScalarFrame_of_gram_eq.md#frag-63870bff) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`prod_conj_pow_eq_norm_div`](../../../../New/Determinant/Exchange/RealVectors.lean/20-prod_conj_pow_eq_norm_div.md#frag-12320c45) · `src/New/Determinant/Exchange/RealVectors.lean`
 - [`genIndex_eq_inv_finIdeleAbs`](14-genIndex_eq_inv_finIdeleAbs.md#frag-9a03d384)
+- [`prod_norm_map_embeddings_eq_inv_finIdeleAbs_pow`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/03-prod_norm_map_embeddings_eq_inv_finIdeleAbs_pow.md#frag-014632f3) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
 - [`IsHeckeOfType.toAlgebraic`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/09-IsHeckeOfType.toAlgebraic.md#frag-af5ebf62) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
 - [`exists_integral_thetaTerm_eq_of_periods`](../../../../New/Determinant/Exchange/LargeTriple.lean/32-exists_integral_thetaTerm_eq_of_periods.md#frag-bacfd4be) · `src/New/Determinant/Exchange/LargeTriple.lean`
 <!-- /frag:links -->

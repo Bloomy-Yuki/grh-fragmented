@@ -46,24 +46,24 @@ content_hash: 10d5f01e7b1b
 - [`IsLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`fixedByOuterLevels_lastPathConjDelta`](../SpanningForms.lean/21-fixedByOuterLevels_lastPathConjDelta.md#frag-0f4ca6eb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`lastPathPeriod`](28-lastPathPeriod.md#frag-1866b89d)
-- [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-25f1e4a0)
-- [`FixedByOuterLevels`, `lastPathKernel`](27-lastPathKernel-and-4-more.md#frag-48cc2137)
-- [`isProportional_lastPathPeriod`](37-isProportional_lastPathPeriod.md#frag-55abd114)
 - [`lastPathLevel_le_principalLevel`](25-lastPathLevel_le_principalLevel.md#frag-682c1479)
+- [`lastPathKernel`, `FixedByOuterLevels`](27-lastPathKernel-and-4-more.md#frag-b43f6e87)
+- [`lastPathPeriod`](28-lastPathPeriod.md#frag-1866b89d)
+- [`IsPathDatum.sum_lastPathPairing_omega_invariant`](32-IsPathDatum.sum_lastPathPairing_omega_invariant.md#frag-cb2535f2)
+- [`IsPathDatum.sum_lastPathPairing_mul_level`](34-IsPathDatum.sum_lastPathPairing_mul_level.md#frag-bd14faa0)
+- [`exists_lastPathPeriod_mem_smul_norm_le`](35-exists_lastPathPeriod_mem_smul_norm_le.md#frag-fb801df6)
+- [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-25f1e4a0)
+- [`isProportional_lastPathPeriod`](37-isProportional_lastPathPeriod.md#frag-55abd114)
 - [`card_stdClasses_lastPathLevel_le`](../SpanningForms.lean/09-card_stdClasses_lastPathLevel_le.md#frag-6cd602d1) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`norm_lastPathPeriod_le`](../SpanningForms.lean/11-norm_lastPathPeriod_le.md#frag-7a62836a) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`IsPathDatum.sum_lastPathPairing_mul_level`](34-IsPathDatum.sum_lastPathPairing_mul_level.md#frag-bd14faa0)
-- [`IsPathDatum.sum_lastPathPairing_omega_invariant`](32-IsPathDatum.sum_lastPathPairing_omega_invariant.md#frag-cb2535f2)
-- [`exists_lastPathPeriod_mem_smul_norm_le`](35-exists_lastPathPeriod_mem_smul_norm_le.md#frag-d4816b52)
+- [`fixedByOuterLevels_lastPathConjDelta`](../SpanningForms.lean/21-fixedByOuterLevels_lastPathConjDelta.md#frag-0f4ca6eb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-38fec8f9"></a>
 ## 1 · `lastPathLevel` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=36d27dc18fdc noted=36d27dc18fdc -->

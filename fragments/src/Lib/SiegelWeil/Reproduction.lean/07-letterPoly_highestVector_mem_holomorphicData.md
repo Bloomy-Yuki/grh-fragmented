@@ -54,8 +54,8 @@ content_hash: 3df8c12793f4
 - [`permArray`, `rowSubst`](../../GLn/SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-be8f623e) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`polyVector_letterPoly_mem_holomorphicData`](../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/32-polyVector_letterPoly_mem_holomorphicData.md#frag-ad780644) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`integral_mul_sum_choiceFn_eq_zero`](../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/23-integral_mul_sum_choiceFn_eq_zero.md#frag-b1a9ee5b) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`polyVector_letterPoly_mem_holomorphicData`](../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/32-polyVector_letterPoly_mem_holomorphicData.md#frag-ad780644) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-bcb1fa06"></a>

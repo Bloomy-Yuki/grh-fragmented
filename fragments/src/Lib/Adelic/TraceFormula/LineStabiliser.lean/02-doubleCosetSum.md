@@ -38,17 +38,17 @@ content_hash: e27654eeb712
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`lineHeckeLower`, `lineHecke`](24-lineHecke-and-6-more.md#frag-0dfd7241)
-- [`asAlgebraHom_doubleCosetSum`](05-asAlgebraHom_doubleCosetSum-and-2-more.md#frag-344454ff)
-- [`doubleCosetSum_mem_spanOn`](04-doubleCosetSum_mem_spanOn.md#frag-a0a61e8d)
 - [`doubleCosetSum_eq_sum`](03-doubleCosetSum_eq_sum.md#frag-b28afe57)
+- [`doubleCosetSum_mem_spanOn`](04-doubleCosetSum_mem_spanOn.md#frag-a0a61e8d)
+- [`asAlgebraHom_doubleCosetSum`](05-asAlgebraHom_doubleCosetSum-and-2-more.md#frag-344454ff)
+- [`lineHecke`, `lineHeckeLower`](24-lineHecke-and-6-more.md#frag-3ce32fee)
 <!-- /frag:links -->
 
 <a id="frag-61c5cdd6"></a>
 ## 1 · `doubleCosetSum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dd7ba038dc95 noted=dd7ba038dc95 -->

@@ -47,7 +47,7 @@ content_hash: fe7a4ca06f25
 ## 1 · `taylorAtZero_eval` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=22225bbbfeb6 noted=22225bbbfeb6 -->

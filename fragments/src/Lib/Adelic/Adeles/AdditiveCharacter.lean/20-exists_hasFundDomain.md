@@ -46,8 +46,8 @@ content_hash: 546fe4cd8395
 
 **Used by:**
 - [`exists_hasFundDomain_toAdele`](21-exists_hasFundDomain_toAdele.md#frag-180998a0)
-- [`exists_abs_sub_thetaSum_le`](../../../ClassField/HeckeL/IdelicThetaSum.lean/23-exists_abs_sub_thetaSum_le.md#frag-5e9c8141) · `src/Lib/ClassField/HeckeL/IdelicThetaSum.lean`
 - [`exists_abs_sub_thetaSum_le_mul_rpow`](../../../ClassField/HeckeL/IdelicThetaSum.lean/22-exists_abs_sub_thetaSum_le_mul_rpow.md#frag-61960d45) · `src/Lib/ClassField/HeckeL/IdelicThetaSum.lean`
+- [`exists_abs_sub_thetaSum_le`](../../../ClassField/HeckeL/IdelicThetaSum.lean/23-exists_abs_sub_thetaSum_le.md#frag-5e9c8141) · `src/Lib/ClassField/HeckeL/IdelicThetaSum.lean`
 <!-- /frag:links -->
 
 <a id="frag-c9eba73b"></a>

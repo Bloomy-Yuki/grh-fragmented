@@ -48,16 +48,16 @@ content_hash: ba4358bb0595
 **Used by:**
 - [`reducedOrder_mul`](06-reducedOrder_mul.md#frag-1622a7e5)
 - [`reducedOrder_subst`](07-reducedOrder_subst.md#frag-248e1c7c)
-- [`reducedOrder_rescale`](13-reducedOrder_rescale.md#frag-6e52fd26)
 - [`reducedOrder_eq_zero`](08-reducedOrder_eq_zero.md#frag-7b6ae504)
 - [`reducedOrder_eq_one`](09-reducedOrder_eq_one.md#frag-e6f05fc2)
+- [`reducedOrder_rescale`](13-reducedOrder_rescale.md#frag-6e52fd26)
 <!-- /frag:links -->
 
 <a id="frag-8669dbfc"></a>
 ## 1 · `reducedOrder_subst_translatedY` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3ab668d36a1d noted=3ab668d36a1d -->

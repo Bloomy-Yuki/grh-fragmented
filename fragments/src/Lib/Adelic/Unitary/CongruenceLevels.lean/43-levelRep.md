@@ -45,17 +45,17 @@ content_hash: 72dd11a2e3e1
 
 **Used by:**
 - [`residueRep`](../../../GaloisRep/TaylorWiles.lean/26-residueRep.md#frag-04509f30) · `src/Lib/GaloisRep/TaylorWiles.lean`
-- [`principalRep`](../../../../New/UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c) · `src/New/UpperBound/Objects/Rows.lean`
-- [`chosenGLRep`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/17-chosenGLRep.md#frag-3e57cecc) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`liftResidue_apply_mem_levelSpace`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/28-liftResidue_apply_mem_levelSpace.md#frag-8ff11acd) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 - [`coe_asAlgebraHom_chosenGLRep_apply`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/03-coe_asAlgebraHom_chosenGLRep_apply.md#frag-aad84380) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`liftResidue_apply_mem_levelSpace`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/28-liftResidue_apply_mem_levelSpace.md#frag-8ff11acd) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
+- [`chosenGLRep`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/17-chosenGLRep.md#frag-3e57cecc) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`principalRep`](../../../../New/UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-acdca9ee"></a>
 ## 1 · `levelRep` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5a8c758d0b22 noted=5a8c758d0b22 -->

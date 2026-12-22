@@ -48,7 +48,7 @@ content_hash: d7eb15c85a66
 ## 1 · `IsClassFunction.mem_virtualChars` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dfaaa862abaf noted=dfaaa862abaf -->

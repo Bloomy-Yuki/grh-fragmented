@@ -39,8 +39,8 @@ content_hash: 374e1dfc9e41
 - [`norm_natCast_eq_inv_pow_padicValNat`](../IntegralPowerSeries.lean/13-expSubst_sum-and-1-more.md#frag-16439ef1) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 
 **Used by:**
-- [`norm_coeff_expSubst_sub_one_le`](14-norm_coeff_expSubst_sub_one_le.md#frag-1d6819de)
 - [`norm_pow_le_norm_succ`](13-norm_pow_le_norm_succ.md#frag-a5d041ad)
+- [`norm_coeff_expSubst_sub_one_le`](14-norm_coeff_expSubst_sub_one_le.md#frag-1d6819de)
 <!-- /frag:links -->
 
 <a id="frag-5b4e4c78"></a>

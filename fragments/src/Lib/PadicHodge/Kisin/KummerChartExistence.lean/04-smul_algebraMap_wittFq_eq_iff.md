@@ -44,9 +44,9 @@ content_hash: bd6ea223740a
 - [`theta_smul`](../../PeriodRings/Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-c807838a) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`exists_kummerChart`](18-exists_kummerChart.md#frag-22e0d18c)
 - [`Lift.Chart.IsChartOf.dvd_extendToBPlus`](../../Crystalline/FixedRatios.lean/05-Lift.Chart.IsChartOf.dvd_extendToBPlus.md#frag-263f5faa) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
 - [`fixes_roots_iff_fixesLambda`](09-fixes_roots_iff_fixesLambda.md#frag-28e507a3)
+- [`exists_kummerChart`](18-exists_kummerChart.md#frag-22e0d18c)
 <!-- /frag:links -->
 
 <a id="frag-44f3da18"></a>

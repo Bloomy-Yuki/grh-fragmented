@@ -46,15 +46,15 @@ content_hash: df84e2f38a40
 
 **Used by:**
 - [`normalizedDescent_productForm`](../../../New/OneLift/ComparisonOperator/GluedForms.lean/09-normalizedDescent_productForm.md#frag-0d4a8729) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`weylNormSq_evalForm_productForm_le`](../../../New/OneLift/ComparisonOperator/GluingMaps.lean/41-weylNormSq_evalForm_productForm_le.md#frag-6ad78873) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`weylGauge_cartanProduct_le`](../../../New/OneLift/ComparisonOperator/GluedForms.lean/14-weylGauge_cartanProduct_le.md#frag-e23683fa) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`weylNormSq_evalForm_productForm_le`](../../../New/OneLift/ComparisonOperator/GluingMaps.lean/41-weylNormSq_evalForm_productForm_le.md#frag-6ad78873) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-b7ceebc1"></a>
 ## 1 · `map_cartanProduct` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a668f06b399 noted=3a668f06b399 -->

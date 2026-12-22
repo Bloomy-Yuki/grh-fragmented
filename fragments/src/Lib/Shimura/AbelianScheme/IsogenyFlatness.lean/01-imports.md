@@ -35,16 +35,16 @@ content_hash: 5ed18d91bc3d
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean` L2–36](../../../../../../src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean#L2-L36) · **File overview:** [IsogenyFlatness.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Geometry/GeometricPoints.lean`](../../../General/Geometry/GeometricPoints.lean/README.md)
+- [`src/Lib/General/Geometry/PointsOfProperSchemes.lean`](../../../General/Geometry/PointsOfProperSchemes.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-c71988e2"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7d7f837e23a7 noted=7d7f837e23a7 -->
@@ -56,10 +56,7 @@ import Lib.General.Geometry.PointsOfProperSchemes
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-0b6acfee"></a>

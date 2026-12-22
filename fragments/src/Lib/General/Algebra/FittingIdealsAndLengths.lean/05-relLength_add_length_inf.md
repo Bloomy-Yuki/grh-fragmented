@@ -39,22 +39,22 @@ content_hash: 05c4a6a614a8
 - [`relLength`](02-DVR-and-8-more.md#frag-dc015919)
 
 **Used by:**
-- [`length_add_length_tiedSelmer_le`](../../../../New/Congruences/Selmer/Count.lean/15-length_add_length_tiedSelmer_le.md#frag-429a348b) · `src/New/Congruences/Selmer/Count.lean`
 - [`length_localCocycles_le`](../../../ClassField/GaloisCohomology/TameSelmerCocycles.lean/09-length_localCocycles_le.md#frag-7037e816) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
-- [`tilting`](../../../../New/Congruences/Selmer/Descent.lean/02-tilting.md#frag-a18cf630) · `src/New/Congruences/Selmer/Descent.lean`
-- [`length_tiedSelmer_erase_le`](../../../../New/Congruences/Selmer/Line.lean/12-length_tiedSelmer_erase_le.md#frag-b1dec19b) · `src/New/Congruences/Selmer/Line.lean`
-- [`exists_slope_totalTiedLength_lt`](../../../../New/Congruences/Selmer/Descent.lean/18-exists_slope_totalTiedLength_lt.md#frag-c53bae90) · `src/New/Congruences/Selmer/Descent.lean`
-- [`length_ribetCocyclesVanishingOn_le`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/22-length_ribetCocyclesVanishingOn_le.md#frag-c90ea378) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`exists_boundsSelmer_and_eval_dvd`](../../../../New/Congruences/Selmer/Line.lean/13-exists_boundsSelmer_and_eval_dvd.md#frag-e43bd7bd) · `src/New/Congruences/Selmer/Line.lean`
 - [`exists_matrix_addVal_det_le_length`](15-exists_matrix_addVal_det_le_length.md#frag-e82270ce)
 - [`relLength_trans`](16-relLength_trans.md#frag-f9c35e5e)
+- [`length_ribetCocyclesVanishingOn_le`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/22-length_ribetCocyclesVanishingOn_le.md#frag-c90ea378) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`length_add_length_tiedSelmer_le`](../../../../New/Congruences/Selmer/Count.lean/15-length_add_length_tiedSelmer_le.md#frag-429a348b) · `src/New/Congruences/Selmer/Count.lean`
+- [`tilting`](../../../../New/Congruences/Selmer/Descent.lean/02-tilting.md#frag-a18cf630) · `src/New/Congruences/Selmer/Descent.lean`
+- [`exists_slope_totalTiedLength_lt`](../../../../New/Congruences/Selmer/Descent.lean/18-exists_slope_totalTiedLength_lt.md#frag-c53bae90) · `src/New/Congruences/Selmer/Descent.lean`
+- [`length_tiedSelmer_erase_le`](../../../../New/Congruences/Selmer/Line.lean/12-length_tiedSelmer_erase_le.md#frag-b1dec19b) · `src/New/Congruences/Selmer/Line.lean`
+- [`exists_boundsSelmer_and_eval_dvd`](../../../../New/Congruences/Selmer/Line.lean/13-exists_boundsSelmer_and_eval_dvd.md#frag-e43bd7bd) · `src/New/Congruences/Selmer/Line.lean`
 <!-- /frag:links -->
 
 <a id="frag-8a88c62d"></a>
 ## 1 · `relLength_add_length_inf` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52cbf85b3c50 noted=52cbf85b3c50 -->

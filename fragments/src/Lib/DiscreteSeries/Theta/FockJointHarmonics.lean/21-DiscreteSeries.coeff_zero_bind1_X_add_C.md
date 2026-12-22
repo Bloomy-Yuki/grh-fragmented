@@ -46,7 +46,7 @@ content_hash: 86ebd8697006
 ## 1 · `DiscreteSeries.coeff_zero_bind₁_X_add_C` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=636cb953ba54 noted=636cb953ba54 -->

@@ -47,9 +47,9 @@ content_hash: bb6e36337967
 - [`genIndex_eq_inv_distribHaarChar`](15-genIndex_eq_inv_distribHaarChar-and-2-more.md#frag-225fdb18)
 
 **Used by:**
-- [`exists_integralPlace`](../../../../New/Spanning/MainTerm/FillingLevel.lean/18-exists_integralPlace.md#frag-069e9d81) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`submoduleIndex_colLattice_div`](25-submoduleIndex_colLattice_div.md#frag-425454cc)
 - [`map_mulVec_haar_finAdele`](../../../Adelic/Adeles/IdeleModulus.lean/16-map_mulVec_haar_finAdele.md#frag-b38d9ef2) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
+- [`submoduleIndex_colLattice_div`](25-submoduleIndex_colLattice_div.md#frag-425454cc)
+- [`exists_integralPlace`](../../../../New/Spanning/MainTerm/FillingLevel.lean/18-exists_integralPlace.md#frag-069e9d81) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-941df323"></a>

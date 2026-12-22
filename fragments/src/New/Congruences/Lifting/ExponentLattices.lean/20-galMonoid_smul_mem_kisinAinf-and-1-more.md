@@ -45,8 +45,8 @@ content_hash: 667081ae0ec9
 - [`frobE_dvd_iff`](../../../../Lib/PadicHodge/Kisin/Charts.lean/44-frobE_dvd_iff.md#frag-5b205c5f) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 
 **Used by:**
-- [`exists_zTau_smul_eq_smul_sub`](36-exists_zTau_smul_eq_smul_sub.md#frag-53d36640)
 - [`galMonoid_smul_mem_kisinLocAinf`](21-galMonoid_smul_mem_kisinLocAinf.md#frag-b03fc2d3)
+- [`exists_zTau_smul_eq_smul_sub`](36-exists_zTau_smul_eq_smul_sub.md#frag-53d36640)
 <!-- /frag:links -->
 
 <a id="frag-78821af9"></a>

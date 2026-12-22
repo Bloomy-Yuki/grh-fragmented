@@ -49,7 +49,7 @@
 | 37 | [`exists_mul_glueMatrix_eq`](37-exists_mul_glueMatrix_eq.md) | lemma | 804–834 | — | — | ⬜ | *not described yet* |
 | 38 | [`exists_isGlued`](38-exists_isGlued.md) | lemma | 837–912 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [OneExchange.lean](../OneExchange.lean/README.md) · [TestedForms.lean](../../TestedForms.lean/README.md)
+**Uses files:** [`src/New/OneLift/ComparisonOperator/OneExchange.lean`](../OneExchange.lean/README.md) · [`src/New/OneLift/TestedForms.lean`](../../TestedForms.lean/README.md)
 
-**Used by files:** [GridFirstColumns.lean](../../../Determinant/AuxiliaryForms/GridFirstColumns.lean/README.md) · [GluedForms.lean](../GluedForms.lean/README.md) · [LineCoordinates.lean](../LineCoordinates.lean/README.md) · [HyperbolicPlaneStep.lean](../../FalseLifts/HyperbolicPlaneStep.lean/README.md) · [CentralAction.lean](../../HeckeValues/CentralAction.lean/README.md)
+**Used by files:** [`src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`](../../../Determinant/AuxiliaryForms/GridFirstColumns.lean/README.md) · [`src/New/OneLift/ComparisonOperator/GluedForms.lean`](../GluedForms.lean/README.md) · [`src/New/OneLift/ComparisonOperator/LineCoordinates.lean`](../LineCoordinates.lean/README.md) · [`src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`](../../FalseLifts/HyperbolicPlaneStep.lean/README.md) · [`src/New/OneLift/HeckeValues/CentralAction.lean`](../../HeckeValues/CentralAction.lean/README.md)
 <!-- /frag:index -->

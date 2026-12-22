@@ -57,7 +57,7 @@ content_hash: 75ca8bdf103f
 ## 1 · `centreCoeff_eq_integral_stabilizer` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3f018e8fb9d9 noted=3f018e8fb9d9 -->

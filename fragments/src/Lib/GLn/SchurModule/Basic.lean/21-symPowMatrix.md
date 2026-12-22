@@ -41,31 +41,31 @@ content_hash: 52cfe2f7ac8e
 - [`linSubst_mul`, `sum_monomials_eq_of_isHomogeneous`, `Monomials.isHomogeneous_linSubst`](20-linSubst_eq_bind1-and-6-more.md#frag-0607a914)
 
 **Used by:**
-- [`diagonal_pow_depth`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/15-diagonal_pow_depth.md#frag-1a679ede) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
-- [`exists_equiv_schur_one_row_eq_symPowMatrix`](../SchurMatrix.lean/41-exists_equiv_schur_one_row_eq_symPowMatrix.md#frag-1e3f6856) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
-- [`symPowMatrix_mul_multinomial`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/12-symPowMatrix_mul_multinomial.md#frag-27813bc1) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 - [`symPowMatrix_map`](23-symPowMatrix_map.md#frag-40142a4f)
-- [`substitutionOperator`](../../../../New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean/02-frobGenericMatrix-and-9-more.md#frag-5371a428) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
-- [`polyAction_mem_dividedPowerLattice`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/17-polyAction_mem_dividedPowerLattice.md#frag-581e62fe) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
-- [`exists_depthScaling_mul_letterRep_eq`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/20-exists_depthScaling_mul_letterRep_eq.md#frag-5b1995bb) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
-- [`letterRep`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
-- [`exists_weylIndex_equiv`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/30-exists_weylIndex_equiv.md#frag-64df1eac) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`letterRep_map`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/17-letterRep_map-and-3-more.md#frag-8ebe016c) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
-- [`depthScaling_eq_kroneckerPi`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/19-depthScaling_mulVec_apply-and-1-more.md#frag-97a46308) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
-- [`_root_.New.symPowMatrix_mem`](../../../../New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean/12-_root_.New.symPowMatrix_mem.md#frag-a12d9e5d) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
-- [`exists_schur_eq_map`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/31-exists_schur_eq_map.md#frag-adf2e1ad) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`exists_equiv_schur_one_row_eq_symPowMatrix`](../SchurMatrix.lean/41-exists_equiv_schur_one_row_eq_symPowMatrix.md#frag-1e3f6856) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 - [`kroneckerPi_symPowMatrix_eq_letterRep`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/28-kroneckerPi_symPowMatrix_eq_letterRep.md#frag-c76672fe) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`polyAction_polyOfCoeffs`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/16-polyAction_polyOfCoeffs.md#frag-e1264eda) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`exists_schur_eq_symPowMatrix`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/29-exists_schur_eq_symPowMatrix.md#frag-e2591110) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`exists_weylIndex_equiv`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/30-exists_weylIndex_equiv.md#frag-70ec1fa7) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`exists_schur_eq_map`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/31-exists_schur_eq_map.md#frag-adf2e1ad) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 - [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`symPowMatrix_mul_multinomial`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/12-symPowMatrix_mul_multinomial.md#frag-fdba9776) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`polyAction_mem_dividedPowerLattice`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/17-polyAction_mem_dividedPowerLattice.md#frag-581e62fe) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`depthScaling_eq_kroneckerPi`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/19-depthScaling_mulVec_apply-and-1-more.md#frag-97a46308) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`exists_depthScaling_mul_letterRep_eq`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/20-exists_depthScaling_mul_letterRep_eq.md#frag-5b1995bb) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 - [`exists_isEdgePairing`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/28-exists_isEdgePairing.md#frag-f03cdcb1) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`substitutionOperator`](../../../../New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean/02-frobGenericMatrix-and-9-more.md#frag-5371a428) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
+- [`_root_.New.symPowMatrix_mem`](../../../../New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean/12-_root_.New.symPowMatrix_mem.md#frag-a12d9e5d) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
+- [`letterRep`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`diagonal_pow_depth`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/15-diagonal_pow_depth.md#frag-5ab28277) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`polyAction_polyOfCoeffs`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/16-polyAction_polyOfCoeffs.md#frag-e1264eda) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`letterRep_map`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/17-letterRep_map-and-3-more.md#frag-8ebe016c) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 <!-- /frag:links -->
 
 <a id="frag-e7a9082a"></a>
 ## 1 · `symPowMatrix` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=79cec46df5b2 noted=79cec46df5b2 -->

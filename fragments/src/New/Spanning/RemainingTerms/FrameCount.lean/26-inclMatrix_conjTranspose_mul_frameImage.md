@@ -53,7 +53,7 @@ content_hash: 285daed2c9aa
 ## 1 · `inclMatrix_conjTranspose_mul_frameImage` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ce72e47c1fe3 noted=ce72e47c1fe3 -->

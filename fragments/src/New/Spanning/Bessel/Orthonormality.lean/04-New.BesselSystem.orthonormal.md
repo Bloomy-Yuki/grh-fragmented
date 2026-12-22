@@ -50,7 +50,7 @@ content_hash: 0e1fb9ae8fe9
 ## 1 · `New.BesselSystem.orthonormal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=034f4d995872 noted=034f4d995872 -->

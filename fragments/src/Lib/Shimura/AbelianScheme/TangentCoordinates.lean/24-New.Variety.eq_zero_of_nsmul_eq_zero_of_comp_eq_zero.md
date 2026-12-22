@@ -45,8 +45,8 @@ content_hash: 3b33eb5d4bf4
 - [`eq_zero_iff_factors_zero_section`](../Basic.lean/21-eq_zero_iff_factors_zero_section.md#frag-e1d5397e) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 
 **Used by:**
-- [`eq_zero_of_pairing_eq_zero`](../../ThetaModuli/ThetaFamilyRigidity.lean/29-eq_zero_of_pairing_eq_zero.md#frag-193b9ee6) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`FullLevelStructure.exists_pullback`](../../ThetaModuli/ThetaFamilyRigidity.lean/26-FullLevelStructure.exists_pullback.md#frag-92c3fcda) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`eq_zero_of_pairing_eq_zero`](../../ThetaModuli/ThetaFamilyRigidity.lean/29-eq_zero_of_pairing_eq_zero.md#frag-193b9ee6) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 <!-- /frag:links -->
 
 <a id="frag-7711095b"></a>

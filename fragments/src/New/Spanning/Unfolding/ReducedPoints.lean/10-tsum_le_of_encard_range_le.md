@@ -38,9 +38,9 @@ content_hash: 8f6f43c45504
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`tsum_le_relIndex_pow_mul`](11-tsum_le_relIndex_pow_mul.md#frag-48dc70a0)
 - [`encard_le_of_encard_range_le`](../../RemainingTerms/FramesOverLattice.lean/02-encard_le_of_encard_range_le.md#frag-7dab79fc) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 - [`tsum_le_of_le_classCutoff_mul`](../Packing.lean/16-tsum_le_of_le_classCutoff_mul.md#frag-cd4f4b95) · `src/New/Spanning/Unfolding/Packing.lean`
+- [`tsum_le_relIndex_pow_mul`](11-tsum_le_relIndex_pow_mul.md#frag-48dc70a0)
 <!-- /frag:links -->
 
 <a id="frag-5ecb6930"></a>

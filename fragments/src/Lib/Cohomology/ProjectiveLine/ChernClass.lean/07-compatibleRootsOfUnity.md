@@ -41,18 +41,18 @@ content_hash: 0c58b0904f7e
 - [`exists_compatible_roots`](../../../PadicComparison/Descent/TestCategory.lean/22-exists_compatible_roots.md#frag-46ea312f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
+- [`compatibleRootsOfUnity_ofAdd_one`, `isRoot_cyclotomic_compatibleRootsOfUnity`](08-compatibleRootsOfUnity_ofAdd_one-and-1-more.md#frag-bb95e2e0)
+- [`tateGen`](09-tateGen.md#frag-e39b790e)
 - [`isPrimitiveRoot_tateRoot_tateGen`](12-isPrimitiveRoot_tateRoot_tateGen.md#frag-0b534060)
 - [`exists_tilt_lift_compatibleRootsOfUnity`](../TiltedLineFormula.lean/21-exists_tilt_lift_compatibleRootsOfUnity.md#frag-218d762d) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`exists_isTodaCancellation_etaClass`](../TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-904cf6bb) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`isRoot_cyclotomic_compatibleRootsOfUnity`, `compatibleRootsOfUnity_ofAdd_one`](08-compatibleRootsOfUnity_ofAdd_one-and-1-more.md#frag-995ff658)
-- [`tateGen`](09-tateGen.md#frag-e39b790e)
 <!-- /frag:links -->
 
 <a id="frag-92694bdf"></a>
 ## 1 · `compatibleRootsOfUnity` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=54834d85fb50 noted=54834d85fb50 -->

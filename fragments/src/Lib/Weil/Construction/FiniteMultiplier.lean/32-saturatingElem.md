@@ -41,21 +41,21 @@ content_hash: 4ad4f90d14a0
 - [`IsSaturating.exists_isSaturating`](31-IsSaturating.exists_isSaturating.md#frag-d87f4cdf)
 
 **Used by:**
-- [`IsSaturating.v_det_saturatingElem`, `v_det_saturatingElem_eq_one`](33-IsSaturating.v_det_saturatingElem-and-1-more.md#frag-1f4d6ec3)
-- [`glMultiplier_eq_pow_of_local`](48-glMultiplier_eq_pow_of_local.md#frag-3e5c3150)
-- [`flipCoords_map_omega`](../../DualPair/Flip.lean/05-flipCoords_map_omega.md#frag-3f12cc95) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`glMultiplier`](36-glMultiplier.md#frag-56117ab7)
 - [`exists_finMultiplier_eq_neg_pow`](../FiniteCocycle.lean/12-exists_finMultiplier_eq_neg_pow.md#frag-5ee7ad94) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 - [`mem_cocycleRadical`](../FiniteCocycle.lean/14-mem_cocycleRadical.md#frag-7967f4d5) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`IsSaturating.v_det_saturatingElem`, `v_det_saturatingElem_eq_one`](33-IsSaturating.v_det_saturatingElem-and-1-more.md#frag-1f4d6ec3)
+- [`glMultiplier`](36-glMultiplier.md#frag-56117ab7)
 - [`glMultiplier_mul_of_map_evalAt_eq_one`](44-glMultiplier_mul_of_map_evalAt_eq_one.md#frag-db68d88c)
+- [`glMultiplier_eq_pow_of_local`](48-glMultiplier_eq_pow_of_local.md#frag-3e5c3150)
 - [`finMultiplier_onHom_left`](../../DualPair/FiniteAction.lean/08-finMultiplier_onHom_left.md#frag-f9085e83) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`flipCoords_map_omega`](../../DualPair/Flip.lean/05-flipCoords_map_omega.md#frag-3f12cc95) · `src/Lib/Weil/DualPair/Flip.lean`
 <!-- /frag:links -->
 
 <a id="frag-6c2104cf"></a>
 ## 1 · `saturatingElem` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=62cb84706e54 noted=62cb84706e54 -->

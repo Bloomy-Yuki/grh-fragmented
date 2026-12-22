@@ -47,7 +47,7 @@ content_hash: c54dd579d7a3
 ## 1 · `IsSmallForm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7908b4723079 noted=7908b4723079 -->

@@ -40,16 +40,16 @@ content_hash: 6b164fc6c5f5
 - [`geomPoints`](../Etale/EllAdicCohomology.lean/04-geomPoints.md#frag-40e2ced2) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 
 **Used by:**
-- [`finite_and_primitive_comparison`](../../PadicComparison/Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-29b3fccd) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`exists_period_map`](../../PadicComparison/HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 - [`isBijective_algToBaseChange`](03-isBijective_algToBaseChange.md#frag-37a8498e)
+- [`exists_period_map`](../../PadicComparison/HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`finite_and_primitive_comparison`](../../PadicComparison/Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-29b3fccd) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-09180cd4"></a>
 ## 1 · `algToBaseChange` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4c21f87f184a noted=4c21f87f184a -->

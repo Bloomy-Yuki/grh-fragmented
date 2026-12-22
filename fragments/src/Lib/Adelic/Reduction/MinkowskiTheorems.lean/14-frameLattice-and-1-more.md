@@ -40,17 +40,17 @@ content_hash: 2b4df0d4d2f9
 - [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`minkowski_second_theorem`](25-minkowski_second_theorem.md#frag-037f87e7)
-- [`span_frameLattice`](16-span_frameLattice.md#frag-7e065f9b)
-- [`ideleAbs_det_mul_prod_le_of_le_frameLength`](24-ideleAbs_det_mul_prod_le_of_le_frameLength.md#frag-7ee1efda)
+- [`span_frameLattice`](16-span_frameLattice.md#frag-efc90ebe)
 - [`finite_frameLattice_of_frameLength_le`](17-finite_frameLattice_of_frameLength_le.md#frag-cb391413)
+- [`ideleAbs_det_mul_prod_le_of_le_frameLength`](24-ideleAbs_det_mul_prod_le_of_le_frameLength.md#frag-97a9a490)
+- [`minkowski_second_theorem`](25-minkowski_second_theorem.md#frag-037f87e7)
 - [`_root_.New.exists_basis_frameLength_le_two_zpow`](26-_root_.New.exists_basis_frameLength_le_two_zpow.md#frag-f22ab154)
+- [`norm_apply_le_frameLength`](15-norm_apply_le_frameLength.md#frag-7152bc45)
+- [`frameLength_pos`](18-frameLength_pos.md#frag-50df7122)
 - [`frameLength_sq`](20-frameLength_sq.md#frag-1505c415)
+- [`frameLength_sq_lt_of_blockTriangular`](21-frameLength_sq_lt_of_blockTriangular.md#frag-e1dddd07)
 - [`frameLength_mkAdelicGL`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/19-frameLength_mkAdelicGL.md#frag-2eeb3868) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 - [`exists_det_ne_zero_prod_frameLength_le`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/22-exists_det_ne_zero_prod_frameLength_le.md#frag-4cef66b4) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
-- [`frameLength_pos`](18-frameLength_pos.md#frag-50df7122)
-- [`norm_apply_le_frameLength`](15-norm_apply_le_frameLength.md#frag-7152bc45)
-- [`frameLength_sq_lt_of_blockTriangular`](21-frameLength_sq_lt_of_blockTriangular.md#frag-9dac82b9)
 <!-- /frag:links -->
 
 <a id="frag-47ca9bae"></a>

@@ -47,7 +47,7 @@ content_hash: fae51423963f
 ## 1 · `New.Variety.apply_eq_ite_comp_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=95b9e726bb9a noted=95b9e726bb9a -->

@@ -35,7 +35,7 @@
 | 23 | [`secondMoment_remainingTerms_le`](23-secondMoment_remainingTerms_le.md) | theorem | 714–781 | — | — | ⬜ | *not described yet* |
 | 24 | [`linkSecondMoment_le_of_le_meetNorm`](24-linkSecondMoment_le_of_le_meetNorm.md) | theorem | 784–877 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Count.lean](../Count.lean/README.md) · [Denominators.lean](../Denominators.lean/README.md) · [Size.lean](../Size.lean/README.md)
+**Uses files:** [`src/New/Spanning/RemainingTerms/Count.lean`](../Count.lean/README.md) · [`src/New/Spanning/RemainingTerms/Denominators.lean`](../Denominators.lean/README.md) · [`src/New/Spanning/RemainingTerms/Size.lean`](../Size.lean/README.md)
 
-**Used by files:** [SquareExpansion.lean](../../Unfolding/SquareExpansion.lean/README.md)
+**Used by files:** [`src/New/Spanning/Unfolding/SquareExpansion.lean`](../../Unfolding/SquareExpansion.lean/README.md)
 <!-- /frag:index -->

@@ -42,21 +42,21 @@ content_hash: 630ad6cfd787
 - [`sphereDensity`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-815ff690) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 
 **Used by:**
-- [`normalizingConst_sq_pos`](../../MainTerm/EnergyEstimate.lean/11-normalizingConst_sq_pos.md#frag-3308a101) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
-- [`IsCutBessel.descent_last_entry_of_norm_le_one`](../../Frames/RealBandLimits.lean/07-IsCutBessel.descent_last_entry_of_norm_le_one.md#frag-4892d92f) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`pairingBoundConst_le`](../../RemainingTerms/OrbitSize.lean/12-pairingBoundConst_le.md#frag-6a96c674) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
-- [`pairingBoundConst_le_mul`](../../RemainingTerms/OrbitSize.lean/10-pairingBoundConst_le_mul.md#frag-71e9bc07) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
+- [`New.BesselSystem.exists_isKernelBound_gramSection`](../OpenCellBound.lean/22-New.BesselSystem.exists_isKernelBound_gramSection.md#frag-a0d96e1b) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 - [`New.RealPlace.lintegral_lintegral_gramSection_le`](../SobolevBound.lean/09-New.RealPlace.lintegral_lintegral_gramSection_le.md#frag-78c0acc0) · `src/New/Spanning/Bessel/SobolevBound.lean`
+- [`IsCutBessel.descent_last_entry_of_norm_le_one`](../../Frames/RealBandLimits.lean/07-IsCutBessel.descent_last_entry_of_norm_le_one.md#frag-4892d92f) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`prod_poissonConst_eq`](../../MainTerm/EnergyEstimate.lean/08-prod_poissonConst_eq.md#frag-81a984a7) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
 - [`sieve_constant_le`](../../MainTerm/EnergyEstimate.lean/10-sieve_constant_le.md#frag-90dafd23) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
-- [`New.BesselSystem.exists_isKernelBound_gramSection`](../OpenCellBound.lean/22-New.BesselSystem.exists_isKernelBound_gramSection.md#frag-a0d96e1b) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`normalizingConst_sq_pos`](../../MainTerm/EnergyEstimate.lean/11-normalizingConst_sq_pos.md#frag-3308a101) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
+- [`pairingBoundConst_le_mul`](../../RemainingTerms/OrbitSize.lean/10-pairingBoundConst_le_mul.md#frag-71e9bc07) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
+- [`pairingBoundConst_le`](../../RemainingTerms/OrbitSize.lean/12-pairingBoundConst_le.md#frag-6a96c674) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-097fbb1b"></a>
 ## 1 · `Shape.openCellConst_pos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cabdadae320b noted=cabdadae320b -->

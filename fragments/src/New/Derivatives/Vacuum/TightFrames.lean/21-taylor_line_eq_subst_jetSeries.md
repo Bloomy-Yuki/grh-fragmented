@@ -56,8 +56,8 @@ content_hash: 9fd5ee057a49
 - [`iteratedDeriv_integral_exp_mul_realVac`](20-iteratedDeriv_integral_exp_mul_realVac.md#frag-74acd909)
 
 **Used by:**
-- [`jetSeries_eq_prod_of_entireTheta_smul`](26-jetSeries_eq_prod_of_entireTheta_smul.md#frag-53c61f1d)
 - [`eq_zero_of_jetSeries_eq_zero`](22-eq_zero_of_jetSeries_eq_zero.md#frag-76087723)
+- [`jetSeries_eq_prod_of_entireTheta_smul`](26-jetSeries_eq_prod_of_entireTheta_smul.md#frag-53c61f1d)
 <!-- /frag:links -->
 
 <a id="frag-7b557d08"></a>

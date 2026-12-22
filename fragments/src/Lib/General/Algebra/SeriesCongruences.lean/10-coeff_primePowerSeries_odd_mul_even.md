@@ -48,7 +48,7 @@ content_hash: 0ec3d58b0163
 ## 1 · `coeff_primePowerSeries_odd_mul_even` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0a2cdeb54630 noted=0a2cdeb54630 -->

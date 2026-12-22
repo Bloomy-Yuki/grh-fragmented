@@ -42,25 +42,25 @@ content_hash: "226813902165"
 - [`lCoord`, `kCoord`, `iCoord`](21-kCoord-and-2-more.md#frag-c1841de0)
 
 **Used by:**
-- [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](../ZeroTerm.lean/20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-2ac1a891) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`IsAdapted.exists_apply_zero_omega_integrated_eq`](../RealTheta.lean/18-IsAdapted.exists_apply_zero_omega_integrated_eq.md#frag-3153ab01) · `src/Lib/Weil/MixedModel/RealTheta.lean`
-- [`IsAdapted.omega_projOn_adelic_of_isMixedLaw`](../ZeroTerm.lean/19-IsAdapted.omega_projOn_adelic_of_isMixedLaw.md#frag-31bbaa27) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`isMixedLaw_slice`](../ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-5ade4038) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](../ZeroTerm.lean/21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-700b2bf5) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`exists_zeroTerm_omega_eq_smul`](../ThetaInvariance.lean/07-exists_zeroTerm_omega_eq_smul.md#frag-901eee99) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`IsMixedLaw.apply_rho_lAdelic_mulVec`](49-IsMixedLaw.apply_rho_lAdelic_mulVec.md#frag-913daa30)
-- [`IsMixedLaw.apply_omega_rho_finFrameVector`](../ZeroTerm.lean/17-IsMixedLaw.apply_omega_rho_finFrameVector.md#frag-9c5d2207) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`IsAdapted.omega_projOn_of_isMixedLaw`](../ZeroTerm.lean/18-IsAdapted.omega_projOn_of_isMixedLaw.md#frag-a6a0ed05) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`IsAdapted.exists_map_vacVector_apply_zero_omega_eq`](../RealTheta.lean/19-IsAdapted.exists_map_vacVector_apply_zero_omega_eq.md#frag-b15427c7) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`isMixedLaw_comp_rho`](../RealTheta.lean/15-isMixedLaw_comp_rho.md#frag-b5d0051e) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`IsAdapted.omega_projReal_of_isMixedLaw`](../RealTheta.lean/17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-e28f182c) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`IsAdapted.exists_apply_zero_omega_integrated_eq`](../RealTheta.lean/18-IsAdapted.exists_apply_zero_omega_integrated_eq.md#frag-3153ab01) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`IsAdapted.exists_map_vacVector_apply_zero_omega_eq`](../RealTheta.lean/19-IsAdapted.exists_map_vacVector_apply_zero_omega_eq.md#frag-b15427c7) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`exists_zeroTerm_omega_eq_smul`](../ThetaInvariance.lean/07-exists_zeroTerm_omega_eq_smul.md#frag-901eee99) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`isMixedLaw_slice`](../ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-5ade4038) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`IsMixedLaw.apply_omega_rho_finFrameVector`](../ZeroTerm.lean/17-IsMixedLaw.apply_omega_rho_finFrameVector.md#frag-9c5d2207) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`IsAdapted.omega_projOn_of_isMixedLaw`](../ZeroTerm.lean/18-IsAdapted.omega_projOn_of_isMixedLaw.md#frag-a6a0ed05) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`IsAdapted.omega_projOn_adelic_of_isMixedLaw`](../ZeroTerm.lean/19-IsAdapted.omega_projOn_adelic_of_isMixedLaw.md#frag-31bbaa27) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](../ZeroTerm.lean/20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-2ac1a891) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](../ZeroTerm.lean/21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-700b2bf5) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-52d6c4cf"></a>
 ## 1 · `IsMixedLaw` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f06ea23b6430 noted=f06ea23b6430 -->

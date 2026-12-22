@@ -48,44 +48,44 @@ content_hash: ddae8c07bbd4
 - [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 
 **Used by:**
-- [`bijective_γ_smul_sub`](28-bijective_-_smul_sub-and-1-more.md#frag-03ad975f)
-- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-05bd067e) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`reductionKerInfConj`](../Mirror.lean/05-reductionKerInfConj.md#frag-0cb21b08) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`ρ_γ`](21-_-and-2-more.md#frag-1228ad33)
-- [`code`](../GeneralTheorem.lean/01-imports.md#frag-14959b31) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
-- [`divisibleSelmer`, `divisibleLength`, `twistedSelmer`, `TwistedLengthLe`](../Line.lean/04-twistedSelmer-and-3-more.md#frag-16142f5a) · `src/New/Congruences/Selmer/Line.lean`
-- [`twistedLengthLe_pointChar`](../Line.lean/16-twistedLengthLe_pointChar.md#frag-1841537d) · `src/New/Congruences/Selmer/Line.lean`
-- [`exists_twistPolynomials`](../Line.lean/21-exists_twistPolynomials.md#frag-1bfcc579) · `src/New/Congruences/Selmer/Line.lean`
-- [`nonempty_twistPolynomials_of_isTiedPrimes`](../Line.lean/20-nonempty_twistPolynomials_of_isTiedPrimes.md#frag-1ddfbd5a) · `src/New/Congruences/Selmer/Line.lean`
-- [`globalTerm`](05-globalTerm-and-4-more.md#frag-20995d29)
-- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`exists_selmerData_isTorsionLevel`](../TwistingTheorem.lean/11-exists_selmerData_isTorsionLevel.md#frag-41c1cbeb) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`SelmerDatum.eventually_reduceModPow_idOrConjInv_eq`](../Line.lean/17-SelmerDatum.eventually_reduceModPow_idOrConjInv_eq.md#frag-60a3d302) · `src/New/Congruences/Selmer/Line.lean`
+- [commands](../Count.lean/01-imports.md#frag-99370b13) · `src/New/Congruences/Selmer/Count.lean`
 - [`finite_tiedSelmer`](../Descent.lean/09-finite_tiedSelmer.md#frag-6f686a4f) · `src/New/Congruences/Selmer/Descent.lean`
+- [`totalTiedLength`](../Descent.lean/17-totalTiedLength.md#frag-de188237) · `src/New/Congruences/Selmer/Descent.lean`
+- [commands](../GeneralTheorem.lean/01-imports.md#frag-14959b31) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
+- [`twistedSelmer`, `divisibleSelmer`, `divisibleLength`, `TwistedLengthLe`](../Line.lean/04-twistedSelmer-and-3-more.md#frag-84240a23) · `src/New/Congruences/Selmer/Line.lean`
+- [`TwistedLengthLe.mono`](../Line.lean/05-TwistedLengthLe.mono.md#frag-d511dfbd) · `src/New/Congruences/Selmer/Line.lean`
+- [`reduceModPow_eq_one`](../Line.lean/11-reduceModPow_eq_one.md#frag-c35e3402) · `src/New/Congruences/Selmer/Line.lean`
+- [`length_tiedSelmer_erase_le`](../Line.lean/12-length_tiedSelmer_erase_le.md#frag-df4aab8d) · `src/New/Congruences/Selmer/Line.lean`
 - [`exists_boundsSelmer_and_eval_dvd`](../Line.lean/13-exists_boundsSelmer_and_eval_dvd.md#frag-702e2ced) · `src/New/Congruences/Selmer/Line.lean`
 - [`divisibleLength_pointChar_le`](../Line.lean/14-divisibleLength_pointChar_le.md#frag-88941198) · `src/New/Congruences/Selmer/Line.lean`
-- [`exists_mem_sahGroup_isUnit_apply`](31-exists_mem_sahGroup_isUnit_apply.md#frag-93e65360)
-- [`code`](../Count.lean/01-imports.md#frag-99370b13) · `src/New/Congruences/Selmer/Count.lean`
-- [`IsTorsionLevel`](../Line.lean/18-IsTorsionLevel.md#frag-b12a65eb) · `src/New/Congruences/Selmer/Line.lean`
-- [`span_image_sahGroup_eq_top`](32-span_image_sahGroup_eq_top.md#frag-b76388a9)
-- [`reduceModPow_eq_one`](../Line.lean/11-reduceModPow_eq_one.md#frag-c35e3402) · `src/New/Congruences/Selmer/Line.lean`
-- [`IsMainSummandLike.eventually_exists_selmerDatum`](../MainSummands.lean/15-IsMainSummandLike.eventually_exists_selmerDatum.md#frag-c81b418e) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`TwistedLengthLe.mono`](../Line.lean/05-TwistedLengthLe.mono.md#frag-d511dfbd) · `src/New/Congruences/Selmer/Line.lean`
 - [`exists_boundsSelmer_ellVal_eval_le`](../Line.lean/15-exists_boundsSelmer_ellVal_eval_le.md#frag-d98f79bb) · `src/New/Congruences/Selmer/Line.lean`
-- [`totalTiedLength`](../Descent.lean/17-totalTiedLength.md#frag-de188237) · `src/New/Congruences/Selmer/Descent.lean`
+- [`twistedLengthLe_pointChar`](../Line.lean/16-twistedLengthLe_pointChar.md#frag-1841537d) · `src/New/Congruences/Selmer/Line.lean`
+- [`SelmerDatum.eventually_reduceModPow_idOrConjInv_eq`](../Line.lean/17-SelmerDatum.eventually_reduceModPow_idOrConjInv_eq.md#frag-60a3d302) · `src/New/Congruences/Selmer/Line.lean`
+- [`IsTorsionLevel`](../Line.lean/18-IsTorsionLevel.md#frag-b12a65eb) · `src/New/Congruences/Selmer/Line.lean`
 - [`TwistPolynomials`](../Line.lean/19-TwistPolynomials.md#frag-de78c382) · `src/New/Congruences/Selmer/Line.lean`
-- [`length_tiedSelmer_erase_le`](../Line.lean/12-length_tiedSelmer_erase_le.md#frag-df4aab8d) · `src/New/Congruences/Selmer/Line.lean`
-- [`divisibleSelmerLength_le_divisibleLength`](../TwistingTheorem.lean/05-divisibleSelmerLength_le_divisibleLength.md#frag-eb40d067) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`nonempty_twistPolynomials_of_isTiedPrimes`](../Line.lean/20-nonempty_twistPolynomials_of_isTiedPrimes.md#frag-1ddfbd5a) · `src/New/Congruences/Selmer/Line.lean`
+- [`exists_twistPolynomials`](../Line.lean/21-exists_twistPolynomials.md#frag-1bfcc579) · `src/New/Congruences/Selmer/Line.lean`
+- [`IsMainSummandLike.eventually_exists_selmerDatum`](../MainSummands.lean/15-IsMainSummandLike.eventually_exists_selmerDatum.md#frag-e26b9bf2) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`reductionKerInfConj`](../Mirror.lean/05-reductionKerInfConj.md#frag-0cb21b08) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`globalTerm`](05-globalTerm-and-4-more.md#frag-20995d29)
+- [`ρ_γ`](21-_-and-2-more.md#frag-1228ad33)
 - [`sahGroup_le_normalClosure`](27-sahGroup_le_normalClosure.md#frag-f934f7ec)
-- [`SelmerDatum.apply_γ_eq_one`](../TwistingTheorem.lean/06-SelmerDatum.apply_-_eq_one.md#frag-fe7bff5b) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`bijective_γ_smul_sub`](28-bijective_-_smul_sub-and-1-more.md#frag-03ad975f)
+- [`exists_mem_sahGroup_isUnit_apply`](31-exists_mem_sahGroup_isUnit_apply.md#frag-93e65360)
+- [`span_image_sahGroup_eq_top`](32-span_image_sahGroup_eq_top.md#frag-b76388a9)
 - [`IsSmallTwist.isAuxTwist`](../TwistingTheorem.lean/04-IsSmallTwist.isAuxTwist.md#frag-ff6e1a47) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`divisibleSelmerLength_le_divisibleLength`](../TwistingTheorem.lean/05-divisibleSelmerLength_le_divisibleLength.md#frag-eb40d067) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`SelmerDatum.apply_γ_eq_one`](../TwistingTheorem.lean/06-SelmerDatum.apply_-_eq_one.md#frag-fe7bff5b) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-05bd067e) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`exists_selmerData_isTorsionLevel`](../TwistingTheorem.lean/11-exists_selmerData_isTorsionLevel.md#frag-41c1cbeb) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-4133a91c"></a>
 ## 1 · `SelmerDatum` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e1af700c47a3 noted=e1af700c47a3 -->

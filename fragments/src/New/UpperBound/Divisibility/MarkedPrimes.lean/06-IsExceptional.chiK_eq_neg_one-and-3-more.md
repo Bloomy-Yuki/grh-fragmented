@@ -49,11 +49,11 @@ content_hash: cede4c3013e3
 - [`m_pow_le_two_pow_l₀`](../../../Reduction/Data/Sizes.lean/06-r_le_two_mul_k-and-2-more.md#frag-f5102932) · `src/New/Reduction/Data/Sizes.lean`
 
 **Used by:**
+- [`IsExceptional.card_residueField`](../MarkOperator.lean/11-IsExceptional.card_residueField.md#frag-f22ea5c4) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
 - [`IsExceptional.q_eq_pow_orderOf`](10-IsExceptional.q_eq_pow_orderOf.md#frag-05defff1)
-- [`IsExceptional.hasExceptionalOrbits`](16-IsExceptional.hasExceptionalOrbits.md#frag-422780e4)
 - [`IsExceptional.star_ne`](11-IsExceptional.star_ne.md#frag-46cbf620)
 - [`exists_isFullMark`](13-exists_isFullMark.md#frag-51598e38)
-- [`IsExceptional.card_residueField`](../MarkOperator.lean/11-IsExceptional.card_residueField.md#frag-f22ea5c4) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
+- [`IsExceptional.hasExceptionalOrbits`](16-IsExceptional.hasExceptionalOrbits.md#frag-422780e4)
 - [`instance : D.HasLogUpper (D.ceilLogLifts p) (Real.log D.log…`](07-instance-D.HasLogUpper-D.ceilLogLifts-p-Real.log-D.log.md#frag-47e7d81a)
 - [`HasExceptionalOrbits`](15-HasExceptionalOrbits.md#frag-a2549a1f)
 <!-- /frag:links -->

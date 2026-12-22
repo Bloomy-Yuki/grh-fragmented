@@ -47,20 +47,20 @@ content_hash: d3d2b6c3fdcb
 - [`Space.rankOneMaps`](02-Space.rankOneMaps.md#frag-1c0b442b)
 
 **Used by:**
-- [`exists_norm_schrodingerOp_le_of_isShortPair`](11-exists_norm_schrodingerOp_le_of_isShortPair.md#frag-0312c98d)
 - [`IsShortPair.invariant_span`](10-IsShortPair.invariant_span.md#frag-569584c8)
-- [`exists_tsum_thetaTerm_schrodingerOp_le`](../ThetaIntegrals.lean/10-exists_tsum_thetaTerm_schrodingerOp_le.md#frag-56c04f4a) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
-- [`pairTheta_decay_of_onto`](13-pairTheta_decay_of_onto.md#frag-699189fe)
+- [`exists_norm_schrodingerOp_le_of_isShortPair`](11-exists_norm_schrodingerOp_le_of_isShortPair.md#frag-0312c98d)
 - [`exists_norm_pairWeil_schrodingerOp_mul_pow_le`](12-exists_norm_pairWeil_schrodingerOp_mul_pow_le.md#frag-74c10af4)
-- [`exists_norm_theta_sub_zeroTerm_le`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/10-exists_norm_theta_sub_zeroTerm_le.md#frag-beca78fc) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`pairTheta_decay_of_onto`](13-pairTheta_decay_of_onto.md#frag-699189fe)
 - [`pairTheta_decay_of_injective`](14-pairTheta_decay_of_injective.md#frag-e0c941dd)
+- [`exists_tsum_thetaTerm_schrodingerOp_le`](../ThetaIntegrals.lean/10-exists_tsum_thetaTerm_schrodingerOp_le.md#frag-56c04f4a) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`exists_norm_theta_sub_zeroTerm_le`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/10-exists_norm_theta_sub_zeroTerm_le.md#frag-beca78fc) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 <!-- /frag:links -->
 
 <a id="frag-80cbfd41"></a>
 ## 1 · `IsShortPair` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=703cd5abb507 noted=703cd5abb507 -->

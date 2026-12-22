@@ -41,11 +41,11 @@ content_hash: 62cebc45a6f5
 
 **Used by:**
 - [`norm_principalMinor_mul_gain_le`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/06-norm_principalMinor_mul_gain_le.md#frag-1de669b4) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`weightMinors_neg`](../MinorProducts.lean/03-weightMinors_neg.md#frag-61cebde2) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 - [`norm_det_blockDiagPart_pow_le`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/09-norm_det_blockDiagPart_pow_le.md#frag-6f38fb8b) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`U.principalMinor_compl`](13-U.principalMinor_compl-and-1-more.md#frag-869a1acc)
-- [`polyMatrixCoeff_eq_holMinorsPi_mul_conj`](../../../SiegelWeil/Reproduction.lean/04-polyMatrixCoeff_eq_holMinorsPi_mul_conj.md#frag-a093012b) · `src/Lib/SiegelWeil/Reproduction.lean`
+- [`weightMinors_neg`](../MinorProducts.lean/03-weightMinors_neg.md#frag-61cebde2) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 - [`principalMinor_pairHomInf_neg`](../../../SiegelWeil/Reproduction.lean/03-principalMinor_pairHomInf_neg.md#frag-dd321eef) · `src/Lib/SiegelWeil/Reproduction.lean`
+- [`polyMatrixCoeff_eq_holMinorsPi_mul_conj`](../../../SiegelWeil/Reproduction.lean/04-polyMatrixCoeff_eq_holMinorsPi_mul_conj.md#frag-a093012b) · `src/Lib/SiegelWeil/Reproduction.lean`
 <!-- /frag:links -->
 
 <a id="frag-6a9b2940"></a>

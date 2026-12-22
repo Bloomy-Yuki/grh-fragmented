@@ -55,7 +55,7 @@ content_hash: f882559f1435
 ## 1 · `FullLevelStructure.exists_isTranslationLift` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3ff2512b3e1a noted=3ff2512b3e1a -->

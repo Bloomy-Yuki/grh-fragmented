@@ -47,10 +47,10 @@ content_hash: 36996b57c05c
 - [`isotropicCols`, `definiteCols`](../Basic.lean/08-G1-and-9-more.md#frag-7bb435d4) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`norm_le_of_mem_homogeneousBall`](30-norm_le_of_mem_homogeneousBall.md#frag-26f0baea)
-- [`coe_mul_eq_eichlerMatrix`, `eichlerScalars_eq_of_coe_eq`, `eichlerVectors_eq_of_coe_eq`, `coe_eq_eichlerMatrix_of_mem_besselU0`](23-continuous_eichlerVectors-and-7-more.md#frag-3fefd8b0)
 - [`eichlerMatrix_mul`](20-eichlerMatrix_mul.md#frag-66d467fe)
 - [`coe_unipotentOf_eq_eichlerMatrix`](21-coe_unipotentOf_eq_eichlerMatrix.md#frag-7cce12a6)
+- [`eichlerVectors_eq_of_coe_eq`, `eichlerScalars_eq_of_coe_eq`, `coe_eq_eichlerMatrix_of_mem_besselU0`, `coe_mul_eq_eichlerMatrix`](23-continuous_eichlerVectors-and-7-more.md#frag-4f13d8d1)
+- [`norm_le_of_mem_homogeneousBall`](30-norm_le_of_mem_homogeneousBall.md#frag-26f0baea)
 <!-- /frag:links -->
 
 <a id="frag-1fc956e8"></a>

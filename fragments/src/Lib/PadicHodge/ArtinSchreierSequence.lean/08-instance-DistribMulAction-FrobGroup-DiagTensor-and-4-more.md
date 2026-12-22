@@ -43,49 +43,49 @@ content_hash: 31f30747b98e
 - [`baseChangePairing`](../Crystalline/Basic.lean/23-instance-LinearOrder-Ideal-OFlat-and-1-more.md#frag-5ba4620a) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`z_smul_map_mem_smallPart`](../../../New/Congruences/Lifting/SafeMoves.lean/04-z_smul_map_mem_smallPart.md#frag-028f4ab5) · `src/New/Congruences/Lifting/SafeMoves.lean`
-- [`wittMap`, `forms`, `ainfLattice`](../Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-75cd5fbc) · `src/Lib/PadicHodge/Kisin/Modules.lean`
-- [`SidePairing.isSafe_of_orders`](../../../New/Congruences/Lifting/SafeMoves.lean/05-SidePairing.isSafe_of_orders.md#frag-b2946a2f) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`map_mk`](11-map_mk.md#frag-bcf60fc3)
+- [`wittMap`, `ainfLattice`, `forms`](../Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-75cd5fbc) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`wittPairing_constantAt_and_extensionForm`](../../../New/Congruences/Lifting/SafeMoves.lean/02-wittPairing_constantAt_and_extensionForm.md#frag-dbeedbdc) · `src/New/Congruences/Lifting/SafeMoves.lean`
+- [`z_smul_map_mem_smallPart`](../../../New/Congruences/Lifting/SafeMoves.lean/04-z_smul_map_mem_smallPart.md#frag-028f4ab5) · `src/New/Congruences/Lifting/SafeMoves.lean`
+- [`SidePairing.isSafe_of_orders`](../../../New/Congruences/Lifting/SafeMoves.lean/05-SidePairing.isSafe_of_orders.md#frag-b2946a2f) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`map_wittPairing_extensionForm`](../../../New/Congruences/Lifting/SidePoints.lean/39-map_wittPairing_extensionForm.md#frag-ddbf7a3c) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`pair_mk`](12-pair_mk.md#frag-258d0729)
-- [`wittPairing`](../../../New/Congruences/Lifting/HodgeExpansion.lean/02-wittPairing-and-1-more.md#frag-35113145) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`Pairing.wittPairing`](../../../New/Congruences/Lifting/CupProductBound.lean/07-Pairing.wittPairing-and-3-more.md#frag-921a711a) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`ainfLattice_eq_span_basis`](../Kisin/Modules.lean/30-ainfLattice_eq_span_basis.md#frag-025b4596) · `src/Lib/PadicHodge/Kisin/Modules.lean`
-- [`constantAt`](../../../New/Congruences/Lifting/CupProductBound.lean/22-constantAt-and-2-more.md#frag-03c16b50) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`exists_extend_form`](../../../New/Congruences/Lifting/SidePoints.lean/20-exists_extend_form.md#frag-0d6e2575) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`letterProj_mk_mem_ainfLattice`](../Kisin/Modules.lean/38-mk_one_mem_ainfLattice-and-1-more.md#frag-0f39a876) · `src/Lib/PadicHodge/Kisin/Modules.lean`
-- [`_root_.New.Lift.diagTensor_induction`, `smul_mk`, `induction`](09-induction-and-2-more.md#frag-147cb3e1)
-- [`apply_eq_of_mem_fracSpan`](../Kisin/Modules.lean/31-apply_eq_of_mem_fracSpan.md#frag-1ac46245) · `src/Lib/PadicHodge/Kisin/Modules.lean`
-- [`Pairing.nsmul_modPairing_eq_coboundary`](../../../New/Congruences/Lifting/CupProductBound.lean/16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-2a1e59da) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`latticeVec`](../Kisin/FrameTheorem.lean/05-instance-IsTorsionFree-Ainf-L.Ambient-and-1-more.md#frag-3576022b) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`constantAt_mem_stdOrdersPart`](../../../New/Congruences/Lifting/CupProductBound.lean/27-constantAt_mem_stdOrdersPart.md#frag-360a4e2c) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`Pairing.phi_smul_sub_mem_smallPart`](../../../New/Congruences/Lifting/CupProductBound.lean/15-Pairing.phi_smul_sub_mem_smallPart.md#frag-3c194b9b) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`conjForm_mem_crysForms`](../../../New/Congruences/Lifting/TameCharts.lean/03-conjForm_mem_crysForms.md#frag-40e9474e) · `src/New/Congruences/Lifting/TameCharts.lean`
-- [`crysForms`](../Kisin/Modules.lean/11-semilinearAct-and-2-more.md#frag-52db4fd3) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`wittPairing`](../../../New/Congruences/Lifting/HodgeExpansion.lean/02-wittPairing-and-1-more.md#frag-35113145) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`induction`, `_root_.New.Lift.diagTensor_induction`, `smul_mk`](09-induction-and-2-more.md#frag-9f332f02)
 - [`instance [SMul (FrobGroup Γ) R] [SMulDistribClass (FrobGrou…`](10-instance-SMul-FrobGroup-R-SMulDistribClass-FrobGrou.md#frag-55eb6a80)
-- [`phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms`](../Kisin/FrameTheorem.lean/19-phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms.md#frag-564de797) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`basisValues`](../Kisin/Modules.lean/29-basisValues.md#frag-6774cb58) · `src/Lib/PadicHodge/Kisin/Modules.lean`
-- [`TateTwist.eq_zero_of_mk_one_mem_smallPart`](24-TateTwist.eq_zero_of_mk_one_mem_smallPart.md#frag-67ab84e5)
-- [`exists_mem_form_cocycle_eq_coboundary`](../../../New/Congruences/Lifting/SidePoints.lean/18-exists_mem_form_cocycle_eq_coboundary.md#frag-6834bce9) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`letterOp_pow_mk`](../Kisin/Modules.lean/19-letterOp_pow_mk.md#frag-6f4cb2bd) · `src/Lib/PadicHodge/Kisin/Modules.lean`
-- [`smul_mem_ainfLattice_of_frobE_smul_mem`](../../../New/Congruences/Lifting/HodgeExpansion.lean/12-smul_mem_ainfLattice_of_frobE_smul_mem.md#frag-70f0ed44) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`TateTwist.exists_sub_mk_one_mem_smallPart_of_phi_smul_sub_mem`](23-TateTwist.exists_sub_mk_one_mem_smallPart_of_phi_smul_sub_me.md#frag-7ccac265)
-- [`JumpLattice.kisinModule_eq_span_of_trivial`](../../../New/Congruences/Lifting/CupProductBound.lean/20-JumpLattice.kisinModule_eq_span_of_trivial.md#frag-7f353fbc) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`exists_functional_extend`](../Kisin/FrameTheorem.lean/02-exists_functional_extend.md#frag-97396090) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`RespectsGaloisAction`, `ShiftsHodgeFil`](../../../New/Congruences/Lifting/HodgeExpansion.lean/05-shiftedOrders-and-2-more.md#frag-9d93452d) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`smallPart`](13-smallPart.md#frag-a2ed6434)
-- [`Pairing.IsScaledCupCoboundary.of_isSafePath`](../../../New/Congruences/Lifting/CupProductBound.lean/17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-a36af96d) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`TateTwist.exists_sub_mk_one_mem_smallPart_of_phi_smul_sub_mem`](23-TateTwist.exists_sub_mk_one_mem_smallPart_of_phi_smul_sub_me.md#frag-7ccac265)
+- [`TateTwist.eq_zero_of_mk_one_mem_smallPart`](24-TateTwist.eq_zero_of_mk_one_mem_smallPart.md#frag-67ab84e5)
 - [`TateTwist.eventually_map_smul_sub_mem_smallPart`](25-TateTwist.eventually_map_smul_sub_mem_smallPart.md#frag-b92201e9)
-- [`projTrivial_sum_of_liesOver`](../../../New/Congruences/Lifting/SafeMoves.lean/10-liesOver_of_mem_pointsOver-and-2-more.md#frag-c1b42951) · `src/New/Congruences/Lifting/SafeMoves.lean`
-- [`apply_mem_hodgeFil_of_forall_formsOfType`](../../../New/Congruences/Lifting/HodgeExpansion.lean/06-apply_mem_hodgeFil_of_forall_formsOfType.md#frag-ce9ee5c5) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`formsOfType`](../Kisin/Modules.lean/14-formsOfType-and-3-more.md#frag-dd0c720e) · `src/Lib/PadicHodge/Kisin/Modules.lean`
-- [`exists_linearMap_form_cocycle_eq_coboundary`](../../../New/Congruences/Lifting/SidePoints.lean/19-exists_linearMap_form_cocycle_eq_coboundary.md#frag-e9abfa29) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`sum_coeff_smul_conjForm_apply_eq_zero`](../../../New/Congruences/Lifting/TameCharts.lean/04-sum_coeff_smul_conjForm_apply_eq_zero.md#frag-e9f0994f) · `src/New/Congruences/Lifting/TameCharts.lean`
 - [`TateTwist.smallPart_spec`](26-TateTwist.smallPart_spec.md#frag-f3f3aab9)
-- [`exists_forall_z_pow_mem_liftIdeal`](../../../New/Congruences/Lifting/CupProductBound.lean/41-exists_forall_z_pow_mem_liftIdeal.md#frag-f7aef677) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`exists_functional_extend`](../Kisin/FrameTheorem.lean/02-exists_functional_extend.md#frag-97396090) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`equivariant_iff_basisValues`](../Kisin/FrameTheorem.lean/03-equivariant_iff_basisValues.md#frag-f8e63c00) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`latticeVec`](../Kisin/FrameTheorem.lean/05-instance-IsTorsionFree-Ainf-L.Ambient-and-1-more.md#frag-3576022b) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms`](../Kisin/FrameTheorem.lean/19-phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms.md#frag-564de797) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`crysForms`](../Kisin/Modules.lean/11-semilinearAct-and-2-more.md#frag-52db4fd3) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`formsOfType`](../Kisin/Modules.lean/14-formsOfType-and-3-more.md#frag-dd0c720e) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`letterOp_pow_mk`](../Kisin/Modules.lean/19-letterOp_pow_mk.md#frag-6f4cb2bd) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`basisValues`](../Kisin/Modules.lean/29-basisValues.md#frag-6774cb58) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`ainfLattice_eq_span_basis`](../Kisin/Modules.lean/30-ainfLattice_eq_span_basis.md#frag-025b4596) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`apply_eq_of_mem_fracSpan`](../Kisin/Modules.lean/31-apply_eq_of_mem_fracSpan.md#frag-1ac46245) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`letterProj_mk_mem_ainfLattice`](../Kisin/Modules.lean/38-mk_one_mem_ainfLattice-and-1-more.md#frag-0f39a876) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Pairing.phi_smul_sub_mem_smallPart`](../../../New/Congruences/Lifting/CupProductBound.lean/15-Pairing.phi_smul_sub_mem_smallPart.md#frag-3c194b9b) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.nsmul_modPairing_eq_coboundary`](../../../New/Congruences/Lifting/CupProductBound.lean/16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-2a1e59da) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.IsScaledCupCoboundary.of_isSafePath`](../../../New/Congruences/Lifting/CupProductBound.lean/17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-a36af96d) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`JumpLattice.kisinModule_eq_span_of_trivial`](../../../New/Congruences/Lifting/CupProductBound.lean/20-JumpLattice.kisinModule_eq_span_of_trivial.md#frag-7f353fbc) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`constantAt`](../../../New/Congruences/Lifting/CupProductBound.lean/22-constantAt-and-2-more.md#frag-03c16b50) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`constantAt_mem_stdOrdersPart`](../../../New/Congruences/Lifting/CupProductBound.lean/27-constantAt_mem_stdOrdersPart.md#frag-360a4e2c) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`exists_forall_z_pow_mem_liftIdeal`](../../../New/Congruences/Lifting/CupProductBound.lean/41-exists_forall_z_pow_mem_liftIdeal.md#frag-f7aef677) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`ShiftsHodgeFil`, `RespectsGaloisAction`](../../../New/Congruences/Lifting/HodgeExpansion.lean/05-shiftedOrders-and-2-more.md#frag-e08f8d01) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`apply_mem_hodgeFil_of_forall_formsOfType`](../../../New/Congruences/Lifting/HodgeExpansion.lean/06-apply_mem_hodgeFil_of_forall_formsOfType.md#frag-ce9ee5c5) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`smul_mem_ainfLattice_of_frobE_smul_mem`](../../../New/Congruences/Lifting/HodgeExpansion.lean/12-smul_mem_ainfLattice_of_frobE_smul_mem.md#frag-70f0ed44) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`projTrivial_sum_of_liesOver`](../../../New/Congruences/Lifting/SafeMoves.lean/10-liesOver_of_mem_pointsOver-and-2-more.md#frag-c1b42951) · `src/New/Congruences/Lifting/SafeMoves.lean`
+- [`exists_mem_form_cocycle_eq_coboundary`](../../../New/Congruences/Lifting/SidePoints.lean/18-exists_mem_form_cocycle_eq_coboundary.md#frag-ad658bae) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`exists_linearMap_form_cocycle_eq_coboundary`](../../../New/Congruences/Lifting/SidePoints.lean/19-exists_linearMap_form_cocycle_eq_coboundary.md#frag-e9abfa29) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`exists_extend_form`](../../../New/Congruences/Lifting/SidePoints.lean/20-exists_extend_form.md#frag-3826fc27) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`conjForm_mem_crysForms`](../../../New/Congruences/Lifting/TameCharts.lean/03-conjForm_mem_crysForms.md#frag-40e9474e) · `src/New/Congruences/Lifting/TameCharts.lean`
+- [`sum_coeff_smul_conjForm_apply_eq_zero`](../../../New/Congruences/Lifting/TameCharts.lean/04-sum_coeff_smul_conjForm_apply_eq_zero.md#frag-e9f0994f) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-406cf8bb"></a>

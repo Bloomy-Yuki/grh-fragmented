@@ -43,16 +43,16 @@ content_hash: 81989945a178
 - [`_root_.New.Cohomology.resH2_classOfInvariant`](09-_root_.New.Cohomology.resH2_classOfInvariant.md#frag-beeeb718)
 
 **Used by:**
+- [`classOfInvariant_bijective`](11-classOfInvariant_bijective.md#frag-81c2d9f7)
 - [`Cohomology.char_eq_zero_of_cyclicClass_eq_zero`](../../LocalDuality/DualityInequality.lean/02-Cohomology.char_eq_zero_of_cyclicClass_eq_zero.md#frag-517bc0a7) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 - [`DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le`](../../LocalDuality/DualityInequality.lean/03-DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le.md#frag-79971350) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`classOfInvariant_bijective`](11-classOfInvariant_bijective.md#frag-81c2d9f7)
 <!-- /frag:links -->
 
 <a id="frag-14c3c398"></a>
 ## 1 · `resH2_classOfInvariant_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=30393d9530a8 noted=30393d9530a8 -->

@@ -48,7 +48,7 @@ content_hash: 2bb8dc1699f4
 ## 1 · `IsLinearSystem.pull` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c9d40b18eba4 noted=c9d40b18eba4 -->

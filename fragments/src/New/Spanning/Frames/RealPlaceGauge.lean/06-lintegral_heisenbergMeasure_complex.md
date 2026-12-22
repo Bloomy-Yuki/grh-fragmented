@@ -52,7 +52,7 @@ content_hash: 5e30b998ef16
 ## 1 · `lintegral_heisenbergMeasure_complex` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6865befeb3cd noted=6865befeb3cd -->

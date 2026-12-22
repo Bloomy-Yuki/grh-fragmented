@@ -50,7 +50,7 @@ content_hash: f03793cb5aa7
 ## 1 · `mul_apply_eStar_of_rowCoords` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e9f223b67708 noted=e9f223b67708 -->

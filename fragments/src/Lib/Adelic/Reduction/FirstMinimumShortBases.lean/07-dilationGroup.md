@@ -41,28 +41,28 @@ content_hash: 7a5d71d11bd3
 - [`gram_invariant`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-66dc5145) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`charpoly_radical_mul`](../../TraceFormula/IsotropicStabiliser.lean/13-charpoly_radical_mul.md#frag-10ccdb7b) · `src/Lib/Adelic/TraceFormula/IsotropicStabiliser.lean`
-- [`unipotentRadical`](../../AutomorphicForms/UnipotentRadical.lean/03-unipotentRadical.md#frag-12ffb742) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
-- [`mem_dilationGroup_of_eq_radicalElem`](../../AutomorphicForms/UnipotentRadical.lean/18-mem_dilationGroup_of_eq_radicalElem.md#frag-153b9c4d) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
 - [`mem_dilationGroup_of_ratEmbed_mem_radical`](../../AutomorphicForms/Cuspidality.lean/07-mem_dilationGroup_of_ratEmbed_mem_radical.md#frag-170bf43b) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`mul_eq_self_of_mem_dilationGroup`, `gram_mul_eq_of_mem_dilationGroup`, `mem_spanStabilizer_of_mem_dilationGroup`](../../TraceFormula/IsotropicStabiliser.lean/05-gram_eq_zero_symm-and-4-more.md#frag-1fd2fb49) · `src/Lib/Adelic/TraceFormula/IsotropicStabiliser.lean`
-- [`exists_norm_partialKernel_spanStabilizer_le`](../../TraceFormula/Convergence.lean/20-exists_norm_partialKernel_spanStabilizer_le.md#frag-45dc65f0) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
-- [`IsCuspKernel.integral_mul_eq_zero`](../../AutomorphicForms/UnipotentRadical.lean/11-IsCuspKernel.integral_mul_eq_zero.md#frag-73e6be78) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
-- [`eq_radicalElem_of_mem_dilationGroup`](../../AutomorphicForms/UnipotentRadical.lean/20-eq_radicalElem_of_mem_dilationGroup.md#frag-8f904369) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
 - [`Space.norm_le_of_oscillation`](../../AutomorphicForms/Cuspidality.lean/22-Space.norm_le_of_oscillation.md#frag-a24bdc2e) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`mk_one_mem_dilationGroup_iff`](../../AutomorphicForms/UnipotentRadical.lean/02-mk_one_mem_dilationGroup_iff.md#frag-b60cba13) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
-- [`New.DiscreteSeries.exists_conj_mem_dilationGroup`](../../../DiscreteSeries/CuspKernel.lean/14-New.DiscreteSeries.exists_conj_mem_dilationGroup.md#frag-c05d73d9) · `src/Lib/DiscreteSeries/CuspKernel.lean`
-- [`exists_radicalElem_mul_eq`](../../AutomorphicForms/UnipotentRadical.lean/21-exists_radicalElem_mul_eq.md#frag-c34d3fd8) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
-- [`mk_one_mem_unipotentRadical`](../../AutomorphicForms/UnipotentRadical.lean/07-mk_one_mem_unipotentRadical.md#frag-cb32aeb8) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
 - [`exists_norm_le_of_radicalCovered`](../../AutomorphicForms/Cuspidality.lean/31-exists_norm_le_of_radicalCovered.md#frag-e919fee7) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`mk_one_mem_dilationGroup_iff`](../../AutomorphicForms/UnipotentRadical.lean/02-mk_one_mem_dilationGroup_iff.md#frag-b60cba13) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
+- [`unipotentRadical`](../../AutomorphicForms/UnipotentRadical.lean/03-unipotentRadical.md#frag-12ffb742) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
+- [`mk_one_mem_unipotentRadical`](../../AutomorphicForms/UnipotentRadical.lean/07-mk_one_mem_unipotentRadical.md#frag-cb32aeb8) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
 - [`log_norm_inv_mul_of_mem_dilationGroup`](../../AutomorphicForms/UnipotentRadical.lean/10-log_norm_inv_mul_of_mem_dilationGroup.md#frag-eab63045) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
+- [`IsCuspKernel.integral_mul_eq_zero`](../../AutomorphicForms/UnipotentRadical.lean/11-IsCuspKernel.integral_mul_eq_zero.md#frag-73e6be78) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
+- [`mem_dilationGroup_of_eq_radicalElem`](../../AutomorphicForms/UnipotentRadical.lean/18-mem_dilationGroup_of_eq_radicalElem.md#frag-153b9c4d) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
+- [`eq_radicalElem_of_mem_dilationGroup`](../../AutomorphicForms/UnipotentRadical.lean/20-eq_radicalElem_of_mem_dilationGroup.md#frag-8f904369) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
+- [`exists_radicalElem_mul_eq`](../../AutomorphicForms/UnipotentRadical.lean/21-exists_radicalElem_mul_eq.md#frag-c34d3fd8) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
+- [`exists_norm_partialKernel_spanStabilizer_le`](../../TraceFormula/Convergence.lean/20-exists_norm_partialKernel_spanStabilizer_le.md#frag-45dc65f0) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
+- [`mul_eq_self_of_mem_dilationGroup`, `gram_mul_eq_of_mem_dilationGroup`, `mem_spanStabilizer_of_mem_dilationGroup`](../../TraceFormula/IsotropicStabiliser.lean/05-gram_eq_zero_symm-and-4-more.md#frag-1fd2fb49) · `src/Lib/Adelic/TraceFormula/IsotropicStabiliser.lean`
+- [`charpoly_radical_mul`](../../TraceFormula/IsotropicStabiliser.lean/13-charpoly_radical_mul.md#frag-10ccdb7b) · `src/Lib/Adelic/TraceFormula/IsotropicStabiliser.lean`
+- [`New.DiscreteSeries.exists_conj_mem_dilationGroup`](../../../DiscreteSeries/CuspKernel.lean/14-New.DiscreteSeries.exists_conj_mem_dilationGroup.md#frag-c05d73d9) · `src/Lib/DiscreteSeries/CuspKernel.lean`
 <!-- /frag:links -->
 
 <a id="frag-e3afd580"></a>
 ## 1 · `dilationGroup` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=45f2d584e0cc noted=45f2d584e0cc -->

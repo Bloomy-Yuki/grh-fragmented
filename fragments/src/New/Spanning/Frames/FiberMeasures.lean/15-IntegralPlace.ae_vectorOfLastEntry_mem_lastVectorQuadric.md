@@ -49,10 +49,10 @@ content_hash: d5f0102e928f
 - [`form_vectorOfLastEntry`](../StandardLevel.lean/03-form_vectorOfLastEntry.md#frag-c8fa4f7f) · `src/New/Spanning/Frames/StandardLevel.lean`
 
 **Used by:**
-- [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](../../MainTerm/SiegelTopBound.lean/24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-34ad38cc) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`integrable_fiberPairing_vectorOfLastEntry`](../TopFloor.lean/25-integrable_fiberPairing_vectorOfLastEntry.md#frag-38ea2ae4) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`continuous_lastEntryDensity`](../TopFloor.lean/24-continuous_lastEntryDensity.md#frag-7dccfdde) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`integral_lastEntryDensity`](../TopFloor.lean/23-integral_lastEntryDensity.md#frag-de5e708e) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`continuous_lastEntryDensity`](../TopFloor.lean/24-continuous_lastEntryDensity.md#frag-7dccfdde) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`integrable_fiberPairing_vectorOfLastEntry`](../TopFloor.lean/25-integrable_fiberPairing_vectorOfLastEntry.md#frag-38ea2ae4) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](../../MainTerm/SiegelTopBound.lean/24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-34ad38cc) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-247c7bfb"></a>

@@ -50,7 +50,7 @@ content_hash: 5da263d26a5d
 ## 1 · `smoothOfRelativeDimension_fibrePower` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6f88290d248d noted=6f88290d248d -->

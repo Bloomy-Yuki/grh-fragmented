@@ -40,20 +40,20 @@ content_hash: 9c1ccdb811ae
 - [`reduction`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-39eeed39) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`exists_stdClassSum_modKernelStdSpace_neg_eq_one`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/07-exists_stdClassSum_modKernelStdSpace_neg_eq_one.md#frag-15c83e48) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`Exchange.exists_conj_modKernel_eq_swap`](../Flip.lean/19-Exchange.exists_conj_modKernel_eq_swap.md#frag-16947485) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`map_negSource_modDatum`](20-map_negSource_modDatum.md#frag-58801846)
+- [`map_negSource_modDatum`](20-map_negSource_modDatum.md#frag-da3d134a)
 - [`exists_conj_modKernel_eq_mul_modKernel_neg`](21-exists_conj_modKernel_eq_mul_modKernel_neg.md#frag-58a2f11f)
-- [`exists_mul_stdClassSum_eq_carrierForm`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/08-exists_mul_stdClassSum_eq_carrierForm.md#frag-71767cbb) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`exists_stdKernel_neg_left`](22-exists_stdKernel_neg_left.md#frag-b45fc78c)
 - [`Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTransposedLift`](../../../../New/Determinant/Chain/TriangleLifts.lean/11-Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTrans.md#frag-e2789735) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`exists_stdClassSum_modKernelStdSpace_neg_eq_one`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/07-exists_stdClassSum_modKernelStdSpace_neg_eq_one.md#frag-ed2a4d3a) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`exists_mul_stdClassSum_eq_carrierForm`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/08-exists_mul_stdClassSum_eq_carrierForm.md#frag-71767cbb) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-dc206deb"></a>
 ## 1 · `Modulus.normNegOne` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=829563f1c24b noted=829563f1c24b -->

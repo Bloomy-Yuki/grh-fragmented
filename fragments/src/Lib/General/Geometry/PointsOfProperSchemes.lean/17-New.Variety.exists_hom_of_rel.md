@@ -40,8 +40,8 @@ content_hash: 403e5e3a9a4e
 - [`isAdditive_of_universal`](../../../Shimura/AbelianScheme/Basic.lean/08-isAdditive_of_universal.md#frag-40807f7f) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 
 **Used by:**
-- [`drinfeld_lift`](../../../Shimura/Deformation/TangentBound.lean/06-drinfeld_lift.md#frag-b5f56e69) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`exists_isAdditive_comp_eq_of_isIsogeny`](../../../Shimura/AbelianScheme/IsogenyFlatness.lean/04-exists_isAdditive_comp_eq_of_isIsogeny.md#frag-d6cbfa1f) · `src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean`
+- [`drinfeld_lift`](../../../Shimura/Deformation/TangentBound.lean/06-drinfeld_lift.md#frag-b5f56e69) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-90a2f258"></a>

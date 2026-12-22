@@ -43,21 +43,21 @@ content_hash: cbca175816be
 - [`principalIdele`](../../../../Lib/ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac) · `src/Lib/ClassField/Places/Ideles.lean`
 
 **Used by:**
-- [`v_gradingY_genericConst_eq_ideleA_mul_star`](../../Seesaw/LevelIdeles.lean/05-v_gradingY_genericConst_eq_ideleA_mul_star.md#frag-0b11acc9) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
 - [`filling_fits`](../../../Spanning/Unfolding/FillingAdmissible.lean/02-filling_fits.md#frag-2ab1c3ad) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`latticeScale`](12-latticeScale-and-1-more.md#frag-76c8572d)
+- [`exists_space_isStd_of_le_and_gram_eq_of_lt`](13-exists_space_isStd_of_le_and_gram_eq_of_lt.md#frag-da5b8d01)
 - [`exists_spaceY_xFin_eq`](16-exists_spaceY_xFin_eq.md#frag-90bc5b0b)
-- [`v_alpha_mul_star_eq_ideleA_norm_mul_M`](../../Seesaw/LevelIdeles.lean/04-v_alpha_mul_star_eq_ideleA_norm_mul_M.md#frag-9393f75b) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
-- [`flipScale_mul_divStar_ideleA`](../../Seesaw/GoodDatum.lean/05-flipScale_mul_divStar_ideleA.md#frag-9460297d) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`hasLatticeBounds_of_unfoldStage_ne_zero`](../../Seesaw/UnfoldingStages.lean/39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-97021564) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`exists_space_isStd_of_le_and_gram_eq_of_lt`](13-exists_space_isStd_of_le_and_gram_eq_of_lt.md#frag-98c09117)
+- [`flipScale_mul_divStar_ideleA`](../../Seesaw/GoodDatum.lean/05-flipScale_mul_divStar_ideleA.md#frag-db46dfb5) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`latticeScale_two_mul`](../../Seesaw/GoodDatum.lean/07-isScalingAtM_one-and-2-more.md#frag-e0e4bfbb) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`v_alpha_mul_star_eq_ideleA_norm_mul_M`](../../Seesaw/LevelIdeles.lean/04-v_alpha_mul_star_eq_ideleA_norm_mul_M.md#frag-d24f1bc4) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
+- [`v_gradingY_genericConst_eq_ideleA_mul_star`](../../Seesaw/LevelIdeles.lean/05-v_gradingY_genericConst_eq_ideleA_mul_star.md#frag-0b11acc9) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
 - [`spansLattice_gradingY`](../../Seesaw/LevelIdeles.lean/06-spansLattice_gradingY.md#frag-c828a529) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
 - [`map_stringMapFin_latticePlus_gradingY`](../../Seesaw/UnfoldingStages.lean/36-map_stringMapFin_latticePlus_gradingY.md#frag-ce366277) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`latticeScale_two_mul`](../../Seesaw/GoodDatum.lean/07-isScalingAtM_one-and-2-more.md#frag-e0e4bfbb) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`isSplitSquarefree_piNIdele`](11-isSplitSquarefree_piNIdele.md#frag-3be57554)
+- [`hasLatticeBounds_of_unfoldStage_ne_zero`](../../Seesaw/UnfoldingStages.lean/39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-97021564) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`filling`](../../../Spanning/Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
-- [`relIndex_latticeStabilizer`](../../../Spanning/Unfolding/FillingAdmissible.lean/13-relIndex_latticeStabilizer.md#frag-4e38e5a9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`inclXFin_zero_mem_stdLevel_iff`](../../../Spanning/Unfolding/FillingAdmissible.lean/03-inclXFin_zero_mem_stdLevel_iff-and-1-more.md#frag-feeaf298) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`relIndex_latticeStabilizer`](../../../Spanning/Unfolding/FillingAdmissible.lean/13-relIndex_latticeStabilizer.md#frag-4e38e5a9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`isSplitSquarefree_piNIdele`](11-isSplitSquarefree_piNIdele.md#frag-3be57554)
 <!-- /frag:links -->
 
 <a id="frag-a914e09a"></a>

@@ -55,7 +55,7 @@ content_hash: a037a56f4ec6
 ## 1 · `New.Data.CriticalPair.chosenGroupOrder_mul_denomBound_sq_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e05cedb135c noted=7e05cedb135c -->

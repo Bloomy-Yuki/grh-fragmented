@@ -44,8 +44,8 @@ content_hash: 796f23ea15b3
 - [`map_twistedNorm`](../../BaseChange/Defs.lean/07-map_twistedNorm.md#frag-3da732c4) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 
 **Used by:**
-- [`unitary_hilbert90_at_level`](../UnitaryGroups.lean/13-unitary_hilbert90_at_level.md#frag-d32caafe) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
 - [`IsTameAtLevel.hilbert90_unit`](27-IsTameAtLevel.hilbert90_unit.md#frag-e60d2e90)
+- [`unitary_hilbert90_at_level`](../UnitaryGroups.lean/13-unitary_hilbert90_at_level.md#frag-d32caafe) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
 <!-- /frag:links -->
 
 <a id="frag-f2ac1c83"></a>

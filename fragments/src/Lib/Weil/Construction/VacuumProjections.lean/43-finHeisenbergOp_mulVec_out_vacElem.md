@@ -45,15 +45,15 @@ content_hash: 5431e88a62ca
 - [`finHeisenbergOp_mulVec_add_vacElem`](42-finHeisenbergOp_mulVec_add_vacElem.md#frag-228d4641)
 
 **Used by:**
-- [`exists_omega_vacElem_eq_sum`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/20-exists_omega_vacElem_eq_sum.md#frag-b36a4cda) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`Space.finsum_finHeisenbergOp_unit_smul`](../../DualPair/GaloisLaw.lean/09-Space.finsum_finHeisenbergOp_unit_smul.md#frag-f41737bd) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
+- [`exists_omega_vacElem_eq_sum`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/20-exists_omega_vacElem_eq_sum.md#frag-b36a4cda) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 <!-- /frag:links -->
 
 <a id="frag-bffe6030"></a>
 ## 1 · `finHeisenbergOp_mulVec_out_vacElem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b1e16ab63e08 noted=b1e16ab63e08 -->

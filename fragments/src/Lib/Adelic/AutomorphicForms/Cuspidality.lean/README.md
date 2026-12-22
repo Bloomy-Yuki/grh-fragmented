@@ -47,7 +47,7 @@
 | 35 | [`finite_levelSpace`](35-finite_levelSpace.md) | theorem | 935–972 | — | — | ⬜ | *not described yet* |
 | 36 | [`isForm_realConv`](36-isForm_realConv.md) | theorem | 975–1014 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SemilocalProducts.lean](../../Adeles/SemilocalProducts.lean/README.md) · [UnipotentRadical.lean](../UnipotentRadical.lean/README.md) · [AdelicRepresentation.lean](../../../Weil/Construction/AdelicRepresentation.lean/README.md) · [HeckeGL.lean](../../../Weil/Unramified/HeckeGL.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Adeles/SemilocalProducts.lean`](../../Adeles/SemilocalProducts.lean/README.md) · [`src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`](../UnipotentRadical.lean/README.md) · [`src/Lib/Weil/Construction/AdelicRepresentation.lean`](../../../Weil/Construction/AdelicRepresentation.lean/README.md) · [`src/Lib/Weil/Unramified/HeckeGL.lean`](../../../Weil/Unramified/HeckeGL.lean/README.md)
 
-**Used by files:** [Convergence.lean](../../TraceFormula/Convergence.lean/README.md) · [Lift.lean](../../../Weil/Lift.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/Convergence.lean`](../../TraceFormula/Convergence.lean/README.md) · [`src/Lib/Weil/Lift.lean`](../../../Weil/Lift.lean/README.md)
 <!-- /frag:index -->

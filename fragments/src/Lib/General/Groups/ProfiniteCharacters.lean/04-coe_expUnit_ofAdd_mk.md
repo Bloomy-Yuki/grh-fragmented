@@ -47,7 +47,7 @@ content_hash: 04c67bb4916d
 ## 1 · `coe_expUnit_ofAdd_mk` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8a75ef87c864 noted=8a75ef87c864 -->

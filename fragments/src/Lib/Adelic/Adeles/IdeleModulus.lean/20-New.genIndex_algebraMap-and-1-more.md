@@ -45,12 +45,12 @@ content_hash: 07f5340456bd
 
 **Used by:**
 - [`HasLevelLifts.discriminant_sq_le`](../../../../New/Spanning/RemainingTerms/Cut.lean/12-HasLevelLifts.discriminant_sq_le.md#frag-0a6f8d2a) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`genIndex_algebraMap_le_pow_of_norm_sq_le`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/27-genIndex_algebraMap_le_pow_of_norm_sq_le.md#frag-d490be6f) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-449a8003) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`sublatticeDiscriminant_pos`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/12-sublatticeDiscriminant_pos.md#frag-60d9ea7b) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
-- [`genIndex_algebraMap_le_pow_of_norm_sq_le`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/27-genIndex_algebraMap_le_pow_of_norm_sq_le.md#frag-d490be6f) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`genIndex_piN_eq_pow`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/12-genIndex_piN_eq_pow.md#frag-d36a0f77) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 - [`submoduleIndex_ideleM_smul_isotropicRows_dvd`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/22-submoduleIndex_ideleM_smul_isotropicRows_dvd.md#frag-2611ecee) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`exists_classBasis_eq_fromBlocks`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/06-exists_classBasis_eq_fromBlocks.md#frag-2c02df44) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
-- [`genIndex_piN_eq_pow`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/12-genIndex_piN_eq_pow.md#frag-d36a0f77) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 <!-- /frag:links -->
 
 <a id="frag-540c0652"></a>

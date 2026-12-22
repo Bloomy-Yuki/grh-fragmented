@@ -44,9 +44,9 @@ content_hash: 3fbc8e0f345d
 - [`measurePreserving_normSq_sphereDensity`](../../Haar/TotalMass.lean/05-measurePreserving_normSq_sphereDensity.md#frag-238011a7) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
 
 **Used by:**
-- [`lintegral_neg_single_add_freeCols_mulVec_eq`](../../../../New/Spanning/Bessel/MeanValue.lean/12-lintegral_neg_single_add_freeCols_mulVec_eq.md#frag-558c5f0a) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`lintegral_slice_eq_hyperboloid`](14-lintegral_slice_eq_hyperboloid.md#frag-61407d4d)
 - [`exists_isDisintegration_le_sphereDensity`](../SphereFibres.lean/04-exists_isDisintegration_le_sphereDensity.md#frag-bf79a844) · `src/Lib/DiscreteSeries/Bruhat/SphereFibres.lean`
+- [`lintegral_neg_single_add_freeCols_mulVec_eq`](../../../../New/Spanning/Bessel/MeanValue.lean/12-lintegral_neg_single_add_freeCols_mulVec_eq.md#frag-558c5f0a) · `src/New/Spanning/Bessel/MeanValue.lean`
 <!-- /frag:links -->
 
 <a id="frag-c5290882"></a>

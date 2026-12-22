@@ -40,14 +40,14 @@ content_hash: 8ad51508c3e4
 - [`LandsIn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`Variety.exists_isThetaStructure`](../ThetaModuli/FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-02aee4d4) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`eq_zero_of_apply_eq_zero_of_dominant`](../../General/Geometry/SerreTheorem.lean/12-eq_zero_of_apply_eq_zero_of_dominant.md#frag-27dad6ef) · `src/Lib/General/Geometry/SerreTheorem.lean`
-- [`New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta`](../IntegralModel/UniversalFamily.lean/05-New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta.md#frag-30b7a78e) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`IsSectionLift.injective`](16-IsSectionLift.injective.md#frag-442e9a63)
-- [`exists_isPullbackVia`](08-exists_isPullbackVia.md#frag-46a50127)
-- [`IsSectionLift.exists_eq_smul`](15-IsSectionLift.exists_eq_smul.md#frag-57b290fa)
-- [`exists_isSectionLift_coordSection`](11-exists_isSectionLift_coordSection.md#frag-79b1415b)
 - [`thetaEval_injective`](../ArcExtension.lean/10-thetaEval_injective.md#frag-b48a9f96) · `src/Lib/Shimura/ArcExtension.lean`
+- [`New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta`](../IntegralModel/UniversalFamily.lean/05-New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta.md#frag-30b7a78e) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`exists_isPullbackVia`](08-exists_isPullbackVia.md#frag-46a50127)
+- [`exists_isSectionLift_coordSection`](11-exists_isSectionLift_coordSection.md#frag-79b1415b)
+- [`IsSectionLift.exists_eq_smul`](15-IsSectionLift.exists_eq_smul.md#frag-57b290fa)
+- [`IsSectionLift.injective`](16-IsSectionLift.injective.md#frag-442e9a63)
+- [`Variety.exists_isThetaStructure`](../ThetaModuli/FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-02aee4d4) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-108ec4b9"></a>

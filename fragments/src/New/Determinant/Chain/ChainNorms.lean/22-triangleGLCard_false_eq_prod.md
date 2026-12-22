@@ -56,7 +56,7 @@ content_hash: 54ff0fd6920f
 ## 1 · `triangleGLCard_false_eq_prod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=67314645b933 noted=67314645b933 -->

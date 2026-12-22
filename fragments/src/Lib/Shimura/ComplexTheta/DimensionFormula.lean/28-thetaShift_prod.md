@@ -47,7 +47,7 @@ content_hash: 23f0fa47c41b
 ## 1 · `thetaShift_prod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=288c9fe5cdbc noted=288c9fe5cdbc -->

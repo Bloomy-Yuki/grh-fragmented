@@ -42,10 +42,10 @@ content_hash: "213703875950"
 - [`Hall.mul_simClassOf`](18-Hall.mul_simClassOf.md#frag-3cbbfef6)
 
 **Used by:**
-- [`conj_moebius`](../CuspidalFunctions.lean/07-conj_moebius.md#frag-00e88b36) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
-- [`blockAverage_mulMoebius`](../CuspidalFunctions.lean/06-blockAverage_mulMoebius.md#frag-0a2f4a82) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
-- [`moebius_add_one_sub_constOne_pow_succ_mul`](../../Shintani/CosetDescent.lean/07-moebius_add_one_sub_constOne_pow_succ_mul.md#frag-58380c25) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`moebius_mul_constOne`](../CuspidalFunctions.lean/03-moebius_mul_constOne-and-1-more.md#frag-82e4a114) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
+- [`blockAverage_mulMoebius`](../CuspidalFunctions.lean/06-blockAverage_mulMoebius.md#frag-0a2f4a82) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
+- [`conj_moebius`](../CuspidalFunctions.lean/07-conj_moebius.md#frag-00e88b36) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
+- [`moebius_add_one_sub_constOne_pow_succ_mul`](../../Shintani/CosetDescent.lean/07-moebius_add_one_sub_constOne_pow_succ_mul.md#frag-58380c25) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 <!-- /frag:links -->
 
 <a id="frag-426737b2"></a>

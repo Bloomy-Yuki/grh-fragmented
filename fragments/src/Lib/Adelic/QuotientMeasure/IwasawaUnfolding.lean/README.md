@@ -35,7 +35,7 @@
 | 23 | [`New.ofReal_mul_lintegral_quotMeasure_tsum`](23-New.ofReal_mul_lintegral_quotMeasure_tsum.md) | lemma | 592–623 | — | — | ⬜ | *not described yet* |
 | 24 | [`New.integral_quotMeasure_iwasawa`](24-New.integral_quotMeasure_iwasawa.md) | lemma | 626–698 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../Basic.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/QuotientMeasure/Basic.lean`](../Basic.lean/README.md)
 
-**Used by files:** [RealConvolution.lean](../../AutomorphicForms/RealConvolution.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`](../../AutomorphicForms/RealConvolution.lean/README.md)
 <!-- /frag:index -->

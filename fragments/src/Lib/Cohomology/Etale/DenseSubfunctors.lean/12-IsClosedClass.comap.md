@@ -40,15 +40,15 @@ content_hash: 37c9b869b966
 - [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](../../SmoothBaseChange.lean/04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-4af3d2a0) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [`kunneth`](../../Hodge/Kunneth.lean/07-kunneth.md#frag-f5f3b829) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](../../SmoothBaseChange.lean/04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-4af3d2a0) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 <!-- /frag:links -->
 
 <a id="frag-19b9e436"></a>
 ## 1 · `IsClosedClass.comap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aa3881c6374e noted=aa3881c6374e -->

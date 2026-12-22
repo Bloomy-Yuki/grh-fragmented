@@ -52,7 +52,7 @@ content_hash: a351bc744251
 ## 1 · `boxIndicator_eq_integral_selfDualAddChar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8f98fba984ba noted=8f98fba984ba -->

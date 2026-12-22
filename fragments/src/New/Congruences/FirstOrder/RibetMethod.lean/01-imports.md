@@ -35,16 +35,15 @@ content_hash: dba22d496919
 <!-- frag:links -->
 **Source:** [`src/New/Congruences/FirstOrder/RibetMethod.lean` L2–36](../../../../../../src/New/Congruences/FirstOrder/RibetMethod.lean#L2-L36) · **File overview:** [RibetMethod.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/LinearAlgebra/Eigenvalues.lean`](../../../../Lib/General/LinearAlgebra/Eigenvalues.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-27fcb09a"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=17f361b97efb noted=17f361b97efb -->
@@ -55,10 +54,7 @@ import Lib.General.LinearAlgebra.Eigenvalues
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-bd61aaee"></a>

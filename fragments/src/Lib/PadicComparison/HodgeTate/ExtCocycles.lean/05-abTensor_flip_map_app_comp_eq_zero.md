@@ -48,7 +48,7 @@ content_hash: b3ced3efeb9d
 ## 1 · `abTensor_flip_map_app_comp_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=baf07812ec7d noted=baf07812ec7d -->

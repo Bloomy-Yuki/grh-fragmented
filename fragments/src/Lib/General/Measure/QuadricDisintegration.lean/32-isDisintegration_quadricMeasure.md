@@ -48,11 +48,11 @@ content_hash: 815ccfa37689
 - [`lintegral_form_eq_lintegral_flatChart`](29-lintegral_form_eq_lintegral_flatChart.md#frag-97c34fa7)
 
 **Used by:**
-- [`HyperbolicBasis.isDisintegration_floorVolume`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/56-HyperbolicBasis.isDisintegration_floorVolume.md#frag-4633935b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`floorQuadricMeasure_castSucc_eq_map`](../../../../New/Spanning/Frames/Levels.lean/11-floorQuadricMeasure_castSucc_eq_map.md#frag-47cf99fe) · `src/New/Spanning/Frames/Levels.lean`
-- [`IsDisintegration.isSolvedIn_quadricMeasure`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/16-IsDisintegration.isSolvedIn_quadricMeasure.md#frag-553353fb) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
 - [`leFibreMeasure_quadricMeasure`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/11-leFibreMeasure_quadricMeasure.md#frag-67216324) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
+- [`HyperbolicBasis.isDisintegration_floorVolume`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/56-HyperbolicBasis.isDisintegration_floorVolume.md#frag-4633935b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`IsDisintegration.isSolvedIn_quadricMeasure`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/16-IsDisintegration.isSolvedIn_quadricMeasure.md#frag-553353fb) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
 - [`Place.isDisintegration_map_quadricMeasure`](../../../SiegelWeil/OneVector/StandardQuadrics.lean/02-Place.isDisintegration_map_quadricMeasure.md#frag-c17ca76c) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
+- [`floorQuadricMeasure_castSucc_eq_map`](../../../../New/Spanning/Frames/Levels.lean/11-floorQuadricMeasure_castSucc_eq_map.md#frag-47cf99fe) · `src/New/Spanning/Frames/Levels.lean`
 <!-- /frag:links -->
 
 <a id="frag-f0604219"></a>

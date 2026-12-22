@@ -40,9 +40,9 @@ content_hash: ef9abee65b9c
 - [`coeff_aeval_smul_X`](02-coeff_aeval_smul_X.md#frag-3477e1d8)
 
 **Used by:**
-- [`exists_isIntegralAndSmall_leftSideSeries`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/20-exists_isIntegralAndSmall_leftSideSeries.md#frag-138a91f3) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`isHomogeneous_schur`](16-isHomogeneous_schur.md#frag-18709565)
 - [`exists_isIntegralMeasure_norm_sq_detPeriod`](../../../../New/Congruences/Selmer/ClassSums.lean/09-exists_isIntegralMeasure_norm_sq_detPeriod.md#frag-55861ca8) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`exists_isIntegralAndSmall_leftSideSeries`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/20-exists_isIntegralAndSmall_leftSideSeries.md#frag-95532724) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`norm_map_eval_le_of_isHomogeneous`](../../../../New/UpperBound/Kernels/DefiniteKernelSize.lean/08-norm_map_eval_le_of_isHomogeneous.md#frag-e13af251) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
 <!-- /frag:links -->
 

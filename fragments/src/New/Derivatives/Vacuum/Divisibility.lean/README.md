@@ -18,7 +18,7 @@
 | 6 | [`norm_jet_minorProd_jetSeries_le`](06-norm_jet_minorProd_jetSeries_le.md) | theorem | 206–237 | — | — | ⬜ | *not described yet* |
 | 7 | [`norm_schurJet_jetSeries_le_of_charges`](07-norm_schurJet_jetSeries_le_of_charges.md) | theorem | 240–288 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Count.lean](../../Divisibility/Count.lean/README.md) · [Scale.lean](../Scale.lean/README.md) · [StandardDataProducts.lean](../StandardDataProducts.lean/README.md)
+**Uses files:** [`src/New/Derivatives/Divisibility/Count.lean`](../../Divisibility/Count.lean/README.md) · [`src/New/Derivatives/Vacuum/Scale.lean`](../Scale.lean/README.md) · [`src/New/Derivatives/Vacuum/StandardDataProducts.lean`](../StandardDataProducts.lean/README.md)
 
-**Used by files:** [ThetaLiftGauge.lean](../../../UpperBound/Kernels/ThetaLiftGauge.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Kernels/ThetaLiftGauge.lean`](../../../UpperBound/Kernels/ThetaLiftGauge.lean/README.md)
 <!-- /frag:index -->

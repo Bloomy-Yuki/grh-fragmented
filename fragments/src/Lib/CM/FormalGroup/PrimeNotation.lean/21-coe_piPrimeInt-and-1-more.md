@@ -44,8 +44,8 @@ content_hash: 58aba0ae8f6b
 - [`norm_piPrime`](17-norm_piPrime.md#frag-3a3addb4)
 
 **Used by:**
-- [`exists_rescale_piPrime_formalParam_eq`](../FormalParameter.lean/08-exists_rescale_piPrime_formalParam_eq.md#frag-0d2b0089) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`not_isUnit_piPrimeInt`, `norm_eq_rpow_neg_varpiValuation_of_pow_eq`](../FormalParameter.lean/02-mem_normPairClosure_of_pow_eq_one-and-3-more.md#frag-3f645673) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`exists_rescale_piPrime_formalParam_eq`](../FormalParameter.lean/08-exists_rescale_piPrime_formalParam_eq.md#frag-0d2b0089) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`exists_scaled_formalParam`](../FormalParameter.lean/09-exists_scaled_formalParam.md#frag-50111827) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`piPrimeInt_dvd_natCast`](22-piPrimeInt_dvd_natCast.md#frag-dddf7962)
 - [`norm_jet_minorProd_le_of_isChargeExponent`](../../../../New/Derivatives/Divisibility/Count.lean/31-norm_jet_minorProd_le_of_isChargeExponent.md#frag-a6bc1a94) · `src/New/Derivatives/Divisibility/Count.lean`

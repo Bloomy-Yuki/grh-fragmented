@@ -40,36 +40,36 @@ content_hash: e6e1fa641655
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsHomogeneousSolution.of_ker`](04-IsHomogeneousSolution.of_ker.md#frag-144ff72c)
-- [`IsNoetherNormalization.GaloisClosure`](19-IsNoetherNormalization.GaloisClosure.md#frag-1bdec3b1)
-- [`isIntegralElem_of_no_common_zero`](13-isIntegralElem_of_no_common_zero.md#frag-1ce84837)
-- [`New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_injective`](../ProjectiveSpace.lean/25-New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_inj.md#frag-40323a21) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
-- [`IsNoetherNormalization.exists_galois_closure`](21-IsNoetherNormalization.exists_galois_closure.md#frag-4650fa9d)
-- [`IsHomogeneousSolution.smul`, `IsHomogeneousSolution.map`, `evalForms_map`, `evalForms_smul`](05-IsHomogeneousSolution.map-and-3-more.md#frag-5696e1cc)
-- [`New.Variety.pointClass_eq_of_isHomogeneousSolution`](../LinearIndependence.lean/09-New.Variety.pointClass_eq_of_isHomogeneousSolution.md#frag-599f8ab1) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`New.Variety.mem_offPoints_of_isHomogeneousSolution`](../LinearIndependence.lean/13-New.Variety.mem_offPoints_of_isHomogeneousSolution.md#frag-5c801ba1) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`New.Variety.exists_fibre_mem_of_isOpenSubfunctor`](../LinearIndependence.lean/05-New.Variety.exists_fibre_mem_of_isOpenSubfunctor.md#frag-5ea6503f) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`IsNoetherNormalization.nonempty_galoisClosure`](20-IsNoetherNormalization.nonempty_galoisClosure.md#frag-5fd652c7)
-- [`IsCoordsWithUnit.exists_universal_chart`](29-IsCoordsWithUnit.exists_universal_chart.md#frag-6b0849c2)
-- [`New.Variety.CutsOutLocus.exists_point_of_isUnit_coord`](../ProjectiveSpace.lean/20-New.Variety.CutsOutLocus.exists_point_of_isUnit_coord.md#frag-71c3b378) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
-- [`aeval_eq_zero_of_eliminated_forms`](12-aeval_eq_zero_of_eliminated_forms.md#frag-97dd5f6e)
-- [`IsHomogeneousSolution.refl`](07-IsHomogeneousSolution.refl.md#frag-99da3880)
-- [`ker_aeval_le_ker_aeval_smul_of_transcendental`](16-ker_aeval_le_ker_aeval_smul_of_transcendental.md#frag-9a8f0e3e)
-- [`IsCoordsWithUnit.exists_mem_open_of_isUnit`](31-IsCoordsWithUnit.exists_mem_open_of_isUnit.md#frag-a8018db3)
-- [`New.Variety.exists_generic_chart`](../LinearIndependence.lean/03-New.Variety.exists_generic_chart.md#frag-a96c2688) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`exists_isNoetherNormalization`](14-exists_isNoetherNormalization.md#frag-afb8b51f)
-- [`New.Variety.exists_etale_projection`](../LinearIndependence.lean/08-New.Variety.exists_etale_projection.md#frag-b2539fd0) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`New.Variety.IsEtaleProjection`](../LinearIndependence.lean/07-New.Variety.IsEtaleProjection.md#frag-c40ca822) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSolution`](30-IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSo.md#frag-c412ffe7)
-- [`New.Variety.CutsOutLocus.exists_cover_point_near_prime`](../ProjectiveSpace.lean/22-New.Variety.CutsOutLocus.exists_cover_point_near_prime.md#frag-d74d08ea) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
-- [`IsNoetherNormalization`](09-IsNoetherNormalization.md#frag-dfd3a98f)
-- [`IsHomogeneousSolution.aeval_eq_zero_of_transcendental`](06-IsHomogeneousSolution.aeval_eq_zero_of_transcendental.md#frag-eb20fd1b)
 - [`New.Variety.IsGenericChart`](../LinearIndependence.lean/02-New.Variety.IsGenericChart.md#frag-f67f76db) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`exists_algHom_comp_eq_smul`](18-exists_algHom_comp_eq_smul.md#frag-30cc075a)
-- [`New.Variety.injective_aeval_of_isNoetherNormalization`](../LinearIndependence.lean/04-New.Variety.injective_aeval_of_isNoetherNormalization.md#frag-5f51e5f4) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.exists_generic_chart`](../LinearIndependence.lean/03-New.Variety.exists_generic_chart.md#frag-a96c2688) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.exists_fibre_mem_of_isOpenSubfunctor`](../LinearIndependence.lean/05-New.Variety.exists_fibre_mem_of_isOpenSubfunctor.md#frag-5ea6503f) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.IsEtaleProjection`](../LinearIndependence.lean/07-New.Variety.IsEtaleProjection.md#frag-c40ca822) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.exists_etale_projection`](../LinearIndependence.lean/08-New.Variety.exists_etale_projection.md#frag-b2539fd0) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.pointClass_eq_of_isHomogeneousSolution`](../LinearIndependence.lean/09-New.Variety.pointClass_eq_of_isHomogeneousSolution.md#frag-893c1fe1) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.mem_offPoints_of_isHomogeneousSolution`](../LinearIndependence.lean/13-New.Variety.mem_offPoints_of_isHomogeneousSolution.md#frag-5c801ba1) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`IsHomogeneousSolution.of_ker`](04-IsHomogeneousSolution.of_ker.md#frag-144ff72c)
+- [`IsHomogeneousSolution.map`, `IsHomogeneousSolution.smul`, `evalForms_map`, `evalForms_smul`](05-IsHomogeneousSolution.map-and-3-more.md#frag-d543b670)
+- [`IsHomogeneousSolution.aeval_eq_zero_of_transcendental`](06-IsHomogeneousSolution.aeval_eq_zero_of_transcendental.md#frag-eb20fd1b)
+- [`IsHomogeneousSolution.refl`](07-IsHomogeneousSolution.refl.md#frag-99da3880)
+- [`IsNoetherNormalization`](09-IsNoetherNormalization.md#frag-dfd3a98f)
+- [`aeval_eq_zero_of_eliminated_forms`](12-aeval_eq_zero_of_eliminated_forms.md#frag-97dd5f6e)
+- [`isIntegralElem_of_no_common_zero`](13-isIntegralElem_of_no_common_zero.md#frag-1ce84837)
+- [`exists_isNoetherNormalization`](14-exists_isNoetherNormalization.md#frag-afb8b51f)
+- [`ker_aeval_le_ker_aeval_smul_of_transcendental`](16-ker_aeval_le_ker_aeval_smul_of_transcendental.md#frag-9a8f0e3e)
+- [`IsNoetherNormalization.GaloisClosure`](19-IsNoetherNormalization.GaloisClosure.md#frag-1bdec3b1)
+- [`IsNoetherNormalization.nonempty_galoisClosure`](20-IsNoetherNormalization.nonempty_galoisClosure.md#frag-5fd652c7)
+- [`IsNoetherNormalization.exists_galois_closure`](21-IsNoetherNormalization.exists_galois_closure.md#frag-4650fa9d)
+- [`IsCoordsWithUnit.exists_universal_chart`](29-IsCoordsWithUnit.exists_universal_chart.md#frag-6b0849c2)
+- [`IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSolution`](30-IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSo.md#frag-c412ffe7)
+- [`IsCoordsWithUnit.exists_mem_open_of_isUnit`](31-IsCoordsWithUnit.exists_mem_open_of_isUnit.md#frag-a8018db3)
+- [`New.Variety.CutsOutLocus.exists_point_of_isUnit_coord`](../ProjectiveSpace.lean/20-New.Variety.CutsOutLocus.exists_point_of_isUnit_coord.md#frag-71c3b378) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`New.Variety.CutsOutLocus.exists_cover_point_near_prime`](../ProjectiveSpace.lean/22-New.Variety.CutsOutLocus.exists_cover_point_near_prime.md#frag-d74d08ea) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_injective`](../ProjectiveSpace.lean/25-New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_inj.md#frag-40323a21) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`New.Variety.injective_aeval_of_isNoetherNormalization`](../LinearIndependence.lean/04-New.Variety.injective_aeval_of_isNoetherNormalization.md#frag-68b8d94c) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`New.Variety.isChartCovered_graph_projection`](../LinearIndependence.lean/11-New.Variety.isChartCovered_graph_projection.md#frag-853bb936) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`isIntegral_aeval_of_evalForms_eq`](17-isIntegral_aeval_of_evalForms_eq.md#frag-889ca404)
 - [`New.Variety.exists_map_separating_class`](../LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`isIntegral_aeval_of_evalForms_eq`](17-isIntegral_aeval_of_evalForms_eq.md#frag-889ca404)
+- [`exists_algHom_comp_eq_smul`](18-exists_algHom_comp_eq_smul.md#frag-30cc075a)
 <!-- /frag:links -->
 
 <a id="frag-e4ac928a"></a>

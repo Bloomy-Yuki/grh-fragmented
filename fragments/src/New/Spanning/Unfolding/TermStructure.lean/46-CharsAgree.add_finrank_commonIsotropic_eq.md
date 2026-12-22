@@ -55,7 +55,7 @@ content_hash: 04e7b1f8dfa3
 ## 1 · `CharsAgree.add_finrank_commonIsotropic_eq` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=97c21189dbf4 noted=97c21189dbf4 -->

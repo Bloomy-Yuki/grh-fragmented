@@ -47,7 +47,7 @@ content_hash: 9c4979b4f918
 ## 1 · `ne_zero_of_norm_eq_rpow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7c1c0ddbe3bf noted=7c1c0ddbe3bf -->

@@ -35,16 +35,17 @@ content_hash: 1452d37e076e
 <!-- frag:links -->
 **Source:** [`src/New/Derivatives/Vacuum/Divisibility.lean` L2–48](../../../../../../src/New/Derivatives/Vacuum/Divisibility.lean#L2-L48) · **File overview:** [Divisibility.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Derivatives/Divisibility/Count.lean`](../../Divisibility/Count.lean/README.md)
+- [`src/New/Derivatives/Vacuum/Scale.lean`](../Scale.lean/README.md)
+- [`src/New/Derivatives/Vacuum/StandardDataProducts.lean`](../StandardDataProducts.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-61834d06"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=383cffe57206 noted=383cffe57206 -->
@@ -57,10 +58,7 @@ import New.Derivatives.Vacuum.StandardDataProducts
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-906e9f81"></a>

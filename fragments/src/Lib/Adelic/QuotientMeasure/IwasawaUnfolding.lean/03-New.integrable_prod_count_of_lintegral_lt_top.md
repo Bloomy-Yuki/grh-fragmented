@@ -39,15 +39,15 @@ content_hash: b9e14461fc0e
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.integral_tsum_eq_integral_tsum_block`](09-New.integral_tsum_eq_integral_tsum_block.md#frag-080fb112)
 - [`New.integrable_tsum_of_lintegral_lt_top`](04-New.integrable_tsum_of_lintegral_lt_top.md#frag-cb12ad36)
+- [`New.integral_tsum_eq_integral_tsum_block`](09-New.integral_tsum_eq_integral_tsum_block.md#frag-080fb112)
 <!-- /frag:links -->
 
 <a id="frag-2c661ed0"></a>
 ## 1 · `New.integrable_prod_count_of_lintegral_lt_top` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a7764b28f378 noted=a7764b28f378 -->

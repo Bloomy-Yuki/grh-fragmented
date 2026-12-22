@@ -69,7 +69,7 @@ content_hash: 846686cf0e7b
 ## 1 · `IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bdaa199439cb noted=bdaa199439cb -->

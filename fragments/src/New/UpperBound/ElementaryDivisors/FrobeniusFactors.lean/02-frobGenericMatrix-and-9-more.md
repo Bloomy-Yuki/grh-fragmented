@@ -62,33 +62,33 @@ content_hash: 546dcd001dc8
 - [`symPowMatrix`](../../../../Lib/GLn/SchurModule/Basic.lean/21-symPowMatrix.md#frag-e7a9082a) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`degree_le_of_coeff_substitutionOperator`](31-degree_le_of_coeff_substitutionOperator.md#frag-0f18fbf3)
-- [`letterRep_mul_frobContraction`](../AveragingMap.lean/13-letterRep_mul_frobContraction.md#frag-1730345d) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`conjFrobGenericMatrix_one`](21-conjFrobGenericMatrix_one.md#frag-2e63933c)
 - [`frobContraction`](../AveragingMap.lean/11-frobContraction.md#frag-c5c192af) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
 - [`frobContraction_evalAtOne`](../AveragingMap.lean/12-frobContraction_evalAtOne.md#frag-fca8d173) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`letterRep_mul_frobContraction`](../AveragingMap.lean/13-letterRep_mul_frobContraction.md#frag-1730345d) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`conjFrobGenericMatrix_one`](21-conjFrobGenericMatrix_one.md#frag-2e63933c)
+- [`degree_le_of_coeff_substitutionOperator`](31-degree_le_of_coeff_substitutionOperator.md#frag-78d959b8)
 - [`letterMatrix_mul_parityCofactor_letterConj_mul`](04-letterMatrix_mul_parityCofactor_letterConj_mul.md#frag-18f5fd9e)
+- [`parityCofactor_map`](05-parityCofactor_map.md#frag-ba413ebe)
 - [`substitutionLetterMatrix_map`](07-substitutionLetterMatrix_map.md#frag-301b61f4)
 - [`substitutionOperator_one`](10-substitutionOperator_one.md#frag-82983a55)
 - [`parityCofactor_mem`](14-parityCofactor_mem.md#frag-a0699aa7)
-- [`parityCofactor_map`](05-parityCofactor_map.md#frag-ba413ebe)
 - [`substitutionOperator_mem`](15-substitutionOperator_mem.md#frag-5509b6e9)
-- [`map_contractOtherCopies`](../AveragingMap.lean/15-map_contractOtherCopies.md#frag-2c5d58d5) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`abs_defect_sub_copyWeight_le`](30-abs_defect_sub_copyWeight_le.md#frag-466632cc)
-- [`substitutionOperator_conj_mem_gaussFiltration`](28-substitutionOperator_conj_mem_gaussFiltration.md#frag-6b4a09f4)
 - [`contractOtherCopies`](../AveragingMap.lean/14-contractOtherCopies.md#frag-bd7b5fa9) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`substitutionOperator_frobeniusCycle_map`](09-substitutionOperator_frobeniusCycle_map.md#frag-c6c72b45)
-- [`substitutionOperator_map_eq_conj`](08-substitutionOperator_map_eq_conj.md#frag-d1f9be38)
+- [`map_contractOtherCopies`](../AveragingMap.lean/15-map_contractOtherCopies.md#frag-2c5d58d5) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
 - [`abs_weight_div_sub_defect_le`](../AveragingMap.lean/19-abs_weight_div_sub_defect_le.md#frag-dde3fe87) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`p_dvd_letterConj_pow_sub`](19-p_dvd_letterConj_pow_sub.md#frag-1ea3a70a)
+- [`substitutionOperator_map_eq_conj`](08-substitutionOperator_map_eq_conj.md#frag-d1f9be38)
+- [`substitutionOperator_frobeniusCycle_map`](09-substitutionOperator_frobeniusCycle_map.md#frag-c6c72b45)
+- [`substitutionOperator_conj_mem_gaussFiltration`](28-substitutionOperator_conj_mem_gaussFiltration.md#frag-6b4a09f4)
+- [`abs_defect_sub_copyWeight_le`](30-abs_defect_sub_copyWeight_le.md#frag-73926961)
+- [`p_dvd_letterConj_pow_sub`](19-p_dvd_letterConj_pow_sub.md#frag-47fb8e63)
 - [`letterConj_mem_gaussFiltration`](22-letterConj_mem_gaussFiltration.md#frag-8c01eeaf)
-- [`pow_dvd_pairing_partialAverage_insert_sub`](../AveragingMap.lean/24-pow_dvd_pairing_partialAverage_insert_sub.md#frag-33b98940) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`mul_defectWeight_eq_indexWeight_mul`](17-mul_defectWeight_eq_indexWeight_mul.md#frag-9d5e16ce)
-- [`abs_indexWeight_le`](16-abs_indexWeight_le.md#frag-bb5f9da9)
-- [`weight_entryWeight`](24-weight_entryWeight.md#frag-c3c5f2e5)
-- [`exists_average_mem_defectConditions_and_dvd_sub`](../AveragingMap.lean/25-exists_average_mem_defectConditions_and_dvd_sub.md#frag-c4577307) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`lt_weight_and_lt_defect_of_not_dvd_coeff_contractOtherCopies`](../AveragingMap.lean/20-lt_weight_and_lt_defect_of_not_dvd_coeff_contractOtherCopies.md#frag-e8dc9b6c) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`lt_weight_and_lt_defect_of_not_dvd_coeff_contractOtherCopies`](../AveragingMap.lean/20-lt_weight_and_lt_defect_of_not_dvd_coeff_contractOtherCopies.md#frag-f6875209) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
 - [`partialAverage_univ_mulVec_mem_defectConditions`](../AveragingMap.lean/23-partialAverage_univ_mulVec_mem_defectConditions.md#frag-fe47ae08) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`pow_dvd_pairing_partialAverage_insert_sub`](../AveragingMap.lean/24-pow_dvd_pairing_partialAverage_insert_sub.md#frag-33b98940) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`exists_average_mem_defectConditions_and_dvd_sub`](../AveragingMap.lean/25-exists_average_mem_defectConditions_and_dvd_sub.md#frag-c4577307) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`abs_indexWeight_le`](16-abs_indexWeight_le.md#frag-bb5f9da9)
+- [`mul_defectWeight_eq_indexWeight_mul`](17-mul_defectWeight_eq_indexWeight_mul.md#frag-9d5e16ce)
+- [`weight_entryWeight`](24-weight_entryWeight.md#frag-c3c5f2e5)
 - [`abs_scaledIndexWeight_sub_scaledIndexWeight_sub_entryWeight_le`](27-abs_scaledIndexWeight_sub_scaledIndexWeight_sub_entryWeight_.md#frag-bfa0b965)
 - [`abs_scaledIndexWeight_le`](25-abs_scaledIndexWeight_le.md#frag-82eea410)
 - [`abs_entryWeight_le`](26-abs_entryWeight_le.md#frag-bdeacab8)

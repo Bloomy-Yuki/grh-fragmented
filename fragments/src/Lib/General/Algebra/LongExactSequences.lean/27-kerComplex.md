@@ -39,22 +39,22 @@ content_hash: c99123fc8e2c
 - [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`exists_isTensorClass`](../../../Cohomology/TorsionTheories.lean/06-exists_isTensorClass.md#frag-47e6210b) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`isCohomEquiv_of_locallyZero`](../../../Cohomology/Etale/RelativeChains.lean/11-isCohomEquiv_of_locallyZero.md#frag-4a1df8e6) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
-- [`Theory.isZariskiLocallyTop_ker_toZerosCoeff`](../../../Cohomology/TorsionTheories.lean/35-Theory.isZariskiLocallyTop_ker_toZerosCoeff.md#frag-6a458d73) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`cohomology_eq_zero_of_locallyZero`](../../../Cohomology/Etale/RelativeChains.lean/10-cohomology_eq_zero_of_locallyZero.md#frag-76d59e3b) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
+- [`isCohomEquiv_of_locallyZero`](../../../Cohomology/Etale/RelativeChains.lean/11-isCohomEquiv_of_locallyZero.md#frag-4a1df8e6) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
+- [`kummerSeq`](../../../Cohomology/ProjectiveLine/ChernClass.lean/03-kummerSeq.md#frag-e5164ebb) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`Theory.mulClass_congr_of_eq_on_zeros`](../../../Cohomology/ProjectiveLine/ChernClass.lean/21-Theory.mulClass_congr_of_eq_on_zeros.md#frag-85a15042) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`exists_acyclic_cover`](29-exists_acyclic_cover.md#frag-87dae775)
+- [`exists_isTensorClass`](../../../Cohomology/TorsionTheories.lean/06-exists_isTensorClass.md#frag-47e6210b) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`Theory.isZariskiLocallyTop_ker_toZerosCoeff`](../../../Cohomology/TorsionTheories.lean/35-Theory.isZariskiLocallyTop_ker_toZerosCoeff.md#frag-6a458d73) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`IdealFamily.isCohomEquiv_constToZeros`](../../../Cohomology/TorsionTheories.lean/43-IdealFamily.isCohomEquiv_constToZeros.md#frag-b4143e4a) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`kerComplex_shortExact`](28-kerComplex_shortExact.md#frag-dd8df129)
-- [`kummerSeq`](../../../Cohomology/ProjectiveLine/ChernClass.lean/03-kummerSeq.md#frag-e5164ebb) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`exists_acyclic_cover`](29-exists_acyclic_cover.md#frag-87dae775)
 <!-- /frag:links -->
 
 <a id="frag-c4b48cbe"></a>
 ## 1 · `kerComplex` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c1ecff4cb6aa noted=c1ecff4cb6aa -->

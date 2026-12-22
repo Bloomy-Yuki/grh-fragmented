@@ -45,8 +45,8 @@ content_hash: 58968f982cf5
 - [`mem_maxCompactU`](../../Holomorphic/MaximalCompactMinors.lean/06-mem_maxCompactU.md#frag-2357a903) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 
 **Used by:**
-- [`exists_conj_diagTorusK`](40-exists_conj_diagTorusK.md#frag-133d4326)
 - [`kTypeChar_diagTorusK_eq_trace_schur`](32-kTypeChar_diagTorusK_eq_trace_schur.md#frag-a6012c8a)
+- [`exists_conj_diagTorusK`](40-exists_conj_diagTorusK.md#frag-133d4326)
 <!-- /frag:links -->
 
 <a id="frag-210a441b"></a>

@@ -44,21 +44,21 @@ content_hash: 21d33662f1cc
 - [`evalConjPair`](../SelmerData.lean/13-evalConjPair.md#frag-124017aa) · `src/New/Congruences/Selmer/SelmerData.lean`
 
 **Used by:**
-- [`mirrorForm_self_eq_zero`](18-mirrorForm_self_eq_zero.md#frag-2496caad)
-- [`length_tiedSelmer_pow_le`](../Descent.lean/16-length_tiedSelmer_pow_le.md#frag-321ab7fb) · `src/New/Congruences/Selmer/Descent.lean`
-- [`length_dualSelmer_le`](25-length_dualSelmer_le.md#frag-450180ad)
-- [`mirrorForm_add_swap_eq_zero`](19-mirrorForm_add_swap_eq_zero.md#frag-4cf599e4)
+- [`exists_length_tiedSelmer_insert_le`](../Descent.lean/14-exists_length_tiedSelmer_insert_le.md#frag-9abf57c3) · `src/New/Congruences/Selmer/Descent.lean`
 - [`length_tiedSelmer_le_of_isUnit`](../Descent.lean/15-length_tiedSelmer_le_of_isUnit.md#frag-4ebcc89b) · `src/New/Congruences/Selmer/Descent.lean`
-- [`exists_length_tiedSelmer_insert_le`](../Descent.lean/14-exists_length_tiedSelmer_insert_le.md#frag-591376b0) · `src/New/Congruences/Selmer/Descent.lean`
+- [`length_tiedSelmer_pow_le`](../Descent.lean/16-length_tiedSelmer_pow_le.md#frag-321ab7fb) · `src/New/Congruences/Selmer/Descent.lean`
+- [`mirrorForm_self_eq_zero`](18-mirrorForm_self_eq_zero.md#frag-2496caad)
+- [`mirrorForm_add_swap_eq_zero`](19-mirrorForm_add_swap_eq_zero.md#frag-4cf599e4)
 - [`mirrorForm_eq_zero`](22-mirrorForm_eq_zero.md#frag-849402de)
 - [`exists_linearMap_apply_eq_dualSelmer_conj`](23-exists_linearMap_apply_eq_dualSelmer_conj.md#frag-e88f2f95)
+- [`length_dualSelmer_le`](25-length_dualSelmer_le.md#frag-450180ad)
 <!-- /frag:links -->
 
 <a id="frag-27ae1871"></a>
 ## 1 · `frobInTameImage` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=65461d612dbb noted=65461d612dbb -->

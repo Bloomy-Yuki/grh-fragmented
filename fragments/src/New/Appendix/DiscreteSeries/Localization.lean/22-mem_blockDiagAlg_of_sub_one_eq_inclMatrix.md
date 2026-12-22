@@ -51,7 +51,7 @@ content_hash: 5dfeecf0a570
 ## 1 · `mem_blockDiagAlg_of_sub_one_eq_inclMatrix` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2ec42e828ec5 noted=2ec42e828ec5 -->

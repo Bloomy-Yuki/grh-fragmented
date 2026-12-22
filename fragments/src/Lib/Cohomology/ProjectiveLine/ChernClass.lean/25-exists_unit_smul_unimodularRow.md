@@ -42,10 +42,10 @@ content_hash: 43736491942d
 - [`projLine`](23-projLine.md#frag-8aee368c)
 
 **Used by:**
-- [`isUnit_unimodularRow_affinePt_iff`](32-map_affinePt-and-2-more.md#frag-4151c41c)
 - [`rowUnit`](27-rowUnit.md#frag-6598270d)
-- [`exists_isTodaCancellation_etaClass`](../TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-904cf6bb) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`unimodularRow_map`](29-unimodularRow_map.md#frag-bc457bbc)
+- [`isUnit_unimodularRow_affinePt_iff`](32-map_affinePt-and-2-more.md#frag-4151c41c)
+- [`exists_isTodaCancellation_etaClass`](../TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-904cf6bb) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`multihomogeneousIdeal_eq_top_iff`](../../../PadicComparison/Duality/GoodPairs.lean/08-multihomogeneousIdeal_eq_top_iff.md#frag-bc6791a0) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 <!-- /frag:links -->
 

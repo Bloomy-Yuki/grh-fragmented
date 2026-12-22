@@ -48,7 +48,7 @@ content_hash: cb8848a2cded
 ## 1 · `frobEnd_algebraMap_padicInt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5bda4dab2d80 noted=5bda4dab2d80 -->

@@ -52,10 +52,10 @@ content_hash: 30d2a48a07bf
 
 **Used by:**
 - [`mem_levelSpace_iff_offRep_localRep`](09-mem_levelSpace_iff_offRep_localRep.md#frag-01e5e28b)
-- [`lineRelation_offAction`](20-lineRelation_offAction.md#frag-6e0cc975)
-- [`meanAt`](16-meanAt.md#frag-84570b53)
 - [`offAction`](10-offAction.md#frag-9de24d9e)
 - [`localAction`](11-localAction.md#frag-cc5664c1)
+- [`meanAt`](16-meanAt.md#frag-84570b53)
+- [`lineRelation_offAction`](20-lineRelation_offAction.md#frag-6e0cc975)
 <!-- /frag:links -->
 
 <a id="frag-1c692210"></a>

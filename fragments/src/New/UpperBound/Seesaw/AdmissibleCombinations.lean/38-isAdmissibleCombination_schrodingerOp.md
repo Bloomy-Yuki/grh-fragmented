@@ -53,8 +53,8 @@ content_hash: 6e5b2be65c39
 - [`isAdmissibleCombination_schrodingerOp_of_reduction`](37-isAdmissibleCombination_schrodingerOp_of_reduction.md#frag-1a8f234f)
 
 **Used by:**
-- [`isAdmissibleCombination_vacuumDatum_of_sum_le`](../../Kernels/ThetaLiftGauge.lean/19-isAdmissibleCombination_vacuumDatum_of_sum_le.md#frag-41a21cd0) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`smul_schrodingerOp_mem_standardData`](../../Kernels/ThetaLiftGauge.lean/16-smul_schrodingerOp_mem_standardData.md#frag-9b6c88a1) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`isAdmissibleCombination_vacuumDatum_of_sum_le`](../../Kernels/ThetaLiftGauge.lean/19-isAdmissibleCombination_vacuumDatum_of_sum_le.md#frag-41a21cd0) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`isAdmissibleCombination_pointDatumY`](../GoodDatum.lean/14-isAdmissibleCombination_pointDatumY.md#frag-e25ef83b) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 <!-- /frag:links -->
 
@@ -62,7 +62,7 @@ content_hash: 6e5b2be65c39
 ## 1 · `isAdmissibleCombination_schrodingerOp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1284d9eb9360 noted=1284d9eb9360 -->

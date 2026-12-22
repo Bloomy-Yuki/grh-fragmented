@@ -52,8 +52,8 @@ content_hash: ef5dc7fc3841
 - [`mem_ofSize_mono`](../Lengths.lean/16-IsHead.star_head-and-4-more.md#frag-579ea20b) · `src/New/Spanning/Frames/Lengths.lean`
 
 **Used by:**
-- [`hasDeepVector_of_notMem_congruenceSubgroup`](../FiniteShells.lean/20-hasDeepVector_of_notMem_congruenceSubgroup.md#frag-37a03cb9) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`exists_volume_stableProducts_le`](14-exists_volume_stableProducts_le.md#frag-43c1aa8b)
+- [`hasDeepVector_of_notMem_congruenceSubgroup`](../FiniteShells.lean/20-hasDeepVector_of_notMem_congruenceSubgroup.md#frag-37a03cb9) · `src/New/Spanning/Frames/FiniteShells.lean`
 <!-- /frag:links -->
 
 <a id="frag-41492dd5"></a>

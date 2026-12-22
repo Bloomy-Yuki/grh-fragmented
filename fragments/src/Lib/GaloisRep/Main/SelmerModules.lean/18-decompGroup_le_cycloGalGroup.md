@@ -44,11 +44,11 @@ content_hash: e3ff861d530b
 - [`cyclotomicCharMod_eq_one_of_mem_inertiaGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-592c6727) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 
 **Used by:**
-- [`reciprocity_mod_ell`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/17-reciprocity_mod_ell.md#frag-b983ef6f) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`exists_isFrob_forall_isTrivialAbove`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/30-exists_isFrob_forall_isTrivialAbove.md#frag-c14bf173) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/33-cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiF.md#frag-cbb4e35b) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`mem_cycloGalGroup_and_valuation_eq_one`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/29-mem_cycloGalGroup_and_valuation_eq_one.md#frag-da2cdc0d) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`artin_reciprocity_of_mem_component`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/14-artin_reciprocity_of_mem_component.md#frag-f3329d24) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`reciprocity_mod_ell`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/17-reciprocity_mod_ell.md#frag-b983ef6f) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`mem_cycloGalGroup_and_valuation_eq_one`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/29-mem_cycloGalGroup_and_valuation_eq_one.md#frag-da2cdc0d) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`exists_isFrob_forall_isTrivialAbove`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/30-exists_isFrob_forall_isTrivialAbove.md#frag-c14bf173) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-4aeda8a9"></a>

@@ -39,15 +39,15 @@ content_hash: 73bfe808c37e
 - [`twoPowDiagConj`](02-twoPowDiagConj.md#frag-aa0be65f)
 
 **Used by:**
-- [`norm_principalMinor_mul_gain_le`](06-norm_principalMinor_mul_gain_le.md#frag-1de669b4)
 - [`norm_principalMinor_twoPowDiagConj_mono`](04-norm_principalMinor_twoPowDiagConj_mono.md#frag-221c9f85)
+- [`norm_principalMinor_mul_gain_le`](06-norm_principalMinor_mul_gain_le.md#frag-1de669b4)
 <!-- /frag:links -->
 
 <a id="frag-92d7c815"></a>
 ## 1 · `posSemidef_twoPowDiagConj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1731f2d46fe6 noted=1731f2d46fe6 -->

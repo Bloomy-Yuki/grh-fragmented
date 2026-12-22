@@ -46,7 +46,7 @@ content_hash: 4d78e7ef0672
 ## 1 · `_root_.abs_sub_le_mul_rpow_of_forall_exists_abs_sub_le` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ef9c2010798e noted=ef9c2010798e -->

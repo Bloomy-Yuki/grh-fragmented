@@ -42,8 +42,8 @@ content_hash: a5e127ae4037
 
 **Used by:**
 - [`rescale_subst_linearSeries_coe`](13-expSubst_nsmul-and-2-more.md#frag-321fdb17)
-- [`scaledThetaProd_eq_prod_subst`](../../Sharpness/LeastValuation.lean/26-scaledThetaProd_eq_prod_subst.md#frag-3dbd4802) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
 - [`CMLattice.thetaProd_smul`](../../Sharpness/Cases.lean/03-CMLattice.thetaProd_smul.md#frag-7c181e13) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`scaledThetaProd_eq_prod_subst`](../../Sharpness/LeastValuation.lean/26-scaledThetaProd_eq_prod_subst.md#frag-3dbd4802) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
 - [`rescale_mem_range_seriesToCp_of_mem_multiSeriesRing`](../../Sharpness/LeastValuation.lean/32-rescale_mem_range_seriesToCp_of_mem_multiSeriesRing.md#frag-93daf175) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: a5e127ae4037
 ## 1 · `rescale_subst_linearSeries` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fa4810ff470b noted=fa4810ff470b -->

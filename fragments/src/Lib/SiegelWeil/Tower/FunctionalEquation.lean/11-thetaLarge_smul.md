@@ -53,7 +53,7 @@ content_hash: cf6655261857
 ## 1 · `thetaLarge_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b3fce51355c9 noted=b3fce51355c9 -->

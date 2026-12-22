@@ -52,8 +52,8 @@ content_hash: 0c2f2ac1ac5e
 - [`adjoint_mulVec_finFrameVector`](13-adjoint_mulVec_finFrameVector.md#frag-7b59d832)
 
 **Used by:**
-- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-1255ab3a)
 - [`IsAdapted.omega_projOn_of_isMixedLaw`](18-IsAdapted.omega_projOn_of_isMixedLaw.md#frag-94265ff4)
+- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-1255ab3a)
 <!-- /frag:links -->
 
 <a id="frag-caceaf46"></a>

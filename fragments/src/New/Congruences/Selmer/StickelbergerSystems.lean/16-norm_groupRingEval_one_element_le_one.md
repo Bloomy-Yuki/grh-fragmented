@@ -52,7 +52,7 @@ content_hash: 2b345efcb720
 ## 1 · `norm_groupRingEval_one_element_le_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0c6d72157a6c noted=0c6d72157a6c -->

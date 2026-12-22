@@ -46,7 +46,7 @@ content_hash: d171a96a4bb7
 ## 1 · `lintegral_ofReal_eq_of_integral_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=969d9a256aa6 noted=969d9a256aa6 -->

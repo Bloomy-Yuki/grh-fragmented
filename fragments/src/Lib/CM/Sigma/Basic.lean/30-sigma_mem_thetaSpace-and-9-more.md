@@ -63,22 +63,22 @@ content_hash: 178cafc5c586
 - [`IsAppellHumbert.thetaSpace_two_eq_span_pair`](19-IsAppellHumbert.thetaSpace_two_eq_span_pair.md#frag-e8836747)
 
 **Used by:**
-- [`sigma_add_two_t`](../ThetaSections.lean/09-sigma_add_two_t.md#frag-895a713b) · `src/Lib/CM/Sigma/ThetaSections.lean`
-- [`theta_mem`](../ThetaSections.lean/03-theta_mem-and-3-more.md#frag-9c34ae63) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`norm_squarePair_add_of_mem`](../../Integrality/TorsionValues.lean/19-norm_squarePair_add_of_mem.md#frag-ca6f1d15) · `src/Lib/CM/Integrality/TorsionValues.lean`
+- [`theta_mem`](../ThetaSections.lean/03-theta_mem-and-3-more.md#frag-9c34ae63) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`sigma_add_two_t`](../ThetaSections.lean/09-sigma_add_two_t.md#frag-895a713b) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`sigma_add_mul_sigma_sub_mem_thetaSpace`](31-sigma_add_mul_sigma_sub_mem_thetaSpace.md#frag-e9fce9fb)
-- [`theta_neg`](../ThetaSections.lean/10-theta_neg.md#frag-9cc86e7a) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`exists_rescale_sigma_sq_eq`](../../FormalGroup/InseparableDegree.lean/17-exists_rescale_sigma_sq_eq.md#frag-d7893eb6) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
+- [`theta_neg`](../ThetaSections.lean/10-theta_neg.md#frag-9cc86e7a) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`deriv_theta_sq`](../../Integrality/LogTheta.lean/07-deriv_theta_sq.md#frag-fc868ae3) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`exists_conjugate_factor_of_mem`](../../ConjugateCurve.lean/05-exists_conjugate_factor_of_mem.md#frag-260295d8) · `src/Lib/CM/ConjugateCurve.lean`
-- [`deriv_θ_ne_zero`](../ThetaSections.lean/04-deriv_-_ne_zero.md#frag-28fd6737) · `src/Lib/CM/Sigma/ThetaSections.lean`
-- [`sigma_add_mul_sigma_sub`](32-sigma_add_mul_sigma_sub.md#frag-2a450d0c)
 - [`conj_isogeny_mul_mem_lattice`](../../ConjugateCurve.lean/10-conj_isogeny_mul_mem_lattice.md#frag-72241d12) · `src/Lib/CM/ConjugateCurve.lean`
-- [`squarePair_snd_eq_zero_iff`](../../Integrality/TorsionValues.lean/18-squarePair_fst_eq_zero_iff-and-2-more.md#frag-74e9d120) · `src/Lib/CM/Integrality/TorsionValues.lean`
-- [`PeriodPair.exists_weierstrassP_eq_of_cubic`](33-PeriodPair.exists_weierstrassP_eq_of_cubic.md#frag-a1c83074)
-- [`New.derivWeierstrassP_eq_zero_iff`](36-New.derivWeierstrassP_eq_zero_iff.md#frag-a7aa7c57)
 - [`mul_t_mem_of_conj_isogeny_mul_t_mem`](../../ConjugateCurve.lean/11-mul_t_mem_of_conj_isogeny_mul_t_mem.md#frag-e8c2f937) · `src/Lib/CM/ConjugateCurve.lean`
 - [`IsOrderTwo.weierstrassP_ne`](../../GoodReduction.lean/18-IsOrderTwo.weierstrassP_ne.md#frag-e8fe9e91) · `src/Lib/CM/GoodReduction.lean`
+- [`squarePair_snd_eq_zero_iff`](../../Integrality/TorsionValues.lean/18-squarePair_fst_eq_zero_iff-and-2-more.md#frag-74e9d120) · `src/Lib/CM/Integrality/TorsionValues.lean`
+- [`sigma_add_mul_sigma_sub`](32-sigma_add_mul_sigma_sub.md#frag-2a450d0c)
+- [`PeriodPair.exists_weierstrassP_eq_of_cubic`](33-PeriodPair.exists_weierstrassP_eq_of_cubic.md#frag-a1c83074)
+- [`New.derivWeierstrassP_eq_zero_iff`](36-New.derivWeierstrassP_eq_zero_iff.md#frag-a7aa7c57)
+- [`deriv_θ_ne_zero`](../ThetaSections.lean/04-deriv_-_ne_zero.md#frag-28fd6737) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`New.deriv_derivWeierstrassP`](37-New.deriv_derivWeierstrassP.md#frag-d8cb3ee7)
 - [`exists_mul_sigma_sq_eq_translatedX_mul_theta_sq`](../ThetaSections.lean/18-exists_mul_sigma_sq_eq_translatedX_mul_theta_sq.md#frag-da383108) · `src/Lib/CM/Sigma/ThetaSections.lean`
 <!-- /frag:links -->

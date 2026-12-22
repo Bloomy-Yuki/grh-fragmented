@@ -39,20 +39,20 @@ content_hash: 30aa1895c3a9
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`realConv_partialKernel`](../../TraceFormula/Convergence.lean/10-realConv_partialKernel.md#frag-12351260) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
-- [`hasSum_integral_classTerm`](../../../Weil/Periods/Unfolding.lean/13-hasSum_integral_classTerm.md#frag-295c6449) · `src/Lib/Weil/Periods/Unfolding.lean`
-- [`integral_pairTheta_radicalCentre_mul`](../../../Weil/Periods/DescentVanishing.lean/14-integral_pairTheta_radicalCentre_mul.md#frag-5d1759a0) · `src/Lib/Weil/Periods/DescentVanishing.lean`
-- [`New.tsum_integral_eq_integral_tsum_block`](10-New.tsum_integral_eq_integral_tsum_block.md#frag-720f44d3)
 - [`New.Space.exists_form_eq_tsum_of_fixesLeft`](../../AutomorphicForms/RealConvolution.lean/29-New.Space.exists_form_eq_tsum_of_fixesLeft.md#frag-770efb04) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`New.tsum_integral_eq_integral_tsum_block`](10-New.tsum_integral_eq_integral_tsum_block.md#frag-720f44d3)
+- [`realConv_partialKernel`](../../TraceFormula/Convergence.lean/10-realConv_partialKernel.md#frag-12351260) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 - [`hasSum_classIntegral`](../../TraceFormula/OrbitalUnfolding.lean/16-hasSum_classIntegral.md#frag-976088db) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`integral_pairTheta_radicalCentre_mul`](../../../Weil/Periods/DescentVanishing.lean/14-integral_pairTheta_radicalCentre_mul.md#frag-5d1759a0) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`centreCoeff_integral_eq_tsum`](../../../Weil/Periods/DescentVanishing.lean/15-centreCoeff_integral_eq_tsum.md#frag-a88a7a68) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`hasSum_integral_classTerm`](../../../Weil/Periods/Unfolding.lean/13-hasSum_integral_classTerm.md#frag-295c6449) · `src/Lib/Weil/Periods/Unfolding.lean`
 <!-- /frag:links -->
 
 <a id="frag-0a2d2992"></a>
 ## 1 · `New.hasSum_integral_of_lintegral_tsum_lt_top` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f5eeafc128b5 noted=f5eeafc128b5 -->

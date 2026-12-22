@@ -45,7 +45,7 @@ content_hash: c5255fbd9ca3
 ## 1 · `sum_inv_det_mul_eq_card_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e2af30cf94db noted=e2af30cf94db -->

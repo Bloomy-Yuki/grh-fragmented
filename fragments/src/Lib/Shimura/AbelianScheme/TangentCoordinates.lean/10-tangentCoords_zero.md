@@ -39,16 +39,16 @@ content_hash: 9e19ea4c0cf9
 - [`tangentCoords`](03-IsSqZeroExt-and-5-more.md#frag-9afe63fa)
 
 **Used by:**
+- [`map_tangentCoords_eq_zero`](16-map_tangentCoords_eq_zero.md#frag-4835384b)
 - [`eq_zero_of_tangentCoords_eq_zero`](17-eq_zero_of_tangentCoords_eq_zero.md#frag-10f87e26)
 - [`IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_eq_zero`](21-IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_.md#frag-23cc6bf7)
-- [`map_tangentCoords_eq_zero`](16-map_tangentCoords_eq_zero.md#frag-4835384b)
 <!-- /frag:links -->
 
 <a id="frag-59013744"></a>
 ## 1 · `tangentCoords_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f8f736cf0432 noted=f8f736cf0432 -->

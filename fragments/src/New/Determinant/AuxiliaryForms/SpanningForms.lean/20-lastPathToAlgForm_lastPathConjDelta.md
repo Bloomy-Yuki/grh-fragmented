@@ -42,15 +42,15 @@ content_hash: caa54b03d53c
 
 **Used by:**
 - [`fixedByOuterLevels_lastPathConjDelta`](21-fixedByOuterLevels_lastPathConjDelta.md#frag-0f4ca6eb)
-- [`weylNormSq_lastPathConjDelta_le`](24-weylNormSq_lastPathConjDelta_le.md#frag-73242c4e)
 - [`weylGauge_lastPathConjDelta_le_one`](23-weylGauge_lastPathConjDelta_le_one.md#frag-e24304ef)
+- [`weylNormSq_lastPathConjDelta_le`](24-weylNormSq_lastPathConjDelta_le.md#frag-73242c4e)
 <!-- /frag:links -->
 
 <a id="frag-173f4c7c"></a>
 ## 1 · `lastPathToAlgForm_lastPathConjDelta` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=151834b1a500 noted=151834b1a500 -->

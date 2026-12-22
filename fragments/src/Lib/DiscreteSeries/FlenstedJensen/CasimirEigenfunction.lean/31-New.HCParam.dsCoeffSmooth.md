@@ -45,29 +45,29 @@ content_hash: 93927fcb5eb0
 - [`HCParam.analyticAt_dsCoeff`](06-HCParam.analyticAt_dsCoeff.md#frag-5ff409ca)
 
 **Used by:**
-- [`exists_smear_dsCoeffSmooth_eq`](../SquareIntegrability.lean/17-exists_smear_dsCoeffSmooth_eq.md#frag-02c446f7) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`New.continuous_dsCoeff`](32-New.continuous_dsCoeff-and-1-more.md#frag-19fd6ecd)
-- [`HCParam.dsGenerator`, `HCParam.DsModule`, `HCParam.dsAction`](../SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-28ebd08e) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`isKHighest_dsGenerator`](../SquareIntegrability.lean/14-isKHighest_dsGenerator.md#frag-335ae394) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`exists_derivative_kernels`](../../../../New/Spanning/Bessel/SchurBound.lean/07-exists_derivative_kernels.md#frag-35bcd227) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`integrable_dsCoeff_conj`](../../Character/FormalDegree.lean/23-integrable_dsCoeff_conj.md#frag-38b968e3) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
-- [`HCParam.HasLargeGap.exists_bump_conv_dsKernel`](../../Rigidity/KernelFixes.lean/09-HCParam.HasLargeGap.exists_bump_conv_dsKernel.md#frag-3e0c4b2e) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`casimir_dsCoeffSmooth`](36-casimir_dsCoeffSmooth.md#frag-64b20e12)
-- [`convolve_formalDegree_mul_dsCoeffInFrame_comp_frameEquiv`](../../../../New/Spanning/Bessel/SchurBound.lean/05-convolve_formalDegree_mul_dsCoeffInFrame_comp_frameEquiv.md#frag-8de9c77f) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`New.Orbital.exists_classFun_orbital_integral`](../../Character/MultiplicityOrbitalIntegral.lean/32-New.Orbital.exists_classFun_orbital_integral.md#frag-9054e9f0) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`norm_dsCoeff_sub_le`](../SquareIntegrability.lean/39-norm_dsCoeff_sub_le.md#frag-90f79e7e) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`New.continuous_dsCoeff`](32-New.continuous_dsCoeff-and-1-more.md#frag-19fd6ecd)
+- [`casimir_dsCoeffSmooth`](36-casimir_dsCoeffSmooth.md#frag-e49a3e5d)
+- [`HCParam.DsModule`, `HCParam.dsAction`, `HCParam.dsGenerator`](../SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`isKHighest_dsGenerator`](../SquareIntegrability.lean/14-isKHighest_dsGenerator.md#frag-335ae394) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`exists_smear_dsCoeffSmooth_eq`](../SquareIntegrability.lean/17-exists_smear_dsCoeffSmooth_eq.md#frag-02c446f7) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`exists_decay_bound`](../SquareIntegrability.lean/18-exists_decay_bound.md#frag-9dca92a9) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`rightRegularL2_toL2_eq_smear`](../SquareIntegrability.lean/27-rightRegularL2_toL2_eq_smear.md#frag-a12e99ff) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`isDerivedAction_toL2`](../SquareIntegrability.lean/28-isDerivedAction_toL2.md#frag-a4b8decb) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`norm_rightDeriv_dsCoeffSmooth_le`](../SquareIntegrability.lean/37-norm_rightDeriv_dsCoeffSmooth_le.md#frag-b836604d) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`norm_dsCoeff_sub_le`](../SquareIntegrability.lean/39-norm_dsCoeff_sub_le.md#frag-90f79e7e) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`HCParam.HasLargeGap.exists_bump_conv_dsKernel`](../../Rigidity/KernelFixes.lean/09-HCParam.HasLargeGap.exists_bump_conv_dsKernel.md#frag-3e0c4b2e) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`exists_mem_filtration_smear_word`](../../../../New/Spanning/Bessel/SchurBound.lean/03-exists_mem_filtration_smear_word.md#frag-e5fc1538) · `src/New/Spanning/Bessel/SchurBound.lean`
+- [`convolve_formalDegree_mul_dsCoeffInFrame_comp_frameEquiv`](../../../../New/Spanning/Bessel/SchurBound.lean/05-convolve_formalDegree_mul_dsCoeffInFrame_comp_frameEquiv.md#frag-f47a2975) · `src/New/Spanning/Bessel/SchurBound.lean`
+- [`exists_derivative_kernels`](../../../../New/Spanning/Bessel/SchurBound.lean/07-exists_derivative_kernels.md#frag-35bcd227) · `src/New/Spanning/Bessel/SchurBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-0a88a1b2"></a>
 ## 1 · `New.HCParam.dsCoeffSmooth` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5d84f70f32d6 noted=5d84f70f32d6 -->

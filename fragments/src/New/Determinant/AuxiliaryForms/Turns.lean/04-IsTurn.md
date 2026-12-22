@@ -43,29 +43,29 @@ content_hash: 84b355381bca
 - [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
-- [`newTuple_apply_of_mem`, `low_notMem`, `lowExt_notMem`, `highExt_notMem`, `high_notMem` …](06-oldColumn_oldTuple-and-9-more.md#frag-106d7b54)
-- [`isSumOfRootsOfUnity_turned`](19-isSumOfRootsOfUnity_turned.md#frag-1b2d2dae)
-- [`sum_tuplesOn_newEdges`](09-sum_tuplesOn_newEdges.md#frag-1dac81a2)
-- [`newMatrix_newTuple`, `oldMatrix_oldTuple`](07-oldMatrix_oldTuple-and-1-more.md#frag-3d32a486)
+- [`low_notMem`, `lowExt_notMem`, `high_notMem`, `highExt_notMem`, `oldTuple_apply_of_mem` …](06-oldColumn_oldTuple-and-9-more.md#frag-4ca37222)
+- [`oldMatrix_oldTuple`, `newMatrix_newTuple`](07-oldMatrix_oldTuple-and-1-more.md#frag-5d2fed2d)
 - [`sum_tuplesOn_oldEdges`](08-sum_tuplesOn_oldEdges.md#frag-3d4b9986)
+- [`sum_tuplesOn_newEdges`](09-sum_tuplesOn_newEdges.md#frag-1dac81a2)
 - [`columnFourier_congr`](10-columnFourier_congr.md#frag-3e79bd23)
-- [`exists_turned_eq`](17-exists_turned_eq.md#frag-40b60d23)
-- [`newMatrix_tupleAction`](14-newMatrix_tupleAction.md#frag-6b68685d)
-- [`hasLeftInv_of_turned_ne_zero`](18-hasLeftInv_of_turned_ne_zero.md#frag-7083ec85)
-- [`sum_eq_of_squareLaw`](21-sum_eq_of_squareLaw.md#frag-82346da3)
 - [`columnFourier_tupleAction`](11-columnFourier_tupleAction.md#frag-83af1242)
-- [`newRow_tupleAction`](13-newRow_tupleAction.md#frag-90d1902d)
-- [`areMatched_columnFourier`](15-areMatched_columnFourier.md#frag-b19774b0)
 - [`hasLeftInv_of_columnFourier_ne_zero`](12-hasLeftInv_of_columnFourier_ne_zero.md#frag-b9e601bf)
+- [`newRow_tupleAction`](13-newRow_tupleAction.md#frag-90d1902d)
+- [`newMatrix_tupleAction`](14-newMatrix_tupleAction.md#frag-6b68685d)
+- [`areMatched_columnFourier`](15-areMatched_columnFourier.md#frag-b19774b0)
 - [`turned_tupleAction`](16-turned_tupleAction.md#frag-d131b50b)
+- [`exists_turned_eq`](17-exists_turned_eq.md#frag-40b60d23)
+- [`hasLeftInv_of_turned_ne_zero`](18-hasLeftInv_of_turned_ne_zero.md#frag-7083ec85)
+- [`isSumOfRootsOfUnity_turned`](19-isSumOfRootsOfUnity_turned.md#frag-1b2d2dae)
 - [`exists_isPathDatum`](20-exists_isPathDatum.md#frag-e60dfb8e)
+- [`sum_eq_of_squareLaw`](21-sum_eq_of_squareLaw.md#frag-82346da3)
 <!-- /frag:links -->
 
 <a id="frag-327aac28"></a>
 ## 1 · `IsTurn` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d47ffedcfce7 noted=d47ffedcfce7 -->

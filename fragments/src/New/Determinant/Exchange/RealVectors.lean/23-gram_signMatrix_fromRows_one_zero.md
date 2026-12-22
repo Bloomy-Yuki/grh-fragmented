@@ -51,7 +51,7 @@ content_hash: c137894965c9
 ## 1 · `gram_signMatrix_fromRows_one_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5c72996299d3 noted=5c72996299d3 -->

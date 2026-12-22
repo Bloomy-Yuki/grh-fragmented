@@ -40,9 +40,9 @@ content_hash: d7346d791f33
 - [`New.lintegral_Ioc_rpow_sub_one`](04-New.lintegral_Ioc_rpow_sub_one.md#frag-67145bd1)
 
 **Used by:**
-- [`tsum_mul_inv_pow_le_of_layers`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/10-tsum_mul_inv_pow_le_of_layers.md#frag-652e06fa) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
-- [`New.integral_rpow_neg_le_of_measure_sublevel_le`](07-New.integral_rpow_neg_le_of_measure_sublevel_le.md#frag-b0968ea7)
 - [`New.integrable_rpow_neg_of_measure_sublevel_le`](06-New.integrable_rpow_neg_of_measure_sublevel_le.md#frag-d629e6ba)
+- [`New.integral_rpow_neg_le_of_measure_sublevel_le`](07-New.integral_rpow_neg_le_of_measure_sublevel_le.md#frag-b0968ea7)
+- [`tsum_mul_inv_pow_le_of_layers`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/10-tsum_mul_inv_pow_le_of_layers.md#frag-652e06fa) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-b6878f94"></a>

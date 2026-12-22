@@ -35,16 +35,18 @@ content_hash: 93f72179b0a6
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean` L2–57](../../../../../../src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean#L2-L57) · **File overview:** [MarkedDefiniteSums.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Combinatorics.lean`](../../../General/Combinatorics.lean/README.md)
+- [`src/Lib/General/LinearAlgebra/IdempotentRadical.lean`](../../../General/LinearAlgebra/IdempotentRadical.lean/README.md)
+- [`src/Lib/Shimura/HeckeTower/Model.lean`](../../HeckeTower/Model.lean/README.md)
+- [`src/Lib/Shimura/Transfer/MarkedPairs.lean`](../../Transfer/MarkedPairs.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-a461b843"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d966a1b5cc40 noted=d966a1b5cc40 -->
@@ -58,10 +60,7 @@ import Lib.Shimura.Transfer.MarkedPairs
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-cba7081e"></a>

@@ -19,7 +19,7 @@
 | 7 | [`vacuumFn_eq_exp_mul_ite`](07-vacuumFn_eq_exp_mul_ite.md) | lemma | 158–181 | — | — | ⬜ | *not described yet* |
 | 8 | [`adelicHeisenberg`](08-adelicHeisenberg.md) | def | 184–205 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [GramMatrix.lean](../../../Adelic/Unitary/GramMatrix.lean/README.md) · [Basic.lean](../../../ClassField/HeckeCharacter/Basic.lean/README.md) · [HeisenbergModel.lean](../HeisenbergModel.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Unitary/GramMatrix.lean`](../../../Adelic/Unitary/GramMatrix.lean/README.md) · [`src/Lib/ClassField/HeckeCharacter/Basic.lean`](../../../ClassField/HeckeCharacter/Basic.lean/README.md) · [`src/Lib/Weil/Construction/HeisenbergModel.lean`](../HeisenbergModel.lean/README.md)
 
-**Used by files:** [LocalFactors.lean](../../../Adelic/Adeles/LocalFactors.lean/README.md) · [PolarDecomposition.lean](../../../General/LinearAlgebra/PolarDecomposition.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Adeles/LocalFactors.lean`](../../../Adelic/Adeles/LocalFactors.lean/README.md) · [`src/Lib/General/LinearAlgebra/PolarDecomposition.lean`](../../../General/LinearAlgebra/PolarDecomposition.lean/README.md)
 <!-- /frag:index -->

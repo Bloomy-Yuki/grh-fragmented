@@ -39,24 +39,24 @@ content_hash: d788446e69a8
 - [`DVR`, `QuotSpan`](02-DVR-and-8-more.md#frag-7c4b175a)
 
 **Used by:**
-- [`exists_unit_rows_mem_tiedRows`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/45-exists_unit_rows_mem_tiedRows.md#frag-112a39c7) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
-- [`map_mkQ_formsMod_lt`](29-map_mkQ_formsMod_lt.md#frag-1f860e1a)
-- [`exists_mem_fittingIdeal_character`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/42-exists_mem_fittingIdeal_character.md#frag-314c96c9) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
-- [`exists_mul_prod_X_mem_fittingIdeal`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/05-exists_mul_prod_X_mem_fittingIdeal.md#frag-4f547fc5) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
 - [`mem_formsMod`](25-mem_formsMod.md#frag-61d7cfbe)
-- [`isCharacterCocycle_of_tiedRows`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/39-isCharacterCocycle_of_tiedRows.md#frag-88cd142c) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
-- [`exists_mem_fittingIdeal_addVal_constantCoeff_le`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/03-exists_mem_fittingIdeal_addVal_constantCoeff_le.md#frag-898f868d) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
 - [`formsMod_anti`](26-formsMod_anti.md#frag-910b5278)
-- [`fittingIdeal.exists_addVal_le_relLength`](30-fittingIdeal.exists_addVal_le_relLength.md#frag-a7c03b93)
-- [`exists_unit_row`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/26-exists_unit_row.md#frag-bf3aac07) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
+- [`map_mkQ_formsMod_lt`](29-map_mkQ_formsMod_lt.md#frag-e0d19fbb)
+- [`fittingIdeal.exists_addVal_le_relLength`](30-fittingIdeal.exists_addVal_le_relLength.md#frag-ed68e838)
+- [`exists_mem_fittingIdeal_addVal_constantCoeff_le`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/03-exists_mem_fittingIdeal_addVal_constantCoeff_le.md#frag-898f868d) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
+- [`exists_mul_prod_X_mem_fittingIdeal`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/05-exists_mul_prod_X_mem_fittingIdeal.md#frag-f16c582d) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
 - [`isCharacterCocycle_of_mem_formsMod`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/25-isCharacterCocycle_of_mem_formsMod.md#frag-e00bd66f) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
+- [`exists_unit_row`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/26-exists_unit_row.md#frag-bf3aac07) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
+- [`isCharacterCocycle_of_tiedRows`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/39-isCharacterCocycle_of_tiedRows.md#frag-88cd142c) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
+- [`exists_mem_fittingIdeal_character`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/42-exists_mem_fittingIdeal_character.md#frag-314c96c9) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
+- [`exists_unit_rows_mem_tiedRows`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/45-exists_unit_rows_mem_tiedRows.md#frag-112a39c7) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 <!-- /frag:links -->
 
 <a id="frag-059dc91a"></a>
 ## 1 · `formsMod` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=29217ac38c9c noted=29217ac38c9c -->

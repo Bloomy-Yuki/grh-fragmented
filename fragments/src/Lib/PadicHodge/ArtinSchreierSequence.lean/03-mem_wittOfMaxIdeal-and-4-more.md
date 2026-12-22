@@ -48,10 +48,10 @@ content_hash: "866275726166"
 - [`tiltMap`](../PeriodRings/AxTheorem.lean/02-tiltMap.md#frag-9e6782e6) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
-- [`pow_dvd_of_pow_dvd_algebraMap_sub`](17-pow_dvd_of_pow_dvd_algebraMap_sub.md#frag-5c4b1f82)
-- [`WittCFlat.eventually_smul_sub_mem`](06-WittCFlat.eventually_smul_sub_mem.md#frag-759dc451)
 - [`exists_isReductionMod_wittOfMaxIdeal`](../../PadicComparison/Primitive/PeriodCoefficients.lean/09-exists_isReductionMod_wittOfMaxIdeal.md#frag-abcb9573) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`WittCFlat.eventually_smul_sub_mem`](06-WittCFlat.eventually_smul_sub_mem.md#frag-759dc451)
 - [`smul_mem_smallPart`](15-smul_mem_smallPart.md#frag-ea9a0145)
+- [`pow_dvd_of_pow_dvd_algebraMap_sub`](17-pow_dvd_of_pow_dvd_algebraMap_sub.md#frag-5c4b1f82)
 - [`z_mem_wittOfMaxIdeal`](../../../New/Congruences/Lifting/SafeMoves.lean/03-antitone_shiftedOrders-and-1-more.md#frag-d5e36a7e) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`eventually_coeff_smul_eq`](04-eventually_coeff_smul_eq.md#frag-3f832322)
 - [`continuous_smul_cFlat`](05-continuous_smul_cFlat.md#frag-46e15575)

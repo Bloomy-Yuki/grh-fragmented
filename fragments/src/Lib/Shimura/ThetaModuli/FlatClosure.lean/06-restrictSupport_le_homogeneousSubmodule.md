@@ -39,15 +39,15 @@ content_hash: 6eaae5404f1d
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsCutOut.ncard_diff_leadingExponents_le`](15-IsCutOut.ncard_diff_leadingExponents_le.md#frag-33c2bff0)
 - [`imageMod_homogeneousSubmodule_eq`](08-imageMod_homogeneousSubmodule_eq.md#frag-c743c297)
+- [`IsCutOut.ncard_diff_leadingExponents_le`](15-IsCutOut.ncard_diff_leadingExponents_le.md#frag-33c2bff0)
 <!-- /frag:links -->
 
 <a id="frag-09dd9d31"></a>
 ## 1 · `restrictSupport_le_homogeneousSubmodule` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=984049aaff25 noted=984049aaff25 -->

@@ -55,7 +55,7 @@ content_hash: 9eca4dfd4a9a
 ## 1 · `New.Exchange.integral_translatedCoeff_mul_eq_prod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ac4f21762195 noted=ac4f21762195 -->

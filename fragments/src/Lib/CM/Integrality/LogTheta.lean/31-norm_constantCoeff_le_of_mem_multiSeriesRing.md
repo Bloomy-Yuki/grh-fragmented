@@ -49,7 +49,7 @@ content_hash: 997ae7261516
 ## 1 · `norm_constantCoeff_le_of_mem_multiSeriesRing` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6079091b9fce noted=6079091b9fce -->

@@ -45,14 +45,14 @@ content_hash: 3d83f5ca821d
 - [`map`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
-- [`isBijective_restrict_restrictScalars_iff`](../../../Cohomology/SmoothBaseChange.lean/06-isBijective_restrict_restrictScalars_iff.md#frag-27a1d264) · `src/Lib/Cohomology/SmoothBaseChange.lean`
-- [`isZariskiLocallyTop_range_rootPairsToProdLine_sup`](20-isZariskiLocallyTop_range_rootPairsToProdLine_sup.md#frag-307e318b)
-- [`isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimage`](22-isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimag.md#frag-3a4da2f2)
-- [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](../../../Cohomology/SmoothBaseChange.lean/04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-4af3d2a0) · `src/Lib/Cohomology/SmoothBaseChange.lean`
-- [`isFiniteLerayHirsch_standard_etale`](23-isFiniteLerayHirsch_standard_etale.md#frag-6d64c1a4)
-- [`ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb`](../../Primitive/ComparisonTheorem.lean/04-ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb.md#frag-9b9cd253) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](../../../Cohomology/SmoothBaseChange.lean/04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-6a6e66e1) · `src/Lib/Cohomology/SmoothBaseChange.lean`
+- [`isBijective_restrict_restrictScalars_iff`](../../../Cohomology/SmoothBaseChange.lean/06-isBijective_restrict_restrictScalars_iff.md#frag-f4e05c18) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [`isTestCohomEquiv_baseChangeTransition`](../../../Cohomology/SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-c686dcaa) · `src/Lib/Cohomology/SmoothBaseChange.lean`
+- [`isZariskiLocallyTop_range_rootPairsToProdLine_sup`](20-isZariskiLocallyTop_range_rootPairsToProdLine_sup.md#frag-307e318b)
 - [`isFiniteLerayHirsch_principal_open`](21-isFiniteLerayHirsch_principal_open.md#frag-f050036f)
+- [`isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimage`](22-isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimag.md#frag-3a4da2f2)
+- [`isFiniteLerayHirsch_standard_etale`](23-isFiniteLerayHirsch_standard_etale.md#frag-6d64c1a4)
+- [`ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb`](../../Primitive/ComparisonTheorem.lean/04-ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb.md#frag-a83d7f14) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 - [`isZariskiLocallyTop_sameClassLocus_of_injective`](11-isZariskiLocallyTop_sameClassLocus_of_injective.md#frag-921a36b1)
 - [`isFiniteLerayHirsch_iff_of_locally_bijective`](12-isFiniteLerayHirsch_iff_of_locally_bijective.md#frag-fdc02b37)
 <!-- /frag:links -->

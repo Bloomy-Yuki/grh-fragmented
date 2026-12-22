@@ -38,13 +38,13 @@ content_hash: 86a81ee30183
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`glOp_mem_polyDegreeLE`](37-glOp_mem_polyDegreeLE.md#frag-03190db5)
-- [`New.IsJointHarmonic.howe_argument`](../LocalCorrespondence.lean/19-New.IsJointHarmonic.howe_argument.md#frag-4a94f972) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`mapsTo_perpInDegree`](42-mapsTo_perpInDegree.md#frag-502b963b)
-- [`pderiv_mem_polyDegreeLE`, `X_mul_mem_polyDegreeLE`](36-X_mul_mem_polyDegreeLE-and-1-more.md#frag-5ef52a96)
-- [`New.Fischer.perpInDegree_ne_bot`](../LocalCorrespondence.lean/17-New.Fischer.perpInDegree_ne_bot.md#frag-69a69b86) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`X_mul_mem_polyDegreeLE`, `pderiv_mem_polyDegreeLE`](36-X_mul_mem_polyDegreeLE-and-1-more.md#frag-6bc74093)
+- [`glOp_mem_polyDegreeLE`](37-glOp_mem_polyDegreeLE.md#frag-48d858f4)
 - [`perpInDegree`](38-perpInDegree.md#frag-71ff5bb5)
 - [`fockLaplacian_eq_zero`](40-fockLaplacian_eq_zero.md#frag-d2b4e537)
+- [`mapsTo_perpInDegree`](42-mapsTo_perpInDegree.md#frag-502b963b)
+- [`New.Fischer.perpInDegree_ne_bot`](../LocalCorrespondence.lean/17-New.Fischer.perpInDegree_ne_bot.md#frag-69a69b86) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`New.IsJointHarmonic.howe_argument`](../LocalCorrespondence.lean/19-New.IsJointHarmonic.howe_argument.md#frag-4a94f972) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 <!-- /frag:links -->
 
 <a id="frag-b34b9ab4"></a>

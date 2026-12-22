@@ -46,7 +46,7 @@ content_hash: 95bb29bdac88
 ## 1 · `radicalElement_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f6c85e99b6b6 noted=f6c85e99b6b6 -->

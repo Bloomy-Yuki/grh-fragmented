@@ -48,13 +48,13 @@ content_hash: 4e9c0315299b
 - [`comp`](../../../Weil/MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
-- [`borderedCentreCoeff_radicalElement_mul`](40-borderedCentreCoeff_radicalElement_mul.md#frag-03c18c67)
-- [`ShearInvariant.borderedCentreCoeff_eq`](39-ShearInvariant.borderedCentreCoeff_eq.md#frag-34c721c0)
-- [`isIntMatrix_of_shiftedMean_ne_zero`](../UnimodularCoefficients.lean/36-isIntMatrix_of_shiftedMean_ne_zero.md#frag-43cfe6d9) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 - [`ShearInvariant.partialMean_radicalCentre_mul`](38-ShearInvariant.partialMean_radicalCentre_mul.md#frag-8f49f299)
+- [`ShearInvariant.borderedCentreCoeff_eq`](39-ShearInvariant.borderedCentreCoeff_eq.md#frag-34c721c0)
+- [`borderedCentreCoeff_radicalElement_mul`](40-borderedCentreCoeff_radicalElement_mul.md#frag-03c18c67)
 - [`partialMean_radicalElement_mul`](41-partialMean_radicalElement_mul.md#frag-a4329ca1)
-- [`centreCoeff_eq_zero_of_unimodular`](../UnimodularCoefficients.lean/39-centreCoeff_eq_zero_of_unimodular.md#frag-ae4e4db8) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 - [`exists_straightPoint`](../UnimodularCoefficients.lean/35-exists_straightPoint.md#frag-d23d3923) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`isIntMatrix_of_shiftedMean_ne_zero`](../UnimodularCoefficients.lean/36-isIntMatrix_of_shiftedMean_ne_zero.md#frag-43cfe6d9) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`centreCoeff_eq_zero_of_unimodular`](../UnimodularCoefficients.lean/39-centreCoeff_eq_zero_of_unimodular.md#frag-ae4e4db8) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 - [`New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/18-New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum.md#frag-e32c5249) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`borderedCentreCoeff_eq_quotMean`](36-borderedCentreCoeff_eq_quotMean.md#frag-9c47dc81)
 <!-- /frag:links -->

@@ -60,9 +60,9 @@ content_hash: 90b28a28b2ad
 - [`cmEmbedding`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-a447bf97) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
+- [`ModuliPoint.exists_finite_analyticFamily_isLevelIso`](../../IntegralModel/BallImmersion.lean/06-ModuliPoint.exists_finite_analyticFamily_isLevelIso.md#frag-c45cb24d) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../../IntegralModel/TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-4082c9dd) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`Variety.UniversalFamily.exists_isPointOf`](../../IntegralModel/UniversalFamily.lean/15-Variety.UniversalFamily.exists_isPointOf.md#frag-87edee38) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`ModuliPoint.exists_finite_analyticFamily_isLevelIso`](../../IntegralModel/BallImmersion.lean/06-ModuliPoint.exists_finite_analyticFamily_isLevelIso.md#frag-c45cb24d) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 <!-- /frag:links -->
 
 <a id="frag-aafdbc0d"></a>

@@ -52,7 +52,7 @@ content_hash: bafa96c6c2b8
 ## 1 · `isStd_gridSpace_last` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=74e81b7c82b0 noted=74e81b7c82b0 -->

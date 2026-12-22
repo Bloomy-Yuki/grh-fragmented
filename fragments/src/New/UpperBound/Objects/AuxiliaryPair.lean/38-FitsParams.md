@@ -42,36 +42,36 @@ content_hash: 4747d0905c2d
 - [`paramV`](36-paramV.md#frag-01c13f1b)
 
 **Used by:**
-- [`stdClassSum_gramForm_eq_zero_of_rank_one`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/11-stdClassSum_gramForm_eq_zero_of_rank_one.md#frag-0566a8f3) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`FitsParams.exists_isJointHarmonic`](51-FitsParams.exists_isJointHarmonic.md#frag-0e8e2965)
-- [`FitsParams.isJointHighest_productOfMinors`](48-FitsParams.isJointHighest_productOfMinors.md#frag-11b881d0)
-- [`DescentPair.thetaLift_eq_integral`](../../../Determinant/Norms/AdjointThetaLift.lean/16-DescentPair.thetaLift_eq_integral.md#frag-255a3089) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`FitsParams.lowestKType_eq_staircaseWeight`](49-FitsParams.lowestKType_eq_staircaseWeight.md#frag-27cbd4ef)
-- [`DescentPair.FitsParams.isArrow_swap_fockDatum`, `DescentPair.FitsParams.isArrow_fockDatum`](../../../Determinant/Norms/AdjointThetaLift.lean/05-DescentPair.FitsParams.isArrow_fockDatum-and-1-more.md#frag-27f85965) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-399b7956) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`FitsParams.isEdge`](52-FitsParams.isEdge.md#frag-50f5d6ab)
-- [`DescentPair.isForm_normalizedDescent`](../../../Determinant/Norms/AdjointThetaLift.lean/13-DescentPair.isForm_normalizedDescent.md#frag-53849389) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`DescentPair.coe_thetaLift`, `DescentPair.ofAlgForm_thetaLift`](../../../Determinant/Norms/AdjointThetaLift.lean/07-DescentPair.ofAlgForm_thetaLift-and-1-more.md#frag-58bf88da) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`lift_polyVector_blockDatum_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/02-lift_polyVector_blockDatum_eq_zero.md#frag-5fcd459e) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`DescentPair.integrable_smul_vectorKernelForm`](../../../Determinant/Norms/AdjointThetaLift.lean/14-DescentPair.integrable_smul_vectorKernelForm.md#frag-6f9b73b6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`integral_conj_pairTheta_mul_algFormCoeff_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/05-integral_conj_pairTheta_mul_algFormCoeff_eq_zero.md#frag-77627366) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`FitsParams.isJointHarmonic_productOfMinors`](50-FitsParams.isJointHarmonic_productOfMinors.md#frag-791f3a1d)
 - [`normalisedJumps_eq_range_add_map`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/12-normalisedJumps_eq_range_add_map.md#frag-8c08fbee) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`DescentPair.thetaLift_formRep`](../../../Determinant/Norms/AdjointThetaLift.lean/08-DescentPair.thetaLift_formRep.md#frag-a1e5f6cb) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`DescentPair.inner_thetaLift`](../../../Determinant/Norms/AdjointThetaLift.lean/12-DescentPair.inner_thetaLift.md#frag-cb008c41) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`DescentPair.hasHeckePolynomial_thetaLift`](../../../Determinant/Norms/AdjointThetaLift.lean/09-DescentPair.hasHeckePolynomial_thetaLift.md#frag-d40acda6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`descentsVanish_hyperbolicSum`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/03-descentsVanish_hyperbolicSum.md#frag-d71752ff) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`stdClassSum_gramForm_kernelVector_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/07-stdClassSum_gramForm_kernelVector_eq_zero.md#frag-d76b5a65) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`stdClassSum_gramForm_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/06-stdClassSum_gramForm_eq_zero.md#frag-dd710802) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`DescentPair.FitsParams.isArrow_fockDatum`, `DescentPair.FitsParams.isArrow_swap_fockDatum`](../../../Determinant/Norms/AdjointThetaLift.lean/05-DescentPair.FitsParams.isArrow_fockDatum-and-1-more.md#frag-e8a506f1) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.thetaLift`](../../../Determinant/Norms/AdjointThetaLift.lean/06-DescentPair.thetaLift.md#frag-f3106f31) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`DescentPair.ofAlgForm_thetaLift`, `DescentPair.coe_thetaLift`](../../../Determinant/Norms/AdjointThetaLift.lean/07-DescentPair.ofAlgForm_thetaLift-and-1-more.md#frag-eb54f0d2) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`DescentPair.thetaLift_formRep`](../../../Determinant/Norms/AdjointThetaLift.lean/08-DescentPair.thetaLift_formRep.md#frag-a1e5f6cb) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`DescentPair.hasHeckePolynomial_thetaLift`](../../../Determinant/Norms/AdjointThetaLift.lean/09-DescentPair.hasHeckePolynomial_thetaLift.md#frag-d40acda6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`DescentPair.inner_thetaLift`](../../../Determinant/Norms/AdjointThetaLift.lean/12-DescentPair.inner_thetaLift.md#frag-cb008c41) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`DescentPair.isForm_normalizedDescent`](../../../Determinant/Norms/AdjointThetaLift.lean/13-DescentPair.isForm_normalizedDescent.md#frag-53849389) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`DescentPair.integrable_smul_vectorKernelForm`](../../../Determinant/Norms/AdjointThetaLift.lean/14-DescentPair.integrable_smul_vectorKernelForm.md#frag-6f9b73b6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`DescentPair.thetaLift_eq_integral`](../../../Determinant/Norms/AdjointThetaLift.lean/16-DescentPair.thetaLift_eq_integral.md#frag-255a3089) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`lift_polyVector_blockDatum_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/02-lift_polyVector_blockDatum_eq_zero.md#frag-5fcd459e) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`descentsVanish_hyperbolicSum`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/03-descentsVanish_hyperbolicSum.md#frag-d71752ff) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`integral_conj_pairTheta_mul_algFormCoeff_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/05-integral_conj_pairTheta_mul_algFormCoeff_eq_zero.md#frag-77627366) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`stdClassSum_gramForm_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/06-stdClassSum_gramForm_eq_zero.md#frag-dd710802) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`stdClassSum_gramForm_kernelVector_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/07-stdClassSum_gramForm_kernelVector_eq_zero.md#frag-d76b5a65) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`stdClassSum_gramForm_eq_zero_of_rank_one`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/11-stdClassSum_gramForm_eq_zero_of_rank_one.md#frag-0566a8f3) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`stdClassSum_period_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/13-stdClassSum_period_eq_zero.md#frag-ffd45bbb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-399b7956) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`FitsParams.isJointHighest_productOfMinors`](48-FitsParams.isJointHighest_productOfMinors.md#frag-11b881d0)
+- [`FitsParams.lowestKType_eq_staircaseWeight`](49-FitsParams.lowestKType_eq_staircaseWeight.md#frag-27cbd4ef)
+- [`FitsParams.isJointHarmonic_productOfMinors`](50-FitsParams.isJointHarmonic_productOfMinors.md#frag-791f3a1d)
+- [`FitsParams.exists_isJointHarmonic`](51-FitsParams.exists_isJointHarmonic.md#frag-0e8e2965)
+- [`FitsParams.isEdge`](52-FitsParams.isEdge.md#frag-50f5d6ab)
 <!-- /frag:links -->
 
 <a id="frag-021606db"></a>
 ## 1 · `FitsParams` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=97bfd4cb2d38 noted=97bfd4cb2d38 -->

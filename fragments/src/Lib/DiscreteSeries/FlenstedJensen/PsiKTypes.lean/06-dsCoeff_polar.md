@@ -46,8 +46,8 @@ content_hash: 724e1b7b7830
 - [`maxCompactU.coe_inv`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-b5724f1d) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 
 **Used by:**
-- [`dsCoeff_neg`](08-dsCoeff_neg.md#frag-0790ac3d)
 - [`dsCoeff_inv`](07-dsCoeff_inv.md#frag-90988ca1)
+- [`dsCoeff_neg`](08-dsCoeff_neg.md#frag-0790ac3d)
 - [`norm_dsCoeff_sq_mul_det_pow_le_one`](../SquareIntegrability.lean/10-norm_dsCoeff_sq_mul_det_pow_le_one.md#frag-eeb44754) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`re_integratedRep_dsKernel_pos`](../../Rigidity/KernelFixes.lean/14-re_integratedRep_dsKernel_pos.md#frag-f163ee5c) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 <!-- /frag:links -->
@@ -56,7 +56,7 @@ content_hash: 724e1b7b7830
 ## 1 · `dsCoeff_polar` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=565cdd1f9b4c noted=565cdd1f9b4c -->

@@ -38,18 +38,18 @@ content_hash: aa151de84d22
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`KeepsLineMod`](../LineStabiliser.lean/39-KeepsLineMod.md#frag-3b08a411) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`KeepsLine.mul_apply_self`](15-KeepsLine.mul_apply_self.md#frag-5fb5dc5d)
-- [`KeepsLine.rootMultiplicity_charpoly`](19-KeepsLine.rootMultiplicity_charpoly.md#frag-944bb184)
 - [`KeepsLine.mul`](16-KeepsLine.mul.md#frag-944bb65d)
 - [`keepsLine_of_mem_parabolic`](18-keepsLine_of_mem_parabolic.md#frag-e9f2b29d)
+- [`KeepsLine.rootMultiplicity_charpoly`](19-KeepsLine.rootMultiplicity_charpoly.md#frag-944bb184)
+- [`KeepsLineMod`](../LineStabiliser.lean/39-KeepsLineMod.md#frag-3b08a411) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 <!-- /frag:links -->
 
 <a id="frag-a2fd4bb7"></a>
 ## 1 · `KeepsLine` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6f236be46182 noted=6f236be46182 -->

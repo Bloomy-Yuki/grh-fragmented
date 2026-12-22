@@ -47,7 +47,7 @@ content_hash: 0d254b8921bc
 ## 1 · `flat_padicInt_of_algebra_padic` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=13a3d0085b94 noted=13a3d0085b94 -->

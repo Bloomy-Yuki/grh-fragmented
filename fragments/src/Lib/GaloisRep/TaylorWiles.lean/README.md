@@ -46,7 +46,7 @@
 | 34 | [`exists_orbit_weight`](34-exists_orbit_weight.md) | lemma | 773–826 | — | — | ⬜ | *not described yet* |
 | 35 | [`exists_higman_operator`](35-exists_higman_operator.md) | lemma | 829–906 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LocalFormTypes.lean](../LocalGlobal/LocalFormTypes.lean/README.md) · [AllRanks.lean](../Main/AllRanks.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`](../LocalGlobal/LocalFormTypes.lean/README.md) · [`src/Lib/GaloisRep/Main/AllRanks.lean`](../Main/AllRanks.lean/README.md)
 
-**Used by files:** [TiedTraces.lean](../../../New/Congruences/FirstOrder/TiedTraces.lean/README.md) · [TrianglePrimes.lean](../../../New/Congruences/FirstOrder/TrianglePrimes.lean/README.md) · [BaseLevelOfLabel.lean](../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/TiedTraces.lean`](../../../New/Congruences/FirstOrder/TiedTraces.lean/README.md) · [`src/New/Congruences/FirstOrder/TrianglePrimes.lean`](../../../New/Congruences/FirstOrder/TrianglePrimes.lean/README.md) · [`src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`](../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/README.md)
 <!-- /frag:index -->

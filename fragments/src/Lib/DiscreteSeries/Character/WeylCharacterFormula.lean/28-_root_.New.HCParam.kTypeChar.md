@@ -40,16 +40,16 @@ content_hash: a96e66816527
 - [`maxCompactU`, `weightMinors`, `haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`integral_mul_conj_kTypeChar`](../MultiplicityOrbitalIntegral.lean/02-integral_mul_conj_kTypeChar.md#frag-090978a2) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`kTypeChar_diagTorusK_eq_trace_schur`](32-kTypeChar_diagTorusK_eq_trace_schur.md#frag-1cf213ca)
-- [`torusEval_rootProd_mul_kTypeChar_eq_alternant`](37-torusEval_rootProd_mul_kTypeChar_eq_alternant.md#frag-1f0ca108)
-- [`weyl_denominator`](39-weyl_denominator.md#frag-2a05ecbd)
+- [`integral_mul_conj_kTypeChar`](../MultiplicityOrbitalIntegral.lean/02-integral_mul_conj_kTypeChar.md#frag-cece9876) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`integral_conj_kTypeChar`](../MultiplicityOrbitalIntegral.lean/03-integral_conj_kTypeChar.md#frag-2fd95051) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`exists_kTypeChar_diagTorusK_eq_torusEval`](36-exists_kTypeChar_diagTorusK_eq_torusEval.md#frag-6e1a2adf)
-- [`exists_kTypeChar_diagTorusK_eq_trace_schur`](35-exists_kTypeChar_diagTorusK_eq_trace_schur.md#frag-70bf4991)
-- [`kTypeNormSq_mul_kTypeChar_eq_integral`](../OpenOrbitIntegral.lean/12-kTypeNormSq_mul_kTypeChar_eq_integral.md#frag-b6313843) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`weyl_character_kTypeChar`](38-weyl_character_kTypeChar.md#frag-bc345908)
 - [`exists_kType_multiplicity`](../MultiplicityOrbitalIntegral.lean/07-exists_kType_multiplicity.md#frag-d4eb2da9) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`kTypeNormSq_mul_kTypeChar_eq_integral`](../OpenOrbitIntegral.lean/12-kTypeNormSq_mul_kTypeChar_eq_integral.md#frag-b6313843) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`kTypeChar_diagTorusK_eq_trace_schur`](32-kTypeChar_diagTorusK_eq_trace_schur.md#frag-1cf213ca)
+- [`exists_kTypeChar_diagTorusK_eq_trace_schur`](35-exists_kTypeChar_diagTorusK_eq_trace_schur.md#frag-70bf4991)
+- [`exists_kTypeChar_diagTorusK_eq_torusEval`](36-exists_kTypeChar_diagTorusK_eq_torusEval.md#frag-6e1a2adf)
+- [`torusEval_rootProd_mul_kTypeChar_eq_alternant`](37-torusEval_rootProd_mul_kTypeChar_eq_alternant.md#frag-1f0ca108)
+- [`weyl_character_kTypeChar`](38-weyl_character_kTypeChar.md#frag-bc345908)
+- [`weyl_denominator`](39-weyl_denominator.md#frag-2a05ecbd)
 - [`New.weyl_dimension_formula`](42-New.weyl_dimension_formula.md#frag-d84c5278)
 <!-- /frag:links -->
 
@@ -57,7 +57,7 @@ content_hash: a96e66816527
 ## 1 · `_root_.New.HCParam.kTypeChar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=14ab2c1bbcc7 noted=14ab2c1bbcc7 -->

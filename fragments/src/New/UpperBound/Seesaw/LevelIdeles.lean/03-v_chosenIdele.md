@@ -47,16 +47,16 @@ content_hash: 4ac57d733cd9
 - [`v_algebraMap_eq_intValuation`](../../../../Lib/Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-defb59c2) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`v_piM_eq_one_of_N_mem`](../GoodDatum.lean/03-chosenRatio_mul_star-and-2-more.md#frag-eddadd1b) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 - [`v_star_piM_mul_chosenRatio`](../GoodDatum.lean/04-v_star_piM_mul_chosenRatio.md#frag-1ce1cd28) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 - [`v_alpha_mul_star_eq_ideleA_norm_mul_M`](04-v_alpha_mul_star_eq_ideleA_norm_mul_M.md#frag-9393f75b)
-- [`v_piM_eq_one_of_N_mem`](../GoodDatum.lean/03-chosenRatio_mul_star-and-2-more.md#frag-eddadd1b) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 <!-- /frag:links -->
 
 <a id="frag-50fa7074"></a>
 ## 1 · `v_chosenIdele` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=874dbe045eee noted=874dbe045eee -->

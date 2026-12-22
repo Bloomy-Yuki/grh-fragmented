@@ -51,8 +51,8 @@ content_hash: 2092ccaba5d2
 - [`residueRep_mulSingle`](../../../../Lib/GaloisRep/TaylorWiles.lean/30-residueRep_mulSingle.md#frag-5218783a) · `src/Lib/GaloisRep/TaylorWiles.lean`
 
 **Used by:**
-- [`mem_parahoricEigenspace_line`](11-mem_parahoricEigenspace_line.md#frag-784f7f50)
 - [`mem_levelSpace_proIwahori`](10-mem_levelSpace_proIwahori.md#frag-9ae63d76)
+- [`mem_parahoricEigenspace_line`](11-mem_parahoricEigenspace_line.md#frag-784f7f50)
 - [`lineRep_mul_eq_self`](32-lineRep_mul_eq_self.md#frag-ad75036e)
 <!-- /frag:links -->
 
@@ -60,7 +60,7 @@ content_hash: 2092ccaba5d2
 ## 1 · `localFormRep_apply_eq_lineRep` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=32f5d1c29126 noted=32f5d1c29126 -->

@@ -46,7 +46,7 @@ content_hash: 6bee8024bd9c
 ## 1 · `_root_.Valuation.map_eq_one_of_one_lt_of_mul_map_sub_one_le` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1c16c4e0071b noted=1c16c4e0071b -->

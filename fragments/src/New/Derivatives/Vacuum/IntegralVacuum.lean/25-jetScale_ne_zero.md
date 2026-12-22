@@ -45,8 +45,8 @@ content_hash: 3865c743e938
 - [`area_mul_norm_chowlaSelbergUnit_sq`](../TightFrames.lean/05-norm_iota_chowlaSelbergUnit-and-1-more.md#frag-997da8f8) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 
 **Used by:**
-- [`eq_zero_of_map_eq_zero`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/06-eq_zero_of_map_eq_zero.md#frag-41a9dc3d) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`New.Parameters.exists_isJetConjugation`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/04-New.Parameters.exists_isJetConjugation.md#frag-f343c5be) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`eq_zero_of_map_eq_zero`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/06-eq_zero_of_map_eq_zero.md#frag-41a9dc3d) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-a7c0215a"></a>

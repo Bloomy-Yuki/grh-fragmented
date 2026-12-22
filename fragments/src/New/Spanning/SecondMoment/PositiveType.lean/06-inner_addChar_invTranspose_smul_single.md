@@ -48,7 +48,7 @@ content_hash: f6ac2f1dcba2
 ## 1 · `inner_addChar_invTranspose_smul_single` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=30872743d06c noted=30872743d06c -->

@@ -47,46 +47,46 @@ content_hash: 671e1834c055
 - [`Space.lift`](../DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 
 **Used by:**
-- [`coe_formLift`, `formRep_formLift`, `code`, `formRep_formLift_of_eq_smul`, `integral_mul_formLift_swap`](32-coe_formLift-and-3-more.md#frag-067a29e7)
-- [`transposedLiftY`](../../../New/UpperBound/Seesaw/SeesawIdentity.lean/05-ConjFormY-and-1-more.md#frag-25a3f8ca) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`modTransposedLift`, `modLift`](../Seesaw.lean/02-kernelPair-and-2-more.md#frag-2c74c6d6) · `src/Lib/Weil/Seesaw.lean`
 - [`toAlgForm_formLift_ne_zero`](../../GaloisRep/Main/ThetaLift.lean/11-toAlgForm_formLift_ne_zero.md#frag-329c1c9f) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`DescentPair.inner_thetaLift`](../../../New/Determinant/Norms/AdjointThetaLift.lean/12-DescentPair.inner_thetaLift.md#frag-3b03af88) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`inner_formLift_adjoint`](33-inner_formLift_adjoint.md#frag-448870f7)
-- [`eq_formLift_of_coe_eq`](31-eq_formLift_of_coe_eq.md#frag-50a66e3e)
-- [`DescentPair.coe_thetaLift`, `DescentPair.ofAlgForm_thetaLift`](../../../New/Determinant/Norms/AdjointThetaLift.lean/07-DescentPair.ofAlgForm_thetaLift-and-1-more.md#frag-58bf88da) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`singleLift_injective`](../../../New/Determinant/Norms/AdjointThetaLift.lean/44-singleLift_injective.md#frag-640b8939) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`integral_mul_liftY`](../../../New/UpperBound/Seesaw/SeesawIdentity.lean/07-integral_mul_liftY.md#frag-74ae7b31) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`pairTransposedLift`, `pairLift`](../Seesaw.lean/07-pairLift-and-2-more.md#frag-97405f86) · `src/Lib/Weil/Seesaw.lean`
-- [`exists_hasSum_rallisTerm_inner_singleLift`](../../../New/Determinant/Norms/AdjointThetaLift.lean/45-exists_hasSum_rallisTerm_inner_singleLift.md#frag-a06304be) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`exists_theta_lift_heckePoly`](../../GaloisRep/Main/ThetaLift.lean/13-exists_theta_lift_heckePoly.md#frag-a1da43b4) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`ofAlgForm_singleLift`](../../../New/Determinant/Norms/AdjointThetaLift.lean/43-ofAlgForm_singleLift.md#frag-aa658093) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`liftY`](../../../New/UpperBound/Objects/RowChain.lean/10-liftY.md#frag-c1beda91) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`exists_petersson_formLift_eq_rallisSeries`](../../SiegelWeil/RallisInner/SharpData.lean/13-exists_petersson_formLift_eq_rallisSeries.md#frag-f3b41e25) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`rallis_inner_product_cosetTerm`](../../SiegelWeil/RallisInner/SharpData.lean/14-rallis_inner_product_cosetTerm.md#frag-c3501498) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`eq_formLift_of_coe_eq`](31-eq_formLift_of_coe_eq.md#frag-50a66e3e)
+- [commands, `coe_formLift`, `formRep_formLift`, `formRep_formLift_of_eq_smul`, `integral_mul_formLift_swap`](32-coe_formLift-and-3-more.md#frag-d680de72)
+- [`inner_formLift_adjoint`](33-inner_formLift_adjoint.md#frag-448870f7)
+- [`modLift`, `modTransposedLift`](../Seesaw.lean/02-kernelPair-and-2-more.md#frag-8546e98e) · `src/Lib/Weil/Seesaw.lean`
+- [`pairLift`, `pairTransposedLift`](../Seesaw.lean/07-pairLift-and-2-more.md#frag-ee2ee063) · `src/Lib/Weil/Seesaw.lean`
 - [`hasHeckePolynomial_formLift`](../Unramified/HeckeTransfer.lean/25-hasHeckePolynomial_formLift.md#frag-dca9387b) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`DescentPair.thetaLift`](../../../New/Determinant/Norms/AdjointThetaLift.lean/06-DescentPair.thetaLift.md#frag-f3106f31) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`exists_petersson_formLift_eq_rallisSeries`](../../SiegelWeil/RallisInner/SharpData.lean/13-exists_petersson_formLift_eq_rallisSeries.md#frag-f3b41e25) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`IsPairEdge.isArrow`](../Seesaw.lean/10-IsPairEdge.isArrow.md#frag-0885c1ce) · `src/Lib/Weil/Seesaw.lean`
-- [`IsEdgeFamily.isArrow_swap`](../Seesaw.lean/15-IsEdgeFamily.isArrow_swap.md#frag-0e46bb00) · `src/Lib/Weil/Seesaw.lean`
-- [`isArrow_datumY`](../../../New/UpperBound/Objects/RowChain.lean/08-isArrow_datumY.md#frag-1ec83348) · `src/New/UpperBound/Objects/RowChain.lean`
-- [`DescentPair.FitsParams.isArrow_swap_fockDatum`, `DescentPair.FitsParams.isArrow_fockDatum`](../../../New/Determinant/Norms/AdjointThetaLift.lean/05-DescentPair.FitsParams.isArrow_fockDatum-and-1-more.md#frag-27f85965) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`IsPairEdge.isArrow_swap`, `IsPairEdge.isArrow_swap_star`, `IsPairEdge.isArrow_lift`](../Seesaw.lean/11-IsPairEdge.isArrow_lift-and-2-more.md#frag-28b70ab9) · `src/Lib/Weil/Seesaw.lean`
-- [`isArrow_swap_thetaKernelY_datumY`, `isArrow_thetaKernelY_datumY`](../../../New/UpperBound/Objects/RowChain.lean/09-isArrow_thetaKernelY_datumY-and-1-more.md#frag-5626c7cc) · `src/New/UpperBound/Objects/RowChain.lean`
-- [`IsEdgeFamily.isArrow_modDatum`](../Seesaw.lean/16-IsEdgeFamily.isArrow_modDatum.md#frag-6f1c9ebe) · `src/Lib/Weil/Seesaw.lean`
-- [`formRep_liftY`](../../../New/UpperBound/Objects/RowChain.lean/17-formRep_liftY.md#frag-a48deedd) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`DescentPair.ofAlgForm_thetaLift`, `DescentPair.coe_thetaLift`](../../../New/Determinant/Norms/AdjointThetaLift.lean/07-DescentPair.ofAlgForm_thetaLift-and-1-more.md#frag-eb54f0d2) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`DescentPair.inner_thetaLift`](../../../New/Determinant/Norms/AdjointThetaLift.lean/12-DescentPair.inner_thetaLift.md#frag-3b03af88) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`ofAlgForm_singleLift`](../../../New/Determinant/Norms/AdjointThetaLift.lean/43-ofAlgForm_singleLift.md#frag-aa658093) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`singleLift_injective`](../../../New/Determinant/Norms/AdjointThetaLift.lean/44-singleLift_injective.md#frag-640b8939) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`exists_hasSum_rallisTerm_inner_singleLift`](../../../New/Determinant/Norms/AdjointThetaLift.lean/45-exists_hasSum_rallisTerm_inner_singleLift.md#frag-a06304be) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`liftY`](../../../New/UpperBound/Objects/RowChain.lean/10-liftY.md#frag-c1beda91) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`transposedLiftY`](../../../New/UpperBound/Seesaw/SeesawIdentity.lean/05-ConjFormY-and-1-more.md#frag-25a3f8ca) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`integral_mul_liftY`](../../../New/UpperBound/Seesaw/SeesawIdentity.lean/07-integral_mul_liftY.md#frag-74ae7b31) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`IsEdge.isArrow`](28-IsEdge.isArrow.md#frag-a9bcae73)
 - [`IsEdge.isForm_star_lift_swap`](29-IsEdge.isForm_star_lift_swap.md#frag-ddc1304e)
+- [`IsPairEdge.isArrow`](../Seesaw.lean/10-IsPairEdge.isArrow.md#frag-0885c1ce) · `src/Lib/Weil/Seesaw.lean`
+- [`IsPairEdge.isArrow_lift`, `IsPairEdge.isArrow_swap_star`, `IsPairEdge.isArrow_swap`](../Seesaw.lean/11-IsPairEdge.isArrow_lift-and-2-more.md#frag-69abc71c) · `src/Lib/Weil/Seesaw.lean`
 - [`IsEdgeFamily.isArrow_lift`](../Seesaw.lean/14-IsConjKernelPair.form_mem_rapidFunctions-and-1-more.md#frag-e02ae4be) · `src/Lib/Weil/Seesaw.lean`
-- [`gridLevelForms_eq_map_transposedChain`](../../../New/Determinant/AuxiliaryForms/FirstPath.lean/09-gridLevelForms_eq_map_transposedChain.md#frag-1e34b3e0) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](../../../New/Determinant/Exchange/OneSquare.lean/28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-232a0180) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift`](../Seesaw.lean/18-IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift.md#frag-38ca316a) · `src/Lib/Weil/Seesaw.lean`
-- [`IsFlatRestriction.integral_lowerChainUpTo`](../../../New/Determinant/AuxiliaryForms/FirstPath.lean/14-IsFlatRestriction.integral_lowerChainUpTo.md#frag-39c6ca14) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`IsFlatRestriction`](../../../New/Determinant/AuxiliaryForms/FirstPath.lean/11-IsFlatRestriction.md#frag-4fe4c903) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`exists_forall_diagonalPeriodForm_ne_zero`](../../../New/Determinant/AuxiliaryForms/FirstPath.lean/10-exists_forall_diagonalPeriodForm_ne_zero.md#frag-7472beaa) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`exists_petersson_eq_diagonalPeriodForm`](../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/09-exists_petersson_eq_diagonalPeriodForm.md#frag-8ddf6f72) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`integral_mul_poincareAt`](../../../New/UpperBound/Objects/PoincareMap.lean/16-integral_mul_poincareAt.md#frag-8eb59624) · `src/New/UpperBound/Objects/PoincareMap.lean`
-- [`exists_isFlatRestriction_range_eq_top`](../../../New/Determinant/AuxiliaryForms/FirstPath.lean/13-exists_isFlatRestriction_range_eq_top.md#frag-910988bf) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`IsEdgeFamily.isArrow_swap`](../Seesaw.lean/15-IsEdgeFamily.isArrow_swap.md#frag-0e46bb00) · `src/Lib/Weil/Seesaw.lean`
+- [`IsEdgeFamily.isArrow_modDatum`](../Seesaw.lean/16-IsEdgeFamily.isArrow_modDatum.md#frag-6f1c9ebe) · `src/Lib/Weil/Seesaw.lean`
+- [`DescentPair.FitsParams.isArrow_fockDatum`, `DescentPair.FitsParams.isArrow_swap_fockDatum`](../../../New/Determinant/Norms/AdjointThetaLift.lean/05-DescentPair.FitsParams.isArrow_fockDatum-and-1-more.md#frag-e8a506f1) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`isArrow_datumY`](../../../New/UpperBound/Objects/RowChain.lean/08-isArrow_datumY.md#frag-1ec83348) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`isArrow_thetaKernelY_datumY`, `isArrow_swap_thetaKernelY_datumY`](../../../New/UpperBound/Objects/RowChain.lean/09-isArrow_thetaKernelY_datumY-and-1-more.md#frag-b4b6849e) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`formRep_liftY`](../../../New/UpperBound/Objects/RowChain.lean/17-formRep_liftY.md#frag-a48deedd) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`exists_integral_realConv_mul_realConv`](../Seesaw.lean/13-exists_integral_realConv_mul_realConv.md#frag-c8329e41) · `src/Lib/Weil/Seesaw.lean`
+- [`IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift`](../Seesaw.lean/18-IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift.md#frag-38ca316a) · `src/Lib/Weil/Seesaw.lean`
+- [`gridLevelForms_eq_map_transposedChain`](../../../New/Determinant/AuxiliaryForms/FirstPath.lean/09-gridLevelForms_eq_map_transposedChain.md#frag-1e34b3e0) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`exists_forall_diagonalPeriodForm_ne_zero`](../../../New/Determinant/AuxiliaryForms/FirstPath.lean/10-exists_forall_diagonalPeriodForm_ne_zero.md#frag-87051928) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`IsFlatRestriction`](../../../New/Determinant/AuxiliaryForms/FirstPath.lean/11-IsFlatRestriction.md#frag-4fe4c903) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`exists_isFlatRestriction_range_eq_top`](../../../New/Determinant/AuxiliaryForms/FirstPath.lean/13-exists_isFlatRestriction_range_eq_top.md#frag-910988bf) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`IsFlatRestriction.integral_lowerChainUpTo`](../../../New/Determinant/AuxiliaryForms/FirstPath.lean/14-IsFlatRestriction.integral_lowerChainUpTo.md#frag-39c6ca14) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`exists_petersson_eq_diagonalPeriodForm`](../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/09-exists_petersson_eq_diagonalPeriodForm.md#frag-8ddf6f72) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](../../../New/Determinant/Exchange/OneSquare.lean/28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-232a0180) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`integral_mul_poincareAt`](../../../New/UpperBound/Objects/PoincareMap.lean/16-integral_mul_poincareAt.md#frag-8eb59624) · `src/New/UpperBound/Objects/PoincareMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-f13ab5cd"></a>

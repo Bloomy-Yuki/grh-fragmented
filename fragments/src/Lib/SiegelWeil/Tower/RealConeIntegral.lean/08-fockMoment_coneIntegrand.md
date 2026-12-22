@@ -55,7 +55,7 @@ content_hash: ced659457bcb
 ## 1 · `fockMoment_coneIntegrand` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=047c4d0cc209 noted=047c4d0cc209 -->

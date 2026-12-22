@@ -52,7 +52,7 @@ content_hash: a5ffb265f601
 ## 1 · `det_submatrix_realFrameGram_ratToInf` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f2a43ec56778 noted=f2a43ec56778 -->

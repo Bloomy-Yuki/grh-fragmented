@@ -48,7 +48,7 @@ content_hash: 760279142d9b
 ## 1 · `_root_.Membership.mem.transpose_mem_schwartzBruhat` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=212b5fa55fe3 noted=212b5fa55fe3 -->

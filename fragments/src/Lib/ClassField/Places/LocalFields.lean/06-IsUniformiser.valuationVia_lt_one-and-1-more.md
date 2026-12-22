@@ -40,12 +40,12 @@ content_hash: a3b805b0ff13
 - [`valuationVia`, `valRingBelow`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`IsUniformiser.exists_addMonoidHom_valuation_pow_eq_iff`](11-IsUniformiser.exists_addMonoidHom_valuation_pow_eq_iff.md#frag-2dab1849)
 - [`New.IsLocalGalois.exists_surjective_ord`](../../LocalDuality/KummerFiniteness.lean/06-New.IsLocalGalois.exists_surjective_ord.md#frag-895a273f) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
+- [`IsUniformiser.exists_addMonoidHom_valuation_pow_eq_iff`](11-IsUniformiser.exists_addMonoidHom_valuation_pow_eq_iff.md#frag-2dab1849)
 - [`Cohomology.exists_inertia_smul_eq_of_orbit_subset`](../TameInertia.lean/07-Cohomology.exists_inertia_smul_eq_of_orbit_subset.md#frag-8e0954db) · `src/Lib/ClassField/Places/TameInertia.lean`
-- [`IsUniformiser.card_quotient_span_eq_pow`](09-IsUniformiser.card_quotient_span_eq_pow.md#frag-202dd26a)
-- [`New.cokerKerIndex_local_units`](../../LocalDuality/KummerFiniteness.lean/07-New.cokerKerIndex_local_units.md#frag-7836cf57) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
+- [`New.cokerKerIndex_local_units`](../../LocalDuality/KummerFiniteness.lean/07-New.cokerKerIndex_local_units.md#frag-a04b510f) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
 - [`isUniformiser_iff_irreducible`](07-isUniformiser_iff_irreducible.md#frag-c8e60591)
+- [`IsUniformiser.card_quotient_span_eq_pow`](09-IsUniformiser.card_quotient_span_eq_pow.md#frag-202dd26a)
 - [`associated_pow_neg_of_irreducible`](../../../PadicHodge/Kisin/KummerChartExistence.lean/16-associated_pow_neg_of_irreducible.md#frag-f6e52bc6) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 <!-- /frag:links -->
 

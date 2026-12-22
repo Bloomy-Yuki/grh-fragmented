@@ -54,7 +54,7 @@ content_hash: 5b662a9f666c
 ## 1 · `theta_homSlice_rho_ratMap_frame` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3b6de17e1e9a noted=3b6de17e1e9a -->

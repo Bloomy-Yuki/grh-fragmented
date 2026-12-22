@@ -35,16 +35,16 @@ content_hash: 03a3c6ce22d1
 <!-- frag:links -->
 **Source:** [`src/New/Appendix/DiscreteSeries/OneMinor.lean` L2–40](../../../../../../src/New/Appendix/DiscreteSeries/OneMinor.lean#L2-L40) · **File overview:** [OneMinor.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`](../../../../Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/README.md)
+- [`src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`](../MinorSecondOrder.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-4beb2217"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=34272eb1568c noted=34272eb1568c -->
@@ -56,10 +56,7 @@ import New.Appendix.DiscreteSeries.MinorSecondOrder
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-5598b628"></a>

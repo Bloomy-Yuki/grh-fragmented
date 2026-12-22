@@ -48,7 +48,7 @@ content_hash: 927855d2131d
 ## 1 · `transvectionGL_mem_intGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8c3c0e72b8c7 noted=8c3c0e72b8c7 -->

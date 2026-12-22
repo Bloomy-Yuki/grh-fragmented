@@ -38,15 +38,15 @@ content_hash: 13ec686f273b
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_isTwistedRoot_of_charpoly_eq`](11-exists_isTwistedRoot_of_charpoly_eq.md#frag-188ef24c)
 - [`isTameAtLevel_adjoinRoot_of_forall_mk_eq_mk_map`](05-isTameAtLevel_adjoinRoot_of_forall_mk_eq_mk_map.md#frag-4391f421)
+- [`exists_isTwistedRoot_of_charpoly_eq`](11-exists_isTwistedRoot_of_charpoly_eq.md#frag-188ef24c)
 <!-- /frag:links -->
 
 <a id="frag-3b8139a0"></a>
 ## 1 · `iterate_mk_eq_mk_map_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2820c7a1b102 noted=2820c7a1b102 -->

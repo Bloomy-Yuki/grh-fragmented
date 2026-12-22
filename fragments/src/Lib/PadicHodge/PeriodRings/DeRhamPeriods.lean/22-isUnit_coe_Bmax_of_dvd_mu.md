@@ -42,15 +42,15 @@ content_hash: 8b84630a9658
 - [`isUnit_smul_of_dvd_mu`](../CrystallineRings.lean/17-isUnit_smul_of_dvd_mu.md#frag-ce4c5904) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 
 **Used by:**
-- [`Bmax.exists_frobEnd_sub_eq_and_coe_eq`](24-Bmax.exists_frobEnd_sub_eq_and_coe_eq.md#frag-347be1bb)
 - [`Bmax.exists_coe_eq_sub`](23-Bmax.exists_coe_eq_sub.md#frag-f0a59455)
+- [`Bmax.exists_frobEnd_sub_eq_and_coe_eq`](24-Bmax.exists_frobEnd_sub_eq_and_coe_eq.md#frag-347be1bb)
 <!-- /frag:links -->
 
 <a id="frag-2ef14fc5"></a>
 ## 1 · `isUnit_coe_Bmax_of_dvd_mu` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c2245cd8d2c4 noted=c2245cd8d2c4 -->

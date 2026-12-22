@@ -38,16 +38,16 @@ content_hash: 977323b076e8
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`lieRoots`](28-lieRoots.md#frag-b71b7295)
 - [`New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq`](../../Transfer/WeightOccurs.lean/06-New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq.md#frag-034b81a0) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`eval_localTerm_eq_mul_det`](../../Uniformisation/BallModel.lean/25-eval_localTerm_eq_mul_det.md#frag-298ee338) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`lieRoots`](28-lieRoots.md#frag-b71b7295)
 <!-- /frag:links -->
 
 <a id="frag-d10e5c50"></a>
 ## 1 · `IsLieRoot` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6aafbf5b1bf9 noted=6aafbf5b1bf9 -->

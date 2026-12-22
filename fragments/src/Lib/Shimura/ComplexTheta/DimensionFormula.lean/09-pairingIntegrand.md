@@ -39,18 +39,18 @@ content_hash: b5797c614f6a
 - [`linearPartForm`](07-linearPartForm.md#frag-125baab2)
 
 **Used by:**
-- [`IsAppellHumbert.exists_injective_to_dual_quotient`](15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-041e1f4d)
+- [`isContPeriodic_pairingIntegrand`](10-isContPeriodic_pairingIntegrand.md#frag-769f0a7e)
 - [`pairingMean`](11-pairingMean.md#frag-11fa468b)
-- [`isContPeriodic_pairingIntegrand`](10-isContPeriodic_pairingIntegrand.md#frag-44aa58ff)
-- [`pairingMean_neg`](13-pairingMean_neg.md#frag-7174c8d3)
 - [`differentiable_pairingMean`](12-differentiable_pairingMean.md#frag-b464faa2)
+- [`pairingMean_neg`](13-pairingMean_neg.md#frag-7174c8d3)
+- [`IsAppellHumbert.exists_injective_to_dual_quotient`](15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-041e1f4d)
 <!-- /frag:links -->
 
 <a id="frag-c59003b5"></a>
 ## 1 · `pairingIntegrand` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5dbac8228e2b noted=5dbac8228e2b -->

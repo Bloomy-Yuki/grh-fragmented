@@ -47,7 +47,7 @@ content_hash: 8b2e37aa8bc8
 ## 1 · `IsNeat.ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=209a0e23fc7c noted=209a0e23fc7c -->

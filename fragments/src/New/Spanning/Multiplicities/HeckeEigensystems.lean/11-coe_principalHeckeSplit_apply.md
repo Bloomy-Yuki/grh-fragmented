@@ -47,15 +47,15 @@ content_hash: e613ed40b2b4
 - [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 
 **Used by:**
-- [`coe_heckeOperator_apply`](20-coe_heckeOperator_apply.md#frag-390b6759)
 - [`principalHeckeSplit_mem_heckeAlgebra`](18-principalHeckeSplit_mem_heckeAlgebra.md#frag-a59e5845)
+- [`coe_heckeOperator_apply`](20-coe_heckeOperator_apply.md#frag-390b6759)
 <!-- /frag:links -->
 
 <a id="frag-df0634a4"></a>
 ## 1 · `coe_principalHeckeSplit_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=946b6be4ec3a noted=946b6be4ec3a -->

@@ -53,7 +53,7 @@ content_hash: c543f8cdee2b
 ## 1 · `reduceModPow_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1090cc5fd52e noted=1090cc5fd52e -->

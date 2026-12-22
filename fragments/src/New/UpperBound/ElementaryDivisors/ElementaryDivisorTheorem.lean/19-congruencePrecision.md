@@ -39,18 +39,18 @@ content_hash: 971d621dd584
 - [`multinomialExponent`](../Edges.lean/25-multinomialExponent-and-1-more.md#frag-7fd837c0) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 
 **Used by:**
-- [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-3b06e852)
-- [`IsEdgeCondition.exists_finset_smul_top_le_range_sup_span`](44-IsEdgeCondition.exists_finset_smul_top_le_range_sup_span.md#frag-466fff61)
-- [`exists_isEdgeCondition`](35-exists_isEdgeCondition.md#frag-49fa359d)
-- [`mul_defectThreshold_le_mul_degree`](30-mul_defectThreshold_le_mul_degree.md#frag-65f65798)
 - [`congruencePrecision_le_mul_log`](22-congruencePrecision_le_mul_log-and-3-more.md#frag-850964b8)
+- [`mul_defectThreshold_le_mul_degree`](30-mul_defectThreshold_le_mul_degree.md#frag-6e42d84b)
+- [`exists_isEdgeCondition`](35-exists_isEdgeCondition.md#frag-c2f83882)
+- [`IsEdgeCondition.exists_finset_smul_top_le_range_sup_span`](44-IsEdgeCondition.exists_finset_smul_top_le_range_sup_span.md#frag-466fff61)
+- [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-3b06e852)
 <!-- /frag:links -->
 
 <a id="frag-a7c8cbb0"></a>
 ## 1 · `congruencePrecision` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=171edd8de163 noted=171edd8de163 -->

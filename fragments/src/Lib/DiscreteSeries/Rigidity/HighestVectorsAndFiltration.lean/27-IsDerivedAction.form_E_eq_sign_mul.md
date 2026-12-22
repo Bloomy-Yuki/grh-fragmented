@@ -45,8 +45,8 @@ content_hash: 9c179ac2c9ab
 - [`IsUnitaryRep.form_apply_eq_form_inv_apply`](26-IsUnitaryRep.form_apply_eq_form_inv_apply.md#frag-edd495e0)
 
 **Used by:**
-- [`exists_isUnitaryCasimirGe_generatedModule`](../KernelFixes.lean/16-exists_isUnitaryCasimirGe_generatedModule.md#frag-4cc9eea1) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`HCParam.IsKHighest.isKDominant_of_isUnitaryRep`](../KernelFixes.lean/12-HCParam.IsKHighest.isKDominant_of_isUnitaryRep.md#frag-8b296c40) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`exists_isUnitaryCasimirGe_generatedModule`](../KernelFixes.lean/16-exists_isUnitaryCasimirGe_generatedModule.md#frag-4cc9eea1) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 <!-- /frag:links -->
 
 <a id="frag-2baf1fb8"></a>

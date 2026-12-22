@@ -53,7 +53,7 @@ content_hash: 50499e50b862
 ## 1 · `prod_levelPrime_le_meetNorm_of_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=abaa318075d2 noted=abaa318075d2 -->

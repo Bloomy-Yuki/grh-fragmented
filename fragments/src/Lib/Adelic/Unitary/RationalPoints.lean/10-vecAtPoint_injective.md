@@ -40,15 +40,15 @@ content_hash: b903bd1f41e8
 - [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`isDualFamily_beta_sq`](../../../Weil/Construction/AdelicRepresentation.lean/27-isDualFamily_beta_sq.md#frag-657f1da3) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`mem_lineStabilizer_iff`](../../../SiegelWeil/Tower/ConstantTerm.lean/24-mem_lineStabilizer_iff.md#frag-a25bb6aa) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`isDualFamily_beta_sq`](../../../Weil/Construction/AdelicRepresentation.lean/27-isDualFamily_beta_sq.md#frag-657f1da3) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 <!-- /frag:links -->
 
 <a id="frag-daae7a44"></a>
 ## 1 · `vecAtPoint_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b005134bb698 noted=b005134bb698 -->

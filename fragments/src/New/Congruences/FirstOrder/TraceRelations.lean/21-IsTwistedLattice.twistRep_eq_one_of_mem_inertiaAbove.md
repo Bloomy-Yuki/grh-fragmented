@@ -56,7 +56,7 @@ content_hash: 8eeabd521092
 ## 1 · `IsTwistedLattice.twistRep_eq_one_of_mem_inertiaAbove` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0d5ea350c708 noted=0d5ea350c708 -->

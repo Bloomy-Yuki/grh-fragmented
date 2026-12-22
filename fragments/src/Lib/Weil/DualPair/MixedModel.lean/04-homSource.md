@@ -41,44 +41,44 @@ content_hash: ac93db1f5693
 - [`gram_kl`](../../MixedModel/IsotropicSplitting.lean/18-gram_kl-and-1-more.md#frag-8b0e636f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
-- [`homSlice_integrated_of_real`](../../MixedModel/TargetZeroTerm.lean/06-homSlice_integrated_of_real.md#frag-0395eb8a) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
-- [`ReadsAt.homSlice_localDatum`](../../MixedModel/Slices.lean/26-ReadsAt.homSlice_localDatum.md#frag-1428af14) · `src/Lib/Weil/MixedModel/Slices.lean`
-- [`homSource_iAdelic`, `homSource_kAdelic`, `homSource_lAdelic`](08-homSource_kAdelic-and-4-more.md#frag-17df8cfc)
-- [`New.SiegelWeil.tendsto_tsum_zeroTerm_sub_integral_theta`](../../../SiegelWeil/Formula/WeilRange.lean/14-New.SiegelWeil.tendsto_tsum_zeroTerm_sub_integral_theta.md#frag-20fed5e9) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`norm_theta_sub_zeroTerm_le`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/06-norm_theta_sub_zeroTerm_le.md#frag-22a40334) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
-- [`New.SiegelWeil.exists_lagrangian_equiv_col_mem`](../../../SiegelWeil/Formula/WeilRange.lean/13-New.SiegelWeil.exists_lagrangian_equiv_col_mem.md#frag-2349212a) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`homSource_zeroTerm_pairWeil`](15-homSource_zeroTerm_pairWeil.md#frag-3a1a0d8d)
-- [`zeroTerm_homSource_congr`](06-zeroTerm_homSource_congr.md#frag-3b7d1111)
-- [`theta_sub_zeroTerm_rho_ratMap`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/07-theta_sub_zeroTerm_rho_ratMap.md#frag-3e6835ac) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
-- [`realSlice_zero_comp`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/10-realSlice_zero_comp.md#frag-3e77b38d) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`symm_homSource_zeroTerm_eq_integral`](11-symm_homSource_zeroTerm_eq_integral.md#frag-49d2d649)
-- [`hasSum_theta_homSlice`, `homSlice_eq_slice`](10-homSlice_eq_slice-and-1-more.md#frag-49e870c1)
-- [`homSlice_radicalElement`](18-homSlice_radicalElement.md#frag-4ca6f116)
-- [`New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub`](../../../SiegelWeil/Formula/WeilRange.lean/10-New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub.md#frag-4f7ad37b) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`isAdapted_homSource`](../../MixedModel/AdaptedSplitting.lean/09-isAdapted_homSource.md#frag-5096a77c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
-- [`lineTerm`](../../../SiegelWeil/Tower/LineTerms.lean/02-lineRadical-and-2-more.md#frag-5e7b0e67) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
-- [`hasSum_constTermAt`](../../../SiegelWeil/Tower/ConstantTerm.lean/06-hasSum_constTermAt.md#frag-60070b85) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`zeroTerm_homSource_comp`](07-zeroTerm_homSource_comp.md#frag-61681181)
-- [`exists_lagrangian_equiv_containing`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/18-exists_lagrangian_equiv_containing.md#frag-652a981b) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`homSlice_zero`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/03-homSlice_zero.md#frag-710ef7de) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`subspaceMean_theta_sub_zeroTerm_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/09-subspaceMean_theta_sub_zeroTerm_eq_zero.md#frag-824b81c4) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
-- [`DescentsVanish.bddAbove_lift`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/11-DescentsVanish.bddAbove_lift.md#frag-a46604e0) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
-- [`homSlice_eq_adapted_slice`, `frameAt_homSource`](../../MixedModel/AdaptedSplitting.lean/07-frameAt_homSource-and-1-more.md#frag-a8be024e) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
-- [`exists_isSchwartzVector_realSlice_eq`](../../../../New/Determinant/Exchange/RealVectors.lean/02-exists_isSchwartzVector_realSlice_eq.md#frag-b25d31ad) · `src/New/Determinant/Exchange/RealVectors.lean`
-- [`exists_norm_theta_sub_zeroTerm_le`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/10-exists_norm_theta_sub_zeroTerm_le.md#frag-beca78fc) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
-- [`homSlice`](09-homSlice.md#frag-ca6d01d2)
-- [`lineTerm_eq_comp_zeroTerm`](../../../SiegelWeil/Tower/LineTerms.lean/11-lineTerm_eq_comp_zeroTerm.md#frag-d3930a2c) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
-- [`exists_tsum_thetaTerm_le`](../ThetaIntegrals.lean/05-exists_tsum_thetaTerm_le.md#frag-d8d3db80) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
-- [`lineTermReal_true_eq_realTargetZeroTerm`](../../MixedModel/TargetZeroTerm.lean/07-lineTermReal_true_eq_realTargetZeroTerm.md#frag-dc339633) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`exists_lagrangian_equiv_containing`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/18-exists_lagrangian_equiv_containing.md#frag-652a981b) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub`](../../../SiegelWeil/Formula/WeilRange.lean/10-New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub.md#frag-ccf0f2f1) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`New.SiegelWeil.exists_lagrangian_equiv_col_mem`](../../../SiegelWeil/Formula/WeilRange.lean/13-New.SiegelWeil.exists_lagrangian_equiv_col_mem.md#frag-2349212a) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`New.SiegelWeil.tendsto_tsum_zeroTerm_sub_integral_theta`](../../../SiegelWeil/Formula/WeilRange.lean/14-New.SiegelWeil.tendsto_tsum_zeroTerm_sub_integral_theta.md#frag-20fed5e9) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`hasSum_constTermAt`](../../../SiegelWeil/Tower/ConstantTerm.lean/06-hasSum_constTermAt.md#frag-60070b85) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`lineTerm`](../../../SiegelWeil/Tower/LineTerms.lean/02-lineRadical-and-2-more.md#frag-5e7b0e67) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`lineTerm_pairWeil_levi`](../../../SiegelWeil/Tower/LineTerms.lean/06-lineTerm_pairWeil_levi.md#frag-ec3e4acd) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`lineTerm_eq_comp_zeroTerm`](../../../SiegelWeil/Tower/LineTerms.lean/11-lineTerm_eq_comp_zeroTerm.md#frag-d3930a2c) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`zeroTerm_homSource_congr`](06-zeroTerm_homSource_congr.md#frag-3b7d1111)
+- [`zeroTerm_homSource_comp`](07-zeroTerm_homSource_comp.md#frag-7ce6250b)
+- [`homSource_kAdelic`, `homSource_lAdelic`, `homSource_iAdelic`](08-homSource_kAdelic-and-4-more.md#frag-6950fa26)
+- [`homSlice`](09-homSlice.md#frag-ca6d01d2)
+- [`homSlice_eq_slice`, `hasSum_theta_homSlice`](10-homSlice_eq_slice-and-1-more.md#frag-a2437b5a)
+- [`symm_homSource_zeroTerm_eq_integral`](11-symm_homSource_zeroTerm_eq_integral.md#frag-49d2d649)
 - [`homSlice_rho`](12-homSlice_rho.md#frag-f862fb5b)
+- [`homSource_zeroTerm_pairWeil`](15-homSource_zeroTerm_pairWeil.md#frag-c088a686)
+- [`homSlice_radicalElement`](18-homSlice_radicalElement.md#frag-4ca6f116)
+- [`exists_tsum_thetaTerm_le`](../ThetaIntegrals.lean/05-exists_tsum_thetaTerm_le.md#frag-d8d3db80) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`frameAt_homSource`, `homSlice_eq_adapted_slice`](../../MixedModel/AdaptedSplitting.lean/07-frameAt_homSource-and-1-more.md#frag-ca30e132) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`isAdapted_homSource`](../../MixedModel/AdaptedSplitting.lean/09-isAdapted_homSource.md#frag-5096a77c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`ReadsAt.homSlice_localDatum`](../../MixedModel/Slices.lean/26-ReadsAt.homSlice_localDatum.md#frag-1428af14) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`homSlice_integrated_of_real`](../../MixedModel/TargetZeroTerm.lean/06-homSlice_integrated_of_real.md#frag-0395eb8a) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`lineTermReal_true_eq_realTargetZeroTerm`](../../MixedModel/TargetZeroTerm.lean/07-lineTermReal_true_eq_realTargetZeroTerm.md#frag-dc339633) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`exists_isSchwartzVector_realSlice_eq`](../../../../New/Determinant/Exchange/RealVectors.lean/02-exists_isSchwartzVector_realSlice_eq.md#frag-b25d31ad) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`realSlice_zero_comp`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/10-realSlice_zero_comp.md#frag-3e77b38d) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`norm_theta_sub_zeroTerm_le`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/06-norm_theta_sub_zeroTerm_le.md#frag-d7ac81c1) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`theta_sub_zeroTerm_rho_ratMap`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/07-theta_sub_zeroTerm_rho_ratMap.md#frag-ce726c12) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`subspaceMean_theta_sub_zeroTerm_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/09-subspaceMean_theta_sub_zeroTerm_eq_zero.md#frag-badf1ea5) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`exists_norm_theta_sub_zeroTerm_le`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/10-exists_norm_theta_sub_zeroTerm_le.md#frag-fcf2efb5) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`DescentsVanish.bddAbove_lift`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/11-DescentsVanish.bddAbove_lift.md#frag-a46604e0) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 <!-- /frag:links -->
 
 <a id="frag-d5fe1809"></a>
 ## 1 · `homSource` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=510515002111 noted=510515002111 -->

@@ -30,7 +30,7 @@
 | 18 | [`_root_.New.G.tendsto_componentOn`](18-_root_.New.G.tendsto_componentOn.md) | lemma | 354–387 | — | — | ⬜ | *not described yet* |
 | 19 | [`weak_approximation`](19-weak_approximation.md) | lemma | 390–437 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [GramMatrix.lean](../GramMatrix.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Unitary/GramMatrix.lean`](../GramMatrix.lean/README.md)
 
-**Used by files:** [FiniteVolume.lean](../../Reduction/FiniteVolume.lean/README.md) · [RationalPoints.lean](../RationalPoints.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Reduction/FiniteVolume.lean`](../../Reduction/FiniteVolume.lean/README.md) · [`src/Lib/Adelic/Unitary/RationalPoints.lean`](../RationalPoints.lean/README.md)
 <!-- /frag:index -->

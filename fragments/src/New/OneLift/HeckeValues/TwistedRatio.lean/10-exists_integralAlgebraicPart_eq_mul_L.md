@@ -55,7 +55,7 @@ content_hash: 005bd055b1cd
 ## 1 · `exists_integralAlgebraicPart_eq_mul_L` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2da864009271 noted=2da864009271 -->

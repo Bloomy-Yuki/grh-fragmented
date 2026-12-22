@@ -52,7 +52,7 @@ content_hash: c1935afa9c60
 ## 1 · `lineVector_isotropic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=222e43fc7193 noted=222e43fc7193 -->

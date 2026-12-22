@@ -49,14 +49,14 @@ content_hash: 49e4b0acfc77
 - [`exists_lifts_linkDiscSq_le`](11-exists_lifts_linkDiscSq_le.md#frag-6f06ba3b)
 
 **Used by:**
-- [`torsionIndex_pos`, `isotropicRowsIndex_pos`, `isotropicRowsIndex_inv_pos`](13-isotropicRowsIndex_pos-and-2-more.md#frag-3a4ad001)
+- [`isotropicRowsIndex_pos`, `isotropicRowsIndex_inv_pos`, `torsionIndex_pos`](13-isotropicRowsIndex_pos-and-2-more.md#frag-42dd37b9)
 <!-- /frag:links -->
 
 <a id="frag-81e9a8ce"></a>
 ## 1 · `isotropicRowsIndex_mul_torsionIndex_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f8b9fd038758 noted=f8b9fd038758 -->

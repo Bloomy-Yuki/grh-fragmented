@@ -44,9 +44,9 @@ content_hash: 878c47473665
 - [`hilbert90_finite_idele`](../../../GaloisRep/Hilbert90/UnitaryGroups.lean/16-hilbert90_finite_idele.md#frag-8a1ff577) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
 
 **Used by:**
-- [`exists_mk_divStar_eq`](23-exists_mk_divStar_eq.md#frag-3ac2935c)
 - [`exists_baseChangeAlgebraic_apply_eq`](../AlgebraicValues.lean/16-exists_baseChangeAlgebraic_apply_eq.md#frag-835cc496) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
 - [`divStar_surjective`](17-divStar_surjective.md#frag-a3829baf)
+- [`exists_mk_divStar_eq`](23-exists_mk_divStar_eq.md#frag-3ac2935c)
 - [`exists_finPart_baseChange_eq`](../../../../New/Congruences/Selmer/LValueSystems.lean/08-exists_finPart_baseChange_eq.md#frag-ffa0df7d) · `src/New/Congruences/Selmer/LValueSystems.lean`
 <!-- /frag:links -->
 

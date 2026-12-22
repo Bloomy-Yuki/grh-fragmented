@@ -40,31 +40,31 @@ content_hash: 6418e537b77e
 - [`epsTilt`](10-epsRoot-and-1-more.md#frag-e35aa401)
 
 **Used by:**
-- [`New.Period.exists_norm_thetaBdR_mul_le`](../../Limit/TraceLimit.lean/02-New.Period.exists_norm_thetaBdR_mul_le.md#frag-02c41807) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`exact_mulMu_proj`](../../../PadicComparison/HodgeTate/GenericFibre.lean/33-exact_mulMu_proj.md#frag-106c1e15) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
-- [`BPlus.exists_Ainf_approx`](../CrystallineRings.lean/33-BPlus.exists_Ainf_approx.md#frag-24a62f0c) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`Bmax.exists_frobEnd_sub_eq_and_coe_eq`](../DeRhamPeriods.lean/24-Bmax.exists_frobEnd_sub_eq_and_coe_eq.md#frag-347be1bb) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
-- [`BdRPlus.associated_xi_tPeriod`](../DeRhamPeriods.lean/17-BdRPlus.associated_xi_tPeriod.md#frag-4260d688) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
-- [`associated_E_mul_tau_mu`](../../Kisin/PeriodMatrixBasis.lean/06-associated_E_mul_tau_mu-and-1-more.md#frag-53718aa4) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`OFlat.exists_pow_coeff_eq_zero`](52-OFlat.exists_pow_coeff_eq_zero.md#frag-670a4ed0)
 - [`exists_crysPeriodAlgebra`](../../../PadicComparison/Crystalline/ComparisonMap.lean/05-exists_crysPeriodAlgebra.md#frag-78e4a43a) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`New.Period.exists_Ainf_eq_of_contraction`](../CrystallineRings.lean/53-New.Period.exists_Ainf_eq_of_contraction.md#frag-8b9a52b8) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`BdRPlus.exists_Ainf_approx`](../CrystallineRings.lean/42-BdRPlus.exists_Ainf_approx.md#frag-8ec87c85) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`exists_tPeriod`](../DeRhamPeriods.lean/07-exists_tPeriod.md#frag-9fb4ef35) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
-- [`mu_sq_dvd_smul_mu_sub`](../DeRhamPeriods.lean/04-mu_sq_dvd_smul_mu_sub.md#frag-a629c802) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
-- [`amaxImage.p_pow_mul_mem_of_dvd_mu`](../CrystallineRings.lean/32-amaxImage.p_pow_mul_mem_of_dvd_mu.md#frag-b4b168b7) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`exact_mulMu_proj`](../../../PadicComparison/HodgeTate/GenericFibre.lean/33-exact_mulMu_proj.md#frag-106c1e15) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`associated_E_mul_tau_mu`](../../Kisin/PeriodMatrixBasis.lean/06-associated_E_mul_tau_mu-and-1-more.md#frag-53718aa4) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`New.Period.exists_norm_thetaBdR_mul_le`](../../Limit/TraceLimit.lean/02-New.Period.exists_norm_thetaBdR_mul_le.md#frag-02c41807) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`theta_xi`](45-theta_xi.md#frag-cc567be4)
-- [`isUnit_smul_of_dvd_mu`](../CrystallineRings.lean/17-isUnit_smul_of_dvd_mu.md#frag-d4c86d15) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`Bmax.exists_coe_eq_sub`](../DeRhamPeriods.lean/23-Bmax.exists_coe_eq_sub.md#frag-f0a59455) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
-- [`pow_pow_dvd_constantCoeff_mu_of_eq_mul`](56-pow_pow_dvd_constantCoeff_mu_of_eq_mul.md#frag-f3189214)
 - [`not_p_dvd_xi`](50-not_p_dvd_tau-and-4-more.md#frag-f927038c)
+- [`OFlat.exists_pow_coeff_eq_zero`](52-OFlat.exists_pow_coeff_eq_zero.md#frag-670a4ed0)
+- [`pow_pow_dvd_constantCoeff_mu_of_eq_mul`](56-pow_pow_dvd_constantCoeff_mu_of_eq_mul.md#frag-f3189214)
+- [`isUnit_smul_of_dvd_mu`](../CrystallineRings.lean/17-isUnit_smul_of_dvd_mu.md#frag-d4c86d15) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`amaxImage.p_pow_mul_mem_of_dvd_mu`](../CrystallineRings.lean/32-amaxImage.p_pow_mul_mem_of_dvd_mu.md#frag-b4b168b7) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`BPlus.exists_Ainf_approx`](../CrystallineRings.lean/33-BPlus.exists_Ainf_approx.md#frag-24a62f0c) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`BdRPlus.exists_Ainf_approx`](../CrystallineRings.lean/42-BdRPlus.exists_Ainf_approx.md#frag-8ec87c85) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`New.Period.exists_Ainf_eq_of_contraction`](../CrystallineRings.lean/53-New.Period.exists_Ainf_eq_of_contraction.md#frag-8b9a52b8) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`mu_sq_dvd_smul_mu_sub`](../DeRhamPeriods.lean/04-mu_sq_dvd_smul_mu_sub.md#frag-a629c802) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
+- [`exists_tPeriod`](../DeRhamPeriods.lean/07-exists_tPeriod.md#frag-9fb4ef35) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
+- [`BdRPlus.associated_xi_tPeriod`](../DeRhamPeriods.lean/17-BdRPlus.associated_xi_tPeriod.md#frag-4260d688) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
+- [`Bmax.exists_coe_eq_sub`](../DeRhamPeriods.lean/23-Bmax.exists_coe_eq_sub.md#frag-f0a59455) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
+- [`Bmax.exists_frobEnd_sub_eq_and_coe_eq`](../DeRhamPeriods.lean/24-Bmax.exists_frobEnd_sub_eq_and_coe_eq.md#frag-347be1bb) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 <!-- /frag:links -->
 
 <a id="frag-3d54dbb4"></a>
 ## 1 · `xi_mul_tau` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0c67919a2776 noted=0c67919a2776 -->

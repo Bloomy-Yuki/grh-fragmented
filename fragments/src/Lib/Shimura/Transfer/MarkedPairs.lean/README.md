@@ -22,7 +22,7 @@
 | 10 | [`heckeAlgebra.mem_GUPlus_of_ne_zero`](10-heckeAlgebra.mem_GUPlus_of_ne_zero.md) | lemma | 213–220 | — | — | ⬜ | *not described yet* |
 | 11 | [`countTerm_mk`](11-countTerm_mk.md) | lemma | 223–250 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ChangingSigns.lean](../../../Adelic/TraceFormula/ChangingSigns.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/TraceFormula/ChangingSigns.lean`](../../../Adelic/TraceFormula/ChangingSigns.lean/README.md)
 
-**Used by files:** [DefiniteTrace.lean](../../TraceFormula/DefiniteTrace.lean/README.md) · [MarkedDefiniteSums.lean](../../TraceFormula/MarkedDefiniteSums.lean/README.md) · [Lefschetz.lean](../Lefschetz.lean/README.md) · [BallModel.lean](../../Uniformisation/BallModel.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`](../../TraceFormula/DefiniteTrace.lean/README.md) · [`src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`](../../TraceFormula/MarkedDefiniteSums.lean/README.md) · [`src/Lib/Shimura/Transfer/Lefschetz.lean`](../Lefschetz.lean/README.md) · [`src/Lib/Shimura/Uniformisation/BallModel.lean`](../../Uniformisation/BallModel.lean/README.md)
 <!-- /frag:index -->

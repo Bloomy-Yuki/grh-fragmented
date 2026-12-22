@@ -45,11 +45,11 @@ content_hash: 1f36019dbd19
 **Used by:**
 - [`New.Exchange.integrable_translatedCoeff_and_integral_norm_le`](07-New.Exchange.integrable_translatedCoeff_and_integral_norm_le.md#frag-025434bc)
 - [`New.Exchange.integral_norm_poincareKernel_le`](23-New.Exchange.integral_norm_poincareKernel_le.md#frag-05bdd9e0)
-- [`New.Exchange.poincare_period_translatedCoeff_eq_zero`](../DeepLevelVanishing.lean/11-New.Exchange.poincare_period_translatedCoeff_eq_zero.md#frag-0ba23b37) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`New.Exchange.norm_realConv_translatedCoeff_le`](../DeepLevelVanishing.lean/12-New.Exchange.norm_realConv_translatedCoeff_le.md#frag-1c6f39ac) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`New.Exchange.norm_poincare_period_sub_le`](25-New.Exchange.norm_poincare_period_sub_le.md#frag-275719b0)
-- [`New.Exchange.realConv_translatedCoeff_mul`](../DeepLevelVanishing.lean/15-New.Exchange.realConv_translatedCoeff_mul.md#frag-38c63db2) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.poincare_period_translatedCoeff_eq_zero`](../DeepLevelVanishing.lean/11-New.Exchange.poincare_period_translatedCoeff_eq_zero.md#frag-38afca8b) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.norm_realConv_translatedCoeff_le`](../DeepLevelVanishing.lean/12-New.Exchange.norm_realConv_translatedCoeff_le.md#frag-d8188bdb) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`New.Exchange.integral_translatedCoeff_mul_eq_prod`](../DeepLevelVanishing.lean/14-New.Exchange.integral_translatedCoeff_mul_eq_prod.md#frag-c0367e11) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.realConv_translatedCoeff_mul`](../DeepLevelVanishing.lean/15-New.Exchange.realConv_translatedCoeff_mul.md#frag-38c63db2) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`New.Exchange.norm_le_half_of_le_firstMinimum`](../DeepLevelVanishing.lean/16-New.Exchange.norm_le_half_of_le_firstMinimum.md#frag-e3d4950c) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 <!-- /frag:links -->
 

@@ -36,7 +36,7 @@
 | 24 | [`Model.bijOn_points_setOf_class_eq`](24-Model.bijOn_points_setOf_class_eq.md) | lemma | 447–493 | — | — | ⬜ | *not described yet* |
 | 25 | [`Model.isNullHecke_of_isNullFamily`](25-Model.isNullHecke_of_isNullFamily.md) | lemma | 496–582 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Combinatorics.lean](../../../General/Combinatorics.lean/README.md) · [Model.lean](../../HeckeTower/Model.lean/README.md) · [MarkedPairs.lean](../MarkedPairs.lean/README.md)
+**Uses files:** [`src/Lib/General/Combinatorics.lean`](../../../General/Combinatorics.lean/README.md) · [`src/Lib/Shimura/HeckeTower/Model.lean`](../../HeckeTower/Model.lean/README.md) · [`src/Lib/Shimura/Transfer/MarkedPairs.lean`](../MarkedPairs.lean/README.md)
 
-**Used by files:** [Eigenspace.lean](../../Eigenspace.lean/README.md) · [WeightOccurs.lean](../WeightOccurs.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/Eigenspace.lean`](../../Eigenspace.lean/README.md) · [`src/Lib/Shimura/Transfer/WeightOccurs.lean`](../WeightOccurs.lean/README.md)
 <!-- /frag:index -->

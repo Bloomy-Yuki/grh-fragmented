@@ -54,8 +54,8 @@ content_hash: 8d2aa9f2b8d9
 - [`map_galOfPlaceInt_zetaInt_inj`](37-map_galOfPlaceInt_zetaInt_inj.md#frag-d980b5a8)
 
 **Used by:**
-- [`q_eq_pow_orderOf_frobElem`](42-q_eq_pow_orderOf_frobElem.md#frag-49217068)
 - [`smul_eq_iff_exists_frobElem_pow`](40-smul_eq_iff_exists_frobElem_pow.md#frag-4cce57f0)
+- [`q_eq_pow_orderOf_frobElem`](42-q_eq_pow_orderOf_frobElem.md#frag-49217068)
 <!-- /frag:links -->
 
 <a id="frag-14a1dceb"></a>

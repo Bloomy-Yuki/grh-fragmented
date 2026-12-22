@@ -47,8 +47,8 @@ content_hash: 7bc91edb8a7b
 - [`eq_unitaryLiePart_add_I_smul`](09-eq_unitaryLiePart_add_I_smul.md#frag-a72e2f1a)
 
 **Used by:**
-- [`isKHighest_dsGenerator`](../SquareIntegrability.lean/14-isKHighest_dsGenerator.md#frag-335ae394) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`casimir_dsCoeffSmooth`](../CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-64b20e12) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`isKHighest_dsGenerator`](../SquareIntegrability.lean/14-isKHighest_dsGenerator.md#frag-335ae394) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 <!-- /frag:links -->
 
 <a id="frag-ccf133c2"></a>

@@ -46,7 +46,7 @@ content_hash: 8d51545f3b8d
 ## 1 · `finite_of_exact` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=69a3031bb3c6 noted=69a3031bb3c6 -->

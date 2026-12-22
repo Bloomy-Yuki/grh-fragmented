@@ -50,12 +50,12 @@ content_hash: a1ba7043ed44
 
 **Used by:**
 - [`exists_continuous_unipotent_besselRow_mul`](../BesselIntegral.lean/09-exists_continuous_unipotent_besselRow_mul.md#frag-20097df0) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`inclX_mk_one_snd`](../Equivariant.lean/06-inclX_mk_one_snd.md#frag-f9d33aed) · `src/Lib/Weil/Periods/Equivariant.lean`
 - [`continuous_unipotentChar`](../Equivariant.lean/18-continuous_unipotentChar.md#frag-2a31a91b) · `src/Lib/Weil/Periods/Equivariant.lean`
 - [`continuous_inclX`](21-continuous_inclX.md#frag-5a61b876)
 - [`inclX_inr`](45-ratCoordMatrixFin_inclXFin-and-1-more.md#frag-e6090eb7)
-- [`inclX_mk_one_snd`](../Equivariant.lean/06-inclX_mk_one_snd.md#frag-f9d33aed) · `src/Lib/Weil/Periods/Equivariant.lean`
-- [`Space.ratCoordMatrix_mem_ratMatrices`](../ConstantTerm.lean/09-Space.ratCoordMatrix_mem_ratMatrices.md#frag-21539a81) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`theta_tripleWeil_mul_mul_eq_of_mem_Gamma`](../../DualPair/TwoEdges.lean/16-theta_tripleWeil_mul_mul_eq_of_mem_Gamma.md#frag-28654d98) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`Space.ratCoordMatrix_mem_ratMatrices`](../ConstantTerm.lean/09-Space.ratCoordMatrix_mem_ratMatrices.md#frag-21539a81) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`inclX_mem_ratBessel`](22-inclX_mem_ratBessel.md#frag-3b0e96a0)
 - [`besselProj_mem_Gamma`](37-mul_inv_inclX_besselProj_mem_unipotent-and-1-more.md#frag-edf0e6a1)
 <!-- /frag:links -->

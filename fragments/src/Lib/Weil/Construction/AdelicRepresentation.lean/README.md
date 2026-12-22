@@ -62,7 +62,7 @@
 | 50 | [Short theorems: `theta_rho`, `norm_apply_le`](50-theta_rho-and-1-more.md) | theorems | 1149–1160 | — | — | ⬜ | *not described yet* |
 | 51 | [`hasSum_dataInner`](51-hasSum_dataInner.md) | lemma | 1163–1179 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [RationalPoints.lean](../../../Adelic/Unitary/RationalPoints.lean/README.md) · [FiniteCocycle.lean](../FiniteCocycle.lean/README.md) · [Basic.lean](../../Fock/Basic.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Unitary/RationalPoints.lean`](../../../Adelic/Unitary/RationalPoints.lean/README.md) · [`src/Lib/Weil/Construction/FiniteCocycle.lean`](../FiniteCocycle.lean/README.md) · [`src/Lib/Weil/Fock/Basic.lean`](../../Fock/Basic.lean/README.md)
 
-**Used by files:** [Cuspidality.lean](../../../Adelic/AutomorphicForms/Cuspidality.lean/README.md) · [VacuumProjections.lean](../VacuumProjections.lean/README.md) · [IsotropicSplitting.lean](../../MixedModel/IsotropicSplitting.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`](../../../Adelic/AutomorphicForms/Cuspidality.lean/README.md) · [`src/Lib/Weil/Construction/VacuumProjections.lean`](../VacuumProjections.lean/README.md) · [`src/Lib/Weil/MixedModel/IsotropicSplitting.lean`](../../MixedModel/IsotropicSplitting.lean/README.md)
 <!-- /frag:index -->

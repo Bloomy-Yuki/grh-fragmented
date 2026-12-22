@@ -41,15 +41,17 @@ content_hash: 7f4a3b99edc3
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/README.md)
+- [`src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`](../../../../Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean/README.md)
+- [`src/New/OneLift/ComparisonOperator/GluedLattices.lean`](../../ComparisonOperator/GluedLattices.lean/README.md)
+- [`src/New/OneLift/FalseLifts/BottomOfTower.lean`](../BottomOfTower.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-c6a9753f"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ca5783397b90 noted=ca5783397b90 -->
@@ -63,10 +65,7 @@ import New.OneLift.FalseLifts.BottomOfTower
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-65f7db21"></a>

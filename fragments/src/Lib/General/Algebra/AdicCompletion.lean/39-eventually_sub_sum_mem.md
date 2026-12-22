@@ -40,8 +40,8 @@ content_hash: 694ed099c7bb
 - [`coord_sub_mem_pow`](38-nsmulRange.map_mem-and-2-more.md#frag-9c4d588e)
 
 **Used by:**
-- [`exists_monotone_coord_support`](../../../PadicHodge/Limit/CrystallineLimit.lean/15-exists_monotone_coord_support.md#frag-3ce2bc96) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`mem_of_coord`](40-mem_of_coord-and-1-more.md#frag-484364d8)
+- [`exists_monotone_coord_support`](../../../PadicHodge/Limit/CrystallineLimit.lean/15-exists_monotone_coord_support.md#frag-3ce2bc96) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-2c51114a"></a>

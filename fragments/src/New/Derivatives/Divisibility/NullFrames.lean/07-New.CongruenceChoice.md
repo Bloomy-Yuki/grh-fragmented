@@ -38,20 +38,20 @@ content_hash: 9663d85d9d28
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.congruenceModulus`](14-New.congruenceModulus.md#frag-2de73af5)
-- [`sum_imposes_partner`](12-sum_imposes_partner.md#frag-5367fe50)
-- [`cost`, `sourceCount`, `partnerCount`, `imposes`, `Covers`](10-sourceCount-and-4-more.md#frag-64ef600b)
-- [`New.exists_congruenceChoice_cost_eq_and_covers`](13-New.exists_congruenceChoice_cost_eq_and_covers.md#frag-6e08b13e)
+- [`sourceCount`, `partnerCount`, `cost`, `Covers`, `imposes`](10-sourceCount-and-4-more.md#frag-8c1887e9)
 - [`sum_imposes_source`](11-sum_imposes_source.md#frag-a64f9a0e)
-- [`New.exists_newDirection_dvd`](17-New.exists_newDirection_dvd.md#frag-bb51d22d)
+- [`sum_imposes_partner`](12-sum_imposes_partner.md#frag-5367fe50)
+- [`New.exists_congruenceChoice_cost_eq_and_covers`](13-New.exists_congruenceChoice_cost_eq_and_covers.md#frag-878f451a)
+- [`New.congruenceModulus`](14-New.congruenceModulus.md#frag-2de73af5)
 - [`New.norm_rpow_sum_cost_eq_prod_congruenceModulus`](15-New.norm_rpow_sum_cost_eq_prod_congruenceModulus.md#frag-d41c52bc)
+- [`New.exists_newDirection_dvd`](17-New.exists_newDirection_dvd.md#frag-bb51d22d)
 <!-- /frag:links -->
 
 <a id="frag-750d2ba8"></a>
 ## 1 · `New.CongruenceChoice` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=732a409a7371 noted=732a409a7371 -->

@@ -41,21 +41,21 @@ content_hash: b41ef7d0a3ce
 - [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 
 **Used by:**
-- [`tiedSelmer_update_le`](../Descent.lean/13-tiedSelmer_update_le.md#frag-2111e0ba) · `src/New/Congruences/Selmer/Descent.lean`
-- [`frobInTameImage`](../Mirror.lean/13-frobInTameImage.md#frag-27ae1871) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`mirrorForm_self_eq_zero`](../Mirror.lean/18-mirrorForm_self_eq_zero.md#frag-2bf7897b) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`tiedSelmer_insert_inf_ker_le`](../Descent.lean/12-tiedSelmer_insert_inf_ker_le.md#frag-3d5b01ae) · `src/New/Congruences/Selmer/Descent.lean`
-- [`evalConjPair_apply`](14-evalConjPair_apply.md#frag-57130371)
-- [`exists_length_tiedSelmer_insert_le`](../Descent.lean/14-exists_length_tiedSelmer_insert_le.md#frag-591376b0) · `src/New/Congruences/Selmer/Descent.lean`
 - [`selmerModule_inf_ker_le`](../Descent.lean/10-selmerModule_inf_ker_le.md#frag-9e000060) · `src/New/Congruences/Selmer/Descent.lean`
 - [`tiedSelmer_le_of_slope_eq_zero`](../Descent.lean/11-tiedSelmer_le_of_slope_eq_zero.md#frag-b11199e7) · `src/New/Congruences/Selmer/Descent.lean`
+- [`tiedSelmer_insert_inf_ker_le`](../Descent.lean/12-tiedSelmer_insert_inf_ker_le.md#frag-3d5b01ae) · `src/New/Congruences/Selmer/Descent.lean`
+- [`tiedSelmer_update_le`](../Descent.lean/13-tiedSelmer_update_le.md#frag-2111e0ba) · `src/New/Congruences/Selmer/Descent.lean`
+- [`exists_length_tiedSelmer_insert_le`](../Descent.lean/14-exists_length_tiedSelmer_insert_le.md#frag-591376b0) · `src/New/Congruences/Selmer/Descent.lean`
+- [`frobInTameImage`](../Mirror.lean/13-frobInTameImage.md#frag-27ae1871) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mirrorForm_self_eq_zero`](../Mirror.lean/18-mirrorForm_self_eq_zero.md#frag-2bf7897b) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`evalConjPair_apply`](14-evalConjPair_apply.md#frag-57130371)
 <!-- /frag:links -->
 
 <a id="frag-124017aa"></a>
 ## 1 · `evalConjPair` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0acea8e9004d noted=0acea8e9004d -->

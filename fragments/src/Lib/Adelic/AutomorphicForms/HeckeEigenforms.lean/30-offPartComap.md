@@ -42,17 +42,17 @@ content_hash: 3161ab60cc0a
 - [`ofSplitPlace_mem_supportedOn`](../../Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-22391ddb) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`New.GaloisRep.exists_inf_trivialOn_le_offPartComap`](../../../GaloisRep/Main/SplitCase.lean/11-New.GaloisRep.exists_inf_trivialOn_le_offPartComap.md#frag-0e1b230a) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`New.GaloisRep.exists_isTypeLevel`](../../../GaloisRep/Main/SplitCase.lean/13-New.GaloisRep.exists_isTypeLevel.md#frag-8f160a8d) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`New.GaloisRep.exists_isLevel_of_localCongruence_hom`](../../../GaloisRep/Main/SplitCase.lean/09-New.GaloisRep.exists_isLevel_of_localCongruence_hom.md#frag-c7a3222a) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 - [`instance : Module.Finite ℂ ((cyclicSpan (localFormRep V κ h…`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/04-instance-Module.Finite-C-cyclicSpan-localFormRep-V-h.md#frag-ff5865e3) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`New.GaloisRep.exists_isLevel_of_localCongruence_hom`](../../../GaloisRep/Main/SplitCase.lean/09-New.GaloisRep.exists_isLevel_of_localCongruence_hom.md#frag-c7a3222a) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.exists_inf_trivialOn_le_offPartComap`](../../../GaloisRep/Main/SplitCase.lean/11-New.GaloisRep.exists_inf_trivialOn_le_offPartComap.md#frag-9ac32516) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.exists_isTypeLevel`](../../../GaloisRep/Main/SplitCase.lean/13-New.GaloisRep.exists_isTypeLevel.md#frag-8f160a8d) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 <!-- /frag:links -->
 
 <a id="frag-ca7e8c19"></a>
 ## 1 · `offPartComap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e733214c5147 noted=e733214c5147 -->

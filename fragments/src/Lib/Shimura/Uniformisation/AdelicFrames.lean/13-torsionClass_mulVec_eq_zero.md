@@ -41,16 +41,16 @@ content_hash: 008d9472f9f5
 - [`torsionClass_eq_zero`](12-torsionClass_eq_iff-and-4-more.md#frag-0930050b)
 
 **Used by:**
-- [`realVecAction_mem_frameLattice`](22-realVecAction_mem_frameLattice.md#frag-220f3188)
-- [`torsionClass_mulVec_eq_of_mem_levelGU`](../../IntegralModel/UniversalFamily.lean/21-torsionClass_mulVec_eq_of_mem_levelGU.md#frag-7219ca4f) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`q_pow_smul_torsionClass_eq_zero`](../../CongruenceRelation/HeckeNeighbours.lean/10-q_pow_smul_torsionClass_eq_zero.md#frag-f6c420ba) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`torsionClass_mulVec_eq_of_mem_levelGU`](../../IntegralModel/UniversalFamily.lean/21-torsionClass_mulVec_eq_of_mem_levelGU.md#frag-7219ca4f) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`realVecAction_mem_frameLattice`](22-realVecAction_mem_frameLattice.md#frag-220f3188)
 <!-- /frag:links -->
 
 <a id="frag-2e3e3c89"></a>
 ## 1 · `torsionClass_mulVec_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e1cf23b50579 noted=e1cf23b50579 -->

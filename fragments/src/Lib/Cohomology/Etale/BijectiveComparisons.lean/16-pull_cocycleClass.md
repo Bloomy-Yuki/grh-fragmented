@@ -48,9 +48,9 @@ content_hash: 274cea1ce20a
 - [`freeAb.hom_ext`](../Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`symbolClass_succ`](../../Hodge/GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`smul_grothendieckSymbol_eq_fractionClass`](../../Hodge/GrothendieckSymbol.lean/18-smul_grothendieckSymbol_eq_fractionClass.md#frag-5322a0ce) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`symbolClass_baseChange`](../../Hodge/FixedPointFormula.lean/12-symbolClass_baseChange.md#frag-dcbb8fe4) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`smul_grothendieckSymbol_eq_fractionClass`](../../Hodge/GrothendieckSymbol.lean/18-smul_grothendieckSymbol_eq_fractionClass.md#frag-5322a0ce) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`symbolClass_succ`](../../Hodge/GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 <!-- /frag:links -->
 
 <a id="frag-5af47f67"></a>

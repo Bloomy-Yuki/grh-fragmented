@@ -48,7 +48,7 @@ content_hash: 5170ce08902a
 ## 1 · `residueLevelChar_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ef6515017381 noted=ef6515017381 -->

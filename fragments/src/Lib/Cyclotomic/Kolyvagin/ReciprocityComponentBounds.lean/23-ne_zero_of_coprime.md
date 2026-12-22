@@ -46,7 +46,7 @@ content_hash: 2fa72e7c5841
 ## 1 · `ne_zero_of_coprime` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=921d20c2025f noted=921d20c2025f -->

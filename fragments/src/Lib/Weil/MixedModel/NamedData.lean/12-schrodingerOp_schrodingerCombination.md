@@ -53,7 +53,7 @@ content_hash: "5e9204269288"
 ## 1 · `schrodingerOp_schrodingerCombination` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=73079c2865be noted=73079c2865be -->

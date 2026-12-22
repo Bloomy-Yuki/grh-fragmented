@@ -24,7 +24,7 @@
 | 12 | [`UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq`](12-UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq.md) | lemma | 367–397 | — | — | ⬜ | *not described yet* |
 | 13 | [`New.Variety.exists_model`](13-New.Variety.exists_model.md) | lemma | 400–497 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Combinatorics.lean](../../../General/Combinatorics.lean/README.md) · [HeckeNeighbours.lean](../../CongruenceRelation/HeckeNeighbours.lean/README.md) · [BallImmersion.lean](../BallImmersion.lean/README.md)
+**Uses files:** [`src/Lib/General/Combinatorics.lean`](../../../General/Combinatorics.lean/README.md) · [`src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`](../../CongruenceRelation/HeckeNeighbours.lean/README.md) · [`src/Lib/Shimura/IntegralModel/BallImmersion.lean`](../BallImmersion.lean/README.md)
 
-**Used by files:** [SeedRepresentation.lean](../../../GaloisRep/Main/SeedRepresentation.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Main/SeedRepresentation.lean`](../../../GaloisRep/Main/SeedRepresentation.lean/README.md)
 <!-- /frag:index -->

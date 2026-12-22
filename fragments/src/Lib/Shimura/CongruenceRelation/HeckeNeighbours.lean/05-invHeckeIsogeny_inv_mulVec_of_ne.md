@@ -47,8 +47,8 @@ content_hash: b32f57e3046d
 - [`evalAt_conjAtSplit_of_ne`](../../HeckeTower/Model.lean/04-conjAtSplit_unitary-and-4-more.md#frag-86f2a9c6) · `src/Lib/Shimura/HeckeTower/Model.lean`
 
 **Used by:**
-- [`mem_torsionBySet_of_pow_smul_eq_zero_of_torsionClass_inv_mulVec_eq_zero`](08-mem_torsionBySet_of_pow_smul_eq_zero_of_torsionClass_inv_mul.md#frag-07db0e61)
 - [`torsionClass_inv_mulVec_eq_of_mem_levelTorsion`](07-torsionClass_inv_mulVec_eq_of_mem_levelTorsion.md#frag-f7e76b77)
+- [`mem_torsionBySet_of_pow_smul_eq_zero_of_torsionClass_inv_mulVec_eq_zero`](08-mem_torsionBySet_of_pow_smul_eq_zero_of_torsionClass_inv_mul.md#frag-07db0e61)
 <!-- /frag:links -->
 
 <a id="frag-99a4ec40"></a>

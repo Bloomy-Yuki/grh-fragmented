@@ -41,24 +41,24 @@ content_hash: 504f5735a2cc
 
 **Used by:**
 - [`IsResolution.sum_smul_linearSeries`](08-IsResolution.sum_smul_linearSeries.md#frag-36abd830)
-- [`exists_hasNormalForm_resolutionForms`](../../Sharpness/Cases.lean/13-exists_hasNormalForm_resolutionForms.md#frag-4ecce95c) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`exists_hasNormalForm`](../ThetaProducts.lean/16-exists_hasNormalForm.md#frag-644edccf) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`norm_periodFactor_mul_daggerForms_le_one`](../../Vacuum/Scale.lean/06-norm_periodFactor_mul_daggerForms_le_one.md#frag-7fc545b4) · `src/New/Derivatives/Vacuum/Scale.lean`
-- [`leastValLE_six_zero_of_inert`](../../Sharpness/Cases.lean/12-leastValLE_six_zero_of_inert.md#frag-81df9a9a) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`map_linearSeries_smul_dagger_resolutionVectors`](../../Vacuum/StandardDataProducts.lean/20-map_linearSeries_smul_dagger_resolutionVectors.md#frag-8706062a) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`norm_jet_jetSeries_le_one`](../../Vacuum/Divisibility.lean/02-norm_jet_jetSeries_le_one.md#frag-92fc07ad) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`resolutionForms_eq_smul`](../../Sharpness/Cases.lean/07-resolutionForms_eq_smul.md#frag-a1a05957) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`exists_jetSeries_map_eq_thetaProd_pow_mul`](../../Vacuum/StandardDataProducts.lean/22-exists_jetSeries_map_eq_thetaProd_pow_mul.md#frag-a6d8596f) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`exists_hasNormalForm_jetSeries`](../../Vacuum/Divisibility.lean/05-exists_hasNormalForm_jetSeries.md#frag-af352d42) · `src/New/Derivatives/Vacuum/Divisibility.lean`
 - [`piPrimeInt_dvd_sum_linearSeries_sub_coupling`](../ThetaProducts.lean/11-piPrimeInt_dvd_sum_linearSeries_sub_coupling.md#frag-b9e84d2f) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`mem_thetaMultiples_of_jetSeries_eq_prod`](../../Vacuum/StandardDataProducts.lean/21-mem_thetaMultiples_of_jetSeries_eq_prod.md#frag-d6249cf4) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`exists_hasNormalForm`](../ThetaProducts.lean/16-exists_hasNormalForm.md#frag-644edccf) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`resolutionForms_eq_smul`](../../Sharpness/Cases.lean/07-resolutionForms_eq_smul.md#frag-a1a05957) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`leastValLE_six_zero_of_inert`](../../Sharpness/Cases.lean/12-leastValLE_six_zero_of_inert.md#frag-81df9a9a) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`exists_hasNormalForm_resolutionForms`](../../Sharpness/Cases.lean/13-exists_hasNormalForm_resolutionForms.md#frag-4ecce95c) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`norm_jet_jetSeries_le_one`](../../Vacuum/Divisibility.lean/02-norm_jet_jetSeries_le_one.md#frag-92fc07ad) · `src/New/Derivatives/Vacuum/Divisibility.lean`
+- [`exists_hasNormalForm_jetSeries`](../../Vacuum/Divisibility.lean/05-exists_hasNormalForm_jetSeries.md#frag-af352d42) · `src/New/Derivatives/Vacuum/Divisibility.lean`
+- [`norm_periodFactor_mul_daggerForms_le_one`](../../Vacuum/Scale.lean/06-norm_periodFactor_mul_daggerForms_le_one.md#frag-7fc545b4) · `src/New/Derivatives/Vacuum/Scale.lean`
+- [`map_linearSeries_smul_dagger_resolutionVectors`](../../Vacuum/StandardDataProducts.lean/20-map_linearSeries_smul_dagger_resolutionVectors.md#frag-8706062a) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`mem_thetaMultiples_of_jetSeries_eq_prod`](../../Vacuum/StandardDataProducts.lean/21-mem_thetaMultiples_of_jetSeries_eq_prod.md#frag-e1e5e1fd) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`exists_jetSeries_map_eq_thetaProd_pow_mul`](../../Vacuum/StandardDataProducts.lean/22-exists_jetSeries_map_eq_thetaProd_pow_mul.md#frag-f6da8c8c) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 <!-- /frag:links -->
 
 <a id="frag-d839a180"></a>
 ## 1 · `daggerForms` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ee5cc880d889 noted=ee5cc880d889 -->

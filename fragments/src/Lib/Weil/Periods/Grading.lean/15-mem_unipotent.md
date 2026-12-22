@@ -43,19 +43,19 @@ content_hash: c4c2789eb1a0
 - [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6)
 
 **Used by:**
-- [`hasDegreeGe_ratCoordMatrix_onHom_sub_one`](../ConstantTerm.lean/30-hasDegreeGe_ratCoordMatrix_onHom_sub_one.md#frag-036bfdbf) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`isCocompact_ratBessel`](../BesselIntegral.lean/04-isCocompact_ratBessel.md#frag-4634a575) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`IsEquivariant.unipotent_mul_constTerm`](../ConstantTerm.lean/33-IsEquivariant.unipotent_mul_constTerm.md#frag-4812e48d) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/07-DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap.md#frag-49b7d948) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`unipotent_le_besselGroup`](19-unipotent_le_besselGroup.md#frag-4bb91a09)
-- [`isEquivariant_sourceFn`](../Equivariant.lean/27-isEquivariant_sourceFn.md#frag-6b3453ed) · `src/Lib/Weil/Periods/Equivariant.lean`
-- [`constTerm_mul_of_mem_unipotent`](../ConstantTerm.lean/31-constTerm_mul_of_mem_unipotent.md#frag-9a8092dc) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`constTermAtStringMap_unipotent_mul_right`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/09-constTermAtStringMap_unipotent_mul_right.md#frag-a14e07e0) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`besselRow_mul_of_mem_unipotent`](../BesselIntegral.lean/07-besselRow_mul_of_mem_unipotent.md#frag-a68d7d4a) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`hasDegreeGe_two_of_odd`](16-hasDegreeGe_two_of_odd.md#frag-b8af228c)
-- [`mk_one_snd_mem_unipotent`](../Equivariant.lean/05-mk_one_snd_mem_unipotent.md#frag-c07c31c6) · `src/Lib/Weil/Periods/Equivariant.lean`
 - [`exists_ratCoordMatrix_eq_eichlerMap`](../BesselIntegral.lean/05-exists_ratCoordMatrix_eq_eichlerMap.md#frag-ef048801) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`besselRow_mul_of_mem_unipotent`](../BesselIntegral.lean/07-besselRow_mul_of_mem_unipotent.md#frag-a68d7d4a) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`hasDegreeGe_ratCoordMatrix_onHom_sub_one`](../ConstantTerm.lean/30-hasDegreeGe_ratCoordMatrix_onHom_sub_one.md#frag-036bfdbf) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`constTerm_mul_of_mem_unipotent`](../ConstantTerm.lean/31-constTerm_mul_of_mem_unipotent.md#frag-9a8092dc) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`IsEquivariant.unipotent_mul_constTerm`](../ConstantTerm.lean/33-IsEquivariant.unipotent_mul_constTerm.md#frag-4812e48d) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`mk_one_snd_mem_unipotent`](../Equivariant.lean/05-mk_one_snd_mem_unipotent.md#frag-c07c31c6) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`isEquivariant_sourceFn`](../Equivariant.lean/27-isEquivariant_sourceFn.md#frag-6b3453ed) · `src/Lib/Weil/Periods/Equivariant.lean`
 - [`exists_isGraded`](../GradedLattice.lean/12-exists_isGraded.md#frag-f6f074d3) · `src/Lib/Weil/Periods/GradedLattice.lean`
+- [`hasDegreeGe_two_of_odd`](16-hasDegreeGe_two_of_odd.md#frag-b8af228c)
+- [`unipotent_le_besselGroup`](19-unipotent_le_besselGroup.md#frag-4bb91a09)
+- [`DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/07-DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap.md#frag-49b7d948) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`constTermAtStringMap_unipotent_mul_right`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/09-constTermAtStringMap_unipotent_mul_right.md#frag-a14e07e0) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`constTermAtStringMap_unipotent_mul_left`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/10-constTermAtStringMap_unipotent_mul_left.md#frag-fcd97563) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
@@ -63,7 +63,7 @@ content_hash: c4c2789eb1a0
 ## 1 · `mem_unipotent` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d68dd994325 noted=8d68dd994325 -->

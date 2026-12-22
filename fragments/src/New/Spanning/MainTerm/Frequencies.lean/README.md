@@ -27,7 +27,7 @@
 | 15 | [`sum_weight_filter_denominator_eq_le`](15-sum_weight_filter_denominator_eq_le.md) | lemma | 253–275 | — | — | ⬜ | *not described yet* |
 | 16 | [`sum_height_inv_cube_le`](16-sum_height_inv_cube_le.md) | theorem | 278–311 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [EulerProduct.lean](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/README.md) · [PackingAndSobolev.lean](../../../../Lib/General/Analysis/PackingAndSobolev.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/HeckeL/EulerProduct.lean`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/README.md) · [`src/Lib/General/Analysis/PackingAndSobolev.lean`](../../../../Lib/General/Analysis/PackingAndSobolev.lean/README.md)
 
-**Used by files:** [GlobalSieve.lean](../GlobalSieve.lean/README.md)
+**Used by files:** [`src/New/Spanning/MainTerm/GlobalSieve.lean`](../GlobalSieve.lean/README.md)
 <!-- /frag:index -->

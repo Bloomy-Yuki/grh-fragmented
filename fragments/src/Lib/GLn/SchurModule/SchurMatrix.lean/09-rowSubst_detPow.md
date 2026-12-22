@@ -47,7 +47,7 @@ content_hash: 664e01d84bb4
 ## 1 · `rowSubst_detPow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e7a88f668ccd noted=e7a88f668ccd -->

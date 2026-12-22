@@ -53,7 +53,7 @@ content_hash: a4476a9ca17a
 ## 1 · `New.ThetaTori.ThetaTorus.riemannForm_smul_add_pullForm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b57e44906d08 noted=b57e44906d08 -->

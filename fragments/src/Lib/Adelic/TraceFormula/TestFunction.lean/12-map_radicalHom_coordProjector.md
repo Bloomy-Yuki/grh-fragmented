@@ -48,7 +48,7 @@ content_hash: 1e08deffd5e4
 ## 1 · `map_radicalHom_coordProjector` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a8d7ed1d813d noted=a8d7ed1d813d -->

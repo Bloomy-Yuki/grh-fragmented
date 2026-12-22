@@ -47,7 +47,7 @@ content_hash: f03ee7fed645
 ## 1 · `isUnit_of_unimodular_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4fa20796337c noted=4fa20796337c -->

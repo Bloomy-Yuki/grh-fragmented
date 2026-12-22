@@ -49,7 +49,7 @@ content_hash: def3411cd7f7
 ## 1 · `mulMoebius_greenCuspidal_one_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9d5d4064f2f1 noted=9d5d4064f2f1 -->

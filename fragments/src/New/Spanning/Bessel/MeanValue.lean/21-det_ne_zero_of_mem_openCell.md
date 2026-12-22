@@ -49,7 +49,7 @@ content_hash: 8e99f1e7e41a
 ## 1 · `det_ne_zero_of_mem_openCell` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cffdca8e0d15 noted=cffdca8e0d15 -->

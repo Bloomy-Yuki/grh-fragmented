@@ -21,7 +21,7 @@
 | 9 | [`exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap`](09-exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap.md) | lemma | 240–306 | — | — | ⬜ | *not described yet* |
 | 10 | [`smul_map_stringMapFin_latticePlus_le`](10-smul_map_stringMapFin_latticePlus_le.md) | lemma | 309–367 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PointLattice.lean](../../../../Lib/Weil/Periods/PointLattice.lean/README.md) · [EdgePairEvaluation.lean](../EdgePairEvaluation.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Periods/PointLattice.lean`](../../../../Lib/Weil/Periods/PointLattice.lean/README.md) · [`src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`](../EdgePairEvaluation.lean/README.md)
 
-**Used by files:** [UnfoldingStages.lean](../UnfoldingStages.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Seesaw/UnfoldingStages.lean`](../UnfoldingStages.lean/README.md)
 <!-- /frag:index -->

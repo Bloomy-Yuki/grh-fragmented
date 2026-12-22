@@ -50,10 +50,10 @@ content_hash: b65a4166ac24
 - [`weylGauge_embFin`](04-weylGauge_embFin.md#frag-9e173089)
 
 **Used by:**
-- [`pointForm_mem_integralForms`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/05-pointForm_mem_integralForms.md#frag-926acee1) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`glue_mem_integralForms`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/33-glue_mem_integralForms.md#frag-c04cf265) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`isShort_deltaForm`](../../../../New/UpperBound/Size/ShortColumns.lean/11-isShort_deltaForm.md#frag-c82acce3) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`weylGauge_lastPathConjDelta_le_one`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/23-weylGauge_lastPathConjDelta_le_one.md#frag-e24304ef) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`glue_mem_integralForms`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/33-glue_mem_integralForms.md#frag-c04cf265) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`pointForm_mem_integralForms`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/05-pointForm_mem_integralForms.md#frag-926acee1) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`isShort_deltaForm`](../../../../New/UpperBound/Size/ShortColumns.lean/11-isShort_deltaForm.md#frag-c82acce3) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-fb71e9ca"></a>

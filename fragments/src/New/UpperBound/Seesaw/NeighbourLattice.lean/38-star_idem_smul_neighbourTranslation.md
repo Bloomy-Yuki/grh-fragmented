@@ -43,17 +43,17 @@ content_hash: 8965a95bae5b
 - [`star_idem_mul_star_residueOverN`](34-star_idem_mul_star_residueOverN.md#frag-369ca06a)
 
 **Used by:**
-- [`idem_conjClosure_smul_neighbourTranslation`](49-idem_conjClosure_smul_neighbourTranslation.md#frag-09e66eed)
-- [`arrowTensor_doubleLiftGluing`](../NeighbourVacuum.lean/13-arrowTensor_doubleLiftGluing.md#frag-86d8c775) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
 - [`neighbourTranslation_mem_neighbourLattice`](46-neighbourTranslation_mem_neighbourLattice.md#frag-a984cac4)
 - [`idem_mul_neighbour_add_translation_mem`](47-idem_mul_neighbour_add_translation_mem.md#frag-d4953678)
+- [`idem_conjClosure_smul_neighbourTranslation`](49-idem_conjClosure_smul_neighbourTranslation.md#frag-09e66eed)
+- [`arrowTensor_doubleLiftGluing`](../NeighbourVacuum.lean/13-arrowTensor_doubleLiftGluing.md#frag-86d8c775) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
 <!-- /frag:links -->
 
 <a id="frag-4861f579"></a>
 ## 1 · `star_idem_smul_neighbourTranslation` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=46d7a343767e noted=46d7a343767e -->

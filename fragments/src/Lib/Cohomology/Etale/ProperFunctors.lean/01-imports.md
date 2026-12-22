@@ -37,15 +37,17 @@ content_hash: c1afa95484a4
 
 **Depends on:**
 - [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Cohomology/Etale/EllAdicCohomology.lean`](../EllAdicCohomology.lean/README.md)
+- [`src/Lib/Cohomology/Etale/RelativeChains.lean`](../RelativeChains.lean/README.md)
+- [`src/Lib/General/Geometry/GeometricPoints.lean`](../../../General/Geometry/GeometricPoints.lean/README.md)
+- [`src/Lib/General/Geometry/PointsOfProperSchemes.lean`](../../../General/Geometry/PointsOfProperSchemes.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-f83c25c2"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=be8bc9cad335 noted=be8bc9cad335 -->
@@ -59,10 +61,7 @@ import Lib.General.Geometry.PointsOfProperSchemes
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-f8048bda"></a>

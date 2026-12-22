@@ -17,7 +17,7 @@
 | 5 | [`relLength_torsionBy_le_length_shaOdd`](05-relLength_torsionBy_le_length_shaOdd.md) | lemma | 165–225 | — | — | ⬜ | *not described yet* |
 | 6 | [`hasTriangleCost_tateTwist`](06-hasTriangleCost_tateTwist.md) | lemma | 228–311 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [BlochKato.lean](../../../../Lib/PadicHodge/BlochKato.lean/README.md) · [EvenClasses.lean](../EvenClasses.lean/README.md) · [FittingBlock.lean](../FittingBlock.lean/README.md)
+**Uses files:** [`src/Lib/PadicHodge/BlochKato.lean`](../../../../Lib/PadicHodge/BlochKato.lean/README.md) · [`src/New/Congruences/FirstOrder/EvenClasses.lean`](../EvenClasses.lean/README.md) · [`src/New/Congruences/FirstOrder/FittingBlock.lean`](../FittingBlock.lean/README.md)
 
-**Used by files:** [TraceRelations.lean](../TraceRelations.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/TraceRelations.lean`](../TraceRelations.lean/README.md)
 <!-- /frag:index -->

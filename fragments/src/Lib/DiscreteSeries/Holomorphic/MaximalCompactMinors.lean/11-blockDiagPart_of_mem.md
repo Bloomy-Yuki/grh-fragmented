@@ -41,8 +41,8 @@ content_hash: 19aa9876c6ec
 - [`mem_blockDiagAlg`](04-mem_blockDiagAlg-and-4-more.md#frag-af570852)
 
 **Used by:**
-- [`eventually_exists_eq_corner_mul_mul_corner`](../ModelFunction.lean/16-eventually_exists_eq_corner_mul_mul_corner.md#frag-5fde0b5c) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 - [`dsCoeff_of_mem_blockDiagAlg`](../../FlenstedJensen/PsiKTypes.lean/09-dsCoeff_of_mem_blockDiagAlg.md#frag-7902bde6) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`eventually_exists_eq_corner_mul_mul_corner`](../ModelFunction.lean/16-eventually_exists_eq_corner_mul_mul_corner.md#frag-5fde0b5c) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-702442ba"></a>

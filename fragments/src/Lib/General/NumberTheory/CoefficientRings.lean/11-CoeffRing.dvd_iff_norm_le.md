@@ -39,12 +39,12 @@ content_hash: 8aee8f232ddc
 - [`CoeffRing.exists_mem_iff`, `CoeffRing.norm_le_one`](08-CoeffRing.exists_mem_iff-and-1-more.md#frag-6fee74d4)
 
 **Used by:**
-- [`exists_period_of_character`](../../../PadicHodge/Characters.lean/29-exists_period_of_character.md#frag-30ad9b92) · `src/Lib/PadicHodge/Characters.lean`
 - [`New.Selmer.exists_eq_smul_of_conj_eq`](../../../GaloisRep/Pseudocharacter/Pseudorepresentations.lean/09-New.Selmer.exists_eq_smul_of_conj_eq.md#frag-372375e3) · `src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean`
-- [`exists_dvd_ell_pow`](../../../../New/Congruences/Selmer/MainSummands.lean/02-exists_dvd_ell_pow.md#frag-57232f38) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`instance : DVR O`](12-instance-DVR-O.md#frag-70b194a0)
 - [`CoeffRing.dvd_iff_ellVal_le`](../CoefficientInclusion.lean/03-CoeffRing.coe_toIntQpBar-and-4-more.md#frag-b3db35e6) · `src/Lib/General/NumberTheory/CoefficientInclusion.lean`
+- [`instance : DVR O`](12-instance-DVR-O.md#frag-70b194a0)
 - [`isUnit_iff_norm_eq_one`](../PadicLimitsValuation.lean/16-ellVal_natCast-and-2-more.md#frag-fa69d138) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
+- [`exists_period_of_character`](../../../PadicHodge/Characters.lean/29-exists_period_of_character.md#frag-30ad9b92) · `src/Lib/PadicHodge/Characters.lean`
+- [`exists_dvd_ell_pow`](../../../../New/Congruences/Selmer/MainSummands.lean/02-exists_dvd_ell_pow.md#frag-57232f38) · `src/New/Congruences/Selmer/MainSummands.lean`
 <!-- /frag:links -->
 
 <a id="frag-4037309d"></a>

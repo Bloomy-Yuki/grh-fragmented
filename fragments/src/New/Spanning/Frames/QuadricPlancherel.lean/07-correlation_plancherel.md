@@ -54,8 +54,8 @@ content_hash: 3ce25ab1ccdf
 - [`fourierSqNormLe_floorQuadricMeasure`](05-fourierSqNormLe_floorQuadricMeasure.md#frag-6b3e9671)
 
 **Used by:**
-- [`parseval_heisenbergMeasure_le`](11-parseval_heisenbergMeasure_le.md#frag-0a897108)
 - [`Gauge.formIntegrandL1Norm_sq_le_of_char`](../Gains.lean/14-Gauge.formIntegrandL1Norm_sq_le_of_char.md#frag-aedfc2d4) · `src/New/Spanning/Frames/Gains.lean`
+- [`parseval_heisenbergMeasure_le`](11-parseval_heisenbergMeasure_le.md#frag-0a897108)
 <!-- /frag:links -->
 
 <a id="frag-096d74e1"></a>

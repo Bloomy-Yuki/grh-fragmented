@@ -40,37 +40,37 @@ content_hash: 57438f6ccfa6
 - [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`extendToAdeles_sub_adeleOfLocal_add`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/17-extendToAdeles_sub_adeleOfLocal_add.md#frag-0198fc5b) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`mem_ratIntegralOff_of_transform_ne_zero`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/14-mem_ratIntegralOff_of_transform_ne_zero.md#frag-02a30dd0) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`sub_adeleOfLocal_mem_iff`, `adeleOfLocal_mem_integralOff`, `locProd_O_eq_map_evalPlaces`, `adeleOfLocal_evalPlaces_mul`, `evalAt_adeleOfLocal_of_notMem`](09-mem_integralOff-and-7-more.md#frag-14043688)
-- [`adelicFrequency`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/02-adelicFrequency.md#frag-172480d5) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`adeleOfLocal_apply`](05-adeleOfLocal_apply.md#frag-a22f60ce)
+- [`continuous_adeleOfLocal`](06-continuous_adeleOfLocal.md#frag-be5f6b21)
+- [`evalPlaces_adeleOfLocal`, `adeleOfLocal_evalPlaces`](07-continuous_evalPlaces-and-2-more.md#frag-6ae08eed)
+- [`evalAt_adeleOfLocal_of_notMem`, `adeleOfLocal_mem_integralOff`, `adeleOfLocal_evalPlaces_mul`, `locProd_O_eq_map_evalPlaces`, `sub_adeleOfLocal_mem_iff`](09-mem_integralOff-and-7-more.md#frag-a7450833)
+- [`map_evalPlaces_restrict_volume`](12-map_evalPlaces_restrict_volume.md#frag-f1ecb579)
+- [`adeleOfLocal_star`](22-adeleOfLocal_star.md#frag-3f271a0f)
 - [`SplitTameChar.readsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`exists_linear_centreCoeff`](../../../SiegelWeil/Tower/LineGaussSums.lean/24-exists_linear_centreCoeff.md#frag-81370522) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`New.Exchange.IsEquivariantLift.exists_linear_partialMean`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/17-New.Exchange.IsEquivariantLift.exists_linear_partialMean.md#frag-a28795bc) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`charOnPlaces_eq_prod_fibers`](../../../../New/Spanning/Frames/FixedLines.lean/19-charOnPlaces_eq_prod_fibers.md#frag-37ec230a) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`exists_isIntegralOff_toPlaces_eq`](../../../../New/Spanning/MainTerm/FillingLevel.lean/10-exists_isIntegralOff_toPlaces_eq.md#frag-47cee502) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`forall_charOnPlaces_mul_eq_one_iff`](../../../../New/Spanning/MainTerm/FillingLevel.lean/15-forall_charOnPlaces_mul_eq_one_iff.md#frag-77f26ba8) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`charOnPlaces_apply_eq_ψf`](../../../../New/Spanning/MainTerm/FillingLevel.lean/20-star_neg_inv_deltaE-and-1-more.md#frag-38db4334) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`charOnPlaces_add_star`](../../../../New/Spanning/MainTerm/FillingLevel.lean/21-charOnPlaces_add_star.md#frag-405bc65b) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`charOnPlaces`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`mem_ratIntegralOff_of_transform_ne_zero`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/14-mem_ratIntegralOff_of_transform_ne_zero.md#frag-02a30dd0) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`extendToAdeles_sub_adeleOfLocal_add`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/17-extendToAdeles_sub_adeleOfLocal_add.md#frag-04372b57) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`adelicFrequency`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/02-adelicFrequency.md#frag-172480d5) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`sub_adelicFrequency_mul_adeleOfLocal`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/05-sub_adelicFrequency_mul_adeleOfLocal.md#frag-fe9aac53) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`ψf_adelicFrequency_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/06-f_adelicFrequency_mul.md#frag-d27a4647) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`ψf_quadric_eq_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/07-f_quadric_eq_mul.md#frag-faf722f6) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`normDensity_indicator_eq_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/08-normDensity_indicator_eq_mul.md#frag-2622ea96) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`hasCompactSupport_testFunction`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/13-hasCompactSupport_testFunction.md#frag-360590f1) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`charOnPlaces_eq_prod_fibers`](../../../../New/Spanning/Frames/FixedLines.lean/19-charOnPlaces_eq_prod_fibers.md#frag-37ec230a) · `src/New/Spanning/Frames/FixedLines.lean`
-- [`charOnPlaces_apply_eq_ψf`](../../../../New/Spanning/MainTerm/FillingLevel.lean/20-star_neg_inv_deltaE-and-1-more.md#frag-38db4334) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`adeleOfLocal_star`](22-adeleOfLocal_star.md#frag-3f271a0f)
-- [`charOnPlaces_add_star`](../../../../New/Spanning/MainTerm/FillingLevel.lean/21-charOnPlaces_add_star.md#frag-405bc65b) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`exists_isIntegralOff_toPlaces_eq`](../../../../New/Spanning/MainTerm/FillingLevel.lean/10-exists_isIntegralOff_toPlaces_eq.md#frag-47cee502) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`ψf_quadric_eq_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/07-f_quadric_eq_mul.md#frag-5124fedd) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`evalPlaces_adeleOfLocal`, `adeleOfLocal_evalPlaces`](07-continuous_evalPlaces-and-2-more.md#frag-6ae08eed)
-- [`forall_charOnPlaces_mul_eq_one_iff`](../../../../New/Spanning/MainTerm/FillingLevel.lean/15-forall_charOnPlaces_mul_eq_one_iff.md#frag-77f26ba8) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`exists_linear_centreCoeff`](../../../SiegelWeil/Tower/LineGaussSums.lean/24-exists_linear_centreCoeff.md#frag-81370522) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`residueOverN`](../../../../New/UpperBound/Objects/LiftLawsModuloN.lean/03-residueOverN.md#frag-9edd5532) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
-- [`adeleOfLocal_apply`](05-adeleOfLocal_apply.md#frag-a22f60ce)
-- [`New.Exchange.IsEquivariantLift.exists_linear_partialMean`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/17-New.Exchange.IsEquivariantLift.exists_linear_partialMean.md#frag-a28795bc) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`continuous_adeleOfLocal`](06-continuous_adeleOfLocal.md#frag-be5f6b21)
-- [`ψf_adelicFrequency_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/06-f_adelicFrequency_mul.md#frag-d27a4647) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`charOnPlaces`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`map_evalPlaces_restrict_volume`](12-map_evalPlaces_restrict_volume.md#frag-f1ecb579)
-- [`sub_adelicFrequency_mul_adeleOfLocal`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/05-sub_adelicFrequency_mul_adeleOfLocal.md#frag-fe9aac53) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-d5624d68"></a>
 ## 1 · `adeleOfLocal` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a5555cda303 noted=3a5555cda303 -->

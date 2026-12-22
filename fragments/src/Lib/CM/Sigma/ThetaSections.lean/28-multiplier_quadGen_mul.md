@@ -44,8 +44,8 @@ content_hash: 4da4f2100a31
 - [`sigmaSign`](../Basic.lean/05-sigmaSign.md#frag-2d086d0c) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
-- [`multiplier_eq_canonicalMultiplier`](30-multiplier_eq_canonicalMultiplier.md#frag-0af3d253)
 - [`mul_mem_or_mul_sub_t_mem`](29-mul_mem_or_mul_sub_t_mem.md#frag-f688aba6)
+- [`multiplier_eq_canonicalMultiplier`](30-multiplier_eq_canonicalMultiplier.md#frag-0af3d253)
 <!-- /frag:links -->
 
 <a id="frag-5bb1efc1"></a>

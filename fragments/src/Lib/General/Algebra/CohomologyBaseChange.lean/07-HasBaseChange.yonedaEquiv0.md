@@ -43,15 +43,15 @@ content_hash: 85c06201f0cb
 - [`push_homReprEquiv_symm`](06-push_homReprEquiv_symm.md#frag-14d25550)
 
 **Used by:**
-- [`HasBaseChange.baseChangeMap_bijective_freeAb_reprBy`](09-HasBaseChange.baseChangeMap_bijective_freeAb_reprBy.md#frag-047832ab)
 - [`HasBaseChange.yonedaEquiv₀_apply`](08-HasBaseChange.yonedaEquiv0_apply.md#frag-67f1b324)
+- [`HasBaseChange.baseChangeMap_bijective_freeAb_reprBy`](09-HasBaseChange.baseChangeMap_bijective_freeAb_reprBy.md#frag-047832ab)
 <!-- /frag:links -->
 
 <a id="frag-1de488c6"></a>
 ## 1 · `HasBaseChange.yonedaEquiv₀` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=254b8e8004e9 noted=254b8e8004e9 -->

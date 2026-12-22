@@ -47,9 +47,9 @@ $$V_\iota=\lbrace y\in V : \Theta_\xi\,y\ \text{is integral at}\ \iota\ \text{fo
 **Used by:**
 - [`mem_integralVectors`](09-mem_integralVectors.md#frag-65d4f2bd)
 - [`IndexLe`](10-IndexLe.md#frag-7586ec63)
-- [`norm_pow_mul_det_gram_le`](26-norm_pow_mul_det_gram_le.md#frag-a786707b)
-- [`exists_matrix_elim_mem_lattice`](25-exists_matrix_elim_mem_lattice.md#frag-b11119ce)
 - [`indexLe_of_colengthDvd`](13-indexLe_of_colengthDvd.md#frag-ccf215cd)
+- [`exists_matrix_elim_mem_lattice`](25-exists_matrix_elim_mem_lattice.md#frag-b11119ce)
+- [`norm_pow_mul_det_gram_le`](26-norm_pow_mul_det_gram_le.md#frag-a786707b)
 <!-- /frag:links -->
 
 <a id="frag-10fc8101"></a>

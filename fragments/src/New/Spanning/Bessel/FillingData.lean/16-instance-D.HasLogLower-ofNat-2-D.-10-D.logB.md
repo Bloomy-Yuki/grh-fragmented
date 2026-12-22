@@ -47,7 +47,7 @@ content_hash: 588467d0c562
 ## 1 · `instance : D.HasLogLower (ofNat(2) ^ D.ϱ) (10 * D.logB)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b3b334feaced noted=b3b334feaced -->

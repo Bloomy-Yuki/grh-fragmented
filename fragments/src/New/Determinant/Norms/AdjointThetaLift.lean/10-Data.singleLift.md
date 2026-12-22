@@ -45,33 +45,33 @@ content_hash: a71dd1cedea2
 - [`fitsParams_descentPair`](../../../UpperBound/Objects/Rows.lean/43-fitsParams_descentPair.md#frag-15e2d549) · `src/New/UpperBound/Objects/Rows.lean`
 
 **Used by:**
-- [`exists_adjoint_singleLift_comp_eq`](47-exists_adjoint_singleLift_comp_eq.md#frag-0052a6f7)
 - [`New.Selmer.range_goodLift_le_span_hasLiftHeckePolynomial`](../../../Congruences/FitTwistsExist.lean/15-New.Selmer.range_goodLift_le_span_hasLiftHeckePolynomial.md#frag-0d2d248d) · `src/New/Congruences/FitTwistsExist.lean`
-- [`heckePolyOnForms_liftHeckeRoot_singleLift_eq_zero`](49-heckePolyOnForms_liftHeckeRoot_singleLift_eq_zero.md#frag-16f166a5)
-- [`singleLift_principalRep`](50-singleLift_principalRep.md#frag-1b25c1b6)
-- [`Data.singleLift_apply`](11-Data.singleLift_apply.md#frag-26eeee7e)
-- [`coe_adjoint_singleLift`](40-coe_adjoint_singleLift.md#frag-303fcd30)
-- [`singleLift_asAlgebraHom`](../../Chain/NormOfChain.lean/19-singleLift_asAlgebraHom.md#frag-3989eba6) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`normalizedDescent_eq_zero_iff`](42-normalizedDescent_eq_zero_iff.md#frag-3a16e78b)
-- [`singleLift_eq_integral`, `adjoint_singleLift_apply`](41-adjoint_singleLift_apply-and-1-more.md#frag-4fac153d)
-- [`inner_singleLift`](39-coe_rallisOperator_apply-and-2-more.md#frag-51d70d53)
-- [`singleLift_injective`](44-singleLift_injective.md#frag-5907ddf5)
-- [`goodLift`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a) · `src/New/Determinant/Twist/FitTwists.lean`
-- [`isAdelicHol_star_goodForms`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/22-isAdelicHol_star_goodForms.md#frag-91884ed5) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`exists_hasSum_rallisTerm_inner_singleLift`](45-exists_hasSum_rallisTerm_inner_singleLift.md#frag-a06304be)
-- [`ofAlgForm_singleLift`](43-ofAlgForm_singleLift.md#frag-aa658093)
 - [`exists_normDet_goodLift_sq_eq`](../../Chain/NormOfChain.lean/07-exists_normDet_goodLift_sq_eq.md#frag-ab88fa32) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`hasLiftHeckePolynomial_singleLift`](48-hasLiftHeckePolynomial_singleLift.md#frag-baee841c)
-- [`range_goodLift_le`](../../Chain/NormOfChain.lean/20-range_goodLift_le.md#frag-bc12d3a2) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`singleLift_asAlgebraHom`](../../Chain/NormOfChain.lean/19-singleLift_asAlgebraHom.md#frag-3989eba6) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`range_goodLift_le`](../../Chain/NormOfChain.lean/20-range_goodLift_le.md#frag-d3304ab1) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`Data.singleLift_apply`](11-Data.singleLift_apply.md#frag-26eeee7e)
+- [`inner_singleLift`](39-coe_rallisOperator_apply-and-2-more.md#frag-51d70d53)
+- [`coe_adjoint_singleLift`](40-coe_adjoint_singleLift.md#frag-d003164a)
+- [`adjoint_singleLift_apply`, `singleLift_eq_integral`](41-adjoint_singleLift_apply-and-1-more.md#frag-f404fcc2)
+- [`normalizedDescent_eq_zero_iff`](42-normalizedDescent_eq_zero_iff.md#frag-3a16e78b)
+- [`ofAlgForm_singleLift`](43-ofAlgForm_singleLift.md#frag-aa658093)
+- [`singleLift_injective`](44-singleLift_injective.md#frag-5907ddf5)
+- [`exists_hasSum_rallisTerm_inner_singleLift`](45-exists_hasSum_rallisTerm_inner_singleLift.md#frag-a6dcaeb6)
 - [`exists_hasSum_inner_singleLift`](46-exists_hasSum_inner_singleLift.md#frag-d50187c2)
+- [`exists_adjoint_singleLift_comp_eq`](47-exists_adjoint_singleLift_comp_eq.md#frag-0052a6f7)
+- [`hasLiftHeckePolynomial_singleLift`](48-hasLiftHeckePolynomial_singleLift.md#frag-baee841c)
+- [`heckePolyOnForms_liftHeckeRoot_singleLift_eq_zero`](49-heckePolyOnForms_liftHeckeRoot_singleLift_eq_zero.md#frag-3a85fa2b)
+- [`singleLift_principalRep`](50-singleLift_principalRep.md#frag-1b25c1b6)
+- [`goodLift`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`normalizedDescent_eq_zero_of_mem_orthogonal`](../../../OneLift/ComparisonOperator/GluingMaps.lean/45-normalizedDescent_eq_zero_of_mem_orthogonal.md#frag-f0702858) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`isAdelicHol_star_goodForms`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/22-isAdelicHol_star_goodForms.md#frag-91884ed5) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 <!-- /frag:links -->
 
 <a id="frag-24e61d66"></a>
 ## 1 · `Data.singleLift` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a36445fcad54 noted=a36445fcad54 -->

@@ -49,7 +49,7 @@ content_hash: 7addef08afb4
 ## 1 · `vacuumFn_eq_prod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6b37cdfb9cb4 noted=6b37cdfb9cb4 -->

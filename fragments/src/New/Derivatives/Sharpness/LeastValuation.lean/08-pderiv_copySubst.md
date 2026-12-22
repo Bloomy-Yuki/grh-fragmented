@@ -48,7 +48,7 @@ content_hash: 34cefc2e2001
 ## 1 · `pderiv_copySubst` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=95867a105bdf noted=95867a105bdf -->

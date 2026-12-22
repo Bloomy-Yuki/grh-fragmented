@@ -39,28 +39,28 @@ content_hash: 7dc131511f7b
 - [`numberedRoots`](15-numberedRoots.md#frag-485b1741)
 
 **Used by:**
-- [`isSignedFrame_iff_hasSignType`](../../TraceFormula/MarkedDefiniteSums.lean/47-isSignedFrame_iff_hasSignType.md#frag-22e2b007) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
-- [`markedReflection_eq_aeval`, `eigenReflection_eq_ite`](19-markedReflection_eq_aeval-and-1-more.md#frag-2bb5708f)
-- [`support_countTerm_subset_range_orbit`](../../TraceFormula/DefiniteTrace.lean/22-support_countTerm_subset_range_orbit.md#frag-62bbfd54) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
-- [`finsum_tripleBlock_eq_zero`](../../TraceFormula/MarkedDefiniteSums.lean/41-finsum_tripleBlock_eq_zero.md#frag-632a22b4) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
-- [`stabilizer_markedTriple`](../../TraceFormula/MarkedDefiniteSums.lean/33-stabilizer_markedTriple.md#frag-64c40908) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 - [`markedReflection`](18-markedReflection.md#frag-6bc821b1)
-- [`finite_tripleBlock_inter_support`](../../TraceFormula/MarkedDefiniteSums.lean/40-finite_tripleBlock_inter_support.md#frag-7c985b48) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
-- [`countTerm_orbit`](../../TraceFormula/DefiniteTrace.lean/21-countTerm_orbit.md#frag-97ea7b13) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
-- [`triple_class_eq_iff`](../../Transfer/Lefschetz.lean/06-triple_class_eq_iff.md#frag-ad48810a) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`countTerm_mul_conjAtSplit`](../../TraceFormula/MarkedDefiniteSums.lean/36-countTerm_mul_conjAtSplit.md#frag-bb74a497) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
-- [`finsum_countTerm_eq_zero_of_reducible`](../../TraceFormula/MarkedDefiniteSums.lean/42-finsum_countTerm_eq_zero_of_reducible.md#frag-bd3df7c8) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
-- [`countTerm_mk`](../../Transfer/MarkedPairs.lean/11-countTerm_mk.md#frag-c513f16c) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
-- [`ite_eigenReflection_eq`](../../TraceFormula/MarkedDefiniteSums.lean/46-ite_eigenReflection_eq.md#frag-d1120e66) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
-- [`ratConj_eigenReflection`](../../Transfer/MarkedPairs.lean/02-ratConj_eigenReflection-and-1-more.md#frag-e39a8230) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
+- [`markedReflection_eq_aeval`, `eigenReflection_eq_ite`](19-markedReflection_eq_aeval-and-1-more.md#frag-2bb5708f)
 - [`countTerm`](26-heckeCosetFn-and-2-more.md#frag-e6ec51c1)
+- [`countTerm_orbit`](../../TraceFormula/DefiniteTrace.lean/21-countTerm_orbit.md#frag-97ea7b13) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
+- [`support_countTerm_subset_range_orbit`](../../TraceFormula/DefiniteTrace.lean/22-support_countTerm_subset_range_orbit.md#frag-62bbfd54) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
+- [`stabilizer_markedTriple`](../../TraceFormula/MarkedDefiniteSums.lean/33-stabilizer_markedTriple.md#frag-8517e3c7) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`countTerm_mul_conjAtSplit`](../../TraceFormula/MarkedDefiniteSums.lean/36-countTerm_mul_conjAtSplit.md#frag-bb74a497) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`finite_tripleBlock_inter_support`](../../TraceFormula/MarkedDefiniteSums.lean/40-finite_tripleBlock_inter_support.md#frag-7c985b48) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`finsum_tripleBlock_eq_zero`](../../TraceFormula/MarkedDefiniteSums.lean/41-finsum_tripleBlock_eq_zero.md#frag-632a22b4) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`finsum_countTerm_eq_zero_of_reducible`](../../TraceFormula/MarkedDefiniteSums.lean/42-finsum_countTerm_eq_zero_of_reducible.md#frag-bd3df7c8) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`ite_eigenReflection_eq`](../../TraceFormula/MarkedDefiniteSums.lean/46-ite_eigenReflection_eq.md#frag-d1120e66) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`isSignedFrame_iff_hasSignType`](../../TraceFormula/MarkedDefiniteSums.lean/47-isSignedFrame_iff_hasSignType.md#frag-2808f599) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`triple_class_eq_iff`](../../Transfer/Lefschetz.lean/06-triple_class_eq_iff.md#frag-ad48810a) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`ratConj_eigenReflection`](../../Transfer/MarkedPairs.lean/02-ratConj_eigenReflection-and-1-more.md#frag-e39a8230) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
+- [`countTerm_mk`](../../Transfer/MarkedPairs.lean/11-countTerm_mk.md#frag-c513f16c) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
 <!-- /frag:links -->
 
 <a id="frag-f446773c"></a>
 ## 1 · `eigenReflection` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=df47ccc01717 noted=df47ccc01717 -->

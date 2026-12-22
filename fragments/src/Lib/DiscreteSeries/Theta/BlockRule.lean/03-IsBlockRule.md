@@ -41,27 +41,27 @@ content_hash: a2d504d4f87f
 - [`shiftedEntry`, `doubledBlock`](02-doubledBlock-and-2-more.md#frag-048fbf34)
 
 **Used by:**
-- [`isBlockRule_iff_of_offsets`](22-isBlockRule_iff_of_offsets.md#frag-0063beb6)
-- [`paramsCorrespond_descentPair`](../../../../New/UpperBound/Objects/Rows.lean/42-paramsCorrespond_descentPair.md#frag-1a3530b3) · `src/New/UpperBound/Objects/Rows.lean`
 - [`IsBlockRule.symm`](14-IsBlockRule.symm.md#frag-236241fa)
-- [`IsBlockRule.neg_signs`](19-IsBlockRule.neg_signs.md#frag-23a88e5b)
-- [`isBlockRule_iff_of_character`](23-isBlockRule_iff_of_character.md#frag-250a3b35)
-- [`ParamsCorrespond`](../../../Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c) · `src/Lib/Weil/Lift.lean`
-- [`IsBlockRule.neg`](18-IsBlockRule.neg.md#frag-3be5d534)
-- [`IsBlockRule.shift`](20-IsBlockRule.shift.md#frag-485b99cc)
-- [`isBlockRule_iff_of_character_conj`](24-isBlockRule_iff_of_character_conj.md#frag-83861480)
-- [`IsParam.isBlockRule_neg_insert_of_up`](../../../../New/UpperBound/Objects/InsertBlock.lean/20-IsParam.isBlockRule_neg_insert_of_up.md#frag-9dad74c3) · `src/New/UpperBound/Objects/InsertBlock.lean`
 - [`isBlockRule_iff_isMatch_of_le`](16-isBlockRule_iff_isMatch_of_le.md#frag-e1a5250e)
-- [`IsParam.isBlockRule_insert_of_down`](../../../../New/UpperBound/Objects/InsertBlock.lean/19-IsParam.isBlockRule_insert_of_down.md#frag-e36ff0eb) · `src/New/UpperBound/Objects/InsertBlock.lean`
 - [`isBlockRule_iff_isMatch`](17-isBlockRule_iff_isMatch.md#frag-eeb7ed81)
+- [`IsBlockRule.neg`](18-IsBlockRule.neg.md#frag-3be5d534)
+- [`IsBlockRule.neg_signs`](19-IsBlockRule.neg_signs.md#frag-23a88e5b)
+- [`IsBlockRule.shift`](20-IsBlockRule.shift.md#frag-485b99cc)
 - [`IsBlockRule.shiftedEntry_ne_zero`](21-IsBlockRule.shiftedEntry_ne_zero.md#frag-f4b66ac3)
+- [`isBlockRule_iff_of_offsets`](22-isBlockRule_iff_of_offsets.md#frag-0063beb6)
+- [`isBlockRule_iff_of_character`](23-isBlockRule_iff_of_character.md#frag-250a3b35)
+- [`isBlockRule_iff_of_character_conj`](24-isBlockRule_iff_of_character_conj.md#frag-83861480)
+- [`ParamsCorrespond`](../../../Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c) · `src/Lib/Weil/Lift.lean`
+- [`IsParam.isBlockRule_insert_of_down`](../../../../New/UpperBound/Objects/InsertBlock.lean/19-IsParam.isBlockRule_insert_of_down.md#frag-e36ff0eb) · `src/New/UpperBound/Objects/InsertBlock.lean`
+- [`IsParam.isBlockRule_neg_insert_of_up`](../../../../New/UpperBound/Objects/InsertBlock.lean/20-IsParam.isBlockRule_neg_insert_of_up.md#frag-9dad74c3) · `src/New/UpperBound/Objects/InsertBlock.lean`
+- [`paramsCorrespond_descentPair`](../../../../New/UpperBound/Objects/Rows.lean/42-paramsCorrespond_descentPair.md#frag-1a3530b3) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-128da08a"></a>
 ## 1 · `IsBlockRule` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=935acb9a7159 noted=935acb9a7159 -->

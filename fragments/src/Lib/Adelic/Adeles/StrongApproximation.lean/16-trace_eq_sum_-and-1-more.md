@@ -45,11 +45,11 @@ content_hash: cc424db38e11
 - [`exists_eq_Φ_of_forall_sum_re_rat`](17-exists_eq_-_of_forall_sum_re_rat.md#frag-04b817f5)
 - [`mem_ratAdeles_of_stdAddChar_eq_one`](18-mem_ratAdeles_of_stdAddChar_eq_one.md#frag-4a3d030a)
 - [`firstMinimum_le_norm_of_inner_int`](../../Reduction/FirstMinimumShortBases.lean/35-firstMinimum_le_norm_of_inner_int.md#frag-580648d2) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
-- [`exists_int_eq_sum_re`](../../../../New/Spanning/RemainingTerms/ColumnLattice.lean/12-exists_int_eq_sum_re.md#frag-848c9c37) · `src/New/Spanning/RemainingTerms/ColumnLattice.lean`
 - [`polarisationForm_toRealVectors`](../../../Shimura/ThetaModuli/PELThetaTori.lean/15-polarisationForm_toRealVectors-and-1-more.md#frag-d6fd2c3e) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`exists_int_eq_sum_re`](../../../../New/Spanning/RemainingTerms/ColumnLattice.lean/12-exists_int_eq_sum_re.md#frag-848c9c37) · `src/New/Spanning/RemainingTerms/ColumnLattice.lean`
+- [`theta_homSlice_rho_ratMap`](../../../Weil/DualPair/ThetaIntegrals.lean/06-theta_homSlice_rho_ratMap.md#frag-eeab63e3) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [`unipotentChar_of_mem_Gamma`](../../../Weil/Periods/Equivariant.lean/20-unipotentChar_of_mem_Gamma.md#frag-689a4046) · `src/Lib/Weil/Periods/Equivariant.lean`
 - [`prod_wave_simpleRootSum_ratToInf`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/15-prod_wave_simpleRootSum_ratToInf.md#frag-c6883921) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`theta_homSlice_rho_ratMap`](../../../Weil/DualPair/ThetaIntegrals.lean/06-theta_homSlice_rho_ratMap.md#frag-eeab63e3) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 <!-- /frag:links -->
 
 <a id="frag-bf92d3b6"></a>

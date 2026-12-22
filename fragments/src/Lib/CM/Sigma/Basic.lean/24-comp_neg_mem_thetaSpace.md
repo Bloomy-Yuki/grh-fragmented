@@ -47,7 +47,7 @@ content_hash: 483277ae0470
 ## 1 · `comp_neg_mem_thetaSpace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8bf9734b231e noted=8bf9734b231e -->

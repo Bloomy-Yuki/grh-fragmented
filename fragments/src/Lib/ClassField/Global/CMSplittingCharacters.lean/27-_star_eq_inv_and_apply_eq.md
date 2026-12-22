@@ -53,7 +53,7 @@ content_hash: 2dc82eea25f3
 ## 1 · `υ_star_eq_inv_and_apply_eq` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2f5fd264a34b noted=2f5fd264a34b -->

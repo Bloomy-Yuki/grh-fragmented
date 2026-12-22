@@ -56,7 +56,7 @@ content_hash: eccaf135464e
 ## 1 · `prod_wave_eq_star_unipotentChar` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b1cf6f37d3fd noted=b1cf6f37d3fd -->

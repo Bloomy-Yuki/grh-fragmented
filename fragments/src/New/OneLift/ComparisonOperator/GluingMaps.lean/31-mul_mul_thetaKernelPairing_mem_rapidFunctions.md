@@ -57,7 +57,7 @@ content_hash: f137ea2eba61
 ## 1 · `mul_mul_thetaKernelPairing_mem_rapidFunctions` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1e523e3cecf8 noted=1e523e3cecf8 -->

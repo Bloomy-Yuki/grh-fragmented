@@ -39,17 +39,17 @@ content_hash: 8008e9486adf
 - [`CMBase`](../../Uniformisation/AdelicFrames.lean/02-CMBase.md#frag-92afa7d9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
-- [`isSignedFrame_iff_hasSignType`](47-isSignedFrame_iff_hasSignType.md#frag-2808f599)
-- [`prod_reflectionSigns`](45-prod_reflectionSigns.md#frag-6557b833)
-- [`finsum_markedTerm_eq_of_irreducible`](49-finsum_markedTerm_eq_of_irreducible.md#frag-997842bb)
 - [`reflectionSigns_false`](44-reflectionSigns_false.md#frag-f8a37e2b)
+- [`prod_reflectionSigns`](45-prod_reflectionSigns.md#frag-6557b833)
+- [`isSignedFrame_iff_hasSignType`](47-isSignedFrame_iff_hasSignType.md#frag-2808f599)
+- [`finsum_markedTerm_eq_of_irreducible`](49-finsum_markedTerm_eq_of_irreducible.md#frag-997842bb)
 <!-- /frag:links -->
 
 <a id="frag-6baab611"></a>
 ## 1 · `reflectionSigns` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4695488516d3 noted=4695488516d3 -->

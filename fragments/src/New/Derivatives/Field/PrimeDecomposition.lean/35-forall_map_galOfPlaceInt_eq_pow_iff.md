@@ -52,10 +52,10 @@ content_hash: 8e97377d3e75
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`natCast_eq_neg_one_of_star_eq`](52-natCast_eq_neg_one_of_star_eq.md#frag-6fe7f89f)
 - [`map_galOfPlaceInt_eq_pow_iff_eq_frobElem_pow`](38-map_galOfPlaceInt_eq_pow_iff_eq_frobElem_pow.md#frag-7907a5e8)
-- [`norm_pow_sub_conj_partner_le`](../../FormalGroup/ThetaProducts.lean/07-norm_pow_sub_conj_partner_le.md#frag-c30514cc) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`natCast_dvd_pow_sub_galOfPlaceInt_star`](49-natCast_dvd_pow_sub_galOfPlaceInt_star.md#frag-fc5c5577)
+- [`natCast_eq_neg_one_of_star_eq`](52-natCast_eq_neg_one_of_star_eq.md#frag-6fe7f89f)
+- [`norm_pow_sub_conj_partner_le`](../../FormalGroup/ThetaProducts.lean/07-norm_pow_sub_conj_partner_le.md#frag-c30514cc) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 <!-- /frag:links -->
 
 <a id="frag-65e6ae71"></a>

@@ -54,8 +54,8 @@ content_hash: 7279ed54a709
 - [`tsum_classCutoff_eq_one`](08-tsum_classCutoff_eq_one.md#frag-2715efd1)
 
 **Used by:**
-- [`tsum_classCutoff_mul_inv_pow_le`](../AmplitudeSums.lean/13-tsum_classCutoff_mul_inv_pow_le.md#frag-233c7f82) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 - [`tsum_schurWeight_fibre_le`](../../RemainingTerms/SchurOrbit.lean/19-tsum_schurWeight_fibre_le.md#frag-2f13a687) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`tsum_classCutoff_mul_inv_pow_le`](../AmplitudeSums.lean/13-tsum_classCutoff_mul_inv_pow_le.md#frag-233c7f82) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-1726fc24"></a>

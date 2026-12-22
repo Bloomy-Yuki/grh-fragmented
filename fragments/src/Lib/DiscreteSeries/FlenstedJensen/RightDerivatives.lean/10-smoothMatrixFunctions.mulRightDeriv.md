@@ -47,7 +47,7 @@ content_hash: 9263b1b52e5b
 ## 1 · `smoothMatrixFunctions.mulRightDeriv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7cefd1db31e5 noted=7cefd1db31e5 -->

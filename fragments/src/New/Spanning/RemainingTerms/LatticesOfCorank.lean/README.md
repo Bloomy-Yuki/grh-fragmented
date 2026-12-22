@@ -41,7 +41,7 @@
 | 29 | [`mul_rootDiscr_pow_le_tailScale_pow_div`](29-mul_rootDiscr_pow_le_tailScale_pow_div.md) | lemma | 785–813 | — | — | ⬜ | *not described yet* |
 | 30 | [`sum_discriminant_inv_le`](30-sum_discriminant_inv_le.md) | theorem | 816–880 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FramesOverLattice.lean](../FramesOverLattice.lean/README.md) · [Climbing.lean](../../Unfolding/Climbing.lean/README.md)
+**Uses files:** [`src/New/Spanning/RemainingTerms/FramesOverLattice.lean`](../FramesOverLattice.lean/README.md) · [`src/New/Spanning/Unfolding/Climbing.lean`](../../Unfolding/Climbing.lean/README.md)
 
-**Used by files:** [Count.lean](../Count.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/Count.lean`](../Count.lean/README.md)
 <!-- /frag:index -->

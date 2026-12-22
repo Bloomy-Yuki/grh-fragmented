@@ -45,10 +45,10 @@ content_hash: e4682d67ec41
 - [`isOpen_stdLattice`](14-isOpen_stdLattice-and-2-more.md#frag-c497f194)
 
 **Used by:**
-- [`_root_.New.Space.mem_range_schrodingerCombination`](../../MixedModel/SchwartzBruhat.lean/26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-325198f3) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
-- [`boxIndicator_eq_integral_selfDualAddChar`](../VacuumProjections.lean/27-boxIndicator_eq_integral_selfDualAddChar.md#frag-52601538) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`isVacuum_finVac`](22-isVacuum_finVac.md#frag-8009b44b)
+- [`boxIndicator_eq_integral_selfDualAddChar`](../VacuumProjections.lean/27-boxIndicator_eq_integral_selfDualAddChar.md#frag-52601538) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`fourier_boxIndicator`](../../MixedModel/NamedData.lean/10-fourier_boxIndicator.md#frag-b6e2e593) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`_root_.New.Space.mem_range_schrodingerCombination`](../../MixedModel/SchwartzBruhat.lean/26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-325198f3) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 <!-- /frag:links -->
 
 <a id="frag-3e9c164e"></a>

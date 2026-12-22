@@ -55,11 +55,11 @@ content_hash: 9c097d1606f7
 - [`inv_mul_apply_of_isHodgeTateFrame`](10-inv_mul_apply_of_isHodgeTateFrame.md#frag-3ec47f31)
 
 **Used by:**
-- [`IsPotentiallyCrystalline.sum_jump_eq_jump_overZp`](30-IsPotentiallyCrystalline.sum_jump_eq_jump_overZp.md#frag-006bc566)
 - [`crysCocycles.eventually_eq_pow_smul`](../../BlochKato.lean/10-crysCocycles.eventually_eq_pow_smul.md#frag-49df9d71) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`IsPotentiallyCrystalline.exists_hasJumps`](14-IsPotentiallyCrystalline.exists_hasJumps.md#frag-6d153f70)
-- [`New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame`](../../Limit/TraceLimit.lean/04-New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame.md#frag-d7fc7db0) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`jump_eq_of_pairing`](20-jump_eq_of_pairing.md#frag-fcc3ebea)
+- [`IsPotentiallyCrystalline.sum_jump_eq_jump_overZp`](30-IsPotentiallyCrystalline.sum_jump_eq_jump_overZp.md#frag-006bc566)
+- [`New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame`](../../Limit/TraceLimit.lean/04-New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame.md#frag-d7fc7db0) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-8ff0385f"></a>

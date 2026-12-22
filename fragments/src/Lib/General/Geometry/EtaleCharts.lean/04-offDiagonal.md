@@ -40,22 +40,22 @@ content_hash: 67bd1f0a3eb2
 - [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../../../Cohomology/Hodge/FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-0058d610) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`offPoints_whisker_le_preimage_scaledGraph`](../../../Cohomology/Hodge/FixedPointFormula.lean/16-offPoints_whisker_le_preimage_scaledGraph.md#frag-4091f7ca) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`EtaleChart.subsingleton_hodgeH_offDiagonal`](../../../Cohomology/Hodge/DiagonalClass.lean/03-EtaleChart.subsingleton_hodgeH_offDiagonal.md#frag-41629b89) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
-- [`exists_isLocalSymbol_of_charts_near_diagonal`](../../../Cohomology/Hodge/DiagonalClass.lean/06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-50b9f275) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
-- [`mem_offDiagonal_of_ne`](19-mem_offDiagonal_of_ne.md#frag-72158cfe)
+- [`EtaleChart.subsingleton_hodgeH_offDiagonal`](../../../Cohomology/Hodge/DiagonalClass.lean/03-EtaleChart.subsingleton_hodgeH_offDiagonal.md#frag-db793e71) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
 - [`IsDiagonalSymbolOn`](../../../Cohomology/Hodge/DiagonalClass.lean/04-IsDiagonalSymbolOn.md#frag-76ed3d5f) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
-- [`isOpenSubfunctor_offDiagonal`](18-isOpenSubfunctor_offDiagonal.md#frag-88b6e9de)
+- [`exists_isLocalSymbol_of_charts_near_diagonal`](../../../Cohomology/Hodge/DiagonalClass.lean/06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-5cb24637) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
 - [`exists_diagonal_class`](../../../Cohomology/Hodge/DiagonalClass.lean/07-exists_diagonal_class.md#frag-b7bd1a5f) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
+- [`offPoints_whisker_le_preimage_scaledGraph`](../../../Cohomology/Hodge/FixedPointFormula.lean/16-offPoints_whisker_le_preimage_scaledGraph.md#frag-4091f7ca) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../../../Cohomology/Hodge/FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-0058d610) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`exists_diagonal_local_terms`](../../../Cohomology/Hodge/FixedPointFormula.lean/19-exists_diagonal_local_terms.md#frag-fa4036e3) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`isOpenSubfunctor_offDiagonal`](18-isOpenSubfunctor_offDiagonal.md#frag-88b6e9de)
+- [`mem_offDiagonal_of_ne`](19-mem_offDiagonal_of_ne.md#frag-72158cfe)
 <!-- /frag:links -->
 
 <a id="frag-445835a1"></a>
 ## 1 · `offDiagonal` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=448855399d91 noted=448855399d91 -->

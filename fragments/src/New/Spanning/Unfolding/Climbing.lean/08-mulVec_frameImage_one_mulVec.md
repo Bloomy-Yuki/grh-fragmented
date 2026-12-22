@@ -43,15 +43,15 @@ content_hash: 6fcfab8f8c6f
 
 **Used by:**
 - [`reducedImage_besselH_le_vectorFixer`](09-reducedImage_besselH_le_vectorFixer.md#frag-423db702)
-- [`vecMul_frameImage_dotProduct_cons_init_eq_of_agrees`](50-vecMul_frameImage_dotProduct_cons_init_eq_of_agrees.md#frag-e0c72c07)
 - [`meetsAt_of_mem_vectorFixer`](11-meetsAt_of_mem_vectorFixer.md#frag-f7ffc68c)
+- [`vecMul_frameImage_dotProduct_cons_init_eq_of_agrees`](50-vecMul_frameImage_dotProduct_cons_init_eq_of_agrees.md#frag-e0c72c07)
 <!-- /frag:links -->
 
 <a id="frag-06907188"></a>
 ## 1 · `mulVec_frameImage_one_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0a3efad985ad noted=0a3efad985ad -->

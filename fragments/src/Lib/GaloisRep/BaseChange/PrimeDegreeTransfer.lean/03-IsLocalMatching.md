@@ -49,16 +49,16 @@ content_hash: cce07d8897ce
 
 **Used by:**
 - [`isLocalMatching_proIwahori`](../IwahoriEigenforms.lean/21-isLocalMatching_proIwahori.md#frag-02f0278d) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`isLocalMatching_empty`](04-isLocalMatching_empty.md#frag-f0e1f4b5)
 - [`exists_isWeakBaseChange_of_matching`](28-exists_isWeakBaseChange_of_matching.md#frag-74c118c6)
 - [`isLocalMatching_shintani`](../ShintaniLift.lean/08-isLocalMatching_shintani.md#frag-e036896f) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
-- [`isLocalMatching_empty`](04-isLocalMatching_empty.md#frag-f0e1f4b5)
 <!-- /frag:links -->
 
 <a id="frag-d92ba5f9"></a>
 ## 1 · `IsLocalMatching` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c314b3f8da24 noted=c314b3f8da24 -->

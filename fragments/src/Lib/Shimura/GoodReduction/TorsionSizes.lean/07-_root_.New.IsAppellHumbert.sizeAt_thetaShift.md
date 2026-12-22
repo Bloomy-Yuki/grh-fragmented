@@ -48,7 +48,7 @@ content_hash: a491f16e1ee1
 ## 1 · `_root_.New.IsAppellHumbert.sizeAt_thetaShift` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e525f922314c noted=e525f922314c -->

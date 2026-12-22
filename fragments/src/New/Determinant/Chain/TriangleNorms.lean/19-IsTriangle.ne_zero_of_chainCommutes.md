@@ -43,8 +43,8 @@ content_hash: ba36d71f5c06
 - [`IsTriangle.eq_zero_of_weightedChain_eq_zero`](18-IsTriangle.eq_zero_of_weightedChain_eq_zero.md#frag-e9f75514)
 
 **Used by:**
-- [`IsTriangle.inner_weightedChain_succ`](21-IsTriangle.inner_weightedChain_succ.md#frag-2666adaf)
 - [`IsTriangle.ne_zero_of_squareCommutes`](20-IsTriangle.ne_zero_of_squareCommutes.md#frag-9ff6e8fe)
+- [`IsTriangle.inner_weightedChain_succ`](21-IsTriangle.inner_weightedChain_succ.md#frag-2666adaf)
 <!-- /frag:links -->
 
 <a id="frag-037752ec"></a>

@@ -40,16 +40,16 @@ content_hash: 6b28d413292c
 
 **Used by:**
 - [`contraction_ι_mul`](20-contraction_-_mul.md#frag-77e74623)
-- [`scaleModule_comp_contractionPow`](../Map.lean/14-scaleModule_comp_contractionPow.md#frag-b9e579d8) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`contraction_mul`](21-contraction_mul.md#frag-c3776bcf)
 - [`contractionCocycle`](../Map.lean/10-contractionCocycle.md#frag-fb36739c) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`scaleModule_comp_contractionPow`](../Map.lean/14-scaleModule_comp_contractionPow.md#frag-b9e579d8) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-99ea654b"></a>
 ## 1 · `exteriorMapSnd` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=da2b0cb3a8fb noted=da2b0cb3a8fb -->

@@ -44,17 +44,17 @@ content_hash: 728e6fcd3e62
 - [`rowValue`](09-rowValue.md#frag-1579292a)
 
 **Used by:**
-- [`exists_unit_rows_mem_tiedRows`](45-exists_unit_rows_mem_tiedRows.md#frag-112a39c7)
-- [`exists_mem_fittingIdeal_character`](42-exists_mem_fittingIdeal_character.md#frag-314c96c9)
-- [`isCharacterCocycle_of_tiedRows`](39-isCharacterCocycle_of_tiedRows.md#frag-c9971387)
 - [`exists_tiedRows_addVal_det_le`](38-exists_tiedRows_addVal_det_le.md#frag-eb979348)
+- [`isCharacterCocycle_of_tiedRows`](39-isCharacterCocycle_of_tiedRows.md#frag-c9971387)
+- [`exists_mem_fittingIdeal_character`](42-exists_mem_fittingIdeal_character.md#frag-314c96c9)
+- [`exists_unit_rows_mem_tiedRows`](45-exists_unit_rows_mem_tiedRows.md#frag-112a39c7)
 <!-- /frag:links -->
 
 <a id="frag-550c8a2a"></a>
 ## 1 · `coordRows_gen_sub_single_mem_tiedRows` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a910746c35cb noted=a910746c35cb -->

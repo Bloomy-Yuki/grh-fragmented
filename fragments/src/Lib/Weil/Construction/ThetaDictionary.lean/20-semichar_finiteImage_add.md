@@ -54,8 +54,8 @@ content_hash: aef82555a9f7
 - [`semichar_add`](../FiniteMultiplier.lean/17-semichar_add.md#frag-b7bfad6f) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
-- [`exists_semichar_finiteImage_eq_neg_one_zpow`](28-exists_semichar_finiteImage_eq_neg_one_zpow.md#frag-45c4f249)
 - [`signedShift_add`](21-signedShift_add.md#frag-6397d64d)
+- [`exists_semichar_finiteImage_eq_neg_one_zpow`](28-exists_semichar_finiteImage_eq_neg_one_zpow.md#frag-45c4f249)
 - [`isAppellHumbert_realLattice`](38-isAppellHumbert_realLattice.md#frag-c64c1408)
 <!-- /frag:links -->
 

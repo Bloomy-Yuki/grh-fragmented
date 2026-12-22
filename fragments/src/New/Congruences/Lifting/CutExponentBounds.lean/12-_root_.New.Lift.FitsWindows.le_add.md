@@ -46,7 +46,7 @@ content_hash: 167626f4eace
 ## 1 · `_root_.New.Lift.FitsWindows.le_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=338e656242c1 noted=338e656242c1 -->

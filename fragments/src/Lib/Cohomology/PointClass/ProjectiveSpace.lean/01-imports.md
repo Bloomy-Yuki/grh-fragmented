@@ -35,16 +35,16 @@ content_hash: 3465eb15b400
 <!-- frag:links -->
 **Source:** [`src/Lib/Cohomology/PointClass/ProjectiveSpace.lean` L2–50](../../../../../../src/Lib/Cohomology/PointClass/ProjectiveSpace.lean#L2-L50) · **File overview:** [ProjectiveSpace.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Cohomology/PointClass/NoetherNormalization.lean`](../NoetherNormalization.lean/README.md)
+- [`src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-43c8349c"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=81224c43b8f2 noted=81224c43b8f2 -->
@@ -56,10 +56,7 @@ import Lib.PadicComparison.Primitive.PeriodCoefficients
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-d9378e11"></a>

@@ -38,15 +38,15 @@ content_hash: 0c13dc511b5c
 **Depends on:**
 - [`FinComplexSpace`](../../ComplexTheta/AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Shimura/GoodReduction/TorsionSizes.lean`](../TorsionSizes.lean/README.md)
+- [`src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`](../../Uniformisation/HolomorphicFamilies.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-39ca9e57"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=039f92fad59a noted=039f92fad59a -->
@@ -58,10 +58,7 @@ import Lib.Shimura.Uniformisation.HolomorphicFamilies
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-eb0dcab2"></a>

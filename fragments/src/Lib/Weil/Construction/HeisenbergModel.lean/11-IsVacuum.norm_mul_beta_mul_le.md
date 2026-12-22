@@ -40,17 +40,17 @@ content_hash: 687f21cab1a2
 - [`IsVacuum.norm_beta_mul_le_one`](10-moveBy_one-and-1-more.md#frag-1e0d8cbe)
 
 **Used by:**
-- [`continuous`](17-continuous.md#frag-6b163969)
-- [`norm_apply_le`](16-norm_apply_le.md#frag-99efa966)
-- [`instance : CompleteSpace he.Model`](29-instance-CompleteSpace-he.Model.md#frag-b2ca788d)
 - [`IsVacuum.integrable_mul_kernel`](12-IsVacuum.integrable_mul_kernel.md#frag-ce426cc9)
+- [`norm_apply_le`](16-norm_apply_le.md#frag-99efa966)
+- [`continuous`](17-continuous.md#frag-6b163969)
+- [`instance : CompleteSpace he.Model`](29-instance-CompleteSpace-he.Model.md#frag-b2ca788d)
 <!-- /frag:links -->
 
 <a id="frag-909a97a8"></a>
 ## 1 · `IsVacuum.norm_mul_beta_mul_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6f8b54285a50 noted=6f8b54285a50 -->

@@ -48,7 +48,7 @@ content_hash: 790d21adc494
 ## 1 · `IsOpenSubfunctor.whisker_restrictAlg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ee602402abde noted=ee602402abde -->

@@ -44,10 +44,10 @@ content_hash: f64772bfe892
 - [`sum_app_apply`](../Basic.lean/56-sum_app_apply.md#frag-6a3eef7d) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`symbolClass_succ`](../../Hodge/GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`boundaryFromCoker_comp_π`, `shortExact_boundaryFromCoker_π`](09-boundaryFromCoker_comp_-and-1-more.md#frag-6e655b2c)
 - [`map_cocycleClass`](15-map_cocycleClass.md#frag-b37964c9)
 - [`symbolClass_one`](../../Hodge/GrothendieckSymbol.lean/23-symbolClass_one.md#frag-dc6946d4) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`symbolClass_succ`](../../Hodge/GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 <!-- /frag:links -->
 
 <a id="frag-818ad8bf"></a>

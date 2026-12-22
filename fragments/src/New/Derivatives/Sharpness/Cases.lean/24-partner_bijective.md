@@ -49,7 +49,7 @@ content_hash: ae72fececb7e
 ## 1 · `partner_bijective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6086b2071663 noted=6086b2071663 -->

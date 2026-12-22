@@ -35,16 +35,19 @@ content_hash: 268d0bc0433e
 <!-- frag:links -->
 **Source:** [`src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean` L2–70](../../../../../../src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean#L2-L70) · **File overview:** [JetConjugatesAndBounds.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/README.md)
+- [`src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/README.md)
+- [`src/Lib/Weil/DualPair/GaloisLaw.lean`](../../../../Lib/Weil/DualPair/GaloisLaw.lean/README.md)
+- [`src/New/Derivatives/Vacuum/ShortVectors.lean`](../../../Derivatives/Vacuum/ShortVectors.lean/README.md)
+- [`src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`](../../Seesaw/AdmissibleCombinations.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-1ecd4f67"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e59c505978aa noted=e59c505978aa -->
@@ -59,10 +62,7 @@ import New.UpperBound.Seesaw.AdmissibleCombinations
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-3120e783"></a>

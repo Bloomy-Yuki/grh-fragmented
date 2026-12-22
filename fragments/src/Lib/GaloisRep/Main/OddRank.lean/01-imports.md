@@ -44,15 +44,15 @@ content_hash: 6423d3e230a8
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216) · `src/Lib/ClassField/Grunwald.lean`
 - [`_root_.New.GalRep`](../LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`](../../BaseChange/PrimeDegreeTransfer.lean/README.md)
+- [`src/Lib/GaloisRep/Main/SplitCase.lean`](../SplitCase.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-9746ef17"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a766190960d noted=3a766190960d -->
@@ -64,10 +64,7 @@ import Lib.GaloisRep.Main.SplitCase
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-beb569ee"></a>

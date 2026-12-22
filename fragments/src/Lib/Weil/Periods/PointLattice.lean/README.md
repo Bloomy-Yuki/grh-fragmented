@@ -31,7 +31,7 @@
 | 19 | [`exists_inclXFin_eq_of_mulVec_eq`](19-exists_inclXFin_eq_of_mulVec_eq.md) | lemma | 435–475 | — | — | ⬜ | *not described yet* |
 | 20 | [`exists_lattice_inclXFin_mul_eq`](20-exists_lattice_inclXFin_mul_eq.md) | lemma | 478–521 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Grading.lean](../Grading.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Periods/Grading.lean`](../Grading.lean/README.md)
 
-**Used by files:** [GradedLattice.lean](../GradedLattice.lean/README.md) · [LatticeBounds.lean](../LatticeBounds.lean/README.md) · [StringPowers.lean](../StringPowers.lean/README.md) · [Frequency.lean](../../../../New/UpperBound/Seesaw/Frequency.lean/README.md)
+**Used by files:** [`src/Lib/Weil/Periods/GradedLattice.lean`](../GradedLattice.lean/README.md) · [`src/Lib/Weil/Periods/LatticeBounds.lean`](../LatticeBounds.lean/README.md) · [`src/Lib/Weil/Periods/StringPowers.lean`](../StringPowers.lean/README.md) · [`src/New/UpperBound/Seesaw/Frequency.lean`](../../../../New/UpperBound/Seesaw/Frequency.lean/README.md)
 <!-- /frag:index -->

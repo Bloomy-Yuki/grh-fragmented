@@ -60,10 +60,10 @@ content_hash: dfac4d1ddb30
 - [`index_ker_abelianLift_comp_artinMap`](06-index_ker_abelianLift_comp_artinMap.md#frag-992950f9)
 
 **Used by:**
-- [`QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one`](../ExistenceTheorem.lean/32-QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one.md#frag-2bbedee1) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](../../../GaloisRep/BaseChange/GlobalRoot.lean/06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-3311d1ff) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
-- [`isStep_stepField`](../../Grunwald.lean/15-isStep_stepField.md#frag-42c9851a) · `src/Lib/ClassField/Grunwald.lean`
 - [`exists_sign_eq_principalIdele_mul_adeleNorm`](../CMSplittingCharacters.lean/11-exists_sign_eq_principalIdele_mul_adeleNorm.md#frag-678fea0b) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one`](../ExistenceTheorem.lean/32-QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one.md#frag-2bbedee1) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`isStep_stepField`](../../Grunwald.lean/15-isStep_stepField.md#frag-42c9851a) · `src/Lib/ClassField/Grunwald.lean`
+- [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](../../../GaloisRep/BaseChange/GlobalRoot.lean/06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-3311d1ff) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 <!-- /frag:links -->
 
 <a id="frag-23aa0401"></a>

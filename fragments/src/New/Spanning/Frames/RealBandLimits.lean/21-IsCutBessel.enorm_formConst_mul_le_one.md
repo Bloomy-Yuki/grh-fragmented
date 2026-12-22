@@ -50,7 +50,7 @@ content_hash: 6fc6db4d9aa1
 ## 1 · `IsCutBessel.enorm_formConst_mul_le_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=56f02d441564 noted=56f02d441564 -->

@@ -42,15 +42,15 @@ content_hash: 4c8a4db0b4ce
 - [`mem_centrePrime`](../../ClassField/Places/ValuationSubrings.lean/04-mem_centrePrime.md#frag-249c5bcd) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
-- [`gaussSum_add_sub_gaussSum_mem_centrePrime_of_nsmul_eq_zero`](14-gaussSum_add_sub_gaussSum_mem_centrePrime_of_nsmul_eq_zero.md#frag-b79fedb1)
 - [`stickelberger`](07-stickelberger.md#frag-b8a9fa44)
+- [`gaussSum_add_sub_gaussSum_mem_centrePrime_of_nsmul_eq_zero`](14-gaussSum_add_sub_gaussSum_mem_centrePrime_of_nsmul_eq_zero.md#frag-b79fedb1)
 <!-- /frag:links -->
 
 <a id="frag-cf933f9f"></a>
 ## 1 · `mk_centrePrime_eq_one_of_pow_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a778d8226f4c noted=a778d8226f4c -->

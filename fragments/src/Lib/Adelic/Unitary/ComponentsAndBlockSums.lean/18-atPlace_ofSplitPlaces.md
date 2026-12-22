@@ -45,10 +45,10 @@ content_hash: 33cac25df533
 - [`Gf.atPlace`](../Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
+- [`SplitTameChar.exists_atPlaces_eq`](../../../ClassField/HeckeCharacter/TameModulus.lean/09-SplitTameChar.exists_atPlaces_eq.md#frag-b9349450) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`Rows.exists_reductionGL_eq`](../../../ClassField/HeckeCharacter/TameModulus.lean/11-Rows.exists_reductionGL_eq.md#frag-7dc1eb3f) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`IsMarked.map_ofSplitPlaces_neighborDiagonal`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/11-IsMarked.map_ofSplitPlaces_neighborDiagonal.md#frag-963a1028) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`atPlaces_embedGL`](../../../../New/UpperBound/Objects/Columns.lean/08-atPlaces_embedGL.md#frag-a23117dc) · `src/New/UpperBound/Objects/Columns.lean`
-- [`SplitTameChar.exists_atPlaces_eq`](../../../ClassField/HeckeCharacter/TameModulus.lean/09-SplitTameChar.exists_atPlaces_eq.md#frag-b9349450) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`atPlace_embedGL_diagN`](../../../../New/UpperBound/Objects/Columns.lean/09-atPlace_embedGL_diagN.md#frag-ef6e5cf3) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 

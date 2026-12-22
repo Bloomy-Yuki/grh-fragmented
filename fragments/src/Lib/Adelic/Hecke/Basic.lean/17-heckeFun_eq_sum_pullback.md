@@ -41,9 +41,9 @@ content_hash: d9c9f02386e0
 - [`heckeFun_eq_sum`](16-heckeFun_eq_sum.md#frag-9a838135)
 
 **Used by:**
-- [`IsHeckeFunction.heckeFun_adjoint`](../../../General/LinearAlgebra/IntegralLattices.lean/18-IsHeckeFunction.heckeFun_adjoint.md#frag-2b3eb180) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`heckeFun_comp`](18-heckeFun_comp.md#frag-93c42d30)
 - [`heckeFun_comp_inv_mul`](20-heckeFun_comp_inv_mul.md#frag-96de0355)
+- [`IsHeckeFunction.heckeFun_adjoint`](../../../General/LinearAlgebra/IntegralLattices.lean/18-IsHeckeFunction.heckeFun_adjoint.md#frag-2b3eb180) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`heckeSplit_apply_rep`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/26-heckeSplit_apply_rep.md#frag-a33c8026) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 <!-- /frag:links -->
 

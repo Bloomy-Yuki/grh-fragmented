@@ -47,7 +47,7 @@ content_hash: 031c0b040f8c
 ## 1 · `IsNoetherNormalization.GaloisClosure` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8e222c7210e6 noted=8e222c7210e6 -->

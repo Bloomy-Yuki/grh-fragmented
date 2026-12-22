@@ -41,8 +41,8 @@ content_hash: 4ff8220bc563
 - [`deltaFun_apply`](13-deltaFun_apply.md#frag-688d09cc)
 
 **Used by:**
-- [`classSum_deltaForm`](22-classSum_deltaForm.md#frag-0b8b1aa6)
 - [`sum_deltaForm_apply_rep`](18-sum_deltaForm_apply_rep.md#frag-1bde7394)
+- [`classSum_deltaForm`](22-classSum_deltaForm.md#frag-0b8b1aa6)
 - [`Rows.weylGauge_deltaForm_le`](../PAdicGauge.lean/14-Rows.weylGauge_deltaForm_le.md#frag-33493547) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`Rows.weylNormSq_deltaForm_le`](../PAdicGauge.lean/15-Rows.weylNormSq_deltaForm_le.md#frag-5fdfb9fc) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 <!-- /frag:links -->
@@ -51,7 +51,7 @@ content_hash: 4ff8220bc563
 ## 1 · `deltaForm_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=da2af0fd8c3d noted=da2af0fd8c3d -->

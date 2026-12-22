@@ -44,8 +44,8 @@ content_hash: 16d7a81182a5
 - [`polyAction`](02-polyAction.md#frag-60c39099)
 
 **Used by:**
-- [`isCharacterCocycle_of_tiedRows`](39-isCharacterCocycle_of_tiedRows.md#frag-c9971387)
 - [`exists_tiedRows_addVal_det_le`](38-exists_tiedRows_addVal_det_le.md#frag-eb979348)
+- [`isCharacterCocycle_of_tiedRows`](39-isCharacterCocycle_of_tiedRows.md#frag-c9971387)
 <!-- /frag:links -->
 
 <a id="frag-72885590"></a>

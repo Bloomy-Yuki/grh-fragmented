@@ -25,7 +25,7 @@
 | 13 | [Short theorems: `contDiff_conj`, `contDiff_matrix_mul`, `contDiff_conjTranspose`](13-contDiff_conj-and-2-more.md) | theorems | 256–275 | — | — | ⬜ | *not described yet* |
 | 14 | [`contDiff_matrix_exp`](14-contDiff_matrix_exp.md) | lemma | 278–296 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../../../CM/Sigma/Basic.lean/README.md)
+**Uses files:** [`src/Lib/CM/Sigma/Basic.lean`](../../../CM/Sigma/Basic.lean/README.md)
 
-**Used by files:** [SmoothWitt.lean](../../../Adelic/Witt/SmoothWitt.lean/README.md) · [ThetaSections.lean](../../../CM/Sigma/ThetaSections.lean/README.md) · [HighestVectorExtension.lean](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/README.md) · [FockSections.lean](../../../Weil/MixedModel/FockSections.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Witt/SmoothWitt.lean`](../../../Adelic/Witt/SmoothWitt.lean/README.md) · [`src/Lib/CM/Sigma/ThetaSections.lean`](../../../CM/Sigma/ThetaSections.lean/README.md) · [`src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/README.md) · [`src/Lib/Weil/MixedModel/FockSections.lean`](../../../Weil/MixedModel/FockSections.lean/README.md)
 <!-- /frag:index -->

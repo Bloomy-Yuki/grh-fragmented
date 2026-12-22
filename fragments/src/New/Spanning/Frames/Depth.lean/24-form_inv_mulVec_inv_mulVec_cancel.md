@@ -51,7 +51,7 @@ content_hash: 8027b3c40322
 ## 1 · `form_inv_mulVec_inv_mulVec_cancel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9340c03f560d noted=9340c03f560d -->

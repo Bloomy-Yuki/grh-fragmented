@@ -40,8 +40,8 @@ content_hash: cb0be118a79e
 
 **Used by:**
 - [`bijective_γ_smul_sub`](28-bijective_-_smul_sub-and-1-more.md#frag-03ad975f)
-- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-951cbcb4) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 - [`cocycle_eq_zero_of_sahGroup`](30-cocycle_eq_zero_of_sahGroup.md#frag-b0c7947f)
+- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-951cbcb4) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-8eebfff2"></a>

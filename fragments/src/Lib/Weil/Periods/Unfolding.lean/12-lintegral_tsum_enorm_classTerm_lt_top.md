@@ -55,7 +55,7 @@ content_hash: 519b9912251e
 ## 1 · `lintegral_tsum_enorm_classTerm_lt_top` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8c4dcea0f1d3 noted=8c4dcea0f1d3 -->

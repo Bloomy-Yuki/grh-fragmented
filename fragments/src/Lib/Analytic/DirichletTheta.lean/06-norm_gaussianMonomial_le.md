@@ -39,9 +39,9 @@ content_hash: 43cf9be6bc37
 - [`gaussianMonomial`](02-gaussianMonomial-and-3-more.md#frag-bd853694)
 
 **Used by:**
-- [`exists_abs_gaussianMonomial_le_rpow`](../QuadraticTwist.lean/15-exists_abs_gaussianMonomial_le_rpow.md#frag-16fd31a3) · `src/Lib/Analytic/QuadraticTwist.lean`
-- [`gaussianMellin_differentiableOn_and_bdd`](17-gaussianMellin_differentiableOn_and_bdd.md#frag-9a48d5bd)
 - [`summable_and_norm_gaussianTheta_le`](07-summable_and_norm_gaussianTheta_le.md#frag-e6d18337)
+- [`gaussianMellin_differentiableOn_and_bdd`](17-gaussianMellin_differentiableOn_and_bdd.md#frag-9a48d5bd)
+- [`exists_abs_gaussianMonomial_le_rpow`](../QuadraticTwist.lean/15-exists_abs_gaussianMonomial_le_rpow.md#frag-16fd31a3) · `src/Lib/Analytic/QuadraticTwist.lean`
 <!-- /frag:links -->
 
 <a id="frag-7be5dffa"></a>

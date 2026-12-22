@@ -51,7 +51,7 @@ content_hash: b623baefe3de
 ## 1 · `theta_vacElem_of_isEmpty` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=158cad9f6eb1 noted=158cad9f6eb1 -->

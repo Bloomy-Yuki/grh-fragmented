@@ -46,7 +46,7 @@ content_hash: c4eaf4dd1725
 ## 1 · `instance : Away (p : OC) ℂ_[p]` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a4f1cb402cf1 noted=a4f1cb402cf1 -->

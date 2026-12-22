@@ -38,15 +38,15 @@ content_hash: 2623a69dbf58
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`frobContraction_evalAtOne`](../AveragingMap.lean/12-frobContraction_evalAtOne.md#frag-0c4103fb) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
 - [`tensorDual_evalAtOne`](../AveragingMap.lean/06-tensorDual_evalAtOne.md#frag-1488d12f) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`frobContraction_evalAtOne`](../AveragingMap.lean/12-frobContraction_evalAtOne.md#frag-0c4103fb) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
 - [`partialAverage`](../AveragingMap.lean/21-partialAverage.md#frag-16258e77) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`trace_dualOperator_monomial`](27-trace_dualOperator_monomial.md#frag-33d5675b)
-- [`sum_trace_dualOperator`](49-sum_trace_dualOperator.md#frag-43a4dfaf)
-- [`evalAtOne_conjSubst`](12-evalAtOne_conjSubst.md#frag-4a34fea0)
-- [`evalAtOne_apply`](11-evalAtOne_apply.md#frag-5d5014c7)
-- [`IsAverage`](16-IsAverage.md#frag-75d92545)
 - [`pow_dvd_pairing_partialAverage_insert_sub`](../AveragingMap.lean/24-pow_dvd_pairing_partialAverage_insert_sub.md#frag-95d4881e) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`evalAtOne_apply`](11-evalAtOne_apply.md#frag-5d5014c7)
+- [`evalAtOne_conjSubst`](12-evalAtOne_conjSubst.md#frag-4a34fea0)
+- [`IsAverage`](16-IsAverage.md#frag-75d92545)
+- [`trace_dualOperator_monomial`](27-trace_dualOperator_monomial.md#frag-33d5675b)
+- [`sum_trace_dualOperator`](49-sum_trace_dualOperator.md#frag-7937b3c0)
 - [`exists_isAverage`](50-exists_isAverage.md#frag-a092bc88)
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: 2623a69dbf58
 ## 1 · `evalAtOne` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=75dc61fcdb09 noted=75dc61fcdb09 -->

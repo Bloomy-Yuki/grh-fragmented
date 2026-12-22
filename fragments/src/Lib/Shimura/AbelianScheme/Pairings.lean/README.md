@@ -27,7 +27,7 @@
 | 15 | [`New.Variety.eq_pull_zero_section`](15-New.Variety.eq_pull_zero_section.md) | lemma | 341–391 | — | — | ⬜ | *not described yet* |
 | 16 | [`New.Variety.pairing_eq_of_fpqc_cover`](16-New.Variety.pairing_eq_of_fpqc_cover.md) | lemma | 394–416 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Defs.lean](../../../Adelic/Unitary/Defs.lean/README.md) · [Basic.lean](../../../Cohomology/Etale/Basic.lean/README.md) · [ProjectiveSpace.lean](../../../General/Geometry/ProjectiveSpace.lean/README.md) · [EmbeddingsAndDifferent.lean](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/README.md) · [Basic.lean](../Basic.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Unitary/Defs.lean`](../../../Adelic/Unitary/Defs.lean/README.md) · [`src/Lib/Cohomology/Etale/Basic.lean`](../../../Cohomology/Etale/Basic.lean/README.md) · [`src/Lib/General/Geometry/ProjectiveSpace.lean`](../../../General/Geometry/ProjectiveSpace.lean/README.md) · [`src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/README.md) · [`src/Lib/Shimura/AbelianScheme/Basic.lean`](../Basic.lean/README.md)
 
-**Used by files:** [ThetaGroup.lean](../../ThetaGroup.lean/README.md) · [AppellHumbert.lean](../../Uniformisation/AppellHumbert.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/ThetaGroup.lean`](../../ThetaGroup.lean/README.md) · [`src/Lib/Shimura/Uniformisation/AppellHumbert.lean`](../../Uniformisation/AppellHumbert.lean/README.md)
 <!-- /frag:index -->

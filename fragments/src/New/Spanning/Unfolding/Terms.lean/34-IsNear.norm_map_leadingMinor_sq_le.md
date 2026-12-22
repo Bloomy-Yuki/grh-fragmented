@@ -47,9 +47,9 @@ content_hash: 19127c2b4329
 
 **Used by:**
 - [`IsNear.genIndex_M_mul_leadingMinor_le`](../../RemainingTerms/FrameParts.lean/28-IsNear.genIndex_M_mul_leadingMinor_le.md#frag-30b3fecf) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`IsNear.termDiscNorm_le`](../../RemainingTerms/OrbitSize.lean/04-IsNear.termDiscNorm_le-and-2-more.md#frag-3de2a387) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
 - [`IsNear.genIndex_frameModulus_le`](../../RemainingTerms/FrameParts.lean/30-IsNear.genIndex_frameModulus_le.md#frag-44817a2c) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`IsNear.levelGauge_le`](../../RemainingTerms/Gain.lean/32-IsNear.levelGauge_le.md#frag-a5619866) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`IsNear.termDiscNorm_le`](../../RemainingTerms/OrbitSize.lean/04-IsNear.termDiscNorm_le-and-2-more.md#frag-3de2a387) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-109164ea"></a>

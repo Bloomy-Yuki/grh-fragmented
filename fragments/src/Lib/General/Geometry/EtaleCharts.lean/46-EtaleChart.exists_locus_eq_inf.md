@@ -48,8 +48,8 @@ content_hash: 640022e7134f
 - [`tensorInr`](39-tensorInl-and-1-more.md#frag-56fa5ba4)
 
 **Used by:**
-- [`IsPointSum.map_eq_smul_pointClass`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/46-IsPointSum.map_eq_smul_pointClass.md#frag-0bb748e6) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`exists_isLocalSymbol_of_charts_near_diagonal`](../../../Cohomology/Hodge/DiagonalClass.lean/06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-50b9f275) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
+- [`IsPointSum.map_eq_smul_pointClass`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/46-IsPointSum.map_eq_smul_pointClass.md#frag-0bb748e6) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`IsClosedClass.freeAb_iSup_locus`](54-IsClosedClass.freeAb_iSup_locus.md#frag-d818ee8b)
 <!-- /frag:links -->
 

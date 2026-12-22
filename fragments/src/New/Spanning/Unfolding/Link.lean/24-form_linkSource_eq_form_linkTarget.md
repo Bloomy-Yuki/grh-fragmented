@@ -49,10 +49,10 @@ content_hash: 5497398181cd
 - [`linkMatrix_mulVec`](03-linkMatrix_mulVec.md#frag-49fe6fb9)
 
 **Used by:**
-- [`dotProduct_positiveGram_mulVec_linkIsometry`](39-dotProduct_positiveGram_mulVec_linkIsometry.md#frag-88d92081)
-- [`_root_.New.mem_link_iff_orthogonal`](47-_root_.New.mem_link_iff_orthogonal.md#frag-9e0f8354)
 - [`linkMetric_form_of_mem_link`](../../RemainingTerms/BorderedDeterminant.lean/14-linkMetric_form_of_mem_link.md#frag-a0afe9b1) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`eq_zero_of_linkSource_or_linkTarget_eq_zero`](25-eq_zero_of_linkSource_or_linkTarget_eq_zero.md#frag-bb4a5586)
+- [`dotProduct_positiveGram_mulVec_linkIsometry`](39-dotProduct_positiveGram_mulVec_linkIsometry.md#frag-88d92081)
+- [`_root_.New.mem_link_iff_orthogonal`](47-_root_.New.mem_link_iff_orthogonal.md#frag-9e0f8354)
 <!-- /frag:links -->
 
 <a id="frag-aea68629"></a>

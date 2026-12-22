@@ -40,19 +40,19 @@ content_hash: b48a971871aa
 - [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 
 **Used by:**
-- [`pointsOver_cutOrders_nonempty`](16-pointsOver_cutOrders_nonempty.md#frag-459a5b33)
-- [`SidePairing.isScaledCupCoboundary_any_pattern`](36-SidePairing.isScaledCupCoboundary_any_pattern.md#frag-6b01f173)
-- [`killsCokernel_of_isKillingCut`](14-killsCokernel_of_isKillingCut.md#frag-84f39a70)
-- [`SidePairing.isScaledCupCoboundary_sparse_thick`](30-SidePairing.isScaledCupCoboundary_sparse_thick.md#frag-85e0a805)
-- [`SidePairing.isScaledCupCoboundary_of_cut_windows`](24-SidePairing.isScaledCupCoboundary_of_cut_windows.md#frag-cc5fc41b)
 - [`Letter.IsKillingCut.shift_eq_zero_or_lt`](09-Letter.IsKillingCut.shift_eq_zero_or_lt.md#frag-d5194edd)
+- [`killsCokernel_of_isKillingCut`](14-killsCokernel_of_isKillingCut.md#frag-84f39a70)
+- [`pointsOver_cutOrders_nonempty`](16-pointsOver_cutOrders_nonempty.md#frag-459a5b33)
+- [`SidePairing.isScaledCupCoboundary_of_cut_windows`](24-SidePairing.isScaledCupCoboundary_of_cut_windows.md#frag-cc5fc41b)
+- [`SidePairing.isScaledCupCoboundary_sparse_thick`](30-SidePairing.isScaledCupCoboundary_sparse_thick.md#frag-85e0a805)
+- [`SidePairing.isScaledCupCoboundary_any_pattern`](36-SidePairing.isScaledCupCoboundary_any_pattern.md#frag-6b01f173)
 <!-- /frag:links -->
 
 <a id="frag-35e69e95"></a>
 ## 1 · `Letter.IsKillingCut` — inductive
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=32849bd62c8b noted=32849bd62c8b -->

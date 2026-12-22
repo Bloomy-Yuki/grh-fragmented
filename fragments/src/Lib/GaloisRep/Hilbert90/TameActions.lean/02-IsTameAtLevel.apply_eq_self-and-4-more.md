@@ -44,16 +44,16 @@ content_hash: 7c967acf3b5c
 - [`IsTameAtLevel`](../../BaseChange/Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-61374f17) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 
 **Used by:**
-- [`IsTameAtLevel.of_semiconj`](13-IsTameAtLevel.of_semiconj.md#frag-6b528c19)
 - [`New.cocyclesSplit_and_isMatchingPair_of_congruence`](../../BaseChange/CongruenceLevelMatching.lean/10-New.cocyclesSplit_and_isMatchingPair_of_congruence.md#frag-8fae5c43) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`IsTameAtLevel.of_semiconj`](13-IsTameAtLevel.of_semiconj.md#frag-6b528c19)
 - [`IsTameAtLevel.exists_fixed_eq_one_add_smul`](24-IsTameAtLevel.exists_fixed_eq_one_add_smul.md#frag-a84bb6e5)
 - [`IsTameAtLevel.exists_norm_of_finite`](28-IsTameAtLevel.exists_norm_of_finite.md#frag-e30a2873)
 - [`IsProfiniteRing.eqLocus`](12-IsProfiniteRing.eqLocus.md#frag-a4e36286)
+- [`isTameAtLevel_quotientNatMap`](19-isTameAtLevel_quotientNatMap.md#frag-bf602b7e)
 - [`IsTameAtLevel.exists_smul_mem_span_fixedPoints`](21-IsTameAtLevel.exists_smul_mem_span_fixedPoints.md#frag-09ce6cf6)
-- [`isTameAtLevel_adjoinRoot_of_forall_mk_eq_mk_map`](../UnitaryGroups.lean/05-isTameAtLevel_adjoinRoot_of_forall_mk_eq_mk_map.md#frag-4391f421) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
 - [`IsTameAtLevel.exists_fixed_separating`](22-IsTameAtLevel.exists_fixed_separating.md#frag-79d1e103)
 - [`IsTameAtLevel.hilbert90_gl_of_isArtinianRing`](25-IsTameAtLevel.hilbert90_gl_of_isArtinianRing.md#frag-923d0703)
-- [`isTameAtLevel_quotientNatMap`](19-isTameAtLevel_quotientNatMap.md#frag-bf602b7e)
+- [`isTameAtLevel_adjoinRoot_of_forall_mk_eq_mk_map`](../UnitaryGroups.lean/05-isTameAtLevel_adjoinRoot_of_forall_mk_eq_mk_map.md#frag-4391f421) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
 <!-- /frag:links -->
 
 <a id="frag-426221d0"></a>

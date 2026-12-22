@@ -41,15 +41,15 @@ content_hash: 2ea06036d01f
 
 **Used by:**
 - [`norm_negSourceFactor`, `theta_negSourceFactor_smul`](03-norm_negSourceFactor-and-1-more.md#frag-57de57fc)
-- [`doubleDatum_apply`](08-doubleDatum_apply-and-2-more.md#frag-85c811aa)
 - [`doubleDatum`](04-doubleDatum.md#frag-c5322794)
+- [`doubleDatum_apply`](08-doubleDatum_apply-and-2-more.md#frag-85c811aa)
 <!-- /frag:links -->
 
 <a id="frag-15801a04"></a>
 ## 1 · `negSourceFactor` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=896bb79853e1 noted=896bb79853e1 -->

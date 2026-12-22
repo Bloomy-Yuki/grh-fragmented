@@ -40,8 +40,8 @@ content_hash: 2f5f68ef0e5e
 
 **Used by:**
 - [`exists_isAbelianScheme`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/06-exists_isAbelianScheme.md#frag-7b59fd15) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`Variety.exists_linearMap_coe_eq_of_comp_eq_torsionLift`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/23-Variety.exists_linearMap_coe_eq_of_comp_eq_torsionLift.md#frag-87e69690) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.hasClassLaws_picClass`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/21-Variety.hasClassLaws_picClass.md#frag-fdd7598a) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_linearMap_coe_eq_of_comp_eq_torsionLift`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/23-Variety.exists_linearMap_coe_eq_of_comp_eq_torsionLift.md#frag-87e69690) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-8bd6a23d"></a>

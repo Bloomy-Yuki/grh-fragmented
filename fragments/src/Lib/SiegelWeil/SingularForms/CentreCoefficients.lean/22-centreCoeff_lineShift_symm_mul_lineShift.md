@@ -57,7 +57,7 @@ content_hash: e4485d529144
 ## 1 · `centreCoeff_lineShift_symm_mul_lineShift` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6f4ac43d7b40 noted=6f4ac43d7b40 -->

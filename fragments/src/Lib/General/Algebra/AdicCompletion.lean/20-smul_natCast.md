@@ -44,7 +44,7 @@ content_hash: c646226f22ee
 ## 1 · `smul_natCast'` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a38ca837be9e noted=a38ca837be9e -->

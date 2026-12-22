@@ -54,7 +54,7 @@ content_hash: 3743041192aa
 ## 1 · `finHeisenbergOp_comm_neighbourTranslation` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52c77523ce57 noted=52c77523ce57 -->

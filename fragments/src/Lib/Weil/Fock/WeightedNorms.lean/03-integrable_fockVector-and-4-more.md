@@ -50,16 +50,16 @@ content_hash: f0c0d120da3a
 - [`exists_norm_pairWeil_schrodingerOp_mul_pow_le`](../../DualPair/KernelDecay.lean/12-exists_norm_pairWeil_schrodingerOp_mul_pow_le.md#frag-09551dd4) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 - [`denseRange_polyVector`](../PolynomialVectors.lean/12-denseRange_polyVector.md#frag-263e9a6d) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 - [`isSchwartzVector_integral`](10-isSchwartzVector_integral.md#frag-d51a5964)
-- [`MixedModel.exists_fockMoment_slice_le`](../../MixedModel/FockSections.lean/03-MixedModel.exists_fockMoment_slice_le.md#frag-139b2f4a) · `src/Lib/Weil/MixedModel/FockSections.lean`
-- [`integral_thetaOnRealData_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/13-integral_thetaOnRealData_eq_zero.md#frag-4d22b69d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`fockMoment_coneIntegrand`](../../../SiegelWeil/Tower/RealConeIntegral.lean/08-fockMoment_coneIntegrand.md#frag-6e0d396b) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
-- [`fockMoment_realWeil_le`](20-fockMoment_realWeil_le.md#frag-8e05bde5)
-- [`isSchwartzVector_realPairWeil`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/14-isSchwartzVector_realPairWeil.md#frag-b1d26d17) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`lintegral_fockMoment_smul_le`](11-lintegral_fockMoment_smul_le.md#frag-b23133a8)
+- [`fockMoment_realWeil_le`](20-fockMoment_realWeil_le.md#frag-8e05bde5)
+- [`MixedModel.exists_fockMoment_slice_le`](../../MixedModel/FockSections.lean/03-MixedModel.exists_fockMoment_slice_le.md#frag-139b2f4a) · `src/Lib/Weil/MixedModel/FockSections.lean`
 - [`exists_thetaLarge_cone_eq`](../../../../New/Determinant/Exchange/ConeImage.lean/19-exists_thetaLarge_cone_eq.md#frag-dbc0544b) · `src/New/Determinant/Exchange/ConeImage.lean`
-- [`exists_tendsto_fockMoment`](17-exists_tendsto_fockMoment.md#frag-22221df9)
-- [`fockMoment_polyVector_ne_top`](07-fockMoment_polyVector_ne_top.md#frag-8124b20e)
+- [`integral_thetaOnRealData_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/13-integral_thetaOnRealData_eq_zero.md#frag-4d22b69d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`isSchwartzVector_realPairWeil`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/14-isSchwartzVector_realPairWeil.md#frag-b1d26d17) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`enorm_le_mul_fockMoment`](06-enorm_le_mul_fockMoment.md#frag-e0aa68ca)
+- [`fockMoment_polyVector_ne_top`](07-fockMoment_polyVector_ne_top.md#frag-8124b20e)
+- [`exists_tendsto_fockMoment`](17-exists_tendsto_fockMoment.md#frag-22221df9)
 - [`lintegral_fockMoment_realHeisenbergOp_fourier_ne_top`](../../MixedModel/FockSections.lean/08-lintegral_fockMoment_realHeisenbergOp_fourier_ne_top.md#frag-ebb1a9f3) · `src/Lib/Weil/MixedModel/FockSections.lean`
 <!-- /frag:links -->
 

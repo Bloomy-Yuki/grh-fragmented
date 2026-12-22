@@ -40,25 +40,25 @@ content_hash: b011ef43e218
 - [`fact_embFin_injective`](06-fact_embFin_injective.md#frag-6416660c)
 
 **Used by:**
-- [`exists_doubling_bound`](../../../SiegelWeil/RallisInner/Doubling.lean/20-exists_doubling_bound.md#frag-081cf9b8) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`exists_summable_zeroTerm_bound`](../../../SiegelWeil/Formula/WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-0e932094) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`Space.encard_profileBases_mul_le_lintegral`](../../Reduction/FiniteVolume.lean/22-Space.encard_profileBases_mul_le_lintegral.md#frag-e9145391) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`New.Space.exists_kernel_form`](../../TraceFormula/OrbitalUnfolding.lean/02-New.Space.exists_kernel_form.md#frag-2e74c1a0) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`partialKernel_convIndicator_eq_sum`](../../TraceFormula/OrbitalUnfolding.lean/13-partialKernel_convIndicator_eq_sum.md#frag-7b39d8b4) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`orbitalIntegral_unfold`](../../TraceFormula/OrbitalUnfolding.lean/17-orbitalIntegral_unfold.md#frag-105aac3c) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`exists_classIntegral_eq`](../../TraceFormula/TraceComparison.lean/11-exists_classIntegral_eq.md#frag-17097c80) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`New.Space.exists_kernel_form`](../../TraceFormula/OrbitalUnfolding.lean/02-New.Space.exists_kernel_form.md#frag-2e74c1a0) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`exists_unfold_constant_term`](../../../SiegelWeil/Tower/ConstantTerm.lean/38-exists_unfold_constant_term.md#frag-48336143) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`ratEquiv`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/05-ratEquiv-and-1-more.md#frag-632e195a) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`partialKernel_convIndicator_eq_sum`](../../TraceFormula/OrbitalUnfolding.lean/13-partialKernel_convIndicator_eq_sum.md#frag-7b39d8b4) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`instance {E : Type*} [Field E] [CMType E] (W : Space E n 1)…`](../../Unitary/WeakApproximation.lean/04-instance-E-Type-Field-E-CMType-E-W-Space-E-n-1.md#frag-83142a21) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
+- [`exists_summable_zeroTerm_bound`](../../../SiegelWeil/Formula/WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-0e932094) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`integral_conj_theta_mul_theta`](../../../SiegelWeil/RallisInner/Doubling.lean/19-integral_conj_theta_mul_theta.md#frag-bd75785a) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`exists_doubling_bound`](../../../SiegelWeil/RallisInner/Doubling.lean/20-exists_doubling_bound.md#frag-081cf9b8) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`exists_unfold_constant_term`](../../../SiegelWeil/Tower/ConstantTerm.lean/38-exists_unfold_constant_term.md#frag-48336143) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`centreCoeff_eq_integral_ratStabilizer`](../../../Weil/Periods/DescentVanishing.lean/16-centreCoeff_eq_integral_ratStabilizer.md#frag-cb376419) · `src/Lib/Weil/Periods/DescentVanishing.lean`
-- [`Space.encard_profileBases_mul_le_lintegral`](../../Reduction/FiniteVolume.lean/22-Space.encard_profileBases_mul_le_lintegral.md#frag-e9145391) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`ratEquiv`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/05-ratEquiv-and-1-more.md#frag-632e195a) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 <!-- /frag:links -->
 
 <a id="frag-d04b831c"></a>
 ## 1 · `ratEmbed_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0c4e1a87271f noted=0c4e1a87271f -->

@@ -44,10 +44,10 @@ content_hash: 4d9ff133c38a
 - [`star_mem_Ô`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`Space.exists_smul_entireTheta_vacElem_eq`](19-Space.exists_smul_entireTheta_vacElem_eq.md#frag-6918a529)
-- [`card_representatives_idealLattice`](17-card_representatives_idealLattice.md#frag-ca8baaff)
-- [`Space.exists_fourier_coefficients`](22-Space.exists_fourier_coefficients.md#frag-d74b0149)
 - [`relIndex_mul_relIndex_idealLattice`](12-relIndex_mul_relIndex_idealLattice.md#frag-e1190ca0)
+- [`card_representatives_idealLattice`](17-card_representatives_idealLattice.md#frag-ca8baaff)
+- [`Space.exists_smul_entireTheta_vacElem_eq`](19-Space.exists_smul_entireTheta_vacElem_eq.md#frag-6918a529)
+- [`Space.exists_fourier_coefficients`](22-Space.exists_fourier_coefficients.md#frag-d74b0149)
 <!-- /frag:links -->
 
 <a id="frag-33e009cd"></a>

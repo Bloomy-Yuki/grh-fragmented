@@ -43,14 +43,14 @@ content_hash: 6008744cba2f
 - [`dyadicDiag`](../../../Adelic/Reduction/MinkowskiTheorems.lean/08-dyadicDiag-and-1-more.md#frag-9adb6295) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
 
 **Used by:**
-- [`New.SiegelWeil.tendsto_tsum_zeroTerm_sub_integral_theta`](../WeilRange.lean/14-New.SiegelWeil.tendsto_tsum_zeroTerm_sub_integral_theta.md#frag-20fed5e9) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`normalisedTorus_zero`, `norm_mixedValue_normalisedTorus`](22-normalisedTorus_zero-and-1-more.md#frag-b31aa82a)
+- [`theta_normalisedTorus_le`](23-theta_normalisedTorus_le.md#frag-baac3657)
 - [`exists_zeroTerm_normalisedTorus_le`](28-exists_zeroTerm_normalisedTorus_le.md#frag-26ecb231)
-- [`New.SiegelWeil.tendsto_zeroTerm_of_notMem`](../WeilRange.lean/11-New.SiegelWeil.tendsto_zeroTerm_of_notMem.md#frag-37262b23) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`exists_summable_zeroTerm_bound`](../WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-40493978) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`exists_summable_zeroTerm_bound`](../WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-71dbf15f) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub`](../WeilRange.lean/10-New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub.md#frag-ccf0f2f1) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`New.SiegelWeil.tendsto_zeroTerm_of_notMem`](../WeilRange.lean/11-New.SiegelWeil.tendsto_zeroTerm_of_notMem.md#frag-9692c695) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm`](../WeilRange.lean/12-New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm.md#frag-40cbc559) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub`](../WeilRange.lean/10-New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub.md#frag-4f7ad37b) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`norm_mixedValue_normalisedTorus`, `normalisedTorus_zero`](22-normalisedTorus_zero-and-1-more.md#frag-aac60202)
-- [`theta_normalisedTorus_le`](23-theta_normalisedTorus_le.md#frag-b916fb3d)
+- [`New.SiegelWeil.tendsto_tsum_zeroTerm_sub_integral_theta`](../WeilRange.lean/14-New.SiegelWeil.tendsto_tsum_zeroTerm_sub_integral_theta.md#frag-a4bfb0f9) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`New.SiegelWeil.siegel_weil`](../WeilRange.lean/16-New.SiegelWeil.siegel_weil.md#frag-b9f90c00) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 <!-- /frag:links -->
 
@@ -58,7 +58,7 @@ content_hash: 6008744cba2f
 ## 1 · `normalisedTorus` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe40087d7fd4 noted=fe40087d7fd4 -->

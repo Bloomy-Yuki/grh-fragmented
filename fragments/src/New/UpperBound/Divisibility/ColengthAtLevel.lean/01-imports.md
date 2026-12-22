@@ -35,16 +35,17 @@ content_hash: f0407f00b6a4
 <!-- frag:links -->
 **Source:** [`src/New/UpperBound/Divisibility/ColengthAtLevel.lean` L2–32](../../../../../../src/New/UpperBound/Divisibility/ColengthAtLevel.lean#L2-L32) · **File overview:** [ColengthAtLevel.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Reduction/Lattices/Colength.lean`](../../../Reduction/Lattices/Colength.lean/README.md)
+- [`src/New/UpperBound/Divisibility/SetupAtLevel.lean`](../SetupAtLevel.lean/README.md)
+- [`src/New/UpperBound/Objects/Rows.lean`](../../Objects/Rows.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-05932c65"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dc34166d6d9a noted=dc34166d6d9a -->
@@ -57,10 +58,7 @@ import New.UpperBound.Objects.Rows
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-7b869059"></a>

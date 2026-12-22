@@ -51,7 +51,7 @@ content_hash: 5a534659a75a
 ## 1 · `instance [hD : IsBaseAdapted D] : IsBaseAdapted D.symm` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8c673ed735a9 noted=8c673ed735a9 -->

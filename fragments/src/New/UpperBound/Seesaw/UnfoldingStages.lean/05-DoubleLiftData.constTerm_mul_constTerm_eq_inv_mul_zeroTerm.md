@@ -62,8 +62,8 @@ content_hash: ed4f6db4a5c0
 - [`kAdelic_mulVec`](../../../../Lib/Weil/Periods/ConstantTerm.lean/06-kAdelic_mulVec.md#frag-830c3c1b) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 
 **Used by:**
-- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810)
 - [`DoubleLiftData.zeroTerm_stackedStringMap_planes`](12-DoubleLiftData.zeroTerm_stackedStringMap_planes.md#frag-93dcb5d8)
+- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810)
 <!-- /frag:links -->
 
 <a id="frag-40fdbd4a"></a>

@@ -41,25 +41,25 @@ content_hash: 00b7dd2056f4
 - [`cyclotomicCharMod_eq_of_isPrimitiveRoot`](07-cyclotomicCharMod_eq_of_isPrimitiveRoot.md#frag-2bd03887)
 
 **Used by:**
-- [`instance : IsCyclotomicExtension {N} ℚ (cycloField N)`](24-instance-IsCyclotomicExtension-N-Q-cycloField-N.md#frag-1ec04521)
-- [`cyclotomicCharMod_eq_iff_unitsRep`](10-cyclotomicCharMod_eq_iff_unitsRep.md#frag-3569614b)
 - [`IsComplexConj.cyclotomicCharMod_eq_neg_one`](../../Global/AlbertBrauerHasseNoether.lean/08-IsComplexConj.cyclotomicCharMod_eq_neg_one.md#frag-405ec9fc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`New.Selmer.smul_eq_pow_of_coefficientEmbedding_eq_pow`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/05-New.Selmer.smul_eq_pow_of_coefficientEmbedding_eq_pow.md#frag-4a32423b) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`IsLocalGalois.map_conj_eq_pow_of_isFrob`](../TameInertia.lean/14-IsLocalGalois.map_conj_eq_pow_of_isFrob.md#frag-4f6f5a28) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`IsPlaceOver.smul_root_eq_of_local_pow`](../../Global/ExistenceTheorem.lean/11-IsPlaceOver.smul_root_eq_of_local_pow.md#frag-5a389083) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`cyclotomicCharMod_eq_of_dvd`](09-cyclotomicCharMod_eq_of_dvd-and-1-more.md#frag-773a8d75)
+- [`cyclotomicCharMod_eq_iff_unitsRep`](10-cyclotomicCharMod_eq_iff_unitsRep.md#frag-3569614b)
+- [`IsFrob.cyclotomicCharMod_eq`](12-IsFrob.cyclotomicCharMod_eq.md#frag-9676c5c1)
 - [`cyclotomicCharMod_eq_of_equivariant`](17-cyclotomicCharMod_eq_of_equivariant.md#frag-7b161432)
+- [`instance : IsCyclotomicExtension {N} ℚ (cycloField N)`](24-instance-IsCyclotomicExtension-N-Q-cycloField-N.md#frag-1ec04521)
+- [`IsLocalGalois.map_conj_eq_pow_of_isFrob`](../TameInertia.lean/14-IsLocalGalois.map_conj_eq_pow_of_isFrob.md#frag-4f6f5a28) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`apply_eq_pow_of_isFrob`](../TameInertia.lean/16-isUniformiser_ell-and-2-more.md#frag-c652e741) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`New.Period.exists_norm_normalizedTrace_le_of_pow_eq_one`](../../../PadicHodge/TateSen.lean/02-New.Period.exists_norm_normalizedTrace_le_of_pow_eq_one.md#frag-7fd4ba85) · `src/Lib/PadicHodge/TateSen.lean`
 - [`exists_normal_fixer_index_coprime`](../../../../New/Congruences/Lifting/TameCharts.lean/10-exists_normal_fixer_index_coprime.md#frag-8fc06dea) · `src/New/Congruences/Lifting/TameCharts.lean`
-- [`IsFrob.cyclotomicCharMod_eq`](12-IsFrob.cyclotomicCharMod_eq.md#frag-9676c5c1)
-- [`apply_eq_pow_of_isFrob`](../TameInertia.lean/16-isUniformiser_ell-and-2-more.md#frag-c652e741) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`New.Selmer.smul_eq_pow_of_coefficientEmbedding_eq_pow`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/05-New.Selmer.smul_eq_pow_of_coefficientEmbedding_eq_pow.md#frag-4a32423b) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 <!-- /frag:links -->
 
 <a id="frag-d39382d8"></a>
 ## 1 · `cyclotomicCharMod_eq_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5f08a67ee4c9 noted=5f08a67ee4c9 -->

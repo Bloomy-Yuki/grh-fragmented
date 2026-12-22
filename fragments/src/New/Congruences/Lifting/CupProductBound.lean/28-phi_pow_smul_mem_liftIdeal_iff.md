@@ -52,8 +52,8 @@ content_hash: 534c11fa7acc
 - [`frobGroup_smul_smul`](../../../../Lib/PadicHodge/Kisin/Modules.lean/10-frobGroup_smul_smul.md#frag-3b4cd8af) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
 **Used by:**
-- [`PairingSide.exists_lift_pow_smul_of_killsCokernel_stepBack`](../LongGap.lean/14-PairingSide.exists_lift_pow_smul_of_killsCokernel_stepBack.md#frag-50933dc2) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`p_pow_mul_z_pow_mem_liftIdeal_iff`](29-p_pow_mul_z_pow_mem_liftIdeal_iff.md#frag-bc254383)
+- [`PairingSide.exists_lift_pow_smul_of_killsCokernel_stepBack`](../LongGap.lean/14-PairingSide.exists_lift_pow_smul_of_killsCokernel_stepBack.md#frag-50933dc2) · `src/New/Congruences/Lifting/LongGap.lean`
 <!-- /frag:links -->
 
 <a id="frag-cfe86a15"></a>

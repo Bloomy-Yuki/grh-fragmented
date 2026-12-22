@@ -42,26 +42,26 @@ content_hash: f7849d46a7a1
 - [`groupAlgElem`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-640ac199) · `src/Lib/General/Groups/CharacterTheory.lean`
 
 **Used by:**
-- [`labelIdem_orthogonal`](../LabelCharacters.lean/15-labelIdem_orthogonal.md#frag-10d25ad7) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`isClassFunction_labelIdem_coeff`](../LabelCharacters.lean/16-isClassFunction_labelIdem_coeff.md#frag-1c8f0700) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`trivialLift_mem_range_typeProjection`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/05-trivialLift_mem_range_typeProjection.md#frag-21991730) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`hyperplaneSum_mul_labelIdem_X_sub_one`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/09-hyperplaneSum_mul_labelIdem_X_sub_one.md#frag-25ca89cd) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`hyperplaneSum_mul_labelIdem`](../LabelCharacters.lean/17-hyperplaneSum_mul_labelIdem.md#frag-3491f50f) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`New.prod_le_re_tupleIdem_coeff_one`](../../../../New/Spanning/MainTerm/BadTypes.lean/06-New.prod_le_re_tupleIdem_coeff_one.md#frag-3c98db98) · `src/New/Spanning/MainTerm/BadTypes.lean`
-- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`sum_coeff_labelIdem_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/07-sum_coeff_labelIdem_radicalHom.md#frag-c8c4dcc7) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
 - [`sum_coeff_tupleIdem_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/11-sum_coeff_tupleIdem_radicalHom.md#frag-69bc4344) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
 - [`HasParahoricType.hasProductLabel`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/13-HasParahoricType.hasProductLabel.md#frag-74230fe1) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`labelIdem_orthogonal`](../LabelCharacters.lean/15-labelIdem_orthogonal.md#frag-10d25ad7) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`isClassFunction_labelIdem_coeff`](../LabelCharacters.lean/16-isClassFunction_labelIdem_coeff.md#frag-1c8f0700) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`hyperplaneSum_mul_labelIdem`](../LabelCharacters.lean/17-hyperplaneSum_mul_labelIdem.md#frag-fa9e4f9c) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`tupleIdem`](../LabelCharacters.lean/18-tupleIdem.md#frag-7bc4aa60) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`coeff_labelIdem_X_sub_one`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/08-coeff_labelIdem_X_sub_one.md#frag-aabbd3f0) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`trivialLift_mem_range_typeProjection`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/05-trivialLift_mem_range_typeProjection.md#frag-21991730) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`coeff_labelIdem_X_sub_one`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/08-coeff_labelIdem_X_sub_one.md#frag-d37109ad) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`hyperplaneSum_mul_labelIdem_X_sub_one`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/09-hyperplaneSum_mul_labelIdem_X_sub_one.md#frag-25ca89cd) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`New.prod_le_re_tupleIdem_coeff_one`](../../../../New/Spanning/MainTerm/BadTypes.lean/06-New.prod_le_re_tupleIdem_coeff_one.md#frag-3c98db98) · `src/New/Spanning/MainTerm/BadTypes.lean`
 - [`levelRepresentation_goodIdempotentAbove_eq`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/13-levelRepresentation_goodIdempotentAbove_eq.md#frag-b5b411c1) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`sum_coeff_labelIdem_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/07-sum_coeff_labelIdem_radicalHom.md#frag-c8c4dcc7) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
 <!-- /frag:links -->
 
 <a id="frag-a6a5e337"></a>
 ## 1 · `labelIdem` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bcfd55b18ff2 noted=bcfd55b18ff2 -->

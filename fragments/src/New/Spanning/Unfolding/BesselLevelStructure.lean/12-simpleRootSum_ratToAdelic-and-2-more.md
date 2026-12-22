@@ -50,8 +50,8 @@ content_hash: 189fb2379931
 
 **Used by:**
 - [`prod_wave_simpleRootSum_ratToInf`](15-prod_wave_simpleRootSum_ratToInf.md#frag-c6883921)
-- [`besselFn_ratToInf_mul`](17-besselFn_ratToInf_mul.md#frag-2c051474)
 - [`besselOrbitalIntegral_ratToInf_besselU_mul`](../../MainTerm/GlobalToLocal.lean/29-besselOrbitalIntegral_ratToInf_besselU_mul.md#frag-4f361d96) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`besselFn_ratToInf_mul`](17-besselFn_ratToInf_mul.md#frag-2c051474)
 - [`exists_unitary_besselFn_mul`](../SquareExpansion.lean/28-exists_unitary_besselFn_mul.md#frag-8f1b1fc4) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 <!-- /frag:links -->
 

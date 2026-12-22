@@ -45,8 +45,8 @@ content_hash: 6b4fcd651696
 - [`mem_integralU1_of_snd_eq_one`](13-mem_integralU1_of_snd_eq_one.md#frag-533b4f9f)
 
 **Used by:**
-- [`card_u1_classGroup_dvd_classNumber`](25-card_u1_classGroup_dvd_classNumber.md#frag-39b4eccc)
 - [`finite_u1_classGroup`](24-finite_u1_classGroup.md#frag-bc635a99)
+- [`card_u1_classGroup_dvd_classNumber`](25-card_u1_classGroup_dvd_classNumber.md#frag-39b4eccc)
 <!-- /frag:links -->
 
 <a id="frag-664361ee"></a>

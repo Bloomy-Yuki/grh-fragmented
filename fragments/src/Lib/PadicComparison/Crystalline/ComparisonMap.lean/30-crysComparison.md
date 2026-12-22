@@ -48,17 +48,17 @@ content_hash: 4a87f6577cc5
 - [`IsCompleteTorsionFree`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-2dc9d7b4) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
+- [`span_range_crysComparison_pull_eq_top`](35-span_range_crysComparison_pull_eq_top.md#frag-f7600505)
 - [`map_J_tensorAction_eq_pull`](../../CrystallineFrobenius.lean/16-map_J_tensorAction_eq_pull.md#frag-1557dd4b) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`span_range_crysComparison_pull_eq_top`](35-span_range_crysComparison_pull_eq_top.md#frag-28192f31)
+- [`sum_linearFrob_apply_eq_zero`](../../CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-cb2e49da) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-923c4a1d) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`sum_linearFrob_apply_eq_zero`](../../CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-c3fbc3cf) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 <!-- /frag:links -->
 
 <a id="frag-bd159d8b"></a>
 ## 1 · `crysComparison` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=842a340c8538 noted=842a340c8538 -->

@@ -38,62 +38,62 @@ content_hash: d5a94e6fc437
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`frobPowHom`](../../../PadicComparison/CrystallineFrobenius.lean/13-frobPowHom.md#frag-0ff74cc5) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`frobEnd_app`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/03-frobEnd_app.md#frag-241cc603) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
-- [`bijective_of_etale_of_inverse_up_to_pow`](../PerfectAlgebras.lean/24-bijective_of_etale_of_inverse_up_to_pow.md#frag-304607a2) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
-- [`bijective_frobPow_one`, `perfectRing_of_bijective_frobPow`, `coe_frobPow_one`](../PerfectAlgebras.lean/04-natCast_eq_zero_of_algebra_oFlat-and-3-more.md#frag-389d83fd) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
-- [`New.Variety.cancels_frobPow_comp_of_spec_map_comp_eq`](../../../PadicComparison/CrystallineFrobenius.lean/05-New.Variety.cancels_frobPow_comp_of_spec_map_comp_eq.md#frag-4ef86c9f) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`New.Variety.cancels_quotient_of_congruenceRelation`](../../../PadicComparison/CrystallineFrobenius.lean/04-New.Variety.cancels_quotient_of_congruenceRelation.md#frag-504fb5c6) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`frobEnd`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/02-frobEnd.md#frag-74b59075) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
-- [`exists_absFrobenius`](../../Geometry/SerreTheorem.lean/03-exists_absFrobenius.md#frag-87011def) · `src/Lib/General/Geometry/SerreTheorem.lean`
-- [`perfectRing_of_etale`](../PerfectAlgebras.lean/25-perfectRing_of_etale.md#frag-8d6e0aef) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
-- [`isLinear_and_pairing_eq_of_reduction`](../../../Shimura/Deformation/TangentBound.lean/08-isLinear_and_pairing_eq_of_reduction.md#frag-9a0c2a08) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`New.Variety.exists_cancels_frobPow_locally`](../../../PadicComparison/CrystallineFrobenius.lean/06-New.Variety.exists_cancels_frobPow_locally.md#frag-9ee242ee) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`comp_absFrobenius`](../../Geometry/SerreTheorem.lean/05-comp_absFrobenius-and-2-more.md#frag-aef2ce72) · `src/Lib/General/Geometry/SerreTheorem.lean`
+- [`coe_frobPow_one`, `bijective_frobPow_one`, `perfectRing_of_bijective_frobPow`](../PerfectAlgebras.lean/04-natCast_eq_zero_of_algebra_oFlat-and-3-more.md#frag-a20e8028) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
 - [`perfectRing_monoidAlgebra`](../PerfectAlgebras.lean/05-perfectRing_monoidAlgebra.md#frag-bc8c8e1d) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
-- [`sum_linearFrob_apply_eq_zero`](../../../PadicComparison/CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-c3fbc3cf) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`PerfectAlg.isClosedUnderColimitsOfShape_widePushoutShape`](../PerfectAlgebras.lean/09-PerfectAlg.isClosedUnderColimitsOfShape_widePushoutShape.md#frag-cd4227ce) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
-- [`ellAdicPull_frobEnd`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/04-ellAdicPull_frobEnd.md#frag-d14c29e4) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 - [`perfectRing_of_pow_surjective`](../PerfectAlgebras.lean/11-perfectRing_of_pow_surjective.md#frag-dfaa33a8) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
+- [`bijective_of_etale_of_inverse_up_to_pow`](../PerfectAlgebras.lean/24-bijective_of_etale_of_inverse_up_to_pow.md#frag-304607a2) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
+- [`perfectRing_of_etale`](../PerfectAlgebras.lean/25-perfectRing_of_etale.md#frag-8d6e0aef) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
+- [`exists_absFrobenius`](../../Geometry/SerreTheorem.lean/03-exists_absFrobenius.md#frag-87011def) · `src/Lib/General/Geometry/SerreTheorem.lean`
+- [`comp_absFrobenius`](../../Geometry/SerreTheorem.lean/05-comp_absFrobenius-and-2-more.md#frag-aef2ce72) · `src/Lib/General/Geometry/SerreTheorem.lean`
+- [`New.Variety.cancels_quotient_of_congruenceRelation`](../../../PadicComparison/CrystallineFrobenius.lean/04-New.Variety.cancels_quotient_of_congruenceRelation.md#frag-504fb5c6) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`New.Variety.cancels_frobPow_comp_of_spec_map_comp_eq`](../../../PadicComparison/CrystallineFrobenius.lean/05-New.Variety.cancels_frobPow_comp_of_spec_map_comp_eq.md#frag-4ef86c9f) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`New.Variety.exists_cancels_frobPow_locally`](../../../PadicComparison/CrystallineFrobenius.lean/06-New.Variety.exists_cancels_frobPow_locally.md#frag-9ee242ee) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`frobPowHom`](../../../PadicComparison/CrystallineFrobenius.lean/13-frobPowHom.md#frag-0ff74cc5) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`sum_linearFrob_apply_eq_zero`](../../../PadicComparison/CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-cb2e49da) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`frobEnd`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/02-frobEnd.md#frag-74b59075) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
+- [`frobEnd_app`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/03-frobEnd_app.md#frag-241cc603) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
+- [`ellAdicPull_frobEnd`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/04-ellAdicPull_frobEnd.md#frag-d14c29e4) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 - [`IsTwistedReduction.exists_comp_eq_smul`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/29-IsTwistedReduction.exists_comp_eq_smul.md#frag-e1db40fb) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`of_surjective`](08-of_surjective.md#frag-028ec857)
-- [`instance [a : IsAbsIntegrallyClosed S] : IsIntegrallyClosed…`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/10-instance-Algebra-S-T-and-2-more.md#frag-0bdfff99) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
+- [`isLinear_and_pairing_eq_of_reduction`](../../../Shimura/Deformation/TangentBound.lean/08-isLinear_and_pairing_eq_of_reduction.md#frag-9a0c2a08) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`IsAbsIntegrallyClosedLocal`, `IsTest`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-e649ff64) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isTest_of_preValuationRing`](../../../Cohomology/Etale/Basic.lean/22-isTest_of_preValuationRing.md#frag-13209773) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`instance : IsAbsIntegrallyClosed OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/24-instance-IsAbsIntegrallyClosed-OC.md#frag-132c367d) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
-- [`IsProperOver.isTestCohomEquiv_field_extension`](../../../Cohomology/ProperBaseChange/Theorem.lean/20-IsProperOver.isTestCohomEquiv_field_extension.md#frag-178fb277) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`exists_root_map_eq`](10-exists_root_map_eq.md#frag-1a9d8e94)
-- [`exists_pow_eq`](06-exists_pow_eq.md#frag-21a745a1)
-- [`of_isLocalization`](09-of_isLocalization.md#frag-252c3cd9)
-- [`untilt_surjective_of_isAbsIntegrallyClosed`](../../../PadicHodge/PeriodRings/AxTheorem.lean/09-untilt_surjective_of_isAbsIntegrallyClosed.md#frag-2847578f) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
-- [`OFlat.isAbsIntegrallyClosed`](../../../PadicHodge/PeriodRings/Ainf.lean/17-OFlat.isAbsIntegrallyClosed.md#frag-303b9545) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`OFlat.exists_coeff_root_near`](../../../PadicHodge/PeriodRings/Ainf.lean/14-OFlat.exists_coeff_root_near.md#frag-3079670b) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`IsAbsIntegrallyClosed.isLocalization_away`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/11-IsAbsIntegrallyClosed.isLocalization_away.md#frag-316e176a) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
-- [`isAlgClosed`, `exists_eval₂_eq_zero`](03-isAlgClosed-and-1-more.md#frag-3cc66342)
+- [`compatibleRootsOfUnity`](../../../Cohomology/ProjectiveLine/ChernClass.lean/07-compatibleRootsOfUnity.md#frag-92694bdf) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`exists_locallyConstant_eq_sub_of_pow_eq_mul`](../../../Cohomology/ProperBaseChange/LineCharts.lean/14-exists_locallyConstant_eq_sub_of_pow_eq_mul.md#frag-e1efe454) · `src/Lib/Cohomology/ProperBaseChange/LineCharts.lean`
 - [`exists_eq_locConstSpec_map_sub_map`](../../../Cohomology/ProperBaseChange/LineCharts.lean/18-exists_eq_locConstSpec_map_sub_map.md#frag-3faa7baa) · `src/Lib/Cohomology/ProperBaseChange/LineCharts.lean`
-- [`exists_compatible_roots`](../../../PadicComparison/Descent/TestCategory.lean/22-exists_compatible_roots.md#frag-46ea312f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`absIntegrallyClosedSubrings`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/02-absIntegrallyClosedSubrings.md#frag-7bad13d0) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
+- [`absIntegrallyClosedSubrings.isAbsIntegrallyClosed`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/03-absIntegrallyClosedSubrings.range_le-and-1-more.md#frag-cf33b484) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
+- [`instance [a : IsAbsIntegrallyClosed S] : IsIntegrallyClosed…`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/10-instance-Algebra-S-T-and-2-more.md#frag-0bdfff99) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
+- [`IsAbsIntegrallyClosed.isLocalization_away`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/11-IsAbsIntegrallyClosed.isLocalization_away.md#frag-baf82bee) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
+- [`IsAbsIntegrallyClosed.exists_notMem_and_inv_notMem`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/14-IsAbsIntegrallyClosed.exists_notMem_and_inv_notMem.md#frag-79f406b2) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
+- [`isAbsIntegrallyClosed_integralClosureAdjoin`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/16-integralClosureAdjoin_le_iff-and-3-more.md#frag-a4732034) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
+- [`IsAbsIntegrallyClosed.isLocalization_away_integralClosureAdjoin`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/17-IsAbsIntegrallyClosed.isLocalization_away_integralClosureAdj.md#frag-879f6b26) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
+- [`absIntegrallyClosedSubrings.IsSplitting.inf_eq`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/25-absIntegrallyClosedSubrings.IsSplitting.inf_eq.md#frag-82e89d7a) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
 - [`absIntegrallyClosedSubrings.isSplitting_of_integralClosureAdjoin`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/27-absIntegrallyClosedSubrings.isSplitting_of_integralClosureAd.md#frag-4bbb3260) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
+- [`absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietorisExact`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/30-absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietor.md#frag-9badc9a3) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
+- [`New.Variety.absIntegrallyClosedSubrings.exists_cocone_iSup`](../../../Cohomology/ProperBaseChange/Theorem.lean/02-New.Variety.absIntegrallyClosedSubrings.exists_cocone_iSup.md#frag-78ac465f) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../../../Cohomology/ProperBaseChange/Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-6b5dccf5) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn`](../../../Cohomology/ProperBaseChange/Theorem.lean/13-New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn.md#frag-83696c19) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`IsProperOver.isTestCohomEquiv_field_extension`](../../../Cohomology/ProperBaseChange/Theorem.lean/20-IsProperOver.isTestCohomEquiv_field_extension.md#frag-178fb277) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`isAlgClosed`, `exists_eval₂_eq_zero`](03-isAlgClosed-and-1-more.md#frag-3cc66342)
+- [`of_isIntegrallyClosedIn`](04-of_isIntegrallyClosedIn.md#frag-d63b95ea)
+- [`exists_root_of_coeffs_subset_range`](05-exists_root_of_coeffs_subset_range.md#frag-9b36b867)
+- [`exists_pow_eq`](06-exists_pow_eq.md#frag-21a745a1)
+- [`exists_pow_sub_mul_eq`](07-exists_pow_sub_mul_eq.md#frag-c1f88cf6)
+- [`of_surjective`](08-of_surjective.md#frag-028ec857)
+- [`of_isLocalization`](09-of_isLocalization.md#frag-252c3cd9)
+- [`exists_root_map_eq`](10-exists_root_map_eq.md#frag-1a9d8e94)
+- [`mem_range_of_isIntegralElem`](11-mem_range_of_isIntegralElem.md#frag-771c4631)
+- [`IsCell`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-bd342d32) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`exists_compatible_roots`](../../../PadicComparison/Descent/TestCategory.lean/22-exists_compatible_roots.md#frag-46ea312f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`instance : IsAbsIntegrallyClosed c.ProdRing`](../../../PadicComparison/Descent/TestCovers.lean/04-instance-IsAbsIntegrallyClosed-c.ProdRing.md#frag-6b73004b) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`OFlat.exists_coeff_root_near`](../../../PadicHodge/PeriodRings/Ainf.lean/14-OFlat.exists_coeff_root_near.md#frag-3079670b) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`OFlat.isAbsIntegrallyClosed`](../../../PadicHodge/PeriodRings/Ainf.lean/17-OFlat.isAbsIntegrallyClosed.md#frag-303b9545) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`Witt.artin_schreier_witt`](../../../PadicHodge/PeriodRings/Ainf.lean/35-Witt.artin_schreier_witt-and-2-more.md#frag-5c72f6bb) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`Ainf.exists_frobEnd_sub_xi_pow_mul_eq`](../../../PadicHodge/PeriodRings/Ainf.lean/60-Ainf.exists_frobEnd_sub_xi_pow_mul_eq.md#frag-6040d5a6) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../../../Cohomology/ProperBaseChange/Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-6b5dccf5) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`instance : IsAbsIntegrallyClosed c.ProdRing`](../../../PadicComparison/Descent/TestCovers.lean/04-instance-IsAbsIntegrallyClosed-c.ProdRing.md#frag-6b73004b) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
-- [`mem_range_of_isIntegralElem`](11-mem_range_of_isIntegralElem.md#frag-771c4631)
-- [`New.Variety.absIntegrallyClosedSubrings.exists_cocone_iSup`](../../../Cohomology/ProperBaseChange/Theorem.lean/02-New.Variety.absIntegrallyClosedSubrings.exists_cocone_iSup.md#frag-78ac465f) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`IsAbsIntegrallyClosed.exists_notMem_and_inv_notMem`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/14-IsAbsIntegrallyClosed.exists_notMem_and_inv_notMem.md#frag-79f406b2) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
-- [`absIntegrallyClosedSubrings`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/02-absIntegrallyClosedSubrings.md#frag-7bad13d0) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
-- [`absIntegrallyClosedSubrings.IsSplitting.inf_eq`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/25-absIntegrallyClosedSubrings.IsSplitting.inf_eq.md#frag-82e89d7a) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
-- [`New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn`](../../../Cohomology/ProperBaseChange/Theorem.lean/13-New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn.md#frag-83696c19) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`IsAbsIntegrallyClosed.isLocalization_away_integralClosureAdjoin`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/17-IsAbsIntegrallyClosed.isLocalization_away_integralClosureAdj.md#frag-879f6b26) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
-- [`compatibleRootsOfUnity`](../../../Cohomology/ProjectiveLine/ChernClass.lean/07-compatibleRootsOfUnity.md#frag-92694bdf) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`untilt_surjective_of_isAbsIntegrallyClosed`](../../../PadicHodge/PeriodRings/AxTheorem.lean/09-untilt_surjective_of_isAbsIntegrallyClosed.md#frag-2847578f) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`fontaineTheta_surjective_of_isAbsIntegrallyClosed`](../../../PadicHodge/PeriodRings/AxTheorem.lean/10-fontaineTheta_surjective_of_isAbsIntegrallyClosed.md#frag-9af85381) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
-- [`exists_root_of_coeffs_subset_range`](05-exists_root_of_coeffs_subset_range.md#frag-9b36b867)
-- [`absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietorisExact`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/30-absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietor.md#frag-9badc9a3) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
-- [`isAbsIntegrallyClosed_integralClosureAdjoin`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/16-integralClosureAdjoin_le_iff-and-3-more.md#frag-a4732034) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
-- [`IsCell`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-bd342d32) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
-- [`exists_pow_sub_mul_eq`](07-exists_pow_sub_mul_eq.md#frag-c1f88cf6)
-- [`absIntegrallyClosedSubrings.isAbsIntegrallyClosed`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/03-absIntegrallyClosedSubrings.range_le-and-1-more.md#frag-cf33b484) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
-- [`of_isIntegrallyClosedIn`](04-of_isIntegrallyClosedIn.md#frag-d63b95ea)
-- [`exists_locallyConstant_eq_sub_of_pow_eq_mul`](../../../Cohomology/ProperBaseChange/LineCharts.lean/14-exists_locallyConstant_eq_sub_of_pow_eq_mul.md#frag-e1efe454) · `src/Lib/Cohomology/ProperBaseChange/LineCharts.lean`
-- [`IsAbsIntegrallyClosedLocal`, `IsTest`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-e649ff64) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`instance : IsAbsIntegrallyClosed OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/24-instance-IsAbsIntegrallyClosed-OC.md#frag-132c367d) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-5161ff89"></a>

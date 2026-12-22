@@ -41,18 +41,18 @@ content_hash: 54be05019374
 - [`nonempty_infinitePlace_equiv_chosenPlace`](17-nonempty_infinitePlace_equiv_chosenPlace.md#frag-87602b30)
 
 **Used by:**
-- [`card_chosenPlace`](19-card_chosenPlace-and-3-more.md#frag-324b8d63)
-- [`levelPrime_pow_sub_one_dvd_chosenGroupOrder`](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/06-levelPrime_pow_sub_one_dvd_chosenGroupOrder.md#frag-4ec0231e) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`nonempty_modulus_places`](../Rows.lean/07-nonempty_modulus_places.md#frag-c0d45658) · `src/New/UpperBound/Objects/Rows.lean`
 - [`isLiftSetting_mainPair`](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/04-isLiftSetting_mainPair.md#frag-db15e8d6) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`levelPrime_pow_sub_one_dvd_chosenGroupOrder`](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/06-levelPrime_pow_sub_one_dvd_chosenGroupOrder.md#frag-4ec0231e) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`exists_chosen_notMem_placesDividing`](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/09-exists_chosen_notMem_placesDividing.md#frag-fea08dc8) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`card_chosenPlace`](19-card_chosenPlace-and-3-more.md#frag-324b8d63)
+- [`nonempty_modulus_places`](../Rows.lean/07-nonempty_modulus_places.md#frag-c0d45658) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-b775d08c"></a>
 ## 1 · `chosenEquiv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f626a158d780 noted=f626a158d780 -->

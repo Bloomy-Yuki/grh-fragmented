@@ -40,7 +40,7 @@ content_hash: 38ee8b86d676
 - [`cokerKerIndex_natCast_eq_of_ne_zero`](05-cokerKerIndex_natCast_eq_of_ne_zero.md#frag-7886aae2)
 
 **Used by:**
-- [`cokerKerIndex_eq_pow_finrank`, `cokerKerIndex_natCast_ne_zero`](07-cokerKerIndex_natCast_ne_zero-and-1-more.md#frag-232a0b08)
+- [`cokerKerIndex_natCast_ne_zero`, `cokerKerIndex_eq_pow_finrank`](07-cokerKerIndex_natCast_ne_zero-and-1-more.md#frag-8b753ec0)
 <!-- /frag:links -->
 
 <a id="frag-5513eecd"></a>

@@ -39,8 +39,8 @@ content_hash: a1b97d44532b
 - [`HasCutoff`](02-Subgroup.IsCocompact-and-5-more.md#frag-c7ea95a2)
 
 **Used by:**
-- [`New.dense_eq_zero_of_integral_cosetMeasure_eq_zero`](../UnfoldingInStages.lean/06-New.dense_eq_zero_of_integral_cosetMeasure_eq_zero.md#frag-98534cdb) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
 - [`New.integral_quotMeasure_eq_integral_cosetMeasure`](../UnfoldingInStages.lean/05-New.integral_quotMeasure_eq_integral_cosetMeasure.md#frag-ccfc2808) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
+- [`New.dense_eq_zero_of_integral_cosetMeasure_eq_zero`](../UnfoldingInStages.lean/06-New.dense_eq_zero_of_integral_cosetMeasure_eq_zero.md#frag-98534cdb) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
 - [`New.integral_quotMeasure_eq_integral_cosetMeasure_prod`](../UnfoldingInStages.lean/09-New.integral_quotMeasure_eq_integral_cosetMeasure_prod.md#frag-d9ae16a5) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
 - [`IsUnimodularHaar.of_freeEntries`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/07-IsUnimodularHaar.of_freeEntries.md#frag-dbf9081c) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 <!-- /frag:links -->
@@ -49,7 +49,7 @@ content_hash: a1b97d44532b
 ## 1 · `hasCutoff_of_proper` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d82640e88d63 noted=d82640e88d63 -->

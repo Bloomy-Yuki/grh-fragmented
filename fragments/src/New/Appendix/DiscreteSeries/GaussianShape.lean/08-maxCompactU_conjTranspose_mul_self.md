@@ -41,16 +41,16 @@ content_hash: "261383512489"
 - [`U_one_mem_unitaryGroup`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/32-U_one_mem_unitaryGroup.md#frag-0de8ce34) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`gapWeightedNormSq_neg_paramAddRho_le`](12-gapWeightedNormSq_neg_paramAddRho_le.md#frag-3b60714e)
 - [`norm_weightMinors_sq_le_exp`](09-norm_weightMinors_sq_le_exp.md#frag-a561f7f2)
 - [`exists_weightMinors_conj_reducedExp_eq_cexp`](10-exists_weightMinors_conj_reducedExp_eq_cexp.md#frag-c09300ce)
+- [`gapWeightedNormSq_neg_paramAddRho_le`](12-gapWeightedNormSq_neg_paramAddRho_le.md#frag-3b60714e)
 <!-- /frag:links -->
 
 <a id="frag-a7376a4b"></a>
 ## 1 · `maxCompactU_conjTranspose_mul_self` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cf4bd0b313c7 noted=cf4bd0b313c7 -->

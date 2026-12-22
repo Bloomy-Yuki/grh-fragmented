@@ -41,21 +41,21 @@ content_hash: a9890a6abbb8
 - [`HodgeTest.comp_snd_apply`](07-HodgeTest.id_fst-and-3-more.md#frag-88c8c879)
 
 **Used by:**
-- [`HodgeH.scale`](21-HodgeH.scale.md#frag-196d5ade)
-- [`scaleModule_comp_contractionPow`](../../../PadicComparison/HodgeTate/Map.lean/14-scaleModule_comp_contractionPow.md#frag-61ff2d29) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`New.Variety.map_scaledGraph_baseChange_cross`](../../WoodsHole.lean/03-New.Variety.map_scaledGraph_baseChange_cross.md#frag-63ac566c) · `src/Lib/Cohomology/WoodsHole.lean`
 - [`scaledGraph`](../FixedPointFormula.lean/11-scaledGraph-and-1-more.md#frag-8a31c0cb) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-c90e86c7) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`HodgeTatePair.tensorContractionCocycle_comp_wedgePairing`](../../../PadicComparison/HodgeTate/Map.lean/26-HodgeTatePair.tensorContractionCocycle_comp_wedgePairing.md#frag-d9258207) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`preimage_lift_le_preimage_scaledGraph`](../FixedPointFormula.lean/13-preimage_lift_le_preimage_scaledGraph.md#frag-dc8f4d2b) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-c90e86c7) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`HodgeH.scale`](21-HodgeH.scale.md#frag-196d5ade)
+- [`New.Variety.map_scaledGraph_baseChange_cross`](../../WoodsHole.lean/03-New.Variety.map_scaledGraph_baseChange_cross.md#frag-63ac566c) · `src/Lib/Cohomology/WoodsHole.lean`
 - [`hodgeTateMap_galois_twist`](../../../PadicComparison/HodgeTate/GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-e64c1fe3) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`scaleModule_comp_contractionPow`](../../../PadicComparison/HodgeTate/Map.lean/14-scaleModule_comp_contractionPow.md#frag-61ff2d29) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`HodgeTatePair.tensorContractionCocycle_comp_wedgePairing`](../../../PadicComparison/HodgeTate/Map.lean/26-HodgeTatePair.tensorContractionCocycle_comp_wedgePairing.md#frag-d9258207) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-9f3f719e"></a>
 ## 1 · `HodgeTest.scaleModule` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b0347b4a47bb noted=b0347b4a47bb -->

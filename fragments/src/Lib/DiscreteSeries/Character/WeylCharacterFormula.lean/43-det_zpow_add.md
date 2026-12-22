@@ -38,16 +38,16 @@ content_hash: c31bd7bbfa49
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`trace_weylRep`](44-trace_weylRep.md#frag-d2cce25f)
 - [`New.Variety.det_inv_rev_zpow`](../../../Shimura/Transfer/WeightOccurs.lean/10-New.Variety.det_inv_rev_zpow.md#frag-0a4f488b) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`New.Variety.rootCoeffEval_genericSchur_mul_det_zpow`](../../../Shimura/Transfer/WeightOccurs.lean/11-New.Variety.rootCoeffEval_genericSchur_mul_det_zpow.md#frag-96106026) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
-- [`trace_weylRep`](44-trace_weylRep.md#frag-d2cce25f)
 <!-- /frag:links -->
 
 <a id="frag-001040f4"></a>
 ## 1 · `det_zpow_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2f2004b9465b noted=2f2004b9465b -->

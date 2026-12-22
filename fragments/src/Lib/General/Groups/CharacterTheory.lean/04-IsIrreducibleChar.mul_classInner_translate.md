@@ -46,7 +46,7 @@ content_hash: d29621ae12c1
 ## 1 · `IsIrreducibleChar.mul_classInner_translate` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bf556d9786c0 noted=bf556d9786c0 -->

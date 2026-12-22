@@ -58,7 +58,7 @@ content_hash: a8a1f9c5a0e5
 ## 1 · `hasHeckePolynomial_of_pairing` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=73de8e82d9a7 noted=73de8e82d9a7 -->

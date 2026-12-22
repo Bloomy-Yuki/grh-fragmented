@@ -38,36 +38,36 @@ content_hash: ca25624654b0
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`finHeisenberg`](../FiniteMultiplier.lean/13-finHeisenberg.md#frag-16b28c25) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`isVacuum_finVac`](../FiniteMultiplier.lean/22-isVacuum_finVac.md#frag-8009b44b) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`Rep`](03-Rep.md#frag-1119c5ba)
+- [commands](06-beta_ne_zero-and-7-more.md#frag-e6519867)
 - [`moveBy`](09-moveBy.md#frag-0216a8d2)
+- [`IsVacuum.norm_beta_mul_le_one`](10-moveBy_one-and-1-more.md#frag-1e0d8cbe)
+- [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
+- [commands](../WeilOperators.lean/01-imports.md#frag-48cb9318) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [commands](../WeilOperators.lean/19-commands.md#frag-2568fe44) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`OrthogonalSum`](../WeilOperators.lean/20-OrthogonalSum.md#frag-5e1c7efb) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [commands](../WeilOperators.lean/33-measurePreserving_equiv.md#frag-2f4c243f) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef) · `src/Lib/Weil/Fock/Basic.lean`
+- [`isVacuum_realVac`](../../Fock/Basic.lean/14-isVacuum_realVac.md#frag-b2b56be4) · `src/Lib/Weil/Fock/Basic.lean`
+- [`fockMatrixCoeff_heisenbergDeriv_single`](../../Fock/PolynomialVectors.lean/05-fockMatrixCoeff_heisenbergDeriv_single.md#frag-332afe6b) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
+- [`fockMoment_realHeisenbergOp_le`](../../Fock/WeightedNorms.lean/04-fockMoment_realHeisenbergOp_le.md#frag-752fbf69) · `src/Lib/Weil/Fock/WeightedNorms.lean`
+- [`New.Fock.exists_norm_realHeisenbergOp_polyVector_le`](../../Fock/WeightedNorms.lean/22-New.Fock.exists_norm_realHeisenbergOp_polyVector_le.md#frag-66c8f38b) · `src/Lib/Weil/Fock/WeightedNorms.lean`
+- [`MixedModel.exists_fockMoment_slice_le`](../../MixedModel/FockSections.lean/03-MixedModel.exists_fockMoment_slice_le.md#frag-139b2f4a) · `src/Lib/Weil/MixedModel/FockSections.lean`
+- [`dataInner_heisenbergCombination`](../../MixedModel/NamedData.lean/11-dataInner_heisenbergCombination.md#frag-19da9132) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`exists_tsum_slice_le`](../../MixedModel/ZeroTerm.lean/22-exists_tsum_slice_le.md#frag-e9c5bef2) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`exists_classTerm_mul_eq_of_not_survives`](../../Periods/Unfolding.lean/14-exists_classTerm_mul_eq_of_not_survives.md#frag-e0d6d081) · `src/Lib/Weil/Periods/Unfolding.lean`
+- [`norm_dataInner_self_le`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/22-norm_dataInner_self_le.md#frag-cb2a1f22) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`New.Parameters.norm_omega_vac_le`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/14-New.Parameters.norm_omega_vac_le.md#frag-0c8ae358) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`norm_map_intVacuum_le`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/15-norm_map_intVacuum_le.md#frag-0ddb98c4) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`Rep`](03-Rep.md#frag-1119c5ba)
-- [`MixedModel.exists_fockMoment_slice_le`](../../MixedModel/FockSections.lean/03-MixedModel.exists_fockMoment_slice_le.md#frag-139b2f4a) · `src/Lib/Weil/MixedModel/FockSections.lean`
-- [`finHeisenberg`](../FiniteMultiplier.lean/13-finHeisenberg.md#frag-16b28c25) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
-- [`dataInner_heisenbergCombination`](../../MixedModel/NamedData.lean/11-dataInner_heisenbergCombination.md#frag-19da9132) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
-- [`IsVacuum.norm_beta_mul_le_one`](10-moveBy_one-and-1-more.md#frag-1e0d8cbe)
-- [`code`](../WeilOperators.lean/19-commands.md#frag-2568fe44) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`code`](../WeilOperators.lean/33-measurePreserving_equiv.md#frag-2f4c243f) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`fockMatrixCoeff_heisenbergDeriv_single`](../../Fock/PolynomialVectors.lean/05-fockMatrixCoeff_heisenbergDeriv_single.md#frag-332afe6b) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
-- [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef) · `src/Lib/Weil/Fock/Basic.lean`
-- [`code`](../WeilOperators.lean/01-imports.md#frag-48cb9318) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`OrthogonalSum`](../WeilOperators.lean/20-OrthogonalSum.md#frag-5e1c7efb) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`New.Fock.exists_norm_realHeisenbergOp_polyVector_le`](../../Fock/WeightedNorms.lean/22-New.Fock.exists_norm_realHeisenbergOp_polyVector_le.md#frag-66c8f38b) · `src/Lib/Weil/Fock/WeightedNorms.lean`
-- [`fockMoment_realHeisenbergOp_le`](../../Fock/WeightedNorms.lean/04-fockMoment_realHeisenbergOp_le.md#frag-752fbf69) · `src/Lib/Weil/Fock/WeightedNorms.lean`
-- [`isVacuum_finVac`](../FiniteMultiplier.lean/22-isVacuum_finVac.md#frag-8009b44b) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
-- [`isVacuum_realVac`](../../Fock/Basic.lean/14-isVacuum_realVac.md#frag-b2b56be4) · `src/Lib/Weil/Fock/Basic.lean`
-- [`norm_dataInner_self_le`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/22-norm_dataInner_self_le.md#frag-cb2a1f22) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`exists_classTerm_mul_eq_of_not_survives`](../../Periods/Unfolding.lean/14-exists_classTerm_mul_eq_of_not_survives.md#frag-e0d6d081) · `src/Lib/Weil/Periods/Unfolding.lean`
-- [`code`](06-beta_ne_zero-and-7-more.md#frag-e6519867)
-- [`exists_tsum_slice_le`](../../MixedModel/ZeroTerm.lean/22-exists_tsum_slice_le.md#frag-e9c5bef2) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-338007b4"></a>
 ## 1 · `New.Heisenberg` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d6f471d543f noted=2d6f471d543f -->

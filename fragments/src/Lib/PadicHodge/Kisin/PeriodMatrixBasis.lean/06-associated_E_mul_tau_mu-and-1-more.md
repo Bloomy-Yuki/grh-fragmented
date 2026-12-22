@@ -45,12 +45,12 @@ content_hash: 08b76f49f77a
 - [`associated_smul_of_dvd`](../../PeriodRings/Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-95986462) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`IsChartOf.exists_isPeriodMatrixOf`](40-IsChartOf.exists_isPeriodMatrixOf.md#frag-222f40f5)
-- [`exists_pow_mul_mem_amaxImage`](19-exists_pow_mul_mem_amaxImage.md#frag-3cc7de45)
-- [`exists_map_eq_pow_smul`](35-exists_map_eq_pow_smul.md#frag-5a26e113)
-- [`map_dvd_of_forall_mul_eq_smul_map`](../PeriodMatrixFrame.lean/09-map_dvd_of_forall_mul_eq_smul_map.md#frag-8d820f12) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
-- [`exists_dotProduct_pow_smul_sub_mul_mem_span_pow`](24-exists_dotProduct_pow_smul_sub_mul_mem_span_pow.md#frag-d2a9e24a)
 - [`associated_teichmuller_pow_p_pow_sub_one`](07-associated_teichmuller_pow_p_pow_sub_one.md#frag-eec67341)
+- [`exists_pow_mul_mem_amaxImage`](19-exists_pow_mul_mem_amaxImage.md#frag-3cc7de45)
+- [`exists_dotProduct_pow_smul_sub_mul_mem_span_pow`](24-exists_dotProduct_pow_smul_sub_mul_mem_span_pow.md#frag-d2a9e24a)
+- [`exists_map_eq_pow_smul`](35-exists_map_eq_pow_smul.md#frag-5a26e113)
+- [`IsChartOf.exists_isPeriodMatrixOf`](40-IsChartOf.exists_isPeriodMatrixOf.md#frag-222f40f5)
+- [`map_dvd_of_forall_mul_eq_smul_map`](../PeriodMatrixFrame.lean/09-map_dvd_of_forall_mul_eq_smul_map.md#frag-8d820f12) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
 - [`IsPeriodMatrix.exists_mul_smul_eq_of_fixesThetaZ`](../PeriodMatrixFrame.lean/12-IsPeriodMatrix.exists_mul_smul_eq_of_fixesThetaZ.md#frag-dc7c8521) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
 <!-- /frag:links -->
 

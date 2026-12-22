@@ -44,8 +44,8 @@ content_hash: 67ce4a86b260
 - [`alternant_apply`](13-torusEval_rootProd-and-2-more.md#frag-78431441)
 
 **Used by:**
-- [`apply_add_lowerCount`, `coeff_alternant`](../MultiplicityOrbitalIntegral.lean/24-coeff_alternant-and-2-more.md#frag-233474de) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`linearCombination_apply_conj`](../MultiplicityOrbitalIntegral.lean/17-linearCombination_apply_conj.md#frag-c575f1a0) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`coeff_alternant`, `apply_add_lowerCount`](../MultiplicityOrbitalIntegral.lean/24-coeff_alternant-and-2-more.md#frag-61090293) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 <!-- /frag:links -->
 
 <a id="frag-3e874a48"></a>

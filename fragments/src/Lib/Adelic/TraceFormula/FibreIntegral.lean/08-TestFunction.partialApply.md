@@ -47,7 +47,7 @@ content_hash: 64821fcadd2f
 ## 1 · `TestFunction.partialApply` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=68cf3daaa703 noted=68cf3daaa703 -->

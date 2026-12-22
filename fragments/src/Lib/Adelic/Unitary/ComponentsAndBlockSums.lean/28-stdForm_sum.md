@@ -40,8 +40,8 @@ content_hash: ab4e46e0564f
 
 **Used by:**
 - [`zeroTerm_doubleDatum_rho`](../../../SiegelWeil/RallisInner/Doubling.lean/12-zeroTerm_doubleDatum_rho.md#frag-20c485ea) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`mem_range_secondBlock`](../../../Weil/Periods/DescentVanishing.lean/21-mem_range_secondBlock.md#frag-21836307) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`exists_isAdapted_and_frame_eq`](../../../Weil/MixedModel/IsotropicSplitting.lean/53-exists_isAdapted_and_frame_eq.md#frag-6f9de384) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`mem_range_secondBlock`](../../../Weil/Periods/DescentVanishing.lean/21-mem_range_secondBlock.md#frag-21836307) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`New.Space.IsLastColumn.inv_mul_mem_range`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/12-New.Space.IsLastColumn.inv_mul_mem_range.md#frag-890988af) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: ab4e46e0564f
 ## 1 · `stdForm_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d03b82b23979 noted=d03b82b23979 -->

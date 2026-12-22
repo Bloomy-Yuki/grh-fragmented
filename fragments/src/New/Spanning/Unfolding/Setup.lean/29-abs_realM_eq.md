@@ -41,8 +41,8 @@ content_hash: b719cc6b629a
 - [`coe_realM`](09-basisScale_besselFrame-and-5-more.md#frag-f2c31c6e)
 
 **Used by:**
-- [`prod_abs_realM`](../../MainTerm/GlobalSieve.lean/34-prod_abs_realM.md#frag-5340acc5) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`densitySum_succ_le`](../../MainTerm/GlobalSieve.lean/28-densitySum_succ_le.md#frag-78d81165) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`prod_abs_realM`](../../MainTerm/GlobalSieve.lean/34-prod_abs_realM.md#frag-5340acc5) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`instance : D.filling.IsAdmissible`](../FillingAdmissible.lean/27-instance-D.filling.IsAdmissible.md#frag-f69222f3) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: b719cc6b629a
 ## 1 · `abs_realM_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5d8df33e8b6c noted=5d8df33e8b6c -->

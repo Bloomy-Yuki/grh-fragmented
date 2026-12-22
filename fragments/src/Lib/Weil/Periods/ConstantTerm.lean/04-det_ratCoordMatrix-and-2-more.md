@@ -51,8 +51,8 @@ content_hash: c892b21b6271
 - [`ratCoordMatrix_inclX`](../Grading.lean/08-ratCoordMatrix_inclX.md#frag-07a2f4e0) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
-- [`_root_.New.Seesaw.GradeZeroPart.zeroTerm_hom_omega`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/49-_root_.New.Seesaw.GradeZeroPart.zeroTerm_hom_omega.md#frag-74a90907) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`constTerm_mul_of_mem_unipotent`](31-constTerm_mul_of_mem_unipotent.md#frag-9a8092dc)
+- [`_root_.New.Seesaw.GradeZeroPart.zeroTerm_hom_omega`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/49-_root_.New.Seesaw.GradeZeroPart.zeroTerm_hom_omega.md#frag-74a90907) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`zeroTerm_splitting_tripleWeil`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/50-zeroTerm_splitting_tripleWeil.md#frag-12956168) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 <!-- /frag:links -->
 

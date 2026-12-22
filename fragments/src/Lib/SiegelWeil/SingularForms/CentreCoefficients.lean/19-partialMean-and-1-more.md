@@ -46,32 +46,32 @@ content_hash: 3e072c455fbd
 - [`lineShift`](17-lineShift.md#frag-551b01e5)
 
 **Used by:**
-- [`New.Exchange.IsEquivariantLift.partialMean_shear`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/16-New.Exchange.IsEquivariantLift.partialMean_shear.md#frag-2850abed) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`ShearInvariant.borderedCentreCoeff_eq`](39-ShearInvariant.borderedCentreCoeff_eq.md#frag-34c721c0)
-- [`partialMean_lineShift_symm_mul`](26-partialMean_lineShift_symm_mul.md#frag-6509d0f6)
-- [`borderedCentreCoeff_eq_quotMean`](36-borderedCentreCoeff_eq_quotMean.md#frag-66c3a949)
-- [`New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/18-New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum.md#frag-6851c794) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`exists_centreCoeff_ne_zero`, `shiftedMean_apply_zero`](20-shiftedMean_apply_zero-and-3-more.md#frag-69469b1b)
-- [`partialMean_radicalElement_mul`](41-partialMean_radicalElement_mul.md#frag-74d60112)
-- [`New.Exchange.IsEquivariantLift.exists_linear_partialMean`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/17-New.Exchange.IsEquivariantLift.exists_linear_partialMean.md#frag-86e6bef0) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`exists_straightPoint`](../UnimodularCoefficients.lean/35-exists_straightPoint.md#frag-88f1fc1e) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`ShearInvariant.partialMean_radicalCentre_mul`](38-ShearInvariant.partialMean_radicalCentre_mul.md#frag-8f49f299)
-- [`exists_centreCoeff_ne_zero`](../UnimodularCoefficients.lean/33-exists_centreCoeff_ne_zero.md#frag-b8bcf520) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`shiftedMean_apply_zero`, `exists_centreCoeff_ne_zero`](20-shiftedMean_apply_zero-and-3-more.md#frag-b1e5d3d4)
+- [`continuous_partialMean`](24-continuous_partialMean.md#frag-f29cd6d9)
 - [`partialMean_add`](25-partialMean_add.md#frag-ca41dcb9)
+- [`partialMean_lineShift_symm_mul`](26-partialMean_lineShift_symm_mul.md#frag-6509d0f6)
 - [`partialMean_radicalCentre_mul`](27-partialMean_radicalCentre_mul.md#frag-d634c47b)
 - [`shiftedMean_rat_add`](30-shiftedMean_rat_add.md#frag-e6f95398)
-- [`continuous_partialMean`](24-continuous_partialMean.md#frag-f29cd6d9)
-- [`ShearInvariant`](34-ShearInvariant-and-1-more.md#frag-f603d771)
 - [`shiftedMean_symm_eq_smul`](32-shiftedMean_symm_eq_smul.md#frag-fbc6709e)
-- [`shiftedMean_add_of_isIntMatrix`](../UnimodularCoefficients.lean/37-shiftedMean_add_of_isIntMatrix.md#frag-0d51e570) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`centreCoeff_eq_zero_of_shiftedMean_eq_zero`, `shiftedMean_symm_eq_zero`](33-centreCoeff_eq_zero_of_shiftedMean_eq_zero-and-1-more.md#frag-2ecc33a1)
+- [`ShearInvariant`](34-ShearInvariant-and-1-more.md#frag-f603d771)
+- [`borderedCentreCoeff_eq_quotMean`](36-borderedCentreCoeff_eq_quotMean.md#frag-9c47dc81)
+- [`ShearInvariant.partialMean_radicalCentre_mul`](38-ShearInvariant.partialMean_radicalCentre_mul.md#frag-8f49f299)
+- [`ShearInvariant.borderedCentreCoeff_eq`](39-ShearInvariant.borderedCentreCoeff_eq.md#frag-34c721c0)
+- [`partialMean_radicalElement_mul`](41-partialMean_radicalElement_mul.md#frag-a4329ca1)
+- [`exists_centreCoeff_ne_zero`](../UnimodularCoefficients.lean/33-exists_centreCoeff_ne_zero.md#frag-b8bcf520) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`exists_straightPoint`](../UnimodularCoefficients.lean/35-exists_straightPoint.md#frag-d23d3923) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`New.Exchange.IsEquivariantLift.partialMean_shear`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/16-New.Exchange.IsEquivariantLift.partialMean_shear.md#frag-2850abed) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`New.Exchange.IsEquivariantLift.exists_linear_partialMean`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/17-New.Exchange.IsEquivariantLift.exists_linear_partialMean.md#frag-86e6bef0) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/18-New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum.md#frag-6851c794) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`shiftedMean_lineShift_mul`](28-shiftedMean_lineShift_mul.md#frag-3472c09a)
-- [`isIntMatrix_of_shiftedMean_ne_zero`](../UnimodularCoefficients.lean/36-isIntMatrix_of_shiftedMean_ne_zero.md#frag-43cfe6d9) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 - [`shiftedMean_symm_lineShift_mul`](29-shiftedMean_symm_lineShift_mul.md#frag-5fafa0b9)
 - [`centreCoeff_eq_mul_of_shiftedMean_eq_smul`](31-centreCoeff_eq_mul_of_shiftedMean_eq_smul.md#frag-73d86096)
-- [`centreCoeff_eq_zero_of_unimodular`](../UnimodularCoefficients.lean/39-centreCoeff_eq_zero_of_unimodular.md#frag-9adb5105) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`isIntMatrix_inv_siegelBracket`](../UnimodularCoefficients.lean/38-isIntMatrix_inv_siegelBracket.md#frag-bf0bcf99) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`centreCoeff_eq_zero_of_shiftedMean_eq_zero`, `shiftedMean_symm_eq_zero`](33-centreCoeff_eq_zero_of_shiftedMean_eq_zero-and-1-more.md#frag-2ecc33a1)
 - [`isIntMatrix_siegelBracket`](../UnimodularCoefficients.lean/34-isIntMatrix_siegelBracket.md#frag-cbe256d0) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`isIntMatrix_of_shiftedMean_ne_zero`](../UnimodularCoefficients.lean/36-isIntMatrix_of_shiftedMean_ne_zero.md#frag-43cfe6d9) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`shiftedMean_add_of_isIntMatrix`](../UnimodularCoefficients.lean/37-shiftedMean_add_of_isIntMatrix.md#frag-60cc925f) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`isIntMatrix_inv_siegelBracket`](../UnimodularCoefficients.lean/38-isIntMatrix_inv_siegelBracket.md#frag-bf0bcf99) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`centreCoeff_eq_zero_of_unimodular`](../UnimodularCoefficients.lean/39-centreCoeff_eq_zero_of_unimodular.md#frag-9adb5105) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-ae5dc90a"></a>

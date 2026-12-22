@@ -50,7 +50,7 @@ content_hash: e8e86f813092
 ## 1 · `classPoints_of_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=00a9ba7b65ca noted=00a9ba7b65ca -->

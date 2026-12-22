@@ -38,18 +38,18 @@ content_hash: 3858d7eba45b
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`pairingMap_mul_nearInverse_apply`](15-pairingMap_mul_nearInverse_apply.md#frag-04233a9b)
-- [`nearInverse`, `pairingMap`](14-pairingMap-and-1-more.md#frag-4e43d28e)
-- [`IsEdgePairing.edgeHeckeOperator_regroup`](39-IsEdgePairing.edgeHeckeOperator_regroup.md#frag-71f877fb)
-- [`edgewise_mulVec`](13-edgewise_mulVec.md#frag-86510114)
 - [`edgewise_mul`](12-edgewise_mul.md#frag-c60dae62)
+- [`edgewise_mulVec`](13-edgewise_mulVec.md#frag-86510114)
+- [`pairingMap`, `nearInverse`](14-pairingMap-and-1-more.md#frag-827ed113)
+- [`pairingMap_mul_nearInverse_apply`](15-pairingMap_mul_nearInverse_apply.md#frag-04233a9b)
+- [`IsEdgePairing.edgeHeckeOperator_regroup`](39-IsEdgePairing.edgeHeckeOperator_regroup.md#frag-71f877fb)
 <!-- /frag:links -->
 
 <a id="frag-80d4eb54"></a>
 ## 1 · `edgewise` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=af1dcaab0c3f noted=af1dcaab0c3f -->

@@ -50,7 +50,7 @@ content_hash: 78fad5f04712
 ## 1 · `sqrt_genIndex_det_gram_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6604afc431e8 noted=6604afc431e8 -->

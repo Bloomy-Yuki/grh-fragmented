@@ -40,65 +40,65 @@ content_hash: 691e5f3d3373
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`isSchwartzBruhat_residueDatum`](../../../General/Algebra/LevelModulus.lean/12-isSchwartzBruhat_residueDatum.md#frag-8b2c9c6a) · `src/Lib/General/Algebra/LevelModulus.lean`
+- [`New.SiegelWeil.exists_zeroTerm_omega_schrodingerOp_eq_smul`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/35-New.SiegelWeil.exists_zeroTerm_omega_schrodingerOp_eq_smul.md#frag-933371f1) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`New.SiegelWeil.exists_zeroTerm_transferPoint_eq`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/36-New.SiegelWeil.exists_zeroTerm_transferPoint_eq.md#frag-6a91f151) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`New.SiegelWeil.exists_mixedValue_eq_gaussian_mul`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/13-New.SiegelWeil.exists_mixedValue_eq_gaussian_mul.md#frag-fff961f6) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`New.classSum_eq_mul_normDensity`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/18-New.classSum_eq_mul_normDensity.md#frag-494ffd36) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`IsClean`](../../../SiegelWeil/RallisInner/Doubling.lean/06-cosetTerm-and-2-more.md#frag-a1e092f3) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`isSchwartzBruhat_liftFn`](../../DualPair/Defs.lean/28-isSchwartzBruhat_liftFn.md#frag-01055629) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`exists_norm_schrodingerOp_le_of_isShortPair`](../../DualPair/KernelDecay.lean/11-exists_norm_schrodingerOp_le_of_isShortPair.md#frag-0312c98d) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`instance (y : n → 𝔸f E) : IsSchwartzBruhat S (schrodingerAc…`](25-instance-y-n-Af-E-IsSchwartzBruhat-S-schrodingerAc.md#frag-03a7ac8e)
-- [`pairTheta_decay_of_injective`](../../DualPair/KernelDecay.lean/14-pairTheta_decay_of_injective.md#frag-03b6c443) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`hasIntegrableTerms_integrated_schrodingerOp`](../../DualPair/ThetaIntegrals.lean/11-hasIntegrableTerms_integrated_schrodingerOp.md#frag-0de5ef91) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
-- [`flipCoords_map_schrodingerOp`](../../DualPair/Flip.lean/09-flipCoords_map_schrodingerOp.md#frag-15bc4dcf) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`isSchwartzBruhat_boxIndicator`](12-isSchwartzBruhat_boxIndicator.md#frag-1ebe1078)
-- [`pairTheta_decay_of_onto`](../../DualPair/KernelDecay.lean/13-pairTheta_decay_of_onto.md#frag-2105172b) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`DescentsVanish.bddAbove_lift`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/11-DescentsVanish.bddAbove_lift.md#frag-21d841c7) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
-- [`eventually_const`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/34-eventually_const.md#frag-267cb389) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`comp`](13-comp.md#frag-29665f91)
-- [`isSchwartzBruhat_liftFn_mul`](../../../../New/UpperBound/Objects/Columns.lean/16-isSchwartzBruhat_liftFn_mul.md#frag-3223923f) · `src/New/UpperBound/Objects/Columns.lean`
 - [`pairWeil_schrodingerOp_of_mem_supportedOn`](../../DualPair/FiniteAction.lean/11-pairWeil_schrodingerOp_of_mem_supportedOn.md#frag-388619b5) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`Space.omega_schrodingerOp_of_mem`](../../DualPair/FiniteAction.lean/12-Space.omega_schrodingerOp_of_mem.md#frag-f13f744f) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`pairWeil_schrodingerOp_of_mem`](../../DualPair/FiniteAction.lean/13-pairWeil_schrodingerOp_of_mem.md#frag-eb8a9c22) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`flipCoords_map_schrodingerOp`](../../DualPair/Flip.lean/09-flipCoords_map_schrodingerOp.md#frag-15bc4dcf) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`map_schrodingerOp_of_map_vacElem`](../../DualPair/GaloisLaw.lean/16-map_schrodingerOp_of_map_vacElem.md#frag-bf16d123) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
+- [`exists_map_schrodingerOp`](../../DualPair/GaloisLaw.lean/19-exists_map_schrodingerOp.md#frag-fd34323f) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
+- [`exists_norm_schrodingerOp_le_of_isShortPair`](../../DualPair/KernelDecay.lean/11-exists_norm_schrodingerOp_le_of_isShortPair.md#frag-0312c98d) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`exists_norm_pairWeil_schrodingerOp_mul_pow_le`](../../DualPair/KernelDecay.lean/12-exists_norm_pairWeil_schrodingerOp_mul_pow_le.md#frag-74c10af4) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`pairTheta_decay_of_onto`](../../DualPair/KernelDecay.lean/13-pairTheta_decay_of_onto.md#frag-2105172b) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`pairTheta_decay_of_injective`](../../DualPair/KernelDecay.lean/14-pairTheta_decay_of_injective.md#frag-03b6c443) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`Space.map_eq_zero_of_support_not_orthogonal`](../../DualPair/ShortIsotropicVectors.lean/07-Space.map_eq_zero_of_support_not_orthogonal.md#frag-5b00b2c2) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
+- [`map_schrodingerOp_eq_zero_of_invariant`](../../DualPair/ShortIsotropicVectors.lean/09-map_schrodingerOp_eq_zero_of_invariant.md#frag-886bf185) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
+- [`exists_tsum_thetaTerm_schrodingerOp_le`](../../DualPair/ThetaIntegrals.lean/10-exists_tsum_thetaTerm_schrodingerOp_le.md#frag-c6afe3f3) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`hasIntegrableTerms_integrated_schrodingerOp`](../../DualPair/ThetaIntegrals.lean/11-hasIntegrableTerms_integrated_schrodingerOp.md#frag-0de5ef91) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`ReadsAt.isSchwartzBruhat`](../../DualPair/ThetaIntegrals.lean/13-ReadsAt.isSchwartzBruhat.md#frag-b981d5fc) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`rho_schrodingerOp`](../NamedData.lean/14-rho_schrodingerOp.md#frag-5189dc29) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`dataInner_schrodingerOp`](../NamedData.lean/15-dataInner_schrodingerOp.md#frag-3f80dab7) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`CoordChange.map_schrodingerOp`](../NamedData.lean/17-CoordChange.map_schrodingerOp.md#frag-fa113369) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`Space.boxProd_schrodingerOp`](../NamedData.lean/20-Space.boxProd_schrodingerOp.md#frag-cd488822) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`schrodingerOp_union`](../NamedData.lean/21-schrodingerOp_union.md#frag-9bccf165) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`boxIndicator_apply`](05-boxIndicator_apply-and-2-more.md#frag-8b4d167b)
+- [commands, `schrodingerAct`](08-schrodingerAct.md#frag-99e42f7f)
+- [`isSchwartzBruhat_boxIndicator`](12-isSchwartzBruhat_boxIndicator.md#frag-1ebe1078)
+- [`comp`](13-comp.md#frag-29665f91)
+- [`comp_add`, `comp_mulVec`](14-comp_add-and-1-more.md#frag-ca6a77ba)
+- [`instance (t : (𝔸f E)ˣ) (z : n → 𝔸f E) : IsSchwartzBruhat S…`](18-instance-t-Af-E-x-z-n-Af-E-IsSchwartzBruhat-S.md#frag-dba99500)
+- [`instance (y : n → 𝔸f E) : IsSchwartzBruhat S (schrodingerAc…`](25-instance-y-n-Af-E-IsSchwartzBruhat-S-schrodingerAc.md#frag-03a7ac8e)
+- [`_root_.New.Space.mem_range_schrodingerCombination`](26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-ca237ee8)
+- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](../ZeroTerm.lean/21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-700b2bf5) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`DescentsVanish.of_schrodingerOp`](../../Periods/DescentVanishing.lean/04-DescentsVanish.of_schrodingerOp.md#frag-7b7273ea) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`exists_areMatched_modDatum_eq`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/26-exists_areMatched_modDatum_eq.md#frag-8ebf2085) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`eventually_const`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/34-eventually_const.md#frag-267cb389) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`isSchwartzBruhat_residueDatum_residueBlockDatum`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/47-isSchwartzBruhat_residueDatum_residueBlockDatum.md#frag-709b1a26) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`instance (A : Gf E r) : IsSchwartzBruhat O.places (O.transl…`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/48-instance-A-Gf-E-r-IsSchwartzBruhat-O.places-O.transl.md#frag-842bdd67) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`eq_smul_translatedBlockFn`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/58-eq_smul_translatedBlockFn.md#frag-6e69a840) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`descentPairing_translate`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/66-descentPairing_translate.md#frag-f4bf540a) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`descentPairing_levelTranslate`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/67-descentPairing_levelTranslate.md#frag-787be0cc) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`levelTranslate_idem_smul`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/71-levelTranslate_idem_smul.md#frag-f8c84a5e) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`exists_norm_theta_sub_zeroTerm_le`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/10-exists_norm_theta_sub_zeroTerm_le.md#frag-fcf2efb5) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`DescentsVanish.bddAbove_lift`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/11-DescentsVanish.bddAbove_lift.md#frag-21d841c7) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`LValueData.map_pairWeilFinite_blockDatum`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/31-LValueData.map_pairWeilFinite_blockDatum.md#frag-43271b55) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`sum_heckePolyCoeff_smul_modDatum_eq_modDatum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/09-sum_heckePolyCoeff_smul_modDatum_eq_modDatum.md#frag-4685b799) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
-- [`New.classSum_eq_mul_normDensity`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/18-New.classSum_eq_mul_normDensity.md#frag-494ffd36) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`rho_schrodingerOp`](../NamedData.lean/14-rho_schrodingerOp.md#frag-5189dc29) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`Space.map_eq_zero_of_support_not_orthogonal`](../../DualPair/ShortIsotropicVectors.lean/07-Space.map_eq_zero_of_support_not_orthogonal.md#frag-5b00b2c2) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
-- [`New.SiegelWeil.exists_zeroTerm_transferPoint_eq`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/36-New.SiegelWeil.exists_zeroTerm_transferPoint_eq.md#frag-6a91f151) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`eq_smul_translatedBlockFn`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/58-eq_smul_translatedBlockFn.md#frag-6e69a840) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](../ZeroTerm.lean/21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-700b2bf5) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`isSchwartzBruhat_residueDatum_residueBlockDatum`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/47-isSchwartzBruhat_residueDatum_residueBlockDatum.md#frag-709b1a26) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`exists_norm_pairWeil_schrodingerOp_mul_pow_le`](../../DualPair/KernelDecay.lean/12-exists_norm_pairWeil_schrodingerOp_mul_pow_le.md#frag-74c10af4) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`descentPairing_levelTranslate`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/67-descentPairing_levelTranslate.md#frag-787be0cc) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`DescentsVanish.of_schrodingerOp`](../../Periods/DescentVanishing.lean/04-DescentsVanish.of_schrodingerOp.md#frag-7b7273ea) · `src/Lib/Weil/Periods/DescentVanishing.lean`
-- [`instance (A : Gf E r) : IsSchwartzBruhat O.places (O.transl…`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/48-instance-A-Gf-E-r-IsSchwartzBruhat-O.places-O.transl.md#frag-842bdd67) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`map_schrodingerOp_eq_zero_of_invariant`](../../DualPair/ShortIsotropicVectors.lean/09-map_schrodingerOp_eq_zero_of_invariant.md#frag-886bf185) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
-- [`isSchwartzBruhat_residueDatum`](../../../General/Algebra/LevelModulus.lean/12-isSchwartzBruhat_residueDatum.md#frag-8b2c9c6a) · `src/Lib/General/Algebra/LevelModulus.lean`
-- [`boxIndicator_apply`](05-boxIndicator_apply-and-2-more.md#frag-8b4d167b)
-- [`exists_areMatched_modDatum_eq`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/26-exists_areMatched_modDatum_eq.md#frag-8ebf2085) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`isSchwartzBruhat_liftFn`](../../../../New/UpperBound/Objects/Columns.lean/15-isSchwartzBruhat_liftFn.md#frag-8f8779f8) · `src/New/UpperBound/Objects/Columns.lean`
-- [`New.SiegelWeil.exists_zeroTerm_omega_schrodingerOp_eq_smul`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/35-New.SiegelWeil.exists_zeroTerm_omega_schrodingerOp_eq_smul.md#frag-933371f1) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`code`, `schrodingerAct`](08-schrodingerAct.md#frag-99e42f7f)
-- [`schrodingerOp_union`](../NamedData.lean/21-schrodingerOp_union.md#frag-9bccf165) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`IsClean`](../../../SiegelWeil/RallisInner/Doubling.lean/06-cosetTerm-and-2-more.md#frag-a1e092f3) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`exists_map_schrodingerOp`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/08-exists_map_schrodingerOp.md#frag-b4e04a4b) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`ReadsAt.isSchwartzBruhat`](../../DualPair/ThetaIntegrals.lean/13-ReadsAt.isSchwartzBruhat.md#frag-b981d5fc) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
-- [`map_schrodingerOp_of_map_vacElem`](../../DualPair/GaloisLaw.lean/16-map_schrodingerOp_of_map_vacElem.md#frag-bf16d123) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
-- [`exists_tsum_thetaTerm_schrodingerOp_le`](../../DualPair/ThetaIntegrals.lean/10-exists_tsum_thetaTerm_schrodingerOp_le.md#frag-c6afe3f3) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
-- [`_root_.New.Space.mem_range_schrodingerCombination`](26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-ca237ee8)
-- [`comp_add`, `comp_mulVec`](14-comp_add-and-1-more.md#frag-ca6a77ba)
-- [`Space.boxProd_schrodingerOp`](../NamedData.lean/20-Space.boxProd_schrodingerOp.md#frag-cd488822) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`instance (t : (𝔸f E)ˣ) (z : n → 𝔸f E) : IsSchwartzBruhat S…`](18-instance-t-Af-E-x-z-n-Af-E-IsSchwartzBruhat-S.md#frag-dba99500)
-- [`pairWeil_schrodingerOp_of_mem`](../../DualPair/FiniteAction.lean/13-pairWeil_schrodingerOp_of_mem.md#frag-eb8a9c22) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`Space.omega_schrodingerOp_of_mem`](../../DualPair/FiniteAction.lean/12-Space.omega_schrodingerOp_of_mem.md#frag-f13f744f) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`descentPairing_translate`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/66-descentPairing_translate.md#frag-f4bf540a) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`levelTranslate_idem_smul`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/71-levelTranslate_idem_smul.md#frag-f8c84a5e) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`CoordChange.map_schrodingerOp`](../NamedData.lean/17-CoordChange.map_schrodingerOp.md#frag-fa113369) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`exists_norm_theta_sub_zeroTerm_le`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/10-exists_norm_theta_sub_zeroTerm_le.md#frag-fcf2efb5) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
-- [`exists_map_schrodingerOp`](../../DualPair/GaloisLaw.lean/19-exists_map_schrodingerOp.md#frag-fd34323f) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
-- [`New.SiegelWeil.exists_mixedValue_eq_gaussian_mul`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/13-New.SiegelWeil.exists_mixedValue_eq_gaussian_mul.md#frag-fff961f6) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`isSchwartzBruhat_liftFn`](../../../../New/UpperBound/Objects/Columns.lean/15-isSchwartzBruhat_liftFn.md#frag-8f8779f8) · `src/New/UpperBound/Objects/Columns.lean`
+- [`isSchwartzBruhat_liftFn_mul`](../../../../New/UpperBound/Objects/Columns.lean/16-isSchwartzBruhat_liftFn_mul.md#frag-3223923f) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
 <a id="frag-6331077d"></a>
 ## 1 · `IsSchwartzBruhat` — class
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d70c460ab246 noted=d70c460ab246 -->

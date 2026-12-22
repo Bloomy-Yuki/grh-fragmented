@@ -56,9 +56,9 @@ content_hash: a72f4c6158f9
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`framePoint_lineTermSplitting_diag`](../TestVector.lean/19-framePoint_lineTermSplitting_diag.md#frag-1997215a) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`stdRowDatum_frameAt_lineTermSplitting`](../LineGaussSums.lean/19-stdRowDatum_frameAt_lineTermSplitting.md#frag-1a2e5c19) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`isAdapted_lineTermSplitting`](16-isAdapted_lineTermSplitting.md#frag-95c2280e)
+- [`framePoint_lineTermSplitting_diag`](../TestVector.lean/19-framePoint_lineTermSplitting_diag.md#frag-1997215a) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 <!-- /frag:links -->
 
 <a id="frag-7221c289"></a>

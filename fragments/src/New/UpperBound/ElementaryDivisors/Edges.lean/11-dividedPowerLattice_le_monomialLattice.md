@@ -49,7 +49,7 @@ content_hash: fb3059bc71dd
 ## 1 · `dividedPowerLattice_le_monomialLattice` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8407d80cfa2b noted=8407d80cfa2b -->

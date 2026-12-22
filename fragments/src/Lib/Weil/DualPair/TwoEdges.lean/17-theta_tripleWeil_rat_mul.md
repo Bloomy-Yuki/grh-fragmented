@@ -44,15 +44,15 @@ content_hash: baae8df9f1bb
 - [`theta_tripleWeil_mul_mul_eq_of_mem_Gamma`](16-theta_tripleWeil_mul_mul_eq_of_mem_Gamma.md#frag-75b42503)
 
 **Used by:**
-- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`integrable_algFormCoeff_mul_theta_tripleWeil`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/02-integrable_algFormCoeff_mul_theta_tripleWeil.md#frag-b6d71e54) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-d8960047"></a>
 ## 1 · `theta_tripleWeil_rat_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=da8162e1a631 noted=da8162e1a631 -->

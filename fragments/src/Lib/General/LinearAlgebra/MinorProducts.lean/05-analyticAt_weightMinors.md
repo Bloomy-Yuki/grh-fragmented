@@ -44,12 +44,12 @@ content_hash: 499dd1cafb75
 - [`principalMinor_eq_det`](../HermitianMatrices.lean/07-principalMinor_eq_det.md#frag-6d9ef95e) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`isHolOfWeight_weightMinors`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/14-isHolOfWeight_weightMinors.md#frag-11a30207) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
-- [`code`](../../../DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/15-IsHolOfWeight.sum.md#frag-3aa9a7b5) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
-- [`DiscreteSeries.continuous_weightMinors`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/08-DiscreteSeries.continuous_weightMinors.md#frag-7936b936) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 - [`splittingIntegral_mul_conjTranspose_mul`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/13-splittingIntegral_mul_conjTranspose_mul.md#frag-9724e1a3) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`analyticAt_holMinors`](../../../DiscreteSeries/Holomorphic/ModelFunction.lean/19-analyticAt_holMinors.md#frag-98378e20) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
+- [`DiscreteSeries.continuous_weightMinors`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/08-DiscreteSeries.continuous_weightMinors.md#frag-7936b936) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`isHolOfWeight_weightMinors`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/14-isHolOfWeight_weightMinors.md#frag-11a30207) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 - [`IsHolOfWeight.circle_mean_weightMinors`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/29-IsHolOfWeight.circle_mean_weightMinors.md#frag-f00cb26d) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [commands](../../../DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/15-IsHolOfWeight.sum.md#frag-3aa9a7b5) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
+- [`analyticAt_holMinors`](../../../DiscreteSeries/Holomorphic/ModelFunction.lean/19-analyticAt_holMinors.md#frag-98378e20) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-a4d4f9f7"></a>

@@ -39,10 +39,10 @@ content_hash: 065924f8fd6a
 - [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`TestCohomology.mayer_vietoris_injective_of_sub_surjective`](../ProperFunctors.lean/05-TestCohomology.mayer_vietoris_injective_of_sub_surjective.md#frag-154af160) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`HasPartitions.isCohomDense_partition`](23-HasPartitions.isCohomDense_partition.md#frag-1bf1ea91)
-- [`TestCohomology.mayer_vietoris_bijective`](../ProperFunctors.lean/06-TestCohomology.mayer_vietoris_bijective.md#frag-5a9ce5ab) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`IsClosedClass.freeAb_iSup`](11-IsClosedClass.freeAb_iSup.md#frag-92c7642e)
+- [`HasPartitions.isCohomDense_partition`](23-HasPartitions.isCohomDense_partition.md#frag-1bf1ea91)
+- [`TestCohomology.mayer_vietoris_injective_of_sub_surjective`](../ProperFunctors.lean/05-TestCohomology.mayer_vietoris_injective_of_sub_surjective.md#frag-154af160) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`TestCohomology.mayer_vietoris_bijective`](../ProperFunctors.lean/06-TestCohomology.mayer_vietoris_bijective.md#frag-5a9ce5ab) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 <!-- /frag:links -->
 
 <a id="frag-bd34ac31"></a>

@@ -35,16 +35,19 @@ content_hash: 770aee4cd99a
 <!-- frag:links -->
 **Source:** [`src/Lib/Weil/Unramified/HeckeTransfer.lean` L2–6](../../../../../../src/Lib/Weil/Unramified/HeckeTransfer.lean#L2-L6) · **File overview:** [HeckeTransfer.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/ClassField/Avatar/HeckeBaseChange.lean`](../../../ClassField/Avatar/HeckeBaseChange.lean/README.md)
+- [`src/Lib/General/Combinatorics.lean`](../../../General/Combinatorics.lean/README.md)
+- [`src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`](../../../General/LinearAlgebra/BlockEmbeddings.lean/README.md)
+- [`src/Lib/Weil/DualPair/FiniteAction.lean`](../../DualPair/FiniteAction.lean/README.md)
+- [`src/Lib/Weil/Lift.lean`](../../Lift.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-9f1630c1"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0f50450ccc6d noted=0f50450ccc6d -->
@@ -59,10 +62,7 @@ import Lib.Weil.Lift
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <!-- frag:nav -->

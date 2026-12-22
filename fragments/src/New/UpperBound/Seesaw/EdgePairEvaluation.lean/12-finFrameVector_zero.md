@@ -43,17 +43,17 @@ content_hash: 703558ed9d12
 - [`_root_.New.Space.Splitting.iFin`, `_root_.New.Space.Splitting.isotropicBasisFin`](10-_root_.New.Space.Splitting.iFin-and-1-more.md#frag-db0e3ae5)
 
 **Used by:**
-- [`exists_zeroTermFin_finHeisenbergOp_add`](17-exists_zeroTermFin_finHeisenbergOp_add.md#frag-0440a1b7)
-- [`conjTranspose_mulVec_iFin_add_isotropicBasisFin`](21-conjTranspose_mulVec_iFin_add_isotropicBasisFin.md#frag-4d288e85)
 - [`exists_eq_iFin_add_isotropicBasisFin_of_mulVec_eq_zero`](14-exists_eq_iFin_add_isotropicBasisFin_of_mulVec_eq_zero.md#frag-6626586d)
+- [`exists_zeroTermFin_finHeisenbergOp_add`](17-exists_zeroTermFin_finHeisenbergOp_add.md#frag-0440a1b7)
 - [`finHeisenbergOp_zeroTermFin_vacElem`](19-finHeisenbergOp_zeroTermFin_vacElem.md#frag-e63d24a6)
+- [`conjTranspose_mulVec_iFin_add_isotropicBasisFin`](21-conjTranspose_mulVec_iFin_add_isotropicBasisFin.md#frag-4d288e85)
 <!-- /frag:links -->
 
 <a id="frag-9bec8ab8"></a>
 ## 1 · `finFrameVector_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=101a25177ec0 noted=101a25177ec0 -->

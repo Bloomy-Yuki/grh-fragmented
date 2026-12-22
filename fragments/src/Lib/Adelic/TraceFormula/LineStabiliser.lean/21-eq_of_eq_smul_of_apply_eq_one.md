@@ -39,15 +39,15 @@ content_hash: cd0f4a2e365a
 - [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`lineLower_eq_sum`](34-lineLower_eq_sum.md#frag-3a756ed6)
 - [`lineRaise_eq_sum`](33-lineRaise_eq_sum.md#frag-9b56f469)
+- [`lineLower_eq_sum`](34-lineLower_eq_sum.md#frag-3a756ed6)
 <!-- /frag:links -->
 
 <a id="frag-7d41007d"></a>
 ## 1 · `eq_of_eq_smul_of_apply_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8e4f8ee17e68 noted=8e4f8ee17e68 -->

@@ -50,7 +50,7 @@ content_hash: 4daa46fcfd11
 ## 1 · `map_gradedGram_apply_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8be9c5588ad3 noted=8be9c5588ad3 -->

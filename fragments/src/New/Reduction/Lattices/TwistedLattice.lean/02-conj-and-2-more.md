@@ -43,24 +43,24 @@ $$\mathcal{O}_\iota=\lbrace x\in\mathbb{C} : |\iota(x)|\leq 1\rbrace .$$
 - [`complexToCp`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/26-complexToCp-and-1-more.md#frag-fe4f6137) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
-- [`heightLe_pow_mul_det_gram`](27-heightLe_pow_mul_det_gram.md#frag-007eb594)
 - [`conj_snd_apply`, `norm_place`, `inv_pow_le_norm_of_dvd`](03-conj_snd_apply-and-2-more.md#frag-5676a1e4)
-- [`covolume_add_index_nonneg`](28-covolume_add_index_nonneg.md#frag-58f7706d)
-- [`norm_pow_mul_det_gram_le`](26-norm_pow_mul_det_gram_le.md#frag-613a878f)
 - [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)
 - [`norm_det_mul_det_gram_le_one`](24-norm_det_mul_det_gram_le_one.md#frag-febeb1ed)
+- [`norm_pow_mul_det_gram_le`](26-norm_pow_mul_det_gram_le.md#frag-a786707b)
+- [`heightLe_pow_mul_det_gram`](27-heightLe_pow_mul_det_gram.md#frag-80233f8b)
+- [`covolume_add_index_nonneg`](28-covolume_add_index_nonneg.md#frag-58f7706d)
+- [`IsAuxiliaryForm`](../../../Determinant/Twist/LongForms.lean/02-IsAuxiliaryForm.md#frag-72e07d13) · `src/New/Determinant/Twist/LongForms.lean`
 - [`integral_forms_long`](../../../Determinant/Twist/LongForms.lean/09-integral_forms_long.md#frag-32e23b36) · `src/New/Determinant/Twist/LongForms.lean`
+- [`targetLattice`](../../IntegralTargetForms.lean/03-targetLattice.md#frag-441a5056) · `src/New/Reduction/IntegralTargetForms.lean`
 - [`mem_integralVectors_targetLattice`](../../IntegralTargetForms.lean/04-mem_integralVectors_targetLattice-and-2-more.md#frag-3a96f134) · `src/New/Reduction/IntegralTargetForms.lean`
 - [`integralRamified`](../../ShortAndEnough.lean/13-integralRamified.md#frag-3ab339a1) · `src/New/Reduction/ShortAndEnough.lean`
 - [`normalizedPoincare_mem_integralVectors`](../../ShortAndEnough.lean/18-normalizedPoincare_mem_integralVectors.md#frag-42b8ccc8) · `src/New/Reduction/ShortAndEnough.lean`
-- [`targetLattice`](../../IntegralTargetForms.lean/03-targetLattice.md#frag-441a5056) · `src/New/Reduction/IntegralTargetForms.lean`
-- [`IsAuxiliaryForm`](../../../Determinant/Twist/LongForms.lean/02-IsAuxiliaryForm.md#frag-72e07d13) · `src/New/Determinant/Twist/LongForms.lean`
-- [`Carries.fromBlocks`](05-Carries.fromBlocks.md#frag-01f5bd51)
-- [`exists_matrix_elim_mem_lattice`](25-exists_matrix_elim_mem_lattice.md#frag-54c4acf3)
-- [`IndexLe`](10-IndexLe.md#frag-7586ec63)
-- [`integralVectors`](08-integralVectors.md#frag-b7d9485c)
-- [`indexLe_of_colengthDvd`](13-indexLe_of_colengthDvd.md#frag-ccf215cd)
 - [`Carries`](04-Carries.md#frag-f84ae761)
+- [`Carries.fromBlocks`](05-Carries.fromBlocks.md#frag-01f5bd51)
+- [`integralVectors`](08-integralVectors.md#frag-b7d9485c)
+- [`IndexLe`](10-IndexLe.md#frag-7586ec63)
+- [`indexLe_of_colengthDvd`](13-indexLe_of_colengthDvd.md#frag-ccf215cd)
+- [`exists_matrix_elim_mem_lattice`](25-exists_matrix_elim_mem_lattice.md#frag-b11119ce)
 <!-- /frag:links -->
 
 <a id="frag-aed3e2e9"></a>

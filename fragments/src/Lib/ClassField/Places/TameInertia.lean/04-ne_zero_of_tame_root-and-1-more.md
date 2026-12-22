@@ -39,14 +39,14 @@ content_hash: 34c227bdc2f1
 - [`inertia_fixes_root_of_unit`](03-inertia_fixes_root_of_unit.md#frag-2d396de0)
 
 **Used by:**
-- [`map_eq_pow_of_smul_div_eq`](11-map_eq_pow_of_smul_div_eq.md#frag-1e23eb00)
-- [`IsLocalGalois.exists_map_eq_pow_of_isPrimitiveRoot`](13-IsLocalGalois.exists_map_eq_pow_of_isPrimitiveRoot.md#frag-21823b6e)
+- [`valuation_smul_div_sub_lt_one`](../../Local/ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-f1528acf) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`exists_tameGenerator`](../../Local/ArtinMap.lean/32-exists_tameGenerator.md#frag-d3e030be) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`inertia_pow_smul_div`](05-inertia_pow_smul_div.md#frag-40cfdbff)
 - [`IsLocalGalois.stabilizer_le_ker_of_pow_eq`](09-IsLocalGalois.stabilizer_le_ker_of_pow_eq.md#frag-488d622e)
-- [`IsLocalGalois.map_conj_eq_pow_of_isFrob`](14-IsLocalGalois.map_conj_eq_pow_of_isFrob.md#frag-4f6f5a28)
+- [`map_eq_pow_of_smul_div_eq`](11-map_eq_pow_of_smul_div_eq.md#frag-1e23eb00)
 - [`IsLocalGalois.stabilizer_le_ker_of_pow_eq_one`](12-IsLocalGalois.stabilizer_le_ker_of_pow_eq_one.md#frag-d024593d)
-- [`exists_tameGenerator`](../../Local/ArtinMap.lean/32-exists_tameGenerator.md#frag-d3e030be) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`valuation_smul_div_sub_lt_one`](../../Local/ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-f1528acf) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`IsLocalGalois.exists_map_eq_pow_of_isPrimitiveRoot`](13-IsLocalGalois.exists_map_eq_pow_of_isPrimitiveRoot.md#frag-21823b6e)
+- [`IsLocalGalois.map_conj_eq_pow_of_isFrob`](14-IsLocalGalois.map_conj_eq_pow_of_isFrob.md#frag-4f6f5a28)
 <!-- /frag:links -->
 
 <a id="frag-aede1045"></a>

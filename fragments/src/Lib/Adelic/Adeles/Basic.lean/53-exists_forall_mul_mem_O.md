@@ -42,25 +42,25 @@ content_hash: 6b92c7a0353c
 - [`isOpen_Ô`](48-isCompact_O-and-2-more.md#frag-306540e6)
 
 **Used by:**
+- [`denseRange_algebraMap_finAdele`](61-denseRange_algebraMap_finAdele.md#frag-51204a95)
+- [`isOfFinOrder_ψf`](../StrongApproximation.lean/10-isOfFinOrder_-f-and-4-more.md#frag-fe71570c) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
+- [`exists_smul_mem_baseLattice`](../../Reduction/FirstMinimumShortBases.lean/15-norm_archCoords_move_ratEmbed_mul_mulVec-and-1-more.md#frag-8cef05e5) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`span_frameLattice`](../../Reduction/MinkowskiTheorems.lean/16-span_frameLattice.md#frag-7e065f9b) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
 - [`CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta`](../../../CM/ChowlaSelberg.lean/07-CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta.md#frag-00d794bd) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`exists_unit_on_roots_of_unity`](../../../Shimura/Uniformisation/TorusModel.lean/06-exists_unit_on_roots_of_unity.md#frag-1e1e123a) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`exists_iwahori_hecke_element`](../../../Shimura/TraceFormula/TestFunction.lean/09-exists_iwahori_hecke_element.md#frag-85156a80) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 - [`exists_nsmul_adelicTorsion_eq_zero`](../../../Shimura/Uniformisation/AdelicFrames.lean/12-torsionClass_eq_iff-and-4-more.md#frag-21be304d) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`exists_fourierChar_riemannForm_eq_ψf_xiForm`](../../../Shimura/Uniformisation/ModelExists.lean/02-exists_fourierChar_riemannForm_eq_-f_xiForm.md#frag-d45b0b98) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`exists_unit_on_roots_of_unity`](../../../Shimura/Uniformisation/TorusModel.lean/06-exists_unit_on_roots_of_unity.md#frag-1e1e123a) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`_root_.New.Space.exists_smul_col_mem_latticeBall`](../../../Weil/DualPair/ThetaIntegrals.lean/08-_root_.New.Space.exists_smul_col_mem_latticeBall.md#frag-48adb66a) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [`exists_coprime_mul_mem_of_mem_integralAfter`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/10-exists_coprime_mul_mem_of_mem_integralAfter.md#frag-4ad6feaf) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`denseRange_algebraMap_finAdele`](61-denseRange_algebraMap_finAdele.md#frag-51204a95)
-- [`span_frameLattice`](../../Reduction/MinkowskiTheorems.lean/16-span_frameLattice.md#frag-7e065f9b) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
-- [`exists_iwahori_hecke_element`](../../../Shimura/TraceFormula/TestFunction.lean/09-exists_iwahori_hecke_element.md#frag-85156a80) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
-- [`exists_smul_mem_baseLattice`](../../Reduction/FirstMinimumShortBases.lean/15-norm_archCoords_move_ratEmbed_mul_mulVec-and-1-more.md#frag-8cef05e5) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`IsResolutionProduct.norm_iota_apply_le_one`](../../../../New/Derivatives/Vacuum/TightFrames.lean/36-IsResolutionProduct.norm_iota_apply_le_one.md#frag-c5b83bf0) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`exists_fourierChar_riemannForm_eq_ψf_xiForm`](../../../Shimura/Uniformisation/ModelExists.lean/02-exists_fourierChar_riemannForm_eq_-f_xiForm.md#frag-d45b0b98) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
-- [`isOfFinOrder_ψf`](../StrongApproximation.lean/10-isOfFinOrder_-f-and-4-more.md#frag-fe71570c) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 <!-- /frag:links -->
 
 <a id="frag-149567a6"></a>
 ## 1 · `exists_forall_mul_mem_Ô` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1dbe5a0c9874 noted=1dbe5a0c9874 -->

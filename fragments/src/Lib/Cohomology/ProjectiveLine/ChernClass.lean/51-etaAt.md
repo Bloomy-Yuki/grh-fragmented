@@ -47,12 +47,12 @@ content_hash: e154d1ede1b6
 - [`TorsionCoeff.tateAction`](14-TorsionCoeff.tateAction.md#frag-5d62c9c2)
 
 **Used by:**
-- [`map_etaAt_onElements`](61-map_etaAt_onElements.md#frag-0ddfee67)
-- [`mulClass_eq_comp_etaAt`](56-mulClass_eq_comp_etaAt.md#frag-1d952233)
-- [`comp_etaAt`](53-comp_etaAt.md#frag-22c8bb7d)
-- [`etaAt_naturality`](54-etaAt_naturality.md#frag-2fb61a2d)
-- [`comp_etaAt_basePt`](57-comp_etaAt_basePt.md#frag-4232294b)
 - [`toTotalH_etaAt`](52-toTotalH_etaAt.md#frag-489e3c82)
+- [`comp_etaAt`](53-comp_etaAt.md#frag-22c8bb7d)
+- [`etaAt_naturality`](54-etaAt_naturality.md#frag-df96d0cf)
+- [`mulClass_eq_comp_etaAt`](56-mulClass_eq_comp_etaAt.md#frag-1d952233)
+- [`comp_etaAt_basePt`](57-comp_etaAt_basePt.md#frag-4232294b)
+- [`map_etaAt_onElements`](61-map_etaAt_onElements.md#frag-0ddfee67)
 - [`map_foldr_etaAt`](../../../PadicComparison/Duality/LineIntegration.lean/11-map_foldr_etaAt.md#frag-ae993cc0) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
@@ -60,7 +60,7 @@ content_hash: e154d1ede1b6
 ## 1 · `etaAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=06d3480f232d noted=06d3480f232d -->

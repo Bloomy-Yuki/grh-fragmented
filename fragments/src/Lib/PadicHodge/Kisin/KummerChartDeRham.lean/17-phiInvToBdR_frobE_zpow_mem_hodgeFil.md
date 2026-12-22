@@ -46,16 +46,16 @@ content_hash: aaed1846149c
 - [`val_frobE`](03-val_frobE-and-1-more.md#frag-6eb1f0d7)
 
 **Used by:**
+- [`pow_smul_mem_span_of_mem_valueFieldPoints`](../FrameTheorem.lean/28-pow_smul_mem_span_of_mem_valueFieldPoints.md#frag-b6e79942) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`frobEUnit_zpow_smul_mem_withOrders_add`](../../../../New/Congruences/Lifting/ExponentLattices.lean/28-frobEUnit_zpow_smul_mem_withOrders_add.md#frag-0b258cb0) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`smul_sub_phiInvToBdR_mul_mem_hodgeFil_succ`](../../../../New/Congruences/Lifting/ExponentLattices.lean/60-smul_sub_phiInvToBdR_mul_mem_hodgeFil_succ.md#frag-350980c8) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`pow_smul_mem_span_of_mem_valueFieldPoints`](../FrameTheorem.lean/28-pow_smul_mem_span_of_mem_valueFieldPoints.md#frag-b6e79942) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-ce80b6b3"></a>
 ## 1 · `phiInvToBdR_frobE_zpow_mem_hodgeFil` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a82d245ac860 noted=a82d245ac860 -->

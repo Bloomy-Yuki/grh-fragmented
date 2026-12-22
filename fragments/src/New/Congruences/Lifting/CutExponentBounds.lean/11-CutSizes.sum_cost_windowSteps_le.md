@@ -47,8 +47,8 @@ content_hash: b90252099195
 - [`sum_twoWindows_le`](../SidePoints.lean/08-sum_twoWindows_le.md#frag-81023d9b) · `src/New/Congruences/Lifting/SidePoints.lean`
 
 **Used by:**
-- [`pointsOver_longGapDepth_nonempty`](18-pointsOver_longGapDepth_nonempty.md#frag-8d7d5948)
 - [`pointsOver_cutOrders_nonempty`](16-pointsOver_cutOrders_nonempty.md#frag-b6a162ea)
+- [`pointsOver_longGapDepth_nonempty`](18-pointsOver_longGapDepth_nonempty.md#frag-8d7d5948)
 <!-- /frag:links -->
 
 <a id="frag-c98a4ae9"></a>

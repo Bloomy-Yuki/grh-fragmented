@@ -43,9 +43,9 @@ content_hash: f4178ebbaf4a
 - [`ofZMod_injective`](../../../General/Groups/ProfiniteCharacters.lean/09-ofZMod_injective.md#frag-0b88ce39) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 
 **Used by:**
-- [`New.chebotarev`](../../Global/Chebotarev.lean/02-New.chebotarev.md#frag-39929866) · `src/Lib/ClassField/Global/Chebotarev.lean`
 - [`albert_brauer_hasse_noether`](../../Global/AlbertBrauerHasseNoether.lean/29-albert_brauer_hasse_noether.md#frag-4861916a) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`artin_reciprocity_cyclotomic`](../../Global/ArtinReciprocity.lean/05-artin_reciprocity_cyclotomic.md#frag-5a5079a4) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`New.chebotarev`](../../Global/Chebotarev.lean/02-New.chebotarev.md#frag-39929866) · `src/Lib/ClassField/Global/Chebotarev.lean`
 - [`exists_isProGalois_ker_of_isCyclic`](../../Global/NormTheorems.lean/04-exists_isProGalois_ker_of_isCyclic.md#frag-b3c9a764) · `src/Lib/ClassField/Global/NormTheorems.lean`
 - [`mem_zmultiples_of_index_prime`](../../Local/InvariantMap.lean/03-mem_zmultiples_of_index_prime.md#frag-c157bd40) · `src/Lib/ClassField/Local/InvariantMap.lean`
 <!-- /frag:links -->

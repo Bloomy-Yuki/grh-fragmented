@@ -49,7 +49,7 @@ content_hash: b7ac31d27474
 ## 1 · `maxDerivNorm_nonneg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7202ea9d1108 noted=7202ea9d1108 -->

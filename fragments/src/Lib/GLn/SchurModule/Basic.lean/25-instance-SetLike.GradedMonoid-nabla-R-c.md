@@ -46,7 +46,7 @@ content_hash: "2335e1532756"
 ## 1 · `instance : SetLike.GradedMonoid (nabla R c)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=91374f42f7ac noted=91374f42f7ac -->

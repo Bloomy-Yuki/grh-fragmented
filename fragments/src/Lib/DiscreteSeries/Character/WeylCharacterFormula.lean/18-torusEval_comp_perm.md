@@ -40,15 +40,15 @@ content_hash: 609efab0d75c
 - [`torusEval_eq_sum`](03-torusEval_eq_sum.md#frag-044eb571)
 
 **Used by:**
-- [`torusEval_comp_eq_mul_iff`](19-torusEval_comp_eq_mul_iff.md#frag-4ee7fbdb)
 - [`linearCombination_rootProd_mul_apply_conj`](../MultiplicityOrbitalIntegral.lean/18-linearCombination_rootProd_mul_apply_conj.md#frag-6994f845) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`torusEval_comp_eq_mul_iff`](19-torusEval_comp_eq_mul_iff.md#frag-4ee7fbdb)
 <!-- /frag:links -->
 
 <a id="frag-1fadba7f"></a>
 ## 1 · `torusEval_comp_perm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=81785eb03e28 noted=81785eb03e28 -->

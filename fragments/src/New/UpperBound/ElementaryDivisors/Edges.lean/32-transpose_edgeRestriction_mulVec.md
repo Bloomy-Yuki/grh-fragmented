@@ -50,7 +50,7 @@ content_hash: 0a70058a054a
 ## 1 · `transpose_edgeRestriction_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=855908c72aca noted=855908c72aca -->

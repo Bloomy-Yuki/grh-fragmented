@@ -48,7 +48,7 @@ content_hash: f72c31e6b4da
 ## 1 · `_root_.New.weylGramOver_mul_weylRep` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4dcc164b0314 noted=4dcc164b0314 -->

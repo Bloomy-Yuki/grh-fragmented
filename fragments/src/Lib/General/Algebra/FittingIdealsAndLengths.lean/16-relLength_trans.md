@@ -42,11 +42,11 @@ content_hash: 8a5201719833
 - [`length_mono`, `relLength_mono`](10-relLength_mono-and-3-more.md#frag-3353432f)
 
 **Used by:**
+- [`relLength_le_of_relations`](18-relLength_le_of_relations.md#frag-2c8837ca)
+- [`relLength_deepConstants_le_sum_cost`](../../../../New/Congruences/Lifting/FewLowJumps.lean/10-relLength_deepConstants_le_sum_cost.md#frag-dd897713) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`relLength_constantAt_range_deepConstants_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/16-relLength_constantAt_range_deepConstants_le.md#frag-006c16f2) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`relLength_deepConstants_negativeWindowDepth_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/21-relLength_deepConstants_negativeWindowDepth_le.md#frag-254e5222) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`relLength_le_of_relations`](18-relLength_le_of_relations.md#frag-2c8837ca)
 - [`relLength_constantAt_deepConstants_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/22-relLength_constantAt_deepConstants_le.md#frag-ad2281e0) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`relLength_deepConstants_le_sum_cost`](../../../../New/Congruences/Lifting/FewLowJumps.lean/10-relLength_deepConstants_le_sum_cost.md#frag-dd897713) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 <!-- /frag:links -->
 
 <a id="frag-7e05ee1d"></a>

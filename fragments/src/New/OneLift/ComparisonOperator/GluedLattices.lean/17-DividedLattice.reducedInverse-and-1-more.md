@@ -45,16 +45,16 @@ content_hash: 3412c7f1612a
 - [`ideleAbs`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 
 **Used by:**
-- [`reducedInverse_mul_eq_iff`](32-reducedInverse_mul_eq_iff.md#frag-001d0fb7)
-- [`IsGlued`](26-IsGlued.md#frag-0919a024)
-- [`liftFn_datum_point_inv_mul`](../GluedForms.lean/06-liftFn_datum_point_inv_mul.md#frag-14f3ac74) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`norm_schur_inv_cols_le_weylGauge`](../GluedForms.lean/13-norm_schur_inv_cols_le_weylGauge.md#frag-1d198d9d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`isBlockNormalised_mul_iff`](34-isBlockNormalised_mul_iff.md#frag-49658c63)
-- [`DividedLattice.exists_reducedInverse_eq`](19-DividedLattice.exists_reducedInverse_eq.md#frag-57f1701d)
+- [`liftFn_datum_point_inv_mul`](../GluedForms.lean/06-liftFn_datum_point_inv_mul.md#frag-ed67dc14) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`normalizedDescent_classForm_mul`](../GluedForms.lean/07-normalizedDescent_classForm_mul.md#frag-81c621e5) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`exists_isGlued`](38-exists_isGlued.md#frag-864c45e4)
+- [`norm_schur_inv_cols_le_weylGauge`](../GluedForms.lean/13-norm_schur_inv_cols_le_weylGauge.md#frag-1d198d9d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`DividedLattice.exists_reducedInverse_eq`](19-DividedLattice.exists_reducedInverse_eq.md#frag-57f1701d)
+- [`IsGlued`](26-IsGlued.md#frag-0919a024)
 - [`IsGlued.indicator_eq_sum`](27-IsGlued.indicator_eq_sum.md#frag-9cd11dab)
-- [`normalizedDescent_productForm`](../GluedForms.lean/09-normalizedDescent_productForm.md#frag-0d4a8729) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`reducedInverse_mul_eq_iff`](32-reducedInverse_mul_eq_iff.md#frag-001d0fb7)
+- [`isBlockNormalised_mul_iff`](34-isBlockNormalised_mul_iff.md#frag-49658c63)
+- [`exists_isGlued`](38-exists_isGlued.md#frag-864c45e4)
+- [`normalizedDescent_productForm`](../GluedForms.lean/09-normalizedDescent_productForm.md#frag-2bf6a369) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`normalizedDescent_stdClassSum_productForm`](../GluedForms.lean/10-normalizedDescent_stdClassSum_productForm.md#frag-40cc59b1) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`glueFactor_ne_zero`](../GluingMaps.lean/51-glueFactor_ne_zero.md#frag-bf2dfed0) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 <!-- /frag:links -->

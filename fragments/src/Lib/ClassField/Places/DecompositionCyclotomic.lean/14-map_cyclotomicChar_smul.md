@@ -41,8 +41,8 @@ content_hash: 6b1c096f7afc
 - [`pow_dvd_cyclotomicChar_sub_iff`, `zmod_eq_natCast_val`](13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-8b796fb9)
 
 **Used by:**
-- [`New.Selmer.eq_zero_of_forall_mem_Z1_of_mem_evenClasses`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/10-New.Selmer.eq_zero_of_forall_mem_Z1_of_mem_evenClasses.md#frag-34a3667e) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
 - [`map_cyclotomicGp_smul`](../../../PadicHodge/BlochKato.lean/14-map_cyclotomicGp_smul.md#frag-883c1f7f) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`New.Selmer.eq_zero_of_forall_mem_Z1_of_mem_evenClasses`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/10-New.Selmer.eq_zero_of_forall_mem_Z1_of_mem_evenClasses.md#frag-34a3667e) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
 - [`apply_conj_of_mem_dualSelmer`](../../../../New/Congruences/Selmer/Mirror.lean/14-apply_conj_of_mem_dualSelmer.md#frag-ffc1fc1c) · `src/New/Congruences/Selmer/Mirror.lean`
 <!-- /frag:links -->
 

@@ -38,32 +38,32 @@ content_hash: b00cf1c88e18
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`sigma_add_of_mem_lattice`, `thetaSpace_two_eq_span_sigma`, `sigma_mem_thetaSpace`](30-sigma_mem_thetaSpace-and-9-more.md#frag-0867bbe0)
-- [`not_even_of_mem_thetaSpace`](26-not_even_of_mem_thetaSpace.md#frag-08c7bde9)
-- [`theta_half_period_eq_neg`](25-theta_half_period_eq_neg.md#frag-1334f180)
-- [`exists_odd_mem_thetaSpace_deriv_eq_one`](28-exists_odd_mem_thetaSpace_deriv_eq_one.md#frag-15dc5121)
-- [`comp_neg_mem_thetaSpace`](24-comp_neg_mem_thetaSpace.md#frag-707b4371)
-- [`multiplier_eq_neg_sigmaSign`](../ThetaSections.lean/07-multiplier_eq_neg_sigmaSign.md#frag-783f5d83) · `src/Lib/CM/Sigma/ThetaSections.lean`
-- [`sigma_add_two_t`](../ThetaSections.lean/09-sigma_add_two_t.md#frag-895a713b) · `src/Lib/CM/Sigma/ThetaSections.lean`
-- [`sigma_add_mul_sigma_sub_mem_thetaSpace`](31-sigma_add_mul_sigma_sub_mem_thetaSpace.md#frag-8bc8a05d)
 - [`twistedTranslate_theta_add_two_mul`](../../ConjugateCurve.lean/23-twistedTranslate_theta_add_two_mul.md#frag-9830a752) · `src/Lib/CM/ConjugateCurve.lean`
+- [`norm_squarePair_add_of_mem`](../../Integrality/TorsionValues.lean/19-norm_squarePair_add_of_mem.md#frag-ca6f1d15) · `src/Lib/CM/Integrality/TorsionValues.lean`
+- [`sigmaSign_neg`](06-sigmaSign_neg-and-5-more.md#frag-f4fd6e50)
+- [`isAppellHumbert_hermitianForm`](07-isAppellHumbert_hermitianForm.md#frag-d4800cc0)
+- [`comp_neg_mem_thetaSpace`](24-comp_neg_mem_thetaSpace.md#frag-707b4371)
+- [`theta_half_period_eq_neg`](25-theta_half_period_eq_neg.md#frag-8a9d8da1)
+- [`not_even_of_mem_thetaSpace`](26-not_even_of_mem_thetaSpace.md#frag-08c7bde9)
+- [`sub_comp_neg_ne_zero_of_mem_thetaSpace`](27-sub_comp_neg_ne_zero_of_mem_thetaSpace.md#frag-fd826f25)
+- [`exists_odd_mem_thetaSpace_deriv_eq_one`](28-exists_odd_mem_thetaSpace_deriv_eq_one.md#frag-15dc5121)
+- [`sigma_mem_thetaSpace`, `sigma_add_of_mem_lattice`, `thetaSpace_two_eq_span_sigma`](30-sigma_mem_thetaSpace-and-9-more.md#frag-7c78afee)
+- [`sigma_add_mul_sigma_sub_mem_thetaSpace`](31-sigma_add_mul_sigma_sub_mem_thetaSpace.md#frag-8bc8a05d)
 - [`PeriodPair.exists_weierstrassP_eq_of_cubic`](33-PeriodPair.exists_weierstrassP_eq_of_cubic.md#frag-a1c83074)
 - [`multiplier`](40-fragment-and-7-more.md#frag-ae597ede)
+- [`multiplier_eq_neg_sigmaSign`](../ThetaSections.lean/07-multiplier_eq_neg_sigmaSign.md#frag-dc644d41) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`twistedTranslate_theta_eq_neg_iff`](../ThetaSections.lean/08-twistedTranslate_theta_eq_neg_iff.md#frag-b15031f7) · `src/Lib/CM/Sigma/ThetaSections.lean`
-- [`norm_squarePair_add_of_mem`](../../Integrality/TorsionValues.lean/19-norm_squarePair_add_of_mem.md#frag-ca6f1d15) · `src/Lib/CM/Integrality/TorsionValues.lean`
-- [`isAppellHumbert_hermitianForm`](07-isAppellHumbert_hermitianForm.md#frag-d4800cc0)
+- [`sigma_add_two_t`](../ThetaSections.lean/09-sigma_add_two_t.md#frag-895a713b) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`exists_mul_sigma_sq_eq_translatedX_mul_theta_sq`](../ThetaSections.lean/18-exists_mul_sigma_sq_eq_translatedX_mul_theta_sq.md#frag-da383108) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`multiplier_quadGen_mul`](../ThetaSections.lean/28-multiplier_quadGen_mul.md#frag-db4439dd) · `src/Lib/CM/Sigma/ThetaSections.lean`
-- [`sigmaSign_neg`](06-sigmaSign_neg-and-5-more.md#frag-f4fd6e50)
 - [`mul_mem_or_mul_sub_t_mem`](../ThetaSections.lean/29-mul_mem_or_mul_sub_t_mem.md#frag-f688aba6) · `src/Lib/CM/Sigma/ThetaSections.lean`
-- [`sub_comp_neg_ne_zero_of_mem_thetaSpace`](27-sub_comp_neg_ne_zero_of_mem_thetaSpace.md#frag-fd826f25)
 <!-- /frag:links -->
 
 <a id="frag-2d086d0c"></a>
 ## 1 · `sigmaSign` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ce3fa77278b1 noted=ce3fa77278b1 -->

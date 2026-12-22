@@ -55,7 +55,7 @@ content_hash: e9b8a39dedc0
 ## 1 · `torsionReduction_eq_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e3f371f02371 noted=e3f371f02371 -->

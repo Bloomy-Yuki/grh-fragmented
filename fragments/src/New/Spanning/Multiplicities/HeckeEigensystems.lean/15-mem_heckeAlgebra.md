@@ -48,16 +48,16 @@ content_hash: eabfecd873e8
 - [`offLevelGroup`](07-offLevelGroup.md#frag-880f1b17)
 
 **Used by:**
-- [`commute_heckeAlgebra_principalRep`](30-commute_heckeAlgebra_principalRep.md#frag-748f5230)
 - [`exists_heckeAlgebra_eq_asAlgebraHom`](16-exists_heckeAlgebra_eq_asAlgebraHom.md#frag-98238cf1)
 - [`principalHeckeSplit_mem_heckeAlgebra`](18-principalHeckeSplit_mem_heckeAlgebra.md#frag-a59e5845)
+- [`commute_heckeAlgebra_principalRep`](30-commute_heckeAlgebra_principalRep.md#frag-748f5230)
 <!-- /frag:links -->
 
 <a id="frag-357b3b07"></a>
 ## 1 · `mem_heckeAlgebra` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=91751d220082 noted=91751d220082 -->

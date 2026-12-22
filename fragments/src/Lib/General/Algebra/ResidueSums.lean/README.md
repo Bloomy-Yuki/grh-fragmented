@@ -18,7 +18,7 @@
 | 6 | [`derivative_nodal_sign_of_strictAnti`](06-derivative_nodal_sign_of_strictAnti.md) | lemma | 89–101 | — | — | ⬜ | *not described yet* |
 | 7 | [`derivative_nodal_sign_of_strictMono`](07-derivative_nodal_sign_of_strictMono.md) | lemma | 104–124 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Defs.lean](../../../DiscreteSeries/FlenstedJensen/Defs.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/README.md)
 
-**Used by files:** [StationaryPosition.lean](../../../../New/Appendix/DiscreteSeries/StationaryPosition.lean/README.md)
+**Used by files:** [`src/New/Appendix/DiscreteSeries/StationaryPosition.lean`](../../../../New/Appendix/DiscreteSeries/StationaryPosition.lean/README.md)
 <!-- /frag:index -->

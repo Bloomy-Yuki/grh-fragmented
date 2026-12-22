@@ -49,7 +49,7 @@ content_hash: bab44e101eef
 ## 1 · `log_norm_inv_mul_of_mem_dilationGroup` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=68d170f2a8f8 noted=68d170f2a8f8 -->

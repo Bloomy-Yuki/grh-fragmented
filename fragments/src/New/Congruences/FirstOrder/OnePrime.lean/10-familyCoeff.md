@@ -39,17 +39,17 @@ content_hash: 15e2d9768f64
 - [`commutingProd`](07-commutingProd.md#frag-816f867e)
 
 **Used by:**
-- [`familyCoeff_empty`](12-familyCoeff_empty.md#frag-58077999)
-- [`exists_empty_eq_sum_and_insert_eq_mul`](14-exists_empty_eq_sum_and_insert_eq_mul.md#frag-903109c9)
-- [`exists_familyCoeff_eq_mul`](13-exists_familyCoeff_eq_mul.md#frag-ca930071)
 - [`commute_familyCoeff`](11-commute_familyCoeff.md#frag-fdbed716)
+- [`familyCoeff_empty`](12-familyCoeff_empty.md#frag-c558a037)
+- [`exists_familyCoeff_eq_mul`](13-exists_familyCoeff_eq_mul.md#frag-ca930071)
+- [`exists_empty_eq_sum_and_insert_eq_mul`](14-exists_empty_eq_sum_and_insert_eq_mul.md#frag-903109c9)
 <!-- /frag:links -->
 
 <a id="frag-5f35ae6c"></a>
 ## 1 · `familyCoeff` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=491c8118d551 noted=491c8118d551 -->

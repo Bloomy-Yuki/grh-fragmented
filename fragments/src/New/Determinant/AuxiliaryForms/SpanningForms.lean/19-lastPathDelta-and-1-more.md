@@ -53,13 +53,13 @@ content_hash: 47c7fafea318
 - [`lastPathToAlgForm`](../LastPath.lean/21-lastPathToAlgForm.md#frag-c13a55bf) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 
 **Used by:**
-- [`fixedByOuterLevels_lastPathConjDelta`](21-fixedByOuterLevels_lastPathConjDelta.md#frag-0f4ca6eb)
 - [`lastPathToAlgForm_lastPathConjDelta`](20-lastPathToAlgForm_lastPathConjDelta.md#frag-173f4c7c)
+- [`fixedByOuterLevels_lastPathConjDelta`](21-fixedByOuterLevels_lastPathConjDelta.md#frag-0f4ca6eb)
 - [`integral_lastPathConjDelta_mul`](22-integral_lastPathConjDelta_mul.md#frag-c2b8d46b)
-- [`exists_lowerChain_integral_and_weylNormSq_le`](26-exists_lowerChain_integral_and_weylNormSq_le.md#frag-0f4792eb)
-- [`weylNormSq_lastPathConjDelta_le`](24-weylNormSq_lastPathConjDelta_le.md#frag-73242c4e)
-- [`exists_dualPairing_eq_mul_lastPathPeriod`](25-exists_dualPairing_eq_mul_lastPathPeriod.md#frag-7ad65529)
 - [`weylGauge_lastPathConjDelta_le_one`](23-weylGauge_lastPathConjDelta_le_one.md#frag-e24304ef)
+- [`weylNormSq_lastPathConjDelta_le`](24-weylNormSq_lastPathConjDelta_le.md#frag-73242c4e)
+- [`exists_dualPairing_eq_mul_lastPathPeriod`](25-exists_dualPairing_eq_mul_lastPathPeriod.md#frag-f53e87a6)
+- [`exists_lowerChain_integral_and_weylNormSq_le`](26-exists_lowerChain_integral_and_weylNormSq_le.md#frag-0f4792eb)
 <!-- /frag:links -->
 
 <a id="frag-66559ec2"></a>

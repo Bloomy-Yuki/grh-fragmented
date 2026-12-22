@@ -41,23 +41,23 @@ content_hash: a50ab82ba0e8
 - [`genResidue`](12-genResidue.md#frag-e006f3f8)
 
 **Used by:**
-- [`rowFixingLevel_le_levelOf`](21-rowFixingLevel_le_levelOf.md#frag-0bb8f8c7)
-- [`isBlockNormalised_iff`](31-isBlockNormalised_iff.md#frag-14e83530)
+- [`prod_twist_det_eq_inv_mul_charOfTamePart`](../GluedForms.lean/08-prod_twist_det_eq_inv_mul_charOfTamePart.md#frag-c4d55940) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`normalizedDescent_productForm`](../GluedForms.lean/09-normalizedDescent_productForm.md#frag-2bf6a369) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`normalizedDescent_stdClassSum_productForm`](../GluedForms.lean/10-normalizedDescent_stdClassSum_productForm.md#frag-40cc59b1) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`isBlockNormalised_mul_iff`](34-isBlockNormalised_mul_iff.md#frag-49658c63)
-- [`exists_divisor_assoc_stackOverGenScalar`](35-exists_divisor_assoc_stackOverGenScalar.md#frag-52d7e9ff)
-- [`exists_isGlued`](38-exists_isGlued.md#frag-864c45e4)
-- [`prod_twist_det_eq_inv_mul_charOfTamePart`](../GluedForms.lean/08-prod_twist_det_eq_inv_mul_charOfTamePart.md#frag-9f6c1015) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`exists_genResidue_mul_stackOverGenScalar_eq_zero`](36-exists_genResidue_mul_stackOverGenScalar_eq_zero.md#frag-a7b466f2)
+- [`rowFixingLevel_le_levelOf`](21-rowFixingLevel_le_levelOf.md#frag-a12f47ca)
 - [`IsBlockNormalised`](25-IsBlockNormalised.md#frag-c1a855ec)
+- [`isBlockNormalised_iff`](31-isBlockNormalised_iff.md#frag-14e83530)
+- [`isBlockNormalised_mul_iff`](34-isBlockNormalised_mul_iff.md#frag-49658c63)
+- [`exists_divisor_assoc_stackOverGenScalar`](35-exists_divisor_assoc_stackOverGenScalar.md#frag-5c5c14f4)
+- [`exists_genResidue_mul_stackOverGenScalar_eq_zero`](36-exists_genResidue_mul_stackOverGenScalar_eq_zero.md#frag-f1ca9932)
+- [`exists_isGlued`](38-exists_isGlued.md#frag-864c45e4)
 <!-- /frag:links -->
 
 <a id="frag-66a06a9c"></a>
 ## 1 · `DividedSplitting.stackOverGenScalar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e1ea87030e31 noted=e1ea87030e31 -->

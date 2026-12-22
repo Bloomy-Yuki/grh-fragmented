@@ -48,7 +48,7 @@ content_hash: c0d7c328b391
 ## 1 · `gram_sum_fromRows_one_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=118107cc25c7 noted=118107cc25c7 -->

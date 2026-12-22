@@ -56,8 +56,8 @@ content_hash: 6aa22d02af59
 - [`reduction_congr`](../../../Weil/DualPair/Defs.lean/22-reduction_congr.md#frag-ae74f5fc) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`Rows.reductionGL_liftMod`](13-Rows.reductionGL_liftMod-and-1-more.md#frag-1c731449)
 - [`Rows.liftMod`](12-Rows.liftMod.md#frag-771c1c7a)
+- [`Rows.reductionGL_liftMod`](13-Rows.reductionGL_liftMod-and-1-more.md#frag-1c731449)
 - [`exists_petersson_eq_diagonalPeriodForm`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/09-exists_petersson_eq_diagonalPeriodForm.md#frag-a37f9fd2) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 <!-- /frag:links -->
 

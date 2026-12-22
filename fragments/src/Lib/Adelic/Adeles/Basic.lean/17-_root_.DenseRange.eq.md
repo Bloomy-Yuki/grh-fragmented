@@ -44,7 +44,7 @@ content_hash: bac8c62abb64
 ## 1 · `_root_.DenseRange.eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=34df9fda59ee noted=34df9fda59ee -->

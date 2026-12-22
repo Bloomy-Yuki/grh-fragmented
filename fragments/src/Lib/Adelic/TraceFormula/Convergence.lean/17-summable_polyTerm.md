@@ -46,15 +46,15 @@ content_hash: 42543aa05ea3
 
 **Used by:**
 - [`geometricSide`](../ReduciblePolynomials.lean/06-geometricSide.md#frag-145e3151) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
-- [`hasSum_geometricSide`](../ReduciblePolynomials.lean/09-hasSum_geometricSide.md#frag-3b15d3d1) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
 - [`geometricSide_coe_finset`](../ReduciblePolynomials.lean/08-geometricSide_coe_finset.md#frag-4029adce) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
+- [`hasSum_geometricSide`](../ReduciblePolynomials.lean/09-hasSum_geometricSide.md#frag-3b15d3d1) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
 <!-- /frag:links -->
 
 <a id="frag-0fec8cd7"></a>
 ## 1 · `summable_polyTerm` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3eae1edc78b0 noted=3eae1edc78b0 -->

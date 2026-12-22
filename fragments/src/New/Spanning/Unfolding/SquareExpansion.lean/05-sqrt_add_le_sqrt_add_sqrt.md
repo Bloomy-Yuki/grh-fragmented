@@ -45,7 +45,7 @@ content_hash: 462a6a04095f
 ## 1 · `sqrt_add_le_sqrt_add_sqrt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1213485ccb76 noted=1213485ccb76 -->

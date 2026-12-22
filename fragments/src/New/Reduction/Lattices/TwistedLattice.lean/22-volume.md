@@ -42,7 +42,7 @@ $$Z(\xi)=\det(\Theta_\xi^\ast \,\Theta_\xi).$$
 - [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)
 
 **Used by:**
-- [`volume_ne_zero`, `volume_eq_det_adjoint_comp`](23-volume_eq_det_adjoint_comp-and-1-more.md#frag-145c680c)
+- [`volume_eq_det_adjoint_comp`, `volume_ne_zero`](23-volume_eq_det_adjoint_comp-and-1-more.md#frag-7ad464be)
 - [`covolume_add_index_nonneg`](28-covolume_add_index_nonneg.md#frag-3db6fa83)
 <!-- /frag:links -->
 

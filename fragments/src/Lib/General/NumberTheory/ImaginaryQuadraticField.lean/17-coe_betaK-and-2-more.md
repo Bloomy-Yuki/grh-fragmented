@@ -41,13 +41,13 @@ content_hash: e32117f67834
 - [`sqrtNegD_sq`](07-sqrtNegD_sq-and-1-more.md#frag-3cd7073b)
 
 **Used by:**
-- [`isCoprime_of_pow_add_conj_pow_eq`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/21-isCoprime_of_pow_add_conj_pow_eq.md#frag-43101de5) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`QuadField.star_ne_of_chiK_eq_one`](../../../CM/FormalGroup/PrimeNotation.lean/23-QuadField.star_ne_of_chiK_eq_one.md#frag-5158e09b) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`New.GaloisRep.isSplitPrimeToDisc_below_of_prime_norm`](../../../GaloisRep/Main/SeedRepresentation.lean/06-New.GaloisRep.isSplitPrimeToDisc_below_of_prime_norm.md#frag-ea341c70) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`q_eq_iff_chiK_ne_neg_one`](34-q_eq_iff_chiK_ne_neg_one.md#frag-10689860)
+- [`isCoprime_of_pow_add_conj_pow_eq`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/21-isCoprime_of_pow_add_conj_pow_eq.md#frag-43101de5) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`IsSplitPrimeToDisc.of_mem`](../../../GaloisRep/Main/QuadraticStep.lean/09-IsSplitPrimeToDisc.of_mem.md#frag-3a180ed5) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
-- [`betaKInE_mul_one_sub`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/08-coe_sqrtNegDInE-and-7-more.md#frag-680bfeb4) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`different_eq_span_and_adjoin_betaK`](20-different_eq_span_and_adjoin_betaK.md#frag-6d76de9c)
+- [`q_eq_iff_chiK_ne_neg_one`](34-q_eq_iff_chiK_ne_neg_one.md#frag-10689860)
+- [`betaKInE_mul_one_sub`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/08-coe_sqrtNegDInE-and-7-more.md#frag-680bfeb4) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 <!-- /frag:links -->
 
 <a id="frag-c67f507b"></a>

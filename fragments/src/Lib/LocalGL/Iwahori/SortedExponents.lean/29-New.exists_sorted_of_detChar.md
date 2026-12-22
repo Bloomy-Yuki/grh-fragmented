@@ -36,9 +36,11 @@ content_hash: 25d4a95595a9
 **Source:** [`src/Lib/LocalGL/Iwahori/SortedExponents.lean` L880–967](../../../../../../src/Lib/LocalGL/Iwahori/SortedExponents.lean#L880-L967) · **File overview:** [SortedExponents.lean](README.md)
 
 **Depends on:**
+- [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`cyclicSpan`](../ParahoricStructure.lean/28-cyclicSpan.md#frag-4b81bee6) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`IsUnitary`](../../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`intGL.map`](../../../General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`reindexGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-4107d7fd) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -101,7 +103,7 @@ lemma New.exists_sorted_of_detChar {F : Type*} [Field F] [Valued F ℤᵐ⁰] [C
       ∀ (t : Fˣ) (ht_unit : v t.val = 1) (i : Fin N),
         (θ i t : ℂ) = χ (c i) (residue 𝒪[F] ⟨t, ht_unit.le⟩) := by
 ```
-<sub>`frag:a276d939` · L880–907 · uses [`cyclicSpan`](../ParahoricStructure.lean/28-cyclicSpan.md#frag-4b81bee6), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`intGL.map`](../../../General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437), [`reindexGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-4107d7fd), [`detChar`](../../Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-68dd0f25), [`IsIwahoriEigen`](../ParahoricStructure.lean/13-IsIwahoriEigen.md#frag-34fe0f44) +1 more</sub>
+<sub>`frag:a276d939` · L880–907 · uses [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`cyclicSpan`](../ParahoricStructure.lean/28-cyclicSpan.md#frag-4b81bee6), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`IsUnitary`](../../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`intGL.map`](../../../General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437), [`reindexGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-4107d7fd) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

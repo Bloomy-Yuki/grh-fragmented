@@ -39,8 +39,8 @@ content_hash: 4aac7140a984
 - [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`New.Selmer.exists_isPrimeTriangle`](23-New.Selmer.exists_isPrimeTriangle.md#frag-96ff24c9)
 - [`New.Selmer.TriangleEntry.exists_mayFollow`](15-New.Selmer.TriangleEntry.exists_mayFollow.md#frag-f94c3e37)
+- [`New.Selmer.exists_isPrimeTriangle`](23-New.Selmer.exists_isPrimeTriangle.md#frag-96ff24c9)
 <!-- /frag:links -->
 
 <a id="frag-60b54cc2"></a>

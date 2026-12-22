@@ -48,7 +48,7 @@ content_hash: a30c72692a5b
 ## 1 · `IsBorelMatrix.inv_apply_diag` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9f0b0afcce11 noted=9f0b0afcce11 -->

@@ -42,8 +42,8 @@ content_hash: bccd36159729
 - [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 
 **Used by:**
-- [`form_sum_eq_zero`](15-form_sum_eq_zero.md#frag-52a1102a)
 - [`IsRelation`](05-IsRelation.md#frag-56dd6625)
+- [`form_sum_eq_zero`](15-form_sum_eq_zero.md#frag-52a1102a)
 - [`IsKummerMap.sum_eq_zero`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/36-IsKummerMap.sum_eq_zero.md#frag-bec0046a) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 - [`dualSelmer_frob_add_conj_frob_eq_zero`](../../../../New/Congruences/Selmer/Mirror.lean/17-dualSelmer_frob_add_conj_frob_eq_zero.md#frag-e931d37d) · `src/New/Congruences/Selmer/Mirror.lean`
 <!-- /frag:links -->
@@ -52,7 +52,7 @@ content_hash: bccd36159729
 ## 1 · `SplitPrime` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=125792da8684 noted=125792da8684 -->

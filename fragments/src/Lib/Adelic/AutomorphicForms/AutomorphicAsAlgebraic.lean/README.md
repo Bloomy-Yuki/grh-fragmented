@@ -31,7 +31,7 @@
 | 19 | [`star_ofAlgForm`](19-star_ofAlgForm.md) | lemma | 399–405 | — | — | ⬜ | *not described yet* |
 | 20 | [`classSum_gramForm_eq_mul_petersson`](20-classSum_gramForm_eq_mul_petersson.md) | theorem | 408–449 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [RealConvolution.lean](../RealConvolution.lean/README.md) · [SchurNorm.lean](../../../GLn/SchurModule/SchurNorm.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`](../RealConvolution.lean/README.md) · [`src/Lib/GLn/SchurModule/SchurNorm.lean`](../../../GLn/SchurModule/SchurNorm.lean/README.md)
 
-**Used by files:** [BlockPeriods.lean](../BlockPeriods.lean/README.md) · [DefiniteThetaLift.lean](../../../Weil/CompactLift/DefiniteThetaLift.lean/README.md) · [Equivariant.lean](../../../Weil/Periods/Equivariant.lean/README.md) · [AuxiliaryPair.lean](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/AutomorphicForms/BlockPeriods.lean`](../BlockPeriods.lean/README.md) · [`src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`](../../../Weil/CompactLift/DefiniteThetaLift.lean/README.md) · [`src/Lib/Weil/Periods/Equivariant.lean`](../../../Weil/Periods/Equivariant.lean/README.md) · [`src/New/UpperBound/Objects/AuxiliaryPair.lean`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/README.md)
 <!-- /frag:index -->

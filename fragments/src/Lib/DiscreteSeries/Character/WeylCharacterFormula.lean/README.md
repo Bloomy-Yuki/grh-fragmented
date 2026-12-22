@@ -55,7 +55,7 @@
 | 43 | [`det_zpow_add`](43-det_zpow_add.md) | lemma | 1003–1026 | — | — | ⬜ | *not described yet* |
 | 44 | [`trace_weylRep`](44-trace_weylRep.md) | lemma | 1029–1067 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SchurOrthogonality.lean](../../../GLn/SchurModule/SchurOrthogonality.lean/README.md) · [Eigenvalues.lean](../../../General/LinearAlgebra/Eigenvalues.lean/README.md)
+**Uses files:** [`src/Lib/GLn/SchurModule/SchurOrthogonality.lean`](../../../GLn/SchurModule/SchurOrthogonality.lean/README.md) · [`src/Lib/General/LinearAlgebra/Eigenvalues.lean`](../../../General/LinearAlgebra/Eigenvalues.lean/README.md)
 
-**Used by files:** [MultiplicityOrbitalIntegral.lean](../MultiplicityOrbitalIntegral.lean/README.md) · [OpenOrbitIntegral.lean](../OpenOrbitIntegral.lean/README.md) · [WeightOccurs.lean](../../../Shimura/Transfer/WeightOccurs.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`](../MultiplicityOrbitalIntegral.lean/README.md) · [`src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`](../OpenOrbitIntegral.lean/README.md) · [`src/Lib/Shimura/Transfer/WeightOccurs.lean`](../../../Shimura/Transfer/WeightOccurs.lean/README.md)
 <!-- /frag:index -->

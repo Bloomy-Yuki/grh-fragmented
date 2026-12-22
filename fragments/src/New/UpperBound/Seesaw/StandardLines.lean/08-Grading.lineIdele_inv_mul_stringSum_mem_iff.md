@@ -51,8 +51,8 @@ content_hash: 6be5bdd33094
 - [`mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`stringSum_mem_latticePlus_iff`](18-stringSum_mem_latticePlus_iff.md#frag-004d7660)
 - [`stringSum_mem_latticeMinus_iff`](17-stringSum_mem_latticeMinus_iff.md#frag-d1d5158b)
+- [`stringSum_mem_latticePlus_iff`](18-stringSum_mem_latticePlus_iff.md#frag-004d7660)
 <!-- /frag:links -->
 
 <a id="frag-c64eb6c7"></a>

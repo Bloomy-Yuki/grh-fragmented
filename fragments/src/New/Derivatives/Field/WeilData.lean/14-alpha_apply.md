@@ -51,7 +51,7 @@ content_hash: db716de78b5d
 ## 1 · `alpha_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d32811a90374 noted=d32811a90374 -->

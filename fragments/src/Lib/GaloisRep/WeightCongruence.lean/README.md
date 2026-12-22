@@ -31,7 +31,7 @@
 | 19 | [`padicComponents_apply_mem_iSup_adjoin`](19-padicComponents_apply_mem_iSup_adjoin.md) | lemma | 640–649 | — | — | ⬜ | *not described yet* |
 | 20 | [`padicModel_mem_uniformClosure`](20-padicModel_mem_uniformClosure.md) | lemma | 652–776 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PAdicGauge.lean](../../Adelic/AutomorphicForms/PAdicGauge.lean/README.md) · [Pseudorepresentations.lean](../Pseudocharacter/Pseudorepresentations.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`](../../Adelic/AutomorphicForms/PAdicGauge.lean/README.md) · [`src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean`](../Pseudocharacter/Pseudorepresentations.lean/README.md)
 
-**Used by files:** [SplitCase.lean](../Main/SplitCase.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Main/SplitCase.lean`](../Main/SplitCase.lean/README.md)
 <!-- /frag:index -->

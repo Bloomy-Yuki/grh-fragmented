@@ -53,7 +53,7 @@ content_hash: 2236f67deda5
 ## 1 · `hasHolGap_kernelWeight` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4aadea152674 noted=4aadea152674 -->

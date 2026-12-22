@@ -40,20 +40,20 @@ content_hash: 1976252c9d52
 - [`exists_mul_vacElem_integral_bounded`](13-exists_mul_vacElem_integral_bounded.md#frag-44058e46)
 
 **Used by:**
-- [`norm_map_intVacuum_le`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/15-norm_map_intVacuum_le.md#frag-0ddb98c4) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`norm_ringEquiv_intVacuum_le`](21-norm_ringEquiv_intVacuum_le.md#frag-4c5bf4b9)
-- [`le_constantBound`](../../../Reduction/Data/Magnitudes.lean/03-le_constantBound.md#frag-7cbacf74) · `src/New/Reduction/Data/Magnitudes.lean`
-- [`IsVacuumScale`](15-IsVacuumScale.md#frag-a781fb48)
 - [`norm_map_mul_intVacuum_le`](../../Sharpness/BoundAttained.lean/13-norm_map_mul_intVacuum_le.md#frag-a7b6e4ba) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
+- [`IsVacuumScale`](15-IsVacuumScale.md#frag-a781fb48)
 - [`norm_gal_intVacuum_le`](19-vacuumScale_ne_zero-and-3-more.md#frag-bebd326a)
+- [`norm_ringEquiv_intVacuum_le`](21-norm_ringEquiv_intVacuum_le.md#frag-4c5bf4b9)
 - [`New.Parameters.constantBound`](../../../Reduction/Data/AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`le_constantBound`](../../../Reduction/Data/Magnitudes.lean/03-le_constantBound.md#frag-7cbacf74) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`norm_map_intVacuum_le`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/15-norm_map_intVacuum_le.md#frag-0ddb98c4) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-cd79cb7c"></a>
 ## 1 · `vacuumBoundConst` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f46b6f8442ed noted=f46b6f8442ed -->

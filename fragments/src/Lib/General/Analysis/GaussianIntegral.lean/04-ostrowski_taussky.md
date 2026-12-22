@@ -39,11 +39,11 @@ content_hash: 5daad3374349
 - [`one_le_re_of_mem_roots_charpoly_inv_mul`](03-one_le_re_of_mem_roots_charpoly_inv_mul.md#frag-f7ae8135)
 
 **Used by:**
-- [`abs_norm_det_gram_sub_le`](../../../../New/Spanning/RemainingTerms/Gain.lean/08-abs_norm_det_gram_sub_le.md#frag-19c221ca) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`New.norm_det_le_norm_det_of_posSemidef`](../../LinearAlgebra/HermitianMatrices.lean/02-New.norm_det_le_norm_det_of_posSemidef.md#frag-38d35f97) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
-- [`norm_det_mul_le_volumeRatio`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/36-norm_det_mul_le_volumeRatio.md#frag-55828173) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
 - [`Matrix.IsAccretive.det_ne_zero`](06-Matrix.PosDef.isAccretive-and-1-more.md#frag-5a4e70c2)
+- [`New.norm_det_le_norm_det_of_posSemidef`](../../LinearAlgebra/HermitianMatrices.lean/02-New.norm_det_le_norm_det_of_posSemidef.md#frag-38d35f97) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 - [`New.fischer_det_inequality`](../../LinearAlgebra/MinorProducts.lean/12-New.fischer_det_inequality.md#frag-896c7ae0) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
+- [`abs_norm_det_gram_sub_le`](../../../../New/Spanning/RemainingTerms/Gain.lean/08-abs_norm_det_gram_sub_le.md#frag-19c221ca) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`norm_det_mul_le_volumeRatio`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/36-norm_det_mul_le_volumeRatio.md#frag-55828173) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
 <!-- /frag:links -->
 
 <a id="frag-587b40e3"></a>

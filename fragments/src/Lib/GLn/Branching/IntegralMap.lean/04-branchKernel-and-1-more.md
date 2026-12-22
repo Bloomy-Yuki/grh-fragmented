@@ -45,11 +45,11 @@ content_hash: 5f7f73145ffb
 - [`toPoly`](../../SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-a32a34a6) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`exists_int_branching_of_weylKernel`](10-exists_int_branching_of_weylKernel.md#frag-0984c797)
-- [`exists_eval_detPowToPoly_eq_mul_branchKernel`](09-exists_eval_detPowToPoly_eq_mul_branchKernel.md#frag-0f14e891)
+- [`map_branchKernel`](05-map_branchKernel.md#frag-a4417bb5)
 - [`branchKernel_borelMul`](06-branchKernel_borelMul.md#frag-1b465241)
 - [`branchKernel_blockScalar`](07-branchKernel_blockScalar.md#frag-73466e91)
-- [`map_branchKernel`](05-map_branchKernel.md#frag-a4417bb5)
+- [`exists_eval_detPowToPoly_eq_mul_branchKernel`](09-exists_eval_detPowToPoly_eq_mul_branchKernel.md#frag-2135067a)
+- [`exists_int_branching_of_weylKernel`](10-exists_int_branching_of_weylKernel.md#frag-0984c797)
 - [`detPowToPoly_smul_schur_mulVec`](08-detPowToPoly_smul_schur_mulVec.md#frag-8a3d3700)
 <!-- /frag:links -->
 

@@ -42,15 +42,14 @@ content_hash: 5018c8d07133
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`PadicIntegerRing`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-0e44eed7) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/ClassField/GreenbergWiles/Relations.lean`](../../../../Lib/ClassField/GreenbergWiles/Relations.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-2c597bbf"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b76bf18a6736 noted=b76bf18a6736 -->
@@ -62,10 +61,7 @@ import New.Congruences.Selmer.SelmerData
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-99370b13"></a>

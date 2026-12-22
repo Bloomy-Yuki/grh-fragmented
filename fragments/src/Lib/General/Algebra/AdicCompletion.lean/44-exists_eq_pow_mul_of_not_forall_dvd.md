@@ -38,16 +38,16 @@ content_hash: 8948001851c5
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`BdRPlus.exists_associated_xi_pow`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/45-BdRPlus.exists_associated_xi_pow.md#frag-82c39d16) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`BPlus.eq_zero_of_forall_pow_dvd`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/37-BPlus.eq_zero_of_forall_pow_dvd.md#frag-929f375a) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf`](../../../PadicHodge/Crystalline/FixedRatios.lean/10-Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf.md#frag-afa5839b) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
+- [`BPlus.eq_zero_of_forall_pow_dvd`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/37-BPlus.eq_zero_of_forall_pow_dvd.md#frag-929f375a) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`BdRPlus.exists_associated_xi_pow`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/45-BdRPlus.exists_associated_xi_pow.md#frag-82c39d16) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 <!-- /frag:links -->
 
 <a id="frag-d2716b54"></a>
 ## 1 · `exists_eq_pow_mul_of_not_forall_dvd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=278c99ab1a47 noted=278c99ab1a47 -->

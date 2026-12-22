@@ -54,7 +54,7 @@ content_hash: acc010848cf7
 ## 1 · `IsCutBessel.integrable_and_integral_wave_mul_floorForm_succ` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=09c80fe42e35 noted=09c80fe42e35 -->

@@ -54,7 +54,7 @@ content_hash: 3dde7ad3acf8
 ## 1 · `New.Data.finite_criticalPair` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=763ee5364520 noted=763ee5364520 -->

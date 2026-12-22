@@ -38,16 +38,16 @@ content_hash: a103481036f3
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`lintegral_dualColumnGaussian_inv_besselHaar`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/09-lintegral_dualColumnGaussian_inv_besselHaar.md#frag-3c628a0d) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`lintegral_dualColumnGaussian_ascConv`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/07-lintegral_dualColumnGaussian_ascConv.md#frag-cef6608c) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`IsUnimodularHaar.of_freeEntries`](../../Bessel/UnipotentHaarMeasure.lean/07-IsUnimodularHaar.of_freeEntries.md#frag-dbf9081c) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`lintegral_dualColumnGaussian_ascConv`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/07-lintegral_dualColumnGaussian_ascConv.md#frag-cef6608c) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`lintegral_dualColumnGaussian_inv_besselHaar`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/09-lintegral_dualColumnGaussian_inv_besselHaar.md#frag-3c628a0d) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 <!-- /frag:links -->
 
 <a id="frag-ab300e51"></a>
 ## 1 · `lintegral_gaussian_eq_one` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9a55856d3f6b noted=9a55856d3f6b -->

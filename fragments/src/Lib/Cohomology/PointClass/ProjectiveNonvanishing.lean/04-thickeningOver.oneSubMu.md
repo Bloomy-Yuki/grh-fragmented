@@ -56,7 +56,7 @@ content_hash: beb60971be3e
 ## 1 · `thickeningOver.oneSubMu` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8b85eea90fdb noted=8b85eea90fdb -->

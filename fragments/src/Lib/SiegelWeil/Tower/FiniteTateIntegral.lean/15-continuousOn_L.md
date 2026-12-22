@@ -47,7 +47,7 @@ content_hash: d0fe88a79675
 ## 1 · `continuousOn_L` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=106cc36f8e36 noted=106cc36f8e36 -->

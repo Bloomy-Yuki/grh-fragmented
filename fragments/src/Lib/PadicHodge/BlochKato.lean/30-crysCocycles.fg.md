@@ -51,7 +51,7 @@ content_hash: 424f250b3d7d
 ## 1 · `crysCocycles.fg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1fe6054b02e8 noted=1fe6054b02e8 -->

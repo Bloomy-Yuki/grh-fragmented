@@ -58,7 +58,7 @@ content_hash: a0c7adbe1109
 ## 1 · `TateTwist.smallPart_spec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ce526cac2303 noted=ce526cac2303 -->

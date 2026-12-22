@@ -23,7 +23,7 @@
 | 11 | [`eq_zero_of_isLocalParameter`](11-eq_zero_of_isLocalParameter.md) | lemma | 364–435 | — | — | ⬜ | *not described yet* |
 | 12 | [`finrank_le_of_placeTorsion`](12-finrank_le_of_placeTorsion.md) | lemma | 438–524 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [KernelReduction.lean](../../CongruenceRelation/KernelReduction.lean/README.md)
+**Uses files:** [`src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`](../../CongruenceRelation/KernelReduction.lean/README.md)
 
-**Used by files:** [TangentBound.lean](../TangentBound.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/Deformation/TangentBound.lean`](../TangentBound.lean/README.md)
 <!-- /frag:index -->

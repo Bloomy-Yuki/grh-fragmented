@@ -55,7 +55,7 @@ content_hash: e039daaefb65
 ## 1 · `New.IsRankOneCharacter` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7bbccde41dd9 noted=7bbccde41dd9 -->

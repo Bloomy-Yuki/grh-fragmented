@@ -38,7 +38,7 @@
 | 26 | [`polyKillsAt`](26-polyKillsAt.md) | theorem | 917–933 | — | — | ⬜ | *not described yet* |
 | 27 | [`local_clauses_of_trace_limit`](27-local_clauses_of_trace_limit.md) | lemma | 936–963 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LocalConditions.lean](../../../GaloisRep/Main/LocalConditions.lean/README.md) · [TensorChains.lean](../../../General/LinearAlgebra/TensorChains.lean/README.md) · [CrystallineLimit.lean](../CrystallineLimit.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/Main/LocalConditions.lean`](../../../GaloisRep/Main/LocalConditions.lean/README.md) · [`src/Lib/General/LinearAlgebra/TensorChains.lean`](../../../General/LinearAlgebra/TensorChains.lean/README.md) · [`src/Lib/PadicHodge/Limit/CrystallineLimit.lean`](../CrystallineLimit.lean/README.md)
 
-**Used by files:** [CuspidalTypes.lean](../../../GaloisRep/Main/CuspidalTypes.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Main/CuspidalTypes.lean`](../../../GaloisRep/Main/CuspidalTypes.lean/README.md)
 <!-- /frag:index -->

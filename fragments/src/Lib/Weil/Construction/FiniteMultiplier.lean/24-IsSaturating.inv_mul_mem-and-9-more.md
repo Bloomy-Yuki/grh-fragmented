@@ -68,18 +68,18 @@ content_hash: 3e52e7f86908
 
 **Used by:**
 - [`IsSaturating.v_det_eq`](25-IsSaturating.v_det_eq.md#frag-03fa555f)
-- [`IsSaturating.v_det_mul_v_det`](54-IsSaturating.v_det_mul_v_det.md#frag-33417b2f)
 - [`denominatorIdele`](27-denominatorIdele.md#frag-f1c5bff4)
+- [`IsSaturating.v_det_mul_v_det`](54-IsSaturating.v_det_mul_v_det.md#frag-33417b2f)
 - [`IsSaturating.mul_of_mem_intGL`](26-IsSaturating.mul_of_mem_intGL-and-1-more.md#frag-c4081a2e)
-- [`IsSaturating.setOf_mulVec_mem_stdLattice`](49-IsSaturating.setOf_mulVec_mem_stdLattice.md#frag-1c81d78c)
 - [`glMultiplier_eq_pow_of_local`](48-glMultiplier_eq_pow_of_local.md#frag-3e5c3150)
-- [`Parameters.norm_finMultiplier_eq_one`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/21-Parameters.norm_finMultiplier_eq_one.md#frag-4c240180) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
-- [`code`](34-chiAdelic-and-1-more.md#frag-57ec99c1)
+- [`IsSaturating.setOf_mulVec_mem_stdLattice`](49-IsSaturating.setOf_mulVec_mem_stdLattice.md#frag-1c81d78c)
 - [`glMultiplier_singleGL_uniformizer_zpow`](../../../SiegelWeil/RallisInner/SharpData.lean/29-glMultiplier_singleGL_uniformizer_zpow.md#frag-e6713207) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [commands](34-chiAdelic-and-1-more.md#frag-57ec99c1)
+- [`Parameters.norm_finMultiplier_eq_one`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/21-Parameters.norm_finMultiplier_eq_one.md#frag-4c240180) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`localChar_det`](../../../ClassField/HeckeCharacter/TameModulus.lean/08-localChar_det.md#frag-b2a1cbd8) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`spaceChar_div_sqrt_ideleAbs_pow`](../../Unramified/HeckeTransfer.lean/12-spaceChar_div_sqrt_ideleAbs_pow.md#frag-c0dbbdc7) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`IsSaturating.glMultiplier_eq`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-4ef64422)
 - [`IsSaturating.v_det_eq_prod`](30-IsSaturating.v_det_eq_prod.md#frag-94c671ab)
+- [`IsSaturating.glMultiplier_eq`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-4ef64422)
 <!-- /frag:links -->
 
 <a id="frag-94f31afa"></a>

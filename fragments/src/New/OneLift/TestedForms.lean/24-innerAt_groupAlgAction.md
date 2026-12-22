@@ -45,17 +45,17 @@ content_hash: 9c7901237916
 - [`innerAt_formAction`](21-innerAt_formAction.md#frag-e049d3f3)
 
 **Used by:**
-- [`mem_sup_ker_sup_range_of_isOrthogonalToFalseLifts`](30-mem_sup_ker_sup_range_of_isOrthogonalToFalseLifts.md#frag-40dc8450)
 - [`IsLiftSetting.isSymmetric_typeProjection`](../../Congruences/GaloisRepresentations/SelmerHypotheses.lean/37-IsLiftSetting.card_le-and-2-more.md#frag-712673ba) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`normSqAt_starProjection_le`](31-normSqAt_starProjection_le.md#frag-eb78db4d)
 - [`normalizedDescent_eq_zero_of_mem_orthogonal`](../ComparisonOperator/GluingMaps.lean/45-normalizedDescent_eq_zero_of_mem_orthogonal.md#frag-f0702858) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`mem_sup_ker_sup_range_of_isOrthogonalToFalseLifts`](30-mem_sup_ker_sup_range_of_isOrthogonalToFalseLifts.md#frag-40dc8450)
+- [`normSqAt_starProjection_le`](31-normSqAt_starProjection_le.md#frag-eb78db4d)
 <!-- /frag:links -->
 
 <a id="frag-e7d293a4"></a>
 ## 1 · `innerAt_groupAlgAction` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=246d40b42b88 noted=246d40b42b88 -->

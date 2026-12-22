@@ -41,18 +41,18 @@ content_hash: 5fdb4c1b6a83
 - [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`eq_zero_of_coprime_factors`](48-eq_zero_of_coprime_factors.md#frag-2726a9b5)
 - [`mem_charpolyLocus`](33-mem_charpolyLocus.md#frag-3e4520ab)
-- [`conj_mem_blockLocus_iff`](36-conj_mem_blockLocus_iff.md#frag-43acfb9a)
 - [`blockLocus`](34-blockLocus.md#frag-727b2b11)
+- [`conj_mem_blockLocus_iff`](36-conj_mem_blockLocus_iff.md#frag-43acfb9a)
 - [`isSlice_blockLocus`](38-isSlice_blockLocus.md#frag-da24987e)
+- [`eq_zero_of_coprime_factors`](48-eq_zero_of_coprime_factors.md#frag-2726a9b5)
 <!-- /frag:links -->
 
 <a id="frag-2eb99d2c"></a>
 ## 1 · `charpolyLocus` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d3285e969f9b noted=d3285e969f9b -->

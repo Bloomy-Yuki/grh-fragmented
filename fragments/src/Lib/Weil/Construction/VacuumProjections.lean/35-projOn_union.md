@@ -45,11 +45,11 @@ content_hash: cd69cba0f2fb
 - [`idem_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`schrodingerOp_union`](../../MixedModel/NamedData.lean/21-schrodingerOp_union.md#frag-23658e76) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`projOn_projOn`](36-projOn_projOn.md#frag-47e9766d)
-- [`omega_schrodingerOp_of_mem_supportedOn`](../../MixedModel/NamedData.lean/24-omega_schrodingerOp_of_mem_supportedOn.md#frag-4ff65f26) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`schrodingerOp_projOn`](../../MixedModel/NamedData.lean/06-schrodingerOp_projOn-and-1-more.md#frag-de82b352) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`projOn_omega`](39-projOn_omega.md#frag-e4ce8864)
+- [`schrodingerOp_projOn`](../../MixedModel/NamedData.lean/06-schrodingerOp_projOn-and-1-more.md#frag-de82b352) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`schrodingerOp_union`](../../MixedModel/NamedData.lean/21-schrodingerOp_union.md#frag-23658e76) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`omega_schrodingerOp_of_mem_supportedOn`](../../MixedModel/NamedData.lean/24-omega_schrodingerOp_of_mem_supportedOn.md#frag-4ff65f26) · `src/Lib/Weil/MixedModel/NamedData.lean`
 <!-- /frag:links -->
 
 <a id="frag-c852f5c8"></a>

@@ -47,7 +47,7 @@ content_hash: d65f3b31b8fa
 ## 1 · `IsRootChoice.card_preimage_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b5662ed7f222 noted=b5662ed7f222 -->

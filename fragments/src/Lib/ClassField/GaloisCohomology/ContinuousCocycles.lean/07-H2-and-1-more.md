@@ -41,22 +41,22 @@ content_hash: baa1258e3010
 - [`Z1`](03-Z1.md#frag-57b184f5)
 
 **Used by:**
-- [`shapiroH2`, `shapiroZ1`](../ShapiroCorestriction.lean/06-shapiroZ1-and-2-more.md#frag-162331cf) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
-- [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-3e007067) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`pairMapH2`](08-pairMapH2.md#frag-4b399738)
-- [`Cohomology.isClassOfInvariant_classOfInvariant_of_exists`](22-Cohomology.isClassOfInvariant_classOfInvariant_of_exists.md#frag-5121b136)
-- [`DiscreteModule.local_duality_card_dvd`](../../LocalDuality/DualityInequality.lean/08-DiscreteModule.local_duality_card_dvd.md#frag-680ee79e) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`mapH2_sum_eq_index_smul`](../ShapiroCorestriction.lean/12-mapH2_sum_eq_index_smul.md#frag-747668db) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
-- [`IsClassOfInvariant`](20-IsClassOfInvariant.md#frag-7b06a2ff)
-- [`H2`, `Hom.mapH2`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-985a3724)
 - [`cyclicClass`](15-cyclicClass.md#frag-a0ec8896)
+- [`IsClassOfInvariant`](20-IsClassOfInvariant.md#frag-7b06a2ff)
 - [`Cohomology.classOfInvariant`](21-Cohomology.classOfInvariant.md#frag-d13affe3)
+- [`Cohomology.isClassOfInvariant_classOfInvariant_of_exists`](22-Cohomology.isClassOfInvariant_classOfInvariant_of_exists.md#frag-5121b136)
+- [`H2`, `Hom.mapH2`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-985a3724)
+- [`shapiroH2`, `shapiroZ1`](../ShapiroCorestriction.lean/06-shapiroZ1-and-2-more.md#frag-162331cf) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`mapH2_sum_eq_index_smul`](../ShapiroCorestriction.lean/12-mapH2_sum_eq_index_smul.md#frag-747668db) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 - [`artin_reciprocity`](../../Global/ArtinReciprocity.lean/14-artin_reciprocity.md#frag-ea25fec6) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
-- [`New.QZChar.comap`](../ShapiroCorestriction.lean/02-New.QZChar.comap.md#frag-3afa2435) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-3e007067) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`DiscreteModule.local_duality_card_dvd`](../../LocalDuality/DualityInequality.lean/08-DiscreteModule.local_duality_card_dvd.md#frag-680ee79e) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 - [`Hom.mapZ1`](38-Hom.mapZ1.md#frag-6976854a)
-- [`ofZModCocycle`](../../../General/Groups/ProfiniteCharacters.lean/14-ofZModCocycle.md#frag-7318334d) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
+- [`New.QZChar.comap`](../ShapiroCorestriction.lean/02-New.QZChar.comap.md#frag-3afa2435) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 - [`DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le`](../../LocalDuality/DualityInequality.lean/03-DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le.md#frag-79971350) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 - [`card_dual_cocycles_le_of_trivial`](../../LocalDuality/DualityInequality.lean/04-card_dual_cocycles_le_of_trivial.md#frag-eee687cb) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`ofZModCocycle`](../../../General/Groups/ProfiniteCharacters.lean/14-ofZModCocycle.md#frag-7318334d) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-6a099826"></a>

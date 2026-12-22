@@ -43,33 +43,33 @@ content_hash: 3069e7a30fad
 - [`latticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-0b46cfef) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`frameGram_translateByClassReps`](../Terms.lean/27-frameGram_translateByClassReps.md#frag-06eb490b) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`classUnipotent_sub_one_div_M_row_integral`](../CutoffIntegral.lean/07-classUnipotent_sub_one_div_M_row_integral.md#frag-080e9a0a) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
-- [`HasIntegralLifts.isIntMatrix_linkForm`](../../RemainingTerms/Cut.lean/18-HasIntegralLifts.isIntMatrix_linkForm.md#frag-1407c4d9) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`translateByClassReps_weylElem_mul`](../../MainTerm/GlobalToLocal.lean/05-translateByClassReps_weylElem_mul.md#frag-1d860d60) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`exists_integral_form_besselFrame`](../ReducedPoints.lean/07-exists_integral_form_besselFrame.md#frag-24a3572c) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`exists_classBasis_eq_fromBlocks`](../CutoffIntegral.lean/06-exists_classBasis_eq_fromBlocks.md#frag-2c02df44) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
-- [`exists_classUnipotent_frameMatrix_eq`](../ReducedPoints.lean/08-exists_classUnipotent_frameMatrix_eq.md#frag-4791ff40) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`classBasis_eq_latticeBasis_mul_classRep`, `coe_translateByClassReps`](10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-57c3f0b3)
-- [`termsOver.isIntegral_inl_besselFrame`](../Packing.lean/11-termsOver.isIntegral_inl_besselFrame.md#frag-5faa81a6) · `src/New/Spanning/Unfolding/Packing.lean`
-- [`orbitPoint_top_translateByClassReps_inv`](../../MainTerm/GlobalToLocal.lean/03-orbitPoint_top_translateByClassReps_inv.md#frag-685ec089) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`classCoord`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`exists_lifts_linkDiscSq_le`](../../RemainingTerms/LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`classCoord_conj_splitGram`](../Terms.lean/25-classCoord_conj_splitGram.md#frag-a68e1812) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`exists_eichler_classUnipotent`](../ReducedPoints.lean/06-exists_eichler_classUnipotent.md#frag-a8d16093) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`frameImage_translateByClassReps`](../Terms.lean/26-frameImage_translateByClassReps.md#frag-b9d468df) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`freeBlock_mulVec`](../CutoffIntegral.lean/24-freeBlock_mulVec-and-1-more.md#frag-bec0a1c7) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
 - [`translateByClassReps_mem_floorGroup`](../../MainTerm/GlobalToLocal.lean/02-translateByClassReps_inv_mul_mul-and-1-more.md#frag-ed125548) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`exists_rowCoords_fst_eq`](../CutoffIntegral.lean/29-exists_rowCoords_fst_eq.md#frag-ef1f1f8b) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
-- [`freeBlock`](../CutoffIntegral.lean/23-freeBlock.md#frag-f5705241) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`orbitPoint_top_translateByClassReps_inv`](../../MainTerm/GlobalToLocal.lean/03-orbitPoint_top_translateByClassReps_inv.md#frag-685ec089) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`translateByClassReps_weylElem_mul`](../../MainTerm/GlobalToLocal.lean/05-translateByClassReps_weylElem_mul.md#frag-1d860d60) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`classCoord_eq_fromBlocks`](../../RemainingTerms/BorderedDeterminant.lean/07-classCoord_eq_fromBlocks.md#frag-ff874342) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`HasIntegralLifts.isIntMatrix_linkForm`](../../RemainingTerms/Cut.lean/18-HasIntegralLifts.isIntMatrix_linkForm.md#frag-1407c4d9) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`exists_lifts_linkDiscSq_le`](../../RemainingTerms/LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`classBasis_eq_latticeBasis_mul_classRep`, `coe_translateByClassReps`](10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-57c3f0b3)
+- [`exists_classBasis_eq_fromBlocks`](../CutoffIntegral.lean/06-exists_classBasis_eq_fromBlocks.md#frag-ea7a11ae) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`classUnipotent_sub_one_div_M_row_integral`](../CutoffIntegral.lean/07-classUnipotent_sub_one_div_M_row_integral.md#frag-9654a6fb) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`freeBlock`](../CutoffIntegral.lean/23-freeBlock.md#frag-f5705241) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`freeBlock_mulVec`](../CutoffIntegral.lean/24-freeBlock_mulVec-and-1-more.md#frag-bec0a1c7) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`exists_rowCoords_fst_eq`](../CutoffIntegral.lean/29-exists_rowCoords_fst_eq.md#frag-ef1f1f8b) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`termsOver.isIntegral_inl_besselFrame`](../Packing.lean/11-termsOver.isIntegral_inl_besselFrame.md#frag-5faa81a6) · `src/New/Spanning/Unfolding/Packing.lean`
+- [`exists_eichler_classUnipotent`](../ReducedPoints.lean/06-exists_eichler_classUnipotent.md#frag-bbdb2c21) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`exists_integral_form_besselFrame`](../ReducedPoints.lean/07-exists_integral_form_besselFrame.md#frag-24a3572c) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`exists_classUnipotent_frameMatrix_eq`](../ReducedPoints.lean/08-exists_classUnipotent_frameMatrix_eq.md#frag-4791ff40) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`classCoord`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`classCoord_conj_splitGram`](../Terms.lean/25-classCoord_conj_splitGram.md#frag-a68e1812) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`frameImage_translateByClassReps`](../Terms.lean/26-frameImage_translateByClassReps.md#frag-b9d468df) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`frameGram_translateByClassReps`](../Terms.lean/27-frameGram_translateByClassReps.md#frag-06eb490b) · `src/New/Spanning/Unfolding/Terms.lean`
 <!-- /frag:links -->
 
 <a id="frag-9f8e2876"></a>
 ## 1 · `classBasis` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1fe13bb6ce5e noted=1fe13bb6ce5e -->

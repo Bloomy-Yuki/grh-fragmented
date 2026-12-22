@@ -39,18 +39,18 @@ content_hash: ca164dc860a9
 - [`cosetFn`](04-cosetFn.md#frag-e8c5cfe4)
 
 **Used by:**
-- [`New.Variety.Model.isNullHecke_mul_of_kills_weight`](../../Eigenspace.lean/08-New.Variety.Model.isNullHecke_mul_of_kills_weight.md#frag-5769f996) · `src/Lib/Shimura/Eigenspace.lean`
-- [`Model.exists_isHeckeAction`](../Model.lean/29-Model.exists_isHeckeAction.md#frag-8b22be5f) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`Model.eventually_cosetSum_mul_prod_of_legPullback_comp`](../Model.lean/28-Model.eventually_cosetSum_mul_prod_of_legPullback_comp.md#frag-8da22098) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`New.Variety.Model.isNullHecke_mul_of_kills_weight`](../../Eigenspace.lean/08-New.Variety.Model.isNullHecke_mul_of_kills_weight.md#frag-d79f3e91) · `src/Lib/Shimura/Eigenspace.lean`
 - [`New.Variety.Model.exists_galois_rep`](../../Eigenspace.lean/12-New.Variety.Model.exists_galois_rep.md#frag-e984c15f) · `src/Lib/Shimura/Eigenspace.lean`
 - [`Model.IsHeckeAction`](../Model.lean/27-Model.IsHeckeAction.md#frag-f365ee14) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`Model.eventually_cosetSum_mul_prod_of_legPullback_comp`](../Model.lean/28-Model.eventually_cosetSum_mul_prod_of_legPullback_comp.md#frag-d5d4f05a) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`Model.exists_isHeckeAction`](../Model.lean/29-Model.exists_isHeckeAction.md#frag-8b22be5f) · `src/Lib/Shimura/HeckeTower/Model.lean`
 <!-- /frag:links -->
 
 <a id="frag-c8669425"></a>
 ## 1 · `Model.cosetSum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e51991450cd4 noted=e51991450cd4 -->

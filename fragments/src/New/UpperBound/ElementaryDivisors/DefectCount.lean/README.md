@@ -45,7 +45,7 @@
 | 33 | [`FrobeniusCycle.prod_mul_volume_defectCone_inter_degreeSlab`](33-FrobeniusCycle.prod_mul_volume_defectCone_inter_degreeSlab.md) | lemma | 968–975 | — | — | ⬜ | *not described yet* |
 | 34 | [`FrobeniusCycle.index_mul_finrank_defectConditions_le`](34-FrobeniusCycle.index_mul_finrank_defectConditions_le.md) | lemma | 978–1045 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [IntegralOperators.lean](../../../../Lib/General/Measure/IntegralOperators.lean/README.md) · [CuspidalFunctions.lean](../../../../Lib/LocalGL/Green/CuspidalFunctions.lean/README.md) · [PieriCone.lean](../PieriCone.lean/README.md) · [RootLemma.lean](../RootLemma.lean/README.md)
+**Uses files:** [`src/Lib/General/Measure/IntegralOperators.lean`](../../../../Lib/General/Measure/IntegralOperators.lean/README.md) · [`src/Lib/LocalGL/Green/CuspidalFunctions.lean`](../../../../Lib/LocalGL/Green/CuspidalFunctions.lean/README.md) · [`src/New/UpperBound/ElementaryDivisors/PieriCone.lean`](../PieriCone.lean/README.md) · [`src/New/UpperBound/ElementaryDivisors/RootLemma.lean`](../RootLemma.lean/README.md)
 
-**Used by files:** [ElementaryDivisorTheorem.lean](../ElementaryDivisorTheorem.lean/README.md)
+**Used by files:** [`src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`](../ElementaryDivisorTheorem.lean/README.md)
 <!-- /frag:index -->

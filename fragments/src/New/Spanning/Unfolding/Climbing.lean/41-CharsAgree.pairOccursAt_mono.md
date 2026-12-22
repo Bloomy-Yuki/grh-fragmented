@@ -42,9 +42,9 @@ content_hash: d1a391edc887
 - [`pairOccursAt_succ`](40-pairOccursAt_succ.md#frag-9ed8ba31)
 
 **Used by:**
+- [`CharsAgree.mul_star_eq_of_pairOccursAt`](42-CharsAgree.mul_star_eq_of_pairOccursAt.md#frag-f5b805f3)
 - [`mul_star_eq_and_pairOccursAt_of_le`](43-mul_star_eq_and_pairOccursAt_of_le-and-1-more.md#frag-06c095ab)
 - [`CharsAgree.exists_isTopIndex_apply_eq`](45-CharsAgree.exists_isTopIndex_apply_eq.md#frag-6f69a4da)
-- [`CharsAgree.mul_star_eq_of_pairOccursAt`](42-CharsAgree.mul_star_eq_of_pairOccursAt.md#frag-f5b805f3)
 - [`CharsAgree.exists_coords_ne_zero_of_common_vector`](58-CharsAgree.exists_coords_ne_zero_of_common_vector.md#frag-f9c788e8)
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: d1a391edc887
 ## 1 · `CharsAgree.pairOccursAt_mono` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e723a271646c noted=e723a271646c -->

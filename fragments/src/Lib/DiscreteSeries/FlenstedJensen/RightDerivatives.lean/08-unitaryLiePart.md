@@ -41,17 +41,17 @@ content_hash: d31f89556aa7
 - [`IsHermitianInvolution.det_ne_zero`](../../../General/LinearAlgebra/HermitianMatrices.lean/15-IsHermitianInvolution.det_ne_zero.md#frag-420a7f85) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
+- [`eq_unitaryLiePart_add_I_smul`](09-eq_unitaryLiePart_add_I_smul.md#frag-a72e2f1a)
 - [`rightDerivMatrix`](11-rightDerivMatrix.md#frag-06c1c098)
 - [`rightDerivMatrix_apply_apply`](12-rightDerivMatrix_apply_apply.md#frag-44085d76)
 - [`fderiv_eq_on_blockDiagAlg`](../../Holomorphic/MaximalCompactMinors.lean/07-fderiv_eq_on_blockDiagAlg.md#frag-91f2c212) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
-- [`eq_unitaryLiePart_add_I_smul`](09-eq_unitaryLiePart_add_I_smul.md#frag-a72e2f1a)
 <!-- /frag:links -->
 
 <a id="frag-79c7d9ba"></a>
 ## 1 · `unitaryLiePart` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4abe14813b78 noted=4abe14813b78 -->

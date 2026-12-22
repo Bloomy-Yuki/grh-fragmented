@@ -49,7 +49,7 @@ content_hash: 0d4c1cdba485
 ## 1 · `norm_jet_le_of_isHomogeneous` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bbd09d08f7d6 noted=bbd09d08f7d6 -->

@@ -54,7 +54,7 @@ content_hash: 43663db58666
 ## 1 · `instance : IsFullRankLattice (realLattice E n)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ef7abad70cd0 noted=ef7abad70cd0 -->

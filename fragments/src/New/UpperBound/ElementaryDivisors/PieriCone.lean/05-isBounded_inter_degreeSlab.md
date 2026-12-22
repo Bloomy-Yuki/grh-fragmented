@@ -41,15 +41,15 @@ content_hash: 81329e79eb94
 
 **Used by:**
 - [`FrobeniusCycle.finrank_defectConditions_mul_pow_le`](../DefectCount.lean/26-FrobeniusCycle.finrank_defectConditions_mul_pow_le.md#frag-041ff79d) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
-- [`volume_real_inter_degreeSlab_eq_signed_sum`](14-volume_real_inter_degreeSlab_eq_signed_sum.md#frag-21a67899)
 - [`FrobeniusCycle.exists_finrank_defectConditions_le_volume`](../DefectCount.lean/27-FrobeniusCycle.exists_finrank_defectConditions_le_volume.md#frag-ba0bd35b) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`volume_real_inter_degreeSlab_eq_signed_sum`](14-volume_real_inter_degreeSlab_eq_signed_sum.md#frag-21a67899)
 <!-- /frag:links -->
 
 <a id="frag-3d0eb1b0"></a>
 ## 1 · `isBounded_inter_degreeSlab` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1b7c7b48145c noted=1b7c7b48145c -->

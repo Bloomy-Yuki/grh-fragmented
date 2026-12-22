@@ -61,9 +61,9 @@ content_hash: 179fce1be669
 - [`star_mulVec_dotProduct`](../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d) · `src/Lib/Base.lean`
 
 **Used by:**
-- [`isDualPairing_dualPairing`](../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/14-isDualPairing_dualPairing.md#frag-856d8fb8) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`dualPairing`](../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/13-DualVector-and-1-more.md#frag-daeda20d) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`exists_isBranchingPairing`](../../../New/Determinant/AuxiliaryForms/LastPath.lean/08-exists_isBranchingPairing.md#frag-f82fc897) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`dualPairing`](../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/13-DualVector-and-1-more.md#frag-daeda20d) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`isDualPairing_dualPairing`](../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/14-isDualPairing_dualPairing.md#frag-856d8fb8) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-c73ab962"></a>

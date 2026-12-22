@@ -41,9 +41,9 @@ content_hash: dfcbe3fb9b19
 
 **Used by:**
 - [`IsRootQuotient.twistedNorm_eq_mul`](../GlobalRoot.lean/13-IsRootQuotient.twistedNorm_eq_mul.md#frag-4bbd7c36) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
-- [`IsTameAtLevel.hilbert90_gl_of_isArtinianRing`](../../Hilbert90/TameActions.lean/25-IsTameAtLevel.hilbert90_gl_of_isArtinianRing.md#frag-923d0703) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
 - [`exists_coboundary_proIwahori`](../IwahoriEigenforms.lean/03-exists_coboundary_proIwahori.md#frag-a3230380) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`exists_mk_reduceGL_pow_eq_mk_reduceGL_twistedNorm`](../ShintaniLift.lean/06-exists_mk_reduceGL_pow_eq_mk_reduceGL_twistedNorm.md#frag-c607ca53) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`IsTameAtLevel.hilbert90_gl_of_isArtinianRing`](../../Hilbert90/TameActions.lean/25-IsTameAtLevel.hilbert90_gl_of_isArtinianRing.md#frag-923d0703) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
 - [`twistedNorm_diagGL`](../../../General/LinearAlgebra/MatrixPolynomials.lean/13-twistedNorm_diagGL.md#frag-e75104dc) · `src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: dfcbe3fb9b19
 ## 1 · `twistedNorm_succ'` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ab8f63c86aab noted=ab8f63c86aab -->

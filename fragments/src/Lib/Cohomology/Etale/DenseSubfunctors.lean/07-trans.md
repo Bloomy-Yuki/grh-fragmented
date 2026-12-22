@@ -43,8 +43,8 @@ content_hash: 726c504dc10d
 - [`isCohomEquiv_iff_range`](04-isCohomEquiv_iff_range.md#frag-931f616f)
 
 **Used by:**
-- [`inf`](09-inf.md#frag-19b5f88d)
 - [`mono`](08-mono-and-1-more.md#frag-a207a3d0)
+- [`inf`](09-inf.md#frag-19b5f88d)
 <!-- /frag:links -->
 
 <a id="frag-c324c0c6"></a>

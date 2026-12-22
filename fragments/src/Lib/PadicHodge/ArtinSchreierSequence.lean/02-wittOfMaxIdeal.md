@@ -40,27 +40,27 @@ content_hash: 832b6424e7bd
 - [`toWittResidue`](../PeriodRings/Ainf.lean/32-instance-SMulDistribClass-G-Ainf-WittCFlat-and-3-more.md#frag-48a48531) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`exists_isReductionMod_wittOfMaxIdeal`](../../PadicComparison/Primitive/PeriodCoefficients.lean/09-exists_isReductionMod_wittOfMaxIdeal.md#frag-0644f7a5) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`mem_wittOfMaxIdeal_of_natCast_mul_mem`](../../PadicComparison/Primitive/PeriodCoefficients.lean/08-mem_wittOfMaxIdeal_of_natCast_mul_mem.md#frag-09c1d395) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`teichmuller_mem_wittOfMaxIdeal`, `mem_wittOfMaxIdeal`](03-mem_wittOfMaxIdeal-and-4-more.md#frag-25758479)
-- [`TateTwist.oneTmul_mem_smallPart_iff`](21-TateTwist.oneTmul_mem_smallPart_iff.md#frag-4c3a3fc8)
-- [`exists_const_of_frobenius_sub`](16-exists_const_of_frobenius_sub.md#frag-5fb82d82)
-- [`exists_comp_eq_tau_smul_id`](../../PadicComparison/Primitive/PeriodCoefficients.lean/10-exists_comp_eq_tau_smul_id.md#frag-9a8791e6) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`smallPart`](13-smallPart.md#frag-a2ed6434)
-- [`WittCFlat.eventually_smul_sub_mem`](06-WittCFlat.eventually_smul_sub_mem.md#frag-b305b15e)
-- [`CoeffCompBijective.periodAlg_of_almostCoeff`](../../PadicComparison/Primitive/PeriodCoefficients.lean/13-CoeffCompBijective.periodAlg_of_almostCoeff.md#frag-bc4bb9a3) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`exists_isReductionMod_wittOfMaxIdeal`](../../PadicComparison/Primitive/PeriodCoefficients.lean/09-exists_isReductionMod_wittOfMaxIdeal.md#frag-0644f7a5) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`exists_comp_eq_tau_smul_id`](../../PadicComparison/Primitive/PeriodCoefficients.lean/10-exists_comp_eq_tau_smul_id.md#frag-da44f1e1) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../../PadicComparison/Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d6cf10ec) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`nonempty_completion_wittOfMaxIdeal_iso`](../../PadicComparison/Primitive/PeriodCoefficients.lean/12-nonempty_completion_wittOfMaxIdeal_iso.md#frag-d1b55445) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../../PadicComparison/Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d1f4ab1a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`z_mem_wittOfMaxIdeal`](../../../New/Congruences/Lifting/SafeMoves.lean/03-antitone_shiftedOrders-and-1-more.md#frag-d5e36a7e) · `src/New/Congruences/Lifting/SafeMoves.lean`
-- [`pow_dvd_of_pow_dvd_algebraMap_sub`](17-pow_dvd_of_pow_dvd_algebraMap_sub.md#frag-e83fc491)
+- [`CoeffCompBijective.periodAlg_of_almostCoeff`](../../PadicComparison/Primitive/PeriodCoefficients.lean/13-CoeffCompBijective.periodAlg_of_almostCoeff.md#frag-bc4bb9a3) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`mem_wittOfMaxIdeal`, `teichmuller_mem_wittOfMaxIdeal`](03-mem_wittOfMaxIdeal-and-4-more.md#frag-54645fbb)
+- [`WittCFlat.eventually_smul_sub_mem`](06-WittCFlat.eventually_smul_sub_mem.md#frag-b305b15e)
+- [`smallPart`](13-smallPart.md#frag-a2ed6434)
 - [`smul_mem_smallPart`](15-smul_mem_smallPart.md#frag-ea9a0145)
+- [`exists_const_of_frobenius_sub`](16-exists_const_of_frobenius_sub.md#frag-64bc7cb6)
+- [`pow_dvd_of_pow_dvd_algebraMap_sub`](17-pow_dvd_of_pow_dvd_algebraMap_sub.md#frag-e83fc491)
+- [`TateTwist.oneTmul_mem_smallPart_iff`](21-TateTwist.oneTmul_mem_smallPart_iff.md#frag-4c3a3fc8)
+- [`z_mem_wittOfMaxIdeal`](../../../New/Congruences/Lifting/SafeMoves.lean/03-antitone_shiftedOrders-and-1-more.md#frag-d5e36a7e) · `src/New/Congruences/Lifting/SafeMoves.lean`
 <!-- /frag:links -->
 
 <a id="frag-2270f8bf"></a>
 ## 1 · `wittOfMaxIdeal` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=963857b240d7 noted=963857b240d7 -->

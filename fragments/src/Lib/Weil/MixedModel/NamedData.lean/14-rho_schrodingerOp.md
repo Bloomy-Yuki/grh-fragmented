@@ -48,8 +48,8 @@ content_hash: 4e17e3f63526
 - [`schrodingerAct_schrodingerAct`](../SchwartzBruhat.lean/20-schrodingerAct_schrodingerAct.md#frag-403703ed) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 
 **Used by:**
-- [`schrodingerOp_union`](21-schrodingerOp_union.md#frag-23658e76)
 - [`Space.map_eq_zero_of_support_not_orthogonal`](../../DualPair/ShortIsotropicVectors.lean/07-Space.map_eq_zero_of_support_not_orthogonal.md#frag-4733282a) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
+- [`schrodingerOp_union`](21-schrodingerOp_union.md#frag-23658e76)
 - [`omega_schrodingerOp`](23-omega_schrodingerOp.md#frag-a2ec0192)
 <!-- /frag:links -->
 
@@ -57,7 +57,7 @@ content_hash: 4e17e3f63526
 ## 1 · `rho_schrodingerOp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b74d60679fee noted=b74d60679fee -->

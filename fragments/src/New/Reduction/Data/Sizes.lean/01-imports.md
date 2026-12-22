@@ -41,8 +41,7 @@ $$x^{10^6}\le x_1,\qquad x_1^{10^6}\le b,\qquad (\log b)^{100}\le x .$$
 **Depends on:**
 - [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/Reduction/Data/LevelAndTwists.lean`](../LevelAndTwists.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-ada66f03"></a>

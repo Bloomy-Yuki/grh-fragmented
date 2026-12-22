@@ -49,8 +49,8 @@ content_hash: bf973da5f4fc
 - [`map`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`isCocompact_ratBessel`](../../../Weil/Periods/BesselIntegral.lean/04-isCocompact_ratBessel.md#frag-4634a575) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 - [`mahler_criterion`](04-mahler_criterion.md#frag-bedf707c)
+- [`isCocompact_ratBessel`](../../../Weil/Periods/BesselIntegral.lean/04-isCocompact_ratBessel.md#frag-4634a575) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 <!-- /frag:links -->
 
 <a id="frag-51b9e494"></a>

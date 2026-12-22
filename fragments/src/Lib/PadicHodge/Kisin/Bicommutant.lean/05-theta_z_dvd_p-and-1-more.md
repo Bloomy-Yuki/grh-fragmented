@@ -43,10 +43,10 @@ content_hash: 9528832eb6f2
 - [`OC`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
-- [`tau_pow_mul_z_pow_dvd_of_dvd_E_pow_mul`](../../RadiusLemma.lean/03-tau_pow_mul_z_pow_dvd_of_dvd_E_pow_mul.md#frag-1dc0986e) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`z_dvd_of_dvd_E_pow_mul`](31-z_dvd_of_dvd_E_pow_mul.md#frag-3c1de275)
-- [`tau_mul_z_dvd_smul_sub`](../../RadiusLemma.lean/08-tau_mul_z_dvd_smul_sub.md#frag-46ea0f34) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`not_frobE_dvd_zTau`](../KummerChartDeRham.lean/10-smul_phi_pow_comm-and-3-more.md#frag-a60e9c3f) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`tau_pow_mul_z_pow_dvd_of_dvd_E_pow_mul`](../../RadiusLemma.lean/03-tau_pow_mul_z_pow_dvd_of_dvd_E_pow_mul.md#frag-1dc0986e) · `src/Lib/PadicHodge/RadiusLemma.lean`
+- [`tau_mul_z_dvd_smul_sub`](../../RadiusLemma.lean/08-tau_mul_z_dvd_smul_sub.md#frag-46ea0f34) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`exists_ainfToBPlus_eq_p_pow_mul_sub_z_mul`](../../RadiusLemma.lean/15-exists_ainfToBPlus_eq_p_pow_mul_sub_z_mul.md#frag-fd6f7cf7) · `src/Lib/PadicHodge/RadiusLemma.lean`
 <!-- /frag:links -->
 

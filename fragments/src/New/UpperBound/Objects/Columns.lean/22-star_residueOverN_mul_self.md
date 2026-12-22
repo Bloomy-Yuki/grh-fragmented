@@ -52,7 +52,7 @@ content_hash: 99456afe3fe1
 ## 1 · `star_residueOverN_mul_self` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=956645e5f8f7 noted=956645e5f8f7 -->

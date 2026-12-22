@@ -39,15 +39,15 @@ content_hash: 820f41aaaad8
 - [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 
 **Used by:**
-- [`GlModule.exists_action_on_range`](07-GlModule.exists_action_on_range.md#frag-a9ac4090)
 - [`GlModule.onRange_apply`](06-GlModule.onRange_apply.md#frag-e8cb86d3)
+- [`GlModule.exists_action_on_range`](07-GlModule.exists_action_on_range.md#frag-a9ac4090)
 <!-- /frag:links -->
 
 <a id="frag-6a67f01e"></a>
 ## 1 · `GlModule.onRange` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1a89ea4349a2 noted=1a89ea4349a2 -->

@@ -44,48 +44,48 @@ content_hash: 3510e22a3063
 - [`U.mapEnd`](04-IsTameAtLevel-and-2-more.md#frag-68ba8c56)
 
 **Used by:**
-- [`IsTransferLevel.supportedOn_le_comap`](../PrimeDegreeTransfer.lean/24-IsTransferLevel.isSplit_of_below_mem-and-3-more.md#frag-12e36268) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`atPlace_baseChangeGf`](../CommutingHeckeFamilies.lean/09-continuous_baseChangeGf-and-3-more.md#frag-139c7422) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
-- [`IsMatchingLevel`](../CongruenceLevelMatching.lean/13-IsMatchingLevel.md#frag-24e17753) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`isMatchingPairAbove_proIwahori`](../IwahoriEigenforms.lean/20-isMatchingPairAbove_proIwahori.md#frag-2b476507) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`New.twisted_trace_identity`](../TwistedTraceIdentity.lean/24-New.twisted_trace_identity.md#frag-331c7574) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`IsTransferLevel.exists_isCommutingHeckeFamily_comap`](../PrimeDegreeTransfer.lean/25-IsTransferLevel.exists_isCommutingHeckeFamily_comap.md#frag-3363a44f) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`baseChangeGf_mem_stdLevel`, `baseChangeGf_mem_supportedOn`](../CommutingHeckeFamilies.lean/11-baseChangeGf_mem_stdLevel-and-6-more.md#frag-34baf7fb) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
-- [`New.IsMatchingRoots.exists_bijOn_of_ne_zero`](../TwistedTraceIdentity.lean/23-New.IsMatchingRoots.exists_bijOn_of_ne_zero.md#frag-3d14514e) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`heckeSplit_comp_baseChangeGf`](../StepMatchingPairs.lean/03-heckeSplit_comp_baseChangeGf.md#frag-404cd355) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
-- [`atPlace_baseChangeGf_mem_localIntGL`](../StepMatchingPairs.lean/08-atPlace_baseChangeGf_mem_localIntGL.md#frag-42301953) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
-- [`isLocalMatching_proIwahori`](../IwahoriEigenforms.lean/21-isLocalMatching_proIwahori.md#frag-482253d0) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`IsMatchingPairAbove.mul_mul`](../PrimeDegreeTransfer.lean/15-IsMatchingPairAbove.mul_mul.md#frag-4f1b0473) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`IsMatchingLevel`](../CongruenceLevelMatching.lean/13-IsMatchingLevel.md#frag-24e17753) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`IsBaseChangeLevel`](../CongruenceLevelMatching.lean/14-IsBaseChangeLevel.md#frag-54317900) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`IsHeckeStableMatching`](../StepMatchingPairs.lean/05-IsHeckeStableMatching.md#frag-5697dd44) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`isMatchingPairAbove_proIwahori`](../IwahoriEigenforms.lean/20-isMatchingPairAbove_proIwahori.md#frag-2b476507) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`isLocalMatching_proIwahori`](../IwahoriEigenforms.lean/21-isLocalMatching_proIwahori.md#frag-482253d0) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`IsLocalMatching`](../PrimeDegreeTransfer.lean/03-IsLocalMatching.md#frag-d92ba5f9) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`baseChangeGf_mem_localLevel_univ`](../PrimeDegreeTransfer.lean/14-baseChangeGf_mem_localLevel_univ.md#frag-5e4cc016) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`New.exists_isMatchingRoots`](../TwistedTraceIdentity.lean/22-New.exists_isMatchingRoots.md#frag-64fef051) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`New.IsBaseChangeMaps`](../TwistedTraceIdentity.lean/14-New.IsBaseChangeMaps.md#frag-69fb6527) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`IsMatchingPairAbove.mul_mul`](../PrimeDegreeTransfer.lean/15-IsMatchingPairAbove.mul_mul.md#frag-7726f1d5) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`IsTransferLevel`](../PrimeDegreeTransfer.lean/22-IsTransferLevel.md#frag-b8357bb5) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`IsTransferLevel.supportedOn_le_comap`](../PrimeDegreeTransfer.lean/24-IsTransferLevel.isSplit_of_below_mem-and-3-more.md#frag-12e36268) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`IsTransferLevel.exists_isCommutingHeckeFamily_comap`](../PrimeDegreeTransfer.lean/25-IsTransferLevel.exists_isCommutingHeckeFamily_comap.md#frag-3363a44f) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`exists_eigenvector_of_isTransferLevel`](../PrimeDegreeTransfer.lean/27-exists_eigenvector_of_isTransferLevel.md#frag-fbf6a207) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`heckeSplit_comp_baseChangeGf`](../StepMatchingPairs.lean/03-heckeSplit_comp_baseChangeGf.md#frag-404cd355) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`IsHeckeStableMatching`](../StepMatchingPairs.lean/05-IsHeckeStableMatching.md#frag-5697dd44) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`atPlace_baseChangeGf_mem_localIntGL`](../StepMatchingPairs.lean/08-atPlace_baseChangeGf_mem_localIntGL.md#frag-42301953) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`biInvariantPairs`](../StepMatchingPairs.lean/12-biInvariantPairs.md#frag-7b4d3b2e) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`exists_isHeckeStableMatching`](../StepMatchingPairs.lean/16-exists_isHeckeStableMatching.md#frag-de55345c) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`New.IsBaseChangeMaps`](../TwistedTraceIdentity.lean/14-New.IsBaseChangeMaps.md#frag-69fb6527) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`New.IsMatchingRoots`](../TwistedTraceIdentity.lean/15-New.IsMatchingRoots.md#frag-ea6f7a4c) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 - [`New.isBaseChangeMaps`](../TwistedTraceIdentity.lean/17-New.isBaseChangeMaps.md#frag-95edbb38) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 - [`New.IsMatchingRoots.apply_inv_mul_embFin_mul_eq`](../TwistedTraceIdentity.lean/21-New.IsMatchingRoots.apply_inv_mul_embFin_mul_eq.md#frag-af63f893) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`IsTransferLevel`](../PrimeDegreeTransfer.lean/22-IsTransferLevel.md#frag-b8357bb5) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`IsLocalMatching`](../PrimeDegreeTransfer.lean/03-IsLocalMatching.md#frag-d92ba5f9) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`exists_isHeckeStableMatching`](../StepMatchingPairs.lean/16-exists_isHeckeStableMatching.md#frag-de55345c) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
-- [`New.IsMatchingRoots`](../TwistedTraceIdentity.lean/15-New.IsMatchingRoots.md#frag-ea6f7a4c) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`exists_eigenvector_of_isTransferLevel`](../PrimeDegreeTransfer.lean/27-exists_eigenvector_of_isTransferLevel.md#frag-f6c04d7f) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`New.exists_isMatchingRoots`](../TwistedTraceIdentity.lean/22-New.exists_isMatchingRoots.md#frag-dc8fed19) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`New.IsMatchingRoots.exists_bijOn_of_ne_zero`](../TwistedTraceIdentity.lean/23-New.IsMatchingRoots.exists_bijOn_of_ne_zero.md#frag-ef84a3f6) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`New.twisted_trace_identity`](../TwistedTraceIdentity.lean/24-New.twisted_trace_identity.md#frag-4bcdda4f) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`U.hasse_principle_coboundary`](../../../Adelic/Landherr.lean/17-U.hasse_principle_coboundary.md#frag-f6a95089) · `src/Lib/Adelic/Landherr.lean`
+- [`atPlace_galoisGf`](../CommutingHeckeFamilies.lean/07-atPlace_galoisGf.md#frag-ea5d590b) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`galoisGf_mem_localLevel_congruenceLevel_iff`](../CongruenceLevelMatching.lean/30-galoisGf_mem_localLevel_congruenceLevel_iff.md#frag-034d74bb) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`New.twistedNorm_inv_mul_mul_galoisGf`](../TwistedTraceIdentity.lean/11-New.twistedNorm_inv_mul_mul_galoisGf.md#frag-0705eae2) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`cocyclesSplit_comap_proIwahori`](../IwahoriEigenforms.lean/18-cocyclesSplit_comap_proIwahori.md#frag-12b36722) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`exists_isTransferLevel`](../PrimeDegreeTransfer.lean/23-exists_isTransferLevel.md#frag-25ffd2a2) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`isLocalMatching_shintani`](../ShintaniLift.lean/08-isLocalMatching_shintani.md#frag-3129dbb8) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
-- [`New.IsBaseChangeMaps.semiconjBy_twistedNorm`](../TwistedTraceIdentity.lean/19-New.IsBaseChangeMaps.semiconjBy_twistedNorm.md#frag-32e7d09d) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`New.exists_isRootQuotient_of_isNormRoot`](../TwistedTraceIdentity.lean/13-New.exists_isRootQuotient_of_isNormRoot.md#frag-39ecf9b8) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`atPlace_iterate_galoisGf_mem_localIntGL`](../StepMatchingPairs.lean/09-atPlace_iterate_galoisGf_mem_localIntGL.md#frag-430912f9) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
-- [`exists_mk_reduceGL_pow_eq_mk_reduceGL_twistedNorm`](../ShintaniLift.lean/06-exists_mk_reduceGL_pow_eq_mk_reduceGL_twistedNorm.md#frag-600012af) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
-- [`U.hasse_principle_coboundary`](../../../Adelic/Landherr.lean/17-U.hasse_principle_coboundary.md#frag-630b41d3) · `src/Lib/Adelic/Landherr.lean`
-- [`apply_eq_of_twist_heckeSplit`](../PrimeDegreeTransfer.lean/26-apply_eq_of_twist_heckeSplit.md#frag-6faa16e6) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`New.IsBaseChangeMaps.twistedNorm_conj`](../TwistedTraceIdentity.lean/18-New.IsBaseChangeMaps.twistedNorm_conj.md#frag-885c9d96) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`isMatchingPairAbove_of_mem_biInvariantPairs`](../StepMatchingPairs.lean/14-isMatchingPairAbove_of_mem_biInvariantPairs.md#frag-9b6968b5) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`isMatchingLevel_congruenceLevel`](../CongruenceLevelMatching.lean/31-isMatchingLevel_congruenceLevel.md#frag-a4ead7ba) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`cocyclesSplit_comap_proIwahori`](../IwahoriEigenforms.lean/18-cocyclesSplit_comap_proIwahori.md#frag-12b36722) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`exists_mem_inf_galoisGf_eq_inv_mul_of_cocyclesSplit`](../PrimeDegreeTransfer.lean/05-exists_mem_inf_galoisGf_eq_inv_mul_of_cocyclesSplit.md#frag-ac0c55ae) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`map_heckeSplit_comap`](../PrimeDegreeTransfer.lean/06-map_heckeSplit_comap.md#frag-c400b712) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`atPlace_galoisGf`](../CommutingHeckeFamilies.lean/07-atPlace_galoisGf.md#frag-ea5d590b) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`exists_isTransferLevel`](../PrimeDegreeTransfer.lean/23-exists_isTransferLevel.md#frag-3e24a0a2) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`apply_eq_of_twist_heckeSplit`](../PrimeDegreeTransfer.lean/26-apply_eq_of_twist_heckeSplit.md#frag-6faa16e6) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`exists_mk_reduceGL_pow_eq_mk_reduceGL_twistedNorm`](../ShintaniLift.lean/06-exists_mk_reduceGL_pow_eq_mk_reduceGL_twistedNorm.md#frag-600012af) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`isLocalMatching_shintani`](../ShintaniLift.lean/08-isLocalMatching_shintani.md#frag-3129dbb8) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`atPlace_iterate_galoisGf_mem_localIntGL`](../StepMatchingPairs.lean/09-atPlace_iterate_galoisGf_mem_localIntGL.md#frag-430912f9) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`isMatchingPairAbove_of_mem_biInvariantPairs`](../StepMatchingPairs.lean/14-isMatchingPairAbove_of_mem_biInvariantPairs.md#frag-9b6968b5) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`New.twistedNorm_inv_mul_mul_galoisGf`](../TwistedTraceIdentity.lean/11-New.twistedNorm_inv_mul_mul_galoisGf.md#frag-4a788fb1) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`New.exists_isRootQuotient_of_isNormRoot`](../TwistedTraceIdentity.lean/13-New.exists_isRootQuotient_of_isNormRoot.md#frag-39ecf9b8) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`New.IsBaseChangeMaps.twistedNorm_conj`](../TwistedTraceIdentity.lean/18-New.IsBaseChangeMaps.twistedNorm_conj.md#frag-885c9d96) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`New.IsBaseChangeMaps.semiconjBy_twistedNorm`](../TwistedTraceIdentity.lean/19-New.IsBaseChangeMaps.semiconjBy_twistedNorm.md#frag-32e7d09d) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-f36b2956"></a>

@@ -44,7 +44,7 @@ content_hash: fb1a16d7deba
 - [`gramForm_highestVector_self`](../../../GLn/SchurModule/SchurOrthogonality.lean/16-gramForm_highestVector_self.md#frag-f67c0f2e) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 
 **Used by:**
-- [`eq_zero_of_forall_map_translate_highestVector_eq_zero`, `eq_zero_of_forall_gramForm_translate_eq_zero`](15-eq_zero_of_forall_gramForm_translate_eq_zero-and-1-more.md#frag-54dfdf7e)
+- [`eq_zero_of_forall_gramForm_translate_eq_zero`, `eq_zero_of_forall_map_translate_highestVector_eq_zero`](15-eq_zero_of_forall_gramForm_translate_eq_zero-and-1-more.md#frag-7b46d045)
 <!-- /frag:links -->
 
 <a id="frag-01a3b604"></a>

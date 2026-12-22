@@ -39,16 +39,16 @@ content_hash: f2f9ae7c70ca
 - [`FrobGroup`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 
 **Used by:**
-- [`Pairing.IsScaledCupCoboundary.of_isSafePath`](17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-aa8da93c)
-- [`Pairing.nsmul_modPairing_eq_coboundary`](16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-b0be593a)
 - [`Pairing.phi_smul_sub_mem_smallPart`](15-Pairing.phi_smul_sub_mem_smallPart.md#frag-b5e41f07)
+- [`Pairing.nsmul_modPairing_eq_coboundary`](16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-b0be593a)
+- [`Pairing.IsScaledCupCoboundary.of_isSafePath`](17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-aa8da93c)
 <!-- /frag:links -->
 
 <a id="frag-5f472b3d"></a>
 ## 1 · `smul_smul_frobGroup_comm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e9e7054cf128 noted=e9e7054cf128 -->

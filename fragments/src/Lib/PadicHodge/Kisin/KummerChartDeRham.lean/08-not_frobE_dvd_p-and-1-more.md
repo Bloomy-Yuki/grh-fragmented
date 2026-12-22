@@ -46,10 +46,10 @@ content_hash: 198b08831e16
 **Used by:**
 - [`smul_sub_mem_hodgeFil_of_valueField`](25-smul_sub_mem_hodgeFil_of_valueField.md#frag-0698650e)
 - [`exists_sub_mem_deepElements_of_smul_sub_mem`](../../../../New/Congruences/Lifting/FewLowJumps.lean/05-exists_sub_mem_deepElements_of_smul_sub_mem.md#frag-2add412f) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`mem_saturateBy_powers_of_mem_withOrders`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/13-mem_saturateBy_powers_of_mem_withOrders.md#frag-7c63893c) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`phi_pow_smul_mem_pointsOver`](../../../../New/Congruences/Lifting/SidePoints.lean/37-phi_pow_smul_mem_pointsOver.md#frag-98162e44) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`exists_comb_eq_of_exists_comb_eq_tau_pow_smul`](../FrameTheorem.lean/24-exists_comb_eq_of_exists_comb_eq_tau_pow_smul.md#frag-a0d53037) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`not_frobE_dvd_frobE_of_ne`](09-not_frobE_dvd_frobE_of_ne.md#frag-d8816c02)
+- [`mem_saturateBy_powers_of_mem_withOrders`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/13-mem_saturateBy_powers_of_mem_withOrders.md#frag-7c63893c) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`phi_pow_smul_mem_pointsOver`](../../../../New/Congruences/Lifting/SidePoints.lean/37-phi_pow_smul_mem_pointsOver.md#frag-98162e44) · `src/New/Congruences/Lifting/SidePoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-59f8505c"></a>

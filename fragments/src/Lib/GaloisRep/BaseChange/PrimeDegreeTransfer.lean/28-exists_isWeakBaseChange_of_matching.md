@@ -65,9 +65,9 @@ content_hash: f2358b8af57f
 - [`isWeakBaseChange_of_forall_heckeSplit_eq_smul`](20-isWeakBaseChange_of_forall_heckeSplit_eq_smul.md#frag-1fe9281d)
 
 **Used by:**
-- [`New.GaloisRep.exists_weak_baseChange`](../../Main/OddRank.lean/12-New.GaloisRep.exists_weak_baseChange.md#frag-2657b7fc) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`exists_baseChange_isIwahoriEigen`](../IwahoriEigenforms.lean/23-exists_baseChange_isIwahoriEigen.md#frag-c6963010) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`exists_baseChange_hasLabel`](../ShintaniLift.lean/09-exists_baseChange_hasLabel.md#frag-f4fdb9b5) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`New.GaloisRep.exists_weak_baseChange`](../../Main/OddRank.lean/12-New.GaloisRep.exists_weak_baseChange.md#frag-2657b7fc) · `src/Lib/GaloisRep/Main/OddRank.lean`
 <!-- /frag:links -->
 
 <a id="frag-74c118c6"></a>

@@ -38,20 +38,20 @@ content_hash: 039fff51cbfc
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`eventually_tendsto_cayleyMap`](16-eventually_tendsto_cayleyMap.md#frag-0f2cf096)
-- [`_root_.New.cayleyTransform_map`](10-_root_.New.map_nonsing_inv-and-1-more.md#frag-1a18b1aa)
+- [`_root_.New.cayleyTransform_cayleyTransform`](07-_root_.New.cayleyTransform_cayleyTransform.md#frag-dcb9f20f)
 - [`_root_.New.cayleyTransform_eq_inv_mul`](08-_root_.New.cayleyTransform_eq_inv_mul.md#frag-40ee6d12)
+- [`_root_.New.cayleyTransform_mul_eq_neg`](09-_root_.New.cayleyTransform_mul_eq_neg.md#frag-ff11295d)
+- [`_root_.New.cayleyTransform_map`](10-_root_.New.map_nonsing_inv-and-1-more.md#frag-1a18b1aa)
 - [`smul_cayleyTransform_isometry`](14-smul_cayleyTransform_isometry.md#frag-6082feee)
-- [`_root_.New.cayleyTransform_cayleyTransform`](07-_root_.New.cayleyTransform_cayleyTransform.md#frag-69c6e857)
 - [`cayleyMap`](15-cayleyMap.md#frag-84facd93)
-- [`_root_.New.cayleyTransform_mul_eq_neg`](09-_root_.New.cayleyTransform_mul_eq_neg.md#frag-8f745ea5)
+- [`eventually_tendsto_cayleyMap`](16-eventually_tendsto_cayleyMap.md#frag-0f2cf096)
 <!-- /frag:links -->
 
 <a id="frag-dc070176"></a>
 ## 1 · `_root_.New.cayleyTransform` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ae85f6219ad1 noted=ae85f6219ad1 -->

@@ -53,7 +53,7 @@ content_hash: 08e0e6afba02
 ## 1 · `IsJointHarmonic.exists_eq_smul_of_column_weight` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8e2c081c0196 noted=8e2c081c0196 -->

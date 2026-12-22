@@ -39,15 +39,15 @@ content_hash: 493586604d89
 - [`linearIndependent_algHom_coord`](27-linearIndependent_algHom_coord.md#frag-98a574ee)
 
 **Used by:**
-- [`finrank_crysCocycles_eq_add_neg_jumps`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/03-finrank_crysCocycles_eq_add_neg_jumps.md#frag-5b3935e7) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
 - [`KummerChart.sum_card_algHom_le_finrank`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/07-KummerChart.sum_card_algHom_le_finrank.md#frag-b24c200c) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`finrank_crysCocycles_eq_add_neg_jumps`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/03-finrank_crysCocycles_eq_add_neg_jumps.md#frag-5b3935e7) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
 <!-- /frag:links -->
 
 <a id="frag-c056df66"></a>
 ## 1 · `card_algHom_eq_finrank` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f2e19ae72985 noted=f2e19ae72985 -->

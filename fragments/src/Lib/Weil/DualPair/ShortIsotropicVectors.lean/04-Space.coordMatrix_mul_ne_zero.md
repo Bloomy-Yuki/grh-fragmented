@@ -42,16 +42,16 @@ content_hash: 7fe39401f350
 - [`Space.mul_coordMatrix_ne_zero`](03-Space.mul_coordMatrix_ne_zero.md#frag-881099c2)
 
 **Used by:**
-- [`theta_zeroTerm_stdColDatum_eq_zero`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/13-theta_zeroTerm_stdColDatum_eq_zero.md#frag-68e6eea6) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`pairTheta_decay_of_onto`](../KernelDecay.lean/13-pairTheta_decay_of_onto.md#frag-699189fe) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 - [`_root_.New.Space.coordMatrix_mul_natCast_smul_ne_zero`](../ThetaIntegrals.lean/09-_root_.New.Space.coordMatrix_mul_natCast_smul_ne_zero.md#frag-ad3af3db) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`theta_zeroTerm_stdColDatum_eq_zero`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/13-theta_zeroTerm_stdColDatum_eq_zero.md#frag-68e6eea6) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 <!-- /frag:links -->
 
 <a id="frag-a6f11571"></a>
 ## 1 · `Space.coordMatrix_mul_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=07b634d92c68 noted=07b634d92c68 -->

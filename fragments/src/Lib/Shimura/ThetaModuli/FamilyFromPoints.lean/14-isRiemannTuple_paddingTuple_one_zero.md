@@ -48,7 +48,7 @@ content_hash: dd1c1650c4b7
 ## 1 · `isRiemannTuple_paddingTuple_one_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5cab77e00ec2 noted=5cab77e00ec2 -->

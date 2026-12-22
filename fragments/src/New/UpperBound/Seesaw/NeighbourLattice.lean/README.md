@@ -63,7 +63,7 @@
 | 51 | [`neighbourCosetRep_mem_neighbourLattice`](51-neighbourCosetRep_mem_neighbourLattice.md) | lemma | 1074–1082 | — | — | ⬜ | *not described yet* |
 | 52 | [`existsUnique_sub_neighbourCosetRep_mem`](52-existsUnique_sub_neighbourCosetRep_mem.md) | lemma | 1085–1138 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [EdgePairEvaluation.lean](../EdgePairEvaluation.lean/README.md)
+**Uses files:** [`src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`](../EdgePairEvaluation.lean/README.md)
 
-**Used by files:** [NeighbourVacuum.lean](../NeighbourVacuum.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Seesaw/NeighbourVacuum.lean`](../NeighbourVacuum.lean/README.md)
 <!-- /frag:index -->

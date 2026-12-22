@@ -52,7 +52,7 @@ content_hash: f5b852be6c91
 ## 1 · `New.Exchange.realConv_translatedCoeff_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6f9d184883b0 noted=6f9d184883b0 -->

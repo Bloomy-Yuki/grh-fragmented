@@ -56,8 +56,8 @@ content_hash: 96be0ea346a2
 
 **Used by:**
 - [`HasCellRank.eq_zero_of_mem_commonIsotropic`](../../RemainingTerms/Denominators.lean/06-HasCellRank.eq_zero_of_mem_commonIsotropic.md#frag-437a7d3d) · `src/New/Spanning/RemainingTerms/Denominators.lean`
-- [`commonIsotropic_eq_bot`](27-CharsAgree.linkedX0_eq_top-and-3-more.md#frag-c1f49082)
 - [`HasCellRank.linearIndependent_mkQ_frameImage_one_and_sup_eq`](../../RemainingTerms/Denominators.lean/10-HasCellRank.linearIndependent_mkQ_frameImage_one_and_sup_eq.md#frag-cd1cf147) · `src/New/Spanning/RemainingTerms/Denominators.lean`
+- [`commonIsotropic_eq_bot`](27-CharsAgree.linkedX0_eq_top-and-3-more.md#frag-c1f49082)
 - [`CharsAgree.disjoint_flagSpan_coe_commonIsotropic`, `CharsAgree.disjoint_flagSpan_one_commonIsotropic`](45-HasCellRank.flagSpan_one_sup_commonIsotropic-and-3-more.md#frag-f11b0fc4)
 - [`HasCellRank.linearIndependent_mkQ_frameImage_coe_and_sup_eq`](../../RemainingTerms/Denominators.lean/09-HasCellRank.linearIndependent_mkQ_frameImage_coe_and_sup_eq.md#frag-eef8b574) · `src/New/Spanning/RemainingTerms/Denominators.lean`
 - [`mem_commonLink`](20-mem_commonLink.md#frag-18f6f4a8)

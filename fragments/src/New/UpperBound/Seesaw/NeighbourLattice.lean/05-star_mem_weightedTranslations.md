@@ -51,7 +51,7 @@ content_hash: 013f819c2511
 ## 1 · `star_mem_weightedTranslations` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7ec614531e2f noted=7ec614531e2f -->

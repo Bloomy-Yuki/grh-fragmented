@@ -51,7 +51,7 @@
 | 39 | [`HasAmplitudeBlocks.hilbertSchmidtNorm_one_sub_piTensorElem_comp_sq_le`](39-HasAmplitudeBlocks.hilbertSchmidtNorm_one_sub_piTensorElem_c.md) | theorem | 1233–1274 | — | — | ⬜ | *not described yet* |
 | 40 | [`HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp`](40-HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp.md) | theorem | 1277–1319 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FewTranslates.lean](../../SecondMoment/FewTranslates.lean/README.md) · [MomentBounds.lean](../MomentBounds.lean/README.md)
+**Uses files:** [`src/New/Spanning/SecondMoment/FewTranslates.lean`](../../SecondMoment/FewTranslates.lean/README.md) · [`src/New/Spanning/Unfolding/MomentBounds.lean`](../MomentBounds.lean/README.md)
 
-**Used by files:** [SpanningTheorem.lean](../../SecondMoment/SpanningTheorem.lean/README.md)
+**Used by files:** [`src/New/Spanning/SecondMoment/SpanningTheorem.lean`](../../SecondMoment/SpanningTheorem.lean/README.md)
 <!-- /frag:index -->

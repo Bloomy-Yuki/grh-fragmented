@@ -64,6 +64,7 @@ content_hash: c9f5b91c6c30
 - [`stackedDetProd`](../DeterminantProducts.lean/03-twoSidedSubst-and-2-more.md#frag-ab8401ef) · `src/New/OneLift/ComparisonOperator/DeterminantProducts.lean`
 - [`matchedPoly`](../../../Determinant/Exchange/ExplicitMatching.lean/06-matchedPoly.md#frag-9ade5a38) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`pairedDetProd`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/31-pairedDetProd.md#frag-01b66073) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`mul_classSum`, `classSum_comm`](../../../../Lib/Adelic/Hecke/ClassSums.lean/40-classSum_comm-and-2-more.md#frag-62c85a4f) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`pairTheta`, `pairWeil`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`liftFn_one`](../../../../Lib/Weil/DualPair/Defs.lean/23-reduction_idem_mul-and-1-more.md#frag-c5834421) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`isConjDisjoint_places`](../../../../Lib/Weil/DualPair/Defs.lean/19-isGenerator_generator-and-3-more.md#frag-e3975637) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -180,7 +181,7 @@ TODO(agent): one line saying what this block is.
 
 end Carrier
 ```
-<sub>`frag:71767cbb` · L316–373 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`exists_mul_stdClassSum_modKernelStdSpace_eq_one`](06-exists_mul_stdClassSum_modKernelStdSpace_eq_one.md#frag-a0238dc8), [`exists_mul_stdClassSum_eq_integral_modKernel`](../../../Determinant/Exchange/ExplicitMatching.lean/24-exists_mul_stdClassSum_eq_integral_modKernel.md#frag-69db6b27), [`exists_stdClassSum_modKernelStdSpace_neg_eq_one`](07-exists_stdClassSum_modKernelStdSpace_neg_eq_one.md#frag-ed2a4d3a), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`hasWeight_upsilonU1_pow`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-806fa46b) +23 more</sub>
+<sub>`frag:71767cbb` · L316–373 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`exists_mul_stdClassSum_modKernelStdSpace_eq_one`](06-exists_mul_stdClassSum_modKernelStdSpace_eq_one.md#frag-a0238dc8), [`exists_mul_stdClassSum_eq_integral_modKernel`](../../../Determinant/Exchange/ExplicitMatching.lean/24-exists_mul_stdClassSum_eq_integral_modKernel.md#frag-69db6b27), [`exists_stdClassSum_modKernelStdSpace_neg_eq_one`](07-exists_stdClassSum_modKernelStdSpace_neg_eq_one.md#frag-ed2a4d3a), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`hasWeight_upsilonU1_pow`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-806fa46b) +25 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

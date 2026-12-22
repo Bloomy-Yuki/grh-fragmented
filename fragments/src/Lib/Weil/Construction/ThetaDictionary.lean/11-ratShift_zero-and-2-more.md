@@ -44,8 +44,8 @@ content_hash: ebea0a8018a4
 
 **Used by:**
 - [`ratShift_neg_ratShift`, `ratPhase_swap`](../FourierInversion.lean/07-relIndex_map_nsmul_toAddSubgroup-and-3-more.md#frag-65fa43a6) · `src/Lib/Weil/Construction/FourierInversion.lean`
-- [`signedShift_add`](21-signedShift_add.md#frag-6397d64d)
 - [`ratShift_comm`](12-ratShift_comm.md#frag-7a62b5ab)
+- [`signedShift_add`](21-signedShift_add.md#frag-6397d64d)
 - [`isAppellHumbert_realLattice`](38-isAppellHumbert_realLattice.md#frag-c64c1408)
 <!-- /frag:links -->
 

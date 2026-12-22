@@ -46,7 +46,7 @@ content_hash: f5a29ca27090
 ## 1 · `exists_orthogonal_one_sub` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=86ecd89ce6ee noted=86ecd89ce6ee -->

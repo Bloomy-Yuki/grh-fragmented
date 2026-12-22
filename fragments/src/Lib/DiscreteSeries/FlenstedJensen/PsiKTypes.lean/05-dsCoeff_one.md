@@ -49,7 +49,7 @@ content_hash: 08ee7c76d416
 ## 1 · `dsCoeff_one` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5d0d8f676a62 noted=5d0d8f676a62 -->

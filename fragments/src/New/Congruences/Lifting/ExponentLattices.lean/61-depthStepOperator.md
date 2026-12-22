@@ -43,7 +43,7 @@ content_hash: 957986b8f82d
 - [`zTauUnit`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-9c13fba2) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 
 **Used by:**
-- [`depthStepOperator_singleton`, `depthStepOperator_apply`](62-depthStepOperator_apply-and-1-more.md#frag-3ebbb9c1)
+- [`depthStepOperator_apply`, `depthStepOperator_singleton`](62-depthStepOperator_apply-and-1-more.md#frag-508da1ea)
 - [`exists_valueAt_depthStepOperator_sub_smul_mem`](63-exists_valueAt_depthStepOperator_sub_smul_mem.md#frag-53affb31)
 - [`exists_valueAt_sub_mem_hodgeFil_succ`](64-exists_valueAt_sub_mem_hodgeFil_succ.md#frag-5a68ef03)
 <!-- /frag:links -->
@@ -52,7 +52,7 @@ content_hash: 957986b8f82d
 ## 1 · `depthStepOperator` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=abe2bea35aa5 noted=abe2bea35aa5 -->

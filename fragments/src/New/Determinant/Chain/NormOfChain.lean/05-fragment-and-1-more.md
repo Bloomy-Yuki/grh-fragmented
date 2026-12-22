@@ -45,22 +45,22 @@ content_hash: 0eb9c37e3435
 - [`lowerChainAtLevel`](../../../UpperBound/Objects/RowChain.lean/22-lowerChainAtLevel-and-1-more.md#frag-c0de42dc) · `src/New/UpperBound/Objects/RowChain.lean`
 
 **Used by:**
+- [`exists_inner_chain_eq`](10-exists_inner_chain_eq.md#frag-a67ad24a)
+- [`exists_adjoint_chain_comp_eq_smul_rallisProduct`](13-exists_adjoint_chain_comp_eq_smul_rallisProduct.md#frag-a6f6f9c4)
+- [`exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant`](14-exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant.md#frag-5a432312)
+- [`IsAuxiliaryForm`](../../Twist/LongForms.lean/02-IsAuxiliaryForm.md#frag-72e07d13) · `src/New/Determinant/Twist/LongForms.lean`
+- [`integral_forms_long`](../../Twist/LongForms.lean/09-integral_forms_long.md#frag-32e23b36) · `src/New/Determinant/Twist/LongForms.lean`
+- [`targetLattice`](../../../Reduction/IntegralTargetForms.lean/03-targetLattice.md#frag-441a5056) · `src/New/Reduction/IntegralTargetForms.lean`
+- [`mem_integralVectors_targetLattice`, `normSqAt_targetLattice`, `volume_targetLattice`](../../../Reduction/IntegralTargetForms.lean/04-mem_integralVectors_targetLattice-and-2-more.md#frag-3a96f134) · `src/New/Reduction/IntegralTargetForms.lean`
 - [`star_inequality`](../../../Reduction/MainInequality.lean/02-star_inequality.md#frag-01ce88ed) · `src/New/Reduction/MainInequality.lean`
 - [`normSqAt_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/15-normSqAt_normalizedPoincare.md#frag-21c8367a) · `src/New/Reduction/ShortAndEnough.lean`
 - [`span_short_integralRamified_eq_top`](../../../Reduction/ShortAndEnough.lean/16-span_short_integralRamified_eq_top.md#frag-2c4e75df) · `src/New/Reduction/ShortAndEnough.lean`
-- [`integral_forms_long`](../../Twist/LongForms.lean/09-integral_forms_long.md#frag-32e23b36) · `src/New/Determinant/Twist/LongForms.lean`
-- [`mem_integralVectors_targetLattice`, `normSqAt_targetLattice`, `volume_targetLattice`](../../../Reduction/IntegralTargetForms.lean/04-mem_integralVectors_targetLattice-and-2-more.md#frag-3a96f134) · `src/New/Reduction/IntegralTargetForms.lean`
-- [`targetLattice`](../../../Reduction/IntegralTargetForms.lean/03-targetLattice.md#frag-441a5056) · `src/New/Reduction/IntegralTargetForms.lean`
-- [`exists_inner_chain_eq`](10-exists_inner_chain_eq.md#frag-52b47981)
-- [`exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant`](14-exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant.md#frag-5a432312)
-- [`exists_adjoint_chain_comp_eq_smul_rallisProduct`](13-exists_adjoint_chain_comp_eq_smul_rallisProduct.md#frag-5afb3ed9)
 - [`normalizedPoincare_mem_integralVectors`](../../../Reduction/ShortAndEnough.lean/18-normalizedPoincare_mem_integralVectors.md#frag-5d89f66d) · `src/New/Reduction/ShortAndEnough.lean`
-- [`IsAuxiliaryForm`](../../Twist/LongForms.lean/02-IsAuxiliaryForm.md#frag-72e07d13) · `src/New/Determinant/Twist/LongForms.lean`
-- [`heightLe_chainDeterminant_one_div`](../../Twist/LongForms.lean/08-heightLe_chainDeterminant_one_div.md#frag-2929c2b2) · `src/New/Determinant/Twist/LongForms.lean`
-- [`exists_div_chainDeterminant_one_eq`](15-exists_div_chainDeterminant_one_eq.md#frag-696fe7b5)
-- [`exists_chainDeterminant_one_div_eq`](../../Twist/LongForms.lean/07-exists_chainDeterminant_one_div_eq.md#frag-69dcf90b) · `src/New/Determinant/Twist/LongForms.lean`
-- [`exists_chainDeterminant_pos_and_div_chainDeterminant_one_eq`](16-exists_chainDeterminant_pos_and_div_chainDeterminant_one_eq.md#frag-9d907874)
 - [`chainDeterminant_pos`](06-chainDeterminant_pos.md#frag-eb112249)
+- [`exists_div_chainDeterminant_one_eq`](15-exists_div_chainDeterminant_one_eq.md#frag-696fe7b5)
+- [`exists_chainDeterminant_pos_and_div_chainDeterminant_one_eq`](16-exists_chainDeterminant_pos_and_div_chainDeterminant_one_eq.md#frag-9d907874)
+- [`exists_chainDeterminant_one_div_eq`](../../Twist/LongForms.lean/07-exists_chainDeterminant_one_div_eq.md#frag-69dcf90b) · `src/New/Determinant/Twist/LongForms.lean`
+- [`heightLe_chainDeterminant_one_div`](../../Twist/LongForms.lean/08-heightLe_chainDeterminant_one_div.md#frag-2929c2b2) · `src/New/Determinant/Twist/LongForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-0af0119b"></a>

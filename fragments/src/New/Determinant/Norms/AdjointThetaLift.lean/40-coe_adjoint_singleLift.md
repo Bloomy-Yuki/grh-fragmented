@@ -53,9 +53,9 @@ content_hash: b0879ecafa1d
 - [`inner_eq_petersson`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/21-inner_eq_petersson.md#frag-f8b839b2) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 
 **Used by:**
+- [`adjoint_singleLift_apply`](41-adjoint_singleLift_apply-and-1-more.md#frag-f404fcc2)
 - [`normalizedDescent_eq_zero_iff`](42-normalizedDescent_eq_zero_iff.md#frag-3a16e78b)
 - [`isAdelicHol_star_goodForms`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/22-isAdelicHol_star_goodForms.md#frag-91884ed5) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`adjoint_singleLift_apply`](41-adjoint_singleLift_apply-and-1-more.md#frag-f404fcc2)
 <!-- /frag:links -->
 
 <a id="frag-d003164a"></a>

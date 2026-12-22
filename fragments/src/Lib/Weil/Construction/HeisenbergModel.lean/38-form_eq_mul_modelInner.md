@@ -49,7 +49,7 @@ content_hash: a1fcafda184f
 ## 1 · `form_eq_mul_modelInner` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f669ff204cea noted=f669ff204cea -->

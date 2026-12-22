@@ -44,8 +44,8 @@ content_hash: a074e5b620af
 
 **Used by:**
 - [`finrank_residueKer`](23-finrank_residueKer.md#frag-34928f87)
-- [`heckeFun_basicDoubleCoset_inv`](30-heckeFun_basicDoubleCoset_inv.md#frag-565b3e18)
 - [`basicDoubleCoset_eq`](24-basicDoubleCoset_eq.md#frag-8d54a4b2)
+- [`heckeFun_basicDoubleCoset_inv`](30-heckeFun_basicDoubleCoset_inv.md#frag-565b3e18)
 <!-- /frag:links -->
 
 <a id="frag-e672f076"></a>

@@ -52,7 +52,7 @@ content_hash: 5dcd77df8e57
 ## 1 · `Parameters.isVacuumCombination_finHeisenbergOp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=781a8ae7eaad noted=781a8ae7eaad -->

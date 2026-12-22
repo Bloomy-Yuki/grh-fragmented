@@ -40,14 +40,14 @@ content_hash: 8dd393b0b63b
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`IsWittBump.isPeriodIdentity`](26-IsWittBump.isPeriodIdentity.md#frag-04e3651a)
 - [`exchangeSection_frameProjection_mul`](18-exchangeSection_frameProjection_mul.md#frag-14e86c64)
-- [`IsWittBump.eventually_bump_frameProjection_ne_zero`](25-IsWittBump.eventually_bump_frameProjection_ne_zero.md#frag-581bc5d7)
 - [`IsWittBump.exists_mul_fromRows_mul_eq_of_ne_zero`](24-IsWittBump.exists_mul_fromRows_mul_eq_of_ne_zero.md#frag-6cca86af)
+- [`IsWittBump.eventually_bump_frameProjection_ne_zero`](25-IsWittBump.eventually_bump_frameProjection_ne_zero.md#frag-581bc5d7)
+- [`IsWittBump.isPeriodIdentity`](26-IsWittBump.isPeriodIdentity.md#frag-04e3651a)
 - [`exists_rowColExchangeIdentity_sum`](27-exists_rowColExchangeIdentity_sum.md#frag-b36ba364)
-- [`realPairWeil_exchangeSection`](21-realPairWeil_exchangeSection.md#frag-29dc693e)
-- [`exists_isSchwartzVector_exchangeSection`](17-exists_isSchwartzVector_exchangeSection.md#frag-53ce74ec)
 - [`exchangeSection`](15-exchangeSection.md#frag-76123cd3)
+- [`exists_isSchwartzVector_exchangeSection`](17-exists_isSchwartzVector_exchangeSection.md#frag-53ce74ec)
+- [`realPairWeil_exchangeSection`](21-realPairWeil_exchangeSection.md#frag-29dc693e)
 <!-- /frag:links -->
 
 <a id="frag-6449b184"></a>

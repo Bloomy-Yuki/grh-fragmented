@@ -44,7 +44,7 @@
 | 32 | [Short theorems: `coe_formLift`, `formRep_formLift`, `formRep_formLift_of_eq_smul`, `integral_mul_formLift_swap`](32-coe_formLift-and-3-more.md) | theorems | 977–1013 | — | — | ⬜ | *not described yet* |
 | 33 | [`inner_formLift_adjoint`](33-inner_formLift_adjoint.md) | lemma | 1016–1036 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Cuspidality.lean](../../Adelic/AutomorphicForms/Cuspidality.lean/README.md) · [BlockRule.lean](../../DiscreteSeries/Theta/BlockRule.lean/README.md) · [LocalCorrespondence.lean](../../DiscreteSeries/Theta/LocalCorrespondence.lean/README.md) · [ThetaLiftConvergence.lean](../DualPair/ThetaLiftConvergence.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`](../../Adelic/AutomorphicForms/Cuspidality.lean/README.md) · [`src/Lib/DiscreteSeries/Theta/BlockRule.lean`](../../DiscreteSeries/Theta/BlockRule.lean/README.md) · [`src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`](../../DiscreteSeries/Theta/LocalCorrespondence.lean/README.md) · [`src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`](../DualPair/ThetaLiftConvergence.lean/README.md)
 
-**Used by files:** [DefiniteThetaLift.lean](../CompactLift/DefiniteThetaLift.lean/README.md) · [Seesaw.lean](../Seesaw.lean/README.md) · [HeckeTransfer.lean](../Unramified/HeckeTransfer.lean/README.md) · [Parameters.lean](../../../New/UpperBound/Objects/Parameters.lean/README.md)
+**Used by files:** [`src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`](../CompactLift/DefiniteThetaLift.lean/README.md) · [`src/Lib/Weil/Seesaw.lean`](../Seesaw.lean/README.md) · [`src/Lib/Weil/Unramified/HeckeTransfer.lean`](../Unramified/HeckeTransfer.lean/README.md) · [`src/New/UpperBound/Objects/Parameters.lean`](../../../New/UpperBound/Objects/Parameters.lean/README.md)
 <!-- /frag:index -->

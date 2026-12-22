@@ -45,8 +45,8 @@ content_hash: 6a686e5221ac
 
 **Used by:**
 - [`exists_norm_deriv_eq_maxDerivNorm`](09-exists_norm_deriv_eq_maxDerivNorm.md#frag-2b664961)
-- [`maxDerivNorm_add_le`](16-maxDerivNorm_add_le.md#frag-2bbfc220)
 - [`norm_deriv_le_maxDerivNorm`](10-norm_deriv_le_maxDerivNorm.md#frag-91a0dfc7)
+- [`maxDerivNorm_add_le`](16-maxDerivNorm_add_le.md#frag-2bbfc220)
 <!-- /frag:links -->
 
 <a id="frag-f18187fb"></a>

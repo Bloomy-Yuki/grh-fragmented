@@ -46,8 +46,8 @@ content_hash: a652095a4421
 - [`reduction_inclHFin_eq_one_iff`](../Climbing.lean/28-reduction_inclHFin_eq_one_iff.md#frag-3655f87d) · `src/New/Spanning/Unfolding/Climbing.lean`
 
 **Used by:**
-- [`reducedImageBesselHEquiv_reduction_inclHFin`](31-reducedImageBesselHEquiv_reduction_inclHFin.md#frag-00786332)
 - [`reducedImageBesselHEquiv`](30-reducedImageBesselHEquiv.md#frag-60e62b46)
+- [`reducedImageBesselHEquiv_reduction_inclHFin`](31-reducedImageBesselHEquiv_reduction_inclHFin.md#frag-00786332)
 <!-- /frag:links -->
 
 <a id="frag-7705c16e"></a>

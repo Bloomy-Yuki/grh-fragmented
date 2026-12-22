@@ -39,16 +39,16 @@ content_hash: c753419c76d0
 - [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 
 **Used by:**
+- [`pointTwist_smul_eq_self`](20-pointTwist_smul_eq_self.md#frag-6afb0bdd)
 - [`map_smul_eq_of_reduceModPow_eq`](../Untied.lean/15-map_smul_eq_of_reduceModPow_eq.md#frag-20af3c3b) · `src/New/Congruences/Selmer/Untied.lean`
 - [`exists_monoidHom_smul_eq_pointTwist_smul`](../Untied.lean/17-exists_monoidHom_smul_eq_pointTwist_smul.md#frag-22e6f719) · `src/New/Congruences/Selmer/Untied.lean`
-- [`pointTwist_smul_eq_self`](20-pointTwist_smul_eq_self.md#frag-6afb0bdd)
 <!-- /frag:links -->
 
 <a id="frag-b9748b4e"></a>
 ## 1 · `map_mk_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2058c17fcf9e noted=2058c17fcf9e -->

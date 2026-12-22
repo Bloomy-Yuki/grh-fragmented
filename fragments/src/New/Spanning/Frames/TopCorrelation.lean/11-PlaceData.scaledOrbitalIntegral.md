@@ -54,34 +54,34 @@ content_hash: 529929f96d21
 - [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`eventually_scaledOrbitalIntegral_mul_eq_self`](21-eventually_scaledOrbitalIntegral_mul_eq_self.md#frag-0dfd080f)
-- [`lintegral_headSumNormSq_eq`](../TopFloor.lean/11-lintegral_headSumNormSq_eq.md#frag-0f617c88) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`exists_isCompact_fiberPairing_support`](../TopFloor.lean/17-exists_isCompact_fiberPairing_support.md#frag-16bfaaf0) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`PlaceData.headSumNormSq`](../TopFloor.lean/06-PlaceData.headSumNormSq.md#frag-1fad9873) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`floorForm_top_eq_integral`](31-floorForm_top_eq_integral.md#frag-21cd389a)
-- [`sum_fiberPairing_nonneg`](../TopFloor.lean/12-sum_fiberPairing_nonneg.md#frag-2224d933) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`eventually_fiberPairing_eq`](../TopFloor.lean/19-eventually_fiberPairing_eq.md#frag-236e3a2f) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`inner_scaledOrbitalIntegral`](23-inner_scaledOrbitalIntegral.md#frag-4635cd11)
-- [`PlaceData.headSumNormSq_eq_sum`](../TopFloor.lean/07-PlaceData.headSumNormSq_eq_sum.md#frag-5cb2c27a) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`IsFillingData.sum_sq_norm_sum_cosetAmplitude_le_headSumNormSq`](../../MainTerm/SiegelTopBound.lean/19-IsFillingData.sum_sq_norm_sum_cosetAmplitude_le_headSumNormS.md#frag-6f1d9adf) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`continuous_lastEntryDensity`](../TopFloor.lean/24-continuous_lastEntryDensity.md#frag-7dccfdde) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`integrable_inner_scaledOrbitalIntegral`](27-integrable_inner_scaledOrbitalIntegral.md#frag-8318a4c4)
-- [`sum_headSumNormSq_le_fiberPairing`](../TopFloor.lean/15-sum_headSumNormSq_le_fiberPairing.md#frag-8ede98e5) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`floorForm_top_eq_integral_floorQuadric`](../TopFloor.lean/21-floorForm_top_eq_integral_floorQuadric.md#frag-93409f3e) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`fiberPairing_mulVec`](../TopFloor.lean/16-fiberPairing_mulVec.md#frag-9761094f) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`PlaceData.fiberPairing_orbitPoint`](../TopFloor.lean/04-PlaceData.fiberPairing_orbitPoint.md#frag-a110d282) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`IsFillingData.scaledOrbitalIntegral_smul_eq_cosetAmplitude`](../../MainTerm/GlobalToLocal.lean/31-IsFillingData.scaledOrbitalIntegral_smul_eq_cosetAmplitude.md#frag-b0dfcdf2) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`PlaceData.fiberPairing`](../TopFloor.lean/02-PlaceData.fiberPairing.md#frag-c618f141) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`eventually_scaledOrbitalIntegral_mul_eq_self`](21-eventually_scaledOrbitalIntegral_mul_eq_self.md#frag-7427e032)
 - [`exists_isCompact_scaledOrbitalIntegral_support`](22-exists_isCompact_scaledOrbitalIntegral_support.md#frag-d64fe0fe)
-- [`integral_lastEntryDensity`](../TopFloor.lean/23-integral_lastEntryDensity.md#frag-de5e708e) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`inner_scaledOrbitalIntegral`](23-inner_scaledOrbitalIntegral.md#frag-4635cd11)
+- [`integrable_inner_scaledOrbitalIntegral`](27-integrable_inner_scaledOrbitalIntegral.md#frag-8318a4c4)
+- [`floorForm_top_eq_integral`](31-floorForm_top_eq_integral.md#frag-21cd389a)
+- [`PlaceData.fiberPairing`](../TopFloor.lean/02-PlaceData.fiberPairing.md#frag-c618f141) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`PlaceData.fiberPairing_orbitPoint`](../TopFloor.lean/04-PlaceData.fiberPairing_orbitPoint.md#frag-d34bbb90) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`PlaceData.headSumNormSq`](../TopFloor.lean/06-PlaceData.headSumNormSq.md#frag-1fad9873) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`PlaceData.headSumNormSq_eq_sum`](../TopFloor.lean/07-PlaceData.headSumNormSq_eq_sum.md#frag-5cb2c27a) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`lintegral_headSumNormSq_eq`](../TopFloor.lean/11-lintegral_headSumNormSq_eq.md#frag-0f617c88) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`sum_fiberPairing_nonneg`](../TopFloor.lean/12-sum_fiberPairing_nonneg.md#frag-2224d933) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`_root_.New.Floors.PlaceData.scaledOrbitalIntegral_mul_left`](../TopFloor.lean/13-_root_.New.Floors.PlaceData.scaledOrbitalIntegral_mul_left.md#frag-e7c2617b) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`sum_headSumNormSq_le_fiberPairing`](../TopFloor.lean/15-sum_headSumNormSq_le_fiberPairing.md#frag-8ede98e5) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`fiberPairing_mulVec`](../TopFloor.lean/16-fiberPairing_mulVec.md#frag-9761094f) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`exists_isCompact_fiberPairing_support`](../TopFloor.lean/17-exists_isCompact_fiberPairing_support.md#frag-16bfaaf0) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`eventually_fiberPairing_eq`](../TopFloor.lean/19-eventually_fiberPairing_eq.md#frag-236e3a2f) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`floorForm_top_eq_integral_floorQuadric`](../TopFloor.lean/21-floorForm_top_eq_integral_floorQuadric.md#frag-93409f3e) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`integral_lastEntryDensity`](../TopFloor.lean/23-integral_lastEntryDensity.md#frag-de5e708e) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`continuous_lastEntryDensity`](../TopFloor.lean/24-continuous_lastEntryDensity.md#frag-7dccfdde) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`IsFillingData.scaledOrbitalIntegral_smul_eq_cosetAmplitude`](../../MainTerm/GlobalToLocal.lean/31-IsFillingData.scaledOrbitalIntegral_smul_eq_cosetAmplitude.md#frag-b0dfcdf2) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`IsFillingData.sum_sq_norm_sum_cosetAmplitude_le_headSumNormSq`](../../MainTerm/SiegelTopBound.lean/19-IsFillingData.sum_sq_norm_sum_cosetAmplitude_le_headSumNormS.md#frag-6f1d9adf) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-eafef6d8"></a>
 ## 1 · `PlaceData.scaledOrbitalIntegral` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d9d1bd8b377e noted=d9d1bd8b377e -->

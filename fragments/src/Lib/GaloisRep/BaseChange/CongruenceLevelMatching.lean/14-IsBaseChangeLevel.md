@@ -55,7 +55,7 @@ content_hash: d188c9c0ece1
 ## 1 · `IsBaseChangeLevel` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=baa331228b9f noted=baa331228b9f -->

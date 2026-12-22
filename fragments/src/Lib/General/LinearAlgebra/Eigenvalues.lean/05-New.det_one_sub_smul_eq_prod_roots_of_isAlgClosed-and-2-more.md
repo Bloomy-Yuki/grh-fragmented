@@ -44,8 +44,8 @@ content_hash: d42787cf7d54
 **Used by:**
 - [`eval_one_localTerm`](../../../Shimura/Transfer/Lefschetz.lean/13-eval_one_localTerm.md#frag-85c09946) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 - [`det_one_sub_smul_ballEnd`](../../../Shimura/Uniformisation/BallModel.lean/24-det_one_sub_smul_ballEnd.md#frag-c49dab21) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`eq_zero_iff_trace_eq_zero_of_isIdempotentElem`, `trace_of_idempotent`](../../../GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/07-eq_zero_iff_trace_eq_zero_of_isIdempotentElem-and-1-more.md#frag-77d703f3) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
 - [`rank_aeval_eq_natDegree`](../../../Adelic/TraceFormula/CoprimeFactors.lean/24-rank_aeval_eq_natDegree.md#frag-e8fc5258) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`eq_zero_iff_trace_eq_zero_of_isIdempotentElem`, `trace_of_idempotent`](../../../GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/07-eq_zero_iff_trace_eq_zero_of_isIdempotentElem-and-1-more.md#frag-77d703f3) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
 - [`IsTraceNondeg.exists_conj_of_trace_eq`](../../../GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/18-IsTraceNondeg.exists_conj_of_trace_eq.md#frag-fa434b09) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
 <!-- /frag:links -->
 

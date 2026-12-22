@@ -41,16 +41,16 @@ content_hash: 32b4f929152f
 - [`comp_mem_selmerModule_iff`](02-comp_mem_selmerModule_iff.md#frag-685a6c42)
 
 **Used by:**
+- [`selmerModuleMapOfInjective_injective`](04-selmerModuleMapOfInjective_apply-and-1-more.md#frag-f6a12894)
 - [`range_selmerModuleMapOfInjective`](05-range_selmerModuleMapOfInjective.md#frag-2c40797f)
 - [`exists_length_selmerModule_pow_le`](../../../../New/Congruences/Selmer/Descent.lean/05-exists_length_selmerModule_pow_le.md#frag-c0e0d881) · `src/New/Congruences/Selmer/Descent.lean`
-- [`selmerModuleMapOfInjective_injective`](04-selmerModuleMapOfInjective_apply-and-1-more.md#frag-f6a12894)
 <!-- /frag:links -->
 
 <a id="frag-19d2c5d9"></a>
 ## 1 · `selmerModuleMapOfInjective` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b8294961c218 noted=b8294961c218 -->

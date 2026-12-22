@@ -46,9 +46,9 @@ content_hash: 1bf17f03143c
 - [`map_nearOne`](../../../PadicHodge/Crystalline/Basic.lean/40-map_nearOne.md#frag-c31dec7d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`PadicPlaceEmbedding.jump_decompRep_comap`](19-PadicPlaceEmbedding.jump_decompRep_comap.md#frag-7fbdca61)
 - [`PadicPlaceEmbedding.isPotentiallyCrystalline_decompRep_of_comap`](17-PadicPlaceEmbedding.isPotentiallyCrystalline_decompRep_of_co.md#frag-cf87968e)
 - [`PadicPlaceEmbedding.isKilledBy_decompRep_of_comap`](18-PadicPlaceEmbedding.isKilledBy_decompRep_of_comap.md#frag-ff71389e)
+- [`PadicPlaceEmbedding.jump_decompRep_comap`](19-PadicPlaceEmbedding.jump_decompRep_comap.md#frag-7fbdca61)
 - [`PadicPlaceEmbedding.eventually_toLin'_decompRep`](16-PadicPlaceEmbedding.eventually_toLin-_decompRep.md#frag-d9bf18c4)
 <!-- /frag:links -->
 

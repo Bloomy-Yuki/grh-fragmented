@@ -32,9 +32,9 @@
 | 20 | [`New.norm_fromBlocks_zero_zero`](20-New.norm_fromBlocks_zero_zero.md) | theorem | 401–427 | — | — | ⬜ | *not described yet* |
 | 21 | [`New.DiscreteSeries.isProperMap_inl`](21-New.DiscreteSeries.isProperMap_inl.md) | theorem | 430–447 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Defs.lean](../../../Weil/DualPair/Defs.lean/README.md) · [HeckeGL.lean](../../../Weil/Unramified/HeckeGL.lean/README.md)
+**Uses files:** [`src/Lib/Weil/DualPair/Defs.lean`](../../../Weil/DualPair/Defs.lean/README.md) · [`src/Lib/Weil/Unramified/HeckeGL.lean`](../../../Weil/Unramified/HeckeGL.lean/README.md)
 
-**Used by files:** [Dual.lean](../../../GLn/Dual.lean/README.md) · [LocalFormTypes.lean](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/README.md) · [LevelModulus.lean](../../Algebra/LevelModulus.lean/README.md) · [ConstantTerm.lean](../../../Weil/Periods/ConstantTerm.lean/README.md) · [HeckeTransfer.lean](../../../Weil/Unramified/HeckeTransfer.lean/README.md) · [Periods.lean](../../../../New/Appendix/DiscreteSeries/Periods.lean/README.md) · [OneExchange.lean](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/README.md) · [FixedLines.lean](../../../../New/Spanning/Frames/FixedLines.lean/README.md) · [LiftChains.lean](../../../../New/UpperBound/Objects/LiftChains.lean/README.md)
+**Used by files:** [`src/Lib/GLn/Dual.lean`](../../../GLn/Dual.lean/README.md) · [`src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/README.md) · [`src/Lib/General/Algebra/LevelModulus.lean`](../../Algebra/LevelModulus.lean/README.md) · [`src/Lib/Weil/Periods/ConstantTerm.lean`](../../../Weil/Periods/ConstantTerm.lean/README.md) · [`src/Lib/Weil/Unramified/HeckeTransfer.lean`](../../../Weil/Unramified/HeckeTransfer.lean/README.md) · [`src/New/Appendix/DiscreteSeries/Periods.lean`](../../../../New/Appendix/DiscreteSeries/Periods.lean/README.md) · [`src/New/OneLift/ComparisonOperator/OneExchange.lean`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/README.md) · [`src/New/Spanning/Frames/FixedLines.lean`](../../../../New/Spanning/Frames/FixedLines.lean/README.md) · [`src/New/UpperBound/Objects/LiftChains.lean`](../../../../New/UpperBound/Objects/LiftChains.lean/README.md)
 
 **External packages:** `Mathlib`
 <!-- /frag:index -->

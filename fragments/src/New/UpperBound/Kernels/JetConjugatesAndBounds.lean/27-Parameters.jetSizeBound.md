@@ -41,20 +41,20 @@ content_hash: 6a578a46b440
 - [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`Parameters.norm_jet_le_of_isVacuumCombination`](30-Parameters.norm_jet_le_of_isVacuumCombination.md#frag-1462e8ae)
-- [`norm_modKernelScale_mul_modKernelStdSpace_le`](../DefiniteKernelSize.lean/12-norm_modKernelScale_mul_modKernelStdSpace_le.md#frag-59123c27) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
-- [`New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/02-New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le.md#frag-90e520ca) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
-- [`Parameters.jetSizeBound_eq`](28-Parameters.jetSizeBound_eq.md#frag-a4420308)
 - [`sqrt_weylNormSq_lastPathKernel_le`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/10-sqrt_weylNormSq_lastPathKernel_le.md#frag-b1516396) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`sqrt_weylNormSq_jetMap_le`](../../Size/ArchimedeanSize.lean/09-sqrt_weylNormSq_jetMap_le.md#frag-dce0a014) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/02-New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le.md#frag-90e520ca) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`norm_modKernelScale_mul_modKernelStdSpace_le`](../DefiniteKernelSize.lean/12-norm_modKernelScale_mul_modKernelStdSpace_le.md#frag-59123c27) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
+- [`Parameters.jetSizeBound_eq`](28-Parameters.jetSizeBound_eq.md#frag-a4420308)
+- [`Parameters.norm_jet_le_of_isVacuumCombination`](30-Parameters.norm_jet_le_of_isVacuumCombination.md#frag-2102e228)
 - [`Parameters.sqrt_weylNormSq_schurJet_le_of_isVacuumCombination`](34-Parameters.sqrt_weylNormSq_schurJet_le_of_isVacuumCombinatio.md#frag-e6f44517)
+- [`sqrt_weylNormSq_jetMap_le`](../../Size/ArchimedeanSize.lean/09-sqrt_weylNormSq_jetMap_le.md#frag-dce0a014) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-7877986f"></a>
 ## 1 · `Parameters.jetSizeBound` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=18ba94c551f5 noted=18ba94c551f5 -->

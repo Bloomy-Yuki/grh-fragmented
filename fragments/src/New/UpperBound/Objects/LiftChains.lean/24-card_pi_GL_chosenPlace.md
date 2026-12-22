@@ -51,7 +51,7 @@ content_hash: 927a39e9783e
 ## 1 · `card_pi_GL_chosenPlace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bdbfbad84581 noted=bdbfbad84581 -->

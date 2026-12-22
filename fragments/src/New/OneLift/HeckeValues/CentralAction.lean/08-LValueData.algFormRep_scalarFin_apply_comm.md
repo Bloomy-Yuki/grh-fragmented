@@ -54,7 +54,7 @@ content_hash: aaa98124ccce
 ## 1 · `LValueData.algFormRep_scalarFin_apply_comm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6e96a9951242 noted=6e96a9951242 -->

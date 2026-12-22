@@ -52,8 +52,8 @@ content_hash: deb722ccc4ae
 - [`universalClass_succ`, `universalClass_zero`](../../Etale/BijectiveComparisons.lean/11-universalClass_zero-and-1-more.md#frag-7f491f14) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
 **Used by:**
-- [`hodgeTateMap_symbolClass`](../../PointClass/ProjectiveNonvanishing.lean/07-hodgeTateMap_symbolClass.md#frag-26af07b5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`symbolClass_succ`](35-symbolClass_succ.md#frag-490ceaeb)
+- [`hodgeTateMap_symbolClass`](../../PointClass/ProjectiveNonvanishing.lean/07-hodgeTateMap_symbolClass.md#frag-26af07b5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 <!-- /frag:links -->
 
 <a id="frag-01020213"></a>

@@ -55,7 +55,7 @@ content_hash: 11be347014cc
 ## 1 · `finsum_countTerm_marked_eq_definite` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7559be442823 noted=7559be442823 -->

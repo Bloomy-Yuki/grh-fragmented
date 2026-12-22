@@ -54,7 +54,7 @@ content_hash: 571debcaac2f
 ## 1 · `systemAction` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5c113101ae1d noted=5c113101ae1d -->

@@ -46,13 +46,13 @@ content_hash: b862ea0ce6fc
 - [`algebraMap_ResField_eq_zero`](../../../Adelic/Adeles/Basic.lean/41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-2333189b) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`DescentPair.bijective_map_levelResidueAt`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/21-DescentPair.bijective_map_levelResidueAt.md#frag-19225324) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`thetaKernelY_omega_pointDatumY_eq_smul`](../../../../New/UpperBound/Objects/Rows.lean/24-thetaKernelY_omega_pointDatumY_eq_smul.md#frag-2cdeeb95) · `src/New/UpperBound/Objects/Rows.lean`
 - [`isPrimitiveMulChar_of_isTameFor`](../../../../New/Determinant/Chain/Moduli.lean/21-isPrimitiveMulChar_of_isTameFor.md#frag-2ff50c67) · `src/New/Determinant/Chain/Moduli.lean`
-- [`genResidue_smul_eq_inclMatrix_iff`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/13-genResidue_smul_eq_inclMatrix_iff.md#frag-49ff8cd0) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`DescentPair.bijective_map_levelResidueAt`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/21-DescentPair.bijective_map_levelResidueAt.md#frag-19225324) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.exists_reductionGL_eq_submatrix_of_blockFn_ne_zero`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/23-DescentPair.exists_reductionGL_eq_submatrix_of_blockFn_ne_ze.md#frag-6fe6f0fe) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`ker_reductionGL_eq`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/56-ker_reductionGL_eq.md#frag-d725178f) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`genResidue_smul_eq_inclMatrix_iff`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/13-genResidue_smul_eq_inclMatrix_iff.md#frag-49ff8cd0) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`inner_pointForm_kernelForm`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/13-inner_pointForm_kernelForm.md#frag-d80bddda) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`ker_reductionGL_eq`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/56-ker_reductionGL_eq.md#frag-d725178f) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`thetaKernelY_omega_pointDatumY_eq_smul`](../../../../New/UpperBound/Objects/Rows.lean/24-thetaKernelY_omega_pointDatumY_eq_smul.md#frag-2cdeeb95) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-4d408d75"></a>

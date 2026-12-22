@@ -41,8 +41,8 @@ content_hash: 75298d7aafdd
 - [`mulVec_eq_submatrix_mulVec_of_eq_zero_off`](02-mulVec_eq_submatrix_mulVec_of_eq_zero_off.md#frag-f5361348)
 
 **Used by:**
-- [`HasCellRank.linearIndependent_mkQ_frameImage_one_and_sup_eq`](10-HasCellRank.linearIndependent_mkQ_frameImage_one_and_sup_eq.md#frag-cd1cf147)
 - [`HasCellRank.linearIndependent_mkQ_frameImage_coe_and_sup_eq`](09-HasCellRank.linearIndependent_mkQ_frameImage_coe_and_sup_eq.md#frag-eef8b574)
+- [`HasCellRank.linearIndependent_mkQ_frameImage_one_and_sup_eq`](10-HasCellRank.linearIndependent_mkQ_frameImage_one_and_sup_eq.md#frag-cd1cf147)
 <!-- /frag:links -->
 
 <a id="frag-c01eae03"></a>

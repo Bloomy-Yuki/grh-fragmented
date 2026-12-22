@@ -38,20 +38,20 @@ content_hash: d6744002bf2a
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`pairWeil_stdRowDatum_eq_self`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/03-pairWeil_stdRowDatum_eq_self.md#frag-f1504ca8) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`theta_lineTerm_levi`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/10-theta_lineTerm_levi.md#frag-179e8518) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`integrable_algFormCoeff_mul_theta_tripleWeil`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/02-integrable_algFormCoeff_mul_theta_tripleWeil.md#frag-b6d71e54) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`exchange_identity`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/28-exchange_identity.md#frag-d60ac17e) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`lineTerm_pairWeil_levi`](../../../SiegelWeil/Tower/LineTerms.lean/06-lineTerm_pairWeil_levi.md#frag-ec3e4acd) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`exists_mul_thetaSmall_adjointDatum_eq_mul_integral`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/09-exists_mul_thetaSmall_adjointDatum_eq_mul_integral.md#frag-ee8078e2) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`pairWeil_stdRowDatum_eq_self`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/03-pairWeil_stdRowDatum_eq_self.md#frag-f1504ca8) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`exchange_identity`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/28-exchange_identity.md#frag-d60ac17e) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`integrable_algFormCoeff_mul_theta_tripleWeil`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/02-integrable_algFormCoeff_mul_theta_tripleWeil.md#frag-b6d71e54) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-56e2dc81"></a>
 ## 1 · `circleChar_inv_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9da028e4030e noted=9da028e4030e -->

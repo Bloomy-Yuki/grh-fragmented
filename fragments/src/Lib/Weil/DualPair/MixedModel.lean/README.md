@@ -29,7 +29,7 @@
 | 17 | [`homSlice_levi`](17-homSlice_levi.md) | lemma | 400–416 | — | — | ⬜ | *not described yet* |
 | 18 | [`homSlice_radicalElement`](18-homSlice_radicalElement.md) | lemma | 419–467 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [WeilAction.lean](../WeilAction.lean/README.md)
+**Uses files:** [`src/Lib/Weil/DualPair/WeilAction.lean`](../WeilAction.lean/README.md)
 
-**Used by files:** [LagrangianZeroTerms.lean](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/README.md) · [ThetaIntegrals.lean](../ThetaIntegrals.lean/README.md) · [AdaptedSplitting.lean](../../MixedModel/AdaptedSplitting.lean/README.md) · [ConstantTerm.lean](../../Periods/ConstantTerm.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/README.md) · [`src/Lib/Weil/DualPair/ThetaIntegrals.lean`](../ThetaIntegrals.lean/README.md) · [`src/Lib/Weil/MixedModel/AdaptedSplitting.lean`](../../MixedModel/AdaptedSplitting.lean/README.md) · [`src/Lib/Weil/Periods/ConstantTerm.lean`](../../Periods/ConstantTerm.lean/README.md)
 <!-- /frag:index -->

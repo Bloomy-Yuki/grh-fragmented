@@ -35,16 +35,19 @@ content_hash: 22d06c532a0d
 <!-- frag:links -->
 **Source:** [`src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean` L2–63](../../../../../../src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean#L2-L63) · **File overview:** [SemisimpleRepresentations.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/ClassField/Places/DecompositionCompletion.lean`](../../../ClassField/Places/DecompositionCompletion.lean/README.md)
+- [`src/Lib/General/LinearAlgebra/Eigenvalues.lean`](../../../General/LinearAlgebra/Eigenvalues.lean/README.md)
+- [`src/Lib/General/LinearAlgebra/MatrixNormBounds.lean`](../../../General/LinearAlgebra/MatrixNormBounds.lean/README.md)
+- [`src/Lib/General/NumberTheory/CoefficientRings.lean`](../../../General/NumberTheory/CoefficientRings.lean/README.md)
+- [`src/Lib/PadicComparison/Descent/TestCategory.lean`](../../../PadicComparison/Descent/TestCategory.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-d667cb52"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d38518556f7f noted=d38518556f7f -->
@@ -59,10 +62,7 @@ import Lib.PadicComparison.Descent.TestCategory
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-d7c9c3ff"></a>

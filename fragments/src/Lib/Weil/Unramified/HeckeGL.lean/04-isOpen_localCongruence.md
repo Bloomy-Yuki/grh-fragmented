@@ -42,10 +42,10 @@ content_hash: b2989bc7c2f5
 - [`v_uniformizer`](../../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`isLocalMatching_shintani`](../../../GaloisRep/BaseChange/ShintaniLift.lean/08-isLocalMatching_shintani.md#frag-3129dbb8) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 - [`isOpen_lineStabilizer`](../../../Adelic/TraceFormula/LineStabiliser.lean/10-lineStabilizer_le_localIntGL-and-1-more.md#frag-3652b798) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`New.GaloisRep.exists_isLevel_of_localCongruence_hom`](../../../GaloisRep/Main/SplitCase.lean/09-New.GaloisRep.exists_isLevel_of_localCongruence_hom.md#frag-c7a3222a) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`isLocalMatching_shintani`](../../../GaloisRep/BaseChange/ShintaniLift.lean/08-isLocalMatching_shintani.md#frag-3129dbb8) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 - [`New.GaloisRep.exists_levelGU_le_rightStabilizer`](../../../GaloisRep/Main/SeedRepresentation.lean/19-New.GaloisRep.exists_levelGU_le_rightStabilizer.md#frag-e43a481c) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.exists_isLevel_of_localCongruence_hom`](../../../GaloisRep/Main/SplitCase.lean/09-New.GaloisRep.exists_isLevel_of_localCongruence_hom.md#frag-c7a3222a) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 <!-- /frag:links -->
 
 <a id="frag-28a3c2e6"></a>

@@ -39,16 +39,16 @@ content_hash: fc7a5a17f9c1
 - [`FrobGal`](03-FrobGal-and-5-more.md#frag-0bcca950)
 
 **Used by:**
-- [`IsChartOf.exists_isPeriodMatrixOf`](../../Kisin/PeriodMatrixBasis.lean/40-IsChartOf.exists_isPeriodMatrixOf.md#frag-222f40f5) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`exists_tate_twist_unit`](../../Crystalline/Basic.lean/34-exists_tate_twist_unit.md#frag-22ba93d1) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
-- [`New.Lift.uniform_period_bound`](../../Limit/CrystallineLimit.lean/06-New.Lift.uniform_period_bound.md#frag-27ff3246) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
-- [`phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms`](../../Kisin/FrameTheorem.lean/19-phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms.md#frag-564de797) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`Bmax.exists_padic_eq_of_frobEnd_fixed`](../../Crystalline/FixedRatios.lean/03-Bmax.exists_padic_eq_of_frobEnd_fixed.md#frag-767ddb96) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
 - [`exists_crysPeriodAlgebra`](../../../PadicComparison/Crystalline/ComparisonMap.lean/05-exists_crysPeriodAlgebra.md#frag-78e4a43a) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`smul_xi_mem_span`](64-smul_xi_mem_span.md#frag-8a7f750b)
+- [`exists_tate_twist_unit`](../../Crystalline/Basic.lean/34-exists_tate_twist_unit.md#frag-22ba93d1) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`pow_smul_mem_range_BPlus`](../../Crystalline/FixedRatios.lean/02-pow_smul_mem_range_BPlus.md#frag-a891ec03) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
-- [`isUnit_smul_of_dvd_mu`](../CrystallineRings.lean/17-isUnit_smul_of_dvd_mu.md#frag-d4c86d15) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`Bmax.exists_padic_eq_of_frobEnd_fixed`](../../Crystalline/FixedRatios.lean/03-Bmax.exists_padic_eq_of_frobEnd_fixed.md#frag-767ddb96) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
 - [`frobE_pow_smul_apply_comb`](../../Kisin/FrameTheorem.lean/15-frobE_pow_smul_apply_comb.md#frag-d927bdd5) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms`](../../Kisin/FrameTheorem.lean/19-phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms.md#frag-564de797) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`IsChartOf.exists_isPeriodMatrixOf`](../../Kisin/PeriodMatrixBasis.lean/40-IsChartOf.exists_isPeriodMatrixOf.md#frag-222f40f5) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`New.Lift.uniform_period_bound`](../../Limit/CrystallineLimit.lean/06-New.Lift.uniform_period_bound.md#frag-27ff3246) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
+- [`smul_xi_mem_span`](64-smul_xi_mem_span.md#frag-8a7f750b)
+- [`isUnit_smul_of_dvd_mu`](../CrystallineRings.lean/17-isUnit_smul_of_dvd_mu.md#frag-d4c86d15) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 <!-- /frag:links -->
 
 <a id="frag-2ceccad9"></a>

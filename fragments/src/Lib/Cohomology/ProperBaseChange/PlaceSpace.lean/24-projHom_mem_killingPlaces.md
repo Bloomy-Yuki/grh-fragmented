@@ -47,16 +47,16 @@ content_hash: 0fa1a81c9461
 - [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-6002022a)
 
 **Used by:**
+- [`exists_valuationSubring_eq_finiteValueSubring`](29-exists_valuationSubring_eq_finiteValueSubring.md#frag-86ba9fc8)
 - [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-69d0c1ad) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre`](../Theorem.lean/16-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre.md#frag-726f0be1) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`exists_valuationSubring_eq_finiteValueSubring`](29-exists_valuationSubring_eq_finiteValueSubring.md#frag-86ba9fc8)
 <!-- /frag:links -->
 
 <a id="frag-396bbc64"></a>
 ## 1 · `projHom_mem_killingPlaces` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dfa4a6fe0cf7 noted=dfa4a6fe0cf7 -->

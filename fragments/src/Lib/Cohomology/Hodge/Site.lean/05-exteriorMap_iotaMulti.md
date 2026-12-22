@@ -39,15 +39,15 @@ content_hash: f5cb0d403292
 - [`exteriorMap`](02-exteriorMap.md#frag-df497ba8)
 
 **Used by:**
-- [`smul_grothendieckSymbol_eq_fractionClass`](../GrothendieckSymbol.lean/18-smul_grothendieckSymbol_eq_fractionClass.md#frag-5322a0ce) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`volumeForm`](../GrothendieckSymbol.lean/13-volumeForm-and-3-more.md#frag-8724c02a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`smul_grothendieckSymbol_eq_fractionClass`](../GrothendieckSymbol.lean/18-smul_grothendieckSymbol_eq_fractionClass.md#frag-5322a0ce) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 <!-- /frag:links -->
 
 <a id="frag-51b5034b"></a>
 ## 1 · `exteriorMap_iotaMulti` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bd9a8ad5d941 noted=bd9a8ad5d941 -->

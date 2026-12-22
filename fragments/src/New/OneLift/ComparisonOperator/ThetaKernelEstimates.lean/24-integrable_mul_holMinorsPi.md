@@ -46,8 +46,8 @@ content_hash: b3ea114236c7
 - [`isHolOfWeight_holMinorsPi`](../../../../Lib/DiscreteSeries/Holomorphic/ModelFunction.lean/06-isHolOfWeight_holMinorsPi.md#frag-63e3b0fd) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 
 **Used by:**
-- [`norm_integral_mul_holMinorsPi_mul_le`](26-norm_integral_mul_holMinorsPi_mul_le.md#frag-30821076)
 - [`exists_choiceFn_approx`](../ProductsSpan.lean/20-exists_choiceFn_approx.md#frag-c690dd47) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`norm_integral_mul_holMinorsPi_mul_le`](26-norm_integral_mul_holMinorsPi_mul_le.md#frag-30821076)
 - [`norm_apply_one_le_of_forall_isPeak`](28-norm_apply_one_le_of_forall_isPeak.md#frag-e7fc1b19)
 <!-- /frag:links -->
 

@@ -55,8 +55,8 @@ content_hash: f096176743ee
 - [`norm_locField_eq_q_zpow`](../../../Adelic/Adeles/IdeleModulus.lean/08-v_uniformizer_inv_mul_le_one_iff-and-1-more.md#frag-cbc0da02) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 
 **Used by:**
-- [`pairWeil_basicCosetRep_inv`](14-pairWeil_basicCosetRep_inv.md#frag-251c9dfb)
 - [`pairWeil_transposeGL_basicCosetRep`](13-pairWeil_transposeGL_basicCosetRep.md#frag-7dd6300b)
+- [`pairWeil_basicCosetRep_inv`](14-pairWeil_basicCosetRep_inv.md#frag-251c9dfb)
 <!-- /frag:links -->
 
 <a id="frag-1af374aa"></a>

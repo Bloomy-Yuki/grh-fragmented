@@ -49,7 +49,7 @@ content_hash: 299995b21db6
 ## 1 · `New.Selmer.CrystallineSizes.noMultipleNear` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a83f9c7a554c noted=a83f9c7a554c -->

@@ -56,14 +56,14 @@ content_hash: 21a1afd46c09
 - [`isSaturating_diagGL`](29-isSaturating_diagGL.md#frag-b6ef8b98)
 
 **Used by:**
-- [`IsSaturating.glMultiplier_transpose`, `glMultiplier_transposeGL`](41-glMultiplier_transposeGL-and-1-more.md#frag-c67e7705)
 - [`SiegelWeil.vacuumCoeff_eq_spaceChar`](../../../SiegelWeil/RallisInner/SharpData.lean/25-SiegelWeil.vacuumCoeff_eq_spaceChar.md#frag-dd32d511) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`IsSaturating.glMultiplier_transpose`, `glMultiplier_transposeGL`](41-glMultiplier_transposeGL-and-1-more.md#frag-c67e7705)
 - [`glMultiplier_inv`](40-glMultiplier_inv.md#frag-0304390b)
-- [`finProjAction_cocycle_eq_one_of_mem`](../FiniteCocycle.lean/09-finProjAction_cocycle_eq_one_of_mem.md#frag-1e10fb06) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
-- [`exists_hyperbolic_levi_multiplier_nonneg`](../../MixedModel/ThetaInvariance.lean/04-exists_hyperbolic_levi_multiplier_nonneg.md#frag-97c3fdec) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`weilMultiplier_mul_of_mem_maxCompact`](../../DualPair/WeilAction.lean/25-weilMultiplier_mul_of_mem_maxCompact.md#frag-9ab6db03) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`finMultiplier_mul_mul_of_mem_stdLevel`](../../../SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean/02-finMultiplier_mul_mul_of_mem_stdLevel-and-1-more.md#frag-d0c4e2ae) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
 - [`finProjAction`](../FiniteCocycle.lean/02-finProjAction.md#frag-e6d35339) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`finProjAction_cocycle_eq_one_of_mem`](../FiniteCocycle.lean/09-finProjAction_cocycle_eq_one_of_mem.md#frag-1e10fb06) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`weilMultiplier_mul_of_mem_maxCompact`](../../DualPair/WeilAction.lean/25-weilMultiplier_mul_of_mem_maxCompact.md#frag-9ab6db03) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`exists_hyperbolic_levi_multiplier_nonneg`](../../MixedModel/ThetaInvariance.lean/04-exists_hyperbolic_levi_multiplier_nonneg.md#frag-97c3fdec) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`glMultiplier_map_star`](42-glMultiplier_map_star.md#frag-0344d130)
 - [`glMultiplier_fromBlocks`](46-glMultiplier_fromBlocks.md#frag-7b30207c)
 <!-- /frag:links -->

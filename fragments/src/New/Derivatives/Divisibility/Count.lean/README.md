@@ -47,7 +47,7 @@
 | 35 | [`minorProd_eq_sum`](35-minorProd_eq_sum.md) | lemma | 819–847 | — | — | ⬜ | *not described yet* |
 | 36 | [`exists_norm_schurJet_le_norm_jet_minorProd`](36-exists_norm_schurJet_le_norm_jet_minorProd.md) | lemma | 850–886 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [NullFrames.lean](../NullFrames.lean/README.md) · [ThetaProducts.lean](../../FormalGroup/ThetaProducts.lean/README.md)
+**Uses files:** [`src/New/Derivatives/Divisibility/NullFrames.lean`](../NullFrames.lean/README.md) · [`src/New/Derivatives/FormalGroup/ThetaProducts.lean`](../../FormalGroup/ThetaProducts.lean/README.md)
 
-**Used by files:** [Divisibility.lean](../../Vacuum/Divisibility.lean/README.md) · [JetExponent.lean](../../../UpperBound/Divisibility/JetExponent.lean/README.md)
+**Used by files:** [`src/New/Derivatives/Vacuum/Divisibility.lean`](../../Vacuum/Divisibility.lean/README.md) · [`src/New/UpperBound/Divisibility/JetExponent.lean`](../../../UpperBound/Divisibility/JetExponent.lean/README.md)
 <!-- /frag:index -->

@@ -56,7 +56,7 @@ content_hash: eb5b62214fa1
 ## 1 · `isEquivariant_sourceFn` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0e35253f32b1 noted=0e35253f32b1 -->

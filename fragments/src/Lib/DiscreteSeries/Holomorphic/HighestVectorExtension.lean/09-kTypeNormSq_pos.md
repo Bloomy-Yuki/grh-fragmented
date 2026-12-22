@@ -41,19 +41,19 @@ content_hash: 4bab34efbf5c
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`exp_neg_le_kTypeNormSq`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/03-exp_neg_le_kTypeNormSq.md#frag-3896d3ce) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
 - [`sign_mul_orbital_eq_integral_weightMinors_div`](../../Character/OpenOrbitIntegral.lean/10-sign_mul_orbital_eq_integral_weightMinors_div.md#frag-48065dd3) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`flenstedJensen_div_exp_sub`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/14-flenstedJensen_div_exp_sub.md#frag-65d80efc) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
 - [`kTypeNormSq_mul_kTypeChar_eq_integral`](../../Character/OpenOrbitIntegral.lean/12-kTypeNormSq_mul_kTypeChar_eq_integral.md#frag-b6313843) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`exists_norm_dsCoeff_div_cexp_sub_le`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/16-exists_norm_dsCoeff_div_cexp_sub_le.md#frag-bd480bb1) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
 - [`norm_dsCoeff_sq_mul_det_pow_le_one`](../../FlenstedJensen/SquareIntegrability.lean/10-norm_dsCoeff_sq_mul_det_pow_le_one.md#frag-eeb44754) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`exp_neg_le_kTypeNormSq`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/03-exp_neg_le_kTypeNormSq.md#frag-3896d3ce) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`flenstedJensen_div_exp_sub`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/14-flenstedJensen_div_exp_sub.md#frag-65d80efc) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`exists_norm_dsCoeff_div_cexp_sub_le`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/16-exists_norm_dsCoeff_div_cexp_sub_le.md#frag-bd480bb1) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
 <!-- /frag:links -->
 
 <a id="frag-25d0bfc2"></a>
 ## 1 · `kTypeNormSq_pos` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ecdf4eb97826 noted=ecdf4eb97826 -->

@@ -51,7 +51,7 @@ content_hash: 51008cc79915
 ## 1 · `isPotentiallyCrystalline_of_unramified_char` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=36e1b39ba94a noted=36e1b39ba94a -->

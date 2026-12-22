@@ -38,18 +38,18 @@ content_hash: 01750955da33
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`norm_couplingSubst_le_one`](16-norm_couplingSubst_le_one.md#frag-b4a11190)
+- [`pderiv_prod_copySubst_couplingSubst`](17-pderiv_prod_copySubst_couplingSubst.md#frag-ac3f77a9)
 - [`exists_jet_prod_copySubst_couplingSubst`](20-exists_jet_prod_copySubst_couplingSubst.md#frag-0864fd17)
-- [`pderiv_prod_copySubst_couplingSubst`](17-pderiv_prod_copySubst_couplingSubst.md#frag-1040c177)
 - [`IsCouplingFamily.norm_coeff_pairExponent`](21-IsCouplingFamily.norm_coeff_pairExponent.md#frag-2de38d86)
 - [`leastValLE_partnerDegree_of_isCouplingFamily`](27-leastValLE_partnerDegree_of_isCouplingFamily.md#frag-74475a75)
-- [`norm_couplingSubst_le_one`](16-norm_couplingSubst_le_one.md#frag-b4a11190)
 <!-- /frag:links -->
 
 <a id="frag-e93b9da2"></a>
 ## 1 · `couplingSubst` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c0f742a9b275 noted=c0f742a9b275 -->

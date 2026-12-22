@@ -55,7 +55,7 @@ content_hash: f5c65f582f20
 ## 1 · `exists_mulEquiv_reducedImage_besselH` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b71d6b630c41 noted=b71d6b630c41 -->

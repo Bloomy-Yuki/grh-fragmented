@@ -49,12 +49,12 @@ content_hash: 8ca30a400391
 - [`inner_smear_rightRegularL2_toL2_dsGenerator`](26-inner_smear_rightRegularL2_toL2_dsGenerator.md#frag-9f62f855)
 
 **Used by:**
-- [`toL2_injective`](31-toL2_injective.md#frag-0e78d10c)
 - [`mean_coefficient_lowering`](../../Character/MultiplicityOrbitalIntegral.lean/04-mean_coefficient_lowering.md#frag-7a378e5b) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`norm_dsGenerator`](33-norm_dsGenerator.md#frag-7a7fd1f7)
-- [`isDerivedAction_toL2_and_inner_toL2`](30-isDerivedAction_toL2_and_inner_toL2.md#frag-7c8edde7)
-- [`norm_apply_le_norm`](34-norm_apply_le_norm.md#frag-b23e86ea)
 - [`mean_coefficient_eq_sum_norm_sq`](../../Character/MultiplicityOrbitalIntegral.lean/06-mean_coefficient_eq_sum_norm_sq.md#frag-d29e1e73) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`isDerivedAction_toL2_and_inner_toL2`](30-isDerivedAction_toL2_and_inner_toL2.md#frag-7c8edde7)
+- [`toL2_injective`](31-toL2_injective.md#frag-0e78d10c)
+- [`norm_dsGenerator`](33-norm_dsGenerator.md#frag-7a7fd1f7)
+- [`norm_apply_le_norm`](34-norm_apply_le_norm.md#frag-b23e86ea)
 <!-- /frag:links -->
 
 <a id="frag-b31654a2"></a>

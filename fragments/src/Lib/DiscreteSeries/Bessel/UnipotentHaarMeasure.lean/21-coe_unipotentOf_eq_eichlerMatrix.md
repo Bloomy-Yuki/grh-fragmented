@@ -50,7 +50,7 @@ content_hash: 5e68c9115949
 ## 1 · `coe_unipotentOf_eq_eichlerMatrix` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=538596d384ed noted=538596d384ed -->

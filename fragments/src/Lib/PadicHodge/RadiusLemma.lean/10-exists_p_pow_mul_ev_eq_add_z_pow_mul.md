@@ -42,8 +42,8 @@ content_hash: ea79f40a7886
 - [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 
 **Used by:**
-- [`pow_smul_mem_span_of_unit`](14-pow_smul_mem_span_of_unit.md#frag-39efb3bc)
 - [`extendedCoord_oneIndex_ev`](11-extendedCoord_oneIndex_ev.md#frag-ab823ec2)
+- [`pow_smul_mem_span_of_unit`](14-pow_smul_mem_span_of_unit.md#frag-39efb3bc)
 <!-- /frag:links -->
 
 <a id="frag-0b3d7b11"></a>

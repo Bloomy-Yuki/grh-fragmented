@@ -58,7 +58,7 @@ content_hash: 81f44e6a52e9
 ## 1 · `KummerChart.dualDefect_eq_zero_and_dualDefect_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f443d98dd3cd noted=f443d98dd3cd -->

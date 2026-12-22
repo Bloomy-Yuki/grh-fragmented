@@ -49,21 +49,21 @@ content_hash: 5b771f3b4d03
 - [`besselPeriod`](12-besselPeriod.md#frag-78fd50b5)
 
 **Used by:**
+- [`exists_poincareAt_eq_poincareMap_comp`](../../../Spanning/Unfolding/SeriesPeriod.lean/28-exists_poincareAt_eq_poincareMap_comp.md#frag-9a48dd4d) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`poincare`](../../../Spanning/Unfolding/SeriesPeriod.lean/29-besselPoint-and-2-more.md#frag-20887008) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`exists_lowerChainUpTo_poincareAt_eq`](../../Seesaw/SeesawIdentity.lean/21-exists_lowerChainUpTo_poincareAt_eq.md#frag-2da4408b) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`exists_poincareAt_eq_poincareMap_comp`](../../../Spanning/Unfolding/SeriesPeriod.lean/28-exists_poincareAt_eq_poincareMap_comp.md#frag-312c1f4c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`integral_mul_liftY_poincareAt`](../../Seesaw/SeesawIdentity.lean/15-integral_mul_liftY_poincareAt.md#frag-821eb76b) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`seesaw_identity`](../../Seesaw/SeesawIdentity.lean/23-seesaw_identity.md#frag-883a758a) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`integral_mul_poincareAt`](16-integral_mul_poincareAt.md#frag-8eb59624)
 - [`inner_poincareAt`, `poincareAt_smul`](15-inner_poincareAt-and-1-more.md#frag-b35a2c9c)
+- [`integral_mul_poincareAt`](16-integral_mul_poincareAt.md#frag-c40d0f27)
+- [`integral_mul_liftY_poincareAt`](../../Seesaw/SeesawIdentity.lean/15-integral_mul_liftY_poincareAt.md#frag-821eb76b) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](../../Seesaw/SeesawIdentity.lean/16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-f6e22836) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`exists_lowerChainUpTo_poincareAt_eq`](../../Seesaw/SeesawIdentity.lean/21-exists_lowerChainUpTo_poincareAt_eq.md#frag-2da4408b) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`seesaw_identity`](../../Seesaw/SeesawIdentity.lean/23-seesaw_identity.md#frag-d548da35) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-49b3d73b"></a>
 ## 1 · `poincareAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1d00d3fad4ea noted=1d00d3fad4ea -->

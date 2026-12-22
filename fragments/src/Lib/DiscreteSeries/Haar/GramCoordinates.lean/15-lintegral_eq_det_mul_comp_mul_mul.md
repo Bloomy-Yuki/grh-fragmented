@@ -48,7 +48,7 @@ content_hash: 752ee383dc44
 ## 1 · `lintegral_eq_det_mul_comp_mul_mul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c963b3307866 noted=c963b3307866 -->

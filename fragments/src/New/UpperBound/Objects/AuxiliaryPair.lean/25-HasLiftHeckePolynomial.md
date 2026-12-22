@@ -49,21 +49,21 @@ content_hash: d5206f21a31a
 - [`charW`, `charV`](20-fockPoly-and-6-more.md#frag-3aa37406)
 
 **Used by:**
-- [`IsLiftGenerator.typeProjection_eq_zero_or_mem_range`](../../../Congruences/FirstOrder/DenominatorBound.lean/23-IsLiftGenerator.typeProjection_eq_zero_or_mem_range.md#frag-1c1cbb4f) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`eventually_trace_frob_eq_of_hasLiftHeckePolynomial`](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/12-eventually_trace_frob_eq_of_hasLiftHeckePolynomial.md#frag-3a18f0fa) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`DescentPair.heckePolyOnForms_liftHeckeRoot_eq_zero`](../../../OneLift/HeckeValues/CharacterLift.lean/27-DescentPair.heckePolyOnForms_liftHeckeRoot_eq_zero.md#frag-3b78a412) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`span_mem_invtSubmodule_heckePolyOnForms`](../../../Congruences/FirstOrder/DenominatorBound.lean/22-span_mem_invtSubmodule_heckePolyOnForms.md#frag-dcda62a9) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`IsLiftGenerator`](../../../Congruences/FirstOrder/DenominatorBound.lean/20-IsLiftGenerator.md#frag-e608a6ba) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`neg_coeff_eq_of_hasLiftHeckePolynomial`](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/11-neg_coeff_eq_of_hasLiftHeckePolynomial.md#frag-ebc650a6) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`span_mem_invtSubmodule_heckePolyOnForms`](../../../Congruences/FirstOrder/DenominatorBound.lean/22-span_mem_invtSubmodule_heckePolyOnForms.md#frag-dcda62a9) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`IsLiftGenerator.typeProjection_eq_zero_or_mem_range`](../../../Congruences/FirstOrder/DenominatorBound.lean/23-IsLiftGenerator.typeProjection_eq_zero_or_mem_range.md#frag-1c1cbb4f) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`preservesHeckeEigenspaces_toLin_diagonal`](../../../Congruences/FirstOrder/DenominatorBound.lean/35-preservesHeckeEigenspaces_toLin_diagonal.md#frag-f26b5619) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`neg_coeff_eq_of_hasLiftHeckePolynomial`](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/11-neg_coeff_eq_of_hasLiftHeckePolynomial.md#frag-ebc650a6) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`eventually_trace_frob_eq_of_hasLiftHeckePolynomial`](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/12-eventually_trace_frob_eq_of_hasLiftHeckePolynomial.md#frag-3a18f0fa) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`IsMainSummand`](../../../Congruences/GaloisRepresentations/SelmerHypotheses.lean/35-IsMainSummand.md#frag-f2971f4c) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`DescentPair.heckePolyOnForms_liftHeckeRoot_eq_zero`](../../../OneLift/HeckeValues/CharacterLift.lean/27-DescentPair.heckePolyOnForms_liftHeckeRoot_eq_zero.md#frag-3b78a412) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 <!-- /frag:links -->
 
 <a id="frag-b45e4d6c"></a>
 ## 1 · `HasLiftHeckePolynomial` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=81ee93a0b005 noted=81ee93a0b005 -->

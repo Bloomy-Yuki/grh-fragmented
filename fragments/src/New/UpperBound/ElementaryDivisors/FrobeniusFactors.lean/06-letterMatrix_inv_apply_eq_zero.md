@@ -49,7 +49,7 @@ content_hash: debd838f046a
 ## 1 · `letterMatrix_inv_apply_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2b36ea844697 noted=2b36ea844697 -->

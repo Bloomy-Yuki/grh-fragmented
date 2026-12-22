@@ -39,18 +39,18 @@ content_hash: 0703cbe63a59
 - [`PlaceEmbedding`](../../../Adelic/Adeles/Basic.lean/02-PlaceEmbedding.md#frag-52b243d0) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`frameImage_eq_frameImage_one_of_close`](../../../../New/Spanning/Unfolding/Packing.lean/14-frameImage_eq_frameImage_one_of_close.md#frag-0823c14a) · `src/New/Spanning/Unfolding/Packing.lean`
 - [`Core.two_pow_sq_le_encard_profileBases`](../../../Adelic/Reduction/FiniteVolume.lean/18-Core.two_pow_sq_le_encard_profileBases.md#frag-2dc314de) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`form_eq_zero_of_norm_mul_lt_one`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/27-form_eq_zero_of_norm_mul_lt_one.md#frag-4ac16234) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`encard_le_of_isIntegral_norm_le`](../../../../New/Spanning/RemainingTerms/Box.lean/03-encard_le_of_isIntegral_norm_le.md#frag-7b68f17b) · `src/New/Spanning/RemainingTerms/Box.lean`
 - [`col_eq_zero_of_norm_lt_one`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/03-col_eq_zero_of_norm_lt_one.md#frag-dbf5f8d8) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`frameImage_eq_frameImage_one_of_close`](../../../../New/Spanning/Unfolding/Packing.lean/14-frameImage_eq_frameImage_one_of_close.md#frag-0823c14a) · `src/New/Spanning/Unfolding/Packing.lean`
 <!-- /frag:links -->
 
 <a id="frag-a828a6a1"></a>
 ## 1 · `New.eq_zero_of_forall_norm_lt_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b2e9613a3353 noted=b2e9613a3353 -->

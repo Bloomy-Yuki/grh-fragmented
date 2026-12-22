@@ -48,7 +48,7 @@ content_hash: 3fe771ebea31
 ## 1 · `rescale_subst_linearSeries_eq_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4950a150d099 noted=4950a150d099 -->

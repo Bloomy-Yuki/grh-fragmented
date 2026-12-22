@@ -48,7 +48,7 @@ content_hash: e396a067753e
 ## 1 · `cocycleRadical` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=08dfe6524712 noted=08dfe6524712 -->

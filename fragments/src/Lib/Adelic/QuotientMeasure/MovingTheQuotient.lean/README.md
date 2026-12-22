@@ -15,7 +15,7 @@
 | 3 | [`integral_cutoff_swap`](03-integral_cutoff_swap.md) | theorem | 44–86 | — | — | ⬜ | *not described yet* |
 | 4 | [`integrable_mul_comp_inv_mul`](04-integrable_mul_comp_inv_mul.md) | lemma | 89–103 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../Basic.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/QuotientMeasure/Basic.lean`](../Basic.lean/README.md)
 
-**Used by files:** [SeriesPeriod.lean](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/README.md)
+**Used by files:** [`src/New/Spanning/Unfolding/SeriesPeriod.lean`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/README.md)
 <!-- /frag:index -->

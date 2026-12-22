@@ -51,8 +51,8 @@ content_hash: 000d3cf8d525
 - [`norm_mul_le_majorant`](12-norm_mul_le_majorant.md#frag-4bdbb6f1)
 
 **Used by:**
-- [`exists_tsum_enorm_kernelTerm_le_of_notMem`](18-exists_tsum_enorm_kernelTerm_le_of_notMem.md#frag-347bafdc)
 - [`exists_tsum_enorm_kernelTerm_le_height`](15-exists_tsum_enorm_kernelTerm_le_height.md#frag-c04ada32)
+- [`exists_tsum_enorm_kernelTerm_le_of_notMem`](18-exists_tsum_enorm_kernelTerm_le_of_notMem.md#frag-347bafdc)
 <!-- /frag:links -->
 
 <a id="frag-c9d11dd9"></a>

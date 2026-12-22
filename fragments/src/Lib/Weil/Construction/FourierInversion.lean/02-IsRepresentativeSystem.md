@@ -38,26 +38,26 @@ content_hash: 98fd3dc920d2
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`card_representatives_inv_smul_eq_card_star_smul`](16-card_representatives_inv_smul_eq_card_star_smul.md#frag-0b51e5a0)
-- [`IsThetaFunction.sum_signedShift`](08-IsThetaFunction.sum_signedShift.md#frag-0d7f2a27)
-- [`exists_of_relIndex_ne_zero`](06-exists_of_relIndex_ne_zero.md#frag-14f72517)
-- [`out`, `exists_mem_iff_eq`, `eq_of_sub_mem`, `card_eq_relIndex`](03-mk_eq_mk_iff_sub_mem-and-4-more.md#frag-365a5c41)
-- [`exists_isRepresentativeSystem_inv_smul`, `exists_isRepresentativeSystem_star_smul`](13-exists_isRepresentativeSystem_inv_smul-and-1-more.md#frag-49a3aabf)
-- [`Space.fourier_inversion`](20-Space.fourier_inversion.md#frag-4e634e15)
-- [`sum_ratPhase_inv_smul`](14-sum_ratPhase_inv_smul.md#frag-50a828ef)
+- [`out`, `eq_of_sub_mem`, `exists_mem_iff_eq`, `card_eq_relIndex`](03-mk_eq_mk_iff_sub_mem-and-4-more.md#frag-365a5c41)
 - [`sum_add_left`](04-sum_add_left.md#frag-5af9e288)
-- [`IsThetaFunction.sum_ratShift_sum_signedShift`](18-IsThetaFunction.sum_ratShift_sum_signedShift.md#frag-92e5e2db)
-- [`sum_ratPhase_star_smul`](15-sum_ratPhase_star_smul.md#frag-a6ed52db)
 - [`sum_character`](05-sum_character.md#frag-c5a87786)
+- [`exists_of_relIndex_ne_zero`](06-exists_of_relIndex_ne_zero.md#frag-14f72517)
+- [`IsThetaFunction.sum_signedShift`](08-IsThetaFunction.sum_signedShift.md#frag-0d7f2a27)
+- [`exists_isRepresentativeSystem_inv_smul`, `exists_isRepresentativeSystem_star_smul`](13-exists_isRepresentativeSystem_inv_smul-and-1-more.md#frag-49a3aabf)
+- [`sum_ratPhase_inv_smul`](14-sum_ratPhase_inv_smul.md#frag-50a828ef)
+- [`sum_ratPhase_star_smul`](15-sum_ratPhase_star_smul.md#frag-a6ed52db)
+- [`card_representatives_inv_smul_eq_card_star_smul`](16-card_representatives_inv_smul_eq_card_star_smul.md#frag-0b51e5a0)
 - [`card_representatives_idealLattice`](17-card_representatives_idealLattice.md#frag-e12a3ace)
+- [`IsThetaFunction.sum_ratShift_sum_signedShift`](18-IsThetaFunction.sum_ratShift_sum_signedShift.md#frag-92e5e2db)
 - [`Space.exists_smul_entireTheta_vacElem_eq`](19-Space.exists_smul_entireTheta_vacElem_eq.md#frag-fb8303f9)
+- [`Space.fourier_inversion`](20-Space.fourier_inversion.md#frag-4e634e15)
 <!-- /frag:links -->
 
 <a id="frag-3203855d"></a>
 ## 1 · `IsRepresentativeSystem` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=28ea902004f7 noted=28ea902004f7 -->

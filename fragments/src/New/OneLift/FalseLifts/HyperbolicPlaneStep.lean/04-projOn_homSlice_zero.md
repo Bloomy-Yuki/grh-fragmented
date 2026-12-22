@@ -54,7 +54,7 @@ content_hash: a30ff14201c9
 ## 1 · `projOn_homSlice_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8e9234918418 noted=8e9234918418 -->

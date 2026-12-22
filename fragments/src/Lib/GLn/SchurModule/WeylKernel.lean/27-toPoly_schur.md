@@ -47,11 +47,11 @@ content_hash: dcd8d0b2c41c
 - [`rowSubst_rowSubst`](../Basic.lean/28-rowSubst_rowSubst-and-4-more.md#frag-82e7a2a0) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`mem_span_rowSubst_unitary`](../Polarisation.lean/03-mem_span_rowSubst_unitary.md#frag-0d784ba8) · `src/Lib/GLn/SchurModule/Polarisation.lean`
-- [`letterPoly_schur_inclMatrix_mulVec`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/03-letterPoly_schur_inclMatrix_mulVec.md#frag-2071d361) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`weylGram_mul_fockPairing`](../GramMatrix.lean/04-weylGram_mul_fockPairing.md#frag-4a95d0d6) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 - [`detPowToPoly_smul_schur_mulVec`](../../Branching/IntegralMap.lean/08-detPowToPoly_smul_schur_mulVec.md#frag-8a3d3700) · `src/Lib/GLn/Branching/IntegralMap.lean`
 - [`exists_smul_weylKernel_mul_eq_toPoly`](../../Branching/NormBound.lean/16-exists_smul_weylKernel_mul_eq_toPoly.md#frag-cd0fdf29) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`weylGram_mul_fockPairing`](../GramMatrix.lean/04-weylGram_mul_fockPairing.md#frag-4a95d0d6) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`mem_span_rowSubst_unitary`](../Polarisation.lean/03-mem_span_rowSubst_unitary.md#frag-0d784ba8) · `src/Lib/GLn/SchurModule/Polarisation.lean`
+- [`letterPoly_schur_inclMatrix_mulVec`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/03-letterPoly_schur_inclMatrix_mulVec.md#frag-2071d361) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`weylGauge_le_one_iff_mem_span`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/14-weylGauge_le_one_iff_mem_span.md#frag-f1e6b35b) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 <!-- /frag:links -->
 

@@ -51,7 +51,7 @@ with consequences that the zeros with $0\lt\operatorname{Re}s\lt 1$, and the non
 - [`New.zeros_on_line`](../New/Main.lean/02-New.zeros_on_line.md#frag-6f8ef276) · `src/New/Main.lean`
 
 **Used by:**
-- [`code`](../../scripts/PrintAxioms.lean/01-imports.md#frag-24f4b7cd) · `scripts/PrintAxioms.lean`
+- [commands](../../scripts/PrintAxioms.lean/01-imports.md#frag-24f4b7cd) · `scripts/PrintAxioms.lean`
 <!-- /frag:links -->
 
 <a id="frag-1b05d501"></a>

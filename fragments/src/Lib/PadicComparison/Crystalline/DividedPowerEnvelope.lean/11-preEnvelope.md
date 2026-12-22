@@ -38,19 +38,19 @@ content_hash: 87c9dc42844b
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`Envelope`](12-Envelope.md#frag-07715298)
-- [`exists_preEnvelope_basis`](15-exists_preEnvelope_basis.md#frag-30a65a38)
-- [`Envelope.existsUnique_lift`](13-Envelope.existsUnique_lift.md#frag-5b313246)
-- [`HasFlatBaseChange.pdReduction_reprBy`](../ComparisonMap.lean/26-HasFlatBaseChange.pdReduction_reprBy.md#frag-6b108506) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`koszulExact_lineEnvelope`](../ComparisonMap.lean/20-koszulExact_lineEnvelope.md#frag-b9fb02f4) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`HasFlatBaseChange.pdReduction_reprBy`](../ComparisonMap.lean/26-HasFlatBaseChange.pdReduction_reprBy.md#frag-6b108506) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`Envelope`](12-Envelope.md#frag-07715298)
+- [`Envelope.existsUnique_lift`](13-Envelope.existsUnique_lift.md#frag-5b313246)
 - [`Envelope.algebraMap_mem_pdIdeal`](14-Envelope.algebraMap_mem_pdIdeal.md#frag-c2c74292)
+- [`exists_preEnvelope_basis`](15-exists_preEnvelope_basis.md#frag-ce576835)
 <!-- /frag:links -->
 
 <a id="frag-64f4501b"></a>
 ## 1 · `preEnvelope` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=981dbd479d69 noted=981dbd479d69 -->

@@ -49,7 +49,7 @@ content_hash: c6e379e8e586
 ## 1 · `exists_eval_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d6d6e00994b1 noted=d6d6e00994b1 -->

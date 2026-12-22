@@ -42,10 +42,10 @@ content_hash: b2c0d1f45767
 - [`intVectors`](../../LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`exists_isPrimitiveMatrix_mul_finAdeleMatrix`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/06-exists_isPrimitiveMatrix_mul_finAdeleMatrix.md#frag-4d9a839f) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 - [`genIndex_det_orthogonal_mul_submoduleIndex_sq`](13-genIndex_det_orthogonal_mul_submoduleIndex_sq.md#frag-85a9fd2c)
 - [`exists_lifts_linkDiscSq_le`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`tsum_orbit_le_of_isLatticeTranslate`](../../../../New/Spanning/RemainingTerms/SchurOrbit.lean/18-tsum_orbit_le_of_isLatticeTranslate.md#frag-e62a5152) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`exists_isPrimitiveMatrix_mul_finAdeleMatrix`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/06-exists_isPrimitiveMatrix_mul_finAdeleMatrix.md#frag-4d9a839f) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-6cb8b1fa"></a>

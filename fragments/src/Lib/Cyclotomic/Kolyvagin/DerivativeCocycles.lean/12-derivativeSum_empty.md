@@ -41,15 +41,15 @@ content_hash: f42ed0f87676
 - [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 
 **Used by:**
-- [`sub_one_smul_sum_eq_zero`](18-sub_one_smul_sum_eq_zero.md#frag-5fb7ff98)
 - [`cyclotomicPowDirichlet_smul_derivativeSum`](14-cyclotomicPowDirichlet_smul_derivativeSum.md#frag-a901a6c1)
+- [`sub_one_smul_sum_eq_zero`](18-sub_one_smul_sum_eq_zero.md#frag-5fb7ff98)
 <!-- /frag:links -->
 
 <a id="frag-f76f3675"></a>
 ## 1 · `derivativeSum_empty` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=25b8adf50ac3 noted=25b8adf50ac3 -->

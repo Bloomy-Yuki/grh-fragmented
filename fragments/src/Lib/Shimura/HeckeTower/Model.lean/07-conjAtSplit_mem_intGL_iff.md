@@ -49,16 +49,16 @@ content_hash: 6bcade41339f
 
 **Used by:**
 - [`conjAtSplit_dualComponent_mem_levelGU`](10-conjAtSplit_dualComponent_mem_levelGU.md#frag-2711e640)
-- [`exists_local_hecke_element`](../../TraceFormula/TestFunction.lean/03-exists_local_hecke_element.md#frag-a9307e7c) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
-- [`heckeSum_mem_heckeAlgebra`](22-heckeSum_mem_heckeAlgebra.md#frag-b8bd6bf6)
 - [`SafePlace.mem_levelSpace_conjAtSplit`](20-SafePlace.mem_levelSpace_conjAtSplit.md#frag-d4fa2f9d)
+- [`heckeSum_mem_heckeAlgebra`](22-heckeSum_mem_heckeAlgebra.md#frag-b8bd6bf6)
+- [`exists_local_hecke_element`](../../TraceFormula/TestFunction.lean/03-exists_local_hecke_element.md#frag-a9307e7c) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-c061b126"></a>
 ## 1 · `conjAtSplit_mem_intGL_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ed66cfd779ab noted=ed66cfd779ab -->

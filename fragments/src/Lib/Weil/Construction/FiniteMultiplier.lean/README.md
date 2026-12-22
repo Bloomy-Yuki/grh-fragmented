@@ -67,7 +67,7 @@
 | 55 | [Short theorems: `finMultiplier_eq_one_of_mem`, `finMultiplier_ne_zero`, `norm_finMultiplier_sq`, `Gf.finIdeleAbs_det`, `upsilon_mul_finMultiplier`](55-finMultiplier_eq_one_of_mem-and-4-more.md) | theorems | 1089–1126 | — | — | ⬜ | *not described yet* |
 | 56 | [`finMultiplier_eq_of_supportedOn`](56-finMultiplier_eq_of_supportedOn.md) | lemma | 1129–1167 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LocalFactors.lean](../../../Adelic/Adeles/LocalFactors.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Adeles/LocalFactors.lean`](../../../Adelic/Adeles/LocalFactors.lean/README.md)
 
-**Used by files:** [AlgebraicValues.lean](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/README.md) · [Mass.lean](../../../SiegelWeil/Mass.lean/README.md) · [NeighbourLattices.lean](../../../SiegelWeil/NeighbourLattices.lean/README.md) · [FiniteCocycle.lean](../FiniteCocycle.lean/README.md) · [SchwartzBruhat.lean](../../MixedModel/SchwartzBruhat.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/README.md) · [`src/Lib/SiegelWeil/Mass.lean`](../../../SiegelWeil/Mass.lean/README.md) · [`src/Lib/SiegelWeil/NeighbourLattices.lean`](../../../SiegelWeil/NeighbourLattices.lean/README.md) · [`src/Lib/Weil/Construction/FiniteCocycle.lean`](../FiniteCocycle.lean/README.md) · [`src/Lib/Weil/MixedModel/SchwartzBruhat.lean`](../../MixedModel/SchwartzBruhat.lean/README.md)
 <!-- /frag:index -->

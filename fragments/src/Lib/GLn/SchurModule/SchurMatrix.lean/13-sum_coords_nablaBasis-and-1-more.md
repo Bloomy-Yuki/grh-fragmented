@@ -45,15 +45,15 @@ content_hash: 6354c39ec7c9
 - [`isRegular_detPow`](07-isRegular_detPow.md#frag-86f0bc6b)
 
 **Used by:**
-- [`toPoly_weylEval`](../WeylKernel.lean/18-toPoly_weylEval.md#frag-1abc9097) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
-- [`exists_equiv_schur_one_row_eq_symPowMatrix`](41-exists_equiv_schur_one_row_eq_symPowMatrix.md#frag-8202d604)
-- [`hasLeftInv_comulMatrix`](../GramMatrix.lean/29-hasLeftInv_comulMatrix.md#frag-a2f2eb95) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`nablaCombination_fillingMatrixOver`](../TensorModel.lean/13-nablaCombination_fillingMatrixOver.md#frag-da1fcaa5) · `src/Lib/GLn/SchurModule/TensorModel.lean`
 - [`comulMatrix_mulVec_weylEval`](../GramMatrix.lean/24-comulMatrix_mulVec_weylEval.md#frag-fe441128) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`ext_weylEval`](../WeylKernel.lean/09-ext_weylEval.md#frag-107540c0) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`hasLeftInv_comulMatrix`](../GramMatrix.lean/29-hasLeftInv_comulMatrix.md#frag-a2f2eb95) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`exists_equiv_schur_one_row_eq_symPowMatrix`](41-exists_equiv_schur_one_row_eq_symPowMatrix.md#frag-8202d604)
+- [`nablaCombination_fillingMatrixOver`](../TensorModel.lean/13-nablaCombination_fillingMatrixOver.md#frag-da1fcaa5) · `src/Lib/GLn/SchurModule/TensorModel.lean`
+- [`toPoly_weylEval`](../WeylKernel.lean/18-toPoly_weylEval.md#frag-1abc9097) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 - [`GL.coord_mem_of_coeff_mem`](14-GL.coord_mem_of_coeff_mem.md#frag-7bc95920)
-- [`exists_norm_schurJet_le_norm_jet_minorProd`](../../../../New/Derivatives/Divisibility/Count.lean/36-exists_norm_schurJet_le_norm_jet_minorProd.md#frag-90e1dbca) · `src/New/Derivatives/Divisibility/Count.lean`
 - [`GL.schur_eq_of_expansion`](16-GL.schur_eq_of_expansion.md#frag-ca038c2c)
+- [`ext_weylEval`](../WeylKernel.lean/09-ext_weylEval.md#frag-107540c0) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`exists_norm_schurJet_le_norm_jet_minorProd`](../../../../New/Derivatives/Divisibility/Count.lean/36-exists_norm_schurJet_le_norm_jet_minorProd.md#frag-90e1dbca) · `src/New/Derivatives/Divisibility/Count.lean`
 <!-- /frag:links -->
 
 <a id="frag-c0119d3a"></a>

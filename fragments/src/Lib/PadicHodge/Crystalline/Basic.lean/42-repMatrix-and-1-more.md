@@ -43,19 +43,19 @@ content_hash: 8c6eb2ee8852
 - [`actionRep`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-133b77e9) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
-- [`_root_.New.Period.HasInvariantColumns`](../../Kisin/PeriodMatrixBasis.lean/27-_root_.New.Period.HasInvariantColumns.md#frag-15356d8d) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`IsChartOf.exists_isPeriodMatrixOf`](../../Kisin/PeriodMatrixBasis.lean/40-IsChartOf.exists_isPeriodMatrixOf.md#frag-222f40f5) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`New.Lift.uniform_period_bound`](../../Limit/CrystallineLimit.lean/06-New.Lift.uniform_period_bound.md#frag-27ff3246) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
-- [`_root_.New.Period.HasInvariantColumns.frobTwist`](../../Kisin/PeriodMatrixBasis.lean/31-_root_.New.Period.HasInvariantColumns.frobTwist.md#frag-364e9690) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`mem_forms_iff`](../../Kisin/FrameTheorem.lean/13-mem_forms_iff.md#frag-6a6ccfe1) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`IsChartOf.exists_transition_matrix`](../../Kisin/PeriodMatrixBasis.lean/38-IsChartOf.exists_transition_matrix.md#frag-79c7e6ec) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`crysCocycles.finrank_eq`](../../BlochKato.lean/29-crysCocycles.finrank_eq.md#frag-8e94819e) · `src/Lib/PadicHodge/BlochKato.lean`
-- [`equivFun_tensorAction`](43-equivFun_tensorAction.md#frag-befe345e)
 - [`IsPotentiallyCrystalline.exists_hodge_basis`](../../BlochKato.lean/06-IsPotentiallyCrystalline.exists_hodge_basis.md#frag-c3e83966) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`exists_pow_mul_coboundary_integral`](../../BlochKato.lean/23-exists_pow_mul_coboundary_integral.md#frag-c6760eb2) · `src/Lib/PadicHodge/BlochKato.lean`
-- [`apply_mem_hodgeFil_of_forall_formsOfType`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/06-apply_mem_hodgeFil_of_forall_formsOfType.md#frag-ce9ee5c5) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`crysCocycles.finrank_eq`](../../BlochKato.lean/29-crysCocycles.finrank_eq.md#frag-8e94819e) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`equivFun_tensorAction`](43-equivFun_tensorAction.md#frag-befe345e)
 - [`equivariant_iff_basisValues`](../../Kisin/FrameTheorem.lean/03-equivariant_iff_basisValues.md#frag-f8e63c00) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`exists_padicInt_eq_pow_smul_of_frobEnd_eq`](../../BlochKato.lean/26-exists_padicInt_eq_pow_smul_of_frobEnd_eq.md#frag-0b4f5213) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`mem_forms_iff`](../../Kisin/FrameTheorem.lean/13-mem_forms_iff.md#frag-6a6ccfe1) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`_root_.New.Period.HasInvariantColumns`](../../Kisin/PeriodMatrixBasis.lean/27-_root_.New.Period.HasInvariantColumns.md#frag-15356d8d) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`_root_.New.Period.HasInvariantColumns.frobTwist`](../../Kisin/PeriodMatrixBasis.lean/31-_root_.New.Period.HasInvariantColumns.frobTwist.md#frag-364e9690) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`IsChartOf.exists_transition_matrix`](../../Kisin/PeriodMatrixBasis.lean/38-IsChartOf.exists_transition_matrix.md#frag-79c7e6ec) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`IsChartOf.exists_isPeriodMatrixOf`](../../Kisin/PeriodMatrixBasis.lean/40-IsChartOf.exists_isPeriodMatrixOf.md#frag-222f40f5) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`New.Lift.uniform_period_bound`](../../Limit/CrystallineLimit.lean/06-New.Lift.uniform_period_bound.md#frag-27ff3246) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
+- [`apply_mem_hodgeFil_of_forall_formsOfType`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/06-apply_mem_hodgeFil_of_forall_formsOfType.md#frag-ce9ee5c5) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`exists_padicInt_eq_pow_smul_of_frobEnd_eq`](../../BlochKato.lean/26-exists_padicInt_eq_pow_smul_of_frobEnd_eq.md#frag-286dd5ab) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`rank_comap_coboundary_eq`](../../BlochKato.lean/27-rank_comap_coboundary_eq.md#frag-d60372cd) · `src/Lib/PadicHodge/BlochKato.lean`
 <!-- /frag:links -->
 

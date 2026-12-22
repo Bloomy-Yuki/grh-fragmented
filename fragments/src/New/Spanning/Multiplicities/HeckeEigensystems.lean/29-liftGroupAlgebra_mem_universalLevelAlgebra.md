@@ -54,7 +54,7 @@ content_hash: 8412b17dbcb4
 ## 1 · `liftGroupAlgebra_mem_universalLevelAlgebra` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5cf739e5fb9f noted=5cf739e5fb9f -->

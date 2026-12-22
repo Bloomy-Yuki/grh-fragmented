@@ -42,15 +42,15 @@ content_hash: f6b224bdbaf6
 - [`integrable_theta_mul`](19-integrable_theta_mul.md#frag-6a6f9e48)
 
 **Used by:**
-- [`eq_formLift_of_coe_eq`](../../Lift.lean/31-eq_formLift_of_coe_eq.md#frag-4872009b) · `src/Lib/Weil/Lift.lean`
 - [`formLift`](../../Lift.lean/26-formLift-and-2-more.md#frag-f13ab5cd) · `src/Lib/Weil/Lift.lean`
+- [`eq_formLift_of_coe_eq`](../../Lift.lean/31-eq_formLift_of_coe_eq.md#frag-4872009b) · `src/Lib/Weil/Lift.lean`
 <!-- /frag:links -->
 
 <a id="frag-dc480673"></a>
 ## 1 · `liftBilin` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eb78338fea1c noted=eb78338fea1c -->

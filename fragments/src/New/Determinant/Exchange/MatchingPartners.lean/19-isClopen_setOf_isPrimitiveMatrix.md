@@ -43,9 +43,9 @@ content_hash: 4b3fc97ad3ba
 - [`isPrimitiveMatrix_iff_int_and_unit_det`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/03-isPrimitiveMatrix_iff_int_and_unit_det.md#frag-6e92a773) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 
 **Used by:**
-- [`isLocallyConstant_comp_transpose`](25-isLocallyConstant_comp_transpose.md#frag-78513985)
 - [`exists_finset_isPrimitiveMatrix_mul_inv_commonCosetRep`](21-exists_finset_isPrimitiveMatrix_mul_inv_commonCosetRep.md#frag-8e42cbf5)
 - [`sameSectionPairs.exists_linear_factor`](22-sameSectionPairs.exists_linear_factor.md#frag-adbc2fdb)
+- [`isLocallyConstant_comp_transpose`](25-isLocallyConstant_comp_transpose.md#frag-78513985)
 <!-- /frag:links -->
 
 <a id="frag-76df8abf"></a>

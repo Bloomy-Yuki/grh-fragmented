@@ -39,19 +39,19 @@ content_hash: bf1c5e6822cd
 - [`imageMod`](04-imageMod.md#frag-e779ed56)
 
 **Used by:**
-- [`IsCutOut.map_cofactorForm_mem`](13-IsCutOut.map_cofactorForm_mem.md#frag-13f18352)
-- [`IsCutOutAt`](18-IsCutOutAt.md#frag-2f67d902)
 - [`IsCutOut.minors_eq_zero_iff`](11-IsCutOut.minors_eq_zero_iff.md#frag-6f3da2d8)
-- [`isCutOut_of_isCutOutAt`](19-isCutOut_of_isCutOutAt.md#frag-7b68069b)
+- [`IsCutOut.map_cofactorForm_mem`](13-IsCutOut.map_cofactorForm_mem.md#frag-13f18352)
 - [`IsCutOut.ncard_diff_leadingExponents_le`](15-IsCutOut.ncard_diff_leadingExponents_le.md#frag-d1fd1f46)
 - [`eq_map_and_flat_of_isCutOut`](17-eq_map_and_flat_of_isCutOut.md#frag-f4b0df18)
+- [`IsCutOutAt`](18-IsCutOutAt.md#frag-2f67d902)
+- [`isCutOut_of_isCutOutAt`](19-isCutOut_of_isCutOutAt.md#frag-7b68069b)
 <!-- /frag:links -->
 
 <a id="frag-9e81f47f"></a>
 ## 1 · `IsCutOut` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d377fafe2d7b noted=d377fafe2d7b -->

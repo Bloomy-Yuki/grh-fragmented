@@ -43,8 +43,8 @@ content_hash: bf9730ac75ec
 - [`form_mul_inv_eq`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-79991397) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`exists_heisenbergElem_mem_floorGroup`](../FloorMeasures.lean/10-exists_heisenbergElem_mem_floorGroup.md#frag-10a505c8) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`partialUnitriangularGroup_mulVec_eStar`](42-partialUnitriangularGroup_mulVec_eStar.md#frag-67f27ecc)
+- [`exists_heisenbergElem_mem_floorGroup`](../FloorMeasures.lean/10-exists_heisenbergElem_mem_floorGroup.md#frag-10a505c8) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`bijOn_mulVec_eStar`](../FloorMeasures.lean/17-bijOn_mulVec_eStar.md#frag-aac57632) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`head_prod_mul_dual_mem_ofSize`](../../../../New/Spanning/Frames/TwoGauges.lean/06-head_prod_mul_dual_mem_ofSize.md#frag-f8ccea07) · `src/New/Spanning/Frames/TwoGauges.lean`
 <!-- /frag:links -->

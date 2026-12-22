@@ -35,16 +35,15 @@ content_hash: 015f34495b41
 <!-- frag:links -->
 **Source:** [`src/New/Determinant/Chain/TriangleNorms.lean` L2–49](../../../../../../src/New/Determinant/Chain/TriangleNorms.lean#L2-L49) · **File overview:** [TriangleNorms.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/UpperBound/Objects/RowChain.lean`](../../../UpperBound/Objects/RowChain.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-04bdbdf0"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=32cbc87264e3 noted=32cbc87264e3 -->
@@ -55,10 +54,7 @@ import New.UpperBound.Objects.RowChain
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-a0c688d2"></a>

@@ -45,7 +45,7 @@ content_hash: 191d70169a85
 ## 1 · `smul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cb4774e808a1 noted=cb4774e808a1 -->

@@ -28,7 +28,7 @@
 | 16 | [`Selmer.map_mul_eq_zero_of_blocks`](16-Selmer.map_mul_eq_zero_of_blocks.md) | lemma | 476–495 | — | — | ⬜ | *not described yet* |
 | 17 | [`Selmer.exists_ribet_element_of_tied_rows`](17-Selmer.exists_ribet_element_of_tied_rows.md) | lemma | 498–592 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Eigenvalues.lean](../../../../Lib/General/LinearAlgebra/Eigenvalues.lean/README.md)
+**Uses files:** [`src/Lib/General/LinearAlgebra/Eigenvalues.lean`](../../../../Lib/General/LinearAlgebra/Eigenvalues.lean/README.md)
 
-**Used by files:** [RibetLemma.lean](../RibetLemma.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/RibetLemma.lean`](../RibetLemma.lean/README.md)
 <!-- /frag:index -->

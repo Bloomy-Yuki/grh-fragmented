@@ -52,7 +52,7 @@ content_hash: 2bc9df8a7a29
 ## 1 · `injective_measurePreserving_freeEntries₀` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1c7b20893431 noted=1c7b20893431 -->

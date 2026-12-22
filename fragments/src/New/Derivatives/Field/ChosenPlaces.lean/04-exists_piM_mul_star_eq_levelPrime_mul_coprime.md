@@ -42,9 +42,9 @@ content_hash: 6982cf60b429
 - [`piM_mul_star`](03-piM_mul_star-and-2-more.md#frag-dcf6a956)
 
 **Used by:**
-- [`isChosen_star_iff`](../../../UpperBound/Objects/LiftChains.lean/26-isChosen_star_iff-and-1-more.md#frag-0d8924e0) · `src/New/UpperBound/Objects/LiftChains.lean`
-- [`intValuation_piM`](../../../UpperBound/Objects/LiftChains.lean/20-intValuation_piM.md#frag-4523de30) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`nonempty_infinitePlace_equiv_chosenPlace`](../../../UpperBound/Objects/LiftChains.lean/17-nonempty_infinitePlace_equiv_chosenPlace.md#frag-87602b30) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`intValuation_piM`](../../../UpperBound/Objects/LiftChains.lean/20-intValuation_piM.md#frag-4523de30) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`isChosen_star_iff`](../../../UpperBound/Objects/LiftChains.lean/26-isChosen_star_iff-and-1-more.md#frag-0d8924e0) · `src/New/UpperBound/Objects/LiftChains.lean`
 <!-- /frag:links -->
 
 <a id="frag-31667f89"></a>

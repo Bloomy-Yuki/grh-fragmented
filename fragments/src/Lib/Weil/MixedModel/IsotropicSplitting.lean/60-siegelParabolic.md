@@ -42,9 +42,9 @@ content_hash: 4c809725c925
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`siegelParabolic_sup_symm_eq_top`](65-siegelParabolic_sup_symm_eq_top.md#frag-3a814962)
-- [`exists_mul_mem_siegelParabolic`](63-exists_mul_mem_siegelParabolic.md#frag-56afd810)
 - [`exists_mem_siegelParabolic_mul_l_eq`](61-exists_mem_siegelParabolic_mul_l_eq.md#frag-5f2895c2)
+- [`exists_mul_mem_siegelParabolic`](63-exists_mul_mem_siegelParabolic.md#frag-56afd810)
+- [`siegelParabolic_sup_symm_eq_top`](65-siegelParabolic_sup_symm_eq_top.md#frag-3a814962)
 - [`theta_omega_ratEmbed_of_splitting`](../ThetaInvariance.lean/18-theta_omega_ratEmbed_of_splitting.md#frag-ae80e34b) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 4c809725c925
 ## 1 · `siegelParabolic` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=04776eaf96b8 noted=04776eaf96b8 -->

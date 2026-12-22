@@ -24,7 +24,7 @@
 | 12 | [`besselIntegrand`](12-besselIntegrand.md) | def | 158–169 | — | — | ⬜ | *not described yet* |
 | 13 | [`besselAverage`](13-besselAverage.md) | def | 172–181 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [UnipotentHaarMeasure.lean](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/README.md) · [Grading.lean](../../../../Lib/Weil/Periods/Grading.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/README.md) · [`src/Lib/Weil/Periods/Grading.lean`](../../../../Lib/Weil/Periods/Grading.lean/README.md)
 
-**Used by files:** [LargeFunction.lean](../LargeFunction.lean/README.md)
+**Used by files:** [`src/New/Spanning/Bessel/LargeFunction.lean`](../LargeFunction.lean/README.md)
 <!-- /frag:index -->

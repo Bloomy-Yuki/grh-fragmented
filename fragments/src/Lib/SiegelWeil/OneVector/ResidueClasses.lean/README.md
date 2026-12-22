@@ -17,7 +17,7 @@
 | 5 | [Short theorems: `isCompact_residueClass`, `isOpen_latticeMultiple`, `volume_latticeMultiple`, `isOpen_residueClass`](05-isCompact_residueClass-and-3-more.md) | theorems | 64–92 | — | — | ⬜ | *not described yet* |
 | 6 | [`volume_residueClass`](06-volume_residueClass.md) | lemma | 95–104 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FinitePlaceDensity.lean](../FinitePlaceDensity.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`](../FinitePlaceDensity.lean/README.md)
 
-**Used by files:** [ClassGaussSums.lean](../ClassGaussSums.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`](../ClassGaussSums.lean/README.md)
 <!-- /frag:index -->

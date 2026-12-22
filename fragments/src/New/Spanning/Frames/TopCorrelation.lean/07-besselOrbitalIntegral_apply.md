@@ -39,15 +39,15 @@ content_hash: ede6959861b8
 - [`besselOrbitalIntegral`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-89bb452c) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
-- [`exists_ne_zero_of_besselOrbitalIntegral_ne_zero`](09-exists_ne_zero_of_besselOrbitalIntegral_ne_zero.md#frag-5086ff0b)
 - [`besselOrbitalIntegral_congr`](08-besselOrbitalIntegral_congr.md#frag-a6611288)
+- [`exists_ne_zero_of_besselOrbitalIntegral_ne_zero`](09-exists_ne_zero_of_besselOrbitalIntegral_ne_zero.md#frag-5086ff0b)
 <!-- /frag:links -->
 
 <a id="frag-ebc286ca"></a>
 ## 1 · `besselOrbitalIntegral_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=18fecdbbb4c5 noted=18fecdbbb4c5 -->

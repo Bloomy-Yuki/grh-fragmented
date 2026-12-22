@@ -65,7 +65,7 @@ content_hash: 2b8104192177
 ## 1 · `mul_constTermAtStringMap_unipotent_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a81237c6a6c2 noted=a81237c6a6c2 -->

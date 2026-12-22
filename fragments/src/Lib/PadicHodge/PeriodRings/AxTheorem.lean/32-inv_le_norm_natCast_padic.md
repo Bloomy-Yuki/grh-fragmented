@@ -45,7 +45,7 @@ content_hash: 5672f612190c
 ## 1 · `inv_le_norm_natCast_padic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=998431cd9d88 noted=998431cd9d88 -->

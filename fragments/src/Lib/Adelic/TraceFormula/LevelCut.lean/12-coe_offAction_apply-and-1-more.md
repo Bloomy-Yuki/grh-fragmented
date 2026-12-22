@@ -48,10 +48,10 @@ content_hash: 208c435d3a6a
 - [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`trace_offAction_mul_mean`](18-trace_offAction_mul_mean.md#frag-21d62be8)
-- [`coe_offAction_mul_localAction_apply`](14-coe_offAction_mul_localAction_apply.md#frag-66a249af)
 - [`commute_offAction_localAction`](13-commute_offAction_localAction.md#frag-8b4e6116)
-- [`coe_lowerAt_apply`, `coe_raiseAt_apply`](17-coe_raiseAt_apply-and-4-more.md#frag-184110d2)
+- [`coe_offAction_mul_localAction_apply`](14-coe_offAction_mul_localAction_apply.md#frag-66a249af)
+- [`trace_offAction_mul_mean`](18-trace_offAction_mul_mean.md#frag-21d62be8)
+- [`coe_raiseAt_apply`, `coe_lowerAt_apply`](17-coe_raiseAt_apply-and-4-more.md#frag-68cb3cd4)
 <!-- /frag:links -->
 
 <a id="frag-b169b6da"></a>

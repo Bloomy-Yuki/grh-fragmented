@@ -43,24 +43,24 @@ content_hash: f6d5f6e0e3f8
 - [`actionAt`](05-actionAt-and-2-more.md#frag-6a6dd005)
 
 **Used by:**
-- [`exists_pairOccursInColumnsAt_top_of_meetsAt`](52-exists_pairOccursInColumnsAt_top_of_meetsAt.md#frag-115524b5)
-- [`levelPrime_pow_le_meetNorm_of_mem_fixer`](../MomentBounds.lean/06-levelPrime_pow_le_meetNorm_of_mem_fixer.md#frag-13baebc8) · `src/New/Spanning/Unfolding/MomentBounds.lean`
-- [`reduceAboveM_det_eq_zero_of_meetsAt`](55-reduceAboveM_det_eq_zero_of_meetsAt.md#frag-4d59db6a)
-- [`prod_levelPrime_le_meetNorm_of_eq`](../SquareExpansion.lean/34-prod_levelPrime_le_meetNorm_of_eq.md#frag-b37c4a90) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
-- [`meetsAt_of_eq_of_mem_reducedImage`](../SquareExpansion.lean/17-meetsAt_of_eq_of_mem_reducedImage.md#frag-c151482d) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
-- [`meetNorm_le_genIndex_star`](53-meetNorm_le_genIndex_star.md#frag-dda85d5f)
 - [`meetsAt_of_mem_vectorFixer`](11-meetsAt_of_mem_vectorFixer.md#frag-f7ffc68c)
 - [`prod_le_meetNorm`](12-prod_le_meetNorm.md#frag-ff46203f)
-- [`pairDiscriminant_sq_le`](../../RemainingTerms/Gain.lean/31-pairDiscriminant_sq_le.md#frag-016d6693) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`exists_pairOccursInColumnsAt_top_of_meetsAt`](52-exists_pairOccursInColumnsAt_top_of_meetsAt.md#frag-115524b5)
+- [`meetNorm_le_genIndex_star`](53-meetNorm_le_genIndex_star.md#frag-dda85d5f)
+- [`reduceAboveM_det_eq_zero_of_meetsAt`](55-reduceAboveM_det_eq_zero_of_meetsAt.md#frag-4d59db6a)
+- [`levelPrime_pow_le_meetNorm_of_mem_fixer`](../MomentBounds.lean/06-levelPrime_pow_le_meetNorm_of_mem_fixer.md#frag-13baebc8) · `src/New/Spanning/Unfolding/MomentBounds.lean`
+- [`meetsAt_of_eq_of_mem_reducedImage`](../SquareExpansion.lean/17-meetsAt_of_eq_of_mem_reducedImage.md#frag-c151482d) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`prod_levelPrime_le_meetNorm_of_eq`](../SquareExpansion.lean/34-prod_levelPrime_le_meetNorm_of_eq.md#frag-b37c4a90) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 - [`HasIntegralLifts.le_genIndex_det_zRowBlockDiagonal`](../../RemainingTerms/Cut.lean/06-HasIntegralLifts.le_genIndex_det_zRowBlockDiagonal.md#frag-05a8b6b6) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`linkSecondMoment_le_of_le_meetNorm`](../../RemainingTerms/Sum.lean/24-linkSecondMoment_le_of_le_meetNorm.md#frag-257a9e08) · `src/New/Spanning/RemainingTerms/Sum.lean`
-- [`meetNorm_le_genIndex_det`](56-meetNorm_le_genIndex_det.md#frag-29efa886)
-- [`torsionIndex_mul_discriminant_commonPart_le`](../../RemainingTerms/Gain.lean/18-torsionIndex_mul_discriminant_commonPart_le.md#frag-4391acd8) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`nonempty_linkSplitting`](../../RemainingTerms/Cut.lean/17-nonempty_linkSplitting.md#frag-4e9272a0) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`one_le_meetNorm`](13-one_le_meetNorm.md#frag-50559ca6)
-- [`le_genIndex_det_of_le_meetNorm`](57-le_genIndex_det_of_le_meetNorm.md#frag-779346cd)
 - [`minorNorm_sq_le_linkDiscSq_mul`](../../RemainingTerms/Cut.lean/08-minorNorm_sq_le_linkDiscSq_mul.md#frag-8d573601) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`nonempty_linkSplitting`](../../RemainingTerms/Cut.lean/17-nonempty_linkSplitting.md#frag-4e9272a0) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`torsionIndex_mul_discriminant_commonPart_le`](../../RemainingTerms/Gain.lean/18-torsionIndex_mul_discriminant_commonPart_le.md#frag-4391acd8) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`pairDiscriminant_sq_le`](../../RemainingTerms/Gain.lean/31-pairDiscriminant_sq_le.md#frag-016d6693) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`sum_termSize_mul_inSameLinkClass_le`](../../RemainingTerms/Sum.lean/15-sum_termSize_mul_inSameLinkClass_le.md#frag-d4ce8370) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`linkSecondMoment_le_of_le_meetNorm`](../../RemainingTerms/Sum.lean/24-linkSecondMoment_le_of_le_meetNorm.md#frag-89f27e84) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`one_le_meetNorm`](13-one_le_meetNorm.md#frag-50559ca6)
+- [`meetNorm_le_genIndex_det`](56-meetNorm_le_genIndex_det.md#frag-29efa886)
+- [`le_genIndex_det_of_le_meetNorm`](57-le_genIndex_det_of_le_meetNorm.md#frag-779346cd)
 - [`secondMoment_compl_besselS_le`](../SquareExpansion.lean/37-secondMoment_compl_besselS_le.md#frag-fb3cc66f) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 <!-- /frag:links -->
 

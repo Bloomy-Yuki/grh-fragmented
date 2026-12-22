@@ -47,15 +47,15 @@ content_hash: 639ee730a36f
 - [`map_integratedRep_dsKernel`](21-map_integratedRep_dsKernel.md#frag-75df46ee)
 
 **Used by:**
-- [`exists_bump_integratedRep_eq`](26-exists_bump_integratedRep_eq.md#frag-485d01dc)
 - [`integratedRep_integratedRep_eq_self`](24-integratedRep_integratedRep_eq_self.md#frag-9a584939)
+- [`exists_bump_integratedRep_eq`](26-exists_bump_integratedRep_eq.md#frag-485d01dc)
 <!-- /frag:links -->
 
 <a id="frag-a10ea7ca"></a>
 ## 1 · `isDerivedAction_integratedRep` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8b25bf5dc396 noted=8b25bf5dc396 -->

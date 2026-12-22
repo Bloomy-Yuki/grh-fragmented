@@ -42,16 +42,16 @@ content_hash: 6b20dc6091c1
 **Used by:**
 - [`frameImage_conjTranspose_mulVec`](../../RemainingTerms/Gain.lean/19-frameImage_conjTranspose_mulVec.md#frag-1018757f) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`frameImage_conjTranspose_mulVec_eq_zero_iff`](../../RemainingTerms/LinkVectors.lean/05-frameImage_conjTranspose_mulVec_eq_zero_iff.md#frag-3c669e80) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
+- [`orthogonal_isotropicFramePair_iff`](04-orthogonal_isotropicFramePair_iff.md#frag-fb235a8b)
 - [`ratGram_form_of_eStar_eq_zero`](23-mem_isotropicPerp-and-6-more.md#frag-74ecc8de)
 - [`form_frameImage_one`](../TermStructure.lean/08-form_frameImage_one-and-1-more.md#frag-9f46b163) · `src/New/Spanning/Unfolding/TermStructure.lean`
-- [`orthogonal_isotropicFramePair_iff`](04-orthogonal_isotropicFramePair_iff.md#frag-fb235a8b)
 <!-- /frag:links -->
 
 <a id="frag-3b5e57d3"></a>
 ## 1 · `splitGram_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5244b52e5c78 noted=5244b52e5c78 -->

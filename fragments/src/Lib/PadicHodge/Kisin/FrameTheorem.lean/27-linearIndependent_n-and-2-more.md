@@ -52,8 +52,8 @@ content_hash: "718223674493"
 
 **Used by:**
 - [`exists_mem_bicommutant_of_mem_kisinModule`](29-exists_mem_bicommutant_of_mem_kisinModule.md#frag-3e72cb26)
-- [`tau_pow_smul_mem_kisinAinf_of_mem_ainfLattice`](31-tau_pow_smul_mem_ainfLattice_of_mem_kisinAinf-and-1-more.md#frag-455eb448)
 - [`mem_smul_kisinAinf_of_forall_crysForms`](30-mem_smul_kisinAinf_of_forall_crysForms.md#frag-5a0ae8be)
+- [`tau_pow_smul_mem_kisinAinf_of_mem_ainfLattice`](31-tau_pow_smul_mem_ainfLattice_of_mem_kisinAinf-and-1-more.md#frag-455eb448)
 - [`frobEUnit_pow_smul_phi_smul_mem_kisinModule`](32-frobEUnit_pow_smul_phi_smul_mem_kisinModule.md#frag-57da4c1a)
 <!-- /frag:links -->
 

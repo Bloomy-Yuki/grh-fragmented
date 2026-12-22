@@ -52,7 +52,7 @@ content_hash: 65b0bd2f9237
 ## 1 · `reducedOrder_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=27fc395df207 noted=27fc395df207 -->

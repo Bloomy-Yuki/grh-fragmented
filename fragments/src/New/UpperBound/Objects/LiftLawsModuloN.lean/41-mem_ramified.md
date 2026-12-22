@@ -50,7 +50,7 @@ content_hash: 81898c0f46a8
 ## 1 · `mem_ramified` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=874f3f666047 noted=874f3f666047 -->

@@ -60,8 +60,8 @@ content_hash: 1a499d8cc6e0
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`isRepOfType_of_hasProductLabel`](20-isRepOfType_of_hasProductLabel.md#frag-4db5655f)
+- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 <!-- /frag:links -->
 
 <a id="frag-bf617947"></a>

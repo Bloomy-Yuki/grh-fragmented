@@ -39,29 +39,29 @@ content_hash: 77cd0cddefa0
 - [`OFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`isTameType_of_roots`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/02-isTameType_of_roots.md#frag-1050c666) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
-- [`instance : Field (flatFq f)`, `WittFq`, `instance : Finite (flatFq f)`](04-instance-Finite-flatFq-f-and-3-more.md#frag-22975848)
-- [`fixes_roots_iff_fixesLambda`](../KummerChartExistence.lean/09-fixes_roots_iff_fixesLambda.md#frag-28e507a3) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
-- [`letterTeich`, `Letter`, `letterFrob`](../Modules.lean/05-Letter-and-5-more.md#frag-2b634752) · `src/Lib/PadicHodge/Kisin/Modules.lean`
-- [`wittFq_map_residue_injective`](10-wittFq_map_residue_injective.md#frag-5936b411)
-- [`exists_inertia_smul_z_eq_teichmuller_mul`](../../../../New/Congruences/Lifting/TameCharts.lean/14-exists_inertia_smul_z_eq_teichmuller_mul.md#frag-59f841d5) · `src/New/Congruences/Lifting/TameCharts.lean`
-- [`instance : HasEnoughRootsOfUnity (flatFq f) (p ^ f.val - 1)`](../KummerChartExistence.lean/07-instance-HasEnoughRootsOfUnity-flatFq-f-p-f.val-1.md#frag-63fdd27f) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
-- [`sum_letterProj`](../Modules.lean/41-sum_letterProj.md#frag-ade890e0) · `src/Lib/PadicHodge/Kisin/Modules.lean`
-- [`card_flatFq`](03-card_flatFq.md#frag-b52a2f0b)
-- [`exists_tameChart`](../../../../New/Congruences/Lifting/TameCharts.lean/16-exists_tameChart.md#frag-bbf44b58) · `src/New/Congruences/Lifting/TameCharts.lean`
+- [`card_flatFq`](03-card_flatFq.md#frag-e134c4a3)
+- [`instance : Finite (flatFq f)`, `instance : Field (flatFq f)`, `WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-b782dad7)
 - [`instance {f : ℕ+} : Module.Finite ℤ_[p] (WittFq f)`](08-instance-f-N-Module.Finite-Z_-p-WittFq-f.md#frag-c744ffe4)
-- [`isUnit_teichmuller_sub`](../KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-cfdeaa78) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
-- [`count_constantCoeff_aeval_tameMultiplier_pow_le`](../../../../New/Congruences/Lifting/TameCharts.lean/07-count_constantCoeff_aeval_tameMultiplier_pow_le.md#frag-d936df34) · `src/New/Congruences/Lifting/TameCharts.lean`
-- [`finrank_wittFq`](../Modules.lean/27-finrank_wittFq.md#frag-e70ee957) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`WittFq.exists_smul_algebraMap_eq`](09-WittFq.exists_smul_algebraMap_eq.md#frag-e89c774f)
+- [`wittFq_map_residue_injective`](10-wittFq_map_residue_injective.md#frag-5936b411)
+- [`isUnit_teichmuller_sub`](../KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-cfdeaa78) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`instance : HasEnoughRootsOfUnity (flatFq f) (p ^ f.val - 1)`](../KummerChartExistence.lean/07-instance-HasEnoughRootsOfUnity-flatFq-f-p-f.val-1.md#frag-63fdd27f) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`exists_flatFq_teichmuller_eq`](../KummerChartExistence.lean/08-exists_flatFq_teichmuller_eq.md#frag-faf9fd6f) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`fixes_roots_iff_fixesLambda`](../KummerChartExistence.lean/09-fixes_roots_iff_fixesLambda.md#frag-28e507a3) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`Letter`, `letterFrob`, `letterTeich`](../Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`finrank_wittFq`](../Modules.lean/27-finrank_wittFq.md#frag-e70ee957) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`sum_letterProj`](../Modules.lean/41-sum_letterProj.md#frag-ade890e0) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`count_constantCoeff_aeval_tameMultiplier_pow_le`](../../../../New/Congruences/Lifting/TameCharts.lean/07-count_constantCoeff_aeval_tameMultiplier_pow_le.md#frag-d936df34) · `src/New/Congruences/Lifting/TameCharts.lean`
+- [`exists_inertia_smul_z_eq_teichmuller_mul`](../../../../New/Congruences/Lifting/TameCharts.lean/14-exists_inertia_smul_z_eq_teichmuller_mul.md#frag-59f841d5) · `src/New/Congruences/Lifting/TameCharts.lean`
+- [`exists_tameChart`](../../../../New/Congruences/Lifting/TameCharts.lean/16-exists_tameChart.md#frag-bbf44b58) · `src/New/Congruences/Lifting/TameCharts.lean`
+- [`isTameType_of_roots`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/02-isTameType_of_roots.md#frag-1050c666) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-1a51b2f4"></a>
 ## 1 · `flatFq` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1df6092d6651 noted=1df6092d6651 -->

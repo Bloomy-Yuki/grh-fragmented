@@ -35,16 +35,15 @@ content_hash: 10b53f406235
 <!-- frag:links -->
 **Source:** [`src/Lib/Cohomology/Etale/BijectiveComparisons.lean` L2–80](../../../../../../src/Lib/Cohomology/Etale/BijectiveComparisons.lean#L2-L80) · **File overview:** [BijectiveComparisons.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Algebra/LongExactSequences.lean`](../../../General/Algebra/LongExactSequences.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-4bba7915"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ced78002eb93 noted=ced78002eb93 -->
@@ -55,10 +54,7 @@ import Lib.General.Algebra.LongExactSequences
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-9e545da9"></a>

@@ -55,8 +55,8 @@ content_hash: 884a671cb204
 - [`weylGram_isSymm`](../../../../Lib/GLn/SchurModule/WeylKernel.lean/23-weylGramOver_eq_transpose_mul-and-2-more.md#frag-70702407) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 
 **Used by:**
-- [`LValueData.integral_fockInner_realPairWeil`](../CharacterLiftNorm.lean/21-LValueData.integral_fockInner_realPairWeil.md#frag-56f2617e) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`theta_pairThetaKernel_omega_fockDatum`](18-theta_pairThetaKernel_omega_fockDatum.md#frag-c3cba373)
+- [`LValueData.integral_fockInner_realPairWeil`](../CharacterLiftNorm.lean/21-LValueData.integral_fockInner_realPairWeil.md#frag-56f2617e) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 <!-- /frag:links -->
 
 <a id="frag-da50ade5"></a>

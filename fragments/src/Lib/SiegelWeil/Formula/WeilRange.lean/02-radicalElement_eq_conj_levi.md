@@ -46,7 +46,7 @@ content_hash: fca13bc39fa3
 ## 1 · `radicalElement_eq_conj_levi` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b18eabbff10a noted=b18eabbff10a -->

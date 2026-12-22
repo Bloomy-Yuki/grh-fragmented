@@ -60,7 +60,7 @@
 | 48 | [`paramsCorrespond_neg_gridParam_insert_first`](48-paramsCorrespond_neg_gridParam_insert_first.md) | lemma | 1021–1054 | — | — | ⬜ | *not described yet* |
 | 49 | [`paramsCorrespond_leftPair`](49-paramsCorrespond_leftPair.md) | lemma | 1057–1079 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Lift.lean](../../../../Lib/Weil/Lift.lean/README.md) · [InsertBlock.lean](../InsertBlock.lean/README.md) · [LabelsAndIndexTypes.lean](../LabelsAndIndexTypes.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Lift.lean`](../../../../Lib/Weil/Lift.lean/README.md) · [`src/New/UpperBound/Objects/InsertBlock.lean`](../InsertBlock.lean/README.md) · [`src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`](../LabelsAndIndexTypes.lean/README.md)
 
-**Used by files:** [DeepLevelPoincarePeriod.lean](../../../Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/README.md) · [Rows.lean](../Rows.lean/README.md)
+**Used by files:** [`src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`](../../../Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/README.md) · [`src/New/UpperBound/Objects/Rows.lean`](../Rows.lean/README.md)
 <!-- /frag:index -->

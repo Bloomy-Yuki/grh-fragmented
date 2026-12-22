@@ -54,8 +54,8 @@ content_hash: 24f8984d072e
 - [`mixedCartanLeftInv_mulVec_mixedCartan_mulVec`](25-mixedCartanLeftInv_mul-and-3-more.md#frag-304df260)
 
 **Used by:**
-- [`weylNormSq_cartanProduct`](34-weylNormSq_cartanProduct.md#frag-37e39c62)
 - [`weylRep_mulVec_cartanProduct`](33-weylRep_mulVec_cartanProduct.md#frag-b313ce99)
+- [`weylNormSq_cartanProduct`](34-weylNormSq_cartanProduct.md#frag-37e39c62)
 - [`fockPoly_cartanProduct`](../../../New/OneLift/ComparisonOperator/GluedForms.lean/04-fockPoly_cartanProduct.md#frag-d3d582af) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 <!-- /frag:links -->
 

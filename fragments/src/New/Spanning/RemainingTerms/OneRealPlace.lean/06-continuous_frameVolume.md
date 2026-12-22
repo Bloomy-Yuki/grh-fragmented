@@ -45,7 +45,7 @@ content_hash: da7c9a375f06
 ## 1 · `continuous_frameVolume` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=68a4b8788045 noted=68a4b8788045 -->

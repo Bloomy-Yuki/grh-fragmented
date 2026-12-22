@@ -40,8 +40,8 @@ content_hash: 04d75dcce849
 - [`posProj`](../Basic.lean/03-realVac-and-2-more.md#frag-c4bbd79c) · `src/Lib/Weil/Fock/Basic.lean`
 
 **Used by:**
-- [`fockMatrixCoeff_pderiv`](08-fockMatrixCoeff_pderiv.md#frag-7315f66f)
 - [`det_complexLinearPart`](04-det_complexLinearPart.md#frag-8a9b355f)
+- [`fockMatrixCoeff_pderiv`](08-fockMatrixCoeff_pderiv.md#frag-7315f66f)
 - [`fockMatrixCoeff_X_mul`](09-fockMatrixCoeff_X_mul.md#frag-f581cb98)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 04d75dcce849
 ## 1 · `complexLinearPart_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dc22f3abfc0d noted=dc22f3abfc0d -->

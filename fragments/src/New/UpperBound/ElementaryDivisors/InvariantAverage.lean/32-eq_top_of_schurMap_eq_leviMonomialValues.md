@@ -46,8 +46,8 @@ content_hash: 4e79236aba5b
 - [`schurMap_aeval`](23-schurMap_aeval.md#frag-9baf4331)
 
 **Used by:**
-- [`schurMap_mem_largeWeightSubmodule`](34-schurMap_mem_largeWeightSubmodule.md#frag-1400e348)
 - [`largeWeightSubmodule_le_of_forall_leviMonomialValues`](33-largeWeightSubmodule_le_of_forall_leviMonomialValues.md#frag-dafc1648)
+- [`schurMap_mem_largeWeightSubmodule`](34-schurMap_mem_largeWeightSubmodule.md#frag-1400e348)
 <!-- /frag:links -->
 
 <a id="frag-4445638c"></a>

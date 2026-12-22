@@ -38,20 +38,20 @@ content_hash: 76f37dff37d6
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`isAnalyticFamily_flenstedJensen`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/05-isAnalyticFamily_flenstedJensen.md#frag-dd84a6d3) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`casimir_dsCoeffSmooth`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-64b20e12) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`analyticAt_of_eventually_differentiableAt`](13-analyticAt_of_eventually_differentiableAt.md#frag-a3d617f5)
+- [`DiscreteSeries.IsAnalyticFamily.analyticAt_integral`](07-DiscreteSeries.IsAnalyticFamily.analyticAt_integral.md#frag-d6d38215)
 - [`isAnalyticFamily_of_continuousAt_of_differentiableAt`](10-isAnalyticFamily_of_continuousAt_of_differentiableAt.md#frag-aa146819)
 - [`isAnalyticFamily_of_differentiable`](11-isAnalyticFamily_of_differentiable.md#frag-b507a32a)
 - [`DiscreteSeries.IsAnalyticFamily.of_analyticAt`](12-DiscreteSeries.IsAnalyticFamily.of_analyticAt.md#frag-c47089f2)
-- [`DiscreteSeries.IsAnalyticFamily.analyticAt_integral`](07-DiscreteSeries.IsAnalyticFamily.analyticAt_integral.md#frag-d6d38215)
-- [`isAnalyticFamily_flenstedJensen`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/05-isAnalyticFamily_flenstedJensen.md#frag-dd84a6d3) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`analyticAt_of_eventually_differentiableAt`](13-analyticAt_of_eventually_differentiableAt.md#frag-a3d617f5)
 <!-- /frag:links -->
 
 <a id="frag-c23648b7"></a>
 ## 1 · `DiscreteSeries.IsAnalyticFamily` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dca0bcff940d noted=dca0bcff940d -->

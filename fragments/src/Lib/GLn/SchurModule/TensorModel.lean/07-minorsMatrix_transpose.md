@@ -46,7 +46,7 @@ content_hash: 3284b1b6bfe0
 ## 1 · `minorsMatrix_transpose` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=60532475845f noted=60532475845f -->

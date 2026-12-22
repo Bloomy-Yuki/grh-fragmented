@@ -41,8 +41,8 @@ content_hash: 94dccb9af144
 - [`card_eq_pow_length`](02-card_eq_pow_length.md#frag-c9444808)
 
 **Used by:**
-- [`exists_length_cocycles_le`](../../../../New/Congruences/Selmer/Count.lean/16-exists_length_cocycles_le.md#frag-06c84d5c) · `src/New/Congruences/Selmer/Count.lean`
 - [`length_le_of_card_dvd`, `length_le_of_card_dvd_or_le`](06-length_le_of_card_dvd-and-1-more.md#frag-31a60567)
+- [`exists_length_cocycles_le`](../../../../New/Congruences/Selmer/Count.lean/16-exists_length_cocycles_le.md#frag-06c84d5c) · `src/New/Congruences/Selmer/Count.lean`
 <!-- /frag:links -->
 
 <a id="frag-34d781a6"></a>

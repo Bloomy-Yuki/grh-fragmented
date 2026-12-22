@@ -48,8 +48,8 @@ content_hash: dcabbd999d08
 - [`map_finMultiplier_mul_conj`](03-map_finMultiplier_mul_conj.md#frag-74f21dff)
 
 **Used by:**
-- [`New.Parameters.norm_multiplierRatio`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/05-New.Parameters.norm_multiplierRatio.md#frag-2767f017) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`LValueData.map_pairWeilFinite_blockDatum`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/31-LValueData.map_pairWeilFinite_blockDatum.md#frag-3215216d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`New.Parameters.norm_multiplierRatio`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/05-New.Parameters.norm_multiplierRatio.md#frag-2767f017) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-adf938d1"></a>

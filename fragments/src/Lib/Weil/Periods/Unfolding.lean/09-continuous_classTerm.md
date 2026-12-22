@@ -53,7 +53,7 @@ content_hash: 9e6e1e7c5251
 ## 1 · `continuous_classTerm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4f77340a5cf2 noted=4f77340a5cf2 -->

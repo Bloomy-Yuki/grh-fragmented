@@ -41,9 +41,9 @@ content_hash: 758d494c3326
 
 **Used by:**
 - [`minorsMatrix_diagonal`](../SchurNorm.lean/05-minorsMatrix_diagonal.md#frag-132f42a2) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
-- [`rowSubst_fillingPoly`](10-rowSubst_fillingPoly.md#frag-48838379)
-- [`fillingMatrixOver_mul_schur`](15-fillingMatrixOver_mul_schur.md#frag-63490740)
 - [`minorsMatrix_transpose`](07-minorsMatrix_transpose.md#frag-8d65538f)
+- [`rowSubst_fillingPoly`](10-rowSubst_fillingPoly.md#frag-48838379)
+- [`fillingMatrixOver_mul_schur`](15-fillingMatrixOver_mul_schur.md#frag-dc8a348f)
 - [`weylGramOver_mul_schur`](../WeylKernel.lean/25-weylGramOver_mul_schur.md#frag-a31b7662) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 758d494c3326
 ## 1 · `minorsMatrix` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0bb59264c23f noted=0bb59264c23f -->

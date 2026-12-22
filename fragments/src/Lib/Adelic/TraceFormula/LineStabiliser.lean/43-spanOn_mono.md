@@ -46,7 +46,7 @@ content_hash: 85750b90ecdb
 ## 1 · `spanOn_mono` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=480bd1118ced noted=480bd1118ced -->

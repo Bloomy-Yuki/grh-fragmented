@@ -46,7 +46,7 @@ content_hash: 9c6f2e38a2d6
 ## 1 · `continuous_lastEntrySphereIndex` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=77c071e87b0a noted=77c071e87b0a -->

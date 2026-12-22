@@ -44,15 +44,15 @@ content_hash: 79ddb9691e99
 - [`map_finAdeleIncl_principalIdele_mul_adeleNorm`](04-map_finAdeleIncl_principalIdele_mul_adeleNorm.md#frag-a7ff35a6)
 
 **Used by:**
-- [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](../../../GaloisRep/BaseChange/GlobalRoot.lean/06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-3311d1ff) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 - [`isRealTimesNorm_of_upsilon_eq_one`](23-isRealTimesNorm_of_upsilon_eq_one.md#frag-b429dc62)
+- [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](../../../GaloisRep/BaseChange/GlobalRoot.lean/06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-3311d1ff) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 <!-- /frag:links -->
 
 <a id="frag-0ff3f04b"></a>
 ## 1 · `exists_eq_principalIdele_mul_mul_star_of_star_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fab0e8f297a5 noted=fab0e8f297a5 -->

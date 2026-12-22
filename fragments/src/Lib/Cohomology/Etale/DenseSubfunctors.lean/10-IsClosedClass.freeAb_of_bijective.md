@@ -46,15 +46,15 @@ content_hash: 472cb1b45033
 
 **Used by:**
 - [`IsClosedClass.relFreeAb_iSup_commaUnitLocus`](../../Hodge/DepthVanishing.lean/08-IsClosedClass.relFreeAb_iSup_commaUnitLocus.md#frag-3d05796e) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
-- [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](../../SmoothBaseChange.lean/04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-4af3d2a0) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [`kunneth`](../../Hodge/Kunneth.lean/07-kunneth.md#frag-f5f3b829) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](../../SmoothBaseChange.lean/04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-4af3d2a0) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 <!-- /frag:links -->
 
 <a id="frag-34871a8a"></a>
 ## 1 · `IsClosedClass.freeAb_of_bijective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=71c79ab21dd4 noted=71c79ab21dd4 -->

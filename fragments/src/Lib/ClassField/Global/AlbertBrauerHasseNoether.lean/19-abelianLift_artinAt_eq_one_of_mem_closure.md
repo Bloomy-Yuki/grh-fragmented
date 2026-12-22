@@ -50,11 +50,11 @@ content_hash: 45d5fef67b31
 - [`cyclicClass_eq_zero_iff_norm`](../../GaloisCohomology/KummerCyclicClasses.lean/26-cyclicClass_eq_zero_iff_norm.md#frag-36e71151) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 
 **Used by:**
-- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-145e1124) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`artin_reciprocity_cyclotomic`](../ArtinReciprocity.lean/05-artin_reciprocity_cyclotomic.md#frag-5a5079a4) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
-- [`hasse_norm`](../NormTheorems.lean/05-hasse_norm.md#frag-8145ac29) · `src/Lib/ClassField/Global/NormTheorems.lean`
 - [`abelianLift_artinMap_adeleNorm`](20-abelianLift_artinMap_adeleNorm.md#frag-c706df25)
 - [`exists_map_norm_eq_of_abelianLift_artinAt_eq_one`](28-exists_map_norm_eq_of_abelianLift_artinAt_eq_one.md#frag-ec95b5f5)
+- [`artin_reciprocity_cyclotomic`](../ArtinReciprocity.lean/05-artin_reciprocity_cyclotomic.md#frag-5a5079a4) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`hasse_norm`](../NormTheorems.lean/05-hasse_norm.md#frag-8145ac29) · `src/Lib/ClassField/Global/NormTheorems.lean`
+- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-145e1124) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 <!-- /frag:links -->
 
 <a id="frag-70474f47"></a>

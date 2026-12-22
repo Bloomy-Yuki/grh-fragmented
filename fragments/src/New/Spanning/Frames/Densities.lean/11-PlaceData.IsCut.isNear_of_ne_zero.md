@@ -43,17 +43,17 @@ content_hash: 470207b66687
 - [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`Gauge.hasMatrixSize_of_ne_zero`](14-Gauge.hasMatrixSize_of_ne_zero.md#frag-775c2206)
-- [`Gauge.formMajorant_sq_le_of_hasDeepVector`](../Gains.lean/10-Gauge.formMajorant_sq_le_of_hasDeepVector.md#frag-8ca5617c) · `src/New/Spanning/Frames/Gains.lean`
 - [`Gauge.leadingMinor_mem_ofSize_of_besselOrbitalIntegral_ne_zero`](12-Gauge.leadingMinor_mem_ofSize_of_besselOrbitalIntegral_ne_ze.md#frag-9efae15a)
+- [`Gauge.hasMatrixSize_of_ne_zero`](14-Gauge.hasMatrixSize_of_ne_zero.md#frag-775c2206)
 - [`Gauge.isPairingKernel_frameCorrelation`](16-Gauge.isPairingKernel_frameCorrelation.md#frag-f08aa4dc)
+- [`Gauge.formMajorant_sq_le_of_hasDeepVector`](../Gains.lean/10-Gauge.formMajorant_sq_le_of_hasDeepVector.md#frag-8ca5617c) · `src/New/Spanning/Frames/Gains.lean`
 <!-- /frag:links -->
 
 <a id="frag-9bb922c2"></a>
 ## 1 · `PlaceData.IsCut.isNear_of_ne_zero` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=95c50a27e461 noted=95c50a27e461 -->

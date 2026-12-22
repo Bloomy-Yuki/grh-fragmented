@@ -50,7 +50,7 @@ content_hash: 71703fe9902b
 ## 1 · `New.Rows.exists_unitary_mul_triangular_upperHalfPlane` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e24bf9467a32 noted=e24bf9467a32 -->

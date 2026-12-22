@@ -49,7 +49,7 @@ content_hash: c426b05d0805
 ## 1 · `formsMod_anti` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8c67ea1112c0 noted=8c67ea1112c0 -->

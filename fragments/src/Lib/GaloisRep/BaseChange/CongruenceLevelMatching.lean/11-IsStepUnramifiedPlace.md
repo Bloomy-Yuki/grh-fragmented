@@ -43,9 +43,9 @@ content_hash: 43c56c60aafc
 - [`localNorm`](../../../Adelic/Adeles/IdeleModulus.lean/25-localNorm.md#frag-c6bd3081) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 
 **Used by:**
-- [`isStepUnramifiedPlace_of_mem_placesAbove`](18-isStepUnramifiedPlace_of_mem_placesAbove.md#frag-2ea87b95)
-- [`IsStepUnramifiedPlace.of_star`](15-IsStepUnramifiedPlace.of_star.md#frag-40cd63f1)
 - [`IsStepUnramifiedAt`](12-IsStepUnramifiedAt.md#frag-50051b02)
+- [`IsStepUnramifiedPlace.of_star`](15-IsStepUnramifiedPlace.of_star.md#frag-40cd63f1)
+- [`isStepUnramifiedPlace_of_mem_placesAbove`](18-isStepUnramifiedPlace_of_mem_placesAbove.md#frag-2ea87b95)
 - [`eventually_mem_kerCompNorm`](20-eventually_mem_kerCompNorm.md#frag-af08b5bc)
 - [`exists_isBaseChangeLevel`](35-exists_isBaseChangeLevel.md#frag-b8ff369d)
 <!-- /frag:links -->
@@ -54,7 +54,7 @@ content_hash: 43c56c60aafc
 ## 1 · `IsStepUnramifiedPlace` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eaf225a5994f noted=eaf225a5994f -->

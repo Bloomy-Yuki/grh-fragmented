@@ -46,7 +46,7 @@ content_hash: 5abd7d3e18d8
 ## 1 · `prod_prod_comp_symm_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5c0ea810a4c5 noted=5c0ea810a4c5 -->

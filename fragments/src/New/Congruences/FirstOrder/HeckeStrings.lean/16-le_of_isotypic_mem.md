@@ -60,8 +60,8 @@ content_hash: d3e06b07f325
 - [`exists_isotypic_of_isSphericalOff`](../../../../Lib/GaloisRep/Main/AllRanks.lean/24-exists_isotypic_of_isSphericalOff.md#frag-9f6caeae) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 
 **Used by:**
-- [`IsLiftGenerator.typeProjection_eq_zero_or_mem_range`](../DenominatorBound.lean/23-IsLiftGenerator.typeProjection_eq_zero_or_mem_range.md#frag-1c1cbb4f) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`typeProjection_sub_starProjection_mem`](../DenominatorBound.lean/19-typeProjection_sub_starProjection_mem.md#frag-cf331387) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`IsLiftGenerator.typeProjection_eq_zero_or_mem_range`](../DenominatorBound.lean/23-IsLiftGenerator.typeProjection_eq_zero_or_mem_range.md#frag-1c1cbb4f) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-fc4efe39"></a>

@@ -52,7 +52,7 @@ content_hash: 9e4f2b2f41f1
 ## 1 · `exists_ne_zero_inv_mulVec_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e3c24fa96afb noted=e3c24fa96afb -->

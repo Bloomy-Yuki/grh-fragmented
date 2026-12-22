@@ -46,7 +46,7 @@ content_hash: 0edbf9e6ceab
 ## 1 · `_root_.Fin.rev_val_eq_rev_val_add_one_of_covBy` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2c70cc6cd868 noted=2c70cc6cd868 -->

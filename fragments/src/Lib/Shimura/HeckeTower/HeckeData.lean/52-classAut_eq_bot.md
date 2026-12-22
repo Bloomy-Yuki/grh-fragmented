@@ -45,15 +45,15 @@ content_hash: 5a5481691938
 - [`eq_one_of_reduceAt_eq_one`](51-eq_one_of_reduceAt_eq_one.md#frag-2e357541)
 
 **Used by:**
-- [`classAut_eq_bot_of_le_levelOf_chosenPlace`](../../../../New/UpperBound/Objects/LiftChains.lean/29-classAut_eq_bot_of_le_levelOf_chosenPlace.md#frag-d23b7e1c) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`New.GaloisRep.exists_eigenform_rank_one`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/03-New.GaloisRep.exists_eigenform_rank_one.md#frag-f687e888) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
+- [`classAut_eq_bot_of_le_levelOf_chosenPlace`](../../../../New/UpperBound/Objects/LiftChains.lean/29-classAut_eq_bot_of_le_levelOf_chosenPlace.md#frag-d23b7e1c) · `src/New/UpperBound/Objects/LiftChains.lean`
 <!-- /frag:links -->
 
 <a id="frag-fecd15b7"></a>
 ## 1 · `classAut_eq_bot` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=449c24d901d9 noted=449c24d901d9 -->

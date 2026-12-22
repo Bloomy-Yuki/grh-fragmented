@@ -59,8 +59,8 @@ content_hash: f923e1bb7b9f
 - [`isShort_deltaForm`](11-isShort_deltaForm.md#frag-7eb16a07)
 
 **Used by:**
-- [`span_isShort_eq_top`](49-span_isShort_eq_top.md#frag-3db16392)
 - [`span_isShort_eq_top_gridLevelForms`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/27-span_isShort_eq_top_gridLevelForms.md#frag-c89268e1) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`span_isShort_eq_top`](49-span_isShort_eq_top.md#frag-3db16392)
 <!-- /frag:links -->
 
 <a id="frag-0660759b"></a>

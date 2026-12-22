@@ -39,10 +39,10 @@ content_hash: 575b06df3de2
 - [`Hall`, `simClassOf`](02-SimClass-and-2-more.md#frag-875e0b31)
 
 **Used by:**
-- [`simClassOf_eq_of_equiv`, `exists_equiv_simClassOf_out`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-070f6819)
-- [`classInner_evalGL_prod`](44-classInner_evalGL_prod.md#frag-446b8249)
-- [`exists_eq_evalGL`](43-exists_eq_evalGL.md#frag-6aa1a909)
 - [`simClassOf_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/04-simClassOf_radicalHom.md#frag-ce230c13) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
+- [`simClassOf_eq_of_equiv`, `exists_equiv_simClassOf_out`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-070f6819)
+- [`exists_eq_evalGL`](43-exists_eq_evalGL.md#frag-6aa1a909)
+- [`classInner_evalGL_prod`](44-classInner_evalGL_prod.md#frag-446b8249)
 <!-- /frag:links -->
 
 <a id="frag-db3cd63d"></a>

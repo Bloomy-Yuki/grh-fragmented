@@ -54,12 +54,12 @@ content_hash: 05aa36a0a808
 - [`Space.mem_levelSpace_formRep_iff`](../RealConvolution.lean/08-Space.formRep_apply-and-2-more.md#frag-663415da) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 
 **Used by:**
-- [`gridLevelForms_eq_map_transposedChain`](../../../../New/Determinant/AuxiliaryForms/FirstPath.lean/09-gridLevelForms_eq_map_transposedChain.md#frag-1e34b3e0) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`trace_eq_of_isCuspidalAt`](../../TraceFormula/CuspidalComparison.lean/04-trace_eq_of_isCuspidalAt.md#frag-46bca3af) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
-- [`instance {V : Space D.E D.RowIndex s} : Module.Finite ℂ (D.…`](../../../../New/UpperBound/Objects/Rows.lean/28-instance-V-Space-D.E-D.RowIndex-s-Module.Finite-C-D.md#frag-65164805) · `src/New/UpperBound/Objects/Rows.lean`
-- [`exists_petersson_eq_diagonalPeriodForm`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/09-exists_petersson_eq_diagonalPeriodForm.md#frag-a37f9fd2) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`volume_mul_trace_eq`](../../TraceFormula/OrbitalUnfolding.lean/14-volume_mul_trace_eq.md#frag-d22fbce9) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`isForm_realConv`](36-isForm_realConv.md#frag-f69eaa89)
+- [`trace_eq_of_isCuspidalAt`](../../TraceFormula/CuspidalComparison.lean/04-trace_eq_of_isCuspidalAt.md#frag-46bca3af) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
+- [`volume_mul_trace_eq`](../../TraceFormula/OrbitalUnfolding.lean/14-volume_mul_trace_eq.md#frag-d22fbce9) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`gridLevelForms_eq_map_transposedChain`](../../../../New/Determinant/AuxiliaryForms/FirstPath.lean/09-gridLevelForms_eq_map_transposedChain.md#frag-1e34b3e0) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`exists_petersson_eq_diagonalPeriodForm`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/09-exists_petersson_eq_diagonalPeriodForm.md#frag-a37f9fd2) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`instance {V : Space D.E D.RowIndex s} : Module.Finite ℂ (D.…`](../../../../New/UpperBound/Objects/Rows.lean/28-instance-V-Space-D.E-D.RowIndex-s-Module.Finite-C-D.md#frag-65164805) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-aeadde18"></a>

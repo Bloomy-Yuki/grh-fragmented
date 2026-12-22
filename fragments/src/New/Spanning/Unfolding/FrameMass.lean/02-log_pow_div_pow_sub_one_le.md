@@ -40,8 +40,8 @@ content_hash: 466baaf888a5
 - [`k_pos`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-ddb2f02b) · `src/New/Reduction/Data/Magnitudes.lean`
 
 **Used by:**
-- [`prod_frameMass_mul_le`](16-prod_frameMass_mul_le.md#frag-f08ded0a)
 - [`abs_log_mainSecondMoment_div_identitySecondMoment_sub_le`](../FillingAdmissible.lean/24-abs_log_mainSecondMoment_div_identitySecondMoment_sub_le.md#frag-f46c6e45) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`prod_frameMass_mul_le`](16-prod_frameMass_mul_le.md#frag-f08ded0a)
 <!-- /frag:links -->
 
 <a id="frag-471b2409"></a>

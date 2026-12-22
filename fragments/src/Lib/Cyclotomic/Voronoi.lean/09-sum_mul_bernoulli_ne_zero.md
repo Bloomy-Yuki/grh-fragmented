@@ -47,7 +47,7 @@ content_hash: b1164849ab86
 ## 1 · `sum_mul_bernoulli_ne_zero` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a4ffdb7c30e8 noted=a4ffdb7c30e8 -->

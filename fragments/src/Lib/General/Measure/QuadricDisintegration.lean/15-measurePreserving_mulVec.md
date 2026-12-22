@@ -47,7 +47,7 @@ content_hash: 27a82be813e2
 ## 1 · `measurePreserving_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d2f176860de7 noted=d2f176860de7 -->

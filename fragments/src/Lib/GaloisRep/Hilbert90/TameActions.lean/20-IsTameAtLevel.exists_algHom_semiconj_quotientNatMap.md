@@ -44,15 +44,15 @@ content_hash: 805f6219583d
 - [`isTameAtLevel_quotientNatMap`](19-isTameAtLevel_quotientNatMap.md#frag-c2a36b5c)
 
 **Used by:**
-- [`IsTameAtLevel.exists_prod_range_pow_apply_eq`](29-IsTameAtLevel.exists_prod_range_pow_apply_eq.md#frag-c95d32ba)
 - [`IsTameAtLevel.hilbert90_gl`](26-IsTameAtLevel.hilbert90_gl.md#frag-f8ab4dd3)
+- [`IsTameAtLevel.exists_prod_range_pow_apply_eq`](29-IsTameAtLevel.exists_prod_range_pow_apply_eq.md#frag-c95d32ba)
 <!-- /frag:links -->
 
 <a id="frag-245f4557"></a>
 ## 1 · `IsTameAtLevel.exists_algHom_semiconj_quotientNatMap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b5ece0e5ca80 noted=b5ece0e5ca80 -->

@@ -39,34 +39,34 @@ content_hash: 33b252d55e5c
 - [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)
 
 **Used by:**
-- [`New.map_mem_orthogonal_filtration`](../HighestVectorsAndFiltration.lean/17-New.map_mem_orthogonal_filtration.md#frag-0396e9d3) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`HCParam.IsKHighest.filtration_le_of_word_mem`](../HighestVectorsAndFiltration.lean/07-HCParam.IsKHighest.filtration_le_of_word_mem.md#frag-29776ca5) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`HCParam.IsKHighest.finite_filtration`](../HighestVectorsAndFiltration.lean/08-HCParam.IsKHighest.finite_filtration.md#frag-7ca20b42) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`HCParam.IsKHighest.casimirK_bound_of_highest`](../HighestVectorsAndFiltration.lean/12-HCParam.IsKHighest.casimirK_bound_of_highest.md#frag-ee6f5209) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`GlModule.apply_mem_filtration_succ`](../HighestVectorsAndFiltration.lean/13-GlModule.apply_mem_filtration_succ.md#frag-0dceae58) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`HCParam.IsKHighest.norm_apply_le_mul_norm`](../HighestVectorsAndFiltration.lean/14-HCParam.IsKHighest.norm_apply_le_mul_norm.md#frag-0dd2cf8e) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`HCParam.IsKHighest.filtration_le_of_word_mem`](../HighestVectorsAndFiltration.lean/07-HCParam.IsKHighest.filtration_le_of_word_mem.md#frag-29776ca5) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`New.mem_orthogonal_filtration_of_casimirK`](../HighestVectorsAndFiltration.lean/22-New.mem_orthogonal_filtration_of_casimirK.md#frag-308db022) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`New.sum_norm_sq_le_sum_re_inner_lie`](../HighestVectorsAndFiltration.lean/18-New.sum_norm_sq_le_sum_re_inner_lie.md#frag-38257b06) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`filtration_mono`, `self_mem_filtration`, `E_mem_filtration_succ`](14-filtration_mono-and-2-more.md#frag-39557873)
-- [`HCParam.IsKHighest.coeffMap_eq_zero`](../HighestVectorsAndFiltration.lean/23-HCParam.IsKHighest.coeffMap_eq_zero.md#frag-41f386d2) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`casimirK_generatedModule`](18-casimirK_generatedModule.md#frag-429e2df5)
-- [`coeff_eq_dsCoeff_of_isKHighest`](../KernelFixes.lean/17-coeff_eq_dsCoeff_of_isKHighest.md#frag-4c2202a6) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`exists_isUnitaryCasimirGe_generatedModule`](../KernelFixes.lean/16-exists_isUnitaryCasimirGe_generatedModule.md#frag-4cc9eea1) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`generatedModule`](17-generatedModule.md#frag-51b47024)
+- [`HCParam.IsKHighest.norm_apply_le_of_mem_filtration`](../HighestVectorsAndFiltration.lean/15-HCParam.IsKHighest.norm_apply_le_of_mem_filtration.md#frag-b25a09e7) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`New.casimirKValue_lowestKType_add_le`](../HighestVectorsAndFiltration.lean/16-New.casimirKValue_lowestKType_add_le.md#frag-6ac98f1b) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`HCParam.IsKHighest.finite_filtration`](../HighestVectorsAndFiltration.lean/08-HCParam.IsKHighest.finite_filtration.md#frag-7ca20b42) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`New.map_mem_orthogonal_filtration`](../HighestVectorsAndFiltration.lean/17-New.map_mem_orthogonal_filtration.md#frag-0396e9d3) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`New.sum_norm_sq_le_sum_re_inner_lie`](../HighestVectorsAndFiltration.lean/18-New.sum_norm_sq_le_sum_re_inner_lie.md#frag-3ce6c4bf) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`New.IsDetectingFamily`](../HighestVectorsAndFiltration.lean/19-New.IsDetectingFamily.md#frag-f975009d) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`New.IsDetectingFamily.mul_E`](../HighestVectorsAndFiltration.lean/20-New.IsDetectingFamily.mul_E.md#frag-afb70bc4) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`New.exists_detecting_family`](../HighestVectorsAndFiltration.lean/21-New.exists_detecting_family.md#frag-d2b0ba5a) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`New.mem_orthogonal_filtration_of_casimirK`](../HighestVectorsAndFiltration.lean/22-New.mem_orthogonal_filtration_of_casimirK.md#frag-308db022) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`HCParam.IsKHighest.coeffMap_eq_zero`](../HighestVectorsAndFiltration.lean/23-HCParam.IsKHighest.coeffMap_eq_zero.md#frag-41f386d2) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`exists_isUnitaryCasimirGe_generatedModule`](../KernelFixes.lean/16-exists_isUnitaryCasimirGe_generatedModule.md#frag-4cc9eea1) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`coeff_eq_dsCoeff_of_isKHighest`](../KernelFixes.lean/17-coeff_eq_dsCoeff_of_isKHighest.md#frag-4c2202a6) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`filtration_mono`, `self_mem_filtration`, `E_mem_filtration_succ`](14-filtration_mono-and-2-more.md#frag-39557873)
 - [`E_mem_filtration`](15-E_mem_filtration.md#frag-8accc8f2)
 - [`casimirK_eq_smul_of_mem_filtration`](16-casimirK_eq_smul_of_mem_filtration.md#frag-9f42f50e)
-- [`New.IsDetectingFamily.mul_E`](../HighestVectorsAndFiltration.lean/20-New.IsDetectingFamily.mul_E.md#frag-afb70bc4) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`HCParam.IsKHighest.norm_apply_le_of_mem_filtration`](../HighestVectorsAndFiltration.lean/15-HCParam.IsKHighest.norm_apply_le_of_mem_filtration.md#frag-b25a09e7) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`New.exists_detecting_family`](../HighestVectorsAndFiltration.lean/21-New.exists_detecting_family.md#frag-d2b0ba5a) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`HCParam.IsKHighest.casimirK_bound_of_highest`](../HighestVectorsAndFiltration.lean/12-HCParam.IsKHighest.casimirK_bound_of_highest.md#frag-ee6f5209) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`New.IsDetectingFamily`](../HighestVectorsAndFiltration.lean/19-New.IsDetectingFamily.md#frag-f975009d) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`generatedModule`](17-generatedModule.md#frag-51b47024)
+- [`casimirK_generatedModule`](18-casimirK_generatedModule.md#frag-429e2df5)
 <!-- /frag:links -->
 
 <a id="frag-83b33b63"></a>
 ## 1 · `filtration` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1ba2a68f844c noted=1ba2a68f844c -->

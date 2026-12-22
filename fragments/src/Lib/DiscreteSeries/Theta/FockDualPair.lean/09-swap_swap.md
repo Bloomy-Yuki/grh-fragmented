@@ -40,19 +40,19 @@ content_hash: 40d77cccf77f
 
 **Used by:**
 - [`IsMatch.three_mul_sum_sq_sub`](../CasimirComparison.lean/10-IsMatch.three_mul_sum_sq_sub.md#frag-0261deae) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
-- [`IsMatch.swap`](28-IsMatch.swap.md#frag-0f805edf)
-- [`IsMatch.eval_matchingPoint_ne_zero`](../FockJointHarmonics.lean/26-IsMatch.eval_matchingPoint_ne_zero.md#frag-1c06834d) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
 - [`FockDualPair.IsMatchedPair.swap`](27-FockDualPair.IsMatchedPair.swap.md#frag-34e8f960)
+- [`IsMatch.swap`](28-IsMatch.swap.md#frag-0f805edf)
+- [`FockDualPair.IsJointHighest.swap`](29-FockDualPair.IsJointHighest.swap.md#frag-cbc507eb)
+- [`IsMatch.eval_matchingPoint_ne_zero`](../FockJointHarmonics.lean/26-IsMatch.eval_matchingPoint_ne_zero.md#frag-1c06834d) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
 - [`IsJointHarmonic.exists_eq_smul_of_column_weight`](../FockJointHarmonics.lean/29-IsJointHarmonic.exists_eq_smul_of_column_weight.md#frag-4c2610c8) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
 - [`swap`](../LocalCorrespondence.lean/20-swap.md#frag-cada4526) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`FockDualPair.IsJointHighest.swap`](29-FockDualPair.IsJointHighest.swap.md#frag-cbc507eb)
 <!-- /frag:links -->
 
 <a id="frag-23995e44"></a>
 ## 1 · `swap_swap` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1607027c15b4 noted=1607027c15b4 -->

@@ -38,15 +38,15 @@ content_hash: d9b3001cf1c2
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`IsCutOut.ncard_diff_leadingExponents_le`](15-IsCutOut.ncard_diff_leadingExponents_le.md#frag-d1fd1f46)
 - [`eq_map_and_flat_of_isCutOut`](17-eq_map_and_flat_of_isCutOut.md#frag-1c69b230)
-- [`IsCutOut.ncard_diff_leadingExponents_le`](15-IsCutOut.ncard_diff_leadingExponents_le.md#frag-33c2bff0)
 <!-- /frag:links -->
 
 <a id="frag-8b0c9a71"></a>
 ## 1 · `leadingExponents` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4f820777cba0 noted=4f820777cba0 -->

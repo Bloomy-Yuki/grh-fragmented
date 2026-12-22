@@ -56,7 +56,7 @@ content_hash: bbcae72390b6
 ## 1 · `dvd_dotProduct_of_spanning` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c52aca8227b0 noted=c52aca8227b0 -->

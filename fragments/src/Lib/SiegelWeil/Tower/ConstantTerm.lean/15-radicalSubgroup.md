@@ -41,20 +41,20 @@ content_hash: cf954ac32102
 - [`radicalPoint_hermitianPart`](12-radicalPoint_hermitianPart.md#frag-21d2103b)
 
 **Used by:**
-- [`radicalElement_mem_radicalSubgroup`, `mem_radicalSubgroup_iff`](16-mem_radicalSubgroup_iff-and-2-more.md#frag-02e297d5)
+- [`mem_radicalSubgroup_iff`, `radicalElement_mem_radicalSubgroup`](16-mem_radicalSubgroup_iff-and-2-more.md#frag-ccc0bcde)
 - [`radicalHomeomorph`, `radicalHaar`](17-radicalHomeomorph-and-1-more.md#frag-230ce00f)
-- [`lintegral_radicalHaar_conj_lineLevi`](20-lintegral_radicalHaar_conj_lineLevi.md#frag-58a4d4c1)
 - [`lintegral_radicalHaar`](19-lintegral_radicalHaar.md#frag-72df378c)
-- [`exists_integral_lineStabilizer`](31-exists_integral_lineStabilizer.md#frag-c94ff944)
-- [`isCocompact_lineStabilizer_subgroupOf`](30-isCocompact_lineStabilizer_subgroupOf.md#frag-d55e3e23)
+- [`lintegral_radicalHaar_conj_lineLevi`](20-lintegral_radicalHaar_conj_lineLevi.md#frag-58a4d4c1)
 - [`eq_one_of_levi_mem_radical`](21-eq_one_of_levi_mem_radical.md#frag-ef148f5d)
+- [`isCocompact_lineStabilizer_subgroupOf`](30-isCocompact_lineStabilizer_subgroupOf.md#frag-d55e3e23)
+- [`exists_integral_lineStabilizer`](31-exists_integral_lineStabilizer.md#frag-c94ff944)
 <!-- /frag:links -->
 
 <a id="frag-78d0b786"></a>
 ## 1 · `radicalSubgroup` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=229c50052a1c noted=229c50052a1c -->

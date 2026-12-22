@@ -40,15 +40,15 @@ content_hash: e5e8feaa10fe
 - [`liftGroupAlgebra`](25-liftGroupAlgebra.md#frag-4e745b03)
 
 **Used by:**
-- [`liftGroupAlgebra_mem_universalLevelAlgebra`](29-liftGroupAlgebra_mem_universalLevelAlgebra.md#frag-39cd84dc)
 - [`coe_principalRep_asAlgebraHom_apply`](27-coe_principalRep_asAlgebraHom_apply.md#frag-fac5ac96)
+- [`liftGroupAlgebra_mem_universalLevelAlgebra`](29-liftGroupAlgebra_mem_universalLevelAlgebra.md#frag-39cd84dc)
 <!-- /frag:links -->
 
 <a id="frag-501977cb"></a>
 ## 1 · `liftGroupAlgebra_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dba037dadf3e noted=dba037dadf3e -->

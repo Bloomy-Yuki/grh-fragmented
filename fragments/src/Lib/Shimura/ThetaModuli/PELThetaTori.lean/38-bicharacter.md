@@ -44,10 +44,10 @@ content_hash: 64e6963931b2
 - [`RealComplexForm.riemannPhase`](../../ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-88c21fe8) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
-- [`mem_lagrangian_of_bicharacter_sq`](40-mem_lagrangian_of_bicharacter_sq.md#frag-05f11103)
 - [`bicharacter_neg_eq_swap`](39-bicharacter_neg_eq_swap.md#frag-119bc2f7)
-- [`valuation_multiplier_mul_bicharacter_eq_one`, `code`](52-valuation_multiplier_mul_bicharacter_eq_one.md#frag-13176866)
-- [`thetaShift_thetaCoord`](50-thetaShift_thetaCoord.md#frag-47dab24c)
+- [`mem_lagrangian_of_bicharacter_sq`](40-mem_lagrangian_of_bicharacter_sq.md#frag-cdc36a4a)
+- [`thetaShift_thetaCoord`](50-thetaShift_thetaCoord.md#frag-ad568416)
+- [commands, `valuation_multiplier_mul_bicharacter_eq_one`](52-valuation_multiplier_mul_bicharacter_eq_one.md#frag-596bc2a5)
 - [`thetaShift_periodPoint_thetaProduct`](../../ThetaNormality/RiemannRelation.lean/07-thetaShift_periodPoint_thetaProduct.md#frag-56691a49) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 64e6963931b2
 ## 1 · `bicharacter` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bd7288d87bb0 noted=bd7288d87bb0 -->

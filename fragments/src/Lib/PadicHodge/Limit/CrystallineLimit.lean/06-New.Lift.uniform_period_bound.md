@@ -53,9 +53,9 @@ content_hash: 433d60437fcd
 - [`injective_Amax_BPlus`](../../PeriodRings/CrystallineRings.lean/25-injective_Amax_BPlus.md#frag-6e7accbc) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 
 **Used by:**
+- [`isCrystalline_of_trace_limit`](18-isCrystalline_of_trace_limit.md#frag-cc40d147)
 - [`New.Period.exists_uniform_trace_sum_eq_jump`](../TraceLimit.lean/06-New.Period.exists_uniform_trace_sum_eq_jump.md#frag-8689ac90) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`isKilledBy`](../TraceLimit.lean/25-isKilledBy.md#frag-89ffec65) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`isCrystalline_of_trace_limit`](18-isCrystalline_of_trace_limit.md#frag-cc40d147)
 <!-- /frag:links -->
 
 <a id="frag-fc8d2d58"></a>

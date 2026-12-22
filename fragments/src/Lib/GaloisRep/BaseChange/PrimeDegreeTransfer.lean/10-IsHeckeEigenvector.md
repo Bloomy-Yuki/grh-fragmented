@@ -40,15 +40,15 @@ content_hash: 0d5a41582d1d
 - [`levelSpace`, `heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
-- [`exists_isWeakBaseChange_of_matching`](28-exists_isWeakBaseChange_of_matching.md#frag-74c118c6)
 - [`exists_eigenvector_of_isTransferLevel`](27-exists_eigenvector_of_isTransferLevel.md#frag-fbf6a207)
+- [`exists_isWeakBaseChange_of_matching`](28-exists_isWeakBaseChange_of_matching.md#frag-74c118c6)
 <!-- /frag:links -->
 
 <a id="frag-07fb8756"></a>
 ## 1 · `IsHeckeEigenvector` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=25410f24f847 noted=25410f24f847 -->

@@ -47,7 +47,7 @@ content_hash: 05f34170482a
 ## 1 · `floorIndexEnum_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0873ea993907 noted=0873ea993907 -->

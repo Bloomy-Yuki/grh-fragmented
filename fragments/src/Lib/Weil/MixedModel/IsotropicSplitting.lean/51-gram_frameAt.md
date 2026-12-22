@@ -42,16 +42,16 @@ content_hash: f4c632275725
 - [`gram_invariant`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-66dc5145) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`adjoint_mulVec_finFrameVector`](../ZeroTerm.lean/13-adjoint_mulVec_finFrameVector.md#frag-6413ff46) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`exists_isAdapted_and_frame_eq`](53-exists_isAdapted_and_frame_eq.md#frag-6f9de384)
 - [`IsAdapted.inv_mul_mem_maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/11-IsAdapted.inv_mul_mem_maxCompact.md#frag-8ed051be) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [`exists_isAdapted_and_frame_eq`](53-exists_isAdapted_and_frame_eq.md#frag-6f9de384)
+- [`adjoint_mulVec_finFrameVector`](../ZeroTerm.lean/13-adjoint_mulVec_finFrameVector.md#frag-6413ff46) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-f65e4734"></a>
 ## 1 · `gram_frameAt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e2bfa21822d noted=7e2bfa21822d -->

@@ -47,8 +47,8 @@ content_hash: 9ffe110f38a5
 - [`toCycloField`](../../../Reduction/Data/FieldsAndPlaces.lean/17-toCycloField.md#frag-7873ba02) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`New.Selmer.mem_range_of_modEq_one`](../CrystallineDefect.lean/10-New.Selmer.mem_range_of_modEq_one.md#frag-67b97dd1) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 - [`New.Selmer.eventually_exists_lettersReadThick`](../CrystallineDefect.lean/09-New.Selmer.eventually_exists_lettersReadThick.md#frag-cc8b33ea) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
+- [`New.Selmer.mem_range_of_modEq_one`](../CrystallineDefect.lean/10-New.Selmer.mem_range_of_modEq_one.md#frag-67b97dd1) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 <!-- /frag:links -->
 
 <a id="frag-5b61c713"></a>

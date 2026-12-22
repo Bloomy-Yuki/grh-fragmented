@@ -42,24 +42,24 @@ content_hash: 9bbbb6768016
 - [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e) · `src/New/Spanning/Unfolding/Link.lean`
 
 **Used by:**
-- [`secondMoment_remainingTerms_le`](../../RemainingTerms/Sum.lean/23-secondMoment_remainingTerms_le.md#frag-100adf61) · `src/New/Spanning/RemainingTerms/Sum.lean`
-- [`linkSecondMoment_le_of_le_meetNorm`](../../RemainingTerms/Sum.lean/24-linkSecondMoment_le_of_le_meetNorm.md#frag-257a9e08) · `src/New/Spanning/RemainingTerms/Sum.lean`
-- [`CharsAgree.normOnePairOccursFrom_zero`](58-CharsAgree.normOnePairOccursFrom_zero.md#frag-3aa1ae36)
-- [`sqrt_secondMoment_compl_besselS_le`](../SquareExpansion.lean/33-sqrt_secondMoment_compl_besselS_le.md#frag-46e5c1db) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
-- [`_root_.New.NormOnePairOccursFrom.notMem_remainingTerms`](57-_root_.New.NormOnePairOccursFrom.notMem_remainingTerms.md#frag-5f759f59)
-- [`enorm_amplitudeSum_sq_le`](../../RemainingTerms/Sum.lean/22-enorm_amplitudeSum_sq_le.md#frag-6241eead) · `src/New/Spanning/RemainingTerms/Sum.lean`
-- [`AvoidsScalarCosets.amplitudeSum_compl_besselS_eq`](../SquareExpansion.lean/32-AvoidsScalarCosets.amplitudeSum_compl_besselS_eq.md#frag-8d5e49a4) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 - [`hasCellRank_cellRank_of_mem`](../../RemainingTerms/Size.lean/23-hasCellRank_cellRank_of_mem.md#frag-ab6cecda) · `src/New/Spanning/RemainingTerms/Size.lean`
-- [`mem_remainingTerms_iff`, `isStable_remainingTerms`](56-mem_remainingTerms_iff-and-2-more.md#frag-c740846a)
-- [`enorm_amplitudeSum_mul_le`](../../RemainingTerms/Sum.lean/21-enorm_amplitudeSum_mul_le.md#frag-df4bc5d8) · `src/New/Spanning/RemainingTerms/Sum.lean`
 - [`enorm_amplitudeSum_le_tsum_termSize`](../../RemainingTerms/Size.lean/24-enorm_amplitudeSum_le_tsum_termSize.md#frag-e5cc0be1) · `src/New/Spanning/RemainingTerms/Size.lean`
+- [`enorm_amplitudeSum_mul_le`](../../RemainingTerms/Sum.lean/21-enorm_amplitudeSum_mul_le.md#frag-df4bc5d8) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`enorm_amplitudeSum_sq_le`](../../RemainingTerms/Sum.lean/22-enorm_amplitudeSum_sq_le.md#frag-6241eead) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`secondMoment_remainingTerms_le`](../../RemainingTerms/Sum.lean/23-secondMoment_remainingTerms_le.md#frag-a277e49a) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`linkSecondMoment_le_of_le_meetNorm`](../../RemainingTerms/Sum.lean/24-linkSecondMoment_le_of_le_meetNorm.md#frag-257a9e08) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`AvoidsScalarCosets.amplitudeSum_compl_besselS_eq`](../SquareExpansion.lean/32-AvoidsScalarCosets.amplitudeSum_compl_besselS_eq.md#frag-aa4a502d) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`sqrt_secondMoment_compl_besselS_le`](../SquareExpansion.lean/33-sqrt_secondMoment_compl_besselS_le.md#frag-46e5c1db) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`mem_remainingTerms_iff`, `isStable_remainingTerms`](56-mem_remainingTerms_iff-and-2-more.md#frag-c740846a)
+- [`_root_.New.NormOnePairOccursFrom.notMem_remainingTerms`](57-_root_.New.NormOnePairOccursFrom.notMem_remainingTerms.md#frag-5f759f59)
+- [`CharsAgree.normOnePairOccursFrom_zero`](58-CharsAgree.normOnePairOccursFrom_zero.md#frag-3aa1ae36)
 <!-- /frag:links -->
 
 <a id="frag-ae04468b"></a>
 ## 1 · `remainingTerms` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=45f195a92039 noted=45f195a92039 -->

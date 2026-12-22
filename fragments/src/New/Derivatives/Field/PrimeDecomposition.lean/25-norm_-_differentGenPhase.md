@@ -48,7 +48,7 @@ content_hash: 6aae03e6351c
 ## 1 · `norm_Φ_differentGenPhase` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e54916bd420d noted=e54916bd420d -->

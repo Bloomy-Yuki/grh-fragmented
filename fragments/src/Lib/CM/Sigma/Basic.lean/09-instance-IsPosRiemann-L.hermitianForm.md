@@ -46,7 +46,7 @@ content_hash: 888f5961eafb
 ## 1 · `instance : IsPosRiemann L.hermitianForm` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aab26f48bcb6 noted=aab26f48bcb6 -->

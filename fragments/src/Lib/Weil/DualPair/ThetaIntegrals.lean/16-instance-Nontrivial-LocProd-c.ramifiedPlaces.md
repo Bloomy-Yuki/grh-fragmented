@@ -45,7 +45,7 @@ content_hash: 5a5c74281a07
 ## 1 · `instance : Nontrivial (LocProd 𝔠.ramifiedPlaces)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a4527901ef26 noted=a4527901ef26 -->

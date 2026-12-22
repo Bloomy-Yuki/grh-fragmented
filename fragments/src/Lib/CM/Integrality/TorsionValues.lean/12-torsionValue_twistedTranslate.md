@@ -50,7 +50,7 @@ content_hash: c2be1273303d
 ## 1 · `torsionValue_twistedTranslate` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8868cd262905 noted=8868cd262905 -->

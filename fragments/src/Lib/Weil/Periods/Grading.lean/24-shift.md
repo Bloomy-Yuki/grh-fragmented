@@ -39,27 +39,27 @@ content_hash: 7cb0f697e364
 - [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`unipotentChar`](../Equivariant.lean/17-unipotentChar.md#frag-00c140cc) · `src/Lib/Weil/Periods/Equivariant.lean`
-- [`shift_eq_smul_besselCharMatrix`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/07-shift_eq_smul_besselCharMatrix.md#frag-2042e24d) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`hasLeftInv_submatrix_of_survives`](../BesselIntegral.lean/18-hasLeftInv_submatrix_of_survives.md#frag-40e72fe4) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`unipotentChar_of_mem_Gamma`](../Equivariant.lean/20-unipotentChar_of_mem_Gamma.md#frag-689a4046) · `src/Lib/Weil/Periods/Equivariant.lean`
-- [`stringMap_mul_formAdjoint_stringMap_eq_shift`](55-stringMap_mul_formAdjoint_stringMap_eq_shift.md#frag-73b42606)
+- [`shift_apply_eq_zero`](../Equivariant.lean/13-shift_apply_eq_zero.md#frag-b44978df) · `src/Lib/Weil/Periods/Equivariant.lean`
 - [`trace_shift_mul`](../Equivariant.lean/14-trace_shift_mul.md#frag-846d46a1) · `src/Lib/Weil/Periods/Equivariant.lean`
-- [`besselChar_eq_unipotentChar`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/08-besselChar_eq_unipotentChar.md#frag-8668b8b2) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`formAdjoint_stringMap_mul_stringMap`](56-formAdjoint_stringMap_mul_stringMap.md#frag-903d7b44)
-- [`shift_apply_eq_zero`](../Equivariant.lean/13-shift_apply_eq_zero.md#frag-9d8fd114) · `src/Lib/Weil/Periods/Equivariant.lean`
-- [`formAdjoint_stringMap_mul_stringMap_eq_shift`](54-formAdjoint_stringMap_mul_stringMap_eq_shift.md#frag-9fa1fa4b)
-- [`unipotentChar_mul`](../Equivariant.lean/19-unipotentChar_mul.md#frag-b19194be) · `src/Lib/Weil/Periods/Equivariant.lean`
-- [`shift_mulVec_stringPower`](../StringPowers.lean/05-shift_mulVec_stringPower.md#frag-d09abcac) · `src/Lib/Weil/Periods/StringPowers.lean`
 - [`commute_shift_ratCoordMatrix_inclX`](../Equivariant.lean/15-commute_shift_ratCoordMatrix_inclX.md#frag-f20ed78c) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`unipotentChar`](../Equivariant.lean/17-unipotentChar.md#frag-00c140cc) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`unipotentChar_mul`](../Equivariant.lean/19-unipotentChar_mul.md#frag-b19194be) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`unipotentChar_of_mem_Gamma`](../Equivariant.lean/20-unipotentChar_of_mem_Gamma.md#frag-689a4046) · `src/Lib/Weil/Periods/Equivariant.lean`
 - [`unipotentChar_conj`](../Equivariant.lean/21-unipotentChar_conj.md#frag-fd63eb71) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`formAdjoint_stringMap_mul_stringMap_eq_shift`](54-formAdjoint_stringMap_mul_stringMap_eq_shift.md#frag-9fa1fa4b)
+- [`stringMap_mul_formAdjoint_stringMap_eq_shift`](55-stringMap_mul_formAdjoint_stringMap_eq_shift.md#frag-b0ac8325)
+- [`formAdjoint_stringMap_mul_stringMap`](56-formAdjoint_stringMap_mul_stringMap.md#frag-903d7b44)
+- [`shift_mulVec_stringPower`](../StringPowers.lean/05-shift_mulVec_stringPower.md#frag-d09abcac) · `src/Lib/Weil/Periods/StringPowers.lean`
+- [`shift_eq_smul_besselCharMatrix`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/07-shift_eq_smul_besselCharMatrix.md#frag-2042e24d) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`besselChar_eq_unipotentChar`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/08-besselChar_eq_unipotentChar.md#frag-8668b8b2) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-eafc9104"></a>
 ## 1 · `shift` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=96cbcc03957c noted=96cbcc03957c -->

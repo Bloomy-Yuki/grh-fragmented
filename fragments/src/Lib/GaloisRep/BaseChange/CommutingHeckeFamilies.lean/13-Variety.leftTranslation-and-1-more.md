@@ -40,16 +40,16 @@ content_hash: ed9c60bae7db
 - [`cosetFn`](../../../Shimura/HeckeTower/HeckeData.lean/04-cosetFn.md#frag-e8c5cfe4) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 
 **Used by:**
-- [`isHeckeStableAt_biInvariantPairs`](../StepMatchingPairs.lean/15-isHeckeStableAt_biInvariantPairs.md#frag-02ab2200) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
-- [`IsHeckeFunctionRelation`](20-IsHeckeFunctionRelation.md#frag-4164def0)
 - [`IsOperatorOf.heckeFun_mul`](15-IsOperatorOf.heckeFun_mul.md#frag-824df982)
-- [`IsBiInvariantAt`](../StepMatchingPairs.lean/11-otherConjugates-and-1-more.md#frag-8a7536fe) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`IsHeckeFunctionRelation`](20-IsHeckeFunctionRelation.md#frag-4164def0)
 - [`exists_isHeckeFunctionRelation`](22-exists_isHeckeFunctionRelation.md#frag-958cca0b)
-- [`isMatchingPairAbove_of_mem_biInvariantPairs`](../StepMatchingPairs.lean/14-isMatchingPairAbove_of_mem_biInvariantPairs.md#frag-9b6968b5) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`IsHeckeStableAt`](../StepMatchingPairs.lean/04-IsHeckeStableAt.md#frag-ba2621ab) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`IsBiInvariantAt`](../StepMatchingPairs.lean/11-otherConjugates-and-1-more.md#frag-8a7536fe) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`isMatchingPairAbove_of_mem_biInvariantPairs`](../StepMatchingPairs.lean/14-isMatchingPairAbove_of_mem_biInvariantPairs.md#frag-9b6968b5) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`isHeckeStableAt_biInvariantPairs`](../StepMatchingPairs.lean/15-isHeckeStableAt_biInvariantPairs.md#frag-02ab2200) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`exists_isHeckeStableMatching`](../StepMatchingPairs.lean/16-exists_isHeckeStableMatching.md#frag-de55345c) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
-- [`New.twisted_trace_identity`](../TwistedTraceIdentity.lean/24-New.twisted_trace_identity.md#frag-4bcdda4f) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 - [`New.Space.isSampleTotal_twisted_trace`](../TwistedTraceIdentity.lean/08-New.Space.isSampleTotal_twisted_trace.md#frag-ffd2734e) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`New.twisted_trace_identity`](../TwistedTraceIdentity.lean/24-New.twisted_trace_identity.md#frag-4bcdda4f) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-c53b6257"></a>

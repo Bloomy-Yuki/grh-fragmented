@@ -43,11 +43,11 @@ content_hash: 0f484ab41e0e
 - [`upsilon_eq_atUniformizer_zpow`](../../../Adelic/Adeles/LocalFactors.lean/08-upsilon_eq_atUniformizer_zpow.md#frag-21fd9e6e) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
 **Used by:**
-- [`descentsVanish_add_planes`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/16-descentsVanish_add_planes.md#frag-4b484378) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
-- [`New.SiegelWeil.exists_zeroTerm_transferPoint_eq`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/36-New.SiegelWeil.exists_zeroTerm_transferPoint_eq.md#frag-6a91f151) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`isLabelledAt_avatar`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/12-isLabelledAt_avatar.md#frag-86861f8d) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`spaceChar_div_sqrt_ideleAbs_pow`](../../../Weil/Unramified/HeckeTransfer.lean/12-spaceChar_div_sqrt_ideleAbs_pow.md#frag-c0dbbdc7) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`charUnramifiedAt_toAlgebraic`](10-charUnramifiedAt_toAlgebraic.md#frag-d3f6aad4)
+- [`New.SiegelWeil.exists_zeroTerm_transferPoint_eq`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/36-New.SiegelWeil.exists_zeroTerm_transferPoint_eq.md#frag-6a91f151) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`spaceChar_div_sqrt_ideleAbs_pow`](../../../Weil/Unramified/HeckeTransfer.lean/12-spaceChar_div_sqrt_ideleAbs_pow.md#frag-c0dbbdc7) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`isLabelledAt_avatar`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/12-isLabelledAt_avatar.md#frag-86861f8d) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`descentsVanish_add_planes`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/16-descentsVanish_add_planes.md#frag-4b484378) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`detCharAt_inclGL`](../../../../New/UpperBound/Objects/Columns.lean/18-detCharAt_inclGL.md#frag-fa91b482) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 0f484ab41e0e
 ## 1 · `WeilData.charUnramifiedAt_upsilon` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e588a23f539f noted=e588a23f539f -->

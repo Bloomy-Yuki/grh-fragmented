@@ -39,8 +39,8 @@ content_hash: 415515ded123
 - [`congruenceGL`](../../../General/Groups/CongruenceSubgroups.lean/17-congruenceGL.md#frag-b2f99b50) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`eventually_localCongruence_subset`](../../../Weil/Unramified/HeckeGL.lean/06-eventually_localCongruence_subset.md#frag-39a839ff) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`New.exists_congruenceGL_subset`](../CongruenceLevels.lean/02-New.exists_congruenceGL_subset.md#frag-f79ac16d) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`eventually_localCongruence_subset`](../../../Weil/Unramified/HeckeGL.lean/06-eventually_localCongruence_subset.md#frag-39a839ff) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 <!-- /frag:links -->
 
 <a id="frag-0c299e3a"></a>

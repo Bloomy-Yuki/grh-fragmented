@@ -38,15 +38,16 @@ content_hash: 466345ccd9de
 **Depends on:**
 - [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/README.md)
+- [`src/New/OneLift/TestedForms.lean`](../../../OneLift/TestedForms.lean/README.md)
+- [`src/New/Reduction/Lattices/Heights.lean`](../../../Reduction/Lattices/Heights.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-0f4aedcb"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=117e4f92baee noted=117e4f92baee -->
@@ -59,10 +60,7 @@ import New.Reduction.Lattices.Heights
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-4e411f03"></a>

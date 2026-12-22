@@ -46,8 +46,8 @@ content_hash: d1572fdd4302
 **Used by:**
 - [`exists_isOfFinOrder_finHeisenbergOp_eq_smul_rho`, `finHeisenbergOp_eq_rho_of_dotProduct_self_eq_zero`](../VacuumProjections.lean/04-dataInner_finHeisenbergOp-and-4-more.md#frag-0d9d2977) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`exists_arrowProduct_eq_smul_finHeisenbergOp`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/12-exists_arrowProduct_eq_smul_finHeisenbergOp.md#frag-7232ba96) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`semichar_eq_one_of_smul_eq`](../../../../New/UpperBound/Seesaw/NeighbourVacuum.lean/05-semichar_eq_one_of_smul_eq.md#frag-05071915) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
 - [`exists_semichar_finiteImage_eq_neg_one_zpow`](../ThetaDictionary.lean/28-exists_semichar_finiteImage_eq_neg_one_zpow.md#frag-45c4f249) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`semichar_eq_one_of_smul_eq`](../../../../New/UpperBound/Seesaw/NeighbourVacuum.lean/05-semichar_eq_one_of_smul_eq.md#frag-05071915) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
 <!-- /frag:links -->
 
 <a id="frag-bea6c7f6"></a>

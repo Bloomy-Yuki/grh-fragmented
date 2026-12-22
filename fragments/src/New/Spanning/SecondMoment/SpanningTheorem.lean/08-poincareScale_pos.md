@@ -49,7 +49,7 @@ content_hash: 16d5c3dead2e
 ## 1 · `poincareScale_pos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7c8306927fce noted=7c8306927fce -->

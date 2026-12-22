@@ -49,7 +49,7 @@ content_hash: 31792e2ce6ca
 ## 1 · `norm_apply_le_frameLength` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9d92527c6ed4 noted=9d92527c6ed4 -->

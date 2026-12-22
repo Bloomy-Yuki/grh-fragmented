@@ -65,7 +65,7 @@
 | 53 | [Short theorems: `q_eq_pow_lcm_of_inert`, `chiK_eq_one_of_modEq_one`, `not_dvd_q₁_mul_d_of_modEq_one`, `frobElem_eq_one`](53-q_eq_pow_lcm_of_inert-and-3-more.md) | theorems | 939–964 | — | — | ⬜ | *not described yet* |
 | 54 | [`smul_ne_star`](54-smul_ne_star.md) | lemma | 967–980 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ValuationSubrings.lean](../../../../Lib/ClassField/Places/ValuationSubrings.lean/README.md) · [FieldsAndPlaces.lean](../../../Reduction/Data/FieldsAndPlaces.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Places/ValuationSubrings.lean`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/README.md) · [`src/New/Reduction/Data/FieldsAndPlaces.lean`](../../../Reduction/Data/FieldsAndPlaces.lean/README.md)
 
-**Used by files:** [WeilData.lean](../WeilData.lean/README.md)
+**Used by files:** [`src/New/Derivatives/Field/WeilData.lean`](../WeilData.lean/README.md)
 <!-- /frag:index -->

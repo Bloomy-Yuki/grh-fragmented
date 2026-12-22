@@ -48,7 +48,7 @@ content_hash: 0535384bbdff
 ## 1 · `New.HasWeightNormSqLeIf.prod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f9168a020e1d noted=f9168a020e1d -->

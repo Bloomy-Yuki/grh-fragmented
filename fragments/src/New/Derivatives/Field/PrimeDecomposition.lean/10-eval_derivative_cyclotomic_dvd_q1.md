@@ -41,9 +41,9 @@ content_hash: c393f3c9bc90
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`relDifferentGen_dvd_q₁`](17-relDifferentGen_dvd_q1-and-5-more.md#frag-d7133f5c)
 - [`span_derivative_cyclotomic_dvd_differentIdeal`](12-span_derivative_cyclotomic_dvd_differentIdeal.md#frag-db844a90)
 - [`relDifferent_spec`](15-relDifferent_spec.md#frag-e90044ac)
+- [`relDifferentGen_dvd_q₁`](17-relDifferentGen_dvd_q1-and-5-more.md#frag-d7133f5c)
 <!-- /frag:links -->
 
 <a id="frag-a9a5b5fe"></a>

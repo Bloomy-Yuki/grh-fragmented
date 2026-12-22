@@ -45,17 +45,17 @@ content_hash: 01b792d1c329
 - [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`re_coeff_one_sub_goodIdempotentAbove_le`](14-re_coeff_one_sub_goodIdempotentAbove_le.md#frag-1d0b26f1)
-- [`levelRepresentation_goodIdempotentAbove_eq`](13-levelRepresentation_goodIdempotentAbove_eq.md#frag-b5b411c1)
-- [`bad_types_rare`](15-bad_types_rare.md#frag-bdc2419c)
 - [`isCentralProj_goodIdempotentAbove`](12-isCentralProj_goodIdempotentAbove.md#frag-ce3455b0)
+- [`levelRepresentation_goodIdempotentAbove_eq`](13-levelRepresentation_goodIdempotentAbove_eq.md#frag-c86aba5f)
+- [`re_coeff_one_sub_goodIdempotentAbove_le`](14-re_coeff_one_sub_goodIdempotentAbove_le.md#frag-1d0b26f1)
+- [`bad_types_rare`](15-bad_types_rare.md#frag-bdc2419c)
 <!-- /frag:links -->
 
 <a id="frag-1505a918"></a>
 ## 1 · `goodIdempotentAbove` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=77ad805e838c noted=77ad805e838c -->

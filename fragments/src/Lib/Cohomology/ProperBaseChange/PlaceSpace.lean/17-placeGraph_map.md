@@ -42,8 +42,8 @@ content_hash: efb781c480ed
 - [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-6002022a)
 
 **Used by:**
-- [`placesFiniteOn`](19-placesFiniteOn.md#frag-2e4e7c49)
 - [`killingPlaces`](18-killingPlaces-and-1-more.md#frag-52a01d1e)
+- [`placesFiniteOn`](19-placesFiniteOn.md#frag-2e4e7c49)
 - [`New.Variety.ResiduePlace.valueMap`](../Theorem.lean/06-New.Variety.ResiduePlace.valueMap.md#frag-96fe71b6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: efb781c480ed
 ## 1 · `placeGraph_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=403f708ef675 noted=403f708ef675 -->

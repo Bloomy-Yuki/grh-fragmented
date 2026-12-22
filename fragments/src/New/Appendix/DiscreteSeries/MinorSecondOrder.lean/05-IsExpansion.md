@@ -38,18 +38,18 @@ content_hash: ff290cdf7af4
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_expMinor_eq_cexp`](13-exists_expMinor_eq_cexp.md#frag-049ade74)
-- [`IsExpansion.norm_le`, `IsExpansion.nonneg`](06-IsExpansion.nonneg-and-1-more.md#frag-31543f3f)
-- [`IsExpansion.exists_det_one_add_mul_eq_exp`](09-IsExpansion.exists_det_one_add_mul_eq_exp.md#frag-b636f189)
-- [`IsExpansion.mul`](08-IsExpansion.mul.md#frag-b9f381f6)
+- [`IsExpansion.nonneg`, `IsExpansion.norm_le`](06-IsExpansion.nonneg-and-1-more.md#frag-41061487)
 - [`isExpansion_exp`](07-isExpansion_exp.md#frag-f35bffe0)
+- [`IsExpansion.mul`](08-IsExpansion.mul.md#frag-b9f381f6)
+- [`IsExpansion.exists_det_one_add_mul_eq_exp`](09-IsExpansion.exists_det_one_add_mul_eq_exp.md#frag-b636f189)
+- [`exists_expMinor_eq_cexp`](13-exists_expMinor_eq_cexp.md#frag-049ade74)
 <!-- /frag:links -->
 
 <a id="frag-bfcc5a4d"></a>
 ## 1 · `IsExpansion` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9cf9e8235480 noted=9cf9e8235480 -->

@@ -48,7 +48,7 @@ content_hash: 651200430cef
 ## 1 · `rank_aeval_eq_natDegree` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=df5bb0132423 noted=df5bb0132423 -->

@@ -40,11 +40,11 @@ content_hash: ac45a29abbe6
 
 **Used by:**
 - [`kisinLoc_induction`](../../../../New/Congruences/Lifting/ExponentLattices.lean/16-kisinLoc_induction.md#frag-2cb59156) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`mem_saturateBy_powers_of_mem_withOrders`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/13-mem_saturateBy_powers_of_mem_withOrders.md#frag-7c63893c) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`galMonoid_smul_mem_kisinLocAinf`](../../../../New/Congruences/Lifting/ExponentLattices.lean/21-galMonoid_smul_mem_kisinLocAinf.md#frag-b03fc2d3) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`kisinLocAinf_le_fracSpan`](../../../../New/Congruences/Lifting/ExponentLattices.lean/32-prod_frobEUnit_zpow_smul_mem_kisinLoc_iff-and-1-more.md#frag-e2f5f289) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`span_kisinLoc`](../../../../New/Congruences/Lifting/ExponentLattices.lean/41-span_kisinLoc.md#frag-d0e32e72) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`apply_phi_pow_succ_smul_mem_hodgeFil_zero`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/10-apply_phi_pow_succ_smul_mem_hodgeFil_zero.md#frag-d6eb31ae) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`kisinLocAinf_le_fracSpan`](../../../../New/Congruences/Lifting/ExponentLattices.lean/32-prod_frobEUnit_zpow_smul_mem_kisinLoc_iff-and-1-more.md#frag-e2f5f289) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`mem_saturateBy_powers_of_mem_withOrders`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/13-mem_saturateBy_powers_of_mem_withOrders.md#frag-7c63893c) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 <!-- /frag:links -->
 
 <a id="frag-79318b68"></a>

@@ -41,9 +41,9 @@ content_hash: 6185f9a50c6b
 - [`hodgeTateMaps`](../Basic.lean/11-hodgeTateMaps.md#frag-2b075868) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`jump_twist_cyclotomicGp`](22-jump_twist_cyclotomicGp.md#frag-06dbef43)
-- [`jump_eq_jump_one_of_period`](../../Characters.lean/31-jump_eq_jump_one_of_period.md#frag-a145b33f) · `src/Lib/PadicHodge/Characters.lean`
 - [`jump_twist`](../../Characters.lean/16-jump_twist.md#frag-e7163aa1) · `src/Lib/PadicHodge/Characters.lean`
+- [`jump_eq_jump_one_of_period`](../../Characters.lean/31-jump_eq_jump_one_of_period.md#frag-a145b33f) · `src/Lib/PadicHodge/Characters.lean`
+- [`jump_twist_cyclotomicGp`](22-jump_twist_cyclotomicGp.md#frag-06dbef43)
 <!-- /frag:links -->
 
 <a id="frag-8bdee6c2"></a>

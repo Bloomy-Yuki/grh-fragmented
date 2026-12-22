@@ -41,18 +41,18 @@ content_hash: a35cc58f14d1
 - [`reprMap`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-2e386cb7) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`one_tmul_eq_zero_of_tensorPush`](17-one_tmul_eq_zero_of_tensorPush.md#frag-034f5b4f)
+- [`one_tmul_eq_zero_of_tensorPush`](17-one_tmul_eq_zero_of_tensorPush.md#frag-c96534dc)
+- [`exists_tensorPush_ne_zero_of_isChain`](19-exists_tensorPush_ne_zero_of_isChain.md#frag-b9816f77)
+- [`faithfullyFlat_descent`](23-faithfullyFlat_descent.md#frag-565cf2a5)
 - [`exists_tensorPush_ne_zero_and_dvd_total`](25-exists_tensorPush_ne_zero_and_dvd_total.md#frag-2d844634)
 - [`isCover_reprMap_of_forall_subsingleton`](26-isCover_reprMap_of_forall_subsingleton.md#frag-3e23e50a)
-- [`faithfullyFlat_descent`](23-faithfullyFlat_descent.md#frag-565cf2a5)
-- [`exists_tensorPush_ne_zero_of_isChain`](19-exists_tensorPush_ne_zero_of_isChain.md#frag-b9816f77)
 <!-- /frag:links -->
 
 <a id="frag-a60fdcda"></a>
 ## 1 · `relFreeAbOfHom` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=661125d6be9b noted=661125d6be9b -->

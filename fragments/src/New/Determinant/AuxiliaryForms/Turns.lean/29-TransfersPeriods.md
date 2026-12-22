@@ -47,11 +47,11 @@ content_hash: bf9005253d5b
 - [`IsProportional`](../PathData.lean/48-IsProportional.md#frag-8cc42427) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
-- [`exists_transfersPeriods_of_turn`](../DiagonalTurns.lean/28-exists_transfersPeriods_of_turn.md#frag-04589cb7) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`TransfersPeriods.trans`](31-TransfersPeriods.trans.md#frag-52d5179c)
-- [`TransfersPeriods.refl`, `TransfersPeriods.mono`](30-TransfersPeriods.refl-and-1-more.md#frag-80c62d9b)
 - [`exists_transfersPeriods_diagonal`](../DiagonalTurns.lean/27-exists_transfersPeriods_diagonal.md#frag-96f4b73b) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`exists_transfersPeriods_of_turn`](../DiagonalTurns.lean/28-exists_transfersPeriods_of_turn.md#frag-04589cb7) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`exists_transfersPeriods_first_last`](../DiagonalTurns.lean/29-exists_transfersPeriods_first_last.md#frag-a54ac854) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`TransfersPeriods.refl`, `TransfersPeriods.mono`](30-TransfersPeriods.refl-and-1-more.md#frag-80c62d9b)
+- [`TransfersPeriods.trans`](31-TransfersPeriods.trans.md#frag-52d5179c)
 - [`exists_transfersPeriods_off_diagonal`](36-exists_transfersPeriods_off_diagonal.md#frag-e7a86eb4)
 <!-- /frag:links -->
 
@@ -59,7 +59,7 @@ content_hash: bf9005253d5b
 ## 1 · `TransfersPeriods` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=895d4c347d9e noted=895d4c347d9e -->

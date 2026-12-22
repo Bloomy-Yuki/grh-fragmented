@@ -46,7 +46,7 @@ content_hash: 07246c6c439d
 ## 1 · `surjective_map_homogeneous` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=02d590cf2e90 noted=02d590cf2e90 -->

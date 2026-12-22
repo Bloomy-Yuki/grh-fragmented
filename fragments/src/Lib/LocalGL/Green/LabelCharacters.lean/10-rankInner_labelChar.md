@@ -54,8 +54,8 @@ content_hash: 3e725dc23827
 **Used by:**
 - [`IsLabel.isIrreducibleChar_labelChar`](11-IsLabel.isIrreducibleChar_labelChar.md#frag-30bd3882)
 - [`labelIdem_orthogonal`](15-labelIdem_orthogonal.md#frag-3826d885)
-- [`lift_labelChar_of_not_isRoot_one`](../../Shintani/LiftingGreenCharacters.lean/19-lift_labelChar_of_not_isRoot_one.md#frag-6a78e718) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`rankInner_greenCuspidal_mulMoebius_brauerLift`](../../Shintani/LiftingGreenCharacters.lean/14-rankInner_greenCuspidal_mulMoebius_brauerLift.md#frag-9138d829) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`lift_labelChar_of_not_isRoot_one`](../../Shintani/LiftingGreenCharacters.lean/19-lift_labelChar_of_not_isRoot_one.md#frag-6a78e718) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-c67eaa35"></a>

@@ -53,7 +53,7 @@ content_hash: 82266666697f
 ## 1 · `jetSeries_eq_prod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dcfe24ebfae2 noted=dcfe24ebfae2 -->

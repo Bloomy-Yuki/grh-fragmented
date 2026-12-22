@@ -35,16 +35,18 @@ content_hash: 406722e3bc40
 <!-- frag:links -->
 **Source:** [`src/New/Derivatives/FormalGroup/ThetaProducts.lean` L2–52](../../../../../../src/New/Derivatives/FormalGroup/ThetaProducts.lean#L2-L52) · **File overview:** [ThetaProducts.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Derivatives/Divisibility/NormalForm.lean`](../../Divisibility/NormalForm.lean/README.md)
+- [`src/New/Derivatives/FormalGroup/Exponent.lean`](../Exponent.lean/README.md)
+- [`src/New/Derivatives/FormalGroup/Resolution.lean`](../Resolution.lean/README.md)
+- [`src/New/Derivatives/Vacuum/TightFrames.lean`](../../Vacuum/TightFrames.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-74c554c4"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=393ed59feef0 noted=393ed59feef0 -->
@@ -58,10 +60,7 @@ import New.Derivatives.Vacuum.TightFrames
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-a390ca6e"></a>

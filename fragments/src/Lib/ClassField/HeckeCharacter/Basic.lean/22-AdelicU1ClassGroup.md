@@ -41,15 +41,15 @@ content_hash: 4ab6e6a26a62
 - [`integralU1`](10-integralU1.md#frag-a74fce16)
 
 **Used by:**
-- [`finite_tameChars`](40-finite_tameChars.md#frag-e92e16d2)
 - [`exists_hasWeight`](35-exists_hasWeight.md#frag-fe8fcd18)
+- [`finite_tameChars`](40-finite_tameChars.md#frag-e92e16d2)
 <!-- /frag:links -->
 
 <a id="frag-7ef324da"></a>
 ## 1 · `AdelicU1ClassGroup` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0a11810edb51 noted=0a11810edb51 -->

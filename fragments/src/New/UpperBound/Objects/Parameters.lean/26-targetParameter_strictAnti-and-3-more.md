@@ -49,12 +49,12 @@ content_hash: 4df04e31ecbb
 
 **Used by:**
 - [`targetParameter_sub_mem_Icc`](../../../Spanning/Unfolding/FillingAdmissible.lean/10-targetParameter_sub_mem_Icc.md#frag-1c8ad671) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`card_stem_gridCentres`](31-gridBlocks_succ_left-and-4-more.md#frag-6eab991f)
 - [`gridParam_injective`](37-gridParam_injective.md#frag-1eefeb24)
 - [`paramW_lt_iff`](../Rows.lean/33-paramW_lt_iff.md#frag-37990e36) · `src/New/UpperBound/Objects/Rows.lean`
-- [`card_stem_gridCentres`](31-gridBlocks_succ_left-and-4-more.md#frag-6eab991f)
 - [`hcParameter_descentPair`](../Rows.lean/36-hcParameter_descentPair.md#frag-8b403a57) · `src/New/UpperBound/Objects/Rows.lean`
-- [`two_mul_gap_le_abs_gridParam_sub`](39-two_mul_gap_le_abs_gridParam_sub.md#frag-08fd38de)
 - [`isSeparated_gridCentres`](32-isSeparated_gridCentres.md#frag-cf2f4c05)
+- [`two_mul_gap_le_abs_gridParam_sub`](39-two_mul_gap_le_abs_gridParam_sub.md#frag-08fd38de)
 - [`gridSigns_eq_mul_sign`](41-gridSigns_eq_mul_sign.md#frag-f7fe1177)
 - [`gap_le_abs_targetParameter_sub`](35-gap_le_abs_targetParameter_sub.md#frag-d2aeebd2)
 <!-- /frag:links -->

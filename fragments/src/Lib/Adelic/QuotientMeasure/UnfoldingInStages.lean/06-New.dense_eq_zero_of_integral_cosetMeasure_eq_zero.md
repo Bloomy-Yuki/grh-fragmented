@@ -50,7 +50,7 @@ content_hash: d16d3adbf6ab
 ## 1 · `New.dense_eq_zero_of_integral_cosetMeasure_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bca26cdb0dec noted=bca26cdb0dec -->

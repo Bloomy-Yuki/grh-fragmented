@@ -49,7 +49,7 @@ content_hash: 5fb9e9a74b02
 ## 1 · `isShortExact_submodule` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd77251907ad noted=fd77251907ad -->

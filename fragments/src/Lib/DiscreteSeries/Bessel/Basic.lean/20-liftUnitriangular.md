@@ -45,11 +45,11 @@ content_hash: b30d2d97fd84
 - [`mul_mul_eq_of_mul_eq`, `J₁_eq`, `inclMatrix_gram_mul_eq_zero`, `inclMatrix_gram_mul_eq_self`](16-inclMatrix_gram_eq_zero-and-6-more.md#frag-aa7c0f1c)
 
 **Used by:**
-- [`_root_.New.Shape.besselHaar`](30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768)
-- [`liftUnitriangular_mem_besselU`](25-liftUnitriangular_mem_besselU.md#frag-1f4eac22)
-- [`continuous_liftUnitriangular`](../UnipotentHaarMeasure.lean/08-continuous_unipotentOf-and-3-more.md#frag-231e6325) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [commands](21-coe_embedH.md#frag-60f56008)
 - [`frameMatrix_liftUnitriangular`](24-frameMatrix_liftUnitriangular.md#frag-40da4603)
-- [`code`](21-coe_embedH.md#frag-60f56008)
+- [`liftUnitriangular_mem_besselU`](25-liftUnitriangular_mem_besselU.md#frag-aebd10d3)
+- [`_root_.New.Shape.besselHaar`](30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768)
+- [`continuous_liftUnitriangular`](../UnipotentHaarMeasure.lean/08-continuous_unipotentOf-and-3-more.md#frag-231e6325) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 - [`measurePreserving_freeEntries_besselHaar`](../UnipotentHaarMeasure.lean/18-measurePreserving_freeEntries_besselHaar.md#frag-aafeb073) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 <!-- /frag:links -->
 
@@ -57,7 +57,7 @@ content_hash: b30d2d97fd84
 ## 1 · `liftUnitriangular` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=582b27c994fa noted=582b27c994fa -->

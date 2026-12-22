@@ -41,57 +41,57 @@ content_hash: ad6874734d23
 - [`Tableau`, `MatrixPoly`, `tableauPoly`](../Basic.lean/02-borelMul-and-9-more.md#frag-74a14c99) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`mem_range_leadingWedge_of_aeval_blockArray_ne_zero`](../LeadingRows.lean/20-mem_range_leadingWedge_of_aeval_blockArray_ne_zero.md#frag-092aa823) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
-- [`dotProduct_weylGram_schur_diagonal_le`](../SchurNorm.lean/06-dotProduct_weylGram_schur_diagonal_le.md#frag-0e39e219) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
-- [`fillingMatrixOver_mulVec_weylEval`, `nablaCombination_transpose_mulVec`](14-fillingMatrixOver_mulVec_weylEval-and-2-more.md#frag-10801322)
-- [`TightFrameIndex`](../../../../New/OneLift/LiftVolumeHeight.lean/13-TightFrameIndex.md#frag-13201763) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`minorsMatrix_diagonal`](../SchurNorm.lean/05-minorsMatrix_diagonal.md#frag-132f42a2) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
-- [`exists_frame_weightRep_eq_intCast`](../../../../New/OneLift/LiftVolumeHeight.lean/14-exists_frame_weightRep_eq_intCast.md#frag-14eed0e3) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`mem_range_leadingWedge`](../LeadingRows.lean/10-mem_range_leadingWedge.md#frag-191b1755) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
-- [`extendedTensor`](../../Branching/NormBound.lean/19-extendedTensor.md#frag-1b52ed8a) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`fillingComplement_apply`](../../Dual.lean/10-fillingComplement_apply.md#frag-1cd6b6d9) · `src/Lib/GLn/Dual.lean`
-- [`card_columnFilling_le`](../GramMatrix.lean/21-card_columnFilling_le.md#frag-20aff945) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`card_columnFilling_colsMinus_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/37-card_columnFilling_colsMinus_le.md#frag-274d873c) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`fillingMatrix`, `fillingMatrixOver`](11-fillingMatrix-and-1-more.md#frag-36185f97)
-- [`fillingComplement_bijective`](../../Dual.lean/11-fillingComplement_bijective.md#frag-3d495de9) · `src/Lib/GLn/Dual.lean`
-- [`rowSubst_fillingPoly`](10-rowSubst_fillingPoly.md#frag-48838379)
-- [`exists_fillingMatrix_leftInverse`](17-exists_fillingMatrix_leftInverse.md#frag-4a83b3d8)
-- [`GL.exists_star_matrix`](../../Dual.lean/12-GL.exists_star_matrix.md#frag-4bd65282) · `src/Lib/GLn/Dual.lean`
-- [`leadingWedge_natAdd`](../LeadingRows.lean/08-leadingWedge_natAdd.md#frag-4ef9e008) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
-- [`range_fillingMatrixOver_eq_span`](18-range_fillingMatrixOver_eq_span.md#frag-4fb459f3)
-- [`exists_fillingMatrix_mulVec_eq_leadingWedgeMatrix_mulVec`](../LeadingRows.lean/25-exists_fillingMatrix_mulVec_eq_leadingWedgeMatrix_mulVec.md#frag-51dd3880) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
-- [`GL.exists_int_duality_matrix`](../../Dual.lean/13-GL.exists_int_duality_matrix.md#frag-5b71b00d) · `src/Lib/GLn/Dual.lean`
-- [`exists_tightFrame`](../GramMatrix.lean/20-exists_tightFrame.md#frag-5fbab206) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`fillingMatrixOver_mul_schur`](15-fillingMatrixOver_mul_schur.md#frag-63490740)
-- [`exists_fillingMatrix_mulVec_eq_iff_mem_span`](19-exists_fillingMatrix_mulVec_eq_iff_mem_span.md#frag-649a7e8b)
-- [`span_fillingPoly`](16-span_fillingPoly.md#frag-65fb0334)
-- [`leadingWedgeMatrix`](../LeadingRows.lean/21-leadingWedgeMatrix.md#frag-707d63df) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
-- [`exists_smul_rowSubst_extremalFilling`](../../Branching/NormBound.lean/15-exists_smul_rowSubst_extremalFilling.md#frag-7ac674b5) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`aeval_fillingPoly_leadingWedge`](../LeadingRows.lean/17-aeval_fillingPoly_leadingWedge.md#frag-841d7967) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
-- [`leadingWedge_injective`](../LeadingRows.lean/09-leadingWedge_injective.md#frag-8750efc3) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
-- [`exists_toPoly_eq_hookNumber_smul_leadingWedge`](../LeadingRows.lean/26-exists_toPoly_eq_hookNumber_smul_leadingWedge.md#frag-8a57f042) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
-- [`toPoly_eq_sum_fillingPoly`](../WeylKernel.lean/23-weylGramOver_eq_transpose_mul-and-2-more.md#frag-93d17e82) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
-- [`fillingMatrix_mulVec_weylEval_int`](../LeadingRows.lean/23-fillingMatrix_mulVec_weylEval_int.md#frag-95702bda) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
-- [`weylGramOver_posDef`](../WeylKernel.lean/24-weylGramOver_posDef.md#frag-989e25c9) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
-- [`minorsMatrix`](06-minorsMatrix.md#frag-99aa6cf9)
-- [`weylKernel_eq_sum_fillingPoly`](../WeylKernel.lean/21-weylKernel_eq_sum_fillingPoly.md#frag-9f1bccfb) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
-- [`fillingRows_injective`](../SchurNorm.lean/04-fillingRows_injective.md#frag-a1a41d16) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
-- [`weylGramOver_mul_schur`](../WeylKernel.lean/25-weylGramOver_mul_schur.md#frag-a31b7662) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
-- [`weylNormSq_mulVec_le_of_equivariant`](../../Branching/NormBound.lean/30-weylNormSq_mulVec_le_of_equivariant.md#frag-ac291fc6) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`nablaCombination_fillingMatrixOver`](13-nablaCombination_fillingMatrixOver.md#frag-af769f29)
-- [`aeval_fillingPoly_blockArray`](../LeadingRows.lean/18-aeval_fillingPoly_blockArray.md#frag-b7752065) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
-- [`det_mul_dotProduct_mulVec_eq_extendedTensor`](../../Branching/NormBound.lean/26-det_mul_dotProduct_mulVec_eq_extendedTensor.md#frag-bcb6ae98) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`sum_leadingWedgeMatrix_mulVec_smul`](../LeadingRows.lean/22-sum_leadingWedgeMatrix_mulVec_smul.md#frag-bfca021f) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
-- [`exists_row_eq_of_aeval_blockArray_ne_zero`](../LeadingRows.lean/19-exists_row_eq_of_aeval_blockArray_ne_zero.md#frag-c48ebd2a) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
-- [`exists_weylGram_mulVec_eq_hookNumber_smul`](../GramMatrix.lean/06-exists_weylGram_mulVec_eq_hookNumber_smul.md#frag-cd03b0df) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`leadingWedge_castAdd`](../LeadingRows.lean/07-leadingWedge_castAdd.md#frag-d578d3ac) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
-- [`fillingComplement`](../../Dual.lean/09-fillingComplement.md#frag-d5ad944b) · `src/Lib/GLn/Dual.lean`
-- [`leadingWedge`](../LeadingRows.lean/06-leadingWedge.md#frag-e3c1d6b5) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
 - [`extremalFilling`](../../Branching/NormBound.lean/12-extremalFilling.md#frag-e5d78ff3) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`card_prod_mul_card_tightFrameIndex_mul_sq_le`](../../../../New/OneLift/LiftVolumeHeight.lean/18-card_prod_mul_card_tightFrameIndex_mul_sq_le.md#frag-f22f8516) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`exists_smul_rowSubst_extremalFilling`](../../Branching/NormBound.lean/15-exists_smul_rowSubst_extremalFilling.md#frag-7ac674b5) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`extendedTensor`](../../Branching/NormBound.lean/19-extendedTensor.md#frag-1b52ed8a) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`det_mul_dotProduct_mulVec_eq_extendedTensor`](../../Branching/NormBound.lean/26-det_mul_dotProduct_mulVec_eq_extendedTensor.md#frag-bcb6ae98) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`weylNormSq_mulVec_le_of_equivariant`](../../Branching/NormBound.lean/30-weylNormSq_mulVec_le_of_equivariant.md#frag-ac291fc6) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`fillingComplement`](../../Dual.lean/09-fillingComplement.md#frag-d5ad944b) · `src/Lib/GLn/Dual.lean`
+- [`fillingComplement_apply`](../../Dual.lean/10-fillingComplement_apply.md#frag-1cd6b6d9) · `src/Lib/GLn/Dual.lean`
+- [`fillingComplement_bijective`](../../Dual.lean/11-fillingComplement_bijective.md#frag-3d495de9) · `src/Lib/GLn/Dual.lean`
+- [`GL.exists_star_matrix`](../../Dual.lean/12-GL.exists_star_matrix.md#frag-4bd65282) · `src/Lib/GLn/Dual.lean`
+- [`GL.exists_int_duality_matrix`](../../Dual.lean/13-GL.exists_int_duality_matrix.md#frag-5b71b00d) · `src/Lib/GLn/Dual.lean`
+- [`exists_weylGram_mulVec_eq_hookNumber_smul`](../GramMatrix.lean/06-exists_weylGram_mulVec_eq_hookNumber_smul.md#frag-cd03b0df) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`exists_tightFrame`](../GramMatrix.lean/20-exists_tightFrame.md#frag-8b2b0692) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`card_columnFilling_le`](../GramMatrix.lean/21-card_columnFilling_le.md#frag-20aff945) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`leadingWedge`](../LeadingRows.lean/06-leadingWedge.md#frag-e3c1d6b5) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
+- [`leadingWedge_castAdd`](../LeadingRows.lean/07-leadingWedge_castAdd.md#frag-d578d3ac) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
+- [`leadingWedge_natAdd`](../LeadingRows.lean/08-leadingWedge_natAdd.md#frag-4ef9e008) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
+- [`leadingWedge_injective`](../LeadingRows.lean/09-leadingWedge_injective.md#frag-8750efc3) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
+- [`mem_range_leadingWedge`](../LeadingRows.lean/10-mem_range_leadingWedge.md#frag-191b1755) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
+- [`aeval_fillingPoly_leadingWedge`](../LeadingRows.lean/17-aeval_fillingPoly_leadingWedge.md#frag-841d7967) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
+- [`aeval_fillingPoly_blockArray`](../LeadingRows.lean/18-aeval_fillingPoly_blockArray.md#frag-b7752065) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
+- [`exists_row_eq_of_aeval_blockArray_ne_zero`](../LeadingRows.lean/19-exists_row_eq_of_aeval_blockArray_ne_zero.md#frag-c48ebd2a) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
+- [`mem_range_leadingWedge_of_aeval_blockArray_ne_zero`](../LeadingRows.lean/20-mem_range_leadingWedge_of_aeval_blockArray_ne_zero.md#frag-092aa823) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
+- [`leadingWedgeMatrix`](../LeadingRows.lean/21-leadingWedgeMatrix.md#frag-707d63df) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
+- [`sum_leadingWedgeMatrix_mulVec_smul`](../LeadingRows.lean/22-sum_leadingWedgeMatrix_mulVec_smul.md#frag-bfca021f) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
+- [`fillingMatrix_mulVec_weylEval_int`](../LeadingRows.lean/23-fillingMatrix_mulVec_weylEval_int.md#frag-95702bda) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
+- [`exists_fillingMatrix_mulVec_eq_leadingWedgeMatrix_mulVec`](../LeadingRows.lean/25-exists_fillingMatrix_mulVec_eq_leadingWedgeMatrix_mulVec.md#frag-51dd3880) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
+- [`exists_toPoly_eq_hookNumber_smul_leadingWedge`](../LeadingRows.lean/26-exists_toPoly_eq_hookNumber_smul_leadingWedge.md#frag-c6452f75) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
+- [`fillingRows_injective`](../SchurNorm.lean/04-fillingRows_injective.md#frag-a1a41d16) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
+- [`minorsMatrix_diagonal`](../SchurNorm.lean/05-minorsMatrix_diagonal.md#frag-132f42a2) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
+- [`dotProduct_weylGram_schur_diagonal_le`](../SchurNorm.lean/06-dotProduct_weylGram_schur_diagonal_le.md#frag-0e39e219) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
+- [`minorsMatrix`](06-minorsMatrix.md#frag-99aa6cf9)
 - [`rowSubst_prod_tableauPoly`](09-rowSubst_prod_tableauPoly.md#frag-fe0ed209)
-- [`leadingWedgeMatrix_mulVec_weylEval`](../LeadingRows.lean/24-leadingWedgeMatrix_mulVec_weylEval.md#frag-8967c241) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
+- [`rowSubst_fillingPoly`](10-rowSubst_fillingPoly.md#frag-48838379)
+- [`fillingMatrix`, `fillingMatrixOver`](11-fillingMatrix-and-1-more.md#frag-36185f97)
+- [`nablaCombination_fillingMatrixOver`](13-nablaCombination_fillingMatrixOver.md#frag-af769f29)
+- [`fillingMatrixOver_mulVec_weylEval`, `nablaCombination_transpose_mulVec`](14-fillingMatrixOver_mulVec_weylEval-and-2-more.md#frag-10801322)
+- [`fillingMatrixOver_mul_schur`](15-fillingMatrixOver_mul_schur.md#frag-63490740)
+- [`span_fillingPoly`](16-span_fillingPoly.md#frag-d41179bf)
+- [`exists_fillingMatrix_leftInverse`](17-exists_fillingMatrix_leftInverse.md#frag-ff70d18e)
+- [`range_fillingMatrixOver_eq_span`](18-range_fillingMatrixOver_eq_span.md#frag-4fb459f3)
+- [`exists_fillingMatrix_mulVec_eq_iff_mem_span`](19-exists_fillingMatrix_mulVec_eq_iff_mem_span.md#frag-649a7e8b)
+- [`weylKernel_eq_sum_fillingPoly`](../WeylKernel.lean/21-weylKernel_eq_sum_fillingPoly.md#frag-9f1bccfb) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`toPoly_eq_sum_fillingPoly`](../WeylKernel.lean/23-weylGramOver_eq_transpose_mul-and-2-more.md#frag-93d17e82) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`weylGramOver_posDef`](../WeylKernel.lean/24-weylGramOver_posDef.md#frag-989e25c9) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`weylGramOver_mul_schur`](../WeylKernel.lean/25-weylGramOver_mul_schur.md#frag-a31b7662) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`card_columnFilling_colsMinus_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/37-card_columnFilling_colsMinus_le.md#frag-bd642c2a) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`TightFrameIndex`](../../../../New/OneLift/LiftVolumeHeight.lean/13-TightFrameIndex.md#frag-13201763) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`exists_frame_weightRep_eq_intCast`](../../../../New/OneLift/LiftVolumeHeight.lean/14-exists_frame_weightRep_eq_intCast.md#frag-14eed0e3) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`card_prod_mul_card_tightFrameIndex_mul_sq_le`](../../../../New/OneLift/LiftVolumeHeight.lean/18-card_prod_mul_card_tightFrameIndex_mul_sq_le.md#frag-f22f8516) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`exists_smul_weylKernel_mul_eq_toPoly`](../../Branching/NormBound.lean/16-exists_smul_weylKernel_mul_eq_toPoly.md#frag-cd0fdf29) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`leadingWedgeMatrix_mulVec_weylEval`](../LeadingRows.lean/24-leadingWedgeMatrix_mulVec_weylEval.md#frag-8967c241) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
 <!-- /frag:links -->
 
 <a id="frag-b4725972"></a>

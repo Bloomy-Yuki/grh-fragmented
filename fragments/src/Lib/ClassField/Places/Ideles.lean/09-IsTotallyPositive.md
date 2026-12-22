@@ -38,27 +38,27 @@ content_hash: 45cc3672a3d9
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.exists_hasPrimeDensity_addChar_uniformizer`](../../Global/AlbertBrauerHasseNoether.lean/11-New.exists_hasPrimeDensity_addChar_uniformizer.md#frag-030c852c) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`abelianLift_artinMap_eq_one_iff`](../../Global/NormTheorems.lean/07-abelianLift_artinMap_eq_one_iff.md#frag-23aa0401) · `src/Lib/ClassField/Global/NormTheorems.lean`
-- [`QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one`](../../Global/ExistenceTheorem.lean/32-QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one.md#frag-2bbedee1) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`artinMap_principalIdele_eq_one_of_isTotallyPositive`](../../Global/ArtinReciprocity.lean/15-abelianLift_artinMap_principalIdele_eq_one-and-1-more.md#frag-2d62e82b) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
-- [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](../../../GaloisRep/BaseChange/GlobalRoot.lean/06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-3311d1ff) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
-- [`New.chebotarev`](../../Global/Chebotarev.lean/02-New.chebotarev.md#frag-39929866) · `src/Lib/ClassField/Global/Chebotarev.lean`
-- [`New.exists_principalIdele_div_mul_adeleMap_eq`](../../../GaloisRep/BaseChange/GlobalRoot.lean/04-New.exists_principalIdele_div_mul_adeleMap_eq.md#frag-3f5ee5c7) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
-- [`hasse_norm`](../../Global/NormTheorems.lean/05-hasse_norm.md#frag-44b0d622) · `src/Lib/ClassField/Global/NormTheorems.lean`
 - [`New.exists_norm_eq_of_forall_mem_closure`](../../../Adelic/Landherr.lean/02-New.exists_norm_eq_of_forall_mem_closure.md#frag-6129c2b4) · `src/Lib/Adelic/Landherr.lean`
 - [`New.exists_sq_add_sq_quadraticAlgebra`](../../../Adelic/Landherr.lean/05-New.exists_sq_add_sq_quadraticAlgebra.md#frag-72f1ca15) · `src/Lib/Adelic/Landherr.lean`
+- [`Core.exists_form_eq_one`](../../../Adelic/Landherr.lean/08-Core.exists_form_eq_one.md#frag-a2e0f250) · `src/Lib/Adelic/Landherr.lean`
 - [`Cohomology.isTotallyPositive_of_isTotallyComplex`](../../Global/AlbertBrauerHasseNoether.lean/02-Cohomology.isTotallyPositive_of_isTotallyComplex.md#frag-7f8674c1) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`IsTotallyPositive.exists_resH2_cyclicClass_eq_zero`](../../Global/AlbertBrauerHasseNoether.lean/06-IsTotallyPositive.exists_resH2_cyclicClass_eq_zero.md#frag-8fa7dbd7) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`Core.exists_form_eq_one`](../../../Adelic/Landherr.lean/08-Core.exists_form_eq_one.md#frag-a2e0f250) · `src/Lib/Adelic/Landherr.lean`
+- [`New.exists_hasPrimeDensity_addChar_uniformizer`](../../Global/AlbertBrauerHasseNoether.lean/11-New.exists_hasPrimeDensity_addChar_uniformizer.md#frag-030c852c) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`artinMap_principalIdele_eq_one_of_isTotallyPositive`](../../Global/ArtinReciprocity.lean/15-abelianLift_artinMap_principalIdele_eq_one-and-1-more.md#frag-2d62e82b) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`New.chebotarev`](../../Global/Chebotarev.lean/02-New.chebotarev.md#frag-39929866) · `src/Lib/ClassField/Global/Chebotarev.lean`
+- [`QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one`](../../Global/ExistenceTheorem.lean/32-QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one.md#frag-2bbedee1) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`hasse_norm`](../../Global/NormTheorems.lean/05-hasse_norm.md#frag-44b0d622) · `src/Lib/ClassField/Global/NormTheorems.lean`
+- [`abelianLift_artinMap_eq_one_iff`](../../Global/NormTheorems.lean/07-abelianLift_artinMap_eq_one_iff.md#frag-23aa0401) · `src/Lib/ClassField/Global/NormTheorems.lean`
 - [`finiteIndex_idele_subgroup_of_isOpen`](16-finiteIndex_idele_subgroup_of_isOpen.md#frag-f5ba8211)
+- [`New.exists_principalIdele_div_mul_adeleMap_eq`](../../../GaloisRep/BaseChange/GlobalRoot.lean/04-New.exists_principalIdele_div_mul_adeleMap_eq.md#frag-3f5ee5c7) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](../../../GaloisRep/BaseChange/GlobalRoot.lean/06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-3311d1ff) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 <!-- /frag:links -->
 
 <a id="frag-77c50120"></a>
 ## 1 · `IsTotallyPositive` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c338c29b08a8 noted=c338c29b08a8 -->

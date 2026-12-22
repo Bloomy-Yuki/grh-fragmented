@@ -49,7 +49,7 @@ content_hash: 0d40110c14c7
 ## 1 · `locallyIntegrable_prod_one_add_sqrt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cdc2b463927d noted=cdc2b463927d -->

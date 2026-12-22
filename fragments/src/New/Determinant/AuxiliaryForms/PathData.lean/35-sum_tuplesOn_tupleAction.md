@@ -40,15 +40,15 @@ content_hash: 018d4816d6d0
 - [`mem_tuplesOn`, `tupleAction_mul`, `tupleAction_one`](33-IsPathDatum.mono-and-6-more.md#frag-36d6acc7)
 
 **Used by:**
-- [`IsPathDatum.sum_tupleAction`](36-IsPathDatum.sum_tupleAction.md#frag-0b759eb9)
 - [`sum_firstPathDatum_mul`](../GridFirstColumns.lean/28-sum_firstPathDatum_mul.md#frag-627391aa) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`IsPathDatum.sum_tupleAction`](36-IsPathDatum.sum_tupleAction.md#frag-0b759eb9)
 <!-- /frag:links -->
 
 <a id="frag-45638906"></a>
 ## 1 · `sum_tuplesOn_tupleAction` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5bac1d890d5c noted=5bac1d890d5c -->

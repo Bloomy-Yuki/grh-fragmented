@@ -40,8 +40,8 @@ content_hash: b8f3176b798b
 - [`IsAbsIntegrallyClosed`](02-frobPow-and-2-more.md#frag-bc7e9f28)
 
 **Used by:**
-- [`New.Variety.IsAbsIntegrallyClosedLocal.multivariate_hensel`](../MultivariatePolynomials.lean/14-New.Variety.IsAbsIntegrallyClosedLocal.multivariate_hensel.md#frag-2cd5635a) · `src/Lib/General/Algebra/MultivariatePolynomials.lean`
 - [`mem_range_of_isIntegralElem`](11-mem_range_of_isIntegralElem.md#frag-771c4631)
+- [`New.Variety.IsAbsIntegrallyClosedLocal.multivariate_hensel`](../MultivariatePolynomials.lean/14-New.Variety.IsAbsIntegrallyClosedLocal.multivariate_hensel.md#frag-2cd5635a) · `src/Lib/General/Algebra/MultivariatePolynomials.lean`
 - [`exists_smul_teichmuller_eq`](../../../PadicHodge/Kisin/KummerChartExistence.lean/10-exists_smul_teichmuller_eq.md#frag-b0e5062e) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 <!-- /frag:links -->
 

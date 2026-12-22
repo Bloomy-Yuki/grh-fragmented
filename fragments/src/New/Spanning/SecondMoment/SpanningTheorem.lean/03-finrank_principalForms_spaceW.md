@@ -51,6 +51,7 @@ content_hash: c76549aec897
 - [`classAut_eq_bot_of_le_chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/30-classAut_eq_bot_of_le_chosenLevel.md#frag-c084df43) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`classSum_one_of_le`](../../../../Lib/Adelic/Hecke/ClassSums.lean/19-classSum_one_of_le.md#frag-a4ad8e08) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`levelOf_le_stdLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`relIndex_levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/27-relIndex_levelOf.md#frag-fd788cd7) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`classSum_stdRatPoints_eq_mass`](../../../../Lib/SiegelWeil/Mass.lean/03-classSum_stdRatPoints_eq_mass.md#frag-086279e1) · `src/Lib/SiegelWeil/Mass.lean`
@@ -59,6 +60,7 @@ content_hash: c76549aec897
 - [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`algFormEquiv`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/14-algFormEquiv.md#frag-24f59101) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
 - [`finrank_levelSpace_smoothFormRep`](../../../../Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean/24-finrank_levelSpace_smoothFormRep.md#frag-cc3947fb) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
+- [`card_classes_eq_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/14-card_classes_eq_classSum-and-1-more.md#frag-7b716dec) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
 - [`targetDim_le_card_mul_besselDegree_mul_mass`](04-targetDim_le_card_mul_besselDegree_mul_mass.md#frag-48a71e31)
@@ -118,7 +120,7 @@ TODO(agent): one line saying what this block is.
       rw [finrank_levelSpace_smoothFormRep h_free, Nat.cast_mul, card_classes_eq_classSum h_free,
         h_classes, Module.finrank_pi, ← h_wt.prod_formalDegree]
 ```
-<sub>`frag:cb8cba94` · L77–94 · uses [`exists_isHCParam_of_hasGap`](../../../Determinant/AuxiliaryForms/RegularParameters.lean/07-exists_isHCParam_of_hasGap.md#frag-3a01f2e8), [`hasGap_signsY_paramW`](../../../UpperBound/Objects/Rows.lean/25-instance-D.spaceW-D.m-.IsStd-and-1-more.md#frag-21c09565), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`classAut`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59) +15 more</sub>
+<sub>`frag:cb8cba94` · L77–94 · uses [`exists_isHCParam_of_hasGap`](../../../Determinant/AuxiliaryForms/RegularParameters.lean/07-exists_isHCParam_of_hasGap.md#frag-3a01f2e8), [`hasGap_signsY_paramW`](../../../UpperBound/Objects/Rows.lean/25-instance-D.spaceW-D.m-.IsStd-and-1-more.md#frag-21c09565), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`classAut`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

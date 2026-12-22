@@ -49,7 +49,7 @@ content_hash: 86f7f8164a58
 ## 1 · `virtualChar_mem_span` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cf2ba37c7d65 noted=cf2ba37c7d65 -->

@@ -49,10 +49,10 @@ content_hash: c945385aa472
 **Used by:**
 - [`reducedOrder_mul`](06-reducedOrder_mul.md#frag-1622a7e5)
 - [`reducedOrder_subst`](07-reducedOrder_subst.md#frag-248e1c7c)
-- [`reducedOrder_rescale`](13-reducedOrder_rescale.md#frag-6e52fd26)
 - [`reducedOrder_eq_zero`](08-reducedOrder_eq_zero.md#frag-7b6ae504)
-- [`reducedOrder_translatedX`](10-reducedOrder_translatedX.md#frag-7d364452)
 - [`reducedOrder_eq_one`](09-reducedOrder_eq_one.md#frag-e6f05fc2)
+- [`reducedOrder_translatedX`](10-reducedOrder_translatedX.md#frag-7d364452)
+- [`reducedOrder_rescale`](13-reducedOrder_rescale.md#frag-6e52fd26)
 <!-- /frag:links -->
 
 <a id="frag-4cbb6268"></a>

@@ -66,8 +66,8 @@ content_hash: d8b05ac91e77
 - [`mul_sum_mem_rapidOfLevel`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/07-mem_rapidOfLevel_iff-and-3-more.md#frag-8d884f59) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 
 **Used by:**
-- [`integral_carrierForm_mul_eq_card_mul_choiceFn`](25-integral_carrierForm_mul_eq_card_mul_choiceFn.md#frag-696b318a)
 - [`exists_choiceFn_approx`](../ProductsSpan.lean/20-exists_choiceFn_approx.md#frag-c690dd47) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`integral_carrierForm_mul_eq_card_mul_choiceFn`](25-integral_carrierForm_mul_eq_card_mul_choiceFn.md#frag-696b318a)
 <!-- /frag:links -->
 
 <a id="frag-f34adbda"></a>

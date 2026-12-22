@@ -44,25 +44,25 @@ content_hash: bfd8702dcaa3
 - [`FixesLambda`](../../../../Lib/PadicHodge/Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-680346fe) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 
 **Used by:**
-- [`exists_z_smul_eq_sum_tameGen`](05-exists_z_smul_eq_sum_tameGen.md#frag-0248cffc)
-- [`TameChart.differentBound_le_one`, `exists_tameChart_e_eq_lcm`](../CupOrthogonalityBounds.lean/21-exists_tameChart_e_eq_lcm-and-3-more.md#frag-14b2b9d2) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
-- [`aeval_tameMultiplier_pow_mul_mem_liftIdeal`](08-aeval_tameMultiplier_pow_mul_mem_liftIdeal.md#frag-16dbb8ff)
-- [`sum_coeff_smul_conjForm_apply_eq_zero`](04-sum_coeff_smul_conjForm_apply_eq_zero.md#frag-2d432dea)
-- [`killsCokernel_of_isKilledBy`](09-killsCokernel_of_isKilledBy.md#frag-3e06c2b1)
-- [`count_constantCoeff_aeval_tameMultiplier_pow_le`](07-count_constantCoeff_aeval_tameMultiplier_pow_le.md#frag-4eeb64a3)
+- [`TameChart.linearFrob_eq_one`](../CupOrthogonalityBounds.lean/19-TameChart.linearFrob_eq_one.md#frag-fff1569a) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 - [`TameChart.inClass_of_pow_sub_one`](../CupOrthogonalityBounds.lean/20-TameChart.inClass_of_pow_sub_one.md#frag-66e8dea8) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
-- [`exists_tameChart`](16-exists_tameChart.md#frag-87392f34)
+- [`exists_tameChart_e_eq_lcm`, `TameChart.differentBound_le_one`](../CupOrthogonalityBounds.lean/21-exists_tameChart_e_eq_lcm-and-3-more.md#frag-295adbd0) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 - [`hasCupExponent_of_isTameType`](../CupOrthogonalityBounds.lean/23-hasCupExponent_of_isTameType.md#frag-8ce50565) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 - [`conjForm_mem_crysForms`](03-conjForm_mem_crysForms.md#frag-d6bb2c9b)
+- [`sum_coeff_smul_conjForm_apply_eq_zero`](04-sum_coeff_smul_conjForm_apply_eq_zero.md#frag-2d432dea)
+- [`exists_z_smul_eq_sum_tameGen`](05-exists_z_smul_eq_sum_tameGen.md#frag-0248cffc)
 - [`aeval_linearFrob_extensionLattice_eq_zero`](06-aeval_linearFrob_extensionLattice_eq_zero.md#frag-ece367cb)
-- [`TameChart.linearFrob_eq_one`](../CupOrthogonalityBounds.lean/19-TameChart.linearFrob_eq_one.md#frag-fff1569a) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`count_constantCoeff_aeval_tameMultiplier_pow_le`](07-count_constantCoeff_aeval_tameMultiplier_pow_le.md#frag-4eeb64a3)
+- [`aeval_tameMultiplier_pow_mul_mem_liftIdeal`](08-aeval_tameMultiplier_pow_mul_mem_liftIdeal.md#frag-16dbb8ff)
+- [`killsCokernel_of_isKilledBy`](09-killsCokernel_of_isKilledBy.md#frag-3e06c2b1)
+- [`exists_tameChart`](16-exists_tameChart.md#frag-87392f34)
 <!-- /frag:links -->
 
 <a id="frag-8aaf4750"></a>
 ## 1 · `TameChart` — class
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2079a210a9fb noted=2079a210a9fb -->

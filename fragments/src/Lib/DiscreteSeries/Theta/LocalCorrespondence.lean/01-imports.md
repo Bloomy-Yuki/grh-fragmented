@@ -38,15 +38,17 @@ content_hash: 882182b6badf
 **Depends on:**
 - [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`](../../Rigidity/KernelFixes.lean/README.md)
+- [`src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`](../CasimirComparison.lean/README.md)
+- [`src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`](../FockJointHarmonics.lean/README.md)
+- [`src/Lib/Weil/Fock/OscillatorPair.lean`](../../../Weil/Fock/OscillatorPair.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-d7f8c238"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7888b9846b80 noted=7888b9846b80 -->
@@ -60,10 +62,7 @@ import Lib.Weil.Fock.OscillatorPair
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-bae52dcd"></a>

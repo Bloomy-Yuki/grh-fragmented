@@ -51,7 +51,7 @@ content_hash: 0611fc0fb828
 ## 1 · `exists_unipotent_mul_inclX` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db137cdfb660 noted=db137cdfb660 -->

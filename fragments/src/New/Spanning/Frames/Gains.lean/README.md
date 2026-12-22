@@ -33,7 +33,7 @@
 | 21 | [`Gauge.lintegral_section_le`](21-Gauge.lintegral_section_le.md) | lemma | 956–984 | — | — | ⬜ | *not described yet* |
 | 22 | [`Gauge.formIntegrandL1Norm_sq_le_of_heads`](22-Gauge.formIntegrandL1Norm_sq_le_of_heads.md) | theorem | 987–1051 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [OneFrame.lean](../OneFrame.lean/README.md)
+**Uses files:** [`src/New/Spanning/Frames/OneFrame.lean`](../OneFrame.lean/README.md)
 
-**Used by files:** [Shells.lean](../Shells.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/Shells.lean`](../Shells.lean/README.md)
 <!-- /frag:index -->

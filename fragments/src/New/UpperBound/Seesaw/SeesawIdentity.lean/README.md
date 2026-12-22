@@ -34,7 +34,7 @@
 | 22 | [`exists_isAdmissibleCombination_seesawDatum`](22-exists_isAdmissibleCombination_seesawDatum.md) | lemma | 614–643 | — | — | ⬜ | *not described yet* |
 | 23 | [`seesaw_identity`](23-seesaw_identity.md) | theorem | 646–701 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ComplexPlace.lean](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/README.md) · [ChainValuation.lean](../../Divisibility/ChainValuation.lean/README.md) · [PoincareMap.lean](../../Objects/PoincareMap.lean/README.md) · [Cut.lean](../Cut.lean/README.md) · [GoodDatum.lean](../GoodDatum.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/README.md) · [`src/New/UpperBound/Divisibility/ChainValuation.lean`](../../Divisibility/ChainValuation.lean/README.md) · [`src/New/UpperBound/Objects/PoincareMap.lean`](../../Objects/PoincareMap.lean/README.md) · [`src/New/UpperBound/Seesaw/Cut.lean`](../Cut.lean/README.md) · [`src/New/UpperBound/Seesaw/GoodDatum.lean`](../GoodDatum.lean/README.md)
 
-**Used by files:** [ShortAndEnough.lean](../../../Reduction/ShortAndEnough.lean/README.md)
+**Used by files:** [`src/New/Reduction/ShortAndEnough.lean`](../../../Reduction/ShortAndEnough.lean/README.md)
 <!-- /frag:index -->

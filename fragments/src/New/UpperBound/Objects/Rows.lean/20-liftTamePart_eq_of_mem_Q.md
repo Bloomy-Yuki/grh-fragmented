@@ -48,7 +48,7 @@ content_hash: b05113ebc615
 ## 1 · `liftTamePart_eq_of_mem_Q` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0ffc39803c18 noted=0ffc39803c18 -->

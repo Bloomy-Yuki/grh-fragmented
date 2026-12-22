@@ -46,11 +46,11 @@ content_hash: b2b9b48729a8
 
 **Used by:**
 - [`eq_of_smul_eq_or_smul_eq_star`](05-eq_of_smul_eq_or_smul_eq_star.md#frag-3e337929)
-- [`not_isChosen_of_N_mem`](../../../UpperBound/Size/ShortColumns.lean/19-not_isChosen_of_N_mem.md#frag-17b4a5e1) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`isSplitLevel_nonInducedPlaces`](../../../UpperBound/Divisibility/SetupAtLevel.lean/04-isSplitLevel_nonInducedPlaces.md#frag-7a783fd8) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`isSplitLevel_piNPlaces`](../../../UpperBound/Objects/Columns.lean/30-isSplitLevel_piNPlaces.md#frag-8076e05b) · `src/New/UpperBound/Objects/Columns.lean`
 - [`q_eq_levelPrime`](../ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-c0e96e76) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`isSplitLevel_nonInducedPlaces`](../../../UpperBound/Divisibility/SetupAtLevel.lean/04-isSplitLevel_nonInducedPlaces.md#frag-7a783fd8) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`exists_mem_inducedPlace_one_le_norm`](../../../UpperBound/Divisibility/ValuationAtLevel.lean/03-exists_mem_inducedPlace_one_le_norm.md#frag-c5bf8255) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`isSplitLevel_piNPlaces`](../../../UpperBound/Objects/Columns.lean/30-isSplitLevel_piNPlaces.md#frag-8076e05b) · `src/New/UpperBound/Objects/Columns.lean`
+- [`not_isChosen_of_N_mem`](../../../UpperBound/Size/ShortColumns.lean/19-not_isChosen_of_N_mem.md#frag-17b4a5e1) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-14d5c9a0"></a>

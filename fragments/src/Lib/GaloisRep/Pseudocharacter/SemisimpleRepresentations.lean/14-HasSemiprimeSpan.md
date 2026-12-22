@@ -38,18 +38,18 @@ content_hash: ba1696060685
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_blockDiagonal_lattice`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/18-exists_blockDiagonal_lattice.md#frag-3f3dddd2) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`New.IsTraceNondeg.exists_cancel_chars`](22-New.IsTraceNondeg.exists_cancel_chars.md#frag-8896b72e)
-- [`IsTraceNondeg.exists_conj_of_trace_eq`](18-IsTraceNondeg.exists_conj_of_trace_eq.md#frag-8d8d3554)
-- [`IsTraceNondeg.hasSemiprimeSpan`](16-IsTraceNondeg.hasSemiprimeSpan.md#frag-fbba72ab)
 - [`exists_wedderburn`](15-exists_wedderburn.md#frag-fffd8927)
+- [`IsTraceNondeg.hasSemiprimeSpan`](16-IsTraceNondeg.hasSemiprimeSpan.md#frag-fbba72ab)
+- [`IsTraceNondeg.exists_conj_of_trace_eq`](18-IsTraceNondeg.exists_conj_of_trace_eq.md#frag-8d8d3554)
+- [`New.IsTraceNondeg.exists_cancel_chars`](22-New.IsTraceNondeg.exists_cancel_chars.md#frag-8896b72e)
+- [`exists_blockDiagonal_lattice`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/18-exists_blockDiagonal_lattice.md#frag-3f3dddd2) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 <!-- /frag:links -->
 
 <a id="frag-97ac6bcc"></a>
 ## 1 · `HasSemiprimeSpan` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dadeefaf9203 noted=dadeefaf9203 -->

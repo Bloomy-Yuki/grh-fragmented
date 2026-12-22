@@ -51,7 +51,7 @@ content_hash: 0816339fe841
 ## 1 · `hilbertSchmidtNorm_one_sq_eq_sourceDim` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=faeb4af1d97a noted=faeb4af1d97a -->

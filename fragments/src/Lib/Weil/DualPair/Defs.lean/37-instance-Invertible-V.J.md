@@ -46,7 +46,7 @@ content_hash: "92601996e679"
 ## 1 · `instance : Invertible V.J` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=def714118361 noted=def714118361 -->

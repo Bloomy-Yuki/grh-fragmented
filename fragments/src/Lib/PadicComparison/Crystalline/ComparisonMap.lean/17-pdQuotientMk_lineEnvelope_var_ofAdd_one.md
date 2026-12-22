@@ -52,7 +52,7 @@ content_hash: 4d6e1da34c6b
 ## 1 · `pdQuotientMk_lineEnvelope_var_ofAdd_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=56316d4a24e4 noted=56316d4a24e4 -->

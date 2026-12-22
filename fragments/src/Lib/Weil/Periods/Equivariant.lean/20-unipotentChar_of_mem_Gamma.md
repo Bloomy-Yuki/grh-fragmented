@@ -45,15 +45,15 @@ content_hash: 6b69f2e6b465
 - [`stdAddChar_toAdele`](../../../Adelic/Adeles/StrongApproximation.lean/16-trace_eq_sum_-and-1-more.md#frag-aaf0fc90) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 
 **Used by:**
-- [`isEquivariant_sourceFn`](27-isEquivariant_sourceFn.md#frag-6b3453ed)
 - [`sourceFn_inclX`](26-sourceFn_inclX-and-5-more.md#frag-99ef9766)
+- [`isEquivariant_sourceFn`](27-isEquivariant_sourceFn.md#frag-6b3453ed)
 <!-- /frag:links -->
 
 <a id="frag-689a4046"></a>
 ## 1 · `unipotentChar_of_mem_Gamma` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e4268eef46e2 noted=e4268eef46e2 -->

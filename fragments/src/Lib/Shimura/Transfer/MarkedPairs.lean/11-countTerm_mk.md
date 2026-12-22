@@ -45,12 +45,12 @@ content_hash: 27a0c949ebc3
 - [`ratConj_eigenReflection`, `isSignedFrame_mul_iff`](02-ratConj_eigenReflection-and-1-more.md#frag-e39a8230)
 
 **Used by:**
-- [`support_countTerm_subset_range_orbit`](../../TraceFormula/DefiniteTrace.lean/22-support_countTerm_subset_range_orbit.md#frag-62bbfd54) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
-- [`Model.isNullHecke_of_isNullFamily`](../Lefschetz.lean/25-Model.isNullHecke_of_isNullFamily.md#frag-7e224adb) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 - [`countTerm_orbit`](../../TraceFormula/DefiniteTrace.lean/21-countTerm_orbit.md#frag-97ea7b13) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
-- [`finsum_markedTerm_eq_of_irreducible`](../../TraceFormula/MarkedDefiniteSums.lean/49-finsum_markedTerm_eq_of_irreducible.md#frag-997842bb) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`support_countTerm_subset_range_orbit`](../../TraceFormula/DefiniteTrace.lean/22-support_countTerm_subset_range_orbit.md#frag-62bbfd54) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
 - [`countTerm_mul_conjAtSplit`](../../TraceFormula/MarkedDefiniteSums.lean/36-countTerm_mul_conjAtSplit.md#frag-bb74a497) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 - [`finsum_countTerm_eq_zero_of_reducible`](../../TraceFormula/MarkedDefiniteSums.lean/42-finsum_countTerm_eq_zero_of_reducible.md#frag-bd3df7c8) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`finsum_markedTerm_eq_of_irreducible`](../../TraceFormula/MarkedDefiniteSums.lean/49-finsum_markedTerm_eq_of_irreducible.md#frag-997842bb) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`Model.isNullHecke_of_isNullFamily`](../Lefschetz.lean/25-Model.isNullHecke_of_isNullFamily.md#frag-7e224adb) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 <!-- /frag:links -->
 
 <a id="frag-c513f16c"></a>

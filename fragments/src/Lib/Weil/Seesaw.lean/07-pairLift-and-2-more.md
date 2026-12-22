@@ -53,19 +53,19 @@ content_hash: 2415f9b14b35
 - [`realPairWeil`](../DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323) · `src/Lib/Weil/DualPair/WeilAction.lean`
 
 **Used by:**
+- [`IsPairEdge.exists_lift_eq_realConv`](12-IsPairEdge.exists_lift_eq_realConv.md#frag-97e53b88)
+- [`exists_integral_upIntegrand_eq_mul_integral_lift`](../../../New/Determinant/Exchange/OneSquare.lean/21-exists_integral_upIntegrand_eq_mul_integral_lift.md#frag-a64d3c34) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`pairTransposedLift_comp_pairLift_mul`](../../../New/Determinant/Exchange/OneSquare.lean/22-pairTransposedLift_comp_pairLift_mul.md#frag-2eaaafab) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`integral_integral_sum_downIntegrand`](../../../New/Determinant/Exchange/OneSquare.lean/25-integral_integral_sum_downIntegrand.md#frag-38c0a244) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`pairLift_comp_pairTransposedLift_mul`](../../../New/Determinant/Exchange/OneSquare.lean/23-pairLift_comp_pairTransposedLift_mul.md#frag-3d6bb6c7) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`integral_transposedLift_mul_transposedLift`](../../../New/Determinant/Exchange/OneSquare.lean/24-integral_transposedLift_mul_transposedLift.md#frag-54fa38ab) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`exists_integral_upIntegrand_eq_mul_integral_lift`](../../../New/Determinant/Exchange/OneSquare.lean/21-exists_integral_upIntegrand_eq_mul_integral_lift.md#frag-8b10c658) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`equivariant_and_exists_sum_eq_of_areMatched`](../../../New/Determinant/Exchange/OneSquare.lean/29-equivariant_and_exists_sum_eq_of_areMatched.md#frag-93fa1b76) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`IsPairEdge.exists_lift_eq_realConv`](12-IsPairEdge.exists_lift_eq_realConv.md#frag-97e53b88)
+- [`integral_integral_sum_downIntegrand`](../../../New/Determinant/Exchange/OneSquare.lean/25-integral_integral_sum_downIntegrand.md#frag-38c0a244) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](../../../New/Determinant/Exchange/OneSquare.lean/28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-9f83da65) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`IsPairEdge.isArrow`](10-IsPairEdge.isArrow.md#frag-0885c1ce)
-- [`IsSquare`](../../../New/Determinant/Exchange/OneSquare.lean/27-IsSquare.md#frag-174ad5bc) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`IsPairEdge.isArrow_swap`, `IsPairEdge.isArrow_swap_star`, `IsPairEdge.isArrow_lift`](11-IsPairEdge.isArrow_lift-and-2-more.md#frag-28b70ab9)
-- [`IsPairEdge.isCuspKernel_star`, `IsEdgeFamily.isPairEdge_star`, `IsEdgeFamily.isPairEdge`, `IsPairEdge.isCuspKernel`](09-IsEdgeFamily.isPairEdge-and-3-more.md#frag-64fbd343)
+- [`equivariant_and_exists_sum_eq_of_areMatched`](../../../New/Determinant/Exchange/OneSquare.lean/29-equivariant_and_exists_sum_eq_of_areMatched.md#frag-93fa1b76) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`isPairEdge_of_isJointHarmonic`](08-isPairEdge_of_isJointHarmonic.md#frag-9e637287)
+- [`IsEdgeFamily.isPairEdge`, `IsEdgeFamily.isPairEdge_star`, `IsPairEdge.isCuspKernel`, `IsPairEdge.isCuspKernel_star`](09-IsEdgeFamily.isPairEdge-and-3-more.md#frag-d5d6bd22)
+- [`IsPairEdge.isArrow`](10-IsPairEdge.isArrow.md#frag-0885c1ce)
+- [`IsPairEdge.isArrow_lift`, `IsPairEdge.isArrow_swap_star`, `IsPairEdge.isArrow_swap`](11-IsPairEdge.isArrow_lift-and-2-more.md#frag-69abc71c)
+- [`IsSquare`](../../../New/Determinant/Exchange/OneSquare.lean/27-IsSquare.md#frag-174ad5bc) · `src/New/Determinant/Exchange/OneSquare.lean`
 <!-- /frag:links -->
 
 <a id="frag-ee2ee063"></a>

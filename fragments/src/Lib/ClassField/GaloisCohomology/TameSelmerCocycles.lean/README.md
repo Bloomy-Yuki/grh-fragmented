@@ -23,7 +23,7 @@
 | 11 | [`eq_zero_on_inertiaGroup_of_tameGenerator`](11-eq_zero_on_inertiaGroup_of_tameGenerator.md) | lemma | 262–273 | — | — | ⬜ | *not described yet* |
 | 12 | [`exists_conj_side_detects`](12-exists_conj_side_detects.md) | lemma | 276–324 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CMSplittingCharacters.lean](../../Global/CMSplittingCharacters.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Global/CMSplittingCharacters.lean`](../../Global/CMSplittingCharacters.lean/README.md)
 
-**Used by files:** [OddSha.lean](../../../Cyclotomic/OddSha.lean/README.md) · [EvenClasses.lean](../../../../New/Congruences/FirstOrder/EvenClasses.lean/README.md) · [SelmerData.lean](../../../../New/Congruences/Selmer/SelmerData.lean/README.md)
+**Used by files:** [`src/Lib/Cyclotomic/OddSha.lean`](../../../Cyclotomic/OddSha.lean/README.md) · [`src/New/Congruences/FirstOrder/EvenClasses.lean`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/README.md) · [`src/New/Congruences/Selmer/SelmerData.lean`](../../../../New/Congruences/Selmer/SelmerData.lean/README.md)
 <!-- /frag:index -->

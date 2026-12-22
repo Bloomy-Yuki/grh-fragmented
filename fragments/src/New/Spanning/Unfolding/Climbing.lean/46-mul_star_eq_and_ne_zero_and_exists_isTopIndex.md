@@ -51,7 +51,7 @@ content_hash: 047f1f5e7bba
 ## 1 · `mul_star_eq_and_ne_zero_and_exists_isTopIndex` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2388bba0a666 noted=2388bba0a666 -->

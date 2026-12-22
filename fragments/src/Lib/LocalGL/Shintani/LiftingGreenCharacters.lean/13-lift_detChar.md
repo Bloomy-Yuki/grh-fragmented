@@ -47,9 +47,9 @@ content_hash: 875a012f8d08
 - [`algebraMap_pow_card_pred_eq_one`](../../../General/NumberTheory/FrobeniusOrbits.lean/09-pow_pred_eq_one_iff-and-2-more.md#frag-a231769a) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
 
 **Used by:**
-- [`New.exists_reindexGL_apply_eq_smul_of_finsum_ne_zero`](../../Iwahori/SortedExponents.lean/22-New.exists_reindexGL_apply_eq_smul_of_finsum_ne_zero.md#frag-863413de) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`New.Lift.mul_prod_rankPart_detChar`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/13-New.Lift.mul_prod_rankPart_detChar.md#frag-db2fc08e) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 - [`HasParahoricType.hasProductLabel`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/13-HasParahoricType.hasProductLabel.md#frag-f724eb0f) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`New.exists_reindexGL_apply_eq_smul_of_finsum_ne_zero`](../../Iwahori/SortedExponents.lean/22-New.exists_reindexGL_apply_eq_smul_of_finsum_ne_zero.md#frag-863413de) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`shintani_lift_labelChar`](20-shintani_lift_labelChar.md#frag-f7f78bc5)
 <!-- /frag:links -->
 

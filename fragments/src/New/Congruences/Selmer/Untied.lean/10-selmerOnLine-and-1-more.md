@@ -44,12 +44,12 @@ content_hash: 28eaa6689886
 - [`lineDirection`](09-lineDirection.md#frag-2ba63149)
 
 **Used by:**
-- [`IsTiedPrimes.relLength_tied_le_sum_ker`](21-IsTiedPrimes.relLength_tied_le_sum_ker.md#frag-0f25e88c)
 - [`selmerOnLine_zero`](14-selmerOnLine_zero.md#frag-17b718d5)
-- [`IsTiedPrimes.relLength_tied_le`](22-IsTiedPrimes.relLength_tied_le.md#frag-985819da)
 - [`IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine`](20-IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine.md#frag-abadc5b7)
+- [`IsTiedPrimes.relLength_tied_le_sum_ker`](21-IsTiedPrimes.relLength_tied_le_sum_ker.md#frag-0f25e88c)
+- [`IsTiedPrimes.relLength_tied_le`](22-IsTiedPrimes.relLength_tied_le.md#frag-985819da)
 - [`gaussVal_tiePolynomial_le`](../Line.lean/09-gaussVal_tiePolynomial_le.md#frag-143ba3a7) · `src/New/Congruences/Selmer/Line.lean`
-- [`coeff_shiftedDet_card`, `eval₂_shiftedDet`](11-eval2_shiftedDet-and-1-more.md#frag-4cf891cc)
+- [`eval₂_shiftedDet`, `coeff_shiftedDet_card`](11-eval2_shiftedDet-and-1-more.md#frag-be164e4e)
 - [`tiePolynomial`](12-tiePolynomial.md#frag-67075414)
 <!-- /frag:links -->
 

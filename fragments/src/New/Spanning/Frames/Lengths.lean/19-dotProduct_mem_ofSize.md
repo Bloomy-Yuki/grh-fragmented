@@ -40,7 +40,7 @@ content_hash: b892265267d3
 - [`vecsOfSize`](15-vecsOfSize-and-8-more.md#frag-363f80a1)
 
 **Used by:**
-- [`form_mem_ofSize`, `HasMatrixSize.mul`, `HasMatrixSize.mulVec`](20-HasMatrixSize.mulVec-and-8-more.md#frag-11296e65)
+- [`HasMatrixSize.mulVec`, `HasMatrixSize.mul`, `form_mem_ofSize`](20-HasMatrixSize.mulVec-and-8-more.md#frag-f6a37128)
 - [`adjoint_apply_mem_ofSize`](24-adjoint_apply_mem_ofSize.md#frag-51cf2235)
 <!-- /frag:links -->
 
@@ -48,7 +48,7 @@ content_hash: b892265267d3
 ## 1 · `dotProduct_mem_ofSize` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=831730af6455 noted=831730af6455 -->

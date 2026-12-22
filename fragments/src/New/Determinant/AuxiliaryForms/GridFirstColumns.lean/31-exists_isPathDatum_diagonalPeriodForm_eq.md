@@ -60,7 +60,7 @@ content_hash: 11e80aebf534
 ## 1 · `exists_isPathDatum_diagonalPeriodForm_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3c741ef3ec5c noted=3c741ef3ec5c -->

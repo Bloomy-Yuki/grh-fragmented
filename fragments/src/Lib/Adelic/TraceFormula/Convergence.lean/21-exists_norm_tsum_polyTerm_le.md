@@ -58,8 +58,8 @@ content_hash: 22bdb2491841
 - [`summable_kernelTerm`](16-summable_kernelTerm.md#frag-fcdd684e)
 
 **Used by:**
-- [`hasSum_geometricSide`](../ReduciblePolynomials.lean/09-hasSum_geometricSide.md#frag-3b15d3d1) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
 - [`integrable_tsum_polyTerm`](../ReduciblePolynomials.lean/05-measurable_tsum_polyTerm-and-1-more.md#frag-3b6fb6c8) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
+- [`hasSum_geometricSide`](../ReduciblePolynomials.lean/09-hasSum_geometricSide.md#frag-3b15d3d1) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
 <!-- /frag:links -->
 
 <a id="frag-e6ce01fb"></a>

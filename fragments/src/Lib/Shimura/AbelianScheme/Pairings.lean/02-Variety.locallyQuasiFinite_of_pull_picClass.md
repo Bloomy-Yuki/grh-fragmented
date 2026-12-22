@@ -56,9 +56,9 @@ content_hash: 25773079c39d
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`exists_isTwistedReduction_isIsogeny`](../../CongruenceRelation/HeckeNeighbours.lean/28-exists_isTwistedReduction_isIsogeny.md#frag-b8a41217) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`ThetaObject.isIsogeny_smul_id`](../../HeckeTower/Model.lean/31-ThetaObject.isIsogeny_smul_id.md#frag-ac23d9f8) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`exists_isIsogenyOfMatrix`](../../Uniformisation/TorusModel.lean/18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`exists_isTwistedReduction_isIsogeny`](../../CongruenceRelation/HeckeNeighbours.lean/28-exists_isTwistedReduction_isIsogeny.md#frag-b8a41217) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 <!-- /frag:links -->
 
 <a id="frag-0fd86376"></a>

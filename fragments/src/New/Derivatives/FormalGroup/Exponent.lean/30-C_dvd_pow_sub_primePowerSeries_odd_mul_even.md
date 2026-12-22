@@ -54,7 +54,7 @@ content_hash: 248239abc68a
 ## 1 · `C_dvd_pow_sub_primePowerSeries_odd_mul_even` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=acab378b4bf6 noted=acab378b4bf6 -->

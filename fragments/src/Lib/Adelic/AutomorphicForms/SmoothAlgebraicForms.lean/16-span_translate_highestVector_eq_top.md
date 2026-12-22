@@ -41,15 +41,15 @@ content_hash: 1a23847227ed
 - [`eq_zero_of_forall_map_translate_highestVector_eq_zero`](15-eq_zero_of_forall_gramForm_translate_eq_zero-and-1-more.md#frag-54dfdf7e)
 
 **Used by:**
-- [`mem_holomorphicData_of_highestVector`](../../../Weil/DualPair/HolomorphicData.lean/04-mem_holomorphicData_of_highestVector.md#frag-0f6392af) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 - [`highestVector_cyclic`](18-highestVector_cyclic-and-3-more.md#frag-fce0d1ff)
+- [`mem_holomorphicData_of_highestVector`](../../../Weil/DualPair/HolomorphicData.lean/04-mem_holomorphicData_of_highestVector.md#frag-0f6392af) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 <!-- /frag:links -->
 
 <a id="frag-1fa67788"></a>
 ## 1 · `span_translate_highestVector_eq_top` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c92cdb919e59 noted=c92cdb919e59 -->

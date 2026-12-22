@@ -45,9 +45,9 @@ content_hash: a6d40ea2aabc
 - [`residueCard_fixedFieldOf_decompGroup`, `isLocalGalois_decompGroup`](25-isLocalGalois_decompGroup-and-2-more.md#frag-1d0471b1)
 
 **Used by:**
-- [`SplitPlaces.decompGroup_le`](../../GreenbergWiles/SelmerLevels.lean/18-SplitPlaces.decompGroup_le.md#frag-097277a6) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
-- [`DiscreteModule.Z1.eq_zero_on_decompGroup`](../../GreenbergWiles/SelmerLevels.lean/06-DiscreteModule.Z1.eq_zero_on_decompGroup.md#frag-4e2265dc) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`eq_zero_on_decompGroup`](../../GaloisCohomology/TameSelmerCocycles.lean/08-eq_zero_on_decompGroup.md#frag-e885e7f4) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
+- [`DiscreteModule.Z1.eq_zero_on_decompGroup`](../../GreenbergWiles/SelmerLevels.lean/06-DiscreteModule.Z1.eq_zero_on_decompGroup.md#frag-4e2265dc) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`SplitPlaces.decompGroup_le`](../../GreenbergWiles/SelmerLevels.lean/18-SplitPlaces.decompGroup_le.md#frag-097277a6) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 <!-- /frag:links -->
 
 <a id="frag-1849d7ea"></a>

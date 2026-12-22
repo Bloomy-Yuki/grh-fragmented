@@ -47,8 +47,8 @@ content_hash: ef3996aef81b
 - [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`RealPlaceSizes.lengthAt_le_of_lengthLeAt`](54-RealPlaceSizes.lengthAt_le_of_lengthLeAt.md#frag-2400da0a)
 - [`RealPlaceSizes.lengthLeAt_of_lengthAt_le`](53-RealPlaceSizes.lengthLeAt_of_lengthAt_le.md#frag-6a83d563)
+- [`RealPlaceSizes.lengthAt_le_of_lengthLeAt`](54-RealPlaceSizes.lengthAt_le_of_lengthLeAt.md#frag-2400da0a)
 <!-- /frag:links -->
 
 <a id="frag-1d350abd"></a>

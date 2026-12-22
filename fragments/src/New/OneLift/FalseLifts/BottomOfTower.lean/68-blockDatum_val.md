@@ -53,7 +53,7 @@ content_hash: 6187fa6e22ce
 ## 1 · `blockDatum_val` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f0e79756c617 noted=f0e79756c617 -->

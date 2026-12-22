@@ -54,7 +54,7 @@ content_hash: 8458b89a9905
 ## 1 · `frobValue_div_mul_heckeCoeff_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=343efba94168 noted=343efba94168 -->

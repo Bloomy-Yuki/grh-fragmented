@@ -51,7 +51,7 @@ content_hash: e5b9bb292428
 ## 1 · `realFrameGram_ratToInf` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=37f97976f2c4 noted=37f97976f2c4 -->

@@ -53,10 +53,10 @@ content_hash: 99278f02fac8
 
 **Used by:**
 - [`classUnipotent_sub_one_div_M_row_integral`](07-classUnipotent_sub_one_div_M_row_integral.md#frag-080e9a0a)
-- [`genIndex_det_freeBlock`, `freeBlock_mulVec`](24-freeBlock_mulVec-and-1-more.md#frag-822bd4cd)
 - [`isIntegral_inv_mul_apply_eStar`](16-isIntegral_inv_mul_apply_eStar.md#frag-db16eddc)
-- [`exists_rowCoords_fst_eq`](29-exists_rowCoords_fst_eq.md#frag-ef1f1f8b)
 - [`freeBlock`](23-freeBlock.md#frag-f5705241)
+- [`freeBlock_mulVec`, `genIndex_det_freeBlock`](24-freeBlock_mulVec-and-1-more.md#frag-bec0a1c7)
+- [`exists_rowCoords_fst_eq`](29-exists_rowCoords_fst_eq.md#frag-ef1f1f8b)
 <!-- /frag:links -->
 
 <a id="frag-ea7a11ae"></a>

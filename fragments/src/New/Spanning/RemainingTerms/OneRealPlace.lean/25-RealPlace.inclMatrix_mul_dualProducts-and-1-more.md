@@ -47,8 +47,8 @@ content_hash: 3933ebd8b72c
 - [`RealPlace.realFrameGram_eq`](12-RealPlace.frameLeftInverse_mul_frameCols-and-3-more.md#frag-f8fe8aad)
 
 **Used by:**
-- [`conjTranspose_subframeCols_mul_J₁_mul_eq`](28-conjTranspose_subframeCols_mul_J1_mul_eq.md#frag-2ec2ee8d)
 - [`RealPlace.exists_isTriangularBasis`](27-RealPlace.exists_isTriangularBasis.md#frag-3bfd3d42)
+- [`conjTranspose_subframeCols_mul_J₁_mul_eq`](28-conjTranspose_subframeCols_mul_J1_mul_eq.md#frag-2ec2ee8d)
 - [`conjTranspose_frameCols_mul_J₁_mul_sub_eq_zero`](35-conjTranspose_frameCols_mul_J1_mul_sub_eq_zero-and-1-more.md#frag-da405d15)
 <!-- /frag:links -->
 

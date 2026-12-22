@@ -47,20 +47,20 @@ content_hash: 087af53cb5a1
 
 **Used by:**
 - [`mem_inf_stabilizer_of_integral`](../../../GaloisRep/Main/ThetaLift.lean/03-mem_inf_stabilizer_of_integral.md#frag-04ed6ce7) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`exists_finHeisenbergOp_add_vacElem`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/16-exists_finHeisenbergOp_add_vacElem.md#frag-36c3c9e6) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`finHeisenbergOp_mem_finitePart`](47-finHeisenbergOp_mem_finitePart.md#frag-3d93bb4d)
-- [`finHeisenbergOp_mem_standardData`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/10-finHeisenbergOp_mem_standardData.md#frag-3fbd158f) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
 - [`weilMatrixCoeff_finHeisenbergOp_eq_zero`](../../../GaloisRep/Main/ThetaLift.lean/05-weilMatrixCoeff_finHeisenbergOp_eq_zero.md#frag-41d2fb92) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`exists_zeroTermFin_finHeisenbergOp_eq_smul`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/31-exists_zeroTermFin_finHeisenbergOp_eq_smul.md#frag-614de069) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`span_finHeisenbergOp_rep_vacElem`](48-span_finHeisenbergOp_rep_vacElem.md#frag-677032bf)
-- [`dataInner_finHeisenbergOp_vacElem_eq_zero_of_sub_notMem`](31-dataInner_finHeisenbergOp_vacElem_eq_zero_of_sub_notMem.md#frag-743435e8)
-- [`finHeisenbergOp_add`](19-finHeisenbergOp_add.md#frag-7f816c70)
 - [`finHeisenbergOp_comm`](18-finHeisenbergOp_comm.md#frag-84aac04a)
+- [`finHeisenbergOp_add`](19-finHeisenbergOp_add.md#frag-7f816c70)
+- [`dataInner_finHeisenbergOp_vacElem_eq_zero_of_sub_notMem`](31-dataInner_finHeisenbergOp_vacElem_eq_zero_of_sub_notMem.md#frag-743435e8)
+- [`map_eq_zero_of_map_integrated_eq_zero`](38-map_eq_zero_of_map_integrated_eq_zero.md#frag-d8fe71a6)
+- [`finHeisenbergOp_mem_finitePart`](47-finHeisenbergOp_mem_finitePart.md#frag-3d93bb4d)
+- [`span_finHeisenbergOp_rep_vacElem`](48-span_finHeisenbergOp_rep_vacElem.md#frag-677032bf)
+- [`finHeisenbergOp_mem_standardData`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/10-finHeisenbergOp_mem_standardData.md#frag-3fbd158f) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
+- [`heisenbergFinPart_translateDatum_of_disjoint`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/06-heisenbergFinPart_translateDatum_of_disjoint.md#frag-f3c006ff) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`gluedVacuum_eq_sum_translates`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/16-gluedVacuum_eq_sum_translates.md#frag-a2e3908f) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`New.Seesaw.isAdmissibleCombination_weil_vacElem`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/34-New.Seesaw.isAdmissibleCombination_weil_vacElem.md#frag-b2ccf9c9) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
-- [`map_eq_zero_of_map_integrated_eq_zero`](38-map_eq_zero_of_map_integrated_eq_zero.md#frag-d8fe71a6)
 - [`exists_finEval_finHeisenbergOp_vacElem`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/22-exists_finEval_finHeisenbergOp_vacElem.md#frag-f13c4dd3) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`heisenbergFinPart_translateDatum_of_disjoint`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/06-heisenbergFinPart_translateDatum_of_disjoint.md#frag-f3c006ff) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`exists_finHeisenbergOp_add_vacElem`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/16-exists_finHeisenbergOp_add_vacElem.md#frag-36c3c9e6) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`exists_zeroTermFin_finHeisenbergOp_eq_smul`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/31-exists_zeroTermFin_finHeisenbergOp_eq_smul.md#frag-614de069) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`finHeisenbergOp_neighbourTranslation_add`](../../../../New/UpperBound/Seesaw/NeighbourVacuum.lean/07-finHeisenbergOp_neighbourTranslation_add.md#frag-f870114f) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
 <!-- /frag:links -->
 

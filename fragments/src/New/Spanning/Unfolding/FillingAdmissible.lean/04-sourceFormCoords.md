@@ -43,20 +43,20 @@ content_hash: ebf95313c75e
 - [`filling_fits`](02-filling_fits.md#frag-4a38336f)
 
 **Used by:**
-- [`comap_scaledPoincare_eq_comap_goodPoincare`](../../SecondMoment/SpanningTheorem.lean/20-comap_scaledPoincare_eq_comap_goodPoincare.md#frag-1142d17e) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`exists_poincareAt_eq_poincareMap_comp`](../SeriesPeriod.lean/28-exists_poincareAt_eq_poincareMap_comp.md#frag-312c1f4c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`exists_le_finrank_iSup_range_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/24-exists_le_finrank_iSup_range_normalizedPoincare.md#frag-333bed3c) · `src/New/Reduction/ShortAndEnough.lean`
-- [`isSpread_goodPoincare`](../../SecondMoment/SpanningTheorem.lean/21-isSpread_goodPoincare.md#frag-3408dff8) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`poincare_eq_poincareMap_comp`](../SeriesPeriod.lean/30-poincare_eq_poincareMap_comp.md#frag-66bbe1da) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`scaledPoincare`](../../SecondMoment/SpanningTheorem.lean/09-scaledPoincare.md#frag-6d78be8c) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
 - [`hasAmplitudeBlocks_scaledPoincare`](../../SecondMoment/SpanningTheorem.lean/10-hasAmplitudeBlocks_scaledPoincare.md#frag-bbb0850f) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`comap_scaledPoincare_eq_comap_goodPoincare`](../../SecondMoment/SpanningTheorem.lean/20-comap_scaledPoincare_eq_comap_goodPoincare.md#frag-1142d17e) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`isSpread_goodPoincare`](../../SecondMoment/SpanningTheorem.lean/21-isSpread_goodPoincare.md#frag-3408dff8) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`exists_poincareAt_eq_poincareMap_comp`](../SeriesPeriod.lean/28-exists_poincareAt_eq_poincareMap_comp.md#frag-9a48dd4d) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`poincare_eq_poincareMap_comp`](../SeriesPeriod.lean/30-poincare_eq_poincareMap_comp.md#frag-66bbe1da) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-a5d8780a"></a>
 ## 1 · `sourceFormCoords` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4ad836442971 noted=4ad836442971 -->

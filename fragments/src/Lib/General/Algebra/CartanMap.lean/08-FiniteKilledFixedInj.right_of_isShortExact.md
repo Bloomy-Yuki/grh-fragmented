@@ -42,10 +42,10 @@ content_hash: fc6142b7327d
 - [`FiniteKilledFixedInj`](06-FiniteKilledFixedInj.md#frag-90fb177f)
 
 **Used by:**
-- [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](../../../ClassField/GreenbergWiles/CocycleCounts.lean/22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md#frag-0682f6ea) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`devissage_induction`](11-devissage_induction.md#frag-1b3b8711)
 - [`New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_hasFewCocycles`](../../../ClassField/GreenbergWiles/CocycleCounts.lean/19-New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_h.md#frag-29f29556) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](../../../ClassField/GreenbergWiles/CocycleCounts.lean/22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md#frag-0682f6ea) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
 - [`card_mul_card_le_of_le_pairingAnnihilator`](../../../ClassField/LocalDuality/DualityInequality.lean/06-card_mul_card_le_of_le_pairingAnnihilator.md#frag-ad1bed37) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`devissage_induction`](11-devissage_induction.md#frag-1b3b8711)
 - [`IsMultiplicative`](27-IsMultiplicative.md#frag-b4aebe53)
 <!-- /frag:links -->
 

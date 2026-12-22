@@ -46,19 +46,19 @@ content_hash: d4aa1501bfea
 - [`CriticalPair.ratio`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-ed86623c) · `src/New/Determinant/Twist/FitTwists.lean`
 
 **Used by:**
-- [`exists_stickelbergerSystem_β_le_and_norm_eq`](../LValueSystems.lean/14-exists_stickelbergerSystem_-_le_and_norm_eq.md#frag-0643387a) · `src/New/Congruences/Selmer/LValueSystems.lean`
-- [`apply_insert_eq_mul_eulerFactor`](../LValueSystems.lean/12-apply_insert_eq_mul_eulerFactor.md#frag-1f14d1cb) · `src/New/Congruences/Selmer/LValueSystems.lean`
-- [`exists_isTwistMeasure_of_z_eq_one`](10-exists_isTwistMeasure_of_z_eq_one.md#frag-2054f542)
-- [`norm_apply_twist`](../LValueSystems.lean/13-norm_apply_twist.md#frag-48bf9a29) · `src/New/Congruences/Selmer/LValueSystems.lean`
-- [`exists_isTwistMeasure`](11-exists_isTwistMeasure.md#frag-557ab84b)
 - [`isTwistMeasure_integralAlgebraicPart`](05-isTwistMeasure_integralAlgebraicPart.md#frag-d09e63fc)
+- [`exists_isTwistMeasure_of_z_eq_one`](10-exists_isTwistMeasure_of_z_eq_one.md#frag-2054f542)
+- [`exists_isTwistMeasure`](11-exists_isTwistMeasure.md#frag-557ab84b)
+- [`apply_insert_eq_mul_eulerFactor`](../LValueSystems.lean/12-apply_insert_eq_mul_eulerFactor.md#frag-1f14d1cb) · `src/New/Congruences/Selmer/LValueSystems.lean`
+- [`norm_apply_twist`](../LValueSystems.lean/13-norm_apply_twist.md#frag-48bf9a29) · `src/New/Congruences/Selmer/LValueSystems.lean`
+- [`exists_stickelbergerSystem_β_le_and_norm_eq`](../LValueSystems.lean/14-exists_stickelbergerSystem_-_le_and_norm_eq.md#frag-0643387a) · `src/New/Congruences/Selmer/LValueSystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-4324d53a"></a>
 ## 1 · `IsTwistMeasure` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e605af54ede5 noted=e605af54ede5 -->

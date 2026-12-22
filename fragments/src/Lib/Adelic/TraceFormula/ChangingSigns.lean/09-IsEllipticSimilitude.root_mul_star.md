@@ -49,7 +49,7 @@ content_hash: cb70530fab46
 ## 1 · `IsEllipticSimilitude.root_mul_star` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=849da4648c68 noted=849da4648c68 -->

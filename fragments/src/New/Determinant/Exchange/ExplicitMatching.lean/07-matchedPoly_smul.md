@@ -47,7 +47,7 @@ content_hash: a60676a2a545
 ## 1 · `matchedPoly_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e6536ee7256e noted=e6536ee7256e -->

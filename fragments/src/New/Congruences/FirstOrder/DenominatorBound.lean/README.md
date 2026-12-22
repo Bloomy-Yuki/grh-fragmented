@@ -50,7 +50,7 @@
 | 38 | [`exists_operator_det_clearingBound`](38-exists_operator_det_clearingBound.md) | theorem | 1298–1368 | — | — | ⬜ | *not described yet* |
 | 39 | [`denominatorLe_clearingBound`](39-denominatorLe_clearingBound.md) | theorem | 1371–1397 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [AuxiliaryPrimeTie.lean](../AuxiliaryPrimeTie.lean/README.md) · [HeckeStrings.lean](../HeckeStrings.lean/README.md) · [RibetElement.lean](../RibetElement.lean/README.md) · [TrianglePrimes.lean](../TrianglePrimes.lean/README.md) · [BaseLevelOfLabel.lean](../../GaloisRepresentations/BaseLevelOfLabel.lean/README.md)
+**Uses files:** [`src/New/Congruences/FirstOrder/`](../README.md) · [`src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`](../../GaloisRepresentations/BaseLevelOfLabel.lean/README.md)
 
-**Used by files:** [FitTwistsExist.lean](../../FitTwistsExist.lean/README.md)
+**Used by files:** [`src/New/Congruences/FitTwistsExist.lean`](../../FitTwistsExist.lean/README.md)
 <!-- /frag:index -->

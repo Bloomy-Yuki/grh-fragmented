@@ -52,7 +52,7 @@ content_hash: "12606484e578"
 ## 1 · `movedFrame_inv_blockEmb_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4e2ed7d50b15 noted=4e2ed7d50b15 -->

@@ -44,7 +44,7 @@ $$D=(x,\ x_1=\lfloor e^W\rfloor,\ b,\ m,\ r,\ s,\ T,\ p_0,p_1,\ \alpha,\ N,\ \be
 - [`K`](../FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`Parameters.IsAdmissibleData.exists_hasFields`](31-Parameters.IsAdmissibleData.exists_hasFields.md#frag-0d0e7822)
+- [`Parameters.IsAdmissibleData.exists_hasFields`](31-Parameters.IsAdmissibleData.exists_hasFields.md#frag-c600bdd3)
 - [`eventually_exists_data_of_isAdmissibleData`](32-eventually_exists_data_of_isAdmissibleData.md#frag-330d1568)
 <!-- /frag:links -->
 

@@ -48,7 +48,7 @@ content_hash: 8f86b100cb53
 ## 1 · `exists_isReversedPair` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=60b9c32490b8 noted=60b9c32490b8 -->

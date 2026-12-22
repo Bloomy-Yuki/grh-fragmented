@@ -48,7 +48,7 @@ content_hash: 0f0e58aa2f2d
 ## 1 · `map_val_val_mem_range_of_mem_principalIdeles` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=73f95b3eaddf noted=73f95b3eaddf -->

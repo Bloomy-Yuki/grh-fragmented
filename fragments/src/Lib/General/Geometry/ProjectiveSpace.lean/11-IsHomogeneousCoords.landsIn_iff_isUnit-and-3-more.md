@@ -46,11 +46,11 @@ content_hash: ddc40671dcfe
 - [`landsIn_inf`](../LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-14785b2c) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`exists_ne_zero`](21-mul-and-2-more.md#frag-1578e616)
-- [`IsProjEmbedding.eq_of_isHomogeneousCoords`](25-IsProjEmbedding.eq_of_isHomogeneousCoords.md#frag-4df5691c)
 - [`isHomogeneousCoords_mul_prod`](17-isHomogeneousCoords_mul_prod.md#frag-be0d89f3)
 - [`smul`](19-pull_iff-and-1-more.md#frag-cf41f82d)
 - [`map`](20-map.md#frag-eaffdab3)
+- [`exists_ne_zero`](21-mul-and-2-more.md#frag-1578e616)
+- [`IsProjEmbedding.eq_of_isHomogeneousCoords`](25-IsProjEmbedding.eq_of_isHomogeneousCoords.md#frag-4df5691c)
 - [`IsLinearSystem.mul`](18-IsLinearSystem.mul.md#frag-acb03d8d)
 <!-- /frag:links -->
 

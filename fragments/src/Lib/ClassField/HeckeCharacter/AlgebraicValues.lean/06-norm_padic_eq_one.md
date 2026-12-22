@@ -49,7 +49,7 @@ content_hash: 738d9e4ccd95
 ## 1 · `norm_padic_eq_one` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe7464886064 noted=fe7464886064 -->

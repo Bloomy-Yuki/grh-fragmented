@@ -38,23 +38,23 @@ content_hash: bcc6ce7ae531
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`isImage_blockLocus_smul`](42-isImage_blockLocus_smul.md#frag-027a6a69)
-- [`integral_indicator_iwasawaSet_mul`](41-integral_indicator_iwasawaSet_mul.md#frag-071acf00)
 - [`mem_blockDiagonalGroup`](03-mem_blockDiagonalGroup-and-1-more.md#frag-1390c4e4)
-- [`mem_intGL_of_mul_radical`](06-mem_intGL_of_mul_radical.md#frag-18f622d6)
-- [`eq_zero_of_coprime_factors`](48-eq_zero_of_coprime_factors.md#frag-2726a9b5)
-- [`exists_mul_mem_iwasawaSet`](21-exists_mul_mem_iwasawaSet.md#frag-6f5b511a)
-- [`diagonal_blocks_mul_radical`](05-diagonal_blocks_mul_radical.md#frag-8f41fa16)
-- [`mul_mem_iwasawaSet_iff`](09-mul_mem_iwasawaSet_iff.md#frag-9a250dee)
 - [`conj_mem_range_radicalHom`](04-conj_mem_range_radicalHom.md#frag-cc163378)
+- [`diagonal_blocks_mul_radical`](05-diagonal_blocks_mul_radical.md#frag-8f41fa16)
+- [`mem_intGL_of_mul_radical`](06-mem_intGL_of_mul_radical.md#frag-e28d3b82)
+- [`mul_mem_iwasawaSet_iff`](09-mul_mem_iwasawaSet_iff.md#frag-9a250dee)
+- [`exists_mul_mem_iwasawaSet`](21-exists_mul_mem_iwasawaSet.md#frag-6f5b511a)
 - [`isSlice_blockLocus`](38-isSlice_blockLocus.md#frag-da24987e)
+- [`integral_indicator_iwasawaSet_mul`](41-integral_indicator_iwasawaSet_mul.md#frag-c09432ff)
+- [`isImage_blockLocus_smul`](42-isImage_blockLocus_smul.md#frag-027a6a69)
+- [`eq_zero_of_coprime_factors`](48-eq_zero_of_coprime_factors.md#frag-2726a9b5)
 <!-- /frag:links -->
 
 <a id="frag-126e28ca"></a>
 ## 1 · `blockDiagonalGroup` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=49acec608a0e noted=49acec608a0e -->

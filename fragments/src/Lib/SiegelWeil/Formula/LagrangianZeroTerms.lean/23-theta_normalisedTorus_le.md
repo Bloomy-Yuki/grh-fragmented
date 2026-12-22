@@ -57,9 +57,9 @@ content_hash: ff213fb9eea2
 - [`hasSum_mixedValue_theta_splitWeil`](20-mixedValue_splitWeil-and-1-more.md#frag-67df9642)
 
 **Used by:**
-- [`exists_doubling_bound`](../../RallisInner/Doubling.lean/20-exists_doubling_bound.md#frag-081cf9b8) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub`](../WeilRange.lean/10-New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub.md#frag-4f7ad37b) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`New.SiegelWeil.integrable_theta_splitWeil`](../WeilRange.lean/15-New.SiegelWeil.integrable_theta_splitWeil.md#frag-efda9851) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`exists_doubling_bound`](../../RallisInner/Doubling.lean/20-exists_doubling_bound.md#frag-081cf9b8) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 <!-- /frag:links -->
 
 <a id="frag-baac3657"></a>

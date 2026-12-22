@@ -42,8 +42,8 @@ content_hash: d76547e57516
 
 **Used by:**
 - [`omega_mem_raises_of_jet_minorProd_le`](10-omega_mem_raises_of_jet_minorProd_le.md#frag-8bbdd2c9)
-- [`mem_raises_predictedDivisibility`](12-mem_raises_predictedDivisibility.md#frag-b3cad74b)
 - [`mem_raises_of_standardData`](11-mem_raises_of_standardData.md#frag-e2fbccb7)
+- [`mem_raises_predictedDivisibility`](12-mem_raises_predictedDivisibility.md#frag-b3cad74b)
 <!-- /frag:links -->
 
 <a id="frag-34dc5117"></a>

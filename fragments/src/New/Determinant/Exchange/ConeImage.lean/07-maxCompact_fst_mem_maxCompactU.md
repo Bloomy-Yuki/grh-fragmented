@@ -50,7 +50,7 @@ content_hash: 599fef6a59cd
 ## 1 · `maxCompact_fst_mem_maxCompactU` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=915079f41784 noted=915079f41784 -->

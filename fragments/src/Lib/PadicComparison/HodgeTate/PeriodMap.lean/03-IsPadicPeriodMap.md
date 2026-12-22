@@ -50,15 +50,15 @@ content_hash: 17fa4c635e77
 
 **Used by:**
 - [`map_J_tensorAction_eq_pull`](../../CrystallineFrobenius.lean/16-map_J_tensorAction_eq_pull.md#frag-1557dd4b) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`exists_period_map`](05-exists_period_map.md#frag-bacf0860)
 - [`sum_linearFrob_apply_eq_zero`](../../CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-cb2e49da) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`exists_period_map`](05-exists_period_map.md#frag-bacf0860)
 <!-- /frag:links -->
 
 <a id="frag-fc0f1a30"></a>
 ## 1 · `IsPadicPeriodMap` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=71987717eefe noted=71987717eefe -->

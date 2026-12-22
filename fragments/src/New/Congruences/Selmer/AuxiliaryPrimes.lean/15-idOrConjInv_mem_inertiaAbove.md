@@ -47,17 +47,17 @@ content_hash: a7bea84f23f0
 - [`IsPlaceOver.conjPlace_star`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/35-conjPlace_conjPlace-and-2-more.md#frag-c3c4ff3e) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 
 **Used by:**
-- [`sahGroup_le_normalClosure`](../SelmerData.lean/27-sahGroup_le_normalClosure.md#frag-07fc0dcd) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`exists_tame_relations`](../../FirstOrder/TraceRelations.lean/30-exists_tame_relations.md#frag-7c3d1274) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine`](../Untied.lean/20-IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine.md#frag-9a2e59b0) · `src/New/Congruences/Selmer/Untied.lean`
 - [`coboundary_mem_obeying_tieRelations`](../Count.lean/06-coboundary_mem_obeying_tieRelations.md#frag-f8ccbb84) · `src/New/Congruences/Selmer/Count.lean`
+- [`sahGroup_le_normalClosure`](../SelmerData.lean/27-sahGroup_le_normalClosure.md#frag-07fc0dcd) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine`](../Untied.lean/20-IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine.md#frag-9a2e59b0) · `src/New/Congruences/Selmer/Untied.lean`
 <!-- /frag:links -->
 
 <a id="frag-3063c59f"></a>
 ## 1 · `idOrConjInv_mem_inertiaAbove` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e5d818b3531d noted=e5d818b3531d -->

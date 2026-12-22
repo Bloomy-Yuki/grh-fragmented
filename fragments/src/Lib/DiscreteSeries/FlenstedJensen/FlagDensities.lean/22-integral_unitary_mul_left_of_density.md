@@ -49,7 +49,7 @@ content_hash: 4050379b09aa
 ## 1 · `integral_unitary_mul_left_of_density` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=95a74d2f033c noted=95a74d2f033c -->

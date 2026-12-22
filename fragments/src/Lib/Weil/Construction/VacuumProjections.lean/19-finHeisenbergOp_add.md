@@ -47,15 +47,15 @@ content_hash: ae9dc7ada7ac
 - [`finHeisenbergOp_finHeisenbergOp`](03-finHeisenbergOp_finHeisenbergOp.md#frag-1ec5f5fb)
 
 **Used by:**
-- [`finHeisenbergOp_mulVec_add_vacElem`](42-finHeisenbergOp_mulVec_add_vacElem.md#frag-228d4641)
 - [`finHeisenbergOp_projOn`](21-finHeisenbergOp_projOn.md#frag-ad1eab5a)
+- [`finHeisenbergOp_mulVec_add_vacElem`](42-finHeisenbergOp_mulVec_add_vacElem.md#frag-228d4641)
 <!-- /frag:links -->
 
 <a id="frag-7f816c70"></a>
 ## 1 · `finHeisenbergOp_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=71220352ee38 noted=71220352ee38 -->

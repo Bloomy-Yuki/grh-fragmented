@@ -45,17 +45,17 @@ content_hash: b08d5da364d8
 - [`Modulus.stdLevelIndex_levelOfSubgroup`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/17-Modulus.stdLevelIndex_levelOfSubgroup-and-1-more.md#frag-7e7a9c6d) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 
 **Used by:**
-- [`inner_lowerChainAtLevel`](../../../Determinant/Chain/ChainNorms.lean/24-inner_lowerChainAtLevel.md#frag-196c72ca) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`IsFlatRestriction.integral_lowerChainUpTo`](../../../Determinant/AuxiliaryForms/FirstPath.lean/14-IsFlatRestriction.integral_lowerChainUpTo.md#frag-39c6ca14) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
 - [`exists_integral_lowerChainUpTo_eq_lastPathPeriod`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/12-exists_integral_lowerChainUpTo_eq_lastPathPeriod.md#frag-4019f8c5) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`triangleGLCard_false_eq_prod`](../../../Determinant/Chain/ChainNorms.lean/22-triangleGLCard_false_eq_prod.md#frag-7402620e) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`inner_lowerChainAtLevel`](../../../Determinant/Chain/ChainNorms.lean/24-inner_lowerChainAtLevel.md#frag-196c72ca) · `src/New/Determinant/Chain/ChainNorms.lean`
 <!-- /frag:links -->
 
 <a id="frag-444c0276"></a>
 ## 1 · `card_GL_levelModulus` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9e88969909e5 noted=9e88969909e5 -->

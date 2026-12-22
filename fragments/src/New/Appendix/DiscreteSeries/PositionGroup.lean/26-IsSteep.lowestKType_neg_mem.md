@@ -42,15 +42,15 @@ content_hash: 051d330e5e47
 - [`HasLargeGap`, `lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`IsSteep.exists_volume_le_mul_norm_integral_dsCoeff`](29-IsSteep.exists_volume_le_mul_norm_integral_dsCoeff.md#frag-402e2b59)
 - [`IsSteep.exists_isStationary_conjTranspose_mul_mul_eq_one`](28-IsSteep.exists_isStationary_conjTranspose_mul_mul_eq_one.md#frag-6aa2846b)
+- [`IsSteep.exists_volume_le_mul_norm_integral_dsCoeff`](29-IsSteep.exists_volume_le_mul_norm_integral_dsCoeff.md#frag-402e2b59)
 <!-- /frag:links -->
 
 <a id="frag-bf3bb6b4"></a>
 ## 1 · `IsSteep.lowestKType_neg_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9d415d01bdc9 noted=9d415d01bdc9 -->

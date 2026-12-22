@@ -70,9 +70,9 @@ content_hash: 5818d2e0ba52
 - [`integral_conj_pairTheta_mul_algFormCoeff_eq_zero`](05-integral_conj_pairTheta_mul_algFormCoeff_eq_zero.md#frag-77627366)
 
 **Used by:**
-- [`stdClassSum_gramForm_eq_zero_of_rank_one`](11-stdClassSum_gramForm_eq_zero_of_rank_one.md#frag-0566a8f3)
 - [`stdClassSum_gramForm_eq_zero_of_mem_falseLiftsAt`](../../ComparisonOperator/GluingMaps.lean/47-stdClassSum_gramForm_eq_zero_of_mem_falseLiftsAt.md#frag-1d718ccf) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`stdClassSum_gramForm_kernelVector_eq_zero`](07-stdClassSum_gramForm_kernelVector_eq_zero.md#frag-7c6eb888)
+- [`stdClassSum_gramForm_eq_zero_of_rank_one`](11-stdClassSum_gramForm_eq_zero_of_rank_one.md#frag-0566a8f3)
 <!-- /frag:links -->
 
 <a id="frag-dd710802"></a>

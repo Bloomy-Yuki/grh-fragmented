@@ -48,9 +48,9 @@ content_hash: da93b56a8e83
 - [`coeff_congruencePart`](../IntegralParameter.lean/22-coeff_congruencePart-and-3-more.md#frag-c56ecf65) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 
 **Used by:**
-- [`exists_rescale_piPrime_formalParam_eq`](08-exists_rescale_piPrime_formalParam_eq.md#frag-0d2b0089)
-- [`constantCoeff_formalParam`, `mem_integralSeriesRing_iff_exists_subst_formalParam`, `coeff_one_formalParam`](06-constantCoeff_formalParam-and-3-more.md#frag-8b0ba9e8)
+- [`constantCoeff_formalParam`, `coeff_one_formalParam`, `mem_integralSeriesRing_iff_exists_subst_formalParam`](06-constantCoeff_formalParam-and-3-more.md#frag-8b0ba9e8)
 - [`isUnit_coeff_primeNorm_of_rescale_formalParam_eq`](07-isUnit_coeff_primeNorm_of_rescale_formalParam_eq.md#frag-af86985f)
+- [`exists_rescale_piPrime_formalParam_eq`](08-exists_rescale_piPrime_formalParam_eq.md#frag-0d2b0089)
 - [`pow_le_maxDerivNorm_of_eq_primeNorm_pow`](../../../../New/Derivatives/Sharpness/OneCurve.lean/19-pow_le_maxDerivNorm_of_eq_primeNorm_pow.md#frag-cbc1e526) · `src/New/Derivatives/Sharpness/OneCurve.lean`
 <!-- /frag:links -->
 

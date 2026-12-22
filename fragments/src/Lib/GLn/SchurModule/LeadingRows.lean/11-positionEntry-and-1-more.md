@@ -39,13 +39,13 @@ content_hash: 819d57c8eb21
 - [`rankAt`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-ed5b8c73) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`aeval_fillingPoly_blockArray`](18-aeval_fillingPoly_blockArray.md#frag-02b56c43)
-- [`exists_row_eq_of_aeval_blockArray_ne_zero`](19-exists_row_eq_of_aeval_blockArray_ne_zero.md#frag-16a08494)
+- [`schurComplementArray`](13-schurComplementArray.md#frag-ba9a3acf)
 - [`det_positionEntry_append`](14-det_positionEntry_append.md#frag-2566f69d)
 - [`leadingFactor`](16-leadingFactor.md#frag-b4103c07)
-- [`schurComplementArray`](13-schurComplementArray.md#frag-ba9a3acf)
 - [`aeval_fillingPoly_leadingWedge`](17-aeval_fillingPoly_leadingWedge.md#frag-e673ef43)
-- [`eq_of_aeval_eq_of_isUnit_topBlock`](12-eq_of_aeval_eq_of_isUnit_topBlock.md#frag-909ec849)
+- [`aeval_fillingPoly_blockArray`](18-aeval_fillingPoly_blockArray.md#frag-02b56c43)
+- [`exists_row_eq_of_aeval_blockArray_ne_zero`](19-exists_row_eq_of_aeval_blockArray_ne_zero.md#frag-16a08494)
+- [`eq_of_aeval_eq_of_isUnit_topBlock`](12-eq_of_aeval_eq_of_isUnit_topBlock.md#frag-c6fca1b0)
 <!-- /frag:links -->
 
 <a id="frag-dc8231e9"></a>

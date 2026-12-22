@@ -32,7 +32,7 @@
 | 20 | [`exists_norm_partialKernel_spanStabilizer_le`](20-exists_norm_partialKernel_spanStabilizer_le.md) | theorem | 407–463 | — | — | ⬜ | *not described yet* |
 | 21 | [`exists_norm_tsum_polyTerm_le`](21-exists_norm_tsum_polyTerm_le.md) | theorem | 466–518 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Cuspidality.lean](../../AutomorphicForms/Cuspidality.lean/README.md) · [IsotropicStabiliser.lean](../IsotropicStabiliser.lean/README.md) · [KernelBound.lean](../KernelBound.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`](../../AutomorphicForms/Cuspidality.lean/README.md) · [`src/Lib/Adelic/TraceFormula/IsotropicStabiliser.lean`](../IsotropicStabiliser.lean/README.md) · [`src/Lib/Adelic/TraceFormula/KernelBound.lean`](../KernelBound.lean/README.md)
 
-**Used by files:** [ReduciblePolynomials.lean](../ReduciblePolynomials.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`](../ReduciblePolynomials.lean/README.md)
 <!-- /frag:index -->

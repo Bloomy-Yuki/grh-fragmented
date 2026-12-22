@@ -53,9 +53,9 @@ content_hash: 784cea8b01a6
 - [`New.Selmer.isChosen_chosenPlace`](../SelmerHypotheses.lean/14-New.Selmer.isChosen_chosenPlace.md#frag-a5a8431a) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 
 **Used by:**
+- [`New.Selmer.exists_isMainSummand_mainPair`](../../FitTwistsExist.lean/14-New.Selmer.exists_isMainSummand_mainPair.md#frag-a5faeb38) · `src/New/Congruences/FitTwistsExist.lean`
 - [`New.Selmer.denominatorLe_span_trivialLift`](../../FitTwistsExist.lean/18-New.Selmer.denominatorLe_span_trivialLift.md#frag-02c231d3) · `src/New/Congruences/FitTwistsExist.lean`
 - [`trivialLift_mem_range_typeProjection`](05-trivialLift_mem_range_typeProjection.md#frag-21991730)
-- [`New.Selmer.exists_isMainSummand_mainPair`](../../FitTwistsExist.lean/14-New.Selmer.exists_isMainSummand_mainPair.md#frag-a5faeb38) · `src/New/Congruences/FitTwistsExist.lean`
 <!-- /frag:links -->
 
 <a id="frag-651f1451"></a>

@@ -39,8 +39,8 @@ content_hash: c310cd0f94e0
 - [`cmCurve`](02-cmCurve-and-1-more.md#frag-fb041714)
 
 **Used by:**
-- [`norm_gal_periodFactor_div_mul_areaScale_sq`](../IntegralVacuum.lean/26-norm_gal_periodFactor_div_mul_areaScale_sq.md#frag-20ab6eb8) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`jetScale_ne_zero`](../IntegralVacuum.lean/25-jetScale_ne_zero.md#frag-312dc3b1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`norm_gal_periodFactor_div_mul_areaScale_sq`](../IntegralVacuum.lean/26-norm_gal_periodFactor_div_mul_areaScale_sq.md#frag-20ab6eb8) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`norm_iota_chowlaSelbergUnit`, `area_mul_norm_chowlaSelbergUnit_sq`](05-norm_iota_chowlaSelbergUnit-and-1-more.md#frag-6d940c4b)
 - [`periodFactor`](06-areaScale-and-2-more.md#frag-78421937)
 <!-- /frag:links -->
@@ -49,7 +49,7 @@ content_hash: c310cd0f94e0
 ## 1 · `chowlaSelbergUnit` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bd3db85cb999 noted=bd3db85cb999 -->

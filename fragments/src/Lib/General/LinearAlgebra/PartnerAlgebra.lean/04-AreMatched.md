@@ -40,63 +40,63 @@ content_hash: "023800353096"
 - [`invLastRows`, `firstCols`](03-invLastRows-and-1-more.md#frag-d5302fd5)
 
 **Used by:**
-- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md#frag-00d3f495) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`thetaLarge_eq_smul_of_areMatched`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/10-thetaLarge_eq_smul_of_areMatched.md#frag-02e8eff6) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`areMatched_det_mul`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/08-areMatched_det_mul.md#frag-0b9dbbd4) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
-- [`sum_formMap_eq_of_squareLaw`](../../../../New/Determinant/AuxiliaryForms/Turns.lean/35-sum_formMap_eq_of_squareLaw.md#frag-0d50c1c5) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`hasLeftInv_transpose_of_areMatched`](../../../../New/Determinant/Exchange/OneSquare.lean/04-hasLeftInv_transpose_of_areMatched.md#frag-0ea25f16) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`exists_localDatum_adjointDatum_eq_smul`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/08-exists_localDatum_adjointDatum_eq_smul.md#frag-1509437e) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`right_mul`](21-right_mul.md#frag-15f7210c)
-- [`exists_transfersPeriods_off_diagonal`](../../../../New/Determinant/AuxiliaryForms/Turns.lean/36-exists_transfersPeriods_off_diagonal.md#frag-1d587efe) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`mem_sameSectionPairs`](../../../../New/Determinant/Exchange/MatchingPartners.lean/26-mem_sameSectionPairs.md#frag-26551937) · `src/New/Determinant/Exchange/MatchingPartners.lean`
-- [`mul_stdClassSum_eq_integral_mul_modKernel`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/10-mul_stdClassSum_eq_integral_mul_modKernel.md#frag-2f7bf297) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
-- [`isPrimitiveMatrix_of_apply_transpose_ne_zero`](../../../../New/Determinant/Exchange/MatchingPartners.lean/24-isPrimitiveMatrix_of_apply_transpose_ne_zero.md#frag-325b25de) · `src/New/Determinant/Exchange/MatchingPartners.lean`
-- [`exists_linearMap_eq_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/20-exists_linearMap_eq_integral_modKernel.md#frag-35ffce7a) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`_root_.New.AreMatched.right_eq_pow_mul_apply_smul`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/07-_root_.New.AreMatched.right_eq_pow_mul_apply_smul.md#frag-3b818e44) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`turned_tupleAction`](../../../../New/Determinant/AuxiliaryForms/Turns.lean/16-turned_tupleAction.md#frag-48d9e66b) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`apply_invLastRows_eq_of_isPrimitiveMatrix`](../../../../New/Determinant/Exchange/MatchingPartners.lean/23-apply_invLastRows_eq_of_isPrimitiveMatrix.md#frag-4e9f0785) · `src/New/Determinant/Exchange/MatchingPartners.lean`
-- [`integral_modKernel_stackedDetProd`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/21-integral_modKernel_stackedDetProd.md#frag-5c32ed51) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`exists_areMatched_modDatum_eq`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/26-exists_areMatched_modDatum_eq.md#frag-5d00db04) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_eq_zero`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/11-New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_.md#frag-63677acc) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`exists_mul_stdClassSum_eq_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/24-exists_mul_stdClassSum_eq_integral_modKernel.md#frag-69db6b27) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`exists_quotMeasure_mul_eq_mul_integral_pairTheta`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/19-exists_quotMeasure_mul_eq_mul_integral_pairTheta.md#frag-712face3) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`_root_.New.AreMatched.unique`](../../../../New/Determinant/Chain/SquareLaw.lean/15-_root_.New.AreMatched.unique.md#frag-71f2ecfe) · `src/New/Determinant/Chain/SquareLaw.lean`
-- [`isLocallyConstant_comp_transpose`](../../../../New/Determinant/Exchange/MatchingPartners.lean/25-isLocallyConstant_comp_transpose.md#frag-772953f4) · `src/New/Determinant/Exchange/MatchingPartners.lean`
-- [`exists_stdClassSum_eq_mul_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/23-exists_stdClassSum_eq_mul_integral_modKernel.md#frag-7c0599da) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`hasLeftInv_of_areMatched`](../../../../New/Determinant/Exchange/OneSquare.lean/05-hasLeftInv_of_areMatched.md#frag-7fa8451c) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`SquareLaw`](../../../../New/Determinant/Chain/SquareLaw.lean/02-SquareLaw.md#frag-7fd0ae3b) · `src/New/Determinant/Chain/SquareLaw.lean`
-- [`sum_eq_of_squareLaw`](../../../../New/Determinant/AuxiliaryForms/Turns.lean/21-sum_eq_of_squareLaw.md#frag-82346da3) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`exchange_of_matches`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/12-exchange_of_matches.md#frag-878421e6) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`areMatched_det_one`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/25-areMatched_det_one.md#frag-8efa3366) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`equivariant_and_exists_sum_eq_of_areMatched`](../../../../New/Determinant/Exchange/OneSquare.lean/29-equivariant_and_exists_sum_eq_of_areMatched.md#frag-93fa1b76) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`exists_transfersPeriods_diagonal`](../../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/27-exists_transfersPeriods_diagonal.md#frag-94550c99) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`left_mul`](20-left_mul.md#frag-9957b6a9)
-- [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](../../../../New/Determinant/Exchange/OneSquare.lean/28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-9f83da65) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`_root_.New.AreMatched.translate`](../../../../New/Determinant/Chain/SquareLaw.lean/16-_root_.New.AreMatched.translate.md#frag-a0b30c9a) · `src/New/Determinant/Chain/SquareLaw.lean`
-- [`columnPeriod_eq_mul_rowPeriod`](../../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/26-columnPeriod_eq_mul_rowPeriod.md#frag-a48a6955) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`areMatched_matchOf`](../../../../New/Determinant/Chain/SquareLaw.lean/14-areMatched_matchOf.md#frag-a4fc8d5e) · `src/New/Determinant/Chain/SquareLaw.lean`
-- [`exchange_theorem`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/27-exchange_theorem.md#frag-aa84aa83) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`New.Rows.areMatched_block`](../../../../New/Determinant/Exchange/MatchingPartners.lean/03-New.Rows.areMatched_block.md#frag-afd44c3b) · `src/New/Determinant/Exchange/MatchingPartners.lean`
-- [`areMatched_columnFourier`](../../../../New/Determinant/AuxiliaryForms/Turns.lean/15-areMatched_columnFourier.md#frag-b19774b0) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`exists_mul_thetaSmall_adjointDatum_eq_mul_integral`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/09-exists_mul_thetaSmall_adjointDatum_eq_mul_integral.md#frag-bbc8cf55) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`lift_of_reduction`](19-lift_of_reduction.md#frag-be4a12ac)
-- [`exchange_identity`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/28-exchange_identity.md#frag-c3d766f0) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_isEquivariantLift_eq_thetaLarge_sub_smul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/13-exists_isEquivariantLift_eq_thetaLarge_sub_smul.md#frag-c9cccee1) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
+- [`left_mul`](20-left_mul.md#frag-9957b6a9)
+- [`right_mul`](21-right_mul.md#frag-15f7210c)
 - [`areMatched_stdRowDatum_stdColDatum`](../../../SiegelWeil/Tower/LineGaussSums.lean/09-areMatched_stdRowDatum_stdColDatum.md#frag-cec3f3ac) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`columnPeriod_eq_mul_rowPeriod`](../../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/26-columnPeriod_eq_mul_rowPeriod.md#frag-a48a6955) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`exists_transfersPeriods_diagonal`](../../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/27-exists_transfersPeriods_diagonal.md#frag-94550c99) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`areMatched_columnFourier`](../../../../New/Determinant/AuxiliaryForms/Turns.lean/15-areMatched_columnFourier.md#frag-b19774b0) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`turned_tupleAction`](../../../../New/Determinant/AuxiliaryForms/Turns.lean/16-turned_tupleAction.md#frag-48d9e66b) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`exists_isPathDatum`](../../../../New/Determinant/AuxiliaryForms/Turns.lean/20-exists_isPathDatum.md#frag-e60dfb8e) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`sum_eq_of_squareLaw`](../../../../New/Determinant/AuxiliaryForms/Turns.lean/21-sum_eq_of_squareLaw.md#frag-82346da3) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`sum_formMap_eq_of_squareLaw`](../../../../New/Determinant/AuxiliaryForms/Turns.lean/35-sum_formMap_eq_of_squareLaw.md#frag-0d50c1c5) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`exists_transfersPeriods_off_diagonal`](../../../../New/Determinant/AuxiliaryForms/Turns.lean/36-exists_transfersPeriods_off_diagonal.md#frag-1d587efe) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`SquareLaw`](../../../../New/Determinant/Chain/SquareLaw.lean/02-SquareLaw.md#frag-7fd0ae3b) · `src/New/Determinant/Chain/SquareLaw.lean`
+- [`areMatched_matchOf`](../../../../New/Determinant/Chain/SquareLaw.lean/14-areMatched_matchOf.md#frag-a4fc8d5e) · `src/New/Determinant/Chain/SquareLaw.lean`
+- [`_root_.New.AreMatched.unique`](../../../../New/Determinant/Chain/SquareLaw.lean/15-_root_.New.AreMatched.unique.md#frag-71f2ecfe) · `src/New/Determinant/Chain/SquareLaw.lean`
+- [`_root_.New.AreMatched.translate`](../../../../New/Determinant/Chain/SquareLaw.lean/16-_root_.New.AreMatched.translate.md#frag-a0b30c9a) · `src/New/Determinant/Chain/SquareLaw.lean`
+- [`exists_isEquivariantLift_eq_thetaLarge_sub_smul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/13-exists_isEquivariantLift_eq_thetaLarge_sub_smul.md#frag-c9cccee1) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
+- [`exists_linearMap_eq_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/20-exists_linearMap_eq_integral_modKernel.md#frag-35ffce7a) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`integral_modKernel_stackedDetProd`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/21-integral_modKernel_stackedDetProd.md#frag-5c32ed51) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`exists_stdClassSum_eq_of_exchange`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/22-exists_stdClassSum_eq_of_exchange.md#frag-fed9e059) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`exists_stdClassSum_eq_mul_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/23-exists_stdClassSum_eq_mul_integral_modKernel.md#frag-7c0599da) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`exists_mul_stdClassSum_eq_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/24-exists_mul_stdClassSum_eq_integral_modKernel.md#frag-69db6b27) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`areMatched_det_one`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/25-areMatched_det_one.md#frag-8efa3366) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`New.Rows.areMatched_block`](../../../../New/Determinant/Exchange/MatchingPartners.lean/03-New.Rows.areMatched_block.md#frag-afd44c3b) · `src/New/Determinant/Exchange/MatchingPartners.lean`
+- [`apply_invLastRows_eq_of_isPrimitiveMatrix`](../../../../New/Determinant/Exchange/MatchingPartners.lean/23-apply_invLastRows_eq_of_isPrimitiveMatrix.md#frag-4e9f0785) · `src/New/Determinant/Exchange/MatchingPartners.lean`
+- [`isPrimitiveMatrix_of_apply_transpose_ne_zero`](../../../../New/Determinant/Exchange/MatchingPartners.lean/24-isPrimitiveMatrix_of_apply_transpose_ne_zero.md#frag-325b25de) · `src/New/Determinant/Exchange/MatchingPartners.lean`
+- [`isLocallyConstant_comp_transpose`](../../../../New/Determinant/Exchange/MatchingPartners.lean/25-isLocallyConstant_comp_transpose.md#frag-772953f4) · `src/New/Determinant/Exchange/MatchingPartners.lean`
+- [`mem_sameSectionPairs`](../../../../New/Determinant/Exchange/MatchingPartners.lean/26-mem_sameSectionPairs.md#frag-26551937) · `src/New/Determinant/Exchange/MatchingPartners.lean`
+- [`hasLeftInv_transpose_of_areMatched`](../../../../New/Determinant/Exchange/OneSquare.lean/04-hasLeftInv_transpose_of_areMatched.md#frag-0ea25f16) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`hasLeftInv_of_areMatched`](../../../../New/Determinant/Exchange/OneSquare.lean/05-hasLeftInv_of_areMatched.md#frag-7fa8451c) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](../../../../New/Determinant/Exchange/OneSquare.lean/28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-9f83da65) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`equivariant_and_exists_sum_eq_of_areMatched`](../../../../New/Determinant/Exchange/OneSquare.lean/29-equivariant_and_exists_sum_eq_of_areMatched.md#frag-93fa1b76) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`exists_pow_smul_add_eq`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/03-exists_pow_smul_add_eq.md#frag-d07d806c) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`match_mul_stdColDatum_translate`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/04-match_mul_stdColDatum_translate.md#frag-d58b226c) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/10-IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing.md#frag-d98895cf) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`match_mem_of_stdColDatum`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/05-match_mem_of_stdColDatum.md#frag-e238c6fb) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`exists_isPathDatum`](../../../../New/Determinant/AuxiliaryForms/Turns.lean/20-exists_isPathDatum.md#frag-e60dfb8e) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/10-IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing.md#frag-d98895cf) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_eq_zero`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/11-New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_.md#frag-63677acc) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md#frag-00d3f495) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`_root_.New.AreMatched.right_eq_pow_mul_apply_smul`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/07-_root_.New.AreMatched.right_eq_pow_mul_apply_smul.md#frag-3b818e44) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exists_localDatum_adjointDatum_eq_smul`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/08-exists_localDatum_adjointDatum_eq_smul.md#frag-1509437e) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exists_mul_thetaSmall_adjointDatum_eq_mul_integral`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/09-exists_mul_thetaSmall_adjointDatum_eq_mul_integral.md#frag-bbc8cf55) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`thetaLarge_eq_smul_of_areMatched`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/10-thetaLarge_eq_smul_of_areMatched.md#frag-cee9a309) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exchange_of_matches`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/12-exchange_of_matches.md#frag-878421e6) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exists_quotMeasure_mul_eq_mul_integral_pairTheta`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/19-exists_quotMeasure_mul_eq_mul_integral_pairTheta.md#frag-712face3) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exists_areMatched_modDatum_eq`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/26-exists_areMatched_modDatum_eq.md#frag-5d00db04) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exchange_theorem`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/27-exchange_theorem.md#frag-aa84aa83) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exchange_identity`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/28-exchange_identity.md#frag-c3d766f0) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`areMatched_det_mul`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/08-areMatched_det_mul.md#frag-0b9dbbd4) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
 - [`integrable_and_mul_stdClassSum_eq_integral_mul`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/09-integrable_and_mul_stdClassSum_eq_integral_mul.md#frag-eedcff93) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
-- [`exists_stdClassSum_eq_of_exchange`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/22-exists_stdClassSum_eq_of_exchange.md#frag-fed9e059) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`mul_stdClassSum_eq_integral_mul_modKernel`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/10-mul_stdClassSum_eq_integral_mul_modKernel.md#frag-2f7bf297) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
 <!-- /frag:links -->
 
 <a id="frag-4dfb19db"></a>
 ## 1 · `AreMatched` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dce3dc96728a noted=dce3dc96728a -->

@@ -40,15 +40,15 @@ content_hash: f227075b072a
 - [`schurDetExp`](../../../../Lib/GLn/SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-32865ef9) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`hasColumnsBelow_colsMinus`](10-hasColumnsBelow_colsMinus.md#frag-02ef61ec)
 - [`hasColumnsBelow_colsPlus`](09-hasColumnsBelow_colsPlus.md#frag-31dd6654)
+- [`hasColumnsBelow_colsMinus`](10-hasColumnsBelow_colsMinus.md#frag-02ef61ec)
 <!-- /frag:links -->
 
 <a id="frag-7e4566a3"></a>
 ## 1 · `hasColumnsBelow_of_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fcb1a31a389d noted=fcb1a31a389d -->

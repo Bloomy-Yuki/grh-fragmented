@@ -46,8 +46,8 @@ content_hash: 9e4478b5cdac
 - [`TotalH.comp_of`](../../../Cohomology/Hodge/CupProduct.lean/12-TotalH.comp_of.md#frag-3a0fa2cc) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
-- [`cohomClass_naturality`](14-cohomClass_naturality.md#frag-8a74ca88)
 - [`pull_mk₀_comp_contractionPow_one_eq_pull_extClass_oneSubMu`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/06-pull_mk0_comp_contractionPow_one_eq_pull_extClass_oneSubMu.md#frag-a5e7d597) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`cohomClass_naturality`](14-cohomClass_naturality.md#frag-8a74ca88)
 <!-- /frag:links -->
 
 <a id="frag-66da64d0"></a>

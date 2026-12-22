@@ -48,8 +48,8 @@ content_hash: a89d253956d0
 - [`height_pos`](../Basic.lean/22-one_le_height-and-1-more.md#frag-9393128f) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
 **Used by:**
-- [`finite_levelSpace`](35-finite_levelSpace.md#frag-6c8e89ab)
 - [`IsForm.mem_rapidFunctions`](34-IsForm.mem_rapidFunctions.md#frag-f8ee25e3)
+- [`finite_levelSpace`](35-finite_levelSpace.md#frag-6c8e89ab)
 <!-- /frag:links -->
 
 <a id="frag-26896852"></a>

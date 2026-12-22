@@ -50,8 +50,8 @@ content_hash: a072a8d5686e
 
 **Used by:**
 - [`isKilledBy`](25-isKilledBy.md#frag-89ffec65)
-- [`tendsto_jump`](20-tendsto_jump.md#frag-63a6123f)
 - [`exists_isCrystallineUpTo_tateTwistHom`](17-exists_isCrystallineUpTo_tateTwistHom.md#frag-e6a59c6d)
+- [`tendsto_jump`](20-tendsto_jump.md#frag-63a6123f)
 <!-- /frag:links -->
 
 <a id="frag-5b6a5579"></a>

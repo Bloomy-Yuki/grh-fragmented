@@ -45,7 +45,7 @@ content_hash: d50d03be67e8
 ## 1 · `Selmer.map_mem_span_range` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=926b115fe745 noted=926b115fe745 -->

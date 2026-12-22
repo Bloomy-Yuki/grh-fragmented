@@ -40,15 +40,15 @@ content_hash: 2f6141f37f29
 - [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
+- [`frobeniusError_mul_X_mem`](32-frobeniusError_mul_X_mem.md#frag-e564ae04)
 - [`shiftCoeff_aeval_swapTransvection_X`](34-shiftCoeff_aeval_swapTransvection_X.md#frag-57153b74)
-- [`frobeniusError_mul_X_mem`](32-frobeniusError_mul_X_mem.md#frag-8af3261a)
 <!-- /frag:links -->
 
 <a id="frag-f3fb8840"></a>
 ## 1 · `_root_.New.FrobeniusCycle.frobeniusError` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1b545f00bad7 noted=1b545f00bad7 -->

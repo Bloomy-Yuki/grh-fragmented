@@ -47,7 +47,7 @@ content_hash: 3f33229c93c4
 ## 1 · `New.Variety.eq_zero_of_eventually_eval_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a99785c42a99 noted=a99785c42a99 -->

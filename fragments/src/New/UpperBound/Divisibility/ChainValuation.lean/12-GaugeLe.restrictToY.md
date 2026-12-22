@@ -44,15 +44,15 @@ content_hash: 307d5ef51e30
 - [`p_mem_inducedPlace`](../MarkedPrimes.lean/12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-1fc03042) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 
 **Used by:**
-- [`IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow`](../ValuationAtNonSplitPrimes.lean/34-IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow.md#frag-c9edef1e) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`IsWeakChainDatum.gaugeLe_restrictedChain_of_mem_raises`](../LocalDivisibility.lean/04-IsWeakChainDatum.gaugeLe_restrictedChain_of_mem_raises.md#frag-f60761d2) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow`](../ValuationAtNonSplitPrimes.lean/34-IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow.md#frag-c9edef1e) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-0a67f5ec"></a>
 ## 1 · `GaugeLe.restrictToY` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=43414df4fdec noted=43414df4fdec -->

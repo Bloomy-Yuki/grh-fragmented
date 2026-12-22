@@ -49,7 +49,7 @@ content_hash: 6c5fef09e2d0
 ## 1 · `dist_le_and_mem_of_adelicTent_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=367e6c524b9e noted=367e6c524b9e -->

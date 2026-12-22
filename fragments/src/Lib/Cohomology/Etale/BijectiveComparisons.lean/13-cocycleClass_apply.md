@@ -51,7 +51,7 @@ content_hash: d8f7db88ef16
 ## 1 · `cocycleClass_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1e363fef4b64 noted=1e363fef4b64 -->

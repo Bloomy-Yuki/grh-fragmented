@@ -52,7 +52,7 @@ content_hash: 86856da2c7ed
 ## 1 · `schur_mulVec_weylEval_of_schurDetExp_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a37b7f68a902 noted=a37b7f68a902 -->

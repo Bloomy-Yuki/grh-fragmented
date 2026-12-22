@@ -49,7 +49,7 @@ content_hash: b7013766f5a1
 ## 1 · `exists_sub_smul_one_eq_E_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=29dfc26bb13f noted=29dfc26bb13f -->

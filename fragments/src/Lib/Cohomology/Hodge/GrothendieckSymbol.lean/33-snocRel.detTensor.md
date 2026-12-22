@@ -48,7 +48,7 @@ content_hash: c3757cd4fe29
 - [`volumeForm`](13-volumeForm-and-3-more.md#frag-8724c02a)
 
 **Used by:**
-- [`snocRel.exists_detTensor_boundary_eq`](34-snocRel.exists_detTensor_boundary_eq.md#frag-15727459)
+- [`snocRel.exists_detTensor_boundary_eq`](34-snocRel.exists_detTensor_boundary_eq.md#frag-b2c86dd7)
 - [`symbolClass_succ`](35-symbolClass_succ.md#frag-490ceaeb)
 <!-- /frag:links -->
 
@@ -56,7 +56,7 @@ content_hash: c3757cd4fe29
 ## 1 · `snocRel.detTensor` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0cbaf54dd09e noted=0cbaf54dd09e -->

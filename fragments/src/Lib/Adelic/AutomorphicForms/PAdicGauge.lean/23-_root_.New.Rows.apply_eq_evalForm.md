@@ -40,9 +40,9 @@ content_hash: e4cd567c08fc
 - [`_root_.New.Rows.evalForm`](22-_root_.New.Rows.evalForm.md#frag-58a72ebb)
 
 **Used by:**
+- [`inner_adjoint_glue`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/26-inner_adjoint_glue.md#frag-468fdbe6) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`normSqAt_glue_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/43-normSqAt_glue_le.md#frag-0acd3f44) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`trivialLift_apply`](../../../../New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean/06-trivialLift_apply.md#frag-307f01b1) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
-- [`inner_adjoint_glue`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/26-inner_adjoint_glue.md#frag-468fdbe6) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`CriticalPair.smul_apply_trivialLiftClassSum`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/08-CriticalPair.smul_apply_trivialLiftClassSum.md#frag-6445269f) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`isTestForm_trivialLiftClassSum_pointForm`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`normalizedDescent`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/21-normalizedDescent.md#frag-a4acd2ba) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
@@ -52,7 +52,7 @@ content_hash: e4cd567c08fc
 ## 1 · `_root_.New.Rows.apply_eq_evalForm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1cfed0311566 noted=1cfed0311566 -->

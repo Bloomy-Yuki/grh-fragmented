@@ -40,9 +40,9 @@ content_hash: 88d246e7008b
 - [`frontPermutation`](07-frontPermutation.md#frag-c2dc7157)
 
 **Used by:**
+- [`exists_minor_extremalRows_eq_smul`](14-exists_minor_extremalRows_eq_smul.md#frag-e048ef9e)
 - [`exists_smul_rowSubst_extremalFilling`](15-exists_smul_rowSubst_extremalFilling.md#frag-00c49b1c)
 - [`exists_smul_weylKernel_mul_eq_toPoly`](16-exists_smul_weylKernel_mul_eq_toPoly.md#frag-cd0fdf29)
-- [`exists_minor_extremalRows_eq_smul`](14-exists_minor_extremalRows_eq_smul.md#frag-d6b471b7)
 - [`weylKernel_mul_weylKernel_eq_prod_minor`](11-weylKernel_mul_weylKernel_eq_prod_minor.md#frag-0d6dac39)
 <!-- /frag:links -->
 

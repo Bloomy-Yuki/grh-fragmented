@@ -46,8 +46,8 @@ content_hash: 908a56261de5
 
 **Used by:**
 - [`SidePairing.isScaledCupCoboundary_of_stops`](26-SidePairing.isScaledCupCoboundary_of_stops.md#frag-d53fcf1c)
-- [`isSafeMoveSnd_sum`](24-isSafeMoveSnd_sum.md#frag-382e56ba)
 - [`isSafeMoveFst_sum`](23-isSafeMoveFst_sum.md#frag-3b93568b)
+- [`isSafeMoveSnd_sum`](24-isSafeMoveSnd_sum.md#frag-382e56ba)
 - [`SidePairing.isScaledCupCoboundary_of_isSafePath`](25-SidePairing.isScaledCupCoboundary_of_isSafePath.md#frag-8b6b7bab)
 <!-- /frag:links -->
 

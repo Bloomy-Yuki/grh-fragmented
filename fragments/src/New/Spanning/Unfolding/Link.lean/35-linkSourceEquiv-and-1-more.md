@@ -44,9 +44,9 @@ content_hash: f4a293e3200a
 - [`eq_zero_of_linkSource_or_linkTarget_eq_zero`](25-eq_zero_of_linkSource_or_linkTarget_eq_zero.md#frag-b109f1cb)
 
 **Used by:**
-- [`linkSourceEquiv_apply`, `linkTargetEquiv_apply`](36-linkSourceEquiv_apply-and-1-more.md#frag-68ea028a)
 - [`linkVectorPairs`](../../RemainingTerms/LinkVectors.lean/22-linkVectorPairs.md#frag-8330a042) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
-- [`linkSource_col_linkVectorPairs`, `col_linkVectorPairs_mem`](../../RemainingTerms/LinkVectors.lean/23-col_linkVectorPairs_mem-and-1-more.md#frag-8bfb2c89) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
+- [`col_linkVectorPairs_mem`, `linkSource_col_linkVectorPairs`](../../RemainingTerms/LinkVectors.lean/23-col_linkVectorPairs_mem-and-1-more.md#frag-b5ce87d1) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
+- [`linkSourceEquiv_apply`, `linkTargetEquiv_apply`](36-linkSourceEquiv_apply-and-1-more.md#frag-68ea028a)
 - [`linkIsometry`](37-linkIsometry.md#frag-b2e98c85)
 - [`exists_mem_link_linkSource_eq`](38-linkIsometry_linkSource-and-1-more.md#frag-b9f9e254)
 <!-- /frag:links -->

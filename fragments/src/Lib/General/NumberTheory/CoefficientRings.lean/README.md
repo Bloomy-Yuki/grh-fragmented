@@ -26,7 +26,7 @@
 | 14 | [Short definitions: `instance : ContinuousSMul ℤ_[ℓ] (PadicAlgCl ℓ)`, `instance : CompactSpace O`, `instance : IsDirectedOrder (CoeffRing ℓ)`](14-instance-ContinuousSMul-Z_-l-PadicAlgCl-l-and-2-more.md) | definitions | 216–229 | — | — | ⬜ | *not described yet* |
 | 15 | [`CoeffRing.eventually_mem`](15-CoeffRing.eventually_mem.md) | lemma | 232–240 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [AdicCompletion.lean](../../Algebra/AdicCompletion.lean/README.md) · [FittingIdealsAndLengths.lean](../../Algebra/FittingIdealsAndLengths.lean/README.md)
+**Uses files:** [`src/Lib/General/Algebra/AdicCompletion.lean`](../../Algebra/AdicCompletion.lean/README.md) · [`src/Lib/General/Algebra/FittingIdealsAndLengths.lean`](../../Algebra/FittingIdealsAndLengths.lean/README.md)
 
-**Used by files:** [SemisimpleRepresentations.lean](../../../GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/README.md) · [PadicLimitsValuation.lean](../PadicLimitsValuation.lean/README.md) · [HodgeTateForms.lean](../../../PadicHodge/Crystalline/HodgeTateForms.lean/README.md) · [SelmerData.lean](../../../../New/Congruences/Selmer/SelmerData.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`](../../../GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/README.md) · [`src/Lib/General/NumberTheory/PadicLimitsValuation.lean`](../PadicLimitsValuation.lean/README.md) · [`src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`](../../../PadicHodge/Crystalline/HodgeTateForms.lean/README.md) · [`src/New/Congruences/Selmer/SelmerData.lean`](../../../../New/Congruences/Selmer/SelmerData.lean/README.md)
 <!-- /frag:index -->

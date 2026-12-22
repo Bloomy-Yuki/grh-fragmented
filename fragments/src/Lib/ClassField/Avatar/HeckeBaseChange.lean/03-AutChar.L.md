@@ -42,21 +42,21 @@ content_hash: bacb3982a24f
 - [`_root_.Set.conjClosure`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
+- [`L_ne_zero`](05-spaceChar_apply_of_snd_eq_one-and-1-more.md#frag-e940420d)
+- [`L_inv`](08-L_inv.md#frag-e304aeb6)
 - [`weilMatrixCoeff_finHeisenbergOp_eq_zero`](../../../GaloisRep/Main/ThetaLift.lean/05-weilMatrixCoeff_finHeisenbergOp_eq_zero.md#frag-41d2fb92) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`L_inv`](08-L_inv.md#frag-42e447f9)
-- [`lValueProd`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-579e9da0) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
-- [`DescentPair.thetaLift_eq_integral`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/16-DescentPair.thetaLift_eq_integral.md#frag-6402cd93) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/31-New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum.md#frag-87333651) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`lValueProd`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-579e9da0) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
 - [`integral_finTateIntegrand`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/14-integral_finTateIntegrand.md#frag-8a5d8387) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
 - [`integralAlgebraicPart_insert`](../../../../New/Congruences/Selmer/ClassSums.lean/04-integralAlgebraicPart_insert.md#frag-ac7a7400) · `src/New/Congruences/Selmer/ClassSums.lean`
-- [`L_ne_zero`](05-spaceChar_apply_of_snd_eq_one-and-1-more.md#frag-e940420d)
+- [`DescentPair.thetaLift_eq_integral`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/16-DescentPair.thetaLift_eq_integral.md#frag-6402cd93) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 <!-- /frag:links -->
 
 <a id="frag-5e407691"></a>
 ## 1 · `AutChar.L` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=749d3fde1808 noted=749d3fde1808 -->

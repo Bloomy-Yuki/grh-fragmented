@@ -51,7 +51,7 @@ content_hash: bed91dd362b3
 ## 1 · `gaussVal_prod_X_sub_C` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=868a401fd10f noted=868a401fd10f -->

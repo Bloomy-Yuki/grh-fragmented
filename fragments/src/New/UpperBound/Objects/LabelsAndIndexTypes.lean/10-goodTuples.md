@@ -41,19 +41,19 @@ content_hash: f8aeb942d649
 - [`IsPrimitivePolynomial`](02-IsPrimitivePolynomial.md#frag-bbc82503)
 
 **Used by:**
-- [`goodIdempotentAbove`](../../../Spanning/SecondMoment/SpanningTheorem.lean/11-goodIdempotentAbove.md#frag-1505a918) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`goodTupleFamilies`](23-goodTupleFamilies.md#frag-22faa0b4)
 - [`New.re_coeff_one_sub_sum_tupleIdem_le`](../../../Spanning/MainTerm/BadTypes.lean/07-New.re_coeff_one_sub_sum_tupleIdem_le.md#frag-879ccf4b) · `src/New/Spanning/MainTerm/BadTypes.lean`
-- [`mem_goodTuples`](11-mem_goodTuples.md#frag-940ee384)
-- [`mem_goodTupleFamilies`](24-mem_goodTupleFamilies.md#frag-ae6f3a12)
+- [`goodIdempotentAbove`](../../../Spanning/SecondMoment/SpanningTheorem.lean/11-goodIdempotentAbove.md#frag-1505a918) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
 - [`levelRepresentation_goodIdempotentAbove_eq`](../../../Spanning/SecondMoment/SpanningTheorem.lean/13-levelRepresentation_goodIdempotentAbove_eq.md#frag-b5b411c1) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`mem_goodTuples`](11-mem_goodTuples.md#frag-940ee384)
+- [`goodTupleFamilies`](23-goodTupleFamilies.md#frag-22faa0b4)
+- [`mem_goodTupleFamilies`](24-mem_goodTupleFamilies.md#frag-ae6f3a12)
 <!-- /frag:links -->
 
 <a id="frag-ae96b52a"></a>
 ## 1 · `goodTuples` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=75ae09d10b77 noted=75ae09d10b77 -->

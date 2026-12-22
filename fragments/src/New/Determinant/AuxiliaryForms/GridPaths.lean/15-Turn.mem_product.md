@@ -47,7 +47,7 @@ content_hash: f55107a944b0
 ## 1 · `Turn.mem_product` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=38f812f5d866 noted=38f812f5d866 -->

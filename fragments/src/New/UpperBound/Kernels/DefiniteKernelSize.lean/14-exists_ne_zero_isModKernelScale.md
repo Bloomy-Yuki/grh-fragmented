@@ -53,7 +53,7 @@ content_hash: c2879ce0302c
 ## 1 · `exists_ne_zero_isModKernelScale` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=57c598e7433d noted=57c598e7433d -->

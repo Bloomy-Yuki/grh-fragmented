@@ -39,20 +39,20 @@ content_hash: 7a630bfbf83f
 - [`commonCosetSum`](08-commonCosetSum-and-1-more.md#frag-a281db01)
 
 **Used by:**
-- [`exists_isPrimitiveMatrix_localSection_eq`](16-exists_isPrimitiveMatrix_localSection_eq.md#frag-048b898f)
-- [`sameSectionPairs`](12-sameSectionPairs.md#frag-236095db)
 - [`localSection_eq_sum`](11-localSection_eq_sum.md#frag-8a9c7f3f)
-- [`sameSectionPairs.exists_linear_factor`](22-sameSectionPairs.exists_linear_factor.md#frag-adbc2fdb)
-- [`mem_sameSectionPairs`](26-mem_sameSectionPairs.md#frag-d3348442)
+- [`sameSectionPairs`](12-sameSectionPairs.md#frag-236095db)
 - [`mem_sameSectionPairs_iff`](13-mem_sameSectionPairs_iff.md#frag-d5691183)
 - [`sameSectionPairs.translate_mem`](15-sameSectionPairs.translate_mem.md#frag-f6f16dc2)
+- [`exists_isPrimitiveMatrix_localSection_eq`](16-exists_isPrimitiveMatrix_localSection_eq.md#frag-048b898f)
+- [`sameSectionPairs.exists_linear_factor`](22-sameSectionPairs.exists_linear_factor.md#frag-adbc2fdb)
+- [`mem_sameSectionPairs`](26-mem_sameSectionPairs.md#frag-d3348442)
 <!-- /frag:links -->
 
 <a id="frag-d40225dd"></a>
 ## 1 · `localSection` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=73bd73cd93ef noted=73bd73cd93ef -->

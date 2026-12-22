@@ -39,7 +39,7 @@ content_hash: e28633c905af
 - [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`reduceAboveM_det_eq_zero_of_meetsAt`](55-reduceAboveM_det_eq_zero_of_meetsAt.md#frag-1ea34c96)
+- [`reduceAboveM_det_eq_zero_of_meetsAt`](55-reduceAboveM_det_eq_zero_of_meetsAt.md#frag-4d59db6a)
 - [`meetNorm_le_genIndex_det`](56-meetNorm_le_genIndex_det.md#frag-29efa886)
 - [`le_genIndex_det_of_le_meetNorm`](57-le_genIndex_det_of_le_meetNorm.md#frag-779346cd)
 <!-- /frag:links -->
@@ -48,7 +48,7 @@ content_hash: e28633c905af
 ## 1 · `lastIndices` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=15aea7309824 noted=15aea7309824 -->

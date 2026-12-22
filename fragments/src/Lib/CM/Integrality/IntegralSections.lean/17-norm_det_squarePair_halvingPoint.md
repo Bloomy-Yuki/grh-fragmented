@@ -50,9 +50,9 @@ content_hash: d9007a3f0c25
 - [`norm_a₁_le_one`](../TorsionValues.lean/04-norm_a1_le_one.md#frag-0f32a041) · `src/Lib/CM/Integrality/TorsionValues.lean`
 
 **Used by:**
-- [`norm_translatedX_halvingPoint_sub`](21-norm_translatedX_halvingPoint_sub.md#frag-13f1e0e2)
-- [`norm_torsionValue_sigma_halvingPoint`](19-norm_torsionValue_sigma_halvingPoint.md#frag-67ef7082)
 - [`norm_torsionValue_theta_halvingPoint`](18-norm_torsionValue_theta_halvingPoint.md#frag-87fd3c80)
+- [`norm_torsionValue_sigma_halvingPoint`](19-norm_torsionValue_sigma_halvingPoint.md#frag-67ef7082)
+- [`norm_translatedX_halvingPoint_sub`](21-norm_translatedX_halvingPoint_sub.md#frag-13f1e0e2)
 <!-- /frag:links -->
 
 <a id="frag-5e777d22"></a>

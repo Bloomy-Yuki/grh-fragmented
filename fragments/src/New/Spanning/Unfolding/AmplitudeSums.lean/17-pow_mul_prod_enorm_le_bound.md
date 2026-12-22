@@ -44,16 +44,16 @@ content_hash: cb090cb63a8f
 - [`pow_mul_pow_mul_prod_enorm_le`](15-pow_mul_pow_mul_prod_enorm_le.md#frag-e338b452)
 
 **Used by:**
-- [`tsum_amplitudeMajorant_lt_top`](25-tsum_amplitudeMajorant_lt_top.md#frag-2b837d19)
-- [`exists_tsum_classCutoff_mul_prod_enorm_le`](24-exists_tsum_classCutoff_mul_prod_enorm_le.md#frag-3d2adbbd)
 - [`enorm_besselKernel_sub_cut_le`](18-enorm_besselKernel_sub_cut_le.md#frag-ce189669)
+- [`exists_tsum_classCutoff_mul_prod_enorm_le`](24-exists_tsum_classCutoff_mul_prod_enorm_le.md#frag-3d2adbbd)
+- [`tsum_amplitudeMajorant_lt_top`](25-tsum_amplitudeMajorant_lt_top.md#frag-2b837d19)
 <!-- /frag:links -->
 
 <a id="frag-868641c0"></a>
 ## 1 · `pow_mul_prod_enorm_le_bound` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0912b04d6f24 noted=0912b04d6f24 -->

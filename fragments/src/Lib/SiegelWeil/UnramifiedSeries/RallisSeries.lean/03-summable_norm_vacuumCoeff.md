@@ -47,19 +47,19 @@ content_hash: dfdf61374138
 
 **Used by:**
 - [`tendstoUniformly_rallisSeries`](04-tendstoUniformly_rallisSeries.md#frag-1247cc55)
+- [`norm_rallisSeries_le`](05-norm_rallisSeries_le-and-2-more.md#frag-f91f267f)
 - [`hasSum_integral_mul_rallisSeries`](09-hasSum_integral_mul_rallisSeries.md#frag-250028b3)
+- [`rallisSeries_union`](15-rallisSeries_union.md#frag-c3ab778c)
 - [`tsum_compl_one_norm_vacuumCoeff_le`](16-tsum_compl_one_norm_vacuumCoeff_le.md#frag-5c0b3ef6)
 - [`eq_zero_of_rallisSeries_eq_zero_of_tsum_le`](17-eq_zero_of_rallisSeries_eq_zero_of_tsum_le.md#frag-7afba8b8)
 - [`tendsto_vacuumSum_inter`](25-tendsto_vacuumSum_inter.md#frag-8b456632)
-- [`rallisSeries_union`](15-rallisSeries_union.md#frag-c3ab778c)
-- [`norm_rallisSeries_le`](05-norm_rallisSeries_le-and-2-more.md#frag-f91f267f)
 <!-- /frag:links -->
 
 <a id="frag-6c1b103c"></a>
 ## 1 · `summable_norm_vacuumCoeff` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d6a2244601f4 noted=d6a2244601f4 -->

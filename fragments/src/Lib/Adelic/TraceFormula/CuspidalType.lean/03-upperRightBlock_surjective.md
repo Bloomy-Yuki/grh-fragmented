@@ -46,7 +46,7 @@ content_hash: 329e3b745eb1
 ## 1 · `upperRightBlock_surjective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8f16b749fe65 noted=8f16b749fe65 -->

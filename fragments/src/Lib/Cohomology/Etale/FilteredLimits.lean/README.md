@@ -41,7 +41,7 @@
 | 29 | [`isCorepresentable_cech`](29-isCorepresentable_cech.md) | lemma | 884–895 | — | — | ⬜ | *not described yet* |
 | 30 | [`IsCohomContinuous.of_hasCohomDenseImage`](30-IsCohomContinuous.of_hasCohomDenseImage.md) | lemma | 898–998 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DenseSubfunctors.lean](../DenseSubfunctors.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Etale/DenseSubfunctors.lean`](../DenseSubfunctors.lean/README.md)
 
-**Used by files:** [EllAdicCohomology.lean](../EllAdicCohomology.lean/README.md) · [PlaceSpace.lean](../../ProperBaseChange/PlaceSpace.lean/README.md) · [TestCovers.lean](../../../PadicComparison/Descent/TestCovers.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/Etale/EllAdicCohomology.lean`](../EllAdicCohomology.lean/README.md) · [`src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`](../../ProperBaseChange/PlaceSpace.lean/README.md) · [`src/Lib/PadicComparison/Descent/TestCovers.lean`](../../../PadicComparison/Descent/TestCovers.lean/README.md)
 <!-- /frag:index -->

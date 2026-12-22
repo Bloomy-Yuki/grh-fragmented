@@ -41,15 +41,15 @@ content_hash: 24ab8adca206
 - [`lt_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-2719c0f7) · `src/New/Reduction/Data/Magnitudes.lean`
 
 **Used by:**
-- [`targetDim_pos`](../../../Reduction/ShortAndEnough.lean/23-targetDim_pos.md#frag-21a42569) · `src/New/Reduction/ShortAndEnough.lean`
 - [`twistFactor_ne_zero`](../../../OneLift/ComparisonOperator/GluingMaps.lean/57-twistFactor_ne_zero.md#frag-9fba7815) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`targetDim_pos`](../../../Reduction/ShortAndEnough.lean/23-targetDim_pos.md#frag-21a42569) · `src/New/Reduction/ShortAndEnough.lean`
 <!-- /frag:links -->
 
 <a id="frag-0456148f"></a>
 ## 1 · `finrank_targetForms_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7f5a11de21f5 noted=7f5a11de21f5 -->

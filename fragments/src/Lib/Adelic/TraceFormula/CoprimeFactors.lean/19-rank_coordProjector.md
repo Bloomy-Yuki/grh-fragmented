@@ -45,7 +45,7 @@ content_hash: 10baad997a64
 ## 1 · `rank_coordProjector` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9fd247311649 noted=9fd247311649 -->

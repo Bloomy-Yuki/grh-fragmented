@@ -38,9 +38,9 @@ content_hash: 5a3e62fac6aa
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`pow_dvd_of_pow_dvd_algebraMap_sub`](../../ArtinSchreierSequence.lean/17-pow_dvd_of_pow_dvd_algebraMap_sub.md#frag-5c4b1f82) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`instance [MulSemiringAction M R] : SMulCommClass M ℤ_[p] (W…`, `instance [CharP S p] [Algebra R S] : IsScalarTower ℤ_[p] (W…`](27-instance-MulSemiringAction-M-R-SMulCommClass-M-Z_-and-2-more.md#frag-2011f4ac)
 - [`toWittResidue`](32-instance-SMulDistribClass-G-Ainf-WittCFlat-and-3-more.md#frag-48a48531)
-- [`pow_dvd_of_pow_dvd_algebraMap_sub`](../../ArtinSchreierSequence.lean/17-pow_dvd_of_pow_dvd_algebraMap_sub.md#frag-5c4b1f82) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 <!-- /frag:links -->
 
 <a id="frag-f69af9c2"></a>

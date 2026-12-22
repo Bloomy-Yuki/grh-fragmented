@@ -47,7 +47,7 @@ content_hash: 74727fd7d97c
 ## 1 · `IsRapid.bounded` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=338c9a48acea noted=338c9a48acea -->

@@ -40,38 +40,38 @@ content_hash: 4591f66a9c9b
 - [`exists_equiv_diagonal_signs`](14-exists_equiv_diagonal_signs.md#frag-5d7d129b)
 
 **Used by:**
-- [`IsPathDatum.sum_lastPathPairing_omega_invariant`](../../../Determinant/AuxiliaryForms/LastPath.lean/32-IsPathDatum.sum_lastPathPairing_omega_invariant.md#frag-01d0f733) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`IsAdmissibleFamily`](../../../Determinant/AuxiliaryForms/PathData.lean/31-EdgeTuple-and-9-more.md#frag-02ffff30) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
-- [`diagonalPeriodForm_tupleAction`](../../../Determinant/AuxiliaryForms/GridFirstColumns.lean/11-diagonalPeriodForm_tupleAction.md#frag-2523fc6d) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`diagonalPeriodForm_formRep`](../../../Determinant/AuxiliaryForms/GridFirstColumns.lean/06-diagonalPeriodForm_formRep.md#frag-2eb5a2ca) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`isTurn_diagonalCorner`](../../../Determinant/AuxiliaryForms/DiagonalTurns.lean/23-isTurn_diagonalCorner.md#frag-30d51c71) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`diagonalCorner`](../../../Determinant/AuxiliaryForms/DiagonalTurns.lean/11-diagonalCorner.md#frag-c126c588) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`modKernel_eq_columnLineKernel_mul`](../../../Determinant/AuxiliaryForms/DiagonalTurns.lean/17-modKernel_eq_columnLineKernel_mul.md#frag-729ff197) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`rowLineKernel_mul_modKernel`](../../../Determinant/AuxiliaryForms/DiagonalTurns.lean/18-rowLineKernel_mul_modKernel.md#frag-c9c7a671) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`isProportional_of_columnPeriod`](../../../Determinant/AuxiliaryForms/DiagonalTurns.lean/19-isProportional_of_columnPeriod.md#frag-313f0456) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`isProportional_lastPathPeriod`](../../../Determinant/AuxiliaryForms/LastPath.lean/37-isProportional_lastPathPeriod.md#frag-55abd114) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`exists_lastPathBranching_equivariant`](../../../Determinant/AuxiliaryForms/LastPath.lean/17-exists_lastPathBranching_equivariant.md#frag-5991e57f) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`diagonalPeriodForm`](../../../Determinant/AuxiliaryForms/PathData.lean/46-diagonalPeriodForm.md#frag-5e1232ad) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
-- [`modKernel_eq_columnLineKernel_mul`](../../../Determinant/AuxiliaryForms/DiagonalTurns.lean/17-modKernel_eq_columnLineKernel_mul.md#frag-61b20a75) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`sum_firstPathDatum_mul`](../../../Determinant/AuxiliaryForms/GridFirstColumns.lean/28-sum_firstPathDatum_mul.md#frag-627391aa) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`rowLineKernel_mul_modKernel`](../../../Determinant/AuxiliaryForms/DiagonalTurns.lean/18-rowLineKernel_mul_modKernel.md#frag-64a0f22b) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`IsProportional.exists_rowPeriod_eq_mul`](../../../Determinant/AuxiliaryForms/DiagonalTurns.lean/20-IsProportional.exists_rowPeriod_eq_mul.md#frag-65c232af) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`exists_integral_eq_lastPathPairing`](../../../Determinant/AuxiliaryForms/LastPath.lean/19-exists_integral_eq_lastPathPairing.md#frag-6b8446b2) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`isTurn_diagonalCorner`](../../../Determinant/AuxiliaryForms/DiagonalTurns.lean/23-isTurn_diagonalCorner.md#frag-30d51c71) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`diagonalPeriodForm_formRep`](../../../Determinant/AuxiliaryForms/GridFirstColumns.lean/06-diagonalPeriodForm_formRep.md#frag-3e82f2e6) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`formRep_block_one_eq_self`](../../../Determinant/AuxiliaryForms/GridFirstColumns.lean/07-formRep_block_one_eq_self.md#frag-a7483395) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`diagonalPeriodForm_tupleAction`](../../../Determinant/AuxiliaryForms/GridFirstColumns.lean/11-diagonalPeriodForm_tupleAction.md#frag-2523fc6d) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`LevelCosets.family`](../../../Determinant/AuxiliaryForms/GridFirstColumns.lean/24-fintypeQuotientNodeLevel-and-4-more.md#frag-764c9f55) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`gridSpace_diag`](../../../Determinant/AuxiliaryForms/PathData.lean/19-gridSpace_diag.md#frag-78209090) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
-- [`formRep_block_one_eq_self`](../../../Determinant/AuxiliaryForms/GridFirstColumns.lean/07-formRep_block_one_eq_self.md#frag-905c0ae1) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`exists_norm_mul_lastPathPairing_le_one`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/07-exists_norm_mul_lastPathPairing_le_one.md#frag-9faecc94) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`firstPathDatum_invariant`](../../../Determinant/AuxiliaryForms/GridFirstColumns.lean/25-firstPathDatum_invariant.md#frag-cce6e8a2) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`sum_firstPathDatum_mul`](../../../Determinant/AuxiliaryForms/GridFirstColumns.lean/28-sum_firstPathDatum_mul.md#frag-627391aa) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`exists_lastPathBranching_equivariant`](../../../Determinant/AuxiliaryForms/LastPath.lean/17-exists_lastPathBranching_equivariant.md#frag-5991e57f) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`exists_integral_eq_lastPathPairing`](../../../Determinant/AuxiliaryForms/LastPath.lean/19-exists_integral_eq_lastPathPairing.md#frag-6b8446b2) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`lastPathBlockPoint`](../../../Determinant/AuxiliaryForms/LastPath.lean/27-lastPathKernel-and-4-more.md#frag-bf0b73de) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`IsPathDatum.sum_lastPathPairing_omega_invariant`](../../../Determinant/AuxiliaryForms/LastPath.lean/32-IsPathDatum.sum_lastPathPairing_omega_invariant.md#frag-cb2535f2) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`lastPathPairing_lastPathChain_mem_smoothInvariants`](../../../Determinant/AuxiliaryForms/LastPath.lean/33-lastPathPairing_lastPathChain_mem_smoothInvariants.md#frag-bd0b5a4d) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`IsPathDatum.sum_lastPathPairing_mul_level`](../../../Determinant/AuxiliaryForms/LastPath.lean/34-IsPathDatum.sum_lastPathPairing_mul_level.md#frag-bd14faa0) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`lastPathBlockPoint`](../../../Determinant/AuxiliaryForms/LastPath.lean/27-lastPathKernel-and-4-more.md#frag-bf0b73de) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`diagonalCorner`](../../../Determinant/AuxiliaryForms/DiagonalTurns.lean/11-diagonalCorner.md#frag-c126c588) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`sumElim_gridSigns_comp_gridDiagEquiv_symm`](16-sumElim_gridSigns_comp_gridDiagEquiv_symm.md#frag-cc378619)
-- [`firstPathDatum_invariant`](../../../Determinant/AuxiliaryForms/GridFirstColumns.lean/25-firstPathDatum_invariant.md#frag-cce6e8a2) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`exists_lastPathPeriod_mem_smul_norm_le`](../../../Determinant/AuxiliaryForms/LastPath.lean/35-exists_lastPathPeriod_mem_smul_norm_le.md#frag-d4816b52) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`isProportional_lastPathPeriod`](../../../Determinant/AuxiliaryForms/LastPath.lean/37-isProportional_lastPathPeriod.md#frag-55abd114) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`gridSpace_diag`](../../../Determinant/AuxiliaryForms/PathData.lean/19-gridSpace_diag.md#frag-78209090) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`IsAdmissibleFamily`](../../../Determinant/AuxiliaryForms/PathData.lean/31-EdgeTuple-and-9-more.md#frag-02ffff30) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`diagonalPeriodForm`](../../../Determinant/AuxiliaryForms/PathData.lean/46-diagonalPeriodForm.md#frag-5e1232ad) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`exists_norm_mul_lastPathPairing_le_one`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/07-exists_norm_mul_lastPathPairing_le_one.md#frag-9faecc94) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`sumElim_gridSigns_comp_gridDiagEquiv_symm`](16-sumElim_gridSigns_comp_gridDiagEquiv_symm.md#frag-cc378619)
 <!-- /frag:links -->
 
 <a id="frag-ca8d00d5"></a>
 ## 1 · `gridDiagEquiv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6eefba8a93c1 noted=6eefba8a93c1 -->

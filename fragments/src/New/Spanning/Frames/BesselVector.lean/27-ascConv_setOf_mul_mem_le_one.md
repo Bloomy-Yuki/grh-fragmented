@@ -45,15 +45,15 @@ content_hash: 7eac5c12dc69
 - [`ascConv_mconv_unitaryLevel_coset`](../StandardLevel.lean/32-ascConv_mconv_unitaryLevel_coset.md#frag-5275e25e) · `src/New/Spanning/Frames/StandardLevel.lean`
 
 **Used by:**
-- [`enorm_sq_besselVector_mul_le_one`](29-enorm_sq_besselVector_mul_le_one.md#frag-0dd8644d)
 - [`enorm_sq_besselVector_mul_unipotentMass`](28-enorm_sq_besselVector_mul_unipotentMass.md#frag-ae5905a4)
+- [`enorm_sq_besselVector_mul_le_one`](29-enorm_sq_besselVector_mul_le_one.md#frag-0dd8644d)
 <!-- /frag:links -->
 
 <a id="frag-8fcebe1b"></a>
 ## 1 · `ascConv_setOf_mul_mem_le_one` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52d7fdd241a6 noted=52d7fdd241a6 -->

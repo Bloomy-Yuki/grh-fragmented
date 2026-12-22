@@ -45,16 +45,16 @@ content_hash: 41b407df2bb0
 - [`mk_cosetRep`](04-mk_cosetRep-and-2-more.md#frag-46c6d36e)
 
 **Used by:**
+- [`vacuumCoeff_cosetRep_mk`](../RallisSeries.lean/21-rallisSeries_const-and-2-more.md#frag-fd2e7ac5) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
 - [`vacuumCoeff_mul_apply_cosetRep`](13-vacuumCoeff_mul_apply_cosetRep.md#frag-abfb7f4c)
 - [`finMultiplier_cosetRep_mk`](15-finMultiplier_cosetRep_mk.md#frag-ac23c6c5)
-- [`vacuumCoeff_cosetRep_mk`](../RallisSeries.lean/21-rallisSeries_const-and-2-more.md#frag-fd2e7ac5) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
 <!-- /frag:links -->
 
 <a id="frag-56e146da"></a>
 ## 1 · `inv_mul_cosetRep_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=424ca62af771 noted=424ca62af771 -->

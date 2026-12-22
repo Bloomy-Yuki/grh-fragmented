@@ -50,8 +50,8 @@ content_hash: de9c5c5026d7
 **Used by:**
 - [`sum_ratPhase_inv_smul`](../FourierInversion.lean/14-sum_ratPhase_inv_smul.md#frag-50a828ef) · `src/Lib/Weil/Construction/FourierInversion.lean`
 - [`sum_ratPhase_star_smul`](../FourierInversion.lean/15-sum_ratPhase_star_smul.md#frag-a6ed52db) · `src/Lib/Weil/Construction/FourierInversion.lean`
-- [`dualLattice_fockForm_le_realLattice`](39-dualLattice_fockForm_le_realLattice.md#frag-be473a1d)
 - [`mem_star_smul_idealLattice_iff`](17-mem_star_smul_idealLattice_iff.md#frag-df2054d2)
+- [`dualLattice_fockForm_le_realLattice`](39-dualLattice_fockForm_le_realLattice.md#frag-be473a1d)
 <!-- /frag:links -->
 
 <a id="frag-94e15b3f"></a>

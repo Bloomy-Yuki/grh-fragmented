@@ -52,7 +52,7 @@ content_hash: 7da12cf9f989
 ## 1 · `wittPairing_letterProj_left` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7dc264b20187 noted=7dc264b20187 -->

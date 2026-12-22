@@ -49,15 +49,15 @@ content_hash: fafa5ee2338f
 - [`homClass`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
-- [`isFiniteLerayHirsch_of_integrate_params`](../../../PadicComparison/Duality/LineIntegration.lean/29-isFiniteLerayHirsch_of_integrate_params.md#frag-60a7b414) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`map_foldr_etaAt`](../../../PadicComparison/Duality/LineIntegration.lean/11-map_foldr_etaAt.md#frag-ae993cc0) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`isFiniteLerayHirsch_of_integrate_params`](../../../PadicComparison/Duality/LineIntegration.lean/29-isFiniteLerayHirsch_of_integrate_params.md#frag-60a7b414) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-0ddfee67"></a>
 ## 1 · `map_etaAt_onElements` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=543ecd1c3535 noted=543ecd1c3535 -->

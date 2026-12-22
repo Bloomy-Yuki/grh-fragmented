@@ -49,7 +49,7 @@ content_hash: 34eea122634d
 ## 1 · `gram_finAdeleMatrix_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5b1389769e55 noted=5b1389769e55 -->

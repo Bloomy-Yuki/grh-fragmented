@@ -41,7 +41,7 @@
 | 29 | [`exists_frameImage_mul_eq_add_fromRows`](29-exists_frameImage_mul_eq_add_fromRows.md) | lemma | 693–717 | — | — | ⬜ | *not described yet* |
 | 30 | [`exists_mem_classUnipotent₀_frameImage_mul_eq`](30-exists_mem_classUnipotent0_frameImage_mul_eq.md) | lemma | 720–786 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../../../../Lib/GLn/SchurModule/Basic.lean/README.md) · [ReducedPoints.lean](../../Unfolding/ReducedPoints.lean/README.md)
+**Uses files:** [`src/Lib/GLn/SchurModule/Basic.lean`](../../../../Lib/GLn/SchurModule/Basic.lean/README.md) · [`src/New/Spanning/Unfolding/ReducedPoints.lean`](../../Unfolding/ReducedPoints.lean/README.md)
 
-**Used by files:** [ColumnLattice.lean](../ColumnLattice.lean/README.md) · [FrameParts.lean](../FrameParts.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/ColumnLattice.lean`](../ColumnLattice.lean/README.md) · [`src/New/Spanning/RemainingTerms/FrameParts.lean`](../FrameParts.lean/README.md)
 <!-- /frag:index -->

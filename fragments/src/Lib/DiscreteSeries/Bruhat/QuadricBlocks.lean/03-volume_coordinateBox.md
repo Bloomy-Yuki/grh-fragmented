@@ -39,18 +39,18 @@ content_hash: 28af12ff066a
 - [`coordinateBox`](02-coordinateBox.md#frag-24fe522c)
 
 **Used by:**
+- [`IsSolvedIn.setLIntegral_le`](../FourierKernels.lean/23-IsSolvedIn.setLIntegral_le.md#frag-ef75236e) · `src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`
+- [`IsSolvedIn.fourierSqNormLe`](../FourierKernels.lean/24-IsSolvedIn.fourierSqNormLe.md#frag-b35f0533) · `src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`
 - [`isSolvedIn_volume`](08-isSolvedIn_volume.md#frag-91f7300c)
 - [`floorMassLe_one`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/04-floorMassLe_one.md#frag-b1fcbe72) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
-- [`IsSolvedIn.fourierSqNormLe`](../FourierKernels.lean/24-IsSolvedIn.fourierSqNormLe.md#frag-b35f0533) · `src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`
 - [`groupMeasure_boxSet_le`](../../../../New/Spanning/Frames/StandardLevel.lean/33-groupMeasure_boxSet_le.md#frag-e5f48a67) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`IsSolvedIn.setLIntegral_le`](../FourierKernels.lean/23-IsSolvedIn.setLIntegral_le.md#frag-ef75236e) · `src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`
 <!-- /frag:links -->
 
 <a id="frag-9ac3cd06"></a>
 ## 1 · `volume_coordinateBox` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c80cac636f07 noted=c80cac636f07 -->

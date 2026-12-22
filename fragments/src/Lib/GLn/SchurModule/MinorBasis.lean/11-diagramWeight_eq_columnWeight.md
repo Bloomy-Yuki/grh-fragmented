@@ -46,7 +46,7 @@ content_hash: 1273b0a29844
 ## 1 · `diagramWeight_eq_columnWeight` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b53e03de05cb noted=b53e03de05cb -->

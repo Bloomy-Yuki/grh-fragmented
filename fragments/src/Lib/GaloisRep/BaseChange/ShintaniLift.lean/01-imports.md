@@ -35,16 +35,16 @@ content_hash: 7559f0446c87
 <!-- frag:links -->
 **Source:** [`src/Lib/GaloisRep/BaseChange/ShintaniLift.lean` L2–42](../../../../../../src/Lib/GaloisRep/BaseChange/ShintaniLift.lean#L2-L42) · **File overview:** [ShintaniLift.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`](../PrimeDegreeTransfer.lean/README.md)
+- [`src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-c1a2bfce"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=65ffb92cfb72 noted=65ffb92cfb72 -->
@@ -56,10 +56,7 @@ import Lib.LocalGL.Shintani.LiftingGreenCharacters
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-c0db06f0"></a>

@@ -46,12 +46,12 @@ content_hash: c09bf1007bd3
 - [`toAlgFormFun_ofAlgForm`](09-toAlgFormFun_ofAlgForm.md#frag-9483c73d)
 
 **Used by:**
-- [`classSum_gramForm_eq_mul_petersson`](20-classSum_gramForm_eq_mul_petersson.md#frag-09c91483)
-- [`DescentPair.isForm_normalizedDescent`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/13-DescentPair.isForm_normalizedDescent.md#frag-2750cd5d) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`DescentPair.inner_thetaLift`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/12-DescentPair.inner_thetaLift.md#frag-3b03af88) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`lift_polyVector_blockDatum_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/02-lift_polyVector_blockDatum_eq_zero.md#frag-492bcfa9) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`toAlgForm`](11-toAlgForm.md#frag-54106751)
+- [`classSum_gramForm_eq_mul_petersson`](20-classSum_gramForm_eq_mul_petersson.md#frag-09c91483)
 - [`isThetaLift_thetaKernel`](../../../Weil/CompactLift/DefiniteThetaLift.lean/07-isThetaLift_thetaKernel.md#frag-614e688c) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
+- [`DescentPair.inner_thetaLift`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/12-DescentPair.inner_thetaLift.md#frag-3b03af88) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`DescentPair.isForm_normalizedDescent`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/13-DescentPair.isForm_normalizedDescent.md#frag-2750cd5d) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`lift_polyVector_blockDatum_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/02-lift_polyVector_blockDatum_eq_zero.md#frag-492bcfa9) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`LValueData.isForm_const_one`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/05-LValueData.isForm_const_one.md#frag-db98d033) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 <!-- /frag:links -->
 
@@ -59,7 +59,7 @@ content_hash: c09bf1007bd3
 ## 1 · `isForm_ofAlgForm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8824eddc5cff noted=8824eddc5cff -->

@@ -51,7 +51,7 @@ content_hash: f41ac51eec79
 ## 1 · `weylGauge_add_le_max` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=47db4dbe75a9 noted=47db4dbe75a9 -->

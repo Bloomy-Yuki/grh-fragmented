@@ -25,7 +25,7 @@
 | 13 | [`exists_rootsOfUnity_ellVal_eval_le`](13-exists_rootsOfUnity_ellVal_eval_le.md) | lemma | 343–391 | — | — | ⬜ | *not described yet* |
 | 14 | [`exists_anticyclotomic_twist`](14-exists_anticyclotomic_twist.md) | theorem | 394–484 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Line.lean](../Line.lean/README.md) · [RootsOfUnity.lean](../RootsOfUnity.lean/README.md)
+**Uses files:** [`src/New/Congruences/Selmer/Line.lean`](../Line.lean/README.md) · [`src/New/Congruences/Selmer/RootsOfUnity.lean`](../RootsOfUnity.lean/README.md)
 
-**Used by files:** [TwistingTheorem.lean](../TwistingTheorem.lean/README.md)
+**Used by files:** [`src/New/Congruences/Selmer/TwistingTheorem.lean`](../TwistingTheorem.lean/README.md)
 <!-- /frag:index -->

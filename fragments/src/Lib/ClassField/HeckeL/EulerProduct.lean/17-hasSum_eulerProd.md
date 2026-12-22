@@ -44,10 +44,10 @@ content_hash: 48db4512cab7
 
 **Used by:**
 - [`CMLattice.riemannZeta₁_mul_entireL_eq_sum`](../../../CM/ChowlaSelberg.lean/16-CMLattice.riemannZeta1_mul_entireL_eq_sum.md#frag-1ca5a372) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`hasPrimeDensity_const`](20-hasPrimeDensity_const.md#frag-b70a0845)
-- [`sum_absNorm_inv_sq_le`](../../../../New/Spanning/MainTerm/Frequencies.lean/06-sum_absNorm_inv_sq_le.md#frag-bbc99afd) · `src/New/Spanning/MainTerm/Frequencies.lean`
 - [`integral_mul_finIdeleAbs_rpow_eq_eulerProd_mul`](../ContinuationAtOne.lean/13-integral_mul_finIdeleAbs_rpow_eq_eulerProd_mul.md#frag-bf8cf37c) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
+- [`hasPrimeDensity_const`](20-hasPrimeDensity_const.md#frag-b70a0845)
 - [`idealZeta_intAdeles_pow_le`](../../../SiegelWeil/Mass.lean/19-idealZeta_intAdeles_pow_le.md#frag-d1ba70f1) · `src/Lib/SiegelWeil/Mass.lean`
+- [`sum_absNorm_inv_sq_le`](../../../../New/Spanning/MainTerm/Frequencies.lean/06-sum_absNorm_inv_sq_le.md#frag-bbc99afd) · `src/New/Spanning/MainTerm/Frequencies.lean`
 <!-- /frag:links -->
 
 <a id="frag-6bbc6df4"></a>

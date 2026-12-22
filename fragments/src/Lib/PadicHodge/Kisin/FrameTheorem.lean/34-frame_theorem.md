@@ -42,13 +42,13 @@ content_hash: 47a01265b1d4
 - [`nonempty_frame`](09-nonempty_frame.md#frag-ff508ede)
 
 **Used by:**
-- [`JumpLattice.exists_taylor_expansion_of_mem_stdOrdersPart`](../../../../New/Congruences/Lifting/LongGap.lean/10-JumpLattice.exists_taylor_expansion_of_mem_stdOrdersPart.md#frag-01ee71d9) · `src/New/Congruences/Lifting/LongGap.lean`
-- [`kisinAinf_eq_span_kisinModule`, `mem_smul_kisinAinf_of_crysForms`, `exists_mem_bicommutant_pow_smul_eq_of_mem_kisinModule`, `tau_pow_jumpBound_smul_mem_kisinAinf_of_mem_ainfLattice`, `tau_pow_jumpBound_smul_mem_ainfLattice_of_mem_kisinAinf` …](35-kisinAinf_eq_span_kisinModule-and-5-more.md#frag-03f6ac92)
-- [`tau_pow_smul_mem_kisinAinf`, `sum_map_smul_eq_zero_of_mem_valueFieldPoints`](../../../../New/Congruences/Lifting/ExponentLattices.lean/42-sum_map_smul_eq_zero_of_mem_valueFieldPoints-and-2-more.md#frag-31a92c9c) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`frobEUnit_pow_smul_phi_smul_mem_kisinModule`](../../../../New/Congruences/Lifting/ExponentLattices.lean/38-frobEUnit_pow_smul_phi_smul_mem_kisinModule.md#frag-518d8ca5) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`kisinAinf_eq_span_kisinModule`, `exists_mem_bicommutant_pow_smul_eq_of_mem_kisinModule`, `mem_smul_kisinAinf_of_crysForms`, `tau_pow_jumpBound_smul_mem_ainfLattice_of_mem_kisinAinf`, `tau_pow_jumpBound_smul_mem_kisinAinf_of_mem_ainfLattice` …](35-kisinAinf_eq_span_kisinModule-and-5-more.md#frag-03f6ac92)
 - [`JumpLattice.tau_pow_smul_mem_ainfLattice_of_eq_chi_pow_smul`](../../../../New/Congruences/Lifting/CupProductBound.lean/19-JumpLattice.tau_pow_smul_mem_ainfLattice_of_eq_chi_pow_smul.md#frag-66888d96) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`span_kisinModule`](../../../../New/Congruences/Lifting/ExponentLattices.lean/40-phi_pow_smul_mem_kisinLoc-and-1-more.md#frag-882bb5bd) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`exists_forall_z_pow_mem_liftIdeal`](../../../../New/Congruences/Lifting/CupProductBound.lean/41-exists_forall_z_pow_mem_liftIdeal.md#frag-f7aef677) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`frobEUnit_pow_smul_phi_smul_mem_kisinModule`](../../../../New/Congruences/Lifting/ExponentLattices.lean/38-frobEUnit_pow_smul_phi_smul_mem_kisinModule.md#frag-518d8ca5) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`span_kisinModule`](../../../../New/Congruences/Lifting/ExponentLattices.lean/40-phi_pow_smul_mem_kisinLoc-and-1-more.md#frag-882bb5bd) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`sum_map_smul_eq_zero_of_mem_valueFieldPoints`, `tau_pow_smul_mem_kisinAinf`](../../../../New/Congruences/Lifting/ExponentLattices.lean/42-sum_map_smul_eq_zero_of_mem_valueFieldPoints-and-2-more.md#frag-656a1477) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`JumpLattice.exists_taylor_expansion_of_mem_stdOrdersPart`](../../../../New/Congruences/Lifting/LongGap.lean/10-JumpLattice.exists_taylor_expansion_of_mem_stdOrdersPart.md#frag-01ee71d9) · `src/New/Congruences/Lifting/LongGap.lean`
 <!-- /frag:links -->
 
 <a id="frag-36234c5b"></a>

@@ -42,17 +42,17 @@ content_hash: 153915960de9
 - [`card_rowIndex_sum_fin`](../../../UpperBound/Objects/Rows.lean/31-card_rowIndex_sum_fin.md#frag-07cb53f2) · `src/New/UpperBound/Objects/Rows.lean`
 
 **Used by:**
-- [`singleLift_injective`](44-singleLift_injective.md#frag-640b8939)
-- [`hasSum_cosetTerm_of_eq_liftSeries`](36-hasSum_cosetTerm_of_eq_liftSeries.md#frag-96e3f9e8)
-- [`exists_hasSum_rallisTerm_inner_singleLift`](45-exists_hasSum_rallisTerm_inner_singleLift.md#frag-a06304be)
 - [`exists_principalForms_eq_liftSeries`](35-exists_principalForms_eq_liftSeries.md#frag-de6e0aae)
+- [`hasSum_cosetTerm_of_eq_liftSeries`](36-hasSum_cosetTerm_of_eq_liftSeries.md#frag-96e3f9e8)
+- [`singleLift_injective`](44-singleLift_injective.md#frag-640b8939)
+- [`exists_hasSum_rallisTerm_inner_singleLift`](45-exists_hasSum_rallisTerm_inner_singleLift.md#frag-a06304be)
 <!-- /frag:links -->
 
 <a id="frag-9092ca54"></a>
 ## 1 · `two_mul_card_rowIndex_lt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d44bf63a5f79 noted=d44bf63a5f79 -->

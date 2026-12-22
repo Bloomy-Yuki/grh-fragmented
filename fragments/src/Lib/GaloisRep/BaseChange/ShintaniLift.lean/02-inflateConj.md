@@ -42,8 +42,8 @@ content_hash: a05350afa1bb
 - [`reduceGL`](../../../Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 
 **Used by:**
-- [`exists_representation_heckeFun_inflateConj`](03-exists_representation_heckeFun_inflateConj.md#frag-04dcfeb1)
-- [`isLocalMatching_shintani`](08-isLocalMatching_shintani.md#frag-3129dbb8)
+- [`exists_representation_heckeFun_inflateConj`](03-exists_representation_heckeFun_inflateConj.md#frag-e386d316)
+- [`isLocalMatching_shintani`](08-isLocalMatching_shintani.md#frag-e036896f)
 - [`exists_baseChange_hasLabel`](09-exists_baseChange_hasLabel.md#frag-f4fdb9b5)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: a05350afa1bb
 ## 1 · `inflateConj` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c99d79a611bb noted=c99d79a611bb -->

@@ -50,7 +50,7 @@ content_hash: 09ada19bf754
 ## 1 · `map_sub_one_mul_weightedSum_valMinAbs` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f2f466eefc4b noted=f2f466eefc4b -->

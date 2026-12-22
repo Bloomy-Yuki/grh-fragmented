@@ -48,22 +48,22 @@ content_hash: c94beeb2d150
 - [`reduceToChosenModulusSq`](05-reduceToChosenModulusSq.md#frag-cf5edfd3)
 
 **Used by:**
-- [`thirdExchangeLeftSide_eq_kernelClassSum`](../ThreeExchanges.lean/30-thirdExchangeLeftSide_eq_kernelClassSum.md#frag-06ef3576) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`firstFactorPairing_eq_mul_thirdExchangeLeftSide`](../GluingMaps.lean/20-firstFactorPairing_eq_mul_thirdExchangeLeftSide.md#frag-22c349ec) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`normalizedDescent_stdClassSum_productForm`](../GluedForms.lean/10-normalizedDescent_stdClassSum_productForm.md#frag-40cc59b1) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`mul_firstFactorPairing_mem_rapidFunctions`](../GluingMaps.lean/21-mul_firstFactorPairing_mem_rapidFunctions.md#frag-628f1432) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`kernelClassSum_smul`](../GluedForms.lean/02-kernelClassSum_smul.md#frag-774d027a) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`mul_choiceFn_mem_rapidOfLevel`](../ThreeExchanges.lean/34-mul_choiceFn_mem_rapidOfLevel.md#frag-b0639740) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`normalizedDescent_stdClassSum_productForm`](../GluedForms.lean/10-normalizedDescent_stdClassSum_productForm.md#frag-40cc59b1) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`firstFactorPairing`](../GluingMaps.lean/19-firstFactor-and-1-more.md#frag-b7b67ff2) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`isAdelicHol_choiceFn`](../ThreeExchanges.lean/35-isAdelicHol_choiceFn.md#frag-b85a35fa) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`firstFactorPairing_eq_mul_thirdExchangeLeftSide`](../GluingMaps.lean/20-firstFactorPairing_eq_mul_thirdExchangeLeftSide.md#frag-22c349ec) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`mul_firstFactorPairing_mem_rapidFunctions`](../GluingMaps.lean/21-mul_firstFactorPairing_mem_rapidFunctions.md#frag-628f1432) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`thirdExchangeLeftSide_eq_kernelClassSum`](../ThreeExchanges.lean/30-thirdExchangeLeftSide_eq_kernelClassSum.md#frag-06ef3576) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`exists_choiceFn_eq_mul_kernelClassSum`](../ThreeExchanges.lean/33-exists_choiceFn_eq_mul_kernelClassSum.md#frag-f68a0b25) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`mul_choiceFn_mem_rapidOfLevel`](../ThreeExchanges.lean/34-mul_choiceFn_mem_rapidOfLevel.md#frag-b0639740) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`isAdelicHol_choiceFn`](../ThreeExchanges.lean/35-isAdelicHol_choiceFn.md#frag-b85a35fa) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-211fbfc6"></a>
 ## 1 · `kernelClassSum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3edc58926d8c noted=3edc58926d8c -->

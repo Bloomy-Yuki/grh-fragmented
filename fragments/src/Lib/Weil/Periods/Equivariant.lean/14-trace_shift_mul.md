@@ -51,7 +51,7 @@ content_hash: a2b1d882c9b6
 ## 1 · `trace_shift_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c57ca05ec985 noted=c57ca05ec985 -->

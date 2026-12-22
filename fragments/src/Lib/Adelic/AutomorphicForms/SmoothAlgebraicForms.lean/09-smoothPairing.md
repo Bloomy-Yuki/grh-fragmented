@@ -43,21 +43,22 @@ content_hash: a2030680ece4
 - [`classIntegral`](../../Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`Γf`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`classIntegral_add`](../../Hecke/ClassSums.lean/23-classIntegral_add-and-1-more.md#frag-775ca457) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
-- [`smoothPairing_apply`](10-smoothPairing_apply.md#frag-4f1fa144)
-- [`LevelForm.innerAt_eq_stdClassSum`](../PAdicGauge.lean/27-LevelForm.innerAt_eq_stdClassSum.md#frag-6348d7e1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`exists_isUnitary_formTranslation`](../HeckeEigenforms.lean/25-exists_isUnitary_formTranslation.md#frag-87baffa4) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
-- [`DescentPair.exists_invariant_pairing_eq_innerAt`](../../../../New/OneLift/TestedForms.lean/15-DescentPair.exists_invariant_pairing_eq_innerAt.md#frag-bc49eff5) · `src/New/OneLift/TestedForms.lean`
 - [`LevelForm.innerAt`](../PAdicGauge.lean/25-LevelForm.innerAt.md#frag-c09dbd4c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`LevelForm.innerAt_eq_stdClassSum`](../PAdicGauge.lean/27-LevelForm.innerAt_eq_stdClassSum.md#frag-6348d7e1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`smoothPairing_apply`](10-smoothPairing_apply.md#frag-4f1fa144)
 - [`smoothPairing_formTranslation`](11-smoothPairing_formTranslation.md#frag-d23e4553)
+- [`DescentPair.exists_invariant_pairing_eq_innerAt`](../../../../New/OneLift/TestedForms.lean/15-DescentPair.exists_invariant_pairing_eq_innerAt.md#frag-bc49eff5) · `src/New/OneLift/TestedForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-717bbf6f"></a>
 ## 1 · `smoothPairing` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e3a9f065f2bb noted=e3a9f065f2bb -->
@@ -77,7 +78,7 @@ def smoothPairing
     (fun φ ψ₁ ψ₂ ↦ by simp [classIntegral_add, ← Pi.add_def, hB])
     (fun c φ ψ ↦ by simp)
 ```
-<sub>`frag:717bbf6f` · L252–265 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Space.weightRep`](04-Space.weightRep-and-6-more.md#frag-20ed14ca), [`Space.forms`](07-Space.forms-and-1-more.md#frag-b8d69e42), [`classIntegral`](../../Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba), [`Γf`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c), [`stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1)</sub>
+<sub>`frag:717bbf6f` · L252–265 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Space.weightRep`](04-Space.weightRep-and-6-more.md#frag-20ed14ca), [`Space.forms`](07-Space.forms-and-1-more.md#frag-b8d69e42), [`classIntegral`](../../Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba), [`Γf`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c), [`stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`classIntegral_add`](../../Hecke/ClassSums.lean/23-classIntegral_add-and-1-more.md#frag-775ca457)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

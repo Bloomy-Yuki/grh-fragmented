@@ -48,7 +48,7 @@ content_hash: acd2880f608e
 ## 1 · `two_le_mul_multinomialExponent` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0f57dd7f69ab noted=0f57dd7f69ab -->

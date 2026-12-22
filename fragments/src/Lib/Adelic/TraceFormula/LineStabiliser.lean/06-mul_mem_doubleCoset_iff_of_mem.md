@@ -45,7 +45,7 @@ content_hash: f994ca0e6c70
 ## 1 · `mul_mem_doubleCoset_iff_of_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=32487f6dbe3f noted=32487f6dbe3f -->

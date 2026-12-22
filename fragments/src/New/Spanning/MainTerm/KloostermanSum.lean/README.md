@@ -18,7 +18,7 @@
 | 6 | [`PlaceData.tsum_extendedBesselChar_mul_star_extendedBesselChar`](06-PlaceData.tsum_extendedBesselChar_mul_star_extendedBesselCha.md) | lemma | 163–215 | — | — | ⬜ | *not described yet* |
 | 7 | [`IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besselVector_apply`](07-IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besse.md) | theorem | 218–272 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [BesselVector.lean](../../Frames/BesselVector.lean/README.md)
+**Uses files:** [`src/New/Spanning/Frames/BesselVector.lean`](../../Frames/BesselVector.lean/README.md)
 
-**Used by files:** [GlobalToLocal.lean](../GlobalToLocal.lean/README.md)
+**Used by files:** [`src/New/Spanning/MainTerm/GlobalToLocal.lean`](../GlobalToLocal.lean/README.md)
 <!-- /frag:index -->

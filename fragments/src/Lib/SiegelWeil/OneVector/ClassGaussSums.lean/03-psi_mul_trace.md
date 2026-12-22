@@ -45,7 +45,7 @@ content_hash: 2cdd5f761c6b
 ## 1 · `psi_mul_trace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=707f355c02ba noted=707f355c02ba -->

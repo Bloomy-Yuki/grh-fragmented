@@ -47,25 +47,25 @@ content_hash: e95ac9354d45
 - [`pairThetaKer`](../../DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) · `src/Lib/Weil/DualPair/WeilAction.lean`
 
 **Used by:**
-- [`DescentsVanish.bddAbove_lift`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/11-DescentsVanish.bddAbove_lift.md#frag-21d841c7) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
-- [`descentsVanish_add_planes`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/16-descentsVanish_add_planes.md#frag-24d2ab7d) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`DescentsVanish.comp_mul_right`](03-DescentsVanish.comp_mul_right.md#frag-f2a1407f)
+- [`DescentsVanish.of_schrodingerOp`](04-DescentsVanish.of_schrodingerOp.md#frag-7b7273ea)
 - [`DescentsVanish.integral_frameChar_eq_zero`](34-DescentsVanish.integral_frameChar_eq_zero.md#frag-3a9c8473)
+- [`DescentsVanish.integral_frameChar_mul_blockPeriod_eq_zero`](35-DescentsVanish.integral_frameChar_mul_blockPeriod_eq_zero.md#frag-c3c3d909)
 - [`integral_blockEmb_eq_zero_of_descentsVanish`](39-integral_blockEmb_eq_zero_of_descentsVanish.md#frag-3b13fdbc)
 - [`descentsVanish_of_hyperplaneSumsAnnihilate`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/81-descentsVanish_of_hyperplaneSumsAnnihilate.md#frag-58e267d5) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`DescentsVanish.of_schrodingerOp`](04-DescentsVanish.of_schrodingerOp.md#frag-7b7273ea)
 - [`DescentsVanish.integral_homSlice_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/05-DescentsVanish.integral_homSlice_eq_zero.md#frag-8e1383b5) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
-- [`integral_conj_pairTheta_mul_algFormCoeff_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/05-integral_conj_pairTheta_mul_algFormCoeff_eq_zero.md#frag-9c3b3df5) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`DescentsVanish.integral_frameChar_mul_blockPeriod_eq_zero`](35-DescentsVanish.integral_frameChar_mul_blockPeriod_eq_zero.md#frag-c3c3d909)
-- [`descentsVanish_hyperbolicSum`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/03-descentsVanish_hyperbolicSum.md#frag-d71752ff) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`DescentsVanish.comp_mul_right`](03-DescentsVanish.comp_mul_right.md#frag-f2a1407f)
+- [`DescentsVanish.bddAbove_lift`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/11-DescentsVanish.bddAbove_lift.md#frag-21d841c7) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`DescentsVanish.of_isEmpty`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/15-DescentsVanish.of_isEmpty.md#frag-f3d6ced9) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`descentsVanish_add_planes`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/16-descentsVanish_add_planes.md#frag-24d2ab7d) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`descentsVanish_hyperbolicSum`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/03-descentsVanish_hyperbolicSum.md#frag-d71752ff) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`integral_conj_pairTheta_mul_algFormCoeff_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/05-integral_conj_pairTheta_mul_algFormCoeff_eq_zero.md#frag-9c3b3df5) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-82655855"></a>
 ## 1 · `DescentsVanish` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2c071873eba2 noted=2c071873eba2 -->

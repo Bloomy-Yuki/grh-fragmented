@@ -35,7 +35,7 @@
 | 23 | [`finrank_range_restrictGenEigenspace_eq`](23-finrank_range_restrictGenEigenspace_eq.md) | lemma | 350–372 | — | — | ⬜ | *not described yet* |
 | 24 | [`trace_mul_mean_eq`](24-trace_mul_mean_eq.md) | theorem | 375–402 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Base.lean](../../../Base.lean/README.md)
+**Uses files:** [`src/Lib/Base.lean`](../../../Base.lean/README.md)
 
-**Used by files:** [LevelCut.lean](../LevelCut.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/LevelCut.lean`](../LevelCut.lean/README.md)
 <!-- /frag:index -->

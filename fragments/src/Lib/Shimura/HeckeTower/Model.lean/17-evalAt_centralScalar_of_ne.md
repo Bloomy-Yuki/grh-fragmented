@@ -49,9 +49,9 @@ content_hash: e6d8ccbe020f
 - [`adeleMap_apply`](../../../Adelic/Adeles/Basic.lean/27-adeleMap_apply-and-2-more.md#frag-987c1407) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`invHeckeIsogeny_inv_mulVec_of_ne`](../../CongruenceRelation/HeckeNeighbours.lean/05-invHeckeIsogeny_inv_mulVec_of_ne.md#frag-29c0fb3f) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifiedAt`](../../../GaloisRep/Main/SeedRepresentation.lean/10-New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifi.md#frag-35b050c0) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`invHeckeIsogeny_inv_at_eq_basicCosetRep`](../../CongruenceRelation/HeckeNeighbours.lean/04-invHeckeIsogeny_inv_at_eq_basicCosetRep.md#frag-85de9781) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`invHeckeIsogeny_inv_mulVec_of_ne`](../../CongruenceRelation/HeckeNeighbours.lean/05-invHeckeIsogeny_inv_mulVec_of_ne.md#frag-29c0fb3f) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`New.Variety.prod_map_tauHecke_mem_spanOn`](../../Transfer/WeightOccurs.lean/04-New.Variety.prod_map_tauHecke_mem_spanOn.md#frag-a6924aaa) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 <!-- /frag:links -->
 
@@ -59,7 +59,7 @@ content_hash: e6d8ccbe020f
 ## 1 · `evalAt_centralScalar_of_ne` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=78c7a7f85237 noted=78c7a7f85237 -->

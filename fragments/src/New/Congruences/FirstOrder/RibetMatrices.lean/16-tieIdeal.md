@@ -40,10 +40,10 @@ content_hash: 564e175c7d0d
 - [`augmentationIdeal`](15-augmentationIdeal.md#frag-d3256818)
 
 **Used by:**
-- [`ker_le_tieIdeal`, `tie_mem_tieIdeal`, `map_augmentationIdeal_le_tieIdeal`, `mul_mem_tieIdeal`](17-ker_le_tieIdeal-and-3-more.md#frag-03f19271)
-- [`tieIdeal_le`](35-tieIdeal_le.md#frag-180b7fea)
+- [`ker_le_tieIdeal`, `map_augmentationIdeal_le_tieIdeal`, `tie_mem_tieIdeal`, `mul_mem_tieIdeal`](17-ker_le_tieIdeal-and-3-more.md#frag-03f19271)
 - [`tiedRows`](18-tiedRows.md#frag-18a54c43)
 - [`mem_tiedRows`](19-mem_tiedRows.md#frag-2ddb469a)
+- [`tieIdeal_le`](35-tieIdeal_le.md#frag-180b7fea)
 - [`mem_map_tiedRows_iff`](40-mem_map_tiedRows_iff.md#frag-6cbae444)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 564e175c7d0d
 ## 1 · `tieIdeal` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8334ffaf43da noted=8334ffaf43da -->

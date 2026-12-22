@@ -38,15 +38,15 @@ content_hash: dd86d94ef18c
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`Selmer.exists_adjugate_polynomial`](04-Selmer.exists_adjugate_polynomial.md#frag-2e37d50f)
 - [`amitsur_charpoly_comp_coeff_mem_range`](03-amitsur_charpoly_comp_coeff_mem_range.md#frag-516bebed)
+- [`Selmer.exists_adjugate_polynomial`](04-Selmer.exists_adjugate_polynomial.md#frag-2e37d50f)
 <!-- /frag:links -->
 
 <a id="frag-3ed5b770"></a>
 ## 1 · `blockFlattenAlgEquiv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e89af5274ecf noted=e89af5274ecf -->

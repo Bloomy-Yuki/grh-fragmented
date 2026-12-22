@@ -53,7 +53,7 @@ content_hash: eab3d0296330
 ## 1 · `pointsOver_nonempty_of_steps_level_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9a1ee9a93da6 noted=9a1ee9a93da6 -->

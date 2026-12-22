@@ -36,7 +36,7 @@
 | 24 | [`instance : (volume.map (embedH (𝔰`](24-instance-volume.map-embedH-s.md) | instance | 466–473 | — | — | ⬜ | *not described yet* |
 | 25 | [`instance (l : ℕ) : (complexPlace.heisenbergMeasure l : Meas…`](25-instance-l-N-complexPlace.heisenbergMeasure-l-Meas.md) | instance | 476–495 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ComplexPlace.lean](../ComplexPlace.lean/README.md) · [FibreMeasure.lean](../../../General/Measure/FibreMeasure.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`](../ComplexPlace.lean/README.md) · [`src/Lib/General/Measure/FibreMeasure.lean`](../../../General/Measure/FibreMeasure.lean/README.md)
 
-**Used by files:** [RealPlaceGauge.lean](../../../../New/Spanning/Frames/RealPlaceGauge.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/RealPlaceGauge.lean`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/README.md)
 <!-- /frag:index -->

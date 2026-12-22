@@ -43,17 +43,17 @@ content_hash: ffc35cb8726f
 - [`coordRetract_smul`](46-coordRetract_smul.md#frag-a7c32ab0)
 
 **Used by:**
-- [`mem_kisinLoc_of_inclKer`](../SidePoints.lean/26-mem_kisinLoc_of_inclKer.md#frag-63176d53) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`exists_isOperatorOfCost_mem_hodgeFil_succ`](../SidePoints.lean/33-exists_isOperatorOfCost_mem_hodgeFil_succ.md#frag-76677653) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`JumpLattice.kisinModule_eq_span_of_trivial`](../CupProductBound.lean/20-JumpLattice.kisinModule_eq_span_of_trivial.md#frag-90e51c69) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`exists_sum_smul_mem_locKisinPart_sup`](../HodgeExpansion.lean/30-exists_sum_smul_mem_locKisinPart_sup.md#frag-c2614a6e) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`mem_kisinLoc_of_inclKer`](../SidePoints.lean/26-mem_kisinLoc_of_inclKer.md#frag-63176d53) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`exists_isOperatorOfCost_mem_hodgeFil_succ`](../SidePoints.lean/33-exists_isOperatorOfCost_mem_hodgeFil_succ.md#frag-76677653) · `src/New/Congruences/Lifting/SidePoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-c5b6d0c5"></a>
 ## 1 · `coordRetract_of_mem_kisinLoc` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=433f21c09c79 noted=433f21c09c79 -->

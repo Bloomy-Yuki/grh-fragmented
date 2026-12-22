@@ -43,16 +43,16 @@ content_hash: 038228d4a54f
 - [`IsHomogeneousCoords.landsIn_iff_isUnit`, `IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a)
 
 **Used by:**
-- [`LineBundle.IsProjEmbedding.compactSpace_complexPoint`](../../../Shimura/Uniformisation/LieExponential.lean/20-LineBundle.IsProjEmbedding.compactSpace_complexPoint.md#frag-17aec946) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
+- [`_root_.New.ProjSpace.exists_isHomogeneousCoords`](23-_root_.New.ProjSpace.exists_isHomogeneousCoords.md#frag-87b9ad65)
 - [`exists_hom_isHomogeneousCoords_of_cover`](31-exists_hom_isHomogeneousCoords_of_cover.md#frag-19e1e127)
 - [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../../Shimura/IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-29ffcf85) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`holomorphicAt_uniformisation`](../../../Shimura/ThetaModuli/UniversalFamily.lean/19-holomorphicAt_uniformisation.md#frag-3f2dd963) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`exists_isFlatClosure`](../../../Shimura/ThetaModuli/FlatClosure.lean/31-exists_isFlatClosure.md#frag-5318b35a) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
 - [`Variety.exists_maps_of_riemann_relation`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/18-Variety.exists_maps_of_riemann_relation.md#frag-54f03cef) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.exists_uniformisation_pullback_of_isSeparatingFamily`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/26-Variety.exists_uniformisation_pullback_of_isSeparatingFamily.md#frag-735d8e05) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`isHomogeneousCoords_complexPoint`](../../../Shimura/ThetaModuli/UniversalFamily.lean/12-isLinearSystem_coordBundle-and-1-more.md#frag-76928bc3) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`_root_.New.ProjSpace.exists_isHomogeneousCoords`](23-_root_.New.ProjSpace.exists_isHomogeneousCoords.md#frag-87b9ad65)
 - [`exists_reduced_projective_closure`](../../../Shimura/ThetaModuli/FlatClosure.lean/28-exists_reduced_projective_closure.md#frag-f4532b17) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
+- [`exists_isFlatClosure`](../../../Shimura/ThetaModuli/FlatClosure.lean/31-exists_isFlatClosure.md#frag-5318b35a) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
+- [`isHomogeneousCoords_complexPoint`](../../../Shimura/ThetaModuli/UniversalFamily.lean/12-isLinearSystem_coordBundle-and-1-more.md#frag-76928bc3) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`holomorphicAt_uniformisation`](../../../Shimura/ThetaModuli/UniversalFamily.lean/19-holomorphicAt_uniformisation.md#frag-3f2dd963) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`LineBundle.IsProjEmbedding.compactSpace_complexPoint`](../../../Shimura/Uniformisation/LieExponential.lean/20-LineBundle.IsProjEmbedding.compactSpace_complexPoint.md#frag-17aec946) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 <!-- /frag:links -->
 
 <a id="frag-90a011fe"></a>

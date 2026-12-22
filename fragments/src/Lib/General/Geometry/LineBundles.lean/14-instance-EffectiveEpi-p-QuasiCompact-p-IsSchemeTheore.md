@@ -44,7 +44,7 @@ content_hash: 9f9023aa62ae
 ## 1 · `instance [EffectiveEpi p] [QuasiCompact p] : IsSchemeTheore…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=45559cf4d67b noted=45559cf4d67b -->

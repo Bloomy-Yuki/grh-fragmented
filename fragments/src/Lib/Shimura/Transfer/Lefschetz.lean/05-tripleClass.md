@@ -41,20 +41,20 @@ content_hash: 1da81c3337c6
 - [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 
 **Used by:**
-- [`exists_isFixedPair_of_countTerm_ne_zero`](17-exists_isFixedPair_of_countTerm_ne_zero.md#frag-4ac8ef3f)
-- [`Model.isNullHecke_of_isNullFamily`](25-Model.isNullHecke_of_isNullFamily.md#frag-7e224adb)
 - [`triple_class_eq_iff`](06-triple_class_eq_iff.md#frag-ad48810a)
+- [`exists_isFixedPair_of_countTerm_ne_zero`](17-exists_isFixedPair_of_countTerm_ne_zero.md#frag-b656c529)
 - [`Model.point_mem_range_of_class_eq`](19-Model.point_mem_range_of_class_eq.md#frag-b7a31466)
 - [`Model.exists_isFixedPair_of_point_eq`](20-Model.exists_isFixedPair_of_point_eq.md#frag-c521fab5)
 - [`eq_of_isFixedPair_of_class_eq`](21-eq_of_isFixedPair_of_class_eq.md#frag-d94b9a0b)
 - [`Model.bijOn_points_setOf_class_eq`](24-Model.bijOn_points_setOf_class_eq.md#frag-e17a16f8)
+- [`Model.isNullHecke_of_isNullFamily`](25-Model.isNullHecke_of_isNullFamily.md#frag-7e224adb)
 <!-- /frag:links -->
 
 <a id="frag-403f8579"></a>
 ## 1 · `tripleClass` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5cc917a73ecc noted=5cc917a73ecc -->

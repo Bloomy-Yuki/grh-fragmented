@@ -52,7 +52,7 @@ content_hash: 9bf4ae045770
 ## 1 · `localConditions_char_of_finite_image_inertia` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2371ef0dc894 noted=2371ef0dc894 -->

@@ -46,15 +46,15 @@ content_hash: 0906476618a8
 - [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
+- [`exists_heisenbergElem_mem_floorGroup`](10-exists_heisenbergElem_mem_floorGroup.md#frag-10a505c8)
+- [`exists_floorGroup_mul_floorUnipotent`](11-exists_floorGroup_mul_floorUnipotent.md#frag-bf3edb41)
+- [`exists_eq_heisenbergElem_of_mem`](16-exists_eq_heisenbergElem_of_mem.md#frag-94b6b905)
+- [`bijOn_mulVec_eStar`](17-bijOn_mulVec_eStar.md#frag-aac57632)
+- [`ae_mem_floorUnipotent`](45-ae_mem_floorUnipotent.md#frag-a04fbe5b)
+- [`Size.mem_vecsOfSize_and_mem_ofSize_of_heisenbergElem`](../../../../New/Spanning/Frames/Correlations.lean/16-Size.mem_vecsOfSize_and_mem_ofSize_of_heisenbergElem.md#frag-cf1dfc5b) · `src/New/Spanning/Frames/Correlations.lean`
+- [`lintegral_heisenbergMeasure_inv_depth_le`](../../../../New/Spanning/Frames/Depth.lean/26-lintegral_heisenbergMeasure_inv_depth_le.md#frag-a3bd82cc) · `src/New/Spanning/Frames/Depth.lean`
 - [`partialCorrelation_heisenbergElem_eq_integral`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/08-partialCorrelation_heisenbergElem_eq_integral.md#frag-092bb3b4) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [`parseval_heisenbergMeasure_le`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/11-parseval_heisenbergMeasure_le.md#frag-0a897108) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
-- [`exists_heisenbergElem_mem_floorGroup`](10-exists_heisenbergElem_mem_floorGroup.md#frag-10a505c8)
-- [`exists_eq_heisenbergElem_of_mem`](16-exists_eq_heisenbergElem_of_mem.md#frag-94b6b905)
-- [`ae_mem_floorUnipotent`](45-ae_mem_floorUnipotent.md#frag-a04fbe5b)
-- [`lintegral_heisenbergMeasure_inv_depth_le`](../../../../New/Spanning/Frames/Depth.lean/26-lintegral_heisenbergMeasure_inv_depth_le.md#frag-a3bd82cc) · `src/New/Spanning/Frames/Depth.lean`
-- [`bijOn_mulVec_eStar`](17-bijOn_mulVec_eStar.md#frag-aac57632)
-- [`exists_floorGroup_mul_floorUnipotent`](11-exists_floorGroup_mul_floorUnipotent.md#frag-bf3edb41)
-- [`Size.mem_vecsOfSize_and_mem_ofSize_of_heisenbergElem`](../../../../New/Spanning/Frames/Correlations.lean/16-Size.mem_vecsOfSize_and_mem_ofSize_of_heisenbergElem.md#frag-cf1dfc5b) · `src/New/Spanning/Frames/Correlations.lean`
 <!-- /frag:links -->
 
 <a id="frag-5dc6d5af"></a>

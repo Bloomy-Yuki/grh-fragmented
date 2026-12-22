@@ -41,50 +41,50 @@ content_hash: ced1c1159bb9
 - [`placeOfInt`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-df31554b) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
+- [`norm_jet_minorProd_le_of_isChargeExponent`](../../Divisibility/Count.lean/31-norm_jet_minorProd_le_of_isChargeExponent.md#frag-85124ff1) · `src/New/Derivatives/Divisibility/Count.lean`
+- [`norm_jet_minorProd_le_of_charges`](../../Divisibility/Count.lean/32-norm_jet_minorProd_le_of_charges.md#frag-e8919968) · `src/New/Derivatives/Divisibility/Count.lean`
 - [`norm_jet_minorProd_le_of_hasNormalForm`](../../Divisibility/Count.lean/33-norm_jet_minorProd_le_of_hasNormalForm.md#frag-00980006) · `src/New/Derivatives/Divisibility/Count.lean`
-- [`norm_schurJet_jetSeries_le_of_charges`](../../Vacuum/Divisibility.lean/07-norm_schurJet_jetSeries_le_of_charges.md#frag-00d3217e) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`IsNearPair`](../../Sharpness/NearPairs.lean/05-IsNearPair.md#frag-2dd4716a) · `src/New/Derivatives/Sharpness/NearPairs.lean`
-- [`mem_raises_neg_divisibilityBound`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/03-mem_raises_neg_divisibilityBound.md#frag-34ad32ba) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`posPart_le_localPrimeSum`](../../Sharpness/Cases.lean/18-posPart_le_localPrimeSum.md#frag-3cab8849) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`powerDegree_add_partnerDegree_le_of_isNearPair`](../../Sharpness/Cases.lean/23-powerDegree_add_partnerDegree_le_of_isNearPair.md#frag-424e9000) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`le_divisibilityBound`](../../../UpperBound/Divisibility/JetExponent.lean/22-le_divisibilityBound.md#frag-46b54f10) · `src/New/UpperBound/Divisibility/JetExponent.lean`
-- [`localPrimeSum_add_le_mul_tsum_partnerTerm_add`](../../../UpperBound/Divisibility/JetExponent.lean/21-localPrimeSum_add_le_mul_tsum_partnerTerm_add.md#frag-46f26dd7) · `src/New/UpperBound/Divisibility/JetExponent.lean`
-- [`partnerMinTerm_le_of_not_isNearPair`](../../Sharpness/NearPairs.lean/23-partnerMinTerm_le_of_not_isNearPair.md#frag-471a33aa) · `src/New/Derivatives/Sharpness/NearPairs.lean`
+- [`norm_pow_sub_conj_partner_le`](07-norm_pow_sub_conj_partner_le.md#frag-ea4a12de)
+- [`norm_conj_pow_sub_partner_le`](08-norm_conj_pow_sub_partner_le.md#frag-8dd21d66)
+- [`dvd_pow_sub_sum_partner`](09-dvd_pow_sub_sum_partner.md#frag-cbf262f9)
+- [`piPrimeInt_dvd_sum_linearSeries_sub_coupling`](11-piPrimeInt_dvd_sum_linearSeries_sub_coupling.md#frag-b9e84d2f)
+- [`exists_hasNormalForm`](16-exists_hasNormalForm.md#frag-644edccf)
+- [`exists_hasNormalForm_resolutionForms`](../../Sharpness/Cases.lean/13-exists_hasNormalForm_resolutionForms.md#frag-56d44a89) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`posPart_le_localPrimeSum`](../../Sharpness/Cases.lean/18-posPart_le_localPrimeSum.md#frag-a3443dd0) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`padicValNat_factorial_sub_min_le`](../../Sharpness/Cases.lean/19-padicValNat_factorial_sub_min_le.md#frag-bf9e7965) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`isCouplingFamily_of_isNearPair`](../../Sharpness/Cases.lean/22-isCouplingFamily_of_isNearPair.md#frag-4724ff1d) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`powerDegree_add_partnerDegree_le_of_isNearPair`](../../Sharpness/Cases.lean/23-powerDegree_add_partnerDegree_le_of_isNearPair.md#frag-424e9000) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`partner_bijective`](../../Sharpness/Cases.lean/24-partner_bijective.md#frag-f9f1346c) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`powerDegree_add_partnerDegree_le_of_k_lt`](../../Sharpness/Cases.lean/25-powerDegree_add_partnerDegree_le_of_k_lt.md#frag-6d5f217b) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`leastValLE_twelve_of_lt`](../../Sharpness/Cases.lean/27-leastValLE_twelve_of_lt.md#frag-ff16919c) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`leastValLE_six_of_isNearPair`](../../Sharpness/Cases.lean/29-leastValLE_six_of_isNearPair.md#frag-db303e99) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`leastValLE_twelve_localPrimeSumTotal_of_le`](../../Sharpness/Cases.lean/30-leastValLE_twelve_localPrimeSumTotal_of_le.md#frag-be00e401) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`IsNearPair`](../../Sharpness/NearPairs.lean/05-IsNearPair.md#frag-2dd4716a) · `src/New/Derivatives/Sharpness/NearPairs.lean`
+- [`IsNearPair.partner_eq`](../../Sharpness/NearPairs.lean/06-IsNearPair.ne_d-and-6-more.md#frag-faaafdc2) · `src/New/Derivatives/Sharpness/NearPairs.lean`
+- [`IsNearPair.eq_and_eq_of_partner_eq`](../../Sharpness/NearPairs.lean/08-IsNearPair.eq_and_eq_of_partner_eq.md#frag-c50b87c5) · `src/New/Derivatives/Sharpness/NearPairs.lean`
 - [`IsNearPair.end_ne_start`](../../Sharpness/NearPairs.lean/09-IsNearPair.end_ne_start.md#frag-4d283ccc) · `src/New/Derivatives/Sharpness/NearPairs.lean`
 - [`partnerMinTerm`](../../Sharpness/NearPairs.lean/16-partnerMinTerm-and-1-more.md#frag-4dc9bdcb) · `src/New/Derivatives/Sharpness/NearPairs.lean`
-- [`exists_hasNormalForm_resolutionForms`](../../Sharpness/Cases.lean/13-exists_hasNormalForm_resolutionForms.md#frag-4ecce95c) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`piPrimeInt_dvd_sum_linearSeries_sub_coupling`](11-piPrimeInt_dvd_sum_linearSeries_sub_coupling.md#frag-5d8559e0)
-- [`norm_jet_minorProd_jetSeries_le`](../../Vacuum/Divisibility.lean/06-norm_jet_minorProd_jetSeries_le.md#frag-60d2063a) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`padicValNat_factorial_sub_min_le`](../../Sharpness/Cases.lean/19-padicValNat_factorial_sub_min_le.md#frag-61502478) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`exists_hasNormalForm`](16-exists_hasNormalForm.md#frag-644edccf)
-- [`powerDegree_add_partnerDegree_le_of_k_lt`](../../Sharpness/Cases.lean/25-powerDegree_add_partnerDegree_le_of_k_lt.md#frag-664c34cb) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`exists_hasNormalForm_jetSeries`](../../Vacuum/Divisibility.lean/05-exists_hasNormalForm_jetSeries.md#frag-6ff6e55c) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`min_longRow_add_lowColumns_add_min_lowBoxes_le`](../../../UpperBound/Divisibility/JetExponent.lean/18-min_longRow_add_lowColumns_add_min_lowBoxes_le.md#frag-734f0cf2) · `src/New/UpperBound/Divisibility/JetExponent.lean`
-- [`IsMarked.neighborCharge_ne_zero_or_partner`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/09-IsMarked.neighborCharge_ne_zero_or_partner.md#frag-7eecf8fb) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`norm_jet_minorProd_le_of_isChargeExponent`](../../Divisibility/Count.lean/31-norm_jet_minorProd_le_of_isChargeExponent.md#frag-85124ff1) · `src/New/Derivatives/Divisibility/Count.lean`
-- [`norm_conj_pow_sub_partner_le`](08-norm_conj_pow_sub_partner_le.md#frag-8cd050b3)
-- [`sub_le_predictedDivisibility`](../../../UpperBound/Divisibility/JetExponent.lean/19-sub_le_predictedDivisibility.md#frag-8f6ab8ca) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 - [`mul_sum_weight_sub_localPrimeSumTotal`](../../Sharpness/NearPairs.lean/18-mul_sum_weight_sub_localPrimeSumTotal.md#frag-910c07b4) · `src/New/Derivatives/Sharpness/NearPairs.lean`
-- [`mem_raises_predictedDivisibility`](../../../UpperBound/Kernels/ThetaLiftGauge.lean/12-mem_raises_predictedDivisibility.md#frag-b134312c) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
-- [`norm_jet_minorProd_le_of_charges`](../../Divisibility/Count.lean/32-norm_jet_minorProd_le_of_charges.md#frag-ba50830b) · `src/New/Derivatives/Divisibility/Count.lean`
-- [`leastValLE_twelve_localPrimeSumTotal_of_le`](../../Sharpness/Cases.lean/30-leastValLE_twelve_localPrimeSumTotal_of_le.md#frag-be00e401) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`norm_pow_sub_conj_partner_le`](07-norm_pow_sub_conj_partner_le.md#frag-c30514cc)
-- [`IsNearPair.eq_and_eq_of_partner_eq`](../../Sharpness/NearPairs.lean/08-IsNearPair.eq_and_eq_of_partner_eq.md#frag-c50b87c5) · `src/New/Derivatives/Sharpness/NearPairs.lean`
-- [`dvd_pow_sub_sum_partner`](09-dvd_pow_sub_sum_partner.md#frag-cbf262f9)
+- [`partnerMinTerm_le_of_not_isNearPair`](../../Sharpness/NearPairs.lean/23-partnerMinTerm_le_of_not_isNearPair.md#frag-471a33aa) · `src/New/Derivatives/Sharpness/NearPairs.lean`
+- [`exists_hasNormalForm_jetSeries`](../../Vacuum/Divisibility.lean/05-exists_hasNormalForm_jetSeries.md#frag-6ff6e55c) · `src/New/Derivatives/Vacuum/Divisibility.lean`
+- [`norm_jet_minorProd_jetSeries_le`](../../Vacuum/Divisibility.lean/06-norm_jet_minorProd_jetSeries_le.md#frag-60d2063a) · `src/New/Derivatives/Vacuum/Divisibility.lean`
+- [`norm_schurJet_jetSeries_le_of_charges`](../../Vacuum/Divisibility.lean/07-norm_schurJet_jetSeries_le_of_charges.md#frag-00d3217e) · `src/New/Derivatives/Vacuum/Divisibility.lean`
 - [`divisibilityBound`](../../../UpperBound/Divisibility/JetExponent.lean/02-lowColumns-and-3-more.md#frag-d7a13817) · `src/New/UpperBound/Divisibility/JetExponent.lean`
-- [`leastValLE_six_of_isNearPair`](../../Sharpness/Cases.lean/29-leastValLE_six_of_isNearPair.md#frag-db303e99) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`partner_bijective`](../../Sharpness/Cases.lean/24-partner_bijective.md#frag-f9f1346c) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`IsNearPair.partner_eq`](../../Sharpness/NearPairs.lean/06-IsNearPair.ne_d-and-6-more.md#frag-faaafdc2) · `src/New/Derivatives/Sharpness/NearPairs.lean`
-- [`leastValLE_twelve_of_lt`](../../Sharpness/Cases.lean/27-leastValLE_twelve_of_lt.md#frag-ff16919c) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`partnerTerm`](../../../UpperBound/Divisibility/JetExponent.lean/03-partnerTerm.md#frag-ff2dc145) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`min_longRow_add_lowColumns_add_min_lowBoxes_le`](../../../UpperBound/Divisibility/JetExponent.lean/18-min_longRow_add_lowColumns_add_min_lowBoxes_le.md#frag-734f0cf2) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`sub_le_predictedDivisibility`](../../../UpperBound/Divisibility/JetExponent.lean/19-sub_le_predictedDivisibility.md#frag-8f6ab8ca) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`localPrimeSum_add_le_mul_tsum_partnerTerm_add`](../../../UpperBound/Divisibility/JetExponent.lean/21-localPrimeSum_add_le_mul_tsum_partnerTerm_add.md#frag-46f26dd7) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`le_divisibilityBound`](../../../UpperBound/Divisibility/JetExponent.lean/22-le_divisibilityBound.md#frag-46b54f10) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`mem_raises_neg_divisibilityBound`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/03-mem_raises_neg_divisibilityBound.md#frag-34ad32ba) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsMarked.neighborCharge_ne_zero_or_partner`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/09-IsMarked.neighborCharge_ne_zero_or_partner.md#frag-d580ccfd) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`mem_raises_predictedDivisibility`](../../../UpperBound/Kernels/ThetaLiftGauge.lean/12-mem_raises_predictedDivisibility.md#frag-b134312c) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 <!-- /frag:links -->
 
 <a id="frag-76920a7d"></a>
 ## 1 · `partner` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e6939ca28b5d noted=e6939ca28b5d -->

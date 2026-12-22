@@ -38,47 +38,47 @@ content_hash: 54a3ec26a081
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`mem_finiteValueSubring_iff`](../../ProperBaseChange/PlaceSpace.lean/22-mem_finiteValueSubring_iff.md#frag-0169cec7) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
-- [`New.Variety.isProperOver_pointsToBase`](../../../General/Geometry/PointsOfProperSchemes.lean/08-New.Variety.isProperOver_pointsToBase.md#frag-0962a7cb) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
-- [`IsRelAffine.hasCohomDenseImage_of_lifts`](../ProperFunctors.lean/18-IsRelAffine.hasCohomDenseImage_of_lifts.md#frag-1947bfe0) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn`](../../ProperBaseChange/Theorem.lean/13-New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn.md#frag-260c5eaa) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`baseRingMap_map`](17-reprBy_map_down-and-1-more.md#frag-352dbd34)
-- [`baseRingMap_mem_placeGraph`](../../ProperBaseChange/PlaceSpace.lean/26-baseRingMap_mem_placeGraph.md#frag-35d9886b) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
-- [`projHom_mem_killingPlaces`](../../ProperBaseChange/PlaceSpace.lean/24-projHom_mem_killingPlaces.md#frag-396bbc64) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
-- [`ValuativeLift`](../../ProperBaseChange/PlaceSpace.lean/11-ValuativeLift.md#frag-3fe2df04) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
-- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 - [`zeroPoints`, `unitPoints`](18-zeroPoints-and-2-more.md#frag-5212a3c5)
-- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killingPlaces`](../../ProperBaseChange/Theorem.lean/14-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killin.md#frag-572099a9) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`of_isPullback`](../ProperFunctors.lean/21-of_isPullback.md#frag-57f0acf0) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`exists_isLocalHom_eq_projHom_comp`](../../ProperBaseChange/PlaceSpace.lean/27-exists_isLocalHom_eq_projHom_comp.md#frag-594e7945) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
-- [`isRelAffine_placesFiniteOn`](../../ProperBaseChange/PlaceSpace.lean/25-isRelAffine_placesFiniteOn.md#frag-60c0cebe) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
-- [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../../ProperBaseChange/Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-69d0c1ad) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`New.Variety.ResiduePlace.antitoneFamily_map_locConstClass_eq_of_baseRingMap_eq`](../../ProperBaseChange/Theorem.lean/09-New.Variety.ResiduePlace.antitoneFamily_map_locConstClass_eq.md#frag-844a4472) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`exists_valuativeLift_hasCohomDenseImage`](../ProperFunctors.lean/25-exists_valuativeLift_hasCohomDenseImage.md#frag-86aa2e96) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`hasCohomDenseImage_of_surjective`](../ProperFunctors.lean/24-hasCohomDenseImage_of_surjective.md#frag-8f5d9ae5) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`isRelAffine_zeroPoints`](../FilteredLimits.lean/22-isRelAffine_zeroPoints-and-2-more.md#frag-93e3a41c) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
-- [`New.Variety.ResiduePlace.valueMap`](../../ProperBaseChange/Theorem.lean/06-New.Variety.ResiduePlace.valueMap.md#frag-96fe71b6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](../../ProperBaseChange/Theorem.lean/24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-973e6988) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`New.Variety.ResiduePlace.extendedIdeal_le_ker_residueValue_comp`](../../ProperBaseChange/Theorem.lean/05-New.Variety.ResiduePlace.extendedIdeal_le_ker_residueValue_c.md#frag-975d39a6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`map_unitPoints_ι_add_eq_zero`](../../ProperBaseChange/Theorem.lean/22-map_unitPoints_-_add_eq_zero.md#frag-98b87f44) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`New.Variety.ResiduePlace.isCohomDense_placesFiniteOn_sup_of_isSplitting`](../../ProperBaseChange/Theorem.lean/11-New.Variety.ResiduePlace.isCohomDense_placesFiniteOn_sup_of_.md#frag-bf6c3e8b) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`IsProperOver.injective_map_residue`](../../ProperBaseChange/Theorem.lean/19-IsProperOver.injective_map_residue.md#frag-c1c80480) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`isZeroLocusFamily_zeroPoints`](../ProperFunctors.lean/14-isZeroLocusFamily_zeroPoints.md#frag-f1a9d4d8) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`IsRelAffine.hasCohomDenseImage_of_lifts`](../ProperFunctors.lean/18-IsRelAffine.hasCohomDenseImage_of_lifts.md#frag-1947bfe0) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`of_isPullback`](../ProperFunctors.lean/21-of_isPullback.md#frag-57f0acf0) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`hasCohomDenseImage_of_surjective`](../ProperFunctors.lean/24-hasCohomDenseImage_of_surjective.md#frag-8f5d9ae5) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`exists_valuativeLift_hasCohomDenseImage`](../ProperFunctors.lean/25-exists_valuativeLift_hasCohomDenseImage.md#frag-86aa2e96) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`IsProperOver`](../../ProperBaseChange/PlaceSpace.lean/02-IsProperOver.md#frag-db11591f) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`ValuativeLift`](../../ProperBaseChange/PlaceSpace.lean/11-ValuativeLift.md#frag-3fe2df04) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`placeSpace`](../../ProperBaseChange/PlaceSpace.lean/13-placeSpace.md#frag-fabe6882) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`mem_finiteValueSubring_iff`](../../ProperBaseChange/PlaceSpace.lean/22-mem_finiteValueSubring_iff.md#frag-0169cec7) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`projHom_mem_killingPlaces`](../../ProperBaseChange/PlaceSpace.lean/24-projHom_mem_killingPlaces.md#frag-396bbc64) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`isRelAffine_placesFiniteOn`](../../ProperBaseChange/PlaceSpace.lean/25-isRelAffine_placesFiniteOn.md#frag-60c0cebe) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`baseRingMap_mem_placeGraph`](../../ProperBaseChange/PlaceSpace.lean/26-baseRingMap_mem_placeGraph.md#frag-8576050a) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`exists_isLocalHom_eq_projHom_comp`](../../ProperBaseChange/PlaceSpace.lean/27-exists_isLocalHom_eq_projHom_comp.md#frag-c79ca62f) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`isProperOver_placeSpace`](../../ProperBaseChange/PlaceSpace.lean/28-isProperOver_placeSpace.md#frag-fafcde14) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`exists_valuationSubring_eq_finiteValueSubring`](../../ProperBaseChange/PlaceSpace.lean/29-exists_valuationSubring_eq_finiteValueSubring.md#frag-c50ae303) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`exists_eq_projHom_comp_of_le_finiteValueSubring`](../../ProperBaseChange/PlaceSpace.lean/31-exists_eq_projHom_comp_of_le_finiteValueSubring.md#frag-d9104f7c) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
-- [`New.Variety.ResiduePlace.exists_locConstClass_eq_of_isSplitting`](../../ProperBaseChange/Theorem.lean/12-New.Variety.ResiduePlace.exists_locConstClass_eq_of_isSplitt.md#frag-d9fc25d6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`IsProperOver`](../../ProperBaseChange/PlaceSpace.lean/02-IsProperOver.md#frag-db11591f) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`New.Variety.ResiduePlace.extendedIdeal_le_ker_residueValue_comp`](../../ProperBaseChange/Theorem.lean/05-New.Variety.ResiduePlace.extendedIdeal_le_ker_residueValue_c.md#frag-975d39a6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.valueMap`](../../ProperBaseChange/Theorem.lean/06-New.Variety.ResiduePlace.valueMap.md#frag-96fe71b6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`New.Variety.ResiduePlace.baseRingMap_valueMap_mk`](../../ProperBaseChange/Theorem.lean/07-New.Variety.ResiduePlace.baseRingMap_valueMap_mk.md#frag-e1478956) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`isZeroLocusFamily_zeroPoints`](../ProperFunctors.lean/14-isZeroLocusFamily_zeroPoints.md#frag-f1a9d4d8) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../../ProperBaseChange/Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-6b5dccf5) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.antitoneFamily_map_locConstClass_eq_of_baseRingMap_eq`](../../ProperBaseChange/Theorem.lean/09-New.Variety.ResiduePlace.antitoneFamily_map_locConstClass_eq.md#frag-844a4472) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`New.Variety.ResiduePlace.placesFiniteOn_eq_inf_of_isSplitting`](../../ProperBaseChange/Theorem.lean/10-New.Variety.ResiduePlace.placesFiniteOn_eq_inf_of_isSplittin.md#frag-f2046105) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`placeSpace`](../../ProperBaseChange/PlaceSpace.lean/13-placeSpace.md#frag-fabe6882) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
-- [`isProperOver_placeSpace`](../../ProperBaseChange/PlaceSpace.lean/28-isProperOver_placeSpace.md#frag-fafcde14) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`New.Variety.ResiduePlace.isCohomDense_placesFiniteOn_sup_of_isSplitting`](../../ProperBaseChange/Theorem.lean/11-New.Variety.ResiduePlace.isCohomDense_placesFiniteOn_sup_of_.md#frag-bf6c3e8b) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.exists_locConstClass_eq_of_isSplitting`](../../ProperBaseChange/Theorem.lean/12-New.Variety.ResiduePlace.exists_locConstClass_eq_of_isSplitt.md#frag-d9fc25d6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn`](../../ProperBaseChange/Theorem.lean/13-New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn.md#frag-83696c19) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killingPlaces`](../../ProperBaseChange/Theorem.lean/14-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killin.md#frag-572099a9) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`IsProperOver.injective_map_residue`](../../ProperBaseChange/Theorem.lean/19-IsProperOver.injective_map_residue.md#frag-c1c80480) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`map_unitPoints_ι_add_eq_zero`](../../ProperBaseChange/Theorem.lean/22-map_unitPoints_-_add_eq_zero.md#frag-98b87f44) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](../../ProperBaseChange/Theorem.lean/24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-973e6988) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.isProperOver_pointsToBase`](../../../General/Geometry/PointsOfProperSchemes.lean/08-New.Variety.isProperOver_pointsToBase.md#frag-0962a7cb) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
+- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 <!-- /frag:links -->
 
 <a id="frag-fa28cf00"></a>
 ## 1 · `baseRingMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bd6f4710a744 noted=bd6f4710a744 -->

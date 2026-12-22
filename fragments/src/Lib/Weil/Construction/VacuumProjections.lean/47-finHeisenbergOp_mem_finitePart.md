@@ -41,12 +41,12 @@ content_hash: 364015a8d1fd
 - [`finHeisenbergOp_finHeisenbergOp`](03-finHeisenbergOp_finHeisenbergOp.md#frag-1ec5f5fb)
 
 **Used by:**
-- [`omega_mem_finitePart`](53-omega_mem_finitePart.md#frag-5a5a914a)
-- [`span_finHeisenbergOp_rep_vacElem`](48-span_finHeisenbergOp_rep_vacElem.md#frag-677032bf)
-- [`arrowTensor_finEval`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/48-arrowTensor_finEval.md#frag-863badc8) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`exists_isSharp_of_two_mul_card_le`](../../../GaloisRep/Main/ThetaLift.lean/06-exists_isSharp_of_two_mul_card_le.md#frag-c9737421) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
 - [`Space.heisenbergFinPart`](../../CompactLift/ThetaKernelDefs.lean/05-schurCoeffPoly-and-1-more.md#frag-f2c0cb83) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
+- [`span_finHeisenbergOp_rep_vacElem`](48-span_finHeisenbergOp_rep_vacElem.md#frag-677032bf)
 - [`rho_finVec_mem_finitePart`](49-rho_finVec_mem_finitePart.md#frag-f5adb0a6)
+- [`omega_mem_finitePart`](53-omega_mem_finitePart.md#frag-5a5a914a)
+- [`arrowTensor_finEval`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/48-arrowTensor_finEval.md#frag-863badc8) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 <!-- /frag:links -->
 
 <a id="frag-2d0b6a93"></a>

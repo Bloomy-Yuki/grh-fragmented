@@ -48,7 +48,7 @@ content_hash: 6fc3350b6440
 ## 1 · `IsIwahoriMatchingPolynomial` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eb72b822dc03 noted=eb72b822dc03 -->

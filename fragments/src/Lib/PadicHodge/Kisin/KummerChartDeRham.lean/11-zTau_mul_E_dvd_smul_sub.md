@@ -47,12 +47,12 @@ content_hash: 355f3de9f009
 - [`mu_dvd_of_theta_frobEnd`](../../PeriodRings/Ainf.lean/57-mu_dvd_of_theta_frobEnd.md#frag-14eebe85) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`mem_liftIdeal_of_mul_E_pow`](../../../../New/Congruences/Lifting/CupProductBound.lean/37-mem_liftIdeal_of_mul_E_pow.md#frag-12994655) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`smul_sub_mem_withOrders_of_stdOrders_one`](../../../../New/Congruences/Lifting/CupProductBound.lean/31-smul_sub_mem_withOrders_of_stdOrders_one.md#frag-1587d088) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`zTau_dvd_sub_one_of_mul_eq_smul_E`](../../../../New/Congruences/Lifting/ExponentLattices.lean/03-associated_pow_natAbs_sub_one-and-1-more.md#frag-8fe24a78) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`mem_liftIdeal_of_eq_mul_smul_sub`](../../../../New/Congruences/Lifting/CupProductBound.lean/35-mem_liftIdeal_of_eq_mul_smul_sub.md#frag-b04cb613) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`zTauUnit_inv_smul_sub_mem_kisinLocAinf`](../../../../New/Congruences/Lifting/ExponentLattices.lean/37-zTauUnit_inv_smul_sub_mem_kisinLocAinf.md#frag-bf474911) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`mem_liftIdeal_of_eq_zTau_mul_smul_sub`](../../../../New/Congruences/Lifting/CupProductBound.lean/34-mem_liftIdeal_of_eq_zTau_mul_smul_sub.md#frag-e926913f) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`mem_liftIdeal_of_eq_mul_smul_sub`](../../../../New/Congruences/Lifting/CupProductBound.lean/35-mem_liftIdeal_of_eq_mul_smul_sub.md#frag-b04cb613) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`mem_liftIdeal_of_mul_E_pow`](../../../../New/Congruences/Lifting/CupProductBound.lean/37-mem_liftIdeal_of_mul_E_pow.md#frag-12994655) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`zTau_dvd_sub_one_of_mul_eq_smul_E`](../../../../New/Congruences/Lifting/ExponentLattices.lean/03-associated_pow_natAbs_sub_one-and-1-more.md#frag-8fe24a78) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`zTauUnit_inv_smul_sub_mem_kisinLocAinf`](../../../../New/Congruences/Lifting/ExponentLattices.lean/37-zTauUnit_inv_smul_sub_mem_kisinLocAinf.md#frag-bf474911) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-84f0fc7f"></a>

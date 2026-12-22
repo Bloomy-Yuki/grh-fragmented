@@ -41,14 +41,14 @@ content_hash: c06bcb21ba5d
 - [`periodPoint`, `latticeOver`](23-latticeOver-and-4-more.md#frag-9902e891)
 
 **Used by:**
-- [`thetaShift_thetaCoord`](50-thetaShift_thetaCoord.md#frag-47dab24c)
+- [`thetaShift_thetaCoord`](50-thetaShift_thetaCoord.md#frag-ad568416)
 <!-- /frag:links -->
 
 <a id="frag-ae9967b5"></a>
 ## 1 · `periodPoint_mem_latticeOver_of_frameTorsionClass_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b53aac06b19e noted=b53aac06b19e -->

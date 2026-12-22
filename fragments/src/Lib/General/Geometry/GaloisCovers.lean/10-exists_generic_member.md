@@ -41,8 +41,8 @@ content_hash: 29872b586496
 - [`exists_mem_eventually_specializes`](09-exists_mem_eventually_specializes.md#frag-7bbc367e)
 
 **Used by:**
-- [`exists_finite_isDenseFamily`](../../../Shimura/ThetaModuli/UniversalFamily.lean/22-exists_finite_isDenseFamily.md#frag-0458fe0a) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 - [`exists_arc`](../../../Shimura/IntegralModel/BallImmersion.lean/09-exists_arc.md#frag-303facdc) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`exists_finite_isDenseFamily`](../../../Shimura/ThetaModuli/UniversalFamily.lean/22-exists_finite_isDenseFamily.md#frag-0458fe0a) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 <!-- /frag:links -->
 
 <a id="frag-befc20cd"></a>

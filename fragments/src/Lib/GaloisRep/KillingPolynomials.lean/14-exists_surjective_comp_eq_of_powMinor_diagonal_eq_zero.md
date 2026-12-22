@@ -47,7 +47,7 @@ content_hash: 9da6eddd2d92
 ## 1 · `exists_surjective_comp_eq_of_powMinor_diagonal_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ae7b8301fc43 noted=ae7b8301fc43 -->

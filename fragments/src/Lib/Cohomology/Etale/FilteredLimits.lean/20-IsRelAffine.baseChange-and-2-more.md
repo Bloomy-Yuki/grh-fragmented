@@ -44,9 +44,9 @@ content_hash: 212ac5a10ed6
 - [`reprBy`, `reprMap`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
+- [`IsCohomContinuous.of_hasCohomDenseImage`](30-IsCohomContinuous.of_hasCohomDenseImage.md#frag-2ad1a2a8)
 - [`IsRelAffine.preimage`](../ProperFunctors.lean/02-IsRelAffine.preimage-and-1-more.md#frag-17054a65) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`IsRelAffine.hasCohomDenseImage_of_lifts`](../ProperFunctors.lean/18-IsRelAffine.hasCohomDenseImage_of_lifts.md#frag-1947bfe0) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`IsCohomContinuous.of_hasCohomDenseImage`](30-IsCohomContinuous.of_hasCohomDenseImage.md#frag-2ad1a2a8)
 - [`isRelAffine_ι_of_forall_map_mem_iff`](21-isRelAffine_-_of_forall_map_mem_iff.md#frag-1048fcb5)
 - [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](../../ProperBaseChange/Theorem.lean/24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-973e6988) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->

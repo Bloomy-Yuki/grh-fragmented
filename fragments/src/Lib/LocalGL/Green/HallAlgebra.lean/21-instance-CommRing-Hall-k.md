@@ -51,7 +51,7 @@ content_hash: bed434671bd8
 ## 1 · `instance : CommRing (Hall k)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=93d70d44f9ac noted=93d70d44f9ac -->

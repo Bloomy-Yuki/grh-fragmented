@@ -42,14 +42,14 @@ content_hash: 9576e2013ae1
 - [`Pic`](41-Pic.md#frag-1d6203b7)
 
 **Used by:**
+- [`exists_hom_of_hasThetaCoords`](../../../Shimura/ArcExtension.lean/21-exists_hom_of_hasThetaCoords.md#frag-d16ddadc) · `src/Lib/Shimura/ArcExtension.lean`
 - [`IsTwistedReduction.pull_picClass_eq_nsmul`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/25-IsTwistedReduction.pull_picClass_eq_nsmul.md#frag-2420d7fb) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`apply_mem_of_forall_apply_sectionLift_mem`](../../../Shimura/IntegralModel/UniversalFamily.lean/08-apply_mem_of_forall_apply_sectionLift_mem.md#frag-5e793292) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`exists_hom_of_hasThetaCoords`](../../../Shimura/ArcExtension.lean/21-exists_hom_of_hasThetaCoords.md#frag-d16ddadc) · `src/Lib/Shimura/ArcExtension.lean`
 - [`exists_matrix_of_hom`](../../../Shimura/Uniformisation/TorusModel.lean/15-exists_matrix_of_hom.md#frag-d5c0d4d5) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`pairing_comp`](../../../Shimura/AbelianScheme/Pairings.lean/07-pairing_comm-and-1-more.md#frag-3afa07bd) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
-- [`New.Variety.pairing_eq_of_fpqc_cover`](../../../Shimura/AbelianScheme/Pairings.lean/16-New.Variety.pairing_eq_of_fpqc_cover.md#frag-5606a6bf) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 - [`Variety.locallyQuasiFinite_of_pull_picClass`](../../../Shimura/AbelianScheme/Pairings.lean/02-Variety.locallyQuasiFinite_of_pull_picClass.md#frag-ad30aa4d) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`pairing_comp`](../../../Shimura/AbelianScheme/Pairings.lean/07-pairing_comm-and-1-more.md#frag-3afa07bd) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 - [`atPoint_toUnit_comp_eq_zero`](../../../Shimura/AbelianScheme/Pairings.lean/10-atPoint_toUnit_comp_eq_zero-and-1-more.md#frag-cad423c0) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`New.Variety.pairing_eq_of_fpqc_cover`](../../../Shimura/AbelianScheme/Pairings.lean/16-New.Variety.pairing_eq_of_fpqc_cover.md#frag-5606a6bf) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 - [`exists_isTranslationLift_iff`](../../../Shimura/ThetaGroup.lean/19-exists_isTranslationLift_iff.md#frag-e6c5d5e1) · `src/Lib/Shimura/ThetaGroup.lean`
 <!-- /frag:links -->
 

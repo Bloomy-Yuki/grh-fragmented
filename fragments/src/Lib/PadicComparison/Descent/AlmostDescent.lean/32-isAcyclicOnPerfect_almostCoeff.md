@@ -48,19 +48,19 @@ content_hash: 3a6e2ac0f54c
 - [`isAcyclicAt_perfectTilt`](31-isAcyclicAt_perfectTilt.md#frag-bf0e90ef)
 
 **Used by:**
-- [`compatibleRootsAreLines_padicTest`](../../Crystalline/ComparisonMap.lean/24-compatibleRootsAreLines_padicTest.md#frag-0f4b2b77) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`isCohomEquiv_gluing_generic`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/24-isCohomEquiv_gluing_generic.md#frag-29f78887) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
-- [`exists_period_map`](../../HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
-- [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`finite_padic_cohomology`](../../Primitive/ComparisonTheorem.lean/10-finite_padic_cohomology.md#frag-73d2d76a) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 - [`hasLineFormula_locallyConstant`](../../../Cohomology/ProjectiveLine/ConstantLineFormula.lean/15-hasLineFormula_locallyConstant.md#frag-dedec35f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`isCohomEquiv_gluing_generic`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/24-isCohomEquiv_gluing_generic.md#frag-29f78887) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`compatibleRootsAreLines_padicTest`](../../Crystalline/ComparisonMap.lean/24-compatibleRootsAreLines_padicTest.md#frag-0f4b2b77) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`exists_period_map`](../../HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`finite_padic_cohomology`](../../Primitive/ComparisonTheorem.lean/10-finite_padic_cohomology.md#frag-73d2d76a) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-9e8730db"></a>
 ## 1 · `isAcyclicOnPerfect_almostCoeff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=baf737f0d9b6 noted=baf737f0d9b6 -->

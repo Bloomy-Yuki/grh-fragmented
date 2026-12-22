@@ -31,7 +31,7 @@
 | 19 | [`CMLattice.prod_area_mul_norm_disc_galConjugate`](19-CMLattice.prod_area_mul_norm_disc_galConjugate.md) | lemma | 677–724 | — | — | ⬜ | *not described yet* |
 | 20 | [`CMLattice.chowla_selberg`](20-CMLattice.chowla_selberg.md) | lemma | 727–793 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [EntireLFunction.lean](../../Analytic/EntireLFunction.lean/README.md) · [ConjugateCurve.lean](../ConjugateCurve.lean/README.md) · [IsogenyIntegrality.lean](../Integrality/IsogenyIntegrality.lean/README.md) · [KroneckerLimit.lean](../KroneckerLimit.lean/README.md) · [EulerProduct.lean](../../ClassField/HeckeL/EulerProduct.lean/README.md) · [ValuationSubrings.lean](../../ClassField/Places/ValuationSubrings.lean/README.md)
+**Uses files:** [`src/Lib/Analytic/EntireLFunction.lean`](../../Analytic/EntireLFunction.lean/README.md) · [`src/Lib/CM/ConjugateCurve.lean`](../ConjugateCurve.lean/README.md) · [`src/Lib/CM/KroneckerLimit.lean`](../KroneckerLimit.lean/README.md) · [`src/Lib/CM/Integrality/IsogenyIntegrality.lean`](../Integrality/IsogenyIntegrality.lean/README.md) · [`src/Lib/ClassField/HeckeL/EulerProduct.lean`](../../ClassField/HeckeL/EulerProduct.lean/README.md) · [`src/Lib/ClassField/Places/ValuationSubrings.lean`](../../ClassField/Places/ValuationSubrings.lean/README.md)
 
-**Used by files:** [TightFrames.lean](../../../New/Derivatives/Vacuum/TightFrames.lean/README.md)
+**Used by files:** [`src/New/Derivatives/Vacuum/TightFrames.lean`](../../../New/Derivatives/Vacuum/TightFrames.lean/README.md)
 <!-- /frag:index -->

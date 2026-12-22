@@ -47,15 +47,15 @@ content_hash: f1bff156d724
 - [`PadicTest.tiltMap_baseOfHom_apply`](26-PadicTest.tiltMap_baseOfHom_apply.md#frag-ef71b607)
 
 **Used by:**
-- [`PadicTest.isLine_compatibleRoots`](31-PadicTest.isLine_compatibleRoots.md#frag-014d5e1c)
 - [`PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq`](29-PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq.md#frag-4f74f7d5)
+- [`PadicTest.isLine_compatibleRoots`](31-PadicTest.isLine_compatibleRoots.md#frag-014d5e1c)
 <!-- /frag:links -->
 
 <a id="frag-a812cacf"></a>
 ## 1 · `PadicTest.baseOfHom_eq_of_forall_algebraMap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d07da7e5b79f noted=d07da7e5b79f -->

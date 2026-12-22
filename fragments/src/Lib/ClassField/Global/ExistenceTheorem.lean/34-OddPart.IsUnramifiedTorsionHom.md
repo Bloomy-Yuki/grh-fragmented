@@ -41,15 +41,15 @@ content_hash: 58ea218267cf
 - [`placeOver`](../../GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
-- [`New.OddPart.exists_detecting_points_cocycles`](../../../Cyclotomic/OddSha.lean/08-New.OddPart.exists_detecting_points_cocycles.md#frag-66b43912) · `src/Lib/Cyclotomic/OddSha.lean`
 - [`OddPart.exists_detecting_points_hom`](36-OddPart.exists_detecting_points_hom.md#frag-b4c72940)
+- [`New.OddPart.exists_detecting_points_cocycles`](../../../Cyclotomic/OddSha.lean/08-New.OddPart.exists_detecting_points_cocycles.md#frag-66b43912) · `src/Lib/Cyclotomic/OddSha.lean`
 <!-- /frag:links -->
 
 <a id="frag-7c6272b8"></a>
 ## 1 · `OddPart.IsUnramifiedTorsionHom` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6b264d6dce5f noted=6b264d6dce5f -->

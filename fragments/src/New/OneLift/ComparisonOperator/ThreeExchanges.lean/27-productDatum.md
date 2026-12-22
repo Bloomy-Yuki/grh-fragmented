@@ -48,15 +48,15 @@ content_hash: cf5896f05b93
 - [`invariantTraceChar`](17-invariantTraceChar.md#frag-6ae7db5a)
 
 **Used by:**
-- [`stdClassSum_thirdExchangeKernel_eq_productDatum`](29-stdClassSum_thirdExchangeKernel_eq_productDatum.md#frag-1d962016)
 - [`stdClassSum_thirdExchangeKernel_productDatum`](28-stdClassSum_thirdExchangeKernel_productDatum.md#frag-f30d0080)
+- [`stdClassSum_thirdExchangeKernel_eq_productDatum`](29-stdClassSum_thirdExchangeKernel_eq_productDatum.md#frag-1d962016)
 <!-- /frag:links -->
 
 <a id="frag-1afdea23"></a>
 ## 1 · `productDatum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8aee22fb3289 noted=8aee22fb3289 -->

@@ -47,7 +47,7 @@ content_hash: 9b621d891030
 ## 1 · `exists_eigenvector_and_forall_eigenvalue_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1cbfe4ac6efa noted=1cbfe4ac6efa -->

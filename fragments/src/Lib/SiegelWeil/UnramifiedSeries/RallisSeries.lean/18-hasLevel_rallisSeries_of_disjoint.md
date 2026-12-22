@@ -53,7 +53,7 @@ content_hash: 37c42f0e2334
 ## 1 · `hasLevel_rallisSeries_of_disjoint` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7826adc73c2e noted=7826adc73c2e -->

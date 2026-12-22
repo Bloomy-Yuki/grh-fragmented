@@ -44,21 +44,21 @@ content_hash: fd1b8c4d1aa9
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`isScalingAt_scalingGenerator`](25-isScalingAt_scalingGenerator-and-1-more.md#frag-2a6d0e9b)
 - [`liftKernel_omega_scaling`](../../Objects/CharactersAtLevel.lean/04-liftKernel_omega_scaling.md#frag-30e956c3) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
-- [`exists_isScalingAt_valuation_pow_iff`](23-exists_isScalingAt_valuation_pow_iff.md#frag-6af8486b)
-- [`scalarFin_mem_maxCompactAt_of_isScalingAt`](26-scalarFin_mem_maxCompactAt_of_isScalingAt.md#frag-9b23b3e4)
 - [`liftKernel_lift_scaling`](../../Objects/CharactersAtLevel.lean/05-liftKernel_lift_scaling.md#frag-9c1ba8fd) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
-- [`tensorChainLift_sub_scaling_eq_zero`](../../Objects/CharactersAtLevel.lean/08-tensorChainLift_sub_scaling_eq_zero.md#frag-adf93fa5) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
-- [`liftKernel_lift_sub_scaling_eq_zero`](../../Objects/CharactersAtLevel.lean/07-liftKernel_lift_sub_scaling_eq_zero.md#frag-db868c7e) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
 - [`liftKernel_lift_sub_scaling`](../../Objects/CharactersAtLevel.lean/06-liftKernel_lift_sub_scaling.md#frag-eece8bb3) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
+- [`liftKernel_lift_sub_scaling_eq_zero`](../../Objects/CharactersAtLevel.lean/07-liftKernel_lift_sub_scaling_eq_zero.md#frag-db868c7e) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
+- [`tensorChainLift_sub_scaling_eq_zero`](../../Objects/CharactersAtLevel.lean/08-tensorChainLift_sub_scaling_eq_zero.md#frag-adf93fa5) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
+- [`exists_isScalingAt_valuation_pow_iff`](23-exists_isScalingAt_valuation_pow_iff.md#frag-6af8486b)
+- [`isScalingAt_scalingGenerator`](25-isScalingAt_scalingGenerator-and-1-more.md#frag-2a6d0e9b)
+- [`scalarFin_mem_maxCompactAt_of_isScalingAt`](26-scalarFin_mem_maxCompactAt_of_isScalingAt.md#frag-9b23b3e4)
 <!-- /frag:links -->
 
 <a id="frag-657b2329"></a>
 ## 1 · `IsScalingAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=35e61b21fad1 noted=35e61b21fad1 -->

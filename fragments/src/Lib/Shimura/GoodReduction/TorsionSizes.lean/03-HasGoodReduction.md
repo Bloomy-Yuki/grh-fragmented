@@ -39,27 +39,27 @@ content_hash: 41a7cfa5be1a
 - [`IsAmpleType`, `HasMultiplicativeNorm`](02-torsionPoints-and-5-more.md#frag-7bd6e9a9)
 
 **Used by:**
+- [`New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_one`](../MultiplicativeNorm.lean/28-New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_on.md#frag-6d5542aa) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`hasGoodReduction_one`](../../ThetaModuli/PELThetaTori.lean/53-hasGoodReduction_one.md#frag-8433ff0a) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`formSpan_eq_normBall`](../../ThetaModuli/PELThetaTori.lean/55-formSpan_eq_normBall.md#frag-a0ffb851) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`hasPeakCharts_of_hasGoodReduction`](../../ThetaModuli/UniversalFamily.lean/05-hasPeakCharts_of_hasGoodReduction.md#frag-d4faf784) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`normBall`](../../ThetaNormality/NormalGeneration.lean/11-normBall.md#frag-985d1b41) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`mem_normBall`](../../ThetaNormality/NormalGeneration.lean/12-mem_normBall.md#frag-f79cb8bf) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`pow`](../../ThetaNormality/NormalGeneration.lean/14-pow.md#frag-f656ad22) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`normBall_pow`](../../ThetaNormality/NormalGeneration.lean/17-normBall_pow.md#frag-6a93abf8) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`finrank_reduction_eq`](../../ThetaNormality/NormalGeneration.lean/20-finrank_reduction_eq.md#frag-b73a6926) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`exists_forall_valuation_thetaCoord_zero_le`](../../ThetaNormality/RiemannRelation.lean/11-exists_forall_valuation_thetaCoord_zero_le.md#frag-7e3c5fc4) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`range_aeval_thetaCoord_eq_normBall`](../../ThetaNormality/RiemannRelation.lean/14-range_aeval_thetaCoord_eq_normBall.md#frag-2c57165f) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`isSmallForm_iff_forall_eval_map_eq_zero`](../../ThetaNormality/RiemannRelation.lean/15-isSmallForm_iff_forall_eval_map_eq_zero.md#frag-3202544a) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero`](../../ThetaNormality/RiemannRelation.lean/16-isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero.md#frag-62c4d9cb) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
-- [`normBall_pow`](../../ThetaNormality/NormalGeneration.lean/17-normBall_pow.md#frag-6a93abf8) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_one`](../MultiplicativeNorm.lean/28-New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_on.md#frag-6d5542aa) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`exists_forall_valuation_thetaCoord_zero_le`](../../ThetaNormality/RiemannRelation.lean/11-exists_forall_valuation_thetaCoord_zero_le.md#frag-7e3c5fc4) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
-- [`hasGoodReduction_one`](../../ThetaModuli/PELThetaTori.lean/53-hasGoodReduction_one.md#frag-8433ff0a) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`normBall`](../../ThetaNormality/NormalGeneration.lean/11-normBall.md#frag-985d1b41) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`isCutOutAt_reduction`](../../ThetaNormality/RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-9be58f45) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
-- [`formSpan_eq_normBall`](../../ThetaModuli/PELThetaTori.lean/55-formSpan_eq_normBall.md#frag-a0ffb851) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`finrank_reduction_eq`](../../ThetaNormality/NormalGeneration.lean/20-finrank_reduction_eq.md#frag-b73a6926) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`hasPeakCharts_of_hasGoodReduction`](../../ThetaModuli/UniversalFamily.lean/05-hasPeakCharts_of_hasGoodReduction.md#frag-d4faf784) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`pow`](../../ThetaNormality/NormalGeneration.lean/14-pow.md#frag-f656ad22) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`mem_normBall`](../../ThetaNormality/NormalGeneration.lean/12-mem_normBall.md#frag-f79cb8bf) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 <!-- /frag:links -->
 
 <a id="frag-548bfe94"></a>
 ## 1 · `HasGoodReduction` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ec9fa017be26 noted=ec9fa017be26 -->

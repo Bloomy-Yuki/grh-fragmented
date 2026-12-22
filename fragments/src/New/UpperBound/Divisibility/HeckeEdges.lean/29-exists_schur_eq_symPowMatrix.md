@@ -59,7 +59,7 @@ content_hash: 8d59ab3d7b4e
 ## 1 · `exists_schur_eq_symPowMatrix` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5b9634c1e384 noted=5b9634c1e384 -->

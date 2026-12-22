@@ -45,8 +45,8 @@ content_hash: ab6896e1392a
 - [`toGalPlus_ofGalPlus`](09-toGalPlus_ofGalPlus-and-3-more.md#frag-34186c83)
 
 **Used by:**
-- [`comp_ofGalPlus_mem_Z1`](33-comp_ofGalPlus_mem_Z1.md#frag-16db78cb)
 - [`cyclotomicPlus`](14-cyclotomicPlus.md#frag-a8140993)
+- [`comp_ofGalPlus_mem_Z1`](33-comp_ofGalPlus_mem_Z1.md#frag-16db78cb)
 <!-- /frag:links -->
 
 <a id="frag-34bf070d"></a>

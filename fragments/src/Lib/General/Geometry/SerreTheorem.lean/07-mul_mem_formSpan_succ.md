@@ -39,15 +39,15 @@ content_hash: e79579a0498c
 - [`formSpan`](../../../Shimura/ThetaNormality/NormalGeneration.lean/06-formSpan.md#frag-53e121df) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 
 **Used by:**
-- [`eventually_mem_formSpan_of_mul_pow`](09-eventually_mem_formSpan_of_mul_pow.md#frag-58bc8b1c)
 - [`eventually_mem_formSpan_of_mul`](08-eventually_mem_formSpan_of_mul.md#frag-b9827292)
+- [`eventually_mem_formSpan_of_mul_pow`](09-eventually_mem_formSpan_of_mul_pow.md#frag-58bc8b1c)
 <!-- /frag:links -->
 
 <a id="frag-9c4dd9c0"></a>
 ## 1 · `mul_mem_formSpan_succ` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=62efd2646981 noted=62efd2646981 -->

@@ -42,7 +42,7 @@ content_hash: 3d5e1595e090
 - [`planeCoeff`](10-liftVector-and-4-more.md#frag-a76257cd)
 
 **Used by:**
-- [`latticeLift_eq_latticeUnitary_add_isotropic`](14-latticeLift_eq_latticeUnitary_add_isotropic.md#frag-3397797a)
+- [`latticeLift_eq_latticeUnitary_add_isotropic`](14-latticeLift_eq_latticeUnitary_add_isotropic.md#frag-b77d72f3)
 - [`latticeUnitary_mulVec_conjTranspose_latticeLift_mulVec`](20-latticeUnitary_mulVec_conjTranspose_latticeLift_mulVec.md#frag-3af64998)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 3d5e1595e090
 ## 1 · `isotropicCoeff` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a2a04134bea7 noted=a2a04134bea7 -->

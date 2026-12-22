@@ -54,7 +54,7 @@ content_hash: afa49e73516e
 ## 1 · `IsFillingData.modulus_levelUnit` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=261684a87be6 noted=261684a87be6 -->

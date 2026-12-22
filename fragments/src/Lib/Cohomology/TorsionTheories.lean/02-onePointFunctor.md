@@ -38,44 +38,44 @@ content_hash: fc17dc9d9da8
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`TestOver.structurePt`](../ProjectiveLine/ConstantLineFormula.lean/08-TestOver.restrictScalars-and-1-more.md#frag-04838300) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`hasLineFormula_of_isTodaCancellation`](../ProjectiveLine/TiltedLineFormula.lean/20-hasLineFormula_of_isTodaCancellation.md#frag-0577e243) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`sectionMap`](10-sectionLift-and-2-more.md#frag-0731ca77)
-- [`map_etaAt_onElements`](../ProjectiveLine/ChernClass.lean/61-map_etaAt_onElements.md#frag-0ddfee67) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`freeAbSectionMap`](../ProjectiveLine/ChernClass.lean/44-freeAbSectionMap.md#frag-13bf9400) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq_zero`](../ProjectiveLine/ConstantLineFormula.lean/12-lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq.md#frag-1cce1634) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`mulClass_eq_comp_etaAt`](../ProjectiveLine/ChernClass.lean/56-mulClass_eq_comp_etaAt.md#frag-1d952233) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`comp_etaAt`](../ProjectiveLine/ChernClass.lean/53-comp_etaAt.md#frag-22c8bb7d) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`etaOneClass_eq_zero_of_hasUniversalPoints`](../ProjectiveLine/ConstantLineFormula.lean/07-etaOneClass_eq_zero_of_hasUniversalPoints.md#frag-2473c8de) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`pullbackAlong_tensorPoint_comp_eq_self`](../PointClass/ProjectiveNonvanishing.lean/18-pullbackAlong_tensorPoint_comp_eq_self.md#frag-e3fa5ab2) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`eq_zero_of_cup_eq_zero_of_isTodaCancellation`](../PointClass/ProjectiveNonvanishing.lean/22-eq_zero_of_cup_eq_zero_of_isTodaCancellation.md#frag-288c8bd1) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`tautologicalSection`](14-tautologicalSection.md#frag-2c8cbad4)
-- [`IdealFamily.topLocus`, `IdealFamily.botLocus`](23-IdealFamily.whisker-and-2-more.md#frag-4556a985)
-- [`toTotalH_etaAt`](../ProjectiveLine/ChernClass.lean/52-toTotalH_etaAt.md#frag-489e3c82) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`oneLocConst`](32-oneLocConst.md#frag-48d7d632)
-- [`comp_etaAt_basePt`](../ProjectiveLine/ChernClass.lean/57-comp_etaAt_basePt.md#frag-5af43b62) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst`](../ProjectiveLine/ConstantLineFormula.lean/06-comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst.md#frag-5b03c5c1) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`tensorPoint`](03-tensorPoint.md#frag-7dea7f1f)
-- [`exists_isLerayHirschBasis_of_isCohomDense`](../ProjectiveLine/TiltedLineFormula.lean/08-exists_isLerayHirschBasis_of_isCohomDense.md#frag-8bd2abf3) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`pullbackAlong_tensorPoint_mulClass`](../ProjectiveLine/ChernClass.lean/55-pullbackAlong_tensorPoint_mulClass.md#frag-9055e9da) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`tateGen`](../ProjectiveLine/ChernClass.lean/09-tateGen.md#frag-e39b790e) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`freeAbSectionMap`](../ProjectiveLine/ChernClass.lean/44-freeAbSectionMap.md#frag-13bf9400) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`etaAt`](../ProjectiveLine/ChernClass.lean/51-etaAt.md#frag-a6a3628d) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`toTotalH_etaAt`](../ProjectiveLine/ChernClass.lean/52-toTotalH_etaAt.md#frag-489e3c82) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`comp_etaAt`](../ProjectiveLine/ChernClass.lean/53-comp_etaAt.md#frag-22c8bb7d) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`etaAt_naturality`](../ProjectiveLine/ChernClass.lean/54-etaAt_naturality.md#frag-df96d0cf) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`pullbackAlong_tensorPoint_mulClass`](../ProjectiveLine/ChernClass.lean/55-pullbackAlong_tensorPoint_mulClass.md#frag-eed93a04) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`mulClass_eq_comp_etaAt`](../ProjectiveLine/ChernClass.lean/56-mulClass_eq_comp_etaAt.md#frag-1d952233) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`comp_etaAt_basePt`](../ProjectiveLine/ChernClass.lean/57-comp_etaAt_basePt.md#frag-5af43b62) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`map_etaAt_onElements`](../ProjectiveLine/ChernClass.lean/61-map_etaAt_onElements.md#frag-0ddfee67) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst`](../ProjectiveLine/ConstantLineFormula.lean/06-comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst.md#frag-5b03c5c1) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`etaOneClass_eq_zero_of_hasUniversalPoints`](../ProjectiveLine/ConstantLineFormula.lean/07-etaOneClass_eq_zero_of_hasUniversalPoints.md#frag-9faec28f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`TestOver.structurePt`](../ProjectiveLine/ConstantLineFormula.lean/08-TestOver.restrictScalars-and-1-more.md#frag-04838300) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`pointMap_ofSelf_bijective`](../ProjectiveLine/ConstantLineFormula.lean/11-pointMap_ofSelf_bijective.md#frag-a746979f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq_zero`](../ProjectiveLine/ConstantLineFormula.lean/12-lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq.md#frag-2ae3d92f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`hasLineFormula_locallyConstant`](../ProjectiveLine/ConstantLineFormula.lean/15-hasLineFormula_locallyConstant.md#frag-dedec35f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`monoidAlg`](../ProjectiveLine/PerfectLine.lean/03-monoidAlg-and-4-more.md#frag-e68784ea) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`exists_isLerayHirschBasis_of_isCohomDense`](../ProjectiveLine/TiltedLineFormula.lean/08-exists_isLerayHirschBasis_of_isCohomDense.md#frag-8bd2abf3) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`hasLineFormula_of_isTodaCancellation`](../ProjectiveLine/TiltedLineFormula.lean/20-hasLineFormula_of_isTodaCancellation.md#frag-0577e243) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`exists_isTodaCancellation_etaClass_of_squares`](../ProjectiveLine/TiltedLineFormula.lean/22-exists_isTodaCancellation_etaClass_of_squares.md#frag-a8a5a4b1) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`exists_isTodaCancellation_etaClass`](../ProjectiveLine/TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-dae84570) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`tensorPoint`](03-tensorPoint.md#frag-7dea7f1f)
+- [`sectionMap`](10-sectionLift-and-2-more.md#frag-0731ca77)
+- [`tautologicalSection`](14-tautologicalSection.md#frag-2c8cbad4)
+- [`IdealFamily.botLocus`, `IdealFamily.topLocus`](23-IdealFamily.whisker-and-2-more.md#frag-ace728f3)
+- [`IsCohomDense.isCohomEquiv_of_bijective_on`](28-IsCohomDense.isCohomEquiv_of_bijective_on.md#frag-e8e4a8ff)
+- [`oneLocConst`](32-oneLocConst.md#frag-48d7d632)
 - [`map_foldr_etaAt`](../../PadicComparison/Duality/LineIntegration.lean/11-map_foldr_etaAt.md#frag-ae993cc0) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`ellAdicPull_frobEnd`](../../Shimura/CongruenceRelation/EichlerShimura.lean/04-ellAdicPull_frobEnd.md#frag-d14c29e4) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
-- [`exists_isTodaCancellation_etaClass`](../ProjectiveLine/TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-dae84570) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`hasLineFormula_locallyConstant`](../ProjectiveLine/ConstantLineFormula.lean/15-hasLineFormula_locallyConstant.md#frag-dedec35f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`etaAt_naturality`](../ProjectiveLine/ChernClass.lean/54-etaAt_naturality.md#frag-df96d0cf) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`tateGen`](../ProjectiveLine/ChernClass.lean/09-tateGen.md#frag-e39b790e) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`pullbackAlong_tensorPoint_comp_eq_self`](../PointClass/ProjectiveNonvanishing.lean/18-pullbackAlong_tensorPoint_comp_eq_self.md#frag-e3fa5ab2) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`monoidAlg`](../ProjectiveLine/PerfectLine.lean/03-monoidAlg-and-4-more.md#frag-e68784ea) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
-- [`IsCohomDense.isCohomEquiv_of_bijective_on`](28-IsCohomDense.isCohomEquiv_of_bijective_on.md#frag-e8e4a8ff)
 <!-- /frag:links -->
 
 <a id="frag-7a2e18ec"></a>
 ## 1 · `onePointFunctor` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0f3d16793944 noted=0f3d16793944 -->

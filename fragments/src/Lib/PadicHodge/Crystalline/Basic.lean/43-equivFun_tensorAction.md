@@ -41,9 +41,9 @@ content_hash: 523b4c8dd605
 - [`tensorAction_smul`](27-baseChange_eq_periodTensorMap-and-1-more.md#frag-30663056)
 
 **Used by:**
-- [`New.Lift.uniform_period_bound`](../../Limit/CrystallineLimit.lean/06-New.Lift.uniform_period_bound.md#frag-27ff3246) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`rank_comap_coboundary_eq`](../../BlochKato.lean/27-rank_comap_coboundary_eq.md#frag-73e23178) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`_root_.New.Period.IsCrystalline.exists_hasInvariantColumns`](../../Kisin/PeriodMatrixBasis.lean/30-_root_.New.Period.IsCrystalline.exists_hasInvariantColumns.md#frag-89c3f5b1) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`New.Lift.uniform_period_bound`](../../Limit/CrystallineLimit.lean/06-New.Lift.uniform_period_bound.md#frag-27ff3246) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-80e40f68"></a>

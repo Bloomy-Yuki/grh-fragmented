@@ -42,9 +42,9 @@ content_hash: aa8a9bdcf6a8
 - [`adeleCombination_repr`](86-adeleCombination_repr-and-1-more.md#frag-926540ae)
 
 **Used by:**
-- [`continuous_adeleNorm`](../IdeleModulus.lean/22-continuous_adeleNorm.md#frag-8c5d9c65) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`adeleBasis`](90-adeleBasis.md#frag-eecb3581)
 - [`mem_range_finAdeleIncl_iff`](91-mem_range_finAdeleIncl_iff.md#frag-f0ae6447)
+- [`continuous_adeleNorm`](../IdeleModulus.lean/22-continuous_adeleNorm.md#frag-8c5d9c65) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 <!-- /frag:links -->
 
 <a id="frag-683fc543"></a>

@@ -43,12 +43,12 @@ $$\text{class modulo }m\text{ of the place named by }\nu\;=\;\nu\bmod m .$$
 - [`placeMulEquiv_placeOfInt`](27-placeMulEquiv_placeOfInt.md#frag-88fa2a04)
 
 **Used by:**
-- [`placeClass_placeOfInt_eq_neg_one_iff`](31-placeClass_placeOfInt_eq_neg_one_iff.md#frag-2ac94f78)
 - [`natCast_eq_neg_one_of_star_eq`](../../../Derivatives/Field/PrimeDecomposition.lean/52-natCast_eq_neg_one_of_star_eq.md#frag-6fe7f89f) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`ne_d_of_placeClass_eq`](../../../Derivatives/Sharpness/NearPairs.lean/02-ne_d_of_placeClass_eq.md#frag-c5f4b1a8) · `src/New/Derivatives/Sharpness/NearPairs.lean`
 - [`notMem_bPlaces_of_two_partners`](../../../Derivatives/Sharpness/NearPairs.lean/04-notMem_bPlaces_of_two_partners.md#frag-731c11c3) · `src/New/Derivatives/Sharpness/NearPairs.lean`
 - [`Parameters.exists_orderOf_placeClass_eq`](../Existence.lean/04-Parameters.exists_orderOf_placeClass_eq.md#frag-8db3c7de) · `src/New/Reduction/Data/Existence.lean`
 - [`Parameters.exists_large_isSparse`](../Existence.lean/07-Parameters.exists_large_isSparse.md#frag-a4706a87) · `src/New/Reduction/Data/Existence.lean`
-- [`ne_d_of_placeClass_eq`](../../../Derivatives/Sharpness/NearPairs.lean/02-ne_d_of_placeClass_eq.md#frag-c5f4b1a8) · `src/New/Derivatives/Sharpness/NearPairs.lean`
+- [`placeClass_placeOfInt_eq_neg_one_iff`](31-placeClass_placeOfInt_eq_neg_one_iff.md#frag-2ac94f78)
 - [`IsExceptional.m_dvd_orderOf`](../../../UpperBound/Divisibility/MarkedPrimes.lean/09-IsExceptional.m_dvd_orderOf.md#frag-e89ca058) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 <!-- /frag:links -->
 

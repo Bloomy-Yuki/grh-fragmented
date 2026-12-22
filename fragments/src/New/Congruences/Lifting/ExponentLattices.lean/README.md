@@ -75,7 +75,7 @@
 | 63 | [`exists_valueAt_depthStepOperator_sub_smul_mem`](63-exists_valueAt_depthStepOperator_sub_smul_mem.md) | lemma | 1199–1247 | — | — | ⬜ | *not described yet* |
 | 64 | [`exists_valueAt_sub_mem_hodgeFil_succ`](64-exists_valueAt_sub_mem_hodgeFil_succ.md) | lemma | 1250–1293 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FrameTheorem.lean](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/README.md)
+**Uses files:** [`src/Lib/PadicHodge/Kisin/FrameTheorem.lean`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/README.md)
 
-**Used by files:** [HodgeExpansion.lean](../HodgeExpansion.lean/README.md)
+**Used by files:** [`src/New/Congruences/Lifting/HodgeExpansion.lean`](../HodgeExpansion.lean/README.md)
 <!-- /frag:index -->

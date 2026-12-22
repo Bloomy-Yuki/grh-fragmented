@@ -42,27 +42,27 @@ content_hash: 9174c71a694c
 - [`cupOrthogonal`](08-cupOrthogonal.md#frag-f3db133b)
 
 **Used by:**
-- [`New.Selmer.normLength_dualDefect_le_of_crystallineSizes`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/19-New.Selmer.normLength_dualDefect_le_of_crystallineSizes.md#frag-0dfe9a6d) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
-- [`eventually_exists_inClass_sum_dualDefect_le`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/28-eventually_exists_inClass_sum_dualDefect_le.md#frag-11dd2813) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`dualDefect_eq_zero_iff`](10-dualDefect_eq_zero_iff.md#frag-6165b4c4)
 - [`exists_length_le_loss_add_crystallineSelmerLength`](../../../../New/Congruences/FirstOrder/RibetElement.lean/09-exists_length_le_loss_add_crystallineSelmerLength.md#frag-2036c938) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`New.Selmer.relLength_ribetCocycles_le`](../../../../New/Congruences/LocalLoss/TateDualBound.lean/07-New.Selmer.relLength_ribetCocycles_le.md#frag-20e50362) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
-- [`KummerChart.dualDefect_le_of_few_low_weights`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/14-KummerChart.dualDefect_le_of_few_low_weights.md#frag-29870343) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`crystallineColength_le_sum_dualDefect`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/25-crystallineColength_le_sum_dualDefect.md#frag-720bc173) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`eventually_exists_inClass_sum_dualDefect_le`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/28-eventually_exists_inClass_sum_dualDefect_le.md#frag-11dd2813) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`KummerChart.dualDefect_le_of_few_low_weights`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/14-KummerChart.dualDefect_le_of_few_low_weights.md#frag-e38e1e0d) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`KummerChart.dualDefect_eq_zero_and_dualDefect_le`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/15-KummerChart.dualDefect_eq_zero_and_dualDefect_le.md#frag-da63efff) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`normLength_dualDefect_le_of_hasCupExponent`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/04-normLength_dualDefect_le_of_hasCupExponent.md#frag-37c1cfaa) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`New.Selmer.normLength_dualDefect_le_of_noMultipleNear`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/18-New.Selmer.normLength_dualDefect_le_of_noMultipleNear.md#frag-9e6cd1b7) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`New.Selmer.normLength_dualDefect_le_of_crystallineSizes`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/19-New.Selmer.normLength_dualDefect_le_of_crystallineSizes.md#frag-0dfe9a6d) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`New.Selmer.normLength_dualDefect_le_defectBound_of_isTameType`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/18-New.Selmer.normLength_dualDefect_le_defectBound_of_isTameTyp.md#frag-cad0fe99) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 - [`New.Selmer.normLength_dualDefect_le_of_isSummandClass`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/19-New.Selmer.normLength_dualDefect_le_of_isSummandClass.md#frag-2f30c520) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 - [`New.Selmer.summand_defect_le_at_place`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/20-New.Selmer.summand_defect_le_at_place.md#frag-360fb7a1) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`normLength_dualDefect_le_of_hasCupExponent`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/04-normLength_dualDefect_le_of_hasCupExponent.md#frag-37c1cfaa) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
-- [`dualDefect_eq_zero_iff`](10-dualDefect_eq_zero_iff.md#frag-6165b4c4)
-- [`crystallineColength_le_sum_dualDefect`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/25-crystallineColength_le_sum_dualDefect.md#frag-720bc173) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`New.Selmer.normLength_dualDefect_le_of_noMultipleNear`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/18-New.Selmer.normLength_dualDefect_le_of_noMultipleNear.md#frag-9e6cd1b7) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
 - [`New.Selmer.relLength_le_of_comesFromClass`](../../../../New/Congruences/LocalLoss/TateDualBound.lean/05-New.Selmer.relLength_le_of_comesFromClass.md#frag-c7decd19) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
-- [`New.Selmer.normLength_dualDefect_le_defectBound_of_isTameType`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/18-New.Selmer.normLength_dualDefect_le_defectBound_of_isTameTyp.md#frag-cad0fe99) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`KummerChart.dualDefect_eq_zero_and_dualDefect_le`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/15-KummerChart.dualDefect_eq_zero_and_dualDefect_le.md#frag-da63efff) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`New.Selmer.relLength_ribetCocycles_le`](../../../../New/Congruences/LocalLoss/TateDualBound.lean/07-New.Selmer.relLength_ribetCocycles_le.md#frag-262ec32d) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-b4de9204"></a>
 ## 1 · `dualDefect` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e52c8473be0a noted=e52c8473be0a -->

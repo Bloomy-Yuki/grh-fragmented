@@ -49,13 +49,13 @@ content_hash: ce3432bef1c1
 **Used by:**
 - [`mem_blockOf_self`](31-blockOf_markedTriple-and-1-more.md#frag-b4b9e8e9)
 - [`finsum_countTerm_eq_zero_of_reducible`](42-finsum_countTerm_eq_zero_of_reducible.md#frag-bd3df7c8)
-- [`blockPoint_eq_iff`](39-tripleBlock_eq_range_blockPoint-and-1-more.md#frag-3ff9f6e1)
-- [`stabilizer_markedTriple`](33-stabilizer_markedTriple.md#frag-64c40908)
 - [`tripleBlock_mul_of_mem`](27-tripleBlock_mul_of_mem.md#frag-a7d90acc)
-- [`blockOf_smul`](32-blockOf_smul.md#frag-1c47e4f3)
+- [`stabilizer_markedTriple`](33-stabilizer_markedTriple.md#frag-64c40908)
+- [`blockPoint_eq_iff`](39-tripleBlock_eq_range_blockPoint-and-1-more.md#frag-3ff9f6e1)
 - [`smul_tripleBlock`](29-smul_tripleBlock.md#frag-dbbf2f5a)
-- [`invAutInFrame_mul_conjAtSplit`](37-invAutInFrame_mul_conjAtSplit.md#frag-08a5d3a0)
+- [`blockOf_smul`](32-blockOf_smul.md#frag-1c47e4f3)
 - [`localAut_mul`](23-localAut_mul-and-2-more.md#frag-e3da16f4)
+- [`invAutInFrame_mul_conjAtSplit`](37-invAutInFrame_mul_conjAtSplit.md#frag-08a5d3a0)
 <!-- /frag:links -->
 
 <a id="frag-b0fdfc16"></a>

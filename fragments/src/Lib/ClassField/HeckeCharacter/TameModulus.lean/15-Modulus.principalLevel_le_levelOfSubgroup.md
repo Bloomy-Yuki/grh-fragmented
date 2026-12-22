@@ -46,16 +46,16 @@ content_hash: 7aa5a4bda526
 - [`map_eq_one_of_mem_principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/09-mem_principalLevel-and-1-more.md#frag-04ee79bf) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 
 **Used by:**
-- [`principalLevel_le_gluingLevel`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/39-principalLevel_le_gluingLevel.md#frag-4b7e53f2) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`card_stdClasses_lastPathLevel_le`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/09-card_stdClasses_lastPathLevel_le.md#frag-c7924fea) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`instance : IsLevel (𝔪.levelOfSubgroup H)`](16-instance-IsLevel-m.levelOfSubgroup-H.md#frag-cbfc4e90)
+- [`card_stdClasses_lastPathLevel_le`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/09-card_stdClasses_lastPathLevel_le.md#frag-c7924fea) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`principalLevel_le_gluingLevel`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/39-principalLevel_le_gluingLevel.md#frag-4b7e53f2) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-dd2d0da0"></a>
 ## 1 · `Modulus.principalLevel_le_levelOfSubgroup` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0320921e63cd noted=0320921e63cd -->

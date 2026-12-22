@@ -23,7 +23,7 @@
 | 11 | [`sum_ratEmbed`](11-sum_ratEmbed.md) | lemma | 218–229 | — | — | ⬜ | *not described yet* |
 | 12 | [Short theorems: `sum_vecAtPoint`, `sum_mem_Gamma`, `signedSpace_eq_reindex`, `mem_move_Gamma`](12-sum_vecAtPoint-and-3-more.md) | theorems | 232–264 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [WeakApproximation.lean](../WeakApproximation.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Unitary/WeakApproximation.lean`](../WeakApproximation.lean/README.md)
 
-**Used by files:** [FirstMinimumShortBases.lean](../../Reduction/FirstMinimumShortBases.lean/README.md) · [AdelicRepresentation.lean](../../../Weil/Construction/AdelicRepresentation.lean/README.md) · [Grading.lean](../../../Weil/Periods/Grading.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`](../../Reduction/FirstMinimumShortBases.lean/README.md) · [`src/Lib/Weil/Construction/AdelicRepresentation.lean`](../../../Weil/Construction/AdelicRepresentation.lean/README.md) · [`src/Lib/Weil/Periods/Grading.lean`](../../../Weil/Periods/Grading.lean/README.md)
 <!-- /frag:index -->

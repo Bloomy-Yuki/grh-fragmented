@@ -49,7 +49,7 @@ content_hash: e39ba3b787ba
 ## 1 · `IsSeparated.lowering_eq_rank_emod_two` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=15f986211d84 noted=15f986211d84 -->

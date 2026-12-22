@@ -53,7 +53,7 @@ content_hash: b1f93db1dfdb
 ## 1 · `Space.exists_isCompact_gram_entry_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8f4c1bba3467 noted=8f4c1bba3467 -->

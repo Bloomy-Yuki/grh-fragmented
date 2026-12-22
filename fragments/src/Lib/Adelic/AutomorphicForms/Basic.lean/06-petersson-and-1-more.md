@@ -42,75 +42,75 @@ content_hash: d36673fbb210
 - [`realConv`](02-typeKernel-and-2-more.md#frag-12040bde)
 
 **Used by:**
-- [`classSum_gramForm_eq_mul_petersson`](../AutomorphicAsAlgebraic.lean/20-classSum_gramForm_eq_mul_petersson.md#frag-09c91483) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
-- [`IsSharp.petersson_lift_eq_integral`](../../../SiegelWeil/RallisInner/SharpData.lean/11-IsSharp.petersson_lift_eq_integral.md#frag-0a45b5fa) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`New.Exchange.poincare_period_translatedCoeff_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/11-New.Exchange.poincare_period_translatedCoeff_eq_zero.md#frag-0ba23b37) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift`](../../../Weil/Seesaw.lean/18-IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift.md#frag-0e31e95a) · `src/Lib/Weil/Seesaw.lean`
-- [`IsForm.petersson_real_translate`](../RealConvolution.lean/27-IsForm.petersson_real_translate.md#frag-1047d54c) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`petersson_realConv_comm`](../RealConvolution.lean/24-petersson_realConv_comm.md#frag-1f61bffb) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`petersson_lift_eq_petersson_descent`](../../../Weil/DualPair/ThetaLiftConvergence.lean/27-petersson_lift_eq_petersson_descent.md#frag-20f0eb72) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
-- [`New.Exchange.norm_le_half_of_le_firstMinimum`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/16-New.Exchange.norm_le_half_of_le_firstMinimum.md#frag-33abc42a) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`IsFlatRestriction.integral_lowerChainUpTo`](../../../../New/Determinant/AuxiliaryForms/FirstPath.lean/14-IsFlatRestriction.integral_lowerChainUpTo.md#frag-39c6ca14) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`inner_product_formula`](../../../SiegelWeil/RallisInner/Doubling.lean/24-inner_product_formula.md#frag-4338b91c) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`peterssonCore`](19-peterssonCore.md#frag-44fb1662)
-- [`LevelPlaces.LevelForm.inner_eq_petersson`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/02-LevelPlaces.LevelForm.inner_eq_petersson.md#frag-454b80d4) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`inner_formRep`, `conj_petersson`](../RealConvolution.lean/23-inner_formRep-and-1-more.md#frag-51b81b11) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`LValueData.integral_fockInner_realPairWeil`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/21-LValueData.integral_fockInner_realPairWeil.md#frag-56f2617e) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`isLinearMap_petersson_lift`](../../../Weil/DualPair/ThetaLiftConvergence.lean/24-isLinearMap_petersson_lift.md#frag-59682e9b) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
-- [`IsEdge.exists_petersson_lift_eq_mul`](../../../Weil/Lift.lean/30-IsEdge.exists_petersson_lift_eq_mul.md#frag-602870c5) · `src/Lib/Weil/Lift.lean`
-- [`IsForm.petersson_realConv`, `IsForm.conj`](../RealConvolution.lean/25-IsForm.petersson_realConv-and-1-more.md#frag-63c5a4a1) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`realConv_eq_zero_of_lift_eq_zero`](../../../SiegelWeil/RallisInner/SharpData.lean/12-realConv_eq_zero_of_lift_eq_zero.md#frag-7171c42d) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`exists_inner_triangleReversedLift_eq`](../../../../New/Determinant/Chain/ChainNorms.lean/15-exists_inner_triangleReversedLift_eq.md#frag-71d5acd5) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`IsForm.petersson_realConv_realConv`](../RealConvolution.lean/28-IsForm.petersson_realConv_realConv.md#frag-74211e7c) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`exists_forall_diagonalPeriodForm_ne_zero`](../../../../New/Determinant/AuxiliaryForms/FirstPath.lean/10-exists_forall_diagonalPeriodForm_ne_zero.md#frag-7472beaa) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`exists_inner_triangleTransposedLift_eq`](../../../../New/Determinant/Chain/ChainNorms.lean/14-exists_inner_triangleTransposedLift_eq.md#frag-7fb7bd91) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`exists_petersson_formLift_eq_rallisSeries`](../../../SiegelWeil/RallisInner/SharpData.lean/13-exists_petersson_formLift_eq_rallisSeries.md#frag-810867fa) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`IsAutomorphic.petersson_comp_mul_right`](../RealConvolution.lean/22-IsAutomorphic.petersson_comp_mul_right.md#frag-8556a5a1) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`hasSum_cosetTerm_of_eq_liftSeries`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/36-hasSum_cosetTerm_of_eq_liftSeries.md#frag-96e3f9e8) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`hasSum_petersson_rallisSeries`](../../../SiegelWeil/UnramifiedSeries/RallisSeries.lean/11-hasSum_petersson_rallisSeries.md#frag-a11b8e57) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
-- [`Space.petersson_realConv_right`](../RealConvolution.lean/16-Space.petersson_realConv_right.md#frag-a7d98b80) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`LValueData.inner_thetaLift_constForm_self`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/22-LValueData.inner_thetaLift_constForm_self.md#frag-a838e3ce) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`classSum_gramForm_eq_mul_petersson`](../AutomorphicAsAlgebraic.lean/20-classSum_gramForm_eq_mul_petersson.md#frag-a087567e) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
 - [`IsAutomorphic.eq_zero_of_petersson_self`](10-IsAutomorphic.eq_zero_of_petersson_self.md#frag-b5a5c260)
-- [`rallis_inner_product_cosetTerm`](../../../SiegelWeil/RallisInner/SharpData.lean/14-rallis_inner_product_cosetTerm.md#frag-c3501498) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`exists_integral_realConv_mul_realConv`](../../../Weil/Seesaw.lean/13-exists_integral_realConv_mul_realConv.md#frag-c8329e41) · `src/Lib/Weil/Seesaw.lean`
-- [`volume_mul_trace_eq`](../../TraceFormula/OrbitalUnfolding.lean/14-volume_mul_trace_eq.md#frag-d22fbce9) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`New.Exchange.norm_realConv_translatedCoeff_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/12-New.Exchange.norm_realConv_translatedCoeff_le.md#frag-d8188bdb) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`New.Exchange.eq_zero_of_petersson_translate_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/17-New.Exchange.eq_zero_of_petersson_translate_eq_zero.md#frag-d83fc392) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`Form.petersson_eq_inner_toL2`](18-Form.petersson_eq_inner_toL2.md#frag-d94340a8)
-- [`New.Exchange.exists_forall_eq_zero_of_petersson_restrict_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/18-New.Exchange.exists_forall_eq_zero_of_petersson_restrict_eq_.md#frag-e1e8c5cc) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTransposedLift`](../../../../New/Determinant/Chain/TriangleLifts.lean/11-Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTrans.md#frag-e2789735) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`peterssonCore`](19-peterssonCore.md#frag-44fb1662)
+- [`Space.petersson_realConv_right`](../RealConvolution.lean/16-Space.petersson_realConv_right.md#frag-a7d98b80) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`inner_eq_petersson`](../RealConvolution.lean/21-inner_eq_petersson.md#frag-f8b839b2) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`IsAutomorphic.petersson_comp_mul_right`](../RealConvolution.lean/22-IsAutomorphic.petersson_comp_mul_right.md#frag-8556a5a1) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`inner_formRep`, `conj_petersson`](../RealConvolution.lean/23-inner_formRep-and-1-more.md#frag-51b81b11) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`petersson_realConv_comm`](../RealConvolution.lean/24-petersson_realConv_comm.md#frag-b38ad0cd) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`IsForm.petersson_realConv`, `IsForm.conj`](../RealConvolution.lean/25-IsForm.petersson_realConv-and-1-more.md#frag-63c5a4a1) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`IsForm.petersson_real_translate`](../RealConvolution.lean/27-IsForm.petersson_real_translate.md#frag-cb47119b) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`IsForm.petersson_realConv_realConv`](../RealConvolution.lean/28-IsForm.petersson_realConv_realConv.md#frag-db022b9a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`inner_kernel_form`](../../TraceFormula/OrbitalUnfolding.lean/11-inner_kernel_form.md#frag-fc3fce12) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`integrable_and_integral_mul_poincareSeries`, `integrable_mul_poincareSeries`, `integrable_mul_cutBessel`, `integral_mul_tsum_cutBessel`, `integrable_mul_tsum_cutBessel` …](../../../../New/Spanning/Unfolding/PoincareSeries.lean/25-integrable_mul_cutBessel-and-6-more.md#frag-0013b38c) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`exists_integral_poincareSeries_eq_period`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-0841f202) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`IsForm.comp_mul_right`](12-IsForm.comp_mul_right.md#frag-10dc4403)
-- [`integral_classCutoff_integral_mul`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/16-integral_classCutoff_integral_mul.md#frag-1477598b) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`IsHalfEdge.lift_isForm_and_eq_realConv`](../../../Weil/Lift.lean/15-IsHalfEdge.lift_isForm_and_eq_realConv.md#frag-17ef725b) · `src/Lib/Weil/Lift.lean`
-- [`exists_form_eq_rallisSeries`](../../../SiegelWeil/UnramifiedSeries/RallisSeries.lean/14-exists_form_eq_rallisSeries.md#frag-1c569a65) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
-- [`exists_norm_mul_height_pow_le`](../Cuspidality.lean/33-exists_norm_mul_height_pow_le.md#frag-26896852) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`lift_piTensor_integratedRep`](../../../Weil/Lift.lean/20-lift_piTensor_integratedRep.md#frag-3ba51528) · `src/Lib/Weil/Lift.lean`
+- [`volume_mul_trace_eq`](../../TraceFormula/OrbitalUnfolding.lean/14-volume_mul_trace_eq.md#frag-d22fbce9) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`inner_product_formula`](../../../SiegelWeil/RallisInner/Doubling.lean/24-inner_product_formula.md#frag-d106c661) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`IsSharp.petersson_lift_eq_integral`](../../../SiegelWeil/RallisInner/SharpData.lean/11-IsSharp.petersson_lift_eq_integral.md#frag-cfb8986d) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`realConv_eq_zero_of_lift_eq_zero`](../../../SiegelWeil/RallisInner/SharpData.lean/12-realConv_eq_zero_of_lift_eq_zero.md#frag-7171c42d) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`exists_petersson_formLift_eq_rallisSeries`](../../../SiegelWeil/RallisInner/SharpData.lean/13-exists_petersson_formLift_eq_rallisSeries.md#frag-f3b41e25) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`rallis_inner_product_cosetTerm`](../../../SiegelWeil/RallisInner/SharpData.lean/14-rallis_inner_product_cosetTerm.md#frag-c3501498) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`hasSum_petersson_rallisSeries`](../../../SiegelWeil/UnramifiedSeries/RallisSeries.lean/11-hasSum_petersson_rallisSeries.md#frag-a11b8e57) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`isLinearMap_petersson_lift`](../../../Weil/DualPair/ThetaLiftConvergence.lean/24-isLinearMap_petersson_lift.md#frag-59682e9b) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`petersson_lift_eq_petersson_descent`](../../../Weil/DualPair/ThetaLiftConvergence.lean/27-petersson_lift_eq_petersson_descent.md#frag-20f0eb72) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`IsEdge.exists_petersson_lift_eq_mul`](../../../Weil/Lift.lean/30-IsEdge.exists_petersson_lift_eq_mul.md#frag-602870c5) · `src/Lib/Weil/Lift.lean`
+- [`exists_integral_realConv_mul_realConv`](../../../Weil/Seesaw.lean/13-exists_integral_realConv_mul_realConv.md#frag-c8329e41) · `src/Lib/Weil/Seesaw.lean`
+- [`IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift`](../../../Weil/Seesaw.lean/18-IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift.md#frag-0e31e95a) · `src/Lib/Weil/Seesaw.lean`
+- [`New.Exchange.poincare_period_translatedCoeff_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/11-New.Exchange.poincare_period_translatedCoeff_eq_zero.md#frag-38afca8b) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.norm_realConv_translatedCoeff_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/12-New.Exchange.norm_realConv_translatedCoeff_le.md#frag-d8188bdb) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.norm_le_half_of_le_firstMinimum`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/16-New.Exchange.norm_le_half_of_le_firstMinimum.md#frag-33abc42a) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.eq_zero_of_petersson_translate_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/17-New.Exchange.eq_zero_of_petersson_translate_eq_zero.md#frag-d83fc392) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.exists_forall_eq_zero_of_petersson_restrict_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/18-New.Exchange.exists_forall_eq_zero_of_petersson_restrict_eq_.md#frag-e1e8c5cc) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`exists_forall_diagonalPeriodForm_ne_zero`](../../../../New/Determinant/AuxiliaryForms/FirstPath.lean/10-exists_forall_diagonalPeriodForm_ne_zero.md#frag-7472beaa) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`IsFlatRestriction.integral_lowerChainUpTo`](../../../../New/Determinant/AuxiliaryForms/FirstPath.lean/14-IsFlatRestriction.integral_lowerChainUpTo.md#frag-39c6ca14) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`exists_inner_triangleTransposedLift_eq`](../../../../New/Determinant/Chain/ChainNorms.lean/14-exists_inner_triangleTransposedLift_eq.md#frag-7fb7bd91) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_inner_triangleReversedLift_eq`](../../../../New/Determinant/Chain/ChainNorms.lean/15-exists_inner_triangleReversedLift_eq.md#frag-71d5acd5) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTransposedLift`](../../../../New/Determinant/Chain/TriangleLifts.lean/11-Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTrans.md#frag-e2789735) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`hasSum_cosetTerm_of_eq_liftSeries`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/36-hasSum_cosetTerm_of_eq_liftSeries.md#frag-96e3f9e8) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`LevelPlaces.LevelForm.inner_eq_petersson`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/02-LevelPlaces.LevelForm.inner_eq_petersson.md#frag-454b80d4) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`LValueData.integral_fockInner_realPairWeil`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/21-LValueData.integral_fockInner_realPairWeil.md#frag-56f2617e) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`LValueData.inner_thetaLift_constForm_self`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/22-LValueData.inner_thetaLift_constForm_self.md#frag-a838e3ce) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`isForm_ofAlgForm`](../AutomorphicAsAlgebraic.lean/10-isForm_ofAlgForm.md#frag-3d79af55) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
-- [`formSubmodule`](15-formSubmodule-and-2-more.md#frag-3ee856e1)
-- [`isForm_rallisSeries`](../../../SiegelWeil/UnramifiedSeries/RallisSeries.lean/13-isForm_rallisSeries.md#frag-3fc5b1a2) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
-- [`isForm_neg_iff_and_integral_neg`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/03-isForm_neg_iff_and_integral_neg.md#frag-49c52890) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`IsForm.realConv_translate`](../RealConvolution.lean/26-IsForm.realConv_translate.md#frag-66c515bd) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`finite_levelSpace`](../Cuspidality.lean/35-finite_levelSpace.md#frag-6c8e89ab) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`IsForm.isBoundedMeasurable`, `IsForm.memLp`](11-IsForm.isBoundedMeasurable-and-1-more.md#frag-82d79ee3)
+- [`IsForm.comp_mul_right`](12-IsForm.comp_mul_right.md#frag-10dc4403)
 - [`isForm_zero`](13-isForm_zero.md#frag-6fa333dc)
-- [`New.Exchange.norm_le_half_of_firstMinimum_lt`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/10-New.Exchange.norm_le_half_of_firstMinimum_lt.md#frag-7109156f) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`Space.IsForm.isCuspidal`](../Cuspidality.lean/25-Space.IsForm.isCuspidal.md#frag-73581fa7) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`IsForm.memLp`, `IsForm.isBoundedMeasurable`](11-IsForm.isBoundedMeasurable-and-1-more.md#frag-77e1f5ec)
-- [`IsHalfEdge`](../../../Weil/Lift.lean/14-IsHalfEdge.md#frag-787a78a3) · `src/Lib/Weil/Lift.lean`
-- [`petersson_poincare`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/38-petersson_poincare.md#frag-80095667) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`code`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/01-imports.md#frag-846f02cd) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`Form.isForm`](16-Form.isForm.md#frag-9e7b3348)
-- [`isForm_realConv`](../Cuspidality.lean/36-isForm_realConv.md#frag-c39623ee) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`IsForm.smul_add_smul`](14-IsForm.smul_add_smul.md#frag-c72a59a8)
+- [`formSubmodule`](15-formSubmodule-and-2-more.md#frag-3ee856e1)
+- [`Form.isForm`](16-Form.isForm.md#frag-9e7b3348)
+- [`Space.IsForm.isCuspidal`](../Cuspidality.lean/25-Space.IsForm.isCuspidal.md#frag-73581fa7) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`Space.IsForm.norm_le_of_firstMinimum_lt`](../Cuspidality.lean/27-Space.IsForm.norm_le_of_firstMinimum_lt.md#frag-e981458b) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`exists_norm_mul_height_pow_le`](../Cuspidality.lean/33-exists_norm_mul_height_pow_le.md#frag-26896852) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`IsForm.mem_rapidFunctions`](../Cuspidality.lean/34-IsForm.mem_rapidFunctions.md#frag-f8ee25e3) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`finite_levelSpace`](../Cuspidality.lean/35-finite_levelSpace.md#frag-6c8e89ab) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`isForm_realConv`](../Cuspidality.lean/36-isForm_realConv.md#frag-c39623ee) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`IsForm.realConv_translate`](../RealConvolution.lean/26-IsForm.realConv_translate.md#frag-66c515bd) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`isForm_rallisSeries`](../../../SiegelWeil/UnramifiedSeries/RallisSeries.lean/13-isForm_rallisSeries.md#frag-3fc5b1a2) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`exists_form_eq_rallisSeries`](../../../SiegelWeil/UnramifiedSeries/RallisSeries.lean/14-exists_form_eq_rallisSeries.md#frag-1c569a65) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`IsHalfEdge`](../../../Weil/Lift.lean/14-IsHalfEdge.md#frag-787a78a3) · `src/Lib/Weil/Lift.lean`
+- [`IsHalfEdge.lift_isForm_and_eq_realConv`](../../../Weil/Lift.lean/15-IsHalfEdge.lift_isForm_and_eq_realConv.md#frag-17ef725b) · `src/Lib/Weil/Lift.lean`
+- [`lift_piTensor_integratedRep`](../../../Weil/Lift.lean/20-lift_piTensor_integratedRep.md#frag-3ba51528) · `src/Lib/Weil/Lift.lean`
 - [`integral_mul_lift_eq_lift_piTensor`](../../../Weil/Lift.lean/21-integral_mul_lift_eq_lift_piTensor.md#frag-c851d9cc) · `src/Lib/Weil/Lift.lean`
 - [`IsArrow`](../../../Weil/Lift.lean/26-formLift-and-2-more.md#frag-cf42fbab) · `src/Lib/Weil/Lift.lean`
-- [`integral_mul_poincareSeries_eq_sum_classes`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/34-integral_mul_poincareSeries_eq_sum_classes.md#frag-dca50807) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`IsEdge.isForm_star_lift_swap`](../../../Weil/Lift.lean/29-IsEdge.isForm_star_lift_swap.md#frag-ddc1304e) · `src/Lib/Weil/Lift.lean`
-- [`Space.IsForm.norm_le_of_firstMinimum_lt`](../Cuspidality.lean/27-Space.IsForm.norm_le_of_firstMinimum_lt.md#frag-e981458b) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`IsForm.mem_rapidFunctions`](../Cuspidality.lean/34-IsForm.mem_rapidFunctions.md#frag-f8ee25e3) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`New.Exchange.norm_le_half_of_firstMinimum_lt`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/10-New.Exchange.norm_le_half_of_firstMinimum_lt.md#frag-7109156f) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [commands](../../../../New/Determinant/Exchange/RemovingPlanes.lean/01-imports.md#frag-846f02cd) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`isForm_neg_iff_and_integral_neg`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/03-isForm_neg_iff_and_integral_neg.md#frag-49c52890) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`integrable_mul_cutBessel`, `integrable_mul_tsum_cutBessel`, `integral_mul_tsum_cutBessel`, `integrable_mul_poincareSeries`, `integral_mul_poincareSeries` …](../../../../New/Spanning/Unfolding/PoincareSeries.lean/25-integrable_mul_cutBessel-and-6-more.md#frag-2c65e793) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`integral_mul_poincareSeries_eq_sum_classes`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/34-integral_mul_poincareSeries_eq_sum_classes.md#frag-dca50807) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`petersson_poincare`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/38-petersson_poincare.md#frag-80095667) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`integral_classCutoff_integral_mul`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/16-integral_classCutoff_integral_mul.md#frag-1477598b) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_integral_poincareSeries_eq_period`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-0841f202) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-05ea89a0"></a>

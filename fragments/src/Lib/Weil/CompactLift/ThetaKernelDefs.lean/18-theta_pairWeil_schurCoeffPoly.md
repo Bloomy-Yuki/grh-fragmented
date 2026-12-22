@@ -62,15 +62,15 @@ content_hash: 6a05d1e3beac
 - [`dotProduct_schurJet_mulVec`](13-dotProduct_schurJet_mulVec-and-2-more.md#frag-405c0713)
 
 **Used by:**
-- [`thetaKernel`](19-thetaKernel.md#frag-7199e005)
 - [`New.exists_lift_ofAlgForm_eq_smul`](../DefiniteThetaLift.lean/05-New.exists_lift_ofAlgForm_eq_smul.md#frag-96d89f4a) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
+- [`thetaKernel`](19-thetaKernel.md#frag-7199e005)
 <!-- /frag:links -->
 
 <a id="frag-5f5579d6"></a>
 ## 1 · `theta_pairWeil_schurCoeffPoly` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1d5e21eb94ce noted=1d5e21eb94ce -->

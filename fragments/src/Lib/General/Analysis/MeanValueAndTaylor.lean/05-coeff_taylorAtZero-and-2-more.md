@@ -39,10 +39,10 @@ content_hash: da60da07e16c
 - [`taylorAtZero`](../../../CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
-- [`taylorAtZero_mul`](08-taylorAtZero_mul.md#frag-94653eea)
 - [`eq_of_taylorAtZero_eq`](07-eq_of_taylorAtZero_eq-and-1-more.md#frag-d7e18e89)
-- [`derivative_taylorVia_theta_sq`](../../../CM/Integrality/LogTheta.lean/10-derivative_taylorVia_theta_sq.md#frag-6197b18d) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`taylorAtZero_mul`](08-taylorAtZero_mul.md#frag-94653eea)
 - [`exists_taylorVia_eq_theta_pow_mul_of_mem_span`](../../../CM/Integrality/IntegralSections.lean/28-exists_taylorVia_eq_theta_pow_mul_of_mem_span.md#frag-7a843ec9) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`derivative_taylorVia_theta_sq`](../../../CM/Integrality/LogTheta.lean/10-derivative_taylorVia_theta_sq.md#frag-6197b18d) · `src/Lib/CM/Integrality/LogTheta.lean`
 <!-- /frag:links -->
 
 <a id="frag-c4ba4025"></a>

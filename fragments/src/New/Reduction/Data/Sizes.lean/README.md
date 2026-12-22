@@ -10,7 +10,7 @@ Concrete sizes for a datum, for example $x^{10}\leq\mathrm{rd}_E\leq x^{12}$ for
 
 | # | Fragment | Kind | Lines | Health | Risk | Reviewed | Summary |
 |---|---|---|---|---|---|---|---|
-| 1 | [Imports and module setup](01-imports.md) | imports | 2–42 | 8/10 | low | ⬜ | Header for size estimates on admissible data: scales, ranks, field invariants, primes, le… |
+| 1 | [Imports and module setup](01-imports.md) | imports | 2–42 | 8/10 | low | ⬜ | Header for size estimates on admissible data: scales, ranks, field invariants, primes, level and the number Ω. |
 | 2 | [Short theorems: `x_pow_le_x₁`, `x₁_pow_le_b`, `logX₁_pow_le_logB`, `logB_pow_le_x`](02-x_pow_le_x1-and-3-more.md) | theorems | 45–71 | 9/10 | low | ⬜ | The scales satisfy x^(10⁶) ≤ x₁, x₁^(10⁶) ≤ b, (log x₁)⁶ ≤ log b and (log b)¹⁰⁰ ≤ x. |
 | 3 | [`m_sq_mem_Icc`](03-m_sq_mem_Icc.md) | lemma | 74–84 | 9/10 | low | ⬜ | The number m of lifts satisfies x ≤ m² ≤ 4x. |
 | 4 | [`towerExp_ne_zero`](04-towerExp_ne_zero.md) | lemma | 87–92 | 9/10 | low | ⬜ | The tower exponent s, with 2^s = m^22, is nonzero. |
@@ -25,7 +25,7 @@ Concrete sizes for a datum, for example $x^{10}\leq\mathrm{rd}_E\leq x^{12}$ for
 | 13 | [`log_M_div_bigOmega_mem_Icc`](13-log_M_div_bigOmega_mem_Icc.md) | lemma | 245–255 | 8/10 | low | ⬜ | 20 log b ≤ log(M/Ω) ≤ 23 log b, where M = p₀p₁. |
 | 14 | [`abs_log_M_mul_rootDisc_le`](14-abs_log_M_mul_rootDisc_le.md) | lemma | 258–268 | 8/10 | low | ⬜ | \|log(M·rd_E/2π)\| ≤ 23 log b. |
 
-**Uses files:** [LevelAndTwists.lean](../LevelAndTwists.lean/README.md)
+**Uses files:** [`src/New/Reduction/Data/LevelAndTwists.lean`](../LevelAndTwists.lean/README.md)
 
-**Used by files:** [PrimeSums.lean](../../PrimeSums.lean/README.md) · [LiftChains.lean](../../../UpperBound/Objects/LiftChains.lean/README.md)
+**Used by files:** [`src/New/Reduction/PrimeSums.lean`](../../PrimeSums.lean/README.md) · [`src/New/UpperBound/Objects/LiftChains.lean`](../../../UpperBound/Objects/LiftChains.lean/README.md)
 <!-- /frag:index -->

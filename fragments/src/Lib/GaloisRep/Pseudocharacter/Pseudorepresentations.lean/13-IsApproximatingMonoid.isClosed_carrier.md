@@ -47,7 +47,7 @@ content_hash: 6e07625730e0
 ## 1 · `IsApproximatingMonoid.isClosed_carrier` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0dfd50051354 noted=0dfd50051354 -->

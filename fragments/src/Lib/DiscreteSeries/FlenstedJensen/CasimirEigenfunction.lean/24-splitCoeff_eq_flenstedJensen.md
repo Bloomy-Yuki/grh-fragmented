@@ -44,17 +44,17 @@ content_hash: "557294722440"
 - [`flenstedJensen_eq_of_accretive`](17-flenstedJensen_eq_of_accretive.md#frag-74a6771f)
 
 **Used by:**
+- [`splitCoeff_mul_mul_conjTranspose`](25-splitCoeff_mul_mul_conjTranspose.md#frag-f0912120)
 - [`splitCoeff_eq_dsCoeff`](26-splitCoeff_eq_dsCoeff.md#frag-67c32407)
 - [`analyticOnNhd_splitCoeff`](28-analyticOnNhd_splitCoeff.md#frag-892c26ff)
 - [`flenstedJensen_triangular_mul_mul_triangular`](30-flenstedJensen_triangular_mul_mul_triangular.md#frag-9ce3f76e)
-- [`splitCoeff_mul_mul_conjTranspose`](25-splitCoeff_mul_mul_conjTranspose.md#frag-f0912120)
 <!-- /frag:links -->
 
 <a id="frag-d326c3d5"></a>
 ## 1 · `splitCoeff_eq_flenstedJensen` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d88402a5d045 noted=d88402a5d045 -->

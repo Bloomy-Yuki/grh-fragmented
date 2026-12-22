@@ -42,9 +42,9 @@ content_hash: afa4a25ecd3f
 - [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)
 
 **Used by:**
+- [`IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean`](../DimensionFormula.lean/03-IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean.md#frag-db22c1f5) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`poincareSeries_add`](../../GoodReduction/GaussSums.lean/19-poincareSeries_add.md#frag-0748dd76) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`hasSum_poincareSeries_mulKernel`](../../GoodReduction/GaussSums.lean/22-hasSum_poincareSeries_mulKernel.md#frag-6cd2b427) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
-- [`IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean`](../DimensionFormula.lean/03-IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean.md#frag-76b20e4a) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`poincareSeries_eq_conj_poincareSeries_star`](../../GoodReduction/MultiplicativeNorm.lean/15-poincareSeries_eq_conj_poincareSeries_star.md#frag-78fc7657) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`AnalyticFamily.exists_analytic_thetaCoord`](../../Uniformisation/BallModel.lean/05-AnalyticFamily.exists_analytic_thetaCoord.md#frag-fe1eda83) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 <!-- /frag:links -->

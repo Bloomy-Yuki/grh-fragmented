@@ -53,15 +53,15 @@ content_hash: 9c9b20d8bfab
 - [`ratConj`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-d967a0a8) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
-- [`UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq`](12-UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq.md#frag-41076ddc)
 - [`UniversalFamily.GraphClosure.exists_deck_towerPairs`](11-UniversalFamily.GraphClosure.exists_deck_towerPairs.md#frag-a44e5f23)
+- [`UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq`](12-UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq.md#frag-41076ddc)
 <!-- /frag:links -->
 
 <a id="frag-65c73f67"></a>
 ## 1 · `UniversalFamily.GraphClosure.point_comp_proj_towerPairs` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c1198f7861a0 noted=c1198f7861a0 -->

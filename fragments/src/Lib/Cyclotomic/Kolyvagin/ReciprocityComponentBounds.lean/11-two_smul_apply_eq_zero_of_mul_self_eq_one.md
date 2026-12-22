@@ -52,7 +52,7 @@ content_hash: 7d2cc345efcd
 ## 1 · `two_smul_apply_eq_zero_of_mul_self_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=63306b58a085 noted=63306b58a085 -->

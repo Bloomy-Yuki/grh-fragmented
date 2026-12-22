@@ -44,16 +44,16 @@ content_hash: 24407082ee56
 - [`restrictToY`](42-restrictToY.md#frag-7b0d9475)
 
 **Used by:**
-- [`lowerChain_eq_of_lowerChainUpTo_eq`](../../Seesaw/SeesawIdentity.lean/03-lowerChain_eq_of_lowerChainUpTo_eq.md#frag-756a4ed5) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`compositeLift`](52-chainOfTensor-and-1-more.md#frag-80b3181a)
 - [`restrictToYOfEq_apply`](51-restrictToYOfEq_apply.md#frag-ffb7a74d)
+- [`compositeLift`](52-chainOfTensor-and-1-more.md#frag-80b3181a)
+- [`lowerChain_eq_of_lowerChainUpTo_eq`](../../Seesaw/SeesawIdentity.lean/03-lowerChain_eq_of_lowerChainUpTo_eq.md#frag-756a4ed5) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-a0801c35"></a>
 ## 1 · `restrictToYOfEq` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fdfb30272ec8 noted=fdfb30272ec8 -->

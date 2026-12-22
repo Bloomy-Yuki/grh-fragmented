@@ -50,7 +50,7 @@ content_hash: 80bee2ae1294
 ## 1 · `hilbert90_funModule` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cb614ca58f51 noted=cb614ca58f51 -->

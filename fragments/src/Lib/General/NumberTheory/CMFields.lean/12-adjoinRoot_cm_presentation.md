@@ -52,7 +52,7 @@ content_hash: 3234e0e96ae8
 ## 1 · `adjoinRoot_cm_presentation` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3b028aa9c6ce noted=3b028aa9c6ce -->

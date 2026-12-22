@@ -51,7 +51,7 @@ content_hash: 3969533ad612
 ## 1 · `termDisc_eq_zero_iff` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=74092039da8d noted=74092039da8d -->

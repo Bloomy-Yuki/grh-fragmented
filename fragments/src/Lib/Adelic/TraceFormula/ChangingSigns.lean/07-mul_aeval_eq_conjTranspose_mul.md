@@ -47,7 +47,7 @@ content_hash: "491885452357"
 ## 1 · `mul_aeval_eq_conjTranspose_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=58fe98770d0d noted=58fe98770d0d -->

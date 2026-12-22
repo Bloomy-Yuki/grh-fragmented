@@ -39,15 +39,15 @@ content_hash: 3ae89a6b7ea1
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`translation_comp`](17-translation_comp.md#frag-cc7b3792)
 - [`smul_id_comp`](16-pullSection_comp-and-3-more.md#frag-fb0f30f8)
+- [`translation_comp`](17-translation_comp.md#frag-cc7b3792)
 <!-- /frag:links -->
 
 <a id="frag-15c8a7cb"></a>
 ## 1 · `CategoryTheory.Over.left_comp_left_eq_of_map_comp_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=acf0a27ff7ea noted=acf0a27ff7ea -->

@@ -39,16 +39,16 @@ content_hash: 511d7fb3086d
 - [`copyEmbedding`](02-copyEmbedding.md#frag-78357cd0)
 
 **Used by:**
-- [`coeff_prod_rename_copyEmbedding`](06-coeff_prod_rename_copyEmbedding.md#frag-1bb1be89)
-- [`exists_le_norm_coeff_indicatorDatum`](12-exists_le_norm_coeff_indicatorDatum.md#frag-2febe764)
 - [`copyExponent_apply`](05-copyExponent_apply.md#frag-a4b541b7)
+- [`coeff_prod_rename_copyEmbedding`](06-coeff_prod_rename_copyEmbedding.md#frag-b9638a70)
+- [`exists_le_norm_coeff_indicatorDatum`](12-exists_le_norm_coeff_indicatorDatum.md#frag-2febe764)
 <!-- /frag:links -->
 
 <a id="frag-6e79ad83"></a>
 ## 1 · `copyExponent` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6f9779dd28d3 noted=6f9779dd28d3 -->

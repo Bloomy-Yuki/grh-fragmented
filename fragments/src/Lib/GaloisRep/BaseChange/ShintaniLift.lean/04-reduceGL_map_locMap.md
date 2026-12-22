@@ -48,8 +48,8 @@ content_hash: 63d59e53d41c
 - [`isEquiv_comap_locMap`](../../../Adelic/Adeles/Basic.lean/22-v_locMap_le_one_iff-and-1-more.md#frag-26d13f45) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`isLocalMatching_shintani`](08-isLocalMatching_shintani.md#frag-3129dbb8)
 - [`exists_mk_reduceGL_pow_eq_mk_reduceGL_twistedNorm`](06-exists_mk_reduceGL_pow_eq_mk_reduceGL_twistedNorm.md#frag-c607ca53)
+- [`isLocalMatching_shintani`](08-isLocalMatching_shintani.md#frag-3129dbb8)
 <!-- /frag:links -->
 
 <a id="frag-97ca89a5"></a>

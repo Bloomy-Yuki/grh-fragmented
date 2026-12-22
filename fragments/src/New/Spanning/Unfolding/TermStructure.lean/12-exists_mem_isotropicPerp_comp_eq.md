@@ -49,8 +49,8 @@ content_hash: 61be06f48b95
 - [`linkMatrix_mulVec_mem_link`, `linkSource_linkMatrix_mulVec`, `linkTarget_linkMatrix_mulVec`](../Link.lean/23-mem_isotropicPerp-and-6-more.md#frag-43b73538) · `src/New/Spanning/Unfolding/Link.lean`
 
 **Used by:**
-- [`HasCellRank.linkedX₀_eq_top`](26-HasCellRank.linkedX0_eq_top.md#frag-2358388d)
 - [`range_framePerpToX₀`](13-range_framePerpToX0.md#frag-872fc46d)
+- [`HasCellRank.linkedX₀_eq_top`](26-HasCellRank.linkedX0_eq_top.md#frag-2358388d)
 <!-- /frag:links -->
 
 <a id="frag-b7a9f1fb"></a>

@@ -50,41 +50,41 @@ content_hash: 43b6d27492ec
 - [`HasSignature`](../../AbelianScheme/TangentCoordinates.lean/05-HasSignature.md#frag-65bd5dee) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 
 **Used by:**
-- [`torsionPoint_comp`](../../Uniformisation/TorusModel.lean/14-torsionPoint_comp.md#frag-0064f977) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`π`](../../Uniformisation/TorusModel.lean/05-fragment.md#frag-052511df) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`exists_smooth_near_arc`](../UniversalFamily.lean/23-exists_smooth_near_arc.md#frag-0c2b5c0c) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`instance : CommRing (TrivSqZeroExt C (M →ₗ[k] C))`](../../Deformation/TangentBound.lean/10-instance-CommRing-TrivSqZeroExt-C-M-l-k-C-and-1-more.md#frag-1f6d7e31) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`code`](../../Deformation/TangentCount.lean/01-imports.md#frag-220ec51f) · `src/Lib/Shimura/Deformation/TangentCount.lean`
-- [`placeTorsion`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-2535d930) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`New.ThetaObject.TorusModel.mem_map_span_of_periodic`](../../IntegralModel/UniversalFamily.lean/06-New.ThetaObject.TorusModel.mem_map_span_of_periodic.md#frag-296c3654) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`Variety.exists_thetaFamily_of_points`](../FamilyFromPoints.lean/28-Variety.exists_thetaFamily_of_points.md#frag-29d0bdf5) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`code`](../../Deformation/TangentBound.lean/01-imports.md#frag-2b5e5be2) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`code`](../../Uniformisation/TorusModel.lean/01-imports.md#frag-2c2eeff1) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`instance {S : Scheme} {F : Discrete κ ⥤ Over S} : HasLimit F`](../../IntegralModel/UniversalFamily.lean/12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-2c6b033e) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`ThetaFamily.IsModelledOn`](../FamilyFromPoints.lean/07-Variety.ThetaNull.IsNonvanishingIndex-and-1-more.md#frag-2d8a4214) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`HasSpanningCoords`](27-HasSpanningCoords-and-1-more.md#frag-3247ebfa)
-- [`ThetaObject.isIsogeny_smul_id`](../../HeckeTower/Model.lean/31-ThetaObject.isIsogeny_smul_id.md#frag-3759ef55) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`comp_nsmul_id_eq_zero_of_torsionPoint`](../../CongruenceRelation/HeckeNeighbours.lean/13-comp_nsmul_id_eq_zero_of_torsionPoint.md#frag-4455073a) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`eq_zero_of_pairing_eq_zero`](29-eq_zero_of_pairing_eq_zero.md#frag-4eff124f)
-- [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-5022eb86) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup`](../../CongruenceRelation/HeckeNeighbours.lean/35-New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup.md#frag-671612ba) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`code`](../../Uniformisation/ModelExists.lean/01-imports.md#frag-68cdc885) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
-- [`atGeneric_comp_nsmul`](../../IntegralModel/UniversalFamily.lean/03-atGeneric_comp_nsmul.md#frag-6a167a1c) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`ThetaObject`, `code`](03-ThetaObject-and-2-more.md#frag-86d716ff)
-- [`code`](../../Deformation/TangentBound.lean/07-instance-Module.Finite-k-k.md#frag-a671ebf4) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`placeTorsion`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-2535d930) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [commands](../../Deformation/TangentBound.lean/01-imports.md#frag-2b5e5be2) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [commands](../../Deformation/TangentBound.lean/07-instance-Module.Finite-k-k.md#frag-a671ebf4) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`instance : CommRing (TrivSqZeroExt C (M →ₗ[k] C))`](../../Deformation/TangentBound.lean/10-instance-CommRing-TrivSqZeroExt-C-M-l-k-C-and-1-more.md#frag-1f6d7e31) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [commands](../../Deformation/TangentCount.lean/01-imports.md#frag-220ec51f) · `src/Lib/Shimura/Deformation/TangentCount.lean`
+- [`ThetaObject.isIsogeny_smul_id`](../../HeckeTower/Model.lean/31-ThetaObject.isIsogeny_smul_id.md#frag-3759ef55) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt`](../../IntegralModel/BallImmersion.lean/05-AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt.md#frag-a8bfb8ce) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-5022eb86) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`atGeneric_comp_nsmul`](../../IntegralModel/UniversalFamily.lean/03-atGeneric_comp_nsmul.md#frag-6a167a1c) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`New.ThetaObject.TorusModel.mem_map_span_of_periodic`](../../IntegralModel/UniversalFamily.lean/06-New.ThetaObject.TorusModel.mem_map_span_of_periodic.md#frag-296c3654) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp_eq`](../../IntegralModel/UniversalFamily.lean/10-New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp.md#frag-c0153338) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`Variety.UniversalFamily`](../../IntegralModel/UniversalFamily.lean/11-Variety.UniversalFamily.md#frag-c3a3f954) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`holomorphicAt_uniformisation`](../UniversalFamily.lean/19-holomorphicAt_uniformisation.md#frag-c9801a45) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`exists_hasThetaFibres`](../UniversalFamily.lean/17-exists_hasThetaFibres.md#frag-e3ac118a) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`instance {S : Scheme} {F : Discrete κ ⥤ Over S} : HasLimit F`](../../IntegralModel/UniversalFamily.lean/12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-2c6b033e) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`ThetaFamily.IsModelledOn`](../FamilyFromPoints.lean/07-Variety.ThetaNull.IsNonvanishingIndex-and-1-more.md#frag-2d8a4214) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_thetaFamily_of_points`](../FamilyFromPoints.lean/28-Variety.exists_thetaFamily_of_points.md#frag-29d0bdf5) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [commands, `ThetaObject`](03-ThetaObject-and-2-more.md#frag-ff700046)
+- [`HasSpanningCoords`](27-HasSpanningCoords-and-1-more.md#frag-3247ebfa)
+- [`eq_zero_of_pairing_eq_zero`](29-eq_zero_of_pairing_eq_zero.md#frag-4eff124f)
 - [`HasThetaFibres`](../UniversalFamily.lean/16-HasThetaFibres.md#frag-f3ba05bd) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`exists_hasThetaFibres`](../UniversalFamily.lean/17-exists_hasThetaFibres.md#frag-e3ac118a) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`holomorphicAt_uniformisation`](../UniversalFamily.lean/19-holomorphicAt_uniformisation.md#frag-c9801a45) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`exists_smooth_near_arc`](../UniversalFamily.lean/23-exists_smooth_near_arc.md#frag-0c2b5c0c) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [commands](../../Uniformisation/ModelExists.lean/01-imports.md#frag-68cdc885) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [commands](../../Uniformisation/TorusModel.lean/01-imports.md#frag-2c2eeff1) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`π`](../../Uniformisation/TorusModel.lean/05-fragment.md#frag-052511df) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`torsionPoint_comp`](../../Uniformisation/TorusModel.lean/14-torsionPoint_comp.md#frag-0064f977) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-dfec03f3"></a>
 ## 1 · `ThetaFamily` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7d674078e244 noted=7d674078e244 -->

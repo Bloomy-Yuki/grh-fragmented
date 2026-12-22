@@ -57,7 +57,7 @@ content_hash: 6b56f4e6b223
 ## 1 · `flipCoords_map_pairWeil` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4d69f72119fc noted=4d69f72119fc -->

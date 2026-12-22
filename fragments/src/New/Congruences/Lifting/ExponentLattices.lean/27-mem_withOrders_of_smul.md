@@ -48,8 +48,8 @@ content_hash: 9b2c360b75eb
 - [`mul_mem_hodgeFil_iff_of_not_frobE_dvd`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/16-mul_mem_hodgeFil_iff_of_not_frobE_dvd.md#frag-d04e6f72) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 
 **Used by:**
-- [`exists_sub_mem_deepElements_of_smul_sub_mem`](../FewLowJumps.lean/05-exists_sub_mem_deepElements_of_smul_sub_mem.md#frag-2add412f) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`zTauUnit_inv_smul_sub_mem_withOrders`](51-zTauUnit_inv_smul_sub_mem_withOrders.md#frag-b8a07429)
+- [`exists_sub_mem_deepElements_of_smul_sub_mem`](../FewLowJumps.lean/05-exists_sub_mem_deepElements_of_smul_sub_mem.md#frag-2add412f) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 <!-- /frag:links -->
 
 <a id="frag-f085f4c7"></a>

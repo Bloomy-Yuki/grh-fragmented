@@ -43,15 +43,15 @@ content_hash: 3a5adeebb4d8
 
 **Used by:**
 - [`actAmax`](14-actAmax.md#frag-8671f329)
-- [`New.Period.exists_Ainf_eq_of_contraction`](53-New.Period.exists_Ainf_eq_of_contraction.md#frag-8b9a52b8)
 - [`associated_p_frobEnd_xi`](16-associated_p_frobEnd_xi.md#frag-c941c83c)
+- [`New.Period.exists_Ainf_eq_of_contraction`](53-New.Period.exists_Ainf_eq_of_contraction.md#frag-8b9a52b8)
 <!-- /frag:links -->
 
 <a id="frag-bfb23ca0"></a>
 ## 1 · `Amax.p_pow_dvd_of_mem_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=61e08aa9a75d noted=61e08aa9a75d -->

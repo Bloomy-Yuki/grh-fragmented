@@ -70,9 +70,9 @@ content_hash: bf9d015a4224
 - [`isWeilPair_zero_iff`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/07-isWeilPair_zero_iff.md#frag-fe2fa7a2) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 
 **Used by:**
-- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`isRepOfType_of_hasProductLabel`](20-isRepOfType_of_hasProductLabel.md#frag-4db5655f)
 - [`exists_isInertiaSpectrum_chosenPlace`](../RowsAndColumnsFromLabels.lean/07-exists_isInertiaSpectrum_chosenPlace.md#frag-fdaea98e) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 <!-- /frag:links -->
 
 <a id="frag-07952081"></a>

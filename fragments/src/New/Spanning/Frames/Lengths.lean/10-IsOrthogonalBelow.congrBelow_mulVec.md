@@ -52,7 +52,7 @@ content_hash: 8146bac64ea9
 ## 1 · `IsOrthogonalBelow.congrBelow_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1040f04fe36c noted=1040f04fe36c -->

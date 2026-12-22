@@ -38,15 +38,15 @@ content_hash: a66520a2a9ae
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_torus_induced_descendsTo`](26-exists_torus_induced_descendsTo.md#frag-571f66dd)
 - [`mem_range_unitsMap_includeRight_iff`](23-mem_range_unitsMap_includeRight_iff.md#frag-76b79aa0)
+- [`exists_torus_induced_descendsTo`](26-exists_torus_induced_descendsTo.md#frag-571f66dd)
 <!-- /frag:links -->
 
 <a id="frag-00d64862"></a>
 ## 1 · `basis_repr_congr_one_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c471141e8e60 noted=c471141e8e60 -->

@@ -51,7 +51,7 @@ content_hash: 1c6a987f04b4
 ## 1 · `hookNumber_one_row` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bd6d2ce42796 noted=bd6d2ce42796 -->

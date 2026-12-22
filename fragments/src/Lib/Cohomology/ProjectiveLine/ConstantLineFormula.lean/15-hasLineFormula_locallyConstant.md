@@ -63,8 +63,8 @@ content_hash: f358344e2e62
 - [`not_isUnit_pFlat`, `pFlat_ne_zero`](../../../PadicComparison/Descent/TestCategory.lean/33-pFlat_ne_zero-and-2-more.md#frag-bd8c3ce4) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
-- [`finite_and_primitive_comparison`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-27fb3d60) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 - [`isTestCohomEquiv_baseChangeTransition`](../../SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-c686dcaa) · `src/Lib/Cohomology/SmoothBaseChange.lean`
+- [`finite_and_primitive_comparison`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-27fb3d60) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-a96d34a7"></a>

@@ -40,34 +40,34 @@ content_hash: fcb34b987ab8
 - [`tieIdeal`](16-tieIdeal.md#frag-cf6e9ab8)
 
 **Used by:**
-- [`exists_unit_rows_mem_tiedRows`](45-exists_unit_rows_mem_tiedRows.md#frag-112a39c7)
-- [`mem_tiedRows`](19-mem_tiedRows.md#frag-2ddb469a)
-- [`exists_mem_fittingIdeal_character`](42-exists_mem_fittingIdeal_character.md#frag-314c96c9)
-- [`smul_mem_tiedRows`](28-smul_mem_tiedRows.md#frag-3c4688b3)
-- [`coordRows_gen_sub_single_mem_tiedRows`](26-coordRows_gen_sub_single_mem_tiedRows.md#frag-550c8a2a)
-- [`exists_tiedRows_addVal_det_le`](38-exists_tiedRows_addVal_det_le.md#frag-63caea2b)
-- [`nonempty_characterRows`](47-nonempty_characterRows.md#frag-6b1ae2aa)
-- [`mem_map_tiedRows_iff`](40-mem_map_tiedRows_iff.md#frag-6cbae444)
-- [`coordRows_cocycle_mem_tiedRows`](25-coordRows_cocycle_mem_tiedRows.md#frag-72885590)
-- [`exists_traceIdeal_multiplier_eq_sum_det`](../RibetLemma.lean/09-exists_traceIdeal_multiplier_eq_sum_det.md#frag-7947bde0) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`coordRows_tau_sub_mem_tiedRows`](29-coordRows_tau_sub_mem_tiedRows.md#frag-7d4e63a4)
-- [`exists_mem_tiedRows_polyActionAtZero_eq`](36-exists_mem_tiedRows_polyActionAtZero_eq.md#frag-87bb767a)
-- [`isCharacterCocycle_of_tiedRows`](39-isCharacterCocycle_of_tiedRows.md#frag-88cd142c)
-- [`CharacterRows`](44-CharacterRows.md#frag-913687e8)
-- [`tie_mem_map_tiedRows`](41-tie_mem_map_tiedRows.md#frag-a50d6c08)
-- [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-a9a0e690) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
 - [`exists_mulVec_eq_add_mul_of_mem_tiedRows`](../RibetLemma.lean/04-exists_mulVec_eq_add_mul_of_mem_tiedRows.md#frag-afebcad2) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`sub_one_smul_normaliserRow_mem_tiedRows`](31-sub_one_smul_normaliserRow_mem_tiedRows.md#frag-b88ea30b)
-- [`coordRows_linearCombination_mem_tiedRows`](27-coordRows_linearCombination_mem_tiedRows.md#frag-d8170117)
+- [`exists_traceIdeal_multiplier_eq_sum_det`](../RibetLemma.lean/09-exists_traceIdeal_multiplier_eq_sum_det.md#frag-993bdbf1) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-a9a0e690) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`mem_tiedRows`](19-mem_tiedRows.md#frag-2ddb469a)
 - [`mem_tiedRows_of_forall_eq_zero`](24-polyAction_rowValue_coordRows_of_areCoordinates-and-2-more.md#frag-f1886122)
+- [`coordRows_cocycle_mem_tiedRows`](25-coordRows_cocycle_mem_tiedRows.md#frag-72885590)
+- [`coordRows_gen_sub_single_mem_tiedRows`](26-coordRows_gen_sub_single_mem_tiedRows.md#frag-550c8a2a)
+- [`coordRows_linearCombination_mem_tiedRows`](27-coordRows_linearCombination_mem_tiedRows.md#frag-d8170117)
+- [`smul_mem_tiedRows`](28-smul_mem_tiedRows.md#frag-3c4688b3)
+- [`coordRows_tau_sub_mem_tiedRows`](29-coordRows_tau_sub_mem_tiedRows.md#frag-7d4e63a4)
+- [`sub_one_smul_normaliserRow_mem_tiedRows`](31-sub_one_smul_normaliserRow_mem_tiedRows.md#frag-b88ea30b)
 - [`single_mem_tiedRows`](32-single_mem_tiedRows.md#frag-fcb116be)
+- [`exists_mem_tiedRows_polyActionAtZero_eq`](36-exists_mem_tiedRows_polyActionAtZero_eq.md#frag-87bb767a)
+- [`exists_tiedRows_addVal_det_le`](38-exists_tiedRows_addVal_det_le.md#frag-63caea2b)
+- [`isCharacterCocycle_of_tiedRows`](39-isCharacterCocycle_of_tiedRows.md#frag-88cd142c)
+- [`mem_map_tiedRows_iff`](40-mem_map_tiedRows_iff.md#frag-6cbae444)
+- [`tie_mem_map_tiedRows`](41-tie_mem_map_tiedRows.md#frag-a50d6c08)
+- [`exists_mem_fittingIdeal_character`](42-exists_mem_fittingIdeal_character.md#frag-b2194a0c)
+- [`CharacterRows`](44-CharacterRows.md#frag-913687e8)
+- [`exists_unit_rows_mem_tiedRows`](45-exists_unit_rows_mem_tiedRows.md#frag-49b1e084)
+- [`nonempty_characterRows`](47-nonempty_characterRows.md#frag-6b1ae2aa)
 <!-- /frag:links -->
 
 <a id="frag-18a54c43"></a>
 ## 1 · `tiedRows` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=acc882455f53 noted=acc882455f53 -->

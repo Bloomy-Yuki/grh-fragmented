@@ -44,15 +44,15 @@ content_hash: 63ee8f442032
 - [`form_linkSource_eq_form_linkTarget`](../../Unfolding/Link.lean/24-form_linkSource_eq_form_linkTarget.md#frag-aea68629) · `src/New/Spanning/Unfolding/Link.lean`
 
 **Used by:**
-- [`conjTranspose_linkVectorPairs_mul_mulVec_apply`](../LinkVectors.lean/24-conjTranspose_linkVectorPairs_mul_mulVec_apply.md#frag-d2e0643a) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
 - [`gram_linkMetric_eq_gram_sourceCols`](../Gain.lean/11-gram_linkMetric_eq_gram_sourceCols.md#frag-f07ce5fe) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`conjTranspose_linkVectorPairs_mul_mulVec_apply`](../LinkVectors.lean/24-conjTranspose_linkVectorPairs_mul_mulVec_apply.md#frag-d2e0643a) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
 <!-- /frag:links -->
 
 <a id="frag-a0afe9b1"></a>
 ## 1 · `linkMetric_form_of_mem_link` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5c2ae10183d7 noted=5c2ae10183d7 -->

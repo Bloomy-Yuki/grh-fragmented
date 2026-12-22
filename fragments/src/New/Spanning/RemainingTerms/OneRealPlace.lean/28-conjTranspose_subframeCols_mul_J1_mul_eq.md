@@ -44,16 +44,16 @@ content_hash: d4f0f1129b36
 - [`RealPlace.inclMatrix_mul_dualProducts`](25-RealPlace.inclMatrix_mul_dualProducts-and-1-more.md#frag-3e181f42)
 
 **Used by:**
-- [`norm_det_mul_le_volumeRatio`](36-norm_det_mul_le_volumeRatio.md#frag-55828173)
 - [`isNegativeBasis`](29-isNegativeBasis.md#frag-d7da1419)
 - [`apply_eq_frameVector_dotProduct`](31-apply_eq_frameVector_dotProduct.md#frag-fdbefd50)
+- [`norm_det_mul_le_volumeRatio`](36-norm_det_mul_le_volumeRatio.md#frag-55828173)
 <!-- /frag:links -->
 
 <a id="frag-2ec2ee8d"></a>
 ## 1 · `conjTranspose_subframeCols_mul_J₁_mul_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bbba6185b68d noted=bbba6185b68d -->

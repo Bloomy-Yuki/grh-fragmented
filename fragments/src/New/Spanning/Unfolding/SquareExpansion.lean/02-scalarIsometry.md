@@ -39,17 +39,17 @@ content_hash: 9f697a7ede6c
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`exists_scalar_mul_besselS`](14-exists_scalar_mul_besselS.md#frag-06b5f846)
+- [`scalarIsometry_one`, `val_scalarIsometry_inv_mul`](03-scalarIsometry_one-and-1-more.md#frag-a5268111)
 - [`scalarIsometry_inv_mul_mem_besselS`](10-scalarIsometry_inv_mul_mem_besselS.md#frag-641ca9d7)
+- [`exists_scalar_mul_besselS`](14-exists_scalar_mul_besselS.md#frag-06b5f846)
 - [`eq_one_of_reduceAt_scalar_eq_one`](22-eq_one_of_reduceAt_scalar_eq_one.md#frag-9c29a327)
-- [`val_scalarIsometry_inv_mul`, `scalarIsometry_one`](03-scalarIsometry_one-and-1-more.md#frag-a4020867)
 <!-- /frag:links -->
 
 <a id="frag-44267347"></a>
 ## 1 · `scalarIsometry` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c749f699a87c noted=c749f699a87c -->

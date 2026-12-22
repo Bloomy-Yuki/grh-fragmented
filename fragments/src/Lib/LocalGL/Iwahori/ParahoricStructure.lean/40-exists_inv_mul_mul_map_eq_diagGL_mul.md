@@ -48,8 +48,8 @@ content_hash: 765f3d2827bd
 
 **Used by:**
 - [`exists_twisted_conj_diag_and_twistedNorm_conj`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/04-exists_twisted_conj_diag_and_twistedNorm_conj.md#frag-412c3866) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`isRegularHecke_of_strictlyDominantAt`](../../../Shimura/TraceFormula/TestFunction.lean/07-isRegularHecke_of_strictlyDominantAt.md#frag-5e17d446) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 - [`exists_conj_map_eq_twistedNorm_diagGL`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/05-exists_conj_map_eq_twistedNorm_diagGL.md#frag-eae1d7ca) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`isRegularHecke_of_strictlyDominantAt`](../../../Shimura/TraceFormula/TestFunction.lean/07-isRegularHecke_of_strictlyDominantAt.md#frag-5e17d446) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-55549039"></a>

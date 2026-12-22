@@ -46,18 +46,18 @@ content_hash: 648f74cec2ce
 - [`columnEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-92bbd00a) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
-- [`hasLeftInv_of_edgePointDatum_ne_zero`](17-hasLeftInv_of_edgePointDatum_ne_zero.md#frag-0a530f91)
 - [`isSumOfRootsOfUnity_firstPointDatum`](16-isSumOfRootsOfUnity_firstPointDatum.md#frag-9abdb28f)
+- [`hasLeftInv_of_edgePointDatum_ne_zero`](17-hasLeftInv_of_edgePointDatum_ne_zero.md#frag-0a530f91)
 - [`pointTransposedLift_eq_sum`](18-pointTransposedLift_eq_sum.md#frag-c9bd6b17)
-- [`firstPointDatum_invariant`](23-firstPointDatum_invariant.md#frag-ea4e3c4c)
 - [`transposedChain_eq_sum`](19-transposedChain_eq_sum.md#frag-ff56c0e5)
+- [`firstPointDatum_invariant`](23-firstPointDatum_invariant.md#frag-ea4e3c4c)
 - [`columnPointDatum_congr`](15-columnPointDatum_congr.md#frag-8fc81056)
 - [`pairing_transposedChain_eq_sum`](21-pairing_transposedChain_eq_sum.md#frag-a4b760d6)
 - [`isPathDatum_firstPathDatum`](27-isPathDatum_firstPathDatum.md#frag-aba71ddf)
-- [`sum_firstPathDatum_mul`](28-sum_firstPathDatum_mul.md#frag-46ed0cd7)
-- [`exists_diagonalPeriodForm_transposedChain_eq`](30-exists_diagonalPeriodForm_transposedChain_eq.md#frag-6490664b)
 - [`firstPathDatum`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-7729e0cc)
 - [`firstPathDatum_invariant`](25-firstPathDatum_invariant.md#frag-cce6e8a2)
+- [`sum_firstPathDatum_mul`](28-sum_firstPathDatum_mul.md#frag-46ed0cd7)
+- [`exists_diagonalPeriodForm_transposedChain_eq`](30-exists_diagonalPeriodForm_transposedChain_eq.md#frag-6490664b)
 <!-- /frag:links -->
 
 <a id="frag-d9bcc2ab"></a>

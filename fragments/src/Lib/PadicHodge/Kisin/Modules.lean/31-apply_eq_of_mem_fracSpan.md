@@ -45,9 +45,9 @@ content_hash: a1803e77bd1e
 - [`ainfLattice_eq_span_basis`](30-ainfLattice_eq_span_basis.md#frag-025b4596)
 
 **Used by:**
+- [`equivariant_iff_basisValues`](../FrameTheorem.lean/03-equivariant_iff_basisValues.md#frag-fc8faeb0) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`form_gal_smul`](34-form_gal_smul.md#frag-9e108ddf)
 - [`apply_mem_hodgeFil_of_forall_formsOfType`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/06-apply_mem_hodgeFil_of_forall_formsOfType.md#frag-ce9ee5c5) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`equivariant_iff_basisValues`](../FrameTheorem.lean/03-equivariant_iff_basisValues.md#frag-fc8faeb0) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-0e3b017f"></a>

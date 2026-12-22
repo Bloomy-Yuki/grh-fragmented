@@ -46,23 +46,23 @@ content_hash: 75d2cc360c65
 - [`finHeisenbergOp_projOn`](21-finHeisenbergOp_projOn.md#frag-77590dcd)
 
 **Used by:**
-- [`dataInner_heisenbergCombination`](../../MixedModel/NamedData.lean/11-dataInner_heisenbergCombination.md#frag-19da9132) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`projOn_finHeisenbergOp_vacElem`](30-projOn_finHeisenbergOp_vacElem.md#frag-25bd2772)
-- [`projOn_mem_finitePart`](52-projOn_mem_finitePart.md#frag-38429d98)
-- [`projOn_translateDatum_mem_standardData`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/04-projOn_translateDatum_mem_standardData.md#frag-3f2bdf18) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`weilMatrixCoeff_finHeisenbergOp_eq_zero`](../../../GaloisRep/Main/ThetaLift.lean/05-weilMatrixCoeff_finHeisenbergOp_eq_zero.md#frag-41d2fb92) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`projOn_translateDatum`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/04-projOn_translateDatum.md#frag-493ffabc) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
-- [`projOn_val`](33-projOn_val.md#frag-78ff0a76)
 - [`exists_isSharp_of_two_mul_card_le`](../../../GaloisRep/Main/ThetaLift.lean/06-exists_isSharp_of_two_mul_card_le.md#frag-c9737421) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
+- [`projOn_finHeisenbergOp_vacElem`](30-projOn_finHeisenbergOp_vacElem.md#frag-25bd2772)
+- [`projOn_val`](33-projOn_val.md#frag-78ff0a76)
 - [`map_eq_zero_of_map_integrated_eq_zero`](38-map_eq_zero_of_map_integrated_eq_zero.md#frag-d8fe71a6)
+- [`projOn_mem_finitePart`](52-projOn_mem_finitePart.md#frag-38429d98)
+- [`dataInner_heisenbergCombination`](../../MixedModel/NamedData.lean/11-dataInner_heisenbergCombination.md#frag-19da9132) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`vacuumProjFinPart_gluedDoubleLiftDatum`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/05-vacuumProjFinPart_gluedDoubleLiftDatum.md#frag-eee71051) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`projOn_translateDatum`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/04-projOn_translateDatum.md#frag-493ffabc) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
+- [`projOn_translateDatum_mem_standardData`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/04-projOn_translateDatum_mem_standardData.md#frag-3f2bdf18) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-b5a71178"></a>
 ## 1 · `projOn_finHeisenbergOp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4b69726c2cdb noted=4b69726c2cdb -->

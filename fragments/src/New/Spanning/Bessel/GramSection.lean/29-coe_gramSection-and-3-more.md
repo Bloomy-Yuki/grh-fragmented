@@ -51,9 +51,9 @@ content_hash: e87f01fece4b
 - [`frameCols_gram_sectionMatrix`](24-frameCols_gram_sectionMatrix.md#frag-8569ebf7)
 
 **Used by:**
-- [`New.RealPlace.exists_hasDerivAt_gramSection_mul_norm_le`](../SobolevBound.lean/07-New.RealPlace.exists_hasDerivAt_gramSection_mul_norm_le.md#frag-4c2730c6) · `src/New/Spanning/Bessel/SobolevBound.lean`
 - [`dualFrameOfGram_mul_eq_gramSection_mul`](../MeanValue.lean/18-dualFrameOfGram_mul_eq_gramSection_mul.md#frag-bef8ae99) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`New.inv_apply_eStar_eq_sum_frameVector`](../OpenCellBound.lean/06-New.inv_apply_eStar_eq_sum_frameVector.md#frag-f9a42cf1) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`New.RealPlace.exists_hasDerivAt_gramSection_mul_norm_le`](../SobolevBound.lean/07-New.RealPlace.exists_hasDerivAt_gramSection_mul_norm_le.md#frag-4c2730c6) · `src/New/Spanning/Bessel/SobolevBound.lean`
 - [`conjTranspose_framePair_mul_mul`](30-conjTranspose_framePair_mul_mul.md#frag-93923a0f)
 - [`exists_eq_mul_gramSection_mul`](31-exists_eq_mul_gramSection_mul.md#frag-0da5675f)
 - [`New.norm_le_of_besselLength_gramSection_mul_le`](../OpenCellBound.lean/07-New.norm_le_of_besselLength_gramSection_mul_le.md#frag-3f8dc5ed) · `src/New/Spanning/Bessel/OpenCellBound.lean`

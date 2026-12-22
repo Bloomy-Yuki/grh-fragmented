@@ -42,20 +42,20 @@ content_hash: d4c31ce63d6e
 - [`weightMinors`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`holMinors_ite_sign`](../../../DiscreteSeries/Holomorphic/ModelFunction.lean/02-holMinors_ite_sign.md#frag-1b05a371) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 - [`prod_weightMinors_toSquareBlock`](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/31-prod_weightMinors_toSquareBlock.md#frag-3974fc6e) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`holMinors_ite_sign`](../../../DiscreteSeries/Holomorphic/ModelFunction.lean/02-holMinors_ite_sign.md#frag-1b05a371) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
+- [`IsPosFirstOrder.isKDominant_shift`](../../../DiscreteSeries/Holomorphic/ModelFunction.lean/05-IsPosFirstOrder.isKDominant_shift.md#frag-fce14957) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
+- [`analyticAt_weightMinors`](05-analyticAt_weightMinors.md#frag-f11b1b45)
 - [`weightMinors_diagonal_mul`](09-weightMinors_diagonal_mul.md#frag-5d8e74ef)
 - [`norm_weightMinors_sq_le_exp`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/09-norm_weightMinors_sq_le_exp.md#frag-a561f7f2) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
 - [`exists_weightMinors_conj_reducedExp_eq_cexp`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/10-exists_weightMinors_conj_reducedExp_eq_cexp.md#frag-c09300ce) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
-- [`analyticAt_weightMinors`](05-analyticAt_weightMinors.md#frag-f11b1b45)
-- [`IsPosFirstOrder.isKDominant_shift`](../../../DiscreteSeries/Holomorphic/ModelFunction.lean/05-IsPosFirstOrder.isKDominant_shift.md#frag-fce14957) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 - [`IsHCParam.gramForm_conjWeylRep_eq_dsCoeff`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/24-IsHCParam.gramForm_conjWeylRep_eq_dsCoeff.md#frag-5f0fc4dd) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`IsKDominant.weightMinors_oppBorel_mul`](../../../DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/18-IsKDominant.weightMinors_oppBorel_mul.md#frag-63eddbb3) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
-- [`flenstedJensen_eq_splittingIntegral`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/10-flenstedJensen_eq_splittingIntegral.md#frag-3e0dbdc4) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`New.integral_circle_weightMinors_div`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/14-New.integral_circle_weightMinors_div.md#frag-66cedfdd) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`isAnalyticFamily_flenstedJensen`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/05-isAnalyticFamily_flenstedJensen.md#frag-8e5d270f) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`weightMinors_unitary_inv`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/02-weightMinors_unitary_inv.md#frag-a86079e7) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`flenstedJensen_eq_splittingIntegral`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/10-flenstedJensen_eq_splittingIntegral.md#frag-3e0dbdc4) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`flenstedJensen_eq_integral_of_eq_mul_mul_conjTranspose`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/19-flenstedJensen_eq_integral_of_eq_mul_mul_conjTranspose.md#frag-c2e0fae5) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`weightMinors_unitary_inv`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/02-weightMinors_unitary_inv.md#frag-a86079e7) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`New.integral_circle_weightMinors_div`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/14-New.integral_circle_weightMinors_div.md#frag-66cedfdd) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`re_integratedRep_dsKernel_pos`](../../../DiscreteSeries/Rigidity/KernelFixes.lean/14-re_integratedRep_dsKernel_pos.md#frag-f163ee5c) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 <!-- /frag:links -->
 

@@ -41,13 +41,13 @@ content_hash: c28e70187acd
 - [`isCompact_Ô`](48-isCompact_O-and-2-more.md#frag-3b5e70ed)
 
 **Used by:**
-- [`exists_forall_mul_mem_Ô`](53-exists_forall_mul_mem_O.md#frag-149567a6)
-- [`eventually_const`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/34-eventually_const.md#frag-29bc9b05) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`Space.exists_rho_nsmul_eq_self`](../../../Weil/DualPair/ShortIsotropicVectors.lean/24-Space.exists_rho_nsmul_eq_self.md#frag-503893be) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
-- [`span_columnLattice`](../../../../New/Spanning/RemainingTerms/ColumnLattice.lean/11-span_columnLattice.md#frag-82302714) · `src/New/Spanning/RemainingTerms/ColumnLattice.lean`
-- [`exists_smul_mulVec_mem_latticeBall`](../../Reduction/FirstMinimumShortBases.lean/21-exists_smul_mulVec_mem_latticeBall.md#frag-8f31400c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`mem_nhds_zero_finAdele_iff`](52-mem_nhds_zero_finAdele_iff.md#frag-d16ce0aa)
+- [`exists_forall_mul_mem_Ô`](53-exists_forall_mul_mem_O.md#frag-149567a6)
+- [`exists_smul_mulVec_mem_latticeBall`](../../Reduction/FirstMinimumShortBases.lean/21-exists_smul_mulVec_mem_latticeBall.md#frag-8f31400c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`Space.exists_rho_nsmul_eq_self`](../../../Weil/DualPair/ShortIsotropicVectors.lean/24-Space.exists_rho_nsmul_eq_self.md#frag-503893be) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 - [`mem_of_cosets`](../../../Weil/MixedModel/SchwartzBruhat.lean/17-mem_of_cosets.md#frag-ee7b8a90) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
+- [`eventually_const`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/34-eventually_const.md#frag-29bc9b05) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`span_columnLattice`](../../../../New/Spanning/RemainingTerms/ColumnLattice.lean/11-span_columnLattice.md#frag-82302714) · `src/New/Spanning/RemainingTerms/ColumnLattice.lean`
 - [`New.Space.map_selfDualAddChar_of_isJetConjugate`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/03-New.Space.map_selfDualAddChar_of_isJetConjugate.md#frag-fe37433f) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 

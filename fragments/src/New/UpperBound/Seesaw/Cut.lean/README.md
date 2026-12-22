@@ -29,7 +29,7 @@
 | 17 | [`isAdmissibleCombination_cutSumAt`](17-isAdmissibleCombination_cutSumAt.md) | lemma | 341–376 | — | — | ⬜ | *not described yet* |
 | 18 | [`isAdmissibleCombination_cutSum`](18-isAdmissibleCombination_cutSum.md) | lemma | 379–403 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LatticeBounds.lean](../../../../Lib/Weil/Periods/LatticeBounds.lean/README.md) · [IntegralAsCosetSum.lean](../IntegralAsCosetSum.lean/README.md) · [UnfoldingStages.lean](../UnfoldingStages.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Periods/LatticeBounds.lean`](../../../../Lib/Weil/Periods/LatticeBounds.lean/README.md) · [`src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`](../IntegralAsCosetSum.lean/README.md) · [`src/New/UpperBound/Seesaw/UnfoldingStages.lean`](../UnfoldingStages.lean/README.md)
 
-**Used by files:** [SeesawIdentity.lean](../SeesawIdentity.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Seesaw/SeesawIdentity.lean`](../SeesawIdentity.lean/README.md)
 <!-- /frag:index -->

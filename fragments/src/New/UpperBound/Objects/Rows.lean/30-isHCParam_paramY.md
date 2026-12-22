@@ -61,15 +61,15 @@ content_hash: a20913d1e63a
 - [`sortedParamY_block`](../Weights.lean/24-sortedParamY_block.md#frag-2ddeb842) · `src/New/UpperBound/Objects/Weights.lean`
 
 **Used by:**
-- [`restrictToFormY`](../../Seesaw/SeesawIdentity.lean/02-restrictToFormY.md#frag-020b01a4) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`algFormRep_lowerChain`](../RowChain.lean/19-algFormRep_lowerChain.md#frag-1938e81f) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`dualPairing`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/13-DualVector-and-1-more.md#frag-daeda20d) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`isDualPairing_dualPairing`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/14-isDualPairing_dualPairing.md#frag-856d8fb8) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`integral_lastPathConjDelta_mul`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/22-integral_lastPathConjDelta_mul.md#frag-c2b8d46b) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`inner_lowerChainAtLevel`](../../../Determinant/Chain/ChainNorms.lean/24-inner_lowerChainAtLevel.md#frag-196c72ca) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`lowerChain`](../RowChain.lean/14-lastLevel-and-2-more.md#frag-53848d34) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`algFormRep_lowerChain`](../RowChain.lean/19-algFormRep_lowerChain.md#frag-1938e81f) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`restrictToFormY`](../../Seesaw/SeesawIdentity.lean/02-restrictToFormY.md#frag-020b01a4) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`lowerChain_eq_of_lowerChainUpTo_eq`](../../Seesaw/SeesawIdentity.lean/03-lowerChain_eq_of_lowerChainUpTo_eq.md#frag-756a4ed5) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`isDualPairing_dualPairing`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/14-isDualPairing_dualPairing.md#frag-856d8fb8) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`exists_integral_eq_mul_inner_restrictToFormY`](../../Seesaw/SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-a798de57) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`integral_lastPathConjDelta_mul`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/22-integral_lastPathConjDelta_mul.md#frag-c2b8d46b) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`dualPairing`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/13-DualVector-and-1-more.md#frag-daeda20d) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-ebb8131d"></a>

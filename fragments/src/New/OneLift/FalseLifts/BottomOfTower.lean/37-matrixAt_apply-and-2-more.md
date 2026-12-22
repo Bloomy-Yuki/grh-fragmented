@@ -51,8 +51,8 @@ content_hash: a6f9ab529f84
 **Used by:**
 - [`residueDatum_of_eq_map`](50-residueDatum_of_eq_map.md#frag-3de84353)
 - [`idem_smul_eq_of_matrixAt_eq`](51-idem_smul_eq_of_matrixAt_eq.md#frag-ec1fcac0)
-- [`translatedBlockFn_eq_one_of_hasIntegralBlockRatio`](59-translatedBlockFn_eq_one_of_hasIntegralBlockRatio.md#frag-99b3dc95)
 - [`exists_leftMul_eq_of_translatedBlockFn_ne_zero`](54-exists_leftMul_eq_of_translatedBlockFn_ne_zero.md#frag-d48a33dc)
+- [`translatedBlockFn_eq_one_of_hasIntegralBlockRatio`](59-translatedBlockFn_eq_one_of_hasIntegralBlockRatio.md#frag-99b3dc95)
 <!-- /frag:links -->
 
 <a id="frag-984742bf"></a>

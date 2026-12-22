@@ -15,7 +15,7 @@
 | 3 | [`norm_coordsAt_mulVec_le`](03-norm_coordsAt_mulVec_le.md) | lemma | 48–63 | — | — | ⬜ | *not described yet* |
 | 4 | [`exists_one_le_pow_mul_prod_norm`](04-exists_one_le_pow_mul_prod_norm.md) | theorem | 66–118 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FirstMinimumShortBases.lean](../../Reduction/FirstMinimumShortBases.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`](../../Reduction/FirstMinimumShortBases.lean/README.md)
 
-**Used by files:** [KernelBound.lean](../KernelBound.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/KernelBound.lean`](../KernelBound.lean/README.md)
 <!-- /frag:index -->

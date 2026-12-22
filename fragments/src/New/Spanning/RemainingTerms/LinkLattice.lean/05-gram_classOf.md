@@ -49,15 +49,15 @@ content_hash: bcad6deac513
 - [`classCoord_gram`](../BorderedDeterminant.lean/10-classCoord_gram.md#frag-d90977c2) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 
 **Used by:**
-- [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-449a8003)
 - [`IsOrthogonalLift.gram_classOf_add_border`](09-IsOrthogonalLift.gram_classOf_add_border.md#frag-58d080c1)
+- [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-449a8003)
 <!-- /frag:links -->
 
 <a id="frag-21f1e326"></a>
 ## 1 · `gram_classOf` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=90867585d1ad noted=90867585d1ad -->

@@ -46,8 +46,8 @@ content_hash: f1142b2676ae
 - [`mem_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`thetaLarge_mul_of_mem_stdLevel`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/09-thetaLarge_mul_of_mem_stdLevel.md#frag-5a43fc06) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 - [`pairWeil_stdRowDatum_eq_self`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/03-pairWeil_stdRowDatum_eq_self.md#frag-f1504ca8) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`thetaLarge_mul_of_mem_stdLevel`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/09-thetaLarge_mul_of_mem_stdLevel.md#frag-5a43fc06) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 - [`thetaSmall_mul_of_mem_stdLevel`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/10-thetaSmall_mul_of_mem_stdLevel.md#frag-f5b8998a) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: f1142b2676ae
 ## 1 · `SplitTameChar.character_detFin_eq_of_mem_stdLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2c0e422ca63a noted=2c0e422ca63a -->

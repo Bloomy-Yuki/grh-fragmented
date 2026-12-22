@@ -53,16 +53,16 @@ content_hash: afe870b5abfa
 
 **Used by:**
 - [`integral_unfoldStageOn_mul_transposedLiftY`](13-integral_unfoldStageOn_mul_transposedLiftY.md#frag-4a6673e1)
-- [`exists_lowerChainUpTo_poincareAt_eq`](21-exists_lowerChainUpTo_poincareAt_eq.md#frag-7ff744f0)
 - [`integral_mul_liftY_poincareAt`](15-integral_mul_liftY_poincareAt.md#frag-821eb76b)
-- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6)
+- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-f6e22836)
+- [`exists_lowerChainUpTo_poincareAt_eq`](21-exists_lowerChainUpTo_poincareAt_eq.md#frag-7ff744f0)
 <!-- /frag:links -->
 
 <a id="frag-6025f0c4"></a>
 ## 1 · `unfoldedPeriod` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a6c54d36d4df noted=a6c54d36d4df -->

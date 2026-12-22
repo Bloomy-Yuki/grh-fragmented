@@ -41,15 +41,15 @@ content_hash: 620ee315bc4b
 
 **Used by:**
 - [`measurePreserving_conj_bessel`](../../Bessel/UnipotentHaarMeasure.lean/05-measurePreserving_conj_bessel.md#frag-19d2e4e5) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`RealPlaceSizes.haarRatio_le`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/20-RealPlaceSizes.haarRatio_le.md#frag-1dae5306) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`isCompact_homogeneousBall`](../../Bessel/UnipotentHaarMeasure.lean/31-isCompact_homogeneousBall.md#frag-2a2c9df2) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`RealPlaceSizes.complexData`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/13-RealPlaceSizes.complexData.md#frag-5f37bb3d) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`exists_tube`](../../Bessel/UnipotentHaarMeasure.lean/36-exists_tube.md#frag-f5ce0f9f) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 - [`exists_smear_dsCoeffSmooth_eq`](../../FlenstedJensen/SquareIntegrability.lean/17-exists_smear_dsCoeffSmooth_eq.md#frag-74eb383a) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`eventually_exists_norm_omega_le_mul_height_pow`](../../../Weil/DualPair/ThetaLiftConvergence.lean/05-eventually_exists_norm_omega_le_mul_height_pow.md#frag-97d32c6a) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
-- [`exists_tube`](../../Bessel/UnipotentHaarMeasure.lean/36-exists_tube.md#frag-f5ce0f9f) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`RealPlaceSizes.complexData`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/13-RealPlaceSizes.complexData.md#frag-5f37bb3d) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`RealPlaceSizes.haarRatio_le`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/20-RealPlaceSizes.haarRatio_le.md#frag-1dae5306) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`exists_le_mul_volume_levelBox`](../../../Adelic/TraceFormula/KernelBound.lean/08-exists_le_mul_volume_levelBox.md#frag-13549e5d) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
-- [`besselBallVolume_ne_zero`](../../../../New/Spanning/Bessel/LargeFunction.lean/20-besselBallVolume_ne_top-and-1-more.md#frag-292f6ad4) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`New.Exchange.norm_le_half_of_le_firstMinimum`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/16-New.Exchange.norm_le_half_of_le_firstMinimum.md#frag-e3d4950c) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`besselBallVolume_ne_zero`](../../../../New/Spanning/Bessel/LargeFunction.lean/20-besselBallVolume_ne_top-and-1-more.md#frag-292f6ad4) · `src/New/Spanning/Bessel/LargeFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-157ab0d6"></a>

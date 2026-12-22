@@ -45,7 +45,7 @@ content_hash: 12500735f7e1
 ## 1 · `instance : Algebra ℂ (Hall k)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5fd38d21273a noted=5fd38d21273a -->

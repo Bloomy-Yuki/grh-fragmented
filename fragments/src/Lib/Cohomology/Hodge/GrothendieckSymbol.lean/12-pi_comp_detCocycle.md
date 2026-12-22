@@ -49,7 +49,7 @@ content_hash: 82d75b1b5f0a
 ## 1 · `pi_comp_detCocycle` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7ef084f11b02 noted=7ef084f11b02 -->

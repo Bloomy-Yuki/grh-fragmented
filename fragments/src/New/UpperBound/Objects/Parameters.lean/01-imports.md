@@ -39,15 +39,16 @@ content_hash: 4ed7635fef94
 - [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Weil/Lift.lean`](../../../../Lib/Weil/Lift.lean/README.md)
+- [`src/New/UpperBound/Objects/InsertBlock.lean`](../InsertBlock.lean/README.md)
+- [`src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`](../LabelsAndIndexTypes.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-8d541a1b"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8dfe7cbb4292 noted=8dfe7cbb4292 -->
@@ -60,10 +61,7 @@ import New.UpperBound.Objects.LabelsAndIndexTypes
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-2c673f6c"></a>

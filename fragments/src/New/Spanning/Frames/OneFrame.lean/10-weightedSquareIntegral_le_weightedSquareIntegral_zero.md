@@ -49,7 +49,7 @@ content_hash: 85201634c5f5
 ## 1 · `weightedSquareIntegral_le_weightedSquareIntegral_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=30619416ec51 noted=30619416ec51 -->

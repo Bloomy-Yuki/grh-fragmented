@@ -47,7 +47,7 @@ content_hash: cdfcd5b2de93
 ## 1 · `IntegralFrame.blocks_mul_K` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a0bcec1b460b noted=a0bcec1b460b -->

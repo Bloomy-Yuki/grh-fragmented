@@ -45,8 +45,8 @@ content_hash: 6aebf76960d2
 - [`schurMap_mulVec_single_mem_largeWeightSubmodule`](21-tensorOrbit_apply-and-6-more.md#frag-faea4827)
 
 **Used by:**
-- [`dualOperator_mulVec_mem_smul`](45-dualOperator_mulVec_mem_smul.md#frag-1106f39f)
 - [`largeWeightRep`](35-largeWeightRep.md#frag-2a607303)
+- [`dualOperator_mulVec_mem_smul`](45-dualOperator_mulVec_mem_smul.md#frag-1106f39f)
 <!-- /frag:links -->
 
 <a id="frag-aa6cd888"></a>

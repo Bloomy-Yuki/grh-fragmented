@@ -45,9 +45,9 @@ content_hash: 132afd3f7fd1
 
 **Used by:**
 - [`isHeckeFunction_basicDoubleCoset`](28-isHeckeFunction_basicDoubleCoset.md#frag-0d4dcf45)
-- [`IsMarked.exists_eq_mul_neighborDiagonal_mul`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/10-IsMarked.exists_eq_mul_neighborDiagonal_mul.md#frag-1ef9741a) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`edgeStep_mem_basicDoubleCoset`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/15-edgeStep_mem_basicDoubleCoset.md#frag-a8787937) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 - [`exists_edgeStep_eq`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/17-exists_edgeStep_eq.md#frag-c525aa1e) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`IsMarked.exists_eq_mul_neighborDiagonal_mul`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/10-IsMarked.exists_eq_mul_neighborDiagonal_mul.md#frag-1ef9741a) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-ea1c08ba"></a>

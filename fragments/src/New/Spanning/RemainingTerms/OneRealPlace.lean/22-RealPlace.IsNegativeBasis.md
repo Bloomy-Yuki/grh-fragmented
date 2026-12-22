@@ -42,15 +42,15 @@ content_hash: 8c748f5ea563
 - [`RealPlace.subframeCols`](21-RealPlace.subframeCols-and-1-more.md#frag-8aabcff0)
 
 **Used by:**
-- [`isNegativeBasis`](29-isNegativeBasis.md#frag-a542ff28)
 - [`RealPlace.IsNegativeBasis.volumeRatio_eq`](23-RealPlace.IsNegativeBasis.volumeRatio_eq.md#frag-f5d6a8ac)
+- [`isNegativeBasis`](29-isNegativeBasis.md#frag-a542ff28)
 <!-- /frag:links -->
 
 <a id="frag-e0d8c634"></a>
 ## 1 · `RealPlace.IsNegativeBasis` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4ff1bf699974 noted=4ff1bf699974 -->

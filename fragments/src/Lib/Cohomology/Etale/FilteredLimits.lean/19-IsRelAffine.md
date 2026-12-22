@@ -41,27 +41,27 @@ content_hash: 4cc2359c158e
 
 **Used by:**
 - [`IsRelAffine.baseChange`, `IsRelAffine.comp`](20-IsRelAffine.baseChange-and-2-more.md#frag-0cc89cba)
-- [`IsCohomContinuous.isFilteredColimit_antitoneFamily`](26-IsCohomContinuous.isFilteredColimit_antitoneFamily.md#frag-102b2087)
-- [`IsRelAffine.preimage`](../ProperFunctors.lean/02-IsRelAffine.preimage-and-1-more.md#frag-17054a65) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`IsRelAffine.hasCohomDenseImage_of_lifts`](../ProperFunctors.lean/18-IsRelAffine.hasCohomDenseImage_of_lifts.md#frag-1947bfe0) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`IsCohomContinuous`](23-pullbackOver-and-2-more.md#frag-1f9a7111)
-- [`isRelAffine_pointMap`](../ProperFunctors.lean/20-isRelAffine_pointMap.md#frag-232ca5ed) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`IsCohomContinuous.of_hasCohomDenseImage`](30-IsCohomContinuous.of_hasCohomDenseImage.md#frag-2ad1a2a8)
-- [`isRelAffine_killingPlaces`](../../ProperBaseChange/PlaceSpace.lean/21-isRelAffine_killingPlaces.md#frag-32d800f6) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
-- [`isRelAffine_zeroPoints`](22-isRelAffine_zeroPoints-and-2-more.md#frag-93e3a41c)
-- [`IsZeroLocusFamily`](../ProperFunctors.lean/11-IsZeroLocusFamily.md#frag-96df41e5) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](../../ProperBaseChange/Theorem.lean/24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-973e6988) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`IsCohomDense.of_affine_cover`](../ProperFunctors.lean/19-IsCohomDense.of_affine_cover.md#frag-b0aa02be) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`IsCohomContinuous.of_isRelAffine`](24-IsCohomContinuous.of_isRelAffine.md#frag-b3d752aa)
-- [`isRelAffine_placesFiniteOn`](../../ProperBaseChange/PlaceSpace.lean/25-isRelAffine_placesFiniteOn.md#frag-e3dc30fd) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`isRelAffine_ι_of_forall_map_mem_iff`](21-isRelAffine_-_of_forall_map_mem_iff.md#frag-f57608c9)
+- [`isRelAffine_zeroPoints`](22-isRelAffine_zeroPoints-and-2-more.md#frag-93e3a41c)
+- [`IsCohomContinuous`](23-pullbackOver-and-2-more.md#frag-1f9a7111)
+- [`IsCohomContinuous.of_isRelAffine`](24-IsCohomContinuous.of_isRelAffine.md#frag-b3d752aa)
+- [`IsCohomContinuous.isFilteredColimit_antitoneFamily`](26-IsCohomContinuous.isFilteredColimit_antitoneFamily.md#frag-102b2087)
+- [`IsCohomContinuous.of_hasCohomDenseImage`](30-IsCohomContinuous.of_hasCohomDenseImage.md#frag-e5f74e6d)
+- [`IsRelAffine.preimage`](../ProperFunctors.lean/02-IsRelAffine.preimage-and-1-more.md#frag-17054a65) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`IsZeroLocusFamily`](../ProperFunctors.lean/11-IsZeroLocusFamily.md#frag-96df41e5) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`IsRelAffine.hasCohomDenseImage_of_lifts`](../ProperFunctors.lean/18-IsRelAffine.hasCohomDenseImage_of_lifts.md#frag-fe743487) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`IsCohomDense.of_affine_cover`](../ProperFunctors.lean/19-IsCohomDense.of_affine_cover.md#frag-b0aa02be) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`isRelAffine_pointMap`](../ProperFunctors.lean/20-isRelAffine_pointMap.md#frag-8e713605) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`isRelAffine_killingPlaces`](../../ProperBaseChange/PlaceSpace.lean/21-isRelAffine_killingPlaces.md#frag-32d800f6) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`isRelAffine_placesFiniteOn`](../../ProperBaseChange/PlaceSpace.lean/25-isRelAffine_placesFiniteOn.md#frag-e3dc30fd) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](../../ProperBaseChange/Theorem.lean/24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-973e6988) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-255da5da"></a>
 ## 1 · `IsRelAffine` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6d41dd4f629b noted=6d41dd4f629b -->

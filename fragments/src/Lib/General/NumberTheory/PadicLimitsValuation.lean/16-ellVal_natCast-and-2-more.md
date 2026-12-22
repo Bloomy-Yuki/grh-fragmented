@@ -41,19 +41,19 @@ content_hash: 891fc0c1ddc2
 - [`CoeffRing.dvd_iff_norm_le`](../CoefficientRings.lean/11-CoeffRing.dvd_iff_norm_le.md#frag-4037309d) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 
 **Used by:**
-- [`ellVal_add_le_of_addVal_le`](../../../../New/Congruences/FirstOrder/RibetElement.lean/06-ellVal_add_le_of_addVal_le.md#frag-2d177dc5) · `src/New/Congruences/FirstOrder/RibetElement.lean`
 - [`exists_isCommonRibetElement_ellVal_le`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/16-exists_isCommonRibetElement_ellVal_le.md#frag-78e1791e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`ellVal_levelPrime_pow_sub_one_le`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/07-ellVal_levelPrime_pow_sub_one_le.md#frag-79b096fb) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`exists_operator_det_clearingBound`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/38-exists_operator_det_clearingBound.md#frag-79ef2ae2) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`ellVal_add_le_of_addVal_le`](../../../../New/Congruences/FirstOrder/RibetElement.lean/06-ellVal_add_le_of_addVal_le.md#frag-2d177dc5) · `src/New/Congruences/FirstOrder/RibetElement.lean`
 - [`exists_tame_relations`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/30-exists_tame_relations.md#frag-7c3d1274) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`sum_min_ellVal_sub_le`](../../../../New/Congruences/Selmer/RootsOfUnity.lean/15-sum_min_ellVal_sub_le.md#frag-19875238) · `src/New/Congruences/Selmer/RootsOfUnity.lean`
+- [`ellVal_levelPrime_pow_sub_one_le`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/07-ellVal_levelPrime_pow_sub_one_le.md#frag-79b096fb) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`exists_ellVal_eq`](../GaussValuation.lean/08-exists_ellVal_eq.md#frag-21514765) · `src/Lib/General/NumberTheory/GaussValuation.lean`
 - [`le_ellVal_geom_sum`](../GaussValuation.lean/24-le_ellVal_geom_sum.md#frag-3d2199c9) · `src/Lib/General/NumberTheory/GaussValuation.lean`
 - [`ellVal_sub_one_of_isPrimitiveRoot`](../GaussValuation.lean/25-ellVal_sub_one_of_isPrimitiveRoot.md#frag-de978723) · `src/Lib/General/NumberTheory/GaussValuation.lean`
-- [`normLength_addVal`](21-normLength_addVal.md#frag-119717a9)
+- [`sum_min_ellVal_sub_le`](../../../../New/Congruences/Selmer/RootsOfUnity.lean/15-sum_min_ellVal_sub_le.md#frag-19875238) · `src/New/Congruences/Selmer/RootsOfUnity.lean`
 - [`New.injective_residue_pow_pow_of_norm_sub_eq_one`](../../../GaloisRep/Pseudocharacter/Pseudorepresentations.lean/05-New.injective_residue_pow_pow_of_norm_sub_eq_one.md#frag-45395d26) · `src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean`
-- [`IsMainSummandLike.normLength_congruenceTerm_le`](../../../../New/Congruences/Selmer/MainSummands.lean/09-IsMainSummandLike.normLength_congruenceTerm_le.md#frag-60a68fe8) · `src/New/Congruences/Selmer/MainSummands.lean`
 - [`le_card_residueField_of_isPrimitiveRoot`](../LargeResidueField.lean/05-le_card_residueField_of_isPrimitiveRoot.md#frag-70f25da9) · `src/Lib/General/NumberTheory/LargeResidueField.lean`
+- [`normLength_addVal`](21-normLength_addVal.md#frag-119717a9)
+- [`IsMainSummandLike.normLength_congruenceTerm_le`](../../../../New/Congruences/Selmer/MainSummands.lean/09-IsMainSummandLike.normLength_congruenceTerm_le.md#frag-60a68fe8) · `src/New/Congruences/Selmer/MainSummands.lean`
 - [`IsMainSummandLike.exists_mem_inertiaAbove_eq_smul_one_isUnit`](../../../../New/Congruences/Selmer/MainSummands.lean/14-IsMainSummandLike.exists_mem_inertiaAbove_eq_smul_one_isUnit.md#frag-f2c7a001) · `src/New/Congruences/Selmer/MainSummands.lean`
 <!-- /frag:links -->
 

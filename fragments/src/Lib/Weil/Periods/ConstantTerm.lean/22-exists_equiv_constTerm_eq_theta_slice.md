@@ -56,8 +56,8 @@ content_hash: ae6e9849c6ca
 - [`homHeisenbergOp`](../../DualPair/WeilAction.lean/39-homHeisenbergOp.md#frag-f7046f21) · `src/Lib/Weil/DualPair/WeilAction.lean`
 
 **Used by:**
-- [`exists_tsum_enorm_constTerm_le`](24-exists_tsum_enorm_constTerm_le.md#frag-a6dd0c9f)
 - [`hasSum_constTerm_out`](23-hasSum_constTerm_out.md#frag-ca0cbd4d)
+- [`exists_tsum_enorm_constTerm_le`](24-exists_tsum_enorm_constTerm_le.md#frag-a6dd0c9f)
 <!-- /frag:links -->
 
 <a id="frag-e647a590"></a>

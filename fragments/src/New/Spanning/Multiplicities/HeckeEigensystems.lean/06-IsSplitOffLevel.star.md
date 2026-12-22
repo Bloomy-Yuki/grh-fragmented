@@ -49,7 +49,7 @@ content_hash: b37a955c6729
 ## 1 · `IsSplitOffLevel.star` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=23dc65146eaf noted=23dc65146eaf -->

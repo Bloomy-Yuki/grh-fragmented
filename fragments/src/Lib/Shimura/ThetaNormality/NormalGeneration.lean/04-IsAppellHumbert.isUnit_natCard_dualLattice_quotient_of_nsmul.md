@@ -48,7 +48,7 @@ content_hash: 79647a6e22f9
 ## 1 · `IsAppellHumbert.isUnit_natCard_dualLattice_quotient_of_nsmul_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe1ba4805d13 noted=fe1ba4805d13 -->

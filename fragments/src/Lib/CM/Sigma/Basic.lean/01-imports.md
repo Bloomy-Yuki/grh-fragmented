@@ -35,16 +35,16 @@ content_hash: a19a44704ce9
 <!-- frag:links -->
 **Source:** [`src/Lib/CM/Sigma/Basic.lean` L2–65](../../../../../../src/Lib/CM/Sigma/Basic.lean#L2-L65) · **File overview:** [Basic.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/README.md)
+- [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`](../../../Shimura/ComplexTheta/DimensionFormula.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-fe87dfcc"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f7279abf283c noted=f7279abf283c -->
@@ -56,10 +56,7 @@ import Lib.Shimura.ComplexTheta.DimensionFormula
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-9e2a088d"></a>

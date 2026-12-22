@@ -50,7 +50,7 @@ content_hash: b4a8ecf46f06
 ## 1 · `discreteTopology_latticeOver_lagrangian` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bcf52c432437 noted=bcf52c432437 -->

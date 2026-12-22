@@ -45,7 +45,7 @@ content_hash: 489dd8a20720
 ## 1 · `heckeCommute_self` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4ae7aeda33ef noted=4ae7aeda33ef -->

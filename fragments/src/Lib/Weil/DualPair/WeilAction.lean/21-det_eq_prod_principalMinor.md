@@ -43,15 +43,15 @@ content_hash: a8b74a7edf31
 - [`principalMinor_eq_det_toSquareBlock`](20-principalMinor_eq_det_toSquareBlock.md#frag-eaea7498)
 
 **Used by:**
-- [`realPairWeil_polyVector`](29-realPairWeil_polyVector.md#frag-a0e2d909)
 - [`realPairWeil_tateVector`](../../../SiegelWeil/Tower/TestVector.lean/18-realPairWeil_tateVector.md#frag-e60681dc) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`realPairWeil_polyVector`](29-realPairWeil_polyVector.md#frag-a0e2d909)
 <!-- /frag:links -->
 
 <a id="frag-fbb2ae66"></a>
 ## 1 · `det_eq_prod_principalMinor` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4a88517d4498 noted=4a88517d4498 -->

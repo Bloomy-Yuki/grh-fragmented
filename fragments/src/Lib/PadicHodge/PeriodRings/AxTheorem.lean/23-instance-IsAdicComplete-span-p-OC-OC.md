@@ -47,7 +47,7 @@ content_hash: 9dce409a523b
 ## 1 · `instance : IsAdicComplete (span {(p : OC)}) OC` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e7c6a6774e88 noted=e7c6a6774e88 -->

@@ -46,7 +46,7 @@ content_hash: d884233bf846
 ## 1 · `instance : ContinuousStar (LocProd S)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0b46777cd6bc noted=0b46777cd6bc -->

@@ -44,29 +44,29 @@ content_hash: eb9e912ccb35
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`New.GaloisRep.sphericalCompat_of_split`](../../../GaloisRep/Main/SplitCase.lean/17-New.GaloisRep.sphericalCompat_of_split.md#frag-0cfa1b8b) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`eulerProd_one_eq_zeta_mul`](../../../CM/ChowlaSelberg.lean/05-eulerProd_one_eq_zeta_mul.md#frag-e0af8245) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`exists_norm_uniformiser`](../../../GaloisRep/Main/QuadraticStep.lean/04-exists_norm_uniformiser.md#frag-54364c7a) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
+- [`New.GaloisRep.sphericalCompat_of_split`](../../../GaloisRep/Main/SplitCase.lean/17-New.GaloisRep.sphericalCompat_of_split.md#frag-0cfa1b8b) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`natCast_dvd_pow_sub_galOfPlaceInt_star`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/49-natCast_dvd_pow_sub_galOfPlaceInt_star.md#frag-fc5c5577) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`nonempty_infinitePlace_equiv_finPlace`](../../../../New/Derivatives/Field/WeilData.lean/06-nonempty_infinitePlace_equiv_finPlace.md#frag-826c0bb1) · `src/New/Derivatives/Field/WeilData.lean`
 - [`Parameters.exists_prime_pair_norm`](../../../../New/Reduction/Data/Existence.lean/12-Parameters.exists_prime_pair_norm.md#frag-ca083e9b) · `src/New/Reduction/Data/Existence.lean`
-- [`eulerProd_one_eq_zeta_mul`](../../../CM/ChowlaSelberg.lean/05-eulerProd_one_eq_zeta_mul.md#frag-e0af8245) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`natCast_dvd_pow_sub_galOfPlaceInt_star`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/49-natCast_dvd_pow_sub_galOfPlaceInt_star.md#frag-fc5c5577) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`inertiaDeg_dvd_iff_forall_pow_eq`](22-inertiaDeg_dvd_iff_forall_pow_eq.md#frag-577f76ad)
 - [`q_eq_iff_chiK_ne_neg_one`](34-q_eq_iff_chiK_ne_neg_one.md#frag-10689860)
-- [`q_eq_pow_orderOf_frobElem`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/42-q_eq_pow_orderOf_frobElem.md#frag-49217068) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`exists_chosen_notMem_placesDividing`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/09-exists_chosen_notMem_placesDividing.md#frag-fea08dc8) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`IsRepOfType.isMainSummandLike`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/16-IsRepOfType.isMainSummandLike.md#frag-8e808c51) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`exists_mk_galOfPlaceInt_eq_pow_of_smul_eq`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/39-exists_mk_galOfPlaceInt_eq_pow_of_smul_eq.md#frag-49f520c2) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`smul_eq_iff_exists_frobElem_pow`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/40-smul_eq_iff_exists_frobElem_pow.md#frag-4cce57f0) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`inertiaDeg_dvd_iff_forall_pow_eq`](22-inertiaDeg_dvd_iff_forall_pow_eq.md#frag-577f76ad)
+- [`q_eq_pow_orderOf_frobElem`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/42-q_eq_pow_orderOf_frobElem.md#frag-49217068) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`natCast_eq_neg_one_of_star_eq`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/52-natCast_eq_neg_one_of_star_eq.md#frag-6fe7f89f) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`IsRepOfType.isMainSummandLike`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/16-IsRepOfType.isMainSummandLike.md#frag-8e808c51) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`exists_mem_inducedPlace_one_le_norm`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/03-exists_mem_inducedPlace_one_le_norm.md#frag-c5bf8255) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`exists_chosen_notMem_placesDividing`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/09-exists_chosen_notMem_placesDividing.md#frag-fea08dc8) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`natCast_notMem_and_star_notMem_piNPlaces_of_ne`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/02-natCast_notMem_and_star_notMem_piNPlaces_of_ne.md#frag-1f167741) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
-- [`IsMarked.notMem_asIdeal`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/15-IsMarked.notMem_asIdeal.md#frag-242c2b1c) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`New.GaloisRep.apply_eq_one_of_natCast_mem_asIdeal`](../../../ClassField/Grunwald.lean/24-New.GaloisRep.apply_eq_one_of_natCast_mem_asIdeal.md#frag-40d268d1) · `src/Lib/ClassField/Grunwald.lean`
 - [`QuadField.star_ne_of_chiK_eq_one`](../../../CM/FormalGroup/PrimeNotation.lean/23-QuadField.star_ne_of_chiK_eq_one.md#frag-5158e09b) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
+- [`New.GaloisRep.apply_eq_one_of_natCast_mem_asIdeal`](../../../ClassField/Grunwald.lean/24-New.GaloisRep.apply_eq_one_of_natCast_mem_asIdeal.md#frag-40d268d1) · `src/Lib/ClassField/Grunwald.lean`
 - [`natCast_notMem_sq`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/43-natCast_notMem_sq.md#frag-5dff7fb8) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`not_dvd_q₁_of_star_eq`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/51-not_dvd_q1_of_star_eq.md#frag-7247be9f) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`IsMarked.maxCompactAt_le_levelX`](../../../../New/UpperBound/Divisibility/MarkedPrimes.lean/24-IsMarked.maxCompactAt_le_levelX.md#frag-7c1aa338) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`exists_gal_smul_mem_iff`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/45-exists_gal_smul_mem_iff.md#frag-ea84d6f4) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`not_dvd_q₁_of_star_eq`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/51-not_dvd_q1_of_star_eq.md#frag-7247be9f) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`natCast_notMem_and_star_notMem_piNPlaces_of_ne`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/02-natCast_notMem_and_star_notMem_piNPlaces_of_ne.md#frag-1f167741) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
+- [`IsMarked.maxCompactAt_le_levelX`](../../../../New/UpperBound/Divisibility/MarkedPrimes.lean/24-IsMarked.maxCompactAt_le_levelX.md#frag-7c1aa338) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`IsMarked.notMem_asIdeal`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/15-IsMarked.notMem_asIdeal.md#frag-242c2b1c) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`exists_q_eq_pow`](23-exists_q_eq_pow.md#frag-b00865d5)
 <!-- /frag:links -->
 

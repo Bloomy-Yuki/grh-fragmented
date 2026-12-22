@@ -58,7 +58,7 @@ content_hash: bb9b6cc79c1b
 ## 1 · `integral_sum_upIntegrand_eq_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b5ecccc6b17a noted=b5ecccc6b17a -->

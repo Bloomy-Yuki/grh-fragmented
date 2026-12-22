@@ -52,7 +52,7 @@ content_hash: 04c1bd01d3d7
 ## 1 · `instance : StarRing (LocProd S)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=63cc93e508bd noted=63cc93e508bd -->

@@ -42,15 +42,15 @@ content_hash: a625b476f211
 - [`frameVector_mul_of_mem_besselFixer`](../../Bessel/Basic.lean/06-frameVector_mul_of_mem_besselFixer.md#frag-aee55356) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
-- [`IsResidueDomain.isBoxPartitionOfUnity`](../../Unfolding/ReducedPoints.lean/17-IsResidueDomain.isBoxPartitionOfUnity.md#frag-02087dc0) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 - [`mul_mem_boxedPoints_iff`](10-mul_mem_boxedPoints_iff.md#frag-a3205fdb)
+- [`IsResidueDomain.isBoxPartitionOfUnity`](../../Unfolding/ReducedPoints.lean/17-IsResidueDomain.isBoxPartitionOfUnity.md#frag-02087dc0) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-8bcb024a"></a>
 ## 1 · `mul_mem_reducedPoints_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ffb706688a21 noted=ffb706688a21 -->

@@ -43,22 +43,22 @@ content_hash: f209d6ac64ff
 - [`initCols`, `formAdjoint`](02-formAdjoint-and-1-more.md#frag-534f234a)
 
 **Used by:**
-- [`IsStationary.phase_eq`](19-IsStationary.phase_eq.md#frag-0c7e1222)
-- [`IsSteep.exists_isStationary`](../StationaryPosition.lean/35-IsSteep.exists_isStationary.md#frag-1b082033) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
-- [`IsStationary.pow_mulVec_col_zero`](16-IsStationary.pow_mulVec_col_zero.md#frag-3e8c075c)
-- [`IsStationary.integrable_periodIntegrand_and_measure_le`](../PositionGroup.lean/17-IsStationary.integrable_periodIntegrand_and_measure_le.md#frag-4f558d7e) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 - [`IsStationary.isLaplaceDatum`](../PositionGroup.lean/16-IsStationary.isLaplaceDatum.md#frag-8f69d4ff) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`IsSteep.exists_isStationary_conjTranspose_mul_mul_eq_one`](../PositionGroup.lean/28-IsSteep.exists_isStationary_conjTranspose_mul_mul_eq_one.md#frag-94a7079f) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`IsStationary.gram_pow_mulVec`](17-IsStationary.gram_pow_mulVec.md#frag-c05f1b97)
-- [`IsStationary.trace_eq_and_phase_eq`](20-IsStationary.trace_eq_and_phase_eq.md#frag-ca06d5bb)
+- [`IsStationary.integrable_periodIntegrand_and_measure_le`](../PositionGroup.lean/17-IsStationary.integrable_periodIntegrand_and_measure_le.md#frag-4f558d7e) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 - [`IsStationary.period_lower_bound_of_surjective`](../PositionGroup.lean/18-IsStationary.period_lower_bound_of_surjective.md#frag-e4253116) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`IsSteep.exists_isStationary_conjTranspose_mul_mul_eq_one`](../PositionGroup.lean/28-IsSteep.exists_isStationary_conjTranspose_mul_mul_eq_one.md#frag-94a7079f) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`IsStationary.pow_mulVec_col_zero`](16-IsStationary.pow_mulVec_col_zero.md#frag-3e8c075c)
+- [`IsStationary.gram_pow_mulVec`](17-IsStationary.gram_pow_mulVec.md#frag-c05f1b97)
+- [`IsStationary.phase_eq`](19-IsStationary.phase_eq.md#frag-0c7e1222)
+- [`IsStationary.trace_eq_and_phase_eq`](20-IsStationary.trace_eq_and_phase_eq.md#frag-ca06d5bb)
+- [`IsSteep.exists_isStationary`](../StationaryPosition.lean/35-IsSteep.exists_isStationary.md#frag-1b082033) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
 <!-- /frag:links -->
 
 <a id="frag-08fc5029"></a>
 ## 1 · `IsStationary` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b622dc951892 noted=b622dc951892 -->

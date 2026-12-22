@@ -47,7 +47,7 @@ content_hash: d50bcebaf22f
 ## 1 · `weylRatio_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0f65d6aea95c noted=0f65d6aea95c -->

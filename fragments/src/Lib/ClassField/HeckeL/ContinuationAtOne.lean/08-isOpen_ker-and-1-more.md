@@ -44,11 +44,11 @@ content_hash: cd9b3404dd72
 - [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac) · `src/Lib/ClassField/Places/Ideles.lean`
 
 **Used by:**
+- [`norm_eq_one`](09-norm_eq_one.md#frag-a5c23274)
 - [`pow`](10-norm_heckeCoeff_le-and-1-more.md#frag-24e45277)
 - [`exists_level`](16-exists_level.md#frag-6263adb7)
-- [`norm_eq_one`](09-norm_eq_one.md#frag-a5c23274)
-- [`exists_idele_character`](17-exists_idele_character.md#frag-78f4c401)
 - [`ne_one`](11-ne_one.md#frag-cf6ef932)
+- [`exists_idele_character`](17-exists_idele_character.md#frag-78f4c401)
 <!-- /frag:links -->
 
 <a id="frag-a0ec1678"></a>

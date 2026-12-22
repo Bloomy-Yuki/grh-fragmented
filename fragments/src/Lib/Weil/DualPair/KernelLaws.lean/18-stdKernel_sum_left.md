@@ -52,7 +52,7 @@ content_hash: 013c9c61a316
 ## 1 · `stdKernel_sum_left` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4fd0677438af noted=4fd0677438af -->

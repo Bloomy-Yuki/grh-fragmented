@@ -34,7 +34,7 @@
 | 22 | [`hasSum_poincareSeries_mulKernel`](22-hasSum_poincareSeries_mulKernel.md) | lemma | 393–431 | — | — | ⬜ | *not described yet* |
 | 23 | [`isSelfAdjoint_quotMean_pow`](23-isSelfAdjoint_quotMean_pow.md) | lemma | 434–518 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TorsionSizes.lean](../TorsionSizes.lean/README.md) · [HolomorphicFamilies.lean](../../Uniformisation/HolomorphicFamilies.lean/README.md)
+**Uses files:** [`src/Lib/Shimura/GoodReduction/TorsionSizes.lean`](../TorsionSizes.lean/README.md) · [`src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`](../../Uniformisation/HolomorphicFamilies.lean/README.md)
 
-**Used by files:** [MultiplicativeNorm.lean](../MultiplicativeNorm.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`](../MultiplicativeNorm.lean/README.md)
 <!-- /frag:index -->

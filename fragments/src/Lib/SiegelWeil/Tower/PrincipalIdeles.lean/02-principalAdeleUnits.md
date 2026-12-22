@@ -39,13 +39,13 @@ content_hash: 023f416bb949
 - [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`lintegral_levi_unfold`](../ConstantTerm.lean/22-lintegral_levi_unfold.md#frag-2f9e293a) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`lineLevi_mem_lineStabilizer`](../ConstantTerm.lean/28-lineLevi_mem_lineStabilizer.md#frag-6cdc370d) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`exists_radicalElement_eq_mul_lineLevi`](../ConstantTerm.lean/29-exists_radicalElement_eq_mul_lineLevi.md#frag-2c5518fd) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`exists_integral_lineStabilizer`](../ConstantTerm.lean/31-exists_integral_lineStabilizer.md#frag-83b2614f) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`exists_unfold_constant_term`](../ConstantTerm.lean/38-exists_unfold_constant_term.md#frag-04dfc1b9) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`exists_equiv_principalAdeleUnits`](../FiniteTateIntegral.lean/24-exists_equiv_principalAdeleUnits.md#frag-22fa617b) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
-- [`exists_radicalElement_eq_mul_lineLevi`](../ConstantTerm.lean/29-exists_radicalElement_eq_mul_lineLevi.md#frag-2c5518fd) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`lintegral_levi_unfold`](../ConstantTerm.lean/22-lintegral_levi_unfold.md#frag-2f9e293a) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`integral_ideleClass_tsum`](../FiniteTateIntegral.lean/26-integral_ideleClass_tsum.md#frag-5d452984) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
-- [`lineLevi_mem_lineStabilizer`](../ConstantTerm.lean/28-lineLevi_mem_lineStabilizer.md#frag-6cdc370d) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`exists_integral_lineStabilizer`](../ConstantTerm.lean/31-exists_integral_lineStabilizer.md#frag-83b2614f) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`zetaMeasure`](../LargeSideConstantTerm.lean/17-coneKernel-and-1-more.md#frag-fd6c3d50) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: 023f416bb949
 ## 1 · `principalAdeleUnits` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=06a88748c6d8 noted=06a88748c6d8 -->

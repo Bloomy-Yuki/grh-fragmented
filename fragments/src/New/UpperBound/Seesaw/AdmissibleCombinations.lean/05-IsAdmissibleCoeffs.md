@@ -39,17 +39,17 @@ content_hash: 0a0ff81fb152
 - [`integralAway`](04-integralAway.md#frag-8afa2ddf)
 
 **Used by:**
-- [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76) · `src/New/UpperBound/Objects/Columns.lean`
-- [`bind`](26-bind.md#frag-a4c0502f)
-- [`New.Seesaw.IsAdmissibleCombination`](23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f)
 - [`IsChainDatum`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-ec824cd1) · `src/New/UpperBound/Objects/Columns.lean`
+- [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76) · `src/New/UpperBound/Objects/Columns.lean`
+- [`New.Seesaw.IsAdmissibleCombination`](23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f)
+- [`bind`](26-bind.md#frag-a4c0502f)
 <!-- /frag:links -->
 
 <a id="frag-076b99bb"></a>
 ## 1 · `IsAdmissibleCoeffs` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c302b0601d06 noted=c302b0601d06 -->

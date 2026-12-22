@@ -46,7 +46,7 @@ content_hash: 82c2656c876f
 ## 1 · `two_pow_clog_le_two_mul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=16afa7a4933c noted=16afa7a4933c -->

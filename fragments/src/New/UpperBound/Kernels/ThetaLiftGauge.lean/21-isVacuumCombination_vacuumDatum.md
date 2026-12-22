@@ -54,7 +54,7 @@ content_hash: 7e3138cacdfa
 ## 1 · `isVacuumCombination_vacuumDatum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=987f93a24848 noted=987f93a24848 -->

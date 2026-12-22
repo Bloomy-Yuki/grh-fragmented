@@ -46,7 +46,7 @@ content_hash: ae4ecefec291
 ## 1 · `norm_conj_sub_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6e73f1327e9a noted=6e73f1327e9a -->

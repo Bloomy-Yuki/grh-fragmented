@@ -49,7 +49,7 @@ content_hash: dcd158db9f9a
 ## 1 · `star_eq_of_star_principalIdele_mul_norm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=67c749f3730e noted=67c749f3730e -->

@@ -47,7 +47,7 @@ content_hash: e7c8ac820e98
 ## 1 · `isIntMatrix_scaleAt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a811ed16da33 noted=a811ed16da33 -->

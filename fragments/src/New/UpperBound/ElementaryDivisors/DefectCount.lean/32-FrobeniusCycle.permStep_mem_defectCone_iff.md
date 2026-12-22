@@ -51,7 +51,7 @@ content_hash: 37c00efdf725
 ## 1 · `FrobeniusCycle.permStep_mem_defectCone_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=209f8ec34ed8 noted=209f8ec34ed8 -->

@@ -30,7 +30,7 @@
 | 18 | [`New.OddPart.length_shaOdd_le_of_sq_lt`](18-New.OddPart.length_shaOdd_le_of_sq_lt.md) | lemma | 615–664 | — | — | ⬜ | *not described yet* |
 | 19 | [`New.exists_length_shaOdd_le`](19-New.exists_length_shaOdd_le.md) | lemma | 667–715 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TameSelmerCocycles.lean](../../ClassField/GaloisCohomology/TameSelmerCocycles.lean/README.md) · [ReciprocityComponentBounds.lean](../Kolyvagin/ReciprocityComponentBounds.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`](../../ClassField/GaloisCohomology/TameSelmerCocycles.lean/README.md) · [`src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`](../Kolyvagin/ReciprocityComponentBounds.lean/README.md)
 
-**Used by files:** [TraceRelations.lean](../../../New/Congruences/FirstOrder/TraceRelations.lean/README.md) · [TrianglePrimes.lean](../../../New/Congruences/FirstOrder/TrianglePrimes.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/TraceRelations.lean`](../../../New/Congruences/FirstOrder/TraceRelations.lean/README.md) · [`src/New/Congruences/FirstOrder/TrianglePrimes.lean`](../../../New/Congruences/FirstOrder/TrianglePrimes.lean/README.md)
 <!-- /frag:index -->

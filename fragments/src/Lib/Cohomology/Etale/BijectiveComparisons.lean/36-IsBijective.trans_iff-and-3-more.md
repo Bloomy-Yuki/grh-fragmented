@@ -52,13 +52,13 @@ content_hash: 3a38ab101fca
 **Used by:**
 - [`IsBijective.precomp_of_bijective`](39-IsBijective.precomp_of_bijective.md#frag-00a3395d)
 - [`New.Variety.Comparison.coeffCompBijective_id_iff_restrict`](../../../PadicComparison/Completion.lean/24-New.Variety.Comparison.coeffCompBijective_id_iff_restrict.md#frag-10d354c9) · `src/Lib/PadicComparison/Completion.lean`
-- [`primitivePeriodMap_isBijective`](../../../PadicComparison/Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`CoeffCompBijective.periodAlg_of_almostCoeff`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/13-CoeffCompBijective.periodAlg_of_almostCoeff.md#frag-bc4bb9a3) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`HasPartitions.isCohomDense_partition`](../DenseSubfunctors.lean/23-HasPartitions.isCohomDense_partition.md#frag-1bf1ea91) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`primitivePeriodMap_isBijective`](../../../PadicComparison/Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`isBijective_of_repr`](38-isBijective_of_repr.md#frag-257d1474)
+- [`HasPartitions.isCohomDense_partition`](../DenseSubfunctors.lean/23-HasPartitions.isCohomDense_partition.md#frag-1bf1ea91) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`map_eq_zero_of_dies_along_quotient_sieve`](../../TorsionTheories.lean/08-map_eq_zero_of_dies_along_quotient_sieve.md#frag-fc8aa2e5) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`Comparison.IsBijective.transfer`](../../../PadicComparison/Descent/AlmostDescent.lean/28-Comparison.IsBijective.transfer.md#frag-3068dd5c) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`IsLine.of_acyclic`](../../../PadicComparison/ToricTower.lean/12-IsLine.of_acyclic.md#frag-77b9e596) · `src/Lib/PadicComparison/ToricTower.lean`
-- [`map_eq_zero_of_dies_along_quotient_sieve`](../../TorsionTheories.lean/08-map_eq_zero_of_dies_along_quotient_sieve.md#frag-fc8aa2e5) · `src/Lib/Cohomology/TorsionTheories.lean`
 <!-- /frag:links -->
 
 <a id="frag-00c4a44d"></a>

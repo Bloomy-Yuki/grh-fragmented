@@ -39,30 +39,30 @@ content_hash: ed34d2033bdc
 - [`BlockIndex`](../LabelsAndIndexTypes.lean/12-BlockIndex-and-1-more.md#frag-04eb69f1) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 
 **Used by:**
-- [`exists_card_parabolic_blockNumber_eq`](../../../Determinant/Chain/TriangleNorms.lean/04-exists_card_parabolic_blockNumber_eq.md#frag-01dba828) · `src/New/Determinant/Chain/TriangleNorms.lean`
 - [`index_rangeParabolic_inl_eq`](../../../Determinant/Chain/ChainNorms.lean/20-index_rangeParabolic_inl_eq.md#frag-09ffd794) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`algFormRep_lowerChain`](19-algFormRep_lowerChain.md#frag-1938e81f)
-- [`formRep_lowerChainUpTo_eq_lowerChainUpTo_smul`](18-formRep_lowerChainUpTo_eq_lowerChainUpTo_smul.md#frag-2f806dd6)
-- [`lastResidueLevel`](11-lastResidueLevel.md#frag-3da28ce9)
-- [`card_parabolic_blockNumber_succ`](../../../Determinant/Chain/TriangleNorms.lean/03-card_parabolic_blockNumber_succ.md#frag-3e6c84e8) · `src/New/Determinant/Chain/TriangleNorms.lean`
-- [`det_eq_det_toBlocks₁₁_mul`](16-det_eq_det_toBlocks11_mul.md#frag-518bc36e)
-- [`New.blockNumber_eq_zero_iff`](03-New.blockNumber_eq_zero_iff.md#frag-6860fb06)
-- [`lowerChain_mem_levelSpace`](21-lowerChain_mem_levelSpace.md#frag-68d267a3)
-- [`det_toSquareBlock_toBlocks₁₁`](15-det_toSquareBlock_toBlocks11.md#frag-6b840099)
-- [`mem_lastResidueLevel`](12-mem_lastResidueLevel-and-1-more.md#frag-7dd219dd)
-- [`lastLevelChar`](20-lastLevelChar.md#frag-80caf2d0)
-- [`mem_parabolic_of_mem_lastResidueLevel`](13-mem_parabolic_of_mem_lastResidueLevel.md#frag-869fd1fe)
-- [`exists_stdLevelIndex_lastLevel_eq`](../../../Determinant/Chain/ChainNorms.lean/23-exists_stdLevelIndex_lastLevel_eq.md#frag-a9bd5db9) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`lowerChain_principalRep`](23-lowerChain_principalRep.md#frag-c1dded81)
 - [`stdLevelIndex_lastLevel_eq_prod`](../../../Determinant/Chain/ChainNorms.lean/21-stdLevelIndex_lastLevel_eq_prod.md#frag-c393d6c6) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_stdLevelIndex_lastLevel_eq`](../../../Determinant/Chain/ChainNorms.lean/23-exists_stdLevelIndex_lastLevel_eq.md#frag-a9bd5db9) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`blockTriangular_fromBlocks_blockNumber_succ_iff`](../../../Determinant/Chain/TriangleNorms.lean/02-blockTriangular_fromBlocks_blockNumber_succ_iff.md#frag-dcf2cab1) · `src/New/Determinant/Chain/TriangleNorms.lean`
+- [`card_parabolic_blockNumber_succ`](../../../Determinant/Chain/TriangleNorms.lean/03-card_parabolic_blockNumber_succ.md#frag-3e6c84e8) · `src/New/Determinant/Chain/TriangleNorms.lean`
+- [`exists_card_parabolic_blockNumber_eq`](../../../Determinant/Chain/TriangleNorms.lean/04-exists_card_parabolic_blockNumber_eq.md#frag-832d3390) · `src/New/Determinant/Chain/TriangleNorms.lean`
+- [`New.blockNumber_eq_zero_iff`](03-New.blockNumber_eq_zero_iff.md#frag-6860fb06)
+- [`lastResidueLevel`](11-lastResidueLevel.md#frag-3da28ce9)
+- [`mem_lastResidueLevel`](12-mem_lastResidueLevel-and-1-more.md#frag-7dd219dd)
+- [`mem_parabolic_of_mem_lastResidueLevel`](13-mem_parabolic_of_mem_lastResidueLevel.md#frag-869fd1fe)
+- [`det_toSquareBlock_toBlocks₁₁`](15-det_toSquareBlock_toBlocks11.md#frag-6b840099)
+- [`det_eq_det_toBlocks₁₁_mul`](16-det_eq_det_toBlocks11_mul.md#frag-518bc36e)
+- [`formRep_lowerChainUpTo_eq_lowerChainUpTo_smul`](18-formRep_lowerChainUpTo_eq_lowerChainUpTo_smul.md#frag-2f806dd6)
+- [`algFormRep_lowerChain`](19-algFormRep_lowerChain.md#frag-25202c9d)
+- [`lastLevelChar`](20-lastLevelChar.md#frag-80caf2d0)
+- [`lowerChain_mem_levelSpace`](21-lowerChain_mem_levelSpace.md#frag-68d267a3)
+- [`lowerChain_principalRep`](23-lowerChain_principalRep.md#frag-c1dded81)
 <!-- /frag:links -->
 
 <a id="frag-2191d953"></a>
 ## 1 · `New.blockNumber` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6dbcb78b5d72 noted=6dbcb78b5d72 -->

@@ -52,7 +52,7 @@ content_hash: 153d65be843c
 ## 1 · `smul_theta_of_fixesThetaZ` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eed8bafd8363 noted=eed8bafd8363 -->

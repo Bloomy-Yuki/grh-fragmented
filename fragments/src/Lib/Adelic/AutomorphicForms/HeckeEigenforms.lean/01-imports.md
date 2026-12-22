@@ -35,16 +35,15 @@ content_hash: 1e70e64ac5da
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean` L2–64](../../../../../../src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean#L2-L64) · **File overview:** [HeckeEigenforms.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/GLn/SchurModule/SchurNorm.lean`](../../../GLn/SchurModule/SchurNorm.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-a45806af"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a003b9405e6e noted=a003b9405e6e -->
@@ -55,10 +54,7 @@ import Lib.GLn.SchurModule.SchurNorm
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-1d9294a6"></a>

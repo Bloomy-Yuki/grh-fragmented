@@ -36,7 +36,7 @@
 | 24 | [`isCohomEquiv_gluing_generic`](24-isCohomEquiv_gluing_generic.md) | lemma | 459–481 | — | — | ⬜ | *not described yet* |
 | 25 | [`subsingleton_H_cokernel_gluing`](25-subsingleton_H_cokernel_gluing.md) | lemma | 484–567 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PeriodCoefficients.lean](../../../PadicComparison/Primitive/PeriodCoefficients.lean/README.md)
+**Uses files:** [`src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/README.md)
 
-**Used by files:** [TiltedLineFormula.lean](../TiltedLineFormula.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`](../TiltedLineFormula.lean/README.md)
 <!-- /frag:index -->

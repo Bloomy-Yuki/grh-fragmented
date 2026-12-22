@@ -46,7 +46,7 @@ content_hash: cbe4b27a598c
 ## 1 · `Matrix.exists_eq_smul_one_of_commute_of_span_eq_top` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=455a8739df11 noted=455a8739df11 -->

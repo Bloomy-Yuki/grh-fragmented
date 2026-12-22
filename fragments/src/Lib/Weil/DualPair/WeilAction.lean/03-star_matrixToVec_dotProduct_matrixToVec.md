@@ -46,7 +46,7 @@ content_hash: 2f7319b9cd78
 ## 1 · `star_matrixToVec_dotProduct_matrixToVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6d33be53ce72 noted=6d33be53ce72 -->

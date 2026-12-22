@@ -41,17 +41,17 @@ content_hash: 61a97ea5efbd
 - [`LocField`, `LocInt`](04-LocField-and-5-more.md#frag-1be7107f)
 
 **Used by:**
+- [`exists_idele_v_eq_exp_neg_multiplicity`](../LocalFactors.lean/02-exists_idele_v_eq_exp_neg_multiplicity.md#frag-90cef5a4) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`relIndex_norm_unit_pow`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/23-relIndex_norm_unit_pow.md#frag-8f48bdcc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`New.nonempty_weilData_of_not_dvd_differentIdeal`](../../../ClassField/Grunwald.lean/22-New.nonempty_weilData_of_not_dvd_differentIdeal.md#frag-345e0abf) · `src/Lib/ClassField/Grunwald.lean`
 - [`exists_valuation_eq_exp_mul`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/05-exists_valuation_eq_exp_mul.md#frag-34a48010) · `src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`
-- [`relIndex_norm_unit_pow`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/23-relIndex_norm_unit_pow.md#frag-8f48bdcc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`exists_idele_v_eq_exp_neg_multiplicity`](../LocalFactors.lean/02-exists_idele_v_eq_exp_neg_multiplicity.md#frag-90cef5a4) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 <!-- /frag:links -->
 
 <a id="frag-c3b8a3fc"></a>
 ## 1 · `exists_idele_eq_uniformizer_zpow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3602e5add6e1 noted=3602e5add6e1 -->

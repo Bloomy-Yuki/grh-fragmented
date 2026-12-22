@@ -40,8 +40,8 @@ content_hash: ccf120a4f6e2
 - [`MeetsAt`, `meetNorm`](10-MeetsAt-and-1-more.md#frag-e236684f)
 
 **Used by:**
-- [`levelPrime_pow_le_meetNorm_of_mem_fixer`](../MomentBounds.lean/06-levelPrime_pow_le_meetNorm_of_mem_fixer.md#frag-13baebc8) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 - [`one_le_meetNorm`](13-one_le_meetNorm.md#frag-50559ca6)
+- [`levelPrime_pow_le_meetNorm_of_mem_fixer`](../MomentBounds.lean/06-levelPrime_pow_le_meetNorm_of_mem_fixer.md#frag-13baebc8) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 - [`prod_levelPrime_le_meetNorm_of_eq`](../SquareExpansion.lean/34-prod_levelPrime_le_meetNorm_of_eq.md#frag-b37c4a90) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: ccf120a4f6e2
 ## 1 · `prod_le_meetNorm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e9359d7326b9 noted=e9359d7326b9 -->

@@ -47,7 +47,7 @@
 | 35 | [`coeff_eq_of_sub_pow_eq_X`](35-coeff_eq_of_sub_pow_eq_X.md) | lemma | 683–701 | — | — | ⬜ | *not described yet* |
 | 36 | [`dvd_coeff_sub_of_C_dvd_sub_pow_sub_X`](36-dvd_coeff_sub_of_C_dvd_sub_pow_sub_X.md) | lemma | 704–727 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TorsionValues.lean](../../Integrality/TorsionValues.lean/README.md)
+**Uses files:** [`src/Lib/CM/Integrality/TorsionValues.lean`](../../Integrality/TorsionValues.lean/README.md)
 
-**Used by files:** [IntegralSections.lean](../../Integrality/IntegralSections.lean/README.md) · [SeriesBounds.lean](../../../General/Algebra/SeriesBounds.lean/README.md)
+**Used by files:** [`src/Lib/CM/Integrality/IntegralSections.lean`](../../Integrality/IntegralSections.lean/README.md) · [`src/Lib/General/Algebra/SeriesBounds.lean`](../../../General/Algebra/SeriesBounds.lean/README.md)
 <!-- /frag:index -->

@@ -52,7 +52,7 @@ content_hash: 7cc9495376be
 ## 1 · `baseChange_poissonVariable` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=caf0a8763c18 noted=caf0a8763c18 -->

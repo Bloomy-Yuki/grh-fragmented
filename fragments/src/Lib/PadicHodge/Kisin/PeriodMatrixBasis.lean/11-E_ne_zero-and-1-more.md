@@ -41,10 +41,10 @@ content_hash: 8784c916499b
 
 **Used by:**
 - [`IsPeriodMatrix.exists_eq_mul_smul_of_forall_smul_eq`](../PeriodMatrixFrame.lean/14-IsPeriodMatrix.exists_eq_mul_smul_of_forall_smul_eq.md#frag-41f02377) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
-- [`exists_frobenius_preimage`](20-exists_frobenius_preimage.md#frag-37cdfd4a)
-- [`mem_S_of_E_pow_mul_mem_bicommutant`](../../RadiusLemma.lean/05-mem_S_of_E_pow_mul_mem_bicommutant.md#frag-519d5359) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`exists_spanning_matrix`](22-exists_spanning_matrix.md#frag-5ef36447)
 - [`mulVec_injective`](18-mulVec_injective-and-1-more.md#frag-72e683e4)
+- [`exists_frobenius_preimage`](20-exists_frobenius_preimage.md#frag-37cdfd4a)
+- [`exists_spanning_matrix`](22-exists_spanning_matrix.md#frag-5ef36447)
+- [`mem_S_of_E_pow_mul_mem_bicommutant`](../../RadiusLemma.lean/05-mem_S_of_E_pow_mul_mem_bicommutant.md#frag-519d5359) · `src/Lib/PadicHodge/RadiusLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-9bbdcc3d"></a>

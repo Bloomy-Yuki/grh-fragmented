@@ -55,8 +55,8 @@ content_hash: f6a5a1cb0b80
 - [`shiftedMean_rat_add`](30-shiftedMean_rat_add.md#frag-6ca39a34)
 
 **Used by:**
-- [`centreCoeff_eq_zero_of_shiftedMean_eq_zero`](33-centreCoeff_eq_zero_of_shiftedMean_eq_zero-and-1-more.md#frag-2ecc33a1)
 - [`shiftedMean_symm_eq_smul`](32-shiftedMean_symm_eq_smul.md#frag-fbc6709e)
+- [`centreCoeff_eq_zero_of_shiftedMean_eq_zero`](33-centreCoeff_eq_zero_of_shiftedMean_eq_zero-and-1-more.md#frag-2ecc33a1)
 <!-- /frag:links -->
 
 <a id="frag-73d86096"></a>

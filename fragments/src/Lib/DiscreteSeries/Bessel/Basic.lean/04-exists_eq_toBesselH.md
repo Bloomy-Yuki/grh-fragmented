@@ -44,12 +44,12 @@ content_hash: 0136c4cc8171
 - [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
+- [`exists_besselU_mul_toBesselH`](05-exists_besselU_mul_toBesselH.md#frag-8887ec03)
+- [`exists_embedH_eq_of_fix_frameCols`](27-exists_embedH_eq_of_fix_frameCols.md#frag-97c3551d)
 - [`cartan_decomposition`](../../Bruhat/ComplexPlace.lean/10-cartan_decomposition.md#frag-4d1998d0) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`RealPlaceSizes.complexData`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/13-RealPlaceSizes.complexData.md#frag-5f37bb3d) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`range_inclHFin`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/07-range_inclHFin.md#frag-6f40b9d1) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`exists_besselU_mul_toBesselH`](05-exists_besselU_mul_toBesselH.md#frag-8887ec03)
 - [`exists_unitary_besselFn_mul`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/28-exists_unitary_besselFn_mul.md#frag-8f1b1fc4) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
-- [`exists_embedH_eq_of_fix_frameCols`](27-exists_embedH_eq_of_fix_frameCols.md#frag-97c3551d)
 <!-- /frag:links -->
 
 <a id="frag-2b10304c"></a>

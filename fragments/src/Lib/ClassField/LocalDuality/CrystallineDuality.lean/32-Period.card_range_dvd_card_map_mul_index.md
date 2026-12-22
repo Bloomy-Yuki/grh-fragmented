@@ -46,7 +46,7 @@ content_hash: 2c1a795b6a76
 ## 1 · `Period.card_range_dvd_card_map_mul_index` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=51f67362b62c noted=51f67362b62c -->

@@ -50,7 +50,7 @@ content_hash: 3b97e9e79819
 ## 1 · `defectWeight_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e2bd14ad467e noted=e2bd14ad467e -->

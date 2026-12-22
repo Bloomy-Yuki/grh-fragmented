@@ -41,12 +41,12 @@ content_hash: 9a8490607251
 - [`unitriangularMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/12-actOnCols-and-2-more.md#frag-811bd6f8) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`besselLength_le_of_norm_orthoFrame`](34-besselLength_le_of_norm_orthoFrame.md#frag-2fee5ab1)
 - [`norm_orthoFrame_le`](26-norm_orthoFrame_le.md#frag-4d6444d6)
 - [`linearIndependent_orthoFrame`](30-linearIndependent_orthoFrame.md#frag-a160f1ea)
+- [`besselLength_le_of_norm_orthoFrame`](34-besselLength_le_of_norm_orthoFrame.md#frag-2fee5ab1)
+- [`exists_frameVector_mul_eq_orthoFrame`](24-exists_frameVector_mul_eq_orthoFrame.md#frag-ec8ab6fc)
 - [`gramSchmidtMatrix_besselS_mul`](31-gramSchmidtMatrix_besselS_mul.md#frag-1bb2d79b)
 - [`IsResidueDomain.mem_frameBox`](../../RemainingTerms/Box.lean/15-IsResidueDomain.mem_frameBox.md#frag-81d22e1d) · `src/New/Spanning/RemainingTerms/Box.lean`
-- [`exists_frameVector_mul_eq_orthoFrame`](24-exists_frameVector_mul_eq_orthoFrame.md#frag-ec8ab6fc)
 <!-- /frag:links -->
 
 <a id="frag-691baaf0"></a>

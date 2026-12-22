@@ -41,8 +41,8 @@ content_hash: e0df1804806a
 
 **Used by:**
 - [`exists_lineTerm_localDatum`](../../SiegelWeil/Tower/LineGaussSums.lean/20-exists_lineTerm_localDatum.md#frag-560d85b1) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
-- [`match_mul_stdColDatum_translate`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/04-match_mul_stdColDatum_translate.md#frag-9c424f19) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`IntegralFrame.exists_stdRowDatum_eq_stdDatum`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/02-IntegralFrame.exists_stdRowDatum_eq_stdDatum.md#frag-9efa8800) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`match_mul_stdColDatum_translate`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/04-match_mul_stdColDatum_translate.md#frag-9c424f19) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`exists_localDatum_adjointDatum_eq_smul`](../../../New/Determinant/Exchange/TheoremForPartners.lean/08-exists_localDatum_adjointDatum_eq_smul.md#frag-d012575e) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 

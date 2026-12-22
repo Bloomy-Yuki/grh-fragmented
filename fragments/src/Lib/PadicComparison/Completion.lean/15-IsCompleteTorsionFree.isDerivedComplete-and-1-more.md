@@ -46,8 +46,8 @@ content_hash: 667ccaa1bec5
 **Used by:**
 - [`exists_ellAdicCoeff_modShortExact`](../../Cohomology/Etale/EllAdicCohomology.lean/09-exists_ellAdicCoeff_modShortExact.md#frag-17381271) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 - [`HasFlatBaseChange.isBijective_of_isReductionMod`](21-HasFlatBaseChange.isBijective_of_isReductionMod.md#frag-204097de)
-- [`IsCompleteTorsionFree.bijective_one_sub_smul`](../Crystalline/DividedPowerEnvelope.lean/17-IsCompleteTorsionFree.bijective_one_sub_smul.md#frag-601d7e27) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 - [`bijective_pullₗ_toCrysBaseChange`](../Crystalline/ComparisonMap.lean/34-bijective_pulll_toCrysBaseChange.md#frag-a86d6d70) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`IsCompleteTorsionFree.bijective_one_sub_smul`](../Crystalline/DividedPowerEnvelope.lean/17-IsCompleteTorsionFree.bijective_one_sub_smul.md#frag-601d7e27) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 <!-- /frag:links -->
 
 <a id="frag-989b934d"></a>

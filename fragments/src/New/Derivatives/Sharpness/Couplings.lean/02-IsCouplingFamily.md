@@ -38,20 +38,20 @@ content_hash: a60b5fdd2069
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsCouplingFamily.norm_coeff_pairExponent`](21-IsCouplingFamily.norm_coeff_pairExponent.md#frag-2de38d86)
 - [`isCouplingFamily_of_isNearPair`](../Cases.lean/22-isCouplingFamily_of_isNearPair.md#frag-4724ff1d) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`leastValLE_partnerDegree_of_isCouplingFamily`](27-leastValLE_partnerDegree_of_isCouplingFamily.md#frag-5a1f2457)
-- [`IsCouplingFamily.isLowestTerm_pderiv_couplingSum`](12-IsCouplingFamily.isLowestTerm_pderiv_couplingSum.md#frag-a4cc9c43)
-- [`leastValLE_six_of_isCouplingFamily`](28-leastValLE_six_of_isCouplingFamily.md#frag-b581003d)
-- [`IsCouplingFamily.norm_coeff_powerDegree`](14-IsCouplingFamily.norm_coeff_powerDegree.md#frag-e5cf6320)
 - [`leastValLE_twelve_of_lt`](../Cases.lean/27-leastValLE_twelve_of_lt.md#frag-ff16919c) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`IsCouplingFamily.isLowestTerm_pderiv_couplingSum`](12-IsCouplingFamily.isLowestTerm_pderiv_couplingSum.md#frag-a4cc9c43)
+- [`IsCouplingFamily.norm_coeff_powerDegree`](14-IsCouplingFamily.norm_coeff_powerDegree.md#frag-e5cf6320)
+- [`IsCouplingFamily.norm_coeff_pairExponent`](21-IsCouplingFamily.norm_coeff_pairExponent.md#frag-2de38d86)
+- [`leastValLE_partnerDegree_of_isCouplingFamily`](27-leastValLE_partnerDegree_of_isCouplingFamily.md#frag-5a1f2457)
+- [`leastValLE_six_of_isCouplingFamily`](28-leastValLE_six_of_isCouplingFamily.md#frag-b581003d)
 <!-- /frag:links -->
 
 <a id="frag-923ae102"></a>
 ## 1 · `IsCouplingFamily` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=55e31d8fb681 noted=55e31d8fb681 -->

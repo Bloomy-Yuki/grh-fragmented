@@ -41,15 +41,15 @@ content_hash: 8edf8a335489
 **Used by:**
 - [`G.isClosedEmbedding_adeleMatrix`](../../../Adelic/Unitary/WeakApproximation.lean/02-G.isClosedEmbedding_adeleMatrix.md#frag-10f26107) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
 - [`continuous_baseChangeGf`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/09-continuous_baseChangeGf-and-3-more.md#frag-734679d8) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
-- [`isMulLeftInvariant_haar_inv`](../../../../New/Spanning/MainTerm/FillingLevel.lean/19-isMulLeftInvariant_haar_inv.md#frag-e4a1f71e) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 - [`measurableEmbedding_toFibers`](../../../../New/Spanning/Frames/FixedLines.lean/26-measurableEmbedding_toFibers.md#frag-f70ed5f3) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`isMulLeftInvariant_haar_inv`](../../../../New/Spanning/MainTerm/FillingLevel.lean/19-isMulLeftInvariant_haar_inv.md#frag-e4a1f71e) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-fce38e29"></a>
 ## 1 · `continuous_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d653fec73d74 noted=d653fec73d74 -->

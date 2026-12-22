@@ -41,15 +41,15 @@ content_hash: 595235f371b0
 
 **Used by:**
 - [`le_order_partnerPowerSum`](21-le_order_partnerPowerSum.md#frag-65fe3fe4)
-- [`exists_eq_single_of_residue_coeff_pderiv_ne_zero`](26-exists_eq_single_of_residue_coeff_pderiv_ne_zero.md#frag-cb704d9c)
 - [`residue_coeff_pderiv_couplingSum`](25-residue_coeff_pderiv_couplingSum.md#frag-d800967c)
+- [`exists_eq_single_of_residue_coeff_pderiv_ne_zero`](26-exists_eq_single_of_residue_coeff_pderiv_ne_zero.md#frag-cb704d9c)
 <!-- /frag:links -->
 
 <a id="frag-a7092792"></a>
 ## 1 · `exists_single_of_coeff_partnerPowerSum_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=81211ccd1b3e noted=81211ccd1b3e -->

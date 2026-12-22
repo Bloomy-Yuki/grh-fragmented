@@ -52,7 +52,7 @@ content_hash: 44cc97d60902
 ## 1 · `reindexGL_blockGL_mem_intGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8cba99bfe090 noted=8cba99bfe090 -->

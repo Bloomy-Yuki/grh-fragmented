@@ -54,7 +54,7 @@ content_hash: a3dcee2ef72e
 ## 1 · `kummer_conj_liftToFixedField` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=27a307852ea5 noted=27a307852ea5 -->

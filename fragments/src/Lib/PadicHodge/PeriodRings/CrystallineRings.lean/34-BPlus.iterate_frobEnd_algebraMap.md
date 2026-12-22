@@ -49,7 +49,7 @@ content_hash: 5ac29298fcb0
 ## 1 · `BPlus.iterate_frobEnd_algebraMap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e737195c62e6 noted=e737195c62e6 -->

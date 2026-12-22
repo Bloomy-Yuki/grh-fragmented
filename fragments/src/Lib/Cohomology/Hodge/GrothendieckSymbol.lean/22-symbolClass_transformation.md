@@ -48,15 +48,15 @@ content_hash: 51d7f0d182b3
 - [`grothendieckSymbol_transformation`](20-grothendieckSymbol_transformation.md#frag-f3f06fcc)
 
 **Used by:**
-- [`EtaleChart.symbolClass_eq_of_cutsOutLocus`](38-EtaleChart.symbolClass_eq_of_cutsOutLocus.md#frag-31bb6c7d)
 - [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-c90e86c7) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`EtaleChart.symbolClass_eq_of_cutsOutLocus`](38-EtaleChart.symbolClass_eq_of_cutsOutLocus.md#frag-31bb6c7d)
 <!-- /frag:links -->
 
 <a id="frag-7a9d2c90"></a>
 ## 1 · `symbolClass_transformation` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3f4d1c88bff3 noted=3f4d1c88bff3 -->

@@ -50,7 +50,7 @@ content_hash: ea5dec12a800
 ## 1 · `inv_mul_mem_partialCosets_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=606b3b8e41d5 noted=606b3b8e41d5 -->

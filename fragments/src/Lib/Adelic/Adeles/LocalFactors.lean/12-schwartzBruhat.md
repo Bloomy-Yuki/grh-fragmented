@@ -38,50 +38,50 @@ content_hash: 4b99d3db73fd
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`schwartzBruhat.mem_of_support_isPrimitiveMatrix`](../../../SiegelWeil/Tower/LineGaussSums.lean/05-schwartzBruhat.mem_of_support_isPrimitiveMatrix.md#frag-001f335c) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
-- [`slice_localDatum`](../../../Weil/MixedModel/Slices.lean/19-slice_localDatum.md#frag-05f25adc) · `src/Lib/Weil/MixedModel/Slices.lean`
-- [`exists_localDatum_adjointDatum_eq_smul`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/08-exists_localDatum_adjointDatum_eq_smul.md#frag-1509437e) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`sameSectionPairs.exists_linear_factor`](../../../../New/Determinant/Exchange/MatchingPartners.lean/22-sameSectionPairs.exists_linear_factor.md#frag-2cc39cba) · `src/New/Determinant/Exchange/MatchingPartners.lean`
-- [`thetaTerm_eq_and_centreCoeff_eq_zero`](../../../../New/Determinant/Exchange/LargeTriple.lean/09-thetaTerm_eq_and_centreCoeff_eq_zero.md#frag-3287a9b3) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`ReadsAt.isTargetBounded`](../../../Weil/DualPair/ThetaIntegrals.lean/20-ReadsAt.isTargetBounded.md#frag-3977c397) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
-- [`thetaTerm_localDatum_of_eq_stdDatum`](../../../../New/Determinant/Exchange/LargeTriple.lean/07-thetaTerm_localDatum_of_eq_stdDatum.md#frag-4d09bbe2) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`pairWeil_inv_localDatum`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/06-pairWeil_inv_localDatum.md#frag-4f432216) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
-- [`stdColDatum_mul_transpose_mem_schwartzBruhat`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/11-stdColDatum_mul_transpose_mem_schwartzBruhat.md#frag-5223d7f7) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`exists_linear_thetaLarge`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/12-exists_linear_thetaLarge.md#frag-56df9d00) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
-- [`_root_.Membership.mem.transpose_mem_schwartzBruhat`](../../../SiegelWeil/Tower/LineGaussSums.lean/04-_root_.Membership.mem.transpose_mem_schwartzBruhat.md#frag-58877313) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
-- [`thetaLarge_mul_of_mem_stdLevel`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/09-thetaLarge_mul_of_mem_stdLevel.md#frag-5a43fc06) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
-- [`ReadsAt.homSlice_localDatum`](../../../Weil/MixedModel/Slices.lean/26-ReadsAt.homSlice_localDatum.md#frag-60389355) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`schwartzBruhat.comp`](13-schwartzBruhat.comp.md#frag-f0a075dc)
 - [`schwartzBruhat.isLocallyConstant_curry`](15-schwartzBruhat.isLocallyConstant_curry.md#frag-68b3e92f)
-- [`theta_zeroTerm_stdColDatum_eq_zero`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/13-theta_zeroTerm_stdColDatum_eq_zero.md#frag-68e6eea6) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`exists_linear_thetaSmall`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/11-exists_linear_thetaSmall.md#frag-76e77f50) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
+- [`TestFunction`](../../TraceFormula/TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
+- [`IsEquivariantLift`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/11-IsEquivariantLift.md#frag-bf7369a3) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`integrable_theta_cone`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/08-integrable_theta_cone.md#frag-fa1b89e7) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`_root_.Membership.mem.transpose_mem_schwartzBruhat`](../../../SiegelWeil/Tower/LineGaussSums.lean/04-_root_.Membership.mem.transpose_mem_schwartzBruhat.md#frag-58877313) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`schwartzBruhat.mem_of_support_isPrimitiveMatrix`](../../../SiegelWeil/Tower/LineGaussSums.lean/05-schwartzBruhat.mem_of_support_isPrimitiveMatrix.md#frag-001f335c) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`stdColDatum_mem_schwartzBruhat`](../../../SiegelWeil/Tower/LineGaussSums.lean/10-stdColDatum_mem_schwartzBruhat.md#frag-f16eb05b) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`stdRowDatum_mem`](../../../SiegelWeil/Tower/LineGaussSums.lean/11-stdRowDatum_mem.md#frag-8926c0a3) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
-- [`exists_isEquivariantLift_eq_thetaLarge_sub_smul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/13-exists_isEquivariantLift_eq_thetaLarge_sub_smul.md#frag-8a14a7b9) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
-- [`thetaSmall_translate_mul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/08-thetaSmall_translate_mul.md#frag-8dce4068) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 - [`New.Exchange.map_shear_stdColDatum_eq`](../../../SiegelWeil/Tower/LineGaussSums.lean/12-New.Exchange.map_shear_stdColDatum_eq.md#frag-927fde53) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`ReadsAt.isSchwartzBruhat`](../../../Weil/DualPair/ThetaIntegrals.lean/13-ReadsAt.isSchwartzBruhat.md#frag-b981d5fc) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
-- [`exists_mul_thetaSmall_adjointDatum_eq_mul_integral`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/09-exists_mul_thetaSmall_adjointDatum_eq_mul_integral.md#frag-bbc8cf55) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`IsEquivariantLift`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/11-IsEquivariantLift.md#frag-bf7369a3) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`ReadsAt.pairWeil_localDatum_of_mem_stdLevel`](../../../Weil/DualPair/ThetaIntegrals.lean/17-ReadsAt.pairWeil_localDatum_of_mem_stdLevel.md#frag-c68a17a9) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
-- [`centreCoeff_thetaIntegral_localDatum_eq_zero`](../../../../New/Determinant/Exchange/LargeTriple.lean/08-centreCoeff_thetaIntegral_localDatum_eq_zero.md#frag-cc376250) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`thetaLarge_eq_smul_of_areMatched`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/10-thetaLarge_eq_smul_of_areMatched.md#frag-cee9a309) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`mem_sameSectionPairs_iff`](../../../../New/Determinant/Exchange/MatchingPartners.lean/13-mem_sameSectionPairs_iff.md#frag-d5691183) · `src/New/Determinant/Exchange/MatchingPartners.lean`
-- [`IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/10-IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing.md#frag-d98895cf) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`ReadsAt.isTargetBounded`](../../../Weil/DualPair/ThetaIntegrals.lean/20-ReadsAt.isTargetBounded.md#frag-3977c397) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`slice_localDatum`](../../../Weil/MixedModel/Slices.lean/19-slice_localDatum.md#frag-05f25adc) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`ReadsAt.homSlice_localDatum`](../../../Weil/MixedModel/Slices.lean/26-ReadsAt.homSlice_localDatum.md#frag-60389355) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`ReadsAt.pairWeil_localDatum_of_mem_supportedOn`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/05-ReadsAt.pairWeil_localDatum_of_mem_supportedOn.md#frag-df3f19b5) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
-- [`match_mem_of_stdColDatum`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/05-match_mem_of_stdColDatum.md#frag-e238c6fb) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`exists_finset_isPrimitiveMatrix_mul_inv_commonCosetRep`](../../../../New/Determinant/Exchange/MatchingPartners.lean/21-exists_finset_isPrimitiveMatrix_mul_inv_commonCosetRep.md#frag-e27260ac) · `src/New/Determinant/Exchange/MatchingPartners.lean`
-- [`hasIntegrableTerms_localDatum_of_eq_stdDatum`](../../../../New/Determinant/Exchange/LargeTriple.lean/06-hasIntegrableTerms_localDatum_of_eq_stdDatum.md#frag-ea578dd3) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`schwartzBruhat.comp`](13-schwartzBruhat.comp.md#frag-f0a075dc)
-- [`stdColDatum_mem_schwartzBruhat`](../../../SiegelWeil/Tower/LineGaussSums.lean/10-stdColDatum_mem_schwartzBruhat.md#frag-f16eb05b) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`pairWeil_inv_localDatum`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/06-pairWeil_inv_localDatum.md#frag-4f432216) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
+- [`thetaSmall_translate_mul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/08-thetaSmall_translate_mul.md#frag-8dce4068) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
+- [`thetaLarge_mul_of_mem_stdLevel`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/09-thetaLarge_mul_of_mem_stdLevel.md#frag-5a43fc06) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 - [`thetaSmall_mul_of_mem_stdLevel`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/10-thetaSmall_mul_of_mem_stdLevel.md#frag-f5b8998a) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
-- [`TestFunction`](../../TraceFormula/TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
-- [`integrable_theta_cone`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/08-integrable_theta_cone.md#frag-fa1b89e7) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`exists_linear_thetaSmall`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/11-exists_linear_thetaSmall.md#frag-76e77f50) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
+- [`exists_linear_thetaLarge`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/12-exists_linear_thetaLarge.md#frag-56df9d00) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
+- [`exists_isEquivariantLift_eq_thetaLarge_sub_smul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/13-exists_isEquivariantLift_eq_thetaLarge_sub_smul.md#frag-8a14a7b9) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
+- [`hasIntegrableTerms_localDatum_of_eq_stdDatum`](../../../../New/Determinant/Exchange/LargeTriple.lean/06-hasIntegrableTerms_localDatum_of_eq_stdDatum.md#frag-ea578dd3) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`thetaTerm_localDatum_of_eq_stdDatum`](../../../../New/Determinant/Exchange/LargeTriple.lean/07-thetaTerm_localDatum_of_eq_stdDatum.md#frag-4d09bbe2) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`centreCoeff_thetaIntegral_localDatum_eq_zero`](../../../../New/Determinant/Exchange/LargeTriple.lean/08-centreCoeff_thetaIntegral_localDatum_eq_zero.md#frag-cc376250) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`thetaTerm_eq_and_centreCoeff_eq_zero`](../../../../New/Determinant/Exchange/LargeTriple.lean/09-thetaTerm_eq_and_centreCoeff_eq_zero.md#frag-3287a9b3) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`mem_sameSectionPairs_iff`](../../../../New/Determinant/Exchange/MatchingPartners.lean/13-mem_sameSectionPairs_iff.md#frag-d5691183) · `src/New/Determinant/Exchange/MatchingPartners.lean`
+- [`exists_finset_isPrimitiveMatrix_mul_inv_commonCosetRep`](../../../../New/Determinant/Exchange/MatchingPartners.lean/21-exists_finset_isPrimitiveMatrix_mul_inv_commonCosetRep.md#frag-e27260ac) · `src/New/Determinant/Exchange/MatchingPartners.lean`
+- [`sameSectionPairs.exists_linear_factor`](../../../../New/Determinant/Exchange/MatchingPartners.lean/22-sameSectionPairs.exists_linear_factor.md#frag-2cc39cba) · `src/New/Determinant/Exchange/MatchingPartners.lean`
+- [`stdColDatum_mul_transpose_mem_schwartzBruhat`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/11-stdColDatum_mul_transpose_mem_schwartzBruhat.md#frag-5223d7f7) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`theta_zeroTerm_stdColDatum_eq_zero`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/13-theta_zeroTerm_stdColDatum_eq_zero.md#frag-68e6eea6) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`match_mem_of_stdColDatum`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/05-match_mem_of_stdColDatum.md#frag-e238c6fb) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/10-IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing.md#frag-d98895cf) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`exists_localDatum_adjointDatum_eq_smul`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/08-exists_localDatum_adjointDatum_eq_smul.md#frag-1509437e) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exists_mul_thetaSmall_adjointDatum_eq_mul_integral`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/09-exists_mul_thetaSmall_adjointDatum_eq_mul_integral.md#frag-bbc8cf55) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`thetaLarge_eq_smul_of_areMatched`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/10-thetaLarge_eq_smul_of_areMatched.md#frag-cee9a309) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-5b2db5bb"></a>
 ## 1 · `schwartzBruhat` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a92a7bdac783 noted=a92a7bdac783 -->

@@ -41,10 +41,10 @@ content_hash: 67c1487cdcdb
 - [`isUnit_transition`](28-transition_mul_transition-and-3-more.md#frag-b3793af1)
 
 **Used by:**
-- [`LineBundle.IsIsomorphic.trans`, `LineBundle.IsIsomorphic.symm`](40-LineBundle.IsIsomorphic.symm-and-1-more.md#frag-14919f2c)
+- [`LineBundle.IsIsomorphic.symm`, `LineBundle.IsIsomorphic.trans`](40-LineBundle.IsIsomorphic.symm-and-1-more.md#frag-5f7ca279)
 - [`Pic`](41-Pic.md#frag-1d6203b7)
-- [`LineBundle.picClass_mul_inv`](45-LineBundle.picClass_mul_assoc-and-3-more.md#frag-734c39f9)
 - [`LineBundle.picClass_eq_of_le`](44-LineBundle.picClass_eq_of_le.md#frag-ee282a1c)
+- [`LineBundle.picClass_mul_inv`](45-LineBundle.picClass_mul_assoc-and-3-more.md#frag-734c39f9)
 <!-- /frag:links -->
 
 <a id="frag-2bc2c9c4"></a>

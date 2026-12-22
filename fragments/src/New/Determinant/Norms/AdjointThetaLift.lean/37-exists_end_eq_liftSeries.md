@@ -48,8 +48,8 @@ content_hash: 4a1058b49230
 - [`hasSum_cosetTerm_of_eq_liftSeries`](36-hasSum_cosetTerm_of_eq_liftSeries.md#frag-98bd3940)
 
 **Used by:**
-- [`coe_rallisOperator_apply`](39-coe_rallisOperator_apply-and-2-more.md#frag-8999c237)
 - [`rallisOperator`](38-rallisOperator.md#frag-c798e34c)
+- [`coe_rallisOperator_apply`](39-coe_rallisOperator_apply-and-2-more.md#frag-8999c237)
 <!-- /frag:links -->
 
 <a id="frag-65a7ca2c"></a>

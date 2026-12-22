@@ -47,7 +47,7 @@ content_hash: 1866f8e9ce7a
 ## 1 · `of_mabs_eq_single_nnabs` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=edd5f2700324 noted=edd5f2700324 -->

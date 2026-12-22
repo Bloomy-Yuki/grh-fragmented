@@ -49,28 +49,28 @@ content_hash: d71a7c129d70
 - [`heisenbergRep_right_rho`](../../Construction/VacuumProjections.lean/02-heisenbergRep_left_rho-and-2-more.md#frag-ee952b41) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
-- [`Modulus.vacTranslate_eq_schrodingerOp_boxIndicator`](../../DualPair/Flip.lean/14-Modulus.vacTranslate_eq_schrodingerOp_boxIndicator.md#frag-1204986a) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](../ZeroTerm.lean/21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-1255ab3a) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`schrodingerOp_union`](21-schrodingerOp_union.md#frag-23658e76)
-- [`Space.boxProd_schrodingerOp`](20-Space.boxProd_schrodingerOp.md#frag-5c3935ac)
-- [`CoordChange.map_schrodingerOp`](17-CoordChange.map_schrodingerOp.md#frag-7f6dd11d)
-- [`omega_schrodingerOp`](23-omega_schrodingerOp.md#frag-a2ec0192)
-- [`map_schrodingerOp_of_map_vacElem`](../../DualPair/GaloisLaw.lean/16-map_schrodingerOp_of_map_vacElem.md#frag-af1577e6) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
-- [`doubleLiftGluing_eq_sum_schrodingerOpAt`](../../../../New/UpperBound/Objects/Columns.lean/26-doubleLiftGluing_eq_sum_schrodingerOpAt.md#frag-be15aa99) · `src/New/UpperBound/Objects/Columns.lean`
 - [`rho_star_idem_smul_projOn`](../../DualPair/Defs.lean/33-rho_star_idem_smul_projOn.md#frag-f051c13f) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Modulus.vacTranslate_eq_schrodingerOp_boxIndicator`](../../DualPair/Flip.lean/14-Modulus.vacTranslate_eq_schrodingerOp_boxIndicator.md#frag-1204986a) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`map_schrodingerOp_of_map_vacElem`](../../DualPair/GaloisLaw.lean/16-map_schrodingerOp_of_map_vacElem.md#frag-af1577e6) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
+- [`CoordChange.map_schrodingerOp`](17-CoordChange.map_schrodingerOp.md#frag-7f6dd11d)
+- [`Space.boxProd_schrodingerOp`](20-Space.boxProd_schrodingerOp.md#frag-5c3935ac)
+- [`schrodingerOp_union`](21-schrodingerOp_union.md#frag-23658e76)
+- [`omega_schrodingerOp`](23-omega_schrodingerOp.md#frag-a2ec0192)
+- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](../ZeroTerm.lean/21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-1255ab3a) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`DescentsVanish.of_schrodingerOp`](../../Periods/DescentVanishing.lean/04-DescentsVanish.of_schrodingerOp.md#frag-f4f7ecea) · `src/Lib/Weil/Periods/DescentVanishing.lean`
-- [`schrodingerOp_vacElem_of_isEmpty`](../../../SiegelWeil/Tower/FunctionalEquation.lean/10-schrodingerOp_vacElem_of_isEmpty.md#frag-0a7ed2e9) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
-- [`namedVector_det_fromCols_eq_boxProd`](../../../../New/Determinant/Exchange/LargeTriple.lean/17-namedVector_det_fromCols_eq_boxProd.md#frag-19ad6228) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`pairWeil_basicCosetRep_inv`](../../Unramified/HeckeTransfer.lean/14-pairWeil_basicCosetRep_inv.md#frag-251c9dfb) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`modDatum_factor`](../../DualPair/KernelLaws.lean/23-modDatum_factor.md#frag-2d14107b) · `src/Lib/Weil/DualPair/KernelLaws.lean`
-- [`Space.omega_schrodingerOp_of_mem`](../../DualPair/FiniteAction.lean/12-Space.omega_schrodingerOp_of_mem.md#frag-30700888) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`omega_schrodingerOp_of_mem_supportedOn`](24-omega_schrodingerOp_of_mem_supportedOn.md#frag-4ff65f26)
-- [`namedVector_det_star_eq_vacElem`](../../../../New/Determinant/Exchange/LargeTriple.lean/18-namedVector_det_star_eq_vacElem.md#frag-5b578b1e) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`doubleLiftGluing_eq_sum_schrodingerOpAt`](../../../../New/UpperBound/Objects/Columns.lean/26-doubleLiftGluing_eq_sum_schrodingerOpAt.md#frag-be15aa99) · `src/New/UpperBound/Objects/Columns.lean`
 - [`New.SiegelWeil.exists_zeroTerm_transferPoint_eq`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/36-New.SiegelWeil.exists_zeroTerm_transferPoint_eq.md#frag-6a91f151) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`exists_mul_stdClassSum_eq_carrierForm`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/08-exists_mul_stdClassSum_eq_carrierForm.md#frag-71767cbb) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`schrodingerOp_vacElem_of_isEmpty`](../../../SiegelWeil/Tower/FunctionalEquation.lean/10-schrodingerOp_vacElem_of_isEmpty.md#frag-0a7ed2e9) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
+- [`Space.omega_schrodingerOp_of_mem`](../../DualPair/FiniteAction.lean/12-Space.omega_schrodingerOp_of_mem.md#frag-30700888) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`modDatum_factor`](../../DualPair/KernelLaws.lean/23-modDatum_factor.md#frag-2d14107b) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`modKernel_reindex`](../../DualPair/KernelLaws.lean/25-modKernel_reindex.md#frag-7b950482) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`omega_schrodingerOp_of_mem_supportedOn`](24-omega_schrodingerOp_of_mem_supportedOn.md#frag-4ff65f26)
 - [`pairWeil_transposeGL_basicCosetRep`](../../Unramified/HeckeTransfer.lean/13-pairWeil_transposeGL_basicCosetRep.md#frag-7dd6300b) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`pairWeil_basicCosetRep_inv`](../../Unramified/HeckeTransfer.lean/14-pairWeil_basicCosetRep_inv.md#frag-251c9dfb) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`modKernel_one_of_isEmpty`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/28-modKernel_one_of_isEmpty.md#frag-df26c118) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`namedVector_det_fromCols_eq_boxProd`](../../../../New/Determinant/Exchange/LargeTriple.lean/17-namedVector_det_fromCols_eq_boxProd.md#frag-19ad6228) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`namedVector_det_star_eq_vacElem`](../../../../New/Determinant/Exchange/LargeTriple.lean/18-namedVector_det_star_eq_vacElem.md#frag-5b578b1e) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`exists_mul_stdClassSum_eq_carrierForm`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/08-exists_mul_stdClassSum_eq_carrierForm.md#frag-71767cbb) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-02be2fb2"></a>

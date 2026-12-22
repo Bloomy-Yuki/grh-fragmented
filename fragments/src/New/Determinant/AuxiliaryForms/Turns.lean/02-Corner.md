@@ -40,19 +40,19 @@ content_hash: 492bac72b630
 - [`GridNode`, `NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
-- [`oldColumn_oldTuple`](06-oldColumn_oldTuple-and-9-more.md#frag-14ba63d1)
-- [`exists_transfersPeriods_off_diagonal`](36-exists_transfersPeriods_off_diagonal.md#frag-1d587efe)
-- [`sum_formMap_eq_of_squareLaw`](35-sum_formMap_eq_of_squareLaw.md#frag-41cf6b76)
-- [`innerCorner`](32-innerCorner.md#frag-962b5e71)
 - [`diagonalCorner`](../DiagonalTurns.lean/11-diagonalCorner.md#frag-c126c588) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`oldEdges`](03-oldEdges-and-2-more.md#frag-e05b220a)
+- [`oldColumn_oldTuple`](06-oldColumn_oldTuple-and-9-more.md#frag-14ba63d1)
+- [`innerCorner`](32-innerCorner.md#frag-962b5e71)
+- [`sum_formMap_eq_of_squareLaw`](35-sum_formMap_eq_of_squareLaw.md#frag-41cf6b76)
+- [`exists_transfersPeriods_off_diagonal`](36-exists_transfersPeriods_off_diagonal.md#frag-1d587efe)
 <!-- /frag:links -->
 
 <a id="frag-3a539caa"></a>
 ## 1 · `Corner` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ca7c10051863 noted=ca7c10051863 -->

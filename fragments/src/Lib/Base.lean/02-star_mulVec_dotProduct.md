@@ -38,47 +38,47 @@ content_hash: d75250dd5d41
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`CharsAgree.leadingMinor_ne_zero`](../../New/Spanning/Unfolding/Climbing.lean/59-CharsAgree.leadingMinor_ne_zero.md#frag-092292f5) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`parseval_heisenbergMeasure_le`](../../New/Spanning/Frames/QuadricPlancherel.lean/11-parseval_heisenbergMeasure_le.md#frag-0a897108) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
-- [`IntegralPlace.ae_normFiberMeasure_dotProduct_eq`](../../New/Spanning/Frames/FiberMeasures.lean/14-IntegralPlace.ae_normFiberMeasure_dotProduct_eq.md#frag-0dd72183) · `src/New/Spanning/Frames/FiberMeasures.lean`
-- [`mem_comap_iff_forall_dot_eq_zero`](../SiegelWeil/Formula/LagrangianZeroTerms.lean/17-mem_comap_iff_forall_dot_eq_zero.md#frag-1241c7b9) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`integral_gauss`](../General/Analysis/GaussianIntegral.lean/13-integral_gauss.md#frag-16ddccd3) · `src/Lib/General/Analysis/GaussianIntegral.lean`
-- [`weylNormSq_schur_le`](../GLn/SchurModule/SchurNorm.lean/08-weylNormSq_schur_le.md#frag-17c73368) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
-- [`stdForm_vecAtPoint`](../Adelic/Unitary/RationalPoints.lean/09-stdForm_vecAtPoint.md#frag-1857e15a) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
-- [`forall_colSpan_dot_eq_zero_iff`](../SiegelWeil/Formula/LagrangianZeroTerms.lean/04-forall_colSpan_dot_eq_zero_iff.md#frag-19aa2bc8) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`adelicHeisenberg`](../Weil/Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
-- [`IsDisintegration.map`](../General/Measure/QuadricDisintegration.lean/27-IsDisintegration.map.md#frag-24be5d53) · `src/Lib/General/Measure/QuadricDisintegration.lean`
-- [`weylNormSq_cartanProduct`](../GLn/Dual.lean/34-weylNormSq_cartanProduct.md#frag-37e39c62) · `src/Lib/GLn/Dual.lean`
-- [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../Weil/MixedModel/Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
-- [`det_conjTranspose_mul_linkForm_mul_ne_zero`](../../New/Spanning/RemainingTerms/Gain.lean/14-det_conjTranspose_mul_linkForm_mul_ne_zero.md#frag-45dcde41) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`IsCommonBound.depth_le`](../../New/Spanning/Frames/Depth.lean/08-IsCommonBound.depth_le.md#frag-5253a76a) · `src/New/Spanning/Frames/Depth.lean`
 - [`firstMinimum_le_norm_of_inner_int`](../Adelic/Reduction/FirstMinimumShortBases.lean/35-firstMinimum_le_norm_of_inner_int.md#frag-580648d2) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
-- [`isDualFamily_beta_sq`](../Weil/Construction/AdelicRepresentation.lean/27-isDualFamily_beta_sq.md#frag-657f1da3) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`exists_isDualPairing_of_isHCParam`](../GLn/Dual.lean/41-exists_isDualPairing_of_isHCParam.md#frag-66febdd1) · `src/Lib/GLn/Dual.lean`
-- [`beta_eq_coords`](../Weil/MixedModel/RealTheta.lean/14-beta_eq_coords.md#frag-6b774123) · `src/Lib/Weil/MixedModel/RealTheta.lean`
-- [`star_smul_orthonormalPart_dotProduct`](../../New/Spanning/Frames/Depth.lean/25-star_smul_orthonormalPart_dotProduct.md#frag-6c4f3c98) · `src/New/Spanning/Frames/Depth.lean`
-- [`leFibreMeasure_floorQuadric`](../DiscreteSeries/Bruhat/FloorFibre.lean/12-leFibreMeasure_floorQuadric.md#frag-6f6e88ac) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
-- [`realMultiplier_mul_integral_eq_one`](../Weil/Fock/Basic.lean/20-realMultiplier_mul_integral_eq_one.md#frag-6fb48806) · `src/Lib/Weil/Fock/Basic.lean`
-- [`IntegralPlace.exists_measure_floorGroup_top`](../../New/Spanning/Frames/StandardLevel.lean/17-IntegralPlace.exists_measure_floorGroup_top.md#frag-7685be68) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`star_framePoint_dotProduct`](../SiegelWeil/Tower/TestVector.lean/11-star_framePoint_dotProduct.md#frag-7de6f6d4) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
-- [`fourierSqNormLe_floorQuadricMeasure`](../../New/Spanning/Frames/QuadricPlancherel.lean/05-fourierSqNormLe_floorQuadricMeasure.md#frag-928b2325) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
-- [`isotropic_span_rankOneMaps`](../Weil/DualPair/KernelDecay.lean/08-isotropic_span_rankOneMaps.md#frag-94212281) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`star_dot_finFrameVector`](../Weil/MixedModel/ZeroTerm.lean/15-star_dot_finFrameVector.md#frag-ab6ebede) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`slice_integrated`](../Weil/MixedModel/Slices.lean/08-slice_integrated.md#frag-abfb1a7b) · `src/Lib/Weil/MixedModel/Slices.lean`
-- [`form_vectorOfLastEntry`](../../New/Spanning/Frames/StandardLevel.lean/03-form_vectorOfLastEntry.md#frag-b0119ccd) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`stdForm_vecAtPoint`](../Adelic/Unitary/RationalPoints.lean/09-stdForm_vecAtPoint.md#frag-1857e15a) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`star_dotProduct_mulVec_comm`](../Adelic/Witt/WittTheorem.lean/03-star_dotProduct_mulVec_comm.md#frag-b2039605) · `src/Lib/Adelic/Witt/WittTheorem.lean`
-- [`IsAdapted.omega_projReal_of_isMixedLaw`](../Weil/MixedModel/RealTheta.lean/17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-bb37be17) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`leFibreMeasure_floorQuadric`](../DiscreteSeries/Bruhat/FloorFibre.lean/12-leFibreMeasure_floorQuadric.md#frag-6f6e88ac) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
+- [`weylNormSq_cartanProduct`](../GLn/Dual.lean/34-weylNormSq_cartanProduct.md#frag-37e39c62) · `src/Lib/GLn/Dual.lean`
+- [`exists_isDualPairing_of_isHCParam`](../GLn/Dual.lean/41-exists_isDualPairing_of_isHCParam.md#frag-66febdd1) · `src/Lib/GLn/Dual.lean`
+- [`weylNormSq_schur_le`](../GLn/SchurModule/SchurNorm.lean/08-weylNormSq_schur_le.md#frag-17c73368) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
+- [`integral_gauss`](../General/Analysis/GaussianIntegral.lean/13-integral_gauss.md#frag-16ddccd3) · `src/Lib/General/Analysis/GaussianIntegral.lean`
+- [`IsDisintegration.map`](../General/Measure/QuadricDisintegration.lean/27-IsDisintegration.map.md#frag-24be5d53) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`fourierChar_polarisationForm`](../Shimura/ThetaModuli/PELThetaTori.lean/16-fourierChar_polarisationForm.md#frag-d1541e5a) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`exists_fourierChar_riemannForm_eq_ψf_xiForm`](../Shimura/Uniformisation/ModelExists.lean/02-exists_fourierChar_riemannForm_eq_-f_xiForm.md#frag-d45b0b98) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`forall_colSpan_dot_eq_zero_iff`](../SiegelWeil/Formula/LagrangianZeroTerms.lean/04-forall_colSpan_dot_eq_zero_iff.md#frag-19aa2bc8) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`mem_comap_iff_forall_dot_eq_zero`](../SiegelWeil/Formula/LagrangianZeroTerms.lean/17-mem_comap_iff_forall_dot_eq_zero.md#frag-1241c7b9) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`star_framePoint_dotProduct`](../SiegelWeil/Tower/TestVector.lean/11-star_framePoint_dotProduct.md#frag-7de6f6d4) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`isDualFamily_beta_sq`](../Weil/Construction/AdelicRepresentation.lean/27-isDualFamily_beta_sq.md#frag-657f1da3) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`adelicHeisenberg`](../Weil/Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`isotropic_span_rankOneMaps`](../Weil/DualPair/KernelDecay.lean/08-isotropic_span_rankOneMaps.md#frag-94212281) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`realMultiplier_mul_integral_eq_one`](../Weil/Fock/Basic.lean/20-realMultiplier_mul_integral_eq_one.md#frag-6fb48806) · `src/Lib/Weil/Fock/Basic.lean`
+- [`beta_eq_coords`](../Weil/MixedModel/RealTheta.lean/14-beta_eq_coords.md#frag-6b774123) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`IsAdapted.omega_projReal_of_isMixedLaw`](../Weil/MixedModel/RealTheta.lean/17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-bb37be17) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../Weil/MixedModel/Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`slice_integrated`](../Weil/MixedModel/Slices.lean/08-slice_integrated.md#frag-abfb1a7b) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`star_dot_finFrameVector`](../Weil/MixedModel/ZeroTerm.lean/15-star_dot_finFrameVector.md#frag-ab6ebede) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`exists_hasPosMellinTransform_mulVec_eq_smul`](../../New/Determinant/Exchange/ConeImage.lean/14-exists_hasPosMellinTransform_mulVec_eq_smul.md#frag-f3d4c8da) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`IsCommonBound.depth_le`](../../New/Spanning/Frames/Depth.lean/08-IsCommonBound.depth_le.md#frag-5253a76a) · `src/New/Spanning/Frames/Depth.lean`
+- [`star_smul_orthonormalPart_dotProduct`](../../New/Spanning/Frames/Depth.lean/25-star_smul_orthonormalPart_dotProduct.md#frag-6c4f3c98) · `src/New/Spanning/Frames/Depth.lean`
+- [`IntegralPlace.ae_normFiberMeasure_dotProduct_eq`](../../New/Spanning/Frames/FiberMeasures.lean/14-IntegralPlace.ae_normFiberMeasure_dotProduct_eq.md#frag-0dd72183) · `src/New/Spanning/Frames/FiberMeasures.lean`
 - [`inclMatrix_mulVec_flatChart_eq_heisenbergElem_mulVec`](../../New/Spanning/Frames/Levels.lean/12-inclMatrix_mulVec_flatChart_eq_heisenbergElem_mulVec.md#frag-fe501cc1) · `src/New/Spanning/Frames/Levels.lean`
+- [`fourierSqNormLe_floorQuadricMeasure`](../../New/Spanning/Frames/QuadricPlancherel.lean/05-fourierSqNormLe_floorQuadricMeasure.md#frag-928b2325) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
+- [`parseval_heisenbergMeasure_le`](../../New/Spanning/Frames/QuadricPlancherel.lean/11-parseval_heisenbergMeasure_le.md#frag-0a897108) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
+- [`form_vectorOfLastEntry`](../../New/Spanning/Frames/StandardLevel.lean/03-form_vectorOfLastEntry.md#frag-b0119ccd) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`IntegralPlace.exists_measure_floorGroup_top`](../../New/Spanning/Frames/StandardLevel.lean/17-IntegralPlace.exists_measure_floorGroup_top.md#frag-7685be68) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`det_conjTranspose_mul_linkForm_mul_ne_zero`](../../New/Spanning/RemainingTerms/Gain.lean/14-det_conjTranspose_mul_linkForm_mul_ne_zero.md#frag-45dcde41) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`CharsAgree.leadingMinor_ne_zero`](../../New/Spanning/Unfolding/Climbing.lean/59-CharsAgree.leadingMinor_ne_zero.md#frag-092292f5) · `src/New/Spanning/Unfolding/Climbing.lean`
 <!-- /frag:links -->
 
 <a id="frag-82ece36d"></a>
 ## 1 · `star_mulVec_dotProduct` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1ea7f7e99442 noted=1ea7f7e99442 -->

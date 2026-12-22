@@ -35,16 +35,18 @@ content_hash: 5667d400fd10
 <!-- frag:links -->
 **Source:** [`src/New/UpperBound/Objects/Rows.lean` L2–41](../../../../../../src/New/UpperBound/Objects/Rows.lean#L2-L41) · **File overview:** [Rows.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Weil/Seesaw.lean`](../../../../Lib/Weil/Seesaw.lean/README.md)
+- [`src/New/UpperBound/Objects/AuxiliaryPair.lean`](../AuxiliaryPair.lean/README.md)
+- [`src/New/UpperBound/Objects/Columns.lean`](../Columns.lean/README.md)
+- [`src/New/UpperBound/Objects/Parameters.lean`](../Parameters.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-19057377"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6a3cb710e80a noted=6a3cb710e80a -->
@@ -58,10 +60,7 @@ import New.UpperBound.Objects.Parameters
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-accf00cb"></a>

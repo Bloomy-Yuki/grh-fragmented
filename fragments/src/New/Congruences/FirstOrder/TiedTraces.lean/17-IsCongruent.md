@@ -49,7 +49,7 @@ content_hash: 6a38b8cb8f84
 ## 1 · `IsCongruent` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e9f9d9744b22 noted=e9f9d9744b22 -->

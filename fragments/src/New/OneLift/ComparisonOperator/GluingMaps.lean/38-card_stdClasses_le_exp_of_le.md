@@ -49,15 +49,15 @@ content_hash: 04fdc76db6b3
 - [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
 
 **Used by:**
-- [`normSqAt_glue_le`](43-normSqAt_glue_le.md#frag-0acd3f44)
 - [`M_pow_denominatorExponent_sq_mul_le_exp`](40-M_pow_denominatorExponent_sq_mul_le_exp.md#frag-bf902ec7)
+- [`normSqAt_glue_le`](43-normSqAt_glue_le.md#frag-0acd3f44)
 <!-- /frag:links -->
 
 <a id="frag-5850af88"></a>
 ## 1 · `card_stdClasses_le_exp_of_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=af12b77495a3 noted=af12b77495a3 -->

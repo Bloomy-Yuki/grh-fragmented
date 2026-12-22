@@ -41,9 +41,9 @@ content_hash: 039b08527daa
 - [`det_eq_one_of_unitriangular`](../../../General/Groups/BesselGroups.lean/14-det_eq_one_of_unitriangular.md#frag-223aa65f) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`mem_proIwahori`](18-mem_proIwahori.md#frag-228138fb)
-- [`exists_proIwahori_coe_eq`](17-exists_proIwahori_coe_eq.md#frag-2947a4a2)
 - [`exists_coboundary_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/03-exists_coboundary_proIwahori.md#frag-a3230380) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`exists_proIwahori_coe_eq`](17-exists_proIwahori_coe_eq.md#frag-2947a4a2)
+- [`mem_proIwahori`](18-mem_proIwahori.md#frag-228138fb)
 <!-- /frag:links -->
 
 <a id="frag-ff1775e6"></a>

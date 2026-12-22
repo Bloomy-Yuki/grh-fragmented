@@ -38,7 +38,7 @@
 | 26 | [`linkVectorPairs_mul_linkMetric_mul`](26-linkVectorPairs_mul_linkMetric_mul.md) | lemma | 480–493 | — | — | ⬜ | *not described yet* |
 | 27 | [`gram_linkVectorPairs`](27-gram_linkVectorPairs.md) | lemma | 496–509 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Data.lean](../Data.lean/README.md) · [TermStructure.lean](../../Unfolding/TermStructure.lean/README.md)
+**Uses files:** [`src/New/Spanning/RemainingTerms/Data.lean`](../Data.lean/README.md) · [`src/New/Spanning/Unfolding/TermStructure.lean`](../../Unfolding/TermStructure.lean/README.md)
 
-**Used by files:** [Cut.lean](../Cut.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/Cut.lean`](../Cut.lean/README.md)
 <!-- /frag:index -->

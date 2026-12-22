@@ -50,19 +50,19 @@ content_hash: c8d82f3635b7
 - [`residueLineStabilizer`](../OnePrime.lean/19-residueLineStabilizer.md#frag-e2df1542) · `src/New/Congruences/FirstOrder/OnePrime.lean`
 
 **Used by:**
-- [`tameTrace_smul_eq_diamond_sub_one`](24-tameTrace_smul_eq_diamond_sub_one.md#frag-0bac9935)
-- [`mem_parahoricEigenspace_det`](12-mem_parahoricEigenspace_det.md#frag-0f790e4e)
-- [`weightedSum_indDet_mul_tameTrace`](27-weightedSum_indDet_mul_tameTrace.md#frag-222f4006)
 - [`exists_mul_traceElement_tameGenerator_eq_frob`](../AuxiliaryPrimeTie.lean/05-exists_mul_traceElement_tameGenerator_eq_frob.md#frag-64820d73) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`weightedSum_indLine_mem_levelSpace`](29-weightedSum_indLine_mem_levelSpace.md#frag-0ca4e89c)
-- [`heckeAction_mul_norm_mul_eq_zero`](33-heckeAction_mul_norm_mul_eq_zero.md#frag-12648ab3)
+- [`mem_parahoricEigenspace_det`](12-mem_parahoricEigenspace_det.md#frag-e1fa5341)
+- [`tameTrace_smul_eq_diamond_sub_one`](24-tameTrace_smul_eq_diamond_sub_one.md#frag-0bac9935)
+- [`weightedSum_indDet_mul_tameTrace`](27-weightedSum_indDet_mul_tameTrace.md#frag-222f4006)
 - [`localFormRep_apply_eq_lineRep`](09-localFormRep_apply_eq_lineRep.md#frag-2d4650b1)
-- [`tameTrace_smul_eq_aevalHecke`](26-tameTrace_smul_eq_aevalHecke.md#frag-5a139a95)
 - [`mem_levelSpace_proIwahori`](10-mem_levelSpace_proIwahori.md#frag-69b98946)
-- [`lineRep_mul_eq_self`](32-lineRep_mul_eq_self.md#frag-70f48244)
 - [`mem_parahoricEigenspace_line`](11-mem_parahoricEigenspace_line.md#frag-759e1a31)
-- [`exists_aevalHecke_weightedSum`](30-exists_aevalHecke_weightedSum.md#frag-b23ccbb8)
-- [`map_aevalHecke_valMinAbs_mul_tameTrace`](31-map_aevalHecke_valMinAbs_mul_tameTrace.md#frag-eeefef14)
+- [`tameTrace_smul_eq_aevalHecke`](26-tameTrace_smul_eq_aevalHecke.md#frag-5a139a95)
+- [`weightedSum_indLine_mem_levelSpace`](29-weightedSum_indLine_mem_levelSpace.md#frag-0ca4e89c)
+- [`exists_aevalHecke_weightedSum`](30-exists_aevalHecke_weightedSum.md#frag-d088c74f)
+- [`map_aevalHecke_valMinAbs_mul_tameTrace`](31-map_aevalHecke_valMinAbs_mul_tameTrace.md#frag-ff81e6af)
+- [`lineRep_mul_eq_self`](32-lineRep_mul_eq_self.md#frag-70f48244)
+- [`heckeAction_mul_norm_mul_eq_zero`](33-heckeAction_mul_norm_mul_eq_zero.md#frag-12648ab3)
 <!-- /frag:links -->
 
 <a id="frag-770d34e6"></a>

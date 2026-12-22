@@ -35,16 +35,18 @@ content_hash: cb0bb3104f3d
 <!-- frag:links -->
 **Source:** [`src/Lib/Weil/Fock/Basic.lean` L2–68](../../../../../../src/Lib/Weil/Fock/Basic.lean#L2-L68) · **File overview:** [Basic.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/LinearAlgebra/HermitianMatrices.lean`](../../../General/LinearAlgebra/HermitianMatrices.lean/README.md)
+- [`src/Lib/General/Measure/HaarModulus.lean`](../../../General/Measure/HaarModulus.lean/README.md)
+- [`src/Lib/General/Measure/IntegralOperators.lean`](../../../General/Measure/IntegralOperators.lean/README.md)
+- [`src/Lib/Weil/Construction/WeilOperators.lean`](../../Construction/WeilOperators.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-7dad5449"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=45868843995f noted=45868843995f -->
@@ -58,10 +60,7 @@ import Lib.Weil.Construction.WeilOperators
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-ce0092ef"></a>

@@ -45,34 +45,34 @@ content_hash: 7c8e5d88f943
 - [`exists_isAdapted_and_frame_eq`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/53-exists_isAdapted_and_frame_eq.md#frag-d5591d9d) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
-- [`zeroTermFin_finHeisenbergOp_finFrameVector`](08-zeroTermFin_finHeisenbergOp_finFrameVector.md#frag-0c4431f7)
-- [`zeroTermFin_omega`](05-zeroTermFin_omega.md#frag-0c8ed5b0)
-- [`exists_sub_orthogonal_of_zeroTermFin_ne_zero`](09-exists_sub_orthogonal_of_zeroTermFin_ne_zero.md#frag-27c07f97)
-- [`zeroTermFin_finHeisenbergOp_stringMap_ne_zero`](../Frequency.lean/07-zeroTermFin_finHeisenbergOp_stringMap_ne_zero.md#frag-2b655f9c) · `src/New/UpperBound/Seesaw/Frequency.lean`
-- [`finEval`](47-finEval.md#frag-2ebf26c9)
-- [`zeroTermFin_vacElem_ne_zero`](18-zeroTermFin_vacElem_ne_zero.md#frag-3f3585e2)
-- [`exists_zeroTermFin_ne_zero`](04-exists_zeroTermFin_ne_zero.md#frag-43ccb26e)
-- [`exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap`](../Frequency.lean/09-exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap.md#frag-47e5dfc5) · `src/New/UpperBound/Seesaw/Frequency.lean`
 - [`exists_finEval_finHeisenbergOp_vacElem`](../AdmissibleEvaluation.lean/22-exists_finEval_finHeisenbergOp_vacElem.md#frag-4f045daa) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`exists_zeroTermFin_splitting_vacElem_eq_sum`](../AdmissibleEvaluation.lean/23-exists_zeroTermFin_splitting_vacElem_eq_sum.md#frag-66a488d0) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`isAdmissibleEval_finEval`](../AdmissibleEvaluation.lean/24-isAdmissibleEval_finEval.md#frag-f1a1e662) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`zeroTermFin_eq`](03-zeroTermFin_eq.md#frag-ea563af2)
+- [`exists_zeroTermFin_ne_zero`](04-exists_zeroTermFin_ne_zero.md#frag-43ccb26e)
+- [`zeroTermFin_omega`](05-zeroTermFin_omega.md#frag-0c8ed5b0)
 - [`zeroTermFin_mem_finitePart`](06-zeroTermFin_mem_finitePart.md#frag-58436383)
 - [`exists_zeroTerm_rho_integrated_eq`](07-exists_zeroTerm_rho_integrated_eq.md#frag-60df56a4)
-- [`exists_zeroTermFin_finHeisenbergOp_eq_smul`](31-exists_zeroTermFin_finHeisenbergOp_eq_smul.md#frag-614de069)
-- [`exists_zeroTermFin_splitting_vacElem_eq_sum`](../AdmissibleEvaluation.lean/23-exists_zeroTermFin_splitting_vacElem_eq_sum.md#frag-66a488d0) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`arrowTensor_finEval`](48-arrowTensor_finEval.md#frag-863badc8)
-- [`exists_zeroTermFin_vacElem_eq_sum`](30-exists_zeroTermFin_vacElem_eq_sum.md#frag-965bc972)
+- [`zeroTermFin_finHeisenbergOp_finFrameVector`](08-zeroTermFin_finHeisenbergOp_finFrameVector.md#frag-0c4431f7)
+- [`exists_sub_orthogonal_of_zeroTermFin_ne_zero`](09-exists_sub_orthogonal_of_zeroTermFin_ne_zero.md#frag-3627561a)
 - [`exists_eq_add_of_zeroTermFin_ne_zero`](15-exists_eq_add_of_zeroTermFin_ne_zero.md#frag-9bd3a299)
-- [`finHeisenbergOp_zeroTermFin_vacElem`](19-finHeisenbergOp_zeroTermFin_vacElem.md#frag-e63d24a6)
-- [`zeroTermFin_eq`](03-zeroTermFin_eq.md#frag-ea563af2)
-- [`finEval_arrowProduct_equivariant`](51-finEval_arrowProduct_equivariant.md#frag-ecccfaf8)
 - [`exists_zeroTermFin_finHeisenbergOp_add`](17-exists_zeroTermFin_finHeisenbergOp_add.md#frag-eff2842c)
-- [`isAdmissibleEval_finEval`](../AdmissibleEvaluation.lean/24-isAdmissibleEval_finEval.md#frag-f1a1e662) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`zeroTermFin_vacElem_ne_zero`](18-zeroTermFin_vacElem_ne_zero.md#frag-3f3585e2)
+- [`finHeisenbergOp_zeroTermFin_vacElem`](19-finHeisenbergOp_zeroTermFin_vacElem.md#frag-e63d24a6)
+- [`exists_zeroTermFin_vacElem_eq_sum`](30-exists_zeroTermFin_vacElem_eq_sum.md#frag-965bc972)
+- [`exists_zeroTermFin_finHeisenbergOp_eq_smul`](31-exists_zeroTermFin_finHeisenbergOp_eq_smul.md#frag-8b97e3bd)
+- [`finEval`](47-finEval.md#frag-2ebf26c9)
+- [`arrowTensor_finEval`](48-arrowTensor_finEval.md#frag-863badc8)
+- [`finEval_arrowProduct_equivariant`](51-finEval_arrowProduct_equivariant.md#frag-ecccfaf8)
+- [`zeroTermFin_finHeisenbergOp_stringMap_ne_zero`](../Frequency.lean/07-zeroTermFin_finHeisenbergOp_stringMap_ne_zero.md#frag-a36e97aa) · `src/New/UpperBound/Seesaw/Frequency.lean`
+- [`exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap`](../Frequency.lean/09-exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap.md#frag-47e5dfc5) · `src/New/UpperBound/Seesaw/Frequency.lean`
 <!-- /frag:links -->
 
 <a id="frag-013618af"></a>
 ## 1 · `zeroTermFin` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f749d86f67a6 noted=f749d86f67a6 -->

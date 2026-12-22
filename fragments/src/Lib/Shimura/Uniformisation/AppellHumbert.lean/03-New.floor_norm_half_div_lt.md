@@ -46,7 +46,7 @@ content_hash: 883a1f548bce
 ## 1 · `New.floor_norm_half_div_lt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7886e0d08bef noted=7886e0d08bef -->

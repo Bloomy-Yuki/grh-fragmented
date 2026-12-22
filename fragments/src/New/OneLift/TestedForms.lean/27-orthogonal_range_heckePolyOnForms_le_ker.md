@@ -51,7 +51,7 @@ content_hash: a74798c36ca5
 ## 1 · `orthogonal_range_heckePolyOnForms_le_ker` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6111806565dc noted=6111806565dc -->

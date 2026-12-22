@@ -45,8 +45,8 @@ content_hash: 85ea9391fe45
 - [`cutGL`](../../../General/LinearAlgebra/IntegralLattices.lean/08-cutGL.md#frag-ed70c3ae) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`closurePart_radicalCentre`](13-closurePart_radicalCentre.md#frag-84e5b4f0)
 - [`closurePart_radicalElement`](12-closurePart_radicalElement.md#frag-e85c6e48)
+- [`closurePart_radicalCentre`](13-closurePart_radicalCentre.md#frag-84e5b4f0)
 - [`blockPeriod_eq_of_frameChar_eq`](../../../Weil/Periods/DescentVanishing.lean/36-blockPeriod_eq_of_frameChar_eq.md#frag-ee9c5c35) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: 85ea9391fe45
 ## 1 · `adeleMatrix_closurePart` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=11b3f086466c noted=11b3f086466c -->

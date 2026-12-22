@@ -44,16 +44,16 @@ content_hash: 22dd9361abef
 - [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058) · `src/New/UpperBound/Objects/Columns.lean`
 
 **Used by:**
-- [`doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain`](15-doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain.md#frag-4f5f822f)
-- [`norm_gluedFactor_le`](13-norm_gluedFactor_le.md#frag-bc3fd2a3)
+- [`norm_gluedFactor_le`](13-norm_gluedFactor_le.md#frag-c2caf280)
 - [`liftInPairs_gluedDoubleLiftDatum`](14-liftInPairs_gluedDoubleLiftDatum.md#frag-e62560e9)
+- [`doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain`](15-doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain.md#frag-4f5f822f)
 <!-- /frag:links -->
 
 <a id="frag-bdb672f8"></a>
 ## 1 · `gluedFactor` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1ce568c83dc4 noted=1ce568c83dc4 -->

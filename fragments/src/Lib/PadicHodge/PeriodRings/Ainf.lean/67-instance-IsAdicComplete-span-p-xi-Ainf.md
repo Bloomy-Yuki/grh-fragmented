@@ -49,7 +49,7 @@ content_hash: de724413ccb4
 ## 1 · `instance : IsAdicComplete (span {↑p, xi}) Ainf` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7b289d98d408 noted=7b289d98d408 -->

@@ -45,8 +45,8 @@ content_hash: 29d4fadc2210
 - [`moduleCoeff`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`exists_ellAdicCoeff_modShortExact`](../../Cohomology/Etale/EllAdicCohomology.lean/09-exists_ellAdicCoeff_modShortExact.md#frag-17381271) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 - [`exists_ellAdicCoeff_modShortExact_pow`](../../Cohomology/Etale/EllAdicCohomology.lean/08-exists_ellAdicCoeff_modShortExact_pow.md#frag-4a09a05e) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
+- [`exists_ellAdicCoeff_modShortExact`](../../Cohomology/Etale/EllAdicCohomology.lean/09-exists_ellAdicCoeff_modShortExact.md#frag-17381271) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 - [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d1f4ab1a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 <!-- /frag:links -->
 

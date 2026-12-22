@@ -50,7 +50,7 @@ content_hash: 5353a5dac0be
 ## 1 · `IsHeckeOfType.toAlgebraic_locIdele` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1f0467d38654 noted=1f0467d38654 -->

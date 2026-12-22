@@ -49,11 +49,11 @@ content_hash: 47d790d9f931
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 
 **Used by:**
-- [`card_detIndex_le`](../LineCoordinates.lean/19-card_detIndex_le-and-1-more.md#frag-59f5e74d) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`modKernelBilin_stackedDetProdCoords_equivariant`](../FirstFactors.lean/06-modKernelBilin_stackedDetProdCoords_equivariant.md#frag-670d964c) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`two_mul_card_detIndex_add_le`](18-two_mul_card_detIndex_add_le.md#frag-9f3fbf96)
-- [`isTameFor_twistedChiMPow_mul_carrierChar`](../ThreeExchanges.lean/23-isTameFor_twistedChiMPow_mul_carrierChar.md#frag-c977d369) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`modKernelBilin_stackedDetProdCoords_equivariant`](../FirstFactors.lean/06-modKernelBilin_stackedDetProdCoords_equivariant.md#frag-670d964c) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`card_detIndex_le`](../LineCoordinates.lean/19-card_detIndex_le-and-1-more.md#frag-59f5e74d) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`carrierChar_hasWeight_sub_card`](../ProductsSpan.lean/11-carrierChar_hasWeight_sub_card.md#frag-ee49b27d) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`isTameFor_twistedChiMPow_mul_carrierChar`](../ThreeExchanges.lean/23-isTameFor_twistedChiMPow_mul_carrierChar.md#frag-c977d369) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-66f480b0"></a>

@@ -40,10 +40,10 @@ content_hash: 9e2c9928c27b
 - [`hodgeTateMaps`](../Basic.lean/11-hodgeTateMaps.md#frag-2b075868) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`exists_jump_bound`](19-exists_jump_bound.md#frag-28b8f812)
-- [`finite_setOf_jump_ne_zero`](../../Limit/TraceLimit.lean/12-finite_setOf_jump_ne_zero.md#frag-34640d0f) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`New.GaloisRep.jump_eq_zero_of_jump_eq_zero_of_trace_eq_one`](../../../GaloisRep/Main/CuspidalTypes.lean/10-New.GaloisRep.jump_eq_zero_of_jump_eq_zero_of_trace_eq_one.md#frag-94eb035d) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
+- [`exists_jump_bound`](19-exists_jump_bound.md#frag-28b8f812)
 - [`exists_jump_of_linearIndependent`](25-exists_jump_of_linearIndependent.md#frag-9e0784ef)
+- [`finite_setOf_jump_ne_zero`](../../Limit/TraceLimit.lean/12-finite_setOf_jump_ne_zero.md#frag-34640d0f) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zero`](../../../Shimura/Eigenspace.lean/06-IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zer.md#frag-b021cbed) · `src/Lib/Shimura/Eigenspace.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 9e2c9928c27b
 ## 1 · `jump_eq_zero_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a24385c57f7d noted=a24385c57f7d -->

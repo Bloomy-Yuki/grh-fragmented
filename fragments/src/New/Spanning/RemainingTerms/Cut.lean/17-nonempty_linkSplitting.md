@@ -69,8 +69,8 @@ content_hash: 20a4070e1f19
 - [`HasCellRank.minorGauge_eq`](../BorderedDeterminant.lean/35-HasCellRank.minorGauge_eq.md#frag-65611ff8) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 
 **Used by:**
-- [`isLatticeOfRank_and_pairDiscriminant_le`](../Gain.lean/27-isLatticeOfRank_and_pairDiscriminant_le.md#frag-47d751ee) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`torsionIndex_mul_discriminant_commonPart_le`](../Gain.lean/18-torsionIndex_mul_discriminant_commonPart_le.md#frag-a537ad11) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`isLatticeOfRank_and_pairDiscriminant_le`](../Gain.lean/27-isLatticeOfRank_and_pairDiscriminant_le.md#frag-47d751ee) · `src/New/Spanning/RemainingTerms/Gain.lean`
 <!-- /frag:links -->
 
 <a id="frag-4c37fac7"></a>

@@ -38,22 +38,22 @@ content_hash: c87f2f094202
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`mapsTo_mean`, `commute_mean`, `mean_eq`](17-mean_eq-and-2-more.md#frag-19ab5d0b)
-- [`finrank_range_restrictGenEigenspace_eq`](23-finrank_range_restrictGenEigenspace_eq.md#frag-1ad8979c)
-- [`det_ne_zero`](21-det_ne_zero.md#frag-50a9c26c)
-- [`restrict_maxGenEigenspace`](19-restrict_maxGenEigenspace.md#frag-5e9abb7b)
-- [`restrict`](18-restrict.md#frag-7967a00b)
-- [`trace_mul_mean_eq`](24-trace_mul_mean_eq.md#frag-b5dcfab2)
-- [`norm_det_sq`](20-norm_det_sq.md#frag-bda9ddb7)
 - [`lineRelation_offAction`](../LevelCut.lean/20-lineRelation_offAction.md#frag-d0f60da6) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`mean_eq`, `commute_mean`, `mapsTo_mean`](17-mean_eq-and-2-more.md#frag-daf56d7d)
+- [`restrict`](18-restrict.md#frag-7967a00b)
+- [`restrict_maxGenEigenspace`](19-restrict_maxGenEigenspace.md#frag-5e9abb7b)
+- [`norm_det_sq`](20-norm_det_sq.md#frag-bda9ddb7)
+- [`det_ne_zero`](21-det_ne_zero.md#frag-50a9c26c)
 - [`finrank_range_eq_of_charpoly_eq`](22-finrank_range_eq_of_charpoly_eq.md#frag-ff5f014d)
+- [`finrank_range_restrictGenEigenspace_eq`](23-finrank_range_restrictGenEigenspace_eq.md#frag-1ad8979c)
+- [`trace_mul_mean_eq`](24-trace_mul_mean_eq.md#frag-b5dcfab2)
 <!-- /frag:links -->
 
 <a id="frag-fbec9507"></a>
 ## 1 · `LineRelation` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=29d1a1f31ece noted=29d1a1f31ece -->

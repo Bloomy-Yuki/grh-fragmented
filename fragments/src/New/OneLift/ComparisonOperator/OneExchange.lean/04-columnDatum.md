@@ -39,11 +39,11 @@ content_hash: b674b6b4fb0c
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`normalizedDescent_productForm`](../GluedForms.lean/09-normalizedDescent_productForm.md#frag-0d4a8729) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`productDatum`](../ThreeExchanges.lean/27-productDatum.md#frag-1afdea23) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`normalizedDescent_productForm`](../GluedForms.lean/09-normalizedDescent_productForm.md#frag-2bf6a369) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`kernelClassSum`](../GluedLattices.lean/15-kernelClassSum.md#frag-211fbfc6) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`columnDatum_mul_ite_eq_ite_mem_rowStabilizer`](05-columnDatum_mul_ite_eq_ite_mem_rowStabilizer.md#frag-2e74e120)
 - [`stdClassSum_rowStabilizer_eq`](17-stdClassSum_rowStabilizer_eq.md#frag-3e748f3f)
+- [`productDatum`](../ThreeExchanges.lean/27-productDatum.md#frag-1afdea23) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`stdClassSum_thirdExchangeKernel_productDatum`](../ThreeExchanges.lean/28-stdClassSum_thirdExchangeKernel_productDatum.md#frag-f30d0080) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: b674b6b4fb0c
 ## 1 · `columnDatum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2ab81063a60d noted=2ab81063a60d -->

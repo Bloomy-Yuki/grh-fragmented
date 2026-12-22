@@ -39,17 +39,17 @@ content_hash: 4196ec83ad6c
 - [`exists_absFrobenius`](03-exists_absFrobenius.md#frag-87011def)
 
 **Used by:**
-- [`absFrobenius_apply`, `comp_absFrobenius`, `absFrobenius_comm`](05-comp_absFrobenius-and-2-more.md#frag-2a06de0f)
+- [`comp_absFrobenius`, `absFrobenius_comm`, `absFrobenius_apply`](05-comp_absFrobenius-and-2-more.md#frag-aef2ce72)
 - [`picClass_pull_absFrobenius`](06-picClass_pull_absFrobenius.md#frag-2fa13d3d)
-- [`isLinear_and_pairing_eq_of_reduction`](../../../Shimura/Deformation/TangentBound.lean/08-isLinear_and_pairing_eq_of_reduction.md#frag-9a0c2a08) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`frobeniusTwist`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/22-frobeniusTwist.md#frag-d0cca927) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`isLinear_and_pairing_eq_of_reduction`](../../../Shimura/Deformation/TangentBound.lean/08-isLinear_and_pairing_eq_of_reduction.md#frag-9a0c2a08) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-4b493280"></a>
 ## 1 · `absFrobenius` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8394dde76ebe noted=8394dde76ebe -->

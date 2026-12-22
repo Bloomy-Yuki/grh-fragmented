@@ -48,7 +48,7 @@ content_hash: 28a665bdfec9
 ## 1 · `Selmer.continuous_cyclotomicCharIn` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ceb986b7614b noted=ceb986b7614b -->

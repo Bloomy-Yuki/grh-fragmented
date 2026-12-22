@@ -43,9 +43,9 @@ content_hash: 5e17196fb9c2
 
 **Used by:**
 - [`exists_isLocalSymbol_of_charts_near_diagonal`](../../../Cohomology/Hodge/DiagonalClass.lean/06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-50b9f275) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
-- [`IsChartCovered.pairRestrictBijective`](../../../PadicComparison/HodgeTate/Map.lean/37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`hodge_excision`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/39-hodge_excision.md#frag-999d9ace) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`HasAtlas.exists_isCharting`](55-HasAtlas.exists_isCharting.md#frag-ff4dceda)
+- [`IsChartCovered.pairRestrictBijective`](../../../PadicComparison/HodgeTate/Map.lean/37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-640e4ada"></a>

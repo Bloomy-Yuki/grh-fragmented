@@ -50,7 +50,7 @@ content_hash: f69d4797cbec
 ## 1 · `unipotentChar_ratToFin_conj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ea6d465e6729 noted=ea6d465e6729 -->

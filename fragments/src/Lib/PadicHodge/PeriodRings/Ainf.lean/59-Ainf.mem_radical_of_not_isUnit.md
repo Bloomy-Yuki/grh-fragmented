@@ -50,7 +50,7 @@ content_hash: 81f358361c97
 ## 1 · `Ainf.mem_radical_of_not_isUnit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ec768d8696ec noted=ec768d8696ec -->

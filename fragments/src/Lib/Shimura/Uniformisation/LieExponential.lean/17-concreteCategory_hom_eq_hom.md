@@ -45,7 +45,7 @@ content_hash: a9fe770d239f
 ## 1 · `concreteCategory_hom_eq_hom` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d73dad71ce8a noted=d73dad71ce8a -->

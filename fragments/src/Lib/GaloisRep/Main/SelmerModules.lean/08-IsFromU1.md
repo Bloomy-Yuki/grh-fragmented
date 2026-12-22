@@ -43,40 +43,40 @@ content_hash: 93a8bd9727fa
 - [`artinMap`](../../../ClassField/Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21) · `src/Lib/ClassField/Local/ArtinMap.lean`
 
 **Used by:**
-- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-05bd067e) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`IsFromU1.map`, `IsFromU1.one`, `IsFromU1.mono`](../../../../New/Congruences/Selmer/StickelbergerSystems.lean/02-IsFromU1.mono-and-2-more.md#frag-140253a1) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
 - [`IsFromU1.apply_idOrConjInv`](../../../ClassField/Global/CMSplittingCharacters.lean/38-IsFromU1.apply_idOrConjInv.md#frag-14ca1e71) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
-- [`exists_stickelbergerSystem_ellVal_ratio_le`](../../../../New/Congruences/Selmer/LValueSystems.lean/16-exists_stickelbergerSystem_ellVal_ratio_le.md#frag-211e271d) · `src/New/Congruences/Selmer/LValueSystems.lean`
-- [`groupRingEval_element_union`](../../../../New/Congruences/Selmer/StickelbergerSystems.lean/18-groupRingEval_element_union.md#frag-2b6ecb5e) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
-- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`IsFromU1.eq_one_of_mem_decompGroup`](../../../ClassField/Global/CMSplittingCharacters.lean/39-IsFromU1.eq_one_of_mem_decompGroup.md#frag-4e97d682) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`IsFromU1.eq_one_of_mem_inertiaAbove`](../../../ClassField/Global/CMSplittingCharacters.lean/40-IsFromU1.eq_one_of_mem_inertiaAbove.md#frag-e66beed3) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`invAvatar_eq_one_of_mem_inertiaAbove`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/09-invAvatar_eq_one_of_mem_inertiaAbove.md#frag-ee1ac23e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`exists_eventually_hasRootChain_mostFrobeniiAt`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/10-exists_eventually_hasRootChain_mostFrobeniiAt.md#frag-3719f846) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`IsAuxTwist`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/05-IsAuxTwist.md#frag-3b1febb4) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
 - [`ribet_columns`](../../../../New/Congruences/FirstOrder/RibetElement.lean/10-ribet_columns.md#frag-417810d7) · `src/New/Congruences/FirstOrder/RibetElement.lean`
 - [`IsTwistedLattice.twistRep_eq_one_of_mem_inertiaAbove`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/21-IsTwistedLattice.twistRep_eq_one_of_mem_inertiaAbove.md#frag-42b882fb) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`IsFromU1.eq_one_of_mem_decompGroup`](../../../ClassField/Global/CMSplittingCharacters.lean/39-IsFromU1.eq_one_of_mem_decompGroup.md#frag-4e97d682) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
-- [`IsFromU1.mul`](../../../../New/Congruences/Selmer/StickelbergerSystems.lean/03-IsFromU1.mul.md#frag-55c2be57) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
-- [`groupRingEval_element_eq_mul_prod_eulerFactor`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/21-groupRingEval_element_eq_mul_prod_eulerFactor.md#frag-5a3eeee3) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
-- [`_root_.New.IsFromU1.apply_galoisLift`](../../../../New/Congruences/Selmer/StickelbergerSystems.lean/08-_root_.New.IsFromU1.apply_galoisLift.md#frag-5ded41b1) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
-- [`IsAuxPrimeDataAt`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/03-IsAuxPrimeDataAt.md#frag-5fb5edf5) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
-- [`StickelbergerSystem`](../../../../New/Congruences/Selmer/StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
 - [`exists_tame_relations`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/30-exists_tame_relations.md#frag-7c3d1274) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`exists_stickelbergerSystem_β_le_and_norm_eq`](../../../../New/Congruences/Selmer/LValueSystems.lean/14-exists_stickelbergerSystem_-_le_and_norm_eq.md#frag-84827a87) · `src/New/Congruences/Selmer/LValueSystems.lean`
-- [`exists_groupRingEval_eq_of_isIntegralMeasure`](../../../../New/Congruences/Selmer/LValueSystems.lean/10-exists_groupRingEval_eq_of_isIntegralMeasure.md#frag-8c215644) · `src/New/Congruences/Selmer/LValueSystems.lean`
-- [`isFromU1_pointChar`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/02-isFromU1_pointChar.md#frag-b23d6ba9) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`IsAuxPrimeDataAt`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/03-IsAuxPrimeDataAt.md#frag-5fb5edf5) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`exists_tameChar_invAvatar_eq`](../../../../New/Congruences/Selmer/ClassSums.lean/15-exists_tameChar_invAvatar_eq.md#frag-cb50a505) · `src/New/Congruences/Selmer/ClassSums.lean`
-- [`isFromU1_twist`](../../../../New/Congruences/Selmer/GeneralTheorem.lean/08-twist_apply-and-4-more.md#frag-dc911645) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
-- [`TwistPolynomials`](../../../../New/Congruences/Selmer/Line.lean/19-TwistPolynomials.md#frag-de78c382) · `src/New/Congruences/Selmer/Line.lean`
 - [`IsSmallTwist`](../../../../New/Congruences/Selmer/GeneralTheorem.lean/02-IsSmallTwist.md#frag-df387def) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
-- [`IsFromU1.eq_one_of_mem_inertiaAbove`](../../../ClassField/Global/CMSplittingCharacters.lean/40-IsFromU1.eq_one_of_mem_inertiaAbove.md#frag-e66beed3) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
-- [`invAvatar_eq_one_of_mem_inertiaAbove`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/09-invAvatar_eq_one_of_mem_inertiaAbove.md#frag-ee1ac23e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`isFromU1_twist`](../../../../New/Congruences/Selmer/GeneralTheorem.lean/08-twist_apply-and-4-more.md#frag-dc911645) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
+- [`exists_groupRingEval_eq_of_isIntegralMeasure`](../../../../New/Congruences/Selmer/LValueSystems.lean/10-exists_groupRingEval_eq_of_isIntegralMeasure.md#frag-8c215644) · `src/New/Congruences/Selmer/LValueSystems.lean`
+- [`exists_stickelbergerSystem_β_le_and_norm_eq`](../../../../New/Congruences/Selmer/LValueSystems.lean/14-exists_stickelbergerSystem_-_le_and_norm_eq.md#frag-84827a87) · `src/New/Congruences/Selmer/LValueSystems.lean`
+- [`exists_stickelbergerSystem_ellVal_ratio_le`](../../../../New/Congruences/Selmer/LValueSystems.lean/16-exists_stickelbergerSystem_ellVal_ratio_le.md#frag-211e271d) · `src/New/Congruences/Selmer/LValueSystems.lean`
+- [`TwistPolynomials`](../../../../New/Congruences/Selmer/Line.lean/19-TwistPolynomials.md#frag-de78c382) · `src/New/Congruences/Selmer/Line.lean`
+- [`isFromU1_pointChar`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/02-isFromU1_pointChar.md#frag-b23d6ba9) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`groupRingEval_element_eq_mul_prod_eulerFactor`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/21-groupRingEval_element_eq_mul_prod_eulerFactor.md#frag-5a3eeee3) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`IsFromU1.mono`, `IsFromU1.map`, `IsFromU1.one`](../../../../New/Congruences/Selmer/StickelbergerSystems.lean/02-IsFromU1.mono-and-2-more.md#frag-9a240a82) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
+- [`IsFromU1.mul`](../../../../New/Congruences/Selmer/StickelbergerSystems.lean/03-IsFromU1.mul.md#frag-55c2be57) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
+- [`_root_.New.IsFromU1.apply_galoisLift`](../../../../New/Congruences/Selmer/StickelbergerSystems.lean/08-_root_.New.IsFromU1.apply_galoisLift.md#frag-5ded41b1) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
+- [`StickelbergerSystem`](../../../../New/Congruences/Selmer/StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
+- [`groupRingEval_element_union`](../../../../New/Congruences/Selmer/StickelbergerSystems.lean/18-groupRingEval_element_union.md#frag-2b6ecb5e) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
 - [`SelmerDatum.apply_γ_eq_one`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/06-SelmerDatum.apply_-_eq_one.md#frag-fe7bff5b) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-05bd067e) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-3661f793"></a>
 ## 1 · `IsFromU1` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=69102df7aa99 noted=69102df7aa99 -->

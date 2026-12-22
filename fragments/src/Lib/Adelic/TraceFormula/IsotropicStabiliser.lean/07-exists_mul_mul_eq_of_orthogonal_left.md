@@ -47,7 +47,7 @@ content_hash: 77641e47200b
 ## 1 · `exists_mul_mul_eq_of_orthogonal_left` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f9d5e35534e5 noted=f9d5e35534e5 -->

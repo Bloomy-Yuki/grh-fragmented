@@ -46,7 +46,7 @@ content_hash: 20f7de054348
 ## 1 · `mem_range_algebraMap_of_forall_apply_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=27d045b5f205 noted=27d045b5f205 -->

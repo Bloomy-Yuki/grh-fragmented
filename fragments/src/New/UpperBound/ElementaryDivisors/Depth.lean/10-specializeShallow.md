@@ -39,19 +39,19 @@ content_hash: 92478131f3ff
 - [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
-- [`specializeShallow_polyOfCoeffs_ne_zero`](12-specializeShallow_polyOfCoeffs_ne_zero.md#frag-1b3ef128)
 - [`specializeShallow_injective`](11-specializeShallow_injective.md#frag-1d7811e3)
-- [`exists_eq_of_mem_support_specializeShallow`](13-exists_eq_of_mem_support_specializeShallow.md#frag-3bb30143)
+- [`specializeShallow_polyOfCoeffs_ne_zero`](12-specializeShallow_polyOfCoeffs_ne_zero.md#frag-1b3ef128)
+- [`exists_eq_of_mem_support_specializeShallow`](13-exists_eq_of_mem_support_specializeShallow.md#frag-817f85e5)
+- [`exists_specializeShallow_polyAction_X_eq_sub`](21-exists_specializeShallow_polyAction_X_eq_sub.md#frag-79fb0d8e)
 - [`specializeShallow_polyOfCoeffs_mem_vanishingIdeal_pow`](26-specializeShallow_polyOfCoeffs_mem_vanishingIdeal_pow.md#frag-3ce45159)
 - [`exists_le_weight_of_mem_deepForms`](27-exists_le_weight_of_mem_deepForms.md#frag-4de3cda4)
-- [`exists_specializeShallow_polyAction_X_eq_sub`](21-exists_specializeShallow_polyAction_X_eq_sub.md#frag-653a5682)
 <!-- /frag:links -->
 
 <a id="frag-d15e0c33"></a>
 ## 1 · `specializeShallow` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=64caef2efbf9 noted=64caef2efbf9 -->

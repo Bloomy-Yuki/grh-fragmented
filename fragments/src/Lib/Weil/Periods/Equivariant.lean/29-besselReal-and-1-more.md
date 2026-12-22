@@ -41,24 +41,24 @@ content_hash: ce7bfb790f69
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`integral_classCutoff_integral_mul`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/16-integral_classCutoff_integral_mul.md#frag-1477598b) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`exists_dotProduct_besselFn_eq_integral`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/15-exists_dotProduct_besselFn_eq_integral.md#frag-15c1b8bd) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`classSection`, `classUnipotentToReal`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/11-classSection-and-1-more.md#frag-18d76c0f) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`besselRealToPi_apply_snd`, `besselRealToPi_apply_fst`](../../../../New/Spanning/Unfolding/BesselFormula.lean/12-besselRealToPi_apply_fst-and-1-more.md#frag-1fe15fe7) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`besselRealEquiv`](../../../../New/Spanning/Unfolding/BesselFormula.lean/15-besselRealEquiv.md#frag-30133bd1) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`mk_mem_besselGroup`, `fst_mem_besselReal`, `mem_besselReal_iff`](../RealAndFinitePoints.lean/03-mem_besselReal_iff-and-3-more.md#frag-35c1205d) · `src/Lib/Weil/Periods/RealAndFinitePoints.lean`
-- [`exists_integral_pi_eq`](../../../../New/Spanning/Unfolding/BesselFormula.lean/16-exists_integral_pi_eq.md#frag-44a51e08) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`mem_besselReal_iff`, `mk_mem_besselGroup`, `fst_mem_besselReal`](../RealAndFinitePoints.lean/03-mem_besselReal_iff-and-3-more.md#frag-ed4c002f) · `src/Lib/Weil/Periods/RealAndFinitePoints.lean`
 - [`besselProdEquiv`](../RealAndFinitePoints.lean/04-besselProdEquiv.md#frag-5925ac1d) · `src/Lib/Weil/Periods/RealAndFinitePoints.lean`
-- [`exists_besselFn_eq_integral`](../../../../New/Spanning/Unfolding/BesselFormula.lean/23-exists_besselFn_eq_integral.md#frag-692eac85) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`exists_integral_eq_mul_integral_besselReal`](../RealAndFinitePoints.lean/07-exists_integral_eq_mul_integral_besselReal.md#frag-7fa6db5e) · `src/Lib/Weil/Periods/RealAndFinitePoints.lean`
 - [`isHaarMeasure_map_besselProdEquiv`](../RealAndFinitePoints.lean/05-isHaarMeasure_map_besselProdEquiv.md#frag-89f86a02) · `src/Lib/Weil/Periods/RealAndFinitePoints.lean`
+- [`isMulRightInvariant_haar_besselReal_besselFin`](../RealAndFinitePoints.lean/06-isMulRightInvariant_haar_besselReal_besselFin.md#frag-f3939745) · `src/Lib/Weil/Periods/RealAndFinitePoints.lean`
+- [`exists_integral_eq_mul_integral_besselReal`](../RealAndFinitePoints.lean/07-exists_integral_eq_mul_integral_besselReal.md#frag-d5969687) · `src/Lib/Weil/Periods/RealAndFinitePoints.lean`
 - [`besselRealToPi`](../../../../New/Spanning/Unfolding/BesselFormula.lean/11-besselRealToPi.md#frag-9a41567c) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`besselRealToPi_apply_fst`, `besselRealToPi_apply_snd`](../../../../New/Spanning/Unfolding/BesselFormula.lean/12-besselRealToPi_apply_fst-and-1-more.md#frag-bb1ecf60) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`continuous_besselRealToPi`](../../../../New/Spanning/Unfolding/BesselFormula.lean/13-continuous_besselRealToPi.md#frag-beac4df4) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`besselRealEquiv`](../../../../New/Spanning/Unfolding/BesselFormula.lean/15-besselRealEquiv.md#frag-30133bd1) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`exists_integral_pi_eq`](../../../../New/Spanning/Unfolding/BesselFormula.lean/16-exists_integral_pi_eq.md#frag-4a7d8a11) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`prod_besselIntegrand`](../../../../New/Spanning/Unfolding/BesselFormula.lean/22-prod_besselIntegrand.md#frag-ad936fac) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`exists_besselFn_eq_integral`](../../../../New/Spanning/Unfolding/BesselFormula.lean/23-exists_besselFn_eq_integral.md#frag-692eac85) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`classSection`, `classUnipotentToReal`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/11-classSection-and-1-more.md#frag-18d76c0f) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`sourceFn_classSection`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/14-sourceFn_classSection.md#frag-a082f426) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_dotProduct_besselFn_eq_integral`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/15-exists_dotProduct_besselFn_eq_integral.md#frag-48f3b752) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`integral_classCutoff_integral_mul`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/16-integral_classCutoff_integral_mul.md#frag-1477598b) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`exists_integral_besselMeasure_eq_sum`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/25-exists_integral_besselMeasure_eq_sum.md#frag-a8a0e44d) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`exists_integral_poincareSeries_eq_period`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-ab918dda) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`prod_besselIntegrand`](../../../../New/Spanning/Unfolding/BesselFormula.lean/22-prod_besselIntegrand.md#frag-ad936fac) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`isMulRightInvariant_haar_besselReal_besselFin`](../RealAndFinitePoints.lean/06-isMulRightInvariant_haar_besselReal_besselFin.md#frag-b82b9f26) · `src/Lib/Weil/Periods/RealAndFinitePoints.lean`
-- [`continuous_besselRealToPi`](../../../../New/Spanning/Unfolding/BesselFormula.lean/13-continuous_besselRealToPi.md#frag-beac4df4) · `src/New/Spanning/Unfolding/BesselFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-a7c7bea0"></a>

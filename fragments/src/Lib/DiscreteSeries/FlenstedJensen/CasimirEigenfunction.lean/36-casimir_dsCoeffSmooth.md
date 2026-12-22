@@ -61,8 +61,8 @@ content_hash: 0917d436096c
 - [`rightDeriv_comp_clm`](../RightDerivatives.lean/19-rightDeriv_comp_clm.md#frag-05868a9b) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 
 **Used by:**
-- [`integratedRep_dsKernel_casimir`](../../Rigidity/KernelFixes.lean/11-integratedRep_dsKernel_casimir.md#frag-5057346b) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`isUnitaryCasimirGe`](../SquareIntegrability.lean/35-isUnitaryCasimirGe.md#frag-7d91e327) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`integratedRep_dsKernel_casimir`](../../Rigidity/KernelFixes.lean/11-integratedRep_dsKernel_casimir.md#frag-5057346b) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 <!-- /frag:links -->
 
 <a id="frag-e49a3e5d"></a>

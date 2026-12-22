@@ -40,16 +40,16 @@ content_hash: 88966b1c5488
 - [`apply_mul`](04-apply_mul.md#frag-c6c4e400)
 
 **Used by:**
-- [`jump_extensionRep_le`](09-jump_extensionRep_le.md#frag-083c2daf)
-- [`Pairing.modPairing_rho`](../../ClassField/LocalDuality/CrystallineDuality.lean/15-Pairing.modPairing_rho.md#frag-37c11ca2) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`wittFst_smul`](../../../New/Congruences/Lifting/CupProductBound.lean/10-wittFst_smul.md#frag-3a815584) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`inclKer`](../../../New/Congruences/Lifting/SidePoints.lean/12-inclKer-and-9-more.md#frag-80877b05) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`Pairing.extensionForm_equivariant`](../../ClassField/LocalDuality/CrystallineDuality.lean/14-Pairing.extensionForm_equivariant.md#frag-a32b5444) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`Pairing.IsScaledCupCoboundary.of_isSafePath`](../../../New/Congruences/Lifting/CupProductBound.lean/17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-aa8da93c) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`Pairing.nsmul_modPairing_eq_coboundary`](../../../New/Congruences/Lifting/CupProductBound.lean/16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-b0be593a) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`Pairing.phi_smul_sub_mem_smallPart`](../../../New/Congruences/Lifting/CupProductBound.lean/15-Pairing.phi_smul_sub_mem_smallPart.md#frag-b5e41f07) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.modPairing_rho`](../../ClassField/LocalDuality/CrystallineDuality.lean/15-Pairing.modPairing_rho.md#frag-37c11ca2) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`isAdmissible_extensionRep`](08-isAdmissible_extensionRep.md#frag-bab8bd3e)
+- [`jump_extensionRep_le`](09-jump_extensionRep_le.md#frag-083c2daf)
 - [`KummerChart.PairingSide.extensionLattice`](../../../New/Congruences/Lifting/CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`wittFst_smul`](../../../New/Congruences/Lifting/CupProductBound.lean/10-wittFst_smul.md#frag-3a815584) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.phi_smul_sub_mem_smallPart`](../../../New/Congruences/Lifting/CupProductBound.lean/15-Pairing.phi_smul_sub_mem_smallPart.md#frag-b5e41f07) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.nsmul_modPairing_eq_coboundary`](../../../New/Congruences/Lifting/CupProductBound.lean/16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-b0be593a) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.IsScaledCupCoboundary.of_isSafePath`](../../../New/Congruences/Lifting/CupProductBound.lean/17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-aa8da93c) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`inclKer`](../../../New/Congruences/Lifting/SidePoints.lean/12-inclKer-and-9-more.md#frag-80877b05) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`aeval_linearFrob_extensionLattice_eq_zero`](../../../New/Congruences/Lifting/TameCharts.lean/06-aeval_linearFrob_extensionLattice_eq_zero.md#frag-d21a4bf5) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
@@ -57,7 +57,7 @@ content_hash: 88966b1c5488
 ## 1 · `extensionRep` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=67bc8a23eb19 noted=67bc8a23eb19 -->

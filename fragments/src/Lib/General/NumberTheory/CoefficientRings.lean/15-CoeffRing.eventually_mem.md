@@ -41,19 +41,19 @@ content_hash: ba64172cb4af
 
 **Used by:**
 - [`eventually_exists_isLatticeIn`](../../../GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/25-eventually_exists_isLatticeIn.md#frag-28f7feb8) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
+- [`CoeffRing.eventually_exists_toIntQpBar_eq`](../CoefficientInclusion.lean/04-CoeffRing.eventually_exists_toIntQpBar_eq.md#frag-cc010f92) · `src/Lib/General/NumberTheory/CoefficientInclusion.lean`
+- [`eventually_exists_isPrimitiveRoot`](../PadicLimitsValuation.lean/22-normLength_natCast_of_irreducible-and-3-more.md#frag-bbb38ecb) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 - [`exists_period_of_character`](../../../PadicHodge/Characters.lean/29-exists_period_of_character.md#frag-30ad9b92) · `src/Lib/PadicHodge/Characters.lean`
 - [`eventually_exists_map_eq`](../../../../New/Congruences/FirstOrder/RibetElement.lean/02-eventually_exists_map_eq.md#frag-37000489) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`exists_boundsSelmer_ellVal_eval_le`](../../../../New/Congruences/Selmer/Line.lean/15-exists_boundsSelmer_ellVal_eval_le.md#frag-a00ebb9a) · `src/New/Congruences/Selmer/Line.lean`
-- [`eventually_exists_isPrimitiveRoot`](../PadicLimitsValuation.lean/22-normLength_natCast_of_irreducible-and-3-more.md#frag-bbb38ecb) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
-- [`CoeffRing.eventually_exists_toIntQpBar_eq`](../CoefficientInclusion.lean/04-CoeffRing.eventually_exists_toIntQpBar_eq.md#frag-cc010f92) · `src/Lib/General/NumberTheory/CoefficientInclusion.lean`
 - [`eventually_span_eq_top_and_exists_scalar_of_tame_pair`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/15-eventually_span_eq_top_and_exists_scalar_of_tame_pair.md#frag-f2d4b329) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`exists_boundsSelmer_ellVal_eval_le`](../../../../New/Congruences/Selmer/Line.lean/15-exists_boundsSelmer_ellVal_eval_le.md#frag-a00ebb9a) · `src/New/Congruences/Selmer/Line.lean`
 <!-- /frag:links -->
 
 <a id="frag-5ea97897"></a>
 ## 1 · `CoeffRing.eventually_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0c7ed0e7215a noted=0c7ed0e7215a -->

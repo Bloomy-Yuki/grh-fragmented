@@ -39,24 +39,24 @@ content_hash: f5d82a05f4c1
 - [`parabolic`](08-BesselIndex.level-and-6-more.md#frag-78670901)
 
 **Used by:**
-- [`Shape.Form.besselFixer`](15-leadingMinor-and-8-more.md#frag-16b68499)
-- [`besselGroup`](../../../Weil/Periods/Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
-- [`unitriangular`](11-unitriangular.md#frag-1d4775f4)
-- [`_root_.Membership.mem.map_mem_agreeWithOneOn`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/02-map_splitGram_latticeMiddle-and-2-more.md#frag-52404454) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`_root_.Membership.mem.ratToInf_mem_agreeWithOneOn`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/12-simpleRootSum_ratToAdelic-and-2-more.md#frag-a70af143) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`mem_agreeWithOneOn`](12-mem_agreeWithOneOn.md#frag-a970832d)
-- [`rootSL`](../../../../New/UpperBound/ElementaryDivisors/RootLemma.lean/09-rootSL.md#frag-bad3b183) · `src/New/UpperBound/ElementaryDivisors/RootLemma.lean`
 - [`_root_.New.Shape.Form.floorGroup`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-bfb03d0f) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`_root_.New.Shape.Form.partialUnitriangularGroup`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/12-_root_.New.Shape.Form.partialUnitriangularGroup.md#frag-d0c7de2c) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
-- [`levi`](16-levi-and-1-more.md#frag-d176637f)
 - [`frameImage_mul_of_mem_agreeWithOneOn`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/45-frameImage_mul_of_mem_agreeWithOneOn.md#frag-e2e769ee) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`unitriangular`](11-unitriangular.md#frag-1d4775f4)
+- [`mem_agreeWithOneOn`](12-mem_agreeWithOneOn.md#frag-a970832d)
+- [`Shape.Form.besselFixer`](15-leadingMinor-and-8-more.md#frag-16b68499)
+- [`levi`](16-levi-and-1-more.md#frag-d176637f)
+- [`besselGroup`](../../../Weil/Periods/Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
+- [`_root_.Membership.mem.map_mem_agreeWithOneOn`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/02-map_splitGram_latticeMiddle-and-2-more.md#frag-52404454) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`_root_.Membership.mem.ratToInf_mem_agreeWithOneOn`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/12-simpleRootSum_ratToAdelic-and-2-more.md#frag-a70af143) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`rootSL`](../../../../New/UpperBound/ElementaryDivisors/RootLemma.lean/09-rootSL.md#frag-bad3b183) · `src/New/UpperBound/ElementaryDivisors/RootLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-595602a9"></a>
 ## 1 · `agreeWithOneOn` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=779fe1c99667 noted=779fe1c99667 -->

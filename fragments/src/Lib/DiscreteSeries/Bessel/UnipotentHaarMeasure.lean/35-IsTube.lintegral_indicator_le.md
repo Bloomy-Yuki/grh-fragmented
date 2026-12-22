@@ -49,7 +49,7 @@ content_hash: d70d0ddf86a9
 ## 1 · `IsTube.lintegral_indicator_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f6cfa93ac68e noted=f6cfa93ac68e -->

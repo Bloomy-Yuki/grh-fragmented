@@ -45,7 +45,7 @@ content_hash: ffdda867bf4b
 ## 1 · `exists_adjoinRoot_map_comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a71161d68d79 noted=a71161d68d79 -->

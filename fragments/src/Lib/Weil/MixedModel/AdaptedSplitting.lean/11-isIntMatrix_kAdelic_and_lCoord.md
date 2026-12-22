@@ -48,8 +48,8 @@ content_hash: b6cc40f53118
 - [`star_mem_Ô`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`isIntMatrix_closureIntegers_of_actsOnFrame`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/26-isIntMatrix_closureIntegers_of_actsOnFrame.md#frag-58dea703) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 - [`isIntMatrix_siegelBracket`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/25-isIntMatrix_siegelBracket.md#frag-f87f4a86) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`isIntMatrix_closureIntegers_of_actsOnFrame`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/26-isIntMatrix_closureIntegers_of_actsOnFrame.md#frag-58dea703) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-94a41f76"></a>

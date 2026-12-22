@@ -46,7 +46,7 @@ content_hash: 16909595a1ef
 ## 1 · `sum_twoRho_eq_zero` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=732c30c2b0ac noted=732c30c2b0ac -->

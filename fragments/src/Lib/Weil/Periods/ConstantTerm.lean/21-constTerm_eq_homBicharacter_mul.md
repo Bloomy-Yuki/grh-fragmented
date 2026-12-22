@@ -52,9 +52,9 @@ content_hash: 70b5dd4b9ab4
 - [`Rep`](../../Construction/HeisenbergModel.lean/03-Rep.md#frag-1119c5ba) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
-- [`isEquivariant_unfoldStep`](37-isEquivariant_unfoldStep.md#frag-1ac1f872)
-- [`IsEquivariant.unipotent_mul_constTerm`](33-IsEquivariant.unipotent_mul_constTerm.md#frag-4812e48d)
 - [`tsum_constTerm_agreesWithStringMap`](27-tsum_constTerm_agreesWithStringMap.md#frag-ade08f18)
+- [`IsEquivariant.unipotent_mul_constTerm`](33-IsEquivariant.unipotent_mul_constTerm.md#frag-4812e48d)
+- [`isEquivariant_unfoldStep`](37-isEquivariant_unfoldStep.md#frag-1ac1f872)
 <!-- /frag:links -->
 
 <a id="frag-681259e9"></a>

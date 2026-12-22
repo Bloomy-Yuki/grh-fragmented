@@ -39,15 +39,15 @@ content_hash: 5eb369403185
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsNearIsometry.proj_comp`](16-IsNearIsometry.proj_comp.md#frag-1cd77298)
 - [`hilbertSchmidtNorm_one_sub_mul_comp_sq_le`](15-hilbertSchmidtNorm_one_sub_mul_comp_sq_le.md#frag-f6ceec14)
+- [`IsNearIsometry.proj_comp`](16-IsNearIsometry.proj_comp.md#frag-1cd77298)
 <!-- /frag:links -->
 
 <a id="frag-6011f358"></a>
 ## 1 · `norm_sq_eq_add_of_isSymmetricProjection` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f523f0ea267a noted=f523f0ea267a -->

@@ -53,7 +53,7 @@ content_hash: a117dece6afa
 ## 1 · `coe_rallisOnGood_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=74edc544d1a4 noted=74edc544d1a4 -->

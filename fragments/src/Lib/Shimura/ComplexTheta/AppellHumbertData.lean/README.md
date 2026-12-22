@@ -52,7 +52,7 @@
 | 40 | [`IsAppellHumbert.apply_smul_of_nonpos`](40-IsAppellHumbert.apply_smul_of_nonpos.md) | lemma | 742–777 | — | — | ⬜ | *not described yet* |
 | 41 | [`IsAppellHumbert.eq_exp_of_ne_zero`](41-IsAppellHumbert.eq_exp_of_ne_zero.md) | lemma | 780–819 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [AdditiveCharacter.lean](../../../Adelic/Adeles/AdditiveCharacter.lean/README.md) · [FourierTransforms.lean](../../../General/Analysis/FourierTransforms.lean/README.md) · [Topology.lean](../../../General/Topology.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Adeles/AdditiveCharacter.lean`](../../../Adelic/Adeles/AdditiveCharacter.lean/README.md) · [`src/Lib/General/Analysis/FourierTransforms.lean`](../../../General/Analysis/FourierTransforms.lean/README.md) · [`src/Lib/General/Topology.lean`](../../../General/Topology.lean/README.md)
 
-**Used by files:** [WeylKernel.lean](../../../GLn/SchurModule/WeylKernel.lean/README.md) · [MatricesNearIdentity.lean](../../../General/LinearAlgebra/MatricesNearIdentity.lean/README.md) · [DimensionFormula.lean](../DimensionFormula.lean/README.md) · [AdelicFrames.lean](../../Uniformisation/AdelicFrames.lean/README.md) · [HolomorphicFamilies.lean](../../Uniformisation/HolomorphicFamilies.lean/README.md)
+**Used by files:** [`src/Lib/GLn/SchurModule/WeylKernel.lean`](../../../GLn/SchurModule/WeylKernel.lean/README.md) · [`src/Lib/General/LinearAlgebra/MatricesNearIdentity.lean`](../../../General/LinearAlgebra/MatricesNearIdentity.lean/README.md) · [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`](../DimensionFormula.lean/README.md) · [`src/Lib/Shimura/Uniformisation/AdelicFrames.lean`](../../Uniformisation/AdelicFrames.lean/README.md) · [`src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`](../../Uniformisation/HolomorphicFamilies.lean/README.md)
 <!-- /frag:index -->

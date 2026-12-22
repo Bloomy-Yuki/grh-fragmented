@@ -47,7 +47,7 @@ content_hash: f70996f89357
 ## 1 · `map_pairedDetProd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=68da5cde509b noted=68da5cde509b -->

@@ -52,7 +52,7 @@ content_hash: aa0da78375e2
 ## 1 · `Space.ratVectors_le_comap_adelicCombination` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0ce901c06f5f noted=0ce901c06f5f -->

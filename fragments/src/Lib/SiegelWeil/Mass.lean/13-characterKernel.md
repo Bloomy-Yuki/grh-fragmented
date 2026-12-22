@@ -49,7 +49,7 @@ content_hash: 062f2b6c905c
 ## 1 · `characterKernel` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0fd0f1c638ca noted=0fd0f1c638ca -->

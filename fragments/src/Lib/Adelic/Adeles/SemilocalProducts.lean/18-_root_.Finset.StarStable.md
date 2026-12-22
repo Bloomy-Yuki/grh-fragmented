@@ -44,7 +44,7 @@ content_hash: ae45dff70dd4
 ## 1 · `_root_.Finset.StarStable` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a88203ac41c2 noted=a88203ac41c2 -->

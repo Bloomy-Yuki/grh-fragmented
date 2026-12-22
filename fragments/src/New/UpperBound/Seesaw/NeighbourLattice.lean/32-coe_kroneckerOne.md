@@ -49,7 +49,7 @@ content_hash: ee708bc7658b
 ## 1 · `coe_kroneckerOne` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dafcaac08eda noted=dafcaac08eda -->

@@ -36,7 +36,7 @@
 | 24 | [`bijective_of_etale_of_inverse_up_to_pow`](24-bijective_of_etale_of_inverse_up_to_pow.md) | lemma | 540–567 | — | — | ⬜ | *not described yet* |
 | 25 | [`perfectRing_of_etale`](25-perfectRing_of_etale.md) | lemma | 570–590 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TestCovers.lean](../../../PadicComparison/Descent/TestCovers.lean/README.md)
+**Uses files:** [`src/Lib/PadicComparison/Descent/TestCovers.lean`](../../../PadicComparison/Descent/TestCovers.lean/README.md)
 
-**Used by files:** [AlmostDescent.lean](../../../PadicComparison/Descent/AlmostDescent.lean/README.md)
+**Used by files:** [`src/Lib/PadicComparison/Descent/AlmostDescent.lean`](../../../PadicComparison/Descent/AlmostDescent.lean/README.md)
 <!-- /frag:index -->

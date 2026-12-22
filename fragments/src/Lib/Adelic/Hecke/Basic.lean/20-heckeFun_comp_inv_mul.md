@@ -42,11 +42,11 @@ content_hash: 4c9f40fb233d
 - [`heckeFun_eq_sum_toFinset`](14-heckeFun_eq_sum_toFinset-and-2-more.md#frag-36c3258d)
 
 **Used by:**
-- [`partialHecke_hyperplane_count_of_invariant`](../../../LocalGL/Iwahori/HeckeDegrees.lean/24-partialHecke_hyperplane_count_of_invariant.md#frag-05e4f247) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`heckeGL_dual`](../../../Weil/Unramified/HeckeGL.lean/33-heckeGL_dual.md#frag-16d50bea) · `src/Lib/Weil/Unramified/HeckeGL.lean`
-- [`partialHecke_dual`](../../../LocalGL/Iwahori/HeckeDegrees.lean/27-partialHecke_dual.md#frag-94ec95ca) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`heckeFun_heckeFun`](21-heckeFun_heckeFun.md#frag-b032627e)
 - [`heckeFun_mem_levelSpace`](22-heckeFun_mem_levelSpace.md#frag-fb7d973b)
+- [`partialHecke_hyperplane_count_of_invariant`](../../../LocalGL/Iwahori/HeckeDegrees.lean/24-partialHecke_hyperplane_count_of_invariant.md#frag-05e4f247) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`partialHecke_dual`](../../../LocalGL/Iwahori/HeckeDegrees.lean/27-partialHecke_dual.md#frag-94ec95ca) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`heckeGL_dual`](../../../Weil/Unramified/HeckeGL.lean/33-heckeGL_dual.md#frag-16d50bea) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 <!-- /frag:links -->
 
 <a id="frag-bea1a549"></a>

@@ -43,15 +43,15 @@ content_hash: 72c6885ce9de
 - [`twistedTranslate_comp_mem`](../Sigma/ThetaSections.lean/49-twistedTranslate_comp_mem.md#frag-2d908c17) · `src/Lib/CM/Sigma/ThetaSections.lean`
 
 **Used by:**
-- [`exists_taylorVia_twistedTranslate_theta`](30-exists_taylorVia_twistedTranslate_theta.md#frag-bc80295e)
 - [`eq_one_of_taylorVia_twistedTranslate_theta`](29-eq_one_of_taylorVia_twistedTranslate_theta.md#frag-c6a30347)
+- [`exists_taylorVia_twistedTranslate_theta`](30-exists_taylorVia_twistedTranslate_theta.md#frag-bc80295e)
 <!-- /frag:links -->
 
 <a id="frag-776751da"></a>
 ## 1 · `twistedTranslate_theta_comp_intCast_mul_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5e3995949642 noted=5e3995949642 -->

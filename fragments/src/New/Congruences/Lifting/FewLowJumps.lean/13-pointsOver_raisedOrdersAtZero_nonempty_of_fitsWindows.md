@@ -59,7 +59,7 @@ content_hash: 43eab9dbb6cd
 ## 1 · `pointsOver_raisedOrdersAtZero_nonempty_of_fitsWindows` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f0d4d73386e8 noted=f0d4d73386e8 -->

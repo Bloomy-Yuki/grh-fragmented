@@ -45,7 +45,7 @@ content_hash: fbd65adebe60
 ## 1 · `Matrix.stdBasis_repr_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a8a1c332b5fa noted=a8a1c332b5fa -->

@@ -49,7 +49,7 @@ content_hash: db6a6f1cf1dd
 ## 1 · `Letter.IsKillingCut.shift_eq_zero_or_lt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=22a04f2bd4d2 noted=22a04f2bd4d2 -->

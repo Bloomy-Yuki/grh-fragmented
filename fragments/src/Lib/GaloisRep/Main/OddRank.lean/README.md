@@ -26,7 +26,7 @@
 | 14 | [`New.GaloisRep.exists_attached_of_open_subgroups`](14-New.GaloisRep.exists_attached_of_open_subgroups.md) | lemma | 341–430 | — | — | ⬜ | *not described yet* |
 | 15 | [`New.GaloisRep.sphericalCompat_of_odd`](15-New.GaloisRep.sphericalCompat_of_odd.md) | lemma | 433–542 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PrimeDegreeTransfer.lean](../../BaseChange/PrimeDegreeTransfer.lean/README.md) · [SplitCase.lean](../SplitCase.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`](../../BaseChange/PrimeDegreeTransfer.lean/README.md) · [`src/Lib/GaloisRep/Main/SplitCase.lean`](../SplitCase.lean/README.md)
 
-**Used by files:** [LocalGlobalCompatibility.lean](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/README.md)
 <!-- /frag:index -->

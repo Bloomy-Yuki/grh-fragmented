@@ -49,29 +49,29 @@ content_hash: 926bff48a35c
 - [`omega_integrated`](../../Construction/VacuumProjections.lean/15-omega_integrated.md#frag-b43bb4d1) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
-- [`descentPairing_translatedBlockFn_eq_zero`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/70-descentPairing_translatedBlockFn_eq_zero.md#frag-50e10f59) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`Modulus.exists_modKernel_flip`](../Flip.lean/18-Modulus.exists_modKernel_flip.md#frag-65f826fb) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`kernelForm_of_rowLength_eq_zero`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/19-kernelForm_of_rowLength_eq_zero.md#frag-70ef61ad) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`twistedPairWeil_datumY_of_mem_levelY`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/08-twistedPairWeil_datumY_of_mem_levelY.md#frag-75468f77) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`DescentPair.omega_fockDatum_eq_inv_prod_smul`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/02-DescentPair.omega_fockDatum_eq_inv_prod_smul.md#frag-81bb5b93) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`pairWeil_modDatum_stdLevel`](../KernelLaws.lean/09-pairWeil_modDatum_stdLevel.md#frag-860d28c1) · `src/Lib/Weil/DualPair/KernelLaws.lean`
-- [`normalizedDescent_classForm_mul`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/07-normalizedDescent_classForm_mul.md#frag-88306145) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`normalizedDescent_eq_smul_star_lift_swap`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/55-normalizedDescent_eq_smul_star_lift_swap.md#frag-8c8b5b15) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`jet_jetSeries_pairWeil_vacuumDatum`](../../../../New/UpperBound/Kernels/DefiniteKernelSize.lean/06-jet_jetSeries_pairWeil_vacuumDatum.md#frag-9130c37e) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
-- [`New.exists_lift_ofAlgForm_eq_smul`](../../CompactLift/DefiniteThetaLift.lean/05-New.exists_lift_ofAlgForm_eq_smul.md#frag-96d89f4a) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
-- [`ReadsAt.pairWeil_localDatum_of_mem_supportedOn`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/05-ReadsAt.pairWeil_localDatum_of_mem_supportedOn.md#frag-df3f19b5) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
-- [`modKernelStdSpace_embFin_mul`](../../../../New/UpperBound/Kernels/DefiniteKernelSize.lean/02-modKernelStdSpace_embFin_mul.md#frag-e0761bba) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
-- [`formRep_liftY`](../../../../New/UpperBound/Objects/RowChain.lean/17-formRep_liftY.md#frag-e2c28cb8) · `src/New/UpperBound/Objects/RowChain.lean`
-- [`pairWeil_integrated_all`](35-pairWeil_integrated_all.md#frag-e3b8d735)
-- [`descentPairing_translate`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/66-descentPairing_translate.md#frag-ec352c43) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`weilMatrixCoeff_integrated`](../../../SiegelWeil/RallisInner/SharpData.lean/05-weilMatrixCoeff_integrated.md#frag-f4f0f772) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`New.exists_lift_ofAlgForm_eq_smul`](../../CompactLift/DefiniteThetaLift.lean/05-New.exists_lift_ofAlgForm_eq_smul.md#frag-96d89f4a) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
+- [`Modulus.exists_modKernel_flip`](../Flip.lean/18-Modulus.exists_modKernel_flip.md#frag-65f826fb) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`pairWeil_modDatum_stdLevel`](../KernelLaws.lean/09-pairWeil_modDatum_stdLevel.md#frag-860d28c1) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`pairWeil_integrated_all`](35-pairWeil_integrated_all.md#frag-e3b8d735)
+- [`ReadsAt.pairWeil_localDatum_of_mem_supportedOn`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/05-ReadsAt.pairWeil_localDatum_of_mem_supportedOn.md#frag-df3f19b5) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
+- [`DescentPair.omega_fockDatum_eq_inv_prod_smul`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/02-DescentPair.omega_fockDatum_eq_inv_prod_smul.md#frag-81bb5b93) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`normalizedDescent_classForm_mul`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/07-normalizedDescent_classForm_mul.md#frag-88306145) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`descentPairing_translate`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/66-descentPairing_translate.md#frag-ec352c43) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`descentPairing_translatedBlockFn_eq_zero`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/70-descentPairing_translatedBlockFn_eq_zero.md#frag-50e10f59) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`kernelForm_of_rowLength_eq_zero`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/19-kernelForm_of_rowLength_eq_zero.md#frag-70ef61ad) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`modKernelStdSpace_embFin_mul`](../../../../New/UpperBound/Kernels/DefiniteKernelSize.lean/02-modKernelStdSpace_embFin_mul.md#frag-e0761bba) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
+- [`jet_jetSeries_pairWeil_vacuumDatum`](../../../../New/UpperBound/Kernels/DefiniteKernelSize.lean/06-jet_jetSeries_pairWeil_vacuumDatum.md#frag-9130c37e) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
+- [`normalizedDescent_eq_smul_star_lift_swap`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/55-normalizedDescent_eq_smul_star_lift_swap.md#frag-8c8b5b15) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`formRep_liftY`](../../../../New/UpperBound/Objects/RowChain.lean/17-formRep_liftY.md#frag-e2c28cb8) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`twistedPairWeil_datumY_of_mem_levelY`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/08-twistedPairWeil_datumY_of_mem_levelY.md#frag-75468f77) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-a3c9e4ea"></a>
 ## 1 · `pairWeil_integrated_fin` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c84df620e7aa noted=c84df620e7aa -->

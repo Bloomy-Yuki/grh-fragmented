@@ -45,7 +45,7 @@ content_hash: 1407e90acbaa
 ## 1 · `IsTightFrame.join_family` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=29d652a90930 noted=29d652a90930 -->

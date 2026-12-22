@@ -45,7 +45,7 @@ content_hash: d13f15128e06
 ## 1 · `Polynomial.mapRingHom_pow_apply` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f7add0195ba1 noted=f7add0195ba1 -->

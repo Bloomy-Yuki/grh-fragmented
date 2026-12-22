@@ -44,21 +44,21 @@ content_hash: fc11a53fe5cb
 
 **Used by:**
 - [`PlaceData.exists_mem_congruenceSubgroup_of_inner_ne_zero`](15-PlaceData.exists_mem_congruenceSubgroup_of_inner_ne_zero.md#frag-4662fa25)
-- [`exists_mem_boxSet_hasMatrixSize_of_inner_ne_zero`](../FiniteDepth.lean/07-exists_mem_boxSet_hasMatrixSize_of_inner_ne_zero.md#frag-4c94eb19) · `src/New/Spanning/Frames/FiniteDepth.lean`
-- [`IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besselVector_apply`](../../MainTerm/KloostermanSum.lean/07-IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besse.md#frag-830c6ffa) · `src/New/Spanning/MainTerm/KloostermanSum.lean`
-- [`PlaceData.mem_unitaryLevel_one_of_inv_mul_mul_inv_mem`](../../MainTerm/KloostermanSum.lean/05-PlaceData.inv_mul_out_mem-and-5-more.md#frag-915a7008) · `src/New/Spanning/MainTerm/KloostermanSum.lean`
-- [`IsFillingData.card_reducedImage_mul_measure_congruenceSubgroup_eq`](../../MainTerm/GlobalToLocal.lean/24-IsFillingData.card_reducedImage_mul_measure_congruenceSubgro.md#frag-93a08631) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`IsFillingData.massIntegral_full_le`](../../MainTerm/FiniteSieveSystem.lean/03-IsFillingData.massIntegral_full_le.md#frag-c744785d) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
 - [`massRatio_ne_zero_and_ne_top`](21-massRatio_ne_zero_and_ne_top.md#frag-e66d2b5e)
 - [`pairingNormSq_mul_le_massRatio`](32-pairingNormSq_mul_le_massRatio.md#frag-ecd76509)
+- [`exists_mem_boxSet_hasMatrixSize_of_inner_ne_zero`](../FiniteDepth.lean/07-exists_mem_boxSet_hasMatrixSize_of_inner_ne_zero.md#frag-4c94eb19) · `src/New/Spanning/Frames/FiniteDepth.lean`
+- [`IsFillingData.massIntegral_full_le`](../../MainTerm/FiniteSieveSystem.lean/03-IsFillingData.massIntegral_full_le.md#frag-c744785d) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
+- [`IsFillingData.card_reducedImage_mul_measure_congruenceSubgroup_eq`](../../MainTerm/GlobalToLocal.lean/24-IsFillingData.card_reducedImage_mul_measure_congruenceSubgro.md#frag-93a08631) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`IsFillingData.mem_termsOver_iff`](../../MainTerm/GlobalToLocal.lean/26-IsFillingData.mem_termsOver_iff.md#frag-fa46f077) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`PlaceData.mem_unitaryLevel_one_of_inv_mul_mul_inv_mem`](../../MainTerm/KloostermanSum.lean/05-PlaceData.inv_mul_out_mem-and-5-more.md#frag-915a7008) · `src/New/Spanning/MainTerm/KloostermanSum.lean`
+- [`IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besselVector_apply`](../../MainTerm/KloostermanSum.lean/07-IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besse.md#frag-830c6ffa) · `src/New/Spanning/MainTerm/KloostermanSum.lean`
 <!-- /frag:links -->
 
 <a id="frag-352ee51c"></a>
 ## 1 · `IntegralPlace.unitaryLevel_le_unitaryLevel_one` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5afdc5d78c0d noted=5afdc5d78c0d -->

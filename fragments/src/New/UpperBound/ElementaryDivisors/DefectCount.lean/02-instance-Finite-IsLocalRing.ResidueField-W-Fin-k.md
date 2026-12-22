@@ -45,7 +45,7 @@ content_hash: 6fcd0c0fe360
 ## 1 · `instance [Finite (IsLocalRing.ResidueField W)] (τ : Fin k →…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8941d2ee4f39 noted=8941d2ee4f39 -->

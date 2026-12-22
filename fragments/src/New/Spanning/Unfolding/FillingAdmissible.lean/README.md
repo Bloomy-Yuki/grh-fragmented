@@ -38,7 +38,7 @@
 | 26 | [Short theorems: `N_le_pow`, `pow_div_le_pow_sub_one`](26-N_le_pow-and-1-more.md) | theorems | 767–783 | — | — | ⬜ | *not described yet* |
 | 27 | [`instance : D.filling.IsAdmissible`](27-instance-D.filling.IsAdmissible.md) | instance | 786–830 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [IndexOfProduct.lean](../../../../Lib/General/Groups/IndexOfProduct.lean/README.md) · [FrameMass.lean](../FrameMass.lean/README.md) · [PoincareSeries.lean](../PoincareSeries.lean/README.md) · [ReducedGroups.lean](../ReducedGroups.lean/README.md) · [EdgePairEvaluation.lean](../../../UpperBound/Seesaw/EdgePairEvaluation.lean/README.md) · [ShortColumns.lean](../../../UpperBound/Size/ShortColumns.lean/README.md)
+**Uses files:** [`src/Lib/General/Groups/IndexOfProduct.lean`](../../../../Lib/General/Groups/IndexOfProduct.lean/README.md) · [`src/New/Spanning/Unfolding/FrameMass.lean`](../FrameMass.lean/README.md) · [`src/New/Spanning/Unfolding/PoincareSeries.lean`](../PoincareSeries.lean/README.md) · [`src/New/Spanning/Unfolding/ReducedGroups.lean`](../ReducedGroups.lean/README.md) · [`src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`](../../../UpperBound/Seesaw/EdgePairEvaluation.lean/README.md) · [`src/New/UpperBound/Size/ShortColumns.lean`](../../../UpperBound/Size/ShortColumns.lean/README.md)
 
-**Used by files:** [SeriesPeriod.lean](../SeriesPeriod.lean/README.md) · [ArchimedeanSize.lean](../../../UpperBound/Size/ArchimedeanSize.lean/README.md)
+**Used by files:** [`src/New/Spanning/Unfolding/SeriesPeriod.lean`](../SeriesPeriod.lean/README.md) · [`src/New/UpperBound/Size/ArchimedeanSize.lean`](../../../UpperBound/Size/ArchimedeanSize.lean/README.md)
 <!-- /frag:index -->

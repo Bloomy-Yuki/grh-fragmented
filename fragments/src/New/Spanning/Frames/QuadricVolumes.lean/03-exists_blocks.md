@@ -40,15 +40,15 @@ content_hash: ef618f3ff143
 - [`blockRank`, `freeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292) · `src/New/Spanning/Frames/Levels.lean`
 
 **Used by:**
-- [`setLIntegral_orthonormalPart_le`](07-setLIntegral_orthonormalPart_le.md#frag-73e6bcc6)
 - [`fourierSqNormLe_floorQuadricMeasure`](../QuadricPlancherel.lean/05-fourierSqNormLe_floorQuadricMeasure.md#frag-928b2325) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
+- [`setLIntegral_orthonormalPart_le`](07-setLIntegral_orthonormalPart_le.md#frag-73e6bcc6)
 <!-- /frag:links -->
 
 <a id="frag-d1ae9889"></a>
 ## 1 · `exists_blocks` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4dd80fd5693e noted=4dd80fd5693e -->

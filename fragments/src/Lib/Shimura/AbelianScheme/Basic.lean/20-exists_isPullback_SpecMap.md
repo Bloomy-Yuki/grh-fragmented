@@ -47,7 +47,7 @@ content_hash: 10558fa55e8a
 ## 1 · `exists_isPullback_SpecMap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=34ac9f137d2d noted=34ac9f137d2d -->

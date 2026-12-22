@@ -35,16 +35,16 @@ content_hash: 05e939516cde
 <!-- frag:links -->
 **Source:** [`src/New/Congruences/FirstOrder/RibetLemma.lean` L2–57](../../../../../../src/New/Congruences/FirstOrder/RibetLemma.lean#L2-L57) · **File overview:** [RibetLemma.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Congruences/FirstOrder/RibetMatrices.lean`](../RibetMatrices.lean/README.md)
+- [`src/New/Congruences/FirstOrder/RibetMethod.lean`](../RibetMethod.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-adc5bc4a"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=48c02f371184 noted=48c02f371184 -->
@@ -56,10 +56,7 @@ import New.Congruences.FirstOrder.RibetMethod
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-b7e6a50c"></a>

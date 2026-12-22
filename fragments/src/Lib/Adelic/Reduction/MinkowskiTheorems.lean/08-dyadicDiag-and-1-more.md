@@ -41,24 +41,24 @@ content_hash: 2b22374e57b3
 - [`twoAtInfinity`](06-twoAtInfinity.md#frag-b3d301d0)
 
 **Used by:**
-- [`Space.exists_encard_le_of_mem_profileBases`](../FiniteVolume.lean/24-Space.exists_encard_le_of_mem_profileBases.md#frag-1240f2e5) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
-- [`Core.two_pow_sq_le_encard_profileBases`](../FiniteVolume.lean/18-Core.two_pow_sq_le_encard_profileBases.md#frag-2dc314de) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
-- [`New.SiegelWeil.tendsto_zeroTerm_of_notMem`](../../../SiegelWeil/Formula/WeilRange.lean/11-New.SiegelWeil.tendsto_zeroTerm_of_notMem.md#frag-37262b23) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`exists_mul_twoAtInfinity_pow_mul_eq_toAdele`](../FiniteVolume.lean/02-exists_mul_twoAtInfinity_pow_mul_eq_toAdele.md#frag-3a6c08cd) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`exists_isCompact_profileBases`](../FiniteVolume.lean/05-exists_isCompact_profileBases.md#frag-442ec6d3) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`Core.two_pow_sq_le_encard_profileBases`](../FiniteVolume.lean/18-Core.two_pow_sq_le_encard_profileBases.md#frag-2dc314de) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`Space.exists_encard_le_of_mem_profileBases`](../FiniteVolume.lean/24-Space.exists_encard_le_of_mem_profileBases.md#frag-1240f2e5) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`dyadicDiag_inv_mulVec_apply`](11-ideleAbs_det_dyadicDiag_natCast-and-3-more.md#frag-565989b4)
-- [`normalisedTorus_zero`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/22-normalisedTorus_zero-and-1-more.md#frag-b31aa82a) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`theta_normalisedTorus_le`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/23-theta_normalisedTorus_le.md#frag-b916fb3d) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`encard_le_of_dyadic_box`](29-encard_le_of_dyadic_box.md#frag-b9a7aa5d)
 - [`normalisedTorus`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/21-normalisedTorus.md#frag-bd677ef8) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm`](../../../SiegelWeil/Formula/WeilRange.lean/12-New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm.md#frag-e96b43e4) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`normalisedTorus_zero`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/22-normalisedTorus_zero-and-1-more.md#frag-b31aa82a) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`theta_normalisedTorus_le`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/23-theta_normalisedTorus_le.md#frag-b916fb3d) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`New.SiegelWeil.lCoord_mul_levi_dyadicDiag`](../../../SiegelWeil/Formula/WeilRange.lean/09-New.SiegelWeil.lCoord_mul_levi_dyadicDiag.md#frag-ea42ba1e) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`New.SiegelWeil.tendsto_zeroTerm_of_notMem`](../../../SiegelWeil/Formula/WeilRange.lean/11-New.SiegelWeil.tendsto_zeroTerm_of_notMem.md#frag-37262b23) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm`](../../../SiegelWeil/Formula/WeilRange.lean/12-New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm.md#frag-e96b43e4) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`exists_compact_gram_entry`](../FiniteVolume.lean/04-exists_compact_gram_entry.md#frag-34681e4a) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`Space.exists_isCompact_gram_entry_mem`](../FiniteVolume.lean/19-Space.exists_isCompact_gram_entry_mem.md#frag-3fa32792) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`Space.exists_perm_natAbs_add_le`](../FiniteVolume.lean/20-Space.exists_perm_natAbs_add_le.md#frag-477594c4) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`Space.encard_profileBases_mul_le_lintegral`](../FiniteVolume.lean/22-Space.encard_profileBases_mul_le_lintegral.md#frag-60ceaf91) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
-- [`Space.lintegral_encard_ne_top`](../FiniteVolume.lean/25-Space.lintegral_encard_ne_top.md#frag-83e4e697) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`Space.lintegral_ne_top_of_le_encard_profileBases`](../FiniteVolume.lean/23-Space.lintegral_ne_top_of_le_encard_profileBases.md#frag-a0466da1) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`Space.lintegral_encard_ne_top`](../FiniteVolume.lean/25-Space.lintegral_encard_ne_top.md#frag-83e4e697) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 <!-- /frag:links -->
 
 <a id="frag-9adb6295"></a>

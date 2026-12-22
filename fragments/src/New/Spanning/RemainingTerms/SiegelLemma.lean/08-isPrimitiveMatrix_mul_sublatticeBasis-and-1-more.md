@@ -45,14 +45,14 @@ content_hash: f09bdad40588
 - [`finAdeleMatrix`](02-finAdeleMatrix.md#frag-44a30aad)
 
 **Used by:**
+- [`saturatedLattice_le`, `isLatticeOfRank_saturatedLattice`, `discriminant_saturatedLattice`](../Discriminants.lean/37-saturatedLattice_le-and-2-more.md#frag-82af6b32) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`one_le_sublatticeDiscriminant`](../Discriminants.lean/38-one_le_sublatticeDiscriminant.md#frag-a6145e90) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`IsLatticeOfRank.exists_eq_colLattice_sublatticeBasis_mul`](../Discriminants.lean/39-IsLatticeOfRank.exists_eq_colLattice_sublatticeBasis_mul.md#frag-c91fd78b) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`submoduleIndex_smul_saturatedLattice`](../FrameParts.lean/09-submoduleIndex_smul_saturatedLattice.md#frag-3e069f32) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`encard_rowVanishesModPiN_le`](../LatticesOfCorank.lean/16-encard_rowVanishesModPiN_le.md#frag-20e8a03c) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 - [`exists_saturatedLattice_encard_rowVanishesModPiN_le`](../LatticesOfCorank.lean/17-exists_saturatedLattice_encard_rowVanishesModPiN_le.md#frag-3d7b9ab8) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
-- [`submoduleIndex_smul_saturatedLattice`](../FrameParts.lean/09-submoduleIndex_smul_saturatedLattice.md#frag-3e069f32) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`saturatedLattice_le`, `isLatticeOfRank_saturatedLattice`, `discriminant_saturatedLattice`](../Discriminants.lean/37-saturatedLattice_le-and-2-more.md#frag-82af6b32) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 - [`sublatticeDiscriminant_mul_index_sq_le`](13-sublatticeDiscriminant_mul_index_sq_le.md#frag-86b11267)
-- [`one_le_sublatticeDiscriminant`](../Discriminants.lean/38-one_le_sublatticeDiscriminant.md#frag-a6145e90) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 - [`siegel_lemma`](23-siegel_lemma.md#frag-b19a5058)
-- [`IsLatticeOfRank.exists_eq_colLattice_sublatticeBasis_mul`](../Discriminants.lean/39-IsLatticeOfRank.exists_eq_colLattice_sublatticeBasis_mul.md#frag-c91fd78b) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 - [`sub_one_mulVec_mem_colSpan_isotropicFramePair`](../Gain.lean/23-sub_one_mulVec_mem_colSpan_isotropicFramePair.md#frag-917a5202) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`exists_finAdeleMatrix_mul_eq_sublatticeBasis_mul`](10-exists_finAdeleMatrix_mul_eq_sublatticeBasis_mul.md#frag-a4ced73c)
 <!-- /frag:links -->

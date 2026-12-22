@@ -49,7 +49,7 @@ content_hash: f5b31b713271
 ## 1 · `instance [hD : IsBaseAdapted D] {r : n₁ → ℤˣ} {W : Space E…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9d70983f3f9f noted=9d70983f3f9f -->

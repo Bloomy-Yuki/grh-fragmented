@@ -49,7 +49,7 @@ content_hash: 5e2c0138baee
 ## 1 · `eventually_mostFrobenii_of_open` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d0fb72fe929e noted=d0fb72fe929e -->

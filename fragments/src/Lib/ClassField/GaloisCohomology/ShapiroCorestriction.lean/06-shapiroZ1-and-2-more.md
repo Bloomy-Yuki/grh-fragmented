@@ -49,15 +49,15 @@ content_hash: 8211f4ee5101
 - [`sum`](../ContinuousCocycles.lean/37-sum.md#frag-2b420b8d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
-- [`DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le`](../../LocalDuality/DualityInequality.lean/03-DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le.md#frag-79971350) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 - [`HoldsCorestrictions`](17-HoldsCorestrictions.md#frag-a00f36c5)
-- [`mapH2_sum_eq_index_smul`](12-mapH2_sum_eq_index_smul.md#frag-747668db)
+- [`DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le`](../../LocalDuality/DualityInequality.lean/03-DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le.md#frag-79971350) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 - [`shapiroH2_injective`](10-shapiroH2_injective.md#frag-7aeb1286)
+- [`mapH2_sum_eq_index_smul`](12-mapH2_sum_eq_index_smul.md#frag-747668db)
 - [`cyclicClass_corestrictH0`](13-cyclicClass_corestrictH0.md#frag-fdb54f19)
-- [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-7144f842) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`QZChar.exists_corestrictH0_eq_of_cyclicClass_eq_zero`](../KummerCyclicClasses.lean/23-QZChar.exists_corestrictH0_eq_of_cyclicClass_eq_zero.md#frag-87c3be3a) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`QZChar.cyclicClass_spec`](../KummerCyclicClasses.lean/24-QZChar.cyclicClass_spec.md#frag-c89ec2f3) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`corestrictH0_ofBase_eq_norm`](../KummerCyclicClasses.lean/25-corestrictH0_ofBase_eq_norm.md#frag-e3b56853) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-7144f842) · `src/Lib/ClassField/Local/InvariantMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-1aaf7035"></a>

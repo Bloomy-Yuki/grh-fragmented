@@ -61,7 +61,7 @@ content_hash: 10982513de0c
 ## 1 · `IsEdgeFamily.exists_lift_eq_realConv` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8698f95713a0 noted=8698f95713a0 -->

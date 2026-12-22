@@ -43,15 +43,15 @@ content_hash: 1295892fa77d
 - [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Functional`, `Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e) · `src/Lib/PadicHodge/Kisin/Modules.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/General/LinearAlgebra/MatrixNormBounds.lean`](../../../../Lib/General/LinearAlgebra/MatrixNormBounds.lean/README.md)
+- [`src/New/Congruences/Lifting/ExponentLattices.lean`](../ExponentLattices.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-d3dcf848"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=31e17979514f noted=31e17979514f -->
@@ -63,10 +63,7 @@ import New.Congruences.Lifting.ExponentLattices
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-dc93e47d"></a>

@@ -38,23 +38,23 @@ content_hash: 5eaab76ee245
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`instance : SMulDistribClass G Ainf WittCFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/32-instance-SMulDistribClass-G-Ainf-WittCFlat-and-3-more.md#frag-21bf31d2) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`New.Lift.uniform_period_bound`](../../../PadicHodge/Limit/CrystallineLimit.lean/06-New.Lift.uniform_period_bound.md#frag-27ff3246) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
-- [`IsWeilPair.smul_eq_of_fixed_nearOne`](../../../PadicHodge/Crystalline/Regularity.lean/13-IsWeilPair.smul_eq_of_fixed_nearOne.md#frag-56d499b4) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`finite_ramified`](../../../ClassField/Places/ValuationSubrings.lean/20-finite_ramified.md#frag-67179da3) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`crysCocycles.finrank_eq`](../../../PadicHodge/BlochKato.lean/29-crysCocycles.finrank_eq.md#frag-8e94819e) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`IsWeilPair.smul_eq_of_fixed_nearOne`](../../../PadicHodge/Crystalline/Regularity.lean/13-IsWeilPair.smul_eq_of_fixed_nearOne.md#frag-56d499b4) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia_fixes`](../../../PadicHodge/Crystalline/Regularity.lean/28-New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia.md#frag-b5d33ca9) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`smul_mem_amaxImage`](../../../PadicHodge/Kisin/Bicommutant.lean/03-map_p_pow_mul-and-1-more.md#frag-6b41b979) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`pow_smul_gal_sub_mem_span_of_dvd`](../../../PadicHodge/Kisin/FrameTheorem.lean/42-pow_smul_gal_sub_mem_span_of_dvd.md#frag-839e89f1) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`crysCocycles.finrank_eq`](../../../PadicHodge/BlochKato.lean/29-crysCocycles.finrank_eq.md#frag-8e94819e) · `src/Lib/PadicHodge/BlochKato.lean`
-- [`New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia_fixes`](../../../PadicHodge/Crystalline/Regularity.lean/28-New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia.md#frag-b5d33ca9) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
-- [`frobEnd_algebraMap`](../../../PadicHodge/PeriodRings/Ainf.lean/30-frobEnd_algebraMap.md#frag-ca3f50ef) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`New.Lift.uniform_period_bound`](../../../PadicHodge/Limit/CrystallineLimit.lean/06-New.Lift.uniform_period_bound.md#frag-27ff3246) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`isCrystalline_of_trace_limit`](../../../PadicHodge/Limit/CrystallineLimit.lean/18-isCrystalline_of_trace_limit.md#frag-cc40d147) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
+- [`frobEnd_algebraMap`](../../../PadicHodge/PeriodRings/Ainf.lean/30-frobEnd_algebraMap.md#frag-ca3f50ef) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`instance : SMulDistribClass G Ainf WittCFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/32-instance-SMulDistribClass-G-Ainf-WittCFlat-and-3-more.md#frag-21bf31d2) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`BdR.smul_algebraMap_padicAlgCl`](../../../PadicHodge/PeriodRings/DeRhamPeriods.lean/21-BdR.smul_algebraMap_padicAlgCl.md#frag-e25db246) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`exists_ainfToBPlus_eq_p_pow_mul_sub_z_mul`](../../../PadicHodge/RadiusLemma.lean/15-exists_ainfToBPlus_eq_p_pow_mul_sub_z_mul.md#frag-fd6f7cf7) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`instance : SMulDistribClass FrobGal Ainf Amax`, `instance : SMulDistribClass FrobGal Amax BPlus`, `instance : SMulDistribClass FrobGal Ainf BPlus`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/15-instance-SMulDistribClass-FrobGal-Ainf-Amax-and-5-more.md#frag-044b91f0) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`instance : SMulDistribClass (Gp p) R BdRPlus`](../../../PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-183d43c6) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`instance [SMul FrobGal R] [Algebra R BPlus] [SMulDistribCla…`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/18-actBmax-and-3-more.md#frag-30705a44) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`instance : SMulDistribClass (Gp p) Bmax BdR`](../../../PadicHodge/PeriodRings/DeRhamPeriods.lean/20-instance-SMulDistribClass-Gp-p-Bmax-BdR.md#frag-97d34da3) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
+- [`instance : SMulDistribClass (Gp p) R BdRPlus`](../../../PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-183d43c6) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`instance : SMulDistribClass (Gp p) R BdR`](../../../PadicHodge/PeriodRings/DeRhamPeriods.lean/15-instance-CharZero-BdR-and-5-more.md#frag-9efb5ba4) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
+- [`instance : SMulDistribClass (Gp p) Bmax BdR`](../../../PadicHodge/PeriodRings/DeRhamPeriods.lean/20-instance-SMulDistribClass-Gp-p-Bmax-BdR.md#frag-97d34da3) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 <!-- /frag:links -->
 
 <a id="frag-a7ee6c14"></a>

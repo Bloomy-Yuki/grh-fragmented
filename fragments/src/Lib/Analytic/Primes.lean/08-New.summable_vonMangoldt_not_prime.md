@@ -45,7 +45,7 @@ content_hash: 58094775e18f
 ## 1 · `New.summable_vonMangoldt_not_prime` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=396bd0b88e1c noted=396bd0b88e1c -->

@@ -42,23 +42,23 @@ content_hash: 5010f1b4053a
 - [`dualLattice_inf_latticeOver_top`](25-dualLattice_inf_latticeOver_top.md#frag-81a8d4fe)
 
 **Used by:**
-- [`mem_lagrangian_of_bicharacter_sq`](40-mem_lagrangian_of_bicharacter_sq.md#frag-05f11103)
-- [`thetaNorm_thetaCoord`](54-thetaNorm_thetaCoord.md#frag-0d4436b2)
-- [`riemannPhase_rescaledBeta_eq`](37-riemannPhase_rescaledBeta_eq.md#frag-16ce328f)
-- [`thetaCoord_mem_thetaSpace`](45-thetaCoord_mem_thetaSpace.md#frag-2cd7f86d)
-- [`formSpan_eq_normBall`](55-formSpan_eq_normBall.md#frag-2fb028aa)
 - [`discreteTopology_latticeOver_lagrangian`](35-discreteTopology_latticeOver_lagrangian.md#frag-4103a4fa)
-- [`ThetaTori.PeriodMap.multiplier_eq_of_pullback`](../../Uniformisation/TorusModel.lean/03-ThetaTori.PeriodMap.multiplier_eq_of_pullback.md#frag-901e1811) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`riemannPhase_rescaledBeta_eq`](37-riemannPhase_rescaledBeta_eq.md#frag-16ce328f)
+- [`mem_lagrangian_of_bicharacter_sq`](40-mem_lagrangian_of_bicharacter_sq.md#frag-05f11103)
+- [`thetaCoord_mem_thetaSpace`](45-thetaCoord_mem_thetaSpace.md#frag-2cd7f86d)
 - [`thetaCoord_eq_normalizedShift`](48-thetaCoord_eq_normalizedShift.md#frag-912cc168)
-- [`exists_isTranslationLift_of_mem_dualLattice`](../../Uniformisation/TorusModel.lean/11-exists_isTranslationLift_of_mem_dualLattice.md#frag-a778574b) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`thetaNorm_thetaCoord`](54-thetaNorm_thetaCoord.md#frag-0d4436b2)
+- [`formSpan_eq_normBall`](55-formSpan_eq_normBall.md#frag-2fb028aa)
+- [`ThetaTori.PeriodMap.multiplier_eq_of_pullback`](../../Uniformisation/TorusModel.lean/03-ThetaTori.PeriodMap.multiplier_eq_of_pullback.md#frag-901e1811) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`card_nsmul_mem_of_mem_dualLattice`](../../Uniformisation/TorusModel.lean/10-card_nsmul_mem_of_mem_dualLattice.md#frag-e5c6c0d0) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`exists_isTranslationLift_of_mem_dualLattice`](../../Uniformisation/TorusModel.lean/11-exists_isTranslationLift_of_mem_dualLattice.md#frag-a778574b) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-7966289a"></a>
 ## 1 · `dualLattice_periodLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ee3488ce396f noted=ee3488ce396f -->

@@ -42,15 +42,15 @@ content_hash: 67c1b409188e
 - [`evalClassReps_injective`](05-evalClassReps_apply-and-1-more.md#frag-4ed43a00)
 
 **Used by:**
-- [`instance : FiniteDimensional ℂ (S.LevelForm H χ κ e)`](../PAdicGauge.lean/33-instance-FiniteDimensional-C-S.LevelForm-H-e.md#frag-4bcbeb42) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`finite_formTranslation_levelSpace`](26-finite_formTranslation_levelSpace.md#frag-d92236b5)
+- [`instance : FiniteDimensional ℂ (S.LevelForm H χ κ e)`](../PAdicGauge.lean/33-instance-FiniteDimensional-C-S.LevelForm-H-e.md#frag-4bcbeb42) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 <!-- /frag:links -->
 
 <a id="frag-9393ecf8"></a>
 ## 1 · `finite_levelSpace_smoothFormRep` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1e0692cb2ff9 noted=1e0692cb2ff9 -->

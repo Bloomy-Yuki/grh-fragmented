@@ -47,8 +47,8 @@ content_hash: 307819fa3f6a
 - [`stepWeight_le_card_div`](29-stepWeight_le_card_div.md#frag-f45305d2)
 
 **Used by:**
-- [`stepWeight_le_two_mul_rpow_of_isSplit`](34-stepWeight_le_two_mul_rpow_of_isSplit.md#frag-55489824)
 - [`tsum_stepWeight_conjClosure_singleton_le`](32-tsum_stepWeight_conjClosure_singleton_le.md#frag-8e53588f)
+- [`stepWeight_le_two_mul_rpow_of_isSplit`](34-stepWeight_le_two_mul_rpow_of_isSplit.md#frag-55489824)
 <!-- /frag:links -->
 
 <a id="frag-0fe0da20"></a>

@@ -44,16 +44,16 @@ content_hash: e8e90ac471b7
 - [`dvd_iff_norm_le`](../../../../Lib/General/Algebra/SeriesCongruences.lean/21-dvd_iff_norm_le.md#frag-176ed9e7) · `src/Lib/General/Algebra/SeriesCongruences.lean`
 
 **Used by:**
+- [`norm_pow_sub_conj_partner_le`](07-norm_pow_sub_conj_partner_le.md#frag-c30514cc)
 - [`norm_conj_pow_sub_partner_le`](08-norm_conj_pow_sub_partner_le.md#frag-8cd050b3)
 - [`dvd_pow_sub_sum_partner`](09-dvd_pow_sub_sum_partner.md#frag-c02fb93e)
-- [`norm_pow_sub_conj_partner_le`](07-norm_pow_sub_conj_partner_le.md#frag-c30514cc)
 <!-- /frag:links -->
 
 <a id="frag-8a9ac0e9"></a>
 ## 1 · `piPrimeInt_dvd_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=100835fe0b11 noted=100835fe0b11 -->

@@ -41,20 +41,20 @@ content_hash: 2e2bc009920b
 - [`adeleMap_mem_Ô`](../../../Adelic/Adeles/Basic.lean/82-adeleMap_mem_O-and-4-more.md#frag-4c240fe9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`exists_isTameAtLevel_intAdeleMap`](34-exists_isTameAtLevel_intAdeleMap.md#frag-0b56b9ab)
-- [`exists_intAdeleMap_eq_isUnit_sub_star`](29-exists_intAdeleMap_eq_isUnit_sub_star.md#frag-1aa09ee4)
+- [`intAdeleMap_iterate`](27-intAdeleMap_iterate.md#frag-b6beab49)
+- [`exists_intAdeleMap_eq_isUnit_sub_star`](29-exists_intAdeleMap_eq_isUnit_sub_star.md#frag-ab0b8712)
+- [`isMatchingLevel_congruenceLevel`](31-isMatchingLevel_congruenceLevel.md#frag-b78f1a24)
+- [`exists_isTameAtLevel_intAdeleMap`](34-exists_isTameAtLevel_intAdeleMap.md#frag-5ae3a93f)
+- [`exists_isBaseChangeLevel`](35-exists_isBaseChangeLevel.md#frag-b8ff369d)
 - [`exists_local_norm_eq`](../IwahoriEigenforms.lean/14-exists_local_norm_eq.md#frag-2f865d60) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`cocyclesSplit_comap_proIwahori`](../IwahoriEigenforms.lean/18-cocyclesSplit_comap_proIwahori.md#frag-316c1828) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`isMatchingLevel_congruenceLevel`](31-isMatchingLevel_congruenceLevel.md#frag-a4ead7ba)
-- [`intAdeleMap_iterate`](27-intAdeleMap_iterate.md#frag-b6beab49)
-- [`exists_isBaseChangeLevel`](35-exists_isBaseChangeLevel.md#frag-b8ff369d)
 <!-- /frag:links -->
 
 <a id="frag-b37b1b07"></a>
 ## 1 · `intAdeleMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=54950d6aa5eb noted=54950d6aa5eb -->

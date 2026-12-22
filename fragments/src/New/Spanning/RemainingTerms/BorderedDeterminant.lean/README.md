@@ -47,7 +47,7 @@
 | 35 | [`HasCellRank.minorGauge_eq`](35-HasCellRank.minorGauge_eq.md) | lemma | 804–823 | — | — | ⬜ | *not described yet* |
 | 36 | [`HasCellRank.maxGauge_eq`](36-HasCellRank.maxGauge_eq.md) | lemma | 826–850 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Link.lean](../../Unfolding/Link.lean/README.md)
+**Uses files:** [`src/New/Spanning/Unfolding/Link.lean`](../../Unfolding/Link.lean/README.md)
 
-**Used by files:** [Data.lean](../Data.lean/README.md) · [OneRealPlace.lean](../OneRealPlace.lean/README.md) · [OrthogonalLifts.lean](../OrthogonalLifts.lean/README.md) · [ReducedPoints.lean](../../Unfolding/ReducedPoints.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/Data.lean`](../Data.lean/README.md) · [`src/New/Spanning/RemainingTerms/OneRealPlace.lean`](../OneRealPlace.lean/README.md) · [`src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`](../OrthogonalLifts.lean/README.md) · [`src/New/Spanning/Unfolding/ReducedPoints.lean`](../../Unfolding/ReducedPoints.lean/README.md)
 <!-- /frag:index -->

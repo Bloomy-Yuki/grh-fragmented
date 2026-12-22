@@ -54,11 +54,11 @@ content_hash: 9941a34c6c16
 
 **Used by:**
 - [`exists_sub_mem_deepElements_of_smul_sub_mem`](../FewLowJumps.lean/05-exists_sub_mem_deepElements_of_smul_sub_mem.md#frag-2add412f) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`pointsOver_nonempty_of_costs`](../SidePoints.lean/35-pointsOver_nonempty_of_costs.md#frag-529b2361) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`mem_stopPoints_of_down`](../SafeMoves.lean/29-mem_stopPoints_of_down.md#frag-5f86f095) · `src/New/Congruences/Lifting/SafeMoves.lean`
-- [`JumpLattice.mem_withOrders_of_add_E_smul_mem`](../LongGap.lean/06-JumpLattice.mem_withOrders_of_add_E_smul_mem.md#frag-857a90a5) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`relLength_deepConstants_add_one_le`](../FewLowJumps.lean/15-relLength_deepConstants_add_one_le.md#frag-a79a644b) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`JumpLattice.mem_withOrders_of_add_E_smul_mem`](../LongGap.lean/06-JumpLattice.mem_withOrders_of_add_E_smul_mem.md#frag-857a90a5) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`mem_stopPoints_of_down`](../SafeMoves.lean/29-mem_stopPoints_of_down.md#frag-5f86f095) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`JumpLattice.mem_withOrders_raisedOrdersAtZero_of_gap`](../SidePoints.lean/10-JumpLattice.mem_withOrders_raisedOrdersAtZero_of_gap.md#frag-d3aac6ca) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`pointsOver_nonempty_of_costs`](../SidePoints.lean/35-pointsOver_nonempty_of_costs.md#frag-529b2361) · `src/New/Congruences/Lifting/SidePoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-c942aa2f"></a>

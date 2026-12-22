@@ -45,16 +45,16 @@ content_hash: bf6776de5b70
 - [`eq_of_linkSource_eq_of_linkTarget_eq`](20-eq_of_linkSource_eq_of_linkTarget_eq.md#frag-48212b85)
 
 **Used by:**
-- [`mem_commonLink`](../TermStructure.lean/20-mem_commonLink.md#frag-18f6f4a8) · `src/New/Spanning/Unfolding/TermStructure.lean`
-- [`_root_.New.mem_link_iff_orthogonal`](47-_root_.New.mem_link_iff_orthogonal.md#frag-9e0f8354)
 - [`linkIsometry_eq_iff`](45-linkIsometry_eq_iff-and-1-more.md#frag-9f4b2e16)
+- [`_root_.New.mem_link_iff_orthogonal`](47-_root_.New.mem_link_iff_orthogonal.md#frag-9e0f8354)
+- [`mem_commonLink`](../TermStructure.lean/20-mem_commonLink.md#frag-18f6f4a8) · `src/New/Spanning/Unfolding/TermStructure.lean`
 <!-- /frag:links -->
 
 <a id="frag-3a144ae2"></a>
 ## 1 · `mem_link_iff_linkIsometry` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d3f285d16751 noted=d3f285d16751 -->

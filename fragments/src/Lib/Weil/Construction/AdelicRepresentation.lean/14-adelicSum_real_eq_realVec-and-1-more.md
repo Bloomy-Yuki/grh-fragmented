@@ -42,8 +42,8 @@ content_hash: 2b38b24abc2e
 
 **Used by:**
 - [`entireTheta_translate_finiteImage`](../ThetaJets.lean/12-entireTheta_translate_finiteImage.md#frag-ea4c022e) · `src/Lib/Weil/Construction/ThetaJets.lean`
-- [`vacuumFn_eq_prod`](16-vacuumFn_eq_prod.md#frag-02630258)
 - [`adelicHeisenberg_beta_eq_prod`](15-adelicHeisenberg_beta_eq_prod.md#frag-da37210e)
+- [`vacuumFn_eq_prod`](16-vacuumFn_eq_prod.md#frag-02630258)
 <!-- /frag:links -->
 
 <a id="frag-265dab17"></a>

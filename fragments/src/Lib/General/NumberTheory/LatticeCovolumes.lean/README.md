@@ -41,7 +41,7 @@
 | 29 | [`volume_fundamentalDomain_basisOneI`](29-volume_fundamentalDomain_basisOneI.md) | lemma | 807–811 | — | — | ⬜ | *not described yet* |
 | 30 | [`exists_isAddFundamentalDomain_of_integral`](30-exists_isAddFundamentalDomain_of_integral.md) | lemma | 814–850 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MinkowskiTheorems.lean](../../../Adelic/Reduction/MinkowskiTheorems.lean/README.md) · [AdelicFrames.lean](../../../Shimura/Uniformisation/AdelicFrames.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`](../../../Adelic/Reduction/MinkowskiTheorems.lean/README.md) · [`src/Lib/Shimura/Uniformisation/AdelicFrames.lean`](../../../Shimura/Uniformisation/AdelicFrames.lean/README.md)
 
-**Used by files:** [SiegelLemma.lean](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/SiegelLemma.lean`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/README.md)
 <!-- /frag:index -->

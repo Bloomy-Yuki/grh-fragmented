@@ -40,9 +40,9 @@ content_hash: 650c221c8a13
 - [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 
 **Used by:**
-- [`IsChartOf.exists_isPeriodMatrixOf`](40-IsChartOf.exists_isPeriodMatrixOf.md#frag-222f40f5)
 - [`_root_.New.Period.HasInvariantColumns.frobTwist`](31-_root_.New.Period.HasInvariantColumns.frobTwist.md#frag-364e9690)
 - [`IsChartOf.exists_transition_matrix`](38-IsChartOf.exists_transition_matrix.md#frag-79c7e6ec)
+- [`IsChartOf.exists_isPeriodMatrixOf`](40-IsChartOf.exists_isPeriodMatrixOf.md#frag-222f40f5)
 - [`exists_map_eq_pow_smul_of_hasInvariantColumns`](36-exists_map_eq_pow_smul_of_hasInvariantColumns.md#frag-35750575)
 <!-- /frag:links -->
 

@@ -47,7 +47,7 @@ content_hash: 0ec3a1496eb8
 ## 1 · `finVec_comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9fdd1d9719e0 noted=9fdd1d9719e0 -->

@@ -45,8 +45,8 @@ content_hash: 896c22f6d910
 
 **Used by:**
 - [`isAppellHumbert_of_le`](31-isAppellHumbert_of_le.md#frag-39fcf4a1)
-- [`thetaShift_thetaCoord`](50-thetaShift_thetaCoord.md#frag-47dab24c)
 - [`thetaCoord_eq_normalizedShift`](48-thetaCoord_eq_normalizedShift.md#frag-912cc168)
+- [`thetaShift_thetaCoord`](50-thetaShift_thetaCoord.md#frag-47dab24c)
 <!-- /frag:links -->
 
 <a id="frag-157230ff"></a>

@@ -49,7 +49,7 @@ content_hash: 239f930eb132
 ## 1 · `piM_sq_mem_placeAt_descentPair_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=834828863f4f noted=834828863f4f -->

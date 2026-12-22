@@ -37,15 +37,15 @@ content_hash: 0fcfb3b3f52e
 
 **Depends on:**
 - [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Cohomology/Etale/RelativeChains.lean`](../../../Cohomology/Etale/RelativeChains.lean/README.md)
+- [`src/Lib/General/Algebra/PerfectAlgebras.lean`](../../../General/Algebra/PerfectAlgebras.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-f35a7a27"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=24455d441940 noted=24455d441940 -->
@@ -57,10 +57,7 @@ import Lib.General.Algebra.PerfectAlgebras
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-538d16c5"></a>

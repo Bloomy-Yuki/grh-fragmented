@@ -17,7 +17,7 @@
 | 5 | [`firstColsCoord`](05-firstColsCoord.md) | def | 124–135 | — | — | ⬜ | *not described yet* |
 | 6 | [`twoSidedSubst_firstColsCoord`](06-twoSidedSubst_firstColsCoord.md) | lemma | 138–185 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ExchangeData.lean](../ExchangeData.lean/README.md)
+**Uses files:** [`src/New/OneLift/ComparisonOperator/ExchangeData.lean`](../ExchangeData.lean/README.md)
 
-**Used by files:** [ExplicitMatching.lean](../../../Determinant/Exchange/ExplicitMatching.lean/README.md) · [LineCoordinates.lean](../LineCoordinates.lean/README.md) · [DefiniteKernelSize.lean](../../../UpperBound/Kernels/DefiniteKernelSize.lean/README.md)
+**Used by files:** [`src/New/Determinant/Exchange/ExplicitMatching.lean`](../../../Determinant/Exchange/ExplicitMatching.lean/README.md) · [`src/New/OneLift/ComparisonOperator/LineCoordinates.lean`](../LineCoordinates.lean/README.md) · [`src/New/UpperBound/Kernels/DefiniteKernelSize.lean`](../../../UpperBound/Kernels/DefiniteKernelSize.lean/README.md)
 <!-- /frag:index -->

@@ -45,8 +45,8 @@ content_hash: f80f4c998ae0
 - [`IsHermitianInvolution`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`mul_apply_eStar_of_rowCoords`](22-mul_apply_eStar_of_rowCoords.md#frag-209b1782)
 - [`rowCoords_mul_fst`](21-rowCoords_mul_fst.md#frag-f8f9a738)
+- [`mul_apply_eStar_of_rowCoords`](22-mul_apply_eStar_of_rowCoords.md#frag-209b1782)
 <!-- /frag:links -->
 
 <a id="frag-6ddbf5a4"></a>

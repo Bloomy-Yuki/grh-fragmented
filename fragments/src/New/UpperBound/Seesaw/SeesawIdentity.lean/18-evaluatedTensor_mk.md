@@ -53,7 +53,7 @@ content_hash: e20611df022b
 ## 1 · `evaluatedTensor_mk` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=573af85b8d38 noted=573af85b8d38 -->

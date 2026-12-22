@@ -36,16 +36,17 @@ content_hash: cac672d09e30
 **Source:** [`src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean` L140–147](../../../../../../src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean#L140-L147) · **File overview:** [LocalFormTypes.lean](README.md)
 
 **Depends on:**
+- [`IsUnitary`](../../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`Space.invariantForm`](05-Space.invariantForm.md#frag-51944109)
 - [`exists_isUnitary_formTranslation`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/25-exists_isUnitary_formTranslation.md#frag-4730f38a) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`Patching.localFormRep`, `Patching.embedAtSplit`](02-Patching.embedAtSplit-and-1-more.md#frag-27047a28)
 
 **Used by:**
-- [`isParahoricCompatible_galRep`](../IwahoriCompatibility.lean/16-isParahoricCompatible_galRep.md#frag-13f1df8c) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`isRoot_hecke_chain`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/12-isRoot_hecke_chain.md#frag-6cd131bf) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 - [`IsIwahoriEigen.exists_hasHeckePolyAt`](../IwahoriCompatibility.lean/05-IsIwahoriEigen.exists_hasHeckePolyAt.md#frag-c1fb0bae) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`isParahoricCompatible_galRep`](../IwahoriCompatibility.lean/16-isParahoricCompatible_galRep.md#frag-13f1df8c) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`New.GaloisRep.Attached.isLabelledAt_one`](../LabelCompatibility.lean/11-New.GaloisRep.Attached.isLabelledAt_one.md#frag-db0bc15d) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`isRoot_hecke_chain`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/12-isRoot_hecke_chain.md#frag-6cd131bf) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 <!-- /frag:links -->
 
 <a id="frag-23bc2114"></a>
@@ -61,7 +62,7 @@ variable (V κ) in
 lemma Space.isUnitary_formTranslation : IsUnitary (V.formTranslation κ) (V.invariantForm κ) :=
   (V.exists_isUnitary_formTranslation κ).choose_spec
 ```
-<sub>`frag:23bc2114` · L140–142 · uses [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`Space.invariantForm`](05-Space.invariantForm.md#frag-51944109), [`exists_isUnitary_formTranslation`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/25-exists_isUnitary_formTranslation.md#frag-4730f38a)</sub>
+<sub>`frag:23bc2114` · L140–142 · uses [`IsUnitary`](../../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c), [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`Space.invariantForm`](05-Space.invariantForm.md#frag-51944109), [`exists_isUnitary_formTranslation`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/25-exists_isUnitary_formTranslation.md#frag-4730f38a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -84,7 +85,7 @@ lemma isUnitary_localFormRep : IsUnitary (localFormRep V κ hw).ρ (V.invariantF
   obtain ⟨h_pos, h_inv⟩ := V.isUnitary_formTranslation κ
   exact ⟨h_pos, fun a ↦ h_inv (embedAtSplit hw a)⟩
 ```
-<sub>`frag:c5fb984b` · L145–147 · uses [`Patching.localFormRep`](02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`Space.invariantForm`](05-Space.invariantForm.md#frag-51944109), [`Space.isUnitary_formTranslation`](#frag-23bc2114), [`Patching.embedAtSplit`](02-Patching.embedAtSplit-and-1-more.md#frag-7f4e6ebd)</sub>
+<sub>`frag:c5fb984b` · L145–147 · uses [`IsUnitary`](../../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c), [`Patching.localFormRep`](02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`Space.invariantForm`](05-Space.invariantForm.md#frag-51944109), [`Space.isUnitary_formTranslation`](#frag-23bc2114), [`Patching.embedAtSplit`](02-Patching.embedAtSplit-and-1-more.md#frag-7f4e6ebd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

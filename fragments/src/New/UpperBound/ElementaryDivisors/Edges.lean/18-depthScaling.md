@@ -40,25 +40,25 @@ content_hash: f3bb09e3b1cd
 - [`depth`](../TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
-- [`commute_depthScaling_letterRep`](22-commute_depthScaling_letterRep.md#frag-14288a8e)
-- [`depthScaling_mulVec_mem_allEdgesForms`](24-depthScaling_mulVec_mem_allEdgesForms.md#frag-1830d363)
 - [`depthScaling_mulVec_apply`, `depthScaling_eq_kroneckerPi`](19-depthScaling_mulVec_apply-and-1-more.md#frag-2e23535b)
-- [`edgeRestriction_mulVec_apply`](31-edgeRestriction_mulVec_apply.md#frag-3012a50e)
-- [`IsEdgePairing.transpose_mul_diagonal_mul`](../ElementaryDivisorTheorem.lean/38-IsEdgePairing.transpose_mul_diagonal_mul.md#frag-6feb5fec) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`transpose_edgeRestriction_mulVec`](32-transpose_edgeRestriction_mulVec.md#frag-709729e7)
-- [`IsEdgePairing.edgeHeckeOperator_regroup`](../ElementaryDivisorTheorem.lean/39-IsEdgePairing.edgeHeckeOperator_regroup.md#frag-71f877fb) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`pow_dvd_letterRep_mulVec_of_mem_allEdgesForms`](39-pow_dvd_letterRep_mulVec_of_mem_allEdgesForms.md#frag-8629f59a)
-- [`allEdgesForms`](23-allEdgesForms.md#frag-8ed8e087)
-- [`edgeRestriction`](29-edgeRestriction.md#frag-9987c360)
-- [`dvd_depthScaling_mulVec_of_dvd_edgeRestriction`](33-dvd_depthScaling_mulVec_of_dvd_edgeRestriction.md#frag-c7b7fb1a)
 - [`exists_depthScaling_mul_letterRep_eq`](20-exists_depthScaling_mul_letterRep_eq.md#frag-c87402ff)
+- [`commute_depthScaling_letterRep`](22-commute_depthScaling_letterRep.md#frag-14288a8e)
+- [`allEdgesForms`](23-allEdgesForms.md#frag-8ed8e087)
+- [`depthScaling_mulVec_mem_allEdgesForms`](24-depthScaling_mulVec_mem_allEdgesForms.md#frag-1830d363)
+- [`edgeRestriction`](29-edgeRestriction.md#frag-9987c360)
+- [`edgeRestriction_mulVec_apply`](31-edgeRestriction_mulVec_apply.md#frag-3012a50e)
+- [`transpose_edgeRestriction_mulVec`](32-transpose_edgeRestriction_mulVec.md#frag-709729e7)
+- [`dvd_depthScaling_mulVec_of_dvd_edgeRestriction`](33-dvd_depthScaling_mulVec_of_dvd_edgeRestriction.md#frag-dddfa781)
+- [`pow_dvd_letterRep_mulVec_of_mem_allEdgesForms`](39-pow_dvd_letterRep_mulVec_of_mem_allEdgesForms.md#frag-8629f59a)
+- [`IsEdgePairing.transpose_mul_diagonal_mul`](../ElementaryDivisorTheorem.lean/38-IsEdgePairing.transpose_mul_diagonal_mul.md#frag-6feb5fec) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`IsEdgePairing.edgeHeckeOperator_regroup`](../ElementaryDivisorTheorem.lean/39-IsEdgePairing.edgeHeckeOperator_regroup.md#frag-71f877fb) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-28725bf0"></a>
 ## 1 · `depthScaling` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a55080d25c28 noted=a55080d25c28 -->

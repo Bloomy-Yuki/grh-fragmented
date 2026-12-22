@@ -40,8 +40,8 @@ content_hash: aab4e3aa1d91
 - [`pure_smul`](13-pure_smul.md#frag-bce8aa45)
 
 **Used by:**
-- [`New.Seesaw.IsAdmissibleCombination.pure`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/33-New.Seesaw.IsAdmissibleCombination.pure.md#frag-8ac45a79) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`gluedVacuum_eq_sum_translates`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/16-gluedVacuum_eq_sum_translates.md#frag-a2e3908f) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`New.Seesaw.IsAdmissibleCombination.pure`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/33-New.Seesaw.IsAdmissibleCombination.pure.md#frag-8ac45a79) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`isInvariant_seesawDatum`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/20-isInvariant_seesawDatum.md#frag-be19b1b9) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: aab4e3aa1d91
 ## 1 · `pure_congr` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=32f5792fe8b0 noted=32f5792fe8b0 -->

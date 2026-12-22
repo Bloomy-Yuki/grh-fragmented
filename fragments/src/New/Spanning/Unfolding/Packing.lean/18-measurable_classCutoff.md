@@ -49,7 +49,7 @@ content_hash: 48df3ba60edb
 ## 1 · `measurable_classCutoff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e43b1d157a5 noted=7e43b1d157a5 -->

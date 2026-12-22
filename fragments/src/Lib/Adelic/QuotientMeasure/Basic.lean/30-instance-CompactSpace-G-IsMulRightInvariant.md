@@ -46,7 +46,7 @@ content_hash: 198ff9a81e82
 ## 1 · `instance [CompactSpace G] : IsMulRightInvariant μ` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=abaed6dde412 noted=abaed6dde412 -->

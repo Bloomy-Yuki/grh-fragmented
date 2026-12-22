@@ -49,7 +49,7 @@ content_hash: f994315b9a9d
 ## 1 · `posPart_div_sub_weight_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7ccb20eb2273 noted=7ccb20eb2273 -->

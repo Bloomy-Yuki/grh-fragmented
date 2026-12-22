@@ -48,7 +48,7 @@ content_hash: b8ab765158d7
 ## 1 · `IsCohomContinuous.of_isRelAffine` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=727eca188648 noted=727eca188648 -->

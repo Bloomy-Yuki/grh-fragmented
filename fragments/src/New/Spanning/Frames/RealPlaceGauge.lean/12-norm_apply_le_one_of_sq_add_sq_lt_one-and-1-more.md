@@ -45,8 +45,8 @@ content_hash: e3d4c9f45e5a
 - [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`RealPlaceSizes.gauge`](44-RealPlaceSizes.gauge.md#frag-05586070)
 - [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d)
+- [`RealPlaceSizes.gauge`](44-RealPlaceSizes.gauge.md#frag-05586070)
 <!-- /frag:links -->
 
 <a id="frag-372600df"></a>

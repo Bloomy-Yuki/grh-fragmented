@@ -40,18 +40,18 @@ content_hash: f3c1c04fec3f
 - [`Gauge.positionsOfSize`](../Correlations.lean/08-Gauge.positionsOfSize.md#frag-a700db50) · `src/New/Spanning/Frames/Correlations.lean`
 
 **Used by:**
-- [`Gauge.exists_centre_of_isNear`](../OneFrame.lean/19-Gauge.exists_centre_of_isNear.md#frag-24a69f1d) · `src/New/Spanning/Frames/OneFrame.lean`
-- [`lintegral_heisenbergMeasure_inv_depth_le`](26-lintegral_heisenbergMeasure_inv_depth_le.md#frag-4e24478e)
-- [`Gauge.lintegral_cutSquare_le`](../OneFrame.lean/20-Gauge.lintegral_cutSquare_le.md#frag-5caee7ae) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`exists_lift_of_mem_closeBelow`](23-exists_lift_of_mem_closeBelow.md#frag-82e03f31)
+- [`lintegral_heisenbergMeasure_inv_depth_le`](26-lintegral_heisenbergMeasure_inv_depth_le.md#frag-4e24478e)
 - [`lintegral_depthWeight_succ_le`](27-lintegral_depthWeight_succ_le.md#frag-8ec0259a)
+- [`Gauge.exists_centre_of_isNear`](../OneFrame.lean/19-Gauge.exists_centre_of_isNear.md#frag-24a69f1d) · `src/New/Spanning/Frames/OneFrame.lean`
+- [`Gauge.lintegral_cutSquare_le`](../OneFrame.lean/20-Gauge.lintegral_cutSquare_le.md#frag-5caee7ae) · `src/New/Spanning/Frames/OneFrame.lean`
 <!-- /frag:links -->
 
 <a id="frag-c5fec44b"></a>
 ## 1 · `closeBelow` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=012bc18e5add noted=012bc18e5add -->

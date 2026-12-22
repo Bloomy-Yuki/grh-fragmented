@@ -45,15 +45,15 @@ content_hash: fedd60181b74
 
 **Used by:**
 - [`torsionIndex_mul_discriminant_commonPart_le`](18-torsionIndex_mul_discriminant_commonPart_le.md#frag-a537ad11)
-- [`IsNearPairOverAgreeingBlock.termSize_mul_le`](../Sum.lean/07-IsNearPairOverAgreeingBlock.termSize_mul_le.md#frag-d2462dd3) · `src/New/Spanning/RemainingTerms/Sum.lean`
 - [`IsNearPairOverAgreeingBlock.corank_le_and_pairDiscriminant_le`](../Sum.lean/04-IsNearPairOverAgreeingBlock.corank_le_and_pairDiscriminant_l.md#frag-d528f0f7) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`IsNearPairOverAgreeingBlock.termSize_mul_le`](../Sum.lean/07-IsNearPairOverAgreeingBlock.termSize_mul_le.md#frag-d2462dd3) · `src/New/Spanning/RemainingTerms/Sum.lean`
 <!-- /frag:links -->
 
 <a id="frag-d9497cb0"></a>
 ## 1 · `levelGauge_pos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=df52a7e7dce5 noted=df52a7e7dce5 -->

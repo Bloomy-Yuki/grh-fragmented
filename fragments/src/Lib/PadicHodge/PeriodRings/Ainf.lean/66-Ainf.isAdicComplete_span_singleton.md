@@ -47,7 +47,7 @@ content_hash: 5c512e3ee7a4
 ## 1 · `Ainf.isAdicComplete_span_singleton` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d92d0bc245f1 noted=d92d0bc245f1 -->

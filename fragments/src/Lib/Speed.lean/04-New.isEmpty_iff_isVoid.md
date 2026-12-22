@@ -45,7 +45,7 @@ content_hash: af2d92885670
 ## 1 · `New.isEmpty_iff_isVoid` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aed201c31481 noted=aed201c31481 -->

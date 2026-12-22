@@ -41,15 +41,17 @@ content_hash: 9a0806bc3544
 - [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`](../../BaseChange/IwahoriEigenforms.lean/README.md)
+- [`src/Lib/GaloisRep/Main/AllRanks.lean`](../../Main/AllRanks.lean/README.md)
+- [`src/Lib/LocalGL/Iwahori/SortedExponents.lean`](../../../LocalGL/Iwahori/SortedExponents.lean/README.md)
+- [`src/Lib/LocalGL/Iwahori/SphericalExponents.lean`](../../../LocalGL/Iwahori/SphericalExponents.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-c3855336"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2cd20f0d268e noted=2cd20f0d268e -->
@@ -63,10 +65,7 @@ import Lib.LocalGL.Iwahori.SphericalExponents
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-6f21744f"></a>

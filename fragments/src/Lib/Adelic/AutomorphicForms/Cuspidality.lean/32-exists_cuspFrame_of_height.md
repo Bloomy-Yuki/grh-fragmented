@@ -47,9 +47,9 @@ content_hash: 158f561af2ea
 - [`height_pos`](../Basic.lean/22-one_le_height-and-1-more.md#frag-9393128f) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
 **Used by:**
+- [`exists_norm_mul_height_pow_le`](33-exists_norm_mul_height_pow_le.md#frag-e640bb7b)
 - [`exists_tsum_enorm_irreducibleTerm_le`](../../TraceFormula/Convergence.lean/19-exists_tsum_enorm_irreducibleTerm_le.md#frag-0b09145c) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 - [`exists_norm_tsum_polyTerm_le`](../../TraceFormula/Convergence.lean/21-exists_norm_tsum_polyTerm_le.md#frag-61d53c08) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
-- [`exists_norm_mul_height_pow_le`](33-exists_norm_mul_height_pow_le.md#frag-e640bb7b)
 <!-- /frag:links -->
 
 <a id="frag-9198d8a0"></a>

@@ -49,8 +49,8 @@ content_hash: dd79b304b17b
 - [`mem_eigenformsAt_iff`](21-mem_eigenformsAt_iff-and-2-more.md#frag-96f87917)
 
 **Used by:**
-- [`le_of_isotypic_mem`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/16-le_of_isotypic_mem.md#frag-773302e1) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 - [`formsOfLevel_le_of_eigensystem`](../../TaylorWiles.lean/19-formsOfLevel_le_of_eigensystem.md#frag-a6942502) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`le_of_isotypic_mem`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/16-le_of_isotypic_mem.md#frag-773302e1) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 <!-- /frag:links -->
 
 <a id="frag-9f6caeae"></a>

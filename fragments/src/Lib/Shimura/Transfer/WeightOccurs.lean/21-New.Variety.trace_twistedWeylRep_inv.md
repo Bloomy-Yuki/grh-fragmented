@@ -50,7 +50,7 @@ content_hash: 53fe338332bf
 ## 1 · `New.Variety.trace_twistedWeylRep_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0f5b3c12df37 noted=0f5b3c12df37 -->

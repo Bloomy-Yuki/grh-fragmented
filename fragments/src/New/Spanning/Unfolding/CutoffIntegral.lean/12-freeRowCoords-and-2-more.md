@@ -41,16 +41,16 @@ content_hash: c86da28796d6
 - [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`mul_apply_eStar_of_rowCoords`](22-mul_apply_eStar_of_rowCoords.md#frag-209b1782)
-- [`rowCoords_fst_mem_freeLattice`](28-rowCoords_fst_mem_freeLattice.md#frag-2eb8c35e)
 - [`rowCoords_one`](19-inl_ne_coe_isFreeEntry-and-2-more.md#frag-5e7d551b)
-- [`exists_box_existsUnique_rowCoords_mem`](32-exists_box_existsUnique_rowCoords_mem.md#frag-608041bd)
+- [`rowCoords_mul_fst`](21-rowCoords_mul_fst.md#frag-f8f9a738)
+- [`mul_apply_eStar_of_rowCoords`](22-mul_apply_eStar_of_rowCoords.md#frag-209b1782)
+- [`rowCoords_fst_mem_freeLattice`](28-rowCoords_fst_mem_freeLattice.md#frag-d4f5bf41)
 - [`exists_rowCoords_fst_eq`](29-exists_rowCoords_fst_eq.md#frag-85c12f54)
 - [`exists_rowCoords_snd_eq`](31-exists_rowCoords_snd_eq.md#frag-99005b72)
-- [`rowCoords_mul_fst`](21-rowCoords_mul_fst.md#frag-f8f9a738)
+- [`exists_box_existsUnique_rowCoords_mem`](32-exists_box_existsUnique_rowCoords_mem.md#frag-608041bd)
 - [`rowCoords_snd_mem_imSkewLattice`](30-rowCoords_snd_mem_imSkewLattice.md#frag-1d9d4178)
-- [`rowCoords_injective`](20-rowCoords_injective.md#frag-2b4dd2ac)
 - [`measurePreserving_rowCoords`](13-measurePreserving_rowCoords.md#frag-49979b60)
+- [`rowCoords_injective`](20-rowCoords_injective.md#frag-2b4dd2ac)
 <!-- /frag:links -->
 
 <a id="frag-dd7039ae"></a>

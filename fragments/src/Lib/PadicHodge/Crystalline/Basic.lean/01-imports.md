@@ -35,16 +35,16 @@ content_hash: dd11f4c3f182
 <!-- frag:links -->
 **Source:** [`src/Lib/PadicHodge/Crystalline/Basic.lean` L2–54](../../../../../../src/Lib/PadicHodge/Crystalline/Basic.lean#L2-L54) · **File overview:** [Basic.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/ClassField/Places/DecompositionCompletion.lean`](../../../ClassField/Places/DecompositionCompletion.lean/README.md)
+- [`src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`](../../PeriodRings/DeRhamPeriods.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-597ab7af"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d07295850405 noted=d07295850405 -->
@@ -56,10 +56,7 @@ import Lib.PadicHodge.PeriodRings.DeRhamPeriods
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-9fc6268a"></a>

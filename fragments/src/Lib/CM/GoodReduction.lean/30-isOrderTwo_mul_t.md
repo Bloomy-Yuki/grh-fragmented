@@ -49,7 +49,7 @@ content_hash: 21b367e43846
 ## 1 · `isOrderTwo_mul_t` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5dc8f0b443ae noted=5dc8f0b443ae -->

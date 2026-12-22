@@ -18,7 +18,7 @@
 | 6 | [`bijective_lerayHirsch_reprBy`](06-bijective_lerayHirsch_reprBy.md) | lemma | 236–291 | — | — | ⬜ | *not described yet* |
 | 7 | [`kunneth`](07-kunneth.md) | lemma | 294–377 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DepthVanishing.lean](../DepthVanishing.lean/README.md) · [LerayHirsch.lean](../../LerayHirsch.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Hodge/DepthVanishing.lean`](../DepthVanishing.lean/README.md) · [`src/Lib/Cohomology/LerayHirsch.lean`](../../LerayHirsch.lean/README.md)
 
-**Used by files:** [FixedPointFormula.lean](../FixedPointFormula.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/Hodge/FixedPointFormula.lean`](../FixedPointFormula.lean/README.md)
 <!-- /frag:index -->

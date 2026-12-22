@@ -51,7 +51,7 @@ content_hash: 5239456c84e2
 ## 1 · `_root_.New.Period.mem_hodgeFil_of_mul_eq_hodgeMatrix` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d085777de9a0 noted=d085777de9a0 -->

@@ -45,8 +45,8 @@ content_hash: e861d8c61f5f
 - [`exists_tsum_enorm_irreducibleTerm_le`](../Convergence.lean/19-exists_tsum_enorm_irreducibleTerm_le.md#frag-d6bb6352) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 
 **Used by:**
-- [`orbitalIntegral_unfold`](17-orbitalIntegral_unfold.md#frag-105aac3c)
 - [`hasSum_classIntegral`](16-hasSum_classIntegral.md#frag-976088db)
+- [`orbitalIntegral_unfold`](17-orbitalIntegral_unfold.md#frag-105aac3c)
 <!-- /frag:links -->
 
 <a id="frag-d6c67330"></a>

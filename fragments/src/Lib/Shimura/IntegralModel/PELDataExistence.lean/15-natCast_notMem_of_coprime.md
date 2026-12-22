@@ -47,7 +47,7 @@ content_hash: bcd27a3d4603
 ## 1 · `natCast_notMem_of_coprime` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=413975f2433a noted=413975f2433a -->

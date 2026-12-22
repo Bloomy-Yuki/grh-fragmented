@@ -41,9 +41,9 @@ content_hash: e9ac94938a5e
 - [`semilinearAct`](11-semilinearAct-and-2-more.md#frag-43964940)
 
 **Used by:**
-- [`valueAt_mem_hodgeFil_of_mem_ainfLattice`](../../../../New/Congruences/Lifting/ExponentLattices.lean/25-valueAt_mem_hodgeFil_of_mem_ainfLattice.md#frag-157f6fcc) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`smul_mem_fracSpan`](36-smul_mem_fracSpan.md#frag-c9caa3f1)
 - [`smul_mem_kisinAinf`](../FrameTheorem.lean/44-smul_mem_kisinAinf.md#frag-da95811f) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`smul_mem_fracSpan`](36-smul_mem_fracSpan.md#frag-c9caa3f1)
+- [`valueAt_mem_hodgeFil_of_mem_ainfLattice`](../../../../New/Congruences/Lifting/ExponentLattices.lean/25-valueAt_mem_hodgeFil_of_mem_ainfLattice.md#frag-157f6fcc) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`mem_withOrders_stdOrders_iff`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/14-mem_withOrders_stdOrders_iff.md#frag-db92b69f) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: e9ac94938a5e
 ## 1 · `smul_mem_ainfLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0f1e7f08bd26 noted=0f1e7f08bd26 -->

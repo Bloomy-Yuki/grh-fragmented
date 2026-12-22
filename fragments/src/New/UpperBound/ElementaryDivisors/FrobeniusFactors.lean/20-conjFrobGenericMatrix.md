@@ -39,21 +39,21 @@ content_hash: ae83b3cdacda
 - [`map`, `P`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
-- [`conjFrobGenericMatrix_mem_gaussFiltration`](23-conjFrobGenericMatrix_mem_gaussFiltration.md#frag-0cd7c2e6)
-- [`letterRep_mul_frobContraction`](../AveragingMap.lean/13-letterRep_mul_frobContraction.md#frag-1730345d) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`map_contractOtherCopies`](../AveragingMap.lean/15-map_contractOtherCopies.md#frag-2c5d58d5) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`conjFrobGenericMatrix_one`](21-conjFrobGenericMatrix_one.md#frag-2e63933c)
-- [`abs_defect_sub_copyWeight_le`](30-abs_defect_sub_copyWeight_le.md#frag-466632cc)
-- [`substitutionOperator_conj_mem_gaussFiltration`](28-substitutionOperator_conj_mem_gaussFiltration.md#frag-6b4a09f4)
+- [`letterRep_mul_frobContraction`](../AveragingMap.lean/13-letterRep_mul_frobContraction.md#frag-590620cc) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
 - [`contractOtherCopies`](../AveragingMap.lean/14-contractOtherCopies.md#frag-bd7b5fa9) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`map_contractOtherCopies`](../AveragingMap.lean/15-map_contractOtherCopies.md#frag-2c5d58d5) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
 - [`abs_weight_div_sub_defect_le`](../AveragingMap.lean/19-abs_weight_div_sub_defect_le.md#frag-dde3fe87) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`conjFrobGenericMatrix_one`](21-conjFrobGenericMatrix_one.md#frag-2e63933c)
+- [`conjFrobGenericMatrix_mem_gaussFiltration`](23-conjFrobGenericMatrix_mem_gaussFiltration.md#frag-0cd7c2e6)
+- [`substitutionOperator_conj_mem_gaussFiltration`](28-substitutionOperator_conj_mem_gaussFiltration.md#frag-6b4a09f4)
+- [`abs_defect_sub_copyWeight_le`](30-abs_defect_sub_copyWeight_le.md#frag-73926961)
 <!-- /frag:links -->
 
 <a id="frag-64db96b0"></a>
 ## 1 · `conjFrobGenericMatrix` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b3aa278311bc noted=b3aa278311bc -->

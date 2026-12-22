@@ -45,15 +45,15 @@ content_hash: 76dbe4357efa
 - [`pFlat_ne_zero`](../../Descent/TestCategory.lean/33-pFlat_ne_zero-and-2-more.md#frag-673a6bfc) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
-- [`primitivePeriodMap_isBijective`](13-primitivePeriodMap_isBijective.md#frag-345cf9a7)
 - [`IsReductionMod.comp_wittLocConstBaseChange`](12-IsReductionMod.comp_wittLocConstBaseChange.md#frag-a23332bb)
+- [`primitivePeriodMap_isBijective`](13-primitivePeriodMap_isBijective.md#frag-345cf9a7)
 <!-- /frag:links -->
 
 <a id="frag-b10fd158"></a>
 ## 1 · `isPerfectTorsionFree_oFlatLocConst` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a858819068a8 noted=a858819068a8 -->

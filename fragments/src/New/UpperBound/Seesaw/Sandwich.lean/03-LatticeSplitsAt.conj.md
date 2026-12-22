@@ -52,7 +52,7 @@ content_hash: a8d44a671d65
 ## 1 · `LatticeSplitsAt.conj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=977356c0fcd8 noted=977356c0fcd8 -->

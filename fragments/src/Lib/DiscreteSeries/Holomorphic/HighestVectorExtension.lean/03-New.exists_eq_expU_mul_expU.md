@@ -52,7 +52,7 @@ content_hash: 749b7ce82ca5
 ## 1 · `New.exists_eq_expU_mul_expU` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d8e41d3cd78 noted=8d8e41d3cd78 -->

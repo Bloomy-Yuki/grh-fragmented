@@ -35,16 +35,16 @@ content_hash: f85c26c8d375
 <!-- frag:links -->
 **Source:** [`src/Lib/LocalGL/Iwahori/ParahoricStructure.lean` L2–69](../../../../../../src/Lib/LocalGL/Iwahori/ParahoricStructure.lean#L2-L69) · **File overview:** [ParahoricStructure.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Hecke/ClassSums.lean`](../../../Adelic/Hecke/ClassSums.lean/README.md)
+- [`src/Lib/General/LinearAlgebra/HermiteForm.lean`](../../../General/LinearAlgebra/HermiteForm.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-267d6872"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f509ba27105f noted=f509ba27105f -->
@@ -56,10 +56,7 @@ import Lib.General.LinearAlgebra.HermiteForm
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-3ce5351c"></a>

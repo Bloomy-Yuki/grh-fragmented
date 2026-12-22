@@ -49,7 +49,7 @@ content_hash: 0e96c9b67970
 ## 1 · `isOpenSubfunctor_offDiagonal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ec9e8dfabfd5 noted=ec9e8dfabfd5 -->

@@ -43,15 +43,15 @@ content_hash: 6871dc9ce312
 - [`kernelIntegral`](../HeisenbergModel.lean/20-kernelIntegral.md#frag-02823fd7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
-- [`continuous_weilRep`](18-continuous_weilRep.md#frag-2fca1927)
 - [`norm_weilRep_le`](17-norm_weilRep_le.md#frag-3f8703ce)
+- [`continuous_weilRep`](18-continuous_weilRep.md#frag-2fca1927)
 <!-- /frag:links -->
 
 <a id="frag-8a287026"></a>
 ## 1 · `norm_integrated_flip_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a73fa4717476 noted=a73fa4717476 -->

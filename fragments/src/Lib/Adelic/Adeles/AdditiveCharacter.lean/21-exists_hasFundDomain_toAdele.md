@@ -43,7 +43,7 @@ content_hash: 77835e4cc0c2
 - [`exists_hasFundDomain`](20-exists_hasFundDomain.md#frag-c9eba73b)
 
 **Used by:**
-- [`isCovolOneLattice_ratAdeles`, `isCovolOneLattice_ratMatrices`, `isCovolOneLattice_ratVectors`](22-isCovolOneLattice_ratAdeles-and-2-more.md#frag-658773e0)
+- [`isCovolOneLattice_ratAdeles`, `isCovolOneLattice_ratVectors`, `isCovolOneLattice_ratMatrices`](22-isCovolOneLattice_ratAdeles-and-2-more.md#frag-658773e0)
 - [`exists_star_eq_neg_and_im_pos`](../../../Shimura/IntegralModel/PELDataExistence.lean/04-exists_star_eq_neg_and_im_pos.md#frag-a1a7efa0) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
 - [`exists_toAdele_add_eq_nsmul`](../../../Weil/DualPair/ShortIsotropicVectors.lean/13-exists_toAdele_add_eq_nsmul.md#frag-f431dc97) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 <!-- /frag:links -->
@@ -52,7 +52,7 @@ content_hash: 77835e4cc0c2
 ## 1 · `exists_hasFundDomain_toAdele` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b4bb764b4b9c noted=b4bb764b4b9c -->

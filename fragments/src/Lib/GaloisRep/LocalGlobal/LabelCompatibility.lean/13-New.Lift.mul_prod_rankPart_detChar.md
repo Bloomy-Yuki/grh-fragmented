@@ -51,7 +51,7 @@ content_hash: 4fd5ea257f8d
 ## 1 · `New.Lift.mul_prod_rankPart_detChar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=33b117c0915e noted=33b117c0915e -->

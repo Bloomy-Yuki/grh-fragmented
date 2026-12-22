@@ -47,7 +47,7 @@ content_hash: f7a14abad68a
 ## 1 · `three_mul_le_defectThreshold` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0d3ca2132a27 noted=0d3ca2132a27 -->

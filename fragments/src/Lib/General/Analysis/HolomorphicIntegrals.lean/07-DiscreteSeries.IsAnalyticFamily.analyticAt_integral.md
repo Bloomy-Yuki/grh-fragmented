@@ -49,7 +49,7 @@ content_hash: c525b0d7266f
 ## 1 · `DiscreteSeries.IsAnalyticFamily.analyticAt_integral` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=595c4095ab75 noted=595c4095ab75 -->

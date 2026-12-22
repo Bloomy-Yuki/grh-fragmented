@@ -41,15 +41,16 @@ content_hash: 4b46aeaf1199
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`IsBaseAdapted`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`](../../SingularForms/UnimodularCoefficients.lean/README.md)
+- [`src/Lib/SiegelWeil/Tower/PrincipalIdeles.lean`](../PrincipalIdeles.lean/README.md)
+- [`src/Lib/Weil/MixedModel/Slices.lean`](../../../Weil/MixedModel/Slices.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-b17e886e"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=132431ff6485 noted=132431ff6485 -->
@@ -62,10 +63,7 @@ import Lib.Weil.MixedModel.Slices
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-5dcb804a"></a>

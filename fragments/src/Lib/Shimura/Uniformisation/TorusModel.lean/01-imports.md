@@ -45,15 +45,18 @@ content_hash: c764cb74363b
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinComplexSpace`](../../ComplexTheta/AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean`](../../AbelianScheme/IsogenyFlatness.lean/README.md)
+- [`src/Lib/Shimura/ArcExtension.lean`](../../ArcExtension.lean/README.md)
+- [`src/Lib/Shimura/Uniformisation/AppellHumbert.lean`](../AppellHumbert.lean/README.md)
+- [`src/Lib/Shimura/Uniformisation/BallModel.lean`](../BallModel.lean/README.md)
+- [`src/Lib/Shimura/Uniformisation/LieExponential.lean`](../LieExponential.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-8c752373"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c4e8ec1ca3d5 noted=c4e8ec1ca3d5 -->
@@ -69,10 +72,7 @@ import Lib.Shimura.Uniformisation.LieExponential
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-2c2eeff1"></a>

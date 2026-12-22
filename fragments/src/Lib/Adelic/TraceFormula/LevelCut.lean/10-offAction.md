@@ -50,10 +50,10 @@ content_hash: 1965e1f5c875
 - [`commute_localRep_offRep`](05-apply_eq_offRep_localRep-and-2-more.md#frag-9f0dc8c7)
 
 **Used by:**
-- [`trace_offAction_mul_mean`](18-trace_offAction_mul_mean.md#frag-21d62be8)
-- [`coe_offAction_pow_mul_raiseAt_pow_apply`](19-coe_offAction_pow_mul_raiseAt_pow_apply.md#frag-41ede5b6)
-- [`coe_offAction_mul_localAction_apply`](14-coe_offAction_mul_localAction_apply.md#frag-66a249af)
 - [`commute_offAction_localAction`](13-commute_offAction_localAction.md#frag-8b4e6116)
+- [`coe_offAction_mul_localAction_apply`](14-coe_offAction_mul_localAction_apply.md#frag-66a249af)
+- [`trace_offAction_mul_mean`](18-trace_offAction_mul_mean.md#frag-f9ab2138)
+- [`coe_offAction_pow_mul_raiseAt_pow_apply`](19-coe_offAction_pow_mul_raiseAt_pow_apply.md#frag-41ede5b6)
 - [`lineRelation_offAction`](20-lineRelation_offAction.md#frag-d0f60da6)
 <!-- /frag:links -->
 
@@ -61,7 +61,7 @@ content_hash: 1965e1f5c875
 ## 1 · `offAction` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe21dfea86ba noted=fe21dfea86ba -->

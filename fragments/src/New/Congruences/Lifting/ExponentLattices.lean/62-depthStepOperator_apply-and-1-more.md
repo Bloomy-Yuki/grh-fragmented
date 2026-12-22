@@ -45,8 +45,8 @@ content_hash: 857599cd5779
 - [`zTauUnit`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-9c13fba2) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 
 **Used by:**
-- [`exists_isOperatorOfCost_mem_hodgeFil_succ`](../SidePoints.lean/33-exists_isOperatorOfCost_mem_hodgeFil_succ.md#frag-76677653) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`exists_valueAt_sub_mem_hodgeFil_succ`](64-exists_valueAt_sub_mem_hodgeFil_succ.md#frag-b2456be3)
+- [`exists_isOperatorOfCost_mem_hodgeFil_succ`](../SidePoints.lean/33-exists_isOperatorOfCost_mem_hodgeFil_succ.md#frag-76677653) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`exists_valueAt_depthStepOperator_sub_smul_mem`](63-exists_valueAt_depthStepOperator_sub_smul_mem.md#frag-693c16f8)
 <!-- /frag:links -->
 

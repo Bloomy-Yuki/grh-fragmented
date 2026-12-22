@@ -53,7 +53,7 @@ content_hash: a34fa818c210
 ## 1 · `intVacuum_eq_sum_smul_vacElem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c06615d7b15b noted=c06615d7b15b -->

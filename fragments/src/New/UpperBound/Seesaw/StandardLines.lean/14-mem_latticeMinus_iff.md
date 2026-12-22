@@ -46,16 +46,16 @@ content_hash: b929155d1127
 - [`mem_lattice_iff`](12-mem_lattice_iff.md#frag-c065abd2)
 
 **Used by:**
-- [`exists_place_generates_of_notMem_latticeMinus`](22-exists_place_generates_of_notMem_latticeMinus.md#frag-04f895d1)
 - [`stringSum_mem_latticeMinus_iff`](17-stringSum_mem_latticeMinus_iff.md#frag-d1d5158b)
 - [`exists_pole_of_notMem_latticeMinus`](20-exists_pole_of_notMem_latticeMinus.md#frag-ee2254d8)
+- [`exists_place_generates_of_notMem_latticeMinus`](22-exists_place_generates_of_notMem_latticeMinus.md#frag-04f895d1)
 <!-- /frag:links -->
 
 <a id="frag-a86a80a3"></a>
 ## 1 · `mem_latticeMinus_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dfb4d7422d91 noted=dfb4d7422d91 -->

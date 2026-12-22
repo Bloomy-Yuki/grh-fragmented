@@ -43,16 +43,16 @@ content_hash: 9a4f7ef78e4b
 - [`resH2_cyclicClass_eq_zero_of_nsmul_eq`](15-resH2_cyclicClass_eq_zero_of_nsmul_eq.md#frag-08581e4d)
 
 **Used by:**
+- [`QZChar.cyclicClass_spec`](../KummerCyclicClasses.lean/24-QZChar.cyclicClass_spec.md#frag-f2859456) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`IsTotallyPositive.exists_resH2_cyclicClass_eq_zero`](../../Global/AlbertBrauerHasseNoether.lean/06-IsTotallyPositive.exists_resH2_cyclicClass_eq_zero.md#frag-5532eff2) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`IsLargeLevel.SplitPlaces.sum_ord_smul_kummer_frob_eq_zero`](../../GreenbergWiles/SplitPrimeReciprocity.lean/25-IsLargeLevel.SplitPlaces.sum_ord_smul_kummer_frob_eq_zero.md#frag-75ebe27b) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
-- [`QZChar.cyclicClass_spec`](../KummerCyclicClasses.lean/24-QZChar.cyclicClass_spec.md#frag-f2859456) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 <!-- /frag:links -->
 
 <a id="frag-c3b05eb1"></a>
 ## 1 · `resH2_cyclicClass_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=19ee64a0b055 noted=19ee64a0b055 -->

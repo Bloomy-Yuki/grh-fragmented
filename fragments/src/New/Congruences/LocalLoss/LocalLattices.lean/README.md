@@ -22,7 +22,7 @@
 | 10 | [`IsConjSelfDualOfLevel.inClass_localLattice`](10-IsConjSelfDualOfLevel.inClass_localLattice.md) | lemma | 238–273 | — | — | ⬜ | *not described yet* |
 | 11 | [`hasJumps_and_inClass_localLattice`](11-hasJumps_and_inClass_localLattice.md) | lemma | 276–293 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SelmerHypotheses.lean](../../GaloisRepresentations/SelmerHypotheses.lean/README.md) · [CrystallineCocycles.lean](../CrystallineCocycles.lean/README.md)
+**Uses files:** [`src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`](../../GaloisRepresentations/SelmerHypotheses.lean/README.md) · [`src/New/Congruences/LocalLoss/CrystallineCocycles.lean`](../CrystallineCocycles.lean/README.md)
 
-**Used by files:** [TraceRelations.lean](../../FirstOrder/TraceRelations.lean/README.md) · [MainSummands.lean](../../Selmer/MainSummands.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/TraceRelations.lean`](../../FirstOrder/TraceRelations.lean/README.md) · [`src/New/Congruences/Selmer/MainSummands.lean`](../../Selmer/MainSummands.lean/README.md)
 <!-- /frag:index -->

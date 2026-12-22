@@ -38,15 +38,15 @@ content_hash: 9a7fd36d7005
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`MixedModel.exists_fockMoment_slice_le`](../../MixedModel/FockSections.lean/03-MixedModel.exists_fockMoment_slice_le.md#frag-139b2f4a) · `src/Lib/Weil/MixedModel/FockSections.lean`
 - [`fockMoment_realWeil_le`](20-fockMoment_realWeil_le.md#frag-8e05bde5)
+- [`MixedModel.exists_fockMoment_slice_le`](../../MixedModel/FockSections.lean/03-MixedModel.exists_fockMoment_slice_le.md#frag-139b2f4a) · `src/Lib/Weil/MixedModel/FockSections.lean`
 <!-- /frag:links -->
 
 <a id="frag-8742d6d5"></a>
 ## 1 · `one_add_enorm_mulVec_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=af4588e7b74b noted=af4588e7b74b -->

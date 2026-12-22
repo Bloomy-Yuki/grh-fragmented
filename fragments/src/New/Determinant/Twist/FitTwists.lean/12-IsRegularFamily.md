@@ -43,18 +43,18 @@ content_hash: eed693266aca
 - [`IsDenominatorBound`](09-IsDenominatorBound.md#frag-5a8166df)
 
 **Used by:**
+- [`New.exists_isRegularFamily`](../../../Congruences/FitTwistsExist.lean/20-New.exists_isRegularFamily.md#frag-d1d2e877) · `src/New/Congruences/FitTwistsExist.lean`
 - [`IsRegularFamily.heightLe_of_eq_zpow_mul`](../../../OneLift/HeckeValues/TwistedRatio.lean/17-IsRegularFamily.heightLe_of_eq_zpow_mul.md#frag-053c9f5a) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
+- [`heightLe_inv_ratio`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/20-heightLe_inv_ratio.md#frag-de890c6e) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`heightLe_inv_heckeValueProd_div`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/25-heightLe_inv_heckeValueProd_div.md#frag-6b144ee3) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`heightLe_liftDeterminant_ratio`](../../../OneLift/LiftVolumeHeight.lean/29-heightLe_liftDeterminant_ratio.md#frag-bfe1d33f) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`New.exists_isRegularFamily`](../../../Congruences/FitTwistsExist.lean/20-New.exists_isRegularFamily.md#frag-d1d2e877) · `src/New/Congruences/FitTwistsExist.lean`
-- [`heightLe_inv_ratio`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/20-heightLe_inv_ratio.md#frag-de890c6e) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-0696a4d4"></a>
 ## 1 · `IsRegularFamily` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=af306dda28e4 noted=af306dda28e4 -->

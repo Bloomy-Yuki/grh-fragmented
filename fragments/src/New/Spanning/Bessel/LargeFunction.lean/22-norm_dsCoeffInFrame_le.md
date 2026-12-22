@@ -45,15 +45,15 @@ content_hash: 70763461bd2d
 - [`DiscreteSeries.norm_dsCoeff_le_pow`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/11-DiscreteSeries.norm_dsCoeff_le_pow.md#frag-5af1def7) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 
 **Used by:**
-- [`lintegral_enorm_besselIntegrand_le`](24-lintegral_enorm_besselIntegrand_le.md#frag-956bac54)
 - [`scaledBesselLength_pow_mul_enorm_besselAverage_le`](../CutTailBound.lean/07-scaledBesselLength_pow_mul_enorm_besselAverage_le.md#frag-f28ee18a) · `src/New/Spanning/Bessel/CutTailBound.lean`
+- [`lintegral_enorm_besselIntegrand_le`](24-lintegral_enorm_besselIntegrand_le.md#frag-956bac54)
 <!-- /frag:links -->
 
 <a id="frag-1715bf93"></a>
 ## 1 · `norm_dsCoeffInFrame_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=81d90dbf2abb noted=81d90dbf2abb -->

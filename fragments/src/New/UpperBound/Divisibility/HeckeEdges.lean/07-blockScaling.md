@@ -39,25 +39,25 @@ content_hash: 29845d93da36
 - [`diagGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
+- [`coe_blockScaling`, `coe_blockScaling_inv`](08-coe_blockScaling-and-1-more.md#frag-37172b5f)
+- [`blockScaling_mem_basicDoubleCoset`](09-blockScaling_mem_basicDoubleCoset.md#frag-b202a7a6)
 - [`conj_blockScaling_mem_localIntGL_iff`](11-conj_blockScaling_mem_localIntGL_iff.md#frag-034a5861)
-- [`smul_transpose_map_eq_letterMatrix`](27-smul_transpose_map_eq_letterMatrix.md#frag-04fe31cf)
+- [`conj_mem_localIntGL_of_transposeGL_mem_parahoric`](12-conj_mem_localIntGL_of_transposeGL_mem_parahoric.md#frag-27f0ef2f)
+- [`edgeStep`](13-edgeStep.md#frag-f27a749a)
+- [`exists_edgeStep_eq`](17-exists_edgeStep_eq.md#frag-c525aa1e)
+- [`HeckeEdges`](19-HeckeEdges.md#frag-287c7fd4)
+- [`nonempty_heckeEdges`](21-nonempty_heckeEdges.md#frag-a69b4a9b)
 - [`rationalPart_eq`](23-rationalPart_eq.md#frag-12896e4a)
 - [`eq_of_origin_eq_of_mem_parahoric`](25-eq_of_origin_eq_of_mem_parahoric.md#frag-2055b69b)
-- [`conj_mem_localIntGL_of_transposeGL_mem_parahoric`](12-conj_mem_localIntGL_of_transposeGL_mem_parahoric.md#frag-27f0ef2f)
-- [`HeckeEdges`](19-HeckeEdges.md#frag-287c7fd4)
-- [`blockScaling_mem_basicDoubleCoset`](09-blockScaling_mem_basicDoubleCoset.md#frag-28bc22a2)
-- [`coe_blockScaling`, `coe_blockScaling_inv`](08-coe_blockScaling-and-1-more.md#frag-37172b5f)
-- [`nonempty_heckeEdges`](21-nonempty_heckeEdges.md#frag-a69b4a9b)
-- [`exists_edgeStep_eq`](17-exists_edgeStep_eq.md#frag-c525aa1e)
+- [`smul_transpose_map_eq_letterMatrix`](27-smul_transpose_map_eq_letterMatrix.md#frag-b0854807)
 - [`kroneckerPi_symPowMatrix_eq_letterRep`](28-kroneckerPi_symPowMatrix_eq_letterRep.md#frag-c76672fe)
-- [`edgeStep`](13-edgeStep.md#frag-f27a749a)
 <!-- /frag:links -->
 
 <a id="frag-6481b863"></a>
 ## 1 · `blockScaling` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bdaf3d76455f noted=bdaf3d76455f -->

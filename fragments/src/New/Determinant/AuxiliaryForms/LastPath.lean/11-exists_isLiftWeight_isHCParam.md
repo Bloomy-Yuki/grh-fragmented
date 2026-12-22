@@ -54,8 +54,8 @@ content_hash: fa951095a8c1
 - [`le_div_two_add_of_paramsCorrespond`](09-le_div_two_add_of_paramsCorrespond.md#frag-9833f47a)
 
 **Used by:**
-- [`gridWeight_eq_lastPathDetExp`, `isLiftWeight_lastPathColumns`, `isHCParam_lastPathColumns`](13-isLiftWeight_lastPathColumns-and-2-more.md#frag-4711c2f9)
-- [`lastPathDetExp`, `lastPathColumns`](12-lastPathColumns-and-1-more.md#frag-890fe484)
+- [`lastPathColumns`, `lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-95648e61)
+- [`isLiftWeight_lastPathColumns`, `gridWeight_eq_lastPathDetExp`, `isHCParam_lastPathColumns`](13-isLiftWeight_lastPathColumns-and-2-more.md#frag-7945d200)
 <!-- /frag:links -->
 
 <a id="frag-afa1694f"></a>

@@ -50,7 +50,7 @@ content_hash: 80a4b63b6b03
 ## 1 · `eichler_apply_eq_zero_of_level_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b2ce081f7205 noted=b2ce081f7205 -->

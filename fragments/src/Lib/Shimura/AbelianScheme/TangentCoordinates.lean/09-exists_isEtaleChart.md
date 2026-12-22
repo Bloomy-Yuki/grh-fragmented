@@ -43,9 +43,9 @@ content_hash: fef98e40d118
 - [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
+- [`exists_isLieChart`](20-exists_isLieChart.md#frag-ddae1a81)
 - [`drinfeld_lift`](../../Deformation/TangentBound.lean/06-drinfeld_lift.md#frag-b5f56e69) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`exists_point_lift`](../../Deformation/TangentBound.lean/13-exists_point_lift.md#frag-c3e3a0ad) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`exists_isLieChart`](20-exists_isLieChart.md#frag-ddae1a81)
 <!-- /frag:links -->
 
 <a id="frag-8923b931"></a>

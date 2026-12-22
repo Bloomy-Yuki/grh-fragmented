@@ -39,15 +39,16 @@ content_hash: 51b5dc11bc2a
 - [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Weil/Periods/LatticeBounds.lean`](../../../../Lib/Weil/Periods/LatticeBounds.lean/README.md)
+- [`src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`](../IntegralAsCosetSum.lean/README.md)
+- [`src/New/UpperBound/Seesaw/UnfoldingStages.lean`](../UnfoldingStages.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-3f08b7cb"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=717e56d30f6b noted=717e56d30f6b -->
@@ -60,10 +61,7 @@ import New.UpperBound.Seesaw.UnfoldingStages
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-7445fc4e"></a>

@@ -49,8 +49,8 @@ content_hash: 68f607e2a15c
 - [`two_mul_card_detIndex_add_le`](../ExchangeData.lean/18-two_mul_card_detIndex_add_le.md#frag-9f3fbf96) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 
 **Used by:**
-- [`exists_choiceFn_approx`](20-exists_choiceFn_approx.md#frag-c690dd47)
 - [`integral_mul_polyMatrixCoeff_paddedMinorProd`](19-integral_mul_polyMatrixCoeff_paddedMinorProd.md#frag-f3e9621b)
+- [`exists_choiceFn_approx`](20-exists_choiceFn_approx.md#frag-c690dd47)
 <!-- /frag:links -->
 
 <a id="frag-26f9ddcd"></a>

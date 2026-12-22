@@ -44,8 +44,8 @@ content_hash: 295ea49efedd
 - [`irreducible_cyclotomic`](../../../Reduction/Data/FieldsAndPlaces.lean/16-irreducible_cyclotomic.md#frag-c1a07eef) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`exists_unit_prod_phi_eq_one_and_mul_star_eq`](23-exists_unit_prod_phi_eq_one_and_mul_star_eq.md#frag-16a91604)
 - [`norm_zeta_sub_one_eq_one`](22-norm_zeta_sub_one_eq_one.md#frag-e13ccf9c)
+- [`exists_unit_prod_phi_eq_one_and_mul_star_eq`](23-exists_unit_prod_phi_eq_one_and_mul_star_eq.md#frag-16a91604)
 <!-- /frag:links -->
 
 <a id="frag-1a6beeb0"></a>

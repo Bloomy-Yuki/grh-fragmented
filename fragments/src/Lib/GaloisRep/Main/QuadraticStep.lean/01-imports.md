@@ -38,15 +38,15 @@ content_hash: b3c44cd96197
 **Depends on:**
 - [`New.HasQuadSubfield`](../../../Shimura/HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-90479670) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/README.md)
+- [`src/Lib/ClassField/Grunwald.lean`](../../../ClassField/Grunwald.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-0cfef1db"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=700d2f39af03 noted=700d2f39af03 -->
@@ -58,10 +58,7 @@ import Lib.ClassField.Grunwald
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-ced6bead"></a>

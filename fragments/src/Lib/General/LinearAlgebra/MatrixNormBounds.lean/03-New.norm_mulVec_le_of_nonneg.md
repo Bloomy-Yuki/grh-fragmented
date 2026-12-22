@@ -38,8 +38,8 @@ content_hash: f98b76985899
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.norm_mulVec_le`](04-New.norm_mulVec_le.md#frag-6c534fbf)
 - [`weylGauge_mul_of_mem_integralAbove`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/05-weylGauge_mul_of_mem_integralAbove.md#frag-9bd5b35d) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`New.norm_mulVec_le`](04-New.norm_mulVec_le.md#frag-6c534fbf)
 - [`omega_mem_raises_of_schurJet_le`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/09-omega_mem_raises_of_schurJet_le.md#frag-d6af93c3) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 <!-- /frag:links -->
 
@@ -47,7 +47,7 @@ content_hash: f98b76985899
 ## 1 · `New.norm_mulVec_le_of_nonneg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dcae926ce334 noted=dcae926ce334 -->

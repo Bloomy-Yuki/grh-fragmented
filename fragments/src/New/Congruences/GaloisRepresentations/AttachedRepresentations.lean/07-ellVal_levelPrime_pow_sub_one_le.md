@@ -45,16 +45,16 @@ content_hash: 0e97baff4c09
 - [`levelPrime_pow_sub_one_dvd_chosenGroupOrder`](06-levelPrime_pow_sub_one_dvd_chosenGroupOrder.md#frag-5dd8e495)
 
 **Used by:**
+- [`ellVal_det_sub_one_le_card_mul`](../RowsAndColumnsFromLabels.lean/03-ellVal_det_sub_one_le_card_mul.md#frag-f05d063f) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`IsMainSummandLike.normLength_congruenceTerm_le`](../../Selmer/MainSummands.lean/09-IsMainSummandLike.normLength_congruenceTerm_le.md#frag-60a68fe8) · `src/New/Congruences/Selmer/MainSummands.lean`
 - [`four_mul_ellVal_levelPrime_sub_one_add_le_twistError`](../../Selmer/TwistingTheorem.lean/08-four_mul_ellVal_levelPrime_sub_one_add_le_twistError.md#frag-d4baf674) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`ellVal_det_sub_one_le_card_mul`](../RowsAndColumnsFromLabels.lean/03-ellVal_det_sub_one_le_card_mul.md#frag-f05d063f) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 <!-- /frag:links -->
 
 <a id="frag-79b096fb"></a>
 ## 1 · `ellVal_levelPrime_pow_sub_one_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=375ef70480e0 noted=375ef70480e0 -->

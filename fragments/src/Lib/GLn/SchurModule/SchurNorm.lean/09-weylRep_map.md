@@ -43,17 +43,17 @@ content_hash: 7855a882fd20
 - [`schur_map`](../SchurMatrix.lean/22-schur_map.md#frag-ad737160) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 
 **Used by:**
-- [`realPairWeil_fockPoly`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/44-realPairWeil_fockPoly.md#frag-278f1c42) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`span_isShort_eq_top`](../../../../New/UpperBound/Size/ShortColumns.lean/12-span_isShort_eq_top.md#frag-7037d9ae) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`weylRep_entry_mem`](10-weylRep_entry_mem.md#frag-7670c1b7)
 - [`map_weightRep`](14-map_weightRep.md#frag-e1e193c0)
+- [`realPairWeil_fockPoly`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/44-realPairWeil_fockPoly.md#frag-278f1c42) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`span_isShort_eq_top`](../../../../New/UpperBound/Size/ShortColumns.lean/12-span_isShort_eq_top.md#frag-7037d9ae) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-544f5124"></a>
 ## 1 · `weylRep_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e8534f35a0f4 noted=e8534f35a0f4 -->

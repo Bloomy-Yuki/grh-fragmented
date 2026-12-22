@@ -50,7 +50,7 @@ content_hash: ebaaae58ad88
 ## 1 · `exists_inner_triangleLift_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eadc2a8dcaa6 noted=eadc2a8dcaa6 -->

@@ -43,8 +43,8 @@ content_hash: 6e68a2601069
 - [`principalMinor_eq_det`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/07-principalMinor_eq_det.md#frag-6d9ef95e) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`principalMinor_conj_eq_det`](24-principalMinor_conj_eq_det.md#frag-8ad221e0)
 - [`norm_principalMinor_sq_le_exp`](05-norm_principalMinor_sq_le_exp.md#frag-d8948749)
+- [`principalMinor_conj_eq_det`](24-principalMinor_conj_eq_det.md#frag-8ad221e0)
 - [`norm_lie_sq_of_unitary`](04-norm_lie_sq_of_unitary.md#frag-5fdad3cf)
 <!-- /frag:links -->
 

@@ -49,8 +49,8 @@ content_hash: cef32aa90e36
 - [`BPlus.isUnit_p`](06-BPlus.isUnit_p.md#frag-50e6e314)
 
 **Used by:**
-- [`New.Period.exists_norm_thetaBdR_mul_le`](../../Limit/TraceLimit.lean/02-New.Period.exists_norm_thetaBdR_mul_le.md#frag-02c41807) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`exists_p_pow_mul_mem_amaxImage`](../../Kisin/PeriodMatrixBasis.lean/14-exists_p_pow_mul_mem_amaxImage.md#frag-6382af17) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`New.Period.exists_norm_thetaBdR_mul_le`](../../Limit/TraceLimit.lean/02-New.Period.exists_norm_thetaBdR_mul_le.md#frag-02c41807) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-9963d188"></a>

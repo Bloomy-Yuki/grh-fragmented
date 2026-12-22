@@ -51,7 +51,7 @@ content_hash: 2ef4ee2892d9
 ## 1 · `isUnit_of_forall_isUnit_reduceAt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dcb09d3b607d noted=dcb09d3b607d -->

@@ -57,7 +57,7 @@ content_hash: 165add228a70
 ## 1 · `SidePairing.isSafeMoveFst_of_neg_le_jumps` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b6b893a563e4 noted=b6b893a563e4 -->

@@ -47,9 +47,9 @@ content_hash: 88e7e76609bf
 - [`map_nablaBasis_eq_map_weylKernel_mul_weylEval`](../SchurMatrix.lean/40-map_nablaBasis_eq_map_weylKernel_mul_weylEval.md#frag-3f459113) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 
 **Used by:**
+- [`kTypeChar_diagTorusK_eq_trace_schur`](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/32-kTypeChar_diagTorusK_eq_trace_schur.md#frag-a6012c8a) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`weylGram_mul_fockPairing`](../GramMatrix.lean/04-weylGram_mul_fockPairing.md#frag-4a95d0d6) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 - [`schur_orthogonality`](../SchurOrthogonality.lean/15-schur_orthogonality.md#frag-81679c87) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
-- [`kTypeChar_diagTorusK_eq_trace_schur`](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/32-kTypeChar_diagTorusK_eq_trace_schur.md#frag-a6012c8a) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`exists_unitary_schur_rep`](../../../../New/Spanning/Bessel/FillingData.lean/04-exists_unitary_schur_rep.md#frag-bad1abd7) · `src/New/Spanning/Bessel/FillingData.lean`
 <!-- /frag:links -->
 

@@ -52,7 +52,7 @@ content_hash: eacf429ba4a2
 ## 1 · `eventually_mem_kerCompNorm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3498e47c05af noted=3498e47c05af -->

@@ -38,18 +38,18 @@ content_hash: aa2b058fc94a
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`relIndex_latticeStabilizer`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/13-relIndex_latticeStabilizer.md#frag-4e38e5a9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`stdLevelIndex_lastLevel_eq_prod`](../../../../New/Determinant/Chain/ChainNorms.lean/21-stdLevelIndex_lastLevel_eq_prod.md#frag-c393d6c6) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`exists_stdLevelIndex_lastLevel_eq`](../../../../New/Determinant/Chain/ChainNorms.lean/23-exists_stdLevelIndex_lastLevel_eq.md#frag-a9bd5db9) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`DescentPair.stdLevelIndex_levelGroup_mul_card`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/31-DescentPair.stdLevelIndex_levelGroup_mul_card.md#frag-c2e03cca) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`stdLevelIndex_lastLevel_eq_prod`](../../../../New/Determinant/Chain/ChainNorms.lean/21-stdLevelIndex_lastLevel_eq_prod.md#frag-c393d6c6) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`LValueData.relIndex_descentResidueLevel`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/16-LValueData.relIndex_descentResidueLevel.md#frag-f3623388) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`relIndex_latticeStabilizer`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/13-relIndex_latticeStabilizer.md#frag-4e38e5a9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 <!-- /frag:links -->
 
 <a id="frag-40fa4fb5"></a>
 ## 1 · `New.Seesaw.index_pi_univ` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7f360702e779 noted=7f360702e779 -->

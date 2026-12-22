@@ -38,8 +38,8 @@ content_hash: e20edbe43d11
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`instance {X Y : Scheme.{0}} (s : X ⟶ Y) [hs : Smooth s] : G…`](11-instance-X-Y-Scheme.-0-s-X-Y-hs-Smooth-s-G.md#frag-36e29881)
 - [`New.Variety.exists_generic_chart`](../../../Cohomology/PointClass/LinearIndependence.lean/03-New.Variety.exists_generic_chart.md#frag-a96c2688) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`instance {X Y : Scheme.{0}} (s : X ⟶ Y) [hs : Smooth s] : G…`](11-instance-X-Y-Scheme.-0-s-X-Y-hs-Smooth-s-G.md#frag-36e29881)
 <!-- /frag:links -->
 
 <a id="frag-b8979296"></a>

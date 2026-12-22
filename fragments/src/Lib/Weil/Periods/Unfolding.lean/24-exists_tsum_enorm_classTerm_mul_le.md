@@ -53,8 +53,8 @@ content_hash: 83ae326ef536
 - [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`integral_besselGroup_unfold`](26-integral_besselGroup_unfold.md#frag-77893188)
 - [`exists_tsum_enorm_unfoldStep_mul_le`](25-exists_tsum_enorm_unfoldStep_mul_le.md#frag-e87c7a4f)
+- [`integral_besselGroup_unfold`](26-integral_besselGroup_unfold.md#frag-77893188)
 <!-- /frag:links -->
 
 <a id="frag-1b28944d"></a>

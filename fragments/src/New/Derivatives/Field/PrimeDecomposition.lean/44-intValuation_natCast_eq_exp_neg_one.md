@@ -42,17 +42,17 @@ content_hash: 045b1e7e8dcd
 - [`natCast_notMem_sq`](43-natCast_notMem_sq.md#frag-5dff7fb8)
 
 **Used by:**
-- [`natCast_levelPrime_dvd_iff`](../../../Spanning/Bessel/FillingData.lean/15-natCast_levelPrime_dvd_iff.md#frag-31c9fb66) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`intValuation_eq_of_mul_star`](../WeilData.lean/04-intValuation_eq_of_mul_star.md#frag-4e77e237) · `src/New/Derivatives/Field/WeilData.lean`
-- [`v_N_eq_exp_neg_one`](../../../UpperBound/Objects/LiftChains.lean/19-card_chosenPlace-and-3-more.md#frag-63690feb) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`natCast_levelPrime_dvd_iff`](../../../Spanning/Bessel/FillingData.lean/15-natCast_levelPrime_dvd_iff.md#frag-31c9fb66) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`IsMarked.valuation_natCast_eq_exp_neg_one`](../../../UpperBound/Divisibility/MarkedPrimes.lean/23-IsMarked.natCast_mem_asIdeal-and-2-more.md#frag-b72b5051) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`v_N_eq_exp_neg_one`](../../../UpperBound/Objects/LiftChains.lean/19-card_chosenPlace-and-3-more.md#frag-63690feb) · `src/New/UpperBound/Objects/LiftChains.lean`
 <!-- /frag:links -->
 
 <a id="frag-41563f69"></a>
 ## 1 · `intValuation_natCast_eq_exp_neg_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ded87889b512 noted=ded87889b512 -->

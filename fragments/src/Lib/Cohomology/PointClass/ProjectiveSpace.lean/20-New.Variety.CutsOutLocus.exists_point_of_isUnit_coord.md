@@ -53,7 +53,7 @@ content_hash: 2d0b7d89068f
 ## 1 · `New.Variety.CutsOutLocus.exists_point_of_isUnit_coord` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dde12e095e93 noted=dde12e095e93 -->

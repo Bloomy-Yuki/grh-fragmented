@@ -59,6 +59,7 @@ content_hash: 7e48e5120d14
 - [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`levelPlaces`](../../Objects/Rows.lean/05-levelPlaces.md#frag-13404849) · `src/New/UpperBound/Objects/Rows.lean`
 - [`normSqAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`classSum_le_card_mul_sq`](../../../../Lib/Adelic/Hecke/ClassSums.lean/43-classSum_le_card_mul_sq.md#frag-2a6622d8) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`card_stdClasses_le_exp`](../Estimates.lean/15-card_stdClasses_le_exp.md#frag-4c26c891) · `src/New/UpperBound/Size/Estimates.lean`
 - [`principalLevel_le_levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/21-inf_trivialOn_le_levelOf-and-1-more.md#frag-ce904af5) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`card_Y_le`](../../Objects/Rows.lean/29-card_Y_le.md#frag-ec59cffa) · `src/New/UpperBound/Objects/Rows.lean`
@@ -67,8 +68,8 @@ content_hash: 7e48e5120d14
 - [`chosenGroupOrder`](../../Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b) · `src/New/UpperBound/Objects/LiftChains.lean`
 
 **Used by:**
-- [`span_short_integralRamified_eq_top`](../../../Reduction/ShortAndEnough.lean/16-span_short_integralRamified_eq_top.md#frag-60945be7) · `src/New/Reduction/ShortAndEnough.lean`
 - [`exists_span_isAuxiliaryForm_eq_top`](../../../Determinant/Twist/LongForms.lean/03-exists_span_isAuxiliaryForm_eq_top.md#frag-d8c5f710) · `src/New/Determinant/Twist/LongForms.lean`
+- [`span_short_integralRamified_eq_top`](../../../Reduction/ShortAndEnough.lean/16-span_short_integralRamified_eq_top.md#frag-60945be7) · `src/New/Reduction/ShortAndEnough.lean`
 <!-- /frag:links -->
 
 <a id="frag-9eb49961"></a>
@@ -148,7 +149,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Data
 ```
-<sub>`frag:2e1a30c1` · L563–597 · uses [`chosenGL`](../../Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`e₀`](../../Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd), [`isCentralProj_e₀`](../../Objects/LabelsAndIndexTypes.lean/26-isCentralProj_e0.md#frag-d335cf28), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`weylNormSq`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e), [`lowerChainAtLevel`](../../Objects/RowChain.lean/22-lowerChainAtLevel-and-1-more.md#frag-c0de42dc) +21 more</sub>
+<sub>`frag:2e1a30c1` · L563–597 · uses [`chosenGL`](../../Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`e₀`](../../Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd), [`isCentralProj_e₀`](../../Objects/LabelsAndIndexTypes.lean/26-isCentralProj_e0.md#frag-d335cf28), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`weylNormSq`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e), [`lowerChainAtLevel`](../../Objects/RowChain.lean/22-lowerChainAtLevel-and-1-more.md#frag-c0de42dc) +22 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

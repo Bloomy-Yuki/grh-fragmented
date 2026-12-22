@@ -38,16 +38,16 @@ content_hash: 465f026b08af
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`IsEllipticSimilitude.root_mul_star`](../../../Adelic/TraceFormula/ChangingSigns.lean/09-IsEllipticSimilitude.root_mul_star.md#frag-767372aa) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
 - [`New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq`](../../../Shimura/Transfer/WeightOccurs.lean/06-New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq.md#frag-034b81a0) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`eval_localTerm_eq_mul_det`](../../../Shimura/Uniformisation/BallModel.lean/25-eval_localTerm_eq_mul_det.md#frag-298ee338) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`IsEllipticSimilitude.root_mul_star`](../../../Adelic/TraceFormula/ChangingSigns.lean/09-IsEllipticSimilitude.root_mul_star.md#frag-767372aa) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
 <!-- /frag:links -->
 
 <a id="frag-d5659245"></a>
 ## 1 · `roots_map_conjugate` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1a571064f113 noted=1a571064f113 -->

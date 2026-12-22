@@ -31,7 +31,7 @@
 | 19 | [`log_openCellConst`](19-log_openCellConst.md) | lemma | 341–360 | — | — | ⬜ | *not described yet* |
 | 20 | [`prod_frameMass_mul_openCellConst_eq`](20-prod_frameMass_mul_openCellConst_eq.md) | lemma | 363–391 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SiegelClassSum.lean](../../../../Lib/SiegelWeil/OneVector/SiegelClassSum.lean/README.md) · [FillingData.lean](../../Bessel/FillingData.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`](../../../../Lib/SiegelWeil/OneVector/SiegelClassSum.lean/README.md) · [`src/New/Spanning/Bessel/FillingData.lean`](../../Bessel/FillingData.lean/README.md)
 
-**Used by files:** [FillingAdmissible.lean](../FillingAdmissible.lean/README.md)
+**Used by files:** [`src/New/Spanning/Unfolding/FillingAdmissible.lean`](../FillingAdmissible.lean/README.md)
 <!-- /frag:index -->

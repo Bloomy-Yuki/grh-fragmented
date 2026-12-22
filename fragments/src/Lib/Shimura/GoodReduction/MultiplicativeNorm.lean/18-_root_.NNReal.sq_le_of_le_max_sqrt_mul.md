@@ -45,7 +45,7 @@ content_hash: 0fbfa55878f9
 ## 1 · `_root_.NNReal.sq_le_of_le_max_sqrt_mul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7fab56666af7 noted=7fab56666af7 -->

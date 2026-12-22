@@ -18,7 +18,7 @@
 | 6 | [`HodgeTatePair.contractionPow_galTwist`](06-HodgeTatePair.contractionPow_galTwist.md) | lemma | 139–168 | — | — | ⬜ | *not described yet* |
 | 7 | [`hodgeTateMap_galois_twist`](07-hodgeTateMap_galois_twist.md) | theorem | 171–287 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Map.lean](../Map.lean/README.md)
+**Uses files:** [`src/Lib/PadicComparison/HodgeTate/Map.lean`](../Map.lean/README.md)
 
-**Used by files:** [PeriodMap.lean](../PeriodMap.lean/README.md)
+**Used by files:** [`src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`](../PeriodMap.lean/README.md)
 <!-- /frag:index -->

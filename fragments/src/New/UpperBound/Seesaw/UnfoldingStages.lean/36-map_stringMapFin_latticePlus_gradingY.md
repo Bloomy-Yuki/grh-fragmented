@@ -56,7 +56,7 @@ content_hash: 9d55cb970802
 ## 1 · `map_stringMapFin_latticePlus_gradingY` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d4ff89abcf10 noted=d4ff89abcf10 -->

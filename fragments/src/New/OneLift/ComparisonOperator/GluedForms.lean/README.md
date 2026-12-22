@@ -25,7 +25,7 @@
 | 13 | [`norm_schur_inv_cols_le_weylGauge`](13-norm_schur_inv_cols_le_weylGauge.md) | lemma | 509–584 | — | — | ⬜ | *not described yet* |
 | 14 | [`weylGauge_cartanProduct_le`](14-weylGauge_cartanProduct_le.md) | lemma | 587–662 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [GluedLattices.lean](../GluedLattices.lean/README.md)
+**Uses files:** [`src/New/OneLift/ComparisonOperator/GluedLattices.lean`](../GluedLattices.lean/README.md)
 
-**Used by files:** [GluingMaps.lean](../GluingMaps.lean/README.md)
+**Used by files:** [`src/New/OneLift/ComparisonOperator/GluingMaps.lean`](../GluingMaps.lean/README.md)
 <!-- /frag:index -->

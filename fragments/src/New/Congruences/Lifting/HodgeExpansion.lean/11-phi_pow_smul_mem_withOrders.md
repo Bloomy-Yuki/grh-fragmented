@@ -49,8 +49,8 @@ content_hash: ad020bc6071d
 - [`apply_phi_pow_succ_smul_mem_hodgeFil_zero`](10-apply_phi_pow_succ_smul_mem_hodgeFil_zero.md#frag-63895902)
 
 **Used by:**
-- [`phi_pow_smul_mem_pointsOver`](../SidePoints.lean/37-phi_pow_smul_mem_pointsOver.md#frag-98162e44) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`mem_withOrders_stdOrders_iff`](14-mem_withOrders_stdOrders_iff.md#frag-db92b69f)
+- [`phi_pow_smul_mem_pointsOver`](../SidePoints.lean/37-phi_pow_smul_mem_pointsOver.md#frag-98162e44) · `src/New/Congruences/Lifting/SidePoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-57fcfc86"></a>

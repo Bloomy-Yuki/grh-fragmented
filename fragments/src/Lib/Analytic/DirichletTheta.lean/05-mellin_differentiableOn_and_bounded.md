@@ -39,10 +39,10 @@ content_hash: db2b9ccdc863
 - [`mellinConvergent_and_differentiableAt`](04-mellinConvergent_and_differentiableAt.md#frag-3ab8946e)
 
 **Used by:**
-- [`three_lines_bound_of_LFunction_eq_zero`](../QuadraticTwist.lean/08-three_lines_bound_of_LFunction_eq_zero.md#frag-0dd6b165) · `src/Lib/Analytic/QuadraticTwist.lean`
-- [`mollifier_differentiableOn_and_bounded`](../QuadraticTwist.lean/04-mollifier_differentiableOn_and_bounded.md#frag-1b963b60) · `src/Lib/Analytic/QuadraticTwist.lean`
 - [`gaussianMellin_differentiableOn_and_bdd`](17-gaussianMellin_differentiableOn_and_bdd.md#frag-9a48d5bd)
 - [`mellin_gaussianTheta_char`](24-mellin_gaussianTheta_char.md#frag-9aa814d6)
+- [`mollifier_differentiableOn_and_bounded`](../QuadraticTwist.lean/04-mollifier_differentiableOn_and_bounded.md#frag-1b963b60) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`three_lines_bound_of_LFunction_eq_zero`](../QuadraticTwist.lean/08-three_lines_bound_of_LFunction_eq_zero.md#frag-0dd6b165) · `src/Lib/Analytic/QuadraticTwist.lean`
 <!-- /frag:links -->
 
 <a id="frag-33cd8811"></a>

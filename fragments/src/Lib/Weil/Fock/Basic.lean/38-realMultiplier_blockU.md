@@ -49,7 +49,7 @@ content_hash: fbc5ee2f4fab
 ## 1 · `realMultiplier_blockU` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=769307dde3f5 noted=769307dde3f5 -->

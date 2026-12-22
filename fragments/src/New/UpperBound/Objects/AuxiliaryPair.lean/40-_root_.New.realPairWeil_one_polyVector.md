@@ -47,15 +47,15 @@ content_hash: 459493e2d77d
 - [`DiscreteSeries.principalMinor_of_forall_not`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/11-continuous_principalMinor-and-7-more.md#frag-2c27174a) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`realPairWeil_fockPoly`](44-realPairWeil_fockPoly.md#frag-278f1c42)
 - [`_root_.New.realPairWeil_fockLetters`](42-_root_.New.realPairWeil_fockLetters.md#frag-7bb236d7)
+- [`realPairWeil_fockPoly`](44-realPairWeil_fockPoly.md#frag-278f1c42)
 <!-- /frag:links -->
 
 <a id="frag-7cb5c857"></a>
 ## 1 · `_root_.New.realPairWeil_one_polyVector` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6617fdf633dc noted=6617fdf633dc -->

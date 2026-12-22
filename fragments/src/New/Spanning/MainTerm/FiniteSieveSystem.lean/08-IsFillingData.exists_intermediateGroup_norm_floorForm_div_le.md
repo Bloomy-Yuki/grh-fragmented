@@ -68,7 +68,7 @@ content_hash: f217b1b0082c
 ## 1 · `IsFillingData.exists_intermediateGroup_norm_floorForm_div_le` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3b71dff280ac noted=3b71dff280ac -->

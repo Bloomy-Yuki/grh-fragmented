@@ -48,9 +48,9 @@ content_hash: c713eefa1403
 
 **Used by:**
 - [`projReal_vacElem`](26-projOn_vacElem-and-2-more.md#frag-632acf41)
-- [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](../../MixedModel/ZeroTerm.lean/20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-73f28e9e) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`exists_eq_smul_omega_vacElem`](54-exists_eq_smul_omega_vacElem.md#frag-c087d4ea)
 - [`projOn_omega`](39-projOn_omega.md#frag-e4ce8864)
+- [`exists_eq_smul_omega_vacElem`](54-exists_eq_smul_omega_vacElem.md#frag-c087d4ea)
+- [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](../../MixedModel/ZeroTerm.lean/20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-73f28e9e) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-8c4abb67"></a>

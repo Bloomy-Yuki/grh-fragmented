@@ -52,7 +52,7 @@ content_hash: 2415dc32a9f1
 ## 1 · `bicharacter_neg_eq_swap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e178235259cb noted=e178235259cb -->

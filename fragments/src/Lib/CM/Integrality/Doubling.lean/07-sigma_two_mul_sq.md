@@ -49,7 +49,7 @@ content_hash: c8c1bf41d91c
 ## 1 · `sigma_two_mul_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=149dce5d68e3 noted=149dce5d68e3 -->

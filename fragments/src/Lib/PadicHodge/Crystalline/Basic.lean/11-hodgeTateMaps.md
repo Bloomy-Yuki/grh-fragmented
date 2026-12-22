@@ -43,31 +43,31 @@ content_hash: d215a1178efc
 - [`smul_coe_Cp`](../../PeriodRings/AxTheorem.lean/14-smul_coe_Cp.md#frag-d8be3084) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
-- [`IsPotentiallyCrystalline.sum_jump_eq_jump_overZp`](../HodgeTateJumps.lean/30-IsPotentiallyCrystalline.sum_jump_eq_jump_overZp.md#frag-006bc566) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
-- [`jump`](12-jump-and-2-more.md#frag-0e3cf5f9)
-- [`exists_jump_bound`](../HodgeTateJumps.lean/19-exists_jump_bound.md#frag-28b8f812) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
-- [`hasJumps_of_rows`](../HodgeTateJumps.lean/11-hasJumps_of_rows.md#frag-2dada78f) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
-- [`hodgeTateMaps.mem_span_same_weight`](../HodgeTateForms.lean/06-hodgeTateMaps.mem_span_same_weight.md#frag-34bf31b7) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
-- [`hasJumps_of_basis`](../HodgeTateForms.lean/08-hasJumps_of_basis.md#frag-54f017fd) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
-- [`jump_eq_zero_iff`](../HodgeTateJumps.lean/18-jump_eq_zero_iff.md#frag-62c914df) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
-- [`jump_baseChange`](../HodgeTateJumps.lean/16-jump_baseChange.md#frag-7c619d28) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`PadicPlaceEmbedding.jump_decompRep_comap`](../../../GaloisRep/Main/LocalConditions.lean/19-PadicPlaceEmbedding.jump_decompRep_comap.md#frag-7fbdca61) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
-- [`IsPotentiallyCrystalline.exists_isHodgeTateFrame`](../HodgeTateJumps.lean/13-IsPotentiallyCrystalline.exists_isHodgeTateFrame.md#frag-8ff0385f) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
-- [`exists_jump_of_linearIndependent`](../HodgeTateJumps.lean/25-exists_jump_of_linearIndependent.md#frag-9e0784ef) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
-- [`IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zero`](../../../Shimura/Eigenspace.lean/06-IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zer.md#frag-b021cbed) · `src/Lib/Shimura/Eigenspace.lean`
-- [`hodgeTateMaps.pull`](../HodgeTateJumps.lean/15-hodgeTateMaps.pull.md#frag-b7f6705a) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
-- [`jump_twist_of_period`](../HodgeTateJumps.lean/17-jump_twist_of_period.md#frag-b8d142d2) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
-- [`New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame`](../../Limit/TraceLimit.lean/04-New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame.md#frag-d7fc7db0) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`jump_extensionRep_le`](../../BlochKato.lean/09-jump_extensionRep_le.md#frag-d9583bc6) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`jump_twist`](../../Characters.lean/16-jump_twist.md#frag-e7163aa1) · `src/Lib/PadicHodge/Characters.lean`
+- [`jump`](12-jump-and-2-more.md#frag-0e3cf5f9)
 - [`mem_hodgeTateMaps_of_span`](../HodgeTateForms.lean/04-mem_hodgeTateMaps_of_span.md#frag-e9d7cd99) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
+- [`hodgeTateMaps.mem_span_same_weight`](../HodgeTateForms.lean/06-hodgeTateMaps.mem_span_same_weight.md#frag-34bf31b7) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
+- [`hasJumps_of_basis`](../HodgeTateForms.lean/08-hasJumps_of_basis.md#frag-8e5b17bb) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
+- [`hasJumps_of_rows`](../HodgeTateJumps.lean/11-hasJumps_of_rows.md#frag-d40550c3) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`IsPotentiallyCrystalline.exists_isHodgeTateFrame`](../HodgeTateJumps.lean/13-IsPotentiallyCrystalline.exists_isHodgeTateFrame.md#frag-8ff0385f) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`hodgeTateMaps.pull`](../HodgeTateJumps.lean/15-hodgeTateMaps.pull.md#frag-b7f6705a) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`jump_baseChange`](../HodgeTateJumps.lean/16-jump_baseChange.md#frag-7c619d28) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`jump_twist_of_period`](../HodgeTateJumps.lean/17-jump_twist_of_period.md#frag-b8d142d2) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`jump_eq_zero_iff`](../HodgeTateJumps.lean/18-jump_eq_zero_iff.md#frag-62c914df) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`exists_jump_bound`](../HodgeTateJumps.lean/19-exists_jump_bound.md#frag-28b8f812) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`exists_jump_of_linearIndependent`](../HodgeTateJumps.lean/25-exists_jump_of_linearIndependent.md#frag-9e0784ef) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`IsPotentiallyCrystalline.sum_jump_eq_jump_overZp`](../HodgeTateJumps.lean/30-IsPotentiallyCrystalline.sum_jump_eq_jump_overZp.md#frag-0a3f74bb) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame`](../../Limit/TraceLimit.lean/04-New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame.md#frag-d7fc7db0) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zero`](../../../Shimura/Eigenspace.lean/06-IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zer.md#frag-b021cbed) · `src/Lib/Shimura/Eigenspace.lean`
 <!-- /frag:links -->
 
 <a id="frag-2b075868"></a>
 ## 1 · `hodgeTateMaps` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=95b330692ce2 noted=95b330692ce2 -->

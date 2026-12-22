@@ -49,7 +49,7 @@ content_hash: fd7f5af84f9d
 ## 1 · `TensorClassFamily` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=65de0f5c82aa noted=65de0f5c82aa -->

@@ -38,19 +38,19 @@ content_hash: 0e023fde0398
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`IsAcyclicOver.isCohomEquiv`](09-IsAcyclicOver.isCohomEquiv.md#frag-f8106f9b)
 - [`isLerayHirschBasis_of_forall_isField`](../../ProjectiveLine/TiltedLineFormula.lean/07-isLerayHirschBasis_of_forall_isField.md#frag-18ade9f7) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`finite_and_primitive_comparison`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-27fb3d60) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`oFlatLocConstOfSelfIso`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/08-oFlatLocConstOfSelfIso.md#frag-80ed2a21) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 - [`exists_isLerayHirschBasis_of_isCohomDense`](../../ProjectiveLine/TiltedLineFormula.lean/08-exists_isLerayHirschBasis_of_isCohomDense.md#frag-8bd2abf3) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`isTestCohomEquiv_baseChangeTransition`](../../SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-c686dcaa) · `src/Lib/Cohomology/SmoothBaseChange.lean`
-- [`IsAcyclicOver.isCohomEquiv`](09-IsAcyclicOver.isCohomEquiv.md#frag-f8106f9b)
+- [`oFlatLocConstOfSelfIso`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/08-oFlatLocConstOfSelfIso.md#frag-80ed2a21) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`finite_and_primitive_comparison`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-27fb3d60) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-f5027527"></a>
 ## 1 · `bijective_const_of_isDomain` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=17dc830ced52 noted=17dc830ced52 -->

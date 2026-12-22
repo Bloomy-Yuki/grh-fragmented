@@ -47,17 +47,17 @@ content_hash: 83d1f2fa794f
 - [`H`, `freeAb`, `H.map`, `reprBy`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre`](../../ProperBaseChange/Theorem.lean/16-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre.md#frag-726f0be1) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`isZeroLocusFamily_zeroPoints`](../ProperFunctors.lean/14-isZeroLocusFamily_zeroPoints.md#frag-f1a9d4d8) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`IsProperOver.isTestCohomEquiv_field_extension`](../../ProperBaseChange/Theorem.lean/20-IsProperOver.isTestCohomEquiv_field_extension.md#frag-4025c804) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre`](../../ProperBaseChange/Theorem.lean/16-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre.md#frag-726f0be1) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`IsTestCohomEquiv.of_connected`](../ProperFunctors.lean/17-IsTestCohomEquiv.of_connected.md#frag-8e03dff0) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](../../ProperBaseChange/Theorem.lean/24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-973e6988) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`IsProperOver.injective_map_residue`](../../ProperBaseChange/Theorem.lean/19-IsProperOver.injective_map_residue.md#frag-c1c80480) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`TestCohomology.map_eq_zero_of_factors`](../../ProperBaseChange/Theorem.lean/18-TestCohomology.map_eq_zero_of_factors-and-1-more.md#frag-c6a646f4) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`IsProperOver.injective_map_residue`](../../ProperBaseChange/Theorem.lean/19-IsProperOver.injective_map_residue.md#frag-c1c80480) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`IsProperOver.isTestCohomEquiv_field_extension`](../../ProperBaseChange/Theorem.lean/20-IsProperOver.isTestCohomEquiv_field_extension.md#frag-4025c804) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](../../ProperBaseChange/Theorem.lean/24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-973e6988) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`ellAdicCohom.continuous_galoisAction`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/12-ellAdicCohom.continuous_galoisAction.md#frag-dda74c4c) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`IdealFamily.isDetectedAtPoints_of_proper`](../../ProperBaseChange/Theorem.lean/32-IdealFamily.isDetectedAtPoints_of_proper.md#frag-bf682a54) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`exists_period_map`](../../../PadicComparison/HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 - [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
-- [`IdealFamily.isDetectedAtPoints_of_proper`](../../ProperBaseChange/Theorem.lean/32-IdealFamily.isDetectedAtPoints_of_proper.md#frag-bf682a54) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-93e3a41c"></a>

@@ -57,7 +57,7 @@ content_hash: 1ebf36e836df
 ## 1 · `liftKernel_lift_scaling` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52ab4c7856ca noted=52ab4c7856ca -->

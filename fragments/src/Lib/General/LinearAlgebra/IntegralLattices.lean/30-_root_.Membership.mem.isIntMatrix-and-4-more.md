@@ -51,35 +51,35 @@ content_hash: d4ae2425aaae
 - [`unitaryLevel`](27-unitaryLevel.md#frag-f897ce7f)
 
 **Used by:**
-- [`New.mass_eq_mass_succ_mul_normDensity`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/19-New.mass_eq_mass_succ_mul_normDensity.md#frag-1e15e9e7) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`exists_step_function_extension`](../../../../New/Spanning/Frames/TopCorrelation.lean/06-exists_step_function_extension.md#frag-24ed0710) · `src/New/Spanning/Frames/TopCorrelation.lean`
-- [`IsFillingData.testFunction_mulVec`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/14-IsFillingData.testFunction_mulVec.md#frag-734f1e39) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`distribHaarChar_eq_one_of_mem_intGL`](../../Measure/HaarModulus.lean/18-distribHaarChar_eq_one_of_mem_intGL.md#frag-8bb14212) · `src/Lib/General/Measure/HaarModulus.lean`
-- [`mulVec_mem_integralAfter`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/11-mulVec_mem_integralAfter.md#frag-a73cf396) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
-- [`x₀Part_mem_integralOff`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/23-x0Part_mem_integralOff.md#frag-b14141ad) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`exists_eq_mul_floorWeyl_mul_of_mem_intGL`](../../../DiscreteSeries/Bruhat/BigCell.lean/10-exists_eq_mul_floorWeyl_mul_of_mem_intGL.md#frag-b3507e3c) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
+- [`distribHaarChar_eq_one_of_mem_intGL`](../../Measure/HaarModulus.lean/18-distribHaarChar_eq_one_of_mem_intGL.md#frag-8bb14212) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`smul_mem_intVectors_of_psi_eq_one`](../../../SiegelWeil/OneVector/ClassGaussSums.lean/05-smul_mem_intVectors_of_psi_eq_one.md#frag-bc401c9a) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
-- [`map_le_and_rowVanishesModPiN_of_out_eq`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/09-map_le_and_rowVanishesModPiN_of_out_eq.md#frag-c8f9593b) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
+- [`New.mass_eq_mass_succ_mul_normDensity`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/19-New.mass_eq_mass_succ_mul_normDensity.md#frag-1e15e9e7) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`_root_.New.Gf.mulVec_mem_integralBox`](../../../Weil/Construction/VacuumProjections.lean/09-_root_.New.Gf.mulVec_mem_integralBox.md#frag-efed55a8) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`exists_isGraded`](../../../Weil/Periods/GradedLattice.lean/12-exists_isGraded.md#frag-f6f074d3) · `src/Lib/Weil/Periods/GradedLattice.lean`
-- [`dualIndex_lt_dualIndex_mul_of_det_inv_notMem`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/18-dualIndex_lt_dualIndex_mul_of_det_inv_notMem.md#frag-05b756d7) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`isIntMatrix_skewSolution`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/20-isIntMatrix_skewSolution.md#frag-1497c0ee) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`mulVec_mem_integralAfter`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/11-mulVec_mem_integralAfter.md#frag-a73cf396) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
+- [`exists_step_function_extension`](../../../../New/Spanning/Frames/TopCorrelation.lean/06-exists_step_function_extension.md#frag-24ed0710) · `src/New/Spanning/Frames/TopCorrelation.lean`
+- [`IsFillingData.testFunction_mulVec`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/14-IsFillingData.testFunction_mulVec.md#frag-734f1e39) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`x₀Part_mem_integralOff`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/23-x0Part_mem_integralOff.md#frag-b14141ad) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`map_le_and_rowVanishesModPiN_of_out_eq`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/09-map_le_and_rowVanishesModPiN_of_out_eq.md#frag-c8f9593b) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 - [`genIndex_det_conj_of_isIntMatrix`](../../NumberTheory/LatticeCovolumes.lean/07-genIndex_det_conj_of_isIntMatrix.md#frag-37d28bf7) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
-- [`New.Space.isIntegral_conjTranspose_mul_apply`](../../../../New/UpperBound/Size/ClassCount.lean/04-New.Space.isIntegral_conjTranspose_mul_apply.md#frag-5baa7c6f) · `src/New/UpperBound/Size/ClassCount.lean`
+- [`dualIndex_lt_dualIndex_mul_of_det_inv_notMem`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/18-dualIndex_lt_dualIndex_mul_of_det_inv_notMem.md#frag-05b756d7) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`isIntegral_conjTranspose_mul`](../../../../New/Spanning/RemainingTerms/ColumnLattice.lean/09-isIntegral_conjTranspose_mul.md#frag-d9556f61) · `src/New/Spanning/RemainingTerms/ColumnLattice.lean`
 - [`isIntMatrix_conjTranspose_mul_of_classCoordX₀`](../../../../New/Spanning/RemainingTerms/Data.lean/06-isIntMatrix_conjTranspose_mul_of_classCoordX0.md#frag-5f22be7e) · `src/New/Spanning/RemainingTerms/Data.lean`
-- [`exists_zeroTermFin_finHeisenbergOp_eq_smul`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/31-exists_zeroTermFin_finHeisenbergOp_eq_smul.md#frag-614de069) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`isIntMatrix_ideleM_inv_smul_eichler`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/04-isIntMatrix_ideleM_inv_smul_eichler.md#frag-7b8d6270) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`col_eq_zero_of_norm_lt_one`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/03-col_eq_zero_of_norm_lt_one.md#frag-dbf5f8d8) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`isIntMatrix_skewSolution`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/20-isIntMatrix_skewSolution.md#frag-1497c0ee) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 - [`col_conjTranspose_mul_mem`](../../../../New/Spanning/RemainingTerms/SchurOrbit.lean/09-col_conjTranspose_mul_mem.md#frag-7f76ebc0) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`meetNorm_le_genIndex_det`](../../../../New/Spanning/Unfolding/Climbing.lean/56-meetNorm_le_genIndex_det.md#frag-80aaf945) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`isIntegral_conjTranspose_mul`](../../../../New/Spanning/RemainingTerms/ColumnLattice.lean/09-isIntegral_conjTranspose_mul.md#frag-d9556f61) · `src/New/Spanning/RemainingTerms/ColumnLattice.lean`
-- [`col_eq_zero_of_norm_lt_one`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/03-col_eq_zero_of_norm_lt_one.md#frag-dbf5f8d8) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`isIntMatrix_ideleM_inv_smul_eichler`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/04-isIntMatrix_ideleM_inv_smul_eichler.md#frag-7b8d6270) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 - [`mem_zeroTermLattice_iff`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/23-mem_zeroTermLattice_iff.md#frag-dff9871c) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`mem_unitaryLevel`](33-mem_unitaryLevel.md#frag-14685279)
-- [`exists_frameMatrix_classUnipotent_eq_mul`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/09-exists_frameMatrix_classUnipotent_eq_mul.md#frag-21507ec4) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`exists_zeroTermFin_finHeisenbergOp_eq_smul`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/31-exists_zeroTermFin_finHeisenbergOp_eq_smul.md#frag-614de069) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`New.Space.isIntegral_conjTranspose_mul_apply`](../../../../New/UpperBound/Size/ClassCount.lean/04-New.Space.isIntegral_conjTranspose_mul_apply.md#frag-5baa7c6f) · `src/New/UpperBound/Size/ClassCount.lean`
 - [`conj_mem_unitaryLevel`](31-conj_mem_unitaryLevel.md#frag-93d4aad9)
+- [`unitaryLevel_one`](32-mem_besselU-and-6-more.md#frag-f2349a70)
+- [`mem_unitaryLevel`](33-mem_unitaryLevel.md#frag-14685279)
 - [`IsFillingData.reduction_eq_one`](../../../../New/Spanning/Frames/FixedLines.lean/12-IsFillingData.reduction_eq_one.md#frag-c3a1394b) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`mem_unitaryLevel_iff_toFibers`](../../../../New/Spanning/Frames/FixedLines.lean/23-mem_unitaryLevel_iff_toFibers.md#frag-d68e337c) · `src/New/Spanning/Frames/FixedLines.lean`
-- [`unitaryLevel_one`](32-mem_besselU-and-6-more.md#frag-f2349a70)
+- [`exists_frameMatrix_classUnipotent_eq_mul`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/09-exists_frameMatrix_classUnipotent_eq_mul.md#frag-21507ec4) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-33d2c057"></a>

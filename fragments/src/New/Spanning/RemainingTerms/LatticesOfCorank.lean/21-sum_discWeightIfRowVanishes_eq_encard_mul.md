@@ -56,7 +56,7 @@ content_hash: 3dac6ed032a7
 ## 1 · `sum_discWeightIfRowVanishes_eq_encard_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8763348417c7 noted=8763348417c7 -->

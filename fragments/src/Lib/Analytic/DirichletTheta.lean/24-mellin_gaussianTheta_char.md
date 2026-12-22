@@ -44,8 +44,8 @@ content_hash: 00b6ea3d0760
 - [`mellin_gaussianTheta`](12-mellin_gaussianTheta.md#frag-14032d52)
 
 **Used by:**
-- [`three_lines_bound_of_LFunction_eq_zero`](../QuadraticTwist.lean/08-three_lines_bound_of_LFunction_eq_zero.md#frag-0dd6b165) · `src/Lib/Analytic/QuadraticTwist.lean`
 - [`hasMellin_thetaSeries_char`](25-hasMellin_thetaSeries_char.md#frag-f2e5a43d)
+- [`three_lines_bound_of_LFunction_eq_zero`](../QuadraticTwist.lean/08-three_lines_bound_of_LFunction_eq_zero.md#frag-0dd6b165) · `src/Lib/Analytic/QuadraticTwist.lean`
 <!-- /frag:links -->
 
 <a id="frag-ab0fa231"></a>

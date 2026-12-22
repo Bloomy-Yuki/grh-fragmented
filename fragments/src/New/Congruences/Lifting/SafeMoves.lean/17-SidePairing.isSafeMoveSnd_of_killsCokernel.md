@@ -46,17 +46,17 @@ content_hash: 53bfa37dd90b
 - [`antitone_raisedOrdersAtZero`, `shiftedOrders_raisedOrdersAtZero_add_ruleBound`](15-mem_stopPoints_of_mem_pointsOver-and-3-more.md#frag-bdb94424)
 
 **Used by:**
-- [`SidePairing.isSafeMoveSnd_cocycle`](21-SidePairing.isSafeMoveSnd_cocycle.md#frag-1c55418b)
-- [`SidePairing.exists_isSafePath_of_stop`](20-SidePairing.exists_isSafePath_of_stop.md#frag-a330f065)
-- [`SidePairing.isSafeMoveSnd_of_up`](32-SidePairing.isSafeMoveSnd_of_up.md#frag-b4395b46)
 - [`SidePairing.exists_stop_of_isLongGap`](../CutExponentBounds.lean/21-SidePairing.exists_stop_of_isLongGap.md#frag-d44e6818) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
+- [`SidePairing.exists_isSafePath_of_stop`](20-SidePairing.exists_isSafePath_of_stop.md#frag-a330f065)
+- [`SidePairing.isSafeMoveSnd_cocycle`](21-SidePairing.isSafeMoveSnd_cocycle.md#frag-1c55418b)
+- [`SidePairing.isSafeMoveSnd_of_up`](32-SidePairing.isSafeMoveSnd_of_up.md#frag-b4395b46)
 <!-- /frag:links -->
 
 <a id="frag-29661348"></a>
 ## 1 · `SidePairing.isSafeMoveSnd_of_killsCokernel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a745854d5bb8 noted=a745854d5bb8 -->

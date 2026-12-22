@@ -46,7 +46,7 @@ content_hash: 7995f22bb696
 ## 1 · `Bmax.coe_pUnit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=361b774803c5 noted=361b774803c5 -->

@@ -42,21 +42,21 @@ Tame characters are closed under powers: $\vartheta^n$ keeps the set $Q$ and has
 - [`TameChar`](16-TameChar.md#frag-2667d6c8)
 
 **Used by:**
-- [`chainChar`](23-MFoldTwist-and-3-more.md#frag-0ce4a4e6)
-- [`IsMarked.charUnramifiedAt_rankTwist`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/16-IsMarked.charUnramifiedAt_rankTwist.md#frag-18e48ebf) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`trivialLift_apply_eq_sum_smul`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/12-trivialLift_apply_eq_sum_smul.md#frag-19306de6) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
-- [`gridChar_det`](../../../Determinant/AuxiliaryForms/PathData.lean/25-gridChar_det.md#frag-23f85d72) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
-- [`CriticalPair.lRatioProd_one_pow`](../../../Determinant/Chain/Moduli.lean/06-CriticalPair.lRatioProd_one_pow.md#frag-2ca30fb0) · `src/New/Determinant/Chain/Moduli.lean`
-- [`thetaKernelY_omega_pointDatumY_eq_smul`](../../../UpperBound/Objects/Rows.lean/24-thetaKernelY_omega_pointDatumY_eq_smul.md#frag-2cdeeb95) · `src/New/UpperBound/Objects/Rows.lean`
 - [`invAvatar_pow`](../../../Congruences/Selmer/TwistingTheorem.lean/09-invAvatar_pow.md#frag-602d95e8) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`chainTamePart`](../../../UpperBound/Objects/Rows.lean/23-LevelReductionsY-and-3-more.md#frag-6d6b76db) · `src/New/UpperBound/Objects/Rows.lean`
-- [`charUnramifiedAt_rankTwist_of_N_mem`](../../../UpperBound/Objects/CharactersAtLevel.lean/02-charUnramifiedAt_rankTwist_of_N_mem.md#frag-7d33114a) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
+- [`gridChar_det`](../../../Determinant/AuxiliaryForms/PathData.lean/25-gridChar_det.md#frag-23f85d72) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`edgeChar_columnEdge_mul_rowEdge`](../../../Determinant/AuxiliaryForms/Turns.lean/25-edgeChar_columnEdge_mul_rowEdge.md#frag-d5011777) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`gridChar_mul_gridChar_eq_rankTwist`](../../../Determinant/AuxiliaryForms/Turns.lean/26-gridChar_mul_gridChar_eq_rankTwist.md#frag-d4638675) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`gridChar_mul_leftPairChar`](../../../Determinant/Chain/ChainNorms.lean/06-gridChar_mul_leftPairChar.md#frag-f7982a7f) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`CriticalPair.lRatioProd_one_pow`](../../../Determinant/Chain/Moduli.lean/06-CriticalPair.lRatioProd_one_pow.md#frag-2ca30fb0) · `src/New/Determinant/Chain/Moduli.lean`
+- [`trivialLift_apply_eq_sum_smul`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/12-trivialLift_apply_eq_sum_smul.md#frag-19306de6) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`kernelPairing`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/13-kernelPairing.md#frag-9f5ca392) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`mul_kernelPairing_mem_embValRing`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/15-mul_kernelPairing_mem_embValRing.md#frag-a808a441) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`chainChar`](23-MFoldTwist-and-3-more.md#frag-0ce4a4e6)
+- [`IsMarked.charUnramifiedAt_rankTwist`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/16-IsMarked.charUnramifiedAt_rankTwist.md#frag-18e48ebf) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`charUnramifiedAt_rankTwist_of_N_mem`](../../../UpperBound/Objects/CharactersAtLevel.lean/02-charUnramifiedAt_rankTwist_of_N_mem.md#frag-7d33114a) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
 - [`liftKernel`](../../../UpperBound/Objects/Columns.lean/45-liftKernel.md#frag-b607e60f) · `src/New/UpperBound/Objects/Columns.lean`
-- [`gridChar_mul_gridChar_eq_rankTwist`](../../../Determinant/AuxiliaryForms/Turns.lean/26-gridChar_mul_gridChar_eq_rankTwist.md#frag-d4638675) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`edgeChar_columnEdge_mul_rowEdge`](../../../Determinant/AuxiliaryForms/Turns.lean/25-edgeChar_columnEdge_mul_rowEdge.md#frag-d5011777) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`gridChar_mul_leftPairChar`](../../../Determinant/Chain/ChainNorms.lean/06-gridChar_mul_leftPairChar.md#frag-f7982a7f) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`chainTamePart`](../../../UpperBound/Objects/Rows.lean/23-LevelReductionsY-and-3-more.md#frag-6d6b76db) · `src/New/UpperBound/Objects/Rows.lean`
+- [`thetaKernelY_omega_pointDatumY_eq_smul`](../../../UpperBound/Objects/Rows.lean/24-thetaKernelY_omega_pointDatumY_eq_smul.md#frag-2cdeeb95) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-a92f2139"></a>

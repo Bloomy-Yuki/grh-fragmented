@@ -43,10 +43,10 @@ content_hash: 471b274daf00
 - [`simClassOf_eq_of_equiv`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-070f6819)
 
 **Used by:**
-- [`skew_of_isCuspidal`](40-skew_of_isCuspidal.md#frag-30b0b1bd)
-- [`skew_mul`](41-skew_mul.md#frag-39f3a5be)
 - [`mul_apply_of_dim_zero`](38-mul_apply_of_dim_zero.md#frag-b473098a)
 - [`rankInner_mul_of_isCuspidal`](39-rankInner_mul_of_isCuspidal.md#frag-ef9f296c)
+- [`skew_of_isCuspidal`](40-skew_of_isCuspidal.md#frag-30b0b1bd)
+- [`skew_mul`](41-skew_mul.md#frag-39f3a5be)
 <!-- /frag:links -->
 
 <a id="frag-00dea874"></a>

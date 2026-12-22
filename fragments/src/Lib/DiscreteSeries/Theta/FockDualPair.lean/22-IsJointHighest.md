@@ -42,18 +42,18 @@ content_hash: 5858007200c2
 - [`oscRows`](18-oscRows.md#frag-c3940438)
 
 **Used by:**
-- [`IsLayering.isJointHighest_prod_det`](../LocalCorrespondence.lean/07-IsLayering.isJointHighest_prod_det.md#frag-280a202a) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`FockDualPair.IsJointHighest.isPreJointHarmonic`](../FockJointHarmonics.lean/15-FockDualPair.IsJointHighest.isPreJointHarmonic.md#frag-3912c8bb) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
-- [`IsLayering.isJointHighest_of_eq_prod_det`](../LocalCorrespondence.lean/08-IsLayering.isJointHighest_of_eq_prod_det.md#frag-6acc9914) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`FockDualPair.IsJointHighest.swap`](29-FockDualPair.IsJointHighest.swap.md#frag-cbc507eb)
 - [`IsJointHarmonic`](26-IsJointHarmonic.md#frag-cf6dfc8c)
+- [`FockDualPair.IsJointHighest.swap`](29-FockDualPair.IsJointHighest.swap.md#frag-cbc507eb)
+- [`FockDualPair.IsJointHighest.isPreJointHarmonic`](../FockJointHarmonics.lean/15-FockDualPair.IsJointHighest.isPreJointHarmonic.md#frag-3912c8bb) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
+- [`IsLayering.isJointHighest_prod_det`](../LocalCorrespondence.lean/07-IsLayering.isJointHighest_prod_det.md#frag-280a202a) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`IsLayering.isJointHighest_of_eq_prod_det`](../LocalCorrespondence.lean/08-IsLayering.isJointHighest_of_eq_prod_det.md#frag-6acc9914) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 <!-- /frag:links -->
 
 <a id="frag-b5ca0ab5"></a>
 ## 1 · `IsJointHighest` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=348a2b13f873 noted=348a2b13f873 -->

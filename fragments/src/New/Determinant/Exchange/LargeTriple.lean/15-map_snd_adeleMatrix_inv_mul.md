@@ -49,7 +49,7 @@ content_hash: 91d4b041a059
 ## 1 · `map_snd_adeleMatrix_inv_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2a1202e04ca0 noted=2a1202e04ca0 -->

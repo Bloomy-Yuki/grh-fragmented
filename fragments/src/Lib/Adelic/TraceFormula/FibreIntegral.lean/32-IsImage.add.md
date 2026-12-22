@@ -46,7 +46,7 @@ content_hash: 6d277110cf45
 ## 1 · `IsImage.add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c0f64e969591 noted=c0f64e969591 -->

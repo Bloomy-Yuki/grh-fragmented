@@ -39,17 +39,17 @@ content_hash: 004d74828729
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`exists_principal_mul_mem_box`](14-exists_principal_mul_mem_box.md#frag-5ed2d196)
-- [`exists_abs_sub_thetaSum_le_mul_rpow`](22-exists_abs_sub_thetaSum_le_mul_rpow.md#frag-61960d45)
 - [`isOpen_adelicBox`](13-isOpen_adelicBox.md#frag-a64a2bb8)
+- [`exists_principal_mul_mem_box`](14-exists_principal_mul_mem_box.md#frag-5ed2d196)
 - [`volume_preimage_idele_mul_adelicBox`](19-volume_preimage_idele_mul_adelicBox.md#frag-c3290573)
+- [`exists_abs_sub_thetaSum_le_mul_rpow`](22-exists_abs_sub_thetaSum_le_mul_rpow.md#frag-61960d45)
 <!-- /frag:links -->
 
 <a id="frag-7daab33e"></a>
 ## 1 · `adelicBox` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=843915424464 noted=843915424464 -->

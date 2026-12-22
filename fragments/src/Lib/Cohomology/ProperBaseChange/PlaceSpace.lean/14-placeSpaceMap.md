@@ -41,18 +41,18 @@ content_hash: 0ce7195a78a8
 **Used by:**
 - [`exists_valuativeLift_hasCohomDenseImage`](../../Etale/ProperFunctors.lean/25-exists_valuativeLift_hasCohomDenseImage.md#frag-241f3761) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`placesFiniteOn`](19-placesFiniteOn.md#frag-2e4e7c49)
-- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre`](../Theorem.lean/16-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre.md#frag-54c9d7d6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`New.Variety.IsProperOver.proper_base_change`](../Theorem.lean/17-New.Variety.IsProperOver.proper_base_change.md#frag-617e4824) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`baseRingMap_mem_placeGraph`](26-baseRingMap_mem_placeGraph.md#frag-8576050a)
 - [`isProperOver_placeSpace`](28-isProperOver_placeSpace.md#frag-e9e8ee08)
 - [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killingPlaces`](../Theorem.lean/14-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killin.md#frag-eef4c971) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre`](../Theorem.lean/16-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre.md#frag-54c9d7d6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.IsProperOver.proper_base_change`](../Theorem.lean/17-New.Variety.IsProperOver.proper_base_change.md#frag-617e4824) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-573fb4cd"></a>
 ## 1 · `placeSpaceMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=85bbbd667e96 noted=85bbbd667e96 -->

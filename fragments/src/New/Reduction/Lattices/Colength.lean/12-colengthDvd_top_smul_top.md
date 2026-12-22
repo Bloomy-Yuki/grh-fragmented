@@ -41,8 +41,8 @@ $$a^{\#\iota}.$$
 - [`ColengthDvd`](02-ColengthDvd.md#frag-2d07059e)
 
 **Used by:**
-- [`colengthDvd_mul_mul_of_smul_top_le`](../../../UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean/08-colengthDvd_mul_mul_of_smul_top_le.md#frag-85a5f817) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 - [`colengthDvd_sup_span`](13-colengthDvd_sup_span.md#frag-a6043e80)
+- [`colengthDvd_mul_mul_of_smul_top_le`](../../../UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean/08-colengthDvd_mul_mul_of_smul_top_le.md#frag-85a5f817) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-9cd3bde9"></a>

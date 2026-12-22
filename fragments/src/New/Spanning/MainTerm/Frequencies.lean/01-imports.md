@@ -35,16 +35,16 @@ content_hash: 7f74145e23f8
 <!-- frag:links -->
 **Source:** [`src/New/Spanning/MainTerm/Frequencies.lean` L2–27](../../../../../../src/New/Spanning/MainTerm/Frequencies.lean#L2-L27) · **File overview:** [Frequencies.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/ClassField/HeckeL/EulerProduct.lean`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/README.md)
+- [`src/Lib/General/Analysis/PackingAndSobolev.lean`](../../../../Lib/General/Analysis/PackingAndSobolev.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-b3fe2c13"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e810043aabf9 noted=e810043aabf9 -->
@@ -56,10 +56,7 @@ import Lib.General.Analysis.PackingAndSobolev
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-51b94dfc"></a>

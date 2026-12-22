@@ -35,23 +35,24 @@ content_hash: 602af800d55b
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean` L70–72](../../../../../../src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean#L70-L72) · **File overview:** [SmoothAlgebraicForms.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`smoothFunctions`](../../Hecke/ClassSums.lean/24-smoothFunctions.md#frag-db565f95) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
-- [`heckePolyOnForms_comm`](../../../../New/OneLift/TestedForms.lean/23-heckePolyOnForms_comm.md#frag-015b25e5) · `src/New/OneLift/TestedForms.lean`
+- [`levelSpace_smoothFormRep_apply`](../HeckeEigenforms.lean/02-levelSpace_smoothFormRep_apply.md#frag-8cf4e512) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`evalClassReps`](../HeckeEigenforms.lean/04-evalClassReps.md#frag-0e152f49) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
+- [`deltaForm`](../HeckeEigenforms.lean/16-deltaForm.md#frag-8319cd9d) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`smoothFormRep`](03-smoothFormRep.md#frag-15e06883)
 - [`AlgForm`, `algFormRep`](04-Space.weightRep-and-6-more.md#frag-22c67e64)
-- [`deltaForm`](../HeckeEigenforms.lean/16-deltaForm.md#frag-8319cd9d) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
-- [`levelSpace_smoothFormRep_apply`](../HeckeEigenforms.lean/02-levelSpace_smoothFormRep_apply.md#frag-8cf4e512) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`Space.forms`](07-Space.forms-and-1-more.md#frag-b8d69e42)
+- [`heckePolyOnForms_comm`](../../../../New/OneLift/TestedForms.lean/23-heckePolyOnForms_comm.md#frag-015b25e5) · `src/New/OneLift/TestedForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-4d0a7a2e"></a>
 ## 1 · `SmoothForm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9b3b63e99378 noted=9b3b63e99378 -->
@@ -60,7 +61,7 @@ TODO(agent): one line saying what this block is.
 translation is open. -/
 def SmoothForm : Submodule ℂ (G → V) := (smoothFunctions ℂ).toSubmodule ⊓ ρ.coindV e
 ```
-<sub>`frag:4d0a7a2e` · L70–72</sub>
+<sub>`frag:4d0a7a2e` · L70–72 · uses [`smoothFunctions`](../../Hecke/ClassSums.lean/24-smoothFunctions.md#frag-db565f95)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

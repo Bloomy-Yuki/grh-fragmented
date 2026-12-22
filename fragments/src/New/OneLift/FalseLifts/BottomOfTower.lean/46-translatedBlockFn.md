@@ -44,13 +44,13 @@ content_hash: 9a0ed1283220
 - [`matrixToVec`, `vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`translatedBlockFn_leftMul`](53-translatedBlockFn_leftMul.md#frag-340b88cf)
-- [`descentPairing_translatedBlockFn_eq_zero`](70-descentPairing_translatedBlockFn_eq_zero.md#frag-50e10f59)
-- [`translatedBlockFn_eq_one_of_hasIntegralBlockRatio`](59-translatedBlockFn_eq_one_of_hasIntegralBlockRatio.md#frag-65f3e9c2)
-- [`eq_smul_translatedBlockFn`](58-eq_smul_translatedBlockFn.md#frag-6e69a840)
 - [`instance (A : Gf E r) : IsSchwartzBruhat O.places (O.transl…`](48-instance-A-Gf-E-r-IsSchwartzBruhat-O.places-O.transl.md#frag-842bdd67)
+- [`translatedBlockFn_leftMul`](53-translatedBlockFn_leftMul.md#frag-340b88cf)
+- [`exists_leftMul_eq_of_translatedBlockFn_ne_zero`](54-exists_leftMul_eq_of_translatedBlockFn_ne_zero.md#frag-ea47c3ef)
+- [`eq_smul_translatedBlockFn`](58-eq_smul_translatedBlockFn.md#frag-e71469fd)
+- [`translatedBlockFn_eq_one_of_hasIntegralBlockRatio`](59-translatedBlockFn_eq_one_of_hasIntegralBlockRatio.md#frag-65f3e9c2)
 - [`exists_pairWeil_blockDatum_eq_smul`](69-exists_pairWeil_blockDatum_eq_smul.md#frag-a15a44ee)
-- [`exists_leftMul_eq_of_translatedBlockFn_ne_zero`](54-exists_leftMul_eq_of_translatedBlockFn_ne_zero.md#frag-d48a33dc)
+- [`descentPairing_translatedBlockFn_eq_zero`](70-descentPairing_translatedBlockFn_eq_zero.md#frag-7ab9c3e6)
 - [`eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio`](72-eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio.md#frag-e3e7f13d)
 <!-- /frag:links -->
 
@@ -58,7 +58,7 @@ content_hash: 9a0ed1283220
 ## 1 · `translatedBlockFn` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f95724b94144 noted=f95724b94144 -->

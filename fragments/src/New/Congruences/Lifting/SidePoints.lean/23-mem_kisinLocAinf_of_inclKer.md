@@ -46,8 +46,8 @@ content_hash: ac6e24f0258f
 - [`exists_extend_form`](20-exists_extend_form.md#frag-3826fc27)
 
 **Used by:**
-- [`mem_kisinLoc_of_inclKer`](26-mem_kisinLoc_of_inclKer.md#frag-63176d53)
 - [`mem_withOrders_of_inclKer`](25-mem_withOrders_of_inclKer.md#frag-69270328)
+- [`mem_kisinLoc_of_inclKer`](26-mem_kisinLoc_of_inclKer.md#frag-63176d53)
 <!-- /frag:links -->
 
 <a id="frag-c432b331"></a>

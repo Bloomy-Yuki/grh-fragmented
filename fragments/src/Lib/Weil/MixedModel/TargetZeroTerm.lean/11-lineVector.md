@@ -39,21 +39,21 @@ content_hash: f6803b3911d2
 - [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
-- [`realSlice_eq_slice_conePoint`](../../../../New/Determinant/Exchange/ConeImage.lean/09-realSlice_eq_slice_conePoint.md#frag-036f4a9c) · `src/New/Determinant/Exchange/ConeImage.lean`
 - [`exists_realTargetZeroTerm_realPairWeil`](13-exists_realTargetZeroTerm_realPairWeil.md#frag-0b201519)
-- [`conePoint`](../../../../New/Determinant/Exchange/ConeImage.lean/04-maxCompactInf-and-1-more.md#frag-25d1d2d5) · `src/New/Determinant/Exchange/ConeImage.lean`
-- [`hasPosMellinTransform_comp_conePoint`](../../../../New/Determinant/Exchange/ConeImage.lean/13-hasPosMellinTransform_comp_conePoint.md#frag-2f3d72fe) · `src/New/Determinant/Exchange/ConeImage.lean`
-- [`sum_norm_sq_conePoint`](../../../../New/Determinant/Exchange/ConeImage.lean/08-sum_norm_sq_conePoint.md#frag-34c2c350) · `src/New/Determinant/Exchange/ConeImage.lean`
-- [`sum_norm_sq_lineVector_pos`, `lineVector_ne_zero`](../../../../New/Determinant/Exchange/ConeImage.lean/02-lineVector_ne_zero-and-1-more.md#frag-38762f6e) · `src/New/Determinant/Exchange/ConeImage.lean`
-- [`conePoint_apply`](../../../../New/Determinant/Exchange/ConeImage.lean/05-conePoint_apply.md#frag-45ca0b91) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`lineVector_ne_zero`, `sum_norm_sq_lineVector_pos`](../../../../New/Determinant/Exchange/ConeImage.lean/02-lineVector_ne_zero-and-1-more.md#frag-a35f2066) · `src/New/Determinant/Exchange/ConeImage.lean`
 - [`lineVector_isotropic`](../../../../New/Determinant/Exchange/ConeImage.lean/03-lineVector_isotropic.md#frag-c37cc3bd) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`conePoint`](../../../../New/Determinant/Exchange/ConeImage.lean/04-maxCompactInf-and-1-more.md#frag-25d1d2d5) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`conePoint_apply`](../../../../New/Determinant/Exchange/ConeImage.lean/05-conePoint_apply.md#frag-45ca0b91) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`sum_norm_sq_conePoint`](../../../../New/Determinant/Exchange/ConeImage.lean/08-sum_norm_sq_conePoint.md#frag-be5fa025) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`realSlice_eq_slice_conePoint`](../../../../New/Determinant/Exchange/ConeImage.lean/09-realSlice_eq_slice_conePoint.md#frag-036f4a9c) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`hasPosMellinTransform_comp_conePoint`](../../../../New/Determinant/Exchange/ConeImage.lean/13-hasPosMellinTransform_comp_conePoint.md#frag-2f3d72fe) · `src/New/Determinant/Exchange/ConeImage.lean`
 <!-- /frag:links -->
 
 <a id="frag-fcc5cdf3"></a>
 ## 1 · `lineVector` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5542a5fd1ebd noted=5542a5fd1ebd -->

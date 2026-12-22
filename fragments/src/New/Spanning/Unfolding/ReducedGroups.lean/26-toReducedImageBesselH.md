@@ -44,15 +44,15 @@ content_hash: 825a828a6396
 - [`reduction_inclHFin_mem_reducedImage_besselH`](25-reduction_inclHFin_mem_reducedImage_besselH.md#frag-746a9225)
 
 **Used by:**
-- [`ker_toReducedImageBesselH`](29-reduceLatticeStabilizerH_surjective-and-1-more.md#frag-d2e9a7ae)
 - [`toReducedImageBesselH_surjective`](27-toReducedImageBesselH_surjective.md#frag-d65ddc26)
+- [`ker_toReducedImageBesselH`](29-reduceLatticeStabilizerH_surjective-and-1-more.md#frag-d2e9a7ae)
 <!-- /frag:links -->
 
 <a id="frag-f4c60f73"></a>
 ## 1 · `toReducedImageBesselH` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e9d5979dad2c noted=e9d5979dad2c -->

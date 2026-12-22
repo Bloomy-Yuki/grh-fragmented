@@ -27,7 +27,7 @@
 | 15 | [`sum_norm_sum_cosetAmplitude_sq_le`](15-sum_norm_sum_cosetAmplitude_sq_le.md) | lemma | 576–642 | — | — | ⬜ | *not described yet* |
 | 16 | [`linkSecondMoment_isOpenElement_le`](16-linkSecondMoment_isOpenElement_le.md) | theorem | 645–715 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FiniteSieveSystem.lean](../FiniteSieveSystem.lean/README.md) · [Size.lean](../../RemainingTerms/Size.lean/README.md) · [LabelsAndIndexTypes.lean](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/README.md)
+**Uses files:** [`src/New/Spanning/MainTerm/FiniteSieveSystem.lean`](../FiniteSieveSystem.lean/README.md) · [`src/New/Spanning/RemainingTerms/Size.lean`](../../RemainingTerms/Size.lean/README.md) · [`src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/README.md)
 
-**Used by files:** [MomentBounds.lean](../../Unfolding/MomentBounds.lean/README.md)
+**Used by files:** [`src/New/Spanning/Unfolding/MomentBounds.lean`](../../Unfolding/MomentBounds.lean/README.md)
 <!-- /frag:index -->

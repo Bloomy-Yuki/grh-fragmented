@@ -60,8 +60,8 @@ content_hash: 178d5ce86675
 - [`average_quotMeasure_eq_quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/41-average_quotMeasure_eq_quotMean.md#frag-51bce845) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
-- [`integral_thetaSmall_lineRadical_eq_mul_thetaSmall`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/14-integral_thetaSmall_lineRadical_eq_mul_thetaSmall.md#frag-2a86b3cb) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`lineSum_splittingLine`](33-lineSum_splittingLine.md#frag-df31766d)
+- [`integral_thetaSmall_lineRadical_eq_mul_thetaSmall`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/14-integral_thetaSmall_lineRadical_eq_mul_thetaSmall.md#frag-2a86b3cb) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 <!-- /frag:links -->
 
 <a id="frag-382a26ae"></a>

@@ -102,7 +102,7 @@
 | 90 | [`adeleBasis`](90-adeleBasis.md) | def | 1371–1375 | — | — | ⬜ | *not described yet* |
 | 91 | [`mem_range_finAdeleIncl_iff`](91-mem_range_finAdeleIncl_iff.md) | lemma | 1378–1406 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Base.lean](../../../Base.lean/README.md)
+**Uses files:** [`src/Lib/Base.lean`](../../../Base.lean/README.md)
 
-**Used by files:** [AdditiveCharacter.lean](../AdditiveCharacter.lean/README.md) · [ValuationSubrings.lean](../../../ClassField/Places/ValuationSubrings.lean/README.md) · [FrobeniusOrbits.lean](../../../General/NumberTheory/FrobeniusOrbits.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Adeles/AdditiveCharacter.lean`](../AdditiveCharacter.lean/README.md) · [`src/Lib/ClassField/Places/ValuationSubrings.lean`](../../../ClassField/Places/ValuationSubrings.lean/README.md) · [`src/Lib/General/NumberTheory/FrobeniusOrbits.lean`](../../../General/NumberTheory/FrobeniusOrbits.lean/README.md)
 <!-- /frag:index -->

@@ -45,16 +45,16 @@ content_hash: b2f643c13019
 **Used by:**
 - [`rankInner_greenCuspidal_mulMoebius`](../CuspidalFunctions.lean/20-rankInner_greenCuspidal_mulMoebius.md#frag-238a98ab) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
 - [`classInner_evalGL`](34-classInner_evalGL.md#frag-29a43d31)
+- [`rankInner_mul_eq_sum_skew`](35-rankInner_mul_eq_sum_skew.md#frag-9e261334)
 - [`hyperplaneSum_mul_labelIdem`](../LabelCharacters.lean/17-hyperplaneSum_mul_labelIdem.md#frag-3491f50f) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`labelChar_degree_bounds`](../TauFunctions.lean/34-labelChar_degree_bounds.md#frag-8afa4495) · `src/Lib/LocalGL/Green/TauFunctions.lean`
-- [`rankInner_mul_eq_sum_skew`](35-rankInner_mul_eq_sum_skew.md#frag-9e261334)
 <!-- /frag:links -->
 
 <a id="frag-7617a2d2"></a>
 ## 1 · `rankInner_eq_classInner_simClassOf` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5ad91dce393e noted=5ad91dce393e -->

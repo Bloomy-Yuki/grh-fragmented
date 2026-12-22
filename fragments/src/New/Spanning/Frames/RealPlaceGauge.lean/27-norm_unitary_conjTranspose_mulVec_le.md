@@ -46,7 +46,7 @@ content_hash: c7860517af45
 ## 1 · `norm_unitary_conjTranspose_mulVec_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=89c67a2eab5d noted=89c67a2eab5d -->

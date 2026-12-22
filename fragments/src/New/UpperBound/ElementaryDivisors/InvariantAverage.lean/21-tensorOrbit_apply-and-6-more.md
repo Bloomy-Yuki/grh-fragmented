@@ -50,8 +50,8 @@ content_hash: 35e4982cad5f
 **Used by:**
 - [`largeWeightSubmodule_le_of_forall_leviMonomialValues`](33-largeWeightSubmodule_le_of_forall_leviMonomialValues.md#frag-dafc1648)
 - [`schurMap_mem_largeWeightSubmodule`](34-schurMap_mem_largeWeightSubmodule.md#frag-1400e348)
-- [`dualOperator_mulVec_single_mem_smul`](44-dualOperator_mulVec_single_mem_smul.md#frag-2c50d8ba)
 - [`range_dualOperator_monomial_le`](43-range_dualOperator_monomial_le.md#frag-6678ef11)
+- [`dualOperator_mulVec_single_mem_smul`](44-dualOperator_mulVec_single_mem_smul.md#frag-2c50d8ba)
 - [`dualOperator_monomial`](24-leviGeneric_map_eval-and-2-more.md#frag-0b715fa1)
 - [`dualOperator_conjSubst`](30-dualOperator_conjSubst.md#frag-c181e445)
 - [`averagePart_conjSubst`](42-averagePart_conjSubst.md#frag-e6cfa7a5)

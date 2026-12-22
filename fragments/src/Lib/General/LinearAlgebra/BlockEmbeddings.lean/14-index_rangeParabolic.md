@@ -40,16 +40,16 @@ content_hash: ed25e8a1e92d
 - [`parabolic`](../../Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`LValueData.index_rangeParabolic_incl`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/10-LValueData.index_rangeParabolic_incl.md#frag-093eb409) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`index_rangeParabolic_inl_eq`](../../../../New/Determinant/Chain/ChainNorms.lean/20-index_rangeParabolic_inl_eq.md#frag-09ffd794) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`index_rangeParabolic_mul_card_GL`](15-index_rangeParabolic_mul_card_GL.md#frag-25c2b58a)
+- [`index_rangeParabolic_inl_eq`](../../../../New/Determinant/Chain/ChainNorms.lean/20-index_rangeParabolic_inl_eq.md#frag-09ffd794) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`LValueData.index_rangeParabolic_incl`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/10-LValueData.index_rangeParabolic_incl.md#frag-093eb409) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 <!-- /frag:links -->
 
 <a id="frag-1bc6234f"></a>
 ## 1 · `index_rangeParabolic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fc92f4389607 noted=fc92f4389607 -->

@@ -39,15 +39,16 @@ content_hash: f0d2c5a2f8f6
 - [`EmbeddedNumberField`](../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`PadicIso`](../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`AlgHeckeChar`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0) · `src/Lib/ClassField/Local/ArtinMap.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/ClassField/Global/ExistenceTheorem.lean`](../../ClassField/Global/ExistenceTheorem.lean/README.md)
+- [`src/Lib/GaloisRep/Main/LocalConditions.lean`](../../GaloisRep/Main/LocalConditions.lean/README.md)
+- [`src/Lib/General/NumberTheory/PadicLimitsValuation.lean`](../../General/NumberTheory/PadicLimitsValuation.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-4ded7bf6"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d91c7039782b noted=d91c7039782b -->
@@ -60,10 +61,7 @@ import Lib.General.NumberTheory.PadicLimitsValuation
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-1eba0fe9"></a>

@@ -45,9 +45,9 @@ content_hash: bef70239c43d
 - [`HCParam.HasGap.neg`](../../FlenstedJensen/Defs.lean/16-HCParam.HasGap.mono-and-2-more.md#frag-bb35acd0) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`neg_one_pow_mul_sum_integral_dsKernel`](24-neg_one_pow_mul_sum_integral_dsKernel.md#frag-3527dbc6)
 - [`level_add_lt_of_coeff_ne_zero`](17-level_add_lt_of_coeff_ne_zero.md#frag-98b9d9b0)
 - [`formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent`](21-formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent.md#frag-f78c6e52)
+- [`neg_one_pow_mul_sum_integral_dsKernel`](24-neg_one_pow_mul_sum_integral_dsKernel.md#frag-3527dbc6)
 <!-- /frag:links -->
 
 <a id="frag-823a441b"></a>

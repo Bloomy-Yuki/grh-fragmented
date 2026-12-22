@@ -40,16 +40,16 @@ content_hash: d5d6ad5c4f4d
 - [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`linkVectorPairs_mul_linkMetric_mul`](26-linkVectorPairs_mul_linkMetric_mul.md#frag-6cd7f54a)
-- [`gram_linkForm_eq_gram_sourceCols_sub`](../Gain.lean/12-gram_linkForm_eq_gram_sourceCols_sub.md#frag-76d21ab9) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`gram_linkMetric_eq_gram_sourceCols`](../Gain.lean/11-gram_linkMetric_eq_gram_sourceCols.md#frag-f07ce5fe) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`gram_linkForm_eq_gram_sourceCols_sub`](../Gain.lean/12-gram_linkForm_eq_gram_sourceCols_sub.md#frag-76d21ab9) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`linkVectorPairs_mul_linkMetric_mul`](26-linkVectorPairs_mul_linkMetric_mul.md#frag-6cd7f54a)
 <!-- /frag:links -->
 
 <a id="frag-face142d"></a>
 ## 1 · `col_mem_of_colSpan_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=731afcd43882 noted=731afcd43882 -->

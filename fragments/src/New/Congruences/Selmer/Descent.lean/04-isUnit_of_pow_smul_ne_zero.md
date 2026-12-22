@@ -46,7 +46,7 @@ content_hash: 15b30c27c75a
 ## 1 · `isUnit_of_pow_smul_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=24c8189d3f85 noted=24c8189d3f85 -->

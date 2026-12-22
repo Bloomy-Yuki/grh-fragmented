@@ -40,18 +40,18 @@ content_hash: f45fdd6804e3
 - [`baseChangePairing_map_of_map_mul`](24-baseChangePairing_map_of_map_mul.md#frag-4f614939)
 
 **Used by:**
-- [`apply_smul_wittPairing_mem_hodgeFil`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/21-apply_smul_wittPairing_mem_hodgeFil.md#frag-5cde9003) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`Pairing.smul_wittPairing`](../../../../New/Congruences/Lifting/CupProductBound.lean/11-Pairing.smul_wittPairing.md#frag-763f43d4) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`baseChangePairing_mem_fixedPeriods`](../Regularity.lean/24-baseChangePairing_mem_fixedPeriods.md#frag-775ccfde) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`linearFrob_baseChangePairing`](../Regularity.lean/26-linearFrob_baseChangePairing.md#frag-93a146f6) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`IsAdmissible.of_pairing`](../Regularity.lean/27-IsAdmissible.of_pairing.md#frag-f3835dc8) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`Pairing.smul_wittPairing`](../../../../New/Congruences/Lifting/CupProductBound.lean/11-Pairing.smul_wittPairing.md#frag-763f43d4) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`apply_smul_wittPairing_mem_hodgeFil`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/21-apply_smul_wittPairing_mem_hodgeFil.md#frag-5cde9003) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 <!-- /frag:links -->
 
 <a id="frag-812e9dbf"></a>
 ## 1 · `baseChangePairing_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c14a0dac6ca2 noted=c14a0dac6ca2 -->

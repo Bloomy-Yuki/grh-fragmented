@@ -41,26 +41,26 @@ content_hash: 79ec302e72b8
 - [`dualComponent`, `invAutInFrame`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-c9539488) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 
 **Used by:**
-- [`tripleBlock_mul_conjAtSplit`](28-tripleBlock_mul_conjAtSplit.md#frag-04ba2e96)
-- [`invAutInFrame_mul_conjAtSplit`](37-invAutInFrame_mul_conjAtSplit.md#frag-08a5d3a0)
-- [`mem_tripleBlock`](26-mem_tripleBlock.md#frag-177bab76)
-- [`finite_tripleBlock_inter_support`](40-finite_tripleBlock_inter_support.md#frag-3d9acfa7)
-- [`blockPoint_eq_iff`](39-tripleBlock_eq_range_blockPoint-and-1-more.md#frag-3ff9f6e1)
-- [`localAut_mul_conjAtSplit`, `localAut_mul`](23-localAut_mul-and-2-more.md#frag-557d61dc)
-- [`finsum_tripleBlock_eq_zero`](41-finsum_tripleBlock_eq_zero.md#frag-632a22b4)
-- [`charpoly_localAut`](24-charpoly_localAut.md#frag-8eeac207)
-- [`tripleBlock_mul_of_mem`](27-tripleBlock_mul_of_mem.md#frag-a7d90acc)
-- [`finsum_countTerm_eq_zero_of_reducible`](42-finsum_countTerm_eq_zero_of_reducible.md#frag-bd3df7c8)
-- [`blockPoint`](38-blockPoint.md#frag-cbb358cd)
+- [`localAut_mul`, `localAut_mul_conjAtSplit`](23-localAut_mul-and-2-more.md#frag-e3da16f4)
+- [`charpoly_localAut`](24-charpoly_localAut.md#frag-f19bc922)
 - [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8)
+- [`mem_tripleBlock`](26-mem_tripleBlock.md#frag-177bab76)
+- [`tripleBlock_mul_of_mem`](27-tripleBlock_mul_of_mem.md#frag-a7d90acc)
+- [`tripleBlock_mul_conjAtSplit`](28-tripleBlock_mul_conjAtSplit.md#frag-04ba2e96)
 - [`smul_tripleBlock`](29-smul_tripleBlock.md#frag-dbbf2f5a)
+- [`invAutInFrame_mul_conjAtSplit`](37-invAutInFrame_mul_conjAtSplit.md#frag-08a5d3a0)
+- [`blockPoint`](38-blockPoint.md#frag-cbb358cd)
+- [`blockPoint_eq_iff`](39-tripleBlock_eq_range_blockPoint-and-1-more.md#frag-3ff9f6e1)
+- [`finite_tripleBlock_inter_support`](40-finite_tripleBlock_inter_support.md#frag-3d9acfa7)
+- [`finsum_tripleBlock_eq_zero`](41-finsum_tripleBlock_eq_zero.md#frag-632a22b4)
+- [`finsum_countTerm_eq_zero_of_reducible`](42-finsum_countTerm_eq_zero_of_reducible.md#frag-bd3df7c8)
 <!-- /frag:links -->
 
 <a id="frag-9d0e056a"></a>
 ## 1 · `localAut` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d4efa27551f noted=8d4efa27551f -->

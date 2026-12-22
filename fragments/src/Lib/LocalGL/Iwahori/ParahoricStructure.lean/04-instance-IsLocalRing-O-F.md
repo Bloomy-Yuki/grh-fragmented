@@ -44,7 +44,7 @@ content_hash: 84c782eca061
 ## 1 · `instance : IsLocalRing 𝒪[F]` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1ffeb4e21c5a noted=1ffeb4e21c5a -->

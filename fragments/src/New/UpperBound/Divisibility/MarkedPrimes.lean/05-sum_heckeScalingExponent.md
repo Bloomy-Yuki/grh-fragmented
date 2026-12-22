@@ -50,7 +50,7 @@ content_hash: d02f5c59d9a0
 ## 1 · `sum_heckeScalingExponent` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=35e340ad78ce noted=35e340ad78ce -->

@@ -46,12 +46,12 @@ content_hash: fa879eb30658
 - [`isValuationPair_Ô`](../../../Adelic/Adeles/IdeleModulus.lean/10-isValuationPair_O.md#frag-22134edc) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 
 **Used by:**
-- [`glMultiplier_inv`](40-glMultiplier_inv.md#frag-0304390b)
-- [`glMultiplier_map_star`](42-glMultiplier_map_star.md#frag-0344d130)
-- [`IsSaturating.v_det_mul_v_det`](54-IsSaturating.v_det_mul_v_det.md#frag-33417b2f)
-- [`glMultiplier_transposeGL`](41-glMultiplier_transposeGL-and-1-more.md#frag-365b9343)
-- [`glMultiplier_fromBlocks`](46-glMultiplier_fromBlocks.md#frag-7b30207c)
 - [`IsSaturating.exists_isSaturating`](31-IsSaturating.exists_isSaturating.md#frag-d87f4cdf)
+- [`glMultiplier_inv`](40-glMultiplier_inv.md#frag-0304390b)
+- [`glMultiplier_transposeGL`](41-glMultiplier_transposeGL-and-1-more.md#frag-365b9343)
+- [`glMultiplier_map_star`](42-glMultiplier_map_star.md#frag-0344d130)
+- [`glMultiplier_fromBlocks`](46-glMultiplier_fromBlocks.md#frag-7b30207c)
+- [`IsSaturating.v_det_mul_v_det`](54-IsSaturating.v_det_mul_v_det.md#frag-33417b2f)
 <!-- /frag:links -->
 
 <a id="frag-c4081a2e"></a>

@@ -41,8 +41,8 @@ content_hash: 95dc006d8316
 - [`continuous_conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/11-continuous_conjWeylRep.md#frag-17cb48a6) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 
 **Used by:**
-- [`integral_algFormCoeff_blockEmb`](../BlockPeriods.lean/06-integral_algFormCoeff_blockEmb.md#frag-b823f997) · `src/Lib/Adelic/AutomorphicForms/BlockPeriods.lean`
 - [`isAutomorphic_algFormCoeff`](05-isAutomorphic_algFormCoeff.md#frag-f6680e5e)
+- [`integral_algFormCoeff_blockEmb`](../BlockPeriods.lean/06-integral_algFormCoeff_blockEmb.md#frag-b823f997) · `src/Lib/Adelic/AutomorphicForms/BlockPeriods.lean`
 <!-- /frag:links -->
 
 <a id="frag-e7bfe324"></a>

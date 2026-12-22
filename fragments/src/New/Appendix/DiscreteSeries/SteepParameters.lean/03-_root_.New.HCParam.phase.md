@@ -42,23 +42,23 @@ content_hash: b733d7cefb27
 - [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`IsLaplaceDatum.phase_logOneAdd`](../Localization.lean/17-IsLaplaceDatum.phase_logOneAdd.md#frag-0afefbf1) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`IsStationary.phase_eq`](../Positions.lean/19-IsStationary.phase_eq.md#frag-0c7e1222) · `src/New/Appendix/DiscreteSeries/Positions.lean`
-- [`IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add_of_near`](../Periods.lean/13-IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add_of_near.md#frag-122b2a1e) · `src/New/Appendix/DiscreteSeries/Periods.lean`
 - [`phase_sub`](../Localization.lean/15-phase_sub.md#frag-14ae4bc7) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`IsLaplaceDatum`](06-IsLaplaceDatum.md#frag-3aaecc7a)
-- [`IsLaplaceDatum.exists_laplaceIntegrand_eq_and_onBlock_eq`](../Localization.lean/33-IsLaplaceDatum.exists_laplaceIntegrand_eq_and_onBlock_eq.md#frag-a06874b8) · `src/New/Appendix/DiscreteSeries/Localization.lean`
 - [`IsLaplaceDatum.phase_pow_mul`](../Localization.lean/16-IsLaplaceDatum.phase_pow_mul.md#frag-afed0e01) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`IsLaplaceDatum.phase_logOneAdd`](../Localization.lean/17-IsLaplaceDatum.phase_logOneAdd.md#frag-0afefbf1) · `src/New/Appendix/DiscreteSeries/Localization.lean`
 - [`IsLaplaceDatum.norm_intDiagonal_mul_subOnePair_sq_le`](../Localization.lean/31-IsLaplaceDatum.norm_intDiagonal_mul_subOnePair_sq_le.md#frag-ba1e8ee4) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`IsLaplaceDatum.exists_laplaceIntegrand_eq_and_onBlock_eq`](../Localization.lean/33-IsLaplaceDatum.exists_laplaceIntegrand_eq_and_onBlock_eq.md#frag-a06874b8) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add_of_near`](../Periods.lean/13-IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add_of_near.md#frag-122b2a1e) · `src/New/Appendix/DiscreteSeries/Periods.lean`
 - [`IsLaplaceDatum.laplace_method`](../Periods.lean/22-IsLaplaceDatum.laplace_method.md#frag-c4051a09) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`IsStationary.phase_eq`](../Positions.lean/19-IsStationary.phase_eq.md#frag-0c7e1222) · `src/New/Appendix/DiscreteSeries/Positions.lean`
 - [`IsStationary.trace_eq_and_phase_eq`](../Positions.lean/20-IsStationary.trace_eq_and_phase_eq.md#frag-ca06d5bb) · `src/New/Appendix/DiscreteSeries/Positions.lean`
+- [`IsLaplaceDatum`](06-IsLaplaceDatum.md#frag-3aaecc7a)
 <!-- /frag:links -->
 
 <a id="frag-3183250d"></a>
 ## 1 · `_root_.New.HCParam.phase` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a22c20810716 noted=a22c20810716 -->

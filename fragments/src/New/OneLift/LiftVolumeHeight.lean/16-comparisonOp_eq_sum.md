@@ -54,7 +54,7 @@ content_hash: 17bd74bc0bdb
 ## 1 · `comparisonOp_eq_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e74abd962dda noted=e74abd962dda -->

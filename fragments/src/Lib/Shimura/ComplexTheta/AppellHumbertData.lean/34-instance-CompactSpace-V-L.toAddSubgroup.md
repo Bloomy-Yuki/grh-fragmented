@@ -44,7 +44,7 @@ content_hash: 2de28ba62551
 ## 1 · `instance : CompactSpace (V ⧸ L.toAddSubgroup)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f8becce9c4a6 noted=f8becce9c4a6 -->

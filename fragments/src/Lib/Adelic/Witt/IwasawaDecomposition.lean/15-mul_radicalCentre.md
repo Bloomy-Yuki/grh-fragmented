@@ -48,10 +48,10 @@ content_hash: 49d5b64b3ae2
 
 **Used by:**
 - [`centreCoeff_rat_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/08-centreCoeff_rat_mul.md#frag-3ebe8aaa) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
-- [`ShearInvariant.partialMean_radicalCentre_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/38-ShearInvariant.partialMean_radicalCentre_mul.md#frag-a7f5ad0a) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`partialMean_radicalCentre_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/27-partialMean_radicalCentre_mul.md#frag-d634c47b) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
-- [`centreCoeff_mul_radicalCentre`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/15-centreCoeff_mul_radicalCentre.md#frag-dd9574dc) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`ShearInvariant.partialMean_radicalCentre_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/38-ShearInvariant.partialMean_radicalCentre_mul.md#frag-a7f5ad0a) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`borderedCentreCoeff_radicalElement_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/40-borderedCentreCoeff_radicalElement_mul.md#frag-f4b23d02) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`centreCoeff_mul_radicalCentre`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/15-centreCoeff_mul_radicalCentre.md#frag-dd9574dc) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-8da614b0"></a>

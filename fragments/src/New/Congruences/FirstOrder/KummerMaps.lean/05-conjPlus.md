@@ -42,21 +42,21 @@ content_hash: 996165cef7eb
 - [`mem_maximalRealSubfield_iff_star_eq`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-e2c4eb4c) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 
 **Used by:**
-- [`inertiaGroup_le_range_toGalPlus`](12-inertiaGroup_le_range_toGalPlus.md#frag-1c925ea0)
-- [`toGalPlus_ofGalPlus`, `toGalPlus_ofGalPlus_of_notMem`](09-toGalPlus_ofGalPlus-and-3-more.md#frag-34186c83)
-- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
-- [`IsKummerMap.hasKummerType`](32-IsKummerMap.hasKummerType.md#frag-5ff3ab72)
 - [`isComplexConj_conjPlus`, `conjPlus_mul_self`, `toGalPlus_conjGal`](06-isOpenEmbedding_toGalPlus-and-8-more.md#frag-61861b3a)
 - [`exists_toGalPlus_eq_ite`](07-exists_toGalPlus_eq_ite.md#frag-b8f70751)
+- [`toGalPlus_ofGalPlus`, `toGalPlus_ofGalPlus_of_notMem`](09-toGalPlus_ofGalPlus-and-3-more.md#frag-34186c83)
 - [`continuous_ofGalPlus`](10-continuous_ofGalPlus.md#frag-c9c10d25)
 - [`ofGalPlus_mul_eq_or`](11-ofGalPlus_mul_eq_or.md#frag-d81c55b4)
+- [`inertiaGroup_le_range_toGalPlus`](12-inertiaGroup_le_range_toGalPlus.md#frag-1c925ea0)
+- [`IsKummerMap.hasKummerType`](32-IsKummerMap.hasKummerType.md#frag-5ff3ab72)
+- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
 <!-- /frag:links -->
 
 <a id="frag-e674c026"></a>
 ## 1 · `conjPlus` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=678272c7e988 noted=678272c7e988 -->

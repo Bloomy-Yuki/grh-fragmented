@@ -40,12 +40,12 @@ content_hash: efc841615d6f
 - [`IsUnivPoint`](42-IsUnivPoint.md#frag-64837f24)
 
 **Used by:**
-- [`HasUniversalPoints.isBijective`, `HasUniversalPoints.isBijective_subfunctor`](45-HasUniversalPoints.isBijective-and-1-more.md#frag-11ddb013)
-- [`hasUniversalPoints_reprBy_elements`](../../TorsionTheories.lean/13-hasUniversalPoints_reprBy_elements.md#frag-2d2b47c4) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`Comparison.HasUniversalPoints.on_elements`](../../TorsionTheories.lean/11-Comparison.HasUniversalPoints.on_elements.md#frag-3536e825) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`HasUniversalPoints.isCohomEquiv_incl_iff`](46-HasUniversalPoints.isCohomEquiv_incl_iff.md#frag-3cff0fbd)
-- [`hasUniversalPoints_elements`](../../TorsionTheories.lean/15-hasUniversalPoints_elements.md#frag-5f37b608) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`HasUniversalPoints.isBijective_of_isPullback`](44-HasUniversalPoints.isBijective_of_isPullback.md#frag-9fca59b6)
+- [`HasUniversalPoints.isBijective`, `HasUniversalPoints.isBijective_subfunctor`](45-HasUniversalPoints.isBijective-and-1-more.md#frag-11ddb013)
+- [`HasUniversalPoints.isCohomEquiv_incl_iff`](46-HasUniversalPoints.isCohomEquiv_incl_iff.md#frag-3cff0fbd)
+- [`Comparison.HasUniversalPoints.on_elements`](../../TorsionTheories.lean/11-Comparison.HasUniversalPoints.on_elements.md#frag-3536e825) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`hasUniversalPoints_reprBy_elements`](../../TorsionTheories.lean/13-hasUniversalPoints_reprBy_elements.md#frag-2d2b47c4) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`hasUniversalPoints_elements`](../../TorsionTheories.lean/15-hasUniversalPoints_elements.md#frag-5f37b608) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`isCover_reprMap_of_forall_subsingleton`](../../../PadicComparison/Descent/AlmostDescent.lean/26-isCover_reprMap_of_forall_subsingleton.md#frag-a112fe83) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: efc841615d6f
 ## 1 · `HasUniversalPoints` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b56346c621f0 noted=b56346c621f0 -->

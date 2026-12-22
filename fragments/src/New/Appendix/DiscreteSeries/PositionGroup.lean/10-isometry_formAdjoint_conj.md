@@ -53,7 +53,7 @@ content_hash: d4d1a74b35ab
 ## 1 · `isometry_formAdjoint_conj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=88acda157480 noted=88acda157480 -->

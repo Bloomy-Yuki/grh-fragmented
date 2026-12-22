@@ -40,20 +40,20 @@ content_hash: caf0b3065579
 - [`cyclotomicCharMod_eq_iff`](08-cyclotomicCharMod_eq_iff.md#frag-d39382d8)
 
 **Used by:**
-- [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](../../GreenbergWiles/CocycleCounts.lean/22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md#frag-0682f6ea) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/34-derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily.md#frag-1bd0b674) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`exists_cyclotomicPowDirichlet_smul_derivativeSum`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/17-exists_cyclotomicPowDirichlet_smul_derivativeSum.md#frag-25f660d3) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/32-nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob.md#frag-4e798793) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`New.IsLargeLevel.exists_act_torsion_eq_nsmul`](../../GreenbergWiles/CocycleCounts.lean/03-New.IsLargeLevel.exists_act_torsion_eq_nsmul.md#frag-6458a7ce) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`cyclotomicPowDirichlet_smul`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/07-cyclotomicPowDirichlet_smul.md#frag-872d2b6d) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`reciprocity_mod_ell`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/17-reciprocity_mod_ell.md#frag-b983ef6f) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](../../GreenbergWiles/CocycleCounts.lean/22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md#frag-0682f6ea) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
 - [`exists_cyclotomicGp_eq_of_isClosed`](../TameInertia.lean/18-exists_cyclotomicGp_eq_of_isClosed.md#frag-c59fc585) · `src/Lib/ClassField/Places/TameInertia.lean`
-- [`four_dvd_cyclotomicChar_sub_one`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/06-four_dvd_cyclotomicChar_sub_one.md#frag-da9dd690) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
+- [`cyclotomicPowDirichlet_smul`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/07-cyclotomicPowDirichlet_smul.md#frag-872d2b6d) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`exists_cyclotomicPowDirichlet_smul_derivativeSum`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/17-exists_cyclotomicPowDirichlet_smul_derivativeSum.md#frag-25f660d3) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`exists_inertia_smul_add_ofZMod`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/23-exists_inertia_smul_add_ofZMod.md#frag-e7656f3f) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`tateTwist_smul_eq_self_of_nsmul_eq_zero`](../../../Cyclotomic/OddSha.lean/06-tateTwist_smul_eq_self_of_nsmul_eq_zero.md#frag-1a5e85dd) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/32-nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob.md#frag-4e798793) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/34-derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily.md#frag-1bd0b674) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`reciprocity_mod_ell`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/17-reciprocity_mod_ell.md#frag-b983ef6f) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`four_dvd_cyclotomicChar_sub_one`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/06-four_dvd_cyclotomicChar_sub_one.md#frag-da9dd690) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
 - [`le_ker_torsionAction`](../../GreenbergWiles/RelationsModL.lean/09-cyclotomicCharMod_eq_one_of_mem_ker_torsionAction-and-2-more.md#frag-1b47f59e) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
-- [`New.OddPart.exists_detecting_points_cocycles`](../../../Cyclotomic/OddSha.lean/08-New.OddPart.exists_detecting_points_cocycles.md#frag-66b43912) · `src/Lib/Cyclotomic/OddSha.lean`
 - [`apply_eq_zero_of_mem_inertiaGroup_of_valuation_eq_one`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/08-apply_eq_zero_of_mem_inertiaGroup_of_valuation_eq_one.md#frag-f6d13007) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`tateTwist_smul_eq_self_of_nsmul_eq_zero`](../../../Cyclotomic/OddSha.lean/06-tateTwist_smul_eq_self_of_nsmul_eq_zero.md#frag-1a5e85dd) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`New.OddPart.exists_detecting_points_cocycles`](../../../Cyclotomic/OddSha.lean/08-New.OddPart.exists_detecting_points_cocycles.md#frag-66b43912) · `src/Lib/Cyclotomic/OddSha.lean`
 <!-- /frag:links -->
 
 <a id="frag-773a8d75"></a>

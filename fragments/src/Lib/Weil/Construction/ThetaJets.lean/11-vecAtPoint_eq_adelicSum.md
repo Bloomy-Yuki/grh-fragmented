@@ -54,7 +54,7 @@ content_hash: c436f0a30244
 ## 1 · `vecAtPoint_eq_adelicSum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7b9d7b47e6d4 noted=7b9d7b47e6d4 -->

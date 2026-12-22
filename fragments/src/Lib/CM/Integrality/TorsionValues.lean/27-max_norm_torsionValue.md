@@ -43,15 +43,15 @@ content_hash: 415a10a66a5d
 - [`squarePair`](17-squarePair.md#frag-898cc3d9)
 
 **Used by:**
-- [`hasIntegralValues_theta`, `hasIntegralValues_sigma`](28-hasIntegralValues_sigma-and-1-more.md#frag-17360690)
 - [`norm_torsionValue_sigma_sq_t`](../../FormalGroup/InseparableDegree.lean/15-norm_torsionValue_sigma_sq_t.md#frag-2041588f) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
+- [`hasIntegralValues_sigma`, `hasIntegralValues_theta`](28-hasIntegralValues_sigma-and-1-more.md#frag-9b608e0e)
 <!-- /frag:links -->
 
 <a id="frag-7b234247"></a>
 ## 1 · `max_norm_torsionValue` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2e6266b9f3e3 noted=2e6266b9f3e3 -->

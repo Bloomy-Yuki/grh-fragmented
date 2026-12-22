@@ -60,7 +60,7 @@ content_hash: 52eb3a598ebc
 ## 1 · `exists_spaceY_xFin_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=80c0a6de6260 noted=80c0a6de6260 -->

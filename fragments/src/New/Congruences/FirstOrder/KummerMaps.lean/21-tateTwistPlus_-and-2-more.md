@@ -46,10 +46,10 @@ content_hash: 19af67450ff1
 
 **Used by:**
 - [`IsKummerMap.hasKummerType`](32-IsKummerMap.hasKummerType.md#frag-5ff3ab72)
-- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d)
 - [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9)
-- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
+- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d)
 - [`cyclotomicPlusMod_eq_one_of_mem_decompGroup`](26-cyclotomicPlusMod_eq_one_of_mem_decompGroup.md#frag-ba418c2e)
+- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
 <!-- /frag:links -->
 
 <a id="frag-1a716eaf"></a>

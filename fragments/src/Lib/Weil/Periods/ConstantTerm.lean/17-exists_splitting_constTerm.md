@@ -57,7 +57,7 @@ content_hash: 456c5bbe9f85
 ## 1 · `exists_splitting_constTerm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4df655050c41 noted=4df655050c41 -->

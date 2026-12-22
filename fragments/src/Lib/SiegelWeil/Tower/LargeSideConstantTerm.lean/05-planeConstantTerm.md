@@ -50,24 +50,24 @@ content_hash: c9b3d1bf9d12
 - [`radicalMeasure`](../ConstantTerm.lean/02-radicalMeasure.md#frag-0c793e58) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 
 **Used by:**
-- [`thetaLarge_eq_apply_one_of_even_rank`](../../../../New/Determinant/Exchange/LargeTriple.lean/11-thetaLarge_eq_apply_one_of_even_rank.md#frag-00ff1b1c) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`exists_planeConstantTerm_eq_integral`](29-exists_planeConstantTerm_eq_integral.md#frag-104e9a97)
-- [`RowColExchangeIdentity.cone`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/17-RowColExchangeIdentity.cone.md#frag-22778a07) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`RowColExchangeIdentity.of_planeConstantTerm_eq`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/16-RowColExchangeIdentity.of_planeConstantTerm_eq.md#frag-2b193d56) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`exists_planeConstantTerm_eq_thetaLarge_cone`](32-exists_planeConstantTerm_eq_thetaLarge_cone.md#frag-60611cb4)
-- [`exists_planeConstantTerm_eq_thetaLarge`](31-exists_planeConstantTerm_eq_thetaLarge.md#frag-61b1094d)
-- [`exists_planeConstantTerm_eq_thetaLarge_dualCone`](33-exists_planeConstantTerm_eq_thetaLarge_dualCone.md#frag-73f23912)
 - [`exists_zetaIntegral`](30-exists_zetaIntegral.md#frag-77f14320)
+- [`exists_planeConstantTerm_eq_thetaLarge`](31-exists_planeConstantTerm_eq_thetaLarge.md#frag-61b1094d)
+- [`exists_planeConstantTerm_eq_thetaLarge_cone`](32-exists_planeConstantTerm_eq_thetaLarge_cone.md#frag-60611cb4)
+- [`exists_planeConstantTerm_eq_thetaLarge_dualCone`](33-exists_planeConstantTerm_eq_thetaLarge_dualCone.md#frag-73f23912)
+- [`thetaLarge_eq_apply_one_of_even_rank`](../../../../New/Determinant/Exchange/LargeTriple.lean/11-thetaLarge_eq_apply_one_of_even_rank.md#frag-00ff1b1c) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`RowColExchangeIdentity.of_planeConstantTerm_eq`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/16-RowColExchangeIdentity.of_planeConstantTerm_eq.md#frag-2b193d56) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`RowColExchangeIdentity.cone`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/17-RowColExchangeIdentity.cone.md#frag-22778a07) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`RowColExchangeIdentity.dualCone`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/18-RowColExchangeIdentity.dualCone.md#frag-7b89b392) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`ThetaLargeVanishes.of_add_plane`](../../../../New/Determinant/Exchange/VanishingDescends.lean/05-ThetaLargeVanishes.of_add_plane.md#frag-aaedd76f) · `src/New/Determinant/Exchange/VanishingDescends.lean`
 - [`exists_equalRankThetaRatio_add_plane`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/22-exists_equalRankThetaRatio_add_plane.md#frag-f3a4aee8) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`ThetaLargeVanishes.of_add_plane`](../../../../New/Determinant/Exchange/VanishingDescends.lean/05-ThetaLargeVanishes.of_add_plane.md#frag-aaedd76f) · `src/New/Determinant/Exchange/VanishingDescends.lean`
 <!-- /frag:links -->
 
 <a id="frag-3d10d028"></a>
 ## 1 · `planeConstantTerm` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7774b4c79f63 noted=7774b4c79f63 -->

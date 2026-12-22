@@ -42,18 +42,18 @@ content_hash: b58c9d724ea5
 - [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 
 **Used by:**
+- [`IsFillingData.posSemidef_lastEntryDensity`](../FiniteSieveSystem.lean/09-IsFillingData.posSemidef_lastEntryDensity.md#frag-d8925503) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
+- [`IsFillingData.exists_intermediateGroup_sieveSystem`](../FiniteSieveSystem.lean/10-IsFillingData.exists_intermediateGroup_sieveSystem.md#frag-6d8679a9) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
+- [`skewUnit_inv_mul_lastEntrySphereIndex_piNAt`](16-skewUnit_inv_mul_lastEntrySphereIndex_piNAt.md#frag-602c5704)
 - [`IsFillingData.siegel_sum_le_lintegral_sphere`](22-IsFillingData.siegel_sum_le_lintegral_sphere.md#frag-261cd823)
 - [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-34ad38cc)
-- [`skewUnit_inv_mul_lastEntrySphereIndex_piNAt`](16-skewUnit_inv_mul_lastEntrySphereIndex_piNAt.md#frag-602c5704)
-- [`IsFillingData.exists_intermediateGroup_sieveSystem`](../FiniteSieveSystem.lean/10-IsFillingData.exists_intermediateGroup_sieveSystem.md#frag-6d8679a9) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
-- [`IsFillingData.posSemidef_lastEntryDensity`](../FiniteSieveSystem.lean/09-IsFillingData.posSemidef_lastEntryDensity.md#frag-d8925503) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
 <!-- /frag:links -->
 
 <a id="frag-d8e63978"></a>
 ## 1 · `piNAt_mul_star` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a0dea2688275 noted=a0dea2688275 -->

@@ -45,7 +45,7 @@ content_hash: 3712297a7b8e
 ## 1 · `_root_.New.mul_adjugate_conj_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=38bc4942b6ff noted=38bc4942b6ff -->

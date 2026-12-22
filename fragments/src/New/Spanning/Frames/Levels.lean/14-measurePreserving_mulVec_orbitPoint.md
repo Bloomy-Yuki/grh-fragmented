@@ -52,9 +52,9 @@ content_hash: d95fce198b03
 - [`measurePreserving_orbitPoint`](13-measurePreserving_orbitPoint.md#frag-b6efc1a3)
 
 **Used by:**
-- [`correlation_plancherel`](../QuadricPlancherel.lean/07-correlation_plancherel.md#frag-7aa16dbc) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
-- [`lintegral_floorMeasure_mul_right`](21-lintegral_floorMeasure_mul_right.md#frag-88f029c5)
 - [`Gauge.formIntegrandL1Norm_sq_le_of_char`](../Gains.lean/14-Gauge.formIntegrandL1Norm_sq_le_of_char.md#frag-aedfc2d4) · `src/New/Spanning/Frames/Gains.lean`
+- [`lintegral_floorMeasure_mul_right`](21-lintegral_floorMeasure_mul_right.md#frag-88f029c5)
+- [`correlation_plancherel`](../QuadricPlancherel.lean/07-correlation_plancherel.md#frag-7aa16dbc) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 <!-- /frag:links -->
 
 <a id="frag-166cafee"></a>

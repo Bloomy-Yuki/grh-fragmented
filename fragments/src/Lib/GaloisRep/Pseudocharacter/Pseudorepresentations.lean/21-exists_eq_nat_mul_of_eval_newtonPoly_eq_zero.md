@@ -48,7 +48,7 @@ content_hash: 947f88cb48ec
 ## 1 · `exists_eq_nat_mul_of_eval_newtonPoly_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=478c8ebf56e0 noted=478c8ebf56e0 -->

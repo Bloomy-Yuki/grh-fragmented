@@ -41,21 +41,21 @@ content_hash: fe6b727b8467
 - [`polyOfCoeffs`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-9b3d2a8e) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`FrobeniusCycle.exists_eq_add_of_coeff_polyAction_powerPacking`](16-FrobeniusCycle.exists_eq_add_of_coeff_polyAction_powerPackin.md#frag-03370767)
 - [`powerPacking_apply`](13-expand_polyOfCoeffs-and-1-more.md#frag-03c3f66e)
-- [`FrobeniusCycle.finrank_defectConditions_mul_pow_le`](26-FrobeniusCycle.finrank_defectConditions_mul_pow_le.md#frag-041ff79d)
-- [`FrobeniusCycle.weight_defectWeight_le_of_coeff_polyAction_powerPacking`](18-FrobeniusCycle.weight_defectWeight_le_of_coeff_polyAction_po.md#frag-40d110a9)
-- [`FrobeniusCycle.polyAction_powerPacking`](15-FrobeniusCycle.polyAction_powerPacking.md#frag-6962b26b)
-- [`FrobeniusCycle.div_mem_defectCone_inter_degreeSlab`](25-FrobeniusCycle.div_mem_defectCone_inter_degreeSlab.md#frag-a60ea6e6)
 - [`coeff_powerPacking`](14-coeff_powerPacking.md#frag-ac8fd880)
+- [`FrobeniusCycle.polyAction_powerPacking`](15-FrobeniusCycle.polyAction_powerPacking.md#frag-6962b26b)
+- [`FrobeniusCycle.exists_eq_add_of_coeff_polyAction_powerPacking`](16-FrobeniusCycle.exists_eq_add_of_coeff_polyAction_powerPackin.md#frag-03370767)
 - [`FrobeniusCycle.sum_mem_Icc_of_coeff_polyAction_powerPacking`](17-FrobeniusCycle.sum_mem_Icc_of_coeff_polyAction_powerPacking.md#frag-c768ec69)
+- [`FrobeniusCycle.weight_defectWeight_le_of_coeff_polyAction_powerPacking`](18-FrobeniusCycle.weight_defectWeight_le_of_coeff_polyAction_po.md#frag-40d110a9)
+- [`FrobeniusCycle.div_mem_defectCone_inter_degreeSlab`](25-FrobeniusCycle.div_mem_defectCone_inter_degreeSlab.md#frag-a60ea6e6)
+- [`FrobeniusCycle.finrank_defectConditions_mul_pow_le`](26-FrobeniusCycle.finrank_defectConditions_mul_pow_le.md#frag-041ff79d)
 <!-- /frag:links -->
 
 <a id="frag-95e7f266"></a>
 ## 1 · `powerPacking` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2715c49d1306 noted=2715c49d1306 -->

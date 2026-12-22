@@ -47,7 +47,7 @@ content_hash: bc22831ea7c1
 ## 1 · `instance : CompactSpace (lineStabilizer w i)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f189f58cd293 noted=f189f58cd293 -->

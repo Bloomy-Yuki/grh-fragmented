@@ -27,7 +27,7 @@
 | 15 | [`New.GaloisRep.aeval_prod_eq_zero_of_mul_pow`](15-New.GaloisRep.aeval_prod_eq_zero_of_mul_pow.md) | lemma | 333–388 | — | — | ⬜ | *not described yet* |
 | 16 | [`New.GaloisRep.eval₂_prod_eq_zero_of_mul_pow`](16-New.GaloisRep.eval2_prod_eq_zero_of_mul_pow.md) | lemma | 391–416 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PAdicGauge.lean](../../../Adelic/AutomorphicForms/PAdicGauge.lean/README.md) · [BlockEmbeddings.lean](../../LinearAlgebra/BlockEmbeddings.lean/README.md) · [KernelDecay.lean](../../../Weil/DualPair/KernelDecay.lean/README.md) · [KernelLaws.lean](../../../Weil/DualPair/KernelLaws.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/README.md) · [`src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`](../../LinearAlgebra/BlockEmbeddings.lean/README.md) · [`src/Lib/Weil/DualPair/KernelDecay.lean`](../../../Weil/DualPair/KernelDecay.lean/README.md) · [`src/Lib/Weil/DualPair/KernelLaws.lean`](../../../Weil/DualPair/KernelLaws.lean/README.md)
 
-**Used by files:** [SharpData.lean](../../../SiegelWeil/RallisInner/SharpData.lean/README.md) · [AuxiliaryPair.lean](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/README.md) · [Columns.lean](../../../../New/UpperBound/Objects/Columns.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/RallisInner/SharpData.lean`](../../../SiegelWeil/RallisInner/SharpData.lean/README.md) · [`src/New/UpperBound/Objects/AuxiliaryPair.lean`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/README.md) · [`src/New/UpperBound/Objects/Columns.lean`](../../../../New/UpperBound/Objects/Columns.lean/README.md)
 <!-- /frag:index -->

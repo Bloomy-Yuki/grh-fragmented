@@ -46,7 +46,7 @@ content_hash: 021018fbbf86
 ## 1 · `star_invDifferentIdele_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=997de8912f7b noted=997de8912f7b -->

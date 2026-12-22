@@ -49,7 +49,7 @@ content_hash: 20ed2e5d09fd
 ## 1 · `exists_dvd_sub_sum_z_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=60ea5acaa9e5 noted=60ea5acaa9e5 -->

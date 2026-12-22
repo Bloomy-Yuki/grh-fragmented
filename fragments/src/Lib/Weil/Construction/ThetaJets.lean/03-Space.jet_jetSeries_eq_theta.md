@@ -46,10 +46,10 @@ content_hash: bc191c1a133a
 - [`jet_monomial`](../../../GLn/SchurModule/Basic.lean/08-GL.genericMatrixAt_map_evalMatrix-and-2-more.md#frag-15573194) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`Parameters.jet_jetSeries_mul`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/21-Parameters.jet_jetSeries_mul.md#frag-4057b1bd) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`Space.jet_jetSeries_of_isHomogeneous`](../../../../New/Derivatives/Vacuum/Scale.lean/03-Space.jet_jetSeries_of_isHomogeneous.md#frag-57748e7e) · `src/New/Derivatives/Vacuum/Scale.lean`
 - [`taylor_line_eq_subst_jetSeries`](../../../../New/Derivatives/Vacuum/TightFrames.lean/21-taylor_line_eq_subst_jetSeries.md#frag-6ef5aacb) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`kernelForm_of_rowLength_eq_zero`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/19-kernelForm_of_rowLength_eq_zero.md#frag-70ef61ad) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`Parameters.jet_jetSeries_mul`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/21-Parameters.jet_jetSeries_mul.md#frag-4057b1bd) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`Parameters.map_jet_eq_integral`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/22-Parameters.map_jet_eq_integral.md#frag-d0c55b1f) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 

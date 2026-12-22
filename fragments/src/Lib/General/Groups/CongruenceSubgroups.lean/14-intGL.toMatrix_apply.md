@@ -47,7 +47,7 @@ content_hash: 76747a5b6ff5
 ## 1 · `intGL.toMatrix_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3b68c9456b40 noted=3b68c9456b40 -->

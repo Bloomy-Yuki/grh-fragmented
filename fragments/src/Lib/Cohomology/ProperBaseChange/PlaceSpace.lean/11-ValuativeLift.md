@@ -42,25 +42,25 @@ content_hash: b759b6406e1e
 
 **Used by:**
 - [`exists_valuativeLift_hasCohomDenseImage`](../../Etale/ProperFunctors.lean/25-exists_valuativeLift_hasCohomDenseImage.md#frag-241f3761) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`projHom_mem_killingPlaces`](24-projHom_mem_killingPlaces.md#frag-396bbc64)
-- [`New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces`](../Theorem.lean/15-New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces.md#frag-3af18974) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre`](../Theorem.lean/16-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre.md#frag-54c9d7d6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-6002022a)
+- [`projHom_mem_killingPlaces`](24-projHom_mem_killingPlaces.md#frag-396bbc64)
+- [`baseRingMap_mem_placeGraph`](26-baseRingMap_mem_placeGraph.md#frag-8576050a)
+- [`exists_isLocalHom_eq_projHom_comp`](27-exists_isLocalHom_eq_projHom_comp.md#frag-c79ca62f)
+- [`isProperOver_placeSpace`](28-isProperOver_placeSpace.md#frag-e9e8ee08)
+- [`New.Variety.ResiduePlace.valueMap`](../Theorem.lean/06-New.Variety.ResiduePlace.valueMap.md#frag-96fe71b6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.baseRingMap_valueMap_mk`](../Theorem.lean/07-New.Variety.ResiduePlace.baseRingMap_valueMap_mk.md#frag-e1478956) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-6b5dccf5) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn`](../Theorem.lean/13-New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn.md#frag-83696c19) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`baseRingMap_mem_placeGraph`](26-baseRingMap_mem_placeGraph.md#frag-8576050a)
-- [`New.Variety.ResiduePlace.valueMap`](../Theorem.lean/06-New.Variety.ResiduePlace.valueMap.md#frag-96fe71b6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`exists_isLocalHom_eq_projHom_comp`](27-exists_isLocalHom_eq_projHom_comp.md#frag-c79ca62f)
-- [`New.Variety.ResiduePlace.baseRingMap_valueMap_mk`](../Theorem.lean/07-New.Variety.ResiduePlace.baseRingMap_valueMap_mk.md#frag-e1478956) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`isProperOver_placeSpace`](28-isProperOver_placeSpace.md#frag-e9e8ee08)
 - [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killingPlaces`](../Theorem.lean/14-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killin.md#frag-eef4c971) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces`](../Theorem.lean/15-New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces.md#frag-3af18974) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre`](../Theorem.lean/16-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre.md#frag-54c9d7d6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-3fe2df04"></a>
 ## 1 · `ValuativeLift` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2a9d7236673b noted=2a9d7236673b -->

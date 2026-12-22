@@ -46,7 +46,7 @@ content_hash: f1915b3bed8e
 ## 1 · `generator_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b9d717963483 noted=b9d717963483 -->

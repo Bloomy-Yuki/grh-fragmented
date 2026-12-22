@@ -39,26 +39,26 @@ content_hash: c16c4e0f516e
 - [`PeriodPair.area`](03-PeriodPair.area-and-2-more.md#frag-2a588ca5)
 
 **Used by:**
-- [`exists_isIsogeny_of_mul_mem_lattice`](08-exists_isIsogeny_of_mul_mem_lattice.md#frag-1d09ab3d)
-- [`sum_pullForm_resolutionLinearForm_apply`](../../../../New/Derivatives/Vacuum/TightFrames.lean/37-sum_pullForm_resolutionLinearForm_apply.md#frag-34f57a33) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`CMLattice.area_eq_of_a₁_eq`](../../../../New/Derivatives/Vacuum/Scale.lean/05-CMLattice.area_eq_of_a1_eq.md#frag-3d71ad14) · `src/New/Derivatives/Vacuum/Scale.lean`
-- [`expSubst_sub_rescale_mem_of_mem_quadInt`](../../Integrality/LogTheta.lean/16-expSubst_sub_rescale_mem_of_mem_quadInt.md#frag-511ace4b) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`exists_rescale_twistedTranslate_eq_theta_pow_mul`](../../Integrality/IsogenyIntegrality.lean/07-exists_rescale_twistedTranslate_eq_theta_pow_mul.md#frag-6e3b4810) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
-- [`hermitianForm_mul_of_isIsogeny`](../ThetaSections.lean/26-hermitianForm_mul_of_isIsogeny.md#frag-7c8c0753) · `src/Lib/CM/Sigma/ThetaSections.lean`
-- [`thetaQuotient_eq_one`](../../ConjugateCurve.lean/20-thetaQuotient_eq_one.md#frag-89ec5321) · `src/Lib/CM/ConjugateCurve.lean`
-- [`norm_jet_jetSeries_le_one`](../../../../New/Derivatives/Vacuum/Divisibility.lean/02-norm_jet_jetSeries_le_one.md#frag-92fc07ad) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`multiplier_mul_of_isIsogeny`](../ThetaSections.lean/32-multiplier_mul_of_isIsogeny.md#frag-b8596ab2) · `src/Lib/CM/Sigma/ThetaSections.lean`
-- [`exists_lattice_eq_mul_tau`](44-exists_lattice_eq_mul_tau.md#frag-d0ca3240)
-- [`CMLattice.chowla_selberg`](../../ChowlaSelberg.lean/20-CMLattice.chowla_selberg.md#frag-dd2c77fa) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`exists_riemannForm_periods_eq_sign`](06-sigmaSign_neg-and-5-more.md#frag-e6283588)
 - [`CMLattice.prod_area_mul_norm_disc_galConjugate`](../../ChowlaSelberg.lean/19-CMLattice.prod_area_mul_norm_disc_galConjugate.md#frag-f24f7256) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`CMLattice.chowla_selberg`](../../ChowlaSelberg.lean/20-CMLattice.chowla_selberg.md#frag-dd2c77fa) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`thetaQuotient_eq_one`](../../ConjugateCurve.lean/20-thetaQuotient_eq_one.md#frag-89ec5321) · `src/Lib/CM/ConjugateCurve.lean`
+- [`exists_rescale_twistedTranslate_eq_theta_pow_mul`](../../Integrality/IsogenyIntegrality.lean/07-exists_rescale_twistedTranslate_eq_theta_pow_mul.md#frag-6e3b4810) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
+- [`expSubst_sub_rescale_mem_of_mem_quadInt`](../../Integrality/LogTheta.lean/16-expSubst_sub_rescale_mem_of_mem_quadInt.md#frag-511ace4b) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`exists_riemannForm_periods_eq_sign`](06-sigmaSign_neg-and-5-more.md#frag-e6283588)
+- [`exists_isIsogeny_of_mul_mem_lattice`](08-exists_isIsogeny_of_mul_mem_lattice.md#frag-1d09ab3d)
+- [`exists_lattice_eq_mul_tau`](44-exists_lattice_eq_mul_tau.md#frag-d0ca3240)
+- [`hermitianForm_mul_of_isIsogeny`](../ThetaSections.lean/26-hermitianForm_mul_of_isIsogeny.md#frag-7c8c0753) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`multiplier_mul_of_isIsogeny`](../ThetaSections.lean/32-multiplier_mul_of_isIsogeny.md#frag-b8596ab2) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`norm_jet_jetSeries_le_one`](../../../../New/Derivatives/Vacuum/Divisibility.lean/02-norm_jet_jetSeries_le_one.md#frag-92fc07ad) · `src/New/Derivatives/Vacuum/Divisibility.lean`
+- [`CMLattice.area_eq_of_a₁_eq`](../../../../New/Derivatives/Vacuum/Scale.lean/05-CMLattice.area_eq_of_a1_eq.md#frag-3d71ad14) · `src/New/Derivatives/Vacuum/Scale.lean`
+- [`sum_pullForm_resolutionLinearForm_apply`](../../../../New/Derivatives/Vacuum/TightFrames.lean/37-sum_pullForm_resolutionLinearForm_apply.md#frag-34f57a33) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 <!-- /frag:links -->
 
 <a id="frag-e129ebc3"></a>
 ## 1 · `area_pos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b174aeade99d noted=b174aeade99d -->

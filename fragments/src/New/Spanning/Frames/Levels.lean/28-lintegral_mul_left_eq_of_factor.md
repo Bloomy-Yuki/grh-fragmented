@@ -44,8 +44,8 @@ content_hash: 3d30cfbc6a96
 - [`partialGroupMeasure_ne_zero`](27-partialGroupMeasure_ne_zero.md#frag-c2d3539d)
 
 **Used by:**
-- [`Gauge.exists_factor_cutSquare_le`](../OneFrame.lean/21-Gauge.exists_factor_cutSquare_le.md#frag-8aa3b681) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`lintegral_partialGroupMeasure_weylElem_inv_mul`](29-lintegral_partialGroupMeasure_weylElem_inv_mul.md#frag-c6f787db)
+- [`Gauge.exists_factor_cutSquare_le`](../OneFrame.lean/21-Gauge.exists_factor_cutSquare_le.md#frag-8aa3b681) · `src/New/Spanning/Frames/OneFrame.lean`
 <!-- /frag:links -->
 
 <a id="frag-51e68354"></a>

@@ -49,7 +49,7 @@ content_hash: 1cd6fc079fa1
 ## 1 · `splitGram_eq_ite_oppositeIndex` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8fb8ec924c40 noted=8fb8ec924c40 -->

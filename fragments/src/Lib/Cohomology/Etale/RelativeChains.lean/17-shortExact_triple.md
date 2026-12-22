@@ -44,11 +44,11 @@ content_hash: c8b7777a51f9
 - [`relFreeAb.mem_of_mk_mem`](04-relFreeAb.mem_of_mk_mem.md#frag-b9a80142)
 
 **Used by:**
-- [`excision`](19-excision.md#frag-4541c7f7)
-- [`isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimage`](../../../PadicComparison/Duality/GoodPairs.lean/22-isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimag.md#frag-468b1efe) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`relFreeAb.shortExact_restrict_of_inf_eq`](21-relFreeAb.shortExact_restrict_of_inf_eq.md#frag-60e0d569)
 - [`isCohomEquiv_of_le`](18-isCohomEquiv_of_le.md#frag-939554a1)
+- [`excision`](19-excision.md#frag-4541c7f7)
+- [`relFreeAb.shortExact_restrict_of_inf_eq`](21-relFreeAb.shortExact_restrict_of_inf_eq.md#frag-60e0d569)
 - [`IsPointSum.map_eq_sum_pointClass`](../../Hodge/GrothendieckSymbol.lean/48-IsPointSum.map_eq_sum_pointClass.md#frag-c829e8c8) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimage`](../../../PadicComparison/Duality/GoodPairs.lean/22-isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimag.md#frag-468b1efe) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 <!-- /frag:links -->
 
 <a id="frag-2bc8f3ac"></a>

@@ -48,7 +48,7 @@ content_hash: 568ada9f9897
 ## 1 · `TrivialOn.isHigmanProjective_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=747a438d973e noted=747a438d973e -->

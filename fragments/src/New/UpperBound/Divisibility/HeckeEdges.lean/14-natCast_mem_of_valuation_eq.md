@@ -39,16 +39,16 @@ content_hash: 1a7957f0ce01
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`exists_edgeStep_eq`](17-exists_edgeStep_eq.md#frag-c525aa1e)
 - [`eq_of_origin_eq_of_mem_parahoric`](25-eq_of_origin_eq_of_mem_parahoric.md#frag-2055b69b)
 - [`heckeSplit_apply_rep`](26-heckeSplit_apply_rep.md#frag-a33c8026)
-- [`exists_edgeStep_eq`](17-exists_edgeStep_eq.md#frag-c525aa1e)
 <!-- /frag:links -->
 
 <a id="frag-91cc773a"></a>
 ## 1 · `natCast_mem_of_valuation_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=98836d979ad3 noted=98836d979ad3 -->

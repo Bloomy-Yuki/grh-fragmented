@@ -43,18 +43,18 @@ content_hash: 1236c396e14e
 - [`lerayHirsch.devissage`](13-lerayHirsch.devissage.md#frag-daaf92e6)
 
 **Used by:**
-- [`isFiniteLerayHirsch_principal_open`](../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-5823de57) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`isClosedClass_isFiniteLerayHirsch`](../../PadicComparison/Duality/LineIntegration.lean/25-isClosedClass_isFiniteLerayHirsch.md#frag-760d6056) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`hasLineFormula_of_lerayHirsch_ne_zero`](../ProjectiveLine/ConstantLineFormula.lean/14-hasLineFormula_of_lerayHirsch_ne_zero.md#frag-91d68b19) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`bijective_lerayHirsch_reprBy`](../Hodge/Kunneth.lean/06-bijective_lerayHirsch_reprBy.md#frag-c45b324a) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
 - [`kunneth`](../Hodge/Kunneth.lean/07-kunneth.md#frag-f5f3b829) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`hasLineFormula_of_lerayHirsch_ne_zero`](../ProjectiveLine/ConstantLineFormula.lean/14-hasLineFormula_of_lerayHirsch_ne_zero.md#frag-91d68b19) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`isFiniteLerayHirsch_principal_open`](../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-5823de57) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isClosedClass_isFiniteLerayHirsch`](../../PadicComparison/Duality/LineIntegration.lean/25-isClosedClass_isFiniteLerayHirsch.md#frag-760d6056) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-0d2bc276"></a>
 ## 1 · `isClosedClass_isLerayHirschBasis` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=67c0b5459125 noted=67c0b5459125 -->

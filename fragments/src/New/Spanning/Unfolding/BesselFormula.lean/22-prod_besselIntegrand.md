@@ -58,7 +58,7 @@ content_hash: 2ab5761b82bf
 ## 1 · `prod_besselIntegrand` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7db9a0c4e35f noted=7db9a0c4e35f -->

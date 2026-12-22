@@ -49,7 +49,7 @@ content_hash: b8ce4b0d2c87
 ## 1 · `exists_generator` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4781378e4998 noted=4781378e4998 -->

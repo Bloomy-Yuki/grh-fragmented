@@ -23,7 +23,7 @@
 | 11 | [`spansBranchingMaps_of_equivariant`](11-spansBranchingMaps_of_equivariant.md) | lemma | 383–475 | — | — | ⬜ | *not described yet* |
 | 12 | [`_root_.New.exists_branching_matrix`](12-_root_.New.exists_branching_matrix.md) | lemma | 478–545 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [NormBound.lean](../NormBound.lean/README.md)
+**Uses files:** [`src/Lib/GLn/Branching/NormBound.lean`](../NormBound.lean/README.md)
 
-**Used by files:** [BlockPeriods.lean](../../../Adelic/AutomorphicForms/BlockPeriods.lean/README.md) · [Columns.lean](../../../../New/UpperBound/Objects/Columns.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/AutomorphicForms/BlockPeriods.lean`](../../../Adelic/AutomorphicForms/BlockPeriods.lean/README.md) · [`src/New/UpperBound/Objects/Columns.lean`](../../../../New/UpperBound/Objects/Columns.lean/README.md)
 <!-- /frag:index -->

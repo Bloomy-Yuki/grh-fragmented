@@ -46,9 +46,9 @@ content_hash: f746e56d371a
 
 **Used by:**
 - [`card_echelonRows_mem_residueKer`](../../../LocalGL/Iwahori/HeckeDegrees.lean/20-card_echelonRows_mem_residueKer.md#frag-24dd1f2f) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`heckeFun_basicDoubleCoset_inv`](30-heckeFun_basicDoubleCoset_inv.md#frag-565b3e18)
 - [`basicDoubleCoset_eq`](24-basicDoubleCoset_eq.md#frag-8d54a4b2)
 - [`le_card_of_mem_basicDoubleCoset`](25-le_card_of_mem_basicDoubleCoset.md#frag-cdb9ba2c)
+- [`heckeFun_basicDoubleCoset_inv`](30-heckeFun_basicDoubleCoset_inv.md#frag-565b3e18)
 <!-- /frag:links -->
 
 <a id="frag-f4b33c59"></a>

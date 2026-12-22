@@ -45,7 +45,7 @@ content_hash: 9ea292d00b18
 ## 1 · `instance : Category (HodgeTest k)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0929bbbad855 noted=0929bbbad855 -->

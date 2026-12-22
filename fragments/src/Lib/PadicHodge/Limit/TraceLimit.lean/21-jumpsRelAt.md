@@ -48,7 +48,7 @@ content_hash: 7943c5ac3400
 ## 1 · `jumpsRelAt` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=306b3dcc9486 noted=306b3dcc9486 -->

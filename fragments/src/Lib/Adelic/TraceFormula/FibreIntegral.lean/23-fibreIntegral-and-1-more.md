@@ -39,21 +39,21 @@ content_hash: a85777a00b71
 - [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 
 **Used by:**
-- [`IsImage.conjugate`](27-IsImage.conjugate.md#frag-02453d0d)
-- [`fibreIntegral_mul_conj`](30-fibreIntegral_mul_conj.md#frag-1542ec38)
-- [`IsImage.smul`](26-IsImage.smul.md#frag-1cb04401)
-- [`IsSlice.isImage_zero`](28-IsSlice.isImage_zero.md#frag-2370dbc0)
+- [`isLocallyConstant_fibreIntegral`](24-isLocallyConstant_fibreIntegral.md#frag-da875873)
 - [`mem_image_tsupport_of_fibreIntegral_ne_zero`](25-mem_image_tsupport_of_fibreIntegral_ne_zero.md#frag-26221eba)
-- [`IsSlice.isLocallyConstant_fibreIntegral_conj`](34-IsSlice.isLocallyConstant_fibreIntegral_conj.md#frag-39fb91e8)
+- [`IsImage.smul`](26-IsImage.smul.md#frag-1cb04401)
+- [`IsImage.conjugate`](27-IsImage.conjugate.md#frag-02453d0d)
+- [`IsSlice.isImage_zero`](28-IsSlice.isImage_zero.md#frag-2370dbc0)
+- [`fibreIntegral_mul_conj`](30-fibreIntegral_mul_conj.md#frag-1542ec38)
 - [`IsImage.add`](32-IsImage.add.md#frag-49f78b9a)
 - [`IsSlice.fibreIntegral_conj_eq`](33-IsSlice.fibreIntegral_conj_eq.md#frag-7921a06b)
+- [`IsSlice.isLocallyConstant_fibreIntegral_conj`](34-IsSlice.isLocallyConstant_fibreIntegral_conj.md#frag-4279ea2b)
 - [`IsSlice.exists_isImage`](35-IsSlice.exists_isImage.md#frag-9a854554)
-- [`isLocallyConstant_fibreIntegral`](24-isLocallyConstant_fibreIntegral.md#frag-da875873)
 - [`isImage_blockLocus_smul`](../CoprimeFactors.lean/42-isImage_blockLocus_smul.md#frag-027a6a69) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
 - [`eq_zero_of_coprime_factors`](../CoprimeFactors.lean/48-eq_zero_of_coprime_factors.md#frag-2726a9b5) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`IsInvariantDistribution.eq_zero_of_isImage`](37-IsInvariantDistribution.eq_zero_of_isImage.md#frag-9cc100ed)
-- [`IsInvariantDistribution.exists_linearMap_eq_of_isImage`](36-IsInvariantDistribution.exists_linearMap_eq_of_isImage.md#frag-dc2627db)
 - [`IsInvariantDistribution.eq_of_isImage`](29-IsInvariantDistribution.eq_of_isImage.md#frag-eaf5b794)
+- [`IsInvariantDistribution.exists_linearMap_eq_of_isImage`](36-IsInvariantDistribution.exists_linearMap_eq_of_isImage.md#frag-dc2627db)
+- [`IsInvariantDistribution.eq_zero_of_isImage`](37-IsInvariantDistribution.eq_zero_of_isImage.md#frag-9cc100ed)
 <!-- /frag:links -->
 
 <a id="frag-104064e9"></a>

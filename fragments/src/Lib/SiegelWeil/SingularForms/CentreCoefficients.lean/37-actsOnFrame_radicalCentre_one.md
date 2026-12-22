@@ -43,15 +43,15 @@ content_hash: 81a293bf4b4c
 - [`radicalCentre`](../../../Adelic/Witt/IwasawaDecomposition.lean/13-radicalCentre.md#frag-93fa8b64) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 
 **Used by:**
-- [`partialMean_radicalElement_mul`](41-partialMean_radicalElement_mul.md#frag-74d60112)
 - [`ShearInvariant.partialMean_radicalCentre_mul`](38-ShearInvariant.partialMean_radicalCentre_mul.md#frag-a7f5ad0a)
+- [`partialMean_radicalElement_mul`](41-partialMean_radicalElement_mul.md#frag-74d60112)
 <!-- /frag:links -->
 
 <a id="frag-c76a60bc"></a>
 ## 1 · `actsOnFrame_radicalCentre_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6e16d1981e0f noted=6e16d1981e0f -->

@@ -47,7 +47,7 @@ content_hash: 1a9d3e80662a
 ## 1 · `norm_pow_sub_one_le_norm_sub_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=94165493991b noted=94165493991b -->

@@ -40,11 +40,11 @@ content_hash: 11df39b8e705
 - [`abs_norm_eq_norm_sq`](14-coe_star_eq_conj-and-2-more.md#frag-77e9fa2e)
 
 **Used by:**
-- [`span_eq_or_exists_span_eq_mul`](35-span_eq_or_exists_span_eq_mul.md#frag-02d90293)
-- [`Parameters.exists_prime_pair_norm`](../../../../New/Reduction/Data/Existence.lean/12-Parameters.exists_prime_pair_norm.md#frag-ca083e9b) · `src/New/Reduction/Data/Existence.lean`
 - [`classGroup_sq_bijective`](../../../CM/ChowlaSelberg.lean/03-classGroup_sq_bijective.md#frag-e7ef614c) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`exists_mul_conj_eq_pow`](../../../CM/FormalGroup/PrimeNotation.lean/24-exists_mul_conj_eq_pow.md#frag-f2cb7da5) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
+- [`span_eq_or_exists_span_eq_mul`](35-span_eq_or_exists_span_eq_mul.md#frag-02d90293)
 - [`pow_smul_conj_pow_smul_eq_zero`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/11-pow_smul_conj_pow_smul_eq_zero.md#frag-f78f3ce1) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`Parameters.exists_prime_pair_norm`](../../../../New/Reduction/Data/Existence.lean/12-Parameters.exists_prime_pair_norm.md#frag-ca083e9b) · `src/New/Reduction/Data/Existence.lean`
 <!-- /frag:links -->
 
 <a id="frag-0c673767"></a>

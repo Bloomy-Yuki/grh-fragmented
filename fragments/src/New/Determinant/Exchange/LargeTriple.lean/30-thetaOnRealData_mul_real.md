@@ -56,7 +56,7 @@ content_hash: 64ae41a16fcc
 ## 1 · `thetaOnRealData_mul_real` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9f1f1b6c5ef9 noted=9f1f1b6c5ef9 -->

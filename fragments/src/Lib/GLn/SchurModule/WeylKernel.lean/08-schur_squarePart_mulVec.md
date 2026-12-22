@@ -47,9 +47,9 @@ content_hash: 02cd9a70c60f
 - [`tableauPoly`, `minor`](../Basic.lean/02-borelMul-and-9-more.md#frag-e677d784) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`GL.ext_schur_weylEval`](32-GL.ext_schur_weylEval.md#frag-7c71a3e1)
 - [`det_mul_dotProduct_mulVec_eq_extendedTensor`](../../Branching/NormBound.lean/26-det_mul_dotProduct_mulVec_eq_extendedTensor.md#frag-bcb6ae98) · `src/Lib/GLn/Branching/NormBound.lean`
 - [`GL.exists_int_duality_matrix`](../../Dual.lean/13-GL.exists_int_duality_matrix.md#frag-f68bde57) · `src/Lib/GLn/Dual.lean`
+- [`GL.ext_schur_weylEval`](32-GL.ext_schur_weylEval.md#frag-7c71a3e1)
 <!-- /frag:links -->
 
 <a id="frag-3a20334c"></a>

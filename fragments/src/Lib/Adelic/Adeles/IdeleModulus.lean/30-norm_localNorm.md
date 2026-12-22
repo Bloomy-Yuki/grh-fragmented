@@ -43,16 +43,16 @@ content_hash: b809d76ec71a
 - [`finIdeleAbs_adeleNorm`](29-finIdeleAbs_adeleNorm.md#frag-639d229b)
 
 **Used by:**
+- [`v_localNorm`](31-v_localNorm.md#frag-cde13c0c)
 - [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-145e1124) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`invHeckeIsogeny_mem_GUPlus`](../../../Shimura/HeckeTower/Model.lean/19-invHeckeIsogeny_mem_GUPlus.md#frag-23391fa4) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`v_localNorm`](31-v_localNorm.md#frag-cde13c0c)
 <!-- /frag:links -->
 
 <a id="frag-a68f5a2b"></a>
 ## 1 · `norm_localNorm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c1da6aff3aeb noted=c1da6aff3aeb -->

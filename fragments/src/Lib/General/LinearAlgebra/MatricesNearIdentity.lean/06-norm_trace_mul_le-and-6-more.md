@@ -47,25 +47,25 @@ content_hash: 28b78729c5c8
 - [`frobenius_norm_sq_eq_sum`](04-frobenius_norm_sq_eq_sum.md#frag-7f1c8ebc)
 
 **Used by:**
-- [`IsExpansion.mul`](../../../../New/Appendix/DiscreteSeries/MinorSecondOrder.lean/08-IsExpansion.mul.md#frag-148c5570) · `src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`
+- [`norm_trace_inv_one_add_smul_mul_sub_le`](../../../../New/Appendix/DiscreteSeries/MinorSecondOrder.lean/03-norm_trace_inv_one_add_smul_mul_sub_le.md#frag-f061d8dc) · `src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`
 - [`isExpansion_exp`](../../../../New/Appendix/DiscreteSeries/MinorSecondOrder.lean/07-isExpansion_exp.md#frag-7625995b) · `src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`
+- [`IsExpansion.mul`](../../../../New/Appendix/DiscreteSeries/MinorSecondOrder.lean/08-IsExpansion.mul.md#frag-148c5570) · `src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`
 - [`IsExpansion.exists_det_one_add_mul_eq_exp`](../../../../New/Appendix/DiscreteSeries/MinorSecondOrder.lean/09-IsExpansion.exists_det_one_add_mul_eq_exp.md#frag-97f51bb8) · `src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`
 - [`norm_crossTrace_sub_le`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/18-norm_crossTrace_sub_le.md#frag-cc67d0ce) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`norm_trace_inv_one_add_smul_mul_sub_le`](../../../../New/Appendix/DiscreteSeries/MinorSecondOrder.lean/03-norm_trace_inv_one_add_smul_mul_sub_le.md#frag-f061d8dc) · `src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`
-- [`norm_sub_one_le_norm_mul_self_sub_one`](../../../../New/Appendix/DiscreteSeries/Localization.lean/08-norm_sub_one_le_norm_mul_self_sub_one.md#frag-06565bbf) · `src/New/Appendix/DiscreteSeries/Localization.lean`
 - [`gapWeightedNormSq_neg_paramAddRho_le`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/12-gapWeightedNormSq_neg_paramAddRho_le.md#frag-3b60714e) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
-- [`norm_lie_sq_of_unitary`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/04-norm_lie_sq_of_unitary.md#frag-5fdad3cf) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
+- [`norm_sub_one_le_norm_mul_self_sub_one`](../../../../New/Appendix/DiscreteSeries/Localization.lean/08-norm_sub_one_le_norm_mul_self_sub_one.md#frag-06565bbf) · `src/New/Appendix/DiscreteSeries/Localization.lean`
 - [`one_add_norm_sq_le_norm_det_one_add`](../../../../New/Appendix/DiscreteSeries/Localization.lean/28-one_add_norm_sq_le_norm_det_one_add.md#frag-c962812f) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`norm_lie_sq_of_unitary`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/04-norm_lie_sq_of_unitary.md#frag-5fdad3cf) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
 - [`norm_principalMinor_sq_le_exp`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/05-norm_principalMinor_sq_le_exp.md#frag-d8948749) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`norm_signMatrix_mul`](../../../../New/Appendix/DiscreteSeries/Localization.lean/06-conjTranspose_signMatrix-and-2-more.md#frag-a0e9103d) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`norm_conj_sub_eq`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/12-norm_conj_sub_eq.md#frag-a51f7d1f) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`norm_noncompactPart_mul_of_mem_blockDiagAlg`](../../../../New/Appendix/DiscreteSeries/Localization.lean/26-norm_noncompactPart_mul_of_mem_blockDiagAlg.md#frag-b0370069) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`norm_sub_crossPart_le`](../../../../New/Appendix/DiscreteSeries/MinorSecondOrder.lean/25-norm_sub_crossPart_le.md#frag-b441a9e4) · `src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`
 - [`norm_proj_mul_le`](24-norm_proj_mul_le.md#frag-c19bfc13)
+- [`norm_signMatrix_mul`](../../../../New/Appendix/DiscreteSeries/Localization.lean/06-conjTranspose_signMatrix-and-2-more.md#frag-a0e9103d) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`norm_noncompactPart_mul_of_mem_blockDiagAlg`](../../../../New/Appendix/DiscreteSeries/Localization.lean/26-norm_noncompactPart_mul_of_mem_blockDiagAlg.md#frag-b0370069) · `src/New/Appendix/DiscreteSeries/Localization.lean`
 - [`norm_crossPart`](../../../../New/Appendix/DiscreteSeries/MinorSecondOrder.lean/24-norm_crossPart.md#frag-f3deae39) · `src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`
+- [`norm_sub_crossPart_le`](../../../../New/Appendix/DiscreteSeries/MinorSecondOrder.lean/25-norm_sub_crossPart_le.md#frag-b441a9e4) · `src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`
+- [`norm_conj_sub_eq`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/12-norm_conj_sub_eq.md#frag-a51f7d1f) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
+- [`det_one_add_smul_ne_zero`](09-det_one_add_smul_ne_zero-and-2-more.md#frag-e1f1d3fa)
 - [`norm_logOneAdd_le`](23-norm_logOneAdd_le.md#frag-84aaaae3)
 - [`hasSum_trace_geom`](../../../../New/Appendix/DiscreteSeries/Localization.lean/14-hasSum_trace_geom.md#frag-a4eb9957) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`det_one_add_smul_ne_zero`](09-det_one_add_smul_ne_zero-and-2-more.md#frag-e1f1d3fa)
 - [`norm_inv_one_add_sub_one_le`](07-norm_inv_one_add_sub_one_le.md#frag-b8f02bbf)
 <!-- /frag:links -->
 

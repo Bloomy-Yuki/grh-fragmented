@@ -54,7 +54,7 @@ content_hash: 0df306c62ef1
 ## 1 · `agreesWithStringMap_out_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b6c3ffddcd9f noted=b6c3ffddcd9f -->

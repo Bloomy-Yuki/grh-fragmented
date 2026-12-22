@@ -43,17 +43,17 @@ content_hash: 3cd9e63b56e2
 - [`heisenbergElem_mem_floorUnipotent`](04-heisenbergElem_mem_floorUnipotent.md#frag-5dc6d5af)
 
 **Used by:**
-- [`parseval_heisenbergMeasure_le`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/11-parseval_heisenbergMeasure_le.md#frag-0a897108) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
-- [`Gauge.exists_centre_of_isNear`](../../../../New/Spanning/Frames/OneFrame.lean/19-Gauge.exists_centre_of_isNear.md#frag-4479ffd5) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`exists_floorGroup_mul_unipotentBelow`](12-exists_floorGroup_mul_unipotentBelow.md#frag-5c21a194)
 - [`partialGroupMeasure_mconv_dirac`](../../../../New/Spanning/Frames/Levels.lean/23-partialGroupMeasure_mconv_dirac.md#frag-f27829a1) · `src/New/Spanning/Frames/Levels.lean`
+- [`Gauge.exists_centre_of_isNear`](../../../../New/Spanning/Frames/OneFrame.lean/19-Gauge.exists_centre_of_isNear.md#frag-4479ffd5) · `src/New/Spanning/Frames/OneFrame.lean`
+- [`parseval_heisenbergMeasure_le`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/11-parseval_heisenbergMeasure_le.md#frag-0a897108) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 <!-- /frag:links -->
 
 <a id="frag-bf3edb41"></a>
 ## 1 · `exists_floorGroup_mul_floorUnipotent` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=51743078f9ac noted=51743078f9ac -->

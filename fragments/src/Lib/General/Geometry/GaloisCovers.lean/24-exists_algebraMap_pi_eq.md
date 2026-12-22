@@ -45,7 +45,7 @@ content_hash: 677a15dd43b4
 ## 1 · `exists_algebraMap_pi_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cda351c326ec noted=cda351c326ec -->

@@ -49,17 +49,17 @@ content_hash: 691bd8068100
 
 **Used by:**
 - [`residueRep`](26-residueRep.md#frag-04509f30)
+- [`residueRep_apply_coe`](27-residueRep_apply_coe.md#frag-8ad83edf)
 - [`mem_formsOfLevel_empty_iff_residueRep_fixed`](28-mem_formsOfLevel_empty_iff_residueRep_fixed.md#frag-54d628f2)
 - [`residueRep_mulSingle`](30-residueRep_mulSingle.md#frag-739f0a0d)
 - [`exists_higman_operator`](35-exists_higman_operator.md#frag-7d6a86e9)
-- [`residueRep_apply_coe`](27-residueRep_apply_coe.md#frag-8ad83edf)
 <!-- /frag:links -->
 
 <a id="frag-2f52d0cc"></a>
 ## 1 · `reindexResidueGL` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0719b59a5641 noted=0719b59a5641 -->

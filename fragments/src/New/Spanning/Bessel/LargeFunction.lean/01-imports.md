@@ -35,16 +35,18 @@ content_hash: c97e9d666bed
 <!-- frag:links -->
 **Source:** [`src/New/Spanning/Bessel/LargeFunction.lean` L2–51](../../../../../../src/New/Spanning/Bessel/LargeFunction.lean#L2-L51) · **File overview:** [LargeFunction.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/DiscreteSeries/Bessel/SchurBound.lean`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/README.md)
+- [`src/New/Appendix/DiscreteSeries/PositionGroup.lean`](../../../Appendix/DiscreteSeries/PositionGroup.lean/README.md)
+- [`src/New/Spanning/Bessel/Average.lean`](../Average.lean/README.md)
+- [`src/New/Spanning/Bessel/Basic.lean`](../Basic.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-6247d55e"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7a46191e8dbb noted=7a46191e8dbb -->
@@ -58,10 +60,7 @@ import New.Spanning.Bessel.Basic
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-83b9d759"></a>

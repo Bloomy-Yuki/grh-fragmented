@@ -44,15 +44,15 @@ content_hash: 0ceecbadd6a4
 - [`alternant`](06-alternant-and-1-more.md#frag-c5a3ed4e)
 
 **Used by:**
-- [`torusEval_rootProd_eq_prod_vandermonde`](34-torusEval_rootProd_eq_prod_vandermonde.md#frag-47bbae36)
 - [`torusEval_rootProd_noncompact`](22-torusEval_rootProd_noncompact.md#frag-902d51bd)
+- [`torusEval_rootProd_eq_prod_vandermonde`](34-torusEval_rootProd_eq_prod_vandermonde.md#frag-47bbae36)
 - [`New.weyl_dimension_formula`](42-New.weyl_dimension_formula.md#frag-d84c5278)
-- [`neg_one_pow_mul_sum_integral_dsKernel`](../FormalDegree.lean/24-neg_one_pow_mul_sum_integral_dsKernel.md#frag-3527dbc6) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
 - [`integrable_dsCoeff_conj`](../FormalDegree.lean/23-integrable_dsCoeff_conj.md#frag-38b968e3) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`neg_one_pow_mul_sum_integral_dsKernel`](../FormalDegree.lean/24-neg_one_pow_mul_sum_integral_dsKernel.md#frag-3527dbc6) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`coeff_top_of_isConeSeriesMultiple`](../FormalDegree.lean/05-coeff_top_of_isConeSeriesMultiple.md#frag-94f38a42) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`coeff_mul_alternant_of_level_le`](../FormalDegree.lean/10-coeff_mul_alternant_of_level_le.md#frag-4f8bf443) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
 - [`coeff_alternant_self`](../FormalDegree.lean/11-coeff_alternant_self.md#frag-18d3238b) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
 - [`alternant_coeff_of_isKDominant`](24-alternant_coeff_of_isKDominant.md#frag-3a042a1e)
-- [`coeff_mul_alternant_of_level_le`](../FormalDegree.lean/10-coeff_mul_alternant_of_level_le.md#frag-4f8bf443) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
-- [`coeff_top_of_isConeSeriesMultiple`](../FormalDegree.lean/05-coeff_top_of_isConeSeriesMultiple.md#frag-94f38a42) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
 <!-- /frag:links -->
 
 <a id="frag-d25f7176"></a>

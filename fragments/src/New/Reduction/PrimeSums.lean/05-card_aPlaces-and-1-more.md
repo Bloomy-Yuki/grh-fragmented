@@ -45,9 +45,9 @@ $$f=\#\Phi_a\cdot\varphi(q_0).$$
 - [`numInfPlaces_E`](../Data/FieldsAndPlaces.lean/24-expand_towerDeg_cyclotomic-and-1-more.md#frag-e62dd53a) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`le_mainAmount`](19-le_mainAmount.md#frag-09d6500e)
-- [`directionAmount_mem_Icc`](18-directionAmount_mem_Icc.md#frag-34c13525)
 - [`Data.primeRemainder_le`](../OneSidedBound.lean/02-Data.primeRemainder_le.md#frag-bf102b94) · `src/New/Reduction/OneSidedBound.lean`
+- [`directionAmount_mem_Icc`](18-directionAmount_mem_Icc.md#frag-34c13525)
+- [`le_mainAmount`](19-le_mainAmount.md#frag-09d6500e)
 - [`card_aPlaces_mul_mainPrimeSum`](11-card_aPlaces_mul_mainPrimeSum.md#frag-2d661e99)
 <!-- /frag:links -->
 

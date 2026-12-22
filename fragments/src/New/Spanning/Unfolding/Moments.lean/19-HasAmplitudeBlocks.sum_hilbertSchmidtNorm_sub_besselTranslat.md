@@ -49,15 +49,15 @@ content_hash: "633753e25834"
 - [`secondMoment_compl_besselS_le`](../SquareExpansion.lean/37-secondMoment_compl_besselS_le.md#frag-a505cad1) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 
 **Used by:**
-- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sum_smul_sub_besselTranslate_sq_le`](25-HasAmplitudeBlocks.hilbertSchmidtNorm_sum_smul_sub_besselTra.md#frag-715077b0)
 - [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le`](21-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le.md#frag-a7077044)
+- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sum_smul_sub_besselTranslate_sq_le`](25-HasAmplitudeBlocks.hilbertSchmidtNorm_sum_smul_sub_besselTra.md#frag-715077b0)
 <!-- /frag:links -->
 
 <a id="frag-80be0429"></a>
 ## 1 · `HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sub_besselTranslate_sq_le` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d4c86ac0228e noted=d4c86ac0228e -->

@@ -59,7 +59,7 @@
 | 47 | [`IsPointSum.map_eq_pointClass`](47-IsPointSum.map_eq_pointClass.md) | lemma | 1073–1078 | — | — | ⬜ | *not described yet* |
 | 48 | [`IsPointSum.map_eq_sum_pointClass`](48-IsPointSum.map_eq_sum_pointClass.md) | lemma | 1081–1146 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DepthVanishing.lean](../DepthVanishing.lean/README.md) · [CongruenceSubgroups.lean](../../../General/Groups/CongruenceSubgroups.lean/README.md) · [ExtCocycles.lean](../../../PadicComparison/HodgeTate/ExtCocycles.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Hodge/DepthVanishing.lean`](../DepthVanishing.lean/README.md) · [`src/Lib/General/Groups/CongruenceSubgroups.lean`](../../../General/Groups/CongruenceSubgroups.lean/README.md) · [`src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/README.md)
 
-**Used by files:** [DiagonalClass.lean](../DiagonalClass.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/Hodge/DiagonalClass.lean`](../DiagonalClass.lean/README.md)
 <!-- /frag:index -->

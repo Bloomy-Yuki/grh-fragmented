@@ -45,8 +45,8 @@ content_hash: 77ddd38988dc
 - [`finite_relations`](../Relations.lean/08-finite_relations.md#frag-7f6df0ff) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
 
 **Used by:**
-- [`exists_pow_le_card_reductions`](17-exists_pow_le_card_reductions.md#frag-0a7abb6b)
 - [`pow_le_card_reductions_mul`](05-pow_le_card_reductions_mul.md#frag-571a85d7)
+- [`exists_pow_le_card_reductions`](17-exists_pow_le_card_reductions.md#frag-0a7abb6b)
 <!-- /frag:links -->
 
 <a id="frag-1f6e0647"></a>

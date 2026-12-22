@@ -44,9 +44,9 @@ content_hash: 961e3612c091
 
 **Used by:**
 - [`OrthogonalSum.norm_tmul`](27-OrthogonalSum.norm_tmul.md#frag-a01432c6)
-- [`Rep.integrated_tmul`](29-Rep.integrated_tmul.md#frag-8af9624b)
 - [`OrthogonalSum.modelInner_tmul`](26-OrthogonalSum.modelInner_tmul.md#frag-cf4bfb8f)
 - [`OrthogonalSum.weilRep_tmul`](28-OrthogonalSum.weilRep_tmul.md#frag-de411b70)
+- [`Rep.integrated_tmul`](29-Rep.integrated_tmul.md#frag-8af9624b)
 <!-- /frag:links -->
 
 <a id="frag-65534f6b"></a>

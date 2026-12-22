@@ -52,7 +52,7 @@ content_hash: ce1fa263567f
 ## 1 · `Shape.besselGraphMeasure_isMulLeftInvariant` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aa4613d2a8bb noted=aa4613d2a8bb -->

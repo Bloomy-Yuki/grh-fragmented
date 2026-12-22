@@ -43,7 +43,7 @@
 | 31 | [`IsPotentiallyCrystalline.exists_coboundary_eq_smul`](31-IsPotentiallyCrystalline.exists_coboundary_eq_smul.md) | lemma | 849–884 | — | — | ⬜ | *not described yet* |
 | 32 | [`crysCocycles.apply_eq_zero_of_cyclotomicGp`](32-crysCocycles.apply_eq_zero_of_cyclotomicGp.md) | lemma | 887–949 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FixedRatios.lean](../Crystalline/FixedRatios.lean/README.md) · [HodgeTateJumps.lean](../Crystalline/HodgeTateJumps.lean/README.md)
+**Uses files:** [`src/Lib/PadicHodge/Crystalline/FixedRatios.lean`](../Crystalline/FixedRatios.lean/README.md) · [`src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`](../Crystalline/HodgeTateJumps.lean/README.md)
 
-**Used by files:** [CrystallineDuality.lean](../../ClassField/LocalDuality/CrystallineDuality.lean/README.md) · [TateTwistCocycles.lean](../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`](../../ClassField/LocalDuality/CrystallineDuality.lean/README.md) · [`src/New/Congruences/FirstOrder/TateTwistCocycles.lean`](../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/README.md)
 <!-- /frag:index -->

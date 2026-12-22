@@ -47,8 +47,8 @@ content_hash: 84f9502eaa12
 
 **Used by:**
 - [`Devissage.allBijective_of_allBijective_sigma_reprBy`](../../../Cohomology/LerayHirsch.lean/15-Devissage.allBijective_of_allBijective_sigma_reprBy.md#frag-16908525) · `src/Lib/Cohomology/LerayHirsch.lean`
-- [`H.pi_bijective`](31-H.pi_bijective.md#frag-2baf8791)
 - [`exists_isTensorClass`](../../../Cohomology/TorsionTheories.lean/06-exists_isTensorClass.md#frag-47e6210b) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`H.pi_bijective`](31-H.pi_bijective.md#frag-2baf8791)
 <!-- /frag:links -->
 
 <a id="frag-87dae775"></a>

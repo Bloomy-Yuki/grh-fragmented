@@ -49,7 +49,7 @@ content_hash: 0032befdca86
 ## 1 · `eq_of_prod_ringHom_pow_apply_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52a5122b7ab2 noted=52a5122b7ab2 -->

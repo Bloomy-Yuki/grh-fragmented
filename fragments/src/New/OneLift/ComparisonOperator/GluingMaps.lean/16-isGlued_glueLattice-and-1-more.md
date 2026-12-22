@@ -42,8 +42,8 @@ content_hash: 69c7132f2ba6
 - [`isGlued_splittingV_of_isGlued`](15-isGlued_splittingV_of_isGlued.md#frag-e83f23b6)
 
 **Used by:**
-- [`glue_mem_integralForms`](33-glue_mem_integralForms.md#frag-c04cf265)
 - [`conj_normalizedDescent_glue`](29-conj_normalizedDescent_glue.md#frag-dd13aa6a)
+- [`glue_mem_integralForms`](33-glue_mem_integralForms.md#frag-c04cf265)
 <!-- /frag:links -->
 
 <a id="frag-feb54f76"></a>

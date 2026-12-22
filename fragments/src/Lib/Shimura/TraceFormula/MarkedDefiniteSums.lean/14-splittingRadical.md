@@ -40,26 +40,26 @@ content_hash: 80d11b9d64fd
 - [`isIdempotentElem_splittingIdempotent`](11-isIdempotentElem_splittingIdempotent.md#frag-ab168a82)
 
 **Used by:**
-- [`tripleBlock_mul_conjAtSplit`](28-tripleBlock_mul_conjAtSplit.md#frag-04ba2e96)
-- [`mem_tripleBlock`](26-mem_tripleBlock.md#frag-177bab76)
-- [`range_splittingRadical_conj_self`](18-range_splittingRadical_conj_self.md#frag-25ec9081)
-- [`exists_splittingRadical_conj`](17-exists_splittingRadical_conj.md#frag-29f8a505)
-- [`finite_tripleBlock_inter_support`](40-finite_tripleBlock_inter_support.md#frag-3d9acfa7)
-- [`blockPoint_eq_iff`](39-tripleBlock_eq_range_blockPoint-and-1-more.md#frag-3ff9f6e1)
 - [`mem_range_splittingRadical_conj`](15-mem_range_splittingRadical_conj.md#frag-431b9fa7)
 - [`splittingRadical_aeval_conj`](16-splittingRadical_aeval_conj.md#frag-4631965d)
-- [`finsum_tripleBlock_eq_zero`](41-finsum_tripleBlock_eq_zero.md#frag-632a22b4)
-- [`tripleBlock_mul_of_mem`](27-tripleBlock_mul_of_mem.md#frag-a7d90acc)
-- [`blockPoint`](38-blockPoint.md#frag-cbb358cd)
-- [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8)
+- [`exists_splittingRadical_conj`](17-exists_splittingRadical_conj.md#frag-8cc87804)
+- [`range_splittingRadical_conj_self`](18-range_splittingRadical_conj_self.md#frag-25ec9081)
 - [`IsCuspidalType.exists_mem_range_splittingRadical`](19-IsCuspidalType.exists_mem_range_splittingRadical.md#frag-ec1a31b8)
+- [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8)
+- [`mem_tripleBlock`](26-mem_tripleBlock.md#frag-177bab76)
+- [`tripleBlock_mul_of_mem`](27-tripleBlock_mul_of_mem.md#frag-a7d90acc)
+- [`tripleBlock_mul_conjAtSplit`](28-tripleBlock_mul_conjAtSplit.md#frag-04ba2e96)
+- [`blockPoint`](38-blockPoint.md#frag-cbb358cd)
+- [`blockPoint_eq_iff`](39-tripleBlock_eq_range_blockPoint-and-1-more.md#frag-3ff9f6e1)
+- [`finite_tripleBlock_inter_support`](40-finite_tripleBlock_inter_support.md#frag-3d9acfa7)
+- [`finsum_tripleBlock_eq_zero`](41-finsum_tripleBlock_eq_zero.md#frag-632a22b4)
 <!-- /frag:links -->
 
 <a id="frag-38779848"></a>
 ## 1 · `splittingRadical` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c476a5170528 noted=c476a5170528 -->

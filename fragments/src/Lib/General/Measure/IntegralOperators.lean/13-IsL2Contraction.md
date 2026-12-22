@@ -39,20 +39,20 @@ content_hash: dd8e61966072
 
 **Used by:**
 - [`IsL2Contraction.prod`](14-IsL2Contraction.prod.md#frag-448c9c55)
-- [`New.BesselSystem.IsOpenCellBound`](../../../../New/Spanning/Bessel/OpenCellBound.lean/20-New.BesselSystem.IsOpenCellBound.md#frag-5e02cb0f) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`New.isL2Contraction_of_columns`](../../../../New/Spanning/Bessel/OpenCellBound.lean/13-New.isL2Contraction_of_columns.md#frag-731a820c) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`IsL2Contraction.pi`](17-IsL2Contraction.pi.md#frag-773effcf)
-- [`New.BesselSystem.isL2Contraction_gramSection`](../../../../New/Spanning/Bessel/OpenCellBound.lean/15-New.BesselSystem.isL2Contraction_gramSection.md#frag-997d4a4f) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 - [`IsL2Contraction.of_comp_equiv`](15-IsL2Contraction.of_comp_equiv.md#frag-9e184d35)
-- [`New.BesselSystem.IsKernelBound`](../../../../New/Spanning/Bessel/OpenCellBound.lean/21-New.BesselSystem.IsKernelBound.md#frag-bf5b74c9) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 - [`IsL2Contraction.pi_fin`](16-IsL2Contraction.pi_fin.md#frag-ed48140f)
+- [`IsL2Contraction.pi`](17-IsL2Contraction.pi.md#frag-773effcf)
+- [`New.isL2Contraction_of_columns`](../../../../New/Spanning/Bessel/OpenCellBound.lean/13-New.isL2Contraction_of_columns.md#frag-731a820c) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`New.BesselSystem.isL2Contraction_gramSection`](../../../../New/Spanning/Bessel/OpenCellBound.lean/15-New.BesselSystem.isL2Contraction_gramSection.md#frag-997d4a4f) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`New.BesselSystem.IsOpenCellBound`](../../../../New/Spanning/Bessel/OpenCellBound.lean/20-New.BesselSystem.IsOpenCellBound.md#frag-5e02cb0f) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`New.BesselSystem.IsKernelBound`](../../../../New/Spanning/Bessel/OpenCellBound.lean/21-New.BesselSystem.IsKernelBound.md#frag-bf5b74c9) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-44dc5cc8"></a>
 ## 1 · `IsL2Contraction` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=910d0d8436e6 noted=910d0d8436e6 -->

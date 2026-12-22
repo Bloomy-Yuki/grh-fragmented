@@ -45,8 +45,8 @@ content_hash: 8b4e490fb7d8
 - [`H0_ext`](05-H0_ext.md#frag-108ec4b9)
 
 **Used by:**
-- [`exists_isSectionLift_coordSection`](11-exists_isSectionLift_coordSection.md#frag-79b1415b)
 - [`exists_isSectionLift`](09-exists_isSectionLift.md#frag-9a36d89e)
+- [`exists_isSectionLift_coordSection`](11-exists_isSectionLift_coordSection.md#frag-79b1415b)
 <!-- /frag:links -->
 
 <a id="frag-12eabcc8"></a>

@@ -40,11 +40,11 @@ content_hash: ad63bab544e2
 - [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`quasiReflection_mulVec`](05-quasiReflection_mulVec.md#frag-18ac9ce7)
 - [`exists_contDiff_carrying_isotropic`](../SmoothWitt.lean/03-exists_contDiff_carrying_isotropic.md#frag-3e41a727) · `src/Lib/Adelic/Witt/SmoothWitt.lean`
+- [`quasiReflection_mulVec`](05-quasiReflection_mulVec.md#frag-18ac9ce7)
 - [`exists_quasiReflection_mulVec_eq`](11-exists_quasiReflection_mulVec_eq.md#frag-427f2e38)
-- [`New.Exchange.exists_torus_mul_quasiReflection_fixes`](../../../SiegelWeil/Formula/StrongApproximation.lean/02-New.Exchange.exists_torus_mul_quasiReflection_fixes.md#frag-7c85c5d0) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
-- [`witt_of_quasiReflection_mem`](12-witt_of_quasiReflection_mem.md#frag-c6ddcb08)
+- [`witt_of_quasiReflection_mem`](12-witt_of_quasiReflection_mem.md#frag-fd074340)
+- [`New.Exchange.exists_torus_mul_quasiReflection_fixes`](../../../SiegelWeil/Formula/StrongApproximation.lean/02-New.Exchange.exists_torus_mul_quasiReflection_fixes.md#frag-febce35a) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
 - [`New.Exchange.exists_torus_mul_rational_fixes`](../../../SiegelWeil/Formula/StrongApproximation.lean/03-New.Exchange.exists_torus_mul_rational_fixes.md#frag-d58c81f7) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: ad63bab544e2
 ## 1 · `quasiReflection` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a91270017b87 noted=a91270017b87 -->

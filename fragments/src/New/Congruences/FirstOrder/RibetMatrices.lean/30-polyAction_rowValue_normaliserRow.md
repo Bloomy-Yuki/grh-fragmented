@@ -51,7 +51,7 @@ content_hash: 43f3a8166a1b
 ## 1 · `polyAction_rowValue_normaliserRow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=02fc55da2375 noted=02fc55da2375 -->

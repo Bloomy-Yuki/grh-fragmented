@@ -49,7 +49,7 @@ content_hash: 17c1296bd3e0
 ## 1 · `placePerm_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=16e235480135 noted=16e235480135 -->

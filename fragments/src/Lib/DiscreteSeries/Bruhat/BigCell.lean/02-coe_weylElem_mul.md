@@ -41,17 +41,17 @@ content_hash: aae63ce38858
 - [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`Filling.link_weylElem_mul_eq_iff`](../../../../New/Spanning/Unfolding/Link.lean/16-Filling.link_weylElem_mul_eq_iff.md#frag-27b3594b) · `src/New/Spanning/Unfolding/Link.lean`
 - [`frameGram_weylElem_mul`](03-frameGram_weylElem_mul.md#frag-50faa351)
-- [`Filling.mem_link_weylElem_mul_iff`](../../../../New/Spanning/Unfolding/Link.lean/15-Filling.mem_link_weylElem_mul_iff.md#frag-7d16d608) · `src/New/Spanning/Unfolding/Link.lean`
 - [`big_cell_column_eq`](13-big_cell_column_eq.md#frag-ebb04ae2)
+- [`Filling.mem_link_weylElem_mul_iff`](../../../../New/Spanning/Unfolding/Link.lean/15-Filling.mem_link_weylElem_mul_iff.md#frag-7d16d608) · `src/New/Spanning/Unfolding/Link.lean`
+- [`Filling.link_weylElem_mul_eq_iff`](../../../../New/Spanning/Unfolding/Link.lean/16-Filling.link_weylElem_mul_eq_iff.md#frag-27b3594b) · `src/New/Spanning/Unfolding/Link.lean`
 <!-- /frag:links -->
 
 <a id="frag-54a59eb3"></a>
 ## 1 · `coe_weylElem_mul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=df59557c5cde noted=df59557c5cde -->

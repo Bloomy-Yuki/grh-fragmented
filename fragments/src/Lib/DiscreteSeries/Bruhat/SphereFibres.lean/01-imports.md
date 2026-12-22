@@ -35,16 +35,16 @@ content_hash: bf31a0feb722
 <!-- frag:links -->
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/SphereFibres.lean` L2–27](../../../../../../src/Lib/DiscreteSeries/Bruhat/SphereFibres.lean#L2-L27) · **File overview:** [SphereFibres.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`](../ComplexPlace.lean/README.md)
+- [`src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`](../QuadricBlocks.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-d57e9a82"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c39be41ad16b noted=c39be41ad16b -->
@@ -57,10 +57,7 @@ import Mathlib.Probability.Kernel.WithDensity
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-5d1be094"></a>

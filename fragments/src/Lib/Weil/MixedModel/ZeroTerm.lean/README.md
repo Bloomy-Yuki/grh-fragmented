@@ -39,7 +39,7 @@
 | 27 | [`IsAdapted.slice_omega_vacElem`](27-IsAdapted.slice_omega_vacElem.md) | lemma | 813–830 | — | — | ⬜ | *not described yet* |
 | 28 | [`IsAdapted.slice_omega_eq_integral`](28-IsAdapted.slice_omega_eq_integral.md) | lemma | 833–872 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MaximalCompactMinors.lean](../../../DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/README.md) · [NamedData.lean](../NamedData.lean/README.md) · [RealTheta.lean](../RealTheta.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`](../../../DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/README.md) · [`src/Lib/Weil/MixedModel/NamedData.lean`](../NamedData.lean/README.md) · [`src/Lib/Weil/MixedModel/RealTheta.lean`](../RealTheta.lean/README.md)
 
-**Used by files:** [CentreCoefficients.lean](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/README.md) · [ThetaInvariance.lean](../ThetaInvariance.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/README.md) · [`src/Lib/Weil/MixedModel/ThetaInvariance.lean`](../ThetaInvariance.lean/README.md)
 <!-- /frag:index -->

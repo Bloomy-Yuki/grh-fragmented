@@ -40,19 +40,19 @@ content_hash: 02b760f1297b
 - [`conjLoc`](38-conjLoc.md#frag-9d6f7cc7)
 
 **Used by:**
-- [`DividedLattice.exists_reducedInverse_eq`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/19-DividedLattice.exists_reducedInverse_eq.md#frag-0144ab0c) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
-- [`lineFinFactor_congr`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/11-lineFinFactor_congr.md#frag-39a068a7) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
 - [`instance : StarRing (LocProd S)`](../SemilocalProducts.lean/20-instance-StarRing-LocProd-S.md#frag-5627e9ea) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
-- [`homSlice_localDatum_stdColDatum`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/12-homSlice_localDatum_stdColDatum.md#frag-5af3d834) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`v_star_alpha_apply`](../../../../New/Derivatives/Field/WeilData.lean/18-v_star_alpha_apply.md#frag-ba02868a) · `src/New/Derivatives/Field/WeilData.lean`
 - [`SiegelWeil.vacuumCoeff_eq_spaceChar`](../../../SiegelWeil/RallisInner/SharpData.lean/25-SiegelWeil.vacuumCoeff_eq_spaceChar.md#frag-dd32d511) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`lineFinFactor_congr`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/11-lineFinFactor_congr.md#frag-39a068a7) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
+- [`v_star_alpha_apply`](../../../../New/Derivatives/Field/WeilData.lean/18-v_star_alpha_apply.md#frag-ba02868a) · `src/New/Derivatives/Field/WeilData.lean`
+- [`homSlice_localDatum_stdColDatum`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/12-homSlice_localDatum_stdColDatum.md#frag-5af3d834) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`DividedLattice.exists_reducedInverse_eq`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/19-DividedLattice.exists_reducedInverse_eq.md#frag-0144ab0c) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-11b6f813"></a>
 ## 1 · `finAdele_star_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=03453da6ebfa noted=03453da6ebfa -->

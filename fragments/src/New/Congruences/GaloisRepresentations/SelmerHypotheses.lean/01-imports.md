@@ -39,15 +39,18 @@ content_hash: c39cd5d51d6e
 - [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`](../../../../Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean/README.md)
+- [`src/Lib/GaloisRep/Main/DivisibleSelmerModules.lean`](../../../../Lib/GaloisRep/Main/DivisibleSelmerModules.lean/README.md)
+- [`src/New/Congruences/LocalLoss/Basic.lean`](../../LocalLoss/Basic.lean/README.md)
+- [`src/New/OneLift/TestedForms.lean`](../../../OneLift/TestedForms.lean/README.md)
+- [`src/New/UpperBound/Objects/Rows.lean`](../../../UpperBound/Objects/Rows.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-1c23204c"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7d8911b64a3c noted=7d8911b64a3c -->
@@ -62,10 +65,7 @@ import New.UpperBound.Objects.Rows
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-f3680c4b"></a>

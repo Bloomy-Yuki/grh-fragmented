@@ -45,7 +45,7 @@ content_hash: a233d08dda89
 ## 1 · `IsDenseFamily.surjective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e2b5983a0380 noted=e2b5983a0380 -->

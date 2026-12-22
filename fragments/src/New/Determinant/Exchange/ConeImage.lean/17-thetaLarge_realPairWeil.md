@@ -61,7 +61,7 @@ content_hash: 6e29881def9a
 ## 1 · `thetaLarge_realPairWeil` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db1f6d10d76c noted=db1f6d10d76c -->

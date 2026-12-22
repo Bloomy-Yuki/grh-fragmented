@@ -43,8 +43,8 @@ $$p\ \text{prime},\qquad p\equiv1 \pmod{q_2^2},\qquad b^{10}\le p\le b^{11}.$$
 
 **Used by:**
 - [`Parameters.IsPrincipalLevelPrime.mul_mem_Icc`](11-Parameters.IsPrincipalLevelPrime.mul_mem_Icc.md#frag-1cab378e)
+- [`Parameters.exists_prime_pair_norm`](12-Parameters.exists_prime_pair_norm.md#frag-dd494e18)
 - [`Parameters.IsLargeScale.exists_isAdmissibleData`](33-Parameters.IsLargeScale.exists_isAdmissibleData.md#frag-2510d2eb)
-- [`Parameters.exists_prime_pair_norm`](12-Parameters.exists_prime_pair_norm.md#frag-ca083e9b)
 <!-- /frag:links -->
 
 <a id="frag-8d25c12a"></a>

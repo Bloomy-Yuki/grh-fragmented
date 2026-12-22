@@ -39,17 +39,17 @@ content_hash: 365619ffc321
 - [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 
 **Used by:**
-- [`FourierSqNormLe.map`](09-FourierSqNormLe.map.md#frag-247f73a9)
-- [`fourierSqNormLe_floorQuadricMeasure`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/05-fourierSqNormLe_floorQuadricMeasure.md#frag-6b3e9671) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [`FourierSqNormLe.mono`](08-FourierSqNormLe.mono.md#frag-94a5abc0)
+- [`FourierSqNormLe.map`](09-FourierSqNormLe.map.md#frag-247f73a9)
 - [`IsSolvedIn.fourierSqNormLe`](24-IsSolvedIn.fourierSqNormLe.md#frag-ce1e77fd)
+- [`fourierSqNormLe_floorQuadricMeasure`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/05-fourierSqNormLe_floorQuadricMeasure.md#frag-6b3e9671) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 <!-- /frag:links -->
 
 <a id="frag-e0aa6c91"></a>
 ## 1 · `FourierSqNormLe` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=81a982e43488 noted=81a982e43488 -->

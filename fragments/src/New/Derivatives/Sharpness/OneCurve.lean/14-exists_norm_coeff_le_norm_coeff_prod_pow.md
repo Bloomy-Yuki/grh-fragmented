@@ -53,7 +53,7 @@ content_hash: 292a9815165e
 ## 1 · `exists_norm_coeff_le_norm_coeff_prod_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d06ce943b187 noted=d06ce943b187 -->

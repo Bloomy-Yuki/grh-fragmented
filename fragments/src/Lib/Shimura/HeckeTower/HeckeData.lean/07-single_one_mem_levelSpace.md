@@ -39,16 +39,16 @@ content_hash: 0adbe37f7c3f
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
-- [`heckeAlgebra.heckeCosetFn_conj`](../../Transfer/MarkedPairs.lean/09-heckeAlgebra.heckeCosetFn_conj.md#frag-7846fa9f) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
 - [`Model.exists_isHeckeAction`](../Model.lean/29-Model.exists_isHeckeAction.md#frag-8b22be5f) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`heckeCosetFn_conjAtSplit_mul`](../../TraceFormula/MarkedDefiniteSums.lean/34-heckeCosetFn_conjAtSplit_mul.md#frag-b2b5476a) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`heckeAlgebra.heckeCosetFn_conj`](../../Transfer/MarkedPairs.lean/09-heckeAlgebra.heckeCosetFn_conj.md#frag-7846fa9f) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
 <!-- /frag:links -->
 
 <a id="frag-5f9a54e6"></a>
 ## 1 · `single_one_mem_levelSpace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f30ae674523f noted=f30ae674523f -->

@@ -48,7 +48,7 @@ content_hash: 67d0df217fad
 ## 1 · `frameLength_mkAdelicGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e49b197af4cf noted=e49b197af4cf -->

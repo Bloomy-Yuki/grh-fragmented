@@ -55,8 +55,8 @@ content_hash: 57361bc87172
 
 **Used by:**
 - [`_root_.New.LeGramFibre.mconv_embedH_le`](../../Bessel/FrameFibre.lean/04-_root_.New.LeGramFibre.mconv_embedH_le.md#frag-b19b17f9) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
-- [`LeGramFibre.append_vector`](13-LeGramFibre.append_vector.md#frag-e180a52f)
 - [`_root_.New.LeGramFibre.mconv_fixerHaar_le`](../../Bessel/FrameFibre.lean/11-_root_.New.LeGramFibre.mconv_fixerHaar_le.md#frag-fae566d1) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
+- [`LeGramFibre.append_vector`](13-LeGramFibre.append_vector.md#frag-e180a52f)
 <!-- /frag:links -->
 
 <a id="frag-00c932b2"></a>

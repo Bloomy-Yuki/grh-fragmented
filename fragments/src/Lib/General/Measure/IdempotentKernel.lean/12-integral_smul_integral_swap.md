@@ -47,7 +47,7 @@ content_hash: 02fe43108f90
 ## 1 · `integral_smul_integral_swap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cac04a718aad noted=cac04a718aad -->

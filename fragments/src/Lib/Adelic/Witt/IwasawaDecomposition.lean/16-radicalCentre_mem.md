@@ -51,7 +51,7 @@ content_hash: cac9afb60539
 ## 1 · `radicalCentre_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3b4642ada37b noted=3b4642ada37b -->

@@ -46,7 +46,7 @@ content_hash: 9ad154f6d7a2
 ## 1 · `New.norm_eta_q_lt_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f89dcb3cc5ad noted=f89dcb3cc5ad -->

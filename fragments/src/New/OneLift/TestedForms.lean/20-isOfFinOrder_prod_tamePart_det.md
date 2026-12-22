@@ -40,15 +40,15 @@ content_hash: 80d9f3ac2f5b
 - [`WeilData`](../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 
 **Used by:**
-- [`innerAt_formAction`](21-innerAt_formAction.md#frag-42953a63)
 - [`chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms`](../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/07-chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms.md#frag-ed98481f) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`innerAt_formAction`](21-innerAt_formAction.md#frag-42953a63)
 <!-- /frag:links -->
 
 <a id="frag-d09a50b1"></a>
 ## 1 · `isOfFinOrder_prod_tamePart_det` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ddb26a62afbf noted=ddb26a62afbf -->

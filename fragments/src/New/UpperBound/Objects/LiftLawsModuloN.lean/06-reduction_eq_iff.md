@@ -43,10 +43,10 @@ content_hash: 4ed275942ab7
 - [`residueAt_eq_zero`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/14-evalPlaces_mem_O-and-2-more.md#frag-e76a9824) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 
 **Used by:**
-- [`reduction_eq_one_iff`, `reduction_eq_zero_iff`](24-reduction_eq_zero_iff-and-1-more.md#frag-83ba5b5f)
-- [`reduction_surjective`](08-reduction_surjective.md#frag-8940ba93)
-- [`reduction_eq_iff_idem_mul_mem`](../Columns.lean/12-reduction_eq_iff_idem_mul_mem.md#frag-bf9652cc) · `src/New/UpperBound/Objects/Columns.lean`
 - [`directDatum_ne_zero_iff`](../../Divisibility/SetupAtLevel.lean/07-directDatum_ne_zero_iff.md#frag-c2d06369) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`reduction_eq_iff_idem_mul_mem`](../Columns.lean/12-reduction_eq_iff_idem_mul_mem.md#frag-bf9652cc) · `src/New/UpperBound/Objects/Columns.lean`
+- [`reduction_surjective`](08-reduction_surjective.md#frag-8940ba93)
+- [`reduction_eq_zero_iff`, `reduction_eq_one_iff`](24-reduction_eq_zero_iff-and-1-more.md#frag-d99e2ac8)
 <!-- /frag:links -->
 
 <a id="frag-ba54be1d"></a>

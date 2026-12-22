@@ -49,7 +49,7 @@ content_hash: 2106c68da421
 ## 1 · `four_notMem_pow_absNorm_span_four` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a907dc9093c1 noted=a907dc9093c1 -->

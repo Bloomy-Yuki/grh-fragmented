@@ -55,7 +55,7 @@ content_hash: 179c2695a1bc
 ## 1 · `IsPlaceOver.isMatched_of_decompGroup_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ba6bf768ba4c noted=ba6bf768ba4c -->

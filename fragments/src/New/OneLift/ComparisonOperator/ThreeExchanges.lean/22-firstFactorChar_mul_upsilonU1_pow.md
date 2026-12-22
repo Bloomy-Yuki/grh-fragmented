@@ -53,7 +53,7 @@ content_hash: "466658586924"
 ## 1 · `firstFactorChar_mul_upsilonU1_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=24f85f38e10c noted=24f85f38e10c -->

@@ -49,7 +49,7 @@ content_hash: 34649db4a148
 ## 1 · `exists_tilt_lift_compatibleRootsOfUnity` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7b8f3ad5d2ec noted=7b8f3ad5d2ec -->

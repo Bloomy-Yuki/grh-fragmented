@@ -38,14 +38,14 @@ content_hash: 4de9a71ac1ec
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`v_neg_inv_sqrtNegDInE_mul_alpha_mul_star`](../../../../New/Derivatives/Field/WeilData.lean/24-v_neg_inv_sqrtNegDInE_mul_alpha_mul_star.md#frag-53bb82e9) · `src/New/Derivatives/Field/WeilData.lean`
 - [`deltaE_ne_zero`](../../../../New/Spanning/Unfolding/Setup.lean/07-deltaE_ne_zero.md#frag-201f8bfe) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`gradingY`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`v_neg_inv_sqrtNegDInE_mul_alpha_mul_star`](../../../../New/Derivatives/Field/WeilData.lean/24-v_neg_inv_sqrtNegDInE_mul_alpha_mul_star.md#frag-53bb82e9) · `src/New/Derivatives/Field/WeilData.lean`
 - [`v_gradingY_genericConst_eq_ideleA_mul_star`](../../../../New/UpperBound/Seesaw/LevelIdeles.lean/05-v_gradingY_genericConst_eq_ideleA_mul_star.md#frag-fa54f425) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
-- [`exists_norm_uniformiser`](../../../GaloisRep/Main/QuadraticStep.lean/04-exists_norm_uniformiser.md#frag-54364c7a) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
-- [`natCast_notMem_sq`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/43-natCast_notMem_sq.md#frag-5dff7fb8) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`different_eq_span_and_adjoin_betaK`](../ImaginaryQuadraticField.lean/20-different_eq_span_and_adjoin_betaK.md#frag-6d76de9c) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`eq_d_of_span_eq_sq`](../../../CM/ChowlaSelberg.lean/02-eq_d_of_span_eq_sq.md#frag-f2e01583) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`exists_norm_uniformiser`](../../../GaloisRep/Main/QuadraticStep.lean/04-exists_norm_uniformiser.md#frag-54364c7a) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
+- [`different_eq_span_and_adjoin_betaK`](../ImaginaryQuadraticField.lean/20-different_eq_span_and_adjoin_betaK.md#frag-6d76de9c) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
+- [`natCast_notMem_sq`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/43-natCast_notMem_sq.md#frag-5dff7fb8) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 <!-- /frag:links -->
 
 <a id="frag-438301e4"></a>

@@ -46,17 +46,17 @@ content_hash: 638665abd616
 
 **Used by:**
 - [`LevelForm.mem_sphericalAt`](21-LevelForm.algFormRep_eq_self_of_mem-and-1-more.md#frag-097a0202)
+- [`exists_isMainSummand_descentPair`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`principalForms_le_sphericalAt`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/09-principalForms_le_sphericalAt-and-1-more.md#frag-0c357218) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 - [`principalHeckeSplit_mem_heckeAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/18-principalHeckeSplit_mem_heckeAlgebra.md#frag-a59e5845) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 - [`unfoldStage_eq_zero_of_latticeSplitsAt`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/38-unfoldStage_eq_zero_of_latticeSplitsAt.md#frag-c8071916) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`exists_isMainSummand_descentPair`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-20b7272f"></a>
 ## 1 · `maxCompactAt_le_levelOf` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=161a9e28ca37 noted=161a9e28ca37 -->

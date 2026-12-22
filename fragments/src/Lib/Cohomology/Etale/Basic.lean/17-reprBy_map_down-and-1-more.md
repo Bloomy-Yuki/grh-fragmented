@@ -40,8 +40,8 @@ content_hash: 91068ebef4e9
 - [`baseRingMap`](16-baseRingMap.md#frag-fa28cf00)
 
 **Used by:**
-- [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../../ProperBaseChange/Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-69d0c1ad) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`hasCohomDenseImage_of_surjective`](../ProperFunctors.lean/24-hasCohomDenseImage_of_surjective.md#frag-8f5d9ae5) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../../ProperBaseChange/Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-69d0c1ad) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-75c492dd"></a>

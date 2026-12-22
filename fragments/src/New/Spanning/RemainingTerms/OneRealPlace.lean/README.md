@@ -55,7 +55,7 @@
 | 43 | [`RealPlace.exists_majorant_volumeRatio_inv_pow`](43-RealPlace.exists_majorant_volumeRatio_inv_pow.md) | theorem | 1000–1089 | — | — | ⬜ | *not described yet* |
 | 44 | [`RealPlace.frameX₀Part_unipotentOf_inv_mul`](44-RealPlace.frameX0Part_unipotentOf_inv_mul.md) | lemma | 1092–1113 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [BorderedDeterminant.lean](../BorderedDeterminant.lean/README.md)
+**Uses files:** [`src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`](../BorderedDeterminant.lean/README.md)
 
-**Used by files:** [SchurTest.lean](../SchurTest.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/SchurTest.lean`](../SchurTest.lean/README.md)
 <!-- /frag:index -->

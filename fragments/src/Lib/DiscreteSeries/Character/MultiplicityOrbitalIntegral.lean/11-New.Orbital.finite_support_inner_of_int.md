@@ -45,7 +45,7 @@ content_hash: 7258beb3123a
 ## 1 · `New.Orbital.finite_support_inner_of_int` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=497764d57ba5 noted=497764d57ba5 -->

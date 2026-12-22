@@ -55,11 +55,11 @@ content_hash: bdca46dea579
 - [`IsComplexConj.cyclotomicChar_eq_neg_one`](../../../../Lib/ClassField/Global/AlbertBrauerHasseNoether.lean/09-IsComplexConj.cyclotomicChar_eq_neg_one.md#frag-05b8e162) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 
 **Used by:**
-- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d)
 - [`cyclotomicPlusMod_apply`](19-cyclotomicPlusMod_apply-and-2-more.md#frag-f5d7ac69)
+- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d)
 - [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
-- [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9)
 - [`cyclotomicPlusMod_eq_one_of_mem_decompGroup`](26-cyclotomicPlusMod_eq_one_of_mem_decompGroup.md#frag-ba418c2e)
+- [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9)
 - [`IsKummerMap.hasKummerType`](32-IsKummerMap.hasKummerType.md#frag-5ff3ab72)
 <!-- /frag:links -->
 

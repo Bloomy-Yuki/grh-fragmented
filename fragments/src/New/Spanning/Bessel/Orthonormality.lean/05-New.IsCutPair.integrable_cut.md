@@ -48,8 +48,8 @@ content_hash: f7f3199e90aa
 - [`one_le_scaledBesselLength`](../Basic.lean/51-one_le_scaledBesselLength-and-1-more.md#frag-6e478e74) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
-- [`New.IsCutPair.lintegral_sq_inner_cut_le`](07-New.IsCutPair.lintegral_sq_inner_cut_le.md#frag-7dd37b6c)
 - [`New.IsCutPair.exists_integral_cut_mul_conj_eq`](06-New.IsCutPair.exists_integral_cut_mul_conj_eq.md#frag-a172ced1)
+- [`New.IsCutPair.lintegral_sq_inner_cut_le`](07-New.IsCutPair.lintegral_sq_inner_cut_le.md#frag-7dd37b6c)
 <!-- /frag:links -->
 
 <a id="frag-63103a66"></a>

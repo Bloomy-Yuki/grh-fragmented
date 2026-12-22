@@ -56,8 +56,8 @@ content_hash: 366afd1af55f
 - [`pairTheta_mul`](../../../Weil/DualPair/WeilAction.lean/15-pairTheta_mul-and-1-more.md#frag-50283b9a) · `src/Lib/Weil/DualPair/WeilAction.lean`
 
 **Used by:**
-- [`integral_thetaSmall_lineRadical_eq_mul_thetaSmall`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/14-integral_thetaSmall_lineRadical_eq_mul_thetaSmall.md#frag-2a86b3cb) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`exists_planeConstantTerm_eq_integral`](../LargeSideConstantTerm.lean/29-exists_planeConstantTerm_eq_integral.md#frag-31593ac5) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`integral_thetaSmall_lineRadical_eq_mul_thetaSmall`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/14-integral_thetaSmall_lineRadical_eq_mul_thetaSmall.md#frag-2a86b3cb) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 <!-- /frag:links -->
 
 <a id="frag-872ecc25"></a>

@@ -40,16 +40,16 @@ content_hash: b845bfb7fb0e
 - [`exists_tPeriod`](07-exists_tPeriod.md#frag-875338aa)
 
 **Used by:**
-- [`tPeriod_def`](11-tPeriod_def.md#frag-51393192)
-- [`tPeriod`](10-tPeriod.md#frag-c6daac89)
 - [`associated_mu_mul_p_tPeriodAmax`, `frobEnd_tPeriodAmax`, `smul_tPeriodAmax`](09-associated_mu_mul_p_tPeriodAmax-and-2-more.md#frag-c849dd10)
+- [`tPeriod`](10-tPeriod.md#frag-c6daac89)
+- [`tPeriod_def`](11-tPeriod_def.md#frag-51393192)
 <!-- /frag:links -->
 
 <a id="frag-3f72c4ce"></a>
 ## 1 · `tPeriodAmax` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=57c87935adca noted=57c87935adca -->

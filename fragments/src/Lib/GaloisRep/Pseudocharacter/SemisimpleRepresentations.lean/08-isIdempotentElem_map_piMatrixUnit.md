@@ -40,10 +40,10 @@ content_hash: 2d01bc4fe624
 - [`piMatrixUnit`](04-piMatrixUnit.md#frag-4753d62f)
 
 **Used by:**
-- [`New.IsTraceNondeg.exists_cancel_chars`](22-New.IsTraceNondeg.exists_cancel_chars.md#frag-8896b72e)
 - [`New.exists_retract_of_trace_map_piMatrixUnit_eq_one`](../../Main/CuspidalTypes.lean/07-New.exists_retract_of_trace_map_piMatrixUnit_eq_one.md#frag-d332cff2) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
 - [`exists_rep_of_trace_identities`](../Pseudorepresentations.lean/27-exists_rep_of_trace_identities.md#frag-ecd6d02a) · `src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean`
 - [`IsTraceNondeg.exists_conj_of_trace_eq`](18-IsTraceNondeg.exists_conj_of_trace_eq.md#frag-fa434b09)
+- [`New.IsTraceNondeg.exists_cancel_chars`](22-New.IsTraceNondeg.exists_cancel_chars.md#frag-8896b72e)
 <!-- /frag:links -->
 
 <a id="frag-f55d2469"></a>

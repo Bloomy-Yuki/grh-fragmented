@@ -44,16 +44,16 @@ content_hash: 89647f0111d0
 
 **Used by:**
 - [`exists_hasFDerivAt_cayleyChart_mul`](11-exists_hasFDerivAt_cayleyChart_mul.md#frag-aac7eb4f)
-- [`HasGramDensity.lintegral_conjTranspose_mulVec`](../TotalMass.lean/09-HasGramDensity.lintegral_conjTranspose_mulVec.md#frag-4dc4cf99) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
 - [`map_joinCols_prod_volume`](../GramFibre.lean/10-map_joinCols_prod_volume.md#frag-56dec4d3) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 - [`ae_isUnit_add`](13-ae_isUnit_add.md#frag-70a9fb99)
-- [`leGramFibre_haar`](../GramFibre.lean/05-leGramFibre_haar.md#frag-0ad44b78) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`HasGramDensity.lintegral_conjTranspose_mulVec`](../TotalMass.lean/09-HasGramDensity.lintegral_conjTranspose_mulVec.md#frag-4dc4cf99) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
 - [`leFibreMeasure_dualCols`](../../Bessel/FrameFibre.lean/09-leFibreMeasure_dualCols.md#frag-2adc2aee) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
-- [`preimage_gramCoords_ae_eq_image`](15-preimage_gramCoords_ae_eq_image.md#frag-454dcdaa)
-- [`injOn_cayleyChart_mul`](14-injOn_cayleyChart_mul.md#frag-abd542a1)
-- [`gramCoords_dualFrameOfGram_mul`](../../../../New/Spanning/Bessel/MeanValue.lean/20-gramCoords_dualFrameOfGram_mul.md#frag-cf16b32f) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`LeGramFibre.append`](../GramFibre.lean/12-LeGramFibre.append.md#frag-d46d6488) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 - [`LeGramFibre.le_haar`](../GramFibre.lean/04-LeGramFibre.le_haar.md#frag-f0e14a1e) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`leGramFibre_haar`](../GramFibre.lean/05-leGramFibre_haar.md#frag-0ad44b78) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`LeGramFibre.append`](../GramFibre.lean/12-LeGramFibre.append.md#frag-d46d6488) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`injOn_cayleyChart_mul`](14-injOn_cayleyChart_mul.md#frag-abd542a1)
+- [`preimage_gramCoords_ae_eq_image`](15-preimage_gramCoords_ae_eq_image.md#frag-454dcdaa)
+- [`gramCoords_dualFrameOfGram_mul`](../../../../New/Spanning/Bessel/MeanValue.lean/20-gramCoords_dualFrameOfGram_mul.md#frag-cf16b32f) · `src/New/Spanning/Bessel/MeanValue.lean`
 <!-- /frag:links -->
 
 <a id="frag-2e7a3512"></a>

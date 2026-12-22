@@ -50,7 +50,7 @@ content_hash: 4daf1df20d34
 ## 1 · `HasBaseChange.precompₗ` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ac9631167746 noted=ac9631167746 -->

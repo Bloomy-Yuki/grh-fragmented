@@ -39,15 +39,15 @@ content_hash: cfca2e27c10b
 
 **Used by:**
 - [`eulerAddition_mem`](25-eulerAddition_mem.md#frag-61ac5fa7)
-- [`translatedY_add_mem_multiSeriesRing`](38-translatedY_add_mem_multiSeriesRing.md#frag-878237c5)
 - [`derivation_eulerAddition`](26-derivation_eulerAddition.md#frag-a0aadf9d)
+- [`translatedY_add_mem_multiSeriesRing`](38-translatedY_add_mem_multiSeriesRing.md#frag-878237c5)
 <!-- /frag:links -->
 
 <a id="frag-b82d2bf5"></a>
 ## 1 · `eulerAddition` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e4f460f6946c noted=e4f460f6946c -->

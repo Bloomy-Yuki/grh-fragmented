@@ -45,7 +45,7 @@ content_hash: dd72c57f97c1
 ## 1 · `finrank_sup_range_add_finrank_comap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=829a216a580d noted=829a216a580d -->

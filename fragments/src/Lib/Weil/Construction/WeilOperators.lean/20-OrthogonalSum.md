@@ -40,23 +40,23 @@ content_hash: 81ea1c8e1af1
 - [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
+- [`adelicAction`](../AdelicRepresentation.lean/09-adelicAction.md#frag-9c3e95d9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`beta_phi`](../ProductsAndTransport.lean/12-beta_phi.md#frag-1f097f78) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
-- [`IsVacuum.wiener_bound`](21-IsVacuum.wiener_bound.md#frag-239e8d4d)
-- [`Rep.right`, `Rep.left`](22-Rep.left-and-2-more.md#frag-26b78b61)
 - [`vacuumFn_apply`](../ProductsAndTransport.lean/13-vacuumFn_apply.md#frag-601bb1d3) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`realHeisenberg_beta_mul_selfDualAddChar_eq_one`](../ThetaDictionary.lean/13-realHeisenberg_beta_mul_selfDualAddChar_eq_one.md#frag-7ae5d0f1) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`Rep.integrated_tmul`](29-Rep.integrated_tmul.md#frag-8af9624b)
-- [`adelicAction`](../AdelicRepresentation.lean/09-adelicAction.md#frag-9c3e95d9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`IsAdapted.omega_projReal_of_isMixedLaw`](../../MixedModel/RealTheta.lean/17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-bb37be17) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`entireTheta_translate_finiteImage`](../ThetaJets.lean/12-entireTheta_translate_finiteImage.md#frag-ea4c022e) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`semichar_finiteImage`](../ThetaJets.lean/14-semichar_finiteImage.md#frag-f56c6df1) · `src/Lib/Weil/Construction/ThetaJets.lean`
+- [`IsVacuum.wiener_bound`](21-IsVacuum.wiener_bound.md#frag-239e8d4d)
+- [`Rep.left`, `Rep.right`](22-Rep.left-and-2-more.md#frag-44cf7cde)
+- [`Rep.integrated_tmul`](29-Rep.integrated_tmul.md#frag-8af9624b)
+- [`IsAdapted.omega_projReal_of_isMixedLaw`](../../MixedModel/RealTheta.lean/17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-bb37be17) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 <!-- /frag:links -->
 
 <a id="frag-5e1c7efb"></a>
 ## 1 · `OrthogonalSum` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3b89cc0624e7 noted=3b89cc0624e7 -->

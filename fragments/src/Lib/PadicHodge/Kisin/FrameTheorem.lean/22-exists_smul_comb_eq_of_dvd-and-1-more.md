@@ -45,8 +45,8 @@ content_hash: 229f5d889902
 - [`frobGroup_smul_smul`](../Modules.lean/10-frobGroup_smul_smul.md#frag-3b4cd8af) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
 **Used by:**
-- [`mem_smul_kisinAinf_of_forall_crysForms`](30-mem_smul_kisinAinf_of_forall_crysForms.md#frag-5a0ae8be)
 - [`exists_comb_eq_of_exists_comb_eq_tau_pow_smul`](24-exists_comb_eq_of_exists_comb_eq_tau_pow_smul.md#frag-a0d53037)
+- [`mem_smul_kisinAinf_of_forall_crysForms`](30-mem_smul_kisinAinf_of_forall_crysForms.md#frag-5a0ae8be)
 - [`tau_dvd_of_forall_crysForms`](23-tau_dvd_of_forall_crysForms.md#frag-3414b93d)
 <!-- /frag:links -->
 

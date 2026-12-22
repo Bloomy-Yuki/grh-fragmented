@@ -41,31 +41,31 @@ content_hash: ee75beb8bffc
 - [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)
 
 **Used by:**
-- [`New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/09-New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPul.md#frag-01cac1c9) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`New.ThetaObject.TorusModel.sum_pullSections_translation_mem_map_span`](../../IntegralModel/UniversalFamily.lean/07-New.ThetaObject.TorusModel.sum_pullSections_translation_mem_.md#frag-1b047dc5) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`IsTwistedReduction.pull_picClass_eq_nsmul`](../../CongruenceRelation/HeckeNeighbours.lean/25-IsTwistedReduction.pull_picClass_eq_nsmul.md#frag-2420d7fb) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`New.ThetaObject.TorusModel.mem_map_span_of_periodic`](../../IntegralModel/UniversalFamily.lean/06-New.ThetaObject.TorusModel.mem_map_span_of_periodic.md#frag-296c3654) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-29ffcf85) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`ThetaObject.exists_apply_eq_of_torsion`](../../HeckeTower/Model.lean/32-ThetaObject.exists_apply_eq_of_torsion.md#frag-2dd68a4f) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`HasSpanningCoords`](27-HasSpanningCoords-and-1-more.md#frag-3247ebfa)
-- [`exists_isTranslationLift_of_mem_dualLattice`](../../Uniformisation/TorusModel.lean/11-exists_isTranslationLift_of_mem_dualLattice.md#frag-4906e436) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`exists_torusModel_of_isPeriodMap`](../../Uniformisation/ModelExists.lean/04-exists_torusModel_of_isPeriodMap.md#frag-59023d61) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
-- [`exists_isTranslationLift_of_dualLattice`](../../Uniformisation/TorusModel.lean/12-exists_isTranslationLift_of_dualLattice.md#frag-5e92ed85) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`exists_torusModel`](../../Uniformisation/ModelExists.lean/11-exists_torusModel.md#frag-6ec621c1) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
-- [`isThetaStructure`](28-isThetaStructure.md#frag-884c54ab)
-- [`FullLevelStructure.exists_pullback`](26-FullLevelStructure.exists_pullback.md#frag-92c3fcda)
+- [`exists_isTwistedReduction_isIsogeny`](../../CongruenceRelation/HeckeNeighbours.lean/28-exists_isTwistedReduction_isIsogeny.md#frag-b8a41217) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`isLinear_and_pairing_eq_of_reduction`](../../Deformation/TangentBound.lean/08-isLinear_and_pairing_eq_of_reduction.md#frag-9a0c2a08) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`ThetaObject.isIsogeny_smul_id`](../../HeckeTower/Model.lean/31-ThetaObject.isIsogeny_smul_id.md#frag-ac23d9f8) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`exists_isIsogenyOfMatrix`](../../Uniformisation/TorusModel.lean/18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`ThetaObject.exists_apply_eq_of_torsion`](../../HeckeTower/Model.lean/32-ThetaObject.exists_apply_eq_of_torsion.md#frag-2dd68a4f) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-29ffcf85) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`New.ThetaObject.TorusModel.mem_map_span_of_periodic`](../../IntegralModel/UniversalFamily.lean/06-New.ThetaObject.TorusModel.mem_map_span_of_periodic.md#frag-296c3654) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`New.ThetaObject.TorusModel.sum_pullSections_translation_mem_map_span`](../../IntegralModel/UniversalFamily.lean/07-New.ThetaObject.TorusModel.sum_pullSections_translation_mem_.md#frag-1b047dc5) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/09-New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPul.md#frag-01cac1c9) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp_eq`](../../IntegralModel/UniversalFamily.lean/10-New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp.md#frag-b62d6451) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`exists_isTwistedReduction_isIsogeny`](../../CongruenceRelation/HeckeNeighbours.lean/28-exists_isTwistedReduction_isIsogeny.md#frag-b8a41217) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`FullLevelStructure.exists_pullback`](26-FullLevelStructure.exists_pullback.md#frag-92c3fcda)
+- [`HasSpanningCoords`](27-HasSpanningCoords-and-1-more.md#frag-3247ebfa)
+- [`isThetaStructure`](28-isThetaStructure.md#frag-884c54ab)
+- [`exists_torusModel_of_isPeriodMap`](../../Uniformisation/ModelExists.lean/04-exists_torusModel_of_isPeriodMap.md#frag-59023d61) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`exists_torusModel`](../../Uniformisation/ModelExists.lean/11-exists_torusModel.md#frag-6ec621c1) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`exists_isTranslationLift_of_mem_dualLattice`](../../Uniformisation/TorusModel.lean/11-exists_isTranslationLift_of_mem_dualLattice.md#frag-4906e436) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`exists_isTranslationLift_of_dualLattice`](../../Uniformisation/TorusModel.lean/12-exists_isTranslationLift_of_dualLattice.md#frag-5e92ed85) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`exists_isIsogenyOfMatrix`](../../Uniformisation/TorusModel.lean/18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-27afe01b"></a>
 ## 1 · `isProjEmbedding` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=32c648b24400 noted=32c648b24400 -->

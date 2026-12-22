@@ -40,18 +40,18 @@ content_hash: f0db53a27fac
 - [`HasCutoff`](../../../Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-c7ea95a2) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
-- [`instance : IsUnimodularHaar 𝔰.besselHaar`](19-instance-IsUnimodularHaar-s.besselHaar-and-1-more.md#frag-1fc956e8)
 - [`IsUnimodularHaar.of_freeEntries`](07-IsUnimodularHaar.of_freeEntries.md#frag-33a23b95)
-- [`measurePreserving_pi_orbitMeasure`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/04-measurePreserving_pi_orbitMeasure.md#frag-4464df1a) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
-- [`sigmaFinite_orbitMeasure`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/03-sigmaFinite_orbitMeasure.md#frag-c963218a) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 - [`isUnimodularHaar_besselHaar₀`](15-isUnimodularHaar_besselHaar0.md#frag-ce337fbc)
+- [`instance : IsUnimodularHaar 𝔰.besselHaar`](19-instance-IsUnimodularHaar-s.besselHaar-and-1-more.md#frag-1fc956e8)
+- [`sigmaFinite_orbitMeasure`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/03-sigmaFinite_orbitMeasure.md#frag-c963218a) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`measurePreserving_pi_orbitMeasure`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/04-measurePreserving_pi_orbitMeasure.md#frag-4464df1a) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-f5d81281"></a>
 ## 1 · `IsUnimodularHaar` — class
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=24a6fbc8f76a noted=24a6fbc8f76a -->

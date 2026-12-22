@@ -48,8 +48,8 @@ content_hash: 907ef9b93a72
 
 **Used by:**
 - [`expSubst_smul_negLogTheta_sub_rescale_eq`](13-expSubst_smul_negLogTheta_sub_rescale_eq.md#frag-3f840c9e)
-- [`coeff_one_negLogTheta`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-9c644ed3)
 - [`deriv_theta_sq`](07-deriv_theta_sq.md#frag-fc868ae3)
+- [`coeff_one_negLogTheta`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-9c644ed3)
 <!-- /frag:links -->
 
 <a id="frag-6918074d"></a>

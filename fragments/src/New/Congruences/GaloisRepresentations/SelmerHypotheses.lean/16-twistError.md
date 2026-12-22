@@ -41,22 +41,22 @@ content_hash: 51b52cc2ec7a
 
 **Used by:**
 - [`exists_operator_det_clearingBound`](../../FirstOrder/DenominatorBound.lean/38-exists_operator_det_clearingBound.md#frag-08761229) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`New.Selmer.exists_mFoldTwist_hasDenominatorsLe`](../../FitTwistsExist.lean/19-New.Selmer.exists_mFoldTwist_hasDenominatorsLe.md#frag-1b18d141) · `src/New/Congruences/FitTwistsExist.lean`
-- [`New.Selmer.denominatorLe_range_goodLift`](../../FitTwistsExist.lean/17-New.Selmer.denominatorLe_range_goodLift.md#frag-383eb90c) · `src/New/Congruences/FitTwistsExist.lean`
 - [`denominatorLe_clearingBound`](../../FirstOrder/DenominatorBound.lean/39-denominatorLe_clearingBound.md#frag-3b87e94f) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`add_denominatorError_le_mul_clearingBound`](../../FirstOrder/TraceRelations.lean/08-add_denominatorError_le_mul_clearingBound.md#frag-5d3781d3) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`New.Selmer.denominatorLe_span_trivialLift`](../../FitTwistsExist.lean/18-New.Selmer.denominatorLe_span_trivialLift.md#frag-84caeac5) · `src/New/Congruences/FitTwistsExist.lean`
 - [`clearingBound`](../../FirstOrder/TraceRelations.lean/07-clearingBound.md#frag-98440859) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`four_mul_ellVal_levelPrime_sub_one_add_le_twistError`](../../Selmer/TwistingTheorem.lean/08-four_mul_ellVal_levelPrime_sub_one_add_le_twistError.md#frag-a7f4f39e) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`New.exists_isRegularFamily`](../../FitTwistsExist.lean/20-New.exists_isRegularFamily.md#frag-cd182b5e) · `src/New/Congruences/FitTwistsExist.lean`
+- [`add_denominatorError_le_mul_clearingBound`](../../FirstOrder/TraceRelations.lean/08-add_denominatorError_le_mul_clearingBound.md#frag-9e5248ff) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le`](../../FitTwistsExist.lean/16-New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le.md#frag-d8863aa8) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.Selmer.denominatorLe_range_goodLift`](../../FitTwistsExist.lean/17-New.Selmer.denominatorLe_range_goodLift.md#frag-383eb90c) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.Selmer.denominatorLe_span_trivialLift`](../../FitTwistsExist.lean/18-New.Selmer.denominatorLe_span_trivialLift.md#frag-84caeac5) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.Selmer.exists_mFoldTwist_hasDenominatorsLe`](../../FitTwistsExist.lean/19-New.Selmer.exists_mFoldTwist_hasDenominatorsLe.md#frag-1b18d141) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.exists_isRegularFamily`](../../FitTwistsExist.lean/20-New.exists_isRegularFamily.md#frag-cd182b5e) · `src/New/Congruences/FitTwistsExist.lean`
+- [`four_mul_ellVal_levelPrime_sub_one_add_le_twistError`](../../Selmer/TwistingTheorem.lean/08-four_mul_ellVal_levelPrime_sub_one_add_le_twistError.md#frag-a7f4f39e) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-be1e89ea"></a>
 ## 1 · `twistError` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=de6ed0ca7449 noted=de6ed0ca7449 -->

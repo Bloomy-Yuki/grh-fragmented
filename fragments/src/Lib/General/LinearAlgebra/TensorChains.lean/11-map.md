@@ -40,26 +40,26 @@ content_hash: 4148a18b2bc1
 - [`lift`](08-liftInPairs-and-1-more.md#frag-74efb551)
 
 **Used by:**
-- [`IsWeakChainDatum.gaugeLe_chain`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/09-IsWeakChainDatum.gaugeLe_chain.md#frag-046a17be) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
-- [`IsChainDatum.isInvariant_plainTensor`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/23-IsChainDatum.isInvariant_plainTensor.md#frag-0bc9ea70) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
-- [`doubleLiftChain_eq_zero_of_ramified`](../../../../New/UpperBound/Objects/CharactersAtLevel.lean/10-doubleLiftChain_eq_zero_of_ramified.md#frag-75640f7d) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
-- [`TensorChain.lift_kernelLift_map_omega`](../../../../New/UpperBound/Objects/LiftChains.lean/03-TensorChain.lift_kernelLift_map_omega.md#frag-883ed404) · `src/New/UpperBound/Objects/LiftChains.lean`
-- [`tensorChainLift_eq_zero_of_ramified`](../../../../New/UpperBound/Objects/CharactersAtLevel.lean/09-tensorChainLift_eq_zero_of_ramified.md#frag-8c4d7acc) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
-- [`ChainTensor.IsInvariant`](../../../../New/UpperBound/Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-9fa009ae) · `src/New/UpperBound/Objects/Columns.lean`
-- [`isJointlyInvariant_of_plainTensor`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/19-isJointlyInvariant_of_plainTensor.md#frag-a6a604c2) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
-- [`tensorChainLift_sub_scaling_eq_zero`](../../../../New/UpperBound/Objects/CharactersAtLevel.lean/08-tensorChainLift_sub_scaling_eq_zero.md#frag-adf93fa5) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
 - [`map_pure`](12-map_pure.md#frag-bc055ad8)
 - [`map_ofPairs`](20-map_ofPairs.md#frag-bfac33d4)
-- [`twoKernelAction`](../../../../New/UpperBound/Objects/LiftChains.lean/06-doubleLiftChain-and-1-more.md#frag-e3b2d189) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`vacuumProjFinPart_gluedDoubleLiftDatum`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/05-vacuumProjFinPart_gluedDoubleLiftDatum.md#frag-ee78bb1b) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`isJointlyInvariant_of_plainTensor`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/19-isJointlyInvariant_of_plainTensor.md#frag-a6a604c2) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`IsChainDatum.isInvariant_plainTensor`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/23-IsChainDatum.isInvariant_plainTensor.md#frag-0bc9ea70) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`IsWeakChainDatum.gaugeLe_chain`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/09-IsWeakChainDatum.gaugeLe_chain.md#frag-046a17be) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
+- [`tensorChainLift_sub_scaling_eq_zero`](../../../../New/UpperBound/Objects/CharactersAtLevel.lean/08-tensorChainLift_sub_scaling_eq_zero.md#frag-adf93fa5) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
+- [`tensorChainLift_eq_zero_of_ramified`](../../../../New/UpperBound/Objects/CharactersAtLevel.lean/09-tensorChainLift_eq_zero_of_ramified.md#frag-8c4d7acc) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
+- [`doubleLiftChain_eq_zero_of_ramified`](../../../../New/UpperBound/Objects/CharactersAtLevel.lean/10-doubleLiftChain_eq_zero_of_ramified.md#frag-75640f7d) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
+- [`ChainTensor.IsInvariant`](../../../../New/UpperBound/Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-9fa009ae) · `src/New/UpperBound/Objects/Columns.lean`
+- [`TensorChain.lift_kernelLift_map_omega`](../../../../New/UpperBound/Objects/LiftChains.lean/03-TensorChain.lift_kernelLift_map_omega.md#frag-883ed404) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`TensorChain.lift_algFormRep_of_map_eq`](../../../../New/UpperBound/Objects/LiftChains.lean/04-TensorChain.lift_algFormRep_of_map_eq.md#frag-fe4a3e4e) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`twoKernelAction`](../../../../New/UpperBound/Objects/LiftChains.lean/06-doubleLiftChain-and-1-more.md#frag-e3b2d189) · `src/New/UpperBound/Objects/LiftChains.lean`
 <!-- /frag:links -->
 
 <a id="frag-443be78f"></a>
 ## 1 · `map` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=259d98048f2e noted=259d98048f2e -->

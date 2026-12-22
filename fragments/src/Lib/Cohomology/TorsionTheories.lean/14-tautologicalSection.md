@@ -41,10 +41,10 @@ content_hash: 39c0d2076527
 
 **Used by:**
 - [`cupClass`](../ProjectiveLine/ChernClass.lean/58-cupClass-and-2-more.md#frag-06e68764) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`TorsionCoeff.sliceEquiv_mulClass`](../ProjectiveLine/TiltedLineFormula.lean/17-TorsionCoeff.sliceEquiv_mulClass.md#frag-b94a34c9) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`hasUniversalPoints_elements`](15-hasUniversalPoints_elements.md#frag-5f37b608)
 - [`isBijective_relFreeAb_tautologicalSection`](16-isBijective_relFreeAb_tautologicalSection.md#frag-960423fe)
 - [`sliceEquiv`](18-sliceEquiv.md#frag-a83f1f84)
-- [`TorsionCoeff.sliceEquiv_mulClass`](../ProjectiveLine/TiltedLineFormula.lean/17-TorsionCoeff.sliceEquiv_mulClass.md#frag-b94a34c9) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`ellAdicPull_frobEnd`](../../Shimura/CongruenceRelation/EichlerShimura.lean/04-ellAdicPull_frobEnd.md#frag-d14c29e4) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 39c0d2076527
 ## 1 · `tautologicalSection` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=170fba5bcefb noted=170fba5bcefb -->

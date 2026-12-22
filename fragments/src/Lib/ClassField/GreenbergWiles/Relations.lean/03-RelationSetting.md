@@ -46,20 +46,20 @@ content_hash: 24766c2ba3fc
 - [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
-- [`exists_length_cocycles_le`](../../../../New/Congruences/Selmer/Count.lean/16-exists_length_cocycles_le.md#frag-06c84d5c) · `src/New/Congruences/Selmer/Count.lean`
+- [`cocycles`](04-cocycles-and-1-more.md#frag-823ec41b)
 - [`exists_card_cocycles_le`](21-exists_card_cocycles_le.md#frag-0b7593da)
-- [`kummerSetting`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/27-kummerSetting.md#frag-1e38cfa9) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 - [`reductions`](../RelationsModL.lean/03-reductions-and-1-more.md#frag-1f6e0647) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
 - [`torsionAction`](../RelationsModL.lean/08-DiscreteModule.torsion-and-1-more.md#frag-2213c0a3) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`kummerSetting`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/27-kummerSetting.md#frag-1e38cfa9) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 - [`tiedSetting`](../../../../New/Congruences/Selmer/Count.lean/10-tiedSetting.md#frag-798b5c1b) · `src/New/Congruences/Selmer/Count.lean`
-- [`cocycles`](04-cocycles-and-1-more.md#frag-823ec41b)
+- [`exists_length_cocycles_le`](../../../../New/Congruences/Selmer/Count.lean/16-exists_length_cocycles_le.md#frag-06c84d5c) · `src/New/Congruences/Selmer/Count.lean`
 <!-- /frag:links -->
 
 <a id="frag-4b97ca99"></a>
 ## 1 · `RelationSetting` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a3bd536523d0 noted=a3bd536523d0 -->

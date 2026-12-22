@@ -49,7 +49,7 @@ content_hash: febf5fc9d58b
 ## 1 · `isIntegrallyClosedIn_Ô` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=beca39d6e37d noted=beca39d6e37d -->

@@ -55,15 +55,15 @@ content_hash: 25376c7375ca
 - [`gridChar_detFin_eq_one`](02-gridChar_detFin_eq_one.md#frag-32cea6b7)
 
 **Used by:**
-- [`triangleRep_weightedChain_eq_self`](05-triangleRep_weightedChain_eq_self.md#frag-0585169c)
 - [`formRep_transposedChain_eq_self`](04-formRep_transposedChain_eq_self.md#frag-3d17f0e8)
+- [`triangleRep_weightedChain_eq_self`](05-triangleRep_weightedChain_eq_self.md#frag-0585169c)
 <!-- /frag:links -->
 
 <a id="frag-1c4d337e"></a>
 ## 1 · `pairWeil_gridChar_modDatum_eq_self` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=581d3d0d0b66 noted=581d3d0d0b66 -->

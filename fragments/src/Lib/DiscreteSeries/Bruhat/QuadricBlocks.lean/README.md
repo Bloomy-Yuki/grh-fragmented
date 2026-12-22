@@ -27,9 +27,9 @@
 | 15 | [`measurePreserving_join_coordinates`](15-measurePreserving_join_coordinates.md) | lemma | 226–235 | — | — | ⬜ | *not described yet* |
 | 16 | [`IsDisintegration.isSolvedIn_quadricMeasure`](16-IsDisintegration.isSolvedIn_quadricMeasure.md) | theorem | 238–304 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FloorGroups.lean](../FloorGroups.lean/README.md) · [QuadricDisintegration.lean](../../../General/Measure/QuadricDisintegration.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`](../FloorGroups.lean/README.md) · [`src/Lib/General/Measure/QuadricDisintegration.lean`](../../../General/Measure/QuadricDisintegration.lean/README.md)
 
-**Used by files:** [FourierKernels.lean](../FourierKernels.lean/README.md) · [SphereFibres.lean](../SphereFibres.lean/README.md) · [StandardQuadrics.lean](../../../SiegelWeil/OneVector/StandardQuadrics.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`](../FourierKernels.lean/README.md) · [`src/Lib/DiscreteSeries/Bruhat/SphereFibres.lean`](../SphereFibres.lean/README.md) · [`src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`](../../../SiegelWeil/OneVector/StandardQuadrics.lean/README.md)
 
 **External packages:** `Mathlib`
 <!-- /frag:index -->

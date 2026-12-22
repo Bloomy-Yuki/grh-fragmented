@@ -45,8 +45,8 @@ content_hash: c889ec7454de
 - [`Hall.mul_simClassOf`](../HallAlgebra.lean/18-Hall.mul_simClassOf.md#frag-3cbbfef6) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 
 **Used by:**
-- [`rankPart_greenCuspidal_pow`](../TauFunctions.lean/21-rankPart_greenCuspidal_pow.md#frag-1fb780bb) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`evalGL_labelChar_mul_det`](../LabelCharacters.lean/23-evalGL_labelChar_mul_det.md#frag-b23176d0) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`rankPart_greenCuspidal_pow`](../TauFunctions.lean/21-rankPart_greenCuspidal_pow.md#frag-1fb780bb) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 <!-- /frag:links -->
 
 <a id="frag-de4f5437"></a>

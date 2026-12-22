@@ -46,7 +46,7 @@ content_hash: f02c9907f65e
 ## 1 · `Polynomial.prod_X_sub_C_eq_prod_pow_of_card_fiber` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=429950848eb5 noted=429950848eb5 -->

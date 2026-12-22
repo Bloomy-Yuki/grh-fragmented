@@ -40,19 +40,19 @@ content_hash: a61cb95339d4
 - [`twistedNorm`](02-twistedNorm.md#frag-36398821)
 
 **Used by:**
-- [`cocyclesSplit_comap_proIwahori`](../IwahoriEigenforms.lean/18-cocyclesSplit_comap_proIwahori.md#frag-12b36722) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`IsMatchingLevel`](../CongruenceLevelMatching.lean/13-IsMatchingLevel.md#frag-24e17753) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`exists_isTransferLevel`](../PrimeDegreeTransfer.lean/23-exists_isTransferLevel.md#frag-25ffd2a2) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`New.cocyclesSplit_and_isMatchingPair_of_congruence`](../CongruenceLevelMatching.lean/10-New.cocyclesSplit_and_isMatchingPair_of_congruence.md#frag-62ddb70c) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`exists_mem_inf_galoisGf_eq_inv_mul_of_cocyclesSplit`](../PrimeDegreeTransfer.lean/05-exists_mem_inf_galoisGf_eq_inv_mul_of_cocyclesSplit.md#frag-ac0c55ae) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`IsMatchingLevel`](../CongruenceLevelMatching.lean/13-IsMatchingLevel.md#frag-24e17753) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`cocyclesSplit_comap_proIwahori`](../IwahoriEigenforms.lean/18-cocyclesSplit_comap_proIwahori.md#frag-12b36722) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`IsLocalMatching`](../PrimeDegreeTransfer.lean/03-IsLocalMatching.md#frag-d92ba5f9) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`exists_mem_inf_galoisGf_eq_inv_mul_of_cocyclesSplit`](../PrimeDegreeTransfer.lean/05-exists_mem_inf_galoisGf_eq_inv_mul_of_cocyclesSplit.md#frag-ac0c55ae) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`exists_isTransferLevel`](../PrimeDegreeTransfer.lean/23-exists_isTransferLevel.md#frag-3e24a0a2) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 <!-- /frag:links -->
 
 <a id="frag-996ef8e3"></a>
 ## 1 · `CocyclesSplit` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=38b30efb5efa noted=38b30efb5efa -->

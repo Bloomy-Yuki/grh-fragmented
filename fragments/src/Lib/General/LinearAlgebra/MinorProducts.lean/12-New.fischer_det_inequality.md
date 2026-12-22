@@ -40,8 +40,8 @@ content_hash: c47f2e36b735
 
 **Used by:**
 - [`New.fischer_inequality`](13-New.fischer_inequality.md#frag-3bcbf733)
-- [`CovolumeLe.sumElim`](../../../../New/Reduction/Lattices/TwistedLattice.lean/21-CovolumeLe.sumElim.md#frag-a5e0895c) · `src/New/Reduction/Lattices/TwistedLattice.lean`
 - [`New.hadamard_det_inequality`](14-New.hadamard_det_inequality.md#frag-e760190e)
+- [`CovolumeLe.sumElim`](../../../../New/Reduction/Lattices/TwistedLattice.lean/21-CovolumeLe.sumElim.md#frag-a5e0895c) · `src/New/Reduction/Lattices/TwistedLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-c3ce5142"></a>

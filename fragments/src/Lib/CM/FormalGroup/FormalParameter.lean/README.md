@@ -22,7 +22,7 @@
 | 10 | [`rescale_mem_range_seriesToCp`](10-rescale_mem_range_seriesToCp.md) | lemma | 293–318 | — | — | ⬜ | *not described yet* |
 | 11 | [`norm_coeff_le_one_of_lt`](11-norm_coeff_le_one_of_lt.md) | lemma | 321–343 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [InseparableDegree.lean](../InseparableDegree.lean/README.md) · [LogTheta.lean](../../Integrality/LogTheta.lean/README.md)
+**Uses files:** [`src/Lib/CM/FormalGroup/InseparableDegree.lean`](../InseparableDegree.lean/README.md) · [`src/Lib/CM/Integrality/LogTheta.lean`](../../Integrality/LogTheta.lean/README.md)
 
-**Used by files:** [FrobeniusCongruence.lean](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/README.md)
+**Used by files:** [`src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/README.md)
 <!-- /frag:index -->

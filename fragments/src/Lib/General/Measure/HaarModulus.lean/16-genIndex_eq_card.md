@@ -41,14 +41,14 @@ content_hash: 2335fb1ec73d
 
 **Used by:**
 - [`genIndex_locIdele_of_v_eq_exp_neg_one`](../../../Adelic/Adeles/IdeleModulus.lean/13-genIndex_locIdele_of_v_eq_exp_neg_one.md#frag-1f4f64f1) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
-- [`genIndex_det_eq_one`](17-genIndex_det_eq_one.md#frag-3cecdb72)
-- [`exists_ideal_cardQuot_eq`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/06-exists_ideal_cardQuot_eq.md#frag-80d16eb7) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
-- [`heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul`](../../../LocalGL/Iwahori/HeckeDegrees.lean/08-heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul.md#frag-8e7f7fb7) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`genIndex_eq_inv_finIdeleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/14-genIndex_eq_inv_finIdeleAbs.md#frag-9a03d384) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`genIndex_eq_inv_norm`](../../../Adelic/Adeles/IdeleModulus.lean/15-genIndex_eq_inv_norm.md#frag-b5a18844) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
+- [`genIndex_det_eq_one`](17-genIndex_det_eq_one.md#frag-3cecdb72)
 - [`one_le_genIndex`](22-one_le_genIndex.md#frag-e581f745)
-- [`meetNorm_le_genIndex_star`](../../../../New/Spanning/Unfolding/Climbing.lean/53-meetNorm_le_genIndex_star.md#frag-e8e115d0) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul`](../../../LocalGL/Iwahori/HeckeDegrees.lean/08-heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul.md#frag-8e7f7fb7) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`exists_ideal_cardQuot_eq`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/06-exists_ideal_cardQuot_eq.md#frag-80d16eb7) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`Modulus.finIdeleAbs_generator`](../../../Weil/DualPair/Flip.lean/15-Modulus.finIdeleAbs_generator.md#frag-ef41ed19) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`meetNorm_le_genIndex_star`](../../../../New/Spanning/Unfolding/Climbing.lean/53-meetNorm_le_genIndex_star.md#frag-e8e115d0) · `src/New/Spanning/Unfolding/Climbing.lean`
 <!-- /frag:links -->
 
 <a id="frag-948204c9"></a>

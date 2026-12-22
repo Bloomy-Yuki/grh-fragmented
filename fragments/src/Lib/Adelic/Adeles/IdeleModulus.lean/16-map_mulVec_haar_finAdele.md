@@ -46,9 +46,9 @@ content_hash: 5e411b2fd16f
 - [`genIndex_eq_inv_finIdeleAbs`](14-genIndex_eq_inv_finIdeleAbs.md#frag-740cff28)
 
 **Used by:**
-- [`latticeMeasure_inter_eq_glMultiplier`](../../../Weil/Construction/FiniteMultiplier.lean/50-latticeMeasure_inter_eq_glMultiplier.md#frag-8b94a3c4) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`volume_map_mulVec_adele`](17-volume_map_mulVec_adele.md#frag-bb839149)
 - [`finProjAction`](../../../Weil/Construction/FiniteCocycle.lean/02-finProjAction.md#frag-e6d35339) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`latticeMeasure_inter_eq_glMultiplier`](../../../Weil/Construction/FiniteMultiplier.lean/50-latticeMeasure_inter_eq_glMultiplier.md#frag-8b94a3c4) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 <!-- /frag:links -->
 
 <a id="frag-07b4c879"></a>

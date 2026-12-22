@@ -41,12 +41,12 @@ content_hash: c096d0593572
 - [`exists_pow_eq`](../../../General/Algebra/AbsIntegrallyClosed.lean/06-exists_pow_eq.md#frag-21a745a1) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 
 **Used by:**
-- [`PadicTest.exists_rootSystem_periodicSeq`](../../../PadicComparison/ToricTower.lean/30-PadicTest.exists_rootSystem_periodicSeq.md#frag-10f7caa5) · `src/Lib/PadicComparison/ToricTower.lean`
 - [`exists_crysPeriodAlgebra`](../../../PadicComparison/Crystalline/ComparisonMap.lean/05-exists_crysPeriodAlgebra.md#frag-78e4a43a) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`fontaineTheta_surjective_of_isAbsIntegrallyClosed`](10-fontaineTheta_surjective_of_isAbsIntegrallyClosed.md#frag-9af85381)
 - [`exists_period_twist`](../../../PadicComparison/CrystallineFrobenius.lean/09-exists_period_twist.md#frag-a16ac4b2) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`toRingHom_algebraMap_witt_eq`](../../../PadicComparison/CrystallineFrobenius.lean/15-toRingHom_algebraMap_witt_eq.md#frag-a92e2f33) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`PadicTest.exists_rootSystem_periodicSeq`](../../../PadicComparison/ToricTower.lean/30-PadicTest.exists_rootSystem_periodicSeq.md#frag-10f7caa5) · `src/Lib/PadicComparison/ToricTower.lean`
 - [`exists_chart_of_pow_mul_eq_neg`](../../Kisin/Charts.lean/07-exists_chart_of_pow_mul_eq_neg.md#frag-bed9ccba) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`fontaineTheta_surjective_of_isAbsIntegrallyClosed`](10-fontaineTheta_surjective_of_isAbsIntegrallyClosed.md#frag-9af85381)
 <!-- /frag:links -->
 
 <a id="frag-2847578f"></a>

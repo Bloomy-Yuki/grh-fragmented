@@ -43,17 +43,17 @@ content_hash: e340377a9170
 - [`pairDiscriminant`, `discriminantBound`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-726e1345) · `src/New/Spanning/RemainingTerms/Data.lean`
 
 **Used by:**
-- [`sum_termSize_mul_le`](../Sum.lean/10-sum_termSize_mul_le.md#frag-054c01fc) · `src/New/Spanning/RemainingTerms/Sum.lean`
 - [`sum_pairDiscriminant_inv_le_tsum`](08-sum_pairDiscriminant_inv_le_tsum.md#frag-4062be5e)
 - [`sum_pairDiscriminant_inv_le`](09-sum_pairDiscriminant_inv_le.md#frag-88d9a4c5)
 - [`IsNearPairOverAgreeingBlock.mem_boundedDiscNearPairs`](../Sum.lean/05-IsNearPairOverAgreeingBlock.mem_boundedDiscNearPairs.md#frag-8b72b860) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`sum_termSize_mul_le`](../Sum.lean/10-sum_termSize_mul_le.md#frag-054c01fc) · `src/New/Spanning/RemainingTerms/Sum.lean`
 <!-- /frag:links -->
 
 <a id="frag-12ee57a6"></a>
 ## 1 · `boundedDiscNearPairs` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0fc6c9e41348 noted=0fc6c9e41348 -->

@@ -41,9 +41,9 @@ content_hash: f06dc3e74197
 - [`weylGramOver_posDef`](../WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 
 **Used by:**
+- [`weylNormSq_cartanProduct`](../../Dual.lean/34-weylNormSq_cartanProduct.md#frag-37e39c62) · `src/Lib/GLn/Dual.lean`
 - [`dotProduct_weylGram_schur_diagonal_le`](../SchurNorm.lean/06-dotProduct_weylGram_schur_diagonal_le.md#frag-0e39e219) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
 - [`weylNormSq_schur_le`](../SchurNorm.lean/08-weylNormSq_schur_le.md#frag-17c73368) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
-- [`weylNormSq_cartanProduct`](../../Dual.lean/34-weylNormSq_cartanProduct.md#frag-37e39c62) · `src/Lib/GLn/Dual.lean`
 - [`sqrt_weylNormSq_le_of_dual`](../../../General/LinearAlgebra/MatrixNormBounds.lean/05-sqrt_weylNormSq_le_of_dual.md#frag-b0e8be82) · `src/Lib/General/LinearAlgebra/MatrixNormBounds.lean`
 - [`exists_frame_weightRep_eq_intCast`](../../../../New/OneLift/LiftVolumeHeight.lean/14-exists_frame_weightRep_eq_intCast.md#frag-daa28673) · `src/New/OneLift/LiftVolumeHeight.lean`
 <!-- /frag:links -->
@@ -52,7 +52,7 @@ content_hash: f06dc3e74197
 ## 1 · `coe_weylNormSq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cb4fa9299529 noted=cb4fa9299529 -->

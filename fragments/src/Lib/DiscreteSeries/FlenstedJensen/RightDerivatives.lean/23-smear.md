@@ -41,25 +41,25 @@ content_hash: 4d37bee7b16e
 - [`integrable_bump_inv_smul`](22-integrable_bump_inv_smul.md#frag-60b23af3)
 
 **Used by:**
+- [`smear_apply_eq_integral_inv_mul`](24-smear_apply_eq_integral_inv_mul.md#frag-aaa3c86f)
+- [`hasDerivAt_smear`](25-hasDerivAt_smear.md#frag-c6d83840)
+- [`rightDeriv_smear`](26-rightDeriv_smear.md#frag-bb0da38e)
 - [`exists_smear_dsCoeffSmooth_eq`](../SquareIntegrability.lean/17-exists_smear_dsCoeffSmooth_eq.md#frag-02c446f7) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`rightDeriv_smear`](26-rightDeriv_smear.md#frag-2e712676)
-- [`exists_derivative_kernels`](../../../../New/Spanning/Bessel/SchurBound.lean/07-exists_derivative_kernels.md#frag-35bcd227) · `src/New/Spanning/Bessel/SchurBound.lean`
-- [`HCParam.HasLargeGap.exists_bump_conv_dsKernel`](../../Rigidity/KernelFixes.lean/09-HCParam.HasLargeGap.exists_bump_conv_dsKernel.md#frag-3e0c4b2e) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`convolve_formalDegree_mul_dsCoeffInFrame_comp_frameEquiv`](../../../../New/Spanning/Bessel/SchurBound.lean/05-convolve_formalDegree_mul_dsCoeffInFrame_comp_frameEquiv.md#frag-8de9c77f) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`inner_smear_rightRegularL2_toL2_dsGenerator`](../SquareIntegrability.lean/26-inner_smear_rightRegularL2_toL2_dsGenerator.md#frag-9f62f855) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`rightRegularL2_toL2_eq_smear`](../SquareIntegrability.lean/27-rightRegularL2_toL2_eq_smear.md#frag-a12e99ff) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`isDerivedAction_toL2`](../SquareIntegrability.lean/28-isDerivedAction_toL2.md#frag-a4b8decb) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`smear_apply_eq_integral_inv_mul`](24-smear_apply_eq_integral_inv_mul.md#frag-aaa3c86f)
-- [`hasDerivAt_smear`](25-hasDerivAt_smear.md#frag-c6d83840)
+- [`HCParam.HasLargeGap.exists_bump_conv_dsKernel`](../../Rigidity/KernelFixes.lean/09-HCParam.HasLargeGap.exists_bump_conv_dsKernel.md#frag-3e0c4b2e) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`exists_mem_filtration_smear_word`](../../../../New/Spanning/Bessel/SchurBound.lean/03-exists_mem_filtration_smear_word.md#frag-e5fc1538) · `src/New/Spanning/Bessel/SchurBound.lean`
+- [`convolve_formalDegree_mul_dsCoeffInFrame_comp_frameEquiv`](../../../../New/Spanning/Bessel/SchurBound.lean/05-convolve_formalDegree_mul_dsCoeffInFrame_comp_frameEquiv.md#frag-f47a2975) · `src/New/Spanning/Bessel/SchurBound.lean`
+- [`exists_derivative_kernels`](../../../../New/Spanning/Bessel/SchurBound.lean/07-exists_derivative_kernels.md#frag-35bcd227) · `src/New/Spanning/Bessel/SchurBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-0573cecc"></a>
 ## 1 · `smear` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5dc10009e243 noted=5dc10009e243 -->

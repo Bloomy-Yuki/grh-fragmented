@@ -47,7 +47,7 @@ content_hash: 33a67cbbed3f
 ## 1 · `IsAppellHumbert.mul_riemannPhase` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe7873a17c78 noted=fe7873a17c78 -->

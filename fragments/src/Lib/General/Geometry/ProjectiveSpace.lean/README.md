@@ -60,7 +60,7 @@
 | 48 | [`picClass_pow`](48-picClass_pow.md) | lemma | 933–934 | — | — | ⬜ | *not described yet* |
 | 49 | [`IsProjEmbedding.pow`](49-IsProjEmbedding.pow.md) | lemma | 937–948 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LineBundles.lean](../LineBundles.lean/README.md)
+**Uses files:** [`src/Lib/General/Geometry/LineBundles.lean`](../LineBundles.lean/README.md)
 
-**Used by files:** [NoetherNormalization.lean](../../../Cohomology/PointClass/NoetherNormalization.lean/README.md) · [DenseComplexPoints.lean](../DenseComplexPoints.lean/README.md) · [Pairings.lean](../../../Shimura/AbelianScheme/Pairings.lean/README.md) · [HolomorphicFamilies.lean](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/PointClass/NoetherNormalization.lean`](../../../Cohomology/PointClass/NoetherNormalization.lean/README.md) · [`src/Lib/General/Geometry/DenseComplexPoints.lean`](../DenseComplexPoints.lean/README.md) · [`src/Lib/Shimura/AbelianScheme/Pairings.lean`](../../../Shimura/AbelianScheme/Pairings.lean/README.md) · [`src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/README.md)
 <!-- /frag:index -->

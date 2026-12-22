@@ -53,7 +53,7 @@ content_hash: 020517d0edcf
 ## 1 · `IsLatticeOfRank.map_of_hasLeftInv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=36c8f7d70990 noted=36c8f7d70990 -->

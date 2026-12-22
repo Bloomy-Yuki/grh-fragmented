@@ -45,17 +45,17 @@ content_hash: 6ed16e1fba77
 
 **Used by:**
 - [`Parameters.isVacuumCombination_of_isAdmissibleCombination`](25-Parameters.isVacuumCombination_of_isAdmissibleCombination.md#frag-1970aaa1)
-- [`Parameters.norm_jet_le_of_isVacuumCombination`](30-Parameters.norm_jet_le_of_isVacuumCombination.md#frag-2102e228)
 - [`Parameters.isVacuumCombination_finHeisenbergOp`](26-Parameters.isVacuumCombination_finHeisenbergOp.md#frag-5aa4a8e0)
-- [`isVacuumCombination_vacuumDatum`](../ThetaLiftGauge.lean/21-isVacuumCombination_vacuumDatum.md#frag-cd45505f) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`Parameters.norm_jet_le_of_isVacuumCombination`](30-Parameters.norm_jet_le_of_isVacuumCombination.md#frag-2102e228)
 - [`Parameters.sqrt_weylNormSq_schurJet_le_of_isVacuumCombination`](34-Parameters.sqrt_weylNormSq_schurJet_le_of_isVacuumCombinatio.md#frag-e6f44517)
+- [`isVacuumCombination_vacuumDatum`](../ThetaLiftGauge.lean/21-isVacuumCombination_vacuumDatum.md#frag-cd45505f) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 <!-- /frag:links -->
 
 <a id="frag-48053e83"></a>
 ## 1 · `Parameters.IsVacuumCombination` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=88b7aab871ff noted=88b7aab871ff -->

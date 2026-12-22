@@ -44,34 +44,34 @@ content_hash: 7d929b010293
 - [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`liftTamePart`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-01ee6540) · `src/New/Reduction/Data/LevelAndTwists.lean`
-- [`exchangePair`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/04-exchangePair.md#frag-0a7d3e1b) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`chiMLocal_eq_one_of_not_isChosen`, `orderOf_chiMLocal`, `chiMLocal_of_isChosen`](10-chiMLocal_of_isChosen-and-2-more.md#frag-1949b51a)
-- [`IsLiftSetting.exists_isCommonRootPower_of_eq_X_sub_one`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/12-IsLiftSetting.exists_isCommonRootPower_of_eq_X_sub_one.md#frag-1a2fe028) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`untwistedLiftChar_hasWeight`](../../../Reduction/Data/LevelAndTwists.lean/20-untwistedLiftChar_hasWeight.md#frag-215e7ae0) · `src/New/Reduction/Data/LevelAndTwists.lean`
-- [`heightLe_inv_ratio`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/20-heightLe_inv_ratio.md#frag-3705544e) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`quotientPair`](../../../Determinant/Chain/Moduli.lean/16-quotientPair.md#frag-432aade4) · `src/New/Determinant/Chain/Moduli.lean`
-- [`IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynomial`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/11-IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynom.md#frag-43f3ad3b) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`chiMLocal_zpow_eq_one_of_not_isChosen`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/03-k_add_six_le_t-and-6-more.md#frag-4e38aafe) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`squarePair`](../../../Determinant/AuxiliaryForms/Turns.lean/23-squarePair.md#frag-611c0c83) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`chiMLocal_zpow_mul_pow_eq_one`](12-chiMLocal_zpow_mul_pow_eq_one-and-1-more.md#frag-76585e9a)
-- [`chiMLocal_apply_eq_one_of_pow_q₁_eq_one`](11-chiMLocal_apply_eq_one_of_pow_q1_eq_one.md#frag-76cf3127)
-- [`chiMLocal_zpow_ne_one_iff_isChosen`](../../../UpperBound/Objects/LiftChains.lean/33-chiMLocal_zpow_ne_one_iff_isChosen.md#frag-77e658e6) · `src/New/UpperBound/Objects/LiftChains.lean`
-- [`IsRepOfType.isMainSummandLike_twistByChar`](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/10-IsRepOfType.isMainSummandLike_twistByChar.md#frag-79d5cfd7) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`chiM_hasWeight`](16-chiZero_hasWeight-and-1-more.md#frag-7d4830a3)
-- [`IsLiftSetting`](../../../Congruences/GaloisRepresentations/SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`IsRepOfType.isMainSummandLike`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/16-IsRepOfType.isMainSummandLike.md#frag-8e808c51) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`exists_char_hasWeight`](14-exists_char_hasWeight.md#frag-945ada89)
 - [`isLiftSetting_mainPair`](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/04-isLiftSetting_mainPair.md#frag-db15e8d6) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4) · `src/New/Determinant/Twist/FitTwists.lean`
+- [`IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynomial`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/11-IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynom.md#frag-43f3ad3b) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsLiftSetting.exists_isCommonRootPower_of_eq_X_sub_one`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/12-IsLiftSetting.exists_isCommonRootPower_of_eq_X_sub_one.md#frag-1a2fe028) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`IsLiftSetting.exists_isCommonRootPower`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/13-IsLiftSetting.exists_isCommonRootPower.md#frag-ff5a8c4a) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsRepOfType.isMainSummandLike`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/16-IsRepOfType.isMainSummandLike.md#frag-8e808c51) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsRepOfType.isMainSummandLike_twistByChar`](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/10-IsRepOfType.isMainSummandLike_twistByChar.md#frag-79d5cfd7) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`IsLiftSetting`](../../../Congruences/GaloisRepresentations/SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`chiMLocal_of_isChosen`, `orderOf_chiMLocal`, `chiMLocal_eq_one_of_not_isChosen`](10-chiMLocal_of_isChosen-and-2-more.md#frag-6fd5b522)
+- [`chiMLocal_apply_eq_one_of_pow_q₁_eq_one`](11-chiMLocal_apply_eq_one_of_pow_q1_eq_one.md#frag-fbdb0ef3)
+- [`chiMLocal_zpow_mul_pow_eq_one`](12-chiMLocal_zpow_mul_pow_eq_one-and-1-more.md#frag-76585e9a)
+- [`exists_char_hasWeight`](14-exists_char_hasWeight.md#frag-945ada89)
+- [`chiM_hasWeight`](16-chiZero_hasWeight-and-1-more.md#frag-7d4830a3)
+- [`squarePair`](../../../Determinant/AuxiliaryForms/Turns.lean/23-squarePair.md#frag-611c0c83) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`quotientPair`](../../../Determinant/Chain/Moduli.lean/16-quotientPair.md#frag-432aade4) · `src/New/Determinant/Chain/Moduli.lean`
+- [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4) · `src/New/Determinant/Twist/FitTwists.lean`
+- [`chiMLocal_zpow_eq_one_of_not_isChosen`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/03-k_add_six_le_t-and-6-more.md#frag-4e38aafe) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`exchangePair`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/04-exchangePair.md#frag-0a7d3e1b) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`heightLe_inv_ratio`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/20-heightLe_inv_ratio.md#frag-3705544e) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`untwistedLiftChar_hasWeight`](../../../Reduction/Data/LevelAndTwists.lean/20-untwistedLiftChar_hasWeight.md#frag-c331f1da) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`liftTamePart`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-01ee6540) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`chiMLocal_zpow_ne_one_iff_isChosen`](../../../UpperBound/Objects/LiftChains.lean/33-chiMLocal_zpow_ne_one_iff_isChosen.md#frag-77e658e6) · `src/New/UpperBound/Objects/LiftChains.lean`
 <!-- /frag:links -->
 
 <a id="frag-04eedf07"></a>
 ## 1 · `chiMLocal` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9f38adf14d75 noted=9f38adf14d75 -->

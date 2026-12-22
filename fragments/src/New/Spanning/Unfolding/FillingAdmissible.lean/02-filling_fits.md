@@ -60,17 +60,17 @@ content_hash: 6705251f51f3
 - [`Seesaw.commute_scalarFin`](../../../../Lib/Weil/DualPair/FiniteAction.lean/04-Seesaw.commute_scalarFin.md#frag-8b4f633b) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 
 **Used by:**
-- [`comap_inclXFin_zero_chosenLevel`, `inclXFin_zero_mem_stdLevel_iff`](03-inclXFin_zero_mem_stdLevel_iff-and-1-more.md#frag-205380ec)
-- [`exists_poincareAt_eq_poincareMap_comp`](../SeriesPeriod.lean/28-exists_poincareAt_eq_poincareMap_comp.md#frag-312c1f4c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`targetDim_le_card_mul_besselDegree_mul_mass`](../../SecondMoment/SpanningTheorem.lean/04-targetDim_le_card_mul_besselDegree_mul_mass.md#frag-48a71e31) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`filling_reduction_surjective`](22-filling_reduction_surjective.md#frag-4d1af852)
-- [`poincare_eq_poincareMap_comp`](../SeriesPeriod.lean/30-poincare_eq_poincareMap_comp.md#frag-66bbe1da) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`sourceFormCoords`](04-sourceFormCoords.md#frag-a5d8780a)
-- [`mainSecondMoment_div_identitySecondMoment_eq`](23-mainSecondMoment_div_identitySecondMoment_eq.md#frag-ab9878ee)
-- [`card_besselSystem_le_add_pow`](06-card_besselSystem_le_add_pow.md#frag-b34dc5ff)
 - [`hasAmplitudeBlocks_scaledPoincare`](../../SecondMoment/SpanningTheorem.lean/10-hasAmplitudeBlocks_scaledPoincare.md#frag-bbb0850f) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`inclXFin_zero_mem_stdLevel_iff`, `comap_inclXFin_zero_chosenLevel`](03-inclXFin_zero_mem_stdLevel_iff-and-1-more.md#frag-feeaf298)
+- [`sourceFormCoords`](04-sourceFormCoords.md#frag-a5d8780a)
+- [`card_besselSystem_le_add_pow`](06-card_besselSystem_le_add_pow.md#frag-b34dc5ff)
 - [`filling_besselDegree_eq_exp_sum`](11-filling_besselDegree_eq_exp_sum.md#frag-d050e1f6)
+- [`filling_reduction_surjective`](22-filling_reduction_surjective.md#frag-4d1af852)
+- [`mainSecondMoment_div_identitySecondMoment_eq`](23-mainSecondMoment_div_identitySecondMoment_eq.md#frag-ab9878ee)
 - [`instance : D.filling.IsAdmissible`](27-instance-D.filling.IsAdmissible.md#frag-f69222f3)
+- [`exists_poincareAt_eq_poincareMap_comp`](../SeriesPeriod.lean/28-exists_poincareAt_eq_poincareMap_comp.md#frag-9a48dd4d) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`poincare_eq_poincareMap_comp`](../SeriesPeriod.lean/30-poincare_eq_poincareMap_comp.md#frag-66bbe1da) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-4a38336f"></a>

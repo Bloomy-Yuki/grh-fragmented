@@ -65,8 +65,8 @@ content_hash: e82e44a6b33b
 - [`Gauge.one_le_loss`](../Correlations.lean/06-Gauge.one_le_loss.md#frag-424cb138) · `src/New/Spanning/Frames/Correlations.lean`
 
 **Used by:**
-- [`enorm_floorForm_le`](16-enorm_floorForm_le.md#frag-4af5f00d)
 - [`lintegral_formMajorant_ne_top`](11-lintegral_formMajorant_ne_top.md#frag-add7d8a3)
+- [`enorm_floorForm_le`](16-enorm_floorForm_le.md#frag-4af5f00d)
 - [`setLIntegral_compl_congruenceSubgroup_le_pow`](21-setLIntegral_compl_congruenceSubgroup_le_pow.md#frag-ef2487f0)
 <!-- /frag:links -->
 

@@ -52,8 +52,8 @@ content_hash: ec1ce1037810
 - [`card_ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`exists_stickelbergerSystem_β_le_and_norm_eq`](14-exists_stickelbergerSystem_-_le_and_norm_eq.md#frag-0643387a)
 - [`ellVal_stickelbergerChar_tameGenerator_sub_one_le`](11-ellVal_stickelbergerChar_tameGenerator_sub_one_le.md#frag-0d6dde93)
+- [`exists_stickelbergerSystem_β_le_and_norm_eq`](14-exists_stickelbergerSystem_-_le_and_norm_eq.md#frag-0643387a)
 <!-- /frag:links -->
 
 <a id="frag-e9316da2"></a>

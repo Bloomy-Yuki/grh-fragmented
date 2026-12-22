@@ -42,15 +42,15 @@ content_hash: 79852a26b950
 
 **Used by:**
 - [`mem_thetaSpace_iff_isThetaFunction`](37-mem_thetaSpace_iff_isThetaFunction.md#frag-40c0a0c8)
-- [`dualLattice_fockForm_le_realLattice`](39-dualLattice_fockForm_le_realLattice.md#frag-be473a1d)
 - [`isAppellHumbert_realLattice`](38-isAppellHumbert_realLattice.md#frag-c64c1408)
+- [`dualLattice_fockForm_le_realLattice`](39-dualLattice_fockForm_le_realLattice.md#frag-be473a1d)
 <!-- /frag:links -->
 
 <a id="frag-67fa2953"></a>
 ## 1 · `mem_realLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=516c222bb260 noted=516c222bb260 -->

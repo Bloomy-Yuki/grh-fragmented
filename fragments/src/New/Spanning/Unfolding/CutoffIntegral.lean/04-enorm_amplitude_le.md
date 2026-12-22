@@ -49,7 +49,7 @@ content_hash: ecb270007bf3
 ## 1 · `enorm_amplitude_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=15378479884c noted=15378479884c -->

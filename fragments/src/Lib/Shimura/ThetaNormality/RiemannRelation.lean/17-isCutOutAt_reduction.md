@@ -55,8 +55,8 @@ content_hash: f2e9ccafa004
 - [`isSmallForm_iff_forall_eval_map_eq_zero`](15-isSmallForm_iff_forall_eval_map_eq_zero.md#frag-3202544a)
 
 **Used by:**
-- [`exists_isCutOutAt_and_hasPeakCharts`](../../ThetaModuli/UniversalFamily.lean/06-exists_isCutOutAt_and_hasPeakCharts.md#frag-2df241e5) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 - [`ThetaTori.ThetaTorus.isCutOutAt_range_thetaCoord`](../../ThetaModuli/FamilyFromPoints.lean/08-ThetaTori.ThetaTorus.isCutOutAt_range_thetaCoord.md#frag-bdbb2a03) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`exists_isCutOutAt_and_hasPeakCharts`](../../ThetaModuli/UniversalFamily.lean/06-exists_isCutOutAt_and_hasPeakCharts.md#frag-2df241e5) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 <!-- /frag:links -->
 
 <a id="frag-9be58f45"></a>

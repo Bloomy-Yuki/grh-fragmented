@@ -40,16 +40,16 @@ content_hash: 6d93710f3f73
 - [`firstColumnExponent`](07-firstColumnExponent.md#frag-59b41c0e)
 
 **Used by:**
+- [`exists_toPoly_eq_sum_multinomialMonomial`](12-exists_toPoly_eq_sum_multinomialMonomial.md#frag-83bf9aba)
+- [`toPoly_mem_span_multinomialMonomial_iff`](13-toPoly_mem_span_multinomialMonomial_iff.md#frag-be0889f2)
 - [`weylGauge_le_one_iff_mem_span`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/14-weylGauge_le_one_iff_mem_span.md#frag-61dc5183) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
-- [`toPoly_mem_span_multinomialMonomial_iff`](13-toPoly_mem_span_multinomialMonomial_iff.md#frag-797d30c2)
-- [`exists_toPoly_eq_sum_multinomialMonomial`](12-exists_toPoly_eq_sum_multinomialMonomial.md#frag-815e3259)
 <!-- /frag:links -->
 
 <a id="frag-4b958929"></a>
 ## 1 · `multinomialMonomial` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3c378d7fc53e noted=3c378d7fc53e -->

@@ -48,7 +48,7 @@ content_hash: e980acdd9149
 ## 1 · `instance : HasFlatValues (tateModule g)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=743b97b3634c noted=743b97b3634c -->

@@ -49,7 +49,7 @@ content_hash: 9f1c53474a7f
 ## 1 · `IsPotentiallyCrystalline.comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=71e9d3fac33b noted=71e9d3fac33b -->

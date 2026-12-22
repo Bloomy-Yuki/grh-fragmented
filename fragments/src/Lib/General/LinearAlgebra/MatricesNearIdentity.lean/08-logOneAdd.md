@@ -38,23 +38,23 @@ content_hash: d6d27175a925
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsLaplaceDatum.phase_logOneAdd`](../../../../New/Appendix/DiscreteSeries/Localization.lean/17-IsLaplaceDatum.phase_logOneAdd.md#frag-0afefbf1) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add_of_near`](../../../../New/Appendix/DiscreteSeries/Periods.lean/13-IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add_of_near.md#frag-122b2a1e) · `src/New/Appendix/DiscreteSeries/Periods.lean`
-- [`exists_norm_dsCoeff_div_cexp_sub_le`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/16-exists_norm_dsCoeff_div_cexp_sub_le.md#frag-5db6ff51) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
-- [`exp_logOneAdd`](18-exp_logOneAdd.md#frag-60022e42)
-- [`norm_logOneAdd_le`](23-norm_logOneAdd_le.md#frag-84aaaae3)
-- [`logOneAdd_mem_unitaryLie`](21-logOneAdd_mem_unitaryLie.md#frag-97a2a616)
-- [`IsExpansion.exists_det_one_add_mul_eq_exp`](../../../../New/Appendix/DiscreteSeries/MinorSecondOrder.lean/09-IsExpansion.exists_det_one_add_mul_eq_exp.md#frag-97f51bb8) · `src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`
-- [`norm_trace_logOneAdd_sub_le`](../../../../New/Appendix/DiscreteSeries/MinorSecondOrder.lean/04-norm_trace_logOneAdd_sub_le.md#frag-a72c5a53) · `src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`
-- [`det_one_add_eq_exp_trace_logOneAdd`](19-det_one_add_eq_exp_trace_logOneAdd.md#frag-ee724a14)
 - [`integral_trace_mul_inv_one_add_smul_mul`](13-intervalIntegrable_trace_mul_inv_one_add_smul_mul-and-1-more.md#frag-f2ca321f)
+- [`exp_logOneAdd`](18-exp_logOneAdd.md#frag-a79e8997)
+- [`det_one_add_eq_exp_trace_logOneAdd`](19-det_one_add_eq_exp_trace_logOneAdd.md#frag-ee724a14)
+- [`logOneAdd_mem_unitaryLie`](21-logOneAdd_mem_unitaryLie.md#frag-97a2a616)
+- [`norm_logOneAdd_le`](23-norm_logOneAdd_le.md#frag-84aaaae3)
+- [`exists_norm_dsCoeff_div_cexp_sub_le`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/16-exists_norm_dsCoeff_div_cexp_sub_le.md#frag-5db6ff51) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`IsLaplaceDatum.phase_logOneAdd`](../../../../New/Appendix/DiscreteSeries/Localization.lean/17-IsLaplaceDatum.phase_logOneAdd.md#frag-0afefbf1) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`norm_trace_logOneAdd_sub_le`](../../../../New/Appendix/DiscreteSeries/MinorSecondOrder.lean/04-norm_trace_logOneAdd_sub_le.md#frag-a72c5a53) · `src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`
+- [`IsExpansion.exists_det_one_add_mul_eq_exp`](../../../../New/Appendix/DiscreteSeries/MinorSecondOrder.lean/09-IsExpansion.exists_det_one_add_mul_eq_exp.md#frag-97f51bb8) · `src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`
+- [`IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add_of_near`](../../../../New/Appendix/DiscreteSeries/Periods.lean/13-IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add_of_near.md#frag-122b2a1e) · `src/New/Appendix/DiscreteSeries/Periods.lean`
 <!-- /frag:links -->
 
 <a id="frag-65c1d745"></a>
 ## 1 · `logOneAdd` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=efd2db70f72a noted=efd2db70f72a -->

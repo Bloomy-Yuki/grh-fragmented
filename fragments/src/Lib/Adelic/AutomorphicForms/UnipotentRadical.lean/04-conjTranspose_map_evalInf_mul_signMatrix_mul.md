@@ -51,7 +51,7 @@ content_hash: 126f5b50a547
 ## 1 · `conjTranspose_map_evalInf_mul_signMatrix_mul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=857f3534c270 noted=857f3534c270 -->

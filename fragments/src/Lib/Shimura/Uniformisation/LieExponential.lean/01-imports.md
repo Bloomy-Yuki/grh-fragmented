@@ -35,16 +35,17 @@ content_hash: dd05fba1c653
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/Uniformisation/LieExponential.lean` L2–51](../../../../../../src/Lib/Shimura/Uniformisation/LieExponential.lean#L2-L51) · **File overview:** [LieExponential.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Analysis/HolomorphicIntegrals.lean`](../../../General/Analysis/HolomorphicIntegrals.lean/README.md)
+- [`src/Lib/General/Geometry/GeometricPoints.lean`](../../../General/Geometry/GeometricPoints.lean/README.md)
+- [`src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`](../HolomorphicFamilies.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-80ff07d3"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1280f1b408fe noted=1280f1b408fe -->
@@ -57,10 +58,7 @@ import Lib.Shimura.Uniformisation.HolomorphicFamilies
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-223752fe"></a>

@@ -48,11 +48,11 @@ content_hash: e8637440371a
 **Used by:**
 - [`ratShift_zero`](../../../Weil/Construction/ThetaDictionary.lean/11-ratShift_zero-and-2-more.md#frag-b17b5901) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 - [`exists_mul_sigma_sq_eq_translatedX_mul_theta_sq`](../../../CM/Sigma/ThetaSections.lean/18-exists_mul_sigma_sq_eq_translatedX_mul_theta_sq.md#frag-da383108) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean`](../DimensionFormula.lean/03-IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean.md#frag-76b20e4a) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`isAmpleType`](../../GoodReduction/MultiplicativeNorm.lean/03-normShift_comm-and-2-more.md#frag-578d184d) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`exists_analyticFamily_positiveBall`](../../Uniformisation/BallModel.lean/17-exists_analyticFamily_positiveBall.md#frag-670ecc74) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean`](../DimensionFormula.lean/03-IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean.md#frag-76b20e4a) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
-- [`isPosRiemann_fockForm`](../../../Weil/Construction/ThetaDictionary.lean/04-isPosRiemann_fockForm.md#frag-b71a867b) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 - [`AnalyticFamily.heckeTranslate`](../../Uniformisation/BallModel.lean/21-AnalyticFamily.heckeTranslate.md#frag-fef8af8c) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`isPosRiemann_fockForm`](../../../Weil/Construction/ThetaDictionary.lean/04-isPosRiemann_fockForm.md#frag-b71a867b) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 - [`instance [h : IsPosRiemann B] [NeZero n] : IsPosRiemann (n…`](15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-0afe9d81)
 <!-- /frag:links -->
 

@@ -46,8 +46,8 @@ content_hash: fa56dfb9940a
 
 **Used by:**
 - [`exists_principal_mul_mem_box`](14-exists_principal_mul_mem_box.md#frag-5ed2d196)
-- [`exists_abs_sub_thetaSum_le_mul_rpow`](22-exists_abs_sub_thetaSum_le_mul_rpow.md#frag-61960d45)
 - [`volume_preimage_idele_mul_adelicBox`](19-volume_preimage_idele_mul_adelicBox.md#frag-c3290573)
+- [`exists_abs_sub_thetaSum_le_mul_rpow`](22-exists_abs_sub_thetaSum_le_mul_rpow.md#frag-61960d45)
 <!-- /frag:links -->
 
 <a id="frag-de9bad14"></a>

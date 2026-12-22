@@ -41,20 +41,20 @@ $$10^{12}C\le\log\log b,\ (\log b)^{100}\le x,\ x^{10^6}\le x_1,\ x_1^{10^6}\le 
 - [`New.Parameters.constantBound`](../AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`instance : D.HasLogUpper P.constantBound (Real.log D.logB)`, `instance : HasLogBound D u D.m (D.logX / 2 + (if u then 2 e…`, `instance : HasLogBound D u D.r (5 * D.logX + (if u then 3 e…`](22-instance-HasLogBound-D-u-if-u-then-4-else-0-and-3-more.md#frag-0be537e9)
-- [`instance {u : Bool} : D.HasLogBound u D.ϱ (D.logX / 2 + (if…`](../../../UpperBound/Objects/Rows.lean/03-instance-u-Bool-D.HasLogBound-u-D.-D.logX-2-if.md#frag-153ee84d) · `src/New/UpperBound/Objects/Rows.lean`
-- [`instance : HasLogBound D u D.natB D.logB`, `instance : HasLogBound D u D.gap (40 * D.logX + (if u then…`, `instance : HasLogBound D u D.halfGap (40 * D.logX + (if u t…`, `instance : HasLogBound D u D.a (D.logB + D.logX)`, `instance : HasLogBound D u D.offWeight (D.logB - D.logX₁ +…` …](28-instance-HasLogBound-D-u-D.M-if-u-then-22-else-20-and-5-more.md#frag-1bae61e6)
-- [`instance : HasLogBound D u D.logB (Real.log D.logB)`, `instance : D.HasLogUpper D.towerExp (Real.log D.logX₁)`, `instance : HasLogBound D u D.logX₁ (Real.log D.logX₁)`](17-instance-D.HasLogLower-F-l-D.HasLogUpper-F-1-l-and-9-more.md#frag-214a66ad)
-- [`instance : HasLogBound D u (D.n D.m) (5.5 * D.logX + (if u…`, `instance (i : Fin 2) : HasLogBound D u (D.levelPrime i) ((i…`, `hasLogBound_f`](26-hasLogBound_f-and-3-more.md#frag-22c3231d)
-- [`lt_of_hasLogBound`](21-hasLogUpper_of_le-and-5-more.md#frag-2719c0f7)
-- [`instance : HasLogBound D u D.t (5 * D.logX + (if u then 8 e…`, `instance : HasLogBound D u D.k (5 * D.logX + (if u then 3 e…`](24-instance-HasLogBound-D-u-D.k-5-D.logX-if-u-then-3-and-2-more.md#frag-488e67b5)
-- [`instance : D.HasLogUpper (P.q₂ D.towerExp) (D.logB / 9)`](../../../UpperBound/Objects/LiftChains.lean/34-instance-D.HasLogUpper-P.q2-D.towerExp-D.logB-9.md#frag-68a405d1) · `src/New/UpperBound/Objects/LiftChains.lean`
-- [`sum_allowedLoss_mul_log_le`](../../../UpperBound/Size/Estimates.lean/19-sum_allowedLoss_mul_log_le.md#frag-73cbe6b0) · `src/New/UpperBound/Size/Estimates.lean`
-- [`instance {u : Bool} : D.HasLogBound u (P.bigOmega D.towerEx…`](../LevelAndTwists.lean/12-instance-u-Bool-D.HasLogBound-u-P.bigOmega-D.towerEx.md#frag-8eb5608a) · `src/New/Reduction/Data/LevelAndTwists.lean`
-- [`instance {u : Bool} : D.HasLogBound u (D.weight σ) (D.logB…`](../LevelAndTwists.lean/03-instance-u-Bool-D.HasLogBound-u-D.weight-D.logB.md#frag-96f329c6) · `src/New/Reduction/Data/LevelAndTwists.lean`
-- [`instance {u : Bool} : D.HasLogBound u (Real.log D.N) (D.log…`](../LevelAndTwists.lean/15-instance-u-Bool-D.HasLogBound-u-Real.log-D.N-D.log-and-2-more.md#frag-a253327d) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`hasLogBound_deltaE`](../../../Derivatives/Field/ChosenPlaces.lean/21-hasLogBound_deltaE.md#frag-ae085237) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`instance {u : Bool} : D.HasLogBound u (D.weight σ) (D.logB…`](../LevelAndTwists.lean/03-instance-u-Bool-D.HasLogBound-u-D.weight-D.logB.md#frag-96f329c6) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`instance {u : Bool} : D.HasLogBound u (P.bigOmega D.towerEx…`](../LevelAndTwists.lean/12-instance-u-Bool-D.HasLogBound-u-P.bigOmega-D.towerEx.md#frag-8eb5608a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`instance {u : Bool} : D.HasLogBound u (Real.log D.N) (D.log…`](../LevelAndTwists.lean/15-instance-u-Bool-D.HasLogBound-u-Real.log-D.N-D.log-and-2-more.md#frag-a253327d) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`instance : HasLogBound D u D.logB (Real.log D.logB)`, `instance : HasLogBound D u D.logX₁ (Real.log D.logX₁)`, `instance : D.HasLogUpper D.towerExp (Real.log D.logX₁)`](17-instance-D.HasLogLower-F-l-D.HasLogUpper-F-1-l-and-9-more.md#frag-214a66ad)
+- [`lt_of_hasLogBound`](21-hasLogUpper_of_le-and-5-more.md#frag-2719c0f7)
+- [`instance : HasLogBound D u D.m (D.logX / 2 + (if u then 2 e…`, `instance : HasLogBound D u D.r (5 * D.logX + (if u then 3 e…`, `instance : D.HasLogUpper P.constantBound (Real.log D.logB)`](22-instance-HasLogBound-D-u-if-u-then-4-else-0-and-3-more.md#frag-28cb497f)
+- [`instance : HasLogBound D u D.k (5 * D.logX + (if u then 3 e…`, `instance : HasLogBound D u D.t (5 * D.logX + (if u then 8 e…`](24-instance-HasLogBound-D-u-D.k-5-D.logX-if-u-then-3-and-2-more.md#frag-de43d8ec)
 - [`instance : HasLogBound D u (towerDeg D.towerExp) (11 * D.lo…`](25-instance-HasLogBound-D-u-towerDeg-D.towerExp-11-D.lo.md#frag-db0359b2)
+- [`hasLogBound_f`, `instance : HasLogBound D u (D.n D.m) (5.5 * D.logX + (if u…`, `instance (i : Fin 2) : HasLogBound D u (D.levelPrime i) ((i…`](26-hasLogBound_f-and-3-more.md#frag-54bd8836)
+- [`instance : HasLogBound D u D.M ((if u then 22 else 20) * D.…`, `instance : HasLogBound D u D.halfGap (40 * D.logX + (if u t…`, `instance : HasLogBound D u D.gap (40 * D.logX + (if u then…`, `instance : HasLogBound D u D.a (D.logB + D.logX)`, `instance : HasLogBound D u D.natB D.logB` …](28-instance-HasLogBound-D-u-D.M-if-u-then-22-else-20-and-5-more.md#frag-f2cb5be9)
+- [`instance : D.HasLogUpper (P.q₂ D.towerExp) (D.logB / 9)`](../../../UpperBound/Objects/LiftChains.lean/34-instance-D.HasLogUpper-P.q2-D.towerExp-D.logB-9.md#frag-68a405d1) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`instance {u : Bool} : D.HasLogBound u D.ϱ (D.logX / 2 + (if…`](../../../UpperBound/Objects/Rows.lean/03-instance-u-Bool-D.HasLogBound-u-D.-D.logX-2-if.md#frag-153ee84d) · `src/New/UpperBound/Objects/Rows.lean`
+- [`sum_allowedLoss_mul_log_le`](../../../UpperBound/Size/Estimates.lean/19-sum_allowedLoss_mul_log_le.md#frag-73cbe6b0) · `src/New/UpperBound/Size/Estimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-04d5c15c"></a>

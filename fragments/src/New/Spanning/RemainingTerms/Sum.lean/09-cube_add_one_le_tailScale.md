@@ -53,7 +53,7 @@ content_hash: a75ad192fa2e
 ## 1 · `cube_add_one_le_tailScale` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9174ed9abbed noted=9174ed9abbed -->

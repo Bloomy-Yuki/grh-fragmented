@@ -40,8 +40,8 @@ content_hash: 694dfdb4e7a5
 - [`IsAppellHumbert.isCompact_range_norm_thetaShift`](39-IsAppellHumbert.isCompact_range_norm_thetaShift.md#frag-0db61a22)
 
 **Used by:**
-- [`IsAppellHumbert.eq_exp_of_ne_zero`](41-IsAppellHumbert.eq_exp_of_ne_zero.md#frag-5074819b)
 - [`sections_zero_le_const`](../../../CM/Sigma/ThetaSections.lean/40-sections_zero_le_const.md#frag-51343948) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`IsAppellHumbert.eq_exp_of_ne_zero`](41-IsAppellHumbert.eq_exp_of_ne_zero.md#frag-5074819b)
 <!-- /frag:links -->
 
 <a id="frag-1477e399"></a>

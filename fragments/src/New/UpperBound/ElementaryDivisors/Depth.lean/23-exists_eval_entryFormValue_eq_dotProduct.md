@@ -53,7 +53,7 @@ content_hash: 351373cb34fb
 ## 1 · `exists_eval_entryFormValue_eq_dotProduct` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b1e211b422ff noted=b1e211b422ff -->

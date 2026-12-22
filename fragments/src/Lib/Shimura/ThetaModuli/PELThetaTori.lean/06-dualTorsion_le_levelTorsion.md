@@ -39,22 +39,22 @@ content_hash: 5c71628a1cd3
 - [`levelTorsion`](05-Index-and-1-more.md#frag-64812eff)
 
 **Used by:**
-- [`Variety.exists_isThetaStructure`](../FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-00f90fb0) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`Variety.exists_isRegularOn_bicharacter`](../FamilyFromPoints.lean/16-Variety.exists_isRegularOn_bicharacter.md#frag-6c1f31a3) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.ThetaNull.IsNonvanishingIndex`](../FamilyFromPoints.lean/07-Variety.ThetaNull.IsNonvanishingIndex-and-1-more.md#frag-878c88c3) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`isThetaStructure`](../ThetaFamilyRigidity.lean/28-isThetaStructure.md#frag-884c54ab) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
-- [`exists_isTranslationLift_of_mem_dualLattice`](../../Uniformisation/TorusModel.lean/11-exists_isTranslationLift_of_mem_dualLattice.md#frag-a778574b) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`exists_hasThetaFibres`](../UniversalFamily.lean/17-exists_hasThetaFibres.md#frag-a78ee850) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`hasPeakCharts_of_hasGoodReduction`](../UniversalFamily.lean/05-hasPeakCharts_of_hasGoodReduction.md#frag-ae0f1468) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`HasPeakCharts`](../UniversalFamily.lean/04-HasPeakCharts.md#frag-b2cd7928) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`Variety.exists_isRegularOn_bicharacter`](../FamilyFromPoints.lean/16-Variety.exists_isRegularOn_bicharacter.md#frag-6c1f31a3) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_isThetaStructure`](../FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-00f90fb0) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`ThetaFamily`](../ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`isThetaStructure`](../ThetaFamilyRigidity.lean/28-isThetaStructure.md#frag-884c54ab) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`HasPeakCharts`](../UniversalFamily.lean/04-HasPeakCharts.md#frag-b2cd7928) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`hasPeakCharts_of_hasGoodReduction`](../UniversalFamily.lean/05-hasPeakCharts_of_hasGoodReduction.md#frag-ae0f1468) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`exists_hasThetaFibres`](../UniversalFamily.lean/17-exists_hasThetaFibres.md#frag-a78ee850) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`exists_isTranslationLift_of_mem_dualLattice`](../../Uniformisation/TorusModel.lean/11-exists_isTranslationLift_of_mem_dualLattice.md#frag-a778574b) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-3f257321"></a>
 ## 1 · `dualTorsion_le_levelTorsion` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=307913f85784 noted=307913f85784 -->

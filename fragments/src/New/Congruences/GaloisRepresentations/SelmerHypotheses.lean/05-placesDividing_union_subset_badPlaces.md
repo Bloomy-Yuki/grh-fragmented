@@ -43,13 +43,13 @@ content_hash: 28325fba28c0
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../../Selmer/TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`natCast_notMem_of_mem_conjClosure`](../RowsAndColumnsFromLabels.lean/20-natCast_notMem_of_mem_conjClosure.md#frag-6267eeaa) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`invAvatar_eq_one_of_mem_inertiaAbove`](../../FirstOrder/DenominatorBound.lean/09-invAvatar_eq_one_of_mem_inertiaAbove.md#frag-ee1ac23e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`exists_tame_relations`](../../FirstOrder/TraceRelations.lean/30-exists_tame_relations.md#frag-7c3d1274) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`notMem_and_star_notMem_range_union_places`](../BaseLevelOfLabel.lean/08-notMem_and_star_notMem_range_union_places.md#frag-dc9191da) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`natCast_notMem_of_mem_conjClosure`](../RowsAndColumnsFromLabels.lean/20-natCast_notMem_of_mem_conjClosure.md#frag-6267eeaa) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`not_isChosen_of_notMem_badPlaces`](../../Selmer/LValueSystems.lean/02-not_isChosen_of_notMem_badPlaces.md#frag-86eb83d6) · `src/New/Congruences/Selmer/LValueSystems.lean`
 - [`IsMainSummandLike.eventually_exists_selmerDatum`](../../Selmer/MainSummands.lean/15-IsMainSummandLike.eventually_exists_selmerDatum.md#frag-c81b418e) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`notMem_and_star_notMem_range_union_places`](../BaseLevelOfLabel.lean/08-notMem_and_star_notMem_range_union_places.md#frag-dc9191da) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`invAvatar_eq_one_of_mem_inertiaAbove`](../../FirstOrder/DenominatorBound.lean/09-invAvatar_eq_one_of_mem_inertiaAbove.md#frag-ee1ac23e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../../Selmer/TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-daa93b18"></a>

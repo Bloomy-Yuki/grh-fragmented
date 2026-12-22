@@ -51,7 +51,7 @@ content_hash: 607a651b17bd
 ## 1 · `neg_mem_flipSpace_Gamma_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=75849b473f1c noted=75849b473f1c -->

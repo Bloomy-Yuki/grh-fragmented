@@ -42,8 +42,8 @@ content_hash: 22794297d702
 - [`logOneAdd`](08-logOneAdd.md#frag-65c1d745)
 
 **Used by:**
-- [`norm_trace_logOneAdd_sub_le`](../../../../New/Appendix/DiscreteSeries/MinorSecondOrder.lean/04-norm_trace_logOneAdd_sub_le.md#frag-e2785553) · `src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`
 - [`IsLaplaceDatum.phase_logOneAdd`](../../../../New/Appendix/DiscreteSeries/Localization.lean/17-IsLaplaceDatum.phase_logOneAdd.md#frag-f83663cc) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`norm_trace_logOneAdd_sub_le`](../../../../New/Appendix/DiscreteSeries/MinorSecondOrder.lean/04-norm_trace_logOneAdd_sub_le.md#frag-e2785553) · `src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`
 <!-- /frag:links -->
 
 <a id="frag-dba66de6"></a>

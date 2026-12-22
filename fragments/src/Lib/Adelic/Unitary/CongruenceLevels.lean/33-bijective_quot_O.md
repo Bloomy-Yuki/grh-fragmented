@@ -40,8 +40,8 @@ content_hash: 92a175cc318b
 - [`exists_dvd_algebraMap_sub`](../../Adeles/Basic.lean/59-exists_dvd_algebraMap_sub.md#frag-35bc1d09) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`card_Ô_quot_span`](35-card_O-_quot_span.md#frag-0f6b12e7)
 - [`exists_reduction_and_idele_generator`](../../Adeles/LocalFactors.lean/05-exists_reduction_and_idele_generator.md#frag-9f861360) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`card_Ô_quot_span`](35-card_O-_quot_span.md#frag-0f6b12e7)
 - [`idealZeta_intAdeles_pow_le`](../../../SiegelWeil/Mass.lean/19-idealZeta_intAdeles_pow_le.md#frag-d1ba70f1) · `src/Lib/SiegelWeil/Mass.lean`
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 92a175cc318b
 ## 1 · `bijective_quot_Ô` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c7f7cd7a5a8e noted=c7f7cd7a5a8e -->

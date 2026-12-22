@@ -48,7 +48,7 @@ content_hash: 4a3b0d42cad2
 ## 1 · `TestOver.hasCoveringPoints` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d84ed959144e noted=d84ed959144e -->

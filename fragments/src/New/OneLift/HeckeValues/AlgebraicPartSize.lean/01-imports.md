@@ -35,16 +35,16 @@ content_hash: 6b0c79abd0b3
 <!-- frag:links -->
 **Source:** [`src/New/OneLift/HeckeValues/AlgebraicPartSize.lean` L2–46](../../../../../../src/New/OneLift/HeckeValues/AlgebraicPartSize.lean#L2-L46) · **File overview:** [AlgebraicPartSize.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`](../AlgebraicPartIntegrality.lean/README.md)
+- [`src/New/OneLift/HeckeValues/TwistedRatio.lean`](../TwistedRatio.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-2eba1ce3"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=105bcc908f8d noted=105bcc908f8d -->
@@ -56,10 +56,7 @@ import New.OneLift.HeckeValues.TwistedRatio
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-381fe948"></a>

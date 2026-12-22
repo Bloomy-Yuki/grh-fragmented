@@ -46,7 +46,7 @@ content_hash: 08ad3dc6cd7e
 ## 1 · `β_ne_top` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e282360b59fa noted=e282360b59fa -->

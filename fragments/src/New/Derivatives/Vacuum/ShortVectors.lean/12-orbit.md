@@ -42,15 +42,15 @@ content_hash: 6367a3bca2a0
 
 **Used by:**
 - [`isTightFrame_orbit`](13-isTightFrame_orbit.md#frag-5a3a6739)
-- [`exists_isTightFrame_factor_eq_add`](25-exists_isTightFrame_factor_eq_add.md#frag-6211016b)
 - [`isTightFrame_sumElim_inv_pow_orbit`](24-isTightFrame_sumElim_inv_pow_orbit.md#frag-cbf7c47c)
+- [`exists_isTightFrame_factor_eq_add`](25-exists_isTightFrame_factor_eq_add.md#frag-6211016b)
 <!-- /frag:links -->
 
 <a id="frag-bc37d955"></a>
 ## 1 · `orbit` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dd201eaf380f noted=dd201eaf380f -->

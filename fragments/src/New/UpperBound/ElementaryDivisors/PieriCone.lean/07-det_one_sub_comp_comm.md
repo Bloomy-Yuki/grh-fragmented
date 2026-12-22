@@ -45,7 +45,7 @@ content_hash: 2f279a840775
 ## 1 · `det_one_sub_comp_comm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=74fcbb36c6f3 noted=74fcbb36c6f3 -->

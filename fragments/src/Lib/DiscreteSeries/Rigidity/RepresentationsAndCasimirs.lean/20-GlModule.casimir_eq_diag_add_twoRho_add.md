@@ -42,8 +42,8 @@ content_hash: 3152a163e5d1
 - [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)
 
 **Used by:**
-- [`HCParam.IsKHighest.sum_card_sq_add_mul_nonneg`](23-HCParam.IsKHighest.sum_card_sq_add_mul_nonneg.md#frag-50f8a319)
 - [`HCParam.IsKHighest.casimirK_eq_smul`](21-HCParam.IsKHighest.casimirK_eq_smul.md#frag-d51b5e6e)
+- [`HCParam.IsKHighest.sum_card_sq_add_mul_nonneg`](23-HCParam.IsKHighest.sum_card_sq_add_mul_nonneg.md#frag-50f8a319)
 <!-- /frag:links -->
 
 <a id="frag-80f1d787"></a>

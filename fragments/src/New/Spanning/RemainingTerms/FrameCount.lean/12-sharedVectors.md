@@ -42,14 +42,14 @@ content_hash: 3ef66dfa2f06
 - [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 
 **Used by:**
-- [`IsFrameSet.encard_range_sharedVectors_le`](../FramesOverLattice.lean/11-IsFrameSet.encard_range_sharedVectors_le.md#frag-0322ae35) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
-- [`IsFrameSet.encard_le_of_sharedVectors_eq`](../FramesOverLattice.lean/13-IsFrameSet.encard_le_of_sharedVectors_eq.md#frag-2dacd9ef) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
-- [`exists_mem_classUnipotent₀_frameImage_mul_eq`](30-exists_mem_classUnipotent0_frameImage_mul_eq.md#frag-317e9883)
-- [`exists_frameImage_mul_eq_of_sub_mem`](../FramesOverLattice.lean/12-exists_frameImage_mul_eq_of_sub_mem.md#frag-4cea36fa) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
-- [`HasCellRank.norm_sharedVectors_le`](16-HasCellRank.norm_sharedVectors_le.md#frag-5ef72c0f)
 - [`HasCellRank.sharedVectors_mul_of_mem_besselU0`](15-HasCellRank.sharedVectors_mul_of_mem_besselU0.md#frag-7437383d)
-- [`isIntegral_sharedVectors`](../FramesOverLattice.lean/10-isIntegral_sharedVectors.md#frag-8079f22f) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`HasCellRank.norm_sharedVectors_le`](16-HasCellRank.norm_sharedVectors_le.md#frag-70a2fbdd)
 - [`frameImage_sub_mul_adjugate_apply_eq_zero`](28-frameImage_sub_mul_adjugate_apply_eq_zero.md#frag-c6839cac)
+- [`exists_mem_classUnipotent₀_frameImage_mul_eq`](30-exists_mem_classUnipotent0_frameImage_mul_eq.md#frag-317e9883)
+- [`isIntegral_sharedVectors`](../FramesOverLattice.lean/10-isIntegral_sharedVectors.md#frag-8079f22f) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`IsFrameSet.encard_range_sharedVectors_le`](../FramesOverLattice.lean/11-IsFrameSet.encard_range_sharedVectors_le.md#frag-0322ae35) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`exists_frameImage_mul_eq_of_sub_mem`](../FramesOverLattice.lean/12-exists_frameImage_mul_eq_of_sub_mem.md#frag-4cea36fa) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`IsFrameSet.encard_le_of_sharedVectors_eq`](../FramesOverLattice.lean/13-IsFrameSet.encard_le_of_sharedVectors_eq.md#frag-2dacd9ef) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 - [`IsFrameSet.encard_le_of_framePartX₀_eq`](../FramesOverLattice.lean/14-IsFrameSet.encard_le_of_framePartX0_eq.md#frag-c8ce72fd) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 <!-- /frag:links -->
 
@@ -57,7 +57,7 @@ content_hash: 3ef66dfa2f06
 ## 1 · `sharedVectors` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=392163ab82c4 noted=392163ab82c4 -->

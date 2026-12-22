@@ -49,8 +49,8 @@ content_hash: ed66c1ec6278
 - [`kronecker_mulVec_eq_matrixToVec`](../../DualPair/WeilAction.lean/05-kronecker_mulVec_eq_matrixToVec.md#frag-51f9e559) · `src/Lib/Weil/DualPair/WeilAction.lean`
 
 **Used by:**
-- [`ReadsAt.homSlice_localDatum`](../Slices.lean/26-ReadsAt.homSlice_localDatum.md#frag-1428af14) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`isAdapted_homSource`](09-isAdapted_homSource.md#frag-b8c2e9cf)
+- [`ReadsAt.homSlice_localDatum`](../Slices.lean/26-ReadsAt.homSlice_localDatum.md#frag-1428af14) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`homSlice_integrated_of_real`](../TargetZeroTerm.lean/06-homSlice_integrated_of_real.md#frag-0395eb8a) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 - [`exists_theta_homSlice_eq_mul_frameChar`](../../Periods/DescentVanishing.lean/33-exists_theta_homSlice_eq_mul_frameChar.md#frag-514f4a17) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 <!-- /frag:links -->

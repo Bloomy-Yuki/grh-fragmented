@@ -40,8 +40,8 @@ content_hash: 8eeb10dace60
 - [`Shape.n`, `Shape.r`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`IsCutBessel.scaledVolumeRatio_mul_pow_div_pow_le`](19-IsCutBessel.scaledVolumeRatio_mul_pow_div_pow_le.md#frag-b6bd72d8)
 - [`IsCutBessel.norm_le_of_mem_positionBall`](16-IsCutBessel.norm_le_of_mem_positionBall.md#frag-ceba0004)
+- [`IsCutBessel.scaledVolumeRatio_mul_pow_div_pow_le`](19-IsCutBessel.scaledVolumeRatio_mul_pow_div_pow_le.md#frag-b6bd72d8)
 <!-- /frag:links -->
 
 <a id="frag-8e973176"></a>

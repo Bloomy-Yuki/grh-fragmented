@@ -58,7 +58,7 @@ content_hash: 2e0eb05aeabf
 ## 1 · `PairRestrictBijective.exists_hodgeTateMap_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=842a88f0bb14 noted=842a88f0bb14 -->

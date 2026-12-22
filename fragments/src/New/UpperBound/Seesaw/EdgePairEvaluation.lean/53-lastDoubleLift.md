@@ -50,8 +50,8 @@ content_hash: 75a28fb826b9
 - [`stringMap`, `stringReversal`](../../../../Lib/Weil/Periods/Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
-- [`matchesDenominators_lastDoubleLift`](../AdmissibleEvaluation.lean/29-matchesDenominators_lastDoubleLift.md#frag-0f7bd5af) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`liftsNeighbours_lastDoubleLift`](../AdmissibleEvaluation.lean/28-liftsNeighbours_lastDoubleLift.md#frag-57df95e2) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`liftsNeighbours_lastDoubleLift`](../AdmissibleEvaluation.lean/28-liftsNeighbours_lastDoubleLift.md#frag-8a136d8d) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`matchesDenominators_lastDoubleLift`](../AdmissibleEvaluation.lean/29-matchesDenominators_lastDoubleLift.md#frag-34190d29) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 - [`doubleLiftEvalY`](56-doubleLiftEvalY.md#frag-a51e6227)
 <!-- /frag:links -->
 
@@ -59,7 +59,7 @@ content_hash: 75a28fb826b9
 ## 1 · `lastDoubleLift` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=63a59f691c10 noted=63a59f691c10 -->

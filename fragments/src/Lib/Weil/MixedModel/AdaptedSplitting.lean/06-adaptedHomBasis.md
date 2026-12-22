@@ -42,13 +42,13 @@ content_hash: 0f4e9541d80a
 - [`New.kroneckerGL`](../../DualPair/Kronecker.lean/02-New.kroneckerGL.md#frag-d00f61e5) · `src/Lib/Weil/DualPair/Kronecker.lean`
 
 **Used by:**
-- [`ReadsAt.homSlice_localDatum`](../Slices.lean/26-ReadsAt.homSlice_localDatum.md#frag-1428af14) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`lineTermBasis`](../../../SiegelWeil/Tower/LineTerms.lean/13-lineTermSplitting-and-1-more.md#frag-1865a3e2) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`frameAt_lineTermSplitting`](../../../SiegelWeil/Tower/LineTerms.lean/15-frameAt_lineTermSplitting.md#frag-524c78a6) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`frameAt_homSource`, `homSlice_eq_adapted_slice`](07-frameAt_homSource-and-1-more.md#frag-ca30e132)
+- [`isAdapted_homSource`](09-isAdapted_homSource.md#frag-5096a77c)
+- [`ReadsAt.homSlice_localDatum`](../Slices.lean/26-ReadsAt.homSlice_localDatum.md#frag-1428af14) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`exists_theta_homSlice_eq_mul_frameChar`](../../Periods/DescentVanishing.lean/33-exists_theta_homSlice_eq_mul_frameChar.md#frag-32641020) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`DescentsVanish.integral_frameChar_eq_zero`](../../Periods/DescentVanishing.lean/34-DescentsVanish.integral_frameChar_eq_zero.md#frag-39981acf) · `src/Lib/Weil/Periods/DescentVanishing.lean`
-- [`isAdapted_homSource`](09-isAdapted_homSource.md#frag-5096a77c)
-- [`frameAt_lineTermSplitting`](../../../SiegelWeil/Tower/LineTerms.lean/15-frameAt_lineTermSplitting.md#frag-524c78a6) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
-- [`homSlice_eq_adapted_slice`, `frameAt_homSource`](07-frameAt_homSource-and-1-more.md#frag-a8be024e)
 - [`exists_isSchwartzVector_realSlice_eq`](../../../../New/Determinant/Exchange/RealVectors.lean/02-exists_isSchwartzVector_realSlice_eq.md#frag-b25d31ad) · `src/New/Determinant/Exchange/RealVectors.lean`
 <!-- /frag:links -->
 
@@ -56,7 +56,7 @@ content_hash: 0f4e9541d80a
 ## 1 · `adaptedHomBasis` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=153a7ed9cef9 noted=153a7ed9cef9 -->

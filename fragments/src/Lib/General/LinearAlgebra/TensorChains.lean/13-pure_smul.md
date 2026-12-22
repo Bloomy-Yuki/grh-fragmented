@@ -40,8 +40,8 @@ content_hash: e7e403094c39
 - [`pure_zero`, `pure_succ`](07-pure_zero-and-1-more.md#frag-1afbde2a)
 
 **Used by:**
-- [`IsPathDatum.sum_lastPathPairing_omega_invariant`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/32-IsPathDatum.sum_lastPathPairing_omega_invariant.md#frag-01d0f733) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`pure_congr`](14-pure_congr.md#frag-c223a5e1)
+- [`IsPathDatum.sum_lastPathPairing_omega_invariant`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/32-IsPathDatum.sum_lastPathPairing_omega_invariant.md#frag-01d0f733) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`exists_isAdmissibleCombination_gluedVacuum`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/19-exists_isAdmissibleCombination_gluedVacuum.md#frag-d5e8424e) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: e7e403094c39
 ## 1 · `pure_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8a380cb2cf51 noted=8a380cb2cf51 -->

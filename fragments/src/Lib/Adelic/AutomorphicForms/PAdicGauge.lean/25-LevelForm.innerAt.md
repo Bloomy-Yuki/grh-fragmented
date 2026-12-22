@@ -46,28 +46,28 @@ content_hash: c650c6fc5635
 - [`LevelForm.toSmoothForm`](24-LevelForm.toSmoothForm.md#frag-38880072)
 
 **Used by:**
-- [`innerAt_formAction`](../../../../New/OneLift/TestedForms.lean/21-innerAt_formAction.md#frag-42953a63) · `src/New/OneLift/TestedForms.lean`
-- [`LevelForm.innerAt_eq_stdClassSum`](27-LevelForm.innerAt_eq_stdClassSum.md#frag-6348d7e1)
-- [`orthogonal_range_heckePolyOnForms_le_ker`](../../../../New/OneLift/TestedForms.lean/27-orthogonal_range_heckePolyOnForms_le_ker.md#frag-6c053676) · `src/New/OneLift/TestedForms.lean`
-- [`normSqAt_le_add_of_innerAt_eq_zero`](../../../../New/OneLift/TestedForms.lean/29-normSqAt_le_add_of_innerAt_eq_zero.md#frag-83d4233f) · `src/New/OneLift/TestedForms.lean`
-- [`innerAt_heckePolyOnForms_eq_zero`](../../../../New/OneLift/TestedForms.lean/26-innerAt_heckePolyOnForms_eq_zero.md#frag-9ee89c1c) · `src/New/OneLift/TestedForms.lean`
+- [`LevelForm.innerAt_eq_stdClassSum`](27-LevelForm.innerAt_eq_stdClassSum.md#frag-ed91c40c)
+- [`LevelForm.conj_innerAt`](28-LevelForm.conj_innerAt.md#frag-ffc2798f)
+- [`LevelForm.eq_zero_of_innerAt_self`](29-LevelForm.eq_zero_of_innerAt_self.md#frag-f8437904)
 - [`instance : NormedAddCommGroup (S.LevelForm H χ κ e)`](30-instance-NormedAddCommGroup-S.LevelForm-H-e.md#frag-9fdc2c30)
-- [`exists_adjoint_heckePolyOnForms_comm`](../../../../New/OneLift/TestedForms.lean/25-exists_adjoint_heckePolyOnForms_comm.md#frag-aeb56a5b) · `src/New/OneLift/TestedForms.lean`
+- [`LValueData.inner_centralRep_centralRep`](../../../../New/OneLift/HeckeValues/CentralAction.lean/03-LValueData.coe_centralRep_apply-and-1-more.md#frag-eb010c48) · `src/New/OneLift/HeckeValues/CentralAction.lean`
 - [`DescentPair.exists_invariant_pairing_eq_innerAt`](../../../../New/OneLift/TestedForms.lean/15-DescentPair.exists_invariant_pairing_eq_innerAt.md#frag-bc49eff5) · `src/New/OneLift/TestedForms.lean`
 - [`LevelPlaces.LevelForm.innerAt_heckePolyOnForms`](../../../../New/OneLift/TestedForms.lean/16-LevelPlaces.LevelForm.innerAt_heckePolyOnForms.md#frag-ca4600b7) · `src/New/OneLift/TestedForms.lean`
-- [`normSqAt_eq_re_innerAt`](../../../../New/OneLift/TestedForms.lean/28-normSqAt_eq_re_innerAt.md#frag-e2518969) · `src/New/OneLift/TestedForms.lean`
+- [`innerAt_formAction`](../../../../New/OneLift/TestedForms.lean/21-innerAt_formAction.md#frag-e049d3f3) · `src/New/OneLift/TestedForms.lean`
 - [`innerAt_groupAlgAction`](../../../../New/OneLift/TestedForms.lean/24-innerAt_groupAlgAction.md#frag-e7d293a4) · `src/New/OneLift/TestedForms.lean`
-- [`LValueData.inner_centralRep_centralRep`](../../../../New/OneLift/HeckeValues/CentralAction.lean/03-LValueData.coe_centralRep_apply-and-1-more.md#frag-eb010c48) · `src/New/OneLift/HeckeValues/CentralAction.lean`
+- [`exists_adjoint_heckePolyOnForms_comm`](../../../../New/OneLift/TestedForms.lean/25-exists_adjoint_heckePolyOnForms_comm.md#frag-aeb56a5b) · `src/New/OneLift/TestedForms.lean`
+- [`innerAt_heckePolyOnForms_eq_zero`](../../../../New/OneLift/TestedForms.lean/26-innerAt_heckePolyOnForms_eq_zero.md#frag-9ee89c1c) · `src/New/OneLift/TestedForms.lean`
+- [`orthogonal_range_heckePolyOnForms_le_ker`](../../../../New/OneLift/TestedForms.lean/27-orthogonal_range_heckePolyOnForms_le_ker.md#frag-6c053676) · `src/New/OneLift/TestedForms.lean`
+- [`normSqAt_eq_re_innerAt`](../../../../New/OneLift/TestedForms.lean/28-normSqAt_eq_re_innerAt.md#frag-e2518969) · `src/New/OneLift/TestedForms.lean`
+- [`normSqAt_le_add_of_innerAt_eq_zero`](../../../../New/OneLift/TestedForms.lean/29-normSqAt_le_add_of_innerAt_eq_zero.md#frag-83d4233f) · `src/New/OneLift/TestedForms.lean`
 - [`normSqAt_starProjection_le`](../../../../New/OneLift/TestedForms.lean/31-normSqAt_starProjection_le.md#frag-eb78db4d) · `src/New/OneLift/TestedForms.lean`
-- [`LevelForm.eq_zero_of_innerAt_self`](29-LevelForm.eq_zero_of_innerAt_self.md#frag-f8437904)
-- [`LevelForm.conj_innerAt`](28-LevelForm.conj_innerAt.md#frag-ffc2798f)
 <!-- /frag:links -->
 
 <a id="frag-c09dbd4c"></a>
 ## 1 · `LevelForm.innerAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9cc2e77039bb noted=9cc2e77039bb -->

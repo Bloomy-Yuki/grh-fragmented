@@ -43,9 +43,9 @@ content_hash: f51da53237ee
 - [`map_divLattice_mem`](08-map_divLattice_mem-and-3-more.md#frag-0fb84531)
 
 **Used by:**
-- [`hasShiftBound_of_torsionAction`](../MultiplicativeNorm.lean/22-hasShiftBound_of_torsionAction.md#frag-59c15d0c) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`averagedPullback_mem_thetaSpace`](../MultiplicativeNorm.lean/10-averagedPullback_mem_thetaSpace.md#frag-f289f03c) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`sum_normShift_eq_zero`](../MultiplicativeNorm.lean/14-sum_normShift_eq_zero.md#frag-f5ad68e5) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`hasShiftBound_of_torsionAction`](../MultiplicativeNorm.lean/22-hasShiftBound_of_torsionAction.md#frag-59c15d0c) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 <!-- /frag:links -->
 
 <a id="frag-d48fddf0"></a>

@@ -49,7 +49,7 @@ content_hash: 56d3039cece4
 ## 1 · `New.Variety.weylRep_of_scalar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=886f8dc17b61 noted=886f8dc17b61 -->

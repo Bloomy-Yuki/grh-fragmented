@@ -44,11 +44,11 @@ content_hash: fdd943f575ad
 - [`Model.integral_mul_beta_mul_eq`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-a7cefe0c) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
-- [`OrthogonalSum.exists_restriction`](32-OrthogonalSum.exists_restriction.md#frag-6e578590)
-- [`Rep.integrated_tmul`](29-Rep.integrated_tmul.md#frag-8af9624b)
-- [`OrthogonalSum.norm_tmul`](27-OrthogonalSum.norm_tmul.md#frag-a01432c6)
 - [`OrthogonalSum.modelInner_tmul`](26-OrthogonalSum.modelInner_tmul.md#frag-cf4bfb8f)
+- [`OrthogonalSum.norm_tmul`](27-OrthogonalSum.norm_tmul.md#frag-a01432c6)
 - [`OrthogonalSum.weilRep_tmul`](28-OrthogonalSum.weilRep_tmul.md#frag-de411b70)
+- [`Rep.integrated_tmul`](29-Rep.integrated_tmul.md#frag-8af9624b)
+- [`OrthogonalSum.exists_restriction`](32-OrthogonalSum.exists_restriction.md#frag-6e578590)
 <!-- /frag:links -->
 
 <a id="frag-3ce41453"></a>

@@ -48,7 +48,7 @@ content_hash: 2405bfbc2715
 ## 1 · `CoeffRing.exists_mem_of_mem_adjoin` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=99d2a9ef983c noted=99d2a9ef983c -->

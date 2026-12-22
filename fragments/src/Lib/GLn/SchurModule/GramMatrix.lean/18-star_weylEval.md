@@ -46,7 +46,7 @@ content_hash: aeabff0a5f88
 ## 1 · `star_weylEval` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bbefc8481e91 noted=bbefc8481e91 -->

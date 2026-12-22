@@ -51,8 +51,8 @@ content_hash: 0710895ddac3
 - [`isEdge_of_isJointHarmonic`](../../../../Lib/Weil/Lift.lean/24-isEdge_of_isJointHarmonic.md#frag-220057c9) · `src/Lib/Weil/Lift.lean`
 
 **Used by:**
+- [`DescentPair.FitsParams.isArrow_fockDatum`, `DescentPair.FitsParams.isArrow_swap_fockDatum`](../../../Determinant/Norms/AdjointThetaLift.lean/05-DescentPair.FitsParams.isArrow_fockDatum-and-1-more.md#frag-e8a506f1) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.isForm_normalizedDescent`](../../../Determinant/Norms/AdjointThetaLift.lean/13-DescentPair.isForm_normalizedDescent.md#frag-2750cd5d) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`DescentPair.FitsParams.isArrow_swap_fockDatum`, `DescentPair.FitsParams.isArrow_fockDatum`](../../../Determinant/Norms/AdjointThetaLift.lean/05-DescentPair.FitsParams.isArrow_fockDatum-and-1-more.md#frag-27f85965) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`lift_polyVector_blockDatum_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/02-lift_polyVector_blockDatum_eq_zero.md#frag-492bcfa9) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
@@ -60,7 +60,7 @@ content_hash: 0710895ddac3
 ## 1 · `FitsParams.isEdge` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b9cc7694c097 noted=b9cc7694c097 -->

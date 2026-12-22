@@ -40,17 +40,17 @@ content_hash: 592b9734bbaf
 - [`conjTranspose_J`](06-isHermitian_J-and-1-more.md#frag-51c50bc2)
 
 **Used by:**
-- [`gram_li`](../../../Weil/MixedModel/IsotropicSplitting.lean/20-gram_li.md#frag-6a274ce9) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`gram_kl`, `gram_ki`](../../../Weil/MixedModel/IsotropicSplitting.lean/18-gram_kl-and-1-more.md#frag-8b0e636f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`New.Space.card_eq_of_perp_subset`](../../Witt/IwasawaDecomposition.lean/09-New.Space.card_eq_of_perp_subset.md#frag-9c36b779) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`New.Space.exists_splitting_of_perp_eq`](../../Witt/IwasawaDecomposition.lean/10-New.Space.exists_splitting_of_perp_eq.md#frag-d2711e22) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [`gram_kl`, `gram_ki`](../../../Weil/MixedModel/IsotropicSplitting.lean/18-gram_kl-and-1-more.md#frag-8b0e636f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`gram_li`](../../../Weil/MixedModel/IsotropicSplitting.lean/20-gram_li.md#frag-6a274ce9) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 <!-- /frag:links -->
 
 <a id="frag-a039546b"></a>
 ## 1 · `conjTranspose_mul_J_mul_swap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=36555ea7d04b noted=36555ea7d04b -->

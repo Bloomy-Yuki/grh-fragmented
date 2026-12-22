@@ -44,8 +44,8 @@ content_hash: d9f4a907d296
 
 **Used by:**
 - [`sum_ratPhase_inv_smul`](../FourierInversion.lean/14-sum_ratPhase_inv_smul.md#frag-50a828ef) · `src/Lib/Weil/Construction/FourierInversion.lean`
-- [`Space.exists_smul_entireTheta_vacElem_eq`](../FourierInversion.lean/19-Space.exists_smul_entireTheta_vacElem_eq.md#frag-6918a529) · `src/Lib/Weil/Construction/FourierInversion.lean`
 - [`sum_ratPhase_star_smul`](../FourierInversion.lean/15-sum_ratPhase_star_smul.md#frag-a6ed52db) · `src/Lib/Weil/Construction/FourierInversion.lean`
+- [`Space.exists_smul_entireTheta_vacElem_eq`](../FourierInversion.lean/19-Space.exists_smul_entireTheta_vacElem_eq.md#frag-6918a529) · `src/Lib/Weil/Construction/FourierInversion.lean`
 <!-- /frag:links -->
 
 <a id="frag-0b49bdf8"></a>

@@ -39,34 +39,34 @@ content_hash: 45024b1b42ba
 
 **Used by:**
 - [`idealZeta_locProd_le`](../../Adelic/Adeles/SemilocalProducts.lean/11-idealZeta_locProd_le.md#frag-01ced662) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
-- [`one_add_enorm_measure_intVectors_sub_one_le`](../OneVector/SemilocalDensityBounds.lean/07-one_add_enorm_measure_intVectors_sub_one_le.md#frag-09a96d63) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
-- [`lintegral_le_idealZeta_mul`](11-lintegral_le_idealZeta_mul.md#frag-1d164a7e)
-- [`exists_kernel_isDisintegration_coordinateBox_le`](../../../New/Spanning/Frames/StandardLevel.lean/23-exists_kernel_isDisintegration_coordinateBox_le.md#frag-1e98b99d) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`IsLatticeOfRank.tsum_submoduleIndex_inv_pow_le`](../../../New/Spanning/RemainingTerms/Discriminants.lean/42-IsLatticeOfRank.tsum_submoduleIndex_inv_pow_le.md#frag-2377b0ea) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`IntegralPlace.exists_kernel_isDisintegration_le`](../OneVector/StandardQuadrics.lean/06-IntegralPlace.exists_kernel_isDisintegration_le.md#frag-249e0c6c) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
-- [`idealZeta_intAdeles_pow_le`](19-idealZeta_intAdeles_pow_le.md#frag-5b9a2764)
-- [`exists_isFillingData`](../../../New/Spanning/MainTerm/FillingLevel.lean/22-exists_isFillingData.md#frag-640804b9) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`tsum_index_saturatedLattice_le`](../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/23-tsum_index_saturatedLattice_le.md#frag-730cd375) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
-- [`idealZeta_mul_inv_modulus_pow_le`](../../../New/Spanning/Frames/StandardLevel.lean/20-idealZeta_mul_inv_modulus_pow_le.md#frag-85a6047f) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`exists_isCommonBound`](../../../New/Spanning/Frames/StandardLevel.lean/26-exists_isCommonBound.md#frag-8fb7934e) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`lintegral_contentIndex_pow_le`](../OneVector/FinitePlaceDensity.lean/15-lintegral_contentIndex_pow_le.md#frag-91e77541) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
-- [`IsFillingData.enorm_normDensity_le_mul_lintegral_normFiberMeasure`](../../../New/Spanning/MainTerm/SiegelTopBound.lean/15-IsFillingData.enorm_normDensity_le_mul_lintegral_normFiberMe.md#frag-a370c78d) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`measure_residueClass_le_idealZeta`](../OneVector/SemilocalDensityBounds.lean/05-measure_residueClass_le_idealZeta.md#frag-a57c877c) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
-- [`isShell_dyadicShell`](../../../New/Spanning/Frames/FiniteShells.lean/09-isShell_dyadicShell.md#frag-ce4d5c03) · `src/New/Spanning/Frames/FiniteShells.lean`
-- [`New.norm_sub_one_le_of_normDensity_eq`](../OneVector/SiegelClassSum.lean/20-New.norm_sub_one_le_of_normDensity_eq.md#frag-d0c80e8a) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`IntegralPlace.IsLargeLatticeData`](../../../New/Spanning/Frames/StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`lintegral_le_idealZeta_mul`](11-lintegral_le_idealZeta_mul.md#frag-442158da)
 - [`lintegral_gauss_sum_le_idealZeta`](18-lintegral_gauss_sum_le_idealZeta.md#frag-d76929e6)
-- [`idealZeta_le_two`](../../../New/Spanning/Frames/StandardLevel.lean/21-boxSet_eq-and-3-more.md#frag-dcd226bc) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`idealZeta_intAdeles_pow_le`](19-idealZeta_intAdeles_pow_le.md#frag-5b9a2764)
+- [`lintegral_contentIndex_pow_le`](../OneVector/FinitePlaceDensity.lean/15-lintegral_contentIndex_pow_le.md#frag-91e77541) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`lintegral_enorm_classGaussSum_le_idealZeta`](../OneVector/SemilocalDensityBounds.lean/04-lintegral_enorm_classGaussSum_le_idealZeta.md#frag-ddbcc2fc) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
-- [`tsum_submoduleIndex_colLattice_inv_pow_le`](../../../New/Spanning/RemainingTerms/Discriminants.lean/41-tsum_submoduleIndex_colLattice_inv_pow_le.md#frag-e29230d5) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`measure_residueClass_le_idealZeta`](../OneVector/SemilocalDensityBounds.lean/05-measure_residueClass_le_idealZeta.md#frag-a57c877c) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
+- [`one_add_enorm_measure_intVectors_sub_one_le`](../OneVector/SemilocalDensityBounds.lean/07-one_add_enorm_measure_intVectors_sub_one_le.md#frag-21a39d26) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
+- [`New.norm_sub_one_le_of_normDensity_eq`](../OneVector/SiegelClassSum.lean/20-New.norm_sub_one_le_of_normDensity_eq.md#frag-d0c80e8a) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`IntegralPlace.exists_kernel_isDisintegration_le`](../OneVector/StandardQuadrics.lean/06-IntegralPlace.exists_kernel_isDisintegration_le.md#frag-4d2e8f11) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
+- [`isShell_dyadicShell`](../../../New/Spanning/Frames/FiniteShells.lean/09-isShell_dyadicShell.md#frag-ce4d5c03) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`IntegralPlace.IsLargeLatticeData`](../../../New/Spanning/Frames/StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`idealZeta_mul_inv_modulus_pow_le`](../../../New/Spanning/Frames/StandardLevel.lean/20-idealZeta_mul_inv_modulus_pow_le.md#frag-85a6047f) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`idealZeta_le_two`](../../../New/Spanning/Frames/StandardLevel.lean/21-boxSet_eq-and-3-more.md#frag-dcd226bc) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`exists_kernel_isDisintegration_coordinateBox_le`](../../../New/Spanning/Frames/StandardLevel.lean/23-exists_kernel_isDisintegration_coordinateBox_le.md#frag-1e98b99d) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`exists_isCommonBound`](../../../New/Spanning/Frames/StandardLevel.lean/26-exists_isCommonBound.md#frag-8fb7934e) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`groupMeasure_boxSet_le`](../../../New/Spanning/Frames/StandardLevel.lean/33-groupMeasure_boxSet_le.md#frag-e5f48a67) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`exists_isFillingData`](../../../New/Spanning/MainTerm/FillingLevel.lean/22-exists_isFillingData.md#frag-640804b9) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`IsFillingData.enorm_normDensity_le_mul_lintegral_normFiberMeasure`](../../../New/Spanning/MainTerm/SiegelTopBound.lean/15-IsFillingData.enorm_normDensity_le_mul_lintegral_normFiberMe.md#frag-a370c78d) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`tsum_submoduleIndex_colLattice_inv_pow_le`](../../../New/Spanning/RemainingTerms/Discriminants.lean/41-tsum_submoduleIndex_colLattice_inv_pow_le.md#frag-e29230d5) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`IsLatticeOfRank.tsum_submoduleIndex_inv_pow_le`](../../../New/Spanning/RemainingTerms/Discriminants.lean/42-IsLatticeOfRank.tsum_submoduleIndex_inv_pow_le.md#frag-2377b0ea) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`tsum_index_saturatedLattice_le`](../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/23-tsum_index_saturatedLattice_le.md#frag-730cd375) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 <!-- /frag:links -->
 
 <a id="frag-286c357b"></a>
 ## 1 · `idealZeta` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a6328aca0a6d noted=a6328aca0a6d -->

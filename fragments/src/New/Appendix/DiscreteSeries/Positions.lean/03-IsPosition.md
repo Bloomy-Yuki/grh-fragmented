@@ -39,39 +39,39 @@ content_hash: 4056566fdf46
 - [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`formAdjoint_mul_self`, `initCols_orthogonal`, `formAdjoint_mul_vec`, `vec_orthogonal`, `orthogonal_initCols` …](08-formAdjoint_mul_self-and-5-more.md#frag-023ad59c)
-- [`IsStationary`](05-IsStationary.md#frag-08fc5029)
-- [`IsPosition.exists_conj_inl_eq`](../PositionGroup.lean/25-IsPosition.exists_conj_inl_eq.md#frag-19354849) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`trace_mul_eq_of_mul_initCols_eq_zero`](12-trace_mul_eq_of_mul_initCols_eq_zero.md#frag-27cfc2e3)
-- [`exists_eq_of_orthogonal`](11-exists_eq_of_orthogonal.md#frag-3c9f2aeb)
-- [`inducedHom_val`](../PositionGroup.lean/12-inducedHom_val.md#frag-44493351) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`exists_mul_eq_zero_and_mul_initCols_eq_one`, `hasLeftInv`](10-exists_mul_eq_zero_and_mul_initCols_eq_one-and-1-more.md#frag-57b89d27)
-- [`IsPosition.exists_mul_eq_frameCols_and_besselLength_le`](../../../Spanning/Bessel/LargeFunction.lean/11-IsPosition.exists_mul_eq_frameCols_and_besselLength_le.md#frag-58082b59) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`IsPosition.gram_fromCols`](../PositionGroup.lean/19-IsPosition.gram_fromCols.md#frag-5fde1f92) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`isClosed_positionGroup`](../PositionGroup.lean/06-isClosed_positionGroup.md#frag-62db317b) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`trace_mul_eq_trace_add_sum_of_inducesOn`](13-trace_mul_eq_trace_add_sum_of_inducesOn.md#frag-6d299eda)
-- [`lowersFlag_unique`](14-lowersFlag_unique.md#frag-82a9e042)
-- [`IsPosition.formAdjoint_mul_mul_eq`](../StationaryPosition.lean/34-IsPosition.formAdjoint_mul_mul_eq.md#frag-8dc0caf4) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
-- [`vec_orthogonal_sub_one_mul`](../PositionGroup.lean/07-vec_orthogonal_sub_one_mul.md#frag-966de9d3) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 - [`positionSum_mul`](../PositionGroup.lean/05-lowersFlag_positionSum-and-2-more.md#frag-978cebb5) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`isometry_formAdjoint_conj`](../PositionGroup.lean/10-isometry_formAdjoint_conj.md#frag-ad4d84a7) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`IsPosition.trace_eq`](18-IsPosition.trace_eq.md#frag-b394a30d)
-- [`exists_mul_eq_zero_and_mul_eq_one`](09-exists_mul_eq_zero_and_mul_eq_one.md#frag-b4fa6acc)
+- [`isClosed_positionGroup`](../PositionGroup.lean/06-isClosed_positionGroup.md#frag-62db317b) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`vec_orthogonal_sub_one_mul`](../PositionGroup.lean/07-vec_orthogonal_sub_one_mul.md#frag-966de9d3) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 - [`inducesOn`](../PositionGroup.lean/08-inducesOn.md#frag-b53850ea) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`inducedHom`](../PositionGroup.lean/11-inducedHom.md#frag-b5684ee1) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 - [`formAdjoint_conj_mul`](../PositionGroup.lean/09-formAdjoint_conj_mul.md#frag-c068c7a4) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`isometry_formAdjoint_conj`](../PositionGroup.lean/10-isometry_formAdjoint_conj.md#frag-ad4d84a7) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`inducedHom`](../PositionGroup.lean/11-inducedHom.md#frag-b5684ee1) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`inducedHom_val`](../PositionGroup.lean/12-inducedHom_val.md#frag-44493351) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 - [`inducedHom_eq`](../PositionGroup.lean/13-inducedHom_eq.md#frag-c7a83ddd) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 - [`periodIntegrand`](../PositionGroup.lean/14-periodIntegrand.md#frag-caef93de) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`IsSteep.exists_isStationary`](../StationaryPosition.lean/35-IsSteep.exists_isStationary.md#frag-d5c6be1e) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
 - [`exists_inducedHom_eq`](../PositionGroup.lean/15-exists_inducedHom_eq.md#frag-e902fd0b) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`IsPosition.gram_fromCols`](../PositionGroup.lean/19-IsPosition.gram_fromCols.md#frag-5fde1f92) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`IsPosition.exists_conj_inl_eq`](../PositionGroup.lean/25-IsPosition.exists_conj_inl_eq.md#frag-19354849) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`IsStationary`](05-IsStationary.md#frag-08fc5029)
+- [`formAdjoint_mul_self`, `formAdjoint_mul_vec`, `vec_orthogonal`, `initCols_orthogonal`, `orthogonal_initCols` …](08-formAdjoint_mul_self-and-5-more.md#frag-023ad59c)
+- [`exists_mul_eq_zero_and_mul_eq_one`](09-exists_mul_eq_zero_and_mul_eq_one.md#frag-b4fa6acc)
+- [`exists_mul_eq_zero_and_mul_initCols_eq_one`, `hasLeftInv`](10-exists_mul_eq_zero_and_mul_initCols_eq_one-and-1-more.md#frag-57b89d27)
+- [`exists_eq_of_orthogonal`](11-exists_eq_of_orthogonal.md#frag-3c9f2aeb)
+- [`trace_mul_eq_of_mul_initCols_eq_zero`](12-trace_mul_eq_of_mul_initCols_eq_zero.md#frag-27cfc2e3)
+- [`trace_mul_eq_trace_add_sum_of_inducesOn`](13-trace_mul_eq_trace_add_sum_of_inducesOn.md#frag-6d299eda)
+- [`lowersFlag_unique`](14-lowersFlag_unique.md#frag-82a9e042)
+- [`IsPosition.trace_eq`](18-IsPosition.trace_eq.md#frag-b394a30d)
 - [`IsSteep.isPosition`](../StationaryPosition.lean/30-IsSteep.isPosition.md#frag-ed27cca5) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
+- [`IsPosition.formAdjoint_mul_mul_eq`](../StationaryPosition.lean/34-IsPosition.formAdjoint_mul_mul_eq.md#frag-8dc0caf4) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
+- [`IsSteep.exists_isStationary`](../StationaryPosition.lean/35-IsSteep.exists_isStationary.md#frag-d5c6be1e) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
+- [`IsPosition.exists_mul_eq_frameCols_and_besselLength_le`](../../../Spanning/Bessel/LargeFunction.lean/11-IsPosition.exists_mul_eq_frameCols_and_besselLength_le.md#frag-58082b59) · `src/New/Spanning/Bessel/LargeFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-400a56e0"></a>
 ## 1 · `IsPosition` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9827463eeab6 noted=9827463eeab6 -->

@@ -39,8 +39,8 @@ content_hash: 67ee5c48c5f0
 - [`firstColumnExponent`](07-firstColumnExponent.md#frag-59b41c0e)
 
 **Used by:**
-- [`toPoly_mem_span_multinomialMonomial_iff`](13-toPoly_mem_span_multinomialMonomial_iff.md#frag-797d30c2)
 - [`exists_toPoly_eq_sum_multinomialMonomial`](12-exists_toPoly_eq_sum_multinomialMonomial.md#frag-815e3259)
+- [`toPoly_mem_span_multinomialMonomial_iff`](13-toPoly_mem_span_multinomialMonomial_iff.md#frag-797d30c2)
 - [`prod_tableauPoly_one_row`](10-prod_tableauPoly_one_row.md#frag-5a4b8e40)
 - [`hookNumber_one_row`](11-hookNumber_one_row.md#frag-df8f886e)
 <!-- /frag:links -->

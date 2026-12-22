@@ -60,7 +60,7 @@ content_hash: 531a08997373
 ## 1 · `exists_map_schrodingerOp` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8f76303447d9 noted=8f76303447d9 -->

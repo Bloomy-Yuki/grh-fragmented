@@ -48,7 +48,7 @@ content_hash: 903be731c89b
 ## 1 · `mem_sUnits_of_nsmul_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a23ee6e7c455 noted=a23ee6e7c455 -->

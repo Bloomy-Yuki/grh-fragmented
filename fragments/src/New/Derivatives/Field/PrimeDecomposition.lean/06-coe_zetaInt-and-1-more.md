@@ -42,13 +42,13 @@ content_hash: 5855d4f4d556
 - [`isPrimitiveRoot_zeta`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-50336869) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`map_galOfPlaceInt_zetaInt_inj`](37-map_galOfPlaceInt_zetaInt_inj.md#frag-0d3b77f4)
 - [`adjoin_betaKInE_zetaInt_eq_top`](14-differentIdeal_eq_span_derivative_cyclotomic-and-2-more.md#frag-1a72b140)
-- [`exists_coe_eq_trace_of_isIntegral`](../../Vacuum/TightFrames.lean/10-exists_coe_eq_trace_of_isIntegral.md#frag-4c35b346) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`valuation_map_relDifferentGen`](../WeilData.lean/10-valuation_map_relDifferentGen.md#frag-5b9de8ec) · `src/New/Derivatives/Field/WeilData.lean`
-- [`relDifferentGen_eq_prod_sub`, `relDifferentGen_dvd_q₁`, `differentIdeal_eq_span_relDifferentGen`](17-relDifferentGen_dvd_q1-and-5-more.md#frag-796aa27c)
+- [`relDifferentGen_dvd_q₁`, `differentIdeal_eq_span_relDifferentGen`, `relDifferentGen_eq_prod_sub`](17-relDifferentGen_dvd_q1-and-5-more.md#frag-d7133f5c)
 - [`exists_unit_mul_zetaInt_sub_real`](18-exists_unit_mul_zetaInt_sub_real.md#frag-c72c3f16)
+- [`map_galOfPlaceInt_zetaInt_inj`](37-map_galOfPlaceInt_zetaInt_inj.md#frag-0d3b77f4)
+- [`valuation_map_relDifferentGen`](../WeilData.lean/10-valuation_map_relDifferentGen.md#frag-5b9de8ec) · `src/New/Derivatives/Field/WeilData.lean`
 - [`X_sub_C_mul_cyclotomicQuotient`](../../Vacuum/ShortVectors.lean/15-X_sub_C_mul_cyclotomicQuotient-and-2-more.md#frag-f07f8b35) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`exists_coe_eq_trace_of_isIntegral`](../../Vacuum/TightFrames.lean/10-exists_coe_eq_trace_of_isIntegral.md#frag-4c35b346) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 <!-- /frag:links -->
 
 <a id="frag-b4d5c09d"></a>

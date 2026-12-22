@@ -30,7 +30,7 @@
 | 18 | [`New.RealPlace.hasDerivWords_integral`](18-New.RealPlace.hasDerivWords_integral.md) | lemma | 552–617 | — | — | ⬜ | *not described yet* |
 | 19 | [`New.RealPlace.lintegral_gramSection_integral_le`](19-New.RealPlace.lintegral_gramSection_integral_le.md) | theorem | 620–696 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SchurBound.lean](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/README.md) · [MeanValue.lean](../MeanValue.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bessel/SchurBound.lean`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/README.md) · [`src/New/Spanning/Bessel/MeanValue.lean`](../MeanValue.lean/README.md)
 
-**Used by files:** [OpenCellBound.lean](../OpenCellBound.lean/README.md)
+**Used by files:** [`src/New/Spanning/Bessel/OpenCellBound.lean`](../OpenCellBound.lean/README.md)
 <!-- /frag:index -->

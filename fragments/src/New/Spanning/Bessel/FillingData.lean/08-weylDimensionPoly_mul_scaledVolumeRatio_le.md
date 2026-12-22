@@ -55,7 +55,7 @@ content_hash: d4229c3d4ad2
 ## 1 · `weylDimensionPoly_mul_scaledVolumeRatio_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9abbe0ba0b65 noted=9abbe0ba0b65 -->

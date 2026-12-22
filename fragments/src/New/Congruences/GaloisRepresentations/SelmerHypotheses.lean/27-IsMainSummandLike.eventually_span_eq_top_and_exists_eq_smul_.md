@@ -52,7 +52,7 @@ content_hash: 6b3b008bd21b
 ## 1 · `IsMainSummandLike.eventually_span_eq_top_and_exists_eq_smul_one` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4a9ab58a0fbb noted=4a9ab58a0fbb -->

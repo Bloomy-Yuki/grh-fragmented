@@ -46,7 +46,7 @@ content_hash: aa5b950685de
 ## 1 · `IsFromU1.mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6caa5e0c3182 noted=6caa5e0c3182 -->

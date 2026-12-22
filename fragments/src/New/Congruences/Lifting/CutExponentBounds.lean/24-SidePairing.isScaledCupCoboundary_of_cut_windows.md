@@ -59,8 +59,8 @@ content_hash: 90cb3a970532
 - [`SidePairing.exists_stop_of_isLongGap`](21-SidePairing.exists_stop_of_isLongGap.md#frag-071d08fc)
 
 **Used by:**
-- [`SidePairing.isScaledCupCoboundary_any_pattern`](36-SidePairing.isScaledCupCoboundary_any_pattern.md#frag-6b01f173)
 - [`SidePairing.isScaledCupCoboundary_sparse_thick`](30-SidePairing.isScaledCupCoboundary_sparse_thick.md#frag-85e0a805)
+- [`SidePairing.isScaledCupCoboundary_any_pattern`](36-SidePairing.isScaledCupCoboundary_any_pattern.md#frag-6b01f173)
 <!-- /frag:links -->
 
 <a id="frag-cc5fc41b"></a>

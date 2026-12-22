@@ -50,7 +50,7 @@ content_hash: 0b1e49f409d3
 ## 1 · `hasSum_amplitudeSum_fibre` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7693464f72de noted=7693464f72de -->

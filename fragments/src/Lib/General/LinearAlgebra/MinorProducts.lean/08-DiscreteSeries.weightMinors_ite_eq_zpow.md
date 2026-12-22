@@ -53,7 +53,7 @@ content_hash: 55d1196d428d
 ## 1 · `DiscreteSeries.weightMinors_ite_eq_zpow` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=84d838467053 noted=84d838467053 -->

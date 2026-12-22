@@ -47,7 +47,7 @@
 | 35 | [`Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_card_dvd`](35-Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_.md) | lemma | 761–837 | — | — | ⬜ | *not described yet* |
 | 36 | [`Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal`](36-Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal.md) | lemma | 840–916 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Defs.lean](../../../GaloisRep/Main/Defs.lean/README.md) · [TestCategory.lean](../../../PadicComparison/Descent/TestCategory.lean/README.md) · [BlochKato.lean](../../../PadicHodge/BlochKato.lean/README.md) · [Regularity.lean](../../../PadicHodge/Crystalline/Regularity.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/Main/Defs.lean`](../../../GaloisRep/Main/Defs.lean/README.md) · [`src/Lib/PadicComparison/Descent/TestCategory.lean`](../../../PadicComparison/Descent/TestCategory.lean/README.md) · [`src/Lib/PadicHodge/BlochKato.lean`](../../../PadicHodge/BlochKato.lean/README.md) · [`src/Lib/PadicHodge/Crystalline/Regularity.lean`](../../../PadicHodge/Crystalline/Regularity.lean/README.md)
 
-**Used by files:** [Modules.lean](../../../PadicHodge/Kisin/Modules.lean/README.md)
+**Used by files:** [`src/Lib/PadicHodge/Kisin/Modules.lean`](../../../PadicHodge/Kisin/Modules.lean/README.md)
 <!-- /frag:index -->

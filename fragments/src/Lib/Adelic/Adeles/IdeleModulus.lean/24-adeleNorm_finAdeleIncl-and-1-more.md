@@ -42,12 +42,12 @@ content_hash: 53a2e20e4468
 - [`denseRange_algebraMap_finAdele`](../Basic.lean/61-denseRange_algebraMap_finAdele.md#frag-d8bbcf1c) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`adeleNorm_locIdele`](27-adeleNorm_locIdele.md#frag-ba812ed4)
 - [`artinMap_star`](../../../ClassField/Global/CMSplittingCharacters.lean/33-artinMap_star.md#frag-4181ea8f) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`artinAt_eq_of_localArtin_eq`](../../../ClassField/Local/ArtinMap.lean/25-artinAt_eq_of_localArtin_eq.md#frag-9c0a4090) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`adeleNorm_locIdele`](27-adeleNorm_locIdele.md#frag-ba812ed4)
-- [`locMap_surjective_of_comap_ne`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/10-locMap_surjective_of_comap_ne.md#frag-2dd824a5) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
-- [`locMap_localNorm_eq_prod`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/17-locMap_localNorm_eq_prod.md#frag-653a33cb) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`New.finAdeleIncl_adeleNorm_fixedField_zpowers`](../../../GaloisRep/BaseChange/GlobalRoot.lean/03-New.finAdeleIncl_adeleNorm_fixedField_zpowers.md#frag-de7d99d6) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`locMap_localNorm_eq_prod`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/17-locMap_localNorm_eq_prod.md#frag-653a33cb) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`locMap_surjective_of_comap_ne`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/10-locMap_surjective_of_comap_ne.md#frag-2dd824a5) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 <!-- /frag:links -->
 
 <a id="frag-4de57aa7"></a>

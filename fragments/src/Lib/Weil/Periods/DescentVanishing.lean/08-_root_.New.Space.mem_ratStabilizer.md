@@ -42,15 +42,15 @@ content_hash: e353a5602fb6
 - [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`centreCoeff_eq_integral_stabilizer`](17-centreCoeff_eq_integral_stabilizer.md#frag-7dfb4ab8)
 - [`fixesLeft_thetaTerm_mul`](13-thetaTerm_mul_ratEmbed_mul-and-1-more.md#frag-aebc810c)
+- [`centreCoeff_eq_integral_stabilizer`](17-centreCoeff_eq_integral_stabilizer.md#frag-7dfb4ab8)
 <!-- /frag:links -->
 
 <a id="frag-5de01b3e"></a>
 ## 1 · `_root_.New.Space.mem_ratStabilizer` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a0c419f1a746 noted=a0c419f1a746 -->

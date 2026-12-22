@@ -28,7 +28,7 @@
 | 16 | [`norm_regularL_le_sq`](16-norm_regularL_le_sq.md) | lemma | 320–389 | — | — | ⬜ | *not described yet* |
 | 17 | [`norm_deriv_regularL_le`](17-norm_deriv_regularL_le.md) | lemma | 392–417 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [EntireLFunction.lean](../../EntireLFunction.lean/README.md)
+**Uses files:** [`src/Lib/Analytic/EntireLFunction.lean`](../../EntireLFunction.lean/README.md)
 
-**Used by files:** [ZeroFreeRegion.lean](../ZeroFreeRegion.lean/README.md)
+**Used by files:** [`src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`](../ZeroFreeRegion.lean/README.md)
 <!-- /frag:index -->

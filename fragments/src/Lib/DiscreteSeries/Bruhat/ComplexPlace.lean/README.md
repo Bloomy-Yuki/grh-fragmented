@@ -28,7 +28,7 @@
 | 16 | [`map_orbitPoint_cellLaw_top`](16-map_orbitPoint_cellLaw_top.md) | lemma | 429–469 | — | — | ⬜ | *not described yet* |
 | 17 | [`instance : IsProbabilityMeasure (volume.map (embedH (𝔰`](17-instance-IsProbabilityMeasure-volume.map-embedH-s.md) | instance | 472–477 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [UnipotentHaarMeasure.lean](../../Bessel/UnipotentHaarMeasure.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`](../../Bessel/UnipotentHaarMeasure.lean/README.md)
 
-**Used by files:** [FloorFibre.lean](../FloorFibre.lean/README.md) · [SphereFibres.lean](../SphereFibres.lean/README.md) · [ProductsSpan.lean](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/README.md) · [HyperbolicPlaneStep.lean](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/README.md) · [MeanValue.lean](../../../../New/Spanning/Bessel/MeanValue.lean/README.md) · [SeesawIdentity.lean](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`](../FloorFibre.lean/README.md) · [`src/Lib/DiscreteSeries/Bruhat/SphereFibres.lean`](../SphereFibres.lean/README.md) · [`src/New/OneLift/ComparisonOperator/ProductsSpan.lean`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/README.md) · [`src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/README.md) · [`src/New/Spanning/Bessel/MeanValue.lean`](../../../../New/Spanning/Bessel/MeanValue.lean/README.md) · [`src/New/UpperBound/Seesaw/SeesawIdentity.lean`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/README.md)
 <!-- /frag:index -->

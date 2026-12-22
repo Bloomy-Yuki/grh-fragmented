@@ -51,19 +51,19 @@ content_hash: 5276252101af
 - [`intValuation_eq_of_mul_star`](../../../Derivatives/Field/WeilData.lean/04-intValuation_eq_of_mul_star.md#frag-70a39941) · `src/New/Derivatives/Field/WeilData.lean`
 
 **Used by:**
-- [`card_pi_GL_chosenPlace`](24-card_pi_GL_chosenPlace.md#frag-37a26de1)
-- [`filling`](../../../Spanning/Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`card_le_of_subset_placesAboveM`](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/08-card_le_of_subset_placesAboveM.md#frag-c6e8e944) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`filling`](../../../Spanning/Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`prod_q_chosenPlace`](22-prod_q_chosenPlace.md#frag-c8a69855)
+- [`card_pi_GL_chosenPlace`](24-card_pi_GL_chosenPlace.md#frag-37a26de1)
 - [`classAut_eq_bot_of_le_levelOf_chosenPlace`](29-classAut_eq_bot_of_le_levelOf_chosenPlace.md#frag-d23b7e1c)
 - [`isSplitLevel_nonInducedPlaces`](../../Divisibility/SetupAtLevel.lean/04-isSplitLevel_nonInducedPlaces.md#frag-7a783fd8) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`isSplitLevel_piNPlaces`](../Columns.lean/30-isSplitLevel_piNPlaces.md#frag-8076e05b) · `src/New/UpperBound/Objects/Columns.lean`
-- [`card_piNPlaces`](../Columns.lean/31-card_piNPlaces.md#frag-b255f9e2) · `src/New/UpperBound/Objects/Columns.lean`
 - [`star_mem_piNPlaces_iff`](../Columns.lean/29-mem_piNPlaces-and-1-more.md#frag-b7b32c5d) · `src/New/UpperBound/Objects/Columns.lean`
-- [`mem_levelX`](../../Size/ShortColumns.lean/20-mem_levelX.md#frag-4b404a99) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`card_piNPlaces`](../Columns.lean/31-card_piNPlaces.md#frag-b255f9e2) · `src/New/UpperBound/Objects/Columns.lean`
 - [`relIndex_latticeStabilizer`](../../../Spanning/Unfolding/FillingAdmissible.lean/13-relIndex_latticeStabilizer.md#frag-4e38e5a9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`GaugeLe.restrictToY_of_diag`](../../Divisibility/ChainValuation.lean/11-GaugeLe.restrictToY_of_diag.md#frag-6c29516e) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 - [`isSplitSquarefree_piNIdele`](../Rows.lean/11-isSplitSquarefree_piNIdele.md#frag-72bbd163) · `src/New/UpperBound/Objects/Rows.lean`
+- [`mem_levelX`](../../Size/ShortColumns.lean/20-mem_levelX.md#frag-4b404a99) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-324b8d63"></a>

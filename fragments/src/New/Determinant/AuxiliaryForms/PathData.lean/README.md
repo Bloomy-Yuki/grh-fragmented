@@ -59,7 +59,7 @@
 | 47 | [Short definitions: `PeriodTriple`, `gridPeriod`](47-PeriodTriple-and-1-more.md) | definitions | 890–903 | — | — | ⬜ | *not described yet* |
 | 48 | [`IsProportional`](48-IsProportional.md) | def | 906–917 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Flip.lean](../../../../Lib/Weil/DualPair/Flip.lean/README.md) · [GridPaths.lean](../GridPaths.lean/README.md) · [SquareLaw.lean](../../Chain/SquareLaw.lean/README.md) · [FitTwists.lean](../../Twist/FitTwists.lean/README.md) · [ExchangeData.lean](../../../OneLift/ComparisonOperator/ExchangeData.lean/README.md)
+**Uses files:** [`src/Lib/Weil/DualPair/Flip.lean`](../../../../Lib/Weil/DualPair/Flip.lean/README.md) · [`src/New/Determinant/AuxiliaryForms/GridPaths.lean`](../GridPaths.lean/README.md) · [`src/New/Determinant/Chain/SquareLaw.lean`](../../Chain/SquareLaw.lean/README.md) · [`src/New/Determinant/Twist/FitTwists.lean`](../../Twist/FitTwists.lean/README.md) · [`src/New/OneLift/ComparisonOperator/ExchangeData.lean`](../../../OneLift/ComparisonOperator/ExchangeData.lean/README.md)
 
-**Used by files:** [DeepLevelVanishing.lean](../DeepLevelVanishing.lean/README.md) · [GridFirstColumns.lean](../GridFirstColumns.lean/README.md) · [Turns.lean](../Turns.lean/README.md) · [TriangleLifts.lean](../../Chain/TriangleLifts.lean/README.md)
+**Used by files:** [`src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`](../DeepLevelVanishing.lean/README.md) · [`src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`](../GridFirstColumns.lean/README.md) · [`src/New/Determinant/AuxiliaryForms/Turns.lean`](../Turns.lean/README.md) · [`src/New/Determinant/Chain/TriangleLifts.lean`](../../Chain/TriangleLifts.lean/README.md)
 <!-- /frag:index -->

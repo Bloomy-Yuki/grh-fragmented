@@ -37,15 +37,18 @@ content_hash: 89ec45d8a8a2
 
 **Depends on:**
 - [`ThePrime`](../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Cohomology/WoodsHole.lean`](../../Cohomology/WoodsHole.lean/README.md)
+- [`src/Lib/PadicComparison/CrystallineFrobenius.lean`](../../PadicComparison/CrystallineFrobenius.lean/README.md)
+- [`src/Lib/PadicHodge/Limit/CrystallineLimit.lean`](../../PadicHodge/Limit/CrystallineLimit.lean/README.md)
+- [`src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`](../CongruenceRelation/EichlerShimura.lean/README.md)
+- [`src/Lib/Shimura/Transfer/Lefschetz.lean`](../Transfer/Lefschetz.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-d233826e"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=567478722bfd noted=567478722bfd -->
@@ -60,10 +63,7 @@ import Lib.Shimura.Transfer.Lefschetz
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-e71f04bd"></a>

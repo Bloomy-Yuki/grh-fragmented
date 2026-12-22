@@ -24,7 +24,7 @@
 | 12 | [`_root_.Polynomial.separable_mul_prod_X_sub_C_of_squarefree`](12-_root_.Polynomial.separable_mul_prod_X_sub_C_of_squarefree.md) | lemma | 282–289 | — | — | ⬜ | *not described yet* |
 | 13 | [`HasParahoricType.hasProductLabel`](13-HasParahoricType.hasProductLabel.md) | lemma | 292–400 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HeckeEigenforms.lean](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/README.md) · [BlockEmbeddings.lean](../../../General/LinearAlgebra/BlockEmbeddings.lean/README.md) · [LiftingGreenCharacters.lean](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/README.md) · [`src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`](../../../General/LinearAlgebra/BlockEmbeddings.lean/README.md) · [`src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/README.md)
 
-**Used by files:** [IwahoriEigenforms.lean](../../BaseChange/IwahoriEigenforms.lean/README.md) · [TaylorWiles.lean](../../TaylorWiles.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`](../../BaseChange/IwahoriEigenforms.lean/README.md) · [`src/Lib/GaloisRep/TaylorWiles.lean`](../../TaylorWiles.lean/README.md)
 <!-- /frag:index -->

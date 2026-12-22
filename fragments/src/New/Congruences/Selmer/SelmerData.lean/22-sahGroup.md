@@ -40,32 +40,32 @@ content_hash: 674f86429bb9
 - [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
-- [`exists_linearMap_apply_eq_dualSelmer_conj`](../Mirror.lean/23-exists_linearMap_apply_eq_dualSelmer_conj.md#frag-0c45d2d6) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`mirrorForm_self_eq_zero`](../Mirror.lean/18-mirrorForm_self_eq_zero.md#frag-2496caad) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`commutator_γ_mem`, `sahGroup_le`, `commutator_conjGal_γ_mem`](23-commutator_-_mem-and-2-more.md#frag-2cfcaa58)
-- [`eq_zero_of_mem_dualSelmer_of_forall_sahGroup`](../Mirror.lean/16-eq_zero_of_mem_dualSelmer_of_forall_sahGroup.md#frag-35714b7e) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`mem_reductionKer_of_mem_sahGroup`](../Count.lean/04-mem_reductionKer-and-3-more.md#frag-3b5a38fd) · `src/New/Congruences/Selmer/Count.lean`
-- [`conjGal_mem_sahGroup`, `map_eq_one_of_mem_sahGroup`](25-conjGal_mem_sahGroup-and-1-more.md#frag-43d8e153)
-- [`mirrorForm_add_swap_eq_zero`](../Mirror.lean/19-mirrorForm_add_swap_eq_zero.md#frag-4cf599e4) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`span_image_sahGroup_eq_top`](32-span_image_sahGroup_eq_top.md#frag-532d8b30)
-- [`length_dualSelmer_le`](../Mirror.lean/25-length_dualSelmer_le.md#frag-71c2f98d) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`mirrorForm_eq_zero`](../Mirror.lean/22-mirrorForm_eq_zero.md#frag-849402de) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`exists_mem_sahGroup_isUnit_apply`](31-exists_mem_sahGroup_isUnit_apply.md#frag-93e65360)
-- [`mem_conjDualHom_of_apply_eq`](../Mirror.lean/24-mem_conjDualHom_of_apply_eq.md#frag-950841a7) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`instance : T.sahGroup.Normal`](24-instance-T.sahGroup.Normal.md#frag-9d706d22)
-- [`ρ_eq_one_of_mem_sahGroup`](26-_eq_one_of_mem_sahGroup.md#frag-a80305f5)
-- [`cocycle_eq_zero_of_sahGroup`](30-cocycle_eq_zero_of_sahGroup.md#frag-b0c7947f)
+- [`sahGroup_le_reductionKerInfConj`](../Mirror.lean/06-mem_reductionKerInfConj-and-2-more.md#frag-eaa4e1ec) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`γ₀_mul_mem_normalClosure_inertiaAbove`](../Mirror.lean/09-0_mul_mem_normalClosure_inertiaAbove.md#frag-bbfa8855) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`exists_isNewAuxiliaryPrime`](../Mirror.lean/10-exists_isNewAuxiliaryPrime.md#frag-d2d1194e) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`sahGroup_le_reductionKerInfConj`](../Mirror.lean/06-mem_reductionKerInfConj-and-2-more.md#frag-eaa4e1ec) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`eq_zero_of_mem_dualSelmer_of_forall_sahGroup`](../Mirror.lean/16-eq_zero_of_mem_dualSelmer_of_forall_sahGroup.md#frag-35714b7e) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mirrorForm_self_eq_zero`](../Mirror.lean/18-mirrorForm_self_eq_zero.md#frag-2496caad) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mirrorForm_add_swap_eq_zero`](../Mirror.lean/19-mirrorForm_add_swap_eq_zero.md#frag-4cf599e4) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mirrorForm_eq_zero`](../Mirror.lean/22-mirrorForm_eq_zero.md#frag-849402de) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`exists_linearMap_apply_eq_dualSelmer_conj`](../Mirror.lean/23-exists_linearMap_apply_eq_dualSelmer_conj.md#frag-e88f2f95) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mem_conjDualHom_of_apply_eq`](../Mirror.lean/24-mem_conjDualHom_of_apply_eq.md#frag-950841a7) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`length_dualSelmer_le`](../Mirror.lean/25-length_dualSelmer_le.md#frag-71c2f98d) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`commutator_γ_mem`, `commutator_conjGal_γ_mem`, `sahGroup_le`](23-commutator_-_mem-and-2-more.md#frag-2cfcaa58)
+- [`instance : T.sahGroup.Normal`](24-instance-T.sahGroup.Normal.md#frag-9d706d22)
+- [`conjGal_mem_sahGroup`, `map_eq_one_of_mem_sahGroup`](25-conjGal_mem_sahGroup-and-1-more.md#frag-43d8e153)
+- [`ρ_eq_one_of_mem_sahGroup`](26-_eq_one_of_mem_sahGroup.md#frag-a80305f5)
 - [`sahGroup_le_normalClosure`](27-sahGroup_le_normalClosure.md#frag-f934f7ec)
+- [`cocycle_eq_zero_of_sahGroup`](30-cocycle_eq_zero_of_sahGroup.md#frag-b0c7947f)
+- [`exists_mem_sahGroup_isUnit_apply`](31-exists_mem_sahGroup_isUnit_apply.md#frag-93e65360)
+- [`span_image_sahGroup_eq_top`](32-span_image_sahGroup_eq_top.md#frag-b76388a9)
 <!-- /frag:links -->
 
 <a id="frag-60a48b98"></a>
 ## 1 · `sahGroup` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=05847f86211b noted=05847f86211b -->

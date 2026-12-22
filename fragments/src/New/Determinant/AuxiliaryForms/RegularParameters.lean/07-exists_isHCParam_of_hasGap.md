@@ -41,17 +41,17 @@ content_hash: 8e794aff69f9
 - [`exists_isHCParam_of_le`](06-exists_isHCParam_of_le.md#frag-63656fc0)
 
 **Used by:**
-- [`targetDim_le_card_mul_besselDegree_mul_mass`](../../../Spanning/SecondMoment/SpanningTheorem.lean/04-targetDim_le_card_mul_besselDegree_mul_mass.md#frag-48a71e31) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`finrank_principalForms_spaceW`](../../../Spanning/SecondMoment/SpanningTheorem.lean/03-finrank_principalForms_spaceW.md#frag-cb8cba94) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
 - [`exists_isMainSummand_descentPair`](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`exists_isBranchingPairing`](../LastPath.lean/08-exists_isBranchingPairing.md#frag-f82fc897) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`finrank_principalForms_spaceW`](../../../Spanning/SecondMoment/SpanningTheorem.lean/03-finrank_principalForms_spaceW.md#frag-cb8cba94) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`targetDim_le_card_mul_besselDegree_mul_mass`](../../../Spanning/SecondMoment/SpanningTheorem.lean/04-targetDim_le_card_mul_besselDegree_mul_mass.md#frag-48a71e31) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-3a01f2e8"></a>
 ## 1 · `exists_isHCParam_of_hasGap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=94e8b0449cde noted=94e8b0449cde -->

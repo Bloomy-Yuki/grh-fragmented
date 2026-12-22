@@ -41,17 +41,17 @@ content_hash: b327823191c7
 - [`charpolyLocus`](32-charpolyLocus.md#frag-2eb99d2c)
 
 **Used by:**
-- [`isImage_blockLocus_smul`](42-isImage_blockLocus_smul.md#frag-027a6a69)
-- [`eq_zero_of_coprime_factors`](48-eq_zero_of_coprime_factors.md#frag-2726a9b5)
 - [`conj_mem_blockLocus_iff`](36-conj_mem_blockLocus_iff.md#frag-43acfb9a)
 - [`isSlice_blockLocus`](38-isSlice_blockLocus.md#frag-da24987e)
+- [`isImage_blockLocus_smul`](42-isImage_blockLocus_smul.md#frag-027a6a69)
+- [`eq_zero_of_coprime_factors`](48-eq_zero_of_coprime_factors.md#frag-2726a9b5)
 <!-- /frag:links -->
 
 <a id="frag-727b2b11"></a>
 ## 1 · `blockLocus` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e024a4ce1c37 noted=e024a4ce1c37 -->

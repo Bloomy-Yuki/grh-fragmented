@@ -41,8 +41,8 @@ content_hash: 0a035e5bf2d8
 - [`stdForm_vecAtPoint`](../../../Adelic/Unitary/RationalPoints.lean/09-stdForm_vecAtPoint.md#frag-1857e15a) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
 **Used by:**
-- [`isRatInvariant_ratSum`](34-ratSum_apply-and-1-more.md#frag-365798cb)
 - [`isDualFamily_beta_sq`](27-isDualFamily_beta_sq.md#frag-657f1da3)
+- [`isRatInvariant_ratSum`](34-ratSum_apply-and-1-more.md#frag-365798cb)
 - [`realHeisenberg_beta_mul_selfDualAddChar_eq_one`](../ThetaDictionary.lean/13-realHeisenberg_beta_mul_selfDualAddChar_eq_one.md#frag-7ae5d0f1) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 - [`semichar_finiteImage`](../ThetaJets.lean/14-semichar_finiteImage.md#frag-f56c6df1) · `src/Lib/Weil/Construction/ThetaJets.lean`
 <!-- /frag:links -->
@@ -51,7 +51,7 @@ content_hash: 0a035e5bf2d8
 ## 1 · `beta_vecAtPoint_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=78d24c8f4467 noted=78d24c8f4467 -->

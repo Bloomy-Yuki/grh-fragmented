@@ -48,18 +48,18 @@ content_hash: d9e37edbf7d2
 - [`areaScale`](06-areaScale-and-2-more.md#frag-ef0e12ae)
 
 **Used by:**
-- [`IsResolutionProduct.jetSeries_translate`](35-IsResolutionProduct.jetSeries_translate.md#frag-0e343184)
-- [`IsResolutionProduct.theta_translate`](34-IsResolutionProduct.theta_translate.md#frag-3765e2f2)
-- [`exists_isResolutionProduct_of_isTightFrame`](39-exists_isResolutionProduct_of_isTightFrame.md#frag-5aab8b7c)
 - [`exists_isVacuumExpansion`](../StandardDataProducts.lean/18-exists_isVacuumExpansion.md#frag-770edfdc) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`IsResolutionProduct.theta_translate`](34-IsResolutionProduct.theta_translate.md#frag-3765e2f2)
+- [`IsResolutionProduct.jetSeries_translate`](35-IsResolutionProduct.jetSeries_translate.md#frag-0e343184)
 - [`IsResolutionProduct.norm_iota_apply_le_one`](36-IsResolutionProduct.norm_iota_apply_le_one.md#frag-e772b426)
+- [`exists_isResolutionProduct_of_isTightFrame`](39-exists_isResolutionProduct_of_isTightFrame.md#frag-5aab8b7c)
 <!-- /frag:links -->
 
 <a id="frag-090bd86b"></a>
 ## 1 · `IsResolutionProduct` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=becc7e9f6731 noted=becc7e9f6731 -->

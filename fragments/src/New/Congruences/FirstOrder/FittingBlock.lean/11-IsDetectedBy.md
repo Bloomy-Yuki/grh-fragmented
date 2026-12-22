@@ -38,11 +38,11 @@ content_hash: 4e31776b5bc1
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`ribet_columns`](../RibetElement.lean/10-ribet_columns.md#frag-417810d7) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`exists_unit_rows_mem_tiedRows`](../RibetMatrices.lean/45-exists_unit_rows_mem_tiedRows.md#frag-49b1e084) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
-- [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-5d2610c4) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`nonempty_characterRows`](../RibetMatrices.lean/47-nonempty_characterRows.md#frag-5d6617f5) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 - [`exists_unit_row`](26-exists_unit_row.md#frag-bf3aac07)
+- [`ribet_columns`](../RibetElement.lean/10-ribet_columns.md#frag-417810d7) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-5d2610c4) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`exists_unit_rows_mem_tiedRows`](../RibetMatrices.lean/45-exists_unit_rows_mem_tiedRows.md#frag-49b1e084) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
+- [`nonempty_characterRows`](../RibetMatrices.lean/47-nonempty_characterRows.md#frag-5d6617f5) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 - [`hasTriangleCost_of_isCharacterCocycle`](../TraceRelations.lean/23-hasTriangleCost_of_isCharacterCocycle.md#frag-c035f6ef) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 4e31776b5bc1
 ## 1 · `IsDetectedBy` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0960af98655b noted=0960af98655b -->

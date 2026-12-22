@@ -40,7 +40,7 @@
 | 28 | [`IsEquivariant.eq_sourceFn`](28-IsEquivariant.eq_sourceFn.md) | lemma | 441–456 | — | — | ⬜ | *not described yet* |
 | 29 | [Short definitions: `besselReal`, `instance : IsClosed (Y.besselReal : Set (GInf E ε))`](29-besselReal-and-1-more.md) | definitions | 459–469 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [AutomorphicAsAlgebraic.lean](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/README.md) · [Grading.lean](../Grading.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/README.md) · [`src/Lib/Weil/Periods/Grading.lean`](../Grading.lean/README.md)
 
-**Used by files:** [ConstantTerm.lean](../ConstantTerm.lean/README.md) · [RealAndFinitePoints.lean](../RealAndFinitePoints.lean/README.md) · [BesselFormula.lean](../../../../New/Spanning/Unfolding/BesselFormula.lean/README.md)
+**Used by files:** [`src/Lib/Weil/Periods/ConstantTerm.lean`](../ConstantTerm.lean/README.md) · [`src/Lib/Weil/Periods/RealAndFinitePoints.lean`](../RealAndFinitePoints.lean/README.md) · [`src/New/Spanning/Unfolding/BesselFormula.lean`](../../../../New/Spanning/Unfolding/BesselFormula.lean/README.md)
 <!-- /frag:index -->

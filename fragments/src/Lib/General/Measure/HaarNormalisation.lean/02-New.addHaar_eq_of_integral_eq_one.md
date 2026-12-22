@@ -47,7 +47,7 @@ content_hash: 6110bb4da00b
 ## 1 · `New.addHaar_eq_of_integral_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=30c9a76d6754 noted=30c9a76d6754 -->

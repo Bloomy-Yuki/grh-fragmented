@@ -48,7 +48,7 @@ content_hash: 69bc65a03ce6
 ## 1 · `IsReductionMod.natCast_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4460cb56da91 noted=4460cb56da91 -->

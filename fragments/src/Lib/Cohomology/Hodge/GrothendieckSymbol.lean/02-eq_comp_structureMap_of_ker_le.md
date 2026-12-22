@@ -48,7 +48,7 @@ content_hash: f47cfa7cdd5f
 ## 1 · `eq_comp_structureMap_of_ker_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8b9e7ff7da7f noted=8b9e7ff7da7f -->

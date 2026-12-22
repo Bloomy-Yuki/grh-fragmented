@@ -35,16 +35,17 @@ content_hash: 1cf84fe267ba
 <!-- frag:links -->
 **Source:** [`src/Lib/Cohomology/ProperBaseChange/Theorem.lean` L2–92](../../../../../../src/Lib/Cohomology/ProperBaseChange/Theorem.lean#L2-L92) · **File overview:** [Theorem.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Cohomology/Etale/ProperFunctors.lean`](../../Etale/ProperFunctors.lean/README.md)
+- [`src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`](../../ProjectiveLine/ChernClass.lean/README.md)
+- [`src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`](../SubringSplitting.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-7b1e556a"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8b8393048e74 noted=8b8393048e74 -->
@@ -57,10 +58,7 @@ import Lib.Cohomology.ProperBaseChange.SubringSplitting
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-86850a0a"></a>

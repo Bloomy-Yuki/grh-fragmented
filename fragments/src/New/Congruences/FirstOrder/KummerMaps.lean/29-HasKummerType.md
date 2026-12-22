@@ -41,21 +41,21 @@ content_hash: a8c61a804e9a
 - [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
-- [`New.Selmer.TriangleEntry.exists_mayFollow`](../TrianglePrimes.lean/15-New.Selmer.TriangleEntry.exists_mayFollow.md#frag-0144b6a3) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`map_one`, `map_inv`](30-map_one-and-1-more.md#frag-de0b2abc)
 - [`map_pow`](31-map_pow.md#frag-3f860acf)
 - [`IsKummerMap.hasKummerType`](32-IsKummerMap.hasKummerType.md#frag-7d509434)
-- [`New.Selmer.exists_separating_element`](../TrianglePrimes.lean/07-New.Selmer.exists_separating_element.md#frag-a825747d) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 - [`New.Selmer.exists_apply_eq_prod_mul`](../TrianglePrimes.lean/06-New.Selmer.exists_apply_eq_prod_mul.md#frag-bd1ba71f) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`New.Selmer.exists_separating_element`](../TrianglePrimes.lean/07-New.Selmer.exists_separating_element.md#frag-a825747d) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 - [`New.Selmer.HasKummerType.eventually_eq_two_mul`](../TrianglePrimes.lean/09-New.Selmer.HasKummerType.eventually_eq_two_mul.md#frag-c49fd6f1) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`New.Selmer.TriangleEntry.exists_mayFollow`](../TrianglePrimes.lean/15-New.Selmer.TriangleEntry.exists_mayFollow.md#frag-0144b6a3) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 - [`New.Selmer.TriangleEntry.exists_forall_mayFollow`](../TrianglePrimes.lean/17-New.Selmer.TriangleEntry.exists_forall_mayFollow.md#frag-d79718eb) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`map_one`, `map_inv`](30-map_one-and-1-more.md#frag-de0b2abc)
 <!-- /frag:links -->
 
 <a id="frag-b95d6851"></a>
 ## 1 · `HasKummerType` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e2df5509fee5 noted=e2df5509fee5 -->

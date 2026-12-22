@@ -50,7 +50,7 @@ content_hash: cc4b9e00bc1a
 ## 1 · `amplitudeSum_eq_zero_of_not_agrees` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=441ec1f04cdd noted=441ec1f04cdd -->

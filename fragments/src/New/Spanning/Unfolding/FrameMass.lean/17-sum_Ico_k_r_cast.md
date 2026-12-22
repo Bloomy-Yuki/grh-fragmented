@@ -41,15 +41,15 @@ content_hash: 5b6a40800d0b
 - [`r_eq_k_add_two_mul_varrho_add_one`](11-r_eq_k_add_two_mul_varrho_add_one-and-1-more.md#frag-45d19e6b)
 
 **Used by:**
-- [`log_openCellConst`](19-log_openCellConst.md#frag-45fa5633)
 - [`log_prod_frameMass`](18-log_prod_frameMass.md#frag-66e52da8)
+- [`log_openCellConst`](19-log_openCellConst.md#frag-45fa5633)
 <!-- /frag:links -->
 
 <a id="frag-e4203174"></a>
 ## 1 · `sum_Ico_k_r_cast` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4f59a59b63cd noted=4f59a59b63cd -->

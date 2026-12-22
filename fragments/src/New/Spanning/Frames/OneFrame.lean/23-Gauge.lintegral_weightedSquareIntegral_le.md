@@ -56,7 +56,7 @@ content_hash: 89d5fa8f8480
 ## 1 · `Gauge.lintegral_weightedSquareIntegral_le` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=230c695f45b1 noted=230c695f45b1 -->

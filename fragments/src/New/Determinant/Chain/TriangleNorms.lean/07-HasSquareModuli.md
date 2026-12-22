@@ -39,18 +39,18 @@ content_hash: 1ee32f6230ee
 - [`SquareCommutes`, `SquareAdjoint`](05-SquareCommutes-and-1-more.md#frag-41f19606)
 
 **Used by:**
-- [`IsTriangle.exists_chainCommutes_and_chainAdjoint`](17-IsTriangle.exists_chainCommutes_and_chainAdjoint.md#frag-294b82c4)
 - [`exists_isTriangle`](../ChainNorms.lean/19-exists_isTriangle.md#frag-33956eca) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`HasSquareModuli.exists_chainCommutes`](16-HasSquareModuli.exists_chainCommutes.md#frag-4dcbf572)
-- [`IsTriangle.exists_inner_weightedChain_eq`](22-IsTriangle.exists_inner_weightedChain_eq.md#frag-53ae5e12)
 - [`IsTriangle.exists_chainAdjoint`](13-IsTriangle.exists_chainAdjoint.md#frag-e8ab85ad)
+- [`HasSquareModuli.exists_chainCommutes`](16-HasSquareModuli.exists_chainCommutes.md#frag-4dcbf572)
+- [`IsTriangle.exists_chainCommutes_and_chainAdjoint`](17-IsTriangle.exists_chainCommutes_and_chainAdjoint.md#frag-294b82c4)
+- [`IsTriangle.exists_inner_weightedChain_eq`](22-IsTriangle.exists_inner_weightedChain_eq.md#frag-53ae5e12)
 <!-- /frag:links -->
 
 <a id="frag-a0db0917"></a>
 ## 1 · `HasSquareModuli` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cdd96b0a7f68 noted=cdd96b0a7f68 -->

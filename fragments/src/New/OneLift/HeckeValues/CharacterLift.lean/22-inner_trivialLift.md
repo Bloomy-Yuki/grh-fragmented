@@ -43,6 +43,7 @@ content_hash: 7967614526bc
 - [`stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`trivialLift_eq_stdClassSum_translate`](15-trivialLift_eq_stdClassSum_translate.md#frag-76354612)
 - [`normalizedDescent_eq_inner_kernelForm`](21-normalizedDescent_eq_inner_kernelForm.md#frag-997f1010)
+- [`map_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-46f7c071) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`kernelForm`](12-kernelForm.md#frag-ade70b39)
 
 **Used by:**
@@ -53,7 +54,7 @@ content_hash: 7967614526bc
 ## 1 · `inner_trivialLift` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c576565577e5 noted=c576565577e5 -->
@@ -69,7 +70,7 @@ lemma inner_trivialLift (X : LValueData E n) (z : Gf E Unit) (y : X.descentPair.
   -- The inner product with `y` is additive in its first argument, so commutes with class sums.
   simpa using map_classSum (innerSLFlip ℂ y) fun g : Gf E Unit ↦ X.kernelForm (g * z)
 ```
-<sub>`frag:ae5d3fb9` · L473–482 · uses [`LValueData`](05-LValueData.md#frag-4684ae8e), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`descentPair`](06-descentPair.md#frag-47fa366d), [`trivialLift`](13-chosenLevel-and-1-more.md#frag-b03d1e40), [`stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024), [`chosenLevel`](13-chosenLevel-and-1-more.md#frag-da6b2bc1), [`trivialLift_eq_stdClassSum_translate`](15-trivialLift_eq_stdClassSum_translate.md#frag-76354612), [`normalizedDescent_eq_inner_kernelForm`](21-normalizedDescent_eq_inner_kernelForm.md#frag-997f1010) +1 more</sub>
+<sub>`frag:ae5d3fb9` · L473–482 · uses [`LValueData`](05-LValueData.md#frag-4684ae8e), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`descentPair`](06-descentPair.md#frag-47fa366d), [`trivialLift`](13-chosenLevel-and-1-more.md#frag-b03d1e40), [`stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024), [`chosenLevel`](13-chosenLevel-and-1-more.md#frag-da6b2bc1), [`trivialLift_eq_stdClassSum_translate`](15-trivialLift_eq_stdClassSum_translate.md#frag-76354612), [`normalizedDescent_eq_inner_kernelForm`](21-normalizedDescent_eq_inner_kernelForm.md#frag-997f1010) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

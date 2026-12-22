@@ -35,16 +35,16 @@ content_hash: 3478b340b96f
 <!-- frag:links -->
 **Source:** [`src/New/OneLift/LiftVolumeHeight.lean` L2–48](../../../../../src/New/OneLift/LiftVolumeHeight.lean#L2-L48) · **File overview:** [LiftVolumeHeight.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/OneLift/ComparisonOperator/GluingMaps.lean`](../ComparisonOperator/GluingMaps.lean/README.md)
+- [`src/New/OneLift/HeckeValues/TwistedValueHeights.lean`](../HeckeValues/TwistedValueHeights.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-bcdba6d1"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c13d7f4dde21 noted=c13d7f4dde21 -->
@@ -56,10 +56,7 @@ import New.OneLift.HeckeValues.TwistedValueHeights
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-38a21f3c"></a>

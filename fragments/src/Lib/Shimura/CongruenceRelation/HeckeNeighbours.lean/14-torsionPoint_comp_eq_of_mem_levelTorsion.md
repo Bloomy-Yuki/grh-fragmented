@@ -58,7 +58,7 @@ content_hash: 4939976d9697
 ## 1 · `torsionPoint_comp_eq_of_mem_levelTorsion` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8ea65e45bf3e noted=8ea65e45bf3e -->

@@ -41,16 +41,16 @@ content_hash: ff7c0264d920
 - [`cyclotomicPowDirichlet_smul_derivativeSum`](14-cyclotomicPowDirichlet_smul_derivativeSum.md#frag-b8bc1a9e)
 
 **Used by:**
-- [`derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacobiFamily`](36-derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacob.md#frag-14ebef7a)
 - [`derivativeSum_commutatorLog_eq_of_isJacobiFamily`](31-derivativeSum_commutatorLog_eq_of_isJacobiFamily.md#frag-3f27b8f8)
 - [`derivativeSum_commutatorLog_self_eq_zero_of_isJacobiFamily`](35-derivativeSum_commutatorLog_self_eq_zero_of_isJacobiFamily.md#frag-7811ed7a)
+- [`derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacobiFamily`](36-derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacob.md#frag-14ebef7a)
 <!-- /frag:links -->
 
 <a id="frag-9ef124fa"></a>
 ## 1 · `derivativeSum_congr` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4544bad4edd0 noted=4544bad4edd0 -->

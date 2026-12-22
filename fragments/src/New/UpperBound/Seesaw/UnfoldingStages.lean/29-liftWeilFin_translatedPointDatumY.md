@@ -54,7 +54,7 @@ content_hash: 037c829fcad8
 ## 1 · `liftWeilFin_translatedPointDatumY` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=122eea2525f9 noted=122eea2525f9 -->

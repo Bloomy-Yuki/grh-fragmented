@@ -47,7 +47,7 @@ content_hash: 6f99941c2f22
 ## 1 · `sign_eq_ite_sign_insert` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=376133e69fee noted=376133e69fee -->

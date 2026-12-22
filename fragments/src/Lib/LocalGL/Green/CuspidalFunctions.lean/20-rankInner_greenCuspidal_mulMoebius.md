@@ -47,8 +47,8 @@ content_hash: 16b64715af6b
 - [`rankInner_eq_classInner_simClassOf`](../HallAlgebra.lean/33-rankInner_eq_classInner_simClassOf.md#frag-7617a2d2) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 
 **Used by:**
-- [`descendsTo_induceClassFn_greenCuspidal_mulMoebius`](../../Shintani/CosetDescent.lean/24-descendsTo_induceClassFn_greenCuspidal_mulMoebius.md#frag-1c188956) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`rankInner_greenTau`](../TauFunctions.lean/26-rankInner_greenTau.md#frag-a73b3447) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`descendsTo_induceClassFn_greenCuspidal_mulMoebius`](../../Shintani/CosetDescent.lean/24-descendsTo_induceClassFn_greenCuspidal_mulMoebius.md#frag-1c188956) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`exists_rankInner_labelChar_eq_finMean`](../../Shintani/LiftingGreenCharacters.lean/05-exists_rankInner_labelChar_eq_finMean.md#frag-e397a6f4) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 

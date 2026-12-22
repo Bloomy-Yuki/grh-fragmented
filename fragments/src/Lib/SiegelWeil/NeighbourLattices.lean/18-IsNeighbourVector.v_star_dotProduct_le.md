@@ -45,8 +45,8 @@ content_hash: 97e5ba745a44
 - [`mem_Ô`](../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`MapsNeighbour.of_polarResidue_eq`](26-MapsNeighbour.of_polarResidue_eq.md#frag-727a2e41)
 - [`IsNeighbourVector.polarResidue_dot_sub_mem`](25-IsNeighbourVector.polarResidue_dot_sub_mem.md#frag-9a52e88f)
+- [`MapsNeighbour.of_polarResidue_eq`](26-MapsNeighbour.of_polarResidue_eq.md#frag-727a2e41)
 <!-- /frag:links -->
 
 <a id="frag-85e2a069"></a>

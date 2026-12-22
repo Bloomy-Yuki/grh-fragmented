@@ -68,8 +68,8 @@ content_hash: 1c7886ebcd4d
 - [`IsFrob.conj`](../../../ClassField/Places/GaloisDefs.lean/08-IsFrob.conj.md#frag-7bee419f) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`tameTrace_smul_eq_diamond_sub_one`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/24-tameTrace_smul_eq_diamond_sub_one.md#frag-24460afc) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`hecke_eq_frob_on_parahoricEigenspace`](18-hecke_eq_frob_on_parahoricEigenspace.md#frag-4a0b6faa)
+- [`tameTrace_smul_eq_diamond_sub_one`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/24-tameTrace_smul_eq_diamond_sub_one.md#frag-24460afc) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 
 <a id="frag-25425f45"></a>

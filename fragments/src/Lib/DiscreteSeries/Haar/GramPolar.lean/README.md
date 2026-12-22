@@ -28,7 +28,7 @@
 | 16 | [`lintegral_eq_cayleyChart_mul`](16-lintegral_eq_cayleyChart_mul.md) | theorem | 375–419 | — | — | ⬜ | *not described yet* |
 | 17 | [`lintegral_eq`](17-lintegral_eq.md) | theorem | 422–457 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [GramCoordinates.lean](../GramCoordinates.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`](../GramCoordinates.lean/README.md)
 
-**Used by files:** [TotalMass.lean](../TotalMass.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Haar/TotalMass.lean`](../TotalMass.lean/README.md)
 <!-- /frag:index -->

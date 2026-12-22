@@ -41,7 +41,7 @@
 | 29 | [Short definitions: `besselPoint`, `besselForm`, `poincare`](29-besselPoint-and-2-more.md) | definitions | 780–796 | — | — | ⬜ | *not described yet* |
 | 30 | [`poincare_eq_poincareMap_comp`](30-poincare_eq_poincareMap_comp.md) | theorem | 799–808 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MovingTheQuotient.lean](../../../../Lib/Adelic/QuotientMeasure/MovingTheQuotient.lean/README.md) · [RealAndFinitePoints.lean](../../../../Lib/Weil/Periods/RealAndFinitePoints.lean/README.md) · [BesselFormula.lean](../BesselFormula.lean/README.md) · [FillingAdmissible.lean](../FillingAdmissible.lean/README.md) · [PoincareMap.lean](../../../UpperBound/Objects/PoincareMap.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/QuotientMeasure/MovingTheQuotient.lean`](../../../../Lib/Adelic/QuotientMeasure/MovingTheQuotient.lean/README.md) · [`src/Lib/Weil/Periods/RealAndFinitePoints.lean`](../../../../Lib/Weil/Periods/RealAndFinitePoints.lean/README.md) · [`src/New/Spanning/Unfolding/BesselFormula.lean`](../BesselFormula.lean/README.md) · [`src/New/Spanning/Unfolding/FillingAdmissible.lean`](../FillingAdmissible.lean/README.md) · [`src/New/UpperBound/Objects/PoincareMap.lean`](../../../UpperBound/Objects/PoincareMap.lean/README.md)
 
-**Used by files:** [SpanningTheorem.lean](../../SecondMoment/SpanningTheorem.lean/README.md)
+**Used by files:** [`src/New/Spanning/SecondMoment/SpanningTheorem.lean`](../../SecondMoment/SpanningTheorem.lean/README.md)
 <!-- /frag:index -->

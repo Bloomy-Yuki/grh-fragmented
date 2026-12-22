@@ -39,20 +39,20 @@ content_hash: 88343467b1fa
 - [`residuePreimage`](07-residuePreimage.md#frag-af9025e6)
 
 **Used by:**
-- [`isLocalMatching_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/21-isLocalMatching_proIwahori.md#frag-482253d0) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`exists_inv_mul_mul_map_eq_diagGL_mul`](40-exists_inv_mul_mul_map_eq_diagGL_mul.md#frag-91fd2672)
-- [`heckeFun_iwahoriDoubleCoset_eq_card_smul`](../HeckeDegrees.lean/04-heckeFun_iwahoriDoubleCoset_eq_card_smul.md#frag-a6fa66da) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`exists_localOperators_aeval_hecke`](../../../GaloisRep/TaylorWiles.lean/33-exists_localOperators_aeval_hecke.md#frag-a720f3ac) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`isMatchingPairAbove_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/20-isMatchingPairAbove_proIwahori.md#frag-bda5e7ef) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`New.GaloisRep.exists_levelGU_le_rightStabilizer`](../../../GaloisRep/Main/SeedRepresentation.lean/19-New.GaloisRep.exists_levelGU_le_rightStabilizer.md#frag-e43a481c) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`isLocalMatching_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/21-isLocalMatching_proIwahori.md#frag-482253d0) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`instance : Module.Finite ℂ ((cyclicSpan (localFormRep V κ h…`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/04-instance-Module.Finite-C-cyclicSpan-localFormRep-V-h.md#frag-ff5865e3) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`New.GaloisRep.exists_levelGU_le_rightStabilizer`](../../../GaloisRep/Main/SeedRepresentation.lean/19-New.GaloisRep.exists_levelGU_le_rightStabilizer.md#frag-e43a481c) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`exists_localOperators_aeval_hecke`](../../../GaloisRep/TaylorWiles.lean/33-exists_localOperators_aeval_hecke.md#frag-a720f3ac) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`heckeFun_iwahoriDoubleCoset_eq_card_smul`](../HeckeDegrees.lean/04-heckeFun_iwahoriDoubleCoset_eq_card_smul.md#frag-a6fa66da) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`exists_inv_mul_mul_map_eq_diagGL_mul`](40-exists_inv_mul_mul_map_eq_diagGL_mul.md#frag-91fd2672)
 <!-- /frag:links -->
 
 <a id="frag-835c013c"></a>
 ## 1 · `isOpen_proIwahori` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f93a3673dcce noted=f93a3673dcce -->

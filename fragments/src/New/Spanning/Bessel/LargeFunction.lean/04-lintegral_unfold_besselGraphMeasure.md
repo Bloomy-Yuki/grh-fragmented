@@ -49,9 +49,9 @@ content_hash: 14420643b70d
 - [`lintegral_orbitMeasure_lintegral`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/14-lintegral_orbitMeasure_lintegral.md#frag-90e570f6) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
+- [`exists_isDecayMajorant_besselAverage`](../CutTailBound.lean/16-exists_isDecayMajorant_besselAverage.md#frag-ab53a581) · `src/New/Spanning/Bessel/CutTailBound.lean`
 - [`measurePreserving_unfold_besselGraphMeasure`](18-measurePreserving_unfold_besselGraphMeasure.md#frag-06740be9)
 - [`integrable_besselAverage`](30-integrable_besselAverage.md#frag-41981a6f)
-- [`exists_isDecayMajorant_besselAverage`](../CutTailBound.lean/16-exists_isDecayMajorant_besselAverage.md#frag-ab53a581) · `src/New/Spanning/Bessel/CutTailBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-73dafbba"></a>

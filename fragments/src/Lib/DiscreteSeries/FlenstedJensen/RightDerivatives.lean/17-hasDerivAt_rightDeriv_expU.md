@@ -47,17 +47,17 @@ content_hash: 2296e6f96348
 
 **Used by:**
 - [`rightDeriv_apply_eq_of_hasFDerivAt`](18-rightDeriv_apply_eq_of_hasFDerivAt.md#frag-114bfd8f)
-- [`rightDeriv_smear`](26-rightDeriv_smear.md#frag-2e712676)
 - [`rightDeriv_comp_clm`](19-rightDeriv_comp_clm.md#frag-41e65725)
-- [`coeff_eq_dsCoeff_of_isKHighest`](../../Rigidity/KernelFixes.lean/17-coeff_eq_dsCoeff_of_isKHighest.md#frag-4c2202a6) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`rightDeriv_smear`](26-rightDeriv_smear.md#frag-2e712676)
 - [`exists_integration_by_parts`](../../Rigidity/KernelFixes.lean/10-exists_integration_by_parts.md#frag-8bacd641) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`coeff_eq_dsCoeff_of_isKHighest`](../../Rigidity/KernelFixes.lean/17-coeff_eq_dsCoeff_of_isKHighest.md#frag-4c2202a6) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 <!-- /frag:links -->
 
 <a id="frag-d57f678c"></a>
 ## 1 · `hasDerivAt_rightDeriv_expU` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5c9dc7c839ff noted=5c9dc7c839ff -->

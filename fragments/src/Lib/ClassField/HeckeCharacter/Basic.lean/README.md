@@ -55,7 +55,7 @@
 | 43 | [`HasWeight.exists_pow_eq_prod`](43-HasWeight.exists_pow_eq_prod.md) | lemma | 805–845 | — | — | ⬜ | *not described yet* |
 | 44 | [`exists_conj`](44-exists_conj.md) | lemma | 848–902 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [KummerCyclicClasses.lean](../../GaloisCohomology/KummerCyclicClasses.lean/README.md) · [Ideles.lean](../../Places/Ideles.lean/README.md) · [UnitaryGroups.lean](../../../GaloisRep/Hilbert90/UnitaryGroups.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`](../../GaloisCohomology/KummerCyclicClasses.lean/README.md) · [`src/Lib/ClassField/Places/Ideles.lean`](../../Places/Ideles.lean/README.md) · [`src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`](../../../GaloisRep/Hilbert90/UnitaryGroups.lean/README.md)
 
-**Used by files:** [WeilData.lean](../../../Weil/Construction/WeilData.lean/README.md)
+**Used by files:** [`src/Lib/Weil/Construction/WeilData.lean`](../../../Weil/Construction/WeilData.lean/README.md)
 <!-- /frag:index -->

@@ -50,15 +50,15 @@ content_hash: 0ae3b5d0bce6
 - [`IsLargeLevel.SplitPlaces.exists_powerResidueSymbols`](30-IsLargeLevel.SplitPlaces.exists_powerResidueSymbols.md#frag-1cd6e534)
 
 **Used by:**
-- [`exists_three_values`](../SelmerRelations.lean/08-exists_three_values.md#frag-0b394b5d) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
 - [`New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanProjective`](../CocycleCounts.lean/12-New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanPro.md#frag-6ad03e6b) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`exists_three_values`](../SelmerRelations.lean/08-exists_three_values.md#frag-0b394b5d) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
 <!-- /frag:links -->
 
 <a id="frag-e5a5cfce"></a>
 ## 1 · `IsLargeLevel.SplitPlaces.power_residue_reciprocity` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a7dcabcd1042 noted=a7dcabcd1042 -->

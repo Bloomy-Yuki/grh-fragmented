@@ -43,18 +43,18 @@ content_hash: 0d5406aff77d
 - [`PadicPlaceEmbedding.inducesPlace_comp`](12-PadicPlaceEmbedding.inducesPlace_comp.md#frag-d5280664)
 
 **Used by:**
-- [`PadicPlaceEmbedding.isKilledBy_decompRep_of_comap`](18-PadicPlaceEmbedding.isKilledBy_decompRep_of_comap.md#frag-4f8c44b1)
-- [`PadicPlaceEmbedding.isPotentiallyCrystalline_decompRep_of_comap`](17-PadicPlaceEmbedding.isPotentiallyCrystalline_decompRep_of_co.md#frag-595b4fed)
-- [`PadicPlaceEmbedding.jump_decompRep_comap`](19-PadicPlaceEmbedding.jump_decompRep_comap.md#frag-7fbdca61)
 - [`PadicPlaceEmbedding.map_nearOne_comap`](15-PadicPlaceEmbedding.map_nearOne_comap-and-1-more.md#frag-cf45adc3)
 - [`PadicPlaceEmbedding.eventually_toLin'_decompRep`](16-PadicPlaceEmbedding.eventually_toLin-_decompRep.md#frag-d9bf18c4)
+- [`PadicPlaceEmbedding.isPotentiallyCrystalline_decompRep_of_comap`](17-PadicPlaceEmbedding.isPotentiallyCrystalline_decompRep_of_co.md#frag-595b4fed)
+- [`PadicPlaceEmbedding.isKilledBy_decompRep_of_comap`](18-PadicPlaceEmbedding.isKilledBy_decompRep_of_comap.md#frag-4f8c44b1)
+- [`PadicPlaceEmbedding.jump_decompRep_comap`](19-PadicPlaceEmbedding.jump_decompRep_comap.md#frag-da6ecac9)
 <!-- /frag:links -->
 
 <a id="frag-47202dc8"></a>
 ## 1 · `PadicPlaceEmbedding.comap` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ed2323c453ea noted=ed2323c453ea -->

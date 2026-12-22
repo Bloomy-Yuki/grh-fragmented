@@ -45,7 +45,7 @@ content_hash: 3ae6775ab1b7
 ## 1 · `lintegral_add_sq_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=37eb596ea5a0 noted=37eb596ea5a0 -->

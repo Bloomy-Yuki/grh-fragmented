@@ -43,11 +43,11 @@ content_hash: 1111ea00b232
 
 **Used by:**
 - [`OddPart.length_le_of_detecting_points`](14-OddPart.length_le_of_detecting_points.md#frag-61c32ebf)
-- [`IsTiedPrimes.relLength_tieRelations_le_sum_addVal_det`](../../../../New/Congruences/Selmer/Untied.lean/23-IsTiedPrimes.relLength_tieRelations_le_sum_addVal_det.md#frag-bd97457c) · `src/New/Congruences/Selmer/Untied.lean`
+- [`exists_matrix_addVal_det_le_length`](15-exists_matrix_addVal_det_le_length.md#frag-e82270ce)
 - [`IsMainSummandLike.normLength_localTerm_le`](../../../../New/Congruences/Selmer/MainSummands.lean/11-IsMainSummandLike.normLength_localTerm_le.md#frag-c3990776) · `src/New/Congruences/Selmer/MainSummands.lean`
 - [`length_torsionBy_pi_quot_le`](../../../../New/Congruences/Selmer/SelmerData.lean/33-length_torsionBy_pi_quot_le.md#frag-d16b6698) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`exists_matrix_addVal_det_le_length`](15-exists_matrix_addVal_det_le_length.md#frag-e82270ce)
 - [`IsTiedPrimes.relLength_tied_le`](../../../../New/Congruences/Selmer/Untied.lean/22-IsTiedPrimes.relLength_tied_le.md#frag-ea3da1b6) · `src/New/Congruences/Selmer/Untied.lean`
+- [`IsTiedPrimes.relLength_tieRelations_le_sum_addVal_det`](../../../../New/Congruences/Selmer/Untied.lean/23-IsTiedPrimes.relLength_tieRelations_le_sum_addVal_det.md#frag-bd97457c) · `src/New/Congruences/Selmer/Untied.lean`
 <!-- /frag:links -->
 
 <a id="frag-1683cf00"></a>

@@ -45,22 +45,22 @@ content_hash: bfeb60c89f93
 - [`frameTorsionClass_surjective`](../../Uniformisation/AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-36e511c9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
-- [`riemann_relation`](../../ThetaNormality/RiemannRelation.lean/08-riemann_relation.md#frag-36896159) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`Variety.exists_isRegularOn_riemann_coefficient`](../FamilyFromPoints.lean/17-Variety.exists_isRegularOn_riemann_coefficient.md#frag-d4585bb7) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`riemann_relation`](../../ThetaNormality/RiemannRelation.lean/08-riemann_relation.md#frag-e70adafb) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`mul_sizeAt_le_inf_mul_thetaNorm_pow`](../../ThetaNormality/RiemannRelation.lean/10-mul_sizeAt_le_inf_mul_thetaNorm_pow.md#frag-ee790891) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
-- [`bicharacter_neg_eq_swap`](39-bicharacter_neg_eq_swap.md#frag-119bc2f7)
-- [`frameTorsionClass_ratLift`](20-frameTorsionClass_ratLift.md#frag-1c20fd81)
-- [`thetaShift_thetaProduct`](../../ThetaNormality/RiemannRelation.lean/06-thetaShift_thetaProduct.md#frag-2afd412b) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
-- [`thetaShift_thetaCoord`](50-thetaShift_thetaCoord.md#frag-47dab24c)
-- [`ThetaTori.ThetaTorus.thetaCoord_add_torsionLift`](../FamilyFromPoints.lean/09-ThetaTori.ThetaTorus.thetaCoord_add_torsionLift.md#frag-4e586d18) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`torsionLift_zero`](24-torsionLift_zero-and-2-more.md#frag-78141a00)
-- [`holomorphicAt_complexPoint`](../UniversalFamily.lean/18-holomorphicAt_complexPoint.md#frag-7b37b75c) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`bicharacter`](38-bicharacter.md#frag-a492f247)
-- [`fullStructure_torsionPoint_apply`](../../Uniformisation/TorusModel.lean/09-fullStructure_torsionPoint_apply-and-1-more.md#frag-b6321124) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`exists_thetaCoord_sign_smul`](51-exists_thetaCoord_sign_smul.md#frag-b85d695b)
 - [`UniversalFamily.isHolomorphicImmersionAt_datumPoint`](../../IntegralModel/BallImmersion.lean/07-UniversalFamily.isHolomorphicImmersionAt_datumPoint.md#frag-b99d9269) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`ThetaTori.ThetaTorus.thetaCoord_add_torsionLift`](../FamilyFromPoints.lean/09-ThetaTori.ThetaTorus.thetaCoord_add_torsionLift.md#frag-4e586d18) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`frameTorsionClass_ratLift`](20-frameTorsionClass_ratLift.md#frag-1c20fd81)
 - [`torsionLift`](23-latticeOver-and-4-more.md#frag-c34e8c85)
+- [`torsionLift_zero`](24-torsionLift_zero-and-2-more.md#frag-78141a00)
+- [`bicharacter`](38-bicharacter.md#frag-a492f247)
+- [`bicharacter_neg_eq_swap`](39-bicharacter_neg_eq_swap.md#frag-119bc2f7)
+- [`thetaShift_thetaCoord`](50-thetaShift_thetaCoord.md#frag-47dab24c)
+- [`exists_thetaCoord_sign_smul`](51-exists_thetaCoord_sign_smul.md#frag-b85d695b)
+- [`holomorphicAt_complexPoint`](../UniversalFamily.lean/18-holomorphicAt_complexPoint.md#frag-7b37b75c) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`thetaShift_thetaProduct`](../../ThetaNormality/RiemannRelation.lean/06-thetaShift_thetaProduct.md#frag-2afd412b) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`fullStructure`](../../Uniformisation/TorusModel.lean/08-fullStructure.md#frag-e59c72f5) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`fullStructure_torsionPoint_apply`](../../Uniformisation/TorusModel.lean/09-fullStructure_torsionPoint_apply-and-1-more.md#frag-b6321124) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-ae80091c"></a>

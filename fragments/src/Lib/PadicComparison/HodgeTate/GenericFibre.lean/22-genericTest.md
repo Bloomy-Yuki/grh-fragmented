@@ -44,21 +44,21 @@ content_hash: 955d1da371d9
 - [`isTest`](../../Descent/TestCovers.lean/03-isTest.md#frag-4e69a022) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 
 **Used by:**
-- [`exists_primitive_period_comparison`](../../Primitive/Periods.lean/14-exists_primitive_period_comparison.md#frag-22f839d7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`primitivePeriodMap_app_tmul`](../../Primitive/Periods.lean/10-primitivePeriodMap_app_tmul.md#frag-28aec163) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`primitivePeriodMap_isBijective`](../../Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed`](../PeriodMap.lean/04-coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed.md#frag-c764669c) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 - [`exists_period_map`](../PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
-- [`primitivePeriodMap`](../../Primitive/Periods.lean/09-wittToPeriodAlg-and-1-more.md#frag-3dba3cb7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`locConstToTilt`](../../Primitive/PeriodCoefficients.lean/18-locConstToTilt.md#frag-919855b2) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`primitiveMap`](../../Primitive/PeriodCoefficients.lean/19-oFlatLocConst-and-1-more.md#frag-9970f707) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed`](../PeriodMap.lean/04-coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed.md#frag-c764669c) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`primitivePeriodMap`](../../Primitive/Periods.lean/09-wittToPeriodAlg-and-1-more.md#frag-3dba3cb7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`primitivePeriodMap_app_tmul`](../../Primitive/Periods.lean/10-primitivePeriodMap_app_tmul.md#frag-28aec163) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`primitivePeriodMap_isBijective`](../../Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-d0be4651) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`exists_primitive_period_comparison`](../../Primitive/Periods.lean/14-exists_primitive_period_comparison.md#frag-22f839d7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 <!-- /frag:links -->
 
 <a id="frag-618015bf"></a>
 ## 1 · `genericTest` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0e1e08197d6b noted=0e1e08197d6b -->

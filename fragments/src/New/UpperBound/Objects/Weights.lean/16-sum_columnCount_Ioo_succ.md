@@ -43,15 +43,15 @@ content_hash: 60c52afb446f
 - [`columnCount_eq_zero_of_mem_Ioo`](15-columnCount_eq_zero_of_lt_k-and-3-more.md#frag-cfd0d839)
 
 **Used by:**
-- [`lastEntry_eq`](20-lastEntry_eq.md#frag-6e17a86c)
 - [`liftDiagram_eq_sum_columnCount`](17-liftDiagram_eq_sum_columnCount.md#frag-e8151694)
+- [`lastEntry_eq`](20-lastEntry_eq.md#frag-6e17a86c)
 <!-- /frag:links -->
 
 <a id="frag-fe0c984f"></a>
 ## 1 · `sum_columnCount_Ioo_succ` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cd91f28d1f5d noted=cd91f28d1f5d -->

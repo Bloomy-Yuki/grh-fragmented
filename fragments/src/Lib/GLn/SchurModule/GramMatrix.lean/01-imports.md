@@ -37,15 +37,15 @@ content_hash: ae927009ac7e
 
 **Depends on:**
 - [`WeylIndexFamily`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771) · `src/Lib/GLn/SchurModule/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Adelic/Witt/WittTheorem.lean`](../../../Adelic/Witt/WittTheorem.lean/README.md)
+- [`src/Lib/GLn/SchurModule/WeylKernel.lean`](../WeylKernel.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-c794938f"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9eed7509d0fe noted=9eed7509d0fe -->
@@ -57,10 +57,7 @@ import Lib.GLn.SchurModule.WeylKernel
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-4c010368"></a>

@@ -46,45 +46,45 @@ content_hash: e7044d6e0ec1
 - [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`exchange_of_matches`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/12-exchange_of_matches.md#frag-02a3c1ff) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`Parameters.norm_map_pairChar`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/29-Parameters.norm_map_pairChar.md#frag-0d35bd3c) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`homTarget_zeroTerm_pairWeil`](../MixedModel.lean/16-homTarget_zeroTerm_pairWeil.md#frag-17e7342c) · `src/Lib/Weil/DualPair/MixedModel.lean`
-- [`LValueData.map_pairWeilFinite_blockDatum`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/31-LValueData.map_pairWeilFinite_blockDatum.md#frag-3215216d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`homSource_zeroTerm_pairWeil`](../MixedModel.lean/15-homSource_zeroTerm_pairWeil.md#frag-3a1a0d8d) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`homTarget_zeroTerm_pairWeil`](../MixedModel.lean/16-homTarget_zeroTerm_pairWeil.md#frag-17e7342c) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`_root_.New.exists_norm_pairWeil_mul_real_le`](../ThetaLiftConvergence.lean/07-_root_.New.exists_norm_pairWeil_mul_real_le.md#frag-4866052a) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`continuous_pairWeil`](12-continuous_pairWeil.md#frag-65a20793)
-- [`exists_thetaLarge_eq_mul_quotMeasure`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/18-exists_thetaLarge_eq_mul_quotMeasure.md#frag-a328a1c7) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exists_mul_thetaSmall_adjointDatum_eq_mul_integral`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/09-exists_mul_thetaSmall_adjointDatum_eq_mul_integral.md#frag-ee8078e2) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exchange_of_matches`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/12-exchange_of_matches.md#frag-02a3c1ff) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exists_thetaLarge_eq_mul_quotMeasure`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/18-exists_thetaLarge_eq_mul_quotMeasure.md#frag-a328a1c7) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`LValueData.map_pairWeilFinite_blockDatum`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/31-LValueData.map_pairWeilFinite_blockDatum.md#frag-3215216d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`Parameters.norm_map_pairChar`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/29-Parameters.norm_map_pairChar.md#frag-0d35bd3c) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`mem_inf_stabilizer_of_integral`](../../../GaloisRep/Main/ThetaLift.lean/03-mem_inf_stabilizer_of_integral.md#frag-04ed6ce7) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`IsChainDatum.isInvariant_plainTensor`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/23-IsChainDatum.isInvariant_plainTensor.md#frag-0bc9ea70) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
-- [`exists_norm_schrodingerOp_le_of_isShortPair`](../KernelDecay.lean/11-exists_norm_schrodingerOp_le_of_isShortPair.md#frag-11f36ef3) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`Parameters.norm_jet_le_of_isVacuumCombination`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/30-Parameters.norm_jet_le_of_isVacuumCombination.md#frag-1462e8ae) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_notMem_stdLevel`](../../../SiegelWeil/RallisInner/SharpData.lean/20-SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_notMem_stdLe.md#frag-281d8040) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`zeroTermFin_finHeisenbergOp_stringMap_ne_zero`](../../../../New/UpperBound/Seesaw/Frequency.lean/07-zeroTermFin_finHeisenbergOp_stringMap_ne_zero.md#frag-2b655f9c) · `src/New/UpperBound/Seesaw/Frequency.lean`
-- [`pairWeil_flipScalar`](../../../../New/Determinant/Chain/TriangleLifts.lean/09-pairWeil_flipScalar.md#frag-2b8909b9) · `src/New/Determinant/Chain/TriangleLifts.lean`
-- [`DescentsVanish.integral_frameChar_eq_zero`](../../Periods/DescentVanishing.lean/34-DescentsVanish.integral_frameChar_eq_zero.md#frag-39981acf) · `src/Lib/Weil/Periods/DescentVanishing.lean`
-- [`pairTheta_source_zero`](../../../SiegelWeil/Tower/FunctionalEquation.lean/15-pairTheta_source_zero.md#frag-3ae4e2a7) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
 - [`weilMatrixCoeff_finHeisenbergOp_eq_zero`](../../../GaloisRep/Main/ThetaLift.lean/05-weilMatrixCoeff_finHeisenbergOp_eq_zero.md#frag-41d2fb92) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`lift_polyVector_blockDatum_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/02-lift_polyVector_blockDatum_eq_zero.md#frag-492bcfa9) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`exists_level_pairWeil`](36-exists_level_pairWeil.md#frag-5981bcdc)
-- [`pairWeil_eq_smul_of_projOn_eq`](../FiniteAction.lean/09-pairWeil_eq_smul_of_projOn_eq.md#frag-5d4dc75c) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`New.SiegelWeil.exists_zeroTerm_transferPoint_eq`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/36-New.SiegelWeil.exists_zeroTerm_transferPoint_eq.md#frag-6a91f151) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`modKernel_reindex`](../KernelLaws.lean/25-modKernel_reindex.md#frag-7b950482) · `src/Lib/Weil/DualPair/KernelLaws.lean`
-- [`trivialLift_apply_eq_sum_smul`](../../../../New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean/12-trivialLift_apply_eq_sum_smul.md#frag-7fab8e9f) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`weilMatrixCoeff_mul`](../../../SiegelWeil/RallisInner/Doubling.lean/25-weilMatrixCoeff_mul.md#frag-86ecc3bc) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`pairWeil_schrodingerOp_of_mem_supportedOn`](../FiniteAction.lean/11-pairWeil_schrodingerOp_of_mem_supportedOn.md#frag-945c06ca) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`DescentPair.isSharpFn_blockFn`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/24-DescentPair.isSharpFn_blockFn.md#frag-9674ce7b) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`constTerm_mul_of_mem_unipotent`](../../Periods/ConstantTerm.lean/31-constTerm_mul_of_mem_unipotent.md#frag-9a8092dc) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`pairWeil_boxProd_target`](../FiniteAction.lean/18-pairWeil_boxProd_target.md#frag-a7fcced2) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`pairWeil_of_mem_Gamma`](14-pairWeil_of_mem_Gamma.md#frag-a83c0ff5)
-- [`SiegelWeil.projOn_pairWeil`](../FiniteAction.lean/10-SiegelWeil.projOn_pairWeil.md#frag-ac58b403) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`Space.pairTheta_move`](../FiniteAction.lean/26-Space.pairTheta_move.md#frag-c87cea78) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`pairWeil_twist`](../KernelLaws.lean/07-pairWeil_twist.md#frag-d2458614) · `src/Lib/Weil/DualPair/KernelLaws.lean`
-- [`flipCoords_map_pairWeil`](../Flip.lean/07-flipCoords_map_pairWeil.md#frag-d4c6edd5) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`pairWeil_negSource`](../FiniteAction.lean/24-pairWeil_negSource.md#frag-da94e6b3) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_notMem_stdLevel`](../../../SiegelWeil/RallisInner/SharpData.lean/20-SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_notMem_stdLe.md#frag-281d8040) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`pairTheta_target_zero`](../../../SiegelWeil/Tower/FunctionalEquation.lean/14-pairTheta_target_zero.md#frag-e4fec647) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
+- [`pairTheta_source_zero`](../../../SiegelWeil/Tower/FunctionalEquation.lean/15-pairTheta_source_zero.md#frag-3ae4e2a7) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
+- [`pairWeil_eq_smul_of_projOn_eq`](../FiniteAction.lean/09-pairWeil_eq_smul_of_projOn_eq.md#frag-5d4dc75c) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`SiegelWeil.projOn_pairWeil`](../FiniteAction.lean/10-SiegelWeil.projOn_pairWeil.md#frag-ac58b403) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`pairWeil_schrodingerOp_of_mem_supportedOn`](../FiniteAction.lean/11-pairWeil_schrodingerOp_of_mem_supportedOn.md#frag-945c06ca) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`pairWeil_schrodingerOp_of_mem`](../FiniteAction.lean/13-pairWeil_schrodingerOp_of_mem.md#frag-eb8a9c22) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`pairWeil_boxProd_source`](../FiniteAction.lean/17-pairWeil_boxProd_source.md#frag-f6398ddc) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`pairWeil_boxProd_target`](../FiniteAction.lean/18-pairWeil_boxProd_target.md#frag-a7fcced2) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`pairWeil_negSource`](../FiniteAction.lean/24-pairWeil_negSource.md#frag-da94e6b3) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`Space.pairTheta_move`](../FiniteAction.lean/26-Space.pairTheta_move.md#frag-c87cea78) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`flipCoords_map_pairWeil`](../Flip.lean/07-flipCoords_map_pairWeil.md#frag-d4c6edd5) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`exists_norm_schrodingerOp_le_of_isShortPair`](../KernelDecay.lean/11-exists_norm_schrodingerOp_le_of_isShortPair.md#frag-11f36ef3) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`pairWeil_twist`](../KernelLaws.lean/07-pairWeil_twist.md#frag-d2458614) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`modKernel_reindex`](../KernelLaws.lean/25-modKernel_reindex.md#frag-7b950482) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`pairWeil_of_mem_Gamma`](14-pairWeil_of_mem_Gamma.md#frag-a83c0ff5)
+- [`exists_level_pairWeil`](36-exists_level_pairWeil.md#frag-5981bcdc)
+- [`constTerm_mul_of_mem_unipotent`](../../Periods/ConstantTerm.lean/31-constTerm_mul_of_mem_unipotent.md#frag-9a8092dc) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`DescentsVanish.integral_frameChar_eq_zero`](../../Periods/DescentVanishing.lean/34-DescentsVanish.integral_frameChar_eq_zero.md#frag-39981acf) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`pairWeil_flipScalar`](../../../../New/Determinant/Chain/TriangleLifts.lean/09-pairWeil_flipScalar.md#frag-2b8909b9) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`DescentPair.isSharpFn_blockFn`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/24-DescentPair.isSharpFn_blockFn.md#frag-9674ce7b) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`lift_polyVector_blockDatum_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/02-lift_polyVector_blockDatum_eq_zero.md#frag-492bcfa9) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`trivialLift_apply_eq_sum_smul`](../../../../New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean/12-trivialLift_apply_eq_sum_smul.md#frag-7fab8e9f) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`IsChainDatum.isInvariant_plainTensor`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/23-IsChainDatum.isInvariant_plainTensor.md#frag-0bc9ea70) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`Parameters.norm_jet_le_of_isVacuumCombination`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/30-Parameters.norm_jet_le_of_isVacuumCombination.md#frag-1462e8ae) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`zeroTermFin_finHeisenbergOp_stringMap_ne_zero`](../../../../New/UpperBound/Seesaw/Frequency.lean/07-zeroTermFin_finHeisenbergOp_stringMap_ne_zero.md#frag-2b655f9c) · `src/New/UpperBound/Seesaw/Frequency.lean`
 <!-- /frag:links -->
 
 <a id="frag-ec5d7c6c"></a>

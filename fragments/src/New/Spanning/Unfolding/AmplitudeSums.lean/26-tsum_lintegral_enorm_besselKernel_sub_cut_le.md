@@ -51,8 +51,8 @@ content_hash: 17879bc6ce29
 - [`inv_pow_mul_unipotentCovolume_mul_card_le`](22-inv_pow_mul_unipotentCovolume_mul_card_le.md#frag-6df7f54d)
 
 **Used by:**
-- [`hasSum_amplitudeSum_of_cutoff`](33-hasSum_amplitudeSum_of_cutoff.md#frag-44599912)
 - [`sum_norm_amplitudeSum_sub_cut_le`](../../RemainingTerms/Size.lean/07-sum_norm_amplitudeSum_sub_cut_le.md#frag-8de9c243) · `src/New/Spanning/RemainingTerms/Size.lean`
+- [`hasSum_amplitudeSum_of_cutoff`](33-hasSum_amplitudeSum_of_cutoff.md#frag-44599912)
 <!-- /frag:links -->
 
 <a id="frag-e6586deb"></a>

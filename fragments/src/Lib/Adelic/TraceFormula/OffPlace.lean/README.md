@@ -17,7 +17,7 @@
 | 5 | [`IsCuspidalAt.convIndicator_offPlace`](05-IsCuspidalAt.convIndicator_offPlace.md) | lemma | 100–125 | — | — | ⬜ | *not described yet* |
 | 6 | [`exists_atPlace_eq_of_convIndicator_ne_zero`](06-exists_atPlace_eq_of_convIndicator_ne_zero.md) | lemma | 128–161 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TestFunction.lean](../TestFunction.lean/README.md) · [HeckeData.lean](../../../Shimura/HeckeTower/HeckeData.lean/README.md) · [SplitHecke.lean](../../../Weil/Unramified/SplitHecke.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/TraceFormula/TestFunction.lean`](../TestFunction.lean/README.md) · [`src/Lib/Shimura/HeckeTower/HeckeData.lean`](../../../Shimura/HeckeTower/HeckeData.lean/README.md) · [`src/Lib/Weil/Unramified/SplitHecke.lean`](../../../Weil/Unramified/SplitHecke.lean/README.md)
 
-**Used by files:** [LevelCut.lean](../LevelCut.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/LevelCut.lean`](../LevelCut.lean/README.md)
 <!-- /frag:index -->

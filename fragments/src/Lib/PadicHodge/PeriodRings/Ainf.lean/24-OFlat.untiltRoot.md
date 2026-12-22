@@ -48,7 +48,7 @@ content_hash: 957441eb0206
 ## 1 · `OFlat.untiltRoot` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b8060b519ba8 noted=b8060b519ba8 -->

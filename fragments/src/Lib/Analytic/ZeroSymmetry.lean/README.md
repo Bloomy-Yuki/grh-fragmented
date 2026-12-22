@@ -15,7 +15,7 @@
 | 3 | [Short theorems: `New.exists_isPrimitive_changeLevel_eq`, `New.gammaFactor_changeLevel`](03-New.exists_isPrimitive_changeLevel_eq-and-1-more.md) | theorems | 45–59 | — | — | ⬜ | *not described yet* |
 | 4 | [`New.gammaFactor_eq_zero_or_LFunction_one_sub_eq_zero`](04-New.gammaFactor_eq_zero_or_LFunction_one_sub_eq_zero.md) | lemma | 62–90 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Base.lean](../../Base.lean/README.md)
+**Uses files:** [`src/Lib/Base.lean`](../../Base.lean/README.md)
 
-**Used by files:** [PolyaVinogradov.lean](../PolyaVinogradov.lean/README.md) · [Voronoi.lean](../../Cyclotomic/Voronoi.lean/README.md)
+**Used by files:** [`src/Lib/Analytic/PolyaVinogradov.lean`](../PolyaVinogradov.lean/README.md) · [`src/Lib/Cyclotomic/Voronoi.lean`](../../Cyclotomic/Voronoi.lean/README.md)
 <!-- /frag:index -->

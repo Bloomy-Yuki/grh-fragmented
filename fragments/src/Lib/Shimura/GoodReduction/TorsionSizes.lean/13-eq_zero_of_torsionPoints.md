@@ -40,8 +40,8 @@ content_hash: 91a1e8ae7d5d
 - [`eq_zero_of_small_mesh`](12-eq_zero_of_small_mesh.md#frag-1e731ced)
 
 **Used by:**
-- [`hasGoodReduction_one`](../../ThetaModuli/PELThetaTori.lean/53-hasGoodReduction_one.md#frag-58f9bdaa) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`IsAmpleType.thetaNorm_pos`](18-IsAmpleType.nsmul-and-1-more.md#frag-d217bf78)
+- [`hasGoodReduction_one`](../../ThetaModuli/PELThetaTori.lean/53-hasGoodReduction_one.md#frag-58f9bdaa) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 <!-- /frag:links -->
 
 <a id="frag-5ef23740"></a>

@@ -52,7 +52,7 @@ content_hash: 2beed0c93c8d
 ## 1 · `pairMapH2_classOfInvariant` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=31dcfd19d3e8 noted=31dcfd19d3e8 -->

@@ -47,7 +47,7 @@ content_hash: 5be7f92f0786
 ## 1 · `TotalH.comp_def` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1eecf54edcf0 noted=1eecf54edcf0 -->

@@ -48,7 +48,7 @@ content_hash: d12f62f20b98
 ## 1 · `symPowMatrix_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=79af4e4bb982 noted=79af4e4bb982 -->

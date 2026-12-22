@@ -41,15 +41,15 @@ content_hash: 9e38ff4b1cb0
 - [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
 
 **Used by:**
-- [`two_div_and_inv_sqrt_deltaE_mem_Icc`](06-two_div_and_inv_sqrt_deltaE_mem_Icc.md#frag-b03bed00)
 - [`instance : D.filling.IsAdmissible`](../FillingAdmissible.lean/27-instance-D.filling.IsAdmissible.md#frag-f69222f3) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`two_div_and_inv_sqrt_deltaE_mem_Icc`](06-two_div_and_inv_sqrt_deltaE_mem_Icc.md#frag-b03bed00)
 <!-- /frag:links -->
 
 <a id="frag-f9f0125a"></a>
 ## 1 · `apply_deltaE_mem_Icc` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=22e9b8ccd0da noted=22e9b8ccd0da -->

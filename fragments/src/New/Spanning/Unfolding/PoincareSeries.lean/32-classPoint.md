@@ -43,26 +43,26 @@ content_hash: aa7c07d5a5ba
 - [`inclHFin`, `classRep`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`integral_classCutoff_integral_mul`](../SeriesPeriod.lean/16-integral_classCutoff_integral_mul.md#frag-1477598b) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`cutBessel_eq_mul_indicator`](33-cutBessel_eq_mul_indicator.md#frag-e71824b9)
+- [`integral_mul_poincareSeries_eq_sum_classes`](34-integral_mul_poincareSeries_eq_sum_classes.md#frag-dca50807)
+- [`petersson_poincare`](38-petersson_poincare.md#frag-80095667)
+- [`classPoint_eq_inclXFin`, `classPoint_mem_besselFin`, `inv_classPoint_mul_mem_iff`](../SeriesPeriod.lean/10-classPoint_eq_inclXFin-and-3-more.md#frag-f4b751c5) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`classSection`](../SeriesPeriod.lean/11-classSection-and-1-more.md#frag-18d76c0f) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`exists_ratEquiv_mul_classPoint`](../SeriesPeriod.lean/13-exists_ratEquiv_mul_classPoint.md#frag-24873b59) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`integral_classCutoff_integral_mul`](../SeriesPeriod.lean/16-integral_classCutoff_integral_mul.md#frag-1477598b) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_ratBessel_mul_mem_coset`](../SeriesPeriod.lean/20-exists_ratBessel_mul_mem_coset.md#frag-a8f77e24) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`eq_and_exists_classUnipotent_of_mem_coset`](../SeriesPeriod.lean/21-eq_and_exists_classUnipotent_of_mem_coset.md#frag-2e250408) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`classWeight`](../SeriesPeriod.lean/22-classWeight.md#frag-3418459c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`inv_classPoint_mul_mem_iff`, `classPoint_mem_besselFin`, `classPoint_eq_inclXFin`](../SeriesPeriod.lean/10-classPoint_eq_inclXFin-and-3-more.md#frag-6ebb696f) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`petersson_poincare`](38-petersson_poincare.md#frag-80095667)
-- [`exists_ratBessel_mul_mem_coset`](../SeriesPeriod.lean/20-exists_ratBessel_mul_mem_coset.md#frag-a8f77e24) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`exists_integral_poincareSeries_eq_period`](../SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-ab918dda) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`exists_integral_besselMeasure_eq_sum`](../SeriesPeriod.lean/25-exists_integral_besselMeasure_eq_sum.md#frag-ade2d467) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`integral_mul_poincareSeries_eq_sum_classes`](34-integral_mul_poincareSeries_eq_sum_classes.md#frag-dca50807)
 - [`isCutoff_sum_classWeight`](../SeriesPeriod.lean/24-isCutoff_sum_classWeight.md#frag-de8b60dd) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`cutBessel_eq_mul_indicator`](33-cutBessel_eq_mul_indicator.md#frag-e71824b9)
+- [`exists_integral_besselMeasure_eq_sum`](../SeriesPeriod.lean/25-exists_integral_besselMeasure_eq_sum.md#frag-ade2d467) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_integral_poincareSeries_eq_period`](../SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-ab918dda) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-9dace67d"></a>
 ## 1 · `classPoint` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=62b2cc0e17e7 noted=62b2cc0e17e7 -->

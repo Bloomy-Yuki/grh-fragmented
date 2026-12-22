@@ -48,20 +48,20 @@ content_hash: 32394f05ac94
 - [`congruenceGL`](../../../General/Groups/CongruenceSubgroups.lean/17-congruenceGL.md#frag-b2f99b50) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`singleGL_mul_star_singleGL_inv_mem_U`](16-singleGL_mul_star_singleGL_inv_mem_U.md#frag-2b789d02)
-- [`finMultiplier_eq_of_supportedOn`](../../../Weil/Construction/FiniteMultiplier.lean/56-finMultiplier_eq_of_supportedOn.md#frag-493d91a5) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`Gf.ext`](../ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`singleGL_mul_star_singleGL_inv_mem_U`](16-singleGL_mul_star_singleGL_inv_mem_U.md#frag-2b789d02)
 - [`ofSplitPlace`](17-ofSplitPlace.md#frag-e556a9c1)
-- [`unitaryLevel_open_compact`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/10-unitaryLevel_open_compact.md#frag-36a33136) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`finMultiplier_eq_of_supportedOn`](../../../Weil/Construction/FiniteMultiplier.lean/56-finMultiplier_eq_of_supportedOn.md#frag-493d91a5) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`isOpen_localIntGL`, `isCompact_localIntGL`](../ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-696754f0) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`isOpen_stdLevel`, `isCompact_stdLevel`](20-mem_localLevel-and-3-more.md#frag-7ff2595c)
-- [`exists_besselU_approx`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/42-exists_besselU_approx.md#frag-a6dbbab6) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`unitaryLevel_open_compact`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/10-unitaryLevel_open_compact.md#frag-36a33136) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`isMulLeftInvariant_haar_inv`](../../../../New/Spanning/MainTerm/FillingLevel.lean/19-isMulLeftInvariant_haar_inv.md#frag-e4a1f71e) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`finite_classUnipotent_inter_compact`](../../../../New/Spanning/Unfolding/Setup.lean/23-finite_classUnipotent_inter_compact.md#frag-4cb299ef) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`isLocallyConstant_comp_transpose`](../../../../New/Determinant/Exchange/MatchingPartners.lean/25-isLocallyConstant_comp_transpose.md#frag-78513985) · `src/New/Determinant/Exchange/MatchingPartners.lean`
-- [`instance : ((levelGU n 𝔪).subgroupOf (levelGU n 𝔑)).FiniteI…`](../../../Shimura/HeckeTower/Model.lean/36-instance-levelGU-n-m-.subgroupOf-levelGU-n-N-.FiniteI.md#frag-a76c9150) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`match_mem_of_stdColDatum`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/05-match_mem_of_stdColDatum.md#frag-b9d65646) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`exists_besselU_approx`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/42-exists_besselU_approx.md#frag-a6dbbab6) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`isCompact_residuePreimage`](../../../LocalGL/Iwahori/ParahoricStructure.lean/09-isCompact_residuePreimage.md#frag-e42c5293) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`instance : ((levelGU n 𝔪).subgroupOf (levelGU n 𝔑)).FiniteI…`](../../../Shimura/HeckeTower/Model.lean/36-instance-levelGU-n-m-.subgroupOf-levelGU-n-N-.FiniteI.md#frag-a76c9150) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`isLocallyConstant_comp_transpose`](../../../../New/Determinant/Exchange/MatchingPartners.lean/25-isLocallyConstant_comp_transpose.md#frag-78513985) · `src/New/Determinant/Exchange/MatchingPartners.lean`
+- [`match_mem_of_stdColDatum`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/05-match_mem_of_stdColDatum.md#frag-b9d65646) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`finite_classUnipotent_inter_compact`](../../../../New/Spanning/Unfolding/Setup.lean/23-finite_classUnipotent_inter_compact.md#frag-4cb299ef) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Variety.isOpen_congruenceGL_span`](../CongruenceLevels.lean/10-Variety.isOpen_congruenceGL_span.md#frag-460d895a) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`residuePreimage`](../../../LocalGL/Iwahori/ParahoricStructure.lean/07-residuePreimage.md#frag-af9025e6) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`isOpen_localCongruence`](../../../Weil/Unramified/HeckeGL.lean/04-isOpen_localCongruence.md#frag-f9bde967) · `src/Lib/Weil/Unramified/HeckeGL.lean`

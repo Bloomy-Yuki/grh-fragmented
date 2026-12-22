@@ -49,7 +49,7 @@ content_hash: 0836f267a7c4
 ## 1 · `LineStage.consTautologicalPoint` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d4b082523d31 noted=d4b082523d31 -->

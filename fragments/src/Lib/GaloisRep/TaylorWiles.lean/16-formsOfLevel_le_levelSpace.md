@@ -48,8 +48,8 @@ content_hash: e62624249b1c
 - [`repOff_eq_of_mem_trivialOn`](09-repOff_eq_of_mem_trivialOn.md#frag-3308b9ad)
 
 **Used by:**
-- [`exists_baseLevel`](../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-4e0cbf49) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`formsOfLevel_le_of_eigensystem`](19-formsOfLevel_le_of_eigensystem.md#frag-a6942502)
+- [`exists_baseLevel`](../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-4e0cbf49) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 <!-- /frag:links -->
 
 <a id="frag-11dd994d"></a>

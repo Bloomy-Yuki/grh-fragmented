@@ -50,13 +50,13 @@ content_hash: 4355c9f743a8
 - [`FitsRanks.refl`](../SchurMatrix.lean/15-FitsRanks.refl-and-1-more.md#frag-179accba) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 
 **Used by:**
-- [`fillingMatrix_mulVec_weylEval_int`](../LeadingRows.lean/23-fillingMatrix_mulVec_weylEval_int.md#frag-95702bda) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
 - [`GL.exists_star_matrix`](../../Dual.lean/12-GL.exists_star_matrix.md#frag-a921ec42) · `src/Lib/GLn/Dual.lean`
+- [`fillingMatrix_mulVec_weylEval_int`](../LeadingRows.lean/23-fillingMatrix_mulVec_weylEval_int.md#frag-95702bda) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
 - [`fillingMatrix_transpose_mul_self`](../WeylKernel.lean/22-fillingMatrix_transpose_mul_self.md#frag-ff85d027) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`det_mul_dotProduct_mulVec_eq_extendedTensor`](../../Branching/NormBound.lean/26-det_mul_dotProduct_mulVec_eq_extendedTensor.md#frag-bcb6ae98) · `src/Lib/GLn/Branching/NormBound.lean`
 - [`exists_fillingMatrix_leftInverse`](17-exists_fillingMatrix_leftInverse.md#frag-4a83b3d8)
 - [`range_fillingMatrixOver_eq_span`](18-range_fillingMatrixOver_eq_span.md#frag-8b195a9b)
 - [`toPoly_eq_sum_fillingPoly`](../WeylKernel.lean/23-weylGramOver_eq_transpose_mul-and-2-more.md#frag-93d17e82) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
-- [`det_mul_dotProduct_mulVec_eq_extendedTensor`](../../Branching/NormBound.lean/26-det_mul_dotProduct_mulVec_eq_extendedTensor.md#frag-bcb6ae98) · `src/Lib/GLn/Branching/NormBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-10801322"></a>

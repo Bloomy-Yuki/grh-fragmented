@@ -40,15 +40,17 @@ content_hash: c1940d7ed5ad
 - [`EmbeddedNumberField`](../../../../Lib/ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`PadicIntegerRing`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-0e44eed7) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/README.md)
+- [`src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`](../../../../Lib/ClassField/GreenbergWiles/SelmerLevels.lean/README.md)
+- [`src/Lib/General/NumberTheory/CoefficientRings.lean`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/README.md)
+- [`src/New/Congruences/Selmer/AuxiliaryPrimes.lean`](../AuxiliaryPrimes.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-9c80983a"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=73b9fd9a7183 noted=73b9fd9a7183 -->
@@ -62,10 +64,7 @@ import New.Congruences.Selmer.AuxiliaryPrimes
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-31768892"></a>

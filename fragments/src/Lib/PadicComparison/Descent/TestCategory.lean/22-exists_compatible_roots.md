@@ -40,9 +40,9 @@ content_hash: "94e399944276"
 - [`exists_pow_eq`](../../../General/Algebra/AbsIntegrallyClosed.lean/06-exists_pow_eq.md#frag-21a745a1) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 
 **Used by:**
-- [`PadicTest.exists_rootSystem_periodicSeq`](../../ToricTower.lean/30-PadicTest.exists_rootSystem_periodicSeq.md#frag-10f7caa5) · `src/Lib/PadicComparison/ToricTower.lean`
-- [`compatibleRootsOfUnity`](../../../Cohomology/ProjectiveLine/ChernClass.lean/07-compatibleRootsOfUnity.md#frag-92694bdf) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`shortExact_kummerSeq`](../../../Cohomology/ProjectiveLine/ChernClass.lean/06-shortExact_kummerSeq.md#frag-b4c54736) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`compatibleRootsOfUnity`](../../../Cohomology/ProjectiveLine/ChernClass.lean/07-compatibleRootsOfUnity.md#frag-92694bdf) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`PadicTest.exists_rootSystem_periodicSeq`](../../ToricTower.lean/30-PadicTest.exists_rootSystem_periodicSeq.md#frag-10f7caa5) · `src/Lib/PadicComparison/ToricTower.lean`
 <!-- /frag:links -->
 
 <a id="frag-46ea312f"></a>

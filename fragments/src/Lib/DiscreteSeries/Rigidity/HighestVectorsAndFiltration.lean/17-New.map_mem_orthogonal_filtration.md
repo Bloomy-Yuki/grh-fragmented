@@ -53,7 +53,7 @@ content_hash: 2550ffaf4b98
 ## 1 · `New.map_mem_orthogonal_filtration` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bee5b34f5ce3 noted=bee5b34f5ce3 -->

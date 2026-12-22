@@ -31,7 +31,7 @@
 | 19 | [`pow_le_maxDerivNorm_of_eq_primeNorm_pow`](19-pow_le_maxDerivNorm_of_eq_primeNorm_pow.md) | lemma | 341–355 | — | — | ⬜ | *not described yet* |
 | 20 | [`katz_divisibility_limit`](20-katz_divisibility_limit.md) | lemma | 358–388 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ThetaProducts.lean](../../FormalGroup/ThetaProducts.lean/README.md)
+**Uses files:** [`src/New/Derivatives/FormalGroup/ThetaProducts.lean`](../../FormalGroup/ThetaProducts.lean/README.md)
 
-**Used by files:** [LeastValuation.lean](../LeastValuation.lean/README.md)
+**Used by files:** [`src/New/Derivatives/Sharpness/LeastValuation.lean`](../LeastValuation.lean/README.md)
 <!-- /frag:index -->

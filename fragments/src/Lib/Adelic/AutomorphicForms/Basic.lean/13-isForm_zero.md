@@ -48,7 +48,7 @@ content_hash: dbe409770f9d
 ## 1 · `isForm_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0c0c18f08d16 noted=0c0c18f08d16 -->

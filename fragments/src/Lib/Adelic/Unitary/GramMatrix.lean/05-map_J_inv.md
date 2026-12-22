@@ -43,23 +43,23 @@ content_hash: 629bd5cf6195
 - [`map_J_inv_mul_map_J`](04-conjTranspose_map_toAdele-and-3-more.md#frag-871b4d9b)
 
 **Used by:**
-- [`homSource_iAdelic`, `homSource_kAdelic`](../../../Weil/DualPair/MixedModel.lean/08-homSource_kAdelic-and-4-more.md#frag-17df8cfc) · `src/Lib/Weil/DualPair/MixedModel.lean`
-- [`levi_mem_Gamma`](../../../Weil/MixedModel/IsotropicSplitting.lean/54-levi_mem_Gamma.md#frag-33a93727) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`zeroTerm_graphSplitting`](../../../SiegelWeil/RallisInner/Doubling.lean/11-zeroTerm_graphSplitting.md#frag-45800bc5) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`frameAt_lineTermSplitting`](../../../SiegelWeil/Tower/LineTerms.lean/15-frameAt_lineTermSplitting.md#frag-524c78a6) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
-- [`homHeisenbergOp_arrowProduct`](../../../Weil/DualPair/TwoEdges.lean/06-homHeisenbergOp_arrowProduct.md#frag-636a1184) · `src/Lib/Weil/DualPair/TwoEdges.lean`
-- [`isDualFamily_beta_sq`](../../../Weil/Construction/AdelicRepresentation.lean/27-isDualFamily_beta_sq.md#frag-657f1da3) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`exists_radicalElement_eq_mul_lineLevi`](../../../SiegelWeil/Tower/ConstantTerm.lean/29-exists_radicalElement_eq_mul_lineLevi.md#frag-c064b58e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`frameAt_lineTermSplitting`](../../../SiegelWeil/Tower/LineTerms.lean/15-frameAt_lineTermSplitting.md#frag-524c78a6) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`isDualFamily_beta_sq`](../../../Weil/Construction/AdelicRepresentation.lean/27-isDualFamily_beta_sq.md#frag-657f1da3) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`exists_theta_flipCoords_map_eq_mul`](../../../Weil/DualPair/Flip.lean/08-exists_theta_flipCoords_map_eq_mul.md#frag-e84cf2eb) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`homSource_kAdelic`, `homSource_iAdelic`](../../../Weil/DualPair/MixedModel.lean/08-homSource_kAdelic-and-4-more.md#frag-6950fa26) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`homHeisenbergOp_arrowProduct`](../../../Weil/DualPair/TwoEdges.lean/06-homHeisenbergOp_arrowProduct.md#frag-636a1184) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`homBicharacter_eq`](../../../Weil/DualPair/WeilAction.lean/38-homBicharacter_eq-and-1-more.md#frag-fe92f672) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`levi_mem_Gamma`](../../../Weil/MixedModel/IsotropicSplitting.lean/54-levi_mem_Gamma.md#frag-33a93727) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 <!-- /frag:links -->
 
 <a id="frag-20ee0a53"></a>
 ## 1 · `map_J_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7468b03e2864 noted=7468b03e2864 -->

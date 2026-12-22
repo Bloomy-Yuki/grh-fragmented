@@ -40,8 +40,8 @@ content_hash: d1ab88381d32
 - [`complexPlace`](../ComplexPlace.lean/02-complexPlace.md#frag-0b0e72b3) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 
 **Used by:**
-- [`leFibreMeasure_quadricMeasure`](11-leFibreMeasure_quadricMeasure.md#frag-67216324)
 - [`measurePreserving_half_add`](10-measurePreserving_half_add.md#frag-f3acd5a1)
+- [`leFibreMeasure_quadricMeasure`](11-leFibreMeasure_quadricMeasure.md#frag-67216324)
 <!-- /frag:links -->
 
 <a id="frag-ae2cd41c"></a>

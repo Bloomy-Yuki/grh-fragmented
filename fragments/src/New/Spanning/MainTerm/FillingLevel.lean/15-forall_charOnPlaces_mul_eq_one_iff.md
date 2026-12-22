@@ -54,7 +54,7 @@ content_hash: 711ceb25f3b8
 ## 1 · `forall_charOnPlaces_mul_eq_one_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a63e00f369e0 noted=a63e00f369e0 -->

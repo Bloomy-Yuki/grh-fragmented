@@ -39,8 +39,8 @@ content_hash: a4a2b6a45803
 - [`tensorDual`](03-tensorDual.md#frag-2b389835)
 
 **Used by:**
-- [`letterRep_mul_frobContraction`](13-letterRep_mul_frobContraction.md#frag-1730345d)
 - [`tensorDual_monomial`](05-tensorDual_monomial-and-1-more.md#frag-76c1317c)
+- [`letterRep_mul_frobContraction`](13-letterRep_mul_frobContraction.md#frag-1730345d)
 <!-- /frag:links -->
 
 <a id="frag-7590dbbe"></a>

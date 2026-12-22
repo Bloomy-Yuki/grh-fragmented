@@ -38,15 +38,15 @@ content_hash: "87e972327329"
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsSolvedIn.fourierSqNormLe`](24-IsSolvedIn.fourierSqNormLe.md#frag-b35f0533)
 - [`enorm_integral_fourier_sq_le`](19-enorm_integral_fourier_sq_le.md#frag-ec9874c8)
+- [`IsSolvedIn.fourierSqNormLe`](24-IsSolvedIn.fourierSqNormLe.md#frag-b35f0533)
 <!-- /frag:links -->
 
 <a id="frag-f9691714"></a>
 ## 1 · `enorm_psi_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a49b23141afe noted=a49b23141afe -->

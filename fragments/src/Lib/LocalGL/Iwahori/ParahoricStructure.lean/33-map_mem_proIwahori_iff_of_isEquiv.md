@@ -40,17 +40,17 @@ content_hash: 0923d1bd827c
 - [`mem_proIwahori`](18-mem_proIwahori.md#frag-b147059e)
 
 **Used by:**
-- [`mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/09-mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm.md#frag-25447036) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`isLocalMatching_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/21-isLocalMatching_proIwahori.md#frag-482253d0) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`map_mem_proIwahori_iff_of_isometry`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/02-map_mem_proIwahori_iff_of_isometry-and-1-more.md#frag-cf6fe93b) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`exists_conj_map_eq_twistedNorm_diagGL`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/05-exists_conj_map_eq_twistedNorm_diagGL.md#frag-eae1d7ca) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/09-mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm.md#frag-25447036) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`isLocalMatching_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/21-isLocalMatching_proIwahori.md#frag-482253d0) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 <!-- /frag:links -->
 
 <a id="frag-658b7b9a"></a>
 ## 1 · `map_mem_proIwahori_iff_of_isEquiv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ed0da3d2d3e4 noted=ed0da3d2d3e4 -->

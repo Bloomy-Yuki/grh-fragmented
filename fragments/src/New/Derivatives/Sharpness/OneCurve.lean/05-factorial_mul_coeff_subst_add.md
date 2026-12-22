@@ -47,7 +47,7 @@ content_hash: e52a186014ff
 ## 1 · `factorial_mul_coeff_subst_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a96887ceefd4 noted=a96887ceefd4 -->

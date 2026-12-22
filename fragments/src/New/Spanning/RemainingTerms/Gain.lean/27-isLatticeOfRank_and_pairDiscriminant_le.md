@@ -55,8 +55,8 @@ content_hash: e337d38b7a45
 - [`pairLattice_eq_commonPart_inf`](25-pairLattice_eq_commonPart_inf.md#frag-df041a32)
 
 **Used by:**
-- [`pairDiscriminant_sq_le`](31-pairDiscriminant_sq_le.md#frag-58fccf30)
 - [`isLatticeOfRank_pairLattice`](28-isLatticeOfRank_pairLattice.md#frag-bdfd287b)
+- [`pairDiscriminant_sq_le`](31-pairDiscriminant_sq_le.md#frag-58fccf30)
 <!-- /frag:links -->
 
 <a id="frag-eba437f8"></a>

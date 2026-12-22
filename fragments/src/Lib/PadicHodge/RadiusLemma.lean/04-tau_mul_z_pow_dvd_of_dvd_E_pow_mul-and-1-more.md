@@ -46,8 +46,8 @@ content_hash: fe35eb6eda6e
 - [`tau_pow_mul_z_pow_dvd_of_dvd_E_pow_mul`](03-tau_pow_mul_z_pow_dvd_of_dvd_E_pow_mul.md#frag-733e87b0)
 
 **Used by:**
-- [`radius_lemma`](20-radius_lemma.md#frag-c8c981a9)
 - [`exists_ainfToBPlus_eq_p_pow_mul_sub_z_mul`](15-exists_ainfToBPlus_eq_p_pow_mul_sub_z_mul.md#frag-fd6f7cf7)
+- [`radius_lemma`](20-radius_lemma.md#frag-c8c981a9)
 - [`mem_kisinAinf_iff_crysForms`](../Kisin/FrameTheorem.lean/39-mem_kisinAinf_iff_crysForms.md#frag-578de58a) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`exists_E_pow_mul_eq_tau_pow_mul_iff`](06-exists_E_pow_mul_eq_tau_pow_mul_iff.md#frag-e74affa8)
 <!-- /frag:links -->

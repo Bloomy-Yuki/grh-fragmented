@@ -41,19 +41,19 @@ content_hash: 9c56e68df1cd
 - [`exists_isComplexConj`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/04-exists_isComplexConj.md#frag-c058cea4) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 
 **Used by:**
-- [`cmConj_algebraMap`](06-cmConj_algebraMap.md#frag-1cb4aeeb)
-- [`isTameGeneratorFor_conjGal_inv`](../../../../New/Congruences/Selmer/Mirror.lean/02-isTameGeneratorFor_conjGal_inv.md#frag-20e1d8b8) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`isComplexConj_conjPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/06-isOpenEmbedding_toGalPlus-and-8-more.md#frag-61861b3a) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 - [`sum_floorDiff_dvd`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/22-sum_floorDiff_dvd.md#frag-bff71b9e) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`New.exists_character_components`](../../../Cyclotomic/OddSha.lean/13-New.exists_character_components.md#frag-d1b0553c) · `src/Lib/Cyclotomic/OddSha.lean`
 - [`cmConj_cmConj`](05-cmConj_cmConj.md#frag-fd0e4eb5)
+- [`cmConj_algebraMap`](06-cmConj_algebraMap.md#frag-1cb4aeeb)
+- [`isComplexConj_conjPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/06-isOpenEmbedding_toGalPlus-and-8-more.md#frag-61861b3a) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`isTameGeneratorFor_conjGal_inv`](../../../../New/Congruences/Selmer/Mirror.lean/02-isTameGeneratorFor_conjGal_inv.md#frag-20e1d8b8) · `src/New/Congruences/Selmer/Mirror.lean`
 <!-- /frag:links -->
 
 <a id="frag-0b59057e"></a>
 ## 1 · `isComplexConj_cmConj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4062820ba1c7 noted=4062820ba1c7 -->

@@ -41,9 +41,9 @@ content_hash: 10b68f284773
 - [`gaussianTheta_poisson_summation`](21-gaussianTheta_poisson_summation.md#frag-35ff594a)
 
 **Used by:**
-- [`three_lines_bound_of_LFunction_eq_zero`](../QuadraticTwist.lean/08-three_lines_bound_of_LFunction_eq_zero.md#frag-0dd6b165) · `src/Lib/Analytic/QuadraticTwist.lean`
 - [`mellin_gaussianTheta_char`](24-mellin_gaussianTheta_char.md#frag-9aa814d6)
 - [`hasMellin_thetaSeries_char`](25-hasMellin_thetaSeries_char.md#frag-f2e5a43d)
+- [`three_lines_bound_of_LFunction_eq_zero`](../QuadraticTwist.lean/08-three_lines_bound_of_LFunction_eq_zero.md#frag-0dd6b165) · `src/Lib/Analytic/QuadraticTwist.lean`
 <!-- /frag:links -->
 
 <a id="frag-856739f2"></a>

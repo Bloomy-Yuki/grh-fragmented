@@ -38,17 +38,18 @@ content_hash: d1461251f229
 **Depends on:**
 - [`transporter`](08-transporter.md#frag-f62d3e9e)
 - [`classAut`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`exists_transporter`](../../Hecke/ClassSums.lean/08-exists_transporter.md#frag-c6f3a1a7) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
-- [`card_transporter`](11-card_transporter.md#frag-50ceaf44)
 - [`mem_transporter`](10-mem_transporter.md#frag-d1bf125b)
+- [`card_transporter`](11-card_transporter.md#frag-50ceaf44)
 <!-- /frag:links -->
 
 <a id="frag-a9ddcaa0"></a>
 ## 1 · `mem_transporter_iff_and_card` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d4b68577a559 noted=d4b68577a559 -->
@@ -63,7 +64,7 @@ lemma mem_transporter_iff_and_card (x y : G) :
         Nat.card (classAut e.range K x) else 0 :=
   (exists_transporter e.range i.out e.coe_range.subset K x y).choose_spec
 ```
-<sub>`frag:a9ddcaa0` · L146–154 · uses [`transporter`](08-transporter.md#frag-f62d3e9e), [`classAut`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c)</sub>
+<sub>`frag:a9ddcaa0` · L146–154 · uses [`transporter`](08-transporter.md#frag-f62d3e9e), [`classAut`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`exists_transporter`](../../Hecke/ClassSums.lean/08-exists_transporter.md#frag-c6f3a1a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

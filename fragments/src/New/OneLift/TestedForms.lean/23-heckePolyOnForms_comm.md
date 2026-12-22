@@ -50,8 +50,8 @@ content_hash: f77d020b9da0
 - [`heckePolyOp`, `heckePolyEval`](../../../Lib/Weil/Unramified/SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-28dd49d4) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 
 **Used by:**
-- [`exists_adjoint_heckePolyOnForms_comm`](25-exists_adjoint_heckePolyOnForms_comm.md#frag-aeb56a5b)
 - [`typeProjection_sub_starProjection_mem`](../../Congruences/FirstOrder/DenominatorBound.lean/19-typeProjection_sub_starProjection_mem.md#frag-cf331387) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_adjoint_heckePolyOnForms_comm`](25-exists_adjoint_heckePolyOnForms_comm.md#frag-aeb56a5b)
 <!-- /frag:links -->
 
 <a id="frag-4bcaad8f"></a>

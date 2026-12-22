@@ -42,9 +42,9 @@ content_hash: 14fc801950fc
 - [`tensorAction_smul`](../Crystalline/Basic.lean/27-baseChange_eq_periodTensorMap-and-1-more.md#frag-30663056) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
+- [`IsPotentiallyCrystalline.ker_reducedCocycle`](19-IsPotentiallyCrystalline.ker_reducedCocycle.md#frag-da96e755)
 - [`New.Selmer.exists_crysCocycles_pow_smul_eq_coboundary`](../../../New/Congruences/LocalLoss/TateDualBound.lean/04-New.Selmer.exists_crysCocycles_pow_smul_eq_coboundary.md#frag-8be4edf7) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
 - [`New.Selmer.comesFromClass_of_mem_ribetCocycles`](../../../New/Congruences/LocalLoss/TateDualBound.lean/06-New.Selmer.comesFromClass_of_mem_ribetCocycles.md#frag-d3a80231) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
-- [`IsPotentiallyCrystalline.ker_reducedCocycle`](19-IsPotentiallyCrystalline.ker_reducedCocycle.md#frag-da96e755)
 <!-- /frag:links -->
 
 <a id="frag-aeda8222"></a>

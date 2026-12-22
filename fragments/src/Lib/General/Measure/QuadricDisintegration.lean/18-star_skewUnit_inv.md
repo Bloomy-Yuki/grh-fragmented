@@ -45,7 +45,7 @@ content_hash: e0fc6d596d25
 ## 1 · `star_skewUnit_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=15598c5f7d42 noted=15598c5f7d42 -->

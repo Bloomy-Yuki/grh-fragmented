@@ -46,7 +46,7 @@ content_hash: 7e685a54779e
 ## 1 · `frobEnd_app` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=986431e4d9c7 noted=986431e4d9c7 -->

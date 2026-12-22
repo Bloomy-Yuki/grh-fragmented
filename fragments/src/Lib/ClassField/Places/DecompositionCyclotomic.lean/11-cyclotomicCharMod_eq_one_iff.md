@@ -42,18 +42,18 @@ content_hash: "239200547e28"
 - [`cyclotomicCharMod_eq_iff_unitsRep`](10-cyclotomicCharMod_eq_iff_unitsRep.md#frag-3569614b)
 
 **Used by:**
-- [`exists_apply_eq_galUnitsRep_sub`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/15-exists_apply_eq_galUnitsRep_sub.md#frag-6d45e783) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`exists_kummer_cocycle`](../../GaloisCohomology/KummerCyclicClasses.lean/18-exists_kummer_cocycle.md#frag-6e492efc) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`dvd_natCard_ker_powMonoidHom_of_cyclotomicCharMod_eq_one`](../../Global/ExistenceTheorem.lean/22-dvd_natCard_ker_powMonoidHom_of_cyclotomicCharMod_eq_one.md#frag-dfbf6d1f) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`mem_cycloGalGroup_of_mem_inertiaGroup`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/05-mem_cycloGalGroup_of_mem_inertiaGroup.md#frag-e48b6bdb) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`galUnitsRep_conj_of_nsmul_eq_zero`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/09-galUnitsRep_conj_of_nsmul_eq_zero.md#frag-f3de78be) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`exists_apply_eq_galUnitsRep_sub`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/15-exists_apply_eq_galUnitsRep_sub.md#frag-6d45e783) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-5de03c8e"></a>
 ## 1 · `cyclotomicCharMod_eq_one_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=732148a4e77c noted=732148a4e77c -->

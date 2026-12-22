@@ -35,16 +35,15 @@ content_hash: 3e897a9ae8a6
 <!-- frag:links -->
 **Source:** [`src/Lib/Weil/Construction/FourierInversion.lean` L2–51](../../../../../../src/Lib/Weil/Construction/FourierInversion.lean#L2-L51) · **File overview:** [FourierInversion.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Weil/Construction/ThetaDictionary.lean`](../ThetaDictionary.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-c4827b57"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7d535eed61d3 noted=7d535eed61d3 -->
@@ -55,10 +54,7 @@ import Lib.Weil.Construction.ThetaDictionary
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-6166a9aa"></a>

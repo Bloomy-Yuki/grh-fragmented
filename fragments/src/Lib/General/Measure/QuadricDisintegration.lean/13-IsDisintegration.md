@@ -38,29 +38,29 @@ content_hash: 9a696f887644
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_kernel_isDisintegration_coordinateBox_le`](../../../../New/Spanning/Frames/StandardLevel.lean/23-exists_kernel_isDisintegration_coordinateBox_le.md#frag-1e98b99d) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`IsDisintegration.lintegral_lintegral_comm`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/12-IsDisintegration.lintegral_lintegral_comm.md#frag-2be4f942) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
-- [`floorQuadricMeasure_castSucc_eq_map`](../../../../New/Spanning/Frames/Levels.lean/11-floorQuadricMeasure_castSucc_eq_map.md#frag-47cf99fe) · `src/New/Spanning/Frames/Levels.lean`
-- [`IsDisintegration.isSolvedIn_quadricMeasure`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/16-IsDisintegration.isSolvedIn_quadricMeasure.md#frag-553353fb) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
-- [`IsDisintegration.unique`](26-IsDisintegration.unique.md#frag-778b0748)
-- [`IsDisintegration.lintegral_quadricIndex`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/11-IsDisintegration.lintegral_quadricIndex.md#frag-812f93da) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
-- [`Place.normFiberMeasure`](../../../../New/Spanning/Frames/FiberMeasures.lean/03-Place.normFiberMeasure-and-1-more.md#frag-8597169b) · `src/New/Spanning/Frames/FiberMeasures.lean`
-- [`IsDisintegration.isFiniteMeasureOnCompacts`](25-IsDisintegration.isFiniteMeasureOnCompacts.md#frag-93f8ecad)
-- [`exists_isSolvedIn`](../../../../New/Spanning/Frames/QuadricVolumes.lean/04-exists_isSolvedIn.md#frag-aca344ae) · `src/New/Spanning/Frames/QuadricVolumes.lean`
-- [`Gauge`](../../../../New/Spanning/Frames/Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
-- [`measurePreserving_mulVec_orbitPoint`](../../../../New/Spanning/Frames/Levels.lean/14-measurePreserving_mulVec_orbitPoint.md#frag-cfb8b30a) · `src/New/Spanning/Frames/Levels.lean`
 - [`HyperbolicBasis.isDisintegration_floorVolume`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/56-HyperbolicBasis.isDisintegration_floorVolume.md#frag-e55cec80) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`Place.IsDisintegration.continuous_integral`](../../../../New/Spanning/Frames/FiberMeasures.lean/02-Place.IsDisintegration.continuous_integral.md#frag-e767b2aa) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`IsDisintegration.lintegral_quadricIndex`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/11-IsDisintegration.lintegral_quadricIndex.md#frag-812f93da) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
+- [`IsDisintegration.lintegral_lintegral_comm`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/12-IsDisintegration.lintegral_lintegral_comm.md#frag-2be4f942) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
+- [`IsDisintegration.isSolvedIn_quadricMeasure`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/16-IsDisintegration.isSolvedIn_quadricMeasure.md#frag-eaa52072) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
+- [`IsDisintegration.isFiniteMeasureOnCompacts`](25-IsDisintegration.isFiniteMeasureOnCompacts.md#frag-93f8ecad)
+- [`IsDisintegration.unique`](26-IsDisintegration.unique.md#frag-778b0748)
 - [`IsDisintegration.map`](27-IsDisintegration.map.md#frag-ec62db67)
 - [`isDisintegration_quadricMeasure`](32-isDisintegration_quadricMeasure.md#frag-f0604219)
 - [`Place.isDisintegration_map_quadricMeasure`](../../../SiegelWeil/OneVector/StandardQuadrics.lean/02-Place.isDisintegration_map_quadricMeasure.md#frag-f5e715d0) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
+- [`Gauge`](../../../../New/Spanning/Frames/Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
+- [`Place.IsDisintegration.continuous_integral`](../../../../New/Spanning/Frames/FiberMeasures.lean/02-Place.IsDisintegration.continuous_integral.md#frag-e767b2aa) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`Place.normFiberMeasure`](../../../../New/Spanning/Frames/FiberMeasures.lean/03-Place.normFiberMeasure-and-1-more.md#frag-8597169b) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`floorQuadricMeasure_castSucc_eq_map`](../../../../New/Spanning/Frames/Levels.lean/11-floorQuadricMeasure_castSucc_eq_map.md#frag-47cf99fe) · `src/New/Spanning/Frames/Levels.lean`
+- [`measurePreserving_mulVec_orbitPoint`](../../../../New/Spanning/Frames/Levels.lean/14-measurePreserving_mulVec_orbitPoint.md#frag-cfb8b30a) · `src/New/Spanning/Frames/Levels.lean`
+- [`exists_isSolvedIn`](../../../../New/Spanning/Frames/QuadricVolumes.lean/04-exists_isSolvedIn.md#frag-aca344ae) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`exists_kernel_isDisintegration_coordinateBox_le`](../../../../New/Spanning/Frames/StandardLevel.lean/23-exists_kernel_isDisintegration_coordinateBox_le.md#frag-1e98b99d) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-233cecf4"></a>
 ## 1 · `IsDisintegration` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4fa3525d1fc9 noted=4fa3525d1fc9 -->

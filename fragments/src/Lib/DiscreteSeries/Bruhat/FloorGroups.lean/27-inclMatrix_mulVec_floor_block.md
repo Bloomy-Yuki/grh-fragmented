@@ -45,10 +45,10 @@ content_hash: 4ce2f31f5337
 - [`apply_eq_one_apply_of_mem_floorGroup`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-4898efa9)
 
 **Used by:**
-- [`parseval_heisenbergMeasure_le`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/11-parseval_heisenbergMeasure_le.md#frag-0a897108) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [`mul_heisenbergElem`](../FloorMeasures.lean/05-mul_heisenbergElem.md#frag-5ac033ef) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`simpleRootSum_conj_heisenbergElem`](../FloorMeasures.lean/23-simpleRootSum_conj_heisenbergElem.md#frag-79f17eaf) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`measurePreserving_mulVec_orbitPoint`](../../../../New/Spanning/Frames/Levels.lean/14-measurePreserving_mulVec_orbitPoint.md#frag-cfb8b30a) · `src/New/Spanning/Frames/Levels.lean`
+- [`parseval_heisenbergMeasure_le`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/11-parseval_heisenbergMeasure_le.md#frag-0a897108) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 <!-- /frag:links -->
 
 <a id="frag-d382cbb2"></a>

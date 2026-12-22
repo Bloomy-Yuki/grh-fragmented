@@ -42,16 +42,16 @@ content_hash: 39f41b41e34a
 - [`isCompact_stdLevel`](../Defs.lean/20-mem_localLevel-and-3-more.md#frag-bd9884a0) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`card_stdClasses_le_exp_mul_log`](../../../../New/UpperBound/Size/Estimates.lean/14-card_stdClasses_le_exp_mul_log.md#frag-8b33b50b) · `src/New/UpperBound/Size/Estimates.lean`
-- [`card_le_residueMatrixCount`](../../../../New/UpperBound/Seesaw/Cut.lean/12-card_le_residueMatrixCount.md#frag-aabedc9f) · `src/New/UpperBound/Seesaw/Cut.lean`
 - [`lowerChainAtLevel_injective`](../../../../New/Determinant/Chain/ChainNorms.lean/25-lowerChainAtLevel_injective.md#frag-c56b15d2) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`card_le_residueMatrixCount`](../../../../New/UpperBound/Seesaw/Cut.lean/12-card_le_residueMatrixCount.md#frag-aabedc9f) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`card_stdClasses_le_exp_mul_log`](../../../../New/UpperBound/Size/Estimates.lean/14-card_stdClasses_le_exp_mul_log.md#frag-8b33b50b) · `src/New/UpperBound/Size/Estimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-c0fe7594"></a>
 ## 1 · `relIndex_ne_zero_of_isLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=53f511c89e37 noted=53f511c89e37 -->

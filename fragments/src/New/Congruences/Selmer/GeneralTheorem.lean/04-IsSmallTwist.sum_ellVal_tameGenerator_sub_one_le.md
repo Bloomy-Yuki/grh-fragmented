@@ -51,7 +51,7 @@ content_hash: 95e7525a17a6
 ## 1 · `IsSmallTwist.sum_ellVal_tameGenerator_sub_one_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3c38fe626838 noted=3c38fe626838 -->

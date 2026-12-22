@@ -49,7 +49,7 @@ content_hash: 8cd39e8048b6
 ## 1 · `measurable_kernelTerm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b40bc3304a4c noted=b40bc3304a4c -->

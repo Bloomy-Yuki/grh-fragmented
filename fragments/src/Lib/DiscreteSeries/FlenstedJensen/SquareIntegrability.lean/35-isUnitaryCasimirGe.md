@@ -46,12 +46,12 @@ content_hash: a21b8a8a3db4
 - [`casimir_dsCoeffSmooth`](../CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-e49a3e5d) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 
 **Used by:**
-- [`isUnitaryCasimirGe_dsAction`](36-isUnitaryCasimirGe_dsAction.md#frag-3d3c7398)
-- [`coeff_eq_dsCoeff_of_isKHighest`](../../Rigidity/KernelFixes.lean/17-coeff_eq_dsCoeff_of_isKHighest.md#frag-4c2202a6) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`exists_isKHighest_inner_eq_mean_coefficient`](../../Character/MultiplicityOrbitalIntegral.lean/05-exists_isKHighest_inner_eq_mean_coefficient.md#frag-53d8f68f) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`exists_kType_multiplicity`](../../Character/MultiplicityOrbitalIntegral.lean/07-exists_kType_multiplicity.md#frag-7288139f) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`norm_rightDeriv_dsCoeffSmooth_le`](37-norm_rightDeriv_dsCoeffSmooth_le.md#frag-731cdf88)
 - [`mean_coefficient_eq_sum_norm_sq`](../../Character/MultiplicityOrbitalIntegral.lean/06-mean_coefficient_eq_sum_norm_sq.md#frag-d29e1e73) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`exists_kType_multiplicity`](../../Character/MultiplicityOrbitalIntegral.lean/07-exists_kType_multiplicity.md#frag-7288139f) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`isUnitaryCasimirGe_dsAction`](36-isUnitaryCasimirGe_dsAction.md#frag-3d3c7398)
+- [`norm_rightDeriv_dsCoeffSmooth_le`](37-norm_rightDeriv_dsCoeffSmooth_le.md#frag-731cdf88)
+- [`coeff_eq_dsCoeff_of_isKHighest`](../../Rigidity/KernelFixes.lean/17-coeff_eq_dsCoeff_of_isKHighest.md#frag-4c2202a6) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`exists_mem_filtration_smear_word`](../../../../New/Spanning/Bessel/SchurBound.lean/03-exists_mem_filtration_smear_word.md#frag-dbeea3c8) · `src/New/Spanning/Bessel/SchurBound.lean`
 <!-- /frag:links -->
 
@@ -59,7 +59,7 @@ content_hash: a21b8a8a3db4
 ## 1 · `isUnitaryCasimirGe` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3fb2e2efa147 noted=3fb2e2efa147 -->

@@ -40,9 +40,9 @@ content_hash: 2c73023f0c52
 - [`homReprEquiv`](../../../Cohomology/Etale/Basic.lean/53-freeAb.homEquiv-and-1-more.md#frag-7b1ffd5e) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`HasBaseChange.baseChangeMap_bijective_freeAb_reprBy`](09-HasBaseChange.baseChangeMap_bijective_freeAb_reprBy.md#frag-047832ab)
-- [`HasBaseChange.yonedaEquiv₀`](07-HasBaseChange.yonedaEquiv0.md#frag-1de488c6)
 - [`bijective_lerayHirsch_reprBy`](../../../Cohomology/Hodge/Kunneth.lean/06-bijective_lerayHirsch_reprBy.md#frag-c45b324a) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`HasBaseChange.yonedaEquiv₀`](07-HasBaseChange.yonedaEquiv0.md#frag-1de488c6)
+- [`HasBaseChange.baseChangeMap_bijective_freeAb_reprBy`](09-HasBaseChange.baseChangeMap_bijective_freeAb_reprBy.md#frag-047832ab)
 - [`isFiniteLerayHirsch_principal_open`](../../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-ff996b0c) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 2c73023f0c52
 ## 1 · `push_homReprEquiv_symm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cadf83289f8b noted=cadf83289f8b -->

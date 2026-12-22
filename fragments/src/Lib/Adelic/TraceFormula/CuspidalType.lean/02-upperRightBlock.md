@@ -38,17 +38,17 @@ content_hash: 2a54f3411ec6
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`finMean_labelChar_radicalHom`](06-finMean_labelChar_radicalHom.md#frag-17ea4ef7)
+- [`upperRightBlock_surjective`](03-upperRightBlock_surjective.md#frag-c11f05e0)
 - [`simClassOf_radicalHom`](04-simClassOf_radicalHom.md#frag-906f3db2)
 - [`finMean_comp_upperRightBlock`](05-finMean_comp_upperRightBlock.md#frag-976251a7)
-- [`upperRightBlock_surjective`](03-upperRightBlock_surjective.md#frag-c11f05e0)
+- [`finMean_labelChar_radicalHom`](06-finMean_labelChar_radicalHom.md#frag-17ea4ef7)
 <!-- /frag:links -->
 
 <a id="frag-34f96de0"></a>
 ## 1 · `upperRightBlock` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9afdf94e27f9 noted=9afdf94e27f9 -->

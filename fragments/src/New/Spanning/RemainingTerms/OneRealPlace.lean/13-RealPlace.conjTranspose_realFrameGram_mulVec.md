@@ -45,8 +45,8 @@ content_hash: a3873ec1de19
 - [`RealPlace.form_frameCols_mulVec`](03-RealPlace.J1_mulVec_eq_self-and-1-more.md#frag-15733fb6)
 
 **Used by:**
-- [`RealPlace.exists_common_vector_of_normOnePairOccursFrom`](38-RealPlace.exists_common_vector_of_normOnePairOccursFrom.md#frag-4b5c80f5)
 - [`isNegativeBasis`](29-isNegativeBasis.md#frag-d7da1419)
+- [`RealPlace.exists_common_vector_of_normOnePairOccursFrom`](38-RealPlace.exists_common_vector_of_normOnePairOccursFrom.md#frag-4b5c80f5)
 <!-- /frag:links -->
 
 <a id="frag-ca5bc552"></a>

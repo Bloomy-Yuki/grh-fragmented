@@ -45,7 +45,7 @@ content_hash: 54836a48ba8a
 ## 1 · `mem_span_pair_smul_top` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0b451f1b2d00 noted=0b451f1b2d00 -->

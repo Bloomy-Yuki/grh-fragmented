@@ -49,11 +49,11 @@ content_hash: 73f5260cc394
 - [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
 
 **Used by:**
-- [`weylNormSq_restrictedChain_le`](../ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-0677f356) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 - [`New.Selmer.isNegligible_padicValNat_card_stdClasses`](../../../Congruences/FitTwistsExist.lean/11-New.Selmer.isNegligible_padicValNat_card_stdClasses.md#frag-17dd85b2) · `src/New/Congruences/FitTwistsExist.lean`
-- [`normSqAt_goodProjTranslate_le`](../ArchimedeanSize.lean/19-normSqAt_goodProjTranslate_le.md#frag-2e1a30c1) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`New.Data.CriticalPair.normSqAt_trivialLift_le`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/03-New.Data.CriticalPair.normSqAt_trivialLift_le.md#frag-39e1071f) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`firstFactorSize_sq_le_exp`](../../../OneLift/ComparisonOperator/FirstFactors.lean/05-firstFactorSize_sq_le_exp.md#frag-5bfdf778) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`New.Data.CriticalPair.normSqAt_trivialLift_le`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/03-New.Data.CriticalPair.normSqAt_trivialLift_le.md#frag-39e1071f) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`weylNormSq_restrictedChain_le`](../ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-0677f356) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`normSqAt_goodProjTranslate_le`](../ArchimedeanSize.lean/19-normSqAt_goodProjTranslate_le.md#frag-2e1a30c1) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-4c26c891"></a>

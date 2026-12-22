@@ -44,21 +44,21 @@ content_hash: c416a89adc8e
 - [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`mem_levelSpace_iff_offRep_localRep`](09-mem_levelSpace_iff_offRep_localRep.md#frag-01e5e28b)
+- [`apply_eq_offRep_localRep`, `commute_offRep_localRep`, `commute_localRep_offRep`](05-apply_eq_offRep_localRep-and-2-more.md#frag-c77b3a7d)
+- [`asAlgebraHom_offRep_apply`](06-asAlgebraHom_offRep_apply.md#frag-cb9776a1)
 - [`mem_levelSpace_cutLevel_iff`](08-mem_levelSpace_cutLevel_iff.md#frag-1c692210)
-- [`coe_offAction_pow_mul_raiseAt_pow_apply`](19-coe_offAction_pow_mul_raiseAt_pow_apply.md#frag-41ede5b6)
-- [`trace_eq_of_trace_cutLevel_eq`](21-trace_eq_of_trace_cutLevel_eq.md#frag-5455d30c)
-- [`coe_offAction_mul_localAction_apply`](14-coe_offAction_mul_localAction_apply.md#frag-66a249af)
-- [`commute_offRep_localRep`, `commute_localRep_offRep`, `apply_eq_offRep_localRep`](05-apply_eq_offRep_localRep-and-2-more.md#frag-7b7e25b4)
-- [`commute_offAction_localAction`](13-commute_offAction_localAction.md#frag-8b4e6116)
+- [`mem_levelSpace_iff_offRep_localRep`](09-mem_levelSpace_iff_offRep_localRep.md#frag-01e5e28b)
 - [`offAction`](10-offAction.md#frag-9de24d9e)
 - [`coe_offAction_apply`, `coe_localAction_apply`](12-coe_offAction_apply-and-1-more.md#frag-b169b6da)
-- [`asAlgebraHom_offRep_apply`](06-asAlgebraHom_offRep_apply.md#frag-cb9776a1)
-- [`lineRelation_offAction`](20-lineRelation_offAction.md#frag-d0f60da6)
+- [`commute_offAction_localAction`](13-commute_offAction_localAction.md#frag-8b4e6116)
+- [`coe_offAction_mul_localAction_apply`](14-coe_offAction_mul_localAction_apply.md#frag-66a249af)
 - [`trace_offAction_mul_mean`](18-trace_offAction_mul_mean.md#frag-f9ab2138)
-- [`coe_lowerAt_apply`, `coe_raiseAt_apply`, `coe_cutInclusion_meanAt_apply`](17-coe_raiseAt_apply-and-4-more.md#frag-184110d2)
-- [`meanAt`](16-meanAt.md#frag-84570b53)
+- [`coe_offAction_pow_mul_raiseAt_pow_apply`](19-coe_offAction_pow_mul_raiseAt_pow_apply.md#frag-41ede5b6)
+- [`lineRelation_offAction`](20-lineRelation_offAction.md#frag-d0f60da6)
+- [`trace_eq_of_trace_cutLevel_eq`](21-trace_eq_of_trace_cutLevel_eq.md#frag-5455d30c)
 - [`localAction`](11-localAction.md#frag-cc5664c1)
+- [`meanAt`](16-meanAt.md#frag-84570b53)
+- [`coe_raiseAt_apply`, `coe_lowerAt_apply`, `coe_cutInclusion_meanAt_apply`](17-coe_raiseAt_apply-and-4-more.md#frag-68cb3cd4)
 <!-- /frag:links -->
 
 <a id="frag-dabfe93c"></a>

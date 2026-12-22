@@ -48,8 +48,8 @@ content_hash: 82ee1bd44a81
 - [`IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat_eq`](../LocalFields.lean/12-IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat-and-3-more.md#frag-d7da4804) · `src/Lib/ClassField/Places/LocalFields.lean`
 
 **Used by:**
-- [`IsLocalGalois.stabilizer_le_ker_of_pow_eq`](09-IsLocalGalois.stabilizer_le_ker_of_pow_eq.md#frag-488d622e)
 - [`Cohomology.exists_inertia_smul_eq_of_orbit_subset`](07-Cohomology.exists_inertia_smul_eq_of_orbit_subset.md#frag-8e0954db)
+- [`IsLocalGalois.stabilizer_le_ker_of_pow_eq`](09-IsLocalGalois.stabilizer_le_ker_of_pow_eq.md#frag-488d622e)
 <!-- /frag:links -->
 
 <a id="frag-764d5573"></a>

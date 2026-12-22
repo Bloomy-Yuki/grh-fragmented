@@ -41,19 +41,19 @@ content_hash: af42f6a88cd0
 - [`exists_GL_last_col_and_row`](12-exists_GL_last_col_and_row.md#frag-3e2fda33)
 
 **Used by:**
-- [`upOperator`](15-upOperator.md#frag-1ac6c8aa)
-- [`lastRowColGL_col_and_row`, `lastBasisVector_vecMul_lastRowColGL`, `lastRowColGL_smul_lastBasisVector`](14-lastRowColGL_col_and_row-and-2-more.md#frag-1ec0ab55)
 - [`upOperator_mem_integralFormsAt`](../../Divisibility/ColengthAtLevel.lean/10-upOperator_mem_integralFormsAt.md#frag-4ec3d2e8) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
+- [`lastRowColGL_col_and_row`, `lastRowColGL_smul_lastBasisVector`, `lastBasisVector_vecMul_lastRowColGL`](14-lastRowColGL_col_and_row-and-2-more.md#frag-1ec0ab55)
+- [`upOperator`](15-upOperator.md#frag-1ac6c8aa)
+- [`mirabolic_fix_upOperator`](35-mirabolic_fix_upOperator.md#frag-d2119160)
 - [`mirror_eq_upOperator_direct`](47-mirror_eq_upOperator_direct.md#frag-b415f5cf)
 - [`mirror_eq_direct_upOperator`](48-mirror_eq_direct_upOperator.md#frag-b4927e32)
-- [`mirabolic_fix_upOperator`](35-mirabolic_fix_upOperator.md#frag-d2119160)
 <!-- /frag:links -->
 
 <a id="frag-94b15bfe"></a>
 ## 1 · `lastRowColGL` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d35f194c7328 noted=d35f194c7328 -->

@@ -45,15 +45,15 @@ content_hash: e7af6f9f1b11
 - [`apply_lineTranslate`](28-apply_lineTranslate.md#frag-8213ced9)
 
 **Used by:**
-- [`sum_lineTranslate`](36-sum_lineTranslate.md#frag-1a77b674)
 - [`raiseCosetRep_apply_lineLower`](35-raiseCosetRep_apply_lineLower.md#frag-d3b8a934)
+- [`sum_lineTranslate`](36-sum_lineTranslate.md#frag-1a77b674)
 <!-- /frag:links -->
 
 <a id="frag-32316a47"></a>
 ## 1 · `apply_sum_lineTranslate` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=60d9c9cf0acc noted=60d9c9cf0acc -->

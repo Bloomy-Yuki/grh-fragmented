@@ -30,7 +30,7 @@
 | 18 | [`exists_eq_pow_of_monic_of_map_eq_pow`](18-exists_eq_pow_of_monic_of_map_eq_pow.md) | lemma | 237–250 | — | — | ⬜ | *not described yet* |
 | 19 | [`HasSimpleZero.charpoly_ne_pow`](19-HasSimpleZero.charpoly_ne_pow.md) | lemma | 253–277 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LocalFactors.lean](../../Adeles/LocalFactors.lean/README.md) · [IdempotentRadical.lean](../../../General/LinearAlgebra/IdempotentRadical.lean/README.md) · [HeckeGL.lean](../../../Weil/Unramified/HeckeGL.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Adeles/LocalFactors.lean`](../../Adeles/LocalFactors.lean/README.md) · [`src/Lib/General/LinearAlgebra/IdempotentRadical.lean`](../../../General/LinearAlgebra/IdempotentRadical.lean/README.md) · [`src/Lib/Weil/Unramified/HeckeGL.lean`](../../../Weil/Unramified/HeckeGL.lean/README.md)
 
-**Used by files:** [CuspidalType.lean](../CuspidalType.lean/README.md) · [FibreIntegral.lean](../FibreIntegral.lean/README.md) · [KernelBound.lean](../KernelBound.lean/README.md) · [LineStabiliser.lean](../LineStabiliser.lean/README.md) · [OffPlace.lean](../OffPlace.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/`](../README.md)
 <!-- /frag:index -->

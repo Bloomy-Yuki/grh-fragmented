@@ -45,7 +45,7 @@ content_hash: ce8036921d27
 ## 1 · `eventually_specializes_of_finite` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e99f7dfcf089 noted=e99f7dfcf089 -->

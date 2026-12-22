@@ -39,16 +39,16 @@ content_hash: 1ed20b33f924
 - [`semilinearOfBasis`](08-HodgeTest.withIndex-and-1-more.md#frag-a50489a3)
 
 **Used by:**
-- [`EtaleChart.bijective_pointMap_univPoint`](28-EtaleChart.bijective_pointMap_univPoint.md#frag-ac5d3265)
 - [`exists_basis_forms_lerayHirsch`](../Kunneth.lean/04-exists_basis_forms_lerayHirsch.md#frag-c3d80c53) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
 - [`HodgeTest.existsUnique_lift_away`](22-HodgeTest.existsUnique_lift_away.md#frag-d3e326c6)
+- [`EtaleChart.bijective_pointMap_univPoint`](28-EtaleChart.bijective_pointMap_univPoint.md#frag-ac5d3265)
 <!-- /frag:links -->
 
 <a id="frag-edc3adb2"></a>
 ## 1 · `semilinearOfBasis_single` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7a46edfcb76b noted=7a46edfcb76b -->

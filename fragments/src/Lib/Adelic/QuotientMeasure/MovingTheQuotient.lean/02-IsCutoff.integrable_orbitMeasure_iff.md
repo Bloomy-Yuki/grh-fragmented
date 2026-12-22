@@ -47,7 +47,7 @@ content_hash: f1f5c4d4ba94
 ## 1 · `IsCutoff.integrable_orbitMeasure_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7668e8061c9e noted=7668e8061c9e -->

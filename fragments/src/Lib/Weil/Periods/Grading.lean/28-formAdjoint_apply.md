@@ -44,23 +44,23 @@ content_hash: d7867303477a
 - [`J_inv_eq_gradedGram`](27-J_inv_eq_gradedGram.md#frag-61ed3d8d)
 
 **Used by:**
-- [`lastDoubleLift`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/53-lastDoubleLift.md#frag-3857ca3d) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/07-DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap.md#frag-49b7d948) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`hasDegreeGe_of_survives`](../BesselIntegral.lean/17-hasDegreeGe_of_survives.md#frag-5c0ff02a) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`mem_besselGroup_iff`](29-mem_besselGroup_iff.md#frag-5c2e32a0)
-- [`DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/05-DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm.md#frag-832ba33f) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`tsum_constTerm_agreesWithStringMap`](../ConstantTerm.lean/27-tsum_constTerm_agreesWithStringMap.md#frag-ade08f18) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`middleDoubleLift`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/52-middleDoubleLift.md#frag-b5d2fb36) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`constTerm_congr_rat`](../ConstantTerm.lean/18-constTerm_congr_rat.md#frag-e50d9074) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`tsum_constTerm_agreesWithStringMap`](../ConstantTerm.lean/27-tsum_constTerm_agreesWithStringMap.md#frag-ade08f18) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`mem_besselGroup_iff`](29-mem_besselGroup_iff.md#frag-5c2e32a0)
 - [`formAdjoint_stringMap`](53-formAdjoint_stringMap.md#frag-ebd4ba81)
 - [`conjTranspose_latticeLift_mulVec_stackedStringMapFin`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/13-conjTranspose_latticeLift_mulVec_stackedStringMapFin.md#frag-fba0bf14) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`middleDoubleLift`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/52-middleDoubleLift.md#frag-b5d2fb36) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`lastDoubleLift`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/53-lastDoubleLift.md#frag-3857ca3d) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/05-DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm.md#frag-832ba33f) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/07-DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap.md#frag-49b7d948) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-a194fdcf"></a>
 ## 1 · `formAdjoint_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6e67d8ecdd9c noted=6e67d8ecdd9c -->

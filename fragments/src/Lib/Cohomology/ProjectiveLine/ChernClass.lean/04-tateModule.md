@@ -40,40 +40,40 @@ content_hash: b4aadd0ce522
 - [`kummerSeq`](03-kummerSeq.md#frag-e5164ebb)
 
 **Used by:**
-- [`map_etaClass_eq_zero_of_coboundary`](47-map_etaClass_eq_zero_of_coboundary.md#frag-00bd5423)
-- [`mulClassOp`](../../../PadicComparison/Duality/GoodPairs.lean/13-mulClassOp.md#frag-0b9c3b23) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`mulClass_eq_comp_etaAt`](56-mulClass_eq_comp_etaAt.md#frag-1d952233)
-- [`etaClass`, `TorsionCoeff.etaTensor`](40-etaClass-and-1-more.md#frag-20ad7154)
-- [`comp_etaAt`](53-comp_etaAt.md#frag-22c8bb7d)
-- [`exists_etaClass_supported_diagonal`](49-exists_etaClass_supported_diagonal.md#frag-2f850d63)
-- [`etaAt_naturality`](54-etaAt_naturality.md#frag-2fb61a2d)
-- [`TorsionCoeff.tateAction_comm`](17-TorsionCoeff.tateAction_comm.md#frag-30529181)
-- [`Theory.mulClass_congr_of_eq_on_zeros`](21-Theory.mulClass_congr_of_eq_on_zeros.md#frag-357fe474)
 - [`instance : HasFlatValues (tateModule g)`](05-instance-HasFlatValues-tateModule-g.md#frag-3ae48c5d)
-- [`TorsionCoeff.mulClass_apply`](19-TorsionCoeff.mulClass_apply.md#frag-3fff4596)
-- [`TorsionCoeff.pullbackAlong_tensorPoint_comp_tateAction`](16-TorsionCoeff.pullbackAlong_tensorPoint_comp_tateAction.md#frag-4846fde8)
-- [`TorsionCoeff.mulClass`](18-TorsionCoeff.mulClass.md#frag-4bddb45f)
-- [`TorsionCoeff.mulClass_naturality`](20-TorsionCoeff.mulClass_naturality.md#frag-516e16ea)
-- [`comp_etaAt_basePt`](57-comp_etaAt_basePt.md#frag-5af43b62)
-- [`TorsionCoeff.tateAction`](14-TorsionCoeff.tateAction.md#frag-5d62c9c2)
-- [`hasLineFormula_of_isTodaCancellation`](../TiltedLineFormula.lean/20-hasLineFormula_of_isTodaCancellation.md#frag-702d7822) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`isCohomEquiv_tensorPoint_tateGen`](13-isCohomEquiv_tensorPoint_tateGen.md#frag-7081b851)
-- [`isFiniteLerayHirsch_of_prod_projLine`](../../../PadicComparison/Duality/GoodPairs.lean/14-isFiniteLerayHirsch_of_prod_projLine.md#frag-7a12cca2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`pullbackAlong_etaClass_eq_zero_of_isUnit`](48-pullbackAlong_etaClass_eq_zero_of_isUnit.md#frag-8359bdc1)
-- [`etaTensorClass`](42-etaTensorClass.md#frag-9d8f1344)
-- [`tateRoot`](11-tateRoot.md#frag-9dbde17a)
-- [`etaTensorClass_naturality`](43-etaTensorClass_naturality-and-1-more.md#frag-aa414d4a)
-- [`TorsionCoeff.sliceEquiv_mulClass`](../TiltedLineFormula.lean/17-TorsionCoeff.sliceEquiv_mulClass.md#frag-b94a34c9) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`tateGen`](09-tateGen.md#frag-e39b790e)
-- [`pullbackAlong_tensorPoint_mulClass`](55-pullbackAlong_tensorPoint_mulClass.md#frag-eed93a04)
 - [`tateModule_apply_inv_mem_rootsOfUnity`](10-tateModule_apply_inv_mem_rootsOfUnity.md#frag-ffc3d97e)
+- [`tateRoot`](11-tateRoot.md#frag-9dbde17a)
+- [`isCohomEquiv_tensorPoint_tateGen`](13-isCohomEquiv_tensorPoint_tateGen.md#frag-7081b851)
+- [`TorsionCoeff.tateAction`](14-TorsionCoeff.tateAction.md#frag-5d62c9c2)
+- [`TorsionCoeff.pullbackAlong_tensorPoint_comp_tateAction`](16-TorsionCoeff.pullbackAlong_tensorPoint_comp_tateAction.md#frag-4846fde8)
+- [`TorsionCoeff.tateAction_comm`](17-TorsionCoeff.tateAction_comm.md#frag-30529181)
+- [`TorsionCoeff.mulClass`](18-TorsionCoeff.mulClass.md#frag-4bddb45f)
+- [`TorsionCoeff.mulClass_apply`](19-TorsionCoeff.mulClass_apply.md#frag-3fff4596)
+- [`TorsionCoeff.mulClass_naturality`](20-TorsionCoeff.mulClass_naturality.md#frag-516e16ea)
+- [`Theory.mulClass_congr_of_eq_on_zeros`](21-Theory.mulClass_congr_of_eq_on_zeros.md#frag-357fe474)
+- [`etaClass`, `TorsionCoeff.etaTensor`](40-etaClass-and-1-more.md#frag-20ad7154)
+- [`etaTensorClass`](42-etaTensorClass.md#frag-9d8f1344)
+- [`etaTensorClass_naturality`](43-etaTensorClass_naturality-and-1-more.md#frag-aa414d4a)
+- [`map_etaClass_eq_zero_of_coboundary`](47-map_etaClass_eq_zero_of_coboundary.md#frag-00bd5423)
+- [`pullbackAlong_etaClass_eq_zero_of_isUnit`](48-pullbackAlong_etaClass_eq_zero_of_isUnit.md#frag-8359bdc1)
+- [`exists_etaClass_supported_diagonal`](49-exists_etaClass_supported_diagonal.md#frag-57ecd493)
+- [`comp_etaAt`](53-comp_etaAt.md#frag-22c8bb7d)
+- [`etaAt_naturality`](54-etaAt_naturality.md#frag-2fb61a2d)
+- [`pullbackAlong_tensorPoint_mulClass`](55-pullbackAlong_tensorPoint_mulClass.md#frag-eed93a04)
+- [`mulClass_eq_comp_etaAt`](56-mulClass_eq_comp_etaAt.md#frag-1d952233)
+- [`comp_etaAt_basePt`](57-comp_etaAt_basePt.md#frag-5af43b62)
+- [`TorsionCoeff.sliceEquiv_mulClass`](../TiltedLineFormula.lean/17-TorsionCoeff.sliceEquiv_mulClass.md#frag-b94a34c9) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`hasLineFormula_of_isTodaCancellation`](../TiltedLineFormula.lean/20-hasLineFormula_of_isTodaCancellation.md#frag-702d7822) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`mulClassOp`](../../../PadicComparison/Duality/GoodPairs.lean/13-mulClassOp.md#frag-0b9c3b23) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isFiniteLerayHirsch_of_prod_projLine`](../../../PadicComparison/Duality/GoodPairs.lean/14-isFiniteLerayHirsch_of_prod_projLine.md#frag-7a12cca2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 <!-- /frag:links -->
 
 <a id="frag-783af17f"></a>
 ## 1 · `tateModule` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a26d193adccf noted=a26d193adccf -->

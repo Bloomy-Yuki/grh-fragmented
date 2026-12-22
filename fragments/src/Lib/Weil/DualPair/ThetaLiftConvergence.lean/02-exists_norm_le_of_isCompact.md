@@ -47,7 +47,7 @@ content_hash: 5dc806322254
 ## 1 · `exists_norm_le_of_isCompact` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9076be000c58 noted=9076be000c58 -->

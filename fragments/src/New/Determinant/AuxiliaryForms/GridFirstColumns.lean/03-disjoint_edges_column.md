@@ -41,15 +41,15 @@ content_hash: 91fef6be187e
 - [`eq_and_le_of_mem_edges`](../PathData.lean/42-eq_and_le_of_mem_edges.md#frag-1ed29603) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
-- [`pairing_transposedChain_eq_sum`](21-pairing_transposedChain_eq_sum.md#frag-a4b760d6)
 - [`diagonalPeriodForm_tupleAction`](11-diagonalPeriodForm_tupleAction.md#frag-bab14e72)
+- [`pairing_transposedChain_eq_sum`](21-pairing_transposedChain_eq_sum.md#frag-a4b760d6)
 <!-- /frag:links -->
 
 <a id="frag-9cf9d905"></a>
 ## 1 · `disjoint_edges_column` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=883dd7905595 noted=883dd7905595 -->

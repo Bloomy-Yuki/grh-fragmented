@@ -40,23 +40,23 @@ content_hash: f9e6c6746803
 
 **Used by:**
 - [`IsIntegralAbove.exists_mul_eq`](05-IsIntegralAbove.exists_mul_eq.md#frag-459371a7)
-- [`isIntegralAbove_resolutionVectors`](../../Sharpness/Cases.lean/09-isIntegralAbove_resolutionVectors.md#frag-4de1a4a0) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`isIntegralAbove_of_isIntegral_mul`](../../Sharpness/Cases.lean/02-isIntegralAbove_of_isIntegral_mul.md#frag-5fb74ee3) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`exists_hasNormalForm`](../ThetaProducts.lean/16-exists_hasNormalForm.md#frag-644edccf) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`isIntegralAbove_of_finiteImage_mem`](../../Vacuum/Divisibility.lean/04-isIntegralAbove_of_finiteImage_mem.md#frag-6e83741a) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`norm_conj_pow_sub_partner_le`](../ThetaProducts.lean/08-norm_conj_pow_sub_partner_le.md#frag-8dd21d66) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`IsIntegralAbove.norm_le_one`, `IsIntegralAbove.norm_conj_le_one`](06-IsIntegralAbove.norm_le_one-and-1-more.md#frag-abc1d984)
-- [`exists_hasNormalForm_jetSeries`](../../Vacuum/Divisibility.lean/05-exists_hasNormalForm_jetSeries.md#frag-af352d42) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`piPrimeInt_dvd_sum_linearSeries_sub_coupling`](../ThetaProducts.lean/11-piPrimeInt_dvd_sum_linearSeries_sub_coupling.md#frag-b9e84d2f) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`norm_daggerForms_le_one`](../ThetaProducts.lean/10-norm_daggerForms_le_one.md#frag-c1dd7fdc) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`norm_conj_pow_sub_partner_le`](../ThetaProducts.lean/08-norm_conj_pow_sub_partner_le.md#frag-8dd21d66) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`dvd_pow_sub_sum_partner`](../ThetaProducts.lean/09-dvd_pow_sub_sum_partner.md#frag-cbf262f9) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`norm_daggerForms_le_one`](../ThetaProducts.lean/10-norm_daggerForms_le_one.md#frag-c1dd7fdc) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`piPrimeInt_dvd_sum_linearSeries_sub_coupling`](../ThetaProducts.lean/11-piPrimeInt_dvd_sum_linearSeries_sub_coupling.md#frag-b9e84d2f) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`exists_hasNormalForm`](../ThetaProducts.lean/16-exists_hasNormalForm.md#frag-644edccf) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`isIntegralAbove_of_isIntegral_mul`](../../Sharpness/Cases.lean/02-isIntegralAbove_of_isIntegral_mul.md#frag-5fb74ee3) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`isIntegralAbove_resolutionVectors`](../../Sharpness/Cases.lean/09-isIntegralAbove_resolutionVectors.md#frag-4de1a4a0) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`isIntegralAbove_of_finiteImage_mem`](../../Vacuum/Divisibility.lean/04-isIntegralAbove_of_finiteImage_mem.md#frag-6e83741a) · `src/New/Derivatives/Vacuum/Divisibility.lean`
+- [`exists_hasNormalForm_jetSeries`](../../Vacuum/Divisibility.lean/05-exists_hasNormalForm_jetSeries.md#frag-af352d42) · `src/New/Derivatives/Vacuum/Divisibility.lean`
 <!-- /frag:links -->
 
 <a id="frag-90e3c004"></a>
 ## 1 · `IsIntegralAbove` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db69488d6545 noted=db69488d6545 -->

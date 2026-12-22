@@ -45,7 +45,7 @@ content_hash: 9804625db42f
 ## 1 · `finite_of_forall_pow_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=60d37eb19b46 noted=60d37eb19b46 -->

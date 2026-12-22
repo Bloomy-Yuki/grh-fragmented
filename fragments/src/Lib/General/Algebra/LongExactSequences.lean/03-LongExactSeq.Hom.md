@@ -39,22 +39,22 @@ content_hash: 1adbe70da30a
 - [`LongExactSeq`](02-LongExactSeq.md#frag-d375fc5c)
 
 **Used by:**
-- [`five_lemma`](19-five_lemma.md#frag-3888e9ce)
-- [`four_lemma`](18-four_lemma.md#frag-62500e4e)
-- [`Comparison.pull_hom_covariant`](23-Comparison.pull_hom_covariant.md#frag-7a22303b)
-- [`eq_zero_of_delta_eq_zero`](14-eq_zero_of_delta_eq_zero.md#frag-8454c538)
 - [`HasBaseChange.devissage`](../CohomologyBaseChange.lean/14-HasBaseChange.devissage.md#frag-8726581b) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
-- [`exists_preimage`](16-exists_preimage.md#frag-bc10bd5c)
 - [`LongExactSeq.Hom.rotate`](06-LongExactSeq.Hom.rotate.md#frag-c2aa4f9f)
-- [`exists_preimage_mod_f`](15-exists_preimage_mod_f.md#frag-f048c284)
 - [`bijective_succ_family`](13-bijective_succ_family.md#frag-f46635f0)
+- [`eq_zero_of_delta_eq_zero`](14-eq_zero_of_delta_eq_zero.md#frag-8454c538)
+- [`exists_preimage_mod_f`](15-exists_preimage_mod_f.md#frag-f048c284)
+- [`exists_preimage`](16-exists_preimage.md#frag-bc10bd5c)
+- [`four_lemma`](18-four_lemma.md#frag-62500e4e)
+- [`five_lemma`](19-five_lemma.md#frag-3888e9ce)
+- [`Comparison.pull_hom_covariant`](23-Comparison.pull_hom_covariant.md#frag-7a22303b)
 <!-- /frag:links -->
 
 <a id="frag-4e90818a"></a>
 ## 1 · `LongExactSeq.Hom` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=684dc55a2566 noted=684dc55a2566 -->

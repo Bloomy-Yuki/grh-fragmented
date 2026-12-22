@@ -46,7 +46,7 @@ content_hash: ca18274e556e
 ## 1 · `coe_levelAction_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6e5e3175562b noted=6e5e3175562b -->

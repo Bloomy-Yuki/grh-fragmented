@@ -51,7 +51,7 @@ content_hash: 93a45bef0f08
 ## 1 · `IsOpenElement.leadingMinor_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=30cfb673ee1d noted=30cfb673ee1d -->

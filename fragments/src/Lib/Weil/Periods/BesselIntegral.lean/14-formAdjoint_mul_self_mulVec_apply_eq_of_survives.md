@@ -60,8 +60,8 @@ content_hash: 8b8b735b5ad7
 - [`j_ne_zero`](../../Construction/WeilData.lean/05-j_ne_zero.md#frag-d541df32) · `src/Lib/Weil/Construction/WeilData.lean`
 
 **Used by:**
-- [`hasLeftInv_submatrix_of_survives`](18-hasLeftInv_submatrix_of_survives.md#frag-40e72fe4)
 - [`hasDegreeGe_of_survives`](17-hasDegreeGe_of_survives.md#frag-5c0ff02a)
+- [`hasLeftInv_submatrix_of_survives`](18-hasLeftInv_submatrix_of_survives.md#frag-40e72fe4)
 - [`exists_agreesWithStringMap`](19-exists_agreesWithStringMap.md#frag-83d5fc8d)
 <!-- /frag:links -->
 

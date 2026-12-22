@@ -51,7 +51,7 @@ content_hash: "684e62198271"
 ## 1 · `hasLevel_rallisSeries` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=125349a801d7 noted=125349a801d7 -->

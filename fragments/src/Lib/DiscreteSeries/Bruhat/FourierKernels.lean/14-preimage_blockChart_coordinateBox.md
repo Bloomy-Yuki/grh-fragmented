@@ -41,15 +41,15 @@ content_hash: 725bba933713
 - [`coordinateBox`](../QuadricBlocks.lean/02-coordinateBox.md#frag-24fe522c) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
 
 **Used by:**
-- [`IsSolvedIn.fourierSqNormLe`](24-IsSolvedIn.fourierSqNormLe.md#frag-b35f0533)
 - [`IsSolvedIn.setLIntegral_le`](23-IsSolvedIn.setLIntegral_le.md#frag-ef75236e)
+- [`IsSolvedIn.fourierSqNormLe`](24-IsSolvedIn.fourierSqNormLe.md#frag-b35f0533)
 <!-- /frag:links -->
 
 <a id="frag-7314df9f"></a>
 ## 1 · `preimage_blockChart_coordinateBox` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d96fa914227c noted=d96fa914227c -->

@@ -47,9 +47,9 @@ content_hash: 3e4c513381a3
 **Used by:**
 - [`PadicPlaceEmbedding.isPotentiallyCrystalline_decompRep_of_comap`](17-PadicPlaceEmbedding.isPotentiallyCrystalline_decompRep_of_co.md#frag-cf87968e)
 - [`PadicPlaceEmbedding.isKilledBy_decompRep_of_comap`](18-PadicPlaceEmbedding.isKilledBy_decompRep_of_comap.md#frag-ff71389e)
-- [`polyKillsAt_of_retract`](23-polyKillsAt_of_retract.md#frag-6e66b2c5)
-- [`decompComap`](11-decompComap.md#frag-c1154537)
 - [`mem_inertiaGroup_comap_of_apply_mem_inertiaGroup`](10-mem_inertiaGroup_comap_of_apply_mem_inertiaGroup.md#frag-e4e65d0e)
+- [`decompComap`](11-decompComap.md#frag-c1154537)
+- [`polyKillsAt_of_retract`](23-polyKillsAt_of_retract.md#frag-6e66b2c5)
 <!-- /frag:links -->
 
 <a id="frag-2e6b2a5b"></a>

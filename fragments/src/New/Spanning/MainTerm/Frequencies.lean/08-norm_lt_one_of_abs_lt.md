@@ -45,7 +45,7 @@ content_hash: 375fb9a5baed
 ## 1 · `norm_lt_one_of_abs_lt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=06898c429e18 noted=06898c429e18 -->

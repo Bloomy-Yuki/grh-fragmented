@@ -66,7 +66,7 @@ content_hash: 53b4203116bd
 ## 1 · `exists_isStep_hasQuadSubfield` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=932a4dd2fbad noted=932a4dd2fbad -->

@@ -50,7 +50,7 @@ content_hash: 950b24239b71
 ## 1 · `ratToInf_weylElem_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ed45fafa9c73 noted=ed45fafa9c73 -->

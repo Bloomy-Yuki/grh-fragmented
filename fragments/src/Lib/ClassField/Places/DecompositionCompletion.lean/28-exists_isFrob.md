@@ -52,7 +52,7 @@ content_hash: 58846e6cf4fb
 ## 1 · `exists_isFrob` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b2f64c349a53 noted=b2f64c349a53 -->

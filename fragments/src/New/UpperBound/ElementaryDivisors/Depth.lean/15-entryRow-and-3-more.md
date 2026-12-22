@@ -45,12 +45,12 @@ content_hash: 6e9aa704d449
 - [`deepOrder`](06-deepOrder.md#frag-88175184)
 
 **Used by:**
-- [`exists_specializeShallow_polyAction_X_eq_sub`](21-exists_specializeShallow_polyAction_X_eq_sub.md#frag-653a5682)
 - [`single_mem_lowPowerForms_of_ne_zero`](16-single_mem_lowPowerForms_of_ne_zero.md#frag-a0375796)
 - [`single_zero_mem_lowPowerForms`](17-single_zero_mem_lowPowerForms.md#frag-d234b2b9)
-- [`exists_eval_entryFormValue_eq_pow_deepOrder`](24-exists_eval_entryFormValue_eq_pow_deepOrder.md#frag-01691bcf)
-- [`entryFormValue_pow`](20-entryFormValue_pow.md#frag-500a2bd5)
+- [`exists_specializeShallow_polyAction_X_eq_sub`](21-exists_specializeShallow_polyAction_X_eq_sub.md#frag-653a5682)
 - [`entryFormValue`](19-entryFormValue.md#frag-5dccce95)
+- [`entryFormValue_pow`](20-entryFormValue_pow.md#frag-500a2bd5)
+- [`exists_eval_entryFormValue_eq_pow_deepOrder`](24-exists_eval_entryFormValue_eq_pow_deepOrder.md#frag-01691bcf)
 - [`mem_lowPowerForms`](18-mem_lowPowerForms.md#frag-68abcc2c)
 <!-- /frag:links -->
 

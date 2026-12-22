@@ -41,25 +41,25 @@ content_hash: c5986356f8ef
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`frameClass_eq_iff_mem_orbit`](../../../Adelic/TraceFormula/OrbitalUnfolding.lean/07-frameClass_eq_iff_mem_orbit.md#frag-130830f8) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`finiteEquiv`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/10-finiteEquiv.md#frag-16ea3d9f) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`exists_classIntegral_eq`](../../../Adelic/TraceFormula/TraceComparison.lean/11-exists_classIntegral_eq.md#frag-17097c80) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`ratCoordMatrixFin_isometry`](../PointLattice.lean/11-ratCoordMatrixFin_isometry.md#frag-3da78b38) · `src/Lib/Weil/Periods/PointLattice.lean`
-- [`map_embFin_centralizer_le`](../../../Adelic/TraceFormula/TraceComparison.lean/09-map_embFin_centralizer_le.md#frag-41b994f3) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`frameClass_mem_signedClasses_iff`](../../../Adelic/TraceFormula/TraceComparison.lean/15-frameClass_mem_signedClasses_iff.md#frag-455b82ca) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`Grading.exists_inclXFin_sub_one_eq`](../../../../New/UpperBound/Seesaw/GluedLevel.lean/02-Grading.exists_inclXFin_sub_one_eq.md#frag-571413ea) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
-- [`Space.Splitting.conjTranspose_isotropicBasisFin`](../../../../New/UpperBound/Seesaw/Frequency.lean/02-Space.Splitting.conjTranspose_isotropicBasisFin.md#frag-72e388e3) · `src/New/UpperBound/Seesaw/Frequency.lean`
 - [`mem_U_one_iff_gram_eq`](../../../Adelic/TraceFormula/OrbitalUnfolding.lean/06-mem_U_one_iff_gram_eq.md#frag-7c731d45) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`_root_.New.Grading.conjTranspose_gradeZeroRows`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/09-_root_.New.Grading.conjTranspose_gradeZeroRows.md#frag-7f19dbf1) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`gram_xFin_mul_eq_one`](../PointLattice.lean/05-mem_lattice-and-6-more.md#frag-9327fad9) · `src/Lib/Weil/Periods/PointLattice.lean`
+- [`frameClass_eq_iff_mem_orbit`](../../../Adelic/TraceFormula/OrbitalUnfolding.lean/07-frameClass_eq_iff_mem_orbit.md#frag-130830f8) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`map_embFin_centralizer_le`](../../../Adelic/TraceFormula/TraceComparison.lean/09-map_embFin_centralizer_le.md#frag-41b994f3) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`exists_classIntegral_eq`](../../../Adelic/TraceFormula/TraceComparison.lean/11-exists_classIntegral_eq.md#frag-17097c80) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`frameClass_mem_signedClasses_iff`](../../../Adelic/TraceFormula/TraceComparison.lean/15-frameClass_mem_signedClasses_iff.md#frag-455b82ca) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`exists_isGraded`](../GradedLattice.lean/12-exists_isGraded.md#frag-f6f074d3) · `src/Lib/Weil/Periods/GradedLattice.lean`
+- [`gram_xFin_mul_eq_one`](../PointLattice.lean/05-mem_lattice-and-6-more.md#frag-9327fad9) · `src/Lib/Weil/Periods/PointLattice.lean`
+- [`ratCoordMatrixFin_isometry`](../PointLattice.lean/11-ratCoordMatrixFin_isometry.md#frag-3da78b38) · `src/Lib/Weil/Periods/PointLattice.lean`
+- [`finiteEquiv`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/10-finiteEquiv.md#frag-16ea3d9f) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`_root_.New.Grading.conjTranspose_gradeZeroRows`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/09-_root_.New.Grading.conjTranspose_gradeZeroRows.md#frag-7f19dbf1) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`Space.Splitting.conjTranspose_isotropicBasisFin`](../../../../New/UpperBound/Seesaw/Frequency.lean/02-Space.Splitting.conjTranspose_isotropicBasisFin.md#frag-72e388e3) · `src/New/UpperBound/Seesaw/Frequency.lean`
+- [`Grading.exists_inclXFin_sub_one_eq`](../../../../New/UpperBound/Seesaw/GluedLevel.lean/02-Grading.exists_inclXFin_sub_one_eq.md#frag-571413ea) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-ba9c5126"></a>
 ## 1 · `gram_xFin` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=57669000846c noted=57669000846c -->

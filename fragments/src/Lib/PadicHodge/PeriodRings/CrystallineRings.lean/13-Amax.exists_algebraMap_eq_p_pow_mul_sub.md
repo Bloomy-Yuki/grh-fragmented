@@ -45,8 +45,8 @@ content_hash: 86fbf43a252e
 - [`p_mul_X`](08-p_mul_X.md#frag-80f22181)
 
 **Used by:**
-- [`actAmax`](14-actAmax.md#frag-8671f329)
 - [`exists_extendToBPlus`](../../Kisin/Bicommutant.lean/08-exists_extendToBPlus.md#frag-b4bc34a2) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`actAmax`](14-actAmax.md#frag-8671f329)
 <!-- /frag:links -->
 
 <a id="frag-5cbb771b"></a>

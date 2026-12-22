@@ -48,7 +48,7 @@ content_hash: 2012a6551e8d
 ## 1 · `IsAuxiliary.mono` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4d9109e4db14 noted=4d9109e4db14 -->

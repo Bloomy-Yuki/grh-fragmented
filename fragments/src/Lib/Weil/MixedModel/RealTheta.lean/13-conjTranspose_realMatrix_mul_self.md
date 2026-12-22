@@ -49,7 +49,7 @@ content_hash: 5176c0f7c596
 ## 1 · `conjTranspose_realMatrix_mul_self` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2db7ade76e60 noted=2db7ade76e60 -->

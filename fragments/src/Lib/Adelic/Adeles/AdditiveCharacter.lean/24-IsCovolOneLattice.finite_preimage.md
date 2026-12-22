@@ -47,7 +47,7 @@ content_hash: edd3fa434608
 ## 1 · `IsCovolOneLattice.finite_preimage` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=af2a99a30d91 noted=af2a99a30d91 -->

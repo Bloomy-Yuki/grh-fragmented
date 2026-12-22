@@ -42,7 +42,7 @@
 | 30 | [`ideleAbs_alpha_eq_prod`](30-ideleAbs_alpha_eq_prod.md) | lemma | 543–560 | — | — | ⬜ | *not described yet* |
 | 31 | [`norm_gal_vacuumRoot`](31-norm_gal_vacuumRoot.md) | lemma | 563–596 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CMSplittingCharacters.lean](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/README.md) · [AlgebraicValues.lean](../../../../Lib/ClassField/HeckeCharacter/AlgebraicValues.lean/README.md) · [PrimeDecomposition.lean](../PrimeDecomposition.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Global/CMSplittingCharacters.lean`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/README.md) · [`src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`](../../../../Lib/ClassField/HeckeCharacter/AlgebraicValues.lean/README.md) · [`src/New/Derivatives/Field/PrimeDecomposition.lean`](../PrimeDecomposition.lean/README.md)
 
-**Used by files:** [TightFrames.lean](../../Vacuum/TightFrames.lean/README.md)
+**Used by files:** [`src/New/Derivatives/Vacuum/TightFrames.lean`](../../Vacuum/TightFrames.lean/README.md)
 <!-- /frag:index -->

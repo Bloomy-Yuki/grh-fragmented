@@ -43,16 +43,16 @@ content_hash: 1a4ede8c17b8
 
 **Used by:**
 - [`isCohomEquiv`](05-isCohomEquiv.md#frag-4affd241)
-- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killingPlaces`](../../ProperBaseChange/Theorem.lean/14-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killin.md#frag-572099a9) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`trans`](07-trans.md#frag-715f0dce)
 - [`TestCohomology.isCohomEquiv_sup_of_isCohomDense`](../ProperFunctors.lean/03-TestCohomology.isCohomEquiv_sup_of_isCohomDense.md#frag-b2589103) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killingPlaces`](../../ProperBaseChange/Theorem.lean/14-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killin.md#frag-572099a9) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-931f616f"></a>
 ## 1 · `isCohomEquiv_iff_range` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e285f2dce576 noted=e285f2dce576 -->

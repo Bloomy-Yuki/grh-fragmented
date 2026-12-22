@@ -49,23 +49,23 @@ content_hash: 479fc841d913
 - [`isCompact_LocInt`](../../Adeles/Basic.lean/45-isCompact_LocInt.md#frag-125dd5af) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`DividedLattice.exists_reducedInverse_eq`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/19-DividedLattice.exists_reducedInverse_eq.md#frag-0144ab0c) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
-- [`finMultiplier_eq_of_supportedOn`](../../../Weil/Construction/FiniteMultiplier.lean/56-finMultiplier_eq_of_supportedOn.md#frag-493d91a5) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`Gf.atPlace_componentOn`](12-Gf.atPlace_componentOn-and-2-more.md#frag-c088d0e9)
-- [`conjAtSplit_dualComponent_mem_levelGU`](../../../Shimura/HeckeTower/Model.lean/10-conjAtSplit_dualComponent_mem_levelGU.md#frag-2711e640) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`chiFin_det_eq_one_of_mem`](../../../Weil/Construction/FiniteMultiplier.lean/37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-31f712ce) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`finMultiplier_eq_of_supportedOn`](../../../Weil/Construction/FiniteMultiplier.lean/56-finMultiplier_eq_of_supportedOn.md#frag-493d91a5) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`DividedLattice.exists_reducedInverse_eq`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/19-DividedLattice.exists_reducedInverse_eq.md#frag-0144ab0c) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`mem_stdLevel_iff`](08-mem_stdLevel_iff-and-8-more.md#frag-51a51d57)
+- [`conjAtSplit_dualComponent_mem_levelGU`](../../../Shimura/HeckeTower/Model.lean/10-conjAtSplit_dualComponent_mem_levelGU.md#frag-2711e640) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`IsSaturating.v_det_eq_prod`](../../../Weil/Construction/FiniteMultiplier.lean/30-IsSaturating.v_det_eq_prod.md#frag-94c671ab) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
-- [`integral_indicator_iwasawaSet_mul`](../../TraceFormula/CoprimeFactors.lean/41-integral_indicator_iwasawaSet_mul.md#frag-071acf00) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`isHeckeFunction_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/28-isHeckeFunction_basicDoubleCoset.md#frag-0d4dcf45) · `src/Lib/Weil/Unramified/HeckeGL.lean`
-- [`eq_zero_of_coprime_factors`](../../TraceFormula/CoprimeFactors.lean/48-eq_zero_of_coprime_factors.md#frag-2726a9b5) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`exists_conj_pow_mem_stdLevel`](../../../../New/UpperBound/Seesaw/Cut.lean/03-exists_conj_pow_mem_stdLevel.md#frag-416efbc1) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`chiFin_det_eq_one_of_mem`](../../../Weil/Construction/FiniteMultiplier.lean/37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-31f712ce) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`exists_testFunction_eq_indicator`](../../TraceFormula/CoprimeFactors.lean/40-exists_testFunction_eq_indicator.md#frag-4c08b1f2) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`integral_indicator_iwasawaSet_mul`](../../TraceFormula/CoprimeFactors.lean/41-integral_indicator_iwasawaSet_mul.md#frag-071acf00) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
 - [`measureReal_subgroupOf_localIntGL_ne_zero`](../../TraceFormula/CoprimeFactors.lean/43-measureReal_subgroupOf_localIntGL_ne_zero.md#frag-c78f3f03) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`isLocalMatching_shintani`](../../../GaloisRep/BaseChange/ShintaniLift.lean/08-isLocalMatching_shintani.md#frag-3129dbb8) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`eq_zero_of_coprime_factors`](../../TraceFormula/CoprimeFactors.lean/48-eq_zero_of_coprime_factors.md#frag-2726a9b5) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`isHeckeFunction_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/28-isHeckeFunction_basicDoubleCoset.md#frag-0d4dcf45) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`exists_conj_pow_mem_stdLevel`](../../../../New/UpperBound/Seesaw/Cut.lean/03-exists_conj_pow_mem_stdLevel.md#frag-416efbc1) · `src/New/UpperBound/Seesaw/Cut.lean`
 - [`instance : CompactSpace (lineStabilizer w i)`](../../TraceFormula/LineStabiliser.lean/11-instance-CompactSpace-lineStabilizer-w-i.md#frag-67e24a6f) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`instance : CompactSpace (localIntGL n w)`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-7cf44980) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`isLocalMatching_shintani`](../../../GaloisRep/BaseChange/ShintaniLift.lean/08-isLocalMatching_shintani.md#frag-3129dbb8) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 - [`exists_local_hecke_element`](../../../Shimura/TraceFormula/TestFunction.lean/03-exists_local_hecke_element.md#frag-a9307e7c) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
+- [`instance : CompactSpace (localIntGL n w)`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-7cf44980) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 <!-- /frag:links -->
 
 <a id="frag-44f44a92"></a>

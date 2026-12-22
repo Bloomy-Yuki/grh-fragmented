@@ -51,7 +51,7 @@ content_hash: cbe9b2c01730
 ## 1 · `partnerMinTerm_add_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f97a891c7718 noted=f97a891c7718 -->

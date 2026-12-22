@@ -52,7 +52,7 @@ content_hash: 02e0b5eb03bb
 ## 1 · `norm_map_addedDatum_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4e1892ae8c29 noted=4e1892ae8c29 -->

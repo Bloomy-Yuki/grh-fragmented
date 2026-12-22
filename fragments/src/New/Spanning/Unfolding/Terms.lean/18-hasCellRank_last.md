@@ -46,8 +46,8 @@ content_hash: aa8133c0a5a7
 - [`frameDisc`](../../Bessel/Basic.lean/41-frameDisc.md#frag-195e7e5d) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
-- [`linearIndependent_linkVectors`](../../RemainingTerms/LinkVectors.lean/17-linearIndependent_linkVectors.md#frag-9d60ced2) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
 - [`HasCellRank.maxGauge_eq`](../../RemainingTerms/BorderedDeterminant.lean/36-HasCellRank.maxGauge_eq.md#frag-a25ab143) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`linearIndependent_linkVectors`](../../RemainingTerms/LinkVectors.lean/17-linearIndependent_linkVectors.md#frag-9d60ced2) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
 - [`prod_norm_det_gram_linkVectors`](../../RemainingTerms/LinkVectors.lean/18-prod_norm_det_gram_linkVectors.md#frag-a6eadb6c) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
 - [`hasCellRank_cellRank_of_mem`](../../RemainingTerms/Size.lean/23-hasCellRank_cellRank_of_mem.md#frag-ab6cecda) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`termDisc_pos_or_eq_zero`](19-termDisc_pos_or_eq_zero.md#frag-bb292f64)

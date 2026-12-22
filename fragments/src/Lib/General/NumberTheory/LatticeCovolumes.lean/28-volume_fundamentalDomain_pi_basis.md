@@ -45,7 +45,7 @@ content_hash: 4cd2599cae96
 ## 1 · `volume_fundamentalDomain_pi_basis` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f8b0123ec883 noted=f8b0123ec883 -->

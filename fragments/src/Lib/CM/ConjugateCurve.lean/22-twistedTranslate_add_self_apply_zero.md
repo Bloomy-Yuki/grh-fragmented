@@ -49,7 +49,7 @@ content_hash: d3b58086266b
 ## 1 · `twistedTranslate_add_self_apply_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=34869711dee4 noted=34869711dee4 -->

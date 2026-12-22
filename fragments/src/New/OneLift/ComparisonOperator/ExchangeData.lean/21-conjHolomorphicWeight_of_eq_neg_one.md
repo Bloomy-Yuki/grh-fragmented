@@ -46,15 +46,15 @@ content_hash: 56d3e4765ebe
 - [`_root_.New.staircaseWeight_of_eq_neg_one`](15-two_mul_r_le_b-and-4-more.md#frag-68fd89f8)
 
 **Used by:**
-- [`hasHolGap_conjHolomorphicWeight`](27-hasHolGap_conjHolomorphicWeight.md#frag-1e18b5d1)
 - [`isKDominant_conjHolomorphicWeight`](25-isKDominant_conjHolomorphicWeight.md#frag-4f89f03c)
+- [`hasHolGap_conjHolomorphicWeight`](27-hasHolGap_conjHolomorphicWeight.md#frag-1e18b5d1)
 <!-- /frag:links -->
 
 <a id="frag-dc8f55ca"></a>
 ## 1 · `conjHolomorphicWeight_of_eq_neg_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e920b23edf23 noted=e920b23edf23 -->

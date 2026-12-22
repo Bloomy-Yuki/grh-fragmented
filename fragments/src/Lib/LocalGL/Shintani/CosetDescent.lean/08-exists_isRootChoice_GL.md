@@ -43,10 +43,10 @@ content_hash: ac5fbeecf3af
 - [`exists_isRootChoice`](../CosetRootChoice.lean/07-exists_isRootChoice.md#frag-1c68b6eb) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
 
 **Used by:**
-- [`descendsTo_induceClassFn_greenCuspidal_mulMoebius`](24-descendsTo_induceClassFn_greenCuspidal_mulMoebius.md#frag-1c188956)
-- [`DescendsTo.card_mul_classInner`](../LiftingGreenCharacters.lean/18-DescendsTo.card_mul_classInner.md#frag-2aa37add) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`DescendsTo.induceClassFn_parabolic`](15-DescendsTo.induceClassFn_parabolic.md#frag-586e4caa)
+- [`descendsTo_induceClassFn_greenCuspidal_mulMoebius`](24-descendsTo_induceClassFn_greenCuspidal_mulMoebius.md#frag-1c188956)
 - [`descendsTo_induceClassFn_of_rankInner_eq`](25-descendsTo_induceClassFn_of_rankInner_eq.md#frag-d9e041f8)
+- [`DescendsTo.card_mul_classInner`](../LiftingGreenCharacters.lean/18-DescendsTo.card_mul_classInner.md#frag-2aa37add) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-16985e77"></a>

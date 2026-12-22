@@ -42,16 +42,16 @@ content_hash: 7ec5abe739e9
 
 **Used by:**
 - [`New.Variety.isOpenSubfunctor_fieldLocus_eq_imp_mem`](../../../Cohomology/PointClass/LinearIndependence.lean/12-New.Variety.isOpenSubfunctor_fieldLocus_eq_imp_mem.md#frag-326ead74) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`EtaleChart.isOpenSubfunctor_of_le_locus`](27-EtaleChart.isOpenSubfunctor_of_le_locus.md#frag-36c223ef)
-- [`isOpenSubfunctor_offDiagonal`](18-isOpenSubfunctor_offDiagonal.md#frag-88b6e9de)
 - [`isOpenSubfunctor_offPoints`](17-isOpenSubfunctor_offPoints.md#frag-9a0417e0)
+- [`isOpenSubfunctor_offDiagonal`](18-isOpenSubfunctor_offDiagonal.md#frag-88b6e9de)
+- [`EtaleChart.isOpenSubfunctor_of_le_locus`](27-EtaleChart.isOpenSubfunctor_of_le_locus.md#frag-36c223ef)
 <!-- /frag:links -->
 
 <a id="frag-e3121c08"></a>
 ## 1 · `isOpenSubfunctor_fieldLocus` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8daa16091d38 noted=8daa16091d38 -->

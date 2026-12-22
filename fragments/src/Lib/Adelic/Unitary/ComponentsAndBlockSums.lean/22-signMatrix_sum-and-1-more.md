@@ -39,22 +39,22 @@ content_hash: 87f2c706ce5e
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`exists_unitary_pair_of_frame`](../../../../New/Determinant/Exchange/RealVectors.lean/19-exists_unitary_pair_of_frame.md#frag-2d18efad) · `src/New/Determinant/Exchange/RealVectors.lean`
-- [`IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add`](../../../../New/Appendix/DiscreteSeries/Periods.lean/18-IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add.md#frag-348b2541) · `src/New/Appendix/DiscreteSeries/Periods.lean`
-- [`IsPosition.gram_fromCols`](../../../../New/Appendix/DiscreteSeries/PositionGroup.lean/19-IsPosition.gram_fromCols.md#frag-3f946fe5) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`isProperMap_sum`](../../../../New/Appendix/DiscreteSeries/Periods.lean/11-isProperMap_sum.md#frag-5c721887) · `src/New/Appendix/DiscreteSeries/Periods.lean`
-- [`IsLaplaceDatum.one_div_four_le_norm_laplaceIntegrand`](../../../../New/Appendix/DiscreteSeries/Periods.lean/12-IsLaplaceDatum.one_div_four_le_norm_laplaceIntegrand.md#frag-62a0c908) · `src/New/Appendix/DiscreteSeries/Periods.lean`
-- [`coe_sum_eq_fromBlocks`](../../../../New/Appendix/DiscreteSeries/Periods.lean/08-coe_sum_eq_fromBlocks.md#frag-68988e43) · `src/New/Appendix/DiscreteSeries/Periods.lean`
-- [`gram_signMatrix_fromRows_one_zero`](../../../../New/Determinant/Exchange/RealVectors.lean/23-gram_signMatrix_fromRows_one_zero.md#frag-831730cb) · `src/New/Determinant/Exchange/RealVectors.lean`
 - [`G.sum`](25-G.sum.md#frag-856457d5)
-- [`IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add_mul_pow`](../../../../New/Appendix/DiscreteSeries/Periods.lean/17-IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add_mul_p.md#frag-8fb166cb) · `src/New/Appendix/DiscreteSeries/Periods.lean`
-- [`norm_coe_sum_eq_max`](../../../../New/Appendix/DiscreteSeries/Periods.lean/09-norm_coe_sum_eq_max.md#frag-963fe500) · `src/New/Appendix/DiscreteSeries/Periods.lean`
 - [`New.U.inl`](../../../General/LinearAlgebra/BlockEmbeddings.lean/19-New.U.inl.md#frag-9d7727ef) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
-- [`exists_sum_one_eq_mul_mul_sum`](../../../../New/Determinant/Exchange/RealVectors.lean/11-exists_sum_one_eq_mul_mul_sum.md#frag-b079035c) · `src/New/Determinant/Exchange/RealVectors.lean`
-- [`IsWittBump.isPeriodIdentity`](../../../../New/Determinant/Exchange/RealVectors.lean/26-IsWittBump.isPeriodIdentity.md#frag-b1f1419b) · `src/New/Determinant/Exchange/RealVectors.lean`
-- [`IsLaplaceDatum.laplace_method`](../../../../New/Appendix/DiscreteSeries/Periods.lean/22-IsLaplaceDatum.laplace_method.md#frag-c4051a09) · `src/New/Appendix/DiscreteSeries/Periods.lean`
-- [`IsLaplaceDatum.norm_laplaceIntegrand_le_pow`](../../../../New/Appendix/DiscreteSeries/Periods.lean/15-IsLaplaceDatum.norm_laplaceIntegrand_le_pow.md#frag-c9c3d8ad) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`coe_sum_eq_fromBlocks`](../../../../New/Appendix/DiscreteSeries/Periods.lean/08-coe_sum_eq_fromBlocks.md#frag-68988e43) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`norm_coe_sum_eq_max`](../../../../New/Appendix/DiscreteSeries/Periods.lean/09-norm_coe_sum_eq_max.md#frag-963fe500) · `src/New/Appendix/DiscreteSeries/Periods.lean`
 - [`norm_sum_sub_one`](../../../../New/Appendix/DiscreteSeries/Periods.lean/10-norm_sum_sub_one.md#frag-d1e29738) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`isProperMap_sum`](../../../../New/Appendix/DiscreteSeries/Periods.lean/11-isProperMap_sum.md#frag-be31002b) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`IsLaplaceDatum.one_div_four_le_norm_laplaceIntegrand`](../../../../New/Appendix/DiscreteSeries/Periods.lean/12-IsLaplaceDatum.one_div_four_le_norm_laplaceIntegrand.md#frag-62a0c908) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`IsLaplaceDatum.norm_laplaceIntegrand_le_pow`](../../../../New/Appendix/DiscreteSeries/Periods.lean/15-IsLaplaceDatum.norm_laplaceIntegrand_le_pow.md#frag-c9c3d8ad) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add_mul_pow`](../../../../New/Appendix/DiscreteSeries/Periods.lean/17-IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add_mul_p.md#frag-8fb166cb) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add`](../../../../New/Appendix/DiscreteSeries/Periods.lean/18-IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add.md#frag-348b2541) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`IsLaplaceDatum.laplace_method`](../../../../New/Appendix/DiscreteSeries/Periods.lean/22-IsLaplaceDatum.laplace_method.md#frag-c4051a09) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`IsPosition.gram_fromCols`](../../../../New/Appendix/DiscreteSeries/PositionGroup.lean/19-IsPosition.gram_fromCols.md#frag-3f946fe5) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`exists_sum_one_eq_mul_mul_sum`](../../../../New/Determinant/Exchange/RealVectors.lean/11-exists_sum_one_eq_mul_mul_sum.md#frag-b079035c) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`exists_unitary_pair_of_frame`](../../../../New/Determinant/Exchange/RealVectors.lean/19-exists_unitary_pair_of_frame.md#frag-2d18efad) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`gram_signMatrix_fromRows_one_zero`](../../../../New/Determinant/Exchange/RealVectors.lean/23-gram_signMatrix_fromRows_one_zero.md#frag-831730cb) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`IsWittBump.isPeriodIdentity`](../../../../New/Determinant/Exchange/RealVectors.lean/26-IsWittBump.isPeriodIdentity.md#frag-b1f1419b) · `src/New/Determinant/Exchange/RealVectors.lean`
 <!-- /frag:links -->
 
 <a id="frag-aff7456e"></a>

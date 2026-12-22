@@ -20,7 +20,7 @@
 | 8 | [`divisibleSelmerLength`](08-divisibleSelmerLength.md) | def | 159–170 | — | — | ⬜ | *not described yet* |
 | 9 | [`length_le_divisibleSelmerLength`](09-length_le_divisibleSelmerLength.md) | lemma | 173–185 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SelmerModules.lean](../SelmerModules.lean/README.md) · [BlockFittingBound.lean](../../../General/Algebra/BlockFittingBound.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/Main/SelmerModules.lean`](../SelmerModules.lean/README.md) · [`src/Lib/General/Algebra/BlockFittingBound.lean`](../../../General/Algebra/BlockFittingBound.lean/README.md)
 
-**Used by files:** [SelmerHypotheses.lean](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/README.md) · [Descent.lean](../../../../New/Congruences/Selmer/Descent.lean/README.md)
+**Used by files:** [`src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/README.md) · [`src/New/Congruences/Selmer/Descent.lean`](../../../../New/Congruences/Selmer/Descent.lean/README.md)
 <!-- /frag:index -->

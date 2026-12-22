@@ -39,16 +39,16 @@ content_hash: f0fc72425854
 - [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`norm_coordsAt_mulVec_le`](../../TraceFormula/Stretch.lean/03-norm_coordsAt_mulVec_le.md#frag-52a6a7a8) · `src/Lib/Adelic/TraceFormula/Stretch.lean`
-- [`norm_form_le`](25-norm_form_le.md#frag-594e316a)
 - [`norm_coordsAt_le`](24-norm_coordsAt_le.md#frag-f5b1b693)
+- [`norm_form_le`](25-norm_form_le.md#frag-594e316a)
+- [`norm_coordsAt_mulVec_le`](../../TraceFormula/Stretch.lean/03-norm_coordsAt_mulVec_le.md#frag-52a6a7a8) · `src/Lib/Adelic/TraceFormula/Stretch.lean`
 <!-- /frag:links -->
 
 <a id="frag-acc4951f"></a>
 ## 1 · `coordsAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=203dcf0e458d noted=203dcf0e458d -->

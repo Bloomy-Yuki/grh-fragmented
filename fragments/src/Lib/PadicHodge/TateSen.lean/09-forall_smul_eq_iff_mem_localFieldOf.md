@@ -49,8 +49,8 @@ content_hash: de214d8adfe0
 - [`smul_coe_Cp`](../PeriodRings/AxTheorem.lean/14-smul_coe_Cp.md#frag-d8be3084) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
-- [`BdR.exists_sub_mem_of_smul_sub_mem`](17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-5f361128)
 - [`exists_span_formsOfType_mod_pred`](../Kisin/Modules.lean/42-exists_span_formsOfType_mod_pred.md#frag-aa73e5ea) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`BdR.exists_sub_mem_of_smul_sub_mem`](17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-5f361128)
 <!-- /frag:links -->
 
 <a id="frag-da91acbe"></a>

@@ -48,7 +48,7 @@ content_hash: 1b89cb07a72a
 ## 1 · `dvd_eval_universalChar_sub_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9abf512b7921 noted=9abf512b7921 -->

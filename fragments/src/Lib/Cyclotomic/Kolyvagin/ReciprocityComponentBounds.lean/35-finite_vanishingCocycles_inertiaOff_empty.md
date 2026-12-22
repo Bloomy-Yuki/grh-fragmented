@@ -53,7 +53,7 @@ content_hash: 81e99a59fd02
 ## 1 · `finite_vanishingCocycles_inertiaOff_empty` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8201c1cbff23 noted=8201c1cbff23 -->

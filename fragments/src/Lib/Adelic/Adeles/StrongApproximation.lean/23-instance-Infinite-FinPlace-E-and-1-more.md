@@ -42,41 +42,41 @@ content_hash: 87e13f07e81e
 - [`idem`](../Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`borderedCentreCoeff_radicalElement_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/40-borderedCentreCoeff_radicalElement_mul.md#frag-03c18c67) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
-- [`smul_eq_of_frameChar_eq`](../../../Weil/Periods/DescentVanishing.lean/25-smul_eq_of_frameChar_eq.md#frag-0b5f8e9f) · `src/Lib/Weil/Periods/DescentVanishing.lean`
-- [`New.Exchange.IsAutFunction.apply_eq_apply_one`](../../../SiegelWeil/Formula/StrongApproximation.lean/04-New.Exchange.IsAutFunction.apply_eq_apply_one.md#frag-0bee8a02) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
-- [`shiftedMean_add_of_isIntMatrix`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/37-shiftedMean_add_of_isIntMatrix.md#frag-0d51e570) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`closureIntegers`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/04-closureIntegers-and-1-more.md#frag-27409e89) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`exists_theta_homSlice_eq_mul_frameChar`](../../../Weil/Periods/DescentVanishing.lean/33-exists_theta_homSlice_eq_mul_frameChar.md#frag-32641020) · `src/Lib/Weil/Periods/DescentVanishing.lean`
-- [`ShearInvariant.borderedCentreCoeff_eq`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/39-ShearInvariant.borderedCentreCoeff_eq.md#frag-34c721c0) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`strong_approximation`](25-strong_approximation.md#frag-e1134be1)
+- [`New.Exchange.denseRange_rat_matrix_add`](27-New.Exchange.denseRange_rat_matrix_add.md#frag-cad3eda9)
 - [`weak_approximation`](../../Unitary/WeakApproximation.lean/19-weak_approximation.md#frag-352a40c5) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
-- [`DescentsVanish.integral_frameChar_eq_zero`](../../../Weil/Periods/DescentVanishing.lean/34-DescentsVanish.integral_frameChar_eq_zero.md#frag-39981acf) · `src/Lib/Weil/Periods/DescentVanishing.lean`
-- [`isIntMatrix_of_shiftedMean_ne_zero`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/36-isIntMatrix_of_shiftedMean_ne_zero.md#frag-43cfe6d9) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`stdAddChar_idemAdele_mul`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/14-stdAddChar_idemAdele_mul.md#frag-48c6d6d7) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`snd_idemAdele_conjClosure_mul_mul`, `star_idemAdele_conjClosure`, `mem_closureIntegers_iff`, `idemAdele_conjClosure_mul_self`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/05-mem_closureIntegers_iff-and-3-more.md#frag-49ce16cb) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`New.Exchange.SplitTameChar.isIntMatrix_glue_hermitian`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/12-New.Exchange.SplitTameChar.isIntMatrix_glue_hermitian.md#frag-4b4706dc) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`mem_frameStabilizer_of_mem_supportedOn`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/20-AgreesOnClosure.closurePart_self-and-3-more.md#frag-5116b33a) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`adeleMatrix_closurePart`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/07-adeleMatrix_closurePart.md#frag-65f337c3) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/18-New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum.md#frag-6851c794) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`frameChar`](../../../Weil/Periods/DescentVanishing.lean/19-firstFrame-and-5-more.md#frag-7b191201) · `src/Lib/Weil/Periods/DescentVanishing.lean`
-- [`exists_linear_centreCoeff`](../../../SiegelWeil/Tower/LineGaussSums.lean/24-exists_linear_centreCoeff.md#frag-81370522) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
-- [`closurePart_radicalCentre`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/13-closurePart_radicalCentre.md#frag-84e5b4f0) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`New.Exchange.IsAutFunction.apply_eq_apply_one`](../../../SiegelWeil/Formula/StrongApproximation.lean/04-New.Exchange.IsAutFunction.apply_eq_apply_one.md#frag-0bee8a02) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
 - [`ShearInvariant.partialMean_radicalCentre_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/38-ShearInvariant.partialMean_radicalCentre_mul.md#frag-8f49f299) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
-- [`strong_approximation`](25-strong_approximation.md#frag-94ac736c)
-- [`New.Exchange.IsEquivariantLift.exists_linear_partialMean`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/17-New.Exchange.IsEquivariantLift.exists_linear_partialMean.md#frag-a28795bc) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`ShearInvariant.borderedCentreCoeff_eq`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/39-ShearInvariant.borderedCentreCoeff_eq.md#frag-34c721c0) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`borderedCentreCoeff_radicalElement_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/40-borderedCentreCoeff_radicalElement_mul.md#frag-03c18c67) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`partialMean_radicalElement_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/41-partialMean_radicalElement_mul.md#frag-a4329ca1) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
-- [`New.Exchange.denseRange_rat_matrix_add`](27-New.Exchange.denseRange_rat_matrix_add.md#frag-adeea855)
-- [`centreCoeff_eq_zero_of_unimodular`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/39-centreCoeff_eq_zero_of_unimodular.md#frag-ae4e4db8) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`centreCoeff_mul_radicalCentre`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/15-centreCoeff_mul_radicalCentre.md#frag-b22ba37b) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`exists_straightPoint`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/35-exists_straightPoint.md#frag-d23d3923) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`AgreesOnClosure`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/19-AgreesOnClosure.md#frag-d445d92f) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`dualIndex`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/17-dualIndex.md#frag-d4567885) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md#frag-dc068af8) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`AgreesOnClosure.actsOnFrame`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/21-AgreesOnClosure.actsOnFrame.md#frag-dd12c361) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`closureIntegers`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/04-closureIntegers-and-1-more.md#frag-27409e89) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`mem_closureIntegers_iff`, `idemAdele_conjClosure_mul_self`, `star_idemAdele_conjClosure`, `snd_idemAdele_conjClosure_mul_mul`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/05-mem_closureIntegers_iff-and-3-more.md#frag-7ecee18b) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`adeleMatrix_closurePart`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/07-adeleMatrix_closurePart.md#frag-65f337c3) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 - [`closurePart_radicalElement`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/12-closurePart_radicalElement.md#frag-e85c6e48) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`isIntMatrix_inv_siegelBracket`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/38-isIntMatrix_inv_siegelBracket.md#frag-ebf52bf6) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`blockPeriod_eq_of_frameChar_eq`](../../../Weil/Periods/DescentVanishing.lean/36-blockPeriod_eq_of_frameChar_eq.md#frag-ee9c5c35) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`closurePart_radicalCentre`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/13-closurePart_radicalCentre.md#frag-84e5b4f0) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`stdAddChar_idemAdele_mul`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/14-stdAddChar_idemAdele_mul.md#frag-48c6d6d7) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`centreCoeff_mul_radicalCentre`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/15-centreCoeff_mul_radicalCentre.md#frag-b22ba37b) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`dualIndex`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/17-dualIndex.md#frag-d4567885) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`AgreesOnClosure`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/19-AgreesOnClosure.md#frag-d445d92f) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`mem_frameStabilizer_of_mem_supportedOn`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/20-AgreesOnClosure.closurePart_self-and-3-more.md#frag-5116b33a) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`AgreesOnClosure.actsOnFrame`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/21-AgreesOnClosure.actsOnFrame.md#frag-dd12c361) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 - [`isIntMatrix_siegelBracket`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/25-isIntMatrix_siegelBracket.md#frag-f87f4a86) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`exists_straightPoint`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/35-exists_straightPoint.md#frag-d23d3923) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`isIntMatrix_of_shiftedMean_ne_zero`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/36-isIntMatrix_of_shiftedMean_ne_zero.md#frag-43cfe6d9) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`shiftedMean_add_of_isIntMatrix`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/37-shiftedMean_add_of_isIntMatrix.md#frag-60cc925f) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`isIntMatrix_inv_siegelBracket`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/38-isIntMatrix_inv_siegelBracket.md#frag-ebf52bf6) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`centreCoeff_eq_zero_of_unimodular`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/39-centreCoeff_eq_zero_of_unimodular.md#frag-ae4e4db8) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`exists_linear_centreCoeff`](../../../SiegelWeil/Tower/LineGaussSums.lean/24-exists_linear_centreCoeff.md#frag-81370522) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`frameChar`](../../../Weil/Periods/DescentVanishing.lean/19-firstFrame-and-5-more.md#frag-7b191201) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`smul_eq_of_frameChar_eq`](../../../Weil/Periods/DescentVanishing.lean/25-smul_eq_of_frameChar_eq.md#frag-58582f8b) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`exists_theta_homSlice_eq_mul_frameChar`](../../../Weil/Periods/DescentVanishing.lean/33-exists_theta_homSlice_eq_mul_frameChar.md#frag-32641020) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`DescentsVanish.integral_frameChar_eq_zero`](../../../Weil/Periods/DescentVanishing.lean/34-DescentsVanish.integral_frameChar_eq_zero.md#frag-39981acf) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`blockPeriod_eq_of_frameChar_eq`](../../../Weil/Periods/DescentVanishing.lean/36-blockPeriod_eq_of_frameChar_eq.md#frag-ee9c5c35) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`New.Exchange.SplitTameChar.isIntMatrix_glue_hermitian`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/12-New.Exchange.SplitTameChar.isIntMatrix_glue_hermitian.md#frag-4b4706dc) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`New.Exchange.IsEquivariantLift.exists_linear_partialMean`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/17-New.Exchange.IsEquivariantLift.exists_linear_partialMean.md#frag-a28795bc) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/18-New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum.md#frag-e32c5249) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md#frag-dc068af8) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
 <a id="frag-73d52b2c"></a>

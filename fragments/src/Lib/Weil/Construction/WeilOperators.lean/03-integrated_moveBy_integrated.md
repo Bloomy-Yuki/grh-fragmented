@@ -49,7 +49,7 @@ content_hash: 388c68caf3c1
 ## 1 · `integrated_moveBy_integrated` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=55d8c43b70c8 noted=55d8c43b70c8 -->

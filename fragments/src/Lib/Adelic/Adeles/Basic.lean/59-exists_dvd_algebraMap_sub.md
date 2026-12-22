@@ -46,9 +46,9 @@ content_hash: d82429e101d5
 - [`exists_eq_mul_iff_v_le`](56-exists_eq_mul_iff_v_le.md#frag-635f71fb)
 
 **Used by:**
-- [`map_under_Ô`](../../Unitary/CongruenceLevels.lean/34-map_under_O.md#frag-0c15c18c) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`denseRange_algebraMap_Ô`](60-denseRange_algebraMap_O.md#frag-16c49a3d)
 - [`bijective_quot_Ô`](../../Unitary/CongruenceLevels.lean/33-bijective_quot_O.md#frag-aec20dfe) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`map_under_Ô`](../../Unitary/CongruenceLevels.lean/34-map_under_O.md#frag-0c15c18c) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`apply_reduction_eq_of_algebraMap`](../../../Weil/DualPair/Defs.lean/26-apply_reduction_eq_of_algebraMap.md#frag-e2836577) · `src/Lib/Weil/DualPair/Defs.lean`
 <!-- /frag:links -->
 

@@ -46,7 +46,7 @@ content_hash: cb2ac01334e4
 ## 1 · `unitary_smul_eq_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=23aa55cf056b noted=23aa55cf056b -->

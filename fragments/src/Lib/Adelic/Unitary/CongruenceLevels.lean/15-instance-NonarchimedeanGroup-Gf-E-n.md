@@ -48,7 +48,7 @@ content_hash: 440a44285a44
 ## 1 · `instance : NonarchimedeanGroup (Gf E n)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a640d714f8e1 noted=a640d714f8e1 -->

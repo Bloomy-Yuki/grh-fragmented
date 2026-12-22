@@ -45,7 +45,7 @@
 | 33 | [`Comparison.pull_comp_restrictAlong`](33-Comparison.pull_comp_restrictAlong.md) | lemma | 572–592 | — | — | ⬜ | *not described yet* |
 | 34 | [`Comparison.pull_cup`](34-Comparison.pull_cup.md) | lemma | 595–641 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [BijectiveComparisons.lean](../../Etale/BijectiveComparisons.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Etale/BijectiveComparisons.lean`](../../Etale/BijectiveComparisons.lean/README.md)
 
-**Used by files:** [RelativeChains.lean](../../Etale/RelativeChains.lean/README.md) · [Site.lean](../Site.lean/README.md) · [LerayHirsch.lean](../../LerayHirsch.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/Etale/RelativeChains.lean`](../../Etale/RelativeChains.lean/README.md) · [`src/Lib/Cohomology/Hodge/Site.lean`](../Site.lean/README.md) · [`src/Lib/Cohomology/LerayHirsch.lean`](../../LerayHirsch.lean/README.md)
 <!-- /frag:index -->

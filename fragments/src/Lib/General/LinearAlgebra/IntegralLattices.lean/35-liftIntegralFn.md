@@ -38,19 +38,19 @@ content_hash: 5722045778b5
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`liftIntegralFn_of_not_isIntMatrix`, `liftIntegralFn_map_subtype`](36-liftIntegralFn_map_subtype-and-2-more.md#frag-19465555)
-- [`exists_map_coe_eq_of_liftIntegralFn_ne_zero`, `liftIntegralFn_map_coe`](../PartnerAlgebra.lean/17-liftIntegralFn_map_coe-and-1-more.md#frag-4419cb2f) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
+- [`liftIntegralFn_map_subtype`, `liftIntegralFn_of_not_isIntMatrix`](36-liftIntegralFn_map_subtype-and-2-more.md#frag-2b4a72b2)
+- [`liftIntegralFn_mul`](39-liftIntegralFn_mul.md#frag-ab2d75e1)
+- [`liftIntegralFn_map_coe`, `exists_map_coe_eq_of_liftIntegralFn_ne_zero`](../PartnerAlgebra.lean/17-liftIntegralFn_map_coe-and-1-more.md#frag-f10a20e3) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
+- [`lift_of_reduction`](../PartnerAlgebra.lean/19-lift_of_reduction.md#frag-be4a12ac) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
 - [`exists_areMatched_modDatum_eq`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/26-exists_areMatched_modDatum_eq.md#frag-8ebf2085) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`liftFn`](../../../../New/UpperBound/Objects/LiftLawsModuloN.lean/18-ramified-and-1-more.md#frag-957219e5) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
-- [`liftIntegralFn_mul`](39-liftIntegralFn_mul.md#frag-ab2d75e1)
-- [`lift_of_reduction`](../PartnerAlgebra.lean/19-lift_of_reduction.md#frag-b916faa3) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
 <!-- /frag:links -->
 
 <a id="frag-bbc314e1"></a>
 ## 1 · `liftIntegralFn` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=56eddc71c3b2 noted=56eddc71c3b2 -->

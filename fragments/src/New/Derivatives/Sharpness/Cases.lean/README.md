@@ -42,7 +42,7 @@
 | 30 | [`leastValLE_twelve_localPrimeSumTotal_of_le`](30-leastValLE_twelve_localPrimeSumTotal_of_le.md) | lemma | 665–719 | — | — | ⬜ | *not described yet* |
 | 31 | [`leastValLE_twelve`](31-leastValLE_twelve.md) | lemma | 722–744 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Couplings.lean](../Couplings.lean/README.md) · [NearPairs.lean](../NearPairs.lean/README.md) · [Scale.lean](../../Vacuum/Scale.lean/README.md)
+**Uses files:** [`src/New/Derivatives/Sharpness/Couplings.lean`](../Couplings.lean/README.md) · [`src/New/Derivatives/Sharpness/NearPairs.lean`](../NearPairs.lean/README.md) · [`src/New/Derivatives/Vacuum/Scale.lean`](../../Vacuum/Scale.lean/README.md)
 
-**Used by files:** [BoundAttained.lean](../BoundAttained.lean/README.md)
+**Used by files:** [`src/New/Derivatives/Sharpness/BoundAttained.lean`](../BoundAttained.lean/README.md)
 <!-- /frag:index -->

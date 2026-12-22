@@ -41,10 +41,10 @@ content_hash: 7b572586bd4c
 - [`H.map`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
+- [`exists_tensorPush_ne_zero_of_isChain`](19-exists_tensorPush_ne_zero_of_isChain.md#frag-b9816f77)
+- [`faithfullyFlat_descent`](23-faithfullyFlat_descent.md#frag-565cf2a5)
 - [`exists_tensorPush_ne_zero_and_dvd_total`](25-exists_tensorPush_ne_zero_and_dvd_total.md#frag-2d844634)
 - [`isCover_reprMap_of_forall_subsingleton`](26-isCover_reprMap_of_forall_subsingleton.md#frag-3e23e50a)
-- [`faithfullyFlat_descent`](23-faithfullyFlat_descent.md#frag-565cf2a5)
-- [`exists_tensorPush_ne_zero_of_isChain`](19-exists_tensorPush_ne_zero_of_isChain.md#frag-b9816f77)
 <!-- /frag:links -->
 
 <a id="frag-3e925bad"></a>

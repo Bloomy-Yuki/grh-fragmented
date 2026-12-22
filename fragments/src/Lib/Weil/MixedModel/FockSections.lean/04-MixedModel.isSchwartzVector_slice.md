@@ -49,7 +49,7 @@ content_hash: 8cba77b60a49
 ## 1 · `MixedModel.isSchwartzVector_slice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d9750a4dec79 noted=d9750a4dec79 -->

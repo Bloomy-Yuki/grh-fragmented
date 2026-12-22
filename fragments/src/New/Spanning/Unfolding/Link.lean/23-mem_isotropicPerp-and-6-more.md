@@ -55,18 +55,18 @@ content_hash: 8bb9395570ee
 
 **Used by:**
 - [`mulVec_sub_mem_colSpan_isotropicFramePair`](../../RemainingTerms/Gain.lean/20-mulVec_sub_mem_colSpan_isotropicFramePair.md#frag-28b98e21) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`mem_framePerp`](../TermStructure.lean/10-mem_framePerp.md#frag-398d61ca) · `src/New/Spanning/Unfolding/TermStructure.lean`
-- [`form_framePerpToX₀`](../TermStructure.lean/14-form_framePerpToX0.md#frag-8e16c855) · `src/New/Spanning/Unfolding/TermStructure.lean`
 - [`exists_lift_mem_linkedX₀_iff_exists_orthogonal`](../../RemainingTerms/LinkVectors.lean/11-exists_lift_mem_linkedX0_iff_exists_orthogonal.md#frag-958059ee) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
 - [`form_linkSource_eq_form_linkTarget`](24-form_linkSource_eq_form_linkTarget.md#frag-986ff743)
-- [`inv_mulVec_z_eq_of_pairOccursAt`](../TermStructure.lean/24-inv_mulVec_z_eq_of_pairOccursAt.md#frag-bb1a8b6e) · `src/New/Spanning/Unfolding/TermStructure.lean`
-- [`linkIsometry_frameImage_mulVec`](48-linkIsometry_frameImage_mulVec.md#frag-c78fd392)
 - [`mem_commonIsotropic`](29-mem_commonIsotropic.md#frag-ecc4e840)
+- [`linkIsometry_frameImage_mulVec`](48-linkIsometry_frameImage_mulVec.md#frag-c78fd392)
+- [`mem_framePerp`](../TermStructure.lean/10-mem_framePerp.md#frag-398d61ca) · `src/New/Spanning/Unfolding/TermStructure.lean`
+- [`form_framePerpToX₀`](../TermStructure.lean/14-form_framePerpToX0.md#frag-8e16c855) · `src/New/Spanning/Unfolding/TermStructure.lean`
+- [`inv_mulVec_z_eq_of_pairOccursAt`](../TermStructure.lean/24-inv_mulVec_z_eq_of_pairOccursAt.md#frag-bb1a8b6e) · `src/New/Spanning/Unfolding/TermStructure.lean`
 - [`finrank_link_add_finrank_commonIsotropic`](32-finrank_link_add_finrank_commonIsotropic.md#frag-71aa6a4a)
 - [`perpToPositive_surjective`](43-perpToPositive_surjective-and-1-more.md#frag-1529e5f0)
 - [`ker_perpToPositive`](42-ker_perpToPositive.md#frag-1e63265e)
-- [`exists_mem_isotropicPerp_comp_eq`](../TermStructure.lean/12-exists_mem_isotropicPerp_comp_eq.md#frag-83765881) · `src/New/Spanning/Unfolding/TermStructure.lean`
 - [`linkIsometry_comp_indexX₀`](../TermStructure.lean/11-linkIsometry_comp_indexX0.md#frag-9512f4db) · `src/New/Spanning/Unfolding/TermStructure.lean`
+- [`exists_mem_isotropicPerp_comp_eq`](../TermStructure.lean/12-exists_mem_isotropicPerp_comp_eq.md#frag-83765881) · `src/New/Spanning/Unfolding/TermStructure.lean`
 - [`ker_framePerpToX₀`](../TermStructure.lean/16-ker_framePerpToX0.md#frag-f26e0580) · `src/New/Spanning/Unfolding/TermStructure.lean`
 - [`linkIsometry_perpToPositive_apply`](../../RemainingTerms/LinkVectors.lean/06-linkIsometry_perpToPositive_apply.md#frag-25383223) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
 - [`gram_linkMatrix_mul`](../../RemainingTerms/BorderedDeterminant.lean/03-gram_linkMatrix_mul.md#frag-d91d4ef8) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`

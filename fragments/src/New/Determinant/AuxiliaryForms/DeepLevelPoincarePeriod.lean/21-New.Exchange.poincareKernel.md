@@ -41,17 +41,17 @@ content_hash: 9ec0cbb24759
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`New.Exchange.integral_norm_poincareKernel_le`](23-New.Exchange.integral_norm_poincareKernel_le.md#frag-05bdd9e0)
-- [`New.Exchange.poincare_period_translatedCoeff_eq_zero`](../DeepLevelVanishing.lean/11-New.Exchange.poincare_period_translatedCoeff_eq_zero.md#frag-0ba23b37) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`New.Exchange.norm_poincare_period_sub_le`](25-New.Exchange.norm_poincare_period_sub_le.md#frag-275719b0)
 - [`New.Exchange.poincareKernel_mul_inlLine`](22-New.Exchange.poincareKernel_mul_inlLine.md#frag-d4705947)
+- [`New.Exchange.integral_norm_poincareKernel_le`](23-New.Exchange.integral_norm_poincareKernel_le.md#frag-05bdd9e0)
+- [`New.Exchange.norm_poincare_period_sub_le`](25-New.Exchange.norm_poincare_period_sub_le.md#frag-275719b0)
+- [`New.Exchange.poincare_period_translatedCoeff_eq_zero`](../DeepLevelVanishing.lean/11-New.Exchange.poincare_period_translatedCoeff_eq_zero.md#frag-38afca8b) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 <!-- /frag:links -->
 
 <a id="frag-22522c91"></a>
 ## 1 · `New.Exchange.poincareKernel` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=00151339c656 noted=00151339c656 -->

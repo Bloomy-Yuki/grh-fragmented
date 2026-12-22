@@ -35,16 +35,15 @@ content_hash: f4f35301c8fe
 <!-- frag:links -->
 **Source:** [`src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean` L2–48](../../../../../../src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean#L2-L48) · **File overview:** [ImaginaryQuadraticField.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`](../EmbeddingsAndDifferent.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-3420ae0a"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eb2242176b41 noted=eb2242176b41 -->
@@ -55,10 +54,7 @@ import Lib.General.NumberTheory.EmbeddingsAndDifferent
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-a656786f"></a>

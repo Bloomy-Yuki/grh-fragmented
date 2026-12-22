@@ -53,17 +53,17 @@ content_hash: da84dc134153
 - [`constantRows`](../LineCoordinates.lean/14-constantRows.md#frag-12b882cb) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 
 **Used by:**
-- [`stdClassSum_thirdExchangeKernel_eq_productDatum`](29-stdClassSum_thirdExchangeKernel_eq_productDatum.md#frag-1d962016)
-- [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-8a59476a)
 - [`thirdExchangeLeftSide`](21-thirdExchangeLeftSide.md#frag-ab6be91e)
+- [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-8a59476a)
 - [`stdClassSum_thirdExchangeKernel_productDatum`](28-stdClassSum_thirdExchangeKernel_productDatum.md#frag-f30d0080)
+- [`stdClassSum_thirdExchangeKernel_eq_productDatum`](29-stdClassSum_thirdExchangeKernel_eq_productDatum.md#frag-1d962016)
 <!-- /frag:links -->
 
 <a id="frag-eaad09d7"></a>
 ## 1 · `thirdExchangeKernel` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9668e13ba674 noted=9668e13ba674 -->

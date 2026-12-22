@@ -47,7 +47,7 @@ content_hash: b379be519cdf
 ## 1 · `cosetNorm_mul_norm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1743c7de9192 noted=1743c7de9192 -->

@@ -55,7 +55,7 @@ content_hash: 74138d757bd0
 ## 1 · `neighbourCosetRep_mem_neighbourLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bb597784cab4 noted=bb597784cab4 -->

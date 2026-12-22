@@ -34,7 +34,7 @@
 | 22 | [`theta_omega_ratEmbed`](22-theta_omega_ratEmbed.md) | lemma | 644–667 | — | — | ⬜ | *not described yet* |
 | 23 | [`omega_ratEmbed_apply`](23-omega_ratEmbed_apply.md) | lemma | 670–681 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ZeroTerm.lean](../ZeroTerm.lean/README.md)
+**Uses files:** [`src/Lib/Weil/MixedModel/ZeroTerm.lean`](../ZeroTerm.lean/README.md)
 
-**Used by files:** [CanonicalTheta.lean](../../Construction/CanonicalTheta.lean/README.md) · [WeilAction.lean](../../DualPair/WeilAction.lean/README.md)
+**Used by files:** [`src/Lib/Weil/Construction/CanonicalTheta.lean`](../../Construction/CanonicalTheta.lean/README.md) · [`src/Lib/Weil/DualPair/WeilAction.lean`](../../DualPair/WeilAction.lean/README.md)
 <!-- /frag:index -->

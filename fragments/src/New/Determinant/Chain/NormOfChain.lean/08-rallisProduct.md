@@ -42,17 +42,17 @@ content_hash: 8ae17c3706b0
 - [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) · `src/New/UpperBound/Objects/Rows.lean`
 
 **Used by:**
-- [`exists_inner_chain_eq`](10-exists_inner_chain_eq.md#frag-52b47981)
 - [`exists_inner_weightedChain_eq`](09-exists_inner_weightedChain_eq.md#frag-58ddf8bb)
+- [`exists_inner_chain_eq`](10-exists_inner_chain_eq.md#frag-a67ad24a)
+- [`exists_adjoint_chain_comp_eq_smul_rallisProduct`](13-exists_adjoint_chain_comp_eq_smul_rallisProduct.md#frag-a6f6f9c4)
 - [`exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant`](14-exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant.md#frag-5a432312)
-- [`exists_adjoint_chain_comp_eq_smul_rallisProduct`](13-exists_adjoint_chain_comp_eq_smul_rallisProduct.md#frag-5afb3ed9)
 <!-- /frag:links -->
 
 <a id="frag-e0741b6d"></a>
 ## 1 · `rallisProduct` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f64a1c62214e noted=f64a1c62214e -->

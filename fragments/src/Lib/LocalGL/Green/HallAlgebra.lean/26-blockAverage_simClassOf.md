@@ -44,14 +44,14 @@ content_hash: e12bdd9558e3
 - [`finMean_equiv`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-5b0faccb) · `src/Lib/General/Groups/CharacterTheory.lean`
 
 **Used by:**
-- [`sum_blockAverage_mul_blockAverage_eq`](28-sum_blockAverage_mul_blockAverage_eq.md#frag-03a74632)
-- [`blockAverage_mulMoebius`](../CuspidalFunctions.lean/06-blockAverage_mulMoebius.md#frag-0a2f4a82) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
 - [`finMean_labelChar_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/06-finMean_labelChar_radicalHom.md#frag-17ea4ef7) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
-- [`hyperplaneSum_mul_labelIdem`](../LabelCharacters.lean/17-hyperplaneSum_mul_labelIdem.md#frag-3491f50f) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`classInner_evalGL_prod`](44-classInner_evalGL_prod.md#frag-446b8249)
-- [`rankInner_mul_eq_sum_skew`](35-rankInner_mul_eq_sum_skew.md#frag-9e261334)
-- [`blockAverage_mul`](29-blockAverage_mul.md#frag-a6a4fcb9)
+- [`blockAverage_mulMoebius`](../CuspidalFunctions.lean/06-blockAverage_mulMoebius.md#frag-0a2f4a82) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
 - [`Hall.IsCuspidal.exists_charpoly_eq_pow`](../CuspidalFunctions.lean/12-Hall.IsCuspidal.exists_charpoly_eq_pow.md#frag-b890c2ce) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
+- [`sum_blockAverage_mul_blockAverage_eq`](28-sum_blockAverage_mul_blockAverage_eq.md#frag-03a74632)
+- [`blockAverage_mul`](29-blockAverage_mul.md#frag-a6a4fcb9)
+- [`rankInner_mul_eq_sum_skew`](35-rankInner_mul_eq_sum_skew.md#frag-9e261334)
+- [`classInner_evalGL_prod`](44-classInner_evalGL_prod.md#frag-446b8249)
+- [`hyperplaneSum_mul_labelIdem`](../LabelCharacters.lean/17-hyperplaneSum_mul_labelIdem.md#frag-3491f50f) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-e7e0e014"></a>

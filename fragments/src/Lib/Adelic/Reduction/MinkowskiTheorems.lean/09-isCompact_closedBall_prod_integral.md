@@ -41,16 +41,16 @@ content_hash: bcb7e41e6c20
 - [`isCompact_Ô`](../../Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-3b5e70ed) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`Core.isCompact_unitBoxGL`](../FiniteVolume.lean/17-Core.isCompact_unitBoxGL.md#frag-11867997) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
-- [`exists_isBoundedDualBasis`](../FiniteVolume.lean/10-exists_isBoundedDualBasis.md#frag-1714416e) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
-- [`New.Variety.exists_isCompact_gram_mkAdelicGL_mem`](../../../Shimura/TraceFormula/DefiniteTrace.lean/06-New.Variety.exists_isCompact_gram_mkAdelicGL_mem.md#frag-1e1c3934) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
+- [`mahler_criterion`](../DefiniteClassSums.lean/04-mahler_criterion.md#frag-bedf707c) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
 - [`isCompact_setOf_le_ideleAbs_det`](../FiniteVolume.lean/03-isCompact_setOf_le_ideleAbs_det.md#frag-26e6d5c7) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`exists_isCompact_profileBases`](../FiniteVolume.lean/05-exists_isCompact_profileBases.md#frag-442ec6d3) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`exists_isBoundedDualBasis`](../FiniteVolume.lean/10-exists_isBoundedDualBasis.md#frag-1714416e) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`Core.isCompact_unitBoxGL`](../FiniteVolume.lean/17-Core.isCompact_unitBoxGL.md#frag-11867997) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`finite_frameLattice_of_frameLength_le`](17-finite_frameLattice_of_frameLength_le.md#frag-75c0e392)
-- [`New.Core.exists_eq_zero_of_zpow_mul_mem`](30-New.Core.exists_eq_zero_of_zpow_mul_mem.md#frag-92d552f1)
-- [`theta_normalisedTorus_le`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/23-theta_normalisedTorus_le.md#frag-b916fb3d) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`encard_le_of_dyadic_box`](29-encard_le_of_dyadic_box.md#frag-b9a7aa5d)
-- [`mahler_criterion`](../DefiniteClassSums.lean/04-mahler_criterion.md#frag-bedf707c) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
+- [`New.Core.exists_eq_zero_of_zpow_mul_mem`](30-New.Core.exists_eq_zero_of_zpow_mul_mem.md#frag-92d552f1)
+- [`New.Variety.exists_isCompact_gram_mkAdelicGL_mem`](../../../Shimura/TraceFormula/DefiniteTrace.lean/06-New.Variety.exists_isCompact_gram_mkAdelicGL_mem.md#frag-1e1c3934) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
+- [`theta_normalisedTorus_le`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/23-theta_normalisedTorus_le.md#frag-b916fb3d) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`exists_zeroTerm_normalisedTorus_le`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/28-exists_zeroTerm_normalisedTorus_le.md#frag-fdc354bc) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 <!-- /frag:links -->
 
@@ -58,7 +58,7 @@ content_hash: bcb7e41e6c20
 ## 1 · `isCompact_closedBall_prod_integral` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=49b758858e5e noted=49b758858e5e -->

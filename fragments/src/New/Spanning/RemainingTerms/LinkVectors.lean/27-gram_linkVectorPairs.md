@@ -53,7 +53,7 @@ content_hash: 75c25b7aed40
 ## 1 · `gram_linkVectorPairs` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=08b82361f189 noted=08b82361f189 -->

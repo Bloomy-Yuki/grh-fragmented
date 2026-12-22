@@ -52,8 +52,8 @@ content_hash: 7a1fe2ee9fb7
 - [`levelOf_le_stdLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 
 **Used by:**
-- [`iSup_eigenPart_eq_top`](34-iSup_eigenPart_eq_top.md#frag-57eb89d6)
 - [`hasHeckePolynomial_of_mem_eigenPart`](22-mem_eigenPart-and-2-more.md#frag-e0fa985d)
+- [`iSup_eigenPart_eq_top`](34-iSup_eigenPart_eq_top.md#frag-57eb89d6)
 - [`principalHeckeSplit`](10-principalHeckeSplit.md#frag-2d20de70)
 <!-- /frag:links -->
 

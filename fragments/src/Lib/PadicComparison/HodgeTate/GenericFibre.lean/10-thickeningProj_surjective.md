@@ -51,7 +51,7 @@ content_hash: 0cb5341a6595
 ## 1 · `thickeningProj_surjective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6f68094f8b00 noted=6f68094f8b00 -->

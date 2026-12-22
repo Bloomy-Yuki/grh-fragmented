@@ -48,7 +48,7 @@ content_hash: 7a155d4f3abd
 ## 1 · `averagedPullback_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d147a407cbd4 noted=d147a407cbd4 -->

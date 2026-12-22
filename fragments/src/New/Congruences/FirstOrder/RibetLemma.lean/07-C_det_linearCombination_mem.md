@@ -51,7 +51,7 @@ content_hash: b8633af87606
 ## 1 · `C_det_linearCombination_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ad3606e035cd noted=ad3606e035cd -->

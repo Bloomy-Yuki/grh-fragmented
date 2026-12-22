@@ -43,9 +43,9 @@ content_hash: 6bdfbed3821e
 
 **Used by:**
 - [`exists_le_mul_volume_levelBox`](../../../Adelic/TraceFormula/KernelBound.lean/08-exists_le_mul_volume_levelBox.md#frag-13549e5d) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
-- [`measure_large_ball_le_pow_mul_small_ball`](../../../../New/Appendix/DiscreteSeries/Periods.lean/21-measure_large_ball_le_pow_mul_small_ball.md#frag-204a5cfa) · `src/New/Appendix/DiscreteSeries/Periods.lean`
 - [`measure_ball_le_integral_dsCoeff`](../../FlenstedJensen/SquareIntegrability.lean/41-measure_ball_le_integral_dsCoeff.md#frag-6d53f95a) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`integral_decay_le`](20-integral_decay_le.md#frag-e71eb948)
+- [`measure_large_ball_le_pow_mul_small_ball`](../../../../New/Appendix/DiscreteSeries/Periods.lean/21-measure_large_ball_le_pow_mul_small_ball.md#frag-204a5cfa) · `src/New/Appendix/DiscreteSeries/Periods.lean`
 <!-- /frag:links -->
 
 <a id="frag-3e8f353c"></a>

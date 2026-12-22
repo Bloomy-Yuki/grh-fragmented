@@ -38,15 +38,15 @@ content_hash: 79b8311352c4
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IntegralPlace.exists_right_invariant_measure_besselH`](../../../../New/Spanning/Frames/StandardLevel.lean/09-IntegralPlace.exists_right_invariant_measure_besselH.md#frag-1503b58e) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`exists_tube`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/36-exists_tube.md#frag-f5ce0f9f) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`IntegralPlace.exists_right_invariant_measure_besselH`](../../../../New/Spanning/Frames/StandardLevel.lean/09-IntegralPlace.exists_right_invariant_measure_besselH.md#frag-1503b58e) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-f362b3b8"></a>
 ## 1 · `measure_le_of_div_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5e25a8ebc5c9 noted=5e25a8ebc5c9 -->

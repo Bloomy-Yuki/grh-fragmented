@@ -41,20 +41,20 @@ content_hash: 5068632f5760
 - [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
-- [`cocycleRadical`](11-cocycleRadical.md#frag-04241fbd)
-- [`code`](14-weilRep_heisenbergOp-and-2-more.md#frag-0c249ff5)
-- [`weilOp_mul`](09-weilOp_mul.md#frag-3039019b)
+- [`weilOp_inv_mul_weilOp_mul_weilOp`](06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-de41677d)
 - [`weilOp_one`](08-weilOp_one.md#frag-3b7accce)
-- [`modelInner_weilOp`](10-modelInner_weilOp.md#frag-489e6904)
-- [`weilOp_inv_mul_weilOp_mul_weilOp`](06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-622e0045)
+- [`weilOp_mul`](09-weilOp_mul.md#frag-3039019b)
+- [`modelInner_weilOp`](10-modelInner_weilOp.md#frag-8a410531)
+- [`cocycleRadical`](11-cocycleRadical.md#frag-04241fbd)
 - [`weilRep`](12-weilRep.md#frag-8d8dcc3b)
+- [commands](14-weilRep_heisenbergOp-and-2-more.md#frag-0c249ff5)
 <!-- /frag:links -->
 
 <a id="frag-fe7061a9"></a>
 ## 1 · `weilOp` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=31a6a305e53e noted=31a6a305e53e -->

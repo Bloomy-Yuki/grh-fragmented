@@ -47,15 +47,15 @@ content_hash: 64be09f1b8c5
 - [`semichar_neg`](23-semichar_neg.md#frag-f97bf48a)
 
 **Used by:**
-- [`Space.isThetaFunction_vacElem`](36-Space.isThetaFunction_vacElem.md#frag-465f9024)
 - [`Space.fourier_inversion`](../FourierInversion.lean/20-Space.fourier_inversion.md#frag-4e634e15) · `src/Lib/Weil/Construction/FourierInversion.lean`
+- [`Space.isThetaFunction_vacElem`](36-Space.isThetaFunction_vacElem.md#frag-465f9024)
 <!-- /frag:links -->
 
 <a id="frag-5df2862a"></a>
 ## 1 · `Space.entireTheta_finHeisenbergOp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f42e3a57bcaa noted=f42e3a57bcaa -->

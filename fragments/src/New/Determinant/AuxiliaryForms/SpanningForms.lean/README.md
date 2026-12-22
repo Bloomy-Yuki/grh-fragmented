@@ -39,7 +39,7 @@
 | 27 | [`span_isShort_eq_top_gridLevelForms`](27-span_isShort_eq_top_gridLevelForms.md) | lemma | 785–811 | — | — | ⬜ | *not described yet* |
 | 28 | [`exists_span_short_lifts_eq_top`](28-exists_span_short_lifts_eq_top.md) | lemma | 814–846 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DiagonalTurns.lean](../DiagonalTurns.lean/README.md) · [FirstPath.lean](../FirstPath.lean/README.md) · [LastPath.lean](../LastPath.lean/README.md) · [FirstFactors.lean](../../../OneLift/ComparisonOperator/FirstFactors.lean/README.md)
+**Uses files:** [`src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`](../DiagonalTurns.lean/README.md) · [`src/New/Determinant/AuxiliaryForms/FirstPath.lean`](../FirstPath.lean/README.md) · [`src/New/Determinant/AuxiliaryForms/LastPath.lean`](../LastPath.lean/README.md) · [`src/New/OneLift/ComparisonOperator/FirstFactors.lean`](../../../OneLift/ComparisonOperator/FirstFactors.lean/README.md)
 
-**Used by files:** [LongForms.lean](../../Twist/LongForms.lean/README.md)
+**Used by files:** [`src/New/Determinant/Twist/LongForms.lean`](../../Twist/LongForms.lean/README.md)
 <!-- /frag:index -->

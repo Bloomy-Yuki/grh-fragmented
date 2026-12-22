@@ -41,25 +41,25 @@ content_hash: 62f15ccfce19
 - [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`toCrysPoints`](../../Crystalline/ComparisonMap.lean/31-toCrysPoints.md#frag-033f9d65) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`frobPowHom`](../../CrystallineFrobenius.lean/13-frobPowHom.md#frag-0ff74cc5) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`toPdReduction`](../../Crystalline/ComparisonMap.lean/07-toPdReduction.md#frag-e83e7412) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`testToPdReduction`](../../Crystalline/ComparisonMap.lean/08-testToPdReduction.md#frag-1ea87536) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`lineEnvelope.point`](../../Crystalline/ComparisonMap.lean/18-lineEnvelope.point.md#frag-7f146d80) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`compatibleRootsAreLines_crysTest`](../../Crystalline/ComparisonMap.lean/21-compatibleRootsAreLines_crysTest.md#frag-e023efc6) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`HasFlatBaseChange.pdReduction_reprBy`](../../Crystalline/ComparisonMap.lean/26-HasFlatBaseChange.pdReduction_reprBy.md#frag-eb8cba08) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`hasFlatBaseChange_freeAb_pdReduction_of_isCharting`](../../Crystalline/ComparisonMap.lean/27-hasFlatBaseChange_freeAb_pdReduction_of_isCharting.md#frag-f4e7fada) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`crysComparison`](../../Crystalline/ComparisonMap.lean/30-crysComparison.md#frag-bd159d8b) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`toCrysPoints`](../../Crystalline/ComparisonMap.lean/31-toCrysPoints.md#frag-033f9d65) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`span_range_crysComparison_pull_eq_top`](../../Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-28192f31) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`crysClasses`](../../CrystallineFrobenius.lean/12-teichReduction-and-2-more.md#frag-51209797) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`HasFlatBaseChange.pdReduction_reprBy`](../../Crystalline/ComparisonMap.lean/26-HasFlatBaseChange.pdReduction_reprBy.md#frag-6b108506) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`compatibleRootsAreLines_crysTest`](../../Crystalline/ComparisonMap.lean/21-compatibleRootsAreLines_crysTest.md#frag-7a83fcef) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`lineEnvelope.point`](../../Crystalline/ComparisonMap.lean/18-lineEnvelope.point.md#frag-7f146d80) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`crysComparison`](../../Crystalline/ComparisonMap.lean/30-crysComparison.md#frag-bd159d8b) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`frobPowHom`](../../CrystallineFrobenius.lean/13-frobPowHom.md#frag-0ff74cc5) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`map_J_tensorAction_eq_pull`](../../CrystallineFrobenius.lean/16-map_J_tensorAction_eq_pull.md#frag-d7f2a486) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`toPdReduction`](../../Crystalline/ComparisonMap.lean/07-toPdReduction.md#frag-e83e7412) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`hasFlatBaseChange_freeAb_pdReduction_of_isCharting`](../../Crystalline/ComparisonMap.lean/27-hasFlatBaseChange_freeAb_pdReduction_of_isCharting.md#frag-ee699542) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-9cd689ae"></a>
 ## 1 · `pdReduction` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cc7b1687df55 noted=cc7b1687df55 -->

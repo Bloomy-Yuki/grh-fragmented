@@ -42,15 +42,15 @@ content_hash: ac65d777fab8
 - [`dualOperator_monomial`](24-leviGeneric_map_eval-and-2-more.md#frag-0b715fa1)
 
 **Used by:**
-- [`dualOperator_mulVec_single_mem_smul`](44-dualOperator_mulVec_single_mem_smul.md#frag-2c50d8ba)
 - [`range_dualOperator_monomial_le`](43-range_dualOperator_monomial_le.md#frag-6678ef11)
+- [`dualOperator_mulVec_single_mem_smul`](44-dualOperator_mulVec_single_mem_smul.md#frag-2c50d8ba)
 <!-- /frag:links -->
 
 <a id="frag-b0a7086c"></a>
 ## 1 · `dualOperator_monomial_mulVec_single_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=14199ffba5af noted=14199ffba5af -->

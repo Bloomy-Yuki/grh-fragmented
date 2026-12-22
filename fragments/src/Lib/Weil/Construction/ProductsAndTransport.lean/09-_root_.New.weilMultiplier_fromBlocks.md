@@ -48,8 +48,8 @@ content_hash: 310e71a89bf9
 - [`glMultiplier_fromBlocks`](../FiniteMultiplier.lean/46-glMultiplier_fromBlocks.md#frag-603307c5) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
-- [`weilMultiplier_conj_levi`](../../MixedModel/ThetaInvariance.lean/09-weilMultiplier_conj_levi.md#frag-2781fa84) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`omega_boxProd`](10-omega_boxProd.md#frag-63a5506f)
+- [`weilMultiplier_conj_levi`](../../MixedModel/ThetaInvariance.lean/09-weilMultiplier_conj_levi.md#frag-2781fa84) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 <!-- /frag:links -->
 
 <a id="frag-106166f0"></a>

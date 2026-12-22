@@ -50,10 +50,10 @@ content_hash: e6132cfe41df
 - [`tiedSetting`](../Count.lean/10-tiedSetting.md#frag-798b5c1b) · `src/New/Congruences/Selmer/Count.lean`
 
 **Used by:**
-- [`mirrorForm_conj_γ_right`](21-mirrorForm_conj_-_right.md#frag-16886565)
-- [`mirrorForm_conj_γ_left`](20-mirrorForm_conj_-_left.md#frag-c0201310)
-- [`mem_conjDualHom_of_apply_eq`](24-mem_conjDualHom_of_apply_eq.md#frag-def3904a)
 - [`eq_zero_of_mem_dualSelmer_of_forall_sahGroup`](16-eq_zero_of_mem_dualSelmer_of_forall_sahGroup.md#frag-f5bcfca1)
+- [`mirrorForm_conj_γ_left`](20-mirrorForm_conj_-_left.md#frag-c0201310)
+- [`mirrorForm_conj_γ_right`](21-mirrorForm_conj_-_right.md#frag-16886565)
+- [`mem_conjDualHom_of_apply_eq`](24-mem_conjDualHom_of_apply_eq.md#frag-def3904a)
 <!-- /frag:links -->
 
 <a id="frag-88e9a838"></a>

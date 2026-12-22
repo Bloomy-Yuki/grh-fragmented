@@ -44,20 +44,20 @@ content_hash: 1ea29e5570af
 - [`Shape.besselFrame`, `Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`coe_topEichler`, `topEichler_mem_floorGroup`](19-coe_topEichler-and-1-more.md#frag-24ebf359)
+- [`gram_topEichlerMatrix`](17-gram_topEichlerMatrix.md#frag-f79e527f)
 - [`topEichler`](18-topEichler.md#frag-365e0f57)
-- [`IntegralPlace.topEichler_mem_unitaryLevel_one`](../../../../New/Spanning/Frames/StandardLevel.lean/16-IntegralPlace.topEichler_mem_unitaryLevel_one.md#frag-39bd0604) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`continuousAt_topEichler`](22-continuousAt_topEichler.md#frag-92124f13)
-- [`topEichler_single`, `measurable_topEichler`](21-topEichler_single-and-1-more.md#frag-9f030e6e)
-- [`gram_topEichlerMatrix`](17-gram_topEichlerMatrix.md#frag-bbd06b1a)
+- [`coe_topEichler`, `topEichler_mem_floorGroup`](19-coe_topEichler-and-1-more.md#frag-24ebf359)
 - [`orbitPoint_topEichler`](20-orbitPoint_topEichler.md#frag-dfcdf1f7)
+- [`topEichler_single`, `measurable_topEichler`](21-topEichler_single-and-1-more.md#frag-9f030e6e)
+- [`continuousAt_topEichler`](22-continuousAt_topEichler.md#frag-92124f13)
+- [`IntegralPlace.topEichler_mem_unitaryLevel_one`](../../../../New/Spanning/Frames/StandardLevel.lean/16-IntegralPlace.topEichler_mem_unitaryLevel_one.md#frag-39bd0604) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-92845f0b"></a>
 ## 1 · `topEichlerMatrix` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c8c234a4e40d noted=c8c234a4e40d -->

@@ -41,10 +41,10 @@ content_hash: 2e718945440b
 - [`gram_inv_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-9e132d70) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`instance : (volume (α`](../GramPolar.lean/02-instance-volume.md#frag-4d50a2d5) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`instance : (volume (α`](33-instance-volume.md#frag-7b474883)
-- [`isForm_neg_iff_and_integral_neg`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/03-isForm_neg_iff_and_integral_neg.md#frag-825d4a38) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`instance : (volume (α`](../GramPolar.lean/02-instance-volume.md#frag-4d50a2d5) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`DiscreteSeries.measurePreserving_frameEquiv`](../../../Weil/Periods/Grading.lean/49-continuous_dsCoeffInFrame-and-2-more.md#frag-f0358ab3) · `src/Lib/Weil/Periods/Grading.lean`
+- [`isForm_neg_iff_and_integral_neg`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/03-isForm_neg_iff_and_integral_neg.md#frag-825d4a38) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 <!-- /frag:links -->
 
 <a id="frag-929ee95d"></a>

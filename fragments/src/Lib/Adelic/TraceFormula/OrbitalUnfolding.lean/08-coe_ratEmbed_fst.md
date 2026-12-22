@@ -51,7 +51,7 @@ content_hash: 0b5cbd5875b0
 ## 1 · `coe_ratEmbed_fst` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bd92398c1986 noted=bd92398c1986 -->

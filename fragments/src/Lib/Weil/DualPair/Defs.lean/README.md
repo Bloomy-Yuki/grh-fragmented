@@ -48,7 +48,7 @@
 | 36 | [`hom_point_inv_mul_kronecker`](36-hom_point_inv_mul_kronecker.md) | lemma | 758–782 | — | — | ⬜ | *not described yet* |
 | 37 | [`instance : Invertible V.J`](37-instance-Invertible-V.J.md) | instance | 785–794 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [NamedData.lean](../../MixedModel/NamedData.lean/README.md)
+**Uses files:** [`src/Lib/Weil/MixedModel/NamedData.lean`](../../MixedModel/NamedData.lean/README.md)
 
-**Used by files:** [SplitTameCharacters.lean](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/README.md) · [BlockEmbeddings.lean](../../../General/LinearAlgebra/BlockEmbeddings.lean/README.md) · [ThetaJets.lean](../../Construction/ThetaJets.lean/README.md) · [ShortIsotropicVectors.lean](../ShortIsotropicVectors.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/README.md) · [`src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`](../../../General/LinearAlgebra/BlockEmbeddings.lean/README.md) · [`src/Lib/Weil/Construction/ThetaJets.lean`](../../Construction/ThetaJets.lean/README.md) · [`src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`](../ShortIsotropicVectors.lean/README.md)
 <!-- /frag:index -->

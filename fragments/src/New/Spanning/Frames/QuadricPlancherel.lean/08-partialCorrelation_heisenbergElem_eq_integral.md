@@ -55,8 +55,8 @@ content_hash: 609d1fd31c2f
 - [`simpleRootSum_conj_heisenbergElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/23-simpleRootSum_conj_heisenbergElem.md#frag-d116696d) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 
 **Used by:**
-- [`parseval_heisenbergMeasure_le`](11-parseval_heisenbergMeasure_le.md#frag-0a897108)
 - [`partialCorrelation_weylRatio_heisenbergElem`](10-partialCorrelation_weylRatio_heisenbergElem.md#frag-5c619285)
+- [`parseval_heisenbergMeasure_le`](11-parseval_heisenbergMeasure_le.md#frag-0a897108)
 <!-- /frag:links -->
 
 <a id="frag-edb1914b"></a>

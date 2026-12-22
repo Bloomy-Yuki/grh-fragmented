@@ -40,22 +40,22 @@ content_hash: 01a30d816916
 - [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058) · `src/New/UpperBound/Objects/Columns.lean`
 
 **Used by:**
-- [`isAdmissibleCombination_sum_ungluedVacuum`](18-isAdmissibleCombination_sum_ungluedVacuum.md#frag-0cef5b2e)
-- [`IsChainDatum.exists_isWeakChainDatum_compositeLift_eq`](22-IsChainDatum.exists_isWeakChainDatum_compositeLift_eq.md#frag-2d55b6f4)
-- [`card_gluingClasses_le`](13-card_gluingClasses_le.md#frag-6d4b4ce2)
-- [`gluedVacuum_eq_sum_translates`](16-gluedVacuum_eq_sum_translates.md#frag-79e93b83)
-- [`gluingTuple_two_mul_add_one`](11-gluingTuple_two_mul_add_one.md#frag-81cc7ba2)
 - [`gluingTuple`](09-gluingTuple.md#frag-9d4b03a5)
 - [`gluingTuple_two_mul`](10-gluingTuple_two_mul.md#frag-b1a2cd01)
+- [`gluingTuple_two_mul_add_one`](11-gluingTuple_two_mul_add_one.md#frag-81cc7ba2)
 - [`gluingTuple_mem_supportedTranslations`](12-gluingTuple_mem_supportedTranslations.md#frag-c293feee)
+- [`card_gluingClasses_le`](13-card_gluingClasses_le.md#frag-7c36fde9)
+- [`gluedVacuum_eq_sum_translates`](16-gluedVacuum_eq_sum_translates.md#frag-79e93b83)
+- [`isAdmissibleCombination_sum_ungluedVacuum`](18-isAdmissibleCombination_sum_ungluedVacuum.md#frag-935cb310)
 - [`IsChainDatum.gluedTensor_eq_sum_translates`](21-IsChainDatum.gluedTensor_eq_sum_translates.md#frag-e2ae0f59)
+- [`IsChainDatum.exists_isWeakChainDatum_compositeLift_eq`](22-IsChainDatum.exists_isWeakChainDatum_compositeLift_eq.md#frag-2d55b6f4)
 <!-- /frag:links -->
 
 <a id="frag-6c58808c"></a>
 ## 1 · `GluingClasses` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=44ae0b54ddbf noted=44ae0b54ddbf -->

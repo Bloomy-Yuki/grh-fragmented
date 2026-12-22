@@ -42,8 +42,8 @@ content_hash: a55f62b1506c
 - [`periodFactor`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-78421937) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 
 **Used by:**
-- [`exists_short_isTightFrame_coprime`](39-exists_short_isTightFrame_coprime.md#frag-96e7b82c)
 - [`exists_hasUnitLinearForm`](29-exists_hasUnitLinearForm.md#frag-9b9a64fa)
+- [`exists_short_isTightFrame_coprime`](39-exists_short_isTightFrame_coprime.md#frag-96e7b82c)
 - [`exists_isTightFrame`](40-exists_isTightFrame.md#frag-dfb3bd4e)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: a55f62b1506c
 ## 1 · `HasUnitLinearForm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b5e82a792f45 noted=b5e82a792f45 -->

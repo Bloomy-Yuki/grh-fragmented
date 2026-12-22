@@ -50,7 +50,7 @@ content_hash: e67b74d2cf8f
 ## 1 · `ellAdicCohom.map_galoisAction` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ae496811635d noted=ae496811635d -->

@@ -51,17 +51,17 @@ content_hash: 23ba68902393
 - [`finMultiplier_inv`](../FiniteMultiplier.lean/53-finMultiplier_inv.md#frag-6d855a66) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
-- [`mem_cocycleRadical`](14-mem_cocycleRadical.md#frag-0312fbe1)
 - [`exists_gauss_sum_finProjAction`](08-exists_gauss_sum_finProjAction.md#frag-0e738812)
-- [`_root_.New.finAction`](15-_root_.New.finAction.md#frag-b0d5146c)
 - [`finProjAction_cocycle_eq_one_of_mem`](09-finProjAction_cocycle_eq_one_of_mem.md#frag-b5652be7)
+- [`mem_cocycleRadical`](14-mem_cocycleRadical.md#frag-0312fbe1)
+- [`_root_.New.finAction`](15-_root_.New.finAction.md#frag-b0d5146c)
 <!-- /frag:links -->
 
 <a id="frag-e6d35339"></a>
 ## 1 · `finProjAction` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ba4cbb6e8353 noted=ba4cbb6e8353 -->

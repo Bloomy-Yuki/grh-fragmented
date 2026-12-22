@@ -40,7 +40,7 @@
 | 28 | [`IsJointHarmonic.exists_eq_smul_of_row_weight`](28-IsJointHarmonic.exists_eq_smul_of_row_weight.md) | theorem | 673–690 | — | — | ⬜ | *not described yet* |
 | 29 | [`IsJointHarmonic.exists_eq_smul_of_column_weight`](29-IsJointHarmonic.exists_eq_smul_of_column_weight.md) | theorem | 693–714 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FockDualPair.lean](../FockDualPair.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Theta/FockDualPair.lean`](../FockDualPair.lean/README.md)
 
-**Used by files:** [LocalCorrespondence.lean](../LocalCorrespondence.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`](../LocalCorrespondence.lean/README.md)
 <!-- /frag:index -->

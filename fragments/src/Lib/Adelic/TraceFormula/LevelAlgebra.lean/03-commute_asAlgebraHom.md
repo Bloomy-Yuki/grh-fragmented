@@ -38,17 +38,17 @@ content_hash: ce539e4d6fcf
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`commute_asAlgebraHom_mapDomain_trivialOn`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/03-commute_asAlgebraHom_mapDomain_trivialOn.md#frag-2840e25e) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
-- [`commute_heckeAlgebra_principalRep`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/30-commute_heckeAlgebra_principalRep.md#frag-748f5230) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 - [`commute_offRep_localRep`, `commute_localRep_offRep`](../LevelCut.lean/05-apply_eq_offRep_localRep-and-2-more.md#frag-7b7e25b4) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 - [`commute_offAction_localAction`](../LevelCut.lean/13-commute_offAction_localAction.md#frag-8b4e6116) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`commute_asAlgebraHom_mapDomain_trivialOn`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/03-commute_asAlgebraHom_mapDomain_trivialOn.md#frag-2840e25e) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
+- [`commute_heckeAlgebra_principalRep`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/30-commute_heckeAlgebra_principalRep.md#frag-748f5230) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-fff725fa"></a>
 ## 1 · `commute_asAlgebraHom` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=66a2f5a6c6f3 noted=66a2f5a6c6f3 -->

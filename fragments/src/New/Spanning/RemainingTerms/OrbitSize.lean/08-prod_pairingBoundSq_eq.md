@@ -52,7 +52,7 @@ content_hash: ec815134324c
 ## 1 · `prod_pairingBoundSq_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8cf1f048da54 noted=8cf1f048da54 -->

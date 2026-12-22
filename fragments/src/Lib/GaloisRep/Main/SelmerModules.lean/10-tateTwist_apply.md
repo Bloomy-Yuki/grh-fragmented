@@ -47,7 +47,7 @@ content_hash: bbd3026c4c49
 ## 1 · `tateTwist_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=626529ea72fd noted=626529ea72fd -->

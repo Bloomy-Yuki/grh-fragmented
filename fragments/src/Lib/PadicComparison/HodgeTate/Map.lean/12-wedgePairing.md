@@ -42,16 +42,16 @@ content_hash: f5907e8e1164
 - [`exteriorAlg`](../../../Cohomology/Hodge/Site.lean/11-exteriorAlg.md#frag-65548870) · `src/Lib/Cohomology/Hodge/Site.lean`
 
 **Used by:**
+- [`HodgeTatePair.tensorContractionCocycle_comp_wedgePairing`](26-HodgeTatePair.tensorContractionCocycle_comp_wedgePairing.md#frag-d9258207)
 - [`HodgeTatePair.contractionPow_cup`](27-HodgeTatePair.contractionPow_cup.md#frag-4ccf511c)
 - [`hodgeTateMap_cup`](28-hodgeTateMap_cup.md#frag-b79007e3)
-- [`HodgeTatePair.tensorContractionCocycle_comp_wedgePairing`](26-HodgeTatePair.tensorContractionCocycle_comp_wedgePairing.md#frag-d9258207)
 <!-- /frag:links -->
 
 <a id="frag-ff73f22f"></a>
 ## 1 · `wedgePairing` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b6480983ba1c noted=b6480983ba1c -->

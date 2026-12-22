@@ -48,7 +48,7 @@ content_hash: d75e48be2462
 ## 1 · `instance (hπ : IsSplitSquarefree P (N : E) π) (hκ : IsScali…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=56a090fd7b80 noted=56a090fd7b80 -->

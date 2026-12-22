@@ -40,12 +40,12 @@ content_hash: 55fd6a1cfc98
 - [`le_ker_iff_factors`](05-le_ker_iff_factors.md#frag-2f79f7ad)
 
 **Used by:**
-- [`New.Variety.isProperOver_pointsToBase`](08-New.Variety.isProperOver_pointsToBase.md#frag-0962a7cb)
 - [`IsCoordsWithUnit.exists_descend_of_injective`](../../../Cohomology/PointClass/NoetherNormalization.lean/28-IsCoordsWithUnit.exists_descend_of_injective.md#frag-0b7a2a28) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`New.Variety.isProperOver_pointsToBase`](08-New.Variety.isProperOver_pointsToBase.md#frag-0962a7cb)
+- [`exists_isAdditive_comp_eq_of_isIsogeny`](../../../Shimura/AbelianScheme/IsogenyFlatness.lean/04-exists_isAdditive_comp_eq_of_isIsogeny.md#frag-d6cbfa1f) · `src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean`
 - [`New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero`](../../../Shimura/AbelianScheme/TangentCoordinates.lean/24-New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero.md#frag-72293031) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 - [`ker_factors_of_points`](../../../Shimura/CongruenceRelation/KernelReduction.lean/04-ker_factors_of_points.md#frag-775c9f25) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 - [`vanishesAlong_of_map_pow_card_eq_zero`](../../../Shimura/CongruenceRelation/KernelReduction.lean/21-vanishesAlong_of_map_pow_card_eq_zero.md#frag-b267aa4b) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`exists_isAdditive_comp_eq_of_isIsogeny`](../../../Shimura/AbelianScheme/IsogenyFlatness.lean/04-exists_isAdditive_comp_eq_of_isIsogeny.md#frag-d6cbfa1f) · `src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean`
 <!-- /frag:links -->
 
 <a id="frag-b80f40df"></a>

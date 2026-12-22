@@ -48,9 +48,9 @@ content_hash: 37cf0958b2d5
 - [`cyclotomicChar_eq_of_equivariant`](../../../ClassField/Places/DecompositionCyclotomic.lean/18-cyclotomicChar_eq_of_equivariant.md#frag-5f8518ea) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 
 **Used by:**
+- [`exists_inertia_smul_add_ofZMod`](23-exists_inertia_smul_add_ofZMod.md#frag-e7656f3f)
 - [`exists_inertia_cyclotomicPowDirichlet_eq`](../ReciprocityComponentBounds.lean/07-exists_inertia_cyclotomicPowDirichlet_eq.md#frag-a8ccd2c2) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`exists_isUnit_cyclotomicChar_pow_sub_one`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/02-exists_isUnit_cyclotomicChar_pow_sub_one.md#frag-b641933b) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`exists_inertia_smul_add_ofZMod`](23-exists_inertia_smul_add_ofZMod.md#frag-e7656f3f)
 <!-- /frag:links -->
 
 <a id="frag-fb0f3f73"></a>

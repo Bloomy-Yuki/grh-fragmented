@@ -54,9 +54,9 @@ content_hash: 05093cd2ff54
 - [`ratMap_mul_toAdele`](../../MixedModel/ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-49ec1d2e) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 
 **Used by:**
-- [`thetaTerm_mul_ratEmbed_mul`](../../Periods/DescentVanishing.lean/13-thetaTerm_mul_ratEmbed_mul-and-1-more.md#frag-cd022f65) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`lineSum_smul`](../../../SiegelWeil/Tower/ConstantTerm.lean/34-lineSum_smul.md#frag-d8658c69) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`exists_tsum_thetaTerm_le`](05-exists_tsum_thetaTerm_le.md#frag-d8d3db80)
+- [`thetaTerm_mul_ratEmbed_mul`](../../Periods/DescentVanishing.lean/13-thetaTerm_mul_ratEmbed_mul-and-1-more.md#frag-cd022f65) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 <!-- /frag:links -->
 
 <a id="frag-d9b4831b"></a>

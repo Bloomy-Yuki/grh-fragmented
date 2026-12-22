@@ -41,11 +41,11 @@ content_hash: 83304a8c15a0
 - [`mem_decompGroup_iff`](../GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-86babc71) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`New.exists_local_root_near_one`](../../LocalDuality/KummerFiniteness.lean/03-New.exists_local_root_near_one.md#frag-0e05330a) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
-- [`apply_sqrt_eq_self_of_mem_pow`](../../../GaloisRep/Main/QuadraticStep.lean/07-apply_sqrt_eq_self_of_mem_pow.md#frag-1e642fc7) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 - [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-7144f842) · `src/Lib/ClassField/Local/InvariantMap.lean`
-- [`Cohomology.exists_val_eq_pow_index`](../LocalFields.lean/08-Cohomology.exists_val_eq_pow_index.md#frag-b0bcfd60) · `src/Lib/ClassField/Places/LocalFields.lean`
+- [`New.exists_local_root_near_one`](../../LocalDuality/KummerFiniteness.lean/03-New.exists_local_root_near_one.md#frag-0e05330a) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
 - [`smul_eq_self_of_mem_decompGroup_of_mem_closure`](../DecompositionCompletion.lean/11-smul_eq_self_of_mem_decompGroup_of_mem_closure.md#frag-f9930a52) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`Cohomology.exists_val_eq_pow_index`](../LocalFields.lean/08-Cohomology.exists_val_eq_pow_index.md#frag-b0bcfd60) · `src/Lib/ClassField/Places/LocalFields.lean`
+- [`apply_sqrt_eq_self_of_mem_pow`](../../../GaloisRep/Main/QuadraticStep.lean/07-apply_sqrt_eq_self_of_mem_pow.md#frag-1e642fc7) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 <!-- /frag:links -->
 
 <a id="frag-967bacc6"></a>

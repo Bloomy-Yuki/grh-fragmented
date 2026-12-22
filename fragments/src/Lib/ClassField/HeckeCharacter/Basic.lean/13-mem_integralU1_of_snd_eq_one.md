@@ -50,7 +50,7 @@ content_hash: 2b8dea8a27ea
 ## 1 · `mem_integralU1_of_snd_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=919d9fcefb7e noted=919d9fcefb7e -->

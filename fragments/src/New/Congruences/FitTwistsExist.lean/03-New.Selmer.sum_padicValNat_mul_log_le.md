@@ -39,11 +39,11 @@ content_hash: e69c4ac9e4e0
 
 **Used by:**
 - [`New.Selmer.sum_defectBound_mul_log_le`](06-New.Selmer.sum_defectBound_mul_log_le.md#frag-0df53041)
-- [`New.Selmer.isNegligible_padicValNat_card_stdClasses`](11-New.Selmer.isNegligible_padicValNat_card_stdClasses.md#frag-17dd85b2)
-- [`New.Selmer.isNegligible_denominatorError`](10-New.Selmer.isNegligible_denominatorError.md#frag-5c961a3b)
-- [`New.Selmer.isNegligible_twistError`](09-New.Selmer.isNegligible_twistError.md#frag-729b4206)
-- [`New.Selmer.sum_clearingBound_add_padicValNat_le`](12-New.Selmer.sum_clearingBound_add_padicValNat_le.md#frag-7e295cb0)
 - [`New.Selmer.isNegligible_padicValNat_oddClassBound`](08-New.Selmer.isNegligible_padicValNat_oddClassBound.md#frag-a0fdceed)
+- [`New.Selmer.isNegligible_twistError`](09-New.Selmer.isNegligible_twistError.md#frag-729b4206)
+- [`New.Selmer.isNegligible_denominatorError`](10-New.Selmer.isNegligible_denominatorError.md#frag-5c961a3b)
+- [`New.Selmer.isNegligible_padicValNat_card_stdClasses`](11-New.Selmer.isNegligible_padicValNat_card_stdClasses.md#frag-17dd85b2)
+- [`New.Selmer.sum_clearingBound_add_padicValNat_le`](12-New.Selmer.sum_clearingBound_add_padicValNat_le.md#frag-7e295cb0)
 <!-- /frag:links -->
 
 <a id="frag-173afcd0"></a>

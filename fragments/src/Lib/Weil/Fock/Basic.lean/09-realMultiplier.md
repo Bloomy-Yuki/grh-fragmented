@@ -39,41 +39,41 @@ content_hash: ec4fe0bf2d42
 - [`principalMinor`](../../../General/LinearAlgebra/HermitianMatrices.lean/05-principalMinor.md#frag-0640c3e0) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`realMultiplier_mul_integral_eq_one`](20-realMultiplier_mul_integral_eq_one.md#frag-03a1846b)
-- [`isUnitaryRep_detTwist`](../OscillatorPair.lean/17-isUnitaryRep_detTwist.md#frag-1037e3a7) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`norm_realMultiplier_le`](10-norm_realMultiplier_le.md#frag-2224b536)
 - [`exists_integrable_fockMoment_coneIntegrand_le`](../../../SiegelWeil/Tower/RealConeIntegral.lean/09-exists_integrable_fockMoment_coneIntegrand_le.md#frag-445aa353) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
-- [`realMultiplier_ne_zero`](../OscillatorPair.lean/05-realMultiplier_ne_zero.md#frag-481dd81e) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`_root_.New.exists_norm_pairWeil_mul_real_le`](../../DualPair/ThetaLiftConvergence.lean/07-_root_.New.exists_norm_pairWeil_mul_real_le.md#frag-4866052a) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
-- [`instance : Invertible (complexLinearPart u)`](../OscillatorPair.lean/06-instance-Invertible-complexLinearPart-u.md#frag-4d1830f7) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`det_fromBlocks_mul_fromBlocks_eq_realMultiplier_mul`](19-det_fromBlocks_mul_fromBlocks_eq_realMultiplier_mul.md#frag-5c128f0c)
-- [`realWeil_vacVector_apply_zero`](../PolynomialVectors.lean/03-realWeil_vacVector_apply_zero.md#frag-5cb636d3) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
-- [`realWeil_piTensor`](39-realWeil_piTensor.md#frag-5cb639ae)
 - [`weilMultiplier`](../../Construction/AdelicRepresentation.lean/06-weilMultiplier-and-3-more.md#frag-60659bd4) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`norm_realWeil_le`](../OscillatorPair.lean/16-norm_realWeil_le.md#frag-6f8b307b) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`realWeil_eq_integral`](../WeightedNorms.lean/19-realWeil_eq_integral.md#frag-839d8e20) · `src/Lib/Weil/Fock/WeightedNorms.lean`
-- [`_root_.New.weilMultiplier_fromBlocks`](../../Construction/ProductsAndTransport.lean/09-_root_.New.weilMultiplier_fromBlocks.md#frag-8501958b) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
-- [`fockMoment_realWeil_le`](../WeightedNorms.lean/20-fockMoment_realWeil_le.md#frag-86354491) · `src/Lib/Weil/Fock/WeightedNorms.lean`
-- [`det_complexLinearPart`](../OscillatorPair.lean/04-det_complexLinearPart.md#frag-8a9b355f) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`exists_hyperbolic_levi_multiplier_nonneg`](../../MixedModel/ThetaInvariance.lean/04-exists_hyperbolic_levi_multiplier_nonneg.md#frag-97c3fdec) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`weilMultiplier_mul_of_mem_maxCompact`](../../DualPair/WeilAction.lean/25-weilMultiplier_mul_of_mem_maxCompact.md#frag-9ab6db03) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`adelicAction`](../../Construction/AdelicRepresentation.lean/09-adelicAction.md#frag-9c3e95d9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`_root_.New.weilMultiplier_fromBlocks`](../../Construction/ProductsAndTransport.lean/09-_root_.New.weilMultiplier_fromBlocks.md#frag-8501958b) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`omega_integrated`](../../Construction/VacuumProjections.lean/15-omega_integrated.md#frag-a081f1ce) · `src/Lib/Weil/Construction/VacuumProjections.lean`
-- [`realPairWeil_polyVector`](../../DualPair/WeilAction.lean/29-realPairWeil_polyVector.md#frag-a0e2d909) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`Fock.realMultiplier_of_mem_blockDiagAlg`](../../DualPair/WeilAction.lean/22-Fock.realMultiplier_of_mem_blockDiagAlg.md#frag-a4e04552) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`realMultiplier_blockU`](38-realMultiplier_blockU.md#frag-aeb5129f)
-- [`realAction`](21-realAction.md#frag-c33e927c)
-- [`Fock.realWeil_polyVector_of_mem_blockDiagAlg`](../../DualPair/WeilAction.lean/27-Fock.realWeil_polyVector_of_mem_blockDiagAlg.md#frag-c615c253) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`projOn_omega`](../../Construction/VacuumProjections.lean/39-projOn_omega.md#frag-e4ce8864) · `src/Lib/Weil/Construction/VacuumProjections.lean`
-- [`New.Fock.norm_fockInner_realHeisenbergOp_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/03-New.Fock.norm_fockInner_realHeisenbergOp_le.md#frag-f73a6a1a) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 - [`conj_weilMultiplier_of_eq_neg`](../../DualPair/FiniteAction.lean/22-conj_weilMultiplier_of_eq_neg.md#frag-fcec474a) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`_root_.New.exists_norm_pairWeil_mul_real_le`](../../DualPair/ThetaLiftConvergence.lean/07-_root_.New.exists_norm_pairWeil_mul_real_le.md#frag-4866052a) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`Fock.realMultiplier_of_mem_blockDiagAlg`](../../DualPair/WeilAction.lean/22-Fock.realMultiplier_of_mem_blockDiagAlg.md#frag-a4e04552) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`weilMultiplier_mul_of_mem_maxCompact`](../../DualPair/WeilAction.lean/25-weilMultiplier_mul_of_mem_maxCompact.md#frag-9ab6db03) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`Fock.realWeil_polyVector_of_mem_blockDiagAlg`](../../DualPair/WeilAction.lean/27-Fock.realWeil_polyVector_of_mem_blockDiagAlg.md#frag-c615c253) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`realPairWeil_polyVector`](../../DualPair/WeilAction.lean/29-realPairWeil_polyVector.md#frag-a0e2d909) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`norm_realMultiplier_le`](10-norm_realMultiplier_le.md#frag-2224b536)
+- [`det_fromBlocks_mul_fromBlocks_eq_realMultiplier_mul`](19-det_fromBlocks_mul_fromBlocks_eq_realMultiplier_mul.md#frag-8a1a43a7)
+- [`realMultiplier_mul_integral_eq_one`](20-realMultiplier_mul_integral_eq_one.md#frag-03a1846b)
+- [`realAction`](21-realAction.md#frag-c33e927c)
+- [`realMultiplier_blockU`](38-realMultiplier_blockU.md#frag-aeb5129f)
+- [`realWeil_piTensor`](39-realWeil_piTensor.md#frag-5cb639ae)
+- [`det_complexLinearPart`](../OscillatorPair.lean/04-det_complexLinearPart.md#frag-c7870eca) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`realMultiplier_ne_zero`](../OscillatorPair.lean/05-realMultiplier_ne_zero.md#frag-481dd81e) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`instance : Invertible (complexLinearPart u)`](../OscillatorPair.lean/06-instance-Invertible-complexLinearPart-u.md#frag-4d1830f7) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`norm_realWeil_le`](../OscillatorPair.lean/16-norm_realWeil_le.md#frag-6f8b307b) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`isUnitaryRep_detTwist`](../OscillatorPair.lean/17-isUnitaryRep_detTwist.md#frag-1037e3a7) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`realWeil_vacVector_apply_zero`](../PolynomialVectors.lean/03-realWeil_vacVector_apply_zero.md#frag-5cb636d3) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
+- [`realWeil_eq_integral`](../WeightedNorms.lean/19-realWeil_eq_integral.md#frag-839d8e20) · `src/Lib/Weil/Fock/WeightedNorms.lean`
+- [`fockMoment_realWeil_le`](../WeightedNorms.lean/20-fockMoment_realWeil_le.md#frag-86354491) · `src/Lib/Weil/Fock/WeightedNorms.lean`
+- [`exists_hyperbolic_levi_multiplier_nonneg`](../../MixedModel/ThetaInvariance.lean/04-exists_hyperbolic_levi_multiplier_nonneg.md#frag-97c3fdec) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`New.Fock.norm_fockInner_realHeisenbergOp_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/03-New.Fock.norm_fockInner_realHeisenbergOp_le.md#frag-f73a6a1a) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-908ff84c"></a>
 ## 1 · `realMultiplier` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d63406d47ede noted=d63406d47ede -->

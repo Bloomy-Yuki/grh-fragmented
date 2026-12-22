@@ -42,15 +42,15 @@ content_hash: f2c0dd982c2a
 
 **Used by:**
 - [`encard_image_frameImage_le`](../Packing.lean/15-encard_image_frameImage_le.md#frag-077dcc6d) · `src/New/Spanning/Unfolding/Packing.lean`
-- [`termsOver.eq_and_mem_classUnipotent₀`](36-termsOver.eq_and_mem_classUnipotent0.md#frag-75b01dc3)
 - [`termsOver.inv_mul_mem_reducedImage`](35-termsOver.inv_mul_mem_reducedImage.md#frag-81047343)
+- [`termsOver.eq_and_mem_classUnipotent₀`](36-termsOver.eq_and_mem_classUnipotent0.md#frag-75b01dc3)
 <!-- /frag:links -->
 
 <a id="frag-7e36d545"></a>
 ## 1 · `frameImage_inv_mul_eq_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cc26175a17b9 noted=cc26175a17b9 -->

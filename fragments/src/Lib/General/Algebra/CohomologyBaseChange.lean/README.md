@@ -31,7 +31,7 @@
 | 19 | [`pointMap_algBaseChange_unit_bijective`](19-pointMap_algBaseChange_unit_bijective.md) | lemma | 304–316 | — | — | ⬜ | *not described yet* |
 | 20 | [`New.Variety.powers_le_comap_powers`](20-New.Variety.powers_le_comap_powers.md) | lemma | 319–331 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [BijectiveComparisons.lean](../../../Cohomology/Etale/BijectiveComparisons.lean/README.md) · [TestCategory.lean](../../../PadicComparison/Descent/TestCategory.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Etale/BijectiveComparisons.lean`](../../../Cohomology/Etale/BijectiveComparisons.lean/README.md) · [`src/Lib/PadicComparison/Descent/TestCategory.lean`](../../../PadicComparison/Descent/TestCategory.lean/README.md)
 
-**Used by files:** [TorsionTheories.lean](../../../Cohomology/TorsionTheories.lean/README.md) · [Completion.lean](../../../PadicComparison/Completion.lean/README.md) · [TestCovers.lean](../../../PadicComparison/Descent/TestCovers.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/TorsionTheories.lean`](../../../Cohomology/TorsionTheories.lean/README.md) · [`src/Lib/PadicComparison/Completion.lean`](../../../PadicComparison/Completion.lean/README.md) · [`src/Lib/PadicComparison/Descent/TestCovers.lean`](../../../PadicComparison/Descent/TestCovers.lean/README.md)
 <!-- /frag:index -->

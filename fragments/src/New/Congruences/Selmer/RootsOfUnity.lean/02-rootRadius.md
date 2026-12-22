@@ -40,16 +40,16 @@ content_hash: 8e267af00dc6
 **Used by:**
 - [`rootRadius_injOn`](03-totient_pow_pos-and-4-more.md#frag-38e951f2)
 - [`eventually_rootRadius_le`](04-eventually_rootRadius_le.md#frag-3aa3c6a2)
-- [`exists_lt_mul_sum_radiusExponents`](07-exists_lt_mul_sum_radiusExponents.md#frag-65a260f5)
 - [`radiusExponents`](05-radiusExponents.md#frag-dd42d7fb)
 - [`mem_radiusExponents`](06-mem_radiusExponents.md#frag-f738255e)
+- [`exists_lt_mul_sum_radiusExponents`](07-exists_lt_mul_sum_radiusExponents.md#frag-65a260f5)
 <!-- /frag:links -->
 
 <a id="frag-d01ec6fc"></a>
 ## 1 · `rootRadius` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3f48d827af89 noted=3f48d827af89 -->

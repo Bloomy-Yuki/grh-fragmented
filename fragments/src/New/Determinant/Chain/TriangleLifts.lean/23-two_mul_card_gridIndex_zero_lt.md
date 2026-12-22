@@ -50,7 +50,7 @@ content_hash: 634d747121d7
 ## 1 · `two_mul_card_gridIndex_zero_lt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=92b0bfd245a3 noted=92b0bfd245a3 -->

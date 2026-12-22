@@ -43,18 +43,18 @@ content_hash: 6de0ed5b5113
 - [`tilt`](../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
-- [`PadicTest.isLine_compatibleRoots`](31-PadicTest.isLine_compatibleRoots.md#frag-014d5e1c)
-- [`PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq`](29-PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq.md#frag-4f74f7d5)
+- [`PadicTest.tiltMap_baseOfHom_apply`](26-PadicTest.tiltMap_baseOfHom_apply.md#frag-ef71b607)
 - [`PadicTest.baseOfHom_eq_of_forall_algebraMap`](27-PadicTest.baseOfHom_eq_of_forall_algebraMap.md#frag-a812cacf)
 - [`PadicTest.untilt_map_eq_mul_of_forall`](28-PadicTest.untilt_map_eq_mul_of_forall.md#frag-b09e2568)
-- [`PadicTest.tiltMap_baseOfHom_apply`](26-PadicTest.tiltMap_baseOfHom_apply.md#frag-ef71b607)
+- [`PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq`](29-PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq.md#frag-f03d8a78)
+- [`PadicTest.isLine_compatibleRoots`](31-PadicTest.isLine_compatibleRoots.md#frag-014d5e1c)
 <!-- /frag:links -->
 
 <a id="frag-8ac6436f"></a>
 ## 1 · `PadicTest.baseOfHom` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d09b51261274 noted=d09b51261274 -->

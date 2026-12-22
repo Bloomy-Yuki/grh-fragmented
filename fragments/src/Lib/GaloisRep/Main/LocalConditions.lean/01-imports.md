@@ -38,15 +38,16 @@ content_hash: 783a8d1b00f4
 **Depends on:**
 - [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/GaloisRep/Main/Defs.lean`](../Defs.lean/README.md)
+- [`src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/README.md)
+- [`src/Lib/PadicHodge/Crystalline/Regularity.lean`](../../../PadicHodge/Crystalline/Regularity.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-d5513b28"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fa2dc8287e31 noted=fa2dc8287e31 -->
@@ -59,10 +60,7 @@ import Lib.PadicHodge.Crystalline.Regularity
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-92e52d6b"></a>

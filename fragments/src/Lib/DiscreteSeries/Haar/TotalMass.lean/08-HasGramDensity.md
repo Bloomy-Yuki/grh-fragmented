@@ -48,7 +48,7 @@ content_hash: 52127fa6b93d
 ## 1 · `HasGramDensity` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=204f6fd07d0b noted=204f6fd07d0b -->

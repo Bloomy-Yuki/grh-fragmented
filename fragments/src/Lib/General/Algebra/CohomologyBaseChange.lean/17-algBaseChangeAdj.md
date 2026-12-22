@@ -40,18 +40,18 @@ content_hash: b5496348e2e8
 - [`restrictAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
+- [`baseChangeTranspose`](18-baseChangeTranspose.md#frag-ec4a531a)
 - [`pointMap_algBaseChange_unit_bijective`](19-pointMap_algBaseChange_unit_bijective.md#frag-370203ee)
 - [`hasCrysComparison_of_witt`](../../../PadicComparison/Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`crysBaseChangeAdj`](../../../PadicComparison/Crystalline/ComparisonMap.lean/33-crysBaseChangeAdj.md#frag-7017ef5f) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`homTiltIso`](../../../PadicComparison/Descent/TestCovers.lean/14-homTiltIso.md#frag-9befbe34) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
-- [`baseChangeTranspose`](18-baseChangeTranspose.md#frag-ec4a531a)
 <!-- /frag:links -->
 
 <a id="frag-37d628f5"></a>
 ## 1 · `algBaseChangeAdj` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4aaf435dbc41 noted=4aaf435dbc41 -->

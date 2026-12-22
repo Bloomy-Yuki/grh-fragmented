@@ -55,7 +55,7 @@ content_hash: 834f8dca43ad
 ## 1 · `mem_reductionKerInfConj_of_mem_inertiaGroup` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c5c4c4386e8f noted=c5c4c4386e8f -->

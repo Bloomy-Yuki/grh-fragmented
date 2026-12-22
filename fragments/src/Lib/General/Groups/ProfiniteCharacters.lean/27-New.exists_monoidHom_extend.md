@@ -40,10 +40,10 @@ content_hash: 61b2e6cb8233
 
 **Used by:**
 - [`New.nonempty_splittingChar`](../../../ClassField/Global/CMSplittingCharacters.lean/29-New.nonempty_splittingChar.md#frag-92d077a7) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
-- [`exists_hasWeight_of_prod_eq_one`](../../../ClassField/HeckeCharacter/Basic.lean/36-exists_hasWeight_of_prod_eq_one.md#frag-b90d9a7d) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
-- [`New.exists_character_of_eigenvalues`](../../../GaloisRep/Main/AttachedRepresentations.lean/15-New.exists_character_of_eigenvalues.md#frag-c4aab556) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`exists_nsmul_eq_zero_abelianLift_artinMap_eq_of_apply_principalIdele_eq_one`](../../../ClassField/Grunwald.lean/03-exists_nsmul_eq_zero_abelianLift_artinMap_eq_of_apply_princi.md#frag-e9cbc88f) · `src/Lib/ClassField/Grunwald.lean`
+- [`exists_hasWeight_of_prod_eq_one`](../../../ClassField/HeckeCharacter/Basic.lean/36-exists_hasWeight_of_prod_eq_one.md#frag-b90d9a7d) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`exists_mem_tameChars`](../../../ClassField/HeckeCharacter/Basic.lean/38-exists_mem_tameChars.md#frag-f2a4f57e) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`New.exists_character_of_eigenvalues`](../../../GaloisRep/Main/AttachedRepresentations.lean/15-New.exists_character_of_eigenvalues.md#frag-c4aab556) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 <!-- /frag:links -->
 
 <a id="frag-0e3d4ff0"></a>

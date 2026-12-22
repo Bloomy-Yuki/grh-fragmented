@@ -48,7 +48,7 @@ content_hash: e38f28eedf12
 ## 1 · `prod_pow_diagramWeight_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=86238a21b5b5 noted=86238a21b5b5 -->

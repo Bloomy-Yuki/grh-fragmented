@@ -38,21 +38,21 @@ content_hash: 439cd51a8275
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`semiconjBy_radicalHom_sub`](../../../Adelic/TraceFormula/CoprimeFactors.lean/10-semiconjBy_radicalHom_sub.md#frag-2d1676ad) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`semiconjBy_radicalHom_aeval_sub`](10-semiconjBy_radicalHom_aeval_sub.md#frag-3fe3dabc)
-- [`semiconjBy_one_add_aeval_sub`](08-semiconjBy_one_add_aeval_sub.md#frag-49261d9b)
-- [`mul_mem_upperBlocks_right`, `mul_eq_zero_of_mem_upperBlocks`, `mul_mem_upperBlocks_left`, `mem_upperBlocks_iff`, `mul_mul_one_sub_mem_upperBlocks`](03-mem_upperBlocks_iff-and-4-more.md#frag-4cc4631b)
-- [`coe_radicalHom_of_mem`](05-coe_radicalHom-and-3-more.md#frag-50b7962a)
-- [`radicalHom_mul_mul_sub_mem_upperBlocks`](09-radicalHom_mul_mul_sub_mem_upperBlocks.md#frag-635e1637)
-- [`aeval_sub_aeval_mem_upperBlocks`](06-aeval_sub_aeval_mem_upperBlocks.md#frag-decdae60)
 - [`mem_range_radicalHom`](../../../Adelic/TraceFormula/CoprimeFactors.lean/03-mem_blockDiagonalGroup-and-1-more.md#frag-f367d8f1) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`semiconjBy_radicalHom_sub`](../../../Adelic/TraceFormula/CoprimeFactors.lean/10-semiconjBy_radicalHom_sub.md#frag-2d1676ad) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`mem_upperBlocks_iff`, `mul_mul_one_sub_mem_upperBlocks`, `mul_eq_zero_of_mem_upperBlocks`, `mul_mem_upperBlocks_left`, `mul_mem_upperBlocks_right`](03-mem_upperBlocks_iff-and-4-more.md#frag-9a605b3c)
+- [`coe_radicalHom_of_mem`](05-coe_radicalHom-and-3-more.md#frag-50b7962a)
+- [`aeval_sub_aeval_mem_upperBlocks`](06-aeval_sub_aeval_mem_upperBlocks.md#frag-decdae60)
+- [`semiconjBy_one_add_aeval_sub`](08-semiconjBy_one_add_aeval_sub.md#frag-49261d9b)
+- [`radicalHom_mul_mul_sub_mem_upperBlocks`](09-radicalHom_mul_mul_sub_mem_upperBlocks.md#frag-635e1637)
+- [`semiconjBy_radicalHom_aeval_sub`](10-semiconjBy_radicalHom_aeval_sub.md#frag-3fe3dabc)
 <!-- /frag:links -->
 
 <a id="frag-d407af38"></a>
 ## 1 · `upperBlocks` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4b4dd9659a3f noted=4b4dd9659a3f -->

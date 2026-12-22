@@ -54,7 +54,7 @@ content_hash: 09b2c47ecde4
 ## 1 · `IsVacuumScale` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=46d61f11216c noted=46d61f11216c -->

@@ -43,15 +43,15 @@ content_hash: 79493e30bd4c
 **Used by:**
 - [`exists_lt_mul_sum_radiusExponents`](07-exists_lt_mul_sum_radiusExponents.md#frag-65a260f5)
 - [`sum_rootRadius_filter_le_min`](12-sum_rootRadius_filter_le_min.md#frag-749da2ea)
-- [`exists_ellVal_eval_update_le_add`](23-exists_ellVal_eval_update_le_add.md#frag-7e3d5bb4)
 - [`exists_rootOfUnity_eval_le_gaussVal_add`](19-exists_rootOfUnity_eval_le_gaussVal_add.md#frag-8977668f)
+- [`exists_ellVal_eval_update_le_add`](23-exists_ellVal_eval_update_le_add.md#frag-7e3d5bb4)
 <!-- /frag:links -->
 
 <a id="frag-f738255e"></a>
 ## 1 · `mem_radiusExponents` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=20466bdb429e noted=20466bdb429e -->

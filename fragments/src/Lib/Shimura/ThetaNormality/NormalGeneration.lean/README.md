@@ -32,7 +32,7 @@
 | 20 | [`finrank_reduction_eq`](20-finrank_reduction_eq.md) | lemma | 588–668 | — | — | ⬜ | *not described yet* |
 | 21 | [`thetaNorm_lt_iff_coords`](21-thetaNorm_lt_iff_coords.md) | lemma | 671–748 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TorsionSizes.lean](../../GoodReduction/TorsionSizes.lean/README.md)
+**Uses files:** [`src/Lib/Shimura/GoodReduction/TorsionSizes.lean`](../../GoodReduction/TorsionSizes.lean/README.md)
 
-**Used by files:** [SerreTheorem.lean](../../../General/Geometry/SerreTheorem.lean/README.md) · [ArcExtension.lean](../../ArcExtension.lean/README.md) · [PELThetaTori.lean](../../ThetaModuli/PELThetaTori.lean/README.md)
+**Used by files:** [`src/Lib/General/Geometry/SerreTheorem.lean`](../../../General/Geometry/SerreTheorem.lean/README.md) · [`src/Lib/Shimura/ArcExtension.lean`](../../ArcExtension.lean/README.md) · [`src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`](../../ThetaModuli/PELThetaTori.lean/README.md)
 <!-- /frag:index -->

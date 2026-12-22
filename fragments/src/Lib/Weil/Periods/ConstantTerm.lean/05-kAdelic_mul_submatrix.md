@@ -46,15 +46,15 @@ content_hash: 65aacc83c620
 
 **Used by:**
 - [`kAdelic_mulVec`](06-kAdelic_mulVec.md#frag-830c3c1b)
-- [`zeroTerm_omega_of_inclMatrix`](08-zeroTerm_omega_of_inclMatrix.md#frag-8362d0f2)
 - [`actsOnFrame_submatrix_ratCoordMatrix`](07-actsOnFrame_submatrix_ratCoordMatrix.md#frag-aaddb0f1)
+- [`zeroTerm_omega_of_inclMatrix`](08-zeroTerm_omega_of_inclMatrix.md#frag-8362d0f2)
 <!-- /frag:links -->
 
 <a id="frag-e6a5eb62"></a>
 ## 1 · `kAdelic_mul_submatrix` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2e26fe613d6b noted=2e26fe613d6b -->

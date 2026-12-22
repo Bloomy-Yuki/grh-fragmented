@@ -43,15 +43,15 @@ content_hash: bbf100063b3d
 - [`toCorner_symm_apply`](11-joinCol_inl-and-7-more.md#frag-0c6ea392)
 
 **Used by:**
-- [`lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram`](../../../../New/Spanning/Bessel/MeanValue.lean/13-lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram.md#frag-53b61b14) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`exists_hasGramDensity`](../TotalMass.lean/12-exists_hasGramDensity.md#frag-5fb29b7c) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
+- [`lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram`](../../../../New/Spanning/Bessel/MeanValue.lean/13-lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram.md#frag-53b61b14) · `src/New/Spanning/Bessel/MeanValue.lean`
 <!-- /frag:links -->
 
 <a id="frag-4e446106"></a>
 ## 1 · `exists_measurePreserving_hermCorner` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d5e18bfff926 noted=d5e18bfff926 -->

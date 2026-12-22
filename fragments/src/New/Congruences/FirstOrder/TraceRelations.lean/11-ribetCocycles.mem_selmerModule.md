@@ -51,8 +51,8 @@ content_hash: d05c9881c846
 - [`Ideal.mk_span_eq_iff_dvd_sub`](../../../../Lib/General/Topology.lean/03-IsCompact.eventually_forall_mem-and-1-more.md#frag-1ace0b11) · `src/Lib/General/Topology.lean`
 
 **Used by:**
-- [`hasTriangleCost_of_isCharacterCocycle`](23-hasTriangleCost_of_isCharacterCocycle.md#frag-bb2d18a5)
 - [`length_ribetCocyclesVanishingOn_le`](22-length_ribetCocyclesVanishingOn_le.md#frag-c90ea378)
+- [`hasTriangleCost_of_isCharacterCocycle`](23-hasTriangleCost_of_isCharacterCocycle.md#frag-bb2d18a5)
 <!-- /frag:links -->
 
 <a id="frag-18fdb69b"></a>

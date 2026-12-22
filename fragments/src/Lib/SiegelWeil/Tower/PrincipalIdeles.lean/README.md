@@ -16,7 +16,7 @@
 | 4 | [`piUnits_val_apply_ne_zero`](04-piUnits_val_apply_ne_zero.md) | lemma | 49–50 | — | — | ⬜ | *not described yet* |
 | 5 | [`integrable_prod_inv_one_add_log_sq`](05-integrable_prod_inv_one_add_log_sq.md) | lemma | 53–101 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [AdditiveCharacter.lean](../../../Adelic/Adeles/AdditiveCharacter.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Adeles/AdditiveCharacter.lean`](../../../Adelic/Adeles/AdditiveCharacter.lean/README.md)
 
-**Used by files:** [ConstantTerm.lean](../ConstantTerm.lean/README.md) · [RealConeIntegral.lean](../RealConeIntegral.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/Tower/ConstantTerm.lean`](../ConstantTerm.lean/README.md) · [`src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`](../RealConeIntegral.lean/README.md)
 <!-- /frag:index -->

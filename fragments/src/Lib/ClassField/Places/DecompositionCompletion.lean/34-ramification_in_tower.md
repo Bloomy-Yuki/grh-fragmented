@@ -54,10 +54,10 @@ content_hash: f750b39a8cda
 - [`ordRat_ofBase`](31-ordRat_ofBase.md#frag-6c99f8f7)
 
 **Used by:**
-- [`New.GaloisRep.exists_isStepOfLocalChar_inert`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/12-New.GaloisRep.exists_isStepOfLocalChar_inert.md#frag-089e5eb7) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
-- [`ramificationIdx_eq_one_of_inertiaGroup_le`](35-ramificationIdx_eq_one_of_inertiaGroup_le.md#frag-56544b5f)
 - [`ncard_above_mul_relIndex_eq_finrank`](../../Global/ArtinMap.lean/03-ncard_above_mul_relIndex_eq_finrank.md#frag-b331339c) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`ramificationIdx_eq_one_of_inertiaGroup_le`](35-ramificationIdx_eq_one_of_inertiaGroup_le.md#frag-56544b5f)
 - [`relIndex_decompGroup_eq`](36-relIndex_decompGroup_eq.md#frag-b73ddc78)
+- [`New.GaloisRep.exists_isStepOfLocalChar_inert`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/12-New.GaloisRep.exists_isStepOfLocalChar_inert.md#frag-089e5eb7) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 <!-- /frag:links -->
 
 <a id="frag-6e679e04"></a>

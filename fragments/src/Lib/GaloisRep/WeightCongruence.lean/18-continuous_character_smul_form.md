@@ -48,7 +48,7 @@ content_hash: 90ea2d43cc9c
 ## 1 · `continuous_character_smul_form` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bf78c781a580 noted=bf78c781a580 -->

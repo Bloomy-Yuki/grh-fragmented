@@ -41,10 +41,10 @@ content_hash: 71bacd48b528
 - [`ne_zero_of_notMem_valuationSubring`](07-ne_zero_of_notMem_valuationSubring.md#frag-bd37b031)
 
 **Used by:**
-- [`placeGraph`](16-placeGraph.md#frag-718cb161)
-- [`mem_finiteValueSubring_iff`](22-mem_finiteValueSubring_iff.md#frag-837b75b9)
 - [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-ab617447)
+- [`placeGraph`](16-placeGraph.md#frag-718cb161)
 - [`placeGraph_unique`](20-placeGraph_unique.md#frag-de07dc2e)
+- [`mem_finiteValueSubring_iff`](22-mem_finiteValueSubring_iff.md#frag-837b75b9)
 <!-- /frag:links -->
 
 <a id="frag-a5759c92"></a>

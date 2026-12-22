@@ -43,19 +43,19 @@ content_hash: 32d1cef6b4f8
 - [`Theory.locallyConstant`](../../../Cohomology/TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8) · `src/Lib/Cohomology/TorsionTheories.lean`
 
 **Used by:**
-- [`finite_and_primitive_comparison`](../../Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-27fb3d60) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`IsFiniteLerayHirsch`](24-IsFiniteLerayHirsch.md#frag-4dd12d51)
-- [`offClosedFibre`](../GoodPairs.lean/10-offClosedFibre-and-1-more.md#frag-61dcf097) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](../../../Cohomology/SmoothBaseChange.lean/04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-6a6e66e1) · `src/Lib/Cohomology/SmoothBaseChange.lean`
-- [`ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb`](../../Primitive/ComparisonTheorem.lean/04-ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb.md#frag-a83d7f14) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 - [`isTestCohomEquiv_baseChangeTransition`](../../../Cohomology/SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-c686dcaa) · `src/Lib/Cohomology/SmoothBaseChange.lean`
+- [`offClosedFibre`](../GoodPairs.lean/10-offClosedFibre-and-1-more.md#frag-61dcf097) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`IsFiniteLerayHirsch`](24-IsFiniteLerayHirsch.md#frag-4dd12d51)
+- [`ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb`](../../Primitive/ComparisonTheorem.lean/04-ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb.md#frag-a83d7f14) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`finite_and_primitive_comparison`](../../Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-27fb3d60) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-f80e9b25"></a>
 ## 1 · `ComparedTheory` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=187f8c7a399e noted=187f8c7a399e -->

@@ -48,15 +48,15 @@ content_hash: 9e055bed2161
 - [`map_pointClass_eq_sum_of_isCoincidenceSet`](../../Hodge/FixedPointFormula.lean/22-exists_isPointSum_singleton-and-2-more.md#frag-451c8502) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 
 **Used by:**
-- [`New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet`](17-New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet.md#frag-9f2d6803)
 - [`New.Variety.map_pointClass_eq_sum_of_injective`](14-New.Variety.map_pointClass_eq_sum_of_injective.md#frag-d0274bd0)
+- [`New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet`](17-New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet.md#frag-9f2d6803)
 <!-- /frag:links -->
 
 <a id="frag-ed5dba6a"></a>
 ## 1 · `New.Variety.map_pointClass_eq_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=648c7da4c21e noted=648c7da4c21e -->

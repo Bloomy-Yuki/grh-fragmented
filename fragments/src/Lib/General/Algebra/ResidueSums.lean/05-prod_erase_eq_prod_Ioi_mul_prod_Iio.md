@@ -47,7 +47,7 @@ content_hash: 116039b83f45
 ## 1 · `prod_erase_eq_prod_Ioi_mul_prod_Iio` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7f12f02dd468 noted=7f12f02dd468 -->

@@ -42,8 +42,8 @@ content_hash: 14ec6ed87139
 - [`IsBoundedMeasurable.integrable_mul_comp`](../../../General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-07bd7ea4) · `src/Lib/General/Measure/IdempotentKernel.lean`
 
 **Used by:**
-- [`integral_unipotentRadical_eq_zero`](../UnipotentRadical.lean/12-integral_unipotentRadical_eq_zero.md#frag-4ca75b3e) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
 - [`Space.petersson_realConv_right`](16-Space.petersson_realConv_right.md#frag-a7d98b80)
+- [`integral_unipotentRadical_eq_zero`](../UnipotentRadical.lean/12-integral_unipotentRadical_eq_zero.md#frag-4ca75b3e) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
 - [`New.Exchange.norm_le_half_of_le_firstMinimum`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/16-New.Exchange.norm_le_half_of_le_firstMinimum.md#frag-e3d4950c) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 14ec6ed87139
 ## 1 · `integral_mul_realConv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8e31fcce2cca noted=8e31fcce2cca -->

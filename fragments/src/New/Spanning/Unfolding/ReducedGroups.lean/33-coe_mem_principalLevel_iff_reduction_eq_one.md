@@ -41,15 +41,15 @@ content_hash: 3c5361ee9a46
 - [`principalLevel`, `reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`disjoint_reducedImage_besselU_besselH`](36-disjoint_reducedImage_besselU_besselH.md#frag-8233a674)
 - [`relIndex_comap_principalLevel`](34-relIndex_comap_principalLevel.md#frag-a4974856)
+- [`disjoint_reducedImage_besselU_besselH`](36-disjoint_reducedImage_besselU_besselH.md#frag-8233a674)
 <!-- /frag:links -->
 
 <a id="frag-08645d6f"></a>
 ## 1 · `coe_mem_principalLevel_iff_reduction_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=231b835ed864 noted=231b835ed864 -->

@@ -46,13 +46,13 @@ content_hash: dc77c2ce8051
 - [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06) · `src/New/UpperBound/Objects/Columns.lean`
 
 **Used by:**
-- [`gaugeLe_compositeLift_at_N`](18-gaugeLe_compositeLift_at_N.md#frag-282f78b6)
-- [`omega_schrodingerOpAtN_directDatum`](16-omega_schrodingerOpAtN_directDatum.md#frag-3c026d10)
-- [`schrodingerOpAtN_directDatum_mem_raises`](17-schrodingerOpAtN_directDatum_mem_raises.md#frag-467cb32f)
 - [`doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain`](15-doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain.md#frag-7ddc9e6f)
-- [`liftLaw_liftAtN`](11-liftLaw_liftAtN.md#frag-2c6119fe)
-- [`liftInPairs_gluedDoubleLiftDatum`](14-liftInPairs_gluedDoubleLiftDatum.md#frag-550698a3)
+- [`omega_schrodingerOpAtN_directDatum`](16-omega_schrodingerOpAtN_directDatum.md#frag-64b97e8c)
+- [`schrodingerOpAtN_directDatum_mem_raises`](17-schrodingerOpAtN_directDatum_mem_raises.md#frag-467cb32f)
+- [`gaugeLe_compositeLift_at_N`](18-gaugeLe_compositeLift_at_N.md#frag-282f78b6)
 - [`liftAtN_apply`](09-liftAtN_apply.md#frag-af240e34)
+- [`liftLaw_liftAtN`](11-liftLaw_liftAtN.md#frag-2c6119fe)
+- [`liftInPairs_gluedDoubleLiftDatum`](14-liftInPairs_gluedDoubleLiftDatum.md#frag-e62560e9)
 <!-- /frag:links -->
 
 <a id="frag-08be8e27"></a>

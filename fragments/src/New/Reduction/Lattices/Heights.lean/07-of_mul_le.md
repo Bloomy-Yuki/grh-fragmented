@@ -42,7 +42,7 @@ $$\alpha+\sum_{l\in T}e_l\le c\ \ (\text{all finite sets of primes }T)\ \Longrig
 - [`HeightLe`](03-HeightLe.md#frag-cc0bcb79)
 
 **Used by:**
-- [`inv_const`, `of_le`](08-of_le-and-1-more.md#frag-170b2aac)
+- [`of_le`, `inv_const`](08-of_le-and-1-more.md#frag-c50658e6)
 <!-- /frag:links -->
 
 <a id="frag-e5804f9c"></a>

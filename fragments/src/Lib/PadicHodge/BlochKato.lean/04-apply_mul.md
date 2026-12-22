@@ -42,11 +42,11 @@ content_hash: 3ef4c863799b
 - [`tensorAction_tensorAction`](../Crystalline/Basic.lean/29-tensorAction_tensorAction-and-1-more.md#frag-83a7d2bd) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`crysCocycles.continuous_comp`](16-crysCocycles.continuous_comp.md#frag-390fa783)
+- [`Period.IsPotentiallyCrystalline.cup_mem_B2_of_jump_pos`](../../ClassField/LocalDuality/CrystallineDuality.lean/29-Period.IsPotentiallyCrystalline.cup_mem_B2_of_jump_pos.md#frag-d44e328e) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`extensionRep`](07-extensionRep.md#frag-41c6e83d)
+- [`crysCocycles.continuous_comp`](16-crysCocycles.continuous_comp.md#frag-390fa783)
 - [`IsPotentiallyCrystalline.comp_mem_Z1`](17-IsPotentiallyCrystalline.comp_mem_Z1.md#frag-5551865d)
 - [`IsMainSummandLike.eventually_exists_selmerDatum`](../../../New/Congruences/Selmer/MainSummands.lean/15-IsMainSummandLike.eventually_exists_selmerDatum.md#frag-c81b418e) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`Period.IsPotentiallyCrystalline.cup_mem_B2_of_jump_pos`](../../ClassField/LocalDuality/CrystallineDuality.lean/29-Period.IsPotentiallyCrystalline.cup_mem_B2_of_jump_pos.md#frag-d44e328e) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 <!-- /frag:links -->
 
 <a id="frag-c6c4e400"></a>

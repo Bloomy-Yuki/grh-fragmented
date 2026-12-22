@@ -61,7 +61,7 @@
 | 49 | [`avatarCompatAt_of_type_eq_zero`](49-avatarCompatAt_of_type_eq_zero.md) | lemma | 1123–1156 | — | — | ⬜ | *not described yet* |
 | 50 | [`AvatarCompatAt.isSphericalAbove_of_unramified`](50-AvatarCompatAt.isSphericalAbove_of_unramified.md) | lemma | 1159–1181 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ExistenceTheorem.lean](../../ClassField/Global/ExistenceTheorem.lean/README.md) · [LocalConditions.lean](../../GaloisRep/Main/LocalConditions.lean/README.md) · [PadicLimitsValuation.lean](../../General/NumberTheory/PadicLimitsValuation.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Global/ExistenceTheorem.lean`](../../ClassField/Global/ExistenceTheorem.lean/README.md) · [`src/Lib/GaloisRep/Main/LocalConditions.lean`](../../GaloisRep/Main/LocalConditions.lean/README.md) · [`src/Lib/General/NumberTheory/PadicLimitsValuation.lean`](../../General/NumberTheory/PadicLimitsValuation.lean/README.md)
 
-**Used by files:** [HeckeBaseChange.lean](../../ClassField/Avatar/HeckeBaseChange.lean/README.md) · [AttachedRepresentations.lean](../../GaloisRep/Main/AttachedRepresentations.lean/README.md) · [CuspidalTypes.lean](../../GaloisRep/Main/CuspidalTypes.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/Avatar/HeckeBaseChange.lean`](../../ClassField/Avatar/HeckeBaseChange.lean/README.md) · [`src/Lib/GaloisRep/Main/AttachedRepresentations.lean`](../../GaloisRep/Main/AttachedRepresentations.lean/README.md) · [`src/Lib/GaloisRep/Main/CuspidalTypes.lean`](../../GaloisRep/Main/CuspidalTypes.lean/README.md)
 <!-- /frag:index -->

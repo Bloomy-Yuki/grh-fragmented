@@ -50,7 +50,7 @@
 | 38 | [`neg`](38-neg.md) | def | 623–633 | — | — | ⬜ | *not described yet* |
 | 39 | [`move`](39-move.md) | def | 636–651 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [WittTheorem.lean](../../Witt/WittTheorem.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Witt/WittTheorem.lean`](../../Witt/WittTheorem.lean/README.md)
 
-**Used by files:** [CongruenceLevels.lean](../CongruenceLevels.lean/README.md) · [PartnerAlgebra.lean](../../../General/LinearAlgebra/PartnerAlgebra.lean/README.md) · [QuadraticRelation.lean](../../../LocalGL/Iwahori/QuadraticRelation.lean/README.md) · [CosetDescent.lean](../../../LocalGL/Shintani/CosetDescent.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Unitary/CongruenceLevels.lean`](../CongruenceLevels.lean/README.md) · [`src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`](../../../General/LinearAlgebra/PartnerAlgebra.lean/README.md) · [`src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`](../../../LocalGL/Iwahori/QuadraticRelation.lean/README.md) · [`src/Lib/LocalGL/Shintani/CosetDescent.lean`](../../../LocalGL/Shintani/CosetDescent.lean/README.md)
 <!-- /frag:index -->

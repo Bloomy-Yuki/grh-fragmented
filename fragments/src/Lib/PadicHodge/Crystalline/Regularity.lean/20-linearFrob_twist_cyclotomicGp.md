@@ -48,8 +48,8 @@ content_hash: 752f65294242
 - [`Bmax.coe_pUnit`](../Basic.lean/33-Bmax.coe_pUnit.md#frag-4ba7108c) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`periodTensorMap_sum_lTensor_eq`](../../Limit/TraceLimit.lean/23-periodTensorMap_sum_lTensor_eq.md#frag-0570ba1e) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul`](../../../ClassField/Avatar/HeckeBaseChange.lean/19-polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-d1ef6d86) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`periodTensorMap_sum_lTensor_eq`](../../Limit/TraceLimit.lean/23-periodTensorMap_sum_lTensor_eq.md#frag-0570ba1e) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-01c3508c"></a>

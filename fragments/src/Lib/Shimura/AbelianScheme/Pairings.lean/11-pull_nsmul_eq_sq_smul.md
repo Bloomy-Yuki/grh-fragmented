@@ -42,8 +42,8 @@ content_hash: 668be1572d15
 - [`Pic.ParallelogramLaw.pairing_nsmul_left`](04-Pic.ParallelogramLaw.pairing_nsmul_left.md#frag-497e59fb)
 
 **Used by:**
-- [`ThetaObject.isIsogeny_smul_id`](../../HeckeTower/Model.lean/31-ThetaObject.isIsogeny_smul_id.md#frag-ac23d9f8) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`exists_hom_of_hasThetaCoords`](../../ArcExtension.lean/21-exists_hom_of_hasThetaCoords.md#frag-d16ddadc) · `src/Lib/Shimura/ArcExtension.lean`
+- [`ThetaObject.isIsogeny_smul_id`](../../HeckeTower/Model.lean/31-ThetaObject.isIsogeny_smul_id.md#frag-ac23d9f8) · `src/Lib/Shimura/HeckeTower/Model.lean`
 <!-- /frag:links -->
 
 <a id="frag-f3f7f19e"></a>

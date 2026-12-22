@@ -50,7 +50,7 @@ content_hash: a81f270d35a6
 ## 1 · `IsResidueDomain.measurableSet_reducedPoints` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7d15823c8041 noted=7d15823c8041 -->

@@ -39,36 +39,36 @@ content_hash: 3636f5cefa3f
 - [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
-- [`swapTransvection`, `moveSign`](20-swapTransvection-and-1-more.md#frag-019a265f)
-- [`mergedCoeff_add`, `mergedCoeff_sub`, `mergedCoeff_shiftCoeff`](39-mergedCoeff_add-and-2-more.md#frag-057a95ea)
-- [`HasBoundedIncrements.frobPower_mul_slope_le`](25-HasBoundedIncrements.frobPower_mul_slope_le.md#frag-0588e2fd)
-- [`HasBoundedIncrements`, `slope`](23-HasBoundedIncrements-and-1-more.md#frag-0a8845a3)
-- [`pow_dvd_coeff_mergedCoeff`](40-pow_dvd_coeff_mergedCoeff.md#frag-22e26f96)
-- [`mergedCoeff`](38-mergedCoeff.md#frag-2eaa0a4b)
-- [`HasBoundedIncrements.aeval_mem_and_sub_mem_iteratedGaussFiltration`](30-HasBoundedIncrements.aeval_mem_and_sub_mem_iteratedGaussFilt.md#frag-30244873)
 - [`varX`, `card`](12-varX-and-9-more.md#frag-3c1281da)
-- [`card_mul_slope`, `HasBoundedIncrements.slope_pos`](24-card_mul_slope-and-1-more.md#frag-4e0c7a64)
-- [`shiftCoeff_aeval_swapTransvection_X`](34-shiftCoeff_aeval_swapTransvection_X.md#frag-57153b74)
-- [`coeff_mergedCoeff_aeval_mainSubst`](42-coeff_mergedCoeff_aeval_mainSubst.md#frag-5de0daea)
 - [`IsFixed.swapVar_merge_eq_self_and_weights_eq_zero`](18-IsFixed.swapVar_merge_eq_self_and_weights_eq_zero.md#frag-6232c6c2)
-- [`FrobeniusCycle.defect_nonpos_of_extreme_term`](44-FrobeniusCycle.defect_nonpos_of_extreme_term.md#frag-6f14dbcc)
-- [`swapTransvection_mem_rootSL`](21-swapTransvection_mem_rootSL.md#frag-7513b5e5)
-- [`HasBoundedIncrements.subst_swapVar_mem_iteratedGaussFiltration`](35-HasBoundedIncrements.subst_swapVar_mem_iteratedGaussFiltrati.md#frag-7d50726c)
-- [`HasBoundedIncrements.weight_zeroOrder_mul_card_le`](43-HasBoundedIncrements.weight_zeroOrder_mul_card_le.md#frag-a5dcf9af)
-- [`eq_of_mapDomain_merge_eq`](41-eq_of_mapDomain_merge_eq.md#frag-aebe4993)
 - [`defectWeight_eq`](19-defectWeight_eq.md#frag-b29e0fa7)
-- [`crossSubst`, `mainSubst`](27-mainSubst-and-2-more.md#frag-bedb1f31)
-- [`HasBoundedIncrements.two_le_card_mul_frobPower_mul_slope`](26-HasBoundedIncrements.two_le_card_mul_frobPower_mul_slope.md#frag-c029d0f2)
-- [`HasBoundedIncrements.shiftCoeff_aeval_mem`](37-HasBoundedIncrements.shiftCoeff_aeval_mem.md#frag-c34a39e4)
+- [`swapTransvection`, `moveSign`](20-swapTransvection-and-1-more.md#frag-019a265f)
+- [`swapTransvection_mem_rootSL`](21-swapTransvection_mem_rootSL.md#frag-7513b5e5)
 - [`polyAction_swapTransvection_X`](22-polyAction_swapTransvection_X.md#frag-ce530536)
+- [`HasBoundedIncrements`, `slope`](23-HasBoundedIncrements-and-1-more.md#frag-0a8845a3)
+- [`card_mul_slope`, `HasBoundedIncrements.slope_pos`](24-card_mul_slope-and-1-more.md#frag-4e0c7a64)
+- [`HasBoundedIncrements.frobPower_mul_slope_le`](25-HasBoundedIncrements.frobPower_mul_slope_le.md#frag-0588e2fd)
+- [`HasBoundedIncrements.two_le_card_mul_frobPower_mul_slope`](26-HasBoundedIncrements.two_le_card_mul_frobPower_mul_slope.md#frag-c029d0f2)
+- [`mainSubst`, `crossSubst`](27-mainSubst-and-2-more.md#frag-c4cd1b75)
+- [`HasBoundedIncrements.aeval_mem_and_sub_mem_iteratedGaussFiltration`](30-HasBoundedIncrements.aeval_mem_and_sub_mem_iteratedGaussFilt.md#frag-30244873)
+- [`shiftCoeff_aeval_swapTransvection_X`](34-shiftCoeff_aeval_swapTransvection_X.md#frag-57153b74)
+- [`HasBoundedIncrements.subst_swapVar_mem_iteratedGaussFiltration`](35-HasBoundedIncrements.subst_swapVar_mem_iteratedGaussFiltrati.md#frag-7d50726c)
 - [`HasBoundedIncrements.add_le_sub_zeroOrder_mul_slope_add_two`](36-HasBoundedIncrements.add_le_sub_zeroOrder_mul_slope_add_two.md#frag-f512cb4b)
+- [`HasBoundedIncrements.shiftCoeff_aeval_mem`](37-HasBoundedIncrements.shiftCoeff_aeval_mem.md#frag-c34a39e4)
+- [`mergedCoeff`](38-mergedCoeff.md#frag-2eaa0a4b)
+- [`mergedCoeff_add`, `mergedCoeff_sub`, `mergedCoeff_shiftCoeff`](39-mergedCoeff_add-and-2-more.md#frag-057a95ea)
+- [`pow_dvd_coeff_mergedCoeff`](40-pow_dvd_coeff_mergedCoeff.md#frag-22e26f96)
+- [`eq_of_mapDomain_merge_eq`](41-eq_of_mapDomain_merge_eq.md#frag-aebe4993)
+- [`coeff_mergedCoeff_aeval_mainSubst`](42-coeff_mergedCoeff_aeval_mainSubst.md#frag-5de0daea)
+- [`HasBoundedIncrements.weight_zeroOrder_mul_card_le`](43-HasBoundedIncrements.weight_zeroOrder_mul_card_le.md#frag-a5dcf9af)
+- [`FrobeniusCycle.defect_nonpos_of_extreme_term`](44-FrobeniusCycle.defect_nonpos_of_extreme_term.md#frag-6f14dbcc)
 <!-- /frag:links -->
 
 <a id="frag-bcf0679e"></a>
 ## 1 · `FrobeniusCycle.RootAt` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=10352ad5ca1e noted=10352ad5ca1e -->

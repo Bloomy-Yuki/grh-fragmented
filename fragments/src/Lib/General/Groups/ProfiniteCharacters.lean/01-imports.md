@@ -35,16 +35,16 @@ content_hash: 0436c47248d4
 <!-- frag:links -->
 **Source:** [`src/Lib/General/Groups/ProfiniteCharacters.lean` L2–52](../../../../../../src/Lib/General/Groups/ProfiniteCharacters.lean#L2-L52) · **File overview:** [ProfiniteCharacters.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/README.md)
+- [`src/Lib/General/Topology.lean`](../../Topology.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-e53805fa"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6a9d45794932 noted=6a9d45794932 -->
@@ -56,10 +56,7 @@ import Lib.General.Topology
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-e0a324c3"></a>

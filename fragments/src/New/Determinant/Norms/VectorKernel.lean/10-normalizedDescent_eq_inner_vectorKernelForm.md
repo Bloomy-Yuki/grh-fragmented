@@ -60,7 +60,7 @@ content_hash: c09363442964
 ## 1 · `normalizedDescent_eq_inner_vectorKernelForm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=86bed1c2f962 noted=86bed1c2f962 -->

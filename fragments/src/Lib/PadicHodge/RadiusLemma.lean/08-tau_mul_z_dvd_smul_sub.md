@@ -58,8 +58,8 @@ content_hash: 009ec75876d2
 - [`theta_z_ne_zero`](../Kisin/Bicommutant.lean/05-theta_z_dvd_p-and-1-more.md#frag-702de7d1) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 
 **Used by:**
-- [`radius_lemma`](20-radius_lemma.md#frag-c8c981a9)
 - [`exists_ainfToBPlus_eq_p_pow_mul_sub_z_mul`](15-exists_ainfToBPlus_eq_p_pow_mul_sub_z_mul.md#frag-fd6f7cf7)
+- [`radius_lemma`](20-radius_lemma.md#frag-c8c981a9)
 <!-- /frag:links -->
 
 <a id="frag-6fed72c8"></a>

@@ -38,12 +38,12 @@ content_hash: 15ceb310741c
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`powerPacking_apply`](13-expand_polyOfCoeffs-and-1-more.md#frag-03c3f66e)
-- [`sum_residueExponent_mem_Icc`](11-sum_residueExponent_mem_Icc.md#frag-381c08d6)
 - [`residueExponent_mod`](10-residueExponent_mod.md#frag-4d338c7f)
-- [`FrobeniusCycle.polyAction_powerPacking`](15-FrobeniusCycle.polyAction_powerPacking.md#frag-6962b26b)
-- [`coeff_powerPacking`](14-coeff_powerPacking.md#frag-8cba7712)
+- [`sum_residueExponent_mem_Icc`](11-sum_residueExponent_mem_Icc.md#frag-dccdc32f)
 - [`powerPacking`](12-powerPacking.md#frag-95e7f266)
+- [`powerPacking_apply`](13-expand_polyOfCoeffs-and-1-more.md#frag-03c3f66e)
+- [`coeff_powerPacking`](14-coeff_powerPacking.md#frag-ac8fd880)
+- [`FrobeniusCycle.polyAction_powerPacking`](15-FrobeniusCycle.polyAction_powerPacking.md#frag-6962b26b)
 - [`FrobeniusCycle.exists_eq_add_of_coeff_polyAction_powerPacking`](16-FrobeniusCycle.exists_eq_add_of_coeff_polyAction_powerPackin.md#frag-cedc44e8)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 15ceb310741c
 ## 1 · `residueExponent` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3d303a58a2f6 noted=3d303a58a2f6 -->

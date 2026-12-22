@@ -42,12 +42,12 @@ content_hash: ad24964d1715
 
 **Used by:**
 - [`map_galOfPlaceInt_eq_pow_iff_eq_frobElem_pow`](38-map_galOfPlaceInt_eq_pow_iff_eq_frobElem_pow.md#frag-14a1dceb)
+- [`smul_eq_iff_exists_frobElem_pow`](40-smul_eq_iff_exists_frobElem_pow.md#frag-e93dd9fc)
 - [`smul_eq_self_iff_exists_frobElem_pow`, `smul_eq_star_iff_exists_frobElem_pow`](41-smul_eq_self_iff_exists_frobElem_pow-and-1-more.md#frag-2793bcb4)
-- [`q_eq_pow_orderOf_frobElem`](42-q_eq_pow_orderOf_frobElem.md#frag-49217068)
-- [`smul_eq_iff_exists_frobElem_pow`](40-smul_eq_iff_exists_frobElem_pow.md#frag-4cce57f0)
+- [`q_eq_pow_orderOf_frobElem`](42-q_eq_pow_orderOf_frobElem.md#frag-dd500353)
 - [`natCast_eq_neg_one_of_star_eq`](52-natCast_eq_neg_one_of_star_eq.md#frag-6fe7f89f)
 - [`frobElem_eq_one`](53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-e569fc09)
-- [`IsIdOrConjWithSign.sign_eq_one_or_neg_one`, `isIdOrConjWithSign_star`, `isIdOrConjWithSign_refl`](32-isIdOrConjWithSign_refl-and-2-more.md#frag-41ae5427)
+- [`isIdOrConjWithSign_refl`, `isIdOrConjWithSign_star`, `IsIdOrConjWithSign.sign_eq_one_or_neg_one`](32-isIdOrConjWithSign_refl-and-2-more.md#frag-dd22275f)
 - [`forall_map_galOfPlaceInt_eq_pow_iff`](35-forall_map_galOfPlaceInt_eq_pow_iff.md#frag-65e6ae71)
 - [`norm_pow_sub_conj_partner_le`](../../FormalGroup/ThetaProducts.lean/07-norm_pow_sub_conj_partner_le.md#frag-c30514cc) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 <!-- /frag:links -->

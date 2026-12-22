@@ -43,21 +43,21 @@ content_hash: ee2526cce0b8
 - [`pointTwist`](19-pointTwist.md#frag-8d4205f5)
 
 **Used by:**
-- [`exists_isLeast_length_selmerAtPoint`](23-exists_isLeast_length_selmerAtPoint.md#frag-18e631fb)
-- [`selmerOnLine`](../Untied.lean/10-selmerOnLine-and-1-more.md#frag-33dd8daa) · `src/New/Congruences/Selmer/Untied.lean`
 - [`BoundsSelmer`](../Line.lean/07-BoundsSelmer-and-1-more.md#frag-4c4055c1) · `src/New/Congruences/Selmer/Line.lean`
-- [`selmerAtPoint_zero`](../Untied.lean/13-selmerAtPoint_zero.md#frag-68d8e465) · `src/New/Congruences/Selmer/Untied.lean`
-- [`exists_matrix_selmerAtPoint_equiv`](22-exists_matrix_selmerAtPoint_equiv.md#frag-6e426f6b)
-- [`exists_sharp_polynomial`](24-exists_sharp_polynomial.md#frag-a91c1a78)
-- [`IsTiedPrimes.frob_sub_one_smul_eq`](../Untied.lean/19-IsTiedPrimes.frob_sub_one_smul_eq.md#frag-c05b0b52) · `src/New/Congruences/Selmer/Untied.lean`
 - [`exists_boundsSelmer_and_eval_dvd`](../Line.lean/13-exists_boundsSelmer_and_eval_dvd.md#frag-e43bd7bd) · `src/New/Congruences/Selmer/Line.lean`
+- [`exists_matrix_selmerAtPoint_equiv`](22-exists_matrix_selmerAtPoint_equiv.md#frag-6e426f6b)
+- [`exists_isLeast_length_selmerAtPoint`](23-exists_isLeast_length_selmerAtPoint.md#frag-18e631fb)
+- [`exists_sharp_polynomial`](24-exists_sharp_polynomial.md#frag-a91c1a78)
+- [`selmerOnLine`](../Untied.lean/10-selmerOnLine-and-1-more.md#frag-33dd8daa) · `src/New/Congruences/Selmer/Untied.lean`
+- [`selmerAtPoint_zero`](../Untied.lean/13-selmerAtPoint_zero.md#frag-68d8e465) · `src/New/Congruences/Selmer/Untied.lean`
+- [`IsTiedPrimes.frob_sub_one_smul_eq`](../Untied.lean/19-IsTiedPrimes.frob_sub_one_smul_eq.md#frag-c05b0b52) · `src/New/Congruences/Selmer/Untied.lean`
 <!-- /frag:links -->
 
 <a id="frag-c29df41b"></a>
 ## 1 · `selmerAtPoint` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1b1b6b3fc4db noted=1b1b6b3fc4db -->

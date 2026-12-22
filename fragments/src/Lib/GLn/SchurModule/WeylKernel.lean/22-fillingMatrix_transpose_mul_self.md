@@ -45,9 +45,9 @@ content_hash: 55a81222cf17
 - [`nablaCombination_transpose_mulVec`, `fillingMatrixOver_mulVec_weylEval`](../TensorModel.lean/14-fillingMatrixOver_mulVec_weylEval-and-2-more.md#frag-709e2391) · `src/Lib/GLn/SchurModule/TensorModel.lean`
 
 **Used by:**
-- [`weylGramOver_eq_transpose_mul`, `weylGram_isSymm`](23-weylGramOver_eq_transpose_mul-and-2-more.md#frag-098b396d)
-- [`exists_tightFrame`](../GramMatrix.lean/20-exists_tightFrame.md#frag-5fbab206) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 - [`exists_isDualIsometry`](../../Dual.lean/15-exists_isDualIsometry.md#frag-f8fed444) · `src/Lib/GLn/Dual.lean`
+- [`exists_tightFrame`](../GramMatrix.lean/20-exists_tightFrame.md#frag-5fbab206) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`weylGramOver_eq_transpose_mul`, `weylGram_isSymm`](23-weylGramOver_eq_transpose_mul-and-2-more.md#frag-098b396d)
 <!-- /frag:links -->
 
 <a id="frag-d5069aa6"></a>

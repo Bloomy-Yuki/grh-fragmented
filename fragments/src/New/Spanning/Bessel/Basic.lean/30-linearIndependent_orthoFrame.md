@@ -48,7 +48,7 @@ content_hash: 6312a36fd070
 ## 1 · `linearIndependent_orthoFrame` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6b9a572a3ad1 noted=6b9a572a3ad1 -->

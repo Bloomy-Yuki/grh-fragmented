@@ -41,17 +41,17 @@ content_hash: d79ee98413fb
 - [`exists_unit_mul_relDifferentGen_real`](19-exists_unit_mul_relDifferentGen_real.md#frag-be4d07ae)
 
 **Used by:**
-- [`star_differentGenPhase_mul_relDifferentGen`, `isUnit_differentGenPhase`, `star_differentGenPhase_mul_self`](21-star_differentGenPhase_mul_self-and-2-more.md#frag-3bca3726)
-- [`norm_Φ_differentGenPhase`](25-norm_-_differentGenPhase.md#frag-5c6b1251)
-- [`deltaE_def`](23-deltaE_def-and-2-more.md#frag-b75eef36)
+- [`star_differentGenPhase_mul_self`, `star_differentGenPhase_mul_relDifferentGen`, `isUnit_differentGenPhase`](21-star_differentGenPhase_mul_self-and-2-more.md#frag-fd493d31)
 - [`deltaE`](22-deltaE.md#frag-d2b0ae4d)
+- [`deltaE_def`](23-deltaE_def-and-2-more.md#frag-b75eef36)
+- [`norm_Φ_differentGenPhase`](25-norm_-_differentGenPhase.md#frag-5c6b1251)
 <!-- /frag:links -->
 
 <a id="frag-3e7ad92c"></a>
 ## 1 · `differentGenPhase` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b05aa645d5ff noted=b05aa645d5ff -->

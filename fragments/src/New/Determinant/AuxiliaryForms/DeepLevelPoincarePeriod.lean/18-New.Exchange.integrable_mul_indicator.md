@@ -49,7 +49,7 @@ content_hash: 2397f110f930
 ## 1 · `New.Exchange.integrable_mul_indicator` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=63ff6d025442 noted=63ff6d025442 -->

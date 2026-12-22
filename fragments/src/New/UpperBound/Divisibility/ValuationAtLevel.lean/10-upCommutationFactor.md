@@ -51,7 +51,7 @@ content_hash: d5e8915ece21
 ## 1 · `upCommutationFactor` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=588711594ac6 noted=588711594ac6 -->

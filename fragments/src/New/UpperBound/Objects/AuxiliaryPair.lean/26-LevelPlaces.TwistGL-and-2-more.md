@@ -43,14 +43,14 @@ content_hash: 49cf87cfbffb
 - [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 
 **Used by:**
-- [`LevelPlaces.reduceAt_twistResidueLift_inr`, `LevelPlaces.reduceAt_twistResidueLift_inl`, `LevelPlaces.reduceFamily_twistResidueLift`](29-LevelPlaces.reduceFamily_twistResidueLift-and-2-more.md#frag-0083243a)
+- [`DescentPair.blockFn_normSq`](../../../Determinant/Norms/AdjointThetaLift.lean/22-DescentPair.blockFn_normSq.md#frag-bbb6a5d5) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`smul_kernelForm_apply`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/05-smul_kernelForm_apply.md#frag-140057c6) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
-- [`LevelPlaces.twistResidue_inr`, `LevelPlaces.twistResidue_inl`](27-LevelPlaces.twistResidue_inl-and-1-more.md#frag-1a3a5834)
+- [`trivialLift_apply`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/06-trivialLift_apply.md#frag-531a9cd7) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`TrivialLiftIndex`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/11-TrivialLiftIndex-and-1-more.md#frag-36251e73) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`New.Data.CriticalPair.normSqAt_trivialLift_le`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/03-New.Data.CriticalPair.normSqAt_trivialLift_le.md#frag-39e1071f) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
-- [`trivialLift_apply`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/06-trivialLift_apply.md#frag-531a9cd7) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`LevelPlaces.twistResidue_inl`, `LevelPlaces.twistResidue_inr`](27-LevelPlaces.twistResidue_inl-and-1-more.md#frag-6075fbe1)
 - [`LevelPlaces.twistResidueLift`](28-LevelPlaces.twistResidueLift.md#frag-84535cc9)
-- [`DescentPair.blockFn_normSq`](../../../Determinant/Norms/AdjointThetaLift.lean/22-DescentPair.blockFn_normSq.md#frag-bbb6a5d5) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`LevelPlaces.reduceFamily_twistResidueLift`, `LevelPlaces.reduceAt_twistResidueLift_inl`, `LevelPlaces.reduceAt_twistResidueLift_inr`](29-LevelPlaces.reduceFamily_twistResidueLift-and-2-more.md#frag-ec40c017)
 <!-- /frag:links -->
 
 <a id="frag-d1d75e3e"></a>

@@ -43,9 +43,9 @@ content_hash: 5e67c3289527
 
 **Used by:**
 - [`subdiagMap`](04-subdiagMap.md#frag-3a3ef8b6)
+- [`reindex_subdiagMap`, `height_subdiagMap`](05-reindex_subdiagMap-and-1-more.md#frag-d65d8c52)
 - [`modKernel_eq_columnLineKernel_mul`](17-modKernel_eq_columnLineKernel_mul.md#frag-61b20a75)
 - [`rowLineKernel_mul_modKernel`](18-rowLineKernel_mul_modKernel.md#frag-64a0f22b)
-- [`height_subdiagMap`, `reindex_subdiagMap`](05-reindex_subdiagMap-and-1-more.md#frag-845528f4)
 <!-- /frag:links -->
 
 <a id="frag-08e2aa11"></a>

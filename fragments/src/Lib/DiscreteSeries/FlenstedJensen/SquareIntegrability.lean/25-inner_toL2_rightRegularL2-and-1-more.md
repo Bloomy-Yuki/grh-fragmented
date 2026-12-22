@@ -47,8 +47,8 @@ content_hash: db620cd0117d
 - [`New.isUnitaryRep_rightRegularL2`](03-New.isUnitaryRep_rightRegularL2.md#frag-22d74342)
 
 **Used by:**
-- [`inner_toL2_dsGenerator_rightRegularL2`](29-inner_toL2_dsGenerator_rightRegularL2.md#frag-37a44107)
 - [`exists_kType_multiplicity`](../../Character/MultiplicityOrbitalIntegral.lean/07-exists_kType_multiplicity.md#frag-7288139f) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`inner_toL2_dsGenerator_rightRegularL2`](29-inner_toL2_dsGenerator_rightRegularL2.md#frag-37a44107)
 - [`isDerivedAction_toL2_and_inner_toL2`](30-isDerivedAction_toL2_and_inner_toL2.md#frag-7c8edde7)
 - [`HCParam.HasLargeGap.norm_sq_eq_formalDegree_mul_integral`](../../../../New/Spanning/Bessel/SchurBound.lean/06-HCParam.HasLargeGap.norm_sq_eq_formalDegree_mul_integral.md#frag-91378ede) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`inner_smear_rightRegularL2_toL2_dsGenerator`](26-inner_smear_rightRegularL2_toL2_dsGenerator.md#frag-9f62f855)

@@ -59,7 +59,7 @@ content_hash: ea54b6a59c6a
 ## 1 · `exists_pairOccursInColumnsAt_top_of_meetsAt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bcf7c3840c0a noted=bcf7c3840c0a -->

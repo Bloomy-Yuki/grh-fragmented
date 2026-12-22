@@ -56,7 +56,7 @@ content_hash: 63db35bb93d8
 ## 1 · `bad_types_rare` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e0dbea4ec9f1 noted=e0dbea4ec9f1 -->

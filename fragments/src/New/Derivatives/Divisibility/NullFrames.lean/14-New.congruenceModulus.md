@@ -40,7 +40,7 @@ content_hash: b59fb13f3769
 - [`New.PairingSide`](08-New.PairingSide-and-3-more.md#frag-5f53f85c)
 
 **Used by:**
-- [`New.norm_rpow_sum_cost_eq_prod_congruenceModulus`](15-New.norm_rpow_sum_cost_eq_prod_congruenceModulus.md#frag-b88b0b6d)
+- [`New.norm_rpow_sum_cost_eq_prod_congruenceModulus`](15-New.norm_rpow_sum_cost_eq_prod_congruenceModulus.md#frag-d41c52bc)
 - [`New.exists_newDirection_dvd`](17-New.exists_newDirection_dvd.md#frag-bb51d22d)
 <!-- /frag:links -->
 
@@ -48,7 +48,7 @@ content_hash: b59fb13f3769
 ## 1 · `New.congruenceModulus` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4e4958a80889 noted=4e4958a80889 -->

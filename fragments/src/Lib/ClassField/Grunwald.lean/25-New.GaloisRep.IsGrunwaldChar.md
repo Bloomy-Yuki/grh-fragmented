@@ -57,7 +57,7 @@ content_hash: ec12b0cecb28
 ## 1 · `New.GaloisRep.IsGrunwaldChar` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=41367d777972 noted=41367d777972 -->

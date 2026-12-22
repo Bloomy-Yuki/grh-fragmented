@@ -41,15 +41,15 @@ content_hash: 96d47d51bf48
 - [`polyAction_single`](../RibetMatrices.lean/03-polyAction_single.md#frag-7d263c7d) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 
 **Used by:**
-- [`exists_traceIdeal_multiplier_eq_sum_det`](09-exists_traceIdeal_multiplier_eq_sum_det.md#frag-7947bde0)
 - [`C_det_linearCombination_mem`](07-C_det_linearCombination_mem.md#frag-7d2736ac)
+- [`exists_traceIdeal_multiplier_eq_sum_det`](09-exists_traceIdeal_multiplier_eq_sum_det.md#frag-7947bde0)
 <!-- /frag:links -->
 
 <a id="frag-2652dd2d"></a>
 ## 1 · `coeff_charpoly_map_polyAction_single` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8a4c06768180 noted=8a4c06768180 -->

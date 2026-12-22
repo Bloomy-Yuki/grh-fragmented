@@ -57,7 +57,7 @@ content_hash: 044dbc7d6fef
 ## 1 · `HodgeTatePair.tensorContractionCocycle_comp_wedgePairing` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e07b944e0f6f noted=e07b944e0f6f -->

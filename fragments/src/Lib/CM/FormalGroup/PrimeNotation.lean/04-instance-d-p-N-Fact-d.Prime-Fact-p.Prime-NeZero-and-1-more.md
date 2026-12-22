@@ -40,24 +40,24 @@ content_hash: 8f936781d2fe
 - [`one_lt_primeNorm`](03-exists_primeNorm_eq_pow-and-2-more.md#frag-825eacda)
 
 **Used by:**
-- [`piPrimeValuation_self`, `half_le_piPrimeValuation`, `piPrimeValuation_pos`, `piPrimeValuation_le_one`, `piPrimeValuation_of_ne`](05-piPrimeValuation_self-and-6-more.md#frag-1022b15d)
-- [`localPrimeSum`](../../../../New/UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-1746dfae) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`one_sub_chiK_pow_div_two`](14-one_sub_chiK_pow_div_two.md#frag-211c57bf)
+- [`piPrimeValuation_self`, `piPrimeValuation_of_ne`, `piPrimeValuation_pos`, `piPrimeValuation_le_one`, `half_le_piPrimeValuation`](05-piPrimeValuation_self-and-6-more.md#frag-1022b15d)
+- [`varpiValuation`](06-varpiValuation.md#frag-cfa63d3a)
+- [`one_sub_chiK_pow_div_two`](14-one_sub_chiK_pow_div_two.md#frag-f80ae371)
 - [`hasSum_gammaPrime`](15-hasSum_gammaPrime.md#frag-24934bb5)
-- [`norm_piPrime_le_rpow`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/04-norm_piPrime_le_rpow.md#frag-37f78154) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`hasSum_div_pow_positivePartnerExponents`](16-hasSum_div_pow_positivePartnerExponents-and-3-more.md#frag-cc40cf1f)
 - [`norm_piPrime`](17-norm_piPrime.md#frag-3a3addb4)
-- [`le_divisibilityBound`](../../../../New/UpperBound/Divisibility/JetExponent.lean/22-le_divisibilityBound.md#frag-46b54f10) · `src/New/UpperBound/Divisibility/JetExponent.lean`
-- [`localPrimeSum_add_le_mul_tsum_partnerTerm_add`](../../../../New/UpperBound/Divisibility/JetExponent.lean/21-localPrimeSum_add_le_mul_tsum_partnerTerm_add.md#frag-46f26dd7) · `src/New/UpperBound/Divisibility/JetExponent.lean`
-- [`mul_tsum_deductionAt`](../../../../New/Derivatives/Divisibility/Count.lean/29-mul_tsum_deductionAt.md#frag-4875c66a) · `src/New/Derivatives/Divisibility/Count.lean`
 - [`norm_piPrime_eq_rpow_pow`](19-norm_piPrime_eq_rpow_pow.md#frag-74688b41)
 - [`norm_piPrimeInt`](21-coe_piPrimeInt-and-1-more.md#frag-8ad32933)
-- [`sub_le_predictedDivisibility`](../../../../New/UpperBound/Divisibility/JetExponent.lean/19-sub_le_predictedDivisibility.md#frag-8f6ab8ca) · `src/New/UpperBound/Divisibility/JetExponent.lean`
-- [`mul_sum_weight_sub_localPrimeSumTotal`](../../../../New/Derivatives/Sharpness/NearPairs.lean/18-mul_sum_weight_sub_localPrimeSumTotal.md#frag-910c07b4) · `src/New/Derivatives/Sharpness/NearPairs.lean`
-- [`mul_sum_deductionTerm_le`](../../../../New/Derivatives/Divisibility/Count.lean/30-mul_sum_deductionTerm_le.md#frag-9938233a) · `src/New/Derivatives/Divisibility/Count.lean`
 - [`predictedDivisibility`](../../../../New/Derivatives/Divisibility/Count.lean/21-predictedDivisibility.md#frag-ad04f1be) · `src/New/Derivatives/Divisibility/Count.lean`
+- [`mul_tsum_deductionAt`](../../../../New/Derivatives/Divisibility/Count.lean/29-mul_tsum_deductionAt.md#frag-4875c66a) · `src/New/Derivatives/Divisibility/Count.lean`
+- [`mul_sum_deductionTerm_le`](../../../../New/Derivatives/Divisibility/Count.lean/30-mul_sum_deductionTerm_le.md#frag-9938233a) · `src/New/Derivatives/Divisibility/Count.lean`
+- [`norm_piPrime_le_rpow`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/04-norm_piPrime_le_rpow.md#frag-37f78154) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 - [`norm_pow_succ_div_mul_piPrimeInt`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/06-norm_pow_succ_div_mul_piPrimeInt.md#frag-c6718151) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`hasSum_div_pow_positivePartnerExponents`](16-hasSum_div_pow_positivePartnerExponents-and-3-more.md#frag-cc40cf1f)
-- [`varpiValuation`](06-varpiValuation.md#frag-cfa63d3a)
+- [`mul_sum_weight_sub_localPrimeSumTotal`](../../../../New/Derivatives/Sharpness/NearPairs.lean/18-mul_sum_weight_sub_localPrimeSumTotal.md#frag-edc2e9f8) · `src/New/Derivatives/Sharpness/NearPairs.lean`
+- [`sub_le_predictedDivisibility`](../../../../New/UpperBound/Divisibility/JetExponent.lean/19-sub_le_predictedDivisibility.md#frag-8f6ab8ca) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`localPrimeSum_add_le_mul_tsum_partnerTerm_add`](../../../../New/UpperBound/Divisibility/JetExponent.lean/21-localPrimeSum_add_le_mul_tsum_partnerTerm_add.md#frag-b46a55e1) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`le_divisibilityBound`](../../../../New/UpperBound/Divisibility/JetExponent.lean/22-le_divisibilityBound.md#frag-bb811147) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`localPrimeSum`](../../../../New/UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-1746dfae) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-2e6d1b08"></a>

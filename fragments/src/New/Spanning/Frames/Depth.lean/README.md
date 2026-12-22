@@ -45,7 +45,7 @@
 | 33 | [`exists_unit_mem_stableProducts_of_isHead`](33-exists_unit_mem_stableProducts_of_isHead.md) | lemma | 908–947 | — | — | ⬜ | *not described yet* |
 | 34 | [`hasMatrixSize_sub_one_of_stableProducts`](34-hasMatrixSize_sub_one_of_stableProducts.md) | lemma | 950–985 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [QuadricPlancherel.lean](../QuadricPlancherel.lean/README.md)
+**Uses files:** [`src/New/Spanning/Frames/QuadricPlancherel.lean`](../QuadricPlancherel.lean/README.md)
 
-**Used by files:** [Densities.lean](../Densities.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/Densities.lean`](../Densities.lean/README.md)
 <!-- /frag:index -->

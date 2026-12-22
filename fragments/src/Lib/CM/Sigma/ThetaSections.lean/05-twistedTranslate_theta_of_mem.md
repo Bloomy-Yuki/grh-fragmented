@@ -42,18 +42,18 @@ content_hash: 02da699c1a5f
 - [`theta_mem`](03-theta_mem-and-3-more.md#frag-9c34ae63)
 
 **Used by:**
-- [`twistedTranslate_comp_mem`](49-twistedTranslate_comp_mem.md#frag-47847633)
-- [`twistedTranslate_theta_eq_neg_iff`](08-twistedTranslate_theta_eq_neg_iff.md#frag-b15031f7)
-- [`multiplier_mul_of_isIsogeny`](32-multiplier_mul_of_isIsogeny.md#frag-b8596ab2)
 - [`norm_squarePair_add_of_mem`](../../Integrality/TorsionValues.lean/19-norm_squarePair_add_of_mem.md#frag-ca6f1d15) · `src/Lib/CM/Integrality/TorsionValues.lean`
+- [`twistedTranslate_theta_eq_neg_iff`](08-twistedTranslate_theta_eq_neg_iff.md#frag-b15031f7)
 - [`exists_int_twistedTranslate_theta_eq_neg_one_zpow`](31-exists_int_twistedTranslate_theta_eq_neg_one_zpow.md#frag-d80f3c92)
+- [`multiplier_mul_of_isIsogeny`](32-multiplier_mul_of_isIsogeny.md#frag-b8596ab2)
+- [`twistedTranslate_comp_mem`](49-twistedTranslate_comp_mem.md#frag-47847633)
 <!-- /frag:links -->
 
 <a id="frag-eec136b7"></a>
 ## 1 · `twistedTranslate_theta_of_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4ab8d36064e2 noted=4ab8d36064e2 -->

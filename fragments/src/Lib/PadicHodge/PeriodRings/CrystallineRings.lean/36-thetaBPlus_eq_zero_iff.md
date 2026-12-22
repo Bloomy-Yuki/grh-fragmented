@@ -44,8 +44,8 @@ content_hash: 56d46b07c569
 - [`theta_xi`](../Ainf.lean/45-theta_xi.md#frag-cc567be4) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`New.Period.xi_pow_dvd_of_algebraMap_BPlus_dvd`](52-New.Period.xi_pow_dvd_of_algebraMap_BPlus_dvd.md#frag-2ba3b563)
 - [`thetaBdR_eq_zero_iff`](43-thetaBdR_eq_zero_iff.md#frag-f61f720f)
+- [`New.Period.xi_pow_dvd_of_algebraMap_BPlus_dvd`](52-New.Period.xi_pow_dvd_of_algebraMap_BPlus_dvd.md#frag-2ba3b563)
 - [`actBdRPlus`](../DeRhamPeriods.lean/13-actBdRPlus.md#frag-f7113195) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 <!-- /frag:links -->
 

@@ -44,11 +44,11 @@ content_hash: f9f0ccdbb10b
 - [`upperBlocks`](02-upperBlocks.md#frag-d407af38)
 
 **Used by:**
-- [`aeval_sub_aeval_mem_upperBlocks`](06-aeval_sub_aeval_mem_upperBlocks.md#frag-44dc97cc)
-- [`coe_radicalHom_of_mem`](05-coe_radicalHom-and-3-more.md#frag-50b7962a)
-- [`radicalHom_mul_mul_sub_mem_upperBlocks`](09-radicalHom_mul_mul_sub_mem_upperBlocks.md#frag-6baae3ab)
-- [`semiconjBy_one_add_aeval_sub`](08-semiconjBy_one_add_aeval_sub.md#frag-7c90661e)
 - [`radicalHom`](04-radicalHom.md#frag-c2332a7e)
+- [`coe_radicalHom_of_mem`](05-coe_radicalHom-and-3-more.md#frag-50b7962a)
+- [`aeval_sub_aeval_mem_upperBlocks`](06-aeval_sub_aeval_mem_upperBlocks.md#frag-44dc97cc)
+- [`semiconjBy_one_add_aeval_sub`](08-semiconjBy_one_add_aeval_sub.md#frag-7c90661e)
+- [`radicalHom_mul_mul_sub_mem_upperBlocks`](09-radicalHom_mul_mul_sub_mem_upperBlocks.md#frag-6baae3ab)
 - [`mem_range_radicalHom`](../../../Adelic/TraceFormula/CoprimeFactors.lean/03-mem_blockDiagonalGroup-and-1-more.md#frag-f367d8f1) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
 - [`radicalHom_sub_eq`](../../../Adelic/TraceFormula/CoprimeFactors.lean/11-radicalHom_sub_eq.md#frag-874452a2) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
 - [`isConj_mul_self_of_mem_range_radicalHom`](../../../Adelic/TraceFormula/CoprimeFactors.lean/16-isConj_mul_self_of_mem_range_radicalHom.md#frag-c7fd428f) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`

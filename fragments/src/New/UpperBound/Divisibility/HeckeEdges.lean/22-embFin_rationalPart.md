@@ -47,15 +47,15 @@ content_hash: 363951fe243c
 - [`edgeStep`](13-edgeStep.md#frag-f27a749a)
 
 **Used by:**
-- [`eq_of_origin_eq_of_mem_parahoric`](25-eq_of_origin_eq_of_mem_parahoric.md#frag-2055b69b)
 - [`localGL_rationalPart_mem_localIntGL`](24-localGL_rationalPart_mem_localIntGL.md#frag-c028d4db)
+- [`eq_of_origin_eq_of_mem_parahoric`](25-eq_of_origin_eq_of_mem_parahoric.md#frag-2055b69b)
 <!-- /frag:links -->
 
 <a id="frag-933a6b36"></a>
 ## 1 · `embFin_rationalPart` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=acbff0c1bacf noted=acbff0c1bacf -->

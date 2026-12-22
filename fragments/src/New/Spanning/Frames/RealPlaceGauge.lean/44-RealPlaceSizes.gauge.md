@@ -54,18 +54,18 @@ content_hash: 2cab9f366240
 
 **Used by:**
 - [`RealPlaceSizes.mem_gauge_ofSize_iff`, `RealPlaceSizes.norm_leadingMinor_le_of_isNear`](45-RealPlaceSizes.mem_gauge_ofSize_iff-and-1-more.md#frag-1d350abd)
-- [`RealPlaceSizes.lengthAt_le_of_lengthLeAt`](54-RealPlaceSizes.lengthAt_le_of_lengthLeAt.md#frag-2400da0a)
 - [`RealPlaceSizes.lengthLeAt_of_lengthAt_le`](53-RealPlaceSizes.lengthLeAt_of_lengthAt_le.md#frag-6a83d563)
+- [`RealPlaceSizes.lengthAt_le_of_lengthLeAt`](54-RealPlaceSizes.lengthAt_le_of_lengthLeAt.md#frag-2400da0a)
 - [`floorMassLe`](../RealShells.lean/16-floorMassLe.md#frag-72755e0e) · `src/New/Spanning/Frames/RealShells.lean`
-- [`formConst_mul_lintegral_le`](../RealShells.lean/20-formConst_mul_lintegral_le.md#frag-c766e231) · `src/New/Spanning/Frames/RealShells.lean`
 - [`isShell_dyadicShell`](../RealShells.lean/19-isShell_dyadicShell.md#frag-db3204ba) · `src/New/Spanning/Frames/RealShells.lean`
+- [`formConst_mul_lintegral_le`](../RealShells.lean/20-formConst_mul_lintegral_le.md#frag-c766e231) · `src/New/Spanning/Frames/RealShells.lean`
 <!-- /frag:links -->
 
 <a id="frag-05586070"></a>
 ## 1 · `RealPlaceSizes.gauge` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=86a8ea760366 noted=86a8ea760366 -->

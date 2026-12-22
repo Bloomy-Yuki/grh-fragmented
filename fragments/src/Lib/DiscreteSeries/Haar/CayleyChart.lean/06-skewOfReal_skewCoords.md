@@ -40,12 +40,12 @@ content_hash: d11446462d8b
 - [`skewCoords`](../../../General/LinearAlgebra/HermitianMatrices.lean/17-skewCoords.md#frag-37f8fd77) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`cayleyChart_cayleyChartInv`](23-cayleyChart_cayleyChartInv.md#frag-03593727)
-- [`abs_det_skewAddHerm_symm_comp`](../GramPolar.lean/10-abs_det_skewAddHerm_symm_comp.md#frag-07fabbdb) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`abs_det_skew_congruence`](09-abs_det_skew_congruence.md#frag-306b833b)
-- [`lintegral_eq_det_mul_comp_congruence`](../GramCoordinates.lean/18-lintegral_eq_det_mul_comp_congruence.md#frag-6cccb028) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
+- [`cayleyChart_cayleyChartInv`](23-cayleyChart_cayleyChartInv.md#frag-03593727)
 - [`hermOfReal_gramCoords`](../GramCoordinates.lean/17-conjTranspose_hermOfReal-and-4-more.md#frag-ad2eb448) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
+- [`lintegral_eq_det_mul_comp_congruence`](../GramCoordinates.lean/18-lintegral_eq_det_mul_comp_congruence.md#frag-6cccb028) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
 - [`skewAddHerm`](../GramCoordinates.lean/21-skewAddHerm.md#frag-f8004fda) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
+- [`abs_det_skewAddHerm_symm_comp`](../GramPolar.lean/10-abs_det_skewAddHerm_symm_comp.md#frag-07fabbdb) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 <!-- /frag:links -->
 
 <a id="frag-520b055d"></a>

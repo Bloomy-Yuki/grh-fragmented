@@ -39,9 +39,9 @@ content_hash: 3170f4f8cc2a
 - [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
-- [`degreeTrunc_comp_lerayHirsch`, `degreeTrunc_comp_precomp`](07-degreeTrunc_comp_precomp-and-1-more.md#frag-2469ee69)
-- [`isLerayHirschBasis_iff_allBijective_truncMap`](09-isLerayHirschBasis_iff_allBijective_truncMap.md#frag-90b6fbc4)
+- [`degreeTrunc_comp_precomp`, `degreeTrunc_comp_lerayHirsch`](07-degreeTrunc_comp_precomp-and-1-more.md#frag-b1bd9661)
 - [`truncMap`](08-truncMap.md#frag-9a798202)
+- [`isLerayHirschBasis_iff_allBijective_truncMap`](09-isLerayHirschBasis_iff_allBijective_truncMap.md#frag-90b6fbc4)
 - [`truncMap.exact_of_exact`](10-truncMap.exact_of_exact.md#frag-c1ac7dab)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 3170f4f8cc2a
 ## 1 · `degreeTrunc` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aedb03f69b41 noted=aedb03f69b41 -->

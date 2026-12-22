@@ -52,23 +52,23 @@ content_hash: d8d671276f67
 - [`pairHomInf`](17-pairHomInf.md#frag-a1f8e9e6)
 
 **Used by:**
-- [`Exchange.seesaw_periods`](../../Seesaw.lean/28-Exchange.seesaw_periods.md#frag-0cf3dc1c) · `src/Lib/Weil/Seesaw.lean`
-- [`IsPairEdge.exists_lift_eq_realConv`](../../Seesaw.lean/12-IsPairEdge.exists_lift_eq_realConv.md#frag-1bede62b) · `src/Lib/Weil/Seesaw.lean`
-- [`lift_polyVector_blockDatum_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/02-lift_polyVector_blockDatum_eq_zero.md#frag-492bcfa9) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`isThetaLift_thetaKernel`](../../CompactLift/DefiniteThetaLift.lean/07-isThetaLift_thetaKernel.md#frag-614e688c) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
-- [`exists_stdClassSum_eq_of_exchange`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/22-exists_stdClassSum_eq_of_exchange.md#frag-64fc6e66) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`isAdelicHol_pairTheta`](../HolomorphicData.lean/05-isAdelicHol_pairTheta.md#frag-6807df76) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
+- [`pairWeil_integrated_all`](35-pairWeil_integrated_all.md#frag-e3b8d735)
 - [`IsEdge.isArrow`](../../Lift.lean/28-IsEdge.isArrow.md#frag-b36c767e) · `src/Lib/Weil/Lift.lean`
 - [`IsEdge.exists_petersson_lift_eq_mul`](../../Lift.lean/30-IsEdge.exists_petersson_lift_eq_mul.md#frag-db19c7cd) · `src/Lib/Weil/Lift.lean`
-- [`pairWeil_integrated_all`](35-pairWeil_integrated_all.md#frag-e3b8d735)
+- [`IsPairEdge.exists_lift_eq_realConv`](../../Seesaw.lean/12-IsPairEdge.exists_lift_eq_realConv.md#frag-1bede62b) · `src/Lib/Weil/Seesaw.lean`
+- [`Exchange.seesaw_periods`](../../Seesaw.lean/28-Exchange.seesaw_periods.md#frag-0cf3dc1c) · `src/Lib/Weil/Seesaw.lean`
+- [`exists_stdClassSum_eq_of_exchange`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/22-exists_stdClassSum_eq_of_exchange.md#frag-64fc6e66) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`modKernel_expect_traceChar`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/11-modKernel_expect_traceChar.md#frag-f482e58b) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`lift_polyVector_blockDatum_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/02-lift_polyVector_blockDatum_eq_zero.md#frag-492bcfa9) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-2c62897f"></a>
 ## 1 · `pairWeil_integrated` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3e5f6021eec5 noted=3e5f6021eec5 -->

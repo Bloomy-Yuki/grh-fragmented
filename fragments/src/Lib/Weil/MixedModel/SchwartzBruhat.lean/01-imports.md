@@ -37,15 +37,14 @@ content_hash: a923667b5919
 
 **Depends on:**
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Weil/Construction/FiniteMultiplier.lean`](../../Construction/FiniteMultiplier.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-89e954fa"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ba297c4fbc1a noted=ba297c4fbc1a -->
@@ -56,10 +55,7 @@ import Lib.Weil.Construction.FiniteMultiplier
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-8d2a7a9b"></a>

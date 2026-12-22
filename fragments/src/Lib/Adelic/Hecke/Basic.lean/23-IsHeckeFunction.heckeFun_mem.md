@@ -47,7 +47,7 @@ content_hash: a21f24558441
 ## 1 · `IsHeckeFunction.heckeFun_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=08915a00fff1 noted=08915a00fff1 -->

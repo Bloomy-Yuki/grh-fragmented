@@ -41,7 +41,7 @@ content_hash: ba32d0f7032b
 - [`DiscreteModule.torsion`](08-DiscreteModule.torsion-and-1-more.md#frag-a35edb9c)
 
 **Used by:**
-- [`card_torsionBy_cocycles_le`](12-card_torsionBy_cocycles_le.md#frag-4657d3d7)
+- [`card_torsionBy_cocycles_le`](12-card_torsionBy_cocycles_le.md#frag-e5d1170c)
 - [`card_allowedTorsion_le`](14-card_allowedTorsion_le.md#frag-675c94f0)
 - [`card_torsionBy_cocycles_mul_pow_le`](16-card_torsionBy_cocycles_mul_pow_le.md#frag-c4539684)
 <!-- /frag:links -->
@@ -50,7 +50,7 @@ content_hash: ba32d0f7032b
 ## 1 · `allowedTorsion` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=48ac1d905a51 noted=48ac1d905a51 -->

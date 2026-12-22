@@ -47,7 +47,7 @@ content_hash: 6a374c10c47b
 ## 1 · `sigma_Ico_raiseOrder` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6400a810914d noted=6400a810914d -->

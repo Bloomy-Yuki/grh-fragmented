@@ -42,8 +42,8 @@ content_hash: 73fa27d6ebbf
 
 **Used by:**
 - [`exists_auxiliary_place`](../../../Adelic/TraceFormula/CuspidalComparison.lean/03-exists_auxiliary_place.md#frag-51256b59) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
-- [`New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/38-New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm.md#frag-9f0e665b) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](../../../GaloisRep/Main/SeedRepresentation.lean/21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-bae6de01) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/38-New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm.md#frag-9f0e665b) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`frequently_isSplit_notMem_places`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/40-frequently_isSplit_notMem_places.md#frag-bdd7783e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 73fa27d6ebbf
 ## 1 · `frequently_prime_q` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d125e7ba13a2 noted=d125e7ba13a2 -->

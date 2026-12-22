@@ -38,33 +38,33 @@ content_hash: 031b3fcec3c6
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`HyperbolicBasis.measurePreserving_inclMatrix_flatChart`](../../../../New/Spanning/Frames/FiberMeasures.lean/16-HyperbolicBasis.measurePreserving_inclMatrix_flatChart.md#frag-06dc8804) · `src/New/Spanning/Frames/FiberMeasures.lean`
-- [`lintegral_flatChart_le`](31-lintegral_flatChart_le.md#frag-07a07cc7)
-- [`IntegralPlace.ae_normFiberMeasure_dotProduct_eq`](../../../../New/Spanning/Frames/FiberMeasures.lean/14-IntegralPlace.ae_normFiberMeasure_dotProduct_eq.md#frag-0dd72183) · `src/New/Spanning/Frames/FiberMeasures.lean`
-- [`form_flatChart`](23-form_flatChart.md#frag-10e6d67d)
-- [`continuous_lintegral_flatChart`](30-continuous_lintegral_flatChart.md#frag-1b6b15d4)
-- [`IntegralPlace.exists_kernel_isDisintegration_le`](../../../SiegelWeil/OneVector/StandardQuadrics.lean/06-IntegralPlace.exists_kernel_isDisintegration_le.md#frag-249e0c6c) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
-- [`inclMatrix_mulVec_flatChart_eq_heisenbergElem_mulVec`](../../../../New/Spanning/Frames/Levels.lean/12-inclMatrix_mulVec_flatChart_eq_heisenbergElem_mulVec.md#frag-2ad98616) · `src/New/Spanning/Frames/Levels.lean`
-- [`flatChart_sumElim_comp_symm`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/14-flatChart_sumElim_comp_symm.md#frag-2f6adde8) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
-- [`lintegral_iSup_fibre_lt_top`](28-lintegral_iSup_fibre_lt_top.md#frag-47b3a37a)
-- [`IsDisintegration.isSolvedIn_quadricMeasure`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/16-IsDisintegration.isSolvedIn_quadricMeasure.md#frag-553353fb) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
-- [`flatChart_comp_sumAssoc`](../../../../New/Spanning/Frames/FiberMeasures.lean/17-flatChart_comp_sumAssoc.md#frag-588ca5ae) · `src/New/Spanning/Frames/FiberMeasures.lean`
-- [`isDisintegration_quadricMeasure`](32-isDisintegration_quadricMeasure.md#frag-589583c3)
-- [`IntegralPlace.flatChart_mem_intVectors`](../../../../New/Spanning/Frames/StandardLevel.lean/15-IntegralPlace.flatChart_mem_intVectors.md#frag-6578dfa0) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChart`](../../../../New/Spanning/Frames/FiberMeasures.lean/18-HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChar.md#frag-670a80b0) · `src/New/Spanning/Frames/FiberMeasures.lean`
 - [`leFibreMeasure_quadricMeasure`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/11-leFibreMeasure_quadricMeasure.md#frag-67216324) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
-- [`IntegralPlace.exists_measure_floorGroup_top`](../../../../New/Spanning/Frames/StandardLevel.lean/17-IntegralPlace.exists_measure_floorGroup_top.md#frag-7685be68) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`HyperbolicBasis.integral_floorQuadricMeasure_top`](../../../../New/Spanning/Frames/FiberMeasures.lean/19-HyperbolicBasis.integral_floorQuadricMeasure_top.md#frag-821ef285) · `src/New/Spanning/Frames/FiberMeasures.lean`
-- [`measurePreserving_orbitPoint`](../../../../New/Spanning/Frames/Levels.lean/13-measurePreserving_orbitPoint.md#frag-8635b000) · `src/New/Spanning/Frames/Levels.lean`
-- [`lintegral_form_eq_lintegral_flatChart`](29-lintegral_form_eq_lintegral_flatChart.md#frag-97c34fa7)
+- [`flatChart_sumElim_comp_symm`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/14-flatChart_sumElim_comp_symm.md#frag-2f6adde8) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
+- [`IsDisintegration.isSolvedIn_quadricMeasure`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/16-IsDisintegration.isSolvedIn_quadricMeasure.md#frag-553353fb) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
 - [`measurable_flatChart`](21-measurable_flatChart.md#frag-9f682a7a)
+- [`form_flatChart`](23-form_flatChart.md#frag-10e6d67d)
+- [`lintegral_iSup_fibre_lt_top`](28-lintegral_iSup_fibre_lt_top.md#frag-a6aa694b)
+- [`lintegral_form_eq_lintegral_flatChart`](29-lintegral_form_eq_lintegral_flatChart.md#frag-97c34fa7)
+- [`continuous_lintegral_flatChart`](30-continuous_lintegral_flatChart.md#frag-e17259d4)
+- [`lintegral_flatChart_le`](31-lintegral_flatChart_le.md#frag-07a07cc7)
+- [`isDisintegration_quadricMeasure`](32-isDisintegration_quadricMeasure.md#frag-589583c3)
+- [`IntegralPlace.exists_kernel_isDisintegration_le`](../../../SiegelWeil/OneVector/StandardQuadrics.lean/06-IntegralPlace.exists_kernel_isDisintegration_le.md#frag-249e0c6c) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
 - [`IntegralPlace.normFiberMeasure_eq_map_flatChart`](../../../../New/Spanning/Frames/FiberMeasures.lean/13-IntegralPlace.normFiberMeasure_eq_map_flatChart.md#frag-aac3cba5) · `src/New/Spanning/Frames/FiberMeasures.lean`
-- [`floorQuadricMeasure_castSucc_eq_map`](../../../../New/Spanning/Frames/Levels.lean/11-floorQuadricMeasure_castSucc_eq_map.md#frag-47cf99fe) · `src/New/Spanning/Frames/Levels.lean`
+- [`IntegralPlace.ae_normFiberMeasure_dotProduct_eq`](../../../../New/Spanning/Frames/FiberMeasures.lean/14-IntegralPlace.ae_normFiberMeasure_dotProduct_eq.md#frag-0dd72183) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`HyperbolicBasis.measurePreserving_inclMatrix_flatChart`](../../../../New/Spanning/Frames/FiberMeasures.lean/16-HyperbolicBasis.measurePreserving_inclMatrix_flatChart.md#frag-06dc8804) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`flatChart_comp_sumAssoc`](../../../../New/Spanning/Frames/FiberMeasures.lean/17-flatChart_comp_sumAssoc.md#frag-588ca5ae) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChart`](../../../../New/Spanning/Frames/FiberMeasures.lean/18-HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChar.md#frag-670a80b0) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`HyperbolicBasis.integral_floorQuadricMeasure_top`](../../../../New/Spanning/Frames/FiberMeasures.lean/19-HyperbolicBasis.integral_floorQuadricMeasure_top.md#frag-821ef285) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`inclMatrix_mulVec_flatChart_eq_heisenbergElem_mulVec`](../../../../New/Spanning/Frames/Levels.lean/12-inclMatrix_mulVec_flatChart_eq_heisenbergElem_mulVec.md#frag-2ad98616) · `src/New/Spanning/Frames/Levels.lean`
+- [`measurePreserving_orbitPoint`](../../../../New/Spanning/Frames/Levels.lean/13-measurePreserving_orbitPoint.md#frag-8635b000) · `src/New/Spanning/Frames/Levels.lean`
+- [`IntegralPlace.flatChart_mem_intVectors`](../../../../New/Spanning/Frames/StandardLevel.lean/15-IntegralPlace.flatChart_mem_intVectors.md#frag-6578dfa0) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`IntegralPlace.exists_measure_floorGroup_top`](../../../../New/Spanning/Frames/StandardLevel.lean/17-IntegralPlace.exists_measure_floorGroup_top.md#frag-7685be68) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`HyperbolicBasis.floorQuadricMeasure`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/55-HyperbolicBasis.floorQuadricMeasure.md#frag-57fadeda) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`Place.isDisintegration_map_quadricMeasure`](../../../SiegelWeil/OneVector/StandardQuadrics.lean/02-Place.isDisintegration_map_quadricMeasure.md#frag-f5e715d0) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
+- [`floorQuadricMeasure_castSucc_eq_map`](../../../../New/Spanning/Frames/Levels.lean/11-floorQuadricMeasure_castSucc_eq_map.md#frag-7cd84976) · `src/New/Spanning/Frames/Levels.lean`
 - [`floorMassLe_one_of_le`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/03-floorMassLe_one_of_le.md#frag-8d30291e) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [`exists_isSolvedIn`](../../../../New/Spanning/Frames/QuadricVolumes.lean/04-exists_isSolvedIn.md#frag-aca344ae) · `src/New/Spanning/Frames/QuadricVolumes.lean`
 - [`groupMeasure_boxSet_le`](../../../../New/Spanning/Frames/StandardLevel.lean/33-groupMeasure_boxSet_le.md#frag-e5f48a67) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`Place.isDisintegration_map_quadricMeasure`](../../../SiegelWeil/OneVector/StandardQuadrics.lean/02-Place.isDisintegration_map_quadricMeasure.md#frag-f5e715d0) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
 <!-- /frag:links -->
 
 <a id="frag-7613de78"></a>

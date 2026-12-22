@@ -45,8 +45,8 @@ content_hash: 3c62cae53904
 - [`eventually_nearOne_apply_eq`](../Basic.lean/09-eventually_nearOne_apply_eq.md#frag-909cb3e6) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`IsPotentiallyCrystalline.exists_isHodgeTateFrame`](13-IsPotentiallyCrystalline.exists_isHodgeTateFrame.md#frag-e69d6d09)
 - [`IsPotentiallyCrystalline.exists_hodge_basis`](../../BlochKato.lean/06-IsPotentiallyCrystalline.exists_hodge_basis.md#frag-f4ed18ce) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`IsPotentiallyCrystalline.exists_isHodgeTateFrame`](13-IsPotentiallyCrystalline.exists_isHodgeTateFrame.md#frag-e69d6d09)
 <!-- /frag:links -->
 
 <a id="frag-45fbd15b"></a>

@@ -58,8 +58,8 @@ content_hash: 3c8b2d7fc86f
 - [`zeroTerm_omega`](../../MixedModel/ThetaInvariance.lean/14-zeroTerm_omega.md#frag-867addb6) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 
 **Used by:**
-- [`_root_.New.Seesaw.GradeZeroPart.zeroTerm_hom_omega`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/49-_root_.New.Seesaw.GradeZeroPart.zeroTerm_hom_omega.md#frag-74a90907) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`constTerm_mul_of_mem_unipotent`](31-constTerm_mul_of_mem_unipotent.md#frag-9a8092dc)
+- [`_root_.New.Seesaw.GradeZeroPart.zeroTerm_hom_omega`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/49-_root_.New.Seesaw.GradeZeroPart.zeroTerm_hom_omega.md#frag-74a90907) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 <!-- /frag:links -->
 
 <a id="frag-ace32376"></a>

@@ -48,9 +48,9 @@ content_hash: d976bea1f920
 - [`norm_zeta_sub_one_pow`](../../../PadicHodge/PeriodRings/AxTheorem.lean/26-norm_zeta_sub_one_pow.md#frag-607395b0) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
-- [`New.Period.eq_zero_of_smul_eq_cyclotomicGp_zpow_smul`](../../../PadicHodge/TateSen.lean/05-New.Period.eq_zero_of_smul_eq_cyclotomicGp_zpow_smul.md#frag-0b3334a6) · `src/Lib/PadicHodge/TateSen.lean`
 - [`exists_inertia_cyclotomicChar_eq`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/06-exists_inertia_cyclotomicChar_eq.md#frag-133bba2a) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`New.Period.exists_norm_normalizedTrace_le_of_pow_eq_one`](../../../PadicHodge/TateSen.lean/02-New.Period.exists_norm_normalizedTrace_le_of_pow_eq_one.md#frag-7fd4ba85) · `src/Lib/PadicHodge/TateSen.lean`
+- [`New.Period.eq_zero_of_smul_eq_cyclotomicGp_zpow_smul`](../../../PadicHodge/TateSen.lean/05-New.Period.eq_zero_of_smul_eq_cyclotomicGp_zpow_smul.md#frag-0b3334a6) · `src/Lib/PadicHodge/TateSen.lean`
 <!-- /frag:links -->
 
 <a id="frag-ab20d93c"></a>

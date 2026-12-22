@@ -48,14 +48,14 @@ content_hash: 5d483df7db92
 - [`isOpenEmbedding_toGalPlus`](06-isOpenEmbedding_toGalPlus-and-8-more.md#frag-b83af8e9)
 
 **Used by:**
-- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
 - [`continuous_ofGalPlus`](10-continuous_ofGalPlus.md#frag-c9c10d25)
 - [`ofGalPlus_mul_eq_or`](11-ofGalPlus_mul_eq_or.md#frag-d81c55b4)
+- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
 - [`inertiaGroup_le_range_toGalPlus`](12-inertiaGroup_le_range_toGalPlus.md#frag-1c925ea0)
 - [`cyclotomicPlus_eq_one_of_isComplexConj`](15-cyclotomicPlus_apply-and-3-more.md#frag-75c17d90)
-- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d)
-- [`IsKummerMap.hasKummerType`](32-IsKummerMap.hasKummerType.md#frag-5ff3ab72)
 - [`cyclotomicPlusMod_eq_one_of_mem_decompGroup`](26-cyclotomicPlusMod_eq_one_of_mem_decompGroup.md#frag-ba418c2e)
+- [`IsKummerMap.hasKummerType`](32-IsKummerMap.hasKummerType.md#frag-5ff3ab72)
+- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d)
 - [`IsKummerMap.sum_eq_zero`](36-IsKummerMap.sum_eq_zero.md#frag-bec0046a)
 <!-- /frag:links -->
 

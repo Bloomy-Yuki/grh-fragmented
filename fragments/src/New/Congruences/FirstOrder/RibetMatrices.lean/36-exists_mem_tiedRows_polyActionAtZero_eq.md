@@ -52,7 +52,7 @@ content_hash: 06e5112d763f
 ## 1 · `exists_mem_tiedRows_polyActionAtZero_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=34c7c4770991 noted=34c7c4770991 -->

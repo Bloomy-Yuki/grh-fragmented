@@ -67,11 +67,12 @@ content_hash: 2f9486b68fa8
 - [`theta_pairWeil_schurCoeffPoly`](../ThetaKernelDefs.lean/18-theta_pairWeil_schurCoeffPoly.md#frag-5f5579d6) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`weylGramOver`](../../../GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`integral_mul_eq_classIntegral`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/18-integral_mul_eq_classIntegral.md#frag-b233fba0) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
+- [`classIntegral_map_mul_right`](../../../Adelic/Hecke/ClassSums.lean/23-classIntegral_add-and-1-more.md#frag-64a4f1bc) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`Kernel.lift`](../ThetaKernelDefs.lean/10-Kernel.lift.md#frag-7bcf3007) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 
 **Used by:**
-- [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-25f1e4a0) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`isThetaLift_thetaKernel`](07-isThetaLift_thetaKernel.md#frag-614e688c)
+- [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-25f1e4a0) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 <!-- /frag:links -->
 
 <a id="frag-34d677bf"></a>
@@ -162,7 +163,7 @@ TODO(agent): one line saying what this block is.
 
 end DefiniteLift
 ```
-<sub>`frag:96d89f4a` · L214–250 · uses [`New.exists_smul_schurCoeffPoly_eq_jointHarmonic`](04-New.exists_smul_schurCoeffPoly_eq_jointHarmonic.md#frag-bae6f4d2), [`boxes`](../../Construction/ThetaJets.lean/04-boxes.md#frag-10bbc520), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Kernel`](../ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`thetaKernel`](../ThetaKernelDefs.lean/19-thetaKernel.md#frag-7199e005), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`integrated`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) +19 more</sub>
+<sub>`frag:96d89f4a` · L214–250 · uses [`New.exists_smul_schurCoeffPoly_eq_jointHarmonic`](04-New.exists_smul_schurCoeffPoly_eq_jointHarmonic.md#frag-bae6f4d2), [`boxes`](../../Construction/ThetaJets.lean/04-boxes.md#frag-10bbc520), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Kernel`](../ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`thetaKernel`](../ThetaKernelDefs.lean/19-thetaKernel.md#frag-7199e005), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`integrated`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

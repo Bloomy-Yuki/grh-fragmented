@@ -46,15 +46,15 @@ content_hash: 75237c865c52
 - [`abTensor`](../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
-- [`exists_isTensorClass`](06-exists_isTensorClass.md#frag-4308316d)
 - [`TorsionCoeff.isTensorClass_etaTensor`](../ProjectiveLine/ChernClass.lean/41-TorsionCoeff.isTensorClass_etaTensor.md#frag-525fd490) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`exists_isTensorClass`](06-exists_isTensorClass.md#frag-4308316d)
 <!-- /frag:links -->
 
 <a id="frag-0cc5a6e2"></a>
 ## 1 · `IsTensorClass` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6c2629e39cde noted=6c2629e39cde -->

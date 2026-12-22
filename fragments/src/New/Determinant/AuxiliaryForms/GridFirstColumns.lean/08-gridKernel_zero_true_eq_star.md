@@ -41,17 +41,17 @@ content_hash: 3a5791f1e155
 - [`isConjKernelPair_gridKernel`](../PathData.lean/15-isConjKernelPair_gridKernel.md#frag-b9420410) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
+- [`exists_forall_diagonalPeriodForm_ne_zero`](../FirstPath.lean/10-exists_forall_diagonalPeriodForm_ne_zero.md#frag-87051928) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
 - [`IsFlatRestriction`](../FirstPath.lean/11-IsFlatRestriction.md#frag-4fe4c903) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`exists_forall_diagonalPeriodForm_ne_zero`](../FirstPath.lean/10-exists_forall_diagonalPeriodForm_ne_zero.md#frag-7472beaa) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`exists_petersson_eq_diagonalPeriodForm`](09-exists_petersson_eq_diagonalPeriodForm.md#frag-8ddf6f72)
 - [`exists_isFlatRestriction_range_eq_top`](../FirstPath.lean/13-exists_isFlatRestriction_range_eq_top.md#frag-910988bf) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`exists_petersson_eq_diagonalPeriodForm`](09-exists_petersson_eq_diagonalPeriodForm.md#frag-8ddf6f72)
 <!-- /frag:links -->
 
 <a id="frag-11145338"></a>
 ## 1 · `gridKernel_zero_true_eq_star` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6ce378964fb5 noted=6ce378964fb5 -->

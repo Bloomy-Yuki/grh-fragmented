@@ -54,7 +54,7 @@ content_hash: 959d1f81b419
 ## 1 · `IsThetaProduct.theta_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9036865bf0d2 noted=9036865bf0d2 -->

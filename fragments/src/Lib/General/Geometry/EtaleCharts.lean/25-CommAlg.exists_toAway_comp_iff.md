@@ -40,19 +40,19 @@ content_hash: 1613a8ddfaf2
 - [`CommAlg.toAway`](24-CommAlg.toAway.md#frag-6f35e793)
 
 **Used by:**
-- [`EtaleChart.mem_locus_away`](37-EtaleChart.mem_locus_away.md#frag-11558cd5)
 - [`EtaleChart.exists_chart_near_diagonal`](../../../Cohomology/Hodge/DiagonalClass.lean/05-EtaleChart.exists_chart_near_diagonal.md#frag-2412fb8b) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
-- [`EtaleChart.isOpenSubfunctor_of_le_locus`](27-EtaleChart.isOpenSubfunctor_of_le_locus.md#frag-36c223ef)
-- [`EtaleChart.away`](36-EtaleChart.away.md#frag-a2ddeef5)
 - [`New.Variety.exists_generic_chart`](../../../Cohomology/PointClass/LinearIndependence.lean/03-New.Variety.exists_generic_chart.md#frag-a96c2688) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`New.Variety.isChartCovered_graph_projection`](../../../Cohomology/PointClass/LinearIndependence.lean/11-New.Variety.isChartCovered_graph_projection.md#frag-cdbd5dec) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`EtaleChart.isOpenSubfunctor_of_le_locus`](27-EtaleChart.isOpenSubfunctor_of_le_locus.md#frag-36c223ef)
+- [`EtaleChart.away`](36-EtaleChart.away.md#frag-a2ddeef5)
+- [`EtaleChart.mem_locus_away`](37-EtaleChart.mem_locus_away.md#frag-11558cd5)
 <!-- /frag:links -->
 
 <a id="frag-0c11a2c0"></a>
 ## 1 · `CommAlg.exists_toAway_comp_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=88c8da00bd9d noted=88c8da00bd9d -->

@@ -42,16 +42,16 @@ content_hash: 4dcb8729a96c
 - [`isLeftRegular_p`](../../Descent/TestCovers.lean/05-isLeftRegular_p.md#frag-af6443d4) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 
 **Used by:**
-- [`PadicTest.bijective_locConstAlg_map_algebraMap`](../../Primitive/PeriodCoefficients.lean/16-PadicTest.bijective_locConstAlg_map_algebraMap.md#frag-594b6a6a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`hasZariskiDescent_genericOver`](27-hasZariskiDescent_genericOver.md#frag-a18c2313)
 - [`PadicTest.bijective_generic_points`](../../Primitive/ComparisonTheorem.lean/02-PadicTest.bijective_generic_points.md#frag-ab4ba887) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`PadicTest.bijective_locConstAlg_map_algebraMap`](../../Primitive/PeriodCoefficients.lean/16-PadicTest.bijective_locConstAlg_map_algebraMap.md#frag-594b6a6a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-0f710823"></a>
 ## 1 · `eq_zero_of_algebraMap_genericRing` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=03c3824317a3 noted=03c3824317a3 -->

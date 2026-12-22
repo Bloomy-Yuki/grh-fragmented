@@ -39,9 +39,9 @@ content_hash: 2423621034a2
 - [`transporter`](08-transporter.md#frag-f62d3e9e)
 
 **Used by:**
+- [`deltaFun_apply`](13-deltaFun_apply.md#frag-688d09cc)
 - [`rightRegular_deltaFun`](14-rightRegular_deltaFun.md#frag-1ea8e744)
 - [`deltaFun_map_mul`](15-deltaFun_map_mul.md#frag-63e52397)
-- [`deltaFun_apply`](13-deltaFun_apply.md#frag-688d09cc)
 - [`deltaForm`](16-deltaForm.md#frag-8319cd9d)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 2423621034a2
 ## 1 · `deltaFun` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=72bf1680aa8c noted=72bf1680aa8c -->

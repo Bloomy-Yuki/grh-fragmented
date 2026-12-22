@@ -54,7 +54,7 @@ content_hash: 1d5d6d174ecb
 ## 1 · `New.Exchange.IsSelfDualTestPair` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2a168bb395f6 noted=2a168bb395f6 -->

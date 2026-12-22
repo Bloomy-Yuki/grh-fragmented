@@ -41,8 +41,8 @@ content_hash: 662d32f07a34
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`q_eq_iff_chiK_ne_neg_one`](34-q_eq_iff_chiK_ne_neg_one.md#frag-10689860)
 - [`exists_q_eq_pow`](23-exists_q_eq_pow.md#frag-b00865d5)
+- [`q_eq_iff_chiK_ne_neg_one`](34-q_eq_iff_chiK_ne_neg_one.md#frag-10689860)
 <!-- /frag:links -->
 
 <a id="frag-e9979411"></a>

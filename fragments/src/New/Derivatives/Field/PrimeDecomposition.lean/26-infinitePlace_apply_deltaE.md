@@ -45,16 +45,16 @@ content_hash: 19eebfcd93df
 - [`norm_Φ_differentGenPhase`](25-norm_-_differentGenPhase.md#frag-5c6b1251)
 
 **Used by:**
-- [`one_le_norm_phi_relDifferentGen`](../../Vacuum/ShortVectors.lean/36-one_le_norm_phi_relDifferentGen.md#frag-425b851e) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`norm_gal_vacuumRoot`](../WeilData.lean/31-norm_gal_vacuumRoot.md#frag-8bbd8502) · `src/New/Derivatives/Field/WeilData.lean`
 - [`exists_abs_log_le_and_apply_deltaE_eq`](../ChosenPlaces.lean/19-exists_abs_log_le_and_apply_deltaE_eq.md#frag-cccd2f9c) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`norm_gal_vacuumRoot`](../WeilData.lean/31-norm_gal_vacuumRoot.md#frag-8bbd8502) · `src/New/Derivatives/Field/WeilData.lean`
+- [`one_le_norm_phi_relDifferentGen`](../../Vacuum/ShortVectors.lean/36-one_le_norm_phi_relDifferentGen.md#frag-425b851e) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 <!-- /frag:links -->
 
 <a id="frag-0c640d1c"></a>
 ## 1 · `infinitePlace_apply_deltaE` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ab0ab9f36be7 noted=ab0ab9f36be7 -->

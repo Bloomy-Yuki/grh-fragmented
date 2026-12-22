@@ -48,7 +48,7 @@ content_hash: 9c1b994a7ee1
 ## 1 · `reducedCharMean_conj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9d9a89e46355 noted=9d9a89e46355 -->

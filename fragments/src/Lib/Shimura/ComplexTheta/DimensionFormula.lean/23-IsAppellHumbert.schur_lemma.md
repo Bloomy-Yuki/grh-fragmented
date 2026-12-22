@@ -47,7 +47,7 @@ content_hash: 6c9321333372
 ## 1 · `IsAppellHumbert.schur_lemma` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8cead43bf13a noted=8cead43bf13a -->

@@ -40,13 +40,13 @@ content_hash: 923bb315ba1f
 - [`testIncl`, `locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
+- [`TestCohomology.mayer_vietoris_bijective`](../ProperFunctors.lean/06-TestCohomology.mayer_vietoris_bijective.md#frag-5a9ce5ab) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`bijective_map_fromPreimage_or_exists_isIdempotentElem`](../ProperFunctors.lean/16-bijective_map_fromPreimage_or_exists_isIdempotentElem.md#frag-0acac182) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`IsRelAffine.hasCohomDenseImage_of_lifts`](../ProperFunctors.lean/18-IsRelAffine.hasCohomDenseImage_of_lifts.md#frag-1947bfe0) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`Theory.locallyConstant`](../../TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`IsCohomDense.of_affine_cover`](../ProperFunctors.lean/19-IsCohomDense.of_affine_cover.md#frag-4debf82f) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`TestCohomology.mayer_vietoris_bijective`](../ProperFunctors.lean/06-TestCohomology.mayer_vietoris_bijective.md#frag-5a9ce5ab) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`map_unitPoints_ι_add_eq_zero`](../../ProperBaseChange/Theorem.lean/22-map_unitPoints_-_add_eq_zero.md#frag-98b87f44) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`unitVanishingIdeal`](../../ProperBaseChange/Theorem.lean/23-unitVanishingIdeal.md#frag-effd8e6d) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`Theory.locallyConstant`](../../TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8) · `src/Lib/Cohomology/TorsionTheories.lean`
 <!-- /frag:links -->
 
 <a id="frag-74af6021"></a>

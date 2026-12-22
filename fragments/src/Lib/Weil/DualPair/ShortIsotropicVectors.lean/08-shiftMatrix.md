@@ -41,18 +41,18 @@ content_hash: 2e6e6868fef7
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`coordMatrix_rankOneMaps`](../KernelDecay.lean/06-coordMatrix_rankOneMaps.md#frag-01ab07a1) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 - [`pairWeil_rho_shiftMatrix`](../../../SiegelWeil/RallisInner/Doubling.lean/13-pairWeil_rho_shiftMatrix.md#frag-25a833ef) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`mul_eq_zero_of_zeroTerm_ne_zero`](../../../SiegelWeil/RallisInner/Doubling.lean/14-mul_eq_zero_of_zeroTerm_ne_zero.md#frag-2eebbc38) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`theta_zeroTerm_stdColDatum_eq_zero`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/13-theta_zeroTerm_stdColDatum_eq_zero.md#frag-68e6eea6) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`coordMatrix_rankOneMaps`](../KernelDecay.lean/06-coordMatrix_rankOneMaps.md#frag-01ab07a1) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 - [`map_schrodingerOp_eq_zero_of_invariant`](09-map_schrodingerOp_eq_zero_of_invariant.md#frag-886bf185)
+- [`theta_zeroTerm_stdColDatum_eq_zero`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/13-theta_zeroTerm_stdColDatum_eq_zero.md#frag-68e6eea6) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 <!-- /frag:links -->
 
 <a id="frag-1ddefe43"></a>
 ## 1 · `shiftMatrix` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9fc21c1c4e62 noted=9fc21c1c4e62 -->

@@ -48,7 +48,7 @@ content_hash: ab6938df1c98
 ## 1 · `IsDisintegration.lintegral_quadricIndex` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aacb73d5d21f noted=aacb73d5d21f -->

@@ -41,17 +41,17 @@ content_hash: 9be1a251a29e
 - [`QuadField.scaledIdeal`](03-QuadField.scaledIdeal.md#frag-333f8d6b)
 
 **Used by:**
-- [`IsInClass.exists_eq_scaledIdeal_mul`](37-IsInClass.exists_eq_scaledIdeal_mul.md#frag-428d3591)
-- [`exists_class_scaledDisc_mul`](38-exists_class_scaledDisc_mul.md#frag-74073851)
 - [`IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul`](../FiniteLattices.lean/06-IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul.md#frag-77eeb38c) · `src/Lib/CM/FiniteLattices.lean`
 - [`exists_forall_isInClass`](36-exists_forall_isInClass.md#frag-f378fe5c)
+- [`IsInClass.exists_eq_scaledIdeal_mul`](37-IsInClass.exists_eq_scaledIdeal_mul.md#frag-428d3591)
+- [`exists_class_scaledDisc_mul`](38-exists_class_scaledDisc_mul.md#frag-74073851)
 <!-- /frag:links -->
 
 <a id="frag-76672bc9"></a>
 ## 1 · `IsInClass` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2942a9692a0e noted=2942a9692a0e -->

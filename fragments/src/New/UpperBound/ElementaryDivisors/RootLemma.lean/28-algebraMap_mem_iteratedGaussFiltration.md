@@ -43,15 +43,15 @@ content_hash: 6e6e51073918
 - [`C_mem_gaussFiltration`](06-mem_gaussFiltration_iff-and-3-more.md#frag-98df9f97)
 
 **Used by:**
-- [`HasBoundedIncrements.shiftCoeff_aeval_mem`](37-HasBoundedIncrements.shiftCoeff_aeval_mem.md#frag-25b14b74)
 - [`HasBoundedIncrements.aeval_mem_and_sub_mem_iteratedGaussFiltration`](30-HasBoundedIncrements.aeval_mem_and_sub_mem_iteratedGaussFilt.md#frag-51ca31a8)
+- [`HasBoundedIncrements.shiftCoeff_aeval_mem`](37-HasBoundedIncrements.shiftCoeff_aeval_mem.md#frag-25b14b74)
 <!-- /frag:links -->
 
 <a id="frag-b516de8e"></a>
 ## 1 · `algebraMap_mem_iteratedGaussFiltration` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=62f67566c7c1 noted=62f67566c7c1 -->

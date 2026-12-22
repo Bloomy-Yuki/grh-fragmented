@@ -44,11 +44,11 @@ content_hash: 1847a5fb79f6
 - [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
-- [`exists_gram_mul_eq_gram_degreeZeroPart`](11-exists_gram_mul_eq_gram_degreeZeroPart.md#frag-204c4863)
+- [`degreeZeroPart_mul`](04-degreeZeroPart_mul.md#frag-ef8ecedf)
+- [`IsIntMatrix.degreeZeroPart`](05-IsIntMatrix.degreeZeroPart-and-3-more.md#frag-a694965a)
 - [`exists_gram_eq_degreeZeroPart`](07-exists_gram_eq_degreeZeroPart.md#frag-49cecb78)
 - [`degreeZeroPart_mulVec_gradeProj`](10-degreeZeroPart_mulVec_gradeProj.md#frag-6cdf66dc)
-- [`IsIntMatrix.degreeZeroPart`](05-IsIntMatrix.degreeZeroPart-and-3-more.md#frag-a694965a)
-- [`degreeZeroPart_mul`](04-degreeZeroPart_mul.md#frag-ef8ecedf)
+- [`exists_gram_mul_eq_gram_degreeZeroPart`](11-exists_gram_mul_eq_gram_degreeZeroPart.md#frag-204c4863)
 - [`exists_isGraded`](12-exists_isGraded.md#frag-f6f074d3)
 <!-- /frag:links -->
 

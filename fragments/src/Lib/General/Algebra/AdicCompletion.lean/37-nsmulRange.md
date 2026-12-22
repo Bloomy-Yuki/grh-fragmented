@@ -38,21 +38,21 @@ content_hash: 00a1a7b803b2
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_pos_mem_pow_of_norm_trace_le`](../../../PadicHodge/Limit/CrystallineLimit.lean/10-exists_pos_mem_pow_of_norm_trace_le.md#frag-10f15cdc) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
-- [`baseChange_mem_nsmulRange_and_eq_zero_of_eq_zero`](../../../PadicHodge/Limit/CrystallineLimit.lean/17-baseChange_mem_nsmulRange_and_eq_zero_of_eq_zero.md#frag-585f4a0a) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
-- [`eq_zero_of_forall_mem_nsmulRange`, `exists_forall_sub_mem_nsmulRange_of_sub_mem`](../../../PadicHodge/Limit/CrystallineLimit.lean/14-eq_zero_of_forall_mem_nsmulRange-and-1-more.md#frag-5e103693) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
-- [`mem_span_of_forall_mem_span_preimage`](../../../PadicHodge/Limit/CrystallineLimit.lean/16-mem_span_of_forall_mem_span_preimage.md#frag-7b7afa5c) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
-- [`isCrystalline_of_trace_limit`](../../../PadicHodge/Limit/CrystallineLimit.lean/18-isCrystalline_of_trace_limit.md#frag-cc40d147) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
-- [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d1f4ab1a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`nsmulRange.map_mem`, `nsmulRange.mem_span_pow_smul_top_iff`](38-nsmulRange.map_mem-and-2-more.md#frag-d38b017a)
+- [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d1f4ab1a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`exists_pos_mem_pow_of_norm_trace_le`](../../../PadicHodge/Limit/CrystallineLimit.lean/10-exists_pos_mem_pow_of_norm_trace_le.md#frag-10f15cdc) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`separated_and_complete_of_free`](../../../PadicHodge/Limit/CrystallineLimit.lean/13-separated_and_complete_of_free.md#frag-f54db3c0) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
+- [`eq_zero_of_forall_mem_nsmulRange`, `exists_forall_sub_mem_nsmulRange_of_sub_mem`](../../../PadicHodge/Limit/CrystallineLimit.lean/14-eq_zero_of_forall_mem_nsmulRange-and-1-more.md#frag-5e103693) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
+- [`mem_span_of_forall_mem_span_preimage`](../../../PadicHodge/Limit/CrystallineLimit.lean/16-mem_span_of_forall_mem_span_preimage.md#frag-b6e31156) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
+- [`baseChange_mem_nsmulRange_and_eq_zero_of_eq_zero`](../../../PadicHodge/Limit/CrystallineLimit.lean/17-baseChange_mem_nsmulRange_and_eq_zero_of_eq_zero.md#frag-a4c871a1) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
+- [`isCrystalline_of_trace_limit`](../../../PadicHodge/Limit/CrystallineLimit.lean/18-isCrystalline_of_trace_limit.md#frag-cc40d147) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-4a213a7f"></a>
 ## 1 · `nsmulRange` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=56aaf55da572 noted=56aaf55da572 -->

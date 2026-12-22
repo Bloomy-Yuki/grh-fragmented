@@ -51,7 +51,7 @@ content_hash: 8fdc9a4554b2
 ## 1 · `JumpLattice.wittFq_smul_mem_constantsModE` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9be3e04bae44 noted=9be3e04bae44 -->

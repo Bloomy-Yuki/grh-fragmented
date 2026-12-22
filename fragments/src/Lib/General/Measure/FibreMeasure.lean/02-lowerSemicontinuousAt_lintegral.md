@@ -38,15 +38,15 @@ content_hash: 67468cb338e5
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`map_prod`](11-map_prod.md#frag-07cde7bf)
 - [`of_coordinates`](05-of_coordinates.md#frag-bc1cb01c)
+- [`map_prod`](11-map_prod.md#frag-07cde7bf)
 <!-- /frag:links -->
 
 <a id="frag-bcf6b65f"></a>
 ## 1 · `lowerSemicontinuousAt_lintegral` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d50961ad3de8 noted=d50961ad3de8 -->

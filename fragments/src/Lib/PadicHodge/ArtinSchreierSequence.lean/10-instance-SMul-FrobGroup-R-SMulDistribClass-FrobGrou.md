@@ -49,7 +49,7 @@ content_hash: 31906f183eaa
 ## 1 · `instance [SMul (FrobGroup Γ) R] [SMulDistribClass (FrobGrou…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f5635d046459 noted=f5635d046459 -->

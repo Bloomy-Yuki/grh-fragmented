@@ -40,8 +40,8 @@ content_hash: fbe5ffba3ec4
 - [`New.lintegral_rpow_neg_le_of_measure_sublevel_le`](05-New.lintegral_rpow_neg_le_of_measure_sublevel_le.md#frag-b6878f94)
 
 **Used by:**
-- [`New.DiscreteSeries.integral_rpow_neg_le_of_measure_le`](08-New.DiscreteSeries.integral_rpow_neg_le_of_measure_le.md#frag-9f945ffc)
 - [`integral_formalDegree_mul_two_div_norm_pow_le`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/43-integral_formalDegree_mul_two_div_norm_pow_le.md#frag-f048e098) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`New.DiscreteSeries.integral_rpow_neg_le_of_measure_le`](08-New.DiscreteSeries.integral_rpow_neg_le_of_measure_le.md#frag-9f945ffc)
 <!-- /frag:links -->
 
 <a id="frag-03c394d6"></a>

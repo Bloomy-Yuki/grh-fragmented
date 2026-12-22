@@ -46,7 +46,7 @@ content_hash: 1c7efe35fbee
 ## 1 · `New.exists_GL_smul_single` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5780f2aa15eb noted=5780f2aa15eb -->

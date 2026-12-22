@@ -38,17 +38,17 @@ content_hash: 40c3d22441c6
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.GaloisRep.exists_weak_baseChange`](../../Main/OddRank.lean/12-New.GaloisRep.exists_weak_baseChange.md#frag-2657b7fc) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`trace_restrict_heckeFamily_ne_zero_of_hasNonzeroTraceAround`](18-trace_restrict_heckeFamily_ne_zero_of_hasNonzeroTraceAround.md#frag-46b4504a)
-- [`exists_isWeakBaseChange_of_matching`](28-exists_isWeakBaseChange_of_matching.md#frag-74c118c6)
 - [`exists_eigenvector_of_isTransferLevel`](27-exists_eigenvector_of_isTransferLevel.md#frag-fbf6a207)
+- [`exists_isWeakBaseChange_of_matching`](28-exists_isWeakBaseChange_of_matching.md#frag-74c118c6)
+- [`New.GaloisRep.exists_weak_baseChange`](../../Main/OddRank.lean/12-New.GaloisRep.exists_weak_baseChange.md#frag-2657b7fc) · `src/Lib/GaloisRep/Main/OddRank.lean`
 <!-- /frag:links -->
 
 <a id="frag-0cbcc094"></a>
 ## 1 · `HasNonzeroTraceAround` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d8633e2f4ef noted=2d8633e2f4ef -->

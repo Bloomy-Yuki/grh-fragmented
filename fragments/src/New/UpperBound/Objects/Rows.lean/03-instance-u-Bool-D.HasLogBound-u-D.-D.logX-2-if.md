@@ -54,7 +54,7 @@ content_hash: b42484de6069
 ## 1 · `instance {u : Bool} : D.HasLogBound u D.ϱ (D.logX / 2 + (if…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=695ee23f6eda noted=695ee23f6eda -->

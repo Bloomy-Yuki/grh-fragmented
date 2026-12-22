@@ -43,15 +43,15 @@ content_hash: 310d5821c82b
 
 **Used by:**
 - [`integrable_coneIntegrand`](../../../SiegelWeil/Tower/RealConeIntegral.lean/11-integrable_coneIntegrand.md#frag-057063b1) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
-- [`integral_thetaOnRealData_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/13-integral_thetaOnRealData_eq_zero.md#frag-4d22b69d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`MixedModel.exists_isSchwartzVector_slice_eq`](../../MixedModel/FockSections.lean/10-MixedModel.exists_isSchwartzVector_slice_eq.md#frag-a5883cb6) · `src/Lib/Weil/MixedModel/FockSections.lean`
+- [`integral_thetaOnRealData_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/13-integral_thetaOnRealData_eq_zero.md#frag-4d22b69d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-d51a5964"></a>
 ## 1 · `isSchwartzVector_integral` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2ff523a62c2c noted=2ff523a62c2c -->

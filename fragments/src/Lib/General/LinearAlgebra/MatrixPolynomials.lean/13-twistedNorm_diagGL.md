@@ -42,9 +42,9 @@ content_hash: 75363af2fa38
 - [`coe_diagGL`](../../Groups/CongruenceSubgroups.lean/10-coe_diagGL.md#frag-f74dc321) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
+- [`exists_conj_map_eq_twistedNorm_diagGL`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/05-exists_conj_map_eq_twistedNorm_diagGL.md#frag-eae1d7ca) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/09-mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm.md#frag-25447036) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`proIwahori_doubleCoset_match`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/12-proIwahori_doubleCoset_match.md#frag-77fa14b1) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`exists_conj_map_eq_twistedNorm_diagGL`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/05-exists_conj_map_eq_twistedNorm_diagGL.md#frag-eae1d7ca) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 <!-- /frag:links -->
 
 <a id="frag-a9208b94"></a>

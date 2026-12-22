@@ -28,7 +28,7 @@
 | 16 | [`theta_tripleWeil_mul_mul_eq_of_mem_Gamma`](16-theta_tripleWeil_mul_mul_eq_of_mem_Gamma.md) | lemma | 311–327 | — | — | ⬜ | *not described yet* |
 | 17 | [`theta_tripleWeil_rat_mul`](17-theta_tripleWeil_rat_mul.md) | lemma | 330–341 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TensorChains.lean](../../../General/LinearAlgebra/TensorChains.lean/README.md) · [ThetaKernelDefs.lean](../../CompactLift/ThetaKernelDefs.lean/README.md) · [Flip.lean](../Flip.lean/README.md)
+**Uses files:** [`src/Lib/General/LinearAlgebra/TensorChains.lean`](../../../General/LinearAlgebra/TensorChains.lean/README.md) · [`src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`](../../CompactLift/ThetaKernelDefs.lean/README.md) · [`src/Lib/Weil/DualPair/Flip.lean`](../Flip.lean/README.md)
 
-**Used by files:** [EdgePairEvaluation.lean](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/README.md)
 <!-- /frag:index -->

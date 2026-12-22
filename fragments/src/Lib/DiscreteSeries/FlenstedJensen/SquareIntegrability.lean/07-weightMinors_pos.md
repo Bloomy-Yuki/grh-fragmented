@@ -48,7 +48,7 @@ content_hash: 3bb93b359148
 ## 1 · `weightMinors_pos` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=68d7efdee9a8 noted=68d7efdee9a8 -->

@@ -45,7 +45,7 @@ content_hash: 15d733bc6e5d
 ## 1 · `instance : 𝔰.besselGraphMeasure.IsHaarMeasure` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=182039492443 noted=182039492443 -->

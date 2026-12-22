@@ -47,7 +47,7 @@ content_hash: 81a51056df99
 ## 1 · `Pairing.IsSafePath` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=89303ab994ca noted=89303ab994ca -->

@@ -41,8 +41,8 @@ content_hash: 08b32344bfe5
 - [`mem_transporter_iff_and_card`](09-mem_transporter_iff_and_card.md#frag-a9ddcaa0)
 
 **Used by:**
-- [`classSum_deltaForm`](22-classSum_deltaForm.md#frag-0b8b1aa6)
 - [`sum_deltaForm_apply_rep`](18-sum_deltaForm_apply_rep.md#frag-1bde7394)
+- [`classSum_deltaForm`](22-classSum_deltaForm.md#frag-0b8b1aa6)
 - [`Rows.weylNormSq_deltaForm_le`](../PAdicGauge.lean/15-Rows.weylNormSq_deltaForm_le.md#frag-5fdfb9fc) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`padicModel_mem_uniformClosure`](../../../GaloisRep/WeightCongruence.lean/20-padicModel_mem_uniformClosure.md#frag-c5055112) · `src/Lib/GaloisRep/WeightCongruence.lean`
 <!-- /frag:links -->
@@ -51,7 +51,7 @@ content_hash: 08b32344bfe5
 ## 1 · `card_transporter` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=64470e07567b noted=64470e07567b -->

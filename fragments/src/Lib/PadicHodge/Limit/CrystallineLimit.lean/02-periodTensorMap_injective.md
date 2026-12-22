@@ -50,7 +50,7 @@ content_hash: b233a3214c1b
 ## 1 · `periodTensorMap_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cbc77009017d noted=cbc77009017d -->

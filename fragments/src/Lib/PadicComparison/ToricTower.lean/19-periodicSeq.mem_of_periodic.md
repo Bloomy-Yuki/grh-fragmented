@@ -39,15 +39,15 @@ content_hash: d1a9e6db3453
 - [`periodicSeq`](16-compatibleRootsAt-and-2-more.md#frag-b8a57649)
 
 **Used by:**
-- [`PadicTest.exists_rootSystem_periodicSeq`](30-PadicTest.exists_rootSystem_periodicSeq.md#frag-10f7caa5)
 - [`periodicSeq.koszulExact_shift`](20-periodicSeq.koszulExact_shift.md#frag-f8b4bd85)
+- [`PadicTest.exists_rootSystem_periodicSeq`](30-PadicTest.exists_rootSystem_periodicSeq.md#frag-10f7caa5)
 <!-- /frag:links -->
 
 <a id="frag-5b736be8"></a>
 ## 1 · `periodicSeq.mem_of_periodic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e9a401010ba0 noted=e9a401010ba0 -->

@@ -50,7 +50,7 @@ content_hash: ccf47baa0e45
 ## 1 · `mem_smul_intVectors_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c6c457f33f3a noted=c6c457f33f3a -->

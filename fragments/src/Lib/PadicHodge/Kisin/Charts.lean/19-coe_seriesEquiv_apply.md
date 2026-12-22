@@ -48,7 +48,7 @@ content_hash: 16549104e97d
 ## 1 · `coe_seriesEquiv_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3220650af7b2 noted=3220650af7b2 -->

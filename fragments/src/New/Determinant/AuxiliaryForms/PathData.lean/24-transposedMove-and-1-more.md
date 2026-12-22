@@ -44,14 +44,14 @@ content_hash: bf2584c00f7e
 - [`gridHarmonic`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1f1c35a6) · `src/New/UpperBound/Objects/Parameters.lean`
 
 **Used by:**
-- [`sum_formMap_eq_of_squareLaw`](../Turns.lean/35-sum_formMap_eq_of_squareLaw.md#frag-0d50c1c5) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`exists_squareLaw_grid_hasAbsUpToNormPower`](../Turns.lean/28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-2502717f) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`formRep_formMap_column_tupleAction`](../GridFirstColumns.lean/10-formRep_formMap_column_tupleAction.md#frag-4dedebb1) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`columnPeriod_eq_mul_rowPeriod`](../DiagonalTurns.lean/26-columnPeriod_eq_mul_rowPeriod.md#frag-a48a6955) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`columnPeriod`](../DiagonalTurns.lean/14-columnPeriod.md#frag-a737d22b) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`pointTransposedLift_eq_sum`](../GridFirstColumns.lean/18-pointTransposedLift_eq_sum.md#frag-c9bd6b17) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`rowPeriod`](../DiagonalTurns.lean/15-rowPeriod.md#frag-e0591bfb) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`columnPeriod_eq_mul_rowPeriod`](../DiagonalTurns.lean/26-columnPeriod_eq_mul_rowPeriod.md#frag-a48a6955) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`formRep_formMap_column_tupleAction`](../GridFirstColumns.lean/10-formRep_formMap_column_tupleAction.md#frag-4dedebb1) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`pointTransposedLift_eq_sum`](../GridFirstColumns.lean/18-pointTransposedLift_eq_sum.md#frag-c9bd6b17) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`formMap`](39-columnEdge-and-3-more.md#frag-f9ca464d)
+- [`exists_squareLaw_grid_hasAbsUpToNormPower`](../Turns.lean/28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-27b4f146) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`sum_formMap_eq_of_squareLaw`](../Turns.lean/35-sum_formMap_eq_of_squareLaw.md#frag-0d50c1c5) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](../LastPath.lean/36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-25f1e4a0) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 <!-- /frag:links -->
 

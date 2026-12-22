@@ -47,7 +47,7 @@ content_hash: 25cc86b3b351
 ## 1 · `weightedSum_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0ee95518a137 noted=0ee95518a137 -->

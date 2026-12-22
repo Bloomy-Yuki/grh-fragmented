@@ -39,22 +39,22 @@ content_hash: 0e7aa5b65606
 - [`FinPlace.comap`](16-FinPlace.comap-and-1-more.md#frag-62d65ec4)
 
 **Used by:**
-- [`exists_places_above_one_side`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/07-exists_places_above_one_side.md#frag-17ef56e1) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
-- [`range_intTrace_stepField_eq_top`](../../../ClassField/Grunwald.lean/14-range_intTrace_stepField_eq_top.md#frag-1a044e0b) · `src/Lib/ClassField/Grunwald.lean`
-- [`New.exists_sq_add_sq_quadraticAlgebra`](../../Landherr.lean/05-New.exists_sq_add_sq_quadraticAlgebra.md#frag-37dfb163) · `src/Lib/Adelic/Landherr.lean`
 - [`adeleMap_mem_Ô`, `adeleMap_injective`](82-adeleMap_mem_O-and-4-more.md#frag-4c240fe9)
 - [`instance : Infinite (FinPlace E)`](../StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-73d52b2c) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
-- [`abelianLift_artinMap_eq_one_iff`](../../../ClassField/Global/NormTheorems.lean/07-abelianLift_artinMap_eq_one_iff.md#frag-7eb57df9) · `src/Lib/ClassField/Global/NormTheorems.lean`
-- [`IsSplitPrimeToDisc.exists_place_above_ne`](../../../GaloisRep/Main/QuadraticStep.lean/03-IsSplitPrimeToDisc.exists_place_above_ne.md#frag-8106d4d2) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
+- [`New.exists_sq_add_sq_quadraticAlgebra`](../../Landherr.lean/05-New.exists_sq_add_sq_quadraticAlgebra.md#frag-37dfb163) · `src/Lib/Adelic/Landherr.lean`
 - [`relIndex_norm_unit_pow`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/23-relIndex_norm_unit_pow.md#frag-8f48bdcc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`abelianLift_artinMap_eq_one_iff`](../../../ClassField/Global/NormTheorems.lean/07-abelianLift_artinMap_eq_one_iff.md#frag-7eb57df9) · `src/Lib/ClassField/Global/NormTheorems.lean`
+- [`range_intTrace_stepField_eq_top`](../../../ClassField/Grunwald.lean/14-range_intTrace_stepField_eq_top.md#frag-1a044e0b) · `src/Lib/ClassField/Grunwald.lean`
 - [`eventually_mem_of_baseChangeGf_congr`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/21-eventually_mem_of_baseChangeGf_congr.md#frag-d3f8bbcb) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`exists_places_above_one_side`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/07-exists_places_above_one_side.md#frag-17ef56e1) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`IsSplitPrimeToDisc.exists_place_above_ne`](../../../GaloisRep/Main/QuadraticStep.lean/03-IsSplitPrimeToDisc.exists_place_above_ne.md#frag-8106d4d2) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 <!-- /frag:links -->
 
 <a id="frag-eb7381a0"></a>
 ## 1 · `FinPlace.comap_surjective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4804ff22deec noted=4804ff22deec -->

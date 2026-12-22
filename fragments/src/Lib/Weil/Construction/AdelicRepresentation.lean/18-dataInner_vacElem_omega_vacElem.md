@@ -46,16 +46,16 @@ content_hash: 1b5c21ab7c74
 - [`conj_delta_mul_weilRep_vacElem`](../WeilOperators.lean/16-conj_delta_mul_weilRep_vacElem.md#frag-83e403f6) · `src/Lib/Weil/Construction/WeilOperators.lean`
 
 **Used by:**
-- [`code`](50-theta_rho-and-1-more.md#frag-34d4b9b8)
-- [`zeroTerm_omega_levi`](../../MixedModel/ThetaInvariance.lean/12-zeroTerm_omega_levi.md#frag-892892df) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`dataInner_omega_vacElem_omega`](19-norm_omega_le-and-2-more.md#frag-fe366908)
+- [commands](50-theta_rho-and-1-more.md#frag-34d4b9b8)
+- [`zeroTerm_omega_levi`](../../MixedModel/ThetaInvariance.lean/12-zeroTerm_omega_levi.md#frag-892892df) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 <!-- /frag:links -->
 
 <a id="frag-b4c16f73"></a>
 ## 1 · `dataInner_vacElem_omega_vacElem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1a4b6ccaaf98 noted=1a4b6ccaaf98 -->

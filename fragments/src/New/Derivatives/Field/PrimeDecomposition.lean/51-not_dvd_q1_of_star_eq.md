@@ -51,7 +51,7 @@ content_hash: bf8950f0ceff
 ## 1 · `not_dvd_q₁_of_star_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f2e303581ddc noted=f2e303581ddc -->

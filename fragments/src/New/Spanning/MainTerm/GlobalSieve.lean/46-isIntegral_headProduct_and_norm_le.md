@@ -52,8 +52,8 @@ content_hash: e2979ee98d67
 - [`inv_norm_prod_frameScaleSq_le`](42-inv_norm_prod_frameScaleSq_le.md#frag-eccdc839)
 
 **Used by:**
-- [`sum_globalWeight_le`](48-sum_globalWeight_le.md#frag-a9efd7ce)
 - [`globalWeight_scaledHead_le`](47-globalWeight_scaledHead_le.md#frag-baa5399d)
+- [`sum_globalWeight_le`](48-sum_globalWeight_le.md#frag-a9efd7ce)
 <!-- /frag:links -->
 
 <a id="frag-07bdfc39"></a>

@@ -40,24 +40,24 @@ content_hash: 72ae5eece3bb
 - [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`z_smul_map_mem_smallPart`](../../../New/Congruences/Lifting/SafeMoves.lean/04-z_smul_map_mem_smallPart.md#frag-028f4ab5) · `src/New/Congruences/Lifting/SafeMoves.lean`
-- [`TateTwist.pow_smul_eq_zero`](18-TateTwist.pow_smul_eq_zero.md#frag-0693fe71)
+- [commands, `instance : DistribMulAction (FrobGroup Γ) (DiagTensor ρ)`, `instance : SMulCommClass (FrobGroup Γ) ℤ_[p] (DiagTensor ρ)`, `map`, `pair` …](08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-406cf8bb)
+- [`induction`, `_root_.New.Lift.diagTensor_induction`](09-induction-and-2-more.md#frag-9f332f02)
+- [`instance [SMul (FrobGroup Γ) R] [SMulDistribClass (FrobGrou…`](10-instance-SMul-FrobGroup-R-SMulDistribClass-FrobGrou.md#frag-55eb6a80)
+- [`smallPart`](13-smallPart.md#frag-a2ed6434)
 - [`smul_mem_smallPart`](15-smul_mem_smallPart.md#frag-0a784878)
-- [`_root_.New.Lift.diagTensor_induction`, `induction`](09-induction-and-2-more.md#frag-147cb3e1)
-- [`Pairing.nsmul_modPairing_eq_coboundary`](../../../New/Congruences/Lifting/CupProductBound.lean/16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-2a1e59da) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`map`, `mk`, `instance : DistribMulAction (FrobGroup Γ) (DiagTensor ρ)`, `code`, `instance : SMulCommClass (FrobGroup Γ) ℤ_[p] (DiagTensor ρ)` …](08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-2ae263bf)
+- [`TateTwist.pow_smul_eq_zero`](18-TateTwist.pow_smul_eq_zero.md#frag-0693fe71)
+- [`TateTwist.oneTmul`](19-TateTwist.oneTmul.md#frag-64637e4e)
+- [`TateTwist.exists_eq_phi_smul_sub`](22-TateTwist.exists_eq_phi_smul_sub.md#frag-df09f490)
+- [`TateTwist.exists_sub_mk_one_mem_smallPart_of_phi_smul_sub_mem`](23-TateTwist.exists_sub_mk_one_mem_smallPart_of_phi_smul_sub_me.md#frag-7ccac265)
+- [`TateTwist.eventually_map_smul_sub_mem_smallPart`](25-TateTwist.eventually_map_smul_sub_mem_smallPart.md#frag-b81b7fcf)
+- [`TateTwist.smallPart_spec`](26-TateTwist.smallPart_spec.md#frag-f3f3aab9)
+- [`Ambient`](../Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Pairing.wittPairing`](../../../New/Congruences/Lifting/CupProductBound.lean/07-Pairing.wittPairing-and-3-more.md#frag-921a711a) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.smul_wittPairing`](../../../New/Congruences/Lifting/CupProductBound.lean/11-Pairing.smul_wittPairing.md#frag-763f43d4) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`eventually_smul_sub_mem_smallPart`](../../../New/Congruences/Lifting/CupProductBound.lean/14-eventually_smul_sub_mem_smallPart.md#frag-3464d2bb) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`Pairing.phi_smul_sub_mem_smallPart`](../../../New/Congruences/Lifting/CupProductBound.lean/15-Pairing.phi_smul_sub_mem_smallPart.md#frag-3c194b9b) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`instance [SMul (FrobGroup Γ) R] [SMulDistribClass (FrobGrou…`](10-instance-SMul-FrobGroup-R-SMulDistribClass-FrobGrou.md#frag-55eb6a80)
-- [`TateTwist.oneTmul`](19-TateTwist.oneTmul.md#frag-64637e4e)
-- [`Pairing.smul_wittPairing`](../../../New/Congruences/Lifting/CupProductBound.lean/11-Pairing.smul_wittPairing.md#frag-763f43d4) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`TateTwist.exists_sub_mk_one_mem_smallPart_of_phi_smul_sub_mem`](23-TateTwist.exists_sub_mk_one_mem_smallPart_of_phi_smul_sub_me.md#frag-7ccac265)
-- [`Pairing.wittPairing`](../../../New/Congruences/Lifting/CupProductBound.lean/07-Pairing.wittPairing-and-3-more.md#frag-921a711a) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`smallPart`](13-smallPart.md#frag-a2ed6434)
-- [`Ambient`](../Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
-- [`TateTwist.eventually_map_smul_sub_mem_smallPart`](25-TateTwist.eventually_map_smul_sub_mem_smallPart.md#frag-b81b7fcf)
-- [`TateTwist.exists_eq_phi_smul_sub`](22-TateTwist.exists_eq_phi_smul_sub.md#frag-df09f490)
-- [`TateTwist.smallPart_spec`](26-TateTwist.smallPart_spec.md#frag-f3f3aab9)
+- [`Pairing.nsmul_modPairing_eq_coboundary`](../../../New/Congruences/Lifting/CupProductBound.lean/16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-2a1e59da) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`z_smul_map_mem_smallPart`](../../../New/Congruences/Lifting/SafeMoves.lean/04-z_smul_map_mem_smallPart.md#frag-028f4ab5) · `src/New/Congruences/Lifting/SafeMoves.lean`
 <!-- /frag:links -->
 
 <a id="frag-5377805c"></a>

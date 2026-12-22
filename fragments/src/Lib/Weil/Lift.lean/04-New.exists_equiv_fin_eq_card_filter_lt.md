@@ -47,7 +47,7 @@ content_hash: 884dd5dbb9c9
 ## 1 · `New.exists_equiv_fin_eq_card_filter_lt` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=59cb0346efeb noted=59cb0346efeb -->

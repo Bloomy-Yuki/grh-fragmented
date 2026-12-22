@@ -49,7 +49,7 @@ content_hash: 6c4f017edc97
 ## 1 · `proj_boundary_of_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8ebaa238e3ac noted=8ebaa238e3ac -->

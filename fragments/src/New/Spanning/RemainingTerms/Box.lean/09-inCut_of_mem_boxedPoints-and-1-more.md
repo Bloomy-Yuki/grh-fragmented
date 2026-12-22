@@ -44,9 +44,9 @@ content_hash: b5bdc5013ee1
 - [`reducedIndicator`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-0c8326b5) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`tsum_schurWeight_fibre_le`](../SchurOrbit.lean/19-tsum_schurWeight_fibre_le.md#frag-2f13a687) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`HasCellRank.norm_sharedVectors_le`](../FrameCount.lean/16-HasCellRank.norm_sharedVectors_le.md#frag-5ef72c0f) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 - [`mem_frameBox_of_mem_boxedPoints`](16-mem_frameBox_of_mem_boxedPoints.md#frag-6e13dc8b)
+- [`HasCellRank.norm_sharedVectors_le`](../FrameCount.lean/16-HasCellRank.norm_sharedVectors_le.md#frag-5ef72c0f) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`tsum_schurWeight_fibre_le`](../SchurOrbit.lean/19-tsum_schurWeight_fibre_le.md#frag-2f13a687) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`HasCellRank.exists_majorant_lintegral_le_kernelBound`](../SchurOrbit.lean/20-HasCellRank.exists_majorant_lintegral_le_kernelBound.md#frag-b0d85ce1) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`exists_isNearRepresentative_of_besselKernel_ne_zero`](../Size.lean/13-exists_isNearRepresentative_of_besselKernel_ne_zero.md#frag-ce8a3cd7) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`mem_boxedPoints_of_classCutoff_ne_zero`](../../Unfolding/Packing.lean/07-mem_boxedPoints_of_classCutoff_ne_zero.md#frag-fa64effa) · `src/New/Spanning/Unfolding/Packing.lean`

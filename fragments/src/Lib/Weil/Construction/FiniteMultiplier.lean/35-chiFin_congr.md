@@ -42,19 +42,19 @@ content_hash: f73960a80e8d
 - [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 
 **Used by:**
-- [`chiFin_det_eq_one_of_mem`, `IsSaturating.glMultiplier_eq`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-31f712ce)
-- [`glMultiplier_eq_pow_of_local`](48-glMultiplier_eq_pow_of_local.md#frag-3e5c3150)
-- [`chiFin_denominatorIdele_star`](39-chiFin_star-and-1-more.md#frag-639fd134)
-- [`chiFin_denominatorIdele_inv`](38-chiFin_denominatorIdele_inv.md#frag-b087afaa)
-- [`glMultiplier_mul_of_map_evalAt_eq_one`](44-glMultiplier_mul_of_map_evalAt_eq_one.md#frag-db68d88c)
 - [`SiegelWeil.vacuumCoeff_eq_spaceChar`](../../../SiegelWeil/RallisInner/SharpData.lean/25-SiegelWeil.vacuumCoeff_eq_spaceChar.md#frag-dd32d511) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`IsSaturating.glMultiplier_eq`, `chiFin_det_eq_one_of_mem`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-4ef64422)
+- [`chiFin_denominatorIdele_inv`](38-chiFin_denominatorIdele_inv.md#frag-b087afaa)
+- [`chiFin_denominatorIdele_star`](39-chiFin_star-and-1-more.md#frag-639fd134)
+- [`glMultiplier_mul_of_map_evalAt_eq_one`](44-glMultiplier_mul_of_map_evalAt_eq_one.md#frag-db68d88c)
+- [`glMultiplier_eq_pow_of_local`](48-glMultiplier_eq_pow_of_local.md#frag-3e5c3150)
 <!-- /frag:links -->
 
 <a id="frag-b044c023"></a>
 ## 1 · `chiFin_congr` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=35b3574ce83f noted=35b3574ce83f -->

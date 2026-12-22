@@ -46,41 +46,41 @@ content_hash: 36a64954a82f
 - [`signMatrix_mul_self`](../../../General/Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-0cd1c26a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`sq_le_norm_det_blockDiagPart`](../../FlenstedJensen/SquareIntegrability.lean/06-sq_le_norm_det_blockDiagPart.md#frag-266c8eaa) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`Fock.realVac_mulVec_of_mem_blockDiagAlg`](../../../Weil/DualPair/WeilAction.lean/23-Fock.realVac_mulVec_of_mem_blockDiagAlg.md#frag-335e13eb) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`prod_weightMinors_toSquareBlock`](../../Character/WeylCharacterFormula.lean/31-prod_weightMinors_toSquareBlock.md#frag-3974fc6e) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`dsCoeff_polar`](../../FlenstedJensen/PsiKTypes.lean/06-dsCoeff_polar.md#frag-3da6f764) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`New.Exchange.mulSingle_mem_blockDiagAlg`](../../../../New/Determinant/Exchange/NegativeIndices.lean/05-New.Exchange.mulSingle_mem_blockDiagAlg.md#frag-5388dd4f) · `src/New/Determinant/Exchange/NegativeIndices.lean`
-- [`dsCoeff_of_mem_maxCompactU`](../../FlenstedJensen/PsiKTypes.lean/10-dsCoeff_of_mem_maxCompactU.md#frag-5937106d) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`IsHCParam.gramForm_conjWeylRep_eq_dsCoeff`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/24-IsHCParam.gramForm_conjWeylRep_eq_dsCoeff.md#frag-5f0fc4dd) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
-- [`IsInCornerBlock.conj_sub_one`](../ModelFunction.lean/12-IsInCornerBlock.conj_sub_one.md#frag-62048dfe) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
-- [`New.integral_circle_weightMinors_div`](../../FlenstedJensen/PsiKTypes.lean/14-New.integral_circle_weightMinors_div.md#frag-66cedfdd) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`exists_analytic_path`](../HighestVectorExtension.lean/11-exists_analytic_path.md#frag-6b924328) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
-- [`signBlocksHom`](../../FlenstedJensen/FlagDensities.lean/31-signBlocksHom.md#frag-72b05e5d) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`integral_haarK_mul_left_of_density`](../../FlenstedJensen/FlagDensities.lean/36-integral_haarK_mul_left_of_density.md#frag-780c2836) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`New.eventually_integral_conj_weightMinors_mul_dsCoeff`](../../FlenstedJensen/PsiKTypes.lean/17-New.eventually_integral_conj_weightMinors_mul_dsCoeff.md#frag-78ea3ce5) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`vacuumFn_mulVec_of_mem_maxCompact`](../../../Weil/DualPair/WeilAction.lean/24-vacuumFn_mulVec_of_mem_maxCompact.md#frag-7a11123a) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`coneIntegrand_tateVector`](../../../SiegelWeil/Tower/TestVector.lean/21-coneIntegrand_tateVector.md#frag-87532250) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`orbital_eq_char_sub_offOrbitIntegral`](../../Character/OpenOrbitIntegral.lean/15-orbital_eq_char_sub_offOrbitIntegral.md#frag-90befe24) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`fderiv_eq_on_blockDiagAlg`](07-fderiv_eq_on_blockDiagAlg.md#frag-91f2c212)
 - [`exists_maxCompactU_of_blocks`](../../Character/WeylCharacterFormula.lean/29-exists_maxCompactU_of_blocks.md#frag-970eec1f) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`weilMultiplier_mul_of_mem_maxCompact`](../../../Weil/DualPair/WeilAction.lean/25-weilMultiplier_mul_of_mem_maxCompact.md#frag-9ab6db03) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`prod_weightMinors_toSquareBlock`](../../Character/WeylCharacterFormula.lean/31-prod_weightMinors_toSquareBlock.md#frag-3974fc6e) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`kTypeChar_diagTorusK_eq_trace_schur`](../../Character/WeylCharacterFormula.lean/32-kTypeChar_diagTorusK_eq_trace_schur.md#frag-a6012c8a) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`norm_noncompactPart_mul_of_mem_blockDiagAlg`](../../../../New/Appendix/DiscreteSeries/Localization.lean/26-norm_noncompactPart_mul_of_mem_blockDiagAlg.md#frag-b0370069) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`exists_weightMinors_conj_reducedExp_eq_cexp`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/10-exists_weightMinors_conj_reducedExp_eq_cexp.md#frag-c09300ce) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
-- [`Fock.realWeil_polyVector_of_mem_blockDiagAlg`](../../../Weil/DualPair/WeilAction.lean/27-Fock.realWeil_polyVector_of_mem_blockDiagAlg.md#frag-c615c253) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`diagTorusK`](08-diagTorusK.md#frag-c7ca2758)
-- [`IsHolOfWeight.integral_mul_conj_weightMinors`](../HighestVectorExtension.lean/30-IsHolOfWeight.integral_mul_conj_weightMinors.md#frag-d1aad90a) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
-- [`New.exists_expU_eq_maxCompactU`](../HighestVectorExtension.lean/02-New.exists_expU_eq_maxCompactU.md#frag-d72e51dc) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`signBlocksHom`](../../FlenstedJensen/FlagDensities.lean/31-signBlocksHom.md#frag-72b05e5d) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
 - [`signBlocksHom_surjective`](../../FlenstedJensen/FlagDensities.lean/33-signBlocksHom_surjective.md#frag-ee334cc9) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`integral_haarK_mul_left_of_density`](../../FlenstedJensen/FlagDensities.lean/36-integral_haarK_mul_left_of_density.md#frag-780c2836) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`dsCoeff_polar`](../../FlenstedJensen/PsiKTypes.lean/06-dsCoeff_polar.md#frag-3da6f764) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`dsCoeff_of_mem_maxCompactU`](../../FlenstedJensen/PsiKTypes.lean/10-dsCoeff_of_mem_maxCompactU.md#frag-5937106d) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`New.integral_circle_weightMinors_div`](../../FlenstedJensen/PsiKTypes.lean/14-New.integral_circle_weightMinors_div.md#frag-66cedfdd) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`New.eventually_integral_conj_weightMinors_mul_dsCoeff`](../../FlenstedJensen/PsiKTypes.lean/17-New.eventually_integral_conj_weightMinors_mul_dsCoeff.md#frag-78ea3ce5) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`sq_le_norm_det_blockDiagPart`](../../FlenstedJensen/SquareIntegrability.lean/06-sq_le_norm_det_blockDiagPart.md#frag-266c8eaa) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`norm_dsCoeff_sq_mul_det_pow_le_one`](../../FlenstedJensen/SquareIntegrability.lean/10-norm_dsCoeff_sq_mul_det_pow_le_one.md#frag-eeb44754) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`New.exists_expU_eq_maxCompactU`](../HighestVectorExtension.lean/02-New.exists_expU_eq_maxCompactU.md#frag-d72e51dc) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`exists_analytic_path`](../HighestVectorExtension.lean/11-exists_analytic_path.md#frag-6b924328) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`IsHolOfWeight.integral_mul_conj_weightMinors`](../HighestVectorExtension.lean/30-IsHolOfWeight.integral_mul_conj_weightMinors.md#frag-d1aad90a) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`fderiv_eq_on_blockDiagAlg`](07-fderiv_eq_on_blockDiagAlg.md#frag-91f2c212)
+- [`diagTorusK`](08-diagTorusK.md#frag-c7ca2758)
+- [`IsInCornerBlock.conj_sub_one`](../ModelFunction.lean/12-IsInCornerBlock.conj_sub_one.md#frag-62048dfe) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
+- [`coneIntegrand_tateVector`](../../../SiegelWeil/Tower/TestVector.lean/21-coneIntegrand_tateVector.md#frag-87532250) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`Fock.realVac_mulVec_of_mem_blockDiagAlg`](../../../Weil/DualPair/WeilAction.lean/23-Fock.realVac_mulVec_of_mem_blockDiagAlg.md#frag-335e13eb) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`vacuumFn_mulVec_of_mem_maxCompact`](../../../Weil/DualPair/WeilAction.lean/24-vacuumFn_mulVec_of_mem_maxCompact.md#frag-7a11123a) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`weilMultiplier_mul_of_mem_maxCompact`](../../../Weil/DualPair/WeilAction.lean/25-weilMultiplier_mul_of_mem_maxCompact.md#frag-9ab6db03) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`Fock.realWeil_polyVector_of_mem_blockDiagAlg`](../../../Weil/DualPair/WeilAction.lean/27-Fock.realWeil_polyVector_of_mem_blockDiagAlg.md#frag-c615c253) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`exists_weightMinors_conj_reducedExp_eq_cexp`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/10-exists_weightMinors_conj_reducedExp_eq_cexp.md#frag-c09300ce) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`norm_noncompactPart_mul_of_mem_blockDiagAlg`](../../../../New/Appendix/DiscreteSeries/Localization.lean/26-norm_noncompactPart_mul_of_mem_blockDiagAlg.md#frag-b0370069) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`New.Exchange.mulSingle_mem_blockDiagAlg`](../../../../New/Determinant/Exchange/NegativeIndices.lean/05-New.Exchange.mulSingle_mem_blockDiagAlg.md#frag-5388dd4f) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 <!-- /frag:links -->
 
 <a id="frag-2357a903"></a>
 ## 1 · `mem_maxCompactU` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2eb194669fe2 noted=2eb194669fe2 -->

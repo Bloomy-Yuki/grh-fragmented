@@ -47,7 +47,7 @@ content_hash: b6dd683688b7
 ## 1 · `measurable_flatChart` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=913767d16fef noted=913767d16fef -->

@@ -37,23 +37,24 @@ content_hash: 7097957c3916
 
 **Depends on:**
 - [`mass`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-0aedeaa9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`classSum_one_pos`](../../Adelic/Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-dff9cf91) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
-- [`card_sq_mul_mass_mul_prod_le`](../../../New/Spanning/Unfolding/FillingAdmissible.lean/18-card_sq_mul_mass_mul_prod_le.md#frag-10a0f08b) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`targetDim_mul_sum_hilbertSchmidtNorm_sq_le`](../../../New/Spanning/SecondMoment/SpanningTheorem.lean/18-targetDim_mul_sum_hilbertSchmidtNorm_sq_le.md#frag-6deeb352) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
 - [`New.abs_log_mass_ratio_sub_le`](../OneVector/SiegelClassSum.lean/21-New.abs_log_mass_ratio_sub_le.md#frag-8596a373) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`mainSecondMoment_div_identitySecondMoment_mem_Icc`](../../../New/Spanning/Unfolding/FillingAdmissible.lean/25-mainSecondMoment_div_identitySecondMoment_mem_Icc.md#frag-9b3ab0c8) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`targetDim_mul_sum_hilbertSchmidtNorm_sq_le`](../../../New/Spanning/SecondMoment/SpanningTheorem.lean/18-targetDim_mul_sum_hilbertSchmidtNorm_sq_le.md#frag-6deeb352) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`card_sq_mul_mass_mul_prod_le`](../../../New/Spanning/Unfolding/FillingAdmissible.lean/18-card_sq_mul_mass_mul_prod_le.md#frag-10a0f08b) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`card_mul_card_classes_mul_prod_le`](../../../New/Spanning/Unfolding/FillingAdmissible.lean/19-card_mul_card_classes_mul_prod_le.md#frag-cfd4e507) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`mainSecondMoment_nonneg`](../../../New/Spanning/Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dc83ac6b) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`prod_frameMass_mul_le`](../../../New/Spanning/Unfolding/FrameMass.lean/16-prod_frameMass_mul_le.md#frag-f08ded0a) · `src/New/Spanning/Unfolding/FrameMass.lean`
 - [`abs_log_mainSecondMoment_div_identitySecondMoment_sub_le`](../../../New/Spanning/Unfolding/FillingAdmissible.lean/24-abs_log_mainSecondMoment_div_identitySecondMoment_sub_le.md#frag-f46c6e45) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`mainSecondMoment_div_identitySecondMoment_mem_Icc`](../../../New/Spanning/Unfolding/FillingAdmissible.lean/25-mainSecondMoment_div_identitySecondMoment_mem_Icc.md#frag-9b3ab0c8) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`prod_frameMass_mul_le`](../../../New/Spanning/Unfolding/FrameMass.lean/16-prod_frameMass_mul_le.md#frag-f08ded0a) · `src/New/Spanning/Unfolding/FrameMass.lean`
+- [`mainSecondMoment_nonneg`](../../../New/Spanning/Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dc83ac6b) · `src/New/Spanning/Unfolding/Terms.lean`
 <!-- /frag:links -->
 
 <a id="frag-e1afd8fd"></a>
 ## 1 · `mass_pos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=135dd9a06c44 noted=135dd9a06c44 -->
@@ -63,7 +64,7 @@ mass is the sum of `1/#(Γ ∩ g K₀ g⁻¹)` over the classes `Γ g K₀` in t
 of rank `l`, where `Γ` is the image of `U_l(E)` and `K₀` the stabiliser of `Ô^l`. -/
 lemma mass_pos (l : ℕ) : 0 < mass E l := classSum_one_pos
 ```
-<sub>`frag:e1afd8fd` · L106–109 · uses [`mass`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-0aedeaa9)</sub>
+<sub>`frag:e1afd8fd` · L106–109 · uses [`mass`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-0aedeaa9), [`classSum_one_pos`](../../Adelic/Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-dff9cf91)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

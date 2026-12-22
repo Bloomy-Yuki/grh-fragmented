@@ -39,30 +39,30 @@ content_hash: 5fbde79b25a0
 - [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`coordMatrix_rankOneMaps`](../KernelDecay.lean/06-coordMatrix_rankOneMaps.md#frag-01ab07a1) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`hasIntegrableTerms_integrated_schrodingerOp`](../ThetaIntegrals.lean/11-hasIntegrableTerms_integrated_schrodingerOp.md#frag-0de5ef91) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [`zeroTerm_doubleDatum_rho`](../../../SiegelWeil/RallisInner/Doubling.lean/12-zeroTerm_doubleDatum_rho.md#frag-0df48984) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`Space.mem_adelicPoints_span_col_iff`](../KernelDecay.lean/05-Space.mem_adelicPoints_span_col_iff.md#frag-18f8f83e) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`Space.mul_coordMatrix_ne_zero`](03-Space.mul_coordMatrix_ne_zero.md#frag-1ac22028)
 - [`pairWeil_rho_shiftMatrix`](../../../SiegelWeil/RallisInner/Doubling.lean/13-pairWeil_rho_shiftMatrix.md#frag-25a833ef) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`mul_eq_zero_of_zeroTerm_ne_zero`](../../../SiegelWeil/RallisInner/Doubling.lean/14-mul_eq_zero_of_zeroTerm_ne_zero.md#frag-2eebbc38) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`theta_sub_zeroTerm_rho_ratMap`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/07-theta_sub_zeroTerm_rho_ratMap.md#frag-3e6835ac) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
-- [`_root_.New.Space.exists_smul_col_mem_latticeBall`](../ThetaIntegrals.lean/08-_root_.New.Space.exists_smul_col_mem_latticeBall.md#frag-48adb66a) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
-- [`pairTheta_decay_of_onto`](../KernelDecay.lean/13-pairTheta_decay_of_onto.md#frag-699189fe) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 - [`IsShortPair`](../KernelDecay.lean/03-IsShortPair.md#frag-80cbfd41) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 - [`Space.move_vecAtPoint_col`](../KernelDecay.lean/04-Space.move_vecAtPoint_col.md#frag-8e706a16) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`Space.mem_adelicPoints_span_col_iff`](../KernelDecay.lean/05-Space.mem_adelicPoints_span_col_iff.md#frag-18f8f83e) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`coordMatrix_rankOneMaps`](../KernelDecay.lean/06-coordMatrix_rankOneMaps.md#frag-01ab07a1) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`pairTheta_decay_of_onto`](../KernelDecay.lean/13-pairTheta_decay_of_onto.md#frag-699189fe) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`pairTheta_decay_of_injective`](../KernelDecay.lean/14-pairTheta_decay_of_injective.md#frag-e0c941dd) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`Space.mul_coordMatrix_ne_zero`](03-Space.mul_coordMatrix_ne_zero.md#frag-881099c2)
 - [`Space.coordMatrix_mul_ne_zero`](04-Space.coordMatrix_mul_ne_zero.md#frag-a6f11571)
-- [`coordMatrix_mul_fromBlocks_eq_fromCols`](../../../../New/Determinant/Exchange/LargeTriple.lean/05-coordMatrix_mul_fromBlocks_eq_fromCols.md#frag-a7b6e18c) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`_root_.New.Space.exists_smul_col_mem_latticeBall`](../ThetaIntegrals.lean/08-_root_.New.Space.exists_smul_col_mem_latticeBall.md#frag-48adb66a) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [`_root_.New.Space.coordMatrix_mul_natCast_smul_ne_zero`](../ThetaIntegrals.lean/09-_root_.New.Space.coordMatrix_mul_natCast_smul_ne_zero.md#frag-ad3af3db) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [`exists_tsum_thetaTerm_schrodingerOp_le`](../ThetaIntegrals.lean/10-exists_tsum_thetaTerm_schrodingerOp_le.md#frag-c6afe3f3) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
-- [`pairTheta_decay_of_injective`](../KernelDecay.lean/14-pairTheta_decay_of_injective.md#frag-e0c941dd) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`hasIntegrableTerms_integrated_schrodingerOp`](../ThetaIntegrals.lean/11-hasIntegrableTerms_integrated_schrodingerOp.md#frag-0de5ef91) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`coordMatrix_mul_fromBlocks_eq_fromCols`](../../../../New/Determinant/Exchange/LargeTriple.lean/05-coordMatrix_mul_fromBlocks_eq_fromCols.md#frag-eea1a91a) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`theta_sub_zeroTerm_rho_ratMap`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/07-theta_sub_zeroTerm_rho_ratMap.md#frag-3e6835ac) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 <!-- /frag:links -->
 
 <a id="frag-7f08aaad"></a>
 ## 1 · `Space.coordMatrix` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=15a16a1034d1 noted=15a16a1034d1 -->

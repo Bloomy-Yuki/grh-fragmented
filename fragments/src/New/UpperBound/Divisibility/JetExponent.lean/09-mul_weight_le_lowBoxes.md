@@ -43,8 +43,8 @@ content_hash: "96959e790407"
 - [`weight_le_liftWeight_sub`](../../../Reduction/Data/LevelAndTwists.lean/04-weight_le_b-and-2-more.md#frag-b2befefd) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
-- [`mul_posPart_weight_le`](17-mul_posPart_weight_le.md#frag-25dd729d)
 - [`lowColumns_lowBoxes_bounds`](12-lowColumns_lowBoxes_bounds.md#frag-f3334015)
+- [`mul_posPart_weight_le`](17-mul_posPart_weight_le.md#frag-25dd729d)
 <!-- /frag:links -->
 
 <a id="frag-07c84bb1"></a>

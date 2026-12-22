@@ -46,19 +46,19 @@ content_hash: 78a659959e14
 **Used by:**
 - [`exists_snocRel`](27-exists_snocRel.md#frag-07f35860)
 - [`snocRel.firstPoint`, `snocRel.lastPoint`](29-snocRel.firstPoint-and-1-more.md#frag-0a3ac2cd)
-- [`snocRel.reindexWitness_comp_split`](32-snocRel.reindexWitness_comp_split.md#frag-0fb45353)
-- [`snocRel.exists_detTensor_boundary_eq`](34-snocRel.exists_detTensor_boundary_eq.md#frag-15727459)
-- [`symbolClass_succ`](35-symbolClass_succ.md#frag-490ceaeb)
-- [`snocRel.split`](31-snocRel.split.md#frag-686ca244)
 - [`snocRel.dropLast`](30-snocRel.dropLast.md#frag-8d8c1a6c)
+- [`snocRel.split`](31-snocRel.split.md#frag-686ca244)
+- [`snocRel.reindexWitness_comp_split`](32-snocRel.reindexWitness_comp_split.md#frag-0fb45353)
 - [`snocRel.detTensor`](33-snocRel.detTensor.md#frag-a4cac604)
+- [`snocRel.exists_detTensor_boundary_eq`](34-snocRel.exists_detTensor_boundary_eq.md#frag-b2c86dd7)
+- [`symbolClass_succ`](35-symbolClass_succ.md#frag-490ceaeb)
 <!-- /frag:links -->
 
 <a id="frag-b923355a"></a>
 ## 1 · `snocRel` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=451a5701326b noted=451a5701326b -->

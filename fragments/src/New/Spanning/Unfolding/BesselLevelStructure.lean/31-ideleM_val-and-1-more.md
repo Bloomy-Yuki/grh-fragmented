@@ -42,18 +42,18 @@ content_hash: 0e712e758675
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`inv_ideleM_smul_mem_iff`](34-inv_ideleM_smul_mem_iff.md#frag-17605ca9)
-- [`submoduleIndex_ideleM_smul_isotropicRows_dvd`](../../RemainingTerms/LinkLattice.lean/22-submoduleIndex_ideleM_smul_isotropicRows_dvd.md#frag-2611ecee) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`v_ideleM_lt_one`](../../Frames/FixedLines.lean/09-v_ideleM_lt_one.md#frag-5fa034c6) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`exists_isFillingData`](../../MainTerm/FillingLevel.lean/22-exists_isFillingData.md#frag-640804b9) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`exists_isLift`](../../RemainingTerms/FrameParts.lean/18-exists_isLift.md#frag-6519d064) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`HasCellRank.exists_isLatticeTranslate`](../../RemainingTerms/SchurOrbit.lean/17-HasCellRank.exists_isLatticeTranslate.md#frag-bca6b809) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`IsFillingData.modulus_levelUnit`](../../MainTerm/GlobalToLocal.lean/22-IsFillingData.modulus_levelUnit.md#frag-dbfa5a97) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`hasLevelLifts_of_col_mem`](../../RemainingTerms/LinkLattice.lean/24-hasLevelLifts_of_col_mem.md#frag-0d0e6704) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`exists_isLift`](../../RemainingTerms/FrameParts.lean/18-exists_isLift.md#frag-6519d064) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`submoduleIndex_ideleM_smul_isotropicRows_dvd`](../../RemainingTerms/LinkLattice.lean/22-submoduleIndex_ideleM_smul_isotropicRows_dvd.md#frag-2611ecee) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`HasCellRank.exists_isLatticeTranslate`](../../RemainingTerms/SchurOrbit.lean/17-HasCellRank.exists_isLatticeTranslate.md#frag-bca6b809) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`inv_ideleM_smul_mem_iff`](34-inv_ideleM_smul_mem_iff.md#frag-17605ca9)
 - [`map_commonPart_le`](../../RemainingTerms/Gain.lean/24-map_commonPart_le.md#frag-5f371e8d) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`submoduleIndex_ideleM_smul_eq`](../../RemainingTerms/LinkLattice.lean/19-submoduleIndex_ideleM_smul_eq.md#frag-7c5f7a19) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`exists_mem_classUnipotent_eq_one_add_smul`](../ReducedPoints.lean/05-exists_mem_classUnipotent_eq_one_add_smul.md#frag-92f3a725) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`hasLevelLifts_of_col_mem`](../../RemainingTerms/LinkLattice.lean/24-hasLevelLifts_of_col_mem.md#frag-0d0e6704) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`exists_lift_mem_linkedX₀_iff_exists_orthogonal`](../../RemainingTerms/LinkVectors.lean/11-exists_lift_mem_linkedX0_iff_exists_orthogonal.md#frag-958059ee) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
+- [`exists_mem_classUnipotent_eq_one_add_smul`](../ReducedPoints.lean/05-exists_mem_classUnipotent_eq_one_add_smul.md#frag-92f3a725) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-f6cd77b7"></a>

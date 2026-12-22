@@ -43,21 +43,21 @@ content_hash: 02e1b5c90915
 - [`star_singleAdele`](../../../Adelic/Adeles/Basic.lean/78-star_singleAdele.md#frag-abcfd64b) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/08-New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots.md#frag-98a5cc60) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`atUniformizer_star`](../../Avatar/HeckeBaseChange.lean/07-atUniformizer_star.md#frag-9b6720a2) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
 - [`IsFromU1.eq_one_of_mem_decompGroup`](../../Global/CMSplittingCharacters.lean/39-IsFromU1.eq_one_of_mem_decompGroup.md#frag-aa600829) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`IsFromU1.eq_one_of_mem_inertiaAbove`](../../Global/CMSplittingCharacters.lean/40-IsFromU1.eq_one_of_mem_inertiaAbove.md#frag-bd1fd254) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
-- [`IsStepUnramifiedPlace.of_star`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/15-IsStepUnramifiedPlace.of_star.md#frag-dbe8f917) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`New.GaloisRep.exists_isStepOfLocalChar`](../../Grunwald.lean/27-New.GaloisRep.exists_isStepOfLocalChar.md#frag-f19e2678) · `src/Lib/ClassField/Grunwald.lean`
 - [`New.GaloisRep.exists_isGrunwaldChar`](../../Grunwald.lean/26-New.GaloisRep.exists_isGrunwaldChar.md#frag-f5de3bfc) · `src/Lib/ClassField/Grunwald.lean`
+- [`New.GaloisRep.exists_isStepOfLocalChar`](../../Grunwald.lean/27-New.GaloisRep.exists_isStepOfLocalChar.md#frag-f19e2678) · `src/Lib/ClassField/Grunwald.lean`
 - [`exists_idele_star_eq_uniformizer`](../../HeckeCharacter/TameModulus.lean/24-exists_idele_star_eq_uniformizer.md#frag-f7f93260) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`IsStepUnramifiedPlace.of_star`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/15-IsStepUnramifiedPlace.of_star.md#frag-dbe8f917) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/08-New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots.md#frag-98a5cc60) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-02f0f5a0"></a>
 ## 1 · `star_locIdele` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d50f7e021f74 noted=d50f7e021f74 -->

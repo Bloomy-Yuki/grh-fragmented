@@ -45,11 +45,11 @@ content_hash: ca1f619aabb2
 
 **Used by:**
 - [`hasProd_eulerProd`](13-hasProd_eulerProd.md#frag-0de36a83)
-- [`hasSum_eulerProd`](17-hasSum_eulerProd.md#frag-23a3aaf8)
 - [`hasPrimeDensity_of_tendsto`](15-hasPrimeDensity_of_tendsto.md#frag-2c91e14d)
+- [`eulerProd_ne_zero_and_abs_log_norm_le`](16-eulerProd_ne_zero_and_abs_log_norm_le.md#frag-fadb9dc9)
+- [`hasSum_eulerProd`](17-hasSum_eulerProd.md#frag-23a3aaf8)
 - [`vacuumSum_eq_L_div_eulerProd`](../../../SiegelWeil/RallisInner/SharpData.lean/34-vacuumSum_eq_L_div_eulerProd.md#frag-3f11784a) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`eulerProd_placeSign_ne_zero`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/23-eulerProd_placeSign_ne_zero.md#frag-c0ffbbc9) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`eulerProd_ne_zero_and_abs_log_norm_le`](16-eulerProd_ne_zero_and_abs_log_norm_le.md#frag-fadb9dc9)
 <!-- /frag:links -->
 
 <a id="frag-028301d4"></a>

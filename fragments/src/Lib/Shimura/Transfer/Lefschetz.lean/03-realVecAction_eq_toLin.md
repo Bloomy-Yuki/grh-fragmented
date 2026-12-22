@@ -46,7 +46,7 @@ content_hash: f3381197f553
 ## 1 · `realVecAction_eq_toLin'` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd95dc591e8d noted=fd95dc591e8d -->

@@ -41,16 +41,16 @@ content_hash: 9ae6d99205ca
 - [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 
 **Used by:**
-- [`New.Exchange.norm_le_half_of_firstMinimum_lt`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/10-New.Exchange.norm_le_half_of_firstMinimum_lt.md#frag-03e95203) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`IsForm.petersson_real_translate`](../RealConvolution.lean/27-IsForm.petersson_real_translate.md#frag-1047d54c) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`integrable_mul_cutBessel`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/25-integrable_mul_cutBessel-and-6-more.md#frag-2c65e793) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`isForm_rallisSeries`](../../../SiegelWeil/UnramifiedSeries/RallisSeries.lean/13-isForm_rallisSeries.md#frag-3fc5b1a2) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`IsForm.smul_add_smul`](14-IsForm.smul_add_smul.md#frag-ec75f50c)
+- [`finite_levelSpace`](../Cuspidality.lean/35-finite_levelSpace.md#frag-6c8e89ab) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`IsForm.petersson_realConv`](../RealConvolution.lean/25-IsForm.petersson_realConv-and-1-more.md#frag-63c5a4a1) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`IsForm.realConv_translate`](../RealConvolution.lean/26-IsForm.realConv_translate.md#frag-66c515bd) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`finite_levelSpace`](../Cuspidality.lean/35-finite_levelSpace.md#frag-6c8e89ab) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`IsForm.petersson_real_translate`](../RealConvolution.lean/27-IsForm.petersson_real_translate.md#frag-1047d54c) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`IsForm.petersson_realConv_realConv`](../RealConvolution.lean/28-IsForm.petersson_realConv_realConv.md#frag-74211e7c) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`isForm_rallisSeries`](../../../SiegelWeil/UnramifiedSeries/RallisSeries.lean/13-isForm_rallisSeries.md#frag-3fc5b1a2) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`New.Exchange.norm_le_half_of_firstMinimum_lt`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/10-New.Exchange.norm_le_half_of_firstMinimum_lt.md#frag-03e95203) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`New.Exchange.norm_le_half_of_le_firstMinimum`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/16-New.Exchange.norm_le_half_of_le_firstMinimum.md#frag-e3d4950c) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`IsForm.smul_add_smul`](14-IsForm.smul_add_smul.md#frag-ec75f50c)
+- [`integrable_mul_cutBessel`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/25-integrable_mul_cutBessel-and-6-more.md#frag-2c65e793) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 <!-- /frag:links -->
 
 <a id="frag-82d79ee3"></a>

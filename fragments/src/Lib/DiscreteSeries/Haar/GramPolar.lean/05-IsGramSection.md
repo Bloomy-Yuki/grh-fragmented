@@ -39,25 +39,25 @@ content_hash: 58c008bf8c11
 - [`gramCoords`](../GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-23b0e3b3) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
 
 **Used by:**
-- [`skewCoords_fderiv_gram`](07-skewCoords_fderiv_gram.md#frag-3229bbd0)
-- [`preimage_gramCoords_ae_eq_image`](15-preimage_gramCoords_ae_eq_image.md#frag-926fcb35)
 - [`IsGramSection.continuousOn_mul_inv`](../GramFibre.lean/03-IsGramSection.continuousOn_mul_inv.md#frag-94453a18) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
-- [`lintegral_eq_cayleyChart_mul`](16-lintegral_eq_cayleyChart_mul.md#frag-957311f3)
+- [`exists_isGramSection`](06-exists_isGramSection.md#frag-e7346c7f)
+- [`skewCoords_fderiv_gram`](07-skewCoords_fderiv_gram.md#frag-3229bbd0)
+- [`mono`](08-mono.md#frag-bf6f9d27)
 - [`abs_det_skewAddHerm_symm_comp`](10-abs_det_skewAddHerm_symm_comp.md#frag-9b866404)
 - [`exists_hasFDerivAt_cayleyChart_mul`](11-exists_hasFDerivAt_cayleyChart_mul.md#frag-a9168003)
-- [`injOn_cayleyChart_mul`](14-injOn_cayleyChart_mul.md#frag-abd542a1)
-- [`mono`](08-mono.md#frag-bf6f9d27)
-- [`ae_isUnit_add`](13-ae_isUnit_add.md#frag-c6b5a06b)
-- [`lintegral_eq`](17-lintegral_eq.md#frag-cffc2718)
 - [`exists_mul_eq`](12-exists_mul_eq.md#frag-e011fe18)
-- [`exists_isGramSection`](06-exists_isGramSection.md#frag-e7346c7f)
+- [`ae_isUnit_add`](13-ae_isUnit_add.md#frag-c6b5a06b)
+- [`injOn_cayleyChart_mul`](14-injOn_cayleyChart_mul.md#frag-abd542a1)
+- [`preimage_gramCoords_ae_eq_image`](15-preimage_gramCoords_ae_eq_image.md#frag-926fcb35)
+- [`lintegral_eq_cayleyChart_mul`](16-lintegral_eq_cayleyChart_mul.md#frag-957311f3)
+- [`lintegral_eq`](17-lintegral_eq.md#frag-cffc2718)
 <!-- /frag:links -->
 
 <a id="frag-7fab2cdd"></a>
 ## 1 · `IsGramSection` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b203eb2187e9 noted=b203eb2187e9 -->

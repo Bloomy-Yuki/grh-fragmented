@@ -46,15 +46,15 @@ content_hash: 2a5a6e2d1dcc
 - [`fourierChar_eq_one_iff`](../AdditiveCharacter.lean/03-fourierChar_eq_one_iff.md#frag-a0f96483) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 
 **Used by:**
-- [`smul_mem_baseLattice_of_trace_int`](../../Reduction/FirstMinimumShortBases.lean/33-smul_mem_baseLattice_of_trace_int.md#frag-1ae82f12) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`eq_of_forall_ψf_mul_eq`](13-eq_of_forall_-f_mul_eq.md#frag-af7385ed)
 - [`New.isCompact_selfAdjointCodifferent`](34-New.isCompact_selfAdjointCodifferent.md#frag-3f4e00cd)
-- [`map_dualOfIntegral_le_torsionBySet`](../../../Shimura/IntegralModel/PELDataExistence.lean/12-map_dualOfIntegral_le_torsionBySet.md#frag-4291ba7b) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
+- [`smul_mem_baseLattice_of_trace_int`](../../Reduction/FirstMinimumShortBases.lean/33-smul_mem_baseLattice_of_trace_int.md#frag-1ae82f12) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`New.multiplicity_star_differentIdeal`](../../../ClassField/Grunwald.lean/19-New.multiplicity_star_differentIdeal.md#frag-7c22c1b1) · `src/Lib/ClassField/Grunwald.lean`
+- [`exists_star_eq_neg_and_im_pos`](../../../Shimura/IntegralModel/PELDataExistence.lean/04-exists_star_eq_neg_and_im_pos.md#frag-a1a7efa0) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
+- [`map_dualOfIntegral_le_torsionBySet`](../../../Shimura/IntegralModel/PELDataExistence.lean/12-map_dualOfIntegral_le_torsionBySet.md#frag-4291ba7b) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
 - [`New.exists_fundamentalDomain_real`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/06-New.exists_fundamentalDomain_real.md#frag-961af397) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`forall_selfDualAddChar_mul_eq_one_iff`](../../../Weil/Construction/FiniteMultiplier.lean/05-forall_selfDualAddChar_mul_eq_one_iff.md#frag-9dd869c8) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
-- [`exists_star_eq_neg_and_im_pos`](../../../Shimura/IntegralModel/PELDataExistence.lean/04-exists_star_eq_neg_and_im_pos.md#frag-a1a7efa0) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
 - [`forall_selfDualChar_mul_eq_one_iff`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/32-forall_selfDualChar_mul_eq_one_iff.md#frag-a4136b13) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`eq_of_forall_ψf_mul_eq`](13-eq_of_forall_-f_mul_eq.md#frag-af7385ed)
 <!-- /frag:links -->
 
 <a id="frag-01e33695"></a>

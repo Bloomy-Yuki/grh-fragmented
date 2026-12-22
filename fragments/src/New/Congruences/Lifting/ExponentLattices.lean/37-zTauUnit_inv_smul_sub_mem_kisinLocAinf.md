@@ -51,10 +51,10 @@ content_hash: 2c015d5f9fa2
 - [`mem_kisinLocAinf_of_mem_kisinLoc`, `frobE_smul_mem_kisinLocAinf_iff`](15-valueAt_def-and-5-more.md#frag-f4404d29)
 
 **Used by:**
-- [`exists_isOperatorOfCost_mem_hodgeFil_succ`](../SidePoints.lean/33-exists_isOperatorOfCost_mem_hodgeFil_succ.md#frag-76677653) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`depthOperator`](../SidePoints.lean/29-depthOperator.md#frag-7c0070ff) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`zTauUnit_inv_smul_sub_mem_withOrders`](51-zTauUnit_inv_smul_sub_mem_withOrders.md#frag-b8a07429)
+- [`depthOperator`](../SidePoints.lean/29-depthOperator.md#frag-7c0070ff) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`depthOperator_apply`](../SidePoints.lean/30-depthOperator_apply-and-1-more.md#frag-e2e7f740) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`exists_isOperatorOfCost_mem_hodgeFil_succ`](../SidePoints.lean/33-exists_isOperatorOfCost_mem_hodgeFil_succ.md#frag-76677653) · `src/New/Congruences/Lifting/SidePoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-9d4d394b"></a>

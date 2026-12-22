@@ -39,24 +39,24 @@ content_hash: 3d35351d6b62
 - [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 
 **Used by:**
-- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-145e1124) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq`](10-New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq.md#frag-191e43d4)
+- [`exists_baseChange_isIwahoriEigen`](../IwahoriEigenforms.lean/23-exists_baseChange_isIwahoriEigen.md#frag-faee79d1) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`isWeakBaseChange_of_forall_heckeSplit_eq_smul`](../PrimeDegreeTransfer.lean/20-isWeakBaseChange_of_forall_heckeSplit_eq_smul.md#frag-1fe9281d) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`New.twisted_trace_identity`](24-New.twisted_trace_identity.md#frag-331c7574)
+- [`exists_eigenvector_of_isTransferLevel`](../PrimeDegreeTransfer.lean/27-exists_eigenvector_of_isTransferLevel.md#frag-fbf6a207) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`exists_isWeakBaseChange_of_matching`](../PrimeDegreeTransfer.lean/28-exists_isWeakBaseChange_of_matching.md#frag-74c118c6) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`New.GaloisRep.exists_weak_baseChange`](../../Main/OddRank.lean/12-New.GaloisRep.exists_weak_baseChange.md#frag-98933299) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`GaloisRep.DescendsAt`](../../Main/OddRank.lean/05-GaloisRep.DescendsAt.md#frag-c48bbef0) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`exists_baseChange_isIwahoriEigen`](../IwahoriEigenforms.lean/23-exists_baseChange_isIwahoriEigen.md#frag-c6963010) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`exists_baseChange_hasLabel`](../ShintaniLift.lean/09-exists_baseChange_hasLabel.md#frag-c79b322c) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq`](10-New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq.md#frag-191e43d4)
+- [`New.twisted_trace_identity`](24-New.twisted_trace_identity.md#frag-4bcdda4f)
+- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-145e1124) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`GaloisRep.DescendsAt`](../../Main/OddRank.lean/05-GaloisRep.DescendsAt.md#frag-c48bbef0) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`IsWeakBaseChange.isCompatibleAt_of_attached`](../../Main/OddRank.lean/11-IsWeakBaseChange.isCompatibleAt_of_attached.md#frag-d71eb481) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`exists_eigenvector_of_isTransferLevel`](../PrimeDegreeTransfer.lean/27-exists_eigenvector_of_isTransferLevel.md#frag-f6c04d7f) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`New.GaloisRep.exists_weak_baseChange`](../../Main/OddRank.lean/12-New.GaloisRep.exists_weak_baseChange.md#frag-98933299) · `src/Lib/GaloisRep/Main/OddRank.lean`
 <!-- /frag:links -->
 
 <a id="frag-8f915444"></a>
 ## 1 · `New.Weight.baseChange` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=486c3526b933 noted=486c3526b933 -->

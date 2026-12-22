@@ -38,16 +38,16 @@ content_hash: 9b9760fef660
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_matrix_selmerModule_equiv`](18-exists_matrix_selmerModule_equiv.md#frag-025be1e7)
-- [`mem_matrixKernel_relationMatrix`](14-mem_matrixKernel_relationMatrix.md#frag-5c6c1893)
 - [`relationMatrix_apply`](12-relationMatrix_apply.md#frag-ed27d4f8)
+- [`mem_matrixKernel_relationMatrix`](14-mem_matrixKernel_relationMatrix.md#frag-5c6c1893)
+- [`exists_matrix_selmerModule_equiv`](18-exists_matrix_selmerModule_equiv.md#frag-025be1e7)
 <!-- /frag:links -->
 
 <a id="frag-38f32c1a"></a>
 ## 1 · `relationMatrix` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1d51045e90d4 noted=1d51045e90d4 -->

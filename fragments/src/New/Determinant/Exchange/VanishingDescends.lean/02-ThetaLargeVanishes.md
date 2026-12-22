@@ -48,18 +48,18 @@ content_hash: fdd0c063491e
 - [`semilocalChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 
 **Used by:**
-- [`ThetaLargeVanishes.of_add_planes`](06-ThetaLargeVanishes.of_add_planes.md#frag-8ed404f7)
-- [`ThetaLargeVanishes.of_add_plane`](05-ThetaLargeVanishes.of_add_plane.md#frag-a3142123)
 - [`thetaLargeVanishes_of_equalRankThetaRatio_eq_zero`](../TheoremForPartners.lean/15-thetaLargeVanishes_of_equalRankThetaRatio_eq_zero.md#frag-a4df5d0b) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`ThetaLargeVanishes.congr_spaces`](03-ThetaLargeVanishes.congr_spaces.md#frag-b316f04c)
 - [`exists_equalRankThetaRatio_ne_zero`](../TheoremForPartners.lean/16-exists_equalRankThetaRatio_ne_zero.md#frag-f3ac2ccb) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`ThetaLargeVanishes.congr_spaces`](03-ThetaLargeVanishes.congr_spaces.md#frag-b316f04c)
+- [`ThetaLargeVanishes.of_add_plane`](05-ThetaLargeVanishes.of_add_plane.md#frag-a3142123)
+- [`ThetaLargeVanishes.of_add_planes`](06-ThetaLargeVanishes.of_add_planes.md#frag-c0837b76)
 <!-- /frag:links -->
 
 <a id="frag-adf96465"></a>
 ## 1 · `ThetaLargeVanishes` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3f624029d20c noted=3f624029d20c -->

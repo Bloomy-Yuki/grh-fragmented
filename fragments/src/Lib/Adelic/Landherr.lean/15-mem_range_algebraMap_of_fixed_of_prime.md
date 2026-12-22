@@ -48,7 +48,7 @@ content_hash: 70d5025e5e71
 ## 1 · `mem_range_algebraMap_of_fixed_of_prime` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0ef5a57dc91c noted=0ef5a57dc91c -->

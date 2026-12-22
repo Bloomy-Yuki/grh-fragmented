@@ -49,7 +49,7 @@ content_hash: 4880d7806f08
 ## 1 · `actBdRPlus` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a5672ccbc573 noted=a5672ccbc573 -->

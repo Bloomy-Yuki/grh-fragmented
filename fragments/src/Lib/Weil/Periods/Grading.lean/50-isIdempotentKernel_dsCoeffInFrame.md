@@ -44,16 +44,16 @@ content_hash: 265d334df0f5
 - [`DiscreteSeries.measurePreserving_frameEquiv`, `DiscreteSeries.integral_comp_frameEquiv`](49-continuous_dsCoeffInFrame-and-2-more.md#frag-f0358ab3)
 
 **Used by:**
-- [`_root_.New.IsBesselFunction.integral_dsKernel_mul_eq_of_convolve_eq`](../../../../New/Spanning/Bessel/FillingData.lean/13-_root_.New.IsBesselFunction.integral_dsKernel_mul_eq_of_conv.md#frag-0d5e7224) · `src/New/Spanning/Bessel/FillingData.lean`
-- [`IsBesselFunction.lintegral_enorm_sq_integral_inner_translate`](../../../../New/Spanning/Bessel/SchurBound.lean/08-IsBesselFunction.lintegral_enorm_sq_integral_inner_translate.md#frag-178ea3bb) · `src/New/Spanning/Bessel/SchurBound.lean`
-- [`IsBesselFunction.hasSchurBound_of_convolve_eq`](../../../../New/Spanning/Bessel/SchurBound.lean/10-IsBesselFunction.hasSchurBound_of_convolve_eq.md#frag-20ebc3de) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`exists_isCutPair_besselAverage`](../../../../New/Spanning/Bessel/CutTailBound.lean/17-exists_isCutPair_besselAverage.md#frag-2296eaa4) · `src/New/Spanning/Bessel/CutTailBound.lean`
+- [`_root_.New.IsBesselFunction.integral_dsKernel_mul_eq_of_convolve_eq`](../../../../New/Spanning/Bessel/FillingData.lean/13-_root_.New.IsBesselFunction.integral_dsKernel_mul_eq_of_conv.md#frag-0d5e7224) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`convolve_besselAverage`](../../../../New/Spanning/Bessel/LargeFunction.lean/28-convolve_besselAverage.md#frag-3555bf22) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`exists_derivative_kernels`](../../../../New/Spanning/Bessel/SchurBound.lean/07-exists_derivative_kernels.md#frag-35bcd227) · `src/New/Spanning/Bessel/SchurBound.lean`
-- [`isBoundedMeasurable_formalDegree_mul_dsCoeffInFrame`](../../../../New/Spanning/Bessel/SchurBound.lean/02-isBoundedMeasurable_formalDegree_mul_dsCoeffInFram-and-1-more.md#frag-36f1a591) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`integrable_besselAverage`](../../../../New/Spanning/Bessel/LargeFunction.lean/30-integrable_besselAverage.md#frag-41981a6f) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`formalDegree_mul_integral_norm_sq_besselAverage`](../../../../New/Spanning/Bessel/LargeFunction.lean/31-formalDegree_mul_integral_norm_sq_besselAverage.md#frag-43695f81) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`isBoundedMeasurable_formalDegree_mul_dsCoeffInFrame`](../../../../New/Spanning/Bessel/SchurBound.lean/02-isBoundedMeasurable_formalDegree_mul_dsCoeffInFram-and-1-more.md#frag-36f1a591) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`convolve_formalDegree_mul_dsCoeffInFrame_self`](../../../../New/Spanning/Bessel/SchurBound.lean/04-convolve_formalDegree_mul_dsCoeffInFrame_self.md#frag-e8de8e64) · `src/New/Spanning/Bessel/SchurBound.lean`
+- [`exists_derivative_kernels`](../../../../New/Spanning/Bessel/SchurBound.lean/07-exists_derivative_kernels.md#frag-35bcd227) · `src/New/Spanning/Bessel/SchurBound.lean`
+- [`IsBesselFunction.lintegral_enorm_sq_integral_inner_translate`](../../../../New/Spanning/Bessel/SchurBound.lean/08-IsBesselFunction.lintegral_enorm_sq_integral_inner_translate.md#frag-178ea3bb) · `src/New/Spanning/Bessel/SchurBound.lean`
+- [`IsBesselFunction.hasSchurBound_of_convolve_eq`](../../../../New/Spanning/Bessel/SchurBound.lean/10-IsBesselFunction.hasSchurBound_of_convolve_eq.md#frag-20ebc3de) · `src/New/Spanning/Bessel/SchurBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-c9af657d"></a>

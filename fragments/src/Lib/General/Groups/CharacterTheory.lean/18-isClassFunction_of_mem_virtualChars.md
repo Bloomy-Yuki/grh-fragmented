@@ -41,18 +41,18 @@ content_hash: 93456a900e2d
 - [`IsChar.isClassFunction`](09-isChar_zero-and-6-more.md#frag-eb36f707)
 
 **Used by:**
-- [`induceClassFn_mem_virtualChars`](../../../LocalGL/Shintani/CosetRootChoice.lean/06-induceClassFn_mem_virtualChars.md#frag-2807274e) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
-- [`DescendsTo.induceClassFn_parabolic`](../../../LocalGL/Shintani/CosetDescent.lean/15-DescendsTo.induceClassFn_parabolic.md#frag-586e4caa) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
-- [`lift_labelChar_of_not_isRoot_one`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/19-lift_labelChar_of_not_isRoot_one.md#frag-6a78e718) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`Lift.exists_lift_of_descendsTo`](../../../LocalGL/Shintani/CosetDescent.lean/10-Lift.exists_lift_of_descendsTo.md#frag-c3444321) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`DescendsTo.induceClassFn_parabolic`](../../../LocalGL/Shintani/CosetDescent.lean/15-DescendsTo.induceClassFn_parabolic.md#frag-586e4caa) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`induceClassFn_mem_virtualChars`](../../../LocalGL/Shintani/CosetRootChoice.lean/06-induceClassFn_mem_virtualChars.md#frag-2807274e) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
 - [`IsIrreducibleChar.extend_semidirect`](../../../LocalGL/Shintani/CosetRootChoice.lean/11-IsIrreducibleChar.extend_semidirect.md#frag-f6613d31) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
+- [`lift_labelChar_of_not_isRoot_one`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/19-lift_labelChar_of_not_isRoot_one.md#frag-6a78e718) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-08e5856a"></a>
 ## 1 · `isClassFunction_of_mem_virtualChars` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9004d19c5de1 noted=9004d19c5de1 -->

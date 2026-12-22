@@ -54,7 +54,7 @@ content_hash: 20baa0eb38ac
 ## 1 · `SiegelWeil.pairWeil_stdLevel_vacuumDatum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5ace811dbe68 noted=5ace811dbe68 -->

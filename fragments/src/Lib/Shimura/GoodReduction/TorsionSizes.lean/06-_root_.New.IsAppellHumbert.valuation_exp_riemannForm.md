@@ -51,7 +51,7 @@ content_hash: ca9781770106
 ## 1 · `_root_.New.IsAppellHumbert.valuation_exp_riemannForm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f9d0ed0277ba noted=f9d0ed0277ba -->

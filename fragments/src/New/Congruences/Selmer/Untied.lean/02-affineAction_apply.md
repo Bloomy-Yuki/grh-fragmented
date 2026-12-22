@@ -40,16 +40,16 @@ content_hash: a03a2e1e10d6
 - [`affineAction`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/05-localCocycles-and-1-more.md#frag-3dcde835) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
 
 **Used by:**
-- [`sub_one_smul_eq_of_commute`](06-sub_one_smul_eq_of_commute.md#frag-169a269a)
-- [`commute_affineAction`](05-commute_affineAction.md#frag-76856daf)
 - [`affineAction_pow_apply`](03-affineAction_pow_apply.md#frag-b76e388b)
+- [`commute_affineAction`](05-commute_affineAction.md#frag-76856daf)
+- [`sub_one_smul_eq_of_commute`](06-sub_one_smul_eq_of_commute.md#frag-169a269a)
 <!-- /frag:links -->
 
 <a id="frag-d0bf91da"></a>
 ## 1 · `affineAction_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ae65c5d1cf43 noted=ae65c5d1cf43 -->

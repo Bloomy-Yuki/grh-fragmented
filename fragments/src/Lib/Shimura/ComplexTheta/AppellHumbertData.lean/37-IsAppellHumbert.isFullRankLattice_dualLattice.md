@@ -48,7 +48,7 @@ content_hash: 460bf2254db8
 ## 1 · `IsAppellHumbert.isFullRankLattice_dualLattice` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=66d3a332fd7f noted=66d3a332fd7f -->

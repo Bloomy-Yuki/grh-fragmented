@@ -51,7 +51,7 @@ content_hash: 586b5538f920
 ## 1 · `centredCasimir_swap_oscRows_eq_add` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c340af6d63ae noted=c340af6d63ae -->

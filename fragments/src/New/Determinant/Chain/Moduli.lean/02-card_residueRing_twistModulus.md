@@ -46,16 +46,16 @@ content_hash: 374ecaffb53c
 - [`card_levelModulus_residueRing`](../../../UpperBound/Objects/AuxiliaryPair.lean/57-card_levelModulus_residueRing.md#frag-2085c50c) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
-- [`HasAbsUpToNormPower.of_norm_sq_eq_mul_card_zpow`](09-HasAbsUpToNormPower.of_norm_sq_eq_mul_card_zpow-and-3-more.md#frag-2f874828)
 - [`exists_triangleGLCard_eq_mul_levelIndex`](../../AuxiliaryForms/GridFirstColumns.lean/05-exists_triangleGLCard_eq_mul_levelIndex.md#frag-58a705b1) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`norm_lastPathPeriod_le`](../../AuxiliaryForms/SpanningForms.lean/11-norm_lastPathPeriod_le.md#frag-7a62836a) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`HasAbsUpToNormPower.of_norm_sq_eq_mul_card_zpow`](09-HasAbsUpToNormPower.of_norm_sq_eq_mul_card_zpow-and-3-more.md#frag-2f874828)
 <!-- /frag:links -->
 
 <a id="frag-be7e678e"></a>
 ## 1 · `card_residueRing_twistModulus` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd86d42c7184 noted=fd86d42c7184 -->

@@ -45,15 +45,15 @@ content_hash: 586933ee56da
 - [`isContPeriodic_radicalCentre`](03-isContPeriodic_radicalCentre.md#frag-9f1cb013)
 
 **Used by:**
-- [`exists_thetaLarge_eq_smul_of_isPeriodIdentity`](../../../../New/Determinant/Exchange/LargeTriple.lean/36-exists_thetaLarge_eq_smul_of_isPeriodIdentity.md#frag-85b938e8) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`centreCoeff_add`](05-centreCoeff_add.md#frag-fac63e0a)
+- [`exists_thetaLarge_eq_smul_of_isPeriodIdentity`](../../../../New/Determinant/Exchange/LargeTriple.lean/36-exists_thetaLarge_eq_smul_of_isPeriodIdentity.md#frag-85b938e8) · `src/New/Determinant/Exchange/LargeTriple.lean`
 <!-- /frag:links -->
 
 <a id="frag-53347e1b"></a>
 ## 1 · `centreCoeff_mul_right_sub_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ba21da1b24d7 noted=ba21da1b24d7 -->

@@ -40,25 +40,25 @@ content_hash: 6fc39fdb547d
 - [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
-- [`fontaine_regularity`](../Regularity.lean/08-fontaine_regularity.md#frag-02571739) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSmallRelations`](../../../GaloisRep/Main/SeedRepresentation.lean/07-New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSma.md#frag-17b85adb) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`forall_smul_eq_iff_mem_localFieldOf`](../../TateSen.lean/09-forall_smul_eq_iff_mem_localFieldOf.md#frag-29d08b57) · `src/Lib/PadicHodge/TateSen.lean`
-- [`IsWeilPair.smul_eq_of_fixed_nearOne`](../Regularity.lean/13-IsWeilPair.smul_eq_of_fixed_nearOne.md#frag-56d499b4) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
-- [`exists_isHodgeFrame`](../HodgeTateJumps.lean/09-exists_isHodgeFrame.md#frag-5bcd8a08) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
-- [`BdR.exists_sub_mem_of_smul_sub_mem`](../../TateSen.lean/17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-5f361128) · `src/Lib/PadicHodge/TateSen.lean`
-- [`instance : OverGp k.subgroup p`](../../Kisin/KummerChartDeRham.lean/07-instance-OverGp-k.subgroup-p.md#frag-8c703e7c) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
-- [`hodgeTateMaps.mem_span_same_weight`](../HodgeTateForms.lean/06-hodgeTateMaps.mem_span_same_weight.md#frag-a59a30bb) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
-- [`IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zero`](../../../Shimura/Eigenspace.lean/06-IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zer.md#frag-b021cbed) · `src/Lib/Shimura/Eigenspace.lean`
-- [`New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia_fixes`](../Regularity.lean/28-New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia.md#frag-b5d33ca9) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
-- [`crysCocycles.apply_eq_zero_of_cyclotomicGp`](../../BlochKato.lean/32-crysCocycles.apply_eq_zero_of_cyclotomicGp.md#frag-cc2d81ba) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`jump_extensionRep_le`](../../BlochKato.lean/09-jump_extensionRep_le.md#frag-d9583bc6) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`crysCocycles.apply_eq_zero_of_cyclotomicGp`](../../BlochKato.lean/32-crysCocycles.apply_eq_zero_of_cyclotomicGp.md#frag-cc2d81ba) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`hodgeTateMaps.mem_span_same_weight`](../HodgeTateForms.lean/06-hodgeTateMaps.mem_span_same_weight.md#frag-a59a30bb) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
+- [`exists_isHodgeFrame`](../HodgeTateJumps.lean/09-exists_isHodgeFrame.md#frag-5bcd8a08) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`fontaine_regularity`](../Regularity.lean/08-fontaine_regularity.md#frag-02571739) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`IsWeilPair.smul_eq_of_fixed_nearOne`](../Regularity.lean/13-IsWeilPair.smul_eq_of_fixed_nearOne.md#frag-56d499b4) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia_fixes`](../Regularity.lean/28-New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia.md#frag-b5d33ca9) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`instance : OverGp k.subgroup p`](../../Kisin/KummerChartDeRham.lean/07-instance-OverGp-k.subgroup-p.md#frag-8c703e7c) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`forall_smul_eq_iff_mem_localFieldOf`](../../TateSen.lean/09-forall_smul_eq_iff_mem_localFieldOf.md#frag-29d08b57) · `src/Lib/PadicHodge/TateSen.lean`
+- [`BdR.exists_sub_mem_of_smul_sub_mem`](../../TateSen.lean/17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-5f361128) · `src/Lib/PadicHodge/TateSen.lean`
+- [`IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zero`](../../../Shimura/Eigenspace.lean/06-IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zer.md#frag-b021cbed) · `src/Lib/Shimura/Eigenspace.lean`
 <!-- /frag:links -->
 
 <a id="frag-dd4636ca"></a>
 ## 1 · `nhds_one_le_map_nearOne` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ec954c785849 noted=ec954c785849 -->

@@ -40,8 +40,8 @@ content_hash: de0432eb7905
 - [`fromRows_mul_fromCols_eq_one`](04-fromRows_mul_fromCols_eq_one.md#frag-356e2941)
 
 **Used by:**
-- [`exists_isQuotientBasis`](20-exists_isQuotientBasis.md#frag-3f8905a7)
 - [`Filling.jacobi_perp_discriminant`](14-Filling.jacobi_perp_discriminant.md#frag-c9638d63)
+- [`exists_isQuotientBasis`](20-exists_isQuotientBasis.md#frag-3f8905a7)
 <!-- /frag:links -->
 
 <a id="frag-b3839d8d"></a>

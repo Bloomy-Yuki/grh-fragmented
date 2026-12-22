@@ -40,15 +40,15 @@ content_hash: a84003a5ff46
 - [`map_restrict_apply_preimage_mul_mul`](06-map_restrict_apply_preimage_mul_mul.md#frag-c8072266)
 
 **Used by:**
-- [`isMulLeftInvariant_measure_smul_inv`](09-isMulLeftInvariant_measure_smul_inv.md#frag-0c8be6e4)
 - [`measure_smul_map_restrict_eq_smul_inv`](08-measure_smul_map_restrict_eq_smul_inv.md#frag-301a3780)
+- [`isMulLeftInvariant_measure_smul_inv`](09-isMulLeftInvariant_measure_smul_inv.md#frag-0c8be6e4)
 <!-- /frag:links -->
 
 <a id="frag-cb21d1d6"></a>
 ## 1 · `isMulLeftInvariant_map_restrict` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d5af363ec623 noted=d5af363ec623 -->

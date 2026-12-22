@@ -46,8 +46,8 @@ content_hash: ac9bbd4b95b8
 - [`J₁_eq`](16-inclMatrix_gram_eq_zero-and-6-more.md#frag-756fe51b)
 
 **Used by:**
-- [`besselLength_le_of_norm_orthoFrame`](../../../../New/Spanning/Bessel/Basic.lean/34-besselLength_le_of_norm_orthoFrame.md#frag-2fee5ab1) · `src/New/Spanning/Bessel/Basic.lean`
 - [`exists_embedH_eq_of_fix_frameCols`](27-exists_embedH_eq_of_fix_frameCols.md#frag-97c3551d)
+- [`besselLength_le_of_norm_orthoFrame`](../../../../New/Spanning/Bessel/Basic.lean/34-besselLength_le_of_norm_orthoFrame.md#frag-2fee5ab1) · `src/New/Spanning/Bessel/Basic.lean`
 <!-- /frag:links -->
 
 <a id="frag-f4eb4356"></a>

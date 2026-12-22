@@ -56,7 +56,7 @@ content_hash: 3942099c6543
 ## 1 · `IsNearPairOverAgreeingBlock.mem_boundedDiscNearPairs` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fcd951a3791f noted=fcd951a3791f -->

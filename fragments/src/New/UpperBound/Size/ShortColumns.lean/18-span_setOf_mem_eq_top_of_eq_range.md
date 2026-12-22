@@ -45,7 +45,7 @@ content_hash: 01eb06042e43
 ## 1 · `span_setOf_mem_eq_top_of_eq_range` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c9f72834d5fb noted=c9f72834d5fb -->

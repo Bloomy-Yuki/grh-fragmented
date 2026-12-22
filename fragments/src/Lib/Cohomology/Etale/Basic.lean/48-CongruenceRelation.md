@@ -39,22 +39,22 @@ content_hash: 974fd9d2f67a
 - [`Cancels`](09-IsPointwiseSurjective-and-3-more.md#frag-92b71daf)
 
 **Used by:**
-- [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../../PadicComparison/CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-39048671) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`New.Variety.cancels_frobPow_comp_of_spec_map_comp_eq`](../../../PadicComparison/CrystallineFrobenius.lean/05-New.Variety.cancels_frobPow_comp_of_spec_map_comp_eq.md#frag-4ef86c9f) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`New.Variety.cancels_quotient_of_congruenceRelation`](../../../PadicComparison/CrystallineFrobenius.lean/04-New.Variety.cancels_quotient_of_congruenceRelation.md#frag-504fb5c6) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`New.Variety.UniversalFamily.GraphClosure.congruenceRelation`](../../../Shimura/IntegralModel/TowerExistence.lean/03-New.Variety.UniversalFamily.GraphClosure.congruenceRelation.md#frag-59a94b8b) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`galoisAction_eq_one_of_inertia`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/06-galoisAction_eq_one_of_inertia.md#frag-602a030d) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
-- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-94ccabc0) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
+- [`New.Variety.cancels_frobPow_comp_of_spec_map_comp_eq`](../../../PadicComparison/CrystallineFrobenius.lean/05-New.Variety.cancels_frobPow_comp_of_spec_map_comp_eq.md#frag-4ef86c9f) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`New.Variety.exists_cancels_frobPow_locally`](../../../PadicComparison/CrystallineFrobenius.lean/06-New.Variety.exists_cancels_frobPow_locally.md#frag-9ee242ee) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../../PadicComparison/CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-39048671) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-94ccabc0) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
+- [`galoisAction_eq_one_of_inertia`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/06-galoisAction_eq_one_of_inertia.md#frag-602a030d) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 - [`New.Variety.Model.exists_galois_rep`](../../../Shimura/Eigenspace.lean/12-New.Variety.Model.exists_galois_rep.md#frag-e984c15f) · `src/Lib/Shimura/Eigenspace.lean`
 - [`New.Variety.Model`](../../../Shimura/HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`New.Variety.UniversalFamily.GraphClosure.congruenceRelation`](../../../Shimura/IntegralModel/TowerExistence.lean/03-New.Variety.UniversalFamily.GraphClosure.congruenceRelation.md#frag-59a94b8b) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 <!-- /frag:links -->
 
 <a id="frag-e1de53ea"></a>
 ## 1 · `CongruenceRelation` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7fd4ee889c7d noted=7fd4ee889c7d -->

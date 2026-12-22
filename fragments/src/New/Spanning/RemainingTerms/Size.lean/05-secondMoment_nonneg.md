@@ -40,15 +40,15 @@ content_hash: 1224ab1a4829
 - [`secondMoment`](02-secondMoment.md#frag-7ee428ce)
 
 **Used by:**
-- [`sum_secondMoment_le`](../../Unfolding/MomentBounds.lean/16-sum_secondMoment_le.md#frag-7e7e494d) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 - [`secondMoment_fixer_univ_le`](../../Unfolding/MomentBounds.lean/10-secondMoment_fixer_univ_le.md#frag-b90eae66) · `src/New/Spanning/Unfolding/MomentBounds.lean`
+- [`sum_secondMoment_le`](../../Unfolding/MomentBounds.lean/16-sum_secondMoment_le.md#frag-7e7e494d) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-4ad906dc"></a>
 ## 1 · `secondMoment_nonneg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6dff522d4936 noted=6dff522d4936 -->

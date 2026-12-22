@@ -50,23 +50,23 @@ content_hash: b22eba1a9a6b
 - [`integrated`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
-- [`IsPeriodIdentity`](28-IsPeriodIdentity.md#frag-0db7f948)
-- [`thetaTerm_eq_and_centreCoeff_eq_zero`](09-thetaTerm_eq_and_centreCoeff_eq_zero.md#frag-3287a9b3)
-- [`thetaOnRealData_boxProd_eq_mul`](10-thetaOnRealData_boxProd_eq_mul.md#frag-49c72eed)
-- [`thetaTerm_stdColDatum_eq`](24-thetaTerm_stdColDatum_eq.md#frag-4c66919f)
 - [`thetaTerm_localDatum_of_eq_stdDatum`](07-thetaTerm_localDatum_of_eq_stdDatum.md#frag-4d09bbe2)
-- [`integral_thetaOnRealData_eq_zero`](../TheoremForPartners.lean/13-integral_thetaOnRealData_eq_zero.md#frag-4d22b69d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`thetaTerm_eq_and_centreCoeff_eq_zero`](09-thetaTerm_eq_and_centreCoeff_eq_zero.md#frag-3287a9b3)
+- [`thetaOnRealData_boxProd_eq_mul`](10-thetaOnRealData_boxProd_eq_mul.md#frag-95944ad3)
 - [`thetaTerm_stdRowDatum_eq`](23-thetaTerm_stdRowDatum_eq.md#frag-5ae5fc62)
+- [`thetaTerm_stdColDatum_eq`](24-thetaTerm_stdColDatum_eq.md#frag-4c66919f)
+- [`IsPeriodIdentity`](28-IsPeriodIdentity.md#frag-0db7f948)
 - [`thetaOnRealData_smul`](29-thetaOnRealData_smul.md#frag-70827b6c)
-- [`exists_integral_thetaTerm_eq_of_periods`](32-exists_integral_thetaTerm_eq_of_periods.md#frag-bacfd4be)
 - [`thetaOnRealData_mul_real`](30-thetaOnRealData_mul_real.md#frag-ec83bc32)
+- [`exists_integral_thetaTerm_eq_of_periods`](32-exists_integral_thetaTerm_eq_of_periods.md#frag-bacfd4be)
+- [`integral_thetaOnRealData_eq_zero`](../TheoremForPartners.lean/13-integral_thetaOnRealData_eq_zero.md#frag-872f2d01) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-c0a1f76b"></a>
 ## 1 · `thetaOnRealData` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=98362d9b5f2f noted=98362d9b5f2f -->

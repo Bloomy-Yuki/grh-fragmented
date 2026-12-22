@@ -46,8 +46,8 @@ content_hash: 032bb8ac608b
 - [`atPlace_ofSplitPlace_of_ne`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-1a4dce28) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`GaloisRep.exists_padicModel_hecke_contraction`](15-GaloisRep.exists_padicModel_hecke_contraction.md#frag-06d3f4d9)
 - [`New.GaloisRep.sphericalCompat_of_split`](../Main/SplitCase.lean/17-New.GaloisRep.sphericalCompat_of_split.md#frag-0cfa1b8b) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`GaloisRep.exists_padicModel_hecke_contraction`](15-GaloisRep.exists_padicModel_hecke_contraction.md#frag-06d3f4d9)
 <!-- /frag:links -->
 
 <a id="frag-40c2368d"></a>

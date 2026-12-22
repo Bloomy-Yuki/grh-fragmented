@@ -48,24 +48,24 @@ content_hash: 44b2b880dec6
 - [`Ainf.isUnit_iff_isUnit_constantCoeff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-68290c55) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`frobEUnit_pow_smul_phi_smul_mem_kisinModule`](../FrameTheorem.lean/32-frobEUnit_pow_smul_phi_smul_mem_kisinModule.md#frag-57da4c1a) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`exists_const_of_frobenius_sub`](../../ArtinSchreierSequence.lean/16-exists_const_of_frobenius_sub.md#frag-5fb82d82) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
-- [`KummerChart.thetaPhiInv_phi_pow`](12-KummerChart.thetaPhiInv_phi_pow.md#frag-b37b3564)
+- [`frobEUnit_pow_smul_phi_smul_mem_kisinModule`](../FrameTheorem.lean/32-frobEUnit_pow_smul_phi_smul_mem_kisinModule.md#frag-57da4c1a) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`frobE_dvd_phi_pow_tau`](../KummerChartDeRham.lean/08-not_frobE_dvd_p-and-1-more.md#frag-f941a9af) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`KummerChart.thetaPhiInv_phi_pow`](12-KummerChart.thetaPhiInv_phi_pow.md#frag-b37b3564)
 - [`TateTwist.phi_smul_oneTmul`](../../ArtinSchreierSequence.lean/20-TateTwist.oneTmul_surjective-and-3-more.md#frag-5a30560c) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
-- [`phi_pow_smul_letterTeich`](../Modules.lean/23-phi_pow_smul_letterTeich.md#frag-0631bc8c) · `src/Lib/PadicHodge/Kisin/Modules.lean`
-- [`sum_phiInvToBdR_map_mul_mem_of_mem_valueField`](../KummerChartDeRham.lean/24-sum_phiInvToBdR_map_mul_mem_of_mem_valueField.md#frag-0e7a996d) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
-- [`valueFieldPoints_frobKisinAinf_eq_span`](../FrameTheorem.lean/36-valueFieldPoints_frobKisinAinf_eq_span.md#frag-10b34125) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`tau_dvd_of_forall_crysForms`](../FrameTheorem.lean/23-tau_dvd_of_forall_crysForms.md#frag-3414b93d) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`frobE_pow_smul_apply_comb`](../FrameTheorem.lean/15-frobE_pow_smul_apply_comb.md#frag-d927bdd5) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms`](../FrameTheorem.lean/19-phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms.md#frag-564de797) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`tau_dvd_of_forall_crysForms`](../FrameTheorem.lean/23-tau_dvd_of_forall_crysForms.md#frag-3414b93d) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`valueFieldPoints_frobKisinAinf_eq_span`](../FrameTheorem.lean/36-valueFieldPoints_frobKisinAinf_eq_span.md#frag-10b34125) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`val_frobE`](../KummerChartDeRham.lean/03-val_frobE-and-1-more.md#frag-6eb1f0d7) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`phi_pow_smul_z`, `zTau_dvd_phi_pow_smul`](../KummerChartDeRham.lean/10-smul_phi_pow_comm-and-3-more.md#frag-79c41281) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
-- [`mem_saturateBy_powers_of_mem_withOrders`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/13-mem_saturateBy_powers_of_mem_withOrders.md#frag-7c63893c) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt`](../../../../New/Congruences/Lifting/ExponentLattices.lean/10-isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt.md#frag-a3fe2aac) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`frobE_pow_smul_apply_comb`](../FrameTheorem.lean/15-frobE_pow_smul_apply_comb.md#frag-d927bdd5) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`sum_phiInvToBdR_map_mul_mem_of_mem_valueField`](../KummerChartDeRham.lean/24-sum_phiInvToBdR_map_mul_mem_of_mem_valueField.md#frag-0e7a996d) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`phi_pow_smul_letterTeich`](../Modules.lean/23-phi_pow_smul_letterTeich.md#frag-0631bc8c) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`exists_isDepthStep`](../../../../New/Congruences/Lifting/ExponentLattices.lean/08-exists_isDepthStep.md#frag-d9c8b1ee) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`isUnit_letterTeich_sub`](../../../../New/Congruences/Lifting/SidePoints.lean/15-wittFst_inclKer-and-2-more.md#frag-e359db78) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt`](../../../../New/Congruences/Lifting/ExponentLattices.lean/10-isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt.md#frag-a3fe2aac) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`mem_saturateBy_powers_of_mem_withOrders`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/13-mem_saturateBy_powers_of_mem_withOrders.md#frag-7c63893c) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`exists_flatFq_teichmuller_eq`](08-exists_flatFq_teichmuller_eq.md#frag-fb3e72fb)
+- [`isUnit_letterTeich_sub`](../../../../New/Congruences/Lifting/SidePoints.lean/15-wittFst_inclKer-and-2-more.md#frag-e359db78) · `src/New/Congruences/Lifting/SidePoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-fedf7063"></a>

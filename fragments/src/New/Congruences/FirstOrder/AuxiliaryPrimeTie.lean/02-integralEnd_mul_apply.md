@@ -56,15 +56,15 @@ content_hash: b41e50c93e25
 **Used by:**
 - [`norm_mul_heckeAction_apply`](11-norm_mul_heckeAction_apply.md#frag-2fcc569d)
 - [`sum_mul_residueRep_apply_eq_smul`](12-sum_mul_residueRep_apply_eq_smul.md#frag-560156d1)
-- [`exists_diagOp_mem_ellIntegralForms`](16-exists_diagOp_mem_ellIntegralForms.md#frag-96ac21bb)
 - [`smul_top_coeff_mem_ellIntegralForms`](13-smul_top_coeff_mem_ellIntegralForms.md#frag-c63ec8ba)
+- [`exists_diagOp_mem_ellIntegralForms`](16-exists_diagOp_mem_ellIntegralForms.md#frag-96ac21bb)
 <!-- /frag:links -->
 
 <a id="frag-be17e9fd"></a>
 ## 1 · `integralEnd_mul_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c7bcc34b0335 noted=c7bcc34b0335 -->

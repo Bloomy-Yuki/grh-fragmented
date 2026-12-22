@@ -37,7 +37,7 @@
 | 25 | [`submoduleIndex_colLattice_div`](25-submoduleIndex_colLattice_div.md) | lemma | 503–516 | — | — | ⬜ | *not described yet* |
 | 26 | [`submoduleIndex_colLattice_intVectors`](26-submoduleIndex_colLattice_intVectors.md) | lemma | 519–533 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [IntegralLattices.lean](../../LinearAlgebra/IntegralLattices.lean/README.md)
+**Uses files:** [`src/Lib/General/LinearAlgebra/IntegralLattices.lean`](../../LinearAlgebra/IntegralLattices.lean/README.md)
 
-**Used by files:** [Ideles.lean](../../../ClassField/Places/Ideles.lean/README.md) · [AdelicFrames.lean](../../../Shimura/Uniformisation/AdelicFrames.lean/README.md) · [Basic.lean](../../../Weil/Fock/Basic.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/Places/Ideles.lean`](../../../ClassField/Places/Ideles.lean/README.md) · [`src/Lib/Shimura/Uniformisation/AdelicFrames.lean`](../../../Shimura/Uniformisation/AdelicFrames.lean/README.md) · [`src/Lib/Weil/Fock/Basic.lean`](../../../Weil/Fock/Basic.lean/README.md)
 <!-- /frag:index -->

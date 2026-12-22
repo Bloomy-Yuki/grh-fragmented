@@ -52,7 +52,7 @@ content_hash: 22a9ef2922ed
 ## 1 · `instance {E : Type*} [Field E] [CMType E] (W : Space E n 1)…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1ec39754a51a noted=1ec39754a51a -->

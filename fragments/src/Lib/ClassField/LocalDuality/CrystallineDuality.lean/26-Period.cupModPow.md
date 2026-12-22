@@ -47,7 +47,7 @@ content_hash: f682d072c147
 ## 1 · `Period.cupModPow` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=02302929dad8 noted=02302929dad8 -->

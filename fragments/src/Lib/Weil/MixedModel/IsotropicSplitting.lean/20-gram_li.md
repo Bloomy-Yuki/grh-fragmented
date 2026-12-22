@@ -39,7 +39,7 @@ content_hash: 3695c021ee5f
 - [`conjTranspose_mul_J_mul_swap`](../../../Adelic/Unitary/GramMatrix.lean/07-conjTranspose_mul_J_mul_swap.md#frag-a039546b) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 
 **Used by:**
-- [`code`](21-kCoord-and-2-more.md#frag-ce1385db)
+- [commands](21-kCoord-and-2-more.md#frag-ce1385db)
 - [`kCoord_mul_iAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-d2dd3b59)
 <!-- /frag:links -->
 
@@ -47,7 +47,7 @@ content_hash: 3695c021ee5f
 ## 1 · `gram_li` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b44a09edc2c1 noted=b44a09edc2c1 -->

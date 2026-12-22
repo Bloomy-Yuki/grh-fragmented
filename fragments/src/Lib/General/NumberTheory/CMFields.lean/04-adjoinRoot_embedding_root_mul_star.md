@@ -38,15 +38,15 @@ content_hash: 92d635566d59
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`adjoinRoot_root_mul_star`](06-adjoinRoot_root_mul_star-and-1-more.md#frag-29b4f161)
 - [`isCMField_adjoinRoot_of_forall_root_mul_star_eq`](05-isCMField_adjoinRoot_of_forall_root_mul_star_eq.md#frag-2e0968ca)
+- [`adjoinRoot_root_mul_star`](06-adjoinRoot_root_mul_star-and-1-more.md#frag-29b4f161)
 <!-- /frag:links -->
 
 <a id="frag-5d1b3dc8"></a>
 ## 1 · `adjoinRoot_embedding_root_mul_star` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=29a8a04cc146 noted=29a8a04cc146 -->

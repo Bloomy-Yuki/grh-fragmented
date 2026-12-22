@@ -44,12 +44,12 @@ content_hash: 279e0e5244e1
 - [`isIntegral_frameProducts`](../../Unfolding/Terms.lean/37-isIntegral_frameProducts.md#frag-4ac60188) · `src/New/Spanning/Unfolding/Terms.lean`
 
 **Used by:**
-- [`IsFrameSet.encard_le_of_le_termLattice`](16-IsFrameSet.encard_le_of_le_termLattice.md#frag-1a36d844)
 - [`IsFrameSet.encard_le_of_framePartX₀_eq`](14-IsFrameSet.encard_le_of_framePartX0_eq.md#frag-c8ce72fd)
-- [`IsFrameSet.encard_le`](18-IsFrameSet.encard_le.md#frag-d1ad4043)
 - [`IsFrameSet.encard_le_of_conjTranspose_mul_eq`](15-IsFrameSet.encard_le_of_conjTranspose_mul_eq.md#frag-fe722f7a)
-- [`IsFrameSet.encard_le_of_sharedVectors_eq`](13-IsFrameSet.encard_le_of_sharedVectors_eq.md#frag-32df82a7)
+- [`IsFrameSet.encard_le_of_le_termLattice`](16-IsFrameSet.encard_le_of_le_termLattice.md#frag-1a36d844)
+- [`IsFrameSet.encard_le`](18-IsFrameSet.encard_le.md#frag-d1ad4043)
 - [`IsFrameSet.encard_range_frameProducts_le`](08-IsFrameSet.encard_range_frameProducts_le.md#frag-7308cc45)
+- [`IsFrameSet.encard_le_of_sharedVectors_eq`](13-IsFrameSet.encard_le_of_sharedVectors_eq.md#frag-32df82a7)
 <!-- /frag:links -->
 
 <a id="frag-6d0957a4"></a>

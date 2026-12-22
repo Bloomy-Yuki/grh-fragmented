@@ -45,8 +45,8 @@ content_hash: 945b8448c23b
 
 **Used by:**
 - [`latticeLift_eq_latticeUnitary_add_isotropic`](../AdmissibleEvaluation.lean/14-latticeLift_eq_latticeUnitary_add_isotropic.md#frag-3397797a) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap`](../UnfoldingStages.lean/07-DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap.md#frag-49b7d948) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`_root_.New.Seesaw.GradeZeroPart.zeroTerm_hom_omega`](49-_root_.New.Seesaw.GradeZeroPart.zeroTerm_hom_omega.md#frag-74a90907)
+- [`DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap`](../UnfoldingStages.lean/07-DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap.md#frag-49b7d948) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`DoubleLiftData.zeroTerm_stackedStringMap_planes`](../UnfoldingStages.lean/12-DoubleLiftData.zeroTerm_stackedStringMap_planes.md#frag-93dcb5d8) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: 945b8448c23b
 ## 1 · `GradeZeroPart.splitting` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ce5b3ef643df noted=ce5b3ef643df -->

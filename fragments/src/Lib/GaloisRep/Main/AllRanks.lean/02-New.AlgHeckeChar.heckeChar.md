@@ -46,7 +46,7 @@ content_hash: 51b2d704d934
 ## 1 · `New.AlgHeckeChar.heckeChar` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=90e5641ed85b noted=90e5641ed85b -->

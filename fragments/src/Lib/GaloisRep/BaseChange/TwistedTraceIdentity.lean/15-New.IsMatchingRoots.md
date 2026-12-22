@@ -44,18 +44,18 @@ content_hash: 16b96ab29801
 - [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 
 **Used by:**
-- [`New.twisted_trace_identity`](24-New.twisted_trace_identity.md#frag-331c7574)
-- [`New.IsMatchingRoots.semiconjBy_inv`, `New.IsMatchingRoots.twistedNorm_inv`, `New.IsMatchingRoots.commute_inv`, `New.IsMatchingRoots.commute_map`](20-New.IsMatchingRoots.commute_inv-and-3-more.md#frag-58af2c01)
+- [`New.IsMatchingRoots.commute_inv`, `New.IsMatchingRoots.semiconjBy_inv`, `New.IsMatchingRoots.commute_map`, `New.IsMatchingRoots.twistedNorm_inv`](20-New.IsMatchingRoots.commute_inv-and-3-more.md#frag-673c3b87)
 - [`New.IsMatchingRoots.apply_inv_mul_embFin_mul_eq`](21-New.IsMatchingRoots.apply_inv_mul_embFin_mul_eq.md#frag-af63f893)
 - [`New.exists_isMatchingRoots`](22-New.exists_isMatchingRoots.md#frag-dc8fed19)
 - [`New.IsMatchingRoots.exists_bijOn_of_ne_zero`](23-New.IsMatchingRoots.exists_bijOn_of_ne_zero.md#frag-ef84a3f6)
+- [`New.twisted_trace_identity`](24-New.twisted_trace_identity.md#frag-331c7574)
 <!-- /frag:links -->
 
 <a id="frag-ea6f7a4c"></a>
 ## 1 · `New.IsMatchingRoots` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=65ae68e1a692 noted=65ae68e1a692 -->

@@ -40,16 +40,16 @@ content_hash: b3ad1ce7b62c
 
 **Used by:**
 - [`abs_det_logDerivU_unitary_factor`](../../FlenstedJensen/FlagDensities.lean/14-abs_det_logDerivU_unitary_factor.md#frag-24f180dd) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`cayleyChart_jacobian`](26-cayleyChart_jacobian.md#frag-325e2dfa)
-- [`Haar.lintegral_chart_rotate_le`](30-Haar.lintegral_chart_rotate_le.md#frag-3c4355c5)
-- [`abs_det_logDerivU_cayleyChart`, `differentiableAtU_cayleyChart`, `abs_det_skewCoords_comp_logDerivU_cayleyChart`](27-differentiableAtU_cayleyChart-and-2-more.md#frag-485f2bcc)
-- [`conjTranspose_logDerivU`](08-conjTranspose_logDerivU.md#frag-55399ea1)
 - [`lintegral_openOrbit_le`](../../FlenstedJensen/FlagDensities.lean/15-lintegral_openOrbit_le.md#frag-635e19c3) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`lintegral_comp_le_haarU`](31-lintegral_comp_le_haarU.md#frag-a62c9828)
+- [`conjTranspose_logDerivU`](08-conjTranspose_logDerivU.md#frag-55399ea1)
 - [`logDerivU_cayleyChart`](20-logDerivU_cayleyChart.md#frag-e25d1c15)
+- [`cayleyChart_jacobian`](26-cayleyChart_jacobian.md#frag-325e2dfa)
+- [`differentiableAtU_cayleyChart`, `abs_det_logDerivU_cayleyChart`, `abs_det_skewCoords_comp_logDerivU_cayleyChart`](27-differentiableAtU_cayleyChart-and-2-more.md#frag-5cc49b4c)
 - [`differentiableAt_cayleyChartInv_mul`](28-differentiableAt_cayleyChartInv_mul.md#frag-ed029f42)
+- [`Haar.lintegral_chart_rotate_le`](30-Haar.lintegral_chart_rotate_le.md#frag-3c4355c5)
+- [`lintegral_comp_le_haarU`](31-lintegral_comp_le_haarU.md#frag-a62c9828)
 - [`hasDerivAt_curve`](../../FlenstedJensen/RightDerivatives.lean/16-hasDerivAt_curve.md#frag-060c0a0d) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
-- [`abs_det_skewAddHerm_symm_comp`](../GramPolar.lean/10-abs_det_skewAddHerm_symm_comp.md#frag-07fabbdb) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`abs_det_skewAddHerm_symm_comp`](../GramPolar.lean/10-abs_det_skewAddHerm_symm_comp.md#frag-9b866404) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`exists_hasFDerivAt_cayleyChart_mul`](../GramPolar.lean/11-exists_hasFDerivAt_cayleyChart_mul.md#frag-aac7eb4f) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 <!-- /frag:links -->
 

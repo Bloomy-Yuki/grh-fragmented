@@ -45,7 +45,7 @@ content_hash: feb6298e7c21
 ## 1 · `le_apply_one_of_inner_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fa5f8a59eeed noted=fa5f8a59eeed -->

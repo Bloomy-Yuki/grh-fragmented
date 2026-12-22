@@ -48,7 +48,7 @@ content_hash: 79a35e9a9b47
 ## 1 · `IsGaloisCovering.finite_preimage_singleton` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f0be03532a5e noted=f0be03532a5e -->

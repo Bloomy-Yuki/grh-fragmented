@@ -40,8 +40,8 @@ content_hash: 4aafaad6b698
 - [`New.integral_quotMeasure_eq_zero_of_mean`](11-New.integral_quotMeasure_eq_zero_of_mean.md#frag-f68a3d98)
 
 **Used by:**
-- [`integral_besselKernel_eq_zero_of_not_charsAgree`](../../../../New/Spanning/Unfolding/Climbing.lean/31-integral_besselKernel_eq_zero_of_not_charsAgree.md#frag-3f378164) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`integral_tsum_classTerm_eq_zero`](../../../Weil/Periods/Unfolding.lean/15-integral_tsum_classTerm_eq_zero.md#frag-c06956d4) · `src/Lib/Weil/Periods/Unfolding.lean`
+- [`integral_besselKernel_eq_zero_of_not_charsAgree`](../../../../New/Spanning/Unfolding/Climbing.lean/31-integral_besselKernel_eq_zero_of_not_charsAgree.md#frag-3f378164) · `src/New/Spanning/Unfolding/Climbing.lean`
 <!-- /frag:links -->
 
 <a id="frag-58abb9c2"></a>

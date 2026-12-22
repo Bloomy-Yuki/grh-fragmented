@@ -42,8 +42,8 @@ content_hash: e3574e1cee2f
 - [`integral_sphereDensity_div_two`](04-integral_sphereDensity_div_two.md#frag-b21dae6c)
 
 **Used by:**
-- [`HasGramDensity.succ`](10-HasGramDensity.succ.md#frag-176bf100)
 - [`lintegral_eq_polar`](../../Bruhat/ComplexPlace.lean/04-lintegral_eq_polar.md#frag-ddd6163d) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
+- [`HasGramDensity.succ`](10-HasGramDensity.succ.md#frag-176bf100)
 - [`measurePreserving_normSq_prod_compl`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/26-measurePreserving_normSq_prod_compl.md#frag-f1983533) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 <!-- /frag:links -->
 

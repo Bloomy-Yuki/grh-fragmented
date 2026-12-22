@@ -39,8 +39,8 @@ content_hash: cec0ce293a02
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero`](../TangentCoordinates.lean/24-New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero.md#frag-72293031) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 - [`flat_of_isPullback_of_map_maximalIdeal_eq`](../IsogenyFlatness.lean/09-flat_of_isPullback_of_map_maximalIdeal_eq.md#frag-f4595110) · `src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean`
+- [`New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero`](../TangentCoordinates.lean/24-New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero.md#frag-72293031) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 <!-- /frag:links -->
 
 <a id="frag-7c32cbde"></a>

@@ -51,7 +51,7 @@ content_hash: 23ac148b46cf
 ## 1 · `ofSection_aeval_eq_eval` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e20fe57cce1 noted=7e20fe57cce1 -->

@@ -42,10 +42,10 @@ content_hash: 3027ab75c921
 - [`riemannForm_swap`](12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f)
 
 **Used by:**
+- [`exists_mul_sigma_sq_eq_translatedX_mul_theta_sq`](../../../CM/Sigma/ThetaSections.lean/18-exists_mul_sigma_sq_eq_translatedX_mul_theta_sq.md#frag-da383108) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`IsAppellHumbert.thetaShiftEnd`](30-IsAppellHumbert.thetaShiftEnd.md#frag-3c1ebfce)
 - [`thetaCoord_mem_thetaSpace`](../../ThetaModuli/PELThetaTori.lean/45-thetaCoord_mem_thetaSpace.md#frag-2cd7f86d) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`IsAppellHumbert.sum_shift_mul_shift`](../../ThetaNormality/NormalGeneration.lean/03-IsAppellHumbert.sum_shift_mul_shift.md#frag-34ac0a56) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`IsAppellHumbert.thetaShiftEnd`](30-IsAppellHumbert.thetaShiftEnd.md#frag-3c1ebfce)
-- [`exists_mul_sigma_sq_eq_translatedX_mul_theta_sq`](../../../CM/Sigma/ThetaSections.lean/18-exists_mul_sigma_sq_eq_translatedX_mul_theta_sq.md#frag-da383108) · `src/Lib/CM/Sigma/ThetaSections.lean`
 <!-- /frag:links -->
 
 <a id="frag-24490cad"></a>

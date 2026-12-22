@@ -44,15 +44,15 @@ content_hash: a5dce6296d2d
 - [`phi_resolutionVectors`, `coe_piMBar_ne_zero`](05-piMBar_mul_conj-and-3-more.md#frag-a4a5216e)
 
 **Used by:**
-- [`exists_hasNormalForm_resolutionForms`](13-exists_hasNormalForm_resolutionForms.md#frag-4ecce95c)
 - [`leastValLE_six_zero_of_inert`](12-leastValLE_six_zero_of_inert.md#frag-81df9a9a)
+- [`exists_hasNormalForm_resolutionForms`](13-exists_hasNormalForm_resolutionForms.md#frag-4ecce95c)
 <!-- /frag:links -->
 
 <a id="frag-a1a05957"></a>
 ## 1 · `resolutionForms_eq_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=76999533f977 noted=76999533f977 -->

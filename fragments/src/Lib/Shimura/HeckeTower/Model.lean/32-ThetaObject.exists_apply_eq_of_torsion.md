@@ -47,8 +47,8 @@ content_hash: b2d829974811
 - [`finrank_eq_two_mul_card_infinitePlace`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-864ffc10) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 
 **Used by:**
-- [`exists_matrix_torsionPoint_eq_expMap`](../../Uniformisation/ModelExists.lean/07-exists_matrix_torsionPoint_eq_expMap.md#frag-1bd62e3b) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 - [`lattice_subset_range_of_expMap_eq_torsionPoint`](../../Uniformisation/ModelExists.lean/05-lattice_subset_range_of_expMap_eq_torsionPoint.md#frag-c54aeb21) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`exists_matrix_torsionPoint_eq_expMap`](../../Uniformisation/ModelExists.lean/07-exists_matrix_torsionPoint_eq_expMap.md#frag-1bd62e3b) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 <!-- /frag:links -->
 
 <a id="frag-4ab36e19"></a>

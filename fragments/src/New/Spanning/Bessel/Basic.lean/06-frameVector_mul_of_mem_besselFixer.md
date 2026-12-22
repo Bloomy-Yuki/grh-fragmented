@@ -40,20 +40,20 @@ content_hash: 6caef4e913cc
 - [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`gramSchmidtMatrix_besselS_mul`](31-gramSchmidtMatrix_besselS_mul.md#frag-1bb2d79b)
-- [`hasCompactSupport_and_enorm_integral_piKernel_le`](../OpenCellPairing.lean/06-hasCompactSupport_and_enorm_integral_piKernel_le.md#frag-22c6e064) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
 - [`realFrameGram_mul_of_mem_besselFixer`](19-realFrameGram_mul_of_mem_besselFixer.md#frag-2d560e08)
+- [`orthoFrame_besselS_mul`](25-orthoFrame_besselS_mul.md#frag-f075ac48)
+- [`gramSchmidtMatrix_besselS_mul`](31-gramSchmidtMatrix_besselS_mul.md#frag-1bb2d79b)
 - [`besselLength_le_of_norm_orthoFrame`](34-besselLength_le_of_norm_orthoFrame.md#frag-2fee5ab1)
 - [`New.norm_inv_mul_le_of_besselLength_le`](../OpenCellBound.lean/18-New.norm_inv_mul_le_of_besselLength_le.md#frag-8082848a) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`hasCompactSupport_and_enorm_integral_piKernel_le`](../OpenCellPairing.lean/06-hasCompactSupport_and_enorm_integral_piKernel_le.md#frag-22c6e064) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
 - [`mul_mem_reducedPoints_iff`](../../RemainingTerms/Box.lean/07-mul_mem_reducedPoints_iff.md#frag-8bcb024a) · `src/New/Spanning/RemainingTerms/Box.lean`
-- [`orthoFrame_besselS_mul`](25-orthoFrame_besselS_mul.md#frag-f075ac48)
 <!-- /frag:links -->
 
 <a id="frag-aee55356"></a>
 ## 1 · `frameVector_mul_of_mem_besselFixer` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0ff4c703225e noted=0ff4c703225e -->

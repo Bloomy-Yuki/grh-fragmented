@@ -52,17 +52,17 @@ content_hash: 6ae37ce0d0a9
 - [`beta_eq_coords`](../RealTheta.lean/14-beta_eq_coords.md#frag-6b774123) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 
 **Used by:**
-- [`zeroTerm_comp`](08-zeroTerm_comp.md#frag-057baaf9)
 - [`zeroTerm_isometrySplitting`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/14-zeroTerm_isometrySplitting.md#frag-44266327) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`zeroTerm_graphSplitting`](../../../SiegelWeil/RallisInner/Doubling.lean/11-zeroTerm_graphSplitting.md#frag-45800bc5) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub`](../../../SiegelWeil/Formula/WeilRange.lean/10-New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub.md#frag-4f7ad37b) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`symm_homSource_zeroTerm_eq_integral`](../../DualPair/MixedModel.lean/11-symm_homSource_zeroTerm_eq_integral.md#frag-61c4b827) · `src/Lib/Weil/DualPair/MixedModel.lean`
-- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/05-DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm.md#frag-832ba33f) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`New.SiegelWeil.siegel_weil`](../../../SiegelWeil/Formula/WeilRange.lean/16-New.SiegelWeil.siegel_weil.md#frag-b9f90c00) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`hasSum_theta_slice`](25-hasSum_theta_slice.md#frag-c790fd48)
-- [`zeroTerm_congr`](10-zeroTerm_congr.md#frag-ea6e3280)
+- [`zeroTerm_graphSplitting`](../../../SiegelWeil/RallisInner/Doubling.lean/11-zeroTerm_graphSplitting.md#frag-45800bc5) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`constTermAt_smul_k`](../../../SiegelWeil/Tower/ConstantTerm.lean/08-constTermAt_smul_k.md#frag-f43acc0e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`symm_homSource_zeroTerm_eq_integral`](../../DualPair/MixedModel.lean/11-symm_homSource_zeroTerm_eq_integral.md#frag-61c4b827) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`zeroTerm_comp`](08-zeroTerm_comp.md#frag-057baaf9)
+- [`zeroTerm_congr`](10-zeroTerm_congr.md#frag-ea6e3280)
+- [`hasSum_theta_slice`](25-hasSum_theta_slice.md#frag-c790fd48)
+- [`DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/05-DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm.md#frag-832ba33f) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`isMixedLaw_slice`](07-slice_zero-and-5-more.md#frag-5ade4038)
 <!-- /frag:links -->
 

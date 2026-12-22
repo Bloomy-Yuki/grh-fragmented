@@ -42,27 +42,27 @@ content_hash: 8bf221458280
 - [`swap`](../../../DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 
 **Used by:**
-- [`integral_typeKernel_smul_piTensor`](../../Lift.lean/18-integral_typeKernel_smul_piTensor.md#frag-0488c790) · `src/Lib/Weil/Lift.lean`
-- [`integratedRep_oscRows_eq_zero`](../../../DiscreteSeries/Theta/LocalCorrespondence.lean/25-integratedRep_oscRows_eq_zero.md#frag-343e6b2a) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`lift_piTensor_integratedRep`](../../Lift.lean/20-lift_piTensor_integratedRep.md#frag-3ba51528) · `src/Lib/Weil/Lift.lean`
-- [`re_inner_integratedRep_pos`](../../../DiscreteSeries/Theta/LocalCorrespondence.lean/23-re_inner_integratedRep_pos.md#frag-69806621) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`map_integratedRep_dsKernel`](../../../DiscreteSeries/Theta/LocalCorrespondence.lean/21-map_integratedRep_dsKernel.md#frag-75df46ee) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`oscillatorPair_detTwist`](25-oscillatorPair_detTwist.md#frag-89934aa6)
-- [`isEdge_of_isJointHarmonic`](../../Lift.lean/24-isEdge_of_isJointHarmonic.md#frag-9686c618) · `src/Lib/Weil/Lift.lean`
-- [`integratedRep_integratedRep_eq_self`](../../../DiscreteSeries/Theta/LocalCorrespondence.lean/24-integratedRep_integratedRep_eq_self.md#frag-9eb8b081) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`isDerivedAction_integratedRep`](../../../DiscreteSeries/Theta/LocalCorrespondence.lean/22-isDerivedAction_integratedRep.md#frag-a10ea7ca) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`integral_fockInner_mul_typeKernel_ne_zero`](../../Lift.lean/22-integral_fockInner_mul_typeKernel_ne_zero.md#frag-a6cde36c) · `src/Lib/Weil/Lift.lean`
-- [`integral_mul_lift_eq_lift_piTensor`](../../Lift.lean/21-integral_mul_lift_eq_lift_piTensor.md#frag-c851d9cc) · `src/Lib/Weil/Lift.lean`
 - [`swap`](../../../DiscreteSeries/Theta/LocalCorrespondence.lean/20-swap.md#frag-cada4526) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`map_integratedRep_dsKernel`](../../../DiscreteSeries/Theta/LocalCorrespondence.lean/21-map_integratedRep_dsKernel.md#frag-75df46ee) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`isDerivedAction_integratedRep`](../../../DiscreteSeries/Theta/LocalCorrespondence.lean/22-isDerivedAction_integratedRep.md#frag-a10ea7ca) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`re_inner_integratedRep_pos`](../../../DiscreteSeries/Theta/LocalCorrespondence.lean/23-re_inner_integratedRep_pos.md#frag-69806621) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`integratedRep_integratedRep_eq_self`](../../../DiscreteSeries/Theta/LocalCorrespondence.lean/24-integratedRep_integratedRep_eq_self.md#frag-9eb8b081) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`integratedRep_oscRows_eq_zero`](../../../DiscreteSeries/Theta/LocalCorrespondence.lean/25-integratedRep_oscRows_eq_zero.md#frag-343e6b2a) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`exists_bump_integratedRep_eq`](../../../DiscreteSeries/Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-ed69ba6b) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`oscillatorPair_detTwist`](25-oscillatorPair_detTwist.md#frag-89934aa6)
+- [`integral_typeKernel_smul_piTensor`](../../Lift.lean/18-integral_typeKernel_smul_piTensor.md#frag-0488c790) · `src/Lib/Weil/Lift.lean`
+- [`lift_piTensor_integratedRep`](../../Lift.lean/20-lift_piTensor_integratedRep.md#frag-3ba51528) · `src/Lib/Weil/Lift.lean`
+- [`integral_mul_lift_eq_lift_piTensor`](../../Lift.lean/21-integral_mul_lift_eq_lift_piTensor.md#frag-c851d9cc) · `src/Lib/Weil/Lift.lean`
+- [`integral_fockInner_mul_typeKernel_ne_zero`](../../Lift.lean/22-integral_fockInner_mul_typeKernel_ne_zero.md#frag-a6cde36c) · `src/Lib/Weil/Lift.lean`
 - [`isHalfEdge_of_oscillatorPair`](../../Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-f94b9e1b) · `src/Lib/Weil/Lift.lean`
+- [`isEdge_of_isJointHarmonic`](../../Lift.lean/24-isEdge_of_isJointHarmonic.md#frag-9686c618) · `src/Lib/Weil/Lift.lean`
 <!-- /frag:links -->
 
 <a id="frag-277684b2"></a>
 ## 1 · `_root_.New.OscillatorPair` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=11222f7d976e noted=11222f7d976e -->

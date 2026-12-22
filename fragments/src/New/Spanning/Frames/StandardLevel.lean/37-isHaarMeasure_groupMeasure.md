@@ -53,7 +53,7 @@ content_hash: cf6b6523afea
 ## 1 · `isHaarMeasure_groupMeasure` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=77e3de3451c9 noted=77e3de3451c9 -->

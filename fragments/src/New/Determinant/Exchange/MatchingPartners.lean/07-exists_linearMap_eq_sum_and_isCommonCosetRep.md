@@ -43,15 +43,15 @@ content_hash: 3b00f4302a9c
 - [`exists_isCommonCosetRep`](06-exists_isCommonCosetRep.md#frag-997018f4)
 
 **Used by:**
-- [`commonCosetSum_eq_sum`, `isCommonCosetRep_commonCosetRep`](09-commonCosetSum_eq_sum-and-3-more.md#frag-4fa5afa2)
 - [`commonCosetSum`, `commonCosetRep`](08-commonCosetSum-and-1-more.md#frag-a281db01)
+- [`commonCosetSum_eq_sum`, `isCommonCosetRep_commonCosetRep`](09-commonCosetSum_eq_sum-and-3-more.md#frag-4fa5afa2)
 <!-- /frag:links -->
 
 <a id="frag-7f9a78bc"></a>
 ## 1 · `exists_linearMap_eq_sum_and_isCommonCosetRep` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ff37aa79488f noted=ff37aa79488f -->

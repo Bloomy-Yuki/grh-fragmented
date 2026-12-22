@@ -39,15 +39,15 @@ content_hash: 7c245abffa72
 - [`bijective_flip_innerₛₗ`](02-bijective_flip_innersl.md#frag-dc7d1034)
 
 **Used by:**
-- [`poincareAt`](14-poincareAt.md#frag-49b3d73b)
 - [`inner_rieszMap`](04-inner_rieszMap.md#frag-71dc79ad)
+- [`poincareAt`](14-poincareAt.md#frag-49b3d73b)
 <!-- /frag:links -->
 
 <a id="frag-06e7d459"></a>
 ## 1 · `rieszMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c0a7e737e46d noted=c0a7e737e46d -->

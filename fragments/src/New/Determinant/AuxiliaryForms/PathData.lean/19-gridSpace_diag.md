@@ -43,17 +43,17 @@ content_hash: a2027bccc540
 - [`signedSpace_eq_reindex`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/12-sum_vecAtPoint-and-3-more.md#frag-e122dccc) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
 **Used by:**
-- [`diagonalPeriodForm_formRep`](../GridFirstColumns.lean/06-diagonalPeriodForm_formRep.md#frag-2eb5a2ca) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`diagonalPeriodForm`](46-diagonalPeriodForm.md#frag-5e1232ad)
 - [`modKernel_eq_columnLineKernel_mul`](../DiagonalTurns.lean/17-modKernel_eq_columnLineKernel_mul.md#frag-61b20a75) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`rowLineKernel_mul_modKernel`](../DiagonalTurns.lean/18-rowLineKernel_mul_modKernel.md#frag-64a0f22b) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`diagonalPeriodForm_formRep`](../GridFirstColumns.lean/06-diagonalPeriodForm_formRep.md#frag-2eb5a2ca) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`diagonalPeriodForm`](46-diagonalPeriodForm.md#frag-5e1232ad)
 <!-- /frag:links -->
 
 <a id="frag-78209090"></a>
 ## 1 · `gridSpace_diag` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cb19a4a1c581 noted=cb19a4a1c581 -->

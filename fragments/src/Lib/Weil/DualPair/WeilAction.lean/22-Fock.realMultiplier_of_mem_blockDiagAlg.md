@@ -46,8 +46,8 @@ content_hash: 49e7bb295ff7
 - [`U.principalMinor_coe_inv`](../../../General/LinearAlgebra/HermitianMatrices.lean/12-U.principalMinor_coe_inv.md#frag-d28a1c8f) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`realPairWeil_polyVector`](29-realPairWeil_polyVector.md#frag-a0e2d909)
 - [`Fock.realWeil_polyVector_of_mem_blockDiagAlg`](27-Fock.realWeil_polyVector_of_mem_blockDiagAlg.md#frag-c615c253)
+- [`realPairWeil_polyVector`](29-realPairWeil_polyVector.md#frag-a0e2d909)
 <!-- /frag:links -->
 
 <a id="frag-a4e04552"></a>

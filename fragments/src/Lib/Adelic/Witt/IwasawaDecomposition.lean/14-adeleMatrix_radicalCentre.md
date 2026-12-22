@@ -45,15 +45,15 @@ content_hash: aa14fb7be81b
 - [`j_ne_zero`](../../../Weil/Construction/WeilData.lean/05-j_ne_zero.md#frag-d541df32) · `src/Lib/Weil/Construction/WeilData.lean`
 
 **Used by:**
-- [`exists_linear_centreCoeff`](../../../SiegelWeil/Tower/LineGaussSums.lean/24-exists_linear_centreCoeff.md#frag-81370522) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`ShearInvariant.partialMean_radicalCentre_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/38-ShearInvariant.partialMean_radicalCentre_mul.md#frag-a7f5ad0a) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`exists_linear_centreCoeff`](../../../SiegelWeil/Tower/LineGaussSums.lean/24-exists_linear_centreCoeff.md#frag-81370522) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-2b7e38e4"></a>
 ## 1 · `adeleMatrix_radicalCentre` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1316624ab534 noted=1316624ab534 -->

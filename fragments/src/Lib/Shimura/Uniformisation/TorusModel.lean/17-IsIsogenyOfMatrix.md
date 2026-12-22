@@ -58,7 +58,7 @@ content_hash: 59104a9fdd4f
 ## 1 · `IsIsogenyOfMatrix` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d2645f9f4ca8 noted=d2645f9f4ca8 -->

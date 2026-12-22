@@ -48,8 +48,8 @@ content_hash: de214bab4b43
 - [`Period.isLocalGalois_of_isOpenEmbedding`](09-Period.isLocalGalois_of_isOpenEmbedding.md#frag-e937b52e)
 
 **Used by:**
-- [`IsPlaceOver.exists_isCompletionEmb`](20-IsPlaceOver.exists_isCompletionEmb.md#frag-6972bc06)
 - [`isNormCompatible`](../../Local/ArtinMap.lean/18-isNormCompatible.md#frag-d7d9c9db) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`IsPlaceOver.exists_isCompletionEmb`](20-IsPlaceOver.exists_isCompletionEmb.md#frag-6972bc06)
 <!-- /frag:links -->
 
 <a id="frag-36078038"></a>

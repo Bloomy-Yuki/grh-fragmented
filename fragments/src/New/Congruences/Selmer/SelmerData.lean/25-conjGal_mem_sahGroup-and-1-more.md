@@ -44,10 +44,10 @@ content_hash: 8328f727d7fc
 - [`sahGroup_le`, `commutator_γ_mem`, `commutator_conjGal_γ_mem`](23-commutator_-_mem-and-2-more.md#frag-c84814ae)
 
 **Used by:**
-- [`exists_linearMap_apply_eq_dualSelmer_conj`](../Mirror.lean/23-exists_linearMap_apply_eq_dualSelmer_conj.md#frag-0c45d2d6) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`length_dualSelmer_le`](../Mirror.lean/25-length_dualSelmer_le.md#frag-71c2f98d) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`mem_conjDualHom_of_apply_eq`](../Mirror.lean/24-mem_conjDualHom_of_apply_eq.md#frag-def3904a) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`sahGroup_le_reductionKerInfConj`](../Mirror.lean/06-mem_reductionKerInfConj-and-2-more.md#frag-eaa4e1ec) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`exists_linearMap_apply_eq_dualSelmer_conj`](../Mirror.lean/23-exists_linearMap_apply_eq_dualSelmer_conj.md#frag-0c45d2d6) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mem_conjDualHom_of_apply_eq`](../Mirror.lean/24-mem_conjDualHom_of_apply_eq.md#frag-def3904a) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`length_dualSelmer_le`](../Mirror.lean/25-length_dualSelmer_le.md#frag-71c2f98d) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`mem_reductionKer_of_mem_sahGroup`](../Count.lean/04-mem_reductionKer-and-3-more.md#frag-3b5a38fd) · `src/New/Congruences/Selmer/Count.lean`
 - [`exists_isNewAuxiliaryPrime`](../Mirror.lean/10-exists_isNewAuxiliaryPrime.md#frag-63b1181f) · `src/New/Congruences/Selmer/Mirror.lean`
 <!-- /frag:links -->

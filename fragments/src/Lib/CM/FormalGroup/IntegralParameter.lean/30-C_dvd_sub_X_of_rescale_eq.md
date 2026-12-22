@@ -45,7 +45,7 @@ content_hash: ed62e7866f6d
 ## 1 · `C_dvd_sub_X_of_rescale_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=46533233907c noted=46533233907c -->

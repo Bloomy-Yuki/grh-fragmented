@@ -40,8 +40,8 @@ content_hash: ba3e77ad8674
 - [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`New.exists_fundamentalDomain_real`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/06-New.exists_fundamentalDomain_real.md#frag-961af397) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`Filling.exists_fundamental_domain_im_skew`](../LatticeCovolumes.lean/27-Filling.exists_fundamental_domain_im_skew.md#frag-9f02ea12) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`New.exists_fundamentalDomain_real`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/06-New.exists_fundamentalDomain_real.md#frag-961af397) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 <!-- /frag:links -->
 
 <a id="frag-f4fb8aa8"></a>

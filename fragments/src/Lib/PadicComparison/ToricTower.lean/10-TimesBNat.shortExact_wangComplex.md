@@ -48,7 +48,7 @@ content_hash: 41afd85c62aa
 ## 1 · `TimesBNat.shortExact_wangComplex` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b1bdf0efe930 noted=b1bdf0efe930 -->

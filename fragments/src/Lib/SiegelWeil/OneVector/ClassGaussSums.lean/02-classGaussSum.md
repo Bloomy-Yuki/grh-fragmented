@@ -39,20 +39,20 @@ content_hash: 6cf3ceafe918
 - [`latticeMultiple`](../ResidueClasses.lean/02-latticeMultiple.md#frag-912412f3) · `src/Lib/SiegelWeil/OneVector/ResidueClasses.lean`
 
 **Used by:**
-- [`integral_classGaussSum`](09-integral_classGaussSum.md#frag-051c9ed6)
-- [`one_add_enorm_measure_intVectors_sub_one_le`](../SemilocalDensityBounds.lean/07-one_add_enorm_measure_intVectors_sub_one_le.md#frag-09a96d63) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
-- [`enorm_classGaussSum_sq_le`](07-enorm_classGaussSum_sq_le.md#frag-29b53466)
+- [`enorm_classGaussSum_sq_le`](07-enorm_classGaussSum_sq_le.md#frag-43b2eddf)
 - [`integrable_classGaussSum`](08-integrable_classGaussSum.md#frag-5b1349b4)
-- [`measure_residueClass_le_lintegral`](10-measure_residueClass_le_lintegral.md#frag-67eea411)
-- [`lintegral_enorm_classGaussSum_le_idealZeta`](../SemilocalDensityBounds.lean/04-lintegral_enorm_classGaussSum_le_idealZeta.md#frag-bb9d19a2) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
+- [`integral_classGaussSum`](09-integral_classGaussSum.md#frag-6ca92da7)
+- [`measure_residueClass_le_lintegral`](10-measure_residueClass_le_lintegral.md#frag-7a589297)
+- [`lintegral_enorm_classGaussSum_le_idealZeta`](../SemilocalDensityBounds.lean/04-lintegral_enorm_classGaussSum_le_idealZeta.md#frag-ddbcc2fc) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
 - [`classGaussSum_one_zero_eq_one`](../SemilocalDensityBounds.lean/06-classGaussSum_one_zero_eq_one.md#frag-c116ec27) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
+- [`one_add_enorm_measure_intVectors_sub_one_le`](../SemilocalDensityBounds.lean/07-one_add_enorm_measure_intVectors_sub_one_le.md#frag-09a96d63) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-a42189d9"></a>
 ## 1 · `classGaussSum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=75eec0c04115 noted=75eec0c04115 -->

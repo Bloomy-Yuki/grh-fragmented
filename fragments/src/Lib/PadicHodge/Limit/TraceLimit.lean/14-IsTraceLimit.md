@@ -44,27 +44,27 @@ content_hash: b2eaae8980c6
 - [`HasJumpsAt`](../../../GaloisRep/Main/LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 
 **Used by:**
-- [`New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid`](../../../GaloisRep/Main/SplitCase.lean/10-New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid.md#frag-08e5bdb3) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`eq_zero_of_relation`](22-eq_zero_of_relation.md#frag-0c8a4e42)
 - [`New.GaloisRep.isGoodAt_hasJumpsAt_of_trace_eq_sub`](../../../GaloisRep/Main/AllRanks.lean/04-New.GaloisRep.isGoodAt_hasJumpsAt_of_trace_eq_sub.md#frag-1940cf24) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`eventually_norm_trace_sub_le`](15-_root_.New.Period.nonempty_adicBasis_span_natCast-and-1-more.md#frag-3b20e854)
-- [`tendsto_jump`](20-tendsto_jump.md#frag-56f9b205)
-- [`polyKillsAt`](26-polyKillsAt.md#frag-64d91794)
-- [`isGoodAt`](19-isGoodAt.md#frag-71493e2e)
 - [`New.GaloisRep.exists_rep_span_diagonal`](../../../GaloisRep/Main/CuspidalTypes.lean/11-New.GaloisRep.exists_rep_span_diagonal.md#frag-864429a7) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
-- [`isKilledBy`](25-isKilledBy.md#frag-8c3fe63a)
+- [`New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid`](../../../GaloisRep/Main/SplitCase.lean/10-New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid.md#frag-08e5bdb3) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`eventually_norm_trace_sub_le`](15-_root_.New.Period.nonempty_adicBasis_span_natCast-and-1-more.md#frag-3b20e854)
 - [`finite_setOf_jump_approx_ne_zero`](16-finite_setOf_jump_approx_ne_zero.md#frag-b0a42758)
 - [`exists_isCrystallineUpTo_tateTwistHom`](17-exists_isCrystallineUpTo_tateTwistHom.md#frag-b9d9eb02)
-- [`local_clauses_of_trace_limit`](27-local_clauses_of_trace_limit.md#frag-d69ea8fb)
 - [`isCrystalline`](18-isCrystalline.md#frag-d6c89dfa)
+- [`isGoodAt`](19-isGoodAt.md#frag-71493e2e)
+- [`tendsto_jump`](20-tendsto_jump.md#frag-56f9b205)
 - [`jumpsRelAt`](21-jumpsRelAt.md#frag-e085e74b)
+- [`eq_zero_of_relation`](22-eq_zero_of_relation.md#frag-0c8a4e42)
+- [`isKilledBy`](25-isKilledBy.md#frag-8c3fe63a)
+- [`polyKillsAt`](26-polyKillsAt.md#frag-64d91794)
+- [`local_clauses_of_trace_limit`](27-local_clauses_of_trace_limit.md#frag-d69ea8fb)
 <!-- /frag:links -->
 
 <a id="frag-65ef39b6"></a>
 ## 1 · `IsTraceLimit` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=071cc3b50892 noted=071cc3b50892 -->

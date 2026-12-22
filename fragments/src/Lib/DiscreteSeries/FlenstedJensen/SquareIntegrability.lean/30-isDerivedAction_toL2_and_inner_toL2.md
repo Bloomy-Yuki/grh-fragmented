@@ -55,7 +55,7 @@ content_hash: 25d84f1d79e7
 ## 1 · `isDerivedAction_toL2_and_inner_toL2` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2e5b32c19cde noted=2e5b32c19cde -->

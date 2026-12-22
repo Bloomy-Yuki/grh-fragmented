@@ -52,7 +52,7 @@ content_hash: 66ce5c5d93ba
 ## 1 · `norm_jet_thetaProd_pow_mul_le_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cd2b731b3bd1 noted=cd2b731b3bd1 -->

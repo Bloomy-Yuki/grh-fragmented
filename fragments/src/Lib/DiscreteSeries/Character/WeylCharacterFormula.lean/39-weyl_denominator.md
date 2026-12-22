@@ -47,8 +47,8 @@ content_hash: a2af6a17d96c
 
 **Used by:**
 - [`neg_one_pow_mul_sum_integral_dsKernel`](../FormalDegree.lean/24-neg_one_pow_mul_sum_integral_dsKernel.md#frag-3527dbc6) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
-- [`inner_virtualChar`](../MultiplicityOrbitalIntegral.lean/25-inner_virtualChar.md#frag-4302f417) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`linearCombination_rootProd_mul_apply_conj`](../MultiplicityOrbitalIntegral.lean/18-linearCombination_rootProd_mul_apply_conj.md#frag-6994f845) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`inner_virtualChar`](../MultiplicityOrbitalIntegral.lean/25-inner_virtualChar.md#frag-4302f417) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`New.weyl_dimension_formula`](42-New.weyl_dimension_formula.md#frag-d84c5278)
 <!-- /frag:links -->
 
@@ -56,7 +56,7 @@ content_hash: a2af6a17d96c
 ## 1 · `weyl_denominator` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e61758972956 noted=e61758972956 -->

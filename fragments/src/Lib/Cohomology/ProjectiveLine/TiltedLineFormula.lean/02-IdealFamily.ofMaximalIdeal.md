@@ -40,20 +40,20 @@ content_hash: f25275c371cb
 - [`ringOf`, `TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb) · `src/Lib/Cohomology/TorsionTheories.lean`
 
 **Used by:**
-- [`isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimage`](../../../PadicComparison/Duality/GoodPairs.lean/22-isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimag.md#frag-3a4da2f2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`offClosedFibre`](../../../PadicComparison/Duality/GoodPairs.lean/10-offClosedFibre-and-1-more.md#frag-61dcf097) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`exists_isLerayHirschBasis_of_isCohomDense`](08-exists_isLerayHirschBasis_of_isCohomDense.md#frag-62c023b2)
-- [`isFiniteLerayHirsch_standard_etale`](../../../PadicComparison/Duality/GoodPairs.lean/23-isFiniteLerayHirsch_standard_etale.md#frag-6d64c1a4) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`hasLineFormula_of_lerayHirsch_ne_zero`](../ConstantLineFormula.lean/14-hasLineFormula_of_lerayHirsch_ne_zero.md#frag-91d68b19) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/04-ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb.md#frag-9b9cd253) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`exists_isLerayHirschBasis_of_isCohomDense`](08-exists_isLerayHirschBasis_of_isCohomDense.md#frag-62c023b2)
+- [`offClosedFibre`](../../../PadicComparison/Duality/GoodPairs.lean/10-offClosedFibre-and-1-more.md#frag-61dcf097) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`isFiniteLerayHirsch_principal_open`](../../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-f050036f) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimage`](../../../PadicComparison/Duality/GoodPairs.lean/22-isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimag.md#frag-3a4da2f2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isFiniteLerayHirsch_standard_etale`](../../../PadicComparison/Duality/GoodPairs.lean/23-isFiniteLerayHirsch_standard_etale.md#frag-6d64c1a4) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/04-ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb.md#frag-9b9cd253) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-8934a9cd"></a>
 ## 1 · `IdealFamily.ofMaximalIdeal` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5f48da082927 noted=5f48da082927 -->

@@ -42,17 +42,17 @@ content_hash: b8fc7b082ac9
 - [`valRingBelow`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
+- [`mem_zmultiples_of_index_prime`](../../Local/InvariantMap.lean/03-mem_zmultiples_of_index_prime.md#frag-c157bd40) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`IsLocalGalois.isLocalExtension`](18-IsLocalGalois.isLocalExtension.md#frag-b03f5c03)
 - [`IsLocalGalois.of_finite`, `IsLocalGalois.isLocalExtension_fixedFieldOf`](19-IsLocalGalois.of_finite-and-1-more.md#frag-0fde9505)
 - [`IsLocalGalois.exists_ordRat_eq_intCast`](20-IsLocalGalois.exists_ordRat_eq_intCast.md#frag-2cfac979)
-- [`IsLocalGalois.isLocalExtension`](18-IsLocalGalois.isLocalExtension.md#frag-b03f5c03)
-- [`mem_zmultiples_of_index_prime`](../../Local/InvariantMap.lean/03-mem_zmultiples_of_index_prime.md#frag-c157bd40) · `src/Lib/ClassField/Local/InvariantMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-85ff46ec"></a>
 ## 1 · `IsLocalExtension` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1ba076f6508c noted=1ba076f6508c -->

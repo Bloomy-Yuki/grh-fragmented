@@ -40,8 +40,8 @@ content_hash: 0461cd271d80
 - [`exists_isUnit_of_span_eq_top`](03-exists_isUnit_of_span_eq_top.md#frag-99d619cb)
 
 **Used by:**
-- [`exists_eq_map_affinePoint_of_mul_eq_zero`](12-exists_eq_map_affinePoint_of_mul_eq_zero.md#frag-03904dbc)
 - [`isUnit_mul_sum_of_mul_eq_zero`](11-isUnit_mul_sum_of_mul_eq_zero.md#frag-062b1c2d)
+- [`exists_eq_map_affinePoint_of_mul_eq_zero`](12-exists_eq_map_affinePoint_of_mul_eq_zero.md#frag-03904dbc)
 <!-- /frag:links -->
 
 <a id="frag-08e6ebb5"></a>

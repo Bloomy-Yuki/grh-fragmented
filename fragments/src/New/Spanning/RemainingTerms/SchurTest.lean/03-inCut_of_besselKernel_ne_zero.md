@@ -47,9 +47,9 @@ content_hash: 08634ed9816b
 - [`enorm_besselKernel`](../../Unfolding/CutoffIntegral.lean/03-enorm_besselKernel.md#frag-e53c174e) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
 
 **Used by:**
+- [`amplitudeMajorant_sq_le`](05-amplitudeMajorant_sq_le.md#frag-ef3c81c0)
 - [`enorm_integral_besselKernel_le`](../Size.lean/12-enorm_integral_besselKernel_le.md#frag-ce47f42b) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`exists_isNearRepresentative_of_besselKernel_ne_zero`](../Size.lean/13-exists_isNearRepresentative_of_besselKernel_ne_zero.md#frag-ce8a3cd7) · `src/New/Spanning/RemainingTerms/Size.lean`
-- [`amplitudeMajorant_sq_le`](05-amplitudeMajorant_sq_le.md#frag-ef3c81c0)
 <!-- /frag:links -->
 
 <a id="frag-ed3653e4"></a>

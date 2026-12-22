@@ -39,20 +39,20 @@ content_hash: 742c626fcd10
 - [`exists_isIntegralAndSmall_leftSideSeries`](../FirstFactors.lean/20-exists_isIntegralAndSmall_leftSideSeries.md#frag-81c4aa10) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 
 **Used by:**
-- [`firstFactor`](19-firstFactor-and-1-more.md#frag-1945fb65)
-- [`firstFactorPairing_eq_mul_thirdExchangeLeftSide`](20-firstFactorPairing_eq_mul_thirdExchangeLeftSide.md#frag-22c349ec)
-- [`twistFactor_mul_inner_adjoint_glue`](52-twistFactor_mul_inner_adjoint_glue.md#frag-24ba99e7)
-- [`exists_mul_firstFactorPairing_eq`](22-exists_mul_firstFactorPairing_eq.md#frag-3c37914b)
 - [`firstFactorScale_ne_zero`](18-firstFactorScale_ne_zero.md#frag-4bd8466b)
-- [`glueFactor`](50-glueFactor.md#frag-6a0179f0)
+- [`firstFactor`](19-firstFactor-and-1-more.md#frag-1945fb65)
+- [`firstFactorPairing_eq_mul_thirdExchangeLeftSide`](20-firstFactorPairing_eq_mul_thirdExchangeLeftSide.md#frag-36f7fc7e)
+- [`exists_mul_firstFactorPairing_eq`](22-exists_mul_firstFactorPairing_eq.md#frag-b6b74729)
 - [`twistFactor_mul_firstFactorPairing`](24-exists_norm_twistFactor_sq_eq-and-4-more.md#frag-763ba3a0)
+- [`glueFactor`](50-glueFactor.md#frag-6a0179f0)
+- [`twistFactor_mul_inner_adjoint_glue`](52-twistFactor_mul_inner_adjoint_glue.md#frag-24ba99e7)
 <!-- /frag:links -->
 
 <a id="frag-be822ea9"></a>
 ## 1 · `firstFactorScale` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=61c3a486808e noted=61c3a486808e -->

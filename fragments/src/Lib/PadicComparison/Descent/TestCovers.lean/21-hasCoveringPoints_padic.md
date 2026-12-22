@@ -54,7 +54,7 @@ content_hash: 4d5737210f30
 ## 1 · `hasCoveringPoints_padic` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=26939e7b512c noted=26939e7b512c -->

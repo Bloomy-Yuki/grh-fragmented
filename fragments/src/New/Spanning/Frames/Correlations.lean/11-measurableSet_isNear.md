@@ -43,14 +43,14 @@ content_hash: 41ee6790c62b
 - [`isClosed_of_entries_eq_one`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/30-isClosed_of_entries_eq_one.md#frag-6c501c31) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`floorMassLe_of_chart`](../QuadricPlancherel.lean/02-floorMassLe_of_chart.md#frag-14746e1e) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [`quotientMeasureFrom_isNear_le`](12-quotientMeasureFrom_isNear_le.md#frag-4184a611)
+- [`PlaceData.measurable_invDepthWeight`](../Depth.lean/11-measurable_depthWeight-and-2-more.md#frag-77228d87) · `src/New/Spanning/Frames/Depth.lean`
+- [`lintegral_invDepthWeight_succ_le`](../Depth.lean/16-lintegral_invDepthWeight_succ_le.md#frag-bf69f77b) · `src/New/Spanning/Frames/Depth.lean`
 - [`Gauge.lintegral_indicator_le_of_section`](../Gains.lean/18-Gauge.lintegral_indicator_le_of_section.md#frag-479c06c3) · `src/New/Spanning/Frames/Gains.lean`
 - [`Gauge.sq_lintegral_mul_comp_weylElem_inv_le_of_section`](../Gains.lean/19-Gauge.sq_lintegral_mul_comp_weylElem_inv_le_of_section.md#frag-58cffa91) · `src/New/Spanning/Frames/Gains.lean`
 - [`Gauge.lintegral_section_le`](../Gains.lean/21-Gauge.lintegral_section_le.md#frag-72b67ed6) · `src/New/Spanning/Frames/Gains.lean`
-- [`PlaceData.measurable_invDepthWeight`](../Depth.lean/11-measurable_depthWeight-and-2-more.md#frag-77228d87) · `src/New/Spanning/Frames/Depth.lean`
 - [`Gauge.lintegral_invDepthWeight_floorMeasure_le`](../OneFrame.lean/11-Gauge.lintegral_invDepthWeight_floorMeasure_le.md#frag-bd54684f) · `src/New/Spanning/Frames/OneFrame.lean`
-- [`lintegral_invDepthWeight_succ_le`](../Depth.lean/16-lintegral_invDepthWeight_succ_le.md#frag-bf69f77b) · `src/New/Spanning/Frames/Depth.lean`
+- [`floorMassLe_of_chart`](../QuadricPlancherel.lean/02-floorMassLe_of_chart.md#frag-14746e1e) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 <!-- /frag:links -->
 
 <a id="frag-6021acb1"></a>

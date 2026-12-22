@@ -52,10 +52,10 @@ content_hash: 60e5c9231d31
 - [`heckeSplit_comm_of_trivialOn`](08-heckeSplit_comm_of_trivialOn.md#frag-c60d76a0)
 
 **Used by:**
-- [`heckePolyOnForms_comm`](../../../../New/OneLift/TestedForms.lean/23-heckePolyOnForms_comm.md#frag-015b25e5) · `src/New/OneLift/TestedForms.lean`
 - [`isCommutingHeckeFamily_of_isLocalRetraction`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/21-isCommutingHeckeFamily_of_isLocalRetraction.md#frag-48c7d831) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
-- [`IsUnitary.le_span_joint_eigenvectors`](17-IsUnitary.le_span_joint_eigenvectors.md#frag-4e2976ab)
 - [`asAlgebraHom_tauHecke_comm`](../../../Shimura/HeckeTower/Model.lean/25-asAlgebraHom_tauHecke_comm.md#frag-6eb940ad) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`IsUnitary.le_span_joint_eigenvectors`](17-IsUnitary.le_span_joint_eigenvectors.md#frag-4e2976ab)
+- [`heckePolyOnForms_comm`](../../../../New/OneLift/TestedForms.lean/23-heckePolyOnForms_comm.md#frag-015b25e5) · `src/New/OneLift/TestedForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-1a672d23"></a>

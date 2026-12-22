@@ -52,7 +52,7 @@ content_hash: e55b52ac201d
 ## 1 · `New.BesselSystem.IsOpenCellBound` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=be781eb46e33 noted=be781eb46e33 -->

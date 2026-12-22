@@ -42,47 +42,47 @@ content_hash: 3ea6f0990b71
 - [`zetaInt`](05-zetaInt.md#frag-fa46a62f)
 
 **Used by:**
-- [`norm_iota_vacuumRoot`](../../Vacuum/TightFrames.lean/13-norm_iota_vacuumRoot.md#frag-0a707542) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`exists_coe_eq_trace_of_isIntegral`](../../Vacuum/TightFrames.lean/10-exists_coe_eq_trace_of_isIntegral.md#frag-0c177fcf) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`infinitePlace_apply_deltaE`](26-infinitePlace_apply_deltaE.md#frag-0c640d1c)
-- [`ideleAbs_alpha_eq_prod`](../WeilData.lean/30-ideleAbs_alpha_eq_prod.md#frag-116ee55c) · `src/New/Derivatives/Field/WeilData.lean`
-- [`dualVector`](../../Vacuum/ShortVectors.lean/14-ceilLogQ1-and-2-more.md#frag-28a5b286) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`relDifferentGen_ne_zero`, `relDifferentGen_eq_prod_sub`, `relDifferentGen_dvd_q₁`, `differentIdeal_eq_span_relDifferentGen`, `differentIdeal_eq_span_relDifferentGen_mul`](17-relDifferentGen_dvd_q1-and-5-more.md#frag-2c532f05)
-- [`trace_coeff_cyclotomicQuotient_div_mul_pow`](../../Vacuum/ShortVectors.lean/16-trace_coeff_cyclotomicQuotient_div_mul_pow.md#frag-33d66bf4) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`sum_mul_conj_mem_quadInt`](../../Vacuum/TightFrames.lean/11-sum_mul_conj_mem_quadInt.md#frag-3809fee4) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`star_differentGenPhase_mul_relDifferentGen`](21-star_differentGenPhase_mul_self-and-2-more.md#frag-3bca3726)
-- [`one_le_norm_phi_relDifferentGen`](../../Vacuum/ShortVectors.lean/36-one_le_norm_phi_relDifferentGen.md#frag-425b851e) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`exists_hasUnitLinearForm`](../../Vacuum/ShortVectors.lean/29-exists_hasUnitLinearForm.md#frag-43ff6b09) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`betaKInE_mem_or_star_mem`](../WeilData.lean/12-betaKInE_mem_or_star_mem.md#frag-49ff4ca3) · `src/New/Derivatives/Field/WeilData.lean`
-- [`v_neg_inv_sqrtNegDInE_mul_alpha_mul_star`](../WeilData.lean/24-v_neg_inv_sqrtNegDInE_mul_alpha_mul_star.md#frag-53bb82e9) · `src/New/Derivatives/Field/WeilData.lean`
-- [`valuation_map_relDifferentGen`](../WeilData.lean/10-valuation_map_relDifferentGen.md#frag-5b9de8ec) · `src/New/Derivatives/Field/WeilData.lean`
-- [`norm_map_zeta_mul_dualVector`](../../Vacuum/ShortVectors.lean/27-norm_map_zeta_mul_dualVector.md#frag-5f16ecb0) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`finiteImage_dualVector_mem`](../../Vacuum/ShortVectors.lean/20-finiteImage_dualVector_mem.md#frag-66f93328) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`inv_alpha_apply`](../WeilData.lean/15-inv_alpha_apply.md#frag-67edd312) · `src/New/Derivatives/Field/WeilData.lean`
-- [`norm_phi_dualVector_le`](../../Vacuum/ShortVectors.lean/34-norm_phi_dualVector_le.md#frag-7bb09d2b) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`New.Parameters.exists_intCast_eq_norm_archCoords_sq`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/10-New.Parameters.exists_intCast_eq_norm_archCoords_sq.md#frag-7d3f720e) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`valuation_star_relDifferentGen`](../WeilData.lean/11-valuation_star_relDifferentGen.md#frag-968c1f72) · `src/New/Derivatives/Field/WeilData.lean`
-- [`finiteImage_galOfPlace_mem`](../../Vacuum/ShortVectors.lean/09-finiteImage_galOfPlace_mem.md#frag-ad26a677) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`α`](../WeilData.lean/13-fragment.md#frag-ada03329) · `src/New/Derivatives/Field/WeilData.lean`
-- [`adeleExtension_alpha`](../../Vacuum/TightFrames.lean/12-adeleExtension_alpha.md#frag-b420755c) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`deltaE_def`](23-deltaE_def-and-2-more.md#frag-b75eef36)
-- [`v_star_alpha_apply`](../WeilData.lean/18-v_star_alpha_apply.md#frag-ba02868a) · `src/New/Derivatives/Field/WeilData.lean`
-- [`exists_unit_mul_relDifferentGen_real`](19-exists_unit_mul_relDifferentGen_real.md#frag-be4d07ae)
-- [`q₁_mul_alpha_mem`](../WeilData.lean/20-q1_mul_alpha_mem.md#frag-c4327881) · `src/New/Derivatives/Field/WeilData.lean`
-- [`sum_dualVector_mul_conj`](../../Vacuum/ShortVectors.lean/17-sum_dualVector_mul_conj.md#frag-c75782b4) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`exists_abs_log_le_and_apply_deltaE_eq`](../ChosenPlaces.lean/19-exists_abs_log_le_and_apply_deltaE_eq.md#frag-cccd2f9c) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`relDifferentGen_dvd_q₁`, `differentIdeal_eq_span_relDifferentGen`, `relDifferentGen_ne_zero`, `differentIdeal_eq_span_relDifferentGen_mul`, `relDifferentGen_eq_prod_sub`](17-relDifferentGen_dvd_q1-and-5-more.md#frag-d7133f5c)
+- [`exists_unit_mul_relDifferentGen_real`](19-exists_unit_mul_relDifferentGen_real.md#frag-be4d07ae)
+- [`star_differentGenPhase_mul_relDifferentGen`](21-star_differentGenPhase_mul_self-and-2-more.md#frag-3bca3726)
 - [`deltaE`](22-deltaE.md#frag-d2b0ae4d)
-- [`finiteImage_mem_iff`](../../Vacuum/ShortVectors.lean/07-finiteImage_mem_iff.md#frag-d4c72456) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`deltaE_def`](23-deltaE_def-and-2-more.md#frag-b75eef36)
+- [`infinitePlace_apply_deltaE`](26-infinitePlace_apply_deltaE.md#frag-0c640d1c)
+- [`valuation_map_relDifferentGen`](../WeilData.lean/10-valuation_map_relDifferentGen.md#frag-bc72c78c) · `src/New/Derivatives/Field/WeilData.lean`
+- [`valuation_star_relDifferentGen`](../WeilData.lean/11-valuation_star_relDifferentGen.md#frag-968c1f72) · `src/New/Derivatives/Field/WeilData.lean`
+- [`betaKInE_mem_or_star_mem`](../WeilData.lean/12-betaKInE_mem_or_star_mem.md#frag-49ff4ca3) · `src/New/Derivatives/Field/WeilData.lean`
+- [`α`](../WeilData.lean/13-fragment.md#frag-ada03329) · `src/New/Derivatives/Field/WeilData.lean`
 - [`alpha_apply`](../WeilData.lean/14-alpha_apply.md#frag-d85fdab6) · `src/New/Derivatives/Field/WeilData.lean`
-- [`v_alpha_mul_star_mul_relDifferentGen`](../WeilData.lean/19-v_alpha_mul_star_mul_relDifferentGen.md#frag-e57186be) · `src/New/Derivatives/Field/WeilData.lean`
+- [`inv_alpha_apply`](../WeilData.lean/15-inv_alpha_apply.md#frag-67edd312) · `src/New/Derivatives/Field/WeilData.lean`
 - [`v_alpha_apply`](../WeilData.lean/17-v_alpha_apply.md#frag-e6783dce) · `src/New/Derivatives/Field/WeilData.lean`
+- [`v_star_alpha_apply`](../WeilData.lean/18-v_star_alpha_apply.md#frag-ba02868a) · `src/New/Derivatives/Field/WeilData.lean`
+- [`v_alpha_mul_star_mul_relDifferentGen`](../WeilData.lean/19-v_alpha_mul_star_mul_relDifferentGen.md#frag-e57186be) · `src/New/Derivatives/Field/WeilData.lean`
+- [`q₁_mul_alpha_mem`](../WeilData.lean/20-q1_mul_alpha_mem.md#frag-c4327881) · `src/New/Derivatives/Field/WeilData.lean`
+- [`v_neg_inv_sqrtNegDInE_mul_alpha_mul_star`](../WeilData.lean/24-v_neg_inv_sqrtNegDInE_mul_alpha_mul_star.md#frag-53bb82e9) · `src/New/Derivatives/Field/WeilData.lean`
+- [`ideleAbs_alpha_eq_prod`](../WeilData.lean/30-ideleAbs_alpha_eq_prod.md#frag-116ee55c) · `src/New/Derivatives/Field/WeilData.lean`
+- [`finiteImage_mem_iff`](../../Vacuum/ShortVectors.lean/07-finiteImage_mem_iff.md#frag-d4c72456) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`finiteImage_galOfPlace_mem`](../../Vacuum/ShortVectors.lean/09-finiteImage_galOfPlace_mem.md#frag-ad26a677) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`dualVector`](../../Vacuum/ShortVectors.lean/14-ceilLogQ1-and-2-more.md#frag-28a5b286) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`trace_coeff_cyclotomicQuotient_div_mul_pow`](../../Vacuum/ShortVectors.lean/16-trace_coeff_cyclotomicQuotient_div_mul_pow.md#frag-7b177fc3) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`sum_dualVector_mul_conj`](../../Vacuum/ShortVectors.lean/17-sum_dualVector_mul_conj.md#frag-c75782b4) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`finiteImage_dualVector_mem`](../../Vacuum/ShortVectors.lean/20-finiteImage_dualVector_mem.md#frag-66f93328) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`norm_map_zeta_mul_dualVector`](../../Vacuum/ShortVectors.lean/27-norm_map_zeta_mul_dualVector.md#frag-5f16ecb0) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`exists_hasUnitLinearForm`](../../Vacuum/ShortVectors.lean/29-exists_hasUnitLinearForm.md#frag-43ff6b09) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`norm_phi_dualVector_le`](../../Vacuum/ShortVectors.lean/34-norm_phi_dualVector_le.md#frag-7bb09d2b) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`one_le_norm_phi_relDifferentGen`](../../Vacuum/ShortVectors.lean/36-one_le_norm_phi_relDifferentGen.md#frag-425b851e) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`exists_coe_eq_trace_of_isIntegral`](../../Vacuum/TightFrames.lean/10-exists_coe_eq_trace_of_isIntegral.md#frag-0c177fcf) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`sum_mul_conj_mem_quadInt`](../../Vacuum/TightFrames.lean/11-sum_mul_conj_mem_quadInt.md#frag-3809fee4) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`adeleExtension_alpha`](../../Vacuum/TightFrames.lean/12-adeleExtension_alpha.md#frag-b420755c) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`norm_iota_vacuumRoot`](../../Vacuum/TightFrames.lean/13-norm_iota_vacuumRoot.md#frag-0a707542) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`New.Parameters.exists_intCast_eq_norm_archCoords_sq`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/10-New.Parameters.exists_intCast_eq_norm_archCoords_sq.md#frag-7d3f720e) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-055f2282"></a>
 ## 1 · `relDifferentGen` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=29ac11356270 noted=29ac11356270 -->

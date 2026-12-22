@@ -57,8 +57,8 @@ content_hash: 92fbe7903d21
 **Used by:**
 - [`isOrthogonalToFalseLifts_glue_periodLift`](55-isOrthogonalToFalseLifts_glue_periodLift.md#frag-682f1c64)
 - [`periodLift_injective`](56-periodLift_injective.md#frag-9755b602)
-- [`adjoint_glue_goodLift`](../../LiftVolumeHeight.lean/10-adjoint_glue_goodLift.md#frag-41502460) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`twistFactor_ne_zero`](57-twistFactor_ne_zero.md#frag-9fba7815)
+- [`adjoint_glue_goodLift`](../../LiftVolumeHeight.lean/10-adjoint_glue_goodLift.md#frag-41502460) · `src/New/OneLift/LiftVolumeHeight.lean`
 <!-- /frag:links -->
 
 <a id="frag-666aac7f"></a>

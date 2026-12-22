@@ -39,48 +39,48 @@ content_hash: 3f2badd6099f
 - [`CommAlg`, `algPointsOf`](43-moduleCoeff-and-7-more.md#frag-4678dfc8)
 
 **Used by:**
-- [`IsTangentPoly.constIfCoincident`](../../Hodge/FixedPointFormula.lean/10-IsTangentPoly.constIfCoincident.md#frag-1cfdb955) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`HasJacobianRatio`](../../Hodge/FixedPointFormula.lean/04-HasJacobianRatio.md#frag-1d2b5ae2) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`IsTangentPoly`](46-IsTangentPoly.md#frag-39b5e7c5)
-- [`EtaleChart.mem_range_jetTangent_of_injective`](../../Hodge/FixedPointFormula.lean/07-EtaleChart.mem_range_jetTangent_of_injective.md#frag-3f2aed91) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`exists_isCoincidenceSet`](../../Hodge/FixedPointFormula.lean/03-exists_isCoincidenceSet.md#frag-6af49aeb) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`EtaleChart.exists_linearEquiv_coordinate_jetTangent`](../../Hodge/FixedPointFormula.lean/08-EtaleChart.exists_linearEquiv_coordinate_jetTangent.md#frag-79b1656c) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`New.Variety.ellAdicCohom.woods_hole`](../../WoodsHole.lean/05-New.Variety.ellAdicCohom.woods_hole.md#frag-9c0cde14) · `src/Lib/Cohomology/WoodsHole.lean`
-- [`ker_le_of_cuts_out_coincidences`](../../Hodge/FixedPointFormula.lean/14-ker_le_of_cuts_out_coincidences.md#frag-a9f7e551) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`apply_tangent_sub_sum_eq_zero`](../../Hodge/FixedPointFormula.lean/17-apply_tangent_sub_sum_eq_zero.md#frag-b85b8f9c) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`EtaleChart.tangent_mem_range_of_jet`](../../Hodge/FixedPointFormula.lean/06-EtaleChart.tangent_mem_range_of_jet.md#frag-bca4ecd2) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`IsTangentPoly.hasJacobianRatio_eval_div`](../../Hodge/FixedPointFormula.lean/09-IsTangentPoly.hasJacobianRatio_eval_div.md#frag-cfa4025d) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`ConstIfCoincident`](../../Hodge/FixedPointFormula.lean/02-ConstIfCoincident-and-1-more.md#frag-f4930b38) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`exists_isCoincidenceSet`](../../Hodge/FixedPointFormula.lean/03-exists_isCoincidenceSet.md#frag-6af49aeb) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`HasJacobianRatio`](../../Hodge/FixedPointFormula.lean/04-HasJacobianRatio.md#frag-1d2b5ae2) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`EtaleChart.tangent_mem_range_of_jet`](../../Hodge/FixedPointFormula.lean/06-EtaleChart.tangent_mem_range_of_jet.md#frag-bca4ecd2) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`EtaleChart.mem_range_jetTangent_of_injective`](../../Hodge/FixedPointFormula.lean/07-EtaleChart.mem_range_jetTangent_of_injective.md#frag-3f2aed91) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`EtaleChart.exists_linearEquiv_coordinate_jetTangent`](../../Hodge/FixedPointFormula.lean/08-EtaleChart.exists_linearEquiv_coordinate_jetTangent.md#frag-79b1656c) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`IsTangentPoly.hasJacobianRatio_eval_div`](../../Hodge/FixedPointFormula.lean/09-IsTangentPoly.hasJacobianRatio_eval_div.md#frag-cfa4025d) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`IsTangentPoly.constIfCoincident`](../../Hodge/FixedPointFormula.lean/10-IsTangentPoly.constIfCoincident.md#frag-1cfdb955) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`ker_le_of_cuts_out_coincidences`](../../Hodge/FixedPointFormula.lean/14-ker_le_of_cuts_out_coincidences.md#frag-a9f7e551) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`apply_tangent_sub_sum_eq_zero`](../../Hodge/FixedPointFormula.lean/17-apply_tangent_sub_sum_eq_zero.md#frag-d252e40e) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`New.Variety.exists_map_separating_class`](../../PointClass/LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`PointsIn.map_left`, `PointsIn.eq_of_left_eq`, `left_comp_hom`](../../../General/Geometry/PointsOfProperSchemes.lean/11-left_comp_hom-and-3-more.md#frag-0a0a6eb8) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
-- [`IsCoordsWithUnit.exists_descend_of_injective`](../../PointClass/NoetherNormalization.lean/28-IsCoordsWithUnit.exists_descend_of_injective.md#frag-0b7a2a28) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
-- [`IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSolution`](../../PointClass/NoetherNormalization.lean/30-IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSo.md#frag-151fae96) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
-- [`isSeparatedFunctor_algPointsOf`](../../../General/Geometry/PointsOfProperSchemes.lean/12-isSeparatedFunctor_algPointsOf.md#frag-332aaadf) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
-- [`New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_injective`](../../PointClass/ProjectiveSpace.lean/25-New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_inj.md#frag-34ce53f5) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
-- [`IsCoordsWithUnit`](../../PointClass/NoetherNormalization.lean/22-IsCoordsWithUnit.md#frag-3d3c7db6) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
-- [`New.Variety.CutsOutLocus.exists_map_mul_eq_map_near_prime`](../../PointClass/ProjectiveSpace.lean/23-New.Variety.CutsOutLocus.exists_map_mul_eq_map_near_prime.md#frag-4412d587) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
-- [`exists_etaleChart_of_smooth`](../../../General/Geometry/PointsOfProperSchemes.lean/14-exists_etaleChart_of_smooth.md#frag-4445524f) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
-- [`New.Variety.pointClass_eq_of_isHomogeneousSolution`](../../PointClass/LinearIndependence.lean/09-New.Variety.pointClass_eq_of_isHomogeneousSolution.md#frag-599f8ab1) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`IsCoordsWithUnit.exists_chart_coords`](../../PointClass/NoetherNormalization.lean/23-IsCoordsWithUnit.exists_chart_coords.md#frag-5a2f17be) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
-- [`New.Variety.mem_offPoints_of_isHomogeneousSolution`](../../PointClass/LinearIndependence.lean/13-New.Variety.mem_offPoints_of_isHomogeneousSolution.md#frag-5c801ba1) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`New.Variety.exists_fibre_mem_of_isOpenSubfunctor`](../../PointClass/LinearIndependence.lean/05-New.Variety.exists_fibre_mem_of_isOpenSubfunctor.md#frag-5ea6503f) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`IsCoordsWithUnit.exists_unit_smul_eq`](../../PointClass/NoetherNormalization.lean/24-IsCoordsWithUnit.exists_unit_smul_eq.md#frag-5fb2ed51) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
-- [`New.Variety.exists_generic_chart`](../../PointClass/LinearIndependence.lean/03-New.Variety.exists_generic_chart.md#frag-6a5f41a6) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`IsCoordsWithUnit.exists_universal_chart`](../../PointClass/NoetherNormalization.lean/29-IsCoordsWithUnit.exists_universal_chart.md#frag-6b0849c2) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
-- [`New.Variety.CutsOutLocus.exists_point_of_isUnit_coord`](../../PointClass/ProjectiveSpace.lean/20-New.Variety.CutsOutLocus.exists_point_of_isUnit_coord.md#frag-71c3b378) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
-- [`isOpenSubfunctor_of_landsIn`](../../../General/Geometry/PointsOfProperSchemes.lean/10-isOpenSubfunctor_of_landsIn.md#frag-78c0f869) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
-- [`isAffinelyCovered_algPointsOf`](../../../General/Geometry/PointsOfProperSchemes.lean/16-isAffinelyCovered_algPointsOf.md#frag-84d80a35) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
-- [`hasAtlas_algPointsOf`](../../../General/Geometry/PointsOfProperSchemes.lean/15-hasAtlas_algPointsOf.md#frag-9d4cab9e) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
-- [`New.Variety.CutsOutLocus.exists_cover_point_near_prime`](../../PointClass/ProjectiveSpace.lean/22-New.Variety.CutsOutLocus.exists_cover_point_near_prime.md#frag-bb1bf3bb) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
-- [`New.Variety.IsEtaleProjection`](../../PointClass/LinearIndependence.lean/07-New.Variety.IsEtaleProjection.md#frag-c40ca822) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`New.Variety.CutsOutLocus.galoisCover`](../../PointClass/ProjectiveSpace.lean/21-New.Variety.CutsOutLocus.galoisCover.md#frag-c8726d08) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
-- [`Model.bijOn_points_setOf_class_eq`](../../../Shimura/Transfer/Lefschetz.lean/24-Model.bijOn_points_setOf_class_eq.md#frag-e17a16f8) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`New.Variety.IsGenericChart`](../../PointClass/LinearIndependence.lean/02-New.Variety.IsGenericChart.md#frag-f67f76db) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.ellAdicCohom.woods_hole`](../../WoodsHole.lean/05-New.Variety.ellAdicCohom.woods_hole.md#frag-9c0cde14) · `src/Lib/Cohomology/WoodsHole.lean`
 - [`IsNullFamily`](47-IsNullFamily.md#frag-f810b75b)
-- [`IsCoordsWithUnit.comp`](../../PointClass/NoetherNormalization.lean/26-IsCoordsWithUnit.comp.md#frag-03fd0ea5) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`New.Variety.IsGenericChart`](../../PointClass/LinearIndependence.lean/02-New.Variety.IsGenericChart.md#frag-f67f76db) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.exists_generic_chart`](../../PointClass/LinearIndependence.lean/03-New.Variety.exists_generic_chart.md#frag-6a5f41a6) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.exists_fibre_mem_of_isOpenSubfunctor`](../../PointClass/LinearIndependence.lean/05-New.Variety.exists_fibre_mem_of_isOpenSubfunctor.md#frag-5ea6503f) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.IsEtaleProjection`](../../PointClass/LinearIndependence.lean/07-New.Variety.IsEtaleProjection.md#frag-c40ca822) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.pointClass_eq_of_isHomogeneousSolution`](../../PointClass/LinearIndependence.lean/09-New.Variety.pointClass_eq_of_isHomogeneousSolution.md#frag-893c1fe1) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.mem_offPoints_of_isHomogeneousSolution`](../../PointClass/LinearIndependence.lean/13-New.Variety.mem_offPoints_of_isHomogeneousSolution.md#frag-5c801ba1) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`IsCoordsWithUnit`](../../PointClass/NoetherNormalization.lean/22-IsCoordsWithUnit.md#frag-3d3c7db6) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`IsCoordsWithUnit.exists_chart_coords`](../../PointClass/NoetherNormalization.lean/23-IsCoordsWithUnit.exists_chart_coords.md#frag-5a2f17be) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`IsCoordsWithUnit.exists_unit_smul_eq`](../../PointClass/NoetherNormalization.lean/24-IsCoordsWithUnit.exists_unit_smul_eq.md#frag-5fb2ed51) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`IsCoordsWithUnit.exists_descend_of_injective`](../../PointClass/NoetherNormalization.lean/28-IsCoordsWithUnit.exists_descend_of_injective.md#frag-755aac36) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`IsCoordsWithUnit.exists_universal_chart`](../../PointClass/NoetherNormalization.lean/29-IsCoordsWithUnit.exists_universal_chart.md#frag-6b0849c2) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSolution`](../../PointClass/NoetherNormalization.lean/30-IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSo.md#frag-c412ffe7) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`New.Variety.CutsOutLocus.exists_point_of_isUnit_coord`](../../PointClass/ProjectiveSpace.lean/20-New.Variety.CutsOutLocus.exists_point_of_isUnit_coord.md#frag-71c3b378) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`New.Variety.CutsOutLocus.galoisCover`](../../PointClass/ProjectiveSpace.lean/21-New.Variety.CutsOutLocus.galoisCover.md#frag-c8726d08) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`New.Variety.CutsOutLocus.exists_cover_point_near_prime`](../../PointClass/ProjectiveSpace.lean/22-New.Variety.CutsOutLocus.exists_cover_point_near_prime.md#frag-d74d08ea) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`New.Variety.CutsOutLocus.exists_map_mul_eq_map_near_prime`](../../PointClass/ProjectiveSpace.lean/23-New.Variety.CutsOutLocus.exists_map_mul_eq_map_near_prime.md#frag-4412d587) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_injective`](../../PointClass/ProjectiveSpace.lean/25-New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_inj.md#frag-40323a21) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`isOpenSubfunctor_of_landsIn`](../../../General/Geometry/PointsOfProperSchemes.lean/10-isOpenSubfunctor_of_landsIn.md#frag-78c0f869) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
+- [`left_comp_hom`, `PointsIn.eq_of_left_eq`, `PointsIn.map_left`](../../../General/Geometry/PointsOfProperSchemes.lean/11-left_comp_hom-and-3-more.md#frag-7a8042ae) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
+- [`isSeparatedFunctor_algPointsOf`](../../../General/Geometry/PointsOfProperSchemes.lean/12-isSeparatedFunctor_algPointsOf.md#frag-332aaadf) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
+- [`exists_etaleChart_of_smooth`](../../../General/Geometry/PointsOfProperSchemes.lean/14-exists_etaleChart_of_smooth.md#frag-4445524f) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
+- [`hasAtlas_algPointsOf`](../../../General/Geometry/PointsOfProperSchemes.lean/15-hasAtlas_algPointsOf.md#frag-9d4cab9e) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
+- [`isAffinelyCovered_algPointsOf`](../../../General/Geometry/PointsOfProperSchemes.lean/16-isAffinelyCovered_algPointsOf.md#frag-84d80a35) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
+- [`Model.bijOn_points_setOf_class_eq`](../../../Shimura/Transfer/Lefschetz.lean/24-Model.bijOn_points_setOf_class_eq.md#frag-e17a16f8) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 - [`New.Variety.EtaleChart.apply_mem_of_coords_mem`](../../PointClass/LinearIndependence.lean/06-New.Variety.EtaleChart.apply_mem_of_coords_mem.md#frag-7bba6259) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`New.Variety.exists_etale_projection`](../../PointClass/LinearIndependence.lean/08-New.Variety.exists_etale_projection.md#frag-b2539fd0) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`IsCoordsWithUnit.map_unit_smul`](../../PointClass/NoetherNormalization.lean/25-IsCoordsWithUnit.map_unit_smul.md#frag-c4705ee7) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`IsCoordsWithUnit.comp`](../../PointClass/NoetherNormalization.lean/26-IsCoordsWithUnit.comp.md#frag-03fd0ea5) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 <!-- /frag:links -->
 
 <a id="frag-07f7c8cb"></a>

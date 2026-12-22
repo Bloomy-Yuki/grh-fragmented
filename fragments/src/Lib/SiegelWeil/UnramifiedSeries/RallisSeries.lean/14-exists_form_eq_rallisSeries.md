@@ -57,7 +57,7 @@ content_hash: 307ad9847b49
 ## 1 · `exists_form_eq_rallisSeries` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d51d4373d37b noted=d51d4373d37b -->

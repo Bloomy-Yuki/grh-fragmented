@@ -43,18 +43,18 @@ content_hash: fcda430e14d5
 - [`map_comp`](../../../Cohomology/Hodge/CupProduct.lean/19-map_comp.md#frag-8349222d) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
-- [`shortExact_extension`](11-shortExact_extension.md#frag-19acfe12)
 - [`map_etaClass_eq_zero_of_coboundary`](../../../Cohomology/ProjectiveLine/ChernClass.lean/47-map_etaClass_eq_zero_of_coboundary.md#frag-6025b4db) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_true`](../Map.lean/24-HodgeTatePair.cup_comp_tensorContractionCocycle_-_true.md#frag-68602604) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`shortExact_extension`](11-shortExact_extension.md#frag-19acfe12)
 - [`cohomClass_comp_eq_extClass`](13-cohomClass_comp_eq_extClass.md#frag-6901b5e6)
 - [`cohomClass_naturality`](14-cohomClass_naturality.md#frag-8a74ca88)
+- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_true`](../Map.lean/24-HodgeTatePair.cup_comp_tensorContractionCocycle_-_true.md#frag-68602604) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-233ae1f8"></a>
 ## 1 · `extension` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d7dad0a01a87 noted=d7dad0a01a87 -->

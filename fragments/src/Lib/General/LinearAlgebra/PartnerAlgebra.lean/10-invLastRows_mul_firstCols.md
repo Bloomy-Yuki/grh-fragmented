@@ -39,17 +39,17 @@ content_hash: c442c934fbc1
 - [`invLastRows`, `firstCols`](03-invLastRows-and-1-more.md#frag-d5302fd5)
 
 **Used by:**
-- [`apply_invLastRows_eq_of_isPrimitiveMatrix`](../../../../New/Determinant/Exchange/MatchingPartners.lean/23-apply_invLastRows_eq_of_isPrimitiveMatrix.md#frag-0d3d1fc3) · `src/New/Determinant/Exchange/MatchingPartners.lean`
-- [`New.Rows.areMatched_block`](../../../../New/Determinant/Exchange/MatchingPartners.lean/03-New.Rows.areMatched_block.md#frag-991776f6) · `src/New/Determinant/Exchange/MatchingPartners.lean`
 - [`det_fromRows_invLastRows`](11-det_fromRows_invLastRows.md#frag-b80f790b)
 - [`exists_firstCols_eq_mul_of_invLastRows_eq`](../../../../New/Determinant/Chain/SquareLaw.lean/13-exists_firstCols_eq_mul_of_invLastRows_eq.md#frag-f88378d1) · `src/New/Determinant/Chain/SquareLaw.lean`
+- [`New.Rows.areMatched_block`](../../../../New/Determinant/Exchange/MatchingPartners.lean/03-New.Rows.areMatched_block.md#frag-991776f6) · `src/New/Determinant/Exchange/MatchingPartners.lean`
+- [`apply_invLastRows_eq_of_isPrimitiveMatrix`](../../../../New/Determinant/Exchange/MatchingPartners.lean/23-apply_invLastRows_eq_of_isPrimitiveMatrix.md#frag-0d3d1fc3) · `src/New/Determinant/Exchange/MatchingPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-804638df"></a>
 ## 1 · `invLastRows_mul_firstCols` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a1621d99214f noted=a1621d99214f -->

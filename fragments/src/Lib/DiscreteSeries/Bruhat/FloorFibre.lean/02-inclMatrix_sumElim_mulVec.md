@@ -47,7 +47,7 @@ content_hash: 0f3f0d8dbd56
 ## 1 · `inclMatrix_sumElim_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=095fa14bc8bd noted=095fa14bc8bd -->

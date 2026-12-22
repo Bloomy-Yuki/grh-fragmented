@@ -40,13 +40,13 @@ content_hash: fc6585fab727
 - [`IsAppellHumbert`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
+- [`isPosRiemann_fockForm`](04-isPosRiemann_fockForm.md#frag-b71a867b)
+- [`canonicalMultiplier_realImage`](24-canonicalMultiplier_realImage.md#frag-97ae8987)
 - [`semichar_finiteImage_eq_exp`](27-semichar_finiteImage_eq_exp.md#frag-1f260580)
 - [`Space.entireTheta_rho`](33-Space.entireThetaHom_apply-and-3-more.md#frag-34be6901)
-- [`canonicalMultiplier_realImage`](24-canonicalMultiplier_realImage.md#frag-97ae8987)
-- [`isPosRiemann_fockForm`](04-isPosRiemann_fockForm.md#frag-b71a867b)
 - [`isAppellHumbert_realLattice`](38-isAppellHumbert_realLattice.md#frag-c64c1408)
-- [`exp_ratRiemannForm`](14-exp_ratRiemannForm.md#frag-7a4f7f39)
 - [`ratShift_ratShift`](11-ratShift_zero-and-2-more.md#frag-edfd2bfa)
+- [`exp_ratRiemannForm`](14-exp_ratRiemannForm.md#frag-7a4f7f39)
 <!-- /frag:links -->
 
 <a id="frag-7826874e"></a>

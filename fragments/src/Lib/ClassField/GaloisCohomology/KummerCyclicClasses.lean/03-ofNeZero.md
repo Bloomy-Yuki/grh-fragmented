@@ -39,17 +39,17 @@ content_hash: e1c849a25318
 - [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`exists_isPlaceOver_prime`](../../../GaloisRep/Main/SelmerModules.lean/17-exists_isPlaceOver_prime.md#frag-3f14575e) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`val_ofNeZero`](04-val_ofNeZero-and-2-more.md#frag-5efd83b3)
 - [`hilbert90_unitsRep`](17-hilbert90_unitsRep.md#frag-67537aff)
 - [`reciprocity_mod_ell`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/17-reciprocity_mod_ell.md#frag-b983ef6f) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`exists_isPlaceOver_prime`](../../../GaloisRep/Main/SelmerModules.lean/17-exists_isPlaceOver_prime.md#frag-af66df4a) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 <!-- /frag:links -->
 
 <a id="frag-3e30d616"></a>
 ## 1 · `ofNeZero` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6ed5758aa822 noted=6ed5758aa822 -->

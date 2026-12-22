@@ -52,8 +52,8 @@ content_hash: 0b93a2acc721
 
 **Used by:**
 - [`mul_E_pow_mem_liftIdeal_one`](24-mul_E_pow_mem_liftIdeal_one.md#frag-1a32523e)
-- [`mem_liftIdeal_of_mul_eq_mul_smul_sub`](33-mem_liftIdeal_of_mul_eq_mul_smul_sub.md#frag-3dae2fee)
 - [`phi_pow_smul_mem_liftIdeal_iff`](28-phi_pow_smul_mem_liftIdeal_iff.md#frag-766458ee)
+- [`mem_liftIdeal_of_mul_eq_mul_smul_sub`](33-mem_liftIdeal_of_mul_eq_mul_smul_sub.md#frag-3dae2fee)
 - [`exists_forall_z_pow_mem_liftIdeal`](41-exists_forall_z_pow_mem_liftIdeal.md#frag-f7aef677)
 - [`exists_z_pow_mem_liftIdeal`](42-exists_z_pow_mem_liftIdeal.md#frag-416c8050)
 - [`phi_pow_smul_mem_pointsOver`](../SidePoints.lean/37-phi_pow_smul_mem_pointsOver.md#frag-98162e44) · `src/New/Congruences/Lifting/SidePoints.lean`

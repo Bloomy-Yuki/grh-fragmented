@@ -49,7 +49,7 @@ content_hash: 10b08d926a2f
 ## 1 · `Variety.fibrePointMap_left` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cfe747d4cc7b noted=cfe747d4cc7b -->

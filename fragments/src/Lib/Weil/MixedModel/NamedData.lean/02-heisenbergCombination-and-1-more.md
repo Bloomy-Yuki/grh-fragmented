@@ -44,68 +44,68 @@ content_hash: 31bafed4ed19
 - [`schrodingerCombination`](../SchwartzBruhat.lean/10-schrodingerCombination-and-1-more.md#frag-40efe9e7) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 
 **Used by:**
-- [`schrodingerOp_schrodingerAct_boxIndicator`, `schrodingerOp_boxIndicator`](13-schrodingerOp_schrodingerAct_boxIndicator-and-1-more.md#frag-02be2fb2)
-- [`dataInner_heisenbergCombination`](11-dataInner_heisenbergCombination.md#frag-19da9132)
-- [`Space.schrodingerOp_mem_finitePart_of_mem`, `Space.schrodingerOp_mem_finitePart`](19-Space.schrodingerOp_mem_finitePart_of_mem-and-1-more.md#frag-9d779c74)
-- [`schrodingerOp_schrodingerCombination`](12-schrodingerOp_schrodingerCombination.md#frag-cab359ef)
+- [`commute_schrodingerOp`](03-commute_schrodingerOp.md#frag-eabb7916)
 - [`schrodingerOp_projOn`, `smul_schrodingerOp`](06-schrodingerOp_projOn-and-1-more.md#frag-de82b352)
 - [`projOn_schrodingerOp_vacElem`](08-projOn_schrodingerOp_vacElem.md#frag-df35d37a)
-- [`commute_schrodingerOp`](03-commute_schrodingerOp.md#frag-eabb7916)
-- [`blockDatum_val`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/68-blockDatum_val.md#frag-02c5f556) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`exists_norm_schrodingerOp_le_of_isShortPair`](../../DualPair/KernelDecay.lean/11-exists_norm_schrodingerOp_le_of_isShortPair.md#frag-0312c98d) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`pairTheta_decay_of_injective`](../../DualPair/KernelDecay.lean/14-pairTheta_decay_of_injective.md#frag-03b6c443) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`exists_norm_pairWeil_schrodingerOp_mul_pow_le`](../../DualPair/KernelDecay.lean/12-exists_norm_pairWeil_schrodingerOp_mul_pow_le.md#frag-09551dd4) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`schrodingerOp_vacElem_of_isEmpty`](../../../SiegelWeil/Tower/FunctionalEquation.lean/10-schrodingerOp_vacElem_of_isEmpty.md#frag-0a7ed2e9) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
-- [`hasIntegrableTerms_integrated_schrodingerOp`](../../DualPair/ThetaIntegrals.lean/11-hasIntegrableTerms_integrated_schrodingerOp.md#frag-0de5ef91) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
-- [`Modulus.vacTranslate_eq_schrodingerOp_boxIndicator`](../../DualPair/Flip.lean/14-Modulus.vacTranslate_eq_schrodingerOp_boxIndicator.md#frag-1204986a) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`isAdmissibleCombination_schrodingerOp_of_reduction`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/37-isAdmissibleCombination_schrodingerOp_of_reduction.md#frag-1a8f234f) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
-- [`pairTheta_decay_of_onto`](../../DualPair/KernelDecay.lean/13-pairTheta_decay_of_onto.md#frag-2105172b) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`DescentsVanish.bddAbove_lift`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/11-DescentsVanish.bddAbove_lift.md#frag-21d841c7) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
-- [`schrodingerOp_union`](21-schrodingerOp_union.md#frag-23658e76)
-- [`sum_heckePolyCoeff_smul_pairWeil_transposeGL`](../../Unramified/HeckeTransfer.lean/16-sum_heckePolyCoeff_smul_pairWeil_transposeGL.md#frag-27baca44) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`New.SiegelWeil.exists_zeroTerm_omega_schrodingerOp_eq_smul`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/35-New.SiegelWeil.exists_zeroTerm_omega_schrodingerOp_eq_smul.md#frag-284cd305) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`rho_star_idem_smul_projOn`](../../DualPair/Defs.lean/33-rho_star_idem_smul_projOn.md#frag-2cbcc9a6) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`heckePolyOp_pairWeilTarget`](../../Unramified/HeckeTransfer.lean/20-heckePolyOp_pairWeilTarget.md#frag-35c34830) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`schrodingerOp_single_eq_mean_translate_projOn`](../../DualPair/Defs.lean/35-schrodingerOp_single_eq_mean_translate_projOn.md#frag-3a157154) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`omega_schrodingerOpAtN_directDatum`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/16-omega_schrodingerOpAtN_directDatum.md#frag-3c026d10) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`boxProd_integrated_schrodingerOp_liftFn`](../../DualPair/KernelLaws.lean/13-boxProd_integrated_schrodingerOp_liftFn.md#frag-3cd68723) · `src/Lib/Weil/DualPair/KernelLaws.lean`
-- [`dataInner_schrodingerOp`](15-dataInner_schrodingerOp.md#frag-3f80dab7)
-- [`Space.map_eq_zero_of_support_not_orthogonal`](../../DualPair/ShortIsotropicVectors.lean/07-Space.map_eq_zero_of_support_not_orthogonal.md#frag-4733282a) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
-- [`descentsVanish_add_planes`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/16-descentsVanish_add_planes.md#frag-4b484378) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
-- [`exists_circle_thetaIntegral_localDatum_eq_mul`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/05-exists_circle_thetaIntegral_localDatum_eq_mul.md#frag-4eb3aa69) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`omega_schrodingerOp_of_mem_supportedOn`](24-omega_schrodingerOp_of_mem_supportedOn.md#frag-4ff65f26)
-- [`descentPairing_translatedBlockFn_eq_zero`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/70-descentPairing_translatedBlockFn_eq_zero.md#frag-50e10f59) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`rho_schrodingerOp`](14-rho_schrodingerOp.md#frag-5189dc29)
-- [`exists_tsum_thetaTerm_schrodingerOp_le`](../../DualPair/ThetaIntegrals.lean/10-exists_tsum_thetaTerm_schrodingerOp_le.md#frag-56c04f4a) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
-- [`omega_schrodingerOp`](23-omega_schrodingerOp.md#frag-5a27710f)
-- [`theta_zeroTerm_stdColDatum_eq_zero`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/13-theta_zeroTerm_stdColDatum_eq_zero.md#frag-68e6eea6) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](../ZeroTerm.lean/21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-700b2bf5) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`descentPairing`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/62-descentPairing.md#frag-7017777c) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`DescentsVanish.of_schrodingerOp`](../../Periods/DescentVanishing.lean/04-DescentsVanish.of_schrodingerOp.md#frag-7b7273ea) · `src/Lib/Weil/Periods/DescentVanishing.lean`
-- [`isAdmissibleCombination_schrodingerOp`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/38-isAdmissibleCombination_schrodingerOp.md#frag-87e28291) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
-- [`map_schrodingerOp_eq_zero_of_invariant`](../../DualPair/ShortIsotropicVectors.lean/09-map_schrodingerOp_eq_zero_of_invariant.md#frag-886bf185) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
-- [`exists_rho_finVec_vacElem_eq_sum_modDatum`](../../../General/Algebra/LevelModulus.lean/14-exists_rho_finVec_vacElem_eq_sum_modDatum.md#frag-8c6cf82f) · `src/Lib/General/Algebra/LevelModulus.lean`
-- [`integrated_schrodingerOp`](04-integrated_schrodingerOp.md#frag-9b41af4f)
-- [`smul_schrodingerOp_mem_standardData`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/16-smul_schrodingerOp_mem_standardData.md#frag-9b6c88a1) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
-- [`exists_pairWeil_blockDatum_eq_smul`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/69-exists_pairWeil_blockDatum_eq_smul.md#frag-a15a44ee) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`schrodingerOp_char_eq_translate_projOn`](../../DualPair/Defs.lean/34-schrodingerOp_char_eq_translate_projOn.md#frag-a770bd29) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`map_schrodingerOp_of_map_vacElem`](../../DualPair/GaloisLaw.lean/16-map_schrodingerOp_of_map_vacElem.md#frag-af1577e6) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
-- [`exists_map_schrodingerOp`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/08-exists_map_schrodingerOp.md#frag-b4e04a4b) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`dataInner_heisenbergCombination`](11-dataInner_heisenbergCombination.md#frag-d138295a)
+- [`schrodingerOp_schrodingerCombination`](12-schrodingerOp_schrodingerCombination.md#frag-cab359ef)
+- [`schrodingerOp_schrodingerAct_boxIndicator`, `schrodingerOp_boxIndicator`](13-schrodingerOp_schrodingerAct_boxIndicator-and-1-more.md#frag-02be2fb2)
+- [`Space.schrodingerOp_mem_finitePart_of_mem`, `Space.schrodingerOp_mem_finitePart`](19-Space.schrodingerOp_mem_finitePart_of_mem-and-1-more.md#frag-9d779c74)
 - [`modDatum_vacVector`](../../../General/Algebra/LevelModulus.lean/13-modDatum_vacVector.md#frag-b781acc6) · `src/Lib/General/Algebra/LevelModulus.lean`
-- [`Modulus.exists_pairWeil_vacTranslate`](../../DualPair/Flip.lean/16-Modulus.exists_pairWeil_vacTranslate.md#frag-bd2687ab) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`doubleLiftGluing_eq_sum_schrodingerOpAt`](../../../../New/UpperBound/Objects/Columns.lean/26-doubleLiftGluing_eq_sum_schrodingerOpAt.md#frag-be15aa99) · `src/New/UpperBound/Objects/Columns.lean`
-- [`exists_norm_theta_sub_zeroTerm_le`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/10-exists_norm_theta_sub_zeroTerm_le.md#frag-beca78fc) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
-- [`sum_heckePolyCoeff_smul_pairWeil_inv`](../../Unramified/HeckeTransfer.lean/17-sum_heckePolyCoeff_smul_pairWeil_inv.md#frag-cc83fba5) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`Space.boxProd_schrodingerOp`](20-Space.boxProd_schrodingerOp.md#frag-cd488822)
-- [`code`](16-finVec_zero.md#frag-cd71102d)
-- [`descentPairing_apply`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/63-descentPairing_apply.md#frag-dc7d470a) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`commute_rho_schrodingerOp`](05-commute_rho_schrodingerOp.md#frag-e074e67a)
-- [`descentPairing_translate`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/66-descentPairing_translate.md#frag-ec352c43) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`sum_heckePolyCoeff_smul_pairWeil`](../../Unramified/HeckeTransfer.lean/15-sum_heckePolyCoeff_smul_pairWeil.md#frag-ee88145f) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`exists_rho_finVec_vacElem_eq_sum_modDatum`](../../../General/Algebra/LevelModulus.lean/14-exists_rho_finVec_vacElem_eq_sum_modDatum.md#frag-8c6cf82f) · `src/Lib/General/Algebra/LevelModulus.lean`
+- [`New.SiegelWeil.exists_zeroTerm_omega_schrodingerOp_eq_smul`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/35-New.SiegelWeil.exists_zeroTerm_omega_schrodingerOp_eq_smul.md#frag-933371f1) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`schrodingerOp_vacElem_of_isEmpty`](../../../SiegelWeil/Tower/FunctionalEquation.lean/10-schrodingerOp_vacElem_of_isEmpty.md#frag-0a7ed2e9) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
+- [`rho_star_idem_smul_projOn`](../../DualPair/Defs.lean/33-rho_star_idem_smul_projOn.md#frag-2cbcc9a6) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`schrodingerOp_char_eq_translate_projOn`](../../DualPair/Defs.lean/34-schrodingerOp_char_eq_translate_projOn.md#frag-a770bd29) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`schrodingerOp_single_eq_mean_translate_projOn`](../../DualPair/Defs.lean/35-schrodingerOp_single_eq_mean_translate_projOn.md#frag-d0fe9d77) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Space.omega_schrodingerOp_of_mem`](../../DualPair/FiniteAction.lean/12-Space.omega_schrodingerOp_of_mem.md#frag-f13f744f) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`CoordChange.map_schrodingerOp`](17-CoordChange.map_schrodingerOp.md#frag-fa113369)
-- [`exists_clm_eq_thetaIntegral_modDatum`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/19-exists_clm_eq_thetaIntegral_modDatum.md#frag-fbb585c9) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`Modulus.vacTranslate_eq_schrodingerOp_boxIndicator`](../../DualPair/Flip.lean/14-Modulus.vacTranslate_eq_schrodingerOp_boxIndicator.md#frag-1204986a) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`Modulus.exists_pairWeil_vacTranslate`](../../DualPair/Flip.lean/16-Modulus.exists_pairWeil_vacTranslate.md#frag-bd2687ab) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`map_schrodingerOp_of_map_vacElem`](../../DualPair/GaloisLaw.lean/16-map_schrodingerOp_of_map_vacElem.md#frag-bf16d123) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
 - [`exists_map_schrodingerOp`](../../DualPair/GaloisLaw.lean/19-exists_map_schrodingerOp.md#frag-fd34323f) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
+- [`exists_norm_schrodingerOp_le_of_isShortPair`](../../DualPair/KernelDecay.lean/11-exists_norm_schrodingerOp_le_of_isShortPair.md#frag-0312c98d) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`exists_norm_pairWeil_schrodingerOp_mul_pow_le`](../../DualPair/KernelDecay.lean/12-exists_norm_pairWeil_schrodingerOp_mul_pow_le.md#frag-74c10af4) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`pairTheta_decay_of_onto`](../../DualPair/KernelDecay.lean/13-pairTheta_decay_of_onto.md#frag-2105172b) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`pairTheta_decay_of_injective`](../../DualPair/KernelDecay.lean/14-pairTheta_decay_of_injective.md#frag-03b6c443) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`boxProd_integrated_schrodingerOp_liftFn`](../../DualPair/KernelLaws.lean/13-boxProd_integrated_schrodingerOp_liftFn.md#frag-3cd68723) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`Space.map_eq_zero_of_support_not_orthogonal`](../../DualPair/ShortIsotropicVectors.lean/07-Space.map_eq_zero_of_support_not_orthogonal.md#frag-5b00b2c2) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
+- [`map_schrodingerOp_eq_zero_of_invariant`](../../DualPair/ShortIsotropicVectors.lean/09-map_schrodingerOp_eq_zero_of_invariant.md#frag-886bf185) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
+- [`exists_tsum_thetaTerm_schrodingerOp_le`](../../DualPair/ThetaIntegrals.lean/10-exists_tsum_thetaTerm_schrodingerOp_le.md#frag-c6afe3f3) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`hasIntegrableTerms_integrated_schrodingerOp`](../../DualPair/ThetaIntegrals.lean/11-hasIntegrableTerms_integrated_schrodingerOp.md#frag-0de5ef91) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`integrated_schrodingerOp`](04-integrated_schrodingerOp.md#frag-9b41af4f)
+- [`commute_rho_schrodingerOp`](05-commute_rho_schrodingerOp.md#frag-e074e67a)
+- [`rho_schrodingerOp`](14-rho_schrodingerOp.md#frag-5189dc29)
+- [`dataInner_schrodingerOp`](15-dataInner_schrodingerOp.md#frag-3f80dab7)
+- [commands](16-finVec_zero.md#frag-cd71102d)
+- [`CoordChange.map_schrodingerOp`](17-CoordChange.map_schrodingerOp.md#frag-fa113369)
+- [`Space.boxProd_schrodingerOp`](20-Space.boxProd_schrodingerOp.md#frag-cd488822)
+- [`schrodingerOp_union`](21-schrodingerOp_union.md#frag-9bccf165)
+- [`omega_schrodingerOp`](23-omega_schrodingerOp.md#frag-5a27710f)
+- [`omega_schrodingerOp_of_mem_supportedOn`](24-omega_schrodingerOp_of_mem_supportedOn.md#frag-6b07f0b9)
+- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](../ZeroTerm.lean/21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-700b2bf5) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`DescentsVanish.of_schrodingerOp`](../../Periods/DescentVanishing.lean/04-DescentsVanish.of_schrodingerOp.md#frag-7b7273ea) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`sum_heckePolyCoeff_smul_pairWeil`](../../Unramified/HeckeTransfer.lean/15-sum_heckePolyCoeff_smul_pairWeil.md#frag-ee88145f) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`sum_heckePolyCoeff_smul_pairWeil_transposeGL`](../../Unramified/HeckeTransfer.lean/16-sum_heckePolyCoeff_smul_pairWeil_transposeGL.md#frag-27baca44) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`sum_heckePolyCoeff_smul_pairWeil_inv`](../../Unramified/HeckeTransfer.lean/17-sum_heckePolyCoeff_smul_pairWeil_inv.md#frag-cc83fba5) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`heckePolyOp_pairWeilTarget`](../../Unramified/HeckeTransfer.lean/20-heckePolyOp_pairWeilTarget.md#frag-35c34830) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`exists_clm_eq_thetaIntegral_modDatum`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/19-exists_clm_eq_thetaIntegral_modDatum.md#frag-fbb585c9) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`exists_circle_thetaIntegral_localDatum_eq_mul`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/05-exists_circle_thetaIntegral_localDatum_eq_mul.md#frag-4eb3aa69) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`theta_zeroTerm_stdColDatum_eq_zero`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/13-theta_zeroTerm_stdColDatum_eq_zero.md#frag-68e6eea6) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`descentPairing`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/62-descentPairing.md#frag-7017777c) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`descentPairing_apply`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/63-descentPairing_apply.md#frag-dc7d470a) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`descentPairing_translate`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/66-descentPairing_translate.md#frag-ec352c43) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`blockDatum_val`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/68-blockDatum_val.md#frag-02c5f556) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`exists_pairWeil_blockDatum_eq_smul`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/69-exists_pairWeil_blockDatum_eq_smul.md#frag-a15a44ee) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`descentPairing_translatedBlockFn_eq_zero`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/70-descentPairing_translatedBlockFn_eq_zero.md#frag-50e10f59) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`exists_norm_theta_sub_zeroTerm_le`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/10-exists_norm_theta_sub_zeroTerm_le.md#frag-fcf2efb5) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`DescentsVanish.bddAbove_lift`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/11-DescentsVanish.bddAbove_lift.md#frag-21d841c7) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`descentsVanish_add_planes`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/16-descentsVanish_add_planes.md#frag-4b484378) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`omega_schrodingerOpAtN_directDatum`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/16-omega_schrodingerOpAtN_directDatum.md#frag-3c026d10) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`exists_map_schrodingerOp`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/08-exists_map_schrodingerOp.md#frag-b4e04a4b) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`smul_schrodingerOp_mem_standardData`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/16-smul_schrodingerOp_mem_standardData.md#frag-b63d2eaa) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`doubleLiftGluing_eq_sum_schrodingerOpAt`](../../../../New/UpperBound/Objects/Columns.lean/26-doubleLiftGluing_eq_sum_schrodingerOpAt.md#frag-be15aa99) · `src/New/UpperBound/Objects/Columns.lean`
+- [`isAdmissibleCombination_schrodingerOp_of_reduction`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/37-isAdmissibleCombination_schrodingerOp_of_reduction.md#frag-1a8f234f) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
+- [`isAdmissibleCombination_schrodingerOp`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/38-isAdmissibleCombination_schrodingerOp.md#frag-87e28291) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 <!-- /frag:links -->
 
 <a id="frag-0e50733e"></a>

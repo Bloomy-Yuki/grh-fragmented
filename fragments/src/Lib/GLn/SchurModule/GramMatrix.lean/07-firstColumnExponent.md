@@ -38,18 +38,18 @@ content_hash: 3fdd6e58382f
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`prod_firstColumnExponent`, `firstColumnExponent_injective`](08-firstColumnExponent_injective-and-1-more.md#frag-3e717f0d)
+- [`firstColumnExponent_injective`, `prod_firstColumnExponent`](08-firstColumnExponent_injective-and-1-more.md#frag-fe4c2d1d)
 - [`multinomialMonomial`](09-multinomialMonomial.md#frag-4b958929)
-- [`toPoly_mem_span_multinomialMonomial_iff`](13-toPoly_mem_span_multinomialMonomial_iff.md#frag-797d30c2)
-- [`exists_toPoly_eq_sum_multinomialMonomial`](12-exists_toPoly_eq_sum_multinomialMonomial.md#frag-815e3259)
 - [`prod_tableauPoly_one_row`](10-prod_tableauPoly_one_row.md#frag-a089ad86)
+- [`exists_toPoly_eq_sum_multinomialMonomial`](12-exists_toPoly_eq_sum_multinomialMonomial.md#frag-815e3259)
+- [`toPoly_mem_span_multinomialMonomial_iff`](13-toPoly_mem_span_multinomialMonomial_iff.md#frag-797d30c2)
 <!-- /frag:links -->
 
 <a id="frag-59b41c0e"></a>
 ## 1 · `firstColumnExponent` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d84529f9c8a8 noted=d84529f9c8a8 -->

@@ -52,7 +52,7 @@ content_hash: 72e2cdc9974f
 ## 1 · `resolutionLinearForm_realImage` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eeed8e91ee34 noted=eeed8e91ee34 -->

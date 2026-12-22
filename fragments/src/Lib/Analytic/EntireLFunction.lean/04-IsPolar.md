@@ -38,16 +38,16 @@ content_hash: f32273edb823
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`IsPolar.landau`](../Landau.lean/08-IsPolar.landau.md#frag-e052b48b) · `src/Lib/Analytic/Landau.lean`
 - [`New.LFunction_ne_zero_of_primeRemainder_le`](../../../New/Reduction/Zeros/Criterion.lean/02-New.LFunction_ne_zero_of_primeRemainder_le.md#frag-2ad71cf0) · `src/New/Reduction/Zeros/Criterion.lean`
 - [`isPolar_primeRemainder`](../../../New/Reduction/Zeros/PrimeError.lean/20-isPolar_primeRemainder.md#frag-cdb438c4) · `src/New/Reduction/Zeros/PrimeError.lean`
-- [`IsPolar.landau`](../Landau.lean/08-IsPolar.landau.md#frag-e052b48b) · `src/Lib/Analytic/Landau.lean`
 <!-- /frag:links -->
 
 <a id="frag-5602bad9"></a>
 ## 1 · `IsPolar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0e5ff7444257 noted=0e5ff7444257 -->

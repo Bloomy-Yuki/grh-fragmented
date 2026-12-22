@@ -39,16 +39,16 @@ content_hash: db7929fc047a
 - [`uniformClosure`](10-uniformClosure.md#frag-d25e8411)
 
 **Used by:**
-- [`map_mem_uniformClosure_of_bound`](../../WeightCongruence.lean/16-map_mem_uniformClosure_of_bound.md#frag-45fec7b5) · `src/Lib/GaloisRep/WeightCongruence.lean`
-- [`New.mem_uniformClosure_weylRep_coeff`](../../WeightCongruence.lean/10-New.mem_uniformClosure_weylRep_coeff.md#frag-4eaa9783) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [`exists_isApproximatingMonoid_of_mem_uniformClosure`](15-exists_isApproximatingMonoid_of_mem_uniformClosure.md#frag-cb88d07d)
+- [`New.mem_uniformClosure_weylRep_coeff`](../../WeightCongruence.lean/10-New.mem_uniformClosure_weylRep_coeff.md#frag-4eaa9783) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`map_mem_uniformClosure_of_bound`](../../WeightCongruence.lean/16-map_mem_uniformClosure_of_bound.md#frag-45fec7b5) · `src/Lib/GaloisRep/WeightCongruence.lean`
 <!-- /frag:links -->
 
 <a id="frag-cb1b68f7"></a>
 ## 1 · `mem_uniformClosure` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=633a9d41cdfc noted=633a9d41cdfc -->

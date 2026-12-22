@@ -46,20 +46,20 @@ content_hash: f841614887c3
 
 **Used by:**
 - [`New.isBaseChangeMaps`](17-New.isBaseChangeMaps.md#frag-1b9668b7)
-- [`New.twisted_trace_identity`](24-New.twisted_trace_identity.md#frag-331c7574)
-- [`New.IsMatchingRoots.semiconjBy_inv`, `New.IsMatchingRoots.twistedNorm_inv`](20-New.IsMatchingRoots.commute_inv-and-3-more.md#frag-58af2c01)
 - [`New.IsBaseChangeMaps.twistedNorm_conj`](18-New.IsBaseChangeMaps.twistedNorm_conj.md#frag-885c9d96)
+- [`New.IsBaseChangeMaps.semiconjBy_twistedNorm`](19-New.IsBaseChangeMaps.semiconjBy_twistedNorm.md#frag-eba78025)
+- [`New.IsMatchingRoots.semiconjBy_inv`, `New.IsMatchingRoots.twistedNorm_inv`](20-New.IsMatchingRoots.commute_inv-and-3-more.md#frag-58af2c01)
 - [`New.IsMatchingRoots.apply_inv_mul_embFin_mul_eq`](21-New.IsMatchingRoots.apply_inv_mul_embFin_mul_eq.md#frag-af63f893)
 - [`New.exists_isMatchingRoots`](22-New.exists_isMatchingRoots.md#frag-dc8fed19)
-- [`New.IsBaseChangeMaps.semiconjBy_twistedNorm`](19-New.IsBaseChangeMaps.semiconjBy_twistedNorm.md#frag-eba78025)
 - [`New.IsMatchingRoots.exists_bijOn_of_ne_zero`](23-New.IsMatchingRoots.exists_bijOn_of_ne_zero.md#frag-ef84a3f6)
+- [`New.twisted_trace_identity`](24-New.twisted_trace_identity.md#frag-331c7574)
 <!-- /frag:links -->
 
 <a id="frag-69fb6527"></a>
 ## 1 · `New.IsBaseChangeMaps` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fa2bdd17a5c1 noted=fa2bdd17a5c1 -->

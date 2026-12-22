@@ -50,11 +50,11 @@ content_hash: 93f076b21800
 - [`isOpen_setOf_mem_stableProducts`](03-isOpen_setOf_mem_stableProducts.md#frag-8e0acc13)
 
 **Used by:**
+- [`depthWeight_ne_zero_and_ne_top`, `depthWeight_mul_left`](09-depthWeight_succ-and-3-more.md#frag-f85c2c52)
 - [`Gauge.lintegral_deepModulus_sq_le`](../Gains.lean/07-Gauge.lintegral_deepModulus_sq_le.md#frag-4671870b) · `src/New/Spanning/Frames/Gains.lean`
 - [`Gauge.lintegral_invDepthWeight_floorMeasure_le`](../OneFrame.lean/11-Gauge.lintegral_invDepthWeight_floorMeasure_le.md#frag-bd54684f) · `src/New/Spanning/Frames/OneFrame.lean`
-- [`depthWeight_ne_zero_and_ne_top`, `depthWeight_mul_left`](09-depthWeight_succ-and-3-more.md#frag-f85c2c52)
-- [`PlaceData.IsPairingKernel.pivotL1Norm_le_sum_deepModulus`](../Gains.lean/06-PlaceData.IsPairingKernel.pivotL1Norm_le_sum_deepModulus.md#frag-50cb054e) · `src/New/Spanning/Frames/Gains.lean`
 - [`floorMassLe_depth_pow`](12-floorMassLe_depth_pow.md#frag-d7f171e1)
+- [`PlaceData.IsPairingKernel.pivotL1Norm_le_sum_deepModulus`](../Gains.lean/06-PlaceData.IsPairingKernel.pivotL1Norm_le_sum_deepModulus.md#frag-50cb054e) · `src/New/Spanning/Frames/Gains.lean`
 - [`lintegral_depthWeight_succ_le`](27-lintegral_depthWeight_succ_le.md#frag-8ec0259a)
 - [`PlaceData.hasDeepVector_inv_iff`](../Densities.lean/06-PlaceData.hasDeepVector_inv_iff.md#frag-042f86f0) · `src/New/Spanning/Frames/Densities.lean`
 - [`measurable_depthWeight`](11-measurable_depthWeight-and-2-more.md#frag-ee4f7cfe)

@@ -47,7 +47,7 @@ content_hash: a9d85fef11ac
 ## 1 · `IsIntMatrix.of_intGL_mul_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=608ca4989ce5 noted=608ca4989ce5 -->

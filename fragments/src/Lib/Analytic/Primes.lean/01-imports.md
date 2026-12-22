@@ -35,16 +35,15 @@ content_hash: f5c2c09f7368
 <!-- frag:links -->
 **Source:** [`src/Lib/Analytic/Primes.lean` L2–34](../../../../../src/Lib/Analytic/Primes.lean#L2-L34) · **File overview:** [Primes.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`](../PrimeNumberTheorem/ZeroFreeRegion.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-eafec298"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f059cbe0f93b noted=f059cbe0f93b -->
@@ -55,10 +54,7 @@ import Lib.Analytic.PrimeNumberTheorem.ZeroFreeRegion
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-e816aa90"></a>

@@ -48,7 +48,7 @@ content_hash: f8f8b8b7d0cb
 ## 1 · `det_toSquareBlock_toBlocks₁₁` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fbaba43e8ae3 noted=fbaba43e8ae3 -->

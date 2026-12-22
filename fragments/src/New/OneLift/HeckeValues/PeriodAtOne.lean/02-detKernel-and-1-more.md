@@ -51,10 +51,10 @@ content_hash: ca4d359a165a
 - [`Modulus.charOfTamePart`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/18-Modulus.charOfTamePart.md#frag-9ef1e76d) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 
 **Used by:**
-- [`detPeriod_eq_stdClassSum_sum`](07-detPeriod_eq_stdClassSum_sum.md#frag-1436c3ff)
-- [`detPeriod_insert`](10-detPeriod_insert.md#frag-35fdc629)
 - [`exists_isIntegralMeasure_norm_sq_detPeriod`](../../../Congruences/Selmer/ClassSums.lean/09-exists_isIntegralMeasure_norm_sq_detPeriod.md#frag-55861ca8) · `src/New/Congruences/Selmer/ClassSums.lean`
-- [`detKernel_stdEmbFin_mul`](06-detKernel_stdEmbFin_mul.md#frag-77bf7c4e)
+- [`detKernel_stdEmbFin_mul`](06-detKernel_stdEmbFin_mul.md#frag-e8ac4bb1)
+- [`detPeriod_eq_stdClassSum_sum`](07-detPeriod_eq_stdClassSum_sum.md#frag-a41fe74f)
+- [`detPeriod_insert`](10-detPeriod_insert.md#frag-35fdc629)
 - [`exists_mul_norm_sq_detPeriod_eq`](../../../Congruences/Selmer/ClassSums.lean/07-exists_mul_norm_sq_detPeriod_eq.md#frag-390bbf54) · `src/New/Congruences/Selmer/ClassSums.lean`
 - [`detPeriod_mul_upsilonU1_insert`](../../../Congruences/Selmer/ClassSums.lean/08-detPeriod_mul_upsilonU1_insert.md#frag-b3733292) · `src/New/Congruences/Selmer/ClassSums.lean`
 - [`exists_isTwistMeasure_of_z_eq_one`](../../../Congruences/Selmer/ClassSums.lean/10-exists_isTwistMeasure_of_z_eq_one.md#frag-c77f17dc) · `src/New/Congruences/Selmer/ClassSums.lean`

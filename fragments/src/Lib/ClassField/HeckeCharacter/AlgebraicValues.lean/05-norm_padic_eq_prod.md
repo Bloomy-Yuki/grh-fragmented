@@ -43,8 +43,8 @@ content_hash: 36f0100412ab
 - [`mem_idelesUnitOff`](../../Places/Ideles.lean/03-locIdele_apply_self-and-9-more.md#frag-6309ca65) · `src/Lib/ClassField/Places/Ideles.lean`
 
 **Used by:**
-- [`norm_padic_eq_prod`](18-norm_padic_eq_prod.md#frag-6dffef3e)
 - [`norm_padic_eq_one`](06-norm_padic_eq_one.md#frag-c65cfb1c)
+- [`norm_padic_eq_prod`](18-norm_padic_eq_prod.md#frag-6dffef3e)
 <!-- /frag:links -->
 
 <a id="frag-dc00246c"></a>

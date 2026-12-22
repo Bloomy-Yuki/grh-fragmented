@@ -46,8 +46,8 @@ content_hash: 4feec0a9b42a
 - [`galOfPlace_zeta`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-48947750) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`natCast_eq_neg_one_of_star_eq`](52-natCast_eq_neg_one_of_star_eq.md#frag-6fe7f89f)
 - [`map_galOfPlaceInt_eq_pow_iff_eq_frobElem_pow`](38-map_galOfPlaceInt_eq_pow_iff_eq_frobElem_pow.md#frag-7907a5e8)
+- [`natCast_eq_neg_one_of_star_eq`](52-natCast_eq_neg_one_of_star_eq.md#frag-6fe7f89f)
 <!-- /frag:links -->
 
 <a id="frag-d980b5a8"></a>

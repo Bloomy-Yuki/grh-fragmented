@@ -42,12 +42,12 @@ content_hash: 6094b75ec43d
 - [`isEquiv_placeOfEmb`](25-isEquiv_placeOfEmb-and-1-more.md#frag-98b83728)
 
 **Used by:**
-- [`placeOfEmbExtension_algebraMap`, `placeOfEmbExtension_mem_adjoin`, `valuation_comap_placeOfEmbExtension_isEquiv`, `continuous_placeOfEmbExtension`](31-continuous_placeOfEmbExtension-and-3-more.md#frag-0503caac)
-- [`placeOfEmbExtension`](30-placeOfEmbExtension.md#frag-5613266c)
-- [`padicComponents_apply_mem_iSup_adjoin`](../../../GaloisRep/WeightCongruence.lean/19-padicComponents_apply_mem_iSup_adjoin.md#frag-612d0eab) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [`IsPlaceOver.exists_isCompletionEmb`](../DecompositionCompletion.lean/20-IsPlaceOver.exists_isCompletionEmb.md#frag-6972bc06) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
-- [`map_adeleExtension_diagPoint`](../../../../New/UpperBound/Divisibility/SetupAtLevel.lean/06-map_adeleExtension_diagPoint.md#frag-7383b10d) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`placeOfEmbExtension`](30-placeOfEmbExtension.md#frag-5613266c)
+- [`continuous_placeOfEmbExtension`, `placeOfEmbExtension_algebraMap`, `placeOfEmbExtension_mem_adjoin`, `valuation_comap_placeOfEmbExtension_isEquiv`](31-continuous_placeOfEmbExtension-and-3-more.md#frag-a04fc8aa)
 - [`padicComponents`](../../../GaloisRep/WeightCongruence.lean/02-padicComponents.md#frag-ee6954db) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`padicComponents_apply_mem_iSup_adjoin`](../../../GaloisRep/WeightCongruence.lean/19-padicComponents_apply_mem_iSup_adjoin.md#frag-612d0eab) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`map_adeleExtension_diagPoint`](../../../../New/UpperBound/Divisibility/SetupAtLevel.lean/06-map_adeleExtension_diagPoint.md#frag-7383b10d) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-02732587"></a>

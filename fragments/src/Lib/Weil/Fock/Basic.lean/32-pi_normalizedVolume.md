@@ -47,7 +47,7 @@ content_hash: f3d21d13705e
 ## 1 · `pi_normalizedVolume` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a6bcbd17301f noted=a6bcbd17301f -->

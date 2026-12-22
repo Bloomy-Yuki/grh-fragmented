@@ -59,11 +59,11 @@ content_hash: 17d52766b64d
 - [`boxes_sub_boxes_eraseHeightOne`](14-boxes_sub_boxes_eraseHeightOne.md#frag-623f644a)
 - [`sub_le_predictedDivisibility`](19-sub_le_predictedDivisibility.md#frag-9154faef)
 - [`IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum`](../LocalDivisibility.lean/06-IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum.md#frag-00232a70) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
-- [`IsMarked.mul_sum_heckeScalingExponent_le_loss`](../LocalDivisibility.lean/09-IsMarked.mul_sum_heckeScalingExponent_le_loss.md#frag-45e22aff) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
-- [`IsMarked.card_mul_transferExponent_add_sum_lowColumns_le`](../MarkedPrimes.lean/27-IsMarked.card_mul_transferExponent_add_sum_lowColumns_le.md#frag-9cdf5724) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`IsWeakChainDatum.gaugeLe_restrictedChain_of_isFullMark`](../LocalDivisibility.lean/08-IsWeakChainDatum.gaugeLe_restrictedChain_of_isFullMark.md#frag-9cfc2fbe) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
-- [`exists_colengthDvd_gaugeLe_compositeLift`](../LocalDivisibility.lean/14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-a7e06bf3) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`IsMarked.mul_sum_heckeScalingExponent_le_loss`](../LocalDivisibility.lean/09-IsMarked.mul_sum_heckeScalingExponent_le_loss.md#frag-45e22aff) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`IsChainDatum.gaugeLe_compositeLift_of_isFullMark`](../LocalDivisibility.lean/13-IsChainDatum.gaugeLe_compositeLift_of_isFullMark.md#frag-b1f5d8ab) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`exists_colengthDvd_gaugeLe_compositeLift`](../LocalDivisibility.lean/14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-a7e06bf3) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`IsMarked.card_mul_transferExponent_add_sum_lowColumns_le`](../MarkedPrimes.lean/27-IsMarked.card_mul_transferExponent_add_sum_lowColumns_le.md#frag-9cdf5724) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`exists_isFullMark`](../MarkedPrimes.lean/13-exists_isFullMark.md#frag-51598e38) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`mul_collisionSum_le_loss`](07-mul_collisionSum_le_loss.md#frag-da5a983b)
 <!-- /frag:links -->

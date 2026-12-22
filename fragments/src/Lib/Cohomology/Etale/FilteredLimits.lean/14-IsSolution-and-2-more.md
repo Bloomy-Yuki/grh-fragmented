@@ -41,9 +41,9 @@ content_hash: b02898be535b
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`exists_isSolutionClosed`](15-exists_isSolutionClosed.md#frag-65a2289c)
 - [`IsSolutionClosed.map_dvd_iff`](16-IsSolutionClosed.map_dvd_iff.md#frag-02823945)
 - [`IsSolutionClosed.isTest`](17-IsSolutionClosed.isTest.md#frag-08253b6a)
-- [`exists_isSolutionClosed`](15-exists_isSolutionClosed.md#frag-65a2289c)
 - [`isCell_of_isSolutionClosed`](../../../PadicComparison/Descent/TestCovers.lean/20-isCell_of_isSolutionClosed.md#frag-9c7d918b) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`exists_natTrans_isTest_and_factors`](18-exists_natTrans_isTest_and_factors.md#frag-ebb2a0ba)
 - [`hasCoveringPoints_padic`](../../../PadicComparison/Descent/TestCovers.lean/21-hasCoveringPoints_padic.md#frag-ff8ee70a) · `src/Lib/PadicComparison/Descent/TestCovers.lean`

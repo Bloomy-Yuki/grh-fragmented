@@ -39,33 +39,33 @@ content_hash: 18c00289f289
 - [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`exists_finHeisenbergOp_vacElem_eq_of_coprime`](../NeighbourVacuum.lean/10-exists_finHeisenbergOp_vacElem_eq_of_coprime.md#frag-01b09767) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
-- [`isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRep`](../NeighbourVacuum.lean/15-isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRe.md#frag-0f53b8e0) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
-- [`mem_weightedTranslations`](../NeighbourLattice.lean/03-mem_weightedTranslations.md#frag-19b45947) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`awayLattice_le_weightedTranslations`](../NeighbourLattice.lean/44-awayLattice_le_weightedTranslations.md#frag-34476ac9) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`star_mem_weightedTranslations`](../NeighbourLattice.lean/05-star_mem_weightedTranslations.md#frag-3c23c4d8) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`exists_arrowProduct_eq_smul_finHeisenbergOp`](../GoodDatum.lean/12-exists_arrowProduct_eq_smul_finHeisenbergOp.md#frag-4644f871) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`conjTranspose_iFin_mulVec_mem`](../AdmissibleEvaluation.lean/21-conjTranspose_iFin_mulVec_mem.md#frag-6a1dd367) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`exists_sum_finHeisenbergOp_neighbourTranslation_eq`](../NeighbourVacuum.lean/14-exists_sum_finHeisenbergOp_neighbourTranslation_eq.md#frag-7849da83) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
 - [`conjTranspose_latticeLift_mulVec_mem`](../AdmissibleEvaluation.lean/19-conjTranspose_latticeLift_mulVec_mem.md#frag-8e078c35) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`IsAdmissibleEval`](../NeighbourVacuum.lean/04-IsAdmissibleEval.md#frag-939e59cf) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
-- [`exists_isAdmissibleCombination_evaluatedDatum`](../GoodDatum.lean/18-exists_isAdmissibleCombination_evaluatedDatum.md#frag-a03e1b1a) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`conjTranspose_mulVec_mem_weightedTranslations`](../NeighbourLattice.lean/04-conjTranspose_mulVec_mem_weightedTranslations.md#frag-e2561430) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`conjTranspose_iFin_mulVec_mem`](../AdmissibleEvaluation.lean/21-conjTranspose_iFin_mulVec_mem.md#frag-6a1dd367) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 - [`isAdmissibleEval_finEval`](../AdmissibleEvaluation.lean/24-isAdmissibleEval_finEval.md#frag-f1a1e662) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`isAdmissibleCombination_schrodingerOp_of_reduction`](37-isAdmissibleCombination_schrodingerOp_of_reduction.md#frag-1a8f234f)
-- [`isAdmissibleCombination_weil_of_mem_localLevel`](../GoodDatum.lean/11-isAdmissibleCombination_weil_of_mem_localLevel.md#frag-32a32182) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`finHeisenbergOp_generator_smul_pointDatumY`](../UnfoldingStages.lean/34-finHeisenbergOp_generator_smul_pointDatumY.md#frag-36326601) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`star_idem_smul_mem_translations`](36-star_idem_smul_mem_translations.md#frag-40143395)
+- [`exists_arrowProduct_eq_smul_finHeisenbergOp`](../GoodDatum.lean/12-exists_arrowProduct_eq_smul_finHeisenbergOp.md#frag-4644f871) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`exists_isAdmissibleCombination_evaluatedDatum`](../GoodDatum.lean/18-exists_isAdmissibleCombination_evaluatedDatum.md#frag-a03e1b1a) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`mem_weightedTranslations`](../NeighbourLattice.lean/03-mem_weightedTranslations.md#frag-19b45947) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`conjTranspose_mulVec_mem_weightedTranslations`](../NeighbourLattice.lean/04-conjTranspose_mulVec_mem_weightedTranslations.md#frag-e2561430) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`star_mem_weightedTranslations`](../NeighbourLattice.lean/05-star_mem_weightedTranslations.md#frag-3c23c4d8) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`awayLattice_le_weightedTranslations`](../NeighbourLattice.lean/44-awayLattice_le_weightedTranslations.md#frag-34476ac9) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`IsAdmissibleEval`](../NeighbourVacuum.lean/04-IsAdmissibleEval.md#frag-939e59cf) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`exists_finHeisenbergOp_vacElem_eq_of_coprime`](../NeighbourVacuum.lean/10-exists_finHeisenbergOp_vacElem_eq_of_coprime.md#frag-01b09767) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`exists_sum_finHeisenbergOp_neighbourTranslation_eq`](../NeighbourVacuum.lean/14-exists_sum_finHeisenbergOp_neighbourTranslation_eq.md#frag-7849da83) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRep`](../NeighbourVacuum.lean/15-isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRe.md#frag-2f2298ad) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`schrodingerOpAt_directDatum_mem_raises`](../../Divisibility/ValuationAtLevel.lean/05-schrodingerOpAt_directDatum_mem_raises.md#frag-ceb83925) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`smul_schrodingerOp_mem_standardData`](../../Kernels/ThetaLiftGauge.lean/16-smul_schrodingerOp_mem_standardData.md#frag-9b6c88a1) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`isAdmissibleCombination_vacuumDatum_of_sum_le`](../../Kernels/ThetaLiftGauge.lean/19-isAdmissibleCombination_vacuumDatum_of_sum_le.md#frag-41a21cd0) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`admissibleTranslations`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-752a5b11) · `src/New/UpperBound/Objects/Columns.lean`
-- [`isAdmissibleCombination_translatedPointDatumY`](../GoodDatum.lean/15-isAdmissibleCombination_translatedPointDatumY.md#frag-7586b0ac) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`star_idem_smul_mem_translations`](36-star_idem_smul_mem_translations.md#frag-40143395)
+- [`isAdmissibleCombination_schrodingerOp_of_reduction`](37-isAdmissibleCombination_schrodingerOp_of_reduction.md#frag-1a8f234f)
+- [`isAdmissibleCombination_schrodingerOp`](38-isAdmissibleCombination_schrodingerOp.md#frag-87e28291)
 - [`mulVec_mem_translations`](../GoodDatum.lean/09-mulVec_mem_translations.md#frag-7afd202f) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 - [`mem_translations_of_mem_stdLattice`](../GoodDatum.lean/10-mem_translations_of_mem_stdLattice.md#frag-8721d075) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`isAdmissibleCombination_schrodingerOp`](38-isAdmissibleCombination_schrodingerOp.md#frag-87e28291)
+- [`isAdmissibleCombination_weil_of_mem_localLevel`](../GoodDatum.lean/11-isAdmissibleCombination_weil_of_mem_localLevel.md#frag-32a32182) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 - [`isAdmissibleCombination_pointDatumY`](../GoodDatum.lean/14-isAdmissibleCombination_pointDatumY.md#frag-8ad37cfd) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`smul_schrodingerOp_mem_standardData`](../../Kernels/ThetaLiftGauge.lean/16-smul_schrodingerOp_mem_standardData.md#frag-9b6c88a1) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
-- [`schrodingerOpAt_directDatum_mem_raises`](../../Divisibility/ValuationAtLevel.lean/05-schrodingerOpAt_directDatum_mem_raises.md#frag-ceb83925) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`isAdmissibleCombination_translatedPointDatumY`](../GoodDatum.lean/15-isAdmissibleCombination_translatedPointDatumY.md#frag-7586b0ac) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 - [`exists_isAdmissibleCombination_gluedVacuum`](../GoodDatum.lean/19-exists_isAdmissibleCombination_gluedVacuum.md#frag-d5e8424e) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`finHeisenbergOp_generator_smul_pointDatumY`](../UnfoldingStages.lean/34-finHeisenbergOp_generator_smul_pointDatumY.md#frag-36326601) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-88f2c668"></a>

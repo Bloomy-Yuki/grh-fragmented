@@ -42,33 +42,33 @@ content_hash: acb5132f430e
 - [`QZChar.ker`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
-- [`mem_of_forall_abelianLift`](23-mem_of_forall_abelianLift.md#frag-33e09a75)
-- [`exists_hom_abelianLift_eq`](25-exists_hom_abelianLift_eq.md#frag-4c70abf6)
 - [`artinMap_map_adeleNorm`](../../../ClassField/Global/ArtinMap.lean/13-artinMap_map_adeleNorm.md#frag-7b8793e4) · `src/Lib/ClassField/Global/ArtinMap.lean`
-- [`denseRange_localArtin`](../../../ClassField/Local/ArtinMap.lean/20-denseRange_localArtin.md#frag-c2c6242b) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`artinMap_surjective`](../../../ClassField/Global/NormTheorems.lean/03-artinMap_surjective.md#frag-e091d257) · `src/Lib/ClassField/Global/NormTheorems.lean`
 - [`exists_nsmul_eq_zero_abelianLift_artinMap_eq_of_apply_principalIdele_eq_one`](../../../ClassField/Grunwald.lean/03-exists_nsmul_eq_zero_abelianLift_artinMap_eq_of_apply_princi.md#frag-e9cbc88f) · `src/Lib/ClassField/Grunwald.lean`
-- [`range_abelianLift_comp_artinAt`](../../../ClassField/Global/ArtinMap.lean/05-range_abelianLift_comp_artinAt.md#frag-5dc1fb16) · `src/Lib/ClassField/Global/ArtinMap.lean`
-- [`continuous_iff_forall_isOpen_ker_comp`](26-continuous_iff_forall_isOpen_ker_comp.md#frag-6a9f6e4a)
-- [`continuous_hom_locField_units`](../../../ClassField/Local/ArtinMap.lean/10-continuous_hom_locField_units.md#frag-735d5fc5) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`denseRange_localArtin`](../../../ClassField/Local/ArtinMap.lean/20-denseRange_localArtin.md#frag-c2c6242b) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`mem_of_forall_abelianLift`](23-mem_of_forall_abelianLift.md#frag-33e09a75)
+- [`exists_hom_abelianLift_eq`](25-exists_hom_abelianLift_eq.md#frag-4c70abf6)
 - [`abelianLift_artinAt_eq_one_of_mem_closure`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/19-abelianLift_artinAt_eq_one_of_mem_closure.md#frag-ad78d6ac) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`QZChar.apply_eq_zero_of_artinMap_eq_one`](../../../ClassField/Global/ExistenceTheorem.lean/27-QZChar.apply_eq_zero_of_artinMap_eq_one.md#frag-1db86d3d) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`abelianLift_artinMap_principalIdele_eq_one`](../../../ClassField/Global/ArtinReciprocity.lean/15-abelianLift_artinMap_principalIdele_eq_one-and-1-more.md#frag-23e79bf8) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
-- [`QZChar.exists_eq_cyclicClass_of_resH2_eq_zero`](../../../ClassField/GaloisCohomology/KummerCyclicClasses.lean/22-QZChar.exists_eq_cyclicClass_of_resH2_eq_zero.md#frag-24665466) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
-- [`QZChar.eventually_artinAt_eq_one`](../../../ClassField/Global/ArtinMap.lean/09-QZChar.eventually_artinAt_eq_one.md#frag-280dbd1c) · `src/Lib/ClassField/Global/ArtinMap.lean`
-- [`QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one`](../../../ClassField/Global/ExistenceTheorem.lean/32-QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one.md#frag-2bbedee1) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`range_abelianLift_comp_artinAt`](../../../ClassField/Global/ArtinMap.lean/05-range_abelianLift_comp_artinAt.md#frag-5dc1fb16) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`continuous_hom_locField_units`](../../../ClassField/Local/ArtinMap.lean/10-continuous_hom_locField_units.md#frag-735d5fc5) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`continuous_iff_forall_isOpen_ker_comp`](26-continuous_iff_forall_isOpen_ker_comp.md#frag-6a9f6e4a)
+- [`QZChar.exists_eq_cyclicClass_of_resH2_eq_zero`](../../../ClassField/GaloisCohomology/KummerCyclicClasses.lean/22-QZChar.exists_eq_cyclicClass_of_resH2_eq_zero.md#frag-642b77c3) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`QZChar.exists_corestrictH0_eq_of_cyclicClass_eq_zero`](../../../ClassField/GaloisCohomology/KummerCyclicClasses.lean/23-QZChar.exists_corestrictH0_eq_of_cyclicClass_eq_zero.md#frag-87c3be3a) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`QZChar.cyclicClass_spec`](../../../ClassField/GaloisCohomology/KummerCyclicClasses.lean/24-QZChar.cyclicClass_spec.md#frag-c89ec2f3) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`IsTotallyPositive.exists_resH2_cyclicClass_eq_zero`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/06-IsTotallyPositive.exists_resH2_cyclicClass_eq_zero.md#frag-5532eff2) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`isOfFinAddOrder_of_compactSpace`](19-isOfFinAddOrder_of_compactSpace.md#frag-5de20288)
+- [`exists_map_norm_eq_of_abelianLift_artinAt_eq_one`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/28-exists_map_norm_eq_of_abelianLift_artinAt_eq_one.md#frag-ec95b5f5) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`QZChar.eventually_artinAt_eq_one`](../../../ClassField/Global/ArtinMap.lean/09-QZChar.eventually_artinAt_eq_one.md#frag-280dbd1c) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`abelianLift_artinMap_eq_finprod`](../../../ClassField/Global/ArtinMap.lean/10-abelianLift_artinMap_eq_finprod.md#frag-fef6e36b) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`finite_mulSupport_abelianLift_artinAt`](../../../ClassField/Global/ArtinReciprocity.lean/09-finite_mulSupport_abelianLift_artinAt.md#frag-8d7338c7) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`resH2_ker_cyclicClass_eq_zero`](../../../ClassField/Global/ArtinReciprocity.lean/11-resH2_ker_cyclicClass_eq_zero.md#frag-864d26c4) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`artin_reciprocity`](../../../ClassField/Global/ArtinReciprocity.lean/14-artin_reciprocity.md#frag-ea25fec6) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`abelianLift_artinMap_principalIdele_eq_one`](../../../ClassField/Global/ArtinReciprocity.lean/15-abelianLift_artinMap_principalIdele_eq_one-and-1-more.md#frag-23e79bf8) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`QZChar.apply_eq_zero_of_artinMap_eq_one`](../../../ClassField/Global/ExistenceTheorem.lean/27-QZChar.apply_eq_zero_of_artinMap_eq_one.md#frag-1db86d3d) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one`](../../../ClassField/Global/ExistenceTheorem.lean/32-QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one.md#frag-2bbedee1) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`exists_comp_artinMap`](../../../ClassField/Global/ExistenceTheorem.lean/33-exists_comp_artinMap.md#frag-efd45445) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`exists_isClassOfInvariant`](../../../ClassField/Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-7144f842) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`QZChar.isOpen_stepKer`](../../../GaloisRep/Main/OddRank.lean/03-QZChar.isOpen_stepKer-and-1-more.md#frag-7bf0412b) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`resH2_ker_cyclicClass_eq_zero`](../../../ClassField/Global/ArtinReciprocity.lean/11-resH2_ker_cyclicClass_eq_zero.md#frag-864d26c4) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
-- [`QZChar.exists_corestrictH0_eq_of_cyclicClass_eq_zero`](../../../ClassField/GaloisCohomology/KummerCyclicClasses.lean/23-QZChar.exists_corestrictH0_eq_of_cyclicClass_eq_zero.md#frag-87c3be3a) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
-- [`finite_mulSupport_abelianLift_artinAt`](../../../ClassField/Global/ArtinReciprocity.lean/09-finite_mulSupport_abelianLift_artinAt.md#frag-8d7338c7) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
-- [`QZChar.cyclicClass_spec`](../../../ClassField/GaloisCohomology/KummerCyclicClasses.lean/24-QZChar.cyclicClass_spec.md#frag-c89ec2f3) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
-- [`artin_reciprocity`](../../../ClassField/Global/ArtinReciprocity.lean/14-artin_reciprocity.md#frag-ea25fec6) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
-- [`exists_map_norm_eq_of_abelianLift_artinAt_eq_one`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/28-exists_map_norm_eq_of_abelianLift_artinAt_eq_one.md#frag-ec95b5f5) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`exists_comp_artinMap`](../../../ClassField/Global/ExistenceTheorem.lean/33-exists_comp_artinMap.md#frag-efd45445) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`abelianLift_artinMap_eq_finprod`](../../../ClassField/Global/ArtinMap.lean/10-abelianLift_artinMap_eq_finprod.md#frag-fef6e36b) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`isOfFinAddOrder_of_compactSpace`](19-isOfFinAddOrder_of_compactSpace.md#frag-5de20288)
 <!-- /frag:links -->
 
 <a id="frag-f40847b9"></a>

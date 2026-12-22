@@ -57,8 +57,8 @@ content_hash: ac910a00908a
 - [`HeckeChar.atUniformizer`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-1b3859bd) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:**
-- [`hecke_transfer_of_pairing`](22-hecke_transfer_of_pairing.md#frag-5f0c4f68)
 - [`New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/31-New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum.md#frag-a7efe6e1) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`hecke_transfer_of_pairing`](22-hecke_transfer_of_pairing.md#frag-5f0c4f68)
 - [`lift_swap_heckePolyOp`](23-lift_swap_heckePolyOp.md#frag-e3d2c6dc)
 <!-- /frag:links -->
 

@@ -50,7 +50,7 @@ content_hash: 3dae37b0ff5f
 ## 1 · `DescentPair.charV_detFin_eq_prod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=439056a8cb49 noted=439056a8cb49 -->

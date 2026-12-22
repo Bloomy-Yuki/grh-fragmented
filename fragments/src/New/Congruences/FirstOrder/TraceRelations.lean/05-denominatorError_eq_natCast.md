@@ -43,15 +43,15 @@ content_hash: 3fcac464409c
 - [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b) · `src/New/UpperBound/Objects/LiftChains.lean`
 
 **Used by:**
-- [`New.Selmer.isNegligible_denominatorError`](../../FitTwistsExist.lean/10-New.Selmer.isNegligible_denominatorError.md#frag-5c961a3b) · `src/New/Congruences/FitTwistsExist.lean`
 - [`denominatorError_ne_top`](06-denominatorError_ne_top.md#frag-e6ebe138)
+- [`New.Selmer.isNegligible_denominatorError`](../../FitTwistsExist.lean/10-New.Selmer.isNegligible_denominatorError.md#frag-5c961a3b) · `src/New/Congruences/FitTwistsExist.lean`
 <!-- /frag:links -->
 
 <a id="frag-5aa30049"></a>
 ## 1 · `denominatorError_eq_natCast` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=819dfda226c1 noted=819dfda226c1 -->

@@ -40,17 +40,17 @@ content_hash: 4fdaa6dfadc7
 - [`valRingCp`](../AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`norm_coeff_one_le_one`, `norm_constantCoeff_le_one`](../../../CM/FormalGroup/IntegralParameter.lean/11-norm_constantCoeff_le_one-and-2-more.md#frag-0a232386) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
-- [`subst_mem`](../SeriesBounds.lean/18-subst_mem.md#frag-5676ba14) · `src/Lib/General/Algebra/SeriesBounds.lean`
-- [`IsSeriesGenerator.isClosed`](../../../CM/Integrality/LogTheta.lean/03-IsSeriesGenerator.isClosed.md#frag-6a74ca27) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`mem_range_seriesToCp_of_rescale_eq`](../../../CM/FormalGroup/IntegralParameter.lean/28-mem_range_seriesToCp_of_rescale_eq.md#frag-8475cbc0) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
-- [`exists_seriesToCp_eq_and_C_dvd_sub`](../../../../New/Derivatives/FormalGroup/Exponent.lean/06-exists_seriesToCp_eq_and_C_dvd_sub.md#frag-8fcd0551) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`exists_pow_eq_one_add_X`](../SeriesBounds.lean/16-exists_pow_eq_one_add_X.md#frag-92d48c34) · `src/Lib/General/Algebra/SeriesBounds.lean`
-- [`IsSeriesGenerator.norm_coeff_two_le_one`](../../../CM/Integrality/LogTheta.lean/05-IsSeriesGenerator.norm_coeff_two_le_one.md#frag-986fc551) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`smul_mem`](../../../CM/FormalGroup/IntegralParameter.lean/10-smul_mem.md#frag-a4e2ab5e) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`rescale_mem_range_seriesToCp`](../../../CM/FormalGroup/FormalParameter.lean/10-rescale_mem_range_seriesToCp.md#frag-a5c60edc) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
-- [`inv_smul_rescale_log_mem`](../SeriesBounds.lean/15-inv_smul_rescale_log_mem.md#frag-cf0513c9) · `src/Lib/General/Algebra/SeriesBounds.lean`
 - [`reducedOrder_aeval_translatedX_le`](../../../CM/FormalGroup/InseparableDegree.lean/20-reducedOrder_aeval_translatedX_le.md#frag-d189666c) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
+- [`smul_mem`](../../../CM/FormalGroup/IntegralParameter.lean/10-smul_mem.md#frag-a4e2ab5e) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`norm_constantCoeff_le_one`, `norm_coeff_one_le_one`](../../../CM/FormalGroup/IntegralParameter.lean/11-norm_constantCoeff_le_one-and-2-more.md#frag-57f899e6) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`mem_range_seriesToCp_of_rescale_eq`](../../../CM/FormalGroup/IntegralParameter.lean/28-mem_range_seriesToCp_of_rescale_eq.md#frag-8475cbc0) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`IsSeriesGenerator.isClosed`](../../../CM/Integrality/LogTheta.lean/03-IsSeriesGenerator.isClosed.md#frag-6a74ca27) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`IsSeriesGenerator.norm_coeff_two_le_one`](../../../CM/Integrality/LogTheta.lean/05-IsSeriesGenerator.norm_coeff_two_le_one.md#frag-986fc551) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`inv_smul_rescale_log_mem`](../SeriesBounds.lean/15-inv_smul_rescale_log_mem.md#frag-cf0513c9) · `src/Lib/General/Algebra/SeriesBounds.lean`
+- [`exists_pow_eq_one_add_X`](../SeriesBounds.lean/16-exists_pow_eq_one_add_X.md#frag-92d48c34) · `src/Lib/General/Algebra/SeriesBounds.lean`
+- [`subst_mem`](../SeriesBounds.lean/18-subst_mem.md#frag-5676ba14) · `src/Lib/General/Algebra/SeriesBounds.lean`
+- [`exists_seriesToCp_eq_and_C_dvd_sub`](../../../../New/Derivatives/FormalGroup/Exponent.lean/06-exists_seriesToCp_eq_and_C_dvd_sub.md#frag-8fcd0551) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 <!-- /frag:links -->
 
 <a id="frag-36093e89"></a>

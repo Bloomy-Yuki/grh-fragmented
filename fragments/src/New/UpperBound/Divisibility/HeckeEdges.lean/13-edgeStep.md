@@ -45,20 +45,20 @@ content_hash: 9b2aac651def
 - [`blockScaling`](07-blockScaling.md#frag-6481b863)
 
 **Used by:**
-- [`eq_of_origin_eq_of_mem_parahoric`](25-eq_of_origin_eq_of_mem_parahoric.md#frag-2055b69b)
-- [`HeckeEdges`](19-HeckeEdges.md#frag-287c7fd4)
-- [`embFin_rationalPart`](22-embFin_rationalPart.md#frag-933a6b36)
-- [`heckeSplit_apply_rep`](26-heckeSplit_apply_rep.md#frag-a33c8026)
-- [`nonempty_heckeEdges`](21-nonempty_heckeEdges.md#frag-a69b4a9b)
 - [`edgeStep_mem_basicDoubleCoset`](15-edgeStep_mem_basicDoubleCoset.md#frag-a8787937)
 - [`edgeStep_inv_mul_mem_localIntGL_iff`](16-edgeStep_inv_mul_mem_localIntGL_iff.md#frag-ebb9c51e)
+- [`HeckeEdges`](19-HeckeEdges.md#frag-287c7fd4)
+- [`nonempty_heckeEdges`](21-nonempty_heckeEdges.md#frag-a69b4a9b)
+- [`embFin_rationalPart`](22-embFin_rationalPart.md#frag-933a6b36)
+- [`eq_of_origin_eq_of_mem_parahoric`](25-eq_of_origin_eq_of_mem_parahoric.md#frag-2055b69b)
+- [`heckeSplit_apply_rep`](26-heckeSplit_apply_rep.md#frag-a33c8026)
 <!-- /frag:links -->
 
 <a id="frag-f27a749a"></a>
 ## 1 · `edgeStep` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1d1bd3a49a7a noted=1d1bd3a49a7a -->

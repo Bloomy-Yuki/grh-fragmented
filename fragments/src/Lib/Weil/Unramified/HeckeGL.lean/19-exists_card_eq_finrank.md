@@ -46,7 +46,7 @@ content_hash: 9941e8c3aea7
 ## 1 · `exists_card_eq_finrank` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c97b2ed5d358 noted=c97b2ed5d358 -->

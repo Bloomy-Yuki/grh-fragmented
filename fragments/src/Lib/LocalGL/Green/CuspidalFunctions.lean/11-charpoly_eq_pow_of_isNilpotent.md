@@ -39,9 +39,9 @@ content_hash: 6c0efa36184a
 - [`charpoly_dvd_charpoly_aeval_comp`](../../../General/LinearAlgebra/MatrixPolynomials.lean/10-charpoly_dvd_charpoly_aeval_comp.md#frag-47bade6c) · `src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`
 
 **Used by:**
+- [`Hall.IsCuspidal.exists_charpoly_eq_pow`](12-Hall.IsCuspidal.exists_charpoly_eq_pow.md#frag-b890c2ce)
 - [`moebius_and_greenCuspidal_lsmul`](16-moebius_and_greenCuspidal_lsmul.md#frag-05202b4f)
 - [`aroots_charpoly_mulLeft`](../TauFunctions.lean/24-aroots_charpoly_mulLeft.md#frag-23823522) · `src/Lib/LocalGL/Green/TauFunctions.lean`
-- [`Hall.IsCuspidal.exists_charpoly_eq_pow`](12-Hall.IsCuspidal.exists_charpoly_eq_pow.md#frag-b890c2ce)
 <!-- /frag:links -->
 
 <a id="frag-92c26933"></a>

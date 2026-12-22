@@ -30,7 +30,7 @@
 | 18 | [`IsFrameSet.encard_le`](18-IsFrameSet.encard_le.md) | theorem | 552–604 | — | — | ⬜ | *not described yet* |
 | 19 | [`encard_setOf_isNearTermAt_and_le_termLattice_le`](19-encard_setOf_isNearTermAt_and_le_termLattice_le.md) | theorem | 607–643 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FrameParts.lean](../FrameParts.lean/README.md)
+**Uses files:** [`src/New/Spanning/RemainingTerms/FrameParts.lean`](../FrameParts.lean/README.md)
 
-**Used by files:** [LatticesOfCorank.lean](../LatticesOfCorank.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`](../LatticesOfCorank.lean/README.md)
 <!-- /frag:index -->

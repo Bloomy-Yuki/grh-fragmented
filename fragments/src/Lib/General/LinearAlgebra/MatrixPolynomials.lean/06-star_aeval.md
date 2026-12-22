@@ -38,16 +38,16 @@ content_hash: 77aa8428737c
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_isTwistedRoot_of_charpoly_eq`](../../../GaloisRep/Hilbert90/UnitaryGroups.lean/11-exists_isTwistedRoot_of_charpoly_eq.md#frag-188ef24c) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
-- [`New.U.conjTranspose_aeval`](../../../GaloisRep/BaseChange/GlobalRoot.lean/14-New.U.conjTranspose_aeval.md#frag-695cfa78) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 - [`gram_aeval_eq_map_mul_aeval`](../../../Adelic/TraceFormula/ChangingSigns.lean/14-gram_aeval_eq_map_mul_aeval.md#frag-c80d2923) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
+- [`New.U.conjTranspose_aeval`](../../../GaloisRep/BaseChange/GlobalRoot.lean/14-New.U.conjTranspose_aeval.md#frag-695cfa78) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`exists_isTwistedRoot_of_charpoly_eq`](../../../GaloisRep/Hilbert90/UnitaryGroups.lean/11-exists_isTwistedRoot_of_charpoly_eq.md#frag-188ef24c) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
 <!-- /frag:links -->
 
 <a id="frag-c6025b4c"></a>
 ## 1 · `star_aeval` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4fa97f243162 noted=4fa97f243162 -->

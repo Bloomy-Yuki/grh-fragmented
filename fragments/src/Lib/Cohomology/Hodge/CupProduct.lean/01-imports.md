@@ -38,15 +38,14 @@ content_hash: 2d8e3b4bd12d
 **Depends on:**
 - [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`CoeffAction`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-faee7206) · `src/Lib/Cohomology/Etale/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Cohomology/Etale/BijectiveComparisons.lean`](../../Etale/BijectiveComparisons.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-d179334d"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=11303d02a9e0 noted=11303d02a9e0 -->
@@ -57,10 +56,7 @@ import Lib.Cohomology.Etale.BijectiveComparisons
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-557edc23"></a>

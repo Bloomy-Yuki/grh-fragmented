@@ -45,28 +45,28 @@ content_hash: 229ed7a161b9
 
 **Used by:**
 - [`Lift.Chart.IsChartOf.dvd_extendToBPlus`](../../Crystalline/FixedRatios.lean/05-Lift.Chart.IsChartOf.dvd_extendToBPlus.md#frag-263f5faa) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
-- [`tau_dvd_of_forall_crysForms`](../FrameTheorem.lean/23-tau_dvd_of_forall_crysForms.md#frag-3414b93d) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`theta_zTau_dvd_pow_mul_thetaPhiInv`](../../../../New/Congruences/Lifting/ExponentLattices.lean/06-theta_zTau_dvd_pow_mul_thetaPhiInv.md#frag-37fb0909) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`exists_derivative_dvd_p_pow`](../KummerChartDeRham.lean/06-exists_derivative_dvd_p_pow.md#frag-48c69eab) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
-- [`exists_frobE_dvd_sub_of_dvd`](46-exists_frobE_dvd_sub_of_dvd.md#frag-57123598)
+- [`thetaPhiInv_succ`](41-thetaPhiInv_succ.md#frag-fa9be64e)
+- [`thetaPhiInv_smul`](43-thetaPhiInv_smul.md#frag-e34f26ef)
 - [`frobE_dvd_iff`](44-frobE_dvd_iff.md#frag-5b205c5f)
+- [`eq_zero_of_forall_thetaPhiInv_eq_zero`](45-eq_zero_of_forall_thetaPhiInv_eq_zero.md#frag-8d7c0b1b)
+- [`exists_frobE_dvd_sub_of_dvd`](46-exists_frobE_dvd_sub_of_dvd.md#frag-619dc8d2)
 - [`thetaPhiInvS`](47-thetaPhiInvS.md#frag-69f5dc1a)
 - [`mem_of_fixed_thetaPhiInvS`](48-mem_of_fixed_thetaPhiInvS.md#frag-6c5e2dbe)
-- [`not_dvd_det_of_frobenius`](../PeriodMatrixFrame.lean/07-not_dvd_det_of_frobenius.md#frag-7203507b) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
-- [`eq_zero_of_forall_thetaPhiInv_eq_zero`](45-eq_zero_of_forall_thetaPhiInv_eq_zero.md#frag-8d7c0b1b)
-- [`isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt`](../../../../New/Congruences/Lifting/ExponentLattices.lean/10-isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt.md#frag-a3fe2aac) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`tau_dvd_of_forall_crysForms`](../FrameTheorem.lean/23-tau_dvd_of_forall_crysForms.md#frag-3414b93d) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`exists_derivative_dvd_p_pow`](../KummerChartDeRham.lean/06-exists_derivative_dvd_p_pow.md#frag-48c69eab) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`KummerChart.thetaPhiInv_phi_pow`](../KummerChartExistence.lean/12-KummerChart.thetaPhiInv_phi_pow.md#frag-b37b3564) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`not_dvd_det_of_frobenius`](../PeriodMatrixFrame.lean/07-not_dvd_det_of_frobenius.md#frag-7203507b) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
+- [`theta_zTau_dvd_pow_mul_thetaPhiInv`](../../../../New/Congruences/Lifting/ExponentLattices.lean/06-theta_zTau_dvd_pow_mul_thetaPhiInv.md#frag-4272bc70) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`exists_isDepthStep`](../../../../New/Congruences/Lifting/ExponentLattices.lean/08-exists_isDepthStep.md#frag-d9c8b1ee) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`thetaPhiInv_smul`](43-thetaPhiInv_smul.md#frag-e34f26ef)
+- [`isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt`](../../../../New/Congruences/Lifting/ExponentLattices.lean/10-isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt.md#frag-a3fe2aac) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`exists_frobE_dvd_smul_sum_sub_sum`](../../../../New/Congruences/Lifting/ExponentLattices.lean/12-exists_frobE_dvd_smul_sum_sub_sum.md#frag-f5417e84) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`thetaPhiInv_succ`](41-thetaPhiInv_succ.md#frag-fa9be64e)
 <!-- /frag:links -->
 
 <a id="frag-e3a6c901"></a>
 ## 1 · `thetaPhiInv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b6754ddb9214 noted=b6754ddb9214 -->

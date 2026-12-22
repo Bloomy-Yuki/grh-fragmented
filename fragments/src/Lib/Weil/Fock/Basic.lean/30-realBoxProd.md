@@ -42,22 +42,22 @@ content_hash: d7ce5548748e
 
 **Used by:**
 - [`realBoxProd_realHeisenbergOp_vacVector`](../../../SiegelWeil/Tower/TestVector.lean/14-realBoxProd_realHeisenbergOp_vacVector.md#frag-1fd80c29) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
-- [`realPairWeil_exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/21-realPairWeil_exchangeSection.md#frag-29dc693e) · `src/New/Determinant/Exchange/RealVectors.lean`
-- [`integral_thetaOnRealData_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/13-integral_thetaOnRealData_eq_zero.md#frag-4d22b69d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_isSchwartzVector_exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/17-exists_isSchwartzVector_exchangeSection.md#frag-53ce74ec) · `src/New/Determinant/Exchange/RealVectors.lean`
-- [`isSchwartzVector_realBoxProd`](../../../../New/Determinant/Exchange/RealVectors.lean/05-isSchwartzVector_realBoxProd.md#frag-57d9d31b) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`slice_polyVector_apply`](../../../SiegelWeil/Tower/TestVector.lean/15-slice_polyVector_apply.md#frag-b77cfe1f) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`boxProd_integrated`](../../Construction/ProductsAndTransport.lean/08-boxProd_integrated.md#frag-6826db5c) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
-- [`exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/15-exchangeSection.md#frag-76123cd3) · `src/New/Determinant/Exchange/RealVectors.lean`
 - [`realBoxProd_polyVector`](40-realBoxProd_polyVector.md#frag-94aa369a)
 - [`thetaOnRealData_boxProd_eq_mul`](../../../../New/Determinant/Exchange/LargeTriple.lean/10-thetaOnRealData_boxProd_eq_mul.md#frag-95944ad3) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`slice_polyVector_apply`](../../../SiegelWeil/Tower/TestVector.lean/15-slice_polyVector_apply.md#frag-b77cfe1f) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`isSchwartzVector_realBoxProd`](../../../../New/Determinant/Exchange/RealVectors.lean/05-isSchwartzVector_realBoxProd.md#frag-c6614347) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/15-exchangeSection.md#frag-76123cd3) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`exists_isSchwartzVector_exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/17-exists_isSchwartzVector_exchangeSection.md#frag-53ce74ec) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`realPairWeil_exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/21-realPairWeil_exchangeSection.md#frag-29dc693e) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`integral_thetaOnRealData_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/13-integral_thetaOnRealData_eq_zero.md#frag-4d22b69d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-3e8ce089"></a>
 ## 1 · `realBoxProd` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=05e5e02bb7de noted=05e5e02bb7de -->

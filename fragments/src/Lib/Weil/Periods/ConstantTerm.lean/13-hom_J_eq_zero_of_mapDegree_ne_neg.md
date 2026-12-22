@@ -47,8 +47,8 @@ content_hash: dec682742047
 - [`gradedGram_apply_eq_zero`](12-gradedGram_apply_eq_zero.md#frag-f4e8dc5d)
 
 **Used by:**
-- [`J_inv_mul_k_mul_eq_diagonal`](15-J_inv_mul_k_mul_eq_diagonal.md#frag-4d9d3641)
 - [`exists_splitting_k_eq_inclMatrix`](14-exists_splitting_k_eq_inclMatrix.md#frag-d12e77eb)
+- [`J_inv_mul_k_mul_eq_diagonal`](15-J_inv_mul_k_mul_eq_diagonal.md#frag-4d9d3641)
 <!-- /frag:links -->
 
 <a id="frag-51ded185"></a>

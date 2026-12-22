@@ -26,7 +26,7 @@
 | 14 | [Short theorems: `fixedFieldOf_fixingSubgroup`, `eq_fixingSubgroup_of_isProGalois`, `fixingSubgroup_fixedFieldOf`, `finrank_fixedFieldOf`](14-fixedFieldOf_fixingSubgroup-and-3-more.md) | theorems | 256–291 | — | — | ⬜ | *not described yet* |
 | 15 | [Short definitions: `finiteDimensional_fixedFieldOf`, `instance [NumberField K] : NumberField (fixedFieldOf U)`](15-finiteDimensional_fixedFieldOf-and-1-more.md) | definitions | 294–304 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ContinuousCocycles.lean](../../GaloisCohomology/ContinuousCocycles.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`](../../GaloisCohomology/ContinuousCocycles.lean/README.md)
 
-**Used by files:** [DecompositionCyclotomic.lean](../DecompositionCyclotomic.lean/README.md) · [ValuationSubrings.lean](../ValuationSubrings.lean/README.md) · [AxTheorem.lean](../../../PadicHodge/PeriodRings/AxTheorem.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/Places/DecompositionCyclotomic.lean`](../DecompositionCyclotomic.lean/README.md) · [`src/Lib/ClassField/Places/ValuationSubrings.lean`](../ValuationSubrings.lean/README.md) · [`src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`](../../../PadicHodge/PeriodRings/AxTheorem.lean/README.md)
 <!-- /frag:index -->

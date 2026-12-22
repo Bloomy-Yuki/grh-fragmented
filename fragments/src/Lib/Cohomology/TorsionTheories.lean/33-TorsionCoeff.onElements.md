@@ -50,18 +50,18 @@ content_hash: 5ef4277008cc
 - [`cupClass`](../ProjectiveLine/ChernClass.lean/58-cupClass-and-2-more.md#frag-06e68764) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`map_etaAt_onElements`](../ProjectiveLine/ChernClass.lean/61-map_etaAt_onElements.md#frag-0ddfee67) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst`](../ProjectiveLine/ConstantLineFormula.lean/06-comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst.md#frag-5b03c5c1) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`onElements`](../../PadicComparison/Duality/LineIntegration.lean/14-onElements.md#frag-a0734e6d) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`lineBasis_naturality`](../../PadicComparison/Duality/LineIntegration.lean/12-lineBasis_naturality.md#frag-a39bec0f) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`map_foldr_etaAt`](../../PadicComparison/Duality/LineIntegration.lean/11-map_foldr_etaAt.md#frag-ae993cc0) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`TorsionCoeff.sliceEquiv_mulClass`](../ProjectiveLine/TiltedLineFormula.lean/17-TorsionCoeff.sliceEquiv_mulClass.md#frag-b94a34c9) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`Theory.onElements`](34-Theory.onElements.md#frag-e8a6de4e)
+- [`map_foldr_etaAt`](../../PadicComparison/Duality/LineIntegration.lean/11-map_foldr_etaAt.md#frag-ae993cc0) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`lineBasis_naturality`](../../PadicComparison/Duality/LineIntegration.lean/12-lineBasis_naturality.md#frag-a39bec0f) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`onElements`](../../PadicComparison/Duality/LineIntegration.lean/14-onElements.md#frag-a0734e6d) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-f4f6080a"></a>
 ## 1 · `TorsionCoeff.onElements` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd56691a85a7 noted=fd56691a85a7 -->

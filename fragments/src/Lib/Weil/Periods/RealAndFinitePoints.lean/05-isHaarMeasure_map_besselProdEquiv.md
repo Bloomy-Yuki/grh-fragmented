@@ -43,15 +43,15 @@ content_hash: 19c7766f542c
 - [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
-- [`exists_integral_eq_mul_integral_besselReal`](07-exists_integral_eq_mul_integral_besselReal.md#frag-7fa6db5e)
 - [`isMulRightInvariant_haar_besselReal_besselFin`](06-isMulRightInvariant_haar_besselReal_besselFin.md#frag-b82b9f26)
+- [`exists_integral_eq_mul_integral_besselReal`](07-exists_integral_eq_mul_integral_besselReal.md#frag-7fa6db5e)
 <!-- /frag:links -->
 
 <a id="frag-89f86a02"></a>
 ## 1 · `isHaarMeasure_map_besselProdEquiv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8a5afc1d2d54 noted=8a5afc1d2d54 -->

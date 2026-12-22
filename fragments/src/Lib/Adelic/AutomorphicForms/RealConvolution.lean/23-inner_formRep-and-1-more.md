@@ -42,19 +42,19 @@ content_hash: 765f0fbd842d
 - [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
 **Used by:**
+- [`trace_eq_of_isCuspidalAt`](../../TraceFormula/CuspidalComparison.lean/04-trace_eq_of_isCuspidalAt.md#frag-46bca3af) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
+- [`exists_petersson_eq_diagonalPeriodForm`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/09-exists_petersson_eq_diagonalPeriodForm.md#frag-a37f9fd2) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`exists_inner_triangleTransposedLift_eq`](../../../../New/Determinant/Chain/ChainNorms.lean/14-exists_inner_triangleTransposedLift_eq.md#frag-7fb7bd91) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`mem_triangleBase_of_inner_eq_inner_triangleFirstLift`](../../../../New/Determinant/Chain/TriangleLifts.lean/24-mem_triangleBase_of_inner_eq_inner_triangleFirstLift.md#frag-4c3da045) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`exists_heckeAlgebra_inner_eq_inner_translate`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/03-exists_heckeAlgebra_inner_eq_inner_translate.md#frag-702ca601) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`iSup_eigenPart_eq_top`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/34-iSup_eigenPart_eq_top.md#frag-57eb89d6) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 - [`inner_levelRepresentation`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/06-levelRepresentation_apply-and-1-more.md#frag-313a6288) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
 - [`isSpread_goodPoincare`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/21-isSpread_goodPoincare.md#frag-3408dff8) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`trace_eq_of_isCuspidalAt`](../../TraceFormula/CuspidalComparison.lean/04-trace_eq_of_isCuspidalAt.md#frag-46bca3af) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
-- [`mem_triangleBase_of_inner_eq_inner_triangleFirstLift`](../../../../New/Determinant/Chain/TriangleLifts.lean/24-mem_triangleBase_of_inner_eq_inner_triangleFirstLift.md#frag-4c3da045) · `src/New/Determinant/Chain/TriangleLifts.lean`
-- [`iSup_eigenPart_eq_top`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/34-iSup_eigenPart_eq_top.md#frag-57eb89d6) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
-- [`exists_heckeAlgebra_inner_eq_inner_translate`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/03-exists_heckeAlgebra_inner_eq_inner_translate.md#frag-702ca601) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
-- [`exists_inner_triangleTransposedLift_eq`](../../../../New/Determinant/Chain/ChainNorms.lean/14-exists_inner_triangleTransposedLift_eq.md#frag-7fb7bd91) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`exists_petersson_eq_diagonalPeriodForm`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/09-exists_petersson_eq_diagonalPeriodForm.md#frag-a37f9fd2) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`New.Exchange.poincare_period_translatedCoeff_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/11-New.Exchange.poincare_period_translatedCoeff_eq_zero.md#frag-0ba23b37) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`petersson_realConv_comm`](24-petersson_realConv_comm.md#frag-1f61bffb)
-- [`inner_formLift_adjoint`](../../../Weil/Lift.lean/33-inner_formLift_adjoint.md#frag-448870f7) · `src/Lib/Weil/Lift.lean`
-- [`realConv_eq_zero_of_lift_eq_zero`](../../../SiegelWeil/RallisInner/SharpData.lean/12-realConv_eq_zero_of_lift_eq_zero.md#frag-7171c42d) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`IsForm.petersson_realConv_realConv`](28-IsForm.petersson_realConv_realConv.md#frag-74211e7c)
+- [`realConv_eq_zero_of_lift_eq_zero`](../../../SiegelWeil/RallisInner/SharpData.lean/12-realConv_eq_zero_of_lift_eq_zero.md#frag-7171c42d) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`inner_formLift_adjoint`](../../../Weil/Lift.lean/33-inner_formLift_adjoint.md#frag-448870f7) · `src/Lib/Weil/Lift.lean`
+- [`New.Exchange.poincare_period_translatedCoeff_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/11-New.Exchange.poincare_period_translatedCoeff_eq_zero.md#frag-0ba23b37) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTransposedLift`](../../../../New/Determinant/Chain/TriangleLifts.lean/11-Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTrans.md#frag-e2789735) · `src/New/Determinant/Chain/TriangleLifts.lean`
 <!-- /frag:links -->
 

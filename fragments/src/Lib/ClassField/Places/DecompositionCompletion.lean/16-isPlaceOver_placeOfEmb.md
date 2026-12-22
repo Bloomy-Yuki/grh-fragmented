@@ -44,16 +44,16 @@ content_hash: af290a3f2efa
 
 **Used by:**
 - [`IsPlaceOver.exists_isCompletionEmb`](20-IsPlaceOver.exists_isCompletionEmb.md#frag-6972bc06)
-- [`JumpsRelAt.congr`](../../../PadicHodge/Characters.lean/43-JumpsRelAt.congr.md#frag-b689bb67) · `src/Lib/PadicHodge/Characters.lean`
-- [`New.GaloisRep.exists_place_apart`](../../../GaloisRep/Main/SplitCase.lean/03-New.GaloisRep.exists_place_apart.md#frag-f7495539) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 - [`New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding`](../../../GaloisRep/Main/SeedRepresentation.lean/08-New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding.md#frag-fa8b1c2e) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.exists_place_apart`](../../../GaloisRep/Main/SplitCase.lean/03-New.GaloisRep.exists_place_apart.md#frag-f7495539) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`JumpsRelAt.congr`](../../../PadicHodge/Characters.lean/43-JumpsRelAt.congr.md#frag-b689bb67) · `src/Lib/PadicHodge/Characters.lean`
 <!-- /frag:links -->
 
 <a id="frag-fb245ffa"></a>
 ## 1 · `isPlaceOver_placeOfEmb` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c591cb37d950 noted=c591cb37d950 -->

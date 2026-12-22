@@ -52,7 +52,7 @@ content_hash: f6bca2d4400c
 ## 1 · `z_dvd_of_dvd_E_pow_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=916bd39d21f8 noted=916bd39d21f8 -->

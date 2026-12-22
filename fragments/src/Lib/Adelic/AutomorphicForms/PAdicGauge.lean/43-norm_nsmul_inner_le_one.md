@@ -44,19 +44,20 @@ content_hash: 45136530e1d5
 - [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51)
 - [`integralForms`](42-integralForms.md#frag-0f8b24eb)
 - [`LevelForm.inner_eq_stdClassSum`](32-LevelForm.inner_eq_stdClassSum.md#frag-1e08835b)
+- [`smul_classSum_mem`](../../Hecke/ClassSums.lean/41-smul_classSum_mem.md#frag-e46569f9) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`embValRing`](07-GaugeLe-and-1-more.md#frag-6126151a)
 - [`_root_.New.gramForm_mem_embValRing`](41-_root_.New.gramForm_mem_embValRing.md#frag-9c8aec82)
 
 **Used by:**
-- [`targetLattice`](../../../../New/Reduction/IntegralTargetForms.lean/03-targetLattice.md#frag-441a5056) · `src/New/Reduction/IntegralTargetForms.lean`
 - [`integralAlgebraicPart_mem_integralAway`](../../../../New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean/09-integralAlgebraicPart_mem_integralAway.md#frag-c66bf193) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`targetLattice`](../../../../New/Reduction/IntegralTargetForms.lean/03-targetLattice.md#frag-441a5056) · `src/New/Reduction/IntegralTargetForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-cd6b8910"></a>
 ## 1 · `norm_nsmul_inner_le_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5e31bc987aa8 noted=5e31bc987aa8 -->
@@ -76,7 +77,7 @@ lemma norm_nsmul_inner_le_one {A : ℕ}
 
 end Sizes
 ```
-<sub>`frag:cd6b8910` · L813–826 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`classAut`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`integralForms`](42-integralForms.md#frag-0f8b24eb), [`LevelForm.inner_eq_stdClassSum`](32-LevelForm.inner_eq_stdClassSum.md#frag-1e08835b), [`embValRing`](07-GaugeLe-and-1-more.md#frag-6126151a) +1 more</sub>
+<sub>`frag:cd6b8910` · L813–826 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`classAut`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`integralForms`](42-integralForms.md#frag-0f8b24eb), [`LevelForm.inner_eq_stdClassSum`](32-LevelForm.inner_eq_stdClassSum.md#frag-1e08835b), [`smul_classSum_mem`](../../Hecke/ClassSums.lean/41-smul_classSum_mem.md#frag-e46569f9) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

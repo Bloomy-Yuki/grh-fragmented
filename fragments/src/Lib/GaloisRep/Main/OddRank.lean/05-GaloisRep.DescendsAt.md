@@ -49,15 +49,15 @@ content_hash: 227aac089dfe
 
 **Used by:**
 - [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-145e1124) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`IsWeakBaseChange.descendsAt`](10-IsWeakBaseChange.descendsAt.md#frag-3c4acab1)
 - [`New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one`](../../LocalGlobal/LabelCompatibility.lean/14-New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one.md#frag-f82f84b6) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`IsWeakBaseChange.descendsAt`](10-IsWeakBaseChange.descendsAt.md#frag-3c4acab1)
 <!-- /frag:links -->
 
 <a id="frag-c48bbef0"></a>
 ## 1 · `GaloisRep.DescendsAt` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5a6eb6a45b0b noted=5a6eb6a45b0b -->

@@ -40,8 +40,8 @@ content_hash: e49a0c6ac2e1
 - [`integral_integral_skew_product`](09-integral_integral_skew_product.md#frag-073d5259)
 
 **Used by:**
-- [`integral_mul_conj_kTypeChar`](../../../DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean/02-integral_mul_conj_kTypeChar.md#frag-090978a2) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`integrable_convolve`](../../../DiscreteSeries/Bessel/SchurBound.lean/08-integrable_convolve.md#frag-602e94bd) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`integral_mul_conj_kTypeChar`](../../../DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean/02-integral_mul_conj_kTypeChar.md#frag-090978a2) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`exists_kType_multiplicity`](../../../DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean/07-exists_kType_multiplicity.md#frag-7288139f) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`exists_integration_by_parts`](../../../DiscreteSeries/Rigidity/KernelFixes.lean/10-exists_integration_by_parts.md#frag-8bacd641) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`re_integratedRep_dsKernel_pos`](../../../DiscreteSeries/Rigidity/KernelFixes.lean/14-re_integratedRep_dsKernel_pos.md#frag-f163ee5c) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
@@ -51,7 +51,7 @@ content_hash: e49a0c6ac2e1
 ## 1 · `integral_skew_product` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5eff36cc1611 noted=5eff36cc1611 -->

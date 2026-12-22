@@ -42,12 +42,12 @@ content_hash: 939fc7dcb091
 - [`levelSpace_smoothFormRep_apply`](02-levelSpace_smoothFormRep_apply.md#frag-8cf4e512)
 
 **Used by:**
-- [`range_sourceFormOfValues`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/35-range_sourceFormOfValues.md#frag-3c4e216f) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 - [`evalClassReps_injective`](05-evalClassReps_apply-and-1-more.md#frag-4ed43a00)
+- [`freeLevelEquiv`](19-freeLevelEquiv.md#frag-88a998f3)
 - [`LevelForm.eq_zero_of_innerAt_self`](../PAdicGauge.lean/29-LevelForm.eq_zero_of_innerAt_self.md#frag-56be9ae0) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`_root_.New.LevelPlaces.LevelForm.normSqAt_pos`](../../../../New/OneLift/LiftVolumeHeight.lean/05-_root_.New.LevelPlaces.LevelForm.normSqAt_pos.md#frag-7b6cf043) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`freeLevelEquiv`](19-freeLevelEquiv.md#frag-88a998f3)
 - [`_root_.New.DescentPair.exists_smul_mem_integralForms_maximal`](../../../../New/OneLift/LiftVolumeHeight.lean/06-_root_.New.DescentPair.exists_smul_mem_integralForms_maximal.md#frag-9b7cf8af) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`range_sourceFormOfValues`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/35-range_sourceFormOfValues.md#frag-3c4e216f) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 - [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 939fc7dcb091
 ## 1 · `levelSpace_ext_doubleCosets` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=642a34339cf0 noted=642a34339cf0 -->

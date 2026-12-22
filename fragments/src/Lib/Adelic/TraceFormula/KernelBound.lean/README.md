@@ -27,7 +27,7 @@
 | 15 | [`integrable_majorant`](15-integrable_majorant.md) | lemma | 306–327 | — | — | ⬜ | *not described yet* |
 | 16 | [`exists_tsum_majorant_le`](16-exists_tsum_majorant_le.md) | theorem | 330–381 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [RealConvolution.lean](../../AutomorphicForms/RealConvolution.lean/README.md) · [Stretch.lean](../Stretch.lean/README.md) · [TestFunction.lean](../TestFunction.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`](../../AutomorphicForms/RealConvolution.lean/README.md) · [`src/Lib/Adelic/TraceFormula/Stretch.lean`](../Stretch.lean/README.md) · [`src/Lib/Adelic/TraceFormula/TestFunction.lean`](../TestFunction.lean/README.md)
 
-**Used by files:** [Convergence.lean](../Convergence.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/Convergence.lean`](../Convergence.lean/README.md)
 <!-- /frag:index -->

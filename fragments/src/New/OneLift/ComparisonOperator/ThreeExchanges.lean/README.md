@@ -46,7 +46,7 @@
 | 34 | [`mul_choiceFn_mem_rapidOfLevel`](34-mul_choiceFn_mem_rapidOfLevel.md) | lemma | 1059–1072 | — | — | ⬜ | *not described yet* |
 | 35 | [`isAdelicHol_choiceFn`](35-isAdelicHol_choiceFn.md) | lemma | 1075–1090 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Reproduction.lean](../../../../Lib/SiegelWeil/Reproduction.lean/README.md) · [ExplicitMatching.lean](../../../Determinant/Exchange/ExplicitMatching.lean/README.md) · [FirstFactors.lean](../FirstFactors.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/Reproduction.lean`](../../../../Lib/SiegelWeil/Reproduction.lean/README.md) · [`src/New/Determinant/Exchange/ExplicitMatching.lean`](../../../Determinant/Exchange/ExplicitMatching.lean/README.md) · [`src/New/OneLift/ComparisonOperator/FirstFactors.lean`](../FirstFactors.lean/README.md)
 
-**Used by files:** [ClassSums.lean](../../../Congruences/Selmer/ClassSums.lean/README.md) · [ProductsSpan.lean](../ProductsSpan.lean/README.md) · [TwistedValueHeights.lean](../../HeckeValues/TwistedValueHeights.lean/README.md)
+**Used by files:** [`src/New/Congruences/Selmer/ClassSums.lean`](../../../Congruences/Selmer/ClassSums.lean/README.md) · [`src/New/OneLift/ComparisonOperator/ProductsSpan.lean`](../ProductsSpan.lean/README.md) · [`src/New/OneLift/HeckeValues/TwistedValueHeights.lean`](../../HeckeValues/TwistedValueHeights.lean/README.md)
 <!-- /frag:index -->

@@ -51,7 +51,7 @@ content_hash: 40705f78f4d0
 ## 1 · `cocycle_eq_zero_of_sahGroup` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ce25ac8319f9 noted=ce25ac8319f9 -->

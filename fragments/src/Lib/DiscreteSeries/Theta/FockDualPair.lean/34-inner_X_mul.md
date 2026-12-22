@@ -48,7 +48,7 @@ content_hash: 18c09c516f64
 ## 1 · `inner_X_mul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f1d81c7d2e88 noted=f1d81c7d2e88 -->

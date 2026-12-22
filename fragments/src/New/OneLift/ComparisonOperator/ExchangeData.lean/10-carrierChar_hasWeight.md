@@ -44,10 +44,10 @@ content_hash: d9e1707a0883
 - [`hasWeight_upsilonU1_zpow`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-0cc945ed) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 
 **Used by:**
-- [`integral_carrierForm_mul_eq_card_mul_choiceFn`](../ThreeExchanges.lean/25-integral_carrierForm_mul_eq_card_mul_choiceFn.md#frag-696b318a) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`carrierChar_hasWeight_sub_card`](../ProductsSpan.lean/11-carrierChar_hasWeight_sub_card.md#frag-ee49b27d) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`exists_sum_choiceFn_eq_integral`](../ProductsSpan.lean/15-exists_sum_choiceFn_eq_integral.md#frag-800893f4) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`isTameFor_twistedChiMPow_mul_carrierChar`](../ThreeExchanges.lean/23-isTameFor_twistedChiMPow_mul_carrierChar.md#frag-c977d369) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`carrierChar_hasWeight_sub_card`](../ProductsSpan.lean/11-carrierChar_hasWeight_sub_card.md#frag-ee49b27d) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`integral_carrierForm_mul_eq_card_mul_choiceFn`](../ThreeExchanges.lean/25-integral_carrierForm_mul_eq_card_mul_choiceFn.md#frag-696b318a) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-d72b8a2a"></a>

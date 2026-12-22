@@ -38,17 +38,17 @@ content_hash: e0f2af1ea6c3
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`HasBoundedIncrements.shiftCoeff_aeval_mem`](37-HasBoundedIncrements.shiftCoeff_aeval_mem.md#frag-25b14b74)
-- [`HasBoundedIncrements.weight_zeroOrder_mul_card_le`](43-HasBoundedIncrements.weight_zeroOrder_mul_card_le.md#frag-36e86cf5)
 - [`shiftCoeff_aeval_swapTransvection_X`](34-shiftCoeff_aeval_swapTransvection_X.md#frag-57153b74)
+- [`HasBoundedIncrements.shiftCoeff_aeval_mem`](37-HasBoundedIncrements.shiftCoeff_aeval_mem.md#frag-c34a39e4)
 - [`mergedCoeff_shiftCoeff`](39-mergedCoeff_add-and-2-more.md#frag-ad657651)
+- [`HasBoundedIncrements.weight_zeroOrder_mul_card_le`](43-HasBoundedIncrements.weight_zeroOrder_mul_card_le.md#frag-36e86cf5)
 <!-- /frag:links -->
 
 <a id="frag-7e326112"></a>
 ## 1 · `_root_.New.shiftCoeff` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a1b2b3c860d3 noted=a1b2b3c860d3 -->

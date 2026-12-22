@@ -46,7 +46,7 @@ content_hash: 6f9d46a35d13
 ## 1 · `instance : (volume.map (embedH (𝔰` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d8cfbbd3b44d noted=d8cfbbd3b44d -->

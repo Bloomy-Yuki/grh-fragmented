@@ -48,7 +48,7 @@ content_hash: 8cf760b2be27
 ## 1 · `map_bilinear` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e394ea4f3d76 noted=e394ea4f3d76 -->

@@ -52,7 +52,7 @@ content_hash: 5c4b2854b60d
 ## 1 · `semiconjBy_aeval_atPlace_conj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a0ab12ee271 noted=3a0ab12ee271 -->

@@ -47,7 +47,7 @@ content_hash: d6ee832d2613
 ## 1 · `GlModule.onRange_apply` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c9a64abbf2ef noted=c9a64abbf2ef -->

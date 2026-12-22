@@ -63,7 +63,7 @@ content_hash: b104d8db4e01
 ## 1 · `submoduleIndex_termLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f3a77386a849 noted=f3a77386a849 -->

@@ -38,22 +38,22 @@ content_hash: ed39838b8f79
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_padic_field_of_form_values`](../../../GaloisRep/WeightCongruence.lean/05-exists_padic_field_of_form_values.md#frag-0667fb4e) · `src/Lib/GaloisRep/WeightCongruence.lean`
-- [`range_sourceFormOfValues`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/35-range_sourceFormOfValues.md#frag-3c4e216f) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`colengthDvd_integralFormsAt_diagPointN`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/09-colengthDvd_integralFormsAt_diagPointN.md#frag-5e2268a7) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
 - [`levelSpace_ext_doubleCosets`](../../AutomorphicForms/HeckeEigenforms.lean/03-levelSpace_ext_doubleCosets.md#frag-7eda67fb) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
-- [`lift_modDatum_eq_zero_of_mem_span`](../../../SiegelWeil/Reproduction.lean/09-lift_modDatum_eq_zero_of_mem_span.md#frag-9fb0b0b4) · `src/Lib/SiegelWeil/Reproduction.lean`
-- [`nonempty_heckeEdges`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/21-nonempty_heckeEdges.md#frag-a69b4a9b) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`exists_ratBessel_mul_mem_coset`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/20-exists_ratBessel_mul_mem_coset.md#frag-acaeea7c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`exists_besselS_mem_termsOver`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/49-exists_besselS_mem_termsOver.md#frag-f9a44890) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`exists_padic_field_of_form_values`](../../../GaloisRep/WeightCongruence.lean/05-exists_padic_field_of_form_values.md#frag-0667fb4e) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [`isSignedFrame_one_iff`](../../../Shimura/TraceFormula/DefiniteTrace.lean/18-isSignedFrame_one_iff.md#frag-fa01f3d7) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
+- [`lift_modDatum_eq_zero_of_mem_span`](../../../SiegelWeil/Reproduction.lean/09-lift_modDatum_eq_zero_of_mem_span.md#frag-9fb0b0b4) · `src/Lib/SiegelWeil/Reproduction.lean`
+- [`exists_besselS_mem_termsOver`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/49-exists_besselS_mem_termsOver.md#frag-f9a44890) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`exists_ratBessel_mul_mem_coset`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/20-exists_ratBessel_mul_mem_coset.md#frag-acaeea7c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`colengthDvd_integralFormsAt_diagPointN`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/09-colengthDvd_integralFormsAt_diagPointN.md#frag-5e2268a7) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
+- [`nonempty_heckeEdges`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/21-nonempty_heckeEdges.md#frag-a69b4a9b) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`range_sourceFormOfValues`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/35-range_sourceFormOfValues.md#frag-3c4e216f) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 <!-- /frag:links -->
 
 <a id="frag-4650ac6e"></a>
 ## 1 · `exists_eq_map_mul_rep_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7a080b832b8a noted=7a080b832b8a -->

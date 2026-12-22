@@ -51,7 +51,7 @@ content_hash: d30988f1219c
 ## 1 · `restrict_maxGenEigenspace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=12b6c05ad564 noted=12b6c05ad564 -->

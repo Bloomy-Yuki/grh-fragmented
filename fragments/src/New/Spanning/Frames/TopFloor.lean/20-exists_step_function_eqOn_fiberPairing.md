@@ -58,9 +58,9 @@ content_hash: 0034c00e9783
 - [`eventually_fiberPairing_eq`](19-eventually_fiberPairing_eq.md#frag-c844a3e4)
 
 **Used by:**
-- [`integrable_fiberPairing_vectorOfLastEntry`](25-integrable_fiberPairing_vectorOfLastEntry.md#frag-38ea2ae4)
-- [`continuous_lastEntryDensity`](24-continuous_lastEntryDensity.md#frag-7dccfdde)
 - [`integral_lastEntryDensity`](23-integral_lastEntryDensity.md#frag-de5e708e)
+- [`continuous_lastEntryDensity`](24-continuous_lastEntryDensity.md#frag-7dccfdde)
+- [`integrable_fiberPairing_vectorOfLastEntry`](25-integrable_fiberPairing_vectorOfLastEntry.md#frag-38ea2ae4)
 <!-- /frag:links -->
 
 <a id="frag-7e026e94"></a>

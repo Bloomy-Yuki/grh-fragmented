@@ -42,17 +42,17 @@ content_hash: 2eee29523802
 - [`Modulus.reductionGL`](02-Modulus.reductionGL.md#frag-36880f64)
 
 **Used by:**
-- [`rowFixingLevel_le_levelOf`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/21-rowFixingLevel_le_levelOf.md#frag-0bb8f8c7) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`map_eq_one_and_edgeChar_eq_one_of_mem_nodeLevel`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/22-map_eq_one_and_edgeChar_eq_one_of_mem_nodeLevel.md#frag-711b1f16) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`lastPathLevel_le_principalLevel`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/25-lastPathLevel_le_principalLevel.md#frag-15249308) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`levelIndex_eq_card_GL_untwisted`](../../../../New/Determinant/AuxiliaryForms/PathData.lean/26-levelIndex_eq_card_GL_untwisted.md#frag-6c68d196) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
-- [`map_eq_one_and_edgeChar_eq_one_of_mem_nodeLevel`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/22-map_eq_one_and_edgeChar_eq_one_of_mem_nodeLevel.md#frag-711b1f16) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`rowFixingLevel_le_levelOf`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/21-rowFixingLevel_le_levelOf.md#frag-0bb8f8c7) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-c95cb9b6"></a>
 ## 1 · `Modulus.factor_reductionGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f4bd3d442a31 noted=f4bd3d442a31 -->

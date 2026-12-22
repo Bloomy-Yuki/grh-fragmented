@@ -39,16 +39,16 @@ content_hash: f4bcc1727de5
 - [`pdIdeal`](02-pdIdeal.md#frag-84ed1747)
 
 **Used by:**
-- [`pdQuotientMap`](04-pdQuotientMk-and-3-more.md#frag-a493bdd8)
 - [`Envelope.algebraMap_mem_pdIdeal`](../../Crystalline/DividedPowerEnvelope.lean/14-Envelope.algebraMap_mem_pdIdeal.md#frag-c2c74292) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 - [`exists_map_dividedPow_succ`](../../Crystalline/DividedPowerEnvelope.lean/16-exists_map_dividedPow_succ.md#frag-e88bc678) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`pdQuotientMap`](04-pdQuotientMk-and-3-more.md#frag-a493bdd8)
 <!-- /frag:links -->
 
 <a id="frag-20ee07f3"></a>
 ## 1 · `pdIdeal_le_comap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0a6437e6805e noted=0a6437e6805e -->

@@ -45,15 +45,15 @@ content_hash: 0b6f6d89d275
 - [`IsLocalSymbol`](../GrothendieckSymbol.lean/41-IsLocalSymbol.md#frag-69558345) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 
 **Used by:**
-- [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-0058d610) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`exists_diagonal_class`](07-exists_diagonal_class.md#frag-b7bd1a5f)
+- [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-0058d610) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-76ed3d5f"></a>
 ## 1 · `IsDiagonalSymbolOn` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c9d6738e1a2e noted=c9d6738e1a2e -->

@@ -53,7 +53,7 @@ content_hash: 952aee2c52c0
 ## 1 · `genIndex_algebraMap_le_pow_of_norm_sq_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a7c42ad054d6 noted=a7c42ad054d6 -->

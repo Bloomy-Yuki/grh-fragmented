@@ -45,8 +45,8 @@ content_hash: 786d31806d94
 - [`H.add`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-96489a94) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
-- [`isFiniteLerayHirsch_of_shortExact`](../../PadicComparison/Duality/LineIntegration.lean/26-isFiniteLerayHirsch_of_shortExact.md#frag-7d7c7878) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`lerayHirsch.devissage`](13-lerayHirsch.devissage.md#frag-d8ab8388)
+- [`isFiniteLerayHirsch_of_shortExact`](../../PadicComparison/Duality/LineIntegration.lean/26-isFiniteLerayHirsch_of_shortExact.md#frag-7d7c7878) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-3138d666"></a>

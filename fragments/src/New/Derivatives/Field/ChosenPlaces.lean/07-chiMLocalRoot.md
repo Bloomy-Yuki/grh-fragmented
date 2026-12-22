@@ -41,8 +41,8 @@ content_hash: 9451338df64f
 - [`exists_mulChar_orderOf_eq_sq_of_isChosen`](06-exists_mulChar_orderOf_eq_sq_of_isChosen.md#frag-c46544ae)
 
 **Used by:**
-- [`chiMLocal`](09-chiMLocal.md#frag-04eedf07)
 - [`orderOf_chiMLocalRoot`](08-orderOf_chiMLocalRoot.md#frag-322fb68b)
+- [`chiMLocal`](09-chiMLocal.md#frag-04eedf07)
 - [`chiMLocal_of_isChosen`](10-chiMLocal_of_isChosen-and-2-more.md#frag-6fd5b522)
 - [`chiMLocal_apply_eq_one_of_pow_q₁_eq_one`](11-chiMLocal_apply_eq_one_of_pow_q1_eq_one.md#frag-76cf3127)
 <!-- /frag:links -->
@@ -51,7 +51,7 @@ content_hash: 9451338df64f
 ## 1 · `chiMLocalRoot` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2fc5d73d814e noted=2fc5d73d814e -->

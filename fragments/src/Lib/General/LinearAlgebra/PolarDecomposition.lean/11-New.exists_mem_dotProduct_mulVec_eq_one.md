@@ -38,8 +38,8 @@ content_hash: 696ab7fccd36
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.Exchange.exists_unit_dotProduct_col_eq_zero`](../../../../New/Determinant/Exchange/NegativeIndices.lean/03-New.Exchange.exists_unit_dotProduct_col_eq_zero.md#frag-50159f76) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 - [`New.Exchange.exists_unitary_mulVec_eq_single`](../../../../New/Determinant/Exchange/NegativeIndices.lean/02-New.Exchange.exists_unitary_mulVec_eq_single.md#frag-f9265f31) · `src/New/Determinant/Exchange/NegativeIndices.lean`
+- [`New.Exchange.exists_unit_dotProduct_col_eq_zero`](../../../../New/Determinant/Exchange/NegativeIndices.lean/03-New.Exchange.exists_unit_dotProduct_col_eq_zero.md#frag-50159f76) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 <!-- /frag:links -->
 
 <a id="frag-62c9bf2f"></a>

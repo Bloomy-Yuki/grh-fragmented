@@ -31,7 +31,7 @@
 | 19 | [`IsParam.isBlockRule_insert_of_down`](19-IsParam.isBlockRule_insert_of_down.md) | theorem | 320–337 | — | — | ⬜ | *not described yet* |
 | 20 | [`IsParam.isBlockRule_neg_insert_of_up`](20-IsParam.isBlockRule_neg_insert_of_up.md) | theorem | 340–372 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [BlockRule.lean](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Theta/BlockRule.lean`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/README.md)
 
-**Used by files:** [Parameters.lean](../Parameters.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Objects/Parameters.lean`](../Parameters.lean/README.md)
 <!-- /frag:index -->

@@ -43,9 +43,9 @@ content_hash: 7d948ae82504
 - [`mem_nhds_zero_finAdele_iff`](../../../Adelic/Adeles/Basic.lean/52-mem_nhds_zero_finAdele_iff.md#frag-d16ce0aa) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`exists_local_norm_eq`](../../BaseChange/IwahoriEigenforms.lean/14-exists_local_norm_eq.md#frag-2f865d60) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`exists_orthonormal_frame_Ô`](../../../Adelic/Witt/WittTheorem.lean/15-exists_orthonormal_frame_O.md#frag-534ab56d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`isMatchingLevel_congruenceLevel`](../../BaseChange/CongruenceLevelMatching.lean/31-isMatchingLevel_congruenceLevel.md#frag-a4ead7ba) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`exists_local_norm_eq`](../../BaseChange/IwahoriEigenforms.lean/14-exists_local_norm_eq.md#frag-2f865d60) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 <!-- /frag:links -->
 
 <a id="frag-3d6cc418"></a>

@@ -38,22 +38,22 @@ content_hash: 74edd9ebb8e3
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`instance : ContinuousSMul (Gp p) ℂ_[p]`](../../../PadicHodge/PeriodRings/AxTheorem.lean/15-instance-ContinuousSMul-Gp-p-C_-p.md#frag-054e92fe) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
-- [`decompGroup.val_smul`](../DecompositionCyclotomic.lean/03-decompGroup.val_smul.md#frag-42dc0664) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
-- [`exists_qzChar_of_sq_eq`](../../../GaloisRep/Main/QuadraticStep.lean/06-exists_qzChar_of_sq_eq.md#frag-530a3bda) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
-- [`finite_ramified`](../ValuationSubrings.lean/20-finite_ramified.md#frag-67179da3) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
-- [`eventually_nearOne_apply_eq`](../../../PadicHodge/Crystalline/Basic.lean/09-eventually_nearOne_apply_eq.md#frag-909cb3e6) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`decompGroup.val_smul`](../DecompositionCyclotomic.lean/03-decompGroup.val_smul.md#frag-42dc0664) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`Cohomology.exists_val_eq_pow_index`](../LocalFields.lean/08-Cohomology.exists_val_eq_pow_index.md#frag-b0bcfd60) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`continuous_of_equivariant_emb`](04-continuous_of_equivariant_emb.md#frag-e180ee35)
+- [`finite_ramified`](../ValuationSubrings.lean/20-finite_ramified.md#frag-67179da3) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`isLocallyConstant_commutatorLog`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/21-isLocallyConstant_commutatorLog.md#frag-e40fbb28) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`New.Period.exists_norm_normalizedTrace_le`](../../../PadicHodge/TateSen.lean/04-New.Period.exists_norm_normalizedTrace_le.md#frag-2293d32e) · `src/Lib/PadicHodge/TateSen.lean`
-- [`exists_kummerChart`](../../../PadicHodge/Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-22e0d18c) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
-- [`isClosed_inertiaGroup`](../DecompositionCyclotomic.lean/04-isClosed_inertiaGroup.md#frag-2a2e0190) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
+- [`exists_qzChar_of_sq_eq`](../../../GaloisRep/Main/QuadraticStep.lean/06-exists_qzChar_of_sq_eq.md#frag-530a3bda) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
+- [`eventually_nearOne_apply_eq`](../../../PadicHodge/Crystalline/Basic.lean/09-eventually_nearOne_apply_eq.md#frag-909cb3e6) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`instance : ContinuousSMul (Gp p) ℂ_[p]`](../../../PadicHodge/PeriodRings/AxTheorem.lean/15-instance-ContinuousSMul-Gp-p-C_-p.md#frag-054e92fe) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`grunwald`](../../Grunwald.lean/05-grunwald.md#frag-6589ee0b) · `src/Lib/ClassField/Grunwald.lean`
-- [`isClosed_decompGroup`](../DecompositionCyclotomic.lean/02-isClosed_decompGroup.md#frag-7f92243e) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
-- [`exists_smul_teichmuller_eq`](../../../PadicHodge/Kisin/KummerChartExistence.lean/10-exists_smul_teichmuller_eq.md#frag-b0e5062e) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`exists_tameGenerator`](../../Local/ArtinMap.lean/32-exists_tameGenerator.md#frag-d3e030be) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`isClosed_decompGroup`](../DecompositionCyclotomic.lean/02-isClosed_decompGroup.md#frag-7f92243e) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
+- [`isClosed_inertiaGroup`](../DecompositionCyclotomic.lean/04-isClosed_inertiaGroup.md#frag-2a2e0190) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
+- [`exists_smul_teichmuller_eq`](../../../PadicHodge/Kisin/KummerChartExistence.lean/10-exists_smul_teichmuller_eq.md#frag-b0e5062e) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`exists_kummerChart`](../../../PadicHodge/Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-22e0d18c) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`New.Period.exists_norm_normalizedTrace_le`](../../../PadicHodge/TateSen.lean/04-New.Period.exists_norm_normalizedTrace_le.md#frag-2293d32e) · `src/Lib/PadicHodge/TateSen.lean`
 <!-- /frag:links -->
 
 <a id="frag-e984a3ad"></a>

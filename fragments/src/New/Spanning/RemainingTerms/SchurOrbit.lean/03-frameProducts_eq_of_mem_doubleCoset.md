@@ -45,8 +45,8 @@ content_hash: ddcf13b8be2c
 - [`frameGram_inv_mul_mul`](../../../../Lib/Adelic/Witt/WittTheorem.lean/31-frameGram_inv_mul_mul.md#frag-d3e31617) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`exists_tsum_schurWeight_le`](21-exists_tsum_schurWeight_le.md#frag-21977a22)
 - [`tsum_orbit_le_of_isLatticeTranslate`](18-tsum_orbit_le_of_isLatticeTranslate.md#frag-e62a5152)
+- [`exists_tsum_schurWeight_le`](21-exists_tsum_schurWeight_le.md#frag-21977a22)
 <!-- /frag:links -->
 
 <a id="frag-13bb2860"></a>

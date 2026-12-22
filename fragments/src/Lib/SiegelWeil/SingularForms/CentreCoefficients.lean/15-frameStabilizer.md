@@ -46,13 +46,13 @@ content_hash: 7ab4d8950096
 - [`G.adeleMatrix_mul`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`isIntMatrix_of_shiftedMean_ne_zero`](../UnimodularCoefficients.lean/36-isIntMatrix_of_shiftedMean_ne_zero.md#frag-43cfe6d9) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`mem_frameStabilizer_of_mem_supportedOn`](../UnimodularCoefficients.lean/20-AgreesOnClosure.closurePart_self-and-3-more.md#frag-5116b33a) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 - [`mem_frameStabilizer`, `ActsOnFrame.mem_frameStabilizer`](16-mem_frameStabilizer-and-2-more.md#frag-51f94b57)
 - [`partialMean_radicalElement_mul`](41-partialMean_radicalElement_mul.md#frag-a4329ca1)
-- [`centreCoeff_eq_zero_of_unimodular`](../UnimodularCoefficients.lean/39-centreCoeff_eq_zero_of_unimodular.md#frag-ae4e4db8) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`exists_straightPoint`](../UnimodularCoefficients.lean/35-exists_straightPoint.md#frag-d23d3923) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 - [`AgreesOnClosure`](../UnimodularCoefficients.lean/19-AgreesOnClosure.md#frag-d445d92f) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`mem_frameStabilizer_of_mem_supportedOn`](../UnimodularCoefficients.lean/20-AgreesOnClosure.closurePart_self-and-3-more.md#frag-5116b33a) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`exists_straightPoint`](../UnimodularCoefficients.lean/35-exists_straightPoint.md#frag-d23d3923) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`isIntMatrix_of_shiftedMean_ne_zero`](../UnimodularCoefficients.lean/36-isIntMatrix_of_shiftedMean_ne_zero.md#frag-43cfe6d9) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`centreCoeff_eq_zero_of_unimodular`](../UnimodularCoefficients.lean/39-centreCoeff_eq_zero_of_unimodular.md#frag-ae4e4db8) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 - [`New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/18-New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum.md#frag-e32c5249) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
@@ -60,7 +60,7 @@ content_hash: 7ab4d8950096
 ## 1 · `frameStabilizer` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=801ecc7d85e1 noted=801ecc7d85e1 -->

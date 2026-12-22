@@ -51,7 +51,7 @@ content_hash: 8d002f8c9a17
 ## 1 · `IsDetectedAtPoints.isOpen_setOf_map_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=83653db08096 noted=83653db08096 -->

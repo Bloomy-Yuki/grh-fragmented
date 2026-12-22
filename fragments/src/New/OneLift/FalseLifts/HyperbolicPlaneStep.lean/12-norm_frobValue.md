@@ -49,7 +49,7 @@ content_hash: 95ff7d337ef0
 ## 1 · `norm_frobValue` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1350d0c05792 noted=1350d0c05792 -->

@@ -39,22 +39,22 @@ content_hash: 3c13c6821a98
 - [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/09-New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPul.md#frag-01cac1c9) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`New.Variety.hasConstFunctions_of_isPullback`](26-New.Variety.hasConstFunctions_of_isPullback.md#frag-111129ca)
-- [`HasSpanningCoords`](../../ThetaModuli/ThetaFamilyRigidity.lean/27-HasSpanningCoords-and-1-more.md#frag-3247ebfa) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
-- [`IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift`](../../ThetaGroup.lean/23-IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift.md#frag-3be81919) · `src/Lib/Shimura/ThetaGroup.lean`
-- [`IsThetaStructure.pull_eq_of_picClass_eq`](../../ThetaGroup.lean/22-IsThetaStructure.pull_eq_of_picClass_eq.md#frag-52ce546d) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`New.Variety.exists_apply_lift_eq_mul_of_isFrame`](../Pairings.lean/14-New.Variety.exists_apply_lift_eq_mul_of_isFrame.md#frag-6d299472) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
-- [`IsSectionLift.exists_eq_smul`](../../ThetaGroup.lean/15-IsSectionLift.exists_eq_smul.md#frag-831a695b) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`apply_mem_of_forall_apply_sectionLift_mem`](../../IntegralModel/UniversalFamily.lean/08-apply_mem_of_forall_apply_sectionLift_mem.md#frag-9a089dc5) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/09-New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPul.md#frag-01cac1c9) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp_eq`](../../IntegralModel/UniversalFamily.lean/10-New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp.md#frag-b62d6451) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`IsSectionLift.exists_eq_smul`](../../ThetaGroup.lean/15-IsSectionLift.exists_eq_smul.md#frag-831a695b) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`IsThetaStructure.pull_eq_of_picClass_eq`](../../ThetaGroup.lean/22-IsThetaStructure.pull_eq_of_picClass_eq.md#frag-52ce546d) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift`](../../ThetaGroup.lean/23-IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift.md#frag-3be81919) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`HasSpanningCoords`](../../ThetaModuli/ThetaFamilyRigidity.lean/27-HasSpanningCoords-and-1-more.md#frag-3247ebfa) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 <!-- /frag:links -->
 
 <a id="frag-2dd532d3"></a>
 ## 1 · `New.HasConstFunctions` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=417e723d1e67 noted=417e723d1e67 -->

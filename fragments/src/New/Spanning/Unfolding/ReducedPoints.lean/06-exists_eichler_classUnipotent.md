@@ -59,9 +59,9 @@ content_hash: eaa303ec5693
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`exists_classUnipotent_frameMatrix_eq`](08-exists_classUnipotent_frameMatrix_eq.md#frag-4791ff40)
-- [`exists_rowCoords_snd_eq`](../CutoffIntegral.lean/31-exists_rowCoords_snd_eq.md#frag-9c40e9c5) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
 - [`exists_rowCoords_fst_eq`](../CutoffIntegral.lean/29-exists_rowCoords_fst_eq.md#frag-ef1f1f8b) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`exists_rowCoords_snd_eq`](../CutoffIntegral.lean/31-exists_rowCoords_snd_eq.md#frag-9c40e9c5) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`exists_classUnipotent_frameMatrix_eq`](08-exists_classUnipotent_frameMatrix_eq.md#frag-4791ff40)
 <!-- /frag:links -->
 
 <a id="frag-bbdb2c21"></a>

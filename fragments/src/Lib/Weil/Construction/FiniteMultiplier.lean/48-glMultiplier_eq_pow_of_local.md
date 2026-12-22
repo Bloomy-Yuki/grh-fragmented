@@ -53,8 +53,8 @@ content_hash: 6f272fbf54cb
 - [`chiFin_congr`](35-chiFin_congr.md#frag-b044c023)
 
 **Used by:**
-- [`exists_finMultiplier_eq_neg_pow`](../FiniteCocycle.lean/12-exists_finMultiplier_eq_neg_pow.md#frag-5ee7ad94) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 - [`glMultiplier_singleGL_uniformizer_zpow`](../../../SiegelWeil/RallisInner/SharpData.lean/29-glMultiplier_singleGL_uniformizer_zpow.md#frag-e6713207) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`exists_finMultiplier_eq_neg_pow`](../FiniteCocycle.lean/12-exists_finMultiplier_eq_neg_pow.md#frag-5ee7ad94) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 <!-- /frag:links -->
 
 <a id="frag-7a35ac24"></a>

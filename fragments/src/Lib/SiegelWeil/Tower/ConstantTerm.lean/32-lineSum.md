@@ -43,18 +43,18 @@ content_hash: 8c6c51b75639
 - [`pairWeil`](../../../Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`splittingLine_mem_orbit`](37-splittingLine_mem_orbit.md#frag-0daa9467)
-- [`exists_unfold_constant_term`](38-exists_unfold_constant_term.md#frag-48336143)
-- [`measurable_lineSum`](35-measurable_lineSum.md#frag-899c7ffe)
 - [`lineSum_splittingLine`](33-lineSum_splittingLine.md#frag-be89abb3)
 - [`lineSum_smul`](34-lineSum_smul.md#frag-d3e63cba)
+- [`measurable_lineSum`](35-measurable_lineSum.md#frag-899c7ffe)
+- [`splittingLine_mem_orbit`](37-splittingLine_mem_orbit.md#frag-0daa9467)
+- [`exists_unfold_constant_term`](38-exists_unfold_constant_term.md#frag-48336143)
 <!-- /frag:links -->
 
 <a id="frag-5dac7a25"></a>
 ## 1 · `lineSum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d5aa19dd2e0d noted=d5aa19dd2e0d -->

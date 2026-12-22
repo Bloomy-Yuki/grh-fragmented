@@ -46,7 +46,7 @@ content_hash: 9882e0dc00d7
 ## 1 · `skewUnitMul_eq_skewOfLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a9347f63651a noted=a9347f63651a -->

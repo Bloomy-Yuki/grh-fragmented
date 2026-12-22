@@ -40,15 +40,15 @@ content_hash: bf6af8702e00
 - [`exists_equiv_fin_lt_iff`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/32-New.continuous_dsCoeff-and-1-more.md#frag-ec5215b5) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 
 **Used by:**
-- [`IsHCParam.gramForm_conjWeylRep_eq_dsCoeff`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/24-IsHCParam.gramForm_conjWeylRep_eq_dsCoeff.md#frag-5f0fc4dd) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
-- [`New.exists_equiv_fin_eq_card_filter_lt`](../../../Weil/Lift.lean/04-New.exists_equiv_fin_eq_card_filter_lt.md#frag-6522f5b1) · `src/Lib/Weil/Lift.lean`
-- [`exists_isDualPairing_of_isHCParam`](../../Dual.lean/41-exists_isDualPairing_of_isHCParam.md#frag-66febdd1) · `src/Lib/GLn/Dual.lean`
-- [`IsHCParam.hcParameter_rev`](../../Dual.lean/36-IsHCParam.hcParameter_rev.md#frag-6a64a474) · `src/Lib/GLn/Dual.lean`
 - [`exists_decreasingPosition_eq_of_injective`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/18-highestVector_cyclic-and-3-more.md#frag-7b048a8c) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
-- [`decreasingPosition_paramV`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/46-decreasingPosition_paramV.md#frag-8a3374ee) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`IsHCParam.gramForm_conjWeylRep_eq_dsCoeff`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/24-IsHCParam.gramForm_conjWeylRep_eq_dsCoeff.md#frag-5f0fc4dd) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`IsHCParam.hcParameter_rev`](../../Dual.lean/36-IsHCParam.hcParameter_rev.md#frag-6a64a474) · `src/Lib/GLn/Dual.lean`
+- [`exists_isDualPairing_of_isHCParam`](../../Dual.lean/41-exists_isDualPairing_of_isHCParam.md#frag-66febdd1) · `src/Lib/GLn/Dual.lean`
+- [`gramForm_highestVector_self`](16-gramForm_highestVector_self.md#frag-f67c0f2e)
+- [`New.exists_equiv_fin_eq_card_filter_lt`](../../../Weil/Lift.lean/04-New.exists_equiv_fin_eq_card_filter_lt.md#frag-6522f5b1) · `src/Lib/Weil/Lift.lean`
 - [`New.exists_equiv_decreasingPosition_smul`](../../../Weil/Lift.lean/05-New.exists_equiv_decreasingPosition_smul.md#frag-8ddb962e) · `src/Lib/Weil/Lift.lean`
 - [`exists_unitary_schur_rep`](../../../../New/Spanning/Bessel/FillingData.lean/04-exists_unitary_schur_rep.md#frag-bad1abd7) · `src/New/Spanning/Bessel/FillingData.lean`
-- [`gramForm_highestVector_self`](16-gramForm_highestVector_self.md#frag-f67c0f2e)
+- [`decreasingPosition_paramV`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/46-decreasingPosition_paramV.md#frag-8a3374ee) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-5cb2b528"></a>

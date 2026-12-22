@@ -47,8 +47,8 @@ content_hash: 9ac0c86d0ac3
 - [`mem_stopPoints_of_le`](14-mem_stopPoints_of_le.md#frag-c4afa3da)
 
 **Used by:**
-- [`SidePairing.exists_mem_stopPoints_isSafeMoveSnd`](34-SidePairing.exists_mem_stopPoints_isSafeMoveSnd.md#frag-94f81c94)
 - [`exists_relLength_le_and_isScaledCupCoboundary`](../FewLowJumps.lean/28-exists_relLength_le_and_isScaledCupCoboundary.md#frag-d0c4b184) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`SidePairing.exists_mem_stopPoints_isSafeMoveSnd`](34-SidePairing.exists_mem_stopPoints_isSafeMoveSnd.md#frag-94f81c94)
 - [`SidePairing.exists_mem_stopPoints_isSafeMoveFst`](35-SidePairing.exists_mem_stopPoints_isSafeMoveFst.md#frag-ecefa4b7)
 <!-- /frag:links -->
 

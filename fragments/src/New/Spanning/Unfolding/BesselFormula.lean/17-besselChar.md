@@ -45,23 +45,23 @@ content_hash: a12dd8b901cb
 - [`adelicEquiv`](../PoincareSeries.lean/05-ratEquiv-and-1-more.md#frag-2330e45a) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 
 **Used by:**
-- [`besselChar_inclX`, `besselChar_mul_inv_inclX`](../SeriesPeriod.lean/06-besselChar_inclX-and-1-more.md#frag-0743bd8c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`besselChar_inl_inv`](18-besselChar_inl_inv.md#frag-0d493e32)
-- [`exists_dotProduct_besselFn_eq_integral`](../SeriesPeriod.lean/15-exists_dotProduct_besselFn_eq_integral.md#frag-15c1b8bd) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`exists_besselFn_eq_integral`](23-exists_besselFn_eq_integral.md#frag-692eac85)
-- [`sourceFn_eq_besselChar_mul`](../SeriesPeriod.lean/09-sourceFn_eq_besselChar_mul.md#frag-7a81ba4b) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`besselChar_eq_unipotentChar`](../SeriesPeriod.lean/08-besselChar_eq_unipotentChar.md#frag-8668b8b2) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`besselChar_mul`](../SeriesPeriod.lean/04-besselChar_mul.md#frag-94488dd4) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`sourceFn_classSection`](../SeriesPeriod.lean/14-sourceFn_classSection.md#frag-a082f426) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`prod_besselIntegrand`](22-prod_besselIntegrand.md#frag-ad936fac)
-- [`exists_eq_unipotent_mul_inclX`](../SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-b0640bf7) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_besselFn_eq_integral`](23-exists_besselFn_eq_integral.md#frag-692eac85)
+- [`besselChar_mul`](../SeriesPeriod.lean/04-besselChar_mul.md#frag-94488dd4) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`besselChar_inclX`, `besselChar_mul_inv_inclX`](../SeriesPeriod.lean/06-besselChar_inclX-and-1-more.md#frag-0743bd8c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`besselChar_eq_unipotentChar`](../SeriesPeriod.lean/08-besselChar_eq_unipotentChar.md#frag-aa44a078) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`sourceFn_eq_besselChar_mul`](../SeriesPeriod.lean/09-sourceFn_eq_besselChar_mul.md#frag-7a81ba4b) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`sourceFn_classSection`](../SeriesPeriod.lean/14-sourceFn_classSection.md#frag-a082f426) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_dotProduct_besselFn_eq_integral`](../SeriesPeriod.lean/15-exists_dotProduct_besselFn_eq_integral.md#frag-15c1b8bd) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_eq_unipotent_mul_inclX`](../SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-e4dc7922) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-bc19f9b4"></a>
 ## 1 · `besselChar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=997a1085c026 noted=997a1085c026 -->

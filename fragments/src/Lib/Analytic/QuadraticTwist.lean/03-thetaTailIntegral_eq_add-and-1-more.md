@@ -43,8 +43,8 @@ content_hash: 8e33fa028958
 
 **Used by:**
 - [`norm_mollifier_le`](05-norm_integral_cpow_smul_thetaSeries_le-and-2-more.md#frag-015ed8c4)
-- [`sum_thetaTailIntegral_le`](22-sum_thetaTailIntegral_le.md#frag-4053a054)
 - [`norm_gaussianMellin_mul_LFunction_le`](07-norm_gaussianMellin_mul_LFunction_le.md#frag-5a0b2379)
+- [`sum_thetaTailIntegral_le`](22-sum_thetaTailIntegral_le.md#frag-4053a054)
 <!-- /frag:links -->
 
 <a id="frag-32611ab6"></a>

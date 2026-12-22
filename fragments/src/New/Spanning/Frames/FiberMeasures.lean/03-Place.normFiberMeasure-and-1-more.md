@@ -42,18 +42,18 @@ content_hash: e738c753d09c
 **Used by:**
 - [`IntegralPlace.isDisintegration_normFiberMeasure`](11-IntegralPlace.isDisintegration_normFiberMeasure.md#frag-9d5dbdd7)
 - [`IntegralPlace.ae_vectorOfLastEntry_mem_lastVectorQuadric`](15-IntegralPlace.ae_vectorOfLastEntry_mem_lastVectorQuadric.md#frag-247c7bfb)
-- [`IsFillingData.siegel_sum_le_lintegral_sphere`](../../MainTerm/SiegelTopBound.lean/22-IsFillingData.siegel_sum_le_lintegral_sphere.md#frag-261cd823) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`skewUnit_inv_mul_lastEntrySphereIndex_piNAt`](../../MainTerm/SiegelTopBound.lean/16-skewUnit_inv_mul_lastEntrySphereIndex_piNAt.md#frag-35a935d0) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`integrable_fiberPairing_vectorOfLastEntry`](../TopFloor.lean/25-integrable_fiberPairing_vectorOfLastEntry.md#frag-38ea2ae4) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`HyperbolicBasis.integral_floorQuadricMeasure_top`](19-HyperbolicBasis.integral_floorQuadricMeasure_top.md#frag-41783ee9)
 - [`flatChart_comp_sumAssoc`](17-flatChart_comp_sumAssoc.md#frag-588ca5ae)
 - [`HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChart`](18-HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChar.md#frag-670a80b0)
-- [`continuous_lastEntryDensity`](../TopFloor.lean/24-continuous_lastEntryDensity.md#frag-7dccfdde) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`sum_lastEntryDensity_nonneg`](../TopFloor.lean/27-sum_lastEntryDensity_nonneg.md#frag-8dfdc29a) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`_root_.New.Floors.PlaceData.sum_lastEntryDensity_eq`](../TopFloor.lean/26-_root_.New.Floors.PlaceData.sum_lastEntryDensity_eq.md#frag-b8c43ce7) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`HyperbolicBasis.integral_floorQuadricMeasure_top`](19-HyperbolicBasis.integral_floorQuadricMeasure_top.md#frag-41783ee9)
 - [`PlaceData.lastEntryDensity`](../TopFloor.lean/22-PlaceData.lastEntryDensity.md#frag-bda2aba2) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`sum_lastEntryDensity_nonneg_and_eq_inv_mul_lintegral`](../TopFloor.lean/28-sum_lastEntryDensity_nonneg_and_eq_inv_mul_lintegral.md#frag-d19a9c55) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`integral_lastEntryDensity`](../TopFloor.lean/23-integral_lastEntryDensity.md#frag-de5e708e) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`continuous_lastEntryDensity`](../TopFloor.lean/24-continuous_lastEntryDensity.md#frag-7dccfdde) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`integrable_fiberPairing_vectorOfLastEntry`](../TopFloor.lean/25-integrable_fiberPairing_vectorOfLastEntry.md#frag-7c2a41e0) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`_root_.New.Floors.PlaceData.sum_lastEntryDensity_eq`](../TopFloor.lean/26-_root_.New.Floors.PlaceData.sum_lastEntryDensity_eq.md#frag-b8c43ce7) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`sum_lastEntryDensity_nonneg`](../TopFloor.lean/27-sum_lastEntryDensity_nonneg.md#frag-8dfdc29a) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`sum_lastEntryDensity_nonneg_and_eq_inv_mul_lintegral`](../TopFloor.lean/28-sum_lastEntryDensity_nonneg_and_eq_inv_mul_lintegral.md#frag-d375e4ba) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`skewUnit_inv_mul_lastEntrySphereIndex_piNAt`](../../MainTerm/SiegelTopBound.lean/16-skewUnit_inv_mul_lastEntrySphereIndex_piNAt.md#frag-35a935d0) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`IsFillingData.siegel_sum_le_lintegral_sphere`](../../MainTerm/SiegelTopBound.lean/22-IsFillingData.siegel_sum_le_lintegral_sphere.md#frag-72582f46) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-8597169b"></a>

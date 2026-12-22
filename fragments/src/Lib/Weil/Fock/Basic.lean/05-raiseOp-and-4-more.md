@@ -43,48 +43,48 @@ content_hash: d372f4c28f43
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`glOp_mem_polyDegreeLE`](../../../DiscreteSeries/Theta/FockDualPair.lean/37-glOp_mem_polyDegreeLE.md#frag-03190db5) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
-- [`fockInner_lowerOp_eq_of_hasDerivAt`](../PolynomialVectors.lean/18-fockInner_lowerOp_eq_of_hasDerivAt.md#frag-0429652a) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
-- [`New.Fischer.fockLaplacian_eq_zero_of_pderiv_eq_zero`](../../../DiscreteSeries/Theta/LocalCorrespondence.lean/15-New.Fischer.fockLaplacian_eq_zero_of_pderiv_eq_zero.md#frag-0fecd0c8) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`swap_oscRows_E`](../../../DiscreteSeries/Theta/FockDualPair.lean/24-swap_oscRows_E.md#frag-115e765e) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
-- [`valueAt_zero_polyVector_glOp_one`](../PolynomialVectors.lean/16-valueAt_zero_polyVector_glOp_one.md#frag-144aef0e) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 - [`raise`, `lower`](../../../DiscreteSeries/Theta/CasimirComparison.lean/15-centre-and-4-more.md#frag-1ac97ba7) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
-- [`_root_.New.Fock.glOp_commutator`](../../../DiscreteSeries/Theta/FockDualPair.lean/11-_root_.New.Fock.glOp_commutator.md#frag-2523f7b9) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`Fock.raiseOp_comm`](../../../DiscreteSeries/Theta/FockDualPair.lean/02-Fock.raiseOp_comm.md#frag-285c9768) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
-- [`fockMatrixCoeff_lowerOp`](../PolynomialVectors.lean/07-fockMatrixCoeff_lowerOp.md#frag-29f5f3f7) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
-- [`fockInner_raiseOp_eq_of_hasDerivAt`](../PolynomialVectors.lean/17-fockInner_raiseOp_eq_of_hasDerivAt.md#frag-40307a46) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
-- [`DiscreteSeries.inner_polarisation_eq_zero`](../../../DiscreteSeries/Theta/FockJointHarmonics.lean/10-DiscreteSeries.inner_polarisation_eq_zero.md#frag-4a1436f3) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
-- [`polyVector`](26-polyVector.md#frag-5dc10160)
-- [`prod_mem_holomorphicData`](../../DualPair/HolomorphicData.lean/03-prod_mem_holomorphicData.md#frag-64ea4518) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
-- [`New.Fock.exists_norm_realHeisenbergOp_polyVector_le`](../WeightedNorms.lean/22-New.Fock.exists_norm_realHeisenbergOp_polyVector_le.md#frag-66c8f38b) · `src/Lib/Weil/Fock/WeightedNorms.lean`
-- [`fockMatrixCoeff_pderiv`](../OscillatorPair.lean/08-fockMatrixCoeff_pderiv.md#frag-7315f66f) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`hasDerivAt_realWeil`](../PolynomialVectors.lean/19-hasDerivAt_realWeil.md#frag-8277e317) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
-- [`fockMatrixCoeff_raiseOp_lowerOp`](../PolynomialVectors.lean/08-fockMatrixCoeff_raiseOp_lowerOp.md#frag-842ceefc) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
-- [`Fock.canonical_commutation`](../../../DiscreteSeries/Theta/FockDualPair.lean/05-Fock.canonical_commutation.md#frag-86e4e410) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
-- [`fockInner_X_mul`](../PolynomialVectors.lean/09-fockInner_X_mul.md#frag-9f8a9919) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
-- [`_root_.New.Fock.glOp_neg`](../../../DiscreteSeries/Theta/FockDualPair.lean/12-_root_.New.Fock.glOp_neg.md#frag-b22159aa) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
-- [`eval_heisenbergDeriv`](24-eval_heisenbergDeriv.md#frag-bd8b083f)
-- [`fockMatrixCoeff_raiseOp`](../PolynomialVectors.lean/06-fockMatrixCoeff_raiseOp.md#frag-d1f0c8fd) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
-- [`isLaplaceHarmonic_of_isKHighest`](../../../DiscreteSeries/Theta/FockDualPair.lean/41-isLaplaceHarmonic_of_isKHighest.md#frag-d6eb61c9) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
-- [`fockLaplacian_eq_zero`](../../../DiscreteSeries/Theta/FockDualPair.lean/40-fockLaplacian_eq_zero.md#frag-e4058128) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`Fock.lowerOp_raiseOp`](../../../DiscreteSeries/Theta/FockDualPair.lean/04-Fock.lowerOp_raiseOp.md#frag-e654c178) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
-- [`FockDualPair.IsTermwiseHarmonic.isLaplaceHarmonic`](../../../DiscreteSeries/Theta/FockJointHarmonics.lean/14-FockDualPair.IsTermwiseHarmonic.isLaplaceHarmonic.md#frag-eba0a695) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
+- [`Fock.canonical_commutation`](../../../DiscreteSeries/Theta/FockDualPair.lean/05-Fock.canonical_commutation.md#frag-86e4e410) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`_root_.New.Fock.glOp_commutator`](../../../DiscreteSeries/Theta/FockDualPair.lean/11-_root_.New.Fock.glOp_commutator.md#frag-2523f7b9) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`_root_.New.Fock.glOp_neg`](../../../DiscreteSeries/Theta/FockDualPair.lean/12-_root_.New.Fock.glOp_neg.md#frag-b22159aa) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`swap_oscRows_E`](../../../DiscreteSeries/Theta/FockDualPair.lean/24-swap_oscRows_E.md#frag-1871e521) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`oscRows_E_eq_polarisation_sub`](../../../DiscreteSeries/Theta/FockDualPair.lean/31-oscRows_E_eq_polarisation_sub.md#frag-f3ed9687) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`glOp_mem_polyDegreeLE`](../../../DiscreteSeries/Theta/FockDualPair.lean/37-glOp_mem_polyDegreeLE.md#frag-03190db5) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`fockLaplacian_eq_zero`](../../../DiscreteSeries/Theta/FockDualPair.lean/40-fockLaplacian_eq_zero.md#frag-e4058128) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`isLaplaceHarmonic_of_isKHighest`](../../../DiscreteSeries/Theta/FockDualPair.lean/41-isLaplaceHarmonic_of_isKHighest.md#frag-d6eb61c9) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`DiscreteSeries.inner_polarisation_eq_zero`](../../../DiscreteSeries/Theta/FockJointHarmonics.lean/10-DiscreteSeries.inner_polarisation_eq_zero.md#frag-4a1436f3) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
+- [`FockDualPair.IsTermwiseHarmonic.isLaplaceHarmonic`](../../../DiscreteSeries/Theta/FockJointHarmonics.lean/14-FockDualPair.IsTermwiseHarmonic.isLaplaceHarmonic.md#frag-eba0a695) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
+- [`New.Fischer.fockLaplacian_eq_zero_of_pderiv_eq_zero`](../../../DiscreteSeries/Theta/LocalCorrespondence.lean/15-New.Fischer.fockLaplacian_eq_zero_of_pderiv_eq_zero.md#frag-0fecd0c8) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`prod_mem_holomorphicData`](../../DualPair/HolomorphicData.lean/03-prod_mem_holomorphicData.md#frag-64ea4518) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
+- [`eval_heisenbergDeriv`](24-eval_heisenbergDeriv.md#frag-bd8b083f)
+- [`polyVector`](26-polyVector.md#frag-5dc10160)
+- [`fockMatrixCoeff_pderiv`](../OscillatorPair.lean/08-fockMatrixCoeff_pderiv.md#frag-7315f66f) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`fockMatrixCoeff_raiseOp`](../PolynomialVectors.lean/06-fockMatrixCoeff_raiseOp.md#frag-d1f0c8fd) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
+- [`fockMatrixCoeff_lowerOp`](../PolynomialVectors.lean/07-fockMatrixCoeff_lowerOp.md#frag-29f5f3f7) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
+- [`fockMatrixCoeff_raiseOp_lowerOp`](../PolynomialVectors.lean/08-fockMatrixCoeff_raiseOp_lowerOp.md#frag-842ceefc) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
+- [`fockInner_X_mul`](../PolynomialVectors.lean/09-fockInner_X_mul.md#frag-9f8a9919) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
+- [`valueAt_zero_polyVector_glOp_one`](../PolynomialVectors.lean/16-valueAt_zero_polyVector_glOp_one.md#frag-144aef0e) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
+- [`fockInner_raiseOp_eq_of_hasDerivAt`](../PolynomialVectors.lean/17-fockInner_raiseOp_eq_of_hasDerivAt.md#frag-40307a46) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
+- [`fockInner_lowerOp_eq_of_hasDerivAt`](../PolynomialVectors.lean/18-fockInner_lowerOp_eq_of_hasDerivAt.md#frag-0429652a) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
+- [`hasDerivAt_realWeil`](../PolynomialVectors.lean/19-hasDerivAt_realWeil.md#frag-8277e317) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
+- [`New.Fock.exists_norm_realHeisenbergOp_polyVector_le`](../WeightedNorms.lean/22-New.Fock.exists_norm_realHeisenbergOp_polyVector_le.md#frag-66c8f38b) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`Fock.lowerOp_comm`](../../../DiscreteSeries/Theta/FockDualPair.lean/03-Fock.lowerOp_comm.md#frag-9bea48ca) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
-- [`weilDeriv_one_kronecker_single`, `weilDeriv_single_kronecker_one`](../OscillatorPair.lean/22-weilDeriv_single_kronecker_one-and-1-more.md#frag-198d8d6e) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`fockLaplacian`](../../../DiscreteSeries/Theta/FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-328b6dd1) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
-- [`oscRowsUnit`](../../../DiscreteSeries/Theta/FockDualPair.lean/13-oscRowsUnit.md#frag-41c6c5e3) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
-- [`mapsTo_perpInDegree`](../../../DiscreteSeries/Theta/FockDualPair.lean/42-mapsTo_perpInDegree.md#frag-502b963b) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
-- [`sum_glOp_commutator`](../../../DiscreteSeries/Theta/FockDualPair.lean/14-sum_glOp_commutator.md#frag-5582430b) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
-- [`oscillatorRep_detTwist_inl`](../OscillatorPair.lean/24-oscillatorRep_detTwist_inl.md#frag-5c1e6ec4) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`oscRowsUnit_commutator`](../../../DiscreteSeries/Theta/FockDualPair.lean/16-oscRowsUnit_commutator.md#frag-6a666d59) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`oscRows_E_sub_centre`](../../../DiscreteSeries/Theta/CasimirComparison.lean/20-oscRows_E_sub_centre.md#frag-9d45326d) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
-- [`oscillatorRep_detTwist_inr`](../OscillatorPair.lean/23-oscillatorRep_detTwist_inr.md#frag-07101007) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`oscRowsUnit`](../../../DiscreteSeries/Theta/FockDualPair.lean/13-oscRowsUnit.md#frag-41c6c5e3) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`sum_glOp_commutator`](../../../DiscreteSeries/Theta/FockDualPair.lean/14-sum_glOp_commutator.md#frag-5582430b) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`oscRowsUnit_commutator`](../../../DiscreteSeries/Theta/FockDualPair.lean/16-oscRowsUnit_commutator.md#frag-6a666d59) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`fockLaplacian`](../../../DiscreteSeries/Theta/FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-328b6dd1) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`mapsTo_perpInDegree`](../../../DiscreteSeries/Theta/FockDualPair.lean/42-mapsTo_perpInDegree.md#frag-502b963b) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`weilDeriv_single_kronecker_one`, `weilDeriv_one_kronecker_single`](../OscillatorPair.lean/22-weilDeriv_single_kronecker_one-and-1-more.md#frag-7c847b08) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`oscillatorRep_detTwist_inl`](../OscillatorPair.lean/24-oscillatorRep_detTwist_inl.md#frag-5c1e6ec4) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 - [`isDerivedAction_detTwist`](../OscillatorPair.lean/18-isDerivedAction_detTwist.md#frag-291ad564) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`oscillatorRep_detTwist_inr`](../OscillatorPair.lean/23-oscillatorRep_detTwist_inr.md#frag-07101007) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`exists_hasDerivAt_realHeisenbergOp`](25-exists_hasDerivAt_realHeisenbergOp.md#frag-68a2149c)
+- [`hasDerivAt_realHeisenbergOp`](28-polyVector_apply-and-2-more.md#frag-a93f26ef)
 - [`fockMatrixCoeff_heisenbergDeriv_single`](../PolynomialVectors.lean/05-fockMatrixCoeff_heisenbergDeriv_single.md#frag-060c2ec9) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 - [`New.Fock.hasDerivAt_realHeisenbergOp_realHeisenbergOp`](../WeightedNorms.lean/21-New.Fock.hasDerivAt_realHeisenbergOp_realHeisenbergOp.md#frag-2bb1be32) · `src/Lib/Weil/Fock/WeightedNorms.lean`
-- [`exists_hasDerivAt_realHeisenbergOp`](25-exists_hasDerivAt_realHeisenbergOp.md#frag-4bdecd60)
-- [`hasDerivAt_realHeisenbergOp`](28-polyVector_apply-and-2-more.md#frag-a93f26ef)
 <!-- /frag:links -->
 
 <a id="frag-bd60e1f7"></a>

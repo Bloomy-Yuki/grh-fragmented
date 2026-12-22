@@ -48,7 +48,7 @@ content_hash: 2da20b7f8792
 ## 1 · `instance : c.maxIdeal.IsMaximal` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=be00f42c54a8 noted=be00f42c54a8 -->

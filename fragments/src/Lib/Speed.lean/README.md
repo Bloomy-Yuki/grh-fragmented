@@ -15,7 +15,7 @@
 | 3 | [`New.IsVoid`](03-New.IsVoid.md) | def | 74–75 | — | — | ⬜ | *not described yet* |
 | 4 | [`New.isEmpty_iff_isVoid`](04-New.isEmpty_iff_isVoid.md) | lemma | 78–81 | — | — | ⬜ | *not described yet* |
 
-**Used by files:** [Base.lean](../Base.lean/README.md)
+**Used by files:** [`src/Lib/Base.lean`](../Base.lean/README.md)
 
 **External packages:** `Mathlib`
 <!-- /frag:index -->

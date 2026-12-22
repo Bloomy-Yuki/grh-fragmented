@@ -32,7 +32,7 @@
 | 20 | [`exists_splitPlaces_forall_exists_mem_relations`](20-exists_splitPlaces_forall_exists_mem_relations.md) | theorem | 539–603 | — | — | ⬜ | *not described yet* |
 | 21 | [`exists_card_cocycles_le`](21-exists_card_cocycles_le.md) | theorem | 606–649 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CocycleCounts.lean](../CocycleCounts.lean/README.md) · [SelmerRelations.lean](../SelmerRelations.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`](../CocycleCounts.lean/README.md) · [`src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`](../SelmerRelations.lean/README.md)
 
-**Used by files:** [RelationsModL.lean](../RelationsModL.lean/README.md) · [Count.lean](../../../../New/Congruences/Selmer/Count.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`](../RelationsModL.lean/README.md) · [`src/New/Congruences/Selmer/Count.lean`](../../../../New/Congruences/Selmer/Count.lean/README.md)
 <!-- /frag:index -->

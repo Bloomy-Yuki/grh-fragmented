@@ -45,19 +45,19 @@ content_hash: 9e7c3b715007
 - [`gram_besselLatticeBasis`](../../Bessel/Basic.lean/42-gram_besselLatticeBasis.md#frag-39292cb7) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
-- [`frameGram_translateByClassReps`](27-frameGram_translateByClassReps.md#frag-06eb490b)
 - [`gram_classCoordX₀`](../../RemainingTerms/BorderedDeterminant.lean/09-gram_classCoordX0.md#frag-11a7715d) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
-- [`isIntMatrix_ideleM_inv_smul_eichler`](../ReducedPoints.lean/04-isIntMatrix_ideleM_inv_smul_eichler.md#frag-7b8d6270) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`exists_eichler_classUnipotent`](../ReducedPoints.lean/06-exists_eichler_classUnipotent.md#frag-a8d16093) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 - [`classCoord_gram`](../../RemainingTerms/BorderedDeterminant.lean/10-classCoord_gram.md#frag-d90977c2) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`frameMiddle_translateByClassReps_mul_classCoordX₀`](../../RemainingTerms/FrameParts.lean/15-frameMiddle_translateByClassReps_mul_classCoordX0.md#frag-db042096) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`isIntMatrix_ideleM_inv_smul_eichler`](../ReducedPoints.lean/04-isIntMatrix_ideleM_inv_smul_eichler.md#frag-7b8d6270) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`exists_eichler_classUnipotent`](../ReducedPoints.lean/06-exists_eichler_classUnipotent.md#frag-a8d16093) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`frameGram_translateByClassReps`](27-frameGram_translateByClassReps.md#frag-06eb490b)
 <!-- /frag:links -->
 
 <a id="frag-a68e1812"></a>
 ## 1 · `classCoord_conj_splitGram` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1c51160494c7 noted=1c51160494c7 -->

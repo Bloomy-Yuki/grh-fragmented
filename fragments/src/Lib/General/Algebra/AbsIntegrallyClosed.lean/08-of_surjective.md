@@ -47,7 +47,7 @@ content_hash: c0458549a13c
 ## 1 · `of_surjective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=58d33f7ddae1 noted=58d33f7ddae1 -->

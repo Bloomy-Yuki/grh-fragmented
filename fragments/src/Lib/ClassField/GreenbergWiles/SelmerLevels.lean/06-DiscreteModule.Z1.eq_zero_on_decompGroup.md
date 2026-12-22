@@ -48,15 +48,15 @@ content_hash: ba77a456a5d4
 - [`cocycleKer`](../../Places/DecompositionCompletion.lean/21-cocycleKer.md#frag-0fcfb68b) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 
 **Used by:**
-- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 - [`card_mul_pow_le`](../SelmerRelations.lean/03-card_mul_pow_le.md#frag-a7413c33) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
+- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-4e2265dc"></a>
 ## 1 · `DiscreteModule.Z1.eq_zero_on_decompGroup` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2af426743c60 noted=2af426743c60 -->

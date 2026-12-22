@@ -39,19 +39,19 @@ content_hash: 3057b4cc17c2
 - [`polyChar`](05-polyChar.md#frag-d46b4779)
 
 **Used by:**
-- [`map_augmentationIdeal_le_tieIdeal`, `mul_mem_tieIdeal`](17-ker_le_tieIdeal-and-3-more.md#frag-0fab5fe6)
-- [`tieIdeal_le`](35-tieIdeal_le.md#frag-180b7fea)
-- [`sub_one_smul_normaliserRow_mem_tiedRows`](31-sub_one_smul_normaliserRow_mem_tiedRows.md#frag-1dc8623e)
-- [`rowValue_mem_augmentationIdeal`](24-polyAction_rowValue_coordRows_of_areCoordinates-and-2-more.md#frag-7593a571)
 - [`exists_mulVec_eq_add_mul_of_mem_tiedRows`](../RibetLemma.lean/04-exists_mulVec_eq_add_mul_of_mem_tiedRows.md#frag-c2a5e825) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
 - [`tieIdeal`](16-tieIdeal.md#frag-cf6e9ab8)
+- [`map_augmentationIdeal_le_tieIdeal`, `mul_mem_tieIdeal`](17-ker_le_tieIdeal-and-3-more.md#frag-0fab5fe6)
+- [`rowValue_mem_augmentationIdeal`](24-polyAction_rowValue_coordRows_of_areCoordinates-and-2-more.md#frag-7593a571)
+- [`sub_one_smul_normaliserRow_mem_tiedRows`](31-sub_one_smul_normaliserRow_mem_tiedRows.md#frag-1dc8623e)
+- [`tieIdeal_le`](35-tieIdeal_le.md#frag-180b7fea)
 <!-- /frag:links -->
 
 <a id="frag-d3256818"></a>
 ## 1 · `augmentationIdeal` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b5515a570b34 noted=b5515a570b34 -->

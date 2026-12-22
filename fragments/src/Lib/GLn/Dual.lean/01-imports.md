@@ -35,16 +35,17 @@ content_hash: 26e7a3bd61c8
 <!-- frag:links -->
 **Source:** [`src/Lib/GLn/Dual.lean` L2–78](../../../../../src/Lib/GLn/Dual.lean#L2-L78) · **File overview:** [Dual.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/GLn/SchurModule/SchurNorm.lean`](../SchurModule/SchurNorm.lean/README.md)
+- [`src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`](../../General/LinearAlgebra/BlockEmbeddings.lean/README.md)
+- [`src/Lib/General/LinearAlgebra/MatrixNormBounds.lean`](../../General/LinearAlgebra/MatrixNormBounds.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-463712e3"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=68c20caa2090 noted=68c20caa2090 -->
@@ -57,10 +58,7 @@ import Lib.General.LinearAlgebra.MatrixNormBounds
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-8fa60c85"></a>

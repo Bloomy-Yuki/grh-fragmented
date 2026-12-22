@@ -50,7 +50,7 @@ content_hash: 86f5b1d21dae
 ## 1 · `IsSlice.fibreIntegral_conj_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=010333736225 noted=010333736225 -->

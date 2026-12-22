@@ -46,17 +46,17 @@ content_hash: f6d945bf8a7f
 - [`paramsCorrespond_grid_succ_left`](../../../UpperBound/Objects/Parameters.lean/44-paramsCorrespond_grid_succ_left.md#frag-e646c08b) · `src/New/UpperBound/Objects/Parameters.lean`
 
 **Used by:**
-- [`exists_squareLaw_grid_hasAbsUpToNormPower`](../Turns.lean/28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-2502717f) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](../LastPath.lean/36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-25f1e4a0) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`isProportional_of_columnPeriod`](../DiagonalTurns.lean/19-isProportional_of_columnPeriod.md#frag-313f0456) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`IsProportional.exists_rowPeriod_eq_mul`](../DiagonalTurns.lean/20-IsProportional.exists_rowPeriod_eq_mul.md#frag-65c232af) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](../LastPath.lean/36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-25f1e4a0) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`exists_squareLaw_grid_hasAbsUpToNormPower`](../Turns.lean/28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-2502717f) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 <!-- /frag:links -->
 
 <a id="frag-7f62d0a1"></a>
 ## 1 · `isEdgeFamily_grid_succ_left` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=20af6ce2077e noted=20af6ce2077e -->

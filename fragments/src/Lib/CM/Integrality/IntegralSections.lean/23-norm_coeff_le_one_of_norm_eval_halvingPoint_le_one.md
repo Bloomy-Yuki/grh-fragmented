@@ -53,7 +53,7 @@ content_hash: ccbe1f722016
 ## 1 · `norm_coeff_le_one_of_norm_eval_halvingPoint_le_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aadc3ba289f1 noted=aadc3ba289f1 -->

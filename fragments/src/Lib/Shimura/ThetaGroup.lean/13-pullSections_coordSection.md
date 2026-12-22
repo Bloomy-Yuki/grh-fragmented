@@ -48,7 +48,7 @@ content_hash: 49029c5eeb3a
 ## 1 · `pullSections_coordSection` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=505a8975dcca noted=505a8975dcca -->

@@ -42,15 +42,15 @@ content_hash: ecc3e51b9ae1
 - [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`IsCutBessel.partialCorrelationProduct_top_eq`](06-IsCutBessel.partialCorrelationProduct_top_eq.md#frag-d0b00d0d)
 - [`IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry`](05-IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry.md#frag-de2c8602)
+- [`IsCutBessel.partialCorrelationProduct_top_eq`](06-IsCutBessel.partialCorrelationProduct_top_eq.md#frag-d0b00d0d)
 <!-- /frag:links -->
 
 <a id="frag-7627ee07"></a>
 ## 1 · `IsCutBessel.inner_embedH_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7ec3e879dcf2 noted=7ec3e879dcf2 -->

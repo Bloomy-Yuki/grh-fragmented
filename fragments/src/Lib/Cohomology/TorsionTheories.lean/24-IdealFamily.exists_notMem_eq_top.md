@@ -39,15 +39,15 @@ content_hash: 1fd9177e968c
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`isZariskiLocallyTop_preimage_topLocus_inf_sup`](../../PadicComparison/Duality/LineIntegration.lean/07-isZariskiLocallyTop_preimage_topLocus_inf_sup.md#frag-267bc5c0) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`Theory.isZariskiLocallyTop_ker_toZerosCoeff`](35-Theory.isZariskiLocallyTop_ker_toZerosCoeff.md#frag-bdec33a7)
+- [`isZariskiLocallyTop_preimage_topLocus_inf_sup`](../../PadicComparison/Duality/LineIntegration.lean/07-isZariskiLocallyTop_preimage_topLocus_inf_sup.md#frag-267bc5c0) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-9a50659f"></a>
 ## 1 · `IdealFamily.exists_notMem_eq_top` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a6f7d85557f8 noted=a6f7d85557f8 -->

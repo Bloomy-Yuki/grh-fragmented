@@ -35,16 +35,15 @@ content_hash: 9eef4b6a4120
 <!-- frag:links -->
 **Source:** [`src/Lib/Analytic/PolyaVinogradov.lean` L2–27](../../../../../src/Lib/Analytic/PolyaVinogradov.lean#L2-L27) · **File overview:** [PolyaVinogradov.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Analytic/ZeroSymmetry.lean`](../ZeroSymmetry.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-5427a876"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0914bbfc73bb noted=0914bbfc73bb -->
@@ -55,10 +54,7 @@ import Lib.Analytic.ZeroSymmetry
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-58c53ef4"></a>

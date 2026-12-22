@@ -41,10 +41,10 @@ content_hash: b147bb521ea7
 - [`map_conjTranspose_mul_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-e0ecec14) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`exists_eq_markedReflection_iff_of_ratConj_eq`](../../Transfer/MarkedPairs.lean/06-exists_eq_markedReflection_iff_of_ratConj_eq.md#frag-794a5a2c) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
 - [`isReflection_markedReflection`](../../Transfer/MarkedPairs.lean/05-isReflection_markedReflection.md#frag-c1b07c1d) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
-- [`ThetaFamily.IsPointOf.eq_iff`](../../IntegralModel/UniversalFamily.lean/24-ThetaFamily.IsPointOf.eq_iff.md#frag-2439ad38) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`exists_eq_markedReflection_iff_of_ratConj_eq`](../../Transfer/MarkedPairs.lean/06-exists_eq_markedReflection_iff_of_ratConj_eq.md#frag-794a5a2c) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
 - [`IsSignedFrameFor.conjTranspose_mul_mul_eq_smul`](../../HeckeTower/HeckeData.lean/39-IsSignedFrameFor.conjTranspose_mul_mul_eq_smul.md#frag-84da863a) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`ThetaFamily.IsPointOf.eq_iff`](../../IntegralModel/UniversalFamily.lean/24-ThetaFamily.IsPointOf.eq_iff.md#frag-2439ad38) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`New.Variety.finite_isSignedFrame_classes`](../../TraceFormula/DefiniteTrace.lean/08-New.Variety.finite_isSignedFrame_classes.md#frag-ca73edd8) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
 - [`IsSignedFrame.mul`](11-IsSignedFrame.mul.md#frag-fc5b3bf4)
 <!-- /frag:links -->

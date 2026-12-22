@@ -55,7 +55,7 @@ content_hash: 325e3dbd51ca
 ## 1 · `weylRatio_succ_mul_floorWeyl_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d4065b4495ac noted=d4065b4495ac -->

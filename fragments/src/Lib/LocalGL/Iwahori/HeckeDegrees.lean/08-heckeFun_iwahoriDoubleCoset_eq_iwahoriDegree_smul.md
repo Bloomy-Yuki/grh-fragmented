@@ -37,12 +37,14 @@ content_hash: c9f615b28bf3
 **Source:** [`src/Lib/LocalGL/Iwahori/HeckeDegrees.lean` L209–250](../../../../../../src/Lib/LocalGL/Iwahori/HeckeDegrees.lean#L209-L250) · **File overview:** [HeckeDegrees.lean](README.md)
 
 **Depends on:**
+- [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`levelSpace`, `heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`iwahoriDoubleCoset`](../ParahoricStructure.lean/31-smoothVectors-and-3-more.md#frag-9a95b5bd) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`iwahoriDegree`](02-iwahoriDegree.md#frag-ce8385b8)
+- [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`UnitriangularClasses`, `unitriangularOfClasses`](06-UnitriangularClasses-and-1-more.md#frag-537cca4a)
 - [`genIndex_eq_inv_norm`](../../../Adelic/Adeles/IdeleModulus.lean/15-genIndex_eq_inv_norm.md#frag-7444d2d4) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
@@ -54,8 +56,8 @@ content_hash: c9f615b28bf3
 - [`heckeFun_iwahoriDoubleCoset_eq_card_smul`](04-heckeFun_iwahoriDoubleCoset_eq_card_smul.md#frag-7f6f6834)
 
 **Used by:**
-- [`heckeCoset_mulSingle_zero_eq`](10-heckeCoset_mulSingle_zero_eq.md#frag-2e695a05)
 - [`heckeFun_iwahoriDoubleCoset_mul`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/22-heckeFun_iwahoriDoubleCoset_mul.md#frag-b2a605ca) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`heckeCoset_mulSingle_zero_eq`](10-heckeCoset_mulSingle_zero_eq.md#frag-2e695a05)
 <!-- /frag:links -->
 
 <a id="frag-86ef9f53"></a>
@@ -77,7 +79,7 @@ over `i < j`, the number of cosets in `K t K / K`. -/
     heckeFun ρ proIwahori ((iwahoriDoubleCoset t).indicator 1) x =
       iwahoriDegree t • compactMean ρ proIwahori (ρ (diagGL t) x) := by
 ```
-<sub>`frag:86ef9f53` · L209–217 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06), [`iwahoriDoubleCoset`](../ParahoricStructure.lean/31-smoothVectors-and-3-more.md#frag-9a95b5bd), [`iwahoriDegree`](02-iwahoriDegree.md#frag-ce8385b8), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88)</sub>
+<sub>`frag:86ef9f53` · L209–217 · uses [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06), [`iwahoriDoubleCoset`](../ParahoricStructure.lean/31-smoothVectors-and-3-more.md#frag-9a95b5bd), [`iwahoriDegree`](02-iwahoriDegree.md#frag-ce8385b8) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

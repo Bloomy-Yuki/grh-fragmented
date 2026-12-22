@@ -61,8 +61,8 @@ content_hash: 561f5ee80f13
 - [`floorOf_besselFrame`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-857f6589) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`Gauge.formIntegrandL1Norm_sq_le_of_heads`](22-Gauge.formIntegrandL1Norm_sq_le_of_heads.md#frag-5d994a7c)
 - [`Gauge.lintegral_section_le`](21-Gauge.lintegral_section_le.md#frag-72b67ed6)
+- [`Gauge.formIntegrandL1Norm_sq_le_of_heads`](22-Gauge.formIntegrandL1Norm_sq_le_of_heads.md#frag-5d994a7c)
 <!-- /frag:links -->
 
 <a id="frag-a8560d82"></a>

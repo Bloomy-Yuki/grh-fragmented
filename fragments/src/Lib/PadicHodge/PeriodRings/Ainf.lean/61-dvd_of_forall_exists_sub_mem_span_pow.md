@@ -44,10 +44,10 @@ content_hash: c30246044a21
 - [`Ainf.mem_radical_of_not_isUnit`](59-Ainf.mem_radical_of_not_isUnit.md#frag-6970afc5)
 
 **Used by:**
+- [`dvd_dotProduct_of_spanning`](../../Kisin/PeriodMatrixBasis.lean/25-dvd_dotProduct_of_spanning.md#frag-e7048d11) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`Ainf.isAdicComplete_span_pair`](65-Ainf.isAdicComplete_span_pair.md#frag-43a5810b)
 - [`dvd_of_algebraMap_BPlus_dvd`](../CrystallineRings.lean/31-dvd_of_algebraMap_BPlus_dvd.md#frag-7a3fe29e) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`mu_sq_dvd_smul_mu_sub`](../DeRhamPeriods.lean/04-mu_sq_dvd_smul_mu_sub.md#frag-a629c802) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
-- [`dvd_dotProduct_of_spanning`](../../Kisin/PeriodMatrixBasis.lean/25-dvd_dotProduct_of_spanning.md#frag-e7048d11) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 <!-- /frag:links -->
 
 <a id="frag-fc433b1d"></a>

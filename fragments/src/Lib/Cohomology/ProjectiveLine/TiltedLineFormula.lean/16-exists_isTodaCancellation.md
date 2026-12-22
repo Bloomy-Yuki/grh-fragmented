@@ -53,8 +53,8 @@ content_hash: 9a77b4f19826
 - [`map_homClass`](../../Hodge/CupProduct.lean/18-map_of-and-1-more.md#frag-2c6df2ef) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
-- [`exists_isTodaCancellation_etaClass_of_squares`](22-exists_isTodaCancellation_etaClass_of_squares.md#frag-00776d78)
 - [`projSpace.exists_hodgeTateMap_pointClass_line`](../../PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`exists_isTodaCancellation_etaClass_of_squares`](22-exists_isTodaCancellation_etaClass_of_squares.md#frag-00776d78)
 <!-- /frag:links -->
 
 <a id="frag-f2e36871"></a>

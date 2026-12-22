@@ -40,19 +40,19 @@ content_hash: cc97e569ae47
 - [`expSubst_add`](12-expSubst_add.md#frag-2cb94f33)
 
 **Used by:**
-- [`rescale_thetaProd_eq_mul_expSubst`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/15-rescale_thetaProd_eq_mul_expSubst.md#frag-10c11d76) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`expSubst_nsmul`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/13-expSubst_nsmul-and-2-more.md#frag-1a6ed0cd) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`prod_rescale_theta_mem`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/23-prod_rescale_theta_mem.md#frag-30b4c979) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
 - [`expSubst_negLogThetaPart_sub_mem`](../../../../New/Derivatives/FormalGroup/Exponent.lean/14-expSubst_negLogThetaPart_sub_mem.md#frag-3943a946) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`norm_piPrime_le_norm_natCast`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/06-norm_piPrime_le_norm_natCast.md#frag-15fbfb1c) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`norm_pow_le_norm_factorial_succ`](../SeriesBounds.lean/12-norm_pow_le_norm_factorial_succ.md#frag-38e2cb3a) · `src/Lib/General/Algebra/SeriesBounds.lean`
-- [`rpow_pow_le_norm_factorial_succ`](../../../../New/Derivatives/Sharpness/OneCurve.lean/04-rpow_pow_le_norm_factorial_succ.md#frag-5a78ab1e) · `src/New/Derivatives/Sharpness/OneCurve.lean`
-- [`leastValLE_partnerDegree_of_isCouplingFamily`](../../../../New/Derivatives/Sharpness/Couplings.lean/27-leastValLE_partnerDegree_of_isCouplingFamily.md#frag-74475a75) · `src/New/Derivatives/Sharpness/Couplings.lean`
-- [`norm_natCast_prod_eq_rpow_neg_sum`](../../../../New/Derivatives/Sharpness/BoundAttained.lean/08-norm_natCast_prod_eq_rpow_neg_sum.md#frag-7b8e801f) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
-- [`Selmer.DenominatorLe.norm_inner_starProjection_le`](../../../../New/OneLift/HeckeValues/CentralAction.lean/15-Selmer.DenominatorLe.norm_inner_starProjection_le.md#frag-7d61dc16) · `src/New/OneLift/HeckeValues/CentralAction.lean`
+- [`expSubst_nsmul`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/13-expSubst_nsmul-and-2-more.md#frag-1a6ed0cd) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`rescale_thetaProd_eq_mul_expSubst`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/15-rescale_thetaProd_eq_mul_expSubst.md#frag-10c11d76) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`prod_rescale_theta_mem`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/23-prod_rescale_theta_mem.md#frag-30b4c979) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
 - [`rpow_le_norm_factorial`](15-rpow_le_norm_factorial.md#frag-ae435e7c)
-- [`leastValLE_of_unit_coefficients`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/30-leastValLE_of_unit_coefficients.md#frag-b927e36c) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
+- [`norm_pow_le_norm_factorial_succ`](../SeriesBounds.lean/12-norm_pow_le_norm_factorial_succ.md#frag-38e2cb3a) · `src/Lib/General/Algebra/SeriesBounds.lean`
 - [`norm_prod_factorial_le`](../../../../New/Derivatives/Divisibility/Count.lean/02-norm_prod_factorial_le.md#frag-ebc92bef) · `src/New/Derivatives/Divisibility/Count.lean`
+- [`norm_piPrime_le_norm_natCast`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/06-norm_piPrime_le_norm_natCast.md#frag-15fbfb1c) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`norm_natCast_prod_eq_rpow_neg_sum`](../../../../New/Derivatives/Sharpness/BoundAttained.lean/08-norm_natCast_prod_eq_rpow_neg_sum.md#frag-7b8e801f) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
+- [`leastValLE_partnerDegree_of_isCouplingFamily`](../../../../New/Derivatives/Sharpness/Couplings.lean/27-leastValLE_partnerDegree_of_isCouplingFamily.md#frag-74475a75) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`leastValLE_of_unit_coefficients`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/30-leastValLE_of_unit_coefficients.md#frag-b927e36c) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
+- [`rpow_pow_le_norm_factorial_succ`](../../../../New/Derivatives/Sharpness/OneCurve.lean/04-rpow_pow_le_norm_factorial_succ.md#frag-5a78ab1e) · `src/New/Derivatives/Sharpness/OneCurve.lean`
+- [`Selmer.DenominatorLe.norm_inner_starProjection_le`](../../../../New/OneLift/HeckeValues/CentralAction.lean/15-Selmer.DenominatorLe.norm_inner_starProjection_le.md#frag-7d61dc16) · `src/New/OneLift/HeckeValues/CentralAction.lean`
 <!-- /frag:links -->
 
 <a id="frag-a42980bf"></a>

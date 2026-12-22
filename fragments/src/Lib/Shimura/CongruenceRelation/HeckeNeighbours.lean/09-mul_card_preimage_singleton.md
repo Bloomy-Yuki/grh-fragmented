@@ -45,7 +45,7 @@ content_hash: 8371a7e5ebd6
 ## 1 · `mul_card_preimage_singleton` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=71f13b9d4d6f noted=71f13b9d4d6f -->

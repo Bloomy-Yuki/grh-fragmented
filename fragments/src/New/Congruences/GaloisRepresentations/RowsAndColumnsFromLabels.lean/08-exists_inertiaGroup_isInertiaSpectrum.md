@@ -54,8 +54,8 @@ content_hash: bcd1134028b2
 - [`exists_isInertiaSpectrum_chosenPlace`](07-exists_isInertiaSpectrum_chosenPlace.md#frag-1af16213)
 
 **Used by:**
-- [`pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove`](../../FirstOrder/TraceRelations.lean/29-pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove.md#frag-25a8f56a) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`isTameType_of_mem_placesAboveM`](../../FirstOrder/TraceRelations.lean/24-isTameType_of_mem_placesAboveM.md#frag-8c0d5bae) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove`](../../FirstOrder/TraceRelations.lean/29-pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove.md#frag-25a8f56a) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le`](09-IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le.md#frag-d164db01)
 <!-- /frag:links -->
 

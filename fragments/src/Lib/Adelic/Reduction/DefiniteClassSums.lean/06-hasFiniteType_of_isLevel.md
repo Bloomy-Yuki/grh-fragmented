@@ -52,7 +52,7 @@ content_hash: 9d65326a1e40
 ## 1 · `hasFiniteType_of_isLevel` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=67a196767807 noted=67a196767807 -->

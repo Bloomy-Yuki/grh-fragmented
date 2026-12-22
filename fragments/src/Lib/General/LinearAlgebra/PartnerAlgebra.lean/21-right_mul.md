@@ -44,8 +44,8 @@ content_hash: b013056e9957
 
 **Used by:**
 - [`apply_invLastRows_eq_of_isPrimitiveMatrix`](../../../../New/Determinant/Exchange/MatchingPartners.lean/23-apply_invLastRows_eq_of_isPrimitiveMatrix.md#frag-0d3d1fc3) · `src/New/Determinant/Exchange/MatchingPartners.lean`
-- [`_root_.New.AreMatched.right_eq_pow_mul_apply_smul`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/07-_root_.New.AreMatched.right_eq_pow_mul_apply_smul.md#frag-3b818e44) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`match_mul_stdColDatum_translate`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/04-match_mul_stdColDatum_translate.md#frag-9c424f19) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`_root_.New.AreMatched.right_eq_pow_mul_apply_smul`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/07-_root_.New.AreMatched.right_eq_pow_mul_apply_smul.md#frag-3b818e44) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-15f7210c"></a>

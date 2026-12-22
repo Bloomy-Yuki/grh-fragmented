@@ -52,7 +52,7 @@ content_hash: a0189e5d71c4
 ## 1 · `valuation_star` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5a33d24bab17 noted=5a33d24bab17 -->

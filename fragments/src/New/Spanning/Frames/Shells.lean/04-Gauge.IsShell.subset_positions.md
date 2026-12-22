@@ -50,7 +50,7 @@ content_hash: c6dc0b714878
 ## 1 · `Gauge.IsShell.subset_positions` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=160e7ac13ec1 noted=160e7ac13ec1 -->

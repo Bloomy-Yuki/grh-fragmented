@@ -47,7 +47,7 @@ content_hash: c462bbfe210b
 ## 1 · `mem_heckeGenEigenspace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=75c8b9ca2a85 noted=75c8b9ca2a85 -->

@@ -44,9 +44,9 @@ content_hash: 6f77c0029f6c
 
 **Used by:**
 - [`lintegral_contentIndex_pow_le`](15-lintegral_contentIndex_pow_le.md#frag-50bc9609)
-- [`exists_denominator_ideal`](../../../../New/Spanning/Frames/FiniteShells.lean/03-exists_denominator_ideal.md#frag-5c00ccd3) · `src/New/Spanning/Frames/FiniteShells.lean`
-- [`exists_ideal_depth_eq`](../../../../New/Spanning/Frames/FiniteDepth.lean/05-exists_ideal_depth_eq.md#frag-ac209348) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`lintegral_enorm_classGaussSum_le_idealZeta`](../SemilocalDensityBounds.lean/04-lintegral_enorm_classGaussSum_le_idealZeta.md#frag-bb9d19a2) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
+- [`exists_ideal_depth_eq`](../../../../New/Spanning/Frames/FiniteDepth.lean/05-exists_ideal_depth_eq.md#frag-ac209348) · `src/New/Spanning/Frames/FiniteDepth.lean`
+- [`exists_denominator_ideal`](../../../../New/Spanning/Frames/FiniteShells.lean/03-exists_denominator_ideal.md#frag-5c00ccd3) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`modulus_le_inv_of_le_cardQuot`](../../../../New/Spanning/Frames/FiniteShells.lean/17-modulus_le_inv_of_le_cardQuot.md#frag-e39b43f6) · `src/New/Spanning/Frames/FiniteShells.lean`
 <!-- /frag:links -->
 

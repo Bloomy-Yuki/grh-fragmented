@@ -42,15 +42,15 @@ content_hash: 05086b954cbf
 
 **Used by:**
 - [`leadingMinor_weylElem_mul`](04-leadingMinor_weylElem_mul.md#frag-2a5d8347)
-- [`Filling.frameDisc_weylElem_mul`](../../../../New/Spanning/Unfolding/Link.lean/14-Filling.frameDisc_weylElem_mul.md#frag-9db9c5b6) · `src/New/Spanning/Unfolding/Link.lean`
 - [`leadingMinor_weylElem_mul_of_last_entry`](05-leadingMinor_weylElem_mul_of_last_entry.md#frag-cd24852e)
+- [`Filling.frameDisc_weylElem_mul`](../../../../New/Spanning/Unfolding/Link.lean/14-Filling.frameDisc_weylElem_mul.md#frag-9db9c5b6) · `src/New/Spanning/Unfolding/Link.lean`
 <!-- /frag:links -->
 
 <a id="frag-50faa351"></a>
 ## 1 · `frameGram_weylElem_mul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=55ad2e078928 noted=55ad2e078928 -->

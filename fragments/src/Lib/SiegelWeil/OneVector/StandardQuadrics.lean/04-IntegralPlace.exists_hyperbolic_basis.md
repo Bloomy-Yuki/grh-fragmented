@@ -42,10 +42,10 @@ content_hash: 9cb6807d0e43
 - [`card_eq_card_pair_sum`](03-card_eq_card_pair_sum.md#frag-d031cb7a)
 
 **Used by:**
-- [`IntegralPlace.ae_normFiberMeasure_dotProduct_eq`](../../../../New/Spanning/Frames/FiberMeasures.lean/14-IntegralPlace.ae_normFiberMeasure_dotProduct_eq.md#frag-0dd72183) · `src/New/Spanning/Frames/FiberMeasures.lean`
 - [`IntegralPlace.exists_kernel_isDisintegration_le`](06-IntegralPlace.exists_kernel_isDisintegration_le.md#frag-249e0c6c)
-- [`HyperbolicBasis.integral_floorQuadricMeasure_top`](../../../../New/Spanning/Frames/FiberMeasures.lean/19-HyperbolicBasis.integral_floorQuadricMeasure_top.md#frag-821ef285) · `src/New/Spanning/Frames/FiberMeasures.lean`
 - [`IntegralPlace.isDisintegration_normFiberMeasure`](../../../../New/Spanning/Frames/FiberMeasures.lean/11-IntegralPlace.isDisintegration_normFiberMeasure.md#frag-9d5dbdd7) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`IntegralPlace.ae_normFiberMeasure_dotProduct_eq`](../../../../New/Spanning/Frames/FiberMeasures.lean/14-IntegralPlace.ae_normFiberMeasure_dotProduct_eq.md#frag-0dd72183) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`HyperbolicBasis.integral_floorQuadricMeasure_top`](../../../../New/Spanning/Frames/FiberMeasures.lean/19-HyperbolicBasis.integral_floorQuadricMeasure_top.md#frag-821ef285) · `src/New/Spanning/Frames/FiberMeasures.lean`
 <!-- /frag:links -->
 
 <a id="frag-27549d9b"></a>

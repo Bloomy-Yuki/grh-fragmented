@@ -52,7 +52,7 @@ content_hash: fc35cb5f2269
 ## 1 · `IsShortPair.invariant_span` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=08f98509b66f noted=08f98509b66f -->

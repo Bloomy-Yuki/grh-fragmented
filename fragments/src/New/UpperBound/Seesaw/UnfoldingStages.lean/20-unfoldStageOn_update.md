@@ -52,7 +52,7 @@ content_hash: a9a98c70f344
 ## 1 · `unfoldStageOn_update` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1e2b8d619035 noted=1e2b8d619035 -->

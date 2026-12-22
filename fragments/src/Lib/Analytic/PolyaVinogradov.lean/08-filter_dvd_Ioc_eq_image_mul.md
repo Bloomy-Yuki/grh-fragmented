@@ -45,7 +45,7 @@ content_hash: 8a49685e70e4
 ## 1 · `filter_dvd_Ioc_eq_image_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0697329787b7 noted=0697329787b7 -->

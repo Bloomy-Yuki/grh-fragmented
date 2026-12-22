@@ -46,15 +46,15 @@ content_hash: 8d652dcfd33e
 - [`kernelWeight_of_eq_one`](17-kernelWeight_of_eq_one-and-5-more.md#frag-5cd657bf)
 
 **Used by:**
-- [`hasHolGap_conjHolomorphicWeight`](27-hasHolGap_conjHolomorphicWeight.md#frag-1e18b5d1)
 - [`isKDominant_conjHolomorphicWeight`](25-isKDominant_conjHolomorphicWeight.md#frag-4f89f03c)
+- [`hasHolGap_conjHolomorphicWeight`](27-hasHolGap_conjHolomorphicWeight.md#frag-1e18b5d1)
 <!-- /frag:links -->
 
 <a id="frag-3371886c"></a>
 ## 1 · `conjHolomorphicWeight_of_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b8c42631ec85 noted=b8c42631ec85 -->

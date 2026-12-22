@@ -46,9 +46,9 @@ content_hash: 5cb0ec6dc5b2
 - [`map_mulVec_addHaar_eq_smul`](../../../General/Analysis/GaussianIntegral.lean/08-map_mulVec_addHaar_eq_smul.md#frag-e6e17073) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 
 **Used by:**
+- [`IsUnimodularHaar.of_freeEntries`](07-IsUnimodularHaar.of_freeEntries.md#frag-dbf9081c)
 - [`injective_freeEntries_besselU`](16-injective_freeEntries_besselU.md#frag-5d1dd162)
 - [`measurePreserving_freeEntries_besselHaar`](18-measurePreserving_freeEntries_besselHaar.md#frag-aafeb073)
-- [`IsUnimodularHaar.of_freeEntries`](07-IsUnimodularHaar.of_freeEntries.md#frag-dbf9081c)
 <!-- /frag:links -->
 
 <a id="frag-88e8f5c3"></a>

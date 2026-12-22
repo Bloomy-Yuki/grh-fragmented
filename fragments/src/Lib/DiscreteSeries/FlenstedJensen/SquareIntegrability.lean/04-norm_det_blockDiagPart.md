@@ -42,8 +42,8 @@ content_hash: 072b02857ec8
 - [`U.principalMinor_compl`](../../../General/LinearAlgebra/HermitianMatrices.lean/13-U.principalMinor_compl-and-1-more.md#frag-869a1acc) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`U.principalMinor_sign_ne_zero`](05-U.principalMinor_sign_ne_zero.md#frag-3295cdc5)
 - [`New.Orbital.sq_norm_mul_norm_prod_sub_le`](../../Character/MultiplicityOrbitalIntegral.lean/09-New.Orbital.sq_norm_mul_norm_prod_sub_le.md#frag-914ca194) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`U.principalMinor_sign_ne_zero`](05-U.principalMinor_sign_ne_zero.md#frag-3295cdc5)
 <!-- /frag:links -->
 
 <a id="frag-67d2204d"></a>

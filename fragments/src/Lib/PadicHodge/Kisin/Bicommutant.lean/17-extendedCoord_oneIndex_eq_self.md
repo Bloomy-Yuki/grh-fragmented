@@ -48,14 +48,14 @@ content_hash: 62d5349b8cb5
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`exists_mul_eq_one_add_z_smul`](../../RadiusLemma.lean/18-exists_mul_eq_one_add_z_smul.md#frag-057dffc3) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`tau_mul_z_dvd_smul_sub`](../../RadiusLemma.lean/08-tau_mul_z_dvd_smul_sub.md#frag-46ea0f34) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`mem_S_of_E_pow_mul_mem_bicommutant`](../../RadiusLemma.lean/05-mem_S_of_E_pow_mul_mem_bicommutant.md#frag-519d5359) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`frobEnd_mem_bicommutant`](24-frobEnd_mem_bicommutant.md#frag-6358c709)
 - [`adjoinEDivPClosure_eq_bicommutant`](22-adjoinEDivPClosure_eq_bicommutant.md#frag-71f2f3db)
+- [`frobEnd_mem_bicommutant`](24-frobEnd_mem_bicommutant.md#frag-6358c709)
 - [`eventually_exists_pow_mul_eq_add_z_mul`](27-eventually_exists_pow_mul_eq_add_z_mul.md#frag-9aa8634d)
+- [`mem_S_of_E_pow_mul_mem_bicommutant`](../../RadiusLemma.lean/05-mem_S_of_E_pow_mul_mem_bicommutant.md#frag-519d5359) · `src/Lib/PadicHodge/RadiusLemma.lean`
+- [`tau_mul_z_dvd_smul_sub`](../../RadiusLemma.lean/08-tau_mul_z_dvd_smul_sub.md#frag-46ea0f34) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`extendedCoord_oneIndex_ev`](../../RadiusLemma.lean/11-extendedCoord_oneIndex_ev.md#frag-ab823ec2) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`exists_ainfToBPlus_eq_p_pow_mul_sub_z_mul`](../../RadiusLemma.lean/15-exists_ainfToBPlus_eq_p_pow_mul_sub_z_mul.md#frag-fd6f7cf7) · `src/Lib/PadicHodge/RadiusLemma.lean`
+- [`exists_mul_eq_one_add_z_smul`](../../RadiusLemma.lean/18-exists_mul_eq_one_add_z_smul.md#frag-057dffc3) · `src/Lib/PadicHodge/RadiusLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-e1403f17"></a>

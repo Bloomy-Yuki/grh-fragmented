@@ -40,10 +40,10 @@ content_hash: cec1b659ca89
 
 **Used by:**
 - [`New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zero`](../DimensionFormula.lean/26-New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zer.md#frag-1671cd88) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
-- [`LatticeForm.HasShiftBound.of_isPosRiemann_sub`](../../GoodReduction/TorsionSizes.lean/19-LatticeForm.HasShiftBound.of_isPosRiemann_sub.md#frag-1798a74f) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
-- [`mul`](../../Uniformisation/HolomorphicFamilies.lean/37-mul.md#frag-73ce747f) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
-- [`normBall_pow`](../../ThetaNormality/NormalGeneration.lean/17-normBall_pow.md#frag-a54f86c3) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`mul_shift_mem_sizes`](../../GoodReduction/TorsionSizes.lean/09-mul_shift_mem_sizes.md#frag-e14e6ef0) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`LatticeForm.HasShiftBound.of_isPosRiemann_sub`](../../GoodReduction/TorsionSizes.lean/19-LatticeForm.HasShiftBound.of_isPosRiemann_sub.md#frag-1798a74f) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`normBall_pow`](../../ThetaNormality/NormalGeneration.lean/17-normBall_pow.md#frag-a54f86c3) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`mul`](../../Uniformisation/HolomorphicFamilies.lean/37-mul.md#frag-73ce747f) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 <!-- /frag:links -->
 
 <a id="frag-17abc6f4"></a>

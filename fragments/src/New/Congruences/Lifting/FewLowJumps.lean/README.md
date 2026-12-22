@@ -39,7 +39,7 @@
 | 27 | [`relLength_iInf_comap_deepConstants_le`](27-relLength_iInf_comap_deepConstants_le.md) | lemma | 938–972 | — | — | ⬜ | *not described yet* |
 | 28 | [`exists_relLength_le_and_isScaledCupCoboundary`](28-exists_relLength_le_and_isScaledCupCoboundary.md) | lemma | 975–1081 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DeepPoints.lean](../DeepPoints.lean/README.md)
+**Uses files:** [`src/New/Congruences/Lifting/DeepPoints.lean`](../DeepPoints.lean/README.md)
 
-**Used by files:** [CupOrthogonalityBounds.lean](../CupOrthogonalityBounds.lean/README.md)
+**Used by files:** [`src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`](../CupOrthogonalityBounds.lean/README.md)
 <!-- /frag:index -->

@@ -49,8 +49,8 @@ content_hash: 6a3c47c73003
 - [`filtration_mono`](../RepresentationsAndCasimirs.lean/14-filtration_mono-and-2-more.md#frag-39557873) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 
 **Used by:**
-- [`coeff_eq_dsCoeff_of_isKHighest`](../KernelFixes.lean/17-coeff_eq_dsCoeff_of_isKHighest.md#frag-4c2202a6) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`exists_isKHighest_inner_eq_mean_coefficient`](../../Character/MultiplicityOrbitalIntegral.lean/05-exists_isKHighest_inner_eq_mean_coefficient.md#frag-53d8f68f) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`coeff_eq_dsCoeff_of_isKHighest`](../KernelFixes.lean/17-coeff_eq_dsCoeff_of_isKHighest.md#frag-4c2202a6) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 <!-- /frag:links -->
 
 <a id="frag-308db022"></a>

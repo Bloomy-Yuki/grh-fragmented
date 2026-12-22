@@ -45,7 +45,7 @@ content_hash: 7f6ea7d9230f
 ## 1 · `_root_.Matrix.det_pow_eq_det_sub_mul_geom_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5b0c49e4539e noted=5b0c49e4539e -->

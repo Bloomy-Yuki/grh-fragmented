@@ -40,15 +40,15 @@ content_hash: 744d39cb74a2
 
 **Used by:**
 - [`tsum_schurWeight_ratToInf_mul`](../../RemainingTerms/SchurOrbit.lean/26-tsum_schurWeight_ratToInf_mul.md#frag-8a327154) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`IsNear.mul_of_mem_besselU0`](28-IsNear.mul_of_mem_besselU0.md#frag-ae09a3b8)
 - [`lintegral_boxCutoff_le_of_average`](../../RemainingTerms/SchurTest.lean/11-lintegral_boxCutoff_le_of_average.md#frag-b1972480) · `src/New/Spanning/RemainingTerms/SchurTest.lean`
+- [`IsNear.mul_of_mem_besselU0`](28-IsNear.mul_of_mem_besselU0.md#frag-ae09a3b8)
 <!-- /frag:links -->
 
 <a id="frag-68165e7c"></a>
 ## 1 · `ratToInf_mem_besselU0` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4c8e823b646e noted=4c8e823b646e -->

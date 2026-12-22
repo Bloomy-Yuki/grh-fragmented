@@ -35,16 +35,15 @@ content_hash: 828ea58eb923
 <!-- frag:links -->
 **Source:** [`src/Lib/ClassField/GreenbergWiles/RelationsModL.lean` L2–39](../../../../../../src/Lib/ClassField/GreenbergWiles/RelationsModL.lean#L2-L39) · **File overview:** [RelationsModL.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/ClassField/GreenbergWiles/Relations.lean`](../Relations.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-4bb42fc9"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f7ccd2e6031f noted=f7ccd2e6031f -->
@@ -55,10 +54,7 @@ import Lib.ClassField.GreenbergWiles.Relations
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-aed2294c"></a>

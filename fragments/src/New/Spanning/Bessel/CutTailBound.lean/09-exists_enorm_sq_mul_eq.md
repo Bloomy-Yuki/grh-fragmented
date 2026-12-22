@@ -45,7 +45,7 @@ content_hash: bd18fe3026b3
 ## 1 · `exists_enorm_sq_mul_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c0b16e276cfe noted=c0b16e276cfe -->

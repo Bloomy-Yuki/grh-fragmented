@@ -39,16 +39,16 @@ content_hash: 1b923d28a2cf
 - [`ne_zero_of_notMem_valuationSubring`](07-ne_zero_of_notMem_valuationSubring.md#frag-bd37b031)
 
 **Used by:**
-- [`mem_finiteValueSubring_iff`](22-mem_finiteValueSubring_iff.md#frag-0169cec7)
-- [`isCoprime_denominator_numerator`](09-isCoprime_denominator_numerator.md#frag-2b8dc928)
-- [`mem_fractionGraph_projHom`](23-mem_fractionGraph_projHom.md#frag-4567c8ee)
-- [`exists_isLocalHom_eq_projHom_comp`](27-exists_isLocalHom_eq_projHom_comp.md#frag-594e7945)
+- [`isCoprime_denominator_numerator`](09-isCoprime_denominator_numerator.md#frag-a5759c92)
 - [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-6002022a)
-- [`isRelAffine_placesFiniteOn`](25-isRelAffine_placesFiniteOn.md#frag-60c0cebe)
-- [`exists_valuationSubring_eq_finiteValueSubring`](29-exists_valuationSubring_eq_finiteValueSubring.md#frag-86ba9fc8)
-- [`placeGraph_unique`](20-placeGraph_unique.md#frag-de07dc2e)
 - [`placeSpace`](13-placeSpace.md#frag-fabe6882)
+- [`placeGraph_unique`](20-placeGraph_unique.md#frag-de07dc2e)
+- [`mem_finiteValueSubring_iff`](22-mem_finiteValueSubring_iff.md#frag-0169cec7)
+- [`mem_fractionGraph_projHom`](23-mem_fractionGraph_projHom.md#frag-4567c8ee)
+- [`isRelAffine_placesFiniteOn`](25-isRelAffine_placesFiniteOn.md#frag-60c0cebe)
+- [`exists_isLocalHom_eq_projHom_comp`](27-exists_isLocalHom_eq_projHom_comp.md#frag-594e7945)
 - [`isProperOver_placeSpace`](28-isProperOver_placeSpace.md#frag-fafcde14)
+- [`exists_valuationSubring_eq_finiteValueSubring`](29-exists_valuationSubring_eq_finiteValueSubring.md#frag-86ba9fc8)
 - [`isRelAffine_killingPlaces`](21-isRelAffine_killingPlaces.md#frag-32d800f6)
 - [`projHom_mem_killingPlaces`](24-projHom_mem_killingPlaces.md#frag-396bbc64)
 <!-- /frag:links -->

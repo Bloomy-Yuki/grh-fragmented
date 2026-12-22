@@ -45,8 +45,8 @@ content_hash: 6c8521e2210d
 - [`diagTorus`](../../FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`New.Orbital.mem_closure_of_conj_eq`](../MultiplicityOrbitalIntegral.lean/14-New.Orbital.mem_closure_of_conj_eq.md#frag-14c1d329) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`New.Orbital.integrable_mul_dsCoeff_conj`](../MultiplicityOrbitalIntegral.lean/10-New.Orbital.integrable_mul_dsCoeff_conj.md#frag-339b9584) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`New.Orbital.mem_closure_of_conj_eq`](../MultiplicityOrbitalIntegral.lean/14-New.Orbital.mem_closure_of_conj_eq.md#frag-14c1d329) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`inner_toLp_mul`](../MultiplicityOrbitalIntegral.lean/20-inner_toLp_mul.md#frag-be5d57e2) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 <!-- /frag:links -->
 

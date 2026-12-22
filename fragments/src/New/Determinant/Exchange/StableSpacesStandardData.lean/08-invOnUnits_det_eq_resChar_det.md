@@ -40,15 +40,15 @@ content_hash: 99cb8725247b
 - [`invOnUnits`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
 **Used by:**
-- [`IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing`](10-IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing.md#frag-141a6d82)
 - [`IntegralFrame.stdColDatum_mul_sub_smul`](09-IntegralFrame.stdColDatum_mul_sub_smul.md#frag-88174e37)
+- [`IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing`](10-IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing.md#frag-141a6d82)
 <!-- /frag:links -->
 
 <a id="frag-f363045a"></a>
 ## 1 · `invOnUnits_det_eq_resChar_det` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cdc2a26202e4 noted=cdc2a26202e4 -->

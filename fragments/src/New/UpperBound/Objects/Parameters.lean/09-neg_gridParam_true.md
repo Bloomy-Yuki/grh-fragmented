@@ -52,7 +52,7 @@ content_hash: 537edc897e98
 ## 1 · `neg_gridParam_true` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=84a7eaff158a noted=84a7eaff158a -->

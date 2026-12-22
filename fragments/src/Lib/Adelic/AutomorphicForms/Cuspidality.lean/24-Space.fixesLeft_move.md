@@ -50,7 +50,7 @@ content_hash: 7da0d92fd0e3
 ## 1 · `Space.fixesLeft_move` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=daf283f2556f noted=daf283f2556f -->

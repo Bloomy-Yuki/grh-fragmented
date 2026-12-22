@@ -40,9 +40,9 @@ content_hash: 9104fd446589
 - [`mem_blockDiagAlg`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-af570852) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 
 **Used by:**
+- [`mean_coefficient_lowering`](../../Character/MultiplicityOrbitalIntegral.lean/04-mean_coefficient_lowering.md#frag-7a378e5b) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`fderiv_flenstedJensen_integrand_single`](34-fderiv_flenstedJensen_integrand_single.md#frag-117d3226)
 - [`isKHighest_dsGenerator`](../SquareIntegrability.lean/14-isKHighest_dsGenerator.md#frag-335ae394) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`mean_coefficient_lowering`](../../Character/MultiplicityOrbitalIntegral.lean/04-mean_coefficient_lowering.md#frag-7a378e5b) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 <!-- /frag:links -->
 
 <a id="frag-270d4f04"></a>

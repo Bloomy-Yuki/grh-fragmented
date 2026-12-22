@@ -48,7 +48,7 @@ content_hash: 170cbdd6088b
 ## 1 · `IsPeriodMap.finrank_eq_abelianDim` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=51c4e87967dc noted=51c4e87967dc -->

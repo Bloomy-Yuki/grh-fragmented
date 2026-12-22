@@ -49,7 +49,7 @@ content_hash: d20be6e65f2e
 ## 1 · `modulus_le_half` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bdce978b75a8 noted=bdce978b75a8 -->

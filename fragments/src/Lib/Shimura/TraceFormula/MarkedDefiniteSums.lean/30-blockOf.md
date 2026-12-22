@@ -40,8 +40,8 @@ content_hash: 5c2c5ae58e36
 - [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8)
 
 **Used by:**
-- [`blockOf_smul`](32-blockOf_smul.md#frag-1c47e4f3)
 - [`blockOf_markedTriple`, `mem_blockOf_self`](31-blockOf_markedTriple-and-1-more.md#frag-4bdaff08)
+- [`blockOf_smul`](32-blockOf_smul.md#frag-1c47e4f3)
 - [`finsum_countTerm_eq_zero_of_reducible`](42-finsum_countTerm_eq_zero_of_reducible.md#frag-bd3df7c8)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 5c2c5ae58e36
 ## 1 · `blockOf` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c46f8778f465 noted=c46f8778f465 -->

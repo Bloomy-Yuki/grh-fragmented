@@ -47,7 +47,7 @@ content_hash: c01d6c24c426
 ## 1 · `IsMatch.exists_row_of_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d629b86104e noted=8d629b86104e -->

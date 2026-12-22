@@ -52,7 +52,7 @@ content_hash: d0dc5d847192
 ## 1 · `mk_eq_mk_iff_of_supportedOn` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2914e5d73c60 noted=2914e5d73c60 -->

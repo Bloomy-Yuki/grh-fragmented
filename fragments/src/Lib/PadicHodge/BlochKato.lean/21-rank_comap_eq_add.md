@@ -48,7 +48,7 @@ content_hash: ea9b6533345b
 ## 1 · `rank_comap_eq_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=23a6494e372c noted=23a6494e372c -->

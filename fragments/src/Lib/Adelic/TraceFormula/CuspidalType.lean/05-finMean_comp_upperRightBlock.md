@@ -49,7 +49,7 @@ content_hash: 53750d26e189
 ## 1 · `finMean_comp_upperRightBlock` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8ee7ae6887d7 noted=8ee7ae6887d7 -->

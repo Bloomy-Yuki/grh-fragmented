@@ -51,8 +51,8 @@ content_hash: dd69fb56c5c3
 - [`contractionCocycle`](10-contractionCocycle.md#frag-fb36739c)
 
 **Used by:**
-- [`hodgeTateMap`](16-hodgeTateMap.md#frag-6a86489d)
 - [`scaleModule_comp_contractionPow`](14-scaleModule_comp_contractionPow.md#frag-b9e579d8)
+- [`hodgeTateMap`](16-hodgeTateMap.md#frag-6a86489d)
 <!-- /frag:links -->
 
 <a id="frag-4be9f0ba"></a>

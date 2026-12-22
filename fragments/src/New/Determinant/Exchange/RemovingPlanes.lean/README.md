@@ -31,7 +31,7 @@
 | 19 | [`exists_rowColExchangeIdentity_removing_plane`](19-exists_rowColExchangeIdentity_removing_plane.md) | lemma | 649–673 | — | — | ⬜ | *not described yet* |
 | 20 | [`exists_rowColExchangeIdentity_removing_planes`](20-exists_rowColExchangeIdentity_removing_planes.md) | lemma | 676–722 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LargeTriple.lean](../LargeTriple.lean/README.md)
+**Uses files:** [`src/New/Determinant/Exchange/LargeTriple.lean`](../LargeTriple.lean/README.md)
 
-**Used by files:** [TriangleLifts.lean](../../Chain/TriangleLifts.lean/README.md) · [VanishingDescends.lean](../VanishingDescends.lean/README.md)
+**Used by files:** [`src/New/Determinant/Chain/TriangleLifts.lean`](../../Chain/TriangleLifts.lean/README.md) · [`src/New/Determinant/Exchange/VanishingDescends.lean`](../VanishingDescends.lean/README.md)
 <!-- /frag:index -->

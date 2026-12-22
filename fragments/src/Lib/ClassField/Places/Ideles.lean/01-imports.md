@@ -35,16 +35,17 @@ content_hash: 5244c693c414
 <!-- frag:links -->
 **Source:** [`src/Lib/ClassField/Places/Ideles.lean` L2–59](../../../../../../src/Lib/ClassField/Places/Ideles.lean#L2-L59) · **File overview:** [Ideles.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Adeles/StrongApproximation.lean`](../../../Adelic/Adeles/StrongApproximation.lean/README.md)
+- [`src/Lib/General/Groups/ProfiniteCharacters.lean`](../../../General/Groups/ProfiniteCharacters.lean/README.md)
+- [`src/Lib/General/Measure/HaarModulus.lean`](../../../General/Measure/HaarModulus.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-87630d9b"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=864eb5d38e84 noted=864eb5d38e84 -->
@@ -57,10 +58,7 @@ import Lib.General.Measure.HaarModulus
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-41f9da0f"></a>

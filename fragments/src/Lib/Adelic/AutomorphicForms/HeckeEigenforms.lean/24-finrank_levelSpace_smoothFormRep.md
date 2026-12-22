@@ -41,18 +41,18 @@ content_hash: e7e3bbe10873
 - [`freeLevelEquiv`](19-freeLevelEquiv.md#frag-88a998f3)
 
 **Used by:**
-- [`mul_sumDegreeOf_le`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/06-mul_sumDegreeOf_le.md#frag-20bdaae7) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`relIndex_mul_finrank_levelSpace`](../../../../New/UpperBound/Size/ShortColumns.lean/17-relIndex_mul_finrank_levelSpace.md#frag-ae6d1837) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`finrank_levelSpace_eq_sourceDim`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/51-finrank_levelSpace_eq_sourceDim.md#frag-c5421a9e) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`finrank_principalForms_spaceW`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/03-finrank_principalForms_spaceW.md#frag-cb8cba94) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`finrank_levelSpace_eq_sourceDim`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/51-finrank_levelSpace_eq_sourceDim.md#frag-c5421a9e) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`mul_sumDegreeOf_le`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/06-mul_sumDegreeOf_le.md#frag-20bdaae7) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
 - [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`relIndex_mul_finrank_levelSpace`](../../../../New/UpperBound/Size/ShortColumns.lean/17-relIndex_mul_finrank_levelSpace.md#frag-ae6d1837) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-cc3947fb"></a>
 ## 1 · `finrank_levelSpace_smoothFormRep` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=58ff345259a0 noted=58ff345259a0 -->

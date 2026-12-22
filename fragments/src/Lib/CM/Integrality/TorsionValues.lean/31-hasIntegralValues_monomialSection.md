@@ -44,15 +44,15 @@ content_hash: 089b6084e5b8
 - [`hasIntegralValues_translatedYThetaCube`](30-hasIntegralValues_translatedYThetaCube.md#frag-51decf62)
 
 **Used by:**
-- [`IsResolutionProduct.norm_iota_apply_le_one`](../../../../New/Derivatives/Vacuum/TightFrames.lean/36-IsResolutionProduct.norm_iota_apply_le_one.md#frag-c5b83bf0) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`exists_rescale_sigma_sq_eq`](../../FormalGroup/InseparableDegree.lean/17-exists_rescale_sigma_sq_eq.md#frag-d7893eb6) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
+- [`IsResolutionProduct.norm_iota_apply_le_one`](../../../../New/Derivatives/Vacuum/TightFrames.lean/36-IsResolutionProduct.norm_iota_apply_le_one.md#frag-c5b83bf0) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 <!-- /frag:links -->
 
 <a id="frag-36c08d30"></a>
 ## 1 · `hasIntegralValues_monomialSection` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1f0b58120dc7 noted=1f0b58120dc7 -->

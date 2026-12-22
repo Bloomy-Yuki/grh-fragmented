@@ -49,7 +49,7 @@ content_hash: 2b49e2044eda
 ## 1 · `negCount_sumElim_hyperbolicSigns_unit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a615aa368642 noted=a615aa368642 -->

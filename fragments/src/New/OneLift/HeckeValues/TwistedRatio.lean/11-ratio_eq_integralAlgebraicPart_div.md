@@ -46,15 +46,15 @@ content_hash: 730e8ee0d0ae
 - [`cast_chosenGroupOrder_mul_denomBound_sq_ne_zero`](03-cast_chosenGroupOrder_mul_denomBound_sq_ne_zero-and-5-more.md#frag-28d405a1)
 
 **Used by:**
-- [`exists_isTestForm_le_norm_inner_trivialLift`](../TwistedValueHeights.lean/19-exists_isTestForm_le_norm_inner_trivialLift.md#frag-0bf1f6c6) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`isTwistMeasure_integralAlgebraicPart`](../../../Congruences/Selmer/ClassSums.lean/05-isTwistMeasure_integralAlgebraicPart.md#frag-d09e63fc) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`exists_isTestForm_le_norm_inner_trivialLift`](../TwistedValueHeights.lean/19-exists_isTestForm_le_norm_inner_trivialLift.md#frag-0bf1f6c6) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-7817d44e"></a>
 ## 1 · `ratio_eq_integralAlgebraicPart_div` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bcf0ce24074f noted=bcf0ce24074f -->

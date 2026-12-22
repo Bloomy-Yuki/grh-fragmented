@@ -44,7 +44,7 @@ content_hash: 764e1bf7693d
 ## 1 · `instance : Fact (ringChar k).Prime` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=97aaf0ea41a0 noted=97aaf0ea41a0 -->

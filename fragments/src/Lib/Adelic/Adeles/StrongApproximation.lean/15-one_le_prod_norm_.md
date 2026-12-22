@@ -39,17 +39,17 @@ content_hash: 0401a385f090
 - [`abs_norm_eq_prod_norm_sq`](14-f_star-and-1-more.md#frag-a2080643)
 
 **Used by:**
-- [`prod_kernelBound_le`](../../../../New/Spanning/RemainingTerms/SchurOrbit.lean/25-prod_kernelBound_le.md#frag-47f65c26) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`sum_coset_weight_le`](../../../../New/Spanning/MainTerm/Frequencies.lean/14-sum_coset_weight_le.md#frag-7d8e1a88) · `src/New/Spanning/MainTerm/Frequencies.lean`
-- [`enorm_amplitudeSum_le_orbitBound_top`](../../../../New/Spanning/RemainingTerms/Size.lean/17-enorm_amplitudeSum_le_orbitBound_top.md#frag-acfca881) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`exists_one_le_pow_mul_prod_norm`](../../TraceFormula/Stretch.lean/04-exists_one_le_pow_mul_prod_norm.md#frag-d5a75fc7) · `src/Lib/Adelic/TraceFormula/Stretch.lean`
+- [`sum_coset_weight_le`](../../../../New/Spanning/MainTerm/Frequencies.lean/14-sum_coset_weight_le.md#frag-7d8e1a88) · `src/New/Spanning/MainTerm/Frequencies.lean`
+- [`prod_kernelBound_le`](../../../../New/Spanning/RemainingTerms/SchurOrbit.lean/25-prod_kernelBound_le.md#frag-47f65c26) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`enorm_amplitudeSum_le_orbitBound_top`](../../../../New/Spanning/RemainingTerms/Size.lean/17-enorm_amplitudeSum_le_orbitBound_top.md#frag-acfca881) · `src/New/Spanning/RemainingTerms/Size.lean`
 <!-- /frag:links -->
 
 <a id="frag-c34eba7c"></a>
 ## 1 · `one_le_prod_norm_Φ` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f2b7ae0214c7 noted=f2b7ae0214c7 -->

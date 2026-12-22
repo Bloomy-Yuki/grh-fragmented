@@ -39,19 +39,19 @@ content_hash: d2f1b3e97409
 - [`linSubst`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-a4ccc598) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`exists_isAverage`](50-exists_isAverage.md#frag-a092bc88)
-- [`largeWeightTrace_mem`](48-largeWeightTrace_mem.md#frag-a25f464b)
-- [`dualOperator_mulVec_mem_smul`](45-dualOperator_mulVec_mem_smul.md#frag-cfa3c872)
-- [`dualOperator_conjSubst`](30-dualOperator_conjSubst.md#frag-e1e3fc4e)
 - [`exists_isAdjointWeight`](07-exists_isAdjointWeight.md#frag-ea9f77fb)
+- [`dualOperator_conjSubst`](30-dualOperator_conjSubst.md#frag-e1e3fc4e)
 - [`averagePart_conjSubst`](42-averagePart_conjSubst.md#frag-ee491f28)
+- [`dualOperator_mulVec_mem_smul`](45-dualOperator_mulVec_mem_smul.md#frag-cfa3c872)
+- [`largeWeightTrace_mem`](48-largeWeightTrace_mem.md#frag-a25f464b)
+- [`exists_isAverage`](50-exists_isAverage.md#frag-a092bc88)
 <!-- /frag:links -->
 
 <a id="frag-d3789d18"></a>
 ## 1 · `IsAdjointWeight` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe4d602868bc noted=fe4d602868bc -->

@@ -46,7 +46,7 @@ content_hash: d8937fd9af78
 ## 1 · `IsIntBounded.sub` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4f4b30909e2d noted=4f4b30909e2d -->

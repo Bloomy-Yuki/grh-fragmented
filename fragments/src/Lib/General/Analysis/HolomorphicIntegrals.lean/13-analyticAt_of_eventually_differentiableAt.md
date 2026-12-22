@@ -41,14 +41,14 @@ content_hash: d53c0b6c8585
 - [`isAnalyticFamily_of_continuousAt_of_differentiableAt`](10-isAnalyticFamily_of_continuousAt_of_differentiableAt.md#frag-aa146819)
 
 **Used by:**
+- [`HCParam.IsKHighest.isHolOfWeight_coeffMap`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/23-HCParam.IsKHighest.isHolOfWeight_coeffMap.md#frag-aaab03d3) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 - [`New.analyticOnNhd_integral_mul_rpow`](19-New.analyticOnNhd_integral_mul_rpow.md#frag-24083ed5)
-- [`New.analyticAt_chart_comp_of_hasFDerivAt`](../../../Shimura/Uniformisation/LieExponential.lean/09-New.analyticAt_chart_comp_of_hasFDerivAt.md#frag-4b0b1ed2) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
+- [`analyticAt_weightMinors`](../../LinearAlgebra/MinorProducts.lean/05-analyticAt_weightMinors.md#frag-f11b1b45) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
+- [`_root_.New.HasThetaCoords.holomorphicAt`](../../../Shimura/ArcExtension.lean/04-_root_.New.HasThetaCoords.holomorphicAt.md#frag-e3bec7c0) · `src/Lib/Shimura/ArcExtension.lean`
+- [`IsAppellHumbert.summable_and_analyticAt_tsum`](../../../Shimura/ComplexTheta/DimensionFormula.lean/02-IsAppellHumbert.summable_and_analyticAt_tsum.md#frag-f69ff7ce) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`New.ThetaTori.eq_zero_of_differentiable_of_mul_eq_zero`](../../../Shimura/ComplexTheta/DimensionFormula.lean/25-New.ThetaTori.eq_zero_of_differentiable_of_mul_eq_zero.md#frag-62b7ff3f) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`exists_analyticFamily_positiveBall`](../../../Shimura/Uniformisation/BallModel.lean/17-exists_analyticFamily_positiveBall.md#frag-670ecc74) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`HCParam.IsKHighest.isHolOfWeight_coeffMap`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/23-HCParam.IsKHighest.isHolOfWeight_coeffMap.md#frag-aaab03d3) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
-- [`_root_.New.HasThetaCoords.holomorphicAt`](../../../Shimura/ArcExtension.lean/04-_root_.New.HasThetaCoords.holomorphicAt.md#frag-e3bec7c0) · `src/Lib/Shimura/ArcExtension.lean`
-- [`analyticAt_weightMinors`](../../LinearAlgebra/MinorProducts.lean/05-analyticAt_weightMinors.md#frag-f11b1b45) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
-- [`IsAppellHumbert.summable_and_analyticAt_tsum`](../../../Shimura/ComplexTheta/DimensionFormula.lean/02-IsAppellHumbert.summable_and_analyticAt_tsum.md#frag-f69ff7ce) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`New.analyticAt_chart_comp_of_hasFDerivAt`](../../../Shimura/Uniformisation/LieExponential.lean/09-New.analyticAt_chart_comp_of_hasFDerivAt.md#frag-4b0b1ed2) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 <!-- /frag:links -->
 
 <a id="frag-68d42b43"></a>

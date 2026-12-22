@@ -51,7 +51,7 @@ content_hash: f7cd705171d4
 ## 1 · `CoeffRing.eventually_exists_toIntQpBar_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=16c20225ab16 noted=16c20225ab16 -->

@@ -45,22 +45,22 @@ content_hash: 08fba492649e
 
 **Used by:**
 - [`mul_E_pow_mem_liftIdeal_one`](../CupProductBound.lean/24-mul_E_pow_mem_liftIdeal_one.md#frag-1a32523e) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`exists_sub_mem_deepElements_of_smul_sub_mem`](../FewLowJumps.lean/05-exists_sub_mem_deepElements_of_smul_sub_mem.md#frag-2add412f) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`pointsOver_nonempty_of_killsCokernel`](../SidePoints.lean/28-pointsOver_nonempty_of_killsCokernel.md#frag-7455b439) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`JumpLattice.exists_isMonicOfDegree_aeval_smul_mem`](../LongGap.lean/12-JumpLattice.exists_isMonicOfDegree_aeval_smul_mem.md#frag-8408be68) · `src/New/Congruences/Lifting/LongGap.lean`
-- [`JumpLattice.mem_withOrders_of_add_E_smul_mem`](../LongGap.lean/06-JumpLattice.mem_withOrders_of_add_E_smul_mem.md#frag-857a90a5) · `src/New/Congruences/Lifting/LongGap.lean`
-- [`JumpLattice.frobEUnit_zpow_smul_mem_withOrders_shiftedStdOrders`](../LongGap.lean/03-JumpLattice.mem_withOrders_shiftedStdOrders_of_le-and-2-more.md#frag-942e3a78) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`mem_liftIdeal_of_eq_mul_smul_sub`](../CupProductBound.lean/35-mem_liftIdeal_of_eq_mul_smul_sub.md#frag-b04cb613) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`exists_sum_smul_mem_locKisinPart_sup`](../HodgeExpansion.lean/30-exists_sum_smul_mem_locKisinPart_sup.md#frag-c2614a6e) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`frobEUnit_pow_smul_mem_frobKisinAinf_one`](../HodgeExpansion.lean/20-frobEUnit_pow_smul_mem_frobKisinAinf_one.md#frag-f281541f) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`frobEUnit_zpow_smul_mem_withOrders_add_iff`](30-frobEUnit_zpow_smul_mem_withOrders_add_iff.md#frag-fc193a15)
+- [`exists_sub_mem_deepElements_of_smul_sub_mem`](../FewLowJumps.lean/05-exists_sub_mem_deepElements_of_smul_sub_mem.md#frag-2add412f) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`frobEUnit_pow_smul_mem_frobKisinAinf_one`](../HodgeExpansion.lean/20-frobEUnit_pow_smul_mem_frobKisinAinf_one.md#frag-f281541f) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`exists_sum_smul_mem_locKisinPart_sup`](../HodgeExpansion.lean/30-exists_sum_smul_mem_locKisinPart_sup.md#frag-c2614a6e) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`JumpLattice.frobEUnit_zpow_smul_mem_withOrders_shiftedStdOrders`](../LongGap.lean/03-JumpLattice.mem_withOrders_shiftedStdOrders_of_le-and-2-more.md#frag-942e3a78) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`JumpLattice.mem_withOrders_of_add_E_smul_mem`](../LongGap.lean/06-JumpLattice.mem_withOrders_of_add_E_smul_mem.md#frag-857a90a5) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`JumpLattice.exists_isMonicOfDegree_aeval_smul_mem`](../LongGap.lean/12-JumpLattice.exists_isMonicOfDegree_aeval_smul_mem.md#frag-8408be68) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`pointsOver_nonempty_of_killsCokernel`](../SidePoints.lean/28-pointsOver_nonempty_of_killsCokernel.md#frag-7455b439) · `src/New/Congruences/Lifting/SidePoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-29de14d2"></a>
 ## 1 · `frobEUnit_zpow_smul_mem_withOrders` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bd0db0fd2ac0 noted=bd0db0fd2ac0 -->

@@ -35,16 +35,15 @@ content_hash: ec7907c5ed38
 <!-- frag:links -->
 **Source:** [`src/New/Determinant/AuxiliaryForms/RegularParameters.lean` L2–33](../../../../../../src/New/Determinant/AuxiliaryForms/RegularParameters.lean#L2-L33) · **File overview:** [RegularParameters.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-022375c4"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7fd95c37b153 noted=7fd95c37b153 -->
@@ -55,10 +54,7 @@ import New.UpperBound.Kernels.JetConjugatesAndBounds
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-2a502ae4"></a>

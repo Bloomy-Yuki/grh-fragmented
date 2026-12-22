@@ -47,7 +47,7 @@ content_hash: f397577a58d6
 ## 1 · `eq_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e612710a8e94 noted=e612710a8e94 -->

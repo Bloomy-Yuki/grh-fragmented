@@ -58,7 +58,7 @@ content_hash: ba1a513cdd9e
 ## 1 · `finite_mulSupport_abelianLift_artinAt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=524eafe4a3f9 noted=524eafe4a3f9 -->

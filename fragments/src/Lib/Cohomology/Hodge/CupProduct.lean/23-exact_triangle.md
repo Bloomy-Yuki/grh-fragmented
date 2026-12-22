@@ -43,13 +43,13 @@ content_hash: 4d0cefe5a410
 - [`exact_precomp`](22-exact_precomp.md#frag-c8cda853)
 
 **Used by:**
-- [`isFiniteLerayHirsch_of_retract`](../../../PadicComparison/Duality/LineIntegration.lean/28-isFiniteLerayHirsch_of_retract.md#frag-4c88847d) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`TorsionCoeff.pullbackAlong_abCoker_pi_surjective`](../../TorsionTheories.lean/40-TorsionCoeff.pullbackAlong_abCoker_pi_surjective.md#frag-60b99052) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`isClosedClass_isFiniteLerayHirsch`](../../../PadicComparison/Duality/LineIntegration.lean/25-isClosedClass_isFiniteLerayHirsch.md#frag-760d6056) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`isFiniteLerayHirsch_of_prod_projLine`](../../../PadicComparison/Duality/GoodPairs.lean/14-isFiniteLerayHirsch_of_prod_projLine.md#frag-7a12cca2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`isFiniteLerayHirsch_of_shortExact`](../../../PadicComparison/Duality/LineIntegration.lean/26-isFiniteLerayHirsch_of_shortExact.md#frag-7d7c7878) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`exists_isTodaCancellation`](../../ProjectiveLine/TiltedLineFormula.lean/16-exists_isTodaCancellation.md#frag-cb094efe) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`truncMap.longExact`](../../LerayHirsch.lean/11-truncMap.longExact.md#frag-cc3951d2) · `src/Lib/Cohomology/LerayHirsch.lean`
+- [`exists_isTodaCancellation`](../../ProjectiveLine/TiltedLineFormula.lean/16-exists_isTodaCancellation.md#frag-cb094efe) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`TorsionCoeff.pullbackAlong_abCoker_pi_surjective`](../../TorsionTheories.lean/40-TorsionCoeff.pullbackAlong_abCoker_pi_surjective.md#frag-60b99052) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`isFiniteLerayHirsch_of_prod_projLine`](../../../PadicComparison/Duality/GoodPairs.lean/14-isFiniteLerayHirsch_of_prod_projLine.md#frag-7a12cca2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isClosedClass_isFiniteLerayHirsch`](../../../PadicComparison/Duality/LineIntegration.lean/25-isClosedClass_isFiniteLerayHirsch.md#frag-760d6056) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`isFiniteLerayHirsch_of_shortExact`](../../../PadicComparison/Duality/LineIntegration.lean/26-isFiniteLerayHirsch_of_shortExact.md#frag-7d7c7878) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`isFiniteLerayHirsch_of_retract`](../../../PadicComparison/Duality/LineIntegration.lean/28-isFiniteLerayHirsch_of_retract.md#frag-4c88847d) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-caff1ded"></a>

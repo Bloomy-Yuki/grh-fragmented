@@ -48,10 +48,10 @@ content_hash: 0a421b2baa54
 **Used by:**
 - [`truncMap.exact_of_exact`](10-truncMap.exact_of_exact.md#frag-55a1eb02)
 - [`truncMap.longExact`](11-truncMap.longExact.md#frag-cc3951d2)
-- [`lerayHirsch.longExact_hom`](12-lerayHirsch.longExact_hom.md#frag-3138d666)
 - [`isLerayHirschBasis_iff_allBijective_truncMap`](09-isLerayHirschBasis_iff_allBijective_truncMap.md#frag-4671c19a)
-- [`isFiniteLerayHirsch_of_shortExact`](../../PadicComparison/Duality/LineIntegration.lean/26-isFiniteLerayHirsch_of_shortExact.md#frag-7d7c7878) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`lerayHirsch.longExact_hom`](12-lerayHirsch.longExact_hom.md#frag-3138d666)
 - [`lerayHirsch.devissage`](13-lerayHirsch.devissage.md#frag-daaf92e6)
+- [`isFiniteLerayHirsch_of_shortExact`](../../PadicComparison/Duality/LineIntegration.lean/26-isFiniteLerayHirsch_of_shortExact.md#frag-7d7c7878) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-b1bd9661"></a>

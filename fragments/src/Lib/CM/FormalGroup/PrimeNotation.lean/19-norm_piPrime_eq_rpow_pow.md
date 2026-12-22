@@ -45,15 +45,15 @@ content_hash: b80e9176b6f2
 - [`norm_piPrime`](17-norm_piPrime.md#frag-3a3addb4)
 
 **Used by:**
-- [`exists_functional_equation_exponentSeries`](../../../../New/Derivatives/FormalGroup/Exponent.lean/20-exists_functional_equation_exponentSeries.md#frag-02ffaefd) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`norm_eq_rpow_neg_varpiValuation_of_pow_eq`](../FormalParameter.lean/02-mem_normPairClosure_of_pow_eq_one-and-3-more.md#frag-960e8681) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`exists_functional_equation_exponentSeries`](../../../../New/Derivatives/FormalGroup/Exponent.lean/20-exists_functional_equation_exponentSeries.md#frag-02ffaefd) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 <!-- /frag:links -->
 
 <a id="frag-74688b41"></a>
 ## 1 · `norm_piPrime_eq_rpow_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c66d35868b6f noted=c66d35868b6f -->

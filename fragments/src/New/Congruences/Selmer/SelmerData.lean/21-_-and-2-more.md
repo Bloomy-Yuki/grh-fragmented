@@ -51,11 +51,11 @@ content_hash: 806e11c3c94b
 - [`Selmer.cyclotomicChar_eq_one_of_mem_inertiaAbove`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/37-Selmer.cyclotomicChar_eq_one_of_mem_inertiaAbove.md#frag-ee09620f) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 
 **Used by:**
-- [`bijective_γ_smul_sub`](28-bijective_-_smul_sub-and-1-more.md#frag-03ad975f)
-- [`mirrorForm_conj_γ_right`](../Mirror.lean/21-mirrorForm_conj_-_right.md#frag-16886565) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`cocycle_commutator_γ`](29-cocycle_commutator_.md#frag-1d4a0619)
-- [`ρ_eq_one_of_mem_sahGroup`](26-_eq_one_of_mem_sahGroup.md#frag-5073f6dc)
 - [`mirrorForm_conj_γ_left`](../Mirror.lean/20-mirrorForm_conj_-_left.md#frag-c0201310) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mirrorForm_conj_γ_right`](../Mirror.lean/21-mirrorForm_conj_-_right.md#frag-16886565) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`ρ_eq_one_of_mem_sahGroup`](26-_eq_one_of_mem_sahGroup.md#frag-5073f6dc)
+- [`bijective_γ_smul_sub`](28-bijective_-_smul_sub-and-1-more.md#frag-03ad975f)
+- [`cocycle_commutator_γ`](29-cocycle_commutator_.md#frag-1d4a0619)
 - [`exists_length_cocycles_le`](../Count.lean/16-exists_length_cocycles_le.md#frag-06c84d5c) · `src/New/Congruences/Selmer/Count.lean`
 - [`eq_zero_of_mem_dualSelmer_of_forall_sahGroup`](../Mirror.lean/16-eq_zero_of_mem_dualSelmer_of_forall_sahGroup.md#frag-f5bcfca1) · `src/New/Congruences/Selmer/Mirror.lean`
 <!-- /frag:links -->

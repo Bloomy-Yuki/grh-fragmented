@@ -39,28 +39,28 @@ content_hash: 0f05d4de251b
 - [`DVR`](../FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-7c4b175a) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 
 **Used by:**
-- [`exists_smul_eq_zero_divisibleQuot`, `exists_divQuot_eq`](07-exists_divQuot_eq-and-1-more.md#frag-01743ff9)
-- [`divisibleSelmerLength`](../../../GaloisRep/Main/DivisibleSelmerModules.lean/08-divisibleSelmerLength.md#frag-0cca3d13) · `src/Lib/GaloisRep/Main/DivisibleSelmerModules.lean`
-- [`divisibleSelmer`](../../../../New/Congruences/Selmer/Line.lean/04-twistedSelmer-and-3-more.md#frag-16142f5a) · `src/New/Congruences/Selmer/Line.lean`
-- [`exists_rows_addVal_det_le_of_divisible`](09-exists_rows_addVal_det_le_of_divisible.md#frag-1cfc0782)
-- [`exists_length_le_loss_add_crystallineSelmerLength`](../../../../New/Congruences/FirstOrder/RibetElement.lean/09-exists_length_le_loss_add_crystallineSelmerLength.md#frag-2036c938) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`divQuot`](04-divQuot.md#frag-2b20f837)
-- [`exists_smul_eq_zero_of_mem_ribetCocyclesIn`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/16-exists_smul_eq_zero_of_mem_ribetCocyclesIn.md#frag-4f741fc0) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`exists_isCommonRibetElement_addVal_le`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-5d2610c4) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`length_ribetCocyclesVanishingOn_divisibleQuot_le`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/17-length_ribetCocyclesVanishingOn_divisibleQuot_le.md#frag-5fd8210c) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`exists_tiedRows_addVal_det_le`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/38-exists_tiedRows_addVal_det_le.md#frag-63caea2b) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
-- [`length_selmerModule_divisibleQuot_le`](../../../../New/Congruences/Selmer/Line.lean/03-length_selmerModule_divisibleQuot_le.md#frag-7594b0d6) · `src/New/Congruences/Selmer/Line.lean`
-- [`exists_block_rows`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/24-exists_block_rows.md#frag-92bec63d) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
-- [`length_selmerModule_le_divisibleQuot`](../../../GaloisRep/Main/DivisibleSelmerModules.lean/07-length_selmerModule_le_divisibleQuot.md#frag-a0f61533) · `src/Lib/GaloisRep/Main/DivisibleSelmerModules.lean`
 - [`length_torsionBy_selmerModule_divisibleQuot`](../../../GaloisRep/Main/DivisibleSelmerModules.lean/06-length_torsionBy_selmerModule-and-1-more.md#frag-ade79ef3) · `src/Lib/GaloisRep/Main/DivisibleSelmerModules.lean`
+- [`length_selmerModule_le_divisibleQuot`](../../../GaloisRep/Main/DivisibleSelmerModules.lean/07-length_selmerModule_le_divisibleQuot.md#frag-a0f61533) · `src/Lib/GaloisRep/Main/DivisibleSelmerModules.lean`
+- [`divisibleSelmerLength`](../../../GaloisRep/Main/DivisibleSelmerModules.lean/08-divisibleSelmerLength.md#frag-0cca3d13) · `src/Lib/GaloisRep/Main/DivisibleSelmerModules.lean`
+- [`divQuot`](04-divQuot.md#frag-2b20f837)
+- [`exists_divQuot_eq`, `exists_smul_eq_zero_divisibleQuot`](07-exists_divQuot_eq-and-1-more.md#frag-836ce1f6)
+- [`exists_rows_addVal_det_le_of_divisible`](09-exists_rows_addVal_det_le_of_divisible.md#frag-310bce97)
+- [`exists_block_rows`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/24-exists_block_rows.md#frag-a24e63ee) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
+- [`exists_length_le_loss_add_crystallineSelmerLength`](../../../../New/Congruences/FirstOrder/RibetElement.lean/09-exists_length_le_loss_add_crystallineSelmerLength.md#frag-2036c938) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`exists_smul_eq_zero_of_mem_ribetCocyclesIn`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/16-exists_smul_eq_zero_of_mem_ribetCocyclesIn.md#frag-4f741fc0) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`length_ribetCocyclesVanishingOn_divisibleQuot_le`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/17-length_ribetCocyclesVanishingOn_divisibleQuot_le.md#frag-5fd8210c) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`exists_isCommonRibetElement_addVal_le`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-5d2610c4) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`exists_tiedRows_addVal_det_le`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/38-exists_tiedRows_addVal_det_le.md#frag-63caea2b) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 - [`exists_smul_eq_zero_of_mem_selmerModule`](../../../../New/Congruences/Selmer/Line.lean/02-exists_smul_eq_zero_of_mem_selmerModule.md#frag-db109358) · `src/New/Congruences/Selmer/Line.lean`
+- [`length_selmerModule_divisibleQuot_le`](../../../../New/Congruences/Selmer/Line.lean/03-length_selmerModule_divisibleQuot_le.md#frag-7594b0d6) · `src/New/Congruences/Selmer/Line.lean`
+- [`divisibleSelmer`](../../../../New/Congruences/Selmer/Line.lean/04-twistedSelmer-and-3-more.md#frag-16142f5a) · `src/New/Congruences/Selmer/Line.lean`
 <!-- /frag:links -->
 
 <a id="frag-314498f6"></a>
 ## 1 · `DivisibleQuot` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=576d701ff82f noted=576d701ff82f -->

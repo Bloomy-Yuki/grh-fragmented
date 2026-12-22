@@ -57,15 +57,15 @@ content_hash: 7393e92af04d
 - [`diagOp_apply`](../../../../Lib/GaloisRep/TaylorWiles.lean/18-diagOp_apply.md#frag-15e19048) · `src/Lib/GaloisRep/TaylorWiles.lean`
 
 **Used by:**
-- [`exists_linearMap_eq_smul_mem_integralForms`](33-exists_linearMap_eq_smul_mem_integralForms.md#frag-15d42d92)
 - [`diagOp_typeProjection_eq_zero_of_mem_span`](32-diagOp_typeProjection_eq_zero_of_mem_span.md#frag-32e09be8)
+- [`exists_linearMap_eq_smul_mem_integralForms`](33-exists_linearMap_eq_smul_mem_integralForms.md#frag-15d42d92)
 <!-- /frag:links -->
 
 <a id="frag-21fd62a6"></a>
 ## 1 · `diagOp_toSmoothForm_typeProjection` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cc1eb1b77100 noted=cc1eb1b77100 -->

@@ -47,7 +47,7 @@ content_hash: 403af6f7f4f6
 ## 1 · `gal_maximalReal_induction` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8c69aae338d2 noted=8c69aae338d2 -->

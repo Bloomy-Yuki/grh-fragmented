@@ -49,7 +49,7 @@ content_hash: 37bce01e9e33
 ## 1 · `isRamified_lowerPoint_exchangePair` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e3a712bf59de noted=e3a712bf59de -->

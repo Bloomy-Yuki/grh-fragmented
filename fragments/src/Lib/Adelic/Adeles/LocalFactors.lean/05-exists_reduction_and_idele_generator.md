@@ -46,13 +46,13 @@ content_hash: 988e2d0f71c1
 - [`forall_smul_mem_Ô_iff_of_map_eq_span`](04-forall_smul_mem_O-_iff_of_map_eq_span.md#frag-9ae14dbe)
 
 **Used by:**
-- [`New.nonempty_weilData_of_not_dvd_differentIdeal`](../../../ClassField/Grunwald.lean/22-New.nonempty_weilData_of_not_dvd_differentIdeal.md#frag-345e0abf) · `src/Lib/ClassField/Grunwald.lean`
-- [`reduction_algebraMap`](../../../Weil/DualPair/Defs.lean/19-isGenerator_generator-and-3-more.md#frag-3747db09) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`reduction`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-39eeed39) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`New.multiplicity_star_differentIdeal`](../../../ClassField/Grunwald.lean/19-New.multiplicity_star_differentIdeal.md#frag-7c22c1b1) · `src/Lib/ClassField/Grunwald.lean`
+- [`New.nonempty_weilData_of_not_dvd_differentIdeal`](../../../ClassField/Grunwald.lean/22-New.nonempty_weilData_of_not_dvd_differentIdeal.md#frag-345e0abf) · `src/Lib/ClassField/Grunwald.lean`
 - [`forall_selfDualAddChar_mul_eq_one_iff`](../../../Weil/Construction/FiniteMultiplier.lean/05-forall_selfDualAddChar_mul_eq_one_iff.md#frag-9dd869c8) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
-- [`reduction_eq_zero_iff`](../../../Weil/DualPair/Defs.lean/21-generator_mem-and-5-more.md#frag-b8a543de) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`reduction`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-39eeed39) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`exists_generator`](../../../Weil/DualPair/Defs.lean/17-exists_generator.md#frag-e4fde767) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`reduction_algebraMap`](../../../Weil/DualPair/Defs.lean/19-isGenerator_generator-and-3-more.md#frag-3747db09) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`reduction_eq_zero_iff`](../../../Weil/DualPair/Defs.lean/21-generator_mem-and-5-more.md#frag-b8a543de) · `src/Lib/Weil/DualPair/Defs.lean`
 <!-- /frag:links -->
 
 <a id="frag-8e407d63"></a>

@@ -42,7 +42,7 @@ content_hash: ebd1f29200d2
 - [`mem_decompGroup_iff`](../GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-86babc71) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`New.isFrob_iff_forall_smul_residue_eq_pow`](03-New.isFrob_iff_forall_smul_residue_eq_pow.md#frag-29d4819d)
+- [`New.isFrob_iff_forall_smul_residue_eq_pow`](03-New.isFrob_iff_forall_smul_residue_eq_pow.md#frag-366d98ac)
 - [`New.IsLocalGalois.frobenius_spec`](04-New.IsLocalGalois.frobenius_spec.md#frag-d4bb8584)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: ebd1f29200d2
 ## 1 · `New.isInvariantSubring_valRingBelow_of_forall_mem_decompGroup` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=68dba47a8b36 noted=68dba47a8b36 -->

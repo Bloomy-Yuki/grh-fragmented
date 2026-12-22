@@ -45,7 +45,7 @@ content_hash: f8f2e328ec54
 ## 1 · `instance : Fintype S.ResidueGL` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=605a662089fb noted=605a662089fb -->

@@ -41,8 +41,8 @@ content_hash: 9fbcb5cd3d0b
 - [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`IsLiftSetting.exists_isCommonRootPower_of_eq_X_sub_one`](12-IsLiftSetting.exists_isCommonRootPower_of_eq_X_sub_one.md#frag-1a2fe028)
 - [`IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynomial`](11-IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynom.md#frag-43f3ad3b)
+- [`IsLiftSetting.exists_isCommonRootPower_of_eq_X_sub_one`](12-IsLiftSetting.exists_isCommonRootPower_of_eq_X_sub_one.md#frag-1a2fe028)
 - [`IsLiftSetting.exists_isCommonRootPower`](13-IsLiftSetting.exists_isCommonRootPower.md#frag-ff5a8c4a)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 9fbcb5cd3d0b
 ## 1 · `IsCommonRootPower` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3ff84655cb5a noted=3ff84655cb5a -->

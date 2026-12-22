@@ -61,8 +61,8 @@ content_hash: 20653839adc0
 - [`restrictToYOfEq_apply`](../../Objects/Columns.lean/51-restrictToYOfEq_apply.md#frag-ffb7a74d) · `src/New/UpperBound/Objects/Columns.lean`
 
 **Used by:**
-- [`weylNormSq_compositeLift_le`](../../Size/ArchimedeanSize.lean/15-weylNormSq_compositeLift_le.md#frag-86bf4644) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 - [`IsChainDatum.gaugeLe_compositeLift_of_isFullMark`](../LocalDivisibility.lean/13-IsChainDatum.gaugeLe_compositeLift_of_isFullMark.md#frag-b1f5d8ab) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`weylNormSq_compositeLift_le`](../../Size/ArchimedeanSize.lean/15-weylNormSq_compositeLift_le.md#frag-86bf4644) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-22a259b6"></a>

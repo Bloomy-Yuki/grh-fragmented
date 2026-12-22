@@ -48,7 +48,7 @@ content_hash: db0c2a5ce92d
 ## 1 · `lineFinFactor_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=01ef0d9b3293 noted=01ef0d9b3293 -->

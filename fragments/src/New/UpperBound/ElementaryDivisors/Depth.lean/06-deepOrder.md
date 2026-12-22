@@ -39,20 +39,20 @@ content_hash: ff953ea8d7d8
 - [`P`, `deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
-- [`exists_eval_entryFormValue_eq_pow_deepOrder`](24-exists_eval_entryFormValue_eq_pow_deepOrder.md#frag-01691bcf)
-- [`prod_deepOrder_le`](07-prod_deepOrder_le.md#frag-0f354ead)
-- [`exists_le_weight_of_mem_deepForms`](27-exists_le_weight_of_mem_deepForms.md#frag-4de3cda4)
+- [`prod_deepOrder_le`](07-prod_deepOrder_le.md#frag-465026aa)
 - [`lowPowerForms`](15-entryRow-and-3-more.md#frag-4fcd0fac)
-- [`exists_eval_entryFormValue_eq_dotProduct`](23-exists_eval_entryFormValue_eq_dotProduct.md#frag-52237245)
 - [`single_mem_lowPowerForms_of_ne_zero`](16-single_mem_lowPowerForms_of_ne_zero.md#frag-a0375796)
 - [`single_zero_mem_lowPowerForms`](17-single_zero_mem_lowPowerForms.md#frag-d234b2b9)
+- [`exists_eval_entryFormValue_eq_dotProduct`](23-exists_eval_entryFormValue_eq_dotProduct.md#frag-52237245)
+- [`exists_eval_entryFormValue_eq_pow_deepOrder`](24-exists_eval_entryFormValue_eq_pow_deepOrder.md#frag-094cdbd3)
+- [`exists_le_weight_of_mem_deepForms`](27-exists_le_weight_of_mem_deepForms.md#frag-4de3cda4)
 <!-- /frag:links -->
 
 <a id="frag-88175184"></a>
 ## 1 · `deepOrder` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8ad030566d64 noted=8ad030566d64 -->

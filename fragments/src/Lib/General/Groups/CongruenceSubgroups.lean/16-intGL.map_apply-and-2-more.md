@@ -41,20 +41,20 @@ content_hash: 897ad72c0c82
 - [`intGL.toMatrix`](13-intGL.toMatrix.md#frag-7eb650cc)
 
 **Used by:**
+- [`New.blockTriangular_intGL_map_reindexGL_symm_of_valuation_lt_one`](../../../LocalGL/Iwahori/SortedExponents.lean/23-New.blockTriangular_intGL_map_reindexGL_symm_of_valuation_lt.md#frag-869a5e35) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`New.apply_eq_prod_smul_of_valuation_lt_one`](../../../LocalGL/Iwahori/SortedExponents.lean/26-New.apply_eq_prod_smul_of_valuation_lt_one.md#frag-38ced7d1) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`reducedImage_besselH_le_vectorFixer`](../../../../New/Spanning/Unfolding/Climbing.lean/09-reducedImage_besselH_le_vectorFixer.md#frag-423db702) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`New.blockTriangular_intGL_map_reindexGL_symm_of_valuation_lt_one`](../../../LocalGL/Iwahori/SortedExponents.lean/23-New.blockTriangular_intGL_map_reindexGL_symm_of_valuation_lt.md#frag-869a5e35) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`stdLevel.map_eq_one`](../../../Adelic/Unitary/CongruenceLevels.lean/07-stdLevel.map_apply-and-1-more.md#frag-e79fe9f6) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`residuePreimage`](../../../LocalGL/Iwahori/ParahoricStructure.lean/07-residuePreimage.md#frag-af9025e6) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`eq_one_of_reduceAt_eq_one`](../../../Shimura/HeckeTower/HeckeData.lean/51-eq_one_of_reduceAt_eq_one.md#frag-2c6ac158) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`mem_localCongruence_zero`](../../../Weil/Unramified/HeckeGL.lean/05-mem_localCongruence_zero.md#frag-dd3ab98c) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`IsFillingData.reduction_eq_one`](../../../../New/Spanning/Frames/FixedLines.lean/12-IsFillingData.reduction_eq_one.md#frag-c3a1394b) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`reduction_eq_one_iff`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/35-reduction_eq_one_iff.md#frag-7463fed2) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`reduction_inclHFin_eq_one_iff`](../../../../New/Spanning/Unfolding/Climbing.lean/28-reduction_inclHFin_eq_one_iff.md#frag-9fa9a96a) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`residuePreimage`](../../../LocalGL/Iwahori/ParahoricStructure.lean/07-residuePreimage.md#frag-af9025e6) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
-- [`IsFillingData.reduction_eq_one`](../../../../New/Spanning/Frames/FixedLines.lean/12-IsFillingData.reduction_eq_one.md#frag-c3a1394b) · `src/New/Spanning/Frames/FixedLines.lean`
-- [`mem_localCongruence_zero`](../../../Weil/Unramified/HeckeGL.lean/05-mem_localCongruence_zero.md#frag-dd3ab98c) · `src/Lib/Weil/Unramified/HeckeGL.lean`
-- [`stdLevel.map_eq_one`](../../../Adelic/Unitary/CongruenceLevels.lean/07-stdLevel.map_apply-and-1-more.md#frag-e79fe9f6) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
-- [`encard_rowVanishesModPiN_le`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/16-encard_rowVanishesModPiN_le.md#frag-20e8a03c) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
-- [`inf_supportedOn_le_principalLevel`](../../../Weil/Unramified/HeckeGL.lean/36-inf_supportedOn_le_principalLevel.md#frag-5f74822e) · `src/Lib/Weil/Unramified/HeckeGL.lean`
-- [`torsionClass_mulVec_eq_of_mem_levelGU`](../../../Shimura/IntegralModel/UniversalFamily.lean/21-torsionClass_mulVec_eq_of_mem_levelGU.md#frag-7219ca4f) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`mem_levelGU_of_torsionClass_mulVec_eq`](../../../Shimura/IntegralModel/UniversalFamily.lean/20-mem_levelGU_of_torsionClass_mulVec_eq.md#frag-7c36ddde) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`torsionClass_mulVec_eq_of_mem_levelGU`](../../../Shimura/IntegralModel/UniversalFamily.lean/21-torsionClass_mulVec_eq_of_mem_levelGU.md#frag-7219ca4f) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`inf_supportedOn_le_principalLevel`](../../../Weil/Unramified/HeckeGL.lean/36-inf_supportedOn_le_principalLevel.md#frag-5f74822e) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`encard_rowVanishesModPiN_le`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/16-encard_rowVanishesModPiN_le.md#frag-20e8a03c) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 <!-- /frag:links -->
 
 <a id="frag-37f10607"></a>

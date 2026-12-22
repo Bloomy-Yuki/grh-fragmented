@@ -42,7 +42,7 @@
 | 30 | [`conjTranspose_framePair_mul_mul`](30-conjTranspose_framePair_mul_mul.md) | lemma | 695–715 | — | — | ⬜ | *not described yet* |
 | 31 | [`exists_eq_mul_gramSection_mul`](31-exists_eq_mul_gramSection_mul.md) | lemma | 718–759 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HolomorphicIntegrals.lean](../../../../Lib/General/Analysis/HolomorphicIntegrals.lean/README.md) · [Basic.lean](../Basic.lean/README.md)
+**Uses files:** [`src/Lib/General/Analysis/HolomorphicIntegrals.lean`](../../../../Lib/General/Analysis/HolomorphicIntegrals.lean/README.md) · [`src/New/Spanning/Bessel/Basic.lean`](../Basic.lean/README.md)
 
-**Used by files:** [MeanValue.lean](../MeanValue.lean/README.md)
+**Used by files:** [`src/New/Spanning/Bessel/MeanValue.lean`](../MeanValue.lean/README.md)
 <!-- /frag:index -->

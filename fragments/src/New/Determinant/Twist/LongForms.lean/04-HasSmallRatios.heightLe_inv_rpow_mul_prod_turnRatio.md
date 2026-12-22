@@ -54,7 +54,7 @@ content_hash: 99922f0cbffe
 ## 1 · `HasSmallRatios.heightLe_inv_rpow_mul_prod_turnRatio` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=60f6b9795519 noted=60f6b9795519 -->

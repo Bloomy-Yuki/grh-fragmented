@@ -43,9 +43,9 @@ content_hash: a673dcb47147
 - [`dist_le_and_mem_of_adelicTent_ne_zero`](09-dist_le_and_mem_of_adelicTent_ne_zero.md#frag-1c4ef1b0)
 
 **Used by:**
+- [`hasSum_adelicTent_mul_range`](18-hasSum_adelicTent_mul_range.md#frag-bd168801)
 - [`norm_setIntegral_vadd_sub_adelicTent_le`](20-norm_setIntegral_vadd_sub_adelicTent_le.md#frag-051badc6)
 - [`exists_abs_sub_thetaSum_le_mul_rpow`](22-exists_abs_sub_thetaSum_le_mul_rpow.md#frag-61960d45)
-- [`hasSum_adelicTent_mul_range`](18-hasSum_adelicTent_mul_range.md#frag-bd168801)
 <!-- /frag:links -->
 
 <a id="frag-0cbf2d2d"></a>

@@ -41,10 +41,10 @@ content_hash: adb6bdd5f946
 - [`le_ker_iff_factors`](../../../General/Geometry/PointsOfProperSchemes.lean/05-le_ker_iff_factors.md#frag-2f79f7ad) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
 
 **Used by:**
+- [`AgreeModEps.ringChar_smul_and_smul_eq_zero`](05-AgreeModEps.ringChar_smul_and_smul_eq_zero.md#frag-eef69f2a)
+- [`drinfeld_lift`](06-drinfeld_lift.md#frag-b5f56e69)
 - [`exists_isAdditive_schemeMap_comp_eq_smul`](09-exists_isAdditive_schemeMap_comp_eq_smul.md#frag-13a959fb)
 - [`eq_zero_of_forall_snd_logarithm_eq_zero`](19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-6491eabe)
-- [`drinfeld_lift`](06-drinfeld_lift.md#frag-b5f56e69)
-- [`AgreeModEps.ringChar_smul_and_smul_eq_zero`](05-AgreeModEps.ringChar_smul_and_smul_eq_zero.md#frag-eef69f2a)
 <!-- /frag:links -->
 
 <a id="frag-14dac6aa"></a>

@@ -39,16 +39,16 @@ content_hash: d0de3b02852d
 - [`piMatrixUnit`](04-piMatrixUnit.md#frag-4753d62f)
 
 **Used by:**
-- [`mul_intertwiner`, `map_piMatrixUnit_mul_intertwiner`, `intertwiner_mul_piMatrixUnit`, `intertwiner_mul_map_piMatrixUnit`](12-intertwiner_mul_map_piMatrixUnit-and-3-more.md#frag-23a846cf)
-- [`exists_piMatrix_retract`](13-exists_piMatrix_retract.md#frag-7ae87c01)
 - [`New.GaloisRep.jump_eq_zero_of_jump_eq_zero_of_trace_eq_one`](../../Main/CuspidalTypes.lean/10-New.GaloisRep.jump_eq_zero_of_jump_eq_zero_of_trace_eq_one.md#frag-94eb035d) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
+- [`intertwiner_mul_map_piMatrixUnit`, `map_piMatrixUnit_mul_intertwiner`, `intertwiner_mul_piMatrixUnit`, `mul_intertwiner`](12-intertwiner_mul_map_piMatrixUnit-and-3-more.md#frag-fdce466e)
+- [`exists_piMatrix_retract`](13-exists_piMatrix_retract.md#frag-7ae87c01)
 <!-- /frag:links -->
 
 <a id="frag-80ec14f5"></a>
 ## 1 · `intertwiner` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=112f8d1b25fc noted=112f8d1b25fc -->

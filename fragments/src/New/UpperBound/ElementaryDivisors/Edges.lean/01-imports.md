@@ -35,16 +35,18 @@ content_hash: 84502c206ce5
 <!-- frag:links -->
 **Source:** [`src/New/UpperBound/ElementaryDivisors/Edges.lean` L2–60](../../../../../../src/New/UpperBound/ElementaryDivisors/Edges.lean#L2-L60) · **File overview:** [Edges.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/LinearAlgebra/HermiteForm.lean`](../../../../Lib/General/LinearAlgebra/HermiteForm.lean/README.md)
+- [`src/Lib/LocalGL/Green/HallAlgebra.lean`](../../../../Lib/LocalGL/Green/HallAlgebra.lean/README.md)
+- [`src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`](../InvariantAverage.lean/README.md)
+- [`src/New/UpperBound/ElementaryDivisors/RootLemma.lean`](../RootLemma.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-d27c157d"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=348ce8d33a6d noted=348ce8d33a6d -->
@@ -58,10 +60,7 @@ import New.UpperBound.ElementaryDivisors.RootLemma
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-c44a1cd4"></a>

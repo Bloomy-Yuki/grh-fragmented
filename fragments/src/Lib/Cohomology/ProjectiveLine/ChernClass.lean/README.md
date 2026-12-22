@@ -72,7 +72,7 @@
 | 60 | [`HasLineFormula`](60-HasLineFormula.md) | def | 1155–1157 | — | — | ⬜ | *not described yet* |
 | 61 | [`map_etaAt_onElements`](61-map_etaAt_onElements.md) | lemma | 1160–1175 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TorsionTheories.lean](../../TorsionTheories.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/TorsionTheories.lean`](../../TorsionTheories.lean/README.md)
 
-**Used by files:** [Theorem.lean](../../ProperBaseChange/Theorem.lean/README.md) · [LineIntegration.lean](../../../PadicComparison/Duality/LineIntegration.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/ProperBaseChange/Theorem.lean`](../../ProperBaseChange/Theorem.lean/README.md) · [`src/Lib/PadicComparison/Duality/LineIntegration.lean`](../../../PadicComparison/Duality/LineIntegration.lean/README.md)
 <!-- /frag:index -->

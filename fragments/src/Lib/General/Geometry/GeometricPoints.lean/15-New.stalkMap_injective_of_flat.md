@@ -38,17 +38,17 @@ content_hash: ab76befb14c6
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`isReduced_pullback_of_flat`](../GaloisCovers.lean/29-isReduced_pullback_of_flat.md#frag-fbf7cb26) · `src/Lib/General/Geometry/GaloisCovers.lean`
+- [`isSeparatingFamily_stalk`](17-isSeparatingFamily_stalk.md#frag-baa628ad)
 - [`dense_smoothLocus_of_isDenseFamily`](20-dense_smoothLocus_of_isDenseFamily.md#frag-029be1dd)
 - [`flat_stalkMap_of_flat_snd`](../../../Shimura/ThetaModuli/FlatClosure.lean/27-flat_stalkMap_of_flat_snd.md#frag-9b6f9179) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
-- [`isSeparatingFamily_stalk`](17-isSeparatingFamily_stalk.md#frag-baa628ad)
-- [`isReduced_pullback_of_flat`](../GaloisCovers.lean/29-isReduced_pullback_of_flat.md#frag-fbf7cb26) · `src/Lib/General/Geometry/GaloisCovers.lean`
 <!-- /frag:links -->
 
 <a id="frag-b1aa01d5"></a>
 ## 1 · `New.stalkMap_injective_of_flat` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=56ab0814db48 noted=56ab0814db48 -->

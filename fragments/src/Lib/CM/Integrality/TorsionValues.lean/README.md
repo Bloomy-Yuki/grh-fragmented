@@ -42,7 +42,7 @@
 | 30 | [`hasIntegralValues_translatedYThetaCube`](30-hasIntegralValues_translatedYThetaCube.md) | lemma | 453–472 | — | — | ⬜ | *not described yet* |
 | 31 | [`hasIntegralValues_monomialSection`](31-hasIntegralValues_monomialSection.md) | lemma | 475–489 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [GoodReduction.lean](../../GoodReduction.lean/README.md) · [Doubling.lean](../Doubling.lean/README.md)
+**Uses files:** [`src/Lib/CM/GoodReduction.lean`](../../GoodReduction.lean/README.md) · [`src/Lib/CM/Integrality/Doubling.lean`](../Doubling.lean/README.md)
 
-**Used by files:** [IntegralParameter.lean](../../FormalGroup/IntegralParameter.lean/README.md)
+**Used by files:** [`src/Lib/CM/FormalGroup/IntegralParameter.lean`](../../FormalGroup/IntegralParameter.lean/README.md)
 <!-- /frag:index -->

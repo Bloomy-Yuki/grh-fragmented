@@ -54,11 +54,11 @@ content_hash: 2ba29602074e
 
 **Used by:**
 - [`invHeckeIsogeny_mem_GUPlus`](19-invHeckeIsogeny_mem_GUPlus.md#frag-23391fa4)
-- [`New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifiedAt`](../../../GaloisRep/Main/SeedRepresentation.lean/10-New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifi.md#frag-35b050c0) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`New.GaloisRep.exists_central_eigenform`](../../../GaloisRep/Main/SeedRepresentation.lean/05-New.GaloisRep.exists_central_eigenform.md#frag-7cc0c743) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifiedAt`](../../../GaloisRep/Main/SeedRepresentation.lean/10-New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifi.md#frag-35b050c0) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`isScalarFrame_invHeckeIsogeny`](../../CongruenceRelation/HeckeNeighbours.lean/06-isScalarFrame_invHeckeIsogeny.md#frag-f310713b) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`New.Variety.prod_map_tauHecke_mem_spanOn`](../../Transfer/WeightOccurs.lean/04-New.Variety.prod_map_tauHecke_mem_spanOn.md#frag-a6924aaa) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`heckeSum_mem_heckeAlgebra`](22-heckeSum_mem_heckeAlgebra.md#frag-b8bd6bf6)
+- [`New.Variety.prod_map_tauHecke_mem_spanOn`](../../Transfer/WeightOccurs.lean/04-New.Variety.prod_map_tauHecke_mem_spanOn.md#frag-a6924aaa) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 <!-- /frag:links -->
 
 <a id="frag-00e255ef"></a>

@@ -40,8 +40,8 @@ content_hash: da1e1d416498
 - [`EtaleChart.existsUnique_univPoint`](25-EtaleChart.existsUnique_univPoint.md#frag-ba3263da)
 
 **Used by:**
+- [`EtaleChart.univPoint_comp_baseProj`, `EtaleChart.univPoint_coordinate`, `EtaleChart.leftInverse_fst_univPoint`](27-EtaleChart.univPoint_comp_baseProj-and-2-more.md#frag-ec115afb)
 - [`EtaleChart.bijective_pointMap_univPoint`](28-EtaleChart.bijective_pointMap_univPoint.md#frag-003ea3ae)
-- [`EtaleChart.univPoint_coordinate`, `EtaleChart.leftInverse_fst_univPoint`, `EtaleChart.univPoint_comp_baseProj`](27-EtaleChart.univPoint_comp_baseProj-and-2-more.md#frag-2befb777)
 - [`EtaleChart.exists_univPoint`](29-EtaleChart.exists_univPoint.md#frag-cee4fc30)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: da1e1d416498
 ## 1 · `EtaleChart.univPoint` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a0db4165335 noted=3a0db4165335 -->

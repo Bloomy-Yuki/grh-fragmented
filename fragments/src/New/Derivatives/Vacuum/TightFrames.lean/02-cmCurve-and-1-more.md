@@ -40,36 +40,36 @@ content_hash: 7061d7e108c0
 - [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](../../../../Lib/CM/GoodReduction.lean/10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-96b1e3bd) · `src/Lib/CM/GoodReduction.lean`
 
 **Used by:**
-- [`chowlaSelbergUnit`](04-chowlaSelbergUnit.md#frag-01d87698)
-- [`leastValLE_twelve_localPrimeSumTotal_of_le`](../../Sharpness/Cases.lean/30-leastValLE_twelve_localPrimeSumTotal_of_le.md#frag-0544b81d) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`cmPeriod_mem_cmCurve_lattice`](28-cmPeriod_mem_cmCurve_lattice-and-1-more.md#frag-0cd3b5e4)
-- [`mul_neg_sum_mul_conj_mem_cmCurve_lattice`](../StandardDataProducts.lean/13-mul_neg_sum_mul_conj_mem_cmCurve_lattice.md#frag-12ca7890) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`leastValLE_twelve_of_lt`](../../Sharpness/Cases.lean/27-leastValLE_twelve_of_lt.md#frag-134648c8) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`leastValLE_six_zero_of_inert`](../../Sharpness/Cases.lean/12-leastValLE_six_zero_of_inert.md#frag-1b54d8fe) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`norm_gal_periodFactor_div_mul_areaScale_sq`](../IntegralVacuum.lean/26-norm_gal_periodFactor_div_mul_areaScale_sq.md#frag-20ab6eb8) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`exists_rpow_neg_localPrimeSumTotal_le_norm_coeff`](../../Sharpness/BoundAttained.lean/14-exists_rpow_neg_localPrimeSumTotal_le_norm_coeff.md#frag-24abc009) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
-- [`exists_integral_isThetaFunction_twelveTaylor_eq`](../../Sharpness/BoundAttained.lean/10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-4d0e7b76) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
-- [`exists_hasNormalForm_resolutionForms`](../../Sharpness/Cases.lean/13-exists_hasNormalForm_resolutionForms.md#frag-4ecce95c) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`leastValLE_twelve_of_split`](../../Sharpness/Cases.lean/26-leastValLE_twelve_of_split.md#frag-4f3017c6) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`IsVacuumExpansion`](../StandardDataProducts.lean/16-IsVacuumExpansion.md#frag-50386362) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`exists_isThetaProduct_cmCurve`](../IntegralVacuum.lean/10-exists_isThetaProduct_cmCurve.md#frag-59c62679) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`exists_hasNormalForm`](../../FormalGroup/ThetaProducts.lean/16-exists_hasNormalForm.md#frag-644edccf) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`exists_integral_isThetaFunction_twelveTaylor_eq`](../../Sharpness/BoundAttained.lean/10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-4d0e7b76) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
 - [`exists_le_norm_coeff_indicatorDatum`](../../Sharpness/BoundAttained.lean/12-exists_le_norm_coeff_indicatorDatum.md#frag-684f7c3b) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
-- [`norm_iota_chowlaSelbergUnit`, `area_mul_norm_chowlaSelbergUnit_sq`](05-norm_iota_chowlaSelbergUnit-and-1-more.md#frag-6d940c4b)
-- [`exists_isVacuumExpansion`](../StandardDataProducts.lean/18-exists_isVacuumExpansion.md#frag-770edfdc) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`exists_mul_vacElem_integral_bounded`](../IntegralVacuum.lean/13-exists_mul_vacElem_integral_bounded.md#frag-7aaba4f1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`leastValLE_six_of_isNearPair`](../../Sharpness/Cases.lean/29-leastValLE_six_of_isNearPair.md#frag-8abd0ad4) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`exists_rpow_neg_localPrimeSumTotal_le_norm_coeff`](../../Sharpness/BoundAttained.lean/14-exists_rpow_neg_localPrimeSumTotal_le_norm_coeff.md#frag-24abc009) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
+- [`leastValLE_six_zero_of_inert`](../../Sharpness/Cases.lean/12-leastValLE_six_zero_of_inert.md#frag-1b54d8fe) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`exists_hasNormalForm_resolutionForms`](../../Sharpness/Cases.lean/13-exists_hasNormalForm_resolutionForms.md#frag-56d44a89) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`leastValLE_twelve_of_split`](../../Sharpness/Cases.lean/26-leastValLE_twelve_of_split.md#frag-db92a259) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`leastValLE_twelve_of_lt`](../../Sharpness/Cases.lean/27-leastValLE_twelve_of_lt.md#frag-134648c8) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`leastValLE_six_of_isNearPair`](../../Sharpness/Cases.lean/29-leastValLE_six_of_isNearPair.md#frag-db303e99) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`leastValLE_twelve_localPrimeSumTotal_of_le`](../../Sharpness/Cases.lean/30-leastValLE_twelve_localPrimeSumTotal_of_le.md#frag-0544b81d) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`leastValLE_twelve`](../../Sharpness/Cases.lean/31-leastValLE_twelve.md#frag-8bb41f83) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`norm_jet_jetSeries_le_one`](../Divisibility.lean/02-norm_jet_jetSeries_le_one.md#frag-92fc07ad) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`thetaMultiples`](../StandardDataProducts.lean/19-thetaMultiples.md#frag-98752af1) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`latticeModule_cmCurve`](03-latticeModule_cmCurve.md#frag-a4773964)
-- [`exists_jetSeries_map_eq_thetaProd_pow_mul`](../StandardDataProducts.lean/22-exists_jetSeries_map_eq_thetaProd_pow_mul.md#frag-a6d8596f) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 - [`exists_hasNormalForm_jetSeries`](../Divisibility.lean/05-exists_hasNormalForm_jetSeries.md#frag-af352d42) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`norm_jetScale_sq`](../Scale.lean/07-norm_jetScale_sq.md#frag-b1ca885c) · `src/New/Derivatives/Vacuum/Scale.lean`
+- [`exists_norm_gal_torsion_value_le`](../IntegralVacuum.lean/02-exists_norm_gal_torsion_value_le.md#frag-f2caf37e) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`exists_isThetaProduct_cmCurve`](../IntegralVacuum.lean/10-exists_isThetaProduct_cmCurve.md#frag-59c62679) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`exists_mul_vacElem_integral_bounded`](../IntegralVacuum.lean/13-exists_mul_vacElem_integral_bounded.md#frag-7aaba4f1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`norm_gal_periodFactor_div_mul_areaScale_sq`](../IntegralVacuum.lean/26-norm_gal_periodFactor_div_mul_areaScale_sq.md#frag-3f98f17d) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`IsThetaProduct.isJetConjugate_of_map_taylorAtZero_eq`](../IntegralVacuum.lean/30-IsThetaProduct.isJetConjugate_of_map_taylorAtZero_eq.md#frag-b3d5e14b) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`exists_norm_gal_torsion_value_le`](../IntegralVacuum.lean/02-exists_norm_gal_torsion_value_le.md#frag-be76ebba) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`exists_isJetConjugate_translates`](../IntegralVacuum.lean/31-exists_isJetConjugate_translates.md#frag-c015c68a) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`mem_thetaMultiples_of_jetSeries_eq_prod`](../StandardDataProducts.lean/21-mem_thetaMultiples_of_jetSeries_eq_prod.md#frag-d6249cf4) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`norm_jetScale_sq`](../Scale.lean/07-norm_jetScale_sq.md#frag-b1ca885c) · `src/New/Derivatives/Vacuum/Scale.lean`
+- [`mul_neg_sum_mul_conj_mem_cmCurve_lattice`](../StandardDataProducts.lean/13-mul_neg_sum_mul_conj_mem_cmCurve_lattice.md#frag-12ca7890) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`IsVacuumExpansion`](../StandardDataProducts.lean/16-IsVacuumExpansion.md#frag-50386362) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`exists_isVacuumExpansion`](../StandardDataProducts.lean/18-exists_isVacuumExpansion.md#frag-770edfdc) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`thetaMultiples`](../StandardDataProducts.lean/19-thetaMultiples.md#frag-98752af1) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`mem_thetaMultiples_of_jetSeries_eq_prod`](../StandardDataProducts.lean/21-mem_thetaMultiples_of_jetSeries_eq_prod.md#frag-e1e5e1fd) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`exists_jetSeries_map_eq_thetaProd_pow_mul`](../StandardDataProducts.lean/22-exists_jetSeries_map_eq_thetaProd_pow_mul.md#frag-f6da8c8c) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`latticeModule_cmCurve`](03-latticeModule_cmCurve.md#frag-a4773964)
+- [`chowlaSelbergUnit`](04-chowlaSelbergUnit.md#frag-01d87698)
+- [`norm_iota_chowlaSelbergUnit`, `area_mul_norm_chowlaSelbergUnit_sq`](05-norm_iota_chowlaSelbergUnit-and-1-more.md#frag-6d940c4b)
+- [`cmPeriod_mem_cmCurve_lattice`](28-cmPeriod_mem_cmCurve_lattice-and-1-more.md#frag-0cd3b5e4)
 - [`map_zetaLinearSeries`](../IntegralVacuum.lean/28-map_zetaLinearSeries.md#frag-4b25b3a5) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`jetScale`](06-areaScale-and-2-more.md#frag-dea2dd75)
 <!-- /frag:links -->

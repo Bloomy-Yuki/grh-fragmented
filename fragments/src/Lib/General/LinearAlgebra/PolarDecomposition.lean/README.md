@@ -22,7 +22,7 @@
 | 10 | [`New.isAccretive_blockDiagPart_inv_mul`](10-New.isAccretive_blockDiagPart_inv_mul.md) | theorem | 220–236 | — | — | ⬜ | *not described yet* |
 | 11 | [`New.exists_mem_dotProduct_mulVec_eq_one`](11-New.exists_mem_dotProduct_mulVec_eq_one.md) | lemma | 239–260 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MaximalCompactMinors.lean](../../../DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/README.md) · [WeilData.lean](../../../Weil/Construction/WeilData.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`](../../../DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/README.md) · [`src/Lib/Weil/Construction/WeilData.lean`](../../../Weil/Construction/WeilData.lean/README.md)
 
-**Used by files:** [MinkowskiTheorems.lean](../../../Adelic/Reduction/MinkowskiTheorems.lean/README.md) · [IwasawaDecomposition.lean](../../../Adelic/Witt/IwasawaDecomposition.lean/README.md) · [HighestVectorExtension.lean](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/README.md) · [ThetaJets.lean](../../../Weil/Construction/ThetaJets.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`](../../../Adelic/Reduction/MinkowskiTheorems.lean/README.md) · [`src/Lib/Adelic/Witt/IwasawaDecomposition.lean`](../../../Adelic/Witt/IwasawaDecomposition.lean/README.md) · [`src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/README.md) · [`src/Lib/Weil/Construction/ThetaJets.lean`](../../../Weil/Construction/ThetaJets.lean/README.md)
 <!-- /frag:index -->

@@ -48,9 +48,9 @@ content_hash: 39991bf52b3c
 - [`tilt`](../../../PadicComparison/Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
-- [`exists_isTodaCancellation_etaClass_of_squares`](../TiltedLineFormula.lean/22-exists_isTodaCancellation_etaClass_of_squares.md#frag-00776d78) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`projSpace.exists_hodgeTateMap_pointClass_line`](../../PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`projSpace.exists_map_eq_map_of_isTodaCancellation`](../../PointClass/ProjectiveNonvanishing.lean/21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-633c05bb) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.exists_hodgeTateMap_pointClass_line`](../../PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`exists_isTodaCancellation_etaClass_of_squares`](../TiltedLineFormula.lean/22-exists_isTodaCancellation_etaClass_of_squares.md#frag-a8a5a4b1) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`exists_isTodaCancellation_etaClass`](../TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-9b147cec) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`eq_zero_of_cup_eq_zero_of_isTodaCancellation`](../../PointClass/ProjectiveNonvanishing.lean/22-eq_zero_of_cup_eq_zero_of_isTodaCancellation.md#frag-288c8bd1) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`oneSub_comp_gluing`](12-oneSub_comp_gluing.md#frag-56f97721)

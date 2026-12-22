@@ -45,7 +45,7 @@ content_hash: fc7d5386c18b
 ## 1 · `New.sum_sigma_filter_eq_sum_mul_sum_Ioo` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a12bc2351fce noted=a12bc2351fce -->

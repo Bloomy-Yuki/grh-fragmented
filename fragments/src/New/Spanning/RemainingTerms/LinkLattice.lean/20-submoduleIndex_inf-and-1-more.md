@@ -42,8 +42,8 @@ content_hash: 11d2efbb62d5
 
 **Used by:**
 - [`HasLevelLifts.discriminant_sq_le`](../Cut.lean/12-HasLevelLifts.discriminant_sq_le.md#frag-0a6f8d2a) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`submoduleIndex_inf_comap`](21-submoduleIndex_inf_comap.md#frag-5b108afd)
 - [`submoduleIndex_pairLattice_dvd_torsionIndex`](../Gain.lean/26-submoduleIndex_pairLattice_dvd_torsionIndex.md#frag-b8aefef5) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`submoduleIndex_inf_comap`](21-submoduleIndex_inf_comap.md#frag-5b108afd)
 <!-- /frag:links -->
 
 <a id="frag-57c3ae00"></a>

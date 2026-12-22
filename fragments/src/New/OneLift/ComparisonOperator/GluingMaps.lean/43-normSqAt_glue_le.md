@@ -69,6 +69,9 @@ content_hash: 8241f8097a66
 - [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`normSqAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`_root_.New.Rows.apply_eq_evalForm`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/23-_root_.New.Rows.apply_eq_evalForm.md#frag-6ac8ca4c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`mul_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/40-classSum_comm-and-2-more.md#frag-62c85a4f) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`map_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-46f7c071) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`classSum_le_card_mul_sq`](../../../../Lib/Adelic/Hecke/ClassSums.lean/43-classSum_le_card_mul_sq.md#frag-2a6622d8) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`M_pow_denominatorExponent_sq_mul_le_exp`](40-M_pow_denominatorExponent_sq_mul_le_exp.md#frag-0672ea93)
 
 **Used by:**
@@ -144,7 +147,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ exp (D.f * D.m * D.b * D.logB ^ 2) * S := by
         grw [M_pow_denominatorExponent_sq_mul_le_exp j]
 ```
-<sub>`frag:0acd3f44` · L833–864 · uses [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`formTupleNormSq`](04-formTupleNormSq.md#frag-dfd7e8ef), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) +28 more</sub>
+<sub>`frag:0acd3f44` · L833–864 · uses [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`formTupleNormSq`](04-formTupleNormSq.md#frag-dfd7e8ef), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) +31 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

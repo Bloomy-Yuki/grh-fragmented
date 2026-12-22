@@ -45,7 +45,7 @@ content_hash: 2cd7487e6200
 ## 1 · `finRotate_val` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=37a53e79eafb noted=37a53e79eafb -->

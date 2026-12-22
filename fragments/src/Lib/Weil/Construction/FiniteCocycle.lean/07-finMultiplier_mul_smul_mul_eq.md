@@ -49,7 +49,7 @@ content_hash: a15cdd05e53d
 ## 1 · `finMultiplier_mul_smul_mul_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=468b131d7cc0 noted=468b131d7cc0 -->

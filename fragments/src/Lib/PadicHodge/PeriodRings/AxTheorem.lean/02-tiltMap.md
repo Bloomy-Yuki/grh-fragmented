@@ -38,31 +38,31 @@ content_hash: 930b222f4cc8
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`coeff_tiltMap`, `tiltMap_comp`, `tiltMap_id`](03-coeff_tiltMap-and-2-more.md#frag-15862e80)
-- [`thetaGeneric_algebraMap_ainf`](../../../PadicComparison/HodgeTate/GenericFibre.lean/07-thetaGeneric_algebraMap_ainf.md#frag-28e3999e) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
-- [`untilt_tiltMap`](05-untilt_tiltMap.md#frag-2c5e9a15)
-- [`untilt_ofAdd_smul`, `theta_smul`](../Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-48a3fc8a) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`instance : Algebra OFlat c.TiltRing`](../../../PadicComparison/Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-4dde7b19) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
-- [`PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq`](../../../PadicComparison/ToricTower.lean/29-PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq.md#frag-4f74f7d5) · `src/Lib/PadicComparison/ToricTower.lean`
-- [`fontaineTheta_map_tiltMap`](06-fontaineTheta_map_tiltMap.md#frag-60780d2b)
 - [`exists_isTodaCancellation_etaClass`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-904cf6bb) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`homTiltIso`](../../../PadicComparison/Descent/TestCovers.lean/14-homTiltIso.md#frag-9befbe34) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`instance : Algebra OFlat c.TiltRing`](../../../PadicComparison/Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-4dde7b19) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`tilt`](../../../PadicComparison/Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`tiltPiEquiv`](../../../PadicComparison/Descent/TestCovers.lean/06-tiltPiEquiv.md#frag-a298b65f) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`homTiltIso`](../../../PadicComparison/Descent/TestCovers.lean/14-homTiltIso.md#frag-9befbe34) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`thetaGeneric_algebraMap_ainf`](../../../PadicComparison/HodgeTate/GenericFibre.lean/07-thetaGeneric_algebraMap_ainf.md#frag-28e3999e) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`isLeftRegular_xi`](../../../PadicComparison/HodgeTate/GenericFibre.lean/32-isLeftRegular_xi.md#frag-b608f99d) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`PadicTest.tiltMap_baseOfHom_apply`](../../../PadicComparison/ToricTower.lean/26-PadicTest.tiltMap_baseOfHom_apply.md#frag-ef71b607) · `src/Lib/PadicComparison/ToricTower.lean`
 - [`PadicTest.baseOfHom_eq_of_forall_algebraMap`](../../../PadicComparison/ToricTower.lean/27-PadicTest.baseOfHom_eq_of_forall_algebraMap.md#frag-a812cacf) · `src/Lib/PadicComparison/ToricTower.lean`
+- [`PadicTest.untilt_map_eq_mul_of_forall`](../../../PadicComparison/ToricTower.lean/28-PadicTest.untilt_map_eq_mul_of_forall.md#frag-b513a709) · `src/Lib/PadicComparison/ToricTower.lean`
+- [`PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq`](../../../PadicComparison/ToricTower.lean/29-PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq.md#frag-4f74f7d5) · `src/Lib/PadicComparison/ToricTower.lean`
 - [`smul_oFlat_eq_tiltMap`](../../ArtinSchreierSequence.lean/03-mem_wittOfMaxIdeal-and-4-more.md#frag-a9159c7c) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`actOFlat`](../Ainf.lean/19-actOFlat.md#frag-b107415b) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`PadicTest.untilt_map_eq_mul_of_forall`](../../../PadicComparison/ToricTower.lean/28-PadicTest.untilt_map_eq_mul_of_forall.md#frag-b513a709) · `src/Lib/PadicComparison/ToricTower.lean`
 - [`OFlat.frobEnd_apply`](../Ainf.lean/28-OFlat.frobEnd_apply.md#frag-b5ad9981) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`isLeftRegular_xi`](../../../PadicComparison/HodgeTate/GenericFibre.lean/32-isLeftRegular_xi.md#frag-b608f99d) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
-- [`tilt`](../../../PadicComparison/Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
-- [`PadicTest.tiltMap_baseOfHom_apply`](../../../PadicComparison/ToricTower.lean/26-PadicTest.tiltMap_baseOfHom_apply.md#frag-ef71b607) · `src/Lib/PadicComparison/ToricTower.lean`
+- [`untilt_ofAdd_smul`, `theta_smul`](../Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-48a3fc8a) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`coeff_tiltMap`, `tiltMap_id`, `tiltMap_comp`](03-coeff_tiltMap-and-2-more.md#frag-15862e80)
+- [`untilt_tiltMap`](05-untilt_tiltMap.md#frag-2c5e9a15)
+- [`fontaineTheta_map_tiltMap`](06-fontaineTheta_map_tiltMap.md#frag-60780d2b)
 <!-- /frag:links -->
 
 <a id="frag-9e6782e6"></a>
 ## 1 · `tiltMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8e08a2941070 noted=8e08a2941070 -->

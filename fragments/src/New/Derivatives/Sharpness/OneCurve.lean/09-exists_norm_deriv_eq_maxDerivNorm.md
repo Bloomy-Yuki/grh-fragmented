@@ -50,7 +50,7 @@ content_hash: 24d02d295130
 ## 1 · `exists_norm_deriv_eq_maxDerivNorm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1c545de6f532 noted=1c545de6f532 -->

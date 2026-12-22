@@ -42,15 +42,15 @@ content_hash: cff355527c5e
 - [`formAction`](../../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-ce760b0b) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
-- [`blockAction_mulSingle_inr`](77-blockAction_mulSingle_inr.md#frag-46b518ea)
 - [`blockAction_mulSingle_inl`](76-blockAction_mulSingle_inl.md#frag-79eec228)
+- [`blockAction_mulSingle_inr`](77-blockAction_mulSingle_inr.md#frag-46b518ea)
 <!-- /frag:links -->
 
 <a id="frag-d298843e"></a>
 ## 1 · `blockAction_mulSingle` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=518478471b37 noted=518478471b37 -->

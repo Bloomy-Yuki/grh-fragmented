@@ -43,15 +43,15 @@ content_hash: 857872bc9ae6
 - [`OddPart.length_le_of_detecting_points`](../../General/Algebra/FittingIdealsAndLengths.lean/14-OddPart.length_le_of_detecting_points.md#frag-e4537776) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 
 **Used by:**
-- [`New.OddPart.length_shaOdd_le_of_sq_lt`](18-New.OddPart.length_shaOdd_le_of_sq_lt.md#frag-53d75a72)
 - [`New.OddPart.length_shaOdd_le_of_le_sq`](17-New.OddPart.length_shaOdd_le_of_le_sq.md#frag-d24c9042)
+- [`New.OddPart.length_shaOdd_le_of_sq_lt`](18-New.OddPart.length_shaOdd_le_of_sq_lt.md#frag-53d75a72)
 <!-- /frag:links -->
 
 <a id="frag-2bc6ce6f"></a>
 ## 1 · `New.OddPart.length_shaOdd_le_addVal_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fb1d8b57dcf1 noted=fb1d8b57dcf1 -->

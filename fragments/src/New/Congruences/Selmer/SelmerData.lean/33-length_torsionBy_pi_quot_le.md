@@ -48,7 +48,7 @@ content_hash: 732c75a7cb14
 ## 1 · `length_torsionBy_pi_quot_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ee67146da44d noted=ee67146da44d -->

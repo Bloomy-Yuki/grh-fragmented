@@ -48,14 +48,14 @@ content_hash: aea868189025
 - [`ascConv_heisenbergMeasure_succ`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/60-ascConv_heisenbergMeasure_succ.md#frag-d5e5be26) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 
 **Used by:**
+- [`lintegral_enorm_sq_besselVector`](../BesselVector.lean/30-lintegral_enorm_sq_besselVector.md#frag-d83e039e) · `src/New/Spanning/Frames/BesselVector.lean`
+- [`lintegral_inner_besselVector_sq_mul_le`](../BesselVector.lean/31-lintegral_inner_besselVector_sq_mul_le.md#frag-ca4cca1b) · `src/New/Spanning/Frames/BesselVector.lean`
+- [`enorm_integral_extendedBesselChar_eq_enorm_mul`](../BesselVector.lean/33-enorm_integral_extendedBesselChar_eq_enorm_mul.md#frag-d6be706f) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`Gauge.sq_lintegral_le_mul_lintegral`](../Gains.lean/02-Gauge.sq_lintegral_le_mul_lintegral.md#frag-1c2d6422) · `src/New/Spanning/Frames/Gains.lean`
 - [`Gauge.lintegral_indicator_le_of_section`](../Gains.lean/18-Gauge.lintegral_indicator_le_of_section.md#frag-479c06c3) · `src/New/Spanning/Frames/Gains.lean`
 - [`Gauge.sq_lintegral_mul_comp_weylElem_inv_le_of_section`](../Gains.lean/19-Gauge.sq_lintegral_mul_comp_weylElem_inv_le_of_section.md#frag-58cffa91) · `src/New/Spanning/Frames/Gains.lean`
-- [`RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mul`](../RealPlaceGauge.lean/21-RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mu.md#frag-7aa614c4) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`Gauge.exists_factor_cutSquare_le`](../OneFrame.lean/21-Gauge.exists_factor_cutSquare_le.md#frag-8aa3b681) · `src/New/Spanning/Frames/OneFrame.lean`
-- [`lintegral_inner_besselVector_sq_mul_le`](../BesselVector.lean/31-lintegral_inner_besselVector_sq_mul_le.md#frag-ca4cca1b) · `src/New/Spanning/Frames/BesselVector.lean`
-- [`enorm_integral_extendedBesselChar_eq_enorm_mul`](../BesselVector.lean/33-enorm_integral_extendedBesselChar_eq_enorm_mul.md#frag-d6be706f) · `src/New/Spanning/Frames/BesselVector.lean`
-- [`lintegral_enorm_sq_besselVector`](../BesselVector.lean/30-lintegral_enorm_sq_besselVector.md#frag-d83e039e) · `src/New/Spanning/Frames/BesselVector.lean`
+- [`RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mul`](../RealPlaceGauge.lean/21-RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mu.md#frag-7aa614c4) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`groupMeasure_boxSet_le`](../StandardLevel.lean/33-groupMeasure_boxSet_le.md#frag-e5f48a67) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 

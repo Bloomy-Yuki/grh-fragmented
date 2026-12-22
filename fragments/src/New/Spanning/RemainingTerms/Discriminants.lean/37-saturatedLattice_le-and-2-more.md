@@ -50,13 +50,13 @@ content_hash: 0f9bd9691a08
 - [`discriminant_colLattice`](21-discriminant_colLattice.md#frag-8046a652)
 
 **Used by:**
-- [`one_le_pairDiscriminant`](../Gain.lean/29-one_le_pairDiscriminant.md#frag-22cab543) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`submoduleIndex_pairLattice_dvd_torsionIndex`](../Gain.lean/26-submoduleIndex_pairLattice_dvd_torsionIndex.md#frag-b8aefef5) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`submoduleIndex_termLattice`](../Cut.lean/09-submoduleIndex_termLattice.md#frag-d8680861) · `src/New/Spanning/RemainingTerms/Cut.lean`
 - [`IsFrameSet.encard_le_of_conjTranspose_mul_eq`](../FramesOverLattice.lean/15-IsFrameSet.encard_le_of_conjTranspose_mul_eq.md#frag-fe722f7a) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`submoduleIndex_pairLattice_dvd_torsionIndex`](../Gain.lean/26-submoduleIndex_pairLattice_dvd_torsionIndex.md#frag-b8aefef5) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`one_le_pairDiscriminant`](../Gain.lean/29-one_le_pairDiscriminant.md#frag-22cab543) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`HasLevelLifts.discriminant_sq_le`](../Cut.lean/12-HasLevelLifts.discriminant_sq_le.md#frag-0a6f8d2a) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`tsum_index_saturatedLattice_le`](../LatticesOfCorank.lean/23-tsum_index_saturatedLattice_le.md#frag-730cd375) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 - [`one_le_sublatticeDiscriminant`](38-one_le_sublatticeDiscriminant.md#frag-a6145e90)
+- [`tsum_index_saturatedLattice_le`](../LatticesOfCorank.lean/23-tsum_index_saturatedLattice_le.md#frag-730cd375) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 <!-- /frag:links -->
 
 <a id="frag-82af6b32"></a>

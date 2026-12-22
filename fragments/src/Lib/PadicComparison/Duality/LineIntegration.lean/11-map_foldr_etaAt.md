@@ -56,7 +56,7 @@ content_hash: bcf72ef2e6f9
 ## 1 · `map_foldr_etaAt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=21958606c328 noted=21958606c328 -->

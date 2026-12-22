@@ -57,8 +57,8 @@ content_hash: 69684edf4e54
 - [`zTau_mul_E_dvd_smul_sub`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/11-zTau_mul_E_dvd_smul_sub.md#frag-84f0fc7f) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 
 **Used by:**
-- [`mem_liftIdeal_of_mul_E_pow`](37-mem_liftIdeal_of_mul_E_pow.md#frag-12994655)
 - [`mem_liftIdeal_zero_of_mem_liftIdeal_one_letterFrob`](36-mem_liftIdeal_zero_of_mem_liftIdeal_one_letterFrob.md#frag-3ff9afb1)
+- [`mem_liftIdeal_of_mul_E_pow`](37-mem_liftIdeal_of_mul_E_pow.md#frag-12994655)
 <!-- /frag:links -->
 
 <a id="frag-4fdfa01f"></a>

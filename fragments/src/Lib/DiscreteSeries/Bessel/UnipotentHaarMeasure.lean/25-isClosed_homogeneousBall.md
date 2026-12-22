@@ -39,15 +39,15 @@ content_hash: c90e3b93a845
 - [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026)
 
 **Used by:**
-- [`isCompact_homogeneousBall`](31-isCompact_homogeneousBall.md#frag-2a2c9df2)
 - [`besselHaar₀_homogeneousBall`](27-besselHaar0_homogeneousBall.md#frag-35cfa94f)
+- [`isCompact_homogeneousBall`](31-isCompact_homogeneousBall.md#frag-2a2c9df2)
 <!-- /frag:links -->
 
 <a id="frag-8d62ed28"></a>
 ## 1 · `isClosed_homogeneousBall` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5f767fa91d9c noted=5f767fa91d9c -->

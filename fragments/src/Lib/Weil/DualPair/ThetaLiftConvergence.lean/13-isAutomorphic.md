@@ -49,7 +49,7 @@ content_hash: 52cfbb3114ad
 ## 1 · `isAutomorphic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=edda84ee58c9 noted=edda84ee58c9 -->

@@ -46,8 +46,8 @@ content_hash: 7064482405a0
 - [`oscRowsUnit`](13-oscRowsUnit.md#frag-41c6c5e3)
 
 **Used by:**
-- [`prod_mem_holomorphicData`](../../../Weil/DualPair/HolomorphicData.lean/03-prod_mem_holomorphicData.md#frag-64ea4518) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 - [`swap_oscRows_E_sub_centre`](../CasimirComparison.lean/21-swap_oscRows_E_sub_centre.md#frag-d0aebecf) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
+- [`prod_mem_holomorphicData`](../../../Weil/DualPair/HolomorphicData.lean/03-prod_mem_holomorphicData.md#frag-64ea4518) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 <!-- /frag:links -->
 
 <a id="frag-1871e521"></a>

@@ -50,7 +50,7 @@ content_hash: eeb4ba58d062
 ## 1 · `degreePart_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1dbb2ab43a96 noted=1dbb2ab43a96 -->

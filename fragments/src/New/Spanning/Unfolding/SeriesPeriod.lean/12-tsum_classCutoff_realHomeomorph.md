@@ -61,7 +61,7 @@ content_hash: 8e4c2720d1f2
 ## 1 · `tsum_classCutoff_realHomeomorph` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b5a3ae392310 noted=b5a3ae392310 -->

@@ -49,12 +49,12 @@ content_hash: 74ac00da50fd
 
 **Used by:**
 - [`abs_conjHolomorphicWeight_le`](23-abs_conjHolomorphicWeight_le.md#frag-48885956)
-- [`flatKernelWeight_antiholomorphicWeight_bounds`](../ProductsSpan.lean/10-flatKernelWeight_antiholomorphicWeight_bounds.md#frag-08830583) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`mul_nStar_le_sum_colsMinus`](22-mul_nStar_le_sum_colsMinus.md#frag-69dcbf91)
+- [`flatKernelWeight_antiholomorphicWeight_bounds`](../ProductsSpan.lean/10-flatKernelWeight_antiholomorphicWeight_bounds.md#frag-08830583) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`eq_zero_of_integral_choiceFn_thetaKernelPairing`](../ProductsSpan.lean/24-eq_zero_of_integral_choiceFn_thetaKernelPairing.md#frag-fbfa1b9f) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`conjHolomorphicWeight_of_eq_one`](20-conjHolomorphicWeight_of_eq_one.md#frag-3371886c)
 - [`kernelWeight_of_eq_one`, `kernelWeight_of_eq_neg_one`](17-kernelWeight_of_eq_one-and-5-more.md#frag-5cd657bf)
 - [`conjHolomorphicWeight_eq_add_kernelWeight`](19-conjHolomorphicWeight_eq_add_kernelWeight.md#frag-6ab19ace)
+- [`conjHolomorphicWeight_of_eq_one`](20-conjHolomorphicWeight_of_eq_one.md#frag-3371886c)
 - [`conjHolomorphicWeight_of_eq_neg_one`](21-conjHolomorphicWeight_of_eq_neg_one.md#frag-dc8f55ca)
 <!-- /frag:links -->
 

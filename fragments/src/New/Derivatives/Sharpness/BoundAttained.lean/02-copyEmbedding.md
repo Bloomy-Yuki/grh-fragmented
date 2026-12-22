@@ -38,19 +38,19 @@ content_hash: bd02f748e550
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`coeff_prod_rename_copyEmbedding`](06-coeff_prod_rename_copyEmbedding.md#frag-1bb1be89)
-- [`exists_integral_isThetaFunction_twelveTaylor_eq`](10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-4d0e7b76)
-- [`copyExponent`](04-copyExponent.md#frag-6e79ad83)
 - [`copyEmbedding_apply`](03-copyEmbedding_apply.md#frag-859646e2)
-- [`map_subst_linearSeries_copy`](07-map_subst_linearSeries_copy.md#frag-9c8b6ca8)
+- [`copyExponent`](04-copyExponent.md#frag-6e79ad83)
 - [`copyExponent_apply`](05-copyExponent_apply.md#frag-a4b541b7)
+- [`coeff_prod_rename_copyEmbedding`](06-coeff_prod_rename_copyEmbedding.md#frag-b9638a70)
+- [`map_subst_linearSeries_copy`](07-map_subst_linearSeries_copy.md#frag-9c8b6ca8)
+- [`exists_integral_isThetaFunction_twelveTaylor_eq`](10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-4d0e7b76)
 <!-- /frag:links -->
 
 <a id="frag-78357cd0"></a>
 ## 1 · `copyEmbedding` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2a10eee91c85 noted=2a10eee91c85 -->

@@ -39,15 +39,15 @@ content_hash: 49e61a4a5b2f
 - [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/README.md)
+- [`src/New/Determinant/Twist/FitTwists.lean`](../../../Determinant/Twist/FitTwists.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-7ce18d37"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b5ca134873ff noted=b5ca134873ff -->
@@ -59,10 +59,7 @@ import New.Determinant.Twist.FitTwists
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-e8e6e0d8"></a>

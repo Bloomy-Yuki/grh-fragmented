@@ -38,10 +38,10 @@ content_hash: f5e757f0c801
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.GaloisRep.Attached.twistByChar_of_scaleRoots_eq`](../../../GaloisRep/Main/AllRanks.lean/10-New.GaloisRep.Attached.twistByChar_of_scaleRoots_eq.md#frag-2b67ef10) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`New.charpoly_map_eq_self_of_smul_sub_one`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/02-New.charpoly_map_eq_self_of_smul_sub_one.md#frag-9791db7c) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`charpoly_coeff_mem_heckeAlgebra`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/16-charpoly_coeff_mem_heckeAlgebra.md#frag-9b22c424) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`New.GaloisRep.Attached.twistByChar_of_scaleRoots_eq`](../../../GaloisRep/Main/AllRanks.lean/10-New.GaloisRep.Attached.twistByChar_of_scaleRoots_eq.md#frag-2b67ef10) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`norm_coeff_comp_sub_charpoly_smul_lt_one`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/10-norm_coeff_comp_sub_charpoly_smul_lt_one.md#frag-b53d4ad2) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
+- [`charpoly_coeff_mem_heckeAlgebra`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/16-charpoly_coeff_mem_heckeAlgebra.md#frag-9b22c424) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 
 <a id="frag-9d5b606a"></a>

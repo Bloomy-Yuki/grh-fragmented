@@ -43,9 +43,9 @@ content_hash: 404f9ae47e4e
 - [`realVac`](03-realVac-and-2-more.md#frag-2d111554)
 
 **Used by:**
+- [`slice_polyVector_apply`](../../../SiegelWeil/Tower/TestVector.lean/15-slice_polyVector_apply.md#frag-b77cfe1f) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`boxProd_integrated_schrodingerOp_liftFn`](../../DualPair/KernelLaws.lean/13-boxProd_integrated_schrodingerOp_liftFn.md#frag-3cd68723) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`arrowProduct_integrated_polyVector`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/03-arrowProduct_integrated_polyVector.md#frag-77a512c3) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`slice_polyVector_apply`](../../../SiegelWeil/Tower/TestVector.lean/15-slice_polyVector_apply.md#frag-b77cfe1f) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 <!-- /frag:links -->
 
 <a id="frag-94aa369a"></a>

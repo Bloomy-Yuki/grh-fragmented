@@ -44,20 +44,20 @@ content_hash: 83347d4c2a70
 - [`ratCoordMatrixFin_snd`](41-ratCoordMatrix_eq-and-1-more.md#frag-3e1a3dd7)
 
 **Used by:**
-- [`besselProdEquiv`](../RealAndFinitePoints.lean/04-besselProdEquiv.md#frag-5925ac1d) · `src/Lib/Weil/Periods/RealAndFinitePoints.lean`
+- [`exists_finite_representatives`](../LatticeBounds.lean/10-exists_finite_representatives.md#frag-c553b94e) · `src/Lib/Weil/Periods/LatticeBounds.lean`
 - [`fst_mem_besselReal`](../RealAndFinitePoints.lean/03-mem_besselReal_iff-and-3-more.md#frag-60440dba) · `src/Lib/Weil/Periods/RealAndFinitePoints.lean`
+- [`besselProdEquiv`](../RealAndFinitePoints.lean/04-besselProdEquiv.md#frag-5925ac1d) · `src/Lib/Weil/Periods/RealAndFinitePoints.lean`
+- [`classPoint_mem_besselFin`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/10-classPoint_eq_inclXFin-and-3-more.md#frag-f18992cb) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_ratEquiv_mul_classPoint`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/13-exists_ratEquiv_mul_classPoint.md#frag-b5467da8) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`lintegral_besselGroup_cutoff_mul`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/11-lintegral_besselGroup_cutoff_mul.md#frag-6c8d278e) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
 - [`hasLatticeBounds_of_unfoldStage_ne_zero`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-97021564) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`exists_ratEquiv_mul_classPoint`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/13-exists_ratEquiv_mul_classPoint.md#frag-b5467da8) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`exists_finite_representatives`](../LatticeBounds.lean/10-exists_finite_representatives.md#frag-c553b94e) · `src/Lib/Weil/Periods/LatticeBounds.lean`
-- [`classPoint_mem_besselFin`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/10-classPoint_eq_inclXFin-and-3-more.md#frag-f18992cb) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-3018744a"></a>
 ## 1 · `snd_mem_besselFin` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c07abe3faa27 noted=c07abe3faa27 -->

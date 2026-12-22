@@ -45,7 +45,7 @@ content_hash: 67029fc8cc00
 ## 1 · `coboundary_eq_zero_of_apply_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=17503705ab26 noted=17503705ab26 -->

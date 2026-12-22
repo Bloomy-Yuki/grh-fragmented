@@ -52,8 +52,8 @@ content_hash: 64e662be033c
 
 **Used by:**
 - [`index_pow_local_le`](../../Global/ExistenceTheorem.lean/06-index_pow_local_le.md#frag-2e92e566) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`card_kummer_cocycles`](08-card_kummer_cocycles.md#frag-b522362b)
 - [`mem_zmultiples_of_index_prime`](../../Local/InvariantMap.lean/03-mem_zmultiples_of_index_prime.md#frag-c157bd40) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`card_kummer_cocycles`](08-card_kummer_cocycles.md#frag-b522362b)
 <!-- /frag:links -->
 
 <a id="frag-b0b29eba"></a>

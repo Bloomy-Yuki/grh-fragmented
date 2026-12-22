@@ -41,17 +41,17 @@ content_hash: 84c7a825ac58
 - [`apply_inr_of_mem_besselU`](../../../Adelic/Witt/WittTheorem.lean/27-apply_inr_of_mem_besselU.md#frag-304a9080) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`isBesselFunction_besselAverage`](../../../../New/Spanning/Bessel/LargeFunction.lean/27-isBesselFunction_besselAverage.md#frag-06122f0f) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`besselChar_inclX`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/06-besselChar_inclX-and-1-more.md#frag-0743bd8c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`besselChar_inl_inv`](../../../../New/Spanning/Unfolding/BesselFormula.lean/18-besselChar_inl_inv.md#frag-184b3af3) · `src/New/Spanning/Unfolding/BesselFormula.lean`
 - [`simpleRootSum_inv`](../../Bessel/SchurBound.lean/04-simpleRootSum_inv.md#frag-422de094) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
-- [`unipotentChar_one`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/41-unipotentChar_one.md#frag-4839f460) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`partialCorrelation_weylRatio_heisenbergElem`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/10-partialCorrelation_weylRatio_heisenbergElem.md#frag-5c619285) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
+- [`isBesselFunction_besselAverage`](../../../../New/Spanning/Bessel/LargeFunction.lean/27-isBesselFunction_besselAverage.md#frag-06122f0f) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`Gauge.lintegral_cutSquare_le`](../../../../New/Spanning/Frames/OneFrame.lean/20-Gauge.lintegral_cutSquare_le.md#frag-5caee7ae) · `src/New/Spanning/Frames/OneFrame.lean`
-- [`exists_eq_unipotent_mul_inclX`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-b0640bf7) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`partialCorrelation_weylRatio_heisenbergElem`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/10-partialCorrelation_weylRatio_heisenbergElem.md#frag-5c619285) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [`PlaceData.besselVector_mul_left`](../../../../New/Spanning/Frames/TopCorrelation.lean/13-PlaceData.besselVector_mul_left.md#frag-b927d291) · `src/New/Spanning/Frames/TopCorrelation.lean`
-- [`mem_besselU_of_reduction_eq_one`](../../../../New/Spanning/Unfolding/Moments.lean/27-mem_besselU_of_reduction_eq_one.md#frag-8787b5d4) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`besselChar_inl_inv`](../../../../New/Spanning/Unfolding/BesselFormula.lean/18-besselChar_inl_inv.md#frag-184b3af3) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`unipotentChar_one`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/41-unipotentChar_one.md#frag-4839f460) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`besselChar_inclX`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/06-besselChar_inclX-and-1-more.md#frag-0743bd8c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_eq_unipotent_mul_inclX`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-b0640bf7) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`mem_unitaryLevel_of_besselU_mul`](54-mem_unitaryLevel_of_besselU_mul.md#frag-a62fcff6)
+- [`mem_besselU_of_reduction_eq_one`](../../../../New/Spanning/Unfolding/Moments.lean/27-mem_besselU_of_reduction_eq_one.md#frag-8787b5d4) · `src/New/Spanning/Unfolding/Moments.lean`
 <!-- /frag:links -->
 
 <a id="frag-1ff7b49d"></a>

@@ -35,16 +35,15 @@ content_hash: 93ede1f4d170
 <!-- frag:links -->
 **Source:** [`src/Lib/Base.lean` L2–12](../../../../src/Lib/Base.lean#L2-L12) · **File overview:** [Base.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Speed.lean`](../Speed.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-5843d2d4"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fef7c019bc20 noted=fef7c019bc20 -->
@@ -55,10 +54,7 @@ import Lib.Speed
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-9da5e1c2"></a>

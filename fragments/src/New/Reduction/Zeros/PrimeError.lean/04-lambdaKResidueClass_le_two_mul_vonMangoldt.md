@@ -43,9 +43,9 @@ $$\lambda(n)\le 2\Lambda(n).$$
 - [`one_sub_chiK_mem_Icc`](03-one_sub_chiK_mem_Icc-and-1-more.md#frag-d377ad0d)
 
 **Used by:**
-- [`abs_countError_le`](../PrimeNumberTheorem.lean/04-abs_countError_le.md#frag-3cf3251d) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
-- [`lambdaKResidueClass_le_two_mul`](05-lambdaKResidueClass_le_two_mul.md#frag-478f751a)
 - [`lambdaKResidueClass_mul_posPart_le_ite`](../../PrimeSums.lean/13-lambdaKResidueClass_mul_posPart_le_ite.md#frag-70e9935b) · `src/New/Reduction/PrimeSums.lean`
+- [`lambdaKResidueClass_le_two_mul`](05-lambdaKResidueClass_le_two_mul.md#frag-478f751a)
+- [`abs_countError_le`](../PrimeNumberTheorem.lean/04-abs_countError_le.md#frag-3cf3251d) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-b6ae4d71"></a>

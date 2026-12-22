@@ -49,7 +49,7 @@ content_hash: a35042ea266e
 ## 1 · `HasLevelLifts.hasIntegralLifts` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=173c411700ce noted=173c411700ce -->

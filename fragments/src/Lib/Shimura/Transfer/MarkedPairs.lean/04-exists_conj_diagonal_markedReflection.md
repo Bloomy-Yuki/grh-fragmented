@@ -44,8 +44,8 @@ content_hash: 961c46911db1
 - [`markedReflection_eq_aeval`](../../HeckeTower/HeckeData.lean/19-markedReflection_eq_aeval-and-1-more.md#frag-2bb5708f) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 
 **Used by:**
-- [`exists_eq_markedReflection_iff_of_ratConj_eq`](06-exists_eq_markedReflection_iff_of_ratConj_eq.md#frag-794a5a2c)
 - [`isReflection_markedReflection`](05-isReflection_markedReflection.md#frag-c1b07c1d)
+- [`exists_eq_markedReflection_iff_of_ratConj_eq`](06-exists_eq_markedReflection_iff_of_ratConj_eq.md#frag-794a5a2c)
 <!-- /frag:links -->
 
 <a id="frag-6a31a8b9"></a>

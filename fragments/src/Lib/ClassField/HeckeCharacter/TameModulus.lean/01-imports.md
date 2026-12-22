@@ -39,15 +39,17 @@ content_hash: 71e8842185e2
 - [`CMType`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/ClassField/HeckeCharacter/SplittingCharacters.lean`](../SplittingCharacters.lean/README.md)
+- [`src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/README.md)
+- [`src/Lib/Weil/DualPair/KernelDecay.lean`](../../../Weil/DualPair/KernelDecay.lean/README.md)
+- [`src/Lib/Weil/DualPair/KernelLaws.lean`](../../../Weil/DualPair/KernelLaws.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-4f557162"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=35bd5a746be3 noted=35bd5a746be3 -->
@@ -61,10 +63,7 @@ import Lib.Weil.DualPair.KernelLaws
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-c51f712a"></a>

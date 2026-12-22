@@ -44,11 +44,11 @@ $$\frac{a}{x_1}\le\kappa(\sigma)\le\frac{a}{x}.$$
 - [`cast_weight`](../Magnitudes.lean/05-cast_a-and-9-more.md#frag-b060c48e) · `src/New/Reduction/Data/Magnitudes.lean`
 
 **Used by:**
+- [`instance {u : Bool} : D.HasLogBound u (D.weight σ) (D.logB…`](03-instance-u-Bool-D.HasLogBound-u-D.weight-D.logB.md#frag-96f329c6)
 - [`weight_le_b`](04-weight_le_b-and-2-more.md#frag-0fc68d34)
+- [`lambdaKResidueClass_mul_posPart_le_ite`](../../PrimeSums.lean/13-lambdaKResidueClass_mul_posPart_le_ite.md#frag-70e9935b) · `src/New/Reduction/PrimeSums.lean`
 - [`posPart_sub_weight_le_posPart_longRow`](../../../UpperBound/Divisibility/JetExponent.lean/16-posPart_sub_weight_le_posPart_longRow.md#frag-1215dfb2) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 - [`localPrimeSum_add_le_mul_tsum_partnerTerm_add`](../../../UpperBound/Divisibility/JetExponent.lean/21-localPrimeSum_add_le_mul_tsum_partnerTerm_add.md#frag-46f26dd7) · `src/New/UpperBound/Divisibility/JetExponent.lean`
-- [`lambdaKResidueClass_mul_posPart_le_ite`](../../PrimeSums.lean/13-lambdaKResidueClass_mul_posPart_le_ite.md#frag-70e9935b) · `src/New/Reduction/PrimeSums.lean`
-- [`instance {u : Bool} : D.HasLogBound u (D.weight σ) (D.logB…`](03-instance-u-Bool-D.HasLogBound-u-D.weight-D.logB.md#frag-96f329c6)
 - [`posPart_div_sub_weight_eq_zero`](../../../UpperBound/Size/Estimates.lean/04-posPart_div_sub_weight_eq_zero.md#frag-c60be8e2) · `src/New/UpperBound/Size/Estimates.lean`
 <!-- /frag:links -->
 

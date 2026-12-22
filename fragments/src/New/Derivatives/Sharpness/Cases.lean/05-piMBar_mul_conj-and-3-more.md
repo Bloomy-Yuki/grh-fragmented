@@ -51,10 +51,10 @@ content_hash: 92bec4d6bc59
 - [`phi_algebraMap`](../../../Reduction/Data/FieldsAndPlaces.lean/22-phi_algebraMap.md#frag-fc3d6126) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`exists_norm_le_norm_indicatorDatum`](../BoundAttained.lean/11-exists_norm_le_norm_indicatorDatum.md#frag-283388f8) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
-- [`isIntegralAbove_resolutionVectors`](09-isIntegralAbove_resolutionVectors.md#frag-4e2002ec)
-- [`isResolution_resolutionVectors`](06-isResolution_resolutionVectors.md#frag-57691f3d)
 - [`exists_integral_isThetaFunction_twelveTaylor_eq`](../BoundAttained.lean/10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-8dac9625) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
+- [`exists_norm_le_norm_indicatorDatum`](../BoundAttained.lean/11-exists_norm_le_norm_indicatorDatum.md#frag-283388f8) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
+- [`isResolution_resolutionVectors`](06-isResolution_resolutionVectors.md#frag-57691f3d)
+- [`isIntegralAbove_resolutionVectors`](09-isIntegralAbove_resolutionVectors.md#frag-4e2002ec)
 - [`norm_taylorScale_eq_one_of_not_dvd`](10-norm_taylorScale_eq_one_of_not_dvd.md#frag-a81b7552)
 - [`resolutionForms_eq_smul`](07-resolutionForms_eq_smul.md#frag-a1a05957)
 <!-- /frag:links -->

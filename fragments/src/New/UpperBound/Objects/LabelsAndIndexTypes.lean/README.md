@@ -38,7 +38,7 @@
 | 26 | [`isCentralProj_e₀`](26-isCentralProj_e0.md) | lemma | 431–443 | — | — | ⬜ | *not described yet* |
 | 27 | [`hyperplaneSum_mul_e₀`](27-hyperplaneSum_mul_e0.md) | lemma | 446–473 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LabelCharacters.lean](../../../../Lib/LocalGL/Green/LabelCharacters.lean/README.md) · [LevelAndTwists.lean](../../../Reduction/Data/LevelAndTwists.lean/README.md)
+**Uses files:** [`src/Lib/LocalGL/Green/LabelCharacters.lean`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/README.md) · [`src/New/Reduction/Data/LevelAndTwists.lean`](../../../Reduction/Data/LevelAndTwists.lean/README.md)
 
-**Used by files:** [BadTypes.lean](../../../Spanning/MainTerm/BadTypes.lean/README.md) · [EnergyEstimate.lean](../../../Spanning/MainTerm/EnergyEstimate.lean/README.md) · [LiftChains.lean](../LiftChains.lean/README.md) · [Parameters.lean](../Parameters.lean/README.md)
+**Used by files:** [`src/New/Spanning/MainTerm/BadTypes.lean`](../../../Spanning/MainTerm/BadTypes.lean/README.md) · [`src/New/Spanning/MainTerm/EnergyEstimate.lean`](../../../Spanning/MainTerm/EnergyEstimate.lean/README.md) · [`src/New/UpperBound/Objects/LiftChains.lean`](../LiftChains.lean/README.md) · [`src/New/UpperBound/Objects/Parameters.lean`](../Parameters.lean/README.md)
 <!-- /frag:index -->

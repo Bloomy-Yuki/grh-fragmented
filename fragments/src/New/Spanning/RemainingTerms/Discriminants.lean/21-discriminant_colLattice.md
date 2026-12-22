@@ -49,11 +49,11 @@ content_hash: 4881baeb0b7b
 
 **Used by:**
 - [`IsLatticeOfRank.discriminant_pos`](23-IsLatticeOfRank.discriminant_pos.md#frag-0c6f4e9a)
-- [`IsLatticeOfRank.discriminant_map_of_unitary`](34-IsLatticeOfRank.discriminant_map_of_unitary.md#frag-5f9210d8)
-- [`submoduleIndex_colLattice_gram_transpose`](../FrameParts.lean/07-submoduleIndex_colLattice_gram_transpose.md#frag-63ddb055) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`IsLatticeOfRank.discriminant_eq_mul_submoduleIndex`](29-IsLatticeOfRank.discriminant_eq_mul_submoduleIndex.md#frag-690c9c9d)
+- [`IsLatticeOfRank.discriminant_map_of_unitary`](34-IsLatticeOfRank.discriminant_map_of_unitary.md#frag-5f9210d8)
 - [`discriminant_saturatedLattice`](37-saturatedLattice_le-and-2-more.md#frag-ae930faf)
 - [`IsLatticeOfRank.exists_eq_colLattice_sublatticeBasis_mul`](39-IsLatticeOfRank.exists_eq_colLattice_sublatticeBasis_mul.md#frag-c91fd78b)
+- [`submoduleIndex_colLattice_gram_transpose`](../FrameParts.lean/07-submoduleIndex_colLattice_gram_transpose.md#frag-63ddb055) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 <!-- /frag:links -->
 
 <a id="frag-8046a652"></a>

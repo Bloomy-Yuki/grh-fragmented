@@ -53,7 +53,7 @@ content_hash: 2de6fc8d17a6
 ## 1 · `norm_dotProduct_mulVec_le_of_isDualPairing` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f3c962aa0b41 noted=f3c962aa0b41 -->

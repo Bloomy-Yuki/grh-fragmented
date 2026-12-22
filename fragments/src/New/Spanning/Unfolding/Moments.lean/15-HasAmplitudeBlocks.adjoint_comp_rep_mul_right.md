@@ -53,8 +53,8 @@ content_hash: f112ed85a5a9
 - [`IsStable`](../Setup.lean/33-ideleM-and-4-more.md#frag-8a125326) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le`](21-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le.md#frag-a7077044)
 - [`HasAmplitudeBlocks.rep_comp_eq_comp_besselTranslate`](16-HasAmplitudeBlocks.rep_comp_eq_comp_besselTranslate.md#frag-cd53f483)
+- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le`](21-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le.md#frag-a7077044)
 <!-- /frag:links -->
 
 <a id="frag-b9b02f7d"></a>

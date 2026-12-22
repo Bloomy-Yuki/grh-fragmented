@@ -41,15 +41,15 @@ content_hash: b933ecea353f
 - [`E_mem_filtration_succ`](../RepresentationsAndCasimirs.lean/14-filtration_mono-and-2-more.md#frag-de27cf2f) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 
 **Used by:**
-- [`HCParam.IsKHighest.coeffMap_eq_zero`](23-HCParam.IsKHighest.coeffMap_eq_zero.md#frag-77d0f88c)
 - [`HCParam.IsKHighest.norm_apply_le_of_mem_filtration`](15-HCParam.IsKHighest.norm_apply_le_of_mem_filtration.md#frag-b25a09e7)
+- [`HCParam.IsKHighest.coeffMap_eq_zero`](23-HCParam.IsKHighest.coeffMap_eq_zero.md#frag-77d0f88c)
 <!-- /frag:links -->
 
 <a id="frag-0dceae58"></a>
 ## 1 · `GlModule.apply_mem_filtration_succ` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3f2b2647e388 noted=3f2b2647e388 -->

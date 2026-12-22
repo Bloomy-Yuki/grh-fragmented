@@ -42,9 +42,9 @@ content_hash: 676d738057da
 - [`mem_tuplesOn`](33-IsPathDatum.mono-and-6-more.md#frag-36d6acc7)
 
 **Used by:**
-- [`sum_tuplesOn_newEdges`](../Turns.lean/09-sum_tuplesOn_newEdges.md#frag-6af0fcdc) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`sum_tuplesOn_oldEdges`](../Turns.lean/08-sum_tuplesOn_oldEdges.md#frag-f43aef59) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`transposedChain_eq_sum`](../GridFirstColumns.lean/19-transposedChain_eq_sum.md#frag-ff56c0e5) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`sum_tuplesOn_oldEdges`](../Turns.lean/08-sum_tuplesOn_oldEdges.md#frag-f43aef59) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`sum_tuplesOn_newEdges`](../Turns.lean/09-sum_tuplesOn_newEdges.md#frag-6af0fcdc) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 <!-- /frag:links -->
 
 <a id="frag-ab8b59d1"></a>

@@ -40,7 +40,7 @@ content_hash: 5631a23f31c4
 - [`BPlus`, `Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 
 **Used by:**
-- [`exists_tate_twist_unit`](34-exists_tate_twist_unit.md#frag-22ba93d1)
+- [`exists_tate_twist_unit`](34-exists_tate_twist_unit.md#frag-61ca678f)
 - [`linearFrob_twist_cyclotomicGp`](../Regularity.lean/20-linearFrob_twist_cyclotomicGp.md#frag-57f4a90e) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 <!-- /frag:links -->
 
@@ -48,7 +48,7 @@ content_hash: 5631a23f31c4
 ## 1 · `Bmax.pUnit` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=45243faddb9d noted=45243faddb9d -->

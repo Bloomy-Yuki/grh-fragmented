@@ -37,15 +37,17 @@ content_hash: 551a0b717704
 
 **Depends on:**
 - [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Adelic/Unitary/Defs.lean`](../../../Adelic/Unitary/Defs.lean/README.md)
+- [`src/Lib/Cohomology/Hodge/DiagonalClass.lean`](../DiagonalClass.lean/README.md)
+- [`src/Lib/Cohomology/Hodge/Kunneth.lean`](../Kunneth.lean/README.md)
+- [`src/Lib/General/Algebra/MultivariatePolynomials.lean`](../../../General/Algebra/MultivariatePolynomials.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-41770085"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8b247887b1da noted=8b247887b1da -->
@@ -59,10 +61,7 @@ import Lib.General.Algebra.MultivariatePolynomials
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-aa8bd0f6"></a>

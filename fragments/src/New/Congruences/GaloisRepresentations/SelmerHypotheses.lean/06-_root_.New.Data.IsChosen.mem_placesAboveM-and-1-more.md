@@ -43,9 +43,9 @@ content_hash: 071d0700256c
 - [`isChosen_iff`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-f09bc185) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 
 **Used by:**
-- [`not_isChosen_of_notMem_badPlaces`](../../Selmer/LValueSystems.lean/02-not_isChosen_of_notMem_badPlaces.md#frag-86eb83d6) · `src/New/Congruences/Selmer/LValueSystems.lean`
 - [`IsRepOfType.twist_avatar`](../AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-cdc0c372) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`notMem_and_star_notMem_range_union_places`](../BaseLevelOfLabel.lean/08-notMem_and_star_notMem_range_union_places.md#frag-dc9191da) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`not_isChosen_of_notMem_badPlaces`](../../Selmer/LValueSystems.lean/02-not_isChosen_of_notMem_badPlaces.md#frag-86eb83d6) · `src/New/Congruences/Selmer/LValueSystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-7c625dd4"></a>

@@ -56,7 +56,7 @@ content_hash: f774e143d320
 ## 1 · `phi_smul_mem_kisinLoc` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=36e67d1b3bb5 noted=36e67d1b3bb5 -->

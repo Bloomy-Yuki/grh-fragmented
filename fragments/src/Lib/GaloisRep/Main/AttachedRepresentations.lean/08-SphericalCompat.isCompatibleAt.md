@@ -58,7 +58,7 @@ content_hash: a6b19a540577
 ## 1 · `SphericalCompat.isCompatibleAt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d7cf25b502b7 noted=d7cf25b502b7 -->

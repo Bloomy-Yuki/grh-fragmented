@@ -48,7 +48,7 @@ content_hash: 746bf69a32de
 ## 1 · `besselOrbitalIntegral_congr` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0d3b1bcd5bbf noted=0d3b1bcd5bbf -->

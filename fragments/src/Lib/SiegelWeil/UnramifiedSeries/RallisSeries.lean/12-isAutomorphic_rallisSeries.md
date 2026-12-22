@@ -48,8 +48,8 @@ content_hash: 0e8e5017f0b6
 - [`rallisSeries_mul_of_mem_localLevel`](07-rallisSeries_mul_of_mem_localLevel.md#frag-a0ecfa9a)
 
 **Used by:**
-- [`isForm_rallisSeries`](13-isForm_rallisSeries.md#frag-3fc5b1a2)
 - [`realConv_eq_zero_of_lift_eq_zero`](../../RallisInner/SharpData.lean/12-realConv_eq_zero_of_lift_eq_zero.md#frag-7171c42d) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`isForm_rallisSeries`](13-isForm_rallisSeries.md#frag-3fc5b1a2)
 <!-- /frag:links -->
 
 <a id="frag-1233648b"></a>

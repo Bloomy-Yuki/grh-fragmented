@@ -49,7 +49,7 @@ content_hash: 9be1c89612d7
 ## 1 · `sigma_sq_eq_and_translatedYThetaCube_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bd5f18de19ab noted=bd5f18de19ab -->

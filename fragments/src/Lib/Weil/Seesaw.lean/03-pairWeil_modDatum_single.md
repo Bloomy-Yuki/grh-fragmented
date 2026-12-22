@@ -50,12 +50,12 @@ content_hash: 2592c7c7de22
 - [`pairWeil_modDatum_stdLevel`](../DualPair/KernelLaws.lean/09-pairWeil_modDatum_stdLevel.md#frag-d7a990b2) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 
 **Used by:**
-- [`pairWeil_modDatum_single_mul_left`](../../../New/Determinant/Exchange/OneSquare.lean/02-pairWeil_modDatum_single_mul_left.md#frag-1a9f26d2) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`thetaKernelY_omega_pointDatumY_eq_smul`](../../../New/UpperBound/Objects/Rows.lean/24-thetaKernelY_omega_pointDatumY_eq_smul.md#frag-2cdeeb95) · `src/New/UpperBound/Objects/Rows.lean`
-- [`pairWeil_modDatum_single_mul_right`](../../../New/Determinant/Exchange/OneSquare.lean/03-pairWeil_modDatum_single_mul_right.md#frag-3d7d0229) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`formRep_formMap_column_tupleAction`](../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/10-formRep_formMap_column_tupleAction.md#frag-4dedebb1) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`lastPathKernel_omega_lastPathEdgeDatum`](../../../New/Determinant/AuxiliaryForms/LastPath.lean/31-lastPathKernel_omega_lastPathEdgeDatum.md#frag-83638785) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`exists_triangleRep_triangleLift_eq_smul`](../../../New/Determinant/Chain/TriangleLifts.lean/20-exists_triangleRep_triangleLift_eq_smul.md#frag-958b4e6b) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`pairWeil_modDatum_single_mul_left`](../../../New/Determinant/Exchange/OneSquare.lean/02-pairWeil_modDatum_single_mul_left.md#frag-1a9f26d2) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`pairWeil_modDatum_single_mul_right`](../../../New/Determinant/Exchange/OneSquare.lean/03-pairWeil_modDatum_single_mul_right.md#frag-3d7d0229) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`thetaKernelY_omega_pointDatumY_eq_smul`](../../../New/UpperBound/Objects/Rows.lean/24-thetaKernelY_omega_pointDatumY_eq_smul.md#frag-2cdeeb95) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-79baf6de"></a>

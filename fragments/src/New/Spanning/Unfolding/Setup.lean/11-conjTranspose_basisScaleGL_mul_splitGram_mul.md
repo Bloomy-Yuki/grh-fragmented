@@ -43,15 +43,15 @@ content_hash: 26df236e960c
 - [`basisScale`](04-reduction-and-4-more.md#frag-8deece9e)
 
 **Used by:**
-- [`adelicToInf`](12-latticeBasis-and-9-more.md#frag-2c007fbb)
 - [`realHomeomorph`](../PoincareSeries.lean/08-realHomeomorph.md#frag-a5fa7383) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`adelicToInf`](12-latticeBasis-and-9-more.md#frag-2c007fbb)
 <!-- /frag:links -->
 
 <a id="frag-ab2f9034"></a>
 ## 1 · `conjTranspose_basisScaleGL_mul_splitGram_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aa0edc5e9000 noted=aa0edc5e9000 -->

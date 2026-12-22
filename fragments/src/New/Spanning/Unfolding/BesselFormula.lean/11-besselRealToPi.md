@@ -48,20 +48,20 @@ content_hash: ccdb96f4707a
 - [`mul_inv_inclX_leviPart_mem`](../../../../Lib/Weil/Periods/Equivariant.lean/03-continuous_leviPart-and-4-more.md#frag-27ca2e16) · `src/Lib/Weil/Periods/Equivariant.lean`
 
 **Used by:**
-- [`besselRealToPi_apply_snd`, `besselRealToPi_apply_fst`](12-besselRealToPi_apply_fst-and-1-more.md#frag-1fe15fe7)
-- [`besselRealEquiv`](15-besselRealEquiv.md#frag-30133bd1)
-- [`exists_integral_pi_eq`](16-exists_integral_pi_eq.md#frag-44a51e08)
-- [`exists_besselFn_eq_integral`](23-exists_besselFn_eq_integral.md#frag-9ecfff1b)
+- [`besselRealToPi_apply_fst`, `besselRealToPi_apply_snd`](12-besselRealToPi_apply_fst-and-1-more.md#frag-bb1ecf60)
 - [`continuous_besselRealToPi`](13-continuous_besselRealToPi.md#frag-9fd3d287)
-- [`prod_besselIntegrand`](22-prod_besselIntegrand.md#frag-ad936fac)
 - [`besselRealToPi_surjective`](14-besselRealToPi_surjective.md#frag-adc81e43)
+- [`besselRealEquiv`](15-besselRealEquiv.md#frag-30133bd1)
+- [`exists_integral_pi_eq`](16-exists_integral_pi_eq.md#frag-4a7d8a11)
+- [`prod_besselIntegrand`](22-prod_besselIntegrand.md#frag-ad936fac)
+- [`exists_besselFn_eq_integral`](23-exists_besselFn_eq_integral.md#frag-9ecfff1b)
 <!-- /frag:links -->
 
 <a id="frag-9a41567c"></a>
 ## 1 · `besselRealToPi` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=698107af21bf noted=698107af21bf -->

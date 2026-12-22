@@ -38,25 +38,25 @@ content_hash: 1a8fecd44dc5
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`LongExactSeq.rotate`](04-LongExactSeq.rotate.md#frag-20c6cad8)
-- [`LongExactSeq.f_injective_of_g_surjective`](20-LongExactSeq.f_injective_of_g_surjective.md#frag-40c5d14a)
-- [`LongExactSeq.Hom`](03-LongExactSeq.Hom.md#frag-4e90818a)
-- [`covariant`](12-covariant.md#frag-6ba23d84)
 - [`ContinuousUpTo.of_cech`](../../../Cohomology/Etale/FilteredLimits.lean/04-ContinuousUpTo.of_cech.md#frag-71b258cb) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
-- [`contravariant`](11-contravariant.md#frag-751c2904)
-- [`LongExactSeq.rotateMap`](05-LongExactSeq.rotateMap.md#frag-930bdfef)
+- [`truncMap.longExact`](../../../Cohomology/LerayHirsch.lean/11-truncMap.longExact.md#frag-cc3951d2) · `src/Lib/Cohomology/LerayHirsch.lean`
 - [`HasBaseChange.tensoredSeq`](../CohomologyBaseChange.lean/13-HasBaseChange.tensoredSeq.md#frag-a153e9bc) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
+- [`LongExactSeq.Hom`](03-LongExactSeq.Hom.md#frag-4e90818a)
+- [`LongExactSeq.rotate`](04-LongExactSeq.rotate.md#frag-20c6cad8)
+- [`LongExactSeq.rotateMap`](05-LongExactSeq.rotateMap.md#frag-930bdfef)
 - [`LongExactSeq.Hom.rotate`](06-LongExactSeq.Hom.rotate.md#frag-c2aa4f9f)
 - [`BijectiveUpTo`](07-BijectiveUpTo.md#frag-ca460487)
-- [`truncMap.longExact`](../../../Cohomology/LerayHirsch.lean/11-truncMap.longExact.md#frag-cc3951d2) · `src/Lib/Cohomology/LerayHirsch.lean`
+- [`contravariant`](11-contravariant.md#frag-751c2904)
+- [`covariant`](12-covariant.md#frag-6ba23d84)
 - [`bijective_succ_family`](13-bijective_succ_family.md#frag-f46635f0)
+- [`LongExactSeq.f_injective_of_g_surjective`](20-LongExactSeq.f_injective_of_g_surjective.md#frag-40c5d14a)
 <!-- /frag:links -->
 
 <a id="frag-d375fc5c"></a>
 ## 1 · `LongExactSeq` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=43da9b847e5a noted=43da9b847e5a -->

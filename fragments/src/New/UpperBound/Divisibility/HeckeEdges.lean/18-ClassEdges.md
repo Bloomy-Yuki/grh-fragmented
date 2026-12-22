@@ -44,8 +44,8 @@ content_hash: 592fd1440a14
 
 **Used by:**
 - [`HeckeEdges`](19-HeckeEdges.md#frag-287c7fd4)
-- [`localGL_rationalPart_mem_localIntGL`](24-localGL_rationalPart_mem_localIntGL.md#frag-808aba29)
 - [`nonempty_heckeEdges`](21-nonempty_heckeEdges.md#frag-a69b4a9b)
+- [`localGL_rationalPart_mem_localIntGL`](24-localGL_rationalPart_mem_localIntGL.md#frag-808aba29)
 - [`eq_of_origin_eq_of_mem_parahoric`](25-eq_of_origin_eq_of_mem_parahoric.md#frag-b51f4968)
 - [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c)
 <!-- /frag:links -->
@@ -54,7 +54,7 @@ content_hash: 592fd1440a14
 ## 1 · `ClassEdges` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0ee8c6af629c noted=0ee8c6af629c -->

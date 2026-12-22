@@ -43,18 +43,18 @@ content_hash: f96f28aa79d7
 - [`fitsParams_descentPair`](../../../UpperBound/Objects/Rows.lean/43-fitsParams_descentPair.md#frag-15e2d549) · `src/New/UpperBound/Objects/Rows.lean`
 
 **Used by:**
-- [`singleLift_principalRep`](50-singleLift_principalRep.md#frag-1b25c1b6)
-- [`singleLift_eq_integral`](41-adjoint_singleLift_apply-and-1-more.md#frag-4fac153d)
 - [`inner_singleLift`](39-coe_rallisOperator_apply-and-2-more.md#frag-51d70d53)
+- [`singleLift_eq_integral`](41-adjoint_singleLift_apply-and-1-more.md#frag-4fac153d)
 - [`ofAlgForm_singleLift`](43-ofAlgForm_singleLift.md#frag-aa658093)
 - [`hasLiftHeckePolynomial_singleLift`](48-hasLiftHeckePolynomial_singleLift.md#frag-baee841c)
+- [`singleLift_principalRep`](50-singleLift_principalRep.md#frag-1b25c1b6)
 <!-- /frag:links -->
 
 <a id="frag-26eeee7e"></a>
 ## 1 · `Data.singleLift_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9cb20876f062 noted=9cb20876f062 -->

@@ -48,7 +48,7 @@ content_hash: 5bd1bf7c5fe6
 ## 1 · `zpow_neg_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0959633a7b56 noted=0959633a7b56 -->

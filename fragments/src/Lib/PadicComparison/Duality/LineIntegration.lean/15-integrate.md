@@ -44,7 +44,7 @@ content_hash: f77e75575672
 - [`lineBasis`](../../../Cohomology/ProjectiveLine/ChernClass.lean/58-cupClass-and-2-more.md#frag-5c531f3b) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 
 **Used by:**
-- [`integrate_naturality`](16-integrate_naturality.md#frag-293a8495)
+- [`integrate_naturality`](16-integrate_naturality.md#frag-c761de93)
 - [`integrate_mul_cupClass`](17-integrate_mul_cupClass.md#frag-37a9e255)
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: f77e75575672
 ## 1 · `integrate` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=53b90aafe6ea noted=53b90aafe6ea -->

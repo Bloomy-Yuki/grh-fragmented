@@ -46,13 +46,13 @@ content_hash: 7a8066a2328a
 - [`det_updateRow_one`, `det_updateCol_one`](../LineCount.lean/06-diag_ne_zero_of_col-and-4-more.md#frag-0cab62e1) · `src/Lib/Adelic/TraceFormula/LineCount.lean`
 
 **Used by:**
-- [`lineRaise_eq_sum`](33-lineRaise_eq_sum.md#frag-9b56f469)
 - [`raiseCosetRep_mem_doubleCoset`](19-raiseCosetRep_mem_doubleCoset.md#frag-a2755da9)
 - [`raiseCosetRep_inv_mul_mem_lineStabilizer_iff`](22-raiseCosetRep_inv_mul_mem_lineStabilizer_iff.md#frag-b4077443)
+- [`lineRaise_eq_sum`](33-lineRaise_eq_sum.md#frag-9b56f469)
 - [`raiseCosetRep_apply_lineLower`](35-raiseCosetRep_apply_lineLower.md#frag-d3b8a934)
 - [`lowerCosetRep_mem_doubleCoset`](20-lowerCosetRep_mem_doubleCoset.md#frag-6d0100ca)
-- [`lineLower_eq_sum`](34-lineLower_eq_sum.md#frag-3a756ed6)
 - [`lowerCosetRep_inv_mul_mem_lineStabilizer_iff`](23-lowerCosetRep_inv_mul_mem_lineStabilizer_iff.md#frag-7cd069dd)
+- [`lineLower_eq_sum`](34-lineLower_eq_sum.md#frag-3a756ed6)
 <!-- /frag:links -->
 
 <a id="frag-650f7da2"></a>

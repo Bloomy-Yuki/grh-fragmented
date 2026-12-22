@@ -31,7 +31,7 @@
 | 19 | [`eq_zero_of_forall_snd_logarithm_eq_zero`](19-eq_zero_of_forall_snd_logarithm_eq_zero.md) | lemma | 705–792 | — | — | ⬜ | *not described yet* |
 | 20 | [`_root_.New.Variety.finrank_tangent_le_card_index_sub_one`](20-_root_.New.Variety.finrank_tangent_le_card_index_sub_one.md) | lemma | 795–892 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SerreTheorem.lean](../../../General/Geometry/SerreTheorem.lean/README.md) · [TangentCount.lean](../TangentCount.lean/README.md)
+**Uses files:** [`src/Lib/General/Geometry/SerreTheorem.lean`](../../../General/Geometry/SerreTheorem.lean/README.md) · [`src/Lib/Shimura/Deformation/TangentCount.lean`](../TangentCount.lean/README.md)
 
-**Used by files:** [UniversalFamily.lean](../../ThetaModuli/UniversalFamily.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`](../../ThetaModuli/UniversalFamily.lean/README.md)
 <!-- /frag:index -->

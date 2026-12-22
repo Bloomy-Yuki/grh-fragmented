@@ -45,7 +45,7 @@ content_hash: b36f8e82e459
 ## 1 · `instance : InnerProductSpace ℂ (S.LevelForm H χ κ e)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3d65cfadcc56 noted=3d65cfadcc56 -->

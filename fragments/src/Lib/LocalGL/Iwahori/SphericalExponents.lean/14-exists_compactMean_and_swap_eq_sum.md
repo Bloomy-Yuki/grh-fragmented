@@ -36,9 +36,11 @@ content_hash: 4c67ba077816
 **Source:** [`src/Lib/LocalGL/Iwahori/SphericalExponents.lean` L291–346](../../../../../../src/Lib/LocalGL/Iwahori/SphericalExponents.lean#L291-L346) · **File overview:** [SphericalExponents.lean](README.md)
 
 **Depends on:**
+- [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`colVector`](08-colVector.md#frag-8063efb5)
 - [`map_colVector_eq_sum`](11-map_colVector_eq_sum.md#frag-efec195d)
 - [`sum_by_last_nonzero_coord`](03-sum_by_last_nonzero_coord.md#frag-5141cf2d)
@@ -46,6 +48,7 @@ content_hash: 4c67ba077816
 - [`mem_blockParahoric_min_of_mem_update`, `v_apply_lt_one_of_mem_blockParahoric_update`, `permGL_swap_mem_blockParahoric_min`](04-permGL_swap_mem_blockParahoric_min-and-2-more.md#frag-f268ad4c)
 - [`reduceParahoric`](05-reduceParahoric-and-1-more.md#frag-4077911b)
 - [`apply_sum_colVector`](13-apply_sum_colVector.md#frag-efee8a30)
+- [`compactMean_eq_self`](../../../Adelic/Hecke/ClassSums.lean/37-compactMean_mem_levelSpace-and-1-more.md#frag-3c0d57f8) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
 - [`New.IsExponent.eq_zero_of_apply_permGL_swap_eq_zero`](21-New.IsExponent.eq_zero_of_apply_permGL_swap_eq_zero.md#frag-df333667)
@@ -80,7 +83,7 @@ lemma exists_compactMean_and_swap_eq_sum [IsSmoothRep ρ.ρ]
       -- (b) the values of the swapped vectors `z`
       ∀ i ≥ m, φ (ρ (permGL (Equiv.swap m i)) z) = (1 - q⁻¹) * ∑ j > i, a j + a i := by
 ```
-<sub>`frag:435df1bf` · L291–309 · uses [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959)</sub>
+<sub>`frag:435df1bf` · L291–309 · uses [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +139,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:b1fdb97a` · L311–346 · uses [`colVector`](08-colVector.md#frag-8063efb5), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`map_colVector_eq_sum`](11-map_colVector_eq_sum.md#frag-efec195d), [`sum_by_last_nonzero_coord`](03-sum_by_last_nonzero_coord.md#frag-5141cf2d), [`mem_levelSpace`](../../../Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804), [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`mem_blockParahoric_min_of_mem_update`](04-permGL_swap_mem_blockParahoric_min-and-2-more.md#frag-f268ad4c), [`reduceParahoric`](05-reduceParahoric-and-1-more.md#frag-4077911b) +4 more</sub>
+<sub>`frag:b1fdb97a` · L311–346 · uses [`colVector`](08-colVector.md#frag-8063efb5), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`map_colVector_eq_sum`](11-map_colVector_eq_sum.md#frag-efec195d), [`sum_by_last_nonzero_coord`](03-sum_by_last_nonzero_coord.md#frag-5141cf2d), [`mem_levelSpace`](../../../Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804), [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`mem_blockParahoric_min_of_mem_update`](04-permGL_swap_mem_blockParahoric_min-and-2-more.md#frag-f268ad4c), [`reduceParahoric`](05-reduceParahoric-and-1-more.md#frag-4077911b) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

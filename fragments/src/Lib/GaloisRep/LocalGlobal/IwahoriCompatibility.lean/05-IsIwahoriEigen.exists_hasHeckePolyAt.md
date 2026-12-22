@@ -43,11 +43,14 @@ content_hash: aaa7956e50b9
 - [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`LocField`, `FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsEigenform`, `HasHeckePolyAt`, `heckePoly`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7013507b) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`IsUnitary`](../../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`isUnitary_localFormRep`](../LocalFormTypes.lean/06-Space.isUnitary_formTranslation-and-1-more.md#frag-c5fb984b) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
 - [`IsIwahoriEigen.exists_isExponent`](../../../LocalGL/Iwahori/SortedExponents.lean/18-IsIwahoriEigen.exists_isExponent.md#frag-fdec9961) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`self_mem_cyclicSpan`](../../../LocalGL/Iwahori/ParahoricStructure.lean/29-self_mem_cyclicSpan-and-1-more.md#frag-1eae14cb) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`localIntGL`, `basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelSpace`, `heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`compactMean_mem_levelSpace`, `compactMean_eq_self`](../../../Adelic/Hecke/ClassSums.lean/37-compactMean_mem_levelSpace-and-1-more.md#frag-a0482dde) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`IsEigenform.of_mem_cyclicSpan`](../LocalFormTypes.lean/07-IsEigenform.of_mem_cyclicSpan.md#frag-41cd3571) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
 - [`compactMean_mem_cyclicSpan`](../../../LocalGL/Iwahori/ParahoricStructure.lean/30-compactMean_mem_cyclicSpan.md#frag-ceea8090) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`hasHeckePolyAt_iff_localFormRep`](../LocalFormTypes.lean/08-hasHeckePolyAt_iff_localFormRep.md#frag-d828957a) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
@@ -173,7 +176,7 @@ TODO(agent): one line saying what this block is.
   change B (T g - t j • g) (T g - t j • g) = 0
   simp [normal, satake g hg]
 ```
-<sub>`frag:c1fb0bae` · L166–212 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`isUnitary_localFormRep`](../LocalFormTypes.lean/06-Space.isUnitary_formTranslation-and-1-more.md#frag-c5fb984b), [`IsIwahoriEigen.exists_isExponent`](../../../LocalGL/Iwahori/SortedExponents.lean/18-IsIwahoriEigen.exists_isExponent.md#frag-fdec9961), [`self_mem_cyclicSpan`](../../../LocalGL/Iwahori/ParahoricStructure.lean/29-self_mem_cyclicSpan-and-1-more.md#frag-1eae14cb), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) +12 more</sub>
+<sub>`frag:c1fb0bae` · L166–212 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`IsUnitary`](../../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c), [`isUnitary_localFormRep`](../LocalFormTypes.lean/06-Space.isUnitary_formTranslation-and-1-more.md#frag-c5fb984b), [`IsIwahoriEigen.exists_isExponent`](../../../LocalGL/Iwahori/SortedExponents.lean/18-IsIwahoriEigen.exists_isExponent.md#frag-fdec9961), [`self_mem_cyclicSpan`](../../../LocalGL/Iwahori/ParahoricStructure.lean/29-self_mem_cyclicSpan-and-1-more.md#frag-1eae14cb), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -46,7 +46,7 @@ content_hash: 81f5ba7520a4
 ## 1 · `Matrix.submatrix_conjTranspose_mul_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f6246bdf9042 noted=f6246bdf9042 -->

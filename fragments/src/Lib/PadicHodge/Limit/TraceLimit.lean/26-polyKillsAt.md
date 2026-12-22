@@ -50,7 +50,7 @@ content_hash: a9b0fd0ddc1d
 ## 1 · `polyKillsAt` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=998aa1afaf57 noted=998aa1afaf57 -->

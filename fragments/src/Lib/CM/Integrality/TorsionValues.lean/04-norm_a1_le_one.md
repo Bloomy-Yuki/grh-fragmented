@@ -42,21 +42,21 @@ content_hash: 73b885940b68
 - [`norm_disc_eq_one`](../../GoodReduction.lean/41-norm_disc_eq_one.md#frag-7810ed17) · `src/Lib/CM/GoodReduction.lean`
 
 **Used by:**
-- [`norm_det_squarePair_halvingPoint`](../IntegralSections.lean/17-norm_det_squarePair_halvingPoint.md#frag-1bdc211d) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`taylorVia_translatedX_mem_integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/18-taylorVia_translatedX_mem_integralSeriesRing.md#frag-282bd354) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
-- [`norm_squarePair_two_pow_mul`](24-norm_squarePair_two_pow_mul.md#frag-4177ded0)
-- [`norm_coeff_pow_taylorVia_translatedX_lt_one`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/18-norm_coeff_pow_taylorVia_translatedX_lt_one.md#frag-4b52f0b3) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`hasIntegralValues_translatedYThetaCube`](30-hasIntegralValues_translatedYThetaCube.md#frag-76c407fe)
 - [`reducedOrder_translatedX`](../../FormalGroup/InseparableDegree.lean/10-reducedOrder_translatedX.md#frag-7d364452) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
-- [`translatedY_add_mem_multiSeriesRing`](../LogTheta.lean/38-translatedY_add_mem_multiSeriesRing.md#frag-878237c5) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`taylorVia_translatedX_mem_integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/18-taylorVia_translatedX_mem_integralSeriesRing.md#frag-282bd354) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`derivative_mem_integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/19-derivative_mem_integralSeriesRing.md#frag-96c265b5) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`norm_det_squarePair_halvingPoint`](../IntegralSections.lean/17-norm_det_squarePair_halvingPoint.md#frag-1bdc211d) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`translatedY_add_mem_multiSeriesRing`](../LogTheta.lean/38-translatedY_add_mem_multiSeriesRing.md#frag-878237c5) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`norm_squarePair_two_pow_mul`](24-norm_squarePair_two_pow_mul.md#frag-4177ded0)
+- [`hasIntegralValues_translatedYThetaCube`](30-hasIntegralValues_translatedYThetaCube.md#frag-76c407fe)
+- [`norm_coeff_pow_taylorVia_translatedX_lt_one`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/18-norm_coeff_pow_taylorVia_translatedX_lt_one.md#frag-4b52f0b3) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 <!-- /frag:links -->
 
 <a id="frag-0f32a041"></a>
 ## 1 · `norm_a₁_le_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5596f57e34b4 noted=5596f57e34b4 -->

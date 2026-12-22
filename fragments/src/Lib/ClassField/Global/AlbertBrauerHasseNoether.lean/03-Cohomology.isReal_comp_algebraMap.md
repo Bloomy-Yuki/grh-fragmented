@@ -41,15 +41,15 @@ content_hash: 8747b8985d5d
 
 **Used by:**
 - [`IsTotallyPositive.exists_resH2_cyclicClass_eq_zero`](06-IsTotallyPositive.exists_resH2_cyclicClass_eq_zero.md#frag-5532eff2)
-- [`isUnramifiedAtInfinitePlaces_of_mem_ker`](24-isUnramifiedAtInfinitePlaces_of_mem_ker.md#frag-897c873f)
 - [`IsComplexConj.false_of_isTotallyComplex`](07-IsComplexConj.false_of_isTotallyComplex.md#frag-a57c8e47)
+- [`isUnramifiedAtInfinitePlaces_of_mem_ker`](24-isUnramifiedAtInfinitePlaces_of_mem_ker.md#frag-897c873f)
 <!-- /frag:links -->
 
 <a id="frag-f1eccc23"></a>
 ## 1 · `Cohomology.isReal_comp_algebraMap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=544f982b70be noted=544f982b70be -->

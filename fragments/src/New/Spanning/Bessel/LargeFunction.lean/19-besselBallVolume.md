@@ -45,22 +45,22 @@ content_hash: 464a29c03b21
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`isBesselFunction_besselAverage`](27-isBesselFunction_besselAverage.md#frag-06122f0f)
-- [`besselBallVolume_le_of_period`](32-besselBallVolume_le_of_period.md#frag-26a84ba2)
-- [`besselBallVolume_ne_zero`, `besselBallVolume_ne_top`](20-besselBallVolume_ne_top-and-1-more.md#frag-292f6ad4)
-- [`convolve_besselAverage`](28-convolve_besselAverage.md#frag-3555bf22)
 - [`exists_isDecayMajorant_besselAverage`](../CutTailBound.lean/16-exists_isDecayMajorant_besselAverage.md#frag-55d7f309) · `src/New/Spanning/Bessel/CutTailBound.lean`
-- [`lintegral_enorm_besselIntegrand_le`](24-lintegral_enorm_besselIntegrand_le.md#frag-956bac54)
 - [`exists_isCutPair_besselAverage`](../CutTailBound.lean/17-exists_isCutPair_besselAverage.md#frag-a2e4cd00) · `src/New/Spanning/Bessel/CutTailBound.lean`
 - [`exists_besselSystem`](../FillingData.lean/14-exists_besselSystem.md#frag-c65938ee) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`besselBallVolume_ne_top`, `besselBallVolume_ne_zero`](20-besselBallVolume_ne_top-and-1-more.md#frag-6138554d)
 - [`lintegral_decay_le_besselBallVolume`](21-lintegral_decay_le_besselBallVolume.md#frag-fb3bbb87)
+- [`lintegral_enorm_besselIntegrand_le`](24-lintegral_enorm_besselIntegrand_le.md#frag-956bac54)
+- [`isBesselFunction_besselAverage`](27-isBesselFunction_besselAverage.md#frag-06122f0f)
+- [`convolve_besselAverage`](28-convolve_besselAverage.md#frag-3555bf22)
+- [`besselBallVolume_le_of_period`](32-besselBallVolume_le_of_period.md#frag-26a84ba2)
 <!-- /frag:links -->
 
 <a id="frag-39084609"></a>
 ## 1 · `besselBallVolume` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aa8157b302af noted=aa8157b302af -->

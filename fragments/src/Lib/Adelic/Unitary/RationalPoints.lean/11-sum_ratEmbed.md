@@ -45,15 +45,15 @@ content_hash: 916abcf56f29
 - [`blockGL`](../ComponentsAndBlockSums.lean/21-blockGL.md#frag-51bb7796) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`mem_map_sum_iff_fixes_cols`](../../../../New/Determinant/Exchange/LargeTriple.lean/14-mem_map_sum_iff_fixes_cols.md#frag-3bdc0eb9) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`theta_omega_ratEmbed`](../../../Weil/MixedModel/ThetaInvariance.lean/22-theta_omega_ratEmbed.md#frag-a01d3355) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`mem_map_sum_iff_fixes_cols`](../../../../New/Determinant/Exchange/LargeTriple.lean/14-mem_map_sum_iff_fixes_cols.md#frag-3bdc0eb9) · `src/New/Determinant/Exchange/LargeTriple.lean`
 <!-- /frag:links -->
 
 <a id="frag-637ca5c1"></a>
 ## 1 · `sum_ratEmbed` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7500b8dd797b noted=7500b8dd797b -->

@@ -48,7 +48,7 @@ content_hash: 13152873f67c
 ## 1 · `mem_relations` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a8b5da53eb15 noted=a8b5da53eb15 -->

@@ -43,33 +43,33 @@ content_hash: 084b74ef9184
 - [`mem_stdLevel_iff`](../../Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-51a51d57) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`residueRep`](../../../GaloisRep/TaylorWiles.lean/26-residueRep.md#frag-04509f30) · `src/Lib/GaloisRep/TaylorWiles.lean`
-- [`IsShort.sub_translate`](../../../../New/UpperBound/Size/ShortColumns.lean/06-IsShort.sub_translate.md#frag-15ce6e13) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`mem_localLevel_of_mem_cutPoints`](../../../../New/UpperBound/Seesaw/Cut.lean/09-mk_mem_cutPoints_zero-and-3-more.md#frag-25ec12f5) · `src/New/UpperBound/Seesaw/Cut.lean`
 - [`Rows.weylGauge_deltaForm_le`](14-Rows.weylGauge_deltaForm_le.md#frag-33493547)
+- [`residueRep`](../../../GaloisRep/TaylorWiles.lean/26-residueRep.md#frag-04509f30) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`IsSharp.isOpen_level`](../../../SiegelWeil/RallisInner/SharpData.lean/02-IsSharp.isOpen_level.md#frag-37e4ee68) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`range_sourceFormOfValues`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/35-range_sourceFormOfValues.md#frag-3c4e216f) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`IsSharp.inf_supportedOn_le`](../../../SiegelWeil/RallisInner/SharpData.lean/07-IsSharp.inf_supportedOn_le.md#frag-adda2048) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`IsSharp.isUnramifiedOn`](../../../SiegelWeil/RallisInner/SharpData.lean/08-IsSharp.isUnramifiedOn.md#frag-59abeda2) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`norm_schur_inv_cols_le_weylGauge`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/13-norm_schur_inv_cols_le_weylGauge.md#frag-68be0f2d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`exists_steps_q_mul_norm_finMultiplier_le`](../../../SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean/37-exists_steps_q_mul_norm_finMultiplier_le.md#frag-7deea2dd) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
+- [`IsSharp.hasSum_integral_weilMatrixCoeff_mul`](../../../SiegelWeil/RallisInner/SharpData.lean/10-IsSharp.hasSum_integral_weilMatrixCoeff_mul.md#frag-db3aafb4) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`exists_petersson_formLift_eq_rallisSeries`](../../../SiegelWeil/RallisInner/SharpData.lean/13-exists_petersson_formLift_eq_rallisSeries.md#frag-810867fa) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`isOpen_coe_localLevel`](../../../SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean/04-mk_cosetRep-and-2-more.md#frag-a3c06cad) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
+- [`exists_steps_q_mul_norm_finMultiplier_le`](../../../SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean/37-exists_steps_q_mul_norm_finMultiplier_le.md#frag-7deea2dd) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
+- [`chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/07-chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms.md#frag-ed98481f) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`exists_principalForms_eq_liftSeries`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/35-exists_principalForms_eq_liftSeries.md#frag-de6e0aae) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`norm_schur_inv_cols_le_weylGauge`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/13-norm_schur_inv_cols_le_weylGauge.md#frag-68be0f2d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`pointForm_mem_integralForms`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/05-pointForm_mem_integralForms.md#frag-926acee1) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`_root_.New.DescentPair.exists_smul_mem_integralForms_maximal`](../../../../New/OneLift/LiftVolumeHeight.lean/06-_root_.New.DescentPair.exists_smul_mem_integralForms_maximal.md#frag-9b7cf8af) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`isOpen_coe_localLevel`](../../../SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean/04-mk_cosetRep-and-2-more.md#frag-a3c06cad) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
-- [`IsSharp.inf_supportedOn_le`](../../../SiegelWeil/RallisInner/SharpData.lean/07-IsSharp.inf_supportedOn_le.md#frag-adda2048) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`IsSharp.hasSum_integral_weilMatrixCoeff_mul`](../../../SiegelWeil/RallisInner/SharpData.lean/10-IsSharp.hasSum_integral_weilMatrixCoeff_mul.md#frag-db3aafb4) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`exists_principalForms_eq_liftSeries`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/35-exists_principalForms_eq_liftSeries.md#frag-de6e0aae) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/07-chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms.md#frag-ed98481f) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`range_sourceFormOfValues`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/35-range_sourceFormOfValues.md#frag-3c4e216f) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 - [`IsMarked.ω_ofSplitPlaces_mem_raises`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/14-IsMarked.-_ofSplitPlaces_mem_raises.md#frag-f0c9b048) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`exists_isStageCut`](../../../../New/UpperBound/Seesaw/Cut.lean/05-exists_isStageCut.md#frag-f4fd5244) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`mem_localLevel_of_mem_cutPoints`](../../../../New/UpperBound/Seesaw/Cut.lean/09-mk_mem_cutPoints_zero-and-3-more.md#frag-25ec12f5) · `src/New/UpperBound/Seesaw/Cut.lean`
 - [`goodProjTranslate_mem_integralForms`](../../../../New/UpperBound/Size/ArchimedeanSize.lean/18-goodProjTranslate_mem_integralForms.md#frag-f88085c8) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`IsShort.sub_translate`](../../../../New/UpperBound/Size/ShortColumns.lean/06-IsShort.sub_translate.md#frag-15ce6e13) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-0e5e2479"></a>
 ## 1 · `stdLevel_le_localLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f2ed62fdf15a noted=f2ed62fdf15a -->

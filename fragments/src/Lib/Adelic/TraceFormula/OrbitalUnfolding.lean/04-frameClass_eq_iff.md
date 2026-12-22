@@ -51,7 +51,7 @@ content_hash: afd421489ac4
 ## 1 · `frameClass_eq_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b3a4e7f71a0c noted=b3a4e7f71a0c -->

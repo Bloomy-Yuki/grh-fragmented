@@ -41,58 +41,58 @@ content_hash: 2b0cb8da69bf
 - [`cayleyChart`](17-cayleyChart.md#frag-63dd9147)
 
 **Used by:**
-- [`cayleyChart_jacobian`](26-cayleyChart_jacobian.md#frag-325e2dfa)
-- [`Haar.lintegral_chart_rotate_le`](30-Haar.lintegral_chart_rotate_le.md#frag-40203937)
-- [`abs_det_logDerivU_cayleyChart`, `abs_det_skewCoords_comp_logDerivU_cayleyChart`](27-differentiableAtU_cayleyChart-and-2-more.md#frag-485f2bcc)
-- [`lintegral_eq_cayleyChart_mul`](../GramPolar.lean/16-lintegral_eq_cayleyChart_mul.md#frag-49ba7d07) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`lintegral_eq_cayleyChart`](25-lintegral_eq_cayleyChart.md#frag-6267755c)
 - [`lintegral_openOrbit_le`](../../FlenstedJensen/FlagDensities.lean/15-lintegral_openOrbit_le.md#frag-635e19c3) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`abs_det_skewAddHerm_symm_comp`](../GramPolar.lean/10-abs_det_skewAddHerm_symm_comp.md#frag-9b866404) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`lintegral_eq_cayleyChart`](25-lintegral_eq_cayleyChart.md#frag-6267755c)
+- [`cayleyChart_jacobian`](26-cayleyChart_jacobian.md#frag-325e2dfa)
+- [`abs_det_skewCoords_comp_logDerivU_cayleyChart`, `abs_det_logDerivU_cayleyChart`](27-differentiableAtU_cayleyChart-and-2-more.md#frag-fec81f98)
+- [`Haar.lintegral_chart_rotate_le`](30-Haar.lintegral_chart_rotate_le.md#frag-40203937)
 - [`lintegral_comp_le_haarU`](31-lintegral_comp_le_haarU.md#frag-a62c9828)
+- [`abs_det_skewAddHerm_symm_comp`](../GramPolar.lean/10-abs_det_skewAddHerm_symm_comp.md#frag-9b866404) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`exists_hasFDerivAt_cayleyChart_mul`](../GramPolar.lean/11-exists_hasFDerivAt_cayleyChart_mul.md#frag-a9168003) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`lintegral_eq_cayleyChart_mul`](../GramPolar.lean/16-lintegral_eq_cayleyChart_mul.md#frag-957311f3) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`lintegral_eq`](../GramPolar.lean/17-lintegral_eq.md#frag-f250f5d8) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`lintegral_gramSection_le`](../../../../New/Spanning/Bessel/MeanValue.lean/25-lintegral_gramSection_le.md#frag-0220933e) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`sphereMass`](../../../../New/Spanning/Bessel/MeanValue.lean/10-sphereMass.md#frag-04e101c0) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`RealPlaceSizes.gauge`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/44-RealPlaceSizes.gauge.md#frag-05586070) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`lintegral_eq_polar`](../../Bruhat/ComplexPlace.lean/04-lintegral_eq_polar.md#frag-c5290882) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`cellDensity`](../../Bruhat/ComplexPlace.lean/08-cellChart-and-2-more.md#frag-0948bd04) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
-- [`Shape.openCellConst_pos`](../../../../New/Spanning/Bessel/Basic.lean/49-Shape.openCellConst_pos.md#frag-097fbb1b) · `src/New/Spanning/Bessel/Basic.lean`
-- [`HasGramDensity.succ`](../TotalMass.lean/10-HasGramDensity.succ.md#frag-176bf100) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
-- [`measurePreserving_normSq_sphereDensity`](../TotalMass.lean/05-measurePreserving_normSq_sphereDensity.md#frag-17c66178) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
-- [`lintegral_slice_eq_hyperboloid`](../../Bruhat/ComplexPlace.lean/14-lintegral_slice_eq_hyperboloid.md#frag-1e72a09c) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`hyperboloidMeasure`](../../Bruhat/ComplexPlace.lean/11-hyperboloidPoint-and-1-more.md#frag-3a3a938b) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
-- [`log_openCellConst`](../../../../New/Spanning/Unfolding/FrameMass.lean/19-log_openCellConst.md#frag-45fa5633) · `src/New/Spanning/Unfolding/FrameMass.lean`
-- [`scaledSiegelConst_mul_decayConst_le`](../../../../New/Spanning/MainTerm/EnergyEstimate.lean/09-scaledSiegelConst_mul_decayConst_le.md#frag-528f762a) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
-- [`map_orbitPoint_cellLaw_top`](../../Bruhat/ComplexPlace.lean/16-map_orbitPoint_cellLaw_top.md#frag-5f2ed321) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
-- [`exists_hasGramDensity`](../TotalMass.lean/12-exists_hasGramDensity.md#frag-5fb29b7c) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
-- [`enorm_det_pow_mul_sphereMass`](../../../../New/Spanning/Bessel/MeanValue.lean/22-enorm_det_pow_mul_sphereMass.md#frag-687a6cb8) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`measurePreserving_normSq_prod_compl`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/26-measurePreserving_normSq_prod_compl.md#frag-73adf818) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`lintegral_hyperboloidMeasure`](../../Bruhat/ComplexPlace.lean/12-lintegral_hyperboloidMeasure.md#frag-75c5d4ed) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
-- [`continuousAt_sphereMass`, `sphereMass_of_pos`](../../../../New/Spanning/Bessel/MeanValue.lean/11-sphereMass_of_pos-and-2-more.md#frag-83092452) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`exists_orthonormal_ker_lintegral_le`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/29-exists_orthonormal_ker_lintegral_le.md#frag-85ea863e) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`setLIntegral_inv_pow_sphereDensity_le`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/28-setLIntegral_inv_pow_sphereDensity_le.md#frag-8c78bc85) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`Shape.openCellConst`](../../../../New/Spanning/Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-8f2308c7) · `src/New/Spanning/Bessel/Basic.lean`
+- [`lintegral_slice_eq_hyperboloid`](../../Bruhat/ComplexPlace.lean/14-lintegral_slice_eq_hyperboloid.md#frag-1e72a09c) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
+- [`map_orbitPoint_cellLaw_top`](../../Bruhat/ComplexPlace.lean/16-map_orbitPoint_cellLaw_top.md#frag-5f2ed321) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`exists_isDisintegration_le_sphereDensity`](../../Bruhat/SphereFibres.lean/04-exists_isDisintegration_le_sphereDensity.md#frag-9c6369d3) · `src/Lib/DiscreteSeries/Bruhat/SphereFibres.lean`
 - [`integral_sphereDensity_div_two`](../TotalMass.lean/04-integral_sphereDensity_div_two.md#frag-b21dae6c) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
-- [`lintegral_eq_polar`](../../Bruhat/ComplexPlace.lean/04-lintegral_eq_polar.md#frag-c5290882) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
-- [`leGramFibre_gramSectionMeasure`](../../../../New/Spanning/Bessel/MeanValue.lean/24-leGramFibre_gramSectionMeasure.md#frag-da1ecb17) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`gramSectionMeasure`](../../../../New/Spanning/Bessel/MeanValue.lean/19-gramSectionMeasure-and-1-more.md#frag-db8f0140) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`measurePreserving_normSq_sphereDensity`](../TotalMass.lean/05-measurePreserving_normSq_sphereDensity.md#frag-238011a7) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
+- [`HasGramDensity.succ`](../TotalMass.lean/10-HasGramDensity.succ.md#frag-7ec07a18) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
+- [`exists_hasGramDensity`](../TotalMass.lean/12-exists_hasGramDensity.md#frag-5fb29b7c) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
+- [`Shape.openCellConst`](../../../../New/Spanning/Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-8f2308c7) · `src/New/Spanning/Bessel/Basic.lean`
+- [`Shape.openCellConst_pos`](../../../../New/Spanning/Bessel/Basic.lean/49-Shape.openCellConst_pos.md#frag-097fbb1b) · `src/New/Spanning/Bessel/Basic.lean`
 - [`volU_div_volU_le`](../../../../New/Spanning/Bessel/FillingData.lean/06-volU_div_volU_le.md#frag-f0ae367e) · `src/New/Spanning/Bessel/FillingData.lean`
-- [`leGramFibre_haar`](../GramFibre.lean/05-leGramFibre_haar.md#frag-0ad44b78) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
-- [`RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/22-RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul.md#frag-153c5db7) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`RealPlaceSizes.haarRatio_le`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/20-RealPlaceSizes.haarRatio_le.md#frag-1dae5306) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`sphereMass`](../../../../New/Spanning/Bessel/MeanValue.lean/10-sphereMass.md#frag-04e101c0) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`sphereMass_of_pos`, `continuousAt_sphereMass`](../../../../New/Spanning/Bessel/MeanValue.lean/11-sphereMass_of_pos-and-2-more.md#frag-cb6197ce) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`gramSectionMeasure`](../../../../New/Spanning/Bessel/MeanValue.lean/19-gramSectionMeasure-and-1-more.md#frag-db8f0140) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`enorm_det_pow_mul_sphereMass`](../../../../New/Spanning/Bessel/MeanValue.lean/22-enorm_det_pow_mul_sphereMass.md#frag-b3ace364) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`leGramFibre_gramSectionMeasure`](../../../../New/Spanning/Bessel/MeanValue.lean/24-leGramFibre_gramSectionMeasure.md#frag-da1ecb17) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`lintegral_gramSection_le`](../../../../New/Spanning/Bessel/MeanValue.lean/25-lintegral_gramSection_le.md#frag-0220933e) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`measurePreserving_normSq_prod_compl`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/26-measurePreserving_normSq_prod_compl.md#frag-73adf818) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`setLIntegral_inv_pow_sphereDensity_le`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/28-setLIntegral_inv_pow_sphereDensity_le.md#frag-c397b386) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`exists_orthonormal_ker_lintegral_le`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/29-exists_orthonormal_ker_lintegral_le.md#frag-85ea863e) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`RealPlaceSizes.gauge`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/44-RealPlaceSizes.gauge.md#frag-05586070) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`scaledSiegelConst_mul_decayConst_le`](../../../../New/Spanning/MainTerm/EnergyEstimate.lean/09-scaledSiegelConst_mul_decayConst_le.md#frag-528f762a) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
+- [`log_openCellConst`](../../../../New/Spanning/Unfolding/FrameMass.lean/19-log_openCellConst.md#frag-45fa5633) · `src/New/Spanning/Unfolding/FrameMass.lean`
 - [`leFibreMeasure_definiteCols`](../../Bessel/FrameFibre.lean/03-leFibreMeasure_definiteCols.md#frag-78a68457) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
-- [`formConst`](../../../../New/Spanning/Frames/RealShells.lean/08-formConst.md#frag-88fe4abc) · `src/New/Spanning/Frames/RealShells.lean`
-- [`RealPlaceSizes.inv_groupMeasure_le`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/18-RealPlaceSizes.inv_groupMeasure_le.md#frag-93d29a7e) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`_root_.New.LeGramFibre.mconv_embedH_le`](../../Bessel/FrameFibre.lean/04-_root_.New.LeGramFibre.mconv_embedH_le.md#frag-95333a96) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
+- [`_root_.New.LeGramFibre.mconv_fixerHaar_le`](../../Bessel/FrameFibre.lean/11-_root_.New.LeGramFibre.mconv_fixerHaar_le.md#frag-ae2e32f5) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
+- [`volU_pos`](19-volU_pos-and-4-more.md#frag-ca2688ce)
 - [`LeGramFibre.le_haar`](../GramFibre.lean/04-LeGramFibre.le_haar.md#frag-96fe0e40) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`leGramFibre_haar`](../GramFibre.lean/05-leGramFibre_haar.md#frag-a3f38a1e) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 - [`isProbabilityMeasure_haarU`](../TotalMass.lean/13-isProbabilityMeasure_haarU.md#frag-9948a363) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
 - [`Shape.scaledVolumeRatio`](../../../../New/Spanning/Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8) · `src/New/Spanning/Bessel/Basic.lean`
-- [`_root_.New.LeGramFibre.mconv_fixerHaar_le`](../../Bessel/FrameFibre.lean/11-_root_.New.LeGramFibre.mconv_fixerHaar_le.md#frag-ae2e32f5) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
-- [`shell_bound_le_dampedPower`](../../../../New/Spanning/Frames/RealShells.lean/23-shell_bound_le_dampedPower.md#frag-b2d5efd7) · `src/New/Spanning/Frames/RealShells.lean`
 - [`IsCutBessel.enorm_formConst_mul_le_one`](../../../../New/Spanning/Frames/RealBandLimits.lean/21-IsCutBessel.enorm_formConst_mul_le_one.md#frag-b454c0b7) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`norm_floorForm_le`](../../../../New/Spanning/Frames/RealShells.lean/25-norm_floorForm_le.md#frag-c19f8cf1) · `src/New/Spanning/Frames/RealShells.lean`
+- [`RealPlaceSizes.inv_groupMeasure_le`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/18-RealPlaceSizes.inv_groupMeasure_le.md#frag-93d29a7e) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`RealPlaceSizes.haarRatio_le`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/20-RealPlaceSizes.haarRatio_le.md#frag-a8be5198) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/22-RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul.md#frag-d6eae4b3) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`formConst`](../../../../New/Spanning/Frames/RealShells.lean/08-formConst.md#frag-88fe4abc) · `src/New/Spanning/Frames/RealShells.lean`
 - [`formConst_mul_lintegral_le`](../../../../New/Spanning/Frames/RealShells.lean/20-formConst_mul_lintegral_le.md#frag-c766e231) · `src/New/Spanning/Frames/RealShells.lean`
-- [`volU_pos`](19-volU_pos-and-4-more.md#frag-ca2688ce)
+- [`shell_bound_le_dampedPower`](../../../../New/Spanning/Frames/RealShells.lean/23-shell_bound_le_dampedPower.md#frag-b2d5efd7) · `src/New/Spanning/Frames/RealShells.lean`
+- [`norm_floorForm_le`](../../../../New/Spanning/Frames/RealShells.lean/25-norm_floorForm_le.md#frag-c19f8cf1) · `src/New/Spanning/Frames/RealShells.lean`
 - [`instance : (volume (α`](33-instance-volume.md#frag-7b474883)
 - [`isForm_neg_iff_and_integral_neg`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/03-isForm_neg_iff_and_integral_neg.md#frag-825d4a38) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 <!-- /frag:links -->

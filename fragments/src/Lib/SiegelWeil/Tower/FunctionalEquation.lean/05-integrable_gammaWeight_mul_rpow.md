@@ -45,8 +45,8 @@ content_hash: d2b42031566e
 - [`finAdele_one_apply`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cb739ba4) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`analyticOnNhd_gammaIntegral`](08-analyticOnNhd_gammaIntegral.md#frag-0e16a312)
 - [`gammaIntegral_pos`](07-gammaIntegral_pos.md#frag-d27d6d04)
+- [`analyticOnNhd_gammaIntegral`](08-analyticOnNhd_gammaIntegral.md#frag-0e16a312)
 <!-- /frag:links -->
 
 <a id="frag-62339e24"></a>

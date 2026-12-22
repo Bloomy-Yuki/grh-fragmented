@@ -50,7 +50,7 @@ content_hash: 2b5e0e6beefa
 ## 1 · `exists_openSubgroup_trivial_on_inertia_and_norm_sub_lt_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d7abf468ee4a noted=d7abf468ee4a -->

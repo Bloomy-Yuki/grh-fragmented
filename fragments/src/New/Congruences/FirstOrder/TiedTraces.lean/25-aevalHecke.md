@@ -46,18 +46,18 @@ content_hash: 6c9d9abd6a39
 - [`diagGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`heckeAction_mul_norm_mul_eq_zero`](33-heckeAction_mul_norm_mul_eq_zero.md#frag-12648ab3)
-- [`tameTrace_smul_eq_aevalHecke`](26-tameTrace_smul_eq_aevalHecke.md#frag-2b70b8ad)
+- [`tameTrace_smul_eq_aevalHecke`](26-tameTrace_smul_eq_aevalHecke.md#frag-5a139a95)
+- [`exists_aevalHecke_weightedSum`](30-exists_aevalHecke_weightedSum.md#frag-d088c74f)
+- [`map_aevalHecke_valMinAbs_mul_tameTrace`](31-map_aevalHecke_valMinAbs_mul_tameTrace.md#frag-ff81e6af)
 - [`lineRep_mul_eq_self`](32-lineRep_mul_eq_self.md#frag-70f48244)
-- [`exists_aevalHecke_weightedSum`](30-exists_aevalHecke_weightedSum.md#frag-b23ccbb8)
-- [`map_aevalHecke_valMinAbs_mul_tameTrace`](31-map_aevalHecke_valMinAbs_mul_tameTrace.md#frag-eeefef14)
+- [`heckeAction_mul_norm_mul_eq_zero`](33-heckeAction_mul_norm_mul_eq_zero.md#frag-12648ab3)
 <!-- /frag:links -->
 
 <a id="frag-3e91b7d2"></a>
 ## 1 · `aevalHecke` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f8a912cec760 noted=f8a912cec760 -->

@@ -62,7 +62,7 @@
 | 50 | [`sourceDim_eq_card_mul_finrank`](50-sourceDim_eq_card_mul_finrank.md) | lemma | 1086–1090 | — | — | ⬜ | *not described yet* |
 | 51 | [`finrank_levelSpace_eq_sourceDim`](51-finrank_levelSpace_eq_sourceDim.md) | theorem | 1093–1113 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LargeFunction.lean](../../Bessel/LargeFunction.lean/README.md) · [AmplitudeSums.lean](../AmplitudeSums.lean/README.md) · [Rows.lean](../../../UpperBound/Objects/Rows.lean/README.md)
+**Uses files:** [`src/New/Spanning/Bessel/LargeFunction.lean`](../../Bessel/LargeFunction.lean/README.md) · [`src/New/Spanning/Unfolding/AmplitudeSums.lean`](../AmplitudeSums.lean/README.md) · [`src/New/UpperBound/Objects/Rows.lean`](../../../UpperBound/Objects/Rows.lean/README.md)
 
-**Used by files:** [BesselFormula.lean](../BesselFormula.lean/README.md) · [FillingAdmissible.lean](../FillingAdmissible.lean/README.md)
+**Used by files:** [`src/New/Spanning/Unfolding/BesselFormula.lean`](../BesselFormula.lean/README.md) · [`src/New/Spanning/Unfolding/FillingAdmissible.lean`](../FillingAdmissible.lean/README.md)
 <!-- /frag:index -->

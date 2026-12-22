@@ -46,10 +46,10 @@ content_hash: db53bbc8712d
 - [`Place.normFiberMeasure`](03-Place.normFiberMeasure-and-1-more.md#frag-8597169b)
 
 **Used by:**
-- [`integrable_fiberPairing_vectorOfLastEntry`](../TopFloor.lean/25-integrable_fiberPairing_vectorOfLastEntry.md#frag-38ea2ae4) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`continuous_lastEntryDensity`](../TopFloor.lean/24-continuous_lastEntryDensity.md#frag-7dccfdde) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`IsFillingData.enorm_normDensity_le_mul_lintegral_normFiberMeasure`](../../MainTerm/SiegelTopBound.lean/15-IsFillingData.enorm_normDensity_le_mul_lintegral_normFiberMe.md#frag-a370c78d) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`IntegralPlace.normFiberMeasure_eq_map`](12-IntegralPlace.normFiberMeasure_eq_map.md#frag-e3379791)
+- [`continuous_lastEntryDensity`](../TopFloor.lean/24-continuous_lastEntryDensity.md#frag-7dccfdde) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`integrable_fiberPairing_vectorOfLastEntry`](../TopFloor.lean/25-integrable_fiberPairing_vectorOfLastEntry.md#frag-38ea2ae4) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`IsFillingData.enorm_normDensity_le_mul_lintegral_normFiberMeasure`](../../MainTerm/SiegelTopBound.lean/15-IsFillingData.enorm_normDensity_le_mul_lintegral_normFiberMe.md#frag-a370c78d) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-73ad360c"></a>

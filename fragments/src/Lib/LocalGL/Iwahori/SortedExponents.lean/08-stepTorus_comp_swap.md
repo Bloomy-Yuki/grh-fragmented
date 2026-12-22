@@ -45,7 +45,7 @@ content_hash: 1ffd6c4c899c
 ## 1 · `stepTorus_comp_swap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bbcd0d06c45b noted=bbcd0d06c45b -->

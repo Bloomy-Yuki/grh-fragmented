@@ -45,9 +45,9 @@ content_hash: f6e7d24f25fc
 - [`mem_maxCompactU`](../../Holomorphic/MaximalCompactMinors.lean/06-mem_maxCompactU.md#frag-2357a903) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 
 **Used by:**
-- [`one_le_pow_mul_kTypeNormSq`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/02-one_le_pow_mul_kTypeNormSq.md#frag-0d774fe7) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
 - [`IsHCParam.gramForm_conjWeylRep_eq_dsCoeff`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/24-IsHCParam.gramForm_conjWeylRep_eq_dsCoeff.md#frag-5f0fc4dd) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`kTypeNormSq_mul_kTypeChar_eq_integral`](../../Character/OpenOrbitIntegral.lean/12-kTypeNormSq_mul_kTypeChar_eq_integral.md#frag-b6313843) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`one_le_pow_mul_kTypeNormSq`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/02-one_le_pow_mul_kTypeNormSq.md#frag-0d774fe7) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
 - [`exists_unitary_schur_rep`](../../../../New/Spanning/Bessel/FillingData.lean/04-exists_unitary_schur_rep.md#frag-bad1abd7) · `src/New/Spanning/Bessel/FillingData.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: f6e7d24f25fc
 ## 1 · `dsCoeff_of_mem_maxCompactU` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d12d10d8ba17 noted=d12d10d8ba17 -->

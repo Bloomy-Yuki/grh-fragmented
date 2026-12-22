@@ -55,9 +55,9 @@ content_hash: c8e260e84ad9
 - [`map_of`](../Hodge/CupProduct.lean/18-map_of-and-1-more.md#frag-8271682b) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
-- [`TorsionCoeff.isTensorClass_etaTensor`](../ProjectiveLine/ChernClass.lean/41-TorsionCoeff.isTensorClass_etaTensor.md#frag-525fd490) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`TorsionCoeff.etaTensor`](../ProjectiveLine/ChernClass.lean/40-etaClass-and-1-more.md#frag-81533347) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`Theory.mulClass_congr_of_eq_on_zeros`](../ProjectiveLine/ChernClass.lean/21-Theory.mulClass_congr_of_eq_on_zeros.md#frag-85a15042) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`TorsionCoeff.etaTensor`](../ProjectiveLine/ChernClass.lean/40-etaClass-and-1-more.md#frag-81533347) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`TorsionCoeff.isTensorClass_etaTensor`](../ProjectiveLine/ChernClass.lean/41-TorsionCoeff.isTensorClass_etaTensor.md#frag-525fd490) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 <!-- /frag:links -->
 
 <a id="frag-4308316d"></a>

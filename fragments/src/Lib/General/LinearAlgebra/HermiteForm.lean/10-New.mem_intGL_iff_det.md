@@ -39,23 +39,23 @@ content_hash: e48bfb4cb320
 - [`intGL`](../../Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`IsSaturating.v_det_eq`](../../../Weil/Construction/FiniteMultiplier.lean/25-IsSaturating.v_det_eq.md#frag-03fa555f) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
-- [`heckeGL_zero`](../../../Weil/Unramified/HeckeGL.lean/34-heckeGL_zero.md#frag-1eec708e) · `src/Lib/Weil/Unramified/HeckeGL.lean`
-- [`conj_monomial_mem_blockParahoric_of_mem`](../../../LocalGL/Iwahori/QuadraticRelation.lean/03-conj_monomial_mem_blockParahoric_of_mem.md#frag-203d5882) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
-- [`chiFin_det_eq_one_of_mem`](../../../Weil/Construction/FiniteMultiplier.lean/37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-31f712ce) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
-- [`finrank_residueKer`](../../../Weil/Unramified/HeckeGL.lean/23-finrank_residueKer.md#frag-34928f87) · `src/Lib/Weil/Unramified/HeckeGL.lean`
-- [`mem_localIntGL_unit_iff`](../../../SiegelWeil/RallisInner/SharpData.lean/30-mem_localIntGL_unit_iff.md#frag-402539d0) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`diagGL_mem_intGL`](../../../LocalGL/Iwahori/ParahoricStructure.lean/20-transvectionGL_mem_proIwahori-and-2-more.md#frag-602945bb) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
-- [`New.IsExponent.eq_zero_of_eq_zero_on_spherical`](../../../LocalGL/Iwahori/SphericalExponents.lean/22-New.IsExponent.eq_zero_of_eq_zero_on_spherical.md#frag-924299b0) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
-- [`IsSaturating.v_det_eq_prod`](../../../Weil/Construction/FiniteMultiplier.lean/30-IsSaturating.v_det_eq_prod.md#frag-94c671ab) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
-- [`proIwahori`](../../../LocalGL/Iwahori/ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
-- [`AutChar.HasWeight.norm_apply_detFin_eq_one`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/22-AutChar.HasWeight.norm_apply_detFin_eq_one.md#frag-b61bccf8) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
-- [`partialHecke_top_eq_zero`](../../../LocalGL/Iwahori/HeckeDegrees.lean/14-partialHecke_top_eq_zero.md#frag-badf7001) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`conj_lineElement_mem_lineStabilizer_iff`](../../../Adelic/TraceFormula/LineStabiliser.lean/14-conj_lineElement_mem_lineStabilizer_iff.md#frag-bcf7356e) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`CharUnramifiedAt.det_maxCompactAt_eq_one`](../../../Weil/Unramified/HeckeTransfer.lean/08-CharUnramifiedAt.det_maxCompactAt_eq_one.md#frag-c2ce423a) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`partialHecke_top_eq_zero`](../../../LocalGL/Iwahori/HeckeDegrees.lean/14-partialHecke_top_eq_zero.md#frag-badf7001) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`partialHecke_zero_right`](../../../LocalGL/Iwahori/HeckeDegrees.lean/22-partialHecke_zero_right.md#frag-ec563144) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`proIwahori`](../../../LocalGL/Iwahori/ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`diagGL_mem_intGL`](../../../LocalGL/Iwahori/ParahoricStructure.lean/20-transvectionGL_mem_proIwahori-and-2-more.md#frag-602945bb) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`conj_monomial_mem_blockParahoric_of_mem`](../../../LocalGL/Iwahori/QuadraticRelation.lean/03-conj_monomial_mem_blockParahoric_of_mem.md#frag-203d5882) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
 - [`exists_mem_blockParahoric_updateCol`](../../../LocalGL/Iwahori/SphericalExponents.lean/10-exists_mem_blockParahoric_updateCol.md#frag-f557f8df) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
+- [`New.IsExponent.eq_zero_of_eq_zero_on_spherical`](../../../LocalGL/Iwahori/SphericalExponents.lean/22-New.IsExponent.eq_zero_of_eq_zero_on_spherical.md#frag-924299b0) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
+- [`mem_localIntGL_unit_iff`](../../../SiegelWeil/RallisInner/SharpData.lean/30-mem_localIntGL_unit_iff.md#frag-402539d0) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`IsSaturating.v_det_eq`](../../../Weil/Construction/FiniteMultiplier.lean/25-IsSaturating.v_det_eq.md#frag-03fa555f) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`IsSaturating.v_det_eq_prod`](../../../Weil/Construction/FiniteMultiplier.lean/30-IsSaturating.v_det_eq_prod.md#frag-94c671ab) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`chiFin_det_eq_one_of_mem`](../../../Weil/Construction/FiniteMultiplier.lean/37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-31f712ce) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`mul_mul_mem_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/15-mul_mul_mem_basicDoubleCoset.md#frag-fb05d67d) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`finrank_residueKer`](../../../Weil/Unramified/HeckeGL.lean/23-finrank_residueKer.md#frag-34928f87) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`heckeGL_zero`](../../../Weil/Unramified/HeckeGL.lean/34-heckeGL_zero.md#frag-1eec708e) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`CharUnramifiedAt.det_maxCompactAt_eq_one`](../../../Weil/Unramified/HeckeTransfer.lean/08-CharUnramifiedAt.det_maxCompactAt_eq_one.md#frag-c2ce423a) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`AutChar.HasWeight.norm_apply_detFin_eq_one`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/22-AutChar.HasWeight.norm_apply_detFin_eq_one.md#frag-b61bccf8) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 <!-- /frag:links -->
 
 <a id="frag-0974f838"></a>

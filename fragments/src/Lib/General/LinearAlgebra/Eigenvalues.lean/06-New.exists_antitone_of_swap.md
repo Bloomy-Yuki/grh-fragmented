@@ -38,8 +38,8 @@ content_hash: 315ca7855d79
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsExponent.exists_sorted`](../../../LocalGL/Iwahori/SortedExponents.lean/15-IsExponent.exists_sorted.md#frag-d8783dd4) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`exists_iwahoriHeckeHom_injective`](../../../LocalGL/Iwahori/QuadraticRelation.lean/13-exists_iwahoriHeckeHom_injective.md#frag-fa02cb11) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
+- [`IsExponent.exists_sorted`](../../../LocalGL/Iwahori/SortedExponents.lean/15-IsExponent.exists_sorted.md#frag-d8783dd4) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 <!-- /frag:links -->
 
 <a id="frag-f388557e"></a>

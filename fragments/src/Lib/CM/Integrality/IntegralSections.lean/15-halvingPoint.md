@@ -38,21 +38,21 @@ content_hash: 8c35fdfcfe28
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`isTorsion_halvingPoint`, `two_pow_mul_halvingPoint`, `two_mul_halvingPoint_succ`, `two_pow_mul_halvingPoint_mem`](16-two_pow_mul_halvingPoint-and-5-more.md#frag-0e7448da)
-- [`norm_translatedX_halvingPoint_sub`](21-norm_translatedX_halvingPoint_sub.md#frag-13f1e0e2)
+- [`two_pow_mul_halvingPoint`, `two_mul_halvingPoint_succ`, `two_pow_mul_halvingPoint_mem`, `isTorsion_halvingPoint`](16-two_pow_mul_halvingPoint-and-5-more.md#frag-431750bd)
+- [`norm_det_squarePair_halvingPoint`](17-norm_det_squarePair_halvingPoint.md#frag-5e777d22)
+- [`norm_torsionValue_theta_halvingPoint`](18-norm_torsionValue_theta_halvingPoint.md#frag-93072f38)
 - [`norm_torsionValue_sigma_halvingPoint`](19-norm_torsionValue_sigma_halvingPoint.md#frag-17b3ae4e)
-- [`norm_det_squarePair_halvingPoint`](17-norm_det_squarePair_halvingPoint.md#frag-1bdc211d)
-- [`norm_coeff_le_one_of_hasIntegralValues`](24-norm_coeff_le_one_of_hasIntegralValues.md#frag-2007ecf9)
+- [`norm_translatedX_halvingPoint_sub`](21-norm_translatedX_halvingPoint_sub.md#frag-8b4a9019)
 - [`norm_deriv_translatedX_halvingPoint`](22-norm_deriv_translatedX_halvingPoint.md#frag-32646209)
-- [`norm_torsionValue_theta_halvingPoint`](18-norm_torsionValue_theta_halvingPoint.md#frag-87fd3c80)
 - [`norm_coeff_le_one_of_norm_eval_halvingPoint_le_one`](23-norm_coeff_le_one_of_norm_eval_halvingPoint_le_one.md#frag-d666a79c)
+- [`norm_coeff_le_one_of_hasIntegralValues`](24-norm_coeff_le_one_of_hasIntegralValues.md#frag-2007ecf9)
 <!-- /frag:links -->
 
 <a id="frag-d1bd801b"></a>
 ## 1 · `halvingPoint` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=82744a2b7ce2 noted=82744a2b7ce2 -->

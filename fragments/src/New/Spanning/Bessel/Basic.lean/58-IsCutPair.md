@@ -47,20 +47,20 @@ content_hash: 8987346af84b
 - [`IsDecayMajorant`](57-IsDecayMajorant.md#frag-ee515c2b)
 
 **Used by:**
-- [`New.IsCutPair.lintegral_sq_inner_cut_le`](../Orthonormality.lean/07-New.IsCutPair.lintegral_sq_inner_cut_le.md#frag-102b4ed3) · `src/New/Spanning/Bessel/Orthonormality.lean`
-- [`IsCutBessel`](../../Frames/RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4) · `src/New/Spanning/Frames/RealShells.lean`
-- [`New.IsCutPair.integrable_cut`](../Orthonormality.lean/05-New.IsCutPair.integrable_cut.md#frag-63103a66) · `src/New/Spanning/Bessel/Orthonormality.lean`
 - [`BesselSystem`](59-BesselSystem.md#frag-8107fc94)
 - [`exists_isCutPair_besselAverage`](../CutTailBound.lean/17-exists_isCutPair_besselAverage.md#frag-a2e4cd00) · `src/New/Spanning/Bessel/CutTailBound.lean`
-- [`New.IsCutPair.exists_integral_cut_mul_conj_eq`](../Orthonormality.lean/06-New.IsCutPair.exists_integral_cut_mul_conj_eq.md#frag-c1e17135) · `src/New/Spanning/Bessel/Orthonormality.lean`
 - [`exists_besselSystem`](../FillingData.lean/14-exists_besselSystem.md#frag-c65938ee) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`New.IsCutPair.integrable_cut`](../Orthonormality.lean/05-New.IsCutPair.integrable_cut.md#frag-63103a66) · `src/New/Spanning/Bessel/Orthonormality.lean`
+- [`New.IsCutPair.exists_integral_cut_mul_conj_eq`](../Orthonormality.lean/06-New.IsCutPair.exists_integral_cut_mul_conj_eq.md#frag-c1e17135) · `src/New/Spanning/Bessel/Orthonormality.lean`
+- [`New.IsCutPair.lintegral_sq_inner_cut_le`](../Orthonormality.lean/07-New.IsCutPair.lintegral_sq_inner_cut_le.md#frag-102b4ed3) · `src/New/Spanning/Bessel/Orthonormality.lean`
+- [`IsCutBessel`](../../Frames/RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4) · `src/New/Spanning/Frames/RealShells.lean`
 <!-- /frag:links -->
 
 <a id="frag-cd291774"></a>
 ## 1 · `IsCutPair` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=95261963b6d5 noted=95261963b6d5 -->

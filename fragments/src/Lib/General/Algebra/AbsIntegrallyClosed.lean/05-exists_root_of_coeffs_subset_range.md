@@ -48,7 +48,7 @@ content_hash: d43f47749ff6
 ## 1 · `exists_root_of_coeffs_subset_range` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bfac6ef987e4 noted=bfac6ef987e4 -->

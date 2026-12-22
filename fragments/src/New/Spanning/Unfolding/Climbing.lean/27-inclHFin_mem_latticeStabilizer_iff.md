@@ -55,10 +55,10 @@ content_hash: 2eaa477486eb
 - [`Filling.mem_span_unit_iff`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-a0c64bed) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
+- [`inv_mul_mem_of_inverseRowsCongruent`](../../RemainingTerms/LatticesOfCorank.lean/04-inv_mul_mem_of_inverseRowsCongruent.md#frag-eae240d0) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 - [`reduction_inclHFin_eq_one_iff`](28-reduction_inclHFin_eq_one_iff.md#frag-3655f87d)
 - [`inclHFin_mem_latticeStabilizer_of_supportedOn`](../ReducedGroups.lean/22-inclHFin_mem_latticeStabilizer_of_supportedOn.md#frag-b5e98a0e) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
 - [`toReducedImageBesselH_surjective`](../ReducedGroups.lean/27-toReducedImageBesselH_surjective.md#frag-d65ddc26) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
-- [`inv_mul_mem_of_inverseRowsCongruent`](../../RemainingTerms/LatticesOfCorank.lean/04-inv_mul_mem_of_inverseRowsCongruent.md#frag-eae240d0) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 <!-- /frag:links -->
 
 <a id="frag-9e55ddf0"></a>

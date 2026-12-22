@@ -31,7 +31,7 @@
 | 19 | [`LatticeForm.HasShiftBound.of_isPosRiemann_sub`](19-LatticeForm.HasShiftBound.of_isPosRiemann_sub.md) | lemma | 434–502 | — | — | ⬜ | *not described yet* |
 | 20 | [`IsAmpleType.eventually_isPosRiemann_smul_sub`](20-IsAmpleType.eventually_isPosRiemann_smul_sub.md) | lemma | 505–518 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DimensionFormula.lean](../../ComplexTheta/DimensionFormula.lean/README.md)
+**Uses files:** [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`](../../ComplexTheta/DimensionFormula.lean/README.md)
 
-**Used by files:** [GaussSums.lean](../GaussSums.lean/README.md) · [NormalGeneration.lean](../../ThetaNormality/NormalGeneration.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/GoodReduction/GaussSums.lean`](../GaussSums.lean/README.md) · [`src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`](../../ThetaNormality/NormalGeneration.lean/README.md)
 <!-- /frag:index -->

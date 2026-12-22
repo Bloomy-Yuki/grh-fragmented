@@ -63,7 +63,7 @@ content_hash: 35f5462f45a3
 ## 1 · `IsQuadraticStep` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=62003773984f noted=62003773984f -->

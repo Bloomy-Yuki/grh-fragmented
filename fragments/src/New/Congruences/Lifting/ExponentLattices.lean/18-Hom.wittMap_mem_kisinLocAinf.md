@@ -50,7 +50,7 @@ content_hash: a499f6fdf2f1
 ## 1 · `Hom.wittMap_mem_kisinLocAinf` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d7aa8e4c0129 noted=d7aa8e4c0129 -->

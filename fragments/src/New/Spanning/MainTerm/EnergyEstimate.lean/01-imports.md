@@ -39,15 +39,16 @@ content_hash: f4461dd3f5d7
 - [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/Spanning/MainTerm/FiniteSieveSystem.lean`](../FiniteSieveSystem.lean/README.md)
+- [`src/New/Spanning/RemainingTerms/Size.lean`](../../RemainingTerms/Size.lean/README.md)
+- [`src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-108a09a4"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=90d69ab6b699 noted=90d69ab6b699 -->
@@ -60,10 +61,7 @@ import New.UpperBound.Objects.LabelsAndIndexTypes
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-faebe3b4"></a>

@@ -35,9 +35,9 @@
 | 23 | [`IsSolvedIn.setLIntegral_le`](23-IsSolvedIn.setLIntegral_le.md) | theorem | 430–456 | — | — | ⬜ | *not described yet* |
 | 24 | [`IsSolvedIn.fourierSqNormLe`](24-IsSolvedIn.fourierSqNormLe.md) | theorem | 459–551 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FloorMeasures.lean](../FloorMeasures.lean/README.md) · [QuadricBlocks.lean](../QuadricBlocks.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`](../FloorMeasures.lean/README.md) · [`src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`](../QuadricBlocks.lean/README.md)
 
-**Used by files:** [QuadricVolumes.lean](../../../../New/Spanning/Frames/QuadricVolumes.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/QuadricVolumes.lean`](../../../../New/Spanning/Frames/QuadricVolumes.lean/README.md)
 
 **External packages:** `Mathlib`
 <!-- /frag:index -->

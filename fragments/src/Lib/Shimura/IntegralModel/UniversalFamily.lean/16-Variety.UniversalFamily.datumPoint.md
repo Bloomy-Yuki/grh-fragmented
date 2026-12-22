@@ -43,29 +43,29 @@ content_hash: feae7490bd39
 - [`Variety.UniversalFamily.exists_isPointOf`](15-Variety.UniversalFamily.exists_isPointOf.md#frag-87edee38)
 
 **Used by:**
-- [`exists_comp_datumPoint_act`](33-exists_comp_datumPoint_act.md#frag-0e54f6ac)
 - [`UniversalFamily.isHolomorphicImmersionAt_datumPoint`](../BallImmersion.lean/07-UniversalFamily.isHolomorphicImmersionAt_datumPoint.md#frag-14420723) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
-- [`datumPoint_eq_iff`, `IsPointOf.eq_datumPoint`, `isPointOf_datumPoint`](26-isPointOf_datumPoint-and-2-more.md#frag-1a8a24d9)
-- [`isDenseFamily_datumPoint`](32-isDenseFamily_datumPoint.md#frag-313f3802)
-- [`New.Variety.UniversalFamily.GraphClosure.exists_forall_eq_apply_mk_of_translate`](../TowerExistence.lean/06-New.Variety.UniversalFamily.GraphClosure.exists_forall_eq_ap.md#frag-405e04d2) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-4082c9dd) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`holomorphicAt_point`](../BallImmersion.lean/08-holomorphicAt_point.md#frag-ad21d77a) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`exists_arc`](../BallImmersion.lean/09-exists_arc.md#frag-f16fffe5) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`exists_arc_centre_eq`](../BallImmersion.lean/10-exists_arc_centre_eq.md#frag-5145fd15) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
-- [`New.Variety.UniversalFamily.GraphClosure.congruenceRelation`](../TowerExistence.lean/03-New.Variety.UniversalFamily.GraphClosure.congruenceRelation.md#frag-59a94b8b) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`point_surjective`](../BallImmersion.lean/11-point_surjective.md#frag-5ae51694) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`New.Variety.UniversalFamily.GraphClosure.congruenceRelation`](../TowerExistence.lean/03-New.Variety.UniversalFamily.GraphClosure.congruenceRelation.md#frag-59a94b8b) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-e7f4a83c) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`New.Variety.UniversalFamily.GraphClosure.exists_point_act_eq`](../TowerExistence.lean/05-New.Variety.UniversalFamily.GraphClosure.exists_point_act_eq.md#frag-df61824a) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`New.Variety.UniversalFamily.GraphClosure.exists_forall_eq_apply_mk_of_translate`](../TowerExistence.lean/06-New.Variety.UniversalFamily.GraphClosure.exists_forall_eq_ap.md#frag-405e04d2) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`UniversalFamily.GraphClosure.point_comp_proj_towerPairs`](../TowerExistence.lean/10-UniversalFamily.GraphClosure.point_comp_proj_towerPairs.md#frag-65c73f67) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`New.Variety.exists_model`](../TowerExistence.lean/13-New.Variety.exists_model.md#frag-857ea4e3) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`GraphClosure`](25-GraphClosure.md#frag-a566bbc4)
-- [`holomorphicAt_point`](../BallImmersion.lean/08-holomorphicAt_point.md#frag-ad21d77a) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
-- [`New.Variety.UniversalFamily.GraphClosure.exists_point_act_eq`](../TowerExistence.lean/05-New.Variety.UniversalFamily.GraphClosure.exists_point_act_eq.md#frag-df61824a) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`isPointOf_datumPoint`, `IsPointOf.eq_datumPoint`, `datumPoint_eq_iff`](26-isPointOf_datumPoint-and-2-more.md#frag-f7d39410)
+- [`isDenseFamily_datumPoint`](32-isDenseFamily_datumPoint.md#frag-313f3802)
+- [`exists_comp_datumPoint_act`](33-exists_comp_datumPoint_act.md#frag-0e54f6ac)
 - [`smooth_and_isDenseFamily_and_exists_comp_eq_act`](34-smooth_and_isDenseFamily_and_exists_comp_eq_act.md#frag-eafb11f8)
-- [`exists_arc`](../BallImmersion.lean/09-exists_arc.md#frag-f16fffe5) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 <!-- /frag:links -->
 
 <a id="frag-937b6d04"></a>
 ## 1 · `Variety.UniversalFamily.datumPoint` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1da3cbcf807d noted=1da3cbcf807d -->

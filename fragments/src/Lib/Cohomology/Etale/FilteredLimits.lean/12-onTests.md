@@ -40,19 +40,19 @@ content_hash: 779e454affa7
 - [`restrictAlong`](../Basic.lean/03-H-and-9-more.md#frag-fd5fb66d) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`TestCohomology.antitoneFamily`](25-TestCohomology.antitoneFamily.md#frag-0e52ad4a)
-- [`IsCohomContinuous`](23-pullbackOver-and-2-more.md#frag-1f9a7111)
-- [`New.Variety.ellAdicCohom.transfer`](../ProperFunctors.lean/30-New.Variety.ellAdicCohom.transfer.md#frag-296ac510) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`IsCohomContinuous.of_hasCohomDenseImage`](30-IsCohomContinuous.of_hasCohomDenseImage.md#frag-2ad1a2a8)
 - [`continuousUpTo_locConstCoeff`](13-continuousUpTo_locConstCoeff.md#frag-6bb10f51)
+- [`IsCohomContinuous`](23-pullbackOver-and-2-more.md#frag-1f9a7111)
+- [`TestCohomology.antitoneFamily`](25-TestCohomology.antitoneFamily.md#frag-0e52ad4a)
 - [`IsCohomContinuous.isFilteredColimit_adjoin`](28-IsCohomContinuous.isFilteredColimit_adjoin.md#frag-d0a3f0d0)
+- [`IsCohomContinuous.of_hasCohomDenseImage`](30-IsCohomContinuous.of_hasCohomDenseImage.md#frag-2ad1a2a8)
+- [`New.Variety.ellAdicCohom.transfer`](../ProperFunctors.lean/30-New.Variety.ellAdicCohom.transfer.md#frag-296ac510) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 <!-- /frag:links -->
 
 <a id="frag-4b462c19"></a>
 ## 1 · `onTests` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=40898e3e9b2d noted=40898e3e9b2d -->

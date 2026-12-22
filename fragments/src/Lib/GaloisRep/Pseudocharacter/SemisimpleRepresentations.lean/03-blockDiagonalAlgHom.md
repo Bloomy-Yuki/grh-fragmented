@@ -38,18 +38,18 @@ content_hash: c6cd3c312441
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`New.diagonal_mem_span_range_blockDiagonal`](../../Main/CuspidalTypes.lean/08-New.diagonal_mem_span_range_blockDiagonal.md#frag-ecab9508) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
 - [`New.GaloisRep.exists_continuous_isTraceNondeg_trace_eq_sum`](../../Main/CuspidalTypes.lean/09-New.GaloisRep.exists_continuous_isTraceNondeg_trace_eq_sum.md#frag-2799c546) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
-- [`exists_blockDiagonal_lattice`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/18-exists_blockDiagonal_lattice.md#frag-3f3dddd2) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`New.diagonal_mem_span_range_blockDiagonal`](../../Main/CuspidalTypes.lean/08-New.diagonal_mem_span_range_blockDiagonal.md#frag-718d3aa6) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
 - [`New.GaloisRep.exists_rep_span_diagonal`](../../Main/CuspidalTypes.lean/11-New.GaloisRep.exists_rep_span_diagonal.md#frag-864429a7) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
 - [`exists_rep_of_trace`](10-exists_rep_of_trace.md#frag-ae4d1b5c)
+- [`exists_blockDiagonal_lattice`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/18-exists_blockDiagonal_lattice.md#frag-3f3dddd2) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 <!-- /frag:links -->
 
 <a id="frag-86086a2d"></a>
 ## 1 · `blockDiagonalAlgHom` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d0fb8924c3a1 noted=d0fb8924c3a1 -->

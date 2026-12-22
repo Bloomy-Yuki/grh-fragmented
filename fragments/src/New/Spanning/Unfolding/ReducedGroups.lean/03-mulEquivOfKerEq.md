@@ -38,15 +38,15 @@ content_hash: c21b511339d6
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`reducedImageBesselHEquiv`](30-reducedImageBesselHEquiv.md#frag-60e62b46)
 - [`mulEquivOfKerEq_apply`](04-mulEquivOfKerEq_apply.md#frag-7cca31e3)
+- [`reducedImageBesselHEquiv`](30-reducedImageBesselHEquiv.md#frag-60e62b46)
 <!-- /frag:links -->
 
 <a id="frag-eef07846"></a>
 ## 1 · `mulEquivOfKerEq` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=94b3542c5c62 noted=94b3542c5c62 -->

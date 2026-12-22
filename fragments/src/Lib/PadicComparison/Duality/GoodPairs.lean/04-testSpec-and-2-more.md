@@ -43,16 +43,16 @@ content_hash: "444993595646"
 - [`map`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
+- [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](../../../Cohomology/SmoothBaseChange.lean/04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-4af3d2a0) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [`testUnitLocus.nonempty_testSpec_iso_of_isLocalization_away`](05-testUnitLocus.nonempty_testSpec_iso_of_isLocalization_away.md#frag-0090f866)
 - [`testUnitLocus.nonempty_iso_away`](06-testUnitLocus.nonempty_iso_away.md#frag-31176ec7)
-- [`isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimage`](22-isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimag.md#frag-3a4da2f2)
-- [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](../../../Cohomology/SmoothBaseChange.lean/04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-4af3d2a0) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [`affineToLines`](07-affineToLines-and-1-more.md#frag-ad8a27f0)
 - [`multihomogeneousIdeal_eq_top_iff`](08-multihomogeneousIdeal_eq_top_iff.md#frag-bc6791a0)
+- [`isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimage`](22-isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimag.md#frag-3a4da2f2)
 - [`isFiniteLerayHirsch_standard_etale`](23-isFiniteLerayHirsch_standard_etale.md#frag-e61d713a)
+- [`rootPairs`](15-rootPairs.md#frag-8bf903f0)
 - [`rootPairsToProdLine`](18-rootPairsToProdLine.md#frag-28bcd6b2)
 - [`rootPairsToProdLine_app_injective`](19-rootPairsToProdLine_app_injective.md#frag-77f2b171)
-- [`rootPairs`](15-rootPairs.md#frag-8bf903f0)
 - [`isZariskiLocallyTop_range_rootPairsToProdLine_sup`](20-isZariskiLocallyTop_range_rootPairsToProdLine_sup.md#frag-d7b2aab3)
 - [`exists_notMem_of_rootPairs`](17-exists_notMem_of_rootPairs.md#frag-af3a1de0)
 - [`isFiniteLerayHirsch_principal_open`](21-isFiniteLerayHirsch_principal_open.md#frag-f050036f)

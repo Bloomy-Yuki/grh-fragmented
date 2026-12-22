@@ -45,8 +45,8 @@ content_hash: 448b002f7224
 - [`rescale_thetaQuotient_of_conj_isogeny`](18-rescale_thetaQuotient_of_conj_isogeny.md#frag-bfcd411c)
 
 **Used by:**
-- [`exists_taylorVia_twistedTranslate_theta`](30-exists_taylorVia_twistedTranslate_theta.md#frag-bc80295e)
 - [`taylorAtZero_monomialSection_eq_taylorVia`](21-taylorAtZero_monomialSection_eq_taylorVia-and-2-more.md#frag-db9d2859)
+- [`exists_taylorVia_twistedTranslate_theta`](30-exists_taylorVia_twistedTranslate_theta.md#frag-bc80295e)
 <!-- /frag:links -->
 
 <a id="frag-67c2fd6a"></a>

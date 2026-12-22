@@ -49,7 +49,7 @@ content_hash: 79a2851945ed
 ## 1 · `norm_daggerForms_le_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=46dc4c80658c noted=46dc4c80658c -->

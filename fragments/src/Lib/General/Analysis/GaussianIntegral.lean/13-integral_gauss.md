@@ -43,10 +43,10 @@ content_hash: 8c24e28961f8
 - [`map_mulVec_addHaar_eq_smul`](08-map_mulVec_addHaar_eq_smul.md#frag-e6e17073)
 
 **Used by:**
-- [`integrable_exp_mul_realVac`](../../../Weil/Fock/Basic.lean/12-integrable_exp_mul_realVac.md#frag-272f3c37) · `src/Lib/Weil/Fock/Basic.lean`
-- [`realMultiplier_mul_integral_eq_one`](../../../Weil/Fock/Basic.lean/20-realMultiplier_mul_integral_eq_one.md#frag-6fb48806) · `src/Lib/Weil/Fock/Basic.lean`
-- [`integral_exp_holomorphicCoord`](../../../Weil/Fock/Basic.lean/13-integral_exp_holomorphicCoord.md#frag-75021e54) · `src/Lib/Weil/Fock/Basic.lean`
 - [`isSelfAdjoint_quotMean_pow`](../../../Shimura/GoodReduction/GaussSums.lean/23-isSelfAdjoint_quotMean_pow.md#frag-7dd9efb0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`integrable_exp_mul_realVac`](../../../Weil/Fock/Basic.lean/12-integrable_exp_mul_realVac.md#frag-272f3c37) · `src/Lib/Weil/Fock/Basic.lean`
+- [`integral_exp_holomorphicCoord`](../../../Weil/Fock/Basic.lean/13-integral_exp_holomorphicCoord.md#frag-75021e54) · `src/Lib/Weil/Fock/Basic.lean`
+- [`realMultiplier_mul_integral_eq_one`](../../../Weil/Fock/Basic.lean/20-realMultiplier_mul_integral_eq_one.md#frag-6fb48806) · `src/Lib/Weil/Fock/Basic.lean`
 - [`integral_beta_mul_realVac`](../../../Weil/MixedModel/RealTheta.lean/16-integral_beta_mul_realVac.md#frag-9575f1d5) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 <!-- /frag:links -->
 

@@ -44,8 +44,8 @@ content_hash: be0f2536e958
 - [`scalingGenerator`](24-scalingGenerator.md#frag-28088f95)
 
 **Used by:**
-- [`isShort_ramifyingOp`](48-isShort_ramifyingOp.md#frag-2bdb024e)
 - [`finrank_ker_ramifyingOp_le`](45-finrank_ker_ramifyingOp_le.md#frag-347c7643)
+- [`isShort_ramifyingOp`](48-isShort_ramifyingOp.md#frag-2bdb024e)
 <!-- /frag:links -->
 
 <a id="frag-8f8cdda3"></a>

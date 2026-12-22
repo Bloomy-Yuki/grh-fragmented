@@ -41,8 +41,8 @@ content_hash: 83aec6485e6f
 - [`genIndex_pos`](../../../../Lib/General/Measure/HaarModulus.lean/15-genIndex_eq_inv_distribHaarChar-and-2-more.md#frag-6f3d92a5) · `src/Lib/General/Measure/HaarModulus.lean`
 
 **Used by:**
-- [`exists_unit_formIntegrandL1Norm_sq_le`](../FiniteShells.lean/13-exists_unit_formIntegrandL1Norm_sq_le.md#frag-0f3622f1) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`two_div_modulus_pow_le_mul_sqrt_genIndex_pow`](../FiniteDepth.lean/10-two_div_modulus_pow_le_mul_sqrt_genIndex_pow.md#frag-15828770) · `src/New/Spanning/Frames/FiniteDepth.lean`
+- [`exists_unit_formIntegrandL1Norm_sq_le`](../FiniteShells.lean/13-exists_unit_formIntegrandL1Norm_sq_le.md#frag-0f3622f1) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`enorm_floorForm_le`](../FiniteShells.lean/16-enorm_floorForm_le.md#frag-4af5f00d) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`_root_.New.Floors.IntegralPlace.modulus_evalPlaces_rpow_half`](../../MainTerm/GlobalToLocal.lean/19-_root_.New.Floors.IntegralPlace.modulus_evalPlaces_rpow_half.md#frag-dcbd1189) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 <!-- /frag:links -->
@@ -51,7 +51,7 @@ content_hash: 83aec6485e6f
 ## 1 · `IntegralPlace.inv_modulus_eq_sqrt_genIndex_sq` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=75db70549e1f noted=75db70549e1f -->

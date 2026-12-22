@@ -51,7 +51,7 @@ content_hash: 45ef913823d0
 ## 1 · `instance : DiscreteTopology (classLattice g ⊥ Q)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a3d6b501f079 noted=a3d6b501f079 -->

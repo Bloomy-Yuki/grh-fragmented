@@ -40,16 +40,16 @@ content_hash: f6b41fbbe4ba
 - [`jet_monomial`](../../../GLn/SchurModule/Basic.lean/08-GL.genericMatrixAt_map_evalMatrix-and-2-more.md#frag-15573194) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
+- [`schurJet_rename_perm`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/28-schurJet_rename_perm.md#frag-f2d7478b) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`fockPairing_rename_rename`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/12-fockPairing_rename_rename.md#frag-b96aa4db) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`Parameters.map_jet_eq_integral`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/22-Parameters.map_jet_eq_integral.md#frag-d0c55b1f) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`schurJet_rename_perm`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/28-schurJet_rename_perm.md#frag-f2d7478b) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 <!-- /frag:links -->
 
 <a id="frag-91d5fa6d"></a>
 ## 1 · `New.jet_rename` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f83707b95290 noted=f83707b95290 -->

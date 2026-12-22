@@ -44,8 +44,8 @@ content_hash: 80ae2a39596b
 - [`adeleMap_gal_pow`](../../GaloisRep/Hilbert90/UnitaryGroups.lean/14-adeleMap_gal_pow.md#frag-fad87fd8) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
 
 **Used by:**
-- [`mem_range_locMap_of_locMap_eq_self`](../../GaloisRep/BaseChange/IwahoriEigenforms.lean/16-mem_range_locMap_of_locMap_eq_self.md#frag-56f1b569) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`U.hasse_principle_coboundary`](17-U.hasse_principle_coboundary.md#frag-630b41d3)
+- [`mem_range_locMap_of_locMap_eq_self`](../../GaloisRep/BaseChange/IwahoriEigenforms.lean/16-mem_range_locMap_of_locMap_eq_self.md#frag-56f1b569) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`New.isBaseChangeMaps`](../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/17-New.isBaseChangeMaps.md#frag-95edbb38) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: 80ae2a39596b
 ## 1 · `mem_range_finAdeleIncl_of_adeleMap_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c4842a2ede05 noted=c4842a2ede05 -->

@@ -55,7 +55,7 @@ content_hash: 8d5d35031bdb
 ## 1 · `finHeisenbergOp_vacElem_eq_smul_arrowTensor` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=846d9afeffa8 noted=846d9afeffa8 -->

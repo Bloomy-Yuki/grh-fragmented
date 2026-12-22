@@ -51,8 +51,8 @@ content_hash: 39c490bb163d
 - [`New.IsLocalGalois.denseRange_frob_pow_mul_inertia`](05-New.IsLocalGalois.exists_isFrob-and-2-more.md#frag-77024c6a)
 
 **Used by:**
-- [`pairMapH2_classOfInvariant_of_ordRat_eq`](../../Local/InvariantMap.lean/07-pairMapH2_classOfInvariant_of_ordRat_eq.md#frag-51eccb9b) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`exists_localArtin_eq_of_isFrob_pow`](../../Local/ArtinMap.lean/23-exists_localArtin_eq_of_isFrob_pow.md#frag-ca0e4062) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`pairMapH2_classOfInvariant_of_ordRat_eq`](../../Local/InvariantMap.lean/07-pairMapH2_classOfInvariant_of_ordRat_eq.md#frag-51eccb9b) · `src/Lib/ClassField/Local/InvariantMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-7e9ae583"></a>

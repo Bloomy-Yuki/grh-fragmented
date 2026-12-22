@@ -42,8 +42,8 @@ content_hash: a49a4ebc8faa
 - [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 
 **Used by:**
-- [`finsum_markedTerm_eq_finsum_definiteTerm`](50-finsum_markedTerm_eq_finsum_definiteTerm.md#frag-58ccd29c)
 - [`finsum_markedTerm_eq_of_irreducible`](49-finsum_markedTerm_eq_of_irreducible.md#frag-c684a019)
+- [`finsum_markedTerm_eq_finsum_definiteTerm`](50-finsum_markedTerm_eq_finsum_definiteTerm.md#frag-74747585)
 <!-- /frag:links -->
 
 <a id="frag-b1e07ce2"></a>

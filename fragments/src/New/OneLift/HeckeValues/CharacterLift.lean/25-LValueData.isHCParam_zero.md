@@ -52,7 +52,7 @@ content_hash: 07cfc7e3eca2
 ## 1 · `LValueData.isHCParam_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c3f0c21a7e3e noted=c3f0c21a7e3e -->

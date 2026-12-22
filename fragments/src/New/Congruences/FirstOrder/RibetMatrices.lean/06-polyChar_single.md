@@ -39,15 +39,15 @@ content_hash: 062d448cc6bb
 - [`polyChar`](05-polyChar.md#frag-d46b4779)
 
 **Used by:**
-- [`sub_one_smul_normaliserRow_mem_tiedRows`](31-sub_one_smul_normaliserRow_mem_tiedRows.md#frag-1dc8623e)
-- [`tie_mem_map_tiedRows`](41-tie_mem_map_tiedRows.md#frag-26877c8f)
-- [`rowValue_mem_augmentationIdeal`](24-polyAction_rowValue_coordRows_of_areCoordinates-and-2-more.md#frag-7593a571)
+- [`exists_mulVec_eq_add_mul_of_mem_tiedRows`](../RibetLemma.lean/04-exists_mulVec_eq_add_mul_of_mem_tiedRows.md#frag-c2a5e825) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
 - [`exists_traceIdeal_multiplier_eq_sum_det`](../RibetLemma.lean/09-exists_traceIdeal_multiplier_eq_sum_det.md#frag-7947bde0) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
 - [`exists_character_projector`](../RibetLemma.lean/10-exists_character_projector.md#frag-9d48b3de) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`mem_map_tiedRows_iff`](40-mem_map_tiedRows_iff.md#frag-a04ead95)
 - [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-a9a0e690) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`exists_mulVec_eq_add_mul_of_mem_tiedRows`](../RibetLemma.lean/04-exists_mulVec_eq_add_mul_of_mem_tiedRows.md#frag-c2a5e825) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`rowValue_mem_augmentationIdeal`](24-polyAction_rowValue_coordRows_of_areCoordinates-and-2-more.md#frag-7593a571)
+- [`sub_one_smul_normaliserRow_mem_tiedRows`](31-sub_one_smul_normaliserRow_mem_tiedRows.md#frag-1dc8623e)
 - [`isCharacterCocycle_of_tiedRows`](39-isCharacterCocycle_of_tiedRows.md#frag-c9971387)
+- [`mem_map_tiedRows_iff`](40-mem_map_tiedRows_iff.md#frag-a04ead95)
+- [`tie_mem_map_tiedRows`](41-tie_mem_map_tiedRows.md#frag-26877c8f)
 - [`det_map_polyChar_tame_rows`](43-det_map_polyChar_tame_rows.md#frag-d9a687b3)
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 062d448cc6bb
 ## 1 · `polyChar_single` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=434044f4e531 noted=434044f4e531 -->

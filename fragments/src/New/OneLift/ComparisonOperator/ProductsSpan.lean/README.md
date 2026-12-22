@@ -35,7 +35,7 @@
 | 23 | [`integral_mul_sum_choiceFn_eq_zero`](23-integral_mul_sum_choiceFn_eq_zero.md) | lemma | 803–881 | — | — | ⬜ | *not described yet* |
 | 24 | [`eq_zero_of_integral_choiceFn_thetaKernelPairing`](24-eq_zero_of_integral_choiceFn_thetaKernelPairing.md) | theorem | 884–952 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ComplexPlace.lean](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/README.md) · [ThetaKernelEstimates.lean](../ThetaKernelEstimates.lean/README.md) · [ThreeExchanges.lean](../ThreeExchanges.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/README.md) · [`src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`](../ThetaKernelEstimates.lean/README.md) · [`src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`](../ThreeExchanges.lean/README.md)
 
-**Used by files:** [GluingMaps.lean](../GluingMaps.lean/README.md)
+**Used by files:** [`src/New/OneLift/ComparisonOperator/GluingMaps.lean`](../GluingMaps.lean/README.md)
 <!-- /frag:index -->

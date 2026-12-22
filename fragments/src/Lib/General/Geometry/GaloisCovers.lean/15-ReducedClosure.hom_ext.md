@@ -40,15 +40,15 @@ content_hash: ece7f1f564eb
 - [`ReducedClosure.proj`](12-instance-C-ReducedClosure-F-AlgebraicGeometry.IsRe-and-1-more.md#frag-a8c4af8d)
 
 **Used by:**
-- [`New.Variety.exists_model`](../../../Shimura/IntegralModel/TowerExistence.lean/13-New.Variety.exists_model.md#frag-857ea4e3) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`ReducedClosure.exists_lift`](16-ReducedClosure.exists_lift.md#frag-e6ec9d5a)
+- [`New.Variety.exists_model`](../../../Shimura/IntegralModel/TowerExistence.lean/13-New.Variety.exists_model.md#frag-857ea4e3) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 <!-- /frag:links -->
 
 <a id="frag-3d79400c"></a>
 ## 1 · `ReducedClosure.hom_ext` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd394ba383b5 noted=fd394ba383b5 -->

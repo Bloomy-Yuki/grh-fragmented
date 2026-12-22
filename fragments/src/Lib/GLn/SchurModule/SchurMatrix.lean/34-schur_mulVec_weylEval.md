@@ -44,18 +44,18 @@ content_hash: c286b5b168c3
 - [`sum_schur_smul_nablaBasis`](21-sum_schur_smul_nablaBasis.md#frag-b6564035)
 
 **Used by:**
-- [`fockPoly_eq_schurCoeffPoly`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/17-fockPoly_eq_schurCoeffPoly.md#frag-1a55a7a9) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`schur_mulVec_weylEval_of_schurDetExp_eq_zero`](35-schur_mulVec_weylEval_of_schurDetExp_eq_zero.md#frag-9262edbc)
+- [`schur_squarePart_mulVec`](../WeylKernel.lean/08-schur_squarePart_mulVec.md#frag-d27f4988) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 - [`toPoly_schur`](../WeylKernel.lean/27-toPoly_schur.md#frag-9970db4d) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 - [`New.exists_smul_schurCoeffPoly_eq_jointHarmonic`](../../../Weil/CompactLift/DefiniteThetaLift.lean/04-New.exists_smul_schurCoeffPoly_eq_jointHarmonic.md#frag-b0d13fc8) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
-- [`schur_squarePart_mulVec`](../WeylKernel.lean/08-schur_squarePart_mulVec.md#frag-d27f4988) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`fockPoly_eq_schurCoeffPoly`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/17-fockPoly_eq_schurCoeffPoly.md#frag-1a55a7a9) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 <!-- /frag:links -->
 
 <a id="frag-390f6b6d"></a>
 ## 1 · `schur_mulVec_weylEval` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4b620c93db98 noted=4b620c93db98 -->

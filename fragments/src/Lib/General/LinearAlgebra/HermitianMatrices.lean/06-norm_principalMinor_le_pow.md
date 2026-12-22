@@ -41,8 +41,8 @@ content_hash: d38e7fd67ce2
 - [`New.norm_det_le_norm_det_of_posSemidef`](02-New.norm_det_le_norm_det_of_posSemidef.md#frag-38d35f97)
 
 **Used by:**
-- [`norm_det_le_norm_pow`](13-U.principalMinor_compl-and-1-more.md#frag-7e5b4af2)
 - [`New.Orbital.sq_norm_mul_norm_prod_sub_le`](../../../DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean/09-New.Orbital.sq_norm_mul_norm_prod_sub_le.md#frag-914ca194) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`norm_det_le_norm_pow`](13-U.principalMinor_compl-and-1-more.md#frag-7e5b4af2)
 - [`norm_realMultiplier_le`](../../../Weil/Fock/Basic.lean/10-norm_realMultiplier_le.md#frag-d87749c8) · `src/Lib/Weil/Fock/Basic.lean`
 <!-- /frag:links -->
 

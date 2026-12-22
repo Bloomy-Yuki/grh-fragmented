@@ -32,7 +32,7 @@
 | 20 | [`nonempty_twistPolynomials_of_isTiedPrimes`](20-nonempty_twistPolynomials_of_isTiedPrimes.md) | lemma | 587–660 | — | — | ⬜ | *not described yet* |
 | 21 | [`exists_twistPolynomials`](21-exists_twistPolynomials.md) | theorem | 663–721 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CoefficientInclusion.lean](../../../../Lib/General/NumberTheory/CoefficientInclusion.lean/README.md) · [Descent.lean](../Descent.lean/README.md) · [StickelbergerLine.lean](../StickelbergerLine.lean/README.md) · [Untied.lean](../Untied.lean/README.md)
+**Uses files:** [`src/Lib/General/NumberTheory/CoefficientInclusion.lean`](../../../../Lib/General/NumberTheory/CoefficientInclusion.lean/README.md) · [`src/New/Congruences/Selmer/Descent.lean`](../Descent.lean/README.md) · [`src/New/Congruences/Selmer/StickelbergerLine.lean`](../StickelbergerLine.lean/README.md) · [`src/New/Congruences/Selmer/Untied.lean`](../Untied.lean/README.md)
 
-**Used by files:** [GeneralTheorem.lean](../GeneralTheorem.lean/README.md)
+**Used by files:** [`src/New/Congruences/Selmer/GeneralTheorem.lean`](../GeneralTheorem.lean/README.md)
 <!-- /frag:index -->

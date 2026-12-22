@@ -50,7 +50,7 @@ content_hash: 2900c4853035
 ## 1 · `IsFiniteTypeAt.scalar_of_finite_image_inertia` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=201100fea255 noted=201100fea255 -->

@@ -42,19 +42,19 @@ content_hash: 24ddf525bb40
 - [`vacuumFn_apply`](13-vacuumFn_apply.md#frag-87c8ff6c)
 
 **Used by:**
-- [`map_integrated`](20-map_integrated.md#frag-1f3e1cd2)
-- [`map_omega`](18-map_omega.md#frag-6ffdb61d)
+- [`_root_.New.CoordChange.exists_theta_omega_map`](../CanonicalTheta.lean/02-_root_.New.CoordChange.exists_theta_omega_map.md#frag-e639fb92) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
 - [`map_rho`](16-map_rho.md#frag-720def31)
-- [`CoordChange.map_schrodingerOp`](../../MixedModel/NamedData.lean/17-CoordChange.map_schrodingerOp.md#frag-7f6dd11d) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`map_vacElem`, `norm_map`](17-norm_map-and-1-more.md#frag-ad50280c)
-- [`_root_.New.CoordChange.exists_theta_omega_map`](../CanonicalTheta.lean/02-_root_.New.CoordChange.exists_theta_omega_map.md#frag-dcf571a9) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
+- [`norm_map`, `map_vacElem`](17-norm_map-and-1-more.md#frag-d551513b)
+- [`map_omega`](18-map_omega.md#frag-6ffdb61d)
+- [`map_integrated`](20-map_integrated.md#frag-1f3e1cd2)
+- [`CoordChange.map_schrodingerOp`](../../MixedModel/NamedData.lean/17-CoordChange.map_schrodingerOp.md#frag-fa113369) · `src/Lib/Weil/MixedModel/NamedData.lean`
 <!-- /frag:links -->
 
 <a id="frag-0ebb22f8"></a>
 ## 1 · `map` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d3f1570e22e6 noted=d3f1570e22e6 -->

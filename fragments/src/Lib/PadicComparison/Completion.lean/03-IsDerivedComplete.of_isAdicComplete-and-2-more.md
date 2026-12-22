@@ -43,8 +43,8 @@ content_hash: d2e2f08d704d
 - [`mem_range_of_approx`](../../General/Algebra/AdicCompletion.lean/43-mem_range_of_approx.md#frag-0c2600b8) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`IsDerivedComplete.eq_zero_of_mem_of_isSMulDivisible`](13-IsDerivedComplete.eq_zero_of_mem_of_isSMulDivisible.md#frag-18fe7d2d)
 - [`IsDerivedComplete.baseChange`](07-IsDerivedComplete.baseChange.md#frag-2e2193c8)
+- [`IsDerivedComplete.eq_zero_of_mem_of_isSMulDivisible`](13-IsDerivedComplete.eq_zero_of_mem_of_isSMulDivisible.md#frag-18fe7d2d)
 <!-- /frag:links -->
 
 <a id="frag-708314db"></a>

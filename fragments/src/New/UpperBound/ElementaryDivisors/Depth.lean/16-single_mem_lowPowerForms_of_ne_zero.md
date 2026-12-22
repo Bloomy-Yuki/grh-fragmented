@@ -45,8 +45,8 @@ content_hash: 8ae360a6456f
 - [`deepOrder`](06-deepOrder.md#frag-88175184)
 
 **Used by:**
-- [`mem_lowPowerForms`](18-mem_lowPowerForms.md#frag-68abcc2c)
 - [`single_zero_mem_lowPowerForms`](17-single_zero_mem_lowPowerForms.md#frag-d234b2b9)
+- [`mem_lowPowerForms`](18-mem_lowPowerForms.md#frag-68abcc2c)
 <!-- /frag:links -->
 
 <a id="frag-0e7e698e"></a>

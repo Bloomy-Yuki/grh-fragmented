@@ -52,7 +52,7 @@ content_hash: b7368c5413c3
 ## 1 · `Space.integrable_moderate_mul_forms` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dab473c5ca82 noted=dab473c5ca82 -->

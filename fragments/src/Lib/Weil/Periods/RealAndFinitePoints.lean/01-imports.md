@@ -35,16 +35,16 @@ content_hash: c648092feb5c
 <!-- frag:links -->
 **Source:** [`src/Lib/Weil/Periods/RealAndFinitePoints.lean` L2–24](../../../../../../src/Lib/Weil/Periods/RealAndFinitePoints.lean#L2-L24) · **File overview:** [RealAndFinitePoints.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Weil/Periods/BesselIntegral.lean`](../BesselIntegral.lean/README.md)
+- [`src/Lib/Weil/Periods/Equivariant.lean`](../Equivariant.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-44086646"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7cf29e11790f noted=7cf29e11790f -->
@@ -56,10 +56,7 @@ import Lib.Weil.Periods.Equivariant
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-2c71f616"></a>

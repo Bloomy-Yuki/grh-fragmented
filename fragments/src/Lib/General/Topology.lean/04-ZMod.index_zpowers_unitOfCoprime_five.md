@@ -45,7 +45,7 @@ content_hash: 6762081c4d4a
 ## 1 · `ZMod.index_zpowers_unitOfCoprime_five` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=77e4b268a553 noted=77e4b268a553 -->

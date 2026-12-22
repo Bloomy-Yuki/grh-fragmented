@@ -42,24 +42,24 @@ content_hash: b5e3e11d4b29
 - [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`reduceAboveM_star`, `actionAt_reduction`](../Climbing.lean/47-actionAt_reduction-and-3-more.md#frag-09731e90) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`exists_lift_reduceAboveM_eq`](../Climbing.lean/48-exists_lift_reduceAboveM_eq.md#frag-119a9886) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`intGL_map_reduceAboveM`](30-intGL_map_reduceAboveM.md#frag-12bd8308)
-- [`exists_eichler_mem_latticeStabilizer`](../Climbing.lean/49-exists_eichler_mem_latticeStabilizer.md#frag-1b763989) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`reduceAboveM_det_eq_zero_of_meetsAt`](../Climbing.lean/55-reduceAboveM_det_eq_zero_of_meetsAt.md#frag-1ea34c96) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`reduceAboveM_false`, `reduceAboveM_true`](28-reduceAboveM_false-and-1-more.md#frag-6c1df04d)
+- [`intGL_map_reduceAboveM`](30-intGL_map_reduceAboveM.md#frag-8360b092)
 - [`inv_ideleM_smul_mem_iff`](34-inv_ideleM_smul_mem_iff.md#frag-6d759cef)
 - [`reduction_eq_one_iff`](35-reduction_eq_one_iff.md#frag-7463fed2)
 - [`exists_reduceAboveM_eq`](../Climbing.lean/04-exists_reduceAboveM_eq.md#frag-d503b1cd) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`meetNorm_le_genIndex_star`](../Climbing.lean/53-meetNorm_le_genIndex_star.md#frag-dda85d5f) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`actionAt_reduction`, `reduceAboveM_star`](../Climbing.lean/47-actionAt_reduction-and-3-more.md#frag-5eaad4b2) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`exists_lift_reduceAboveM_eq`](../Climbing.lean/48-exists_lift_reduceAboveM_eq.md#frag-119a9886) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`exists_eichler_mem_latticeStabilizer`](../Climbing.lean/49-exists_eichler_mem_latticeStabilizer.md#frag-1b763989) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`vecMul_frameImage_dotProduct_cons_init_eq_of_agrees`](../Climbing.lean/50-vecMul_frameImage_dotProduct_cons_init_eq_of_agrees.md#frag-e0c72c07) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`meetNorm_le_genIndex_star`](../Climbing.lean/53-meetNorm_le_genIndex_star.md#frag-dda85d5f) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`reduceAboveM_det_eq_zero_of_meetsAt`](../Climbing.lean/55-reduceAboveM_det_eq_zero_of_meetsAt.md#frag-4d59db6a) · `src/New/Spanning/Unfolding/Climbing.lean`
 <!-- /frag:links -->
 
 <a id="frag-b7b63557"></a>
 ## 1 · `reduceAboveM` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=84ea6438bc50 noted=84ea6438bc50 -->

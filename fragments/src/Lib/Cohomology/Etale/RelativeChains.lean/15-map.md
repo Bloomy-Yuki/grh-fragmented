@@ -43,46 +43,46 @@ content_hash: 0a26cf87a747
 - [`relFreeAb.mk_eq_zero`](02-relFreeAb.shortExact-and-2-more.md#frag-49c298c3)
 
 **Used by:**
-- [`isFiniteLerayHirsch_iff_of_locally_bijective`](../../../PadicComparison/Duality/GoodPairs.lean/12-isFiniteLerayHirsch_iff_of_locally_bijective.md#frag-005d33b9) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`IsInducedByCoords.map_symbolClass`](../../Hodge/GrothendieckSymbol.lean/21-IsInducedByCoords.map_symbolClass.md#frag-077bc558) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`projSpace.exists_relative_point_class`](../../PointClass/ProjectiveNonvanishing.lean/12-projSpace.exists_relative_point_class.md#frag-0d5ec070) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`atSection`](../../../PadicComparison/Duality/LineIntegration.lean/02-projLinePow.component-and-3-more.md#frag-239be6ba) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`relFreeAb.restrict`](20-relFreeAb.restrict.md#frag-2701c177)
-- [`shortExact_triple`](17-shortExact_triple.md#frag-2bc8f3ac)
-- [`projSpace.map_unitsExtClass_eq_map_of_comp_eq`](../../PointClass/ProjectiveNonvanishing.lean/20-projSpace.map_unitsExtClass_eq_map_of_comp_eq.md#frag-2f25735f) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`hodge_excision`](../../Hodge/GrothendieckSymbol.lean/39-hodge_excision.md#frag-310e1356) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`excision`](19-excision.md#frag-4541c7f7)
-- [`IsLocalSymbol.map`](../../Hodge/GrothendieckSymbol.lean/42-IsLocalSymbol.map.md#frag-486feffa) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`symbolClass_succ`](../../Hodge/GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`exists_isLocalSymbol_of_charts_near_diagonal`](../../Hodge/DiagonalClass.lean/06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-50b9f275) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
-- [`isFiniteLerayHirsch_principal_open`](../../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-5823de57) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`relFreeAb.shortExact_restrict_of_inf_eq`](21-relFreeAb.shortExact_restrict_of_inf_eq.md#frag-60e0d569)
 - [`π_map`, `map_comp_map`](16-_map-and-1-more.md#frag-614979f3)
-- [`projSpace.exists_map_eq_map_of_isTodaCancellation`](../../PointClass/ProjectiveNonvanishing.lean/21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-633c05bb) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`IsLocalSymbol`](../../Hodge/GrothendieckSymbol.lean/41-IsLocalSymbol.md#frag-69558345) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`map_cup_symbolClass_eq_map_symbolClass`](../../Hodge/GrothendieckSymbol.lean/36-map_cup_symbolClass_eq_map_symbolClass.md#frag-7314dcdb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`isFiniteLerayHirsch_of_prod_projLine`](../../../PadicComparison/Duality/GoodPairs.lean/14-isFiniteLerayHirsch_of_prod_projLine.md#frag-7a12cca2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`EtaleChart.symbolClass_eq_of_cutsOutLocus`](../../Hodge/GrothendieckSymbol.lean/38-EtaleChart.symbolClass_eq_of_cutsOutLocus.md#frag-7cf60f5f) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`shortExact_triple`](17-shortExact_triple.md#frag-2bc8f3ac)
+- [`isCohomEquiv_of_le`](18-isCohomEquiv_of_le.md#frag-ec874201)
+- [`excision`](19-excision.md#frag-4541c7f7)
+- [`relFreeAb.restrict`](20-relFreeAb.restrict.md#frag-2701c177)
+- [`relFreeAb.shortExact_restrict_of_inf_eq`](21-relFreeAb.shortExact_restrict_of_inf_eq.md#frag-60e0d569)
 - [`relFreeAb.eq_zero_and_exists_glued_of_iSup`](23-relFreeAb.eq_zero_and_exists_glued_of_iSup.md#frag-834dd891)
 - [`relFreeAb.exists_glued_class`](24-relFreeAb.exists_glued_class.md#frag-9050090d)
-- [`isBijective_relFreeAb_tautologicalSection`](../../TorsionTheories.lean/16-isBijective_relFreeAb_tautologicalSection.md#frag-960423fe) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`EtaleChart.isCohomEquiv_relFreeAb_map_pointMap`](../../Hodge/DiagonalClass.lean/02-EtaleChart.isCohomEquiv_relFreeAb_map_pointMap.md#frag-a64af1bd) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
-- [`EtaleChart.exists_section_isCohomEquiv`](../../Hodge/GrothendieckSymbol.lean/37-EtaleChart.exists_section_isCohomEquiv.md#frag-aa3a3cfb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`fractionClass_smul_eq_zero`](../../Hodge/GrothendieckSymbol.lean/19-fractionClass_smul_eq_zero.md#frag-addfe09b) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`New.Variety.pull_cup_along_pair`](../../Hodge/FixedPointFormula.lean/25-New.Variety.pull_cup_along_pair.md#frag-c535fe39) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`IsPointSum.map_eq_sum_pointClass`](../../Hodge/GrothendieckSymbol.lean/48-IsPointSum.map_eq_sum_pointClass.md#frag-c829e8c8) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`exists_move_kernel_of_eq_imp_eq`](../../../PadicComparison/Duality/LineIntegration.lean/08-exists_move_kernel_of_eq_imp_eq.md#frag-d8c96b56) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`grothendieckSymbol`](../../Hodge/GrothendieckSymbol.lean/15-grothendieckSymbol.md#frag-e5444f64) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`isCohomEquiv_of_le`](18-isCohomEquiv_of_le.md#frag-ec874201)
-- [`New.Variety.IsPointSum.cup_pointClass`](../../Hodge/FixedPointFormula.lean/26-New.Variety.IsPointSum.cup_pointClass.md#frag-ed419692) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`exists_isLocalSymbol_of_charts_near_diagonal`](../../Hodge/DiagonalClass.lean/06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-50b9f275) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
 - [`exists_diagonal_local_terms`](../../Hodge/FixedPointFormula.lean/19-exists_diagonal_local_terms.md#frag-fa4036e3) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`New.Variety.pull_cup_along_pair`](../../Hodge/FixedPointFormula.lean/25-New.Variety.pull_cup_along_pair.md#frag-c535fe39) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`New.Variety.IsPointSum.cup_pointClass`](../../Hodge/FixedPointFormula.lean/26-New.Variety.IsPointSum.cup_pointClass.md#frag-ed419692) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`grothendieckSymbol`](../../Hodge/GrothendieckSymbol.lean/15-grothendieckSymbol.md#frag-e5444f64) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`fractionClass_smul_eq_zero`](../../Hodge/GrothendieckSymbol.lean/19-fractionClass_smul_eq_zero.md#frag-addfe09b) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`IsInducedByCoords.map_symbolClass`](../../Hodge/GrothendieckSymbol.lean/21-IsInducedByCoords.map_symbolClass.md#frag-077bc558) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`symbolClass_succ`](../../Hodge/GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-f9a8e63f) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`map_cup_symbolClass_eq_map_symbolClass`](../../Hodge/GrothendieckSymbol.lean/36-map_cup_symbolClass_eq_map_symbolClass.md#frag-7314dcdb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`EtaleChart.exists_section_isCohomEquiv`](../../Hodge/GrothendieckSymbol.lean/37-EtaleChart.exists_section_isCohomEquiv.md#frag-aa3a3cfb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`EtaleChart.symbolClass_eq_of_cutsOutLocus`](../../Hodge/GrothendieckSymbol.lean/38-EtaleChart.symbolClass_eq_of_cutsOutLocus.md#frag-7cf60f5f) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`hodge_excision`](../../Hodge/GrothendieckSymbol.lean/39-hodge_excision.md#frag-310e1356) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`IsLocalSymbol`](../../Hodge/GrothendieckSymbol.lean/41-IsLocalSymbol.md#frag-69558345) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`IsLocalSymbol.map`](../../Hodge/GrothendieckSymbol.lean/42-IsLocalSymbol.map.md#frag-486feffa) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`IsPointSum.map_eq_sum_pointClass`](../../Hodge/GrothendieckSymbol.lean/48-IsPointSum.map_eq_sum_pointClass.md#frag-c829e8c8) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`projSpace.exists_relative_point_class`](../../PointClass/ProjectiveNonvanishing.lean/12-projSpace.exists_relative_point_class.md#frag-0d5ec070) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.map_unitsExtClass_eq_map_of_comp_eq`](../../PointClass/ProjectiveNonvanishing.lean/20-projSpace.map_unitsExtClass_eq_map_of_comp_eq.md#frag-2f25735f) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.exists_map_eq_map_of_isTodaCancellation`](../../PointClass/ProjectiveNonvanishing.lean/21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-cc1862f0) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`isBijective_relFreeAb_tautologicalSection`](../../TorsionTheories.lean/16-isBijective_relFreeAb_tautologicalSection.md#frag-960423fe) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`isFiniteLerayHirsch_iff_of_locally_bijective`](../../../PadicComparison/Duality/GoodPairs.lean/12-isFiniteLerayHirsch_iff_of_locally_bijective.md#frag-005d33b9) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isFiniteLerayHirsch_of_prod_projLine`](../../../PadicComparison/Duality/GoodPairs.lean/14-isFiniteLerayHirsch_of_prod_projLine.md#frag-7a12cca2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isFiniteLerayHirsch_principal_open`](../../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-5823de57) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`atSection`](../../../PadicComparison/Duality/LineIntegration.lean/02-projLinePow.component-and-3-more.md#frag-239be6ba) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`exists_move_kernel_of_eq_imp_eq`](../../../PadicComparison/Duality/LineIntegration.lean/08-exists_move_kernel_of_eq_imp_eq.md#frag-d8c96b56) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-239ea9df"></a>
 ## 1 · `map` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5a8d7bc8ee42 noted=5a8d7bc8ee42 -->

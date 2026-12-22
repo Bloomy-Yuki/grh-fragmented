@@ -18,7 +18,7 @@
 | 6 | [`exists_isLocalSymbol_of_charts_near_diagonal`](06-exists_isLocalSymbol_of_charts_near_diagonal.md) | lemma | 162–250 | — | — | ⬜ | *not described yet* |
 | 7 | [`exists_diagonal_class`](07-exists_diagonal_class.md) | lemma | 253–295 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [GrothendieckSymbol.lean](../GrothendieckSymbol.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`](../GrothendieckSymbol.lean/README.md)
 
-**Used by files:** [FixedPointFormula.lean](../FixedPointFormula.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/Hodge/FixedPointFormula.lean`](../FixedPointFormula.lean/README.md)
 <!-- /frag:index -->

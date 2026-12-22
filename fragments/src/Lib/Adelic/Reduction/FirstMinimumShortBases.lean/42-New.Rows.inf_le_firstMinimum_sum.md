@@ -51,8 +51,8 @@ content_hash: f3a64bdee61c
 
 **Used by:**
 - [`Space.height_sum_le`](../../../Weil/DualPair/KernelDecay.lean/18-Space.height_sum_le.md#frag-5a84c3d0) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`firstMinimum_le_paddedSpace`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/14-firstMinimum_le_paddedSpace.md#frag-762edf38) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`New.Space.IsLastColumn.le_norm_archCoords_sub`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/13-New.Space.IsLastColumn.le_norm_archCoords_sub.md#frag-b160cb39) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
+- [`firstMinimum_le_paddedSpace`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/14-firstMinimum_le_paddedSpace.md#frag-762edf38) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 <!-- /frag:links -->
 
 <a id="frag-cd452bc8"></a>

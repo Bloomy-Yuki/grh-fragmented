@@ -17,7 +17,7 @@
 | 5 | [`congruence_relation`](05-congruence_relation.md) | lemma | 117–211 | — | — | ⬜ | *not described yet* |
 | 6 | [`galoisAction_eq_one_of_inertia`](06-galoisAction_eq_one_of_inertia.md) | lemma | 214–229 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SmoothBaseChange.lean](../../../Cohomology/SmoothBaseChange.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/SmoothBaseChange.lean`](../../../Cohomology/SmoothBaseChange.lean/README.md)
 
-**Used by files:** [Eigenspace.lean](../../Eigenspace.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/Eigenspace.lean`](../../Eigenspace.lean/README.md)
 <!-- /frag:index -->

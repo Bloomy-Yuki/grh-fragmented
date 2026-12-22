@@ -39,12 +39,12 @@ content_hash: 0a404ac4cb32
 - [`G₁`, `dualCols`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`eichlerVectors_unipotentOf`, `coe_mul_eq_eichlerMatrix`, `eichlerVectors_eq_of_coe_eq`, `coe_eq_eichlerMatrix_of_mem_besselU0`, `continuous_eichlerVectors` …](23-continuous_eichlerVectors-and-7-more.md#frag-02a22d71)
-- [`norm_le_of_mem_homogeneousBall`](30-norm_le_of_mem_homogeneousBall.md#frag-26f0baea)
-- [`besselHaar₀_homogeneousBall`](27-besselHaar0_homogeneousBall.md#frag-35cfa94f)
+- [`continuous_eichlerVectors`, `eichlerVectors_eq_of_coe_eq`, `eichlerVectors_unipotentOf`, `coe_eq_eichlerMatrix_of_mem_besselU0`, `coe_mul_eq_eichlerMatrix` …](23-continuous_eichlerVectors-and-7-more.md#frag-cb996f97)
 - [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026)
 - [`mul_mem_homogeneousBall`](26-mul_mem_homogeneousBall.md#frag-95d6ef47)
+- [`besselHaar₀_homogeneousBall`](27-besselHaar0_homogeneousBall.md#frag-35cfa94f)
 - [`besselHaar₀_homogeneousBall_ne_zero`](28-besselHaar0_homogeneousBall_ne_zero.md#frag-c7f4848a)
+- [`norm_le_of_mem_homogeneousBall`](30-norm_le_of_mem_homogeneousBall.md#frag-26f0baea)
 <!-- /frag:links -->
 
 <a id="frag-98ffa8bd"></a>

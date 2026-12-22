@@ -28,7 +28,7 @@
 | 16 | [`finiteIndex_idele_subgroup_of_isOpen`](16-finiteIndex_idele_subgroup_of_isOpen.md) | lemma | 419–452 | — | — | ⬜ | *not described yet* |
 | 17 | [`instance : NonarchimedeanGroup (𝔸f K)ˣ`](17-instance-NonarchimedeanGroup-Af-K-x.md) | instance | 455–474 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [StrongApproximation.lean](../../../Adelic/Adeles/StrongApproximation.lean/README.md) · [ProfiniteCharacters.lean](../../../General/Groups/ProfiniteCharacters.lean/README.md) · [HaarModulus.lean](../../../General/Measure/HaarModulus.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Adeles/StrongApproximation.lean`](../../../Adelic/Adeles/StrongApproximation.lean/README.md) · [`src/Lib/General/Groups/ProfiniteCharacters.lean`](../../../General/Groups/ProfiniteCharacters.lean/README.md) · [`src/Lib/General/Measure/HaarModulus.lean`](../../../General/Measure/HaarModulus.lean/README.md)
 
-**Used by files:** [IdeleModulus.lean](../../../Adelic/Adeles/IdeleModulus.lean/README.md) · [Basic.lean](../../HeckeCharacter/Basic.lean/README.md) · [EulerProduct.lean](../../HeckeL/EulerProduct.lean/README.md) · [SUnitsAndClassNumber.lean](../../../General/NumberTheory/SUnitsAndClassNumber.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Adeles/IdeleModulus.lean`](../../../Adelic/Adeles/IdeleModulus.lean/README.md) · [`src/Lib/ClassField/HeckeCharacter/Basic.lean`](../../HeckeCharacter/Basic.lean/README.md) · [`src/Lib/ClassField/HeckeL/EulerProduct.lean`](../../HeckeL/EulerProduct.lean/README.md) · [`src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/README.md)
 <!-- /frag:index -->

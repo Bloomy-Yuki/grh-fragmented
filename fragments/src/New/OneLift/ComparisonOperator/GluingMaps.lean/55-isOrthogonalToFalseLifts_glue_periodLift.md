@@ -55,7 +55,7 @@ content_hash: bb55ba359da3
 ## 1 · `isOrthogonalToFalseLifts_glue_periodLift` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=88f82d7305d4 noted=88f82d7305d4 -->

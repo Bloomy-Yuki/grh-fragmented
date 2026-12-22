@@ -39,20 +39,22 @@ content_hash: ef853ba44509
 - [`dominantTorus`](08-blockParahoric-and-1-more.md#frag-2a01c98a)
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`proIwahori`](10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df)
+- [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`compactMean_mem_levelSpace`](../../../Adelic/Hecke/ClassSums.lean/37-compactMean_mem_levelSpace-and-1-more.md#frag-a0482dde) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
-- [`exists_sorted_isIwahoriEigen_of_diagGL_smul`](../SortedExponents.lean/19-exists_sorted_isIwahoriEigen_of_diagGL_smul.md#frag-1df567ba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`IsIwahoriEigen.exists_isExponent`](../SortedExponents.lean/18-IsIwahoriEigen.exists_isExponent.md#frag-4af2ad51) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`exists_iwahori_hecke_element`](../../../Shimura/TraceFormula/TestFunction.lean/09-exists_iwahori_hecke_element.md#frag-85156a80) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 - [`exists_iwahoriHeckeHom_injective`](../QuadraticRelation.lean/13-exists_iwahoriHeckeHom_injective.md#frag-b70ddfab) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
+- [`IsIwahoriEigen.exists_isExponent`](../SortedExponents.lean/18-IsIwahoriEigen.exists_isExponent.md#frag-4af2ad51) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`exists_sorted_isIwahoriEigen_of_diagGL_smul`](../SortedExponents.lean/19-exists_sorted_isIwahoriEigen_of_diagGL_smul.md#frag-1df567ba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`exists_iwahori_hecke_element`](../../../Shimura/TraceFormula/TestFunction.lean/09-exists_iwahori_hecke_element.md#frag-85156a80) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-18ff1570"></a>
 ## 1 · `iwahoriHeckeHom` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=76f0d5042500 noted=76f0d5042500 -->
@@ -76,7 +78,7 @@ end New
 
 end IwahoriDefs
 ```
-<sub>`frag:18ff1570` · L556–573 · uses [`dominantTorus`](08-blockParahoric-and-1-more.md#frag-2a01c98a), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88)</sub>
+<sub>`frag:18ff1570` · L556–573 · uses [`dominantTorus`](08-blockParahoric-and-1-more.md#frag-2a01c98a), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`compactMean_mem_levelSpace`](../../../Adelic/Hecke/ClassSums.lean/37-compactMean_mem_levelSpace-and-1-more.md#frag-a0482dde)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -46,9 +46,9 @@ content_hash: b053e1e3dfb0
 - [`ofSection_eq_zero`](15-ofSection_eq-and-1-more.md#frag-e412fb53)
 
 **Used by:**
+- [`exists_section_mul`](31-exists_section_mul.md#frag-ff139ff7)
 - [`exists_isFrame_of_fpqc`](32-exists_isFrame_of_fpqc.md#frag-6882c0c6)
 - [`IsIsomorphic.exists_isFrame`](34-IsIsomorphic.exists_isFrame-and-2-more.md#frag-7771642d)
-- [`exists_section_mul`](31-exists_section_mul.md#frag-ff139ff7)
 <!-- /frag:links -->
 
 <a id="frag-2fe318ce"></a>

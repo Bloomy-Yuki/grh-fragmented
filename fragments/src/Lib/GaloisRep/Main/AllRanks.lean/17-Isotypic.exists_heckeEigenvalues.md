@@ -50,7 +50,7 @@ content_hash: a9b9daf0a4c7
 ## 1 · `Isotypic.exists_heckeEigenvalues` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8574785d427c noted=8574785d427c -->

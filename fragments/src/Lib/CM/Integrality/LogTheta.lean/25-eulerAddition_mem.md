@@ -46,7 +46,7 @@ content_hash: 9b8d023af8ee
 ## 1 · `eulerAddition_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=58df7145471d noted=58df7145471d -->

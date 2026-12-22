@@ -26,7 +26,7 @@
 | 14 | [`gaussSum_add_sub_gaussSum_mem_centrePrime_of_nsmul_eq_zero`](14-gaussSum_add_sub_gaussSum_mem_centrePrime_of_nsmul_eq_zero.md) | lemma | 339–348 | — | — | ⬜ | *not described yet* |
 | 15 | [`exists_isJacobiFamily`](15-exists_isJacobiFamily.md) | lemma | 351–440 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SelmerModules.lean](../../GaloisRep/Main/SelmerModules.lean/README.md) · [FrobeniusOrbits.lean](../../General/NumberTheory/FrobeniusOrbits.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/Main/SelmerModules.lean`](../../GaloisRep/Main/SelmerModules.lean/README.md) · [`src/Lib/General/NumberTheory/FrobeniusOrbits.lean`](../../General/NumberTheory/FrobeniusOrbits.lean/README.md)
 
-**Used by files:** [DerivativeCocycles.lean](../Kolyvagin/DerivativeCocycles.lean/README.md)
+**Used by files:** [`src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`](../Kolyvagin/DerivativeCocycles.lean/README.md)
 <!-- /frag:index -->

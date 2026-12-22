@@ -39,15 +39,16 @@ content_hash: 19d29b5b8efa
 - [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`SplitTameChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`](../../../../Lib/SiegelWeil/Tower/FunctionalEquation.lean/README.md)
+- [`src/New/Determinant/Exchange/ConeImage.lean`](../ConeImage.lean/README.md)
+- [`src/New/Determinant/Exchange/RemovingPlanes.lean`](../RemovingPlanes.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-b0465a42"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=16914e424062 noted=16914e424062 -->
@@ -60,10 +61,7 @@ import New.Determinant.Exchange.RemovingPlanes
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-2f552933"></a>

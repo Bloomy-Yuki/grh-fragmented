@@ -41,24 +41,24 @@ content_hash: 490e3a8a6e04
 - [`H`, `H.push`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`eq_zero_of_cup_eq_zero_of_isTodaCancellation`](../../PointClass/ProjectiveNonvanishing.lean/22-eq_zero_of_cup_eq_zero_of_isTodaCancellation.md#frag-25ea226e) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`cup_map`](31-cup_map.md#frag-5283c422)
-- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`projSpace.exists_hodgeTateMap_pointClass_line`](../../PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-6815950f) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`map_cup_symbolClass_eq_map_symbolClass`](../GrothendieckSymbol.lean/36-map_cup_symbolClass_eq_map_symbolClass.md#frag-7314dcdb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`New.Variety.IsPointSum.cup_pointClass`](../FixedPointFormula.lean/26-New.Variety.IsPointSum.cup_pointClass.md#frag-842d6ffb) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`TotalH.cup_of`](30-TotalH.cup_of.md#frag-b0acb4be)
-- [`hodgeTateMap_cup`](../../../PadicComparison/HodgeTate/Map.lean/28-hodgeTateMap_cup.md#frag-b79007e3) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup`](../../PointClass/ProjectiveNonvanishing.lean/26-New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup.md#frag-b815be7a) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`cup_map`](31-cup_map.md#frag-5283c422)
 - [`New.Variety.pull_cup_along_pair`](../FixedPointFormula.lean/25-New.Variety.pull_cup_along_pair.md#frag-c535fe39) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`New.Variety.IsPointSum.cup_pointClass`](../FixedPointFormula.lean/26-New.Variety.IsPointSum.cup_pointClass.md#frag-842d6ffb) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`symbolClass_succ`](../GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-f9a8e63f) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`map_cup_symbolClass_eq_map_symbolClass`](../GrothendieckSymbol.lean/36-map_cup_symbolClass_eq_map_symbolClass.md#frag-7314dcdb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`eq_zero_of_cup_eq_zero_of_isTodaCancellation`](../../PointClass/ProjectiveNonvanishing.lean/22-eq_zero_of_cup_eq_zero_of_isTodaCancellation.md#frag-288c8bd1) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.exists_hodgeTateMap_pointClass_line`](../../PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-6815950f) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup`](../../PointClass/ProjectiveNonvanishing.lean/26-New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup.md#frag-b815be7a) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`hodgeTateMap_cup`](../../../PadicComparison/HodgeTate/Map.lean/28-hodgeTateMap_cup.md#frag-bf67d518) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-ff232eb4"></a>
 ## 1 · `cup` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3d76037c323d noted=3d76037c323d -->

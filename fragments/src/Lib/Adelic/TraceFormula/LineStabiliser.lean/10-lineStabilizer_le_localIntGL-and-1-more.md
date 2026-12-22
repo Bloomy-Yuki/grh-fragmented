@@ -44,17 +44,17 @@ content_hash: 9a4b5c85a430
 - [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`trace_offAction_mul_mean`](../LevelCut.lean/18-trace_offAction_mul_mean.md#frag-21d62be8) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`coe_offAction_pow_mul_raiseAt_pow_apply`](../LevelCut.lean/19-coe_offAction_pow_mul_raiseAt_pow_apply.md#frag-41ede5b6) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`mem_lineStabilizer`](13-mem_lineStabilizer-and-6-more.md#frag-54525a2b)
 - [`raiseAt`, `lowerAt`](../LevelCut.lean/15-raiseAt-and-1-more.md#frag-613766d7) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`instance : CompactSpace (lineStabilizer w i)`](11-instance-CompactSpace-lineStabilizer-w-i.md#frag-67e24a6f)
-- [`lineRelation_offAction`](../LevelCut.lean/20-lineRelation_offAction.md#frag-6e0cc975) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 - [`meanAt`](../LevelCut.lean/16-meanAt.md#frag-84570b53) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`trace_offAction_mul_mean`](../LevelCut.lean/18-trace_offAction_mul_mean.md#frag-f9ab2138) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`coe_offAction_pow_mul_raiseAt_pow_apply`](../LevelCut.lean/19-coe_offAction_pow_mul_raiseAt_pow_apply.md#frag-41ede5b6) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`lineRelation_offAction`](../LevelCut.lean/20-lineRelation_offAction.md#frag-d0f60da6) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`instance : CompactSpace (lineStabilizer w i)`](11-instance-CompactSpace-lineStabilizer-w-i.md#frag-67e24a6f)
+- [`mem_lineStabilizer`](13-mem_lineStabilizer-and-6-more.md#frag-54525a2b)
 - [`lineRaise_eq_sum`](33-lineRaise_eq_sum.md#frag-9b56f469)
 - [`keepsLineMod_of_mem`](40-KeepsLineMod.mul-and-2-more.md#frag-f4db41c8)
-- [`isHeckeFunction_indicator_doubleCoset`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-b081c7c2)
 - [`isLevel_cutLevel_lineStabilizer`](../LevelCut.lean/02-cutLevel-and-1-more.md#frag-e6aefca8) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`isHeckeFunction_indicator_doubleCoset`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-b081c7c2)
 <!-- /frag:links -->
 
 <a id="frag-2b1153e4"></a>

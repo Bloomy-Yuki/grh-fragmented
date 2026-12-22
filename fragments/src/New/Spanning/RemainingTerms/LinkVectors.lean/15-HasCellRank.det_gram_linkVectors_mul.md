@@ -54,7 +54,7 @@ content_hash: d89672f6d007
 ## 1 · `HasCellRank.det_gram_linkVectors_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=875edac252fe noted=875edac252fe -->

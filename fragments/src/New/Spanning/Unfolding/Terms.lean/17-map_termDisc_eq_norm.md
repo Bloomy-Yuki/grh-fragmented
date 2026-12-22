@@ -45,10 +45,10 @@ content_hash: f46fe1a18b8e
 - [`frameDisc`](../../Bessel/Basic.lean/41-frameDisc.md#frag-195e7e5d) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
-- [`hasCellRank_last`](18-hasCellRank_last.md#frag-3fab984f)
-- [`gramDiscReal_realFrameGram_ratToInf`](20-gramDiscReal_realFrameGram_ratToInf.md#frag-8cad9883)
 - [`norm_map_termDisc_le`](../../RemainingTerms/OrbitSize.lean/03-norm_map_termDisc_le.md#frag-8e4ceed7) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
+- [`hasCellRank_last`](18-hasCellRank_last.md#frag-3fab984f)
 - [`termDisc_pos_or_eq_zero`](19-termDisc_pos_or_eq_zero.md#frag-bb292f64)
+- [`gramDiscReal_realFrameGram_ratToInf`](20-gramDiscReal_realFrameGram_ratToInf.md#frag-8cad9883)
 <!-- /frag:links -->
 
 <a id="frag-3fc77b32"></a>

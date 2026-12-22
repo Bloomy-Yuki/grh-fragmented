@@ -37,7 +37,7 @@
 | 25 | [`exists_basis_mulVec_mem_ideleM_smul`](25-exists_basis_mulVec_mem_ideleM_smul.md) | lemma | 787–830 | — | — | ⬜ | *not described yet* |
 | 26 | [`exists_hasLevelLifts_linkDiscSq_le`](26-exists_hasLevelLifts_linkDiscSq_le.md) | theorem | 833–889 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Discriminants.lean](../Discriminants.lean/README.md) · [OrthogonalLifts.lean](../OrthogonalLifts.lean/README.md) · [ReducedPoints.lean](../../Unfolding/ReducedPoints.lean/README.md)
+**Uses files:** [`src/New/Spanning/RemainingTerms/Discriminants.lean`](../Discriminants.lean/README.md) · [`src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`](../OrthogonalLifts.lean/README.md) · [`src/New/Spanning/Unfolding/ReducedPoints.lean`](../../Unfolding/ReducedPoints.lean/README.md)
 
-**Used by files:** [Cut.lean](../Cut.lean/README.md) · [SchurOrbit.lean](../SchurOrbit.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/Cut.lean`](../Cut.lean/README.md) · [`src/New/Spanning/RemainingTerms/SchurOrbit.lean`](../SchurOrbit.lean/README.md)
 <!-- /frag:index -->

@@ -38,19 +38,19 @@ content_hash: d212617bc6c7
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`ax_mem_closure_fixedField`](35-ax_mem_closure_fixedField.md#frag-18f70194)
 - [`axRadius_zero`](29-axRadius_zero.md#frag-7627d7ba)
 - [`axRadius_succ_pow`](30-axRadius_succ_pow.md#frag-77016721)
-- [`axRadius_succ_le_norm_sub_of_mem`](33-axRadius_succ_le_norm_sub_of_mem.md#frag-812651be)
-- [`axRadius_le_norm_sub_of_mem`](34-axRadius_le_norm_sub_of_mem.md#frag-90763078)
 - [`div_le_axRadius`, `axRadius_nonneg`](31-div_le_axRadius-and-1-more.md#frag-bc92ede2)
+- [`axRadius_succ_le_norm_sub_of_mem`](33-axRadius_succ_le_norm_sub_of_mem.md#frag-e5afdaa1)
+- [`axRadius_le_norm_sub_of_mem`](34-axRadius_le_norm_sub_of_mem.md#frag-90763078)
+- [`ax_mem_closure_fixedField`](35-ax_mem_closure_fixedField.md#frag-18f70194)
 <!-- /frag:links -->
 
 <a id="frag-39b3edeb"></a>
 ## 1 · `axRadius` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e316580e33b6 noted=e316580e33b6 -->

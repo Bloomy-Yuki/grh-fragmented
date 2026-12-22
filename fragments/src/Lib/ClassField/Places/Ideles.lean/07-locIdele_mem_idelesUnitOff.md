@@ -41,23 +41,23 @@ content_hash: 7ea0e529fc94
 - [`locIdele`, `idelesUnitOff`](02-principalIdele-and-5-more.md#frag-ca187e23)
 
 **Used by:**
-- [`eventually_unramified`](08-eventually_unramified.md#frag-1ae8b114)
-- [`New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifiedAt`](../../../GaloisRep/Main/SeedRepresentation.lean/10-New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifi.md#frag-35b050c0) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le`](../../../GaloisRep/Main/OddRank.lean/13-New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le.md#frag-70a243d3) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`abelianLift_artinMap_eq_one_iff`](../../Global/NormTheorems.lean/07-abelianLift_artinMap_eq_one_iff.md#frag-7eb57df9) · `src/Lib/ClassField/Global/NormTheorems.lean`
-- [`exists_isScalingAt_valuation_pow_iff`](../../../../New/UpperBound/Size/ShortColumns.lean/23-exists_isScalingAt_valuation_pow_iff.md#frag-90b4935f) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/08-New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots.md#frag-98a5cc60) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
-- [`locIdele_mem_idelesUnitOff_of_mem_or_v_eq_one`](../../Grunwald.lean/04-locIdele_mem_idelesUnitOff_of_mem_or_v_eq_one.md#frag-9f8f8c0b) · `src/Lib/ClassField/Grunwald.lean`
 - [`IsFromU1.eq_one_of_mem_inertiaAbove`](../../Global/CMSplittingCharacters.lean/40-IsFromU1.eq_one_of_mem_inertiaAbove.md#frag-bd1fd254) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`abelianLift_artinMap_eq_one_iff`](../../Global/NormTheorems.lean/07-abelianLift_artinMap_eq_one_iff.md#frag-7eb57df9) · `src/Lib/ClassField/Global/NormTheorems.lean`
+- [`locIdele_mem_idelesUnitOff_of_mem_or_v_eq_one`](../../Grunwald.lean/04-locIdele_mem_idelesUnitOff_of_mem_or_v_eq_one.md#frag-9f8f8c0b) · `src/Lib/ClassField/Grunwald.lean`
 - [`exists_localArtin_eq_of_isFrob_pow`](../../Local/ArtinMap.lean/23-exists_localArtin_eq_of_isFrob_pow.md#frag-ca0e4062) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`eventually_unramified`](08-eventually_unramified.md#frag-1ae8b114)
+- [`New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le`](../../../GaloisRep/Main/OddRank.lean/13-New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le.md#frag-70a243d3) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifiedAt`](../../../GaloisRep/Main/SeedRepresentation.lean/10-New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifi.md#frag-35b050c0) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`avatarCompatAt_of_type_eq_zero`](../../../PadicHodge/Characters.lean/49-avatarCompatAt_of_type_eq_zero.md#frag-e93235d4) · `src/Lib/PadicHodge/Characters.lean`
+- [`New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/08-New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots.md#frag-98a5cc60) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`exists_isScalingAt_valuation_pow_iff`](../../../../New/UpperBound/Size/ShortColumns.lean/23-exists_isScalingAt_valuation_pow_iff.md#frag-90b4935f) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-5ec7c4a7"></a>
 ## 1 · `locIdele_mem_idelesUnitOff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=87e26e3adef6 noted=87e26e3adef6 -->

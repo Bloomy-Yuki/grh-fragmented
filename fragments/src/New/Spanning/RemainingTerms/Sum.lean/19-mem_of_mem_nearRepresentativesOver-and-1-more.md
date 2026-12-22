@@ -46,8 +46,8 @@ content_hash: bf4308703a2f
 - [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`linkSecondMoment_le_of_le_meetNorm`](24-linkSecondMoment_le_of_le_meetNorm.md#frag-257a9e08)
 - [`enorm_amplitudeSum_sq_le`](22-enorm_amplitudeSum_sq_le.md#frag-cd62482d)
+- [`linkSecondMoment_le_of_le_meetNorm`](24-linkSecondMoment_le_of_le_meetNorm.md#frag-257a9e08)
 - [`secondMoment_remainingTerms_le`](23-secondMoment_remainingTerms_le.md#frag-100adf61)
 <!-- /frag:links -->
 

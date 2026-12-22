@@ -47,7 +47,7 @@ content_hash: 3a77a32b9590
 ## 1 · `IsFinAdelePresentation` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6b80aeca7972 noted=6b80aeca7972 -->

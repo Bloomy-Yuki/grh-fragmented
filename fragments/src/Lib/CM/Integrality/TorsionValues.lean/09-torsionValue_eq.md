@@ -41,22 +41,22 @@ content_hash: 3490fd766a77
 
 **Used by:**
 - [`norm_torsionValue_sigma_sq_t`](../../FormalGroup/InseparableDegree.lean/15-norm_torsionValue_sigma_sq_t.md#frag-2041588f) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
-- [`torsionValue_theta_two_mul`](20-torsionValue_two_mul-and-1-more.md#frag-2cf4a20c)
-- [`torsionValue_pow`, `torsionValue_eq_mul_theta_pow`, `torsionValue_mul`](10-torsionValue_mul-and-3-more.md#frag-530ae1c6)
+- [`exists_rescale_sigma_sq_eq`](../../FormalGroup/InseparableDegree.lean/17-exists_rescale_sigma_sq_eq.md#frag-d7893eb6) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
 - [`torsionValue_theta_neg`](../IntegralSections.lean/12-torsionValue_theta_neg.md#frag-6353fdcf) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`squarePair_snd_eq_zero_iff`, `squarePair_fst_eq_zero_iff`](18-squarePair_fst_eq_zero_iff-and-2-more.md#frag-74e9d120)
 - [`add_t_notMem_of_norm_eq_one`](../IntegralSections.lean/20-add_t_notMem_of_norm_eq_one-and-2-more.md#frag-9ba94e33) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`torsionValue_mul`, `torsionValue_pow`, `torsionValue_eq_mul_theta_pow`](10-torsionValue_mul-and-3-more.md#frag-c523d984)
+- [`squarePair_fst_eq_zero_iff`, `squarePair_snd_eq_zero_iff`](18-squarePair_fst_eq_zero_iff-and-2-more.md#frag-fd185712)
+- [`norm_squarePair_add_of_mem`](19-norm_squarePair_add_of_mem.md#frag-ca6f1d15)
+- [`torsionValue_theta_two_mul`](20-torsionValue_two_mul-and-1-more.md#frag-2cf4a20c)
 - [`torsionValue_sigma_two_mul_sq`](21-torsionValue_sigma_two_mul_sq.md#frag-b2f2fcaa)
 - [`torsionValue_translatedYThetaCube_sq_add`](29-torsionValue_translatedYThetaCube_sq_add.md#frag-b9954dbf)
-- [`norm_squarePair_add_of_mem`](19-norm_squarePair_add_of_mem.md#frag-ca6f1d15)
-- [`exists_rescale_sigma_sq_eq`](../../FormalGroup/InseparableDegree.lean/17-exists_rescale_sigma_sq_eq.md#frag-d7893eb6) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
 <!-- /frag:links -->
 
 <a id="frag-a1b448d4"></a>
 ## 1 · `torsionValue_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b911c064511c noted=b911c064511c -->

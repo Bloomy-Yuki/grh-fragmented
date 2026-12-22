@@ -60,7 +60,7 @@ content_hash: d783aac94d5b
 ## 1 · `ellVal_stickelbergerChar_tameGenerator_sub_one_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=209bd773fe5b noted=209bd773fe5b -->

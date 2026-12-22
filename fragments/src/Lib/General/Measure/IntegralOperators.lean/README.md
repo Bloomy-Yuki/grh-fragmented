@@ -31,7 +31,7 @@
 | 19 | [`unitOrOne_val`](19-unitOrOne_val.md) | lemma | 470–471 | — | — | ⬜ | *not described yet* |
 | 20 | [`continuousAt_unitOrOne`](20-continuousAt_unitOrOne.md) | lemma | 474–485 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../../../Adelic/QuotientMeasure/Basic.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/QuotientMeasure/Basic.lean`](../../../Adelic/QuotientMeasure/Basic.lean/README.md)
 
-**Used by files:** [FloorMeasures.lean](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/README.md) · [PackingAndSobolev.lean](../../Analysis/PackingAndSobolev.lean/README.md) · [Basic.lean](../../../Weil/Fock/Basic.lean/README.md) · [SieveSystem.lean](../../../../New/Spanning/MainTerm/SieveSystem.lean/README.md) · [DefectCount.lean](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/README.md) · [`src/Lib/General/Analysis/PackingAndSobolev.lean`](../../Analysis/PackingAndSobolev.lean/README.md) · [`src/Lib/Weil/Fock/Basic.lean`](../../../Weil/Fock/Basic.lean/README.md) · [`src/New/Spanning/MainTerm/SieveSystem.lean`](../../../../New/Spanning/MainTerm/SieveSystem.lean/README.md) · [`src/New/UpperBound/ElementaryDivisors/DefectCount.lean`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/README.md)
 <!-- /frag:index -->

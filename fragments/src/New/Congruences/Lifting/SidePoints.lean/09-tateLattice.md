@@ -46,9 +46,9 @@ content_hash: 4c0058026c97
 - [`InClass.of_cyclotomic_pow`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/17-InClass.of_cyclotomic_pow-and-1-more.md#frag-cf88894f) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 
 **Used by:**
+- [`wittPairing_constantAt_and_extensionForm`](../SafeMoves.lean/02-wittPairing_constantAt_and_extensionForm.md#frag-dbeedbdc) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`z_smul_map_mem_smallPart`](../SafeMoves.lean/04-z_smul_map_mem_smallPart.md#frag-028f4ab5) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`SidePairing.isSafe_of_orders`](../SafeMoves.lean/05-SidePairing.isSafe_of_orders.md#frag-b2946a2f) · `src/New/Congruences/Lifting/SafeMoves.lean`
-- [`wittPairing_constantAt_and_extensionForm`](../SafeMoves.lean/02-wittPairing_constantAt_and_extensionForm.md#frag-dbeedbdc) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`map_wittPairing_extensionForm`](39-map_wittPairing_extensionForm.md#frag-ddbf7a3c)
 <!-- /frag:links -->
 
@@ -56,7 +56,7 @@ content_hash: 4c0058026c97
 ## 1 · `tateLattice` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5cca1a2b76ec noted=5cca1a2b76ec -->

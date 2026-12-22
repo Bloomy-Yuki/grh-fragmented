@@ -49,7 +49,7 @@
 | 37 | [`jump_le_of_fitsWindows`](37-jump_le_of_fitsWindows.md) | lemma | 851–862 | — | — | ⬜ | *not described yet* |
 | 38 | [`neg_le_jump_of_fitsWindows`](38-neg_le_jump_of_fitsWindows.md) | lemma | 865–882 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SidePoints.lean](../SidePoints.lean/README.md)
+**Uses files:** [`src/New/Congruences/Lifting/SidePoints.lean`](../SidePoints.lean/README.md)
 
-**Used by files:** [CutExponentBounds.lean](../CutExponentBounds.lean/README.md) · [DeepPoints.lean](../DeepPoints.lean/README.md)
+**Used by files:** [`src/New/Congruences/Lifting/CutExponentBounds.lean`](../CutExponentBounds.lean/README.md) · [`src/New/Congruences/Lifting/DeepPoints.lean`](../DeepPoints.lean/README.md)
 <!-- /frag:index -->

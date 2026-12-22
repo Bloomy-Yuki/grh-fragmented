@@ -54,7 +54,7 @@ content_hash: 16de25f35b2f
 ## 1 · `tensorAction_one_tmul_mul_toBmaxTensor` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9f6246c2ca77 noted=9f6246c2ca77 -->

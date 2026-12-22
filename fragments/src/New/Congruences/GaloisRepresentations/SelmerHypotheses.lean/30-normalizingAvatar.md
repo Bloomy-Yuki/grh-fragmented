@@ -46,25 +46,25 @@ content_hash: 7f7f8f36b2fb
 - [`charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
-- [`prod_X_sub_C_dvd_comp_of_hasHeckePolyAt`](../../FirstOrder/HeckeStrings.lean/13-prod_X_sub_C_dvd_comp_of_hasHeckePolyAt.md#frag-094a56b0) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
-- [`exists_isMainSummand_of_isRepOfType`](../RowsFromEigensystems.lean/13-exists_isMainSummand_of_isRepOfType.md#frag-214b0de6) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`eventually_exists_hasRootChain`](../../FirstOrder/HeckeStrings.lean/14-eventually_exists_hasRootChain.md#frag-2e171cf5) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
-- [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](../../FirstOrder/DenominatorBound.lean/17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-3118872d) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`eventually_trace_frob_eq_of_hasLiftHeckePolynomial`](../RowsFromEigensystems.lean/12-eventually_trace_frob_eq_of_hasLiftHeckePolynomial.md#frag-3a18f0fa) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`normalisedRep`](32-normalisedRep-and-1-more.md#frag-4ece56e6)
-- [`isRoot_hecke_chain`](../../FirstOrder/HeckeStrings.lean/12-isRoot_hecke_chain.md#frag-6cd131bf) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
-- [`exists_taylorWilesPlaces_hasRootChain`](../../FirstOrder/DenominatorBound.lean/11-exists_taylorWilesPlaces_hasRootChain.md#frag-8759a1a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`normalizingAvatar_eq_of_isFrob`](../../FirstOrder/HeckeStrings.lean/11-normalizingAvatar_eq_of_isFrob.md#frag-a6e9034b) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 - [`exists_eventually_hasRootChain_mostFrobeniiAt`](../../FirstOrder/DenominatorBound.lean/10-exists_eventually_hasRootChain_mostFrobeniiAt.md#frag-cba65b95) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_taylorWilesPlaces_hasRootChain`](../../FirstOrder/DenominatorBound.lean/11-exists_taylorWilesPlaces_hasRootChain.md#frag-8759a1a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](../../FirstOrder/DenominatorBound.lean/17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-3118872d) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`normalizingAvatar_eq_of_isFrob`](../../FirstOrder/HeckeStrings.lean/11-normalizingAvatar_eq_of_isFrob.md#frag-a6e9034b) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
+- [`isRoot_hecke_chain`](../../FirstOrder/HeckeStrings.lean/12-isRoot_hecke_chain.md#frag-6cd131bf) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
+- [`prod_X_sub_C_dvd_comp_of_hasHeckePolyAt`](../../FirstOrder/HeckeStrings.lean/13-prod_X_sub_C_dvd_comp_of_hasHeckePolyAt.md#frag-094a56b0) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
+- [`eventually_exists_hasRootChain`](../../FirstOrder/HeckeStrings.lean/14-eventually_exists_hasRootChain.md#frag-e27313f9) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 - [`isRepOfType_normalisedRep`](../BaseLevelOfLabel.lean/10-isRepOfType_normalisedRep.md#frag-d204b6d7) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`eventually_trace_frob_eq_of_hasLiftHeckePolynomial`](../RowsFromEigensystems.lean/12-eventually_trace_frob_eq_of_hasLiftHeckePolynomial.md#frag-3a18f0fa) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`exists_isMainSummand_of_isRepOfType`](../RowsFromEigensystems.lean/13-exists_isMainSummand_of_isRepOfType.md#frag-214b0de6) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`normalizingAvatar_eq_of_isFrob_inv`](31-normalizingAvatar_eq_of_isFrob_inv.md#frag-e8a913e2)
+- [`normalisedRep`](32-normalisedRep-and-1-more.md#frag-4ece56e6)
 <!-- /frag:links -->
 
 <a id="frag-64b00f7f"></a>
 ## 1 · `normalizingAvatar` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=15b4799e40cb noted=15b4799e40cb -->

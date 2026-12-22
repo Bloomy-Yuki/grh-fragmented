@@ -41,9 +41,9 @@ content_hash: 84bf38445ec2
 - [`exact_of_shortComplex_exact`](10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-ee26d204)
 
 **Used by:**
-- [`Comparison.IsBijective.of_mod`](../../../PadicComparison/Completion.lean/14-Comparison.IsBijective.of_mod.md#frag-2eee497b) · `src/Lib/PadicComparison/Completion.lean`
-- [`New.Variety.H.sigma_bijective`](26-New.Variety.H.sigma_bijective.md#frag-65fea554)
 - [`Comparison.pull_hom_covariant`](23-Comparison.pull_hom_covariant.md#frag-7a22303b)
+- [`New.Variety.H.sigma_bijective`](26-New.Variety.H.sigma_bijective.md#frag-65fea554)
+- [`Comparison.IsBijective.of_mod`](../../../PadicComparison/Completion.lean/14-Comparison.IsBijective.of_mod.md#frag-2eee497b) · `src/Lib/PadicComparison/Completion.lean`
 - [`eq_of_tensorPush_eq`](../../../PadicComparison/Descent/AlmostDescent.lean/14-eq_of_tensorPush_eq.md#frag-c6fd2fa8) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 84bf38445ec2
 ## 1 · `covariant` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cdcd08bdb683 noted=cdcd08bdb683 -->

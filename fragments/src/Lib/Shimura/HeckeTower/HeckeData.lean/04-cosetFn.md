@@ -38,28 +38,28 @@ content_hash: 554f66a8dcb7
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.Variety.Model.isNullHecke_mul_of_kills_weight`](../../Eigenspace.lean/08-New.Variety.Model.isNullHecke_mul_of_kills_weight.md#frag-5769f996) · `src/Lib/Shimura/Eigenspace.lean`
 - [`IsOperatorOf`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/13-Variety.leftTranslation-and-1-more.md#frag-57c1b99b) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`IsOperatorOf.heckeFun_mul`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/15-IsOperatorOf.heckeFun_mul.md#frag-824df982) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`exists_isHeckeFunctionRelation`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/22-exists_isHeckeFunctionRelation.md#frag-958cca0b) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`New.Space.isSampleTotal_twisted_trace`](../../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/08-New.Space.isSampleTotal_twisted_trace.md#frag-ecc2f5de) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`New.Variety.Model.isNullHecke_mul_of_kills_weight`](../../Eigenspace.lean/08-New.Variety.Model.isNullHecke_mul_of_kills_weight.md#frag-5769f996) · `src/Lib/Shimura/Eigenspace.lean`
+- [`New.Variety.Model.exists_galois_rep`](../../Eigenspace.lean/12-New.Variety.Model.exists_galois_rep.md#frag-e984c15f) · `src/Lib/Shimura/Eigenspace.lean`
+- [`Model.cosetSum`](06-Model.cosetSum.md#frag-c8669425)
 - [`spanOn.exists_mem_of_cosetFn_ne_zero`](08-spanOn.exists_mem_of_cosetFn_ne_zero.md#frag-632a3a6a)
+- [`heckeCosetFn`](26-heckeCosetFn-and-2-more.md#frag-da297562)
+- [`Model.eventually_cosetSum_mul_prod_of_legPullback_comp`](../Model.lean/28-Model.eventually_cosetSum_mul_prod_of_legPullback_comp.md#frag-8da22098) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`Model.exists_isHeckeAction`](../Model.lean/29-Model.exists_isHeckeAction.md#frag-8b22be5f) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`New.trace_mul_comp_proj_comp_eq_finsum_cosetFn`](../../TraceFormula/DefiniteTrace.lean/03-New.trace_mul_comp_proj_comp_eq_finsum_cosetFn.md#frag-a2d9d20b) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
+- [`New.trace_eq_weighted_sum`](../../TraceFormula/DefiniteTrace.lean/04-New.trace_eq_weighted_sum.md#frag-f888f056) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
 - [`finite_definiteForms_and_trace_eq_finsum_definiteClass`](../../TraceFormula/DefiniteTrace.lean/24-finite_definiteForms_and_trace_eq_finsum_definiteClass.md#frag-6862dffd) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
 - [`heckeAlgebra.heckeCosetFn_conj`](../../Transfer/MarkedPairs.lean/09-heckeAlgebra.heckeCosetFn_conj.md#frag-7846fa9f) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
-- [`IsOperatorOf.heckeFun_mul`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/15-IsOperatorOf.heckeFun_mul.md#frag-824df982) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
-- [`Model.exists_isHeckeAction`](../Model.lean/29-Model.exists_isHeckeAction.md#frag-8b22be5f) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`Model.eventually_cosetSum_mul_prod_of_legPullback_comp`](../Model.lean/28-Model.eventually_cosetSum_mul_prod_of_legPullback_comp.md#frag-8da22098) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`exists_isHeckeFunctionRelation`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/22-exists_isHeckeFunctionRelation.md#frag-958cca0b) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
-- [`New.trace_mul_comp_proj_comp_eq_finsum_cosetFn`](../../TraceFormula/DefiniteTrace.lean/03-New.trace_mul_comp_proj_comp_eq_finsum_cosetFn.md#frag-a2d9d20b) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
-- [`Model.cosetSum`](06-Model.cosetSum.md#frag-c8669425)
-- [`heckeCosetFn`](26-heckeCosetFn-and-2-more.md#frag-da297562)
-- [`New.Variety.Model.exists_galois_rep`](../../Eigenspace.lean/12-New.Variety.Model.exists_galois_rep.md#frag-e984c15f) · `src/Lib/Shimura/Eigenspace.lean`
-- [`New.Space.isSampleTotal_twisted_trace`](../../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/08-New.Space.isSampleTotal_twisted_trace.md#frag-ecc2f5de) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`New.trace_eq_weighted_sum`](../../TraceFormula/DefiniteTrace.lean/04-New.trace_eq_weighted_sum.md#frag-f888f056) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
 <!-- /frag:links -->
 
 <a id="frag-e8c5cfe4"></a>
 ## 1 · `cosetFn` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4d9a958c29a3 noted=4d9a958c29a3 -->

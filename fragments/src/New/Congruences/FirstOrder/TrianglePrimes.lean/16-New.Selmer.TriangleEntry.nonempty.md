@@ -53,7 +53,7 @@ content_hash: 1f723535c3ee
 ## 1 · `New.Selmer.TriangleEntry.nonempty` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e62d27dc2b98 noted=e62d27dc2b98 -->

@@ -38,15 +38,14 @@ content_hash: 880f1eef3f6c
 **Depends on:**
 - [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`Hom`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`](../SelmerLevels.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-8c25ecc6"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c8886cb99723 noted=c8886cb99723 -->
@@ -57,10 +56,7 @@ import Lib.ClassField.GreenbergWiles.SelmerLevels
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-e9afc74f"></a>

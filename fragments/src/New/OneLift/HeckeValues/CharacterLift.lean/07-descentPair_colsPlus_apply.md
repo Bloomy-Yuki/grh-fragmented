@@ -48,7 +48,7 @@ content_hash: f0af18751d73
 ## 1 · `descentPair_colsPlus_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5773fab156f0 noted=5773fab156f0 -->

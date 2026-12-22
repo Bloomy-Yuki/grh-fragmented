@@ -40,8 +40,8 @@ content_hash: cc37826ecda2
 - [`alternatingMap_eq_sum_minors`](16-alternatingMap_eq_sum_minors.md#frag-95ff39b1)
 
 **Used by:**
-- [`sum_norm_det_fromCols_sq_le`](21-sum_norm_det_fromCols_sq_le.md#frag-75a249ae)
 - [`det_mul_eq_sum_increasing`](../../../GLn/SchurModule/TensorModel.lean/03-det_mul_eq_sum_increasing.md#frag-a531496f) · `src/Lib/GLn/SchurModule/TensorModel.lean`
+- [`sum_norm_det_fromCols_sq_le`](21-sum_norm_det_fromCols_sq_le.md#frag-75a249ae)
 <!-- /frag:links -->
 
 <a id="frag-a157fdf7"></a>

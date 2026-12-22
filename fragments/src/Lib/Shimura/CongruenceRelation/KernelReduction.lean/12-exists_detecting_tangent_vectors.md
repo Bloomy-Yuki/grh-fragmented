@@ -50,7 +50,7 @@ content_hash: 863da53ee378
 ## 1 · `exists_detecting_tangent_vectors` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cf8e2f80bc41 noted=cf8e2f80bc41 -->

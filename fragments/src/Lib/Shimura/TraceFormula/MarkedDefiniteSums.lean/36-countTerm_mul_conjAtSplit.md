@@ -56,7 +56,7 @@ content_hash: b9fd7be40808
 ## 1 · `countTerm_mul_conjAtSplit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fb87cb798195 noted=fb87cb798195 -->

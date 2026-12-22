@@ -54,7 +54,7 @@ content_hash: 5ec76224bdb0
 ## 1 · `det_firstEntry_reduceGL_eq_one_of_mem_proIwahori` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f40fbba40738 noted=f40fbba40738 -->

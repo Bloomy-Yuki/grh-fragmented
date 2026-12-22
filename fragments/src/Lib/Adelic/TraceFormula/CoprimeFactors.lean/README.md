@@ -59,7 +59,7 @@
 | 47 | [`integral_indicator_iwasawaSet_eq_zero`](47-integral_indicator_iwasawaSet_eq_zero.md) | lemma | 788–823 | — | — | ⬜ | *not described yet* |
 | 48 | [`eq_zero_of_coprime_factors`](48-eq_zero_of_coprime_factors.md) | theorem | 826–886 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FibreIntegral.lean](../FibreIntegral.lean/README.md) · [Eigenvalues.lean](../../../General/LinearAlgebra/Eigenvalues.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/TraceFormula/FibreIntegral.lean`](../FibreIntegral.lean/README.md) · [`src/Lib/General/LinearAlgebra/Eigenvalues.lean`](../../../General/LinearAlgebra/Eigenvalues.lean/README.md)
 
-**Used by files:** [ReduciblePolynomials.lean](../ReduciblePolynomials.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`](../ReduciblePolynomials.lean/README.md)
 <!-- /frag:index -->

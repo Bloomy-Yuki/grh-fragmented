@@ -43,15 +43,15 @@ content_hash: 5b80159230e9
 - [`preEnvelope`](11-preEnvelope.md#frag-64f4501b)
 
 **Used by:**
-- [`HasFlatBaseChange.pdReduction_reprBy`](../ComparisonMap.lean/26-HasFlatBaseChange.pdReduction_reprBy.md#frag-6b108506) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`pdQuotientMk_lineEnvelope_var_ofAdd_one`](../ComparisonMap.lean/17-pdQuotientMk_lineEnvelope_var_ofAdd_one.md#frag-912bcb22) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`HasFlatBaseChange.pdReduction_reprBy`](../ComparisonMap.lean/26-HasFlatBaseChange.pdReduction_reprBy.md#frag-6b108506) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-c2c74292"></a>
 ## 1 · `Envelope.algebraMap_mem_pdIdeal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=81057f190282 noted=81057f190282 -->

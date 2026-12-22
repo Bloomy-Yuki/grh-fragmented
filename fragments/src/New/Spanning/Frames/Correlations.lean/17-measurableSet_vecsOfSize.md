@@ -39,13 +39,13 @@ content_hash: ddd3682075dd
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`floorMassLe_of_chart`](../QuadricPlancherel.lean/02-floorMassLe_of_chart.md#frag-14746e1e) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [`lintegral_depth_pow_section_le`](../Depth.lean/15-lintegral_depth_pow_section_le.md#frag-77cc934a) · `src/New/Spanning/Frames/Depth.lean`
-- [`correlation_plancherel`](../QuadricPlancherel.lean/07-correlation_plancherel.md#frag-7aa16dbc) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
+- [`Gauge.formIntegrandL1Norm_sq_le_of_char`](../Gains.lean/14-Gauge.formIntegrandL1Norm_sq_le_of_char.md#frag-aedfc2d4) · `src/New/Spanning/Frames/Gains.lean`
+- [`floorMassLe_of_chart`](../QuadricPlancherel.lean/02-floorMassLe_of_chart.md#frag-14746e1e) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [`fourierSqNormLe_floorQuadricMeasure`](../QuadricPlancherel.lean/05-fourierSqNormLe_floorQuadricMeasure.md#frag-928b2325) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
+- [`correlation_plancherel`](../QuadricPlancherel.lean/07-correlation_plancherel.md#frag-7aa16dbc) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [`setLIntegral_map_floorBasis_le`](../QuadricVolumes.lean/06-setLIntegral_map_floorBasis_le.md#frag-9ebeaaec) · `src/New/Spanning/Frames/QuadricVolumes.lean`
 - [`lintegral_heisenbergMeasure_le`](../QuadricVolumes.lean/10-lintegral_heisenbergMeasure_le.md#frag-a223a303) · `src/New/Spanning/Frames/QuadricVolumes.lean`
-- [`Gauge.formIntegrandL1Norm_sq_le_of_char`](../Gains.lean/14-Gauge.formIntegrandL1Norm_sq_le_of_char.md#frag-aedfc2d4) · `src/New/Spanning/Frames/Gains.lean`
 - [`Gauge.setLIntegral_sectionMeasure_le`](../QuadricVolumes.lean/23-Gauge.setLIntegral_sectionMeasure_le.md#frag-afb35939) · `src/New/Spanning/Frames/QuadricVolumes.lean`
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: ddd3682075dd
 ## 1 · `measurableSet_vecsOfSize` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1374886038ef noted=1374886038ef -->

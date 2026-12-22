@@ -24,7 +24,7 @@
 | 12 | [`dense_of_mostFrobenii`](12-dense_of_mostFrobenii.md) | lemma | 315–336 | — | — | ⬜ | *not described yet* |
 | 13 | [`instance {g : Gal(Ω/E)} : NeBot (mostFrobeniiAt E g)`](13-instance-g-Gal-E-NeBot-mostFrobeniiAt-E-g.md) | instance | 339–348 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Chebotarev.lean](../../../ClassField/Global/Chebotarev.lean/README.md) · [SplitHecke.lean](../../../Weil/Unramified/SplitHecke.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Global/Chebotarev.lean`](../../../ClassField/Global/Chebotarev.lean/README.md) · [`src/Lib/Weil/Unramified/SplitHecke.lean`](../../../Weil/Unramified/SplitHecke.lean/README.md)
 
-**Used by files:** [SmoothAlgebraicForms.lean](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/README.md) · [CrystallineDuality.lean](../../../ClassField/LocalDuality/CrystallineDuality.lean/README.md) · [KillingPolynomials.lean](../../KillingPolynomials.lean/README.md) · [LocalConditions.lean](../LocalConditions.lean/README.md) · [SphericalChainLemma.lean](../../../LocalGL/SphericalChainLemma.lean/README.md) · [KummerMaps.lean](../../../../New/Congruences/FirstOrder/KummerMaps.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/README.md) · [`src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`](../../../ClassField/LocalDuality/CrystallineDuality.lean/README.md) · [`src/Lib/GaloisRep/KillingPolynomials.lean`](../../KillingPolynomials.lean/README.md) · [`src/Lib/GaloisRep/Main/LocalConditions.lean`](../LocalConditions.lean/README.md) · [`src/Lib/LocalGL/SphericalChainLemma.lean`](../../../LocalGL/SphericalChainLemma.lean/README.md) · [`src/New/Congruences/FirstOrder/KummerMaps.lean`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/README.md)
 <!-- /frag:index -->

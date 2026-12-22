@@ -47,23 +47,23 @@ content_hash: c62401feeefa
 - [`HasHeckePolyAt`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-83ab1a2d) · `src/Lib/GaloisRep/Main/Defs.lean`
 
 **Used by:**
+- [`exists_baseChange_isIwahoriEigen`](../IwahoriEigenforms.lean/23-exists_baseChange_isIwahoriEigen.md#frag-faee79d1) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`isWeakBaseChange_of_forall_heckeSplit_eq_smul`](20-isWeakBaseChange_of_forall_heckeSplit_eq_smul.md#frag-1fe9281d)
-- [`IsWeakBaseChange.descendsAt`](../../Main/OddRank.lean/10-IsWeakBaseChange.descendsAt.md#frag-3c4acab1) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`IsWeakBaseChange.hasHeckePolyAt_of_decompGroup_le`](../../Main/OddRank.lean/07-IsWeakBaseChange.hasHeckePolyAt_of_decompGroup_le.md#frag-44dad832) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`exists_isWeakBaseChange_of_matching`](28-exists_isWeakBaseChange_of_matching.md#frag-74c118c6)
+- [`exists_baseChange_hasLabel`](../ShintaniLift.lean/09-exists_baseChange_hasLabel.md#frag-c79b322c) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`IsWeakBaseChange.hasHeckePolyAt_of_decompGroup_le`](../../Main/OddRank.lean/07-IsWeakBaseChange.hasHeckePolyAt_of_decompGroup_le.md#frag-44dad832) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`IsWeakBaseChange.attached_comp_stepKerInclusion`](../../Main/OddRank.lean/09-IsWeakBaseChange.attached_comp_stepKerInclusion.md#frag-f9f04315) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`IsWeakBaseChange.descendsAt`](../../Main/OddRank.lean/10-IsWeakBaseChange.descendsAt.md#frag-3c4acab1) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`IsWeakBaseChange.isCompatibleAt_of_attached`](../../Main/OddRank.lean/11-IsWeakBaseChange.isCompatibleAt_of_attached.md#frag-d71eb481) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`New.GaloisRep.exists_weak_baseChange`](../../Main/OddRank.lean/12-New.GaloisRep.exists_weak_baseChange.md#frag-98933299) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`New.GaloisRep.sphericalCompat_of_odd`](../../Main/OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-b1e52741) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`exists_baseChange_hasLabel`](../ShintaniLift.lean/09-exists_baseChange_hasLabel.md#frag-c79b322c) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
-- [`IsWeakBaseChange.isCompatibleAt_of_attached`](../../Main/OddRank.lean/11-IsWeakBaseChange.isCompatibleAt_of_attached.md#frag-d71eb481) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`IsWeakBaseChange.attached_comp_stepKerInclusion`](../../Main/OddRank.lean/09-IsWeakBaseChange.attached_comp_stepKerInclusion.md#frag-f9f04315) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`exists_baseChange_isIwahoriEigen`](../IwahoriEigenforms.lean/23-exists_baseChange_isIwahoriEigen.md#frag-faee79d1) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 <!-- /frag:links -->
 
 <a id="frag-e273af60"></a>
 ## 1 · `IsWeakBaseChange` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9f751ee5bb94 noted=9f751ee5bb94 -->

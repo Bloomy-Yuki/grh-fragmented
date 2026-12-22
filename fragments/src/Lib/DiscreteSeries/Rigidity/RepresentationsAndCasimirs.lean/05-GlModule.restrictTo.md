@@ -46,7 +46,7 @@ content_hash: b1b906d370c2
 ## 1 · `GlModule.restrictTo` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7b39c43b73ba noted=7b39c43b73ba -->

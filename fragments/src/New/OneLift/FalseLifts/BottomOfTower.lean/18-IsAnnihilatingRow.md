@@ -40,17 +40,17 @@ content_hash: f418e7155c25
 
 **Used by:**
 - [`exists_isAnnihilatingRow_of_max`](19-exists_isAnnihilatingRow_of_max.md#frag-18b626e0)
-- [`exists_leftMul_eq_and_blockAction_eq`](79-exists_leftMul_eq_and_blockAction_eq.md#frag-40f13c30)
+- [`exists_isAnnihilatingRow_of_det_eq_zero`](20-exists_isAnnihilatingRow_of_det_eq_zero.md#frag-e708b1d3)
 - [`exists_isAnnihilatingRow_of_one_le`](21-exists_isAnnihilatingRow_of_one_le.md#frag-5daed329)
 - [`exists_isAnnihilatingRow_of_not_hasIntegralBlockRatio`](22-exists_isAnnihilatingRow_of_not_hasIntegralBlockRatio.md#frag-b547afe1)
-- [`exists_isAnnihilatingRow_of_det_eq_zero`](20-exists_isAnnihilatingRow_of_det_eq_zero.md#frag-e708b1d3)
+- [`exists_leftMul_eq_and_blockAction_eq`](79-exists_leftMul_eq_and_blockAction_eq.md#frag-40f13c30)
 <!-- /frag:links -->
 
 <a id="frag-5791b359"></a>
 ## 1 · `IsAnnihilatingRow` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1024cad35359 noted=1024cad35359 -->

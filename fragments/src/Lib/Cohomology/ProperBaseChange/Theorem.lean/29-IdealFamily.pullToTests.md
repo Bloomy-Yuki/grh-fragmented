@@ -50,7 +50,7 @@ content_hash: 734c9c90ba7b
 ## 1 · `IdealFamily.pullToTests` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fb3826b27e2b noted=fb3826b27e2b -->

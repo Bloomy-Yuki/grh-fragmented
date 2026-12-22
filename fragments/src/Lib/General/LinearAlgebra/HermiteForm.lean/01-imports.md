@@ -35,16 +35,15 @@ content_hash: "2216e4037993"
 <!-- frag:links -->
 **Source:** [`src/Lib/General/LinearAlgebra/HermiteForm.lean` L2–51](../../../../../../src/Lib/General/LinearAlgebra/HermiteForm.lean#L2-L51) · **File overview:** [HermiteForm.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Witt/WittTheorem.lean`](../../../Adelic/Witt/WittTheorem.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-a9cb8684"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6023c854b44f noted=6023c854b44f -->
@@ -55,10 +54,7 @@ import Lib.Adelic.Witt.WittTheorem
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-1c847c17"></a>

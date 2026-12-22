@@ -50,15 +50,15 @@ content_hash: f156b2be4da7
 - [`projOn_vacElem`](../../../Weil/Construction/VacuumProjections.lean/26-projOn_vacElem-and-2-more.md#frag-a602871a) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
-- [`pairTheta_source_zero`](15-pairTheta_source_zero.md#frag-3ae4e2a7)
 - [`pairTheta_target_zero`](14-pairTheta_target_zero.md#frag-e4fec647)
+- [`pairTheta_source_zero`](15-pairTheta_source_zero.md#frag-3ae4e2a7)
 <!-- /frag:links -->
 
 <a id="frag-0a7ed2e9"></a>
 ## 1 · `schrodingerOp_vacElem_of_isEmpty` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=87580d2ce29d noted=87580d2ce29d -->

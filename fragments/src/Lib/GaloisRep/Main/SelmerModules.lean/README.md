@@ -29,7 +29,7 @@
 | 17 | [`exists_isPlaceOver_prime`](17-exists_isPlaceOver_prime.md) | lemma | 306–322 | — | — | ⬜ | *not described yet* |
 | 18 | [`decompGroup_le_cycloGalGroup`](18-decompGroup_le_cycloGalGroup.md) | lemma | 325–347 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LocalFactors.lean](../../../Adelic/Adeles/LocalFactors.lean/README.md) · [AlbertBrauerHasseNoether.lean](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/README.md) · [Voronoi.lean](../../../Cyclotomic/Voronoi.lean/README.md) · [FittingIdealsAndLengths.lean](../../../General/Algebra/FittingIdealsAndLengths.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Adeles/LocalFactors.lean`](../../../Adelic/Adeles/LocalFactors.lean/README.md) · [`src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/README.md) · [`src/Lib/Cyclotomic/Voronoi.lean`](../../../Cyclotomic/Voronoi.lean/README.md) · [`src/Lib/General/Algebra/FittingIdealsAndLengths.lean`](../../../General/Algebra/FittingIdealsAndLengths.lean/README.md)
 
-**Used by files:** [CMSplittingCharacters.lean](../../../ClassField/Global/CMSplittingCharacters.lean/README.md) · [Stickelberger.lean](../../../Cyclotomic/Stickelberger.lean/README.md) · [DivisibleSelmerModules.lean](../DivisibleSelmerModules.lean/README.md) · [PadicLimitsValuation.lean](../../../General/NumberTheory/PadicLimitsValuation.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/Global/CMSplittingCharacters.lean`](../../../ClassField/Global/CMSplittingCharacters.lean/README.md) · [`src/Lib/Cyclotomic/Stickelberger.lean`](../../../Cyclotomic/Stickelberger.lean/README.md) · [`src/Lib/GaloisRep/Main/DivisibleSelmerModules.lean`](../DivisibleSelmerModules.lean/README.md) · [`src/Lib/General/NumberTheory/PadicLimitsValuation.lean`](../../../General/NumberTheory/PadicLimitsValuation.lean/README.md)
 <!-- /frag:index -->

@@ -48,15 +48,15 @@ content_hash: 6305905d634d
 
 **Used by:**
 - [`coe_signBlocksHom`, `continuous_signBlocksHom`](32-coe_signBlocksHom-and-1-more.md#frag-0a24dc91)
-- [`integral_haarK_eq_integral_signBlocksHom`, `measurePreserving_signBlocksHom`](34-measurePreserving_signBlocksHom-and-1-more.md#frag-22e6f180)
 - [`signBlocksHom_surjective`](33-signBlocksHom_surjective.md#frag-e94740c9)
+- [`measurePreserving_signBlocksHom`, `integral_haarK_eq_integral_signBlocksHom`](34-measurePreserving_signBlocksHom-and-1-more.md#frag-e5193453)
 <!-- /frag:links -->
 
 <a id="frag-72b05e5d"></a>
 ## 1 · `signBlocksHom` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc0f826db83f noted=bc0f826db83f -->

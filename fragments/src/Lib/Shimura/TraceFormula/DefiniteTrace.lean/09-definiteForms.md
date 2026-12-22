@@ -43,23 +43,23 @@ content_hash: a81c813fce63
 - [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 
 **Used by:**
-- [`finite_definiteForms_and_trace_eq_finsum_definiteClass`](24-finite_definiteForms_and_trace_eq_finsum_definiteClass.md#frag-0ef0c25e)
-- [`New.Variety.IsTestEigenform`](../../Transfer/WeightOccurs.lean/08-New.Variety.IsTestEigenform.md#frag-16826602) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
-- [`New.GaloisRep.asAlgebraHom_heckeSum_eq_smul`](../../../GaloisRep/Main/SeedRepresentation.lean/20-New.GaloisRep.asAlgebraHom_heckeSum_eq_smul.md#frag-4c44910f) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`trace_definiteForms_eq_finsum_countTerm`](26-trace_definiteForms_eq_finsum_countTerm.md#frag-61fbd089)
-- [`definiteForms.rep`](10-definiteForms.rep.md#frag-744bb9b0)
-- [`New.GaloisRep.exists_central_eigenform`](../../../GaloisRep/Main/SeedRepresentation.lean/05-New.GaloisRep.exists_central_eigenform.md#frag-7cc0c743) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`New.Variety.occursInWeight_of_isTestEigenform`](../../Transfer/WeightOccurs.lean/09-New.Variety.occursInWeight_of_isTestEigenform.md#frag-8df3c4d6) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
-- [`trace_definiteForms_eq_finsum_definiteClass`, `finite_definiteForms`](25-finite_definiteForms-and-1-more.md#frag-9b28983d)
+- [`New.GaloisRep.exists_central_eigenform`](../../../GaloisRep/Main/SeedRepresentation.lean/05-New.GaloisRep.exists_central_eigenform.md#frag-c543baba) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifiedAt`](../../../GaloisRep/Main/SeedRepresentation.lean/10-New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifi.md#frag-cbd7577e) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.asAlgebraHom_heckeSum_eq_smul`](../../../GaloisRep/Main/SeedRepresentation.lean/20-New.GaloisRep.asAlgebraHom_heckeSum_eq_smul.md#frag-4c44910f) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`definiteForms.rep`](10-definiteForms.rep.md#frag-744bb9b0)
+- [`finite_definiteForms_and_trace_eq_finsum_definiteClass`](24-finite_definiteForms_and_trace_eq_finsum_definiteClass.md#frag-0ef0c25e)
+- [`finite_definiteForms`, `trace_definiteForms_eq_finsum_definiteClass`](25-finite_definiteForms-and-1-more.md#frag-a588c93a)
+- [`trace_definiteForms_eq_finsum_countTerm`](26-trace_definiteForms_eq_finsum_countTerm.md#frag-61fbd089)
 - [`New.Variety.trace_definiteForms_rep_eq_zero_of_isNullHecke`](../../Transfer/WeightOccurs.lean/07-New.Variety.trace_definiteForms_rep_eq_zero_of_isNullHecke.md#frag-cf53a7eb) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`New.Variety.IsTestEigenform`](../../Transfer/WeightOccurs.lean/08-New.Variety.IsTestEigenform.md#frag-16826602) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`New.Variety.occursInWeight_of_isTestEigenform`](../../Transfer/WeightOccurs.lean/09-New.Variety.occursInWeight_of_isTestEigenform.md#frag-8df3c4d6) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 <!-- /frag:links -->
 
 <a id="frag-9ee04725"></a>
 ## 1 · `definiteForms` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a39287e66c10 noted=a39287e66c10 -->

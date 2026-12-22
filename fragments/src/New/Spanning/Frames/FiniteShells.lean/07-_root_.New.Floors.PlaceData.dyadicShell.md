@@ -42,15 +42,15 @@ content_hash: 046be7a299b5
 - [`_root_.New.Floors.PlaceData.idealShell`](02-_root_.New.Floors.PlaceData.idealShell.md#frag-e0bfd8f0)
 
 **Used by:**
+- [`isShell_dyadicShell`](09-isShell_dyadicShell.md#frag-db5c1fa5)
 - [`lintegral_shells_le`](10-lintegral_shells_le.md#frag-7fb7aa2d)
-- [`isShell_dyadicShell`](09-isShell_dyadicShell.md#frag-ce4d5c03)
 <!-- /frag:links -->
 
 <a id="frag-742d5f3a"></a>
 ## 1 · `_root_.New.Floors.PlaceData.dyadicShell` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=23cbf0e6eade noted=23cbf0e6eade -->

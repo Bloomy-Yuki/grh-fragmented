@@ -47,7 +47,7 @@ content_hash: 08cadcc2750d
 ## 1 · `freeLevelEquiv_symm_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=73c161278dbb noted=73c161278dbb -->

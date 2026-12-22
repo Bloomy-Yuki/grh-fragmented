@@ -43,11 +43,11 @@ content_hash: 1d4408df2583
 
 **Used by:**
 - [`partnerMinTerm_nonneg`, `partnerMinTerm_le_div`, `partnerMinSum_nonneg`](17-partnerMinTerm_nonneg-and-2-more.md#frag-0e3dae03)
-- [`tsum_partnerMinTerm_add_le`](22-tsum_partnerMinTerm_add_le.md#frag-187a47ca)
-- [`summable_partnerMinTerm`](21-summable_partnerMinTerm.md#frag-287bb2a1)
-- [`partnerMinTerm_le_of_not_isNearPair`](23-partnerMinTerm_le_of_not_isNearPair.md#frag-471a33aa)
-- [`partnerMinTerm_add_le`](20-partnerMinTerm_add_le.md#frag-6f58be9a)
 - [`mul_sum_weight_sub_localPrimeSumTotal`](18-mul_sum_weight_sub_localPrimeSumTotal.md#frag-910c07b4)
+- [`partnerMinTerm_add_le`](20-partnerMinTerm_add_le.md#frag-6f58be9a)
+- [`summable_partnerMinTerm`](21-summable_partnerMinTerm.md#frag-287bb2a1)
+- [`tsum_partnerMinTerm_add_le`](22-tsum_partnerMinTerm_add_le.md#frag-187a47ca)
+- [`partnerMinTerm_le_of_not_isNearPair`](23-partnerMinTerm_le_of_not_isNearPair.md#frag-53c9fa31)
 - [`partnerMinSum_le`](24-partnerMinSum_le.md#frag-d3d5f7eb)
 - [`gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add`](../Cases.lean/21-gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add.md#frag-7ffcdbed) · `src/New/Derivatives/Sharpness/Cases.lean`
 <!-- /frag:links -->

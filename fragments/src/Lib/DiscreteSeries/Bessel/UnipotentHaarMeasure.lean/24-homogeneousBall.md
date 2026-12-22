@@ -41,15 +41,15 @@ content_hash: 24224b5f00a0
 - [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`mem_homogeneousBall_of_mul_mem_smul`](33-mem_homogeneousBall_of_mul_mem_smul.md#frag-0df43a22)
-- [`isCompact_homogeneousBall`](31-isCompact_homogeneousBall.md#frag-2a2c9df2)
-- [`besselHaar₀_homogeneousBall`](27-besselHaar0_homogeneousBall.md#frag-35cfa94f)
-- [`besselHaar₀_homogeneousBall_add_le`](32-besselHaar0_homogeneousBall_add_le.md#frag-7a2f19d3)
 - [`isClosed_homogeneousBall`](25-isClosed_homogeneousBall.md#frag-8d62ed28)
-- [`besselHaar₀_homogeneousBall_ne_zero`](28-besselHaar0_homogeneousBall_ne_zero.md#frag-c7f4848a)
 - [`mul_mem_homogeneousBall`](26-mul_mem_homogeneousBall.md#frag-c9b48713)
+- [`besselHaar₀_homogeneousBall`](27-besselHaar0_homogeneousBall.md#frag-d7819b8b)
+- [`besselHaar₀_homogeneousBall_ne_zero`](28-besselHaar0_homogeneousBall_ne_zero.md#frag-c7f4848a)
 - [`mem_homogeneousBall_of_norm_le`](29-mem_homogeneousBall_of_norm_le.md#frag-d5a38c9c)
 - [`norm_le_of_mem_homogeneousBall`](30-norm_le_of_mem_homogeneousBall.md#frag-e5cae7e0)
+- [`isCompact_homogeneousBall`](31-isCompact_homogeneousBall.md#frag-2a2c9df2)
+- [`besselHaar₀_homogeneousBall_add_le`](32-besselHaar0_homogeneousBall_add_le.md#frag-7a2f19d3)
+- [`mem_homogeneousBall_of_mul_mem_smul`](33-mem_homogeneousBall_of_mul_mem_smul.md#frag-0df43a22)
 - [`exists_tube`](36-exists_tube.md#frag-f5ce0f9f)
 <!-- /frag:links -->
 
@@ -57,7 +57,7 @@ content_hash: 24224b5f00a0
 ## 1 · `homogeneousBall` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cfe1a1bc219f noted=cfe1a1bc219f -->

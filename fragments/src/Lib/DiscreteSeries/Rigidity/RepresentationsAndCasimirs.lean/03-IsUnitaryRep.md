@@ -41,24 +41,24 @@ content_hash: e2cacd4092bb
 - [`GlModule`](02-GlModule.md#frag-00f53042)
 
 **Used by:**
-- [`exists_isUnitaryCasimirGe_generatedModule`](../KernelFixes.lean/16-exists_isUnitaryCasimirGe_generatedModule.md#frag-15873fda) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`New.isUnitaryRep_rightRegularL2`](../../FlenstedJensen/SquareIntegrability.lean/03-New.isUnitaryRep_rightRegularL2.md#frag-22d74342) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`_root_.New.OscillatorRep`](../../../Weil/Fock/OscillatorPair.lean/20-_root_.New.OscillatorRep.md#frag-26218bcc) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`IsUnitaryRep.exists_innerProductSpace`](../HighestVectorsAndFiltration.lean/25-IsUnitaryRep.exists_innerProductSpace.md#frag-a37dd0a0) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`IsUnitaryRep.form_apply_eq_form_inv_apply`](../HighestVectorsAndFiltration.lean/26-IsUnitaryRep.form_apply_eq_form_inv_apply.md#frag-edd495e0) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`IsDerivedAction.form_E_eq_sign_mul`](../HighestVectorsAndFiltration.lean/27-IsDerivedAction.form_E_eq_sign_mul.md#frag-2baf1fb8) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [commands](../KernelFixes.lean/04-re_integral_pos.md#frag-a8a217f5) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`HCParam.IsKHighest.integral_conj_weightMinors_mul`](../KernelFixes.lean/05-HCParam.IsKHighest.integral_conj_weightMinors_mul.md#frag-84886a4e) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`integrable_smul_rep`](../KernelFixes.lean/06-integrable_smul_rep.md#frag-a86c2296) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`exists_integration_by_parts`](../KernelFixes.lean/10-exists_integration_by_parts.md#frag-c231ff82) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`integratedRep_dsKernel_casimir`](../KernelFixes.lean/11-integratedRep_dsKernel_casimir.md#frag-ff102227) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`HCParam.IsKHighest.isKDominant_of_isUnitaryRep`](../KernelFixes.lean/12-HCParam.IsKHighest.isKDominant_of_isUnitaryRep.md#frag-a23487a5) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`integratedRep_eq_zero_of_notMem_rootCone`](../KernelFixes.lean/13-integratedRep_eq_zero_of_notMem_rootCone.md#frag-a0d06a2d) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`re_integratedRep_dsKernel_pos`](../KernelFixes.lean/14-re_integratedRep_dsKernel_pos.md#frag-d55cf26b) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`exists_isUnitaryCasimirGe_generatedModule`](../KernelFixes.lean/16-exists_isUnitaryCasimirGe_generatedModule.md#frag-15873fda) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`coeff_eq_dsCoeff_of_isKHighest`](../KernelFixes.lean/17-coeff_eq_dsCoeff_of_isKHighest.md#frag-ef116751) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`integratedRep_fix_of_isKHighest`](../KernelFixes.lean/18-integratedRep_fix_of_isKHighest.md#frag-315577ea) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`HCParam.IsKHighest.integral_conj_weightMinors_mul`](../KernelFixes.lean/05-HCParam.IsKHighest.integral_conj_weightMinors_mul.md#frag-84886a4e) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`isUnitaryRep_detTwist`](../../../Weil/Fock/OscillatorPair.lean/17-isUnitaryRep_detTwist.md#frag-84e915ee) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`integratedRep_eq_zero_of_notMem_rootCone`](../KernelFixes.lean/13-integratedRep_eq_zero_of_notMem_rootCone.md#frag-a0d06a2d) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`HCParam.IsKHighest.isKDominant_of_isUnitaryRep`](../KernelFixes.lean/12-HCParam.IsKHighest.isKDominant_of_isUnitaryRep.md#frag-a23487a5) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`IsUnitaryRep.exists_innerProductSpace`](../HighestVectorsAndFiltration.lean/25-IsUnitaryRep.exists_innerProductSpace.md#frag-a37dd0a0) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`integrable_smul_rep`](../KernelFixes.lean/06-integrable_smul_rep.md#frag-a86c2296) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`code`](../KernelFixes.lean/04-re_integral_pos.md#frag-a8a217f5) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`exists_integration_by_parts`](../KernelFixes.lean/10-exists_integration_by_parts.md#frag-c231ff82) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`re_integratedRep_dsKernel_pos`](../KernelFixes.lean/14-re_integratedRep_dsKernel_pos.md#frag-d55cf26b) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`IsUnitaryRep.form_apply_eq_form_inv_apply`](../HighestVectorsAndFiltration.lean/26-IsUnitaryRep.form_apply_eq_form_inv_apply.md#frag-edd495e0) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`coeff_eq_dsCoeff_of_isKHighest`](../KernelFixes.lean/17-coeff_eq_dsCoeff_of_isKHighest.md#frag-ef116751) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`integratedRep_dsKernel_casimir`](../KernelFixes.lean/11-integratedRep_dsKernel_casimir.md#frag-ff102227) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`_root_.New.OscillatorRep`](../../../Weil/Fock/OscillatorPair.lean/20-_root_.New.OscillatorRep.md#frag-26218bcc) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 - [`integral_piTensor_eq_integratedRep`](../../../Weil/Lift.lean/17-integral_piTensor_eq_integratedRep.md#frag-ff103343) · `src/Lib/Weil/Lift.lean`
 <!-- /frag:links -->
 
@@ -66,7 +66,7 @@ content_hash: e2cacd4092bb
 ## 1 · `IsUnitaryRep` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cfb75a8d4ac0 noted=cfb75a8d4ac0 -->

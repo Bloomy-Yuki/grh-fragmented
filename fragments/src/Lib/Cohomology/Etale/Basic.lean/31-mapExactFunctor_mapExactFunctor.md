@@ -40,10 +40,10 @@ content_hash: 3a79f94b02b9
 
 **Used by:**
 - [`pull_trans`](42-pull_trans.md#frag-19f44ab9)
-- [`Comparison.pull_cup`](../../Hodge/CupProduct.lean/34-Comparison.pull_cup.md#frag-4b3e8c17) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`map_map`](../../Hodge/CupProduct.lean/14-map_def-and-1-more.md#frag-65e69fa0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`TotalH.pull_twist`](../../Hodge/CupProduct.lean/32-TotalH.pull_twist.md#frag-ba9b8437) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`Comparison.pull_comp_restrictAlong`](../../Hodge/CupProduct.lean/33-Comparison.pull_comp_restrictAlong.md#frag-c26d7ee8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`Comparison.pull_cup`](../../Hodge/CupProduct.lean/34-Comparison.pull_cup.md#frag-4b3e8c17) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`hodgeTateMap_galois_twist`](../../../PadicComparison/HodgeTate/GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-e64c1fe3) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 3a79f94b02b9
 ## 1 · `mapExactFunctor_mapExactFunctor` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eb4943592912 noted=eb4943592912 -->

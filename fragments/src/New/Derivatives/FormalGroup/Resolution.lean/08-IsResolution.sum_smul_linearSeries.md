@@ -50,7 +50,7 @@ content_hash: ba8528b86274
 ## 1 · `IsResolution.sum_smul_linearSeries` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5ca1697a3a97 noted=5ca1697a3a97 -->

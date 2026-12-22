@@ -47,8 +47,8 @@ content_hash: 023787ade30c
 - [`eventually_scaledOrbitalIntegral_mul_eq_self`](21-eventually_scaledOrbitalIntegral_mul_eq_self.md#frag-0dfd080f)
 - [`exists_isCompact_scaledOrbitalIntegral_support`](22-exists_isCompact_scaledOrbitalIntegral_support.md#frag-6d36ccb5)
 - [`inner_scaledOrbitalIntegral`](23-inner_scaledOrbitalIntegral.md#frag-d0661183)
-- [`integrable_unfoldedPairing`](26-integrable_unfoldedPairing.md#frag-e975d27f)
 - [`exists_lintegral_enorm_unfoldedPairing_le`](25-exists_lintegral_enorm_unfoldedPairing_le.md#frag-fc990cea)
+- [`integrable_unfoldedPairing`](26-integrable_unfoldedPairing.md#frag-e975d27f)
 <!-- /frag:links -->
 
 <a id="frag-3aee1ee4"></a>

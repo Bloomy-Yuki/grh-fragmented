@@ -43,12 +43,12 @@ content_hash: 0b03e031b34d
 - [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
-- [`gridHarmonic`](../../../New/UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1f1c35a6) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`negIf_false`, `negIf_true`](09-negIf_true-and-1-more.md#frag-237819eb)
-- [`isEdgeFamily_of_paramsCorrespond`](../Seesaw.lean/06-isEdgeFamily_of_paramsCorrespond.md#frag-3f7abd25) · `src/Lib/Weil/Seesaw.lean`
-- [`isConjKernelPair_kernelPair`](../Seesaw.lean/05-isConjKernelPair_kernelPair.md#frag-84fda2c9) · `src/Lib/Weil/Seesaw.lean`
-- [`paramsCorrespond_grid`](../../../New/UpperBound/Objects/Parameters.lean/47-paramsCorrespond_grid.md#frag-abeedbb2) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`negIf_true`, `negIf_false`](09-negIf_true-and-1-more.md#frag-8b01d063)
 - [`kernelPair`](../Seesaw.lean/02-kernelPair-and-2-more.md#frag-c07c7890) · `src/Lib/Weil/Seesaw.lean`
+- [`isConjKernelPair_kernelPair`](../Seesaw.lean/05-isConjKernelPair_kernelPair.md#frag-84fda2c9) · `src/Lib/Weil/Seesaw.lean`
+- [`isEdgeFamily_of_paramsCorrespond`](../Seesaw.lean/06-isEdgeFamily_of_paramsCorrespond.md#frag-e80d72bc) · `src/Lib/Weil/Seesaw.lean`
+- [`gridHarmonic`](../../../New/UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1f1c35a6) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`paramsCorrespond_grid`](../../../New/UpperBound/Objects/Parameters.lean/47-paramsCorrespond_grid.md#frag-abeedbb2) · `src/New/UpperBound/Objects/Parameters.lean`
 <!-- /frag:links -->
 
 <a id="frag-993e4376"></a>

@@ -42,13 +42,13 @@ content_hash: 18a4a71b3dcf
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
+- [`integral_comp_tripleRotate`](22-integral_comp_tripleRotate.md#frag-e81f0a1f)
 - [`integrable_mul_tripleKernel`](23-integrable_mul_tripleKernel.md#frag-2ddb2bea)
-- [`integral_comp_tripleRotate`](22-integral_comp_tripleRotate.md#frag-4fb49ce6)
-- [`integral_mul_tripleKernel_tripleRotate`](../TraceComparison.lean/02-integral_mul_tripleKernel_tripleRotate.md#frag-852a2cd3) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`integral_tripleMeasure`](24-integral_tripleMeasure.md#frag-def4386c)
-- [`mul_orbitalIntegral_eq_zero`](../TraceComparison.lean/03-mul_orbitalIntegral_eq_zero.md#frag-eb52d991) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`integral_mul_tripleKernel_mul`](25-integral_mul_tripleKernel_mul.md#frag-f5eca1d6)
-- [`tripleKernel_ratEmbed_mul`, `measurable_tripleKernel`, `tripleKernel_tripleRotate`](21-tripleKernel_tripleRotate-and-2-more.md#frag-24a9ad3f)
+- [`integral_mul_tripleKernel_tripleRotate`](../TraceComparison.lean/02-integral_mul_tripleKernel_tripleRotate.md#frag-852a2cd3) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`mul_orbitalIntegral_eq_zero`](../TraceComparison.lean/03-mul_orbitalIntegral_eq_zero.md#frag-eb52d991) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`tripleKernel_tripleRotate`, `tripleKernel_ratEmbed_mul`, `measurable_tripleKernel`](21-tripleKernel_tripleRotate-and-2-more.md#frag-fb8bb4e7)
 <!-- /frag:links -->
 
 <a id="frag-30c25731"></a>

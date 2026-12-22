@@ -51,7 +51,7 @@ content_hash: f96c77a9a8da
 ## 1 · `exists_diagonalPermModule_isHigmanProjective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fba6ef164ee4 noted=fba6ef164ee4 -->

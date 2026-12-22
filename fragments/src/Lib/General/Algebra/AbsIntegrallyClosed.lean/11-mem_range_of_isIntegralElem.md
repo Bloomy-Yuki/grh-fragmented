@@ -41,17 +41,17 @@ content_hash: 77671116118a
 - [`exists_root_map_eq`](10-exists_root_map_eq.md#frag-1a9d8e94)
 
 **Used by:**
-- [`instance [a : IsAbsIntegrallyClosed S] : IsIntegrallyClosed…`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/10-instance-Algebra-S-T-and-2-more.md#frag-0bdfff99) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
 - [`IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSolution`](../../../Cohomology/PointClass/NoetherNormalization.lean/30-IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSo.md#frag-151fae96) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
-- [`mem_of_fixed_thetaPhiInvS`](../../../PadicHodge/Kisin/Charts.lean/48-mem_of_fixed_thetaPhiInvS.md#frag-6c5e2dbe) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`instance [a : IsAbsIntegrallyClosed S] : IsIntegrallyClosed…`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/10-instance-Algebra-S-T-and-2-more.md#frag-0bdfff99) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
 - [`exists_algHom_lift`](../../../PadicHodge/Crystalline/HodgeTateForms.lean/03-exists_algHom_lift.md#frag-a3daa78e) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
+- [`mem_of_fixed_thetaPhiInvS`](../../../PadicHodge/Kisin/Charts.lean/48-mem_of_fixed_thetaPhiInvS.md#frag-6c5e2dbe) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 <!-- /frag:links -->
 
 <a id="frag-771c4631"></a>
 ## 1 · `mem_range_of_isIntegralElem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52dfa9aa3b1e noted=52dfa9aa3b1e -->

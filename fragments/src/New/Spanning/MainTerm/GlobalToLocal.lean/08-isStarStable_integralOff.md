@@ -50,7 +50,7 @@ content_hash: 270efb5bd089
 ## 1 · `isStarStable_integralOff` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=71f736d43462 noted=71f736d43462 -->

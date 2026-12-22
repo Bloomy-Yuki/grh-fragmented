@@ -40,13 +40,13 @@ content_hash: 66c5a95549b2
 - [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`CharsAgree.leadingMinor_ne_zero`](../../Unfolding/Climbing.lean/59-CharsAgree.leadingMinor_ne_zero.md#frag-092292f5) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`HasCellRank.exists_framePartX₀_sub_eq`](../FrameParts.lean/25-HasCellRank.exists_framePartX0_sub_eq.md#frag-29634c25) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`HasCellRank.abs_norm_det_updateRow_paddedLeading`](32-HasCellRank.abs_norm_det_updateRow_paddedLeading.md#frag-d4204116)
-- [`HasCellRank.exists_frameImage_one_mulVec_eq`](../FrameCount.lean/13-HasCellRank.exists_frameImage_one_mulVec_eq.md#frag-e219c6f8) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
-- [`leadingMinor_eq_zero_of_mulVec_eq_zero`](../../Unfolding/TermStructure.lean/41-leadingMinor_eq_zero_of_mulVec_eq_zero.md#frag-e4c255c9) · `src/New/Spanning/Unfolding/TermStructure.lean`
 - [`HasCellRank.eq_zero_of_frameProducts_mulVec_eq_zero`](../Denominators.lean/05-HasCellRank.eq_zero_of_frameProducts_mulVec_eq_zero.md#frag-ecc87a3b) · `src/New/Spanning/RemainingTerms/Denominators.lean`
+- [`HasCellRank.exists_frameImage_one_mulVec_eq`](../FrameCount.lean/13-HasCellRank.exists_frameImage_one_mulVec_eq.md#frag-e219c6f8) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`HasCellRank.exists_framePartX₀_sub_eq`](../FrameParts.lean/25-HasCellRank.exists_framePartX0_sub_eq.md#frag-29634c25) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`IsFrameSet.encard_le_of_conjTranspose_mul_eq`](../FramesOverLattice.lean/15-IsFrameSet.encard_le_of_conjTranspose_mul_eq.md#frag-fe722f7a) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`CharsAgree.leadingMinor_ne_zero`](../../Unfolding/Climbing.lean/59-CharsAgree.leadingMinor_ne_zero.md#frag-092292f5) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`leadingMinor_eq_zero_of_mulVec_eq_zero`](../../Unfolding/TermStructure.lean/41-leadingMinor_eq_zero_of_mulVec_eq_zero.md#frag-e4c255c9) · `src/New/Spanning/Unfolding/TermStructure.lean`
 <!-- /frag:links -->
 
 <a id="frag-2beb7c5c"></a>

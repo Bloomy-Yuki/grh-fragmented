@@ -46,17 +46,17 @@ content_hash: 1688e1db133e
 - [`besselBallVolume_ne_top`](20-besselBallVolume_ne_top-and-1-more.md#frag-6138554d)
 
 **Used by:**
-- [`besselBallVolume_le_of_period`](32-besselBallVolume_le_of_period.md#frag-168f8a40)
+- [`exists_besselSystem`](../FillingData.lean/14-exists_besselSystem.md#frag-c65938ee) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`besselAverage_mul`](26-besselAverage_mul.md#frag-35908930)
 - [`formalDegree_mul_integral_norm_sq_besselAverage`](31-formalDegree_mul_integral_norm_sq_besselAverage.md#frag-43695f81)
-- [`exists_besselSystem`](../FillingData.lean/14-exists_besselSystem.md#frag-c65938ee) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`besselBallVolume_le_of_period`](32-besselBallVolume_le_of_period.md#frag-168f8a40)
 <!-- /frag:links -->
 
 <a id="frag-88a7d226"></a>
 ## 1 · `integrable_besselIntegrand` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d81fb276d68 noted=2d81fb276d68 -->

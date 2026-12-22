@@ -49,7 +49,7 @@ content_hash: 012c554b3c41
 ## 1 · `New.U.conjTranspose_aeval` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=858a9c0fdfbb noted=858a9c0fdfbb -->

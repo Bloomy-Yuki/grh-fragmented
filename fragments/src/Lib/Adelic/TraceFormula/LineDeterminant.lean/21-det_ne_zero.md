@@ -46,7 +46,7 @@ content_hash: a86f1f8c5d63
 ## 1 · `det_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ec90a32e77f9 noted=ec90a32e77f9 -->

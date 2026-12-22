@@ -49,7 +49,7 @@ content_hash: 7cde9a30cf10
 ## 1 · `skewCoords_fderiv_gram` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=445399b395bf noted=445399b395bf -->

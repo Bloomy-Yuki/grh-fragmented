@@ -42,11 +42,11 @@ content_hash: 9222c1b48741
 - [`contravariant`](11-contravariant.md#frag-751c2904)
 
 **Used by:**
-- [`excision`](../../../Cohomology/Etale/RelativeChains.lean/19-excision.md#frag-4541c7f7) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
-- [`isCohomEquiv_of_locallyZero`](../../../Cohomology/Etale/RelativeChains.lean/11-isCohomEquiv_of_locallyZero.md#frag-4a1df8e6) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
-- [`isCohomEquiv_pushout_desc`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/15-isCohomEquiv_pushout_desc.md#frag-a16ed213) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`subsingleton_H_cokernel_gluing`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/25-subsingleton_H_cokernel_gluing.md#frag-db373a92) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
 - [`relFreeAb.isCohomEquiv_iff_subsingleton_rel`](../../../Cohomology/Etale/RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-f5053368) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
+- [`isCohomEquiv_of_locallyZero`](../../../Cohomology/Etale/RelativeChains.lean/11-isCohomEquiv_of_locallyZero.md#frag-4a1df8e6) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
+- [`excision`](../../../Cohomology/Etale/RelativeChains.lean/19-excision.md#frag-4541c7f7) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
+- [`subsingleton_H_cokernel_gluing`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/25-subsingleton_H_cokernel_gluing.md#frag-db373a92) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`isCohomEquiv_pushout_desc`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/15-isCohomEquiv_pushout_desc.md#frag-a16ed213) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-5cddf0b9"></a>

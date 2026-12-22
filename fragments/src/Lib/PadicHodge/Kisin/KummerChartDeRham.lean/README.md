@@ -36,7 +36,7 @@
 | 24 | [`sum_phiInvToBdR_map_mul_mem_of_mem_valueField`](24-sum_phiInvToBdR_map_mul_mem_of_mem_valueField.md) | lemma | 413–482 | — | — | ⬜ | *not described yet* |
 | 25 | [`smul_sub_mem_hodgeFil_of_valueField`](25-smul_sub_mem_hodgeFil_of_valueField.md) | lemma | 485–530 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PeriodMatrixBasis.lean](../PeriodMatrixBasis.lean/README.md)
+**Uses files:** [`src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`](../PeriodMatrixBasis.lean/README.md)
 
-**Used by files:** [Modules.lean](../Modules.lean/README.md)
+**Used by files:** [`src/Lib/PadicHodge/Kisin/Modules.lean`](../Modules.lean/README.md)
 <!-- /frag:index -->

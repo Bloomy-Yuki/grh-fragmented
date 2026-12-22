@@ -39,24 +39,24 @@ content_hash: 00ae75c2e9e7
 - [`ModuleObj`](03-ModuleObj.md#frag-97bb3d1b)
 
 **Used by:**
-- [`Variety.exists_isThetaStructure`](../../ThetaModuli/FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-00f90fb0) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`pointEquiv`](14-pointEquiv.md#frag-105a78d4)
-- [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/14-isGroupBaseChange.md#frag-1b2a6899) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
-- [`isGroupBaseChange_counit`](../Pairings.lean/06-isGroupBaseChange_counit.md#frag-220c984b) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
-- [`Uniformisation.hasSignature_iff`](../../Uniformisation/HolomorphicFamilies.lean/29-Uniformisation.hasSignature_iff.md#frag-57df1740) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
-- [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/04-isGroupBaseChange.md#frag-5a5662c8) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`smul_id_comp`, `nsmul_id_comp`](16-pullSection_comp-and-3-more.md#frag-fb0f30f8)
 - [`translation_comp`](17-translation_comp.md#frag-85b19667)
-- [`exists_param_pow_card_eq_zero`](../../CongruenceRelation/KernelReduction.lean/26-exists_param_pow_card_eq_zero.md#frag-b14b77e4) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`nsmul_id_comp`, `smul_id_comp`](16-pullSection_comp-and-3-more.md#frag-c10c460c)
 - [`exists_hom_baseChange`](18-exists_hom_baseChange.md#frag-cdb4680d)
+- [`isGroupBaseChange_counit`](../Pairings.lean/06-isGroupBaseChange_counit.md#frag-220c984b) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`exists_param_pow_card_eq_zero`](../../CongruenceRelation/KernelReduction.lean/26-exists_param_pow_card_eq_zero.md#frag-b14b77e4) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`Variety.exists_isThetaStructure`](../../ThetaModuli/FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-00f90fb0) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/04-isGroupBaseChange.md#frag-5a5662c8) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/14-isGroupBaseChange.md#frag-8fc2550a) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`Uniformisation.hasSignature_iff`](../../Uniformisation/HolomorphicFamilies.lean/29-Uniformisation.hasSignature_iff.md#frag-57df1740) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 <!-- /frag:links -->
 
 <a id="frag-84896f30"></a>
 ## 1 · `IsGroupBaseChange` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=22b9f3de6375 noted=22b9f3de6375 -->

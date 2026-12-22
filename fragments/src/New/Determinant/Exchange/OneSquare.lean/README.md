@@ -41,7 +41,7 @@
 | 29 | [`equivariant_and_exists_sum_eq_of_areMatched`](29-equivariant_and_exists_sum_eq_of_areMatched.md) | theorem | 893–988 | — | — | ⬜ | *not described yet* |
 | 30 | [`one_square_identity_of_isEdgeFamily`](30-one_square_identity_of_isEdgeFamily.md) | lemma | 991–1091 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Seesaw.lean](../../../../Lib/Weil/Seesaw.lean/README.md) · [SquareLaw.lean](../../Chain/SquareLaw.lean/README.md) · [TheoremForPartners.lean](../TheoremForPartners.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Seesaw.lean`](../../../../Lib/Weil/Seesaw.lean/README.md) · [`src/New/Determinant/Chain/SquareLaw.lean`](../../Chain/SquareLaw.lean/README.md) · [`src/New/Determinant/Exchange/TheoremForPartners.lean`](../TheoremForPartners.lean/README.md)
 
-**Used by files:** [Turns.lean](../../AuxiliaryForms/Turns.lean/README.md) · [ChainNorms.lean](../../Chain/ChainNorms.lean/README.md)
+**Used by files:** [`src/New/Determinant/AuxiliaryForms/Turns.lean`](../../AuxiliaryForms/Turns.lean/README.md) · [`src/New/Determinant/Chain/ChainNorms.lean`](../../Chain/ChainNorms.lean/README.md)
 <!-- /frag:index -->

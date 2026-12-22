@@ -37,15 +37,14 @@ content_hash: 6cdd9610bc9a
 
 **Depends on:**
 - [`InvertsPrime`, `TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d) · `src/Lib/Cohomology/TorsionTheories.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`](../../../Cohomology/ProjectiveLine/ChernClass.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-75a35436"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=98a43b57f852 noted=98a43b57f852 -->
@@ -56,10 +55,7 @@ import Lib.Cohomology.ProjectiveLine.ChernClass
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-09a2976a"></a>

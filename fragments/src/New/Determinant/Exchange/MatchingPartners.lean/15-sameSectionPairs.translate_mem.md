@@ -44,8 +44,8 @@ content_hash: 8cd22a8aaa49
 - [`mul_firstCols`](14-mul_firstCols.md#frag-987b072e)
 
 **Used by:**
-- [`exists_isEquivariantLift_eq_thetaLarge_sub_smul`](../EquivariantDifference.lean/13-exists_isEquivariantLift_eq_thetaLarge_sub_smul.md#frag-8a14a7b9) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 - [`thetaLarge_translate_mul`](../EquivariantDifference.lean/07-thetaLarge_translate_mul.md#frag-db9b83b8) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
+- [`exists_isEquivariantLift_eq_thetaLarge_sub_smul`](../EquivariantDifference.lean/13-exists_isEquivariantLift_eq_thetaLarge_sub_smul.md#frag-8a14a7b9) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 <!-- /frag:links -->
 
 <a id="frag-19c8c025"></a>

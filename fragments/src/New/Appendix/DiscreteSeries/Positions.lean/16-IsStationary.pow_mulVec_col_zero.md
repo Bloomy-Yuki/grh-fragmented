@@ -50,7 +50,7 @@ content_hash: 5c825f8655d0
 ## 1 · `IsStationary.pow_mulVec_col_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=65cea845ef7f noted=65cea845ef7f -->

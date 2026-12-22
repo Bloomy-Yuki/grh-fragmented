@@ -42,15 +42,15 @@ content_hash: 21d96c2c90de
 
 **Used by:**
 - [`card_Ô_quot_span`](35-card_O-_quot_span.md#frag-0f6b12e7)
-- [`New.Rows.span_piM`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/02-New.Rows.span_piM.md#frag-89391b2a) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`eventually_isNeat`](../../../Shimura/HeckeTower/HeckeData.lean/50-eventually_isNeat.md#frag-eb07c2c9) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`New.Rows.span_piM`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/02-New.Rows.span_piM.md#frag-89391b2a) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 <!-- /frag:links -->
 
 <a id="frag-9a572890"></a>
 ## 1 · `dvd_iff_Ô` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=899028413173 noted=899028413173 -->

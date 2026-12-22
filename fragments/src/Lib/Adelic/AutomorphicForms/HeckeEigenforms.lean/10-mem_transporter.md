@@ -40,18 +40,18 @@ content_hash: b3470d1fca1a
 - [`mem_transporter_iff_and_card`](09-mem_transporter_iff_and_card.md#frag-a9ddcaa0)
 
 **Used by:**
-- [`classSum_deltaForm`](22-classSum_deltaForm.md#frag-0b8b1aa6)
-- [`sum_deltaForm_apply_rep`](18-sum_deltaForm_apply_rep.md#frag-1bde7394)
-- [`deltaFun_map_mul`](15-deltaFun_map_mul.md#frag-63e52397)
-- [`padicModel_mem_uniformClosure`](../../../GaloisRep/WeightCongruence.lean/20-padicModel_mem_uniformClosure.md#frag-c5055112) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [`rightRegular_deltaFun`](14-rightRegular_deltaFun.md#frag-c5224eca)
+- [`deltaFun_map_mul`](15-deltaFun_map_mul.md#frag-63e52397)
+- [`sum_deltaForm_apply_rep`](18-sum_deltaForm_apply_rep.md#frag-1bde7394)
+- [`classSum_deltaForm`](22-classSum_deltaForm.md#frag-0b8b1aa6)
+- [`padicModel_mem_uniformClosure`](../../../GaloisRep/WeightCongruence.lean/20-padicModel_mem_uniformClosure.md#frag-c5055112) · `src/Lib/GaloisRep/WeightCongruence.lean`
 <!-- /frag:links -->
 
 <a id="frag-d1bf125b"></a>
 ## 1 · `mem_transporter` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3aebb25fca78 noted=3aebb25fca78 -->

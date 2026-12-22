@@ -52,7 +52,7 @@ content_hash: c6cffee2a4d6
 ## 1 · `card_le_of_prod_dvd_classNumber_mul_index` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=17e20d75a73f noted=17e20d75a73f -->

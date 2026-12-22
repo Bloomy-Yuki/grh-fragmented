@@ -50,7 +50,7 @@ content_hash: 8abfae807491
 ## 1 · `sum_leadingWedgeMatrix_mulVec_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a7469a88524d noted=a7469a88524d -->

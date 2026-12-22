@@ -50,7 +50,7 @@ content_hash: 7af221eef0e1
 ## 1 · `continuous_blockPeriod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=76213e26f597 noted=76213e26f597 -->

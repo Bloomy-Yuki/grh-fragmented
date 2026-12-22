@@ -46,8 +46,8 @@ content_hash: a362a1d92576
 - [`basisScale_besselFrame`, `coe_realM`](../Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-d3a2e89d) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`prod_wave_simpleRootSum_adelicToInf`](14-prod_wave_simpleRootSum_adelicToInf.md#frag-1048ff40)
 - [`besselChar_inl_inv`](../BesselFormula.lean/18-besselChar_inl_inv.md#frag-184b3af3) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`prod_wave_simpleRootSum_adelicToInf`](14-prod_wave_simpleRootSum_adelicToInf.md#frag-1048ff40)
 <!-- /frag:links -->
 
 <a id="frag-ff9bdfaa"></a>

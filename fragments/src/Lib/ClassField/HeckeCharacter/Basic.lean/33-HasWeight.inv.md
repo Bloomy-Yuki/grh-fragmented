@@ -39,20 +39,20 @@ content_hash: 0a3fc5957bac
 - [`AutChar.HasWeight`](08-AutChar.HasWeight.md#frag-fff010f2)
 
 **Used by:**
-- [`normalisedJumps_eq_map_hcParameter`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/11-normalisedJumps_eq_map_hcParameter.md#frag-16efd6d8) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`normalizingAvatar_eq_of_isFrob_inv`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/31-normalizingAvatar_eq_of_isFrob_inv.md#frag-37817735) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`vacuumSum_eq_L_div_eulerProd`](../../../SiegelWeil/RallisInner/SharpData.lean/34-vacuumSum_eq_L_div_eulerProd.md#frag-3f11784a) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`finite_setOf_hasWeight`](41-finite_setOf_hasWeight.md#frag-3f8936ea)
-- [`normalizingAvatar`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/30-normalizingAvatar.md#frag-64b00f7f) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`HasWeight.zpow`](34-HasWeight.zpow.md#frag-717d648c)
+- [`finite_setOf_hasWeight`](41-finite_setOf_hasWeight.md#frag-3f8936ea)
+- [`vacuumSum_eq_L_div_eulerProd`](../../../SiegelWeil/RallisInner/SharpData.lean/34-vacuumSum_eq_L_div_eulerProd.md#frag-3f11784a) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`normalisedJumps`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/09-normalisedJumps.md#frag-acdd6228) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`normalisedJumps_eq_map_hcParameter`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/11-normalisedJumps_eq_map_hcParameter.md#frag-16efd6d8) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`normalizingAvatar`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/30-normalizingAvatar.md#frag-64b00f7f) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`normalizingAvatar_eq_of_isFrob_inv`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/31-normalizingAvatar_eq_of_isFrob_inv.md#frag-37817735) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 <!-- /frag:links -->
 
 <a id="frag-55017564"></a>
 ## 1 · `HasWeight.inv` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=492da65e3ec5 noted=492da65e3ec5 -->

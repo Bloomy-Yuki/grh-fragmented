@@ -47,7 +47,7 @@ content_hash: 7878f83df402
 ## 1 · `deductionTerm_eraseHeightOne` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=30c0eb1e4a9c noted=30c0eb1e4a9c -->

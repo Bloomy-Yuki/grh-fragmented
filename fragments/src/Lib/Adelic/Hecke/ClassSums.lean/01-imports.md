@@ -35,16 +35,16 @@ content_hash: 11b9017461d7
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/Hecke/ClassSums.lean` L2–56](../../../../../../src/Lib/Adelic/Hecke/ClassSums.lean#L2-L56) · **File overview:** [ClassSums.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Hecke/Basic.lean`](../Basic.lean/README.md)
+- [`src/Lib/Adelic/QuotientMeasure/Basic.lean`](../../QuotientMeasure/Basic.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-a9f98ab7"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d64c96ce120f noted=d64c96ce120f -->
@@ -56,10 +56,7 @@ import Lib.Adelic.QuotientMeasure.Basic
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-80ab4d1b"></a>

@@ -45,8 +45,8 @@ content_hash: 7828db9b1f42
 - [`coe_weylNormSq`](../../../GLn/SchurModule/GramMatrix.lean/17-coe_weylNormSq.md#frag-87326120) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 
 **Used by:**
-- [`sqrt_weylNormSq_comp_le_of_eval_le`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/13-sqrt_weylNormSq_comp_le_of_eval_le.md#frag-790401a2) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`sqrt_weylNormSq_sum_le`](06-sqrt_weylNormSq_sum_le.md#frag-7ce508c7)
+- [`sqrt_weylNormSq_comp_le_of_eval_le`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/13-sqrt_weylNormSq_comp_le_of_eval_le.md#frag-790401a2) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`Parameters.sqrt_weylNormSq_schurJet_le_of_isVacuumCombination`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/34-Parameters.sqrt_weylNormSq_schurJet_le_of_isVacuumCombinatio.md#frag-e6f44517) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 

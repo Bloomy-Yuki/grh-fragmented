@@ -55,7 +55,7 @@ content_hash: 947b2019078d
 ## 1 · `New.Variety.map_pointClass_eq_zero_of_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f3f2f40bf6fe noted=f3f2f40bf6fe -->

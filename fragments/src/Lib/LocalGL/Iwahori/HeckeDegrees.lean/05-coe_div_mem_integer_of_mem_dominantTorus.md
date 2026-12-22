@@ -48,7 +48,7 @@ content_hash: 646f46a29278
 ## 1 · `coe_div_mem_integer_of_mem_dominantTorus` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c04ce08b00fa noted=c04ce08b00fa -->

@@ -50,7 +50,7 @@ content_hash: 79d8e50623c6
 ## 1 · `form_frameImage_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=32958b084b2d noted=32958b084b2d -->

@@ -37,7 +37,7 @@
 | 25 | [`corestrictH0_ofBase_eq_norm`](25-corestrictH0_ofBase_eq_norm.md) | lemma | 745–773 | — | — | ⬜ | *not described yet* |
 | 26 | [`cyclicClass_eq_zero_iff_norm`](26-cyclicClass_eq_zero_iff_norm.md) | lemma | 776–793 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ClassSums.lean](../../../Adelic/Hecke/ClassSums.lean/README.md) · [ShapiroCorestriction.lean](../ShapiroCorestriction.lean/README.md) · [LocalFields.lean](../../Places/LocalFields.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Hecke/ClassSums.lean`](../../../Adelic/Hecke/ClassSums.lean/README.md) · [`src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`](../ShapiroCorestriction.lean/README.md) · [`src/Lib/ClassField/Places/LocalFields.lean`](../../Places/LocalFields.lean/README.md)
 
-**Used by files:** [Basic.lean](../../HeckeCharacter/Basic.lean/README.md) · [KummerFiniteness.lean](../../LocalDuality/KummerFiniteness.lean/README.md) · [TameInertia.lean](../../Places/TameInertia.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/HeckeCharacter/Basic.lean`](../../HeckeCharacter/Basic.lean/README.md) · [`src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`](../../LocalDuality/KummerFiniteness.lean/README.md) · [`src/Lib/ClassField/Places/TameInertia.lean`](../../Places/TameInertia.lean/README.md)
 <!-- /frag:index -->

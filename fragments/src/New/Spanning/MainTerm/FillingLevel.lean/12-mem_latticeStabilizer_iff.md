@@ -45,22 +45,22 @@ content_hash: 6716cd723e1d
 - [`mem_unitaryLevel_iff`](11-mem_unitaryLevel_iff.md#frag-c0d2e3b1)
 
 **Used by:**
-- [`extendedBesselChar_toPlaces_eq_reducedChar`](../../Unfolding/Moments.lean/31-extendedBesselChar_toPlaces_eq_reducedChar.md#frag-497d9700) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`IsFillingData.reduction_eq_iff`](../GlobalToLocal.lean/20-IsFillingData.mem_principalLevel_iff-and-1-more.md#frag-522b5b6b) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`range_toPlaces_latticeStabilizer`](../../Frames/FixedLines.lean/08-range_toPlaces_latticeStabilizer.md#frag-5aca3187) · `src/New/Spanning/Frames/FixedLines.lean`
-- [`isIntegralOff_of_mem_termsOver`](../GlobalToLocal.lean/09-isIntegralOff_of_mem_termsOver.md#frag-87da0b24) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`IsFillingData.card_reducedImage_mul_measure_congruenceSubgroup_eq`](../GlobalToLocal.lean/24-IsFillingData.card_reducedImage_mul_measure_congruenceSubgro.md#frag-93a08631) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`IsFillingData.cosetAmplitude_eq_kloostermanSum_smul`](../GlobalToLocal.lean/30-IsFillingData.cosetAmplitude_eq_kloostermanSum_smul.md#frag-b8fc60a9) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`integral_extendedBesselChar_conj_eq`](../../Unfolding/Moments.lean/32-integral_extendedBesselChar_conj_eq.md#frag-d7d6de18) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`isMulLeftInvariant_haar_inv`](19-isMulLeftInvariant_haar_inv.md#frag-e4a1f71e)
+- [`isIntegralOff_of_mem_termsOver`](../GlobalToLocal.lean/09-isIntegralOff_of_mem_termsOver.md#frag-87da0b24) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`IsFillingData.reduction_eq_iff`](../GlobalToLocal.lean/20-IsFillingData.mem_principalLevel_iff-and-1-more.md#frag-522b5b6b) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`IsFillingData.card_reducedImage_mul_measure_congruenceSubgroup_eq`](../GlobalToLocal.lean/24-IsFillingData.card_reducedImage_mul_measure_congruenceSubgro.md#frag-93a08631) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`IsFillingData.mem_termsOver_iff`](../GlobalToLocal.lean/26-IsFillingData.mem_termsOver_iff.md#frag-fa46f077) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`IsFillingData.cosetAmplitude_eq_kloostermanSum_smul`](../GlobalToLocal.lean/30-IsFillingData.cosetAmplitude_eq_kloostermanSum_smul.md#frag-b8fc60a9) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`extendedBesselChar_toPlaces_eq_reducedChar`](../../Unfolding/Moments.lean/31-extendedBesselChar_toPlaces_eq_reducedChar.md#frag-497d9700) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`integral_extendedBesselChar_conj_eq`](../../Unfolding/Moments.lean/32-integral_extendedBesselChar_conj_eq.md#frag-d7d6de18) · `src/New/Spanning/Unfolding/Moments.lean`
 <!-- /frag:links -->
 
 <a id="frag-90e178e0"></a>
 ## 1 · `mem_latticeStabilizer_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8c5f652071e9 noted=8c5f652071e9 -->

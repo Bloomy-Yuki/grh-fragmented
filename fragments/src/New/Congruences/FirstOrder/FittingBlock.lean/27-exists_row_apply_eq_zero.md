@@ -45,7 +45,7 @@ content_hash: cf360a8e5121
 ## 1 · `exists_row_apply_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=adfab52ec226 noted=adfab52ec226 -->

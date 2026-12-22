@@ -52,7 +52,7 @@ content_hash: 3da3651bf7f7
 ## 1 · `IsScalingAtM.idem_mul_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=879477614720 noted=879477614720 -->

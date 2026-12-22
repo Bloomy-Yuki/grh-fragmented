@@ -35,16 +35,16 @@ content_hash: 91d61d23331b
 <!-- frag:links -->
 **Source:** [`src/Lib/GLn/SchurModule/SchurOrthogonality.lean` L2–61](../../../../../../src/Lib/GLn/SchurModule/SchurOrthogonality.lean#L2-L61) · **File overview:** [SchurOrthogonality.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/README.md)
+- [`src/Lib/GLn/SchurModule/GramMatrix.lean`](../GramMatrix.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-bc195d81"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d5b3c2c2ffe6 noted=d5b3c2c2ffe6 -->
@@ -56,10 +56,7 @@ import Lib.GLn.SchurModule.GramMatrix
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-f7b52bd9"></a>

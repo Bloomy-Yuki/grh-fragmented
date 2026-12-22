@@ -40,10 +40,10 @@ content_hash: 0b8825ccdfd8
 
 **Used by:**
 - [`betaK`](16-betaK.md#frag-97775e3a)
-- [`map_I_mul_sqrt_sq`](../PadicLimitsValuation.lean/08-map_I_mul_sqrt_sq.md#frag-aa30b57a) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 - [`betaK_mul_one_sub`](17-coe_betaK-and-2-more.md#frag-ca369375)
-- [`finrank_eq_two`](09-minpoly_I_mul_sqrt-and-1-more.md#frag-253a7909)
+- [`map_I_mul_sqrt_sq`](../PadicLimitsValuation.lean/08-map_I_mul_sqrt_sq.md#frag-aa30b57a) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 - [`instance : NumberField (QuadField d)`](08-instance-NumberField-QuadField-d-and-2-more.md#frag-3640aecb)
+- [`finrank_eq_two`](09-minpoly_I_mul_sqrt-and-1-more.md#frag-253a7909)
 - [`embOfSqrt`](10-instance-IsTotallyComplex-QuadField-d-and-2-more.md#frag-fff03f08)
 <!-- /frag:links -->
 

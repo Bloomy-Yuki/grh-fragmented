@@ -44,8 +44,8 @@ content_hash: de5b4dd3dc2e
 - [`Shape.BesselIndex`, `Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`genIndex_det_freeBlock`](24-freeBlock_mulVec-and-1-more.md#frag-822bd4cd)
 - [`freeBlock`](23-freeBlock.md#frag-f5705241)
+- [`genIndex_det_freeBlock`](24-freeBlock_mulVec-and-1-more.md#frag-822bd4cd)
 <!-- /frag:links -->
 
 <a id="frag-803b6059"></a>

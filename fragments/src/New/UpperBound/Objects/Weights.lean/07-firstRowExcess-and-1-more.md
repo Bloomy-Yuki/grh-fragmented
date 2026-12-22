@@ -42,19 +42,19 @@ content_hash: 6559c8763c23
 - [`twiceBlockEntry`](04-lastEntry-and-3-more.md#frag-5bd39699)
 
 **Used by:**
-- [`sum_paramX`](33-sum_paramX.md#frag-0526fb4e)
-- [`sum_branchExponent`](37-sum_branchExponent.md#frag-3d3b1e07)
-- [`columnCount_one`, `liftDiagram_zero`](13-liftDiagram_zero-and-4-more.md#frag-3f547047)
-- [`liftDiagram_le`](18-liftDiagram_le.md#frag-513fec3a)
-- [`rowMainLength_add_rowSlack_le`](../../Size/ArchimedeanSize.lean/07-rowMainLength_add_rowSlack_le.md#frag-8bd36f0d) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`branchExponent_eq`](35-branchExponent_eq.md#frag-ad2c7f58)
+- [`liftDiagram_zero`, `columnCount_one`](13-liftDiagram_zero-and-4-more.md#frag-685f8175)
 - [`cast_sum_columnCount_Ioo_k`](15-columnCount_eq_zero_of_lt_k-and-3-more.md#frag-e1b18cd0)
+- [`liftDiagram_le`](18-liftDiagram_le.md#frag-513fec3a)
 - [`weightX_eq`](19-weightX_eq.md#frag-eb2da507)
-- [`weightY_eq_weightX_add`](27-twiceBlockEntry_n_sub_one-and-4-more.md#frag-30e892fa)
-- [`two_mul_weightX`](10-two_mul_weightX.md#frag-4018f585)
-- [`weightX`](09-weightX.md#frag-6673a386)
-- [`sortedParamY_sub_paramX`](26-sortedParamY_sub_paramX.md#frag-c5cec054)
+- [`sum_paramX`](33-sum_paramX.md#frag-2528ff0f)
+- [`branchExponent_eq`](35-branchExponent_eq.md#frag-ad2c7f58)
+- [`sum_branchExponent`](37-sum_branchExponent.md#frag-3d3b1e07)
+- [`rowMainLength_add_rowSlack_le`](../../Size/ArchimedeanSize.lean/07-rowMainLength_add_rowSlack_le.md#frag-8bd36f0d) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 - [`paramX_block`](08-paramX_block.md#frag-d2c45ffa)
+- [`weightX`](09-weightX.md#frag-6673a386)
+- [`two_mul_weightX`](10-two_mul_weightX.md#frag-4018f585)
+- [`sortedParamY_sub_paramX`](26-sortedParamY_sub_paramX.md#frag-e1486f07)
+- [`weightY_eq_weightX_add`](27-twiceBlockEntry_n_sub_one-and-4-more.md#frag-30e892fa)
 <!-- /frag:links -->
 
 <a id="frag-a33dc8ec"></a>

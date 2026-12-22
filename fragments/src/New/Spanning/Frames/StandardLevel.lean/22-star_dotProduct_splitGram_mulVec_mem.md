@@ -52,7 +52,7 @@ content_hash: 624cd48099ad
 ## 1 · `star_dotProduct_splitGram_mulVec_mem` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=790a80cc933a noted=790a80cc933a -->

@@ -48,7 +48,7 @@ content_hash: 6164990f17b2
 ## 1 · `continuous_radicalCentre` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ca88eb8dd0e7 noted=ca88eb8dd0e7 -->

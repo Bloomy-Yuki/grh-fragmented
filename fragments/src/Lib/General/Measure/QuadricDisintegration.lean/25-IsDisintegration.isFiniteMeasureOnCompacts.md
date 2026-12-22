@@ -40,8 +40,8 @@ content_hash: 9fae0a7fb9e2
 - [`IsDisintegration`](13-IsDisintegration.md#frag-233cecf4)
 
 **Used by:**
-- [`Place.IsDisintegration.continuous_integral`](../../../../New/Spanning/Frames/FiberMeasures.lean/02-Place.IsDisintegration.continuous_integral.md#frag-0c37cf0d) · `src/New/Spanning/Frames/FiberMeasures.lean`
 - [`IsDisintegration.unique`](26-IsDisintegration.unique.md#frag-6f03ceea)
+- [`Place.IsDisintegration.continuous_integral`](../../../../New/Spanning/Frames/FiberMeasures.lean/02-Place.IsDisintegration.continuous_integral.md#frag-0c37cf0d) · `src/New/Spanning/Frames/FiberMeasures.lean`
 <!-- /frag:links -->
 
 <a id="frag-93f8ecad"></a>

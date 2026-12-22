@@ -49,17 +49,17 @@ content_hash: ff746a61b00f
 - [`map_heckePolyOp`](../../../../Lib/Weil/Unramified/SplitHecke.lean/21-HasHeckePolynomial.smul-and-2-more.md#frag-f190443e) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 
 **Used by:**
-- [`DescentPair.heckePolyOnForms_liftHeckeRoot_eq_zero`](../../../OneLift/HeckeValues/CharacterLift.lean/27-DescentPair.heckePolyOnForms_liftHeckeRoot_eq_zero.md#frag-3c47dba8) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`exists_heckePolyOnForms_eq_zero`](../../../Congruences/FirstOrder/DenominatorBound.lean/18-exists_heckePolyOnForms_eq_zero.md#frag-47aca46e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`preservesHeckeEigenspaces_toLin_diagonal`](../../../Congruences/FirstOrder/DenominatorBound.lean/35-preservesHeckeEigenspaces_toLin_diagonal.md#frag-c5de37e3) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`span_mem_invtSubmodule_heckePolyOnForms`](../../../Congruences/FirstOrder/DenominatorBound.lean/22-span_mem_invtSubmodule_heckePolyOnForms.md#frag-dcda62a9) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`preservesHeckeEigenspaces_toLin_diagonal`](../../../Congruences/FirstOrder/DenominatorBound.lean/35-preservesHeckeEigenspaces_toLin_diagonal.md#frag-c5de37e3) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`DescentPair.heckePolyOnForms_liftHeckeRoot_eq_zero`](../../../OneLift/HeckeValues/CharacterLift.lean/27-DescentPair.heckePolyOnForms_liftHeckeRoot_eq_zero.md#frag-3c47dba8) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 <!-- /frag:links -->
 
 <a id="frag-502d4003"></a>
 ## 1 · `heckePolyOnForms_eq_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc3ee14c64cd noted=bc3ee14c64cd -->

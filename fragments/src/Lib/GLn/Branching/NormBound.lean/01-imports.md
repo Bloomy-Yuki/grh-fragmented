@@ -35,16 +35,15 @@ content_hash: 1f5cae6fc5de
 <!-- frag:links -->
 **Source:** [`src/Lib/GLn/Branching/NormBound.lean` L2–62](../../../../../../src/Lib/GLn/Branching/NormBound.lean#L2-L62) · **File overview:** [NormBound.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/GLn/SchurModule/LeadingRows.lean`](../../SchurModule/LeadingRows.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-2546b139"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=08aa0b3fe682 noted=08aa0b3fe682 -->
@@ -55,10 +54,7 @@ import Lib.GLn.SchurModule.LeadingRows
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-e33a153f"></a>

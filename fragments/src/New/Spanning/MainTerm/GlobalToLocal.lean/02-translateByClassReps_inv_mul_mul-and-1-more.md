@@ -48,8 +48,8 @@ content_hash: 33975a60ebea
 **Used by:**
 - [`isIntegralOff_of_mem_termsOver`](09-isIntegralOff_of_mem_termsOver.md#frag-87da0b24)
 - [`IsFillingData.cosetAmplitude_eq_kloostermanSum_smul`](30-IsFillingData.cosetAmplitude_eq_kloostermanSum_smul.md#frag-b8fc60a9)
-- [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](../SiegelTopBound.lean/24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-34ad38cc) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le_fiberPairing`](../SiegelTopBound.lean/20-IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le_fiberPai.md#frag-6ea64229) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](../SiegelTopBound.lean/24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-34ad38cc) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-93a2c6f4"></a>

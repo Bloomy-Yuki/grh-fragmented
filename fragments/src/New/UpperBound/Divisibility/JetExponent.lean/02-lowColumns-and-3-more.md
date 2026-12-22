@@ -47,29 +47,29 @@ content_hash: 2d614a70b2bb
 - [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`lowColumns_le`](10-lowColumns_le.md#frag-0ec3e4a6)
-- [`liftLoss`](../ValuationAtNonSplitPrimes.lean/02-liftLoss.md#frag-141da442) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`lowColumnCount_eraseHeightOne`, `lowBoxCount_eraseHeightOne`, `heightOneColumns_eraseHeightOne`](05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-273c6fce)
-- [`sum_card_boxes_le`](../ValuationAtNonSplitPrimes.lean/08-sum_card_boxes_le.md#frag-3406eef3) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`gammaPrime_mul_lowColumns_le`](20-gammaPrime_mul_lowColumns_le.md#frag-44e1f510)
-- [`localPrimeSum_add_le_mul_tsum_partnerTerm_add`](21-localPrimeSum_add_le_mul_tsum_partnerTerm_add.md#frag-46f26dd7)
-- [`min_longRow_add_lowColumns_add_min_lowBoxes_le`](18-min_longRow_add_lowColumns_add_min_lowBoxes_le.md#frag-734f0cf2)
-- [`posPart_sub_weight_le_posPart_longRow`](16-posPart_sub_weight_le_posPart_longRow.md#frag-75f41873)
-- [`IsMarked.card_mul_transferExponent_add_sum_lowColumns_le`](../MarkedPrimes.lean/27-IsMarked.card_mul_transferExponent_add_sum_lowColumns_le.md#frag-98b9589c) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
-- [`IsWeakChainDatum.gaugeLe_restrictedChain_of_isFullMark`](../LocalDivisibility.lean/08-IsWeakChainDatum.gaugeLe_restrictedChain_of_isFullMark.md#frag-9cfc2fbe) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
-- [`IsMarked.sum_neighborExponent_add_neighborCharge_le`](../ValuationAtNonSplitPrimes.lean/13-IsMarked.sum_neighborExponent_add_neighborCharge_le.md#frag-a74e84b7) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`summable_partnerTerm`](04-summable_partnerTerm.md#frag-c312f6c9)
-- [`IsMarked.ω_ofSplitPlaces_mem_raises`](../ValuationAtNonSplitPrimes.lean/14-IsMarked.-_ofSplitPlaces_mem_raises.md#frag-f0c9b048) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`lowColumns_lowBoxes_bounds`](12-lowColumns_lowBoxes_bounds.md#frag-f3334015)
 - [`partnerTerm`](03-partnerTerm.md#frag-ff2dc145)
+- [`summable_partnerTerm`](04-summable_partnerTerm.md#frag-c312f6c9)
+- [`lowColumnCount_eraseHeightOne`, `lowBoxCount_eraseHeightOne`, `heightOneColumns_eraseHeightOne`](05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-273c6fce)
+- [`lowColumns_le`](10-lowColumns_le.md#frag-faa14fd4)
+- [`lowColumns_lowBoxes_bounds`](12-lowColumns_lowBoxes_bounds.md#frag-f3334015)
+- [`posPart_sub_weight_le_posPart_longRow`](16-posPart_sub_weight_le_posPart_longRow.md#frag-75f41873)
+- [`min_longRow_add_lowColumns_add_min_lowBoxes_le`](18-min_longRow_add_lowColumns_add_min_lowBoxes_le.md#frag-734f0cf2)
+- [`gammaPrime_mul_lowColumns_le`](20-gammaPrime_mul_lowColumns_le.md#frag-44e1f510)
+- [`localPrimeSum_add_le_mul_tsum_partnerTerm_add`](21-localPrimeSum_add_le_mul_tsum_partnerTerm_add.md#frag-b46a55e1)
+- [`IsWeakChainDatum.gaugeLe_restrictedChain_of_isFullMark`](../LocalDivisibility.lean/08-IsWeakChainDatum.gaugeLe_restrictedChain_of_isFullMark.md#frag-9cfc2fbe) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`IsMarked.card_mul_transferExponent_add_sum_lowColumns_le`](../MarkedPrimes.lean/27-IsMarked.card_mul_transferExponent_add_sum_lowColumns_le.md#frag-98b9589c) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`liftLoss`](../ValuationAtNonSplitPrimes.lean/02-liftLoss.md#frag-141da442) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`sum_card_boxes_le`](../ValuationAtNonSplitPrimes.lean/08-sum_card_boxes_le.md#frag-3406eef3) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsMarked.sum_neighborExponent_add_neighborCharge_le`](../ValuationAtNonSplitPrimes.lean/13-IsMarked.sum_neighborExponent_add_neighborCharge_le.md#frag-a74e84b7) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsMarked.ω_ofSplitPlaces_mem_raises`](../ValuationAtNonSplitPrimes.lean/14-IsMarked.-_ofSplitPlaces_mem_raises.md#frag-f0c9b048) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`mul_weight_le_lowBoxes`](09-mul_weight_le_lowBoxes.md#frag-07c84bb1)
-- [`mul_posPart_weight_le`](17-mul_posPart_weight_le.md#frag-25dd729d)
-- [`one_add_logb_boxes_le`](15-one_add_logb_boxes_le.md#frag-55793cbe)
-- [`boxes_eq_aPlaces_add_low`](13-boxes_eq_aPlaces_add_low.md#frag-85001c10)
 - [`lowBoxes_le`](11-lowBoxes_le.md#frag-db3eb786)
+- [`boxes_eq_aPlaces_add_low`](13-boxes_eq_aPlaces_add_low.md#frag-85001c10)
+- [`one_add_logb_boxes_le`](15-one_add_logb_boxes_le.md#frag-55793cbe)
+- [`mul_posPart_weight_le`](17-mul_posPart_weight_le.md#frag-25dd729d)
+- [`le_divisibilityBound`](22-le_divisibilityBound.md#frag-bb811147)
 - [`IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum`](../LocalDivisibility.lean/06-IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum.md#frag-00232a70) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`mem_raises_neg_divisibilityBound`](../ValuationAtNonSplitPrimes.lean/03-mem_raises_neg_divisibilityBound.md#frag-34ad32ba) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`le_divisibilityBound`](22-le_divisibilityBound.md#frag-46b54f10)
 - [`boxes_sub_boxes_eraseHeightOne`](14-boxes_sub_boxes_eraseHeightOne.md#frag-623f644a)
 <!-- /frag:links -->
 

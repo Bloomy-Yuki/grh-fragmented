@@ -41,25 +41,25 @@ content_hash: 9e9d3a8ebd6a
 - [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 
 **Used by:**
-- [`SidePairing.exists_stop_of_isLongGap`](21-SidePairing.exists_stop_of_isLongGap.md#frag-071d08fc)
-- [`pointsOver_cutOrders_nonempty`](16-pointsOver_cutOrders_nonempty.md#frag-459a5b33)
-- [`SidePairing.isScaledCupCoboundary_any_pattern`](36-SidePairing.isScaledCupCoboundary_any_pattern.md#frag-6b01f173)
-- [`killsCokernel_of_isKillingCut`](14-killsCokernel_of_isKillingCut.md#frag-84f39a70)
-- [`SidePairing.isScaledCupCoboundary_sparse_thick`](30-SidePairing.isScaledCupCoboundary_sparse_thick.md#frag-85e0a805)
-- [`killsCokernel_zero_of_next_le`](13-killsCokernel_zero_of_next_le.md#frag-86acd2d9)
-- [`exists_mem_pointsOver_ruleBound_le_of_isLongGap`](20-exists_mem_pointsOver_ruleBound_le_of_isLongGap.md#frag-b4cdaf3b)
 - [`CutSizes.sum_cost_windowSteps_le`](11-CutSizes.sum_cost_windowSteps_le.md#frag-c98a4ae9)
-- [`SidePairing.isScaledCupCoboundary_of_cut_windows`](24-SidePairing.isScaledCupCoboundary_of_cut_windows.md#frag-cc5fc41b)
-- [`_root_.New.Lift.KummerChart.cutSizes_of_isUnramified`](31-_root_.New.Lift.KummerChart.cutSizes_of_isUnramified.md#frag-d33072d5)
+- [`killsCokernel_zero_of_next_le`](13-killsCokernel_zero_of_next_le.md#frag-86acd2d9)
+- [`killsCokernel_of_isKillingCut`](14-killsCokernel_of_isKillingCut.md#frag-84f39a70)
+- [`pointsOver_cutOrders_nonempty`](16-pointsOver_cutOrders_nonempty.md#frag-459a5b33)
 - [`pointsOver_longGapDepth_nonempty`](18-pointsOver_longGapDepth_nonempty.md#frag-d6aaeb22)
+- [`exists_mem_pointsOver_ruleBound_le_of_isLongGap`](20-exists_mem_pointsOver_ruleBound_le_of_isLongGap.md#frag-b4cdaf3b)
+- [`SidePairing.exists_stop_of_isLongGap`](21-SidePairing.exists_stop_of_isLongGap.md#frag-071d08fc)
+- [`SidePairing.isScaledCupCoboundary_of_cut_windows`](24-SidePairing.isScaledCupCoboundary_of_cut_windows.md#frag-cc5fc41b)
 - [`_root_.New.Lift.KummerChart.cutSizes_zero_shift`](25-_root_.New.Lift.KummerChart.cutSizes_zero_shift.md#frag-faee43ed)
+- [`SidePairing.isScaledCupCoboundary_sparse_thick`](30-SidePairing.isScaledCupCoboundary_sparse_thick.md#frag-85e0a805)
+- [`_root_.New.Lift.KummerChart.cutSizes_of_isUnramified`](31-_root_.New.Lift.KummerChart.cutSizes_of_isUnramified.md#frag-d33072d5)
+- [`SidePairing.isScaledCupCoboundary_any_pattern`](36-SidePairing.isScaledCupCoboundary_any_pattern.md#frag-6b01f173)
 <!-- /frag:links -->
 
 <a id="frag-cd5c4787"></a>
 ## 1 · `CutSizes` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5e8fc5cc245f noted=5e8fc5cc245f -->

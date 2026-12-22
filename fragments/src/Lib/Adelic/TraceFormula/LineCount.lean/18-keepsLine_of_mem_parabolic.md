@@ -49,7 +49,7 @@ content_hash: 8d53490d906e
 ## 1 · `keepsLine_of_mem_parabolic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=10356f12fb3b noted=10356f12fb3b -->

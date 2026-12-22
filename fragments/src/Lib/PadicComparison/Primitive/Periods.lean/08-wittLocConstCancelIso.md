@@ -41,15 +41,15 @@ content_hash: 7f87b5ecf12b
 - [`tmul_ext`](../../Descent/TestCategory.lean/35-tmul_ext.md#frag-bdfc6aa6) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
-- [`primitivePeriodMap_isBijective`](13-primitivePeriodMap_isBijective.md#frag-345cf9a7)
 - [`primitivePeriodMap`](09-wittToPeriodAlg-and-1-more.md#frag-3dba3cb7)
+- [`primitivePeriodMap_isBijective`](13-primitivePeriodMap_isBijective.md#frag-345cf9a7)
 <!-- /frag:links -->
 
 <a id="frag-1074f3cc"></a>
 ## 1 · `wittLocConstCancelIso` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=73d70d638a61 noted=73d70d638a61 -->

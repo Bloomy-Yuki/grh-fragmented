@@ -43,18 +43,18 @@ content_hash: 3e068efa302a
 
 **Used by:**
 - [`map_pullbackAlong`](20-map_pullbackAlong-and-9-more.md#frag-1ce84f66)
-- [`extension`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/10-extension.md#frag-233ae1f8) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
-- [`TotalH.extClass_sign_comm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/04-TotalH.extClass_sign_comm.md#frag-2f680fae) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
-- [`TotalH.cup_comp_homClass_left`](28-TotalH.cup_comp_homClass_left-and-1-more.md#frag-356d269c)
-- [`integrate_mul_cupClass`](../../../PadicComparison/Duality/LineIntegration.lean/17-integrate_mul_cupClass.md#frag-5383efdc) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_true`](../../../PadicComparison/HodgeTate/Map.lean/24-HodgeTatePair.cup_comp_tensorContractionCocycle_-_true.md#frag-68602604) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_false`](../../../PadicComparison/HodgeTate/Map.lean/25-HodgeTatePair.cup_comp_tensorContractionCocycle_-_false.md#frag-8603ae28) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`projLine`](../../ProjectiveLine/ChernClass.lean/23-projLine.md#frag-8aee368c) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`map_comp_assoc`](21-smul_eq_comp-and-6-more.md#frag-9330fed4)
-- [`pairAlg`](../../../PadicComparison/HodgeTate/Map.lean/08-pairAlg.md#frag-a1174d6e) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`map_foldr_etaAt`](../../../PadicComparison/Duality/LineIntegration.lean/11-map_foldr_etaAt.md#frag-ae993cc0) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`TotalH.cup_comp_homClass_left`](28-TotalH.cup_comp_homClass_left-and-1-more.md#frag-356d269c)
+- [`projLine`](../../ProjectiveLine/ChernClass.lean/23-projLine.md#frag-8aee368c) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`exists_isTodaCancellation`](../../ProjectiveLine/TiltedLineFormula.lean/16-exists_isTodaCancellation.md#frag-cb094efe) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`isLerayHirschBasis_lineBasis_of_injective`](../../ProjectiveLine/TiltedLineFormula.lean/19-isLerayHirschBasis_lineBasis_of_injective.md#frag-f9390980) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`map_foldr_etaAt`](../../../PadicComparison/Duality/LineIntegration.lean/11-map_foldr_etaAt.md#frag-ae993cc0) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`integrate_mul_cupClass`](../../../PadicComparison/Duality/LineIntegration.lean/17-integrate_mul_cupClass.md#frag-5383efdc) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`TotalH.extClass_sign_comm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/04-TotalH.extClass_sign_comm.md#frag-2f680fae) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
+- [`extension`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/10-extension.md#frag-233ae1f8) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
+- [`pairAlg`](../../../PadicComparison/HodgeTate/Map.lean/08-pairAlg.md#frag-a1174d6e) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_true`](../../../PadicComparison/HodgeTate/Map.lean/24-HodgeTatePair.cup_comp_tensorContractionCocycle_-_true.md#frag-68602604) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_false`](../../../PadicComparison/HodgeTate/Map.lean/25-HodgeTatePair.cup_comp_tensorContractionCocycle_-_false.md#frag-8603ae28) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-8349222d"></a>

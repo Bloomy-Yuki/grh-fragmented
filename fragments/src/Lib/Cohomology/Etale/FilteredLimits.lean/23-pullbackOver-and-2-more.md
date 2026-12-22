@@ -44,13 +44,13 @@ content_hash: c5913ec59cbc
 - [`onTests`](12-onTests.md#frag-4b462c19)
 
 **Used by:**
-- [`IsCohomContinuous.of_hasCohomDenseImage`](30-IsCohomContinuous.of_hasCohomDenseImage.md#frag-2ad1a2a8)
 - [`baseChangeFunctor`](27-baseChangeFunctor-and-1-more.md#frag-6c90ab60)
 - [`IsCohomContinuous.isFilteredColimit_adjoin`](28-IsCohomContinuous.isFilteredColimit_adjoin.md#frag-8483e76d)
-- [`IsCohomContinuous.isFilteredColimit_antitoneFamily`](26-IsCohomContinuous.isFilteredColimit_antitoneFamily.md#frag-102b2087)
-- [`IsRelAffine.hasCohomDenseImage_of_lifts`](../ProperFunctors.lean/18-IsRelAffine.hasCohomDenseImage_of_lifts.md#frag-1947bfe0) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`IsCohomContinuous.of_hasCohomDenseImage`](30-IsCohomContinuous.of_hasCohomDenseImage.md#frag-2ad1a2a8)
 - [`IsCohomContinuous.of_isRelAffine`](24-IsCohomContinuous.of_isRelAffine.md#frag-b3d752aa)
+- [`IsCohomContinuous.isFilteredColimit_antitoneFamily`](26-IsCohomContinuous.isFilteredColimit_antitoneFamily.md#frag-102b2087)
 - [`IsTestCohomEquiv.of_connected`](../ProperFunctors.lean/17-IsTestCohomEquiv.of_connected.md#frag-e189730a) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`IsRelAffine.hasCohomDenseImage_of_lifts`](../ProperFunctors.lean/18-IsRelAffine.hasCohomDenseImage_of_lifts.md#frag-1947bfe0) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`isCohomContinuous`](../ProperFunctors.lean/26-isCohomContinuous.md#frag-ece3a949) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 <!-- /frag:links -->
 

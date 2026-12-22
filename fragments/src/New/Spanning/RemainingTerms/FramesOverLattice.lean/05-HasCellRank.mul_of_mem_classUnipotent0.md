@@ -48,7 +48,7 @@ content_hash: c645bc9d140b
 ## 1 · `HasCellRank.mul_of_mem_classUnipotent₀` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f76ffcd79881 noted=f76ffcd79881 -->

@@ -42,16 +42,16 @@ content_hash: 19bbcd150b14
 - [`absNorm_span_natCast_eq_pow_numInfPlaces`](14-absNorm_span_natCast_eq_pow_numInfPlaces.md#frag-08cca921)
 
 **Used by:**
-- [`M_pow_mul_card_mul_exp_le`](../DefiniteKernelSize.lean/11-M_pow_mul_card_mul_exp_le.md#frag-2c4a8ed6) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
 - [`firstFactorSize_sq_le_exp`](../../../OneLift/ComparisonOperator/FirstFactors.lean/05-firstFactorSize_sq_le_exp.md#frag-5bfdf778) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`M_pow_denominatorExponent_sq_mul_le_exp`](../../../OneLift/ComparisonOperator/GluingMaps.lean/40-M_pow_denominatorExponent_sq_mul_le_exp.md#frag-bf902ec7) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`M_pow_mul_card_mul_exp_le`](../DefiniteKernelSize.lean/11-M_pow_mul_card_mul_exp_le.md#frag-2c4a8ed6) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-b788f352"></a>
 ## 1 · `_root_.New.Modulus.card_residueRing_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2821fc3e55d6 noted=2821fc3e55d6 -->

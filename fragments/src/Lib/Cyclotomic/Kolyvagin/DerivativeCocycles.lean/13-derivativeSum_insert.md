@@ -41,8 +41,8 @@ content_hash: 2ce9dce117a4
 - [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 
 **Used by:**
-- [`derivativeSum_commutatorLog_eq_of_isJacobiFamily`](31-derivativeSum_commutatorLog_eq_of_isJacobiFamily.md#frag-3f27b8f8)
 - [`cyclotomicPowDirichlet_smul_derivativeSum`](14-cyclotomicPowDirichlet_smul_derivativeSum.md#frag-a901a6c1)
+- [`derivativeSum_commutatorLog_eq_of_isJacobiFamily`](31-derivativeSum_commutatorLog_eq_of_isJacobiFamily.md#frag-3f27b8f8)
 - [`exists_mem_inertiaGroup_derivativeSum_insert_eq_of_isJacobiFamily`](38-exists_mem_inertiaGroup_derivativeSum_insert_eq_of_isJacobiF.md#frag-fc70c89d)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 2ce9dce117a4
 ## 1 · `derivativeSum_insert` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cf3a2d8ea82a noted=cf3a2d8ea82a -->

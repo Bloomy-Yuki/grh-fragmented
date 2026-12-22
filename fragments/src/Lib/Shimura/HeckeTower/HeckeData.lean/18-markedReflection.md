@@ -40,24 +40,24 @@ content_hash: abc255e53ba4
 
 **Used by:**
 - [`markedReflection_eq_aeval`, `eigenReflection_eq_ite`](19-markedReflection_eq_aeval-and-1-more.md#frag-2bb5708f)
-- [`isReflection_markedReflection_and_exists_eq_iff`](../../Transfer/MarkedPairs.lean/07-isReflection_markedReflection_and_exists_eq_iff.md#frag-3c9dba5f) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
-- [`IsFixedPair.conj`](../../Transfer/Lefschetz.lean/11-IsFixedPair.conj.md#frag-47f9bc99) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`isReflection_markedReflection`](../../Transfer/MarkedPairs.lean/05-isReflection_markedReflection.md#frag-60806dc1) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
-- [`exists_conj_diagonal_markedReflection`](../../Transfer/MarkedPairs.lean/04-exists_conj_diagonal_markedReflection.md#frag-6a31a8b9) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
-- [`IsBallFamily`](../../Uniformisation/BallModel.lean/26-IsBallFamily.md#frag-7099d777) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`exists_eq_markedReflection_iff_of_ratConj_eq`](../../Transfer/MarkedPairs.lean/06-exists_eq_markedReflection_iff_of_ratConj_eq.md#frag-794a5a2c) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
+- [`New.Variety.Model`](../Model.lean/02-New.Variety.Model.md#frag-fbf5c99a) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../../IntegralModel/TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-e7f4a83c) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`IsFixedPair`](../../Transfer/Lefschetz.lean/10-IsFixedPair.md#frag-97d1cfbf) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`IsFixedPair.conj`](../../Transfer/Lefschetz.lean/11-IsFixedPair.conj.md#frag-47f9bc99) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 - [`existsUnique_isFixedPair`](../../Transfer/Lefschetz.lean/12-existsUnique_isFixedPair.md#frag-a7e0c440) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 - [`IsFixedPair.isSignedFrame`](../../Transfer/Lefschetz.lean/16-IsFixedPair.isSignedFrame.md#frag-c845e6e9) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../../IntegralModel/TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-e7f4a83c) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`New.Variety.Model`](../Model.lean/02-New.Variety.Model.md#frag-fbf5c99a) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`exists_conj_diagonal_markedReflection`](../../Transfer/MarkedPairs.lean/04-exists_conj_diagonal_markedReflection.md#frag-6a31a8b9) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
+- [`isReflection_markedReflection`](../../Transfer/MarkedPairs.lean/05-isReflection_markedReflection.md#frag-60806dc1) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
+- [`exists_eq_markedReflection_iff_of_ratConj_eq`](../../Transfer/MarkedPairs.lean/06-exists_eq_markedReflection_iff_of_ratConj_eq.md#frag-d2bb70ba) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
+- [`isReflection_markedReflection_and_exists_eq_iff`](../../Transfer/MarkedPairs.lean/07-isReflection_markedReflection_and_exists_eq_iff.md#frag-3c9dba5f) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
+- [`IsBallFamily`](../../Uniformisation/BallModel.lean/26-IsBallFamily.md#frag-7099d777) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-6bc821b1"></a>
 ## 1 · `markedReflection` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=36ee54168363 noted=36ee54168363 -->

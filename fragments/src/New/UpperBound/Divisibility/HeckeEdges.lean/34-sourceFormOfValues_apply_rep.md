@@ -58,7 +58,7 @@ content_hash: c6a1c463ec98
 ## 1 · `sourceFormOfValues_apply_rep` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=948fa68d10f9 noted=948fa68d10f9 -->

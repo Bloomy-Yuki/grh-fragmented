@@ -48,7 +48,7 @@ content_hash: 9c5e894cd29f
 ## 1 · `weylKernel_symm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0559a0b230d6 noted=0559a0b230d6 -->

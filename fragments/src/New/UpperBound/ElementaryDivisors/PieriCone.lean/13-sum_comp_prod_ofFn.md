@@ -45,7 +45,7 @@ content_hash: 07e0e76d4c9d
 ## 1 · `sum_comp_prod_ofFn` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=152115d7a9f7 noted=152115d7a9f7 -->

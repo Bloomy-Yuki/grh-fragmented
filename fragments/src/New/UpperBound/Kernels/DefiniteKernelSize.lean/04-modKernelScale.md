@@ -45,9 +45,9 @@ content_hash: e3495bc28ec8
 - [`jetScale`](../../../Derivatives/Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 
 **Used by:**
-- [`norm_modKernelScale_mul_modKernelStdSpace_le`](12-norm_modKernelScale_mul_modKernelStdSpace_le.md#frag-59123c27)
 - [`modKernelScale_ne_zero`](05-modKernelScale_ne_zero.md#frag-777f497d)
 - [`norm_modKernelScale_mul_modKernelStdSpace_le_one`](07-norm_modKernelScale_mul_modKernelStdSpace_le_one.md#frag-8f842a54)
+- [`norm_modKernelScale_mul_modKernelStdSpace_le`](12-norm_modKernelScale_mul_modKernelStdSpace_le.md#frag-dbd6c661)
 - [`exists_ne_zero_isModKernelScale`](14-exists_ne_zero_isModKernelScale.md#frag-f8010c74)
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: e3495bc28ec8
 ## 1 · `modKernelScale` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eb7877575869 noted=eb7877575869 -->

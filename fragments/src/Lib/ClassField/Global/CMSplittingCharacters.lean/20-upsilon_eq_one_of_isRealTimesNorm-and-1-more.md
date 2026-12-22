@@ -44,8 +44,8 @@ content_hash: 672b1b0c931c
 - [`upsilon_toAdele`](../../../Adelic/Adeles/LocalFactors.lean/06-upsilon_toAdele.md#frag-2684576c) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
 **Used by:**
-- [`upsilon_eq_quadraticIdeleChar`](24-upsilon_eq_quadraticIdeleChar.md#frag-26f9c05b)
 - [`isRealTimesNorm_of_upsilon_eq_one`](23-isRealTimesNorm_of_upsilon_eq_one.md#frag-b429dc62)
+- [`upsilon_eq_quadraticIdeleChar`](24-upsilon_eq_quadraticIdeleChar.md#frag-26f9c05b)
 - [`exists_signs_of_upsilon_eq_one`](21-exists_signs_of_upsilon_eq_one.md#frag-c0d755a2)
 <!-- /frag:links -->
 

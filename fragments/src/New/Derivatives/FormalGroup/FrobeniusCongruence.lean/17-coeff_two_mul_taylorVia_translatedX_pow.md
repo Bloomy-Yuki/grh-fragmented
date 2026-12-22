@@ -51,7 +51,7 @@ content_hash: 954ea65b161b
 ## 1 · `coeff_two_mul_taylorVia_translatedX_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=63e1b43ff8b8 noted=63e1b43ff8b8 -->

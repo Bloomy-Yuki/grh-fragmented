@@ -34,7 +34,7 @@
 | 22 | [`heckeFun_mem_levelSpace`](22-heckeFun_mem_levelSpace.md) | lemma | 435–450 | — | — | ⬜ | *not described yet* |
 | 23 | [`IsHeckeFunction.heckeFun_mem`](23-IsHeckeFunction.heckeFun_mem.md) | lemma | 453–465 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Base.lean](../../../Base.lean/README.md)
+**Uses files:** [`src/Lib/Base.lean`](../../../Base.lean/README.md)
 
-**Used by files:** [ClassSums.lean](../ClassSums.lean/README.md) · [LevelAlgebra.lean](../../TraceFormula/LevelAlgebra.lean/README.md) · [Defs.lean](../../Unitary/Defs.lean/README.md) · [IntegralLattices.lean](../../../General/LinearAlgebra/IntegralLattices.lean/README.md) · [HaarNormalisation.lean](../../../General/Measure/HaarNormalisation.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Hecke/ClassSums.lean`](../ClassSums.lean/README.md) · [`src/Lib/Adelic/TraceFormula/LevelAlgebra.lean`](../../TraceFormula/LevelAlgebra.lean/README.md) · [`src/Lib/Adelic/Unitary/Defs.lean`](../../Unitary/Defs.lean/README.md) · [`src/Lib/General/LinearAlgebra/IntegralLattices.lean`](../../../General/LinearAlgebra/IntegralLattices.lean/README.md) · [`src/Lib/General/Measure/HaarNormalisation.lean`](../../../General/Measure/HaarNormalisation.lean/README.md)
 <!-- /frag:index -->

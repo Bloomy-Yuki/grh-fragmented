@@ -45,8 +45,8 @@ content_hash: 35e155a87e8f
 - [`firstMinimum_le`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/17-firstMinimum_le-and-1-more.md#frag-13f13042) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 
 **Used by:**
-- [`tsum_inv_norm_realCoord_pow_le`](09-tsum_inv_norm_realCoord_pow_le.md#frag-1221ceef)
 - [`le_norm_realCoord_sub`](08-le_norm_realCoord_sub.md#frag-49fa0ac2)
+- [`tsum_inv_norm_realCoord_pow_le`](09-tsum_inv_norm_realCoord_pow_le.md#frag-1221ceef)
 <!-- /frag:links -->
 
 <a id="frag-5c34342a"></a>

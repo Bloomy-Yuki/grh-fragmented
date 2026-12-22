@@ -35,16 +35,15 @@ content_hash: 3ec9c3c35491
 <!-- frag:links -->
 **Source:** [`src/New/Appendix/DiscreteSeries/SteepParameters.lean` L2–40](../../../../../../src/New/Appendix/DiscreteSeries/SteepParameters.lean#L2-L40) · **File overview:** [SteepParameters.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/LinearAlgebra/MatricesNearIdentity.lean`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-5242877e"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ea728df4d657 noted=ea728df4d657 -->
@@ -55,10 +54,7 @@ import Lib.General.LinearAlgebra.MatricesNearIdentity
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-9fb04e5d"></a>

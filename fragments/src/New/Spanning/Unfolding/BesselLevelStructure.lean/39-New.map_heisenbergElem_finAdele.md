@@ -52,7 +52,7 @@ content_hash: b59d6b6cc04b
 ## 1 · `New.map_heisenbergElem_finAdele` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7901b4039945 noted=7901b4039945 -->

@@ -46,11 +46,11 @@ content_hash: 257dbe40b85c
 - [`atPlace_ofSplitPlace_of_ne`](../ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-1a4dce28) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
+- [`isCuspidalAt_convIndicator_tupleIdem`](../../TraceFormula/CuspidalType.lean/12-isCuspidalAt_convIndicator_tupleIdem.md#frag-d33742b3) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
 - [`exists_reduceFamily_eq`](26-exists_reduceFamily_eq.md#frag-16a82ebd)
-- [`hasTwistParahoricType_levelSpace`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/15-hasTwistParahoricType_levelSpace.md#frag-51e295e5) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`residueRep_mulSingle`](../../../GaloisRep/TaylorWiles.lean/30-residueRep_mulSingle.md#frag-739f0a0d) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`hasParahoricType_chosenGLRep`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/02-hasParahoricType_chosenGLRep.md#frag-b2b9b5e5) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`isCuspidalAt_convIndicator_tupleIdem`](../../TraceFormula/CuspidalType.lean/12-isCuspidalAt_convIndicator_tupleIdem.md#frag-d33742b3) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
+- [`hasTwistParahoricType_levelSpace`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/15-hasTwistParahoricType_levelSpace.md#frag-51e295e5) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`exists_isMainSummand_descentPair`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 <!-- /frag:links -->
 
@@ -58,7 +58,7 @@ content_hash: 257dbe40b85c
 ## 1 · `reduceFamily_ofSplitPlace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e016377324ce noted=e016377324ce -->

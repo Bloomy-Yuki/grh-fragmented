@@ -45,19 +45,19 @@ content_hash: 1b9e76e6e65e
 - [`adeleMatrix_ratEmbed`](../../Adeles/StrongApproximation.lean/03-adeleMatrix_ratEmbed.md#frag-52db25eb) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 
 **Used by:**
-- [`exists_siegel_set`](../../../SiegelWeil/Formula/WeilRange.lean/04-exists_siegel_set.md#frag-3ad3749d) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`exists_isometry_orthogonal`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/16-exists_isometry_orthogonal.md#frag-68a7bba2) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`exists_agreesWithStringMap`](../../../Weil/Periods/BesselIntegral.lean/19-exists_agreesWithStringMap.md#frag-83d5fc8d) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`splittingLine_mem_orbit`](../../../SiegelWeil/Tower/ConstantTerm.lean/37-splittingLine_mem_orbit.md#frag-96bb8fd3) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`exists_unitary_mul_eq_of_isotropic`](../../Witt/IwasawaDecomposition.lean/20-exists_unitary_mul_eq_of_isotropic.md#frag-bc7000a6) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
-- [`exists_col_k_mem_latticeBall`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/08-exists_col_k_mem_latticeBall.md#frag-cde84e7f) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`New.Space.exists_splitting`](../../Witt/IwasawaDecomposition.lean/08-New.Space.exists_splitting.md#frag-f6dbc9ea) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [`exists_unitary_mul_eq_of_isotropic`](../../Witt/IwasawaDecomposition.lean/20-exists_unitary_mul_eq_of_isotropic.md#frag-bc7000a6) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [`exists_isometry_orthogonal`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/16-exists_isometry_orthogonal.md#frag-68a7bba2) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`exists_siegel_set`](../../../SiegelWeil/Formula/WeilRange.lean/04-exists_siegel_set.md#frag-3ad3749d) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`splittingLine_mem_orbit`](../../../SiegelWeil/Tower/ConstantTerm.lean/37-splittingLine_mem_orbit.md#frag-96bb8fd3) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`exists_agreesWithStringMap`](../../../Weil/Periods/BesselIntegral.lean/19-exists_agreesWithStringMap.md#frag-83d5fc8d) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 - [`_root_.New.Space.gram_eq_iff_mem_orbit`](../../../Weil/Periods/DescentVanishing.lean/10-_root_.New.Space.gram_eq_iff_mem_orbit.md#frag-ff4dbab6) · `src/Lib/Weil/Periods/DescentVanishing.lean`
-- [`vecAtPoint_move_mulVec`](../../TraceFormula/Stretch.lean/02-vecAtPoint_move_mulVec.md#frag-0b881346) · `src/Lib/Adelic/TraceFormula/Stretch.lean`
-- [`New.Space.exists_isLastColumn`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/11-New.Space.exists_isLastColumn.md#frag-4c69d4ac) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
-- [`exists_smul_mulVec_mem_latticeBall`](../../Reduction/FirstMinimumShortBases.lean/21-exists_smul_mulVec_mem_latticeBall.md#frag-8f31400c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
-- [`mem_lineStabilizer_iff`](../../../SiegelWeil/Tower/ConstantTerm.lean/24-mem_lineStabilizer_iff.md#frag-a25bb6aa) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`exists_col_k_mem_latticeBall`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/08-exists_col_k_mem_latticeBall.md#frag-cde84e7f) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`move_ratEmbed_mul_vecAtPoint_mulVec`](../../Reduction/FirstMinimumShortBases.lean/13-move_ratEmbed_mul_vecAtPoint_mulVec.md#frag-d6b46d3b) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`exists_smul_mulVec_mem_latticeBall`](../../Reduction/FirstMinimumShortBases.lean/21-exists_smul_mulVec_mem_latticeBall.md#frag-8f31400c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`vecAtPoint_move_mulVec`](../../TraceFormula/Stretch.lean/02-vecAtPoint_move_mulVec.md#frag-0b881346) · `src/Lib/Adelic/TraceFormula/Stretch.lean`
+- [`mem_lineStabilizer_iff`](../../../SiegelWeil/Tower/ConstantTerm.lean/24-mem_lineStabilizer_iff.md#frag-a25bb6aa) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`New.Space.exists_isLastColumn`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/11-New.Space.exists_isLastColumn.md#frag-4c69d4ac) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-7325f466"></a>

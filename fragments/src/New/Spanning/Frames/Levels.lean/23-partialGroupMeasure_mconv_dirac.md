@@ -53,8 +53,8 @@ content_hash: f0549a67f26b
 
 **Used by:**
 - [`isMulRightInvariant_groupMeasure`](24-isMulRightInvariant_groupMeasure.md#frag-29a36ce6)
-- [`identDistrib_unfoldedPairing`](../TopCorrelation.lean/29-identDistrib_unfoldedPairing.md#frag-9212965b) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`lintegral_partialGroupMeasure_weylElem_inv_mul`](29-lintegral_partialGroupMeasure_weylElem_inv_mul.md#frag-c6f787db)
+- [`identDistrib_unfoldedPairing`](../TopCorrelation.lean/29-identDistrib_unfoldedPairing.md#frag-9212965b) · `src/New/Spanning/Frames/TopCorrelation.lean`
 <!-- /frag:links -->
 
 <a id="frag-b369abe6"></a>

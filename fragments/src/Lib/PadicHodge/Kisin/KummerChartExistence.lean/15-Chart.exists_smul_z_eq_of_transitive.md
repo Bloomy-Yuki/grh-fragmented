@@ -52,7 +52,7 @@ content_hash: b07385c2428a
 ## 1 · `Chart.exists_smul_z_eq_of_transitive` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3aa9d6c4e25a noted=3aa9d6c4e25a -->

@@ -56,7 +56,7 @@ content_hash: 874d1176bb85
 ## 1 · `classWeight` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8213a71e02dd noted=8213a71e02dd -->

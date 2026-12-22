@@ -52,7 +52,7 @@ content_hash: 60cafe5f3260
 ## 1 · `IsTwistedLattice.twistRep_apply_eq_of_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c8c9bfa8c0da noted=c8c9bfa8c0da -->

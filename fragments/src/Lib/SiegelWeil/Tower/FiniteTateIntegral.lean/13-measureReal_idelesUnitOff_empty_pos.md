@@ -50,7 +50,7 @@ content_hash: b31a22d23b91
 ## 1 · `measureReal_idelesUnitOff_empty_pos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=291fe46007fe noted=291fe46007fe -->

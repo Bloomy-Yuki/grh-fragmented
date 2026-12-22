@@ -46,16 +46,16 @@ content_hash: cf913e04b076
 - [`algebraMap_mem_hodgeFil_zero`](../../TateSen.lean/12-mem_hodgeFil-and-3-more.md#frag-42917478) · `src/Lib/PadicHodge/TateSen.lean`
 
 **Used by:**
+- [`coord_mem_hodgeFil_zero_and_mem_valueField`](../FrameTheorem.lean/14-coord_mem_hodgeFil_zero_and_mem_valueField.md#frag-f67aa8b7) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`JumpLattice.kisinModule_eq_span_of_trivial`](../../../../New/Congruences/Lifting/CupProductBound.lean/20-JumpLattice.kisinModule_eq_span_of_trivial.md#frag-90e51c69) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`mem_withOrders_stdOrders_iff`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/14-mem_withOrders_stdOrders_iff.md#frag-db92b69f) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`coord_mem_hodgeFil_zero_and_mem_valueField`](../FrameTheorem.lean/14-coord_mem_hodgeFil_zero_and_mem_valueField.md#frag-f67aa8b7) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-a8231bb8"></a>
 ## 1 · `mem_hodgeFil_zero_and_mem_valueField_zero_of_fixed` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e3476e47a279 noted=e3476e47a279 -->

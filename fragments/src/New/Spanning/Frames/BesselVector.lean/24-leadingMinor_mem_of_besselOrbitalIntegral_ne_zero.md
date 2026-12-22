@@ -55,7 +55,7 @@ content_hash: 8efc7568c079
 ## 1 · `leadingMinor_mem_of_besselOrbitalIntegral_ne_zero` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f72572d31a97 noted=f72572d31a97 -->

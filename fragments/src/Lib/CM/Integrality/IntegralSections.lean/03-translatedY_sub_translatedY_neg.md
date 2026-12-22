@@ -43,15 +43,15 @@ content_hash: 8764c539b773
 - [`deriv_translatedX`, `translatedX_neg`](../../Sigma/ThetaSections.lean/12-g3_eq-and-4-more.md#frag-1873aba3) · `src/Lib/CM/Sigma/ThetaSections.lean`
 
 **Used by:**
-- [`norm_coeff_le_one_of_hasIntegralValues`](24-norm_coeff_le_one_of_hasIntegralValues.md#frag-2007ecf9)
 - [`eq_zero_of_even_of_eq_theta_pow_mul_eval`](06-eq_zero_of_even_of_eq_theta_pow_mul_eval.md#frag-553fb9b8)
+- [`norm_coeff_le_one_of_hasIntegralValues`](24-norm_coeff_le_one_of_hasIntegralValues.md#frag-2007ecf9)
 <!-- /frag:links -->
 
 <a id="frag-9b950632"></a>
 ## 1 · `translatedY_sub_translatedY_neg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e526e951143 noted=7e526e951143 -->

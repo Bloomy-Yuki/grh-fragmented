@@ -47,11 +47,11 @@ content_hash: 08631247c929
 - [`Space.adelicCombination_surjective`, `Space.continuous_adelicCombination`](15-Space.continuous_adelicCombination-and-1-more.md#frag-642cc43c)
 
 **Used by:**
-- [`Space.exists_norm_sub_subspaceMean_le`](28-Space.exists_norm_sub_subspaceMean_le.md#frag-2b834020)
 - [`Space.subspaceMean`](18-Space.subspaceMean.md#frag-2e6bab7b)
-- [`Space.subspaceMean_rho`](23-Space.subspaceMean_rho.md#frag-6f958424)
 - [`Space.subspaceMean_span_range`](19-Space.subspaceMean_span_range.md#frag-9bd86d56)
 - [`Space.exists_eq_subspaceMean`](22-Space.exists_eq_subspaceMean.md#frag-a168ae68)
+- [`Space.subspaceMean_rho`](23-Space.subspaceMean_rho.md#frag-6f958424)
+- [`Space.exists_norm_sub_subspaceMean_le`](28-Space.exists_norm_sub_subspaceMean_le.md#frag-2b834020)
 <!-- /frag:links -->
 
 <a id="frag-26f90124"></a>

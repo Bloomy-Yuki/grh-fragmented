@@ -40,13 +40,13 @@ content_hash: 63ff675c7b62
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
 **Used by:**
-- [`lowerSemicontinuousAt_entryDensity`](27-lowerSemicontinuousAt_entryDensity.md#frag-27ca2694)
-- [`densitySum_succ_le`](28-densitySum_succ_le.md#frag-78d81165)
 - [`entryDensity_scaledEntry`](25-entryDensity_scaledEntry.md#frag-89b4f279)
-- [`sieve`](51-sieve.md#frag-aaf1ea06)
 - [`entryDensity_nonneg`](26-scaledHead_snoc-and-1-more.md#frag-d70805ad)
+- [`lowerSemicontinuousAt_entryDensity`](27-lowerSemicontinuousAt_entryDensity.md#frag-296f0915)
+- [`densitySum_succ_le`](28-densitySum_succ_le.md#frag-78d81165)
+- [`sieve`](51-sieve.md#frag-aaf1ea06)
+- [`re_sum_sum_le_densitySum_add`](30-re_sum_sum_le_densitySum_add.md#frag-cc9f0149)
 - [`densitySum_succ_le_mul_densitySum_add`](31-densitySum_succ_le_mul_densitySum_add.md#frag-5c4c6330)
-- [`re_sum_sum_le_densitySum_add`](30-re_sum_sum_le_densitySum_add.md#frag-9585c8b7)
 - [`densitySum_le`](32-densitySum_le.md#frag-b3f34acd)
 <!-- /frag:links -->
 

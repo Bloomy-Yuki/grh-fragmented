@@ -42,23 +42,23 @@ content_hash: 4ea6362629d5
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`hasLargeGap_and_dsCoeff_eq_holMinors`](../ThetaKernelEstimates.lean/17-hasLargeGap_and_dsCoeff_eq_holMinors.md#frag-03fea61b) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`flatKernelWeight_antiholomorphicWeight_bounds`](../ProductsSpan.lean/10-flatKernelWeight_antiholomorphicWeight_bounds.md#frag-08830583) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`nStar_pos`, `mul_nStar_add_t_le_halfGap`](15-two_mul_r_le_b-and-4-more.md#frag-18b3a2c2)
-- [`norm_integral_mul_holMinorsPi_mul_le`](../ThetaKernelEstimates.lean/26-norm_integral_mul_holMinorsPi_mul_le.md#frag-30821076) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`two_pow_mul_pow_f_le_b_pow_nStar`](../ThetaKernelEstimates.lean/15-two_pow_mul_pow_f_le_b_pow_nStar.md#frag-34325e01) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`integral_norm_holMinorsPi_mul_pow_le`](../ThetaKernelEstimates.lean/23-integral_norm_holMinorsPi_mul_pow_le.md#frag-51ec09b5) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`exists_choiceFn_approx`](../ProductsSpan.lean/20-exists_choiceFn_approx.md#frag-572768f4) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`mul_nStar_add_t_le_halfGap`, `nStar_pos`](15-two_mul_r_le_b-and-4-more.md#frag-e15af783)
 - [`mul_nStar_le_sum_colsMinus`](22-mul_nStar_le_sum_colsMinus.md#frag-69dcbf91)
-- [`integrable_mul_holMinorsPi`](../ThetaKernelEstimates.lean/24-integrable_mul_holMinorsPi.md#frag-74b065f4) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`integral_norm_holMinorsPi_sq_pos`](../ThetaKernelEstimates.lean/22-integral_norm_holMinorsPi_sq_pos.md#frag-8407c39c) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`norm_apply_one_le_of_forall_isPeak`](../ThetaKernelEstimates.lean/28-norm_apply_one_le_of_forall_isPeak.md#frag-89c4f475) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`flatKernelWeight_antiholomorphicWeight_bounds`](../ProductsSpan.lean/10-flatKernelWeight_antiholomorphicWeight_bounds.md#frag-26f9ddcd) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`inv_pow_twenty_mul_pow_nStar`](../ProductsSpan.lean/16-inv_pow_twenty_mul_pow_nStar.md#frag-b3735c5a) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`two_mul_card_pow_three_le_nStar`](../ThetaKernelEstimates.lean/16-two_mul_card_pow_three_le_nStar-and-1-more.md#frag-ba6e5494) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`integrable_holMinorsPi`](../ThetaKernelEstimates.lean/25-integrable_holMinorsPi.md#frag-c32edafc) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`integrable_norm_holMinorsPi_mul_pow`](../ThetaKernelEstimates.lean/20-integrable_norm_holMinorsPi_mul_pow.md#frag-c729cd3a) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`norm_holMinorsPi_mul_pow_le`](../ThetaKernelEstimates.lean/19-norm_holMinorsPi_mul_pow_le.md#frag-dfa71791) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`exists_choiceFn_approx`](../ProductsSpan.lean/20-exists_choiceFn_approx.md#frag-572768f4) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`eq_zero_of_integral_choiceFn_thetaKernelPairing`](../ProductsSpan.lean/24-eq_zero_of_integral_choiceFn_thetaKernelPairing.md#frag-fbfa1b9f) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`two_pow_mul_pow_f_le_b_pow_nStar`](../ThetaKernelEstimates.lean/15-two_pow_mul_pow_f_le_b_pow_nStar.md#frag-34325e01) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`two_mul_card_pow_three_le_nStar`](../ThetaKernelEstimates.lean/16-two_mul_card_pow_three_le_nStar-and-1-more.md#frag-ba6e5494) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`hasLargeGap_and_dsCoeff_eq_holMinors`](../ThetaKernelEstimates.lean/17-hasLargeGap_and_dsCoeff_eq_holMinors.md#frag-03fea61b) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`norm_holMinorsPi_mul_pow_le`](../ThetaKernelEstimates.lean/19-norm_holMinorsPi_mul_pow_le.md#frag-dfa71791) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`integrable_norm_holMinorsPi_mul_pow`](../ThetaKernelEstimates.lean/20-integrable_norm_holMinorsPi_mul_pow.md#frag-c729cd3a) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`integral_norm_holMinorsPi_sq_pos`](../ThetaKernelEstimates.lean/22-integral_norm_holMinorsPi_sq_pos.md#frag-8407c39c) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`integral_norm_holMinorsPi_mul_pow_le`](../ThetaKernelEstimates.lean/23-integral_norm_holMinorsPi_mul_pow_le.md#frag-e3cc09a6) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`integrable_mul_holMinorsPi`](../ThetaKernelEstimates.lean/24-integrable_mul_holMinorsPi.md#frag-74b065f4) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`integrable_holMinorsPi`](../ThetaKernelEstimates.lean/25-integrable_holMinorsPi.md#frag-c32edafc) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`norm_integral_mul_holMinorsPi_mul_le`](../ThetaKernelEstimates.lean/26-norm_integral_mul_holMinorsPi_mul_le.md#frag-b08df489) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`norm_apply_one_le_of_forall_isPeak`](../ThetaKernelEstimates.lean/28-norm_apply_one_le_of_forall_isPeak.md#frag-89c4f475) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-0ee1890f"></a>

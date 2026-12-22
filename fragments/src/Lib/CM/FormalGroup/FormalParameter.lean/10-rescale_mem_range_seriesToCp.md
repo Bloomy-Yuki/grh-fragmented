@@ -53,10 +53,10 @@ content_hash: e24fc37fe633
 - [`mem_range_seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/04-mem_range_seriesToCp.md#frag-36093e89) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 
 **Used by:**
+- [`exists_rescale_theta_eq_mul_expSubst`](../../../../New/Derivatives/FormalGroup/Exponent.lean/16-exists_rescale_theta_eq_mul_expSubst.md#frag-c0dbd609) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`exists_smul_rescale_negLogThetaPart_sub_rescale_eq`](../../../../New/Derivatives/FormalGroup/Exponent.lean/19-exists_smul_rescale_negLogThetaPart_sub_rescale_eq.md#frag-5c9c1787) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`rescale_mem_range_of_mem_multiSeriesRing`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/14-rescale_mem_range_of_mem_multiSeriesRing.md#frag-7b5b4c45) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`rescale_mem_range_seriesToCp_of_mem_multiSeriesRing`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/32-rescale_mem_range_seriesToCp_of_mem_multiSeriesRing.md#frag-93daf175) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
-- [`exists_rescale_theta_eq_mul_expSubst`](../../../../New/Derivatives/FormalGroup/Exponent.lean/16-exists_rescale_theta_eq_mul_expSubst.md#frag-c0dbd609) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 <!-- /frag:links -->
 
 <a id="frag-95c57117"></a>

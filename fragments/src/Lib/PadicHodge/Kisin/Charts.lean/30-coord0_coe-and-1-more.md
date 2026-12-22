@@ -41,8 +41,8 @@ content_hash: 6fe560fd812e
 - [`exists_adicBasis_coord_eq_self`](28-exists_adicBasis_coord_eq_self.md#frag-efaaa0de)
 
 **Used by:**
-- [`eventually_exists_coeff_eq_of_fixed`](49-eventually_exists_coeff_eq_of_fixed.md#frag-06aa09cb)
 - [`extendedCoord_oneIndex_eq_self`](../Bicommutant.lean/17-extendedCoord_oneIndex_eq_self.md#frag-0cedde05) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`eventually_exists_coeff_eq_of_fixed`](49-eventually_exists_coeff_eq_of_fixed.md#frag-06aa09cb)
 - [`theta_z_dvd_p`](../Bicommutant.lean/05-theta_z_dvd_p-and-1-more.md#frag-300230a1) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`mem_of_fixed_thetaPhiInvS`](48-mem_of_fixed_thetaPhiInvS.md#frag-6c5e2dbe)
 - [`exists_tau_mul_E_eq_mul_epsTilt_pow_sub_one`](../PeriodMatrixBasis.lean/09-exists_tau_mul_E_eq_mul_epsTilt_pow_sub_one.md#frag-e097ca3d) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`

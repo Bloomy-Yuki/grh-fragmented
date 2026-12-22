@@ -40,50 +40,50 @@ content_hash: ea42ea2aaa52
 - [`onePointFunctor`](02-onePointFunctor.md#frag-7a2e18ec)
 
 **Used by:**
-- [`exists_move_kernel_of_eq_imp_eq`](../../PadicComparison/Duality/LineIntegration.lean/08-exists_move_kernel_of_eq_imp_eq.md#frag-06d2c064) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`atSection`, `atSectionMod`, `topPoints`](../../PadicComparison/Duality/LineIntegration.lean/02-projLinePow.component-and-3-more.md#frag-239be6ba) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`IdealFamily.pullToTests`](../ProperBaseChange/Theorem.lean/29-IdealFamily.pullToTests.md#frag-3f760d6c) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`exists_move_kernel`](../../PadicComparison/Duality/LineIntegration.lean/09-exists_move_kernel.md#frag-5aa0d187) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`zerosEquiv`](../../PadicComparison/Duality/LineIntegration.lean/03-zerosEquiv.md#frag-9f510dae) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`extendToZeros_naturality`](../../PadicComparison/Duality/LineIntegration.lean/06-extendToZeros_naturality.md#frag-a5c05433) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`isFiniteLerayHirsch_topPoints_of_surjective`](../../PadicComparison/Duality/LineIntegration.lean/30-isFiniteLerayHirsch_topPoints_of_surjective.md#frag-e4e6b198) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`extendToZeros`](../../PadicComparison/Duality/LineIntegration.lean/04-extendToZeros.md#frag-ebc07f1c) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`isLerayHirschBasis_lineBasis_of_injective`](../ProjectiveLine/TiltedLineFormula.lean/19-isLerayHirschBasis_lineBasis_of_injective.md#frag-f9390980) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`TestOver.structurePt`](../ProjectiveLine/ConstantLineFormula.lean/08-TestOver.restrictScalars-and-1-more.md#frag-04838300) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`IdealFamily.pullToTests`](../ProperBaseChange/Theorem.lean/29-IdealFamily.pullToTests.md#frag-3f760d6c) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`atSection`, `atSectionMod`, `topPoints`](../../PadicComparison/Duality/LineIntegration.lean/02-projLinePow.component-and-3-more.md#frag-239be6ba) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`zerosEquiv`](../../PadicComparison/Duality/LineIntegration.lean/03-zerosEquiv.md#frag-9f510dae) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`extendToZeros`](../../PadicComparison/Duality/LineIntegration.lean/04-extendToZeros.md#frag-ebc07f1c) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`extendToZeros_naturality`](../../PadicComparison/Duality/LineIntegration.lean/06-extendToZeros_naturality.md#frag-a5c05433) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`exists_move_kernel_of_eq_imp_eq`](../../PadicComparison/Duality/LineIntegration.lean/08-exists_move_kernel_of_eq_imp_eq.md#frag-06d2c064) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`exists_move_kernel`](../../PadicComparison/Duality/LineIntegration.lean/09-exists_move_kernel.md#frag-5aa0d187) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`isFiniteLerayHirsch_topPoints_of_surjective`](../../PadicComparison/Duality/LineIntegration.lean/30-isFiniteLerayHirsch_topPoints_of_surjective.md#frag-e4e6b198) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`freeAbSectionMap`](../ProjectiveLine/ChernClass.lean/44-freeAbSectionMap.md#frag-13bf9400) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`comp_etaAt_basePt`](../ProjectiveLine/ChernClass.lean/57-comp_etaAt_basePt.md#frag-5af43b62) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`TestOver.structurePt`](../ProjectiveLine/ConstantLineFormula.lean/08-TestOver.restrictScalars-and-1-more.md#frag-04838300) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq_zero`](../ProjectiveLine/ConstantLineFormula.lean/12-lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq.md#frag-1cce1634) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`tautologicalSection`](14-tautologicalSection.md#frag-2c8cbad4)
-- [`comp_etaAt_basePt`](../ProjectiveLine/ChernClass.lean/57-comp_etaAt_basePt.md#frag-5af43b62) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`isFiniteLerayHirsch_of_prod_projLine`](../../PadicComparison/Duality/GoodPairs.lean/14-isFiniteLerayHirsch_of_prod_projLine.md#frag-7a12cca2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`map_etaAt_onElements`](../ProjectiveLine/ChernClass.lean/61-map_etaAt_onElements.md#frag-0ddfee67) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`TorsionCoeff.sliceEquiv_mulClass`](../ProjectiveLine/TiltedLineFormula.lean/17-TorsionCoeff.sliceEquiv_mulClass.md#frag-1a924904) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`etaOneClass_eq_zero_of_hasUniversalPoints`](../ProjectiveLine/ConstantLineFormula.lean/07-etaOneClass_eq_zero_of_hasUniversalPoints.md#frag-2473c8de) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`LineStage.consTautologicalPoint`](../../PadicComparison/Duality/LineIntegration.lean/21-LineStage.consTautologicalPoint.md#frag-2511693c) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`lineBasis_naturality`](../../PadicComparison/Duality/LineIntegration.lean/12-lineBasis_naturality.md#frag-2c5a7193) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`hasUniversalPoints_reprBy_elements`](13-hasUniversalPoints_reprBy_elements.md#frag-2d2b47c4)
 - [`testOfPoint`](../ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-3154a796) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`Comparison.HasUniversalPoints.on_elements`](11-Comparison.HasUniversalPoints.on_elements.md#frag-3536e825)
-- [`integrate_mul_cupClass`](../../PadicComparison/Duality/LineIntegration.lean/17-integrate_mul_cupClass.md#frag-37a9e255) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`lineBasis`](../ProjectiveLine/ChernClass.lean/58-cupClass-and-2-more.md#frag-5c531f3b) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`lineBasis_true`](../ProjectiveLine/ChernClass.lean/59-lineBasis_true-and-1-more.md#frag-89eb0f38) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`map_etaAt_onElements`](../ProjectiveLine/ChernClass.lean/61-map_etaAt_onElements.md#frag-0ddfee67) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`isLerayHirschBasis_lineBasis_of_basis`](../ProjectiveLine/ConstantLineFormula.lean/02-isLerayHirschBasis_lineBasis_of_basis.md#frag-39a15332) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst`](../ProjectiveLine/ConstantLineFormula.lean/06-comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst.md#frag-5b03c5c1) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`lineBasis`](../ProjectiveLine/ChernClass.lean/58-cupClass-and-2-more.md#frag-5c531f3b) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`hasUniversalPoints_elements`](15-hasUniversalPoints_elements.md#frag-5f37b608)
-- [`isFiniteLerayHirsch_of_integrate_params`](../../PadicComparison/Duality/LineIntegration.lean/29-isFiniteLerayHirsch_of_integrate_params.md#frag-60a7b414) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`etaOneClass_eq_zero_of_hasUniversalPoints`](../ProjectiveLine/ConstantLineFormula.lean/07-etaOneClass_eq_zero_of_hasUniversalPoints.md#frag-9faec28f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`isDetectedAtPoints_projLine`](../ProjectiveLine/TiltedLineFormula.lean/11-isDetectedAtPoints_projLine.md#frag-f43fb0e8) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`TorsionCoeff.sliceEquiv_mulClass`](../ProjectiveLine/TiltedLineFormula.lean/17-TorsionCoeff.sliceEquiv_mulClass.md#frag-1a924904) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`hasLineFormula_of_isTodaCancellation`](../ProjectiveLine/TiltedLineFormula.lean/20-hasLineFormula_of_isTodaCancellation.md#frag-702d7822) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`isZariskiLocallyTop_preimage_topLocus_inf_sup`](../../PadicComparison/Duality/LineIntegration.lean/07-isZariskiLocallyTop_preimage_topLocus_inf_sup.md#frag-7e773237) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`lineBasis_true`](../ProjectiveLine/ChernClass.lean/59-lineBasis_true-and-1-more.md#frag-89eb0f38) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`integrate`](../../PadicComparison/Duality/LineIntegration.lean/15-integrate.md#frag-92daba1b) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`isProperOver_projLinePow`](../ProperBaseChange/Theorem.lean/26-isProperOver_projLinePow.md#frag-cee607fd) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`Comparison.HasUniversalPoints.on_elements`](11-Comparison.HasUniversalPoints.on_elements.md#frag-3536e825)
+- [`hasUniversalPoints_reprBy_elements`](13-hasUniversalPoints_reprBy_elements.md#frag-2d2b47c4)
+- [`hasUniversalPoints_elements`](15-hasUniversalPoints_elements.md#frag-5f37b608)
 - [`isBijective_relFreeAb_tautologicalSection`](16-isBijective_relFreeAb_tautologicalSection.md#frag-960423fe)
 - [`sliceEquiv`](18-sliceEquiv.md#frag-a83f1f84)
-- [`map_foldr_etaAt`](../../PadicComparison/Duality/LineIntegration.lean/11-map_foldr_etaAt.md#frag-ae993cc0) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`NaturalOp.integrate`](../../PadicComparison/Duality/LineIntegration.lean/22-NaturalOp.integrate.md#frag-bbb0feb9) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`integrate_naturality`](../../PadicComparison/Duality/LineIntegration.lean/16-integrate_naturality.md#frag-c761de93) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`isProperOver_projLinePow`](../ProperBaseChange/Theorem.lean/26-isProperOver_projLinePow.md#frag-cee607fd) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`ellAdicPull_frobEnd`](../../Shimura/CongruenceRelation/EichlerShimura.lean/04-ellAdicPull_frobEnd.md#frag-d14c29e4) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
-- [`multihomFamily`](../../PadicComparison/Duality/GoodPairs.lean/09-multihomFamily.md#frag-d2875e14) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`Theory.onElements`](34-Theory.onElements.md#frag-e8a6de4e)
-- [`isDetectedAtPoints_projLine`](../ProjectiveLine/TiltedLineFormula.lean/11-isDetectedAtPoints_projLine.md#frag-f43fb0e8) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`TorsionCoeff.onElements`](33-TorsionCoeff.onElements.md#frag-f4f6080a)
+- [`Theory.onElements`](34-Theory.onElements.md#frag-e8a6de4e)
+- [`multihomFamily`](../../PadicComparison/Duality/GoodPairs.lean/09-multihomFamily.md#frag-d2875e14) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isZariskiLocallyTop_preimage_topLocus_inf_sup`](../../PadicComparison/Duality/LineIntegration.lean/07-isZariskiLocallyTop_preimage_topLocus_inf_sup.md#frag-7e773237) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`map_foldr_etaAt`](../../PadicComparison/Duality/LineIntegration.lean/11-map_foldr_etaAt.md#frag-ae993cc0) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`lineBasis_naturality`](../../PadicComparison/Duality/LineIntegration.lean/12-lineBasis_naturality.md#frag-2c5a7193) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`integrate`](../../PadicComparison/Duality/LineIntegration.lean/15-integrate.md#frag-92daba1b) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`integrate_naturality`](../../PadicComparison/Duality/LineIntegration.lean/16-integrate_naturality.md#frag-c761de93) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`integrate_mul_cupClass`](../../PadicComparison/Duality/LineIntegration.lean/17-integrate_mul_cupClass.md#frag-37a9e255) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`LineStage.consTautologicalPoint`](../../PadicComparison/Duality/LineIntegration.lean/21-LineStage.consTautologicalPoint.md#frag-2511693c) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`NaturalOp.integrate`](../../PadicComparison/Duality/LineIntegration.lean/22-NaturalOp.integrate.md#frag-bbb0feb9) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`isFiniteLerayHirsch_of_integrate_params`](../../PadicComparison/Duality/LineIntegration.lean/29-isFiniteLerayHirsch_of_integrate_params.md#frag-60a7b414) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`ellAdicPull_frobEnd`](../../Shimura/CongruenceRelation/EichlerShimura.lean/04-ellAdicPull_frobEnd.md#frag-d14c29e4) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 <!-- /frag:links -->
 
 <a id="frag-6c2699c3"></a>

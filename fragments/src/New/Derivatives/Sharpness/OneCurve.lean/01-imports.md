@@ -35,16 +35,15 @@ content_hash: cd7b392279ee
 <!-- frag:links -->
 **Source:** [`src/New/Derivatives/Sharpness/OneCurve.lean` L2–41](../../../../../../src/New/Derivatives/Sharpness/OneCurve.lean#L2-L41) · **File overview:** [OneCurve.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Derivatives/FormalGroup/ThetaProducts.lean`](../../FormalGroup/ThetaProducts.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-a2098954"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e232a161dac noted=7e232a161dac -->
@@ -55,10 +54,7 @@ import New.Derivatives.FormalGroup.ThetaProducts
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-bd8a6e8c"></a>

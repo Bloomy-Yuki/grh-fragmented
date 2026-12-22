@@ -41,15 +41,15 @@ content_hash: cacda8318fed
 - [`isEquiv_comap`](../../../ClassField/Places/GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-ba788af4) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`polyKillsAt_of_retract`](23-polyKillsAt_of_retract.md#frag-6e66b2c5)
 - [`isFiniteTypeAt_of_retract`](21-isFiniteTypeAt_of_retract.md#frag-7dc35c8c)
+- [`polyKillsAt_of_retract`](23-polyKillsAt_of_retract.md#frag-6e66b2c5)
 <!-- /frag:links -->
 
 <a id="frag-1975693c"></a>
 ## 1 · `valuation_comap_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2bc4a2badc7a noted=2bc4a2badc7a -->

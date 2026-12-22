@@ -46,22 +46,22 @@ content_hash: 393972e443d9
 - [`kerCompNorm`](04-kerCompNorm.md#frag-63595b73)
 
 **Used by:**
-- [`isMatchingPairAbove_of_mem_biInvariantPairs`](../StepMatchingPairs.lean/14-isMatchingPairAbove_of_mem_biInvariantPairs.md#frag-1ec101a6) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`IsMatchingLevel`](../CongruenceLevelMatching.lean/13-IsMatchingLevel.md#frag-24e17753) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`isMatchingPairAbove_proIwahori`](../IwahoriEigenforms.lean/20-isMatchingPairAbove_proIwahori.md#frag-2b476507) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`IsHeckeStableMatching`](../StepMatchingPairs.lean/05-IsHeckeStableMatching.md#frag-5697dd44) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`IsLocalMatching`](../PrimeDegreeTransfer.lean/03-IsLocalMatching.md#frag-d92ba5f9) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`IsMatchingPairAbove.mul_mul`](../PrimeDegreeTransfer.lean/15-IsMatchingPairAbove.mul_mul.md#frag-7726f1d5) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`IsTransferLevel`](../PrimeDegreeTransfer.lean/22-IsTransferLevel.md#frag-b8357bb5) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`IsLocalMatching`](../PrimeDegreeTransfer.lean/03-IsLocalMatching.md#frag-d92ba5f9) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`exists_isHeckeStableMatching`](../StepMatchingPairs.lean/16-exists_isHeckeStableMatching.md#frag-de55345c) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`exists_eigenvector_of_isTransferLevel`](../PrimeDegreeTransfer.lean/27-exists_eigenvector_of_isTransferLevel.md#frag-fbf6a207) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`IsHeckeStableMatching`](../StepMatchingPairs.lean/05-IsHeckeStableMatching.md#frag-5697dd44) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`isMatchingPairAbove_of_mem_biInvariantPairs`](../StepMatchingPairs.lean/14-isMatchingPairAbove_of_mem_biInvariantPairs.md#frag-1ec101a6) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`exists_isHeckeStableMatching`](../StepMatchingPairs.lean/16-exists_isHeckeStableMatching.md#frag-de55345c) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 <!-- /frag:links -->
 
 <a id="frag-179b61d5"></a>
 ## 1 · `IsMatchingPairAbove` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6978a528a0e2 noted=6978a528a0e2 -->

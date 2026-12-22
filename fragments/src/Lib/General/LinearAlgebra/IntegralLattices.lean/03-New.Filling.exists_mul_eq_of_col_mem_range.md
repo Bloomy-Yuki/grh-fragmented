@@ -40,20 +40,20 @@ content_hash: cfa43ed4a3f3
 
 **Used by:**
 - [`New.exists_mul_add_mul_eq_one`](04-New.exists_mul_add_mul_eq_one.md#frag-05f7281a)
-- [`exists_sub_one_mul_eq_isotropicFramePair_mul_add`](../../../../New/Spanning/RemainingTerms/Gain.lean/21-exists_sub_one_mul_eq_isotropicFramePair_mul_add.md#frag-13ac365b) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`Lagrangian.exists_completeSplitting`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/08-Lagrangian.exists_completeSplitting.md#frag-f3ea1357) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`zeroTerm_lagrangian_eq_theta`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/12-zeroTerm_lagrangian_eq_theta.md#frag-3d2a3983) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`graphSplitting_lagrangian_injective`](../../../SiegelWeil/RallisInner/Doubling.lean/16-graphSplitting_lagrangian_injective.md#frag-47e5bfe9) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`IsLatticeOfRank.exists_eq_colLattice_sublatticeBasis_mul`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/39-IsLatticeOfRank.exists_eq_colLattice_sublatticeBasis_mul.md#frag-c91fd78b) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`exists_sub_one_mul_eq_isotropicFramePair_mul_add`](../../../../New/Spanning/RemainingTerms/Gain.lean/21-exists_sub_one_mul_eq_isotropicFramePair_mul_add.md#frag-13ac365b) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`exists_orthogonal_lift`](../../../../New/Spanning/RemainingTerms/OrthogonalLifts.lean/05-exists_orthogonal_lift.md#frag-8db1a5a4) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
 - [`exists_finAdeleMatrix_mul_eq_sublatticeBasis_mul`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/10-exists_finAdeleMatrix_mul_eq_sublatticeBasis_mul.md#frag-a4ced73c) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
-- [`IsLatticeOfRank.exists_eq_colLattice_sublatticeBasis_mul`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/39-IsLatticeOfRank.exists_eq_colLattice_sublatticeBasis_mul.md#frag-c91fd78b) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`Lagrangian.exists_completeSplitting`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/08-Lagrangian.exists_completeSplitting.md#frag-f3ea1357) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 <!-- /frag:links -->
 
 <a id="frag-0d1f07ba"></a>
 ## 1 · `New.Filling.exists_mul_eq_of_col_mem_range` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=710e2df64e3f noted=710e2df64e3f -->

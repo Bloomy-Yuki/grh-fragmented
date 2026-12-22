@@ -43,59 +43,59 @@ content_hash: 8f8e2dc175b5
 - [`Core.numInfPlaces`](04-Core.numInfPlaces.md#frag-a6324b4d)
 
 **Used by:**
-- [`absNorm_span_natCast_eq_pow_numInfPlaces`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/14-absNorm_span_natCast_eq_pow_numInfPlaces.md#frag-08cca921) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`New.genIndex_natCast`](../../../Adelic/Adeles/IdeleModulus.lean/20-New.genIndex_algebraMap-and-1-more.md#frag-21068a07) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
-- [`IsMainSummandLike.sum_countP_neg_le`](../../../../New/Congruences/Selmer/MainSummands.lean/07-IsMainSummandLike.sum_countP_neg_le.md#frag-275b2a8f) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`instance : Unique (InfinitePlace (QuadField d))`](../ImaginaryQuadraticField.lean/10-instance-IsTotallyComplex-QuadField-d-and-2-more.md#frag-aaedf2d9) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
+- [`instance [h : HasPrimitiveRoot5040 E] : Nontrivial (Infinit…`](../../../Shimura/HeckeTower/HeckeData.lean/30-instance-h-HasPrimitiveRoot5040-E-Nontrivial-Infinit.md#frag-64d751a9) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`abs_norm_le_pow_finrank_of_forall_norm_le`](../../../Shimura/HeckeTower/HeckeData.lean/43-abs_norm_le_pow_finrank_of_forall_norm_le.md#frag-f09e4659) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`ThetaObject.exists_apply_eq_of_torsion`](../../../Shimura/HeckeTower/Model.lean/32-ThetaObject.exists_apply_eq_of_torsion.md#frag-2dd68a4f) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`New.norm_sub_one_le_of_normDensity_eq`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/20-New.norm_sub_one_le_of_normDensity_eq.md#frag-d0c80e8a) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`sum_index_mul_defectBound_le`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/27-sum_index_mul_defectBound_le.md#frag-a1cd8e36) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`New.Selmer.eventually_exists_lettersReadThick`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/09-New.Selmer.eventually_exists_lettersReadThick.md#frag-cc8b33ea) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
+- [`IsMainSummandLike.sum_countP_neg_le`](../../../../New/Congruences/Selmer/MainSummands.lean/07-IsMainSummandLike.sum_countP_neg_le.md#frag-275b2a8f) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`New.Data.exists_log_norm_inner_trivialLift_eq`](../../../../New/OneLift/HeckeValues/AlgebraicPartSize.lean/09-New.Data.exists_log_norm_inner_trivialLift_eq.md#frag-517426db) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`exists_zeta_pow_eq`](../../../../New/Reduction/Data/FieldsAndPlaces.lean/32-exists_zeta_pow_eq.md#frag-b24ba014) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`log_classNumber_le`](../../../../New/Reduction/Data/Sizes.lean/10-log_classNumber_le.md#frag-448f9b2e) · `src/New/Reduction/Data/Sizes.lean`
 - [`filling`](../../../../New/Spanning/Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
-- [`New.Data.exists_log_norm_inner_trivialLift_eq`](../../../../New/OneLift/HeckeValues/AlgebraicPartSize.lean/09-New.Data.exists_log_norm_inner_trivialLift_eq.md#frag-517426db) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
-- [`instance [h : HasPrimitiveRoot5040 E] : Nontrivial (Infinit…`](../../../Shimura/HeckeTower/HeckeData.lean/30-instance-h-HasPrimitiveRoot5040-E-Nontrivial-Infinit.md#frag-64d751a9) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`eq_one_of_reduceAt_eq_one`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/50-eq_one_of_reduceAt_eq_one.md#frag-7175babc) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`card_stdClasses_le_exp_mul_log`](../../../../New/UpperBound/Size/Estimates.lean/14-card_stdClasses_le_exp_mul_log.md#frag-8b33b50b) · `src/New/UpperBound/Size/Estimates.lean`
 - [`sum_height_inv_cube_le`](../../../../New/Spanning/MainTerm/Frequencies.lean/16-sum_height_inv_cube_le.md#frag-8ffaa558) · `src/New/Spanning/MainTerm/Frequencies.lean`
-- [`sum_index_mul_defectBound_le`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/27-sum_index_mul_defectBound_le.md#frag-a1cd8e36) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`instance : Unique (InfinitePlace (QuadField d))`](../ImaginaryQuadraticField.lean/10-instance-IsTotallyComplex-QuadField-d-and-2-more.md#frag-aaedf2d9) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
-- [`exists_zeta_pow_eq`](../../../../New/Reduction/Data/FieldsAndPlaces.lean/32-exists_zeta_pow_eq.md#frag-b24ba014) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
-- [`New.Selmer.eventually_exists_lettersReadThick`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/09-New.Selmer.eventually_exists_lettersReadThick.md#frag-cc8b33ea) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
+- [`eq_one_of_reduceAt_eq_one`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/50-eq_one_of_reduceAt_eq_one.md#frag-7175babc) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`schrodingerOpAt_directDatum_mem_raises`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/05-schrodingerOpAt_directDatum_mem_raises.md#frag-ceb83925) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`New.norm_sub_one_le_of_normDensity_eq`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/20-New.norm_sub_one_le_of_normDensity_eq.md#frag-d0c80e8a) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`absNorm_span_natCast_eq_pow_numInfPlaces`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/14-absNorm_span_natCast_eq_pow_numInfPlaces.md#frag-08cca921) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`classAut_eq_bot_of_le_levelOf_chosenPlace`](../../../../New/UpperBound/Objects/LiftChains.lean/29-classAut_eq_bot_of_le_levelOf_chosenPlace.md#frag-d23b7e1c) · `src/New/UpperBound/Objects/LiftChains.lean`
-- [`abs_norm_le_pow_finrank_of_forall_norm_le`](../../../Shimura/HeckeTower/HeckeData.lean/43-abs_norm_le_pow_finrank_of_forall_norm_le.md#frag-f09e4659) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`bigOmega_pos`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/24-bigOmega_pos.md#frag-0dbecf89) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`mul_rootDiscr_pow_le_tailScale_pow_div`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/29-mul_rootDiscr_pow_le_tailScale_pow_div.md#frag-0eca06b9) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
-- [`Space.CuspFrame.radicalCovered`](../../../Adelic/AutomorphicForms/Cuspidality.lean/20-Space.CuspFrame.radicalCovered.md#frag-13eea91d) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`sum_discriminant_inv_le`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/30-sum_discriminant_inv_le.md#frag-13f464f5) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
-- [`pow_mul_mul_rootDiscr_pow_le_tailScale`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/28-pow_mul_mul_rootDiscr_pow_le_tailScale.md#frag-1d4b31d5) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
-- [`rootDisc_mem_Icc`](../../../../New/Derivatives/Field/ChosenPlaces.lean/22-rootDisc_mem_Icc.md#frag-30deddd9) · `src/New/Derivatives/Field/ChosenPlaces.lean`
-- [`jetScale_ne_zero`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/25-jetScale_ne_zero.md#frag-312dc3b1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`card_stdClasses_le_exp_mul_log`](../../../../New/UpperBound/Size/Estimates.lean/14-card_stdClasses_le_exp_mul_log.md#frag-8b33b50b) · `src/New/UpperBound/Size/Estimates.lean`
 - [`Space.exists_basis_prod_norm_le`](../../../Adelic/AutomorphicForms/Cuspidality.lean/10-Space.exists_basis_prod_norm_le.md#frag-33d8aa47) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`Space.CuspFrame.radicalCovered`](../../../Adelic/AutomorphicForms/Cuspidality.lean/20-Space.CuspFrame.radicalCovered.md#frag-13eea91d) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`volume_pi_ball_prod_integral`](../../../Adelic/Reduction/MinkowskiTheorems.lean/03-volume_pi_ball_prod_integral.md#frag-693e3d31) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
+- [`minkowski_first`](../../../Adelic/Reduction/MinkowskiTheorems.lean/04-minkowski_first.md#frag-e1873c6d) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
+- [`volÔ_eq`](12-volO-_eq.md#frag-77de2153)
+- [`New.abs_log_mass_ratio_sub_le`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/21-New.abs_log_mass_ratio_sub_le.md#frag-8596a373) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`rootDisc_mem_Icc`](../../../../New/Derivatives/Field/ChosenPlaces.lean/22-rootDisc_mem_Icc.md#frag-30deddd9) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`prod_deltaE_eq_rootDiscr_pow`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/24-prod_deltaE_eq_rootDiscr_pow.md#frag-b19e4ecf) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`norm_gal_vacuumRoot`](../../../../New/Derivatives/Field/WeilData.lean/31-norm_gal_vacuumRoot.md#frag-8bbd8502) · `src/New/Derivatives/Field/WeilData.lean`
+- [`bigOmega_pos`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/24-bigOmega_pos.md#frag-0dbecf89) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`jetScale_ne_zero`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/25-jetScale_ne_zero.md#frag-312dc3b1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`scaledSiegelConst_mul_decayConst_le`](../../../../New/Spanning/MainTerm/EnergyEstimate.lean/09-scaledSiegelConst_mul_decayConst_le.md#frag-528f762a) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
 - [`prod_abs_realM`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/34-prod_abs_realM.md#frag-5340acc5) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`one_le_pow_mul_prod_poissonConst`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/49-one_le_pow_mul_prod_poissonConst.md#frag-57ef0d0e) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`volume_pi_ball_prod_integral`](../../../Adelic/Reduction/MinkowskiTheorems.lean/03-volume_pi_ball_prod_integral.md#frag-693e3d31) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
+- [`pow_mul_mul_rootDiscr_pow_le_tailScale`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/28-pow_mul_mul_rootDiscr_pow_le_tailScale.md#frag-1d4b31d5) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
+- [`mul_rootDiscr_pow_le_tailScale_pow_div`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/29-mul_rootDiscr_pow_le_tailScale_pow_div.md#frag-0eca06b9) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
+- [`sum_discriminant_inv_le`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/30-sum_discriminant_inv_le.md#frag-13f464f5) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 - [`pairingBoundConst_le`](../../../../New/Spanning/RemainingTerms/OrbitSize.lean/12-pairingBoundConst_le.md#frag-6a96c674) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
-- [`volÔ_eq`](12-volO-_eq.md#frag-77de2153)
-- [`New.abs_log_mass_ratio_sub_le`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/21-New.abs_log_mass_ratio_sub_le.md#frag-8596a373) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`norm_gal_vacuumRoot`](../../../../New/Derivatives/Field/WeilData.lean/31-norm_gal_vacuumRoot.md#frag-8bbd8502) · `src/New/Derivatives/Field/WeilData.lean`
 - [`siegel_lemma`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/23-siegel_lemma.md#frag-b19a5058) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
-- [`prod_deltaE_eq_rootDiscr_pow`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/24-prod_deltaE_eq_rootDiscr_pow.md#frag-b19e4ecf) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`scaledSiegelConst_le`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/21-scaledSiegelConst_le.md#frag-b270c61d) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`prod_frameMass_mul_openCellConst_eq`](../../../../New/Spanning/Unfolding/FrameMass.lean/20-prod_frameMass_mul_openCellConst_eq.md#frag-b49c5dd7) · `src/New/Spanning/Unfolding/FrameMass.lean`
-- [`minkowski_first`](../../../Adelic/Reduction/MinkowskiTheorems.lean/04-minkowski_first.md#frag-e1873c6d) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
 - [`abs_log_mainSecondMoment_div_identitySecondMoment_sub_le`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/24-abs_log_mainSecondMoment_div_identitySecondMoment_sub_le.md#frag-f46c6e45) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`log_prod_unitSphereMass`](../../../../New/Spanning/Unfolding/FrameMass.lean/13-log_prod_unitSphereMass.md#frag-f7cd262d) · `src/New/Spanning/Unfolding/FrameMass.lean`
+- [`prod_frameMass_mul_openCellConst_eq`](../../../../New/Spanning/Unfolding/FrameMass.lean/20-prod_frameMass_mul_openCellConst_eq.md#frag-b49c5dd7) · `src/New/Spanning/Unfolding/FrameMass.lean`
 - [`New.mass_eq_mass_succ_mul_normDensity`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/19-New.mass_eq_mass_succ_mul_normDensity.md#frag-1e15e9e7) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`prod_Φ_pos_of_principalIdele_mul_norm_eq_one`](../../../ClassField/Global/CMSplittingCharacters.lean/15-prod_-_pos_of_principalIdele_mul_norm_eq_one.md#frag-02972cae) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
-- [`New.SiegelWeil.shearSplitting`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/02-New.SiegelWeil.shearSplitting.md#frag-102fba1c) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`New.exists_sq_add_sq_quadraticAlgebra`](../../../Adelic/Landherr.lean/05-New.exists_sq_add_sq_quadraticAlgebra.md#frag-37dfb163) · `src/Lib/Adelic/Landherr.lean`
+- [`Core.exists_form_eq_one`](../../../Adelic/Landherr.lean/08-Core.exists_form_eq_one.md#frag-a2e0f250) · `src/Lib/Adelic/Landherr.lean`
+- [`prod_Φ_pos_of_principalIdele_mul_norm_eq_one`](../../../ClassField/Global/CMSplittingCharacters.lean/15-prod_-_pos_of_principalIdele_mul_norm_eq_one.md#frag-02972cae) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`exists_quadraticIdeleChar_eq_neg_one`](../../../ClassField/Global/CMSplittingCharacters.lean/18-exists_quadraticIdeleChar_eq_neg_one.md#frag-8a9ae701) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`exists_star_eq_neg_and_im_pos`](../../../Shimura/IntegralModel/PELDataExistence.lean/04-exists_star_eq_neg_and_im_pos.md#frag-a1a7efa0) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
-- [`Core.exists_form_eq_one`](../../../Adelic/Landherr.lean/08-Core.exists_form_eq_one.md#frag-a2e0f250) · `src/Lib/Adelic/Landherr.lean`
+- [`New.SiegelWeil.shearSplitting`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/02-New.SiegelWeil.shearSplitting.md#frag-102fba1c) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`New.SiegelWeil.eq_lagrangian_of_notMem_range_shear`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/03-New.SiegelWeil.eq_lagrangian_of_notMem_range_shear.md#frag-b7f63324) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`QuadField.exists_algebraMap_eq_of_star_eq`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/05-QuadField.exists_algebraMap_eq_of_star_eq.md#frag-be0e09e0) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`conjPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/05-conjPlus.md#frag-e674c026) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 - [`primeBelowPlus_star`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/03-primeBelowPlus_star-and-1-more.md#frag-ec7525f6) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`conjPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/05-conjPlus.md#frag-e674c026) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`QuadField.exists_algebraMap_eq_of_star_eq`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/05-QuadField.exists_algebraMap_eq_of_star_eq.md#frag-be0e09e0) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 <!-- /frag:links -->
 
 <a id="frag-864ffc10"></a>

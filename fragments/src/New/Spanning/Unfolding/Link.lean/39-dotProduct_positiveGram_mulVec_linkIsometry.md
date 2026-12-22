@@ -45,19 +45,19 @@ content_hash: fa3c753224c7
 - [`form_linkSource_eq_form_linkTarget`](24-form_linkSource_eq_form_linkTarget.md#frag-aea68629)
 
 **Used by:**
-- [`mul_dotProduct_comp_indexX₀_eq_sub`](49-mul_dotProduct_comp_indexX0_eq_sub.md#frag-1a2bd25e)
 - [`gram_linkForm_eq_gram_sourceCols_sub`](../../RemainingTerms/Gain.lean/12-gram_linkForm_eq_gram_sourceCols_sub.md#frag-76d21ab9) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`one_le_mul_linkDiscSq`](../../RemainingTerms/Gain.lean/13-one_le_mul_linkDiscSq.md#frag-81732ca3) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`_root_.New.mem_link_iff_orthogonal`](47-_root_.New.mem_link_iff_orthogonal.md#frag-9e0f8354)
-- [`HasCellRank.termDisc_eq_mul_linkIsometry_symm`](../../RemainingTerms/LinkVectors.lean/13-HasCellRank.termDisc_eq_mul_linkIsometry_symm.md#frag-c7c82cbc) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
 - [`linkVectors_mulVec`](../../RemainingTerms/LinkVectors.lean/03-linkVectors_mulVec.md#frag-fdc1cfe5) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
+- [`HasCellRank.termDisc_eq_mul_linkIsometry_symm`](../../RemainingTerms/LinkVectors.lean/13-HasCellRank.termDisc_eq_mul_linkIsometry_symm.md#frag-c7c82cbc) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
+- [`_root_.New.mem_link_iff_orthogonal`](47-_root_.New.mem_link_iff_orthogonal.md#frag-9e0f8354)
+- [`mul_dotProduct_comp_indexX₀_eq_sub`](49-mul_dotProduct_comp_indexX0_eq_sub.md#frag-1a2bd25e)
 <!-- /frag:links -->
 
 <a id="frag-88d92081"></a>
 ## 1 · `dotProduct_positiveGram_mulVec_linkIsometry` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=917cc393002f noted=917cc393002f -->

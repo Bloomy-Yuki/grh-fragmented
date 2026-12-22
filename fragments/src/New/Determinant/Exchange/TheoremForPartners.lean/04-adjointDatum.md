@@ -40,17 +40,17 @@ content_hash: 5d3afc8bf41b
 - [`adjointCoords`](02-adjointCoords.md#frag-09462ecb)
 
 **Used by:**
-- [`exchange_of_matches`](12-exchange_of_matches.md#frag-02a3c1ff)
+- [`IsSchwartzVector.adjointDatum`](05-IsSchwartzVector.adjointDatum.md#frag-efb24a25)
 - [`exists_localDatum_adjointDatum_eq_smul`](08-exists_localDatum_adjointDatum_eq_smul.md#frag-1509437e)
-- [`IsSchwartzVector.adjointDatum`](05-IsSchwartzVector.adjointDatum.md#frag-a42c874b)
 - [`exists_mul_thetaSmall_adjointDatum_eq_mul_integral`](09-exists_mul_thetaSmall_adjointDatum_eq_mul_integral.md#frag-bbc8cf55)
+- [`exchange_of_matches`](12-exchange_of_matches.md#frag-02a3c1ff)
 <!-- /frag:links -->
 
 <a id="frag-54302688"></a>
 ## 1 · `adjointDatum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=234b206e8151 noted=234b206e8151 -->

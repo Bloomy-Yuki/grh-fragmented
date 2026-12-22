@@ -46,7 +46,7 @@ content_hash: 0fe6c3a54c55
 ## 1 · `boxes_eq_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d2a78fe03cc4 noted=d2a78fe03cc4 -->

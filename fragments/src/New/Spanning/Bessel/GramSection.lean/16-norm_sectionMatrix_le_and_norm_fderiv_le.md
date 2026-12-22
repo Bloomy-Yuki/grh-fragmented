@@ -50,7 +50,7 @@ content_hash: 098cfe1aed66
 ## 1 · `norm_sectionMatrix_le_and_norm_fderiv_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fcafeb731454 noted=fcafeb731454 -->

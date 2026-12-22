@@ -53,7 +53,7 @@ content_hash: aa1429b927e6
 ## 1 · `New.Selmer.smul_eq_pow_of_coefficientEmbedding_eq_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0b4a80f83706 noted=0b4a80f83706 -->

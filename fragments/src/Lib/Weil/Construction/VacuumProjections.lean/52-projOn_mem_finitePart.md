@@ -43,8 +43,8 @@ content_hash: 35f3c6556737
 - [`projOn_vacElem`](26-projOn_vacElem-and-2-more.md#frag-a602871a)
 
 **Used by:**
-- [`Space.vacuumProjFinPart`](../../../../New/UpperBound/Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-94bba48c) · `src/New/UpperBound/Objects/Columns.lean`
 - [`Space.schrodingerOp_mem_finitePart_of_mem`](../../MixedModel/NamedData.lean/19-Space.schrodingerOp_mem_finitePart_of_mem-and-1-more.md#frag-9d779c74) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`Space.vacuumProjFinPart`](../../../../New/UpperBound/Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-94bba48c) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
 <a id="frag-c0c5fd04"></a>

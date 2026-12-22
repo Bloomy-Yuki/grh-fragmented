@@ -47,7 +47,7 @@ content_hash: 43de1315524a
 ## 1 · `TestFunction.integrable_mul_conj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e8b25c068afe noted=e8b25c068afe -->

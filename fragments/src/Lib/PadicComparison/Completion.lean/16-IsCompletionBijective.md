@@ -38,21 +38,21 @@ content_hash: cf7c0cb214df
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`hasCrysComparison_of_witt`](../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-3953ac65) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`hasCrysComparison_of_etale`](../Crystalline/ComparisonMap.lean/14-hasCrysComparison_of_etale.md#frag-756597e3) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`koszulExact_pd_line`](../Crystalline/DividedPowerEnvelope.lean/20-koszulExact_pd_line.md#frag-86d5ee7a) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
-- [`IsCompletionBijective.comp_bijective`](../Crystalline/DividedPowerEnvelope.lean/07-IsCompletionBijective.comp_bijective.md#frag-8ec60d1d) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
-- [`isCompletionBijective_completion`](18-exists_dvd_sub_algebraMap-and-1-more.md#frag-a5be9201)
-- [`exists_isCompletionBijective_witt_tensor`](../Crystalline/ComparisonMap.lean/13-exists_isCompletionBijective_witt_tensor.md#frag-c6bce314) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`IsCompletionBijective.of_dvd_sub_of_pow_dvd`](17-IsCompletionBijective.of_dvd_sub_of_pow_dvd.md#frag-dc51935b)
+- [`isCompletionBijective_completion`](18-exists_dvd_sub_algebraMap-and-1-more.md#frag-a5be9201)
 - [`IsCompletionBijective.linearMap_comp_bijective`](19-IsCompletionBijective.linearMap_comp_bijective.md#frag-e81ff6c7)
+- [`hasCrysComparison_of_witt`](../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-3953ac65) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`exists_isCompletionBijective_witt_tensor`](../Crystalline/ComparisonMap.lean/13-exists_isCompletionBijective_witt_tensor.md#frag-c6bce314) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`hasCrysComparison_of_etale`](../Crystalline/ComparisonMap.lean/14-hasCrysComparison_of_etale.md#frag-756597e3) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`IsCompletionBijective.comp_bijective`](../Crystalline/DividedPowerEnvelope.lean/07-IsCompletionBijective.comp_bijective.md#frag-8ec60d1d) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`koszulExact_pd_line`](../Crystalline/DividedPowerEnvelope.lean/20-koszulExact_pd_line.md#frag-86d5ee7a) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 <!-- /frag:links -->
 
 <a id="frag-a7da9a26"></a>
 ## 1 · `IsCompletionBijective` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6ac7248aedad noted=6ac7248aedad -->

@@ -41,11 +41,11 @@ content_hash: 1bfda6af0718
 - [`exists_ofZMod`](10-exists_ofZMod.md#frag-f673e55c)
 
 **Used by:**
-- [`exists_apply_eq_and_nsmul_eq_zero_of_injective`](../../../Cyclotomic/Stickelberger.lean/12-exists_apply_eq_and_nsmul_eq_zero_of_injective.md#frag-13f083cc) · `src/Lib/Cyclotomic/Stickelberger.lean`
-- [`New.Selmer.eq_zero_of_forall_mem_Z1_of_mem_evenClasses`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/10-New.Selmer.eq_zero_of_forall_mem_Z1_of_mem_evenClasses.md#frag-34a3667e) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
 - [`IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_zero`](../../../ClassField/GreenbergWiles/SplitPrimeReciprocity.lean/26-IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_z.md#frag-4fe32d2a) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`eq_zero_of_evalCup_eq_zero_of_trivialOn`](../../../ClassField/LocalDuality/DualityInequality.lean/05-eq_zero_of_evalCup_eq_zero_of_trivialOn.md#frag-a516dbb0) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`exists_apply_eq_and_nsmul_eq_zero_of_injective`](../../../Cyclotomic/Stickelberger.lean/12-exists_apply_eq_and_nsmul_eq_zero_of_injective.md#frag-13f083cc) · `src/Lib/Cyclotomic/Stickelberger.lean`
 - [`card_hom_QZ`](12-card_hom_QZ.md#frag-c116beb3)
+- [`New.Selmer.eq_zero_of_forall_mem_Z1_of_mem_evenClasses`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/10-New.Selmer.eq_zero_of_forall_mem_Z1_of_mem_evenClasses.md#frag-34a3667e) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
 - [`eq_zero_of_forall_hom_zmod_eq_zero`](../../../../New/Congruences/Selmer/OneSystem.lean/15-eq_zero_of_forall_hom_zmod_eq_zero.md#frag-d0612510) · `src/New/Congruences/Selmer/OneSystem.lean`
 <!-- /frag:links -->
 

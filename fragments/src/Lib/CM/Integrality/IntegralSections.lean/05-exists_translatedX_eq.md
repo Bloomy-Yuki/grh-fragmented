@@ -46,7 +46,7 @@ content_hash: 3225e39cbb86
 ## 1 · `exists_translatedX_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ca18f223e178 noted=ca18f223e178 -->

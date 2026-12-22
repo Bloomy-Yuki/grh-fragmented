@@ -39,16 +39,16 @@ content_hash: e17ee549e646
 - [`MatrixPoly`](../Basic.lean/02-borelMul-and-9-more.md#frag-bf23200b) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`nabla_le_span_of_hasLeadingTerm`](24-nabla_le_span_of_hasLeadingTerm.md#frag-0fc8f8e7)
-- [`degree_rowExpansion_mem_interlacing`](19-degree_rowExpansion_mem_interlacing.md#frag-1bf98663)
 - [`hasLeadingTerm_rowExpansion_minor_border`](13-hasLeadingTerm_rowExpansion_minor_border.md#frag-25c2fff8)
-- [`exists_isStdMinorFamily`](27-exists_isStdMinorFamily.md#frag-2e894ff5)
-- [`HasLeadingTerm.leadingCoeff_mem_nabla`](20-HasLeadingTerm.leadingCoeff_mem_nabla.md#frag-324e3d3b)
-- [`linearIndependent_of_hasLeadingTerm`](23-linearIndependent_of_hasLeadingTerm.md#frag-62ca5f51)
-- [`HasLeadingTerm.rowExpansion_combination`](22-HasLeadingTerm.rowExpansion_combination.md#frag-8a17aa1b)
 - [`exists_bordering`](14-exists_bordering.md#frag-feb6f25a)
-- [`alternant_succ`](16-alternant_succ.md#frag-9d66d8c0)
+- [`degree_rowExpansion_mem_interlacing`](19-degree_rowExpansion_mem_interlacing.md#frag-1bf98663)
+- [`HasLeadingTerm.leadingCoeff_mem_nabla`](20-HasLeadingTerm.leadingCoeff_mem_nabla.md#frag-e01acc1d)
+- [`HasLeadingTerm.rowExpansion_combination`](22-HasLeadingTerm.rowExpansion_combination.md#frag-8a17aa1b)
+- [`linearIndependent_of_hasLeadingTerm`](23-linearIndependent_of_hasLeadingTerm.md#frag-62ca5f51)
+- [`nabla_le_span_of_hasLeadingTerm`](24-nabla_le_span_of_hasLeadingTerm.md#frag-0fc8f8e7)
+- [`exists_isStdMinorFamily`](27-exists_isStdMinorFamily.md#frag-2e894ff5)
 - [`mem_interlacing_iff`](09-mem_interlacing_iff.md#frag-e2fa2c14)
+- [`alternant_succ`](16-alternant_succ.md#frag-c97917fc)
 <!-- /frag:links -->
 
 <a id="frag-573f58b8"></a>

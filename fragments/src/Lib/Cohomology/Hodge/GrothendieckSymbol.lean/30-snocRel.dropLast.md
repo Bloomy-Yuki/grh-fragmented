@@ -51,7 +51,7 @@ content_hash: 5df9d15d12aa
 ## 1 · `snocRel.dropLast` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3b3a465f3037 noted=3b3a465f3037 -->

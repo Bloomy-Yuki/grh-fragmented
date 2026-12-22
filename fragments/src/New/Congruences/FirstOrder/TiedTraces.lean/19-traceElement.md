@@ -44,14 +44,14 @@ content_hash: a6f489028d83
 - [`charpoly_coeff_mem_heckeAlgebra`](16-charpoly_coeff_mem_heckeAlgebra.md#frag-a46276c5)
 
 **Used by:**
-- [`tiedIdeal`](22-tiedIdeal.md#frag-0a9204f8)
-- [`exists_mul_traceElement_tameGenerator_eq_frob`](../AuxiliaryPrimeTie.lean/05-exists_mul_traceElement_tameGenerator_eq_frob.md#frag-0fa07a5e) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`weightedSum_indDet_mul_tameTrace`](27-weightedSum_indDet_mul_tameTrace.md#frag-222f4006)
 - [`map_traceElement_sub_pow_mul`](../AuxiliaryPrimeTie.lean/04-map_traceElement_sub_pow_mul.md#frag-27e169b7) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`tameTrace_smul_eq_aevalHecke`](26-tameTrace_smul_eq_aevalHecke.md#frag-2b70b8ad)
-- [`tameTrace_one`](21-tameTrace_one.md#frag-3270e1b9)
-- [`tameTrace`](20-tameTrace.md#frag-3a3bfb24)
+- [`exists_mul_traceElement_tameGenerator_eq_frob`](../AuxiliaryPrimeTie.lean/05-exists_mul_traceElement_tameGenerator_eq_frob.md#frag-0fa07a5e) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
 - [`exists_heckeAlgebra_ribetElement`](../AuxiliaryPrimeTie.lean/15-exists_heckeAlgebra_ribetElement.md#frag-627f36f9) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`tameTrace`](20-tameTrace.md#frag-3a3bfb24)
+- [`tameTrace_one`](21-tameTrace_one.md#frag-3270e1b9)
+- [`tiedIdeal`](22-tiedIdeal.md#frag-0a9204f8)
+- [`tameTrace_smul_eq_aevalHecke`](26-tameTrace_smul_eq_aevalHecke.md#frag-2b70b8ad)
+- [`weightedSum_indDet_mul_tameTrace`](27-weightedSum_indDet_mul_tameTrace.md#frag-222f4006)
 - [`norm_mul_traceElement_tameGenerator_eq_zero`](28-norm_mul_traceElement_tameGenerator_eq_zero.md#frag-f0e38fb9)
 <!-- /frag:links -->
 
@@ -59,7 +59,7 @@ content_hash: a6f489028d83
 ## 1 · `traceElement` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=73bb74c04f80 noted=73bb74c04f80 -->

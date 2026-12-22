@@ -53,7 +53,7 @@ content_hash: 2ec7b9df119b
 ## 1 · `SelmerDatum.eventually_reduceModPow_idOrConjInv_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cccf2b605e42 noted=cccf2b605e42 -->

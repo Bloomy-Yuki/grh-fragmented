@@ -42,22 +42,22 @@ content_hash: 43127dedfeaf
 - [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 
 **Used by:**
+- [`markedTriple_out`, `markedTriple_eq_iff`, `smul_markedTriple`](21-markedTriple_out-and-4-more.md#frag-b0fdfc16)
+- [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8)
 - [`mem_tripleBlock`](26-mem_tripleBlock.md#frag-177bab76)
-- [`markedTriple_eq_iff`, `markedTriple_out`, `smul_markedTriple`](21-markedTriple_out-and-4-more.md#frag-439dad5f)
 - [`blockOf_markedTriple`](31-blockOf_markedTriple-and-1-more.md#frag-4bdaff08)
 - [`stabilizer_markedTriple`](33-stabilizer_markedTriple.md#frag-8517e3c7)
-- [`finsum_markedTerm_eq_of_irreducible`](49-finsum_markedTerm_eq_of_irreducible.md#frag-997842bb)
 - [`countTerm_mul_conjAtSplit`](36-countTerm_mul_conjAtSplit.md#frag-bb74a497)
-- [`finsum_countTerm_eq_zero_of_reducible`](42-finsum_countTerm_eq_zero_of_reducible.md#frag-bd3df7c8)
 - [`blockPoint`](38-blockPoint.md#frag-cbb358cd)
-- [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8)
+- [`finsum_countTerm_eq_zero_of_reducible`](42-finsum_countTerm_eq_zero_of_reducible.md#frag-bd3df7c8)
+- [`finsum_markedTerm_eq_of_irreducible`](49-finsum_markedTerm_eq_of_irreducible.md#frag-997842bb)
 <!-- /frag:links -->
 
 <a id="frag-2d9c4665"></a>
 ## 1 · `markedTriple` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5f670d2eabc7 noted=5f670d2eabc7 -->

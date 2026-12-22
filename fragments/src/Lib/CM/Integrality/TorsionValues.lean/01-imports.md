@@ -38,15 +38,15 @@ content_hash: 3e3166421b73
 **Depends on:**
 - [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/CM/GoodReduction.lean`](../../GoodReduction.lean/README.md)
+- [`src/Lib/CM/Integrality/Doubling.lean`](../Doubling.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-b635a954"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=06b1008a5903 noted=06b1008a5903 -->
@@ -58,10 +58,7 @@ import Lib.CM.Integrality.Doubling
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-318a5a60"></a>

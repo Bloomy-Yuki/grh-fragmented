@@ -47,9 +47,9 @@ content_hash: d725a57184bb
 - [`blockEmb_eq_secondBlock_mul`, `comap_Gamma_secondBlock`](22-movedFrame_secondBlock_mul-and-6-more.md#frag-959680b2)
 
 **Used by:**
+- [`blockPeriod_eq_of_frameChar_eq`](36-blockPeriod_eq_of_frameChar_eq.md#frag-ee9c5c35)
 - [`exists_continuousMap_eq_conj_blockPeriod`](37-exists_continuousMap_eq_conj_blockPeriod.md#frag-58ce3946)
 - [`integral_blockEmb_eq_zero_of_descentsVanish`](39-integral_blockEmb_eq_zero_of_descentsVanish.md#frag-bde98316)
-- [`blockPeriod_eq_of_frameChar_eq`](36-blockPeriod_eq_of_frameChar_eq.md#frag-ee9c5c35)
 <!-- /frag:links -->
 
 <a id="frag-4e3a5f01"></a>

@@ -43,17 +43,17 @@ content_hash: 7e5c2e7616eb
 - [`invLastRows`, `firstCols`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/03-invLastRows-and-1-more.md#frag-d5302fd5) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
 
 **Used by:**
+- [`sameSectionPairs.translate_mem`](15-sameSectionPairs.translate_mem.md#frag-f6f16dc2)
 - [`sameSectionPairs.exists_linear_factor`](22-sameSectionPairs.exists_linear_factor.md#frag-adbc2fdb)
 - [`mem_sameSectionPairs`](26-mem_sameSectionPairs.md#frag-d3348442)
 - [`exists_pow_smul_add_eq`](../StableSpacesStandardData.lean/03-exists_pow_smul_add_eq.md#frag-d81dfbae) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`sameSectionPairs.translate_mem`](15-sameSectionPairs.translate_mem.md#frag-f6f16dc2)
 <!-- /frag:links -->
 
 <a id="frag-d5691183"></a>
 ## 1 · `mem_sameSectionPairs_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=453ff0b2b5dd noted=453ff0b2b5dd -->

@@ -38,8 +38,8 @@ content_hash: 3bc6d7d64b27
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_eq_Φ_of_forall_sum_re_rat`](../StrongApproximation.lean/17-exists_eq_-_of_forall_sum_re_rat.md#frag-04b817f5) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`exists_hasFundDomain_toAdele`](21-exists_hasFundDomain_toAdele.md#frag-180998a0)
+- [`exists_eq_Φ_of_forall_sum_re_rat`](../StrongApproximation.lean/17-exists_eq_-_of_forall_sum_re_rat.md#frag-04b817f5) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`exists_torusModel`](../../../Shimura/Uniformisation/ModelExists.lean/11-exists_torusModel.md#frag-6ec621c1) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 <!-- /frag:links -->
 

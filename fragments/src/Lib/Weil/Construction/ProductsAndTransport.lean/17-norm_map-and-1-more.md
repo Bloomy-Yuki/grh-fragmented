@@ -42,9 +42,9 @@ content_hash: 94ab5d920d20
 - [`vacuumFn_apply`](13-vacuumFn_apply.md#frag-87c8ff6c)
 
 **Used by:**
-- [`CoordChange.map_schrodingerOp`](../../MixedModel/NamedData.lean/17-CoordChange.map_schrodingerOp.md#frag-7f6dd11d) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`Modulus.flipCoords_map_vacTranslate`](../../DualPair/Flip.lean/17-Modulus.flipCoords_map_vacTranslate.md#frag-9fdeec8c) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`_root_.New.CoordChange.exists_theta_omega_map`](../CanonicalTheta.lean/02-_root_.New.CoordChange.exists_theta_omega_map.md#frag-dcf571a9) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
+- [`Modulus.flipCoords_map_vacTranslate`](../../DualPair/Flip.lean/17-Modulus.flipCoords_map_vacTranslate.md#frag-9fdeec8c) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`CoordChange.map_schrodingerOp`](../../MixedModel/NamedData.lean/17-CoordChange.map_schrodingerOp.md#frag-7f6dd11d) · `src/Lib/Weil/MixedModel/NamedData.lean`
 <!-- /frag:links -->
 
 <a id="frag-d551513b"></a>

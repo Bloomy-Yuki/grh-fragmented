@@ -38,49 +38,49 @@ content_hash: e5bb550dbcc5
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`negCount_sumElim_hyperbolicSigns_unit`](../../../../New/Determinant/Exchange/VanishingDescends.lean/04-negCount_sumElim_hyperbolicSigns_unit.md#frag-048742a3) · `src/New/Determinant/Exchange/VanishingDescends.lean`
 - [`New.exists_equiv_hyperbolicSigns`](../../../Adelic/Witt/IwasawaDecomposition.lean/06-New.exists_equiv_hyperbolicSigns.md#frag-0ae668a9) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
-- [`exists_equalRankThetaRatio_ne_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/16-exists_equalRankThetaRatio_ne_zero.md#frag-0b78a34a) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`Exchange.hyperbolicSum`](15-Exchange.hyperbolicSum.md#frag-0d56ca49)
-- [`zeroTerm_splitting_tripleWeil`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/50-zeroTerm_splitting_tripleWeil.md#frag-12956168) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`isIntMatrix_siegelBracket`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/25-isIntMatrix_siegelBracket.md#frag-15991010) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`New.Space.exists_splitting`](../../../Adelic/Witt/IwasawaDecomposition.lean/08-New.Space.exists_splitting.md#frag-f6dbc9ea) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [commands](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/14-symm_kAdelic-and-5-more.md#frag-8d32453f) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`frameStabilizer`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/15-frameStabilizer.md#frag-c91a04b5) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`ShearInvariant`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/34-ShearInvariant-and-1-more.md#frag-f603d771) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`borderedCentreCoeff_radicalElement_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/40-borderedCentreCoeff_radicalElement_mul.md#frag-f4b23d02) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`closureIntegers`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/04-closureIntegers-and-1-more.md#frag-27409e89) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`New.Exchange.IsEquivariantLift.partialMean_shear`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/16-New.Exchange.IsEquivariantLift.partialMean_shear.md#frag-2850abed) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`isIntMatrix_siegelBracket`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/25-isIntMatrix_siegelBracket.md#frag-15991010) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`shiftedMean_add_of_isIntMatrix`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/37-shiftedMean_add_of_isIntMatrix.md#frag-60cc925f) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`centreCoeff_eq_zero_of_unimodular`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/39-centreCoeff_eq_zero_of_unimodular.md#frag-ae4e4db8) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 - [`exists_analyticOnNhd_eq_L_mul_gammaIntegral`](../../../SiegelWeil/Tower/FunctionalEquation.lean/17-exists_analyticOnNhd_eq_L_mul_gammaIntegral.md#frag-2ae77972) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
-- [`exists_isBaseAdapted`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/08-exists_isBaseAdapted.md#frag-3127d66c) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`hyperbolicSpace`](03-hyperbolicSpace.md#frag-6295ae0f)
+- [`Exchange.hyperbolicSum`](15-Exchange.hyperbolicSum.md#frag-0d56ca49)
+- [`exists_isAdapted_and_frame_eq`](53-exists_isAdapted_and_frame_eq.md#frag-d5591d9d)
+- [`exists_hyperbolic_levi_multiplier_nonneg`](../ThetaInvariance.lean/04-exists_hyperbolic_levi_multiplier_nonneg.md#frag-c58a8631) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`weilMultiplier_conj_levi`](../ThetaInvariance.lean/09-weilMultiplier_conj_levi.md#frag-f1b777ca) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`hasIntegrableTerms_hyperbolicSplitting_of_isRapid`](../../Periods/DescentVanishing.lean/32-hasIntegrableTerms_hyperbolicSplitting_of_isRapid.md#frag-ec7a5e0f) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`DescentsVanish.integral_frameChar_eq_zero`](../../Periods/DescentVanishing.lean/34-DescentsVanish.integral_frameChar_eq_zero.md#frag-39981acf) · `src/Lib/Weil/Periods/DescentVanishing.lean`
-- [`exists_equalRankThetaRatio_eq_const`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/24-exists_equalRankThetaRatio_eq_const.md#frag-3c54f359) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exists_isBaseAdapted`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/08-exists_isBaseAdapted.md#frag-3127d66c) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`exists_rowColExchangeIdentity_removing_planes`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/20-exists_rowColExchangeIdentity_removing_planes.md#frag-9c1648e4) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`New.Exchange.IsEquivariantLift.partialMean_shear`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/16-New.Exchange.IsEquivariantLift.partialMean_shear.md#frag-2850abed) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`New.Exchange.IsEquivariantLift.exists_linear_partialMean`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/17-New.Exchange.IsEquivariantLift.exists_linear_partialMean.md#frag-86e6bef0) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`exists_rowColExchangeIdentity_of_even_rank`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/11-exists_rowColExchangeIdentity_of_even_rank.md#frag-52080110) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exchange_of_matches`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/12-exchange_of_matches.md#frag-878421e6) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`thetaLargeVanishes_of_equalRankThetaRatio_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/15-thetaLargeVanishes_of_equalRankThetaRatio_eq_zero.md#frag-a4df5d0b) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exists_equalRankThetaRatio_ne_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/16-exists_equalRankThetaRatio_ne_zero.md#frag-0b78a34a) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exists_thetaLarge_eq_mul_quotMeasure`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/18-exists_thetaLarge_eq_mul_quotMeasure.md#frag-5e07f54d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exists_quotMeasure_mul_eq_mul_integral_pairTheta`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/19-exists_quotMeasure_mul_eq_mul_integral_pairTheta.md#frag-e19fbb19) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exists_equalRankThetaRatio_sq_eq`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/20-exists_equalRankThetaRatio_sq_eq.md#frag-415f7a42) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exists_equalRankThetaRatio_const_ne_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/21-exists_equalRankThetaRatio_const_ne_zero.md#frag-45ce4ddd) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_rowColExchangeIdentity_of_even_rank`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/11-exists_rowColExchangeIdentity_of_even_rank.md#frag-52080110) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_thetaLarge_eq_mul_quotMeasure`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/18-exists_thetaLarge_eq_mul_quotMeasure.md#frag-5e07f54d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`shiftedMean_add_of_isIntMatrix`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/37-shiftedMean_add_of_isIntMatrix.md#frag-60cc925f) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`hyperbolicSpace`](03-hyperbolicSpace.md#frag-6295ae0f)
-- [`exists_isAdapted_and_frame_eq`](53-exists_isAdapted_and_frame_eq.md#frag-6f9de384)
-- [`New.Exchange.IsEquivariantLift.exists_linear_partialMean`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/17-New.Exchange.IsEquivariantLift.exists_linear_partialMean.md#frag-86e6bef0) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`exchange_of_matches`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/12-exchange_of_matches.md#frag-878421e6) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`code`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/14-symm_kAdelic-and-5-more.md#frag-8d32453f) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
-- [`ThetaLargeVanishes.of_add_planes`](../../../../New/Determinant/Exchange/VanishingDescends.lean/06-ThetaLargeVanishes.of_add_planes.md#frag-8ed404f7) · `src/New/Determinant/Exchange/VanishingDescends.lean`
-- [`thetaLargeVanishes_of_equalRankThetaRatio_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/15-thetaLargeVanishes_of_equalRankThetaRatio_eq_zero.md#frag-93d504ac) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_hyperbolic_levi_multiplier_nonneg`](../ThetaInvariance.lean/04-exists_hyperbolic_levi_multiplier_nonneg.md#frag-97c3fdec) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`exists_rowColExchangeIdentity_removing_planes`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/20-exists_rowColExchangeIdentity_removing_planes.md#frag-9c1648e4) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`centreCoeff_eq_zero_of_unimodular`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/39-centreCoeff_eq_zero_of_unimodular.md#frag-ae4e4db8) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`exists_equalRankThetaRatio_eq_const`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/24-exists_equalRankThetaRatio_eq_const.md#frag-3c54f359) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exchange_theorem`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/27-exchange_theorem.md#frag-c807551a) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`frameStabilizer`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/15-frameStabilizer.md#frag-c91a04b5) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
-- [`exists_quotMeasure_mul_eq_mul_integral_pairTheta`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/19-exists_quotMeasure_mul_eq_mul_integral_pairTheta.md#frag-e19fbb19) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`hasIntegrableTerms_hyperbolicSplitting_of_isRapid`](../../Periods/DescentVanishing.lean/32-hasIntegrableTerms_hyperbolicSplitting_of_isRapid.md#frag-ec7a5e0f) · `src/Lib/Weil/Periods/DescentVanishing.lean`
-- [`weilMultiplier_conj_levi`](../ThetaInvariance.lean/09-weilMultiplier_conj_levi.md#frag-f1b777ca) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`negCount_sumElim_hyperbolicSigns_unit`](../../../../New/Determinant/Exchange/VanishingDescends.lean/04-negCount_sumElim_hyperbolicSigns_unit.md#frag-048742a3) · `src/New/Determinant/Exchange/VanishingDescends.lean`
+- [`ThetaLargeVanishes.of_add_planes`](../../../../New/Determinant/Exchange/VanishingDescends.lean/06-ThetaLargeVanishes.of_add_planes.md#frag-8ed404f7) · `src/New/Determinant/Exchange/VanishingDescends.lean`
 - [`DoubleLiftData`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`borderedCentreCoeff_radicalElement_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/40-borderedCentreCoeff_radicalElement_mul.md#frag-f4b23d02) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
-- [`ShearInvariant`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/34-ShearInvariant-and-1-more.md#frag-f603d771) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
-- [`New.Space.exists_splitting`](../../../Adelic/Witt/IwasawaDecomposition.lean/08-New.Space.exists_splitting.md#frag-f6dbc9ea) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [`zeroTerm_splitting_tripleWeil`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/50-zeroTerm_splitting_tripleWeil.md#frag-12956168) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 <!-- /frag:links -->
 
 <a id="frag-e8550e22"></a>
 ## 1 · `hyperbolicSigns` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=34826a10d6c0 noted=34826a10d6c0 -->

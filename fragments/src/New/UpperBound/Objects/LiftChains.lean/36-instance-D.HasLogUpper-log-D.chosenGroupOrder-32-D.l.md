@@ -48,7 +48,7 @@ content_hash: aeb03ef22fd7
 ## 1 · `instance : D.HasLogUpper (log D.chosenGroupOrder) (32 * D.l…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=70be16b3c89b noted=70be16b3c89b -->

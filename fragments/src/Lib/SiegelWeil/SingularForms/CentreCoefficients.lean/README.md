@@ -52,7 +52,7 @@
 | 40 | [`borderedCentreCoeff_radicalElement_mul`](40-borderedCentreCoeff_radicalElement_mul.md) | lemma | 824–887 | — | — | ⬜ | *not described yet* |
 | 41 | [`partialMean_radicalElement_mul`](41-partialMean_radicalElement_mul.md) | lemma | 890–914 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [IwasawaDecomposition.lean](../../../Adelic/Witt/IwasawaDecomposition.lean/README.md) · [SplitTameCharacters.lean](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/README.md) · [ZeroTerm.lean](../../../Weil/MixedModel/ZeroTerm.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Witt/IwasawaDecomposition.lean`](../../../Adelic/Witt/IwasawaDecomposition.lean/README.md) · [`src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/README.md) · [`src/Lib/Weil/MixedModel/ZeroTerm.lean`](../../../Weil/MixedModel/ZeroTerm.lean/README.md)
 
-**Used by files:** [TameModulus.lean](../../../ClassField/HeckeCharacter/TameModulus.lean/README.md) · [UnimodularCoefficients.lean](../UnimodularCoefficients.lean/README.md) · [ThetaIntegrals.lean](../../../Weil/DualPair/ThetaIntegrals.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/HeckeCharacter/TameModulus.lean`](../../../ClassField/HeckeCharacter/TameModulus.lean/README.md) · [`src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`](../UnimodularCoefficients.lean/README.md) · [`src/Lib/Weil/DualPair/ThetaIntegrals.lean`](../../../Weil/DualPair/ThetaIntegrals.lean/README.md)
 <!-- /frag:index -->

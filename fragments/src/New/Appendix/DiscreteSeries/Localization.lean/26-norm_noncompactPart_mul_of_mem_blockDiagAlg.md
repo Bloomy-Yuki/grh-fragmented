@@ -53,7 +53,7 @@ content_hash: 66b16146bcca
 ## 1 · `norm_noncompactPart_mul_of_mem_blockDiagAlg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3b6622275a52 noted=3b6622275a52 -->

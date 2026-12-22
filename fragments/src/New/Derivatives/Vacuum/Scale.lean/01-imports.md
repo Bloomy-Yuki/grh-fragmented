@@ -35,16 +35,16 @@ content_hash: d216394bda3d
 <!-- frag:links -->
 **Source:** [`src/New/Derivatives/Vacuum/Scale.lean` L2–39](../../../../../../src/New/Derivatives/Vacuum/Scale.lean#L2-L39) · **File overview:** [Scale.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Derivatives/FormalGroup/Resolution.lean`](../../FormalGroup/Resolution.lean/README.md)
+- [`src/New/Derivatives/Vacuum/IntegralVacuum.lean`](../IntegralVacuum.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-56b83d3d"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6ea48d02b288 noted=6ea48d02b288 -->
@@ -56,10 +56,7 @@ import New.Derivatives.Vacuum.IntegralVacuum
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-564e3d28"></a>

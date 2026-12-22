@@ -49,15 +49,15 @@ content_hash: 600794954eb2
 - [`eq_zero_of_triangleFirstLift_eq_zero`](25-eq_zero_of_triangleFirstLift_eq_zero.md#frag-7737eece)
 
 **Used by:**
-- [`exists_inner_weightedChain_eq`](../NormOfChain.lean/09-exists_inner_weightedChain_eq.md#frag-701e7be5) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`exists_isTriangle`](../ChainNorms.lean/19-exists_isTriangle.md#frag-accd21eb) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_inner_weightedChain_eq`](../NormOfChain.lean/09-exists_inner_weightedChain_eq.md#frag-701e7be5) · `src/New/Determinant/Chain/NormOfChain.lean`
 <!-- /frag:links -->
 
 <a id="frag-08276fce"></a>
 ## 1 · `exists_hasSum_inner_triangleFirstLift` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=68a7a2816948 noted=68a7a2816948 -->

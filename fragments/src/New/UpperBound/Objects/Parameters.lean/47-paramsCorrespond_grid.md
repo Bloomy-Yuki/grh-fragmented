@@ -51,7 +51,7 @@ content_hash: a856f08c2336
 ## 1 · `paramsCorrespond_grid` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c8915b53f101 noted=c8915b53f101 -->

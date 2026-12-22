@@ -57,10 +57,11 @@ content_hash: 184bd5e464ec
 - [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isAutomorphic_algFormCoeff_blockEmb`](04-isAutomorphic_algFormCoeff_blockEmb.md#frag-71e7f1b2)
 - [`integral_eq_classIntegral_of_isLevel`](../AutomorphicAsAlgebraic.lean/16-integral_eq_classIntegral_of_isLevel.md#frag-19e712e4) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
+- [`classIntegral_const_mul`](../../Hecke/ClassSums.lean/10-classIntegral_const_mul.md#frag-3b206c5e) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
-- [`exists_integral_eq_mul_inner_restrictToFormY`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-a798de57) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`exists_isBranchingPairing`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/08-exists_isBranchingPairing.md#frag-f82fc897) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`exists_integral_eq_mul_inner_restrictToFormY`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-a798de57) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-a76ce42e"></a>
@@ -185,7 +186,7 @@ end New.Seesaw
 
 end
 ```
-<sub>`frag:b823f997` · L172–219 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.blockEmb`](../../../Weil/Construction/ProductsAndTransport.lean/02-G.blockEmb.md#frag-16ea2710), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`conjWeylMatrix`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-30c6d21d), [`continuous_conjWeylMatrix`](../AutomorphicAsAlgebraic.lean/03-continuous_conjWeylMatrix.md#frag-e7bfe324), [`exists_intertwining_mean`](../../../GLn/SchurModule/SchurOrthogonality.lean/12-exists_intertwining_mean.md#frag-85f90d69), [`exists_eq_smul_of_intertwines`](05-exists_eq_smul_of_intertwines.md#frag-ddc23a25) +4 more</sub>
+<sub>`frag:b823f997` · L172–219 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.blockEmb`](../../../Weil/Construction/ProductsAndTransport.lean/02-G.blockEmb.md#frag-16ea2710), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`conjWeylMatrix`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-30c6d21d), [`continuous_conjWeylMatrix`](../AutomorphicAsAlgebraic.lean/03-continuous_conjWeylMatrix.md#frag-e7bfe324), [`exists_intertwining_mean`](../../../GLn/SchurModule/SchurOrthogonality.lean/12-exists_intertwining_mean.md#frag-85f90d69), [`exists_eq_smul_of_intertwines`](05-exists_eq_smul_of_intertwines.md#frag-ddc23a25) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

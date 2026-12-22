@@ -43,8 +43,8 @@ content_hash: 3ac7c740c7ea
 
 **Used by:**
 - [`New.GaloisRep.Attached.twistByChar_of_scaleRoots_eq`](../AllRanks.lean/10-New.GaloisRep.Attached.twistByChar_of_scaleRoots_eq.md#frag-2b67ef10) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`eventually_exists_hasRootChain`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/14-eventually_exists_hasRootChain.md#frag-2e171cf5) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 - [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-3118872d) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`eventually_exists_hasRootChain`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/14-eventually_exists_hasRootChain.md#frag-2e171cf5) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 - [`norm_twistChar`](../../../../New/Congruences/Selmer/StickelbergerSystems.lean/15-norm_twistChar.md#frag-c7fcea54) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 3ac7c740c7ea
 ## 1 · `norm_eq_one_of_continuous` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4ac308d667a9 noted=4ac308d667a9 -->

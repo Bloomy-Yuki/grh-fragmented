@@ -46,8 +46,8 @@ content_hash: 25d6cbb370b9
 - [`cyclotomicGp_eq_cyclotomicChar`](../../../GaloisRep/Main/LocalConditions.lean/08-cyclotomicGp_eq_cyclotomicChar.md#frag-0071fb7b) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 
 **Used by:**
-- [`isGoodAt_scalarRep_cyclotomicCharIn_pow_mul`](17-isGoodAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-62d2c8e8)
 - [`decompRep_scalarRep_eq_cyclotomicCharIn_pow_mul`](16-decompRep_scalarRep_eq_cyclotomicCharIn_pow_mul.md#frag-822f807f)
+- [`isGoodAt_scalarRep_cyclotomicCharIn_pow_mul`](17-isGoodAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-62d2c8e8)
 - [`polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul`](19-polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-d1ef6d86)
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 25d6cbb370b9
 ## 1 · `decompRep_scalarRep_cyclotomicCharIn_pow_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=304f75b20b1f noted=304f75b20b1f -->

@@ -42,9 +42,9 @@ content_hash: 03e66ba465d1
 - [`volume_map_mulVec_adele`](../../Adeles/IdeleModulus.lean/17-volume_map_mulVec_adele.md#frag-cd4582a3) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 
 **Used by:**
+- [`minkowski_first`](04-minkowski_first.md#frag-e1873c6d)
 - [`encard_le_of_dyadic_box`](29-encard_le_of_dyadic_box.md#frag-b9a7aa5d)
 - [`exists_fundamental_domain_classLattice`](../../../General/NumberTheory/LatticeCovolumes.lean/22-exists_fundamental_domain_classLattice.md#frag-de6ed506) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
-- [`minkowski_first`](04-minkowski_first.md#frag-e1873c6d)
 <!-- /frag:links -->
 
 <a id="frag-a1d382e3"></a>

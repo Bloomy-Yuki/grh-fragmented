@@ -51,8 +51,8 @@ content_hash: 16cd888fad58
 - [`IntegralFrame.stdDatum`](../../../../Lib/Weil/TameGaussSum.lean/11-IntegralFrame.stdDatum.md#frag-663856eb) · `src/Lib/Weil/TameGaussSum.lean`
 
 **Used by:**
-- [`hasIntegrableTerms_and_centreCoeff_thetaSmall_eq_zero`](34-hasIntegrableTerms_and_centreCoeff_thetaSmall_eq_zero.md#frag-a4833dd8)
 - [`thetaTerm_stdColDatum_eq`](24-thetaTerm_stdColDatum_eq.md#frag-ac2e0829)
+- [`hasIntegrableTerms_and_centreCoeff_thetaSmall_eq_zero`](34-hasIntegrableTerms_and_centreCoeff_thetaSmall_eq_zero.md#frag-a4833dd8)
 <!-- /frag:links -->
 
 <a id="frag-7c2ecb82"></a>

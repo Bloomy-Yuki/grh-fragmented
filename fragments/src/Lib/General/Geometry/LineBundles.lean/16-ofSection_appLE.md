@@ -44,18 +44,18 @@ content_hash: 66fac24c1be8
 - [`ofSection_eq`](15-ofSection_eq-and-1-more.md#frag-8177e322)
 
 **Used by:**
-- [`exists_point_of_relations_eq_zero`](../../../Shimura/Uniformisation/LieExponential.lean/18-exists_point_of_relations_eq_zero.md#frag-3b08ff06) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
-- [`ofSection_topIso_hom`](23-ofSection_appTop-and-2-more.md#frag-51451942)
 - [`ofSection_map`](18-ofSection_map.md#frag-604965af)
-- [`ofSection_aeval_eq_eval`](../../../Shimura/Uniformisation/LieExponential.lean/15-ofSection_aeval_eq_eval.md#frag-c6d3f156) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
+- [`ofSection_topIso_hom`](23-ofSection_appTop-and-2-more.md#frag-51451942)
 - [`ext_of_dominant_of_isOpenCover`](26-ext_of_dominant_of_isOpenCover.md#frag-f9767386)
+- [`ofSection_aeval_eq_eval`](../../../Shimura/Uniformisation/LieExponential.lean/15-ofSection_aeval_eq_eval.md#frag-c6d3f156) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
+- [`exists_point_of_relations_eq_zero`](../../../Shimura/Uniformisation/LieExponential.lean/18-exists_point_of_relations_eq_zero.md#frag-3b08ff06) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 <!-- /frag:links -->
 
 <a id="frag-2119961b"></a>
 ## 1 · `ofSection_appLE` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a48bee01fa99 noted=a48bee01fa99 -->

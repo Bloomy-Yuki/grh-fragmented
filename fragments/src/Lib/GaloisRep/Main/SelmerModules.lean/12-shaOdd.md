@@ -44,26 +44,26 @@ content_hash: 3bd79bf97ef2
 - [`placesDividing`](04-placesDividing-and-1-more.md#frag-c3b4d023)
 
 **Used by:**
+- [`New.length_shaOdd_zero_le_addVal_classNumber`](../../../Cyclotomic/OddSha.lean/10-New.length_shaOdd_zero_le_addVal_classNumber.md#frag-9e7c667b) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`New.exists_character_components`](../../../Cyclotomic/OddSha.lean/13-New.exists_character_components.md#frag-ff5a4edd) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`New.OddPart.nsmul_shaOdd_eq_zero_of_isStickelbergerBound`](../../../Cyclotomic/OddSha.lean/15-New.OddPart.nsmul_shaOdd_eq_zero_of_isStickelbergerBound.md#frag-b5efb0d0) · `src/Lib/Cyclotomic/OddSha.lean`
 - [`New.OddPart.length_shaOdd_le_addVal_pow`](../../../Cyclotomic/OddSha.lean/16-New.OddPart.length_shaOdd_le_addVal_pow.md#frag-2bc6ce6f) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`New.OddPart.length_shaOdd_le_of_le_sq`](../../../Cyclotomic/OddSha.lean/17-New.OddPart.length_shaOdd_le_of_le_sq.md#frag-d24c9042) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`New.OddPart.length_shaOdd_le_of_sq_lt`](../../../Cyclotomic/OddSha.lean/18-New.OddPart.length_shaOdd_le_of_sq_lt.md#frag-8d6a31cc) · `src/Lib/Cyclotomic/OddSha.lean`
 - [`New.exists_length_shaOdd_le`](../../../Cyclotomic/OddSha.lean/19-New.exists_length_shaOdd_le.md#frag-3ba7c0ba) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`mem_shaOdd`](13-mem_shaOdd.md#frag-c91ab9c3)
 - [`ribet_columns`](../../../../New/Congruences/FirstOrder/RibetElement.lean/10-ribet_columns.md#frag-417810d7) · `src/New/Congruences/FirstOrder/RibetElement.lean`
 - [`relLength_torsionBy_le_length_shaOdd`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/05-relLength_torsionBy_le_length_shaOdd.md#frag-50f0f291) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
-- [`New.OddPart.length_shaOdd_le_of_sq_lt`](../../../Cyclotomic/OddSha.lean/18-New.OddPart.length_shaOdd_le_of_sq_lt.md#frag-8d6a31cc) · `src/Lib/Cyclotomic/OddSha.lean`
-- [`New.length_shaOdd_zero_le_addVal_classNumber`](../../../Cyclotomic/OddSha.lean/10-New.length_shaOdd_zero_le_addVal_classNumber.md#frag-9e7c667b) · `src/Lib/Cyclotomic/OddSha.lean`
-- [`New.OddPart.nsmul_shaOdd_eq_zero_of_isStickelbergerBound`](../../../Cyclotomic/OddSha.lean/15-New.OddPart.nsmul_shaOdd_eq_zero_of_isStickelbergerBound.md#frag-b5efb0d0) · `src/Lib/Cyclotomic/OddSha.lean`
-- [`hasTriangleCost_of_isCharacterCocycle`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/23-hasTriangleCost_of_isCharacterCocycle.md#frag-c035f6ef) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`mem_shaOdd`](13-mem_shaOdd.md#frag-c91ab9c3)
-- [`eventually_length_shaOdd_le`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/03-oddClassBound_ne_zero-and-2-more.md#frag-ca5ad9d0) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`New.OddPart.length_shaOdd_le_of_le_sq`](../../../Cyclotomic/OddSha.lean/17-New.OddPart.length_shaOdd_le_of_le_sq.md#frag-d24c9042) · `src/Lib/Cyclotomic/OddSha.lean`
 - [`hasTriangleCost_tateTwist`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/06-hasTriangleCost_tateTwist.md#frag-fcbb6495) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
-- [`New.exists_character_components`](../../../Cyclotomic/OddSha.lean/13-New.exists_character_components.md#frag-ff5a4edd) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`eventually_length_shaOdd_le`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/03-oddClassBound_ne_zero-and-2-more.md#frag-ca5ad9d0) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`hasTriangleCost_of_isCharacterCocycle`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/23-hasTriangleCost_of_isCharacterCocycle.md#frag-c035f6ef) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 <!-- /frag:links -->
 
 <a id="frag-32464a5f"></a>
 ## 1 · `shaOdd` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4b365fdb1763 noted=4b365fdb1763 -->

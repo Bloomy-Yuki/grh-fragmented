@@ -49,8 +49,8 @@ content_hash: dbfc9ddd9a53
 - [`landsIn_inf`](03-landsIn_inf-and-3-more.md#frag-14785b2c)
 
 **Used by:**
-- [`ext_of_dominant_of_isOpenCover`](26-ext_of_dominant_of_isOpenCover.md#frag-f9767386)
 - [`pointFn_ext`](../DenseComplexPoints.lean/06-pointFn_ext.md#frag-f998445a) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
+- [`ext_of_dominant_of_isOpenCover`](26-ext_of_dominant_of_isOpenCover.md#frag-f9767386)
 <!-- /frag:links -->
 
 <a id="frag-2e0e2fc3"></a>

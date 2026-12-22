@@ -44,15 +44,15 @@ content_hash: e87a0d922b91
 - [`scalarFin`](../../../../Lib/Weil/DualPair/FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 
 **Used by:**
-- [`sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub`](37-sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub.md#frag-0891b7a2)
 - [`algFormCentralRep_scalingGenerator_pow`](31-algFormCentralRep_scalingGenerator_pow.md#frag-723fad76)
+- [`sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub`](37-sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub.md#frag-0891b7a2)
 <!-- /frag:links -->
 
 <a id="frag-1383749f"></a>
 ## 1 · `coe_algFormCentralRep_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=89ed087bc39a noted=89ed087bc39a -->

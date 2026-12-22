@@ -46,8 +46,8 @@ content_hash: 351e8cc925e5
 - [`mem_linkedX₀`](06-mem_linkedX0-and-1-more.md#frag-1cce275e)
 
 **Used by:**
-- [`HasCellRank.finrank_linkedX₀_add_sub`](32-HasCellRank.finrank_linkedX0_add_sub.md#frag-2638bc86)
 - [`HasCellRank.exists_linkIsometry_symm_eq_smul`](../../RemainingTerms/LinkVectors.lean/12-HasCellRank.exists_linkIsometry_symm_eq_smul.md#frag-ebdaf027) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
+- [`HasCellRank.finrank_linkedX₀_add_sub`](32-HasCellRank.finrank_linkedX0_add_sub.md#frag-2638bc86)
 <!-- /frag:links -->
 
 <a id="frag-f41fdeb0"></a>

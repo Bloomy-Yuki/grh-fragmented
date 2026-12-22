@@ -31,7 +31,7 @@
 | 19 | [`exists_isQuadraticStep`](19-exists_isQuadraticStep.md) | lemma | 488–571 | — | — | ⬜ | *not described yet* |
 | 20 | [`exists_isStep_hasQuadSubfield`](20-exists_isStep_hasQuadSubfield.md) | lemma | 574–606 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FirstMinimumShortBases.lean](../../../Adelic/Reduction/FirstMinimumShortBases.lean/README.md) · [Grunwald.lean](../../../ClassField/Grunwald.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/README.md) · [`src/Lib/ClassField/Grunwald.lean`](../../../ClassField/Grunwald.lean/README.md)
 
-**Used by files:** [PELDataExistence.lean](../../../Shimura/IntegralModel/PELDataExistence.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/IntegralModel/PELDataExistence.lean`](../../../Shimura/IntegralModel/PELDataExistence.lean/README.md)
 <!-- /frag:index -->

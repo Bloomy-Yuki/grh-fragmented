@@ -44,13 +44,13 @@ content_hash: f753aacb0692
 - [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
-- [`trivialOn_ker_torsionAction`, `le_ker_torsionAction`, `cyclotomicCharMod_eq_one_of_mem_ker_torsionAction`](09-cyclotomicCharMod_eq_one_of_mem_ker_torsionAction-and-2-more.md#frag-44c4e929)
-- [`card_torsionBy_cocycles_le`](12-card_torsionBy_cocycles_le.md#frag-4657d3d7)
-- [`card_allowedTorsion_le`](14-card_allowedTorsion_le.md#frag-675c94f0)
+- [`trivialOn_ker_torsionAction`, `cyclotomicCharMod_eq_one_of_mem_ker_torsionAction`, `le_ker_torsionAction`](09-cyclotomicCharMod_eq_one_of_mem_ker_torsionAction-and-2-more.md#frag-44c4e929)
 - [`coprime_index_ker_torsionAction`](10-coprime_index_ker_torsionAction.md#frag-6fe5787a)
-- [`card_torsionBy_cocycles_mul_pow_le`](16-card_torsionBy_cocycles_mul_pow_le.md#frag-7c207d24)
-- [`exists_hasFewCocycles_torsion`](15-exists_hasFewCocycles_torsion.md#frag-8e6f2d62)
 - [`allowedTorsion`](11-allowedTorsion.md#frag-b35d49ad)
+- [`card_torsionBy_cocycles_le`](12-card_torsionBy_cocycles_le.md#frag-e5d1170c)
+- [`card_allowedTorsion_le`](14-card_allowedTorsion_le.md#frag-675c94f0)
+- [`exists_hasFewCocycles_torsion`](15-exists_hasFewCocycles_torsion.md#frag-a5df670e)
+- [`card_torsionBy_cocycles_mul_pow_le`](16-card_torsionBy_cocycles_mul_pow_le.md#frag-7c207d24)
 <!-- /frag:links -->
 
 <a id="frag-a35edb9c"></a>

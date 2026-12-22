@@ -34,7 +34,7 @@
 | 22 | [`setLIntegral_compl_congruenceSubgroup_le`](22-setLIntegral_compl_congruenceSubgroup_le.md) | theorem | 698–722 | — | — | ⬜ | *not described yet* |
 | 23 | [`massIntegral_le_main_add_error`](23-massIntegral_le_main_add_error.md) | theorem | 725–771 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FiniteDepth.lean](../FiniteDepth.lean/README.md) · [Shells.lean](../Shells.lean/README.md)
+**Uses files:** [`src/New/Spanning/Frames/FiniteDepth.lean`](../FiniteDepth.lean/README.md) · [`src/New/Spanning/Frames/Shells.lean`](../Shells.lean/README.md)
 
-**Used by files:** [FixedLines.lean](../FixedLines.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/FixedLines.lean`](../FixedLines.lean/README.md)
 <!-- /frag:index -->

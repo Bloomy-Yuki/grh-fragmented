@@ -39,15 +39,15 @@ content_hash: "550824303642"
 - [`liftInPairs`](08-liftInPairs-and-1-more.md#frag-861422f2)
 
 **Used by:**
-- [`liftInPairs_gluedDoubleLiftDatum`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/14-liftInPairs_gluedDoubleLiftDatum.md#frag-550698a3) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`compUpTo_liftInPairs_tmul`](17-compUpTo_liftInPairs_tmul.md#frag-88f62dbe)
+- [`liftInPairs_gluedDoubleLiftDatum`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/14-liftInPairs_gluedDoubleLiftDatum.md#frag-550698a3) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-ff697fb7"></a>
 ## 1 · `liftInPairs_tmul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=58af141f2057 noted=58af141f2057 -->

@@ -660,7 +660,6 @@ the `m` other pairs of `F`, then the `e*_a`. -/
 lemma HyperbolicBasis.col_floorBasis (j : Fin 2 ⊕ FloorPairs b m ⊕ ι ⊕ FloorPairs b m) :
     (F.floorBasis b).col j =
       match j with
-      -- frag:7b50e642
       | inl i => F.middleVector (inl i)
       | inr (inl (inl c)) => F.middleVector (inr (inl c))
       | inr (inl (inr a)) => Pi.single (inl a) 1

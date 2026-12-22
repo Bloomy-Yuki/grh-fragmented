@@ -39,17 +39,17 @@ content_hash: 557ec9760c47
 - [`FitsRanks`](../Basic.lean/07-hookNumber-and-7-more.md#frag-2105d619) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`mem_span_rowSubst_unitary`](../Polarisation.lean/03-mem_span_rowSubst_unitary.md#frag-0d784ba8) · `src/Lib/GLn/SchurModule/Polarisation.lean`
-- [`weylGram_mul_fockPairing`](../GramMatrix.lean/04-weylGram_mul_fockPairing.md#frag-4a95d0d6) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`boxes_le_card_mul_of_isHCParam`](../../../../New/Determinant/AuxiliaryForms/RegularParameters.lean/03-boxes_le_card_mul_of_isHCParam.md#frag-4f94a9c8) · `src/New/Determinant/AuxiliaryForms/RegularParameters.lean`
-- [`nablaCombination_schur_row`](../TensorModel.lean/14-fillingMatrixOver_mulVec_weylEval-and-2-more.md#frag-8f78490e) · `src/Lib/GLn/SchurModule/TensorModel.lean`
-- [`weylNormSq_det_smul_weylRep_mulVec_weylEval_le`](../../../../New/UpperBound/Size/ShortColumns.lean/10-weylNormSq_det_smul_weylRep_mulVec_weylEval_le.md#frag-9c41d8de) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`boxes_le_boxes_of_interlace`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/04-boxes_le_boxes_of_interlace.md#frag-b3a831a6) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`det_mul_dotProduct_mulVec_eq_extendedTensor`](../../Branching/NormBound.lean/26-det_mul_dotProduct_mulVec_eq_extendedTensor.md#frag-bcb6ae98) · `src/Lib/GLn/Branching/NormBound.lean`
 - [`exists_smul_weylKernel_mul_eq_toPoly`](../../Branching/NormBound.lean/16-exists_smul_weylKernel_mul_eq_toPoly.md#frag-cd0fdf29) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`schur_squarePart_mulVec`](../WeylKernel.lean/08-schur_squarePart_mulVec.md#frag-d27f4988) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`det_mul_dotProduct_mulVec_eq_extendedTensor`](../../Branching/NormBound.lean/26-det_mul_dotProduct_mulVec_eq_extendedTensor.md#frag-bcb6ae98) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`weylGram_mul_fockPairing`](../GramMatrix.lean/04-weylGram_mul_fockPairing.md#frag-4a95d0d6) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`mem_span_rowSubst_unitary`](../Polarisation.lean/03-mem_span_rowSubst_unitary.md#frag-0d784ba8) · `src/Lib/GLn/SchurModule/Polarisation.lean`
 - [`schur_mul_left`](24-schur_mul_left.md#frag-ed62e48f)
+- [`nablaCombination_schur_row`](../TensorModel.lean/14-fillingMatrixOver_mulVec_weylEval-and-2-more.md#frag-8f78490e) · `src/Lib/GLn/SchurModule/TensorModel.lean`
+- [`schur_squarePart_mulVec`](../WeylKernel.lean/08-schur_squarePart_mulVec.md#frag-d27f4988) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`boxes_le_boxes_of_interlace`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/04-boxes_le_boxes_of_interlace.md#frag-b3a831a6) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`exists_isBranchingPairing`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/08-exists_isBranchingPairing.md#frag-f82fc897) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`boxes_le_card_mul_of_isHCParam`](../../../../New/Determinant/AuxiliaryForms/RegularParameters.lean/03-boxes_le_card_mul_of_isHCParam.md#frag-4f94a9c8) · `src/New/Determinant/AuxiliaryForms/RegularParameters.lean`
+- [`weylNormSq_det_smul_weylRep_mulVec_weylEval_le`](../../../../New/UpperBound/Size/ShortColumns.lean/10-weylNormSq_det_smul_weylRep_mulVec_weylEval_le.md#frag-9c41d8de) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-179accba"></a>

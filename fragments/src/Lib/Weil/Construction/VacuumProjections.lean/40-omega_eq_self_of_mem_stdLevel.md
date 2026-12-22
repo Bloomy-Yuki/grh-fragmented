@@ -47,15 +47,15 @@ content_hash: 264346d187df
 - [`finMultiplier_eq_one_of_mem`](../FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-3e7df9b4) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
-- [`pairWeil_eq_smul_of_projOn_eq`](../../DualPair/FiniteAction.lean/09-pairWeil_eq_smul_of_projOn_eq.md#frag-5d4dc75c) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`eventually_omega_eq_self`](55-eventually_omega_eq_self.md#frag-e23beb3f)
+- [`pairWeil_eq_smul_of_projOn_eq`](../../DualPair/FiniteAction.lean/09-pairWeil_eq_smul_of_projOn_eq.md#frag-5d4dc75c) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 <!-- /frag:links -->
 
 <a id="frag-a75610cc"></a>
 ## 1 · `omega_eq_self_of_mem_stdLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b5905f6cf72b noted=b5905f6cf72b -->

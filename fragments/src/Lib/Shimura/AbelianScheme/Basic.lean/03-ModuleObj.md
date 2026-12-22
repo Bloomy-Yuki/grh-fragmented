@@ -38,35 +38,35 @@ content_hash: 43b5d70453a5
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`Variety.exists_isThetaStructure`](../../ThetaModuli/FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-00f90fb0) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [commands](04-IsAbelianScheme.md#frag-7d973ca1)
+- [`IsGroupBaseChange`](05-IsGroupBaseChange.md#frag-84896f30)
+- [`IsLinear.smul_comp`](07-IsLinear.smul_comp.md#frag-56204551)
+- [commands](08-isAdditive_of_universal.md#frag-9e1bd76a)
+- [`instance (priority`, `instance [IsAdditive f] : IsAdditive (c • f)`](09-instance-priority-and-2-more.md#frag-d7526047)
+- [`instance : ModuleObj R ((pullback b).obj A)`](10-instance-ModuleObj-R-pullback-b-.obj-A.md#frag-9a082401)
 - [`pointEquiv`](14-pointEquiv.md#frag-105a78d4)
+- [`exists_hom_baseChange`](18-exists_hom_baseChange.md#frag-cdb4680d)
+- [`Pic.ParallelogramLaw.pairing_add_add_pairing_sub`](../Pairings.lean/03-Pic.ParallelogramLaw.pairing_add_add_pairing_sub.md#frag-bc10a5b4) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [commands](../TangentCoordinates.lean/01-imports.md#frag-818e2fc6) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
+- [`IsSqZeroExt.surjective_and_mul_eq_zero`](../TangentCoordinates.lean/06-IsSqZeroExt.surjective_and_mul_eq_zero-and-1-more.md#frag-51dc860d) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
+- [`IsTwistedReduction.exists_comp_eq_smul`](../../CongruenceRelation/HeckeNeighbours.lean/29-IsTwistedReduction.exists_comp_eq_smul.md#frag-e1db40fb) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`placeTorsionMap`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-7cab8159) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`torsionReduction`](../../CongruenceRelation/KernelReduction.lean/23-torsionReduction.md#frag-db3cc971) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`_root_.New.Variety.finrank_tangent_le_card_index_sub_one`](../../Deformation/TangentBound.lean/20-_root_.New.Variety.finrank_tangent_le_card_index_sub_one.md#frag-87d0dcb2) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`exists_isAbelianScheme`](../../ThetaModuli/FamilyFromPoints.lean/06-exists_isAbelianScheme.md#frag-16acb5e6) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`PEL.hasClassLaws_of_riemann_relation`](../../ThetaModuli/FamilyFromPoints.lean/15-PEL.hasClassLaws_of_riemann_relation.md#frag-3785dd3b) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`HasClassLaws`](../../ThetaModuli/PELThetaTori.lean/09-HasClassLaws.md#frag-38eeaaea) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`IsSqZeroExt.surjective_and_mul_eq_zero`](../TangentCoordinates.lean/06-IsSqZeroExt.surjective_and_mul_eq_zero-and-1-more.md#frag-51dc860d) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
-- [`IsLinear.smul_comp`](07-IsLinear.smul_comp.md#frag-56204551)
-- [`Uniformisation.hasSignature_iff`](../../Uniformisation/HolomorphicFamilies.lean/29-Uniformisation.hasSignature_iff.md#frag-57df1740) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
-- [`Variety.fibrePointMap_left`](../../ThetaModuli/FamilyFromPoints.lean/25-Variety.fibrePointMap_left.md#frag-5a62c040) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`placeTorsionMap`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-7cab8159) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`code`](04-IsAbelianScheme.md#frag-7d973ca1)
 - [`Variety.hasClassLaws_picClass`](../../ThetaModuli/FamilyFromPoints.lean/21-Variety.hasClassLaws_picClass.md#frag-7f270808) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`code`](../TangentCoordinates.lean/01-imports.md#frag-818e2fc6) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
-- [`IsGroupBaseChange`](05-IsGroupBaseChange.md#frag-84896f30)
-- [`_root_.New.Variety.finrank_tangent_le_card_index_sub_one`](../../Deformation/TangentBound.lean/20-_root_.New.Variety.finrank_tangent_le_card_index_sub_one.md#frag-87d0dcb2) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`Variety.exists_uniformisation_pullback_of_isSeparatingFamily`](../../ThetaModuli/FamilyFromPoints.lean/26-Variety.exists_uniformisation_pullback_of_isSeparatingFamily.md#frag-93051ba8) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`instance : ModuleObj R ((pullback b).obj A)`](10-instance-ModuleObj-R-pullback-b-.obj-A.md#frag-9a082401)
-- [`code`](08-isAdditive_of_universal.md#frag-9e1bd76a)
-- [`parallelogramLaw`](../../ThetaModuli/PELThetaTori.lean/10-parallelogramLaw-and-1-more.md#frag-ad8a7b71) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`Variety.exists_isThetaStructure`](../../ThetaModuli/FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-00f90fb0) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.exists_linearMap_coe_eq_of_comp_eq_torsionLift`](../../ThetaModuli/FamilyFromPoints.lean/23-Variety.exists_linearMap_coe_eq_of_comp_eq_torsionLift.md#frag-aebc04ac) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`Variety.exists_isLieChart_hasSignature`](../../ThetaModuli/FamilyFromPoints.lean/27-Variety.exists_isLieChart_hasSignature.md#frag-b7d008bb) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`Pic.ParallelogramLaw.pairing_add_add_pairing_sub`](../Pairings.lean/03-Pic.ParallelogramLaw.pairing_add_add_pairing_sub.md#frag-bc10a5b4) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
-- [`instance [IsAdditive f] : IsAdditive (c • f)`, `instance (priority`](09-instance-priority-and-2-more.md#frag-c8a6fc97)
-- [`exists_hom_baseChange`](18-exists_hom_baseChange.md#frag-cdb4680d)
 - [`Variety.fibrePointMap`](../../ThetaModuli/FamilyFromPoints.lean/24-Variety.fibrePointMap.md#frag-d796413d) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`torsionReduction`](../../CongruenceRelation/KernelReduction.lean/23-torsionReduction.md#frag-db3cc971) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`Variety.fibrePointMap_left`](../../ThetaModuli/FamilyFromPoints.lean/25-Variety.fibrePointMap_left.md#frag-5a62c040) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_uniformisation_pullback_of_isSeparatingFamily`](../../ThetaModuli/FamilyFromPoints.lean/26-Variety.exists_uniformisation_pullback_of_isSeparatingFamily.md#frag-93051ba8) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_isLieChart_hasSignature`](../../ThetaModuli/FamilyFromPoints.lean/27-Variety.exists_isLieChart_hasSignature.md#frag-b7d008bb) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`HasClassLaws`](../../ThetaModuli/PELThetaTori.lean/09-HasClassLaws.md#frag-38eeaaea) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`parallelogramLaw`](../../ThetaModuli/PELThetaTori.lean/10-parallelogramLaw-and-1-more.md#frag-ad8a7b71) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
-- [`IsTwistedReduction.exists_comp_eq_smul`](../../CongruenceRelation/HeckeNeighbours.lean/29-IsTwistedReduction.exists_comp_eq_smul.md#frag-e1db40fb) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`Uniformisation.hasSignature_iff`](../../Uniformisation/HolomorphicFamilies.lean/29-Uniformisation.hasSignature_iff.md#frag-57df1740) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 <!-- /frag:links -->
 
 <a id="frag-23abe16c"></a>

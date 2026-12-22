@@ -40,20 +40,20 @@ content_hash: d344587501ea
 - [`locConstCoeff`, `mapOnTests`](13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e)
 
 **Used by:**
-- [`exists_valuativeLift_hasCohomDenseImage`](../ProperFunctors.lean/25-exists_valuativeLift_hasCohomDenseImage.md#frag-241f3761) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints`](../ProperFunctors.lean/28-New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints.md#frag-262a3bfb) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`IsCohomContinuous.of_hasCohomDenseImage`](../FilteredLimits.lean/30-IsCohomContinuous.of_hasCohomDenseImage.md#frag-2ad1a2a8) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`IsCohomContinuous.of_hasCohomDenseImage`](../FilteredLimits.lean/30-IsCohomContinuous.of_hasCohomDenseImage.md#frag-e5f74e6d) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`IsRelAffine.hasCohomDenseImage_of_lifts`](../ProperFunctors.lean/18-IsRelAffine.hasCohomDenseImage_of_lifts.md#frag-fe743487) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`IsCohomDense.of_affine_cover`](../ProperFunctors.lean/19-IsCohomDense.of_affine_cover.md#frag-4debf82f) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`hasCohomDenseImage_of_surjective`](../ProperFunctors.lean/24-hasCohomDenseImage_of_surjective.md#frag-736518dd) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`exists_valuativeLift_hasCohomDenseImage`](../ProperFunctors.lean/25-exists_valuativeLift_hasCohomDenseImage.md#frag-241f3761) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`isCohomContinuous`](../ProperFunctors.lean/26-isCohomContinuous.md#frag-a7f878f7) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`IsRelAffine.hasCohomDenseImage_of_lifts`](../ProperFunctors.lean/18-IsRelAffine.hasCohomDenseImage_of_lifts.md#frag-fe743487) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints`](../ProperFunctors.lean/28-New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints.md#frag-262a3bfb) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 <!-- /frag:links -->
 
 <a id="frag-77c743a1"></a>
 ## 1 · `HasCohomDenseImage` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=28dd333b0571 noted=28dd333b0571 -->

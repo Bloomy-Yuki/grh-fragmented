@@ -41,8 +41,8 @@ content_hash: a9e3664dad19
 - [`GlModule.E`](../../Rigidity/RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 
 **Used by:**
-- [`swap_oscRows_E`](24-swap_oscRows_E.md#frag-115e765e)
 - [`oscRows_E_sub_centre`](../CasimirComparison.lean/20-oscRows_E_sub_centre.md#frag-9d45326d) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
+- [`swap_oscRows_E`](24-swap_oscRows_E.md#frag-115e765e)
 <!-- /frag:links -->
 
 <a id="frag-a0d3a3d6"></a>

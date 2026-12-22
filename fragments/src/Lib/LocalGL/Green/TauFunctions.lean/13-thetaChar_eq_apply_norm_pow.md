@@ -41,10 +41,10 @@ content_hash: 66a65b3c754b
 - [`thetaChar_apply_pow`](11-thetaChar_apply_pow.md#frag-996b8b9a)
 
 **Used by:**
-- [`rankPart_greenCuspidal_pow`](21-rankPart_greenCuspidal_pow.md#frag-1fb780bb)
-- [`lift_detChar`](../../Shintani/LiftingGreenCharacters.lean/13-lift_detChar.md#frag-2c1e6120) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
-- [`conj_thetaChar_prod_eq_prod_conj_thetaChar`](../../Shintani/LiftingGreenCharacters.lean/07-conj_thetaChar_prod_eq_prod_conj_thetaChar.md#frag-91c97548) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`evalGL_labelChar_mul_det`](../LabelCharacters.lean/23-evalGL_labelChar_mul_det.md#frag-b23176d0) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`rankPart_greenCuspidal_pow`](21-rankPart_greenCuspidal_pow.md#frag-1fb780bb)
+- [`conj_thetaChar_prod_eq_prod_conj_thetaChar`](../../Shintani/LiftingGreenCharacters.lean/07-conj_thetaChar_prod_eq_prod_conj_thetaChar.md#frag-91c97548) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`lift_detChar`](../../Shintani/LiftingGreenCharacters.lean/13-lift_detChar.md#frag-2c1e6120) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-f1c3860d"></a>

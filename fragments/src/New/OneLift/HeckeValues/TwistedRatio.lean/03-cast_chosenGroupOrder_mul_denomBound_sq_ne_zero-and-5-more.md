@@ -54,11 +54,11 @@ content_hash: 74459d8d8d6a
 - [`finite_isChosen`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-96ac03f4) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 
 **Used by:**
+- [`integralAlgebraicPart_ne_zero`](09-integralAlgebraicPart_ne_zero.md#frag-a87dca1c)
 - [`exists_integralAlgebraicPart_eq_mul_L`](10-exists_integralAlgebraicPart_eq_mul_L.md#frag-5f98a3e1)
 - [`ratio_eq_integralAlgebraicPart_div`](11-ratio_eq_integralAlgebraicPart_div.md#frag-7817d44e)
-- [`integralAlgebraicPart_ne_zero`](09-integralAlgebraicPart_ne_zero.md#frag-a87dca1c)
-- [`exists_ne_zero_algPart_eq_mul_L`](06-exists_ne_zero_algPart_eq_mul_L.md#frag-007d90eb)
 - [`trivialLift_ne_zero`](04-trivialLift_ne_zero.md#frag-a7f6ba59)
+- [`exists_ne_zero_algPart_eq_mul_L`](06-exists_ne_zero_algPart_eq_mul_L.md#frag-007d90eb)
 - [`exists_ofAlgForm_trivialLift_eq_smul_lift`](15-exists_ofAlgForm_trivialLift_eq_smul_lift.md#frag-e80e7fc8)
 - [`ratio_eq_algPart_div`](08-ratio_eq_algPart_div.md#frag-ca2e9643)
 - [`ratio_ne_zero`](12-ratio_ne_zero.md#frag-1daef7a1)

@@ -47,7 +47,7 @@ content_hash: 3cef9d8e1b50
 ## 1 · `coeff_prod_copySubst_rescale` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1373f778fbbe noted=1373f778fbbe -->

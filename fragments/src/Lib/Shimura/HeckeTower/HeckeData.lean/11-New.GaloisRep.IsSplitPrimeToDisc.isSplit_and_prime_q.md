@@ -47,10 +47,10 @@ content_hash: 3e89214430e5
 - [`mem_star_place`](../../../Adelic/Adeles/Basic.lean/31-mem_star_place.md#frag-726c9f20) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`New.GaloisRep.mem_or_star_mem_insert_filter_of_isSplitPrimeToDisc`](../../../GaloisRep/Main/SeedRepresentation.lean/12-New.GaloisRep.mem_or_star_mem_insert_filter_of_isSplitPrimeT.md#frag-12d7eeda) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`IsSplitPrimeToDisc.exists_place_above_ne`](../../../GaloisRep/Main/QuadraticStep.lean/03-IsSplitPrimeToDisc.exists_place_above_ne.md#frag-8106d4d2) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
-- [`New.GaloisRep.IsSplitPrimeToDisc.isSplit`, `New.GaloisRep.IsSplitPrimeToDisc.q_mem_asIdeal_iff`, `New.GaloisRep.IsSplitPrimeToDisc.prime_q`](12-New.GaloisRep.IsSplitPrimeToDisc.isSplit-and-2-more.md#frag-b15d1783)
 - [`IsSplitPrimeToDisc.isSplit_of_below`](../../../GaloisRep/Main/QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-ceaa506e) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
+- [`IsSplitPrimeToDisc.exists_place_above_ne`](../../../GaloisRep/Main/QuadraticStep.lean/03-IsSplitPrimeToDisc.exists_place_above_ne.md#frag-8106d4d2) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
+- [`New.GaloisRep.mem_or_star_mem_insert_filter_of_isSplitPrimeToDisc`](../../../GaloisRep/Main/SeedRepresentation.lean/12-New.GaloisRep.mem_or_star_mem_insert_filter_of_isSplitPrimeT.md#frag-12d7eeda) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.IsSplitPrimeToDisc.isSplit`, `New.GaloisRep.IsSplitPrimeToDisc.prime_q`, `New.GaloisRep.IsSplitPrimeToDisc.q_mem_asIdeal_iff`](12-New.GaloisRep.IsSplitPrimeToDisc.isSplit-and-2-more.md#frag-b15d1783)
 <!-- /frag:links -->
 
 <a id="frag-0cb1f236"></a>

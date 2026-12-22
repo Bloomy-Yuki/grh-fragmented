@@ -31,7 +31,7 @@
 | 19 | [`exists_sum_length_localCocycles_tied_le`](19-exists_sum_length_localCocycles_tied_le.md) | lemma | 504–551 | — | — | ⬜ | *not described yet* |
 | 20 | [`exists_length_tiedSelmer_le`](20-exists_length_tiedSelmer_le.md) | theorem | 554–595 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Relations.lean](../../../../Lib/ClassField/GreenbergWiles/Relations.lean/README.md) · [SelmerData.lean](../SelmerData.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/GreenbergWiles/Relations.lean`](../../../../Lib/ClassField/GreenbergWiles/Relations.lean/README.md) · [`src/New/Congruences/Selmer/SelmerData.lean`](../SelmerData.lean/README.md)
 
-**Used by files:** [Mirror.lean](../Mirror.lean/README.md)
+**Used by files:** [`src/New/Congruences/Selmer/Mirror.lean`](../Mirror.lean/README.md)
 <!-- /frag:index -->

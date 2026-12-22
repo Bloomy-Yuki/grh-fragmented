@@ -47,15 +47,15 @@ content_hash: 459f88a28d82
 **Used by:**
 - [`isProportional_of_columnPeriod`](../DiagonalTurns.lean/19-isProportional_of_columnPeriod.md#frag-0f96092e) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`IsProportional.exists_rowPeriod_eq_mul`](../DiagonalTurns.lean/20-IsProportional.exists_rowPeriod_eq_mul.md#frag-3363b0d3) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`TransfersPeriods`](../Turns.lean/29-TransfersPeriods.md#frag-54443c2a) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`isProportional_lastPathPeriod`](../LastPath.lean/37-isProportional_lastPathPeriod.md#frag-7e5014da) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`TransfersPeriods`](../Turns.lean/29-TransfersPeriods.md#frag-54443c2a) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 <!-- /frag:links -->
 
 <a id="frag-8cc42427"></a>
 ## 1 · `IsProportional` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8f4c068008e5 noted=8f4c068008e5 -->

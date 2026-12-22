@@ -31,7 +31,7 @@
 | 19 | [`U.norm_inv`](19-U.norm_inv.md) | theorem | 415–425 | — | — | ⬜ | *not described yet* |
 | 20 | [`U.one_le_norm`](20-U.one_le_norm.md) | theorem | 428–438 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [GaussianIntegral.lean](../../Analysis/GaussianIntegral.lean/README.md) · [CongruenceSubgroups.lean](../../Groups/CongruenceSubgroups.lean/README.md)
+**Uses files:** [`src/Lib/General/Analysis/GaussianIntegral.lean`](../../Analysis/GaussianIntegral.lean/README.md) · [`src/Lib/General/Groups/CongruenceSubgroups.lean`](../../Groups/CongruenceSubgroups.lean/README.md)
 
-**Used by files:** [SmoothWitt.lean](../../../Adelic/Witt/SmoothWitt.lean/README.md) · [CuspKernel.lean](../../../DiscreteSeries/CuspKernel.lean/README.md) · [CayleyChart.lean](../../../DiscreteSeries/Haar/CayleyChart.lean/README.md) · [Basic.lean](../../../Weil/Fock/Basic.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Witt/SmoothWitt.lean`](../../../Adelic/Witt/SmoothWitt.lean/README.md) · [`src/Lib/DiscreteSeries/CuspKernel.lean`](../../../DiscreteSeries/CuspKernel.lean/README.md) · [`src/Lib/DiscreteSeries/Haar/CayleyChart.lean`](../../../DiscreteSeries/Haar/CayleyChart.lean/README.md) · [`src/Lib/Weil/Fock/Basic.lean`](../../../Weil/Fock/Basic.lean/README.md)
 <!-- /frag:index -->

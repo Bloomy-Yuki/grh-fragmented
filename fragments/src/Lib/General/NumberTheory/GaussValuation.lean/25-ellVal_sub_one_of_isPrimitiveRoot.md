@@ -54,7 +54,7 @@ content_hash: 601ba8afa14a
 ## 1 · `ellVal_sub_one_of_isPrimitiveRoot` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7171a0a4409a noted=7171a0a4409a -->

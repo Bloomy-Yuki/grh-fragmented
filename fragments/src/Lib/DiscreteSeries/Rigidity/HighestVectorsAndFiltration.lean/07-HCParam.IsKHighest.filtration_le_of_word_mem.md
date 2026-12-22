@@ -45,8 +45,8 @@ content_hash: a8a32ffcd1b6
 - [`E_apply_E_apply`](../RepresentationsAndCasimirs.lean/10-map_single_mul_single-and-3-more.md#frag-448040fb) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 
 **Used by:**
-- [`HCParam.IsKHighest.casimirK_bound_of_highest`](12-HCParam.IsKHighest.casimirK_bound_of_highest.md#frag-30457234)
 - [`HCParam.IsKHighest.finite_filtration`](08-HCParam.IsKHighest.finite_filtration.md#frag-a9e83c81)
+- [`HCParam.IsKHighest.casimirK_bound_of_highest`](12-HCParam.IsKHighest.casimirK_bound_of_highest.md#frag-30457234)
 <!-- /frag:links -->
 
 <a id="frag-29776ca5"></a>

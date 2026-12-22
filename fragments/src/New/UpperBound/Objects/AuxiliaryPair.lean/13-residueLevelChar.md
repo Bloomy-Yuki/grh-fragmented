@@ -41,24 +41,24 @@ content_hash: 1ae8dd8be7da
 - [`submatrix_mul_of_mem_rangeParabolic`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/13-submatrix_mul_of_mem_rangeParabolic.md#frag-51f149fc) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
 
 **Used by:**
-- [`residueBlockDatum_mul`](../../../OneLift/FalseLifts/BottomOfTower.lean/49-residueBlockDatum_mul.md#frag-2f31f8a3) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`finite_range_levelTranslate`](../../../OneLift/FalseLifts/BottomOfTower.lean/57-finite_range_levelTranslate.md#frag-391b74c5) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`chosenGLRep`](17-chosenGLRep.md#frag-3e57cecc)
 - [`hasTwistParahoricType_levelSpace`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/15-hasTwistParahoricType_levelSpace.md#frag-51e295e5) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`FormV`, `levelChar`](16-levelChar-and-1-more.md#frag-54a8c574)
+- [`residueBlockDatum_mul`](../../../OneLift/FalseLifts/BottomOfTower.lean/49-residueBlockDatum_mul.md#frag-319d707a) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`translatedBlockFn_leftMul`](../../../OneLift/FalseLifts/BottomOfTower.lean/53-translatedBlockFn_leftMul.md#frag-8a74f4c3) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`residueLevelChar_apply`](14-residueLevelChar_apply.md#frag-8dd98a12)
+- [`finite_range_levelTranslate`](../../../OneLift/FalseLifts/BottomOfTower.lean/57-finite_range_levelTranslate.md#frag-391b74c5) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`smul_chosenGLRep_eq_apply_of_triangular`](../../../OneLift/FalseLifts/BottomOfTower.lean/60-smul_chosenGLRep_eq_apply_of_triangular.md#frag-8e490a00) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`DescentPair.residueBlockDatum_inv_mul_mul`](34-DescentPair.residueBlockDatum_inv_mul_mul.md#frag-d20d333c)
-- [`DescentPair.omega_blockDatum_eq_smul`](35-DescentPair.omega_blockDatum_eq_smul.md#frag-f03cb9e6)
+- [`residueLevelChar_apply`](14-residueLevelChar_apply.md#frag-8dd98a12)
 - [`residueLevelChar_firstBlockHom_conj`](15-residueLevelChar_firstBlockHom_conj.md#frag-f427096d)
+- [`levelChar`, `FormV`](16-levelChar-and-1-more.md#frag-d8355916)
+- [`chosenGLRep`](17-chosenGLRep.md#frag-3e57cecc)
+- [`DescentPair.residueBlockDatum_inv_mul_mul`](34-DescentPair.residueBlockDatum_inv_mul_mul.md#frag-fa3bf670)
+- [`DescentPair.omega_blockDatum_eq_smul`](35-DescentPair.omega_blockDatum_eq_smul.md#frag-f03cb9e6)
 <!-- /frag:links -->
 
 <a id="frag-d7cd78e8"></a>
 ## 1 · `residueLevelChar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f6aeb8b3a4a3 noted=f6aeb8b3a4a3 -->

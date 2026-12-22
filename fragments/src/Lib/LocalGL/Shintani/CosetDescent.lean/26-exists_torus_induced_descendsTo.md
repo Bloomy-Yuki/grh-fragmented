@@ -50,8 +50,8 @@ content_hash: e526c4a8a3e9
 - [`descendsTo_induceClassFn_of_rankInner_eq`](25-descendsTo_induceClassFn_of_rankInner_eq.md#frag-d45696ac)
 
 **Used by:**
-- [`exists_isChar_descendsTo_labelChar`](../LiftingGreenCharacters.lean/08-exists_isChar_descendsTo_labelChar.md#frag-2eabcfa4) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`exists_lift_brauerLift`](27-exists_lift_brauerLift.md#frag-9a4475e8)
+- [`exists_isChar_descendsTo_labelChar`](../LiftingGreenCharacters.lean/08-exists_isChar_descendsTo_labelChar.md#frag-2eabcfa4) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-3358f525"></a>

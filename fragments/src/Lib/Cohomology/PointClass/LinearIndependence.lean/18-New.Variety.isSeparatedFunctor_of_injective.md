@@ -48,7 +48,7 @@ content_hash: 590a9d623e19
 ## 1 · `New.Variety.isSeparatedFunctor_of_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=af42ca1ad8b3 noted=af42ca1ad8b3 -->

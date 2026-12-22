@@ -39,15 +39,15 @@ content_hash: 5b10f2a6d5b2
 
 **Used by:**
 - [`map_cosetNorm_mul_weightedSum_mul_cosetNormInv`](42-map_cosetNorm_mul_weightedSum_mul_cosetNormInv.md#frag-07cf834a)
-- [`exists_map_valMinAbs_mul_sub_one`](44-exists_map_valMinAbs_mul_sub_one.md#frag-36d21be0)
 - [`map_sub_one_mul_weightedSum_valMinAbs`](43-map_sub_one_mul_weightedSum_valMinAbs.md#frag-7bfc5651)
+- [`exists_map_valMinAbs_mul_sub_one`](44-exists_map_valMinAbs_mul_sub_one.md#frag-36d21be0)
 <!-- /frag:links -->
 
 <a id="frag-720f716d"></a>
 ## 1 · `map_eq_of_weights_modEq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3f7a384ea3f9 noted=3f7a384ea3f9 -->

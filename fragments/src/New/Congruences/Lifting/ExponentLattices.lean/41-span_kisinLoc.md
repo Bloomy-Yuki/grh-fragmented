@@ -49,11 +49,11 @@ content_hash: ea79aff395f3
 - [`saturateBy_induction`](../../../../Lib/PadicHodge/Kisin/Modules.lean/04-saturateBy_induction.md#frag-79318b68) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
 **Used by:**
-- [`valueAt_coordRetract_sub_mem_hodgeFil`](../HodgeExpansion.lean/07-valueAt_coordRetract_sub_mem_hodgeFil.md#frag-12c4935e) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`phi_pow_smul_mem_withOrders`](../HodgeExpansion.lean/11-phi_pow_smul_mem_withOrders.md#frag-5bc04a25) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`Hom.wittMap_coordRetract`](49-Hom.wittMap_coordRetract.md#frag-a7fd03af)
 - [`valueAt_mem_valueField`](43-valueAt_mem_valueField.md#frag-b49e0d97)
 - [`exists_coordRetract`](44-exists_coordRetract.md#frag-f110cf99)
+- [`Hom.wittMap_coordRetract`](49-Hom.wittMap_coordRetract.md#frag-a7fd03af)
+- [`valueAt_coordRetract_sub_mem_hodgeFil`](../HodgeExpansion.lean/07-valueAt_coordRetract_sub_mem_hodgeFil.md#frag-12c4935e) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`phi_pow_smul_mem_withOrders`](../HodgeExpansion.lean/11-phi_pow_smul_mem_withOrders.md#frag-5bc04a25) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 <!-- /frag:links -->
 
 <a id="frag-a9c1aaec"></a>

@@ -52,8 +52,8 @@ content_hash: 30dee9fde293
 - [`cocycleClass_apply`](13-cocycleClass_apply.md#frag-0bc72501)
 
 **Used by:**
-- [`symbolClass_succ`](../../Hodge/GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`pull_cocycleClass`](16-pull_cocycleClass.md#frag-d4d2a487)
+- [`symbolClass_succ`](../../Hodge/GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 <!-- /frag:links -->
 
 <a id="frag-174053ef"></a>

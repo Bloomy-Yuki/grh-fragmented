@@ -59,7 +59,7 @@ content_hash: 0f3bb0a3da56
 ## 1 · `isIntMatrix_latticeLift` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0f0f864a365b noted=0f0f864a365b -->

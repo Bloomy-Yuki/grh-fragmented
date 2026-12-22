@@ -46,8 +46,8 @@ content_hash: 7d4169bb445f
 - [`torusEval_alternant`](../WeylCharacterFormula.lean/14-torusEval_alternant.md#frag-a18df422) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 
 **Used by:**
-- [`inner_toLp_mul`](20-inner_toLp_mul.md#frag-be5d57e2)
 - [`linearCombination_apply_conj`](17-linearCombination_apply_conj.md#frag-c575f1a0)
+- [`inner_toLp_mul`](20-inner_toLp_mul.md#frag-be5d57e2)
 <!-- /frag:links -->
 
 <a id="frag-1b0e4285"></a>

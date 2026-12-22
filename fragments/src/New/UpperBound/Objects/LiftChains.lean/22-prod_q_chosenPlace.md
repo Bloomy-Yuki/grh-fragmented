@@ -44,16 +44,16 @@ content_hash: a6d8476b3d07
 - [`card_chosenPlace`](19-card_chosenPlace-and-3-more.md#frag-324b8d63)
 
 **Used by:**
-- [`absNorm_piM`](../../Seesaw/LevelIdeles.lean/02-absNorm_piM.md#frag-07d60796) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
 - [`norm_lastPathPeriod_le`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/11-norm_lastPathPeriod_le.md#frag-7a62836a) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/02-New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le.md#frag-90e520ca) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`absNorm_piM`](../../Seesaw/LevelIdeles.lean/02-absNorm_piM.md#frag-07d60796) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
 <!-- /frag:links -->
 
 <a id="frag-c8a69855"></a>
 ## 1 · `prod_q_chosenPlace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a4825cf4eef7 noted=a4825cf4eef7 -->

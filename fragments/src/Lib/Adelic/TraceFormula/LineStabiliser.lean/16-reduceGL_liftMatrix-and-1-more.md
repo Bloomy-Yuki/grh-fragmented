@@ -43,9 +43,9 @@ content_hash: d34bab095233
 - [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`reduceGL_liftMatrix_updateCol`, `reduceGL_liftMatrix_updateRow`](18-reduceGL_liftMatrix_updateRow-and-2-more.md#frag-1c84e548)
-- [`sphericalMean_mem`](31-sphericalMean_mem.md#frag-aec856c2)
+- [`reduceGL_liftMatrix_updateRow`, `reduceGL_liftMatrix_updateCol`](18-reduceGL_liftMatrix_updateRow-and-2-more.md#frag-650f7da2)
 - [`apply_liftMatrix_eq`](30-apply_liftMatrix_eq-and-2-more.md#frag-c61f2a11)
+- [`sphericalMean_mem`](31-sphericalMean_mem.md#frag-aec856c2)
 - [`sphericalMean_apply_translate`](32-sphericalMean_apply_translate.md#frag-d1de46c8)
 <!-- /frag:links -->
 

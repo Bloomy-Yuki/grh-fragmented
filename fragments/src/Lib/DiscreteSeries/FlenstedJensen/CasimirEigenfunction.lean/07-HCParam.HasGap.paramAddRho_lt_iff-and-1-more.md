@@ -43,9 +43,9 @@ content_hash: 32640b7f8408
 - [`IsKDominant`](../Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`exists_weightMinors_neg_paramAddRho_eq_cexp`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/13-exists_weightMinors_neg_paramAddRho_eq_cexp.md#frag-42cc4fed) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
 - [`exists_norm_offOrbitIntegral_le`](../../Character/OpenOrbitIntegral.lean/19-exists_norm_offOrbitIntegral_le.md#frag-a956e3eb) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
 - [`splittingIntegrand_mul_borel`](12-splittingIntegrand_mul_borel.md#frag-f72fda2b)
+- [`exists_weightMinors_neg_paramAddRho_eq_cexp`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/13-exists_weightMinors_neg_paramAddRho_eq_cexp.md#frag-42cc4fed) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
 - [`orbital_eq_char_sub_offOrbitIntegral`](../../Character/OpenOrbitIntegral.lean/15-orbital_eq_char_sub_offOrbitIntegral.md#frag-90befe24) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
 - [`New.exists_order_isKDominant_dotProduct_eq_natCast`](../PsiKTypes.lean/16-New.exists_order_isKDominant_dotProduct_eq_natCast.md#frag-b181f3a7) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`flenstedJensen_corner_mul_mul_corner`](../../Holomorphic/ModelFunction.lean/22-flenstedJensen_corner_mul_mul_corner.md#frag-b3d69858) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`

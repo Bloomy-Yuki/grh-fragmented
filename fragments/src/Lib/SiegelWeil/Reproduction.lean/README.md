@@ -21,7 +21,7 @@
 | 9 | [`lift_modDatum_eq_zero_of_mem_span`](09-lift_modDatum_eq_zero_of_mem_span.md) | lemma | 351–403 | — | — | ⬜ | *not described yet* |
 | 10 | [`reproducing_formula_modKernel`](10-reproducing_formula_modKernel.md) | lemma | 406–474 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ModelFunction.lean](../../DiscreteSeries/Holomorphic/ModelFunction.lean/README.md) · [SharpData.lean](../RallisInner/SharpData.lean/README.md) · [HolomorphicData.lean](../../Weil/DualPair/HolomorphicData.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`](../../DiscreteSeries/Holomorphic/ModelFunction.lean/README.md) · [`src/Lib/SiegelWeil/RallisInner/SharpData.lean`](../RallisInner/SharpData.lean/README.md) · [`src/Lib/Weil/DualPair/HolomorphicData.lean`](../../Weil/DualPair/HolomorphicData.lean/README.md)
 
-**Used by files:** [ThreeExchanges.lean](../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/README.md)
+**Used by files:** [`src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`](../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/README.md)
 <!-- /frag:index -->

@@ -44,16 +44,16 @@ content_hash: 863e1933e61f
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`weylNormSq_stackedDetProdCoords_le`](27-weylNormSq_stackedDetProdCoords_le.md#frag-2c193a63)
-- [`hasWeightNormSqLeIf_stackedDetProd`](23-hasWeightNormSqLeIf_stackedDetProd.md#frag-582fe4ae)
 - [`hasWeightNormSqLeIf_stackedDet`](22-hasWeightNormSqLeIf_stackedDet.md#frag-c7016f27)
+- [`hasWeightNormSqLeIf_stackedDetProd`](23-hasWeightNormSqLeIf_stackedDetProd.md#frag-bc3835a0)
+- [`weylNormSq_stackedDetProdCoords_le`](27-weylNormSq_stackedDetProdCoords_le.md#frag-2c193a63)
 <!-- /frag:links -->
 
 <a id="frag-96b5e655"></a>
 ## 1 · `IsSmallSpecialization` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1c613b19d92c noted=1c613b19d92c -->

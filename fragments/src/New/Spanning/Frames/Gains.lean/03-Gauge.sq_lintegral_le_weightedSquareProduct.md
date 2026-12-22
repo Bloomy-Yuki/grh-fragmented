@@ -53,9 +53,9 @@ content_hash: 5c008cd31391
 - [`Gauge.sq_lintegral_le_mul_lintegral`](02-Gauge.sq_lintegral_le_mul_lintegral.md#frag-b37ca88a)
 
 **Used by:**
-- [`Gauge.formIntegrandL1Norm_sq_le_of_char`](14-Gauge.formIntegrandL1Norm_sq_le_of_char.md#frag-7bb700a5)
-- [`Gauge.formMajorant_sq_le_of_hasDeepVector`](10-Gauge.formMajorant_sq_le_of_hasDeepVector.md#frag-8ca5617c)
 - [`Gauge.formMajorant_sq_le_of_floorMassLe`](09-Gauge.formMajorant_sq_le_of_floorMassLe.md#frag-969be84f)
+- [`Gauge.formMajorant_sq_le_of_hasDeepVector`](10-Gauge.formMajorant_sq_le_of_hasDeepVector.md#frag-8ca5617c)
+- [`Gauge.formIntegrandL1Norm_sq_le_of_char`](14-Gauge.formIntegrandL1Norm_sq_le_of_char.md#frag-7bb700a5)
 <!-- /frag:links -->
 
 <a id="frag-def55cd8"></a>

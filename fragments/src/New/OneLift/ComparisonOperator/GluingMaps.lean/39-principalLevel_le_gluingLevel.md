@@ -52,7 +52,7 @@ content_hash: 0915a9e0b58d
 ## 1 · `principalLevel_le_gluingLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=114f114754de noted=114f114754de -->

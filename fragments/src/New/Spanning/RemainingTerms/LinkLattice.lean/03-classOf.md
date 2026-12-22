@@ -43,10 +43,10 @@ content_hash: 7015bebb2694
 - [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 
 **Used by:**
-- [`IsOrthogonalLift.exists_mul_classOf_eq_and_linkMatrix_mul_eq`](07-IsOrthogonalLift.exists_mul_classOf_eq_and_linkMatrix_mul_eq.md#frag-0ed66c40)
 - [`gram_classOf`](05-gram_classOf.md#frag-21f1e326)
-- [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-449a8003)
-- [`IsOrthogonalLift.gram_classOf_add_border`](09-IsOrthogonalLift.gram_classOf_add_border.md#frag-58d080c1)
+- [`IsOrthogonalLift.exists_mul_classOf_eq_and_linkMatrix_mul_eq`](07-IsOrthogonalLift.exists_mul_classOf_eq_and_linkMatrix_mul_eq.md#frag-0ed66c40)
+- [`IsOrthogonalLift.gram_classOf_add_border`](09-IsOrthogonalLift.gram_classOf_add_border.md#frag-a3cf5e5b)
+- [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-a60931cb)
 - [`exists_lifts_linkDiscSq_le`](11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4)
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: 7015bebb2694
 ## 1 · `classOf` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bf7808117170 noted=bf7808117170 -->

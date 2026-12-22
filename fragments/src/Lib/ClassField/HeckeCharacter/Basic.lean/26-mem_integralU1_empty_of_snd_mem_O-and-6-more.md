@@ -52,11 +52,11 @@ content_hash: d535ac8b9198
 
 **Used by:**
 - [`finprod_tame_eq_prod_reduceU1`](28-finprod_tame_eq_prod_reduceU1.md#frag-8b1a1a93)
-- [`exists_hasWeight_of_prod_eq_one`](36-exists_hasWeight_of_prod_eq_one.md#frag-b90d9a7d)
 - [`HasWeight.mul`](32-HasWeight.mul.md#frag-c54d31bb)
+- [`exists_hasWeight_of_prod_eq_one`](36-exists_hasWeight_of_prod_eq_one.md#frag-b90d9a7d)
 - [`exists_mem_tameChars`](38-exists_mem_tameChars.md#frag-f2a4f57e)
-- [`HasWeight.exists_pow_eq_prod`](43-HasWeight.exists_pow_eq_prod.md#frag-491f333c)
 - [`eq_of_mem_integralU1`](30-eq_of_mem_integralU1.md#frag-99d2a401)
+- [`HasWeight.exists_pow_eq_prod`](43-HasWeight.exists_pow_eq_prod.md#frag-491f333c)
 - [`character_apply_of_integral`](../SplitTameCharacters.lean/18-character_apply_of_integral.md#frag-f4582b40) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`pow_torsionOrder_eq_one`](27-pow_torsionOrder_eq_one.md#frag-6a6b22e3)
 - [`exists_conj`](44-exists_conj.md#frag-a245e354)

@@ -39,14 +39,14 @@ content_hash: cfe65b08827d
 - [`twistedNorm`](../../../GaloisRep/BaseChange/Defs.lean/02-twistedNorm.md#frag-36398821) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 
 **Used by:**
-- [`exists_isTwistedRoot_of_charpoly_eq`](../../../GaloisRep/Hilbert90/UnitaryGroups.lean/11-exists_isTwistedRoot_of_charpoly_eq.md#frag-188ef24c) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
-- [`isMatchingPairAbove_of_mem_biInvariantPairs`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/14-isMatchingPairAbove_of_mem_biInvariantPairs.md#frag-9b6968b5) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
-- [`New.IsStep.exists_isSelfAdjoint_principalIdele_of_dvd_pow`](../../../GaloisRep/BaseChange/GlobalRoot.lean/29-New.IsStep.exists_isSelfAdjoint_principalIdele_of_dvd_pow.md#frag-a425174c) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
-- [`map_evalAt_twistedNorm_one_add_idem_smul`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/19-map_evalAt_twistedNorm_one_add_idem_smul.md#frag-b58112dd) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`IsStep.isNormRoot_of_one_side`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/02-IsStep.isNormRoot_of_one_side.md#frag-b8438a78) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
-- [`charpoly_diagonal_dvd_twistedNorm_sub_X`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/07-charpoly_diagonal_dvd_twistedNorm_sub_X.md#frag-be55d553) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`IsMatchingPair.mul`](../../../GaloisRep/BaseChange/GlobalRoot.lean/12-IsMatchingPair.mul.md#frag-d53c460f) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`New.IsStep.exists_isSelfAdjoint_principalIdele_of_dvd_pow`](../../../GaloisRep/BaseChange/GlobalRoot.lean/29-New.IsStep.exists_isSelfAdjoint_principalIdele_of_dvd_pow.md#frag-a425174c) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`charpoly_diagonal_dvd_twistedNorm_sub_X`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/07-charpoly_diagonal_dvd_twistedNorm_sub_X.md#frag-be55d553) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`map_evalAt_twistedNorm_one_add_idem_smul`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/19-map_evalAt_twistedNorm_one_add_idem_smul.md#frag-b58112dd) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`isLocalMatching_empty`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/04-isLocalMatching_empty.md#frag-d97d0544) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`IsStep.isNormRoot_of_one_side`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/02-IsStep.isNormRoot_of_one_side.md#frag-b8438a78) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`isMatchingPairAbove_of_mem_biInvariantPairs`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/14-isMatchingPairAbove_of_mem_biInvariantPairs.md#frag-9b6968b5) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`exists_isTwistedRoot_of_charpoly_eq`](../../../GaloisRep/Hilbert90/UnitaryGroups.lean/11-exists_isTwistedRoot_of_charpoly_eq.md#frag-188ef24c) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
 <!-- /frag:links -->
 
 <a id="frag-51cd5d9b"></a>

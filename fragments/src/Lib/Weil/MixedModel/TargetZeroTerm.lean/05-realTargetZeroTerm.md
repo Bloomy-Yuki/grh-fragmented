@@ -41,17 +41,17 @@ content_hash: 93275468221b
 - [`isAdapted_homTarget`](04-isAdapted_homTarget.md#frag-572b9045)
 
 **Used by:**
-- [`exists_realTargetZeroTerm_eq`](08-exists_realTargetZeroTerm_eq.md#frag-003fd976)
+- [`lineTermReal_true_eq_realTargetZeroTerm`](07-lineTermReal_true_eq_realTargetZeroTerm.md#frag-41a556fc)
+- [`exists_realTargetZeroTerm_eq`](08-exists_realTargetZeroTerm_eq.md#frag-32cb57a2)
 - [`exists_realTargetZeroTerm_realPairWeil`](13-exists_realTargetZeroTerm_realPairWeil.md#frag-0b201519)
 - [`exists_coneIntegrand_eq_smul`](../../../../New/Determinant/Exchange/ConeImage.lean/16-exists_coneIntegrand_eq_smul.md#frag-1b070acf) · `src/New/Determinant/Exchange/ConeImage.lean`
-- [`lineTermReal_true_eq_realTargetZeroTerm`](07-lineTermReal_true_eq_realTargetZeroTerm.md#frag-41a556fc)
 <!-- /frag:links -->
 
 <a id="frag-fd7c7559"></a>
 ## 1 · `realTargetZeroTerm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=10ced1d743f7 noted=10ced1d743f7 -->

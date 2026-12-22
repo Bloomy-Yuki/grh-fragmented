@@ -42,8 +42,8 @@ content_hash: f533d5e5f8e0
 - [`Filling.frameGram_eq_frameImage`](../../../../Lib/Adelic/Witt/WittTheorem.lean/35-Filling.frameGram_eq_frameImage-and-1-more.md#frag-37cd7dbb) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`mul_sum_norm_sq_frameImage_mulVec_eq`](14-mul_sum_norm_sq_frameImage_mulVec_eq.md#frag-a5ec8cf9)
 - [`linkIsometry_frameImage_mulVec`](../Link.lean/48-linkIsometry_frameImage_mulVec.md#frag-c78fd392) · `src/New/Spanning/Unfolding/Link.lean`
+- [`mul_sum_norm_sq_frameImage_mulVec_eq`](14-mul_sum_norm_sq_frameImage_mulVec_eq.md#frag-a5ec8cf9)
 - [`norm_sq_middle_part_eq`](16-norm_sq_middle_part_eq.md#frag-ff6e96ab)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: f533d5e5f8e0
 ## 1 · `neg_mul_frameImage_mulVec_z_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7a15dd512e89 noted=7a15dd512e89 -->

@@ -45,7 +45,7 @@ content_hash: 7907a1530f6d
 ## 1 · `instance : CharZero (LocField w)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4790dd84ecfb noted=4790dd84ecfb -->

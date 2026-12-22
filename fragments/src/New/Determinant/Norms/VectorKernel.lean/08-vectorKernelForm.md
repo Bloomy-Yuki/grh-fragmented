@@ -51,10 +51,10 @@ content_hash: fb4aa5bad711
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
+- [`DescentPair.integrable_smul_vectorKernelForm`](../AdjointThetaLift.lean/14-DescentPair.integrable_smul_vectorKernelForm.md#frag-6f9b73b6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`DescentPair.ofAlgForm_vectorKernelForm`](../AdjointThetaLift.lean/15-DescentPair.ofAlgForm_vectorKernelForm.md#frag-9e36b1d6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.thetaLift_eq_integral`](../AdjointThetaLift.lean/16-DescentPair.thetaLift_eq_integral.md#frag-255a3089) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`vectorKernelForm_apply`](09-vectorKernelForm_apply.md#frag-389e3508)
-- [`DescentPair.integrable_smul_vectorKernelForm`](../AdjointThetaLift.lean/14-DescentPair.integrable_smul_vectorKernelForm.md#frag-6f9b73b6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`DescentPair.ofAlgForm_vectorKernelForm`](../AdjointThetaLift.lean/15-DescentPair.ofAlgForm_vectorKernelForm.md#frag-97a838ab) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`normalizedDescent_eq_inner_vectorKernelForm`](10-normalizedDescent_eq_inner_vectorKernelForm.md#frag-f2a2e25c)
 <!-- /frag:links -->
 
@@ -62,7 +62,7 @@ content_hash: fb4aa5bad711
 ## 1 · `vectorKernelForm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a9fa1c3a63ce noted=a9fa1c3a63ce -->

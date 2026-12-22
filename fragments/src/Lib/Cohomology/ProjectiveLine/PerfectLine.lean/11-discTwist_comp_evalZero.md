@@ -40,16 +40,16 @@ content_hash: e81825dffce9
 - [`evalZero`](03-monoidAlg-and-4-more.md#frag-ebdc1ecd)
 
 **Used by:**
-- [`exists_isTodaCancellation_etaClass_of_squares`](../TiltedLineFormula.lean/22-exists_isTodaCancellation_etaClass_of_squares.md#frag-00776d78) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`oneSub_comp_gluing`](12-oneSub_comp_gluing.md#frag-1f88127e)
 - [`projSpace.exists_hodgeTateMap_pointClass_line`](../../PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`oneSub_comp_gluing`](12-oneSub_comp_gluing.md#frag-1f88127e)
+- [`exists_isTodaCancellation_etaClass_of_squares`](../TiltedLineFormula.lean/22-exists_isTodaCancellation_etaClass_of_squares.md#frag-00776d78) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-53a7e62a"></a>
 ## 1 · `discTwist_comp_evalZero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c5c07df44bf4 noted=c5c07df44bf4 -->

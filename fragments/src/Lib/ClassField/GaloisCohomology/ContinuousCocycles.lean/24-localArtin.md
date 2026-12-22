@@ -41,43 +41,43 @@ content_hash: b267cd6a5795
 - [`fixedFieldOf`](16-IsUniformiser-and-4-more.md#frag-682beb3d)
 
 **Used by:**
-- [`exists_isFrob_localArtin_eq_inv`](../../Local/ArtinMap.lean/21-exists_isFrob_localArtin_eq_inv.md#frag-0db00502) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`IsIwahoriEigen.eq_of_localArtin_eq`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/08-IsIwahoriEigen.eq_of_localArtin_eq.md#frag-1111ae90) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`isParahoricCompatible_galRep`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/16-isParahoricCompatible_galRep.md#frag-13f1df8c) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`valuation_sub_lt_one_iff_of_localArtin_eq`](../../Local/ArtinMap.lean/30-valuation_sub_lt_one_iff_of_localArtin_eq.md#frag-145420fe) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-145e1124) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`exists_mem_inertiaGroup_localArtin_eq`](../../Local/ArtinMap.lean/22-exists_mem_inertiaGroup_localArtin_eq.md#frag-1f633bd1) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`IsTameUnit`](../../Local/ArtinMap.lean/37-IsTameUnit.md#frag-2af580aa) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`isLocalArtin_localArtin`](../../Local/ArtinMap.lean/13-isLocalArtin_localArtin.md#frag-2f161623) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`avatar_localArtin`](../../../PadicHodge/Characters.lean/05-avatar_localArtin.md#frag-306c4849) · `src/Lib/PadicHodge/Characters.lean`
-- [`GaloisRep.Attached.local_global_of_eigencharacter`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/14-GaloisRep.Attached.local_global_of_eigencharacter.md#frag-31f4edcf) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`IsTameExponent.pow_apply_charName`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/06-IsTameExponent.pow_apply_charName.md#frag-37d41403) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
-- [`exists_localArtin_eq`, `exists_localArtin_eq_of_isFrob`, `exists_localArtin_eq_of_mem_inertiaGroup`](../../Local/ArtinMap.lean/24-exists_localArtin_eq_of_mem_inertiaGroup-and-2-more.md#frag-3eee7406) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`exists_isTameUnit`](../../Local/ArtinMap.lean/38-exists_isTameUnit.md#frag-546a88f7) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`localArtin_localNorm_eq_of_isCompletionEmb`](../../Local/ArtinMap.lean/17-localArtin_localNorm_eq_of_isCompletionEmb.md#frag-5ce5c6dc) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`range_abelianLift_comp_artinAt`](../../Global/ArtinMap.lean/05-range_abelianLift_comp_artinAt.md#frag-5dc1fb16) · `src/Lib/ClassField/Global/ArtinMap.lean`
-- [`LocalChoice`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/02-LocalChoice.md#frag-67c88107) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`artinAt_eq_of_localArtin_eq`](../../Local/ArtinMap.lean/25-artinAt_eq_of_localArtin_eq.md#frag-69d29937) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`artinMap_map_adeleNorm`](../../Global/ArtinMap.lean/13-artinMap_map_adeleNorm.md#frag-7b8793e4) · `src/Lib/ClassField/Global/ArtinMap.lean`
-- [`hecke_eq_frob_on_parahoricEigenspace`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/18-hecke_eq_frob_on_parahoricEigenspace.md#frag-93af9719) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`denseRange_localArtin`](../../Local/ArtinMap.lean/20-denseRange_localArtin.md#frag-a0a07ec5) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`IsFromU1.eq_one_of_mem_decompGroup`](../../Global/CMSplittingCharacters.lean/39-IsFromU1.eq_one_of_mem_decompGroup.md#frag-aa600829) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
-- [`abelianLift_artinAt_eq_toHom_iff_of_tame`](../../Global/ArtinReciprocity.lean/04-abelianLift_artinAt_eq_toHom_iff_of_tame.md#frag-ab27f4d0) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
-- [`abelianLift_artinAt`](../../Local/ArtinMap.lean/26-abelianLift_artinAt.md#frag-b91f9391) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`exists_localArtin_eq_of_isFrob_pow`](../../Local/ArtinMap.lean/23-exists_localArtin_eq_of_isFrob_pow.md#frag-ca0e4062) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`AvatarCompatAt`](../../../PadicHodge/Characters.lean/46-AvatarCompatAt.md#frag-cf5a2518) · `src/Lib/PadicHodge/Characters.lean`
 - [`isLocalArtin_localArtin_comp_of_exists`](25-isLocalArtin_localArtin_comp_of_exists.md#frag-d11420ec)
-- [`_root_.New.IsNormCompatible`](../../Local/ArtinMap.lean/16-_root_.New.IsNormCompatible.md#frag-d3e08668) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`isNormCompatible`](../../Local/ArtinMap.lean/18-isNormCompatible.md#frag-d7d9c9db) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`avatarCompatAt_of_type_eq_zero`](../../../PadicHodge/Characters.lean/49-avatarCompatAt_of_type_eq_zero.md#frag-e93235d4) · `src/Lib/PadicHodge/Characters.lean`
+- [`range_abelianLift_comp_artinAt`](../../Global/ArtinMap.lean/05-range_abelianLift_comp_artinAt.md#frag-5dc1fb16) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`artinMap_map_adeleNorm`](../../Global/ArtinMap.lean/13-artinMap_map_adeleNorm.md#frag-7b8793e4) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`abelianLift_artinAt_eq_toHom_iff_of_tame`](../../Global/ArtinReciprocity.lean/04-abelianLift_artinAt_eq_toHom_iff_of_tame.md#frag-ab27f4d0) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`IsFromU1.eq_one_of_mem_decompGroup`](../../Global/CMSplittingCharacters.lean/39-IsFromU1.eq_one_of_mem_decompGroup.md#frag-aa600829) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`artinAt`](../../Local/ArtinMap.lean/05-artinAt.md#frag-f09a1377) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`isLocalArtin_localArtin`](../../Local/ArtinMap.lean/13-isLocalArtin_localArtin.md#frag-2f161623) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`_root_.New.IsNormCompatible`](../../Local/ArtinMap.lean/16-_root_.New.IsNormCompatible.md#frag-d3e08668) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`localArtin_localNorm_eq_of_isCompletionEmb`](../../Local/ArtinMap.lean/17-localArtin_localNorm_eq_of_isCompletionEmb.md#frag-5ce5c6dc) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`isNormCompatible`](../../Local/ArtinMap.lean/18-isNormCompatible.md#frag-d7d9c9db) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`denseRange_localArtin`](../../Local/ArtinMap.lean/20-denseRange_localArtin.md#frag-a0a07ec5) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`exists_isFrob_localArtin_eq_inv`](../../Local/ArtinMap.lean/21-exists_isFrob_localArtin_eq_inv.md#frag-0db00502) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`exists_mem_inertiaGroup_localArtin_eq`](../../Local/ArtinMap.lean/22-exists_mem_inertiaGroup_localArtin_eq.md#frag-1f633bd1) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`exists_localArtin_eq_of_isFrob_pow`](../../Local/ArtinMap.lean/23-exists_localArtin_eq_of_isFrob_pow.md#frag-ff63a9f8) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`exists_localArtin_eq_of_mem_inertiaGroup`, `exists_localArtin_eq_of_isFrob`, `exists_localArtin_eq`](../../Local/ArtinMap.lean/24-exists_localArtin_eq_of_mem_inertiaGroup-and-2-more.md#frag-987ba4ce) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`artinAt_eq_of_localArtin_eq`](../../Local/ArtinMap.lean/25-artinAt_eq_of_localArtin_eq.md#frag-69d29937) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`abelianLift_artinAt`](../../Local/ArtinMap.lean/26-abelianLift_artinAt.md#frag-b91f9391) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`valuation_sub_lt_one_iff_of_localArtin_eq`](../../Local/ArtinMap.lean/30-valuation_sub_lt_one_iff_of_localArtin_eq.md#frag-145420fe) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`IsTameUnit`](../../Local/ArtinMap.lean/37-IsTameUnit.md#frag-2af580aa) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`exists_isTameUnit`](../../Local/ArtinMap.lean/38-exists_isTameUnit.md#frag-546a88f7) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`IsIwahoriEigen.eq_of_localArtin_eq`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/08-IsIwahoriEigen.eq_of_localArtin_eq.md#frag-ea59a592) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-a0147c3a) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`GaloisRep.Attached.local_global_of_eigencharacter`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/14-GaloisRep.Attached.local_global_of_eigencharacter.md#frag-31f4edcf) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`isParahoricCompatible_galRep`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/16-isParahoricCompatible_galRep.md#frag-25425f45) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`hecke_eq_frob_on_parahoricEigenspace`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/18-hecke_eq_frob_on_parahoricEigenspace.md#frag-93af9719) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`IsTameExponent.pow_apply_charName`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/06-IsTameExponent.pow_apply_charName.md#frag-37d41403) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`avatar_localArtin`](../../../PadicHodge/Characters.lean/05-avatar_localArtin.md#frag-306c4849) · `src/Lib/PadicHodge/Characters.lean`
+- [`AvatarCompatAt`](../../../PadicHodge/Characters.lean/46-AvatarCompatAt.md#frag-cf5a2518) · `src/Lib/PadicHodge/Characters.lean`
+- [`avatarCompatAt_of_type_eq_zero`](../../../PadicHodge/Characters.lean/49-avatarCompatAt_of_type_eq_zero.md#frag-e93235d4) · `src/Lib/PadicHodge/Characters.lean`
+- [`LocalChoice`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/02-LocalChoice.md#frag-67c88107) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 
 <a id="frag-84b414c9"></a>
 ## 1 · `localArtin` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=81d2d23be462 noted=81d2d23be462 -->

@@ -41,34 +41,34 @@ content_hash: 0b2b69797f01
 - [`galoisLift`](07-galoisLift.md#frag-cb25a03f)
 
 **Used by:**
-- [`coe_eval_groupRingEval_universalChar`](../StickelbergerLine.lean/03-coe_eval_groupRingEval_universalChar.md#frag-0adec5d7) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`IsSmallTwist`](../GeneralTheorem.lean/02-IsSmallTwist.md#frag-df387def) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
+- [`exists_groupRingEval_eq_of_isIntegralMeasure`](../LValueSystems.lean/10-exists_groupRingEval_eq_of_isIntegralMeasure.md#frag-8c215644) · `src/New/Congruences/Selmer/LValueSystems.lean`
+- [`exists_stickelbergerSystem_β_le_and_norm_eq`](../LValueSystems.lean/14-exists_stickelbergerSystem_-_le_and_norm_eq.md#frag-84827a87) · `src/New/Congruences/Selmer/LValueSystems.lean`
 - [`exists_stickelbergerSystem_ellVal_ratio_le`](../LValueSystems.lean/16-exists_stickelbergerSystem_ellVal_ratio_le.md#frag-211e271d) · `src/New/Congruences/Selmer/LValueSystems.lean`
+- [`TwistPolynomials`](../Line.lean/19-TwistPolynomials.md#frag-de78c382) · `src/New/Congruences/Selmer/Line.lean`
+- [`nonempty_twistPolynomials_of_isTiedPrimes`](../Line.lean/20-nonempty_twistPolynomials_of_isTiedPrimes.md#frag-e9c36238) · `src/New/Congruences/Selmer/Line.lean`
+- [`coe_eval_groupRingEval_universalChar`](../StickelbergerLine.lean/03-coe_eval_groupRingEval_universalChar.md#frag-0adec5d7) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`eval_single_groupRingEval_universalChar`](../StickelbergerLine.lean/15-eval_single_groupRingEval_universalChar.md#frag-e6b72161) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`coe_eval_groupRingEval`](../StickelbergerLine.lean/16-coe_eval_groupRingEval.md#frag-efd5d8d2) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`coe_eval_groupRingEval_lineChar`](../StickelbergerLine.lean/17-coe_eval_groupRingEval_lineChar.md#frag-cf4f8cbd) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`coe_eval_zero_groupRingEval_lineChar`](../StickelbergerLine.lean/18-coe_eval_zero_groupRingEval_lineChar.md#frag-c3f1fd4d) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`groupRingEval_element_eq_mul_prod_eulerFactor`](../StickelbergerLine.lean/21-groupRingEval_element_eq_mul_prod_eulerFactor.md#frag-93a82e1b) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`exists_congruence_lineChar_element`](../StickelbergerLine.lean/22-exists_congruence_lineChar_element.md#frag-9c923752) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`ellVal_one_element_singleton_le`](../StickelbergerLine.lean/23-ellVal_one_element_singleton_le.md#frag-99760f54) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`exists_point_ellVal_universalChar_le`](../StickelbergerLine.lean/24-exists_point_ellVal_universalChar_le.md#frag-d31a85eb) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`map_groupRingEval`, `groupRingEval_sum_single`](10-map_groupRingEval-and-1-more.md#frag-aada5d84)
+- [`StickelbergerSystem`](13-StickelbergerSystem.md#frag-6c0788f2)
+- [`β`](14-fragment.md#frag-eaaa1ef1)
+- [`norm_groupRingEval_one_element_le_one`](16-norm_groupRingEval_one_element_le_one.md#frag-466349df)
 - [`groupRingEval_element_union`](18-groupRingEval_element_union.md#frag-2b6ecb5e)
 - [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`norm_groupRingEval_one_element_le_one`](16-norm_groupRingEval_one_element_le_one.md#frag-466349df)
-- [`groupRingEval_element_eq_mul_prod_eulerFactor`](../StickelbergerLine.lean/21-groupRingEval_element_eq_mul_prod_eulerFactor.md#frag-5a3eeee3) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
-- [`StickelbergerSystem`](13-StickelbergerSystem.md#frag-6c0788f2)
-- [`groupRingEval_sum_single`, `map_groupRingEval`](10-map_groupRingEval-and-1-more.md#frag-76b6ecd9)
-- [`exists_point_ellVal_universalChar_le`](../StickelbergerLine.lean/24-exists_point_ellVal_universalChar_le.md#frag-786459e0) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
-- [`exists_stickelbergerSystem_β_le_and_norm_eq`](../LValueSystems.lean/14-exists_stickelbergerSystem_-_le_and_norm_eq.md#frag-84827a87) · `src/New/Congruences/Selmer/LValueSystems.lean`
-- [`exists_groupRingEval_eq_of_isIntegralMeasure`](../LValueSystems.lean/10-exists_groupRingEval_eq_of_isIntegralMeasure.md#frag-8c215644) · `src/New/Congruences/Selmer/LValueSystems.lean`
-- [`ellVal_one_element_singleton_le`](../StickelbergerLine.lean/23-ellVal_one_element_singleton_le.md#frag-99760f54) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
-- [`exists_congruence_lineChar_element`](../StickelbergerLine.lean/22-exists_congruence_lineChar_element.md#frag-9c923752) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
-- [`coe_eval_zero_groupRingEval_lineChar`](../StickelbergerLine.lean/18-coe_eval_zero_groupRingEval_lineChar.md#frag-c3f1fd4d) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
-- [`eval_single_groupRingEval_universalChar`](../StickelbergerLine.lean/15-eval_single_groupRingEval_universalChar.md#frag-c7ab94a7) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
-- [`coe_eval_groupRingEval_lineChar`](../StickelbergerLine.lean/17-coe_eval_groupRingEval_lineChar.md#frag-cf4f8cbd) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
-- [`TwistPolynomials`](../Line.lean/19-TwistPolynomials.md#frag-de78c382) · `src/New/Congruences/Selmer/Line.lean`
-- [`IsSmallTwist`](../GeneralTheorem.lean/02-IsSmallTwist.md#frag-df387def) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
-- [`nonempty_twistPolynomials_of_isTiedPrimes`](../Line.lean/20-nonempty_twistPolynomials_of_isTiedPrimes.md#frag-e9c36238) · `src/New/Congruences/Selmer/Line.lean`
-- [`β`](14-fragment.md#frag-eaaa1ef1)
-- [`coe_eval_groupRingEval`](../StickelbergerLine.lean/16-coe_eval_groupRingEval.md#frag-efd5d8d2) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 <!-- /frag:links -->
 
 <a id="frag-677fc6da"></a>
 ## 1 · `groupRingEval` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9e6a94ebf7c6 noted=9e6a94ebf7c6 -->

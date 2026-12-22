@@ -46,8 +46,8 @@ content_hash: 06f08d643561
 - [`Kernel.lift_equivariant`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/11-Kernel.lift_equivariant.md#frag-3ed42dfd) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 
 **Used by:**
-- [`chain_equivariant`](05-chain_equivariant.md#frag-4bfe85f5)
 - [`TensorChain.lift_algFormRep_of_map_eq`](04-TensorChain.lift_algFormRep_of_map_eq.md#frag-89203d00)
+- [`chain_equivariant`](05-chain_equivariant.md#frag-4bfe85f5)
 <!-- /frag:links -->
 
 <a id="frag-883ed404"></a>

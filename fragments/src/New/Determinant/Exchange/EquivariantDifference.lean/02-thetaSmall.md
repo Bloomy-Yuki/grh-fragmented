@@ -47,27 +47,27 @@ content_hash: bd9f2b646596
 - [`SplitTameChar.readsAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 
 **Used by:**
-- [`exchange_of_matches`](../TheoremForPartners.lean/12-exchange_of_matches.md#frag-02a3c1ff) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`thetaLarge_eq_smul_of_areMatched`](../TheoremForPartners.lean/10-thetaLarge_eq_smul_of_areMatched.md#frag-02e8eff6) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_thetaLarge_thetaSmall_eq_circle_mul`](../RemovingPlanes.lean/07-exists_thetaLarge_thetaSmall_eq_circle_mul.md#frag-0c691a8f) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`thetaSmall_translate_mul`](08-thetaSmall_translate_mul.md#frag-10225bd9)
-- [`integral_thetaSmall_lineRadical_eq_mul_thetaSmall`](../RemovingPlanes.lean/14-integral_thetaSmall_lineRadical_eq_mul_thetaSmall.md#frag-2a86b3cb) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`exists_linear_thetaSmall`](11-exists_linear_thetaSmall.md#frag-3564f079)
-- [`RowColExchangeIdentity`](../LargeTriple.lean/13-RowColExchangeIdentity.md#frag-538d23cd) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`exists_centreCoeff_eq_mul_of_isPeriodIdentity`](../LargeTriple.lean/35-exists_centreCoeff_eq_mul_of_isPeriodIdentity.md#frag-7226b470) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`exists_thetaLarge_eq_smul_of_isPeriodIdentity`](../LargeTriple.lean/36-exists_thetaLarge_eq_smul_of_isPeriodIdentity.md#frag-85b938e8) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`exists_isEquivariantLift_eq_thetaLarge_sub_smul`](13-exists_isEquivariantLift_eq_thetaLarge_sub_smul.md#frag-8a14a7b9)
-- [`exists_mul_thetaSmall_adjointDatum_eq_mul_integral`](../TheoremForPartners.lean/09-exists_mul_thetaSmall_adjointDatum_eq_mul_integral.md#frag-bbc8cf55) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`hasIntegrableTerms_and_centreCoeff_thetaSmall_eq_zero`](../LargeTriple.lean/34-hasIntegrableTerms_and_centreCoeff_thetaSmall_eq_zero.md#frag-d49c896d) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`RowColExchangeIdentity.of_planeConstantTerm_eq`](../RemovingPlanes.lean/16-RowColExchangeIdentity.of_planeConstantTerm_eq.md#frag-e472cec2) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`thetaSmall_translate_mul`](08-thetaSmall_translate_mul.md#frag-8dce4068)
 - [`thetaSmall_mul_of_mem_stdLevel`](10-thetaSmall_mul_of_mem_stdLevel.md#frag-f5b8998a)
+- [`exists_linear_thetaSmall`](11-exists_linear_thetaSmall.md#frag-76e77f50)
+- [`exists_isEquivariantLift_eq_thetaLarge_sub_smul`](13-exists_isEquivariantLift_eq_thetaLarge_sub_smul.md#frag-c9cccee1)
+- [`RowColExchangeIdentity`](../LargeTriple.lean/13-RowColExchangeIdentity.md#frag-538d23cd) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`hasIntegrableTerms_and_centreCoeff_thetaSmall_eq_zero`](../LargeTriple.lean/34-hasIntegrableTerms_and_centreCoeff_thetaSmall_eq_zero.md#frag-d49c896d) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`exists_centreCoeff_eq_mul_of_isPeriodIdentity`](../LargeTriple.lean/35-exists_centreCoeff_eq_mul_of_isPeriodIdentity.md#frag-7226b470) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`exists_thetaLarge_eq_smul_of_isPeriodIdentity`](../LargeTriple.lean/36-exists_thetaLarge_eq_smul_of_isPeriodIdentity.md#frag-a18125b8) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`exists_thetaLarge_thetaSmall_eq_circle_mul`](../RemovingPlanes.lean/07-exists_thetaLarge_thetaSmall_eq_circle_mul.md#frag-0c691a8f) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`integral_thetaSmall_lineRadical_eq_mul_thetaSmall`](../RemovingPlanes.lean/14-integral_thetaSmall_lineRadical_eq_mul_thetaSmall.md#frag-bff12f88) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`RowColExchangeIdentity.of_planeConstantTerm_eq`](../RemovingPlanes.lean/16-RowColExchangeIdentity.of_planeConstantTerm_eq.md#frag-e472cec2) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`exists_mul_thetaSmall_adjointDatum_eq_mul_integral`](../TheoremForPartners.lean/09-exists_mul_thetaSmall_adjointDatum_eq_mul_integral.md#frag-bbc8cf55) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`thetaLarge_eq_smul_of_areMatched`](../TheoremForPartners.lean/10-thetaLarge_eq_smul_of_areMatched.md#frag-cee9a309) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exchange_of_matches`](../TheoremForPartners.lean/12-exchange_of_matches.md#frag-02a3c1ff) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-ceb43363"></a>
 ## 1 · `thetaSmall` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=95484de840a5 noted=95484de840a5 -->

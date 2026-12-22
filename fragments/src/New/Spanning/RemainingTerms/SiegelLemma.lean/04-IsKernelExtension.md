@@ -40,15 +40,15 @@ content_hash: 5fc03a46953b
 
 **Used by:**
 - [`IsKernelExtension.card_add_eq_finrank`](../Cut.lean/16-IsKernelExtension.card_add_eq_finrank.md#frag-66c5f9ad) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`exists_isKernelExtension`](05-exists_isKernelExtension.md#frag-9ec62600)
 - [`nonempty_linkSplitting`](../Cut.lean/17-nonempty_linkSplitting.md#frag-ee14c3e6) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`exists_isKernelExtension`](05-exists_isKernelExtension.md#frag-9ec62600)
 <!-- /frag:links -->
 
 <a id="frag-aa6b5f3c"></a>
 ## 1 · `IsKernelExtension` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b5ab686c4579 noted=b5ab686c4579 -->

@@ -42,31 +42,31 @@ content_hash: f08f174784b1
 - [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4)
 
 **Used by:**
-- [`valueFieldPoints_frobKisinAinf_eq_span`](../FrameTheorem.lean/36-valueFieldPoints_frobKisinAinf_eq_span.md#frag-10b34125) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`smul_letterProj`](21-smul_letterProj.md#frag-1617aa80)
-- [`span_phi_pow_smul_n_eq_valueFieldPoints`](../FrameTheorem.lean/26-span_phi_pow_smul_n_eq_valueFieldPoints.md#frag-19c4b14a) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`phi_smul_mem_kisinLoc`](../../../../New/Congruences/Lifting/ExponentLattices.lean/39-phi_smul_mem_kisinLoc.md#frag-2e5500ee) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`mem_liftIdeal_of_mul_eq_mul_smul_sub`](../../../../New/Congruences/Lifting/CupProductBound.lean/33-mem_liftIdeal_of_mul_eq_mul_smul_sub.md#frag-3dae2fee) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`semilinearAct`, `kisinAinf`](11-semilinearAct-and-2-more.md#frag-43964940)
-- [`frobEUnit_pow_smul_phi_smul_mem_kisinModule`](../FrameTheorem.lean/32-frobEUnit_pow_smul_phi_smul_mem_kisinModule.md#frag-57da4c1a) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`JumpLattice.wittFq_smul_mem_constantsModE`](../../../../New/Congruences/Lifting/LongGap.lean/04-JumpLattice.wittFq_smul_mem_constantsModE.md#frag-62d6e99e) · `src/New/Congruences/Lifting/LongGap.lean`
-- [`phi_pow_smul_mem_liftIdeal_iff`](../../../../New/Congruences/Lifting/CupProductBound.lean/28-phi_pow_smul_mem_liftIdeal_iff.md#frag-766458ee) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`phi_pow_smul_mem_pointsOver`](../../../../New/Congruences/Lifting/SidePoints.lean/37-phi_pow_smul_mem_pointsOver.md#frag-98162e44) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`exists_comb_eq_of_exists_comb_eq_tau_pow_smul`](../FrameTheorem.lean/24-exists_comb_eq_of_exists_comb_eq_tau_pow_smul.md#frag-a0d53037) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`valueAt_mem_valueField`](../../../../New/Congruences/Lifting/ExponentLattices.lean/43-valueAt_mem_valueField.md#frag-b49e0d97) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`smul_mem_fracSpan`](36-smul_mem_fracSpan.md#frag-c9caa3f1)
-- [`comb_phi_pow_smul`](../FrameTheorem.lean/22-exists_smul_comb_eq_of_dvd-and-1-more.md#frag-cc5af84f) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`apply_phi_pow_succ_smul_mem_hodgeFil_zero`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/10-apply_phi_pow_succ_smul_mem_hodgeFil_zero.md#frag-d6eb31ae) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`smul_mem_kisinAinf`](../FrameTheorem.lean/44-smul_mem_kisinAinf.md#frag-da95811f) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`mem_withOrders_stdOrders_iff`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/14-mem_withOrders_stdOrders_iff.md#frag-db92b69f) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`smul_comb_eq_latticeVec`](../FrameTheorem.lean/11-smul_comb_eq_latticeVec.md#frag-e42cc88b) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`comb_phi_pow_smul`](../FrameTheorem.lean/22-exists_smul_comb_eq_of_dvd-and-1-more.md#frag-cc5af84f) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`exists_comb_eq_of_exists_comb_eq_tau_pow_smul`](../FrameTheorem.lean/24-exists_comb_eq_of_exists_comb_eq_tau_pow_smul.md#frag-a0d53037) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`span_phi_pow_smul_n_eq_valueFieldPoints`](../FrameTheorem.lean/26-span_phi_pow_smul_n_eq_valueFieldPoints.md#frag-19c4b14a) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`frobEUnit_pow_smul_phi_smul_mem_kisinModule`](../FrameTheorem.lean/32-frobEUnit_pow_smul_phi_smul_mem_kisinModule.md#frag-57da4c1a) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`valueFieldPoints_frobKisinAinf_eq_span`](../FrameTheorem.lean/36-valueFieldPoints_frobKisinAinf_eq_span.md#frag-10b34125) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`smul_mem_kisinAinf`](../FrameTheorem.lean/44-smul_mem_kisinAinf.md#frag-da95811f) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`semilinearAct`, `kisinAinf`](11-semilinearAct-and-2-more.md#frag-43964940)
+- [`smul_letterProj`](21-smul_letterProj.md#frag-1617aa80)
+- [`smul_mem_fracSpan`](36-smul_mem_fracSpan.md#frag-c9caa3f1)
+- [`phi_pow_smul_mem_liftIdeal_iff`](../../../../New/Congruences/Lifting/CupProductBound.lean/28-phi_pow_smul_mem_liftIdeal_iff.md#frag-766458ee) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`mem_liftIdeal_of_mul_eq_mul_smul_sub`](../../../../New/Congruences/Lifting/CupProductBound.lean/33-mem_liftIdeal_of_mul_eq_mul_smul_sub.md#frag-3dae2fee) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`phi_smul_mem_kisinLoc`](../../../../New/Congruences/Lifting/ExponentLattices.lean/39-phi_smul_mem_kisinLoc.md#frag-2e5500ee) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`valueAt_mem_valueField`](../../../../New/Congruences/Lifting/ExponentLattices.lean/43-valueAt_mem_valueField.md#frag-b49e0d97) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`apply_phi_pow_succ_smul_mem_hodgeFil_zero`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/10-apply_phi_pow_succ_smul_mem_hodgeFil_zero.md#frag-d6eb31ae) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`mem_withOrders_stdOrders_iff`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/14-mem_withOrders_stdOrders_iff.md#frag-db92b69f) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`JumpLattice.wittFq_smul_mem_constantsModE`](../../../../New/Congruences/Lifting/LongGap.lean/04-JumpLattice.wittFq_smul_mem_constantsModE.md#frag-62d6e99e) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`phi_pow_smul_mem_pointsOver`](../../../../New/Congruences/Lifting/SidePoints.lean/37-phi_pow_smul_mem_pointsOver.md#frag-98162e44) · `src/New/Congruences/Lifting/SidePoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-3b4cd8af"></a>
 ## 1 · `frobGroup_smul_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6556376d47bf noted=6556376d47bf -->

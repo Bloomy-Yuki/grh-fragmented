@@ -51,8 +51,8 @@ $$\mu(E)=\lbrace\zeta^k : 0\leq k\lt q_1\rbrace .$$
 - [`sixty_four_lt_d`](10-sixty_four_lt_d.md#frag-6247f3f9)
 
 **Used by:**
-- [`exists_unit_prod_phi_eq_one_and_mul_star_eq`](../../../Derivatives/Field/WeilData.lean/23-exists_unit_prod_phi_eq_one_and_mul_star_eq.md#frag-16a91604) · `src/New/Derivatives/Field/WeilData.lean`
 - [`exists_zeta_pow_eq_of_isIntegral`](../../../Derivatives/Field/ChosenPlaces.lean/12-chiMLocal_zpow_mul_pow_eq_one-and-1-more.md#frag-e1df4769) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`exists_unit_prod_phi_eq_one_and_mul_star_eq`](../../../Derivatives/Field/WeilData.lean/23-exists_unit_prod_phi_eq_one_and_mul_star_eq.md#frag-16a91604) · `src/New/Derivatives/Field/WeilData.lean`
 <!-- /frag:links -->
 
 <a id="frag-38fc50ce"></a>

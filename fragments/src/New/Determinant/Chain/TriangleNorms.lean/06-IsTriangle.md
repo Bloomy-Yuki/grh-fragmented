@@ -39,22 +39,22 @@ content_hash: 673d1f0c2be3
 - [`SquareCommutes`](05-SquareCommutes-and-1-more.md#frag-41f19606)
 
 **Used by:**
-- [`IsTriangle.ne_zero_of_chainCommutes`](19-IsTriangle.ne_zero_of_chainCommutes.md#frag-037752ec)
-- [`IsTriangle.exists_chainCommutes_and_chainAdjoint`](17-IsTriangle.exists_chainCommutes_and_chainAdjoint.md#frag-294b82c4)
 - [`exists_isTriangle`](../ChainNorms.lean/19-exists_isTriangle.md#frag-33956eca) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`IsTriangle.exists_inner_weightedChain_eq`](22-IsTriangle.exists_inner_weightedChain_eq.md#frag-53ae5e12)
+- [`IsTriangle.exists_chainAdjoint`](13-IsTriangle.exists_chainAdjoint.md#frag-e8ab85ad)
 - [`IsTriangle.exists_chainCommutes`](15-IsTriangle.exists_chainCommutes.md#frag-8248889d)
+- [`IsTriangle.exists_chainCommutes_and_chainAdjoint`](17-IsTriangle.exists_chainCommutes_and_chainAdjoint.md#frag-294b82c4)
+- [`IsTriangle.eq_zero_of_weightedChain_eq_zero`](18-IsTriangle.eq_zero_of_weightedChain_eq_zero.md#frag-e9f75514)
+- [`IsTriangle.ne_zero_of_chainCommutes`](19-IsTriangle.ne_zero_of_chainCommutes.md#frag-037752ec)
 - [`IsTriangle.ne_zero_of_squareCommutes`](20-IsTriangle.ne_zero_of_squareCommutes.md#frag-9ff6e8fe)
 - [`IsTriangle.inner_weightedChain_succ`](21-IsTriangle.inner_weightedChain_succ.md#frag-e237c811)
-- [`IsTriangle.exists_chainAdjoint`](13-IsTriangle.exists_chainAdjoint.md#frag-e8ab85ad)
-- [`IsTriangle.eq_zero_of_weightedChain_eq_zero`](18-IsTriangle.eq_zero_of_weightedChain_eq_zero.md#frag-e9f75514)
+- [`IsTriangle.exists_inner_weightedChain_eq`](22-IsTriangle.exists_inner_weightedChain_eq.md#frag-53ae5e12)
 <!-- /frag:links -->
 
 <a id="frag-96a2bbb0"></a>
 ## 1 · `IsTriangle` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=760c32ff29ca noted=760c32ff29ca -->

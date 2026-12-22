@@ -42,9 +42,9 @@ content_hash: cd1181117fc5
 
 **Used by:**
 - [`grunwald`](../../Grunwald.lean/05-grunwald.md#frag-6589ee0b) · `src/Lib/ClassField/Grunwald.lean`
+- [`New.GaloisRep.exists_isGrunwaldChar`](../../Grunwald.lean/26-New.GaloisRep.exists_isGrunwaldChar.md#frag-f5de3bfc) · `src/Lib/ClassField/Grunwald.lean`
 - [`continuous_hom_locField_units`](10-continuous_hom_locField_units.md#frag-735d5fc5)
 - [`New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/08-New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots.md#frag-98a5cc60) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
-- [`New.GaloisRep.exists_isGrunwaldChar`](../../Grunwald.lean/26-New.GaloisRep.exists_isGrunwaldChar.md#frag-f5de3bfc) · `src/Lib/ClassField/Grunwald.lean`
 <!-- /frag:links -->
 
 <a id="frag-df9537d4"></a>

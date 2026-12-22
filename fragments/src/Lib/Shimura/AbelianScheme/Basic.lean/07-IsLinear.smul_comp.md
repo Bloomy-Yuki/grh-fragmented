@@ -48,7 +48,7 @@ content_hash: 031e0b85bc40
 ## 1 · `IsLinear.smul_comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6ad8789c844a noted=6ad8789c844a -->

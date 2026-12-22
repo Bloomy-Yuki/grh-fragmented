@@ -49,7 +49,7 @@ content_hash: 5b92df7465d9
 ## 1 · `IsSteep.conjTranspose_mul_signMatrix_mul_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4f372010ee13 noted=4f372010ee13 -->

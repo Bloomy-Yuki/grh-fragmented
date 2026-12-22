@@ -48,7 +48,7 @@ content_hash: 93c3e3dcd889
 ## 1 · `sum_twiceBlockEntry` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=44512f462f08 noted=44512f462f08 -->

@@ -52,15 +52,15 @@ content_hash: c2e3e8b7abb9
 - [`conjKernel_equivariant`](../../UpperBound/Objects/AuxiliaryPair.lean/54-conjKernel_equivariant.md#frag-bc7b695b) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
-- [`normalizedDescent_pointForm`](14-normalizedDescent_pointForm.md#frag-7b9aba71)
 - [`normalizedDescent_classForm_mul`](../ComparisonOperator/GluedForms.lean/07-normalizedDescent_classForm_mul.md#frag-88306145) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`normalizedDescent_pointForm`](14-normalizedDescent_pointForm.md#frag-7b9aba71)
 <!-- /frag:links -->
 
 <a id="frag-1a651a32"></a>
 ## 1 · `normalizedDescent_classForm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e4c7eaf68ce4 noted=e4c7eaf68ce4 -->

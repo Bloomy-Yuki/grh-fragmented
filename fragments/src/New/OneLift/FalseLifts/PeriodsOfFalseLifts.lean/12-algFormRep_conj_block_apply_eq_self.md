@@ -57,8 +57,8 @@ content_hash: b8f6f5d9bffc
 - [`smul_chosenGLRep_eq_apply_of_triangular`](../BottomOfTower.lean/60-smul_chosenGLRep_eq_apply_of_triangular.md#frag-cb83ed51) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 
 **Used by:**
-- [`DividedSplitting.algFormRep_conj_block_eq_self`](14-DividedSplitting.algFormRep_conj_block_eq_self.md#frag-3471d0cb)
 - [`stdClassSum_period_eq_zero`](13-stdClassSum_period_eq_zero.md#frag-db9e39b2)
+- [`DividedSplitting.algFormRep_conj_block_eq_self`](14-DividedSplitting.algFormRep_conj_block_eq_self.md#frag-3471d0cb)
 <!-- /frag:links -->
 
 <a id="frag-c3fe3b2d"></a>

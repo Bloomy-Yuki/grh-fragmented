@@ -44,25 +44,25 @@ content_hash: a51cdf0cb1b2
 **Used by:**
 - [`subsingleton_H_freeAb_tiltPointsSum`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/16-subsingleton_H_freeAb_tiltPointsSum.md#frag-143f8364) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
 - [`isCohomEquiv_tensorCoeff_gluing`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/22-isCohomEquiv_tensorCoeff_gluing.md#frag-18e7ec0d) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
-- [`finite_and_primitive_comparison`](../../Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-27fb3d60) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`periodicSeq.koszulExact_shift`](../../ToricTower.lean/20-periodicSeq.koszulExact_shift.md#frag-2a6f89d7) · `src/Lib/PadicComparison/ToricTower.lean`
 - [`isCohomEquiv_gluing_tilt`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/23-isCohomEquiv_gluing_tilt.md#frag-4bad65bd) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
 - [`hasLineFormula_tiltTheory`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/24-hasLineFormula_tiltTheory.md#frag-9a3c7f40) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`PadicTest.isLine_compatibleRoots`](../../ToricTower.lean/31-PadicTest.isLine_compatibleRoots.md#frag-b0b81430) · `src/Lib/PadicComparison/ToricTower.lean`
-- [`tiltTheory`](../../Primitive/PeriodCoefficients.lean/23-tiltTheory.md#frag-b101fe2c) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`finite_and_primitive_comparison`](../../Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-29b3fccd) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 - [`PadicTest.mem_nearZeros_of_rTensor_eq_zero`](../../Primitive/PeriodCoefficients.lean/22-PadicTest.mem_nearZeros_of_rTensor_eq_zero.md#frag-b271f8fc) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`exists_primitive_period_comparison`](../../Primitive/Periods.lean/14-exists_primitive_period_comparison.md#frag-22f839d7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`tiltTheory`](../../Primitive/PeriodCoefficients.lean/23-tiltTheory.md#frag-b101fe2c) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`periodicSeq.koszulExact_shift`](../../ToricTower.lean/20-periodicSeq.koszulExact_shift.md#frag-2a6f89d7) · `src/Lib/PadicComparison/ToricTower.lean`
+- [`PadicTest.isLine_compatibleRoots`](../../ToricTower.lean/31-PadicTest.isLine_compatibleRoots.md#frag-b0b81430) · `src/Lib/PadicComparison/ToricTower.lean`
+- [`hasLineFormula_locallyConstant`](../../../Cohomology/ProjectiveLine/ConstantLineFormula.lean/15-hasLineFormula_locallyConstant.md#frag-dedec35f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`isCohomEquiv_gluing_generic`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/24-isCohomEquiv_gluing_generic.md#frag-29f78887) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
-- [`isCover_of_points`](27-isCover_of_points.md#frag-2f812614)
-- [`isCover_reprMap_of_forall_subsingleton`](26-isCover_reprMap_of_forall_subsingleton.md#frag-3e23e50a)
 - [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`isAcyclicOnPerfect_almostCoeff`](32-isAcyclicOnPerfect_almostCoeff.md#frag-9e8730db)
-- [`CoeffCompBijective.periodAlg_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/13-CoeffCompBijective.periodAlg_of_almostCoeff.md#frag-bad35617) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`isCover_reprMap_of_forall_subsingleton`](26-isCover_reprMap_of_forall_subsingleton.md#frag-3e23e50a)
+- [`isCover_of_points`](27-isCover_of_points.md#frag-2f812614)
 - [`exists_isPointwiseSurjective_and_isAcyclicAt`](30-exists_isPointwiseSurjective_and_isAcyclicAt.md#frag-be664263)
 - [`isAcyclicAt_perfectTilt`](31-isAcyclicAt_perfectTilt.md#frag-bf0e90ef)
+- [`isAcyclicOnPerfect_almostCoeff`](32-isAcyclicOnPerfect_almostCoeff.md#frag-9e8730db)
+- [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d6cf10ec) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`CoeffCompBijective.periodAlg_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/13-CoeffCompBijective.periodAlg_of_almostCoeff.md#frag-bad35617) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`primitivePeriodMap_isBijective`](../../Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-d0be4651) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d1f4ab1a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`hasLineFormula_locallyConstant`](../../../Cohomology/ProjectiveLine/ConstantLineFormula.lean/15-hasLineFormula_locallyConstant.md#frag-dedec35f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`exists_primitive_period_comparison`](../../Primitive/Periods.lean/14-exists_primitive_period_comparison.md#frag-22f839d7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 <!-- /frag:links -->
 
 <a id="frag-69f64407"></a>

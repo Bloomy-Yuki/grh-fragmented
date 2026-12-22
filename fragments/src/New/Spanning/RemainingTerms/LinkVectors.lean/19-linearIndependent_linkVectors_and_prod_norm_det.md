@@ -54,7 +54,7 @@ content_hash: 9d9466f98efa
 ## 1 · `linearIndependent_linkVectors_and_prod_norm_det` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3b2b61cfa192 noted=3b2b61cfa192 -->

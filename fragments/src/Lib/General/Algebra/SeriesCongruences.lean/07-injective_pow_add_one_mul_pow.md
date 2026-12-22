@@ -39,8 +39,8 @@ content_hash: d1a104229603
 
 **Used by:**
 - [`pow_add_pow_eq_iff`](08-pow_add_pow_eq_iff.md#frag-6c4fe154)
-- [`hasSum_primePowerSeries_univ_sq_sub`](14-hasSum_primePowerSeries_univ_sq_sub.md#frag-a45f9969)
 - [`hasSum_smul_X_pow_mul_X_pow`](12-hasSum_smul_X_pow_mul_X_pow.md#frag-d84c3f44)
+- [`hasSum_primePowerSeries_univ_sq_sub`](14-hasSum_primePowerSeries_univ_sq_sub.md#frag-a45f9969)
 <!-- /frag:links -->
 
 <a id="frag-2db301b9"></a>

@@ -42,7 +42,7 @@ content_hash: 43474013be8b
 
 **Used by:**
 - [`Core.isCompact_unitBoxGL`](17-Core.isCompact_unitBoxGL.md#frag-11867997)
-- [`Core.two_pow_sq_le_encard_profileBases`](18-Core.two_pow_sq_le_encard_profileBases.md#frag-2dc314de)
+- [`Core.two_pow_sq_le_encard_profileBases`](18-Core.two_pow_sq_le_encard_profileBases.md#frag-6a9cccc0)
 - [`Space.lintegral_encard_ne_top`](25-Space.lintegral_encard_ne_top.md#frag-83e4e697)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 43474013be8b
 ## 1 · `Core.unitBoxGL` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ef0b16cccada noted=ef0b16cccada -->

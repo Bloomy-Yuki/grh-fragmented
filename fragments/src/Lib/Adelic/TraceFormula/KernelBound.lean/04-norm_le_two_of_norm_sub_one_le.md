@@ -40,15 +40,15 @@ content_hash: c0b6a92ddbf5
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`majorant_le_mul_majorant_mul`](14-majorant_le_mul_majorant_mul.md#frag-37801d3c)
 - [`norm_mul_inv_sub_one_le`](05-norm_mul_inv_sub_one_le.md#frag-3d8a6a9b)
+- [`majorant_le_mul_majorant_mul`](14-majorant_le_mul_majorant_mul.md#frag-37801d3c)
 <!-- /frag:links -->
 
 <a id="frag-8441c058"></a>
 ## 1 · `norm_le_two_of_norm_sub_one_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cfad0620e24d noted=cfad0620e24d -->

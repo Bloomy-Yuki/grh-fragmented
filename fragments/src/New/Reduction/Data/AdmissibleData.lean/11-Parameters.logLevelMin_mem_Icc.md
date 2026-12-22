@@ -50,8 +50,8 @@ Here $m$ is the number of lifts, $M$ the principal level and $q_1d$ a conductor 
 - [`log_mul_div_two_pi_mem_Icc`](10-log_mul_div_two_pi_mem_Icc.md#frag-c849c812)
 
 **Used by:**
-- [`logLevelTarget_mem_Icc`](../LevelAndTwists.lean/14-logLevelTarget_eq_logLevelMin-and-4-more.md#frag-0847dfdb) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`Parameters.exists_prime_log_mem_Icc_mul_star_eq`](../Existence.lean/23-Parameters.exists_prime_log_mem_Icc_mul_star_eq.md#frag-6aeb993b) · `src/New/Reduction/Data/Existence.lean`
+- [`logLevelTarget_mem_Icc`](../LevelAndTwists.lean/14-logLevelTarget_eq_logLevelMin-and-4-more.md#frag-0847dfdb) · `src/New/Reduction/Data/LevelAndTwists.lean`
 <!-- /frag:links -->
 
 <a id="frag-749a43f4"></a>

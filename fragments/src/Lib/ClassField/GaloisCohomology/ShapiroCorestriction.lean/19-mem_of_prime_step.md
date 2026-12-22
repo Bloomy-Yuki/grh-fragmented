@@ -42,8 +42,8 @@ content_hash: b1309b285074
 - [`resH2_subgroupOf_eq_zero_symm`](18-resH2_subgroupOf_eq_zero_symm.md#frag-616788f5)
 
 **Used by:**
-- [`mem_zmultiples_of_resH2_eq_zero`](../../Local/InvariantMap.lean/04-mem_zmultiples_of_resH2_eq_zero.md#frag-11df70eb) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`albert_brauer_hasse_noether`](../../Global/AlbertBrauerHasseNoether.lean/29-albert_brauer_hasse_noether.md#frag-4861916a) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`mem_zmultiples_of_resH2_eq_zero`](../../Local/InvariantMap.lean/04-mem_zmultiples_of_resH2_eq_zero.md#frag-11df70eb) · `src/Lib/ClassField/Local/InvariantMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-0008da12"></a>

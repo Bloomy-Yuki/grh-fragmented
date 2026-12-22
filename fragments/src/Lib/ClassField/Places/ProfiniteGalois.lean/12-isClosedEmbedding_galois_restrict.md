@@ -41,18 +41,18 @@ content_hash: 8d25b7d96d03
 - [`index_range_eq_finrank_of_smul_eq_smul`](11-index_range_eq_finrank_of_smul_eq_smul.md#frag-ca2c971e)
 
 **Used by:**
-- [`index_range_toGalPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/06-isOpenEmbedding_toGalPlus-and-8-more.md#frag-6b01f75f) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 - [`localArtin_localNorm_eq_of_isCompletionEmb`](../../Local/ArtinMap.lean/17-localArtin_localNorm_eq_of_isCompletionEmb.md#frag-b1f43c6f) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`isNormCompatible`](../../Local/ArtinMap.lean/18-isNormCompatible.md#frag-d7d9c9db) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`eq_fixingSubgroup_of_isProGalois`](14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-b8b26fa6)
 - [`New.exists_character_components`](../../../Cyclotomic/OddSha.lean/13-New.exists_character_components.md#frag-d1b0553c) · `src/Lib/Cyclotomic/OddSha.lean`
-- [`isNormCompatible`](../../Local/ArtinMap.lean/18-isNormCompatible.md#frag-d7d9c9db) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`index_range_toGalPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/06-isOpenEmbedding_toGalPlus-and-8-more.md#frag-6b01f75f) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-f6322bf4"></a>
 ## 1 · `isClosedEmbedding_galois_restrict` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=95d6a0c96d3f noted=95d6a0c96d3f -->

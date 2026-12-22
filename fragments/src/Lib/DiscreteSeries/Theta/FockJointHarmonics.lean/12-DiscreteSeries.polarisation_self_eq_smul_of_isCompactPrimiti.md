@@ -47,8 +47,8 @@ content_hash: 92b1d90e3a0d
 - [`DiscreteSeries.inner_polarisation_eq_zero`](10-DiscreteSeries.inner_polarisation_eq_zero.md#frag-f094a6a2)
 
 **Used by:**
-- [`IsMatch.eval_matchingPoint_ne_zero`](26-IsMatch.eval_matchingPoint_ne_zero.md#frag-1c06834d)
 - [`DiscreteSeries.polarisation_eq_of_isCompactPrimitive`](13-DiscreteSeries.polarisation_eq_of_isCompactPrimitive.md#frag-4d66f8b8)
+- [`IsMatch.eval_matchingPoint_ne_zero`](26-IsMatch.eval_matchingPoint_ne_zero.md#frag-1c06834d)
 <!-- /frag:links -->
 
 <a id="frag-10369214"></a>

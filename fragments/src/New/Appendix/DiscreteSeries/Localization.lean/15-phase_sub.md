@@ -46,7 +46,7 @@ content_hash: 5ecd5758c19e
 ## 1 · `phase_sub` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f0e66829d496 noted=f0e66829d496 -->

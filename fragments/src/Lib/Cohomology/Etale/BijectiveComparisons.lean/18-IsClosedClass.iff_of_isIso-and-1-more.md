@@ -44,13 +44,13 @@ content_hash: df82c2c7d0a4
 - [`IsClosedClass.freeAb_of_bijective`](../DenseSubfunctors.lean/10-IsClosedClass.freeAb_of_bijective.md#frag-34871a8a) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](../../SmoothBaseChange.lean/04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-4af3d2a0) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [`IsClosedClass.freeAb_iSup_locus`](../../../General/Geometry/EtaleCharts.lean/54-IsClosedClass.freeAb_iSup_locus.md#frag-d818ee8b) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`TorsionCoeff.pullbackAlong_oneLocConst_surjective`](../../TorsionTheories.lean/44-TorsionCoeff.pullbackAlong_oneLocConst_surjective.md#frag-42f3a2cd) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`Comparison.devissage`](20-Comparison.devissage.md#frag-75fea74b)
-- [`isClosedClass_isFiniteLerayHirsch`](../../../PadicComparison/Duality/LineIntegration.lean/25-isClosedClass_isFiniteLerayHirsch.md#frag-760d6056) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`relFreeAb.eq_zero_and_exists_glued_of_iSup`](../RelativeChains.lean/23-relFreeAb.eq_zero_and_exists_glued_of_iSup.md#frag-834dd891) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
+- [`lerayHirsch.devissage`](../../LerayHirsch.lean/13-lerayHirsch.devissage.md#frag-d8ab8388) · `src/Lib/Cohomology/LerayHirsch.lean`
+- [`TorsionCoeff.pullbackAlong_oneLocConst_surjective`](../../TorsionTheories.lean/44-TorsionCoeff.pullbackAlong_oneLocConst_surjective.md#frag-42f3a2cd) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`HasBaseChange.devissage`](../../../General/Algebra/CohomologyBaseChange.lean/14-HasBaseChange.devissage.md#frag-8726581b) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 - [`exists_isPointwiseSurjective_and_isAcyclicAt`](../../../PadicComparison/Descent/AlmostDescent.lean/30-exists_isPointwiseSurjective_and_isAcyclicAt.md#frag-c7e22bc1) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`lerayHirsch.devissage`](../../LerayHirsch.lean/13-lerayHirsch.devissage.md#frag-d8ab8388) · `src/Lib/Cohomology/LerayHirsch.lean`
+- [`isClosedClass_isFiniteLerayHirsch`](../../../PadicComparison/Duality/LineIntegration.lean/25-isClosedClass_isFiniteLerayHirsch.md#frag-760d6056) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-def45b7e"></a>

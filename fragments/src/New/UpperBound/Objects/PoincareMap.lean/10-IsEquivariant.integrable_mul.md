@@ -56,7 +56,7 @@ content_hash: a70b2eec5f3d
 ## 1 · `IsEquivariant.integrable_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d66d2ac884e7 noted=d66d2ac884e7 -->

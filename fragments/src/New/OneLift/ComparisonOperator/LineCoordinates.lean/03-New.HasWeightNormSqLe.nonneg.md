@@ -47,7 +47,7 @@ content_hash: 3ec7dec6b4a0
 ## 1 · `New.HasWeightNormSqLe.nonneg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e19661be622 noted=7e19661be622 -->

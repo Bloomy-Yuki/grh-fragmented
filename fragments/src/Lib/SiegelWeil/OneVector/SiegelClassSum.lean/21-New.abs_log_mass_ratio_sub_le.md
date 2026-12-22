@@ -49,8 +49,8 @@ content_hash: 4b4399a62d12
 - [`volÔ_eq`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/12-volO-_eq.md#frag-77de2153) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 
 **Used by:**
-- [`abs_log_prod_unitSphereMass_sub_le`](../../../../New/Spanning/Unfolding/FrameMass.lean/14-abs_log_prod_unitSphereMass_sub_le.md#frag-151f6c7e) · `src/New/Spanning/Unfolding/FrameMass.lean`
 - [`abs_sum_log_mass_ratio_sub_le`](../../../../New/Spanning/Unfolding/FrameMass.lean/04-abs_sum_log_mass_ratio_sub_le.md#frag-df8c70cb) · `src/New/Spanning/Unfolding/FrameMass.lean`
+- [`abs_log_prod_unitSphereMass_sub_le`](../../../../New/Spanning/Unfolding/FrameMass.lean/14-abs_log_prod_unitSphereMass_sub_le.md#frag-151f6c7e) · `src/New/Spanning/Unfolding/FrameMass.lean`
 <!-- /frag:links -->
 
 <a id="frag-4e3a039c"></a>

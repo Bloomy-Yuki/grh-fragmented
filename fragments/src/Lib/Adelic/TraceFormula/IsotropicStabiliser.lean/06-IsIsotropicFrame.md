@@ -39,20 +39,20 @@ content_hash: 015390c75cf1
 
 **Used by:**
 - [`CuspFrame.isIsotropicFrame`](../Convergence.lean/11-CuspFrame.isIsotropicFrame-and-1-more.md#frag-0dfd1ff2) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
-- [`mem_spanStabilizer_iff`](09-mem_spanStabilizer_iff.md#frag-0eadf25d)
-- [`charpoly_radical_mul`](13-charpoly_radical_mul.md#frag-10ccdb7b)
-- [`det_eq_zero`](11-det_eq_zero.md#frag-2ea6c74f)
-- [`not_irreducible_charpoly`](12-not_irreducible_charpoly.md#frag-335b235b)
-- [`orthogonal_mul`](10-orthogonal_mul.md#frag-66eb7010)
 - [`exists_mul_mul_eq_of_orthogonal_left`](07-exists_mul_mul_eq_of_orthogonal_left.md#frag-823c1f54)
 - [`exists_mul_mul_eq_of_orthogonal_right`](08-exists_mul_mul_eq_of_orthogonal_right.md#frag-cf0f5f0d)
+- [`mem_spanStabilizer_iff`](09-mem_spanStabilizer_iff.md#frag-0eadf25d)
+- [`orthogonal_mul`](10-orthogonal_mul.md#frag-66eb7010)
+- [`det_eq_zero`](11-det_eq_zero.md#frag-2ea6c74f)
+- [`not_irreducible_charpoly`](12-not_irreducible_charpoly.md#frag-335b235b)
+- [`charpoly_radical_mul`](13-charpoly_radical_mul.md#frag-10ccdb7b)
 <!-- /frag:links -->
 
 <a id="frag-e5856e23"></a>
 ## 1 · `IsIsotropicFrame` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a1980ce4ec7e noted=a1980ce4ec7e -->

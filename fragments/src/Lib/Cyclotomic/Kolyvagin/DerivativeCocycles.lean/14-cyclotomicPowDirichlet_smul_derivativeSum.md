@@ -49,10 +49,10 @@ content_hash: e8e88cca7d9b
 - [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 
 **Used by:**
+- [`derivativeSum_eq_of_prime`](15-derivativeSum_eq_of_prime.md#frag-c1845914)
+- [`derivativeSum_congr`](16-derivativeSum_congr.md#frag-9ef124fa)
 - [`exists_cyclotomicPowDirichlet_smul_derivativeSum`](17-exists_cyclotomicPowDirichlet_smul_derivativeSum.md#frag-25f660d3)
 - [`sub_one_smul_sum_eq_zero`](18-sub_one_smul_sum_eq_zero.md#frag-5fb7ff98)
-- [`derivativeSum_congr`](16-derivativeSum_congr.md#frag-9ef124fa)
-- [`derivativeSum_eq_of_prime`](15-derivativeSum_eq_of_prime.md#frag-c1845914)
 <!-- /frag:links -->
 
 <a id="frag-b8bc1a9e"></a>

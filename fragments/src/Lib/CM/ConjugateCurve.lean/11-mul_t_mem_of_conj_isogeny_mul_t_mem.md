@@ -50,7 +50,7 @@ content_hash: e408c9f3ed8c
 ## 1 · `mul_t_mem_of_conj_isogeny_mul_t_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=82b43f6d0dfe noted=82b43f6d0dfe -->

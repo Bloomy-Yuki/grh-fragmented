@@ -45,8 +45,8 @@ content_hash: fabcde3e79b5
 - [`eq_zero_of_forall_stdAddChar_mul_idemAdele`](24-eq_zero_of_forall_stdAddChar_mul_idemAdele.md#frag-c219fdd2)
 
 **Used by:**
-- [`New.Exchange.denseRange_rat_matrix_add`](27-New.Exchange.denseRange_rat_matrix_add.md#frag-adeea855)
 - [`denseRange_Φ`](26-denseRange_.md#frag-c4decddd)
+- [`New.Exchange.denseRange_rat_matrix_add`](27-New.Exchange.denseRange_rat_matrix_add.md#frag-adeea855)
 <!-- /frag:links -->
 
 <a id="frag-e1134be1"></a>

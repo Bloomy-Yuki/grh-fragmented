@@ -50,7 +50,7 @@ content_hash: b93f3dba4563
 - [`chosenRatio_mul_star`, `chosenRatio_apply_of_N_mem`, `v_piM_eq_one_of_N_mem`](03-chosenRatio_mul_star-and-2-more.md#frag-2a1209f9)
 
 **Used by:**
-- [`isScalingAtM_lastScaling`, `isScalingAtM_one`](07-isScalingAtM_one-and-2-more.md#frag-35f5d819)
+- [`isScalingAtM_one`, `isScalingAtM_lastScaling`](07-isScalingAtM_one-and-2-more.md#frag-78638da3)
 <!-- /frag:links -->
 
 <a id="frag-959b1d90"></a>

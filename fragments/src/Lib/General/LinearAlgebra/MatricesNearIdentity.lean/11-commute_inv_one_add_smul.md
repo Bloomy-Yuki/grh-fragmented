@@ -39,16 +39,16 @@ content_hash: b83493c37a16
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`conjTranspose_inv_one_add_smul_mul_form`](20-conjTranspose_inv_one_add_smul_mul_form.md#frag-32731eec)
-- [`exp_logOneAdd`](18-exp_logOneAdd.md#frag-60022e42)
 - [`inv_one_add_smul_mul_mul_one_add_smul`](17-inv_one_add_smul_mul_mul_one_add_smul.md#frag-b578a2bb)
+- [`exp_logOneAdd`](18-exp_logOneAdd.md#frag-60022e42)
+- [`conjTranspose_inv_one_add_smul_mul_form`](20-conjTranspose_inv_one_add_smul_mul_form.md#frag-32731eec)
 <!-- /frag:links -->
 
 <a id="frag-c64abdcb"></a>
 ## 1 · `commute_inv_one_add_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0a42c76ca5e6 noted=0a42c76ca5e6 -->

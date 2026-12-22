@@ -43,15 +43,15 @@ content_hash: ad23e0bca4bd
 - [`mem_Ô`](13-mem_O.md#frag-f5d1a4c4)
 
 **Used by:**
-- [`exists_idempotent_reduceAt_eq_ite`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/14-exists_idempotent_reduceAt_eq_ite.md#frag-453a46f0) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
 - [`inv_ideleM_mem_integralOff`](../../../../New/Spanning/Unfolding/Moments.lean/34-inv_ideleM_mem_integralOff.md#frag-aa3d1a44) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`exists_idempotent_reduceAt_eq_ite`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/14-exists_idempotent_reduceAt_eq_ite.md#frag-453a46f0) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
 <!-- /frag:links -->
 
 <a id="frag-154aaee7"></a>
 ## 1 · `reduceAt_idem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f922ad490de2 noted=f922ad490de2 -->

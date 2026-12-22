@@ -43,15 +43,15 @@ content_hash: 578f1ef7a1d4
 - [`New.GaloisRep.matrix_eq_zero_of_relation_of_limit`](08-New.GaloisRep.matrix_eq_zero_of_relation_of_limit.md#frag-30078f48)
 
 **Used by:**
-- [`polyKillsAt`](26-polyKillsAt.md#frag-64d91794)
 - [`isKilledBy`](25-isKilledBy.md#frag-89ffec65)
+- [`polyKillsAt`](26-polyKillsAt.md#frag-64d91794)
 <!-- /frag:links -->
 
 <a id="frag-0c8a4e42"></a>
 ## 1 · `eq_zero_of_relation` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3cfaf2963eab noted=3cfaf2963eab -->

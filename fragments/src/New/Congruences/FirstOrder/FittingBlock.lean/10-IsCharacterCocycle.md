@@ -41,21 +41,21 @@ content_hash: 83afd4156c82
 - [`rankOneRep`](09-rankOneRep.md#frag-8039e702)
 
 **Used by:**
-- [`exists_unit_rows_mem_tiedRows`](../RibetMatrices.lean/45-exists_unit_rows_mem_tiedRows.md#frag-112a39c7) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
-- [`exists_mem_fittingIdeal_character`](../RibetMatrices.lean/42-exists_mem_fittingIdeal_character.md#frag-314c96c9) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
+- [`isCharacterCocycle_of_mem_formsMod`](25-isCharacterCocycle_of_mem_formsMod.md#frag-e00bd66f)
 - [`ribet_columns`](../RibetElement.lean/10-ribet_columns.md#frag-417810d7) · `src/New/Congruences/FirstOrder/RibetElement.lean`
 - [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-5d2610c4) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`nonempty_characterRows`](../RibetMatrices.lean/47-nonempty_characterRows.md#frag-5d6617f5) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 - [`isCharacterCocycle_of_tiedRows`](../RibetMatrices.lean/39-isCharacterCocycle_of_tiedRows.md#frag-88cd142c) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
+- [`exists_mem_fittingIdeal_character`](../RibetMatrices.lean/42-exists_mem_fittingIdeal_character.md#frag-b2194a0c) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
+- [`exists_unit_rows_mem_tiedRows`](../RibetMatrices.lean/45-exists_unit_rows_mem_tiedRows.md#frag-49b1e084) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
+- [`nonempty_characterRows`](../RibetMatrices.lean/47-nonempty_characterRows.md#frag-5d6617f5) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 - [`hasTriangleCost_of_isCharacterCocycle`](../TraceRelations.lean/23-hasTriangleCost_of_isCharacterCocycle.md#frag-c035f6ef) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`isCharacterCocycle_of_mem_formsMod`](25-isCharacterCocycle_of_mem_formsMod.md#frag-e00bd66f)
 <!-- /frag:links -->
 
 <a id="frag-45b979f5"></a>
 ## 1 · `IsCharacterCocycle` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4522bfefd807 noted=4522bfefd807 -->

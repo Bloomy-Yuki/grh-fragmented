@@ -50,7 +50,7 @@ content_hash: de5a6c8a1f8e
 ## 1 · `lastRowDatum_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8770af1fd1aa noted=8770af1fd1aa -->

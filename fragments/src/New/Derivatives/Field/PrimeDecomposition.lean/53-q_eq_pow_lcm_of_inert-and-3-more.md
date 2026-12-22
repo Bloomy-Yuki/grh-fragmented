@@ -50,19 +50,19 @@ content_hash: d9512aa47405
 - [`frobElem`](31-frobElem-and-1-more.md#frag-939df9b3)
 
 **Used by:**
-- [`IsExceptional.q_eq_pow_orderOf`](../../../UpperBound/Divisibility/MarkedPrimes.lean/10-IsExceptional.q_eq_pow_orderOf.md#frag-05defff1) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`IsExceptional.card_residueField`](../../../UpperBound/Divisibility/MarkOperator.lean/11-IsExceptional.card_residueField.md#frag-f22ea5c4) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
+- [`IsExceptional.q_eq_pow_orderOf`](../../../UpperBound/Divisibility/MarkedPrimes.lean/10-IsExceptional.q_eq_pow_orderOf.md#frag-05defff1) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`IsMarked.exists_q_eq_sq`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/19-IsMarked.exists_q_eq_sq.md#frag-f923aa83) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`not_dvd_q₁_mul_M`](../../Sharpness/Cases.lean/08-not_dvd_q1_mul_M.md#frag-91c7d385) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`Parameters.exists_prime_pair_norm`](../../../Reduction/Data/Existence.lean/12-Parameters.exists_prime_pair_norm.md#frag-ca083e9b) · `src/New/Reduction/Data/Existence.lean`
-- [`smul_eq_self_iff_eq_one`, `q_eq_of_modEq_one`](../WeilData.lean/02-smul_eq_self_iff_eq_one-and-1-more.md#frag-14d5c9a0) · `src/New/Derivatives/Field/WeilData.lean`
-- [`natCast_levelPrime_dvd_iff`](../../../Spanning/Bessel/FillingData.lean/15-natCast_levelPrime_dvd_iff.md#frag-31c9fb66) · `src/New/Spanning/Bessel/FillingData.lean`
-- [`intValuation_eq_of_mul_star`](../WeilData.lean/04-intValuation_eq_of_mul_star.md#frag-4e77e237) · `src/New/Derivatives/Field/WeilData.lean`
-- [`v_N_eq_exp_neg_one`](../../../UpperBound/Objects/LiftChains.lean/19-card_chosenPlace-and-3-more.md#frag-63690feb) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`New.Selmer.mem_range_of_modEq_one`](../../../Congruences/LocalLoss/CrystallineDefect.lean/10-New.Selmer.mem_range_of_modEq_one.md#frag-67b97dd1) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`star_mem_iff_notMem`](../WeilData.lean/03-star_mem_iff_notMem.md#frag-6d4313a0) · `src/New/Derivatives/Field/WeilData.lean`
 - [`smul_ne_star`](54-smul_ne_star.md#frag-6e1099a7)
+- [`smul_eq_self_iff_eq_one`, `q_eq_of_modEq_one`](../WeilData.lean/02-smul_eq_self_iff_eq_one-and-1-more.md#frag-14d5c9a0) · `src/New/Derivatives/Field/WeilData.lean`
+- [`star_mem_iff_notMem`](../WeilData.lean/03-star_mem_iff_notMem.md#frag-6d4313a0) · `src/New/Derivatives/Field/WeilData.lean`
+- [`intValuation_eq_of_mul_star`](../WeilData.lean/04-intValuation_eq_of_mul_star.md#frag-4e77e237) · `src/New/Derivatives/Field/WeilData.lean`
+- [`natCast_levelPrime_dvd_iff`](../../../Spanning/Bessel/FillingData.lean/15-natCast_levelPrime_dvd_iff.md#frag-31c9fb66) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`exists_mem_inducedPlace_one_le_norm`](../../../UpperBound/Divisibility/ValuationAtLevel.lean/03-exists_mem_inducedPlace_one_le_norm.md#frag-c5bf8255) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`v_N_eq_exp_neg_one`](../../../UpperBound/Objects/LiftChains.lean/19-card_chosenPlace-and-3-more.md#frag-63690feb) · `src/New/UpperBound/Objects/LiftChains.lean`
 <!-- /frag:links -->
 
 <a id="frag-eb3bd038"></a>

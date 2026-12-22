@@ -38,12 +38,12 @@ content_hash: 25bd0580b98d
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`IsEquivariant.integrable_mul`](../../../../New/UpperBound/Objects/PoincareMap.lean/10-IsEquivariant.integrable_mul.md#frag-80ed754f) · `src/New/UpperBound/Objects/PoincareMap.lean`
-- [`exists_integral_poincareSeries_eq_period`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-ab918dda) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`integrable_algFormCoeff_mul_theta_tripleWeil`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/02-integrable_algFormCoeff_mul_theta_tripleWeil.md#frag-b6d71e54) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`continuous_unfoldStep`](../../../Weil/Periods/ConstantTerm.lean/35-continuous_unfoldStep.md#frag-d8e89edd) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`integral_besselMeasure_eq_of_mean`](../../../Weil/Periods/BesselIntegral.lean/12-integral_besselMeasure_eq_of_mean.md#frag-e1625916) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`continuous_unfoldStep`](../../../Weil/Periods/ConstantTerm.lean/35-continuous_unfoldStep.md#frag-d8e89edd) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`exists_integral_poincareSeries_eq_period`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-ab918dda) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`IsEquivariant.integrable_mul`](../../../../New/UpperBound/Objects/PoincareMap.lean/10-IsEquivariant.integrable_mul.md#frag-80ed754f) · `src/New/UpperBound/Objects/PoincareMap.lean`
+- [`integrable_algFormCoeff_mul_theta_tripleWeil`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/02-integrable_algFormCoeff_mul_theta_tripleWeil.md#frag-b6d71e54) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-7d4a6667"></a>

@@ -49,16 +49,16 @@ content_hash: 2e9851701f7a
 - [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 
 **Used by:**
+- [`isAdmissibleEval_finEval`](../AdmissibleEvaluation.lean/24-isAdmissibleEval_finEval.md#frag-d7f28c65) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 - [`isAdmissibleEval_doubleLiftEvalY`](../GoodDatum.lean/08-isAdmissibleEval_doubleLiftEvalY.md#frag-39d388d7) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 - [`exists_isAdmissibleCombination_evaluatedDatum`](../GoodDatum.lean/18-exists_isAdmissibleCombination_evaluatedDatum.md#frag-a03e1b1a) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`isAdmissibleEval_finEval`](../AdmissibleEvaluation.lean/24-isAdmissibleEval_finEval.md#frag-d7f28c65) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 <!-- /frag:links -->
 
 <a id="frag-939e59cf"></a>
 ## 1 · `IsAdmissibleEval` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e145cec521f5 noted=e145cec521f5 -->

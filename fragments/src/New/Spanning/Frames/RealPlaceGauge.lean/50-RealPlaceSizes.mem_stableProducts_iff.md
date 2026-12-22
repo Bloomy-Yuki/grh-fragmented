@@ -54,7 +54,7 @@ content_hash: 3a824e7f9171
 ## 1 · `RealPlaceSizes.mem_stableProducts_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9e2d19e563e4 noted=9e2d19e563e4 -->

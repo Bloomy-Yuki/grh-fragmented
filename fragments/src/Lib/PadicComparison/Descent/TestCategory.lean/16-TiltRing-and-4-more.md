@@ -49,69 +49,69 @@ content_hash: 77d4b4403806
 - [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`PadicTest.isLine_compatibleRoots`](../../ToricTower.lean/31-PadicTest.isLine_compatibleRoots.md#frag-014d5e1c) · `src/Lib/PadicComparison/ToricTower.lean`
-- [`exists_faithfullyFlat_padicTest`](../AlmostDescent.lean/08-exists_faithfullyFlat_padicTest.md#frag-034106cf) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`thickeningProj`, `Thickening`](../../HodgeTate/GenericFibre.lean/09-Thickening-and-2-more.md#frag-0d098326) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
-- [`exact_mulMu_proj`](../../HodgeTate/GenericFibre.lean/33-exact_mulMu_proj.md#frag-106c1e15) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
-- [`PadicTest.exists_rootSystem_periodicSeq`](../../ToricTower.lean/30-PadicTest.exists_rootSystem_periodicSeq.md#frag-10f7caa5) · `src/Lib/PadicComparison/ToricTower.lean`
-- [`PadicTest.perfectRing_quotient_tiltNearZeros`](../../Primitive/PeriodCoefficients.lean/21-PadicTest.perfectRing_quotient_tiltNearZeros.md#frag-1682d10f) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`thetaGeneric_algebraMap_ainf`](../../HodgeTate/GenericFibre.lean/07-thetaGeneric_algebraMap_ainf.md#frag-28e3999e) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
-- [`thetaGeneric`](../../HodgeTate/GenericFibre.lean/06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-3c6229a4) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
-- [`isLeftRegular_xi`](../../HodgeTate/GenericFibre.lean/32-isLeftRegular_xi.md#frag-4033d7db) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
-- [`isPerfectTorsionFree_tilt`](../TestCovers.lean/08-isPerfectTorsionFree_tilt.md#frag-4328941c) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`thickeningOver.teichmullerLift_epsTilt`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/08-thickeningOver.teichmullerLift_epsTilt.md#frag-48e44c84) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq`](../../ToricTower.lean/29-PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq.md#frag-4f74f7d5) · `src/Lib/PadicComparison/ToricTower.lean`
-- [`periodTmul`, `ActsAsOnFrobeniusFixed`, `toTwistPoints`, `toTwistAlg`](../../HodgeTate/PeriodMap.lean/02-toTwistAlg-and-4-more.md#frag-525b014a) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
-- [`PadicTest.tiltNearZeros`](../../Primitive/PeriodCoefficients.lean/17-genericTestOver-and-1-more.md#frag-5443cc5e) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`mapThickening`](../../HodgeTate/GenericFibre.lean/18-mapThickening.md#frag-62dfeac0) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
-- [`PadicTest.le_ker_of_tiltNearZeros_le_ker`](../../Primitive/PeriodCoefficients.lean/20-PadicTest.le_ker_of_tiltNearZeros_le_ker.md#frag-645c76bb) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`thickeningOver.mulMu_twist`](../../HodgeTate/GaloisWeight.lean/04-thickeningOver.mulMu_twist.md#frag-82300ef1) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`ker_thetaGeneric_eq_span_xi`](../../HodgeTate/GenericFibre.lean/11-ker_thetaGeneric_eq_span_xi.md#frag-8621f0b2) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
-- [`PadicTest.baseOfHom`](../../ToricTower.lean/25-PadicTest.baseOfHom.md#frag-8ac6436f) · `src/Lib/PadicComparison/ToricTower.lean`
-- [`dvd_of_untilt_dvd`](../TestCovers.lean/07-dvd_of_untilt_dvd.md#frag-9c696265) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
-- [`coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed`](../../HodgeTate/PeriodMap.lean/04-coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed.md#frag-9f227d75) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
-- [`exists_period_twist`](../../CrystallineFrobenius.lean/09-exists_period_twist.md#frag-a16ac4b2) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`PadicTest.mem_nearZeros_of_rTensor_eq_zero`](../../Primitive/PeriodCoefficients.lean/22-PadicTest.mem_nearZeros_of_rTensor_eq_zero.md#frag-a21401dc) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`PadicTest.baseOfHom_eq_of_forall_algebraMap`](../../ToricTower.lean/27-PadicTest.baseOfHom_eq_of_forall_algebraMap.md#frag-a812cacf) · `src/Lib/PadicComparison/ToricTower.lean`
-- [`thickeningProj_surjective_and_ker_thetaGeneric`](../../HodgeTate/GenericFibre.lean/12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-b01802df) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
-- [`teichmullerLift`](../../HodgeTate/GenericFibre.lean/34-teichmullerLift.md#frag-b0696b1d) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
-- [`PadicTest.untilt_map_eq_mul_of_forall`](../../ToricTower.lean/28-PadicTest.untilt_map_eq_mul_of_forall.md#frag-b09e2568) · `src/Lib/PadicComparison/ToricTower.lean`
-- [`tiltTheory`](../../Primitive/PeriodCoefficients.lean/23-tiltTheory.md#frag-b101fe2c) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`thickeningProj_surjective`](../../HodgeTate/GenericFibre.lean/10-thickeningProj_surjective.md#frag-c185a78f) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
-- [`thetaGeneric_mu`](../../HodgeTate/GenericFibre.lean/08-thetaGeneric_mu.md#frag-c3b3791f) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
-- [`ker_theta`](../TestCovers.lean/09-ker_theta.md#frag-c4a79530) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`exists_period_twist`](../../CrystallineFrobenius.lean/09-exists_period_twist.md#frag-dc17dd81) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`exists_faithfullyFlat_padicTest`](../AlmostDescent.lean/08-exists_faithfullyFlat_padicTest.md#frag-034106cf) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`tilt`](17-tilt.md#frag-cedda30f)
+- [`dvd_of_untilt_dvd`](../TestCovers.lean/07-dvd_of_untilt_dvd.md#frag-9c696265) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`isPerfectTorsionFree_tilt`](../TestCovers.lean/08-isPerfectTorsionFree_tilt.md#frag-4328941c) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`ker_theta`](../TestCovers.lean/09-ker_theta.md#frag-c4a79530) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`thickeningOver.mulMu_twist`](../../HodgeTate/GaloisWeight.lean/04-thickeningOver.mulMu_twist.md#frag-82300ef1) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`thetaGeneric`](../../HodgeTate/GenericFibre.lean/06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-3c6229a4) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`thetaGeneric_algebraMap_ainf`](../../HodgeTate/GenericFibre.lean/07-thetaGeneric_algebraMap_ainf.md#frag-28e3999e) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`thetaGeneric_mu`](../../HodgeTate/GenericFibre.lean/08-thetaGeneric_mu.md#frag-c3b3791f) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`Thickening`, `thickeningProj`](../../HodgeTate/GenericFibre.lean/09-Thickening-and-2-more.md#frag-68078f71) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`thickeningProj_surjective`](../../HodgeTate/GenericFibre.lean/10-thickeningProj_surjective.md#frag-c185a78f) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`ker_thetaGeneric_eq_span_xi`](../../HodgeTate/GenericFibre.lean/11-ker_thetaGeneric_eq_span_xi.md#frag-8621f0b2) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`thickeningProj_surjective_and_ker_thetaGeneric`](../../HodgeTate/GenericFibre.lean/12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-b01802df) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`mapThickening`](../../HodgeTate/GenericFibre.lean/18-mapThickening.md#frag-62dfeac0) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`isLeftRegular_xi`](../../HodgeTate/GenericFibre.lean/32-isLeftRegular_xi.md#frag-4033d7db) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`exact_mulMu_proj`](../../HodgeTate/GenericFibre.lean/33-exact_mulMu_proj.md#frag-106c1e15) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`teichmullerLift`](../../HodgeTate/GenericFibre.lean/34-teichmullerLift.md#frag-b0696b1d) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`periodTmul`, `ActsAsOnFrobeniusFixed`, `toTwistAlg`, `toTwistPoints`](../../HodgeTate/PeriodMap.lean/02-toTwistAlg-and-4-more.md#frag-525b014a) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed`](../../HodgeTate/PeriodMap.lean/04-coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed.md#frag-9f227d75) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`PadicTest.tiltNearZeros`](../../Primitive/PeriodCoefficients.lean/17-genericTestOver-and-1-more.md#frag-5443cc5e) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`PadicTest.le_ker_of_tiltNearZeros_le_ker`](../../Primitive/PeriodCoefficients.lean/20-PadicTest.le_ker_of_tiltNearZeros_le_ker.md#frag-645c76bb) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`PadicTest.perfectRing_quotient_tiltNearZeros`](../../Primitive/PeriodCoefficients.lean/21-PadicTest.perfectRing_quotient_tiltNearZeros.md#frag-abb5531a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`PadicTest.mem_nearZeros_of_rTensor_eq_zero`](../../Primitive/PeriodCoefficients.lean/22-PadicTest.mem_nearZeros_of_rTensor_eq_zero.md#frag-b271f8fc) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`tiltTheory`](../../Primitive/PeriodCoefficients.lean/23-tiltTheory.md#frag-b101fe2c) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`PadicTest.baseOfHom`](../../ToricTower.lean/25-PadicTest.baseOfHom.md#frag-8ac6436f) · `src/Lib/PadicComparison/ToricTower.lean`
 - [`PadicTest.tiltMap_baseOfHom_apply`](../../ToricTower.lean/26-PadicTest.tiltMap_baseOfHom_apply.md#frag-ef71b607) · `src/Lib/PadicComparison/ToricTower.lean`
-- [`HodgeTatePair.galTwist`, `twistGenericCoeff`](../../HodgeTate/GaloisWeight.lean/05-twistGenericCoeff-and-2-more.md#frag-0051fcdd) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`PadicTest.uniqueLift_comp_eq_uniqueLift_twist`](../../HodgeTate/GaloisWeight.lean/03-PadicTest.uniqueLift_comp_eq_uniqueLift_twist.md#frag-14b41a66) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`exists_period_map`](../../HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
-- [`PadicTest.genericStructureMap_twist`](../../HodgeTate/GaloisWeight.lean/02-PadicTest.genericStructureMap_twist.md#frag-3d6bfe6d) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`hodgeTateMap_galois_twist`](../../HodgeTate/GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-6b082012) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`PadicTest.baseOfHom_eq_of_forall_algebraMap`](../../ToricTower.lean/27-PadicTest.baseOfHom_eq_of_forall_algebraMap.md#frag-a812cacf) · `src/Lib/PadicComparison/ToricTower.lean`
+- [`PadicTest.untilt_map_eq_mul_of_forall`](../../ToricTower.lean/28-PadicTest.untilt_map_eq_mul_of_forall.md#frag-b09e2568) · `src/Lib/PadicComparison/ToricTower.lean`
+- [`PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq`](../../ToricTower.lean/29-PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq.md#frag-f03d8a78) · `src/Lib/PadicComparison/ToricTower.lean`
+- [`PadicTest.exists_rootSystem_periodicSeq`](../../ToricTower.lean/30-PadicTest.exists_rootSystem_periodicSeq.md#frag-6fb130d5) · `src/Lib/PadicComparison/ToricTower.lean`
+- [`PadicTest.isLine_compatibleRoots`](../../ToricTower.lean/31-PadicTest.isLine_compatibleRoots.md#frag-014d5e1c) · `src/Lib/PadicComparison/ToricTower.lean`
 - [`map_J_tensorAction_eq_pull`](../../CrystallineFrobenius.lean/16-map_J_tensorAction_eq_pull.md#frag-d7f2a486) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`PadicTest.genericStructureMap_twist`](../../HodgeTate/GaloisWeight.lean/02-PadicTest.genericStructureMap_twist.md#frag-3d6bfe6d) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`PadicTest.uniqueLift_comp_eq_uniqueLift_twist`](../../HodgeTate/GaloisWeight.lean/03-PadicTest.uniqueLift_comp_eq_uniqueLift_twist.md#frag-14b41a66) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`twistGenericCoeff`, `HodgeTatePair.galTwist`](../../HodgeTate/GaloisWeight.lean/05-twistGenericCoeff-and-2-more.md#frag-86ae5a10) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`hodgeTateMap_galois_twist`](../../HodgeTate/GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-6b082012) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
 - [`IsPadicPeriodMap`](../../HodgeTate/PeriodMap.lean/03-IsPadicPeriodMap.md#frag-fc0f1a30) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
-- [`toCrysPoints`](../../Crystalline/ComparisonMap.lean/31-toCrysPoints.md#frag-033f9d65) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`compatibleRootsAreLines_padicTest`](../../Crystalline/ComparisonMap.lean/24-compatibleRootsAreLines_padicTest.md#frag-0f4b2b77) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`instance : algFunctor.Full`](../TestCovers.lean/22-instance-algFunctor.Full.md#frag-11a95006) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`exists_period_map`](../../HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 - [`testToPdReduction`](../../Crystalline/ComparisonMap.lean/08-testToPdReduction.md#frag-1ea87536) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`span_range_crysComparison_pull_eq_top`](../../Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-28192f31) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`testPoints`](21-periodAlg-and-1-more.md#frag-418e3198)
 - [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`New.Variety.exists_cancels_frobPow_locally`](../../CrystallineFrobenius.lean/06-New.Variety.exists_cancels_frobPow_locally.md#frag-4b5a36d8) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`instance : algFunctor.Faithful`](../TestCovers.lean/16-instance-algFunctor.Faithful-and-1-more.md#frag-65e9a110) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
-- [`cellPoint`](../TestCovers.lean/02-cellPoint.md#frag-68892dc3) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`compatibleRootsAreLines_padicTest`](../../Crystalline/ComparisonMap.lean/24-compatibleRootsAreLines_padicTest.md#frag-3d49b62d) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`toCrysPoints`](../../Crystalline/ComparisonMap.lean/31-toCrysPoints.md#frag-033f9d65) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`span_range_crysComparison_pull_eq_top`](../../Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-f7600505) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`New.Variety.exists_cancels_frobPow_locally`](../../CrystallineFrobenius.lean/06-New.Variety.exists_cancels_frobPow_locally.md#frag-9ee242ee) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`sum_linearFrob_apply_eq_zero`](../../CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-cb2e49da) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-923c4a1d) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`homTiltIso`](../TestCovers.lean/14-homTiltIso.md#frag-9befbe34) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
-- [`hasFlatBaseChange_of_iso_reprBy`](../TestCovers.lean/27-hasFlatBaseChange_of_iso_reprBy.md#frag-b8154f99) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
-- [`sum_linearFrob_apply_eq_zero`](../../CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-c3fbc3cf) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`testPoints`](21-periodAlg-and-1-more.md#frag-418e3198)
+- [`cellPoint`](../TestCovers.lean/02-cellPoint.md#frag-68892dc3) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`thetaIso`](../TestCovers.lean/11-thetaIso.md#frag-cc56d3ba) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
-- [`exists_periodAlg_iso_genericAlg`](../../HodgeTate/GenericFibre.lean/24-exists_periodAlg_iso_genericAlg.md#frag-f561851e) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`homTiltIso`](../TestCovers.lean/14-homTiltIso.md#frag-9befbe34) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`instance : algFunctor.Faithful`](../TestCovers.lean/16-instance-algFunctor.Faithful-and-1-more.md#frag-65e9a110) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`hasCoveringPoints_padic`](../TestCovers.lean/21-hasCoveringPoints_padic.md#frag-ff8ee70a) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
-- [`HodgeTatePair.hasPartitions_scalarCoeff`](../../HodgeTate/Map.lean/36-HodgeTatePair.hasPartitions_scalarCoeff.md#frag-1b1e265e) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`locConstToTilt`](../../Primitive/PeriodCoefficients.lean/18-locConstToTilt.md#frag-919855b2) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`hasZariskiDescent_genericOver`](../../HodgeTate/GenericFibre.lean/27-hasZariskiDescent_genericOver.md#frag-98e896db) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
-- [`hasPartitions_periodAlg`](../../Primitive/PeriodCoefficients.lean/06-hasPartitions_periodAlg.md#frag-ab288656) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`hasPartitions_genericCoeff`](../../HodgeTate/Map.lean/35-hasPartitions_genericCoeff.md#frag-e92311e5) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`instance : algFunctor.Full`](../TestCovers.lean/22-instance-algFunctor.Full.md#frag-11a95006) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`hasFlatBaseChange_of_iso_reprBy`](../TestCovers.lean/27-hasFlatBaseChange_of_iso_reprBy.md#frag-b8154f99) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`exists_periodAlg_iso_genericAlg`](../../HodgeTate/GenericFibre.lean/24-exists_periodAlg_iso_genericAlg.md#frag-f561851e) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`exists_isQuotientByElem`](../TestCovers.lean/10-exists_isQuotientByElem.md#frag-f1927837) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`hasZariskiDescent_genericOver`](../../HodgeTate/GenericFibre.lean/27-hasZariskiDescent_genericOver.md#frag-98e896db) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`hasPartitions_genericCoeff`](../../HodgeTate/Map.lean/35-hasPartitions_genericCoeff.md#frag-e92311e5) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`HodgeTatePair.hasPartitions_scalarCoeff`](../../HodgeTate/Map.lean/36-HodgeTatePair.hasPartitions_scalarCoeff.md#frag-1b1e265e) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`hasPartitions_periodAlg`](../../Primitive/PeriodCoefficients.lean/06-hasPartitions_periodAlg.md#frag-ab288656) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`locConstToTilt`](../../Primitive/PeriodCoefficients.lean/18-locConstToTilt.md#frag-919855b2) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-f4ddeb36"></a>

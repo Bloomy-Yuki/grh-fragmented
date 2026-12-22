@@ -45,15 +45,15 @@ content_hash: f44d87f38dce
 - [`smul_sub_mem_withOrders`](../ExponentLattices.lean/34-smul_sub_mem_withOrders.md#frag-4f44d5d4) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 
 **Used by:**
-- [`mem_stopPoints_of_down`](29-mem_stopPoints_of_down.md#frag-5f86f095)
 - [`mem_stopPoints_of_mem_pointsOver`](15-mem_stopPoints_of_mem_pointsOver-and-3-more.md#frag-7940e292)
+- [`mem_stopPoints_of_down`](29-mem_stopPoints_of_down.md#frag-5f86f095)
 <!-- /frag:links -->
 
 <a id="frag-c4afa3da"></a>
 ## 1 · `mem_stopPoints_of_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=721d6f1ea59e noted=721d6f1ea59e -->

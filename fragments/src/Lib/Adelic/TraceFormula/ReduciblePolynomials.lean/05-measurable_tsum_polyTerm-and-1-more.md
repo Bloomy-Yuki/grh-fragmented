@@ -48,8 +48,8 @@ content_hash: 05b4d5fd9a77
 **Used by:**
 - [`geometricSide_translate`](10-geometricSide_translate.md#frag-19d32165)
 - [`geometricSide`](06-geometricSide.md#frag-145e3151)
-- [`hasSum_geometricSide`](09-hasSum_geometricSide.md#frag-3b15d3d1)
 - [`geometricSide_coe_finset`](08-geometricSide_coe_finset.md#frag-4029adce)
+- [`hasSum_geometricSide`](09-hasSum_geometricSide.md#frag-3b15d3d1)
 <!-- /frag:links -->
 
 <a id="frag-f488fdc5"></a>

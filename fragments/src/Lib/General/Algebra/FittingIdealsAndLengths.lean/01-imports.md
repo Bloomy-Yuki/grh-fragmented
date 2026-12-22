@@ -35,16 +35,15 @@ content_hash: 88e9d45ec1fe
 <!-- frag:links -->
 **Source:** [`src/Lib/General/Algebra/FittingIdealsAndLengths.lean` L2–58](../../../../../../src/Lib/General/Algebra/FittingIdealsAndLengths.lean#L2-L58) · **File overview:** [FittingIdealsAndLengths.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/LinearAlgebra/HermiteForm.lean`](../../LinearAlgebra/HermiteForm.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-5aa692d8"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=008f5110d0ea noted=008f5110d0ea -->
@@ -55,10 +54,7 @@ import Lib.General.LinearAlgebra.HermiteForm
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-e27ed712"></a>

@@ -49,7 +49,7 @@ content_hash: 0b56a301df20
 ## 1 · `apply_vecAtPoint` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db8a2dadfac8 noted=db8a2dadfac8 -->

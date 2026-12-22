@@ -39,16 +39,16 @@ content_hash: 83488a05d4bf
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`IsCuspKernel.integral_mul_eq_zero`](11-IsCuspKernel.integral_mul_eq_zero.md#frag-b0b11d9c)
 - [`abs_log_norm_inv_mul_sub_le`](09-abs_log_norm_inv_mul_sub_le.md#frag-e00dac9a)
 - [`log_norm_inv_mul_of_mem_dilationGroup`](10-log_norm_inv_mul_of_mem_dilationGroup.md#frag-eab63045)
+- [`IsCuspKernel.integral_mul_eq_zero`](11-IsCuspKernel.integral_mul_eq_zero.md#frag-b0b11d9c)
 <!-- /frag:links -->
 
 <a id="frag-73f4105b"></a>
 ## 1 · `coe_uSign_mul_ne_zero` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=99fd151d523c noted=99fd151d523c -->

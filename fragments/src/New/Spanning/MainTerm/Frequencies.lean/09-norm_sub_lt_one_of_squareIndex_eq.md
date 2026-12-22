@@ -40,8 +40,8 @@ content_hash: e0f731e95e25
 - [`norm_lt_one_of_abs_lt`](08-norm_lt_one_of_abs_lt.md#frag-4ffdafc6)
 
 **Used by:**
-- [`sum_coset_weight_le`](14-sum_coset_weight_le.md#frag-7d8e1a88)
 - [`weight_le_weight_corner`](11-weight_le_weight_corner.md#frag-90934a2f)
+- [`sum_coset_weight_le`](14-sum_coset_weight_le.md#frag-7d8e1a88)
 <!-- /frag:links -->
 
 <a id="frag-77212eb0"></a>

@@ -47,9 +47,9 @@ content_hash: d0a626a26d5e
 - [`BPlus.isUnit_p`](06-BPlus.isUnit_p.md#frag-50e6e314)
 
 **Used by:**
-- [`thetaBPlus_eq_zero_iff`](36-thetaBPlus_eq_zero_iff.md#frag-1e6580cd)
-- [`tau_pow_dvd_of_frobEnd_tau_pow_dvd`](../../Kisin/PeriodMatrixBasis.lean/05-tau_pow_dvd_of_frobEnd_tau_pow_dvd.md#frag-9e083542) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`pow_smul_mem_range_BPlus`](../../Crystalline/FixedRatios.lean/02-pow_smul_mem_range_BPlus.md#frag-a891ec03) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
+- [`tau_pow_dvd_of_frobEnd_tau_pow_dvd`](../../Kisin/PeriodMatrixBasis.lean/05-tau_pow_dvd_of_frobEnd_tau_pow_dvd.md#frag-9e083542) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`thetaBPlus_eq_zero_iff`](36-thetaBPlus_eq_zero_iff.md#frag-1e6580cd)
 <!-- /frag:links -->
 
 <a id="frag-976a8e9a"></a>

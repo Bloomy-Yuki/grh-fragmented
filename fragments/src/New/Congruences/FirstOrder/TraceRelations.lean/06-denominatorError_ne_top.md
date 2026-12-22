@@ -47,7 +47,7 @@ content_hash: 8b854a21ed1e
 ## 1 · `denominatorError_ne_top` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=40d13226443f noted=40d13226443f -->

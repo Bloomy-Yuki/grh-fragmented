@@ -44,16 +44,16 @@ content_hash: 12f3ca1cf79b
 - [`mem_asIdeal_iff_of_span_eq_mul`](25-mem_asIdeal_iff_of_span_eq_mul.md#frag-cc6425fe)
 
 **Used by:**
+- [`eulerProd_one_eq_zeta_mul`](../../../CM/ChowlaSelberg.lean/05-eulerProd_one_eq_zeta_mul.md#frag-e0af8245) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q`](../../../Shimura/HeckeTower/HeckeData.lean/11-New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q.md#frag-31cdee30) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`Parameters.exists_prime_pair_norm`](../../../../New/Reduction/Data/Existence.lean/12-Parameters.exists_prime_pair_norm.md#frag-ca083e9b) · `src/New/Reduction/Data/Existence.lean`
-- [`eulerProd_one_eq_zeta_mul`](../../../CM/ChowlaSelberg.lean/05-eulerProd_one_eq_zeta_mul.md#frag-e0af8245) · `src/Lib/CM/ChowlaSelberg.lean`
 <!-- /frag:links -->
 
 <a id="frag-98ab0590"></a>
 ## 1 · `prime_inert_or_eq_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5cddbe293629 noted=5cddbe293629 -->

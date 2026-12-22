@@ -51,7 +51,7 @@ content_hash: 6e859cc5b076
 ## 1 · `New.Variety.ofSection_eval₂Hom_eventuallyEq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fb9d1261a7d9 noted=fb9d1261a7d9 -->

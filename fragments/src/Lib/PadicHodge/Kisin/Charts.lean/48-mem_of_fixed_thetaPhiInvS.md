@@ -49,8 +49,8 @@ content_hash: b21d1e9027ce
 - [`smul_coe_Cp`](../../PeriodRings/AxTheorem.lean/14-smul_coe_Cp.md#frag-d8be3084) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
-- [`eventually_exists_coeff_eq_of_fixed`](49-eventually_exists_coeff_eq_of_fixed.md#frag-06aa09cb)
 - [`Lift.Chart.IsChartOf.dvd_extendToBPlus`](../../Crystalline/FixedRatios.lean/05-Lift.Chart.IsChartOf.dvd_extendToBPlus.md#frag-263f5faa) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
+- [`eventually_exists_coeff_eq_of_fixed`](49-eventually_exists_coeff_eq_of_fixed.md#frag-06aa09cb)
 <!-- /frag:links -->
 
 <a id="frag-745a4553"></a>

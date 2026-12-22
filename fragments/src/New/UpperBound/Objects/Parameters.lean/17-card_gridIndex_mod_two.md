@@ -51,7 +51,7 @@ content_hash: 5331082e95e5
 ## 1 · `card_gridIndex_mod_two` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=945f771ec09d noted=945f771ec09d -->

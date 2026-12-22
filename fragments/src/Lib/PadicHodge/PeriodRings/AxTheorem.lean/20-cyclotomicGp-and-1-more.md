@@ -42,30 +42,30 @@ content_hash: cddb47dbc1d8
 - [`norm_p_lt_one`](../../../General/Algebra/AdicCompletion.lean/05-norm_p_eq_inv-and-1-more.md#frag-976462ee) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`IsHodgeTateFrame.mulVec_twist`](../../Crystalline/HodgeTateJumps.lean/03-IsHodgeTateFrame.mulVec_twist.md#frag-007105d9) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`decompRep_scalarRep_cyclotomicCharIn_pow_mul`](../../../ClassField/Avatar/HeckeBaseChange.lean/15-decompRep_scalarRep_cyclotomicCharIn_pow_mul.md#frag-24fbc662) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`decompRep_scalarRep_eq_cyclotomicCharIn_pow_mul`](../../../ClassField/Avatar/HeckeBaseChange.lean/16-decompRep_scalarRep_eq_cyclotomicCharIn_pow_mul.md#frag-822f807f) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`exists_cyclotomicGp_eq_of_isClosed`](../../../ClassField/Places/TameInertia.lean/18-exists_cyclotomicGp_eq_of_isClosed.md#frag-3e9eb6f6) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`exists_inertia_cyclotomicGp_eq`](../../../ClassField/Places/TameInertia.lean/19-exists_inertia_cyclotomicGp_eq.md#frag-ab20d93c) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`New.Period.aeval_cocharacter_eq_zero`](../../../GaloisRep/Main/CuspidalTypes.lean/12-New.Period.aeval_cocharacter_eq_zero.md#frag-a91b2ccc) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
 - [`cyclotomicGp_eq_cyclotomicChar`](../../../GaloisRep/Main/LocalConditions.lean/08-cyclotomicGp_eq_cyclotomicChar.md#frag-0071fb7b) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSmallRelations`](../../../GaloisRep/Main/SeedRepresentation.lean/07-New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSma.md#frag-17b85adb) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`New.Period.tate_eq_zero_of_cyclotomicGp_twist`](../../TateSen.lean/06-New.Period.tate_eq_zero_of_cyclotomicGp_twist.md#frag-22ad30b0) · `src/Lib/PadicHodge/TateSen.lean`
-- [`decompRep_scalarRep_cyclotomicCharIn_pow_mul`](../../../ClassField/Avatar/HeckeBaseChange.lean/15-decompRep_scalarRep_cyclotomicCharIn_pow_mul.md#frag-24fbc662) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
-- [`_root_.New.HasHodgeTateWeight`](../../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-36be2127) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
-- [`χ`](../../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
-- [`exists_cyclotomicGp_eq_of_isClosed`](../../../ClassField/Places/TameInertia.lean/18-exists_cyclotomicGp_eq_of_isClosed.md#frag-3e9eb6f6) · `src/Lib/ClassField/Places/TameInertia.lean`
-- [`inv_mul_apply_of_isHodgeTateFrame`](../../Crystalline/HodgeTateJumps.lean/10-inv_mul_apply_of_isHodgeTateFrame.md#frag-3ec47f31) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
-- [`crysCocycles.eventually_eq_pow_smul`](../../BlochKato.lean/10-crysCocycles.eventually_eq_pow_smul.md#frag-49df9d71) · `src/Lib/PadicHodge/BlochKato.lean`
-- [`New.Period.aeval_cocharacter_eq_zero`](../../../GaloisRep/Main/CuspidalTypes.lean/12-New.Period.aeval_cocharacter_eq_zero.md#frag-4c692657) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
-- [`BdR.exists_sub_mem_of_smul_sub_mem`](../../TateSen.lean/17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-5f361128) · `src/Lib/PadicHodge/TateSen.lean`
 - [`hodgeTateMap_galois_twist`](../../../PadicComparison/HodgeTate/GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-6b082012) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`IsHodgeTateFrame`](../../Crystalline/HodgeTateJumps.lean/02-hodgeMatrix-and-1-more.md#frag-7b4a0447) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
-- [`decompRep_scalarRep_eq_cyclotomicCharIn_pow_mul`](../../../ClassField/Avatar/HeckeBaseChange.lean/16-decompRep_scalarRep_eq_cyclotomicCharIn_pow_mul.md#frag-822f807f) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
-- [`map_cyclotomicGp_smul`](../../BlochKato.lean/14-map_cyclotomicGp_smul.md#frag-883c1f7f) · `src/Lib/PadicHodge/BlochKato.lean`
-- [`hodgeTateMaps.mem_span_same_weight`](../../Crystalline/HodgeTateForms.lean/06-hodgeTateMaps.mem_span_same_weight.md#frag-a59a30bb) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
-- [`New.Period.le_of_hodgeTate_stable`](../../TateSen.lean/08-New.Period.le_of_hodgeTate_stable.md#frag-a63cac2b) · `src/Lib/PadicHodge/TateSen.lean`
-- [`exists_inertia_cyclotomicGp_eq`](../../../ClassField/Places/TameInertia.lean/19-exists_inertia_cyclotomicGp_eq.md#frag-ab20d93c) · `src/Lib/ClassField/Places/TameInertia.lean`
-- [`IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zero`](../../../Shimura/Eigenspace.lean/06-IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zer.md#frag-b021cbed) · `src/Lib/Shimura/Eigenspace.lean`
-- [`jump_extensionRep_le`](../../BlochKato.lean/09-jump_extensionRep_le.md#frag-d9583bc6) · `src/Lib/PadicHodge/BlochKato.lean`
-- [`tateTwist_smul`](../../../../New/Congruences/LocalLoss/Basic.lean/21-tateTwist_smul-and-1-more.md#frag-e46c1472) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`New.Variety.exists_hasHodgeTateWeight`](../../../PadicComparison/HodgeTate/PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-f01d5b29) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`jump_extensionRep_le`](../../BlochKato.lean/09-jump_extensionRep_le.md#frag-d9583bc6) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`crysCocycles.eventually_eq_pow_smul`](../../BlochKato.lean/10-crysCocycles.eventually_eq_pow_smul.md#frag-49df9d71) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`map_cyclotomicGp_smul`](../../BlochKato.lean/14-map_cyclotomicGp_smul.md#frag-883c1f7f) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`χ`](../../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`_root_.New.HasHodgeTateWeight`](../../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-36be2127) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`hodgeTateMaps.mem_span_same_weight`](../../Crystalline/HodgeTateForms.lean/06-hodgeTateMaps.mem_span_same_weight.md#frag-a59a30bb) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
+- [`IsHodgeTateFrame`](../../Crystalline/HodgeTateJumps.lean/02-hodgeMatrix-and-1-more.md#frag-7b4a0447) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`IsHodgeTateFrame.mulVec_twist`](../../Crystalline/HodgeTateJumps.lean/03-IsHodgeTateFrame.mulVec_twist.md#frag-007105d9) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`inv_mul_apply_of_isHodgeTateFrame`](../../Crystalline/HodgeTateJumps.lean/10-inv_mul_apply_of_isHodgeTateFrame.md#frag-3ec47f31) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`jump_eq_of_pairing`](../../Crystalline/HodgeTateJumps.lean/20-jump_eq_of_pairing.md#frag-fcc3ebea) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`New.Period.tate_eq_zero_of_cyclotomicGp_twist`](../../TateSen.lean/06-New.Period.tate_eq_zero_of_cyclotomicGp_twist.md#frag-22ad30b0) · `src/Lib/PadicHodge/TateSen.lean`
+- [`New.Period.le_of_hodgeTate_stable`](../../TateSen.lean/08-New.Period.le_of_hodgeTate_stable.md#frag-c82e5ad0) · `src/Lib/PadicHodge/TateSen.lean`
+- [`BdR.exists_sub_mem_of_smul_sub_mem`](../../TateSen.lean/17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-5f361128) · `src/Lib/PadicHodge/TateSen.lean`
+- [`IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zero`](../../../Shimura/Eigenspace.lean/06-IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zer.md#frag-b021cbed) · `src/Lib/Shimura/Eigenspace.lean`
+- [`tateTwist_smul`](../../../../New/Congruences/LocalLoss/Basic.lean/21-tateTwist_smul-and-1-more.md#frag-e46c1472) · `src/New/Congruences/LocalLoss/Basic.lean`
 <!-- /frag:links -->
 
 <a id="frag-80758b15"></a>

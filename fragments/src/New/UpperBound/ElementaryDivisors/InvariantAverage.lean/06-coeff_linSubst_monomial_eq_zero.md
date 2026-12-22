@@ -49,7 +49,7 @@ content_hash: a27428a367f5
 ## 1 · `coeff_linSubst_monomial_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8319216b1967 noted=8319216b1967 -->

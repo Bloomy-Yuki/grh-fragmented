@@ -43,15 +43,15 @@ content_hash: 64ba8b57f388
 - [`polyAction_rowValue_coordRows`](../RibetMatrices.lean/23-polyAction_rowValue_coordRows.md#frag-ecfd6a5f) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 
 **Used by:**
-- [`exists_traceIdeal_multiplier_eq_sum_det`](09-exists_traceIdeal_multiplier_eq_sum_det.md#frag-7947bde0)
 - [`C_det_linearCombination_mem`](07-C_det_linearCombination_mem.md#frag-7d2736ac)
+- [`exists_traceIdeal_multiplier_eq_sum_det`](09-exists_traceIdeal_multiplier_eq_sum_det.md#frag-7947bde0)
 <!-- /frag:links -->
 
 <a id="frag-08ff21b0"></a>
 ## 1 · `det_polyAction_rowValue` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=34ac47982e41 noted=34ac47982e41 -->

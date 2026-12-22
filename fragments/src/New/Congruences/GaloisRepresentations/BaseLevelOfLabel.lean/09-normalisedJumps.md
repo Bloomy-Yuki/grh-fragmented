@@ -44,18 +44,18 @@ content_hash: 281733dbbaed
 - [`charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
-- [`normalisedJumps_eq_map_hcParameter`](11-normalisedJumps_eq_map_hcParameter.md#frag-16efd6d8)
-- [`normalisedJumps_eq_range_add_map`](12-normalisedJumps_eq_range_add_map.md#frag-20eb3fd4)
+- [`isRepOfType_normalisedRep`](10-isRepOfType_normalisedRep.md#frag-bb163f26)
+- [`normalisedJumps_eq_map_hcParameter`](11-normalisedJumps_eq_map_hcParameter.md#frag-8ca84ee1)
+- [`normalisedJumps_eq_range_add_map`](12-normalisedJumps_eq_range_add_map.md#frag-8c08fbee)
 - [`IsFormOfType.isRepOfType_normalisedRep`](20-IsFormOfType.isRepOfType_normalisedRep.md#frag-3c38ac56)
 - [`exists_baseLevel`](21-exists_baseLevel.md#frag-4e0cbf49)
-- [`isRepOfType_normalisedRep`](10-isRepOfType_normalisedRep.md#frag-bb163f26)
 <!-- /frag:links -->
 
 <a id="frag-acdd6228"></a>
 ## 1 · `normalisedJumps` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b5b30def5cd5 noted=b5b30def5cd5 -->

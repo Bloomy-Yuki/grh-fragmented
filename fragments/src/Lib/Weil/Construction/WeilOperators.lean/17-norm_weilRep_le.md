@@ -50,7 +50,7 @@ content_hash: 4d16343c07bf
 ## 1 · `norm_weilRep_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=44879be2c7aa noted=44879be2c7aa -->

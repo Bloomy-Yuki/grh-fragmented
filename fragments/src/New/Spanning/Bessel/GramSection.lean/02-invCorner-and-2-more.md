@@ -40,43 +40,43 @@ content_hash: c1343697610f
 - [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`differentiableAt_sectionMatrix_uncurry`](08-differentiableAt_sectionMatrix_uncurry.md#frag-0c0152c4)
-- [`sectionMatrix`, `sectionFrame`](04-diagLast-and-3-more.md#frag-116be9a5)
-- [`invCorner_conjTranspose`, `mem_openCell`, `conjTranspose_mem_openCell_iff`](05-mem_openCell-and-2-more.md#frag-1e07b080)
-- [`norm_sectionMatrix_le_pow`](13-norm_sectionMatrix_le_pow.md#frag-249da0c1)
-- [`norm_inv_sqrt_one_sub_invCorner_mul_le`](12-norm_inv_sqrt_one_sub_invCorner_mul_le.md#frag-312005c9)
-- [`frameCols_gram_sectionMatrix`](24-frameCols_gram_sectionMatrix.md#frag-7f344d97)
+- [`sectionFrame`, `sectionMatrix`](04-diagLast-and-3-more.md#frag-75e04b70)
+- [`mem_openCell`, `invCorner_conjTranspose`, `conjTranspose_mem_openCell_iff`](05-mem_openCell-and-2-more.md#frag-9e22e8bd)
 - [`gramDiscReal_eq_norm_det_sq_mul`](06-gramDiscReal_eq_norm_det_sq_mul.md#frag-8a561999)
-- [`sectionMatrix_isometry`](26-sectionMatrix_isometry.md#frag-a49b9034)
+- [`sqrt_eq_sqrt_oneSubNormSqInvCorner`, `one_sub_invCorner_mul_mem_slitPlane`, `mem_openCell_iff`, `isOpen_openCell`, `oneSubNormSqInvCorner_pos`](07-mem_openCell_iff-and-6-more.md#frag-b21cd95c)
+- [`differentiableAt_sectionMatrix_uncurry`](08-differentiableAt_sectionMatrix_uncurry.md#frag-0c0152c4)
 - [`norm_sqrt_one_sub_invCorner_mul_le`](11-norm_sqrt_one_sub_invCorner_mul_le.md#frag-aee6b64d)
-- [`one_add_inv_frameGram_inv_top`](../MeanValue.lean/15-inv_frameGram_inv_apply-and-1-more.md#frag-af4a0a94) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`sqrt_eq_sqrt_oneSubNormSqInvCorner`, `one_sub_invCorner_mul_mem_slitPlane`, `mem_openCell_iff`, `oneSubNormSqInvCorner_pos`, `isOpen_openCell`](07-mem_openCell_iff-and-6-more.md#frag-b21cd95c)
+- [`norm_inv_sqrt_one_sub_invCorner_mul_le`](12-norm_inv_sqrt_one_sub_invCorner_mul_le.md#frag-312005c9)
+- [`norm_sectionMatrix_le_pow`](13-norm_sectionMatrix_le_pow.md#frag-249da0c1)
 - [`IsBoundedInCell.mul_oneSubNormSqInvCorner_le`](19-IsBoundedInCell.mul_oneSubNormSqInvCorner_le.md#frag-b3dc5d5d)
+- [`frameCols_gram_sectionMatrix`](24-frameCols_gram_sectionMatrix.md#frag-7f344d97)
+- [`sectionMatrix_isometry`](26-sectionMatrix_isometry.md#frag-a49b9034)
+- [`one_add_inv_frameGram_inv_top`](../MeanValue.lean/15-inv_frameGram_inv_apply-and-1-more.md#frag-af4a0a94) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`New.inv_apply_eStar_eq_sum_frameVector`](../OpenCellBound.lean/06-New.inv_apply_eStar_eq_sum_frameVector.md#frag-f9a42cf1) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`lintegral_gramSection_le`](../MeanValue.lean/25-lintegral_gramSection_le.md#frag-0220933e) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`exists_eq_mul_gramSection_mul`](31-exists_eq_mul_gramSection_mul.md#frag-0ef9ea8a)
 - [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2)
 - [`differentiableAt_sectionMatrix`](09-differentiableAt_sectionMatrix-and-2-more.md#frag-2ee6790d)
-- [`dualFrameOfGram_mul_eq_gramSection_mul`](../MeanValue.lean/18-dualFrameOfGram_mul_eq_gramSection_mul.md#frag-2f1ad426) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`norm_fderiv_sectionMatrix_le`](15-norm_fderiv_sectionMatrix_le.md#frag-3bdee4a6)
-- [`New.norm_le_of_besselLength_gramSection_mul_le`](../OpenCellBound.lean/07-New.norm_le_of_besselLength_gramSection_mul_le.md#frag-3f8dc5ed) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`setLIntegral_openCell_frame_coords_le`](../MeanValue.lean/23-setLIntegral_openCell_frame_coords_le.md#frag-4a76af99) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`New.RealPlace.exists_hasDerivAt_gramSection_mul_norm_le`](../SobolevBound.lean/07-New.RealPlace.exists_hasDerivAt_gramSection_mul_norm_le.md#frag-4c2730c6) · `src/New/Spanning/Bessel/SobolevBound.lean`
-- [`gramSection_eventuallyEq`, `coe_gramSection`, `realFrameGram_gramSection`](29-coe_gramSection-and-3-more.md#frag-50b41949)
-- [`isBoundedInCell_of_inv_le_gramDiscReal`](../OpenCellBound.lean/03-isBoundedInCell_of_inv_le_gramDiscReal.md#frag-56bda308) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`det_ne_zero_of_mem_openCell`](../MeanValue.lean/21-det_ne_zero_of_mem_openCell.md#frag-72adf29d) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`New.RealPlace.lintegral_lintegral_gramSection_le`](../SobolevBound.lean/09-New.RealPlace.lintegral_lintegral_gramSection_le.md#frag-78c0acc0) · `src/New/Spanning/Bessel/SobolevBound.lean`
 - [`gramSection`](27-gramSection.md#frag-9584201d)
-- [`enorm_det_pow_mul_sphereMass`](../MeanValue.lean/22-enorm_det_pow_mul_sphereMass.md#frag-b3ace364) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`leGramFibre_gramSectionMeasure`](../MeanValue.lean/24-leGramFibre_gramSectionMeasure.md#frag-da1ecb17) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`gramSectionMeasure`](../MeanValue.lean/19-gramSectionMeasure-and-1-more.md#frag-db8f0140) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`measurable_gramSection`](28-measurable_gramSection.md#frag-e380e253)
+- [`coe_gramSection`, `gramSection_eventuallyEq`, `realFrameGram_gramSection`](29-coe_gramSection-and-3-more.md#frag-b16ba7be)
+- [`exists_eq_mul_gramSection_mul`](31-exists_eq_mul_gramSection_mul.md#frag-0ef9ea8a)
+- [`dualFrameOfGram_mul_eq_gramSection_mul`](../MeanValue.lean/18-dualFrameOfGram_mul_eq_gramSection_mul.md#frag-2f1ad426) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`gramSectionMeasure`](../MeanValue.lean/19-gramSectionMeasure-and-1-more.md#frag-db8f0140) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`det_ne_zero_of_mem_openCell`](../MeanValue.lean/21-det_ne_zero_of_mem_openCell.md#frag-72adf29d) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`enorm_det_pow_mul_sphereMass`](../MeanValue.lean/22-enorm_det_pow_mul_sphereMass.md#frag-b3ace364) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`setLIntegral_openCell_frame_coords_le`](../MeanValue.lean/23-setLIntegral_openCell_frame_coords_le.md#frag-4a76af99) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`leGramFibre_gramSectionMeasure`](../MeanValue.lean/24-leGramFibre_gramSectionMeasure.md#frag-da1ecb17) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`lintegral_gramSection_le`](../MeanValue.lean/25-lintegral_gramSection_le.md#frag-b387a2d8) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`isBoundedInCell_of_inv_le_gramDiscReal`](../OpenCellBound.lean/03-isBoundedInCell_of_inv_le_gramDiscReal.md#frag-56bda308) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`New.norm_le_of_besselLength_gramSection_mul_le`](../OpenCellBound.lean/07-New.norm_le_of_besselLength_gramSection_mul_le.md#frag-3f8dc5ed) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 - [`New.exists_mul_eq_mul_gramSection_mul`](../OpenCellBound.lean/19-New.exists_mul_eq_mul_gramSection_mul.md#frag-fa5ef91a) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`oneSubNormSqInvCorner_le_one`](../OpenCellBound.lean/02-l2_opNorm_le_pow_four-and-1-more.md#frag-11f0fddd) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`New.gramDiscReal_le_pow`](../OpenCellBound.lean/09-New.gramDiscReal_le_pow.md#frag-2cad5b70) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`New.RealPlace.exists_hasDerivAt_gramSection_mul_norm_le`](../SobolevBound.lean/07-New.RealPlace.exists_hasDerivAt_gramSection_mul_norm_le.md#frag-4c2730c6) · `src/New/Spanning/Bessel/SobolevBound.lean`
+- [`New.RealPlace.lintegral_lintegral_gramSection_le`](../SobolevBound.lean/09-New.RealPlace.lintegral_lintegral_gramSection_le.md#frag-78c0acc0) · `src/New/Spanning/Bessel/SobolevBound.lean`
 - [`IsBoundedInCell.inv_sq_le_oneSubNormSqInvCorner`](18-IsBoundedInCell.inv_sq_le_oneSubNormSqInvCorner.md#frag-89e9f4f0)
 - [`IsBoundedInCell.of_mem_ball`](20-IsBoundedInCell.of_mem_ball.md#frag-ef9935ae)
 - [`IsBoundedInCell.gramDiscReal_div_two_le`](21-IsBoundedInCell.gramDiscReal_div_two_le.md#frag-f6325ba0)
+- [`oneSubNormSqInvCorner_le_one`](../OpenCellBound.lean/02-l2_opNorm_le_pow_four-and-1-more.md#frag-11f0fddd) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`New.gramDiscReal_le_pow`](../OpenCellBound.lean/09-New.gramDiscReal_le_pow.md#frag-2cad5b70) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-102c0031"></a>

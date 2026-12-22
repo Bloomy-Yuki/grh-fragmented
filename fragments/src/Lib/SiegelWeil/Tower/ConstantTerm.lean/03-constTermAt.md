@@ -44,23 +44,23 @@ content_hash: 6239f1ae54f3
 - [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 
 **Used by:**
-- [`exists_unfold_constant_term`](38-exists_unfold_constant_term.md#frag-04dfc1b9)
-- [`splittingLine_mem_orbit`](37-splittingLine_mem_orbit.md#frag-0daa9467)
-- [`integral_thetaSmall_lineRadical_eq_mul_thetaSmall`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/14-integral_thetaSmall_lineRadical_eq_mul_thetaSmall.md#frag-2a86b3cb) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`exists_planeConstantTerm_eq_integral`](../LargeSideConstantTerm.lean/29-exists_planeConstantTerm_eq_integral.md#frag-31593ac5) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`constTermAt_smul_k`](08-constTermAt_smul_k.md#frag-382a26ae)
-- [`lineSum`](32-lineSum.md#frag-5dac7a25)
-- [`hasSum_constTermAt`](06-hasSum_constTermAt.md#frag-60070b85)
+- [`constTermAt_eq_integral`](05-constTermAt_eq_integral.md#frag-f7d5ab9a)
+- [`hasSum_constTermAt`](06-hasSum_constTermAt.md#frag-8244f75d)
 - [`constTermAt_zero`](07-constTermAt_zero.md#frag-84231b7c)
+- [`constTermAt_smul_k`](08-constTermAt_smul_k.md#frag-382a26ae)
 - [`integral_thetaIntegral_lineRadical`](09-integral_thetaIntegral_lineRadical.md#frag-872ecc25)
-- [`constTermAt_eq_integral`](05-constTermAt_eq_integral.md#frag-b417561a)
+- [`lineSum`](32-lineSum.md#frag-5dac7a25)
+- [`splittingLine_mem_orbit`](37-splittingLine_mem_orbit.md#frag-0daa9467)
+- [`exists_unfold_constant_term`](38-exists_unfold_constant_term.md#frag-04dfc1b9)
+- [`exists_planeConstantTerm_eq_integral`](../LargeSideConstantTerm.lean/29-exists_planeConstantTerm_eq_integral.md#frag-31593ac5) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`integral_thetaSmall_lineRadical_eq_mul_thetaSmall`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/14-integral_thetaSmall_lineRadical_eq_mul_thetaSmall.md#frag-2a86b3cb) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 <!-- /frag:links -->
 
 <a id="frag-aac784e3"></a>
 ## 1 · `constTermAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0c54384e88bd noted=0c54384e88bd -->

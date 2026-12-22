@@ -27,7 +27,7 @@
 | 15 | [`New.SiegelWeil.integrable_theta_splitWeil`](15-New.SiegelWeil.integrable_theta_splitWeil.md) | lemma | 760–770 | — | — | ⬜ | *not described yet* |
 | 16 | [`New.SiegelWeil.siegel_weil`](16-New.SiegelWeil.siegel_weil.md) | theorem | 773–855 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LagrangianZeroTerms.lean](../LagrangianZeroTerms.lean/README.md) · [ThetaIntegrals.lean](../../../Weil/DualPair/ThetaIntegrals.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`](../LagrangianZeroTerms.lean/README.md) · [`src/Lib/Weil/DualPair/ThetaIntegrals.lean`](../../../Weil/DualPair/ThetaIntegrals.lean/README.md)
 
-**Used by files:** [SiegelClassSum.lean](../../OneVector/SiegelClassSum.lean/README.md) · [Doubling.lean](../../RallisInner/Doubling.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`](../../OneVector/SiegelClassSum.lean/README.md) · [`src/Lib/SiegelWeil/RallisInner/Doubling.lean`](../../RallisInner/Doubling.lean/README.md)
 <!-- /frag:index -->

@@ -35,16 +35,16 @@ content_hash: c6fa521f9ffe
 <!-- frag:links -->
 **Source:** [`src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean` L2–42](../../../../../../src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean#L2-L42) · **File overview:** [MaximalCompactMinors.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`](../../FlenstedJensen/RightDerivatives.lean/README.md)
+- [`src/Lib/General/LinearAlgebra/MinorProducts.lean`](../../../General/LinearAlgebra/MinorProducts.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-8949c6be"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b9570715d95d noted=b9570715d95d -->
@@ -56,10 +56,7 @@ import Lib.General.LinearAlgebra.MinorProducts
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-aef70319"></a>

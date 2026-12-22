@@ -48,9 +48,9 @@ content_hash: dd9b5aa65783
 - [`zTauUnit_smul`](../../../../Lib/PadicHodge/Kisin/Modules.lean/28-zTauUnit_smul-and-1-more.md#frag-4e7f38c7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
 **Used by:**
-- [`depthOperator_mem_withOrders`](../SidePoints.lean/30-depthOperator_apply-and-1-more.md#frag-a2498f9f) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`mem_liftIdeal_of_eq_mul_smul_sub`](../CupProductBound.lean/35-mem_liftIdeal_of_eq_mul_smul_sub.md#frag-b04cb613) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`mem_liftIdeal_of_eq_zTau_mul_smul_sub`](../CupProductBound.lean/34-mem_liftIdeal_of_eq_zTau_mul_smul_sub.md#frag-e926913f) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`mem_liftIdeal_of_eq_mul_smul_sub`](../CupProductBound.lean/35-mem_liftIdeal_of_eq_mul_smul_sub.md#frag-b04cb613) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`depthOperator_mem_withOrders`](../SidePoints.lean/30-depthOperator_apply-and-1-more.md#frag-a2498f9f) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`zTauUnit_inv_smul_sub_mem_kerWithOrders`](../SidePoints.lean/36-zTauUnit_inv_smul_sub_mem_kerWithOrders-and-1-more.md#frag-f4a6897a) · `src/New/Congruences/Lifting/SidePoints.lean`
 <!-- /frag:links -->
 
@@ -58,7 +58,7 @@ content_hash: dd9b5aa65783
 ## 1 · `zTauUnit_inv_smul_sub_mem_withOrders` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=28d18c95f9f5 noted=28d18c95f9f5 -->

@@ -48,7 +48,7 @@ content_hash: 221fb4776424
 ## 1 · `map_finMultiplier_mul_conj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=41caeb03b7bc noted=41caeb03b7bc -->

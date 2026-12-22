@@ -44,8 +44,8 @@ content_hash: 96e66c6f6c05
 - [`one_add_val_sub_one_sub`](../TwistingData.lean/17-letterRep_map-and-3-more.md#frag-3ee4bf72) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
-- [`FrobeniusCycle.permStep_mem_defectCone_iff`](32-FrobeniusCycle.permStep_mem_defectCone_iff.md#frag-0b0817b6)
 - [`FrobeniusCycle.exists_mem_defectCone_sum_le`](23-FrobeniusCycle.exists_mem_defectCone_sum_le.md#frag-4c97b42a)
+- [`FrobeniusCycle.permStep_mem_defectCone_iff`](32-FrobeniusCycle.permStep_mem_defectCone_iff.md#frag-0b0817b6)
 <!-- /frag:links -->
 
 <a id="frag-98a57a00"></a>

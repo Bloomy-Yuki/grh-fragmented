@@ -52,7 +52,7 @@ content_hash: a5030c3c1d17
 ## 1 · `cyclotomicGp_eq_cyclotomicChar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b5b68fd8fcf3 noted=b5b68fd8fcf3 -->

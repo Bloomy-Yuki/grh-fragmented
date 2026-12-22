@@ -54,12 +54,12 @@ content_hash: 8048b31720d7
 - [`hasGap_gridParam`](../Parameters.lean/40-hasGap_gridParam.md#frag-4b9ed18d) · `src/New/UpperBound/Objects/Parameters.lean`
 
 **Used by:**
-- [`targetDim_le_card_mul_besselDegree_mul_mass`](../../../Spanning/SecondMoment/SpanningTheorem.lean/04-targetDim_le_card_mul_besselDegree_mul_mass.md#frag-48a71e31) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`hasGap_paramW`](26-hasGap_paramW.md#frag-4ce873e7)
+- [`exists_isMainSummand_descentPair`](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`New.Data.exists_eq_zero_of_orthogonal_gridLevelForms`](../../../Determinant/AuxiliaryForms/DeepLevelVanishing.lean/20-New.Data.exists_eq_zero_of_orthogonal_gridLevelForms.md#frag-698bc3f9) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`exists_besselSystem`](../../../Spanning/Bessel/FillingData.lean/14-exists_besselSystem.md#frag-c65938ee) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`finrank_principalForms_spaceW`](../../../Spanning/SecondMoment/SpanningTheorem.lean/03-finrank_principalForms_spaceW.md#frag-cb8cba94) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`exists_isMainSummand_descentPair`](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`targetDim_le_card_mul_besselDegree_mul_mass`](../../../Spanning/SecondMoment/SpanningTheorem.lean/04-targetDim_le_card_mul_besselDegree_mul_mass.md#frag-48a71e31) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`hasGap_paramW`](26-hasGap_paramW.md#frag-4ce873e7)
 <!-- /frag:links -->
 
 <a id="frag-ea3fbdce"></a>

@@ -49,7 +49,7 @@ content_hash: aa5a1f847341
 ## 1 · `absIntegrallyClosedSubrings.IsSplitting.inf_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c92791c7229b noted=c92791c7229b -->

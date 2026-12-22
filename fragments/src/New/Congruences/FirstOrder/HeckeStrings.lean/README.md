@@ -27,7 +27,7 @@
 | 15 | [`orthogonal_mem_invtSubmodule_heckePolyOnForms`](15-orthogonal_mem_invtSubmodule_heckePolyOnForms.md) | lemma | 442–476 | — | — | ⬜ | *not described yet* |
 | 16 | [`le_of_isotypic_mem`](16-le_of_isotypic_mem.md) | lemma | 479–526 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SeriesBounds.lean](../../../../Lib/General/Algebra/SeriesBounds.lean/README.md) · [SphericalChainLemma.lean](../../../../Lib/LocalGL/SphericalChainLemma.lean/README.md) · [SelmerHypotheses.lean](../../GaloisRepresentations/SelmerHypotheses.lean/README.md)
+**Uses files:** [`src/Lib/General/Algebra/SeriesBounds.lean`](../../../../Lib/General/Algebra/SeriesBounds.lean/README.md) · [`src/Lib/LocalGL/SphericalChainLemma.lean`](../../../../Lib/LocalGL/SphericalChainLemma.lean/README.md) · [`src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`](../../GaloisRepresentations/SelmerHypotheses.lean/README.md)
 
-**Used by files:** [DenominatorBound.lean](../DenominatorBound.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/DenominatorBound.lean`](../DenominatorBound.lean/README.md)
 <!-- /frag:index -->

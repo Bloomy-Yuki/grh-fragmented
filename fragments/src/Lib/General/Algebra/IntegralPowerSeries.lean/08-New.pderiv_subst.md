@@ -40,10 +40,10 @@ content_hash: 53b98b8f9244
 
 **Used by:**
 - [`pderiv_subst_linearSeries`](../../../CM/Integrality/LogTheta.lean/22-mvPowerSeries_constantCoeff_eq-and-3-more.md#frag-3581a6c2) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`pderiv_copySubst`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/08-pderiv_copySubst.md#frag-47592f6d) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
-- [`exists_pderiv_mul_expSubst`](../../../../New/Derivatives/Sharpness/Couplings.lean/06-exists_pderiv_mul_expSubst.md#frag-96386322) · `src/New/Derivatives/Sharpness/Couplings.lean`
-- [`pderiv_mem_multiSeriesRing`](../../../../New/Derivatives/FormalGroup/Resolution.lean/14-pderiv_mem_multiSeriesRing.md#frag-ada8b40e) · `src/New/Derivatives/FormalGroup/Resolution.lean`
 - [`New.jet_subst_linearSeries`](09-New.jet_subst_linearSeries.md#frag-dce00c64)
+- [`pderiv_mem_multiSeriesRing`](../../../../New/Derivatives/FormalGroup/Resolution.lean/14-pderiv_mem_multiSeriesRing.md#frag-ada8b40e) · `src/New/Derivatives/FormalGroup/Resolution.lean`
+- [`exists_pderiv_mul_expSubst`](../../../../New/Derivatives/Sharpness/Couplings.lean/06-exists_pderiv_mul_expSubst.md#frag-96386322) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`pderiv_copySubst`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/08-pderiv_copySubst.md#frag-47592f6d) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
 <!-- /frag:links -->
 
 <a id="frag-f04b297a"></a>

@@ -46,7 +46,7 @@ content_hash: b4f9d4fd1cf4
 ## 1 · `C_algebraMap_trace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e0f50fc900de noted=e0f50fc900de -->

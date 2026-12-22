@@ -39,24 +39,24 @@ content_hash: 78b0f0c85c23
 - [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 
 **Used by:**
-- [`exists_short_basis_stdSpace`](41-exists_short_basis_stdSpace.md#frag-00194509)
-- [`span_isShort_eq_top`](../../../../New/UpperBound/Size/ShortColumns.lean/49-span_isShort_eq_top.md#frag-3db16392) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`New.Space.norm_gram_apply_le_cube`](../../../../New/UpperBound/Size/ClassCount.lean/03-New.Space.norm_gram_apply_le_cube.md#frag-72111783) · `src/New/UpperBound/Size/ClassCount.lean`
-- [`exists_short_basis`](40-exists_short_basis.md#frag-7bfdf037)
-- [`card_stdClasses_le_exp_mul_log`](../../../../New/UpperBound/Size/Estimates.lean/14-card_stdClasses_le_exp_mul_log.md#frag-8b33b50b) · `src/New/UpperBound/Size/Estimates.lean`
-- [`exists_datum_norm_modKernel_sub_polyMatrixCoeff_le`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/03-exists_datum_norm_modKernel_sub_polyMatrixCoeff_le.md#frag-8eb0c46e) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`exists_short_basis_matrix`](../DefiniteClassSums.lean/02-exists_short_basis_matrix.md#frag-a1908a7d) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
-- [`New.Space.card_stdClasses_le`](../../../../New/UpperBound/Size/ClassCount.lean/06-New.Space.card_stdClasses_le.md#frag-a6e999a0) · `src/New/UpperBound/Size/ClassCount.lean`
-- [`firstMinimum_mul_le_hom`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/04-firstMinimum_mul_le_hom.md#frag-c4ad546f) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`exists_short_basis`](40-exists_short_basis.md#frag-c8ac36dd)
+- [`exists_short_basis_stdSpace`](41-exists_short_basis_stdSpace.md#frag-1a34c2e7)
 - [`span_isShort_eq_top_gridLevelForms`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/27-span_isShort_eq_top_gridLevelForms.md#frag-c89268e1) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`sqrt_weylNormSq_smul_eval_stackedDetProdCoords_le`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/12-sqrt_weylNormSq_smul_eval_stackedDetProdCoords_le.md#frag-e09b7672) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`exists_datum_norm_modKernel_sub_polyMatrixCoeff_le`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/03-exists_datum_norm_modKernel_sub_polyMatrixCoeff_le.md#frag-8eb0c46e) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`firstMinimum_mul_le_hom`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/04-firstMinimum_mul_le_hom.md#frag-c4ad546f) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`New.Space.norm_gram_apply_le_cube`](../../../../New/UpperBound/Size/ClassCount.lean/03-New.Space.norm_gram_apply_le_cube.md#frag-72111783) · `src/New/UpperBound/Size/ClassCount.lean`
+- [`New.Space.card_stdClasses_le`](../../../../New/UpperBound/Size/ClassCount.lean/06-New.Space.card_stdClasses_le.md#frag-a6e999a0) · `src/New/UpperBound/Size/ClassCount.lean`
+- [`card_stdClasses_le_exp_mul_log`](../../../../New/UpperBound/Size/Estimates.lean/14-card_stdClasses_le_exp_mul_log.md#frag-8b33b50b) · `src/New/UpperBound/Size/Estimates.lean`
+- [`span_isShort_eq_top`](../../../../New/UpperBound/Size/ShortColumns.lean/49-span_isShort_eq_top.md#frag-3db16392) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-809eac6f"></a>
 ## 1 · `shortBasisConst` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3906a7b2ff3e noted=3906a7b2ff3e -->

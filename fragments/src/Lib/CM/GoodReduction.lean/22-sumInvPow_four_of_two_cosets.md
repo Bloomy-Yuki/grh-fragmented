@@ -38,8 +38,8 @@ content_hash: 982b58023014
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`g₂_eq_of_two_cosets`](24-g2_eq_of_two_cosets.md#frag-036ecc7a)
 - [`deriv_derivWeierstrassP_of_two_cosets`](23-deriv_derivWeierstrassP_of_two_cosets.md#frag-0539a31d)
+- [`g₂_eq_of_two_cosets`](24-g2_eq_of_two_cosets.md#frag-036ecc7a)
 <!-- /frag:links -->
 
 <a id="frag-63711621"></a>

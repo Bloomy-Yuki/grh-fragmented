@@ -40,9 +40,9 @@ content_hash: a610d9606f53
 - [`exists_equiv_simClassOf_out`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-2c50f64b)
 
 **Used by:**
-- [`labelChar_degree_bounds`](../TauFunctions.lean/34-labelChar_degree_bounds.md#frag-8afa4495) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`rankInner_greenTau_mul_mulMoebius`](../TauFunctions.lean/32-rankInner_greenTau_mul_mulMoebius.md#frag-d4c0724b) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`exists_le_rankInner_labelChar_mul_eq`](../TauFunctions.lean/33-exists_le_rankInner_labelChar_mul_eq.md#frag-ded9c841) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`labelChar_degree_bounds`](../TauFunctions.lean/34-labelChar_degree_bounds.md#frag-8afa4495) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 <!-- /frag:links -->
 
 <a id="frag-a6f081af"></a>

@@ -46,7 +46,7 @@ content_hash: 1fd3f7cd0a28
 ## 1 · `eventually_v_mul_pow_le_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b108844bcb9b noted=b108844bcb9b -->

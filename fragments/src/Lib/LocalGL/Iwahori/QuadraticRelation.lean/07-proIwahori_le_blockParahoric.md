@@ -40,18 +40,18 @@ content_hash: ed358f0b203d
 - [`mem_blockParahoric`, `mem_proIwahori_iff_blockParahoric`](02-mem_blockParahoric-and-1-more.md#frag-37eaed70)
 
 **Used by:**
-- [`New.Patching.chain_lemma`](../../SphericalChainLemma.lean/17-New.Patching.chain_lemma.md#frag-5604a985) · `src/Lib/LocalGL/SphericalChainLemma.lean`
-- [`New.Patching.compactMean_apply_inv_partialHecke_one_succ`](../../SphericalChainLemma.lean/06-New.Patching.compactMean_apply_inv_partialHecke_one_succ.md#frag-75f0d4b6) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 - [`sum_echelonRows_indicator_partialCosets_eq`](../HeckeDegrees.lean/23-sum_echelonRows_indicator_partialCosets_eq.md#frag-8e59f32d) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`mem_levelSpace_proIwahori`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/10-mem_levelSpace_proIwahori.md#frag-9ae63d76) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`parahoricEigenspace_mem_invtSubmodule`](../SphericalExponents.lean/18-parahoricEigenspace_mem_invtSubmodule.md#frag-b450de12) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
+- [`New.Patching.compactMean_apply_inv_partialHecke_one_succ`](../../SphericalChainLemma.lean/06-New.Patching.compactMean_apply_inv_partialHecke_one_succ.md#frag-75f0d4b6) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Patching.chain_lemma`](../../SphericalChainLemma.lean/17-New.Patching.chain_lemma.md#frag-5604a985) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`mem_levelSpace_proIwahori`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/10-mem_levelSpace_proIwahori.md#frag-9ae63d76) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 
 <a id="frag-5203584b"></a>
 ## 1 · `proIwahori_le_blockParahoric` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bca2345a9a85 noted=bca2345a9a85 -->

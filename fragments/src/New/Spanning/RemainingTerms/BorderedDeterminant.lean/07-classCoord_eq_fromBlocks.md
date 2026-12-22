@@ -42,29 +42,29 @@ content_hash: 04cb97659cd2
 - [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
-- [`classCoord_mul_framePair`](16-card_eq_finrank_colSpan-and-2-more.md#frag-0854cd2f)
-- [`hasLevelLifts_of_col_mem`](../LinkLattice.lean/24-hasLevelLifts_of_col_mem.md#frag-0d0e6704) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`gram_classCoordX₀`](09-gram_classCoordX0.md#frag-11a7715d)
-- [`exists_frameMatrix_classUnipotent_eq_mul`](../../Unfolding/ReducedPoints.lean/09-exists_frameMatrix_classUnipotent_eq_mul.md#frag-21507ec4) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`exists_integral_form_besselFrame`](../../Unfolding/ReducedPoints.lean/07-exists_integral_form_besselFrame.md#frag-325ce0e3) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`frameMiddle_translateByClassReps`](../FrameParts.lean/14-frameMiddle_translateByClassReps.md#frag-44a69b85) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`classCoord_mul_framePair`](16-card_eq_finrank_colSpan-and-2-more.md#frag-0854cd2f)
 - [`toRows_classCoord_mul`](../Cut.lean/04-toRows_classCoord_mul.md#frag-47ad6eb5) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`apply_besselFrame_zero_mem_Ô`](../../Unfolding/SquareExpansion.lean/12-apply_besselFrame_zero_mem_O.md#frag-7578de06) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 - [`exists_framePartX₀_mul_eq_sub_smul`](../FrameParts.lean/13-exists_framePartX0_mul_eq_sub_smul.md#frag-873b7cf8) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`sub_one_mulVec_mem_colSpan_isotropicFramePair`](../Gain.lean/23-sub_one_mulVec_mem_colSpan_isotropicFramePair.md#frag-917a5202) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`exists_mem_classUnipotent_eq_one_add_smul`](../../Unfolding/ReducedPoints.lean/05-exists_mem_classUnipotent_eq_one_add_smul.md#frag-92f3a725) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`IsOrthogonalLift.col_mem_colLattice_isotropicFramePair`](../LinkLattice.lean/08-IsOrthogonalLift.col_mem_colLattice_isotropicFramePair.md#frag-9e913eb8) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`exists_frameImage_mul_eq_of_sub_mem`](../FramesOverLattice.lean/12-exists_frameImage_mul_eq_of_sub_mem.md#frag-c309b2be) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`frameMiddle_translateByClassReps`](../FrameParts.lean/14-frameMiddle_translateByClassReps.md#frag-44a69b85) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`frameMiddle_translateByClassReps_mul_classCoordX₀`](../FrameParts.lean/15-frameMiddle_translateByClassReps_mul_classCoordX0.md#frag-db042096) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`elim_mem_preimageLattice_classCoord_iff`](../LinkVectors.lean/10-elim_mem_preimageLattice_classCoord_iff.md#frag-fbd277be) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
 - [`isIntegral_sharedVectors`](../FramesOverLattice.lean/10-isIntegral_sharedVectors.md#frag-fe652af0) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`exists_frameImage_mul_eq_of_sub_mem`](../FramesOverLattice.lean/12-exists_frameImage_mul_eq_of_sub_mem.md#frag-c309b2be) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`sub_one_mulVec_mem_colSpan_isotropicFramePair`](../Gain.lean/23-sub_one_mulVec_mem_colSpan_isotropicFramePair.md#frag-917a5202) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`IsOrthogonalLift.col_mem_colLattice_isotropicFramePair`](../LinkLattice.lean/08-IsOrthogonalLift.col_mem_colLattice_isotropicFramePair.md#frag-9e913eb8) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`hasLevelLifts_of_col_mem`](../LinkLattice.lean/24-hasLevelLifts_of_col_mem.md#frag-0d0e6704) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`elim_mem_preimageLattice_classCoord_iff`](../LinkVectors.lean/10-elim_mem_preimageLattice_classCoord_iff.md#frag-fbd277be) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
+- [`exists_mem_classUnipotent_eq_one_add_smul`](../../Unfolding/ReducedPoints.lean/05-exists_mem_classUnipotent_eq_one_add_smul.md#frag-92f3a725) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`exists_integral_form_besselFrame`](../../Unfolding/ReducedPoints.lean/07-exists_integral_form_besselFrame.md#frag-325ce0e3) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`exists_frameMatrix_classUnipotent_eq_mul`](../../Unfolding/ReducedPoints.lean/09-exists_frameMatrix_classUnipotent_eq_mul.md#frag-21507ec4) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`apply_besselFrame_zero_mem_Ô`](../../Unfolding/SquareExpansion.lean/12-apply_besselFrame_zero_mem_O.md#frag-7578de06) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 <!-- /frag:links -->
 
 <a id="frag-ff874342"></a>
 ## 1 · `classCoord_eq_fromBlocks` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=55a74663ec6f noted=55a74663ec6f -->

@@ -48,10 +48,10 @@ For the trivial twist the inner product also has a rational matrix, so that auto
 - [`integers`, `conj`](02-conj-and-2-more.md#frag-356d93b8)
 
 **Used by:**
-- [`conjCoord`](17-conjCoord-and-2-more.md#frag-2c191892)
 - [`targetLattice`](../../IntegralTargetForms.lean/03-targetLattice.md#frag-441a5056) · `src/New/Reduction/IntegralTargetForms.lean`
-- [`mem_integralVectors`](09-mem_integralVectors.md#frag-65d4f2bd)
 - [`integralVectors`](08-integralVectors.md#frag-b7d9485c)
+- [`mem_integralVectors`](09-mem_integralVectors.md#frag-65d4f2bd)
+- [`conjCoord`](17-conjCoord-and-2-more.md#frag-2c191892)
 - [`volume`](22-volume.md#frag-beb47443)
 <!-- /frag:links -->
 

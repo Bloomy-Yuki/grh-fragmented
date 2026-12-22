@@ -48,8 +48,8 @@ content_hash: 2293b592c595
 - [`partialCorrelation_eq_integral_floorMeasure`](25-partialCorrelation_eq_integral_floorMeasure.md#frag-124a8b81)
 
 **Used by:**
-- [`correlation_plancherel`](../QuadricPlancherel.lean/07-correlation_plancherel.md#frag-7aa16dbc) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [`fixesLeft_weightedSquare_and_eq_zero`](../OneFrame.lean/05-fixesLeft_weightedSquare_and_eq_zero.md#frag-c5639146) · `src/New/Spanning/Frames/OneFrame.lean`
+- [`correlation_plancherel`](../QuadricPlancherel.lean/07-correlation_plancherel.md#frag-7aa16dbc) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 <!-- /frag:links -->
 
 <a id="frag-4437cc4b"></a>

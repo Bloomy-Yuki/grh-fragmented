@@ -49,7 +49,7 @@ content_hash: 5dba2d2c1389
 ## 1 · `liftMod_mem_supportedOn` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=707d3b3f5bc3 noted=707d3b3f5bc3 -->

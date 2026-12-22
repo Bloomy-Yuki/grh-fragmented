@@ -43,9 +43,9 @@ content_hash: 12b58f566746
 
 **Used by:**
 - [`quotientRatio_add_eq_lRatioProd`](19-quotientRatio_add_eq_lRatioProd.md#frag-f7a943c5)
-- [`isRamifiedRatio_quotientRatio`](20-isRamifiedRatio_quotientRatio.md#frag-027812b1)
-- [`exists_triangleLift_triangleReversedLift_comm`](../ChainNorms.lean/11-exists_triangleLift_triangleReversedLift_comm.md#frag-16ac2058) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`exists_triangleLift_triangleTransposedLift_comm`](../ChainNorms.lean/08-exists_triangleLift_triangleTransposedLift_comm.md#frag-24db30af) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_triangleLift_triangleReversedLift_comm`](../ChainNorms.lean/11-exists_triangleLift_triangleReversedLift_comm.md#frag-16ac2058) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`isRamifiedRatio_quotientRatio`](20-isRamifiedRatio_quotientRatio.md#frag-027812b1)
 <!-- /frag:links -->
 
 <a id="frag-4e371e47"></a>

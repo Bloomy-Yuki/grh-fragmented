@@ -47,7 +47,7 @@ content_hash: 280fa0e2c72f
 ## 1 · `IsHomogeneousSolution.refl` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=de37fee668b9 noted=de37fee668b9 -->

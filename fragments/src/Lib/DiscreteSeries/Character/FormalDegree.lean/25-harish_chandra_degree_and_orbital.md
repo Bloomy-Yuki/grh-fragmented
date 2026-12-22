@@ -48,16 +48,16 @@ content_hash: 41a090a8ff86
 - [`neg_one_pow_mul_sum_integral_dsKernel`](24-neg_one_pow_mul_sum_integral_dsKernel.md#frag-8f179434)
 
 **Used by:**
-- [`targetDim_le_card_mul_besselDegree_mul_mass`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/04-targetDim_le_card_mul_besselDegree_mul_mass.md#frag-48a71e31) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
 - [`sum_prod_integral_dsKernel`](../../../Adelic/TraceFormula/TraceComparison.lean/19-sum_prod_integral_dsKernel.md#frag-668ac55c) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`exists_besselSystem`](../../../../New/Spanning/Bessel/FillingData.lean/14-exists_besselSystem.md#frag-c65938ee) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`targetDim_le_card_mul_besselDegree_mul_mass`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/04-targetDim_le_card_mul_besselDegree_mul_mass.md#frag-48a71e31) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-21832b82"></a>
 ## 1 · `harish_chandra_degree_and_orbital` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0449694f3c97 noted=0449694f3c97 -->

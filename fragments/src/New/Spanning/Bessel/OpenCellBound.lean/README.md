@@ -34,7 +34,7 @@
 | 22 | [`New.BesselSystem.exists_isKernelBound_gramSection`](22-New.BesselSystem.exists_isKernelBound_gramSection.md) | lemma | 634–719 | — | — | ⬜ | *not described yet* |
 | 23 | [`New.BesselSystem.exists_isOpenCellBound`](23-New.BesselSystem.exists_isOpenCellBound.md) | lemma | 722–764 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SobolevBound.lean](../SobolevBound.lean/README.md) · [Link.lean](../../Unfolding/Link.lean/README.md)
+**Uses files:** [`src/New/Spanning/Bessel/SobolevBound.lean`](../SobolevBound.lean/README.md) · [`src/New/Spanning/Unfolding/Link.lean`](../../Unfolding/Link.lean/README.md)
 
-**Used by files:** [OpenCellPairing.lean](../OpenCellPairing.lean/README.md)
+**Used by files:** [`src/New/Spanning/Bessel/OpenCellPairing.lean`](../OpenCellPairing.lean/README.md)
 <!-- /frag:index -->

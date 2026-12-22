@@ -42,16 +42,16 @@ content_hash: 100f088f63a3
 - [`Form.levelTrace`](06-Form.levelTrace.md#frag-f865d9cd)
 
 **Used by:**
+- [`Form.hasLevel_levelTrace`](08-Form.hasLevel_levelTrace.md#frag-d1dd3b00)
 - [`Form.integral_levelTrace_mul`](09-Form.integral_levelTrace_mul.md#frag-76ffbdf0)
 - [`integral_mul_poincareAt`](16-integral_mul_poincareAt.md#frag-8eb59624)
-- [`Form.hasLevel_levelTrace`](08-Form.hasLevel_levelTrace.md#frag-d1dd3b00)
 <!-- /frag:links -->
 
 <a id="frag-fae17c3c"></a>
 ## 1 · `Form.levelTrace_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=477b59db7bc4 noted=477b59db7bc4 -->

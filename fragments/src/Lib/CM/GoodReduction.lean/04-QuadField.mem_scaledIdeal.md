@@ -42,20 +42,20 @@ content_hash: e27593cb4d5b
 
 **Used by:**
 - [`CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta`](../ChowlaSelberg.lean/07-CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta.md#frag-00d794bd) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`cmPeriod_mem_cmCurve_lattice`](../../../New/Derivatives/Vacuum/TightFrames.lean/28-cmPeriod_mem_cmCurve_lattice-and-1-more.md#frag-0cd3b5e4) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul`](../FiniteLattices.lean/06-IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul.md#frag-35c309bb) · `src/Lib/CM/FiniteLattices.lean`
 - [`CMLattice.complex_multiplication_theta`](../ChowlaSelberg.lean/09-CMLattice.complex_multiplication_theta.md#frag-451127b7) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`QuadField.latticeEquiv`](14-QuadField.latticeEquiv.md#frag-69705fff)
-- [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-b57a6a64)
 - [`CMLattice.norm_prod_le_one`](../ChowlaSelberg.lean/11-CMLattice.norm_prod_le_one.md#frag-d52fff76) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`CMLattice.scaledIdeal_map_mul_galConjugate_le`](../ChowlaSelberg.lean/14-CMLattice.scaledIdeal_map_mul_galConjugate_le.md#frag-dec3432d) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul`](../FiniteLattices.lean/06-IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul.md#frag-35c309bb) · `src/Lib/CM/FiniteLattices.lean`
+- [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-b57a6a64)
+- [`QuadField.latticeEquiv`](14-QuadField.latticeEquiv.md#frag-69705fff)
+- [`cmPeriod_mem_cmCurve_lattice`](../../../New/Derivatives/Vacuum/TightFrames.lean/28-cmPeriod_mem_cmCurve_lattice-and-1-more.md#frag-0cd3b5e4) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 <!-- /frag:links -->
 
 <a id="frag-24514f21"></a>
 ## 1 · `QuadField.mem_scaledIdeal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0ba87e5f4c61 noted=0ba87e5f4c61 -->

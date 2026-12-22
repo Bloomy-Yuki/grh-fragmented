@@ -45,7 +45,7 @@ content_hash: 971876efe49e
 ## 1 · `instance {X Y : Scheme.{0}} (s : X ⟶ Y) [hs : Smooth s] : G…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ce8c1476c5c6 noted=ce8c1476c5c6 -->

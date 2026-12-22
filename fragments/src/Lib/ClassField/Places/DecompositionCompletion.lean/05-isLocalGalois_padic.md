@@ -43,23 +43,23 @@ content_hash: 00cb9466ccad
 - [`Selmer.residueCard_padic`](04-Selmer.residueCard_padic.md#frag-6c828208)
 
 **Used by:**
-- [`exists_inertia_smul_z_eq_teichmuller`](../../../../New/Congruences/Lifting/TameCharts.lean/12-exists_inertia_smul_z_eq_teichmuller.md#frag-0475fbf2) · `src/New/Congruences/Lifting/TameCharts.lean`
-- [`isFrob_iff`](../../../GaloisRep/Main/LocalConditions.lean/06-isFrob_iff.md#frag-0d8de351) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`Period.card_quotient_span_localFieldOf`](../../LocalDuality/CrystallineDuality.lean/31-Period.card_quotient_span_localFieldOf.md#frag-b1fe21a4) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`Period.isLocalGalois_of_isOpenEmbedding`](09-Period.isLocalGalois_of_isOpenEmbedding.md#frag-3d500c72)
 - [`exists_inducesPlace`](12-exists_inducesPlace.md#frag-47ee671c)
-- [`exists_normal_fixer_index_coprime`](../../../../New/Congruences/Lifting/TameCharts.lean/10-exists_normal_fixer_index_coprime.md#frag-8fc06dea) · `src/New/Congruences/Lifting/TameCharts.lean`
-- [`Period.card_quotient_span_localFieldOf`](../../LocalDuality/CrystallineDuality.lean/31-Period.card_quotient_span_localFieldOf.md#frag-b1fe21a4) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia_fixes`](../../../PadicHodge/Crystalline/Regularity.lean/28-New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia.md#frag-b5d33ca9) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
-- [`TameChart.linearFrob_eq_one`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/19-TameChart.linearFrob_eq_one.md#frag-d8c505fe) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
-- [`associated_pow_neg_of_irreducible`](../../../PadicHodge/Kisin/KummerChartExistence.lean/16-associated_pow_neg_of_irreducible.md#frag-f6e52bc6) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`exists_apply_eq_pow`](../TameInertia.lean/17-exists_apply_eq_pow.md#frag-fb3bd950) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`isFrob_iff`](../../../GaloisRep/Main/LocalConditions.lean/06-isFrob_iff.md#frag-0d8de351) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia_fixes`](../../../PadicHodge/Crystalline/Regularity.lean/28-New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia.md#frag-b5d33ca9) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`associated_pow_neg_of_irreducible`](../../../PadicHodge/Kisin/KummerChartExistence.lean/16-associated_pow_neg_of_irreducible.md#frag-f6e52bc6) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`TameChart.linearFrob_eq_one`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/19-TameChart.linearFrob_eq_one.md#frag-d8c505fe) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`exists_normal_fixer_index_coprime`](../../../../New/Congruences/Lifting/TameCharts.lean/10-exists_normal_fixer_index_coprime.md#frag-8fc06dea) · `src/New/Congruences/Lifting/TameCharts.lean`
+- [`exists_inertia_smul_z_eq_teichmuller`](../../../../New/Congruences/Lifting/TameCharts.lean/12-exists_inertia_smul_z_eq_teichmuller.md#frag-0475fbf2) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-612e3d0a"></a>
 ## 1 · `isLocalGalois_padic` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f65d13f1c1b3 noted=f65d13f1c1b3 -->

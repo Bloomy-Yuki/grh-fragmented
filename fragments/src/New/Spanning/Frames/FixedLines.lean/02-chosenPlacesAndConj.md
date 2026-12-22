@@ -40,21 +40,21 @@ content_hash: 8c90a5a12b4d
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`sum_sq_norm_integral_extendedBesselChar_conjugate_le`](../../Unfolding/Moments.lean/33-sum_sq_norm_integral_extendedBesselChar_conjugate_le.md#frag-00326c9f) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`mem_chosenPlacesAndConj`](03-mem_chosenPlacesAndConj.md#frag-1600ecd2)
+- [`b_pow_ten_le_q`](04-b_pow_ten_le_q.md#frag-b03381b7)
+- [`card_le_b_of_subset_chosenPlacesAndConj`](05-card_le_b_of_subset_chosenPlacesAndConj.md#frag-512917f7)
 - [`volume_integers_diff_intUnits_le`](06-volume_integers_diff_intUnits_le.md#frag-2ca380a9)
 - [`IsFillingData.massIntegral_mul_le_of_relIndex_eq`](15-IsFillingData.massIntegral_mul_le_of_relIndex_eq.md#frag-2e3323dc)
-- [`card_le_b_of_subset_chosenPlacesAndConj`](05-card_le_b_of_subset_chosenPlacesAndConj.md#frag-409e5166)
 - [`IsFillingData.exists_intermediateGroup_one_place`](16-IsFillingData.exists_intermediateGroup_one_place.md#frag-5b0a6fa3)
+- [`sum_sq_norm_integral_extendedBesselChar_conjugate_le`](../../Unfolding/Moments.lean/33-sum_sq_norm_integral_extendedBesselChar_conjugate_le.md#frag-00326c9f) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`sum_norm_reducedCharMean_sq_le`](../../Unfolding/Moments.lean/35-sum_norm_reducedCharMean_sq_le.md#frag-5b71d86c) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`b_pow_ten_le_q`](04-b_pow_ten_le_q.md#frag-b03381b7)
 <!-- /frag:links -->
 
 <a id="frag-40c46a51"></a>
 ## 1 · `chosenPlacesAndConj` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5317ea63d1e0 noted=5317ea63d1e0 -->

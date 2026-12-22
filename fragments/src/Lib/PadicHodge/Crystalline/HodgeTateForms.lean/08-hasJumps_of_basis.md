@@ -41,8 +41,8 @@ content_hash: 893060f4ee93
 - [`hodgeTateMaps.mem_span_same_weight`](06-hodgeTateMaps.mem_span_same_weight.md#frag-34bf31b7)
 
 **Used by:**
-- [`IsPotentiallyCrystalline.sum_jump_eq_jump_overZp`](../HodgeTateJumps.lean/30-IsPotentiallyCrystalline.sum_jump_eq_jump_overZp.md#frag-006bc566) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`hasJumps_of_rows`](../HodgeTateJumps.lean/11-hasJumps_of_rows.md#frag-2dada78f) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`IsPotentiallyCrystalline.sum_jump_eq_jump_overZp`](../HodgeTateJumps.lean/30-IsPotentiallyCrystalline.sum_jump_eq_jump_overZp.md#frag-006bc566) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 <!-- /frag:links -->
 
 <a id="frag-8e5b17bb"></a>

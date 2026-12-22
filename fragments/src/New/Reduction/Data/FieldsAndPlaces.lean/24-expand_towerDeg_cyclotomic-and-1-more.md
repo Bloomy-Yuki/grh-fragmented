@@ -51,15 +51,15 @@ The count comes from an identity between cyclotomic polynomials.
 - [`placeMulEquiv`](21-galOfPlace-and-5-more.md#frag-d177cec8)
 
 **Used by:**
-- [`norm_coeff_cyclotomic_le`](../../../Derivatives/Vacuum/ShortVectors.lean/31-norm_coeff_cyclotomic_le.md#frag-88e04d91) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`exists_abs_log_le_and_apply_deltaE_eq`](../../../Derivatives/Field/ChosenPlaces.lean/19-exists_abs_log_le_and_apply_deltaE_eq.md#frag-cccd2f9c) · `src/New/Derivatives/Field/ChosenPlaces.lean`
-- [`New.Parameters.norm_omega_vac_le`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/14-New.Parameters.norm_omega_vac_le.md#frag-0c8ae358) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`f_even`](../Sizes.lean/08-f_even-and-1-more.md#frag-0dfa22c8) · `src/New/Reduction/Data/Sizes.lean`
-- [`f_mem_Icc`](../Sizes.lean/07-f_mem_Icc.md#frag-37dfa7df) · `src/New/Reduction/Data/Sizes.lean`
-- [`f_eq_card_aPlaces_mul`](../../PrimeSums.lean/05-card_aPlaces-and-1-more.md#frag-52393f95) · `src/New/Reduction/PrimeSums.lean`
-- [`hasLogBound_f`](../Magnitudes.lean/26-hasLogBound_f-and-3-more.md#frag-54bd8836) · `src/New/Reduction/Data/Magnitudes.lean`
-- [`card_placeClass_eq_one_eq_towerDeg`](25-card_placeClass_eq_one_eq_towerDeg.md#frag-c1ba9014)
+- [`norm_coeff_cyclotomic_le`](../../../Derivatives/Vacuum/ShortVectors.lean/31-norm_coeff_cyclotomic_le.md#frag-88e04d91) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`sq_q₁_pow_card_infinitePlace_le`](../../../Derivatives/Vacuum/IntegralVacuum.lean/12-sq_q1_pow_card_infinitePlace_le.md#frag-cff49b86) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`card_placeClass_eq_one_eq_towerDeg`](25-card_placeClass_eq_one_eq_towerDeg.md#frag-c1ba9014)
+- [`hasLogBound_f`](../Magnitudes.lean/26-hasLogBound_f-and-3-more.md#frag-54bd8836) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`f_mem_Icc`](../Sizes.lean/07-f_mem_Icc.md#frag-37dfa7df) · `src/New/Reduction/Data/Sizes.lean`
+- [`f_even`](../Sizes.lean/08-f_even-and-1-more.md#frag-0dfa22c8) · `src/New/Reduction/Data/Sizes.lean`
+- [`f_eq_card_aPlaces_mul`](../../PrimeSums.lean/05-card_aPlaces-and-1-more.md#frag-52393f95) · `src/New/Reduction/PrimeSums.lean`
+- [`New.Parameters.norm_omega_vac_le`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/14-New.Parameters.norm_omega_vac_le.md#frag-0c8ae358) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-71e33e07"></a>

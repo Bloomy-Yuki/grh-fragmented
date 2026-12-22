@@ -46,16 +46,16 @@ content_hash: f1f9d7a2b55c
 - [`Isotypic.galRep`](../../../../Lib/GaloisRep/Main/AllRanks.lean/18-Isotypic.heckeEigenvalues-and-2-more.md#frag-abbecd78) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 
 **Used by:**
+- [`charpoly_coeff_mem_heckeAlgebra`](16-charpoly_coeff_mem_heckeAlgebra.md#frag-9b22c424)
 - [`tameTrace_smul_eq_diamond_sub_one`](24-tameTrace_smul_eq_diamond_sub_one.md#frag-24460afc)
 - [`tameTrace_smul_eq_aevalHecke`](26-tameTrace_smul_eq_aevalHecke.md#frag-2b70b8ad)
-- [`charpoly_coeff_mem_heckeAlgebra`](16-charpoly_coeff_mem_heckeAlgebra.md#frag-9b22c424)
 <!-- /frag:links -->
 
 <a id="frag-72a64057"></a>
 ## 1 · `IsGalRepTwist.coe_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1633a58bb410 noted=1633a58bb410 -->

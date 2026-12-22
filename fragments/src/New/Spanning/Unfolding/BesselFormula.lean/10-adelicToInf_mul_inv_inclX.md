@@ -48,15 +48,15 @@ content_hash: cc1e574eff9d
 - [`adelicToInf_inclX`](../PoincareSeries.lean/45-adelicToInf_inclX.md#frag-28da090a) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 
 **Used by:**
-- [`besselRealToPi_surjective`](14-besselRealToPi_surjective.md#frag-6773b2b8)
 - [`besselRealToPi`](11-besselRealToPi.md#frag-9a41567c)
+- [`besselRealToPi_surjective`](14-besselRealToPi_surjective.md#frag-6773b2b8)
 <!-- /frag:links -->
 
 <a id="frag-db98afa4"></a>
 ## 1 · `adelicToInf_mul_inv_inclX` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=36b415f78357 noted=36b415f78357 -->

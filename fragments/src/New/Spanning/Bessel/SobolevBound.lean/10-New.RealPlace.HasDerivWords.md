@@ -42,16 +42,16 @@ content_hash: 5335430b02ae
 
 **Used by:**
 - [`New.RealPlace.HasDerivWords.exists_hasDerivAt_gramSection_mul`](11-New.RealPlace.HasDerivWords.exists_hasDerivAt_gramSection_mu.md#frag-3cbdae2c)
-- [`New.RealPlace.lintegral_gramSection_integral_le`](19-New.RealPlace.lintegral_gramSection_integral_le.md#frag-63c1a26c)
 - [`New.RealPlace.lintegral_gramSection_le_of_hasDerivWords`](14-New.RealPlace.lintegral_gramSection_le_of_hasDerivWords.md#frag-d81a0e3e)
 - [`New.RealPlace.hasDerivWords_integral`](18-New.RealPlace.hasDerivWords_integral.md#frag-e47e469e)
+- [`New.RealPlace.lintegral_gramSection_integral_le`](19-New.RealPlace.lintegral_gramSection_integral_le.md#frag-63c1a26c)
 <!-- /frag:links -->
 
 <a id="frag-b8d9d5ca"></a>
 ## 1 · `New.RealPlace.HasDerivWords` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=56ed68044f22 noted=56ed68044f22 -->

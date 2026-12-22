@@ -52,7 +52,7 @@ content_hash: 5d4f830fed7c
 ## 1 · `Exchange.modTransposedLift_eq_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b46334195dda noted=b46334195dda -->

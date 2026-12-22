@@ -58,7 +58,7 @@
 | 46 | [`exists_sum_mul_det_of_mem_fittingIdeal_evalRowAtChar`](46-exists_sum_mul_det_of_mem_fittingIdeal_evalRowAtChar.md) | lemma | 956–984 | — | — | ⬜ | *not described yet* |
 | 47 | [`nonempty_characterRows`](47-nonempty_characterRows.md) | lemma | 987–1091 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FittingBlock.lean](../FittingBlock.lean/README.md)
+**Uses files:** [`src/New/Congruences/FirstOrder/FittingBlock.lean`](../FittingBlock.lean/README.md)
 
-**Used by files:** [RibetLemma.lean](../RibetLemma.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/RibetLemma.lean`](../RibetLemma.lean/README.md)
 <!-- /frag:index -->

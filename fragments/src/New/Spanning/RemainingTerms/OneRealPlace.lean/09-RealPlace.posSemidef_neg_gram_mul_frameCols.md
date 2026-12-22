@@ -50,7 +50,7 @@ content_hash: fff29591bf2f
 ## 1 · `RealPlace.posSemidef_neg_gram_mul_frameCols` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0b2679f0ba01 noted=0b2679f0ba01 -->

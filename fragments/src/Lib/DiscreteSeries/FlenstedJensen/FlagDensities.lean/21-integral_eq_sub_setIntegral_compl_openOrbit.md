@@ -50,7 +50,7 @@ content_hash: bc54f4a61fa3
 ## 1 · `integral_eq_sub_setIntegral_compl_openOrbit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b5e84fe149d1 noted=b5e84fe149d1 -->

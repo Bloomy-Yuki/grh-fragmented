@@ -52,15 +52,15 @@ content_hash: fac26dddda6f
 
 **Used by:**
 - [`exists_tsum_enorm_classTerm_le`](11-exists_tsum_enorm_classTerm_le.md#frag-63d7f523)
-- [`exists_equiv_agreeingTranslates`](22-exists_equiv_agreeingTranslates.md#frag-7f7a88d5)
 - [`integral_tsum_classTerm_eq_zero`](15-integral_tsum_classTerm_eq_zero.md#frag-c06956d4)
+- [`exists_equiv_agreeingTranslates`](22-exists_equiv_agreeingTranslates.md#frag-7f7a88d5)
 <!-- /frag:links -->
 
 <a id="frag-74c5f141"></a>
 ## 1 · `classTerm_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=16365c3b27e3 noted=16365c3b27e3 -->

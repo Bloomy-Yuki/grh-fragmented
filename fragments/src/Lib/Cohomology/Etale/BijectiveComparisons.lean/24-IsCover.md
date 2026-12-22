@@ -40,18 +40,18 @@ content_hash: fc6f615b3e29
 - [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`ContinuousUpTo.of_cech`](../FilteredLimits.lean/04-ContinuousUpTo.of_cech.md#frag-28cb0b13) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
-- [`isCover_of_points`](../../../PadicComparison/Descent/AlmostDescent.lean/27-isCover_of_points.md#frag-2f812614) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`isCover_reprMap_of_forall_subsingleton`](../../../PadicComparison/Descent/AlmostDescent.lean/26-isCover_reprMap_of_forall_subsingleton.md#frag-3e23e50a) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`bijectiveUpTo_of_cech_pred`](40-bijectiveUpTo_of_cech_pred.md#frag-c4aec608)
 - [`IsPointwiseSurjective.isCover`](25-IsPointwiseSurjective.isCover.md#frag-ce44b93e)
+- [`bijectiveUpTo_of_cech_pred`](40-bijectiveUpTo_of_cech_pred.md#frag-c4aec608)
+- [`ContinuousUpTo.of_cech`](../FilteredLimits.lean/04-ContinuousUpTo.of_cech.md#frag-28cb0b13) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`isCover_reprMap_of_forall_subsingleton`](../../../PadicComparison/Descent/AlmostDescent.lean/26-isCover_reprMap_of_forall_subsingleton.md#frag-3e23e50a) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`isCover_of_points`](../../../PadicComparison/Descent/AlmostDescent.lean/27-isCover_of_points.md#frag-2f812614) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 <!-- /frag:links -->
 
 <a id="frag-8453b005"></a>
 ## 1 · `IsCover` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ce129f33d5f0 noted=ce129f33d5f0 -->

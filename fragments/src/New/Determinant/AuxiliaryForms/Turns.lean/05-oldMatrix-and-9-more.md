@@ -67,20 +67,20 @@ content_hash: 852e38ef7c62
 **Used by:**
 - [`oldMatrix_oldTuple`, `newMatrix_newTuple`](07-oldMatrix_oldTuple-and-1-more.md#frag-5d2fed2d)
 - [`sum_eq_of_squareLaw`](21-sum_eq_of_squareLaw.md#frag-82346da3)
-- [`oldColumn_oldTuple`, `newRow_newTuple`, `oldTuple_low`, `oldTuple_apply_of_mem`, `newTuple_apply_of_mem` …](06-oldColumn_oldTuple-and-9-more.md#frag-14ba63d1)
-- [`exists_isPathDatum`](20-exists_isPathDatum.md#frag-1c194b70)
-- [`exists_turned_eq`](17-exists_turned_eq.md#frag-40b60d23)
-- [`turned_tupleAction`](16-turned_tupleAction.md#frag-48d9e66b)
+- [`oldColumn_oldTuple`, `newRow_newTuple`, `oldTuple_apply_of_mem`, `oldTuple_low`, `newTuple_apply_of_mem` …](06-oldColumn_oldTuple-and-9-more.md#frag-14ba63d1)
 - [`newMatrix_tupleAction`](14-newMatrix_tupleAction.md#frag-6b68685d)
+- [`turned_tupleAction`](16-turned_tupleAction.md#frag-48d9e66b)
+- [`exists_turned_eq`](17-exists_turned_eq.md#frag-40b60d23)
 - [`hasLeftInv_of_turned_ne_zero`](18-hasLeftInv_of_turned_ne_zero.md#frag-d51cdf6a)
+- [`exists_isPathDatum`](20-exists_isPathDatum.md#frag-1c194b70)
 - [`newRow_tupleAction`](13-newRow_tupleAction.md#frag-90d1902d)
+- [`sum_tuplesOn_oldEdges`](08-sum_tuplesOn_oldEdges.md#frag-3d4b9986)
 - [`columnFourier_congr`](10-columnFourier_congr.md#frag-1102eb97)
 - [`columnFourier_tupleAction`](11-columnFourier_tupleAction.md#frag-31fa540a)
-- [`sum_tuplesOn_oldEdges`](08-sum_tuplesOn_oldEdges.md#frag-3d4b9986)
 - [`hasLeftInv_of_columnFourier_ne_zero`](12-hasLeftInv_of_columnFourier_ne_zero.md#frag-46d59554)
 - [`sum_tuplesOn_newEdges`](09-sum_tuplesOn_newEdges.md#frag-1dac81a2)
 - [`areMatched_columnFourier`](15-areMatched_columnFourier.md#frag-b19774b0)
-- [`isSumOfRootsOfUnity_turned`](19-isSumOfRootsOfUnity_turned.md#frag-0a0646f5)
+- [`isSumOfRootsOfUnity_turned`](19-isSumOfRootsOfUnity_turned.md#frag-1b2d2dae)
 <!-- /frag:links -->
 
 <a id="frag-b91dbe54"></a>

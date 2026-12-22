@@ -40,17 +40,17 @@ content_hash: 4c1db0ce0947
 - [`H`, `H.map`](03-H-and-9-more.md#frag-9f2eca1b)
 
 **Used by:**
-- [`H.sum_map_eq_zero_of_relationLocus`](../DenseSubfunctors.lean/15-H.sum_map_eq_zero_of_relationLocus.md#frag-2f3f6f3f) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
-- [`New.Variety.injective_H_map_of_comp_eq_nsmul`](../../PointClass/ProjectiveSpace.lean/24-New.Variety.injective_H_map_of_comp_eq_nsmul.md#frag-93e22e31) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
-- [`HodgeH.map_zero`](../../Hodge/GrothendieckSymbol.lean/40-HodgeH.map_comp-and-1-more.md#frag-c6d28db6) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`H.mapHom_apply`](../DenseSubfunctors.lean/14-relationLocus_sum_eq_zero-and-1-more.md#frag-c9e3e6d5) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`H.sum_map_eq_zero_of_relationLocus`](../DenseSubfunctors.lean/15-H.sum_map_eq_zero_of_relationLocus.md#frag-2f3f6f3f) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`HodgeH.map_zero`](../../Hodge/GrothendieckSymbol.lean/40-HodgeH.map_comp-and-1-more.md#frag-c6d28db6) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`New.Variety.injective_H_map_of_comp_eq_nsmul`](../../PointClass/ProjectiveSpace.lean/24-New.Variety.injective_H_map_of_comp_eq_nsmul.md#frag-93e22e31) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 <!-- /frag:links -->
 
 <a id="frag-b503f562"></a>
 ## 1 · `mapHom` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=70792f7314b3 noted=70792f7314b3 -->

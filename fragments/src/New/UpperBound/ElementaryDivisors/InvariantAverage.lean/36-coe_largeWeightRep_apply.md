@@ -40,15 +40,15 @@ content_hash: 04d9a9b01e11
 - [`largeWeightSubmodule`, `schurMap`](20-leviGeneric-and-8-more.md#frag-1dc99cd8)
 
 **Used by:**
-- [`averagePart_monomial_eq_zero_of_lt`](47-averagePart_monomial_eq_zero_of_lt.md#frag-e54f9911)
 - [`averagePart_conjSubst`](42-averagePart_conjSubst.md#frag-e6cfa7a5)
+- [`averagePart_monomial_eq_zero_of_lt`](47-averagePart_monomial_eq_zero_of_lt.md#frag-e54f9911)
 <!-- /frag:links -->
 
 <a id="frag-eff1b705"></a>
 ## 1 · `coe_largeWeightRep_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=339541ac6143 noted=339541ac6143 -->

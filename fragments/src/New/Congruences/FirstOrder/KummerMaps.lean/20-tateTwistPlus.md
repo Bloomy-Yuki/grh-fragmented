@@ -44,10 +44,10 @@ content_hash: 27337328e1a0
 - [`isOpen_ker_cyclotomicPlusMod`](19-cyclotomicPlusMod_apply-and-2-more.md#frag-21558a5c)
 
 **Used by:**
-- [`comp_ofGalPlus_mem_Z1`](33-comp_ofGalPlus_mem_Z1.md#frag-16db78cb)
-- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d)
 - [`tateTwistPlus_ρ`, `tateTwistPlus_ρ_eq_one`](21-tateTwistPlus_-and-2-more.md#frag-1a716eaf)
 - [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9)
+- [`comp_ofGalPlus_mem_Z1`](33-comp_ofGalPlus_mem_Z1.md#frag-16db78cb)
+- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d)
 - [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 27337328e1a0
 ## 1 · `tateTwistPlus` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6fff0ddd4c0e noted=6fff0ddd4c0e -->

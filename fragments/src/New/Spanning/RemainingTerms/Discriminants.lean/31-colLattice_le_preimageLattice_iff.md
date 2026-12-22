@@ -46,17 +46,17 @@ content_hash: 66b14217e1c2
 - [`colLattice_le`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/37-colLattice_le.md#frag-a9b72644) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`exists_conjTranspose_mul_eq_of_row_mem`](../FrameParts.lean/20-exists_conjTranspose_mul_eq_of_row_mem.md#frag-13711e25) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`saturatedLattice_le`](37-saturatedLattice_le-and-2-more.md#frag-82af6b32)
-- [`submoduleIndex_gram_eq_discriminant_sq`](../FrameParts.lean/19-submoduleIndex_gram_eq_discriminant_sq.md#frag-b4587fdc) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`IsLatticeOfRank.exists_eq_colLattice_sublatticeBasis_mul`](39-IsLatticeOfRank.exists_eq_colLattice_sublatticeBasis_mul.md#frag-c91fd78b)
+- [`submoduleIndex_gram_eq_discriminant_sq`](../FrameParts.lean/19-submoduleIndex_gram_eq_discriminant_sq.md#frag-b4587fdc) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`exists_conjTranspose_mul_eq_of_row_mem`](../FrameParts.lean/20-exists_conjTranspose_mul_eq_of_row_mem.md#frag-13711e25) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 <!-- /frag:links -->
 
 <a id="frag-aa5492a0"></a>
 ## 1 · `colLattice_le_preimageLattice_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6b51e84ecbd8 noted=6b51e84ecbd8 -->

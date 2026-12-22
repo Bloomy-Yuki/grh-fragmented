@@ -48,9 +48,9 @@ content_hash: 66e70146db7b
 
 **Used by:**
 - [`picClass_pull_absFrobenius`](06-picClass_pull_absFrobenius.md#frag-33aa8755)
-- [`isLinear_and_pairing_eq_of_reduction`](../../../Shimura/Deformation/TangentBound.lean/08-isLinear_and_pairing_eq_of_reduction.md#frag-9a0c2a08) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`frobeniusTwist`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/22-frobeniusTwist.md#frag-d0cca927) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`IsTwistedReduction.exists_comp_eq_smul`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/29-IsTwistedReduction.exists_comp_eq_smul.md#frag-e1db40fb) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`isLinear_and_pairing_eq_of_reduction`](../../../Shimura/Deformation/TangentBound.lean/08-isLinear_and_pairing_eq_of_reduction.md#frag-9a0c2a08) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`IsTwistedReduction.surjective`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/26-IsTwistedReduction.surjective.md#frag-8120f0bd) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 <!-- /frag:links -->
 

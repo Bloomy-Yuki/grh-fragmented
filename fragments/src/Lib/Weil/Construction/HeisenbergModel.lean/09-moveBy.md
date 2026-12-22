@@ -41,15 +41,15 @@ content_hash: 2f6c0b72c2ee
 - [`MultiplierAction`](05-MultiplierAction.md#frag-a2300dd7)
 
 **Used by:**
-- [`weilRep_eq_integral`](../WeilOperators.lean/14-weilRep_heisenbergOp-and-2-more.md#frag-d9d909b4) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`moveBy_one`](10-moveBy_one-and-1-more.md#frag-de511718)
+- [`weilRep_eq_integral`](../WeilOperators.lean/14-weilRep_heisenbergOp-and-2-more.md#frag-d9d909b4) · `src/Lib/Weil/Construction/WeilOperators.lean`
 <!-- /frag:links -->
 
 <a id="frag-0216a8d2"></a>
 ## 1 · `moveBy` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8768935911a0 noted=8768935911a0 -->

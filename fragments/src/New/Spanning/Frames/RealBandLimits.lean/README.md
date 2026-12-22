@@ -37,7 +37,7 @@
 | 25 | [`IsCutBessel.integrable_and_integral_wave_mul_floorForm_succ`](25-IsCutBessel.integrable_and_integral_wave_mul_floorForm_succ.md) | lemma | 713–727 | — | — | ⬜ | *not described yet* |
 | 26 | [`exists_hasLocalBounds_of_isCutBessel`](26-exists_hasLocalBounds_of_isCutBessel.md) | lemma | 730–801 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../../../../Lib/Cohomology/Etale/Basic.lean/README.md) · [RealShells.lean](../RealShells.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Etale/Basic.lean`](../../../../Lib/Cohomology/Etale/Basic.lean/README.md) · [`src/New/Spanning/Frames/RealShells.lean`](../RealShells.lean/README.md)
 
-**Used by files:** [FillingData.lean](../../Bessel/FillingData.lean/README.md)
+**Used by files:** [`src/New/Spanning/Bessel/FillingData.lean`](../../Bessel/FillingData.lean/README.md)
 <!-- /frag:index -->

@@ -42,13 +42,13 @@ content_hash: 5c9c997c4311
 - [`fockPairing_star_self_pos`](../Basic.lean/31-fockPairing_star_self_pos.md#frag-48b3810f) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`exists_lowerChain_integral_and_weylNormSq_le`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/26-exists_lowerChain_integral_and_weylNormSq_le.md#frag-0f4792eb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`normSqAt_comparisonOp_le`](../../../../New/OneLift/LiftVolumeHeight.lean/19-normSqAt_comparisonOp_le.md#frag-38a272d8) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`hookNumber_ne_zero`](03-hookNumber_ne_zero-and-1-more.md#frag-6ed06f6d)
-- [`isComparisonOperator_comparisonOp`](../../../../New/OneLift/LiftVolumeHeight.lean/20-isComparisonOperator_comparisonOp.md#frag-892183dd) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`exists_isHomogeneousOverEntries_smul_stackedDetProdCoords`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/32-exists_isHomogeneousOverEntries_smul_stackedDetProdCoords.md#frag-8c78fb21) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`exists_smul_weylKernel_mul_eq_toPoly`](../../Branching/NormBound.lean/16-exists_smul_weylKernel_mul_eq_toPoly.md#frag-cd0fdf29) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`hookNumber_ne_zero`](03-hookNumber_ne_zero-and-1-more.md#frag-6ed06f6d)
+- [`exists_lowerChain_integral_and_weylNormSq_le`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/26-exists_lowerChain_integral_and_weylNormSq_le.md#frag-0f4792eb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`exists_isHomogeneousOverEntries_smul_stackedDetProdCoords`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/32-exists_isHomogeneousOverEntries_smul_stackedDetProdCoords.md#frag-8c78fb21) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`card_prod_mul_card_tightFrameIndex_mul_sq_le`](../../../../New/OneLift/LiftVolumeHeight.lean/18-card_prod_mul_card_tightFrameIndex_mul_sq_le.md#frag-f22f8516) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`normSqAt_comparisonOp_le`](../../../../New/OneLift/LiftVolumeHeight.lean/19-normSqAt_comparisonOp_le.md#frag-38a272d8) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`isComparisonOperator_comparisonOp`](../../../../New/OneLift/LiftVolumeHeight.lean/20-isComparisonOperator_comparisonOp.md#frag-892183dd) · `src/New/OneLift/LiftVolumeHeight.lean`
 <!-- /frag:links -->
 
 <a id="frag-70c316bd"></a>

@@ -70,7 +70,7 @@ content_hash: c116ebda7368
 ## 1 · `stdClassSum_gramForm_eq_zero_of_rank_one` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=686fb4cf2961 noted=686fb4cf2961 -->

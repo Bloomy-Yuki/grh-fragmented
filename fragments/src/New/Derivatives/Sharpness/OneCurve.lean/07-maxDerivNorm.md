@@ -41,12 +41,12 @@ content_hash: 93c94cd741a2
 - [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 
 **Used by:**
-- [`pow_le_maxDerivNorm_of_eq_primeNorm_pow`](19-pow_le_maxDerivNorm_of_eq_primeNorm_pow.md#frag-2823c7bc)
 - [`exists_norm_deriv_eq_maxDerivNorm`](09-exists_norm_deriv_eq_maxDerivNorm.md#frag-2b664961)
-- [`maxDerivNorm_add_le`](16-maxDerivNorm_add_le.md#frag-2bbfc220)
-- [`maxDerivNorm_le_one`, `maxDerivNorm_zero`](13-maxDerivNorm_le_one-and-1-more.md#frag-6440ffb6)
 - [`norm_deriv_le_maxDerivNorm`](10-norm_deriv_le_maxDerivNorm.md#frag-91a0dfc7)
 - [`maxDerivNorm_nonneg`](11-maxDerivNorm_nonneg.md#frag-b4456829)
+- [`maxDerivNorm_le_one`, `maxDerivNorm_zero`](13-maxDerivNorm_le_one-and-1-more.md#frag-6440ffb6)
+- [`maxDerivNorm_add_le`](16-maxDerivNorm_add_le.md#frag-819b92e7)
+- [`pow_le_maxDerivNorm_of_eq_primeNorm_pow`](19-pow_le_maxDerivNorm_of_eq_primeNorm_pow.md#frag-2823c7bc)
 - [`katz_divisibility_limit`](20-katz_divisibility_limit.md#frag-c8efdc5d)
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: 93c94cd741a2
 ## 1 · `maxDerivNorm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eabf8405b222 noted=eabf8405b222 -->

@@ -50,9 +50,9 @@ content_hash: 391b51f59367
 - [`inf_trivialOn_le_levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/21-inf_trivialOn_le_levelOf-and-1-more.md#frag-b1dfc331) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 
 **Used by:**
+- [`trace_mul_tupleIdem_eq`](../EqualMultiplicities.lean/07-trace_mul_tupleIdem_eq.md#frag-d7f7af86) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`exists_heckeAlgebra_eq_asAlgebraHom`](16-exists_heckeAlgebra_eq_asAlgebraHom.md#frag-98238cf1)
 - [`principalHeckeSplit_mem_heckeAlgebra`](18-principalHeckeSplit_mem_heckeAlgebra.md#frag-a59e5845)
-- [`trace_mul_tupleIdem_eq`](../EqualMultiplicities.lean/07-trace_mul_tupleIdem_eq.md#frag-d7f7af86) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`exists_heckeAlgebra_inner_eq_inner_translate`](../EqualMultiplicities.lean/03-exists_heckeAlgebra_inner_eq_inner_translate.md#frag-702ca601) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 <!-- /frag:links -->
 

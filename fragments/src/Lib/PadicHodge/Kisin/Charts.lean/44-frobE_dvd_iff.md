@@ -48,18 +48,18 @@ content_hash: 59f81abd52c7
 - [`associated_E_xi`](21-associated_E_xi-and-6-more.md#frag-084cc24c)
 
 **Used by:**
+- [`exists_frobE_dvd_sub_of_dvd`](46-exists_frobE_dvd_sub_of_dvd.md#frag-57123598)
+- [`mem_of_fixed_thetaPhiInvS`](48-mem_of_fixed_thetaPhiInvS.md#frag-6c5e2dbe)
 - [`eventually_exists_coeff_eq_of_fixed`](49-eventually_exists_coeff_eq_of_fixed.md#frag-06aa09cb)
 - [`tau_dvd_of_forall_crysForms`](../FrameTheorem.lean/23-tau_dvd_of_forall_crysForms.md#frag-3414b93d) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`exists_frobE_dvd_sub_of_dvd`](46-exists_frobE_dvd_sub_of_dvd.md#frag-57123598)
 - [`not_frobE_dvd_p`, `frobE_dvd_phi_pow_tau`](../KummerChartDeRham.lean/08-not_frobE_dvd_p-and-1-more.md#frag-59f8505c) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
-- [`mem_of_fixed_thetaPhiInvS`](48-mem_of_fixed_thetaPhiInvS.md#frag-6c5e2dbe)
-- [`not_dvd_det_of_frobenius`](../PeriodMatrixFrame.lean/07-not_dvd_det_of_frobenius.md#frag-7203507b) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
-- [`not_frobE_dvd_zTau`](../KummerChartDeRham.lean/10-smul_phi_pow_comm-and-3-more.md#frag-a60e9c3f) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`not_frobE_dvd_frobE_of_ne`](../KummerChartDeRham.lean/09-not_frobE_dvd_frobE_of_ne.md#frag-d8816c02) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
-- [`exists_isDepthStep`](../../../../New/Congruences/Lifting/ExponentLattices.lean/08-exists_isDepthStep.md#frag-d9c8b1ee) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`not_frobE_dvd_zTau`](../KummerChartDeRham.lean/10-smul_phi_pow_comm-and-3-more.md#frag-a60e9c3f) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`phiInvToBdR_mem_hodgeFil_one_iff`](../KummerChartDeRham.lean/15-smul_phiInvToBdR-and-2-more.md#frag-ed7d7e2b) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
-- [`galMonoid_smul_frobE_dvd_frobE`](../../../../New/Congruences/Lifting/ExponentLattices.lean/20-galMonoid_smul_mem_kisinAinf-and-1-more.md#frag-ee725f1c) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`not_dvd_det_of_frobenius`](../PeriodMatrixFrame.lean/07-not_dvd_det_of_frobenius.md#frag-7203507b) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
+- [`exists_isDepthStep`](../../../../New/Congruences/Lifting/ExponentLattices.lean/08-exists_isDepthStep.md#frag-d9c8b1ee) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`exists_frobE_dvd_smul_sum_sub_sum`](../../../../New/Congruences/Lifting/ExponentLattices.lean/12-exists_frobE_dvd_smul_sum_sub_sum.md#frag-f5417e84) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`galMonoid_smul_frobE_dvd_frobE`](../../../../New/Congruences/Lifting/ExponentLattices.lean/20-galMonoid_smul_mem_kisinAinf-and-1-more.md#frag-ee725f1c) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-5b205c5f"></a>

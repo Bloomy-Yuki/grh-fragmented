@@ -56,7 +56,7 @@ content_hash: 9bf1a4c0ee18
 ## 1 · `exists_finMultiplier_eq_neg_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=76189d9146a7 noted=76189d9146a7 -->

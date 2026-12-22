@@ -46,7 +46,7 @@ content_hash: b662d7d291ae
 ## 1 · `instance : DiscreteTopology (principalAdeleUnits E)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2a6d8a86a87a noted=2a6d8a86a87a -->

@@ -39,15 +39,17 @@ content_hash: e4cdd0dce111
 - [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`BlockIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/12-BlockIndex-and-1-more.md#frag-04eb69f1) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`kernelPair`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-c07c7890) · `src/Lib/Weil/Seesaw.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/Determinant/Chain/Moduli.lean`](../Moduli.lean/README.md)
+- [`src/New/Determinant/Chain/TriangleLifts.lean`](../TriangleLifts.lean/README.md)
+- [`src/New/Determinant/Chain/TriangleNorms.lean`](../TriangleNorms.lean/README.md)
+- [`src/New/Determinant/Exchange/OneSquare.lean`](../../Exchange/OneSquare.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-9e861a3b"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0c91cbbbf5ff noted=0c91cbbbf5ff -->
@@ -61,10 +63,7 @@ import New.Determinant.Exchange.OneSquare
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-29fabba1"></a>

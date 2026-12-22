@@ -44,22 +44,22 @@ content_hash: ac80dc99f492
 - [`colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-643fe847) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
+- [`latticeDisc`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-6edcf477) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`HasLevelLifts.discriminant_sq_le`](../Cut.lean/12-HasLevelLifts.discriminant_sq_le.md#frag-0a6f8d2a) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`discriminant_saturatedLattice`](../Discriminants.lean/37-saturatedLattice_le-and-2-more.md#frag-ae930faf) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`one_le_sublatticeDiscriminant`](../Discriminants.lean/38-one_le_sublatticeDiscriminant.md#frag-77f8a897) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`IsLatticeOfRank.exists_eq_colLattice_sublatticeBasis_mul`](../Discriminants.lean/39-IsLatticeOfRank.exists_eq_colLattice_sublatticeBasis_mul.md#frag-b0baaee8) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`exists_saturatedLattice_encard_rowVanishesModPiN_le`](../LatticesOfCorank.lean/17-exists_saturatedLattice_encard_rowVanishesModPiN_le.md#frag-a741dcc8) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
+- [`one_le_sublatticeDiscriminant_unimodular`](../LatticesOfCorank.lean/19-one_le_sublatticeDiscriminant_unimodular.md#frag-3ea41b2a) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
+- [`subspaceDiscWeight`](../LatticesOfCorank.lean/20-subspaceDiscWeight.md#frag-78dc7c45) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 - [`exists_sum_discWeightIfRowVanishes_le`](../LatticesOfCorank.lean/22-exists_sum_discWeightIfRowVanishes_le.md#frag-27002228) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 - [`sum_tsum_discWeightIfRowVanishes_le`](../LatticesOfCorank.lean/24-sum_tsum_discWeightIfRowVanishes_le.md#frag-2eb2be56) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
-- [`exists_inv_sublatticeDiscriminant_pow_le_prod`](24-exists_inv_sublatticeDiscriminant_pow_le_prod.md#frag-3ba479ae)
-- [`exists_saturatedLattice_encard_rowVanishesModPiN_le`](../LatticesOfCorank.lean/17-exists_saturatedLattice_encard_rowVanishesModPiN_le.md#frag-3d7b9ab8) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
-- [`one_le_sublatticeDiscriminant_unimodular`](../LatticesOfCorank.lean/19-one_le_sublatticeDiscriminant_unimodular.md#frag-3ea41b2a) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 - [`sublatticeDiscriminant_sq_mul_genIndex_sq`](11-sublatticeDiscriminant_sq_mul_genIndex_sq.md#frag-5ce84936)
 - [`sublatticeDiscriminant_pos`](12-sublatticeDiscriminant_pos.md#frag-60d9ea7b)
-- [`latticeDisc`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-6edcf477) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
-- [`one_le_sublatticeDiscriminant`](../Discriminants.lean/38-one_le_sublatticeDiscriminant.md#frag-77f8a897) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`subspaceDiscWeight`](../LatticesOfCorank.lean/20-subspaceDiscWeight.md#frag-78dc7c45) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
-- [`tsum_sublatticeDiscriminant_inv_le`](25-tsum_sublatticeDiscriminant_inv_le.md#frag-8021a2b4)
-- [`siegel_lemma`](23-siegel_lemma.md#frag-aad125e5)
-- [`discriminant_saturatedLattice`](../Discriminants.lean/37-saturatedLattice_le-and-2-more.md#frag-ae930faf) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`IsLatticeOfRank.exists_eq_colLattice_sublatticeBasis_mul`](../Discriminants.lean/39-IsLatticeOfRank.exists_eq_colLattice_sublatticeBasis_mul.md#frag-b0baaee8) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 - [`sublatticeDiscriminant_mul_index_sq_le`](13-sublatticeDiscriminant_mul_index_sq_le.md#frag-f467df30)
+- [`siegel_lemma`](23-siegel_lemma.md#frag-aad125e5)
+- [`exists_inv_sublatticeDiscriminant_pow_le_prod`](24-exists_inv_sublatticeDiscriminant_pow_le_prod.md#frag-9c3cf568)
+- [`tsum_sublatticeDiscriminant_inv_le`](25-tsum_sublatticeDiscriminant_inv_le.md#frag-8021a2b4)
 - [`submoduleIndex_termLattice`](../Cut.lean/09-submoduleIndex_termLattice.md#frag-d8680861) · `src/New/Spanning/RemainingTerms/Cut.lean`
 <!-- /frag:links -->
 

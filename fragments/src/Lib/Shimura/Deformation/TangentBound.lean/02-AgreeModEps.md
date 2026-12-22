@@ -41,18 +41,18 @@ content_hash: 69739b27ab60
 - [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/04-isGroupBaseChange.md#frag-5a5662c8) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 
 **Used by:**
-- [`drinfeld_lift`](06-drinfeld_lift.md#frag-053c2ee8)
 - [`AgreeModEps.ringChar_smul_and_smul_eq_zero`](05-AgreeModEps.ringChar_smul_and_smul_eq_zero.md#frag-3632efc9)
-- [`eq_zero_of_forall_snd_logarithm_eq_zero`](19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-6491eabe)
+- [`drinfeld_lift`](06-drinfeld_lift.md#frag-053c2ee8)
+- [`isLinear_and_pairing_eq_of_reduction`](08-isLinear_and_pairing_eq_of_reduction.md#frag-d44363c6)
 - [`eq_of_lift_star_sub`](17-eq_of_lift_star_sub.md#frag-6fc8fe1c)
-- [`isLinear_and_pairing_eq_of_reduction`](08-isLinear_and_pairing_eq_of_reduction.md#frag-9a0c2a08)
+- [`eq_zero_of_forall_snd_logarithm_eq_zero`](19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-6491eabe)
 <!-- /frag:links -->
 
 <a id="frag-1f99da12"></a>
 ## 1 · `AgreeModEps` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8baa66cf7a72 noted=8baa66cf7a72 -->

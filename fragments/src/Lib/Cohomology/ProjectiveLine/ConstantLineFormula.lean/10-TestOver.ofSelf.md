@@ -41,10 +41,10 @@ content_hash: 075406644c63
 - [`isTest_of_preValuationRing`](../../Etale/Basic.lean/22-isTest_of_preValuationRing.md#frag-13209773) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq_zero`](12-lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq.md#frag-1cce1634)
-- [`etaOneClass_residueTest_bot_eq_zero`](13-etaOneClass_residueTest_bot_eq_zero.md#frag-33d90905)
-- [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](../../SmoothBaseChange.lean/04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-6a6e66e1) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [`pointMap_ofSelf_bijective`](11-pointMap_ofSelf_bijective.md#frag-a746979f)
+- [`lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq_zero`](12-lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq.md#frag-2ae3d92f)
+- [`etaOneClass_residueTest_bot_eq_zero`](13-etaOneClass_residueTest_bot_eq_zero.md#frag-75b8f135)
+- [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](../../SmoothBaseChange.lean/04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-6a6e66e1) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [`isTestCohomEquiv_baseChangeTransition`](../../SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-c686dcaa) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 075406644c63
 ## 1 · `TestOver.ofSelf` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b39905f726be noted=b39905f726be -->

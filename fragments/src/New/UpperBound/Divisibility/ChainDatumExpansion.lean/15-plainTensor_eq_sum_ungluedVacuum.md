@@ -49,7 +49,7 @@ content_hash: 72200edc6708
 ## 1 · `plainTensor_eq_sum_ungluedVacuum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b771a5b0a9c0 noted=b771a5b0a9c0 -->

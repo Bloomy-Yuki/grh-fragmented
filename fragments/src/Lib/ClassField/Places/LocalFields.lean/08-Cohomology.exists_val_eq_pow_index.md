@@ -42,8 +42,8 @@ content_hash: "151863e59932"
 - [`decompGroup.val_smul`](../DecompositionCyclotomic.lean/03-decompGroup.val_smul.md#frag-967bacc6) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 
 **Used by:**
-- [`IsLocalGalois.exists_valuation_pow_inertia_index`](../TameInertia.lean/06-IsLocalGalois.exists_valuation_pow_inertia_index.md#frag-210b8768) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`IsUniformiser.exists_addMonoidHom_valuation_pow_eq_iff`](11-IsUniformiser.exists_addMonoidHom_valuation_pow_eq_iff.md#frag-2dab1849)
+- [`IsLocalGalois.exists_valuation_pow_inertia_index`](../TameInertia.lean/06-IsLocalGalois.exists_valuation_pow_inertia_index.md#frag-210b8768) · `src/Lib/ClassField/Places/TameInertia.lean`
 <!-- /frag:links -->
 
 <a id="frag-b9f2ae7d"></a>

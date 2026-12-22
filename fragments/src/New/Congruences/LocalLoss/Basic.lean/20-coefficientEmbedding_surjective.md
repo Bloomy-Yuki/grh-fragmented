@@ -44,9 +44,9 @@ content_hash: 3536d00d9ac8
 - [`exists_gp_eq_algHom`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/21-exists_gp_eq_algHom.md#frag-114f6c46) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`IsConjSelfDualOfLevel.inClass_localLattice`](../LocalLattices.lean/10-IsConjSelfDualOfLevel.inClass_localLattice.md#frag-2c796895) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
 - [`eventually_exists_inClass_sum_dualDefect_le`](../../FirstOrder/TraceRelations.lean/28-eventually_exists_inClass_sum_dualDefect_le.md#frag-3cb4d27f) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`jumpSetAt`](../LocalLattices.lean/08-complexEmbeddingAt-and-3-more.md#frag-ee3223fa) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
+- [`IsConjSelfDualOfLevel.inClass_localLattice`](../LocalLattices.lean/10-IsConjSelfDualOfLevel.inClass_localLattice.md#frag-2c796895) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-f9fa4c2e"></a>

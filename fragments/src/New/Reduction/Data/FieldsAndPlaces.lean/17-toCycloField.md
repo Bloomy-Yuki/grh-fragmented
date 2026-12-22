@@ -47,9 +47,9 @@ This is possible because $K=\mathbb Q(\sqrt{-d})$ lies in $\mathbb Q(\zeta_d)$.
 - [`embOfPrimitiveRoot`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/11-embOfPrimitiveRoot.md#frag-84c271a9) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
-- [`fixes_emb_of_fixes_rootsOfUnity`](../../../Congruences/LocalLoss/Basic.lean/06-fixes_emb_of_fixes_rootsOfUnity.md#frag-0d9c4b31) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`instance : CMFieldWithRoot5040 D.E`](../../../Congruences/GaloisRepresentations/SelmerHypotheses.lean/02-instance-CMFieldWithRoot5040-D.E.md#frag-2d8a8a2c) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`_root_.New.Data.algebraMap_mem_cycloField`](../../../Congruences/GaloisRepresentations/SelmerHypotheses.lean/03-_root_.New.Data.algebraMap_mem_cycloField.md#frag-4a3fd7e5) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`fixes_emb_of_fixes_rootsOfUnity`](../../../Congruences/LocalLoss/Basic.lean/06-fixes_emb_of_fixes_rootsOfUnity.md#frag-0d9c4b31) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`instance : IsAbelianGalois ℚ (P.E s)`](18-instance-IsAbelianGalois-Q-P.E-s-and-2-more.md#frag-afe2873d)
 - [`exists_zeta_pow_eq`](32-exists_zeta_pow_eq.md#frag-b24ba014)
 <!-- /frag:links -->

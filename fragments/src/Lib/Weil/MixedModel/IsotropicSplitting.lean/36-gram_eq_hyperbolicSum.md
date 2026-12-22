@@ -40,18 +40,18 @@ content_hash: 659e437d48c9
 - [`Exchange.hyperbolicSum`](15-Exchange.hyperbolicSum.md#frag-0d56ca49)
 
 **Used by:**
+- [`New.Space.exists_splitting`](../../../Adelic/Witt/IwasawaDecomposition.lean/08-New.Space.exists_splitting.md#frag-f6dbc9ea) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [`exists_mulVec_add_mulVec_of_orthogonal`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/05-exists_mulVec_add_mulVec_of_orthogonal.md#frag-b275b68a) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`exists_isBaseAdapted_reindex`](../AdaptedSplitting.lean/12-exists_isBaseAdapted_reindex.md#frag-03ece39c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`exists_isBaseAdapted_comp_removePlanes`](../AdaptedSplitting.lean/13-exists_isBaseAdapted_comp_removePlanes.md#frag-86e636a3) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
-- [`exists_mulVec_add_mulVec_of_orthogonal`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/05-exists_mulVec_add_mulVec_of_orthogonal.md#frag-b275b68a) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`theta_omega_ratEmbed_of_mul_k`](../ThetaInvariance.lean/17-theta_omega_ratEmbed_of_mul_k.md#frag-c75f5431) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`New.Space.exists_splitting`](../../../Adelic/Witt/IwasawaDecomposition.lean/08-New.Space.exists_splitting.md#frag-f6dbc9ea) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 <!-- /frag:links -->
 
 <a id="frag-c78683ab"></a>
 ## 1 · `gram_eq_hyperbolicSum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0e42e0eaa141 noted=0e42e0eaa141 -->

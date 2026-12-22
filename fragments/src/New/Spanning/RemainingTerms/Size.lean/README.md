@@ -35,7 +35,7 @@
 | 23 | [`hasCellRank_cellRank_of_mem`](23-hasCellRank_cellRank_of_mem.md) | lemma | 765–772 | — | — | ⬜ | *not described yet* |
 | 24 | [`enorm_amplitudeSum_le_tsum_termSize`](24-enorm_amplitudeSum_le_tsum_termSize.md) | theorem | 775–828 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [OpenCellPairing.lean](../../Bessel/OpenCellPairing.lean/README.md) · [SchurOrbit.lean](../SchurOrbit.lean/README.md) · [TermStructure.lean](../../Unfolding/TermStructure.lean/README.md)
+**Uses files:** [`src/New/Spanning/Bessel/OpenCellPairing.lean`](../../Bessel/OpenCellPairing.lean/README.md) · [`src/New/Spanning/RemainingTerms/SchurOrbit.lean`](../SchurOrbit.lean/README.md) · [`src/New/Spanning/Unfolding/TermStructure.lean`](../../Unfolding/TermStructure.lean/README.md)
 
-**Used by files:** [BadTypes.lean](../../MainTerm/BadTypes.lean/README.md) · [EnergyEstimate.lean](../../MainTerm/EnergyEstimate.lean/README.md) · [Sum.lean](../Sum.lean/README.md)
+**Used by files:** [`src/New/Spanning/MainTerm/BadTypes.lean`](../../MainTerm/BadTypes.lean/README.md) · [`src/New/Spanning/MainTerm/EnergyEstimate.lean`](../../MainTerm/EnergyEstimate.lean/README.md) · [`src/New/Spanning/RemainingTerms/Sum.lean`](../Sum.lean/README.md)
 <!-- /frag:index -->

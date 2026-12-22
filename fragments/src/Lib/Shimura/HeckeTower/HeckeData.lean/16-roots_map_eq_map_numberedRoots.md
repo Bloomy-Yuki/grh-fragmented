@@ -47,7 +47,7 @@ content_hash: 824c69be1139
 ## 1 · `roots_map_eq_map_numberedRoots` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c5d829ac279b noted=c5d829ac279b -->

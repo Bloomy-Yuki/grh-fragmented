@@ -45,8 +45,8 @@ content_hash: 98aaaec26720
 - [`discTwist_comp_evalZero`](11-discTwist_comp_evalZero.md#frag-53a7e62a)
 
 **Used by:**
-- [`exists_isTodaCancellation_etaClass_of_squares`](../TiltedLineFormula.lean/22-exists_isTodaCancellation_etaClass_of_squares.md#frag-00776d78) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`projSpace.exists_hodgeTateMap_pointClass_line`](../../PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`exists_isTodaCancellation_etaClass_of_squares`](../TiltedLineFormula.lean/22-exists_isTodaCancellation_etaClass_of_squares.md#frag-00776d78) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-56f97721"></a>

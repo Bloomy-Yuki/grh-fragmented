@@ -47,7 +47,7 @@ content_hash: 03e38ee38322
 ## 1 · `reductionGL_liftGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=07739ab365fe noted=07739ab365fe -->

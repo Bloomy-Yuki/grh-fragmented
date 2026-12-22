@@ -41,15 +41,15 @@ content_hash: df63abe25924
 - [`predictedDivisibility`](21-predictedDivisibility.md#frag-ad04f1be)
 - [`heightOneColumns_eraseHeightOne`, `lowColumnCount_eraseHeightOne`, `lowBoxCount_eraseHeightOne`](../../../UpperBound/Divisibility/JetExponent.lean/05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-e9147817) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 - [`deductionTerm_empty`](24-deductionTerm_empty.md#frag-1f461e27)
+- [`eraseHeightOne_empty`](23-eraseHeightOne_empty.md#frag-ed75155c)
+- [`deductionTerm_eraseHeightOne`](25-deductionTerm_eraseHeightOne.md#frag-de81f4cb)
+- [`mul_sum_deductionTerm_le`](30-mul_sum_deductionTerm_le.md#frag-9938233a)
+- [`norm_jet_minorProd_le_of_charges`](32-norm_jet_minorProd_le_of_charges.md#frag-e8919968)
 - [`norm_schurJet_jetSeries_le_of_charges`](../../Vacuum/Divisibility.lean/07-norm_schurJet_jetSeries_le_of_charges.md#frag-00d3217e) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`mul_sum_deductionTerm_le`](30-mul_sum_deductionTerm_le.md#frag-041a7f1c)
-- [`le_divisibilityBound`](../../../UpperBound/Divisibility/JetExponent.lean/22-le_divisibilityBound.md#frag-46b54f10) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`divisibilityBound`](../../../UpperBound/Divisibility/JetExponent.lean/02-lowColumns-and-3-more.md#frag-d7a13817) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 - [`boxes_sub_boxes_eraseHeightOne`](../../../UpperBound/Divisibility/JetExponent.lean/14-boxes_sub_boxes_eraseHeightOne.md#frag-623f644a) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 - [`sub_le_predictedDivisibility`](../../../UpperBound/Divisibility/JetExponent.lean/19-sub_le_predictedDivisibility.md#frag-8f6ab8ca) · `src/New/UpperBound/Divisibility/JetExponent.lean`
-- [`divisibilityBound`](../../../UpperBound/Divisibility/JetExponent.lean/02-lowColumns-and-3-more.md#frag-d7a13817) · `src/New/UpperBound/Divisibility/JetExponent.lean`
-- [`deductionTerm_eraseHeightOne`](25-deductionTerm_eraseHeightOne.md#frag-de81f4cb)
-- [`norm_jet_minorProd_le_of_charges`](32-norm_jet_minorProd_le_of_charges.md#frag-e8919968)
-- [`eraseHeightOne_empty`](23-eraseHeightOne_empty.md#frag-ed75155c)
+- [`le_divisibilityBound`](../../../UpperBound/Divisibility/JetExponent.lean/22-le_divisibilityBound.md#frag-46b54f10) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 <!-- /frag:links -->
 
 <a id="frag-d82b89e7"></a>

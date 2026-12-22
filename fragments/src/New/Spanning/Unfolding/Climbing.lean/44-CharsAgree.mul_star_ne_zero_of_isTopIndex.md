@@ -52,7 +52,7 @@ content_hash: b96440d869e7
 ## 1 · `CharsAgree.mul_star_ne_zero_of_isTopIndex` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=349734e0f7b5 noted=349734e0f7b5 -->

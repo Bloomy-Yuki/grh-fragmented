@@ -49,8 +49,8 @@ content_hash: 8b9c8166b4d3
 - [`liftDiagram_eq_sum_columnCount`](17-liftDiagram_eq_sum_columnCount.md#frag-9fd51820)
 
 **Used by:**
-- [`weightY_eq`](30-weightY_eq.md#frag-169180fa)
 - [`lastEntry_eq`](20-lastEntry_eq.md#frag-6e17a86c)
+- [`weightY_eq`](30-weightY_eq.md#frag-169180fa)
 - [`branchExponent_eq_sum_columns`](36-branchExponent_eq_sum_columns.md#frag-bed07dd0)
 <!-- /frag:links -->
 

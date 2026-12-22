@@ -51,7 +51,7 @@ content_hash: cbaf74cfaae9
 ## 1 · `HasBaseChange.baseChangeMap_lTensor_precompₗ` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e515b8f4e1a4 noted=e515b8f4e1a4 -->

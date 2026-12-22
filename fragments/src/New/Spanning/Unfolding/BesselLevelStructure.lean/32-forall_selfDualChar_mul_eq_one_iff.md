@@ -45,8 +45,8 @@ content_hash: 1207c4d72f4b
 - [`coe_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-384dc9d2) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`mem_ratIntegralOff_of_transform_ne_zero`](../../MainTerm/GlobalSieve.lean/14-mem_ratIntegralOff_of_transform_ne_zero.md#frag-3755e9e1) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`forall_charOnPlaces_mul_eq_one_iff`](../../MainTerm/FillingLevel.lean/15-forall_charOnPlaces_mul_eq_one_iff.md#frag-77f26ba8) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`mem_ratIntegralOff_of_transform_ne_zero`](../../MainTerm/GlobalSieve.lean/14-mem_ratIntegralOff_of_transform_ne_zero.md#frag-3755e9e1) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`selfDualChar_eq_one_of_mem`](33-selfDualChar_eq_one_of_mem.md#frag-7f648615)
 - [`vecMul_frameImage_dotProduct_cons_init_eq_of_agrees`](../Climbing.lean/50-vecMul_frameImage_dotProduct_cons_init_eq_of_agrees.md#frag-e0c72c07) · `src/New/Spanning/Unfolding/Climbing.lean`
 <!-- /frag:links -->

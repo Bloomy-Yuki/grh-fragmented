@@ -46,7 +46,7 @@ content_hash: 90474c5674db
 ## 1 · `re_Φ_eq_zero_of_star_eq_neg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=346155cfc0bb noted=346155cfc0bb -->

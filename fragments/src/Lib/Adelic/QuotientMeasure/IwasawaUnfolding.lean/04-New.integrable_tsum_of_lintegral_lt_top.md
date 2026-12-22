@@ -47,7 +47,7 @@ content_hash: 6838c1029829
 ## 1 · `New.integrable_tsum_of_lintegral_lt_top` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8692d18320ed noted=8692d18320ed -->

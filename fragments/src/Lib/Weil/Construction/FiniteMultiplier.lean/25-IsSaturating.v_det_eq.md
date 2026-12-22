@@ -50,7 +50,7 @@ content_hash: daf6aa1cc027
 ## 1 · `IsSaturating.v_det_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b6d0b066542f noted=b6d0b066542f -->

@@ -60,8 +60,8 @@ content_hash: 5c73ff309157
 - [`coordMatrix_mul_fromBlocks_eq_fromCols`](05-coordMatrix_mul_fromBlocks_eq_fromCols.md#frag-eea1a91a)
 
 **Used by:**
-- [`thetaTerm_eq_and_centreCoeff_eq_zero`](09-thetaTerm_eq_and_centreCoeff_eq_zero.md#frag-3287a9b3)
 - [`centreCoeff_thetaIntegral_localDatum_eq_zero`](08-centreCoeff_thetaIntegral_localDatum_eq_zero.md#frag-ba896c39)
+- [`thetaTerm_eq_and_centreCoeff_eq_zero`](09-thetaTerm_eq_and_centreCoeff_eq_zero.md#frag-3287a9b3)
 <!-- /frag:links -->
 
 <a id="frag-ea578dd3"></a>

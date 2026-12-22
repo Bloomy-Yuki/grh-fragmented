@@ -52,8 +52,8 @@ content_hash: 52809516484f
 - [`rootPowHom_commutatorLog_of_isJacobiFamily`](29-rootPowHom_commutatorLog_of_isJacobiFamily.md#frag-7cc2d929)
 
 **Used by:**
-- [`derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacobiFamily`](36-derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacob.md#frag-14ebef7a)
 - [`cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiFamily`](33-cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiF.md#frag-cbb4e35b)
+- [`derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacobiFamily`](36-derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacob.md#frag-14ebef7a)
 <!-- /frag:links -->
 
 <a id="frag-33d5ee42"></a>

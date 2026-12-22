@@ -52,8 +52,8 @@ content_hash: 414e650dcc8f
 - [`datumY`](../../Objects/RowChain.lean/06-datumY.md#frag-c38f9e9e) · `src/New/UpperBound/Objects/RowChain.lean`
 
 **Used by:**
-- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6)
 - [`integral_mul_liftY_poincareAt`](15-integral_mul_liftY_poincareAt.md#frag-ef852225)
+- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6)
 <!-- /frag:links -->
 
 <a id="frag-483d85c3"></a>

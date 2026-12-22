@@ -51,7 +51,7 @@ content_hash: 260028c45b3f
 ## 1 · `instance : SemilocalField (LocProd P)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d8b12755b1c0 noted=d8b12755b1c0 -->

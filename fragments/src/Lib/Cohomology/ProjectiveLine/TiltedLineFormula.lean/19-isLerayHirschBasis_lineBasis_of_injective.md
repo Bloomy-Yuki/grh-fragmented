@@ -63,8 +63,8 @@ content_hash: 72e556a92e08
 - [`lineBasis`](../ChernClass.lean/58-cupClass-and-2-more.md#frag-5c531f3b) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 
 **Used by:**
-- [`hasLineFormula_of_isTodaCancellation`](20-hasLineFormula_of_isTodaCancellation.md#frag-702d7822)
 - [`isLerayHirschBasis_lineBasis_of_basis`](../ConstantLineFormula.lean/02-isLerayHirschBasis_lineBasis_of_basis.md#frag-d07094ba) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`hasLineFormula_of_isTodaCancellation`](20-hasLineFormula_of_isTodaCancellation.md#frag-702d7822)
 <!-- /frag:links -->
 
 <a id="frag-186036ef"></a>

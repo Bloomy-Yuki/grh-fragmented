@@ -41,8 +41,8 @@ content_hash: 248f14003a83
 - [`eval_derivative_nodal`](02-eval_derivative_nodal.md#frag-35c9a5ae)
 
 **Used by:**
-- [`alternatingSignForm_polyVec`](../../../../New/Appendix/DiscreteSeries/StationaryPosition.lean/05-alternatingSignForm_polyVec.md#frag-11bcad6c) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
 - [`polyVec_nodal_ne_zero`](../../../../New/Appendix/DiscreteSeries/StationaryPosition.lean/04-mul_polyVec-and-7-more.md#frag-8b1db3e9) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
+- [`alternatingSignForm_polyVec`](../../../../New/Appendix/DiscreteSeries/StationaryPosition.lean/05-alternatingSignForm_polyVec.md#frag-11bcad6c) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
 <!-- /frag:links -->
 
 <a id="frag-fea0d41d"></a>

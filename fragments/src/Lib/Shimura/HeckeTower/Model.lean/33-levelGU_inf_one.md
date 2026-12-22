@@ -47,7 +47,7 @@ content_hash: 1ca224b57c61
 ## 1 · `levelGU_inf_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=afd95929342d noted=afd95929342d -->

@@ -37,7 +37,7 @@
 | 25 | [`exists_tsum_enorm_unfoldStep_mul_le`](25-exists_tsum_enorm_unfoldStep_mul_le.md) | lemma | 516–547 | — | — | ⬜ | *not described yet* |
 | 26 | [`integral_besselGroup_unfold`](26-integral_besselGroup_unfold.md) | lemma | 550–621 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ThetaLiftConvergence.lean](../../DualPair/ThetaLiftConvergence.lean/README.md) · [ConstantTerm.lean](../ConstantTerm.lean/README.md)
+**Uses files:** [`src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`](../../DualPair/ThetaLiftConvergence.lean/README.md) · [`src/Lib/Weil/Periods/ConstantTerm.lean`](../ConstantTerm.lean/README.md)
 
-**Used by files:** [UnfoldingStages.lean](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Seesaw/UnfoldingStages.lean`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/README.md)
 <!-- /frag:index -->

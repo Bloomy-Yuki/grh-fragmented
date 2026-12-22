@@ -42,25 +42,25 @@ content_hash: feff119e991f
 - [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`measurePreserving_unfold_besselGraphMeasure`](18-measurePreserving_unfold_besselGraphMeasure.md#frag-06740be9)
-- [`code`](../SchurBound.lean/01-imports.md#frag-2ba23fe1) · `src/New/Spanning/Bessel/SchurBound.lean`
+- [commands](../CutTailBound.lean/01-imports.md#frag-5ccb6d70) · `src/New/Spanning/Bessel/CutTailBound.lean`
 - [`unitarySignFrameY`](../FillingData.lean/03-unitarySignFrameY.md#frag-3821db1e) · `src/New/Spanning/Bessel/FillingData.lean`
-- [`code`](../../Unfolding/SeriesPeriod.lean/01-imports.md#frag-44476f00) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`realCoords`](../../Unfolding/BesselFormula.lean/05-realCoords.md#frag-4d0477f8) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`code`](../CutTailBound.lean/01-imports.md#frag-5ccb6d70) · `src/New/Spanning/Bessel/CutTailBound.lean`
-- [`HCParam.HasLargeGap.norm_sq_eq_formalDegree_mul_integral`](../SchurBound.lean/06-HCParam.HasLargeGap.norm_sq_eq_formalDegree_mul_integral.md#frag-7ffe5130) · `src/New/Spanning/Bessel/SchurBound.lean`
-- [`code`](../../Unfolding/PoincareSeries.lean/01-imports.md#frag-bb77431f) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`finrank_levelSpace_eq_sourceDim`](../../Unfolding/PoincareSeries.lean/51-finrank_levelSpace_eq_sourceDim.md#frag-c5421a9e) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`besselPairHom`](08-besselPairHom.md#frag-c737290b)
-- [`gradeOf_eq_two_mul_sub_level`](../../Unfolding/PoincareSeries.lean/41-gradeOf_eq_two_mul_sub_level.md#frag-e166cdb3) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`New.Filling.IsDiscreteSeriesBessel`](03-New.Filling.IsDiscreteSeriesBessel.md#frag-f3ca14c0)
+- [`besselPairHom`](08-besselPairHom.md#frag-c737290b)
+- [`measurePreserving_unfold_besselGraphMeasure`](18-measurePreserving_unfold_besselGraphMeasure.md#frag-06740be9)
+- [commands](../SchurBound.lean/01-imports.md#frag-2ba23fe1) · `src/New/Spanning/Bessel/SchurBound.lean`
+- [`HCParam.HasLargeGap.norm_sq_eq_formalDegree_mul_integral`](../SchurBound.lean/06-HCParam.HasLargeGap.norm_sq_eq_formalDegree_mul_integral.md#frag-7ffe5130) · `src/New/Spanning/Bessel/SchurBound.lean`
+- [`realCoords`](../../Unfolding/BesselFormula.lean/05-realCoords.md#frag-4d0477f8) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [commands](../../Unfolding/PoincareSeries.lean/01-imports.md#frag-bb77431f) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`gradeOf_eq_two_mul_sub_level`](../../Unfolding/PoincareSeries.lean/41-gradeOf_eq_two_mul_sub_level.md#frag-e166cdb3) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`finrank_levelSpace_eq_sourceDim`](../../Unfolding/PoincareSeries.lean/51-finrank_levelSpace_eq_sourceDim.md#frag-c5421a9e) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [commands](../../Unfolding/SeriesPeriod.lean/01-imports.md#frag-44476f00) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-c2fba7de"></a>
 ## 1 · `New.DiscreteSeries.UnitarySignFrame` — class
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=610ec389bfff noted=610ec389bfff -->

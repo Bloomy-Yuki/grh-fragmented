@@ -48,12 +48,12 @@ content_hash: 90e939bda1ba
 - [`FrobGal.smul_def`](../Ainf.lean/22-FrobGal.smul_def.md#frag-2ceccad9) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`exists_tate_twist_unit`](../../Crystalline/Basic.lean/34-exists_tate_twist_unit.md#frag-22ba93d1) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
-- [`New.Lift.uniform_period_bound`](../../Limit/CrystallineLimit.lean/06-New.Lift.uniform_period_bound.md#frag-27ff3246) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
-- [`isUnit_coe_Bmax_of_dvd_mu`](../DeRhamPeriods.lean/22-isUnit_coe_Bmax_of_dvd_mu.md#frag-2ef14fc5) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`exists_crysPeriodAlgebra`](../../../PadicComparison/Crystalline/ComparisonMap.lean/05-exists_crysPeriodAlgebra.md#frag-78e4a43a) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`exists_tate_twist_unit`](../../Crystalline/Basic.lean/34-exists_tate_twist_unit.md#frag-22ba93d1) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`frobE_pow_smul_apply_comb`](../../Kisin/FrameTheorem.lean/15-frobE_pow_smul_apply_comb.md#frag-d927bdd5) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`New.Lift.uniform_period_bound`](../../Limit/CrystallineLimit.lean/06-New.Lift.uniform_period_bound.md#frag-27ff3246) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`actBmax`](18-actBmax-and-3-more.md#frag-e0143e50)
+- [`isUnit_coe_Bmax_of_dvd_mu`](../DeRhamPeriods.lean/22-isUnit_coe_Bmax_of_dvd_mu.md#frag-2ef14fc5) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 <!-- /frag:links -->
 
 <a id="frag-ce4c5904"></a>

@@ -26,7 +26,7 @@
 | 14 | [`New.Exchange.homSlice_pairWeil_stabilizer_mul`](14-New.Exchange.homSlice_pairWeil_stabilizer_mul.md) | lemma | 448–462 | — | — | ⬜ | *not described yet* |
 | 15 | [`New.Exchange.centreCoeff_eq_zero_of_not_representedBy`](15-New.Exchange.centreCoeff_eq_zero_of_not_representedBy.md) | lemma | 465–542 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DescentVanishing.lean](../../../../Lib/Weil/Periods/DescentVanishing.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Periods/DescentVanishing.lean`](../../../../Lib/Weil/Periods/DescentVanishing.lean/README.md)
 
-**Used by files:** [LargeTriple.lean](../LargeTriple.lean/README.md)
+**Used by files:** [`src/New/Determinant/Exchange/LargeTriple.lean`](../LargeTriple.lean/README.md)
 <!-- /frag:index -->

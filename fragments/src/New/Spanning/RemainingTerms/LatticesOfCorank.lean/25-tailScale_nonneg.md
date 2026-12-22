@@ -42,16 +42,16 @@ content_hash: 0957fbcb83dd
 - [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
+- [`pow_mul_mul_rootDiscr_pow_le_tailScale`](28-pow_mul_mul_rootDiscr_pow_le_tailScale.md#frag-1d4b31d5)
 - [`mul_rootDiscr_pow_le_tailScale_pow_div`](29-mul_rootDiscr_pow_le_tailScale_pow_div.md#frag-0eca06b9)
 - [`sum_discriminant_inv_le`](30-sum_discriminant_inv_le.md#frag-13f464f5)
-- [`pow_mul_mul_rootDiscr_pow_le_tailScale`](28-pow_mul_mul_rootDiscr_pow_le_tailScale.md#frag-1d4b31d5)
 <!-- /frag:links -->
 
 <a id="frag-866af558"></a>
 ## 1 · `tailScale_nonneg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=454337d713af noted=454337d713af -->

@@ -54,7 +54,7 @@ content_hash: b57c1b7d15d1
 ## 1 · `finrank_frameSum_add_finrank_framePerp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5562d8780ee8 noted=5562d8780ee8 -->

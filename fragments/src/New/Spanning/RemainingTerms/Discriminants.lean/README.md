@@ -53,7 +53,7 @@
 | 41 | [`tsum_submoduleIndex_colLattice_inv_pow_le`](41-tsum_submoduleIndex_colLattice_inv_pow_le.md) | lemma | 773–784 | — | — | ⬜ | *not described yet* |
 | 42 | [`IsLatticeOfRank.tsum_submoduleIndex_inv_pow_le`](42-IsLatticeOfRank.tsum_submoduleIndex_inv_pow_le.md) | theorem | 787–802 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Mass.lean](../../../../Lib/SiegelWeil/Mass.lean/README.md) · [SiegelLemma.lean](../SiegelLemma.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/Mass.lean`](../../../../Lib/SiegelWeil/Mass.lean/README.md) · [`src/New/Spanning/RemainingTerms/SiegelLemma.lean`](../SiegelLemma.lean/README.md)
 
-**Used by files:** [Data.lean](../Data.lean/README.md) · [LinkLattice.lean](../LinkLattice.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/Data.lean`](../Data.lean/README.md) · [`src/New/Spanning/RemainingTerms/LinkLattice.lean`](../LinkLattice.lean/README.md)
 <!-- /frag:index -->

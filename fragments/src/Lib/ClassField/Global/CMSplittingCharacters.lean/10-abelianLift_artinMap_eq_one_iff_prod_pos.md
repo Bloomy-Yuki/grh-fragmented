@@ -48,8 +48,8 @@ content_hash: af4d519a564e
 - [`abelianLift_artinMap_principalIdele_eq_one_iff`](../ArtinReciprocity.lean/16-abelianLift_artinMap_principalIdele_eq_one_iff.md#frag-c84305a2) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
 
 **Used by:**
-- [`prod_Φ_pos_of_principalIdele_mul_norm_eq_one`](15-prod_-_pos_of_principalIdele_mul_norm_eq_one.md#frag-02972cae)
 - [`exists_sign_eq_principalIdele_mul_adeleNorm`](11-exists_sign_eq_principalIdele_mul_adeleNorm.md#frag-678fea0b)
+- [`prod_Φ_pos_of_principalIdele_mul_norm_eq_one`](15-prod_-_pos_of_principalIdele_mul_norm_eq_one.md#frag-02972cae)
 - [`exists_quadraticIdeleChar_eq_neg_one`](18-exists_quadraticIdeleChar_eq_neg_one.md#frag-8a9ae701)
 <!-- /frag:links -->
 

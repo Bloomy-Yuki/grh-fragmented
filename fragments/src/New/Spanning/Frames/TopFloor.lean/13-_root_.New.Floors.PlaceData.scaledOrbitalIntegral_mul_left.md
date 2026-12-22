@@ -56,7 +56,7 @@ content_hash: b51c032d10ae
 ## 1 · `_root_.New.Floors.PlaceData.scaledOrbitalIntegral_mul_left` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ac756916da5f noted=ac756916da5f -->

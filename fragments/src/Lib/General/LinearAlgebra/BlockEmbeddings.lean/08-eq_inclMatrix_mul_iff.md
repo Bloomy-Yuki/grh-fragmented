@@ -39,12 +39,12 @@ content_hash: 8a3013e359e5
 - [`inclMatrix`](../../Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`J_inv_mul_k_mul_eq_diagonal`](../../../Weil/Periods/ConstantTerm.lean/15-J_inv_mul_k_mul_eq_diagonal.md#frag-4d9d3641) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`mem_parabolic_iff_mul_inclMatrix`](10-mem_parabolic_iff_mul_inclMatrix.md#frag-7572ea53)
-- [`translatedBlockFn_eq_one_of_hasIntegralBlockRatio`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/59-translatedBlockFn_eq_one_of_hasIntegralBlockRatio.md#frag-99b3dc95) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`hasParahoricType_chosenGLRep`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/02-hasParahoricType_chosenGLRep.md#frag-b2b9b5e5) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`formRep_lowerChainUpTo_eq_lowerChainUpTo_smul`](../../../../New/UpperBound/Objects/RowChain.lean/18-formRep_lowerChainUpTo_eq_lowerChainUpTo_smul.md#frag-bfac8735) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`kAdelic_mul_submatrix`](../../../Weil/Periods/ConstantTerm.lean/05-kAdelic_mul_submatrix.md#frag-e6a5eb62) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`J_inv_mul_k_mul_eq_diagonal`](../../../Weil/Periods/ConstantTerm.lean/15-J_inv_mul_k_mul_eq_diagonal.md#frag-4d9d3641) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`hasParahoricType_chosenGLRep`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/02-hasParahoricType_chosenGLRep.md#frag-b2b9b5e5) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`translatedBlockFn_eq_one_of_hasIntegralBlockRatio`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/59-translatedBlockFn_eq_one_of_hasIntegralBlockRatio.md#frag-99b3dc95) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`formRep_lowerChainUpTo_eq_lowerChainUpTo_smul`](../../../../New/UpperBound/Objects/RowChain.lean/18-formRep_lowerChainUpTo_eq_lowerChainUpTo_smul.md#frag-bfac8735) · `src/New/UpperBound/Objects/RowChain.lean`
 <!-- /frag:links -->
 
 <a id="frag-f7034189"></a>

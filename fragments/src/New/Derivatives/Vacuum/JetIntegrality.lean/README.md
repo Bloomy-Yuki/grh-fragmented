@@ -24,7 +24,7 @@
 | 12 | [`omega_finHeisenbergOp_intVacuum`](12-omega_finHeisenbergOp_intVacuum.md) | lemma | 313–328 | — | — | ⬜ | *not described yet* |
 | 13 | [`omega_mem_standardData`](13-omega_mem_standardData.md) | lemma | 331–353 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Resolution.lean](../../FormalGroup/Resolution.lean/README.md) · [IntegralVacuum.lean](../IntegralVacuum.lean/README.md) · [AdmissibleCombinations.lean](../../../UpperBound/Seesaw/AdmissibleCombinations.lean/README.md)
+**Uses files:** [`src/New/Derivatives/FormalGroup/Resolution.lean`](../../FormalGroup/Resolution.lean/README.md) · [`src/New/Derivatives/Vacuum/IntegralVacuum.lean`](../IntegralVacuum.lean/README.md) · [`src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`](../../../UpperBound/Seesaw/AdmissibleCombinations.lean/README.md)
 
-**Used by files:** [StandardDataProducts.lean](../StandardDataProducts.lean/README.md)
+**Used by files:** [`src/New/Derivatives/Vacuum/StandardDataProducts.lean`](../StandardDataProducts.lean/README.md)
 <!-- /frag:index -->

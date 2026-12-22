@@ -45,7 +45,7 @@
 | 33 | [`exists_le_rankInner_labelChar_mul_eq`](33-exists_le_rankInner_labelChar_mul_eq.md) | lemma | 785–801 | — | — | ⬜ | *not described yet* |
 | 34 | [`labelChar_degree_bounds`](34-labelChar_degree_bounds.md) | lemma | 804–864 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CuspidalFunctions.lean](../CuspidalFunctions.lean/README.md)
+**Uses files:** [`src/Lib/LocalGL/Green/CuspidalFunctions.lean`](../CuspidalFunctions.lean/README.md)
 
-**Used by files:** [GaloisCovers.lean](../../../General/Geometry/GaloisCovers.lean/README.md)
+**Used by files:** [`src/Lib/General/Geometry/GaloisCovers.lean`](../../../General/Geometry/GaloisCovers.lean/README.md)
 <!-- /frag:index -->

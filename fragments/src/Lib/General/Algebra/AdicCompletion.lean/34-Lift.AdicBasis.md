@@ -38,22 +38,22 @@ content_hash: a96cea397950
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_adicBasis_coord_eq_self`](../../../PadicHodge/Kisin/Charts.lean/28-exists_adicBasis_coord_eq_self.md#frag-2d5cc960) · `src/Lib/PadicHodge/Kisin/Charts.lean`
-- [`_root_.New.Period.nonempty_adicBasis_span_natCast`](../../../PadicHodge/Limit/TraceLimit.lean/15-_root_.New.Period.nonempty_adicBasis_span_natCast-and-1-more.md#frag-5b6a5579) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`New.free_finite_of_rank_le`](36-New.free_finite_of_rank_le.md#frag-5cfa0a6c)
 - [`Lift.exists_adicBasis`](35-Lift.exists_adicBasis.md#frag-65672f7a)
-- [`Amax.nonempty_adicBasis`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/51-Amax.nonempty_adicBasis.md#frag-66cb43ca) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`mem_span_of_forall_mem_span_preimage`](../../../PadicHodge/Limit/CrystallineLimit.lean/16-mem_span_of_forall_mem_span_preimage.md#frag-7b7afa5c) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
-- [`exists_monotone_coord_support`](../../../PadicHodge/Limit/CrystallineLimit.lean/15-exists_monotone_coord_support.md#frag-8f637dee) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
+- [`New.free_finite_of_rank_le`](36-New.free_finite_of_rank_le.md#frag-5cfa0a6c)
 - [`coord_sub_mem_pow`](38-nsmulRange.map_mem-and-2-more.md#frag-9c4d588e)
+- [`exists_adicBasis_coord_eq_self`](../../../PadicHodge/Kisin/Charts.lean/28-exists_adicBasis_coord_eq_self.md#frag-efaaa0de) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`adicBasis`](../../../PadicHodge/Kisin/Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`exists_monotone_coord_support`](../../../PadicHodge/Limit/CrystallineLimit.lean/15-exists_monotone_coord_support.md#frag-8f637dee) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
+- [`mem_span_of_forall_mem_span_preimage`](../../../PadicHodge/Limit/CrystallineLimit.lean/16-mem_span_of_forall_mem_span_preimage.md#frag-7b7afa5c) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
+- [`_root_.New.Period.nonempty_adicBasis_span_natCast`](../../../PadicHodge/Limit/TraceLimit.lean/15-_root_.New.Period.nonempty_adicBasis_span_natCast-and-1-more.md#frag-5b6a5579) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`Amax.nonempty_adicBasis`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/51-Amax.nonempty_adicBasis.md#frag-66cb43ca) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 <!-- /frag:links -->
 
 <a id="frag-02bfae41"></a>
 ## 1 · `Lift.AdicBasis` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=46c0da8fea59 noted=46c0da8fea59 -->

@@ -52,7 +52,7 @@ content_hash: 2fea17925953
 ## 1 · `scaledVolumeRatio_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=19807d3e03d3 noted=19807d3e03d3 -->

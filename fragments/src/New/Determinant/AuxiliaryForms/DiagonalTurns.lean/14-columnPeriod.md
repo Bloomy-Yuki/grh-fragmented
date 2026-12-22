@@ -53,15 +53,15 @@ content_hash: 6f01486b9695
 
 **Used by:**
 - [`isProportional_of_columnPeriod`](19-isProportional_of_columnPeriod.md#frag-0f96092e)
-- [`exists_transfersPeriods_diagonal`](27-exists_transfersPeriods_diagonal.md#frag-94550c99)
 - [`columnPeriod_eq_mul_rowPeriod`](26-columnPeriod_eq_mul_rowPeriod.md#frag-a48a6955)
+- [`exists_transfersPeriods_diagonal`](27-exists_transfersPeriods_diagonal.md#frag-94550c99)
 <!-- /frag:links -->
 
 <a id="frag-a737d22b"></a>
 ## 1 · `columnPeriod` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9f1e9469932d noted=9f1e9469932d -->

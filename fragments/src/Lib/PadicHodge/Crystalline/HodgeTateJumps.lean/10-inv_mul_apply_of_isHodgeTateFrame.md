@@ -45,13 +45,13 @@ content_hash: 5cf8b21a928f
 - [`IsHodgeTateFrame.mulVec_twist`](03-IsHodgeTateFrame.mulVec_twist.md#frag-007105d9)
 
 **Used by:**
-- [`New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSmallRelations`](../../../GaloisRep/Main/SeedRepresentation.lean/07-New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSma.md#frag-17b85adb) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`crysCocycles.eventually_eq_pow_smul`](../../BlochKato.lean/10-crysCocycles.eventually_eq_pow_smul.md#frag-49df9d71) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`InClass.tensor`](../../../ClassField/LocalDuality/CrystallineDuality.lean/20-InClass.tensor.md#frag-52a419f0) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSmallRelations`](../../../GaloisRep/Main/SeedRepresentation.lean/07-New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSma.md#frag-17b85adb) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`IsPotentiallyCrystalline.exists_hodge_basis`](../../BlochKato.lean/06-IsPotentiallyCrystalline.exists_hodge_basis.md#frag-f4ed18ce) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`crysCocycles.eventually_eq_pow_smul`](../../BlochKato.lean/10-crysCocycles.eventually_eq_pow_smul.md#frag-49df9d71) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`IsPotentiallyCrystalline.exists_isHodgeTateFrame`](13-IsPotentiallyCrystalline.exists_isHodgeTateFrame.md#frag-e69d6d09)
 - [`_root_.New.Period.HasInvariantColumns.jump_ne_zero`](../../Kisin/PeriodMatrixBasis.lean/33-_root_.New.Period.HasInvariantColumns.jump_ne_zero.md#frag-5ea9a2d6) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame`](../../Limit/TraceLimit.lean/04-New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame.md#frag-d7fc7db0) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`IsPotentiallyCrystalline.exists_isHodgeTateFrame`](13-IsPotentiallyCrystalline.exists_isHodgeTateFrame.md#frag-e69d6d09)
-- [`IsPotentiallyCrystalline.exists_hodge_basis`](../../BlochKato.lean/06-IsPotentiallyCrystalline.exists_hodge_basis.md#frag-f4ed18ce) · `src/Lib/PadicHodge/BlochKato.lean`
 <!-- /frag:links -->
 
 <a id="frag-3ec47f31"></a>

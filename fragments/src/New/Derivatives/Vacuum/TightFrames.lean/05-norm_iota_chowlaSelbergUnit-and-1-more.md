@@ -45,10 +45,10 @@ content_hash: 0703e654e80f
 - [`chowlaSelbergConst`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-6306059c) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
-- [`norm_iota_periodFactor_eq_one`](16-norm_iota_periodFactor_eq_one.md#frag-10fbe522)
 - [`norm_iota_periodFactor`](15-norm_iota_periodFactor-and-1-more.md#frag-91e441d8)
-- [`norm_gal_periodFactor_div_mul_areaScale_sq`](../IntegralVacuum.lean/26-norm_gal_periodFactor_div_mul_areaScale_sq.md#frag-20ab6eb8) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`norm_iota_periodFactor_eq_one`](16-norm_iota_periodFactor_eq_one.md#frag-10fbe522)
 - [`jetScale_ne_zero`](../IntegralVacuum.lean/25-jetScale_ne_zero.md#frag-312dc3b1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`norm_gal_periodFactor_div_mul_areaScale_sq`](../IntegralVacuum.lean/26-norm_gal_periodFactor_div_mul_areaScale_sq.md#frag-20ab6eb8) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 <!-- /frag:links -->
 
 <a id="frag-6d940c4b"></a>

@@ -52,7 +52,7 @@ content_hash: 4b9e6564ecee
 ## 1 · `realBoxProd_realHeisenbergOp_vacVector` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dee57d2cb977 noted=dee57d2cb977 -->

@@ -50,7 +50,7 @@ content_hash: 5bc7463ce3f6
 ## 1 · `mapThenComp_eq_comp_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7b56f9a0fefa noted=7b56f9a0fefa -->

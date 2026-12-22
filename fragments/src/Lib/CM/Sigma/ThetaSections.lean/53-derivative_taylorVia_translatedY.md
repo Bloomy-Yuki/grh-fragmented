@@ -43,9 +43,9 @@ content_hash: 9c86c0a0a4be
 - [`deriv_translatedY_eq`](13-deriv_translatedY_eq.md#frag-ad1d763c)
 
 **Used by:**
-- [`pderiv_translatedY_subst_linearSeries`](../../Integrality/LogTheta.lean/35-pderiv_translatedY_subst_linearSeries.md#frag-618165c8) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`derivative_mem_integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/19-derivative_mem_integralSeriesRing.md#frag-96c265b5) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`map_taylorAtZero_translatedX_and_translatedY`](../../ConjugateCurve.lean/03-map_taylorAtZero_translatedX_and_translatedY.md#frag-b14a34fc) · `src/Lib/CM/ConjugateCurve.lean`
+- [`derivative_mem_integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/19-derivative_mem_integralSeriesRing.md#frag-96c265b5) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`pderiv_translatedY_subst_linearSeries`](../../Integrality/LogTheta.lean/35-pderiv_translatedY_subst_linearSeries.md#frag-618165c8) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`derivative_derivative_taylorVia_translatedX`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/14-derivative_derivative_taylorVia_translatedX.md#frag-b9c68712) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: 9c86c0a0a4be
 ## 1 · `derivative_taylorVia_translatedY` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f610658f66a4 noted=f610658f66a4 -->

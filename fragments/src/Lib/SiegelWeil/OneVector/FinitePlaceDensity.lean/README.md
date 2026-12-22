@@ -44,7 +44,7 @@
 | 32 | [`IntegralPlace.enorm_localDensity_le`](32-IntegralPlace.enorm_localDensity_le.md) | lemma | 723–741 | — | — | ⬜ | *not described yet* |
 | 33 | [`integral_eq_mul_of_section`](33-integral_eq_mul_of_section.md) | lemma | 744–794 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FloorMeasures.lean](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/README.md) · [Mass.lean](../../Mass.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/README.md) · [`src/Lib/SiegelWeil/Mass.lean`](../../Mass.lean/README.md)
 
-**Used by files:** [ResidueClasses.lean](../ResidueClasses.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/OneVector/ResidueClasses.lean`](../ResidueClasses.lean/README.md)
 <!-- /frag:index -->

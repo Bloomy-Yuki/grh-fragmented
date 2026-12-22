@@ -40,25 +40,25 @@ content_hash: 9772a838f467
 - [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`RealPlace.differenceX₀_eq_add`](37-RealPlace.differenceX0_eq_add.md#frag-134f5b53)
-- [`RealPlace.subframeIndex_last`, `RealPlace.le_and_ne_top_of_notMem_range`, `RealPlace.subframeIndex_injective`, `RealPlace.subframeIndex_self`, `RealPlace.subframeIndex_castSucc`](20-RealPlace.subframeIndex_castSucc-and-4-more.md#frag-24248344)
-- [`RealPlace.dualProducts`](24-RealPlace.dualProducts.md#frag-33c8e085)
+- [`RealPlace.subframeIndex_castSucc`, `RealPlace.subframeIndex_last`, `RealPlace.subframeIndex_injective`, `RealPlace.subframeIndex_self`, `RealPlace.le_and_ne_top_of_notMem_range`](20-RealPlace.subframeIndex_castSucc-and-4-more.md#frag-e9b2dfc3)
+- [`RealPlace.subframeCols`, `RealPlace.subframeBlock`](21-RealPlace.subframeCols-and-1-more.md#frag-8aabcff0)
 - [`RealPlace.IsNegativeBasis.volumeRatio_eq`](23-RealPlace.IsNegativeBasis.volumeRatio_eq.md#frag-3686aa95)
-- [`RealPlace.exists_isTriangularBasis`](27-RealPlace.exists_isTriangularBasis.md#frag-3bfd3d42)
+- [`RealPlace.dualProducts`](24-RealPlace.dualProducts.md#frag-33c8e085)
 - [`RealPlace.inclMatrix_mul_dualProducts`, `RealPlace.frameCols_mul_mul_subframeCols`](25-RealPlace.inclMatrix_mul_dualProducts-and-1-more.md#frag-3e181f42)
-- [`RealPlace.exists_common_vector_of_normOnePairOccursFrom`](38-RealPlace.exists_common_vector_of_normOnePairOccursFrom.md#frag-4b5c80f5)
+- [`RealPlace.exists_isTriangularBasis`](27-RealPlace.exists_isTriangularBasis.md#frag-3bfd3d42)
+- [`apply_eq_frameVector_dotProduct`](31-apply_eq_frameVector_dotProduct.md#frag-e6bcc643)
 - [`norm_det_mul_le_volumeRatio`](36-norm_det_mul_le_volumeRatio.md#frag-55828173)
+- [`RealPlace.differenceX₀_eq_add`](37-RealPlace.differenceX0_eq_add.md#frag-21357c66)
+- [`RealPlace.exists_common_vector_of_normOnePairOccursFrom`](38-RealPlace.exists_common_vector_of_normOnePairOccursFrom.md#frag-4b5c80f5)
 - [`RealPlace.norm_det_subframeBlock`](39-RealPlace.norm_det_subframeBlock.md#frag-848ad56e)
 - [`RealPlace.exists_majorant_volumeRatio_inv_pow`](43-RealPlace.exists_majorant_volumeRatio_inv_pow.md#frag-8510b8d3)
-- [`RealPlace.subframeCols`, `RealPlace.subframeBlock`](21-RealPlace.subframeCols-and-1-more.md#frag-8aabcff0)
-- [`apply_eq_frameVector_dotProduct`](31-apply_eq_frameVector_dotProduct.md#frag-e6bcc643)
 <!-- /frag:links -->
 
 <a id="frag-076b2876"></a>
 ## 1 · `RealPlace.subframeIndex` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c3fb0b8eeb9d noted=c3fb0b8eeb9d -->

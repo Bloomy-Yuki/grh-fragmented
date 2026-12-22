@@ -68,7 +68,7 @@
 | 56 | [`periodLift_injective`](56-periodLift_injective.md) | theorem | 1162–1178 | — | — | ⬜ | *not described yet* |
 | 57 | [`twistFactor_ne_zero`](57-twistFactor_ne_zero.md) | theorem | 1181–1191 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [NormOfChain.lean](../../../Determinant/Chain/NormOfChain.lean/README.md) · [GluedForms.lean](../GluedForms.lean/README.md) · [ProductsSpan.lean](../ProductsSpan.lean/README.md) · [PeriodsOfFalseLifts.lean](../../FalseLifts/PeriodsOfFalseLifts.lean/README.md) · [SpanningTheorem.lean](../../../Spanning/SecondMoment/SpanningTheorem.lean/README.md)
+**Uses files:** [`src/New/Determinant/Chain/NormOfChain.lean`](../../../Determinant/Chain/NormOfChain.lean/README.md) · [`src/New/OneLift/ComparisonOperator/GluedForms.lean`](../GluedForms.lean/README.md) · [`src/New/OneLift/ComparisonOperator/ProductsSpan.lean`](../ProductsSpan.lean/README.md) · [`src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`](../../FalseLifts/PeriodsOfFalseLifts.lean/README.md) · [`src/New/Spanning/SecondMoment/SpanningTheorem.lean`](../../../Spanning/SecondMoment/SpanningTheorem.lean/README.md)
 
-**Used by files:** [LiftVolumeHeight.lean](../../LiftVolumeHeight.lean/README.md)
+**Used by files:** [`src/New/OneLift/LiftVolumeHeight.lean`](../../LiftVolumeHeight.lean/README.md)
 <!-- /frag:index -->

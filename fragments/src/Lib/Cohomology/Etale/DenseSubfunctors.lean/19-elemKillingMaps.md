@@ -39,16 +39,16 @@ content_hash: 167040e5cc9e
 - [`reprBy`, `H.map`, `reprFunctor`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`HasPartitions.hasZariskiDescent`](24-HasPartitions.hasZariskiDescent.md#frag-02719c0d)
-- [`HasPartitions.isCohomDense_partition`](23-HasPartitions.isCohomDense_partition.md#frag-1bf1ea91)
 - [`preimage_pointMap_elemKillingMaps_sup`](20-preimage_pointMap_elemKillingMaps_sup.md#frag-4176e0e8)
+- [`HasPartitions.isCohomDense_partition`](23-HasPartitions.isCohomDense_partition.md#frag-40e0bfd6)
+- [`HasPartitions.hasZariskiDescent`](24-HasPartitions.hasZariskiDescent.md#frag-02719c0d)
 <!-- /frag:links -->
 
 <a id="frag-d4c8f2d1"></a>
 ## 1 · `elemKillingMaps` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b7a88c1d6444 noted=b7a88c1d6444 -->

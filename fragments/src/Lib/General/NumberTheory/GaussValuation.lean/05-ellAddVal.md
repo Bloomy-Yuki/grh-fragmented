@@ -43,14 +43,14 @@ content_hash: 3b9f40ce4d34
 - [`ellVal_val_mul`](03-ellVal_val_mul.md#frag-136631f7)
 
 **Used by:**
-- [`ellVal_add_eq_min_of_ne`, `le_ellVal_sum`, `min_ellVal_le_ellVal_sub`, `ellAddVal_apply`](06-ellAddVal_apply-and-9-more.md#frag-0bb6a143)
+- [`ellAddVal_apply`, `min_ellVal_le_ellVal_sub`, `ellVal_add_eq_min_of_ne`, `le_ellVal_sum`](06-ellAddVal_apply-and-9-more.md#frag-79de5cd4)
 <!-- /frag:links -->
 
 <a id="frag-2c5c612f"></a>
 ## 1 · `ellAddVal` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6f1affbd2147 noted=6f1affbd2147 -->

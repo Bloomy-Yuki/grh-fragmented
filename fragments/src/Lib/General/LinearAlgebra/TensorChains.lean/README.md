@@ -32,7 +32,7 @@
 | 20 | [`map_ofPairs`](20-map_ofPairs.md) | lemma | 293–309 | — | — | ⬜ | *not described yet* |
 | 21 | [`New.tensor_eq_zero_of_separating`](21-New.tensor_eq_zero_of_separating.md) | lemma | 312–345 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Base.lean](../../../Base.lean/README.md)
+**Uses files:** [`src/Lib/Base.lean`](../../../Base.lean/README.md)
 
-**Used by files:** [TraceLimit.lean](../../../PadicHodge/Limit/TraceLimit.lean/README.md) · [TwoEdges.lean](../../../Weil/DualPair/TwoEdges.lean/README.md) · [FixedLines.lean](../../../../New/Spanning/Frames/FixedLines.lean/README.md) · [LiftLawsModuloN.lean](../../../../New/UpperBound/Objects/LiftLawsModuloN.lean/README.md) · [AdmissibleCombinations.lean](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/README.md)
+**Used by files:** [`src/Lib/PadicHodge/Limit/TraceLimit.lean`](../../../PadicHodge/Limit/TraceLimit.lean/README.md) · [`src/Lib/Weil/DualPair/TwoEdges.lean`](../../../Weil/DualPair/TwoEdges.lean/README.md) · [`src/New/Spanning/Frames/FixedLines.lean`](../../../../New/Spanning/Frames/FixedLines.lean/README.md) · [`src/New/UpperBound/Objects/LiftLawsModuloN.lean`](../../../../New/UpperBound/Objects/LiftLawsModuloN.lean/README.md) · [`src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/README.md)
 <!-- /frag:index -->

@@ -48,10 +48,10 @@ content_hash: d0560e1412cc
 - [`linearIndependent_algHom_coord`](../../Crystalline/HodgeTateJumps.lean/27-linearIndependent_algHom_coord.md#frag-98a574ee) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 
 **Used by:**
+- [`isCrystalline_of_trace_limit`](18-isCrystalline_of_trace_limit.md#frag-cc40d147)
 - [`finite_setOf_jump_ne_zero`](../TraceLimit.lean/12-finite_setOf_jump_ne_zero.md#frag-34640d0f) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`tendsto_jump`](../TraceLimit.lean/20-tendsto_jump.md#frag-63a6123f) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`isKilledBy`](../TraceLimit.lean/25-isKilledBy.md#frag-89ffec65) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`isCrystalline_of_trace_limit`](18-isCrystalline_of_trace_limit.md#frag-cc40d147)
 <!-- /frag:links -->
 
 <a id="frag-5f9744d5"></a>

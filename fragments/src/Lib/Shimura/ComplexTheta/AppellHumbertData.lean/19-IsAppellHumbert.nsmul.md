@@ -39,16 +39,16 @@ content_hash: ab7d205bdf31
 - [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)
 
 **Used by:**
-- [`normBall_pow_pow`](../../ThetaNormality/NormalGeneration.lean/18-normBall_pow_pow.md#frag-67bae84c) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`IsAppellHumbert.finrank_thetaSpace_nsmul`](../../../CM/Sigma/Basic.lean/12-IsAppellHumbert.finrank_thetaSpace_nsmul.md#frag-99768220) · `src/Lib/CM/Sigma/Basic.lean`
 - [`normBall_pow`](../../ThetaNormality/NormalGeneration.lean/17-normBall_pow.md#frag-a54f86c3) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`normBall_pow_pow`](../../ThetaNormality/NormalGeneration.lean/18-normBall_pow_pow.md#frag-67bae84c) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 <!-- /frag:links -->
 
 <a id="frag-de5da256"></a>
 ## 1 · `IsAppellHumbert.nsmul` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0f6428f7ef4e noted=0f6428f7ef4e -->

@@ -49,10 +49,10 @@ content_hash: 640a1cbe7dc3
 - [`reduction_levelModulus_eq_zero_iff`](11-reduction_levelModulus_eq_zero_iff.md#frag-8c2b5fb1)
 
 **Used by:**
-- [`rowFixingLevel_le_levelOf`](21-rowFixingLevel_le_levelOf.md#frag-0bb8f8c7)
-- [`reduceAt_liftMod_congruenceGroup`](24-reduceAt_liftMod_congruenceGroup.md#frag-4bf86cff)
 - [`normalizedDescent_classForm_mul`](../GluedForms.lean/07-normalizedDescent_classForm_mul.md#frag-88306145) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`prod_twist_det_eq_inv_mul_charOfTamePart`](../GluedForms.lean/08-prod_twist_det_eq_inv_mul_charOfTamePart.md#frag-9f6c1015) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`rowFixingLevel_le_levelOf`](21-rowFixingLevel_le_levelOf.md#frag-0bb8f8c7)
+- [`reduceAt_liftMod_congruenceGroup`](24-reduceAt_liftMod_congruenceGroup.md#frag-4bf86cff)
 <!-- /frag:links -->
 
 <a id="frag-c1dbb131"></a>

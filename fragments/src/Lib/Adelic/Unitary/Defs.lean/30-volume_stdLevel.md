@@ -46,7 +46,7 @@ content_hash: e9b8aeb7c008
 ## 1 · `volume_stdLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8553ccc8e2bc noted=8553ccc8e2bc -->

@@ -35,7 +35,7 @@
 | 23 | [`IsChainDatum.isInvariant_plainTensor`](23-IsChainDatum.isInvariant_plainTensor.md) | lemma | 419–447 | — | — | ⬜ | *not described yet* |
 | 24 | [`IsChainDatum.isWeakChainDatum`](24-IsChainDatum.isWeakChainDatum.md) | lemma | 450–472 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ChainValuation.lean](../ChainValuation.lean/README.md)
+**Uses files:** [`src/New/UpperBound/Divisibility/ChainValuation.lean`](../ChainValuation.lean/README.md)
 
-**Used by files:** [ValuationAtLevel.lean](../ValuationAtLevel.lean/README.md) · [ArchimedeanSize.lean](../../Size/ArchimedeanSize.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Divisibility/ValuationAtLevel.lean`](../ValuationAtLevel.lean/README.md) · [`src/New/UpperBound/Size/ArchimedeanSize.lean`](../../Size/ArchimedeanSize.lean/README.md)
 <!-- /frag:index -->

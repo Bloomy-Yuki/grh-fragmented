@@ -56,7 +56,7 @@ content_hash: e57e4948c974
 ## 1 · `Space.dataInner_omega_of_mem_maxCompact` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e74bbbf70b0 noted=7e74bbbf70b0 -->

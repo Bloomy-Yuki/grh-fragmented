@@ -50,7 +50,7 @@ content_hash: 130dbbe4a4c0
 ## 1 · `surjective_and_map_eq_zero_of_quotient_sieve` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6ff9bc074c46 noted=6ff9bc074c46 -->

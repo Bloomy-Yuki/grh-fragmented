@@ -31,7 +31,7 @@
 | 19 | [`IsRepOfType.twist_avatar`](19-IsRepOfType.twist_avatar.md) | theorem | 586–666 | — | — | ⬜ | *not described yet* |
 | 20 | [`isRepOfType_of_hasProductLabel`](20-isRepOfType_of_hasProductLabel.md) | theorem | 669–742 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SelmerHypotheses.lean](../SelmerHypotheses.lean/README.md) · [TwistedRatio.lean](../../../OneLift/HeckeValues/TwistedRatio.lean/README.md)
+**Uses files:** [`src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`](../SelmerHypotheses.lean/README.md) · [`src/New/OneLift/HeckeValues/TwistedRatio.lean`](../../../OneLift/HeckeValues/TwistedRatio.lean/README.md)
 
-**Used by files:** [RowsAndColumnsFromLabels.lean](../RowsAndColumnsFromLabels.lean/README.md) · [MainSummands.lean](../../Selmer/MainSummands.lean/README.md)
+**Used by files:** [`src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`](../RowsAndColumnsFromLabels.lean/README.md) · [`src/New/Congruences/Selmer/MainSummands.lean`](../../Selmer/MainSummands.lean/README.md)
 <!-- /frag:index -->

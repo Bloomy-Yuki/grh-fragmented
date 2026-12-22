@@ -45,20 +45,20 @@ content_hash: 987ded11b791
 
 **Used by:**
 - [`exists_colLattice_eq_of_submoduleIndex_ne_zero`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/25-exists_colLattice_eq_of_submoduleIndex_ne_zero.md#frag-33d65918) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`submoduleIndex_smul_intVectors`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/12-submoduleIndex_smul_intVectors.md#frag-349e9087) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`submoduleIndex_colLattice_gram_transpose`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/07-submoduleIndex_colLattice_gram_transpose.md#frag-63ddb055) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`exists_colLattice_mul_eq_of_le`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/27-exists_colLattice_mul_eq_of_le.md#frag-6a928a00) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 - [`submoduleIndex_colLattice_mul`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/06-submoduleIndex_colLattice_mul.md#frag-74ef3a0b) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`sublatticeDiscriminant_mul_index_sq_le`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/13-sublatticeDiscriminant_mul_index_sq_le.md#frag-86b11267) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
-- [`exists_basis_mulVec_mem_ideleM_smul`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/25-exists_basis_mulVec_mem_ideleM_smul.md#frag-97764962) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`submoduleIndex_colLattice_gram_transpose`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/07-submoduleIndex_colLattice_gram_transpose.md#frag-63ddb055) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`encard_le_of_vecMul_mem_smul`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/15-encard_le_of_vecMul_mem_smul.md#frag-e49bcc6e) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
+- [`exists_basis_mulVec_mem_ideleM_smul`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/25-exists_basis_mulVec_mem_ideleM_smul.md#frag-97764962) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`sublatticeDiscriminant_mul_index_sq_le`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/13-sublatticeDiscriminant_mul_index_sq_le.md#frag-86b11267) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
+- [`submoduleIndex_smul_intVectors`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/12-submoduleIndex_smul_intVectors.md#frag-349e9087) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-e51b5e45"></a>
 ## 1 · `submoduleIndex_colLattice_intVectors` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9aeb7238ed00 noted=9aeb7238ed00 -->

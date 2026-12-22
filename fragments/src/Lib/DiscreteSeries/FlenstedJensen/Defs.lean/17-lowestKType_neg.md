@@ -50,7 +50,7 @@ content_hash: 89ca1367d504
 ## 1 · `lowestKType_neg` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b7b07dd8e153 noted=b7b07dd8e153 -->

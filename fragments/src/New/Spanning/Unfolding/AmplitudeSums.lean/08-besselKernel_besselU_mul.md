@@ -44,9 +44,9 @@ content_hash: 95ed5fc867ae
 - [`besselFn_ratToInf_mul`](../BesselLevelStructure.lean/17-besselFn_ratToInf_mul.md#frag-2c051474) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 
 **Used by:**
-- [`integral_besselKernel_eq_zero_of_not_charsAgree`](../Climbing.lean/31-integral_besselKernel_eq_zero_of_not_charsAgree.md#frag-3f378164) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`besselOrbitalIntegral_ratToInf_besselU_mul`](../../MainTerm/GlobalToLocal.lean/29-besselOrbitalIntegral_ratToInf_besselU_mul.md#frag-4f361d96) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`amplitudeSum_besselU_mul`](35-amplitudeSum_besselU_mul.md#frag-e94ddbc3)
+- [`integral_besselKernel_eq_zero_of_not_charsAgree`](../Climbing.lean/31-integral_besselKernel_eq_zero_of_not_charsAgree.md#frag-3f378164) · `src/New/Spanning/Unfolding/Climbing.lean`
 <!-- /frag:links -->
 
 <a id="frag-2ee3361a"></a>

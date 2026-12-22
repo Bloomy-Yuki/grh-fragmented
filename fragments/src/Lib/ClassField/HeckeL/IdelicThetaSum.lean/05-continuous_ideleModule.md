@@ -47,7 +47,7 @@ content_hash: 312243aa329f
 ## 1 · `continuous_ideleModule` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e21c7deca0e1 noted=e21c7deca0e1 -->

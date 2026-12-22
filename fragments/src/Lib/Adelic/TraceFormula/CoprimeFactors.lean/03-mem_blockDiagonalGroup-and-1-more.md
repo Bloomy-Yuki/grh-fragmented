@@ -43,8 +43,8 @@ content_hash: d4f3eb350217
 - [`mul_mul_one_sub_mem_upperBlocks`](../../../General/LinearAlgebra/IdempotentRadical.lean/03-mem_upperBlocks_iff-and-4-more.md#frag-dbc80176) · `src/Lib/General/LinearAlgebra/IdempotentRadical.lean`
 
 **Used by:**
-- [`diagonal_blocks_mul_radical`](05-diagonal_blocks_mul_radical.md#frag-a04fd810)
 - [`conj_mem_range_radicalHom`](04-conj_mem_range_radicalHom.md#frag-cc163378)
+- [`diagonal_blocks_mul_radical`](05-diagonal_blocks_mul_radical.md#frag-a04fd810)
 - [`isSlice_blockLocus`](38-isSlice_blockLocus.md#frag-e9168825)
 - [`radicalHom_sub_eq`](11-radicalHom_sub_eq.md#frag-874452a2)
 - [`isConj_mul_self_of_mem_range_radicalHom`](16-isConj_mul_self_of_mem_range_radicalHom.md#frag-c7fd428f)

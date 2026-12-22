@@ -40,9 +40,9 @@ content_hash: 5434d9039857
 - [`DiscreteSeries.neg_sum_abs_le_and_le_sum_abs`](../../../General/LinearAlgebra/MinorProducts.lean/02-DiscreteSeries.neg_sum_abs_le_and_le_sum_abs-and-2-more.md#frag-14703ad5) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 
 **Used by:**
-- [`holMinors_oppBorel_mul_mul_borel`](18-holMinors_oppBorel_mul_mul_borel.md#frag-60485062)
 - [`isHolOfWeight_holMinorsPi`](06-isHolOfWeight_holMinorsPi.md#frag-619de5e2)
 - [`IsHolOfWeight.circle_mean_holMinorsPi`](07-IsHolOfWeight.circle_mean_holMinorsPi.md#frag-70261ec4)
+- [`holMinors_oppBorel_mul_mul_borel`](18-holMinors_oppBorel_mul_mul_borel.md#frag-60485062)
 <!-- /frag:links -->
 
 <a id="frag-91142ac5"></a>

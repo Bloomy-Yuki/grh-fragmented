@@ -51,12 +51,12 @@ content_hash: 80b36db12edd
 
 **Used by:**
 - [`lintegral_headSumNormSq_eq`](11-lintegral_headSumNormSq_eq.md#frag-0f617c88)
-- [`exists_isCompact_fiberPairing_support`](17-exists_isCompact_fiberPairing_support.md#frag-16bfaaf0)
 - [`sum_fiberPairing_nonneg`](12-sum_fiberPairing_nonneg.md#frag-2224d933)
-- [`eventually_fiberPairing_eq`](19-eventually_fiberPairing_eq.md#frag-236e3a2f)
-- [`continuous_lastEntryDensity`](24-continuous_lastEntryDensity.md#frag-7dccfdde)
-- [`floorForm_top_eq_integral_floorQuadric`](21-floorForm_top_eq_integral_floorQuadric.md#frag-93409f3e)
 - [`fiberPairing_mulVec`](16-fiberPairing_mulVec.md#frag-9761094f)
+- [`exists_isCompact_fiberPairing_support`](17-exists_isCompact_fiberPairing_support.md#frag-16bfaaf0)
+- [`eventually_fiberPairing_eq`](19-eventually_fiberPairing_eq.md#frag-236e3a2f)
+- [`floorForm_top_eq_integral_floorQuadric`](21-floorForm_top_eq_integral_floorQuadric.md#frag-93409f3e)
+- [`continuous_lastEntryDensity`](24-continuous_lastEntryDensity.md#frag-7dccfdde)
 <!-- /frag:links -->
 
 <a id="frag-d34bbb90"></a>

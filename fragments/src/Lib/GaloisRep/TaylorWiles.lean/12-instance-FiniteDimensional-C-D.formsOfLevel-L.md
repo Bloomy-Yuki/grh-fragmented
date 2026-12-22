@@ -59,7 +59,7 @@ content_hash: 6fefa1b188e5
 ## 1 · `instance : FiniteDimensional ℂ (D.formsOfLevel L)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=88b56a090a7a noted=88b56a090a7a -->

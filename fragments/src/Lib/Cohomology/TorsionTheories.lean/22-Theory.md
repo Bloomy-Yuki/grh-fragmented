@@ -42,30 +42,30 @@ content_hash: 9c468655a5b6
 - [`killingMaps`](21-IdealFamily-and-1-more.md#frag-8647e036)
 
 **Used by:**
-- [`exists_move_kernel_of_eq_imp_eq`](../../PadicComparison/Duality/LineIntegration.lean/08-exists_move_kernel_of_eq_imp_eq.md#frag-06d2c064) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`code`](../ProjectiveLine/TiltedLineFormula.lean/17-TorsionCoeff.sliceEquiv_mulClass.md#frag-10ed9c51) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`Theory.locallyConstant`](31-Theory.locallyConstant.md#frag-2195e6c8)
 - [`Theory.mulClass_congr_of_eq_on_zeros`](../ProjectiveLine/ChernClass.lean/21-Theory.mulClass_congr_of_eq_on_zeros.md#frag-357fe474) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`isLerayHirschBasis_lineBasis_of_basis`](../ProjectiveLine/ConstantLineFormula.lean/02-isLerayHirschBasis_lineBasis_of_basis.md#frag-39a15332) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`oneLocConst`](32-oneLocConst.md#frag-48d7d632)
-- [`exists_move_kernel`](../../PadicComparison/Duality/LineIntegration.lean/09-exists_move_kernel.md#frag-5aa0d187) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`topPoints`](../../PadicComparison/Duality/LineIntegration.lean/02-projLinePow.component-and-3-more.md#frag-6119e1c7) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`LineStage`](../../PadicComparison/Duality/LineIntegration.lean/19-LineStage.md#frag-7a6c8cbc) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`hasLineFormula_of_lerayHirsch_ne_zero`](../ProjectiveLine/ConstantLineFormula.lean/14-hasLineFormula_of_lerayHirsch_ne_zero.md#frag-91d68b19) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`tiltTheory`](../../PadicComparison/Primitive/PeriodCoefficients.lean/23-tiltTheory.md#frag-b101fe2c) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`extendToZeros_naturality`](../../PadicComparison/Duality/LineIntegration.lean/06-extendToZeros_naturality.md#frag-c48d12ff) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`hasLineFormula_locallyConstant`](../ProjectiveLine/ConstantLineFormula.lean/15-hasLineFormula_locallyConstant.md#frag-dedec35f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`Theory.onElements`](34-Theory.onElements.md#frag-e8a6de4e)
+- [commands](../ProjectiveLine/TiltedLineFormula.lean/17-TorsionCoeff.sliceEquiv_mulClass.md#frag-10ed9c51) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`hasLineFormula_tiltTheory`](../ProjectiveLine/TiltedLineFormula.lean/24-hasLineFormula_tiltTheory.md#frag-ecf7052f) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`Theory.locallyConstant`](31-Theory.locallyConstant.md#frag-2195e6c8)
+- [`oneLocConst`](32-oneLocConst.md#frag-48d7d632)
+- [`Theory.onElements`](34-Theory.onElements.md#frag-e8a6de4e)
+- [`topPoints`](../../PadicComparison/Duality/LineIntegration.lean/02-projLinePow.component-and-3-more.md#frag-6119e1c7) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`extendToZeros_naturality`](../../PadicComparison/Duality/LineIntegration.lean/06-extendToZeros_naturality.md#frag-c48d12ff) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`exists_move_kernel_of_eq_imp_eq`](../../PadicComparison/Duality/LineIntegration.lean/08-exists_move_kernel_of_eq_imp_eq.md#frag-06d2c064) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`exists_move_kernel`](../../PadicComparison/Duality/LineIntegration.lean/09-exists_move_kernel.md#frag-5aa0d187) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`ComparedTheory`](../../PadicComparison/Duality/LineIntegration.lean/18-ComparedTheory.md#frag-f80e9b25) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`LineStage`](../../PadicComparison/Duality/LineIntegration.lean/19-LineStage.md#frag-7a6c8cbc) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`NaturalOp`](../../PadicComparison/Duality/LineIntegration.lean/20-NaturalOp.md#frag-fa3d0d8a) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`tiltTheory`](../../PadicComparison/Primitive/PeriodCoefficients.lean/23-tiltTheory.md#frag-b101fe2c) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-faff0a9f"></a>
 ## 1 · `Theory` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ac7b7abcc61d noted=ac7b7abcc61d -->

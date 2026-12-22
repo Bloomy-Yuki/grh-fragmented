@@ -40,32 +40,32 @@ content_hash: ea71e2f3cb90
 - [`exists_generator`](17-exists_generator.md#frag-e4fde767)
 
 **Used by:**
-- [`Modulus.vacTranslate`, `Modulus.flipScalar`](../Flip.lean/13-Modulus.flipScalar-and-1-more.md#frag-03ccc84f) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`primAddChar_reduction`](32-primAddChar_reduction-and-1-more.md#frag-0e82a532)
-- [`Modulus.vacTranslate_eq_schrodingerOp_boxIndicator`](../Flip.lean/14-Modulus.vacTranslate_eq_schrodingerOp_boxIndicator.md#frag-1204986a) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`generator_spec`, `valued_generator`, `generator_mem`, `reduction_eq_zero_iff_generator_inv_mul_mem`, `generator_apply_of_notMem`](21-generator_mem-and-5-more.md#frag-1636f9bd)
+- [`exists_rho_finVec_vacElem_eq_sum_modDatum`](../../../General/Algebra/LevelModulus.lean/14-exists_rho_finVec_vacElem_eq_sum_modDatum.md#frag-8c6cf82f) · `src/Lib/General/Algebra/LevelModulus.lean`
+- [`isGenerator_generator`](19-isGenerator_generator-and-3-more.md#frag-fbbb9954)
+- [`generator_mem`, `generator_apply_of_notMem`, `reduction_eq_zero_iff_generator_inv_mul_mem`, `generator_spec`, `valued_generator`](21-generator_mem-and-5-more.md#frag-5aa32aea)
+- [`reduction_congr`](22-reduction_congr.md#frag-8bd5b3a1)
 - [`liftFn_single`](24-liftFn_single.md#frag-1a7d9c27)
-- [`schrodingerOp_single_eq_mean_translate_projOn`](35-schrodingerOp_single_eq_mean_translate_projOn.md#frag-3a157154)
-- [`schrodingerOp_char_eq_translate_projOn`](34-schrodingerOp_char_eq_translate_projOn.md#frag-3b7ced50)
+- [`exists_isPrimitive_addChar`](30-exists_isPrimitive_addChar.md#frag-6c4568b7)
+- [`primAddChar_reduction`](32-primAddChar_reduction-and-1-more.md#frag-0e82a532)
+- [`schrodingerOp_char_eq_translate_projOn`](34-schrodingerOp_char_eq_translate_projOn.md#frag-a770bd29)
+- [`schrodingerOp_single_eq_mean_translate_projOn`](35-schrodingerOp_single_eq_mean_translate_projOn.md#frag-d0fe9d77)
+- [`Modulus.flipScalar`, `Modulus.vacTranslate`](../Flip.lean/13-Modulus.flipScalar-and-1-more.md#frag-8c06e3d6) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`Modulus.vacTranslate_eq_schrodingerOp_boxIndicator`](../Flip.lean/14-Modulus.vacTranslate_eq_schrodingerOp_boxIndicator.md#frag-1204986a) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`Modulus.finIdeleAbs_generator`](../Flip.lean/15-Modulus.finIdeleAbs_generator.md#frag-6865b48b) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`Modulus.exists_pairWeil_vacTranslate`](../Flip.lean/16-Modulus.exists_pairWeil_vacTranslate.md#frag-b13d8f7a) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`Modulus.flipCoords_map_vacTranslate`](../Flip.lean/17-Modulus.flipCoords_map_vacTranslate.md#frag-9fdeec8c) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`Modulus.exists_modKernel_flip`](../Flip.lean/18-Modulus.exists_modKernel_flip.md#frag-65f826fb) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`dataInner_traceChar`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/05-dataInner_traceChar.md#frag-ff0dd5aa) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`chosenIdele`](../../../../New/UpperBound/Objects/Rows.lean/08-chosenIdele.md#frag-f3545908) · `src/New/UpperBound/Objects/Rows.lean`
 - [`star_idem_smul_mem_translations`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/36-star_idem_smul_mem_translations.md#frag-40143395) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`isAdmissibleCombination_schrodingerOp_of_reduction`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/37-isAdmissibleCombination_schrodingerOp_of_reduction.md#frag-552cf96c) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
-- [`Modulus.exists_modKernel_flip`](../Flip.lean/18-Modulus.exists_modKernel_flip.md#frag-65f826fb) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`Modulus.finIdeleAbs_generator`](../Flip.lean/15-Modulus.finIdeleAbs_generator.md#frag-6865b48b) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`exists_isPrimitive_addChar`](30-exists_isPrimitive_addChar.md#frag-6c4568b7)
-- [`reduction_congr`](22-reduction_congr.md#frag-8bd5b3a1)
-- [`exists_rho_finVec_vacElem_eq_sum_modDatum`](../../../General/Algebra/LevelModulus.lean/14-exists_rho_finVec_vacElem_eq_sum_modDatum.md#frag-8c6cf82f) · `src/Lib/General/Algebra/LevelModulus.lean`
-- [`Modulus.flipCoords_map_vacTranslate`](../Flip.lean/17-Modulus.flipCoords_map_vacTranslate.md#frag-9fdeec8c) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`Modulus.exists_pairWeil_vacTranslate`](../Flip.lean/16-Modulus.exists_pairWeil_vacTranslate.md#frag-b13d8f7a) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`chosenIdele`](../../../../New/UpperBound/Objects/Rows.lean/08-chosenIdele.md#frag-f3545908) · `src/New/UpperBound/Objects/Rows.lean`
-- [`isGenerator_generator`](19-isGenerator_generator-and-3-more.md#frag-fbbb9954)
-- [`dataInner_traceChar`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/05-dataInner_traceChar.md#frag-ff0dd5aa) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-c5fea6a4"></a>
 ## 1 · `generator` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d86415758196 noted=d86415758196 -->

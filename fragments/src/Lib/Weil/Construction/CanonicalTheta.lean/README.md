@@ -21,7 +21,7 @@
 | 9 | [`vacElem_apply_eq_prod_lineTheta`](09-vacElem_apply_eq_prod_lineTheta.md) | lemma | 187–197 | — | — | ⬜ | *not described yet* |
 | 10 | [`theta_boxProd`](10-theta_boxProd.md) | lemma | 200–242 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Landherr.lean](../../../Adelic/Landherr.lean/README.md) · [ThetaInvariance.lean](../../MixedModel/ThetaInvariance.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Landherr.lean`](../../../Adelic/Landherr.lean/README.md) · [`src/Lib/Weil/MixedModel/ThetaInvariance.lean`](../../MixedModel/ThetaInvariance.lean/README.md)
 
-**Used by files:** [FiniteAction.lean](../../DualPair/FiniteAction.lean/README.md) · [IntegralVacuum.lean](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/README.md)
+**Used by files:** [`src/Lib/Weil/DualPair/FiniteAction.lean`](../../DualPair/FiniteAction.lean/README.md) · [`src/New/Derivatives/Vacuum/IntegralVacuum.lean`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/README.md)
 <!-- /frag:index -->

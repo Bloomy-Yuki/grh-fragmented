@@ -38,8 +38,8 @@ content_hash: c2e47e0d782f
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsClassFunction.exists_eq_mul_groupAlgElem_mul`](38-IsClassFunction.exists_eq_mul_groupAlgElem_mul.md#frag-8025c566)
 - [`exists_isChar_trace_block`](28-exists_isChar_trace_block.md#frag-c16bf554)
+- [`IsClassFunction.exists_eq_mul_groupAlgElem_mul`](38-IsClassFunction.exists_eq_mul_groupAlgElem_mul.md#frag-8025c566)
 <!-- /frag:links -->
 
 <a id="frag-3043889b"></a>

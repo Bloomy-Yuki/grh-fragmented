@@ -43,9 +43,9 @@ content_hash: 4ca37772a382
 - [`IsHermitianInvolution`](../../../General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`hasFDerivAt_unitary_factor_of_mem_openOrbit`](../../FlenstedJensen/FlagDensities.lean/12-hasFDerivAt_unitary_factor_of_mem_openOrbit.md#frag-2dd8ec50) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`HCParam.IsKHighest.differentiableAt_coeffMap_expU`](22-HCParam.IsKHighest.differentiableAt_coeffMap_expU.md#frag-3159d387)
 - [`openOrbit_mem_nhds`](../../FlenstedJensen/FlagDensities.lean/11-openOrbit_mem_nhds.md#frag-78570165) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`hasFDerivAt_unitary_factor_of_mem_openOrbit`](../../FlenstedJensen/FlagDensities.lean/12-hasFDerivAt_unitary_factor_of_mem_openOrbit.md#frag-2dd8ec50) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`HCParam.IsKHighest.differentiableAt_coeffMap_expU`](22-HCParam.IsKHighest.differentiableAt_coeffMap_expU.md#frag-aeafa599)
 - [`HCParam.IsKHighest.isHolOfWeight_coeffMap`](23-HCParam.IsKHighest.isHolOfWeight_coeffMap.md#frag-aaab03d3)
 <!-- /frag:links -->
 

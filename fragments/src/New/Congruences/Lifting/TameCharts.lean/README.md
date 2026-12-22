@@ -27,7 +27,7 @@
 | 15 | [Short theorems: `pow_smul_z_eq_pow_mul`, `exists_coe_eq_of_pow_eq_p`](15-pow_smul_z_eq_pow_mul-and-1-more.md) | theorems | 579–594 | — | — | ⬜ | *not described yet* |
 | 16 | [`exists_tameChart`](16-exists_tameChart.md) | lemma | 597–666 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CupProductBound.lean](../CupProductBound.lean/README.md)
+**Uses files:** [`src/New/Congruences/Lifting/CupProductBound.lean`](../CupProductBound.lean/README.md)
 
-**Used by files:** [CupOrthogonalityBounds.lean](../CupOrthogonalityBounds.lean/README.md)
+**Used by files:** [`src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`](../CupOrthogonalityBounds.lean/README.md)
 <!-- /frag:index -->

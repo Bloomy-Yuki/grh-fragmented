@@ -45,12 +45,12 @@ content_hash: 1fe717cbd311
 **Used by:**
 - [`Rep.integrated_tmul`](29-Rep.integrated_tmul.md#frag-185ce396)
 - [`OrthogonalSum.tmul_apply`](25-OrthogonalSum.tmul_apply.md#frag-3ce41453)
-- [`OrthogonalSum.norm_tmul`](27-OrthogonalSum.norm_tmul.md#frag-6990ae07)
-- [`OrthogonalSum.exists_restriction`](32-OrthogonalSum.exists_restriction.md#frag-6e578590)
-- [`OrthogonalSum.weilRep_tmul`](28-OrthogonalSum.weilRep_tmul.md#frag-73d0f347)
-- [`OrthogonalSum.heisenbergOp_tmul`, `OrthogonalSum.heisenbergOp_equiv_vacElem`](31-OrthogonalSum.heisenbergOp_tmul-and-1-more.md#frag-a206826a)
-- [`OrthogonalSum.tmul_vacElem`](30-OrthogonalSum.tmul_vacElem.md#frag-a6e87acd)
 - [`OrthogonalSum.modelInner_tmul`](26-OrthogonalSum.modelInner_tmul.md#frag-c017a811)
+- [`OrthogonalSum.norm_tmul`](27-OrthogonalSum.norm_tmul.md#frag-6990ae07)
+- [`OrthogonalSum.weilRep_tmul`](28-OrthogonalSum.weilRep_tmul.md#frag-73d0f347)
+- [`OrthogonalSum.tmul_vacElem`](30-OrthogonalSum.tmul_vacElem.md#frag-a6e87acd)
+- [`OrthogonalSum.heisenbergOp_tmul`, `OrthogonalSum.heisenbergOp_equiv_vacElem`](31-OrthogonalSum.heisenbergOp_tmul-and-1-more.md#frag-a206826a)
+- [`OrthogonalSum.exists_restriction`](32-OrthogonalSum.exists_restriction.md#frag-cd9b3ff9)
 <!-- /frag:links -->
 
 <a id="frag-44cf7cde"></a>

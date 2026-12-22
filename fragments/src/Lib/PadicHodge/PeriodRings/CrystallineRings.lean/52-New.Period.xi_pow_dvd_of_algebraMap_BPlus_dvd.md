@@ -54,7 +54,7 @@ content_hash: 51361ebc60f4
 ## 1 · `New.Period.xi_pow_dvd_of_algebraMap_BPlus_dvd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=301186b0f315 noted=301186b0f315 -->

@@ -43,22 +43,22 @@ content_hash: 16cf61a80a96
 - [`norm_dsCoeff_sq_mul_det_pow_le_one`](10-norm_dsCoeff_sq_mul_det_pow_le_one.md#frag-b6a7085c)
 
 **Used by:**
-- [`norm_dsCoeffInFrame_le`](../../../../New/Spanning/Bessel/LargeFunction.lean/22-norm_dsCoeffInFrame_le.md#frag-1715bf93) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`New.Orbital.integrable_mul_dsCoeff_conj`](../../Character/MultiplicityOrbitalIntegral.lean/10-New.Orbital.integrable_mul_dsCoeff_conj.md#frag-339b9584) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`New.Exchange.norm_dsCoeff_translate_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/06-New.Exchange.norm_dsCoeff_translate_le.md#frag-6429c22f) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
-- [`IsLaplaceDatum.norm_laplaceIntegrand_le_pow`](../../../../New/Appendix/DiscreteSeries/Periods.lean/15-IsLaplaceDatum.norm_laplaceIntegrand_le_pow.md#frag-6972d8ac) · `src/New/Appendix/DiscreteSeries/Periods.lean`
-- [`New.Exchange.norm_typeKernel_inv_mul_sub_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/09-New.Exchange.norm_typeKernel_inv_mul_sub_le.md#frag-79c2e432) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`isCuspKernel_typeKernel`](../../../Adelic/AutomorphicForms/RealConvolution.lean/07-isCuspKernel_typeKernel.md#frag-91761c33) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`New.Orbital.integrable_mul_dsCoeff_conj`](../../Character/MultiplicityOrbitalIntegral.lean/10-New.Orbital.integrable_mul_dsCoeff_conj.md#frag-339b9584) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`exists_decay_bound`](18-exists_decay_bound.md#frag-9dca92a9)
+- [`IsLaplaceDatum.norm_laplaceIntegrand_le_pow`](../../../../New/Appendix/DiscreteSeries/Periods.lean/15-IsLaplaceDatum.norm_laplaceIntegrand_le_pow.md#frag-6972d8ac) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`New.Exchange.norm_dsCoeff_translate_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/06-New.Exchange.norm_dsCoeff_translate_le.md#frag-6429c22f) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
+- [`New.Exchange.norm_typeKernel_inv_mul_sub_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/09-New.Exchange.norm_typeKernel_inv_mul_sub_le.md#frag-79c2e432) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`New.Exchange.norm_dsKernel_mul_pow_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/13-New.Exchange.norm_dsKernel_mul_pow_le.md#frag-bb95640a) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`norm_holMinorsPi_mul_pow_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/19-norm_holMinorsPi_mul_pow_le.md#frag-fadebf89) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`norm_dsCoeffInFrame_le`](../../../../New/Spanning/Bessel/LargeFunction.lean/22-norm_dsCoeffInFrame_le.md#frag-1715bf93) · `src/New/Spanning/Bessel/LargeFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-5af1def7"></a>
 ## 1 · `DiscreteSeries.norm_dsCoeff_le_pow` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=233150624a82 noted=233150624a82 -->

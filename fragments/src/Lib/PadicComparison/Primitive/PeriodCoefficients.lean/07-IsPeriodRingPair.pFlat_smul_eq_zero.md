@@ -51,7 +51,7 @@ content_hash: 2f84f81c06ba
 ## 1 · `IsPeriodRingPair.pFlat_smul_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6ab60b7ba19b noted=6ab60b7ba19b -->

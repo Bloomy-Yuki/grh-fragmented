@@ -41,20 +41,20 @@ content_hash: 788f5ab51e5a
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`heightLe_inv_ratio`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/20-heightLe_inv_ratio.md#frag-3705544e) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`norm_integralAlgebraicPart_one_le_one`](../../../../New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean/10-norm_integralAlgebraicPart_one_le_one.md#frag-7bf4b973) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
-- [`place`](../../../../New/Reduction/Lattices/TwistedLattice.lean/02-conj-and-2-more.md#frag-82d431e5) · `src/New/Reduction/Lattices/TwistedLattice.lean`
-- [`exists_groupRingEval_eq_of_isIntegralMeasure`](../../../../New/Congruences/Selmer/LValueSystems.lean/10-exists_groupRingEval_eq_of_isIntegralMeasure.md#frag-eced120c) · `src/New/Congruences/Selmer/LValueSystems.lean`
 - [`New.isAlgebraic_of_norm_complexToCp_le`](../../../General/NumberTheory/PadicLimitsValuation.lean/02-New.isAlgebraic_of_norm_complexToCp_le.md#frag-ff085679) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
-- [`New.GaloisRep.comp_algebraMap_eq_of_isSafe`](../../../GaloisRep/Main/SeedRepresentation.lean/14-New.GaloisRep.comp_algebraMap_eq_of_isSafe.md#frag-2851ed35) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`New.GaloisRep.avatarCompatAt_of_isSplit`](../../Avatar/LocalGlobalCompatibility.lean/04-New.GaloisRep.avatarCompatAt_of_isSplit.md#frag-296b99a6) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
-- [`avatar_localArtin`](../../../PadicHodge/Characters.lean/05-avatar_localArtin.md#frag-29afb8c8) · `src/Lib/PadicHodge/Characters.lean`
-- [`inducesPlacePair_mk`](../../../GaloisRep/WeightCongruence.lean/12-inducesPlacePair_mk.md#frag-33d75e3d) · `src/Lib/GaloisRep/WeightCongruence.lean`
-- [`avatarCompatAt_of_type_eq_zero`](../../../PadicHodge/Characters.lean/49-avatarCompatAt_of_type_eq_zero.md#frag-8790d446) · `src/Lib/PadicHodge/Characters.lean`
-- [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](../../../GaloisRep/Main/SeedRepresentation.lean/21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-ad418236) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`JumpsRelAt.congr`](../../../PadicHodge/Characters.lean/43-JumpsRelAt.congr.md#frag-b689bb67) · `src/Lib/PadicHodge/Characters.lean`
+- [`exists_groupRingEval_eq_of_isIntegralMeasure`](../../../../New/Congruences/Selmer/LValueSystems.lean/10-exists_groupRingEval_eq_of_isIntegralMeasure.md#frag-eced120c) · `src/New/Congruences/Selmer/LValueSystems.lean`
+- [`norm_integralAlgebraicPart_one_le_one`](../../../../New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean/10-norm_integralAlgebraicPart_one_le_one.md#frag-7bf4b973) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`heightLe_inv_ratio`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/20-heightLe_inv_ratio.md#frag-3705544e) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`place`](../../../../New/Reduction/Lattices/TwistedLattice.lean/02-conj-and-2-more.md#frag-82d431e5) · `src/New/Reduction/Lattices/TwistedLattice.lean`
 - [`Variety.exists_twist_algHeckeChar`](../../Avatar/HeckeBaseChange.lean/21-Variety.exists_twist_algHeckeChar.md#frag-dc0db51c) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`New.GaloisRep.avatarCompatAt_of_isSplit`](../../Avatar/LocalGlobalCompatibility.lean/04-New.GaloisRep.avatarCompatAt_of_isSplit.md#frag-296b99a6) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
+- [`New.GaloisRep.comp_algebraMap_eq_of_isSafe`](../../../GaloisRep/Main/SeedRepresentation.lean/14-New.GaloisRep.comp_algebraMap_eq_of_isSafe.md#frag-2851ed35) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](../../../GaloisRep/Main/SeedRepresentation.lean/21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-ad418236) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`New.GaloisRep.exists_place_apart`](../../../GaloisRep/Main/SplitCase.lean/03-New.GaloisRep.exists_place_apart.md#frag-f7495539) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`inducesPlacePair_mk`](../../../GaloisRep/WeightCongruence.lean/12-inducesPlacePair_mk.md#frag-d73ea9a3) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`avatar_localArtin`](../../../PadicHodge/Characters.lean/05-avatar_localArtin.md#frag-306c4849) · `src/Lib/PadicHodge/Characters.lean`
+- [`JumpsRelAt.congr`](../../../PadicHodge/Characters.lean/43-JumpsRelAt.congr.md#frag-cf953a0b) · `src/Lib/PadicHodge/Characters.lean`
+- [`avatarCompatAt_of_type_eq_zero`](../../../PadicHodge/Characters.lean/49-avatarCompatAt_of_type_eq_zero.md#frag-8790d446) · `src/Lib/PadicHodge/Characters.lean`
 <!-- /frag:links -->
 
 <a id="frag-761da125"></a>

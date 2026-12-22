@@ -49,15 +49,15 @@ content_hash: 046c474b8c16
 - [`_root_.New.SpansBranchingMaps`](../../../../Lib/GLn/Branching/IntegralMap.lean/02-_root_.New.SpansBranchingMaps.md#frag-ffbb8eb9) · `src/Lib/GLn/Branching/IntegralMap.lean`
 
 **Used by:**
-- [`isBranchingMap_branching`](40-isBranchingMap_branching-and-1-more.md#frag-c0b37e6d)
 - [`exists_isBranchingMap`](38-exists_isBranchingMap.md#frag-d46e8cde)
+- [`isBranchingMap_branching`](40-isBranchingMap_branching-and-1-more.md#frag-c0b37e6d)
 <!-- /frag:links -->
 
 <a id="frag-3cb53005"></a>
 ## 1 · `IsBranchingMap` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=da87b0b34c5e noted=da87b0b34c5e -->

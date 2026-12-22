@@ -49,7 +49,7 @@ content_hash: 0ada77222e4f
 ## 1 · `factor_reduction` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=86793afbceb8 noted=86793afbceb8 -->

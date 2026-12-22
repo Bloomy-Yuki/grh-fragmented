@@ -47,7 +47,7 @@ content_hash: 3a1c5b870c40
 ## 1 · `IsLabel.map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=092c3cd79607 noted=092c3cd79607 -->

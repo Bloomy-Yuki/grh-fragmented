@@ -49,7 +49,7 @@ content_hash: 5d64cc8da871
 ## 1 · `map_pure` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6d1f60808f89 noted=6d1f60808f89 -->

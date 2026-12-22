@@ -49,7 +49,7 @@ content_hash: 3d57fe15c59b
 ## 1 · `obeying_crysRelations` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=51a7f4f30eb3 noted=51a7f4f30eb3 -->

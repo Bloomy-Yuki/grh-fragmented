@@ -47,7 +47,7 @@ content_hash: 1bbd22c33917
 ## 1 · `stdSpace_ratEmbed_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fa54b8455ec7 noted=fa54b8455ec7 -->

@@ -44,18 +44,18 @@ content_hash: 96a1df79f895
 
 **Used by:**
 - [`weilMatrixCoeff_finHeisenbergOp_eq_zero`](../../../GaloisRep/Main/ThetaLift.lean/05-weilMatrixCoeff_finHeisenbergOp_eq_zero.md#frag-41d2fb92) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`IsAdapted.omega_projOn_of_isMixedLaw`](../../MixedModel/ZeroTerm.lean/18-IsAdapted.omega_projOn_of_isMixedLaw.md#frag-94265ff4) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`omega_schrodingerOp`](../../MixedModel/NamedData.lean/23-omega_schrodingerOp.md#frag-a2ec0192) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`dataInner_projOn`](22-dataInner_projOn.md#frag-f7766fa6)
 - [`projOn_vacElem`](26-projOn_vacElem-and-2-more.md#frag-a602871a)
 - [`exists_eq_smul_omega_vacElem`](54-exists_eq_smul_omega_vacElem.md#frag-c087d4ea)
-- [`dataInner_projOn`](22-dataInner_projOn.md#frag-f7766fa6)
+- [`omega_schrodingerOp`](../../MixedModel/NamedData.lean/23-omega_schrodingerOp.md#frag-a2ec0192) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`IsAdapted.omega_projOn_of_isMixedLaw`](../../MixedModel/ZeroTerm.lean/18-IsAdapted.omega_projOn_of_isMixedLaw.md#frag-94265ff4) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-d689e3d1"></a>
 ## 1 · `map_projOn_eq_const` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=30d4b0ace6d2 noted=30d4b0ace6d2 -->

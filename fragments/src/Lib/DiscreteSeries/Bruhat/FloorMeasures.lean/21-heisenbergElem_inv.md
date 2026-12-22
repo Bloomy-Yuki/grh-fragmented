@@ -45,18 +45,18 @@ content_hash: d56fe1833f60
 - [`eichlerMap`](../../../Adelic/Witt/WittTheorem.lean/32-eichlerMap.md#frag-49db2034) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`parseval_heisenbergMeasure_le`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/11-parseval_heisenbergMeasure_le.md#frag-0a897108) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
-- [`measurePreserving_orbitPoint`](../../../../New/Spanning/Frames/Levels.lean/13-measurePreserving_orbitPoint.md#frag-8635b000) · `src/New/Spanning/Frames/Levels.lean`
-- [`exists_sectionPoint_heisenbergElem_eq`](../../../../New/Spanning/Frames/QuadricVolumes.lean/15-exists_sectionPoint_heisenbergElem_eq.md#frag-87b204bd) · `src/New/Spanning/Frames/QuadricVolumes.lean`
 - [`instance (l : ℕ) : (complexPlace.heisenbergMeasure l : Meas…`](../FloorFibre.lean/25-instance-l-N-complexPlace.heisenbergMeasure-l-Meas.md#frag-cd9a2523) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
+- [`measurePreserving_orbitPoint`](../../../../New/Spanning/Frames/Levels.lean/13-measurePreserving_orbitPoint.md#frag-8635b000) · `src/New/Spanning/Frames/Levels.lean`
+- [`parseval_heisenbergMeasure_le`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/11-parseval_heisenbergMeasure_le.md#frag-0a897108) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [`lintegral_heisenbergElem_skewMeasure_le`](../../../../New/Spanning/Frames/QuadricVolumes.lean/09-lintegral_heisenbergElem_skewMeasure_le.md#frag-d752913d) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`exists_sectionPoint_heisenbergElem_eq`](../../../../New/Spanning/Frames/QuadricVolumes.lean/15-exists_sectionPoint_heisenbergElem_eq.md#frag-87b204bd) · `src/New/Spanning/Frames/QuadricVolumes.lean`
 <!-- /frag:links -->
 
 <a id="frag-d5481022"></a>
 ## 1 · `heisenbergElem_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cde0a21679a8 noted=cde0a21679a8 -->

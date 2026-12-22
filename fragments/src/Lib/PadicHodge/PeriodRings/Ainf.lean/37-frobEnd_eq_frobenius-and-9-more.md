@@ -66,29 +66,29 @@ content_hash: 05c1fbdd7f7e
 
 **Used by:**
 - [`exists_const_of_frobenius_sub`](../../ArtinSchreierSequence.lean/16-exists_const_of_frobenius_sub.md#frag-5fb82d82) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
-- [`Ainf.exists_frobEnd_sub_xi_pow_mul_eq`](60-Ainf.exists_frobEnd_sub_xi_pow_mul_eq.md#frag-6040d5a6)
-- [`Bmax.exists_padic_eq_of_frobEnd_fixed`](../../Crystalline/FixedRatios.lean/03-Bmax.exists_padic_eq_of_frobEnd_fixed.md#frag-767ddb96) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
 - [`exists_one_tmul_eq_of_frobenius_smul_eq`](../../Characters.lean/22-exists_one_tmul_eq_of_frobenius_smul_eq.md#frag-e1786a87) · `src/Lib/PadicHodge/Characters.lean`
-- [`eventually_exists_coeff_eq_of_fixed`](../../Kisin/Charts.lean/49-eventually_exists_coeff_eq_of_fixed.md#frag-06aa09cb) · `src/Lib/PadicHodge/Kisin/Charts.lean`
-- [`z_dvd_sub`](../../Kisin/Bicommutant.lean/28-z_dvd_sub.md#frag-0f60d0d9) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
-- [`zTau_mul_E_dvd_smul_sub`](../../Kisin/KummerChartDeRham.lean/11-zTau_mul_E_dvd_smul_sub.md#frag-265a4def) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`Bmax.exists_padic_eq_of_frobEnd_fixed`](../../Crystalline/FixedRatios.lean/03-Bmax.exists_padic_eq_of_frobEnd_fixed.md#frag-767ddb96) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
+- [`Ainf.exists_frobEnd_sub_xi_pow_mul_eq`](60-Ainf.exists_frobEnd_sub_xi_pow_mul_eq.md#frag-6040d5a6)
 - [`exists_crysPeriodAlgebra`](../../../PadicComparison/Crystalline/ComparisonMap.lean/05-exists_crysPeriodAlgebra.md#frag-78e4a43a) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`toRingHom_algebraMap_witt_eq`](../../../PadicComparison/CrystallineFrobenius.lean/15-toRingHom_algebraMap_witt_eq.md#frag-a92e2f33) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`z_dvd_sub`](../../Kisin/Bicommutant.lean/28-z_dvd_sub.md#frag-0f60d0d9) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`eventually_exists_coeff_eq_of_fixed`](../../Kisin/Charts.lean/49-eventually_exists_coeff_eq_of_fixed.md#frag-06aa09cb) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`zTau_mul_E_dvd_smul_sub`](../../Kisin/KummerChartDeRham.lean/11-zTau_mul_E_dvd_smul_sub.md#frag-265a4def) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`associated_p_frobEnd_xi`](../CrystallineRings.lean/16-associated_p_frobEnd_xi.md#frag-c941c83c) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`iterate_frobEnd_mu`](43-frobEnd_bijective-and-6-more.md#frag-477fc211)
 - [`theta_iterate_frobEnd_xi`](44-theta_iterate_frobEnd_xi.md#frag-d264ac9c)
 - [`toWittResidue_smul_of_isFrob`](49-toWittResidue_smul_of_isFrob.md#frag-4973fc70)
-- [`associated_smul_tau`](63-Ainf.prime_xi-and-1-more.md#frag-06032463)
+- [`thetaPhiInv_smul`](../../Kisin/Charts.lean/43-thetaPhiInv_smul.md#frag-db36b746) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`smul_algebraMap_wittFq_eq_iff`](../../Kisin/KummerChartExistence.lean/04-smul_algebraMap_wittFq_eq_iff.md#frag-3b6d19f6) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`IsPeriodMatrix.exists_eq_mul_smul_of_forall_smul_eq`](../../Kisin/PeriodMatrixFrame.lean/14-IsPeriodMatrix.exists_eq_mul_smul_of_forall_smul_eq.md#frag-41f02377) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
+- [`associated_smul_tau`](63-Ainf.prime_xi-and-1-more.md#frag-06032463)
 - [`smul_xi_mem_span`](64-smul_xi_mem_span.md#frag-8a7f750b)
 - [`exists_tameChart`](../../../../New/Congruences/Lifting/TameCharts.lean/16-exists_tameChart.md#frag-bbf44b58) · `src/New/Congruences/Lifting/TameCharts.lean`
-- [`thetaPhiInv_smul`](../../Kisin/Charts.lean/43-thetaPhiInv_smul.md#frag-db36b746) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`mk_thetaPhiInv_eq_coeff`](../../Kisin/Charts.lean/42-mk_thetaPhiInv_eq_coeff.md#frag-2554d2c8) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`constantCoeff_mu_ne_zero`](50-not_p_dvd_tau-and-4-more.md#frag-6d2f389a)
 - [`pow_pow_dvd_constantCoeff_mu_of_eq_mul`](56-pow_pow_dvd_constantCoeff_mu_of_eq_mul.md#frag-f3189214)
-- [`galMonoid_smul_frobE_dvd_frobE`](../../../../New/Congruences/Lifting/ExponentLattices.lean/20-galMonoid_smul_mem_kisinAinf-and-1-more.md#frag-ee725f1c) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`associated_smul_E`](../../Kisin/PeriodMatrixBasis.lean/06-associated_E_mul_tau_mu-and-1-more.md#frag-f291ef93) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`galMonoid_smul_frobE_dvd_frobE`](../../../../New/Congruences/Lifting/ExponentLattices.lean/20-galMonoid_smul_mem_kisinAinf-and-1-more.md#frag-ee725f1c) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-55fcbff0"></a>

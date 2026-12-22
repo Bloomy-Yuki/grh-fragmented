@@ -61,7 +61,7 @@ content_hash: 2375ed838458
 ## 1 · `FitsParams.exists_isJointHarmonic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=112cc0a28627 noted=112cc0a28627 -->

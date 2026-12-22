@@ -42,19 +42,19 @@ content_hash: 337d458503f9
 - [`submatrix_mul_besselFrame`](../../../../Lib/Adelic/Witt/WittTheorem.lean/29-submatrix_mul_besselFrame.md#frag-a3234454) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`gramSchmidtMatrix_besselS_mul`](31-gramSchmidtMatrix_besselS_mul.md#frag-1bb2d79b)
-- [`norm_last_le`](../../RemainingTerms/OneRealPlace.lean/40-norm_last_le.md#frag-6941a078) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
-- [`one_le_norm_mul_norm_orthoFrame`](27-one_le_norm_mul_norm_orthoFrame.md#frag-b69e7a2c)
-- [`besselLength_le_of_dual`](35-besselLength_le_of_dual.md#frag-cce82366)
 - [`exists_frameVector_mul_eq_orthoFrame`](24-exists_frameVector_mul_eq_orthoFrame.md#frag-ec8ab6fc)
 - [`orthoFrame_besselS_mul`](25-orthoFrame_besselS_mul.md#frag-f075ac48)
+- [`one_le_norm_mul_norm_orthoFrame`](27-one_le_norm_mul_norm_orthoFrame.md#frag-b69e7a2c)
+- [`gramSchmidtMatrix_besselS_mul`](31-gramSchmidtMatrix_besselS_mul.md#frag-1bb2d79b)
+- [`besselLength_le_of_dual`](35-besselLength_le_of_dual.md#frag-cce82366)
+- [`norm_last_le`](../../RemainingTerms/OneRealPlace.lean/40-norm_last_le.md#frag-6941a078) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
 <!-- /frag:links -->
 
 <a id="frag-a3c03269"></a>
 ## 1 · `frameVector_eq_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b7ac9f7f5923 noted=b7ac9f7f5923 -->

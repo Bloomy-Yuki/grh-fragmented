@@ -55,7 +55,7 @@ content_hash: 2b6e16baef42
 ## 1 · `head_and_last_mem_entrySet` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cf3eb9950078 noted=cf3eb9950078 -->

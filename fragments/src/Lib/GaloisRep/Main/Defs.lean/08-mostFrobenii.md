@@ -43,40 +43,40 @@ content_hash: c6de91a2e63a
 - [`IsPlaceOver`, `IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
+- [`eventually_mostFrobenii_of_open`](../../KillingPolynomials.lean/13-eventually_mostFrobenii_of_open.md#frag-e2fea02a) · `src/Lib/GaloisRep/KillingPolynomials.lean`
+- [`card_eq_and_charpoly_eq`](../../KillingPolynomials.lean/16-card_eq_and_charpoly_eq.md#frag-b663c452) · `src/Lib/GaloisRep/KillingPolynomials.lean`
+- [`New.GaloisRep.Attached.tendsto_trace_sub`](../AllRanks.lean/07-New.GaloisRep.Attached.tendsto_trace_sub.md#frag-8d3e9945) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`New.GaloisRep.Attached.of_trace_sub`](../AllRanks.lean/08-New.GaloisRep.Attached.of_trace_sub.md#frag-072162ed) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`New.GaloisRep.sphericalCompat_of_split`](../SplitCase.lean/17-New.GaloisRep.sphericalCompat_of_split.md#frag-0cfa1b8b) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSmallRelations`](../SeedRepresentation.lean/07-New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSma.md#frag-1ba62a73) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.Attached.exists_attached_of_mul_prod`](../AllRanks.lean/09-New.GaloisRep.Attached.exists_attached_of_mul_prod.md#frag-8e08a8a1) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`New.GaloisRep.Attached.twistByChar_of_scaleRoots_eq`](../AllRanks.lean/10-New.GaloisRep.Attached.twistByChar_of_scaleRoots_eq.md#frag-2200cac7) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.GaloisRep.sphericalCompat_std`](../AllRanks.lean/12-New.GaloisRep.sphericalCompat_std.md#frag-bb84a44b) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`Attached`](../AttachedRepresentations.lean/02-Attached.md#frag-75db6800) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
+- [`New.GaloisRep.Attached.exists_det_eq_avatar`](../AttachedRepresentations.lean/20-New.GaloisRep.Attached.exists_det_eq_avatar.md#frag-b08207ea) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
+- [`mostFrobeniiAt`](09-mostFrobeniiAt.md#frag-c2b59a0c)
 - [`tendsto_place_mostFrobenii`, `eventually_mostFrobenii`](10-tendsto_mostFrobeniiAt-and-2-more.md#frag-28c059c8)
 - [`eventually_mostFrobenii_of_isOpenEmbedding`](11-eventually_mostFrobenii_of_isOpenEmbedding.md#frag-29c378af)
 - [`dense_of_mostFrobenii`](12-dense_of_mostFrobenii.md#frag-3377c269)
-- [`exists_eventually_hasRootChain_mostFrobeniiAt`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/10-exists_eventually_hasRootChain_mostFrobeniiAt.md#frag-3719f846) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`New.GaloisRep.exists_rep_of_cuspidal_type`](../SeedRepresentation.lean/22-New.GaloisRep.exists_rep_of_cuspidal_type.md#frag-37b7acc2) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`eventually_trace_frob_eq_of_hasLiftHeckePolynomial`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/12-eventually_trace_frob_eq_of_hasLiftHeckePolynomial.md#frag-3a18f0fa) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`_root_.New.AlgHeckeChar.eventually_avatar_frob`](../../../PadicHodge/Characters.lean/48-_root_.New.AlgHeckeChar.eventually_avatar_frob.md#frag-4a4066e9) · `src/Lib/PadicHodge/Characters.lean`
-- [`card_eq_and_charpoly_eq`](../../KillingPolynomials.lean/16-card_eq_and_charpoly_eq.md#frag-5e334399) · `src/Lib/GaloisRep/KillingPolynomials.lean`
-- [`New.GaloisRep.exists_attached_of_coeff_mem`](../SplitCase.lean/16-New.GaloisRep.exists_attached_of_coeff_mem.md#frag-72594e46) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`Attached`](../AttachedRepresentations.lean/02-Attached.md#frag-75db6800) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
-- [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`New.GaloisRep.Attached.tendsto_trace_sub`](../AllRanks.lean/07-New.GaloisRep.Attached.tendsto_trace_sub.md#frag-8d3e9945) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`New.GaloisRep.Attached.exists_attached_of_mul_prod`](../AllRanks.lean/09-New.GaloisRep.Attached.exists_attached_of_mul_prod.md#frag-8e08a8a1) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`New.GaloisRep.exists_attached_of_isApproximatingMonoid`](../SplitCase.lean/05-New.GaloisRep.exists_attached_of_isApproximatingMonoid.md#frag-9d460db0) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`New.GaloisRep.Attached.exists_det_eq_avatar`](../AttachedRepresentations.lean/20-New.GaloisRep.Attached.exists_det_eq_avatar.md#frag-b08207ea) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
-- [`New.GaloisRep.exists_rep_of_free_weight`](../SplitCase.lean/15-New.GaloisRep.exists_rep_of_free_weight.md#frag-b6b343d6) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`New.GaloisRep.sphericalCompat_std`](../AllRanks.lean/12-New.GaloisRep.sphericalCompat_std.md#frag-bb84a44b) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`mostFrobeniiAt`](09-mostFrobeniiAt.md#frag-c2b59a0c)
-- [`New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding`](../SeedRepresentation.lean/08-New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding.md#frag-c2d0aabd) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`eventually_exists_hasRootChain`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/14-eventually_exists_hasRootChain.md#frag-e27313f9) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
-- [`eventually_mostFrobenii_of_open`](../../KillingPolynomials.lean/13-eventually_mostFrobenii_of_open.md#frag-e2fea02a) · `src/Lib/GaloisRep/KillingPolynomials.lean`
 - [`IsWeakBaseChange.attached_comp_stepKerInclusion`](../OddRank.lean/09-IsWeakBaseChange.attached_comp_stepKerInclusion.md#frag-eaa4904a) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSmallRelations`](../SeedRepresentation.lean/07-New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSma.md#frag-1ba62a73) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding`](../SeedRepresentation.lean/08-New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding.md#frag-c2d0aabd) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.exists_rep_of_cuspidal_type`](../SeedRepresentation.lean/22-New.GaloisRep.exists_rep_of_cuspidal_type.md#frag-a8047fa2) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.exists_attached_of_isApproximatingMonoid`](../SplitCase.lean/05-New.GaloisRep.exists_attached_of_isApproximatingMonoid.md#frag-d942af78) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.exists_rep_of_free_weight`](../SplitCase.lean/15-New.GaloisRep.exists_rep_of_free_weight.md#frag-b6b343d6) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.exists_attached_of_coeff_mem`](../SplitCase.lean/16-New.GaloisRep.exists_attached_of_coeff_mem.md#frag-8c4c30a8) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.sphericalCompat_of_split`](../SplitCase.lean/17-New.GaloisRep.sphericalCompat_of_split.md#frag-0cfa1b8b) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`_root_.New.AlgHeckeChar.eventually_avatar_frob`](../../../PadicHodge/Characters.lean/48-_root_.New.AlgHeckeChar.eventually_avatar_frob.md#frag-4a4066e9) · `src/Lib/PadicHodge/Characters.lean`
+- [`exists_eventually_hasRootChain_mostFrobeniiAt`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/10-exists_eventually_hasRootChain_mostFrobeniiAt.md#frag-3719f846) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`eventually_exists_hasRootChain`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/14-eventually_exists_hasRootChain.md#frag-e27313f9) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 - [`New.Selmer.TriangleEntry.exists_mayFollow`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/15-New.Selmer.TriangleEntry.exists_mayFollow.md#frag-f94c3e37) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`eventually_trace_frob_eq_of_hasLiftHeckePolynomial`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/12-eventually_trace_frob_eq_of_hasLiftHeckePolynomial.md#frag-3a18f0fa) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-14315735"></a>
 ## 1 · `mostFrobenii` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1efcb49977a1 noted=1efcb49977a1 -->

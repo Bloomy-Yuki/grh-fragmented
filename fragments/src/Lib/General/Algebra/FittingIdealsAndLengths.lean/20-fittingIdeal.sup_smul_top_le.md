@@ -39,8 +39,8 @@ content_hash: 4e610992432d
 - [`fittingIdeal`](19-fittingIdeal.md#frag-30de9819)
 
 **Used by:**
-- [`nonempty_characterRows`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/47-nonempty_characterRows.md#frag-6b1ae2aa) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 - [`exists_mem_fittingIdeal_addVal_constantCoeff_le`](../../../../New/Congruences/FirstOrder/FittingBlock.lean/03-exists_mem_fittingIdeal_addVal_constantCoeff_le.md#frag-b612f7c6) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
+- [`nonempty_characterRows`](../../../../New/Congruences/FirstOrder/RibetMatrices.lean/47-nonempty_characterRows.md#frag-6b1ae2aa) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 <!-- /frag:links -->
 
 <a id="frag-10846ff5"></a>

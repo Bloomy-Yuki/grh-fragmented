@@ -38,15 +38,15 @@ content_hash: 87af98380775
 **Depends on:**
 - [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/Derivatives/Divisibility/Count.lean`](../../../Derivatives/Divisibility/Count.lean/README.md)
+- [`src/New/Derivatives/Sharpness/NearPairs.lean`](../../../Derivatives/Sharpness/NearPairs.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-5f1dc22e"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f6b24669c140 noted=f6b24669c140 -->
@@ -58,10 +58,7 @@ import New.Derivatives.Sharpness.NearPairs
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-905afeac"></a>

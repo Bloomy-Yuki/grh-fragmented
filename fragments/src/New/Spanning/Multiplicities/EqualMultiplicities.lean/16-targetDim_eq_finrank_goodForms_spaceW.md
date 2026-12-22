@@ -43,17 +43,17 @@ content_hash: f5e42bb0a538
 - [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) · `src/New/UpperBound/Objects/Rows.lean`
 
 **Used by:**
-- [`targetDim_le_card_mul_besselDegree_mul_mass`](../../SecondMoment/SpanningTheorem.lean/04-targetDim_le_card_mul_besselDegree_mul_mass.md#frag-48a71e31) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`heightLe_liftDeterminant_ratio`](../../../OneLift/LiftVolumeHeight.lean/29-heightLe_liftDeterminant_ratio.md#frag-938cb516) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`twistFactor_ne_zero`](../../../OneLift/ComparisonOperator/GluingMaps.lean/57-twistFactor_ne_zero.md#frag-9fba7815) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`exists_normDet_goodLift_sq_eq`](../../../Determinant/Chain/NormOfChain.lean/07-exists_normDet_goodLift_sq_eq.md#frag-ab88fa32) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`twistFactor_ne_zero`](../../../OneLift/ComparisonOperator/GluingMaps.lean/57-twistFactor_ne_zero.md#frag-9fba7815) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`heightLe_liftDeterminant_ratio`](../../../OneLift/LiftVolumeHeight.lean/29-heightLe_liftDeterminant_ratio.md#frag-938cb516) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`targetDim_le_card_mul_besselDegree_mul_mass`](../../SecondMoment/SpanningTheorem.lean/04-targetDim_le_card_mul_besselDegree_mul_mass.md#frag-48a71e31) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-c23bb9f7"></a>
 ## 1 · `targetDim_eq_finrank_goodForms_spaceW` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9e99c288267e noted=9e99c288267e -->

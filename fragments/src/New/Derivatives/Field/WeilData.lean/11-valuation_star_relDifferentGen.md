@@ -51,7 +51,7 @@ content_hash: ec55b1e9a964
 ## 1 · `valuation_star_relDifferentGen` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6ea2769e5c39 noted=6ea2769e5c39 -->

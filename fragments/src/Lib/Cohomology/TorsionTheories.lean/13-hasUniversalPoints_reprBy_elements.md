@@ -44,9 +44,9 @@ content_hash: 5044a9d7988e
 - [`bijective_map_id`](12-bijective_map_id.md#frag-98063cb0)
 
 **Used by:**
-- [`onElements`](../../PadicComparison/Duality/LineIntegration.lean/14-onElements.md#frag-a0734e6d) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`Theory.onElements`](34-Theory.onElements.md#frag-e8a6de4e)
 - [`TorsionCoeff.onElements`](33-TorsionCoeff.onElements.md#frag-f4f6080a)
+- [`Theory.onElements`](34-Theory.onElements.md#frag-e8a6de4e)
+- [`onElements`](../../PadicComparison/Duality/LineIntegration.lean/14-onElements.md#frag-a0734e6d) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-2d2b47c4"></a>

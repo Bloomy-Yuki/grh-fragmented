@@ -48,7 +48,7 @@ content_hash: 01964517b5f5
 ## 1 · `TestFunction.tensor_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cbc000fc4649 noted=cbc000fc4649 -->

@@ -40,8 +40,8 @@ content_hash: f713280b0e18
 - [`HasCompactSupport.integrable`](../../Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-f008a6ac) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`continuous_lintegral_flatChart`](30-continuous_lintegral_flatChart.md#frag-1b6b15d4)
 - [`continuous_lintegral_and_lt_top`](07-continuous_lintegral_and_lt_top.md#frag-3bc0f297)
+- [`continuous_lintegral_flatChart`](30-continuous_lintegral_flatChart.md#frag-1b6b15d4)
 <!-- /frag:links -->
 
 <a id="frag-74bfad33"></a>

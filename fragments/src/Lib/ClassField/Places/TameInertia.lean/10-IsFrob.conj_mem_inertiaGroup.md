@@ -47,7 +47,7 @@ content_hash: ee58d8dc3c93
 ## 1 · `IsFrob.conj_mem_inertiaGroup` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fa9c8d759a9e noted=fa9c8d759a9e -->

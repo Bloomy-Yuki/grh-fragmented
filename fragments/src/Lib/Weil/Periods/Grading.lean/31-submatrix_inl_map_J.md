@@ -48,7 +48,7 @@ content_hash: 591bbe25a320
 ## 1 · `submatrix_inl_map_J` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ae6936006306 noted=ae6936006306 -->

@@ -51,7 +51,7 @@ content_hash: dbffce088744
 ## 1 · `ruleBound_le_inf_add_shiftedOrders` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ca3a23dc7eda noted=ca3a23dc7eda -->

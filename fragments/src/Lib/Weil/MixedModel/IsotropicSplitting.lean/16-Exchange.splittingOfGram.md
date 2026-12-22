@@ -40,18 +40,18 @@ content_hash: 08ecb7811b04
 - [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
 
 **Used by:**
+- [`New.Space.exists_splitting`](../../../Adelic/Witt/IwasawaDecomposition.lean/08-New.Space.exists_splitting.md#frag-f6dbc9ea) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`exists_isBaseAdapted_reindex`](../AdaptedSplitting.lean/12-exists_isBaseAdapted_reindex.md#frag-03ece39c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
-- [`exists_isBaseAdapted`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/08-exists_isBaseAdapted.md#frag-3127d66c) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`exists_isBaseAdapted_comp_removePlanes`](../AdaptedSplitting.lean/13-exists_isBaseAdapted_comp_removePlanes.md#frag-86e636a3) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`theta_omega_ratEmbed_of_mul_k`](../ThetaInvariance.lean/17-theta_omega_ratEmbed_of_mul_k.md#frag-c75f5431) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`New.Space.exists_splitting`](../../../Adelic/Witt/IwasawaDecomposition.lean/08-New.Space.exists_splitting.md#frag-f6dbc9ea) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [`exists_isBaseAdapted`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/08-exists_isBaseAdapted.md#frag-3127d66c) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 <!-- /frag:links -->
 
 <a id="frag-773c5a14"></a>
 ## 1 · `Exchange.splittingOfGram` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4d896a3da849 noted=4d896a3da849 -->

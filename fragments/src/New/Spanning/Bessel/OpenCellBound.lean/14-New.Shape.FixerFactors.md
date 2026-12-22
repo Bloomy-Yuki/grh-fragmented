@@ -41,18 +41,18 @@ content_hash: 8f2dca3d58de
 - [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`New.BesselSystem.exists_isKernelBound_gramSection`](22-New.BesselSystem.exists_isKernelBound_gramSection.md#frag-2e5e0274)
-- [`New.BesselSystem.exists_isOpenCellBound`](23-New.BesselSystem.exists_isOpenCellBound.md#frag-34673573)
 - [`New.BesselSystem.isL2Contraction_gramSection`](15-New.BesselSystem.isL2Contraction_gramSection.md#frag-997d4a4f)
-- [`exists_isCompact_enorm_integral_piKernel_le`](../OpenCellPairing.lean/05-exists_isCompact_enorm_integral_piKernel_le.md#frag-bbf74fab) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
 - [`New.exists_mul_eq_mul_gramSection_mul`](19-New.exists_mul_eq_mul_gramSection_mul.md#frag-fa5ef91a)
+- [`New.BesselSystem.exists_isKernelBound_gramSection`](22-New.BesselSystem.exists_isKernelBound_gramSection.md#frag-2e5e0274)
+- [`New.BesselSystem.exists_isOpenCellBound`](23-New.BesselSystem.exists_isOpenCellBound.md#frag-3f040f6e)
+- [`exists_isCompact_enorm_integral_piKernel_le`](../OpenCellPairing.lean/05-exists_isCompact_enorm_integral_piKernel_le.md#frag-bbf74fab) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
 <!-- /frag:links -->
 
 <a id="frag-22f9ee0c"></a>
 ## 1 · `New.Shape.FixerFactors` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bea8a55686a2 noted=bea8a55686a2 -->

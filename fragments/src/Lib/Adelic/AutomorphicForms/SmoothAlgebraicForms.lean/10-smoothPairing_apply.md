@@ -54,7 +54,7 @@ content_hash: cca948c41b96
 ## 1 · `smoothPairing_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9b67db9b7f07 noted=9b67db9b7f07 -->

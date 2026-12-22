@@ -52,52 +52,52 @@ content_hash: 85e7d7ca2349
 - [`j_ne_zero`](../../../../Lib/Weil/Construction/WeilData.lean/05-j_ne_zero.md#frag-d541df32) · `src/Lib/Weil/Construction/WeilData.lean`
 
 **Used by:**
-- [`v_gradingY_genericConst_eq_ideleA_mul_star`](../LevelIdeles.lean/05-v_gradingY_genericConst_eq_ideleA_mul_star.md#frag-0b11acc9) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
-- [`cutSumAt_smul`](../Cut.lean/15-cutSumAt_smul.md#frag-10839c1b) · `src/New/UpperBound/Seesaw/Cut.lean`
-- [`exists_unfoldStage_eq_algFormCoeff_of_sourceFn`](../UnfoldingStages.lean/24-exists_unfoldStage_eq_algFormCoeff_of_sourceFn.md#frag-1b60d530) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`comap_inclXFin_zero_chosenLevel`, `inclXFin_zero_mem_stdLevel_iff`](../../../Spanning/Unfolding/FillingAdmissible.lean/03-inclXFin_zero_mem_stdLevel_iff-and-1-more.md#frag-205380ec) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`inclXFin_mem_chosenLevel`](../UnfoldingStages.lean/14-inclXFin_mem_chosenLevel.md#frag-22e267ed) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`smul_mem_cutPoints_iff`](../Cut.lean/10-smul_mem_cutPoints_iff.md#frag-267ef90c) · `src/New/UpperBound/Seesaw/Cut.lean`
-- [`cutMultiplicity`](../Cut.lean/08-cutMultiplicity.md#frag-28cd6b5d) · `src/New/UpperBound/Seesaw/Cut.lean`
-- [`exists_poincareAt_eq_poincareMap_comp`](../../../Spanning/Unfolding/SeriesPeriod.lean/28-exists_poincareAt_eq_poincareMap_comp.md#frag-312c1f4c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`unfoldStageOn_succ`, `unfoldStageOn_zero`](../UnfoldingStages.lean/19-unfoldStageOn_zero-and-1-more.md#frag-32eed14c) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`filling_fits`](../../../Spanning/Unfolding/FillingAdmissible.lean/02-filling_fits.md#frag-4a38336f) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`integral_unfoldStageOn_mul_transposedLiftY`](../SeesawIdentity.lean/13-integral_unfoldStageOn_mul_transposedLiftY.md#frag-4a6673e1) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`map_evaluatedDatum_of_conj_mem`](../UnfoldingStages.lean/30-map_evaluatedDatum_of_conj_mem.md#frag-5175c204) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`hasLatticeBounds_of_unfoldStage_ne_zero`](../UnfoldingStages.lean/39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-5997472d) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`constTermAtStringMap_movedDatum`](../UnfoldingStages.lean/17-constTermAtStringMap_movedDatum.md#frag-5a04f39f) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`unfoldStageOn`, `unfoldStage`](../UnfoldingStages.lean/18-unfoldStageOn-and-1-more.md#frag-5df21ae6) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`inclXFin_zero_mem_stdLevel_iff`, `comap_inclXFin_zero_chosenLevel`](../../../Spanning/Unfolding/FillingAdmissible.lean/03-inclXFin_zero_mem_stdLevel_iff-and-1-more.md#frag-feeaf298) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`exists_poincareAt_eq_poincareMap_comp`](../../../Spanning/Unfolding/SeriesPeriod.lean/28-exists_poincareAt_eq_poincareMap_comp.md#frag-312c1f4c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`isEquivariant_sourceFn`](../../Objects/PoincareMap.lean/11-isEquivariant_sourceFn.md#frag-78e187f8) · `src/New/UpperBound/Objects/PoincareMap.lean`
 - [`besselPeriod`](../../Objects/PoincareMap.lean/12-besselPeriod.md#frag-78fd50b5) · `src/New/UpperBound/Objects/PoincareMap.lean`
-- [`unfoldStage_eq_zero_of_scalingGenerator`](../UnfoldingStages.lean/35-unfoldStage_eq_zero_of_scalingGenerator.md#frag-7bc0094d) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`exists_unfoldStage_eq_algFormCoeff`](../UnfoldingStages.lean/26-exists_unfoldStage_eq_algFormCoeff.md#frag-8072d705) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`integral_mul_poincareAt`](../../Objects/PoincareMap.lean/16-integral_mul_poincareAt.md#frag-8eb59624) · `src/New/UpperBound/Objects/PoincareMap.lean`
-- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](../SeesawIdentity.lean/16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`besselPeriod_apply`](../../Objects/PoincareMap.lean/13-besselPeriod_apply.md#frag-bbe71f59) · `src/New/UpperBound/Objects/PoincareMap.lean`
+- [`inner_poincareAt`](../../Objects/PoincareMap.lean/15-inner_poincareAt-and-1-more.md#frag-b35a2c9c) · `src/New/UpperBound/Objects/PoincareMap.lean`
+- [`integral_mul_poincareAt`](../../Objects/PoincareMap.lean/16-integral_mul_poincareAt.md#frag-c40d0f27) · `src/New/UpperBound/Objects/PoincareMap.lean`
+- [`IsStageCut`](../Cut.lean/04-IsStageCut.md#frag-ded3de8c) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`exists_isStageCut`](../Cut.lean/05-exists_isStageCut.md#frag-f4fd5244) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`cutMultiplicity`](../Cut.lean/08-cutMultiplicity.md#frag-28cd6b5d) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`inclXFin_gradingY_mem_besselFin`](../Cut.lean/09-mk_mem_cutPoints_zero-and-3-more.md#frag-c9694ae6) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`smul_mem_cutPoints_iff`](../Cut.lean/10-smul_mem_cutPoints_iff.md#frag-267ef90c) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`cutMultiplicity_smul`](../Cut.lean/11-cutMultiplicity_smul.md#frag-d44e9f78) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`cutSumAt_smul`](../Cut.lean/15-cutSumAt_smul.md#frag-10839c1b) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`cutSum_comp_smul`](../Cut.lean/16-cutSum_comp_smul.md#frag-c7f14ce2) · `src/New/UpperBound/Seesaw/Cut.lean`
 - [`doubleLiftEvalY`](56-doubleLiftEvalY.md#frag-a51e6227)
+- [`v_gradingY_genericConst_eq_ideleA_mul_star`](../LevelIdeles.lean/05-v_gradingY_genericConst_eq_ideleA_mul_star.md#frag-0b11acc9) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
+- [`spansLattice_gradingY`](../LevelIdeles.lean/06-spansLattice_gradingY.md#frag-c828a529) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
+- [`integral_unfoldStageOn_mul_transposedLiftY`](../SeesawIdentity.lean/13-integral_unfoldStageOn_mul_transposedLiftY.md#frag-4a6673e1) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`integral_mul_liftY_poincareAt`](../SeesawIdentity.lean/15-integral_mul_liftY_poincareAt.md#frag-ef852225) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](../SeesawIdentity.lean/16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`isInvariant_seesawDatum`](../SeesawIdentity.lean/20-isInvariant_seesawDatum.md#frag-be19b1b9) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`inclXFin_mem_chosenLevel`](../UnfoldingStages.lean/14-inclXFin_mem_chosenLevel.md#frag-22e267ed) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`constTermAtStringMap_movedDatum`](../UnfoldingStages.lean/17-constTermAtStringMap_movedDatum.md#frag-5a04f39f) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`unfoldStageOn`, `unfoldStage`](../UnfoldingStages.lean/18-unfoldStageOn-and-1-more.md#frag-5df21ae6) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`unfoldStageOn_zero`, `unfoldStageOn_succ`](../UnfoldingStages.lean/19-unfoldStageOn_zero-and-1-more.md#frag-8c1b5f62) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`isEquivariant_unfoldStageOn`](../UnfoldingStages.lean/21-unfoldStage_update-and-3-more.md#frag-ad839179) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`integral_unfoldStageOn`](../UnfoldingStages.lean/22-integral_unfoldStageOn.md#frag-afe49671) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`inner_poincareAt`](../../Objects/PoincareMap.lean/15-inner_poincareAt-and-1-more.md#frag-b35a2c9c) · `src/New/UpperBound/Objects/PoincareMap.lean`
 - [`exists_zeroTerm_eq_integrated`](../UnfoldingStages.lean/23-exists_zeroTerm_eq_integrated.md#frag-b4503ec7) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`besselPeriod_apply`](../../Objects/PoincareMap.lean/13-besselPeriod_apply.md#frag-bbe71f59) · `src/New/UpperBound/Objects/PoincareMap.lean`
-- [`isInvariant_seesawDatum`](../SeesawIdentity.lean/20-isInvariant_seesawDatum.md#frag-be19b1b9) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`unfoldStage_eq_zero_of_latticeSplitsAt`](../UnfoldingStages.lean/38-unfoldStage_eq_zero_of_latticeSplitsAt.md#frag-c1dd4697) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`cutSum_comp_smul`](../Cut.lean/16-cutSum_comp_smul.md#frag-c7f14ce2) · `src/New/UpperBound/Seesaw/Cut.lean`
-- [`spansLattice_gradingY`](../LevelIdeles.lean/06-spansLattice_gradingY.md#frag-c828a529) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
-- [`inclXFin_gradingY_mem_besselFin`](../Cut.lean/09-mk_mem_cutPoints_zero-and-3-more.md#frag-c9694ae6) · `src/New/UpperBound/Seesaw/Cut.lean`
-- [`map_stringMapFin_latticePlus_gradingY`](../UnfoldingStages.lean/36-map_stringMapFin_latticePlus_gradingY.md#frag-ce366277) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`cutMultiplicity_smul`](../Cut.lean/11-cutMultiplicity_smul.md#frag-d44e9f78) · `src/New/UpperBound/Seesaw/Cut.lean`
-- [`doubleLiftEvalY_inclXFin`](../UnfoldingStages.lean/28-doubleLiftEvalY_inclXFin.md#frag-db98bf8a) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`IsStageCut`](../Cut.lean/04-IsStageCut.md#frag-ded3de8c) · `src/New/UpperBound/Seesaw/Cut.lean`
-- [`integral_mul_liftY_poincareAt`](../SeesawIdentity.lean/15-integral_mul_liftY_poincareAt.md#frag-ef852225) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`exists_isStageCut`](../Cut.lean/05-exists_isStageCut.md#frag-f4fd5244) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`exists_unfoldStage_eq_algFormCoeff_of_sourceFn`](../UnfoldingStages.lean/24-exists_unfoldStage_eq_algFormCoeff_of_sourceFn.md#frag-1b60d530) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`exists_unfoldStageOn_even_eq_sourceFn`](../UnfoldingStages.lean/25-exists_unfoldStageOn_even_eq_sourceFn.md#frag-fc49023d) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`exists_unfoldStage_eq_algFormCoeff`](../UnfoldingStages.lean/26-exists_unfoldStage_eq_algFormCoeff.md#frag-8072d705) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`doubleLiftEvalY_inclXFin`](../UnfoldingStages.lean/28-doubleLiftEvalY_inclXFin.md#frag-db98bf8a) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`map_evaluatedDatum_of_conj_mem`](../UnfoldingStages.lean/30-map_evaluatedDatum_of_conj_mem.md#frag-5175c204) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`unfoldStage_eq_zero_of_scalingGenerator`](../UnfoldingStages.lean/35-unfoldStage_eq_zero_of_scalingGenerator.md#frag-f359b658) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`map_stringMapFin_latticePlus_gradingY`](../UnfoldingStages.lean/36-map_stringMapFin_latticePlus_gradingY.md#frag-ce366277) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`unfoldStage_eq_zero_of_latticeSplitsAt`](../UnfoldingStages.lean/38-unfoldStage_eq_zero_of_latticeSplitsAt.md#frag-c1dd4697) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`hasLatticeBounds_of_unfoldStage_ne_zero`](../UnfoldingStages.lean/39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-5997472d) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-35f3045e"></a>
 ## 1 · `gradingY` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3229c78a8fb4 noted=3229c78a8fb4 -->

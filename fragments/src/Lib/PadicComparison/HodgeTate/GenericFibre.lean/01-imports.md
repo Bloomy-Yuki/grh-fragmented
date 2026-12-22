@@ -38,15 +38,16 @@ content_hash: a3514af6d3e0
 **Depends on:**
 - [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/PadicComparison/Completion.lean`](../../Completion.lean/README.md)
+- [`src/Lib/PadicComparison/Descent/TestCovers.lean`](../../Descent/TestCovers.lean/README.md)
+- [`src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-97a1818a"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=990cb705f808 noted=990cb705f808 -->
@@ -59,10 +60,7 @@ import Lib.PadicHodge.PeriodRings.CrystallineRings
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-f6bb6046"></a>

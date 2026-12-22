@@ -39,13 +39,13 @@ content_hash: ac38c466342b
 - [`MatrixPoly`, `minor`](../Basic.lean/02-borelMul-and-9-more.md#frag-bf23200b) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`exists_bordering`](14-exists_bordering.md#frag-0db2869c)
-- [`IsStdMinorFamily`](21-IsStdMinorFamily.md#frag-1dfaef66)
-- [`exists_isStdMinorFamily`](27-exists_isStdMinorFamily.md#frag-2e894ff5)
 - [`diagramWeight_eq_columnWeight`](11-diagramWeight_eq_columnWeight.md#frag-489d8b42)
 - [`minorProduct_mem_nabla`](12-minorProduct_mem_nabla.md#frag-59a3c3ed)
-- [`exists_isStdMinorFamily_of_isEmpty`](26-exists_isStdMinorFamily_of_isEmpty.md#frag-a1f1c85a)
+- [`exists_bordering`](14-exists_bordering.md#frag-feb6f25a)
+- [`IsStdMinorFamily`](21-IsStdMinorFamily.md#frag-1dfaef66)
 - [`antitone_columnWeight_curry`](25-antitone_columnWeight_curry.md#frag-aa496929)
+- [`exists_isStdMinorFamily_of_isEmpty`](26-exists_isStdMinorFamily_of_isEmpty.md#frag-a1f1c85a)
+- [`exists_isStdMinorFamily`](27-exists_isStdMinorFamily.md#frag-2e894ff5)
 <!-- /frag:links -->
 
 <a id="frag-2f4f2626"></a>

@@ -46,7 +46,7 @@ content_hash: f826c4d0ae8d
 ## 1 · `instance : HasFlatValues (freeAb V)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a7af79c6b8f noted=3a7af79c6b8f -->

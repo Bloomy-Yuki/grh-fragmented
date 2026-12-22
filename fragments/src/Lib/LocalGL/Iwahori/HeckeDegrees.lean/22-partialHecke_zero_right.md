@@ -43,10 +43,10 @@ content_hash: 77a7eaa4353b
 - [`heckeGL_zero`](../../../Weil/Unramified/HeckeGL.lean/34-heckeGL_zero.md#frag-24d42bd7) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 
 **Used by:**
-- [`New.Patching.chain_lemma`](../../SphericalChainLemma.lean/17-New.Patching.chain_lemma.md#frag-5604a985) · `src/Lib/LocalGL/SphericalChainLemma.lean`
-- [`New.Patching.eq_apply_partialHecke_one_top`](../../SphericalChainLemma.lean/05-New.Patching.eq_apply_partialHecke_one_top.md#frag-910caba1) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 - [`IsExponent.apply_partialHecke`](26-IsExponent.apply_partialHecke.md#frag-9ca155bd)
 - [`New.Patching.eq_apply_partialHecke_zero_top`](../../SphericalChainLemma.lean/04-New.Patching.eq_apply_partialHecke_zero_top.md#frag-ef2535ef) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Patching.eq_apply_partialHecke_one_top`](../../SphericalChainLemma.lean/05-New.Patching.eq_apply_partialHecke_one_top.md#frag-910caba1) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Patching.chain_lemma`](../../SphericalChainLemma.lean/17-New.Patching.chain_lemma.md#frag-5604a985) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-98ff4313"></a>

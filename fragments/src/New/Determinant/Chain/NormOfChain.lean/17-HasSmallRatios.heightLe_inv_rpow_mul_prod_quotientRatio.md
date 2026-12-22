@@ -56,7 +56,7 @@ content_hash: 360fed0be551
 ## 1 · `HasSmallRatios.heightLe_inv_rpow_mul_prod_quotientRatio` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=585a2ea0dbd4 noted=585a2ea0dbd4 -->

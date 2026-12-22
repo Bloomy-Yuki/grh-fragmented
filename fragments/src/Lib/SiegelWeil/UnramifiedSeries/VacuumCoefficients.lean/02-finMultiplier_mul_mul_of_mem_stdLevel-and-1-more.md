@@ -47,8 +47,8 @@ content_hash: 61fdb0076a05
 - [`glMultiplier_mul_of_map_evalAt_eq_one`](../../../Weil/Construction/FiniteMultiplier.lean/44-glMultiplier_mul_of_map_evalAt_eq_one.md#frag-a6816320) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
-- [`finMultiplier_cosetRep_mk`](15-finMultiplier_cosetRep_mk.md#frag-ac23c6c5)
 - [`vacuumCoeff_mul_mul_of_mem`](07-vacuumCoeff_mul_mul_of_mem.md#frag-e8b4f503)
+- [`finMultiplier_cosetRep_mk`](15-finMultiplier_cosetRep_mk.md#frag-ac23c6c5)
 - [`vacuumCoeff_mul_of_atPlace`](09-vacuumCoeff_mul_of_atPlace.md#frag-a5152b99)
 <!-- /frag:links -->
 

@@ -46,7 +46,7 @@ content_hash: 1dea29a69334
 ## 1 · `ProjSpace.map_coordSection_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5aa7ca23ae1a noted=5aa7ca23ae1a -->

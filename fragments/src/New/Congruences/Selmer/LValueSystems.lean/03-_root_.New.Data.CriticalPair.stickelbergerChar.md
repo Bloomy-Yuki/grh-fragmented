@@ -40,18 +40,18 @@ content_hash: 8d3435c088d9
 - [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 
 **Used by:**
-- [`exists_stickelbergerSystem_β_le_and_norm_eq`](14-exists_stickelbergerSystem_-_le_and_norm_eq.md#frag-0643387a)
-- [`ellVal_stickelbergerChar_tameGenerator_sub_one_le`](11-ellVal_stickelbergerChar_tameGenerator_sub_one_le.md#frag-0d6dde93)
-- [`stickelbergerChar_tameGenerator_ne_one_and_pow_eq_one`](06-stickelbergerChar_tameGenerator_ne_one_and_pow_eq_one.md#frag-1e9de573)
-- [`apply_insert_eq_mul_eulerFactor`](12-apply_insert_eq_mul_eulerFactor.md#frag-1f14d1cb)
+- [`stickelbergerChar_tameGenerator_ne_one_and_pow_eq_one`](06-stickelbergerChar_tameGenerator_ne_one_and_pow_eq_one.md#frag-e9316da2)
 - [`stickelbergerChar_mul_invAvatar_frob`](07-stickelbergerChar_mul_invAvatar_frob.md#frag-a4fe8d5d)
+- [`ellVal_stickelbergerChar_tameGenerator_sub_one_le`](11-ellVal_stickelbergerChar_tameGenerator_sub_one_le.md#frag-0d6dde93)
+- [`apply_insert_eq_mul_eulerFactor`](12-apply_insert_eq_mul_eulerFactor.md#frag-1f14d1cb)
+- [`exists_stickelbergerSystem_β_le_and_norm_eq`](14-exists_stickelbergerSystem_-_le_and_norm_eq.md#frag-0643387a)
 <!-- /frag:links -->
 
 <a id="frag-767910b0"></a>
 ## 1 · `_root_.New.Data.CriticalPair.stickelbergerChar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=10bde9813482 noted=10bde9813482 -->

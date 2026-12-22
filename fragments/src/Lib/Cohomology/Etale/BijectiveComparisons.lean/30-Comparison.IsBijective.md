@@ -41,37 +41,37 @@ content_hash: 48fef7c58629
 - [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`IsBijective.precomp_of_bijective`](39-IsBijective.precomp_of_bijective.md#frag-00a3395d)
-- [`IsBijective.trans_iff`, `isBijective_iff_of_coeff_iso`, `IsBijective.trans`](36-IsBijective.trans_iff-and-3-more.md#frag-00c4a44d)
-- [`isBijective_of_fibres`](41-isBijective_of_fibres.md#frag-02087eb1)
-- [`HasUniversalPoints.isBijective`, `HasUniversalPoints.isBijective_subfunctor`](45-HasUniversalPoints.isBijective-and-1-more.md#frag-11ddb013)
-- [`HasPartitions.isCohomDense_partition`](../DenseSubfunctors.lean/23-HasPartitions.isCohomDense_partition.md#frag-1bf1ea91) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
-- [`IsLine`](../../../PadicComparison/ToricTower.lean/02-TimesBNat-and-5-more.md#frag-1f660f40) · `src/Lib/PadicComparison/ToricTower.lean`
-- [`Comparison.isClosedClass`](../../../General/Geometry/EtaleCharts.lean/56-Comparison.isClosedClass.md#frag-20e3f767) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`Comparison.IsBijective.transfer`](../../../PadicComparison/Descent/AlmostDescent.lean/28-Comparison.IsBijective.transfer.md#frag-3068dd5c) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`isBijective_reprBy_iff`](37-isBijective_reprBy_iff.md#frag-32a93106)
-- [`bijective_totalH_iff_isBijective`](../../TorsionTheories.lean/17-bijective_totalH_iff_isBijective.md#frag-446270bc) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`isBijective_of_adj`](47-isBijective_of_adj.md#frag-51fdb8e3)
-- [`New.Variety.IsProperOver.proper_base_change`](../../ProperBaseChange/Theorem.lean/17-New.Variety.IsProperOver.proper_base_change.md#frag-617e4824) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`isBijective_congr`](49-isBijective_congr.md#frag-6f68a472)
-- [`code`, `sliceEquiv`](../../TorsionTheories.lean/18-sliceEquiv.md#frag-7789da6c) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`isBijective_relFreeAb_tautologicalSection`](../../TorsionTheories.lean/16-isBijective_relFreeAb_tautologicalSection.md#frag-960423fe) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`HasUniversalPoints.isBijective_of_isPullback`](44-HasUniversalPoints.isBijective_of_isPullback.md#frag-9fca59b6)
-- [`code`](32-H.push_bijective_of_isIso-and-1-more.md#frag-a83ee4ee)
-- [`bijectiveUpTo_of_cech_pred`](40-bijectiveUpTo_of_cech_pred.md#frag-c4aec608)
-- [`isTestCohomEquiv_baseChangeTransition`](../../SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-c686dcaa) · `src/Lib/Cohomology/SmoothBaseChange.lean`
-- [`IsAcyclicAt`](../../../General/Algebra/CohomologyBaseChange.lean/15-IsAcyclicAt-and-1-more.md#frag-d8b3a003) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
-- [`subsingleton_H_cokernel_gluing`](../../ProjectiveLine/PerfectLine.lean/25-subsingleton_H_cokernel_gluing.md#frag-db373a92) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
-- [`Comparison.IsBijectiveOn`](../../../General/Geometry/EtaleCharts.lean/57-Comparison.IsBijectiveOn.md#frag-db3aded2) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`isCohomEquiv_iff_isBijective`](31-isCohomEquiv_iff_isBijective.md#frag-f1f6751a)
+- [commands](32-H.push_bijective_of_isIso-and-1-more.md#frag-a83ee4ee)
+- [`IsBijective.trans_iff`, `IsBijective.trans`, `isBijective_iff_of_coeff_iso`](36-IsBijective.trans_iff-and-3-more.md#frag-00c4a44d)
+- [`isBijective_reprBy_iff`](37-isBijective_reprBy_iff.md#frag-32a93106)
 - [`isBijective_of_repr`](38-isBijective_of_repr.md#frag-f900ab5b)
+- [`IsBijective.precomp_of_bijective`](39-IsBijective.precomp_of_bijective.md#frag-00a3395d)
+- [`bijectiveUpTo_of_cech_pred`](40-bijectiveUpTo_of_cech_pred.md#frag-c4aec608)
+- [`isBijective_of_fibres`](41-isBijective_of_fibres.md#frag-02087eb1)
+- [`HasUniversalPoints.isBijective_of_isPullback`](44-HasUniversalPoints.isBijective_of_isPullback.md#frag-9fca59b6)
+- [`HasUniversalPoints.isBijective`, `HasUniversalPoints.isBijective_subfunctor`](45-HasUniversalPoints.isBijective-and-1-more.md#frag-11ddb013)
+- [`isBijective_of_adj`](47-isBijective_of_adj.md#frag-51fdb8e3)
+- [`isBijective_congr`](49-isBijective_congr.md#frag-6f68a472)
+- [`HasPartitions.isCohomDense_partition`](../DenseSubfunctors.lean/23-HasPartitions.isCohomDense_partition.md#frag-1bf1ea91) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`subsingleton_H_cokernel_gluing`](../../ProjectiveLine/PerfectLine.lean/25-subsingleton_H_cokernel_gluing.md#frag-db373a92) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`New.Variety.IsProperOver.proper_base_change`](../../ProperBaseChange/Theorem.lean/17-New.Variety.IsProperOver.proper_base_change.md#frag-617e4824) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`isTestCohomEquiv_baseChangeTransition`](../../SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-c686dcaa) · `src/Lib/Cohomology/SmoothBaseChange.lean`
+- [`isBijective_relFreeAb_tautologicalSection`](../../TorsionTheories.lean/16-isBijective_relFreeAb_tautologicalSection.md#frag-960423fe) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`bijective_totalH_iff_isBijective`](../../TorsionTheories.lean/17-bijective_totalH_iff_isBijective.md#frag-446270bc) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [commands, `sliceEquiv`](../../TorsionTheories.lean/18-sliceEquiv.md#frag-7789da6c) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`IsAcyclicAt`](../../../General/Algebra/CohomologyBaseChange.lean/15-IsAcyclicAt-and-1-more.md#frag-d8b3a003) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
+- [`Comparison.isClosedClass`](../../../General/Geometry/EtaleCharts.lean/56-Comparison.isClosedClass.md#frag-20e3f767) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`Comparison.IsBijectiveOn`](../../../General/Geometry/EtaleCharts.lean/57-Comparison.IsBijectiveOn.md#frag-db3aded2) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`Comparison.IsBijective.transfer`](../../../PadicComparison/Descent/AlmostDescent.lean/28-Comparison.IsBijective.transfer.md#frag-3068dd5c) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`IsLine`](../../../PadicComparison/ToricTower.lean/02-TimesBNat-and-5-more.md#frag-1f660f40) · `src/Lib/PadicComparison/ToricTower.lean`
 <!-- /frag:links -->
 
 <a id="frag-40b28048"></a>
 ## 1 · `Comparison.IsBijective` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3b50f5cd26bb noted=3b50f5cd26bb -->

@@ -50,7 +50,7 @@ content_hash: 64cfc2116d37
 ## 1 · `length_selmerModule_le_divisibleQuot` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e2c530bfd622 noted=e2c530bfd622 -->

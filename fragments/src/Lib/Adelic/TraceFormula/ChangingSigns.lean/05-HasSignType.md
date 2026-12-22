@@ -41,22 +41,22 @@ content_hash: 5a834f393a22
 - [`numberedRoots`](../../../Shimura/HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 
 **Used by:**
-- [`exists_tsum_signedClasses_eq`](../TraceComparison.lean/14-exists_tsum_signedClasses_eq.md#frag-0c7337ec) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`isSignedFrame_iff_hasSignType`](../../../Shimura/TraceFormula/MarkedDefiniteSums.lean/47-isSignedFrame_iff_hasSignType.md#frag-2808f599) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
-- [`exists_perm_signedClasses`](../TraceComparison.lean/12-exists_perm_signedClasses.md#frag-3d7afbe7) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`exists_aeval_hasSignType_mul_iff`](15-exists_aeval_hasSignType_mul_iff.md#frag-54aba5c2)
-- [`exists_ratEmbed_eq_diagTorus`](../TraceComparison.lean/08-exists_ratEmbed_eq_diagTorus.md#frag-768a6e1d) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`finsum_markedTerm_eq_of_irreducible`](../../../Shimura/TraceFormula/MarkedDefiniteSums.lean/49-finsum_markedTerm_eq_of_irreducible.md#frag-997842bb) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
-- [`exists_classIntegral_eq`](../TraceComparison.lean/11-exists_classIntegral_eq.md#frag-a0884863) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`exists_hasSignType_mul_iff`](16-exists_hasSignType_mul_iff.md#frag-ba340974)
 - [`signedClasses`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-fb9f791c) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`exists_ratEmbed_eq_diagTorus`](../TraceComparison.lean/08-exists_ratEmbed_eq_diagTorus.md#frag-768a6e1d) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`exists_classIntegral_eq`](../TraceComparison.lean/11-exists_classIntegral_eq.md#frag-a0884863) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`exists_perm_signedClasses`](../TraceComparison.lean/12-exists_perm_signedClasses.md#frag-9e3d806a) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`exists_tsum_signedClasses_eq`](../TraceComparison.lean/14-exists_tsum_signedClasses_eq.md#frag-0c7337ec) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`isSignedFrame_iff_hasSignType`](../../../Shimura/TraceFormula/MarkedDefiniteSums.lean/47-isSignedFrame_iff_hasSignType.md#frag-2808f599) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`finsum_markedTerm_eq_of_irreducible`](../../../Shimura/TraceFormula/MarkedDefiniteSums.lean/49-finsum_markedTerm_eq_of_irreducible.md#frag-997842bb) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-2d7d2901"></a>
 ## 1 · `HasSignType` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6b16cbd31e87 noted=6b16cbd31e87 -->

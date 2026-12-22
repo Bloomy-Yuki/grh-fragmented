@@ -47,7 +47,7 @@ content_hash: 1f70ea1b5b39
 ## 1 · `eichlerMatrix_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2c834dd8a58c noted=2c834dd8a58c -->

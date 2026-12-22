@@ -44,15 +44,15 @@ content_hash: 503f9545dcaf
 **Used by:**
 - [`map`](../ProductsAndTransport.lean/15-map.md#frag-0ebb22f8) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`realMap`](../ProductsAndTransport.lean/19-realMap.md#frag-0f13ae9f) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
-- [`norm_transport`](39-norm_transport.md#frag-1ff898fc)
 - [`transport_apply`](38-transport_apply.md#frag-44564cb6)
+- [`norm_transport`](39-norm_transport.md#frag-1ff898fc)
 <!-- /frag:links -->
 
 <a id="frag-fa5b0fec"></a>
 ## 1 · `transport` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e0f377f72c14 noted=e0f377f72c14 -->

@@ -41,8 +41,8 @@ content_hash: d1882725bc71
 **Used by:**
 - [`trace_aeval_eq_sum_roots`](../../../Adelic/TraceFormula/CoprimeFactors.lean/22-trace_aeval_eq_sum_roots-and-1-more.md#frag-48fe99ff) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
 - [`New.GaloisRep.exists_attached_of_isApproximatingMonoid`](../../../GaloisRep/Main/SplitCase.lean/05-New.GaloisRep.exists_attached_of_isApproximatingMonoid.md#frag-9d460db0) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`charpoly_eq_mul_of_trace_pow_add`](04-charpoly_eq_mul_of_trace_pow_add.md#frag-e28d33c1)
 - [`exists_rep_of_trace_identities`](../../../GaloisRep/Pseudocharacter/Pseudorepresentations.lean/27-exists_rep_of_trace_identities.md#frag-ecd6d02a) · `src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean`
+- [`charpoly_eq_mul_of_trace_pow_add`](04-charpoly_eq_mul_of_trace_pow_add.md#frag-e28d33c1)
 <!-- /frag:links -->
 
 <a id="frag-3536603b"></a>

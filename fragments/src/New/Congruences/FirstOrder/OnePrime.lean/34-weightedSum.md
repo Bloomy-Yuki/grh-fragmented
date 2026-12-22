@@ -38,26 +38,26 @@ content_hash: cf3f0d55415c
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`map_cosetNorm_mul_weightedSum_mul_cosetNormInv`](42-map_cosetNorm_mul_weightedSum_mul_cosetNormInv.md#frag-07cf834a)
-- [`weightedSum_indLine_mem_levelSpace`](../TiedTraces.lean/29-weightedSum_indLine_mem_levelSpace.md#frag-0ca4e89c) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`mul_weightedSum`](36-mul_weightedSum.md#frag-11eb9a65)
-- [`heckeAction_mul_norm_mul_eq_zero`](../TiedTraces.lean/33-heckeAction_mul_norm_mul_eq_zero.md#frag-12648ab3) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`weightedSum_indDet_mul_tameTrace`](../TiedTraces.lean/27-weightedSum_indDet_mul_tameTrace.md#frag-222f4006) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`weightedSum_one`, `weightedSum_apply`](35-weightedSum_apply-and-1-more.md#frag-4d140c15)
 - [`exists_mul_traceElement_tameGenerator_eq_frob`](../AuxiliaryPrimeTie.lean/05-exists_mul_traceElement_tameGenerator_eq_frob.md#frag-64820d73) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`lineRep_mul_eq_self`](../TiedTraces.lean/32-lineRep_mul_eq_self.md#frag-70f48244) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`weightedSum_apply`, `weightedSum_one`](35-weightedSum_apply-and-1-more.md#frag-7cb28241)
+- [`mul_weightedSum`](36-mul_weightedSum.md#frag-11eb9a65)
+- [`weightedSum_mul`](37-weightedSum_mul.md#frag-a54cd3e6)
+- [`map_cosetNorm_mul_weightedSum_mul_cosetNormInv`](42-map_cosetNorm_mul_weightedSum_mul_cosetNormInv.md#frag-14a99b7a)
 - [`map_sub_one_mul_weightedSum_valMinAbs`](43-map_sub_one_mul_weightedSum_valMinAbs.md#frag-7bfc5651)
 - [`weightedSum_mul_heckeAction_eq_of_eigen`](../TiedTraces.lean/23-weightedSum_mul_heckeAction_eq_of_eigen.md#frag-8dff2394) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`weightedSum_mul`](37-weightedSum_mul.md#frag-a54cd3e6)
-- [`exists_aevalHecke_weightedSum`](../TiedTraces.lean/30-exists_aevalHecke_weightedSum.md#frag-b23ccbb8) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`map_aevalHecke_valMinAbs_mul_tameTrace`](../TiedTraces.lean/31-map_aevalHecke_valMinAbs_mul_tameTrace.md#frag-eeefef14) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`weightedSum_indDet_mul_tameTrace`](../TiedTraces.lean/27-weightedSum_indDet_mul_tameTrace.md#frag-222f4006) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`weightedSum_indLine_mem_levelSpace`](../TiedTraces.lean/29-weightedSum_indLine_mem_levelSpace.md#frag-0ca4e89c) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`exists_aevalHecke_weightedSum`](../TiedTraces.lean/30-exists_aevalHecke_weightedSum.md#frag-d088c74f) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`map_aevalHecke_valMinAbs_mul_tameTrace`](../TiedTraces.lean/31-map_aevalHecke_valMinAbs_mul_tameTrace.md#frag-ff81e6af) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`lineRep_mul_eq_self`](../TiedTraces.lean/32-lineRep_mul_eq_self.md#frag-70f48244) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`heckeAction_mul_norm_mul_eq_zero`](../TiedTraces.lean/33-heckeAction_mul_norm_mul_eq_zero.md#frag-12648ab3) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 
 <a id="frag-e5f94764"></a>
 ## 1 · `weightedSum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=73b2b2d03522 noted=73b2b2d03522 -->

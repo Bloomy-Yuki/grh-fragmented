@@ -43,18 +43,18 @@ content_hash: 598a26ffb97e
 - [`isAdicComplete`](../../../General/Algebra/AdicCompletion.lean/25-exists_approx-and-3-more.md#frag-e7e8c8f4) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
+- [`crysThickening`](../../Crystalline/ComparisonMap.lean/06-crysThickening.md#frag-4d52c2d1) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`crysBaseChange`](../../Crystalline/ComparisonMap.lean/32-crysBaseChange-and-1-more.md#frag-912c6a7c) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`Envelope`](../../Crystalline/DividedPowerEnvelope.lean/12-Envelope.md#frag-07715298) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 - [`primitivePeriodMap_isBijective`](../../Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`crysThickening`](../../Crystalline/ComparisonMap.lean/06-crysThickening.md#frag-4d52c2d1) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`crysBaseChange`](../../Crystalline/ComparisonMap.lean/32-crysBaseChange-and-1-more.md#frag-912c6a7c) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-7cc92df8"></a>
 ## 1 · `isCompleteTorsionFree_completion` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=546f5fa8cd32 noted=546f5fa8cd32 -->

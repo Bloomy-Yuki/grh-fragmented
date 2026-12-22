@@ -49,7 +49,7 @@ content_hash: c94b327248d1
 ## 1 · `map_eq_pow_of_smul_div_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=09eed5074387 noted=09eed5074387 -->

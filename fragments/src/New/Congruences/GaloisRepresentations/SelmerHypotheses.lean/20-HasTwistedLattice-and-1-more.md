@@ -46,10 +46,10 @@ content_hash: efec320eaf2c
 - [`crysRelations`](../../LocalLoss/Basic.lean/18-coefficientEmbedding-and-3-more.md#frag-77b46379) · `src/New/Congruences/LocalLoss/Basic.lean`
 
 **Used by:**
-- [`HasDivisibleSelmerLengthLe.hasTwistedLattice`](23-HasDivisibleSelmerLengthLe.hasTwistedLattice.md#frag-2803ae6d)
-- [`ribet_columns`](../../FirstOrder/RibetElement.lean/10-ribet_columns.md#frag-9d81e9ad) · `src/New/Congruences/FirstOrder/RibetElement.lean`
 - [`IsLiftWithTwistedLattice`](../../FirstOrder/DenominatorBound.lean/07-IsLiftWithTwistedLattice.md#frag-de46d34e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice`](../../FirstOrder/DenominatorBound.lean/30-IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice.md#frag-e1962efe) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`ribet_columns`](../../FirstOrder/RibetElement.lean/10-ribet_columns.md#frag-9d81e9ad) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`HasDivisibleSelmerLengthLe.hasTwistedLattice`](23-HasDivisibleSelmerLengthLe.hasTwistedLattice.md#frag-2803ae6d)
 - [`exists_length_le_loss_add_crystallineSelmerLength`](../../FirstOrder/RibetElement.lean/09-exists_length_le_loss_add_crystallineSelmerLength.md#frag-2036c938) · `src/New/Congruences/FirstOrder/RibetElement.lean`
 - [`HasDivisibleSelmerLengthLe`](21-HasDivisibleSelmerLengthLe.md#frag-31232e75)
 - [`length_selmerCocycles_le_crystallineSelmerLength`](22-length_selmerCocycles_le_crystallineSelmerLength.md#frag-93f65ff6)

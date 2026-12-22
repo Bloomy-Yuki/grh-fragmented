@@ -49,15 +49,15 @@ content_hash: 4df0642768a1
 - [`comp_eval_stackedDetProdCoords_eq_of_toPoly_eq`](24-comp_eval_stackedDetProdCoords_eq_of_toPoly_eq.md#frag-21329cb2)
 
 **Used by:**
-- [`weylNormSq_stackedDetProdCoords_le`](27-weylNormSq_stackedDetProdCoords_le.md#frag-2c193a63)
 - [`sqrt_weylNormSq_smul_eval_stackedDetProdCoords_le`](../FirstFactors.lean/12-sqrt_weylNormSq_smul_eval_stackedDetProdCoords_le.md#frag-e09b7672) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`weylNormSq_stackedDetProdCoords_le`](27-weylNormSq_stackedDetProdCoords_le.md#frag-2c193a63)
 <!-- /frag:links -->
 
 <a id="frag-bcbf82bf"></a>
 ## 1 · `weylNormSq_comp_eval_stackedDetProdCoords_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d8a526249e78 noted=d8a526249e78 -->

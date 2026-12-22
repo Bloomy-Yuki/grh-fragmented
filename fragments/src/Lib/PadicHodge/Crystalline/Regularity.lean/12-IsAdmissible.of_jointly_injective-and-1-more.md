@@ -47,8 +47,8 @@ content_hash: d1796059ef95
 **Used by:**
 - [`IsKilledBy.of_jointly_injective`](21-IsKilledBy.of_jointly_injective.md#frag-c61724c4)
 - [`linearFrob_zero_apply`](15-linearFrob_zero_apply.md#frag-2bb577c8)
-- [`linearFrob_twist_cyclotomicGp`](20-linearFrob_twist_cyclotomicGp.md#frag-57f4a90e)
 - [`linearFrob_mul`](16-linearFrob_mul.md#frag-7c713847)
+- [`linearFrob_twist_cyclotomicGp`](20-linearFrob_twist_cyclotomicGp.md#frag-57f4a90e)
 <!-- /frag:links -->
 
 <a id="frag-15cad375"></a>

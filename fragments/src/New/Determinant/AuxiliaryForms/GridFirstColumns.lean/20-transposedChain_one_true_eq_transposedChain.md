@@ -50,7 +50,7 @@ content_hash: e637d5826727
 ## 1 · `transposedChain_one_true_eq_transposedChain` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=90250f34a069 noted=90250f34a069 -->

@@ -43,8 +43,8 @@ content_hash: 27cb47d334b7
 - [`measurePreserving_sumElim`](../../../General/Measure/QuadricDisintegration.lean/08-measurePreserving_sumElim-and-1-more.md#frag-482c066f) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 
 **Used by:**
-- [`leFibreMeasure_dualPoint`](18-leFibreMeasure_dualPoint.md#frag-5a184796)
 - [`leFibreMeasure_frameVector`](14-leFibreMeasure_frameVector.md#frag-dbd8ece9)
+- [`leFibreMeasure_dualPoint`](18-leFibreMeasure_dualPoint.md#frag-5a184796)
 <!-- /frag:links -->
 
 <a id="frag-aab8e0aa"></a>

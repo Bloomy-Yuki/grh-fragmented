@@ -44,21 +44,21 @@ content_hash: cd5cad098048
 - [`skewOfReal_skewCoords`](../CayleyChart.lean/06-skewOfReal_skewCoords.md#frag-520b055d) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 
 **Used by:**
-- [`abs_det_skewAddHerm_symm_comp`](../GramPolar.lean/10-abs_det_skewAddHerm_symm_comp.md#frag-07fabbdb) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`skewAddHerm_symm_apply`, `skewAddHerm_apply`](22-skewAddHerm_apply-and-1-more.md#frag-20f9ac49)
-- [`lintegral_eq_cayleyChart_mul`](../GramPolar.lean/16-lintegral_eq_cayleyChart_mul.md#frag-49ba7d07) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`skewAddHerm_apply`, `skewAddHerm_symm_apply`](22-skewAddHerm_apply-and-1-more.md#frag-4537f711)
 - [`norm_sq_skewAddHerm_of_scale`](24-norm_sq_skewAddHerm_of_scale.md#frag-610a84b3)
-- [`abs_det_skewAddHerm_mulLeft_comp`](../GramPolar.lean/09-abs_det_skewAddHerm_mulLeft_comp.md#frag-7706ed7e) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`lintegral_eq_comp_skewAddHerm`](25-lintegral_eq_comp_skewAddHerm.md#frag-993ff5a1)
 - [`lintegral_eq_skewOfReal_add_hermOfReal`](26-lintegral_eq_skewOfReal_add_hermOfReal.md#frag-9f94fcb9)
+- [`abs_det_skewAddHerm_mulLeft_comp`](../GramPolar.lean/09-abs_det_skewAddHerm_mulLeft_comp.md#frag-b2dcd482) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`abs_det_skewAddHerm_symm_comp`](../GramPolar.lean/10-abs_det_skewAddHerm_symm_comp.md#frag-9b866404) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`exists_hasFDerivAt_cayleyChart_mul`](../GramPolar.lean/11-exists_hasFDerivAt_cayleyChart_mul.md#frag-a9168003) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`lintegral_eq_cayleyChart_mul`](../GramPolar.lean/16-lintegral_eq_cayleyChart_mul.md#frag-49ba7d07) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 <!-- /frag:links -->
 
 <a id="frag-f8004fda"></a>
 ## 1 · `skewAddHerm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a350f6cb1977 noted=a350f6cb1977 -->

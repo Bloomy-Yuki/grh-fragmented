@@ -47,7 +47,7 @@ content_hash: 6311e748998d
 ## 1 · `norm_crossPart` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e6f63436ee4b noted=e6f63436ee4b -->

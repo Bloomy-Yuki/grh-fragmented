@@ -38,17 +38,17 @@ content_hash: 380c00f5c798
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`sq_tsum_amplitudeMajorant_doubleCoset_le`](../../../../New/Spanning/RemainingTerms/SchurOrbit.lean/28-sq_tsum_amplitudeMajorant_doubleCoset_le.md#frag-07032774) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`IsIdempotentKernel.enorm_integral_convolve_sq_le`](../../../DiscreteSeries/Bessel/SchurBound.lean/26-IsIdempotentKernel.enorm_integral_convolve_sq_le.md#frag-fd2bde71) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`enorm_integral_sq_le`](../../../DiscreteSeries/Bruhat/FourierKernels.lean/02-enorm_integral_sq_le.md#frag-95ddf5eb) · `src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`
 - [`Gauge.sq_lintegral_le_mul_lintegral`](../../../../New/Spanning/Frames/Gains.lean/02-Gauge.sq_lintegral_le_mul_lintegral.md#frag-1c2d6422) · `src/New/Spanning/Frames/Gains.lean`
 - [`Gauge.lintegral_deepModulus_sq_le`](../../../../New/Spanning/Frames/Gains.lean/07-Gauge.lintegral_deepModulus_sq_le.md#frag-4671870b) · `src/New/Spanning/Frames/Gains.lean`
-- [`Gauge.sq_lintegral_mul_comp_weylElem_inv_le_of_section`](../../../../New/Spanning/Frames/Gains.lean/19-Gauge.sq_lintegral_mul_comp_weylElem_inv_le_of_section.md#frag-58cffa91) · `src/New/Spanning/Frames/Gains.lean`
-- [`enorm_integral_sq_le`](../../../DiscreteSeries/Bruhat/FourierKernels.lean/02-enorm_integral_sq_le.md#frag-95ddf5eb) · `src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`
-- [`Gauge.headDensity_mul_lintegral_le_mul_pairingNormSq`](../../../../New/Spanning/Frames/OneFrame.lean/25-Gauge.headDensity_mul_lintegral_le_mul_pairingNormSq.md#frag-a958a7a2) · `src/New/Spanning/Frames/OneFrame.lean`
-- [`pivotL1Norm_sq_le`](../../../../New/Spanning/Frames/OneFrame.lean/07-pivotL1Norm_sq_le.md#frag-aea8bc1e) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`Gauge.formIntegrandL1Norm_sq_le_of_char`](../../../../New/Spanning/Frames/Gains.lean/14-Gauge.formIntegrandL1Norm_sq_le_of_char.md#frag-aedfc2d4) · `src/New/Spanning/Frames/Gains.lean`
-- [`amplitudeMajorant_sq_le`](../../../../New/Spanning/RemainingTerms/SchurTest.lean/05-amplitudeMajorant_sq_le.md#frag-ef3c81c0) · `src/New/Spanning/RemainingTerms/SchurTest.lean`
+- [`Gauge.sq_lintegral_mul_comp_weylElem_inv_le_of_section`](../../../../New/Spanning/Frames/Gains.lean/19-Gauge.sq_lintegral_mul_comp_weylElem_inv_le_of_section.md#frag-58cffa91) · `src/New/Spanning/Frames/Gains.lean`
+- [`pivotL1Norm_sq_le`](../../../../New/Spanning/Frames/OneFrame.lean/07-pivotL1Norm_sq_le.md#frag-aea8bc1e) · `src/New/Spanning/Frames/OneFrame.lean`
+- [`Gauge.headDensity_mul_lintegral_le_mul_pairingNormSq`](../../../../New/Spanning/Frames/OneFrame.lean/25-Gauge.headDensity_mul_lintegral_le_mul_pairingNormSq.md#frag-a958a7a2) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`sq_lintegral_enorm_inner_le`](../../../../New/Spanning/Frames/RealBandLimits.lean/10-sq_lintegral_enorm_inner_le.md#frag-fad2526b) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`IsIdempotentKernel.enorm_integral_convolve_sq_le`](../../../DiscreteSeries/Bessel/SchurBound.lean/26-IsIdempotentKernel.enorm_integral_convolve_sq_le.md#frag-fd2bde71) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`sq_tsum_amplitudeMajorant_doubleCoset_le`](../../../../New/Spanning/RemainingTerms/SchurOrbit.lean/28-sq_tsum_amplitudeMajorant_doubleCoset_le.md#frag-07032774) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`amplitudeMajorant_sq_le`](../../../../New/Spanning/RemainingTerms/SchurTest.lean/05-amplitudeMajorant_sq_le.md#frag-ef3c81c0) · `src/New/Spanning/RemainingTerms/SchurTest.lean`
 <!-- /frag:links -->
 
 <a id="frag-dea49066"></a>

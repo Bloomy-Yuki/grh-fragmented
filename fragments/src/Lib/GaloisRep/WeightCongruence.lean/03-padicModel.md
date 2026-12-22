@@ -42,9 +42,9 @@ content_hash: 2a6405ea3a13
 - [`padicComponents`](02-padicComponents.md#frag-ee6954db)
 
 **Used by:**
-- [`GaloisRep.exists_padicModel_hecke_contraction`](15-GaloisRep.exists_padicModel_hecke_contraction.md#frag-06d3f4d9)
-- [`New.GaloisRep.sphericalCompat_of_split`](../Main/SplitCase.lean/17-New.GaloisRep.sphericalCompat_of_split.md#frag-0cfa1b8b) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 - [`New.padicModel_one_ne_zero`](../Main/SplitCase.lean/06-New.padicModel_one_ne_zero.md#frag-3dfbc8b8) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.sphericalCompat_of_split`](../Main/SplitCase.lean/17-New.GaloisRep.sphericalCompat_of_split.md#frag-0cfa1b8b) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`GaloisRep.exists_padicModel_hecke_contraction`](15-GaloisRep.exists_padicModel_hecke_contraction.md#frag-daf30c83)
 <!-- /frag:links -->
 
 <a id="frag-d764e30d"></a>

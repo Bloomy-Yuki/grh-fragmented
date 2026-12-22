@@ -50,10 +50,10 @@ content_hash: 079aafdff4e3
 - [`Subgroup.IsOpen`](../../../../Lib/General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 
 **Used by:**
+- [`cyclotomicPlusMod_eq_one_of_mem_decompGroup`](26-cyclotomicPlusMod_eq_one_of_mem_decompGroup.md#frag-ba418c2e)
+- [`IsKummerMap.hasKummerType`](32-IsKummerMap.hasKummerType.md#frag-5ff3ab72)
 - [`comp_ofGalPlus_mem_Z1`](33-comp_ofGalPlus_mem_Z1.md#frag-16db78cb)
 - [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
-- [`IsKummerMap.hasKummerType`](32-IsKummerMap.hasKummerType.md#frag-5ff3ab72)
-- [`cyclotomicPlusMod_eq_one_of_mem_decompGroup`](26-cyclotomicPlusMod_eq_one_of_mem_decompGroup.md#frag-ba418c2e)
 - [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9)
 - [`tateTwistPlus`](20-tateTwistPlus.md#frag-3fda279a)
 <!-- /frag:links -->

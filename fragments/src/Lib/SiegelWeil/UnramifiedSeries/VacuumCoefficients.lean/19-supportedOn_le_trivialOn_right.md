@@ -43,15 +43,15 @@ content_hash: 40f1229aa7f0
 - [`Gf.mem_trivialOn`, `Gf.mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-9136df59) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`mk_mul_eq_mk_iff`](21-mk_mul_eq_mk_iff.md#frag-a02f6898)
 - [`hasLevel_rallisSeries_of_disjoint`](../RallisSeries.lean/18-hasLevel_rallisSeries_of_disjoint.md#frag-b7000006) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`mk_mul_eq_mk_iff`](21-mk_mul_eq_mk_iff.md#frag-a02f6898)
 <!-- /frag:links -->
 
 <a id="frag-c293ccb7"></a>
 ## 1 · `supportedOn_le_trivialOn_right` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d9b200b29406 noted=d9b200b29406 -->

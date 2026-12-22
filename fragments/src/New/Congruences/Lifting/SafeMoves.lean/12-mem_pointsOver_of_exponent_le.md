@@ -43,16 +43,16 @@ content_hash: 701da4b5a1bc
 - [`mem_pointsOver_of_le`](11-mem_pointsOver_of_le.md#frag-49867223)
 
 **Used by:**
-- [`SidePairing.isScaledCupCoboundary_of_jumps_nonpos`](../DeepPoints.lean/12-SidePairing.isScaledCupCoboundary_of_jumps_nonpos.md#frag-abbce3fc) · `src/New/Congruences/Lifting/DeepPoints.lean`
-- [`pointsOver_nonempty_of_near_steps`](../DeepPoints.lean/08-pointsOver_nonempty_of_near_steps.md#frag-cae7e9af) · `src/New/Congruences/Lifting/DeepPoints.lean`
 - [`SidePairing.isScaledCupCoboundary_of_gap`](../DeepPoints.lean/07-SidePairing.isScaledCupCoboundary_of_gap.md#frag-f5c8bbeb) · `src/New/Congruences/Lifting/DeepPoints.lean`
+- [`pointsOver_nonempty_of_near_steps`](../DeepPoints.lean/08-pointsOver_nonempty_of_near_steps.md#frag-cae7e9af) · `src/New/Congruences/Lifting/DeepPoints.lean`
+- [`SidePairing.isScaledCupCoboundary_of_jumps_nonpos`](../DeepPoints.lean/12-SidePairing.isScaledCupCoboundary_of_jumps_nonpos.md#frag-abbce3fc) · `src/New/Congruences/Lifting/DeepPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-c8cc90eb"></a>
 ## 1 · `mem_pointsOver_of_exponent_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fcf1963906d7 noted=fcf1963906d7 -->

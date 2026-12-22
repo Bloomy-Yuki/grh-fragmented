@@ -45,7 +45,7 @@ content_hash: 99ea94a164f7
 ## 1 · `FourierSqNormLe.mono` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5e8d6adbfde8 noted=5e8d6adbfde8 -->

@@ -39,14 +39,14 @@ content_hash: 9c7b396334cf
 - [`orbitMeasure`](02-Subgroup.IsCocompact-and-5-more.md#frag-495b9207)
 
 **Used by:**
-- [`quotMeasure_bot`](22-quotMeasure_bot.md#frag-2119f985)
+- [`quotMeasure_bot`](22-quotMeasure_bot.md#frag-ffe1a365)
 <!-- /frag:links -->
 
 <a id="frag-569ff6ed"></a>
 ## 1 · `_root_.Subgroup.quotMeasure` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=53db8643316e noted=53db8643316e -->

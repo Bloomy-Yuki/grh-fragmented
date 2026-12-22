@@ -40,17 +40,17 @@ content_hash: f9b86c875662
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`omega_mem_raises_of_jet_minorProd_le`](10-omega_mem_raises_of_jet_minorProd_le.md#frag-20579e26)
-- [`omega_mem_raises_of_schurJet_le`](09-omega_mem_raises_of_schurJet_le.md#frag-2ef81d85)
-- [`New.diagonalWeight_nonneg`, `New.diagonalWeight_one`](07-New.diagonalWeight_nonneg-and-1-more.md#frag-34dc5117)
 - [`IsMarked.ω_ofSplitPlaces_mem_raises`](../../Divisibility/ValuationAtNonSplitPrimes.lean/14-IsMarked.-_ofSplitPlaces_mem_raises.md#frag-f0c9b048) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`New.diagonalWeight_nonneg`, `New.diagonalWeight_one`](07-New.diagonalWeight_nonneg-and-1-more.md#frag-34dc5117)
+- [`omega_mem_raises_of_schurJet_le`](09-omega_mem_raises_of_schurJet_le.md#frag-2ef81d85)
+- [`omega_mem_raises_of_jet_minorProd_le`](10-omega_mem_raises_of_jet_minorProd_le.md#frag-20579e26)
 <!-- /frag:links -->
 
 <a id="frag-eab5acd5"></a>
 ## 1 · `New.diagonalWeight` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=82156ffe3eb6 noted=82156ffe3eb6 -->

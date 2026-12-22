@@ -48,7 +48,7 @@ content_hash: f2ce3efe30b8
 ## 1 · `FockDualPair.IsJointHighest.isPreJointHarmonic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=137768e9a2d4 noted=137768e9a2d4 -->

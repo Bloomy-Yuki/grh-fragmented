@@ -41,11 +41,11 @@ content_hash: f00a240b96db
 - [`New.sigma_two_mul`](35-New.sigma_two_mul.md#frag-fcb0edc1)
 
 **Used by:**
-- [`IsOrderTwo.scaledDisc_mul_of_isogeny`](../../GoodReduction.lean/25-IsOrderTwo.scaledDisc_mul_of_isogeny.md#frag-348f887a) · `src/Lib/CM/GoodReduction.lean`
-- [`scaledDisc_t`](../../GoodReduction.lean/29-isOrderTwo_t-and-3-more.md#frag-49f4670a) · `src/Lib/CM/GoodReduction.lean`
 - [`six_mul_sumInvPow_t`](../../FiniteLattices.lean/03-six_mul_sumInvPow_t.md#frag-7b7c7de7) · `src/Lib/CM/FiniteLattices.lean`
 - [`scaledDisc_congr`](../../GoodReduction.lean/17-deriv_derivWeierstrassP_eq_sumInvPow-and-3-more.md#frag-99448641) · `src/Lib/CM/GoodReduction.lean`
 - [`IsOrderTwo.sum_eq_zero_and_deriv_derivWeierstrassP_eq`](../../GoodReduction.lean/19-IsOrderTwo.sum_eq_zero_and_deriv_derivWeierstrassP_eq.md#frag-a0d2fe79) · `src/Lib/CM/GoodReduction.lean`
+- [`IsOrderTwo.scaledDisc_mul_of_isogeny`](../../GoodReduction.lean/25-IsOrderTwo.scaledDisc_mul_of_isogeny.md#frag-348f887a) · `src/Lib/CM/GoodReduction.lean`
+- [`scaledDisc_t`](../../GoodReduction.lean/29-isOrderTwo_t-and-3-more.md#frag-49f4670a) · `src/Lib/CM/GoodReduction.lean`
 - [`deriv_translatedY_eq`](../ThetaSections.lean/13-deriv_translatedY_eq.md#frag-ae2f51d8) · `src/Lib/CM/Sigma/ThetaSections.lean`
 <!-- /frag:links -->
 

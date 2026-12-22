@@ -49,11 +49,11 @@ content_hash: 3f70ce587613
 - [`restrictAlong`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`IsPointSum.map_eq_smul_pointClass`](46-IsPointSum.map_eq_smul_pointClass.md#frag-0bb748e6)
 - [`EtaleChart.isCohomEquiv_relFreeAb_map_pointMap`](../DiagonalClass.lean/02-EtaleChart.isCohomEquiv_relFreeAb_map_pointMap.md#frag-5850b1dc) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
-- [`EtaleChart.exists_isLocalSymbol`](45-EtaleChart.exists_isLocalSymbol.md#frag-85a97e4a)
-- [`IsPointSum.map_eq_sum_pointClass`](48-IsPointSum.map_eq_sum_pointClass.md#frag-c829e8c8)
 - [`New.Variety.IsPointSum.cup_pointClass`](../FixedPointFormula.lean/26-New.Variety.IsPointSum.cup_pointClass.md#frag-ed419692) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`EtaleChart.exists_isLocalSymbol`](45-EtaleChart.exists_isLocalSymbol.md#frag-85a97e4a)
+- [`IsPointSum.map_eq_smul_pointClass`](46-IsPointSum.map_eq_smul_pointClass.md#frag-0bb748e6)
+- [`IsPointSum.map_eq_sum_pointClass`](48-IsPointSum.map_eq_sum_pointClass.md#frag-c829e8c8)
 <!-- /frag:links -->
 
 <a id="frag-310e1356"></a>

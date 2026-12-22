@@ -31,7 +31,7 @@
 | 19 | [`lift_labelChar_of_not_isRoot_one`](19-lift_labelChar_of_not_isRoot_one.md) | lemma | 683–746 | — | — | ⬜ | *not described yet* |
 | 20 | [`shintani_lift_labelChar`](20-shintani_lift_labelChar.md) | lemma | 749–781 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LabelCharacters.lean](../../Green/LabelCharacters.lean/README.md)
+**Uses files:** [`src/Lib/LocalGL/Green/LabelCharacters.lean`](../../Green/LabelCharacters.lean/README.md)
 
-**Used by files:** [ShintaniLift.lean](../../../GaloisRep/BaseChange/ShintaniLift.lean/README.md) · [LocalFormTypes.lean](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/README.md) · [SortedExponents.lean](../../Iwahori/SortedExponents.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`](../../../GaloisRep/BaseChange/ShintaniLift.lean/README.md) · [`src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/README.md) · [`src/Lib/LocalGL/Iwahori/SortedExponents.lean`](../../Iwahori/SortedExponents.lean/README.md)
 <!-- /frag:index -->

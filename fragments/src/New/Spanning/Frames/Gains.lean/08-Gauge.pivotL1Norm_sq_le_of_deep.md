@@ -51,8 +51,8 @@ content_hash: fd11d1357b50
 - [`Gauge.one_le_loss`](../Correlations.lean/06-Gauge.one_le_loss.md#frag-424cb138) · `src/New/Spanning/Frames/Correlations.lean`
 
 **Used by:**
-- [`Gauge.formMajorant_zero_sq_le_of_hasDeepVector`](13-Gauge.formMajorant_zero_sq_le_of_hasDeepVector.md#frag-1683bf59)
 - [`Gauge.formMajorant_sq_le_of_hasDeepVector`](10-Gauge.formMajorant_sq_le_of_hasDeepVector.md#frag-8ca5617c)
+- [`Gauge.formMajorant_zero_sq_le_of_hasDeepVector`](13-Gauge.formMajorant_zero_sq_le_of_hasDeepVector.md#frag-1683bf59)
 <!-- /frag:links -->
 
 <a id="frag-935b1743"></a>

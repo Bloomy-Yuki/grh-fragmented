@@ -52,7 +52,7 @@ content_hash: 8d9a7300bca0
 ## 1 · `New.Parameters.norm_multiplierRatio` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a83b4efe8823 noted=a83b4efe8823 -->

@@ -37,15 +37,14 @@ content_hash: 19e7d81961c9
 
 **Depends on:**
 - [`EmbeddedInQpBar`](../GenericFibre.lean/04-EmbeddedInQpBar-and-2-more.md#frag-ab4d2bf5) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`](../../Primitive/PeriodCoefficients.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-6100a937"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=caab387aa235 noted=caab387aa235 -->
@@ -56,10 +55,7 @@ import Lib.PadicComparison.Primitive.PeriodCoefficients
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-37b92fcc"></a>

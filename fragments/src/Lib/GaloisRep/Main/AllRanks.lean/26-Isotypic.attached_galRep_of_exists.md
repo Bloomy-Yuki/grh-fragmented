@@ -50,7 +50,7 @@ content_hash: 70eccf729100
 ## 1 · `Isotypic.attached_galRep_of_exists` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6ee1f1d0700d noted=6ee1f1d0700d -->

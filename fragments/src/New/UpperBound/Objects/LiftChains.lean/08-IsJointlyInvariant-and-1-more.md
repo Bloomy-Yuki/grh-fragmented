@@ -42,17 +42,17 @@ content_hash: ffe0fbdc1075
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
+- [`exists_lastPathPeriod_mem_smul_norm_le`](../../../Determinant/AuxiliaryForms/LastPath.lean/35-exists_lastPathPeriod_mem_smul_norm_le.md#frag-d4816b52) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`isJointlyInvariant_of_plainTensor`](../../Divisibility/ChainDatumExpansion.lean/19-isJointlyInvariant_of_plainTensor.md#frag-06541ce4) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`chainCombination_eq_sum`](../../Divisibility/ChainValuation.lean/06-chainCombination_eq_sum.md#frag-89b29738) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
+- [`gaugeLe_chainCombination`](../../Divisibility/ChainValuation.lean/08-gaugeLe_chainCombination.md#frag-d9ecf056) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 - [`IsWeakChainDatum.gaugeLe_chain`](../../Divisibility/ChainValuation.lean/09-IsWeakChainDatum.gaugeLe_chain.md#frag-046a17be) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 - [`IsWeakChainDatum`](../Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76) · `src/New/UpperBound/Objects/Columns.lean`
-- [`isJointlyInvariant_of_plainTensor`](../../Divisibility/ChainDatumExpansion.lean/19-isJointlyInvariant_of_plainTensor.md#frag-06541ce4) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
-- [`IsJointlyInvariant.sum_chain_eq_sum_kernelProduct`](13-IsJointlyInvariant.sum_chain_eq_sum_kernelProduct.md#frag-1fe39064)
+- [`IsJointlyInvariant.sum_chain_eq_sum_kernelProduct`](13-IsJointlyInvariant.sum_chain_eq_sum_kernelProduct.md#frag-a9ce0501)
 - [`IsJointlyInvariant.sum_chain_mem_nsmul`](16-IsJointlyInvariant.sum_chain_mem_nsmul.md#frag-7346aeb9)
-- [`chainCombination_eq_sum`](../../Divisibility/ChainValuation.lean/06-chainCombination_eq_sum.md#frag-89b29738) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
-- [`exists_lastPathPeriod_mem_smul_norm_le`](../../../Determinant/AuxiliaryForms/LastPath.lean/35-exists_lastPathPeriod_mem_smul_norm_le.md#frag-d4816b52) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`gaugeLe_chainCombination`](../../Divisibility/ChainValuation.lean/08-gaugeLe_chainCombination.md#frag-d9ecf056) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
-- [`weylNormSq_restrictedChain_le`](../../Size/ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-0677f356) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`sum_classPoints_succ`](12-sum_classPoints_succ.md#frag-37e86d9a)
 - [`classPoints_of_le`](09-classPoints_of_le.md#frag-beed7c41)
+- [`sum_classPoints_succ`](12-sum_classPoints_succ.md#frag-37e86d9a)
+- [`weylNormSq_restrictedChain_le`](../../Size/ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-0677f356) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-70e2620f"></a>

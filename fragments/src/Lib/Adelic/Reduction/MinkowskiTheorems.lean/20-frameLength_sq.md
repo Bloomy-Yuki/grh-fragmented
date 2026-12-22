@@ -48,7 +48,7 @@ content_hash: 47d97239b706
 ## 1 · `frameLength_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=92fb0c131050 noted=92fb0c131050 -->

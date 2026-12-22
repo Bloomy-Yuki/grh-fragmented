@@ -43,7 +43,7 @@
 | 31 | [`LValueData.map_pairWeilFinite_blockDatum`](31-LValueData.map_pairWeilFinite_blockDatum.md) | lemma | 646–758 | — | — | ⬜ | *not described yet* |
 | 32 | [`LValueData.map_trivialLift`](32-LValueData.map_trivialLift.md) | lemma | 761–868 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DefiniteThetaLift.lean](../../../../Lib/Weil/CompactLift/DefiniteThetaLift.lean/README.md) · [VectorKernel.lean](../../../Determinant/Norms/VectorKernel.lean/README.md) · [JetConjugatesAndBounds.lean](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/README.md)
+**Uses files:** [`src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`](../../../../Lib/Weil/CompactLift/DefiniteThetaLift.lean/README.md) · [`src/New/Determinant/Norms/VectorKernel.lean`](../../../Determinant/Norms/VectorKernel.lean/README.md) · [`src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/README.md)
 
-**Used by files:** [AdjointThetaLift.lean](../../../Determinant/Norms/AdjointThetaLift.lean/README.md) · [ExchangeData.lean](../../ComparisonOperator/ExchangeData.lean/README.md)
+**Used by files:** [`src/New/Determinant/Norms/AdjointThetaLift.lean`](../../../Determinant/Norms/AdjointThetaLift.lean/README.md) · [`src/New/OneLift/ComparisonOperator/ExchangeData.lean`](../../ComparisonOperator/ExchangeData.lean/README.md)
 <!-- /frag:index -->

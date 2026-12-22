@@ -46,20 +46,20 @@ content_hash: 4289a6e15c9b
 - [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
-- [`Seesaw.pairWeilFinite_scalarFin`](../../../../New/UpperBound/Objects/Columns.lean/03-Seesaw.pairWeilFinite_scalarFin.md#frag-0ae98380) · `src/New/UpperBound/Objects/Columns.lean`
-- [`pairWeilFinite_schrodingerOpAt`](../../../../New/UpperBound/Objects/Columns.lean/17-pairWeilFinite_schrodingerOpAt.md#frag-0f8ef415) · `src/New/UpperBound/Objects/Columns.lean`
-- [`LValueData.map_trivialLift`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/32-LValueData.map_trivialLift.md#frag-17a8b108) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`thetaKernel`](19-thetaKernel.md#frag-7199e005)
 - [`liftWeilFin`](../../DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-1b021002) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`LValueData.normalizedCentralOp_kernelForm`](../../../../New/OneLift/HeckeValues/CentralAction.lean/05-LValueData.normalizedCentralOp_kernelForm.md#frag-413cc88e) · `src/New/OneLift/HeckeValues/CentralAction.lean`
 - [`LValueData.map_pairWeilFinite_blockDatum`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/31-LValueData.map_pairWeilFinite_blockDatum.md#frag-43271b55) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`thetaKernel`](19-thetaKernel.md#frag-7199e005)
+- [`LValueData.map_trivialLift`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/32-LValueData.map_trivialLift.md#frag-17a8b108) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`Seesaw.pairWeilFinite_scalarFin`](../../../../New/UpperBound/Objects/Columns.lean/03-Seesaw.pairWeilFinite_scalarFin.md#frag-0ae98380) · `src/New/UpperBound/Objects/Columns.lean`
+- [`pairWeilFinite_schrodingerOpAt`](../../../../New/UpperBound/Objects/Columns.lean/17-pairWeilFinite_schrodingerOpAt.md#frag-0f8ef415) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
 <a id="frag-5695e3fd"></a>
 ## 1 · `pairWeilFinite` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=632035f2c199 noted=632035f2c199 -->

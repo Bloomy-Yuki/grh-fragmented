@@ -41,11 +41,11 @@ content_hash: 7d6cce3145b4
 - [`RealPlace.subframeCols`, `RealPlace.subframeBlock`](21-RealPlace.subframeCols-and-1-more.md#frag-8aabcff0)
 
 **Used by:**
-- [`RealPlace.differenceX₀_eq_add`](37-RealPlace.differenceX0_eq_add.md#frag-134f5b53)
-- [`gram_differenceX₀`, `conjTranspose_frameCols_mul_J₁_mul_sub_eq_zero`](35-conjTranspose_frameCols_mul_J1_mul_sub_eq_zero-and-1-more.md#frag-3eed81c2)
+- [`conjTranspose_frameCols_mul_J₁_mul_sub_eq_zero`, `gram_differenceX₀`](35-conjTranspose_frameCols_mul_J1_mul_sub_eq_zero-and-1-more.md#frag-da405d15)
 - [`norm_det_mul_le_volumeRatio`](36-norm_det_mul_le_volumeRatio.md#frag-55828173)
+- [`RealPlace.differenceX₀_eq_add`](37-RealPlace.differenceX0_eq_add.md#frag-134f5b53)
 - [`norm_last_sq_eq_one_add_dotProduct_differenceX₀`](41-norm_last_sq_eq_one_add_dotProduct_differenceX0.md#frag-e978c132)
-- [`norm_last_sq_le`](42-norm_last_sq_le.md#frag-2a092a72)
+- [`norm_last_sq_le`](42-norm_last_sq_le.md#frag-6b7dbd9b)
 - [`RealPlace.exists_majorant_volumeRatio_inv_pow`](43-RealPlace.exists_majorant_volumeRatio_inv_pow.md#frag-396890c7)
 <!-- /frag:links -->
 

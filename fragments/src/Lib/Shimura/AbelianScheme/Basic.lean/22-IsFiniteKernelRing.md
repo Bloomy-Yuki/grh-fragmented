@@ -46,7 +46,7 @@ content_hash: bd1b44f5ee3d
 ## 1 · `IsFiniteKernelRing` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f498d210006d noted=f498d210006d -->

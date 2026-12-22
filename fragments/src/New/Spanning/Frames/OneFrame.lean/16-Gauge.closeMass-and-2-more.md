@@ -44,11 +44,11 @@ content_hash: 49dc664052d7
 - [`floorConst`](../Depth.lean/19-floorConst.md#frag-3c7b9271) · `src/New/Spanning/Frames/Depth.lean`
 
 **Used by:**
-- [`Gauge.lintegral_weightedSquare_le`](22-Gauge.lintegral_weightedSquare_le.md#frag-11c9d4c3)
-- [`Gauge.lintegral_cutSquare_le`](20-Gauge.lintegral_cutSquare_le.md#frag-5caee7ae)
-- [`Gauge.exists_factor_cutSquare_le`](21-Gauge.exists_factor_cutSquare_le.md#frag-8aa3b681)
 - [`Gauge.closeMass_mul_mul`](17-Gauge.closeMass_mul_mul.md#frag-b81fb38b)
 - [`Gauge.measurable_cutSquare`](18-Gauge.measurable_cutSquare.md#frag-ce454156)
+- [`Gauge.lintegral_cutSquare_le`](20-Gauge.lintegral_cutSquare_le.md#frag-5caee7ae)
+- [`Gauge.exists_factor_cutSquare_le`](21-Gauge.exists_factor_cutSquare_le.md#frag-8aa3b681)
+- [`Gauge.lintegral_weightedSquare_le`](22-Gauge.lintegral_weightedSquare_le.md#frag-11c9d4c3)
 <!-- /frag:links -->
 
 <a id="frag-2b6b2e27"></a>

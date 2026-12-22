@@ -17,7 +17,7 @@
 | 5 | [`exists_eq_smul_of_intertwines`](05-exists_eq_smul_of_intertwines.md) | lemma | 112–143 | — | — | ⬜ | *not described yet* |
 | 6 | [`integral_algFormCoeff_blockEmb`](06-integral_algFormCoeff_blockEmb.md) | lemma | 146–219 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [AutomorphicAsAlgebraic.lean](../AutomorphicAsAlgebraic.lean/README.md) · [IntegralMap.lean](../../../GLn/Branching/IntegralMap.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`](../AutomorphicAsAlgebraic.lean/README.md) · [`src/Lib/GLn/Branching/IntegralMap.lean`](../../../GLn/Branching/IntegralMap.lean/README.md)
 
-**Used by files:** [ConstantTerm.lean](../../../Weil/Periods/ConstantTerm.lean/README.md)
+**Used by files:** [`src/Lib/Weil/Periods/ConstantTerm.lean`](../../../Weil/Periods/ConstantTerm.lean/README.md)
 <!-- /frag:index -->

@@ -43,10 +43,10 @@ content_hash: 1dff4b375ea1
 - [`New.addHaar_eq_of_integral_eq_one`](../../../General/Measure/HaarNormalisation.lean/02-New.addHaar_eq_of_integral_eq_one.md#frag-c7a1200a) · `src/Lib/General/Measure/HaarNormalisation.lean`
 
 **Used by:**
-- [`norm_transport`](39-norm_transport.md#frag-1ff898fc)
 - [`map_integral_eq_integral_comp_equiv`](34-map_integral_eq_integral_comp_equiv.md#frag-2d34b210)
-- [`IsSchwartzVector.adjointDatum`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/05-IsSchwartzVector.adjointDatum.md#frag-a42c874b) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`transport`](37-transport.md#frag-fa5b0fec)
+- [`norm_transport`](39-norm_transport.md#frag-1ff898fc)
+- [`IsSchwartzVector.adjointDatum`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/05-IsSchwartzVector.adjointDatum.md#frag-a42c874b) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-2f4c243f"></a>

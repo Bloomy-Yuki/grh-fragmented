@@ -51,7 +51,7 @@ content_hash: 2b0374f712c7
 ## 1 · `frameImage_mul_of_mem_agreeWithOneOn` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=516e294332bb noted=516e294332bb -->

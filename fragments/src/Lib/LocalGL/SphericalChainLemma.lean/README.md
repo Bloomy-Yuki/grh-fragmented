@@ -31,7 +31,7 @@
 | 19 | [`New.Patching.isRoot_chain_of_norm`](19-New.Patching.isRoot_chain_of_norm.md) | lemma | 562–645 | — | — | ⬜ | *not described yet* |
 | 20 | [`New.Patching.pairing_aeval_heckeCoset_eq_zero`](20-New.Patching.pairing_aeval_heckeCoset_eq_zero.md) | lemma | 648–660 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Defs.lean](../../GaloisRep/Main/Defs.lean/README.md) · [HeckeDegrees.lean](../Iwahori/HeckeDegrees.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/Main/Defs.lean`](../../GaloisRep/Main/Defs.lean/README.md) · [`src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`](../Iwahori/HeckeDegrees.lean/README.md)
 
-**Used by files:** [HeckeStrings.lean](../../../New/Congruences/FirstOrder/HeckeStrings.lean/README.md) · [TiedTraces.lean](../../../New/Congruences/FirstOrder/TiedTraces.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/HeckeStrings.lean`](../../../New/Congruences/FirstOrder/HeckeStrings.lean/README.md) · [`src/New/Congruences/FirstOrder/TiedTraces.lean`](../../../New/Congruences/FirstOrder/TiedTraces.lean/README.md)
 <!-- /frag:index -->

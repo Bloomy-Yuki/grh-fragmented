@@ -49,24 +49,24 @@ content_hash: 34017b64c5f9
 - [`New.DiscreteSeries.integrable_of_compactSpace`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-215396b9) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`restrictToFormY`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/02-restrictToFormY.md#frag-020b01a4) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`_root_.New.hasHeckePolynomial_toAlgForm_iff`](15-_root_.New.hasHeckePolynomial_toAlgForm_iff.md#frag-03ddfa7b)
+- [`ofAlgForm_toAlgForm`](12-ofAlgForm_toAlgForm-and-1-more.md#frag-3235640f)
 - [`toAlgForm_formRep`](13-toAlgForm_formRep.md#frag-1dc1f5e7)
 - [`algFormEquiv`](14-algFormEquiv.md#frag-24f59101)
-- [`ofAlgForm_toAlgForm`](12-ofAlgForm_toAlgForm-and-1-more.md#frag-3235640f)
+- [`_root_.New.hasHeckePolynomial_toAlgForm_iff`](15-_root_.New.hasHeckePolynomial_toAlgForm_iff.md#frag-03ddfa7b)
 - [`toAlgForm_formLift_ne_zero`](../../../GaloisRep/Main/ThetaLift.lean/11-toAlgForm_formLift_ne_zero.md#frag-329c1c9f) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`lowerChain`](../../../../New/UpperBound/Objects/RowChain.lean/14-lastLevel-and-2-more.md#frag-53848d34) · `src/New/UpperBound/Objects/RowChain.lean`
-- [`lowerChain_eq_of_lowerChainUpTo_eq`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/03-lowerChain_eq_of_lowerChainUpTo_eq.md#frag-756a4ed5) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`exists_theta_lift_heckePoly`](../../../GaloisRep/Main/ThetaLift.lean/13-exists_theta_lift_heckePoly.md#frag-a1da43b4) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`exists_integral_eq_mul_inner_restrictToFormY`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-a798de57) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`exists_isMainSummand_descentPair`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`lowerChain`](../../../../New/UpperBound/Objects/RowChain.lean/14-lastLevel-and-2-more.md#frag-53848d34) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`restrictToFormY`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/02-restrictToFormY.md#frag-020b01a4) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`lowerChain_eq_of_lowerChainUpTo_eq`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/03-lowerChain_eq_of_lowerChainUpTo_eq.md#frag-756a4ed5) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`exists_integral_eq_mul_inner_restrictToFormY`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-a798de57) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-54106751"></a>
 ## 1 · `toAlgForm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9520dd13c265 noted=9520dd13c265 -->

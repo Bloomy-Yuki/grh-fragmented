@@ -53,7 +53,7 @@ content_hash: 4a551f3d9025
 ## 1 · `norm_noncompactPart_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=540b261189d4 noted=540b261189d4 -->

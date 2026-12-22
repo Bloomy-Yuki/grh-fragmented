@@ -38,9 +38,9 @@ content_hash: d290d94e5333
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`IsLargeLevel.SplitPlaces.apply_inertia_eq_zero`](../../GreenbergWiles/SplitPrimeReciprocity.lean/14-IsLargeLevel.SplitPlaces.apply_inertia_eq_zero.md#frag-84a3a7cc) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_zero`](../../GreenbergWiles/SplitPrimeReciprocity.lean/26-IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_z.md#frag-4fe32d2a) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`apply_conj_eq_smul_of_cyclotomicCharMod_eq`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/10-apply_conj_eq_smul_of_cyclotomicCharMod_eq.md#frag-7d172771) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`IsLargeLevel.SplitPlaces.apply_inertia_eq_zero`](../../GreenbergWiles/SplitPrimeReciprocity.lean/14-IsLargeLevel.SplitPlaces.apply_inertia_eq_zero.md#frag-84a3a7cc) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`reciprocity_mod_ell`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/17-reciprocity_mod_ell.md#frag-b983ef6f) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`exists_isFrob_forall_isTrivialAbove`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/30-exists_isFrob_forall_isTrivialAbove.md#frag-c14bf173) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 <!-- /frag:links -->

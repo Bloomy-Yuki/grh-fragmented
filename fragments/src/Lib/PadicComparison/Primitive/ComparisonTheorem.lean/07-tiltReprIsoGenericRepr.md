@@ -54,7 +54,7 @@ content_hash: dda57f01d8f5
 ## 1 · `tiltReprIsoGenericRepr` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a37a43545160 noted=a37a43545160 -->

@@ -43,31 +43,31 @@ content_hash: f31af6ca7bcc
 - [`symm`](../../../Weil/MixedModel/IsotropicSplitting.lean/19-symm.md#frag-aab982fe) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
-- [`isContPeriodic_centreCoeff_lineShift`](23-isContPeriodic_centreCoeff_lineShift.md#frag-0566ab52)
+- [`lineShift_add`, `lineShift_zero`, `continuous_lineShift`, `lineShift_mem`, `actsOnFrame_lineShift`](18-lineShift_add-and-4-more.md#frag-e5862fb6)
+- [`shiftedMean`](19-partialMean-and-1-more.md#frag-a2253e1e)
 - [`actsOnFrame_lineShift_one`](20-shiftedMean_apply_zero-and-3-more.md#frag-082d4326)
-- [`shiftedMean_add_of_isIntMatrix`](../UnimodularCoefficients.lean/37-shiftedMean_add_of_isIntMatrix.md#frag-0d51e570) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`continuous_lineShift`, `lineShift_mem`, `lineShift_zero`, `lineShift_add`, `actsOnFrame_lineShift`](18-lineShift_add-and-4-more.md#frag-0e5d9fd8)
-- [`isIntMatrix_of_shiftedMean_ne_zero`](../UnimodularCoefficients.lean/36-isIntMatrix_of_shiftedMean_ne_zero.md#frag-271e08d5) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`shiftedMean_lineShift_mul`](28-shiftedMean_lineShift_mul.md#frag-3472c09a)
 - [`lineShift_mul_lineShift_symm`](21-lineShift_mul_lineShift_symm.md#frag-457191d7)
-- [`AgreesOnClosure.lineShift_mul`](../UnimodularCoefficients.lean/20-AgreesOnClosure.closurePart_self-and-3-more.md#frag-5748ccdd) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`shiftedMean_symm_lineShift_mul`](29-shiftedMean_symm_lineShift_mul.md#frag-5fafa0b9)
+- [`centreCoeff_lineShift_symm_mul_lineShift`](22-centreCoeff_lineShift_symm_mul_lineShift.md#frag-a9cacc95)
+- [`isContPeriodic_centreCoeff_lineShift`](23-isContPeriodic_centreCoeff_lineShift.md#frag-0566ab52)
+- [`shiftedMean_lineShift_mul`](28-shiftedMean_lineShift_mul.md#frag-3472c09a)
+- [`shiftedMean_symm_lineShift_mul`](29-shiftedMean_symm_lineShift_mul.md#frag-76d3975f)
 - [`shiftedMean_rat_add`](30-shiftedMean_rat_add.md#frag-6ca39a34)
 - [`centreCoeff_eq_mul_of_shiftedMean_eq_smul`](31-centreCoeff_eq_mul_of_shiftedMean_eq_smul.md#frag-73d86096)
-- [`centreCoeff_eq_zero_of_unimodular`](../UnimodularCoefficients.lean/39-centreCoeff_eq_zero_of_unimodular.md#frag-9adb5105) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`shiftedMean`](19-partialMean-and-1-more.md#frag-a2253e1e)
-- [`ShearInvariant.partialMean_radicalCentre_mul`](38-ShearInvariant.partialMean_radicalCentre_mul.md#frag-a7f5ad0a)
-- [`centreCoeff_lineShift_symm_mul_lineShift`](22-centreCoeff_lineShift_symm_mul_lineShift.md#frag-a9cacc95)
-- [`radicalCentre_comp_fromBlocks`](35-radicalCentre_comp_fromBlocks.md#frag-aaccf354)
-- [`exists_centreCoeff_ne_zero`](../UnimodularCoefficients.lean/33-exists_centreCoeff_ne_zero.md#frag-b8bcf520) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 - [`shiftedMean_symm_eq_smul`](32-shiftedMean_symm_eq_smul.md#frag-fbc6709e)
+- [`radicalCentre_comp_fromBlocks`](35-radicalCentre_comp_fromBlocks.md#frag-aaccf354)
+- [`ShearInvariant.partialMean_radicalCentre_mul`](38-ShearInvariant.partialMean_radicalCentre_mul.md#frag-a7f5ad0a)
+- [`AgreesOnClosure.lineShift_mul`](../UnimodularCoefficients.lean/20-AgreesOnClosure.closurePart_self-and-3-more.md#frag-5748ccdd) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`exists_centreCoeff_ne_zero`](../UnimodularCoefficients.lean/33-exists_centreCoeff_ne_zero.md#frag-b8bcf520) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`isIntMatrix_of_shiftedMean_ne_zero`](../UnimodularCoefficients.lean/36-isIntMatrix_of_shiftedMean_ne_zero.md#frag-271e08d5) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`shiftedMean_add_of_isIntMatrix`](../UnimodularCoefficients.lean/37-shiftedMean_add_of_isIntMatrix.md#frag-0d51e570) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`centreCoeff_eq_zero_of_unimodular`](../UnimodularCoefficients.lean/39-centreCoeff_eq_zero_of_unimodular.md#frag-9adb5105) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-551b01e5"></a>
 ## 1 · `lineShift` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f9ac57a396dc noted=f9ac57a396dc -->

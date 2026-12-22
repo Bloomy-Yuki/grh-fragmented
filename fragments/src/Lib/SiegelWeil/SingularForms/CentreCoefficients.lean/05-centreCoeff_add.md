@@ -42,15 +42,15 @@ content_hash: 33ad2d5a1189
 - [`centreCoeff_mul_right_sub_smul`](04-centreCoeff_mul_right_sub_smul.md#frag-53347e1b)
 
 **Used by:**
-- [`exists_linear_centreCoeff`](../../Tower/LineGaussSums.lean/24-exists_linear_centreCoeff.md#frag-81370522) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`partialMean_add`](25-partialMean_add.md#frag-ca41dcb9)
+- [`exists_linear_centreCoeff`](../../Tower/LineGaussSums.lean/24-exists_linear_centreCoeff.md#frag-81370522) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-fac63e0a"></a>
 ## 1 · `centreCoeff_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8156459ff32c noted=8156459ff32c -->

@@ -40,16 +40,16 @@ content_hash: 601fb71d1999
 
 **Used by:**
 - [`colVector_residueCol`, `colVector_eq_zero_of_not_exists`](09-colVector_residueCol-and-1-more.md#frag-2a467d16)
+- [`map_colVector_eq_sum`](11-map_colVector_eq_sum.md#frag-efec195d)
 - [`apply_colVector`](12-apply_colVector.md#frag-6e17919a)
 - [`exists_compactMean_and_swap_eq_sum`](14-exists_compactMean_and_swap_eq_sum.md#frag-b1fdb97a)
-- [`map_colVector_eq_sum`](11-map_colVector_eq_sum.md#frag-efec195d)
 <!-- /frag:links -->
 
 <a id="frag-8063efb5"></a>
 ## 1 · `colVector` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=da87239844a1 noted=da87239844a1 -->

@@ -46,34 +46,34 @@ content_hash: 0509fb891736
 - [`tieRelations`](../AuxiliaryPrimes.lean/14-tieRelations.md#frag-925a6e7f) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 
 **Used by:**
-- [`divisibleSelmer`, `twistedSelmer`](../Line.lean/04-twistedSelmer-and-3-more.md#frag-16142f5a) · `src/New/Congruences/Selmer/Line.lean`
+- [`mem_selmerModule_erase`](../Count.lean/09-mem_selmerModule_erase.md#frag-ab51d312) · `src/New/Congruences/Selmer/Count.lean`
+- [`tiedSelmer_le_of_slope_eq_zero`](../Descent.lean/11-tiedSelmer_le_of_slope_eq_zero.md#frag-9dfb089c) · `src/New/Congruences/Selmer/Descent.lean`
+- [`tiedSelmer_insert_inf_ker_le`](../Descent.lean/12-tiedSelmer_insert_inf_ker_le.md#frag-b33decfd) · `src/New/Congruences/Selmer/Descent.lean`
+- [`length_tiedSelmer_pow_le`](../Descent.lean/16-length_tiedSelmer_pow_le.md#frag-7e0942f0) · `src/New/Congruences/Selmer/Descent.lean`
+- [`twistedSelmer`, `divisibleSelmer`](../Line.lean/04-twistedSelmer-and-3-more.md#frag-84240a23) · `src/New/Congruences/Selmer/Line.lean`
+- [`length_tiedSelmer_erase_le`](../Line.lean/12-length_tiedSelmer_erase_le.md#frag-b1dec19b) · `src/New/Congruences/Selmer/Line.lean`
+- [`exists_boundsSelmer_and_eval_dvd`](../Line.lean/13-exists_boundsSelmer_and_eval_dvd.md#frag-702e2ced) · `src/New/Congruences/Selmer/Line.lean`
+- [`divisibleLength_pointChar_le`](../Line.lean/14-divisibleLength_pointChar_le.md#frag-88941198) · `src/New/Congruences/Selmer/Line.lean`
+- [`exists_boundsSelmer_ellVal_eval_le`](../Line.lean/15-exists_boundsSelmer_ellVal_eval_le.md#frag-d98f79bb) · `src/New/Congruences/Selmer/Line.lean`
 - [`twistedLengthLe_pointChar`](../Line.lean/16-twistedLengthLe_pointChar.md#frag-1841537d) · `src/New/Congruences/Selmer/Line.lean`
 - [`apply_γ_eq_zero`](12-apply_-_eq_zero.md#frag-5ead8209)
-- [`exists_boundsSelmer_and_eval_dvd`](../Line.lean/13-exists_boundsSelmer_and_eval_dvd.md#frag-702e2ced) · `src/New/Congruences/Selmer/Line.lean`
-- [`length_tiedSelmer_pow_le`](../Descent.lean/16-length_tiedSelmer_pow_le.md#frag-7e0942f0) · `src/New/Congruences/Selmer/Descent.lean`
-- [`divisibleLength_pointChar_le`](../Line.lean/14-divisibleLength_pointChar_le.md#frag-88941198) · `src/New/Congruences/Selmer/Line.lean`
-- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-951cbcb4) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`tiedSelmer_le_of_slope_eq_zero`](../Descent.lean/11-tiedSelmer_le_of_slope_eq_zero.md#frag-9dfb089c) · `src/New/Congruences/Selmer/Descent.lean`
-- [`exists_boundsSelmer_ellVal_eval_le`](../Line.lean/15-exists_boundsSelmer_ellVal_eval_le.md#frag-a00ebb9a) · `src/New/Congruences/Selmer/Line.lean`
-- [`mem_selmerModule_erase`](../Count.lean/09-mem_selmerModule_erase.md#frag-ab51d312) · `src/New/Congruences/Selmer/Count.lean`
-- [`length_tiedSelmer_erase_le`](../Line.lean/12-length_tiedSelmer_erase_le.md#frag-b1dec19b) · `src/New/Congruences/Selmer/Line.lean`
-- [`tiedSelmer_insert_inf_ker_le`](../Descent.lean/12-tiedSelmer_insert_inf_ker_le.md#frag-b33decfd) · `src/New/Congruences/Selmer/Descent.lean`
 - [`divisibleSelmerLength_le_divisibleLength`](../TwistingTheorem.lean/05-divisibleSelmerLength_le_divisibleLength.md#frag-eb40d067) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`dualSelmer_frob_add_conj_frob_eq_zero`](../Mirror.lean/17-dualSelmer_frob_add_conj_frob_eq_zero.md#frag-09bf1ad6) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`tiedSelmer_update_le`](../Descent.lean/13-tiedSelmer_update_le.md#frag-2111e0ba) · `src/New/Congruences/Selmer/Descent.lean`
-- [`mirrorForm_self_eq_zero`](../Mirror.lean/18-mirrorForm_self_eq_zero.md#frag-2496caad) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`frobInTameImage`](../Mirror.lean/13-frobInTameImage.md#frag-27ae1871) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`length_tiedSelmer_le_of_isUnit`](../Descent.lean/15-length_tiedSelmer_le_of_isUnit.md#frag-2ae0d6a1) · `src/New/Congruences/Selmer/Descent.lean`
-- [`length_add_length_tiedSelmer_le`](../Count.lean/15-length_add_length_tiedSelmer_le.md#frag-429a348b) · `src/New/Congruences/Selmer/Count.lean`
-- [`length_dualSelmer_le`](../Mirror.lean/25-length_dualSelmer_le.md#frag-450180ad) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`mirrorForm_add_swap_eq_zero`](../Mirror.lean/19-mirrorForm_add_swap_eq_zero.md#frag-4cf599e4) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`exists_length_tiedSelmer_le`](../Count.lean/20-exists_length_tiedSelmer_le.md#frag-4f005df6) · `src/New/Congruences/Selmer/Count.lean`
-- [`exists_length_tiedSelmer_insert_le`](../Descent.lean/14-exists_length_tiedSelmer_insert_le.md#frag-591376b0) · `src/New/Congruences/Selmer/Descent.lean`
-- [`exists_isTiedPrimes_card_le_and_length_le`](../Descent.lean/21-exists_isTiedPrimes_card_le_and_length_le.md#frag-5dba5c48) · `src/New/Congruences/Selmer/Descent.lean`
-- [`finite_tiedSelmer`](../Descent.lean/09-finite_tiedSelmer.md#frag-6f686a4f) · `src/New/Congruences/Selmer/Descent.lean`
-- [`mirrorForm_eq_zero`](../Mirror.lean/22-mirrorForm_eq_zero.md#frag-849402de) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-951cbcb4) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 - [`apply_first_tameGenerator_eq_zero_of_mem_tiedSelmer`](../Count.lean/08-apply_first_tameGenerator_eq_zero_of_mem_tiedSelmer.md#frag-c4bb1959) · `src/New/Congruences/Selmer/Count.lean`
+- [`length_add_length_tiedSelmer_le`](../Count.lean/15-length_add_length_tiedSelmer_le.md#frag-db6dcb67) · `src/New/Congruences/Selmer/Count.lean`
+- [`exists_length_tiedSelmer_le`](../Count.lean/20-exists_length_tiedSelmer_le.md#frag-cee917c1) · `src/New/Congruences/Selmer/Count.lean`
+- [`finite_tiedSelmer`](../Descent.lean/09-finite_tiedSelmer.md#frag-6f686a4f) · `src/New/Congruences/Selmer/Descent.lean`
+- [`tiedSelmer_update_le`](../Descent.lean/13-tiedSelmer_update_le.md#frag-2111e0ba) · `src/New/Congruences/Selmer/Descent.lean`
+- [`exists_length_tiedSelmer_insert_le`](../Descent.lean/14-exists_length_tiedSelmer_insert_le.md#frag-9abf57c3) · `src/New/Congruences/Selmer/Descent.lean`
+- [`length_tiedSelmer_le_of_isUnit`](../Descent.lean/15-length_tiedSelmer_le_of_isUnit.md#frag-4ebcc89b) · `src/New/Congruences/Selmer/Descent.lean`
+- [`exists_isTiedPrimes_card_le_and_length_le`](../Descent.lean/21-exists_isTiedPrimes_card_le_and_length_le.md#frag-5dba5c48) · `src/New/Congruences/Selmer/Descent.lean`
+- [`frobInTameImage`](../Mirror.lean/13-frobInTameImage.md#frag-27ae1871) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`dualSelmer_frob_add_conj_frob_eq_zero`](../Mirror.lean/17-dualSelmer_frob_add_conj_frob_eq_zero.md#frag-09bf1ad6) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mirrorForm_self_eq_zero`](../Mirror.lean/18-mirrorForm_self_eq_zero.md#frag-2496caad) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mirrorForm_add_swap_eq_zero`](../Mirror.lean/19-mirrorForm_add_swap_eq_zero.md#frag-4cf599e4) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mirrorForm_eq_zero`](../Mirror.lean/22-mirrorForm_eq_zero.md#frag-849402de) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`exists_linearMap_apply_eq_dualSelmer_conj`](../Mirror.lean/23-exists_linearMap_apply_eq_dualSelmer_conj.md#frag-e88f2f95) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`length_dualSelmer_le`](../Mirror.lean/25-length_dualSelmer_le.md#frag-450180ad) · `src/New/Congruences/Selmer/Mirror.lean`
 <!-- /frag:links -->
 
 <a id="frag-4f3d22bd"></a>

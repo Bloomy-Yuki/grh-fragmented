@@ -45,7 +45,7 @@ content_hash: bb0dfb941a5e
 ## 1 · `IsL2Contraction.of_comp_equiv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1c50a4599ba3 noted=1c50a4599ba3 -->

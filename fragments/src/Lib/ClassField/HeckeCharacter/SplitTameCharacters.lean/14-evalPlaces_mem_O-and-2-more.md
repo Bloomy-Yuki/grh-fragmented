@@ -49,13 +49,13 @@ content_hash: 499293cdf22a
 - [`residue_eq_iff_valuation_sub_lt_one`](../../../Adelic/Adeles/Basic.lean/41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-df301f81) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`character_apply_of_integral`](18-character_apply_of_integral.md#frag-f4582b40)
+- [`pairWeil_stdRowDatum_eq_self`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/03-pairWeil_stdRowDatum_eq_self.md#frag-f1504ca8) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`namedVector_det_fromCols_eq_boxProd`](../../../../New/Determinant/Exchange/LargeTriple.lean/17-namedVector_det_fromCols_eq_boxProd.md#frag-19ad6228) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`exists_localDatum_adjointDatum_eq_smul`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/08-exists_localDatum_adjointDatum_eq_smul.md#frag-d012575e) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exists_areMatched_modDatum_eq`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/26-exists_areMatched_modDatum_eq.md#frag-8ebf2085) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exists_embedGL_scalar_eq_scalarFin`](../../../../New/UpperBound/Objects/Columns.lean/13-exists_embedGL_scalar_eq_scalarFin.md#frag-9f8d68e8) · `src/New/UpperBound/Objects/Columns.lean`
-- [`exists_localDatum_adjointDatum_eq_smul`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/08-exists_localDatum_adjointDatum_eq_smul.md#frag-d012575e) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exists_sub_residueOverN_mem_iff`](../../../../New/UpperBound/Objects/Columns.lean/21-exists_sub_residueOverN_mem_iff.md#frag-eb85693f) · `src/New/UpperBound/Objects/Columns.lean`
-- [`pairWeil_stdRowDatum_eq_self`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/03-pairWeil_stdRowDatum_eq_self.md#frag-f1504ca8) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`character_apply_of_integral`](18-character_apply_of_integral.md#frag-f4582b40)
 - [`isIntegralUnit_iff_v_eq_one`](15-isIntegralUnit_iff_v_eq_one.md#frag-3189e9c2)
 - [`reduction_eq_iff`](../../../../New/UpperBound/Objects/LiftLawsModuloN.lean/06-reduction_eq_iff.md#frag-848efe2d) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 <!-- /frag:links -->

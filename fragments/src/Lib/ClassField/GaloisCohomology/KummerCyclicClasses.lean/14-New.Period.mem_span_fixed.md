@@ -35,13 +35,14 @@ content_hash: c881440767da
 <!-- frag:links -->
 **Source:** [`src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean` L289–349](../../../../../../src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean#L289-L349) · **File overview:** [KummerCyclicClasses.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`New.sum_mul_out`](../../../Adelic/Hecke/ClassSums.lean/39-New.sum_mul_out.md#frag-fdfbb690) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
-- [`New.Period.tate_eq_zero_of_cyclotomicGp_twist`](../../../PadicHodge/TateSen.lean/06-New.Period.tate_eq_zero_of_cyclotomicGp_twist.md#frag-63eec7ff) · `src/Lib/PadicHodge/TateSen.lean`
 - [`hilbert90_unitsRep`](17-hilbert90_unitsRep.md#frag-67537aff)
-- [`New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia_fixes`](../../../PadicHodge/Crystalline/Regularity.lean/28-New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia.md#frag-b5d33ca9) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`IsPotentiallyCrystalline.exists_hodge_basis`](../../../PadicHodge/BlochKato.lean/06-IsPotentiallyCrystalline.exists_hodge_basis.md#frag-f4ed18ce) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia_fixes`](../../../PadicHodge/Crystalline/Regularity.lean/28-New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia.md#frag-b5d33ca9) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`New.Period.tate_eq_zero_of_cyclotomicGp_twist`](../../../PadicHodge/TateSen.lean/06-New.Period.tate_eq_zero_of_cyclotomicGp_twist.md#frag-63eec7ff) · `src/Lib/PadicHodge/TateSen.lean`
 <!-- /frag:links -->
 
 <a id="frag-3e078f5b"></a>
@@ -134,7 +135,7 @@ TODO(agent): one line saying what this block is.
 
 end GaloisDescentSpan
 ```
-<sub>`frag:20ff67b0` · L305–349</sub>
+<sub>`frag:20ff67b0` · L305–349 · uses [`New.sum_mul_out`](../../../Adelic/Hecke/ClassSums.lean/39-New.sum_mul_out.md#frag-fdfbb690)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

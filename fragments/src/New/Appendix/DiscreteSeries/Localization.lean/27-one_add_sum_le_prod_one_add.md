@@ -46,7 +46,7 @@ content_hash: 9f748a4acc4a
 ## 1 · `one_add_sum_le_prod_one_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=948c81d18a78 noted=948c81d18a78 -->

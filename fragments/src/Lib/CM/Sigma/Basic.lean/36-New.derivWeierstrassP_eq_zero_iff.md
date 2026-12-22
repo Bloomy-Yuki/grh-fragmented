@@ -40,19 +40,19 @@ content_hash: 4548923c5276
 - [`New.sigma_two_mul`](35-New.sigma_two_mul.md#frag-fcb0edc1)
 
 **Used by:**
-- [`translatedY_zero`](41-translatedY_zero.md#frag-6cb23f44)
-- [`g₃_eq`](../ThetaSections.lean/12-g3_eq-and-4-more.md#frag-7ef3081d) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`exists_galConjugate_of_g₂_g₃`](../../ConjugateCurve.lean/13-exists_galConjugate_of_g2_g3.md#frag-90dd55cd) · `src/Lib/CM/ConjugateCurve.lean`
 - [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](../../GoodReduction.lean/10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-b57a6a64) · `src/Lib/CM/GoodReduction.lean`
-- [`New.deriv_derivWeierstrassP`](37-New.deriv_derivWeierstrassP.md#frag-d8cb3ee7)
 - [`IsOrderTwo.weierstrassP_cubic_eq_zero`](../../GoodReduction.lean/17-deriv_derivWeierstrassP_eq_sumInvPow-and-3-more.md#frag-f74de7ae) · `src/Lib/CM/GoodReduction.lean`
+- [`New.deriv_derivWeierstrassP`](37-New.deriv_derivWeierstrassP.md#frag-d8cb3ee7)
+- [`translatedY_zero`](41-translatedY_zero.md#frag-6cb23f44)
+- [`g₃_eq`](../ThetaSections.lean/12-g3_eq-and-4-more.md#frag-7ef3081d) · `src/Lib/CM/Sigma/ThetaSections.lean`
 <!-- /frag:links -->
 
 <a id="frag-a7aa7c57"></a>
 ## 1 · `New.derivWeierstrassP_eq_zero_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=562105a88299 noted=562105a88299 -->

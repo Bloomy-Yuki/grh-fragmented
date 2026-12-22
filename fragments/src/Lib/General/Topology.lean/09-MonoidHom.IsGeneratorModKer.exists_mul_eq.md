@@ -45,7 +45,7 @@ content_hash: 578e8f2097c0
 ## 1 · `MonoidHom.IsGeneratorModKer.exists_mul_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=240bcd69e52c noted=240bcd69e52c -->

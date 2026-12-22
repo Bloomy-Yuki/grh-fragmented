@@ -40,28 +40,28 @@ content_hash: 530d8e2282a7
 - [`jet`](../../../GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-96a560b4) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`norm_schurJet_jetSeries_le_of_charges`](../../../../New/Derivatives/Vacuum/Divisibility.lean/07-norm_schurJet_jetSeries_le_of_charges.md#frag-00d3217e) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`LValueData.map_trivialLift`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/32-LValueData.map_trivialLift.md#frag-17a8b108) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`exists_norm_schurJet_le_norm_jet_minorProd`](../../../../New/Derivatives/Divisibility/Count.lean/36-exists_norm_schurJet_le_norm_jet_minorProd.md#frag-26fa1643) · `src/New/Derivatives/Divisibility/Count.lean`
-- [`schurJet_jetSeries_eq_kernelForm`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/24-schurJet_jetSeries_eq_kernelForm.md#frag-2bd07a9a) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`omega_mem_raises_of_schurJet_le`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/09-omega_mem_raises_of_schurJet_le.md#frag-2ef81d85) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`dotProduct_schurJet_mulVec`, `map_schurJet`](../../CompactLift/ThetaKernelDefs.lean/13-dotProduct_schurJet_mulVec-and-2-more.md#frag-405c0713) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
+- [`schurJet_jetSeries_eq_smul`](../../CompactLift/ThetaKernelDefs.lean/17-schurJet_jetSeries_eq_smul.md#frag-cd16c545) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`theta_pairWeil_schurCoeffPoly`](../../CompactLift/ThetaKernelDefs.lean/18-theta_pairWeil_schurCoeffPoly.md#frag-5f5579d6) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`thetaKernel`](../../CompactLift/ThetaKernelDefs.lean/19-thetaKernel.md#frag-7199e005) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
+- [`exists_norm_schurJet_le_norm_jet_minorProd`](../../../../New/Derivatives/Divisibility/Count.lean/36-exists_norm_schurJet_le_norm_jet_minorProd.md#frag-26fa1643) · `src/New/Derivatives/Divisibility/Count.lean`
+- [`norm_schurJet_jetSeries_le_of_charges`](../../../../New/Derivatives/Vacuum/Divisibility.lean/07-norm_schurJet_jetSeries_le_of_charges.md#frag-00d3217e) · `src/New/Derivatives/Vacuum/Divisibility.lean`
 - [`kernelValue`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/08-kernelValue.md#frag-780c6ab5) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`omega_mem_raises_of_jet_minorProd_le`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/10-omega_mem_raises_of_jet_minorProd_le.md#frag-8bbdd2c9) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`schurJet_jetSeries_eq_kernelForm`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/24-schurJet_jetSeries_eq_kernelForm.md#frag-2bd07a9a) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`schurJet_rename_perm`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/28-schurJet_rename_perm.md#frag-a007373e) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`schurJet_jetSeries_eq_smul`](../../CompactLift/ThetaKernelDefs.lean/17-schurJet_jetSeries_eq_smul.md#frag-cd16c545) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
-- [`mem_raises_of_standardData`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/11-mem_raises_of_standardData.md#frag-e2fbccb7) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
-- [`Parameters.sqrt_weylNormSq_schurJet_le_of_isVacuumCombination`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/34-Parameters.sqrt_weylNormSq_schurJet_le_of_isVacuumCombinatio.md#frag-e6f44517) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`LValueData.map_trivialLift`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/32-LValueData.map_trivialLift.md#frag-17a8b108) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`IsMarked.ω_ofSplitPlaces_mem_raises`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/14-IsMarked.-_ofSplitPlaces_mem_raises.md#frag-f0c9b048) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`Parameters.sqrt_weylNormSq_schurJet_le_of_isVacuumCombination`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/34-Parameters.sqrt_weylNormSq_schurJet_le_of_isVacuumCombinatio.md#frag-e6f44517) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`omega_mem_raises_of_schurJet_le`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/09-omega_mem_raises_of_schurJet_le.md#frag-2ef81d85) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`omega_mem_raises_of_jet_minorProd_le`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/10-omega_mem_raises_of_jet_minorProd_le.md#frag-8bbdd2c9) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`mem_raises_of_standardData`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/11-mem_raises_of_standardData.md#frag-e2fbccb7) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 <!-- /frag:links -->
 
 <a id="frag-577c59e1"></a>
 ## 1 · `schurJet` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a40c19513bb9 noted=a40c19513bb9 -->

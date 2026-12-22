@@ -39,15 +39,15 @@ content_hash: 4da0051acdba
 - [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`le_order_subst_coupling_pow`](13-le_order_subst_coupling_pow.md#frag-1216bb50)
 - [`hasSum_couplingSum`](05-hasSum_couplingSum-and-1-more.md#frag-b3dc2d28)
+- [`le_order_subst_coupling_pow`](13-le_order_subst_coupling_pow.md#frag-1216bb50)
 <!-- /frag:links -->
 
 <a id="frag-c99f30d9"></a>
 ## 1 · `le_order_coupling` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=153096dad610 noted=153096dad610 -->

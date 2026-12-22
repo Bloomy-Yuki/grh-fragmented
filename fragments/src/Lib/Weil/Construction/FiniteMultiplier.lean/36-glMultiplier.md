@@ -40,34 +40,34 @@ content_hash: cee9f8fa2f09
 - [`saturatingElem`](32-saturatingElem.md#frag-6c2104cf)
 
 **Used by:**
-- [`norm_glMultiplier_sq`](51-norm_glMultiplier_sq.md#frag-147423ad)
-- [`glMultiplier_map_star`](42-glMultiplier_map_star.md#frag-1bd6d600)
-- [`glMultiplier_star_inv_mul`](47-glMultiplier_star_inv_mul.md#frag-2070e61e)
-- [`glMultiplier_transposeGL`, `IsSaturating.glMultiplier_transpose`](41-glMultiplier_transposeGL-and-1-more.md#frag-365b9343)
-- [`glMultiplier_eq_pow_of_local`](48-glMultiplier_eq_pow_of_local.md#frag-3e5c3150)
-- [`Parameters.norm_finMultiplier_eq_one`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/21-Parameters.norm_finMultiplier_eq_one.md#frag-4c240180) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
-- [`IsSaturating.glMultiplier_eq`, `glMultiplier_mul_diagGL_mul`, `glMultiplier_mul_of_mem`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-4ef64422)
-- [`omega_schrodingerOp_of_mem_supportedOn`](../../MixedModel/NamedData.lean/24-omega_schrodingerOp_of_mem_supportedOn.md#frag-4ff65f26) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`vacuumCoeff_ofSplitPlace_uniformizer_zpow`](../../../SiegelWeil/RallisInner/SharpData.lean/31-vacuumCoeff_ofSplitPlace_uniformizer_zpow.md#frag-517f9bb3) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`exists_finMultiplier_eq_neg_pow`](../FiniteCocycle.lean/12-exists_finMultiplier_eq_neg_pow.md#frag-5ee7ad94) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
-- [`glMultiplier_fromBlocks`](46-glMultiplier_fromBlocks.md#frag-603307c5)
-- [`localInner_boxIndicator_mulVec`](../../MixedModel/NamedData.lean/09-localInner_boxIndicator_mulVec.md#frag-80ef613b) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`glMultiplier_inv`](40-glMultiplier_inv.md#frag-85b26f38)
-- [`latticeMeasure_inter_eq_glMultiplier`](50-latticeMeasure_inter_eq_glMultiplier.md#frag-8b94a3c4)
-- [`glMultiplier_star`](43-glMultiplier_star.md#frag-8f84091a)
-- [`finMultiplier`](52-finMultiplier.md#frag-935ed841)
-- [`exists_hyperbolic_levi_multiplier_nonneg`](../../MixedModel/ThetaInvariance.lean/04-exists_hyperbolic_levi_multiplier_nonneg.md#frag-97c3fdec) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`glMultiplier_mul_of_map_evalAt_eq_one`](44-glMultiplier_mul_of_map_evalAt_eq_one.md#frag-a6816320)
 - [`glMultiplier_singleGL_uniformizer_zpow`](../../../SiegelWeil/RallisInner/SharpData.lean/29-glMultiplier_singleGL_uniformizer_zpow.md#frag-b6239941) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`finMultiplier_eq_of_supportedOn`](56-finMultiplier_eq_of_supportedOn.md#frag-c674c6e7)
+- [`vacuumCoeff_ofSplitPlace_uniformizer_zpow`](../../../SiegelWeil/RallisInner/SharpData.lean/31-vacuumCoeff_ofSplitPlace_uniformizer_zpow.md#frag-517f9bb3) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`finMultiplier_div_nonneg_of_isSplit`](../FiniteCocycle.lean/11-finMultiplier_div_nonneg_of_isSplit.md#frag-e9021c8b) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`exists_finMultiplier_eq_neg_pow`](../FiniteCocycle.lean/12-exists_finMultiplier_eq_neg_pow.md#frag-5ee7ad94) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`IsSaturating.glMultiplier_eq`, `glMultiplier_mul_of_mem`, `glMultiplier_mul_diagGL_mul`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-4ef64422)
+- [`glMultiplier_inv`](40-glMultiplier_inv.md#frag-85b26f38)
+- [`glMultiplier_transposeGL`, `IsSaturating.glMultiplier_transpose`](41-glMultiplier_transposeGL-and-1-more.md#frag-365b9343)
+- [`glMultiplier_map_star`](42-glMultiplier_map_star.md#frag-1bd6d600)
+- [`glMultiplier_star`](43-glMultiplier_star.md#frag-8f84091a)
+- [`glMultiplier_mul_of_map_evalAt_eq_one`](44-glMultiplier_mul_of_map_evalAt_eq_one.md#frag-a6816320)
+- [`glMultiplier_fromBlocks`](46-glMultiplier_fromBlocks.md#frag-603307c5)
+- [`glMultiplier_star_inv_mul`](47-glMultiplier_star_inv_mul.md#frag-2070e61e)
+- [`glMultiplier_eq_pow_of_local`](48-glMultiplier_eq_pow_of_local.md#frag-7a35ac24)
+- [`latticeMeasure_inter_eq_glMultiplier`](50-latticeMeasure_inter_eq_glMultiplier.md#frag-8b94a3c4)
+- [`norm_glMultiplier_sq`](51-norm_glMultiplier_sq.md#frag-4d8bcdef)
+- [`finMultiplier`](52-finMultiplier.md#frag-935ed841)
+- [`finMultiplier_eq_of_supportedOn`](56-finMultiplier_eq_of_supportedOn.md#frag-c674c6e7)
+- [`localInner_boxIndicator_mulVec`](../../MixedModel/NamedData.lean/09-localInner_boxIndicator_mulVec.md#frag-dd112122) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`omega_schrodingerOp_of_mem_supportedOn`](../../MixedModel/NamedData.lean/24-omega_schrodingerOp_of_mem_supportedOn.md#frag-4ff65f26) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`exists_hyperbolic_levi_multiplier_nonneg`](../../MixedModel/ThetaInvariance.lean/04-exists_hyperbolic_levi_multiplier_nonneg.md#frag-97c3fdec) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`Parameters.norm_finMultiplier_eq_one`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/21-Parameters.norm_finMultiplier_eq_one.md#frag-4c240180) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 <!-- /frag:links -->
 
 <a id="frag-56117ab7"></a>
 ## 1 · `glMultiplier` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b9351e5d292f noted=b9351e5d292f -->

@@ -47,7 +47,7 @@ content_hash: 6d9546309209
 ## 1 · `measurableSet_positionBall` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3d3be64a17d2 noted=3d3be64a17d2 -->

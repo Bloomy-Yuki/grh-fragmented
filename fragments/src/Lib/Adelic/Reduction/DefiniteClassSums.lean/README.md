@@ -24,7 +24,7 @@
 | 12 | [`integral_quotMeasure_eq_classSum`](12-integral_quotMeasure_eq_classSum.md) | lemma | 305–380 | — | — | ⬜ | *not described yet* |
 | 13 | [`classIntegral_eq_integral`](13-classIntegral_eq_integral.md) | theorem | 383–413 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FiniteVolume.lean](../FiniteVolume.lean/README.md) · [FirstMinimumShortBases.lean](../FirstMinimumShortBases.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Reduction/FiniteVolume.lean`](../FiniteVolume.lean/README.md) · [`src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`](../FirstMinimumShortBases.lean/README.md)
 
-**Used by files:** [Basic.lean](../../AutomorphicForms/Basic.lean/README.md) · [SmoothAlgebraicForms.lean](../../AutomorphicForms/SmoothAlgebraicForms.lean/README.md) · [Mass.lean](../../../SiegelWeil/Mass.lean/README.md) · [Setup.lean](../../../../New/Spanning/Unfolding/Setup.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/AutomorphicForms/Basic.lean`](../../AutomorphicForms/Basic.lean/README.md) · [`src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`](../../AutomorphicForms/SmoothAlgebraicForms.lean/README.md) · [`src/Lib/SiegelWeil/Mass.lean`](../../../SiegelWeil/Mass.lean/README.md) · [`src/New/Spanning/Unfolding/Setup.lean`](../../../../New/Spanning/Unfolding/Setup.lean/README.md)
 <!-- /frag:index -->

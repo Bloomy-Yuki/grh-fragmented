@@ -45,28 +45,28 @@ content_hash: 9bfcbf93d0b2
 - [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031)
 
 **Used by:**
-- [`New.RealPlace.sectionCoeff_last_castSucc`, `New.RealPlace.sectionCoeff_castSucc_castSucc`](../OpenCellBound.lean/05-euclidean_enorm_sq_eq_sum-and-2-more.md#frag-018d3307) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`norm_diagLast_le`, `differentiableAt_sectionMatrix`](09-differentiableAt_sectionMatrix-and-2-more.md#frag-0a226f53)
-- [`frameCols_gram_frameCols`, `frameCols_gram_dualFrameCols`, `sectionMatrix_mul_frameCols`](23-sectionMatrix_mul_frameCols-and-3-more.md#frag-0e1d2c87)
-- [`norm_sectionMatrix_le_pow`](13-norm_sectionMatrix_le_pow.md#frag-249da0c1)
-- [`sectionCoeff_conjTranspose_top_apply`](../MeanValue.lean/17-sectionCoeff_conjTranspose_top_apply.md#frag-69e44494) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`sectionCoeff_conjTranspose_castSucc_apply`](../MeanValue.lean/16-sectionCoeff_conjTranspose_castSucc_apply.md#frag-751d79ec) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`frameCols_gram_sectionMatrix`](24-frameCols_gram_sectionMatrix.md#frag-7f344d97)
-- [`conjTranspose_framePair_mul_mul`](30-conjTranspose_framePair_mul_mul.md#frag-93923a0f)
 - [`differentiable_diagLast_apply`](07-mem_openCell_iff-and-6-more.md#frag-9d78375f)
+- [`norm_diagLast_le`, `differentiableAt_sectionMatrix`](09-differentiableAt_sectionMatrix-and-2-more.md#frag-0a226f53)
+- [`norm_sectionMatrix_le_pow`](13-norm_sectionMatrix_le_pow.md#frag-249da0c1)
+- [`sectionMatrix_mul_frameCols`, `frameCols_gram_frameCols`, `frameCols_gram_dualFrameCols`](23-sectionMatrix_mul_frameCols-and-3-more.md#frag-5fc9d485)
+- [`frameCols_gram_sectionMatrix`](24-frameCols_gram_sectionMatrix.md#frag-7f344d97)
 - [`sectionMatrix_isometry`](26-sectionMatrix_isometry.md#frag-a49b9034)
+- [`conjTranspose_framePair_mul_mul`](30-conjTranspose_framePair_mul_mul.md#frag-db7f00ad)
+- [`sectionCoeff_conjTranspose_castSucc_apply`](../MeanValue.lean/16-sectionCoeff_conjTranspose_castSucc_apply.md#frag-751d79ec) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`sectionCoeff_conjTranspose_top_apply`](../MeanValue.lean/17-sectionCoeff_conjTranspose_top_apply.md#frag-69e44494) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`dualFrameOfGram_mul_eq_gramSection_mul`](../MeanValue.lean/18-dualFrameOfGram_mul_eq_gramSection_mul.md#frag-bef8ae99) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`New.RealPlace.sectionCoeff_castSucc_castSucc`, `New.RealPlace.sectionCoeff_last_castSucc`](../OpenCellBound.lean/05-euclidean_enorm_sq_eq_sum-and-2-more.md#frag-2bbf2740) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 - [`New.inv_apply_eStar_eq_sum_frameVector`](../OpenCellBound.lean/06-New.inv_apply_eStar_eq_sum_frameVector.md#frag-f9a42cf1) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 - [`differentiableAt_sectionMatrix_uncurry`](08-differentiableAt_sectionMatrix_uncurry.md#frag-0c0152c4)
 - [`norm_sectionCoeff_le`](10-norm_sectionCoeff_le.md#frag-65704fb9)
-- [`IsBoundedInCell.norm_sectionMatrix_le`](22-IsBoundedInCell.norm_sectionMatrix_le.md#frag-24b2e6e0)
-- [`norm_fderiv_sectionMatrix_le`](15-norm_fderiv_sectionMatrix_le.md#frag-3bdee4a6)
-- [`New.RealPlace.exists_hasDerivAt_gramSection_mul_norm_le`](../SobolevBound.lean/07-New.RealPlace.exists_hasDerivAt_gramSection_mul_norm_le.md#frag-4c2730c6) · `src/New/Spanning/Bessel/SobolevBound.lean`
-- [`norm_sectionMatrix_le_and_norm_fderiv_le`](16-norm_sectionMatrix_le_and_norm_fderiv_le.md#frag-4de71411)
-- [`gramSection_eventuallyEq`, `coe_gramSection`](29-coe_gramSection-and-3-more.md#frag-50b41949)
-- [`gramSection`](27-gramSection.md#frag-9584201d)
 - [`IsBoundedInCell.norm_sectionMatrix_le_pow`](14-IsBoundedInCell.norm_sectionMatrix_le_pow.md#frag-99786d2f)
+- [`norm_fderiv_sectionMatrix_le`](15-norm_fderiv_sectionMatrix_le.md#frag-c59f80a4)
+- [`norm_sectionMatrix_le_and_norm_fderiv_le`](16-norm_sectionMatrix_le_and_norm_fderiv_le.md#frag-4de71411)
+- [`IsBoundedInCell.norm_sectionMatrix_le`](22-IsBoundedInCell.norm_sectionMatrix_le.md#frag-24b2e6e0)
+- [`gramSection`](27-gramSection.md#frag-9584201d)
 - [`measurable_gramSection`](28-measurable_gramSection.md#frag-e380e253)
+- [`coe_gramSection`, `gramSection_eventuallyEq`](29-coe_gramSection-and-3-more.md#frag-b16ba7be)
+- [`New.RealPlace.exists_hasDerivAt_gramSection_mul_norm_le`](../SobolevBound.lean/07-New.RealPlace.exists_hasDerivAt_gramSection_mul_norm_le.md#frag-4c2730c6) · `src/New/Spanning/Bessel/SobolevBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-488d1ab5"></a>

@@ -46,7 +46,7 @@ content_hash: 22c13199f072
 ## 1 · `New.Orbital.exists_int_rootProd_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=92fab28ba319 noted=92fab28ba319 -->

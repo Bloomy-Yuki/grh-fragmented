@@ -47,15 +47,15 @@ content_hash: bfb7d87a8bcd
 - [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`isAutomorphic_star_algFormCoeff`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/61-isAutomorphic_star_algFormCoeff.md#frag-4a79ef11) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`integral_mul_eq_classIntegral`](18-integral_mul_eq_classIntegral.md#frag-b233fba0)
+- [`integral_theta_mul_algFormCoeff_add`](../../../Weil/CompactLift/DefiniteThetaLift.lean/06-integral_theta_mul_algFormCoeff_add.md#frag-a3b91b87) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`isThetaLift_thetaKernel`](../../../Weil/CompactLift/DefiniteThetaLift.lean/07-isThetaLift_thetaKernel.md#frag-614e688c) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`isEquivariant_sourceFn`](../../../Weil/Periods/Equivariant.lean/27-isEquivariant_sourceFn.md#frag-6b3453ed) · `src/Lib/Weil/Periods/Equivariant.lean`
-- [`stdClassSum_gramForm_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/06-stdClassSum_gramForm_eq_zero.md#frag-9bb7998f) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`integral_theta_mul_algFormCoeff_add`](../../../Weil/CompactLift/DefiniteThetaLift.lean/06-integral_theta_mul_algFormCoeff_add.md#frag-a3b91b87) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
-- [`integral_mul_eq_classIntegral`](18-integral_mul_eq_classIntegral.md#frag-b233fba0)
+- [`exists_isBranchingPairing`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/08-exists_isBranchingPairing.md#frag-f82fc897) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`integral_lastPathConjDelta_mul`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/22-integral_lastPathConjDelta_mul.md#frag-c2b8d46b) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`DescentPair.normalizedDescent_mul_eq_normalizedDescent_formAction`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/04-DescentPair.normalizedDescent_mul_eq_normalizedDescent_formA.md#frag-ec473cd1) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`exists_isBranchingPairing`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/08-exists_isBranchingPairing.md#frag-f82fc897) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`isAutomorphic_star_algFormCoeff`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/61-isAutomorphic_star_algFormCoeff.md#frag-4a79ef11) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`stdClassSum_gramForm_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/06-stdClassSum_gramForm_eq_zero.md#frag-9bb7998f) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-b4d46207"></a>

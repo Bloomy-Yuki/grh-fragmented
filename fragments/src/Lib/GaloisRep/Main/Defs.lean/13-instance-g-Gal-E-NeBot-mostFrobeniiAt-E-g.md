@@ -47,7 +47,7 @@ content_hash: 4a102902c4b8
 ## 1 · `instance {g : Gal(Ω/E)} : NeBot (mostFrobeniiAt E g)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8614ad0354b8 noted=8614ad0354b8 -->

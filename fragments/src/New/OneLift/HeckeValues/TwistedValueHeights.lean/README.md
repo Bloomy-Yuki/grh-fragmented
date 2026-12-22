@@ -36,7 +36,7 @@
 | 24 | [`exists_heckeValueProd_eq_mul_prod_ratio`](24-exists_heckeValueProd_eq_mul_prod_ratio.md) | lemma | 1062–1100 | — | — | ⬜ | *not described yet* |
 | 25 | [`heightLe_inv_heckeValueProd_div`](25-heightLe_inv_heckeValueProd_div.md) | theorem | 1103–1138 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SelmerHypotheses.lean](../../../Congruences/GaloisRepresentations/SelmerHypotheses.lean/README.md) · [BoundAttained.lean](../../../Derivatives/Sharpness/BoundAttained.lean/README.md) · [ThreeExchanges.lean](../../ComparisonOperator/ThreeExchanges.lean/README.md) · [PeriodsOfFalseLifts.lean](../../FalseLifts/PeriodsOfFalseLifts.lean/README.md) · [AlgebraicPartSize.lean](../AlgebraicPartSize.lean/README.md) · [CentralAction.lean](../CentralAction.lean/README.md)
+**Uses files:** [`src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`](../../../Congruences/GaloisRepresentations/SelmerHypotheses.lean/README.md) · [`src/New/Derivatives/Sharpness/BoundAttained.lean`](../../../Derivatives/Sharpness/BoundAttained.lean/README.md) · [`src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`](../../ComparisonOperator/ThreeExchanges.lean/README.md) · [`src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`](../../FalseLifts/PeriodsOfFalseLifts.lean/README.md) · [`src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`](../AlgebraicPartSize.lean/README.md) · [`src/New/OneLift/HeckeValues/CentralAction.lean`](../CentralAction.lean/README.md)
 
-**Used by files:** [LiftVolumeHeight.lean](../../LiftVolumeHeight.lean/README.md)
+**Used by files:** [`src/New/OneLift/LiftVolumeHeight.lean`](../../LiftVolumeHeight.lean/README.md)
 <!-- /frag:index -->

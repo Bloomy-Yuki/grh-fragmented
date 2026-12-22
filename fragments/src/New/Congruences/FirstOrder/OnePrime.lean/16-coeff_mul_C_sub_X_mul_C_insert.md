@@ -46,7 +46,7 @@ content_hash: 6848e57a30cd
 ## 1 · `coeff_mul_C_sub_X_mul_C_insert` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f38a52bcf8d6 noted=f38a52bcf8d6 -->

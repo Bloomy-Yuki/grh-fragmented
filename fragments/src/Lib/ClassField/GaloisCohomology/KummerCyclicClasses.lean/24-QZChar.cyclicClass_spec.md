@@ -52,13 +52,13 @@ content_hash: 2688d8032688
 - [`cyclicClass_corestrictH0`](../ShapiroCorestriction.lean/13-cyclicClass_corestrictH0.md#frag-df7b2da0) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 
 **Used by:**
-- [`abelianLift_artinMap_principalIdele_eq_one`](../../Global/ArtinReciprocity.lean/15-abelianLift_artinMap_principalIdele_eq_one-and-1-more.md#frag-23e79bf8) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
 - [`cyclicClass_eq_zero_iff_norm`](26-cyclicClass_eq_zero_iff_norm.md#frag-36e71151)
 - [`albert_brauer_hasse_noether`](../../Global/AlbertBrauerHasseNoether.lean/29-albert_brauer_hasse_noether.md#frag-4861916a) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`Cohomology.char_eq_zero_of_cyclicClass_eq_zero`](../../LocalDuality/DualityInequality.lean/02-Cohomology.char_eq_zero_of_cyclicClass_eq_zero.md#frag-517bc0a7) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-7144f842) · `src/Lib/ClassField/Local/InvariantMap.lean`
-- [`mem_zmultiples_of_index_prime`](../../Local/InvariantMap.lean/03-mem_zmultiples_of_index_prime.md#frag-c157bd40) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`artin_reciprocity`](../../Global/ArtinReciprocity.lean/14-artin_reciprocity.md#frag-ea25fec6) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`abelianLift_artinMap_principalIdele_eq_one`](../../Global/ArtinReciprocity.lean/15-abelianLift_artinMap_principalIdele_eq_one-and-1-more.md#frag-23e79bf8) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`mem_zmultiples_of_index_prime`](../../Local/InvariantMap.lean/03-mem_zmultiples_of_index_prime.md#frag-c157bd40) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-7144f842) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`Cohomology.char_eq_zero_of_cyclicClass_eq_zero`](../../LocalDuality/DualityInequality.lean/02-Cohomology.char_eq_zero_of_cyclicClass_eq_zero.md#frag-517bc0a7) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 <!-- /frag:links -->
 
 <a id="frag-c89ec2f3"></a>

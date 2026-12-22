@@ -47,7 +47,7 @@ content_hash: ecee2c683da9
 ## 1 · `fockPairing_rename_rename` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8a79fa4f3a08 noted=8a79fa4f3a08 -->

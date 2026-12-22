@@ -47,7 +47,7 @@ content_hash: 79a49434d540
 ## 1 · `instance : CharP (ResidueField (valRingCp p)) p` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=64705b359905 noted=64705b359905 -->

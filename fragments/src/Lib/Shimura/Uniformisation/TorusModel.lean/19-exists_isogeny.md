@@ -62,7 +62,7 @@ content_hash: c504918233ef
 ## 1 · `exists_isogeny` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3f3642db0ded noted=3f3642db0ded -->

@@ -42,9 +42,9 @@ content_hash: 6c41f89d38d3
 - [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
-- [`secondMoment_remainingTerms_le`](../Sum.lean/23-secondMoment_remainingTerms_le.md#frag-100adf61) · `src/New/Spanning/RemainingTerms/Sum.lean`
 - [`linkSecondMoment_isOpenElement_le`](../../MainTerm/EnergyEstimate.lean/16-linkSecondMoment_isOpenElement_le.md#frag-1784bbda) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
-- [`linkSecondMoment_le_of_le_meetNorm`](../Sum.lean/24-linkSecondMoment_le_of_le_meetNorm.md#frag-257a9e08) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`secondMoment_remainingTerms_le`](../Sum.lean/23-secondMoment_remainingTerms_le.md#frag-a277e49a) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`linkSecondMoment_le_of_le_meetNorm`](../Sum.lean/24-linkSecondMoment_le_of_le_meetNorm.md#frag-89f27e84) · `src/New/Spanning/RemainingTerms/Sum.lean`
 - [`sqrt_secondMoment_compl_besselS_le`](../../Unfolding/SquareExpansion.lean/33-sqrt_secondMoment_compl_besselS_le.md#frag-c54db36c) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 6c41f89d38d3
 ## 1 · `linkSecondMoment` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6ff369aa37e9 noted=6ff369aa37e9 -->

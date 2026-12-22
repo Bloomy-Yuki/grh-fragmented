@@ -38,41 +38,41 @@ content_hash: 04d4d82a67a4
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`isBesselFunction_besselAverage`](../../../../New/Spanning/Bessel/LargeFunction.lean/27-isBesselFunction_besselAverage.md#frag-06122f0f) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`IsBesselFunction`](../../../DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`enorm_integral_besselS_mul`](../../../DiscreteSeries/Bessel/SchurBound.lean/30-enorm_integral_besselS_mul.md#frag-3fad292a) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
 - [`complexPlace`](../../../DiscreteSeries/Bruhat/ComplexPlace.lean/02-complexPlace.md#frag-0b0e72b3) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
-- [`SieveSystem.pi`](../../../../New/Spanning/MainTerm/SieveSystem.lean/09-SieveSystem.pi.md#frag-0b44b3d2) · `src/New/Spanning/MainTerm/SieveSystem.lean`
-- [`besselChar_inl_inv`](../../../../New/Spanning/Unfolding/BesselFormula.lean/18-besselChar_inl_inv.md#frag-0d493e32) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`stdAddChar_div_deltaE`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/13-stdAddChar_div_deltaE.md#frag-0ed8a0e5) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`sum_ratPoint_le_mul_add_integral_of_fourier_le`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/21-sum_ratPoint_le_mul_add_integral_of_fourier_le.md#frag-0f4e9736) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`prod_wave_simpleRootSum_adelicToInf`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/14-prod_wave_simpleRootSum_adelicToInf.md#frag-1048ff40) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`norm_wave`](06-norm_wave.md#frag-d05ff568)
+- [`besselIntegrand`](../../../../New/Spanning/Bessel/Average.lean/12-besselIntegrand.md#frag-97ab9153) · `src/New/Spanning/Bessel/Average.lean`
+- [`HasLocalBounds`](../../../../New/Spanning/Bessel/Basic.lean/55-HasLocalBounds.md#frag-f8e27bee) · `src/New/Spanning/Bessel/Basic.lean`
+- [`continuous_besselIntegrand`](../../../../New/Spanning/Bessel/LargeFunction.lean/23-continuous_besselIntegrand-and-1-more.md#frag-954e1119) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`besselAverage_mul`](../../../../New/Spanning/Bessel/LargeFunction.lean/26-besselAverage_mul.md#frag-a963c8eb) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`isBesselFunction_besselAverage`](../../../../New/Spanning/Bessel/LargeFunction.lean/27-isBesselFunction_besselAverage.md#frag-06122f0f) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`formalDegree_mul_integral_norm_sq_besselAverage`](../../../../New/Spanning/Bessel/LargeFunction.lean/31-formalDegree_mul_integral_norm_sq_besselAverage.md#frag-43695f81) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`besselBallVolume_le_of_period`](../../../../New/Spanning/Bessel/LargeFunction.lean/32-besselBallVolume_le_of_period.md#frag-168f8a40) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`IsCutBessel.integrable_and_integral_wave_mul_inner_normalizedCellIntegral`](../../../../New/Spanning/Frames/RealBandLimits.lean/08-IsCutBessel.integrable_and_integral_wave_mul_inner_normalize.md#frag-a09d25ab) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`IsCutBessel.norm_floorForm_wave_le`](../../../../New/Spanning/Frames/RealBandLimits.lean/23-IsCutBessel.norm_floorForm_wave_le.md#frag-dc2808b1) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`IsCutBessel.integrable_and_integral_wave_mul_floorForm_succ`](../../../../New/Spanning/Frames/RealBandLimits.lean/25-IsCutBessel.integrable_and_integral_wave_mul_floorForm_succ.md#frag-a334834a) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`exists_hasLocalBounds_of_isCutBessel`](../../../../New/Spanning/Frames/RealBandLimits.lean/26-exists_hasLocalBounds_of_isCutBessel.md#frag-1ef7a9d7) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`pairingNormSq_le`](../../../../New/Spanning/Frames/RealShells.lean/11-pairingNormSq_le.md#frag-209871fb) · `src/New/Spanning/Frames/RealShells.lean`
-- [`besselAverage_mul`](../../../../New/Spanning/Bessel/LargeFunction.lean/26-besselAverage_mul.md#frag-35908930) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`enorm_integral_besselS_mul`](../../../DiscreteSeries/Bessel/SchurBound.lean/30-enorm_integral_besselS_mul.md#frag-3fad292a) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
-- [`formalDegree_mul_integral_norm_sq_besselAverage`](../../../../New/Spanning/Bessel/LargeFunction.lean/31-formalDegree_mul_integral_norm_sq_besselAverage.md#frag-43695f81) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`globalChar`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/05-globalChar.md#frag-8a68dbdf) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`continuous_globalChar`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/06-continuous_globalChar.md#frag-b892bb8b) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`wave_two_pi_I_mul`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/12-coe_stdAddChar_apply-and-1-more.md#frag-b3c6f156) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`stdAddChar_div_deltaE`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/13-stdAddChar_div_deltaE.md#frag-0fae78c6) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`sum_ratPoint_le_mul_add_integral_of_fourier_le`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/21-sum_ratPoint_le_mul_add_integral_of_fourier_le.md#frag-0f4e9736) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`SieveSystem.pi`](../../../../New/Spanning/MainTerm/SieveSystem.lean/09-SieveSystem.pi.md#frag-0b44b3d2) · `src/New/Spanning/MainTerm/SieveSystem.lean`
+- [`besselChar_inl_inv`](../../../../New/Spanning/Unfolding/BesselFormula.lean/18-besselChar_inl_inv.md#frag-0d493e32) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`prod_wave_simpleRootSum_adelicToInf`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/14-prod_wave_simpleRootSum_adelicToInf.md#frag-89d860dc) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`prod_wave_simpleRootSum_ratToInf`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/15-prod_wave_simpleRootSum_ratToInf.md#frag-d5cee8ef) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`besselFn_adelicToInf_mul_eq_prod_wave_smul`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/16-besselFn_adelicToInf_mul_eq_prod_wave_smul.md#frag-51c0ab76) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`prod_wave_eq_star_unipotentChar`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/45-prod_wave_eq_star_unipotentChar.md#frag-864216b7) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`globalChar`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/05-globalChar.md#frag-8a68dbdf) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`continuous_besselIntegrand`](../../../../New/Spanning/Bessel/LargeFunction.lean/23-continuous_besselIntegrand-and-1-more.md#frag-954e1119) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`besselIntegrand`](../../../../New/Spanning/Bessel/Average.lean/12-besselIntegrand.md#frag-97ab9153) · `src/New/Spanning/Bessel/Average.lean`
-- [`IsBesselFunction`](../../../DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
-- [`IsCutBessel.integrable_and_integral_wave_mul_inner_normalizedCellIntegral`](../../../../New/Spanning/Frames/RealBandLimits.lean/08-IsCutBessel.integrable_and_integral_wave_mul_inner_normalize.md#frag-a09d25ab) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`IsCutBessel.integrable_and_integral_wave_mul_floorForm_succ`](../../../../New/Spanning/Frames/RealBandLimits.lean/25-IsCutBessel.integrable_and_integral_wave_mul_floorForm_succ.md#frag-a334834a) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`exists_eq_unipotent_mul_inclX`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-b0640bf7) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`wave_two_pi_I_mul`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/12-coe_stdAddChar_apply-and-1-more.md#frag-b3c6f156) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`continuous_globalChar`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/06-continuous_globalChar.md#frag-b892bb8b) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`norm_wave`](06-norm_wave.md#frag-d05ff568)
-- [`prod_wave_simpleRootSum_ratToInf`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/15-prod_wave_simpleRootSum_ratToInf.md#frag-d5cee8ef) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`IsCutBessel.norm_floorForm_wave_le`](../../../../New/Spanning/Frames/RealBandLimits.lean/23-IsCutBessel.norm_floorForm_wave_le.md#frag-dc2808b1) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`HasLocalBounds`](../../../../New/Spanning/Bessel/Basic.lean/55-HasLocalBounds.md#frag-f8e27bee) · `src/New/Spanning/Bessel/Basic.lean`
 <!-- /frag:links -->
 
 <a id="frag-4e47bdb4"></a>
 ## 1 · `wave` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dd7e9d587318 noted=dd7e9d587318 -->

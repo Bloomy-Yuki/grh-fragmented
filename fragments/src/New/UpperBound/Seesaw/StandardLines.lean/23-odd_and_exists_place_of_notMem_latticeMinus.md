@@ -54,7 +54,7 @@ content_hash: 596c7520e2d6
 ## 1 · `odd_and_exists_place_of_notMem_latticeMinus` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1cf72c6292f2 noted=1cf72c6292f2 -->

@@ -42,37 +42,37 @@ content_hash: 0491b1fbc4d9
 - [`vacuumFn_eq_prod`](../AdelicRepresentation.lean/16-vacuumFn_eq_prod.md#frag-02630258) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
-- [`rho_fromCols_boxProd`, `doubleDatum_apply`](../../../SiegelWeil/RallisInner/Doubling.lean/08-doubleDatum_apply-and-2-more.md#frag-00bb8eac) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`IsPeriodIdentity`](../../../../New/Determinant/Exchange/LargeTriple.lean/28-IsPeriodIdentity.md#frag-0db7f948) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`theta_boxProd`](../CanonicalTheta.lean/10-theta_boxProd.md#frag-182baa9e) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
-- [`pairWeil_boxProd_target`](../../DualPair/FiniteAction.lean/18-pairWeil_boxProd_target.md#frag-1fe58e9c) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`Space.boxProd_projOn`](../../MixedModel/NamedData.lean/18-Space.boxProd_projOn.md#frag-20df17ae) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`modKernel_block_right`](../../DualPair/KernelLaws.lean/14-modKernel_block_right.md#frag-26db230f) · `src/Lib/Weil/DualPair/KernelLaws.lean`
-- [`boxProd_integrated`](08-boxProd_integrated.md#frag-32f293b6)
-- [`dataInner_boxProd`, `boxProd_val`, `boxProd_vacElem`, `boxProd_rho`, `rho_boxProd`](07-boxProd_val-and-4-more.md#frag-364f0c20)
-- [`exists_theta_boxProd_eq_mul`](../../MixedModel/ThetaInvariance.lean/20-exists_theta_boxProd_eq_mul.md#frag-3670de3a) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`boxProd_integrated_schrodingerOp_liftFn`](../../DualPair/KernelLaws.lean/13-boxProd_integrated_schrodingerOp_liftFn.md#frag-3cd68723) · `src/Lib/Weil/DualPair/KernelLaws.lean`
-- [`thetaOnRealData_boxProd_eq_mul`](../../../../New/Determinant/Exchange/LargeTriple.lean/10-thetaOnRealData_boxProd_eq_mul.md#frag-49c72eed) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`integral_thetaOnRealData_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/13-integral_thetaOnRealData_eq_zero.md#frag-4d22b69d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`modKernel_reindex`](../../DualPair/KernelLaws.lean/25-modKernel_reindex.md#frag-7b950482) · `src/Lib/Weil/DualPair/KernelLaws.lean`
-- [`exists_zeroTerm`](../../MixedModel/ZeroTerm.lean/03-exists_zeroTerm.md#frag-870fa522) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`theta_boxProd_target`, `theta_boxProd_source`](../../DualPair/FiniteAction.lean/16-homSigns_sum_source-and-2-more.md#frag-9adb9222) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`integral_conj_pairTheta_mul_algFormCoeff_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/05-integral_conj_pairTheta_mul_algFormCoeff_eq_zero.md#frag-9c3b3df5) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`theta_omega_ratEmbed`](../../MixedModel/ThetaInvariance.lean/22-theta_omega_ratEmbed.md#frag-a01d3355) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`doubleDatum`](../../../SiegelWeil/RallisInner/Doubling.lean/04-doubleDatum.md#frag-c5322794) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`Space.boxProd_schrodingerOp`](../../MixedModel/NamedData.lean/20-Space.boxProd_schrodingerOp.md#frag-cd488822) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`namedVector_det_fromCols_eq_boxProd`](../../../../New/Determinant/Exchange/LargeTriple.lean/17-namedVector_det_fromCols_eq_boxProd.md#frag-d6ebdf70) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`modKernel_sum_left`](../../DualPair/KernelLaws.lean/16-modKernel_sum_left.md#frag-e7018aad) · `src/Lib/Weil/DualPair/KernelLaws.lean`
-- [`pairWeil_boxProd_source`](../../DualPair/FiniteAction.lean/17-pairWeil_boxProd_source.md#frag-f26de8b6) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`exists_theta_boxProd_ne_zero`](../../MixedModel/ThetaInvariance.lean/21-exists_theta_boxProd_ne_zero.md#frag-f6397d23) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`doubleDatum_apply`, `rho_fromCols_boxProd`](../../../SiegelWeil/RallisInner/Doubling.lean/08-doubleDatum_apply-and-2-more.md#frag-85c811aa) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`theta_boxProd`](../CanonicalTheta.lean/10-theta_boxProd.md#frag-ec6f5d2c) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
+- [`boxProd_val`, `rho_boxProd`, `boxProd_rho`, `boxProd_vacElem`, `dataInner_boxProd`](07-boxProd_val-and-4-more.md#frag-610898eb)
+- [`boxProd_integrated`](08-boxProd_integrated.md#frag-6826db5c)
 - [`omega_boxProd`](10-omega_boxProd.md#frag-f9280ed1)
+- [`theta_boxProd_target`, `theta_boxProd_source`](../../DualPair/FiniteAction.lean/16-homSigns_sum_source-and-2-more.md#frag-9adb9222) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`pairWeil_boxProd_source`](../../DualPair/FiniteAction.lean/17-pairWeil_boxProd_source.md#frag-f26de8b6) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`pairWeil_boxProd_target`](../../DualPair/FiniteAction.lean/18-pairWeil_boxProd_target.md#frag-1fe58e9c) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`boxProd_integrated_schrodingerOp_liftFn`](../../DualPair/KernelLaws.lean/13-boxProd_integrated_schrodingerOp_liftFn.md#frag-3cd68723) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`modKernel_block_right`](../../DualPair/KernelLaws.lean/14-modKernel_block_right.md#frag-26db230f) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`modKernel_sum_left`](../../DualPair/KernelLaws.lean/16-modKernel_sum_left.md#frag-e7018aad) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`modKernel_reindex`](../../DualPair/KernelLaws.lean/25-modKernel_reindex.md#frag-7b950482) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`Space.boxProd_projOn`](../../MixedModel/NamedData.lean/18-Space.boxProd_projOn.md#frag-20df17ae) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`Space.boxProd_schrodingerOp`](../../MixedModel/NamedData.lean/20-Space.boxProd_schrodingerOp.md#frag-cd488822) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`exists_theta_boxProd_eq_mul`](../../MixedModel/ThetaInvariance.lean/20-exists_theta_boxProd_eq_mul.md#frag-3670de3a) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`exists_theta_boxProd_ne_zero`](../../MixedModel/ThetaInvariance.lean/21-exists_theta_boxProd_ne_zero.md#frag-f6397d23) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`theta_omega_ratEmbed`](../../MixedModel/ThetaInvariance.lean/22-theta_omega_ratEmbed.md#frag-a01d3355) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`exists_zeroTerm`](../../MixedModel/ZeroTerm.lean/03-exists_zeroTerm.md#frag-870fa522) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`thetaOnRealData_boxProd_eq_mul`](../../../../New/Determinant/Exchange/LargeTriple.lean/10-thetaOnRealData_boxProd_eq_mul.md#frag-95944ad3) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`namedVector_det_fromCols_eq_boxProd`](../../../../New/Determinant/Exchange/LargeTriple.lean/17-namedVector_det_fromCols_eq_boxProd.md#frag-d6ebdf70) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`IsPeriodIdentity`](../../../../New/Determinant/Exchange/LargeTriple.lean/28-IsPeriodIdentity.md#frag-0db7f948) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`integral_thetaOnRealData_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/13-integral_thetaOnRealData_eq_zero.md#frag-872f2d01) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`integral_conj_pairTheta_mul_algFormCoeff_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/05-integral_conj_pairTheta_mul_algFormCoeff_eq_zero.md#frag-9c3b3df5) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-fde710aa"></a>
 ## 1 · `boxProd` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e728f0f4c35 noted=7e728f0f4c35 -->

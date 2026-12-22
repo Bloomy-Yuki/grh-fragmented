@@ -41,15 +41,15 @@ content_hash: b366e0a60e90
 - [`inclMatrix_mul_mul_conjTranspose_apply_eq_zero`](20-inclMatrix_mul_mul_conjTranspose_apply_eq_zero.md#frag-0a809cbe)
 
 **Used by:**
-- [`dsCoeff_mul_eq_of_sub_one_eq_inclMatrix`](25-dsCoeff_mul_eq_of_sub_one_eq_inclMatrix.md#frag-37c18f69)
 - [`mem_blockDiagAlg_of_sub_one_eq_inclMatrix`](22-mem_blockDiagAlg_of_sub_one_eq_inclMatrix.md#frag-4afa6fb0)
+- [`dsCoeff_mul_eq_of_sub_one_eq_inclMatrix`](25-dsCoeff_mul_eq_of_sub_one_eq_inclMatrix.md#frag-37c18f69)
 <!-- /frag:links -->
 
 <a id="frag-5a4c8561"></a>
 ## 1 · `apply_eq_zero_of_sub_one_eq_inclMatrix` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=27d305752781 noted=27d305752781 -->

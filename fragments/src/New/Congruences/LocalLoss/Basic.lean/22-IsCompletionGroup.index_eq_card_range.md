@@ -51,7 +51,7 @@ content_hash: 8541a264b005
 ## 1 · `IsCompletionGroup.index_eq_card_range` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2dcb9a4e0e05 noted=2dcb9a4e0e05 -->

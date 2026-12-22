@@ -39,13 +39,13 @@ content_hash: 72bfb6e4287f
 - [`New.IsSeparatingFamily`](../DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-87297b4b) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 
 **Used by:**
-- [`ReducedClosure.exists_lift`](16-ReducedClosure.exists_lift.md#frag-14b1274f)
+- [commands, `instance (C : ReducedClosure F) : AlgebraicGeometry.IsReduc…`, `ReducedClosure.proj`](12-instance-C-ReducedClosure-F-AlgebraicGeometry.IsRe-and-1-more.md#frag-f4157f53)
 - [`ReducedClosure.point_comp_proj`](13-ReducedClosure.point_comp_proj.md#frag-224a0f31)
-- [`ReducedClosure.hom_ext`](15-ReducedClosure.hom_ext.md#frag-3d79400c)
 - [`instance : Nonempty (ReducedClosure F)`](14-instance-Nonempty-ReducedClosure-F.md#frag-60d982df)
-- [`ThetaClosure`](../../../Shimura/ThetaModuli/UniversalFamily.lean/11-ThetaClosure-and-3-more.md#frag-79c1f197) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`ReducedClosure.hom_ext`](15-ReducedClosure.hom_ext.md#frag-3d79400c)
+- [`ReducedClosure.exists_lift`](16-ReducedClosure.exists_lift.md#frag-14b1274f)
 - [`GraphClosure`](../../../Shimura/IntegralModel/UniversalFamily.lean/25-GraphClosure.md#frag-a566bbc4) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`ReducedClosure.proj`, `instance (C : ReducedClosure F) : AlgebraicGeometry.IsReduc…`, `code`](12-instance-C-ReducedClosure-F-AlgebraicGeometry.IsRe-and-1-more.md#frag-a8c4af8d)
+- [`ThetaClosure`](../../../Shimura/ThetaModuli/UniversalFamily.lean/11-ThetaClosure-and-3-more.md#frag-79c1f197) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 <!-- /frag:links -->
 
 <a id="frag-3cecd6f5"></a>

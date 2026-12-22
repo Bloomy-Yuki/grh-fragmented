@@ -44,15 +44,15 @@ content_hash: 1094bc000aa0
 - [`Filling.mem_besselS_iff_frameImage`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/47-Filling.mem_besselS_iff_frameImage.md#frag-ddda769a) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`meetsAt_of_eq_of_mem_reducedImage`](17-meetsAt_of_eq_of_mem_reducedImage.md#frag-44d426be)
 - [`apply_besselFrame_zero_of_mem_reducedImage`](16-apply_besselFrame_zero_of_mem_reducedImage.md#frag-935d8d50)
+- [`meetsAt_of_eq_of_mem_reducedImage`](17-meetsAt_of_eq_of_mem_reducedImage.md#frag-44d426be)
 <!-- /frag:links -->
 
 <a id="frag-3299422e"></a>
 ## 1 · `apply_besselFrame_zero_of_mem_besselS` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dd8c0041ed45 noted=dd8c0041ed45 -->

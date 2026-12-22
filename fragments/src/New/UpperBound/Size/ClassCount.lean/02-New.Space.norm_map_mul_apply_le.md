@@ -45,7 +45,7 @@ content_hash: 38408e37b7f4
 ## 1 · `New.Space.norm_map_mul_apply_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=553c95407044 noted=553c95407044 -->

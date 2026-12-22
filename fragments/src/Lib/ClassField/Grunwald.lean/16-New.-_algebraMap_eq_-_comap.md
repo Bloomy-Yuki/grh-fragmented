@@ -40,15 +40,15 @@ content_hash: 95f5f0daa025
 - [`CMTypeOver`](../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/03-CMTypeOver.md#frag-3c216c64) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 
 **Used by:**
-- [`New.nonempty_weilData_of_not_dvd_differentIdeal`](22-New.nonempty_weilData_of_not_dvd_differentIdeal.md#frag-345e0abf)
 - [`New.prod_Φ_eq_Φ_norm`](17-New.prod_-_eq_-_norm.md#frag-ba4fbb56)
+- [`New.nonempty_weilData_of_not_dvd_differentIdeal`](22-New.nonempty_weilData_of_not_dvd_differentIdeal.md#frag-345e0abf)
 <!-- /frag:links -->
 
 <a id="frag-858f9155"></a>
 ## 1 · `New.Φ_algebraMap_eq_Φ_comap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=629450501a1a noted=629450501a1a -->

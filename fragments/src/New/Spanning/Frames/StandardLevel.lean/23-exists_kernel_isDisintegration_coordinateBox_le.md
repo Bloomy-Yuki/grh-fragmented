@@ -54,7 +54,7 @@ content_hash: 3806eb4098c2
 ## 1 · `exists_kernel_isDisintegration_coordinateBox_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe71890a5e11 noted=fe71890a5e11 -->

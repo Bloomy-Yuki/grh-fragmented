@@ -46,9 +46,9 @@ content_hash: 3be497424c64
 - [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
+- [`integrable_besselIntegrand`](25-integrable_besselIntegrand.md#frag-88a7d226)
 - [`isBesselFunction_besselAverage`](27-isBesselFunction_besselAverage.md#frag-06122f0f)
 - [`convolve_besselAverage`](28-convolve_besselAverage.md#frag-3555bf22)
-- [`integrable_besselIntegrand`](25-integrable_besselIntegrand.md#frag-88a7d226)
 - [`lintegral_enorm_besselIntegrand_le`](24-lintegral_enorm_besselIntegrand_le.md#frag-956bac54)
 - [`enorm_besselAverage_le`](29-enorm_besselAverage_le.md#frag-f3faa253)
 <!-- /frag:links -->

@@ -50,8 +50,8 @@ content_hash: 336ceda60cbb
 - [`ratToFin_mem_besselU_iff`](../BesselLevelStructure.lean/05-ratToFin_mem_besselU_iff.md#frag-b8d9b9d0) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 
 **Used by:**
-- [`amplitudeSum_besselS_eq_zero`](20-amplitudeSum_besselS_eq_zero.md#frag-2b26f317)
 - [`exists_scalar_mul_besselS`](14-exists_scalar_mul_besselS.md#frag-beac82c0)
+- [`amplitudeSum_besselS_eq_zero`](20-amplitudeSum_besselS_eq_zero.md#frag-2b26f317)
 <!-- /frag:links -->
 
 <a id="frag-44f5fddb"></a>

@@ -39,9 +39,9 @@ content_hash: 15fea9d8c805
 - [`rankAt`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-ed5b8c73) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`aeval_fillingPoly_blockArray`](18-aeval_fillingPoly_blockArray.md#frag-02b56c43)
+- [`aeval_fillingPoly_blockArray`](18-aeval_fillingPoly_blockArray.md#frag-b7752065)
+- [`exists_row_eq_of_aeval_blockArray_ne_zero`](19-exists_row_eq_of_aeval_blockArray_ne_zero.md#frag-c48ebd2a)
 - [`mem_range_leadingWedge_of_aeval_blockArray_ne_zero`](20-mem_range_leadingWedge_of_aeval_blockArray_ne_zero.md#frag-092aa823)
-- [`exists_row_eq_of_aeval_blockArray_ne_zero`](19-exists_row_eq_of_aeval_blockArray_ne_zero.md#frag-16a08494)
 - [`leadingWedgeMatrix_mulVec_weylEval`](24-leadingWedgeMatrix_mulVec_weylEval.md#frag-6249ab4e)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 15fea9d8c805
 ## 1 · `blockArray` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4f4abe827b45 noted=4f4abe827b45 -->

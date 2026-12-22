@@ -46,7 +46,7 @@ content_hash: 4a0431db3a32
 ## 1 · `_root_.New.PEL.IsGoodAt.exists_coprime` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ee7bf372a022 noted=ee7bf372a022 -->

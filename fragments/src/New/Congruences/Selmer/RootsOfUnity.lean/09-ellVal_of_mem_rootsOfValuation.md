@@ -50,7 +50,7 @@ content_hash: 97f1ca90fa11
 ## 1 · `ellVal_of_mem_rootsOfValuation` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d2117669b2f noted=2d2117669b2f -->

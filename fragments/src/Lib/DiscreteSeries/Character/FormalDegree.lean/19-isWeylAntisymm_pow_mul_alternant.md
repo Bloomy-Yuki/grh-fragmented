@@ -52,7 +52,7 @@ content_hash: 6be5049d1bf7
 ## 1 · `isWeylAntisymm_pow_mul_alternant` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9b66f1dd054d noted=9b66f1dd054d -->

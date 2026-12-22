@@ -41,16 +41,16 @@ content_hash: ad5a9f680d1c
 - [`IsCoordsWithUnit.map_unit_smul`](25-IsCoordsWithUnit.map_unit_smul.md#frag-c4705ee7)
 
 **Used by:**
-- [`New.Variety.mem_offPoints_of_isHomogeneousSolution`](../LinearIndependence.lean/13-New.Variety.mem_offPoints_of_isHomogeneousSolution.md#frag-5c801ba1) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`New.Variety.EtaleChart.apply_mem_of_coords_mem`](../LinearIndependence.lean/06-New.Variety.EtaleChart.apply_mem_of_coords_mem.md#frag-7bba6259) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`New.Variety.exists_etale_projection`](../LinearIndependence.lean/08-New.Variety.exists_etale_projection.md#frag-b2539fd0) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.mem_offPoints_of_isHomogeneousSolution`](../LinearIndependence.lean/13-New.Variety.mem_offPoints_of_isHomogeneousSolution.md#frag-5c801ba1) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 <!-- /frag:links -->
 
 <a id="frag-03fd0ea5"></a>
 ## 1 · `IsCoordsWithUnit.comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0959fe37f81b noted=0959fe37f81b -->

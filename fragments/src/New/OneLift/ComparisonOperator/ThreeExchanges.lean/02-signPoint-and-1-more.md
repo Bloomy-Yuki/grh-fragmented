@@ -39,12 +39,12 @@ content_hash: c2a3bce84906
 - [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`exchangePair`](04-exchangePair.md#frag-0a7d3e1b)
-- [`exists_heckeValueProd_eq_mul_prod_ratio`](../../HeckeValues/TwistedValueHeights.lean/24-exists_heckeValueProd_eq_mul_prod_ratio.md#frag-16a787c3) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-8a59476a)
 - [`signPoint_mem_Icc`, `mainPairPoint_mem_Icc`, `exponent_add_mainPairPoint_le_liftWeight`](03-k_add_six_le_t-and-6-more.md#frag-a34ae965)
-- [`isMainPair_lowerPoint_exchangePair_none`](../../HeckeValues/TwistedValueHeights.lean/21-isMainPair_lowerPoint_exchangePair_none.md#frag-76e478f3) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`exchangePair`](04-exchangePair.md#frag-0a7d3e1b)
+- [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-8a59476a)
+- [`exists_heckeValueProd_eq_mul_prod_ratio`](../../HeckeValues/TwistedValueHeights.lean/24-exists_heckeValueProd_eq_mul_prod_ratio.md#frag-16a787c3) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`carrierChar_inv_div_twistedChiMPow_mul_upsilonU1_pow`](12-carrierChar_inv_div_twistedChiMPow_mul_upsilonU1_pow.md#frag-ea564278)
+- [`isMainPair_lowerPoint_exchangePair_none`](../../HeckeValues/TwistedValueHeights.lean/21-isMainPair_lowerPoint_exchangePair_none.md#frag-76e478f3) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-f71f1af4"></a>

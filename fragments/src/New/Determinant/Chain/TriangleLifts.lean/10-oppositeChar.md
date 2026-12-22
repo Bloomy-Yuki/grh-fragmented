@@ -47,7 +47,7 @@ content_hash: 1af5ec55717a
 ## 1 · `oppositeChar` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9febe72fcfe1 noted=9febe72fcfe1 -->

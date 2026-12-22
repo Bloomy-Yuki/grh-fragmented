@@ -53,9 +53,11 @@ content_hash: d60a875baa82
 - [`LValueData.normalizedCentralOp_kernelForm`](../CentralAction.lean/05-LValueData.normalizedCentralOp_kernelForm.md#frag-4b43f4f1) · `src/New/OneLift/HeckeValues/CentralAction.lean`
 - [`LValueData.inner_normalizedCentralOp`](../CentralAction.lean/04-LValueData.inner_normalizedCentralOp.md#frag-0dadcd0c) · `src/New/OneLift/HeckeValues/CentralAction.lean`
 - [`LValueData.normalizedCentralOp_trivialLift`](../CentralAction.lean/06-LValueData.normalizedCentralOp_trivialLift.md#frag-e9f47aad) · `src/New/OneLift/HeckeValues/CentralAction.lean`
+- [`map_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-46f7c071) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`normalizedDescent_eq_inner_kernelForm`](../CharacterLift.lean/21-normalizedDescent_eq_inner_kernelForm.md#frag-997f1010) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`LevelForm.innerAt_eq_stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/27-LevelForm.innerAt_eq_stdClassSum.md#frag-ed91c40c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`_root_.New.Rows.apply_eq_evalForm`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/23-_root_.New.Rows.apply_eq_evalForm.md#frag-6ac8ca4c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`classSum_mul`, `mul_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/40-classSum_comm-and-2-more.md#frag-ade54ebf) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`gramForm_apply`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/03-gramForm_apply.md#frag-398246f7) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 
 **Used by:**
@@ -155,7 +157,7 @@ TODO(agent): one line saying what this block is.
 
 end ClassSum
 ```
-<sub>`frag:6445269f` · L270–294 · uses [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`CriticalPair.HasEmptyRow.hasLiftRank`](../AlgebraicPartSize.lean/12-CriticalPair.HasEmptyRow.hasLiftRank.md#frag-6ea67573), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LValueData.normalizedCentralOp_kernelForm`](../CentralAction.lean/05-LValueData.normalizedCentralOp_kernelForm.md#frag-4b43f4f1), [`LValueData.inner_normalizedCentralOp`](../CentralAction.lean/04-LValueData.inner_normalizedCentralOp.md#frag-0dadcd0c), [`LValueData.normalizedCentralOp_trivialLift`](../CentralAction.lean/06-LValueData.normalizedCentralOp_trivialLift.md#frag-e9f47aad) +7 more</sub>
+<sub>`frag:6445269f` · L270–294 · uses [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`CriticalPair.HasEmptyRow.hasLiftRank`](../AlgebraicPartSize.lean/12-CriticalPair.HasEmptyRow.hasLiftRank.md#frag-6ea67573), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LValueData.normalizedCentralOp_kernelForm`](../CentralAction.lean/05-LValueData.normalizedCentralOp_kernelForm.md#frag-4b43f4f1), [`LValueData.inner_normalizedCentralOp`](../CentralAction.lean/04-LValueData.inner_normalizedCentralOp.md#frag-0dadcd0c), [`LValueData.normalizedCentralOp_trivialLift`](../CentralAction.lean/06-LValueData.normalizedCentralOp_trivialLift.md#frag-e9f47aad) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

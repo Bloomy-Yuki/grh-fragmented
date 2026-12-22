@@ -44,16 +44,16 @@ content_hash: 22c2aa5f7b58
 - [`agreeWithOneOn`](../../../../Lib/General/Groups/BesselGroups.lean/10-agreeWithOneOn.md#frag-595602a9) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`intGL_map_reduceAboveM`](30-intGL_map_reduceAboveM.md#frag-12bd8308)
+- [`toFibers`](../../Frames/FixedLines.lean/20-toFibers.md#frag-bb827fa6) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`toFibers_surjective`](../../Frames/FixedLines.lean/22-toFibers_surjective.md#frag-3d1a50c7) · `src/New/Spanning/Frames/FixedLines.lean`
-- [`exists_isIntegralOff_toPlaces_eq`](../../MainTerm/FillingLevel.lean/10-exists_isIntegralOff_toPlaces_eq.md#frag-47cee502) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`measurableEmbedding_toFibers`](../../Frames/FixedLines.lean/26-measurableEmbedding_toFibers.md#frag-f70ed5f3) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`leadingMinor_frameGram_map`](../../MainTerm/EnergyEstimate.lean/02-leadingMinor_frameGram_map.md#frag-ca8fc8f6) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
 - [`toPlaces`](../../MainTerm/FillingLevel.lean/04-entrySet-and-1-more.md#frag-660b8e06) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`exists_isIntegralOff_toPlaces_eq`](../../MainTerm/FillingLevel.lean/10-exists_isIntegralOff_toPlaces_eq.md#frag-47cee502) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 - [`exists_map_eq_of_mem_latticeStabilizer`](29-exists_map_eq_of_mem_latticeStabilizer.md#frag-6d185361)
+- [`intGL_map_reduceAboveM`](30-intGL_map_reduceAboveM.md#frag-12bd8308)
 - [`exists_eichler_mem_latticeStabilizer`](../Climbing.lean/49-exists_eichler_mem_latticeStabilizer.md#frag-91062a7d) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`exists_reduction_eq_of_invAdjoint`](../ReducedGroups.lean/15-exists_reduction_eq_of_invAdjoint.md#frag-b4c584cc) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
-- [`toFibers`](../../Frames/FixedLines.lean/20-toFibers.md#frag-bb827fa6) · `src/New/Spanning/Frames/FixedLines.lean`
-- [`leadingMinor_frameGram_map`](../../MainTerm/EnergyEstimate.lean/02-leadingMinor_frameGram_map.md#frag-ca8fc8f6) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
-- [`measurableEmbedding_toFibers`](../../Frames/FixedLines.lean/26-measurableEmbedding_toFibers.md#frag-f70ed5f3) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`mem_reducedImage_iff_forall_place`](../ReducedGroups.lean/20-mem_reducedImage_iff_forall_place.md#frag-fc878362) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
 - [`eq_and_mem_classUnipotent_of_besselS`](46-eq_and_mem_classUnipotent_of_besselS.md#frag-8116b4fe)
 - [`mem_besselU_of_reduction_eq_one`](../Moments.lean/27-mem_besselU_of_reduction_eq_one.md#frag-8787b5d4) · `src/New/Spanning/Unfolding/Moments.lean`

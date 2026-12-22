@@ -50,7 +50,7 @@ content_hash: e5d343fce3d1
 ## 1 · `isOpen_comap_conjAtSplit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4756405f2dff noted=4756405f2dff -->

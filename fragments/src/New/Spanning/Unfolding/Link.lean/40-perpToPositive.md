@@ -42,14 +42,14 @@ content_hash: ed1400895f91
 - [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
-- [`perpToPositive_surjective`, `ker_perpToPositive_and_surjective`](43-perpToPositive_surjective-and-1-more.md#frag-1529e5f0)
-- [`ker_perpToPositive`](42-ker_perpToPositive.md#frag-1e63265e)
 - [`linkIsometry_perpToPositive_apply`](../../RemainingTerms/LinkVectors.lean/06-linkIsometry_perpToPositive_apply.md#frag-25383223) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
-- [`exists_mem_isotropicPerp_comp_eq`](../TermStructure.lean/12-exists_mem_isotropicPerp_comp_eq.md#frag-83765881) · `src/New/Spanning/Unfolding/TermStructure.lean`
-- [`exists_lift_mem_linkedX₀_iff_exists_orthogonal`](../../RemainingTerms/LinkVectors.lean/11-exists_lift_mem_linkedX0_iff_exists_orthogonal.md#frag-958059ee) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
-- [`linkVectors_mulVec_perpToPositive_mem`](../../RemainingTerms/LinkVectors.lean/09-linkVectors_mulVec_perpToPositive_mem.md#frag-986b33c2) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
 - [`linkVectors_mulVec_perpToPositive`](../../RemainingTerms/LinkVectors.lean/07-linkVectors_mulVec_perpToPositive.md#frag-cc990392) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
+- [`linkVectors_mulVec_perpToPositive_mem`](../../RemainingTerms/LinkVectors.lean/09-linkVectors_mulVec_perpToPositive_mem.md#frag-986b33c2) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
+- [`exists_lift_mem_linkedX₀_iff_exists_orthogonal`](../../RemainingTerms/LinkVectors.lean/11-exists_lift_mem_linkedX0_iff_exists_orthogonal.md#frag-d0a391e4) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
 - [`perpToPositive_apply`](41-perpToPositive_apply-and-1-more.md#frag-dcf45a7b)
+- [`ker_perpToPositive`](42-ker_perpToPositive.md#frag-5da4e1b1)
+- [`perpToPositive_surjective`, `ker_perpToPositive_and_surjective`](43-perpToPositive_surjective-and-1-more.md#frag-1529e5f0)
+- [`exists_mem_isotropicPerp_comp_eq`](../TermStructure.lean/12-exists_mem_isotropicPerp_comp_eq.md#frag-83765881) · `src/New/Spanning/Unfolding/TermStructure.lean`
 - [`ker_framePerpToX₀`](../TermStructure.lean/16-ker_framePerpToX0.md#frag-f26e0580) · `src/New/Spanning/Unfolding/TermStructure.lean`
 <!-- /frag:links -->
 
@@ -57,7 +57,7 @@ content_hash: ed1400895f91
 ## 1 · `perpToPositive` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=862146b8ad15 noted=862146b8ad15 -->

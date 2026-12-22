@@ -40,8 +40,8 @@ content_hash: cba9331a3bfb
 - [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`exists_clear_first_row`](15-exists_clear_first_row.md#frag-021bff9f)
 - [`map_colVector_eq_sum`](11-map_colVector_eq_sum.md#frag-86c7efa5)
+- [`exists_clear_first_row`](15-exists_clear_first_row.md#frag-021bff9f)
 - [`New.IsExponent.eq_zero_of_eq_zero_on_spherical`](22-New.IsExponent.eq_zero_of_eq_zero_on_spherical.md#frag-924299b0)
 <!-- /frag:links -->
 

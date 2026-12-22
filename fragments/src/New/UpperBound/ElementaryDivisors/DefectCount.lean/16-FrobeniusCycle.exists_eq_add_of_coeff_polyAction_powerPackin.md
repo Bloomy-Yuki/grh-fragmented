@@ -48,8 +48,8 @@ content_hash: dd5c8bca7a06
 - [`sum_residueExponent_mem_Icc`](11-sum_residueExponent_mem_Icc.md#frag-dccdc32f)
 
 **Used by:**
-- [`FrobeniusCycle.weight_defectWeight_le_of_coeff_polyAction_powerPacking`](18-FrobeniusCycle.weight_defectWeight_le_of_coeff_polyAction_po.md#frag-2b93320f)
 - [`FrobeniusCycle.sum_mem_Icc_of_coeff_polyAction_powerPacking`](17-FrobeniusCycle.sum_mem_Icc_of_coeff_polyAction_powerPacking.md#frag-94db10fc)
+- [`FrobeniusCycle.weight_defectWeight_le_of_coeff_polyAction_powerPacking`](18-FrobeniusCycle.weight_defectWeight_le_of_coeff_polyAction_po.md#frag-2b93320f)
 <!-- /frag:links -->
 
 <a id="frag-03370767"></a>

@@ -49,7 +49,7 @@ content_hash: 436d7729bffc
 ## 1 · `ratSum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3e58f6949460 noted=3e58f6949460 -->

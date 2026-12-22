@@ -42,26 +42,26 @@ content_hash: 3bb1cf742f35
 - [`Rows.prod_places_le_iff`](02-Rows.prod_places_le_iff.md#frag-4dbc48fa)
 
 **Used by:**
-- [`card_levelModulus_residueRing`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/57-card_levelModulus_residueRing.md#frag-2085c50c) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`reduction_levelModulus_eq_zero_iff`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/11-reduction_levelModulus_eq_zero_iff.md#frag-243e876d) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
-- [`card_GL_levelModulus`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/58-card_GL_levelModulus.md#frag-444c0276) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`levelModulus_ideal_le`, `places_levelModulus_false`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/04-levelModulus_ideal_le-and-1-more.md#frag-4fb067b5) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
-- [`LevelPlaces.ideal_levelModulus_one_false`, `LevelPlaces.ideal_levelModulus_one`](04-LevelPlaces.ideal_levelModulus_one-and-1-more.md#frag-93fb1dad)
-- [`reduceToChosenModulusSq`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/05-reduceToChosenModulusSq.md#frag-cf5edfd3) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`LevelPlaces.ideal_levelModulus_one`, `LevelPlaces.ideal_levelModulus_one_false`](04-LevelPlaces.ideal_levelModulus_one-and-1-more.md#frag-e7c1278b)
+- [`Rows.places_levelModulus`](05-Rows.places_levelModulus.md#frag-f925f74f)
 - [`Rows.levelResidueAt`](06-Rows.levelResidueAt.md#frag-d2918acb)
-- [`inner_pointForm_kernelForm`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/13-inner_pointForm_kernelForm.md#frag-d80bddda) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`instance (D : Data P) (ϑ : D.MFoldTwist) : IsLocalHom (redu…`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/04-instance-D-Data-P-D.MFoldTwist-IsLocalHom-redu.md#frag-db975478) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`_root_.New.LevelPlaces.chosenModulusSq`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/02-_root_.New.LevelPlaces.chosenModulusSq.md#frag-e5af91b1) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
-- [`ker_reductionGL_eq`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/56-ker_reductionGL_eq.md#frag-ec49aeb9) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`levelModulus_ideal_le`, `places_levelModulus_false`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/04-levelModulus_ideal_le-and-1-more.md#frag-4fb067b5) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`reduceToChosenModulusSq`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/05-reduceToChosenModulusSq.md#frag-cf5edfd3) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`reduction_levelModulus_eq_zero_iff`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/11-reduction_levelModulus_eq_zero_iff.md#frag-243e876d) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`rowFixingLevel`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/14-kernelVector-and-1-more.md#frag-ef045309) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
-- [`Rows.places_levelModulus`](05-Rows.places_levelModulus.md#frag-f925f74f)
+- [`inner_pointForm_kernelForm`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/13-inner_pointForm_kernelForm.md#frag-d80bddda) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`ker_reductionGL_eq`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/56-ker_reductionGL_eq.md#frag-ec49aeb9) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`card_levelModulus_residueRing`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/57-card_levelModulus_residueRing.md#frag-2085c50c) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`card_GL_levelModulus`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/58-card_GL_levelModulus.md#frag-444c0276) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-5af2a258"></a>
 ## 1 · `LevelPlaces.levelModulus` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7b1fe7366bce noted=7b1fe7366bce -->

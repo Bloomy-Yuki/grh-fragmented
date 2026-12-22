@@ -40,30 +40,30 @@ content_hash: 038a38a54710
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`IsDerivedAction`, `GlModule.IsCoeffMap`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
-- [`fderiv_eq_on_blockDiagAlg`](../../Holomorphic/MaximalCompactMinors.lean/07-fderiv_eq_on_blockDiagAlg.md#frag-0fb72955) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
-- [`rightDeriv_apply_eq_of_hasFDerivAt`](../RightDerivatives.lean/18-rightDeriv_apply_eq_of_hasFDerivAt.md#frag-114bfd8f) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
-- [`IsDerivedAction.isCoeffMap`](../../Rigidity/HighestVectorsAndFiltration.lean/24-IsDerivedAction.isCoeffMap.md#frag-1b739959) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`restrictU_rightDerivMatrix_eq_zero`](../RightDerivatives.lean/13-restrictU_rightDerivMatrix_eq_zero.md#frag-22359f6f) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
-- [`isDerivedAction_detTwist`](../../../Weil/Fock/OscillatorPair.lean/18-isDerivedAction_detTwist.md#frag-291ad564) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`hasFDerivAt_unitary_factor_of_mem_openOrbit`](../FlagDensities.lean/12-hasFDerivAt_unitary_factor_of_mem_openOrbit.md#frag-2dd8ec50) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`rightDeriv_smear`](../RightDerivatives.lean/26-rightDeriv_smear.md#frag-2e712676) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
-- [`HCParam.IsKHighest.differentiableAt_coeffMap_expU`](../../Holomorphic/HighestVectorExtension.lean/22-HCParam.IsKHighest.differentiableAt_coeffMap_expU.md#frag-3159d387) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
-- [`rightDeriv_comp_clm`](../RightDerivatives.lean/19-rightDeriv_comp_clm.md#frag-41e65725) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
-- [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`expU_zero`, `continuous_expU`, `hasDerivAt_expU`](../RightDerivatives.lean/03-smoothMatrixFunctions.differentiable_coe-and-4-more.md#frag-4ca02619) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
-- [`exists_analytic_path`](../../Holomorphic/HighestVectorExtension.lean/11-exists_analytic_path.md#frag-6b924328) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
-- [`HCParam.IsKHighest.coeffMap_eq_zero`](../../Rigidity/HighestVectorsAndFiltration.lean/23-HCParam.IsKHighest.coeffMap_eq_zero.md#frag-77d0f88c) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`openOrbit_mem_nhds`](../FlagDensities.lean/11-openOrbit_mem_nhds.md#frag-78570165) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`IsDerivedAction.form_E_eq_sign_mul`](../../Rigidity/HighestVectorsAndFiltration.lean/27-IsDerivedAction.form_E_eq_sign_mul.md#frag-7dd94130) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`New.exists_expU_eq_maxCompactU`](../../Holomorphic/HighestVectorExtension.lean/02-New.exists_expU_eq_maxCompactU.md#frag-85a94368) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
-- [`exists_integration_by_parts`](../../Rigidity/KernelFixes.lean/10-exists_integration_by_parts.md#frag-8bacd641) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`integratedRep_oscRows_eq_zero`](../../Theta/LocalCorrespondence.lean/25-integratedRep_oscRows_eq_zero.md#frag-8fe348ac) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`HCParam.IsKHighest.isHolOfWeight_coeffMap`](../../Holomorphic/HighestVectorExtension.lean/23-HCParam.IsKHighest.isHolOfWeight_coeffMap.md#frag-aaab03d3) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
-- [`New.exists_polar`](../../../General/LinearAlgebra/PolarDecomposition.lean/05-New.exists_polar.md#frag-b6626102) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
-- [`New.exists_eq_expU_mul_expU`](../../Holomorphic/HighestVectorExtension.lean/03-New.exists_eq_expU_mul_expU.md#frag-cb063457) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`hasFDerivAt_unitary_factor_of_mem_openOrbit`](../FlagDensities.lean/12-hasFDerivAt_unitary_factor_of_mem_openOrbit.md#frag-2dd8ec50) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`expU_zero`, `continuous_expU`, `hasDerivAt_expU`](../RightDerivatives.lean/03-smoothMatrixFunctions.differentiable_coe-and-4-more.md#frag-4ca02619) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
+- [`restrictU_rightDerivMatrix_eq_zero`](../RightDerivatives.lean/13-restrictU_rightDerivMatrix_eq_zero.md#frag-22359f6f) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 - [`hasDerivAt_rightDeriv_expU`](../RightDerivatives.lean/17-hasDerivAt_rightDeriv_expU.md#frag-d57f678c) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
+- [`rightDeriv_apply_eq_of_hasFDerivAt`](../RightDerivatives.lean/18-rightDeriv_apply_eq_of_hasFDerivAt.md#frag-114bfd8f) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
+- [`rightDeriv_comp_clm`](../RightDerivatives.lean/19-rightDeriv_comp_clm.md#frag-41e65725) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
+- [`rightDeriv_smear`](../RightDerivatives.lean/26-rightDeriv_smear.md#frag-2e712676) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
+- [`New.exists_expU_eq_maxCompactU`](../../Holomorphic/HighestVectorExtension.lean/02-New.exists_expU_eq_maxCompactU.md#frag-85a94368) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`New.exists_eq_expU_mul_expU`](../../Holomorphic/HighestVectorExtension.lean/03-New.exists_eq_expU_mul_expU.md#frag-cb063457) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`exists_analytic_path`](../../Holomorphic/HighestVectorExtension.lean/11-exists_analytic_path.md#frag-6b924328) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 - [`HCParam.IsKHighest.coef_mul_triangular`](../../Holomorphic/HighestVectorExtension.lean/17-HCParam.IsKHighest.coef_mul_triangular.md#frag-d95470ee) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`HCParam.IsKHighest.differentiableAt_coeffMap_expU`](../../Holomorphic/HighestVectorExtension.lean/22-HCParam.IsKHighest.differentiableAt_coeffMap_expU.md#frag-aeafa599) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`HCParam.IsKHighest.isHolOfWeight_coeffMap`](../../Holomorphic/HighestVectorExtension.lean/23-HCParam.IsKHighest.isHolOfWeight_coeffMap.md#frag-aaab03d3) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`fderiv_eq_on_blockDiagAlg`](../../Holomorphic/MaximalCompactMinors.lean/07-fderiv_eq_on_blockDiagAlg.md#frag-0fb72955) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
+- [`HCParam.IsKHighest.coeffMap_eq_zero`](../../Rigidity/HighestVectorsAndFiltration.lean/23-HCParam.IsKHighest.coeffMap_eq_zero.md#frag-77d0f88c) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`IsDerivedAction.isCoeffMap`](../../Rigidity/HighestVectorsAndFiltration.lean/24-IsDerivedAction.isCoeffMap.md#frag-1b739959) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`IsDerivedAction.form_E_eq_sign_mul`](../../Rigidity/HighestVectorsAndFiltration.lean/27-IsDerivedAction.form_E_eq_sign_mul.md#frag-7dd94130) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`exists_integration_by_parts`](../../Rigidity/KernelFixes.lean/10-exists_integration_by_parts.md#frag-8bacd641) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`IsDerivedAction`, `GlModule.IsCoeffMap`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`integratedRep_oscRows_eq_zero`](../../Theta/LocalCorrespondence.lean/25-integratedRep_oscRows_eq_zero.md#frag-8fe348ac) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`New.exists_polar`](../../../General/LinearAlgebra/PolarDecomposition.lean/05-New.exists_polar.md#frag-e583c842) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
+- [`isDerivedAction_detTwist`](../../../Weil/Fock/OscillatorPair.lean/18-isDerivedAction_detTwist.md#frag-291ad564) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 - [`exists_contDiff_witt`](../../../../New/Determinant/Exchange/RealVectors.lean/04-exists_contDiff_witt.md#frag-e1efe137) · `src/New/Determinant/Exchange/RealVectors.lean`
 <!-- /frag:links -->
 
@@ -71,7 +71,7 @@ content_hash: 038a38a54710
 ## 1 · `expU` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=88241d27d749 noted=88241d27d749 -->

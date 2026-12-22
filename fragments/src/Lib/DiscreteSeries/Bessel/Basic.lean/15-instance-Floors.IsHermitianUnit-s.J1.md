@@ -48,7 +48,7 @@ content_hash: 65dcedd11b65
 ## 1 · `instance : Floors.IsHermitianUnit 𝔰.J₁` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=142e2108741e noted=142e2108741e -->

@@ -53,7 +53,7 @@ content_hash: 377d2b526d48
 ## 1 · `mem_levelOf_bot` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4891bee465ae noted=4891bee465ae -->

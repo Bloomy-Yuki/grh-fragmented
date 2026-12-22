@@ -55,7 +55,7 @@ content_hash: 7c6098dcdd46
 ## 1 · `lowersFlag_besselPairHom` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4bdb6467c05e noted=4bdb6467c05e -->

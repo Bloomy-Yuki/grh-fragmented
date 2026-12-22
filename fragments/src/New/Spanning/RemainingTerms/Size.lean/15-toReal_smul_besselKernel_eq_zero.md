@@ -54,7 +54,7 @@ content_hash: 40bff40a7dde
 ## 1 · `toReal_smul_besselKernel_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=98430570051d noted=98430570051d -->

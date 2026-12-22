@@ -47,7 +47,7 @@ content_hash: 5bb76f5b2a4f
 ## 1 · `fact_piM_pow_ne_zero` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7743bd34663d noted=7743bd34663d -->

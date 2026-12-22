@@ -49,7 +49,7 @@ content_hash: b5819c2cb45f
 ## 1 · `conjTranspose_coord` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e3cbb0ac3565 noted=e3cbb0ac3565 -->

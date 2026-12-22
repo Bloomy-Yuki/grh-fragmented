@@ -42,20 +42,20 @@ content_hash: 130712b5e670
 
 **Used by:**
 - [`IsThetaFunction.sum_signedShift`](../FourierInversion.lean/08-IsThetaFunction.sum_signedShift.md#frag-0d7f2a27) · `src/Lib/Weil/Construction/FourierInversion.lean`
-- [`Space.entireTheta_finHeisenbergOp`](35-Space.entireTheta_finHeisenbergOp.md#frag-5df2862a)
-- [`IsThetaFunction`](22-IsThetaFunction.md#frag-5e89986a)
-- [`signedShift_add`](21-signedShift_add.md#frag-6397d64d)
-- [`Space.exists_smul_entireTheta_vacElem_eq`](../FourierInversion.lean/19-Space.exists_smul_entireTheta_vacElem_eq.md#frag-6918a529) · `src/Lib/Weil/Construction/FourierInversion.lean`
 - [`IsThetaFunction.sum_ratShift_sum_signedShift`](../FourierInversion.lean/18-IsThetaFunction.sum_ratShift_sum_signedShift.md#frag-92e5e2db) · `src/Lib/Weil/Construction/FourierInversion.lean`
-- [`normalizedShift_realImage`](25-normalizedShift_realImage.md#frag-9564ca92)
+- [`Space.exists_smul_entireTheta_vacElem_eq`](../FourierInversion.lean/19-Space.exists_smul_entireTheta_vacElem_eq.md#frag-fb8303f9) · `src/Lib/Weil/Construction/FourierInversion.lean`
 - [`signedShift_apply`](19-signedShift_apply.md#frag-977f05d3)
+- [`signedShift_add`](21-signedShift_add.md#frag-6397d64d)
+- [`IsThetaFunction`](22-IsThetaFunction.md#frag-5e89986a)
+- [`normalizedShift_realImage`](25-normalizedShift_realImage.md#frag-9564ca92)
+- [`Space.entireTheta_finHeisenbergOp`](35-Space.entireTheta_finHeisenbergOp.md#frag-5df2862a)
 <!-- /frag:links -->
 
 <a id="frag-076a498f"></a>
 ## 1 · `signedShift` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a3b5c092ebcd noted=a3b5c092ebcd -->

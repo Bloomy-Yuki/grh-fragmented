@@ -51,9 +51,9 @@ content_hash: f967a7e1470f
 - [`New.Shape.besselIndexEquiv`](../../../UpperBound/Objects/Rows.lean/02-New.Shape.besselIndexEquiv.md#frag-4b562424) · `src/New/UpperBound/Objects/Rows.lean`
 
 **Used by:**
-- [`finiteEquiv`](10-finiteEquiv.md#frag-16ea3d9f)
-- [`adelicEquiv`, `ratEquiv`](05-ratEquiv-and-1-more.md#frag-2330e45a)
+- [`ratEquiv`, `adelicEquiv`](05-ratEquiv-and-1-more.md#frag-632e195a)
 - [`gram_map_evalInf_point`](07-gram_map_evalInf_point.md#frag-ae18b4c3)
+- [`finiteEquiv`](10-finiteEquiv.md#frag-16ea3d9f)
 <!-- /frag:links -->
 
 <a id="frag-d9dee232"></a>

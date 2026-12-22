@@ -48,7 +48,7 @@ content_hash: 6ad979d29cee
 ## 1 · `transpose_toSquareBlockProp_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1f7b1c1f3bb5 noted=1f7b1c1f3bb5 -->

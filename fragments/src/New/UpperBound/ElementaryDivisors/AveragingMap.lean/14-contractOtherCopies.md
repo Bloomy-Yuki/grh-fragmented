@@ -43,21 +43,21 @@ content_hash: "149974359262"
 - [`conjFrobGenericMatrix`](../FrobeniusFactors.lean/20-conjFrobGenericMatrix.md#frag-64db96b0) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
 
 **Used by:**
-- [`partialAverage_univ_mulVec_mem_defectConditions`](23-partialAverage_univ_mulVec_mem_defectConditions.md#frag-1ac677b0)
-- [`map_contractOtherCopies`](15-map_contractOtherCopies.md#frag-2c5d58d5)
-- [`contractOtherCopies_one_mem_restrictTotalDegree`](18-contractOtherCopies_one_mem_restrictTotalDegree.md#frag-76d30336)
+- [`map_contractOtherCopies`](15-map_contractOtherCopies.md#frag-68672214)
 - [`map_contractOtherCopies_one`](16-map_contractOtherCopies_one.md#frag-7d0c902e)
+- [`conjSubst_contractOtherCopies_one`](17-conjSubst_contractOtherCopies_one.md#frag-9be340ea)
+- [`contractOtherCopies_one_mem_restrictTotalDegree`](18-contractOtherCopies_one_mem_restrictTotalDegree.md#frag-76d30336)
 - [`abs_weight_div_sub_defect_le`](19-abs_weight_div_sub_defect_le.md#frag-8163851d)
-- [`pow_dvd_pairing_partialAverage_insert_sub`](24-pow_dvd_pairing_partialAverage_insert_sub.md#frag-95d4881e)
-- [`conjSubst_contractOtherCopies_one`](17-conjSubst_contractOtherCopies_one.md#frag-997c6015)
 - [`lt_weight_and_lt_defect_of_not_dvd_coeff_contractOtherCopies`](20-lt_weight_and_lt_defect_of_not_dvd_coeff_contractOtherCopies.md#frag-f6875209)
+- [`partialAverage_univ_mulVec_mem_defectConditions`](23-partialAverage_univ_mulVec_mem_defectConditions.md#frag-1ac677b0)
+- [`pow_dvd_pairing_partialAverage_insert_sub`](24-pow_dvd_pairing_partialAverage_insert_sub.md#frag-95d4881e)
 <!-- /frag:links -->
 
 <a id="frag-bd7b5fa9"></a>
 ## 1 · `contractOtherCopies` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e40698d0d834 noted=e40698d0d834 -->

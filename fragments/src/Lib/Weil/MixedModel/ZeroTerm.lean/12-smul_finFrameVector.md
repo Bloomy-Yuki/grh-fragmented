@@ -50,7 +50,7 @@ content_hash: 389f21b47b7c
 ## 1 · `smul_finFrameVector` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=744046c6a660 noted=744046c6a660 -->

@@ -40,10 +40,10 @@ content_hash: 7baaefbab96d
 - [`mem_proIwahori`](18-mem_proIwahori.md#frag-b147059e)
 
 **Used by:**
-- [`mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/09-mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm.md#frag-25447036) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`exists_inv_mul_mul_map_eq_diagGL_mul`](40-exists_inv_mul_mul_map_eq_diagGL_mul.md#frag-91fd2672)
-- [`IsIwahoriEigen.apply_eq_one_of_principal_unit`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/02-IsIwahoriEigen.apply_eq_one_of_principal_unit.md#frag-de585b5c) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`exists_conj_map_eq_twistedNorm_diagGL`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/05-exists_conj_map_eq_twistedNorm_diagGL.md#frag-eae1d7ca) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/09-mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm.md#frag-25447036) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`IsIwahoriEigen.apply_eq_one_of_principal_unit`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/02-IsIwahoriEigen.apply_eq_one_of_principal_unit.md#frag-de585b5c) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`exists_inv_mul_mul_map_eq_diagGL_mul`](40-exists_inv_mul_mul_map_eq_diagGL_mul.md#frag-91fd2672)
 <!-- /frag:links -->
 
 <a id="frag-8548ea13"></a>

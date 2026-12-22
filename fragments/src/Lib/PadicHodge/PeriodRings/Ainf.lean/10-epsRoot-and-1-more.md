@@ -41,34 +41,34 @@ content_hash: 2d9ecdcb908c
 
 **Used by:**
 - [`epsPow_one`, `untilt_epsTilt`](11-epsPow_one-and-1-more.md#frag-037626bb)
-- [`p_mul_theta_mul_theta_z_dvd_pow`](../../../../New/Congruences/Lifting/ExponentLattices.lean/05-p_mul_theta_mul_theta_z_dvd_pow.md#frag-258d8e7f) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`theta_tau_ne_zero`, `iterate_frobEnd_mu`, `frobEnd_tau`](43-frobEnd_bijective-and-6-more.md#frag-271a7814)
-- [`xi`, `tau`, `mu`](12-tau-and-2-more.md#frag-2a04bcfd)
-- [`not_p_dvd_tau`](50-not_p_dvd_tau-and-4-more.md#frag-90dbe19d)
-- [`associated_p_xi_sub_teichmuller`](47-associated_p_xi_sub_teichmuller.md#frag-a4f73b80)
-- [`tau_dvd_xi_sub_p`](../CrystallineRings.lean/27-tau_dvd_xi_sub_p-and-1-more.md#frag-aa154dca) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`tau`, `xi`, `mu`](12-tau-and-2-more.md#frag-4f1b2492)
+- [`theta_tau_ne_zero`, `frobEnd_tau`, `iterate_frobEnd_mu`](43-frobEnd_bijective-and-6-more.md#frag-271a7814)
 - [`toWittResidue_tau`](46-toWittResidue_tau.md#frag-dcfecabf)
+- [`associated_p_xi_sub_teichmuller`](47-associated_p_xi_sub_teichmuller.md#frag-a4f73b80)
+- [`not_p_dvd_tau`](50-not_p_dvd_tau-and-4-more.md#frag-90dbe19d)
+- [`tau_dvd_xi_sub_p`](../CrystallineRings.lean/27-tau_dvd_xi_sub_p-and-1-more.md#frag-aa154dca) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`p_mul_theta_mul_theta_z_dvd_pow`](../../../../New/Congruences/Lifting/ExponentLattices.lean/05-p_mul_theta_mul_theta_z_dvd_pow.md#frag-258d8e7f) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`thickeningOver.teichmullerLift_epsTilt`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/08-thickeningOver.teichmullerLift_epsTilt.md#frag-079da966) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`exists_ainfToBPlus_eq_p_pow_mul_sub_z_mul`](../../RadiusLemma.lean/15-exists_ainfToBPlus_eq_p_pow_mul_sub_z_mul.md#frag-17669fb2) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`p_pow_mul_z_pow_pred_mem_liftIdeal`](../../../../New/Congruences/Lifting/CupProductBound.lean/38-p_pow_mul_z_pow_pred_mem_liftIdeal.md#frag-316ece65) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`xi_mul_tau`](13-xi_mul_tau.md#frag-3d54dbb4)
-- [`mem_liftIdeal_zero_of_mem_liftIdeal_one_letterFrob`](../../../../New/Congruences/Lifting/CupProductBound.lean/36-mem_liftIdeal_zero_of_mem_liftIdeal_one_letterFrob.md#frag-3ff9afb1) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`KummerChart`](../../Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
-- [`associated_teichmuller_pow_sub_one`](../../Kisin/PeriodMatrixBasis.lean/08-associated_teichmuller_pow_sub_one.md#frag-76138206) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`exists_crysPeriodAlgebra`](../../../PadicComparison/Crystalline/ComparisonMap.lean/05-exists_crysPeriodAlgebra.md#frag-78e4a43a) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`exists_kummerChart`](../../Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-8e613668) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`KummerChart`](../../Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`Chart.exists_smul_z_eq_of_transitive`](../../Kisin/KummerChartExistence.lean/15-Chart.exists_smul_z_eq_of_transitive.md#frag-901c1d29) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`exists_kummerChart`](../../Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-8e613668) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`associated_teichmuller_pow_p_pow_sub_one`](../../Kisin/PeriodMatrixBasis.lean/07-associated_teichmuller_pow_p_pow_sub_one.md#frag-9b0f1e18) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`associated_teichmuller_pow_sub_one`](../../Kisin/PeriodMatrixBasis.lean/08-associated_teichmuller_pow_sub_one.md#frag-edb38e36) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`exists_tau_mul_E_eq_mul_epsTilt_pow_sub_one`](../../Kisin/PeriodMatrixBasis.lean/09-exists_tau_mul_E_eq_mul_epsTilt_pow_sub_one.md#frag-a14c8d6e) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt`](../../../../New/Congruences/Lifting/ExponentLattices.lean/10-isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt.md#frag-a3fe2aac) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`mu_sq_dvd_smul_mu_sub`](../DeRhamPeriods.lean/04-mu_sq_dvd_smul_mu_sub.md#frag-a629c802) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
-- [`radius_lemma`](../../RadiusLemma.lean/20-radius_lemma.md#frag-b3947036) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`exists_tameChart`](../../../../New/Congruences/Lifting/TameCharts.lean/16-exists_tameChart.md#frag-bbf44b58) · `src/New/Congruences/Lifting/TameCharts.lean`
+- [`xi_mul_tau`](13-xi_mul_tau.md#frag-3d54dbb4)
 - [`theta_iterate_frobEnd_xi`](44-theta_iterate_frobEnd_xi.md#frag-d264ac9c)
-- [`exists_isDepthStep`](../../../../New/Congruences/Lifting/ExponentLattices.lean/08-exists_isDepthStep.md#frag-d9c8b1ee) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`theta_sub_one_dvd_pow_mul_theta_zTau`](../../../../New/Congruences/Lifting/ExponentLattices.lean/04-theta_sub_one_dvd_pow_mul_theta_zTau.md#frag-e0613f50) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`exists_frobE_dvd_smul_sum_sub_sum`](../../../../New/Congruences/Lifting/ExponentLattices.lean/12-exists_frobE_dvd_smul_sum_sub_sum.md#frag-f5417e84) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`mu_sq_dvd_smul_mu_sub`](../DeRhamPeriods.lean/04-mu_sq_dvd_smul_mu_sub.md#frag-a629c802) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
+- [`exists_ainfToBPlus_eq_p_pow_mul_sub_z_mul`](../../RadiusLemma.lean/15-exists_ainfToBPlus_eq_p_pow_mul_sub_z_mul.md#frag-17669fb2) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`exists_ev_eq_frobEnd_pow`](../../RadiusLemma.lean/16-exists_ev_eq_frobEnd_pow.md#frag-f693fe40) · `src/Lib/PadicHodge/RadiusLemma.lean`
+- [`radius_lemma`](../../RadiusLemma.lean/20-radius_lemma.md#frag-b3947036) · `src/Lib/PadicHodge/RadiusLemma.lean`
+- [`mem_liftIdeal_zero_of_mem_liftIdeal_one_letterFrob`](../../../../New/Congruences/Lifting/CupProductBound.lean/36-mem_liftIdeal_zero_of_mem_liftIdeal_one_letterFrob.md#frag-3ff9afb1) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`p_pow_mul_z_pow_pred_mem_liftIdeal`](../../../../New/Congruences/Lifting/CupProductBound.lean/38-p_pow_mul_z_pow_pred_mem_liftIdeal.md#frag-316ece65) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`theta_sub_one_dvd_pow_mul_theta_zTau`](../../../../New/Congruences/Lifting/ExponentLattices.lean/04-theta_sub_one_dvd_pow_mul_theta_zTau.md#frag-e0613f50) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`exists_isDepthStep`](../../../../New/Congruences/Lifting/ExponentLattices.lean/08-exists_isDepthStep.md#frag-d9c8b1ee) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt`](../../../../New/Congruences/Lifting/ExponentLattices.lean/10-isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt.md#frag-a3fe2aac) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`exists_frobE_dvd_smul_sum_sub_sum`](../../../../New/Congruences/Lifting/ExponentLattices.lean/12-exists_frobE_dvd_smul_sum_sub_sum.md#frag-f5417e84) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`exists_tameChart`](../../../../New/Congruences/Lifting/TameCharts.lean/16-exists_tameChart.md#frag-bbf44b58) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-68718ffa"></a>

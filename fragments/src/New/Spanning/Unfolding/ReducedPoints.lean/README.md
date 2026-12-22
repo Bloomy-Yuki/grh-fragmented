@@ -28,7 +28,7 @@
 | 16 | [`IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset`](16-IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset.md) | theorem | 581–660 | — | — | ⬜ | *not described yet* |
 | 17 | [`IsResidueDomain.isBoxPartitionOfUnity`](17-IsResidueDomain.isBoxPartitionOfUnity.md) | theorem | 663–701 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [BorderedDeterminant.lean](../../RemainingTerms/BorderedDeterminant.lean/README.md)
+**Uses files:** [`src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`](../../RemainingTerms/BorderedDeterminant.lean/README.md)
 
-**Used by files:** [FrameCount.lean](../../RemainingTerms/FrameCount.lean/README.md) · [LinkLattice.lean](../../RemainingTerms/LinkLattice.lean/README.md) · [Packing.lean](../Packing.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/FrameCount.lean`](../../RemainingTerms/FrameCount.lean/README.md) · [`src/New/Spanning/RemainingTerms/LinkLattice.lean`](../../RemainingTerms/LinkLattice.lean/README.md) · [`src/New/Spanning/Unfolding/Packing.lean`](../Packing.lean/README.md)
 <!-- /frag:index -->

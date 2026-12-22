@@ -50,7 +50,7 @@ content_hash: adc10737d8d1
 ## 1 · `area_eq_of_latticeModule_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=13c8c50e34ce noted=13c8c50e34ce -->

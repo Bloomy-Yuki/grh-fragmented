@@ -42,11 +42,11 @@ content_hash: 49e9abca7339
 - [`isOpen_Ô`](48-isCompact_O-and-2-more.md#frag-306540e6)
 
 **Used by:**
-- [`forall_ψf_mul_eq_one_iff`](../StrongApproximation.lean/11-forall_-f_mul_eq_one_iff.md#frag-0043484b) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`mk_algebraMap_surjective`](../AdditiveCharacter.lean/05-mk_algebraMap_surjective-and-1-more.md#frag-0f0ab194) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`exists_hasFundDomain`](../AdditiveCharacter.lean/20-exists_hasFundDomain.md#frag-3b681cc6) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
-- [`exists_ψf_eq_fourierChar`](../StrongApproximation.lean/10-isOfFinOrder_-f-and-4-more.md#frag-4600b86f) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`New.exists_principal_near_of_mem_differentIdeal`](../SemilocalProducts.lean/02-New.exists_principal_near_of_mem_differentIdeal.md#frag-82146b40) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
+- [`exists_ψf_eq_fourierChar`](../StrongApproximation.lean/10-isOfFinOrder_-f-and-4-more.md#frag-4600b86f) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
+- [`forall_ψf_mul_eq_one_iff`](../StrongApproximation.lean/11-forall_-f_mul_eq_one_iff.md#frag-0043484b) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`New.exists_fundamentalDomain_real`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/06-New.exists_fundamentalDomain_real.md#frag-961af397) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: 49e9abca7339
 ## 1 · `exists_sub_mem_Ô` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd4d8093a549 noted=fd4d8093a549 -->

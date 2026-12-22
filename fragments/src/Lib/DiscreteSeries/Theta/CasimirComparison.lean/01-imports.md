@@ -35,16 +35,16 @@ content_hash: 1ceb1ee61abb
 <!-- frag:links -->
 **Source:** [`src/Lib/DiscreteSeries/Theta/CasimirComparison.lean` L2–46](../../../../../../src/Lib/DiscreteSeries/Theta/CasimirComparison.lean#L2-L46) · **File overview:** [CasimirComparison.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`](../../FlenstedJensen/CasimirEigenfunction.lean/README.md)
+- [`src/Lib/DiscreteSeries/Theta/FockDualPair.lean`](../FockDualPair.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-9f5cb873"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3cc4557107d4 noted=3cc4557107d4 -->
@@ -56,10 +56,7 @@ import Lib.DiscreteSeries.Theta.FockDualPair
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-0e6dbf5b"></a>

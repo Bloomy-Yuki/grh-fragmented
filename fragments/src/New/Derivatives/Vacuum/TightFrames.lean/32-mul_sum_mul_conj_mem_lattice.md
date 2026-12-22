@@ -53,7 +53,7 @@ content_hash: 5ac883bf7425
 ## 1 · `mul_sum_mul_conj_mem_lattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3c8d23942f94 noted=3c8d23942f94 -->

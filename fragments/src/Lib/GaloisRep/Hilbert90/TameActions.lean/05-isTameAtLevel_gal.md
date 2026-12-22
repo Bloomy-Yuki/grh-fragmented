@@ -39,8 +39,8 @@ content_hash: 82841a7e1d5f
 - [`IsTameAtLevel`](../../BaseChange/Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-61374f17) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 
 **Used by:**
-- [`hilbert90_finite_idele`](../UnitaryGroups.lean/16-hilbert90_finite_idele.md#frag-02f0ffdf) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
 - [`U.hasse_principle_coboundary`](../../../Adelic/Landherr.lean/17-U.hasse_principle_coboundary.md#frag-630b41d3) · `src/Lib/Adelic/Landherr.lean`
+- [`hilbert90_finite_idele`](../UnitaryGroups.lean/16-hilbert90_finite_idele.md#frag-02f0ffdf) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
 - [`exists_isRootChoice`](../../../LocalGL/Shintani/CosetRootChoice.lean/07-exists_isRootChoice.md#frag-c8b8fad7) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
 <!-- /frag:links -->
 

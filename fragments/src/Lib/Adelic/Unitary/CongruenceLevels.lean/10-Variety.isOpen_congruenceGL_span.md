@@ -43,11 +43,11 @@ content_hash: 3e0915d4bfa4
 - [`isUnit_algebraMap_finAdele`](05-reduceGL_surjective-and-1-more.md#frag-85ceaed2)
 
 **Used by:**
-- [`isOpen_comap_conjAtSplit`](../../../Shimura/HeckeTower/Model.lean/09-isOpen_comap_conjAtSplit.md#frag-04709791) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifiedAt`](../../../GaloisRep/Main/SeedRepresentation.lean/10-New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifi.md#frag-35b050c0) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`isOpen_principalLevel`](11-isOpen_principalLevel-and-1-more.md#frag-72710739)
-- [`instance : ((levelGU n 𝔪).subgroupOf (levelGU n 𝔑)).FiniteI…`](../../../Shimura/HeckeTower/Model.lean/36-instance-levelGU-n-m-.subgroupOf-levelGU-n-N-.FiniteI.md#frag-a76c9150) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifiedAt`](../../../GaloisRep/Main/SeedRepresentation.lean/10-New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifi.md#frag-35b050c0) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`isOpen_comap_conjAtSplit`](../../../Shimura/HeckeTower/Model.lean/09-isOpen_comap_conjAtSplit.md#frag-04709791) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`exists_level_conj_mem`](../../../Shimura/HeckeTower/Model.lean/34-exists_level_conj_mem.md#frag-b671a555) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`instance : ((levelGU n 𝔪).subgroupOf (levelGU n 𝔑)).FiniteI…`](../../../Shimura/HeckeTower/Model.lean/36-instance-levelGU-n-m-.subgroupOf-levelGU-n-N-.FiniteI.md#frag-a76c9150) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`ModuliPoint.exists_finite_analyticFamily_isLevelIso`](../../../Shimura/IntegralModel/BallImmersion.lean/06-ModuliPoint.exists_finite_analyticFamily_isLevelIso.md#frag-c45cb24d) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`finite_definiteClass`](../../../Shimura/TraceFormula/DefiniteTrace.lean/12-mem_GU_of_mem_levelGU-and-1-more.md#frag-d4476847) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
 <!-- /frag:links -->
@@ -56,7 +56,7 @@ content_hash: 3e0915d4bfa4
 ## 1 · `Variety.isOpen_congruenceGL_span` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4c80c01131be noted=4c80c01131be -->

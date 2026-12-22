@@ -47,7 +47,7 @@ content_hash: 46349c109188
 ## 1 · `instance (x : Matrix m p E) : DiscreteTopology (V.ratStabil…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d4c6614d9483 noted=d4c6614d9483 -->

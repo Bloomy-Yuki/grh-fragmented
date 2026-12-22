@@ -49,7 +49,7 @@ content_hash: 61ccd243c922
 ## 1 · `le_of_cover` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=34e9d790d531 noted=34e9d790d531 -->

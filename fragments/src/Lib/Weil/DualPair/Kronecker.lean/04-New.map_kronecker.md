@@ -38,19 +38,19 @@ content_hash: 2dc56256dc85
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`homSource_iAdelic`, `homSource_kAdelic`, `homSource_lAdelic`, `homTarget_kAdelic`, `homTarget_iAdelic`](../MixedModel.lean/08-homSource_kAdelic-and-4-more.md#frag-17df8cfc) · `src/Lib/Weil/DualPair/MixedModel.lean`
-- [`latticeLift_eq_latticeUnitary_add_isotropic`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/14-latticeLift_eq_latticeUnitary_add_isotropic.md#frag-3397797a) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`hom_point_inv_mul_kronecker`](../Defs.lean/36-hom_point_inv_mul_kronecker.md#frag-563181e2) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`frameAt_homTarget`](../../MixedModel/TargetZeroTerm.lean/03-frameAt_homTarget.md#frag-c695a8fa) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
-- [`IsOrthoIntegral.kronecker`](../../MixedModel/AdaptedSplitting.lean/08-IsOrthoIntegral.kronecker.md#frag-c733110d) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`hom_point_inv_mul_kronecker`](../Defs.lean/36-hom_point_inv_mul_kronecker.md#frag-563181e2) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`homSource_kAdelic`, `homSource_lAdelic`, `homSource_iAdelic`, `homTarget_kAdelic`, `homTarget_iAdelic`](../MixedModel.lean/08-homSource_kAdelic-and-4-more.md#frag-6950fa26) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`IsOrthoIntegral.kronecker`](../../MixedModel/AdaptedSplitting.lean/08-IsOrthoIntegral.kronecker.md#frag-c733110d) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`frameAt_homTarget`](../../MixedModel/TargetZeroTerm.lean/03-frameAt_homTarget.md#frag-c695a8fa) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`latticeLift_eq_latticeUnitary_add_isotropic`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/14-latticeLift_eq_latticeUnitary_add_isotropic.md#frag-3397797a) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 <!-- /frag:links -->
 
 <a id="frag-3637ba3f"></a>
 ## 1 · `New.map_kronecker` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8eb68142069b noted=8eb68142069b -->

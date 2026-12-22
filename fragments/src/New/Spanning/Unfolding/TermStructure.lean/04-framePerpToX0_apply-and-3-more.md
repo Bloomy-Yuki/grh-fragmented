@@ -49,12 +49,12 @@ content_hash: d7417491e04a
 - [`range_framePerpToX₀`](13-range_framePerpToX0.md#frag-872fc46d)
 - [`form_framePerpToX₀`](14-form_framePerpToX0.md#frag-8e16c855)
 - [`ker_framePerpToX₀`](16-ker_framePerpToX0.md#frag-f26e0580)
-- [`commonIsotropic_besselU_mul`](49-commonIsotropic_besselU_mul.md#frag-1f6171b0)
-- [`frameImage_mulVec_mem_commonIsotropic`](37-frameImage_mulVec_mem_commonIsotropic.md#frag-76871c85)
 - [`frameImage_one_mulVec_mem_commonIsotropic_iff`](../../RemainingTerms/Denominators.lean/08-frameImage_one_mulVec_mem_commonIsotropic_iff.md#frag-7db22ee4) · `src/New/Spanning/RemainingTerms/Denominators.lean`
-- [`isotropicSpan_eq_iff_finrank`](54-isotropicSpan_eq_iff_finrank.md#frag-597e7db6)
+- [`frameImage_mulVec_mem_commonIsotropic`](37-frameImage_mulVec_mem_commonIsotropic.md#frag-76871c85)
+- [`commonIsotropic_besselU_mul`](49-commonIsotropic_besselU_mul.md#frag-1f6171b0)
 - [`commonIsotropic_le_colSpan_frameImage_one`, `commonIsotropic_le_colSpan_frameImage_coe`](19-commonIsotropic_le_colSpan_frameImage_one-and-3-more.md#frag-7c570b68)
 - [`_root_.New.NormOnePairOccursFrom.flagSpan_one_sup_commonIsotropic`](40-_root_.New.NormOnePairOccursFrom.flagSpan_one_sup_commonIsot.md#frag-c062eec0)
+- [`isotropicSpan_eq_iff_finrank`](54-isotropicSpan_eq_iff_finrank.md#frag-597e7db6)
 - [`HasCellRank.eq_zero_of_mem_commonIsotropic`](../../RemainingTerms/Denominators.lean/06-HasCellRank.eq_zero_of_mem_commonIsotropic.md#frag-437a7d3d) · `src/New/Spanning/RemainingTerms/Denominators.lean`
 - [`_root_.New.NormOnePairOccursFrom.flagSpan_coe_sup_commonIsotropic`](39-_root_.New.NormOnePairOccursFrom.flagSpan_coe_sup_commonIsot.md#frag-97345f56)
 <!-- /frag:links -->

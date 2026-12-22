@@ -39,8 +39,8 @@ content_hash: 0ddfd17dcd0f
 - [`witnessed`](02-witnessed-and-2-more.md#frag-29eb9ac5)
 
 **Used by:**
-- [`map_cocycleClass`](15-map_cocycleClass.md#frag-174053ef)
 - [`fromRel`](10-fromRel-and-1-more.md#frag-9892954f)
+- [`map_cocycleClass`](15-map_cocycleClass.md#frag-174053ef)
 - [`pull_cocycleClass`](16-pull_cocycleClass.md#frag-d4d2a487)
 - [`cech_descent_step`](22-cech_descent_step.md#frag-f48cbfa4)
 <!-- /frag:links -->
@@ -49,7 +49,7 @@ content_hash: 0ddfd17dcd0f
 ## 1 · `noWitness` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=435efa54afe8 noted=435efa54afe8 -->

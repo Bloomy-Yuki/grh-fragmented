@@ -40,9 +40,9 @@ content_hash: 15044a9819d1
 - [`New.betaFactor`](04-New.betaFactor.md#frag-ab3d12c9)
 
 **Used by:**
-- [`New.sub_one_mul_tsum_norm_mul_add_rpow`](21-New.sub_one_mul_tsum_norm_mul_add_rpow.md#frag-417f4ff1)
-- [`New.regularPart_one`](20-New.regularPart_one.md#frag-632bcc23)
 - [`New.continuousWithinAt_regularPart`](19-New.continuousWithinAt_regularPart.md#frag-7cfc71c7)
+- [`New.regularPart_one`](20-New.regularPart_one.md#frag-632bcc23)
+- [`New.sub_one_mul_tsum_norm_mul_add_rpow`](21-New.sub_one_mul_tsum_norm_mul_add_rpow.md#frag-6d40039b)
 - [`New.kronecker_limit`](22-New.kronecker_limit.md#frag-a26d9d9c)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 15044a9819d1
 ## 1 · `New.regularPart` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f61eedcfb013 noted=f61eedcfb013 -->

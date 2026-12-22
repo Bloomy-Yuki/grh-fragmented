@@ -57,7 +57,7 @@ content_hash: 773c10d054aa
 ## 1 · `IsInducedByCoords.map_symbolClass` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=92bfb639f4aa noted=92bfb639f4aa -->

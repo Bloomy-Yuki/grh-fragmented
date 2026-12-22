@@ -65,9 +65,9 @@ content_hash: 401d9c4a6f7a
 - [`HodgeTatePair.existsUnique_hom`](33-HodgeTatePair.existsUnique_hom.md#frag-241f2cb7)
 
 **Used by:**
+- [`New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet`](../../../Cohomology/PointClass/LinearIndependence.lean/17-New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet.md#frag-9f2d6803) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`pairRestrictBijective_relFreeAb_of_isOpenSubfunctor`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/09-pairRestrictBijective_relFreeAb_of_isOpenSubfunctor.md#frag-465d7659) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet`](../../../Cohomology/PointClass/LinearIndependence.lean/17-New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet.md#frag-9f2d6803) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 <!-- /frag:links -->
 
 <a id="frag-c8702418"></a>

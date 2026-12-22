@@ -50,8 +50,8 @@ content_hash: a84428a74406
 - [`IsCoordsWithUnit.ext`](27-IsCoordsWithUnit.ext.md#frag-3910690c)
 
 **Used by:**
-- [`IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSolution`](30-IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSo.md#frag-151fae96)
 - [`IsCoordsWithUnit.exists_universal_chart`](29-IsCoordsWithUnit.exists_universal_chart.md#frag-f2ab8aec)
+- [`IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSolution`](30-IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSo.md#frag-151fae96)
 <!-- /frag:links -->
 
 <a id="frag-755aac36"></a>

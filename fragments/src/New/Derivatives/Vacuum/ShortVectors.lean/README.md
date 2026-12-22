@@ -51,7 +51,7 @@
 | 39 | [`exists_short_isTightFrame_coprime`](39-exists_short_isTightFrame_coprime.md) | theorem | 819–850 | — | — | ⬜ | *not described yet* |
 | 40 | [`exists_isTightFrame`](40-exists_isTightFrame.md) | theorem | 853–883 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ChosenPlaces.lean](../../Field/ChosenPlaces.lean/README.md)
+**Uses files:** [`src/New/Derivatives/Field/ChosenPlaces.lean`](../../Field/ChosenPlaces.lean/README.md)
 
-**Used by files:** [StandardDataProducts.lean](../StandardDataProducts.lean/README.md) · [JetConjugatesAndBounds.lean](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/README.md)
+**Used by files:** [`src/New/Derivatives/Vacuum/StandardDataProducts.lean`](../StandardDataProducts.lean/README.md) · [`src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/README.md)
 <!-- /frag:index -->

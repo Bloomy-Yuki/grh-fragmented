@@ -42,19 +42,19 @@ content_hash: 5b91f33e0b77
 - [`cupProduct`](11-cupProduct.md#frag-4057b29f)
 
 **Used by:**
-- [`card_mul_card_le_of_le_pairingAnnihilator`](../../LocalDuality/DualityInequality.lean/06-card_mul_card_le_of_le_pairingAnnihilator.md#frag-0b30b09f) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 - [`Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_card_dvd`](../../LocalDuality/CrystallineDuality.lean/35-Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_.md#frag-0c984b8b) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`DiscreteModule.local_duality_card_dvd`](../../LocalDuality/DualityInequality.lean/08-DiscreteModule.local_duality_card_dvd.md#frag-31811c5e) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`eq_zero_of_evalCup_eq_zero_of_trivialOn`](../../LocalDuality/DualityInequality.lean/05-eq_zero_of_evalCup_eq_zero_of_trivialOn.md#frag-5cb215ae) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`card_mul_card_le_of_orthogonal`](../../LocalDuality/DualityInequality.lean/07-card_mul_card_le_of_orthogonal.md#frag-749270a9) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 - [`Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal`](../../LocalDuality/CrystallineDuality.lean/36-Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal.md#frag-e6597bd9) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`eq_zero_of_evalCup_eq_zero_of_trivialOn`](../../LocalDuality/DualityInequality.lean/05-eq_zero_of_evalCup_eq_zero_of_trivialOn.md#frag-5cb215ae) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`card_mul_card_le_of_le_pairingAnnihilator`](../../LocalDuality/DualityInequality.lean/06-card_mul_card_le_of_le_pairingAnnihilator.md#frag-0b30b09f) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`card_mul_card_le_of_orthogonal`](../../LocalDuality/DualityInequality.lean/07-card_mul_card_le_of_orthogonal.md#frag-749270a9) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`DiscreteModule.local_duality_card_dvd`](../../LocalDuality/DualityInequality.lean/08-DiscreteModule.local_duality_card_dvd.md#frag-31811c5e) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 <!-- /frag:links -->
 
 <a id="frag-c1c0f689"></a>
 ## 1 · `DiscreteModule.evalCup` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=673c126916ea noted=673c126916ea -->

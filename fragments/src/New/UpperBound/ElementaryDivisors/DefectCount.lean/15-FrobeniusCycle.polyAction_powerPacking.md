@@ -56,7 +56,7 @@ content_hash: 95c8ea4e696d
 ## 1 · `FrobeniusCycle.polyAction_powerPacking` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2b45e7490950 noted=2b45e7490950 -->

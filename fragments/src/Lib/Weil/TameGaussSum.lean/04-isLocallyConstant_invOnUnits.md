@@ -41,16 +41,16 @@ content_hash: 9a4e7801ab8a
 - [`invOnUnits_uniformizer_mul_add`](02-invOnUnits_uniformizer_mul_add.md#frag-4ccaaa14)
 
 **Used by:**
-- [`isLocallyConstant_comp_transpose`](../../../New/Determinant/Exchange/MatchingPartners.lean/25-isLocallyConstant_comp_transpose.md#frag-78513985) · `src/New/Determinant/Exchange/MatchingPartners.lean`
 - [`stdColDatum_mem_schwartzBruhat`](../../SiegelWeil/Tower/LineGaussSums.lean/10-stdColDatum_mem_schwartzBruhat.md#frag-cf0b413a) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`exists_local_gauss_sum`](08-exists_local_gauss_sum.md#frag-ecb27f13)
+- [`isLocallyConstant_comp_transpose`](../../../New/Determinant/Exchange/MatchingPartners.lean/25-isLocallyConstant_comp_transpose.md#frag-78513985) · `src/New/Determinant/Exchange/MatchingPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-d0720325"></a>
 ## 1 · `isLocallyConstant_invOnUnits` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b43e3623f610 noted=b43e3623f610 -->

@@ -46,8 +46,8 @@ content_hash: 4491bec59f29
 **Used by:**
 - [`thetaCoord_mem_thetaSpace`](45-thetaCoord_mem_thetaSpace.md#frag-2cd7f86d)
 - [`thetaCoord_mem_thetaSpace_lagrangian`, `thetaCoord_ne_zero`](46-thetaCoord_mem_thetaSpace_lagrangian-and-1-more.md#frag-9c9e8f7c)
-- [`exists_thetaCoord_sign_smul`](51-exists_thetaCoord_sign_smul.md#frag-b85d695b)
 - [`thetaCoord_eq_of_mem_lagrangian`](47-thetaCoord_eq_of_mem_lagrangian.md#frag-f17ff4e0)
+- [`exists_thetaCoord_sign_smul`](51-exists_thetaCoord_sign_smul.md#frag-b85d695b)
 <!-- /frag:links -->
 
 <a id="frag-f1810b7a"></a>

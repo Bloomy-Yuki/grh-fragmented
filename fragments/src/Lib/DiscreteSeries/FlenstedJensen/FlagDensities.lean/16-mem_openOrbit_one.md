@@ -42,15 +42,15 @@ content_hash: a0841cb0e343
 - [`IsBorelMatrix.inv`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-da13b4fa) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 
 **Used by:**
-- [`integral_unitary_mul_left_of_density`](22-integral_unitary_mul_left_of_density.md#frag-179eebf4)
 - [`lintegral_mul_left_eq_setLIntegral_openOrbit`](17-lintegral_mul_left_eq_setLIntegral_openOrbit.md#frag-78edba9b)
+- [`integral_unitary_mul_left_of_density`](22-integral_unitary_mul_left_of_density.md#frag-179eebf4)
 <!-- /frag:links -->
 
 <a id="frag-4c2aad12"></a>
 ## 1 · `mem_openOrbit_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f05b83fa55fb noted=f05b83fa55fb -->

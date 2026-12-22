@@ -18,7 +18,7 @@
 | 6 | [`classGaussSum_one_zero_eq_one`](06-classGaussSum_one_zero_eq_one.md) | lemma | 185–200 | — | — | ⬜ | *not described yet* |
 | 7 | [`one_add_enorm_measure_intVectors_sub_one_le`](07-one_add_enorm_measure_intVectors_sub_one_le.md) | theorem | 203–250 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ClassGaussSums.lean](../ClassGaussSums.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`](../ClassGaussSums.lean/README.md)
 
-**Used by files:** [StandardQuadrics.lean](../StandardQuadrics.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`](../StandardQuadrics.lean/README.md)
 <!-- /frag:index -->

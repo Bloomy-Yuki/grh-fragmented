@@ -45,32 +45,32 @@ content_hash: 16d3709c91d4
 - [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`IsPointSum.map_eq_smul_pointClass`](46-IsPointSum.map_eq_smul_pointClass.md#frag-0bb748e6)
-- [`exists_diagonal_pointClass`](../FixedPointFormula.lean/21-exists_diagonal_pointClass.md#frag-274033e2) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`IsPointSum.map_eq_sum_pointClass`](48-IsPointSum.map_eq_sum_pointClass.md#frag-2954ed13)
-- [`IsPointSum.map_eq_pointClass`](47-IsPointSum.map_eq_pointClass.md#frag-649b1203)
-- [`EtaleChart.exists_isLocalSymbol`](45-EtaleChart.exists_isLocalSymbol.md#frag-85a97e4a)
-- [`exists_isPointSum_singleton`, `map_pointClass_eq_sum_of_isCoincidenceSet`, `exists_map_lift_constMap_eq_pointClass`](../FixedPointFormula.lean/22-exists_isPointSum_singleton-and-2-more.md#frag-972cb888) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`projSpace.exists_relative_point_class`](../../PointClass/ProjectiveNonvanishing.lean/12-projSpace.exists_relative_point_class.md#frag-cd13892d) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`New.Variety.IsPointSum.cup_pointClass`](../FixedPointFormula.lean/26-New.Variety.IsPointSum.cup_pointClass.md#frag-ed419692) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`exists_diagonal_local_terms`](../FixedPointFormula.lean/19-exists_diagonal_local_terms.md#frag-f625b94b) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`New.Variety.linearIndepOn_hodgeTateMap_pointClass`](../../PointClass/LinearIndependence.lean/20-New.Variety.linearIndepOn_hodgeTateMap_pointClass.md#frag-08da7e1a) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`New.Variety.mem_offPoints_of_isHomogeneousSolution`](../../PointClass/LinearIndependence.lean/13-New.Variety.mem_offPoints_of_isHomogeneousSolution.md#frag-5c801ba1) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`projSpace.exists_hodgeTateMap_pointClass_line`](../../PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-6815950f) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne`](../../PointClass/ProjectiveNonvanishing.lean/25-New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne.md#frag-69f555d7) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`New.Variety.pointClass_eq_of_isHomogeneousSolution`](../../PointClass/LinearIndependence.lean/09-New.Variety.pointClass_eq_of_isHomogeneousSolution.md#frag-893c1fe1) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`New.Variety.ellAdicCohom.woods_hole`](../../WoodsHole.lean/05-New.Variety.ellAdicCohom.woods_hole.md#frag-9c0cde14) · `src/Lib/Cohomology/WoodsHole.lean`
-- [`New.Variety.map_pointClass_app_of_injective`](../../PointClass/LinearIndependence.lean/15-New.Variety.map_pointClass_app_of_injective.md#frag-9e1735a2) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet`](../../PointClass/LinearIndependence.lean/17-New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet.md#frag-9f2d6803) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup`](../../PointClass/ProjectiveNonvanishing.lean/26-New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup.md#frag-b815be7a) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`New.Variety.map_pointClass_eq_sum_of_injective`](../../PointClass/LinearIndependence.lean/14-New.Variety.map_pointClass_eq_sum_of_injective.md#frag-d0274bd0) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`exists_diagonal_pointClass`](../FixedPointFormula.lean/21-exists_diagonal_pointClass.md#frag-30562c84) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`exists_isPointSum_singleton`, `exists_map_lift_constMap_eq_pointClass`, `map_pointClass_eq_sum_of_isCoincidenceSet`](../FixedPointFormula.lean/22-exists_isPointSum_singleton-and-2-more.md#frag-972cb888) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`New.Variety.IsPointSum.cup_pointClass`](../FixedPointFormula.lean/26-New.Variety.IsPointSum.cup_pointClass.md#frag-ed419692) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`EtaleChart.exists_isLocalSymbol`](45-EtaleChart.exists_isLocalSymbol.md#frag-85a97e4a)
+- [`IsPointSum.map_eq_smul_pointClass`](46-IsPointSum.map_eq_smul_pointClass.md#frag-b5069bb5)
+- [`IsPointSum.map_eq_pointClass`](47-IsPointSum.map_eq_pointClass.md#frag-649b1203)
+- [`IsPointSum.map_eq_sum_pointClass`](48-IsPointSum.map_eq_sum_pointClass.md#frag-2954ed13)
+- [`projSpace.exists_relative_point_class`](../../PointClass/ProjectiveNonvanishing.lean/12-projSpace.exists_relative_point_class.md#frag-cd13892d) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`exists_diagonal_map_scaledGraph_eq_sum_pointClass`](../FixedPointFormula.lean/20-exists_diagonal_map_scaledGraph_eq_sum_pointClass.md#frag-d7e46406) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`New.Variety.projSpace.pointClass_eq_pointClass_affinePoint`](../../PointClass/ProjectiveNonvanishing.lean/24-New.Variety.projSpace.pointClass_eq_pointClass_affinePoint.md#frag-ec17f8a9) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`New.Variety.map_pointClass_eq_sum`](../../PointClass/LinearIndependence.lean/10-New.Variety.map_pointClass_eq_sum.md#frag-ed5dba6a) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`New.Variety.map_pointClass_eq_zero_of_injective`](../../PointClass/LinearIndependence.lean/16-New.Variety.map_pointClass_eq_zero_of_injective.md#frag-f1235f91) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`New.Variety.exists_map_separating_class`](../../PointClass/LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`pointClass_eq_of_functions_eq`](../FixedPointFormula.lean/24-pointClass_eq_of_functions_eq.md#frag-f6fd1d04) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`New.Variety.pointClass_eq_of_isHomogeneousSolution`](../../PointClass/LinearIndependence.lean/09-New.Variety.pointClass_eq_of_isHomogeneousSolution.md#frag-893c1fe1) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.map_pointClass_eq_sum`](../../PointClass/LinearIndependence.lean/10-New.Variety.map_pointClass_eq_sum.md#frag-ed5dba6a) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.mem_offPoints_of_isHomogeneousSolution`](../../PointClass/LinearIndependence.lean/13-New.Variety.mem_offPoints_of_isHomogeneousSolution.md#frag-5c801ba1) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.map_pointClass_eq_sum_of_injective`](../../PointClass/LinearIndependence.lean/14-New.Variety.map_pointClass_eq_sum_of_injective.md#frag-d0274bd0) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.map_pointClass_app_of_injective`](../../PointClass/LinearIndependence.lean/15-New.Variety.map_pointClass_app_of_injective.md#frag-9e1735a2) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.map_pointClass_eq_zero_of_injective`](../../PointClass/LinearIndependence.lean/16-New.Variety.map_pointClass_eq_zero_of_injective.md#frag-f1235f91) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet`](../../PointClass/LinearIndependence.lean/17-New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet.md#frag-c387d5cc) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.exists_map_separating_class`](../../PointClass/LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f81e65ec) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.linearIndepOn_hodgeTateMap_pointClass`](../../PointClass/LinearIndependence.lean/20-New.Variety.linearIndepOn_hodgeTateMap_pointClass.md#frag-50fabe4d) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`projSpace.exists_hodgeTateMap_pointClass_line`](../../PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-6815950f) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.projSpace.pointClass_eq_pointClass_affinePoint`](../../PointClass/ProjectiveNonvanishing.lean/24-New.Variety.projSpace.pointClass_eq_pointClass_affinePoint.md#frag-ec17f8a9) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne`](../../PointClass/ProjectiveNonvanishing.lean/25-New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne.md#frag-8a6b0b39) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup`](../../PointClass/ProjectiveNonvanishing.lean/26-New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup.md#frag-b815be7a) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-b7adad86) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.ellAdicCohom.woods_hole`](../../WoodsHole.lean/05-New.Variety.ellAdicCohom.woods_hole.md#frag-9c0cde14) · `src/Lib/Cohomology/WoodsHole.lean`
 <!-- /frag:links -->
 
 <a id="frag-433e076d"></a>

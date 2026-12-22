@@ -45,8 +45,8 @@ content_hash: d9acc7125194
 - [`lAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
-- [`conjTranspose_mulVec_iFin_add_isotropicBasisFin`](21-conjTranspose_mulVec_iFin_add_isotropicBasisFin.md#frag-4d288e85)
 - [`exists_eq_iFin_add_isotropicBasisFin_of_mulVec_eq_zero`](14-exists_eq_iFin_add_isotropicBasisFin_of_mulVec_eq_zero.md#frag-6626586d)
+- [`conjTranspose_mulVec_iFin_add_isotropicBasisFin`](21-conjTranspose_mulVec_iFin_add_isotropicBasisFin.md#frag-4d288e85)
 <!-- /frag:links -->
 
 <a id="frag-dca233b5"></a>

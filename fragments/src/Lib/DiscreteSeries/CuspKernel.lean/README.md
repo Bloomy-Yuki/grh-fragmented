@@ -25,7 +25,7 @@
 | 13 | [`New.DiscreteSeries.exists_isStarProjection_mul_eq_zero_iff`](13-New.DiscreteSeries.exists_isStarProjection_mul_eq_zero_iff.md) | lemma | 327–349 | — | — | ⬜ | *not described yet* |
 | 14 | [`New.DiscreteSeries.exists_conj_mem_dilationGroup`](14-New.DiscreteSeries.exists_conj_mem_dilationGroup.md) | theorem | 352–423 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FirstMinimumShortBases.lean](../../Adelic/Reduction/FirstMinimumShortBases.lean/README.md) · [HermitianMatrices.lean](../../General/LinearAlgebra/HermitianMatrices.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`](../../Adelic/Reduction/FirstMinimumShortBases.lean/README.md) · [`src/Lib/General/LinearAlgebra/HermitianMatrices.lean`](../../General/LinearAlgebra/HermitianMatrices.lean/README.md)
 
-**Used by files:** [UnipotentRadical.lean](../../Adelic/AutomorphicForms/UnipotentRadical.lean/README.md) · [ThetaLiftConvergence.lean](../../Weil/DualPair/ThetaLiftConvergence.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`](../../Adelic/AutomorphicForms/UnipotentRadical.lean/README.md) · [`src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`](../../Weil/DualPair/ThetaLiftConvergence.lean/README.md)
 <!-- /frag:index -->

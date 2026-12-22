@@ -47,7 +47,7 @@ content_hash: 7054daab265b
 ## 1 · `conj_monomial_apply_self_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3b63d2112f43 noted=3b63d2112f43 -->

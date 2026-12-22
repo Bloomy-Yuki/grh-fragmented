@@ -41,15 +41,15 @@ content_hash: 2289b0a9ef2e
 - [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`PlaceData.hasDeepVector_inv_iff`](06-PlaceData.hasDeepVector_inv_iff.md#frag-042f86f0)
 - [`PlaceData.HasDeepVector`](05-PlaceData.HasDeepVector.md#frag-d15bacc6)
+- [`PlaceData.hasDeepVector_inv_iff`](06-PlaceData.hasDeepVector_inv_iff.md#frag-042f86f0)
 <!-- /frag:links -->
 
 <a id="frag-99f800e8"></a>
 ## 1 · `PlaceData.IsActive` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7d00ed696630 noted=7d00ed696630 -->

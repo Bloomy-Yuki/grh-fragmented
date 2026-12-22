@@ -35,16 +35,18 @@ content_hash: 54787d91a44f
 <!-- frag:links -->
 **Source:** [`src/Lib/ClassField/Places/ValuationSubrings.lean` L2–65](../../../../../../src/Lib/ClassField/Places/ValuationSubrings.lean#L2-L65) · **File overview:** [ValuationSubrings.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Adeles/Basic.lean`](../../../Adelic/Adeles/Basic.lean/README.md)
+- [`src/Lib/ClassField/Places/ProfiniteGalois.lean`](../ProfiniteGalois.lean/README.md)
+- [`src/Lib/General/Algebra/AdicCompletion.lean`](../../../General/Algebra/AdicCompletion.lean/README.md)
+- [`src/Lib/General/Topology.lean`](../../../General/Topology.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-dfb93a63"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8005320b5778 noted=8005320b5778 -->
@@ -58,10 +60,7 @@ import Lib.General.Topology
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-e49e216d"></a>

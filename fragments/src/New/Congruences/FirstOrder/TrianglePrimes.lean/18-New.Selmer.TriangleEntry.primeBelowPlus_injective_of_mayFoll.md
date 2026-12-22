@@ -46,15 +46,15 @@ content_hash: 8524a1b5a65b
 - [`primeBelowPlus`](../KummerMaps.lean/02-IsNuSplitPlace-and-1-more.md#frag-07996f96) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 
 **Used by:**
-- [`New.Selmer.exists_isPrimeTriangle`](23-New.Selmer.exists_isPrimeTriangle.md#frag-96ff24c9)
 - [`New.Selmer.TriangleEntry.nsmul_tameGenerator_eq_zero_of_mayFollow`](20-New.Selmer.TriangleEntry.nsmul_tameGenerator_eq_zero_of_mayF.md#frag-fbb6c0cf)
+- [`New.Selmer.exists_isPrimeTriangle`](23-New.Selmer.exists_isPrimeTriangle.md#frag-96ff24c9)
 <!-- /frag:links -->
 
 <a id="frag-38cc72de"></a>
 ## 1 · `New.Selmer.TriangleEntry.primeBelowPlus_injective_of_mayFollow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9c51c9816c35 noted=9c51c9816c35 -->

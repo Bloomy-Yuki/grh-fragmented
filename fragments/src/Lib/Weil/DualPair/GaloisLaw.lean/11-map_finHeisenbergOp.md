@@ -46,15 +46,15 @@ content_hash: 88c2072ab1fc
 - [`semichar`](../../Construction/FiniteMultiplier.lean/08-semichar.md#frag-26368a4f) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
-- [`map_omega_of_unit`](14-map_omega_of_unit.md#frag-56a2fa32)
 - [`exists_map_vacElem_of_unit`](13-exists_map_vacElem_of_unit.md#frag-e28700b1)
+- [`map_omega_of_unit`](14-map_omega_of_unit.md#frag-56a2fa32)
 <!-- /frag:links -->
 
 <a id="frag-2a469c20"></a>
 ## 1 · `map_finHeisenbergOp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=90f14c9af284 noted=90f14c9af284 -->

@@ -52,7 +52,7 @@ content_hash: e37f41240bb3
 ## 1 · `card_mem_signedClasses` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6b715428485d noted=6b715428485d -->

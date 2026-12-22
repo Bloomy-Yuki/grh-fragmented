@@ -53,8 +53,8 @@ content_hash: f42e8578b549
 **Used by:**
 - [`eulerFactor_mul_eq_prod_inv`](../../../CM/ChowlaSelberg.lean/04-eulerFactor_mul_eq_prod_inv.md#frag-358afe27) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`QuadField.star_ne_of_chiK_eq_one`](../../../CM/FormalGroup/PrimeNotation.lean/23-QuadField.star_ne_of_chiK_eq_one.md#frag-5158e09b) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
-- [`Parameters.exists_prime_pair_norm`](../../../../New/Reduction/Data/Existence.lean/12-Parameters.exists_prime_pair_norm.md#frag-ca083e9b) · `src/New/Reduction/Data/Existence.lean`
 - [`exists_mul_conj_eq_pow`](../../../CM/FormalGroup/PrimeNotation.lean/24-exists_mul_conj_eq_pow.md#frag-f2cb7da5) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
+- [`Parameters.exists_prime_pair_norm`](../../../../New/Reduction/Data/Existence.lean/12-Parameters.exists_prime_pair_norm.md#frag-ca083e9b) · `src/New/Reduction/Data/Existence.lean`
 <!-- /frag:links -->
 
 <a id="frag-d4d7d19b"></a>

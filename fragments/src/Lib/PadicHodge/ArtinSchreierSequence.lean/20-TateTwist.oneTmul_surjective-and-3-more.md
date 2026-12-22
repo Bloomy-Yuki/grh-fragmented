@@ -47,9 +47,9 @@ content_hash: ee24fd798a53
 - [`phi_smul_wittCFlat`](../Kisin/KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-05ba110e) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 
 **Used by:**
+- [`TateTwist.exists_eq_phi_smul_sub`](22-TateTwist.exists_eq_phi_smul_sub.md#frag-df09f490)
 - [`TateTwist.exists_sub_mk_one_mem_smallPart_of_phi_smul_sub_mem`](23-TateTwist.exists_sub_mk_one_mem_smallPart_of_phi_smul_sub_me.md#frag-3c95f9dd)
 - [`TateTwist.eventually_map_smul_sub_mem_smallPart`](25-TateTwist.eventually_map_smul_sub_mem_smallPart.md#frag-b92201e9)
-- [`TateTwist.exists_eq_phi_smul_sub`](22-TateTwist.exists_eq_phi_smul_sub.md#frag-df09f490)
 - [`TateTwist.eq_zero_of_mk_one_mem_smallPart`](24-TateTwist.eq_zero_of_mk_one_mem_smallPart.md#frag-67ab84e5)
 <!-- /frag:links -->
 

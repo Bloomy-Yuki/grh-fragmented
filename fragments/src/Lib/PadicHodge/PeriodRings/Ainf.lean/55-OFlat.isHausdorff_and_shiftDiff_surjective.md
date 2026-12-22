@@ -50,7 +50,7 @@ content_hash: a5c0ea4b100d
 ## 1 · `OFlat.isHausdorff_and_shiftDiff_surjective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6e538f29ffc2 noted=6e538f29ffc2 -->

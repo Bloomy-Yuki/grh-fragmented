@@ -48,13 +48,13 @@ content_hash: 5663498ce758
 
 **Used by:**
 - [`prod_frobEUnit_zpow_smul_mem_kisinLoc_and_withOrders_iff`](../HodgeExpansion.lean/17-prod_frobEUnit_zpow_smul_mem_kisinLoc_and_withOrders_iff.md#frag-98f8022e) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`smul_mem_ainfLattice_of_frobE_smul_mem`](../HodgeExpansion.lean/12-smul_mem_ainfLattice_of_frobE_smul_mem.md#frag-70f0ed44) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`sum_map_smul_eq_zero_of_mem_kisinLoc`](42-sum_map_smul_eq_zero_of_mem_valueFieldPoints-and-2-more.md#frag-832b0347)
-- [`wittPairing_mem_withOrders`](../HodgeExpansion.lean/24-wittPairing_mem_withOrders.md#frag-9417896f) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`valueAt_mem_valueField`](43-valueAt_mem_valueField.md#frag-b49e0d97)
 - [`valueAt_smul_sub`](33-valueAt_smul_sub.md#frag-c67b9658)
+- [`sum_map_smul_eq_zero_of_mem_kisinLoc`](42-sum_map_smul_eq_zero_of_mem_valueFieldPoints-and-2-more.md#frag-832b0347)
+- [`valueAt_mem_valueField`](43-valueAt_mem_valueField.md#frag-b49e0d97)
 - [`valueAt_mem_of_hodgeFil_le`](50-valueAt_mem_of_hodgeFil_le.md#frag-d358ed77)
+- [`smul_mem_ainfLattice_of_frobE_smul_mem`](../HodgeExpansion.lean/12-smul_mem_ainfLattice_of_frobE_smul_mem.md#frag-70f0ed44) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`mem_withOrders_stdOrders_iff`](../HodgeExpansion.lean/14-mem_withOrders_stdOrders_iff.md#frag-db92b69f) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`wittPairing_mem_withOrders`](../HodgeExpansion.lean/24-wittPairing_mem_withOrders.md#frag-9417896f) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 <!-- /frag:links -->
 
 <a id="frag-68a896d9"></a>

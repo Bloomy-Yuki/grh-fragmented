@@ -48,7 +48,7 @@ content_hash: 4d02aa52cd22
 ## 1 · `isEllipticSimilitude_mul_aeval_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f65bccb0c53f noted=f65bccb0c53f -->

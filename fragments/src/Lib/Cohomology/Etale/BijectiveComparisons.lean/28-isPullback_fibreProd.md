@@ -40,12 +40,12 @@ content_hash: 31674a17dbd6
 - [`fibreProd.fst`, `fibreProd`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-39828360) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`instance : (pullbackOver s).IsRightAdjoint`](../FilteredLimits.lean/23-pullbackOver-and-2-more.md#frag-188c9f5a) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`isBijective_of_fibres`](41-isBijective_of_fibres.md#frag-25d8ce2e)
+- [`isCohomEquiv`](../DenseSubfunctors.lean/05-isCohomEquiv.md#frag-4affd241) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`instance : (pullbackOver s).IsRightAdjoint`](../FilteredLimits.lean/23-pullbackOver-and-2-more.md#frag-188c9f5a) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`IsCohomContinuous.isFilteredColimit_adjoin`](../FilteredLimits.lean/28-IsCohomContinuous.isFilteredColimit_adjoin.md#frag-8483e76d) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`IsCohomContinuous.of_hasCohomDenseImage`](../FilteredLimits.lean/30-IsCohomContinuous.of_hasCohomDenseImage.md#frag-2ad1a2a8) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`baseChange`](../ProperFunctors.lean/23-baseChange.md#frag-3ba3fe52) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`isCohomEquiv`](../DenseSubfunctors.lean/05-isCohomEquiv.md#frag-4affd241) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
-- [`IsCohomContinuous.isFilteredColimit_adjoin`](../FilteredLimits.lean/28-IsCohomContinuous.isFilteredColimit_adjoin.md#frag-8483e76d) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](../../ProperBaseChange/Theorem.lean/24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-973e6988) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`Comparison.IsBijective.isBijectiveOn_of_compatibleRoots`](../../../PadicComparison/Crystalline/ComparisonMap.lean/23-Comparison.IsBijective.isBijectiveOn_of_compatibleRoots.md#frag-ba8a763c) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 <!-- /frag:links -->
@@ -54,7 +54,7 @@ content_hash: 31674a17dbd6
 ## 1 · `isPullback_fibreProd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a43ad4451fe6 noted=a43ad4451fe6 -->

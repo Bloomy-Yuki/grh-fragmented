@@ -33,7 +33,7 @@
 | 21 | [`OpenSubgroup.exists_le_normal_mem_coprime_index`](21-OpenSubgroup.exists_le_normal_mem_coprime_index.md) | lemma | 711–731 | — | — | ⬜ | *not described yet* |
 | 22 | [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md) | theorem | 734–838 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SplitPrimeReciprocity.lean](../SplitPrimeReciprocity.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`](../SplitPrimeReciprocity.lean/README.md)
 
-**Used by files:** [Relations.lean](../Relations.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/GreenbergWiles/Relations.lean`](../Relations.lean/README.md)
 <!-- /frag:index -->

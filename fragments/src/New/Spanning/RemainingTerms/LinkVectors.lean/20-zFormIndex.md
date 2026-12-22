@@ -40,18 +40,18 @@ content_hash: f1ecf4c5fde3
 **Used by:**
 - [`minorNorm_sq_le_linkDiscSq_mul`](../Cut.lean/08-minorNorm_sq_le_linkDiscSq_mul.md#frag-0a3512af) · `src/New/Spanning/RemainingTerms/Cut.lean`
 - [`zFormIndex_injective`](21-zFormIndex_injective.md#frag-0f707d38)
-- [`linkVectorPairs_mul_linkMetric_mul`](26-linkVectorPairs_mul_linkMetric_mul.md#frag-6cd7f54a)
 - [`linkVectorPairs`](22-linkVectorPairs.md#frag-8330a042)
-- [`linkSource_col_linkVectorPairs`, `col_linkVectorPairs_mem`](23-col_linkVectorPairs_mem-and-1-more.md#frag-8bfb2c89)
-- [`gram_linkVectorPairs`](27-gram_linkVectorPairs.md#frag-b4b84ac8)
+- [`col_linkVectorPairs_mem`, `linkSource_col_linkVectorPairs`](23-col_linkVectorPairs_mem-and-1-more.md#frag-b5ce87d1)
 - [`conjTranspose_linkVectorPairs_mul_mulVec_apply`](24-conjTranspose_linkVectorPairs_mul_mulVec_apply.md#frag-d2e0643a)
+- [`linkVectorPairs_mul_linkMetric_mul`](26-linkVectorPairs_mul_linkMetric_mul.md#frag-6cd7f54a)
+- [`gram_linkVectorPairs`](27-gram_linkVectorPairs.md#frag-b4b84ac8)
 <!-- /frag:links -->
 
 <a id="frag-01eb2521"></a>
 ## 1 · `zFormIndex` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=837f404acf71 noted=837f404acf71 -->

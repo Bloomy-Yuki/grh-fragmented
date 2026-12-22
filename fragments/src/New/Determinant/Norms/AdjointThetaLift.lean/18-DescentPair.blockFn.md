@@ -40,9 +40,9 @@ content_hash: 6b6bb73111fa
 - [`Rows.levelResidueAt`](../../../../Lib/General/Algebra/LevelModulus.lean/06-Rows.levelResidueAt.md#frag-d2918acb) · `src/Lib/General/Algebra/LevelModulus.lean`
 
 **Used by:**
-- [`DescentPair.exists_reductionGL_eq_submatrix_of_blockFn_ne_zero`](23-DescentPair.exists_reductionGL_eq_submatrix_of_blockFn_ne_ze.md#frag-6fe6f0fe)
-- [`DescentPair.blockFn_normSq`](22-DescentPair.blockFn_normSq.md#frag-7078ba61)
 - [`DescentPair.blockDatum_eq_vacuumDatum`](19-DescentPair.blockDatum_eq_vacuumDatum.md#frag-7a56bb39)
+- [`DescentPair.blockFn_normSq`](22-DescentPair.blockFn_normSq.md#frag-7078ba61)
+- [`DescentPair.exists_reductionGL_eq_submatrix_of_blockFn_ne_zero`](23-DescentPair.exists_reductionGL_eq_submatrix_of_blockFn_ne_ze.md#frag-891fbeea)
 - [`DescentPair.isSharpFn_blockFn`](24-DescentPair.isSharpFn_blockFn.md#frag-8a64be8f)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 6b6bb73111fa
 ## 1 · `DescentPair.blockFn` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ca64d289f113 noted=ca64d289f113 -->

@@ -47,7 +47,7 @@ content_hash: 82cc02b374a9
 ## 1 · `homReprEquiv_comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=18497e94d2b4 noted=18497e94d2b4 -->

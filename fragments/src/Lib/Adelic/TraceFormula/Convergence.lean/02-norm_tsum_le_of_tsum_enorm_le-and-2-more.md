@@ -41,13 +41,13 @@ content_hash: a2ac79a0891a
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.Space.exists_kernel_form`](../OrbitalUnfolding.lean/02-New.Space.exists_kernel_form.md#frag-2e74c1a0) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`exists_norm_partialKernel_spanStabilizer_le`](20-exists_norm_partialKernel_spanStabilizer_le.md#frag-45dc65f0)
 - [`exists_norm_tsum_polyTerm_le`](21-exists_norm_tsum_polyTerm_le.md#frag-61d53c08)
+- [`New.Space.exists_kernel_form`](../OrbitalUnfolding.lean/02-New.Space.exists_kernel_form.md#frag-2e74c1a0) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`exists_tsum_enorm_kernelTerm_le_of_notMem`](18-exists_tsum_enorm_kernelTerm_le_of_notMem.md#frag-347bafdc)
+- [`summable_kernelTerm`](16-summable_kernelTerm.md#frag-fcdd684e)
 - [`exists_tsum_enorm_irreducibleTerm_le`](19-exists_tsum_enorm_irreducibleTerm_le.md#frag-0b09145c)
 - [`tsum_kernel_eq_sum`](../OrbitalUnfolding.lean/12-tsum_kernel_eq_sum.md#frag-adf24549) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`summable_kernelTerm`](16-summable_kernelTerm.md#frag-fcdd684e)
 <!-- /frag:links -->
 
 <a id="frag-4e154c11"></a>

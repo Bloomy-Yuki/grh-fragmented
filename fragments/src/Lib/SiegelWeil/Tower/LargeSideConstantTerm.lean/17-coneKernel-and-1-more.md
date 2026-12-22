@@ -48,17 +48,17 @@ content_hash: a145d5d13059
 - [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 
 **Used by:**
-- [`exists_zetaIntegral`](30-exists_zetaIntegral.md#frag-4b98def3)
 - [`coneKernel_eq`](20-coneKernel_eq.md#frag-5ce94619)
 - [`integrable_coneKernel`](21-integrable_coneKernel.md#frag-74aa8c08)
 - [`integral_coneKernel`](22-integral_coneKernel.md#frag-8dc17741)
-- [`integral_zetaIntegrand_of_one_le`](27-integral_zetaIntegrand_of_one_le.md#frag-ba860bee)
 - [`continuousOn_integral_coneKernel`](23-continuousOn_integral_coneKernel.md#frag-c089355e)
-- [`exists_thetaLarge_cone_eq_mul`](../../../../New/Determinant/Exchange/ConeImage.lean/18-exists_thetaLarge_cone_eq_mul.md#frag-cb0cedb9) · `src/New/Determinant/Exchange/ConeImage.lean`
-- [`integral_zetaIntegrand_of_one_lt`](26-integral_zetaIntegrand_of_one_lt.md#frag-e25eb527)
 - [`baseChange_mul_lineValue_eq_coneKernel_mul`](25-baseChange_mul_lineValue_eq_coneKernel_mul.md#frag-ec30778a)
-- [`exists_planeConstantTerm_eq_integral`](29-exists_planeConstantTerm_eq_integral.md#frag-104e9a97)
+- [`integral_zetaIntegrand_of_one_lt`](26-integral_zetaIntegrand_of_one_lt.md#frag-e25eb527)
+- [`integral_zetaIntegrand_of_one_le`](27-integral_zetaIntegrand_of_one_le.md#frag-ba860bee)
+- [`exists_zetaIntegral`](30-exists_zetaIntegral.md#frag-4b98def3)
+- [`exists_thetaLarge_cone_eq_mul`](../../../../New/Determinant/Exchange/ConeImage.lean/18-exists_thetaLarge_cone_eq_mul.md#frag-cb0cedb9) · `src/New/Determinant/Exchange/ConeImage.lean`
 - [`analyticOnNhd_integral_zetaIntegrand`](28-analyticOnNhd_integral_zetaIntegrand.md#frag-119c5bcb)
+- [`exists_planeConstantTerm_eq_integral`](29-exists_planeConstantTerm_eq_integral.md#frag-104e9a97)
 <!-- /frag:links -->
 
 <a id="frag-6eabb009"></a>

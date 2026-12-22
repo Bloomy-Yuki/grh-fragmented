@@ -45,8 +45,8 @@ content_hash: c990895783d8
 - [`rescale_translatedY_mem_integralSeriesRing`](04-rescale_translatedY_mem_integralSeriesRing.md#frag-1ee14d0d)
 
 **Used by:**
-- [`smul_derivative_derivative_negLogTheta_mem`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/03-smul_derivative_derivative_negLogTheta_mem.md#frag-c7bf7816) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
 - [`CMLattice.norm_prod_le_one`](../../ChowlaSelberg.lean/11-CMLattice.norm_prod_le_one.md#frag-d52fff76) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`smul_derivative_derivative_negLogTheta_mem`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/03-smul_derivative_derivative_negLogTheta_mem.md#frag-c7bf7816) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
 <!-- /frag:links -->
 
 <a id="frag-604d5cb5"></a>

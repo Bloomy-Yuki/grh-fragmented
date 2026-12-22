@@ -38,18 +38,18 @@ content_hash: d95ba5ab5fb4
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`sum_hyperplaneAction_toPerm_apply_one`](26-sum_hyperplaneAction_toPerm_apply_one.md#frag-68868295)
-- [`hyperplaneAction_toPerm_sub`](25-hyperplaneAction_toPerm_sub.md#frag-6a776182)
-- [`IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective`](31-IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective.md#frag-7c0a01b5)
 - [`hyperplaneAction`](23-hyperplaneAction.md#frag-913fe23d)
 - [`hyperplaneAction_toPerm_apply`](24-hyperplaneAction_toPerm_apply.md#frag-a23984d1)
+- [`hyperplaneAction_toPerm_sub`](25-hyperplaneAction_toPerm_sub.md#frag-6a776182)
+- [`sum_hyperplaneAction_toPerm_apply_one`](26-sum_hyperplaneAction_toPerm_apply_one.md#frag-68868295)
+- [`IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective`](31-IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective.md#frag-7c0a01b5)
 <!-- /frag:links -->
 
 <a id="frag-61243e4c"></a>
 ## 1 · `sumValuesHom` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3fe3cdc0b82b noted=3fe3cdc0b82b -->

@@ -39,10 +39,10 @@ content_hash: 6b3831e234d0
 - [`StableSubspace`](04-StableSubspace-and-3-more.md#frag-3000f6fc)
 
 **Used by:**
-- [`instance : CommRing (Hall k)`](21-instance-CommRing-Hall-k.md#frag-387dd917)
-- [`Hall.mul_simClassOf`](18-Hall.mul_simClassOf.md#frag-3cbbfef6)
 - [`isSemisimple_of_moebius_ne_zero`](../CuspidalFunctions.lean/04-isSemisimple_of_moebius_ne_zero.md#frag-41a235d6) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
 - [`sum_moebius_endOnQuot_eq_zero_of_ne_top`](../CuspidalFunctions.lean/15-sum_moebius_endOnQuot_eq_zero_of_ne_top.md#frag-e7715a05) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
+- [`Hall.mul_simClassOf`](18-Hall.mul_simClassOf.md#frag-3cbbfef6)
+- [`instance : CommRing (Hall k)`](21-instance-CommRing-Hall-k.md#frag-387dd917)
 <!-- /frag:links -->
 
 <a id="frag-74b968de"></a>

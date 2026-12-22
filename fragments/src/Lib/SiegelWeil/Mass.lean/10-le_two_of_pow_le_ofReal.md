@@ -38,19 +38,19 @@ content_hash: 311e070205b4
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`tsum_index_saturatedLattice_le`](../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/23-tsum_index_saturatedLattice_le.md#frag-730cd375) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
-- [`IsFillingData.enorm_normDensity_le_mul_lintegral_normFiberMeasure`](../../../New/Spanning/MainTerm/SiegelTopBound.lean/15-IsFillingData.enorm_normDensity_le_mul_lintegral_normFiberMe.md#frag-a370c78d) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`isShell_dyadicShell`](../../../New/Spanning/Frames/FiniteShells.lean/09-isShell_dyadicShell.md#frag-ce4d5c03) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`New.norm_sub_one_le_of_normDensity_eq`](../OneVector/SiegelClassSum.lean/20-New.norm_sub_one_le_of_normDensity_eq.md#frag-d0c80e8a) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`idealZeta_le_two`](../../../New/Spanning/Frames/StandardLevel.lean/21-boxSet_eq-and-3-more.md#frag-dcd226bc) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`isShell_dyadicShell`](../../../New/Spanning/Frames/FiniteShells.lean/09-isShell_dyadicShell.md#frag-ce4d5c03) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`idealZeta_mul_inv_modulus_pow_le`](../../../New/Spanning/Frames/StandardLevel.lean/20-idealZeta_mul_inv_modulus_pow_le.md#frag-e629849a) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`idealZeta_le_two`](../../../New/Spanning/Frames/StandardLevel.lean/21-boxSet_eq-and-3-more.md#frag-dcd226bc) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`IsFillingData.enorm_normDensity_le_mul_lintegral_normFiberMeasure`](../../../New/Spanning/MainTerm/SiegelTopBound.lean/15-IsFillingData.enorm_normDensity_le_mul_lintegral_normFiberMe.md#frag-a370c78d) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`tsum_index_saturatedLattice_le`](../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/23-tsum_index_saturatedLattice_le.md#frag-730cd375) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 <!-- /frag:links -->
 
 <a id="frag-e9edb7fe"></a>
 ## 1 · `le_two_of_pow_le_ofReal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ba634abf7003 noted=ba634abf7003 -->

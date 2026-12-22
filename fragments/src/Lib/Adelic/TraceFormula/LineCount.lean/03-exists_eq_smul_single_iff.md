@@ -38,18 +38,18 @@ content_hash: 9e34d7c9c4d7
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`lineTranslate_eq_self`](../LineStabiliser.lean/27-lineTranslate_eq_self.md#frag-07397897) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`card_forms_eq_zero_of_ne_single`](11-sum_forms_sum_eq_sum_card_smul-and-1-more.md#frag-aa9ace9b)
-- [`card_line`](10-card_line.md#frag-d4c2c04c)
 - [`inv_mul_mem_parabolic_ne`](04-inv_mul_mem_parabolic_ne.md#frag-d6c13b7d)
 - [`mul_inv_mem_parabolic_eq`](05-mul_inv_mem_parabolic_eq.md#frag-d969d35d)
+- [`card_line`](10-card_line.md#frag-d4c2c04c)
+- [`card_forms_eq_zero_of_ne_single`](11-sum_forms_sum_eq_sum_card_smul-and-1-more.md#frag-aa9ace9b)
+- [`lineTranslate_eq_self`](../LineStabiliser.lean/27-lineTranslate_eq_self.md#frag-07397897) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 <!-- /frag:links -->
 
 <a id="frag-900934eb"></a>
 ## 1 · `exists_eq_smul_single_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4a9138c67ccd noted=4a9138c67ccd -->

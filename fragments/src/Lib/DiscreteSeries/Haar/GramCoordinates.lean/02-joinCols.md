@@ -38,22 +38,22 @@ content_hash: 3c8191e1fdc5
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`LeGramFibre.append`](../GramFibre.lean/12-LeGramFibre.append.md#frag-00c932b2) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`_root_.New.LeGramFibre.mconv_embedH_le`](../../Bessel/FrameFibre.lean/04-_root_.New.LeGramFibre.mconv_embedH_le.md#frag-b19b17f9) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
 - [`continuous_joinCols`](03-continuous_joinCols.md#frag-0e7427a3)
-- [`map_joinCols_prod_volume`](../GramFibre.lean/10-map_joinCols_prod_volume.md#frag-1dee5b79) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 - [`measurePreserving_joinCols`](04-measurePreserving_joinCols.md#frag-47c7b350)
 - [`mul_joinCols`](05-measurePreserving_fromRows-and-1-more.md#frag-5d5e6d82)
-- [`joinCol_inl`, `joinCol_inr`](11-joinCol_inl-and-7-more.md#frag-664a9f54)
-- [`map_mul_joinCols_prod_eq_map_mconv`](../GramFibre.lean/11-map_mul_joinCols_prod_eq_map_mconv.md#frag-98cdfebc) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
-- [`_root_.New.LeGramFibre.mconv_embedH_le`](../../Bessel/FrameFibre.lean/04-_root_.New.LeGramFibre.mconv_embedH_le.md#frag-b19b17f9) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
 - [`joinCol`](10-joinCol.md#frag-cbfc6846)
+- [`joinCol_inl`, `joinCol_inr`](11-joinCol_inl-and-7-more.md#frag-664a9f54)
+- [`map_joinCols_prod_volume`](../GramFibre.lean/10-map_joinCols_prod_volume.md#frag-1dee5b79) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`map_mul_joinCols_prod_eq_map_mconv`](../GramFibre.lean/11-map_mul_joinCols_prod_eq_map_mconv.md#frag-98cdfebc) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`LeGramFibre.append`](../GramFibre.lean/12-LeGramFibre.append.md#frag-00c932b2) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 <!-- /frag:links -->
 
 <a id="frag-9dc2fb49"></a>
 ## 1 · `joinCols` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2128d8c56cbf noted=2128d8c56cbf -->

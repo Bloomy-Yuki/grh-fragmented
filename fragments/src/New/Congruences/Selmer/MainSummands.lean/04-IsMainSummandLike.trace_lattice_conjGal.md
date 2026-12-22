@@ -53,7 +53,7 @@ content_hash: 498c548c6b64
 ## 1 · `IsMainSummandLike.trace_lattice_conjGal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2c80c2c15f20 noted=2c80c2c15f20 -->

@@ -51,7 +51,7 @@ content_hash: ccbfb0b02a3f
 ## 1 · `DiscreteSeries.polarisation_one_eq_of_lt` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6e352f9ca341 noted=6e352f9ca341 -->

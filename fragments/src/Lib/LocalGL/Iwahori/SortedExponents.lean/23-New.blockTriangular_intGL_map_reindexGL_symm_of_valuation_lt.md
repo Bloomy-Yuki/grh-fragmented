@@ -53,7 +53,7 @@ content_hash: e394d0ff35ed
 ## 1 · `New.blockTriangular_intGL_map_reindexGL_symm_of_valuation_lt_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=81f20df37de9 noted=81f20df37de9 -->

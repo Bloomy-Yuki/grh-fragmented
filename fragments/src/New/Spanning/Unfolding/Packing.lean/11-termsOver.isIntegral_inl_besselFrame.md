@@ -55,7 +55,7 @@ content_hash: a7e760a13437
 ## 1 · `termsOver.isIntegral_inl_besselFrame` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f2d927f5b42b noted=f2d927f5b42b -->

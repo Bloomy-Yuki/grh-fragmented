@@ -43,29 +43,29 @@ content_hash: 1900dae22285
 - [`norm_apply_le`](16-norm_apply_le.md#frag-99efa966)
 
 **Used by:**
-- [`cocycleRadical`](../WeilOperators.lean/11-cocycleRadical.md#frag-04241fbd) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`dataInner_apply`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-0ff44059) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`integrated_moveBy_vacElem_eq_smul`](../WeilOperators.lean/05-integrated_moveBy_vacElem_eq_smul.md#frag-1f393aa1) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`integral_form_eq_mul_modelInner`](37-integral_form_eq_mul_modelInner.md#frag-41977d54)
 - [`modelInner_apply`, `conj_modelInner`](24-modelInner_apply-and-1-more.md#frag-4737a955)
-- [`modelInner_weilOp`](../WeilOperators.lean/10-modelInner_weilOp.md#frag-489e6904) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`modelInner_self`](27-modelInner_self.md#frag-4f82929c)
-- [`modelInner_heisenbergOp_vacElem`](26-modelInner_heisenbergOp_vacElem.md#frag-6814432f)
-- [`dataInner_integrated`](../../MixedModel/RealTheta.lean/03-dataInner_integrated.md#frag-795261ad) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`modelInner_heisenbergOp`](25-modelInner_heisenbergOp.md#frag-7c5541f8)
-- [`modelInner_vacElem`](../WeilOperators.lean/04-map_integrated_moveBy-and-1-more.md#frag-8c6f3329) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`OrthogonalSum.modelInner_tmul`](../WeilOperators.lean/26-OrthogonalSum.modelInner_tmul.md#frag-c017a811) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`modelInner_weilRep`](../WeilOperators.lean/13-modelInner_weilRep.md#frag-c1a32771) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`form_eq_mul_modelInner`](38-form_eq_mul_modelInner.md#frag-cfe002c6)
-- [`conj_delta_mul_weilRep_vacElem`](../WeilOperators.lean/16-conj_delta_mul_weilRep_vacElem.md#frag-d369d9a8) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`modelInner_heisenbergOp_vacElem`](26-modelInner_heisenbergOp_vacElem.md#frag-6814432f)
+- [`modelInner_self`](27-modelInner_self.md#frag-4f82929c)
 - [`eq_zero_of_modelInner_self`](28-eq_zero_of_modelInner_self.md#frag-d78efad7)
+- [`integral_form_eq_mul_modelInner`](37-integral_form_eq_mul_modelInner.md#frag-c2f72a24)
+- [`form_eq_mul_modelInner`](38-form_eq_mul_modelInner.md#frag-cfe002c6)
+- [`modelInner_vacElem`](../WeilOperators.lean/04-map_integrated_moveBy-and-1-more.md#frag-8c6f3329) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`integrated_moveBy_vacElem_eq_smul`](../WeilOperators.lean/05-integrated_moveBy_vacElem_eq_smul.md#frag-1f393aa1) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`modelInner_weilOp`](../WeilOperators.lean/10-modelInner_weilOp.md#frag-8a410531) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`cocycleRadical`](../WeilOperators.lean/11-cocycleRadical.md#frag-04241fbd) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`modelInner_weilRep`](../WeilOperators.lean/13-modelInner_weilRep.md#frag-c1a32771) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`conj_delta_mul_weilRep_vacElem`](../WeilOperators.lean/16-conj_delta_mul_weilRep_vacElem.md#frag-d369d9a8) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`OrthogonalSum.modelInner_tmul`](../WeilOperators.lean/26-OrthogonalSum.modelInner_tmul.md#frag-c017a811) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`dataInner_integrated`](../../MixedModel/RealTheta.lean/03-dataInner_integrated.md#frag-795261ad) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 <!-- /frag:links -->
 
 <a id="frag-90af4dad"></a>
 ## 1 · `modelInner` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a8aa41f80090 noted=a8aa41f80090 -->

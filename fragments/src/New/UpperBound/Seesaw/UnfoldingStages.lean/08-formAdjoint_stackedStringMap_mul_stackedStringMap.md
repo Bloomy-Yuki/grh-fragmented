@@ -53,7 +53,7 @@ content_hash: "928654147077"
 ## 1 · `formAdjoint_stackedStringMap_mul_stackedStringMap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1483afd77893 noted=1483afd77893 -->

@@ -51,7 +51,7 @@ content_hash: 3cbed174eb8b
 ## 1 · `card_carrierIndex_le_and_card_sum_padIndex_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bdfbe510813a noted=bdfbe510813a -->

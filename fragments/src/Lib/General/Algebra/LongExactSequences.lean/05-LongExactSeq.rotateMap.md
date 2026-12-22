@@ -40,17 +40,17 @@ content_hash: 7c6c6ba8d69f
 - [`LongExactSeq.rotate`](04-LongExactSeq.rotate.md#frag-20c6cad8)
 
 **Used by:**
-- [`rotateMap_surjective`, `rotateMap_injective`](17-rotateMap_injective-and-1-more.md#frag-8af91e68)
 - [`LongExactSeq.Hom.rotate`](06-LongExactSeq.Hom.rotate.md#frag-c2aa4f9f)
-- [`five_lemma`](19-five_lemma.md#frag-dfe7d28b)
+- [`rotateMap_injective`, `rotateMap_surjective`](17-rotateMap_injective-and-1-more.md#frag-ad551c03)
 - [`four_lemma`](18-four_lemma.md#frag-e4337617)
+- [`five_lemma`](19-five_lemma.md#frag-dfe7d28b)
 <!-- /frag:links -->
 
 <a id="frag-930bdfef"></a>
 ## 1 · `LongExactSeq.rotateMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cd7ea607b060 noted=cd7ea607b060 -->

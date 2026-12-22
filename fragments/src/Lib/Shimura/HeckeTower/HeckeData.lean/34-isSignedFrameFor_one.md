@@ -50,7 +50,7 @@ content_hash: 8bf08a5791b4
 ## 1 · `isSignedFrameFor_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=24e9832eb2f5 noted=24e9832eb2f5 -->

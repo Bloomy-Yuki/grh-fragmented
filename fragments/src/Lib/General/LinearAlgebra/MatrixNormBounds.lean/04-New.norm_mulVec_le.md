@@ -41,15 +41,15 @@ content_hash: 2ecf90c55fad
 **Used by:**
 - [`norm_schur_mulVec_le`](../../../GLn/Dual.lean/26-norm_schur_mulVec_le.md#frag-2c749ff9) · `src/Lib/GLn/Dual.lean`
 - [`norm_schur_inv_cols_le_weylGauge`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/13-norm_schur_inv_cols_le_weylGauge.md#frag-68be0f2d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`GaugeLe.restrictToY_of_diag`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/11-GaugeLe.restrictToY_of_diag.md#frag-6c29516e) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 - [`weylGauge_cartanProduct_le`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/14-weylGauge_cartanProduct_le.md#frag-e23683fa) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`GaugeLe.restrictToY_of_diag`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/11-GaugeLe.restrictToY_of_diag.md#frag-6c29516e) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 <!-- /frag:links -->
 
 <a id="frag-6c534fbf"></a>
 ## 1 · `New.norm_mulVec_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=68d7bc54b3f9 noted=68d7bc54b3f9 -->

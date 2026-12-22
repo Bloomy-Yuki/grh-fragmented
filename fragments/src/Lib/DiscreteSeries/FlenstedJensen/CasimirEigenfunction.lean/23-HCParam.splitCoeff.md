@@ -41,19 +41,19 @@ content_hash: d10503085d81
 - [`flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`splitCoeff_eq_dsCoeff`](26-splitCoeff_eq_dsCoeff.md#frag-67c32407)
-- [`splitCoeff_triangular_mul_mul_triangular`](29-splitCoeff_triangular_mul_mul_triangular.md#frag-8741896a)
-- [`flenstedJensen_triangular_mul_mul_triangular`](30-flenstedJensen_triangular_mul_mul_triangular.md#frag-9ce3f76e)
-- [`analyticOnNhd_splitCoeff`](28-analyticOnNhd_splitCoeff.md#frag-a5494df7)
 - [`splitCoeff_eq_flenstedJensen`](24-splitCoeff_eq_flenstedJensen.md#frag-d326c3d5)
 - [`splitCoeff_mul_mul_conjTranspose`](25-splitCoeff_mul_mul_conjTranspose.md#frag-f0912120)
+- [`splitCoeff_eq_dsCoeff`](26-splitCoeff_eq_dsCoeff.md#frag-67c32407)
+- [`analyticOnNhd_splitCoeff`](28-analyticOnNhd_splitCoeff.md#frag-a5494df7)
+- [`splitCoeff_triangular_mul_mul_triangular`](29-splitCoeff_triangular_mul_mul_triangular.md#frag-8741896a)
+- [`flenstedJensen_triangular_mul_mul_triangular`](30-flenstedJensen_triangular_mul_mul_triangular.md#frag-9ce3f76e)
 <!-- /frag:links -->
 
 <a id="frag-af5c7abf"></a>
 ## 1 · `HCParam.splitCoeff` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a4de8eb9d69d noted=a4de8eb9d69d -->

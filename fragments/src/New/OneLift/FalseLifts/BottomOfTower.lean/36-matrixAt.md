@@ -42,25 +42,25 @@ content_hash: 985b5fde673a
 - [`evalAt`](../../../../Lib/Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`descentsVanish_of_hyperplaneSumsAnnihilate`](81-descentsVanish_of_hyperplaneSumsAnnihilate.md#frag-1e49737f)
-- [`exists_eq_map_of_mem_integralBox`](52-exists_eq_map_of_mem_integralBox-and-1-more.md#frag-2409c8bb)
-- [`matrixAt_inclMatrix_mul`, `matrixAt_apply`, `matrixAt_mul`](37-matrixAt_apply-and-2-more.md#frag-3f00b0ec)
-- [`exists_leftMul_eq_and_blockAction_eq`](79-exists_leftMul_eq_and_blockAction_eq.md#frag-40f13c30)
-- [`translatedBlockFn_eq_one_of_hasIntegralBlockRatio`](59-translatedBlockFn_eq_one_of_hasIntegralBlockRatio.md#frag-65f3e9c2)
-- [`descentPairing_eq_zero_of_not_hasIntegralBlockRatio`](80-descentPairing_eq_zero_of_not_hasIntegralBlockRatio.md#frag-79ae7b0d)
-- [`translatedBlockFn_leftMul`](53-translatedBlockFn_leftMul.md#frag-8a74f4c3)
-- [`residueDatum_of_eq_map`](50-residueDatum_of_eq_map.md#frag-947bd828)
-- [`eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio`](72-eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio.md#frag-bf911697)
-- [`exists_leftMul_eq_of_translatedBlockFn_ne_zero`](54-exists_leftMul_eq_of_translatedBlockFn_ne_zero.md#frag-d48a33dc)
+- [`matrixAt_apply`, `matrixAt_mul`, `matrixAt_inclMatrix_mul`](37-matrixAt_apply-and-2-more.md#frag-984742bf)
 - [`matrixAt_leftMul`](39-leftMul_apply-and-1-more.md#frag-daf27ba5)
+- [`residueDatum_of_eq_map`](50-residueDatum_of_eq_map.md#frag-947bd828)
 - [`idem_smul_eq_of_matrixAt_eq`](51-idem_smul_eq_of_matrixAt_eq.md#frag-ec1fcac0)
+- [`exists_eq_map_of_mem_integralBox`](52-exists_eq_map_of_mem_integralBox-and-1-more.md#frag-2409c8bb)
+- [`translatedBlockFn_leftMul`](53-translatedBlockFn_leftMul.md#frag-8a74f4c3)
+- [`exists_leftMul_eq_of_translatedBlockFn_ne_zero`](54-exists_leftMul_eq_of_translatedBlockFn_ne_zero.md#frag-d48a33dc)
+- [`translatedBlockFn_eq_one_of_hasIntegralBlockRatio`](59-translatedBlockFn_eq_one_of_hasIntegralBlockRatio.md#frag-65f3e9c2)
+- [`eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio`](72-eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio.md#frag-bf911697)
+- [`exists_leftMul_eq_and_blockAction_eq`](79-exists_leftMul_eq_and_blockAction_eq.md#frag-40f13c30)
+- [`descentPairing_eq_zero_of_not_hasIntegralBlockRatio`](80-descentPairing_eq_zero_of_not_hasIntegralBlockRatio.md#frag-79ae7b0d)
+- [`descentsVanish_of_hyperplaneSumsAnnihilate`](81-descentsVanish_of_hyperplaneSumsAnnihilate.md#frag-1e49737f)
 <!-- /frag:links -->
 
 <a id="frag-6b1fbfe1"></a>
 ## 1 · `matrixAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1226a99f9d3b noted=1226a99f9d3b -->

@@ -50,7 +50,7 @@ content_hash: 717fca81abf0
 ## 1 · `dualHook_mul_exp_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d820a43debd8 noted=d820a43debd8 -->

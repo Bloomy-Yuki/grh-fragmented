@@ -42,8 +42,8 @@ content_hash: 128db2b8a658
 - [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul`](../LocalDivisibility.lean/07-IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul.md#frag-a4728f93) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`mul_collisionSum_le_loss`](07-mul_collisionSum_le_loss.md#frag-da5a983b)
+- [`IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul`](../LocalDivisibility.lean/07-IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul.md#frag-a4728f93) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 <!-- /frag:links -->
 
 <a id="frag-14eef57c"></a>

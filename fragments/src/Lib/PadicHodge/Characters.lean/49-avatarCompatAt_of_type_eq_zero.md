@@ -55,8 +55,8 @@ content_hash: 11b1df3a8440
 - [`polyKillsAt_X_sub_C_of_finite_image_inertia`](42-polyKillsAt_X_sub_C_of_finite_image_inertia.md#frag-c8d1eaf6)
 
 **Used by:**
-- [`New.GaloisRep.avatarCompatAt_of_isSplit`](../../ClassField/Avatar/LocalGlobalCompatibility.lean/04-New.GaloisRep.avatarCompatAt_of_isSplit.md#frag-296b99a6) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 - [`Variety.exists_twist_algHeckeChar`](../../ClassField/Avatar/HeckeBaseChange.lean/21-Variety.exists_twist_algHeckeChar.md#frag-61a0fb7a) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`New.GaloisRep.avatarCompatAt_of_isSplit`](../../ClassField/Avatar/LocalGlobalCompatibility.lean/04-New.GaloisRep.avatarCompatAt_of_isSplit.md#frag-296b99a6) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 <!-- /frag:links -->
 
 <a id="frag-8790d446"></a>

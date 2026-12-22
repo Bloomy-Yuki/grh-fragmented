@@ -36,20 +36,23 @@ content_hash: fdc0e44891af
 **Source:** [`src/Lib/LocalGL/Iwahori/ParahoricStructure.lean` L602–614](../../../../../../src/Lib/LocalGL/Iwahori/ParahoricStructure.lean#L602-L614) · **File overview:** [ParahoricStructure.lean](README.md)
 
 **Depends on:**
+- [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`cyclicSpan`](28-cyclicSpan.md#frag-4b81bee6)
+- [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`map_compactMean_of_const`](../../../Adelic/Hecke/ClassSums.lean/35-map_compactMean_of_const.md#frag-02f08227) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`apply_mem_cyclicSpan`](29-self_mem_cyclicSpan-and-1-more.md#frag-f848d8d3)
 
 **Used by:**
-- [`exists_sorted_isIwahoriEigen_of_diagGL_smul`](../SortedExponents.lean/19-exists_sorted_isIwahoriEigen_of_diagGL_smul.md#frag-1df567ba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`IsIwahoriEigen.exists_isExponent`](../SortedExponents.lean/18-IsIwahoriEigen.exists_isExponent.md#frag-4af2ad51) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`IsIwahoriEigen.exists_hasHeckePolyAt`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/05-IsIwahoriEigen.exists_hasHeckePolyAt.md#frag-c1fb0bae) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`IsIwahoriEigen.exists_isExponent`](../SortedExponents.lean/18-IsIwahoriEigen.exists_isExponent.md#frag-4af2ad51) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`exists_sorted_isIwahoriEigen_of_diagGL_smul`](../SortedExponents.lean/19-exists_sorted_isIwahoriEigen_of_diagGL_smul.md#frag-1df567ba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 <!-- /frag:links -->
 
 <a id="frag-ceea8090"></a>
 ## 1 · `compactMean_mem_cyclicSpan` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0fe721785349 noted=0fe721785349 -->
@@ -68,7 +71,7 @@ lemma compactMean_mem_cyclicSpan [IsSmoothRep ρ] [CompactSpace K] (g : G) {x : 
 
 end New
 ```
-<sub>`frag:ceea8090` · L602–614 · uses [`cyclicSpan`](28-cyclicSpan.md#frag-4b81bee6), [`apply_mem_cyclicSpan`](29-self_mem_cyclicSpan-and-1-more.md#frag-f848d8d3)</sub>
+<sub>`frag:ceea8090` · L602–614 · uses [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`cyclicSpan`](28-cyclicSpan.md#frag-4b81bee6), [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274), [`map_compactMean_of_const`](../../../Adelic/Hecke/ClassSums.lean/35-map_compactMean_of_const.md#frag-02f08227), [`apply_mem_cyclicSpan`](29-self_mem_cyclicSpan-and-1-more.md#frag-f848d8d3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

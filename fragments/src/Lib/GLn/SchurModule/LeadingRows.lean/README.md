@@ -37,7 +37,7 @@
 | 25 | [`exists_fillingMatrix_mulVec_eq_leadingWedgeMatrix_mulVec`](25-exists_fillingMatrix_mulVec_eq_leadingWedgeMatrix_mulVec.md) | lemma | 483–505 | — | — | ⬜ | *not described yet* |
 | 26 | [`exists_toPoly_eq_hookNumber_smul_leadingWedge`](26-exists_toPoly_eq_hookNumber_smul_leadingWedge.md) | theorem | 508–541 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [GramMatrix.lean](../GramMatrix.lean/README.md)
+**Uses files:** [`src/Lib/GLn/SchurModule/GramMatrix.lean`](../GramMatrix.lean/README.md)
 
-**Used by files:** [NormBound.lean](../../Branching/NormBound.lean/README.md)
+**Used by files:** [`src/Lib/GLn/Branching/NormBound.lean`](../../Branching/NormBound.lean/README.md)
 <!-- /frag:index -->

@@ -44,7 +44,7 @@ content_hash: b649652a4158
 ## 1 · `four_dvd_d_add_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9c00088fe532 noted=9c00088fe532 -->

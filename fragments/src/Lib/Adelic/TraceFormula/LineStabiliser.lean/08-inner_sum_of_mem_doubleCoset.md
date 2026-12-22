@@ -47,7 +47,7 @@ content_hash: 81cea51eef04
 ## 1 · `inner_sum_of_mem_doubleCoset` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=320aa91dff1d noted=320aa91dff1d -->

@@ -40,16 +40,16 @@ content_hash: d65d000a8bad
 - [`TestFunction.conjugate`](02-TestFunction.conjugate.md#frag-c733df44)
 
 **Used by:**
-- [`IsImage.conjugate`](27-IsImage.conjugate.md#frag-02453d0d)
 - [`eq_zero_of_coprime_factors`](../CoprimeFactors.lean/48-eq_zero_of_coprime_factors.md#frag-2726a9b5) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
 - [`TestFunction.sum_compactMean_conjugate_eq_zero`](17-TestFunction.sum_compactMean_conjugate_eq_zero.md#frag-52ad9f7c)
+- [`IsImage.conjugate`](27-IsImage.conjugate.md#frag-02453d0d)
 <!-- /frag:links -->
 
 <a id="frag-a5f829e5"></a>
 ## 1 · `TestFunction.conjugate_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db3ff51f4d34 noted=db3ff51f4d34 -->

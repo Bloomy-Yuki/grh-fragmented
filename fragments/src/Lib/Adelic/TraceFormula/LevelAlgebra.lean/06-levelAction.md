@@ -48,7 +48,7 @@ content_hash: 29e24964801c
 ## 1 · `levelAction` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c1907612c032 noted=c1907612c032 -->

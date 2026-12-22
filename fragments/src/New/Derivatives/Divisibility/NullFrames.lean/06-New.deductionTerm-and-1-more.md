@@ -38,13 +38,13 @@ content_hash: b9176e36e8de
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`deductionTerm_empty`](../Count.lean/24-deductionTerm_empty.md#frag-1f461e27) · `src/New/Derivatives/Divisibility/Count.lean`
 - [`deductionAt`](../Count.lean/22-deductionAt.md#frag-38bd8d2d) · `src/New/Derivatives/Divisibility/Count.lean`
-- [`New.exists_congruenceChoice_cost_eq_and_covers`](13-New.exists_congruenceChoice_cost_eq_and_covers.md#frag-6e08b13e)
-- [`norm_jet_minorProd_le_of_isChargeExponent`](../Count.lean/31-norm_jet_minorProd_le_of_isChargeExponent.md#frag-85124ff1) · `src/New/Derivatives/Divisibility/Count.lean`
-- [`mul_sum_deductionTerm_le`](../Count.lean/30-mul_sum_deductionTerm_le.md#frag-9938233a) · `src/New/Derivatives/Divisibility/Count.lean`
-- [`New.exists_newDirection_dvd`](17-New.exists_newDirection_dvd.md#frag-bb51d22d)
+- [`deductionTerm_empty`](../Count.lean/24-deductionTerm_empty.md#frag-1f461e27) · `src/New/Derivatives/Divisibility/Count.lean`
 - [`deductionTerm_eraseHeightOne`](../Count.lean/25-deductionTerm_eraseHeightOne.md#frag-de81f4cb) · `src/New/Derivatives/Divisibility/Count.lean`
+- [`mul_sum_deductionTerm_le`](../Count.lean/30-mul_sum_deductionTerm_le.md#frag-9938233a) · `src/New/Derivatives/Divisibility/Count.lean`
+- [`norm_jet_minorProd_le_of_isChargeExponent`](../Count.lean/31-norm_jet_minorProd_le_of_isChargeExponent.md#frag-85124ff1) · `src/New/Derivatives/Divisibility/Count.lean`
+- [`New.exists_congruenceChoice_cost_eq_and_covers`](13-New.exists_congruenceChoice_cost_eq_and_covers.md#frag-878f451a)
+- [`New.exists_newDirection_dvd`](17-New.exists_newDirection_dvd.md#frag-e6b71b60)
 - [`dvd_subst_coupling_directionSubst_of_charges`](../Count.lean/18-dvd_subst_coupling_directionSubst_of_charges.md#frag-5bda7276) · `src/New/Derivatives/Divisibility/Count.lean`
 <!-- /frag:links -->
 

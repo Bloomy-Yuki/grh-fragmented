@@ -45,8 +45,8 @@ content_hash: eb9c2ac864d8
 - [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
-- [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`testToPdReduction_theta`](../../Crystalline/ComparisonMap.lean/09-testToPdReduction_theta.md#frag-91f0a510) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`exists_periodAlg_iso_genericAlg`](../../HodgeTate/GenericFibre.lean/24-exists_periodAlg_iso_genericAlg.md#frag-f561851e) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: eb9c2ac864d8
 ## 1 · `thetaIso_hom_one_tmul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=31625b4a93ed noted=31625b4a93ed -->

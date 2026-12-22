@@ -49,11 +49,11 @@ content_hash: 9a1d558ef7cb
 - [`beta_eq_coords`](../RealTheta.lean/14-beta_eq_coords.md#frag-6b774123) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 
 **Used by:**
-- [`zeroTerm_comp`](08-zeroTerm_comp.md#frag-057baaf9)
 - [`exists_zeroTerm`](03-exists_zeroTerm.md#frag-870fa522)
 - [`zeroTerm_rho_kAdelic`](05-zeroTerm_apply-and-2-more.md#frag-9a5a6ea0)
-- [`hasSum_theta_slice`](25-hasSum_theta_slice.md#frag-c790fd48)
+- [`zeroTerm_comp`](08-zeroTerm_comp.md#frag-057baaf9)
 - [`zeroTerm_congr`](10-zeroTerm_congr.md#frag-ea6e3280)
+- [`hasSum_theta_slice`](25-hasSum_theta_slice.md#frag-c790fd48)
 <!-- /frag:links -->
 
 <a id="frag-d7a18b22"></a>

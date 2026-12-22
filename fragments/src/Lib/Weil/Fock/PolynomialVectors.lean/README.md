@@ -30,7 +30,7 @@
 | 18 | [`fockInner_lowerOp_eq_of_hasDerivAt`](18-fockInner_lowerOp_eq_of_hasDerivAt.md) | lemma | 370–398 | — | — | ⬜ | *not described yet* |
 | 19 | [`hasDerivAt_realWeil`](19-hasDerivAt_realWeil.md) | theorem | 401–499 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FockDualPair.lean](../../../DiscreteSeries/Theta/FockDualPair.lean/README.md) · [MatricesNearIdentity.lean](../../../General/LinearAlgebra/MatricesNearIdentity.lean/README.md) · [WeightedNorms.lean](../WeightedNorms.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Theta/FockDualPair.lean`](../../../DiscreteSeries/Theta/FockDualPair.lean/README.md) · [`src/Lib/General/LinearAlgebra/MatricesNearIdentity.lean`](../../../General/LinearAlgebra/MatricesNearIdentity.lean/README.md) · [`src/Lib/Weil/Fock/WeightedNorms.lean`](../WeightedNorms.lean/README.md)
 
-**Used by files:** [VacuumProjections.lean](../../Construction/VacuumProjections.lean/README.md) · [OscillatorPair.lean](../OscillatorPair.lean/README.md)
+**Used by files:** [`src/Lib/Weil/Construction/VacuumProjections.lean`](../../Construction/VacuumProjections.lean/README.md) · [`src/Lib/Weil/Fock/OscillatorPair.lean`](../OscillatorPair.lean/README.md)
 <!-- /frag:index -->

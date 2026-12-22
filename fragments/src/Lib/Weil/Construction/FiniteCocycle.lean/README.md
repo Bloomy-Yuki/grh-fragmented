@@ -26,7 +26,7 @@
 | 14 | [`mem_cocycleRadical`](14-mem_cocycleRadical.md) | lemma | 419–487 | — | — | ⬜ | *not described yet* |
 | 15 | [`_root_.New.finAction`](15-_root_.New.finAction.md) | def | 490–500 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FrobeniusOrbits.lean](../../../General/NumberTheory/FrobeniusOrbits.lean/README.md) · [FiniteMultiplier.lean](../FiniteMultiplier.lean/README.md) · [WeilOperators.lean](../WeilOperators.lean/README.md)
+**Uses files:** [`src/Lib/General/NumberTheory/FrobeniusOrbits.lean`](../../../General/NumberTheory/FrobeniusOrbits.lean/README.md) · [`src/Lib/Weil/Construction/FiniteMultiplier.lean`](../FiniteMultiplier.lean/README.md) · [`src/Lib/Weil/Construction/WeilOperators.lean`](../WeilOperators.lean/README.md)
 
-**Used by files:** [AdelicRepresentation.lean](../AdelicRepresentation.lean/README.md)
+**Used by files:** [`src/Lib/Weil/Construction/AdelicRepresentation.lean`](../AdelicRepresentation.lean/README.md)
 <!-- /frag:index -->

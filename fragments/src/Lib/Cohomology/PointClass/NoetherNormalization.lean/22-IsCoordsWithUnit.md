@@ -43,37 +43,37 @@ content_hash: e729775bc3d5
 - [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
-- [`IsCoordsWithUnit.comp`](26-IsCoordsWithUnit.comp.md#frag-03fd0ea5)
-- [`IsCoordsWithUnit.exists_chart_coords`](23-IsCoordsWithUnit.exists_chart_coords.md#frag-051ad335)
-- [`IsCoordsWithUnit.exists_descend_of_injective`](28-IsCoordsWithUnit.exists_descend_of_injective.md#frag-0b7a2a28)
-- [`New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_injective`](../ProjectiveSpace.lean/25-New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_inj.md#frag-34ce53f5) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
-- [`New.Variety.exists_fibre_mem_of_isOpenSubfunctor`](../LinearIndependence.lean/05-New.Variety.exists_fibre_mem_of_isOpenSubfunctor.md#frag-37fccbfc) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`IsCoordsWithUnit.ext`](27-IsCoordsWithUnit.ext.md#frag-3910690c)
-- [`New.Variety.CutsOutLocus.exists_map_mul_eq_map_near_prime`](../ProjectiveSpace.lean/23-New.Variety.CutsOutLocus.exists_map_mul_eq_map_near_prime.md#frag-4412d587) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
-- [`New.Variety.pointClass_eq_of_isHomogeneousSolution`](../LinearIndependence.lean/09-New.Variety.pointClass_eq_of_isHomogeneousSolution.md#frag-599f8ab1) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`New.Variety.mem_offPoints_of_isHomogeneousSolution`](../LinearIndependence.lean/13-New.Variety.mem_offPoints_of_isHomogeneousSolution.md#frag-5c801ba1) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`IsCoordsWithUnit.exists_unit_smul_eq`](24-IsCoordsWithUnit.exists_unit_smul_eq.md#frag-5fb2ed51)
-- [`IsCoordsWithUnit.exists_universal_chart`](29-IsCoordsWithUnit.exists_universal_chart.md#frag-6b0849c2)
-- [`New.Variety.CutsOutLocus.exists_point_of_isUnit_coord`](../ProjectiveSpace.lean/20-New.Variety.CutsOutLocus.exists_point_of_isUnit_coord.md#frag-71c3b378) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
-- [`New.Variety.EtaleChart.apply_mem_of_coords_mem`](../LinearIndependence.lean/06-New.Variety.EtaleChart.apply_mem_of_coords_mem.md#frag-7bba6259) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`New.Variety.isChartCovered_graph_projection`](../LinearIndependence.lean/11-New.Variety.isChartCovered_graph_projection.md#frag-853bb936) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`IsCoordsWithUnit.exists_mem_open_of_isUnit`](31-IsCoordsWithUnit.exists_mem_open_of_isUnit.md#frag-a8018db3)
-- [`New.Variety.exists_generic_chart`](../LinearIndependence.lean/03-New.Variety.exists_generic_chart.md#frag-a96c2688) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`New.Variety.exists_etale_projection`](../LinearIndependence.lean/08-New.Variety.exists_etale_projection.md#frag-b38a4984) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`New.Variety.CutsOutLocus.exists_cover_point_near_prime`](../ProjectiveSpace.lean/22-New.Variety.CutsOutLocus.exists_cover_point_near_prime.md#frag-bb1bf3bb) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
-- [`New.Variety.IsEtaleProjection`](../LinearIndependence.lean/07-New.Variety.IsEtaleProjection.md#frag-c40ca822) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSolution`](30-IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSo.md#frag-c412ffe7)
-- [`IsCoordsWithUnit.map_unit_smul`](25-IsCoordsWithUnit.map_unit_smul.md#frag-c4705ee7)
-- [`New.Variety.CutsOutLocus.galoisCover`](../ProjectiveSpace.lean/21-New.Variety.CutsOutLocus.galoisCover.md#frag-c8726d08) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
-- [`New.Variety.exists_map_separating_class`](../LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`New.Variety.IsGenericChart`](../LinearIndependence.lean/02-New.Variety.IsGenericChart.md#frag-f67f76db) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.exists_generic_chart`](../LinearIndependence.lean/03-New.Variety.exists_generic_chart.md#frag-a96c2688) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.exists_fibre_mem_of_isOpenSubfunctor`](../LinearIndependence.lean/05-New.Variety.exists_fibre_mem_of_isOpenSubfunctor.md#frag-5ea6503f) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.EtaleChart.apply_mem_of_coords_mem`](../LinearIndependence.lean/06-New.Variety.EtaleChart.apply_mem_of_coords_mem.md#frag-91fc6e12) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.IsEtaleProjection`](../LinearIndependence.lean/07-New.Variety.IsEtaleProjection.md#frag-c40ca822) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.exists_etale_projection`](../LinearIndependence.lean/08-New.Variety.exists_etale_projection.md#frag-b38a4984) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.pointClass_eq_of_isHomogeneousSolution`](../LinearIndependence.lean/09-New.Variety.pointClass_eq_of_isHomogeneousSolution.md#frag-893c1fe1) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.isChartCovered_graph_projection`](../LinearIndependence.lean/11-New.Variety.isChartCovered_graph_projection.md#frag-853bb936) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.mem_offPoints_of_isHomogeneousSolution`](../LinearIndependence.lean/13-New.Variety.mem_offPoints_of_isHomogeneousSolution.md#frag-5c801ba1) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.exists_map_separating_class`](../LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`IsCoordsWithUnit.exists_chart_coords`](23-IsCoordsWithUnit.exists_chart_coords.md#frag-051ad335)
+- [`IsCoordsWithUnit.exists_unit_smul_eq`](24-IsCoordsWithUnit.exists_unit_smul_eq.md#frag-5fb2ed51)
+- [`IsCoordsWithUnit.map_unit_smul`](25-IsCoordsWithUnit.map_unit_smul.md#frag-c4705ee7)
+- [`IsCoordsWithUnit.comp`](26-IsCoordsWithUnit.comp.md#frag-03fd0ea5)
+- [`IsCoordsWithUnit.ext`](27-IsCoordsWithUnit.ext.md#frag-3910690c)
+- [`IsCoordsWithUnit.exists_descend_of_injective`](28-IsCoordsWithUnit.exists_descend_of_injective.md#frag-755aac36)
+- [`IsCoordsWithUnit.exists_universal_chart`](29-IsCoordsWithUnit.exists_universal_chart.md#frag-6b0849c2)
+- [`IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSolution`](30-IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSo.md#frag-c412ffe7)
+- [`IsCoordsWithUnit.exists_mem_open_of_isUnit`](31-IsCoordsWithUnit.exists_mem_open_of_isUnit.md#frag-a8018db3)
+- [`New.Variety.CutsOutLocus.exists_point_of_isUnit_coord`](../ProjectiveSpace.lean/20-New.Variety.CutsOutLocus.exists_point_of_isUnit_coord.md#frag-71c3b378) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`New.Variety.CutsOutLocus.galoisCover`](../ProjectiveSpace.lean/21-New.Variety.CutsOutLocus.galoisCover.md#frag-c8726d08) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`New.Variety.CutsOutLocus.exists_cover_point_near_prime`](../ProjectiveSpace.lean/22-New.Variety.CutsOutLocus.exists_cover_point_near_prime.md#frag-d74d08ea) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`New.Variety.CutsOutLocus.exists_map_mul_eq_map_near_prime`](../ProjectiveSpace.lean/23-New.Variety.CutsOutLocus.exists_map_mul_eq_map_near_prime.md#frag-4412d587) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_injective`](../ProjectiveSpace.lean/25-New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_inj.md#frag-40323a21) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 <!-- /frag:links -->
 
 <a id="frag-3d3c7db6"></a>
 ## 1 · `IsCoordsWithUnit` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=71d093b244f4 noted=71d093b244f4 -->

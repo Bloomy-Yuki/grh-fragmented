@@ -42,28 +42,28 @@ content_hash: 030c194eb3a0
 
 **Used by:**
 - [`ratEmbed_move`](../../AutomorphicForms/Cuspidality.lean/06-adelicCoords_gram-and-5-more.md#frag-0e4d72e0) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`exists_summable_zeroTerm_bound`](../../../SiegelWeil/Formula/WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-0e932094) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`eventually_tendsto_cayleyMap`](../../Unitary/WeakApproximation.lean/16-eventually_tendsto_cayleyMap.md#frag-0f2cf096) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
-- [`mem_Gamma_iff_range`](../../Unitary/RationalPoints.lean/07-mem_Gamma_iff_range.md#frag-18112665) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
-- [`levi_mem_Gamma`](../../../Weil/MixedModel/IsotropicSplitting.lean/54-levi_mem_Gamma.md#frag-33a93727) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`exists_siegel_set`](../../../SiegelWeil/Formula/WeilRange.lean/04-exists_siegel_set.md#frag-3ad3749d) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`zeroTerm_graphSplitting`](../../../SiegelWeil/RallisInner/Doubling.lean/11-zeroTerm_graphSplitting.md#frag-45800bc5) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`sum_ratEmbed`](../../Unitary/RationalPoints.lean/11-sum_ratEmbed.md#frag-637ca5c1) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
-- [`thetaTerm_ratEmbed_mul`](../../../Weil/DualPair/ThetaIntegrals.lean/03-thetaTerm_ratEmbed_mul.md#frag-64e31e41) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
-- [`mem_map_Gamma_secondBlock`](../../../Weil/Periods/DescentVanishing.lean/30-mem_map_Gamma_secondBlock.md#frag-75f4921c) · `src/Lib/Weil/Periods/DescentVanishing.lean`
-- [`New.Exchange.exists_torus_mul_quasiReflection_fixes`](../../../SiegelWeil/Formula/StrongApproximation.lean/02-New.Exchange.exists_torus_mul_quasiReflection_fixes.md#frag-7c85c5d0) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
 - [`mem_dilationGroup_of_ratEmbed_mem_radical`](../../AutomorphicForms/Cuspidality.lean/07-mem_dilationGroup_of_ratEmbed_mem_radical.md#frag-893e60e2) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`ratEmbed_mulVec_vecAtPoint`](../../Unitary/RationalPoints.lean/08-witt-and-1-more.md#frag-a23bdefd) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`coe_ratEmbed_fst`](../../TraceFormula/OrbitalUnfolding.lean/08-coe_ratEmbed_fst.md#frag-baf69e87) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`mem_Gamma_iff_range`](../../Unitary/RationalPoints.lean/07-mem_Gamma_iff_range.md#frag-18112665) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
+- [`ratEmbed_mulVec_vecAtPoint`](../../Unitary/RationalPoints.lean/08-witt-and-1-more.md#frag-a23bdefd) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
+- [`sum_ratEmbed`](../../Unitary/RationalPoints.lean/11-sum_ratEmbed.md#frag-637ca5c1) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
+- [`eventually_tendsto_cayleyMap`](../../Unitary/WeakApproximation.lean/16-eventually_tendsto_cayleyMap.md#frag-0f2cf096) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
+- [`New.Exchange.exists_torus_mul_quasiReflection_fixes`](../../../SiegelWeil/Formula/StrongApproximation.lean/02-New.Exchange.exists_torus_mul_quasiReflection_fixes.md#frag-7c85c5d0) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
+- [`exists_siegel_set`](../../../SiegelWeil/Formula/WeilRange.lean/04-exists_siegel_set.md#frag-3ad3749d) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`exists_summable_zeroTerm_bound`](../../../SiegelWeil/Formula/WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-0e932094) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`zeroTerm_graphSplitting`](../../../SiegelWeil/RallisInner/Doubling.lean/11-zeroTerm_graphSplitting.md#frag-45800bc5) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`exists_radicalElement_eq_mul_lineLevi`](../../../SiegelWeil/Tower/ConstantTerm.lean/29-exists_radicalElement_eq_mul_lineLevi.md#frag-c064b58e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`thetaTerm_ratEmbed_mul`](../../../Weil/DualPair/ThetaIntegrals.lean/03-thetaTerm_ratEmbed_mul.md#frag-64e31e41) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`levi_mem_Gamma`](../../../Weil/MixedModel/IsotropicSplitting.lean/54-levi_mem_Gamma.md#frag-33a93727) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`theta_omega_ratEmbed_of_mul_k`](../../../Weil/MixedModel/ThetaInvariance.lean/17-theta_omega_ratEmbed_of_mul_k.md#frag-c75f5431) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`mem_map_Gamma_secondBlock`](../../../Weil/Periods/DescentVanishing.lean/30-mem_map_Gamma_secondBlock.md#frag-75f4921c) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 <!-- /frag:links -->
 
 <a id="frag-52db25eb"></a>
 ## 1 · `adeleMatrix_ratEmbed` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=03c33c426f47 noted=03c33c426f47 -->

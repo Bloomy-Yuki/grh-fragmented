@@ -52,7 +52,7 @@ content_hash: 55173b7fdf8d
 ## 1 · `isKDominant_neg_compactForm_lowestKType` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d0eee7dc3e34 noted=d0eee7dc3e34 -->

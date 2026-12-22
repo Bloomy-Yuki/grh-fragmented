@@ -46,10 +46,10 @@ content_hash: 1e9c95899380
 
 **Used by:**
 - [`fockMatrixCoeff_pderiv`](../OscillatorPair.lean/08-fockMatrixCoeff_pderiv.md#frag-7315f66f) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`hasDerivAt_realWeil`](19-hasDerivAt_realWeil.md#frag-8277e317)
 - [`fockMatrixCoeff_raiseOp_lowerOp`](08-fockMatrixCoeff_raiseOp_lowerOp.md#frag-842ceefc)
-- [`fockInner_raiseOp_eq_of_hasDerivAt`](17-fockInner_raiseOp_eq_of_hasDerivAt.md#frag-986bd558)
 - [`fockInner_X_mul`](09-fockInner_X_mul.md#frag-9f8a9919)
+- [`fockInner_raiseOp_eq_of_hasDerivAt`](17-fockInner_raiseOp_eq_of_hasDerivAt.md#frag-986bd558)
+- [`hasDerivAt_realWeil`](19-hasDerivAt_realWeil.md#frag-8277e317)
 <!-- /frag:links -->
 
 <a id="frag-d1f0c8fd"></a>

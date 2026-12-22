@@ -41,9 +41,9 @@ content_hash: 1fa7ff855049
 - [`mem_proIwahori`](18-mem_proIwahori.md#frag-b147059e)
 
 **Used by:**
+- [`exists_unipotent_conj_mem_proIwahori`](24-exists_unipotent_conj_mem_proIwahori.md#frag-b7d35c44)
 - [`conj_unitriangular_mem_proIwahori`](25-conj_unitriangular_mem_proIwahori.md#frag-7ccadd5b)
 - [`diagGL_conj_mem_proIwahori_of_v_eq_one`](../QuadraticRelation.lean/12-diagGL_conj_mem_proIwahori_of_v_eq_one.md#frag-a72201d8) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
-- [`exists_unipotent_conj_mem_proIwahori`](24-exists_unipotent_conj_mem_proIwahori.md#frag-b7d35c44)
 <!-- /frag:links -->
 
 <a id="frag-2912f504"></a>

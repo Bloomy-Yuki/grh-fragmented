@@ -49,7 +49,7 @@ content_hash: 28677401cc29
 ## 1 · `measureReal_subgroupOf_localIntGL_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d48702dbaf27 noted=d48702dbaf27 -->

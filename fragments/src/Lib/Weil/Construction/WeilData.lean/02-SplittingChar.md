@@ -41,29 +41,29 @@ content_hash: 7bc8b5c670e0
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`New.nonempty_splittingChar_of_cmTypeOver`](../../../ClassField/Grunwald.lean/18-New.nonempty_splittingChar_of_cmTypeOver.md#frag-0d35a6d9) · `src/Lib/ClassField/Grunwald.lean`
 - [`upsilon_toAdele`](../../../Adelic/Adeles/LocalFactors.lean/06-upsilon_toAdele.md#frag-2684576c) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
-- [`υ_star_eq_inv_and_apply_eq`](../../../ClassField/Global/CMSplittingCharacters.lean/27-_star_eq_inv_and_apply_eq.md#frag-268dbd04) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
-- [`New.nonempty_weilData_of_not_dvd_differentIdeal`](../../../ClassField/Grunwald.lean/22-New.nonempty_weilData_of_not_dvd_differentIdeal.md#frag-345e0abf) · `src/Lib/ClassField/Grunwald.lean`
-- [`upsilon_eq_one_of_isRealTimesNorm`](../../../ClassField/Global/CMSplittingCharacters.lean/20-upsilon_eq_one_of_isRealTimesNorm-and-1-more.md#frag-38b25dcc) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
-- [`WeilData`](03-WeilData.md#frag-4059d551)
-- [`New.nonempty_splittingChar`](../../../ClassField/Global/CMSplittingCharacters.lean/29-New.nonempty_splittingChar.md#frag-561514ee) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
-- [`isRealTimesNorm_of_upsilon_eq_one`](../../../ClassField/Global/CMSplittingCharacters.lean/23-isRealTimesNorm_of_upsilon_eq_one.md#frag-8f1cd2d3) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
-- [`upsilon_locFullIdele_eq_neg_one_of_star_eq`](../../../ClassField/Global/CMSplittingCharacters.lean/25-upsilon_locFullIdele_eq_neg_one_of_star_eq.md#frag-9963e2f9) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
-- [`code`](04-scaleIdele-and-1-more.md#frag-9e26f8f2)
-- [`upsilon_atUniformizer_eq_neg_one`](../../../ClassField/Global/CMSplittingCharacters.lean/26-upsilon_atUniformizer_eq_neg_one.md#frag-aea0d137) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`WeilData.charUnramifiedAt_upsilon`](../../../ClassField/Avatar/HeckeBaseChange.lean/02-WeilData.charUnramifiedAt_upsilon.md#frag-b1cec5a7) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
-- [`instWeilDataE`](../../../../New/Derivatives/Field/WeilData.lean/25-instWeilDataE.md#frag-b3df33a2) · `src/New/Derivatives/Field/WeilData.lean`
-- [`upsilon_eq_quadraticIdeleChar`](../../../ClassField/Global/CMSplittingCharacters.lean/24-upsilon_eq_quadraticIdeleChar.md#frag-db6149d1) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`upsilon_eq_one_of_isRealTimesNorm`](../../../ClassField/Global/CMSplittingCharacters.lean/20-upsilon_eq_one_of_isRealTimesNorm-and-1-more.md#frag-38b25dcc) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`exists_signs_of_upsilon_eq_one`](../../../ClassField/Global/CMSplittingCharacters.lean/21-exists_signs_of_upsilon_eq_one.md#frag-db9810e7) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`isRealTimesNorm_of_finPart_eq_one`](../../../ClassField/Global/CMSplittingCharacters.lean/22-isRealTimesNorm_of_finPart_eq_one.md#frag-e4ff9500) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`isRealTimesNorm_of_upsilon_eq_one`](../../../ClassField/Global/CMSplittingCharacters.lean/23-isRealTimesNorm_of_upsilon_eq_one.md#frag-8f1cd2d3) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`upsilon_eq_quadraticIdeleChar`](../../../ClassField/Global/CMSplittingCharacters.lean/24-upsilon_eq_quadraticIdeleChar.md#frag-db6149d1) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`upsilon_locFullIdele_eq_neg_one_of_star_eq`](../../../ClassField/Global/CMSplittingCharacters.lean/25-upsilon_locFullIdele_eq_neg_one_of_star_eq.md#frag-9963e2f9) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`upsilon_atUniformizer_eq_neg_one`](../../../ClassField/Global/CMSplittingCharacters.lean/26-upsilon_atUniformizer_eq_neg_one.md#frag-aea0d137) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`υ_star_eq_inv_and_apply_eq`](../../../ClassField/Global/CMSplittingCharacters.lean/27-_star_eq_inv_and_apply_eq.md#frag-268dbd04) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`New.nonempty_splittingChar`](../../../ClassField/Global/CMSplittingCharacters.lean/29-New.nonempty_splittingChar.md#frag-561514ee) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`New.nonempty_splittingChar_of_cmTypeOver`](../../../ClassField/Grunwald.lean/18-New.nonempty_splittingChar_of_cmTypeOver.md#frag-0d35a6d9) · `src/Lib/ClassField/Grunwald.lean`
+- [`New.nonempty_weilData_of_not_dvd_differentIdeal`](../../../ClassField/Grunwald.lean/22-New.nonempty_weilData_of_not_dvd_differentIdeal.md#frag-345e0abf) · `src/Lib/ClassField/Grunwald.lean`
+- [`WeilData`](03-WeilData.md#frag-4059d551)
+- [commands](04-scaleIdele-and-1-more.md#frag-9e26f8f2)
+- [`instWeilDataE`](../../../../New/Derivatives/Field/WeilData.lean/25-instWeilDataE.md#frag-b3df33a2) · `src/New/Derivatives/Field/WeilData.lean`
 <!-- /frag:links -->
 
 <a id="frag-7676be4f"></a>
 ## 1 · `SplittingChar` — class
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d783e7d4952e noted=d783e7d4952e -->

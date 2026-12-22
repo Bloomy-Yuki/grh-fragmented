@@ -42,18 +42,18 @@ content_hash: 4c5e874f8345
 - [`weylNormSq`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 
 **Used by:**
-- [`New.HasWeightNormSqLe.prod`](06-New.HasWeightNormSqLe.prod.md#frag-05fc5acd)
-- [`New.HasWeightNormSqLe.one`](04-New.HasWeightNormSqLe.one.md#frag-88b5a6a1)
 - [`New.HasWeightNormSqLe.nonneg`](03-New.HasWeightNormSqLe.nonneg.md#frag-a3f9d6d4)
-- [`New.hasWeightNormSqLeIf_iff`](08-New.hasWeightNormSqLeIf_iff.md#frag-bafdd600)
+- [`New.HasWeightNormSqLe.one`](04-New.HasWeightNormSqLe.one.md#frag-88b5a6a1)
 - [`New.HasWeightNormSqLe.mul`](05-New.HasWeightNormSqLe.mul.md#frag-f4d7d5fd)
+- [`New.HasWeightNormSqLe.prod`](06-New.HasWeightNormSqLe.prod.md#frag-05fc5acd)
+- [`New.hasWeightNormSqLeIf_iff`](08-New.hasWeightNormSqLeIf_iff.md#frag-bafdd600)
 <!-- /frag:links -->
 
 <a id="frag-9945dc8f"></a>
 ## 1 · `New.HasWeightNormSqLe` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=71de4d55055f noted=71de4d55055f -->

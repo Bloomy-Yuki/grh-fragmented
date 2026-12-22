@@ -48,10 +48,10 @@ content_hash: c2c66da56558
 - [`of`, `map`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
+- [`exists_mem_maxCompact_actsOnFrame`](../IwasawaDecomposition.lean/21-exists_mem_maxCompact_actsOnFrame.md#frag-e6a78db5) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`witt_Ô_of_orthonormal`](24-witt_O-_of_orthonormal.md#frag-33854ffa)
 - [`exists_gram_eq_degreeZeroPart`](../../../Weil/Periods/GradedLattice.lean/07-exists_gram_eq_degreeZeroPart.md#frag-49cecb78) · `src/Lib/Weil/Periods/GradedLattice.lean`
 - [`exists_lattice_inclXFin_mul_eq`](../../../Weil/Periods/PointLattice.lean/20-exists_lattice_inclXFin_mul_eq.md#frag-75d2e22f) · `src/Lib/Weil/Periods/PointLattice.lean`
-- [`exists_mem_maxCompact_actsOnFrame`](../IwasawaDecomposition.lean/21-exists_mem_maxCompact_actsOnFrame.md#frag-e6a78db5) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 <!-- /frag:links -->
 
 <a id="frag-aaf6254e"></a>

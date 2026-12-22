@@ -48,8 +48,8 @@ content_hash: c754124a8586
 - [`freeAb.hom_ext`](../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`Theory.locallyConstant`](31-Theory.locallyConstant.md#frag-2195e6c8)
 - [`surjective_and_map_eq_zero_of_quotient_sieve`](09-surjective_and_map_eq_zero_of_quotient_sieve.md#frag-4ececc0a)
+- [`Theory.locallyConstant`](31-Theory.locallyConstant.md#frag-2195e6c8)
 <!-- /frag:links -->
 
 <a id="frag-76b764a9"></a>

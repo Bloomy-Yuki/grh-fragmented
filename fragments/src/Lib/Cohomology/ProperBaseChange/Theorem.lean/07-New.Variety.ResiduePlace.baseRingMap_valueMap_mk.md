@@ -55,7 +55,7 @@ content_hash: f7bb8a6a31a4
 ## 1 · `New.Variety.ResiduePlace.baseRingMap_valueMap_mk` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=47737c8d4656 noted=47737c8d4656 -->

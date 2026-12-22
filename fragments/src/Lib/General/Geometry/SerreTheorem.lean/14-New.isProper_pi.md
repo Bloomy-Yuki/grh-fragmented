@@ -44,7 +44,7 @@ content_hash: 2021a7d5ea3d
 ## 1 · `New.isProper_pi` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b58ff0a63219 noted=b58ff0a63219 -->

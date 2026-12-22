@@ -54,7 +54,7 @@
 | 42 | [`exists_span_formsOfType_mod_pred`](42-exists_span_formsOfType_mod_pred.md) | lemma | 737–811 | — | — | ⬜ | *not described yet* |
 | 43 | [`formsOfType_subset_pred_of_notMem`](43-formsOfType_subset_pred_of_notMem.md) | lemma | 814–831 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CrystallineDuality.lean](../../../ClassField/LocalDuality/CrystallineDuality.lean/README.md) · [ArtinSchreierSequence.lean](../../ArtinSchreierSequence.lean/README.md) · [KummerChartDeRham.lean](../KummerChartDeRham.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`](../../../ClassField/LocalDuality/CrystallineDuality.lean/README.md) · [`src/Lib/PadicHodge/ArtinSchreierSequence.lean`](../../ArtinSchreierSequence.lean/README.md) · [`src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`](../KummerChartDeRham.lean/README.md)
 
-**Used by files:** [FrameTheorem.lean](../FrameTheorem.lean/README.md)
+**Used by files:** [`src/Lib/PadicHodge/Kisin/FrameTheorem.lean`](../FrameTheorem.lean/README.md)
 <!-- /frag:index -->

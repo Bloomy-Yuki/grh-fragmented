@@ -49,8 +49,8 @@ content_hash: b2c3ff70e1c5
 - [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
-- [`exists_zeroTermFin_vacElem_eq_sum`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/30-exists_zeroTermFin_vacElem_eq_sum.md#frag-e2755334) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`exists_map_vacElem_of_unit`](../../DualPair/GaloisLaw.lean/13-exists_map_vacElem_of_unit.md#frag-e28700b1) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
+- [`exists_zeroTermFin_vacElem_eq_sum`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/30-exists_zeroTermFin_vacElem_eq_sum.md#frag-e2755334) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 <!-- /frag:links -->
 
 <a id="frag-14252277"></a>

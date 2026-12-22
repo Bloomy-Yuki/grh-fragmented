@@ -50,7 +50,7 @@ content_hash: bf649daebcd2
 ## 1 · `unfoldStep_rat_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4803c759b6d6 noted=4803c759b6d6 -->

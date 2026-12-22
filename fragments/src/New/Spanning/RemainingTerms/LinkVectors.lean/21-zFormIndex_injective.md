@@ -46,7 +46,7 @@ content_hash: 7e4d3d85ae9a
 ## 1 · `zFormIndex_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=50b92b749718 noted=50b92b749718 -->

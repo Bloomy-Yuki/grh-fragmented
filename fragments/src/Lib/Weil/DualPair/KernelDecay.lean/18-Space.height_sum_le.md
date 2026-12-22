@@ -52,7 +52,7 @@ content_hash: 155b558f078f
 ## 1 · `Space.height_sum_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2f98f29898aa noted=2f98f29898aa -->

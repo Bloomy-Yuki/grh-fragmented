@@ -47,16 +47,16 @@ content_hash: 56d54f41fef7
 
 **Used by:**
 - [`IsChainDatum.isInvariant_plainTensor`](../../Divisibility/ChainDatumExpansion.lean/23-IsChainDatum.isInvariant_plainTensor.md#frag-0bc9ea70) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow`](../../Divisibility/ValuationAtNonSplitPrimes.lean/34-IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow.md#frag-c9edef1e) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`N_sub_one_le_relIndex_levelX`](../../Size/ShortColumns.lean/40-N_sub_one_le_relIndex_levelX.md#frag-b1912cd6) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`finrank_ker_one_sub_scalingGenerator_le`](../../Size/ShortColumns.lean/42-finrank_ker_one_sub_scalingGenerator_le.md#frag-c52aa7b5) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow`](../../Divisibility/ValuationAtNonSplitPrimes.lean/34-IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow.md#frag-c9edef1e) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`lastGrading`](../../Seesaw/EdgePairEvaluation.lean/55-lastGrading.md#frag-14175a38) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`IsBranchingMap`](36-IsBranchingMap.md#frag-3cb53005)
 - [`GaugeLe.restrictToY_of_diag`](../../Divisibility/ChainValuation.lean/11-GaugeLe.restrictToY_of_diag.md#frag-6c29516e) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
-- [`borderU`](41-SourceForm-and-2-more.md#frag-9497ed6b)
-- [`exists_integral_eq_mul_inner_restrictToFormY`](../../Seesaw/SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-a798de57) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`exists_isBranchingMap`](38-exists_isBranchingMap.md#frag-b307d413)
 - [`card_Y_m`](35-card_X-and-2-more.md#frag-e27b6fd2)
+- [`IsBranchingMap`](36-IsBranchingMap.md#frag-3cb53005)
+- [`exists_isBranchingMap`](38-exists_isBranchingMap.md#frag-b307d413)
+- [`borderU`](41-SourceForm-and-2-more.md#frag-9497ed6b)
+- [`lastGrading`](../../Seesaw/EdgePairEvaluation.lean/55-lastGrading.md#frag-14175a38) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`exists_integral_eq_mul_inner_restrictToFormY`](../../Seesaw/SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-a798de57) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-2412cb7a"></a>

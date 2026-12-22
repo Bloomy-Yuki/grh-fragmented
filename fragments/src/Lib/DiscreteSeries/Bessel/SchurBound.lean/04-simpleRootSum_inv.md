@@ -50,7 +50,7 @@ content_hash: 111e1d81de10
 ## 1 · `simpleRootSum_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fc6ddc523e1e noted=fc6ddc523e1e -->

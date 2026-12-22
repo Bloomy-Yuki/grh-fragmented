@@ -55,7 +55,7 @@ content_hash: ae6818e7afaf
 ## 1 · `TangentBoundData` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a961b48fcfee noted=a961b48fcfee -->

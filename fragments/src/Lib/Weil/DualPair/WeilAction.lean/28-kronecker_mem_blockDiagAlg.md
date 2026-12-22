@@ -49,7 +49,7 @@ content_hash: 13c8c7a5d5ee
 ## 1 · `kronecker_mem_blockDiagAlg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ac104d13d506 noted=ac104d13d506 -->

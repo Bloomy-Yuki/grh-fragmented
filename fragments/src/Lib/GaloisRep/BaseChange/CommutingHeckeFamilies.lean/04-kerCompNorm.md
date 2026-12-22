@@ -41,27 +41,27 @@ content_hash: 708ed272cf6b
 
 **Used by:**
 - [`IsMatchingPairAbove`](08-IsMatchingPairAbove.md#frag-179b61d5)
-- [`New.exists_isRootQuotient_of_isNormRoot`](../TwistedTraceIdentity.lean/13-New.exists_isRootQuotient_of_isNormRoot.md#frag-39ecf9b8) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`eventually_mem_kerCompNorm_of_apply_localNorm_eq_one`](../CongruenceLevelMatching.lean/19-eventually_mem_kerCompNorm_of_apply_localNorm_eq_one.md#frag-43194c62) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`New.IsStep.exists_isSelfAdjoint_principalIdele_of_dvd_pow`](../GlobalRoot.lean/29-New.IsStep.exists_isSelfAdjoint_principalIdele_of_dvd_pow.md#frag-435c6846) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
-- [`New.twisted_trace_identity`](../TwistedTraceIdentity.lean/24-New.twisted_trace_identity.md#frag-4bcdda4f) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`IsMatchingPairAbove.mul_mul`](../PrimeDegreeTransfer.lean/15-IsMatchingPairAbove.mul_mul.md#frag-4f1b0473) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`New.exists_global_root`](../GlobalRoot.lean/32-New.exists_global_root.md#frag-53f22d97) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
-- [`New.exists_isUnit_aeval_and_isRootQuotient_le`](../TwistedTraceIdentity.lean/12-New.exists_isUnit_aeval_and_isRootQuotient_le.md#frag-560b962a) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`isMatchingLevel_congruenceLevel`](../CongruenceLevelMatching.lean/31-isMatchingLevel_congruenceLevel.md#frag-a4ead7ba) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`eventually_mem_kerCompNorm`](../CongruenceLevelMatching.lean/20-eventually_mem_kerCompNorm.md#frag-af08b5bc) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`IsTransferLevel`](../PrimeDegreeTransfer.lean/22-IsTransferLevel.md#frag-b8357bb5) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](../GlobalRoot.lean/06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-c3029c50) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 - [`IsStep.isClopen_kerCompNorm`](11-baseChangeGf_mem_stdLevel-and-6-more.md#frag-d844579e)
-- [`New.exists_isMatchingRoots`](../TwistedTraceIdentity.lean/22-New.exists_isMatchingRoots.md#frag-dc8fed19) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`eventually_mem_kerCompNorm_of_apply_localNorm_eq_one`](../CongruenceLevelMatching.lean/19-eventually_mem_kerCompNorm_of_apply_localNorm_eq_one.md#frag-43194c62) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`eventually_mem_kerCompNorm`](../CongruenceLevelMatching.lean/20-eventually_mem_kerCompNorm.md#frag-af08b5bc) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`isMatchingLevel_congruenceLevel`](../CongruenceLevelMatching.lean/31-isMatchingLevel_congruenceLevel.md#frag-b78f1a24) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](../GlobalRoot.lean/06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-c3029c50) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`New.IsStep.exists_isSelfAdjoint_principalIdele_of_dvd_pow`](../GlobalRoot.lean/29-New.IsStep.exists_isSelfAdjoint_principalIdele_of_dvd_pow.md#frag-435c6846) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`New.exists_global_root`](../GlobalRoot.lean/32-New.exists_global_root.md#frag-98ec1267) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`IsMatchingPairAbove.mul_mul`](../PrimeDegreeTransfer.lean/15-IsMatchingPairAbove.mul_mul.md#frag-7726f1d5) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`IsTransferLevel`](../PrimeDegreeTransfer.lean/22-IsTransferLevel.md#frag-b8357bb5) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`IsStep.isNormRoot_of_one_side`](../StepMatchingPairs.lean/02-IsStep.isNormRoot_of_one_side.md#frag-f108ad4f) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`New.exists_isUnit_aeval_and_isRootQuotient_le`](../TwistedTraceIdentity.lean/12-New.exists_isUnit_aeval_and_isRootQuotient_le.md#frag-560b962a) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`New.exists_isRootQuotient_of_isNormRoot`](../TwistedTraceIdentity.lean/13-New.exists_isRootQuotient_of_isNormRoot.md#frag-39ecf9b8) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`New.exists_isMatchingRoots`](../TwistedTraceIdentity.lean/22-New.exists_isMatchingRoots.md#frag-dc8fed19) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`New.twisted_trace_identity`](../TwistedTraceIdentity.lean/24-New.twisted_trace_identity.md#frag-4bcdda4f) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-63595b73"></a>
 ## 1 · `kerCompNorm` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0a00b53bd82b noted=0a00b53bd82b -->

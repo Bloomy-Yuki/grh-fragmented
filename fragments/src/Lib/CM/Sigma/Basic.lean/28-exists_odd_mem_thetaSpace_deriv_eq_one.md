@@ -45,7 +45,7 @@ content_hash: 65bbee32ed61
 
 **Used by:**
 - [`_root_.PeriodPair.σ`](29-_root_.PeriodPair.md#frag-1047fa2c)
-- [`deriv_sigma_zero`, `sigma_mem_thetaSpace`, `sigma_neg`](30-sigma_mem_thetaSpace-and-9-more.md#frag-3d3f466b)
+- [`sigma_mem_thetaSpace`, `sigma_neg`, `deriv_sigma_zero`](30-sigma_mem_thetaSpace-and-9-more.md#frag-7c78afee)
 <!-- /frag:links -->
 
 <a id="frag-15dc5121"></a>

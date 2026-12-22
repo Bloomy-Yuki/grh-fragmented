@@ -46,8 +46,8 @@ content_hash: f23a1a33eda6
 - [`deriv_add_of_mem_sections`](35-deriv_add_of_mem_sections.md#frag-3f931cd1)
 
 **Used by:**
-- [`sections_le_span_monomialSection`](48-sections_le_span_monomialSection.md#frag-c994e679)
 - [`CMLattice.exists_eq_const_mul_twistedTranslate_theta`](../../ConjugateCurve.lean/17-CMLattice.exists_eq_const_mul_twistedTranslate_theta.md#frag-df21726c) · `src/Lib/CM/ConjugateCurve.lean`
+- [`sections_le_span_monomialSection`](48-sections_le_span_monomialSection.md#frag-c994e679)
 <!-- /frag:links -->
 
 <a id="frag-e13e6336"></a>

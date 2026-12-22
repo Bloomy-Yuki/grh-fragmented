@@ -52,7 +52,7 @@ content_hash: 68f754ebe6e2
 ## 1 · `exists_resH2_classOfInvariant_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=39bcd103a289 noted=39bcd103a289 -->

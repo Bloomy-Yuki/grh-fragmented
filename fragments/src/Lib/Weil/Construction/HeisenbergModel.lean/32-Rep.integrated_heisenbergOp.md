@@ -48,7 +48,7 @@ content_hash: 8fe6faf655bc
 ## 1 · `Rep.integrated_heisenbergOp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=79e5f5663369 noted=79e5f5663369 -->

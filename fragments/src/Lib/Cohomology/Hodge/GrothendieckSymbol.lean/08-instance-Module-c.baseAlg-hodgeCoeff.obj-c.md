@@ -48,7 +48,7 @@ content_hash: fc449c78e32e
 ## 1 · `instance : Module c.baseAlg (hodgeCoeff.obj c)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=47da4474bb05 noted=47da4474bb05 -->

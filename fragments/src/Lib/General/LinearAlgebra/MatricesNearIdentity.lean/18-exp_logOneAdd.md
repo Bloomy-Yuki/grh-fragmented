@@ -45,8 +45,8 @@ content_hash: e535b150088b
 - [`inv_one_add_smul_mul_mul_one_add_smul`](17-inv_one_add_smul_mul_mul_one_add_smul.md#frag-b578a2bb)
 
 **Used by:**
-- [`exists_norm_dsCoeff_div_cexp_sub_le`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/16-exists_norm_dsCoeff_div_cexp_sub_le.md#frag-bd480bb1) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
 - [`det_one_add_eq_exp_trace_logOneAdd`](19-det_one_add_eq_exp_trace_logOneAdd.md#frag-ee724a14)
+- [`exists_norm_dsCoeff_div_cexp_sub_le`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/16-exists_norm_dsCoeff_div_cexp_sub_le.md#frag-bd480bb1) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
 <!-- /frag:links -->
 
 <a id="frag-a79e8997"></a>

@@ -51,7 +51,7 @@ content_hash: c6f4f2be06b8
 ## 1 · `enorm_sq_besselVector_mul_le_one` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ea4a12d9ecae noted=ea4a12d9ecae -->

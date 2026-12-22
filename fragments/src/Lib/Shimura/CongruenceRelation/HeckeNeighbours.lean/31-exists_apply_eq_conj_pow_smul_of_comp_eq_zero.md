@@ -56,7 +56,7 @@ content_hash: b5a47f2625e3
 ## 1 · `exists_apply_eq_conj_pow_smul_of_comp_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d1b274c40f0 noted=2d1b274c40f0 -->

@@ -40,15 +40,15 @@ content_hash: b74546c52a21
 
 **Used by:**
 - [`inv_volume_le_of_closedBall_subset`](35-inv_volume_le_of_closedBall_subset.md#frag-336e9547)
-- [`RealPlaceSizes.depth_eq`](52-RealPlaceSizes.depth_eq.md#frag-3824f41d)
 - [`volume_le_of_subset_closedBall`](36-volume_le_of_subset_closedBall.md#frag-7fd8dc5a)
+- [`RealPlaceSizes.depth_eq`](52-RealPlaceSizes.depth_eq.md#frag-3824f41d)
 <!-- /frag:links -->
 
 <a id="frag-459cd71c"></a>
 ## 1 · `volume_closedBall_eq_ofReal_pi_mul_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2ac06d81292e noted=2ac06d81292e -->

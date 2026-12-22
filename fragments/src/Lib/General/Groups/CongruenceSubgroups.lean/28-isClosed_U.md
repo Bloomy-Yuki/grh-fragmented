@@ -38,18 +38,18 @@ content_hash: 6246ef7b485d
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`isCompact_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-bd9884a0) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`instance : CompactSpace (maxCompactU ε)`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-95c79a52) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`instance (J : Matrix n n R) [T2Space R] [LocallyCompactSpac…`, `instance (J : Matrix n n R) [PolishSpace R] : PolishSpace (…`](29-instance-J-Matrix-n-n-R-T2Space-R-LocallyCompactSp-and-1-more.md#frag-b43a9b79)
 - [`U.isClosedEmbedding_coe`](31-U.isClosedEmbedding_coe.md#frag-1ac513d7)
 - [`unitaryLevel_open_compact`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/10-unitaryLevel_open_compact.md#frag-36a33136) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
-- [`instance : CompactSpace (maxCompactU ε)`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-95c79a52) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
-- [`instance (J : Matrix n n R) [PolishSpace R] : PolishSpace (…`, `instance (J : Matrix n n R) [T2Space R] [LocallyCompactSpac…`](29-instance-J-Matrix-n-n-R-T2Space-R-LocallyCompactSp-and-1-more.md#frag-aca1f2ce)
-- [`isCompact_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-bd9884a0) · `src/Lib/Adelic/Unitary/Defs.lean`
 <!-- /frag:links -->
 
 <a id="frag-f301ab7c"></a>
 ## 1 · `isClosed_U` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d804ee399f93 noted=d804ee399f93 -->

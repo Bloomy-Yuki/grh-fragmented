@@ -41,8 +41,8 @@ content_hash: 346f0bc4bdce
 - [`hilbertSchmidtNorm_sq_eq_trace`, `inner_hilbertSchmidtVector`](03-hilbertSchmidtNorm_nonneg-and-5-more.md#frag-ff77a506)
 
 **Used by:**
-- [`HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sq_le`](../../Unfolding/Moments.lean/24-HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sq_le.md#frag-4bf8f366) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`sq_sum_hilbertSchmidtNorm_orthoProj_comp_le`](19-sq_sum_hilbertSchmidtNorm_orthoProj_comp_le.md#frag-8902e181)
+- [`HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sq_le`](../../Unfolding/Moments.lean/24-HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sq_le.md#frag-4bf8f366) · `src/New/Spanning/Unfolding/Moments.lean`
 <!-- /frag:links -->
 
 <a id="frag-41f97e48"></a>

@@ -46,7 +46,7 @@ content_hash: 2a4b8f38e51d
 ## 1 · `mulVec_eq_submatrix_mulVec_of_eq_zero_off` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c41539b98c8b noted=c41539b98c8b -->

@@ -54,8 +54,8 @@ content_hash: c1b3ccbaedd5
 - [`Space.pairTheta_move`](../FiniteAction.lean/26-Space.pairTheta_move.md#frag-3bd23593) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 
 **Used by:**
-- [`theta_arrowProduct`](../TwoEdges.lean/05-theta_arrowProduct.md#frag-0b3ab571) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`Modulus.exists_modKernel_flip`](18-Modulus.exists_modKernel_flip.md#frag-65f826fb)
+- [`theta_arrowProduct`](../TwoEdges.lean/05-theta_arrowProduct.md#frag-0b3ab571) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`exists_mul_thetaSmall_adjointDatum_eq_mul_integral`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/09-exists_mul_thetaSmall_adjointDatum_eq_mul_integral.md#frag-ee8078e2) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 

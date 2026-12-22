@@ -42,26 +42,26 @@ content_hash: 82ce48ffbee6
 - [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`rank_sq_mul_log_le`, `rank_add_le_cube`, `exponent_add_le_mul_sq_r`](12-exponent_add_le_mul_sq_r-and-3-more.md#frag-09a9168b)
+- [`scaledVolumeRatio_le`](07-scaledVolumeRatio_le.md#frag-b353b150)
 - [`exists_lowestKType_eq_ite`](10-exists_lowestKType_eq_ite.md#frag-345dc67e)
 - [`realPlaceSizes`](11-realPlaceSizes.md#frag-3612cfaa)
-- [`log_openCellConst`](../../Unfolding/FrameMass.lean/19-log_openCellConst.md#frag-45fa5633) · `src/New/Spanning/Unfolding/FrameMass.lean`
+- [`exponent_add_le_mul_sq_r`, `rank_add_le_cube`, `rank_sq_mul_log_le`](12-exponent_add_le_mul_sq_r-and-3-more.md#frag-e4676c5b)
 - [`filling`](17-filling.md#frag-4c42e12d)
+- [`card_besselSystem_le_add_pow`](../../Unfolding/FillingAdmissible.lean/06-card_besselSystem_le_add_pow.md#frag-b34dc5ff) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`relIndex_latticeStabilizer`](../../Unfolding/FillingAdmissible.lean/13-relIndex_latticeStabilizer.md#frag-4e38e5a9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`card_classes_eq_card_mul_pow_mul_mass`](../../Unfolding/FillingAdmissible.lean/14-card_classes_eq_card_mul_pow_mul_mass.md#frag-7becbf62) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`scaledSiegelConst_le`](../../Unfolding/FillingAdmissible.lean/21-scaledSiegelConst_le.md#frag-b270c61d) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`card_besselSystem_le_add_pow`](../../Unfolding/FillingAdmissible.lean/06-card_besselSystem_le_add_pow.md#frag-b34dc5ff) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`scaledVolumeRatio_le`](07-scaledVolumeRatio_le.md#frag-b353b150)
-- [`prod_frameMass_mul_openCellConst_eq`](../../Unfolding/FrameMass.lean/20-prod_frameMass_mul_openCellConst_eq.md#frag-b49c5dd7) · `src/New/Spanning/Unfolding/FrameMass.lean`
 - [`abs_log_mainSecondMoment_div_identitySecondMoment_sub_le`](../../Unfolding/FillingAdmissible.lean/24-abs_log_mainSecondMoment_div_identitySecondMoment_sub_le.md#frag-f46c6e45) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`instance : D.filling.IsAdmissible`](../../Unfolding/FillingAdmissible.lean/27-instance-D.filling.IsAdmissible.md#frag-f69222f3) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`log_openCellConst`](../../Unfolding/FrameMass.lean/19-log_openCellConst.md#frag-45fa5633) · `src/New/Spanning/Unfolding/FrameMass.lean`
+- [`prod_frameMass_mul_openCellConst_eq`](../../Unfolding/FrameMass.lean/20-prod_frameMass_mul_openCellConst_eq.md#frag-b49c5dd7) · `src/New/Spanning/Unfolding/FrameMass.lean`
 <!-- /frag:links -->
 
 <a id="frag-78f67a16"></a>
 ## 1 · `card_X₀` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=064d3258edad noted=064d3258edad -->

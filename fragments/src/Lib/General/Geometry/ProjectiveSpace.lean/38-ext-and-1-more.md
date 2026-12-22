@@ -42,8 +42,8 @@ content_hash: a56c18a90eb2
 - [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift`](../../../Shimura/ThetaGroup.lean/23-IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift.md#frag-1ec854a7) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`exists_isClosedImmersion`](40-exists_isClosedImmersion.md#frag-75e0fde6)
+- [`IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift`](../../../Shimura/ThetaGroup.lean/23-IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift.md#frag-1ec854a7) · `src/Lib/Shimura/ThetaGroup.lean`
 <!-- /frag:links -->
 
 <a id="frag-ee7eec6e"></a>

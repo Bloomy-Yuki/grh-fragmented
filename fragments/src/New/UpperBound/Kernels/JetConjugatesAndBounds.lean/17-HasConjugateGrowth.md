@@ -39,17 +39,17 @@ content_hash: 63c49f5d6fc0
 - [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`Parameters.norm_jet_le_of_isVacuumCombination`](30-Parameters.norm_jet_le_of_isVacuumCombination.md#frag-1462e8ae)
-- [`Parameters.hasConjugateGrowth_schurCoeffPoly`](33-Parameters.hasConjugateGrowth_schurCoeffPoly.md#frag-5e0976f3)
 - [`hasConjugateGrowth_of_isHomogeneous`](../DefiniteKernelSize.lean/10-hasConjugateGrowth_of_isHomogeneous.md#frag-5ffaf25e) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
 - [`Parameters.norm_jet_translate_le`](23-Parameters.norm_jet_translate_le.md#frag-bcf5ecc0)
+- [`Parameters.norm_jet_le_of_isVacuumCombination`](30-Parameters.norm_jet_le_of_isVacuumCombination.md#frag-2102e228)
+- [`Parameters.hasConjugateGrowth_schurCoeffPoly`](33-Parameters.hasConjugateGrowth_schurCoeffPoly.md#frag-5e0976f3)
 <!-- /frag:links -->
 
 <a id="frag-7b945cfd"></a>
 ## 1 · `HasConjugateGrowth` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=86842ae97e89 noted=86842ae97e89 -->

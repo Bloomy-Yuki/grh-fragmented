@@ -51,7 +51,7 @@ content_hash: 7b316e65e417
 ## 1 · `inner_eq_stdClassSum_gramForm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1b633359fc76 noted=1b633359fc76 -->

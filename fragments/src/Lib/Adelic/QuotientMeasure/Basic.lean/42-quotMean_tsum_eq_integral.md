@@ -41,8 +41,8 @@ content_hash: d16f402e4804
 - [`average_quotMeasure_eq_quotMean`](41-average_quotMeasure_eq_quotMean.md#frag-51bce845)
 
 **Used by:**
-- [`symm_homSource_zeroTerm_eq_integral`](../../../Weil/DualPair/MixedModel.lean/11-symm_homSource_zeroTerm_eq_integral.md#frag-61c4b827) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`isSelfAdjoint_quotMean_pow`](../../../Shimura/GoodReduction/GaussSums.lean/23-isSelfAdjoint_quotMean_pow.md#frag-7dd9efb0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`symm_homSource_zeroTerm_eq_integral`](../../../Weil/DualPair/MixedModel.lean/11-symm_homSource_zeroTerm_eq_integral.md#frag-61c4b827) · `src/Lib/Weil/DualPair/MixedModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-3719ad19"></a>

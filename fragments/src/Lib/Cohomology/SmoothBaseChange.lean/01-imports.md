@@ -35,16 +35,16 @@ content_hash: 42158ce9e023
 <!-- frag:links -->
 **Source:** [`src/Lib/Cohomology/SmoothBaseChange.lean` L2–58](../../../../../src/Lib/Cohomology/SmoothBaseChange.lean#L2-L58) · **File overview:** [SmoothBaseChange.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`](../ProjectiveLine/ConstantLineFormula.lean/README.md)
+- [`src/Lib/PadicComparison/Duality/GoodPairs.lean`](../../PadicComparison/Duality/GoodPairs.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-51abffb7"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=95d738321a3f noted=95d738321a3f -->
@@ -56,10 +56,7 @@ import Lib.PadicComparison.Duality.GoodPairs
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-70882dde"></a>

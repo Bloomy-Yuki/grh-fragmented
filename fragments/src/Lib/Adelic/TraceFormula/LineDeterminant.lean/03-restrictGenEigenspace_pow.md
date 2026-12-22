@@ -46,7 +46,7 @@ content_hash: fd3b7af003e4
 ## 1 · `restrictGenEigenspace_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6c0abd82ea7e noted=6c0abd82ea7e -->

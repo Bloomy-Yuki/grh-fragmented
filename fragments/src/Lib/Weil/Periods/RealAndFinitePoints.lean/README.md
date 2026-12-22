@@ -18,7 +18,7 @@
 | 6 | [`isMulRightInvariant_haar_besselReal_besselFin`](06-isMulRightInvariant_haar_besselReal_besselFin.md) | theorem | 118–136 | — | — | ⬜ | *not described yet* |
 | 7 | [`exists_integral_eq_mul_integral_besselReal`](07-exists_integral_eq_mul_integral_besselReal.md) | lemma | 139–191 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [BesselIntegral.lean](../BesselIntegral.lean/README.md) · [Equivariant.lean](../Equivariant.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Periods/BesselIntegral.lean`](../BesselIntegral.lean/README.md) · [`src/Lib/Weil/Periods/Equivariant.lean`](../Equivariant.lean/README.md)
 
-**Used by files:** [SeriesPeriod.lean](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/README.md)
+**Used by files:** [`src/New/Spanning/Unfolding/SeriesPeriod.lean`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/README.md)
 <!-- /frag:index -->

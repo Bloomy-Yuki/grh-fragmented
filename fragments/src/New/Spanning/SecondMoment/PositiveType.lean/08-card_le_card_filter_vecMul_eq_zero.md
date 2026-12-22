@@ -45,7 +45,7 @@ content_hash: 292e0a816ed4
 ## 1 · `card_le_card_filter_vecMul_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=763f0e69f772 noted=763f0e69f772 -->

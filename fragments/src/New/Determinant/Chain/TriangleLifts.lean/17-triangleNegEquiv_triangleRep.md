@@ -46,16 +46,16 @@ content_hash: bab9956f827b
 - [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1) · `src/New/UpperBound/Objects/Parameters.lean`
 
 **Used by:**
+- [`triangleRep_triangleNegEquiv_of_mem_triangleBaseLevel`](18-triangleBaseLevel_le_stdLevel-and-2-more.md#frag-f3f8a03b)
 - [`mem_triangleBase_of_inner_eq_inner_triangleFirstLift`](24-mem_triangleBase_of_inner_eq_inner_triangleFirstLift.md#frag-4c3da045)
 - [`exists_hasSum_triangleRallisTerm`](26-exists_hasSum_triangleRallisTerm.md#frag-dfffcffc)
-- [`triangleRep_triangleNegEquiv_of_mem_triangleBaseLevel`](18-triangleBaseLevel_le_stdLevel-and-2-more.md#frag-f3f8a03b)
 <!-- /frag:links -->
 
 <a id="frag-a970ef0e"></a>
 ## 1 · `triangleNegEquiv_triangleRep` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aa78990eb7c1 noted=aa78990eb7c1 -->

@@ -49,7 +49,7 @@ content_hash: e24f717f2671
 ## 1 · `gluingTuple_two_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a732156840dd noted=a732156840dd -->

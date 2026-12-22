@@ -41,16 +41,16 @@ content_hash: dc6bbd61ffef
 - [`ofSection_appLE`](16-ofSection_appLE.md#frag-2119961b)
 
 **Used by:**
+- [`ProjSpace.coordRatio_mul`](../ProjectiveSpace.lean/06-ProjSpace.coordRatio_mul.md#frag-c930eef1) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`of_affine`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/14-of_affine.md#frag-09ce8802) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`HolomorphicAt.exists_isJet`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/24-HolomorphicAt.exists_isJet.md#frag-6efe0559) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
-- [`ProjSpace.coordRatio_mul`](../ProjectiveSpace.lean/06-ProjSpace.coordRatio_mul.md#frag-c930eef1) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 <!-- /frag:links -->
 
 <a id="frag-604965af"></a>
 ## 1 · `ofSection_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e219a47ef57e noted=e219a47ef57e -->

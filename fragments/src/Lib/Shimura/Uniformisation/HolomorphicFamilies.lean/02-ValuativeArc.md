@@ -39,32 +39,32 @@ content_hash: 1a879eeae5bf
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`torsionPoint_comp`](../TorusModel.lean/14-torsionPoint_comp.md#frag-0064f977) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`π`](../TorusModel.lean/05-fragment.md#frag-052511df) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`exists_sections_of_translation_stable`](../../ArcExtension.lean/14-exists_sections_of_translation_stable.md#frag-23459141) · `src/Lib/Shimura/ArcExtension.lean`
-- [`New.ThetaObject.TorusModel.mem_map_span_of_periodic`](../../IntegralModel/UniversalFamily.lean/06-New.ThetaObject.TorusModel.mem_map_span_of_periodic.md#frag-296c3654) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-29ffcf85) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`code`](../TorusModel.lean/01-imports.md#frag-2c2eeff1) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`instance {S : Scheme} {F : Discrete κ ⥤ Over S} : HasLimit F`](../../IntegralModel/UniversalFamily.lean/12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-2c6b033e) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta`](../../IntegralModel/UniversalFamily.lean/05-New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta.md#frag-30b7a78e) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`thetaEval`](../../ArcExtension.lean/07-thetaEval.md#frag-357482b5) · `src/Lib/Shimura/ArcExtension.lean`
-- [`code`](../../ArcExtension.lean/15-commands.md#frag-3c7c5b8a) · `src/Lib/Shimura/ArcExtension.lean`
-- [`instance (V : ValuationSubring ℂ) : ValuativeArc V`, `code`, `instance : ValuativeArc ℂ`](03-instance-ValuativeArc-C-and-2-more.md#frag-4156daff)
-- [`ker_factors_of_points`](../../CongruenceRelation/KernelReduction.lean/04-ker_factors_of_points.md#frag-458d9968) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 - [`isSeparatingFamily_atGeneric_of_surjective`](../../ArcExtension.lean/03-isSeparatingFamily_atGeneric_of_surjective.md#frag-5cf8c1e4) · `src/Lib/Shimura/ArcExtension.lean`
-- [`atGeneric_comp_nsmul`](../../IntegralModel/UniversalFamily.lean/03-atGeneric_comp_nsmul.md#frag-6a167a1c) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`Uniformisation.atGeneric_add`](33-Uniformisation.atGeneric_add-and-3-more.md#frag-b78a1590)
+- [`thetaEval`](../../ArcExtension.lean/07-thetaEval.md#frag-357482b5) · `src/Lib/Shimura/ArcExtension.lean`
+- [`exists_sections_of_translation_stable`](../../ArcExtension.lean/14-exists_sections_of_translation_stable.md#frag-23459141) · `src/Lib/Shimura/ArcExtension.lean`
+- [commands](../../ArcExtension.lean/15-commands.md#frag-3c7c5b8a) · `src/Lib/Shimura/ArcExtension.lean`
+- [`ker_factors_of_points`](../../CongruenceRelation/KernelReduction.lean/04-ker_factors_of_points.md#frag-458d9968) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 - [`ker_factors_of_torsionPoint`](../../CongruenceRelation/KernelReduction.lean/08-ker_factors_of_torsionPoint.md#frag-b7cc78be) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
-- [`instance : IsSchemeTheoreticallyDominant ‹ValuativeArc O›.g…`](04-instance-IsSchemeTheoreticallyDominant-ValuativeArc-O-.g.md#frag-bd5c4f29)
+- [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-5022eb86) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`atGeneric_comp_nsmul`](../../IntegralModel/UniversalFamily.lean/03-atGeneric_comp_nsmul.md#frag-6a167a1c) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta`](../../IntegralModel/UniversalFamily.lean/05-New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta.md#frag-30b7a78e) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`New.ThetaObject.TorusModel.mem_map_span_of_periodic`](../../IntegralModel/UniversalFamily.lean/06-New.ThetaObject.TorusModel.mem_map_span_of_periodic.md#frag-296c3654) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp_eq`](../../IntegralModel/UniversalFamily.lean/10-New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp.md#frag-c0153338) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`instance {S : Scheme} {F : Discrete κ ⥤ Over S} : HasLimit F`](../../IntegralModel/UniversalFamily.lean/12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-2c6b033e) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [commands, `instance : ValuativeArc ℂ`, `instance (V : ValuationSubring ℂ) : ValuativeArc V`](03-instance-ValuativeArc-C-and-2-more.md#frag-afce509a)
+- [`instance : IsSchemeTheoreticallyDominant ‹ValuativeArc O›.g…`](04-instance-IsSchemeTheoreticallyDominant-ValuativeArc-O-.g.md#frag-bd5c4f29)
 - [`Uniformisation.linear_ext`](30-Uniformisation.linear_ext.md#frag-cc2da253)
+- [`Uniformisation.atGeneric_add`](33-Uniformisation.atGeneric_add-and-3-more.md#frag-b78a1590)
+- [commands](../TorusModel.lean/01-imports.md#frag-2c2eeff1) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`π`](../TorusModel.lean/05-fragment.md#frag-052511df) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`torsionPoint_comp`](../TorusModel.lean/14-torsionPoint_comp.md#frag-0064f977) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-b89c4b85"></a>
 ## 1 · `ValuativeArc` — class
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=64a944bcb0d1 noted=64a944bcb0d1 -->

@@ -54,7 +54,7 @@ content_hash: f8f1ea729afd
 ## 1 · `IsLiftGenerator.mono` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=305ced317f46 noted=305ced317f46 -->

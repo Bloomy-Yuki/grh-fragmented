@@ -48,8 +48,8 @@ content_hash: 3d774008b26e
 - [`mem_zmultiples_of_resH2_eq_zero`](04-mem_zmultiples_of_resH2_eq_zero.md#frag-deaccc0f)
 
 **Used by:**
-- [`DiscreteModule.local_duality_card_dvd`](../../LocalDuality/DualityInequality.lean/08-DiscreteModule.local_duality_card_dvd.md#frag-680ee79e) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 - [`card_mul_card_le_of_le_pairingAnnihilator`](../../LocalDuality/DualityInequality.lean/06-card_mul_card_le_of_le_pairingAnnihilator.md#frag-ad1bed37) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`DiscreteModule.local_duality_card_dvd`](../../LocalDuality/DualityInequality.lean/08-DiscreteModule.local_duality_card_dvd.md#frag-680ee79e) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 <!-- /frag:links -->
 
 <a id="frag-297924c4"></a>

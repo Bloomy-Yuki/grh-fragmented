@@ -47,7 +47,7 @@ content_hash: b31cb432ce86
 ## 1 · `belowPair` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=44c71159c2df noted=44c71159c2df -->

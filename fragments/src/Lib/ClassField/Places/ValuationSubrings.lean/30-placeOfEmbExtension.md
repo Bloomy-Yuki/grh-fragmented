@@ -41,17 +41,17 @@ content_hash: f11ebc2e7eb5
 - [`exists_placeOfEmb_extension`](29-exists_placeOfEmb_extension.md#frag-02732587)
 
 **Used by:**
-- [`placeOfEmbExtension_algebraMap`, `placeOfEmbExtension_mem_adjoin`, `valuation_comap_placeOfEmbExtension_isEquiv`, `continuous_placeOfEmbExtension`](31-continuous_placeOfEmbExtension-and-3-more.md#frag-0503caac)
-- [`norm_adeleExtension_le_one_iff`](../../../../New/Derivatives/Vacuum/Scale.lean/04-norm_adeleExtension_le_one_iff.md#frag-63628d72) · `src/New/Derivatives/Vacuum/Scale.lean`
 - [`adeleExtension_mem_intGL`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/02-adeleExtension_mem_intGL.md#frag-a008c91b) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`continuous_placeOfEmbExtension`, `placeOfEmbExtension_algebraMap`, `placeOfEmbExtension_mem_adjoin`, `valuation_comap_placeOfEmbExtension_isEquiv`](31-continuous_placeOfEmbExtension-and-3-more.md#frag-a04fc8aa)
 - [`adeleExtension`](32-adeleExtension.md#frag-f7d76440)
+- [`norm_adeleExtension_le_one_iff`](../../../../New/Derivatives/Vacuum/Scale.lean/04-norm_adeleExtension_le_one_iff.md#frag-63628d72) · `src/New/Derivatives/Vacuum/Scale.lean`
 <!-- /frag:links -->
 
 <a id="frag-5613266c"></a>
 ## 1 · `placeOfEmbExtension` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b7f4ecb7b833 noted=b7f4ecb7b833 -->

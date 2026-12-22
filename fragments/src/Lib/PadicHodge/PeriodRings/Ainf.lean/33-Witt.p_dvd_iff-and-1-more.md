@@ -40,22 +40,22 @@ content_hash: a439d35e4764
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`isUnit_algebraMap_wittCFlat_of_not_p_dvd`](41-isUnit_algebraMap_wittCFlat_of_not_p_dvd.md#frag-37f8c93a)
-- [`Ainf.isAdicComplete_span_pair`](65-Ainf.isAdicComplete_span_pair.md#frag-43a5810b)
-- [`Witt.exists_map_sub_mul_map_eq`](34-Witt.exists_map_sub_mul_map_eq.md#frag-6393ebdc)
 - [`pFlat_ne_zero`](../../../PadicComparison/Descent/TestCategory.lean/33-pFlat_ne_zero-and-2-more.md#frag-673a6bfc) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
-- [`Ainf.mem_radical_of_not_isUnit`](59-Ainf.mem_radical_of_not_isUnit.md#frag-6970afc5)
-- [`constantCoeff_mu_ne_zero`, `not_p_dvd_tau`, `not_p_dvd_xi`](50-not_p_dvd_tau-and-4-more.md#frag-6d2f389a)
+- [`Witt.exists_map_sub_mul_map_eq`](34-Witt.exists_map_sub_mul_map_eq.md#frag-6393ebdc)
+- [`isUnit_algebraMap_wittCFlat_of_not_p_dvd`](41-isUnit_algebraMap_wittCFlat_of_not_p_dvd.md#frag-37f8c93a)
 - [`associated_p_xi_sub_teichmuller`](47-associated_p_xi_sub_teichmuller.md#frag-a4f73b80)
-- [`mu_sq_dvd_smul_mu_sub`](../DeRhamPeriods.lean/04-mu_sq_dvd_smul_mu_sub.md#frag-a629c802) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
-- [`Ainf.prime_p`](58-tau_dvd_of_theta_frobEnd-and-1-more.md#frag-bbbbe592)
+- [`not_p_dvd_tau`, `constantCoeff_mu_ne_zero`, `not_p_dvd_xi`](50-not_p_dvd_tau-and-4-more.md#frag-90dbe19d)
 - [`pow_pow_dvd_constantCoeff_mu_of_eq_mul`](56-pow_pow_dvd_constantCoeff_mu_of_eq_mul.md#frag-f3189214)
-- [`toWittResidue_smul_of_isFrob`](49-toWittResidue_smul_of_isFrob.md#frag-4973fc70)
-- [`exists_det_ne_zero_and_mulVec_eq_coord`](../../Kisin/PeriodMatrixFrame.lean/04-exists_det_ne_zero_and_mulVec_eq_coord.md#frag-78206b79) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
-- [`isUnit_geom_sum`](../../Kisin/PeriodMatrixBasis.lean/03-isUnit_geom_sum.md#frag-9fc12a5d) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`Ainf.shiftDiff_surjective`](62-Ainf.shiftDiff_surjective.md#frag-c27b0121)
+- [`Ainf.prime_p`](58-tau_dvd_of_theta_frobEnd-and-1-more.md#frag-bbbbe592)
+- [`Ainf.mem_radical_of_not_isUnit`](59-Ainf.mem_radical_of_not_isUnit.md#frag-6970afc5)
+- [`Ainf.isAdicComplete_span_pair`](65-Ainf.isAdicComplete_span_pair.md#frag-43a5810b)
+- [`mu_sq_dvd_smul_mu_sub`](../DeRhamPeriods.lean/04-mu_sq_dvd_smul_mu_sub.md#frag-a629c802) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`isUnit_teichmuller_sub`](../../Kisin/KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-cfdeaa78) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`isUnit_geom_sum`](../../Kisin/PeriodMatrixBasis.lean/03-isUnit_geom_sum.md#frag-9fc12a5d) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`exists_det_ne_zero_and_mulVec_eq_coord`](../../Kisin/PeriodMatrixFrame.lean/04-exists_det_ne_zero_and_mulVec_eq_coord.md#frag-78206b79) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
 - [`toWittResidue_tau`](46-toWittResidue_tau.md#frag-dcfecabf)
+- [`toWittResidue_smul_of_isFrob`](49-toWittResidue_smul_of_isFrob.md#frag-4973fc70)
+- [`Ainf.shiftDiff_surjective`](62-Ainf.shiftDiff_surjective.md#frag-c27b0121)
 <!-- /frag:links -->
 
 <a id="frag-67fffd72"></a>

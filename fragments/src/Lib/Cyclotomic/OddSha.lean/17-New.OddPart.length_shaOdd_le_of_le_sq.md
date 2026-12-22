@@ -53,7 +53,7 @@ content_hash: e01f5a1f826d
 ## 1 · `New.OddPart.length_shaOdd_le_of_le_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fcd6ff98d90c noted=fcd6ff98d90c -->

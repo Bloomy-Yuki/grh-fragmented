@@ -41,9 +41,9 @@ content_hash: 0403099cfb10
 - [`New.continuous_meanError`](11-New.continuous_uncurry_shiftedTerm-and-1-more.md#frag-ee699cf0)
 
 **Used by:**
-- [`New.sub_one_mul_tsum_norm_mul_add_rpow`](21-New.sub_one_mul_tsum_norm_mul_add_rpow.md#frag-417f4ff1)
-- [`New.tsum_meanError_one`](17-New.tsum_meanError_one.md#frag-5420eb66)
 - [`New.hasSum_shiftedTerm`](15-New.hasSum_shiftedTerm.md#frag-c4948941)
+- [`New.tsum_meanError_one`](17-New.tsum_meanError_one.md#frag-5420eb66)
+- [`New.sub_one_mul_tsum_norm_mul_add_rpow`](21-New.sub_one_mul_tsum_norm_mul_add_rpow.md#frag-417f4ff1)
 - [`New.continuousWithinAt_regularPart`](19-New.continuousWithinAt_regularPart.md#frag-dabb0798)
 <!-- /frag:links -->
 

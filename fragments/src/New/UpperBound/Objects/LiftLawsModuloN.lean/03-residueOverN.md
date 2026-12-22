@@ -40,28 +40,28 @@ content_hash: 13eb7eb2e7ed
 - [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 
 **Used by:**
-- [`exists_class_star_idem_mul_mem_iff`](../../Seesaw/NeighbourLattice.lean/36-exists_class_star_idem_mul_mem_iff.md#frag-102554ab) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`idem_mul_residueOverN`, `residueOverN_apply`](04-residueOverN_apply-and-1-more.md#frag-15e3ab5b)
-- [`exists_add_neighbourTranslation_mem_iff`](../../Seesaw/NeighbourLattice.lean/37-exists_add_neighbourTranslation_mem_iff.md#frag-1ddcd613) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`neighbourTranslation`](../../Seesaw/NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-22d22ef7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`star_idem_mul_neighbour_add_translation`](../../Seesaw/NeighbourLattice.lean/35-star_idem_mul_neighbour_add_translation.md#frag-27f33dd7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`star_idem_mul_star_residueOverN`](../../Seesaw/NeighbourLattice.lean/34-star_idem_mul_star_residueOverN.md#frag-369ca06a) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`Seesaw.poleRow`, `Seesaw.poleColumn`](../Columns.lean/04-Seesaw.poleColumn-and-1-more.md#frag-36d675ae) · `src/New/UpperBound/Objects/Columns.lean`
-- [`sum_translate_eq_gluedDatum`](../Columns.lean/25-sum_translate_eq_gluedDatum.md#frag-3ffc7020) · `src/New/UpperBound/Objects/Columns.lean`
-- [`psiN`](11-diagNInv-and-2-more.md#frag-7b0eb44f)
-- [`exists_sub_mem_and_sub_star_mem_iff`](../Columns.lean/24-exists_sub_mem_and_sub_star_mem_iff.md#frag-82feb563) · `src/New/UpperBound/Objects/Columns.lean`
-- [`doubleLiftGluing_eq_sum_schrodingerOpAt`](../Columns.lean/26-doubleLiftGluing_eq_sum_schrodingerOpAt.md#frag-be15aa99) · `src/New/UpperBound/Objects/Columns.lean`
-- [`reduction_eq_iff_idem_mul_mem`](../Columns.lean/12-reduction_eq_iff_idem_mul_mem.md#frag-bf9652cc) · `src/New/UpperBound/Objects/Columns.lean`
-- [`star_residueOverN_mul_self`](../Columns.lean/22-star_residueOverN_mul_self.md#frag-de5e1b19) · `src/New/UpperBound/Objects/Columns.lean`
-- [`exists_sub_residueOverN_mem_iff`](../Columns.lean/21-exists_sub_residueOverN_mem_iff.md#frag-eb85693f) · `src/New/UpperBound/Objects/Columns.lean`
 - [`vacuumProjFinPart_gluedDoubleLiftDatum`](../../Divisibility/ChainDatumExpansion.lean/05-vacuumProjFinPart_gluedDoubleLiftDatum.md#frag-eee71051) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`Seesaw.poleColumn`, `Seesaw.poleRow`](../Columns.lean/04-Seesaw.poleColumn-and-1-more.md#frag-5def1ecb) · `src/New/UpperBound/Objects/Columns.lean`
+- [`reduction_eq_iff_idem_mul_mem`](../Columns.lean/12-reduction_eq_iff_idem_mul_mem.md#frag-bf9652cc) · `src/New/UpperBound/Objects/Columns.lean`
+- [`exists_sub_residueOverN_mem_iff`](../Columns.lean/21-exists_sub_residueOverN_mem_iff.md#frag-fe2dfbc6) · `src/New/UpperBound/Objects/Columns.lean`
+- [`star_residueOverN_mul_self`](../Columns.lean/22-star_residueOverN_mul_self.md#frag-de5e1b19) · `src/New/UpperBound/Objects/Columns.lean`
+- [`exists_sub_mem_and_sub_star_mem_iff`](../Columns.lean/24-exists_sub_mem_and_sub_star_mem_iff.md#frag-82feb563) · `src/New/UpperBound/Objects/Columns.lean`
+- [`sum_translate_eq_gluedDatum`](../Columns.lean/25-sum_translate_eq_gluedDatum.md#frag-3ffc7020) · `src/New/UpperBound/Objects/Columns.lean`
+- [`doubleLiftGluing_eq_sum_schrodingerOpAt`](../Columns.lean/26-doubleLiftGluing_eq_sum_schrodingerOpAt.md#frag-be15aa99) · `src/New/UpperBound/Objects/Columns.lean`
+- [`residueOverN_apply`, `idem_mul_residueOverN`](04-residueOverN_apply-and-1-more.md#frag-7ba09972)
+- [`psiN`](11-diagNInv-and-2-more.md#frag-7b0eb44f)
+- [`neighbourTranslation`](../../Seesaw/NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-22d22ef7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`star_idem_mul_star_residueOverN`](../../Seesaw/NeighbourLattice.lean/34-star_idem_mul_star_residueOverN.md#frag-369ca06a) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`star_idem_mul_neighbour_add_translation`](../../Seesaw/NeighbourLattice.lean/35-star_idem_mul_neighbour_add_translation.md#frag-27f33dd7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`exists_class_star_idem_mul_mem_iff`](../../Seesaw/NeighbourLattice.lean/36-exists_class_star_idem_mul_mem_iff.md#frag-102554ab) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`exists_add_neighbourTranslation_mem_iff`](../../Seesaw/NeighbourLattice.lean/37-exists_add_neighbourTranslation_mem_iff.md#frag-1ddcd613) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-9edd5532"></a>
 ## 1 · `residueOverN` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8bab13f35dc1 noted=8bab13f35dc1 -->

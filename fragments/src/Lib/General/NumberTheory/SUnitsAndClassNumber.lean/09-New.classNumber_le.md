@@ -39,10 +39,10 @@ content_hash: 8fe8de965d0e
 - [`New.minkowski_bound_le_two_pow_mul_discr`](08-New.minkowski_bound_le_two_pow_mul_discr.md#frag-5d96096f)
 
 **Used by:**
+- [`New.OddPart.classNumber_mul_index_idelesPowAt_le`](../../../Cyclotomic/OddSha.lean/03-New.OddPart.classNumber_mul_index_idelesPowAt_le.md#frag-9584a4e5) · `src/Lib/Cyclotomic/OddSha.lean`
 - [`Parameters.IsLargeScale`](../../../../New/Reduction/Data/Existence.lean/27-Parameters.IsLargeScale.md#frag-07088e63) · `src/New/Reduction/Data/Existence.lean`
 - [`Parameters.exists_eventually_isLargeScale`](../../../../New/Reduction/Data/Existence.lean/28-Parameters.exists_eventually_isLargeScale.md#frag-2bf3731b) · `src/New/Reduction/Data/Existence.lean`
 - [`log_classNumber_le`](../../../../New/Reduction/Data/Sizes.lean/10-log_classNumber_le.md#frag-448f9b2e) · `src/New/Reduction/Data/Sizes.lean`
-- [`New.OddPart.classNumber_mul_index_idelesPowAt_le`](../../../Cyclotomic/OddSha.lean/03-New.OddPart.classNumber_mul_index_idelesPowAt_le.md#frag-9584a4e5) · `src/Lib/Cyclotomic/OddSha.lean`
 <!-- /frag:links -->
 
 <a id="frag-e2365930"></a>

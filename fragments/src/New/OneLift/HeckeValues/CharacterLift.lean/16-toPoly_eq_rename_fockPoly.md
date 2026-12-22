@@ -50,9 +50,9 @@ content_hash: 8ebc39f808f7
 - [`New.weylRep`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 
 **Used by:**
+- [`New.Rows.exists_int_weylRep_invariant_fockPoly_eq_smul_monomial`](../../ComparisonOperator/ExchangeData.lean/36-New.Rows.exists_int_weylRep_invariant_fockPoly_eq_smul_monom.md#frag-d2ad0da4) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`fockPoly_eq_schurCoeffPoly`](17-fockPoly_eq_schurCoeffPoly.md#frag-1a55a7a9)
 - [`LValueData.fockPairing_fockPoly_highestVector`](../CharacterLiftNorm.lean/13-LValueData.fockPairing_fockPoly_highestVector.md#frag-77d691e1) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`New.Rows.exists_int_weylRep_invariant_fockPoly_eq_smul_monomial`](../../ComparisonOperator/ExchangeData.lean/36-New.Rows.exists_int_weylRep_invariant_fockPoly_eq_smul_monom.md#frag-d2ad0da4) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 <!-- /frag:links -->
 
 <a id="frag-b6d41095"></a>

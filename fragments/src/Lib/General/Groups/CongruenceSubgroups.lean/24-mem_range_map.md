@@ -42,11 +42,11 @@ content_hash: e8984a6006a7
 - [`mem_U`](20-mem_U.md#frag-a5e5dfa5)
 
 **Used by:**
-- [`mem_stdRatPoints_iff`](../../../SiegelWeil/Mass.lean/02-mem_stdRatPoints_iff.md#frag-12518062) · `src/Lib/SiegelWeil/Mass.lean`
 - [`mem_Gamma_iff_range`](../../../Adelic/Unitary/RationalPoints.lean/07-mem_Gamma_iff_range.md#frag-18112665) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
-- [`exists_map_eq_of_mem_latticeStabilizer`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/29-exists_map_eq_of_mem_latticeStabilizer.md#frag-6d185361) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`New.cocyclesSplit_and_isMatchingPair_of_congruence`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/10-New.cocyclesSplit_and_isMatchingPair_of_congruence.md#frag-8fae5c43) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`New.isBaseChangeMaps`](../../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/17-New.isBaseChangeMaps.md#frag-95edbb38) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`mem_stdRatPoints_iff`](../../../SiegelWeil/Mass.lean/02-mem_stdRatPoints_iff.md#frag-12518062) · `src/Lib/SiegelWeil/Mass.lean`
+- [`exists_map_eq_of_mem_latticeStabilizer`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/29-exists_map_eq_of_mem_latticeStabilizer.md#frag-6d185361) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`mem_reducedImage_iff_forall_place`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/20-mem_reducedImage_iff_forall_place.md#frag-fc878362) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: e8984a6006a7
 ## 1 · `mem_range_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c01708713d47 noted=c01708713d47 -->

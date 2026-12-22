@@ -35,16 +35,16 @@ content_hash: a478b6d21aec
 <!-- frag:links -->
 **Source:** [`src/New/UpperBound/Size/ClassCount.lean` L2–38](../../../../../../src/New/UpperBound/Size/ClassCount.lean#L2-L38) · **File overview:** [ClassCount.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Spanning/RemainingTerms/Box.lean`](../../../Spanning/RemainingTerms/Box.lean/README.md)
+- [`src/New/UpperBound/Size/ShortColumns.lean`](../ShortColumns.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-107590f7"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6180a8eab295 noted=6180a8eab295 -->
@@ -56,10 +56,7 @@ import New.UpperBound.Size.ShortColumns
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-5bc45c92"></a>

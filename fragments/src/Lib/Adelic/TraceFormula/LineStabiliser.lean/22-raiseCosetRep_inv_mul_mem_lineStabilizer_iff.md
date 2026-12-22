@@ -54,7 +54,7 @@ content_hash: e5355de8bb49
 ## 1 · `raiseCosetRep_inv_mul_mem_lineStabilizer_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1c4869fe7cb8 noted=1c4869fe7cb8 -->

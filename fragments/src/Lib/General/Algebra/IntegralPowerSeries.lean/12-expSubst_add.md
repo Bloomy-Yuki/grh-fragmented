@@ -39,12 +39,12 @@ content_hash: fd7b879ba4af
 - [`expSubst`](10-expSubst.md#frag-cf0d0d23)
 
 **Used by:**
-- [`expSubst_sub_rescale_eq`](../../../CM/Integrality/LogTheta.lean/12-expSubst_sub_rescale_eq.md#frag-3fec045b) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`HasNormalForm.of_dvd_sub`](../../../../New/Derivatives/Divisibility/NormalForm.lean/09-HasNormalForm.of_dvd_sub.md#frag-4c27af73) · `src/New/Derivatives/Divisibility/NormalForm.lean`
 - [`expSubst_mul_expSubst_neg_eq_one`](../../../CM/Integrality/LogTheta.lean/06-expSubst_mul_expSubst_neg_eq_one-and-2-more.md#frag-6918074d) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`expSubst_sub_rescale_eq`](../../../CM/Integrality/LogTheta.lean/12-expSubst_sub_rescale_eq.md#frag-3fec045b) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`expSubst_sum`](13-expSubst_sum-and-1-more.md#frag-a42980bf)
-- [`exists_rescale_theta_eq_mul_expSubst`](../../../../New/Derivatives/FormalGroup/Exponent.lean/16-exists_rescale_theta_eq_mul_expSubst.md#frag-c0dbd609) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`expSubst_logOf`](../SeriesBounds.lean/06-expSubst_logOf.md#frag-f5702033) · `src/Lib/General/Algebra/SeriesBounds.lean`
+- [`HasNormalForm.of_dvd_sub`](../../../../New/Derivatives/Divisibility/NormalForm.lean/09-HasNormalForm.of_dvd_sub.md#frag-4c27af73) · `src/New/Derivatives/Divisibility/NormalForm.lean`
+- [`exists_rescale_theta_eq_mul_expSubst`](../../../../New/Derivatives/FormalGroup/Exponent.lean/16-exists_rescale_theta_eq_mul_expSubst.md#frag-c0dbd609) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 <!-- /frag:links -->
 
 <a id="frag-2cb94f33"></a>

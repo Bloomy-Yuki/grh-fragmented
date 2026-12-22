@@ -49,8 +49,8 @@ content_hash: cb069e4e46f6
 - [`lintegral_pi_prod`](../../../../Lib/General/Measure/IntegralOperators.lean/11-lintegral_pi_prod.md#frag-7af62d43) · `src/Lib/General/Measure/IntegralOperators.lean`
 
 **Used by:**
-- [`tsum_lintegral_classCutoff_mul_majorant_le`](21-tsum_lintegral_classCutoff_mul_majorant_le.md#frag-27a6341d)
 - [`lintegral_classCutoff_mul_sq_le`](../../RemainingTerms/SchurTest.lean/09-lintegral_classCutoff_mul_sq_le.md#frag-d20a1183) · `src/New/Spanning/RemainingTerms/SchurTest.lean`
+- [`tsum_lintegral_classCutoff_mul_majorant_le`](21-tsum_lintegral_classCutoff_mul_majorant_le.md#frag-27a6341d)
 <!-- /frag:links -->
 
 <a id="frag-5b09ee2c"></a>

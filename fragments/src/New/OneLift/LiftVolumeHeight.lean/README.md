@@ -40,7 +40,7 @@
 | 28 | [`mFoldTwist_one_pow`](28-mFoldTwist_one_pow.md) | lemma | 761–765 | — | — | ⬜ | *not described yet* |
 | 29 | [`heightLe_liftDeterminant_ratio`](29-heightLe_liftDeterminant_ratio.md) | lemma | 768–828 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [GluingMaps.lean](../ComparisonOperator/GluingMaps.lean/README.md) · [TwistedValueHeights.lean](../HeckeValues/TwistedValueHeights.lean/README.md)
+**Uses files:** [`src/New/OneLift/ComparisonOperator/GluingMaps.lean`](../ComparisonOperator/GluingMaps.lean/README.md) · [`src/New/OneLift/HeckeValues/TwistedValueHeights.lean`](../HeckeValues/TwistedValueHeights.lean/README.md)
 
-**Used by files:** [LongForms.lean](../../Determinant/Twist/LongForms.lean/README.md)
+**Used by files:** [`src/New/Determinant/Twist/LongForms.lean`](../../Determinant/Twist/LongForms.lean/README.md)
 <!-- /frag:index -->

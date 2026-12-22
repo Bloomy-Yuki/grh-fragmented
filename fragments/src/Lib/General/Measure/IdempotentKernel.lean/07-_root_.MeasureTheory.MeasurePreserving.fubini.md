@@ -44,7 +44,7 @@ content_hash: f583a72b7abd
 ## 1 · `_root_.MeasureTheory.MeasurePreserving.fubini` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0ca08ae16df6 noted=0ca08ae16df6 -->

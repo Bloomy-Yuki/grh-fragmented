@@ -35,16 +35,16 @@ content_hash: 2311baf85e42
 <!-- frag:links -->
 **Source:** [`src/New/OneLift/ComparisonOperator/LineCoordinates.lean` L2–54](../../../../../../src/New/OneLift/ComparisonOperator/LineCoordinates.lean#L2-L54) · **File overview:** [LineCoordinates.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/OneLift/ComparisonOperator/DeterminantProducts.lean`](../DeterminantProducts.lean/README.md)
+- [`src/New/OneLift/ComparisonOperator/GluedLattices.lean`](../GluedLattices.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-9affa2e0"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d0d927bda908 noted=d0d927bda908 -->
@@ -56,10 +56,7 @@ import New.OneLift.ComparisonOperator.GluedLattices
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-178c96dc"></a>

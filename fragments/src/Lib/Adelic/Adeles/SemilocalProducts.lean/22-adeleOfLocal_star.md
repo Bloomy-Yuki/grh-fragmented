@@ -46,19 +46,19 @@ content_hash: bb0e13a9e8ad
 - [`star_idem`](../Basic.lean/77-coe_star_O-and-3-more.md#frag-a94dbaf5) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`adelicFrequency`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/02-adelicFrequency.md#frag-172480d5) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`charOnPlaces_add_star`](../../../../New/Spanning/MainTerm/FillingLevel.lean/21-charOnPlaces_add_star.md#frag-405bc65b) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 - [`exists_isIntegralOff_toPlaces_eq`](../../../../New/Spanning/MainTerm/FillingLevel.lean/10-exists_isIntegralOff_toPlaces_eq.md#frag-47cee502) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`ψf_quadric_eq_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/07-f_quadric_eq_mul.md#frag-5124fedd) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`ψf_adelicFrequency_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/06-f_adelicFrequency_mul.md#frag-d27a4647) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`charOnPlaces_add_star`](../../../../New/Spanning/MainTerm/FillingLevel.lean/21-charOnPlaces_add_star.md#frag-405bc65b) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 - [`isStarStable_integralOff`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/08-isStarStable_integralOff.md#frag-fe9ac974) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`adelicFrequency`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/02-adelicFrequency.md#frag-172480d5) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`ψf_adelicFrequency_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/06-f_adelicFrequency_mul.md#frag-d27a4647) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`ψf_quadric_eq_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/07-f_quadric_eq_mul.md#frag-5124fedd) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-3f271a0f"></a>
 ## 1 · `adeleOfLocal_star` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=73a38ce09684 noted=73a38ce09684 -->

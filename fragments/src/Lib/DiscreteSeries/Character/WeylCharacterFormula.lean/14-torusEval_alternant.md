@@ -41,17 +41,17 @@ content_hash: 77456a1e918a
 
 **Used by:**
 - [`New.Orbital.exists_alternant_eq_rootProd_mul`](../MultiplicityOrbitalIntegral.lean/13-New.Orbital.exists_alternant_eq_rootProd_mul.md#frag-6645ebec) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`torusEval_rootProd_mul_kTypeChar_eq_alternant`](37-torusEval_rootProd_mul_kTypeChar_eq_alternant.md#frag-8ef09ae2)
 - [`torusEval_rootProd_mul`](../MultiplicityOrbitalIntegral.lean/16-torusEval_rootProd_mul.md#frag-99ea008c) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`New.weyl_dimension_formula`](42-New.weyl_dimension_formula.md#frag-d84c5278)
 - [`isWeylAntisymm_alternant`](20-isWeylAntisymm_alternant.md#frag-e22e029a)
+- [`torusEval_rootProd_mul_kTypeChar_eq_alternant`](37-torusEval_rootProd_mul_kTypeChar_eq_alternant.md#frag-8ef09ae2)
+- [`New.weyl_dimension_formula`](42-New.weyl_dimension_formula.md#frag-d84c5278)
 <!-- /frag:links -->
 
 <a id="frag-a18df422"></a>
 ## 1 · `torusEval_alternant` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e248600b3562 noted=e248600b3562 -->

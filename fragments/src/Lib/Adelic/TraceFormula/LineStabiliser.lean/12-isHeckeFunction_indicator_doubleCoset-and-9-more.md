@@ -71,20 +71,20 @@ content_hash: d0597d0a4c53
 - [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`asAlgebraHom_lineHeckeLower`, `lineRaise_mem`, `lineLower_mem`, `asAlgebraHom_lineHecke`](25-asAlgebraHom_lineHecke-and-4-more.md#frag-000c1e75)
+- [`asAlgebraHom_lineHecke`, `asAlgebraHom_lineHeckeLower`, `lineRaise_mem`, `lineLower_mem`](25-asAlgebraHom_lineHecke-and-4-more.md#frag-64934aab)
 - [`lineHecke_pow_mem_spanOn`](44-lineHecke_pow_mem_spanOn.md#frag-da465f19)
+- [`conj_lineElement_mem_lineStabilizer_iff`](14-conj_lineElement_mem_lineStabilizer_iff.md#frag-bcf7356e)
 - [`keepsLineMod_lineElement`](41-keepsLineMod_lineElement.md#frag-9a1b0405)
 - [`keepsLineMod_of_mem_doubleCoset`](42-keepsLineMod_of_mem_doubleCoset.md#frag-9d1f3426)
-- [`conj_lineElement_mem_lineStabilizer_iff`](14-conj_lineElement_mem_lineStabilizer_iff.md#frag-bcf7356e)
 - [`keepsLineMod_of_mem`](40-KeepsLineMod.mul-and-2-more.md#frag-f4db41c8)
-- [`mul_inv_mem_hyperplaneStabilizer`, `inv_mul_mem_lineStabilizer`, `mem_hyperplaneStabilizer`, `mem_lineStabilizer`](13-mem_lineStabilizer-and-6-more.md#frag-2d6b7d1e)
+- [`inv_mul_mem_lineStabilizer`, `mul_inv_mem_hyperplaneStabilizer`, `mem_lineStabilizer`, `mem_hyperplaneStabilizer`](13-mem_lineStabilizer-and-6-more.md#frag-4b28f9cf)
 - [`apply_lineTranslate`](28-apply_lineTranslate.md#frag-63b040ad)
 - [`sphericalMean_mem`](31-sphericalMean_mem.md#frag-aec856c2)
 - [`sphericalMean_apply_translate`](32-sphericalMean_apply_translate.md#frag-d1de46c8)
-- [`lineRaise_eq_sum`](33-lineRaise_eq_sum.md#frag-9b56f469)
 - [`raiseCosetRep_mem_doubleCoset`](19-raiseCosetRep_mem_doubleCoset.md#frag-a2755da9)
-- [`lineLower_eq_sum`](34-lineLower_eq_sum.md#frag-3a756ed6)
+- [`lineRaise_eq_sum`](33-lineRaise_eq_sum.md#frag-9b56f469)
 - [`lowerCosetRep_mem_doubleCoset`](20-lowerCosetRep_mem_doubleCoset.md#frag-6d0100ca)
+- [`lineLower_eq_sum`](34-lineLower_eq_sum.md#frag-3a756ed6)
 <!-- /frag:links -->
 
 <a id="frag-b081c7c2"></a>

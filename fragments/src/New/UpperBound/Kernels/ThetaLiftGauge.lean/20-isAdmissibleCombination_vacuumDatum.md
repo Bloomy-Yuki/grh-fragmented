@@ -56,7 +56,7 @@ content_hash: e380cd5b3f98
 ## 1 · `isAdmissibleCombination_vacuumDatum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c9c8b83d9d58 noted=c9c8b83d9d58 -->

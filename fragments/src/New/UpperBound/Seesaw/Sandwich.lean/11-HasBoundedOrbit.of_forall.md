@@ -55,7 +55,7 @@ content_hash: fd5a4948d285
 ## 1 · `HasBoundedOrbit.of_forall` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=71d0510cb2e2 noted=71d0510cb2e2 -->

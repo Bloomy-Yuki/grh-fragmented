@@ -52,8 +52,8 @@ content_hash: dbf898826036
 - [`theta_tau_ne_zero`](../PeriodRings/Ainf.lean/43-frobEnd_bijective-and-6-more.md#frag-271a7814) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`pow_smul_mem_span_of_unit`](14-pow_smul_mem_span_of_unit.md#frag-39efb3bc)
 - [`tau_mul_z_dvd_smul_sub`](08-tau_mul_z_dvd_smul_sub.md#frag-46ea0f34)
+- [`pow_smul_mem_span_of_unit`](14-pow_smul_mem_span_of_unit.md#frag-39efb3bc)
 - [`exists_ev_eq_frobEnd_pow`](16-exists_ev_eq_frobEnd_pow.md#frag-1bc559e6)
 - [`exists_z_pow_eq`](09-exists_z_pow_eq.md#frag-72d0a6aa)
 - [`tau_pow_mul_z_pow_dvd_of_dvd_E_pow_mul`](03-tau_pow_mul_z_pow_dvd_of_dvd_E_pow_mul.md#frag-1dc0986e)

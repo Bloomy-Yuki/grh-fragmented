@@ -35,16 +35,16 @@ content_hash: 4c535903e1ef
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/TraceFormula/TestFunction.lean` L2–43](../../../../../../src/Lib/Shimura/TraceFormula/TestFunction.lean#L2-L43) · **File overview:** [TestFunction.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`](../../../LocalGL/Iwahori/QuadraticRelation.lean/README.md)
+- [`src/Lib/Shimura/HeckeTower/Model.lean`](../../HeckeTower/Model.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-8c90f851"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=883a146c7420 noted=883a146c7420 -->
@@ -56,10 +56,7 @@ import Lib.Shimura.HeckeTower.Model
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-22cb5ca0"></a>

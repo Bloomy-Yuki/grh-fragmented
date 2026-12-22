@@ -39,21 +39,21 @@ content_hash: 873cb067c315
 - [`universalChar`](03-universalChar.md#frag-c545f587)
 
 **Used by:**
-- [`exists_monoidHom_smul_eq_pointTwist_smul`](../Untied.lean/17-exists_monoidHom_smul_eq_pointTwist_smul.md#frag-22e6f719) · `src/New/Congruences/Selmer/Untied.lean`
-- [`IsTiedPrimes.frob_sub_one_smul_eq`](../Untied.lean/19-IsTiedPrimes.frob_sub_one_smul_eq.md#frag-2dc06e59) · `src/New/Congruences/Selmer/Untied.lean`
-- [`pointTwist_smul_eq_self`](20-pointTwist_smul_eq_self.md#frag-55cc0398)
-- [`selmerAtPoint_zero`](../Untied.lean/13-selmerAtPoint_zero.md#frag-68d8e465) · `src/New/Congruences/Selmer/Untied.lean`
 - [`coe_twistRep_pointChar`](../Line.lean/10-coe_twistRep_pointChar.md#frag-94f36259) · `src/New/Congruences/Selmer/Line.lean`
-- [`IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine`](../Untied.lean/20-IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine.md#frag-9a2e59b0) · `src/New/Congruences/Selmer/Untied.lean`
+- [`pointTwist_smul_eq_self`](20-pointTwist_smul_eq_self.md#frag-55cc0398)
 - [`selmerAtPoint`](21-selmerAtPoint.md#frag-c29df41b)
 - [`exists_matrix_selmerAtPoint_equiv`](22-exists_matrix_selmerAtPoint_equiv.md#frag-e513c2c1)
+- [`selmerAtPoint_zero`](../Untied.lean/13-selmerAtPoint_zero.md#frag-68d8e465) · `src/New/Congruences/Selmer/Untied.lean`
+- [`exists_monoidHom_smul_eq_pointTwist_smul`](../Untied.lean/17-exists_monoidHom_smul_eq_pointTwist_smul.md#frag-b4fd9bd7) · `src/New/Congruences/Selmer/Untied.lean`
+- [`IsTiedPrimes.frob_sub_one_smul_eq`](../Untied.lean/19-IsTiedPrimes.frob_sub_one_smul_eq.md#frag-c05b0b52) · `src/New/Congruences/Selmer/Untied.lean`
+- [`IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine`](../Untied.lean/20-IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine.md#frag-9a2e59b0) · `src/New/Congruences/Selmer/Untied.lean`
 <!-- /frag:links -->
 
 <a id="frag-8d4205f5"></a>
 ## 1 · `pointTwist` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=698dbc887f03 noted=698dbc887f03 -->

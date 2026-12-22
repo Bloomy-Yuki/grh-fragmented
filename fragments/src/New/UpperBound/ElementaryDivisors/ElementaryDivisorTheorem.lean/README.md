@@ -59,7 +59,7 @@
 | 47 | [`elementary_divisors`](47-elementary_divisors.md) | theorem | 1236–1293 | — | — | ⬜ | *not described yet* |
 | 48 | [`elementary_divisors_length`](48-elementary_divisors_length.md) | theorem | 1296–1330 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Colength.lean](../../../Reduction/Lattices/Colength.lean/README.md) · [AveragingMap.lean](../AveragingMap.lean/README.md) · [DefectCount.lean](../DefectCount.lean/README.md) · [Depth.lean](../Depth.lean/README.md)
+**Uses files:** [`src/New/Reduction/Lattices/Colength.lean`](../../../Reduction/Lattices/Colength.lean/README.md) · [`src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`](../AveragingMap.lean/README.md) · [`src/New/UpperBound/ElementaryDivisors/DefectCount.lean`](../DefectCount.lean/README.md) · [`src/New/UpperBound/ElementaryDivisors/Depth.lean`](../Depth.lean/README.md)
 
-**Used by files:** [HeckeEdges.lean](../../Divisibility/HeckeEdges.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Divisibility/HeckeEdges.lean`](../../Divisibility/HeckeEdges.lean/README.md)
 <!-- /frag:index -->

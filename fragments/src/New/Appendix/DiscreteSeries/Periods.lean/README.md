@@ -33,7 +33,7 @@
 | 21 | [`measure_large_ball_le_pow_mul_small_ball`](21-measure_large_ball_le_pow_mul_small_ball.md) | lemma | 499–515 | — | — | ⬜ | *not described yet* |
 | 22 | [`IsLaplaceDatum.laplace_method`](22-IsLaplaceDatum.laplace_method.md) | theorem | 518–585 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [BlockEmbeddings.lean](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/README.md) · [GaussianShape.lean](../GaussianShape.lean/README.md) · [Localization.lean](../Localization.lean/README.md)
+**Uses files:** [`src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/README.md) · [`src/New/Appendix/DiscreteSeries/GaussianShape.lean`](../GaussianShape.lean/README.md) · [`src/New/Appendix/DiscreteSeries/Localization.lean`](../Localization.lean/README.md)
 
-**Used by files:** [PositionGroup.lean](../PositionGroup.lean/README.md)
+**Used by files:** [`src/New/Appendix/DiscreteSeries/PositionGroup.lean`](../PositionGroup.lean/README.md)
 <!-- /frag:index -->

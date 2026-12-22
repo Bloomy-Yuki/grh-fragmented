@@ -40,18 +40,18 @@ content_hash: 69b960578b4a
 - [`analyticAt_entireL`](../../EntireLFunction.lean/07-analyticAt_entireL.md#frag-c5aec307) · `src/Lib/Analytic/EntireLFunction.lean`
 
 **Used by:**
+- [`norm_regularL_le_linear`](14-norm_regularL_le_linear.md#frag-d5772c11)
+- [`norm_regularL_le_sq`](16-norm_regularL_le_sq.md#frag-f47e8e61)
 - [`norm_deriv_regularL_le`](17-norm_deriv_regularL_le.md#frag-37480493)
 - [`eventually_le_norm_regularL`](../ZeroFreeRegion.lean/02-eventually_le_norm_regularL.md#frag-9deb8c73) · `src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`
 - [`norm_logDeriv_regularL_le`](../ZeroFreeRegion.lean/05-norm_logDeriv_regularL_le.md#frag-bafd6b2f) · `src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`
-- [`norm_regularL_le_linear`](14-norm_regularL_le_linear.md#frag-d5772c11)
-- [`norm_regularL_le_sq`](16-norm_regularL_le_sq.md#frag-f47e8e61)
 <!-- /frag:links -->
 
 <a id="frag-cf1ee719"></a>
 ## 1 · `differentiableAt_regularL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7b4bfcf140b5 noted=7b4bfcf140b5 -->

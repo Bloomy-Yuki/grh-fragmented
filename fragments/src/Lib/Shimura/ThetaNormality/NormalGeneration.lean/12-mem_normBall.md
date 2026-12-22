@@ -43,13 +43,13 @@ content_hash: a416f1944c7d
 - [`bddAbove_of_mem_sizes`](../../GoodReduction/TorsionSizes.lean/15-bddAbove_of_mem_sizes.md#frag-7012737d) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 
 **Used by:**
-- [`mem_of_mem_normBall`](16-mem_of_mem_normBall.md#frag-2d66ed40)
 - [`formSpan_eq_normBall`](../../ThetaModuli/PELThetaTori.lean/55-formSpan_eq_normBall.md#frag-2fb028aa) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`exists_eq_smul_normBall`](19-exists_eq_smul_normBall.md#frag-475abc37)
 - [`exists_smul_thetaNorm_eq`](15-exists_smul_thetaNorm_eq.md#frag-7854ec3b)
+- [`mem_of_mem_normBall`](16-mem_of_mem_normBall.md#frag-2d66ed40)
 - [`normBall_pow`](17-normBall_pow.md#frag-a54f86c3)
-- [`thetaNorm_lt_iff_coords`](21-thetaNorm_lt_iff_coords.md#frag-ad73dda4)
+- [`exists_eq_smul_normBall`](19-exists_eq_smul_normBall.md#frag-475abc37)
 - [`finrank_reduction_eq`](20-finrank_reduction_eq.md#frag-ebc8f664)
+- [`thetaNorm_lt_iff_coords`](21-thetaNorm_lt_iff_coords.md#frag-ad73dda4)
 <!-- /frag:links -->
 
 <a id="frag-f79cb8bf"></a>

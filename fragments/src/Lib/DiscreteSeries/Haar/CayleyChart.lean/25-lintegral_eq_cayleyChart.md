@@ -44,10 +44,10 @@ content_hash: aad3df42cb9b
 - [`measurableSet_det_cayleyDenom_ne_zero`](19-volU_pos-and-4-more.md#frag-0815c5af)
 
 **Used by:**
-- [`Haar.lintegral_chart_rotate_le`](30-Haar.lintegral_chart_rotate_le.md#frag-40203937)
 - [`lintegral_openOrbit_le`](../../FlenstedJensen/FlagDensities.lean/15-lintegral_openOrbit_le.md#frag-635e19c3) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`instance : (volume (α`](33-instance-volume.md#frag-7b474883)
+- [`Haar.lintegral_chart_rotate_le`](30-Haar.lintegral_chart_rotate_le.md#frag-40203937)
 - [`lintegral_comp_le_haarU`](31-lintegral_comp_le_haarU.md#frag-a62c9828)
+- [`instance : (volume (α`](33-instance-volume.md#frag-7b474883)
 - [`lintegral_eq`](../GramPolar.lean/17-lintegral_eq.md#frag-f250f5d8) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 <!-- /frag:links -->
 

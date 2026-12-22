@@ -52,8 +52,8 @@ content_hash: 715de2823c05
 - [`gal_smul_letterProj`](../../../../Lib/PadicHodge/Kisin/Modules.lean/22-gal_smul_letterProj.md#frag-59350947) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
 **Used by:**
-- [`mem_liftIdeal_of_eq_mul_smul_sub`](35-mem_liftIdeal_of_eq_mul_smul_sub.md#frag-b04cb613)
 - [`mem_liftIdeal_of_eq_zTau_mul_smul_sub`](34-mem_liftIdeal_of_eq_zTau_mul_smul_sub.md#frag-e926913f)
+- [`mem_liftIdeal_of_eq_mul_smul_sub`](35-mem_liftIdeal_of_eq_mul_smul_sub.md#frag-b04cb613)
 <!-- /frag:links -->
 
 <a id="frag-e93ed416"></a>

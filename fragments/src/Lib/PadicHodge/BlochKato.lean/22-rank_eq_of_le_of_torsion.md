@@ -45,7 +45,7 @@ content_hash: 90159ecd2280
 ## 1 · `rank_eq_of_le_of_torsion` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3dfa44f9b06d noted=3dfa44f9b06d -->

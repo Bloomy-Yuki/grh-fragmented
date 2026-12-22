@@ -40,8 +40,8 @@ content_hash: 82dda9fd0f91
 **Used by:**
 - [`exists_eigenbasis_diag_form`](../../../Adelic/TraceFormula/ChangingSigns.lean/06-exists_eigenbasis_diag_form.md#frag-276a12db) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
 - [`orbitalIntegral_eq_zero`](../../../Adelic/TraceFormula/TraceComparison.lean/04-orbitalIntegral_eq_zero.md#frag-33bb565e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`exists_conj_diagonal_markedReflection`](../../../Shimura/Transfer/MarkedPairs.lean/04-exists_conj_diagonal_markedReflection.md#frag-6ce08c05) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
 - [`trace_weylRep`](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/44-trace_weylRep.md#frag-d2cce25f) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`exists_conj_diagonal_markedReflection`](../../../Shimura/Transfer/MarkedPairs.lean/04-exists_conj_diagonal_markedReflection.md#frag-6ce08c05) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
 <!-- /frag:links -->
 
 <a id="frag-e9bc885c"></a>

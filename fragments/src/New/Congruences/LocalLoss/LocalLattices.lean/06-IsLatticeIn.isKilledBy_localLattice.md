@@ -58,7 +58,7 @@ content_hash: c155e80c7035
 ## 1 · `IsLatticeIn.isKilledBy_localLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f28ff8d9e7fc noted=f28ff8d9e7fc -->

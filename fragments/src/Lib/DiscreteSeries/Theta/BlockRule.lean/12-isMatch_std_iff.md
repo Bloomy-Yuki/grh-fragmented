@@ -44,9 +44,9 @@ content_hash: 796a93b7b889
 - [`centredParam_swap_std`](10-centredParam_swap_std.md#frag-0119efbf)
 
 **Used by:**
+- [`IsMatch.std_symm`](13-IsMatch.std_symm.md#frag-c7911f58)
 - [`IsMatch.exists_row_of_le`](15-IsMatch.exists_row_of_le.md#frag-0cc34832)
 - [`isBlockRule_iff_isMatch_of_le`](16-isBlockRule_iff_isMatch_of_le.md#frag-adba67ad)
-- [`IsMatch.std_symm`](13-IsMatch.std_symm.md#frag-c7911f58)
 <!-- /frag:links -->
 
 <a id="frag-c99d8ee6"></a>

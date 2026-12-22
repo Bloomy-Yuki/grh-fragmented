@@ -47,8 +47,8 @@ content_hash: 30e5645d7afc
 - [`comp_assoc_of_eq`](../../../Cohomology/Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-0bf2fdad) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
-- [`exists_isTensorClass`](../../../Cohomology/TorsionTheories.lean/06-exists_isTensorClass.md#frag-47e6210b) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`symbolClass_succ`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`exists_isTensorClass`](../../../Cohomology/TorsionTheories.lean/06-exists_isTensorClass.md#frag-47e6210b) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_false`](../Map.lean/25-HodgeTatePair.cup_comp_tensorContractionCocycle_-_false.md#frag-8603ae28) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 

@@ -44,8 +44,8 @@ content_hash: 6bedc1a907bf
 - [`homReprEquiv`](../Basic.lean/53-freeAb.homEquiv-and-1-more.md#frag-7b1ffd5e) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`HasPartitions.isCohomDense_partition`](../DenseSubfunctors.lean/23-HasPartitions.isCohomDense_partition.md#frag-1bf1ea91) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`isBijective_of_repr`](38-isBijective_of_repr.md#frag-257d1474)
+- [`HasPartitions.isCohomDense_partition`](../DenseSubfunctors.lean/23-HasPartitions.isCohomDense_partition.md#frag-1bf1ea91) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`map_constMap_eq_of_forall_affine_eq`](../../Hodge/FixedPointFormula.lean/23-map_constMap_eq_of_forall_affine_eq.md#frag-dbc13143) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: 6bedc1a907bf
 ## 1 · `projective_and_eval_bijective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e59c7378ae69 noted=e59c7378ae69 -->

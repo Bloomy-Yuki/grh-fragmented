@@ -54,7 +54,7 @@ content_hash: 4209411b710c
 ## 1 · `rho_fromCols_zero_doubleDatum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f5e8dd7385f7 noted=f5e8dd7385f7 -->

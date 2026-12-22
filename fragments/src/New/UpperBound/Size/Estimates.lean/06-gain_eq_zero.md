@@ -55,7 +55,7 @@ content_hash: 3d54d81d7089
 ## 1 · `gain_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3947f0986489 noted=3947f0986489 -->

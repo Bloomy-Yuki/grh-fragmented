@@ -45,7 +45,7 @@ content_hash: 7c13ab9a01e1
 ## 1 · `norm_sq_eq_of_norm_add_le_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8582617c575f noted=8582617c575f -->

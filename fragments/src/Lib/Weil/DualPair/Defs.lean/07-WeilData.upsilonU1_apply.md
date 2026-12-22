@@ -40,16 +40,16 @@ content_hash: e7df7730e70b
 - [`WeilData.upsilonU1`](06-WeilData.upsilonU1.md#frag-87747ed0)
 
 **Used by:**
-- [`multiplierRatio_sq`](../GaloisLaw.lean/04-multiplierRatio_sq.md#frag-80f1c2f1) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
 - [`baseChange_upsilonU1`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/07-baseChange_upsilonU1.md#frag-b31744e0) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`conj_weilMultiplier_of_eq_neg`](../FiniteAction.lean/22-conj_weilMultiplier_of_eq_neg.md#frag-fcec474a) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`multiplierRatio_sq`](../GaloisLaw.lean/04-multiplierRatio_sq.md#frag-80f1c2f1) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
 <!-- /frag:links -->
 
 <a id="frag-88d7c1d6"></a>
 ## 1 · `WeilData.upsilonU1_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c1d3fac20e20 noted=c1d3fac20e20 -->

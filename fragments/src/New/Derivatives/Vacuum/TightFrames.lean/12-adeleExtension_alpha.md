@@ -45,15 +45,15 @@ content_hash: 62be21df061c
 - [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`norm_iota_vacuumRoot`](13-norm_iota_vacuumRoot.md#frag-0a707542)
 - [`exists_hasUnitLinearForm`](../ShortVectors.lean/29-exists_hasUnitLinearForm.md#frag-43ff6b09) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`norm_iota_vacuumRoot`](13-norm_iota_vacuumRoot.md#frag-0a707542)
 <!-- /frag:links -->
 
 <a id="frag-b420755c"></a>
 ## 1 · `adeleExtension_alpha` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2be6e12d71cf noted=2be6e12d71cf -->

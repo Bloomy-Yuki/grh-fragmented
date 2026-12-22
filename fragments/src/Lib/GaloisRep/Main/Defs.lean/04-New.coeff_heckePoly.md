@@ -40,18 +40,18 @@ content_hash: e8e2ad841f52
 - [`heckePoly`](02-Weight-and-5-more.md#frag-637e9040)
 
 **Used by:**
-- [`GaloisRep.exists_padicModel_hecke_contraction`](../../WeightCongruence.lean/15-GaloisRep.exists_padicModel_hecke_contraction.md#frag-06d3f4d9) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [`Variety.exists_twist_algHeckeChar`](../../../ClassField/Avatar/HeckeBaseChange.lean/21-Variety.exists_twist_algHeckeChar.md#frag-61a0fb7a) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
 - [`New.HasHeckePolyAt.rightRegular_ofSplitPlace_scalar`](../AttachedRepresentations.lean/18-New.HasHeckePolyAt.rightRegular_ofSplitPlace_scalar.md#frag-90909d7b) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
-- [`charpoly_coeff_mem_heckeAlgebra`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/16-charpoly_coeff_mem_heckeAlgebra.md#frag-9b22c424) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`New.HasHeckePolyAt.coeff_pred_mem`](../SplitCase.lean/04-New.HasHeckePolyAt.coeff_pred_mem.md#frag-d710fb24) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`GaloisRep.exists_padicModel_hecke_contraction`](../../WeightCongruence.lean/15-GaloisRep.exists_padicModel_hecke_contraction.md#frag-06d3f4d9) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`charpoly_coeff_mem_heckeAlgebra`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/16-charpoly_coeff_mem_heckeAlgebra.md#frag-9b22c424) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 
 <a id="frag-baabd3e4"></a>
 ## 1 · `New.coeff_heckePoly` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4621519b787b noted=4621519b787b -->

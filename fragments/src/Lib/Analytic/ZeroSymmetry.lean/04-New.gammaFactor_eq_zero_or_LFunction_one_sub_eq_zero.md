@@ -41,8 +41,8 @@ content_hash: 8b567c02ec55
 - [`New.prod_euler_factor_ne_zero`](02-New.prod_euler_factor_ne_zero.md#frag-8cf915a9)
 
 **Used by:**
-- [`New.zeros_on_line`](../../../New/Main.lean/02-New.zeros_on_line.md#frag-58fabc6a) · `src/New/Main.lean`
 - [`LFunction_neg_nat_eq_zero_iff`](../../Cyclotomic/Voronoi.lean/07-LFunction_neg_nat_eq_zero_iff.md#frag-ea48da92) · `src/Lib/Cyclotomic/Voronoi.lean`
+- [`New.zeros_on_line`](../../../New/Main.lean/02-New.zeros_on_line.md#frag-58fabc6a) · `src/New/Main.lean`
 <!-- /frag:links -->
 
 <a id="frag-f188c327"></a>

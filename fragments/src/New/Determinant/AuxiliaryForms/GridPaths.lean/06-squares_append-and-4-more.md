@@ -46,8 +46,8 @@ content_hash: 966526a719e2
 - [`le_and_le`](04-column_self-and-2-more.md#frag-9c0d42f5)
 
 **Used by:**
-- [`squares_first`, `squares_last`](13-squares_first-and-1-more.md#frag-0cfb8cbc)
 - [`squares_subset`](12-squares_subset.md#frag-0e8cfd31)
+- [`squares_first`, `squares_last`](13-squares_first-and-1-more.md#frag-0cfb8cbc)
 - [`Turn.squares_eq`](14-Turn.squares_eq.md#frag-1a44aa1d)
 <!-- /frag:links -->
 

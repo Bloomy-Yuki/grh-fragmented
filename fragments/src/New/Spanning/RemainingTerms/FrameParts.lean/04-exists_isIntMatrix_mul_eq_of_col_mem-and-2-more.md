@@ -45,12 +45,12 @@ content_hash: 37689b1478e2
 - [`IsIntMatrix`, `intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`exists_conjTranspose_mul_eq_of_row_mem`](20-exists_conjTranspose_mul_eq_of_row_mem.md#frag-13711e25)
 - [`exists_isLift`](18-exists_isLift.md#frag-6519d064)
+- [`exists_conjTranspose_mul_eq_of_row_mem`](20-exists_conjTranspose_mul_eq_of_row_mem.md#frag-13711e25)
 - [`HasCellRank.exists_isLatticeTranslate`](../SchurOrbit.lean/17-HasCellRank.exists_isLatticeTranslate.md#frag-bca6b809) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`submoduleIndex_smul_saturatedLattice`](09-submoduleIndex_smul_saturatedLattice.md#frag-3e069f32)
-- [`tsum_discriminant_inv_le_of_out_eq`](../LatticesOfCorank.lean/10-tsum_discriminant_inv_le_of_out_eq.md#frag-6fde447d) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 - [`submoduleIndex_colLattice_mul`](06-submoduleIndex_colLattice_mul.md#frag-74ef3a0b)
+- [`tsum_discriminant_inv_le_of_out_eq`](../LatticesOfCorank.lean/10-tsum_discriminant_inv_le_of_out_eq.md#frag-6fde447d) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 <!-- /frag:links -->
 
 <a id="frag-a3cef71f"></a>

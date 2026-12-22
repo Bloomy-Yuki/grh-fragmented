@@ -50,7 +50,7 @@ content_hash: d7f823dc576c
 ## 1 · `weilOp_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=532ec2f1ccdc noted=532ec2f1ccdc -->

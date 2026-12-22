@@ -49,7 +49,7 @@ content_hash: 169631d15630
 ## 1 · `maxIdeal_pow_smul_top_eq_restrictScalars` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a3d538935769 noted=a3d538935769 -->

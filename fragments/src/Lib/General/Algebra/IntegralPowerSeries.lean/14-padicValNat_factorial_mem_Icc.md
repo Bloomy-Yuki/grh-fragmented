@@ -38,10 +38,10 @@ content_hash: 35211d2619ba
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`leastValLE_six_of_isCouplingFamily`](../../../../New/Derivatives/Sharpness/Couplings.lean/28-leastValLE_six_of_isCouplingFamily.md#frag-00d7c6a0) · `src/New/Derivatives/Sharpness/Couplings.lean`
-- [`padicValNat_factorial_mem_Icc_of_le`](../../../../New/Derivatives/Sharpness/NearPairs.lean/13-padicValNat_factorial_mem_Icc_of_le.md#frag-8f1ad55a) · `src/New/Derivatives/Sharpness/NearPairs.lean`
 - [`rpow_le_norm_factorial`](15-rpow_le_norm_factorial.md#frag-ae435e7c)
 - [`norm_prod_factorial_le`](../../../../New/Derivatives/Divisibility/Count.lean/02-norm_prod_factorial_le.md#frag-ebc92bef) · `src/New/Derivatives/Divisibility/Count.lean`
+- [`leastValLE_six_of_isCouplingFamily`](../../../../New/Derivatives/Sharpness/Couplings.lean/28-leastValLE_six_of_isCouplingFamily.md#frag-00d7c6a0) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`padicValNat_factorial_mem_Icc_of_le`](../../../../New/Derivatives/Sharpness/NearPairs.lean/13-padicValNat_factorial_mem_Icc_of_le.md#frag-8f1ad55a) · `src/New/Derivatives/Sharpness/NearPairs.lean`
 <!-- /frag:links -->
 
 <a id="frag-00d82f00"></a>

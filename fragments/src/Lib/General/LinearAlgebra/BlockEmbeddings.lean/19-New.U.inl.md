@@ -42,25 +42,25 @@ content_hash: 5fd70f4ed781
 - [`signMatrix_sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/22-signMatrix_sum-and-1-more.md#frag-aff7456e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`New.Exchange.integrable_translatedCoeff_and_integral_norm_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/07-New.Exchange.integrable_translatedCoeff_and_integral_norm_le.md#frag-025434bc) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
-- [`IsPosition.exists_conj_inl_eq`](../../../../New/Appendix/DiscreteSeries/PositionGroup.lean/25-IsPosition.exists_conj_inl_eq.md#frag-19354849) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`New.Exchange.norm_realConv_translatedCoeff_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/12-New.Exchange.norm_realConv_translatedCoeff_le.md#frag-1c6f39ac) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`New.Exchange.norm_poincare_period_sub_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/25-New.Exchange.norm_poincare_period_sub_le.md#frag-275719b0) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
-- [`New.Exchange.norm_le_half_of_le_firstMinimum`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/16-New.Exchange.norm_le_half_of_le_firstMinimum.md#frag-33abc42a) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`New.Exchange.realConv_translatedCoeff_mul`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/15-New.Exchange.realConv_translatedCoeff_mul.md#frag-38c63db2) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`New.Exchange.integral_norm_poincareKernel_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/23-New.Exchange.integral_norm_poincareKernel_le.md#frag-576e276e) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
-- [`posBlockEmb`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/02-blockSigns-and-1-more.md#frag-77bdc9a6) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`New.DiscreteSeries.isProperMap_inl`](21-New.DiscreteSeries.isProperMap_inl.md#frag-9b34128f)
-- [`New.Exchange.integral_translatedCoeff_mul_eq_prod`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/14-New.Exchange.integral_translatedCoeff_mul_eq_prod.md#frag-c0367e11) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`IsPosition.exists_conj_inl_eq`](../../../../New/Appendix/DiscreteSeries/PositionGroup.lean/25-IsPosition.exists_conj_inl_eq.md#frag-19354849) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`New.Exchange.integrable_translatedCoeff_and_integral_norm_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/07-New.Exchange.integrable_translatedCoeff_and_integral_norm_le.md#frag-025434bc) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
 - [`New.Exchange.poincareKernel_mul_inlLine`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/22-New.Exchange.poincareKernel_mul_inlLine.md#frag-d4705947) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
+- [`New.Exchange.integral_norm_poincareKernel_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/23-New.Exchange.integral_norm_poincareKernel_le.md#frag-576e276e) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
+- [`New.Exchange.norm_poincare_period_sub_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/25-New.Exchange.norm_poincare_period_sub_le.md#frag-275719b0) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
+- [`New.Exchange.norm_realConv_translatedCoeff_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/12-New.Exchange.norm_realConv_translatedCoeff_le.md#frag-d8188bdb) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.integral_translatedCoeff_mul_eq_prod`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/14-New.Exchange.integral_translatedCoeff_mul_eq_prod.md#frag-c0367e11) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.realConv_translatedCoeff_mul`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/15-New.Exchange.realConv_translatedCoeff_mul.md#frag-38c63db2) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.norm_le_half_of_le_firstMinimum`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/16-New.Exchange.norm_le_half_of_le_firstMinimum.md#frag-33abc42a) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`New.Exchange.eq_zero_of_petersson_translate_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/17-New.Exchange.eq_zero_of_petersson_translate_eq_zero.md#frag-d83fc392) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`posBlockEmb`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/02-blockSigns-and-1-more.md#frag-77bdc9a6) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 <!-- /frag:links -->
 
 <a id="frag-9d7727ef"></a>
 ## 1 · `New.U.inl` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=060ba4ba809a noted=060ba4ba809a -->

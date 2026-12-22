@@ -48,15 +48,15 @@ content_hash: 0b63b9839439
 - [`π`](../../Uniformisation/TorusModel.lean/05-fragment.md#frag-052511df) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 
 **Used by:**
-- [`ThetaFamily.IsPointOf.eq_iff`](24-ThetaFamily.IsPointOf.eq_iff.md#frag-4709a66c)
 - [`ThetaFamily.IsPointOf.of_generic`](18-ThetaFamily.IsPointOf.of_generic.md#frag-c2895b82)
+- [`ThetaFamily.IsPointOf.eq_iff`](24-ThetaFamily.IsPointOf.eq_iff.md#frag-4709a66c)
 <!-- /frag:links -->
 
 <a id="frag-ba4f729b"></a>
 ## 1 · `ThetaFamily.IsPointOf` — inductive
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cd778b0bb783 noted=cd778b0bb783 -->

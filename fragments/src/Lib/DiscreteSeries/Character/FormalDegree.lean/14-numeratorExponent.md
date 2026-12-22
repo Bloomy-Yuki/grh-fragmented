@@ -40,18 +40,18 @@ content_hash: 0fceb4b5e50a
 - [`paramAddRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`neg_one_pow_mul_sum_integral_dsKernel`](24-neg_one_pow_mul_sum_integral_dsKernel.md#frag-3527dbc6)
-- [`coeff_pow_mul_alternant_one_of_level_le`](18-coeff_pow_mul_alternant_one_of_level_le.md#frag-5c37a93f)
 - [`two_mul_numeratorExponent`](15-two_mul_numeratorExponent.md#frag-7ed1efda)
-- [`formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent`](21-formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent.md#frag-aeb5ed90)
 - [`torusEval_rootProd_mul_kTypeChar`](16-torusEval_rootProd_mul_kTypeChar.md#frag-c5660d9f)
+- [`coeff_pow_mul_alternant_one_of_level_le`](18-coeff_pow_mul_alternant_one_of_level_le.md#frag-5c37a93f)
+- [`formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent`](21-formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent.md#frag-aeb5ed90)
+- [`neg_one_pow_mul_sum_integral_dsKernel`](24-neg_one_pow_mul_sum_integral_dsKernel.md#frag-3527dbc6)
 <!-- /frag:links -->
 
 <a id="frag-39374a81"></a>
 ## 1 · `numeratorExponent` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=86bbf1d39a8f noted=86bbf1d39a8f -->

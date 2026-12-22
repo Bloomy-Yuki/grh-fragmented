@@ -39,7 +39,7 @@
 | 27 | [`New.ThetaTori.ThetaTorus.isHermitianAction_smul_add_pullForm`](27-New.ThetaTori.ThetaTorus.isHermitianAction_smul_add_pullForm.md) | lemma | 938–956 | — | — | ⬜ | *not described yet* |
 | 28 | [`New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_one`](28-New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_on.md) | lemma | 959–1048 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SUnitsAndClassNumber.lean](../../../General/NumberTheory/SUnitsAndClassNumber.lean/README.md) · [GaussSums.lean](../GaussSums.lean/README.md) · [PELThetaTori.lean](../../ThetaModuli/PELThetaTori.lean/README.md)
+**Uses files:** [`src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/README.md) · [`src/Lib/Shimura/GoodReduction/GaussSums.lean`](../GaussSums.lean/README.md) · [`src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`](../../ThetaModuli/PELThetaTori.lean/README.md)
 
-**Used by files:** [UniversalFamily.lean](../../ThetaModuli/UniversalFamily.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`](../../ThetaModuli/UniversalFamily.lean/README.md)
 <!-- /frag:index -->

@@ -32,7 +32,7 @@
 | 20 | [`left_mul`](20-left_mul.md) | lemma | 356–379 | — | — | ⬜ | *not described yet* |
 | 21 | [`right_mul`](21-right_mul.md) | lemma | 382–408 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ComponentsAndBlockSums.lean](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/README.md) · [HermiteForm.lean](../HermiteForm.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/README.md) · [`src/Lib/General/LinearAlgebra/HermiteForm.lean`](../HermiteForm.lean/README.md)
 
-**Used by files:** [GramMatrix.lean](../../../Adelic/Unitary/GramMatrix.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Unitary/GramMatrix.lean`](../../../Adelic/Unitary/GramMatrix.lean/README.md)
 <!-- /frag:index -->

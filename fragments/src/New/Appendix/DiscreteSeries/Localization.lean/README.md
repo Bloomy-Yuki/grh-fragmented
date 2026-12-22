@@ -46,7 +46,7 @@
 | 34 | [`IsLaplaceDatum.norm_snd_sq`](34-IsLaplaceDatum.norm_snd_sq.md) | lemma | 702–710 | — | — | ⬜ | *not described yet* |
 | 35 | [`IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePair_le`](35-IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePai.md) | lemma | 713–779 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SquareIntegrability.lean](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/README.md) · [SteepParameters.lean](../SteepParameters.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/README.md) · [`src/New/Appendix/DiscreteSeries/SteepParameters.lean`](../SteepParameters.lean/README.md)
 
-**Used by files:** [Periods.lean](../Periods.lean/README.md)
+**Used by files:** [`src/New/Appendix/DiscreteSeries/Periods.lean`](../Periods.lean/README.md)
 <!-- /frag:index -->

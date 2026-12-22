@@ -38,15 +38,14 @@ content_hash: 234a4e8f45c7
 **Depends on:**
 - [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`](../../FlenstedJensen/SquareIntegrability.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-6b6a9a62"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4bd0dda2e989 noted=4bd0dda2e989 -->
@@ -57,10 +56,7 @@ import Lib.DiscreteSeries.FlenstedJensen.SquareIntegrability
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-93d4c2f8"></a>

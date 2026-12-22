@@ -48,10 +48,10 @@ content_hash: 2e6b61ca2a5f
 - [`rankPart_greenCuspidal_pow`](21-rankPart_greenCuspidal_pow.md#frag-1e5f3abe)
 
 **Used by:**
-- [`rankInner_greenTau`](26-rankInner_greenTau.md#frag-a73b3447)
 - [`evalGL_labelChar_mul_det`](../LabelCharacters.lean/23-evalGL_labelChar_mul_det.md#frag-b23176d0) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`lift_labelChar_map_of_forall_eq_one`](../../Shintani/LiftingGreenCharacters.lean/10-lift_labelChar_map_of_forall_eq_one.md#frag-dba69319) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`rankInner_greenTau`](26-rankInner_greenTau.md#frag-a73b3447)
 - [`exists_rankInner_labelChar_eq_finMean`](../../Shintani/LiftingGreenCharacters.lean/05-exists_rankInner_labelChar_eq_finMean.md#frag-e397a6f4) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`lift_labelChar_map_of_forall_eq_one`](../../Shintani/LiftingGreenCharacters.lean/10-lift_labelChar_map_of_forall_eq_one.md#frag-dba69319) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`shintani_lift_labelChar`](../../Shintani/LiftingGreenCharacters.lean/20-shintani_lift_labelChar.md#frag-f7f78bc5) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 

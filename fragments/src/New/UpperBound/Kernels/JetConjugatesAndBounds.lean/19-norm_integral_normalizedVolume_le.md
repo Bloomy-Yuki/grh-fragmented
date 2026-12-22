@@ -47,7 +47,7 @@ content_hash: 7e34903b82a1
 ## 1 · `norm_integral_normalizedVolume_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=943007bad397 noted=943007bad397 -->

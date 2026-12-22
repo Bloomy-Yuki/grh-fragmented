@@ -39,17 +39,18 @@ content_hash: 2a397c62da0d
 **Depends on:**
 - [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsSmoothRep`](../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
-- [`New.Patching.chain_lemma`](17-New.Patching.chain_lemma.md#frag-5604a985)
 - [`New.Patching.aeval_conj_eq_zero`](11-New.Patching.aeval_conj_eq_zero.md#frag-82579a46)
+- [`New.Patching.chain_lemma`](17-New.Patching.chain_lemma.md#frag-5604a985)
 <!-- /frag:links -->
 
 <a id="frag-742bffdc"></a>
 ## 1 · `New.Patching.adjoint_aeval_map_starRingEnd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fb1b90fe8af8 noted=fb1b90fe8af8 -->
@@ -69,7 +70,7 @@ lemma New.Patching.adjoint_aeval_map_starRingEnd {U U' : End ℂ ρ} (S : Set ρ
   | MC G c _ _ ih => simp_all
   | MX G _ ih => simp_all [mul_comm]
 ```
-<sub>`frag:742bffdc` · L52–65 · uses [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f)</sub>
+<sub>`frag:742bffdc` · L52–65 · uses [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsSmoothRep`](../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

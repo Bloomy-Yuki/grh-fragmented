@@ -43,20 +43,20 @@ content_hash: 6f3356770e1f
 - [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`IdealFamily.isDetectedAtPoints_of_proper`](32-IdealFamily.isDetectedAtPoints_of_proper.md#frag-0701ea30)
-- [`isDetectedAtPoints_projLine`](../../ProjectiveLine/TiltedLineFormula.lean/11-isDetectedAtPoints_projLine.md#frag-5585adf9) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`exists_isLerayHirschBasis_of_isCohomDense`](../../ProjectiveLine/TiltedLineFormula.lean/08-exists_isLerayHirschBasis_of_isCohomDense.md#frag-62c023b2) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`IsDetectedAtPoints.isCohomEquiv_of_isField`](../../ProjectiveLine/TiltedLineFormula.lean/05-IsDetectedAtPoints.isCohomEquiv_of_isField.md#frag-7cfabb42) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`isLerayHirschBasis_of_forall_isField`](../../ProjectiveLine/TiltedLineFormula.lean/07-isLerayHirschBasis_of_forall_isField.md#frag-ce310c7d) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`IsDetectedAtPoints.isOpen_setOf_map_eq_zero`](../../ProjectiveLine/TiltedLineFormula.lean/03-IsDetectedAtPoints.isOpen_setOf_map_eq_zero.md#frag-e1e27d53) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`IsDetectedAtPoints.eq_zero_of_setOf_map_eq_zero_eq_univ`](../../ProjectiveLine/TiltedLineFormula.lean/04-IsDetectedAtPoints.eq_zero_of_setOf_map_eq_zero_eq_univ.md#frag-f25c622b) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`IsDetectedAtPoints.isCohomEquiv_of_isField`](../../ProjectiveLine/TiltedLineFormula.lean/05-IsDetectedAtPoints.isCohomEquiv_of_isField.md#frag-7cfabb42) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`isLerayHirschBasis_of_forall_isField`](../../ProjectiveLine/TiltedLineFormula.lean/07-isLerayHirschBasis_of_forall_isField.md#frag-ce310c7d) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`exists_isLerayHirschBasis_of_isCohomDense`](../../ProjectiveLine/TiltedLineFormula.lean/08-exists_isLerayHirschBasis_of_isCohomDense.md#frag-62c023b2) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`isDetectedAtPoints_projLine`](../../ProjectiveLine/TiltedLineFormula.lean/11-isDetectedAtPoints_projLine.md#frag-5585adf9) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`IdealFamily.isDetectedAtPoints_of_proper`](32-IdealFamily.isDetectedAtPoints_of_proper.md#frag-0701ea30)
 <!-- /frag:links -->
 
 <a id="frag-810d0351"></a>
 ## 1 · `IsDetectedAtPoints` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7d1319c2d80f noted=7d1319c2d80f -->

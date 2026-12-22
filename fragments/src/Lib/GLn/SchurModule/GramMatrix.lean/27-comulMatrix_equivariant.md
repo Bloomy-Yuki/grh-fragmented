@@ -50,7 +50,7 @@ content_hash: 4ecc9baa4335
 ## 1 · `comulMatrix_equivariant` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=01823fbdcef8 noted=01823fbdcef8 -->

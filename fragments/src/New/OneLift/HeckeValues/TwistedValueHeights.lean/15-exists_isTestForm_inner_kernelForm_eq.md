@@ -67,6 +67,7 @@ content_hash: bee38db223fe
 - [`CriticalPair.trivialLiftClassSum_mem`](07-CriticalPair.trivialLiftClassSum_mem.md#frag-5f3c755c)
 - [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`CriticalPair.smul_apply_trivialLiftClassSum`](08-CriticalPair.smul_apply_trivialLiftClassSum.md#frag-a36dc2d4)
+- [`classSum_mul`](../../../../Lib/Adelic/Hecke/ClassSums.lean/40-classSum_comm-and-2-more.md#frag-ade54ebf) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
 - [`exists_isTestForm_le_norm_inner_trivialLift`](19-exists_isTestForm_le_norm_inner_trivialLift.md#frag-9a33f5e7)
@@ -209,7 +210,7 @@ TODO(agent): one line saying what this block is.
 
 end Seesaw
 ```
-<sub>`frag:080db785` · L626–668 · uses [`New.Rows.exists_int_weylRep_invariant_fockPoly_eq_smul_monomial`](../../ComparisonOperator/ExchangeData.lean/36-New.Rows.exists_int_weylRep_invariant_fockPoly_eq_smul_monom.md#frag-85c82c9e), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`pointForm`](../../TestedForms.lean/10-pointForm.md#frag-c09e3340), [`U.blockSumOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-67449981), [`testColumn_injective`](12-testColumn_injective.md#frag-70cafab8), [`twistRow`](10-twistRow.md#frag-22ba9114), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) +9 more</sub>
+<sub>`frag:080db785` · L626–668 · uses [`New.Rows.exists_int_weylRep_invariant_fockPoly_eq_smul_monomial`](../../ComparisonOperator/ExchangeData.lean/36-New.Rows.exists_int_weylRep_invariant_fockPoly_eq_smul_monom.md#frag-85c82c9e), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`pointForm`](../../TestedForms.lean/10-pointForm.md#frag-c09e3340), [`U.blockSumOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-67449981), [`testColumn_injective`](12-testColumn_injective.md#frag-70cafab8), [`twistRow`](10-twistRow.md#frag-22ba9114), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

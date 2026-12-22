@@ -38,26 +38,26 @@ content_hash: c45b142c14b9
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsRootQuotient.twistedNorm_eq_mul`](../../../GaloisRep/BaseChange/GlobalRoot.lean/13-IsRootQuotient.twistedNorm_eq_mul.md#frag-4bbd7c36) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
-- [`New.exists_isRootQuotient_of_isNormRoot`](../../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/13-New.exists_isRootQuotient_of_isNormRoot.md#frag-65c25ef6) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`New.aeval_charpoly_dvd_of_smul_sub_one`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/04-New.aeval_charpoly_dvd_of_smul_sub_one.md#frag-70bdd697) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`posDef_mul_interpolate_iff`](../../../Adelic/TraceFormula/ChangingSigns.lean/08-posDef_mul_interpolate_iff.md#frag-c65f0c71) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
+- [`aeval_conj_comp_mul_aeval_eq`](../../../Adelic/TraceFormula/ChangingSigns.lean/12-aeval_conj_comp_mul_aeval_eq.md#frag-c813a002) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
+- [`gram_aeval_eq_map_mul_aeval`](../../../Adelic/TraceFormula/ChangingSigns.lean/14-gram_aeval_eq_map_mul_aeval.md#frag-c80d2923) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
 - [`trace_aeval_eq_natDegree`](../../../Adelic/TraceFormula/CoprimeFactors.lean/23-trace_aeval_eq_natDegree.md#frag-a43ad353) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`New.aeval_charpoly_dvd_of_smul_sub_one`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/04-New.aeval_charpoly_dvd_of_smul_sub_one.md#frag-70bdd697) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`New.exists_isNormRoot_and_mem_of_mem`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/09-New.exists_isNormRoot_and_mem_of_mem.md#frag-e370f9b5) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`U.isRootQuotient_map`](../../../GaloisRep/BaseChange/GlobalRoot.lean/09-U.isRootQuotient_map.md#frag-cfa3cf4a) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`IsRootQuotient.twistedNorm_eq_mul`](../../../GaloisRep/BaseChange/GlobalRoot.lean/13-IsRootQuotient.twistedNorm_eq_mul.md#frag-4bbd7c36) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 - [`IsStep.isNormRoot_of_one_side`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/02-IsStep.isNormRoot_of_one_side.md#frag-b8438a78) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`New.exists_isUnit_aeval_and_isRootQuotient_le`](../../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/12-New.exists_isUnit_aeval_and_isRootQuotient_le.md#frag-be7e5a50) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`posDef_mul_interpolate_iff`](../../../Adelic/TraceFormula/ChangingSigns.lean/08-posDef_mul_interpolate_iff.md#frag-c65f0c71) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
-- [`gram_aeval_eq_map_mul_aeval`](../../../Adelic/TraceFormula/ChangingSigns.lean/14-gram_aeval_eq_map_mul_aeval.md#frag-c80d2923) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
-- [`aeval_conj_comp_mul_aeval_eq`](../../../Adelic/TraceFormula/ChangingSigns.lean/12-aeval_conj_comp_mul_aeval_eq.md#frag-c813a002) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
+- [`New.exists_isRootQuotient_of_isNormRoot`](../../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/13-New.exists_isRootQuotient_of_isNormRoot.md#frag-65c25ef6) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 - [`exists_fixed_orthonormal_frame`](../../../GaloisRep/Hilbert90/UnitaryGroups.lean/12-exists_fixed_orthonormal_frame.md#frag-cdccf3a2) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
-- [`U.isRootQuotient_map`](../../../GaloisRep/BaseChange/GlobalRoot.lean/09-U.isRootQuotient_map.md#frag-cfa3cf4a) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 - [`charpoly_dvd_charpoly_aeval_comp`](10-charpoly_dvd_charpoly_aeval_comp.md#frag-d1f7b474)
-- [`New.exists_isNormRoot_and_mem_of_mem`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/09-New.exists_isNormRoot_and_mem_of_mem.md#frag-e370f9b5) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 <!-- /frag:links -->
 
 <a id="frag-ba6129b9"></a>
 ## 1 · `map_aeval_matrix` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4ebb76cdef8e noted=4ebb76cdef8e -->

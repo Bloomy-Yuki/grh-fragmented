@@ -39,19 +39,19 @@ content_hash: 80d8949f8c02
 - [`positionVec`](17-positionVec-and-1-more.md#frag-07978332)
 
 **Used by:**
-- [`AreSeparatedNodes.norm_pow_mulVec_positionVec_le`](32-AreSeparatedNodes.norm_pow_mulVec_positionVec_le.md#frag-11382808)
-- [`exists_intDiagonal_mul_positionIsometry`](33-exists_intDiagonal_mul_positionIsometry.md#frag-1f072cf3)
-- [`IsSteep.isPosition`](30-IsSteep.isPosition.md#frag-551a7f31)
 - [`AreSeparatedNodes.norm_positionVec_le`](23-AreSeparatedNodes.norm_positionVec_le.md#frag-65a1765d)
 - [`IsSteep.gram_positionVec`](28-IsSteep.gram_positionVec.md#frag-c9b0aafe)
+- [`IsSteep.isPosition`](30-IsSteep.isPosition.md#frag-551a7f31)
 - [`intDiagonal_mul_positionVec`](31-intDiagonal_mul_positionVec.md#frag-e192b853)
+- [`AreSeparatedNodes.norm_pow_mulVec_positionVec_le`](32-AreSeparatedNodes.norm_pow_mulVec_positionVec_le.md#frag-11382808)
+- [`exists_intDiagonal_mul_positionIsometry`](33-exists_intDiagonal_mul_positionIsometry.md#frag-1f072cf3)
 <!-- /frag:links -->
 
 <a id="frag-a9f52557"></a>
 ## 1 · `positionVec_apply_inl` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0d7526e8871a noted=0d7526e8871a -->

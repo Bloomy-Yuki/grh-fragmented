@@ -43,8 +43,8 @@ content_hash: "937e43796111"
 - [`exists_compatible_roots`](../../../PadicComparison/Descent/TestCategory.lean/22-exists_compatible_roots.md#frag-46ea312f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
-- [`exists_isTodaCancellation_etaClass_of_squares`](../TiltedLineFormula.lean/22-exists_isTodaCancellation_etaClass_of_squares.md#frag-00776d78) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`etaClass`](40-etaClass-and-1-more.md#frag-20ad7154)
+- [`exists_isTodaCancellation_etaClass_of_squares`](../TiltedLineFormula.lean/22-exists_isTodaCancellation_etaClass_of_squares.md#frag-00776d78) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-480f5962"></a>

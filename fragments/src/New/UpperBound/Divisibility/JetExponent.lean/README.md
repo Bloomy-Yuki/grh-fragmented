@@ -33,7 +33,7 @@
 | 21 | [`localPrimeSum_add_le_mul_tsum_partnerTerm_add`](21-localPrimeSum_add_le_mul_tsum_partnerTerm_add.md) | lemma | 445–534 | — | — | ⬜ | *not described yet* |
 | 22 | [`le_divisibilityBound`](22-le_divisibilityBound.md) | lemma | 537–605 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Count.lean](../../../Derivatives/Divisibility/Count.lean/README.md) · [NearPairs.lean](../../../Derivatives/Sharpness/NearPairs.lean/README.md)
+**Uses files:** [`src/New/Derivatives/Divisibility/Count.lean`](../../../Derivatives/Divisibility/Count.lean/README.md) · [`src/New/Derivatives/Sharpness/NearPairs.lean`](../../../Derivatives/Sharpness/NearPairs.lean/README.md)
 
-**Used by files:** [MarkedPrimes.lean](../MarkedPrimes.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Divisibility/MarkedPrimes.lean`](../MarkedPrimes.lean/README.md)
 <!-- /frag:index -->

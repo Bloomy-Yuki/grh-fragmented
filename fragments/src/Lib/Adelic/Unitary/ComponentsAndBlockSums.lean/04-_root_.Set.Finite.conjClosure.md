@@ -44,7 +44,7 @@ content_hash: 0123ada3f86a
 ## 1 · `_root_.Set.Finite.conjClosure` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=82c0cfb5a700 noted=82c0cfb5a700 -->

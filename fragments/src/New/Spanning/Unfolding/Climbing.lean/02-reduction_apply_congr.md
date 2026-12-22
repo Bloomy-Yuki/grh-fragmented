@@ -44,15 +44,15 @@ content_hash: cebef875de06
 
 **Used by:**
 - [`mem_besselU_of_reduction_eq_one`](../Moments.lean/27-mem_besselU_of_reduction_eq_one.md#frag-8787b5d4) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`apply_besselFrame_zero_of_mem_reducedImage`](../SquareExpansion.lean/16-apply_besselFrame_zero_of_mem_reducedImage.md#frag-935d8d50) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 - [`reduction_apply_eq_one_apply`](../ReducedGroups.lean/16-reduction_apply_eq_one_apply.md#frag-a6f44995) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
+- [`apply_besselFrame_zero_of_mem_reducedImage`](../SquareExpansion.lean/16-apply_besselFrame_zero_of_mem_reducedImage.md#frag-935d8d50) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 <!-- /frag:links -->
 
 <a id="frag-5a2d6841"></a>
 ## 1 · `reduction_apply_congr` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e59d0477ebef noted=e59d0477ebef -->

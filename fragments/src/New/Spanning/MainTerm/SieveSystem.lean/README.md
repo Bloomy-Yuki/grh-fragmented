@@ -26,7 +26,7 @@
 | 14 | [`SieveSystem.lowerSemicontinuousAt_sum`](14-SieveSystem.lowerSemicontinuousAt_sum.md) | lemma | 298–335 | — | — | ⬜ | *not described yet* |
 | 15 | [`SieveSystem.sum_nonneg_and_lowerSemicontinuousAt`](15-SieveSystem.sum_nonneg_and_lowerSemicontinuousAt.md) | lemma | 338–355 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [BesselGroups.lean](../../../../Lib/General/Groups/BesselGroups.lean/README.md) · [IntegralOperators.lean](../../../../Lib/General/Measure/IntegralOperators.lean/README.md)
+**Uses files:** [`src/Lib/General/Groups/BesselGroups.lean`](../../../../Lib/General/Groups/BesselGroups.lean/README.md) · [`src/Lib/General/Measure/IntegralOperators.lean`](../../../../Lib/General/Measure/IntegralOperators.lean/README.md)
 
-**Used by files:** [Basic.lean](../../Bessel/Basic.lean/README.md)
+**Used by files:** [`src/New/Spanning/Bessel/Basic.lean`](../../Bessel/Basic.lean/README.md)
 <!-- /frag:index -->

@@ -38,13 +38,13 @@ content_hash: 515c8127cbb9
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`eventually_exists_coeff_eq_of_fixed`](../../PadicHodge/Kisin/Charts.lean/49-eventually_exists_coeff_eq_of_fixed.md#frag-06aa09cb) · `src/Lib/PadicHodge/Kisin/Charts.lean`
-- [`ribetCocycles.mem_selmerModule`](../../../New/Congruences/FirstOrder/TraceRelations.lean/11-ribetCocycles.mem_selmerModule.md#frag-8eff27cb) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`New.cokerKerIndex_local_units`](../../ClassField/LocalDuality/KummerFiniteness.lean/07-New.cokerKerIndex_local_units.md#frag-a04b510f) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
 - [`IsProfiniteRing.exists_algHom_semiconj`](../../GaloisRep/Hilbert90/TameActions.lean/17-IsProfiniteRing.exists_algHom_semiconj.md#frag-a961589d) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`eventually_exists_coeff_eq_of_fixed`](../../PadicHodge/Kisin/Charts.lean/49-eventually_exists_coeff_eq_of_fixed.md#frag-06aa09cb) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`exists_tau_mul_E_eq_mul_epsTilt_pow_sub_one`](../../PadicHodge/Kisin/PeriodMatrixBasis.lean/09-exists_tau_mul_E_eq_mul_epsTilt_pow_sub_one.md#frag-e097ca3d) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`dvd_letterEmbedding_sub_pow`](../../../New/UpperBound/Divisibility/MarkOperator.lean/10-dvd_letterEmbedding_sub_pow.md#frag-ec3f5def) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
 - [`_root_.New.ThetaTori.hasMultiplicativeNorm_of_expanding`](../../Shimura/GoodReduction/MultiplicativeNorm.lean/25-_root_.New.ThetaTori.hasMultiplicativeNorm_of_expanding.md#frag-ede4b46a) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`ribetCocycles.mem_selmerModule`](../../../New/Congruences/FirstOrder/TraceRelations.lean/11-ribetCocycles.mem_selmerModule.md#frag-8eff27cb) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`dvd_letterEmbedding_sub_pow`](../../../New/UpperBound/Divisibility/MarkOperator.lean/10-dvd_letterEmbedding_sub_pow.md#frag-ec3f5def) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
 <!-- /frag:links -->
 
 <a id="frag-c96f9eca"></a>

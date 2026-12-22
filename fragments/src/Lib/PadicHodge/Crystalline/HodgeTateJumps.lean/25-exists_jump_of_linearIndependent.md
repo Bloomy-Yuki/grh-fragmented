@@ -45,8 +45,8 @@ content_hash: 747e95ca2136
 - [`top_le_span_pullback`](24-top_le_span_pullback.md#frag-0444300b)
 
 **Used by:**
-- [`exists_finite_groupRing_quotient`](../../Limit/CrystallineLimit.lean/09-exists_finite_groupRing_quotient.md#frag-24049729) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`exists_jump_of_jointly_injective`](26-exists_jump_of_jointly_injective.md#frag-f3263082)
+- [`exists_finite_groupRing_quotient`](../../Limit/CrystallineLimit.lean/09-exists_finite_groupRing_quotient.md#frag-24049729) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-19232501"></a>

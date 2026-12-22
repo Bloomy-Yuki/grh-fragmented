@@ -51,7 +51,7 @@ content_hash: f4ead64d5322
 ## 1 · `ActsOnFrame.isUnit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a2dd713cfe23 noted=a2dd713cfe23 -->

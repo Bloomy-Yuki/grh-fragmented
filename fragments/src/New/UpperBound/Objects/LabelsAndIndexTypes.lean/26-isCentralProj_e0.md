@@ -43,22 +43,22 @@ content_hash: 40dd1e749e11
 - [`isCentralProj_sum_tupleIdem`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/19-isCentralProj_tupleIdem-and-2-more.md#frag-d9c56365) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 
 **Used by:**
-- [`normSqAt_goodProjTranslate_le`](../../Size/ArchimedeanSize.lean/19-normSqAt_goodProjTranslate_le.md#frag-2e1a30c1) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`isSpread_goodPoincare`](../../../Spanning/SecondMoment/SpanningTheorem.lean/21-isSpread_goodPoincare.md#frag-3408dff8) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`trace_heckeOnGood_eq_sum`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/06-trace_heckeOnGood_eq_sum.md#frag-654fb4cb) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`exists_isMainSummand_descentPair`](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`range_tupleIdem_le`](../../../Determinant/Chain/NormOfChain.lean/18-range_tupleIdem_le.md#frag-6dcdd4bd) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`normalizedDescent_eq_zero_of_mem_orthogonal`](../../../OneLift/ComparisonOperator/GluingMaps.lean/45-normalizedDescent_eq_zero_of_mem_orthogonal.md#frag-f0702858) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`normSqAt_starProjection_range_goodLift_le`](../../../OneLift/LiftVolumeHeight.lean/23-normSqAt_starProjection_range_goodLift_le.md#frag-cf5c2b79) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`coe_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/12-coe_normalizedPoincare.md#frag-dbaef752) · `src/New/Reduction/ShortAndEnough.lean`
-- [`exists_isMainSummand_descentPair`](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`normalizedDescent_eq_zero_of_mem_orthogonal`](../../../OneLift/ComparisonOperator/GluingMaps.lean/45-normalizedDescent_eq_zero_of_mem_orthogonal.md#frag-f0702858) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`trace_heckeOnGood_eq_sum`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/06-trace_heckeOnGood_eq_sum.md#frag-654fb4cb) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`isSpread_goodPoincare`](../../../Spanning/SecondMoment/SpanningTheorem.lean/21-isSpread_goodPoincare.md#frag-3408dff8) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
 - [`goodProjTranslate_mem_integralForms`](../../Size/ArchimedeanSize.lean/18-goodProjTranslate_mem_integralForms.md#frag-f88085c8) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`normSqAt_goodProjTranslate_le`](../../Size/ArchimedeanSize.lean/19-normSqAt_goodProjTranslate_le.md#frag-2e1a30c1) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-d335cf28"></a>
 ## 1 · `isCentralProj_e₀` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=89724650cef6 noted=89724650cef6 -->

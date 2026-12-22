@@ -39,7 +39,7 @@ content_hash: 703da48d3d44
 
 **Used by:**
 - [`IsDerivedComplete.eq_zero_of_mem_of_isSMulDivisible`](13-IsDerivedComplete.eq_zero_of_mem_of_isSMulDivisible.md#frag-18fe7d2d)
-- [`Comparison.IsBijective.of_mod`](14-Comparison.IsBijective.of_mod.md#frag-2eee497b)
+- [`Comparison.IsBijective.of_mod`](14-Comparison.IsBijective.of_mod.md#frag-6cf68600)
 - [`HasFlatBaseChange.isBijective_of_isReductionMod`](21-HasFlatBaseChange.isBijective_of_isReductionMod.md#frag-4cbbd94a)
 <!-- /frag:links -->
 
@@ -47,7 +47,7 @@ content_hash: 703da48d3d44
 ## 1 · `IsSMulDivisible` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b9cc643bf0da noted=b9cc643bf0da -->

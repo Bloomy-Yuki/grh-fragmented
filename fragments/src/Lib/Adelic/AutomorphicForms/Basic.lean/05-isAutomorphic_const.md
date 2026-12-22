@@ -40,19 +40,19 @@ content_hash: ed1ab16f0530
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`thetaIntegral_pairWeil`](../../../Weil/DualPair/ThetaIntegrals.lean/18-thetaIntegral_pairWeil.md#frag-4a26cb4e) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
-- [`carrierForm_ne_zero`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/11-carrierForm_ne_zero.md#frag-6e2b93cd) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`isForm_zero`](13-isForm_zero.md#frag-6fa333dc)
 - [`rapidFunctions`](30-rapidFunctions.md#frag-837c4d59)
-- [`eq_mul_of_integral_pairTheta`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/17-eq_mul_of_integral_pairTheta.md#frag-d73ddc51) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`thetaIntegral_pairWeil`](../../../Weil/DualPair/ThetaIntegrals.lean/18-thetaIntegral_pairWeil.md#frag-4a26cb4e) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [`exists_clm_eq_thetaIntegral_modDatum`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/19-exists_clm_eq_thetaIntegral_modDatum.md#frag-fbb585c9) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`eq_mul_of_integral_pairTheta`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/17-eq_mul_of_integral_pairTheta.md#frag-d73ddc51) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`carrierForm_ne_zero`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/11-carrierForm_ne_zero.md#frag-6e2b93cd) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-8cee2deb"></a>
 ## 1 · `isAutomorphic_const` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=80a8a30f5224 noted=80a8a30f5224 -->

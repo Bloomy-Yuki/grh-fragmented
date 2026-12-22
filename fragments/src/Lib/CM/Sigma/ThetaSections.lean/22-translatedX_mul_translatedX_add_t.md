@@ -50,7 +50,7 @@ content_hash: b1d7df3a8a13
 ## 1 · `translatedX_mul_translatedX_add_t` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d3bb04e1763e noted=d3bb04e1763e -->

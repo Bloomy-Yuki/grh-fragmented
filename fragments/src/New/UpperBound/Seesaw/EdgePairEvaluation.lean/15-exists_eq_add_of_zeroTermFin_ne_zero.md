@@ -49,15 +49,15 @@ content_hash: 70f7df1d7edd
 - [`exists_eq_iFin_add_isotropicBasisFin_of_mulVec_eq_zero`](14-exists_eq_iFin_add_isotropicBasisFin_of_mulVec_eq_zero.md#frag-6626586d)
 
 **Used by:**
-- [`exists_zeroTermFin_finHeisenbergOp_eq_smul`](31-exists_zeroTermFin_finHeisenbergOp_eq_smul.md#frag-614de069)
 - [`zeroTermFin_vacElem_ne_zero`](18-zeroTermFin_vacElem_ne_zero.md#frag-95bde726)
+- [`exists_zeroTermFin_finHeisenbergOp_eq_smul`](31-exists_zeroTermFin_finHeisenbergOp_eq_smul.md#frag-614de069)
 <!-- /frag:links -->
 
 <a id="frag-9bd3a299"></a>
 ## 1 · `exists_eq_add_of_zeroTermFin_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=acf34ce05b31 noted=acf34ce05b31 -->

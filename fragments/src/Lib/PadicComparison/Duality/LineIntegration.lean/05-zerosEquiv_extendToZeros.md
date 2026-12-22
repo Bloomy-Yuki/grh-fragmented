@@ -53,7 +53,7 @@ content_hash: 87ee685abe54
 ## 1 · `zerosEquiv_extendToZeros` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=730e94d86087 noted=730e94d86087 -->

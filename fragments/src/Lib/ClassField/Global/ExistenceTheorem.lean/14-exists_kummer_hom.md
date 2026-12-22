@@ -44,8 +44,8 @@ content_hash: 57cb3bbf53eb
 - [`rootPowHom_injective`](13-rootPowHom_injective.md#frag-510ab41c)
 
 **Used by:**
-- [`rootPowHom_kummerChar`](16-rootPowHom_kummerChar.md#frag-712007d5)
 - [`kummerChar`](15-kummerChar.md#frag-da0c2c3e)
+- [`rootPowHom_kummerChar`](16-rootPowHom_kummerChar.md#frag-712007d5)
 <!-- /frag:links -->
 
 <a id="frag-d1f38c9c"></a>

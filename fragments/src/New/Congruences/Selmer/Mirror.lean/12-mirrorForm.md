@@ -41,19 +41,19 @@ content_hash: f7e993260f97
 - [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
-- [`exists_linearMap_apply_eq_dualSelmer_conj`](23-exists_linearMap_apply_eq_dualSelmer_conj.md#frag-0c45d2d6)
-- [`mirrorForm_conj_γ_right`](21-mirrorForm_conj_-_right.md#frag-16886565)
 - [`mirrorForm_self_eq_zero`](18-mirrorForm_self_eq_zero.md#frag-2496caad)
 - [`mirrorForm_add_swap_eq_zero`](19-mirrorForm_add_swap_eq_zero.md#frag-4cf599e4)
-- [`mirrorForm_eq_zero`](22-mirrorForm_eq_zero.md#frag-849402de)
 - [`mirrorForm_conj_γ_left`](20-mirrorForm_conj_-_left.md#frag-c0201310)
+- [`mirrorForm_conj_γ_right`](21-mirrorForm_conj_-_right.md#frag-1e714a76)
+- [`mirrorForm_eq_zero`](22-mirrorForm_eq_zero.md#frag-849402de)
+- [`exists_linearMap_apply_eq_dualSelmer_conj`](23-exists_linearMap_apply_eq_dualSelmer_conj.md#frag-0c45d2d6)
 <!-- /frag:links -->
 
 <a id="frag-afd97baa"></a>
 ## 1 · `mirrorForm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0e239c914dd3 noted=0e239c914dd3 -->

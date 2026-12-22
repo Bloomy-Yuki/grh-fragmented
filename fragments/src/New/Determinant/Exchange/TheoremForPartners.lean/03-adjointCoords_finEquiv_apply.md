@@ -50,7 +50,7 @@ content_hash: b133c2a907f4
 ## 1 · `adjointCoords_finEquiv_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=067d68578057 noted=067d68578057 -->

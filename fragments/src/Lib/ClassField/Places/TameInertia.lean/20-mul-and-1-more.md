@@ -44,11 +44,11 @@ content_hash: cee243126bc9
 **Used by:**
 - [`linearFrob_mul`](../../../PadicHodge/Crystalline/Regularity.lean/16-linearFrob_mul.md#frag-7c713847) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`exists_isKilledBy_tateDual_tensor`](../../LocalDuality/CrystallineDuality.lean/21-exists_isKilledBy_tateDual_tensor.md#frag-112cb1c6) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`IsEigenQuotient.isKilledBy`](../../../Shimura/Eigenspace.lean/05-IsEigenQuotient.isKilledBy.md#frag-38a08194) · `src/Lib/Shimura/Eigenspace.lean`
+- [`PolyKillsAt.isKilledBy_of_roots`](../../../PadicHodge/Characters.lean/07-PolyKillsAt.isKilledBy_of_roots.md#frag-e75fe0e6) · `src/Lib/PadicHodge/Characters.lean`
 - [`linearFrob_pow`](../../../PadicHodge/Crystalline/Regularity.lean/17-linearFrob_pow.md#frag-847409fa) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`isKilledBy`](../../../PadicHodge/Limit/TraceLimit.lean/25-isKilledBy.md#frag-89ffec65) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`IsEigenQuotient.isKilledBy`](../../../Shimura/Eigenspace.lean/05-IsEigenQuotient.isKilledBy.md#frag-38a08194) · `src/Lib/Shimura/Eigenspace.lean`
 - [`New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/11-New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient.md#frag-a3498b16) · `src/Lib/Shimura/Eigenspace.lean`
-- [`PolyKillsAt.isKilledBy_of_roots`](../../../PadicHodge/Characters.lean/07-PolyKillsAt.isKilledBy_of_roots.md#frag-e75fe0e6) · `src/Lib/PadicHodge/Characters.lean`
 <!-- /frag:links -->
 
 <a id="frag-289253be"></a>

@@ -25,7 +25,7 @@
 | 13 | [`bijective_pow_of_ne_one_of_prime_finrank`](13-bijective_pow_of_ne_one_of_prime_finrank.md) | lemma | 225–239 | — | — | ⬜ | *not described yet* |
 | 14 | [Short definitions: `baseChangeGf`, `galoisGf`](14-baseChangeGf-and-1-more.md) | definitions | 242–254 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Defs.lean](../../../Adelic/Unitary/Defs.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Unitary/Defs.lean`](../../../Adelic/Unitary/Defs.lean/README.md)
 
-**Used by files:** [MatrixPolynomials.lean](../../../General/LinearAlgebra/MatrixPolynomials.lean/README.md)
+**Used by files:** [`src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`](../../../General/LinearAlgebra/MatrixPolynomials.lean/README.md)
 <!-- /frag:index -->

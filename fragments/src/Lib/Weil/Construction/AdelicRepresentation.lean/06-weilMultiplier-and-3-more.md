@@ -49,28 +49,28 @@ content_hash: fb2261a7dcaf
 - [`G.toUnitary`](../../../Adelic/Unitary/Defs.lean/23-G.toUnitary.md#frag-121eb792) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
+- [`adelicAction`](09-adelicAction.md#frag-9c3e95d9)
 - [`weilMultiplier_inv`](10-weilMultiplier_inv.md#frag-0ea2822f)
-- [`_root_.New.weilMultiplier_fromBlocks`](../ProductsAndTransport.lean/09-_root_.New.weilMultiplier_fromBlocks.md#frag-106166f0) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`weilMultiplier_ne_zero`](11-weilMultiplier_ne_zero.md#frag-abdb660f)
+- [`dataInner_vacElem_omega_vacElem`](18-dataInner_vacElem_omega_vacElem.md#frag-b4c16f73)
 - [`norm_omega_le`, `dataInner_omega_vacElem_omega`](19-norm_omega_le-and-2-more.md#frag-37d6ffb3)
+- [`_root_.New.weilMultiplier_fromBlocks`](../ProductsAndTransport.lean/09-_root_.New.weilMultiplier_fromBlocks.md#frag-106166f0) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`map_omega`](../ProductsAndTransport.lean/18-map_omega.md#frag-6ffdb61d) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`omega_integrated`](../VacuumProjections.lean/15-omega_integrated.md#frag-a081f1ce) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`projOn_omega`](../VacuumProjections.lean/39-projOn_omega.md#frag-e4ce8864) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`conj_weilMultiplier_of_eq_neg`](../../DualPair/FiniteAction.lean/22-conj_weilMultiplier_of_eq_neg.md#frag-cdb02889) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`flipCoords_map_omega`](../../DualPair/Flip.lean/05-flipCoords_map_omega.md#frag-3f12cc95) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`_root_.New.exists_norm_pairWeil_mul_real_le`](../../DualPair/ThetaLiftConvergence.lean/07-_root_.New.exists_norm_pairWeil_mul_real_le.md#frag-4866052a) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
-- [`map_omega`](../ProductsAndTransport.lean/18-map_omega.md#frag-6ffdb61d) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
-- [`zeroTerm_omega_levi`](../../MixedModel/ThetaInvariance.lean/12-zeroTerm_omega_levi.md#frag-892892df) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`exists_hyperbolic_levi_multiplier_nonneg`](../../MixedModel/ThetaInvariance.lean/04-exists_hyperbolic_levi_multiplier_nonneg.md#frag-97c3fdec) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`weilMultiplier_mul_of_mem_maxCompact`](../../DualPair/WeilAction.lean/25-weilMultiplier_mul_of_mem_maxCompact.md#frag-9ab6db03) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`adelicAction`](09-adelicAction.md#frag-9c3e95d9)
-- [`omega_integrated`](../VacuumProjections.lean/15-omega_integrated.md#frag-a081f1ce) · `src/Lib/Weil/Construction/VacuumProjections.lean`
-- [`weilMultiplier_ne_zero`](11-weilMultiplier_ne_zero.md#frag-abdb660f)
+- [`weilMultiplier_mul_of_mem_maxCompact`](../../DualPair/WeilAction.lean/25-weilMultiplier_mul_of_mem_maxCompact.md#frag-c51d050a) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`Space.dataInner_omega_of_mem_maxCompact`](../../DualPair/WeilAction.lean/26-Space.dataInner_omega_of_mem_maxCompact.md#frag-b1d88a53) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`dataInner_vacElem_omega_vacElem`](18-dataInner_vacElem_omega_vacElem.md#frag-b4c16f73)
-- [`conj_weilMultiplier_of_eq_neg`](../../DualPair/FiniteAction.lean/22-conj_weilMultiplier_of_eq_neg.md#frag-cdb02889) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`projOn_omega`](../VacuumProjections.lean/39-projOn_omega.md#frag-e4ce8864) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`exists_hyperbolic_levi_multiplier_nonneg`](../../MixedModel/ThetaInvariance.lean/04-exists_hyperbolic_levi_multiplier_nonneg.md#frag-c58a8631) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`weilMultiplier_conj_levi`](../../MixedModel/ThetaInvariance.lean/09-weilMultiplier_conj_levi.md#frag-f1b777ca) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`zeroTerm_omega_levi`](../../MixedModel/ThetaInvariance.lean/12-zeroTerm_omega_levi.md#frag-892892df) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`map_eq_integral_dataInner`](17-dataInner_apply-and-8-more.md#frag-d58ca480)
 - [`summable_modelInner`](28-summable_modelInner.md#frag-06655fee)
+- [`exists_tsum_slice_le`](../../MixedModel/ZeroTerm.lean/22-exists_tsum_slice_le.md#frag-e9c5bef2) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`IsAdapted.slice_omega_eq_integral`](../../MixedModel/ZeroTerm.lean/28-IsAdapted.slice_omega_eq_integral.md#frag-77d4adb1) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`exists_isSchwartzVector_realSlice_eq`](../../../../New/Determinant/Exchange/RealVectors.lean/02-exists_isSchwartzVector_realSlice_eq.md#frag-b25d31ad) · `src/New/Determinant/Exchange/RealVectors.lean`
-- [`map_eq_integral_dataInner`](17-dataInner_apply-and-8-more.md#frag-d58ca480)
-- [`exists_tsum_slice_le`](../../MixedModel/ZeroTerm.lean/22-exists_tsum_slice_le.md#frag-e9c5bef2) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`continuous_frameWeight`](../../Periods/DescentVanishing.lean/22-movedFrame_secondBlock_mul-and-6-more.md#frag-1825825e) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 <!-- /frag:links -->
 

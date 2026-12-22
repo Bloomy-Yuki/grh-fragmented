@@ -21,7 +21,7 @@
 | 9 | [`eq_smul_det_pow_of_unitary`](09-eq_smul_det_pow_of_unitary.md) | lemma | 272–296 | — | — | ⬜ | *not described yet* |
 | 10 | [`exists_forall_eq_mul_map_det_pow`](10-exists_forall_eq_mul_map_det_pow.md) | lemma | 299–347 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SchurOrthogonality.lean](../SchurOrthogonality.lean/README.md)
+**Uses files:** [`src/Lib/GLn/SchurModule/SchurOrthogonality.lean`](../SchurOrthogonality.lean/README.md)
 
-**Used by files:** [ExplicitMatching.lean](../../../../New/Determinant/Exchange/ExplicitMatching.lean/README.md)
+**Used by files:** [`src/New/Determinant/Exchange/ExplicitMatching.lean`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/README.md)
 <!-- /frag:index -->

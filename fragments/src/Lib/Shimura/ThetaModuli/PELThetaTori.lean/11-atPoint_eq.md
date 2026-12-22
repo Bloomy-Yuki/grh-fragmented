@@ -46,7 +46,7 @@ content_hash: 0549573fd03e
 ## 1 · `atPoint_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0372fa7f270e noted=0372fa7f270e -->

@@ -45,7 +45,7 @@ content_hash: a9795648a05a
 ## 1 · `two_mul_count_exponent_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=21dab2d51512 noted=21dab2d51512 -->

@@ -53,7 +53,7 @@ content_hash: fec40015cd08
 ## 1 · `ModuliPoint.isLevelIso_act_of_inv_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=37f0519adef2 noted=37f0519adef2 -->

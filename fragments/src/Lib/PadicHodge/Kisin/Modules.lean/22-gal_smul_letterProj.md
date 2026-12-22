@@ -42,11 +42,11 @@ content_hash: 4e7e8b797796
 - [`smul_letterProj`](21-smul_letterProj.md#frag-1617aa80)
 
 **Used by:**
-- [`mem_liftIdeal_of_mul_eq_mul_smul_sub`](../../../../New/Congruences/Lifting/CupProductBound.lean/33-mem_liftIdeal_of_mul_eq_mul_smul_sub.md#frag-3dae2fee) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`projTrivial_depthOperator_eq_zero`](../../../../New/Congruences/Lifting/SidePoints.lean/31-projTrivial_depthOperator_eq_zero.md#frag-5b4e64fa) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`PairingSide.projTrivial_coeff_sub_mem_withOrders`](../../../../New/Congruences/Lifting/LongGap.lean/13-PairingSide.projTrivial_coeff_sub_mem_withOrders.md#frag-68632b71) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`gal_smul_mem_letterPart`](26-gal_smul_mem_letterPart-and-3-more.md#frag-abf50c9c)
 - [`comp_letterProj_mem_forms`](39-comp_letterProj_mem_forms.md#frag-f17892bd)
+- [`mem_liftIdeal_of_mul_eq_mul_smul_sub`](../../../../New/Congruences/Lifting/CupProductBound.lean/33-mem_liftIdeal_of_mul_eq_mul_smul_sub.md#frag-3dae2fee) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`PairingSide.projTrivial_coeff_sub_mem_withOrders`](../../../../New/Congruences/Lifting/LongGap.lean/13-PairingSide.projTrivial_coeff_sub_mem_withOrders.md#frag-68632b71) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`projTrivial_depthOperator_eq_zero`](../../../../New/Congruences/Lifting/SidePoints.lean/31-projTrivial_depthOperator_eq_zero.md#frag-5b4e64fa) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`zTauUnit_inv_smul_sub_mem_kerWithOrders`](../../../../New/Congruences/Lifting/SidePoints.lean/36-zTauUnit_inv_smul_sub_mem_kerWithOrders-and-1-more.md#frag-f4a6897a) · `src/New/Congruences/Lifting/SidePoints.lean`
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: 4e7e8b797796
 ## 1 · `gal_smul_letterProj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a3a01e3a01bf noted=a3a01e3a01bf -->

@@ -39,17 +39,17 @@ content_hash: 67e84f806fee
 - [`agreeWithOneOn`](10-agreeWithOneOn.md#frag-595602a9)
 
 **Used by:**
-- [`code`](13-conj_mem_unitriangular.md#frag-08696358)
-- [`isCocompact_ratBessel`](../../../Weil/Periods/BesselIntegral.lean/04-isCocompact_ratBessel.md#frag-4634a575) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [commands](13-conj_mem_unitriangular.md#frag-08696358)
 - [`mul_apply_sub_mul_apply_of_unitriangular`](../../../LocalGL/Iwahori/HeckeDegrees.lean/03-mul_apply_sub_mul_apply_of_unitriangular.md#frag-6d093118) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`exists_unitriangular_mul_map_mem_matrix`](../../../Weil/Periods/BesselIntegral.lean/03-exists_unitriangular_mul_map_mem_matrix.md#frag-9afd48ab) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`isCocompact_ratBessel`](../../../Weil/Periods/BesselIntegral.lean/04-isCocompact_ratBessel.md#frag-4634a575) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 <!-- /frag:links -->
 
 <a id="frag-a970832d"></a>
 ## 1 · `mem_agreeWithOneOn` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0a808b3548cb noted=0a808b3548cb -->

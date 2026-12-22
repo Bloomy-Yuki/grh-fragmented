@@ -44,8 +44,8 @@ content_hash: 701efe556579
 - [`isBijective_iff_of_coeff_iso`](../../Cohomology/Etale/BijectiveComparisons.lean/36-IsBijective.trans_iff-and-3-more.md#frag-2f2e9be5) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
 **Used by:**
-- [`compatibleRootsAreLines_padicTest`](../Crystalline/ComparisonMap.lean/24-compatibleRootsAreLines_padicTest.md#frag-0f4b2b77) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`isCohomEquiv_gluing_generic`](../../Cohomology/ProjectiveLine/PerfectLine.lean/24-isCohomEquiv_gluing_generic.md#frag-29f78887) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`compatibleRootsAreLines_padicTest`](../Crystalline/ComparisonMap.lean/24-compatibleRootsAreLines_padicTest.md#frag-0f4b2b77) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-f859a511"></a>

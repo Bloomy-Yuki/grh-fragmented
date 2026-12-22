@@ -47,9 +47,9 @@ content_hash: 1099b523582d
 - [`tableauWeight`](../../../../Lib/GLn/SchurModule/Basic.lean/14-tableauWeight-and-2-more.md#frag-2eeaf8c2) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`mul_sumDegreeOf_le`](06-mul_sumDegreeOf_le.md#frag-20bdaae7)
-- [`colengthDvd_integralFormsAt_diagPointN`](09-colengthDvd_integralFormsAt_diagPointN.md#frag-560624ff)
 - [`sumDegreeOf_eq`](05-sumDegreeOf_eq.md#frag-605a8fac)
+- [`mul_sumDegreeOf_le`](06-mul_sumDegreeOf_le.md#frag-6339876a)
+- [`colengthDvd_integralFormsAt_diagPointN`](09-colengthDvd_integralFormsAt_diagPointN.md#frag-560624ff)
 - [`colengthDvd_comap_upOperator_pow`](11-colengthDvd_comap_upOperator_pow.md#frag-ce7bec0f)
 - [`exists_colengthDvd_upIntegralForms_pow`](12-exists_colengthDvd_upIntegralForms_pow.md#frag-e25d447d)
 <!-- /frag:links -->
@@ -58,7 +58,7 @@ content_hash: 1099b523582d
 ## 1 · `sumDegreeOf` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ad3528944325 noted=ad3528944325 -->

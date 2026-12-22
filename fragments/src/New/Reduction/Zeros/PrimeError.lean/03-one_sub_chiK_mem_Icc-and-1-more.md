@@ -45,11 +45,11 @@ where $\lambda(n)=\Lambda(n)(1-\chi_K(n))$ on $n\equiv1\pmod q$ and $0$ elsewher
 
 **Used by:**
 - [`lambdaKResidueClass_le_two_mul_vonMangoldt`](04-lambdaKResidueClass_le_two_mul_vonMangoldt.md#frag-b6ae4d71)
-- [`abs_countError_le`](../PrimeNumberTheorem.lean/04-abs_countError_le.md#frag-3cf3251d) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
-- [`abs_lambdaKSum_exp_le`](08-abs_lambdaKSum_exp_le.md#frag-47bb241c)
-- [`LSeries_lambdaKResidueClass`](14-LSeries_lambdaKResidueClass.md#frag-add3183e)
 - [`primeSum_mem_Icc`](../../PrimeSums.lean/15-primeSum_mem_Icc.md#frag-d0634098) · `src/New/Reduction/PrimeSums.lean`
 - [`lambdaKResidueClass_nonneg_and_abs_le`](07-lambdaKResidueClass_nonneg_and_abs_le.md#frag-e23381e8)
+- [`abs_lambdaKSum_exp_le`](08-abs_lambdaKSum_exp_le.md#frag-47bb241c)
+- [`LSeries_lambdaKResidueClass`](14-LSeries_lambdaKResidueClass.md#frag-add3183e)
+- [`abs_countError_le`](../PrimeNumberTheorem.lean/04-abs_countError_le.md#frag-3cf3251d) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-d377ad0d"></a>

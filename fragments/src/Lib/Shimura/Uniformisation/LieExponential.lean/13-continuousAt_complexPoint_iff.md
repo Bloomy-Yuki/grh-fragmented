@@ -41,10 +41,10 @@ content_hash: 35847288863c
 - [`PointFn.IsRegularOn`](../../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`LineBundle.IsProjEmbedding.compactSpace_complexPoint`](20-LineBundle.IsProjEmbedding.compactSpace_complexPoint.md#frag-17aec946)
-- [`LineBundle.IsProjEmbedding.nonempty_uniformisation`](23-LineBundle.IsProjEmbedding.nonempty_uniformisation.md#frag-b780fd56)
 - [`exists_holomorphic_chart`](19-exists_holomorphic_chart.md#frag-caa4bc15)
+- [`LineBundle.IsProjEmbedding.compactSpace_complexPoint`](20-LineBundle.IsProjEmbedding.compactSpace_complexPoint.md#frag-17aec946)
 - [`isTopologicalAddGroup_complexPoint`](21-isTopologicalAddGroup_complexPoint.md#frag-cb1a98ac)
+- [`LineBundle.IsProjEmbedding.nonempty_uniformisation`](23-LineBundle.IsProjEmbedding.nonempty_uniformisation.md#frag-b780fd56)
 <!-- /frag:links -->
 
 <a id="frag-2bcc3a95"></a>

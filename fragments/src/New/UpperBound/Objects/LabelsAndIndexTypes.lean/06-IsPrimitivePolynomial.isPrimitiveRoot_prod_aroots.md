@@ -49,7 +49,7 @@ content_hash: 5d5134e82f61
 ## 1 · `IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=908e2c658ea7 noted=908e2c658ea7 -->

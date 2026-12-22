@@ -41,9 +41,9 @@ content_hash: d6470f457b17
 - [`reducedHalfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-9e1a3e5e) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`flatKernelWeight_antiholomorphicWeight_bounds`](10-flatKernelWeight_antiholomorphicWeight_bounds.md#frag-08830583)
+- [`flatKernelWeight_antiholomorphicWeight_bounds`](10-flatKernelWeight_antiholomorphicWeight_bounds.md#frag-26f9ddcd)
+- [`exists_sum_choiceFn_eq_integral`](15-exists_sum_choiceFn_eq_integral.md#frag-e070dcf1)
 - [`integral_mul_polyMatrixCoeff_paddedMinorProd`](19-integral_mul_polyMatrixCoeff_paddedMinorProd.md#frag-73e0dcd2)
-- [`exists_sum_choiceFn_eq_integral`](15-exists_sum_choiceFn_eq_integral.md#frag-800893f4)
 - [`exists_choiceFn_approx`](20-exists_choiceFn_approx.md#frag-c690dd47)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: d6470f457b17
 ## 1 · `flatKernelWeight` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1d4fdc8e90ba noted=1d4fdc8e90ba -->

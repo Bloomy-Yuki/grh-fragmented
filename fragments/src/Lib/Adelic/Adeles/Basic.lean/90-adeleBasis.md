@@ -41,17 +41,17 @@ content_hash: 136b45cd34e8
 - [`isHomeomorph_adeleCombination`](89-isHomeomorph_adeleCombination.md#frag-683fc543)
 
 **Used by:**
+- [`instance : Free (𝔸f K) (𝔸f L)`, `instance : Module.Finite (𝔸f K) (𝔸f L)`](../IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-ca0469a0) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`adeleNorm_algebraMap`](../IdeleModulus.lean/23-adeleNorm_algebraMap.md#frag-076e421b) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`adjoinRootAdelePowerBasis`](../../../General/NumberTheory/CMFields.lean/07-adjoinRootAdelePowerBasis.md#frag-1b1e2ea4) · `src/Lib/General/NumberTheory/CMFields.lean`
 - [`IsFrameFor.unique`](../../../Shimura/HeckeTower/HeckeData.lean/38-IsFrameFor.unique.md#frag-4089d606) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`instance : Module.Finite (𝔸f K) (𝔸f L)`, `instance : Free (𝔸f K) (𝔸f L)`](../IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-5bc5749a) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 <!-- /frag:links -->
 
 <a id="frag-eecb3581"></a>
 ## 1 · `adeleBasis` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e899cd4a30a7 noted=e899cd4a30a7 -->

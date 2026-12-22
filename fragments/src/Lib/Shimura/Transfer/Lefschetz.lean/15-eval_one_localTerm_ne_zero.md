@@ -51,7 +51,7 @@ content_hash: 1c5fb95755fb
 ## 1 · `eval_one_localTerm_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dfc7c202f6a9 noted=dfc7c202f6a9 -->

@@ -48,7 +48,7 @@ content_hash: fed4ef7523ba
 ## 1 · `isPlaceOver_placeOver_of_exists` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=babe373765fa noted=babe373765fa -->

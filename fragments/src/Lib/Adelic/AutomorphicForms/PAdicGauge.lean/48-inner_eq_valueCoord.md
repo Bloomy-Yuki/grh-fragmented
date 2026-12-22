@@ -54,7 +54,7 @@ content_hash: 8e1f5b5741a0
 ## 1 · `inner_eq_valueCoord` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=500351fe28e4 noted=500351fe28e4 -->

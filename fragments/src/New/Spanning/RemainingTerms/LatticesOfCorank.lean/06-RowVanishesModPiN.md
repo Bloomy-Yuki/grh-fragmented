@@ -42,20 +42,20 @@ content_hash: 966dca74812d
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`encard_rowVanishesModPiN_le`](16-encard_rowVanishesModPiN_le.md#frag-20e8a03c)
-- [`exists_sum_discWeightIfRowVanishes_le`](22-exists_sum_discWeightIfRowVanishes_le.md#frag-27002228)
-- [`map_le_and_rowVanishesModPiN_of_out_eq`](09-map_le_and_rowVanishesModPiN_of_out_eq.md#frag-2faff2de)
 - [`discWeightIfRowVanishes`](07-discWeightIfRowVanishes.md#frag-3ffef861)
+- [`map_le_and_rowVanishesModPiN_of_out_eq`](09-map_le_and_rowVanishesModPiN_of_out_eq.md#frag-2faff2de)
 - [`tsum_discriminant_inv_le_of_out_eq`](10-tsum_discriminant_inv_le_of_out_eq.md#frag-6fde447d)
+- [`encard_rowVanishesModPiN_le`](16-encard_rowVanishesModPiN_le.md#frag-b25c38a5)
 - [`exists_saturatedLattice_encard_rowVanishesModPiN_le`](17-exists_saturatedLattice_encard_rowVanishesModPiN_le.md#frag-a741dcc8)
 - [`sum_discWeightIfRowVanishes_eq_encard_mul`](21-sum_discWeightIfRowVanishes_eq_encard_mul.md#frag-c28fb413)
+- [`exists_sum_discWeightIfRowVanishes_le`](22-exists_sum_discWeightIfRowVanishes_le.md#frag-27002228)
 <!-- /frag:links -->
 
 <a id="frag-f3194fe5"></a>
 ## 1 · `RowVanishesModPiN` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e6d1cbc5793d noted=e6d1cbc5793d -->

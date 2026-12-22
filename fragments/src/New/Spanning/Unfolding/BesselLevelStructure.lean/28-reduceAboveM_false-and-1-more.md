@@ -43,8 +43,8 @@ content_hash: d375311021ee
 
 **Used by:**
 - [`inv_ideleM_smul_mem_iff`](34-inv_ideleM_smul_mem_iff.md#frag-17605ca9)
-- [`inv_ideleM_mem_integralOff`](../Moments.lean/34-inv_ideleM_mem_integralOff.md#frag-aa3d1a44) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`exists_reduceAboveM_eq`](../Climbing.lean/04-exists_reduceAboveM_eq.md#frag-d503b1cd) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`inv_ideleM_mem_integralOff`](../Moments.lean/34-inv_ideleM_mem_integralOff.md#frag-aa3d1a44) · `src/New/Spanning/Unfolding/Moments.lean`
 <!-- /frag:links -->
 
 <a id="frag-6c1df04d"></a>

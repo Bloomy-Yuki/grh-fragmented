@@ -48,8 +48,8 @@ content_hash: 2ac384558e07
 - [`semichar_add`](17-semichar_add.md#frag-b7bfad6f)
 
 **Used by:**
-- [`isVacuum_finVac`](22-isVacuum_finVac.md#frag-8009b44b)
 - [`semichar_mul_self`](19-semichar_mul_self.md#frag-b642f484)
+- [`isVacuum_finVac`](22-isVacuum_finVac.md#frag-8009b44b)
 <!-- /frag:links -->
 
 <a id="frag-ca98a675"></a>

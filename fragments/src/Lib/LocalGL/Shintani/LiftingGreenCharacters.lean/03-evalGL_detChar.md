@@ -40,15 +40,15 @@ content_hash: da4f645408d5
 - [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 
 **Used by:**
-- [`trivialLift_mem_range_typeProjection`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/05-trivialLift_mem_range_typeProjection.md#frag-21991730) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`New.exists_reindexGL_apply_eq_smul_of_finsum_ne_zero`](../../Iwahori/SortedExponents.lean/22-New.exists_reindexGL_apply_eq_smul_of_finsum_ne_zero.md#frag-863413de) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`trivialLift_mem_range_typeProjection`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/05-trivialLift_mem_range_typeProjection.md#frag-21991730) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 <!-- /frag:links -->
 
 <a id="frag-25ec91c6"></a>
 ## 1 · `evalGL_detChar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c8bbbb1ec842 noted=c8bbbb1ec842 -->

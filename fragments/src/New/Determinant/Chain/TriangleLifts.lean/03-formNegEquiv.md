@@ -43,18 +43,18 @@ content_hash: d3bce20bccb4
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
+- [`exists_isTriangle`](../ChainNorms.lean/19-exists_isTriangle.md#frag-accd21eb) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`formNegEquiv_apply_neg`, `formNegEquiv_formRep`](04-formNegEquiv_apply_neg-and-1-more.md#frag-742319f1)
 - [`Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTransposedLift`](11-Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTrans.md#frag-122e3153)
 - [`triangleNegEquiv`](12-TriangleForm-and-3-more.md#frag-2fac730e)
-- [`formNegEquiv_apply_neg`, `formNegEquiv_formRep`](04-formNegEquiv_apply_neg-and-1-more.md#frag-742319f1)
 - [`triangleNegEquiv_succ_apply`](13-triangleNegEquiv_succ_apply.md#frag-a22a81b7)
-- [`exists_isTriangle`](../ChainNorms.lean/19-exists_isTriangle.md#frag-accd21eb) · `src/New/Determinant/Chain/ChainNorms.lean`
 <!-- /frag:links -->
 
 <a id="frag-8a482b7f"></a>
 ## 1 · `formNegEquiv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3d3329afadcf noted=3d3329afadcf -->

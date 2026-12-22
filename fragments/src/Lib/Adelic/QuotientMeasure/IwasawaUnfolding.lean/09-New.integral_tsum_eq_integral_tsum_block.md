@@ -41,8 +41,8 @@ content_hash: b4f89f205963
 - [`integral_count_eq_tsum`](../Basic.lean/15-measurePreserving_count-and-1-more.md#frag-46b6b6cc) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
-- [`New.integral_tsum_block`](11-New.integral_tsum_block.md#frag-56d363aa)
 - [`New.tsum_integral_eq_integral_tsum_block`](10-New.tsum_integral_eq_integral_tsum_block.md#frag-720f44d3)
+- [`New.integral_tsum_block`](11-New.integral_tsum_block.md#frag-56d363aa)
 <!-- /frag:links -->
 
 <a id="frag-05b0a27d"></a>

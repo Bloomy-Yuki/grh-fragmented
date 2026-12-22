@@ -45,8 +45,8 @@ content_hash: f1de8634bcbf
 - [`sizeAt_pow`](05-sizeAt_mul-and-2-more.md#frag-c43fc7a2)
 
 **Used by:**
-- [`le_iSup_of_mem_sizes`](16-le_iSup_of_mem_sizes.md#frag-1d808af9)
 - [`hasMultiplicativeNorm_of_frequently_hasShiftBound`](../MultiplicativeNorm.lean/24-hasMultiplicativeNorm_of_frequently_hasShiftBound.md#frag-c2774eef) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`le_iSup_of_mem_sizes`](16-le_iSup_of_mem_sizes.md#frag-1d808af9)
 - [`IsAmpleType.thetaNorm_pos`](18-IsAmpleType.nsmul-and-1-more.md#frag-d217bf78)
 - [`mem_normBall`](../../ThetaNormality/NormalGeneration.lean/12-mem_normBall.md#frag-fe5860b1) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 <!-- /frag:links -->

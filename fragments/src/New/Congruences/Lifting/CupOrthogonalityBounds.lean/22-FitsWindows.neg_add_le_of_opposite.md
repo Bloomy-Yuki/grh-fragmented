@@ -46,7 +46,7 @@ content_hash: b3df293e53b2
 ## 1 · `FitsWindows.neg_add_le_of_opposite` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=993b3852c258 noted=993b3852c258 -->

@@ -47,7 +47,7 @@ content_hash: c529afc64cb9
 ## 1 · `IsBlockRule.shiftedEntry_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fc13daf8ee3b noted=fc13daf8ee3b -->

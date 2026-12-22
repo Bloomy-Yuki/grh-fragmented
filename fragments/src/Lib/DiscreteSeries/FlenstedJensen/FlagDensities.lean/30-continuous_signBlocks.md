@@ -46,7 +46,7 @@ content_hash: beb183db2fc3
 ## 1 · `continuous_signBlocks` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=82265aa41cd0 noted=82265aa41cd0 -->

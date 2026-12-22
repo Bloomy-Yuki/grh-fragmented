@@ -45,15 +45,15 @@ content_hash: eb7d454a02f3
 - [`tendsto_place_comap_cofinite`](../../../../Lib/Adelic/Adeles/Basic.lean/25-tendsto_place_comap_cofinite.md#frag-97d1dad9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`New.Selmer.TriangleEntry.nonempty`](16-New.Selmer.TriangleEntry.nonempty.md#frag-706a562b)
 - [`New.Selmer.TriangleEntry.exists_mayFollow`](15-New.Selmer.TriangleEntry.exists_mayFollow.md#frag-f94c3e37)
+- [`New.Selmer.TriangleEntry.nonempty`](16-New.Selmer.TriangleEntry.nonempty.md#frag-706a562b)
 <!-- /frag:links -->
 
 <a id="frag-35bf6888"></a>
 ## 1 · `New.Selmer.eventually_primeBelowPlus_notMem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f174b66c8fb9 noted=f174b66c8fb9 -->

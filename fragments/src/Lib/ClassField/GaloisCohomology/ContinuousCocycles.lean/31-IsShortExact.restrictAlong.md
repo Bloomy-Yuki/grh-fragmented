@@ -47,7 +47,7 @@ content_hash: 2bc8eb8ac6ee
 ## 1 · `IsShortExact.restrictAlong` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=12f77559c8a1 noted=12f77559c8a1 -->

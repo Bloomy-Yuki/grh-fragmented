@@ -49,7 +49,7 @@ content_hash: 33eebaec91ee
 ## 1 · `mul_posPart_weight_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4e69339f0da0 noted=4e69339f0da0 -->

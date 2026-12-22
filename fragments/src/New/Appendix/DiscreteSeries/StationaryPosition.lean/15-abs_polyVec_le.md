@@ -43,8 +43,8 @@ content_hash: 883048fef0a5
 - [`abs_eval_nodal_le`](13-abs_eval_nodal_le.md#frag-3c93c2f9)
 
 **Used by:**
-- [`AreSeparatedNodes.norm_pow_mulVec_positionVec_le`](32-AreSeparatedNodes.norm_pow_mulVec_positionVec_le.md#frag-11382808)
 - [`AreSeparatedNodes.norm_positionVec_le`](23-AreSeparatedNodes.norm_positionVec_le.md#frag-65a1765d)
+- [`AreSeparatedNodes.norm_pow_mulVec_positionVec_le`](32-AreSeparatedNodes.norm_pow_mulVec_positionVec_le.md#frag-11382808)
 <!-- /frag:links -->
 
 <a id="frag-c87a4450"></a>

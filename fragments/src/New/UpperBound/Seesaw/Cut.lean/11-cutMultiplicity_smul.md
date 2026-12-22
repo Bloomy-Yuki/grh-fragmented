@@ -53,7 +53,7 @@ content_hash: ad90bfda91cd
 ## 1 · `cutMultiplicity_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cc53940ab7a4 noted=cc53940ab7a4 -->

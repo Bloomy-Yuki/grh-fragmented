@@ -45,10 +45,10 @@ content_hash: 68cabc8de864
 - [`norm_inner_J₁_le`](17-norm_inner_J1_le.md#frag-2f868719)
 
 **Used by:**
-- [`New.RealPlace.norm_frameMatrix_le_of_isBoundedInCell`](../SobolevBound.lean/08-New.RealPlace.norm_frameMatrix_le_of_isBoundedInCell.md#frag-062d79e6) · `src/New/Spanning/Bessel/SobolevBound.lean`
 - [`New.inv_apply_eStar_eq_sum_frameVector`](../OpenCellBound.lean/06-New.inv_apply_eStar_eq_sum_frameVector.md#frag-f9a42cf1) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`New.BesselSystem.exists_isOpenCellBound`](../OpenCellBound.lean/23-New.BesselSystem.exists_isOpenCellBound.md#frag-34673573) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`New.RealPlace.norm_frameMatrix_le_of_isBoundedInCell`](../SobolevBound.lean/08-New.RealPlace.norm_frameMatrix_le_of_isBoundedInCell.md#frag-062d79e6) · `src/New/Spanning/Bessel/SobolevBound.lean`
 - [`New.norm_le_of_besselLength_gramSection_mul_le`](../OpenCellBound.lean/07-New.norm_le_of_besselLength_gramSection_mul_le.md#frag-3f8dc5ed) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`New.BesselSystem.exists_isOpenCellBound`](../OpenCellBound.lean/23-New.BesselSystem.exists_isOpenCellBound.md#frag-34673573) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 - [`IsNear.norm_frameProducts_le`](../../Unfolding/Terms.lean/33-IsNear.norm_frameProducts_le.md#frag-db1c09c0) · `src/New/Spanning/Unfolding/Terms.lean`
 <!-- /frag:links -->
 

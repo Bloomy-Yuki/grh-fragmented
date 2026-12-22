@@ -41,10 +41,10 @@ content_hash: 597d332caf4f
 - [`rootDiscr_pos`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-4becf115) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 
 **Used by:**
-- [`hasConjugateGrowth_of_isHomogeneous`](../../../UpperBound/Kernels/DefiniteKernelSize.lean/10-hasConjugateGrowth_of_isHomogeneous.md#frag-802b1e29) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
-- [`norm_map_sq_div_bigOmega_mul_le`](../../../UpperBound/Kernels/DefiniteKernelSize.lean/09-norm_map_sq_div_bigOmega_mul_le.md#frag-96f5a376) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
 - [`New.Data.CriticalPair.exists_log_norm_map_norm_sq_trivialLift_eq_add_sum_jetSize`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/10-New.Data.CriticalPair.exists_log_norm_map_norm_sq_trivialLif.md#frag-ab4c5743) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`log_M_div_bigOmega_mem_Icc`](../../../Reduction/Data/Sizes.lean/13-log_M_div_bigOmega_mem_Icc.md#frag-dc389da0) · `src/New/Reduction/Data/Sizes.lean`
+- [`norm_map_sq_div_bigOmega_mul_le`](../../../UpperBound/Kernels/DefiniteKernelSize.lean/09-norm_map_sq_div_bigOmega_mul_le.md#frag-96f5a376) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
+- [`hasConjugateGrowth_of_isHomogeneous`](../../../UpperBound/Kernels/DefiniteKernelSize.lean/10-hasConjugateGrowth_of_isHomogeneous.md#frag-802b1e29) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
 - [`New.Parameters.exists_isJetConjugation`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/04-New.Parameters.exists_isJetConjugation.md#frag-f343c5be) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 597d332caf4f
 ## 1 · `bigOmega_pos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=136a5fe85fba noted=136a5fe85fba -->

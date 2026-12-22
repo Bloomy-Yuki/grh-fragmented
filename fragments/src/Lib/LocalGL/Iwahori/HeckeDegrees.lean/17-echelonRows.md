@@ -39,18 +39,18 @@ content_hash: f336d76910f7
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`partialHecke_hyperplane_count_of_invariant`](24-partialHecke_hyperplane_count_of_invariant.md#frag-05e4f247)
-- [`mem_echelonRows`](18-mem_echelonRows.md#frag-0aced65a)
-- [`card_echelonRows_mem_residueKer`](20-card_echelonRows_mem_residueKer.md#frag-24dd1f2f)
-- [`sum_echelonRows_indicator_partialCosets_eq`](23-sum_echelonRows_indicator_partialCosets_eq.md#frag-8e59f32d)
+- [`mem_echelonRows`](18-mem_echelonRows.md#frag-136be592)
 - [`card_echelonRows`](19-card_echelonRows.md#frag-d33f2332)
+- [`card_echelonRows_mem_residueKer`](20-card_echelonRows_mem_residueKer.md#frag-8d6cdfbe)
+- [`sum_echelonRows_indicator_partialCosets_eq`](23-sum_echelonRows_indicator_partialCosets_eq.md#frag-a80ed378)
+- [`partialHecke_hyperplane_count_of_invariant`](24-partialHecke_hyperplane_count_of_invariant.md#frag-05e4f247)
 <!-- /frag:links -->
 
 <a id="frag-e315942f"></a>
 ## 1 · `echelonRows` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e01f550caacc noted=e01f550caacc -->

@@ -50,7 +50,7 @@ content_hash: caaea53e73d0
 ## 1 · `instance [CMType E] (χ : QZChar Gal(Ω/E)) : CMTypeOver E (s…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e0dca966c4f6 noted=e0dca966c4f6 -->

@@ -38,15 +38,15 @@ content_hash: dc4375739237
 **Depends on:**
 - [`CMBase`](../../Uniformisation/AdelicFrames.lean/02-CMBase.md#frag-92afa7d9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`](../../AbelianScheme/TangentCoordinates.lean/README.md)
+- [`src/Lib/Shimura/ThetaGroup.lean`](../../ThetaGroup.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-255ef843"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b7d82e2510af noted=b7d82e2510af -->
@@ -59,10 +59,7 @@ import Lib.Shimura.ThetaModuli.PELThetaTori
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-fb3c4588"></a>

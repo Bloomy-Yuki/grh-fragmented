@@ -45,8 +45,8 @@ content_hash: 2fa67a51418d
 
 **Used by:**
 - [`frameClass_eq_iff_mem_orbit`](07-frameClass_eq_iff_mem_orbit.md#frag-130830f8)
-- [`exists_classIntegral_eq`](../TraceComparison.lean/11-exists_classIntegral_eq.md#frag-17097c80) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`map_embFin_centralizer_le`](../TraceComparison.lean/09-map_embFin_centralizer_le.md#frag-41b994f3) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`exists_classIntegral_eq`](../TraceComparison.lean/11-exists_classIntegral_eq.md#frag-17097c80) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`frameClass_mem_signedClasses_iff`](../TraceComparison.lean/15-frameClass_mem_signedClasses_iff.md#frag-455b82ca) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 <!-- /frag:links -->
 

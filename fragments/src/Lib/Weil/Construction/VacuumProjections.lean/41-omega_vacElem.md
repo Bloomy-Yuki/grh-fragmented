@@ -51,7 +51,7 @@ content_hash: b2de7dcb7c1b
 ## 1 · `omega_vacElem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3244def4a334 noted=3244def4a334 -->

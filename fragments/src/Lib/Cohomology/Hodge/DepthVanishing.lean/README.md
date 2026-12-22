@@ -24,7 +24,7 @@
 | 12 | [`hodge_vanishing_along_diagonal`](12-hodge_vanishing_along_diagonal.md) | lemma | 313–338 | — | — | ⬜ | *not described yet* |
 | 13 | [`hasZariskiDescent_hodgeCoeff`](13-hasZariskiDescent_hodgeCoeff.md) | lemma | 341–368 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Site.lean](../Site.lean/README.md) · [AlmostDescent.lean](../../../PadicComparison/Descent/AlmostDescent.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Hodge/Site.lean`](../Site.lean/README.md) · [`src/Lib/PadicComparison/Descent/AlmostDescent.lean`](../../../PadicComparison/Descent/AlmostDescent.lean/README.md)
 
-**Used by files:** [GrothendieckSymbol.lean](../GrothendieckSymbol.lean/README.md) · [Kunneth.lean](../Kunneth.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`](../GrothendieckSymbol.lean/README.md) · [`src/Lib/Cohomology/Hodge/Kunneth.lean`](../Kunneth.lean/README.md)
 <!-- /frag:index -->

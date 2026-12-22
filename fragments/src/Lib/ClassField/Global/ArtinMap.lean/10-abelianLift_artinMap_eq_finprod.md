@@ -52,11 +52,11 @@ content_hash: e817498f40d6
 - [`abelianLift_artinMap_eq_finprod_of_exists`](../../Local/ArtinMap.lean/07-abelianLift_artinMap_eq_finprod_of_exists.md#frag-51d5b830) · `src/Lib/ClassField/Local/ArtinMap.lean`
 
 **Used by:**
-- [`sum_ord_smul_frob_eq_zero`](../ExistenceTheorem.lean/10-sum_ord_smul_frob_eq_zero.md#frag-37904347) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`artin_reciprocity_cyclotomic`](../ArtinReciprocity.lean/05-artin_reciprocity_cyclotomic.md#frag-5a5079a4) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
-- [`QZChar.sup_le_ker_abelianLift_artinMap`](../ExistenceTheorem.lean/08-QZChar.sup_le_ker_abelianLift_artinMap.md#frag-abae8db6) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`abelianLift_artinMap_adeleNorm`](../AlbertBrauerHasseNoether.lean/20-abelianLift_artinMap_adeleNorm.md#frag-c706df25) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`artin_reciprocity_cyclotomic`](../ArtinReciprocity.lean/05-artin_reciprocity_cyclotomic.md#frag-5a5079a4) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
 - [`artin_reciprocity`](../ArtinReciprocity.lean/14-artin_reciprocity.md#frag-ea25fec6) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`QZChar.sup_le_ker_abelianLift_artinMap`](../ExistenceTheorem.lean/08-QZChar.sup_le_ker_abelianLift_artinMap.md#frag-abae8db6) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`sum_ord_smul_frob_eq_zero`](../ExistenceTheorem.lean/10-sum_ord_smul_frob_eq_zero.md#frag-37904347) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-3dff3dfa"></a>

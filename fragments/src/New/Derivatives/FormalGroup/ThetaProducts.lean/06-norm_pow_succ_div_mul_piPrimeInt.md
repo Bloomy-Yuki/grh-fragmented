@@ -50,8 +50,8 @@ content_hash: 529bbb2289cc
 - [`norm_piPrimeInt`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/21-coe_piPrimeInt-and-1-more.md#frag-8ad32933) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 
 **Used by:**
-- [`exists_hasNormalForm`](16-exists_hasNormalForm.md#frag-a63ee18b)
 - [`norm_jet_minorProd_le_of_isChargeExponent`](../../Divisibility/Count.lean/31-norm_jet_minorProd_le_of_isChargeExponent.md#frag-a6bc1a94) · `src/New/Derivatives/Divisibility/Count.lean`
+- [`exists_hasNormalForm`](16-exists_hasNormalForm.md#frag-a63ee18b)
 <!-- /frag:links -->
 
 <a id="frag-a1c441bf"></a>

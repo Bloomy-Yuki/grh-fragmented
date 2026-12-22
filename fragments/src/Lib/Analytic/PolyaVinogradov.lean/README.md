@@ -21,7 +21,7 @@
 | 9 | [`sum_eq_sum_divisors_of_changeLevel_eq`](09-sum_eq_sum_divisors_of_changeLevel_eq.md) | lemma | 177–195 | — | — | ⬜ | *not described yet* |
 | 10 | [`polya_vinogradov`](10-polya_vinogradov.md) | theorem | 198–224 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ZeroSymmetry.lean](../ZeroSymmetry.lean/README.md)
+**Uses files:** [`src/Lib/Analytic/ZeroSymmetry.lean`](../ZeroSymmetry.lean/README.md)
 
-**Used by files:** [DirichletTheta.lean](../DirichletTheta.lean/README.md)
+**Used by files:** [`src/Lib/Analytic/DirichletTheta.lean`](../DirichletTheta.lean/README.md)
 <!-- /frag:index -->

@@ -41,15 +41,15 @@ content_hash: 887426ef8857
 - [`InScalarCoset`](../Climbing.lean/17-IsOpenElement-and-1-more.md#frag-1c07ff36) · `src/New/Spanning/Unfolding/Climbing.lean`
 
 **Used by:**
-- [`secondMoment_fixer_isOpenElement_le`](../MomentBounds.lean/11-secondMoment_fixer_isOpenElement_le.md#frag-041e8624) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 - [`secondMoment_fixer_univ_le`](../MomentBounds.lean/10-secondMoment_fixer_univ_le.md#frag-b90eae66) · `src/New/Spanning/Unfolding/MomentBounds.lean`
+- [`secondMoment_fixer_isOpenElement_le`](../MomentBounds.lean/11-secondMoment_fixer_isOpenElement_le.md#frag-041e8624) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-580e2c53"></a>
 ## 1 · `inScalarCoset_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e980de196997 noted=e980de196997 -->

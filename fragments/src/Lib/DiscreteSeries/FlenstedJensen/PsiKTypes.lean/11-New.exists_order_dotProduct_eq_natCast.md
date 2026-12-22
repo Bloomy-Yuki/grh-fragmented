@@ -47,7 +47,7 @@ content_hash: 5453ccdf6420
 ## 1 · `New.exists_order_dotProduct_eq_natCast` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4b8ce68b29f4 noted=4b8ce68b29f4 -->

@@ -50,10 +50,10 @@ content_hash: 6bb3928e98e4
 - [`_root_.New.exists_measurableSet_existsUnique_add_mem`](02-_root_.New.exists_measurableSet_existsUnique_add_mem.md#frag-24eb7753)
 
 **Used by:**
-- [`measurableSet_boxedPoints`](17-measurableSet_boxedPoints.md#frag-293d9559)
-- [`isBoxPartitionOfUnity_reducedIndicator`](../../Unfolding/Packing.lean/04-isBoxPartitionOfUnity_reducedIndicator.md#frag-472ba7e2) · `src/New/Spanning/Unfolding/Packing.lean`
 - [`mem_frameBox_of_mem_boxedPoints`](16-mem_frameBox_of_mem_boxedPoints.md#frag-6e13dc8b)
+- [`measurableSet_boxedPoints`](17-measurableSet_boxedPoints.md#frag-293d9559)
 - [`exists_gramSchmidtMatrix_le`](../../Unfolding/Packing.lean/03-exists_gramSchmidtMatrix_le.md#frag-b49a089e) · `src/New/Spanning/Unfolding/Packing.lean`
+- [`isBoxPartitionOfUnity_reducedIndicator`](../../Unfolding/Packing.lean/04-isBoxPartitionOfUnity_reducedIndicator.md#frag-472ba7e2) · `src/New/Spanning/Unfolding/Packing.lean`
 <!-- /frag:links -->
 
 <a id="frag-b4d2b43f"></a>

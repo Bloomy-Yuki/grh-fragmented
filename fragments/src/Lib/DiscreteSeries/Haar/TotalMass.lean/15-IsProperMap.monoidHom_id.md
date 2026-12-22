@@ -47,7 +47,7 @@ content_hash: 12ffa5592f91
 ## 1 · `IsProperMap.monoidHom_id` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc271130a4e6 noted=bc271130a4e6 -->

@@ -38,15 +38,16 @@ content_hash: ea8b906bc1e2
 **Depends on:**
 - [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Weil/DualPair/Flip.lean`](../../../../Lib/Weil/DualPair/Flip.lean/README.md)
+- [`src/New/Determinant/Exchange/RealVectors.lean`](../RealVectors.lean/README.md)
+- [`src/New/Determinant/Exchange/VanishingDescends.lean`](../VanishingDescends.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-445022fd"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6682f316fadc noted=6682f316fadc -->
@@ -59,10 +60,7 @@ import New.Determinant.Exchange.VanishingDescends
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-e45a0733"></a>

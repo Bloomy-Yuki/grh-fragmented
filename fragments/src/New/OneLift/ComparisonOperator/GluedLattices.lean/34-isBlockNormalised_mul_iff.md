@@ -59,7 +59,7 @@ content_hash: 3e2f29520252
 ## 1 · `isBlockNormalised_mul_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b754579bc6c2 noted=b754579bc6c2 -->

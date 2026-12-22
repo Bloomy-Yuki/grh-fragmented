@@ -44,7 +44,7 @@ content_hash: 98ba8dbe73b2
 ## 1 · `instance : Fact ((1 : K →* ℂ) =ᶠ[nhds 1] 1)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bf05142d637e noted=bf05142d637e -->

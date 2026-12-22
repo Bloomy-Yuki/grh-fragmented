@@ -41,17 +41,17 @@ content_hash: 6ef9ee3023f5
 - [`cyclotomicCharMod_eq_of_equivariant`](17-cyclotomicCharMod_eq_of_equivariant.md#frag-9c79943a)
 
 **Used by:**
-- [`cyclotomicGp_eq_cyclotomicChar`](../../../GaloisRep/Main/LocalConditions.lean/08-cyclotomicGp_eq_cyclotomicChar.md#frag-0071fb7b) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
-- [`exists_inertia_cyclotomicChar_eq`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/06-exists_inertia_cyclotomicChar_eq.md#frag-133bba2a) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`mu_sq_dvd_smul_mu_sub`](../../../PadicHodge/PeriodRings/DeRhamPeriods.lean/04-mu_sq_dvd_smul_mu_sub.md#frag-a629c802) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`cyclotomicChar_conjGal`](../../Global/CMSplittingCharacters.lean/32-idOrConjInv_true-and-5-more.md#frag-e998f7a4) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`exists_inertia_cyclotomicChar_eq`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/06-exists_inertia_cyclotomicChar_eq.md#frag-133bba2a) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`cyclotomicGp_eq_cyclotomicChar`](../../../GaloisRep/Main/LocalConditions.lean/08-cyclotomicGp_eq_cyclotomicChar.md#frag-0071fb7b) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`mu_sq_dvd_smul_mu_sub`](../../../PadicHodge/PeriodRings/DeRhamPeriods.lean/04-mu_sq_dvd_smul_mu_sub.md#frag-a629c802) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 <!-- /frag:links -->
 
 <a id="frag-5f8518ea"></a>
 ## 1 · `cyclotomicChar_eq_of_equivariant` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4cdcb89bb763 noted=4cdcb89bb763 -->

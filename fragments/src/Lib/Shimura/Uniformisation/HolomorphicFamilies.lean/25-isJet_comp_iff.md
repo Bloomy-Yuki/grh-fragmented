@@ -41,18 +41,18 @@ content_hash: 1b7ebbff8ad5
 - [`isRegularOn_ofSection`](../../../General/Geometry/LineBundles.lean/17-isRegularOn_ofSection.md#frag-884a65d0) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
+- [`AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt`](../../IntegralModel/BallImmersion.lean/05-AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt.md#frag-964a9300) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`UniversalFamily.isHolomorphicImmersionAt_datumPoint`](../../IntegralModel/BallImmersion.lean/07-UniversalFamily.isHolomorphicImmersionAt_datumPoint.md#frag-b99d9269) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../../IntegralModel/TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-4082c9dd) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`Uniformisation.hasSignature_iff`](29-Uniformisation.hasSignature_iff.md#frag-84412e20)
 - [`ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFamily`](../TorusModel.lean/04-ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFam.md#frag-93e680ef) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt`](../../IntegralModel/BallImmersion.lean/05-AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt.md#frag-964a9300) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
-- [`UniversalFamily.isHolomorphicImmersionAt_datumPoint`](../../IntegralModel/BallImmersion.lean/07-UniversalFamily.isHolomorphicImmersionAt_datumPoint.md#frag-b99d9269) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 <!-- /frag:links -->
 
 <a id="frag-4b7d06a5"></a>
 ## 1 · `isJet_comp_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2168c01da6fe noted=2168c01da6fe -->

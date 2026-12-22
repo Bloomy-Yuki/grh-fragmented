@@ -47,7 +47,7 @@ content_hash: cad437be53ac
 ## 1 · `reducedImage_besselS_le_normalizer` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=48e2c35524b5 noted=48e2c35524b5 -->

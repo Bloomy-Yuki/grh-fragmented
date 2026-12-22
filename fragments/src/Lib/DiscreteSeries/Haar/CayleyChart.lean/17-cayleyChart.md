@@ -43,22 +43,22 @@ content_hash: f52948cc9fda
 - [`gram_two_smul_inv_cayleyDenom_sub_one`](16-gram_two_smul_inv_cayleyDenom_sub_one.md#frag-8f81c1a4)
 
 **Used by:**
-- [`abs_det_skewAddHerm_symm_comp`](../GramPolar.lean/10-abs_det_skewAddHerm_symm_comp.md#frag-07fabbdb) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`cayleyChart_cayleyChartInv`](23-cayleyChart_cayleyChartInv.md#frag-0fc3fb76)
-- [`Haar.lintegral_chart_rotate_le`](30-Haar.lintegral_chart_rotate_le.md#frag-40203937)
-- [`measurableEmbedding_cayleyChart`](24-measurableEmbedding_cayleyChart.md#frag-43708ecb)
-- [`abs_det_logDerivU_cayleyChart`, `differentiableAtU_cayleyChart`, `abs_det_skewCoords_comp_logDerivU_cayleyChart`](27-differentiableAtU_cayleyChart-and-2-more.md#frag-485f2bcc)
-- [`lintegral_eq_cayleyChart`](25-lintegral_eq_cayleyChart.md#frag-6267755c)
 - [`lintegral_openOrbit_le`](../../FlenstedJensen/FlagDensities.lean/15-lintegral_openOrbit_le.md#frag-635e19c3) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
 - [`haarU`](18-cayleyDensity-and-4-more.md#frag-6770b9d1)
+- [`cayleyChart_cayleyChartInv`](23-cayleyChart_cayleyChartInv.md#frag-0fc3fb76)
+- [`measurableEmbedding_cayleyChart`](24-measurableEmbedding_cayleyChart.md#frag-43708ecb)
+- [`lintegral_eq_cayleyChart`](25-lintegral_eq_cayleyChart.md#frag-6267755c)
+- [`differentiableAtU_cayleyChart`, `abs_det_skewCoords_comp_logDerivU_cayleyChart`, `abs_det_logDerivU_cayleyChart`](27-differentiableAtU_cayleyChart-and-2-more.md#frag-5cc49b4c)
+- [`Haar.lintegral_chart_rotate_le`](30-Haar.lintegral_chart_rotate_le.md#frag-40203937)
 - [`lintegral_comp_le_haarU`](31-lintegral_comp_le_haarU.md#frag-a62c9828)
+- [`abs_det_skewAddHerm_symm_comp`](../GramPolar.lean/10-abs_det_skewAddHerm_symm_comp.md#frag-9b866404) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 <!-- /frag:links -->
 
 <a id="frag-63dd9147"></a>
 ## 1 · `cayleyChart` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ac517df9b32a noted=ac517df9b32a -->

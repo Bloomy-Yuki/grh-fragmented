@@ -51,7 +51,7 @@ content_hash: 9acfbbd3ba8b
 ## 1 · `isPrimitiveMatrix_of_apply_transpose_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6e0f2a3376fb noted=6e0f2a3376fb -->

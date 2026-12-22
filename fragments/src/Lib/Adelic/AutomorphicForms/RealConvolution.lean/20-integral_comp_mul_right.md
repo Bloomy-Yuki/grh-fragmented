@@ -44,19 +44,19 @@ content_hash: 11f313fb318d
 - [`New.identDistrib_orbitMeasure_mul_right`](../../QuotientMeasure/Basic.lean/27-New.identDistrib_orbitMeasure_mul_right.md#frag-adf9c6bc) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
-- [`inner_adjoint_glue_goodLift_eq_sum_integral`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/32-inner_adjoint_glue_goodLift_eq_sum_integral.md#frag-0c3ce757) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`diagonalPeriodForm_formRep`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/06-diagonalPeriodForm_formRep.md#frag-2eb5a2ca) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`Form.integral_levelTrace_mul`](../../../../New/UpperBound/Objects/PoincareMap.lean/09-Form.integral_levelTrace_mul.md#frag-76ffbdf0) · `src/New/UpperBound/Objects/PoincareMap.lean`
-- [`lift_equivariant`](../../../Weil/DualPair/ThetaLiftConvergence.lean/16-lift_equivariant.md#frag-7bc71b7f) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`IsAutomorphic.petersson_comp_mul_right`](22-IsAutomorphic.petersson_comp_mul_right.md#frag-8556a5a1)
+- [`lift_equivariant`](../../../Weil/DualPair/ThetaLiftConvergence.lean/16-lift_equivariant.md#frag-7bc71b7f) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`diagonalPeriodForm_formRep`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/06-diagonalPeriodForm_formRep.md#frag-2eb5a2ca) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`inner_adjoint_glue_goodLift_eq_sum_integral`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/32-inner_adjoint_glue_goodLift_eq_sum_integral.md#frag-0c3ce757) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`integral_mul_modKernel_sum_translates`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/11-integral_mul_modKernel_sum_translates.md#frag-d44ba19d) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
+- [`Form.integral_levelTrace_mul`](../../../../New/UpperBound/Objects/PoincareMap.lean/09-Form.integral_levelTrace_mul.md#frag-76ffbdf0) · `src/New/UpperBound/Objects/PoincareMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-f193cfe9"></a>
 ## 1 · `integral_comp_mul_right` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=143b50b50ff4 noted=143b50b50ff4 -->

@@ -40,15 +40,15 @@ content_hash: b18312eccadd
 - [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le`](../../Main/OddRank.lean/13-New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le.md#frag-70a243d3) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`IsMatched.isStepUnramifiedAt`](../PrimeDegreeTransfer.lean/16-IsMatched.isStepUnramifiedAt.md#frag-cd347c8c) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le`](../../Main/OddRank.lean/13-New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le.md#frag-70a243d3) · `src/Lib/GaloisRep/Main/OddRank.lean`
 <!-- /frag:links -->
 
 <a id="frag-97b17000"></a>
 ## 1 · `notMem_inertia_of_comap_ne` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6401e676b6ee noted=6401e676b6ee -->

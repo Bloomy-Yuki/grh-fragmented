@@ -48,7 +48,7 @@ content_hash: 5553cd64ef66
 ## 1 · `arrowTensor_map_liftWeilFin` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4afdc41cd2b7 noted=4afdc41cd2b7 -->

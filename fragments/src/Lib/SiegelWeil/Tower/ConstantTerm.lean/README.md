@@ -49,7 +49,7 @@
 | 37 | [`splittingLine_mem_orbit`](37-splittingLine_mem_orbit.md) | lemma | 707–727 | — | — | ⬜ | *not described yet* |
 | 38 | [`exists_unfold_constant_term`](38-exists_unfold_constant_term.md) | lemma | 730–788 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [UnimodularCoefficients.lean](../../SingularForms/UnimodularCoefficients.lean/README.md) · [LineTerms.lean](../LineTerms.lean/README.md) · [PrincipalIdeles.lean](../PrincipalIdeles.lean/README.md) · [ThetaIntegrals.lean](../../../Weil/DualPair/ThetaIntegrals.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`](../../SingularForms/UnimodularCoefficients.lean/README.md) · [`src/Lib/SiegelWeil/Tower/LineTerms.lean`](../LineTerms.lean/README.md) · [`src/Lib/SiegelWeil/Tower/PrincipalIdeles.lean`](../PrincipalIdeles.lean/README.md) · [`src/Lib/Weil/DualPair/ThetaIntegrals.lean`](../../../Weil/DualPair/ThetaIntegrals.lean/README.md)
 
-**Used by files:** [LargeSideConstantTerm.lean](../LargeSideConstantTerm.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`](../LargeSideConstantTerm.lean/README.md)
 <!-- /frag:index -->

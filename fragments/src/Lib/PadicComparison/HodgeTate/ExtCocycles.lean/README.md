@@ -32,7 +32,7 @@
 | 20 | [`contraction_ι_mul`](20-contraction_-_mul.md) | lemma | 348–361 | — | — | ⬜ | *not described yet* |
 | 21 | [`contraction_mul`](21-contraction_mul.md) | lemma | 364–384 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Site.lean](../../../Cohomology/Hodge/Site.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Hodge/Site.lean`](../../../Cohomology/Hodge/Site.lean/README.md)
 
-**Used by files:** [GrothendieckSymbol.lean](../../../Cohomology/Hodge/GrothendieckSymbol.lean/README.md) · [TorsionTheories.lean](../../../Cohomology/TorsionTheories.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/README.md) · [`src/Lib/Cohomology/TorsionTheories.lean`](../../../Cohomology/TorsionTheories.lean/README.md)
 <!-- /frag:index -->

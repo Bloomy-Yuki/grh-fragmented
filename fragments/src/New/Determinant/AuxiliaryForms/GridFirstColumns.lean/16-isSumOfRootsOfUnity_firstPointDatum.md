@@ -51,7 +51,7 @@ content_hash: d8dd8ec2323c
 ## 1 · `isSumOfRootsOfUnity_firstPointDatum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3620a7b30cb7 noted=3620a7b30cb7 -->

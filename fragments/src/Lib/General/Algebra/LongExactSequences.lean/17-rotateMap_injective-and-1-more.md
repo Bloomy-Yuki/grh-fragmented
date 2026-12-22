@@ -41,8 +41,8 @@ content_hash: 60ede7b23806
 - [`LongExactSeq.rotateMap`](05-LongExactSeq.rotateMap.md#frag-930bdfef)
 
 **Used by:**
-- [`five_lemma`](19-five_lemma.md#frag-dfe7d28b)
 - [`four_lemma`](18-four_lemma.md#frag-e4337617)
+- [`five_lemma`](19-five_lemma.md#frag-dfe7d28b)
 <!-- /frag:links -->
 
 <a id="frag-ad551c03"></a>

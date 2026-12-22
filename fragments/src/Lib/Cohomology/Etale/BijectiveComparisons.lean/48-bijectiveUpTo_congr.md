@@ -45,16 +45,16 @@ content_hash: 98d97780bbee
 - [`map_pull_eq_pull_map`](../Basic.lean/41-map_pull_eq_pull_map.md#frag-9fdbbfc1) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`isAcyclicAt_perfectTilt`](../../../PadicComparison/Descent/AlmostDescent.lean/31-isAcyclicAt_perfectTilt.md#frag-2c22f0f3) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`New.Variety.IsProperOver.proper_base_change`](../../ProperBaseChange/Theorem.lean/17-New.Variety.IsProperOver.proper_base_change.md#frag-617e4824) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`isBijective_congr`](49-isBijective_congr.md#frag-6f68a472)
+- [`New.Variety.IsProperOver.proper_base_change`](../../ProperBaseChange/Theorem.lean/17-New.Variety.IsProperOver.proper_base_change.md#frag-617e4824) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`isAcyclicAt_perfectTilt`](../../../PadicComparison/Descent/AlmostDescent.lean/31-isAcyclicAt_perfectTilt.md#frag-2c22f0f3) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 <!-- /frag:links -->
 
 <a id="frag-f89e58c4"></a>
 ## 1 · `bijectiveUpTo_congr` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9f93813483a2 noted=9f93813483a2 -->

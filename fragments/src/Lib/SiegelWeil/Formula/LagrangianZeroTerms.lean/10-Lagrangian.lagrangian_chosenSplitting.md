@@ -49,7 +49,7 @@ content_hash: 56b79a7fc171
 ## 1 · `Lagrangian.lagrangian_chosenSplitting` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aacec0af96cf noted=aacec0af96cf -->

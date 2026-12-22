@@ -44,15 +44,15 @@ content_hash: 025f69ad84f8
 - [`isSplitLevel_piNPlaces`](../../Objects/Columns.lean/30-isSplitLevel_piNPlaces.md#frag-bd5febb1) · `src/New/UpperBound/Objects/Columns.lean`
 
 **Used by:**
-- [`hasLatticeBounds_of_unfoldStage_ne_zero`](39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-97021564)
 - [`unfoldStage_eq_zero_of_latticeSplitsAt`](38-unfoldStage_eq_zero_of_latticeSplitsAt.md#frag-c8071916)
+- [`hasLatticeBounds_of_unfoldStage_ne_zero`](39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-97021564)
 <!-- /frag:links -->
 
 <a id="frag-2aa15715"></a>
 ## 1 · `notMem_Q_of_mem_piNPlaces` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=76b9cd6b365f noted=76b9cd6b365f -->

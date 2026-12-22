@@ -45,11 +45,11 @@ content_hash: a1aff25e63da
 - [`classUnipotentToInf`](10-classUnipotentToInf.md#frag-98a3279b)
 
 **Used by:**
-- [`rowCoords_fst_mem_freeLattice`](28-rowCoords_fst_mem_freeLattice.md#frag-2eb8c35e)
 - [`star_inv_mul_apply_eStar_eq_neg`](15-star_inv_mul_apply_eStar_eq_neg.md#frag-449375ac)
+- [`rowCoords_fst_mem_freeLattice`](28-rowCoords_fst_mem_freeLattice.md#frag-2eb8c35e)
+- [`exists_rowCoords_fst_eq`](29-exists_rowCoords_fst_eq.md#frag-ef1f1f8b)
 - [`rowCoords_snd_mem_imSkewLattice`](30-rowCoords_snd_mem_imSkewLattice.md#frag-80268b33)
 - [`exists_rowCoords_snd_eq`](31-exists_rowCoords_snd_eq.md#frag-9c40e9c5)
-- [`exists_rowCoords_fst_eq`](29-exists_rowCoords_fst_eq.md#frag-ef1f1f8b)
 - [`lintegral_classCutoff_eq_measure`](14-lintegral_classCutoff_eq_measure.md#frag-fff9d8f2)
 <!-- /frag:links -->
 

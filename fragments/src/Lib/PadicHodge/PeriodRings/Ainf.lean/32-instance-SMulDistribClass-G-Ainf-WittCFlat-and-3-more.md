@@ -45,14 +45,14 @@ content_hash: 76a760a15ad7
 **Used by:**
 - [`wittOfMaxIdeal`](../../ArtinSchreierSequence.lean/02-wittOfMaxIdeal.md#frag-2270f8bf) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`mem_wittOfMaxIdeal`](../../ArtinSchreierSequence.lean/03-mem_wittOfMaxIdeal-and-4-more.md#frag-54645fbb) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
-- [`IsWeilPair.smul_eq_of_fixed_nearOne`](../../Crystalline/Regularity.lean/13-IsWeilPair.smul_eq_of_fixed_nearOne.md#frag-56d499b4) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
-- [`toWittResidue_tau`](46-toWittResidue_tau.md#frag-5a3ebd4b)
 - [`exists_const_of_frobenius_sub`](../../ArtinSchreierSequence.lean/16-exists_const_of_frobenius_sub.md#frag-5fb82d82) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
-- [`map_toWittResidue_smul_of_isWeilPair`](../../Characters.lean/23-map_toWittResidue_smul_of_isWeilPair.md#frag-7756b3c3) · `src/Lib/PadicHodge/Characters.lean`
-- [`toWittResidue_smul_of_isFrob`](49-toWittResidue_smul_of_isFrob.md#frag-8df3e3b4)
-- [`associated_p_xi_sub_teichmuller`](47-associated_p_xi_sub_teichmuller.md#frag-a4f73b80)
 - [`crysCocycles.apply_eq_zero_of_cyclotomicGp`](../../BlochKato.lean/32-crysCocycles.apply_eq_zero_of_cyclotomicGp.md#frag-cc2d81ba) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`map_toWittResidue_smul_of_isWeilPair`](../../Characters.lean/23-map_toWittResidue_smul_of_isWeilPair.md#frag-7756b3c3) · `src/Lib/PadicHodge/Characters.lean`
+- [`IsWeilPair.smul_eq_of_fixed_nearOne`](../../Crystalline/Regularity.lean/13-IsWeilPair.smul_eq_of_fixed_nearOne.md#frag-56d499b4) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`seriesMap_injective`](../../Kisin/Charts.lean/17-seriesMap_injective.md#frag-e2fb8767) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`toWittResidue_tau`](46-toWittResidue_tau.md#frag-5a3ebd4b)
+- [`associated_p_xi_sub_teichmuller`](47-associated_p_xi_sub_teichmuller.md#frag-a4f73b80)
+- [`toWittResidue_smul_of_isFrob`](49-toWittResidue_smul_of_isFrob.md#frag-8df3e3b4)
 <!-- /frag:links -->
 
 <a id="frag-e704bee2"></a>

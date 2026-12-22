@@ -50,7 +50,7 @@ content_hash: 5622c85f84f5
 ## 1 · `IntegralPlace.normFiberMeasure_eq_map_flatChart` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c5982e5e8fc2 noted=c5982e5e8fc2 -->

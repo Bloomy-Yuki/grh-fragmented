@@ -39,15 +39,15 @@ content_hash: f8fccffe2e97
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsSteep.exists_volume_le_mul_norm_integral_dsCoeff`](../PositionGroup.lean/29-IsSteep.exists_volume_le_mul_norm_integral_dsCoeff.md#frag-402e2b59) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 - [`IsLaplaceDatum.laplace_method`](22-IsLaplaceDatum.laplace_method.md#frag-c4051a09)
+- [`IsSteep.exists_volume_le_mul_norm_integral_dsCoeff`](../PositionGroup.lean/29-IsSteep.exists_volume_le_mul_norm_integral_dsCoeff.md#frag-402e2b59) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 <!-- /frag:links -->
 
 <a id="frag-5f9cffbd"></a>
 ## 1 · `norm_le_add_one_of_norm_sub_one_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d8105b08a55e noted=d8105b08a55e -->

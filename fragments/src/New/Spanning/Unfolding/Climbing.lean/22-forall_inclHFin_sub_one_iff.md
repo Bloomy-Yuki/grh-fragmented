@@ -53,7 +53,7 @@ content_hash: 962c6136b199
 ## 1 · `forall_inclHFin_sub_one_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=39d59def98a3 noted=39d59def98a3 -->

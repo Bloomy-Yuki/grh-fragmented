@@ -46,8 +46,8 @@ content_hash: eb5dde593159
 - [`lineRaise_eq_sum`](../LineStabiliser.lean/33-lineRaise_eq_sum.md#frag-9b56f469) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`lineLower_eq_sum`](../LineStabiliser.lean/34-lineLower_eq_sum.md#frag-3a756ed6) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`reduceGL_liftMatrix_updateCol`, `reduceGL_liftMatrix_updateRow`](../LineStabiliser.lean/18-reduceGL_liftMatrix_updateRow-and-2-more.md#frag-1c84e548) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`apply_lineTranslate`](../LineStabiliser.lean/28-apply_lineTranslate.md#frag-63b040ad) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`lineTranslate_eq_apply_of_col_eq_smul`](../LineStabiliser.lean/26-lineTranslate_eq_apply_of_col_eq_smul.md#frag-fdb14cf1) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`apply_lineTranslate`](../LineStabiliser.lean/28-apply_lineTranslate.md#frag-63b040ad) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 <!-- /frag:links -->
 
 <a id="frag-286bdc1e"></a>

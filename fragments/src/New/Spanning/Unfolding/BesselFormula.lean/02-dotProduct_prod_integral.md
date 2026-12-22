@@ -45,7 +45,7 @@ content_hash: 03fbb9b271ea
 ## 1 · `dotProduct_prod_integral` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3e656440c063 noted=3e656440c063 -->

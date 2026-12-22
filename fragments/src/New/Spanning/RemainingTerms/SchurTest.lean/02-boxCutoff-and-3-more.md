@@ -52,12 +52,12 @@ content_hash: e666026806fd
 **Used by:**
 - [`tsum_schurWeight_fibre_le`](../SchurOrbit.lean/19-tsum_schurWeight_fibre_le.md#frag-2f13a687) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`tsum_schurIntegral_le`](../SchurOrbit.lean/27-tsum_schurIntegral_le.md#frag-38b6b3bb) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`lintegral_boxCutoff_le_of_average`](11-lintegral_boxCutoff_le_of_average.md#frag-b1972480)
 - [`measurable_boxCutoff`, `measurable_besselCutNormSq`, `measurable_schurWeight`](04-measurable_boxCutoff-and-2-more.md#frag-bd59ad38)
-- [`isNear_of_amplitudeMajorant_ne_zero`](../Size.lean/18-isNear_of_amplitudeMajorant_ne_zero.md#frag-ca321e05) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`amplitudeMajorant_sq_le`](05-amplitudeMajorant_sq_le.md#frag-ef3c81c0)
+- [`lintegral_boxCutoff_le_of_average`](11-lintegral_boxCutoff_le_of_average.md#frag-c15ac729)
+- [`isNear_of_amplitudeMajorant_ne_zero`](../Size.lean/18-isNear_of_amplitudeMajorant_ne_zero.md#frag-ca321e05) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`lintegral_classCutoff_mul_sq_le`](09-lintegral_classCutoff_mul_sq_le.md#frag-ae18de89)
-- [`exists_tsum_schurWeight_le`](../SchurOrbit.lean/21-exists_tsum_schurWeight_le.md#frag-21977a22) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`exists_tsum_schurWeight_le`](../SchurOrbit.lean/21-exists_tsum_schurWeight_le.md#frag-e2c6aa3c) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`tsum_schurWeight_ratToInf_mul`](../SchurOrbit.lean/26-tsum_schurWeight_ratToInf_mul.md#frag-8a327154) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`sq_tsum_amplitudeMajorant_doubleCoset_le`](../SchurOrbit.lean/28-sq_tsum_amplitudeMajorant_doubleCoset_le.md#frag-07032774) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 <!-- /frag:links -->

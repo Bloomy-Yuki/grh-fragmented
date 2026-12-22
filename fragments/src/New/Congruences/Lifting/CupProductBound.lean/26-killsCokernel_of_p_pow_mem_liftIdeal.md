@@ -52,7 +52,7 @@ content_hash: 39042e7afbec
 ## 1 · `killsCokernel_of_p_pow_mem_liftIdeal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c887511f3d1d noted=c887511f3d1d -->

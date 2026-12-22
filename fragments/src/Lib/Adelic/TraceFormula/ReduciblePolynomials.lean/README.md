@@ -23,7 +23,7 @@
 | 11 | [`geometricSide_singleton_eq_zero_of_forall`](11-geometricSide_singleton_eq_zero_of_forall.md) | lemma | 223–238 | — | — | ⬜ | *not described yet* |
 | 12 | [`geometricSide_singleton_eq_zero`](12-geometricSide_singleton_eq_zero.md) | theorem | 241–281 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Convergence.lean](../Convergence.lean/README.md) · [CoprimeFactors.lean](../CoprimeFactors.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/TraceFormula/Convergence.lean`](../Convergence.lean/README.md) · [`src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`](../CoprimeFactors.lean/README.md)
 
-**Used by files:** [OrbitalUnfolding.lean](../OrbitalUnfolding.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`](../OrbitalUnfolding.lean/README.md)
 <!-- /frag:index -->

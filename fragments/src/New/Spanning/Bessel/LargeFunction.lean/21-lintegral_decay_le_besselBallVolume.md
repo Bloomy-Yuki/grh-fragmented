@@ -49,8 +49,8 @@ content_hash: 7bbd7bde0663
 - [`isProperMap_besselPairHom_fst`](09-isProperMap_besselPairHom_fst-and-3-more.md#frag-6ceed0b0)
 
 **Used by:**
-- [`lintegral_enorm_besselIntegrand_le`](24-lintegral_enorm_besselIntegrand_le.md#frag-956bac54)
 - [`exists_isDecayMajorant_besselAverage`](../CutTailBound.lean/16-exists_isDecayMajorant_besselAverage.md#frag-ab53a581) · `src/New/Spanning/Bessel/CutTailBound.lean`
+- [`lintegral_enorm_besselIntegrand_le`](24-lintegral_enorm_besselIntegrand_le.md#frag-956bac54)
 <!-- /frag:links -->
 
 <a id="frag-fb3bbb87"></a>

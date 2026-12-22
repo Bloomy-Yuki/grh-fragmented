@@ -48,8 +48,8 @@ content_hash: 762c5ca68955
 - [`glOp`, `raiseOp`, `lowerOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-0c813813) · `src/Lib/Weil/Fock/Basic.lean`
 
 **Used by:**
-- [`DiscreteSeries.polarisation_self_eq_smul_of_isCompactPrimitive`](12-DiscreteSeries.polarisation_self_eq_smul_of_isCompactPrimiti.md#frag-c4a85d7d)
 - [`DiscreteSeries.polarisation_eq_zero_of_isCompactPrimitive`](11-DiscreteSeries.polarisation_eq_zero_of_isCompactPrimitive.md#frag-c7cdc34a)
+- [`DiscreteSeries.polarisation_self_eq_smul_of_isCompactPrimitive`](12-DiscreteSeries.polarisation_self_eq_smul_of_isCompactPrimiti.md#frag-c4a85d7d)
 <!-- /frag:links -->
 
 <a id="frag-f094a6a2"></a>

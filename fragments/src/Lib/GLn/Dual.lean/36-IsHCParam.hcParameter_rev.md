@@ -42,8 +42,8 @@ content_hash: 65924e98d186
 - [`IsHCParam.eq_hcParameter`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/19-IsHCParam.eq_hcParameter.md#frag-5a0d2e84) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 
 **Used by:**
-- [`IsHCParam.add_eq_neg_sum_of_neg`](38-IsHCParam.add_eq_neg_sum_of_neg.md#frag-cf226437)
 - [`IsHCParam.columns_eq_of_neg`](37-IsHCParam.columns_eq_of_neg.md#frag-eac2a760)
+- [`IsHCParam.add_eq_neg_sum_of_neg`](38-IsHCParam.add_eq_neg_sum_of_neg.md#frag-cf226437)
 <!-- /frag:links -->
 
 <a id="frag-29be4156"></a>

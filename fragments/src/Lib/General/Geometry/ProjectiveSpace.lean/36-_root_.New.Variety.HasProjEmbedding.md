@@ -40,23 +40,23 @@ content_hash: 9d4066c95331
 - [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf)
 
 **Used by:**
-- [`of_jointly_mono`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/16-of_jointly_mono.md#frag-133fd0d2) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
-- [`New.Variety.ellAdicCohom.woods_hole`](../../../Cohomology/WoodsHole.lean/05-New.Variety.ellAdicCohom.woods_hole.md#frag-290e5c25) · `src/Lib/Cohomology/WoodsHole.lean`
-- [`instance : HasProjEmbedding X.total.hom`, `instance (C : U.GraphClosure γ ν) : HasProjEmbedding C.sche…`, `instance : HasProjEmbedding (X.fibrePower κ).hom`](../../../Shimura/IntegralModel/UniversalFamily.lean/27-instance-HasProjEmbedding-X.total.hom-and-2-more.md#frag-303f4ab0) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`hasProjEmbedding`](../../../Shimura/ThetaModuli/UniversalFamily.lean/13-hasProjEmbedding.md#frag-4481a558) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 - [`New.Variety.linearIndepOn_hodgeTateMap_pointClass`](../../../Cohomology/PointClass/LinearIndependence.lean/20-New.Variety.linearIndepOn_hodgeTateMap_pointClass.md#frag-50fabe4d) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`instance {X S : Scheme} {s : X ⟶ S} {A : Over X} [hA : HasP…`](../SerreTheorem.lean/15-instance-X-S-Scheme-s-X-S-A-Over-X-hA-HasP.md#frag-5a2e6431) · `src/Lib/General/Geometry/SerreTheorem.lean`
+- [`New.Variety.ellAdicCohom.woods_hole`](../../../Cohomology/WoodsHole.lean/05-New.Variety.ellAdicCohom.woods_hole.md#frag-290e5c25) · `src/Lib/Cohomology/WoodsHole.lean`
 - [`instance [h : Variety.HasProjEmbedding s] : IsProper s`](37-instance-h-Variety.HasProjEmbedding-s-IsProper-s.md#frag-a1d810ef)
-- [`Variety.UniversalFamily`](../../../Shimura/IntegralModel/UniversalFamily.lean/11-Variety.UniversalFamily.md#frag-c3a3f954) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`instance {X S : Scheme} {s : X ⟶ S} {A : Over X} [hA : HasP…`](../SerreTheorem.lean/15-instance-X-S-Scheme-s-X-S-A-Over-X-hA-HasP.md#frag-5a2e6431) · `src/Lib/General/Geometry/SerreTheorem.lean`
 - [`HasProjEmbedding.of_isClosedImmersion_pi`](../SerreTheorem.lean/16-HasProjEmbedding.of_isClosedImmersion_pi.md#frag-e272e472) · `src/Lib/General/Geometry/SerreTheorem.lean`
 - [`New.Variety.Model`](../../../Shimura/HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`Variety.UniversalFamily`](../../../Shimura/IntegralModel/UniversalFamily.lean/11-Variety.UniversalFamily.md#frag-c3a3f954) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`instance : HasProjEmbedding X.total.hom`, `instance : HasProjEmbedding (X.fibrePower κ).hom`, `instance (C : U.GraphClosure γ ν) : HasProjEmbedding C.sche…`](../../../Shimura/IntegralModel/UniversalFamily.lean/27-instance-HasProjEmbedding-X.total.hom-and-2-more.md#frag-303f4ab0) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`hasProjEmbedding`](../../../Shimura/ThetaModuli/UniversalFamily.lean/13-hasProjEmbedding.md#frag-4481a558) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`of_jointly_mono`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/16-of_jointly_mono.md#frag-133fd0d2) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 <!-- /frag:links -->
 
 <a id="frag-53144584"></a>
 ## 1 · `_root_.New.Variety.HasProjEmbedding` — class
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1b520e513536 noted=1b520e513536 -->

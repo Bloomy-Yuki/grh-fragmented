@@ -39,8 +39,8 @@ content_hash: b6c8516cc11e
 
 **Used by:**
 - [`Selmer.exists_adjugate_polynomial`](../../../../New/Congruences/FirstOrder/RibetMethod.lean/04-Selmer.exists_adjugate_polynomial.md#frag-2e37d50f) · `src/New/Congruences/FirstOrder/RibetMethod.lean`
-- [`Selmer.exists_mul_eq_algebraMap_det`](../../../../New/Congruences/FirstOrder/RibetMethod.lean/14-Selmer.exists_mul_eq_algebraMap_det.md#frag-4f1b3b8b) · `src/New/Congruences/FirstOrder/RibetMethod.lean`
 - [`Selmer.det_mem_of_coeff_mem`](../../../../New/Congruences/FirstOrder/RibetMethod.lean/09-Selmer.det_mem_of_coeff_mem.md#frag-b4ed9cc6) · `src/New/Congruences/FirstOrder/RibetMethod.lean`
+- [`Selmer.exists_mul_eq_algebraMap_det`](../../../../New/Congruences/FirstOrder/RibetMethod.lean/14-Selmer.exists_mul_eq_algebraMap_det.md#frag-4f1b3b8b) · `src/New/Congruences/FirstOrder/RibetMethod.lean`
 <!-- /frag:links -->
 
 <a id="frag-555319cb"></a>

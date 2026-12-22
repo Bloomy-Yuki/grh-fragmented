@@ -49,7 +49,7 @@ content_hash: 59c3096a75bd
 ## 1 · `firstEntry_conj_diagGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0385b85d18c0 noted=0385b85d18c0 -->

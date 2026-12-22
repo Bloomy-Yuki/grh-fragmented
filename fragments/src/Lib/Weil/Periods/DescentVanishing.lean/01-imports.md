@@ -38,15 +38,16 @@ content_hash: 502b6565c08a
 **Depends on:**
 - [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`](../../../Adelic/QuotientMeasure/UnfoldingInStages.lean/README.md)
+- [`src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/README.md)
+- [`src/Lib/Weil/DualPair/ThetaIntegrals.lean`](../../DualPair/ThetaIntegrals.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-480063b2"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=220df31d16c5 noted=220df31d16c5 -->
@@ -59,10 +60,7 @@ import Lib.Weil.DualPair.ThetaIntegrals
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-d9a972e6"></a>

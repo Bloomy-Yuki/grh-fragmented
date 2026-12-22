@@ -38,22 +38,22 @@ content_hash: 48afd3266d36
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsTightFrame.isResolution`](04-IsTightFrame.isResolution.md#frag-18338bbe)
+- [`dagger_resolutionVectors`](03-dagger_resolutionVectors.md#frag-d29f1b7e)
+- [`IsTightFrame.isResolution`](04-IsTightFrame.isResolution.md#frag-5f4b4b78)
 - [`Parameters.isResolution_resolutionVectors_zeta_pow`](05-Parameters.isResolution_resolutionVectors_zeta_pow.md#frag-18ebdc57)
-- [`finiteImage_resolutionVectors_mem`](09-finiteImage_resolutionVectors_mem.md#frag-31c6699c)
+- [`finiteImage_resolutionVectors_mem`](09-finiteImage_resolutionVectors_mem.md#frag-cbc6cca7)
 - [`IsVacuumExpansion`](16-IsVacuumExpansion.md#frag-50386362)
 - [`exists_isVacuumExpansion`](18-exists_isVacuumExpansion.md#frag-770edfdc)
 - [`map_linearSeries_smul_dagger_resolutionVectors`](20-map_linearSeries_smul_dagger_resolutionVectors.md#frag-8706062a)
+- [`mem_thetaMultiples_of_jetSeries_eq_prod`](21-mem_thetaMultiples_of_jetSeries_eq_prod.md#frag-e1e5e1fd)
 - [`exists_jetSeries_map_eq_thetaProd_pow_mul`](22-exists_jetSeries_map_eq_thetaProd_pow_mul.md#frag-a6d8596f)
-- [`dagger_resolutionVectors`](03-dagger_resolutionVectors.md#frag-d29f1b7e)
-- [`mem_thetaMultiples_of_jetSeries_eq_prod`](21-mem_thetaMultiples_of_jetSeries_eq_prod.md#frag-d6249cf4)
 <!-- /frag:links -->
 
 <a id="frag-544bc199"></a>
 ## 1 · `resolutionVectors` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=416680c733a4 noted=416680c733a4 -->

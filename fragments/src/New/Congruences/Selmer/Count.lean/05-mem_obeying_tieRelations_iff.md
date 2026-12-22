@@ -46,16 +46,16 @@ content_hash: 3b2d3441c8bd
 - [`mem_obeying`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-e693aef7) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 
 **Used by:**
+- [`coboundary_mem_obeying_tieRelations`](06-coboundary_mem_obeying_tieRelations.md#frag-f8ccbb84)
 - [`exists_length_localCocycles_tied_le`](14-exists_length_localCocycles_tied_le.md#frag-4a3e1daa)
 - [`tiedSelmer_le_of_slope_eq_zero`](../Descent.lean/11-tiedSelmer_le_of_slope_eq_zero.md#frag-b11199e7) · `src/New/Congruences/Selmer/Descent.lean`
-- [`coboundary_mem_obeying_tieRelations`](06-coboundary_mem_obeying_tieRelations.md#frag-f8ccbb84)
 <!-- /frag:links -->
 
 <a id="frag-0bf8ea89"></a>
 ## 1 · `mem_obeying_tieRelations_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=72594095e4e0 noted=72594095e4e0 -->

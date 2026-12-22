@@ -55,17 +55,17 @@ content_hash: 2921771d89e3
 - [`reduceToChosenModulusSq`](05-reduceToChosenModulusSq.md#frag-cf5edfd3)
 
 **Used by:**
-- [`sum_slice_eq_zero_of_mem_falseLiftsAt`](../GluingMaps.lean/48-sum_slice_eq_zero_of_mem_falseLiftsAt.md#frag-2be2719d) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`sum_slice_eq_zero_of_mem_falseLiftsAt`](../GluingMaps.lean/48-sum_slice_eq_zero_of_mem_falseLiftsAt.md#frag-8b638348) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`thetaKernelPairing_adjoint_glue_eq_zero`](../GluingMaps.lean/49-thetaKernelPairing_adjoint_glue_eq_zero.md#frag-b8008789) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`stdClassSum_gramForm_kernelVector_eq_zero`](../../FalseLifts/PeriodsOfFalseLifts.lean/07-stdClassSum_gramForm_kernelVector_eq_zero.md#frag-d76b5a65) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`stdClassSum_period_eq_zero`](../../FalseLifts/PeriodsOfFalseLifts.lean/13-stdClassSum_period_eq_zero.md#frag-ffd45bbb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-399b7956) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`isTestForm_trivialLiftClassSum_pointForm`](../../HeckeValues/TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`stdClassSum_gramForm_kernelVector_eq_zero`](../../FalseLifts/PeriodsOfFalseLifts.lean/07-stdClassSum_gramForm_kernelVector_eq_zero.md#frag-7c6eb888) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`thetaKernelPairing_adjoint_glue_eq_zero`](../GluingMaps.lean/49-thetaKernelPairing_adjoint_glue_eq_zero.md#frag-b8008789) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`stdClassSum_period_eq_zero`](../../FalseLifts/PeriodsOfFalseLifts.lean/13-stdClassSum_period_eq_zero.md#frag-db9e39b2) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`stdClassSum_thirdExchangeKernel_eq_productDatum`](../ThreeExchanges.lean/29-stdClassSum_thirdExchangeKernel_eq_productDatum.md#frag-1d962016) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`kernelClassSum`](15-kernelClassSum.md#frag-211fbfc6)
 - [`normalizedDescent_stdClassSum_productForm`](../GluedForms.lean/10-normalizedDescent_stdClassSum_productForm.md#frag-40cc59b1) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`gluingLevel`](../GluingMaps.lean/12-gluingLevel.md#frag-72b3f3b7) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`kernelClassSum`](15-kernelClassSum.md#frag-211fbfc6)
 - [`rowFixingLevel_le_levelOf`](21-rowFixingLevel_le_levelOf.md#frag-a12f47ca)
+- [`gluingLevel`](../GluingMaps.lean/12-gluingLevel.md#frag-72b3f3b7) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`stdClassSum_thirdExchangeKernel_eq_productDatum`](../ThreeExchanges.lean/29-stdClassSum_thirdExchangeKernel_eq_productDatum.md#frag-1d962016) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-ecedec0a"></a>

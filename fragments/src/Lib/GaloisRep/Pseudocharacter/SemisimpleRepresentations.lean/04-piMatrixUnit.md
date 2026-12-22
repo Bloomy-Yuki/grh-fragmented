@@ -41,23 +41,23 @@ content_hash: e6eb9a7d8a0c
 **Used by:**
 - [`New.exists_retract_of_trace_map_piMatrixUnit_eq_one`](../../Main/CuspidalTypes.lean/07-New.exists_retract_of_trace_map_piMatrixUnit_eq_one.md#frag-1ea743b4) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
 - [`New.GaloisRep.jump_eq_zero_of_jump_eq_zero_of_trace_eq_one`](../../Main/CuspidalTypes.lean/10-New.GaloisRep.jump_eq_zero_of_jump_eq_zero_of_trace_eq_one.md#frag-248f0a6b) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
+- [`New.GaloisRep.exists_rep_span_diagonal`](../../Main/CuspidalTypes.lean/11-New.GaloisRep.exists_rep_span_diagonal.md#frag-864429a7) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
+- [`exists_rep_of_trace_identities`](../Pseudorepresentations.lean/27-exists_rep_of_trace_identities.md#frag-ecd6d02a) · `src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean`
 - [`isIdempotentElem_map_piMatrixUnit`](08-isIdempotentElem_map_piMatrixUnit.md#frag-6899181c)
 - [`exists_rep_of_trace`](10-exists_rep_of_trace.md#frag-68c01274)
-- [`map_piMatrixUnit_mul_intertwiner`, `intertwiner_mul_piMatrixUnit`, `intertwiner_mul_map_piMatrixUnit`](12-intertwiner_mul_map_piMatrixUnit-and-3-more.md#frag-742cf353)
-- [`exists_piMatrix_retract`](13-exists_piMatrix_retract.md#frag-7ae87c01)
 - [`intertwiner`](11-intertwiner.md#frag-80ec14f5)
-- [`New.GaloisRep.exists_rep_span_diagonal`](../../Main/CuspidalTypes.lean/11-New.GaloisRep.exists_rep_span_diagonal.md#frag-864429a7) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
-- [`New.IsTraceNondeg.exists_cancel_chars`](22-New.IsTraceNondeg.exists_cancel_chars.md#frag-8896b72e)
-- [`exists_rep_of_trace_identities`](../Pseudorepresentations.lean/27-exists_rep_of_trace_identities.md#frag-ecd6d02a) · `src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean`
-- [`IsTraceNondeg.exists_conj_of_trace_eq`](18-IsTraceNondeg.exists_conj_of_trace_eq.md#frag-fa434b09)
+- [`intertwiner_mul_map_piMatrixUnit`, `map_piMatrixUnit_mul_intertwiner`, `intertwiner_mul_piMatrixUnit`](12-intertwiner_mul_map_piMatrixUnit-and-3-more.md#frag-fdce466e)
+- [`exists_piMatrix_retract`](13-exists_piMatrix_retract.md#frag-bdec80db)
 - [`exists_wedderburn`](15-exists_wedderburn.md#frag-fffd8927)
+- [`IsTraceNondeg.exists_conj_of_trace_eq`](18-IsTraceNondeg.exists_conj_of_trace_eq.md#frag-fa434b09)
+- [`New.IsTraceNondeg.exists_cancel_chars`](22-New.IsTraceNondeg.exists_cancel_chars.md#frag-8896b72e)
 <!-- /frag:links -->
 
 <a id="frag-4753d62f"></a>
 ## 1 · `piMatrixUnit` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ebbc5f4ca96e noted=ebbc5f4ca96e -->

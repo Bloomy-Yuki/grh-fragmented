@@ -42,15 +42,15 @@ content_hash: 3b9e51d0be52
 - [`exists_isPointLift`](03-exists_isPointLift.md#frag-b40cd2e0)
 
 **Used by:**
-- [`residueBlockDatum_inv_pointLift_mul`](13-residueBlockDatum_inv_pointLift_mul.md#frag-60ec458f)
 - [`stdClassSum_period_eq_zero`](../FalseLifts/PeriodsOfFalseLifts.lean/13-stdClassSum_period_eq_zero.md#frag-db9e39b2) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`residueBlockDatum_inv_pointLift_mul`](13-residueBlockDatum_inv_pointLift_mul.md#frag-60ec458f)
 <!-- /frag:links -->
 
 <a id="frag-bc39ccaf"></a>
 ## 1 · `isPointLift_pointLift` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=da333fb29d4e noted=da333fb29d4e -->

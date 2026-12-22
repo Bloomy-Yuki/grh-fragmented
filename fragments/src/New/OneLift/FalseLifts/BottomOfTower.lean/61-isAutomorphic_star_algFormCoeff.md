@@ -45,19 +45,19 @@ content_hash: cf0bf15e6f89
 - [`isAutomorphic_algFormCoeff`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/05-isAutomorphic_algFormCoeff.md#frag-b4d46207) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
 
 **Used by:**
-- [`descentsVanish_of_hyperplaneSumsAnnihilate`](81-descentsVanish_of_hyperplaneSumsAnnihilate.md#frag-1e49737f)
-- [`descentPairing_translatedBlockFn_eq_zero`](70-descentPairing_translatedBlockFn_eq_zero.md#frag-50e10f59)
 - [`descentPairing`](62-descentPairing.md#frag-7017777c)
-- [`integral_conj_pairTheta_mul_algFormCoeff_eq_zero`](../PeriodsOfFalseLifts.lean/05-integral_conj_pairTheta_mul_algFormCoeff_eq_zero.md#frag-9c3b3df5) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`descentsVanish_hyperbolicSum`](../PeriodsOfFalseLifts.lean/03-descentsVanish_hyperbolicSum.md#frag-dd7500fb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`descentPairing_translate`](66-descentPairing_translate.md#frag-ec352c43)
+- [`descentPairing_translatedBlockFn_eq_zero`](70-descentPairing_translatedBlockFn_eq_zero.md#frag-50e10f59)
+- [`descentsVanish_of_hyperplaneSumsAnnihilate`](81-descentsVanish_of_hyperplaneSumsAnnihilate.md#frag-1e49737f)
+- [`descentsVanish_hyperbolicSum`](../PeriodsOfFalseLifts.lean/03-descentsVanish_hyperbolicSum.md#frag-dd7500fb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`integral_conj_pairTheta_mul_algFormCoeff_eq_zero`](../PeriodsOfFalseLifts.lean/05-integral_conj_pairTheta_mul_algFormCoeff_eq_zero.md#frag-9c3b3df5) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-4a79ef11"></a>
 ## 1 · `isAutomorphic_star_algFormCoeff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c43a588edc29 noted=c43a588edc29 -->

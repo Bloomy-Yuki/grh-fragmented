@@ -44,19 +44,19 @@ content_hash: 7ad02ed431ca
 - [`IsUniformiser`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
-- [`IsTameExponent.pow_apply_charName`](06-IsTameExponent.pow_apply_charName.md#frag-37d41403)
-- [`invAvatar_eq_of_isTameExponent`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/17-invAvatar_eq_of_isTameExponent.md#frag-3e433578) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`IsLabelledAt`](04-IsLabelledAt.md#frag-6040c6c4)
-- [`exists_isTameExponent`](09-exists_isTameExponent.md#frag-67342b57)
-- [`IsTameExponent.exists_tower_of_unramified`](10-IsTameExponent.exists_tower_of_unramified.md#frag-a1a7a8de)
 - [`IsTameExponent.mem_inertiaGroup`](05-IsTameExponent.mem_inertiaGroup.md#frag-d1e593ed)
+- [`IsTameExponent.pow_apply_charName`](06-IsTameExponent.pow_apply_charName.md#frag-37d41403)
+- [`exists_isTameExponent`](09-exists_isTameExponent.md#frag-8224c07c)
+- [`IsTameExponent.exists_tower_of_unramified`](10-IsTameExponent.exists_tower_of_unramified.md#frag-a1a7a8de)
+- [`invAvatar_eq_of_isTameExponent`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/17-invAvatar_eq_of_isTameExponent.md#frag-3e433578) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 <!-- /frag:links -->
 
 <a id="frag-0c42e5f4"></a>
 ## 1 · `IsTameExponent` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b79619411891 noted=b79619411891 -->

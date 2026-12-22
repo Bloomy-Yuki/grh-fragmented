@@ -42,8 +42,8 @@ content_hash: d1a2345ae6eb
 - [`isHomogeneous_leviTensor`](21-tensorOrbit_apply-and-6-more.md#frag-6440f6b8)
 
 **Used by:**
-- [`dualOperator_monomial`](24-leviGeneric_map_eval-and-2-more.md#frag-0b715fa1)
 - [`schurMap_aeval`](23-schurMap_aeval.md#frag-9baf4331)
+- [`dualOperator_monomial`](24-leviGeneric_map_eval-and-2-more.md#frag-0b715fa1)
 - [`dualOperator_conjSubst`](30-dualOperator_conjSubst.md#frag-c181e445)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: d1a2345ae6eb
 ## 1 · `schurMap_apply_monomial` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc9568539fd7 noted=bc9568539fd7 -->

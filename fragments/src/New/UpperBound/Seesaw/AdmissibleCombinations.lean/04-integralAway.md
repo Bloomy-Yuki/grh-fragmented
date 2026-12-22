@@ -38,38 +38,38 @@ content_hash: 91866be2c5e4
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsAdmissibleCoeffs`](05-IsAdmissibleCoeffs.md#frag-076b99bb)
-- [`isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRep`](../NeighbourVacuum.lean/15-isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRe.md#frag-0f53b8e0) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
-- [`addedDatum_mem_integralAway`](../../../OneLift/ComparisonOperator/FirstFactors.lean/09-addedDatum_mem_integralAway.md#frag-10240a49) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
-- [`smul`](27-bind_one-and-2-more.md#frag-19f82d7e)
-- [`isAdmissibleCombination_schrodingerOp_of_reduction`](37-isAdmissibleCombination_schrodingerOp_of_reduction.md#frag-1a8f234f)
-- [`norm_mul_modKernelStdSpace_one_le_one`](../../../OneLift/ComparisonOperator/FirstFactors.lean/18-norm_mul_modKernelStdSpace_one_le_one.md#frag-34a4dec1) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
-- [`isAdmissibleCombination_vacuumDatum_of_sum_le`](../../Kernels/ThetaLiftGauge.lean/19-isAdmissibleCombination_vacuumDatum_of_sum_le.md#frag-41a21cd0) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
-- [`smul_vacuumDatum_mem_standardData`](../../Kernels/ThetaLiftGauge.lean/18-smul_vacuumDatum_mem_standardData.md#frag-46dfec71) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`exists_isIntegralMeasure_norm_sq_detPeriod`](../../../Congruences/Selmer/ClassSums.lean/09-exists_isIntegralMeasure_norm_sq_detPeriod.md#frag-55861ca8) · `src/New/Congruences/Selmer/ClassSums.lean`
-- [`smul_single`](25-smul_single-and-1-more.md#frag-5b2d3727)
-- [`isAdmissibleCombination_weil_of_mem_localLevel`](../GoodDatum.lean/11-isAdmissibleCombination_weil_of_mem_localLevel.md#frag-690b11bf) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`isAdmissibleCombination_cutSumAt`](../Cut.lean/17-isAdmissibleCombination_cutSumAt.md#frag-7c60b01b) · `src/New/UpperBound/Seesaw/Cut.lean`
-- [`isAdmissibleCombination_schrodingerOp`](38-isAdmissibleCombination_schrodingerOp.md#frag-87e28291)
-- [`integralAlgebraicPart_mem_integralAway`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/09-integralAlgebraicPart_mem_integralAway.md#frag-8f1c1096) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
-- [`norm_modKernelScale_mul_modKernelStdSpace_le_one`](../../Kernels/DefiniteKernelSize.lean/07-norm_modKernelScale_mul_modKernelStdSpace_le_one.md#frag-8f842a54) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
-- [`exists_isIntegralAndSmall_leftSideSeries`](../../../OneLift/ComparisonOperator/FirstFactors.lean/20-exists_isIntegralAndSmall_leftSideSeries.md#frag-95532724) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
-- [`IsModKernelScale`](../../Kernels/DefiniteKernelSize.lean/13-IsModKernelScale.md#frag-980b921c) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
-- [`New.Seesaw.isAdmissibleCombination_weil_vacElem`](34-New.Seesaw.isAdmissibleCombination_weil_vacElem.md#frag-995818f4)
-- [`Seesaw.div_mem_integralAway`](19-Seesaw.div_mem_integralAway.md#frag-9bacb1fb)
-- [`TameChar.IsIntegralMeasure`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/02-TameChar.IsIntegralMeasure.md#frag-a28016c2) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
-- [`isAdmissibleCombination_translatedPointDatumY`](../GoodDatum.lean/15-isAdmissibleCombination_translatedPointDatumY.md#frag-afd4be2c) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`smul_schrodingerOp_mem_standardData`](../../Kernels/ThetaLiftGauge.lean/16-smul_schrodingerOp_mem_standardData.md#frag-b63d2eaa) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
-- [`of_sum`](24-of_sum.md#frag-c2361bea)
-- [`schrodingerOpAt_directDatum_mem_raises`](../../Divisibility/ValuationAtLevel.lean/05-schrodingerOpAt_directDatum_mem_raises.md#frag-ceb83925) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`exists_groupRingEval_eq_of_isIntegralMeasure`](../../../Congruences/Selmer/LValueSystems.lean/10-exists_groupRingEval_eq_of_isIntegralMeasure.md#frag-eced120c) · `src/New/Congruences/Selmer/LValueSystems.lean`
+- [`addedDatum_mem_integralAway`](../../../OneLift/ComparisonOperator/FirstFactors.lean/09-addedDatum_mem_integralAway.md#frag-10240a49) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`norm_mul_modKernelStdSpace_one_le_one`](../../../OneLift/ComparisonOperator/FirstFactors.lean/18-norm_mul_modKernelStdSpace_one_le_one.md#frag-34a4dec1) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`exists_isIntegralAndSmall_leftSideSeries`](../../../OneLift/ComparisonOperator/FirstFactors.lean/20-exists_isIntegralAndSmall_leftSideSeries.md#frag-95532724) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`TameChar.IsIntegralMeasure`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/02-TameChar.IsIntegralMeasure.md#frag-a28016c2) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`integralAlgebraicPart_mem_integralAway`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/09-integralAlgebraicPart_mem_integralAway.md#frag-8f1c1096) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`schrodingerOpAt_directDatum_mem_raises`](../../Divisibility/ValuationAtLevel.lean/05-schrodingerOpAt_directDatum_mem_raises.md#frag-ceb83925) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`norm_modKernelScale_mul_modKernelStdSpace_le_one`](../../Kernels/DefiniteKernelSize.lean/07-norm_modKernelScale_mul_modKernelStdSpace_le_one.md#frag-8f842a54) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
+- [`IsModKernelScale`](../../Kernels/DefiniteKernelSize.lean/13-IsModKernelScale.md#frag-980b921c) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
+- [`smul_schrodingerOp_mem_standardData`](../../Kernels/ThetaLiftGauge.lean/16-smul_schrodingerOp_mem_standardData.md#frag-b63d2eaa) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`smul_vacuumDatum_mem_standardData`](../../Kernels/ThetaLiftGauge.lean/18-smul_vacuumDatum_mem_standardData.md#frag-46dfec71) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`isAdmissibleCombination_vacuumDatum_of_sum_le`](../../Kernels/ThetaLiftGauge.lean/19-isAdmissibleCombination_vacuumDatum_of_sum_le.md#frag-41a21cd0) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`IsAdmissibleCoeffs`](05-IsAdmissibleCoeffs.md#frag-076b99bb)
+- [`Seesaw.div_mem_integralAway`](19-Seesaw.div_mem_integralAway.md#frag-9bacb1fb)
+- [`of_sum`](24-of_sum.md#frag-c2361bea)
+- [`smul_single`](25-smul_single-and-1-more.md#frag-5b2d3727)
+- [`smul`](27-bind_one-and-2-more.md#frag-19f82d7e)
+- [`New.Seesaw.isAdmissibleCombination_weil_vacElem`](34-New.Seesaw.isAdmissibleCombination_weil_vacElem.md#frag-995818f4)
+- [`isAdmissibleCombination_schrodingerOp_of_reduction`](37-isAdmissibleCombination_schrodingerOp_of_reduction.md#frag-1a8f234f)
+- [`isAdmissibleCombination_schrodingerOp`](38-isAdmissibleCombination_schrodingerOp.md#frag-87e28291)
+- [`isAdmissibleCombination_cutSumAt`](../Cut.lean/17-isAdmissibleCombination_cutSumAt.md#frag-7c60b01b) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`isAdmissibleCombination_weil_of_mem_localLevel`](../GoodDatum.lean/11-isAdmissibleCombination_weil_of_mem_localLevel.md#frag-690b11bf) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`isAdmissibleCombination_translatedPointDatumY`](../GoodDatum.lean/15-isAdmissibleCombination_translatedPointDatumY.md#frag-afd4be2c) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRep`](../NeighbourVacuum.lean/15-isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRe.md#frag-0f53b8e0) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
 <!-- /frag:links -->
 
 <a id="frag-8afa2ddf"></a>
 ## 1 · `integralAway` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d2bde77d00b5 noted=d2bde77d00b5 -->

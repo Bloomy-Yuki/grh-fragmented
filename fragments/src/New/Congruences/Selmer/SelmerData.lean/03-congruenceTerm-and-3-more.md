@@ -49,13 +49,13 @@ content_hash: e2b08259b0f3
 - [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 
 **Used by:**
-- [`globalTerm`, `placesTerm`, `firstPrimeTerm`](05-globalTerm-and-4-more.md#frag-20995d29)
-- [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c)
 - [`IsMainSummandLike.normLength_congruenceTerm_le`](../MainSummands.lean/09-IsMainSummandLike.normLength_congruenceTerm_le.md#frag-60633dcc) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`congruenceTerm_le`](37-congruenceTerm_le.md#frag-6f72b089)
 - [`IsMainSummandLike.eventually_exists_selmerDatum`](../MainSummands.lean/15-IsMainSummandLike.eventually_exists_selmerDatum.md#frag-c81b418e) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`IsMainSummandLike.normLength_placeTerms_add_firstPrimeTerms_le`](../MainSummands.lean/13-IsMainSummandLike.normLength_placeTerms_add_firstPrimeTerms_.md#frag-07f1e2b2) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c)
+- [`globalTerm`, `placesTerm`, `firstPrimeTerm`](05-globalTerm-and-4-more.md#frag-20995d29)
+- [`congruenceTerm_le`](37-congruenceTerm_le.md#frag-6f72b089)
 - [`IsMainSummandLike.normLength_localTerm_le`](../MainSummands.lean/11-IsMainSummandLike.normLength_localTerm_le.md#frag-433f2fd4) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`IsMainSummandLike.normLength_placeTerms_add_firstPrimeTerms_le`](../MainSummands.lean/13-IsMainSummandLike.normLength_placeTerms_add_firstPrimeTerms_.md#frag-07f1e2b2) · `src/New/Congruences/Selmer/MainSummands.lean`
 - [`sum_length_localCocycles_placeOver_le`](../Count.lean/18-sum_length_localCocycles_placeOver_le.md#frag-25f3f152) · `src/New/Congruences/Selmer/Count.lean`
 - [`IsMainSummandLike.normLength_firstPrimeTerms_le`](../MainSummands.lean/12-IsMainSummandLike.normLength_firstPrimeTerms_le.md#frag-189c6bde) · `src/New/Congruences/Selmer/MainSummands.lean`
 <!-- /frag:links -->

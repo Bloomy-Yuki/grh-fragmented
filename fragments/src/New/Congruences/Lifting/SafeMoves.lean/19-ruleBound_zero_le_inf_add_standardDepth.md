@@ -50,7 +50,7 @@ content_hash: 7eb71b1a598e
 ## 1 · `ruleBound_zero_le_inf_add_standardDepth` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=00593fd4c48d noted=00593fd4c48d -->

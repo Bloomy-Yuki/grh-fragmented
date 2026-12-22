@@ -41,18 +41,18 @@ content_hash: 1b82fcbc0f15
 
 **Used by:**
 - [`instance : MeasureSpace (LocField w)`](../AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-2a1e803a) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
-- [`finite_tripleBlock_inter_support`](../../../Shimura/TraceFormula/MarkedDefiniteSums.lean/40-finite_tripleBlock_inter_support.md#frag-3d9acfa7) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
-- [`instance : SemilocalField (LocProd P)`](../LocalFactors.lean/22-instance-SemilocalField-LocProd-P.md#frag-475fbd8f) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
-- [`heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul`](../../../LocalGL/Iwahori/HeckeDegrees.lean/08-heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul.md#frag-8e7f7fb7) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`genIndex_eq_inv_norm`](../IdeleModulus.lean/15-genIndex_eq_inv_norm.md#frag-b5a18844) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
+- [`instance : SemilocalField (LocProd P)`](../LocalFactors.lean/22-instance-SemilocalField-LocProd-P.md#frag-475fbd8f) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`isCompact_localIntGL`](../../Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-d95479ad) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul`](../../../LocalGL/Iwahori/HeckeDegrees.lean/08-heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul.md#frag-8e7f7fb7) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`finite_tripleBlock_inter_support`](../../../Shimura/TraceFormula/MarkedDefiniteSums.lean/40-finite_tripleBlock_inter_support.md#frag-3d9acfa7) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-125dd5af"></a>
 ## 1 · `isCompact_LocInt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=23b64163753b noted=23b64163753b -->

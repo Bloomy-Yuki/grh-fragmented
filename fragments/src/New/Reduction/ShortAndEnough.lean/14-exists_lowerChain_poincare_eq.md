@@ -52,8 +52,8 @@ Sizes and divisibility can be read off from the right side.
 - [`seesaw_identity`](../../UpperBound/Seesaw/SeesawIdentity.lean/23-seesaw_identity.md#frag-d548da35) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 
 **Used by:**
-- [`normalizedPoincare_mem_integralVectors`](18-normalizedPoincare_mem_integralVectors.md#frag-5d89f66d)
 - [`span_short_integralRamified_eq_top`](16-span_short_integralRamified_eq_top.md#frag-60945be7)
+- [`normalizedPoincare_mem_integralVectors`](18-normalizedPoincare_mem_integralVectors.md#frag-5d89f66d)
 <!-- /frag:links -->
 
 <a id="frag-cff6c078"></a>

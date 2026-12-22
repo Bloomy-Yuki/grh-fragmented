@@ -40,21 +40,21 @@ content_hash: 40e83a17d6e5
 - [`goodLift`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a) · `src/New/Determinant/Twist/FitTwists.lean`
 
 **Used by:**
-- [`exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant`](14-exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant.md#frag-099ebb86)
-- [`heightLe_chainDeterminant_one_div`](../../Twist/LongForms.lean/08-heightLe_chainDeterminant_one_div.md#frag-2929c2b2) · `src/New/Determinant/Twist/LongForms.lean`
-- [`exists_hasSmallRatios_heightLe_liftDeterminant_div`](../../Twist/LongForms.lean/06-exists_hasSmallRatios_heightLe_liftDeterminant_div.md#frag-5f3b7936) · `src/New/Determinant/Twist/LongForms.lean`
-- [`exists_div_chainDeterminant_one_eq`](15-exists_div_chainDeterminant_one_eq.md#frag-696fe7b5)
-- [`exists_chainDeterminant_one_div_eq`](../../Twist/LongForms.lean/07-exists_chainDeterminant_one_div_eq.md#frag-69dcf90b) · `src/New/Determinant/Twist/LongForms.lean`
-- [`heightLe_liftDeterminant_ratio`](../../../OneLift/LiftVolumeHeight.lean/29-heightLe_liftDeterminant_ratio.md#frag-938cb516) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`exists_chainDeterminant_pos_and_div_chainDeterminant_one_eq`](16-exists_chainDeterminant_pos_and_div_chainDeterminant_one_eq.md#frag-9d907874)
 - [`liftDeterminant_pos`](04-normDet_goodLift_sq_pos-and-1-more.md#frag-e110ec91)
+- [`exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant`](14-exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant.md#frag-099ebb86)
+- [`exists_div_chainDeterminant_one_eq`](15-exists_div_chainDeterminant_one_eq.md#frag-696fe7b5)
+- [`exists_chainDeterminant_pos_and_div_chainDeterminant_one_eq`](16-exists_chainDeterminant_pos_and_div_chainDeterminant_one_eq.md#frag-9d907874)
+- [`exists_hasSmallRatios_heightLe_liftDeterminant_div`](../../Twist/LongForms.lean/06-exists_hasSmallRatios_heightLe_liftDeterminant_div.md#frag-5f3b7936) · `src/New/Determinant/Twist/LongForms.lean`
+- [`exists_chainDeterminant_one_div_eq`](../../Twist/LongForms.lean/07-exists_chainDeterminant_one_div_eq.md#frag-69dcf90b) · `src/New/Determinant/Twist/LongForms.lean`
+- [`heightLe_chainDeterminant_one_div`](../../Twist/LongForms.lean/08-heightLe_chainDeterminant_one_div.md#frag-2929c2b2) · `src/New/Determinant/Twist/LongForms.lean`
+- [`heightLe_liftDeterminant_ratio`](../../../OneLift/LiftVolumeHeight.lean/29-heightLe_liftDeterminant_ratio.md#frag-bfe1d33f) · `src/New/OneLift/LiftVolumeHeight.lean`
 <!-- /frag:links -->
 
 <a id="frag-658b1da2"></a>
 ## 1 · `liftDeterminant` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f2b852a4f27a noted=f2b852a4f27a -->

@@ -39,17 +39,17 @@ content_hash: 984a6d1daec0
 - [`eq_of_pow_eq_one_of_val_sub_lt`](05-eq_of_pow_eq_one_of_val_sub_lt.md#frag-430dd901)
 
 **Used by:**
-- [`inertia_fixes_root_of_unit`](../TameInertia.lean/03-inertia_fixes_root_of_unit.md#frag-2d396de0) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`exists_isTameUnit`](../../Local/ArtinMap.lean/38-exists_isTameUnit.md#frag-546a88f7) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`eq_of_mem_principalUnits`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/04-eq_of_mem_principalUnits.md#frag-7105294a) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`IsFrob.cyclotomicCharMod_eq`](12-IsFrob.cyclotomicCharMod_eq.md#frag-9676c5c1)
-- [`cyclotomicCharMod_eq_of_isPrimitiveRoot`](07-cyclotomicCharMod_eq_of_isPrimitiveRoot.md#frag-2bd03887)
-- [`New.IsLargeLevel.exists_act_torsion_eq_nsmul`](../../GreenbergWiles/CocycleCounts.lean/03-New.IsLargeLevel.exists_act_torsion_eq_nsmul.md#frag-6458a7ce) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`cyclotomicCharMod_eq_of_equivariant`](17-cyclotomicCharMod_eq_of_equivariant.md#frag-7b161432)
-- [`mu_sq_dvd_smul_mu_sub`](../../../PadicHodge/PeriodRings/DeRhamPeriods.lean/04-mu_sq_dvd_smul_mu_sub.md#frag-a629c802) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
+- [`inertia_fixes_root_of_unit`](../TameInertia.lean/03-inertia_fixes_root_of_unit.md#frag-2d396de0) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`eq_of_mem_principalUnits`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/04-eq_of_mem_principalUnits.md#frag-7105294a) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`abelianLift_artinAt_eq_toHom_iff_of_tame`](../../Global/ArtinReciprocity.lean/04-abelianLift_artinAt_eq_toHom_iff_of_tame.md#frag-ab27f4d0) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`New.IsLargeLevel.exists_act_torsion_eq_nsmul`](../../GreenbergWiles/CocycleCounts.lean/03-New.IsLargeLevel.exists_act_torsion_eq_nsmul.md#frag-6458a7ce) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`cyclotomicCharMod_eq_of_isPrimitiveRoot`](07-cyclotomicCharMod_eq_of_isPrimitiveRoot.md#frag-2bd03887)
 - [`cyclotomicCharMod_eq_iff`](08-cyclotomicCharMod_eq_iff.md#frag-d39382d8)
+- [`cyclotomicCharMod_eq_of_equivariant`](17-cyclotomicCharMod_eq_of_equivariant.md#frag-7b161432)
 - [`exists_galUnitsRep_gaussSum_eq`](../../../Cyclotomic/Stickelberger.lean/05-exists_galUnitsRep_gaussSum_eq.md#frag-ec584a3d) · `src/Lib/Cyclotomic/Stickelberger.lean`
+- [`mu_sq_dvd_smul_mu_sub`](../../../PadicHodge/PeriodRings/DeRhamPeriods.lean/04-mu_sq_dvd_smul_mu_sub.md#frag-a629c802) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 <!-- /frag:links -->
 
 <a id="frag-03091369"></a>

@@ -39,29 +39,29 @@ content_hash: 1c90855f0ef0
 - [`𝔸f`, `𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`G.toUnitary`](23-G.toUnitary.md#frag-121eb792)
-- [`New.Variety.exists_isCompact_gram_mkAdelicGL_mem`](../../../Shimura/TraceFormula/DefiniteTrace.lean/06-New.Variety.exists_isCompact_gram_mkAdelicGL_mem.md#frag-1e1c3934) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
-- [`frameLength_mkAdelicGL`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/19-frameLength_mkAdelicGL.md#frag-2eeb3868) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
-- [`exists_det_ne_zero_prod_frameLength_le`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/22-exists_det_ne_zero_prod_frameLength_le.md#frag-4cef66b4) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
-- [`hyperbolicSpace`](../../../Weil/MixedModel/IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`gram_mkAdelicGL`](../ComponentsAndBlockSums.lean/29-gram_mkAdelicGL.md#frag-6c42c123) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
-- [`ideleAbs_det_mul_prod_eq`](../../Reduction/MinkowskiTheorems.lean/23-ideleAbs_det_mul_prod_eq.md#frag-77e6a32b) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
+- [`ideleAbs_det_mkAdelicGL`](../../Reduction/MinkowskiTheorems.lean/07-sum_norm_sq_mulVec_of_isometry-and-1-more.md#frag-e570d5d6) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
+- [`ideleAbs_det_mul_prod_eq`](../../Reduction/MinkowskiTheorems.lean/23-ideleAbs_det_mul_prod_eq.md#frag-c05571a6) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
 - [`ideleAbs_det_mul_prod_le_of_le_frameLength`](../../Reduction/MinkowskiTheorems.lean/24-ideleAbs_det_mul_prod_le_of_le_frameLength.md#frag-7ee1efda) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
 - [`exists_ratEmbed_eq_diagTorus`](../../TraceFormula/TraceComparison.lean/08-exists_ratEmbed_eq_diagTorus.md#frag-987b8908) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`exists_space_isStd_of_le_and_gram_eq_of_lt`](../../../../New/UpperBound/Objects/Rows.lean/13-exists_space_isStd_of_le_and_gram_eq_of_lt.md#frag-98c09117) · `src/New/UpperBound/Objects/Rows.lean`
-- [`siegel_lemma`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/23-siegel_lemma.md#frag-b19a5058) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
-- [`New.Variety.finite_isSignedFrame_classes`](../../../Shimura/TraceFormula/DefiniteTrace.lean/08-New.Variety.finite_isSignedFrame_classes.md#frag-ca73edd8) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
-- [`one_le_ideleAbs_det_mul_sqrt`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/17-one_le_ideleAbs_det_mul_sqrt.md#frag-d15aa38b) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
-- [`exists_fundamental_domain_classLattice`](../../../General/NumberTheory/LatticeCovolumes.lean/22-exists_fundamental_domain_classLattice.md#frag-de6ed506) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
-- [`ideleAbs_det_mkAdelicGL`](../../Reduction/MinkowskiTheorems.lean/07-sum_norm_sq_mulVec_of_isometry-and-1-more.md#frag-e570d5d6) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
+- [`gram_mkAdelicGL`](../ComponentsAndBlockSums.lean/29-gram_mkAdelicGL.md#frag-6c42c123) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`G.toUnitary`](23-G.toUnitary.md#frag-121eb792)
 - [`exists_mem_maxCompact_actsOnFrame`](../../Witt/IwasawaDecomposition.lean/21-exists_mem_maxCompact_actsOnFrame.md#frag-e6a78db5) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [`exists_fundamental_domain_classLattice`](../../../General/NumberTheory/LatticeCovolumes.lean/22-exists_fundamental_domain_classLattice.md#frag-de6ed506) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`New.Variety.exists_isCompact_gram_mkAdelicGL_mem`](../../../Shimura/TraceFormula/DefiniteTrace.lean/06-New.Variety.exists_isCompact_gram_mkAdelicGL_mem.md#frag-36795040) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
+- [`New.Variety.finite_isSignedFrame_classes`](../../../Shimura/TraceFormula/DefiniteTrace.lean/08-New.Variety.finite_isSignedFrame_classes.md#frag-ca73edd8) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
+- [`hyperbolicSpace`](../../../Weil/MixedModel/IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`one_le_ideleAbs_det_mul_sqrt`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/17-one_le_ideleAbs_det_mul_sqrt.md#frag-d15aa38b) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
+- [`frameLength_mkAdelicGL`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/19-frameLength_mkAdelicGL.md#frag-2eeb3868) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
+- [`exists_det_ne_zero_prod_frameLength_le`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/22-exists_det_ne_zero_prod_frameLength_le.md#frag-4cef66b4) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
+- [`siegel_lemma`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/23-siegel_lemma.md#frag-b19a5058) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
+- [`exists_space_isStd_of_le_and_gram_eq_of_lt`](../../../../New/UpperBound/Objects/Rows.lean/13-exists_space_isStd_of_le_and_gram_eq_of_lt.md#frag-98c09117) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-a7c54706"></a>
 ## 1 · `mkAdelicGL` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f008ac521fad noted=f008ac521fad -->

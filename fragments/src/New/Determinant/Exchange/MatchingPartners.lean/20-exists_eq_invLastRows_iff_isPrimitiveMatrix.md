@@ -43,9 +43,9 @@ content_hash: c1394d51a9af
 - [`exists_invLastRows_iff_transpose`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/09-exists_invLastRows_iff_transpose.md#frag-348501a4) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
 
 **Used by:**
+- [`sameSectionPairs.exists_linear_factor`](22-sameSectionPairs.exists_linear_factor.md#frag-adbc2fdb)
 - [`isPrimitiveMatrix_of_apply_transpose_ne_zero`](24-isPrimitiveMatrix_of_apply_transpose_ne_zero.md#frag-325b25de)
 - [`isLocallyConstant_comp_transpose`](25-isLocallyConstant_comp_transpose.md#frag-78513985)
-- [`sameSectionPairs.exists_linear_factor`](22-sameSectionPairs.exists_linear_factor.md#frag-adbc2fdb)
 - [`mem_sameSectionPairs`](26-mem_sameSectionPairs.md#frag-d3348442)
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: c1394d51a9af
 ## 1 · `exists_eq_invLastRows_iff_isPrimitiveMatrix` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=203102b3d883 noted=203102b3d883 -->

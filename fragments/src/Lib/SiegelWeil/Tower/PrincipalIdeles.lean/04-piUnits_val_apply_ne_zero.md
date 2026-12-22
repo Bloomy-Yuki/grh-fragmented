@@ -38,20 +38,20 @@ content_hash: cb87ffd9e0eb
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_coneIntegrand_eq_smul`](../../../../New/Determinant/Exchange/ConeImage.lean/16-exists_coneIntegrand_eq_smul.md#frag-1b070acf) · `src/New/Determinant/Exchange/ConeImage.lean`
 - [`integrable_prod_exp_neg_sq_mul_rpow`](../FunctionalEquation.lean/03-integrable_prod_exp_neg_sq_mul_rpow.md#frag-68b53685) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
 - [`integrable_gammaWeight_mul_rpow`](../FunctionalEquation.lean/05-integrable_gammaWeight_mul_rpow.md#frag-76ae065f) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
 - [`gammaWeight_pos`](../FunctionalEquation.lean/06-gammaWeight_pos.md#frag-84f06ec3) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
+- [`exists_prod_norm_sq_rpow_le`](../RealConeIntegral.lean/06-exists_prod_norm_sq_rpow_le.md#frag-c9a660fb) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
 - [`coneIntegrand_tateVector`](../TestVector.lean/21-coneIntegrand_tateVector.md#frag-87532250) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`exists_realTargetZeroTerm_realPairWeil`](../../../Weil/MixedModel/TargetZeroTerm.lean/13-exists_realTargetZeroTerm_realPairWeil.md#frag-bd85bcd9) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
-- [`exists_prod_norm_sq_rpow_le`](../RealConeIntegral.lean/06-exists_prod_norm_sq_rpow_le.md#frag-c9a660fb) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
+- [`exists_coneIntegrand_eq_smul`](../../../../New/Determinant/Exchange/ConeImage.lean/16-exists_coneIntegrand_eq_smul.md#frag-1b070acf) · `src/New/Determinant/Exchange/ConeImage.lean`
 <!-- /frag:links -->
 
 <a id="frag-8475ca35"></a>
 ## 1 · `piUnits_val_apply_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e924217d27a3 noted=e924217d27a3 -->

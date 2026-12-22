@@ -47,7 +47,7 @@ content_hash: a09788a0df78
 ## 1 · `framePoint_sub` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=de22531ee50b noted=de22531ee50b -->

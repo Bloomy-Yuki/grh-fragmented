@@ -46,12 +46,12 @@ content_hash: 9181c270adba
 - [`star_mem_Ô`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`exists_sub_orthogonal_of_zeroTermFin_ne_zero`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/09-exists_sub_orthogonal_of_zeroTermFin_ne_zero.md#frag-27c07f97) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`finHeisenbergOp_generator_smul_pointDatumY`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/34-finHeisenbergOp_generator_smul_pointDatumY.md#frag-36326601) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`_root_.New.integral_selfDualAddChar_stdLattice`](21-_root_.New.integral_selfDualAddChar_stdLattice.md#frag-791ba169)
-- [`mem_map_stdLattice_iff_selfDualAddChar`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/26-mem_map_stdLattice_iff_selfDualAddChar.md#frag-9170bc50) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`IsAdapted.omega_projOn_of_isMixedLaw`](../../MixedModel/ZeroTerm.lean/18-IsAdapted.omega_projOn_of_isMixedLaw.md#frag-94265ff4) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`mem_idealLattice_iff_ratPhase`](../ThetaDictionary.lean/16-mem_idealLattice_iff_ratPhase.md#frag-c668e1f6) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`IsAdapted.omega_projOn_of_isMixedLaw`](../../MixedModel/ZeroTerm.lean/18-IsAdapted.omega_projOn_of_isMixedLaw.md#frag-94265ff4) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`exists_sub_orthogonal_of_zeroTermFin_ne_zero`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/09-exists_sub_orthogonal_of_zeroTermFin_ne_zero.md#frag-27c07f97) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`mem_map_stdLattice_iff_selfDualAddChar`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/26-mem_map_stdLattice_iff_selfDualAddChar.md#frag-9170bc50) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`finHeisenbergOp_generator_smul_pointDatumY`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/34-finHeisenbergOp_generator_smul_pointDatumY.md#frag-36326601) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-fabaefb5"></a>

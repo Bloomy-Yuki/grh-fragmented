@@ -47,8 +47,8 @@ content_hash: 70f30ca94c73
 
 **Used by:**
 - [`mulClassOp`](../GoodPairs.lean/13-mulClassOp.md#frag-0b9c3b23) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`isFiniteLerayHirsch_of_integrate_params`](29-isFiniteLerayHirsch_of_integrate_params.md#frag-60a7b414)
 - [`lineBasis_naturality`](12-lineBasis_naturality.md#frag-a39bec0f)
+- [`isFiniteLerayHirsch_of_integrate_params`](29-isFiniteLerayHirsch_of_integrate_params.md#frag-60a7b414)
 - [`isFiniteLerayHirsch_topPoints_of_surjective`](30-isFiniteLerayHirsch_topPoints_of_surjective.md#frag-e4e6b198)
 <!-- /frag:links -->
 
@@ -56,7 +56,7 @@ content_hash: 70f30ca94c73
 ## 1 · `map_restrictAlong_restrictAlong` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f59031466f6b noted=f59031466f6b -->

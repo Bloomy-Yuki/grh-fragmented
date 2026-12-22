@@ -45,9 +45,9 @@ content_hash: 9ffc2eb1a45f
 - [`isUnit_integer_iff_norm_eq_one`](../../../General/Algebra/IntegralPowerSeries.lean/05-map_pderiv-and-1-more.md#frag-11fe5770) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 
 **Used by:**
-- [`insepDegree_eq_one`](14-insepDegree_mul-and-2-more.md#frag-3caa774b)
-- [`reducedOrder_translatedX`](10-reducedOrder_translatedX.md#frag-7d364452)
 - [`isUnit_coeff_primeNorm_of_rescale_formalParam_eq`](../FormalParameter.lean/07-isUnit_coeff_primeNorm_of_rescale_formalParam_eq.md#frag-af86985f) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`reducedOrder_translatedX`](10-reducedOrder_translatedX.md#frag-7d364452)
+- [`insepDegree_eq_one`](14-insepDegree_mul-and-2-more.md#frag-3caa774b)
 <!-- /frag:links -->
 
 <a id="frag-4fc20160"></a>

@@ -38,13 +38,13 @@ content_hash: 6c736874e29e
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`rightDerivMatrix`](11-rightDerivMatrix.md#frag-06c1c098)
 - [`smoothMatrixFunctions.differentiable_coe`](03-smoothMatrixFunctions.differentiable_coe-and-4-more.md#frag-06f4d9ce)
+- [`smoothMatrixFunctions.restrictU`](04-smoothMatrixFunctions.restrictU-and-1-more.md#frag-cd31f7f8)
+- [`smoothMatrixFunctions.mulRightDeriv`](10-smoothMatrixFunctions.mulRightDeriv.md#frag-b177dce2)
+- [`rightDerivMatrix`](11-rightDerivMatrix.md#frag-06c1c098)
 - [`rightDerivMatrix_apply_apply`](12-rightDerivMatrix_apply_apply.md#frag-44085d76)
 - [`restrictU_rightDerivMatrix_eq_zero`](13-restrictU_rightDerivMatrix_eq_zero.md#frag-a09b9de9)
-- [`smoothMatrixFunctions.mulRightDeriv`](10-smoothMatrixFunctions.mulRightDeriv.md#frag-b177dce2)
 - [`rightDeriv_restrictU`](15-rightDeriv_restrictU-and-1-more.md#frag-bc5a004d)
-- [`smoothMatrixFunctions.restrictU`](04-smoothMatrixFunctions.restrictU-and-1-more.md#frag-cd31f7f8)
 - [`norm_bump_smul_sub_le_indicator`](21-norm_bump_smul_sub_le_indicator.md#frag-cdb2f9c4)
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 6c736874e29e
 ## 1 · `smoothMatrixFunctions` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=28edb750bd97 noted=28edb750bd97 -->

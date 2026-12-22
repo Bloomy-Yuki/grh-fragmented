@@ -49,7 +49,7 @@ content_hash: 7c5bfda685a5
 ## 1 · `rowCoords_mul_fst` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f04599d3e4b1 noted=f04599d3e4b1 -->

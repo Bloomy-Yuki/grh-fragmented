@@ -57,9 +57,9 @@ content_hash: 9b267754d6a1
 - [`mem_unipotent`](../Grading.lean/15-mem_unipotent.md#frag-3a78f48a) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
-- [`isEquivariant_unfoldStep`](37-isEquivariant_unfoldStep.md#frag-1ac1f872)
-- [`IsEquivariant.unipotent_mul_constTerm`](33-IsEquivariant.unipotent_mul_constTerm.md#frag-4812e48d)
 - [`constTerm_mul`](32-constTerm_mul.md#frag-d51da9ad)
+- [`IsEquivariant.unipotent_mul_constTerm`](33-IsEquivariant.unipotent_mul_constTerm.md#frag-4812e48d)
+- [`isEquivariant_unfoldStep`](37-isEquivariant_unfoldStep.md#frag-1ac1f872)
 <!-- /frag:links -->
 
 <a id="frag-92d5f898"></a>

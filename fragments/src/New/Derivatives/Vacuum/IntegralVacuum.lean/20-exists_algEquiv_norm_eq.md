@@ -40,9 +40,9 @@ content_hash: cea636c0180d
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`Parameters.norm_jet_le_of_isVacuumCombination`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/30-Parameters.norm_jet_le_of_isVacuumCombination.md#frag-1462e8ae) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`norm_ringEquiv_intVacuum_le`](21-norm_ringEquiv_intVacuum_le.md#frag-4c5bf4b9)
 - [`heightLe_norm_trivialLift_sq`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/14-heightLe_norm_trivialLift_sq.md#frag-7e71753b) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`Parameters.norm_jet_le_of_isVacuumCombination`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/30-Parameters.norm_jet_le_of_isVacuumCombination.md#frag-1462e8ae) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-a53705de"></a>

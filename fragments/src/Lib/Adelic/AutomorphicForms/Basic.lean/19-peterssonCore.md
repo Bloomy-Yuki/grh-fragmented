@@ -41,14 +41,14 @@ content_hash: 7943a7370cef
 - [`Form.petersson_eq_inner_toL2`](18-Form.petersson_eq_inner_toL2.md#frag-d94340a8)
 
 **Used by:**
-- [`instance : InnerProductSpace ℂ (V.Form e)`, `instance : NormedAddCommGroup (V.Form e)`](20-instance-NormedAddCommGroup-V.Form-e-and-1-more.md#frag-5cdeaff7)
+- [`instance : NormedAddCommGroup (V.Form e)`, `instance : InnerProductSpace ℂ (V.Form e)`](20-instance-NormedAddCommGroup-V.Form-e-and-1-more.md#frag-c23d161e)
 <!-- /frag:links -->
 
 <a id="frag-44fb1662"></a>
 ## 1 · `peterssonCore` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=209ca80f5a94 noted=209ca80f5a94 -->

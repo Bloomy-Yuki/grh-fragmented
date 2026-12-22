@@ -40,21 +40,21 @@ content_hash: 97b8507d3a04
 - [`mem_selmerModule_of_eq_zero_on_inertiaAbove`](03-mem_selmerModule_of_eq_zero_on_inertiaAbove.md#frag-9f4d0b87)
 
 **Used by:**
-- [`tiedSelmer_update_le`](../../../../New/Congruences/Selmer/Descent.lean/13-tiedSelmer_update_le.md#frag-16daa656) · `src/New/Congruences/Selmer/Descent.lean`
-- [`sum_length_localCocycles_placeOver_le`](../../../../New/Congruences/Selmer/Count.lean/18-sum_length_localCocycles_placeOver_le.md#frag-25f3f152) · `src/New/Congruences/Selmer/Count.lean`
-- [`exists_length_localCocycles_tied_le`](../../../../New/Congruences/Selmer/Count.lean/14-exists_length_localCocycles_tied_le.md#frag-4a3e1daa) · `src/New/Congruences/Selmer/Count.lean`
-- [`exists_sum_length_localCocycles_tied_le`](../../../../New/Congruences/Selmer/Count.lean/19-exists_sum_length_localCocycles_tied_le.md#frag-6160ec81) · `src/New/Congruences/Selmer/Count.lean`
-- [`tiedSetting`](../../../../New/Congruences/Selmer/Count.lean/10-tiedSetting.md#frag-798b5c1b) · `src/New/Congruences/Selmer/Count.lean`
-- [`mem_selmerZ1_of_mem_selmerModule`](../../../../New/Congruences/Selmer/SelmerData.lean/15-mem_selmerZ1_of_mem_selmerModule.md#frag-8032753b) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`tiedSelmer_le_of_slope_eq_zero`](../../../../New/Congruences/Selmer/Descent.lean/11-tiedSelmer_le_of_slope_eq_zero.md#frag-b11199e7) · `src/New/Congruences/Selmer/Descent.lean`
 - [`relLength_torsionBy_le_length_shaOdd`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/05-relLength_torsionBy_le_length_shaOdd.md#frag-cc0ba185) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
+- [`tiedSetting`](../../../../New/Congruences/Selmer/Count.lean/10-tiedSetting.md#frag-798b5c1b) · `src/New/Congruences/Selmer/Count.lean`
+- [`exists_length_localCocycles_tied_le`](../../../../New/Congruences/Selmer/Count.lean/14-exists_length_localCocycles_tied_le.md#frag-4a3e1daa) · `src/New/Congruences/Selmer/Count.lean`
+- [`sum_length_localCocycles_placeOver_le`](../../../../New/Congruences/Selmer/Count.lean/18-sum_length_localCocycles_placeOver_le.md#frag-25f3f152) · `src/New/Congruences/Selmer/Count.lean`
+- [`exists_sum_length_localCocycles_tied_le`](../../../../New/Congruences/Selmer/Count.lean/19-exists_sum_length_localCocycles_tied_le.md#frag-6160ec81) · `src/New/Congruences/Selmer/Count.lean`
+- [`tiedSelmer_le_of_slope_eq_zero`](../../../../New/Congruences/Selmer/Descent.lean/11-tiedSelmer_le_of_slope_eq_zero.md#frag-b11199e7) · `src/New/Congruences/Selmer/Descent.lean`
+- [`tiedSelmer_update_le`](../../../../New/Congruences/Selmer/Descent.lean/13-tiedSelmer_update_le.md#frag-16daa656) · `src/New/Congruences/Selmer/Descent.lean`
+- [`mem_selmerZ1_of_mem_selmerModule`](../../../../New/Congruences/Selmer/SelmerData.lean/15-mem_selmerZ1_of_mem_selmerModule.md#frag-8032753b) · `src/New/Congruences/Selmer/SelmerData.lean`
 <!-- /frag:links -->
 
 <a id="frag-a6b04799"></a>
 ## 1 · `mem_selmerModule_of_subset` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6c82abe6b692 noted=6c82abe6b692 -->

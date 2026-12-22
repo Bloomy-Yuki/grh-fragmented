@@ -47,9 +47,9 @@ content_hash: 5cc37ca4cece
 - [`OFlat.isHausdorff_span_singleton_of_not_isUnit`](53-OFlat.isHausdorff_span_singleton_of_not_isUnit.md#frag-993727b5)
 
 **Used by:**
+- [`pow_smul_mem_range_BPlus`](../../Crystalline/FixedRatios.lean/02-pow_smul_mem_range_BPlus.md#frag-a891ec03) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
 - [`zTau_mul_E_dvd_smul_sub`](../../Kisin/KummerChartDeRham.lean/11-zTau_mul_E_dvd_smul_sub.md#frag-265a4def) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`tau_dvd_of_theta_frobEnd`](58-tau_dvd_of_theta_frobEnd-and-1-more.md#frag-7f0e620d)
-- [`pow_smul_mem_range_BPlus`](../../Crystalline/FixedRatios.lean/02-pow_smul_mem_range_BPlus.md#frag-a891ec03) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
 <!-- /frag:links -->
 
 <a id="frag-14eebe85"></a>

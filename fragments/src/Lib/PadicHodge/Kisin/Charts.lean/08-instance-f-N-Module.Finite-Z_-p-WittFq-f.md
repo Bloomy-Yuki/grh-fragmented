@@ -47,7 +47,7 @@ content_hash: 06b94b14154b
 ## 1 · `instance {f : ℕ+} : Module.Finite ℤ_[p] (WittFq f)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a92bc70086fe noted=a92bc70086fe -->

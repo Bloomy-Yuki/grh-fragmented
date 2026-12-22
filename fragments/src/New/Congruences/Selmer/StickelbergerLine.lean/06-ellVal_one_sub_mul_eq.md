@@ -48,7 +48,7 @@ content_hash: 58593e784e39
 ## 1 · `ellVal_one_sub_mul_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=861bcc9a95a5 noted=861bcc9a95a5 -->

@@ -40,26 +40,26 @@ content_hash: 831a7b43314f
 - [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_card_dvd`](../../ClassField/LocalDuality/CrystallineDuality.lean/35-Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_.md#frag-0c984b8b) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`IsPotentiallyCrystalline.comp_mem_Z1`](17-IsPotentiallyCrystalline.comp_mem_Z1.md#frag-31b15e9a)
 - [`Period.IsPotentiallyCrystalline.index_mul_index_dual`](../../ClassField/LocalDuality/CrystallineDuality.lean/23-Period.IsPotentiallyCrystalline.index_mul_index_dual.md#frag-3cac35f1) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`Period.exists_dual_reduction`](../../ClassField/LocalDuality/CrystallineDuality.lean/24-Period.exists_dual_reduction.md#frag-6a1ede8d) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`index_pPowMultiples`](12-index_pPowMultiples.md#frag-8b4badbf)
-- [`New.Selmer.exists_crysCocycles_pow_smul_eq_coboundary`](../../../New/Congruences/LocalLoss/TateDualBound.lean/04-New.Selmer.exists_crysCocycles_pow_smul_eq_coboundary.md#frag-8e4843d0) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
-- [`New.Selmer.ker_compLeft_mkQ_eq_pPowMultiples`](../../../New/Congruences/LocalLoss/TateDualBound.lean/03-New.Selmer.ker_compLeft_mkQ_eq_pPowMultiples.md#frag-b1ab72d1) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
-- [`IsPotentiallyCrystalline.ker_reducedCocycle`](19-IsPotentiallyCrystalline.ker_reducedCocycle.md#frag-c729920a)
-- [`Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal`](../../ClassField/LocalDuality/CrystallineDuality.lean/36-Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal.md#frag-cd068dc0) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`New.Selmer.relLength_le_of_comesFromClass`](../../../New/Congruences/LocalLoss/TateDualBound.lean/05-New.Selmer.relLength_le_of_comesFromClass.md#frag-d272cbbc) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
+- [`Period.exists_dual_reduction`](../../ClassField/LocalDuality/CrystallineDuality.lean/24-Period.exists_dual_reduction.md#frag-841c42be) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`Period.IsPotentiallyCrystalline.card_range_reducedCocycle_mul`](../../ClassField/LocalDuality/CrystallineDuality.lean/30-Period.IsPotentiallyCrystalline.card_range_reducedCocycle_mu.md#frag-d39bb0c9) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_card_dvd`](../../ClassField/LocalDuality/CrystallineDuality.lean/35-Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_.md#frag-0c984b8b) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal`](../../ClassField/LocalDuality/CrystallineDuality.lean/36-Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal.md#frag-cd068dc0) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`index_pPowMultiples`](12-index_pPowMultiples.md#frag-8b4badbf)
+- [`IsPotentiallyCrystalline.comp_mem_Z1`](17-IsPotentiallyCrystalline.comp_mem_Z1.md#frag-31b15e9a)
+- [`IsPotentiallyCrystalline.ker_reducedCocycle`](19-IsPotentiallyCrystalline.ker_reducedCocycle.md#frag-c729920a)
 - [`IsPotentiallyCrystalline.holdsCorestrictions`](20-IsPotentiallyCrystalline.holdsCorestrictions.md#frag-d8ec10a8)
 - [`finrank_wittFq`](../Kisin/Modules.lean/27-finrank_wittFq.md#frag-e70ee957) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`New.Selmer.ker_compLeft_mkQ_eq_pPowMultiples`](../../../New/Congruences/LocalLoss/TateDualBound.lean/03-New.Selmer.ker_compLeft_mkQ_eq_pPowMultiples.md#frag-b1ab72d1) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
+- [`New.Selmer.exists_crysCocycles_pow_smul_eq_coboundary`](../../../New/Congruences/LocalLoss/TateDualBound.lean/04-New.Selmer.exists_crysCocycles_pow_smul_eq_coboundary.md#frag-8e4843d0) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
+- [`New.Selmer.relLength_le_of_comesFromClass`](../../../New/Congruences/LocalLoss/TateDualBound.lean/05-New.Selmer.relLength_le_of_comesFromClass.md#frag-d272cbbc) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-5ab8d5aa"></a>
 ## 1 · `pPowMultiples` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d39bfdd3622e noted=d39bfdd3622e -->

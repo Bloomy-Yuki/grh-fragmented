@@ -35,16 +35,15 @@ content_hash: f47369fd3c64
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/TraceFormula/IsotropicStabiliser.lean` L2–24](../../../../../../src/Lib/Adelic/TraceFormula/IsotropicStabiliser.lean#L2-L24) · **File overview:** [IsotropicStabiliser.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`](../../Reduction/FirstMinimumShortBases.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-0518b25e"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=27d49d1b628c noted=27d49d1b628c -->
@@ -55,10 +54,7 @@ import Lib.Adelic.Reduction.FirstMinimumShortBases
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-a4721644"></a>

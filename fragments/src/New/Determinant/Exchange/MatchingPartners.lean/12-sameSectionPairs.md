@@ -41,20 +41,20 @@ content_hash: d256f9ec9969
 - [`invLastRows`, `firstCols`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/03-invLastRows-and-1-more.md#frag-d5302fd5) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
 
 **Used by:**
-- [`sameSectionPairs.translate_mem`](15-sameSectionPairs.translate_mem.md#frag-19c8c025)
-- [`mem_sameSectionPairs`](26-mem_sameSectionPairs.md#frag-26551937)
-- [`sameSectionPairs.exists_linear_factor`](22-sameSectionPairs.exists_linear_factor.md#frag-2cc39cba)
+- [`thetaLarge_translate_mul`](../EquivariantDifference.lean/07-thetaLarge_translate_mul.md#frag-af0e378c) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 - [`exists_linear_thetaLarge`](../EquivariantDifference.lean/12-exists_linear_thetaLarge.md#frag-3812dcc7) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 - [`exists_isEquivariantLift_eq_thetaLarge_sub_smul`](../EquivariantDifference.lean/13-exists_isEquivariantLift_eq_thetaLarge_sub_smul.md#frag-8a14a7b9) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
-- [`thetaLarge_translate_mul`](../EquivariantDifference.lean/07-thetaLarge_translate_mul.md#frag-af0e378c) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 - [`mem_sameSectionPairs_iff`](13-mem_sameSectionPairs_iff.md#frag-d5691183)
+- [`sameSectionPairs.translate_mem`](15-sameSectionPairs.translate_mem.md#frag-19c8c025)
+- [`sameSectionPairs.exists_linear_factor`](22-sameSectionPairs.exists_linear_factor.md#frag-2cc39cba)
+- [`mem_sameSectionPairs`](26-mem_sameSectionPairs.md#frag-26551937)
 <!-- /frag:links -->
 
 <a id="frag-236095db"></a>
 ## 1 · `sameSectionPairs` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fc58b97ccbfb noted=fc58b97ccbfb -->

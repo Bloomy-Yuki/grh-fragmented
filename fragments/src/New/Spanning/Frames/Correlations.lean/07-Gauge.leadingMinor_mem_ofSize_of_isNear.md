@@ -52,7 +52,7 @@ content_hash: dc6ec12d0b6d
 ## 1 · `Gauge.leadingMinor_mem_ofSize_of_isNear` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1e1ade227578 noted=1e1ade227578 -->

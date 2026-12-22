@@ -48,7 +48,7 @@ content_hash: edfb0dc09bad
 **Used by:**
 - [`projSpace.exists_relative_point_class`](12-projSpace.exists_relative_point_class.md#frag-0d5ec070)
 - [`projSpace.map_unitsExtClass_eq_map_of_comp_eq`](20-projSpace.map_unitsExtClass_eq_map_of_comp_eq.md#frag-2f25735f)
-- [`projSpace.exists_map_eq_map_of_isTodaCancellation`](21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-633c05bb)
+- [`projSpace.exists_map_eq_map_of_isTodaCancellation`](21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-cc1862f0)
 <!-- /frag:links -->
 
 <a id="frag-4f684ba6"></a>

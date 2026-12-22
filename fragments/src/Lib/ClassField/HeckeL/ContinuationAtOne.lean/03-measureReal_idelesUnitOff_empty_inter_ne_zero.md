@@ -42,15 +42,15 @@ content_hash: 773f26ee2a1d
 - [`isOpen_idelesUnitOff`](../../Places/Ideles.lean/03-locIdele_apply_self-and-9-more.md#frag-fff56a41) · `src/Lib/ClassField/Places/Ideles.lean`
 
 **Used by:**
-- [`tate_integral`](14-tate_integral.md#frag-74e64f0c)
 - [`integral_mul_finIdeleAbs_rpow_eq_eulerProd_mul`](13-integral_mul_finIdeleAbs_rpow_eq_eulerProd_mul.md#frag-bf8cf37c)
+- [`tate_integral`](14-tate_integral.md#frag-74e64f0c)
 <!-- /frag:links -->
 
 <a id="frag-ba87f09b"></a>
 ## 1 · `measureReal_idelesUnitOff_empty_inter_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=58b746a5a9f7 noted=58b746a5a9f7 -->

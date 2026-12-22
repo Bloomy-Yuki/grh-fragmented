@@ -51,9 +51,9 @@ content_hash: 70c95fe3dc33
 - [`measurableSet_vecsOfSize`](../Correlations.lean/17-measurableSet_vecsOfSize.md#frag-e9d2bec8) · `src/New/Spanning/Frames/Correlations.lean`
 
 **Used by:**
+- [`floorMassLe_depth_pow`](../Depth.lean/12-floorMassLe_depth_pow.md#frag-d7f171e1) · `src/New/Spanning/Frames/Depth.lean`
 - [`floorMassLe_one_of_le`](03-floorMassLe_one_of_le.md#frag-8d30291e)
 - [`floorMassLe_one`](04-floorMassLe_one.md#frag-b1fcbe72)
-- [`floorMassLe_depth_pow`](../Depth.lean/12-floorMassLe_depth_pow.md#frag-d7f171e1) · `src/New/Spanning/Frames/Depth.lean`
 <!-- /frag:links -->
 
 <a id="frag-75dbe7d7"></a>

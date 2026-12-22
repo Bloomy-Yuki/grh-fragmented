@@ -47,17 +47,17 @@ content_hash: ac0ca07880c7
 - [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
-- [`exists_isTodaCancellation_etaClass_of_squares`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/22-exists_isTodaCancellation_etaClass_of_squares.md#frag-00776d78) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`finite_and_primitive_comparison`](../ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-27fb3d60) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`tiltReprIsoGenericRepr`](../ComparisonTheorem.lean/07-tiltReprIsoGenericRepr.md#frag-3ff5866f) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`exists_isTodaCancellation_etaClass`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-904cf6bb) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`toGenericPoints`](../ComparisonTheorem.lean/03-toGenericPoints.md#frag-a6f624b9) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`tiltTheory`](23-tiltTheory.md#frag-b101fe2c)
 - [`hasLineFormula_locallyConstant`](../../../Cohomology/ProjectiveLine/ConstantLineFormula.lean/15-hasLineFormula_locallyConstant.md#frag-dedec35f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`exists_isTodaCancellation_etaClass_of_squares`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/22-exists_isTodaCancellation_etaClass_of_squares.md#frag-a8a5a4b1) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`exists_isTodaCancellation_etaClass`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-dae84570) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`hasLineFormula_tiltTheory`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/24-hasLineFormula_tiltTheory.md#frag-ecf7052f) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`PadicTest.perfectRing_quotient_tiltNearZeros`](21-PadicTest.perfectRing_quotient_tiltNearZeros.md#frag-1682d10f)
-- [`PadicTest.le_ker_of_tiltNearZeros_le_ker`](20-PadicTest.le_ker_of_tiltNearZeros_le_ker.md#frag-645c76bb)
-- [`PadicTest.mem_nearZeros_of_rTensor_eq_zero`](22-PadicTest.mem_nearZeros_of_rTensor_eq_zero.md#frag-a21401dc)
+- [`toGenericPoints`](../ComparisonTheorem.lean/03-toGenericPoints.md#frag-a6f624b9) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`tiltReprIsoGenericRepr`](../ComparisonTheorem.lean/07-tiltReprIsoGenericRepr.md#frag-3ff5866f) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`finite_and_primitive_comparison`](../ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-29b3fccd) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`tiltTheory`](23-tiltTheory.md#frag-b101fe2c)
+- [`PadicTest.le_ker_of_tiltNearZeros_le_ker`](20-PadicTest.le_ker_of_tiltNearZeros_le_ker.md#frag-8a0a196a)
+- [`PadicTest.perfectRing_quotient_tiltNearZeros`](21-PadicTest.perfectRing_quotient_tiltNearZeros.md#frag-abb5531a)
+- [`PadicTest.mem_nearZeros_of_rTensor_eq_zero`](22-PadicTest.mem_nearZeros_of_rTensor_eq_zero.md#frag-b271f8fc)
 <!-- /frag:links -->
 
 <a id="frag-825a29b7"></a>

@@ -40,23 +40,23 @@ content_hash: dd5717a6e0bc
 
 **Used by:**
 - [`IsSeparated.subset`](06-IsSeparated.subset-and-2-more.md#frag-0a7620a1)
+- [`IsSeparated.add_length_le_abs_sub_two_mul_centre`](08-IsSeparated.add_length_le_abs_sub_two_mul_centre.md#frag-6411c738)
+- [`IsSeparated.disjoint_entries_block`](09-IsSeparated.disjoint_entries_block.md#frag-5eca5397)
+- [`IsSeparated.card_entries`](10-IsSeparated.card_entries.md#frag-b2dec08f)
 - [`IsSeparated.odd_add_card_of_mem_entries`](11-IsSeparated.odd_add_card_of_mem_entries.md#frag-0abef1d2)
 - [`IsSeparated.rank_mod_two`](12-IsSeparated.rank_mod_two.md#frag-405a1cf1)
-- [`IsSeparated.disjoint_entries_block`](09-IsSeparated.disjoint_entries_block.md#frag-5eca5397)
-- [`IsSeparated.add_length_le_abs_sub_two_mul_centre`](08-IsSeparated.add_length_le_abs_sub_two_mul_centre.md#frag-6411c738)
+- [`IsParam.hasGap`](15-IsParam.hasGap.md#frag-a5f33c57)
 - [`IsSeparated.lowering_eq_rank_emod_two`](16-IsSeparated.lowering_eq_rank_emod_two.md#frag-64a2c082)
 - [`IsParam.image_eq_union_and_sign_ne_iff`](18-IsParam.image_eq_union_and_sign_ne_iff.md#frag-95e745d4)
-- [`IsParam.isBlockRule_neg_insert_of_up`](20-IsParam.isBlockRule_neg_insert_of_up.md#frag-9dad74c3)
-- [`IsParam.hasGap`](15-IsParam.hasGap.md#frag-a5f33c57)
-- [`IsSeparated.card_entries`](10-IsSeparated.card_entries.md#frag-b2dec08f)
 - [`IsParam.isBlockRule_insert_of_down`](19-IsParam.isBlockRule_insert_of_down.md#frag-e36ff0eb)
+- [`IsParam.isBlockRule_neg_insert_of_up`](20-IsParam.isBlockRule_neg_insert_of_up.md#frag-9dad74c3)
 <!-- /frag:links -->
 
 <a id="frag-367a3af9"></a>
 ## 1 · `IsSeparated` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=882aa94ada7b noted=882aa94ada7b -->

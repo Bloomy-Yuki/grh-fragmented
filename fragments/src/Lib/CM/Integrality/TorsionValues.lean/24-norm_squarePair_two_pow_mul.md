@@ -53,7 +53,7 @@ content_hash: a56e1b14aa52
 ## 1 · `norm_squarePair_two_pow_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1bbfa61ca5d3 noted=1bbfa61ca5d3 -->

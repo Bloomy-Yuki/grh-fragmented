@@ -51,7 +51,7 @@ content_hash: 20340c5b3ed3
 ## 1 · `New.smul_charpoly_eq_of_semiconjBy` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6287ce3aee1d noted=6287ce3aee1d -->

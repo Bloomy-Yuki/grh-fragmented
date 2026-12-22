@@ -35,16 +35,17 @@ content_hash: 797fd2f11253
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/TraceFormula/DefiniteTrace.lean` L2–60](../../../../../../src/Lib/Shimura/TraceFormula/DefiniteTrace.lean#L2-L60) · **File overview:** [DefiniteTrace.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Reduction/FiniteVolume.lean`](../../../Adelic/Reduction/FiniteVolume.lean/README.md)
+- [`src/Lib/Shimura/AbelianScheme/Basic.lean`](../../AbelianScheme/Basic.lean/README.md)
+- [`src/Lib/Shimura/Transfer/MarkedPairs.lean`](../../Transfer/MarkedPairs.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-15cda837"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a42aa9086354 noted=a42aa9086354 -->
@@ -57,10 +58,7 @@ import Lib.Shimura.Transfer.MarkedPairs
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-9cad7a42"></a>

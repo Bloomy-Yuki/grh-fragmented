@@ -51,7 +51,7 @@ content_hash: 98c5e59e81b6
 ## 1 · `isHomogeneous_schur` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9d060383517d noted=9d060383517d -->

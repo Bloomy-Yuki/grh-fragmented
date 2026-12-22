@@ -40,12 +40,12 @@ content_hash: 1e2dbfc6dded
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`conjTranspose_blockDiagPart_mul_blockDiagPart`](../../../../New/Appendix/DiscreteSeries/Localization.lean/29-conjTranspose_blockDiagPart_mul_blockDiagPart.md#frag-158d5851) · `src/New/Appendix/DiscreteSeries/Localization.lean`
 - [`sq_le_norm_det_blockDiagPart`](../../FlenstedJensen/SquareIntegrability.lean/06-sq_le_norm_det_blockDiagPart.md#frag-266c8eaa) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`norm_det_blockDiagPart_pow_le`](../../FlenstedJensen/SquareIntegrability.lean/09-norm_det_blockDiagPart_pow_le.md#frag-6f38fb8b) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`New.isAccretive_blockDiagPart_inv_mul`](../../../General/LinearAlgebra/PolarDecomposition.lean/10-New.isAccretive_blockDiagPart_inv_mul.md#frag-881f0fe0) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
-- [`blockDiagPart_mul_right`](13-blockDiagPart_mul_right-and-1-more.md#frag-986025ef)
 - [`blockDiagPart_mul_left`](12-blockDiagPart_mul_left.md#frag-9f326cfe)
+- [`blockDiagPart_mul_right`](13-blockDiagPart_mul_right-and-1-more.md#frag-986025ef)
+- [`New.isAccretive_blockDiagPart_inv_mul`](../../../General/LinearAlgebra/PolarDecomposition.lean/10-New.isAccretive_blockDiagPart_inv_mul.md#frag-881f0fe0) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
+- [`conjTranspose_blockDiagPart_mul_blockDiagPart`](../../../../New/Appendix/DiscreteSeries/Localization.lean/29-conjTranspose_blockDiagPart_mul_blockDiagPart.md#frag-158d5851) · `src/New/Appendix/DiscreteSeries/Localization.lean`
 <!-- /frag:links -->
 
 <a id="frag-f36c3402"></a>

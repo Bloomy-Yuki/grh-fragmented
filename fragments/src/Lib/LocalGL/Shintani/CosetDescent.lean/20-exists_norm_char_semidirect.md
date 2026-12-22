@@ -42,8 +42,8 @@ content_hash: 3fcc0a4ad895
 - [`isChar_monoidHom`](../../../General/Groups/CharacterTheory.lean/07-IsChar.mul-and-1-more.md#frag-c7f52091) · `src/Lib/General/Groups/CharacterTheory.lean`
 
 **Used by:**
-- [`lift_detChar`](../LiftingGreenCharacters.lean/13-lift_detChar.md#frag-2c1e6120) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`exists_torus_induced_descendsTo`](26-exists_torus_induced_descendsTo.md#frag-571f66dd)
+- [`lift_detChar`](../LiftingGreenCharacters.lean/13-lift_detChar.md#frag-2c1e6120) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-48c114f4"></a>

@@ -44,9 +44,9 @@ content_hash: 18f36d62322e
 **Used by:**
 - [`finIdeleAbs_principalIdele`](12-finIdeleAbs_apply-and-3-more.md#frag-07346665)
 - [`ideleAbs_det_map_toAdele`](../../Reduction/MinkowskiTheorems.lean/11-ideleAbs_det_dyadicDiag_natCast-and-3-more.md#frag-27b3cf46) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
-- [`ideleAbs_alpha_eq_prod`](../../../../New/Derivatives/Field/WeilData.lean/30-ideleAbs_alpha_eq_prod.md#frag-67d741f9) · `src/New/Derivatives/Field/WeilData.lean`
-- [`theta_omega_ratEmbed_of_mul_k`](../../../Weil/MixedModel/ThetaInvariance.lean/17-theta_omega_ratEmbed_of_mul_k.md#frag-c75f5431) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`zetaIntegrand_eq_tsum`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/13-zetaIntegrand_eq_tsum.md#frag-e7224f45) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`theta_omega_ratEmbed_of_mul_k`](../../../Weil/MixedModel/ThetaInvariance.lean/17-theta_omega_ratEmbed_of_mul_k.md#frag-c75f5431) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`ideleAbs_alpha_eq_prod`](../../../../New/Derivatives/Field/WeilData.lean/30-ideleAbs_alpha_eq_prod.md#frag-67d741f9) · `src/New/Derivatives/Field/WeilData.lean`
 <!-- /frag:links -->
 
 <a id="frag-30cdbbb7"></a>

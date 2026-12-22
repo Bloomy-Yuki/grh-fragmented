@@ -52,7 +52,7 @@ content_hash: 25ac6ce19a24
 ## 1 · `mem_termsOver_iff_mul_mul_inv_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8f9fdcf791b7 noted=8f9fdcf791b7 -->

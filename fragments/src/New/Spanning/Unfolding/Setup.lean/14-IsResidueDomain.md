@@ -39,24 +39,24 @@ content_hash: bd597dfbb575
 - [`levelMultiples`](13-translateByClassReps-and-5-more.md#frag-d66ce443)
 
 **Used by:**
-- [`reducedIndicator`](15-ratTriangle-and-2-more.md#frag-0c8326b5)
-- [`measurableSet_boxedPoints`](../../RemainingTerms/Box.lean/17-measurableSet_boxedPoints.md#frag-293d9559) · `src/New/Spanning/RemainingTerms/Box.lean`
-- [`IsResidueDomain.norm_gramSchmidtMatrix_le`](../../RemainingTerms/Box.lean/14-IsResidueDomain.norm_gramSchmidtMatrix_le.md#frag-2dcc0eaf) · `src/New/Spanning/RemainingTerms/Box.lean`
-- [`IsResidueDomain.isBoxPartitionOfUnity`](../ReducedPoints.lean/17-IsResidueDomain.isBoxPartitionOfUnity.md#frag-356e094f) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`mem_frameBox_of_mem_boxedPoints`](../../RemainingTerms/Box.lean/16-mem_frameBox_of_mem_boxedPoints.md#frag-6e13dc8b) · `src/New/Spanning/RemainingTerms/Box.lean`
-- [`boxedPoints`](../../RemainingTerms/Box.lean/08-boxedPoints.md#frag-794c8159) · `src/New/Spanning/RemainingTerms/Box.lean`
-- [`IsResidueDomain.mem_frameBox`](../../RemainingTerms/Box.lean/15-IsResidueDomain.mem_frameBox.md#frag-8c9b8262) · `src/New/Spanning/RemainingTerms/Box.lean`
-- [`IsResidueDomain.measurableSet_reducedPoints`](../../RemainingTerms/Box.lean/12-IsResidueDomain.measurableSet_reducedPoints.md#frag-a0d58f74) · `src/New/Spanning/RemainingTerms/Box.lean`
-- [`IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset`](../ReducedPoints.lean/16-IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset.md#frag-a48c315c) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`exists_gramSchmidtMatrix_le`](../Packing.lean/03-exists_gramSchmidtMatrix_le.md#frag-b49a089e) · `src/New/Spanning/Unfolding/Packing.lean`
 - [`exists_isResidueDomain`](../../RemainingTerms/Box.lean/06-exists_isResidueDomain.md#frag-b4d2b43f) · `src/New/Spanning/RemainingTerms/Box.lean`
+- [`boxedPoints`](../../RemainingTerms/Box.lean/08-boxedPoints.md#frag-794c8159) · `src/New/Spanning/RemainingTerms/Box.lean`
+- [`IsResidueDomain.measurableSet_reducedPoints`](../../RemainingTerms/Box.lean/12-IsResidueDomain.measurableSet_reducedPoints.md#frag-a0d58f74) · `src/New/Spanning/RemainingTerms/Box.lean`
+- [`IsResidueDomain.norm_gramSchmidtMatrix_le`](../../RemainingTerms/Box.lean/14-IsResidueDomain.norm_gramSchmidtMatrix_le.md#frag-2dcc0eaf) · `src/New/Spanning/RemainingTerms/Box.lean`
+- [`IsResidueDomain.mem_frameBox`](../../RemainingTerms/Box.lean/15-IsResidueDomain.mem_frameBox.md#frag-8c9b8262) · `src/New/Spanning/RemainingTerms/Box.lean`
+- [`mem_frameBox_of_mem_boxedPoints`](../../RemainingTerms/Box.lean/16-mem_frameBox_of_mem_boxedPoints.md#frag-6e13dc8b) · `src/New/Spanning/RemainingTerms/Box.lean`
+- [`measurableSet_boxedPoints`](../../RemainingTerms/Box.lean/17-measurableSet_boxedPoints.md#frag-293d9559) · `src/New/Spanning/RemainingTerms/Box.lean`
+- [`exists_gramSchmidtMatrix_le`](../Packing.lean/03-exists_gramSchmidtMatrix_le.md#frag-b49a089e) · `src/New/Spanning/Unfolding/Packing.lean`
+- [`IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset`](../ReducedPoints.lean/16-IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset.md#frag-a48c315c) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`IsResidueDomain.isBoxPartitionOfUnity`](../ReducedPoints.lean/17-IsResidueDomain.isBoxPartitionOfUnity.md#frag-356e094f) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`reducedIndicator`](15-ratTriangle-and-2-more.md#frag-0c8326b5)
 <!-- /frag:links -->
 
 <a id="frag-61caf3cc"></a>
 ## 1 · `IsResidueDomain` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8084b5751b1a noted=8084b5751b1a -->

@@ -53,7 +53,7 @@ content_hash: 81d8cf90f2c1
 ## 1 · `sum_norm_sq_coeff_of_isCentralProj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=24c928ac46e9 noted=24c928ac46e9 -->

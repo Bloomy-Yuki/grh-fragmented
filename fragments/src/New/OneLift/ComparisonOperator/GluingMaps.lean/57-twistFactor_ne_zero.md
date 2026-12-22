@@ -53,7 +53,7 @@ content_hash: ad65741b329f
 ## 1 · `twistFactor_ne_zero` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e801e499691a noted=e801e499691a -->

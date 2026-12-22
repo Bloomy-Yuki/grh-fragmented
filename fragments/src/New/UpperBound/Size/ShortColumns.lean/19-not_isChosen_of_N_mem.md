@@ -49,13 +49,13 @@ content_hash: 5b148d93adca
 - [`q_star`](../../../../Lib/Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-62378e37) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`inclXFin_mem_chosenLevel`](../../Seesaw/UnfoldingStages.lean/14-inclXFin_mem_chosenLevel.md#frag-05c6bac4) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`vacuumProjFinPart_translateDatum`](../../Divisibility/ChainDatumExpansion.lean/03-vacuumProjFinPart_translateDatum.md#frag-24585745) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
-- [`inf_supportedOn_le_chosenLevel`](21-inf_supportedOn_le_chosenLevel.md#frag-4093f036)
+- [`TameChar.M_mul_normQ_notMem_of_N_mem`](../../Divisibility/ChainDatumExpansion.lean/20-TameChar.M_mul_normQ_notMem_of_N_mem.md#frag-f395dc1c) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`charUnramifiedAt_rankTwist_of_N_mem`](../../Objects/CharactersAtLevel.lean/02-charUnramifiedAt_rankTwist_of_N_mem.md#frag-7d33114a) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
 - [`chosenRatio_apply_of_N_mem`, `v_piM_eq_one_of_N_mem`](../../Seesaw/GoodDatum.lean/03-chosenRatio_mul_star-and-2-more.md#frag-b5b812b7) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`inclXFin_mem_chosenLevel`](../../Seesaw/UnfoldingStages.lean/14-inclXFin_mem_chosenLevel.md#frag-05c6bac4) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`unfoldStage_eq_zero_of_latticeSplitsAt`](../../Seesaw/UnfoldingStages.lean/38-unfoldStage_eq_zero_of_latticeSplitsAt.md#frag-c8071916) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`TameChar.M_mul_normQ_notMem_of_N_mem`](../../Divisibility/ChainDatumExpansion.lean/20-TameChar.M_mul_normQ_notMem_of_N_mem.md#frag-f395dc1c) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`inf_supportedOn_le_chosenLevel`](21-inf_supportedOn_le_chosenLevel.md#frag-4093f036)
 <!-- /frag:links -->
 
 <a id="frag-e6a25033"></a>

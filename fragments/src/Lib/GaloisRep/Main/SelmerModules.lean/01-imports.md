@@ -37,15 +37,17 @@ content_hash: 3b9ef827b3a5
 
 **Depends on:**
 - [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Adelic/Adeles/LocalFactors.lean`](../../../Adelic/Adeles/LocalFactors.lean/README.md)
+- [`src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/README.md)
+- [`src/Lib/Cyclotomic/Voronoi.lean`](../../../Cyclotomic/Voronoi.lean/README.md)
+- [`src/Lib/General/Algebra/FittingIdealsAndLengths.lean`](../../../General/Algebra/FittingIdealsAndLengths.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-9402430b"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ddf071e794f2 noted=ddf071e794f2 -->
@@ -59,10 +61,7 @@ import Lib.General.Algebra.FittingIdealsAndLengths
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-e79bf062"></a>

@@ -48,7 +48,7 @@ content_hash: fd3ff76f268d
 ## 1 · `GlModule.exists_action_on_range` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=187ece6aac82 noted=187ece6aac82 -->

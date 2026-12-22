@@ -45,7 +45,7 @@ content_hash: 7669e69067ac
 ## 1 · `eval₂_comp_C_mul_X` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=40f97c1d57f8 noted=40f97c1d57f8 -->

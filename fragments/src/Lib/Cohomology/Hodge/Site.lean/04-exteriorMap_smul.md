@@ -39,17 +39,17 @@ content_hash: d3944f3cf90f
 - [`exteriorMap`](02-exteriorMap.md#frag-df497ba8)
 
 **Used by:**
-- [`smul_grothendieckSymbol_eq_fractionClass`](../GrothendieckSymbol.lean/18-smul_grothendieckSymbol_eq_fractionClass.md#frag-5322a0ce) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`exteriorAlg`](11-exteriorAlg.md#frag-65548870)
 - [`detCochain`](../GrothendieckSymbol.lean/09-detCochain.md#frag-72e5ac9a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`smul_grothendieckSymbol_eq_fractionClass`](../GrothendieckSymbol.lean/18-smul_grothendieckSymbol_eq_fractionClass.md#frag-5322a0ce) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`exists_basis_forms_lerayHirsch`](../Kunneth.lean/04-exists_basis_forms_lerayHirsch.md#frag-c3d80c53) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`exteriorAlg`](11-exteriorAlg.md#frag-65548870)
 <!-- /frag:links -->
 
 <a id="frag-73b95629"></a>
 ## 1 · `exteriorMap_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d7bb1dab1ce2 noted=d7bb1dab1ce2 -->

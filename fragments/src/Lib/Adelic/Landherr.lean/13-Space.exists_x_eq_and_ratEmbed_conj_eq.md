@@ -50,10 +50,10 @@ content_hash: efa9ecb9bfca
 
 **Used by:**
 - [`exists_classIntegral_eq`](../TraceFormula/TraceComparison.lean/11-exists_classIntegral_eq.md#frag-17097c80) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`exists_circle_thetaIntegral_localDatum_eq_mul`](../../../New/Determinant/Exchange/RemovingPlanes.lean/05-exists_circle_thetaIntegral_localDatum_eq_mul.md#frag-4eb3aa69) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/15-New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal.md#frag-5e4e3258) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`exists_mapsTo_ratVectors`](../../Weil/Construction/CanonicalTheta.lean/03-exists_mapsTo_ratVectors.md#frag-b8ad7be1) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
+- [`exists_circle_thetaIntegral_localDatum_eq_mul`](../../../New/Determinant/Exchange/RemovingPlanes.lean/05-exists_circle_thetaIntegral_localDatum_eq_mul.md#frag-4eb3aa69) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`exists_thetaLarge_thetaSmall_eq_circle_mul`](../../../New/Determinant/Exchange/RemovingPlanes.lean/07-exists_thetaLarge_thetaSmall_eq_circle_mul.md#frag-e801f9df) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/15-New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal.md#frag-5e4e3258) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
 <a id="frag-c701b742"></a>

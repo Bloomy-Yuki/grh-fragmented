@@ -62,7 +62,7 @@ content_hash: 2a3c9d2ae288
 ## 1 · `thetaLarge_stdSpace_empty_vacVector_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ce5241cce8d2 noted=ce5241cce8d2 -->

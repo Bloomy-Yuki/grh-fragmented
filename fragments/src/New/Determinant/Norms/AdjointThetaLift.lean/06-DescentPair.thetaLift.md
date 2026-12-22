@@ -53,18 +53,18 @@ content_hash: 63cb85c71ccf
 - [`DescentPair.FitsParams.isArrow_fockDatum`](05-DescentPair.FitsParams.isArrow_fockDatum-and-1-more.md#frag-e8a506f1)
 
 **Used by:**
-- [`DescentPair.thetaLift_eq_integral`](16-DescentPair.thetaLift_eq_integral.md#frag-255a3089)
-- [`DescentPair.inner_thetaLift`](12-DescentPair.inner_thetaLift.md#frag-3b03af88)
-- [`DescentPair.coe_thetaLift`, `DescentPair.ofAlgForm_thetaLift`](07-DescentPair.ofAlgForm_thetaLift-and-1-more.md#frag-58bf88da)
+- [`DescentPair.ofAlgForm_thetaLift`, `DescentPair.coe_thetaLift`](07-DescentPair.ofAlgForm_thetaLift-and-1-more.md#frag-eb54f0d2)
 - [`DescentPair.thetaLift_formRep`](08-DescentPair.thetaLift_formRep.md#frag-a1e5f6cb)
 - [`DescentPair.hasHeckePolynomial_thetaLift`](09-DescentPair.hasHeckePolynomial_thetaLift.md#frag-d40acda6)
+- [`DescentPair.inner_thetaLift`](12-DescentPair.inner_thetaLift.md#frag-cb008c41)
+- [`DescentPair.thetaLift_eq_integral`](16-DescentPair.thetaLift_eq_integral.md#frag-255a3089)
 <!-- /frag:links -->
 
 <a id="frag-f3106f31"></a>
 ## 1 · `DescentPair.thetaLift` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8a799c13ae15 noted=8a799c13ae15 -->

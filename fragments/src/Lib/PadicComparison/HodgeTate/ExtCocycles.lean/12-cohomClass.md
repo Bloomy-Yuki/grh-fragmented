@@ -49,7 +49,7 @@ content_hash: 718b04dccac2
 ## 1 · `cohomClass` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6795fc36976c noted=6795fc36976c -->

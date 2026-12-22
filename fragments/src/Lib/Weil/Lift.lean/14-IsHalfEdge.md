@@ -61,7 +61,7 @@ content_hash: f976fa2b2b13
 ## 1 · `IsHalfEdge` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5e7d9b442eb2 noted=5e7d9b442eb2 -->

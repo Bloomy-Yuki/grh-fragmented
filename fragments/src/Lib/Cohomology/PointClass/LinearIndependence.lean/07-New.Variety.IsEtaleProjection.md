@@ -53,7 +53,7 @@ content_hash: e1e6eff716a8
 ## 1 · `New.Variety.IsEtaleProjection` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=24929870c3d0 noted=24929870c3d0 -->

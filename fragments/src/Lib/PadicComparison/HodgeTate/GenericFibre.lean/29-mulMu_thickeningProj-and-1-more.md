@@ -47,15 +47,15 @@ content_hash: a6a7314f81b6
 - [`thetaGeneric_mu`](08-thetaGeneric_mu.md#frag-c3b3791f)
 
 **Used by:**
-- [`exact_mulMu_proj`](33-exact_mulMu_proj.md#frag-106c1e15)
 - [`thickeningOver.teichmullerLift_epsTilt`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/08-thickeningOver.teichmullerLift_epsTilt.md#frag-48e44c84) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`mulMu_proj_mul`](30-mulMu_proj_mul.md#frag-6d5eb426)
 - [`thickeningOver.mulMu_twist`](../GaloisWeight.lean/04-thickeningOver.mulMu_twist.md#frag-82300ef1) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`mulMu_proj_mul`](30-mulMu_proj_mul.md#frag-6d5eb426)
 - [`map_mulMu`](31-map_mulMu.md#frag-d989e4ea)
-- [`map_base_add_mulMu_mul`](../Map.lean/06-map_base_add_mulMu_mul.md#frag-3e188e30) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`teichmullerCoordinate_comp_proj_charTwist`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/16-teichmullerCoordinate_comp_proj_charTwist.md#frag-8f19559d) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`pairAlg`](../Map.lean/08-pairAlg.md#frag-a1174d6e) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`exact_mulMu_proj`](33-exact_mulMu_proj.md#frag-106c1e15)
 - [`thickeningOver.oneSubMu`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/04-thickeningOver.oneSubMu.md#frag-aa30196e) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`teichmullerCoordinate_comp_proj_charTwist`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/16-teichmullerCoordinate_comp_proj_charTwist.md#frag-8f19559d) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`map_base_add_mulMu_mul`](../Map.lean/06-map_base_add_mulMu_mul.md#frag-3e188e30) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`pairAlg`](../Map.lean/08-pairAlg.md#frag-a1174d6e) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-6f60e315"></a>

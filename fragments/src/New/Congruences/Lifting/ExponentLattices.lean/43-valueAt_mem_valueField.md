@@ -58,10 +58,10 @@ content_hash: a09c2de6aa14
 - [`phiInvToBdR_mem_valueField`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/18-phiInvToBdR_mem_valueField-and-1-more.md#frag-840a2620) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 
 **Used by:**
-- [`valueAt_coordRetract_sub_mem_hodgeFil`](../HodgeExpansion.lean/07-valueAt_coordRetract_sub_mem_hodgeFil.md#frag-12c4935e) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`smul_sub_mem_withOrders_of_stdOrders_one`](../CupProductBound.lean/31-smul_sub_mem_withOrders_of_stdOrders_one.md#frag-1587d088) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`exists_valueAt_depthStepOperator_sub_smul_mem`](63-exists_valueAt_depthStepOperator_sub_smul_mem.md#frag-693c16f8)
 - [`exists_valueAt_sub_mem_hodgeFil_succ`](64-exists_valueAt_sub_mem_hodgeFil_succ.md#frag-b2456be3)
+- [`valueAt_coordRetract_sub_mem_hodgeFil`](../HodgeExpansion.lean/07-valueAt_coordRetract_sub_mem_hodgeFil.md#frag-12c4935e) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 <!-- /frag:links -->
 
 <a id="frag-f1e8e2b0"></a>

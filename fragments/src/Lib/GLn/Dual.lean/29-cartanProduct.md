@@ -41,27 +41,27 @@ content_hash: 0fd6b3dc5b94
 - [`mixedCartanLeftInv`](24-mixedCartanLeftInv.md#frag-92f03b5d)
 
 **Used by:**
-- [`normalizedDescent_productForm`](../../../New/OneLift/ComparisonOperator/GluedForms.lean/09-normalizedDescent_productForm.md#frag-0d4a8729) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`cartanProduct_apply`](30-cartanProduct_apply-and-1-more.md#frag-7b4a025f)
+- [`map_cartanProduct`](31-map_cartanProduct.md#frag-b7ceebc1)
+- [`mixedCartan_mulVec_cartanProduct`](32-mixedCartan_mulVec_cartanProduct.md#frag-dc937f70)
 - [`weylRep_mulVec_cartanProduct`](33-weylRep_mulVec_cartanProduct.md#frag-12d45b71)
 - [`weylNormSq_cartanProduct`](34-weylNormSq_cartanProduct.md#frag-15fc4913)
-- [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-2552c71f) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`inner_adjoint_glue`](../../../New/OneLift/ComparisonOperator/GluingMaps.lean/26-inner_adjoint_glue.md#frag-4a9053d3) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`productForm`](../../../New/OneLift/ComparisonOperator/GluedLattices.lean/28-productForm.md#frag-5bd8c007) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
-- [`weylNormSq_evalForm_productForm_le`](../../../New/OneLift/ComparisonOperator/GluingMaps.lean/41-weylNormSq_evalForm_productForm_le.md#frag-6ad78873) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`fockPoly_cartanProduct`](../../../New/OneLift/ComparisonOperator/GluedForms.lean/04-fockPoly_cartanProduct.md#frag-f65a0b9c) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`normalizedDescent_productForm`](../../../New/OneLift/ComparisonOperator/GluedForms.lean/09-normalizedDescent_productForm.md#frag-0d4a8729) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`weylGauge_cartanProduct_le`](../../../New/OneLift/ComparisonOperator/GluedForms.lean/14-weylGauge_cartanProduct_le.md#frag-6ef99819) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`cartanProduct_apply`](30-cartanProduct_apply-and-1-more.md#frag-7b4a025f)
-- [`mixedCartan_mulVec_cartanProduct`](32-mixedCartan_mulVec_cartanProduct.md#frag-83d21b41)
+- [`productForm`](../../../New/OneLift/ComparisonOperator/GluedLattices.lean/28-productForm.md#frag-5bd8c007) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`inner_adjoint_glue`](../../../New/OneLift/ComparisonOperator/GluingMaps.lean/26-inner_adjoint_glue.md#frag-4a9053d3) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`weylNormSq_evalForm_productForm_le`](../../../New/OneLift/ComparisonOperator/GluingMaps.lean/41-weylNormSq_evalForm_productForm_le.md#frag-6ad78873) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`sum_slice_eq_zero_of_mem_falseLiftsAt`](../../../New/OneLift/ComparisonOperator/GluingMaps.lean/48-sum_slice_eq_zero_of_mem_falseLiftsAt.md#frag-8b638348) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`map_cartanProduct`](31-map_cartanProduct.md#frag-b7ceebc1)
 - [`thetaKernelPairing_adjoint_glue_eq_zero`](../../../New/OneLift/ComparisonOperator/GluingMaps.lean/49-thetaKernelPairing_adjoint_glue_eq_zero.md#frag-b8008789) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`fockPoly_cartanProduct`](../../../New/OneLift/ComparisonOperator/GluedForms.lean/04-fockPoly_cartanProduct.md#frag-d3d582af) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-2552c71f) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-581653ca"></a>
 ## 1 · `cartanProduct` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=69fbcbc1260a noted=69fbcbc1260a -->

@@ -55,44 +55,44 @@ content_hash: cee7a285a241
 - [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
 
 **Used by:**
+- [`IsLiftWithTwistedLattice`](../../FirstOrder/DenominatorBound.lean/07-IsLiftWithTwistedLattice.md#frag-de46d34e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_eventually_hasRootChain_mostFrobeniiAt`](../../FirstOrder/DenominatorBound.lean/10-exists_eventually_hasRootChain_mostFrobeniiAt.md#frag-cba65b95) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_taylorWilesPlaces_hasRootChain`](../../FirstOrder/DenominatorBound.lean/11-exists_taylorWilesPlaces_hasRootChain.md#frag-8759a1a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`IsLiftGenerator.exists_isMainSummandLike`](../../FirstOrder/DenominatorBound.lean/24-IsLiftGenerator.exists_isMainSummandLike.md#frag-a43a1686) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice`](../../FirstOrder/DenominatorBound.lean/30-IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice.md#frag-e1962efe) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`eventually_exists_twistedLattice_and_block_lattices`](../../FirstOrder/RibetElement.lean/07-eventually_exists_twistedLattice_and_block_lattices.md#frag-a0921f73) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`ribet_columns`](../../FirstOrder/RibetElement.lean/10-ribet_columns.md#frag-9d81e9ad) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`IsTwistedLattice.twistRep_eq_one_of_mem_inertiaAbove`](../../FirstOrder/TraceRelations.lean/21-IsTwistedLattice.twistRep_eq_one_of_mem_inertiaAbove.md#frag-42b882fb) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`hasJumps_localLattice_summandRep`](../../FirstOrder/TraceRelations.lean/26-hasJumps_localLattice_summandRep.md#frag-04d7c165) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`eventually_exists_inClass_sum_dualDefect_le`](../../FirstOrder/TraceRelations.lean/28-eventually_exists_inClass_sum_dualDefect_le.md#frag-11dd2813) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le`](../../FitTwistsExist.lean/16-New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le.md#frag-d8863aa8) · `src/New/Congruences/FitTwistsExist.lean`
 - [`IsRepOfType.isMainSummandLike`](../RowsAndColumnsFromLabels.lean/16-IsRepOfType.isMainSummandLike.md#frag-14d230c6) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`IsMainSummandLike.sum_finrank_crysCocyclesAt_le`](../../Selmer/MainSummands.lean/08-IsMainSummandLike.sum_finrank_crysCocyclesAt_le.md#frag-15086610) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`IsRepOfType.isMainSummandLike_twistByChar`](../RowsFromEigensystems.lean/10-IsRepOfType.isMainSummandLike_twistByChar.md#frag-69019aa0) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`IsMainSummandLike.eventually_span_eq_top_and_exists_eq_smul_one`](27-IsMainSummandLike.eventually_span_eq_top_and_exists_eq_smul_.md#frag-d6be91d2)
+- [`IsMainSummandLike.eventually_eq_bot_or_eq_top`](28-IsMainSummandLike.eventually_eq_bot_or_eq_top.md#frag-9124eb31)
+- [`IsMainSummandLike.eventually_lattice_unique`](29-IsMainSummandLike.eventually_lattice_unique.md#frag-4d3eb7c2)
+- [`IsMainSummand`](35-IsMainSummand.md#frag-f2971f4c)
+- [`IsMainSummandLike.nonempty`](../../Selmer/MainSummands.lean/03-ne_top_of_normLength_le-and-1-more.md#frag-968a5b9c) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`IsMainSummandLike.trace_lattice_conjGal`](../../Selmer/MainSummands.lean/04-IsMainSummandLike.trace_lattice_conjGal.md#frag-5278edbe) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`IsMainSummandLike.conjGal_inv_eq_smul_one`](../../Selmer/MainSummands.lean/05-IsMainSummandLike.conjGal_inv_eq_smul_one.md#frag-e1cb84f1) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`IsMainSummandLike.isUnit_of_eq_smul_one`](../../Selmer/MainSummands.lean/06-IsMainSummandLike.isUnit_of_eq_smul_one.md#frag-80f024f6) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`IsMainSummandLike.sum_countP_neg_le`](../../Selmer/MainSummands.lean/07-IsMainSummandLike.sum_countP_neg_le.md#frag-6276bf17) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`IsMainSummandLike.sum_finrank_crysCocyclesAt_le`](../../Selmer/MainSummands.lean/08-IsMainSummandLike.sum_finrank_crysCocyclesAt_le.md#frag-dbf84184) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`IsMainSummandLike.normLength_congruenceTerm_le`](../../Selmer/MainSummands.lean/09-IsMainSummandLike.normLength_congruenceTerm_le.md#frag-60633dcc) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`IsMainSummandLike.normLength_localTerm_le`](../../Selmer/MainSummands.lean/11-IsMainSummandLike.normLength_localTerm_le.md#frag-433f2fd4) · `src/New/Congruences/Selmer/MainSummands.lean`
 - [`IsMainSummandLike.normLength_firstPrimeTerms_le`](../../Selmer/MainSummands.lean/12-IsMainSummandLike.normLength_firstPrimeTerms_le.md#frag-189c6bde) · `src/New/Congruences/Selmer/MainSummands.lean`
 - [`IsMainSummandLike.normLength_placeTerms_add_firstPrimeTerms_le`](../../Selmer/MainSummands.lean/13-IsMainSummandLike.normLength_placeTerms_add_firstPrimeTerms_.md#frag-36c89cd4) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`exists_selmerData_isTorsionLevel`](../../Selmer/TwistingTheorem.lean/11-exists_selmerData_isTorsionLevel.md#frag-41c1cbeb) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`IsTwistedLattice.twistRep_eq_one_of_mem_inertiaAbove`](../../FirstOrder/TraceRelations.lean/21-IsTwistedLattice.twistRep_eq_one_of_mem_inertiaAbove.md#frag-42b882fb) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`IsMainSummandLike.normLength_localTerm_le`](../../Selmer/MainSummands.lean/11-IsMainSummandLike.normLength_localTerm_le.md#frag-433f2fd4) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`IsMainSummandLike.eventually_lattice_unique`](29-IsMainSummandLike.eventually_lattice_unique.md#frag-4d3eb7c2)
-- [`New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le`](../../FitTwistsExist.lean/16-New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le.md#frag-4fa667e9) · `src/New/Congruences/FitTwistsExist.lean`
-- [`IsMainSummandLike.trace_lattice_conjGal`](../../Selmer/MainSummands.lean/04-IsMainSummandLike.trace_lattice_conjGal.md#frag-5278edbe) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`IsMainSummandLike.normLength_congruenceTerm_le`](../../Selmer/MainSummands.lean/09-IsMainSummandLike.normLength_congruenceTerm_le.md#frag-60633dcc) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`IsMainSummandLike.sum_countP_neg_le`](../../Selmer/MainSummands.lean/07-IsMainSummandLike.sum_countP_neg_le.md#frag-6276bf17) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`IsRepOfType.isMainSummandLike_twistByChar`](../RowsFromEigensystems.lean/10-IsRepOfType.isMainSummandLike_twistByChar.md#frag-69019aa0) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`IsMainSummandLike.isUnit_of_eq_smul_one`](../../Selmer/MainSummands.lean/06-IsMainSummandLike.isUnit_of_eq_smul_one.md#frag-80f024f6) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`exists_taylorWilesPlaces_hasRootChain`](../../FirstOrder/DenominatorBound.lean/11-exists_taylorWilesPlaces_hasRootChain.md#frag-8759a1a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`IsMainSummandLike.eventually_eq_bot_or_eq_top`](28-IsMainSummandLike.eventually_eq_bot_or_eq_top.md#frag-9124eb31)
-- [`IsMainSummandLike.nonempty`](../../Selmer/MainSummands.lean/03-ne_top_of_normLength_le-and-1-more.md#frag-968a5b9c) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`ribet_columns`](../../FirstOrder/RibetElement.lean/10-ribet_columns.md#frag-9d81e9ad) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`eventually_exists_twistedLattice_and_block_lattices`](../../FirstOrder/RibetElement.lean/07-eventually_exists_twistedLattice_and_block_lattices.md#frag-a0921f73) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`IsLiftGenerator.exists_isMainSummandLike`](../../FirstOrder/DenominatorBound.lean/24-IsLiftGenerator.exists_isMainSummandLike.md#frag-a43a1686) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`IsMainSummandLike.exists_mem_inertiaAbove_eq_smul_one_isUnit`](../../Selmer/MainSummands.lean/14-IsMainSummandLike.exists_mem_inertiaAbove_eq_smul_one_isUnit.md#frag-c8d035ce) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`exists_eventually_hasRootChain_mostFrobeniiAt`](../../FirstOrder/DenominatorBound.lean/10-exists_eventually_hasRootChain_mostFrobeniiAt.md#frag-cba65b95) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`IsMainSummandLike.eventually_span_eq_top_and_exists_eq_smul_one`](27-IsMainSummandLike.eventually_span_eq_top_and_exists_eq_smul_.md#frag-d6be91d2)
-- [`IsLiftWithTwistedLattice`](../../FirstOrder/DenominatorBound.lean/07-IsLiftWithTwistedLattice.md#frag-de46d34e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice`](../../FirstOrder/DenominatorBound.lean/30-IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice.md#frag-e1962efe) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`IsMainSummandLike.conjGal_inv_eq_smul_one`](../../Selmer/MainSummands.lean/05-IsMainSummandLike.conjGal_inv_eq_smul_one.md#frag-e1cb84f1) · `src/New/Congruences/Selmer/MainSummands.lean`
 - [`IsMainSummandLike.eventually_exists_selmerDatum`](../../Selmer/MainSummands.lean/15-IsMainSummandLike.eventually_exists_selmerDatum.md#frag-e26b9bf2) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`exists_selmerData_isTorsionLevel`](../../Selmer/TwistingTheorem.lean/11-exists_selmerData_isTorsionLevel.md#frag-41c1cbeb) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 - [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../../Selmer/TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-e8afec2b) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`IsMainSummand`](35-IsMainSummand.md#frag-f2971f4c)
 <!-- /frag:links -->
 
 <a id="frag-ee094026"></a>
 ## 1 · `IsMainSummandLike` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7fcaa47e7b86 noted=7fcaa47e7b86 -->

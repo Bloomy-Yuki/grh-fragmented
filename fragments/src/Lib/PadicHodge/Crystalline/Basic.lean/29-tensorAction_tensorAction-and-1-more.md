@@ -41,9 +41,9 @@ content_hash: 98ef7d89366e
 
 **Used by:**
 - [`apply_mul`](../../BlochKato.lean/04-apply_mul.md#frag-4fb927f1) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`IsPotentiallyCrystalline.holdsCorestrictions`](../../BlochKato.lean/20-IsPotentiallyCrystalline.holdsCorestrictions.md#frag-e155c430) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`linearFrob_mul`](../Regularity.lean/16-linearFrob_mul.md#frag-7c713847) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia_fixes`](../Regularity.lean/28-New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia.md#frag-b5d33ca9) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
-- [`IsPotentiallyCrystalline.holdsCorestrictions`](../../BlochKato.lean/20-IsPotentiallyCrystalline.holdsCorestrictions.md#frag-e155c430) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`IsAdmissible.mono`](37-IsAdmissible.mono.md#frag-bc465471)
 <!-- /frag:links -->
 

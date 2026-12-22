@@ -40,20 +40,20 @@ content_hash: f171d5ed9a86
 - [`addCommGrp_tensor_hom_ext`](02-addCommGrp_tensor_hom_ext.md#frag-9b388b92)
 
 **Used by:**
-- [`HodgeTatePair.contractionPow_cup`](../../../PadicComparison/HodgeTate/Map.lean/27-HodgeTatePair.contractionPow_cup.md#frag-320b860c) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`instance : (abTensor F).Additive`, `instance : (abTensor.flip F).Additive`](06-HasFlatValues-and-3-more.md#frag-641eabd3)
 - [`Comparison.pull_cup`](34-Comparison.pull_cup.md#frag-4b3e8c17)
-- [`instance : (abTensor.flip F).Additive`, `instance : (abTensor F).Additive`](06-HasFlatValues-and-3-more.md#frag-4e561b0d)
-- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`HodgeTatePair.cross`](../../../PadicComparison/HodgeTate/Map.lean/22-HodgeTatePair.cross.md#frag-586db465) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`New.Variety.map_scaledGraph_baseChange_cross`](../../WoodsHole.lean/03-New.Variety.map_scaledGraph_baseChange_cross.md#frag-63ac566c) · `src/Lib/Cohomology/WoodsHole.lean`
 - [`bijective_lerayHirsch_reprBy`](../Kunneth.lean/06-bijective_lerayHirsch_reprBy.md#frag-c45b324a) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.map_scaledGraph_baseChange_cross`](../../WoodsHole.lean/03-New.Variety.map_scaledGraph_baseChange_cross.md#frag-63ac566c) · `src/Lib/Cohomology/WoodsHole.lean`
+- [`HodgeTatePair.cross`](../../../PadicComparison/HodgeTate/Map.lean/22-HodgeTatePair.cross.md#frag-586db465) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`HodgeTatePair.contractionPow_cup`](../../../PadicComparison/HodgeTate/Map.lean/27-HodgeTatePair.contractionPow_cup.md#frag-320b860c) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-babb4b55"></a>
 ## 1 · `abTensor_hom_ext` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ef681f549122 noted=ef681f549122 -->

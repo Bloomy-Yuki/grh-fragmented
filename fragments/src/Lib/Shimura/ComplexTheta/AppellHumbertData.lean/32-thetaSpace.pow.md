@@ -39,23 +39,23 @@ content_hash: a7c3a1cdf183
 - [`differentiable_of_mem_thetaSpace`, `apply_add_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7)
 
 **Used by:**
+- [`IsAppellHumbert.thetaSpace_two_eq_span_pair`](../../../CM/Sigma/Basic.lean/19-IsAppellHumbert.thetaSpace_two_eq_span_pair.md#frag-bef76f9b) · `src/Lib/CM/Sigma/Basic.lean`
 - [`New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zero`](../DimensionFormula.lean/26-New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zer.md#frag-1671cd88) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`bddAbove_of_mem_sizes`](../../GoodReduction/TorsionSizes.lean/15-bddAbove_of_mem_sizes.md#frag-62dae216) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
-- [`normBall_pow_pow`](../../ThetaNormality/NormalGeneration.lean/18-normBall_pow_pow.md#frag-67bae84c) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`isCutOutAt_reduction`](../../ThetaNormality/RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-7b5c1387) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
-- [`exists_forall_valuation_thetaCoord_zero_le`](../../ThetaNormality/RiemannRelation.lean/11-exists_forall_valuation_thetaCoord_zero_le.md#frag-85084357) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
-- [`normBall_pow`](../../ThetaNormality/NormalGeneration.lean/17-normBall_pow.md#frag-a54f86c3) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`isSmallForm_iff_forall_eval_map_eq_zero`](../../ThetaNormality/RiemannRelation.lean/15-isSmallForm_iff_forall_eval_map_eq_zero.md#frag-a5549e24) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
-- [`IsAppellHumbert.thetaSpace_two_eq_span_pair`](../../../CM/Sigma/Basic.lean/19-IsAppellHumbert.thetaSpace_two_eq_span_pair.md#frag-bef76f9b) · `src/Lib/CM/Sigma/Basic.lean`
-- [`isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero`](../../ThetaNormality/RiemannRelation.lean/16-isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero.md#frag-d39a085f) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`thetaCoord_vector_ne_zero`](../../ThetaModuli/PELThetaTori.lean/56-thetaCoord_vector_ne_zero.md#frag-f66532cb) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`normBall_pow`](../../ThetaNormality/NormalGeneration.lean/17-normBall_pow.md#frag-a54f86c3) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`normBall_pow_pow`](../../ThetaNormality/NormalGeneration.lean/18-normBall_pow_pow.md#frag-67bae84c) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`exists_forall_valuation_thetaCoord_zero_le`](../../ThetaNormality/RiemannRelation.lean/11-exists_forall_valuation_thetaCoord_zero_le.md#frag-85084357) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`isSmallForm_iff_forall_eval_map_eq_zero`](../../ThetaNormality/RiemannRelation.lean/15-isSmallForm_iff_forall_eval_map_eq_zero.md#frag-a5549e24) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero`](../../ThetaNormality/RiemannRelation.lean/16-isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero.md#frag-d39a085f) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`isCutOutAt_reduction`](../../ThetaNormality/RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-7b5c1387) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 <!-- /frag:links -->
 
 <a id="frag-94332a8a"></a>
 ## 1 · `thetaSpace.pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b080a58f30ab noted=b080a58f30ab -->

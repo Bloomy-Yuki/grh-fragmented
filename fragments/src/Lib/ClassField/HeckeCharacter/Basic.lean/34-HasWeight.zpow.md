@@ -47,7 +47,7 @@ content_hash: 7bad5656afbd
 ## 1 · `HasWeight.zpow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=89bdb1c30588 noted=89bdb1c30588 -->

@@ -46,40 +46,40 @@ content_hash: 54b5e1c43368
 - [`isCohomEquiv_iff_subsingleton`](../../../General/Algebra/LongExactSequences.lean/24-isCohomEquiv_iff_subsingleton.md#frag-5cddf0b9) · `src/Lib/General/Algebra/LongExactSequences.lean`
 
 **Used by:**
-- [`one_tmul_eq_zero_of_tensorPush`](../../../PadicComparison/Descent/AlmostDescent.lean/17-one_tmul_eq_zero_of_tensorPush.md#frag-034f5b4f) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`projSpace.exists_relative_point_class`](../../PointClass/ProjectiveNonvanishing.lean/12-projSpace.exists_relative_point_class.md#frag-0d5ec070) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`hodgeTateMap_symbolClass`](../../PointClass/ProjectiveNonvanishing.lean/07-hodgeTateMap_symbolClass.md#frag-26af07b5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`exists_etaClass_supported_diagonal`](../../ProjectiveLine/ChernClass.lean/49-exists_etaClass_supported_diagonal.md#frag-2f850d63) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`projSpace.exists_hodgeTateMap_pointClass_line`](../../PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`IsClosedClass.relFreeAb_iSup_commaUnitLocus`](../../Hodge/DepthVanishing.lean/08-IsClosedClass.relFreeAb_iSup_commaUnitLocus.md#frag-3d05796e) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
-- [`TorsionCoeff.pullbackAlong_oneLocConst_surjective`](../../TorsionTheories.lean/44-TorsionCoeff.pullbackAlong_oneLocConst_surjective.md#frag-42f3a2cd) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`pairRestrictBijective_relFreeAb_of_isOpenSubfunctor`](../../PointClass/ProjectiveNonvanishing.lean/09-pairRestrictBijective_relFreeAb_of_isOpenSubfunctor.md#frag-465d7659) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`symbolClass_succ`](../../Hodge/GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`isFiniteLerayHirsch_principal_open`](../../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-5823de57) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`symbolClass_one`](../../Hodge/GrothendieckSymbol.lean/23-symbolClass_one.md#frag-62ade685) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`isFiniteLerayHirsch_of_prod_projLine`](../../../PadicComparison/Duality/GoodPairs.lean/14-isFiniteLerayHirsch_of_prod_projLine.md#frag-7a12cca2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`isBijective_relFreeAb_tautologicalSection`](../../TorsionTheories.lean/16-isBijective_relFreeAb_tautologicalSection.md#frag-9ad2d5e6) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/04-ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb.md#frag-9b9cd253) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`symbolClass_succ`](../../Hodge/GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`hodgeTateMap_symbolClass`](../../PointClass/ProjectiveNonvanishing.lean/07-hodgeTateMap_symbolClass.md#frag-9687f2db) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`pairRestrictBijective_relFreeAb_of_isOpenSubfunctor`](../../PointClass/ProjectiveNonvanishing.lean/09-pairRestrictBijective_relFreeAb_of_isOpenSubfunctor.md#frag-465d7659) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.exists_relative_point_class`](../../PointClass/ProjectiveNonvanishing.lean/12-projSpace.exists_relative_point_class.md#frag-0d5ec070) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`unitsExtClass`](../../PointClass/ProjectiveNonvanishing.lean/19-unitsExtClass.md#frag-baebca98) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`isBijective_restrict_restrictScalars_iff`](../../SmoothBaseChange.lean/06-isBijective_restrict_restrictScalars_iff.md#frag-27a1d264) · `src/Lib/Cohomology/SmoothBaseChange.lean`
-- [`excision`](19-excision.md#frag-4541c7f7)
-- [`isCohomEquiv_someUnitLocus_of_span_eq_top`](../../Hodge/DepthVanishing.lean/10-isCohomEquiv_someUnitLocus_of_span_eq_top.md#frag-745c48cd) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
+- [`projSpace.exists_hodgeTateMap_pointClass_line`](../../PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`exists_etaClass_supported_diagonal`](../../ProjectiveLine/ChernClass.lean/49-exists_etaClass_supported_diagonal.md#frag-2f850d63) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`isBijective_relFreeAb_tautologicalSection`](../../TorsionTheories.lean/16-isBijective_relFreeAb_tautologicalSection.md#frag-9ad2d5e6) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`TorsionCoeff.pullbackAlong_oneLocConst_surjective`](../../TorsionTheories.lean/44-TorsionCoeff.pullbackAlong_oneLocConst_surjective.md#frag-42f3a2cd) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`one_tmul_eq_zero_of_tensorPush`](../../../PadicComparison/Descent/AlmostDescent.lean/17-one_tmul_eq_zero_of_tensorPush.md#frag-034f5b4f) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`isFiniteLerayHirsch_of_prod_projLine`](../../../PadicComparison/Duality/GoodPairs.lean/14-isFiniteLerayHirsch_of_prod_projLine.md#frag-7a12cca2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isFiniteLerayHirsch_principal_open`](../../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-5823de57) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/04-ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb.md#frag-9b9cd253) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 - [`cohomology_eq_zero_of_locallyZero`](10-cohomology_eq_zero_of_locallyZero.md#frag-76d59e3b)
 - [`isCohomEquiv_of_le`](18-isCohomEquiv_of_le.md#frag-939554a1)
-- [`isCover_reprMap_of_forall_subsingleton`](../../../PadicComparison/Descent/AlmostDescent.lean/26-isCover_reprMap_of_forall_subsingleton.md#frag-a112fe83) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`excision`](19-excision.md#frag-4541c7f7)
 - [`DepthVanishing.subsingleton_of_isWeaklyRegular`](../../Hodge/DepthVanishing.lean/09-DepthVanishing.subsingleton_of_isWeaklyRegular.md#frag-b90ea75e) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
-- [`isFiniteLerayHirsch_iff_of_locally_bijective`](../../../PadicComparison/Duality/GoodPairs.lean/12-isFiniteLerayHirsch_iff_of_locally_bijective.md#frag-005d33b9) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isCohomEquiv_someUnitLocus_of_span_eq_top`](../../Hodge/DepthVanishing.lean/10-isCohomEquiv_someUnitLocus_of_span_eq_top.md#frag-745c48cd) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
+- [`isBijective_restrict_restrictScalars_iff`](../../SmoothBaseChange.lean/06-isBijective_restrict_restrictScalars_iff.md#frag-27a1d264) · `src/Lib/Cohomology/SmoothBaseChange.lean`
+- [`isCover_reprMap_of_forall_subsingleton`](../../../PadicComparison/Descent/AlmostDescent.lean/26-isCover_reprMap_of_forall_subsingleton.md#frag-a112fe83) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`map`](15-map.md#frag-239ea9df)
+- [`shortExact_triple`](17-shortExact_triple.md#frag-8e016249)
 - [`relFreeAb.prod`](25-relFreeAb.prod.md#frag-4bad2638)
+- [`fractionClass_smul_eq_zero`](../../Hodge/GrothendieckSymbol.lean/19-fractionClass_smul_eq_zero.md#frag-addfe09b) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`relFreeAb.tmul_mk_congr`](../../Hodge/GrothendieckSymbol.lean/28-relFreeAb.tmul_mk_congr.md#frag-53d7983f) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`IsPointSum.map_eq_sum_pointClass`](../../Hodge/GrothendieckSymbol.lean/48-IsPointSum.map_eq_sum_pointClass.md#frag-c829e8c8) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`projSpace.relFreeAb_mk_stdChart_one_eq_zero`](../../PointClass/ProjectiveNonvanishing.lean/11-projSpace.relFreeAb_mk_stdChart_one_eq_zero.md#frag-702b2fea) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`Theory.mulClass_congr_of_eq_on_zeros`](../../ProjectiveLine/ChernClass.lean/21-Theory.mulClass_congr_of_eq_on_zeros.md#frag-85a15042) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`shortExact_triple`](17-shortExact_triple.md#frag-8e016249)
-- [`fractionClass_smul_eq_zero`](../../Hodge/GrothendieckSymbol.lean/19-fractionClass_smul_eq_zero.md#frag-addfe09b) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`IdealFamily.isCohomEquiv_constToZeros`](../../TorsionTheories.lean/43-IdealFamily.isCohomEquiv_constToZeros.md#frag-b4143e4a) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`IsPointSum.map_eq_sum_pointClass`](../../Hodge/GrothendieckSymbol.lean/48-IsPointSum.map_eq_sum_pointClass.md#frag-c829e8c8) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`isFiniteLerayHirsch_standard_etale`](../../../PadicComparison/Duality/GoodPairs.lean/23-isFiniteLerayHirsch_standard_etale.md#frag-e61d713a) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`faithfullyFlat_descent`](../../../PadicComparison/Descent/AlmostDescent.lean/23-faithfullyFlat_descent.md#frag-fb5922f4) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`isFiniteLerayHirsch_iff_of_locally_bijective`](../../../PadicComparison/Duality/GoodPairs.lean/12-isFiniteLerayHirsch_iff_of_locally_bijective.md#frag-005d33b9) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isFiniteLerayHirsch_standard_etale`](../../../PadicComparison/Duality/GoodPairs.lean/23-isFiniteLerayHirsch_standard_etale.md#frag-e61d713a) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 <!-- /frag:links -->
 
 <a id="frag-b2a037b4"></a>

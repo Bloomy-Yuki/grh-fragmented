@@ -42,7 +42,7 @@
 | 30 | [`exists_hasPrimeDensity`](30-exists_hasPrimeDensity.md) | lemma | 960–968 | — | — | ⬜ | *not described yet* |
 | 31 | [`eulerProd_ne_zero`](31-eulerProd_ne_zero.md) | lemma | 971–1013 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [EulerProduct.lean](../EulerProduct.lean/README.md) · [IdelicThetaSum.lean](../IdelicThetaSum.lean/README.md) · [HolomorphicIntegrals.lean](../../../General/Analysis/HolomorphicIntegrals.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/HeckeL/EulerProduct.lean`](../EulerProduct.lean/README.md) · [`src/Lib/ClassField/HeckeL/IdelicThetaSum.lean`](../IdelicThetaSum.lean/README.md) · [`src/Lib/General/Analysis/HolomorphicIntegrals.lean`](../../../General/Analysis/HolomorphicIntegrals.lean/README.md)
 
-**Used by files:** [AlbertBrauerHasseNoether.lean](../../Global/AlbertBrauerHasseNoether.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`](../../Global/AlbertBrauerHasseNoether.lean/README.md)
 <!-- /frag:index -->

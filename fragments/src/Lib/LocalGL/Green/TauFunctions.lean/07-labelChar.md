@@ -40,44 +40,44 @@ content_hash: 7c9de244a882
 - [`greenTau`](06-greenTau.md#frag-28e517fb)
 
 **Used by:**
-- [`IsLabel.isChar_labelChar`](../LabelCharacters.lean/12-IsLabel.isChar_labelChar.md#frag-19308b2c) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`trivialLift_mem_range_typeProjection`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/05-trivialLift_mem_range_typeProjection.md#frag-21991730) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`rankInner_neg_one_pow_smul_mulMoebius_labelChar`](../../Shintani/LiftingGreenCharacters.lean/15-rankInner_neg_one_pow_smul_mulMoebius_labelChar.md#frag-2b4b23b3) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
-- [`exists_rankInner_labelChar_eq_finMean`](../../Shintani/LiftingGreenCharacters.lean/05-exists_rankInner_labelChar_eq_finMean.md#frag-2e3b7e59) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
-- [`exists_isChar_descendsTo_labelChar`](../../Shintani/LiftingGreenCharacters.lean/08-exists_isChar_descendsTo_labelChar.md#frag-2eabcfa4) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
-- [`labelChar_X_sub_C`](../LabelCharacters.lean/03-labelChar_X_sub_C.md#frag-2ff00792) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`IsLabel.isIrreducibleChar_labelChar`](../LabelCharacters.lean/11-IsLabel.isIrreducibleChar_labelChar.md#frag-30bd3882) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`lift_labelChar_self`](../LabelCharacters.lean/13-lift_labelChar_self.md#frag-33bc87b6) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`hyperplaneSum_mul_labelIdem`](../LabelCharacters.lean/17-hyperplaneSum_mul_labelIdem.md#frag-3491f50f) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`labelIdem_orthogonal`](../LabelCharacters.lean/15-labelIdem_orthogonal.md#frag-3826d885) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`finMean_labelChar_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/06-finMean_labelChar_radicalHom.md#frag-3b0ae107) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
-- [`rankInner_greenCuspidal_mulMoebius_brauerLift`](../../Shintani/LiftingGreenCharacters.lean/14-rankInner_greenCuspidal_mulMoebius_brauerLift.md#frag-51327f05) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
-- [`lift_labelChar_of_not_isRoot_one`](../../Shintani/LiftingGreenCharacters.lean/19-lift_labelChar_of_not_isRoot_one.md#frag-6a78e718) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
-- [`evalGL_labelChar_mul_det`](../LabelCharacters.lean/23-evalGL_labelChar_mul_det.md#frag-6db97a78) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`skew_greenTau_labelChar_eq_zero`](../LabelCharacters.lean/08-skew_greenTau_labelChar_eq_zero.md#frag-6f2606b2) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`labelChar_map_evalGL_galActionGL`](../../Shintani/LiftingGreenCharacters.lean/16-labelChar_map_evalGL_galActionGL.md#frag-73aa0608) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
-- [`shintani_lift_labelChar`](../../Shintani/LiftingGreenCharacters.lean/20-shintani_lift_labelChar.md#frag-7918aa4a) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
-- [`labelChar_degree_bounds`](34-labelChar_degree_bounds.md#frag-8afa4495)
-- [`labelChar_eq_greenTau`](16-charName_symm_apply-and-3-more.md#frag-94708712)
-- [`evalGL_labelChar_map`](../../Shintani/LiftingGreenCharacters.lean/12-evalGL_labelChar_map.md#frag-9d195f75) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
-- [`rankPart_labelChar`](../LabelCharacters.lean/07-rankPart_labelChar.md#frag-a47a12d6) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`labelIdem`](09-labelIdem.md#frag-a6a5e337)
-- [`coeff_labelIdem_X_sub_one`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/08-coeff_labelIdem_X_sub_one.md#frag-aabbd3f0) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`rankInner_labelChar`](../LabelCharacters.lean/10-rankInner_labelChar.md#frag-c67eaa35) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`lift_labelChar_map_of_forall_eq_one`](../../Shintani/LiftingGreenCharacters.lean/10-lift_labelChar_map_of_forall_eq_one.md#frag-dba69319) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
-- [`skew_detChar_labelChar_eq_zero`](../LabelCharacters.lean/14-skew_detChar_labelChar_eq_zero.md#frag-dfa06dbe) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`sum_coeff_labelIdem_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/07-sum_coeff_labelIdem_radicalHom.md#frag-e768ace1) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
-- [`rankInner_labelChar_mul_constOne`](../LabelCharacters.lean/09-rankInner_labelChar_mul_constOne.md#frag-eb94d8a0) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`HasParahoricType.hasProductLabel`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/13-HasParahoricType.hasProductLabel.md#frag-f724eb0f) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
-- [`exists_le_rankInner_labelChar_mul_eq`](33-exists_le_rankInner_labelChar_mul_eq.md#frag-f7b9ec20)
 - [`New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/14-New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one.md#frag-f82f84b6) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`HasParahoricType.hasProductLabel`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/13-HasParahoricType.hasProductLabel.md#frag-f724eb0f) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`labelChar_X_sub_C`](../LabelCharacters.lean/03-labelChar_X_sub_C.md#frag-e556bfa0) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`rankPart_labelChar`](../LabelCharacters.lean/07-rankPart_labelChar.md#frag-a47a12d6) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`skew_greenTau_labelChar_eq_zero`](../LabelCharacters.lean/08-skew_greenTau_labelChar_eq_zero.md#frag-6f2606b2) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`rankInner_labelChar_mul_constOne`](../LabelCharacters.lean/09-rankInner_labelChar_mul_constOne.md#frag-eb94d8a0) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`rankInner_labelChar`](../LabelCharacters.lean/10-rankInner_labelChar.md#frag-c67eaa35) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`IsLabel.isIrreducibleChar_labelChar`](../LabelCharacters.lean/11-IsLabel.isIrreducibleChar_labelChar.md#frag-615359e8) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`IsLabel.isChar_labelChar`](../LabelCharacters.lean/12-IsLabel.isChar_labelChar.md#frag-19308b2c) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`lift_labelChar_self`](../LabelCharacters.lean/13-lift_labelChar_self.md#frag-33bc87b6) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`skew_detChar_labelChar_eq_zero`](../LabelCharacters.lean/14-skew_detChar_labelChar_eq_zero.md#frag-dfa06dbe) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`labelIdem_orthogonal`](../LabelCharacters.lean/15-labelIdem_orthogonal.md#frag-3826d885) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`hyperplaneSum_mul_labelIdem`](../LabelCharacters.lean/17-hyperplaneSum_mul_labelIdem.md#frag-3491f50f) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`evalGL_labelChar_mul_det`](../LabelCharacters.lean/23-evalGL_labelChar_mul_det.md#frag-6db97a78) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`labelIdem`](09-labelIdem.md#frag-a6a5e337)
+- [`labelChar_eq_greenTau`](16-charName_symm_apply-and-3-more.md#frag-94708712)
+- [`exists_le_rankInner_labelChar_mul_eq`](33-exists_le_rankInner_labelChar_mul_eq.md#frag-f7b9ec20)
+- [`labelChar_degree_bounds`](34-labelChar_degree_bounds.md#frag-efa21687)
+- [`exists_rankInner_labelChar_eq_finMean`](../../Shintani/LiftingGreenCharacters.lean/05-exists_rankInner_labelChar_eq_finMean.md#frag-2e3b7e59) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`exists_isChar_descendsTo_labelChar`](../../Shintani/LiftingGreenCharacters.lean/08-exists_isChar_descendsTo_labelChar.md#frag-acd2c13f) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`lift_labelChar_map_of_forall_eq_one`](../../Shintani/LiftingGreenCharacters.lean/10-lift_labelChar_map_of_forall_eq_one.md#frag-eefa7a09) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`evalGL_labelChar_map`](../../Shintani/LiftingGreenCharacters.lean/12-evalGL_labelChar_map.md#frag-9d195f75) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`rankInner_greenCuspidal_mulMoebius_brauerLift`](../../Shintani/LiftingGreenCharacters.lean/14-rankInner_greenCuspidal_mulMoebius_brauerLift.md#frag-51327f05) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`rankInner_neg_one_pow_smul_mulMoebius_labelChar`](../../Shintani/LiftingGreenCharacters.lean/15-rankInner_neg_one_pow_smul_mulMoebius_labelChar.md#frag-2b4b23b3) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`labelChar_map_evalGL_galActionGL`](../../Shintani/LiftingGreenCharacters.lean/16-labelChar_map_evalGL_galActionGL.md#frag-73aa0608) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`lift_labelChar_of_not_isRoot_one`](../../Shintani/LiftingGreenCharacters.lean/19-lift_labelChar_of_not_isRoot_one.md#frag-c1f38cfa) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`shintani_lift_labelChar`](../../Shintani/LiftingGreenCharacters.lean/20-shintani_lift_labelChar.md#frag-7918aa4a) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`trivialLift_mem_range_typeProjection`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/05-trivialLift_mem_range_typeProjection.md#frag-21991730) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`coeff_labelIdem_X_sub_one`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/08-coeff_labelIdem_X_sub_one.md#frag-aabbd3f0) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-98ba994b"></a>
 ## 1 · `labelChar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d801e883d90 noted=8d801e883d90 -->

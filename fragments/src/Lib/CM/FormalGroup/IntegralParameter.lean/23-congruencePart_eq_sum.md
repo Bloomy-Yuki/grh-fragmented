@@ -40,9 +40,9 @@ content_hash: eb8d50855225
 - [`coeff_congruencePart`](22-coeff_congruencePart-and-3-more.md#frag-c56ecf65)
 
 **Used by:**
+- [`isSeriesGenerator_formalParam`](../FormalParameter.lean/05-isSeriesGenerator_formalParam.md#frag-79a5a0b2) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`congruencePart_subst`](24-congruencePart_subst.md#frag-2f46f428)
 - [`expSubst_negLogThetaPart_sub_mem`](../../../../New/Derivatives/FormalGroup/Exponent.lean/14-expSubst_negLogThetaPart_sub_mem.md#frag-3943a946) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`isSeriesGenerator_formalParam`](../FormalParameter.lean/05-isSeriesGenerator_formalParam.md#frag-79a5a0b2) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 <!-- /frag:links -->
 
 <a id="frag-e903dba3"></a>

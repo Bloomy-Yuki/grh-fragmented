@@ -44,9 +44,9 @@ content_hash: 7685cb907e36
 
 **Used by:**
 - [`Space.mem_adelicPoints_span_col_iff`](../KernelDecay.lean/05-Space.mem_adelicPoints_span_col_iff.md#frag-44b54832) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`Space.adelicCombination`](14-Space.adelicCombination.md#frag-ac916142)
 - [`Space.adelicCombination_surjective`](15-Space.continuous_adelicCombination-and-1-more.md#frag-642cc43c)
 - [`Space.exists_rho_eq_realHeisenbergOp`](25-Space.exists_rho_eq_realHeisenbergOp.md#frag-9667809b)
-- [`Space.adelicCombination`](14-Space.adelicCombination.md#frag-ac916142)
 <!-- /frag:links -->
 
 <a id="frag-8549d56b"></a>

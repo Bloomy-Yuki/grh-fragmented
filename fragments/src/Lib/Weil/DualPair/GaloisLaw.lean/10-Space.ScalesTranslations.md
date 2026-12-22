@@ -43,23 +43,23 @@ content_hash: 1bedd18abe02
 - [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
-- [`New.Parameters.IsJetConjugation`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/02-New.Parameters.IsJetConjugation.md#frag-1518bf43) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`map_omega_of_unit`](14-map_omega_of_unit.md#frag-19b564a6)
-- [`exists_eq_unitary_mul_unit`, `isUnit`](17-exists_eq_unitary_mul_unit-and-1-more.md#frag-1c2db0b8)
 - [`map_finHeisenbergOp`](11-map_finHeisenbergOp.md#frag-2a469c20)
-- [`exists_map_vacElem_of_unit`](13-exists_map_vacElem_of_unit.md#frag-5d2a156f)
-- [`map_omega`](18-map_omega.md#frag-6db4c32d)
 - [`omega_inv_comp`](12-omega_inv_comp.md#frag-b843b05e)
+- [`exists_map_vacElem_of_unit`](13-exists_map_vacElem_of_unit.md#frag-5d2a156f)
+- [`map_omega_of_unit`](14-map_omega_of_unit.md#frag-19b564a6)
 - [`map_schrodingerOp_of_map_vacElem`](16-map_schrodingerOp_of_map_vacElem.md#frag-bf16d123)
-- [`New.Parameters.exists_isJetConjugation`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/04-New.Parameters.exists_isJetConjugation.md#frag-f343c5be) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`exists_eq_unitary_mul_unit`, `isUnit`](17-exists_eq_unitary_mul_unit-and-1-more.md#frag-1c2db0b8)
+- [`map_omega`](18-map_omega.md#frag-6db4c32d)
 - [`exists_map_schrodingerOp`](19-exists_map_schrodingerOp.md#frag-fd34323f)
+- [`New.Parameters.IsJetConjugation`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/02-New.Parameters.IsJetConjugation.md#frag-1518bf43) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`New.Parameters.exists_isJetConjugation`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/04-New.Parameters.exists_isJetConjugation.md#frag-f343c5be) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-838df216"></a>
 ## 1 · `Space.ScalesTranslations` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b128b31f8ab0 noted=b128b31f8ab0 -->

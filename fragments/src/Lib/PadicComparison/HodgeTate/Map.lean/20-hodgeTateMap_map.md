@@ -52,11 +52,11 @@ content_hash: 5eb6a2eeffc8
 - [`Comparison.pull_comp_restrictAlong`](../../../Cohomology/Hodge/CupProduct.lean/33-Comparison.pull_comp_restrictAlong.md#frag-3bee3e64) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
-- [`New.Variety.linearIndepOn_hodgeTateMap_pointClass`](../../../Cohomology/PointClass/LinearIndependence.lean/20-New.Variety.linearIndepOn_hodgeTateMap_pointClass.md#frag-08da7e1a) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero`](../../../Cohomology/WoodsHole.lean/04-New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero.md#frag-2e40cb1c) · `src/Lib/Cohomology/WoodsHole.lean`
-- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet`](../../../Cohomology/PointClass/LinearIndependence.lean/17-New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet.md#frag-9f2d6803) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.linearIndepOn_hodgeTateMap_pointClass`](../../../Cohomology/PointClass/LinearIndependence.lean/20-New.Variety.linearIndepOn_hodgeTateMap_pointClass.md#frag-08da7e1a) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`projSpace.exists_relative_point_class`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/12-projSpace.exists_relative_point_class.md#frag-cd13892d) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero`](../../../Cohomology/WoodsHole.lean/04-New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero.md#frag-2e40cb1c) · `src/Lib/Cohomology/WoodsHole.lean`
 - [`New.Variety.exists_hasHodgeTateWeight`](../PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-f01d5b29) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 <!-- /frag:links -->
 

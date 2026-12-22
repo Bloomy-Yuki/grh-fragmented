@@ -49,7 +49,7 @@ content_hash: 8c86a1657a04
 ## 1 · `mem_ribetCocyclesIn_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ed8c5ee99ab5 noted=ed8c5ee99ab5 -->

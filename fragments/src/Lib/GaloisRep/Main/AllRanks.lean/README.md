@@ -39,7 +39,7 @@
 | 27 | [`Isotypic.exists_attached`](27-Isotypic.exists_attached.md) | lemma | 827–836 | — | — | ⬜ | *not described yet* |
 | 28 | [`Isotypic.attached_galRep`](28-Isotypic.attached_galRep.md) | lemma | 839–847 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LocalGlobalCompatibility.lean](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/README.md) · [ThetaLift.lean](../ThetaLift.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/README.md) · [`src/Lib/GaloisRep/Main/ThetaLift.lean`](../ThetaLift.lean/README.md)
 
-**Used by files:** [IwahoriCompatibility.lean](../../LocalGlobal/IwahoriCompatibility.lean/README.md) · [TaylorWiles.lean](../../TaylorWiles.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`](../../LocalGlobal/IwahoriCompatibility.lean/README.md) · [`src/Lib/GaloisRep/TaylorWiles.lean`](../../TaylorWiles.lean/README.md)
 <!-- /frag:index -->

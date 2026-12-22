@@ -49,7 +49,7 @@ content_hash: 9812bbb50a79
 ## 1 · `finite_component` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=64102516f07e noted=64102516f07e -->

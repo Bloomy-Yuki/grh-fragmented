@@ -43,24 +43,24 @@ content_hash: dae64a02cff3
 - [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713)
 
 **Used by:**
-- [`exists_mul_traceElement_tameGenerator_eq_frob`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/05-exists_mul_traceElement_tameGenerator_eq_frob.md#frag-0fa07a5e) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`heckeAction_mul_norm_mul_eq_zero`](../../../New/Congruences/FirstOrder/TiedTraces.lean/33-heckeAction_mul_norm_mul_eq_zero.md#frag-12648ab3) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`exists_localOperators_aeval_hecke`](33-exists_localOperators_aeval_hecke.md#frag-40f241dc)
-- [`residueRep_mem_localOperators`](31-residueRep_mem_localOperators.md#frag-657dd073)
-- [`commute_of_mem_localOperators_of_ne`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/06-commute_of_mem_localOperators_of_ne.md#frag-7d67008c) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`weightedSum_mul_heckeAction_eq_of_eigen`](../../../New/Congruences/FirstOrder/TiedTraces.lean/23-weightedSum_mul_heckeAction_eq_of_eigen.md#frag-8dff2394) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`exists_deformed_norm_family`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/07-exists_deformed_norm_family.md#frag-979bd08a) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`weightedSum_indDet_mul_tameTrace`](../../../New/Congruences/FirstOrder/TiedTraces.lean/27-weightedSum_indDet_mul_tameTrace.md#frag-aebee53f) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`exists_aevalHecke_weightedSum`](../../../New/Congruences/FirstOrder/TiedTraces.lean/30-exists_aevalHecke_weightedSum.md#frag-b23ccbb8) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`localOperators.commute_heckeAction`](29-localOperators.commute_heckeAction.md#frag-dbf00f94)
+- [`residueRep_mem_localOperators`](31-residueRep_mem_localOperators.md#frag-657dd073)
+- [`exists_localOperators_aeval_hecke`](33-exists_localOperators_aeval_hecke.md#frag-40f241dc)
+- [`exists_mul_traceElement_tameGenerator_eq_frob`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/05-exists_mul_traceElement_tameGenerator_eq_frob.md#frag-0fa07a5e) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`commute_of_mem_localOperators_of_ne`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/06-commute_of_mem_localOperators_of_ne.md#frag-7d67008c) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`exists_deformed_norm_family`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/07-exists_deformed_norm_family.md#frag-979bd08a) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`weightedSum_mul_heckeAction_eq_of_eigen`](../../../New/Congruences/FirstOrder/TiedTraces.lean/23-weightedSum_mul_heckeAction_eq_of_eigen.md#frag-8dff2394) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`weightedSum_indDet_mul_tameTrace`](../../../New/Congruences/FirstOrder/TiedTraces.lean/27-weightedSum_indDet_mul_tameTrace.md#frag-aebee53f) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`exists_aevalHecke_weightedSum`](../../../New/Congruences/FirstOrder/TiedTraces.lean/30-exists_aevalHecke_weightedSum.md#frag-d088c74f) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`map_aevalHecke_valMinAbs_mul_tameTrace`](../../../New/Congruences/FirstOrder/TiedTraces.lean/31-map_aevalHecke_valMinAbs_mul_tameTrace.md#frag-eeefef14) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`heckeAction_mul_norm_mul_eq_zero`](../../../New/Congruences/FirstOrder/TiedTraces.lean/33-heckeAction_mul_norm_mul_eq_zero.md#frag-12648ab3) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 
 <a id="frag-d128e847"></a>
 ## 1 · `localOperators` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cd02f6d1fa23 noted=cd02f6d1fa23 -->

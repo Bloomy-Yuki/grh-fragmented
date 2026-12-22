@@ -47,17 +47,17 @@ content_hash: c4eda6895f33
 - [`finIdeleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/11-instance-IsCMField-E-IsStarStable-O-E-and-1-more.md#frag-e74ff80c) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 
 **Used by:**
-- [`norm_glMultiplier_sq`](51-norm_glMultiplier_sq.md#frag-147423ad)
-- [`localInner_boxIndicator_mulVec`](../../MixedModel/NamedData.lean/09-localInner_boxIndicator_mulVec.md#frag-80ef613b) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`omega_vacElem_sum`](../VacuumProjections.lean/44-omega_vacElem_sum.md#frag-cffe96d8) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`measureReal_prod_inter_cocycleSubmodule`](../FiniteCocycle.lean/06-measureReal_prod_inter_cocycleSubmodule.md#frag-ef205a20) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`norm_glMultiplier_sq`](51-norm_glMultiplier_sq.md#frag-147423ad)
+- [`omega_vacElem_sum`](../VacuumProjections.lean/44-omega_vacElem_sum.md#frag-cffe96d8) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`localInner_boxIndicator_mulVec`](../../MixedModel/NamedData.lean/09-localInner_boxIndicator_mulVec.md#frag-80ef613b) · `src/Lib/Weil/MixedModel/NamedData.lean`
 <!-- /frag:links -->
 
 <a id="frag-8b94a3c4"></a>
 ## 1 · `latticeMeasure_inter_eq_glMultiplier` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=272e9719e66f noted=272e9719e66f -->

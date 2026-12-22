@@ -44,7 +44,7 @@ content_hash: 554ec336d439
 ## 1 · `finite_hodgeTateMaps` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ad02f8bc2c55 noted=ad02f8bc2c55 -->

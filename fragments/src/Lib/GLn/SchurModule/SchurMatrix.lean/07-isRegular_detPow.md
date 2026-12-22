@@ -42,8 +42,8 @@ content_hash: ecde3e40a2ae
 
 **Used by:**
 - [`exists_int_branching_of_weylKernel`](../../Branching/IntegralMap.lean/10-exists_int_branching_of_weylKernel.md#frag-0984c797) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`GL.vecMul_schur_eq_iff`](../WeylKernel.lean/26-GL.vecMul_schur_eq_iff.md#frag-3af93970) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 - [`GL.linearIndependent_nablaBasis_mul_detPow`](13-sum_coords_nablaBasis-and-1-more.md#frag-69bf2537)
+- [`GL.vecMul_schur_eq_iff`](../WeylKernel.lean/26-GL.vecMul_schur_eq_iff.md#frag-3af93970) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 <!-- /frag:links -->
 
 <a id="frag-86f0bc6b"></a>

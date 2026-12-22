@@ -40,38 +40,38 @@ content_hash: 0696851fe427
 - [`mem_intGL`](12-mem_intGL.md#frag-9cd510e4)
 
 **Used by:**
-- [`eventually_congruenceGL_subset`](../../../Adelic/Unitary/Defs.lean/09-eventually_congruenceGL_subset.md#frag-0c299e3a) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`trace_eq_card_of_mem_congruenceGL`](../../../Shimura/HeckeTower/HeckeData.lean/44-trace_eq_card_of_mem_congruenceGL.md#frag-225cd9ec) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf) · `src/Lib/Weil/Unramified/HeckeGL.lean`
-- [`eq_one_of_reduceAt_eq_one`](../../../Shimura/HeckeTower/HeckeData.lean/51-eq_one_of_reduceAt_eq_one.md#frag-2c6ac158) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`New.exists_congruenceGL_subset`](../../../Adelic/Unitary/CongruenceLevels.lean/02-New.exists_congruenceGL_subset.md#frag-3937cf8f) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
-- [`Variety.isOpen_congruenceGL_span`](../../../Adelic/Unitary/CongruenceLevels.lean/10-Variety.isOpen_congruenceGL_span.md#frag-460d895a) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
-- [`mem_levelX`](../../../../New/UpperBound/Size/ShortColumns.lean/20-mem_levelX.md#frag-4b404a99) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`Grading.inclXFin_mem_levelOf`](../../../../New/UpperBound/Seesaw/GluedLevel.lean/05-Grading.inclXFin_mem_levelOf.md#frag-4d773ac6) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
-- [`isOpen_congruenceGL`](../../../Adelic/Unitary/Defs.lean/08-GL_ext_evalAt-and-4-more.md#frag-4ef17312) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`levelGU`](../../../Shimura/HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`congruenceLevel`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/22-congruenceLevel.md#frag-5a0eadfe) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`levelX`](../../../../New/UpperBound/Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8) · `src/New/UpperBound/Objects/Columns.lean`
-- [`isIntMatrix_scaleAt_mul_sub_one_mul_scaleAt`](../../../../New/Spanning/Unfolding/Climbing.lean/23-isIntMatrix_scaleAt_mul_sub_one_mul_scaleAt.md#frag-67508add) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
-- [`exists_eq_trace_sub_one_mem_of_mem_congruenceGL`](../../../Shimura/HeckeTower/HeckeData.lean/41-exists_eq_trace_sub_one_mem_of_mem_congruenceGL.md#frag-920bbb1a) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`mem_congruenceGL_iff_isIntMatrix_scaleAt`](../../../../New/Spanning/Unfolding/Climbing.lean/25-mem_congruenceGL_iff_isIntMatrix_scaleAt.md#frag-9de3dd6d) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`inclHFin_mem_latticeStabilizer_iff`](../../../../New/Spanning/Unfolding/Climbing.lean/27-inclHFin_mem_latticeStabilizer_iff.md#frag-9e55ddf0) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`Grading.inclXFin_mem_stdLevel`](../../../../New/UpperBound/Seesaw/GluedLevel.lean/03-Grading.inclXFin_mem_stdLevel.md#frag-ac240efa) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
-- [`residuePreimage`](../../../LocalGL/Iwahori/ParahoricStructure.lean/07-residuePreimage.md#frag-af9025e6) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
-- [`exists_level_conj_mem`](../../../Shimura/HeckeTower/Model.lean/34-exists_level_conj_mem.md#frag-b671a555) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`Variety.isOpen_congruenceGL_span`](../../../Adelic/Unitary/CongruenceLevels.lean/10-Variety.isOpen_congruenceGL_span.md#frag-460d895a) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`isOpen_congruenceGL`](../../../Adelic/Unitary/Defs.lean/08-GL_ext_evalAt-and-4-more.md#frag-4ef17312) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`eventually_congruenceGL_subset`](../../../Adelic/Unitary/Defs.lean/09-eventually_congruenceGL_subset.md#frag-0c299e3a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`congruenceLevel`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/22-congruenceLevel.md#frag-5a0eadfe) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`exists_levelGU_invTransposeGL_le`](../../../GaloisRep/Main/CuspidalTypes.lean/06-exists_levelGU_invTransposeGL_le.md#frag-c827c2ba) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
+- [`unitaryLevel`](../../LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`residuePreimage`](../../../LocalGL/Iwahori/ParahoricStructure.lean/07-residuePreimage.md#frag-af9025e6) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`levelGU`](../../../Shimura/HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`exists_eq_trace_sub_one_mem_of_mem_congruenceGL`](../../../Shimura/HeckeTower/HeckeData.lean/41-exists_eq_trace_sub_one_mem_of_mem_congruenceGL.md#frag-920bbb1a) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`trace_eq_card_of_mem_congruenceGL`](../../../Shimura/HeckeTower/HeckeData.lean/44-trace_eq_card_of_mem_congruenceGL.md#frag-225cd9ec) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`IsSignedFrameFor.eq_one_of_congr_large_norm`](../../../Shimura/HeckeTower/HeckeData.lean/46-IsSignedFrameFor.eq_one_of_congr_large_norm.md#frag-dfe95d6e) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`eventually_isNeat`](../../../Shimura/HeckeTower/HeckeData.lean/50-eventually_isNeat.md#frag-eb07c2c9) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`unitaryLevel`](../../LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`eq_one_of_reduceAt_eq_one`](../../../Shimura/HeckeTower/HeckeData.lean/51-eq_one_of_reduceAt_eq_one.md#frag-2c6ac158) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`exists_level_conj_mem`](../../../Shimura/HeckeTower/Model.lean/34-exists_level_conj_mem.md#frag-b671a555) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`isIntMatrix_scaleAt_mul_sub_one_mul_scaleAt`](../../../../New/Spanning/Unfolding/Climbing.lean/23-isIntMatrix_scaleAt_mul_sub_one_mul_scaleAt.md#frag-67508add) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`mem_congruenceGL_iff_isIntMatrix_scaleAt`](../../../../New/Spanning/Unfolding/Climbing.lean/25-mem_congruenceGL_iff_isIntMatrix_scaleAt.md#frag-9de3dd6d) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`inclHFin_mem_latticeStabilizer_iff`](../../../../New/Spanning/Unfolding/Climbing.lean/27-inclHFin_mem_latticeStabilizer_iff.md#frag-9e55ddf0) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`inclXFin_zero_mem_stdLevel_iff`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/03-inclXFin_zero_mem_stdLevel_iff-and-1-more.md#frag-feeaf298) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`levelX`](../../../../New/UpperBound/Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8) · `src/New/UpperBound/Objects/Columns.lean`
+- [`Grading.inclXFin_mem_stdLevel`](../../../../New/UpperBound/Seesaw/GluedLevel.lean/03-Grading.inclXFin_mem_stdLevel.md#frag-ac240efa) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
+- [`Grading.inclXFin_mem_levelOf`](../../../../New/UpperBound/Seesaw/GluedLevel.lean/05-Grading.inclXFin_mem_levelOf.md#frag-4d773ac6) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
+- [`mem_levelX`](../../../../New/UpperBound/Size/ShortColumns.lean/20-mem_levelX.md#frag-4b404a99) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-b2f99b50"></a>
 ## 1 · `congruenceGL` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bb9aae4f9b83 noted=bb9aae4f9b83 -->

@@ -43,15 +43,15 @@ content_hash: eb7416d28a2b
 
 **Used by:**
 - [`radicalPoint_hermitianPart`](12-radicalPoint_hermitianPart.md#frag-21d2103b)
-- [`radicalPoint_mul`](14-radicalPoint_mul.md#frag-d6d98d67)
 - [`isClosedEmbedding_radicalPoint`](13-isClosedEmbedding_radicalPoint.md#frag-f9c07629)
+- [`radicalPoint_mul`](14-radicalPoint_mul.md#frag-d6d98d67)
 <!-- /frag:links -->
 
 <a id="frag-2ef7f1b5"></a>
 ## 1 · `coe_hermitianPart` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f23478a2040e noted=f23478a2040e -->

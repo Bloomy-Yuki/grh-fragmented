@@ -37,7 +37,7 @@
 | 25 | [`exists_theta_negSource`](25-exists_theta_negSource.md) | lemma | 514–532 | — | — | ⬜ | *not described yet* |
 | 26 | [`Space.pairTheta_move`](26-Space.pairTheta_move.md) | lemma | 535–570 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CanonicalTheta.lean](../../Construction/CanonicalTheta.lean/README.md) · [WeilAction.lean](../WeilAction.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Construction/CanonicalTheta.lean`](../../Construction/CanonicalTheta.lean/README.md) · [`src/Lib/Weil/DualPair/WeilAction.lean`](../WeilAction.lean/README.md)
 
-**Used by files:** [AttachedRepresentations.lean](../../../GaloisRep/Main/AttachedRepresentations.lean/README.md) · [GaloisLaw.lean](../GaloisLaw.lean/README.md) · [KernelLaws.lean](../KernelLaws.lean/README.md) · [ThetaIntegrals.lean](../ThetaIntegrals.lean/README.md) · [HeckeTransfer.lean](../../Unramified/HeckeTransfer.lean/README.md) · [Sandwich.lean](../../../../New/UpperBound/Seesaw/Sandwich.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Main/AttachedRepresentations.lean`](../../../GaloisRep/Main/AttachedRepresentations.lean/README.md) · [`src/Lib/Weil/DualPair/GaloisLaw.lean`](../GaloisLaw.lean/README.md) · [`src/Lib/Weil/DualPair/KernelLaws.lean`](../KernelLaws.lean/README.md) · [`src/Lib/Weil/DualPair/ThetaIntegrals.lean`](../ThetaIntegrals.lean/README.md) · [`src/Lib/Weil/Unramified/HeckeTransfer.lean`](../../Unramified/HeckeTransfer.lean/README.md) · [`src/New/UpperBound/Seesaw/Sandwich.lean`](../../../../New/UpperBound/Seesaw/Sandwich.lean/README.md)
 <!-- /frag:index -->

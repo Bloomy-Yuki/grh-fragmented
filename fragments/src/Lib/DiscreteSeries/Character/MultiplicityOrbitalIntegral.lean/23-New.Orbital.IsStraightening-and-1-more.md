@@ -43,13 +43,13 @@ content_hash: 64b8476be096
 - [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`apply_add_lowerCount`, `exists_isWeylFamily`, `coeff_alternant`](24-coeff_alternant-and-2-more.md#frag-233474de)
 - [`integrable_dsCoeff_conj`](../FormalDegree.lean/23-integrable_dsCoeff_conj.md#frag-38b968e3) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`coeff_alternant`, `apply_add_lowerCount`, `exists_isWeylFamily`](24-coeff_alternant-and-2-more.md#frag-61090293)
+- [`inner_virtualChar`](25-inner_virtualChar.md#frag-f21edad4)
 - [`orthonormal_virtualChar`](26-orthonormal_virtualChar.md#frag-417da2d2)
+- [`virtualChar_mem_span`](27-virtualChar_mem_span.md#frag-e9c88141)
 - [`New.Orbital.exists_classFun_orbital_integral`](32-New.Orbital.exists_classFun_orbital_integral.md#frag-8d8645e6)
 - [`New.Orbital.exists_laurent_orbital_integral`](33-New.Orbital.exists_laurent_orbital_integral.md#frag-8f66faf5)
-- [`virtualChar_mem_span`](27-virtualChar_mem_span.md#frag-e9c88141)
-- [`inner_virtualChar`](25-inner_virtualChar.md#frag-f21edad4)
 - [`New.Orbital.inner_virtualChar_formalDegree_smul_integral`](29-New.Orbital.inner_virtualChar_formalDegree_smul_integral.md#frag-861e103e)
 <!-- /frag:links -->
 

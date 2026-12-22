@@ -44,12 +44,12 @@ content_hash: 53b5fdf69611
 
 **Used by:**
 - [`lineTermReal_tateVector`](../../../SiegelWeil/Tower/TestVector.lean/20-lineTermReal_tateVector.md#frag-8941b05d) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
-- [`theta_integrated_polyVector_eq_integral_entireTheta`](../../MixedModel/RealTheta.lean/09-theta_integrated_polyVector_eq_integral_entireTheta.md#frag-8979fbed) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`Fock.realWeil_polyVector_of_mem_blockDiagAlg`](../../DualPair/WeilAction.lean/27-Fock.realWeil_polyVector_of_mem_blockDiagAlg.md#frag-c615c253) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`theta_integrated_polyVector_eq_integral_entireTheta`](../../MixedModel/RealTheta.lean/09-theta_integrated_polyVector_eq_integral_entireTheta.md#frag-8979fbed) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`Parameters.map_jet_eq_integral`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/22-Parameters.map_jet_eq_integral.md#frag-d0c55b1f) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`fockInner_polyVector`](../PolynomialVectors.lean/10-fockInner_polyVector.md#frag-67545171) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
-- [`realPairWeil_vacVector`](../../DualPair/WeilAction.lean/30-realPairWeil_vacVector.md#frag-97ed9772) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`slice_polyVector_apply`](../../../SiegelWeil/Tower/TestVector.lean/15-slice_polyVector_apply.md#frag-b77cfe1f) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`realPairWeil_vacVector`](../../DualPair/WeilAction.lean/30-realPairWeil_vacVector.md#frag-97ed9772) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`fockInner_polyVector`](../PolynomialVectors.lean/10-fockInner_polyVector.md#frag-67545171) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 - [`isSchwartzVector_vacVector`](../WeightedNorms.lean/08-isSchwartzVector_vacVector.md#frag-ebba93ca) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`fockMatrixCoeff_heisenbergDeriv_single`](../PolynomialVectors.lean/05-fockMatrixCoeff_heisenbergDeriv_single.md#frag-332afe6b) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 - [`New.Fock.hasDerivAt_realHeisenbergOp_realHeisenbergOp`](../WeightedNorms.lean/21-New.Fock.hasDerivAt_realHeisenbergOp_realHeisenbergOp.md#frag-e216552c) · `src/Lib/Weil/Fock/WeightedNorms.lean`

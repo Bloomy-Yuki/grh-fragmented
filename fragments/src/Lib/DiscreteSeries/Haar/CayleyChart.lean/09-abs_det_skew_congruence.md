@@ -43,9 +43,9 @@ content_hash: 81107f597f88
 - [`det_mulLeft_mulRight_real`](02-det_mulLeft_mulRight_real.md#frag-7aa27ba5)
 
 **Used by:**
-- [`abs_det_skewAddHerm_symm_comp`](../GramPolar.lean/10-abs_det_skewAddHerm_symm_comp.md#frag-07fabbdb) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`lintegral_eq_det_mul_comp_congruence`](../GramCoordinates.lean/18-lintegral_eq_det_mul_comp_congruence.md#frag-6cccb028) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
 - [`cayleyChart_jacobian`](26-cayleyChart_jacobian.md#frag-8ba968df)
+- [`lintegral_eq_det_mul_comp_congruence`](../GramCoordinates.lean/18-lintegral_eq_det_mul_comp_congruence.md#frag-6cccb028) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
+- [`abs_det_skewAddHerm_symm_comp`](../GramPolar.lean/10-abs_det_skewAddHerm_symm_comp.md#frag-07fabbdb) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 <!-- /frag:links -->
 
 <a id="frag-5b819e02"></a>

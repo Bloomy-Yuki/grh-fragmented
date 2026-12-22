@@ -44,10 +44,10 @@ content_hash: a22b7183f2c8
 - [`measurePreserving_inclMatrix`](27-measurePreserving_inclMatrix.md#frag-59752bc4)
 
 **Used by:**
-- [`floorQuadricMeasure_castSucc_eq_map`](../../../../New/Spanning/Frames/Levels.lean/11-floorQuadricMeasure_castSucc_eq_map.md#frag-47cf99fe) · `src/New/Spanning/Frames/Levels.lean`
 - [`map_inclMatrix_middle_eq_floorVolume`](30-map_inclMatrix_middle_eq_floorVolume.md#frag-8d82985a)
-- [`HyperbolicBasis.measurePreserving_inclMatrix_flatChart`](../../../../New/Spanning/Frames/FiberMeasures.lean/16-HyperbolicBasis.measurePreserving_inclMatrix_flatChart.md#frag-91ec804a) · `src/New/Spanning/Frames/FiberMeasures.lean`
 - [`HyperbolicBasis.map_floorBasis_volume`](36-HyperbolicBasis.map_floorBasis_volume.md#frag-dccac244)
+- [`HyperbolicBasis.measurePreserving_inclMatrix_flatChart`](../../../../New/Spanning/Frames/FiberMeasures.lean/16-HyperbolicBasis.measurePreserving_inclMatrix_flatChart.md#frag-91ec804a) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`floorQuadricMeasure_castSucc_eq_map`](../../../../New/Spanning/Frames/Levels.lean/11-floorQuadricMeasure_castSucc_eq_map.md#frag-47cf99fe) · `src/New/Spanning/Frames/Levels.lean`
 <!-- /frag:links -->
 
 <a id="frag-050a3cd3"></a>

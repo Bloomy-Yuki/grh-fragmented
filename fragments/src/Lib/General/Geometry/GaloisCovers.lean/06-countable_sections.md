@@ -38,8 +38,8 @@ content_hash: a33748992b24
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_mem_eventually_specializes`](09-exists_mem_eventually_specializes.md#frag-b644b0a8)
 - [`exists_countable_residue_point`](07-exists_countable_residue_point.md#frag-cbb6e315)
+- [`exists_mem_eventually_specializes`](09-exists_mem_eventually_specializes.md#frag-b644b0a8)
 <!-- /frag:links -->
 
 <a id="frag-4847741a"></a>

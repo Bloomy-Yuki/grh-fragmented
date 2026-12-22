@@ -42,34 +42,34 @@ content_hash: d6a56b435b7c
 - [`IsHermitianInvolution.det_ne_zero`](15-IsHermitianInvolution.det_ne_zero.md#frag-420a7f85)
 
 **Used by:**
-- [`exists_eq_mul_gramSection_mul`](../../../../New/Spanning/Bessel/GramSection.lean/31-exists_eq_mul_gramSection_mul.md#frag-0da5675f) · `src/New/Spanning/Bessel/GramSection.lean`
-- [`New.DiscreteSeries.exists_conj_mem_dilationGroup`](../../../DiscreteSeries/CuspKernel.lean/14-New.DiscreteSeries.exists_conj_mem_dilationGroup.md#frag-1261f278) · `src/Lib/DiscreteSeries/CuspKernel.lean`
-- [`circleScalar`](../../../DiscreteSeries/Haar/CayleyChart.lean/11-instance-volume-and-2-more.md#frag-2a163b3b) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
-- [`IsSteep.exists_volume_le_mul_norm_integral_dsCoeff`](../../../../New/Appendix/DiscreteSeries/PositionGroup.lean/29-IsSteep.exists_volume_le_mul_norm_integral_dsCoeff.md#frag-402e2b59) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`blockU`](../../../Weil/Fock/Basic.lean/37-blockU.md#frag-4e7042e6) · `src/Lib/Weil/Fock/Basic.lean`
-- [`exists_mul_eq`](../../../DiscreteSeries/Haar/GramPolar.lean/12-exists_mul_eq.md#frag-5fb99dc6) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`cayleyChart`](../../../DiscreteSeries/Haar/CayleyChart.lean/17-cayleyChart.md#frag-63dd9147) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
-- [`signBlocksHom`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/31-signBlocksHom.md#frag-72b05e5d) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`IsPosition.exists_mul_eq_frameCols_and_besselLength_le`](../../../../New/Spanning/Bessel/LargeFunction.lean/11-IsPosition.exists_mul_eq_frameCols_and_besselLength_le.md#frag-7de835bc) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`exists_U_coe_eq`, `isClosedEmbedding_U`](../../../DiscreteSeries/Haar/CayleyChart.lean/03-exists_U_coe_eq-and-2-more.md#frag-7ef91392) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
-- [`exists_inducedHom_eq`](../../../../New/Appendix/DiscreteSeries/PositionGroup.lean/15-exists_inducedHom_eq.md#frag-818fc2b8) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`norm_dsCoeff_sub_le`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/39-norm_dsCoeff_sub_le.md#frag-90f79e7e) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`gramSection`](../../../../New/Spanning/Bessel/GramSection.lean/27-gramSection.md#frag-9584201d) · `src/New/Spanning/Bessel/GramSection.lean`
-- [`exists_maxCompactU_of_blocks`](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/29-exists_maxCompactU_of_blocks.md#frag-970eec1f) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`instance : Floors.IsHermitianUnit 𝔰.J₁`](../../../DiscreteSeries/Bessel/Basic.lean/15-instance-Floors.IsHermitianUnit-s.J1.md#frag-9c37f6b3) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
-- [`exists_unitary_sub_one_eq_inclMatrix`](../../../../New/Appendix/DiscreteSeries/Localization.lean/13-exists_unitary_sub_one_eq_inclMatrix.md#frag-a7ffb02b) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`exists_sum_one_eq_mul_mul_sum`](../../../../New/Determinant/Exchange/RealVectors.lean/11-exists_sum_one_eq_mul_mul_sum.md#frag-b079035c) · `src/New/Determinant/Exchange/RealVectors.lean`
-- [`inducedHom`](../../../../New/Appendix/DiscreteSeries/PositionGroup.lean/11-inducedHom.md#frag-b5684ee1) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`New.exists_polar`](../PolarDecomposition.lean/05-New.exists_polar.md#frag-b6626102) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 - [`exists_unitary_mul_eq_of_isotropic`](../../../Adelic/Witt/IwasawaDecomposition.lean/20-exists_unitary_mul_eq_of_isotropic.md#frag-bc7000a6) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`exists_contDiff_eventually_mulVec_eq`](../../../Adelic/Witt/SmoothWitt.lean/04-exists_contDiff_eventually_mulVec_eq.md#frag-c1cd3175) · `src/Lib/Adelic/Witt/SmoothWitt.lean`
-- [`New.Rows.exists_unitary_mul_triangular_of_pos`](../../../DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/05-New.Rows.exists_unitary_mul_triangular_of_pos.md#frag-d69e0831) · `src/Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean`
+- [`instance : Floors.IsHermitianUnit 𝔰.J₁`](../../../DiscreteSeries/Bessel/Basic.lean/15-instance-Floors.IsHermitianUnit-s.J1.md#frag-9c37f6b3) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`exists_maxCompactU_of_blocks`](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/29-exists_maxCompactU_of_blocks.md#frag-970eec1f) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`New.DiscreteSeries.exists_conj_mem_dilationGroup`](../../../DiscreteSeries/CuspKernel.lean/14-New.DiscreteSeries.exists_conj_mem_dilationGroup.md#frag-1261f278) · `src/Lib/DiscreteSeries/CuspKernel.lean`
+- [`signBlocksHom`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/31-signBlocksHom.md#frag-72b05e5d) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
 - [`signBlocksHom_surjective`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/33-signBlocksHom_surjective.md#frag-ee334cc9) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`norm_dsCoeff_sub_le`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/39-norm_dsCoeff_sub_le.md#frag-90f79e7e) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`exists_U_coe_eq`, `isClosedEmbedding_U`](../../../DiscreteSeries/Haar/CayleyChart.lean/03-exists_U_coe_eq-and-2-more.md#frag-7ef91392) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
+- [`circleScalar`](../../../DiscreteSeries/Haar/CayleyChart.lean/11-instance-volume-and-2-more.md#frag-2a163b3b) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
+- [`cayleyChart`](../../../DiscreteSeries/Haar/CayleyChart.lean/17-cayleyChart.md#frag-63dd9147) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
+- [`exists_mul_eq`](../../../DiscreteSeries/Haar/GramPolar.lean/12-exists_mul_eq.md#frag-5fb99dc6) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`New.Rows.exists_unitary_mul_triangular_of_pos`](../../../DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/05-New.Rows.exists_unitary_mul_triangular_of_pos.md#frag-d69e0831) · `src/Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean`
+- [`New.exists_polar`](../PolarDecomposition.lean/05-New.exists_polar.md#frag-b6626102) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
+- [`blockU`](../../../Weil/Fock/Basic.lean/37-blockU.md#frag-4e7042e6) · `src/Lib/Weil/Fock/Basic.lean`
+- [`exists_unitary_sub_one_eq_inclMatrix`](../../../../New/Appendix/DiscreteSeries/Localization.lean/13-exists_unitary_sub_one_eq_inclMatrix.md#frag-a7ffb02b) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`inducedHom`](../../../../New/Appendix/DiscreteSeries/PositionGroup.lean/11-inducedHom.md#frag-b5684ee1) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`exists_inducedHom_eq`](../../../../New/Appendix/DiscreteSeries/PositionGroup.lean/15-exists_inducedHom_eq.md#frag-818fc2b8) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`IsSteep.exists_volume_le_mul_norm_integral_dsCoeff`](../../../../New/Appendix/DiscreteSeries/PositionGroup.lean/29-IsSteep.exists_volume_le_mul_norm_integral_dsCoeff.md#frag-402e2b59) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 - [`New.Exchange.exists_unitary_mulVec_eq_single`](../../../../New/Determinant/Exchange/NegativeIndices.lean/02-New.Exchange.exists_unitary_mulVec_eq_single.md#frag-f9265f31) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 - [`New.Exchange.exists_mem_maxCompactU_eq_rotation`](../../../../New/Determinant/Exchange/NegativeIndices.lean/04-New.Exchange.exists_mem_maxCompactU_eq_rotation.md#frag-faaf5f42) · `src/New/Determinant/Exchange/NegativeIndices.lean`
-- [`RealPlaceSizes.gauge`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/44-RealPlaceSizes.gauge.md#frag-05586070) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`norm_J₁`](../../../../New/Spanning/Bessel/Basic.lean/15-norm_J1-and-1-more.md#frag-0e6b1a6a) · `src/New/Spanning/Bessel/Basic.lean`
+- [`exists_sum_one_eq_mul_mul_sum`](../../../../New/Determinant/Exchange/RealVectors.lean/11-exists_sum_one_eq_mul_mul_sum.md#frag-b079035c) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`gramSection`](../../../../New/Spanning/Bessel/GramSection.lean/27-gramSection.md#frag-9584201d) · `src/New/Spanning/Bessel/GramSection.lean`
+- [`exists_eq_mul_gramSection_mul`](../../../../New/Spanning/Bessel/GramSection.lean/31-exists_eq_mul_gramSection_mul.md#frag-0da5675f) · `src/New/Spanning/Bessel/GramSection.lean`
+- [`IsPosition.exists_mul_eq_frameCols_and_besselLength_le`](../../../../New/Spanning/Bessel/LargeFunction.lean/11-IsPosition.exists_mul_eq_frameCols_and_besselLength_le.md#frag-7de835bc) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`U.norm_inv`](19-U.norm_inv.md#frag-1373418a)
+- [`norm_J₁`](../../../../New/Spanning/Bessel/Basic.lean/15-norm_J1-and-1-more.md#frag-0e6b1a6a) · `src/New/Spanning/Bessel/Basic.lean`
+- [`RealPlaceSizes.gauge`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/44-RealPlaceSizes.gauge.md#frag-05586070) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`det_fromBlocks_mul_fromBlocks_eq_realMultiplier_mul`](../../../Weil/Fock/Basic.lean/19-det_fromBlocks_mul_fromBlocks_eq_realMultiplier_mul.md#frag-5c128f0c) · `src/Lib/Weil/Fock/Basic.lean`
 - [`norm_weightMinors_sq_le_exp`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/09-norm_weightMinors_sq_le_exp.md#frag-a561f7f2) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
 <!-- /frag:links -->

@@ -47,7 +47,7 @@ content_hash: 4461063265c8
 ## 1 · `weylRep_mul_weylRep_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a67bc4671c05 noted=a67bc4671c05 -->

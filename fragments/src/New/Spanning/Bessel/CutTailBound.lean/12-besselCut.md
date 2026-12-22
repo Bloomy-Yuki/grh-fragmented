@@ -42,10 +42,10 @@ content_hash: daaa03b60a7f
 - [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
-- [`exists_isCutPair_besselAverage`](17-exists_isCutPair_besselAverage.md#frag-2296eaa4)
+- [`besselCut_apply`, `enorm_besselCut_le`, `enorm_besselCut_sub_le`, `inCut_of_besselCut_ne_zero`, `lt_besselLength_of_besselCut_ne` …](13-besselCut_apply-and-5-more.md#frag-4fe5fb17)
 - [`IsDecayMajorant.lintegral_sq_besselCut_sub_le`](14-IsDecayMajorant.lintegral_sq_besselCut_sub_le.md#frag-489f5b92)
-- [`besselCut_apply`, `lt_besselLength_of_besselCut_ne`, `enorm_besselCut_sub_le`, `inCut_of_besselCut_ne_zero`, `enorm_besselCut_le` …](13-besselCut_apply-and-5-more.md#frag-4fe5fb17)
 - [`exists_isDecayMajorant_besselAverage`](16-exists_isDecayMajorant_besselAverage.md#frag-55d7f309)
+- [`exists_isCutPair_besselAverage`](17-exists_isCutPair_besselAverage.md#frag-a2e4cd00)
 - [`exists_besselSystem`](../FillingData.lean/14-exists_besselSystem.md#frag-c65938ee) · `src/New/Spanning/Bessel/FillingData.lean`
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: daaa03b60a7f
 ## 1 · `besselCut` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=406f679ce050 noted=406f679ce050 -->

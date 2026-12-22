@@ -50,7 +50,7 @@ content_hash: e8eb56ad8650
 ## 1 · `eq_of_mul_kAdelic_of_mul_iAdelic_of_mul_lAdelic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7dc5087544ee noted=7dc5087544ee -->

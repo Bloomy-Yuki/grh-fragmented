@@ -45,9 +45,9 @@ content_hash: 8842559bb802
 - [`besselFrame_injective`](../../../../Lib/Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-af1a4b55) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`RealPlace.eq_mul_of_J₁_mul_eq_neg`](17-RealPlace.eq_mul_of_J1_mul_eq_neg.md#frag-0d172df3)
 - [`volumeRatio_pos`](08-volumeRatio_pos-and-3-more.md#frag-d4d852a8)
 - [`RealPlace.frameLeftInverse_mul_frameCols`](12-RealPlace.frameLeftInverse_mul_frameCols-and-3-more.md#frag-f3aa2002)
+- [`RealPlace.eq_mul_of_J₁_mul_eq_neg`](17-RealPlace.eq_mul_of_J1_mul_eq_neg.md#frag-0d172df3)
 <!-- /frag:links -->
 
 <a id="frag-fb40649b"></a>

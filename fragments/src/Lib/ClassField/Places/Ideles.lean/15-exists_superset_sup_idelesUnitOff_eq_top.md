@@ -42,17 +42,17 @@ content_hash: 67c0939a8ae6
 - [`exists_sup_idelesUnitOff_eq_top`](14-exists_sup_idelesUnitOff_eq_top.md#frag-015d7466)
 
 **Used by:**
-- [`QZChar.apply_eq_zero_of_artinMap_eq_one`](../../Global/ExistenceTheorem.lean/27-QZChar.apply_eq_zero_of_artinMap_eq_one.md#frag-1db86d3d) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`grunwald`](../../Grunwald.lean/05-grunwald.md#frag-6589ee0b) · `src/Lib/ClassField/Grunwald.lean`
-- [`finite_cocycles_unramified_outside`](../../GreenbergWiles/SelmerLevels.lean/08-finite_cocycles_unramified_outside.md#frag-cc5cbe23) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`exists_map_norm_eq_of_abelianLift_artinAt_eq_one`](../../Global/AlbertBrauerHasseNoether.lean/28-exists_map_norm_eq_of_abelianLift_artinAt_eq_one.md#frag-ec95b5f5) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`QZChar.apply_eq_zero_of_artinMap_eq_one`](../../Global/ExistenceTheorem.lean/27-QZChar.apply_eq_zero_of_artinMap_eq_one.md#frag-1db86d3d) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`finite_cocycles_unramified_outside`](../../GreenbergWiles/SelmerLevels.lean/08-finite_cocycles_unramified_outside.md#frag-cc5cbe23) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`grunwald`](../../Grunwald.lean/05-grunwald.md#frag-6589ee0b) · `src/Lib/ClassField/Grunwald.lean`
 <!-- /frag:links -->
 
 <a id="frag-ba1a6ca5"></a>
 ## 1 · `exists_superset_sup_idelesUnitOff_eq_top` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c2eff18761d6 noted=c2eff18761d6 -->

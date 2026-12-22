@@ -24,7 +24,7 @@
 | 12 | [`fderiv_mul_exp_div_apply`](12-fderiv_mul_exp_div_apply.md) | lemma | 287–296 | — | — | ⬜ | *not described yet* |
 | 13 | [`New.exists_pow_mul_norm_fourier_le`](13-New.exists_pow_mul_norm_fourier_le.md) | lemma | 299–370 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../../../Adelic/QuotientMeasure/Basic.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/QuotientMeasure/Basic.lean`](../../../Adelic/QuotientMeasure/Basic.lean/README.md)
 
-**Used by files:** [StrongApproximation.lean](../../../Adelic/Adeles/StrongApproximation.lean/README.md) · [AppellHumbertData.lean](../../../Shimura/ComplexTheta/AppellHumbertData.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Adeles/StrongApproximation.lean`](../../../Adelic/Adeles/StrongApproximation.lean/README.md) · [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/README.md)
 <!-- /frag:index -->

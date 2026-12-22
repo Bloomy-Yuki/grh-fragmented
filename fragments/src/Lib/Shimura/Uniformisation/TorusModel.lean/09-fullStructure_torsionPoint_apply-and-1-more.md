@@ -48,8 +48,8 @@ content_hash: f2cff0049e53
 - [`frameTorsionClass_ratLift`](../../ThetaModuli/PELThetaTori.lean/20-frameTorsionClass_ratLift.md#frag-1c20fd81) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
 **Used by:**
-- [`torsionPoint_comp`](14-torsionPoint_comp.md#frag-82e3692b)
 - [`exists_isTranslationLift_of_mem_dualLattice`](11-exists_isTranslationLift_of_mem_dualLattice.md#frag-a778574b)
+- [`torsionPoint_comp`](14-torsionPoint_comp.md#frag-82e3692b)
 - [`exists_matrix_of_hom`](15-exists_matrix_of_hom.md#frag-d5c0d4d5)
 <!-- /frag:links -->
 

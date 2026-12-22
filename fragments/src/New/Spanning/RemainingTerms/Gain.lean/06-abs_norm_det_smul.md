@@ -48,7 +48,7 @@ content_hash: 9d37923c7594
 ## 1 · `abs_norm_det_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a3ce537e0c17 noted=a3ce537e0c17 -->

@@ -45,7 +45,7 @@ content_hash: 1ed9440616e9
 ## 1 · `_root_.Subring.isUnit_of_inv_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=21d366cda470 noted=21d366cda470 -->

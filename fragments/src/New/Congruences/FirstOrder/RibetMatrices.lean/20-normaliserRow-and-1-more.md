@@ -39,18 +39,18 @@ content_hash: 87a383cd8175
 - [`coordRows`](07-coordRows-and-1-more.md#frag-87f4cabc)
 
 **Used by:**
-- [`sub_one_smul_normaliserRow_mem_tiedRows`](31-sub_one_smul_normaliserRow_mem_tiedRows.md#frag-1dc8623e)
 - [`polyAction_rowValue_normaliserRow`](30-polyAction_rowValue_normaliserRow.md#frag-76cf4f3f)
+- [`sub_one_smul_normaliserRow_mem_tiedRows`](31-sub_one_smul_normaliserRow_mem_tiedRows.md#frag-b88ea30b)
 - [`exists_mem_tiedRows_polyActionAtZero_eq`](36-exists_mem_tiedRows_polyActionAtZero_eq.md#frag-87bb767a)
 - [`isCharacterCocycle_of_tiedRows`](39-isCharacterCocycle_of_tiedRows.md#frag-c9971387)
-- [`exists_unit_rows_mem_tiedRows`](45-exists_unit_rows_mem_tiedRows.md#frag-112a39c7)
-- [`exists_mem_fittingIdeal_character`](42-exists_mem_fittingIdeal_character.md#frag-314c96c9)
-- [`exists_tiedRows_addVal_det_le`](38-exists_tiedRows_addVal_det_le.md#frag-63caea2b)
-- [`nonempty_characterRows`](47-nonempty_characterRows.md#frag-6b1ae2aa)
-- [`exists_traceIdeal_multiplier_eq_sum_det`](../RibetLemma.lean/09-exists_traceIdeal_multiplier_eq_sum_det.md#frag-7947bde0) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`CharacterRows`](44-CharacterRows.md#frag-913687e8)
-- [`tie_mem_map_tiedRows`](41-tie_mem_map_tiedRows.md#frag-a50d6c08)
+- [`exists_traceIdeal_multiplier_eq_sum_det`](../RibetLemma.lean/09-exists_traceIdeal_multiplier_eq_sum_det.md#frag-993bdbf1) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
 - [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-a9a0e690) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`exists_tiedRows_addVal_det_le`](38-exists_tiedRows_addVal_det_le.md#frag-63caea2b)
+- [`tie_mem_map_tiedRows`](41-tie_mem_map_tiedRows.md#frag-a50d6c08)
+- [`exists_mem_fittingIdeal_character`](42-exists_mem_fittingIdeal_character.md#frag-b2194a0c)
+- [`CharacterRows`](44-CharacterRows.md#frag-913687e8)
+- [`exists_unit_rows_mem_tiedRows`](45-exists_unit_rows_mem_tiedRows.md#frag-49b1e084)
+- [`nonempty_characterRows`](47-nonempty_characterRows.md#frag-6b1ae2aa)
 <!-- /frag:links -->
 
 <a id="frag-a496a98e"></a>

@@ -18,7 +18,7 @@
 | 6 | [`exists_isHCParam_of_le`](06-exists_isHCParam_of_le.md) | lemma | 129–160 | — | — | ⬜ | *not described yet* |
 | 7 | [`exists_isHCParam_of_hasGap`](07-exists_isHCParam_of_hasGap.md) | lemma | 163–178 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [JetConjugatesAndBounds.lean](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/README.md)
+**Uses files:** [`src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/README.md)
 
-**Used by files:** [LastPath.lean](../LastPath.lean/README.md) · [SpanningTheorem.lean](../../../Spanning/SecondMoment/SpanningTheorem.lean/README.md)
+**Used by files:** [`src/New/Determinant/AuxiliaryForms/LastPath.lean`](../LastPath.lean/README.md) · [`src/New/Spanning/SecondMoment/SpanningTheorem.lean`](../../../Spanning/SecondMoment/SpanningTheorem.lean/README.md)
 <!-- /frag:index -->

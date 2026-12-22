@@ -41,8 +41,8 @@ content_hash: 0b233c3c1e7c
 - [`fontaine_regularity`](08-fontaine_regularity.md#frag-f594cbea)
 
 **Used by:**
-- [`linearIndependent_of_mem_fixedPeriods`](../../Limit/CrystallineLimit.lean/11-linearIndependent_of_mem_fixedPeriods.md#frag-3af8f722) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`IsAdmissible.of_retraction`](11-IsAdmissible.of_retraction.md#frag-c18e68da)
+- [`linearIndependent_of_mem_fixedPeriods`](../../Limit/CrystallineLimit.lean/11-linearIndependent_of_mem_fixedPeriods.md#frag-3af8f722) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-0297f288"></a>

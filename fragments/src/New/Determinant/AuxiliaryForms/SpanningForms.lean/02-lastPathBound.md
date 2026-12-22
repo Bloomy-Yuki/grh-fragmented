@@ -49,7 +49,7 @@ content_hash: b6817e70234b
 ## 1 · `lastPathBound` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d7b99e22d666 noted=d7b99e22d666 -->

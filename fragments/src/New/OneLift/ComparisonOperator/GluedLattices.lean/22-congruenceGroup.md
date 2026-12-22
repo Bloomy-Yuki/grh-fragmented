@@ -41,24 +41,24 @@ content_hash: 88fe306a3495
 - [`genResidue`](12-genResidue.md#frag-e006f3f8)
 
 **Used by:**
-- [`IsGlued`](26-IsGlued.md#frag-0919a024)
-- [`reduceAt_liftMod_congruenceGroup`](24-reduceAt_liftMod_congruenceGroup.md#frag-126593f7)
+- [`prod_twist_det_eq_inv_mul_charOfTamePart`](../GluedForms.lean/08-prod_twist_det_eq_inv_mul_charOfTamePart.md#frag-c4d55940) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`normalizedDescent_productForm`](../GluedForms.lean/09-normalizedDescent_productForm.md#frag-2bf6a369) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`normalizedDescent_stdClassSum_productForm`](../GluedForms.lean/10-normalizedDescent_stdClassSum_productForm.md#frag-40cc59b1) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`isBlockNormalised_mul_iff`](34-isBlockNormalised_mul_iff.md#frag-49658c63)
 - [`mem_congruenceGroup_iff`](23-mem_congruenceGroup_iff.md#frag-57ae4f80)
-- [`exists_isGlued`](38-exists_isGlued.md#frag-864c45e4)
+- [`reduceAt_liftMod_congruenceGroup`](24-reduceAt_liftMod_congruenceGroup.md#frag-126593f7)
+- [`IsGlued`](26-IsGlued.md#frag-0919a024)
 - [`IsGlued.indicator_eq_sum`](27-IsGlued.indicator_eq_sum.md#frag-9cd11dab)
-- [`mul_congruenceGroup_eq_smul_iff`](33-mul_congruenceGroup_eq_smul_iff.md#frag-c1fd432e)
-- [`prod_twist_det_eq_inv_mul_charOfTamePart`](../GluedForms.lean/08-prod_twist_det_eq_inv_mul_charOfTamePart.md#frag-c4d55940) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`exists_congruenceGroup_inv_eq_one_sub`](29-exists_congruenceGroup_inv_eq_one_sub.md#frag-ea44e615)
+- [`mul_congruenceGroup_eq_smul_iff`](33-mul_congruenceGroup_eq_smul_iff.md#frag-c1fd432e)
+- [`isBlockNormalised_mul_iff`](34-isBlockNormalised_mul_iff.md#frag-49658c63)
+- [`exists_isGlued`](38-exists_isGlued.md#frag-864c45e4)
 <!-- /frag:links -->
 
 <a id="frag-a74a697f"></a>
 ## 1 · `congruenceGroup` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0d8c0861dc18 noted=0d8c0861dc18 -->

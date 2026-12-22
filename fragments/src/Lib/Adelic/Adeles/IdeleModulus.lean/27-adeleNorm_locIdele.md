@@ -48,16 +48,16 @@ content_hash: 9371f94f8e96
 - [`adeleNorm_finAdeleIncl`](24-adeleNorm_finAdeleIncl-and-1-more.md#frag-4de57aa7)
 
 **Used by:**
+- [`norm_localNorm`](30-norm_localNorm.md#frag-a68f5a2b)
+- [`New.GaloisRep.avatar_baseChange`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/02-New.GaloisRep.avatar_baseChange.md#frag-ec1b66af) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 - [`New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/05-New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040.md#frag-1e7446d3) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
-- [`eventually_mem_kerCompNorm_of_apply_localNorm_eq_one`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/19-eventually_mem_kerCompNorm_of_apply_localNorm_eq_one.md#frag-45e7df67) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`index_re_le_sum_of_hasPrimeDensity`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/12-index_re_le_sum_of_hasPrimeDensity.md#frag-609e66dc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`artinMap_map_adeleNorm`](../../../ClassField/Global/ArtinMap.lean/13-artinMap_map_adeleNorm.md#frag-7b8793e4) · `src/Lib/ClassField/Global/ArtinMap.lean`
 - [`abelianLift_artinMap_eq_one_iff`](../../../ClassField/Global/NormTheorems.lean/07-abelianLift_artinMap_eq_one_iff.md#frag-7eb57df9) · `src/Lib/ClassField/Global/NormTheorems.lean`
-- [`norm_localNorm`](30-norm_localNorm.md#frag-a68f5a2b)
+- [`IsStepUnramifiedPlace.of_star`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/15-IsStepUnramifiedPlace.of_star.md#frag-dbe8f917) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`eventually_mem_kerCompNorm_of_apply_localNorm_eq_one`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/19-eventually_mem_kerCompNorm_of_apply_localNorm_eq_one.md#frag-45e7df67) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`IsStep.isNormRoot_of_one_side`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/02-IsStep.isNormRoot_of_one_side.md#frag-b8438a78) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`evalAt_centralScalar_of_ne`](../../../Shimura/HeckeTower/Model.lean/17-evalAt_centralScalar_of_ne.md#frag-c518a2b4) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`IsStepUnramifiedPlace.of_star`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/15-IsStepUnramifiedPlace.of_star.md#frag-dbe8f917) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`New.GaloisRep.avatar_baseChange`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/02-New.GaloisRep.avatar_baseChange.md#frag-ec1b66af) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 <!-- /frag:links -->
 
 <a id="frag-64a7b8ed"></a>

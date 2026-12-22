@@ -48,7 +48,7 @@ content_hash: 039f47ecbb84
 ## 1 · `minorProduct_mem_nabla` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7fbebe97495f noted=7fbebe97495f -->

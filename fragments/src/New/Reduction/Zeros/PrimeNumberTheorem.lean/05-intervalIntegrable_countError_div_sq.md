@@ -44,8 +44,8 @@ exists. It appears in the integral formula for the remainder $R_q$.
 - [`lambdaKResidueClass`](../PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-dfcec411) · `src/New/Reduction/Zeros/PrimeError.lean`
 
 **Used by:**
-- [`abs_primeRemainder_sub_le`](07-abs_primeRemainder_sub_le.md#frag-7b63654d)
 - [`primeRemainder_eq_integral_countError_sub`](06-primeRemainder_eq_integral_countError_sub.md#frag-e232af4a)
+- [`abs_primeRemainder_sub_le`](07-abs_primeRemainder_sub_le.md#frag-7b63654d)
 <!-- /frag:links -->
 
 <a id="frag-634ca41c"></a>

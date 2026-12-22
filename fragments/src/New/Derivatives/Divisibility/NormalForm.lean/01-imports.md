@@ -35,16 +35,17 @@ content_hash: 07d9720f5956
 <!-- frag:links -->
 **Source:** [`src/New/Derivatives/Divisibility/NormalForm.lean` L2–36](../../../../../../src/New/Derivatives/Divisibility/NormalForm.lean#L2-L36) · **File overview:** [NormalForm.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Algebra/SeriesBounds.lean`](../../../../Lib/General/Algebra/SeriesBounds.lean/README.md)
+- [`src/Lib/General/Algebra/SeriesCongruences.lean`](../../../../Lib/General/Algebra/SeriesCongruences.lean/README.md)
+- [`src/Lib/General/NumberTheory/PadicLimitsValuation.lean`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-1f26c65a"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f296cdce51f8 noted=f296cdce51f8 -->
@@ -57,10 +58,7 @@ import Lib.General.NumberTheory.PadicLimitsValuation
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-fa05c7a0"></a>

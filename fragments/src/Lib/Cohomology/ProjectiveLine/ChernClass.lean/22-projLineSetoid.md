@@ -39,18 +39,18 @@ content_hash: 685ceac5d0d8
 - [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 
 **Used by:**
-- [`affinePt_eq_map`](33-affinePt_eq_map.md#frag-701349af)
-- [`affinePt_injective`](32-map_affinePt-and-2-more.md#frag-7095b107)
 - [`projLine`](23-projLine.md#frag-8aee368c)
-- [`isProperOver_projLinePow`](../../ProperBaseChange/Theorem.lean/26-isProperOver_projLinePow.md#frag-99408d42) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`exists_unit_smul_unimodularRow`](25-exists_unit_smul_unimodularRow.md#frag-a6bccc47)
+- [`affinePt_injective`](32-map_affinePt-and-2-more.md#frag-7095b107)
+- [`affinePt_eq_map`](33-affinePt_eq_map.md#frag-701349af)
+- [`isProperOver_projLinePow`](../../ProperBaseChange/Theorem.lean/26-isProperOver_projLinePow.md#frag-99408d42) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-136d2c64"></a>
 ## 1 · `projLineSetoid` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=75eb0f6fdd1f noted=75eb0f6fdd1f -->

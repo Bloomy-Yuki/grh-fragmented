@@ -51,7 +51,7 @@ content_hash: 1596d344251a
 ## 1 · `HasBaseChange.tensoredSeq` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=08d2d705def6 noted=08d2d705def6 -->

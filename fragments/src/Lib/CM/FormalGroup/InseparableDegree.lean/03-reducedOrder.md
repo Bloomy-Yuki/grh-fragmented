@@ -44,24 +44,24 @@ content_hash: 91955ac08c68
 - [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 
 **Used by:**
-- [`reducedOrder_mul`](06-reducedOrder_mul.md#frag-1622a7e5)
-- [`reducedOrder_translatedX`](10-reducedOrder_translatedX.md#frag-41093e7f)
-- [`reducedOrder_eq_one`](09-reducedOrder_eq_one.md#frag-4fc20160)
-- [`reducedOrder_rescale`](13-reducedOrder_rescale.md#frag-6e52fd26)
-- [`reducedOrder_eq_zero`](08-reducedOrder_eq_zero.md#frag-7b6ae504)
-- [`reducedOrder_subst_translatedY`](05-reducedOrder_subst_translatedY.md#frag-8669dbfc)
-- [`reducedOrder_subst`](07-reducedOrder_subst.md#frag-9080c0ff)
 - [`isUnit_coeff_primeNorm_of_rescale_formalParam_eq`](../FormalParameter.lean/07-isUnit_coeff_primeNorm_of_rescale_formalParam_eq.md#frag-af86985f) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
-- [`insepDegree_le`](21-insepDegree_le.md#frag-ca7b9e3c)
-- [`reducedOrder_aeval_translatedX_le`](20-reducedOrder_aeval_translatedX_le.md#frag-d9b6e879)
+- [`reducedOrder_subst_translatedY`](05-reducedOrder_subst_translatedY.md#frag-8669dbfc)
+- [`reducedOrder_mul`](06-reducedOrder_mul.md#frag-1622a7e5)
+- [`reducedOrder_subst`](07-reducedOrder_subst.md#frag-9080c0ff)
+- [`reducedOrder_eq_zero`](08-reducedOrder_eq_zero.md#frag-7b6ae504)
+- [`reducedOrder_eq_one`](09-reducedOrder_eq_one.md#frag-4fc20160)
+- [`reducedOrder_translatedX`](10-reducedOrder_translatedX.md#frag-41093e7f)
 - [`insepDegree`](11-insepDegree.md#frag-e99d4e55)
+- [`reducedOrder_rescale`](13-reducedOrder_rescale.md#frag-6e52fd26)
+- [`reducedOrder_aeval_translatedX_le`](20-reducedOrder_aeval_translatedX_le.md#frag-d9b6e879)
+- [`insepDegree_le`](21-insepDegree_le.md#frag-ca7b9e3c)
 <!-- /frag:links -->
 
 <a id="frag-df3cdc4e"></a>
 ## 1 · `reducedOrder` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4dd8dd0ebae5 noted=4dd8dd0ebae5 -->

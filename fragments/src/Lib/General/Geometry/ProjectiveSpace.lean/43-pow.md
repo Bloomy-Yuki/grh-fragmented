@@ -40,25 +40,25 @@ content_hash: 39f4aefe8694
 - [`pi`](42-pi.md#frag-62b9b1f5)
 
 **Used by:**
-- [`pow`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/35-pow.md#frag-0145a273) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
-- [`New.Uniformisation.appell_humbert`](../../../Shimura/Uniformisation/AppellHumbert.lean/12-New.Uniformisation.appell_humbert.md#frag-0d50acca) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
+- [`picClass_pow`](48-picClass_pow.md#frag-582de75d)
 - [`IsProjEmbedding.pow`](49-IsProjEmbedding.pow.md#frag-315911f3)
 - [`picClass_pull_absFrobenius`](../SerreTheorem.lean/06-picClass_pull_absFrobenius.md#frag-33aa8755) · `src/Lib/General/Geometry/SerreTheorem.lean`
-- [`lift_commutator_iff_weil_pairing`](../../../Shimura/ArcExtension.lean/13-lift_commutator_iff_weil_pairing.md#frag-4ae61a55) · `src/Lib/Shimura/ArcExtension.lean`
-- [`exists_section_of_hasThetaCoords`](../../../Shimura/ArcExtension.lean/20-exists_section_of_hasThetaCoords.md#frag-4b14d252) · `src/Lib/Shimura/ArcExtension.lean`
-- [`picClass_pow`](48-picClass_pow.md#frag-582de75d)
+- [`pow_transition_apply`](../SerreTheorem.lean/10-pow_transition_apply.md#frag-f655b0fe) · `src/Lib/General/Geometry/SerreTheorem.lean`
 - [`exists_mul_pow_mem_formSpan_of_isSection`](../SerreTheorem.lean/11-exists_mul_pow_mem_formSpan_of_isSection.md#frag-984ae420) · `src/Lib/General/Geometry/SerreTheorem.lean`
 - [`Variety.locallyQuasiFinite_of_pull_picClass`](../../../Shimura/AbelianScheme/Pairings.lean/02-Variety.locallyQuasiFinite_of_pull_picClass.md#frag-ad30aa4d) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`lift_commutator_iff_weil_pairing`](../../../Shimura/ArcExtension.lean/13-lift_commutator_iff_weil_pairing.md#frag-778d20a9) · `src/Lib/Shimura/ArcExtension.lean`
+- [`exists_section_of_hasThetaCoords`](../../../Shimura/ArcExtension.lean/20-exists_section_of_hasThetaCoords.md#frag-4b14d252) · `src/Lib/Shimura/ArcExtension.lean`
 - [`exists_hom_of_hasThetaCoords`](../../../Shimura/ArcExtension.lean/21-exists_hom_of_hasThetaCoords.md#frag-d16ddadc) · `src/Lib/Shimura/ArcExtension.lean`
 - [`New.ThetaObject.TorusModel.exists_mem_thetaSpace_of_periodic`](../../../Shimura/IntegralModel/UniversalFamily.lean/04-New.ThetaObject.TorusModel.exists_mem_thetaSpace_of_periodic.md#frag-d60d47a5) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`pow_transition_apply`](../SerreTheorem.lean/10-pow_transition_apply.md#frag-f655b0fe) · `src/Lib/General/Geometry/SerreTheorem.lean`
+- [`New.Uniformisation.appell_humbert`](../../../Shimura/Uniformisation/AppellHumbert.lean/12-New.Uniformisation.appell_humbert.md#frag-0d50acca) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
+- [`pow`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/35-pow.md#frag-0145a273) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 <!-- /frag:links -->
 
 <a id="frag-336ab386"></a>
 ## 1 · `pow` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=037fd6652e03 noted=037fd6652e03 -->

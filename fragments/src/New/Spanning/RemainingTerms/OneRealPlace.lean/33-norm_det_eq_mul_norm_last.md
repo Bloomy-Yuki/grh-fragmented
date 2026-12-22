@@ -46,7 +46,7 @@ content_hash: c7099b18a9ad
 ## 1 · `norm_det_eq_mul_norm_last` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=83ea679bff38 noted=83ea679bff38 -->

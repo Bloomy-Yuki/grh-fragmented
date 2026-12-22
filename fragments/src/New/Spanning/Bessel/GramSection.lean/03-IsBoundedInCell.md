@@ -40,33 +40,33 @@ content_hash: 561a8849b551
 - [`_root_.New.Shape.openCell`, `oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-17050a39)
 
 **Used by:**
-- [`IsBoundedInCell.gramDiscReal_div_two_le`](21-IsBoundedInCell.gramDiscReal_div_two_le.md#frag-13217618)
-- [`New.RealPlace.exists_hasDerivAt_gramSection_mul_norm_le`](../SobolevBound.lean/07-New.RealPlace.exists_hasDerivAt_gramSection_mul_norm_le.md#frag-1a91d456) · `src/New/Spanning/Bessel/SobolevBound.lean`
-- [`IsBoundedInCell.norm_sectionMatrix_le`](22-IsBoundedInCell.norm_sectionMatrix_le.md#frag-24b2e6e0)
-- [`gramDiscReal_div_two_le_and_isBoundedInCell`](../OpenCellBound.lean/04-gramDiscReal_div_two_le_and_isBoundedInCell.md#frag-26e2866b) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`IsBoundedInCell.of_mem_ball`](20-IsBoundedInCell.of_mem_ball.md#frag-368a90aa)
-- [`New.RealPlace.HasDerivWords.exists_hasDerivAt_gramSection_mul`](../SobolevBound.lean/11-New.RealPlace.HasDerivWords.exists_hasDerivAt_gramSection_mu.md#frag-3cbdae2c) · `src/New/Spanning/Bessel/SobolevBound.lean`
-- [`IsBoundedInCell.mul_oneSubNormSqInvCorner_le`](19-IsBoundedInCell.mul_oneSubNormSqInvCorner_le.md#frag-46b22e26)
-- [`New.RealPlace.norm_frameMatrix_le_of_isBoundedInCell`](../SobolevBound.lean/08-New.RealPlace.norm_frameMatrix_le_of_isBoundedInCell.md#frag-471184a6) · `src/New/Spanning/Bessel/SobolevBound.lean`
-- [`norm_sectionMatrix_le_and_norm_fderiv_le`](16-norm_sectionMatrix_le_and_norm_fderiv_le.md#frag-4de71411)
 - [`norm_sectionMatrix_le_pow`](13-norm_sectionMatrix_le_pow.md#frag-4e02f875)
-- [`IsBoundedInCell.isUnit_det_and_norm_inv_le`](17-IsBoundedInCell.isUnit_det_and_norm_inv_le.md#frag-728e6847)
-- [`New.RealPlace.lintegral_lintegral_gramSection_le`](../SobolevBound.lean/09-New.RealPlace.lintegral_lintegral_gramSection_le.md#frag-78c0acc0) · `src/New/Spanning/Bessel/SobolevBound.lean`
-- [`IsBoundedInCell.inv_sq_le_oneSubNormSqInvCorner`](18-IsBoundedInCell.inv_sq_le_oneSubNormSqInvCorner.md#frag-89e9f4f0)
 - [`IsBoundedInCell.norm_sectionMatrix_le_pow`](14-IsBoundedInCell.norm_sectionMatrix_le_pow.md#frag-99786d2f)
+- [`norm_fderiv_sectionMatrix_le`](15-norm_fderiv_sectionMatrix_le.md#frag-c59f80a4)
+- [`norm_sectionMatrix_le_and_norm_fderiv_le`](16-norm_sectionMatrix_le_and_norm_fderiv_le.md#frag-4de71411)
+- [`IsBoundedInCell.isUnit_det_and_norm_inv_le`](17-IsBoundedInCell.isUnit_det_and_norm_inv_le.md#frag-728e6847)
+- [`IsBoundedInCell.inv_sq_le_oneSubNormSqInvCorner`](18-IsBoundedInCell.inv_sq_le_oneSubNormSqInvCorner.md#frag-89e9f4f0)
+- [`IsBoundedInCell.mul_oneSubNormSqInvCorner_le`](19-IsBoundedInCell.mul_oneSubNormSqInvCorner_le.md#frag-46b22e26)
+- [`IsBoundedInCell.of_mem_ball`](20-IsBoundedInCell.of_mem_ball.md#frag-368a90aa)
+- [`IsBoundedInCell.gramDiscReal_div_two_le`](21-IsBoundedInCell.gramDiscReal_div_two_le.md#frag-13217618)
+- [`IsBoundedInCell.norm_sectionMatrix_le`](22-IsBoundedInCell.norm_sectionMatrix_le.md#frag-24b2e6e0)
+- [`isBoundedInCell_of_inv_le_gramDiscReal`](../OpenCellBound.lean/03-isBoundedInCell_of_inv_le_gramDiscReal.md#frag-c1424f27) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`gramDiscReal_div_two_le_and_isBoundedInCell`](../OpenCellBound.lean/04-gramDiscReal_div_two_le_and_isBoundedInCell.md#frag-26e2866b) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 - [`New.BesselSystem.isL2Contraction_gramSection`](../OpenCellBound.lean/15-New.BesselSystem.isL2Contraction_gramSection.md#frag-997d4a4f) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 - [`New.BesselSystem.exists_isKernelBound_gramSection`](../OpenCellBound.lean/22-New.BesselSystem.exists_isKernelBound_gramSection.md#frag-a0d96e1b) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`New.RealPlace.lintegral_gramSection_integral_le`](../SobolevBound.lean/19-New.RealPlace.lintegral_gramSection_integral_le.md#frag-bcee8353) · `src/New/Spanning/Bessel/SobolevBound.lean`
-- [`isBoundedInCell_of_inv_le_gramDiscReal`](../OpenCellBound.lean/03-isBoundedInCell_of_inv_le_gramDiscReal.md#frag-c1424f27) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`norm_fderiv_sectionMatrix_le`](15-norm_fderiv_sectionMatrix_le.md#frag-c59f80a4)
+- [`New.RealPlace.exists_hasDerivAt_gramSection_mul_norm_le`](../SobolevBound.lean/07-New.RealPlace.exists_hasDerivAt_gramSection_mul_norm_le.md#frag-1a91d456) · `src/New/Spanning/Bessel/SobolevBound.lean`
+- [`New.RealPlace.norm_frameMatrix_le_of_isBoundedInCell`](../SobolevBound.lean/08-New.RealPlace.norm_frameMatrix_le_of_isBoundedInCell.md#frag-471184a6) · `src/New/Spanning/Bessel/SobolevBound.lean`
+- [`New.RealPlace.lintegral_lintegral_gramSection_le`](../SobolevBound.lean/09-New.RealPlace.lintegral_lintegral_gramSection_le.md#frag-ff75ec1f) · `src/New/Spanning/Bessel/SobolevBound.lean`
+- [`New.RealPlace.HasDerivWords.exists_hasDerivAt_gramSection_mul`](../SobolevBound.lean/11-New.RealPlace.HasDerivWords.exists_hasDerivAt_gramSection_mu.md#frag-3cbdae2c) · `src/New/Spanning/Bessel/SobolevBound.lean`
 - [`New.RealPlace.lintegral_gramSection_le_of_hasDerivWords`](../SobolevBound.lean/14-New.RealPlace.lintegral_gramSection_le_of_hasDerivWords.md#frag-d81a0e3e) · `src/New/Spanning/Bessel/SobolevBound.lean`
+- [`New.RealPlace.lintegral_gramSection_integral_le`](../SobolevBound.lean/19-New.RealPlace.lintegral_gramSection_integral_le.md#frag-bcee8353) · `src/New/Spanning/Bessel/SobolevBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-2bdd94a2"></a>
 ## 1 · `IsBoundedInCell` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=788446d9612c noted=788446d9612c -->

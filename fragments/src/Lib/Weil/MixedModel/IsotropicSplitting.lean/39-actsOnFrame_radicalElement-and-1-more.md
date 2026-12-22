@@ -44,8 +44,8 @@ content_hash: 150558ba1a37
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`exists_eq_radicalElement_iff`](47-exists_eq_radicalElement_iff.md#frag-f1cef514)
 - [`borderedCentreCoeff_radicalElement_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/40-borderedCentreCoeff_radicalElement_mul.md#frag-f4b23d02) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`exists_eq_radicalElement_iff`](47-exists_eq_radicalElement_iff.md#frag-f1cef514)
 <!-- /frag:links -->
 
 <a id="frag-e433c192"></a>

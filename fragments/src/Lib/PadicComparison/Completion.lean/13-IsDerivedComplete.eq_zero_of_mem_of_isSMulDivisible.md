@@ -48,7 +48,7 @@ content_hash: e76236da72f6
 ## 1 · `IsDerivedComplete.eq_zero_of_mem_of_isSMulDivisible` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2c4a6a61861e noted=2c4a6a61861e -->

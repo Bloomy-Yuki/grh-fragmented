@@ -38,36 +38,37 @@ content_hash: 5d5b289f5d37
 **Depends on:**
 - [`dominantTorus`](08-blockParahoric-and-1-more.md#frag-2a01c98a)
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`proIwahori`](10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df)
 
 **Used by:**
-- [`IsExponent.apply_permGL_swap_compactMean_ne_zero`](../SortedExponents.lean/14-IsExponent.apply_permGL_swap_compactMean_ne_zero.md#frag-098c5666) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`IsExponent.apply_mulSingle_eq_or_apply_permGL_inv_eq_zero`](../SortedExponents.lean/13-IsExponent.apply_mulSingle_eq_or_apply_permGL_inv_eq_zero.md#frag-112c4824) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`isParahoricCompatible_galRep`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/16-isParahoricCompatible_galRep.md#frag-13f1df8c) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`IsExponent.apply_proIwahori`, `IsExponent.apply_compactMean`](../QuadraticRelation.lean/14-IsExponent.apply_compactMean-and-1-more.md#frag-2ec1fc1a) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
-- [`IsExponent.apply_permGL_swap_compactMean_of_forall_transvectionGL`](../SortedExponents.lean/10-IsExponent.apply_permGL_swap_compactMean_of_forall_transvect.md#frag-47de62ff) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`New.IsExponent.apply_swap_diagGL_mulSingle`](../SphericalExponents.lean/20-New.IsExponent.apply_swap_diagGL_mulSingle.md#frag-4c420bc8) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
-- [`IsExponent.eventually_apply_diagGL_pow_eq_zero`](../SortedExponents.lean/16-IsExponent.eventually_apply_diagGL_pow_eq_zero.md#frag-5b03ce40) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`IsExponent.quadratic_relation_stepTorus`](../SortedExponents.lean/11-IsExponent.quadratic_relation_stepTorus.md#frag-5dba0587) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`IsExponent.apply_partialHecke`](../HeckeDegrees.lean/26-IsExponent.apply_partialHecke.md#frag-822e5f37) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`New.IsExponent.eq_zero_of_eq_zero_on_spherical`](../SphericalExponents.lean/22-New.IsExponent.eq_zero_of_eq_zero_on_spherical.md#frag-8231ae80) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
-- [`IsExponent.apply_diagGL_unit`](../QuadraticRelation.lean/15-IsExponent.apply_diagGL_unit.md#frag-8df59d02) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
 - [`IsParahoricCompatible`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/15-IsParahoricCompatible.md#frag-9ec2c836) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`isParahoricCompatible_galRep`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/16-isParahoricCompatible_galRep.md#frag-13f1df8c) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`IsExponent.apply_partialHecke`](../HeckeDegrees.lean/26-IsExponent.apply_partialHecke.md#frag-822e5f37) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`IsExponent.apply_compactMean`, `IsExponent.apply_proIwahori`](../QuadraticRelation.lean/14-IsExponent.apply_compactMean-and-1-more.md#frag-c0b02143) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
+- [`IsExponent.apply_diagGL_unit`](../QuadraticRelation.lean/15-IsExponent.apply_diagGL_unit.md#frag-8df59d02) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
 - [`IsExponent.apply_diagGL_apply_diagGL_mul_permGL`](../QuadraticRelation.lean/16-IsExponent.apply_diagGL_apply_diagGL_mul_permGL.md#frag-b0191d54) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
-- [`exists_sorted_isIwahoriEigen_of_diagGL_smul`](../SortedExponents.lean/19-exists_sorted_isIwahoriEigen_of_diagGL_smul.md#frag-b8814e6d) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`New.IsExponent.eq_zero_of_apply_permGL_swap_eq_zero`](../SphericalExponents.lean/21-New.IsExponent.eq_zero_of_apply_permGL_swap_eq_zero.md#frag-cb55c805) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
-- [`IsExponent.apply_permGL_swap_diagGL_compactMean`](../SortedExponents.lean/05-IsExponent.apply_permGL_swap_diagGL_compactMean.md#frag-d1d9ed82) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`IsExponent.exists_sorted`](../SortedExponents.lean/15-IsExponent.exists_sorted.md#frag-e3c64423) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`IsExponent.apply_monomial_translate`](../QuadraticRelation.lean/17-IsExponent.apply_monomial_translate.md#frag-e7089759) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
-- [`IsIwahoriEigen.exists_isExponent`](../SortedExponents.lean/18-IsIwahoriEigen.exists_isExponent.md#frag-fdec9961) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`IsExponent.apply_permGL_swap_diagGL_compactMean`](../SortedExponents.lean/05-IsExponent.apply_permGL_swap_diagGL_compactMean.md#frag-d1d9ed82) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`IsExponent.apply_permGL_swap_compactMean_of_forall_transvectionGL`](../SortedExponents.lean/10-IsExponent.apply_permGL_swap_compactMean_of_forall_transvect.md#frag-47de62ff) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`IsExponent.quadratic_relation_stepTorus`](../SortedExponents.lean/11-IsExponent.quadratic_relation_stepTorus.md#frag-5dba0587) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero`](../SortedExponents.lean/12-IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero.md#frag-fe72e77d) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`IsExponent.apply_mulSingle_eq_or_apply_permGL_inv_eq_zero`](../SortedExponents.lean/13-IsExponent.apply_mulSingle_eq_or_apply_permGL_inv_eq_zero.md#frag-112c4824) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`IsExponent.apply_permGL_swap_compactMean_ne_zero`](../SortedExponents.lean/14-IsExponent.apply_permGL_swap_compactMean_ne_zero.md#frag-098c5666) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`IsExponent.exists_sorted`](../SortedExponents.lean/15-IsExponent.exists_sorted.md#frag-e3c64423) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`IsExponent.eventually_apply_diagGL_pow_eq_zero`](../SortedExponents.lean/16-IsExponent.eventually_apply_diagGL_pow_eq_zero.md#frag-5b03ce40) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`IsIwahoriEigen.exists_isExponent`](../SortedExponents.lean/18-IsIwahoriEigen.exists_isExponent.md#frag-fdec9961) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`exists_sorted_isIwahoriEigen_of_diagGL_smul`](../SortedExponents.lean/19-exists_sorted_isIwahoriEigen_of_diagGL_smul.md#frag-b8814e6d) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`New.IsExponent.apply_swap_diagGL_mulSingle`](../SphericalExponents.lean/20-New.IsExponent.apply_swap_diagGL_mulSingle.md#frag-4c420bc8) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
+- [`New.IsExponent.eq_zero_of_apply_permGL_swap_eq_zero`](../SphericalExponents.lean/21-New.IsExponent.eq_zero_of_apply_permGL_swap_eq_zero.md#frag-cb55c805) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
+- [`New.IsExponent.eq_zero_of_eq_zero_on_spherical`](../SphericalExponents.lean/22-New.IsExponent.eq_zero_of_eq_zero_on_spherical.md#frag-8231ae80) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
 <!-- /frag:links -->
 
 <a id="frag-06a92fb5"></a>
 ## 1 · `IsExponent` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bed5a0692b03 noted=bed5a0692b03 -->
@@ -82,7 +83,7 @@ abbrev IsExponent : Prop :=
   ∀ ⦃t : n → Fˣ⦄, t ∈ dominantTorus →
     ∀ x : ρ, l (ρ (diagGL t) (compactMean ρ.ρ proIwahori x)) = ξ t * l x
 ```
-<sub>`frag:06a92fb5` · L197–205 · uses [`dominantTorus`](08-blockParahoric-and-1-more.md#frag-2a01c98a), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`proIwahori`](10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df)</sub>
+<sub>`frag:06a92fb5` · L197–205 · uses [`dominantTorus`](08-blockParahoric-and-1-more.md#frag-2a01c98a), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274), [`proIwahori`](10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

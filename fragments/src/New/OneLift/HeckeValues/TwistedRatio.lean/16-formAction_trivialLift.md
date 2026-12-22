@@ -50,7 +50,7 @@ content_hash: 2baa9daec813
 ## 1 · `formAction_trivialLift` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=66d6e255dd3b noted=66d6e255dd3b -->

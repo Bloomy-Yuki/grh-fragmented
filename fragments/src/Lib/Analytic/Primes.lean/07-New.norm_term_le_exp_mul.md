@@ -45,7 +45,7 @@ content_hash: 2405865b6e89
 ## 1 · `New.norm_term_le_exp_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=25c7b8671e92 noted=25c7b8671e92 -->

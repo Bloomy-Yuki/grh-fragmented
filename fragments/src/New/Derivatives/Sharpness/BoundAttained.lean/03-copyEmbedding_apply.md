@@ -47,7 +47,7 @@ content_hash: 7354f23e61c4
 ## 1 · `copyEmbedding_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e7f0958a59f noted=7e7f0958a59f -->

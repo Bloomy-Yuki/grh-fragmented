@@ -54,7 +54,7 @@ content_hash: 1e95f3e0c044
 ## 1 · `pointTransposedLift_eq_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2b4ed3b9d577 noted=2b4ed3b9d577 -->

@@ -48,9 +48,9 @@ content_hash: 9c5f7c456fab
 - [`weylGramOver`](../../../GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
+- [`map_valueMetric`](45-map_valueMetric.md#frag-8e508cc8)
 - [`posDef_valueMetric`](46-posDef_valueMetric.md#frag-3a09e88e)
 - [`targetLattice`](../../../../New/Reduction/IntegralTargetForms.lean/03-targetLattice.md#frag-441a5056) · `src/New/Reduction/IntegralTargetForms.lean`
-- [`map_valueMetric`](45-map_valueMetric.md#frag-8e508cc8)
 - [`stdClassSum_gramForm_eq`](47-stdClassSum_gramForm_eq.md#frag-261d00e1)
 - [`inner_eq_valueCoord`](48-inner_eq_valueCoord.md#frag-af71574e)
 - [`normSqAt_eq_re_valueCoord`](49-normSqAt_eq_re_valueCoord.md#frag-ebf7853e)

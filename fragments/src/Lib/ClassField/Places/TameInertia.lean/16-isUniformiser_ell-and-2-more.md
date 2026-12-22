@@ -47,16 +47,16 @@ content_hash: 796bd3e7ef6a
 - [`IsFrob.cyclotomicCharMod_eq`](../DecompositionCyclotomic.lean/12-IsFrob.cyclotomicCharMod_eq.md#frag-9676c5c1) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 
 **Used by:**
-- [`exists_inertia_smul_z_eq_teichmuller`](../../../../New/Congruences/Lifting/TameCharts.lean/12-exists_inertia_smul_z_eq_teichmuller.md#frag-0475fbf2) · `src/New/Congruences/Lifting/TameCharts.lean`
-- [`exists_inertia_cyclotomicGp_eq`](19-exists_inertia_cyclotomicGp_eq.md#frag-5a7c74c7)
 - [`Period.card_quotient_span_localFieldOf`](../../LocalDuality/CrystallineDuality.lean/31-Period.card_quotient_span_localFieldOf.md#frag-b1fe21a4) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`TameChart.linearFrob_eq_one`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/19-TameChart.linearFrob_eq_one.md#frag-d8c505fe) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`exists_inertia_cyclotomicGp_eq`](19-exists_inertia_cyclotomicGp_eq.md#frag-5a7c74c7)
 - [`associated_pow_neg_of_irreducible`](../../../PadicHodge/Kisin/KummerChartExistence.lean/16-associated_pow_neg_of_irreducible.md#frag-f6e52bc6) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`TameChart.linearFrob_eq_one`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/19-TameChart.linearFrob_eq_one.md#frag-d8c505fe) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`exists_inertia_smul_z_eq_teichmuller`](../../../../New/Congruences/Lifting/TameCharts.lean/12-exists_inertia_smul_z_eq_teichmuller.md#frag-0475fbf2) · `src/New/Congruences/Lifting/TameCharts.lean`
 - [`eq_pow_of_isFrob`](21-eq_pow_of_isFrob.md#frag-a0dfe43d)
-- [`exists_kummerChart`](../../../PadicHodge/Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-22e0d18c) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
-- [`apply_eq_self_of_mem_inertiaGroup`](22-apply_eq_self_of_mem_inertiaGroup.md#frag-6afecabe)
-- [`New.Selmer.pow_ordProj_pow_sub_one_eq_one`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/07-New.Selmer.pow_ordProj_pow_sub_one_eq_one.md#frag-dd3ed81d) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 - [`exists_apply_eq_pow`](17-exists_apply_eq_pow.md#frag-fb3bd950)
+- [`apply_eq_self_of_mem_inertiaGroup`](22-apply_eq_self_of_mem_inertiaGroup.md#frag-6afecabe)
+- [`exists_kummerChart`](../../../PadicHodge/Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-22e0d18c) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`New.Selmer.pow_ordProj_pow_sub_one_eq_one`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/07-New.Selmer.pow_ordProj_pow_sub_one_eq_one.md#frag-dd3ed81d) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 <!-- /frag:links -->
 
 <a id="frag-ece24975"></a>

@@ -38,10 +38,10 @@ content_hash: f1c157c7e5ca
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero`](12-IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero.md#frag-0b06da3d)
-- [`div_stepTorus_mem_dominantTorus`](09-div_stepTorus_mem_dominantTorus.md#frag-2540670e)
 - [`stepTorus_mem_dominantTorus`](07-stepTorus_mem_dominantTorus.md#frag-3ee5d61b)
+- [`div_stepTorus_mem_dominantTorus`](09-div_stepTorus_mem_dominantTorus.md#frag-35d0d37f)
 - [`IsExponent.quadratic_relation_stepTorus`](11-IsExponent.quadratic_relation_stepTorus.md#frag-5dba0587)
+- [`IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero`](12-IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero.md#frag-0b06da3d)
 - [`IsExponent.exists_sorted`](15-IsExponent.exists_sorted.md#frag-d8783dd4)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: f1c157c7e5ca
 ## 1 · `stepTorus` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f570b373aada noted=f570b373aada -->

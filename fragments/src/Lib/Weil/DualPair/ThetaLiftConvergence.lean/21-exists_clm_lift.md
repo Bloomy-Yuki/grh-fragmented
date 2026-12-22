@@ -46,8 +46,8 @@ content_hash: 98c3345fdae4
 
 **Used by:**
 - [`continuous_lift`](22-continuous_lift.md#frag-35113d57)
-- [`lift_piTensor_integratedRep`](../../Lift.lean/20-lift_piTensor_integratedRep.md#frag-493f6067) · `src/Lib/Weil/Lift.lean`
 - [`isLinearMap_petersson_lift`](24-isLinearMap_petersson_lift.md#frag-a3031bef)
+- [`lift_piTensor_integratedRep`](../../Lift.lean/20-lift_piTensor_integratedRep.md#frag-493f6067) · `src/Lib/Weil/Lift.lean`
 - [`integral_mul_lift_eq_lift_piTensor`](../../Lift.lean/21-integral_mul_lift_eq_lift_piTensor.md#frag-fa4dd518) · `src/Lib/Weil/Lift.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 98c3345fdae4
 ## 1 · `exists_clm_lift` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=64d2ac8ad3c3 noted=64d2ac8ad3c3 -->

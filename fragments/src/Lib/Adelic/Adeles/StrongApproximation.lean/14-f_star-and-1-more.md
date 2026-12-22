@@ -43,26 +43,26 @@ content_hash: 6d357337d45b
 - [`PlaceEmbedding`](../Basic.lean/02-PlaceEmbedding.md#frag-52b243d0) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`charOnPlaces_add_star`](../../../../New/Spanning/MainTerm/FillingLevel.lean/21-charOnPlaces_add_star.md#frag-405bc65b) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`New.multiplicity_star_differentIdeal`](../../../ClassField/Grunwald.lean/19-New.multiplicity_star_differentIdeal.md#frag-7c22c1b1) · `src/Lib/ClassField/Grunwald.lean`
 - [`ψf_inv_two_mul_add_star`](20-f_inv_two_mul_add_star-and-1-more.md#frag-8de53107)
+- [`New.multiplicity_star_differentIdeal`](../../../ClassField/Grunwald.lean/19-New.multiplicity_star_differentIdeal.md#frag-7c22c1b1) · `src/Lib/ClassField/Grunwald.lean`
 - [`selfDualAddChar_star`](../../../Weil/Construction/FiniteMultiplier.lean/04-selfDualAddChar_apply-and-3-more.md#frag-b4bf7adf) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`charOnPlaces_add_star`](../../../../New/Spanning/MainTerm/FillingLevel.lean/21-charOnPlaces_add_star.md#frag-405bc65b) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`sqrt_genIndex_le_prod_norm`](../SemilocalProducts.lean/17-sqrt_genIndex_le_prod_norm.md#frag-43039487) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
+- [`one_le_prod_norm_Φ`](15-one_le_prod_norm_.md#frag-c34eba7c)
+- [`IsHeckeOfType.toAlgebraic`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/09-IsHeckeOfType.toAlgebraic.md#frag-af5ebf62) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
+- [`abs_norm_le_pow_finrank_of_forall_norm_le`](../../../Shimura/HeckeTower/HeckeData.lean/43-abs_norm_le_pow_finrank_of_forall_norm_le.md#frag-f09e4659) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`liouville_gram`](../../../../New/Spanning/RemainingTerms/BorderedDeterminant.lean/02-liouville_gram.md#frag-c5105b4e) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`minorNorm_inv`](../../../../New/Spanning/RemainingTerms/BorderedDeterminant.lean/31-minorNorm_inv.md#frag-1c213b1d) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`HasCellRank.abs_norm_det_updateRow_paddedLeading`](../../../../New/Spanning/RemainingTerms/BorderedDeterminant.lean/32-HasCellRank.abs_norm_det_updateRow_paddedLeading.md#frag-d4204116) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`HasCellRank.abs_norm_minor_gram_linkVectors_mul_le`](../../../../New/Spanning/RemainingTerms/Cut.lean/07-HasCellRank.abs_norm_minor_gram_linkVectors_mul_le.md#frag-98e5bfd7) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`genIndex_algebraMap_le_pow_of_norm_sq_le`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/27-genIndex_algebraMap_le_pow_of_norm_sq_le.md#frag-d490be6f) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`abs_norm_det_smul`](../../../../New/Spanning/RemainingTerms/Gain.lean/06-abs_norm_det_smul.md#frag-020266af) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`abs_norm_det_gram_sub_le`](../../../../New/Spanning/RemainingTerms/Gain.lean/08-abs_norm_det_gram_sub_le.md#frag-19c221ca) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`minorNorm_inv`](../../../../New/Spanning/RemainingTerms/BorderedDeterminant.lean/31-minorNorm_inv.md#frag-1c213b1d) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
-- [`abs_norm_det_gram_eq_abs_norm_subframeMinor_sq`](../../../../New/Spanning/RemainingTerms/OrthogonalLifts.lean/14-abs_norm_det_gram_eq_abs_norm_subframeMinor_sq.md#frag-37378393) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
-- [`sqrt_genIndex_le_prod_norm`](../SemilocalProducts.lean/17-sqrt_genIndex_le_prod_norm.md#frag-43039487) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
-- [`prod_kernelBound_le`](../../../../New/Spanning/RemainingTerms/SchurOrbit.lean/25-prod_kernelBound_le.md#frag-47f65c26) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`HasCellRank.abs_norm_minor_gram_linkVectors_mul_le`](../../../../New/Spanning/RemainingTerms/Cut.lean/07-HasCellRank.abs_norm_minor_gram_linkVectors_mul_le.md#frag-98e5bfd7) · `src/New/Spanning/RemainingTerms/Cut.lean`
 - [`IsNear.levelGauge_le`](../../../../New/Spanning/RemainingTerms/Gain.lean/32-IsNear.levelGauge_le.md#frag-a5619866) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`prod_norm_det_gram_linkVectors`](../../../../New/Spanning/RemainingTerms/LinkVectors.lean/18-prod_norm_det_gram_linkVectors.md#frag-a6eadb6c) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
+- [`abs_norm_det_gram_eq_abs_norm_subframeMinor_sq`](../../../../New/Spanning/RemainingTerms/OrthogonalLifts.lean/14-abs_norm_det_gram_eq_abs_norm_subframeMinor_sq.md#frag-37378393) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
+- [`prod_kernelBound_le`](../../../../New/Spanning/RemainingTerms/SchurOrbit.lean/25-prod_kernelBound_le.md#frag-47f65c26) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`one_le_ideleAbs_det_mul_sqrt`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/17-one_le_ideleAbs_det_mul_sqrt.md#frag-ada46fe7) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
-- [`IsHeckeOfType.toAlgebraic`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/09-IsHeckeOfType.toAlgebraic.md#frag-af5ebf62) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
-- [`one_le_prod_norm_Φ`](15-one_le_prod_norm_.md#frag-c34eba7c)
-- [`liouville_gram`](../../../../New/Spanning/RemainingTerms/BorderedDeterminant.lean/02-liouville_gram.md#frag-c5105b4e) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
-- [`HasCellRank.abs_norm_det_updateRow_paddedLeading`](../../../../New/Spanning/RemainingTerms/BorderedDeterminant.lean/32-HasCellRank.abs_norm_det_updateRow_paddedLeading.md#frag-d4204116) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
-- [`genIndex_algebraMap_le_pow_of_norm_sq_le`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/27-genIndex_algebraMap_le_pow_of_norm_sq_le.md#frag-d490be6f) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`abs_norm_le_pow_finrank_of_forall_norm_le`](../../../Shimura/HeckeTower/HeckeData.lean/43-abs_norm_le_pow_finrank_of_forall_norm_le.md#frag-f09e4659) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 <!-- /frag:links -->
 
 <a id="frag-08992e0b"></a>

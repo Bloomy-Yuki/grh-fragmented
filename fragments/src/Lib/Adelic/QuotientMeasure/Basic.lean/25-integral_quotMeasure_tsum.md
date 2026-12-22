@@ -40,15 +40,15 @@ content_hash: 3cd890ed49ad
 - [`integral_quotMeasure_tsum_eq`](24-integral_quotMeasure_tsum_eq.md#frag-6b346ee6)
 
 **Used by:**
-- [`integral_tsum_adelicTent_eq_mul`](../../../ClassField/HeckeL/ContinuationAtOne.lean/22-integral_tsum_adelicTent_eq_mul.md#frag-2cd19c4f) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
 - [`inner_kernel_form`](../../TraceFormula/OrbitalUnfolding.lean/11-inner_kernel_form.md#frag-fc3fce12) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`integral_tsum_adelicTent_eq_mul`](../../../ClassField/HeckeL/ContinuationAtOne.lean/22-integral_tsum_adelicTent_eq_mul.md#frag-2cd19c4f) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
 <!-- /frag:links -->
 
 <a id="frag-d2cef9b5"></a>
 ## 1 · `integral_quotMeasure_tsum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7cb791c71cf0 noted=7cb791c71cf0 -->

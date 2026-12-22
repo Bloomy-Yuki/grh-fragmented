@@ -39,23 +39,23 @@ content_hash: 07bb4cfec183
 - [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891)
 
 **Used by:**
-- [`IntegralPlace.topEichler_mem_unitaryLevel_one`](../../../../New/Spanning/Frames/StandardLevel.lean/16-IntegralPlace.topEichler_mem_unitaryLevel_one.md#frag-39bd0604) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`enorm_floorForm_le`](../../../../New/Spanning/Frames/FiniteShells.lean/16-enorm_floorForm_le.md#frag-4af5f00d) · `src/New/Spanning/Frames/FiniteShells.lean`
-- [`ψf_quadric_eq_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/07-f_quadric_eq_mul.md#frag-5124fedd) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`IntegralPlace.flatChart_mem_intVectors`](../../../../New/Spanning/Frames/StandardLevel.lean/15-IntegralPlace.flatChart_mem_intVectors.md#frag-55b0c793) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`IntegralPlace.exists_measure_floorGroup_top`](../../../../New/Spanning/Frames/StandardLevel.lean/17-IntegralPlace.exists_measure_floorGroup_top.md#frag-7685be68) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`lintegral_shells_le`](../../../../New/Spanning/Frames/FiniteShells.lean/10-lintegral_shells_le.md#frag-7fb7aa2d) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`enorm_floorForm_le`](../../../../New/Spanning/Frames/FiniteShells.lean/16-enorm_floorForm_le.md#frag-4af5f00d) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`IntegralPlace.exists_isIntMatrix_hyperbolicBasis`](../../../../New/Spanning/Frames/StandardLevel.lean/10-IntegralPlace.exists_isIntMatrix_hyperbolicBasis.md#frag-824f6b0c) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`normDensity_indicator_eq_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/08-normDensity_indicator_eq_mul.md#frag-8de40a9e) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`IntegralPlace.flatChart_mem_intVectors`](../../../../New/Spanning/Frames/StandardLevel.lean/15-IntegralPlace.flatChart_mem_intVectors.md#frag-55b0c793) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`IntegralPlace.topEichler_mem_unitaryLevel_one`](../../../../New/Spanning/Frames/StandardLevel.lean/16-IntegralPlace.topEichler_mem_unitaryLevel_one.md#frag-39bd0604) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`IntegralPlace.exists_measure_floorGroup_top`](../../../../New/Spanning/Frames/StandardLevel.lean/17-IntegralPlace.exists_measure_floorGroup_top.md#frag-7685be68) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`gauge`](../../../../New/Spanning/Frames/StandardLevel.lean/27-gauge.md#frag-ab3f11ea) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`exists_mul_heisenbergElem_mem_unitaryLevel_iff`](../../../../New/Spanning/Frames/StandardLevel.lean/29-exists_mul_heisenbergElem_mem_unitaryLevel_iff.md#frag-c9ba464b) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`ψf_quadric_eq_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/07-f_quadric_eq_mul.md#frag-5124fedd) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`normDensity_indicator_eq_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/08-normDensity_indicator_eq_mul.md#frag-8de40a9e) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-16cfb7c2"></a>
 ## 1 · `data_normalised` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3949ff0f98c5 noted=3949ff0f98c5 -->

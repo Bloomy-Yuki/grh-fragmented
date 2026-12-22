@@ -36,7 +36,7 @@
 | 24 | [`leGramFibre_gramSectionMeasure`](24-leGramFibre_gramSectionMeasure.md) | theorem | 553–626 | — | — | ⬜ | *not described yet* |
 | 25 | [`lintegral_gramSection_le`](25-lintegral_gramSection_le.md) | theorem | 629–670 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FrameFibre.lean](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/README.md) · [ComplexPlace.lean](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/README.md) · [GramSection.lean](../GramSection.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/README.md) · [`src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/README.md) · [`src/New/Spanning/Bessel/GramSection.lean`](../GramSection.lean/README.md)
 
-**Used by files:** [SobolevBound.lean](../SobolevBound.lean/README.md)
+**Used by files:** [`src/New/Spanning/Bessel/SobolevBound.lean`](../SobolevBound.lean/README.md)
 <!-- /frag:index -->

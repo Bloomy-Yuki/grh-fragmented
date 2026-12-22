@@ -48,8 +48,8 @@ content_hash: 6937962f9d09
 
 **Used by:**
 - [`exists_rpow_neg_localPrimeSumTotal_le_norm_coeff`](../BoundAttained.lean/14-exists_rpow_neg_localPrimeSumTotal_le_norm_coeff.md#frag-24abc009) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
-- [`lossFactorCount_div_sub_one_le`](15-lossFactorCount_div_sub_one_le.md#frag-1ecc0357)
 - [`padicValNat_factorial_sub_min_le`](../Cases.lean/19-padicValNat_factorial_sub_min_le.md#frag-61502478) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`lossFactorCount_div_sub_one_le`](15-lossFactorCount_div_sub_one_le.md#frag-1ecc0357)
 <!-- /frag:links -->
 
 <a id="frag-7ed0b641"></a>

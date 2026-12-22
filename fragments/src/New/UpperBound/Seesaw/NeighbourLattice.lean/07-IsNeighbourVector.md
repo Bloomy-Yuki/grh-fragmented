@@ -43,15 +43,15 @@ content_hash: 01bbbe6a77f5
 - [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`isNeighbourVector_col_neighbourMatrix`](21-isNeighbourVector_col_neighbourMatrix.md#frag-60d85b96)
 - [`LiftsNeighbours`](../AdmissibleEvaluation.lean/10-liftVector-and-4-more.md#frag-bacb4550) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`isNeighbourVector_col_neighbourMatrix`](21-isNeighbourVector_col_neighbourMatrix.md#frag-60d85b96)
 <!-- /frag:links -->
 
 <a id="frag-580e4c5a"></a>
 ## 1 · `IsNeighbourVector` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7d26e572098e noted=7d26e572098e -->

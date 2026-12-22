@@ -52,8 +52,8 @@ content_hash: 834fdeeda390
 - [`New.Filling.exists_mul_eq_of_col_mem_range`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/03-New.Filling.exists_mul_eq_of_col_mem_range.md#frag-0d1f07ba) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`hasLevelLifts_of_col_mem`](../LinkLattice.lean/24-hasLevelLifts_of_col_mem.md#frag-0d0e6704) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`exists_lifts_linkDiscSq_le`](../LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`hasLevelLifts_of_col_mem`](../LinkLattice.lean/24-hasLevelLifts_of_col_mem.md#frag-0d0e6704) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-77c3d732"></a>

@@ -49,8 +49,8 @@ content_hash: 3b0ed583381c
 - [`orbitPoint_mem_vecsOfSize`](../Correlations.lean/19-orbitPoint_mem_vecsOfSize.md#frag-3bad672c) · `src/New/Spanning/Frames/Correlations.lean`
 
 **Used by:**
-- [`correlation_plancherel`](07-correlation_plancherel.md#frag-7aa16dbc)
 - [`Gauge.formIntegrandL1Norm_sq_le_of_char`](../Gains.lean/14-Gauge.formIntegrandL1Norm_sq_le_of_char.md#frag-7bb700a5) · `src/New/Spanning/Frames/Gains.lean`
+- [`correlation_plancherel`](07-correlation_plancherel.md#frag-7aa16dbc)
 <!-- /frag:links -->
 
 <a id="frag-0f0bc43a"></a>

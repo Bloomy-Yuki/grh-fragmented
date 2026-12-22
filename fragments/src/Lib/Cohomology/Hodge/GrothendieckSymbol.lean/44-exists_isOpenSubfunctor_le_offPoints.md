@@ -43,17 +43,17 @@ content_hash: a090b8719f5d
 - [`isOpenSubfunctor_offPoints`](../../../General/Geometry/EtaleCharts.lean/17-isOpenSubfunctor_offPoints.md#frag-d2b6b9c7) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
 **Used by:**
-- [`IsPointSum.map_eq_smul_pointClass`](46-IsPointSum.map_eq_smul_pointClass.md#frag-0bb748e6)
-- [`EtaleChart.exists_isLocalSymbol`](45-EtaleChart.exists_isLocalSymbol.md#frag-85a97e4a)
-- [`IsPointSum.map_eq_sum_pointClass`](48-IsPointSum.map_eq_sum_pointClass.md#frag-c829e8c8)
 - [`New.Variety.IsPointSum.cup_pointClass`](../FixedPointFormula.lean/26-New.Variety.IsPointSum.cup_pointClass.md#frag-ed419692) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`EtaleChart.exists_isLocalSymbol`](45-EtaleChart.exists_isLocalSymbol.md#frag-85a97e4a)
+- [`IsPointSum.map_eq_smul_pointClass`](46-IsPointSum.map_eq_smul_pointClass.md#frag-0bb748e6)
+- [`IsPointSum.map_eq_sum_pointClass`](48-IsPointSum.map_eq_sum_pointClass.md#frag-c829e8c8)
 <!-- /frag:links -->
 
 <a id="frag-374c20a8"></a>
 ## 1 · `exists_isOpenSubfunctor_le_offPoints` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a4c4218cf718 noted=a4c4218cf718 -->

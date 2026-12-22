@@ -41,7 +41,7 @@ content_hash: aeb92cf00e18
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`enorm_integral_pairKernel_cut_le`](09-enorm_integral_pairKernel_cut_le.md#frag-517b4914)
+- [`enorm_integral_pairKernel_cut_le`](09-enorm_integral_pairKernel_cut_le.md#frag-625499ed)
 - [`enorm_integral_besselKernel_le`](../../RemainingTerms/Size.lean/12-enorm_integral_besselKernel_le.md#frag-ce47f42b) · `src/New/Spanning/RemainingTerms/Size.lean`
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: aeb92cf00e18
 ## 1 · `pairKernel` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=165d0ccc6c44 noted=165d0ccc6c44 -->

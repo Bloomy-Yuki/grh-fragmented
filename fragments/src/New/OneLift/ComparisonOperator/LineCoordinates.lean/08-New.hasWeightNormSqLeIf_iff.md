@@ -49,7 +49,7 @@ content_hash: fb377da89397
 ## 1 · `New.hasWeightNormSqLeIf_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a20772936c1f noted=a20772936c1f -->

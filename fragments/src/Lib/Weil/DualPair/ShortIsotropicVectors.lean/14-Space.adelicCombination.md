@@ -43,16 +43,16 @@ content_hash: 296f1edbb679
 
 **Used by:**
 - [`Space.continuous_adelicCombination`, `Space.adelicCombination_surjective`](15-Space.continuous_adelicCombination-and-1-more.md#frag-1e6dd45d)
+- [`Space.ratVectors_le_comap_adelicCombination`](16-Space.ratVectors_le_comap_adelicCombination.md#frag-e59e175c)
 - [`Space.compactSpace_adelicPoints_quotient`](17-Space.compactSpace_adelicPoints_quotient.md#frag-1eb1df94)
 - [`Space.subspaceMean_span_range`](19-Space.subspaceMean_span_range.md#frag-9bd86d56)
-- [`Space.ratVectors_le_comap_adelicCombination`](16-Space.ratVectors_le_comap_adelicCombination.md#frag-e59e175c)
 <!-- /frag:links -->
 
 <a id="frag-ac916142"></a>
 ## 1 · `Space.adelicCombination` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d3f20550edac noted=d3f20550edac -->

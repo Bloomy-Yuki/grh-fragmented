@@ -38,28 +38,28 @@ content_hash: d620fb8d05b3
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_unit_rows_mem_tiedRows`](45-exists_unit_rows_mem_tiedRows.md#frag-112a39c7)
 - [`exists_areCoordinates_ribetGenerators`](../RibetLemma.lean/11-exists_areCoordinates_ribetGenerators.md#frag-137c8498) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`exists_mem_fittingIdeal_character`](42-exists_mem_fittingIdeal_character.md#frag-314c96c9)
-- [`nonempty_characterRows`](47-nonempty_characterRows.md#frag-5d6617f5)
-- [`CharacterRows`](44-CharacterRows.md#frag-913687e8)
-- [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-a9a0e690) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
 - [`exists_smul_eq_zero_of_mem_ribetCocyclesIn`](../RibetLemma.lean/16-exists_smul_eq_zero_of_mem_ribetCocyclesIn.md#frag-dda601d8) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-a9a0e690) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`exists_mem_fittingIdeal_character`](42-exists_mem_fittingIdeal_character.md#frag-b2194a0c)
+- [`CharacterRows`](44-CharacterRows.md#frag-913687e8)
+- [`exists_unit_rows_mem_tiedRows`](45-exists_unit_rows_mem_tiedRows.md#frag-49b1e084)
+- [`nonempty_characterRows`](47-nonempty_characterRows.md#frag-5d6617f5)
 - [`det_polyAction_rowValue`](../RibetLemma.lean/03-det_polyAction_rowValue.md#frag-08ff21b0) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`coordRows_gen_sub_single_mem_tiedRows`](26-coordRows_gen_sub_single_mem_tiedRows.md#frag-550c8a2a)
-- [`exists_tiedRows_addVal_det_le`](38-exists_tiedRows_addVal_det_le.md#frag-63caea2b)
-- [`coordRows_cocycle_mem_tiedRows`](25-coordRows_cocycle_mem_tiedRows.md#frag-72885590)
-- [`polyAction_rowValue_normaliserRow`](30-polyAction_rowValue_normaliserRow.md#frag-76cf4f3f)
-- [`C_det_linearCombination_mem`](../RibetLemma.lean/07-C_det_linearCombination_mem.md#frag-7d2736ac) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`coordRows_tau_sub_mem_tiedRows`](29-coordRows_tau_sub_mem_tiedRows.md#frag-7d4e63a4)
-- [`exists_mem_tiedRows_polyActionAtZero_eq`](36-exists_mem_tiedRows_polyActionAtZero_eq.md#frag-87bb767a)
-- [`isCharacterCocycle_of_tiedRows`](39-isCharacterCocycle_of_tiedRows.md#frag-88cd142c)
-- [`exists_traceIdeal_multiplier_eq_sum_det`](../RibetLemma.lean/09-exists_traceIdeal_multiplier_eq_sum_det.md#frag-993bdbf1) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`tie_mem_map_tiedRows`](41-tie_mem_map_tiedRows.md#frag-a50d6c08)
 - [`exists_mulVec_eq_add_mul_of_mem_tiedRows`](../RibetLemma.lean/04-exists_mulVec_eq_add_mul_of_mem_tiedRows.md#frag-afebcad2) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`sub_one_smul_normaliserRow_mem_tiedRows`](31-sub_one_smul_normaliserRow_mem_tiedRows.md#frag-b88ea30b)
+- [`C_det_linearCombination_mem`](../RibetLemma.lean/07-C_det_linearCombination_mem.md#frag-7d2736ac) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`exists_traceIdeal_multiplier_eq_sum_det`](../RibetLemma.lean/09-exists_traceIdeal_multiplier_eq_sum_det.md#frag-993bdbf1) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
 - [`polyAction_rowValue_coordRows_of_areCoordinates`](24-polyAction_rowValue_coordRows_of_areCoordinates-and-2-more.md#frag-cbb7d0af)
+- [`coordRows_cocycle_mem_tiedRows`](25-coordRows_cocycle_mem_tiedRows.md#frag-72885590)
+- [`coordRows_gen_sub_single_mem_tiedRows`](26-coordRows_gen_sub_single_mem_tiedRows.md#frag-550c8a2a)
 - [`coordRows_linearCombination_mem_tiedRows`](27-coordRows_linearCombination_mem_tiedRows.md#frag-d8170117)
+- [`coordRows_tau_sub_mem_tiedRows`](29-coordRows_tau_sub_mem_tiedRows.md#frag-7d4e63a4)
+- [`polyAction_rowValue_normaliserRow`](30-polyAction_rowValue_normaliserRow.md#frag-76cf4f3f)
+- [`sub_one_smul_normaliserRow_mem_tiedRows`](31-sub_one_smul_normaliserRow_mem_tiedRows.md#frag-b88ea30b)
+- [`exists_mem_tiedRows_polyActionAtZero_eq`](36-exists_mem_tiedRows_polyActionAtZero_eq.md#frag-87bb767a)
+- [`exists_tiedRows_addVal_det_le`](38-exists_tiedRows_addVal_det_le.md#frag-63caea2b)
+- [`isCharacterCocycle_of_tiedRows`](39-isCharacterCocycle_of_tiedRows.md#frag-88cd142c)
+- [`tie_mem_map_tiedRows`](41-tie_mem_map_tiedRows.md#frag-a50d6c08)
 <!-- /frag:links -->
 
 <a id="frag-781d2ae2"></a>

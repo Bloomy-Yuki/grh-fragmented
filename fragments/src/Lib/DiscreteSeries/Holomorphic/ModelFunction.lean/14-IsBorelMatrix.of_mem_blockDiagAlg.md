@@ -46,7 +46,7 @@ content_hash: 4531f9f0ce0f
 ## 1 · `IsBorelMatrix.of_mem_blockDiagAlg` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ef7187a8f467 noted=ef7187a8f467 -->

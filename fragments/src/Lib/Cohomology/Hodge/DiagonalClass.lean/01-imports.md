@@ -37,15 +37,14 @@ content_hash: 43032aa99fc7
 
 **Depends on:**
 - [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`](../GrothendieckSymbol.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-7024ccf8"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d0eb19659ebf noted=d0eb19659ebf -->
@@ -56,10 +55,7 @@ import Lib.Cohomology.Hodge.GrothendieckSymbol
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-e33b5de3"></a>

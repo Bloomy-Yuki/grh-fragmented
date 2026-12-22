@@ -42,28 +42,28 @@ content_hash: d5d4ee1547c7
 - [`RealPlace.subframeIndex`](19-RealPlace.subframeIndex.md#frag-076b2876)
 
 **Used by:**
-- [`conjTranspose_subframeCols_mul_J₁_mul_eq`](28-conjTranspose_subframeCols_mul_J1_mul_eq.md#frag-2ec2ee8d)
-- [`RealPlace.IsNegativeBasis.volumeRatio_eq`](23-RealPlace.IsNegativeBasis.volumeRatio_eq.md#frag-3686aa95)
-- [`RealPlace.exists_common_vector_of_normOnePairOccursFrom`](38-RealPlace.exists_common_vector_of_normOnePairOccursFrom.md#frag-44248382)
-- [`RealPlace.frameCols_mul_mul_subframeCols`, `RealPlace.inclMatrix_mul_dualProducts`](25-RealPlace.inclMatrix_mul_dualProducts-and-1-more.md#frag-45b82616)
-- [`norm_det_mul_le_volumeRatio`](36-norm_det_mul_le_volumeRatio.md#frag-55828173)
-- [`RealPlace.imageBasis`](34-RealPlace.imageBasis-and-1-more.md#frag-70219aeb)
-- [`isNegativeBasis`](29-isNegativeBasis.md#frag-d7da1419)
 - [`RealPlace.IsNegativeBasis`](22-RealPlace.IsNegativeBasis.md#frag-e0d8c634)
+- [`RealPlace.IsNegativeBasis.volumeRatio_eq`](23-RealPlace.IsNegativeBasis.volumeRatio_eq.md#frag-f5d6a8ac)
+- [`RealPlace.frameCols_mul_mul_subframeCols`, `RealPlace.inclMatrix_mul_dualProducts`](25-RealPlace.inclMatrix_mul_dualProducts-and-1-more.md#frag-45b82616)
+- [`conjTranspose_subframeCols_mul_J₁_mul_eq`](28-conjTranspose_subframeCols_mul_J1_mul_eq.md#frag-2ec2ee8d)
+- [`isNegativeBasis`](29-isNegativeBasis.md#frag-d7da1419)
 - [`apply_eq_frameVector_dotProduct`](31-apply_eq_frameVector_dotProduct.md#frag-fdbefd50)
-- [`RealPlace.norm_det_subframeBlock`](39-RealPlace.norm_det_subframeBlock.md#frag-03af1648)
-- [`kernelBound`](../SchurOrbit.lean/10-initialIsotropicIndex-and-3-more.md#frag-07424f15) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`HasCellRank.norm_det_subframeBlock`](../SchurOrbit.lean/08-HasCellRank.norm_det_subframeBlock.md#frag-126a7be5) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`RealPlace.differenceX₀_eq_add`](37-RealPlace.differenceX0_eq_add.md#frag-134f5b53)
+- [`RealPlace.imageBasis`](34-RealPlace.imageBasis-and-1-more.md#frag-70219aeb)
+- [`norm_det_mul_le_volumeRatio`](36-norm_det_mul_le_volumeRatio.md#frag-55828173)
+- [`RealPlace.exists_common_vector_of_normOnePairOccursFrom`](38-RealPlace.exists_common_vector_of_normOnePairOccursFrom.md#frag-44248382)
 - [`RealPlace.dualProducts`](24-RealPlace.dualProducts.md#frag-33c8e085)
-- [`RealPlace.exists_majorant_volumeRatio_inv_pow`](43-RealPlace.exists_majorant_volumeRatio_inv_pow.md#frag-396890c7)
-- [`norm_det_le`](32-norm_det_le.md#frag-4a8713c3)
-- [`norm_last_sq_le`](42-norm_last_sq_le.md#frag-6b7dbd9b)
 - [`RealPlace.exists_isTriangularBasis`](27-RealPlace.exists_isTriangularBasis.md#frag-79087de3)
-- [`HasCellRank.exists_majorant_lintegral_le_kernelBound`](../SchurOrbit.lean/20-HasCellRank.exists_majorant_lintegral_le_kernelBound.md#frag-b0d85ce1) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`HasCellRank.det_subframeBlock_ne_zero`](../SchurOrbit.lean/16-HasCellRank.det_subframeBlock_ne_zero.md#frag-cc64595b) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`norm_det_le`](32-norm_det_le.md#frag-4a8713c3)
+- [`RealPlace.differenceX₀_eq_add`](37-RealPlace.differenceX0_eq_add.md#frag-21357c66)
+- [`RealPlace.norm_det_subframeBlock`](39-RealPlace.norm_det_subframeBlock.md#frag-03af1648)
 - [`norm_last_le`](40-norm_last_le.md#frag-d1e82e8d)
 - [`norm_last_sq_eq_one_add_dotProduct_differenceX₀`](41-norm_last_sq_eq_one_add_dotProduct_differenceX0.md#frag-e8e5114a)
+- [`norm_last_sq_le`](42-norm_last_sq_le.md#frag-6b7dbd9b)
+- [`RealPlace.exists_majorant_volumeRatio_inv_pow`](43-RealPlace.exists_majorant_volumeRatio_inv_pow.md#frag-8510b8d3)
+- [`HasCellRank.norm_det_subframeBlock`](../SchurOrbit.lean/08-HasCellRank.norm_det_subframeBlock.md#frag-126a7be5) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`kernelBound`](../SchurOrbit.lean/10-initialIsotropicIndex-and-3-more.md#frag-07424f15) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`HasCellRank.det_subframeBlock_ne_zero`](../SchurOrbit.lean/16-HasCellRank.det_subframeBlock_ne_zero.md#frag-cc64595b) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`HasCellRank.exists_majorant_lintegral_le_kernelBound`](../SchurOrbit.lean/20-HasCellRank.exists_majorant_lintegral_le_kernelBound.md#frag-b0d85ce1) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 <!-- /frag:links -->
 
 <a id="frag-8aabcff0"></a>

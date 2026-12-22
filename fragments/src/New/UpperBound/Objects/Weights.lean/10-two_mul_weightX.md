@@ -46,16 +46,16 @@ content_hash: 4378eca89e5b
 - [`t_odd`](../../../Reduction/Data/Magnitudes.lean/32-t_odd.md#frag-e4ab4bb3) · `src/New/Reduction/Data/Magnitudes.lean`
 
 **Used by:**
+- [`weightX_eq`](19-weightX_eq.md#frag-eb2da507)
 - [`two_mul_weightY`](27-twiceBlockEntry_n_sub_one-and-4-more.md#frag-408fba74)
 - [`branchExponent_eq`](35-branchExponent_eq.md#frag-98a70f5c)
-- [`weightX_eq`](19-weightX_eq.md#frag-eb2da507)
 <!-- /frag:links -->
 
 <a id="frag-4018f585"></a>
 ## 1 · `two_mul_weightX` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=15e4e20fda93 noted=15e4e20fda93 -->

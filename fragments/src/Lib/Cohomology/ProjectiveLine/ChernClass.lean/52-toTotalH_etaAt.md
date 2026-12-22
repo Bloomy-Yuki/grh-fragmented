@@ -49,15 +49,15 @@ content_hash: 0f5317373015
 - [`pullbackAlong_of`](../../Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-a42fda3c) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
-- [`etaAt_naturality`](54-etaAt_naturality.md#frag-2fb61a2d)
 - [`comp_etaAt`](53-comp_etaAt.md#frag-9580504b)
+- [`etaAt_naturality`](54-etaAt_naturality.md#frag-2fb61a2d)
 <!-- /frag:links -->
 
 <a id="frag-489e3c82"></a>
 ## 1 · `toTotalH_etaAt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f43044555c34 noted=f43044555c34 -->

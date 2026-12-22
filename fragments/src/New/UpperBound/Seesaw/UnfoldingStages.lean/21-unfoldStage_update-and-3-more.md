@@ -57,11 +57,11 @@ content_hash: 4a68fce9b01d
 - [`unfoldStep_rat_mul`](../../../../Lib/Weil/Periods/ConstantTerm.lean/36-unfoldStep_rat_mul.md#frag-2faacdcb) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 
 **Used by:**
-- [`unfoldStage_eq_zero_of_scalingGenerator`](35-unfoldStage_eq_zero_of_scalingGenerator.md#frag-7bc0094d)
 - [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](../SeesawIdentity.lean/16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`exists_unfoldStageOn_even_eq_sourceFn`](25-exists_unfoldStageOn_even_eq_sourceFn.md#frag-270b2449)
-- [`exists_unfoldStage_eq_algFormCoeff_of_sourceFn`](24-exists_unfoldStage_eq_algFormCoeff_of_sourceFn.md#frag-71fd4f26)
+- [`unfoldStage_eq_zero_of_scalingGenerator`](35-unfoldStage_eq_zero_of_scalingGenerator.md#frag-7bc0094d)
 - [`integral_unfoldStageOn`](22-integral_unfoldStageOn.md#frag-afe49671)
+- [`exists_unfoldStage_eq_algFormCoeff_of_sourceFn`](24-exists_unfoldStage_eq_algFormCoeff_of_sourceFn.md#frag-71fd4f26)
+- [`exists_unfoldStageOn_even_eq_sourceFn`](25-exists_unfoldStageOn_even_eq_sourceFn.md#frag-270b2449)
 <!-- /frag:links -->
 
 <a id="frag-29a46dbe"></a>

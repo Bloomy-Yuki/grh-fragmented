@@ -40,15 +40,15 @@ content_hash: 3c6f3d270c5e
 - [`valRingBelow`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`existsUnique_unramified_char`](22-existsUnique_unramified_char.md#frag-b6e2e02a)
 - [`valuation_smul_div_sub_lt_one`](../../Local/ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-f1528acf) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`existsUnique_unramified_char`](22-existsUnique_unramified_char.md#frag-b6e2e02a)
 <!-- /frag:links -->
 
 <a id="frag-472a1eb7"></a>
 ## 1 · `valuation_residueCard_lt_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4e358095b1bd noted=4e358095b1bd -->

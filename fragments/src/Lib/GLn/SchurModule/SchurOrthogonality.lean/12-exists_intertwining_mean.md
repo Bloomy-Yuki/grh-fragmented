@@ -39,9 +39,9 @@ content_hash: 17f1e82dcd9d
 - [`New.DiscreteSeries.integrable_of_compactSpace`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-215396b9) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`schur_orthogonality`](15-schur_orthogonality.md#frag-81679c87)
-- [`kTypeChar_diagTorusK_eq_trace_schur`](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/32-kTypeChar_diagTorusK_eq_trace_schur.md#frag-a6012c8a) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`integral_algFormCoeff_blockEmb`](../../../Adelic/AutomorphicForms/BlockPeriods.lean/06-integral_algFormCoeff_blockEmb.md#frag-b823f997) · `src/Lib/Adelic/AutomorphicForms/BlockPeriods.lean`
+- [`kTypeChar_diagTorusK_eq_trace_schur`](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/32-kTypeChar_diagTorusK_eq_trace_schur.md#frag-a6012c8a) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`schur_orthogonality`](15-schur_orthogonality.md#frag-81679c87)
 <!-- /frag:links -->
 
 <a id="frag-85f90d69"></a>

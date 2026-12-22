@@ -46,10 +46,10 @@ content_hash: e6da83c9d536
 - [`card_rowIndex_sum_fin`](../../../UpperBound/Objects/Rows.lean/31-card_rowIndex_sum_fin.md#frag-07cb53f2) · `src/New/UpperBound/Objects/Rows.lean`
 
 **Used by:**
-- [`normSqAt_glue_le`](43-normSqAt_glue_le.md#frag-0acd3f44)
 - [`classAut_gluingLevel_eq_bot`](13-classAut_gluingLevel_eq_bot.md#frag-72072e77)
-- [`comparisonOp_mem_integralForms`](../../LiftVolumeHeight.lean/17-comparisonOp_mem_integralForms.md#frag-0c75466a) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`normSqAt_glue_le`](43-normSqAt_glue_le.md#frag-0acd3f44)
 - [`weylNormSq_evalForm_productForm_le`](41-weylNormSq_evalForm_productForm_le.md#frag-6ad78873)
+- [`comparisonOp_mem_integralForms`](../../LiftVolumeHeight.lean/17-comparisonOp_mem_integralForms.md#frag-0c75466a) · `src/New/OneLift/LiftVolumeHeight.lean`
 <!-- /frag:links -->
 
 <a id="frag-babadbf2"></a>

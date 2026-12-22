@@ -46,12 +46,12 @@ content_hash: 47c0184f12bc
 - [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
+- [`lerayHirsch.devissage`](13-lerayHirsch.devissage.md#frag-d8ab8388)
 - [`isClosedClass_isLerayHirschBasis`](14-isClosedClass_isLerayHirschBasis.md#frag-0d2bc276)
 - [`isLerayHirschBasis_of_reprBy`](16-isLerayHirschBasis_of_reprBy.md#frag-6c7a894f)
-- [`isFiniteLerayHirsch_of_shortExact`](../../PadicComparison/Duality/LineIntegration.lean/26-isFiniteLerayHirsch_of_shortExact.md#frag-7d7c7878) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`hasLineFormula_of_lerayHirsch_ne_zero`](../ProjectiveLine/ConstantLineFormula.lean/14-hasLineFormula_of_lerayHirsch_ne_zero.md#frag-91d68b19) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`lerayHirsch.devissage`](13-lerayHirsch.devissage.md#frag-d8ab8388)
 - [`isFiniteLerayHirsch_principal_open`](../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-ff996b0c) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isFiniteLerayHirsch_of_shortExact`](../../PadicComparison/Duality/LineIntegration.lean/26-isFiniteLerayHirsch_of_shortExact.md#frag-7d7c7878) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-4671c19a"></a>

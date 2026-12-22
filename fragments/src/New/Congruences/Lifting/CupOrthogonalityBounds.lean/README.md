@@ -34,7 +34,7 @@
 | 22 | [`FitsWindows.neg_add_le_of_opposite`](22-FitsWindows.neg_add_le_of_opposite.md) | lemma | 545–554 | — | — | ⬜ | *not described yet* |
 | 23 | [`hasCupExponent_of_isTameType`](23-hasCupExponent_of_isTameType.md) | lemma | 557–636 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [IntegralPowerSeries.lean](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/README.md) · [CutExponentBounds.lean](../CutExponentBounds.lean/README.md) · [FewLowJumps.lean](../FewLowJumps.lean/README.md) · [TameCharts.lean](../TameCharts.lean/README.md)
+**Uses files:** [`src/Lib/General/Algebra/IntegralPowerSeries.lean`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/README.md) · [`src/New/Congruences/Lifting/CutExponentBounds.lean`](../CutExponentBounds.lean/README.md) · [`src/New/Congruences/Lifting/FewLowJumps.lean`](../FewLowJumps.lean/README.md) · [`src/New/Congruences/Lifting/TameCharts.lean`](../TameCharts.lean/README.md)
 
-**Used by files:** [CrystallineCocycles.lean](../../LocalLoss/CrystallineCocycles.lean/README.md)
+**Used by files:** [`src/New/Congruences/LocalLoss/CrystallineCocycles.lean`](../../LocalLoss/CrystallineCocycles.lean/README.md)
 <!-- /frag:index -->

@@ -18,7 +18,7 @@
 | 6 | [`norm_le_one_of_mapsTo_lattice`](06-norm_le_one_of_mapsTo_lattice.md) | lemma | 131–144 | — | — | ⬜ | *not described yet* |
 | 7 | [`exists_rescale_twistedTranslate_eq_theta_pow_mul`](07-exists_rescale_twistedTranslate_eq_theta_pow_mul.md) | lemma | 147–177 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [IntegralSections.lean](../IntegralSections.lean/README.md)
+**Uses files:** [`src/Lib/CM/Integrality/IntegralSections.lean`](../IntegralSections.lean/README.md)
 
-**Used by files:** [ChowlaSelberg.lean](../../ChowlaSelberg.lean/README.md) · [InseparableDegree.lean](../../FormalGroup/InseparableDegree.lean/README.md) · [LogTheta.lean](../LogTheta.lean/README.md)
+**Used by files:** [`src/Lib/CM/ChowlaSelberg.lean`](../../ChowlaSelberg.lean/README.md) · [`src/Lib/CM/FormalGroup/InseparableDegree.lean`](../../FormalGroup/InseparableDegree.lean/README.md) · [`src/Lib/CM/Integrality/LogTheta.lean`](../LogTheta.lean/README.md)
 <!-- /frag:index -->

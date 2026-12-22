@@ -42,15 +42,15 @@ content_hash: 56ad8b4202a7
 - [`colLattice_le`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/37-colLattice_le.md#frag-a9b72644) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`exists_saturatedLattice_encard_rowVanishesModPiN_le`](../LatticesOfCorank.lean/17-exists_saturatedLattice_encard_rowVanishesModPiN_le.md#frag-3d7b9ab8) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 - [`_root_.New.IsValuationPair.exists_square_colLattice_eq`](15-_root_.New.IsValuationPair.exists_square_colLattice_eq.md#frag-751929bc)
+- [`exists_saturatedLattice_encard_rowVanishesModPiN_le`](../LatticesOfCorank.lean/17-exists_saturatedLattice_encard_rowVanishesModPiN_le.md#frag-3d7b9ab8) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 <!-- /frag:links -->
 
 <a id="frag-194bed01"></a>
 ## 1 · `colLattice_mul_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d02ad4c2e25f noted=d02ad4c2e25f -->

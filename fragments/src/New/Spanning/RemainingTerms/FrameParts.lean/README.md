@@ -41,7 +41,7 @@
 | 29 | [`frameModulus_mem_integralAdeles_of_isIntegral`](29-frameModulus_mem_integralAdeles_of_isIntegral.md) | lemma | 706–716 | — | — | ⬜ | *not described yet* |
 | 30 | [`IsNear.genIndex_frameModulus_le`](30-IsNear.genIndex_frameModulus_le.md) | lemma | 719–744 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Data.lean](../Data.lean/README.md) · [FrameCount.lean](../FrameCount.lean/README.md)
+**Uses files:** [`src/New/Spanning/RemainingTerms/Data.lean`](../Data.lean/README.md) · [`src/New/Spanning/RemainingTerms/FrameCount.lean`](../FrameCount.lean/README.md)
 
-**Used by files:** [FramesOverLattice.lean](../FramesOverLattice.lean/README.md) · [SchurOrbit.lean](../SchurOrbit.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/FramesOverLattice.lean`](../FramesOverLattice.lean/README.md) · [`src/New/Spanning/RemainingTerms/SchurOrbit.lean`](../SchurOrbit.lean/README.md)
 <!-- /frag:index -->

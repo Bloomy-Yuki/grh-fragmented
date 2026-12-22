@@ -47,7 +47,7 @@ content_hash: 78757fabd7c5
 ## 1 · `instance {S : Filling E 𝔰} {c : S.Classes} : Countable (S.c…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=16286fa4e9d0 noted=16286fa4e9d0 -->

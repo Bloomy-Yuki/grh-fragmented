@@ -39,17 +39,17 @@ content_hash: dd3f6feb1957
 - [`detPow`](06-BasisTableau-and-9-more.md#frag-e1d0d9c3)
 
 **Used by:**
+- [`schur_mul_left`](../SchurMatrix.lean/24-schur_mul_left.md#frag-ed62e48f) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
+- [`schur_squarePart_mulVec`](../WeylKernel.lean/08-schur_squarePart_mulVec.md#frag-d27f4988) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 - [`toPoly_weylEval`](../WeylKernel.lean/18-toPoly_weylEval.md#frag-1abc9097) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 - [`letterPoly_schur_inclMatrix_mulVec`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/03-letterPoly_schur_inclMatrix_mulVec.md#frag-2071d361) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`schur_squarePart_mulVec`](../WeylKernel.lean/08-schur_squarePart_mulVec.md#frag-d27f4988) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
-- [`schur_mul_left`](../SchurMatrix.lean/24-schur_mul_left.md#frag-ed62e48f) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 <!-- /frag:links -->
 
 <a id="frag-6f967619"></a>
 ## 1 · `detPow_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=17e635ebd727 noted=17e635ebd727 -->

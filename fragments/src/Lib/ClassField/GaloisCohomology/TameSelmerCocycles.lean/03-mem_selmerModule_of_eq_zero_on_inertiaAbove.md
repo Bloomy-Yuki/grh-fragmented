@@ -45,9 +45,9 @@ content_hash: 9757884df936
 - [`mem_obeying`](../../../General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-e693aef7) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 
 **Used by:**
+- [`mem_selmerModule_of_subset`](04-mem_selmerModule_of_subset.md#frag-a6b04799)
 - [`IsTameGeneratorFamily.mem_selmerModule_of_tame_eq_zero`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/09-IsTameGeneratorFamily.mem_selmerModule_of_tame_eq_zero.md#frag-343aaeea) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
 - [`mem_selmerModule_erase`](../../../../New/Congruences/Selmer/Count.lean/09-mem_selmerModule_erase.md#frag-4a2f5bb5) · `src/New/Congruences/Selmer/Count.lean`
-- [`mem_selmerModule_of_subset`](04-mem_selmerModule_of_subset.md#frag-a6b04799)
 - [`selmerModule_inf_ker_le`](../../../../New/Congruences/Selmer/Descent.lean/10-selmerModule_inf_ker_le.md#frag-b55cb524) · `src/New/Congruences/Selmer/Descent.lean`
 - [`divisibleSelmerLength_le_divisibleLength`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/05-divisibleSelmerLength_le_divisibleLength.md#frag-eb40d067) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->

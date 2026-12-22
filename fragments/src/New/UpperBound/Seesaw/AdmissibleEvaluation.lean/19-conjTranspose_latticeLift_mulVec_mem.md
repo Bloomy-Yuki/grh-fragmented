@@ -58,7 +58,7 @@ content_hash: 4895b4a6b41c
 ## 1 · `conjTranspose_latticeLift_mulVec_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0a59f2747f5d noted=0a59f2747f5d -->

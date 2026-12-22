@@ -52,7 +52,7 @@ content_hash: 009bd931b4f0
 ## 1 · `New.G.inlLine_snd_mem_principalLevel_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8f9c3206a5c2 noted=8f9c3206a5c2 -->

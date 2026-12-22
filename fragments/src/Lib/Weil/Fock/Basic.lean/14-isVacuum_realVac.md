@@ -47,18 +47,18 @@ content_hash: 99af6f0fa7f1
 - [`integral_exp_holomorphicCoord`](13-integral_exp_holomorphicCoord.md#frag-baf89eb0)
 
 **Used by:**
-- [`MixedModel.exists_fockMoment_slice_le`](../../MixedModel/FockSections.lean/03-MixedModel.exists_fockMoment_slice_le.md#frag-139b2f4a) · `src/Lib/Weil/MixedModel/FockSections.lean`
-- [`exists_tendsto_fockMoment`](../WeightedNorms.lean/17-exists_tendsto_fockMoment.md#frag-22221df9) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`map_negSource_modDatum`](../../DualPair/KernelLaws.lean/20-map_negSource_modDatum.md#frag-58801846) · `src/Lib/Weil/DualPair/KernelLaws.lean`
-- [`thetaSmall`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/02-thetaSmall.md#frag-ceb43363) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 - [`smul_one_sub_partialKernelOp_apply`](../WeightedNorms.lean/15-smul_one_sub_partialKernelOp_apply.md#frag-cf57c1d6) · `src/Lib/Weil/Fock/WeightedNorms.lean`
+- [`exists_tendsto_fockMoment`](../WeightedNorms.lean/17-exists_tendsto_fockMoment.md#frag-22221df9) · `src/Lib/Weil/Fock/WeightedNorms.lean`
+- [`MixedModel.exists_fockMoment_slice_le`](../../MixedModel/FockSections.lean/03-MixedModel.exists_fockMoment_slice_le.md#frag-139b2f4a) · `src/Lib/Weil/MixedModel/FockSections.lean`
+- [`thetaSmall`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/02-thetaSmall.md#frag-ceb43363) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 <!-- /frag:links -->
 
 <a id="frag-b2b56be4"></a>
 ## 1 · `isVacuum_realVac` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c4a0379dc70f noted=c4a0379dc70f -->

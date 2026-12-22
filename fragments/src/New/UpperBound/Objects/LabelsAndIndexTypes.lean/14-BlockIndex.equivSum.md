@@ -48,7 +48,7 @@ content_hash: a07bec4d44e4
 ## 1 · `BlockIndex.equivSum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=071f5a0cf7d2 noted=071f5a0cf7d2 -->

@@ -53,7 +53,7 @@ content_hash: c13ce78a2f49
 ## 1 · `blockOf_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5af00fcdf62d noted=5af00fcdf62d -->

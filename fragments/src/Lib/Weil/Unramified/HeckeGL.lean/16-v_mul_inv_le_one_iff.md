@@ -46,9 +46,9 @@ content_hash: 30e7035379dc
 - [`v_uniformizer_inv_mul_le_one_iff`](../../../Adelic/Adeles/IdeleModulus.lean/08-v_uniformizer_inv_mul_le_one_iff-and-1-more.md#frag-f13257ba) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 
 **Used by:**
-- [`sum_heckePolyCoeff_mul_ite_integral_eq`](../HeckeTransfer.lean/10-sum_heckePolyCoeff_mul_ite_integral_eq.md#frag-1e8830af) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`mem_partialCosets_iff_residueKer`](../../../LocalGL/Iwahori/HeckeDegrees.lean/16-mem_partialCosets_iff_residueKer.md#frag-25f13855) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`mul_inv_mem_localIntGL_iff`](17-mul_inv_mem_localIntGL_iff.md#frag-4d79a454)
+- [`sum_heckePolyCoeff_mul_ite_integral_eq`](../HeckeTransfer.lean/10-sum_heckePolyCoeff_mul_ite_integral_eq.md#frag-1e8830af) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 <!-- /frag:links -->
 
 <a id="frag-efa4ebf5"></a>

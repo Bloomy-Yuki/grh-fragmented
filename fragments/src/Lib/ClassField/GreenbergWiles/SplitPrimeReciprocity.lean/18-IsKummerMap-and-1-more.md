@@ -45,11 +45,11 @@ content_hash: b0547d6e86e1
 - [`SplitPlaces.liftToSubgroup`](../SelmerLevels.lean/19-SplitPlaces.liftToSubgroup.md#frag-cba3fc81) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 
 **Used by:**
-- [`IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_zero`](26-IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_z.md#frag-200383e8)
-- [`IsLargeLevel.SplitPlaces.sum_ord_smul_kummer_frob_eq_zero`](25-IsLargeLevel.SplitPlaces.sum_ord_smul_kummer_frob_eq_zero.md#frag-35d7bf1c)
 - [`kummer_conj_liftToFixedField`](19-kummer_conj_liftToFixedField.md#frag-4856c566)
-- [`IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_valuation`](27-IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_v.md#frag-5d501e33)
 - [`IsLargeLevel.SplitPlaces.kummer_frob_liftToFixedField`](20-IsLargeLevel.SplitPlaces.kummer_frob_liftToFixedField.md#frag-881332fb)
+- [`IsLargeLevel.SplitPlaces.sum_ord_smul_kummer_frob_eq_zero`](25-IsLargeLevel.SplitPlaces.sum_ord_smul_kummer_frob_eq_zero.md#frag-35d7bf1c)
+- [`IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_zero`](26-IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_z.md#frag-200383e8)
+- [`IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_valuation`](27-IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_v.md#frag-5d501e33)
 - [`IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_sum_symbol_mul_eq_zero`](28-IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_s.md#frag-bde9d5fc)
 - [`IsLargeLevel.SplitPlaces.exists_powerResidueSymbols`](30-IsLargeLevel.SplitPlaces.exists_powerResidueSymbols.md#frag-f618436f)
 <!-- /frag:links -->

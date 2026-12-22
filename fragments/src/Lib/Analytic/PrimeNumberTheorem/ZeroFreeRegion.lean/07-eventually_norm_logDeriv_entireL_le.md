@@ -48,7 +48,7 @@ content_hash: b8e48a418828
 ## 1 · `eventually_norm_logDeriv_entireL_le` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9053b61465c1 noted=9053b61465c1 -->

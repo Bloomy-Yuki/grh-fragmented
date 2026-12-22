@@ -69,7 +69,7 @@
 | 57 | [`card_levelModulus_residueRing`](57-card_levelModulus_residueRing.md) | lemma | 1206–1215 | — | — | ⬜ | *not described yet* |
 | 58 | [`card_GL_levelModulus`](58-card_GL_levelModulus.md) | lemma | 1218–1233 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [AutomorphicAsAlgebraic.lean](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/README.md) · [TameModulus.lean](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/README.md) · [Dual.lean](../../../../Lib/GLn/Dual.lean/README.md) · [LevelModulus.lean](../../../../Lib/General/Algebra/LevelModulus.lean/README.md) · [HeckeTransfer.lean](../../../../Lib/Weil/Unramified/HeckeTransfer.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/README.md) · [`src/Lib/ClassField/HeckeCharacter/TameModulus.lean`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/README.md) · [`src/Lib/GLn/Dual.lean`](../../../../Lib/GLn/Dual.lean/README.md) · [`src/Lib/General/Algebra/LevelModulus.lean`](../../../../Lib/General/Algebra/LevelModulus.lean/README.md) · [`src/Lib/Weil/Unramified/HeckeTransfer.lean`](../../../../Lib/Weil/Unramified/HeckeTransfer.lean/README.md)
 
-**Used by files:** [VectorKernel.lean](../../../Determinant/Norms/VectorKernel.lean/README.md) · [BottomOfTower.lean](../../../OneLift/FalseLifts/BottomOfTower.lean/README.md) · [TestedForms.lean](../../../OneLift/TestedForms.lean/README.md) · [Rows.lean](../Rows.lean/README.md)
+**Used by files:** [`src/New/Determinant/Norms/VectorKernel.lean`](../../../Determinant/Norms/VectorKernel.lean/README.md) · [`src/New/OneLift/FalseLifts/BottomOfTower.lean`](../../../OneLift/FalseLifts/BottomOfTower.lean/README.md) · [`src/New/OneLift/TestedForms.lean`](../../../OneLift/TestedForms.lean/README.md) · [`src/New/UpperBound/Objects/Rows.lean`](../Rows.lean/README.md)
 <!-- /frag:index -->

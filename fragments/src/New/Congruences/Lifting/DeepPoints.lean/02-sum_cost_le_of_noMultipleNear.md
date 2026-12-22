@@ -44,8 +44,8 @@ content_hash: e6fd9acb38b9
 - [`NoMultipleNear.eq_zero_of_dvd`](../SidePoints.lean/05-NoMultipleNear.eq_zero_of_dvd.md#frag-593e2c91) · `src/New/Congruences/Lifting/SidePoints.lean`
 
 **Used by:**
-- [`SidePairing.isScaledCupCoboundary_of_killsCokernel`](13-SidePairing.isScaledCupCoboundary_of_killsCokernel.md#frag-4b764654)
 - [`pointsOver_nonempty_of_noMultipleNear`](05-pointsOver_nonempty_of_noMultipleNear.md#frag-5a084f1a)
+- [`SidePairing.isScaledCupCoboundary_of_killsCokernel`](13-SidePairing.isScaledCupCoboundary_of_killsCokernel.md#frag-4b764654)
 <!-- /frag:links -->
 
 <a id="frag-7db8c517"></a>

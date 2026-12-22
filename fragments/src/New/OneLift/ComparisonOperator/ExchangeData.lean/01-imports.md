@@ -35,16 +35,17 @@ content_hash: 17c0cfcaade8
 <!-- frag:links -->
 **Source:** [`src/New/OneLift/ComparisonOperator/ExchangeData.lean` L2–75](../../../../../../src/New/OneLift/ComparisonOperator/ExchangeData.lean#L2-L75) · **File overview:** [ExchangeData.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Weil/DualPair/HolomorphicData.lean`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/README.md)
+- [`src/New/OneLift/HeckeValues/CharacterLift.lean`](../../HeckeValues/CharacterLift.lean/README.md)
+- [`src/New/UpperBound/Objects/Rows.lean`](../../../UpperBound/Objects/Rows.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-6478f4fd"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f8d03243a7a5 noted=f8d03243a7a5 -->
@@ -57,10 +58,7 @@ import New.UpperBound.Objects.Rows
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-e3a1f2d9"></a>

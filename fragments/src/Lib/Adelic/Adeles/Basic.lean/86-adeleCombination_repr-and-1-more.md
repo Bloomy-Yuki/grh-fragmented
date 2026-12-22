@@ -42,10 +42,10 @@ content_hash: 9e1806abd0db
 - [`continuous_adeleMap`](27-adeleMap_apply-and-2-more.md#frag-0ea6884f)
 
 **Used by:**
-- [`adeleNorm_algebraMap`](../IdeleModulus.lean/23-adeleNorm_algebraMap.md#frag-076e421b) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
-- [`isHomeomorph_adeleCombination`](89-isHomeomorph_adeleCombination.md#frag-36a2d91c)
-- [`IsFrameFor.unique`](../../../Shimura/HeckeTower/HeckeData.lean/38-IsFrameFor.unique.md#frag-4089d606) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`apply_mem_of_adeleCombination_mul_traceDual_mem_Ô`](87-apply_mem_of_adeleCombination_mul_traceDual_mem_O.md#frag-94b61e88)
+- [`isHomeomorph_adeleCombination`](89-isHomeomorph_adeleCombination.md#frag-36a2d91c)
+- [`adeleNorm_algebraMap`](../IdeleModulus.lean/23-adeleNorm_algebraMap.md#frag-076e421b) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
+- [`IsFrameFor.unique`](../../../Shimura/HeckeTower/HeckeData.lean/38-IsFrameFor.unique.md#frag-4089d606) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`isInducing_adeleCombination`](88-isInducing_adeleCombination.md#frag-5a9b50b7)
 <!-- /frag:links -->
 

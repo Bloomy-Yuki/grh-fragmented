@@ -46,7 +46,7 @@ content_hash: 2b4473967d2b
 ## 1 · `contDiff_gramCoords` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4f3a01009cf9 noted=4f3a01009cf9 -->

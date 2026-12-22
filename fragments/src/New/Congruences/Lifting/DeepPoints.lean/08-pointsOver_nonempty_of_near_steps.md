@@ -48,17 +48,17 @@ content_hash: a983a33091cc
 - [`mem_pointsOver_of_exponent_le`](../SafeMoves.lean/12-mem_pointsOver_of_exponent_le.md#frag-c8cc90eb) · `src/New/Congruences/Lifting/SafeMoves.lean`
 
 **Used by:**
-- [`pointsOver_raisedOrdersAtZero_nonempty`](../FewLowJumps.lean/12-pointsOver_raisedOrdersAtZero_nonempty.md#frag-4482f36a) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`pointsOver_nonempty_of_jumps_nonpos`](10-pointsOver_nonempty_of_jumps_nonpos.md#frag-500f5c27)
 - [`pointsOver_nonempty_of_fitsWindows`](09-pointsOver_nonempty_of_fitsWindows.md#frag-7991ed37)
+- [`pointsOver_nonempty_of_jumps_nonpos`](10-pointsOver_nonempty_of_jumps_nonpos.md#frag-500f5c27)
 - [`pointsOver_stopOrders_nonempty`](11-pointsOver_stopOrders_nonempty.md#frag-9c16e5b8)
+- [`pointsOver_raisedOrdersAtZero_nonempty`](../FewLowJumps.lean/12-pointsOver_raisedOrdersAtZero_nonempty.md#frag-4482f36a) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 <!-- /frag:links -->
 
 <a id="frag-cae7e9af"></a>
 ## 1 · `pointsOver_nonempty_of_near_steps` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a42149a4deb9 noted=a42149a4deb9 -->

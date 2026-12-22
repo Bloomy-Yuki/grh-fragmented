@@ -51,7 +51,7 @@ content_hash: c74c467a184c
 ## 1 · `nonempty_carrierIndex_embedding_firstFactorIndex` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f76725b5272e noted=f76725b5272e -->

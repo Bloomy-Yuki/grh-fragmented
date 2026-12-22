@@ -47,8 +47,8 @@ content_hash: f0869dc77880
 - [`besselFn_ratToInf_mul`](../BesselLevelStructure.lean/17-besselFn_ratToInf_mul.md#frag-2c051474) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 
 **Used by:**
-- [`integral_besselKernel_eq_zero_of_not_charsAgree`](../Climbing.lean/31-integral_besselKernel_eq_zero_of_not_charsAgree.md#frag-3f378164) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`hasSum_amplitudeSum_of_cutoff`](33-hasSum_amplitudeSum_of_cutoff.md#frag-44599912)
+- [`integral_besselKernel_eq_zero_of_not_charsAgree`](../Climbing.lean/31-integral_besselKernel_eq_zero_of_not_charsAgree.md#frag-3f378164) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`tsum_cutBessel_classUnipotent`](../PoincareSeries.lean/21-tsum_cutBessel_classUnipotent.md#frag-eab44c9d) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 <!-- /frag:links -->
 
@@ -56,7 +56,7 @@ content_hash: f0869dc77880
 ## 1 · `besselFn_mul_of_mem_classUnipotent` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a1a78bafbc02 noted=a1a78bafbc02 -->

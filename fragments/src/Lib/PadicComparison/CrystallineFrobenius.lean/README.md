@@ -29,7 +29,7 @@
 | 17 | [`sum_linearFrob_apply_eq_zero`](17-sum_linearFrob_apply_eq_zero.md) | lemma | 642–733 | — | — | ⬜ | *not described yet* |
 | 18 | [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md) | lemma | 736–862 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ComparisonMap.lean](../Crystalline/ComparisonMap.lean/README.md) · [PeriodMap.lean](../HodgeTate/PeriodMap.lean/README.md)
+**Uses files:** [`src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`](../Crystalline/ComparisonMap.lean/README.md) · [`src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`](../HodgeTate/PeriodMap.lean/README.md)
 
-**Used by files:** [Eigenspace.lean](../../Shimura/Eigenspace.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/Eigenspace.lean`](../../Shimura/Eigenspace.lean/README.md)
 <!-- /frag:index -->

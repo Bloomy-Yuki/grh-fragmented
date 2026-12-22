@@ -43,11 +43,11 @@ content_hash: c9051d922242
 - [`genIndex_eq_inv_norm`](../IdeleModulus.lean/15-genIndex_eq_inv_norm.md#frag-7444d2d4) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 
 **Used by:**
-- [`exists_integralPlace`](../../../../New/Spanning/MainTerm/FillingLevel.lean/18-exists_integralPlace.md#frag-069e9d81) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 - [`sqrt_genIndex_le_prod_norm`](17-sqrt_genIndex_le_prod_norm.md#frag-43039487)
 - [`volume_integers_diff_intUnits_le`](../../../../New/Spanning/Frames/FixedLines.lean/06-volume_integers_diff_intUnits_le.md#frag-960bfa8b) · `src/New/Spanning/Frames/FixedLines.lean`
-- [`_root_.New.Floors.IntegralPlace.modulus_evalPlaces_rpow_half`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/19-_root_.New.Floors.IntegralPlace.modulus_evalPlaces_rpow_half.md#frag-dcbd1189) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`ofReal_genIndex_le_enorm_prod_sq`](../../../../New/Spanning/MainTerm/FillingLevel.lean/17-ofReal_genIndex_le_enorm_prod_sq.md#frag-ebef1f1e) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`exists_integralPlace`](../../../../New/Spanning/MainTerm/FillingLevel.lean/18-exists_integralPlace.md#frag-069e9d81) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`_root_.New.Floors.IntegralPlace.modulus_evalPlaces_rpow_half`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/19-_root_.New.Floors.IntegralPlace.modulus_evalPlaces_rpow_half.md#frag-dcbd1189) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 <!-- /frag:links -->
 
 <a id="frag-835d37e7"></a>

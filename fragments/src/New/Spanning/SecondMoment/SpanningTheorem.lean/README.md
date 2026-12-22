@@ -32,7 +32,7 @@
 | 20 | [`comap_scaledPoincare_eq_comap_goodPoincare`](20-comap_scaledPoincare_eq_comap_goodPoincare.md) | lemma | 340–361 | — | — | ⬜ | *not described yet* |
 | 21 | [`isSpread_goodPoincare`](21-isSpread_goodPoincare.md) | theorem | 364–401 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [RegularParameters.lean](../../../Determinant/AuxiliaryForms/RegularParameters.lean/README.md) · [BadTypes.lean](../../MainTerm/BadTypes.lean/README.md) · [EqualMultiplicities.lean](../../Multiplicities/EqualMultiplicities.lean/README.md) · [Moments.lean](../../Unfolding/Moments.lean/README.md) · [SeriesPeriod.lean](../../Unfolding/SeriesPeriod.lean/README.md)
+**Uses files:** [`src/New/Determinant/AuxiliaryForms/RegularParameters.lean`](../../../Determinant/AuxiliaryForms/RegularParameters.lean/README.md) · [`src/New/Spanning/MainTerm/BadTypes.lean`](../../MainTerm/BadTypes.lean/README.md) · [`src/New/Spanning/Multiplicities/EqualMultiplicities.lean`](../../Multiplicities/EqualMultiplicities.lean/README.md) · [`src/New/Spanning/Unfolding/Moments.lean`](../../Unfolding/Moments.lean/README.md) · [`src/New/Spanning/Unfolding/SeriesPeriod.lean`](../../Unfolding/SeriesPeriod.lean/README.md)
 
-**Used by files:** [RowsFromEigensystems.lean](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/README.md) · [GluingMaps.lean](../../../OneLift/ComparisonOperator/GluingMaps.lean/README.md) · [ShortAndEnough.lean](../../../Reduction/ShortAndEnough.lean/README.md)
+**Used by files:** [`src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/README.md) · [`src/New/OneLift/ComparisonOperator/GluingMaps.lean`](../../../OneLift/ComparisonOperator/GluingMaps.lean/README.md) · [`src/New/Reduction/ShortAndEnough.lean`](../../../Reduction/ShortAndEnough.lean/README.md)
 <!-- /frag:index -->

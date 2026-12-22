@@ -48,7 +48,7 @@ content_hash: 46b7bb7d2d9e
 ## 1 · `instance : D.HasLogUpper (D.ceilLogLifts p) (Real.log D.log…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ecf5d8647057 noted=ecf5d8647057 -->

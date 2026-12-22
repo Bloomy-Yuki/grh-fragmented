@@ -59,7 +59,7 @@ content_hash: 18bd8d47d000
 ## 1 · `New.IsLargeLevel.SplitPlaces.card_trivialisedCocycles_eq_of_isHigmanProjective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=19b419d8af78 noted=19b419d8af78 -->

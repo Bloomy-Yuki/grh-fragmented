@@ -38,12 +38,12 @@ content_hash: 931e3cc11f95
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`degreeZeroPart_conjTranspose`, `IsIntMatrix.degreeZeroPart`](05-IsIntMatrix.degreeZeroPart-and-3-more.md#frag-03ef5b16)
-- [`degreeZeroPart_apply`, `HasDegreeGe.sub_degreeZeroPart`, `hasDegreeGe_degreeZeroPart`, `degreeZeroPart_one`](03-degreeZeroPart_apply-and-3-more.md#frag-1bde37e7)
-- [`exists_gram_mul_eq_gram_degreeZeroPart`](11-exists_gram_mul_eq_gram_degreeZeroPart.md#frag-1df1b38d)
+- [`degreeZeroPart_apply`, `hasDegreeGe_degreeZeroPart`, `HasDegreeGe.sub_degreeZeroPart`, `degreeZeroPart_one`](03-degreeZeroPart_apply-and-3-more.md#frag-1bde37e7)
+- [`degreeZeroPart_mul`](04-degreeZeroPart_mul.md#frag-bf1be050)
+- [`IsIntMatrix.degreeZeroPart`, `degreeZeroPart_conjTranspose`](05-IsIntMatrix.degreeZeroPart-and-3-more.md#frag-a694965a)
 - [`exists_gram_eq_degreeZeroPart`](07-exists_gram_eq_degreeZeroPart.md#frag-3c0be382)
 - [`degreeZeroPart_mulVec_gradeProj`](10-degreeZeroPart_mulVec_gradeProj.md#frag-6cdf66dc)
-- [`degreeZeroPart_mul`](04-degreeZeroPart_mul.md#frag-bf1be050)
+- [`exists_gram_mul_eq_gram_degreeZeroPart`](11-exists_gram_mul_eq_gram_degreeZeroPart.md#frag-1df1b38d)
 - [`exists_isGraded`](12-exists_isGraded.md#frag-f6f074d3)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 931e3cc11f95
 ## 1 · `degreeZeroPart` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3ab2ea05fc09 noted=3ab2ea05fc09 -->

@@ -42,8 +42,8 @@ content_hash: cb796cc81234
 - [`tableau_col_injective`](30-tableau_col_injective.md#frag-96719b82)
 
 **Used by:**
-- [`norm_schur_diagonal_piecewise_inv_le`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/12-norm_schur_diagonal_piecewise_inv_le.md#frag-6c6ac17d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`map_nablaBasis_eq_map_weylKernel_mul_weylEval`](40-map_nablaBasis_eq_map_weylKernel_mul_weylEval.md#frag-a9e5b346)
+- [`norm_schur_diagonal_piecewise_inv_le`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/12-norm_schur_diagonal_piecewise_inv_le.md#frag-6c6ac17d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-56990b7b"></a>

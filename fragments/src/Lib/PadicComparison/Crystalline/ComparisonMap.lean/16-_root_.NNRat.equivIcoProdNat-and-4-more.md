@@ -47,10 +47,10 @@ content_hash: 44176c6be7fa
 
 **Used by:**
 - [`koszulExact_lineEnvelope`](20-koszulExact_lineEnvelope.md#frag-b9fb02f4)
-- [`bijective_pointMap_lineEnvelope_point`](19-bijective_pointMap_lineEnvelope_point.md#frag-5e802e3e)
 - [`pdQuotientMk_lineEnvelope_var_ofAdd_one`](17-pdQuotientMk_lineEnvelope_var_ofAdd_one.md#frag-912bcb22)
-- [`compatibleRootsAreLines_crysTest`](21-compatibleRootsAreLines_crysTest.md#frag-7a83fcef)
+- [`bijective_pointMap_lineEnvelope_point`](19-bijective_pointMap_lineEnvelope_point.md#frag-5e802e3e)
 - [`lineEnvelope.point`](18-lineEnvelope.point.md#frag-7f146d80)
+- [`compatibleRootsAreLines_crysTest`](21-compatibleRootsAreLines_crysTest.md#frag-7a83fcef)
 <!-- /frag:links -->
 
 <a id="frag-cbe45a02"></a>

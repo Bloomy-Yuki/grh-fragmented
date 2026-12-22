@@ -53,7 +53,7 @@ content_hash: 829898056b26
 ## 1 · `New.Exchange.poincareKernel_mul_inlLine` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d84ae9a41cba noted=d84ae9a41cba -->

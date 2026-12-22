@@ -35,16 +35,16 @@ content_hash: ee26a8430107
 <!-- frag:links -->
 **Source:** [`src/Lib/LocalGL/Shintani/CosetRootChoice.lean` L2–52](../../../../../../src/Lib/LocalGL/Shintani/CosetRootChoice.lean#L2-L52) · **File overview:** [CosetRootChoice.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/GaloisRep/Hilbert90/TameActions.lean`](../../../GaloisRep/Hilbert90/TameActions.lean/README.md)
+- [`src/Lib/LocalGL/Green/HallAlgebra.lean`](../../Green/HallAlgebra.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-9d07bfdd"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d9317315af7 noted=2d9317315af7 -->
@@ -56,10 +56,7 @@ import Lib.LocalGL.Green.HallAlgebra
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-35f10084"></a>

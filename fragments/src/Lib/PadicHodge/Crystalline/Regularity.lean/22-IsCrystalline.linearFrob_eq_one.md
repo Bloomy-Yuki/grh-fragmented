@@ -47,15 +47,15 @@ content_hash: 8b6cfbcbc08c
 - [`IsCrystalline.isPotentiallyCrystalline`](../Basic.lean/39-IsCrystalline.isPotentiallyCrystalline-and-2-more.md#frag-5364e2ed) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`aeval_linearFrob_extensionLattice_eq_zero`](../../../../New/Congruences/Lifting/TameCharts.lean/06-aeval_linearFrob_extensionLattice_eq_zero.md#frag-d21a4bf5) · `src/New/Congruences/Lifting/TameCharts.lean`
 - [`IsAdmissible.of_pairing`](27-IsAdmissible.of_pairing.md#frag-f3835dc8)
+- [`aeval_linearFrob_extensionLattice_eq_zero`](../../../../New/Congruences/Lifting/TameCharts.lean/06-aeval_linearFrob_extensionLattice_eq_zero.md#frag-d21a4bf5) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-34847d14"></a>
 ## 1 · `IsCrystalline.linearFrob_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=90019793693d noted=90019793693d -->

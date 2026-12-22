@@ -50,7 +50,7 @@ content_hash: 532bbc732ec2
 ## 1 · `wittPairing_mem_ainfLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=62fced1e296f noted=62fced1e296f -->

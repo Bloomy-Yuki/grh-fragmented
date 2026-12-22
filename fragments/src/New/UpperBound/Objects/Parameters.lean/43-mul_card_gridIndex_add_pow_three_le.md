@@ -44,16 +44,16 @@ content_hash: ac0bea931987
 - [`card_gridIndex_le`](24-card_gridIndex_le.md#frag-3aa64cae)
 
 **Used by:**
-- [`paramsCorrespond_neg_gridParam_insert_first`](48-paramsCorrespond_neg_gridParam_insert_first.md#frag-16657d43)
 - [`paramsCorrespond_grid_succ_left`](44-paramsCorrespond_grid_succ_left.md#frag-53f8d096)
 - [`paramsCorrespond_grid_succ_right`](46-paramsCorrespond_grid_succ_right.md#frag-5b003d31)
+- [`paramsCorrespond_neg_gridParam_insert_first`](48-paramsCorrespond_neg_gridParam_insert_first.md#frag-16657d43)
 <!-- /frag:links -->
 
 <a id="frag-0ae2c9fd"></a>
 ## 1 · `mul_card_gridIndex_add_pow_three_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e63b4b1843d noted=7e63b4b1843d -->

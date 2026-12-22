@@ -38,16 +38,16 @@ content_hash: 16c00391a2a7
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`cellChart`](08-cellChart-and-2-more.md#frag-d9174f4d)
 - [`cellChart_mem_floorGroup`](09-cellChart_top_of_one_le-and-6-more.md#frag-1ad44ebe)
 - [`IsCutBessel.continuous_normalizedCellIntegral`](../../../../New/Spanning/Frames/RealBandLimits.lean/03-IsCutBessel.continuous_normalizedCellIntegral.md#frag-663363c1) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`cellChart`](08-cellChart-and-2-more.md#frag-d9174f4d)
 <!-- /frag:links -->
 
 <a id="frag-ef371014"></a>
 ## 1 · `one_le_norm_div_min` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9b0641745770 noted=9b0641745770 -->

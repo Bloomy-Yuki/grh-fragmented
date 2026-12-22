@@ -41,25 +41,25 @@ content_hash: c0cf92fee0d2
 - [`reindexGL`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-4107d7fd) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
+- [`latticeGL_apply`, `localGL_mem_localIntGL_iff_mem_range`, `localGL_latticeGL_mem_localIntGL`](06-latticeGL_apply-and-2-more.md#frag-5aca6988)
 - [`conj_blockScaling_mem_localIntGL_iff`](11-conj_blockScaling_mem_localIntGL_iff.md#frag-034a5861)
-- [`smul_transpose_map_eq_letterMatrix`](27-smul_transpose_map_eq_letterMatrix.md#frag-04fe31cf)
-- [`rationalPart_eq`](23-rationalPart_eq.md#frag-12896e4a)
-- [`eq_of_origin_eq_of_mem_parahoric`](25-eq_of_origin_eq_of_mem_parahoric.md#frag-2055b69b)
-- [`localGL_latticeGL_mem_localIntGL`, `localGL_mem_localIntGL_iff_mem_range`, `latticeGL_apply`](06-latticeGL_apply-and-2-more.md#frag-22343cff)
 - [`conj_mem_localIntGL_of_transposeGL_mem_parahoric`](12-conj_mem_localIntGL_of_transposeGL_mem_parahoric.md#frag-27f0ef2f)
-- [`HeckeEdges`](19-HeckeEdges.md#frag-287c7fd4)
-- [`nonempty_heckeEdges`](21-nonempty_heckeEdges.md#frag-a69b4a9b)
+- [`edgeStep`](13-edgeStep.md#frag-f27a749a)
 - [`edgeStep_mem_basicDoubleCoset`](15-edgeStep_mem_basicDoubleCoset.md#frag-a8787937)
 - [`exists_edgeStep_eq`](17-exists_edgeStep_eq.md#frag-c525aa1e)
+- [`HeckeEdges`](19-HeckeEdges.md#frag-287c7fd4)
+- [`nonempty_heckeEdges`](21-nonempty_heckeEdges.md#frag-a69b4a9b)
+- [`rationalPart_eq`](23-rationalPart_eq.md#frag-12896e4a)
+- [`eq_of_origin_eq_of_mem_parahoric`](25-eq_of_origin_eq_of_mem_parahoric.md#frag-2055b69b)
+- [`smul_transpose_map_eq_letterMatrix`](27-smul_transpose_map_eq_letterMatrix.md#frag-b0854807)
 - [`kroneckerPi_symPowMatrix_eq_letterRep`](28-kroneckerPi_symPowMatrix_eq_letterRep.md#frag-c76672fe)
-- [`edgeStep`](13-edgeStep.md#frag-f27a749a)
 <!-- /frag:links -->
 
 <a id="frag-31436f5f"></a>
 ## 1 · `latticeGL` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f8c860b51078 noted=f8c860b51078 -->

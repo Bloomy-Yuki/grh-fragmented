@@ -41,8 +41,8 @@ content_hash: 05f51c8d693d
 - [`prod_firstColumnExponent`](08-firstColumnExponent_injective-and-1-more.md#frag-3e717f0d)
 
 **Used by:**
-- [`exists_toPoly_eq_sum_multinomialMonomial`](12-exists_toPoly_eq_sum_multinomialMonomial.md#frag-815e3259)
 - [`hookNumber_one_row`](11-hookNumber_one_row.md#frag-df8f886e)
+- [`exists_toPoly_eq_sum_multinomialMonomial`](12-exists_toPoly_eq_sum_multinomialMonomial.md#frag-815e3259)
 <!-- /frag:links -->
 
 <a id="frag-a089ad86"></a>

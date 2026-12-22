@@ -42,21 +42,21 @@ content_hash: 86a2cc284a6a
 - [`New.compUpTo`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/02-New.compUpTo.md#frag-53fc5ade) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 
 **Used by:**
-- [`weylNormSq_restrictedChain_le`](../../Size/ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-0677f356) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`apply_kernelProduct_le_prod_mul`](15-apply_kernelProduct_le_prod_mul.md#frag-169f7c00)
-- [`IsJointlyInvariant.sum_chain_eq_sum_kernelProduct`](13-IsJointlyInvariant.sum_chain_eq_sum_kernelProduct.md#frag-1fe39064)
-- [`kernelProduct_induction`](14-kernelProduct_induction.md#frag-4e848890)
-- [`gaugeLe_chainCombination`](../../Divisibility/ChainValuation.lean/08-gaugeLe_chainCombination.md#frag-5c7c4a60) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 - [`chainCombination_eq_sum`](../../Divisibility/ChainValuation.lean/06-chainCombination_eq_sum.md#frag-89b29738) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
+- [`gaugeLe_chainCombination`](../../Divisibility/ChainValuation.lean/08-gaugeLe_chainCombination.md#frag-5c7c4a60) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 - [`kernelProduct_succ`](11-kernelProduct_succ.md#frag-a277b66b)
+- [`IsJointlyInvariant.sum_chain_eq_sum_kernelProduct`](13-IsJointlyInvariant.sum_chain_eq_sum_kernelProduct.md#frag-a9ce0501)
+- [`kernelProduct_induction`](14-kernelProduct_induction.md#frag-4e848890)
+- [`apply_kernelProduct_le_prod_mul`](15-apply_kernelProduct_le_prod_mul.md#frag-169f7c00)
 - [`IsJointlyInvariant.sum_chain_mem_nsmul`](16-IsJointlyInvariant.sum_chain_mem_nsmul.md#frag-f4d4f334)
+- [`weylNormSq_restrictedChain_le`](../../Size/ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-0677f356) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-05c349c6"></a>
 ## 1 · `kernelProduct` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a0ccbacd9c3 noted=3a0ccbacd9c3 -->

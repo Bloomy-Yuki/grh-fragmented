@@ -59,8 +59,8 @@ content_hash: 9624bb6ac0b8
 
 **Used by:**
 - [`Period.Bmax.exists_witt_ratio`](11-Period.Bmax.exists_witt_ratio.md#frag-13b962e1)
-- [`linearIndependent_of_mem_fixedPeriods`](../../Limit/CrystallineLimit.lean/11-linearIndependent_of_mem_fixedPeriods.md#frag-3af8f722) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`IsChartOf.exists_mem_bicommutant_of_fixed`](../../Kisin/PeriodMatrixBasis.lean/37-IsChartOf.exists_mem_bicommutant_of_fixed.md#frag-fa509846) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`linearIndependent_of_mem_fixedPeriods`](../../Limit/CrystallineLimit.lean/11-linearIndependent_of_mem_fixedPeriods.md#frag-3af8f722) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-d4ba4551"></a>

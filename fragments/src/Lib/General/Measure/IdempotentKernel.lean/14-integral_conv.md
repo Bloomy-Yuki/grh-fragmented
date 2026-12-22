@@ -41,10 +41,10 @@ content_hash: 7fbfc2c39a34
 - [`integral_smul_integral_eq_integral_conv_smul`](13-integral_smul_integral_eq_integral_conv_smul.md#frag-e72a00e1)
 
 **Used by:**
-- [`rightRegularL2_toL2_eq_smear`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/27-rightRegularL2_toL2_eq_smear.md#frag-3882253e) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`IsBoundedMeasurable.convolve_assoc`](../../../DiscreteSeries/Bessel/SchurBound.lean/12-IsBoundedMeasurable.convolve_assoc.md#frag-5614f7d8) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
-- [`integral_mul_dsCoeff_translate`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/16-integral_mul_dsCoeff_translate.md#frag-a5b3f1ae) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`IsBoundedMeasurable.integral_inner_translate`](../../../DiscreteSeries/Bessel/SchurBound.lean/16-IsBoundedMeasurable.integral_inner_translate.md#frag-aad7ff0e) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`integral_mul_dsCoeff_translate`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/16-integral_mul_dsCoeff_translate.md#frag-a5b3f1ae) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`rightRegularL2_toL2_eq_smear`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/27-rightRegularL2_toL2_eq_smear.md#frag-3882253e) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`integratedRep_eq_zero_of_notMem_rootCone`](../../../DiscreteSeries/Rigidity/KernelFixes.lean/13-integratedRep_eq_zero_of_notMem_rootCone.md#frag-bdc17fa1) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 7fbfc2c39a34
 ## 1 · `integral_conv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5207873278d0 noted=5207873278d0 -->

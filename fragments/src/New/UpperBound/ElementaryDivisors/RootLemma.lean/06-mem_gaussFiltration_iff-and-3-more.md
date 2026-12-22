@@ -46,15 +46,15 @@ content_hash: ca864694d731
 **Used by:**
 - [`FrobeniusCycle.coeff_polyAction_of_mem_parahoric`](../DefectCount.lean/20-FrobeniusCycle.coeff_polyAction_of_mem_parahoric.md#frag-55450961) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
 - [`FrobeniusCycle.polyAction_X_sub_mem_gaussFiltration`](../DefectCount.lean/19-FrobeniusCycle.polyAction_X_sub_mem_gaussFiltration.md#frag-3d2d7807) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
-- [`C_monomial_mul_X_mem_iteratedGaussFiltration`](29-C_monomial_mul_X_mem_iteratedGaussFiltration.md#frag-5ba6ee2b)
 - [`FrobeniusCycle.exists_coeff_ne_zero_weight_defectWeight_nonpos`](../DefectCount.lean/21-FrobeniusCycle.exists_coeff_ne_zero_weight_defectWeight_nonp.md#frag-90d4a9aa) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`C_monomial_mul_X_mem_iteratedGaussFiltration`](29-C_monomial_mul_X_mem_iteratedGaussFiltration.md#frag-5ba6ee2b)
+- [`pow_add_dvd_of_le_defect`](../Edges.lean/38-pow_add_dvd_of_le_defect.md#frag-cbd65938) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`_root_.New.symPowMatrix_mem`](../FrobeniusFactors.lean/12-_root_.New.symPowMatrix_mem.md#frag-a44ec8a5) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
 - [`X_mem_gaussFiltration`](../FrobeniusFactors.lean/18-_root_.New.mem_gaussFiltration_adicFiltration_iff-and-2-more.md#frag-1060c8f0) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
+- [`letterConj_mem_gaussFiltration`](../FrobeniusFactors.lean/22-letterConj_mem_gaussFiltration.md#frag-8c01eeaf) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
+- [`instance {σ R : Type} [CommRing R] {F : ℝ → AddSubgroup R}…`](07-instance-R-Type-CommRing-R-F-R-AddSubgroup-R.md#frag-f35e6e9d)
 - [`algHom_sub_mem_of_mem_gaussFiltration`](08-algHom_sub_mem_of_mem_gaussFiltration.md#frag-6439d3b6)
 - [`frobeniusError_mul_X_mem`](32-frobeniusError_mul_X_mem.md#frag-8af3261a)
-- [`letterConj_mem_gaussFiltration`](../FrobeniusFactors.lean/22-letterConj_mem_gaussFiltration.md#frag-8c01eeaf) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
-- [`_root_.New.symPowMatrix_mem`](../FrobeniusFactors.lean/12-_root_.New.symPowMatrix_mem.md#frag-a44ec8a5) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
-- [`pow_add_dvd_of_le_defect`](../Edges.lean/38-pow_add_dvd_of_le_defect.md#frag-cbd65938) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
-- [`instance {σ R : Type} [CommRing R] {F : ℝ → AddSubgroup R}…`](07-instance-R-Type-CommRing-R-F-R-AddSubgroup-R.md#frag-f35e6e9d)
 - [`algebraMap_mem_iteratedGaussFiltration`](28-algebraMap_mem_iteratedGaussFiltration.md#frag-b516de8e)
 <!-- /frag:links -->
 

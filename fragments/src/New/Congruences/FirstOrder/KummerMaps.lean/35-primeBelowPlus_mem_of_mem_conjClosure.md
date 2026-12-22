@@ -52,7 +52,7 @@ content_hash: 1fb42d3d4e11
 ## 1 · `primeBelowPlus_mem_of_mem_conjClosure` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=299997426577 noted=299997426577 -->

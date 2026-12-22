@@ -50,7 +50,7 @@ content_hash: 2b235936baec
 ## 1 · `constTerm_out` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=18f8c94df1bb noted=18f8c94df1bb -->

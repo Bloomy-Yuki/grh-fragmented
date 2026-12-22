@@ -19,7 +19,7 @@
 | 7 | [`card_mul_card_le_of_orthogonal`](07-card_mul_card_le_of_orthogonal.md) | lemma | 307–325 | — | — | ⬜ | *not described yet* |
 | 8 | [`DiscreteModule.local_duality_card_dvd`](08-DiscreteModule.local_duality_card_dvd.md) | lemma | 328–388 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [InvariantMap.lean](../../Local/InvariantMap.lean/README.md) · [CartanMap.lean](../../../General/Algebra/CartanMap.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Local/InvariantMap.lean`](../../Local/InvariantMap.lean/README.md) · [`src/Lib/General/Algebra/CartanMap.lean`](../../../General/Algebra/CartanMap.lean/README.md)
 
-**Used by files:** [ArtinMap.lean](../../Local/ArtinMap.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/Local/ArtinMap.lean`](../../Local/ArtinMap.lean/README.md)
 <!-- /frag:index -->

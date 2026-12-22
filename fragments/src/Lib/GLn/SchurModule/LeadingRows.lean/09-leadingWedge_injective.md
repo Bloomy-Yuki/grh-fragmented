@@ -49,7 +49,7 @@ content_hash: 42d6ce8d7b50
 ## 1 · `leadingWedge_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ad197eef4fee noted=ad197eef4fee -->

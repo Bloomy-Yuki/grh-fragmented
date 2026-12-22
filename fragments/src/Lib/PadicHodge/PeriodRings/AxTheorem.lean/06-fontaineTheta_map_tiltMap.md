@@ -41,19 +41,19 @@ content_hash: 132a27374738
 - [`untilt_tiltMap`](05-untilt_tiltMap.md#frag-2c5e9a15)
 
 **Used by:**
+- [`ker_theta`](../../../PadicComparison/Descent/TestCovers.lean/09-ker_theta.md#frag-c4a79530) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`thetaIso`](../../../PadicComparison/Descent/TestCovers.lean/11-thetaIso.md#frag-cc56d3ba) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`homTiltIso`](../../../PadicComparison/Descent/TestCovers.lean/14-homTiltIso.md#frag-9befbe34) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`thetaGeneric_algebraMap_ainf`](../../../PadicComparison/HodgeTate/GenericFibre.lean/07-thetaGeneric_algebraMap_ainf.md#frag-28e3999e) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`thickeningProj_mapThickening`](../../../PadicComparison/HodgeTate/GenericFibre.lean/19-thickeningProj_mapThickening.md#frag-67ba5cb5) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
-- [`homTiltIso`](../../../PadicComparison/Descent/TestCovers.lean/14-homTiltIso.md#frag-9befbe34) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
-- [`ker_theta`](../../../PadicComparison/Descent/TestCovers.lean/09-ker_theta.md#frag-c4a79530) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`theta_smul`](../Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-c807838a) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`thetaIso`](../../../PadicComparison/Descent/TestCovers.lean/11-thetaIso.md#frag-cc56d3ba) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 <!-- /frag:links -->
 
 <a id="frag-60780d2b"></a>
 ## 1 · `fontaineTheta_map_tiltMap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=69332edb316e noted=69332edb316e -->

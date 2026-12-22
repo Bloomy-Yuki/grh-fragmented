@@ -49,7 +49,7 @@ content_hash: 45973fdc46bd
 ## 1 · `instance [HasFlatValues F] : IsExactFunctor (abTensor.flip…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=127a541cde5a noted=127a541cde5a -->

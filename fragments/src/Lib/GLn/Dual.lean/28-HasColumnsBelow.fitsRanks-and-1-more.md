@@ -42,11 +42,11 @@ content_hash: d857bc94f891
 - [`FitsRanks`, `schurDetExp`](../SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-2105d619) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`letterPoly_schur_inclMatrix_mulVec`](../../../New/OneLift/ComparisonOperator/GluedForms.lean/03-letterPoly_schur_inclMatrix_mulVec.md#frag-2071d361) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`weylNormSq_cartanProduct`](34-weylNormSq_cartanProduct.md#frag-37e39c62)
 - [`HasColumnsBelow.schur_mul_schur`](30-cartanProduct_apply-and-1-more.md#frag-8e995fee)
-- [`weylRep_mulVec_cartanProduct`](33-weylRep_mulVec_cartanProduct.md#frag-b313ce99)
 - [`map_cartanProduct`](31-map_cartanProduct.md#frag-b7ceebc1)
+- [`weylRep_mulVec_cartanProduct`](33-weylRep_mulVec_cartanProduct.md#frag-b313ce99)
+- [`weylNormSq_cartanProduct`](34-weylNormSq_cartanProduct.md#frag-37e39c62)
+- [`letterPoly_schur_inclMatrix_mulVec`](../../../New/OneLift/ComparisonOperator/GluedForms.lean/03-letterPoly_schur_inclMatrix_mulVec.md#frag-2071d361) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-8d7d8d81"></a>

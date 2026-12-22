@@ -52,7 +52,7 @@ content_hash: 973a405e7637
 ## 1 · `measurePreserving_quotMeasure_unfold` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ae6d0e6fce3b noted=ae6d0e6fce3b -->

@@ -49,7 +49,7 @@ content_hash: 59f0bbe4f5b4
 ## 1 · `isIntMatrix_framePair` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d74a47bb1d79 noted=d74a47bb1d79 -->

@@ -39,32 +39,32 @@ content_hash: 66024bb96087
 - [`AllBijective`](11-piAbFunctor-and-2-more.md#frag-492a3178)
 
 **Used by:**
-- [`tensorPush_quotient_ne_zero`](../../../PadicComparison/Descent/AlmostDescent.lean/22-tensorPush_quotient_ne_zero.md#frag-2c83a7ff) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`instance : IsIso (proj p 0 0)`](../BijectiveComparisons.lean/21-instance-IsIso-proj-p-0-0.md#frag-edab34a6) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`IsCohomEquiv.of_bijective`](../BijectiveComparisons.lean/26-IsCohomEquiv.of_bijective.md#frag-aabc37ca) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`projective_and_eval_bijective`](../BijectiveComparisons.lean/33-projective_and_eval_bijective.md#frag-84974a61) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`IsClosedClass.freeAb_of_bijective`](../DenseSubfunctors.lean/10-IsClosedClass.freeAb_of_bijective.md#frag-34871a8a) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
-- [`tiltReprIsoGenericRepr`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/07-tiltReprIsoGenericRepr.md#frag-3ff5866f) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`instance : IsIso (freeAb.prod V V')`](../RelativeChains.lean/07-instance-IsIso-freeAb.prod-V-V.md#frag-a6c7e536) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
+- [`exists_basis_forms_lerayHirsch`](../../Hodge/Kunneth.lean/04-exists_basis_forms_lerayHirsch.md#frag-c3d80c53) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`PerfectAlg.isClosedUnderColimitsOfShape_widePushoutShape`](../../../General/Algebra/PerfectAlgebras.lean/09-PerfectAlg.isClosedUnderColimitsOfShape_widePushoutShape.md#frag-cd4227ce) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
+- [`IsDerivedComplete.cohomology`](../../../PadicComparison/Completion.lean/08-IsDerivedComplete.cohomology.md#frag-fc42636f) · `src/Lib/PadicComparison/Completion.lean`
+- [`moduleCompletionIso`](../../../PadicComparison/Completion.lean/23-moduleCompletionIso.md#frag-99bab0ec) · `src/Lib/PadicComparison/Completion.lean`
 - [`hasCrysComparison_of_etale`](../../../PadicComparison/Crystalline/ComparisonMap.lean/14-hasCrysComparison_of_etale.md#frag-756597e3) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`compatibleRootsAreLines_crysTest`](../../../PadicComparison/Crystalline/ComparisonMap.lean/21-compatibleRootsAreLines_crysTest.md#frag-7a83fcef) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`projective_and_eval_bijective`](../BijectiveComparisons.lean/33-projective_and_eval_bijective.md#frag-84974a61) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`finite_and_primitive_comparison`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-8df1491d) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`moduleCompletionIso`](../../../PadicComparison/Completion.lean/23-moduleCompletionIso.md#frag-99bab0ec) · `src/Lib/PadicComparison/Completion.lean`
-- [`homTiltIso`](../../../PadicComparison/Descent/TestCovers.lean/14-homTiltIso.md#frag-9befbe34) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
-- [`instance : IsIso (freeAb.prod V V')`](../RelativeChains.lean/07-instance-IsIso-freeAb.prod-V-V.md#frag-a6c7e536) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
-- [`IsCohomEquiv.of_bijective`](../BijectiveComparisons.lean/26-IsCohomEquiv.of_bijective.md#frag-aabc37ca) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../../PadicComparison/CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-c0fb78ce) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`exists_basis_forms_lerayHirsch`](../../Hodge/Kunneth.lean/04-exists_basis_forms_lerayHirsch.md#frag-c3d80c53) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`tensorPush_quotient_ne_zero`](../../../PadicComparison/Descent/AlmostDescent.lean/22-tensorPush_quotient_ne_zero.md#frag-2c83a7ff) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`thetaIso`](../../../PadicComparison/Descent/TestCovers.lean/11-thetaIso.md#frag-cc56d3ba) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
-- [`PerfectAlg.isClosedUnderColimitsOfShape_widePushoutShape`](../../../General/Algebra/PerfectAlgebras.lean/09-PerfectAlg.isClosedUnderColimitsOfShape_widePushoutShape.md#frag-cd4227ce) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
-- [`instance : IsIso (proj p 0 0)`](../BijectiveComparisons.lean/21-instance-IsIso-proj-p-0-0.md#frag-edab34a6) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`homTiltIso`](../../../PadicComparison/Descent/TestCovers.lean/14-homTiltIso.md#frag-9befbe34) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`exists_periodAlg_iso_genericAlg`](../../../PadicComparison/HodgeTate/GenericFibre.lean/24-exists_periodAlg_iso_genericAlg.md#frag-f561851e) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`tiltReprIsoGenericRepr`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/07-tiltReprIsoGenericRepr.md#frag-3ff5866f) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`finite_and_primitive_comparison`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-8df1491d) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 - [`nonempty_completion_wittOfMaxIdeal_iso`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/12-nonempty_completion_wittOfMaxIdeal_iso.md#frag-f8b63b6b) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`IsDerivedComplete.cohomology`](../../../PadicComparison/Completion.lean/08-IsDerivedComplete.cohomology.md#frag-fc42636f) · `src/Lib/PadicComparison/Completion.lean`
 <!-- /frag:links -->
 
 <a id="frag-ef11624b"></a>
 ## 1 · `isoOfAppBijective` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9f3ed5bbd45b noted=9f3ed5bbd45b -->

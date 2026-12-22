@@ -43,19 +43,19 @@ content_hash: 73924d3ac213
 - [`groupRingEval`](09-groupRingEval.md#frag-677fc6da)
 
 **Used by:**
-- [`β_ne_top`](17-_ne_top.md#frag-03084e41)
-- [`exists_stickelbergerSystem_ellVal_ratio_le`](../LValueSystems.lean/16-exists_stickelbergerSystem_ellVal_ratio_le.md#frag-211e271d) · `src/New/Congruences/Selmer/LValueSystems.lean`
-- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`exists_point_ellVal_universalChar_le`](../StickelbergerLine.lean/24-exists_point_ellVal_universalChar_le.md#frag-786459e0) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`exists_stickelbergerSystem_β_le_and_norm_eq`](../LValueSystems.lean/14-exists_stickelbergerSystem_-_le_and_norm_eq.md#frag-84827a87) · `src/New/Congruences/Selmer/LValueSystems.lean`
+- [`exists_stickelbergerSystem_ellVal_ratio_le`](../LValueSystems.lean/16-exists_stickelbergerSystem_ellVal_ratio_le.md#frag-211e271d) · `src/New/Congruences/Selmer/LValueSystems.lean`
 - [`ellVal_one_element_singleton_le`](../StickelbergerLine.lean/23-ellVal_one_element_singleton_le.md#frag-99760f54) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`exists_point_ellVal_universalChar_le`](../StickelbergerLine.lean/24-exists_point_ellVal_universalChar_le.md#frag-d31a85eb) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`β_ne_top`](17-_ne_top.md#frag-03084e41)
+- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-eaaa1ef1"></a>
 ## 1 · `β` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cd455e521959 noted=cd455e521959 -->

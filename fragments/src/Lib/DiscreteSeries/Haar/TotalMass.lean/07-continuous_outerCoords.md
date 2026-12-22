@@ -45,7 +45,7 @@ content_hash: 021797ae29ab
 ## 1 · `continuous_outerCoords` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8c8cd138d054 noted=8c8cd138d054 -->

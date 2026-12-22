@@ -48,7 +48,7 @@ content_hash: e4eed39c7443
 ## 1 · `tPeriod_def` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=948b0e4748c5 noted=948b0e4748c5 -->

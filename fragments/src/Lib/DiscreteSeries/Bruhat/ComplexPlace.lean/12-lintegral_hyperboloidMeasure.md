@@ -42,15 +42,15 @@ content_hash: 4e6060cdcf15
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`map_orbitPoint_cellLaw_top`](16-map_orbitPoint_cellLaw_top.md#frag-5f2ed321)
 - [`isDisintegration_hyperboloidMeasure`](15-isDisintegration_hyperboloidMeasure.md#frag-ba06843c)
+- [`map_orbitPoint_cellLaw_top`](16-map_orbitPoint_cellLaw_top.md#frag-5f2ed321)
 <!-- /frag:links -->
 
 <a id="frag-75c5d4ed"></a>
 ## 1 · `lintegral_hyperboloidMeasure` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6df601aba71b noted=6df601aba71b -->

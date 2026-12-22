@@ -51,7 +51,7 @@ content_hash: bf758bcc7be1
 ## 1 · `squarePair_two_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=19523179ca1f noted=19523179ca1f -->

@@ -42,8 +42,8 @@ content_hash: 7ecec54e7485
 - [`IsGoodAt`](../../ThetaModuli/PELThetaTori.lean/08-IsGoodAt.md#frag-5b7f7773) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
 **Used by:**
-- [`_root_.New.Variety.finrank_tangent_le_card_index_sub_one`](../../Deformation/TangentBound.lean/20-_root_.New.Variety.finrank_tangent_le_card_index_sub_one.md#frag-87d0dcb2) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`exists_param_pow_card_eq_zero`](26-exists_param_pow_card_eq_zero.md#frag-b14b77e4)
+- [`_root_.New.Variety.finrank_tangent_le_card_index_sub_one`](../../Deformation/TangentBound.lean/20-_root_.New.Variety.finrank_tangent_le_card_index_sub_one.md#frag-87d0dcb2) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`finrank_le_of_placeTorsion`](../../Deformation/TangentCount.lean/12-finrank_le_of_placeTorsion.md#frag-fd299dee) · `src/Lib/Shimura/Deformation/TangentCount.lean`
 <!-- /frag:links -->
 

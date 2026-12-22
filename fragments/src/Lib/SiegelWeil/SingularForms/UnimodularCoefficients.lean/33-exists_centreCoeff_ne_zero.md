@@ -50,8 +50,8 @@ content_hash: 0170610b23fa
 - [`actsOnFrame`](32-actsOnFrame-and-1-more.md#frag-65b6de1c)
 
 **Used by:**
-- [`centreCoeff_eq_zero_of_unimodular`](39-centreCoeff_eq_zero_of_unimodular.md#frag-9adb5105)
 - [`isIntMatrix_siegelBracket`](34-isIntMatrix_siegelBracket.md#frag-cbe256d0)
+- [`centreCoeff_eq_zero_of_unimodular`](39-centreCoeff_eq_zero_of_unimodular.md#frag-9adb5105)
 <!-- /frag:links -->
 
 <a id="frag-cad94564"></a>

@@ -38,16 +38,16 @@ content_hash: 5877a0b99ff9
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`New.isAlgebraic_of_norm_complexToCp_le`](../../../General/NumberTheory/PadicLimitsValuation.lean/02-New.isAlgebraic_of_norm_complexToCp_le.md#frag-bd59d498) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 - [`epsPow`](08-epsPow.md#frag-03d55bd2)
 - [`nonneg_of_one`](../../../../New/Reduction/Lattices/Heights.lean/12-nonneg_of_one.md#frag-6d3292e8) · `src/New/Reduction/Lattices/Heights.lean`
-- [`New.isAlgebraic_of_norm_complexToCp_le`](../../../General/NumberTheory/PadicLimitsValuation.lean/02-New.isAlgebraic_of_norm_complexToCp_le.md#frag-bd59d498) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 <!-- /frag:links -->
 
 <a id="frag-e68a2ec8"></a>
 ## 1 · `_root_.New.mk_complex_eq_mk_padicAlgCl` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9c64a3dd59e1 noted=9c64a3dd59e1 -->

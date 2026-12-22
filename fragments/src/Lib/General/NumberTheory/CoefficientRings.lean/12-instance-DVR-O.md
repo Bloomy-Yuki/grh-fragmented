@@ -46,7 +46,7 @@ content_hash: a223d4133c20
 ## 1 · `instance : DVR O` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8e07c63bfed2 noted=8e07c63bfed2 -->

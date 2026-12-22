@@ -43,10 +43,10 @@ content_hash: 069ee0e1c3ac
 - [`OFlat.coeff_add_pow_pow`, `OFlat.coeff_eval_eq_of_coeff_eq`](16-OFlat.coeff_add_pow_pow-and-1-more.md#frag-776cffdc)
 
 **Used by:**
-- [`Ainf.exists_frobEnd_sub_xi_pow_mul_eq`](60-Ainf.exists_frobEnd_sub_xi_pow_mul_eq.md#frag-6040d5a6)
-- [`instance : IsAlgClosed CFlat`](32-instance-SMulDistribClass-G-Ainf-WittCFlat-and-3-more.md#frag-9576a68f)
 - [`MaxIdealFlat.exists_smul_eq`](../../../PadicComparison/Descent/AlmostDescent.lean/03-MaxIdealFlat.exists_smul_eq.md#frag-acb78f01) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`card_flatFq`](../../Kisin/Charts.lean/03-card_flatFq.md#frag-b52a2f0b) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`instance : IsAlgClosed CFlat`](32-instance-SMulDistribClass-G-Ainf-WittCFlat-and-3-more.md#frag-9576a68f)
+- [`Ainf.exists_frobEnd_sub_xi_pow_mul_eq`](60-Ainf.exists_frobEnd_sub_xi_pow_mul_eq.md#frag-6040d5a6)
 <!-- /frag:links -->
 
 <a id="frag-303b9545"></a>

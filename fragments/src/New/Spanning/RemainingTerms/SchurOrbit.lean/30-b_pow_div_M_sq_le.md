@@ -49,7 +49,7 @@ content_hash: eeedaa1a90e4
 ## 1 · `b_pow_div_M_sq_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f4d19d54de36 noted=f4d19d54de36 -->

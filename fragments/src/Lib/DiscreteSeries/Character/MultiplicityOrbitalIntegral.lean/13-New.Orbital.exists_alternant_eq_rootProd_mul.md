@@ -57,7 +57,7 @@ content_hash: 0d8699ac01db
 ## 1 · `New.Orbital.exists_alternant_eq_rootProd_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5228824f66d5 noted=5228824f66d5 -->

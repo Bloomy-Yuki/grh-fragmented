@@ -53,7 +53,7 @@ content_hash: 4871d2edf97d
 ## 1 · `isInfinitesimal_of_comp_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c88142a54881 noted=c88142a54881 -->

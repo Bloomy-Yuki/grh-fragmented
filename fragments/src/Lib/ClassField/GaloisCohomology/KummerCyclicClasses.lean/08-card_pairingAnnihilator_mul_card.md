@@ -41,9 +41,9 @@ content_hash: a27441af1eb9
 - [`index_ker_flip_dvd`](07-index_ker_flip_dvd.md#frag-9e89a259)
 
 **Used by:**
-- [`DiscreteModule.local_duality_card_dvd`](../../LocalDuality/DualityInequality.lean/08-DiscreteModule.local_duality_card_dvd.md#frag-680ee79e) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`card_mul_card_le_of_le_pairingAnnihilator`](../../LocalDuality/DualityInequality.lean/06-card_mul_card_le_of_le_pairingAnnihilator.md#frag-ad1bed37) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 - [`card_relations_ge`](../../GreenbergWiles/SelmerRelations.lean/10-card_relations_ge.md#frag-e187f106) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
+- [`card_mul_card_le_of_le_pairingAnnihilator`](../../LocalDuality/DualityInequality.lean/06-card_mul_card_le_of_le_pairingAnnihilator.md#frag-ad1bed37) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`DiscreteModule.local_duality_card_dvd`](../../LocalDuality/DualityInequality.lean/08-DiscreteModule.local_duality_card_dvd.md#frag-680ee79e) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 <!-- /frag:links -->
 
 <a id="frag-6a5595f2"></a>

@@ -20,7 +20,7 @@
 | 8 | [`sum_pairDiscriminant_inv_le_tsum`](08-sum_pairDiscriminant_inv_le_tsum.md) | lemma | 126–187 | — | — | ⬜ | *not described yet* |
 | 9 | [`sum_pairDiscriminant_inv_le`](09-sum_pairDiscriminant_inv_le.md) | theorem | 190–228 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Gain.lean](../Gain.lean/README.md) · [LatticesOfCorank.lean](../LatticesOfCorank.lean/README.md)
+**Uses files:** [`src/New/Spanning/RemainingTerms/Gain.lean`](../Gain.lean/README.md) · [`src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`](../LatticesOfCorank.lean/README.md)
 
-**Used by files:** [Sum.lean](../Sum.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/Sum.lean`](../Sum.lean/README.md)
 <!-- /frag:index -->

@@ -55,11 +55,11 @@ content_hash: 430482e28fa5
 - [`heckePolyEval_sum_finrank_eq`](05-heckePolyEval_sum_finrank_eq.md#frag-79fdd5a7)
 
 **Used by:**
-- [`hecke_transfer_of_equivariant`](21-hecke_transfer_of_equivariant.md#frag-027e0420)
-- [`heckePolyOp_pairWeilTarget`](20-heckePolyOp_pairWeilTarget.md#frag-35c34830)
-- [`eq_zero_of_heckePolyOp_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/02-eq_zero_of_heckePolyOp_eq_zero.md#frag-a30061a1) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/31-New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum.md#frag-a7efe6e1) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`heckePolyOp_pairWeilTarget`](20-heckePolyOp_pairWeilTarget.md#frag-35c34830)
+- [`hecke_transfer_of_equivariant`](21-hecke_transfer_of_equivariant.md#frag-027e0420)
 - [`SiegelWeil.hasHeckePolynomial_of_apply_eq_smul_det`](26-SiegelWeil.hasHeckePolynomial_of_apply_eq_smul_det.md#frag-cc097974)
+- [`eq_zero_of_heckePolyOp_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/02-eq_zero_of_heckePolyOp_eq_zero.md#frag-a30061a1) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 <!-- /frag:links -->
 
 <a id="frag-68a77985"></a>

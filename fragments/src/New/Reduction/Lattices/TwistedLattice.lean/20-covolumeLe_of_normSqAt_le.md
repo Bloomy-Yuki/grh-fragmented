@@ -43,8 +43,8 @@ $$z_1,\dots,z_n\ \text{has covolume at most}\ n\,h .$$
 - [`norm_det_formGram_le`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/07-norm_det_formGram_le.md#frag-19824736) · `src/Lib/General/LinearAlgebra/GramDeterminant.lean`
 
 **Used by:**
-- [`star_inequality`](../../MainInequality.lean/02-star_inequality.md#frag-01ce88ed) · `src/New/Reduction/MainInequality.lean`
 - [`CovolumeLe.sumElim`](21-CovolumeLe.sumElim.md#frag-a5e0895c)
+- [`star_inequality`](../../MainInequality.lean/02-star_inequality.md#frag-01ce88ed) · `src/New/Reduction/MainInequality.lean`
 <!-- /frag:links -->
 
 <a id="frag-1774f7ba"></a>

@@ -44,21 +44,21 @@ content_hash: ec81dc17e386
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
-- [`adjoint_glue_goodLift`](../../LiftVolumeHeight.lean/10-adjoint_glue_goodLift.md#frag-41502460) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`inner_periodLift`, `twistFactor_smul_adjoint_glue_comp`](54-inner_periodLift-and-1-more.md#frag-666aac7f)
 - [`isOrthogonalToFalseLifts_glue_periodLift`](55-isOrthogonalToFalseLifts_glue_periodLift.md#frag-682f1c64)
-- [`isComparisonOperator_comparisonOp`](../../LiftVolumeHeight.lean/20-isComparisonOperator_comparisonOp.md#frag-892183dd) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`periodLift_injective`](56-periodLift_injective.md#frag-f63d35ad)
 - [`twistFactor_ne_zero`](57-twistFactor_ne_zero.md#frag-9fba7815)
+- [`adjoint_glue_goodLift`](../../LiftVolumeHeight.lean/10-adjoint_glue_goodLift.md#frag-41502460) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`inner_goodLift_comparisonOp`](../../LiftVolumeHeight.lean/11-inner_goodLift_comparisonOp.md#frag-db08f866) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`isOrthogonalToFalseLifts_comparisonOp`](../../LiftVolumeHeight.lean/12-isOrthogonalToFalseLifts_comparisonOp.md#frag-f4328a4b) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`periodLift_injective`](56-periodLift_injective.md#frag-f63d35ad)
+- [`isComparisonOperator_comparisonOp`](../../LiftVolumeHeight.lean/20-isComparisonOperator_comparisonOp.md#frag-892183dd) · `src/New/OneLift/LiftVolumeHeight.lean`
 <!-- /frag:links -->
 
 <a id="frag-d5a86e76"></a>
 ## 1 · `periodLift` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0a8353d7f897 noted=0a8353d7f897 -->

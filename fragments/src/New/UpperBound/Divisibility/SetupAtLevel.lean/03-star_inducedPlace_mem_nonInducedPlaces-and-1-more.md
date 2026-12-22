@@ -47,8 +47,8 @@ content_hash: 51bece91d45a
 
 **Used by:**
 - [`colengthDvd_integralFormsAt_diagPointN`](../ColengthAtLevel.lean/09-colengthDvd_integralFormsAt_diagPointN.md#frag-5e2268a7) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`map_adeleExtension_diagPoint`](06-map_adeleExtension_diagPoint.md#frag-7383b10d)
 - [`isSplitLevel_nonInducedPlaces`](04-isSplitLevel_nonInducedPlaces.md#frag-7a783fd8)
+- [`map_adeleExtension_diagPoint`](06-map_adeleExtension_diagPoint.md#frag-7383b10d)
 <!-- /frag:links -->
 
 <a id="frag-77145baa"></a>

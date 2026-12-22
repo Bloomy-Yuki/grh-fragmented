@@ -51,7 +51,7 @@ content_hash: 18f38a1e5691
 ## 1 · `Devissage.allBijective_freeAb_range_of_cech` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c7325f339c22 noted=c7325f339c22 -->

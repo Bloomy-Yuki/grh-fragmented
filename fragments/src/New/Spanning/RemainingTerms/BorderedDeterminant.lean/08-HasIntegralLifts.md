@@ -47,18 +47,18 @@ content_hash: 34c039fc4929
 
 **Used by:**
 - [`HasIntegralLifts.le_genIndex_det_zRowBlockDiagonal`](../Cut.lean/06-HasIntegralLifts.le_genIndex_det_zRowBlockDiagonal.md#frag-05a8b6b6) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`LinkSplitting`](../Cut.lean/13-LinkSplitting.md#frag-20251d27) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`exists_lifts_linkDiscSq_le`](../LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-6f06ba3b) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`minorNorm_sq_le_linkDiscSq_mul`](../Cut.lean/08-minorNorm_sq_le_linkDiscSq_mul.md#frag-8d573601) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`HasLevelLifts.hasIntegralLifts`](../LinkLattice.lean/16-HasLevelLifts.hasIntegralLifts.md#frag-c372c5c6) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`LinkSplitting`](../Cut.lean/13-LinkSplitting.md#frag-20251d27) · `src/New/Spanning/RemainingTerms/Cut.lean`
 - [`HasIntegralLifts.isIntMatrix_linkForm`](../Cut.lean/18-HasIntegralLifts.isIntMatrix_linkForm.md#frag-cc2d37ce) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`exists_lifts_linkDiscSq_le`](../LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-6f06ba3b) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`HasLevelLifts.hasIntegralLifts`](../LinkLattice.lean/16-HasLevelLifts.hasIntegralLifts.md#frag-c372c5c6) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-58c1fdd0"></a>
 ## 1 · `HasIntegralLifts` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=197c573c44ee noted=197c573c44ee -->

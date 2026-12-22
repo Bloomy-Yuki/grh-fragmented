@@ -53,7 +53,7 @@ content_hash: d5906b575fde
 ## 1 · `commute_inv_conjAtSplit_dualComponent_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=63aa808fceec noted=63aa808fceec -->

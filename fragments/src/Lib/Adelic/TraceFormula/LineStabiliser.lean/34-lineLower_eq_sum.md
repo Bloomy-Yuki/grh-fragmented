@@ -56,8 +56,8 @@ content_hash: dde7cdbf1ce1
 - [`lowerCosetRep_mem_doubleCoset`](20-lowerCosetRep_mem_doubleCoset.md#frag-6d0100ca)
 
 **Used by:**
-- [`inner_lineRaise`](38-inner_lineRaise.md#frag-b30230d4)
 - [`raiseCosetRep_apply_lineLower`](35-raiseCosetRep_apply_lineLower.md#frag-d3b8a934)
+- [`inner_lineRaise`](38-inner_lineRaise.md#frag-b30230d4)
 <!-- /frag:links -->
 
 <a id="frag-04b114fb"></a>

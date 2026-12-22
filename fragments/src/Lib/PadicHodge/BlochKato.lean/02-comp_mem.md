@@ -43,15 +43,15 @@ content_hash: 1294f20f2961
 - [`tensorAction_periodTensorMap`](../Crystalline/Basic.lean/28-tensorAction_periodTensorMap.md#frag-2ed3fb28) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`mapRel_crysRelations_subset`](../../../New/Congruences/Selmer/TwistingTheorem.lean/03-mapRel_crysRelations_subset.md#frag-7e20961c) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 - [`crysCocycles.apply_eq_zero_of_cyclotomicGp`](32-crysCocycles.apply_eq_zero_of_cyclotomicGp.md#frag-cc2d81ba)
+- [`mapRel_crysRelations_subset`](../../../New/Congruences/Selmer/TwistingTheorem.lean/03-mapRel_crysRelations_subset.md#frag-7e20961c) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-659d6d89"></a>
 ## 1 · `comp_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=16196c06be1b noted=16196c06be1b -->

@@ -42,17 +42,17 @@ content_hash: 34e3d4d34a0b
 - [`toCycloField`](../../../Reduction/Data/FieldsAndPlaces.lean/17-toCycloField.md#frag-7873ba02) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`oddClassBound`](../../FirstOrder/TraceRelations.lean/02-oddClassBound.md#frag-86146542) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`oddClassBound_ne_zero`, `eventually_length_shaOdd_le`, `oddClassBound_le`](../../FirstOrder/TraceRelations.lean/03-oddClassBound_ne_zero-and-2-more.md#frag-a25a11ca) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`exists_isUnit_cyclotomicChar_pow_sub_one`](../../FirstOrder/DenominatorBound.lean/02-exists_isUnit_cyclotomicChar_pow_sub_one.md#frag-b641933b) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`exists_taylorWilesPlaces_hasRootChain`](../../FirstOrder/DenominatorBound.lean/11-exists_taylorWilesPlaces_hasRootChain.md#frag-f4f3e71b) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`oddClassBound`](../../FirstOrder/TraceRelations.lean/02-oddClassBound.md#frag-86146542) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`oddClassBound_ne_zero`, `oddClassBound_le`, `eventually_length_shaOdd_le`](../../FirstOrder/TraceRelations.lean/03-oddClassBound_ne_zero-and-2-more.md#frag-a25a11ca) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 <!-- /frag:links -->
 
 <a id="frag-4a3fd7e5"></a>
 ## 1 · `_root_.New.Data.algebraMap_mem_cycloField` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=91b323d4407e noted=91b323d4407e -->

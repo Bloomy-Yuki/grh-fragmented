@@ -43,9 +43,9 @@ content_hash: 04c4a610504b
 - [`GlModule.casimir_eq_diag_add_twoRho_add`](20-GlModule.casimir_eq_diag_add_twoRho_add.md#frag-80f1d787)
 
 **Used by:**
-- [`HCParam.IsKHighest.sum_card_sq_add_mul_nonneg`](23-HCParam.IsKHighest.sum_card_sq_add_mul_nonneg.md#frag-50f8a319)
 - [`HCParam.IsKHighest.finite_filtration`](../HighestVectorsAndFiltration.lean/08-HCParam.IsKHighest.finite_filtration.md#frag-a9e83c81) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`New.exists_detecting_family`](../HighestVectorsAndFiltration.lean/21-New.exists_detecting_family.md#frag-d2b0ba5a) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`HCParam.IsKHighest.sum_card_sq_add_mul_nonneg`](23-HCParam.IsKHighest.sum_card_sq_add_mul_nonneg.md#frag-50f8a319)
 <!-- /frag:links -->
 
 <a id="frag-eec20a53"></a>

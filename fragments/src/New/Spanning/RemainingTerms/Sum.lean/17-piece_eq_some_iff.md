@@ -53,7 +53,7 @@ content_hash: 87578df51d08
 ## 1 · `piece_eq_some_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=44e00d786a16 noted=44e00d786a16 -->

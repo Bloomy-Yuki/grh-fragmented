@@ -44,13 +44,13 @@ content_hash: 385a69474f9d
 - [`isPullback_fibreProd`](../BijectiveComparisons.lean/28-isPullback_fibreProd.md#frag-efdf03e0) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
 **Used by:**
-- [`HasPartitions.hasZariskiDescent`](24-HasPartitions.hasZariskiDescent.md#frag-02719c0d)
 - [`HasPartitions.isCohomDense_partition`](23-HasPartitions.isCohomDense_partition.md#frag-1bf1ea91)
+- [`HasPartitions.hasZariskiDescent`](24-HasPartitions.hasZariskiDescent.md#frag-02719c0d)
+- [`IsCohomDense.isCohomEquiv_of_fromPreimage`](26-IsCohomDense.isCohomEquiv_of_fromPreimage.md#frag-5d6e6841)
+- [`TestCohomology.isCohomEquiv_sup_of_isCohomDense`](../ProperFunctors.lean/03-TestCohomology.isCohomEquiv_sup_of_isCohomDense.md#frag-b2589103) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`isCohomEquiv_of_le`](../RelativeChains.lean/18-isCohomEquiv_of_le.md#frag-939554a1) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`excision`](../RelativeChains.lean/19-excision.md#frag-4541c7f7) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killingPlaces`](../../ProperBaseChange/Theorem.lean/14-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killin.md#frag-572099a9) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`IsCohomDense.isCohomEquiv_of_fromPreimage`](26-IsCohomDense.isCohomEquiv_of_fromPreimage.md#frag-5d6e6841)
-- [`isCohomEquiv_of_le`](../RelativeChains.lean/18-isCohomEquiv_of_le.md#frag-939554a1) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
-- [`TestCohomology.isCohomEquiv_sup_of_isCohomDense`](../ProperFunctors.lean/03-TestCohomology.isCohomEquiv_sup_of_isCohomDense.md#frag-b2589103) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 <!-- /frag:links -->
 
 <a id="frag-5c54ce0d"></a>

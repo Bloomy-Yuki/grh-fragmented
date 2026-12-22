@@ -39,29 +39,29 @@ content_hash: b48852dec6f7
 - [`freeAb`](03-H-and-9-more.md#frag-c9e99bdd)
 
 **Used by:**
+- [`freeAb.desc_of`](51-freeAb.desc_of.md#frag-412e22ae)
+- [`freeAb.prod`](../RelativeChains.lean/06-freeAb.prod.md#frag-55c08af3) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
+- [`cohomology_eq_zero_of_locallyZero`](../RelativeChains.lean/10-cohomology_eq_zero_of_locallyZero.md#frag-76d59e3b) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
+- [`detCochain`](../../Hodge/GrothendieckSymbol.lean/09-detCochain.md#frag-72e5ac9a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`volumeForm`](../../Hodge/GrothendieckSymbol.lean/13-volumeForm-and-3-more.md#frag-8724c02a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`snocRel.split`](../../Hodge/GrothendieckSymbol.lean/31-snocRel.split.md#frag-686ca244) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`snocRel.detTensor`](../../Hodge/GrothendieckSymbol.lean/33-snocRel.detTensor.md#frag-a4cac604) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`Gm.ofCoord`](../../PointClass/ProjectiveNonvanishing.lean/03-Gm.ofCoord.md#frag-04ff04da) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`projSpace.exists_hodgeTateMap_pointClass_line`](../../PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`freeAb.desc_of`](51-freeAb.desc_of.md#frag-412e22ae)
-- [`oneLocConst`](../../TorsionTheories.lean/32-oneLocConst.md#frag-48d7d632) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`freeAb.prod`](../RelativeChains.lean/06-freeAb.prod.md#frag-55c08af3) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
+- [`tateGen`](../../ProjectiveLine/ChernClass.lean/09-tateGen.md#frag-e39b790e) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`map_etaClass_eq_zero_of_coboundary`](../../ProjectiveLine/ChernClass.lean/47-map_etaClass_eq_zero_of_coboundary.md#frag-6025b4db) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`snocRel.split`](../../Hodge/GrothendieckSymbol.lean/31-snocRel.split.md#frag-686ca244) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`detCochain`](../../Hodge/GrothendieckSymbol.lean/09-detCochain.md#frag-72e5ac9a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`cohomology_eq_zero_of_locallyZero`](../RelativeChains.lean/10-cohomology_eq_zero_of_locallyZero.md#frag-76d59e3b) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
-- [`volumeForm`](../../Hodge/GrothendieckSymbol.lean/13-volumeForm-and-3-more.md#frag-8724c02a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`gluing`](../../ProjectiveLine/PerfectLine.lean/06-gluing.md#frag-bb541792) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`origin`, `projFirst`, `oneSub`](../../ProjectiveLine/PerfectLine.lean/08-origin-and-2-more.md#frag-cc85013d) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
 - [`instance : Mono gluing`](../../ProjectiveLine/PerfectLine.lean/14-instance-Mono-gluing.md#frag-88590c12) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
 - [`exists_isTodaCancellation_etaClass`](../../ProjectiveLine/TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-904cf6bb) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`oneSub`, `origin`, `projFirst`](../../ProjectiveLine/PerfectLine.lean/08-origin-and-2-more.md#frag-97a1b8fa) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
-- [`snocRel.detTensor`](../../Hodge/GrothendieckSymbol.lean/33-snocRel.detTensor.md#frag-a4cac604) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`gluing`](../../ProjectiveLine/PerfectLine.lean/06-gluing.md#frag-bb541792) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
-- [`tateGen`](../../ProjectiveLine/ChernClass.lean/09-tateGen.md#frag-e39b790e) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`oneLocConst`](../../TorsionTheories.lean/32-oneLocConst.md#frag-48d7d632) · `src/Lib/Cohomology/TorsionTheories.lean`
 <!-- /frag:links -->
 
 <a id="frag-c739d075"></a>
 ## 1 · `freeAb.desc` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=325308b2c5ac noted=325308b2c5ac -->

@@ -42,10 +42,10 @@ content_hash: d4afdd2224fc
 - [`thetaSpace.mul`](../../ComplexTheta/AppellHumbertData.lean/31-thetaSpace.mul.md#frag-17abc6f4) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
+- [`hasShiftBound_one_of_ker`](../MultiplicativeNorm.lean/20-hasShiftBound_one_of_ker.md#frag-1e82d6cb) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`LatticeForm.HasShiftBound.of_doubling`](14-LatticeForm.HasShiftBound.of_doubling.md#frag-0612f5e9)
 - [`mul_le_iSup_of_hasShiftBound`](17-mul_le_iSup_of_hasShiftBound.md#frag-139ccb57)
 - [`LatticeForm.HasShiftBound.of_isPosRiemann_sub`](19-LatticeForm.HasShiftBound.of_isPosRiemann_sub.md#frag-1798a74f)
-- [`hasShiftBound_one_of_ker`](../MultiplicativeNorm.lean/20-hasShiftBound_one_of_ker.md#frag-1e82d6cb) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`exists_forall_valuation_thetaCoord_zero_le`](../../ThetaNormality/RiemannRelation.lean/11-exists_forall_valuation_thetaCoord_zero_le.md#frag-85084357) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 <!-- /frag:links -->
 

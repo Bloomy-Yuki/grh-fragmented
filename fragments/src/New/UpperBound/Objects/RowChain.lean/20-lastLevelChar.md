@@ -47,7 +47,7 @@ content_hash: c0653caff415
 **Used by:**
 - [`Θ`](../../../Determinant/Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-0af0119b) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`targetLattice`](../../../Reduction/IntegralTargetForms.lean/03-targetLattice.md#frag-441a5056) · `src/New/Reduction/IntegralTargetForms.lean`
-- [`lowerChain_mem_levelSpace`](21-lowerChain_mem_levelSpace.md#frag-68d267a3)
+- [`lowerChain_mem_levelSpace`](21-lowerChain_mem_levelSpace.md#frag-edafc02b)
 - [`lowerChainAtLevel`](22-lowerChainAtLevel-and-1-more.md#frag-c0de42dc)
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: c0653caff415
 ## 1 · `lastLevelChar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7459502d3d04 noted=7459502d3d04 -->

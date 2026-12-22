@@ -51,8 +51,8 @@ content_hash: ee75b042176e
 - [`matrixToVec_zero`](../../../../Lib/Weil/DualPair/WeilAction.lean/02-vecToMatrix_matrixToVec-and-4-more.md#frag-5cb1ec74) · `src/Lib/Weil/DualPair/WeilAction.lean`
 
 **Used by:**
-- [`exists_rowColExchangeIdentity_of_even_rank`](../TheoremForPartners.lean/11-exists_rowColExchangeIdentity_of_even_rank.md#frag-705aa1e2) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exists_rowColExchangeIdentity_removing_planes`](20-exists_rowColExchangeIdentity_removing_planes.md#frag-9c1648e4)
+- [`exists_rowColExchangeIdentity_of_even_rank`](../TheoremForPartners.lean/11-exists_rowColExchangeIdentity_of_even_rank.md#frag-705aa1e2) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-08abff37"></a>

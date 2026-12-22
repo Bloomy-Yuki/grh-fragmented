@@ -42,22 +42,22 @@ content_hash: d358ed4e0b0c
 - [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`snocRel.reindexWitness_comp_split`](32-snocRel.reindexWitness_comp_split.md#frag-0fb45353)
 - [`exists_jouanolouRel_of_unimodular`](07-exists_jouanolouRel_of_unimodular.md#frag-2ed3895d)
-- [`pi_comp_detCocycle`](12-pi_comp_detCocycle.md#frag-32bb4b8e)
-- [`smul_grothendieckSymbol_eq_fractionClass`](18-smul_grothendieckSymbol_eq_fractionClass.md#frag-5322a0ce)
-- [`snocRel.split`](31-snocRel.split.md#frag-686ca244)
-- [`snocRel.dropLast`](30-snocRel.dropLast.md#frag-8d8c1a6c)
-- [`snocRel`](26-snocRel.md#frag-b923355a)
 - [`detCocycle`](11-detCocycle.md#frag-c8a37e1a)
+- [`pi_comp_detCocycle`](12-pi_comp_detCocycle.md#frag-32bb4b8e)
 - [`exists_jouanolouRel_of_le_unimodularLocus`](16-exists_jouanolouRel_of_le_unimodularLocus.md#frag-cf29c600)
+- [`smul_grothendieckSymbol_eq_fractionClass`](18-smul_grothendieckSymbol_eq_fractionClass.md#frag-5322a0ce)
+- [`snocRel`](26-snocRel.md#frag-b923355a)
+- [`snocRel.dropLast`](30-snocRel.dropLast.md#frag-8d8c1a6c)
+- [`snocRel.split`](31-snocRel.split.md#frag-686ca244)
+- [`snocRel.reindexWitness_comp_split`](32-snocRel.reindexWitness_comp_split.md#frag-0fb45353)
 <!-- /frag:links -->
 
 <a id="frag-a2ada371"></a>
 ## 1 · `jouanolouRel` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=098844089f63 noted=098844089f63 -->

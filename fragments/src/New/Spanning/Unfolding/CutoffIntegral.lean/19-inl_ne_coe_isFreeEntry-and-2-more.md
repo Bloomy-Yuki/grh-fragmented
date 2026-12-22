@@ -47,8 +47,8 @@ content_hash: 378509e15cd7
 
 **Used by:**
 - [`rowCoords_fst_mem_freeLattice`](28-rowCoords_fst_mem_freeLattice.md#frag-2eb8c35e)
-- [`exists_rowCoords_snd_eq`](31-exists_rowCoords_snd_eq.md#frag-9c40e9c5)
 - [`exists_rowCoords_fst_eq`](29-exists_rowCoords_fst_eq.md#frag-ef1f1f8b)
+- [`exists_rowCoords_snd_eq`](31-exists_rowCoords_snd_eq.md#frag-9c40e9c5)
 - [`exists_box_existsUnique_rowCoords_mem`](32-exists_box_existsUnique_rowCoords_mem.md#frag-608041bd)
 <!-- /frag:links -->
 

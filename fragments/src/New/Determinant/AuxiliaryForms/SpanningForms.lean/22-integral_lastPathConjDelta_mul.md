@@ -64,6 +64,7 @@ content_hash: 2e574d46114f
 - [`classSum_deltaForm`](../../../../Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean/22-classSum_deltaForm.md#frag-085afd53) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelSpace_smoothFormRep_apply`](../../../../Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean/02-levelSpace_smoothFormRep_apply.md#frag-8cf4e512) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
+- [`classIntegral_eq_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/11-classIntegral_eq_classSum.md#frag-ef2eef42) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
 - [`exists_dualPairing_eq_mul_lastPathPeriod`](25-exists_dualPairing_eq_mul_lastPathPeriod.md#frag-7ad65529)
@@ -172,7 +173,7 @@ TODO(agent): one line saying what this block is.
       (lastPathDelta ϑ x v).1.1 g ⬝ᵥ D.dualPairing.map (↑) *ᵥ (D.lowerChain ϑ y).1 g
     rw [h_left, h_right]
 ```
-<sub>`frag:c2b8d46b` · L608–643 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`levelY`](../../../UpperBound/Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`columnsY`](../../../UpperBound/Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`lastEntry`](../../../UpperBound/Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d), [`lowerChain`](../../../UpperBound/Objects/RowChain.lean/14-lastLevel-and-2-more.md#frag-53848d34) +22 more</sub>
+<sub>`frag:c2b8d46b` · L608–643 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`levelY`](../../../UpperBound/Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`columnsY`](../../../UpperBound/Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`lastEntry`](../../../UpperBound/Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d), [`lowerChain`](../../../UpperBound/Objects/RowChain.lean/14-lastLevel-and-2-more.md#frag-53848d34) +23 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

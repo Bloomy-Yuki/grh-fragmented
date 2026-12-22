@@ -40,15 +40,15 @@ content_hash: ea49aa771ddc
 - [`deductionTerm_empty`](24-deductionTerm_empty.md#frag-1f461e27)
 
 **Used by:**
-- [`mul_sum_deductionTerm_le`](30-mul_sum_deductionTerm_le.md#frag-041a7f1c)
 - [`summable_deductionAt`](28-summable_deductionAt.md#frag-9eef8cbf)
+- [`mul_sum_deductionTerm_le`](30-mul_sum_deductionTerm_le.md#frag-041a7f1c)
 <!-- /frag:links -->
 
 <a id="frag-e4384a9e"></a>
 ## 1 · `deductionAt_nonneg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2eea981d7c66 noted=2eea981d7c66 -->

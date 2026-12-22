@@ -50,8 +50,8 @@ content_hash: 1150e12f5f15
 - [`two_mul_card_rowIndex_lt`](34-two_mul_card_rowIndex_lt.md#frag-9092ca54)
 
 **Used by:**
-- [`hasSum_inner_rallisOperator`](39-coe_rallisOperator_apply-and-2-more.md#frag-43aeedcb)
 - [`exists_end_eq_liftSeries`](37-exists_end_eq_liftSeries.md#frag-67dbebd3)
+- [`hasSum_inner_rallisOperator`](39-coe_rallisOperator_apply-and-2-more.md#frag-43aeedcb)
 <!-- /frag:links -->
 
 <a id="frag-98bd3940"></a>

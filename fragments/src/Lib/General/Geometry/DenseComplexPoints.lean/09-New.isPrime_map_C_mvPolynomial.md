@@ -47,7 +47,7 @@ content_hash: 2dedee2411f5
 ## 1 · `New.isPrime_map_C_mvPolynomial` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ab22f570a7cd noted=ab22f570a7cd -->

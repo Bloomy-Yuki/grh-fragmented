@@ -46,9 +46,9 @@ content_hash: 99cd59a4ed6d
 
 **Used by:**
 - [`norm_piPrime_lt_one`](18-norm_piPrime_lt_one.md#frag-28614247)
-- [`norm_piPrime_le_rpow`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/04-norm_piPrime_le_rpow.md#frag-37f78154) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 - [`norm_piPrime_eq_rpow_pow`](19-norm_piPrime_eq_rpow_pow.md#frag-74688b41)
 - [`norm_piPrimeInt`](21-coe_piPrimeInt-and-1-more.md#frag-8ad32933)
+- [`norm_piPrime_le_rpow`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/04-norm_piPrime_le_rpow.md#frag-37f78154) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 <!-- /frag:links -->
 
 <a id="frag-3a3addb4"></a>

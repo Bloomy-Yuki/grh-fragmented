@@ -50,7 +50,7 @@ content_hash: c403e6c965e1
 ## 1 · `exists_galConjugate` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d1c12250a443 noted=d1c12250a443 -->

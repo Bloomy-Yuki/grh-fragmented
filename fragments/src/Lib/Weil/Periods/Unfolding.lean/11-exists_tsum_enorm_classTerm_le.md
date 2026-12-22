@@ -57,8 +57,8 @@ content_hash: bf317d2e6783
 - [`classTerm_smul`](10-classTerm_smul.md#frag-74c5f141)
 
 **Used by:**
-- [`exists_tsum_enorm_classTerm_mul_le`](24-exists_tsum_enorm_classTerm_mul_le.md#frag-64eec301)
 - [`lintegral_tsum_enorm_classTerm_lt_top`](12-lintegral_tsum_enorm_classTerm_lt_top.md#frag-adee1810)
+- [`exists_tsum_enorm_classTerm_mul_le`](24-exists_tsum_enorm_classTerm_mul_le.md#frag-64eec301)
 <!-- /frag:links -->
 
 <a id="frag-3f3c1476"></a>

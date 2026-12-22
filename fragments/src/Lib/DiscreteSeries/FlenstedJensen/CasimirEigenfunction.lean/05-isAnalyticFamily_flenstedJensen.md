@@ -45,8 +45,8 @@ content_hash: d010ccda1cd8
 
 **Used by:**
 - [`HCParam.analyticAt_dsCoeff`](06-HCParam.analyticAt_dsCoeff.md#frag-30543559)
-- [`casimir_dsCoeffSmooth`](36-casimir_dsCoeffSmooth.md#frag-64b20e12)
 - [`analyticOnNhd_splitCoeff`](28-analyticOnNhd_splitCoeff.md#frag-892c26ff)
+- [`casimir_dsCoeffSmooth`](36-casimir_dsCoeffSmooth.md#frag-64b20e12)
 <!-- /frag:links -->
 
 <a id="frag-dd84a6d3"></a>

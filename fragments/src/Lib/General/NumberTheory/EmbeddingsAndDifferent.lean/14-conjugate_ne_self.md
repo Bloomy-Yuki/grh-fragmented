@@ -44,7 +44,7 @@ content_hash: 363a5725cc64
 ## 1 · `conjugate_ne_self` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d517531689b9 noted=d517531689b9 -->

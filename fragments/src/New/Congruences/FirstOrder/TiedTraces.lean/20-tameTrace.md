@@ -44,18 +44,18 @@ content_hash: a0289d7cd3d6
 - [`traceElement`](19-traceElement.md#frag-daaf6895)
 
 **Used by:**
-- [`tameTrace_smul_eq_diamond_sub_one`](24-tameTrace_smul_eq_diamond_sub_one.md#frag-0bac9935)
-- [`weightedSum_indDet_mul_tameTrace`](27-weightedSum_indDet_mul_tameTrace.md#frag-222f4006)
-- [`tameTrace_smul_eq_aevalHecke`](26-tameTrace_smul_eq_aevalHecke.md#frag-2b70b8ad)
 - [`exists_mul_traceElement_tameGenerator_eq_frob`](../AuxiliaryPrimeTie.lean/05-exists_mul_traceElement_tameGenerator_eq_frob.md#frag-64820d73) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`map_aevalHecke_valMinAbs_mul_tameTrace`](31-map_aevalHecke_valMinAbs_mul_tameTrace.md#frag-eeefef14)
+- [`tameTrace_smul_eq_diamond_sub_one`](24-tameTrace_smul_eq_diamond_sub_one.md#frag-0bac9935)
+- [`tameTrace_smul_eq_aevalHecke`](26-tameTrace_smul_eq_aevalHecke.md#frag-5a139a95)
+- [`weightedSum_indDet_mul_tameTrace`](27-weightedSum_indDet_mul_tameTrace.md#frag-222f4006)
+- [`map_aevalHecke_valMinAbs_mul_tameTrace`](31-map_aevalHecke_valMinAbs_mul_tameTrace.md#frag-ff81e6af)
 <!-- /frag:links -->
 
 <a id="frag-3a3bfb24"></a>
 ## 1 · `tameTrace` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=758658fe6d93 noted=758658fe6d93 -->

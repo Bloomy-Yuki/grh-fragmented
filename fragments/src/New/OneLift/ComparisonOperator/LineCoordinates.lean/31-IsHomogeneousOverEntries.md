@@ -50,7 +50,7 @@ content_hash: db13782b9359
 ## 1 · `IsHomogeneousOverEntries` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a6945b36132d noted=a6945b36132d -->

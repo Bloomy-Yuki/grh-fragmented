@@ -42,26 +42,26 @@ content_hash: 9f82cf66556b
 - [`restrictU_rightDerivMatrix_eq_zero`](13-restrictU_rightDerivMatrix_eq_zero.md#frag-a09b9de9)
 
 **Used by:**
+- [`apply_casimirK_rightDeriv_of_lowest_weight`](../CasimirEigenfunction.lean/35-apply_casimirK_rightDeriv_of_lowest_weight.md#frag-8dd97ebe) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`casimir_dsCoeffSmooth`](../CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-e49a3e5d) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`rightDeriv_restrictU`](15-rightDeriv_restrictU-and-1-more.md#frag-bc5a004d)
+- [`hasDerivAt_curve`](16-hasDerivAt_curve.md#frag-d942dc6c)
+- [`hasDerivAt_rightDeriv_expU`](17-hasDerivAt_rightDeriv_expU.md#frag-d57f678c)
+- [`rightDeriv_apply_eq_of_hasFDerivAt`](18-rightDeriv_apply_eq_of_hasFDerivAt.md#frag-ccf133c2)
 - [`rightDeriv_comp_clm`](19-rightDeriv_comp_clm.md#frag-05868a9b)
 - [`bumpDeriv`](20-Bumps-and-1-more.md#frag-06c1afcd)
-- [`rightDeriv_apply_eq_of_hasFDerivAt`](18-rightDeriv_apply_eq_of_hasFDerivAt.md#frag-114bfd8f)
-- [`rightDeriv_smear`](26-rightDeriv_smear.md#frag-2e712676)
-- [`isKHighest_dsGenerator`](../SquareIntegrability.lean/14-isKHighest_dsGenerator.md#frag-335ae394) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`HCParam.DsModule`, `HCParam.dsAction`](../SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`hasDerivAt_smear`](25-hasDerivAt_smear.md#frag-5f4b229c)
-- [`casimir_dsCoeffSmooth`](../CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-64b20e12) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`apply_casimirK_rightDeriv_of_lowest_weight`](../CasimirEigenfunction.lean/35-apply_casimirK_rightDeriv_of_lowest_weight.md#frag-8dd97ebe) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`rightDeriv_smear`](26-rightDeriv_smear.md#frag-bb0da38e)
+- [`HCParam.DsModule`, `HCParam.dsAction`](../SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`isKHighest_dsGenerator`](../SquareIntegrability.lean/14-isKHighest_dsGenerator.md#frag-335ae394) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`norm_rightDeriv_dsCoeffSmooth_le`](../SquareIntegrability.lean/37-norm_rightDeriv_dsCoeffSmooth_le.md#frag-b836604d) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`rightDeriv_restrictU`](15-rightDeriv_restrictU-and-1-more.md#frag-bc5a004d)
-- [`hasDerivAt_rightDeriv_expU`](17-hasDerivAt_rightDeriv_expU.md#frag-d57f678c)
-- [`hasDerivAt_curve`](16-hasDerivAt_curve.md#frag-d942dc6c)
 <!-- /frag:links -->
 
 <a id="frag-ea69a1bf"></a>
 ## 1 · `rightDeriv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8f6b51005226 noted=8f6b51005226 -->

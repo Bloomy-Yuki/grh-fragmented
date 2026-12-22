@@ -56,8 +56,8 @@ content_hash: 33f89e235ebb
 - [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`norm_mul_modKernelStdSpace_one_le_one`](../../../OneLift/ComparisonOperator/FirstFactors.lean/18-norm_mul_modKernelStdSpace_one_le_one.md#frag-34a4dec1) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`norm_mul_modKernelStdSpace_twistedChiMPow_le_one`](../../../OneLift/ComparisonOperator/FirstFactors.lean/17-norm_mul_modKernelStdSpace_twistedChiMPow_le_one.md#frag-a6fb1cb7) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`norm_mul_modKernelStdSpace_one_le_one`](../../../OneLift/ComparisonOperator/FirstFactors.lean/18-norm_mul_modKernelStdSpace_one_le_one.md#frag-34a4dec1) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`exists_ne_zero_isModKernelScale`](14-exists_ne_zero_isModKernelScale.md#frag-f8010c74)
 <!-- /frag:links -->
 
@@ -65,7 +65,7 @@ content_hash: 33f89e235ebb
 ## 1 · `IsModKernelScale` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2f43e3ce8136 noted=2f43e3ce8136 -->

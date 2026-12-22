@@ -49,7 +49,7 @@ content_hash: d36d31acde35
 ## 1 · `Exchange.matrixFourier_eq_and_star_mul_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=680608f0c042 noted=680608f0c042 -->

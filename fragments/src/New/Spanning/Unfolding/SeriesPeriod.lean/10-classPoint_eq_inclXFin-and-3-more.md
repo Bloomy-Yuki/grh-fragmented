@@ -64,12 +64,12 @@ content_hash: 159d191f4408
 **Used by:**
 - [`sourceFn_classSection`](14-sourceFn_classSection.md#frag-0924589c)
 - [`classSection`](11-classSection-and-1-more.md#frag-18d76c0f)
-- [`exists_integral_besselMeasure_eq_sum`](25-exists_integral_besselMeasure_eq_sum.md#frag-ade2d467)
 - [`exists_ratEquiv_mul_classPoint`](13-exists_ratEquiv_mul_classPoint.md#frag-b5467da8)
-- [`eq_and_exists_classUnipotent_of_mem_coset`](21-eq_and_exists_classUnipotent_of_mem_coset.md#frag-662384f0)
+- [`exists_integral_besselMeasure_eq_sum`](25-exists_integral_besselMeasure_eq_sum.md#frag-ade2d467)
 - [`exists_ratBessel_mul_mem_coset`](20-exists_ratBessel_mul_mem_coset.md#frag-acaeea7c)
-- [`exists_integral_poincareSeries_eq_period`](27-exists_integral_poincareSeries_eq_period.md#frag-ab918dda)
+- [`eq_and_exists_classUnipotent_of_mem_coset`](21-eq_and_exists_classUnipotent_of_mem_coset.md#frag-662384f0)
 - [`isCutoff_sum_classWeight`](24-isCutoff_sum_classWeight.md#frag-de8b60dd)
+- [`exists_integral_poincareSeries_eq_period`](27-exists_integral_poincareSeries_eq_period.md#frag-ab918dda)
 <!-- /frag:links -->
 
 <a id="frag-f4b751c5"></a>

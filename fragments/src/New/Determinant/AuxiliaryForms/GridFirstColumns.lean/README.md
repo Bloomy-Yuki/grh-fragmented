@@ -42,7 +42,7 @@
 | 30 | [`exists_diagonalPeriodForm_transposedChain_eq`](30-exists_diagonalPeriodForm_transposedChain_eq.md) | lemma | 818–842 | — | — | ⬜ | *not described yet* |
 | 31 | [`exists_isPathDatum_diagonalPeriodForm_eq`](31-exists_isPathDatum_diagonalPeriodForm_eq.md) | lemma | 845–868 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PathData.lean](../PathData.lean/README.md) · [Moduli.lean](../../Chain/Moduli.lean/README.md) · [GluedLattices.lean](../../../OneLift/ComparisonOperator/GluedLattices.lean/README.md) · [LevelIdeles.lean](../../../UpperBound/Seesaw/LevelIdeles.lean/README.md)
+**Uses files:** [`src/New/Determinant/AuxiliaryForms/PathData.lean`](../PathData.lean/README.md) · [`src/New/Determinant/Chain/Moduli.lean`](../../Chain/Moduli.lean/README.md) · [`src/New/OneLift/ComparisonOperator/GluedLattices.lean`](../../../OneLift/ComparisonOperator/GluedLattices.lean/README.md) · [`src/New/UpperBound/Seesaw/LevelIdeles.lean`](../../../UpperBound/Seesaw/LevelIdeles.lean/README.md)
 
-**Used by files:** [FirstPath.lean](../FirstPath.lean/README.md) · [LastPath.lean](../LastPath.lean/README.md)
+**Used by files:** [`src/New/Determinant/AuxiliaryForms/FirstPath.lean`](../FirstPath.lean/README.md) · [`src/New/Determinant/AuxiliaryForms/LastPath.lean`](../LastPath.lean/README.md)
 <!-- /frag:index -->

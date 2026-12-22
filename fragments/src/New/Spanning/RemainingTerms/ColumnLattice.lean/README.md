@@ -24,7 +24,7 @@
 | 12 | [`exists_int_eq_sum_re`](12-exists_int_eq_sum_re.md) | lemma | 198–255 | — | — | ⬜ | *not described yet* |
 | 13 | [`exists_isAddFundamentalDomain_columnLattice`](13-exists_isAddFundamentalDomain_columnLattice.md) | theorem | 258–295 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FrameCount.lean](../FrameCount.lean/README.md)
+**Uses files:** [`src/New/Spanning/RemainingTerms/FrameCount.lean`](../FrameCount.lean/README.md)
 
-**Used by files:** [SchurOrbit.lean](../SchurOrbit.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/SchurOrbit.lean`](../SchurOrbit.lean/README.md)
 <!-- /frag:index -->

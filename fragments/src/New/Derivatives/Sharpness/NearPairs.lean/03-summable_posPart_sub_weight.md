@@ -44,8 +44,8 @@ content_hash: 593bc2988166
 
 **Used by:**
 - [`posPart_le_localPrimeSum`](../Cases.lean/18-posPart_le_localPrimeSum.md#frag-3cab8849) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`localPrimeSum_add_le_mul_tsum_partnerTerm_add`](../../../UpperBound/Divisibility/JetExponent.lean/21-localPrimeSum_add_le_mul_tsum_partnerTerm_add.md#frag-46f26dd7) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 - [`mul_sum_weight_sub_localPrimeSumTotal`](18-mul_sum_weight_sub_localPrimeSumTotal.md#frag-910c07b4)
+- [`localPrimeSum_add_le_mul_tsum_partnerTerm_add`](../../../UpperBound/Divisibility/JetExponent.lean/21-localPrimeSum_add_le_mul_tsum_partnerTerm_add.md#frag-46f26dd7) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 <!-- /frag:links -->
 
 <a id="frag-1d673213"></a>

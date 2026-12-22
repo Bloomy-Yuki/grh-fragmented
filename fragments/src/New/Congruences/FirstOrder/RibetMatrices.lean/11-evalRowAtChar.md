@@ -39,21 +39,21 @@ content_hash: 10f0a7c07238
 - [`polyChar`](05-polyChar.md#frag-d46b4779)
 
 **Used by:**
-- [`exists_sum_mul_det_of_mem_fittingIdeal_evalRowAtChar`](46-exists_sum_mul_det_of_mem_fittingIdeal_evalRowAtChar.md#frag-057028a8)
-- [`exists_unit_rows_mem_tiedRows`](45-exists_unit_rows_mem_tiedRows.md#frag-112a39c7)
-- [`exists_mem_fittingIdeal_character`](42-exists_mem_fittingIdeal_character.md#frag-314c96c9)
-- [`nonempty_characterRows`](47-nonempty_characterRows.md#frag-6b1ae2aa)
-- [`mem_map_tiedRows_iff`](40-mem_map_tiedRows_iff.md#frag-6cbae444)
-- [`isCharacterCocycle_of_tiedRows`](39-isCharacterCocycle_of_tiedRows.md#frag-88cd142c)
-- [`tie_mem_map_tiedRows`](41-tie_mem_map_tiedRows.md#frag-a50d6c08)
 - [`evalRowAtChar_apply`](12-evalRowAtChar_apply.md#frag-e6371a43)
+- [`isCharacterCocycle_of_tiedRows`](39-isCharacterCocycle_of_tiedRows.md#frag-88cd142c)
+- [`mem_map_tiedRows_iff`](40-mem_map_tiedRows_iff.md#frag-6cbae444)
+- [`tie_mem_map_tiedRows`](41-tie_mem_map_tiedRows.md#frag-a50d6c08)
+- [`exists_mem_fittingIdeal_character`](42-exists_mem_fittingIdeal_character.md#frag-b2194a0c)
+- [`exists_unit_rows_mem_tiedRows`](45-exists_unit_rows_mem_tiedRows.md#frag-112a39c7)
+- [`exists_sum_mul_det_of_mem_fittingIdeal_evalRowAtChar`](46-exists_sum_mul_det_of_mem_fittingIdeal_evalRowAtChar.md#frag-057028a8)
+- [`nonempty_characterRows`](47-nonempty_characterRows.md#frag-6b1ae2aa)
 <!-- /frag:links -->
 
 <a id="frag-ed5ae5e8"></a>
 ## 1 · `evalRowAtChar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=73870497287d noted=73870497287d -->

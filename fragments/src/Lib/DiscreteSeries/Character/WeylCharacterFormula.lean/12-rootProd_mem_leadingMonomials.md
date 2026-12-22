@@ -42,8 +42,8 @@ content_hash: 9cdf2a8721a4
 - [`single_sub_single_mem_leadingMonomials`](09-single_sub_single_mem_leadingMonomials.md#frag-6c0a78f0)
 
 **Used by:**
-- [`coeff_top_of_isConeSeriesMultiple`](../FormalDegree.lean/05-coeff_top_of_isConeSeriesMultiple.md#frag-94f38a42) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
 - [`lowerCount_dotProduct_lt_of_coeff_ne_zero`](../FormalDegree.lean/04-lowerCount_dotProduct_lt_of_coeff_ne_zero.md#frag-bacdb850) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`coeff_top_of_isConeSeriesMultiple`](../FormalDegree.lean/05-coeff_top_of_isConeSeriesMultiple.md#frag-94f38a42) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
 <!-- /frag:links -->
 
 <a id="frag-d637fb12"></a>

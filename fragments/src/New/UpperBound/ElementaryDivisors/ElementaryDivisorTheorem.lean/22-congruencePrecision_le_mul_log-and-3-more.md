@@ -49,12 +49,12 @@ content_hash: bb697ba06622
 
 **Used by:**
 - [`mul_defectThreshold_le_mul_degree`](30-mul_defectThreshold_le_mul_degree.md#frag-65f65798)
-- [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-3b06e852)
-- [`exists_isEdgeCondition`](35-exists_isEdgeCondition.md#frag-49fa359d)
 - [`mul_degree_add_lt_P_pow`](25-mul_degree_add_lt_P_pow.md#frag-8c1ebec7)
 - [`multinomialExponent_mul_le_degree`](28-multinomialExponent_mul_le_degree.md#frag-e12d7632)
-- [`one_lt_degree`](26-one_lt_degree-and-1-more.md#frag-43de635a)
+- [`exists_isEdgeCondition`](35-exists_isEdgeCondition.md#frag-49fa359d)
+- [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-3b06e852)
 - [`twenty_seven_le_log_q`](24-twenty_seven_le_log_q.md#frag-ebc23fb2)
+- [`one_lt_degree`](26-one_lt_degree-and-1-more.md#frag-43de635a)
 - [`mul_pow_le_degree`](23-mul_pow_le_degree.md#frag-0d736311)
 <!-- /frag:links -->
 

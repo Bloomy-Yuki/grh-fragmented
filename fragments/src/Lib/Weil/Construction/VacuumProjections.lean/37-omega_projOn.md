@@ -55,11 +55,11 @@ content_hash: f87707cc558f
 - [`omega_finHeisenbergOp`](08-exists_rho_integrated_eq-and-4-more.md#frag-65ff3e64)
 
 **Used by:**
-- [`IsChainDatum.isInvariant_plainTensor`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/23-IsChainDatum.isInvariant_plainTensor.md#frag-0bc9ea70) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
-- [`Space.omega_schrodingerOp_of_mem`](../../DualPair/FiniteAction.lean/12-Space.omega_schrodingerOp_of_mem.md#frag-30700888) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`projOn_omega`](39-projOn_omega.md#frag-e4ce8864)
 - [`omega_eq_self_of_mem_stdLevel`](40-omega_eq_self_of_mem_stdLevel.md#frag-a75610cc)
 - [`SiegelWeil.projOn_pairWeil`](../../DualPair/FiniteAction.lean/10-SiegelWeil.projOn_pairWeil.md#frag-ac58b403) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`projOn_omega`](39-projOn_omega.md#frag-e4ce8864)
+- [`Space.omega_schrodingerOp_of_mem`](../../DualPair/FiniteAction.lean/12-Space.omega_schrodingerOp_of_mem.md#frag-30700888) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`IsChainDatum.isInvariant_plainTensor`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/23-IsChainDatum.isInvariant_plainTensor.md#frag-0bc9ea70) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 <!-- /frag:links -->
 
 <a id="frag-de752449"></a>

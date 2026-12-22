@@ -38,26 +38,26 @@ content_hash: f5b57f7ec94d
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`formalParam`](../FormalParameter.lean/04-formalParam.md#frag-c7b24b54) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`congruencePart_subst_formalParam`](../FormalParameter.lean/06-constantCoeff_formalParam-and-3-more.md#frag-0bba0518) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`exists_rescale_piPrime_formalParam_eq`](../FormalParameter.lean/08-exists_rescale_piPrime_formalParam_eq.md#frag-0d2b0089) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
-- [`exists_smul_negLogThetaPart_sub_rescale_eq`](../../../../New/Derivatives/FormalGroup/Exponent.lean/18-exists_smul_negLogThetaPart_sub_rescale_eq.md#frag-2b7a27ec) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`congruencePart_subst`](24-congruencePart_subst.md#frag-2f46f428)
-- [`congruencePart_rescale`, `congruencePart_congruencePart`, `coeff_congruencePart`, `rescale_congruencePart_of_pow_eq_one`](22-coeff_congruencePart-and-3-more.md#frag-3f3cc7a3)
-- [`congruencePart_eq_sum`](23-congruencePart_eq_sum.md#frag-5a28c91c)
-- [`exists_congruencePart_eq_smul_X_pow_add`](../../../../New/Derivatives/FormalGroup/Exponent.lean/04-exists_congruencePart_eq_smul_X_pow_add.md#frag-94b2a878) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`coeff_congruencePart`, `congruencePart_congruencePart`, `congruencePart_rescale`, `rescale_congruencePart_of_pow_eq_one`](22-coeff_congruencePart-and-3-more.md#frag-c56ecf65)
+- [`congruencePart_eq_sum`](23-congruencePart_eq_sum.md#frag-e903dba3)
+- [`congruencePart_subst`](24-congruencePart_subst.md#frag-fcb0d2d2)
+- [`exists_congruencePart_eq_smul_X_pow_add`](../../../../New/Derivatives/FormalGroup/Exponent.lean/04-exists_congruencePart_eq_smul_X_pow_add.md#frag-eff94cf8) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`negLogThetaPart`](../../../../New/Derivatives/FormalGroup/Exponent.lean/12-negLogThetaPart-and-1-more.md#frag-b6365968) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`exists_congruencePart_eq_smul_formalParam_pow_add`](../../../../New/Derivatives/FormalGroup/Exponent.lean/17-exists_congruencePart_eq_smul_formalParam_pow_add.md#frag-c0bc8400) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`formalParam`](../FormalParameter.lean/04-formalParam.md#frag-c7b24b54) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`constantCoeff_negLogThetaPart`](../../../../New/Derivatives/FormalGroup/Exponent.lean/13-constantCoeff_negLogThetaPart.md#frag-ccdb1b76) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`CMLattice.norm_coeff_exponentSeries_eq_one`](../../../../New/Derivatives/FormalGroup/Exponent.lean/32-CMLattice.norm_coeff_exponentSeries_eq_one.md#frag-e816203a) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`exists_congruencePart_eq_smul_formalParam_pow_add`](../../../../New/Derivatives/FormalGroup/Exponent.lean/17-exists_congruencePart_eq_smul_formalParam_pow_add.md#frag-c0bc8400) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`exists_smul_negLogThetaPart_sub_rescale_eq`](../../../../New/Derivatives/FormalGroup/Exponent.lean/18-exists_smul_negLogThetaPart_sub_rescale_eq.md#frag-2b7a27ec) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`coeff_exponentSeries_eq_zero_of_lt`](../../../../New/Derivatives/FormalGroup/Exponent.lean/21-coeff_exponentSeries_eq_zero_of_lt.md#frag-f681b165) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`CMLattice.norm_coeff_exponentSeries_eq_one`](../../../../New/Derivatives/FormalGroup/Exponent.lean/32-CMLattice.norm_coeff_exponentSeries_eq_one.md#frag-e816203a) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 <!-- /frag:links -->
 
 <a id="frag-b4422d98"></a>
 ## 1 · `congruencePart` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2e2b565c5a80 noted=2e2b565c5a80 -->

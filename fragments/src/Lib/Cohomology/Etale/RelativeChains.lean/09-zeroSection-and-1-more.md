@@ -41,15 +41,15 @@ content_hash: 88b02e80afdc
 - [`of_top_le`](../DenseSubfunctors.lean/06-preimage-and-1-more.md#frag-caf7a797) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 
 **Used by:**
-- [`Theory.isZariskiLocallyTop_ker_toZerosCoeff`](../../TorsionTheories.lean/35-Theory.isZariskiLocallyTop_ker_toZerosCoeff.md#frag-6a458d73) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`cohomology_eq_zero_of_locallyZero`](10-cohomology_eq_zero_of_locallyZero.md#frag-76d59e3b)
+- [`Theory.isZariskiLocallyTop_ker_toZerosCoeff`](../../TorsionTheories.lean/35-Theory.isZariskiLocallyTop_ker_toZerosCoeff.md#frag-6a458d73) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`IdealFamily.isCohomEquiv_constToZeros`](../../TorsionTheories.lean/43-IdealFamily.isCohomEquiv_constToZeros.md#frag-b4143e4a) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`isFiniteLerayHirsch_iff_of_locally_bijective`](../../../PadicComparison/Duality/GoodPairs.lean/12-isFiniteLerayHirsch_iff_of_locally_bijective.md#frag-005d33b9) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isCohomEquiv_of_locallyZero`](11-isCohomEquiv_of_locallyZero.md#frag-6fc7abd8)
 - [`LocalIso.isCohomEquiv`](12-LocalIso.isCohomEquiv.md#frag-6878cb30)
 - [`exists_transfer_map`](14-exists_transfer_map.md#frag-6eeaa11a)
-- [`isCohomEquiv_of_locallyZero`](11-isCohomEquiv_of_locallyZero.md#frag-6fc7abd8)
-- [`IsCohomDense.isCohomEquiv_of_bijective_on`](../../TorsionTheories.lean/28-IsCohomDense.isCohomEquiv_of_bijective_on.md#frag-7d13bd92) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`Theory.mulClass_congr_of_eq_on_zeros`](../../ProjectiveLine/ChernClass.lean/21-Theory.mulClass_congr_of_eq_on_zeros.md#frag-85a15042) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`IsCohomDense.isCohomEquiv_of_bijective_on`](../../TorsionTheories.lean/28-IsCohomDense.isCohomEquiv_of_bijective_on.md#frag-7d13bd92) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`isFiniteLerayHirsch_iff_of_locally_bijective`](../../../PadicComparison/Duality/GoodPairs.lean/12-isFiniteLerayHirsch_iff_of_locally_bijective.md#frag-005d33b9) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 <!-- /frag:links -->
 
 <a id="frag-d268abcf"></a>

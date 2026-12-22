@@ -39,18 +39,18 @@ content_hash: f6ed8983baf5
 - [`IsIntMatrix`](../../LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`HasIntegralLifts.le_genIndex_det_zRowBlockDiagonal`](../../../../New/Spanning/RemainingTerms/Cut.lean/06-HasIntegralLifts.le_genIndex_det_zRowBlockDiagonal.md#frag-0c310f64) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`inFirstCols_stackedDetProd_mem_range`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/30-inFirstCols_stackedDetProd_mem_range.md#frag-165c0254) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`namedVector_det_fromCols_eq_boxProd`](../../../../New/Determinant/Exchange/LargeTriple.lean/17-namedVector_det_fromCols_eq_boxProd.md#frag-19ad6228) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`apply_det_eq_prod`](../../../ClassField/HeckeCharacter/TameModulus.lean/02-apply_det_eq_prod.md#frag-20e14f05) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
-- [`det_mem_idelesUnitOff_of_mul_mem`](../../../../New/Determinant/Exchange/LargeTriple.lean/19-det_mem_idelesUnitOff_of_mul_mem.md#frag-39036b05) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`glMultiplier_eq_pow_of_local`](../../../Weil/Construction/FiniteMultiplier.lean/48-glMultiplier_eq_pow_of_local.md#frag-3e5c3150) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
-- [`exists_pivot_mul_eq_one`](../../../DiscreteSeries/Bruhat/BigCell.lean/09-exists_pivot_mul_eq_one.md#frag-436f4c35) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`apply_det_eq_one`](../../../ClassField/HeckeCharacter/TameModulus.lean/03-apply_det_eq_one.md#frag-54219d3a) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`SplitTameChar.character_detFin_eq_of_mem_stdLevel`](../../../ClassField/HeckeCharacter/TameModulus.lean/10-SplitTameChar.character_detFin_eq_of_mem_stdLevel.md#frag-62065994) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
-- [`mul_stdColDatum_triangularForm`](../../../SiegelWeil/Tower/LineGaussSums.lean/17-mul_stdColDatum_triangularForm.md#frag-78200f87) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
-- [`one_le_mul_linkDiscSq`](../../../../New/Spanning/RemainingTerms/Gain.lean/13-one_le_mul_linkDiscSq.md#frag-81732ca3) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`exists_pivot_mul_eq_one`](../../../DiscreteSeries/Bruhat/BigCell.lean/09-exists_pivot_mul_eq_one.md#frag-436f4c35) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`stdColDatum_one_mul_mul`](../../../SiegelWeil/Tower/LineGaussSums.lean/15-stdColDatum_one_mul_mul.md#frag-dc6b508e) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`mul_stdColDatum_triangularForm`](../../../SiegelWeil/Tower/LineGaussSums.lean/17-mul_stdColDatum_triangularForm.md#frag-78200f87) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`glMultiplier_eq_pow_of_local`](../../../Weil/Construction/FiniteMultiplier.lean/48-glMultiplier_eq_pow_of_local.md#frag-3e5c3150) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`namedVector_det_fromCols_eq_boxProd`](../../../../New/Determinant/Exchange/LargeTriple.lean/17-namedVector_det_fromCols_eq_boxProd.md#frag-19ad6228) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`det_mem_idelesUnitOff_of_mul_mem`](../../../../New/Determinant/Exchange/LargeTriple.lean/19-det_mem_idelesUnitOff_of_mul_mem.md#frag-39036b05) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`inFirstCols_stackedDetProd_mem_range`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/30-inFirstCols_stackedDetProd_mem_range.md#frag-165c0254) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
+- [`HasIntegralLifts.le_genIndex_det_zRowBlockDiagonal`](../../../../New/Spanning/RemainingTerms/Cut.lean/06-HasIntegralLifts.le_genIndex_det_zRowBlockDiagonal.md#frag-0c310f64) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`one_le_mul_linkDiscSq`](../../../../New/Spanning/RemainingTerms/Gain.lean/13-one_le_mul_linkDiscSq.md#frag-81732ca3) · `src/New/Spanning/RemainingTerms/Gain.lean`
 <!-- /frag:links -->
 
 <a id="frag-d1363115"></a>

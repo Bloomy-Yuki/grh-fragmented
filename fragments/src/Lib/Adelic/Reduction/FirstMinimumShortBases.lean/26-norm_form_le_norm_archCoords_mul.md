@@ -49,7 +49,7 @@ content_hash: 64a4a9dc5a5d
 ## 1 · `norm_form_le_norm_archCoords_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7a685ffd558f noted=7a685ffd558f -->

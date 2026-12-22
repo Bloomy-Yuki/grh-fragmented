@@ -41,52 +41,52 @@ content_hash: 9bfc455f5b3b
 - [`norm_p_lt_one`](../../../General/Algebra/AdicCompletion.lean/05-norm_p_eq_inv-and-1-more.md#frag-976462ee) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
+- [`adeleExtension_mem_intGL`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/02-adeleExtension_mem_intGL.md#frag-a008c91b) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`exists_mul_conj_eq_pow`](../../../CM/FormalGroup/PrimeNotation.lean/24-exists_mul_conj_eq_pow.md#frag-f2cb7da5) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
+- [`isPlaceOver_placeOfEmb`](../DecompositionCompletion.lean/16-isPlaceOver_placeOfEmb.md#frag-fb245ffa) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`IsPlaceOver.exists_isCompletionEmb`](../DecompositionCompletion.lean/20-IsPlaceOver.exists_isCompletionEmb.md#frag-6972bc06) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`isEquiv_placeOfEmb`, `mem_placeOfEmb`](25-isEquiv_placeOfEmb-and-1-more.md#frag-98b83728)
+- [commands, `inducedPrime`](26-complexToCp-and-1-more.md#frag-761da125)
+- [`natCast_mem_placeOfEmb`](27-natCast_mem_placeOfEmb.md#frag-91c842f6)
 - [`exists_placeOfEmb_extension`](29-exists_placeOfEmb_extension.md#frag-02732587)
+- [`placeOfEmbExtension`](30-placeOfEmbExtension.md#frag-5613266c)
 - [`placeOfEmbExtension_algebraMap`, `placeOfEmbExtension_mem_adjoin`](31-continuous_placeOfEmbExtension-and-3-more.md#frag-0503caac)
-- [`norm_iota_vacuumRoot`](../../../../New/Derivatives/Vacuum/TightFrames.lean/13-norm_iota_vacuumRoot.md#frag-0a707542) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`adeleExtension`](32-adeleExtension.md#frag-f7d76440)
+- [`norm_adeleExtension_eq_iff`, `norm_adeleExtension_le_one`](33-adeleExtension_algebraMap-and-3-more.md#frag-d185c928)
+- [`placeOfEmb_comp_star`](34-placeOfEmb_comp_star.md#frag-d461bd03)
+- [`New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding`](../../../GaloisRep/Main/SeedRepresentation.lean/08-New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding.md#frag-c2d0aabd) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`New.GaloisRep.mem_or_star_mem_insert_filter_of_isSplitPrimeToDisc`](../../../GaloisRep/Main/SeedRepresentation.lean/12-New.GaloisRep.mem_or_star_mem_insert_filter_of_isSplitPrimeT.md#frag-12d7eeda) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`New.GaloisRep.comp_algebraMap_eq_of_isSafe`](../../../GaloisRep/Main/SeedRepresentation.lean/14-New.GaloisRep.comp_algebraMap_eq_of_isSafe.md#frag-2851ed35) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`inducesPlacePair_mk`](../../../GaloisRep/WeightCongruence.lean/12-inducesPlacePair_mk.md#frag-33d75e3d) · `src/Lib/GaloisRep/WeightCongruence.lean`
-- [`exists_hasUnitLinearForm`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/29-exists_hasUnitLinearForm.md#frag-43ff6b09) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`placeOfEmbExtension`](30-placeOfEmbExtension.md#frag-5613266c)
 - [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](../../../GaloisRep/Main/SeedRepresentation.lean/21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-59573c49) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`norm_map_zeta_mul_dualVector`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/27-norm_map_zeta_mul_dualVector.md#frag-5f16ecb0) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`norm_adeleExtension_le_one_iff`](../../../../New/Derivatives/Vacuum/Scale.lean/04-norm_adeleExtension_le_one_iff.md#frag-63628d72) · `src/New/Derivatives/Vacuum/Scale.lean`
-- [`InducesPlacePair`](../../../GaloisRep/WeightCongruence.lean/11-InducesPlacePair.md#frag-645291b9) · `src/Lib/GaloisRep/WeightCongruence.lean`
-- [`IsPlaceOver.exists_isCompletionEmb`](../DecompositionCompletion.lean/20-IsPlaceOver.exists_isCompletionEmb.md#frag-6972bc06) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
-- [`map_adeleExtension_diagPoint`](../../../../New/UpperBound/Divisibility/SetupAtLevel.lean/06-map_adeleExtension_diagPoint.md#frag-7383b10d) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`padicComponents_ofSplitPlace`](../../../GaloisRep/WeightCongruence.lean/13-padicComponents_ofSplitPlace.md#frag-751673e3) · `src/Lib/GaloisRep/WeightCongruence.lean`
-- [`code`, `inducedPrime`](26-complexToCp-and-1-more.md#frag-761da125)
-- [`norm_adeleExtension_le_one`, `norm_adeleExtension_eq_iff`](33-adeleExtension_algebraMap-and-3-more.md#frag-784ea730)
-- [`norm_periodFactor_mul_daggerForms_le_one`](../../../../New/Derivatives/Vacuum/Scale.lean/06-norm_periodFactor_mul_daggerForms_le_one.md#frag-86f2da32) · `src/New/Derivatives/Vacuum/Scale.lean`
-- [`mem_placeOfEmb`, `isEquiv_placeOfEmb`](25-isEquiv_placeOfEmb-and-1-more.md#frag-8a8d12bf)
-- [`natCast_mem_placeOfEmb`](27-natCast_mem_placeOfEmb.md#frag-91c842f6)
-- [`IsMarked.map_ofSplitPlaces_neighborDiagonal`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/11-IsMarked.map_ofSplitPlaces_neighborDiagonal.md#frag-963a1028) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`adeleExtension_mem_intGL`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/02-adeleExtension_mem_intGL.md#frag-a008c91b) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`New.GaloisRep.IsPlaceApart`](../../../GaloisRep/Main/SplitCase.lean/02-New.GaloisRep.IsPlaceApart.md#frag-a1c71d9f) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 - [`New.GaloisRep.exists_rep_of_cuspidal_type`](../../../GaloisRep/Main/SeedRepresentation.lean/22-New.GaloisRep.exists_rep_of_cuspidal_type.md#frag-a8047fa2) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`exists_schur_eq_map`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/31-exists_schur_eq_map.md#frag-adf2e1ad) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`adeleExtension_alpha`](../../../../New/Derivatives/Vacuum/TightFrames.lean/12-adeleExtension_alpha.md#frag-b420755c) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`placeOfEmb_embeddingToward`](../../../../New/UpperBound/Divisibility/MarkOperator.lean/06-placeOfEmb_embeddingToward.md#frag-b44b0078) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
-- [`AutChar.HasWeight.norm_apply_detFin_eq_one`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/22-AutChar.HasWeight.norm_apply_detFin_eq_one.md#frag-b61bccf8) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
-- [`JumpsRelAt.congr`](../../../PadicHodge/Characters.lean/43-JumpsRelAt.congr.md#frag-b689bb67) · `src/Lib/PadicHodge/Characters.lean`
-- [`IsMarked.norm_baseChange_atUniformizer`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/18-IsMarked.norm_baseChange_atUniformizer.md#frag-bc6ad73b) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding`](../../../GaloisRep/Main/SeedRepresentation.lean/08-New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding.md#frag-c2d0aabd) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`placeOfEmb_comp_star`](34-placeOfEmb_comp_star.md#frag-d461bd03)
-- [`inducedPlace`](../../../../New/UpperBound/Divisibility/MarkedPrimes.lean/02-inducedPlace.md#frag-d7cab9e8) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
-- [`InducesPlacePair.atPlace_eq_one`](../../../GaloisRep/WeightCongruence.lean/14-InducesPlacePair.atPlace_eq_one.md#frag-e0123750) · `src/Lib/GaloisRep/WeightCongruence.lean`
-- [`padicComponents`](../../../GaloisRep/WeightCongruence.lean/02-padicComponents.md#frag-ee6954db) · `src/Lib/GaloisRep/WeightCongruence.lean`
-- [`exists_mul_conj_eq_pow`](../../../CM/FormalGroup/PrimeNotation.lean/24-exists_mul_conj_eq_pow.md#frag-f2cb7da5) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
+- [`New.GaloisRep.IsPlaceApart`](../../../GaloisRep/Main/SplitCase.lean/02-New.GaloisRep.IsPlaceApart.md#frag-a1c71d9f) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 - [`New.GaloisRep.exists_place_apart`](../../../GaloisRep/Main/SplitCase.lean/03-New.GaloisRep.exists_place_apart.md#frag-f7495539) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`adeleExtension`](32-adeleExtension.md#frag-f7d76440)
-- [`isPlaceOver_placeOfEmb`](../DecompositionCompletion.lean/16-isPlaceOver_placeOfEmb.md#frag-fb245ffa) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`padicComponents`](../../../GaloisRep/WeightCongruence.lean/02-padicComponents.md#frag-ee6954db) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`InducesPlacePair`](../../../GaloisRep/WeightCongruence.lean/11-InducesPlacePair.md#frag-645291b9) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`inducesPlacePair_mk`](../../../GaloisRep/WeightCongruence.lean/12-inducesPlacePair_mk.md#frag-33d75e3d) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`padicComponents_ofSplitPlace`](../../../GaloisRep/WeightCongruence.lean/13-padicComponents_ofSplitPlace.md#frag-751673e3) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`InducesPlacePair.atPlace_eq_one`](../../../GaloisRep/WeightCongruence.lean/14-InducesPlacePair.atPlace_eq_one.md#frag-e0123750) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`JumpsRelAt.congr`](../../../PadicHodge/Characters.lean/43-JumpsRelAt.congr.md#frag-b689bb67) · `src/Lib/PadicHodge/Characters.lean`
+- [`norm_adeleExtension_le_one_iff`](../../../../New/Derivatives/Vacuum/Scale.lean/04-norm_adeleExtension_le_one_iff.md#frag-63628d72) · `src/New/Derivatives/Vacuum/Scale.lean`
+- [`norm_periodFactor_mul_daggerForms_le_one`](../../../../New/Derivatives/Vacuum/Scale.lean/06-norm_periodFactor_mul_daggerForms_le_one.md#frag-86f2da32) · `src/New/Derivatives/Vacuum/Scale.lean`
+- [`norm_map_zeta_mul_dualVector`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/27-norm_map_zeta_mul_dualVector.md#frag-5f16ecb0) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`exists_hasUnitLinearForm`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/29-exists_hasUnitLinearForm.md#frag-43ff6b09) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`adeleExtension_alpha`](../../../../New/Derivatives/Vacuum/TightFrames.lean/12-adeleExtension_alpha.md#frag-b420755c) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`norm_iota_vacuumRoot`](../../../../New/Derivatives/Vacuum/TightFrames.lean/13-norm_iota_vacuumRoot.md#frag-0a707542) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`exists_schur_eq_map`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/31-exists_schur_eq_map.md#frag-adf2e1ad) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`placeOfEmb_embeddingToward`](../../../../New/UpperBound/Divisibility/MarkOperator.lean/06-placeOfEmb_embeddingToward.md#frag-b44b0078) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
+- [`inducedPlace`](../../../../New/UpperBound/Divisibility/MarkedPrimes.lean/02-inducedPlace.md#frag-d7cab9e8) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`map_adeleExtension_diagPoint`](../../../../New/UpperBound/Divisibility/SetupAtLevel.lean/06-map_adeleExtension_diagPoint.md#frag-7383b10d) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`IsMarked.map_ofSplitPlaces_neighborDiagonal`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/11-IsMarked.map_ofSplitPlaces_neighborDiagonal.md#frag-963a1028) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsMarked.norm_baseChange_atUniformizer`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/18-IsMarked.norm_baseChange_atUniformizer.md#frag-bc6ad73b) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`AutChar.HasWeight.norm_apply_detFin_eq_one`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/22-AutChar.HasWeight.norm_apply_detFin_eq_one.md#frag-b61bccf8) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 <!-- /frag:links -->
 
 <a id="frag-0567ebc1"></a>
 ## 1 · `placeOfEmb` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bb9691d96722 noted=bb9691d96722 -->

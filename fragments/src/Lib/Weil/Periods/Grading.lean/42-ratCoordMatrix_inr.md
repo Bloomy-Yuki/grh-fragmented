@@ -43,20 +43,20 @@ content_hash: 57e1958a0098
 - [`ratCoordMatrixFin_snd`, `ratCoordMatrix_eq`](41-ratCoordMatrix_eq-and-1-more.md#frag-3e1a3dd7)
 
 **Used by:**
-- [`snd_mem_besselFin`](46-snd_mem_besselFin.md#frag-3018744a)
-- [`hasDegreeGe_zero_mul_mul_sub`](../../../../New/UpperBound/Seesaw/Frequency.lean/06-hasDegreeGe_zero_mul_mul_sub.md#frag-b5a46e3c) · `src/New/UpperBound/Seesaw/Frequency.lean`
 - [`mk_one_snd_mem_unipotent`](../Equivariant.lean/05-mk_one_snd_mem_unipotent.md#frag-c07c31c6) · `src/Lib/Weil/Periods/Equivariant.lean`
-- [`inclX_inr`](45-ratCoordMatrixFin_inclXFin-and-1-more.md#frag-e6090eb7)
-- [`hasDegreeGe_zero_ratCoordMatrixFin`](../../../../New/UpperBound/Seesaw/Frequency.lean/05-stringMapFin_stringProj-and-2-more.md#frag-e823e642) · `src/New/UpperBound/Seesaw/Frequency.lean`
-- [`exists_isGraded`](../GradedLattice.lean/12-exists_isGraded.md#frag-f6f074d3) · `src/Lib/Weil/Periods/GradedLattice.lean`
 - [`inclX_mk_one_snd`](../Equivariant.lean/06-inclX_mk_one_snd.md#frag-f9d33aed) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`exists_isGraded`](../GradedLattice.lean/12-exists_isGraded.md#frag-f6f074d3) · `src/Lib/Weil/Periods/GradedLattice.lean`
+- [`inclX_inr`](45-ratCoordMatrixFin_inclXFin-and-1-more.md#frag-e6090eb7)
+- [`snd_mem_besselFin`](46-snd_mem_besselFin.md#frag-3018744a)
+- [`hasDegreeGe_zero_ratCoordMatrixFin`](../../../../New/UpperBound/Seesaw/Frequency.lean/05-stringMapFin_stringProj-and-2-more.md#frag-e823e642) · `src/New/UpperBound/Seesaw/Frequency.lean`
+- [`hasDegreeGe_zero_mul_mul_sub`](../../../../New/UpperBound/Seesaw/Frequency.lean/06-hasDegreeGe_zero_mul_mul_sub.md#frag-b5a46e3c) · `src/New/UpperBound/Seesaw/Frequency.lean`
 <!-- /frag:links -->
 
 <a id="frag-f97ddbeb"></a>
 ## 1 · `ratCoordMatrix_inr` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7db5f7289308 noted=7db5f7289308 -->

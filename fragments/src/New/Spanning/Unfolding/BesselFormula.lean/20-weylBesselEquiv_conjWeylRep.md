@@ -57,7 +57,7 @@ content_hash: 1ca74350b42f
 ## 1 · `weylBesselEquiv_conjWeylRep` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=62fe28710cdc noted=62fe28710cdc -->

@@ -16,7 +16,7 @@
 | 4 | [`New.GaloisRep.avatarCompatAt_of_isSplit`](04-New.GaloisRep.avatarCompatAt_of_isSplit.md) | lemma | 121–190 | — | — | ⬜ | *not described yet* |
 | 5 | [`New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040`](05-New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040.md) | lemma | 193–236 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [OddRank.lean](../../../GaloisRep/Main/OddRank.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/Main/OddRank.lean`](../../../GaloisRep/Main/OddRank.lean/README.md)
 
-**Used by files:** [AllRanks.lean](../../../GaloisRep/Main/AllRanks.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Main/AllRanks.lean`](../../../GaloisRep/Main/AllRanks.lean/README.md)
 <!-- /frag:index -->

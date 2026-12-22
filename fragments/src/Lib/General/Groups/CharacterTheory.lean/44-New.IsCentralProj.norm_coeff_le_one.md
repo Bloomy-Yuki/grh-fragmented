@@ -47,7 +47,7 @@ content_hash: 7b1d6b931c5c
 ## 1 · `New.IsCentralProj.norm_coeff_le_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0c0ce4fb4fe2 noted=0c0ce4fb4fe2 -->

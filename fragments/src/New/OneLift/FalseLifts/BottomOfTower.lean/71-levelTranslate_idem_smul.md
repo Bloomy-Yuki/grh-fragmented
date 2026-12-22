@@ -52,7 +52,7 @@ content_hash: 048360bc9eae
 ## 1 · `levelTranslate_idem_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6b24a6821e0e noted=6b24a6821e0e -->

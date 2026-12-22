@@ -38,11 +38,11 @@ content_hash: 756e31b7be4d
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`ChainCommutes.succ`](11-ChainCommutes.succ.md#frag-0b6bf4f8)
-- [`IsTriangle`](06-IsTriangle.md#frag-96a2bbb0)
-- [`IsTriangle.ne_zero_of_squareCommutes`](20-IsTriangle.ne_zero_of_squareCommutes.md#frag-9ff6e8fe)
-- [`HasSquareModuli`](07-HasSquareModuli.md#frag-a0db0917)
 - [`exists_isTriangle`](../ChainNorms.lean/19-exists_isTriangle.md#frag-accd21eb) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`IsTriangle`](06-IsTriangle.md#frag-96a2bbb0)
+- [`HasSquareModuli`](07-HasSquareModuli.md#frag-a0db0917)
+- [`ChainCommutes.succ`](11-ChainCommutes.succ.md#frag-0b6bf4f8)
+- [`IsTriangle.ne_zero_of_squareCommutes`](20-IsTriangle.ne_zero_of_squareCommutes.md#frag-9ff6e8fe)
 - [`ChainAdjoint.succ`](12-ChainAdjoint.succ.md#frag-c6c71c73)
 <!-- /frag:links -->
 

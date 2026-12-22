@@ -33,7 +33,7 @@
 | 21 | [`exists_chiFin_pow_eq_prod`](21-exists_chiFin_pow_eq_prod.md) | lemma | 473–491 | — | — | ⬜ | *not described yet* |
 | 22 | [`norm_map_chiFin`](22-norm_map_chiFin.md) | lemma | 494–512 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [EulerProduct.lean](../../HeckeL/EulerProduct.lean/README.md) · [ArtinMap.lean](../../Local/ArtinMap.lean/README.md) · [Basic.lean](../../../Cohomology/Etale/Basic.lean/README.md) · [FiniteMultiplier.lean](../../../Weil/Construction/FiniteMultiplier.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/HeckeL/EulerProduct.lean`](../../HeckeL/EulerProduct.lean/README.md) · [`src/Lib/ClassField/Local/ArtinMap.lean`](../../Local/ArtinMap.lean/README.md) · [`src/Lib/Cohomology/Etale/Basic.lean`](../../../Cohomology/Etale/Basic.lean/README.md) · [`src/Lib/Weil/Construction/FiniteMultiplier.lean`](../../../Weil/Construction/FiniteMultiplier.lean/README.md)
 
-**Used by files:** [HeckeBaseChange.lean](../../Avatar/HeckeBaseChange.lean/README.md) · [WeilData.lean](../../../../New/Derivatives/Field/WeilData.lean/README.md) · [AdmissibleCombinations.lean](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/Avatar/HeckeBaseChange.lean`](../../Avatar/HeckeBaseChange.lean/README.md) · [`src/New/Derivatives/Field/WeilData.lean`](../../../../New/Derivatives/Field/WeilData.lean/README.md) · [`src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/README.md)
 <!-- /frag:index -->

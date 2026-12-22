@@ -43,28 +43,28 @@ content_hash: 07255e6d4d0c
 - [`baseChange_mul_upsilon_zpow_inv_apply`](04-baseChange_mul_upsilon_zpow_inv_apply.md#frag-08e12fb0)
 
 **Used by:**
-- [`normalisedJumps_eq_map_hcParameter`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/11-normalisedJumps_eq_map_hcParameter.md#frag-16efd6d8) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`IsRepOfType.twist_avatar`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-1a0a9e38) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`frobValue_div_mul_heckeCoeff_eq_one`](../../../GaloisRep/Main/ThetaLift.lean/09-frobValue_div_mul_heckeCoeff_eq_one.md#frag-1bfe0c84) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`exists_theta_lift_heckePoly`](../../../GaloisRep/Main/ThetaLift.lean/13-exists_theta_lift_heckePoly.md#frag-2d58d838) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`normalizingAvatar_eq_of_isFrob_inv`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/31-normalizingAvatar_eq_of_isFrob_inv.md#frag-37817735) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`isLabelledAt_avatar`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/12-isLabelledAt_avatar.md#frag-4814da36) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`IsRepOfType.isMainSummandLike_twistByChar`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/10-IsRepOfType.isMainSummandLike_twistByChar.md#frag-79d5cfd7) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`avatar_conjGal_mul_frob`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/10-avatar_conjGal_mul_frob.md#frag-7ee11ca1) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`avatar_conjGal_mul_avatar`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/11-avatar_conjGal_mul_avatar.md#frag-81ebb932) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../../../GaloisRep/Main/AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`charUnramifiedAt_toAlgebraic`](10-charUnramifiedAt_toAlgebraic.md#frag-d3f6aad4)
 - [`New.AutChar.exists_pair_heckeCoeff_ne`](../../../GaloisRep/Main/AllRanks.lean/03-New.AutChar.exists_pair_heckeCoeff_ne.md#frag-85568bf7) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`eventually_trace_frob_eq_of_hasLiftHeckePolynomial`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/12-eventually_trace_frob_eq_of_hasLiftHeckePolynomial.md#frag-89f184a7) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../../../GaloisRep/Main/AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-d1852d3c) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`frobValue_div_mul_heckeCoeff_eq_one`](../../../GaloisRep/Main/ThetaLift.lean/09-frobValue_div_mul_heckeCoeff_eq_one.md#frag-1bfe0c84) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
 - [`heckeCoeff_toAlgebraic_eq`](../../../GaloisRep/Main/ThetaLift.lean/10-heckeCoeff_toAlgebraic_eq.md#frag-ac974507) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
 - [`exists_hasHeckePolyAt_scaleRoots_eq`](../../../GaloisRep/Main/ThetaLift.lean/12-exists_hasHeckePolyAt_scaleRoots_eq.md#frag-c8ebc24a) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`charUnramifiedAt_toAlgebraic`](10-charUnramifiedAt_toAlgebraic.md#frag-d3f6aad4)
+- [`exists_theta_lift_heckePoly`](../../../GaloisRep/Main/ThetaLift.lean/13-exists_theta_lift_heckePoly.md#frag-2d58d838) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
+- [`IsRepOfType.twist_avatar`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-1a0a9e38) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`normalisedJumps_eq_map_hcParameter`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/11-normalisedJumps_eq_map_hcParameter.md#frag-16efd6d8) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`IsRepOfType.isMainSummandLike_twistByChar`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/10-IsRepOfType.isMainSummandLike_twistByChar.md#frag-79d5cfd7) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`eventually_trace_frob_eq_of_hasLiftHeckePolynomial`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/12-eventually_trace_frob_eq_of_hasLiftHeckePolynomial.md#frag-89f184a7) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`avatar_conjGal_mul_frob`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/10-avatar_conjGal_mul_frob.md#frag-7ee11ca1) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`avatar_conjGal_mul_avatar`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/11-avatar_conjGal_mul_avatar.md#frag-81ebb932) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`isLabelledAt_avatar`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/12-isLabelledAt_avatar.md#frag-4814da36) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`normalizingAvatar_eq_of_isFrob_inv`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/31-normalizingAvatar_eq_of_isFrob_inv.md#frag-37817735) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 <!-- /frag:links -->
 
 <a id="frag-973a6519"></a>
 ## 1 · `toAlgebraic` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=77d6b6ef4f45 noted=77d6b6ef4f45 -->

@@ -54,7 +54,7 @@ content_hash: 7852492a70d7
 ## 1 · `exists_algPart_eq_mul_L` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b995bc492299 noted=b995bc492299 -->

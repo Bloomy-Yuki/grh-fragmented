@@ -44,13 +44,13 @@ content_hash: 2332a12f7a33
 - [`mem_integralU1_empty_of_snd_mem_Ô`, `isUnit_reduceAt_unitary`, `val_reduceU1`](26-mem_integralU1_empty_of_snd_mem_O-and-6-more.md#frag-0ceda2db)
 
 **Used by:**
-- [`apply_det_eq_prod`](../TameModulus.lean/02-apply_det_eq_prod.md#frag-20e14f05) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
-- [`apply_det_eq_one`](../TameModulus.lean/03-apply_det_eq_one.md#frag-54219d3a) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`eq_of_mem_integralU1`](30-eq_of_mem_integralU1.md#frag-99d2a401)
-- [`exists_hasWeight_of_prod_eq_one`](36-exists_hasWeight_of_prod_eq_one.md#frag-b90d9a7d)
 - [`HasWeight.mul`](32-HasWeight.mul.md#frag-c54d31bb)
+- [`exists_hasWeight_of_prod_eq_one`](36-exists_hasWeight_of_prod_eq_one.md#frag-b90d9a7d)
 - [`exists_mem_tameChars`](38-exists_mem_tameChars.md#frag-f2a4f57e)
 - [`character_apply_of_integral`](../SplitTameCharacters.lean/18-character_apply_of_integral.md#frag-f4582b40) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`apply_det_eq_prod`](../TameModulus.lean/02-apply_det_eq_prod.md#frag-20e14f05) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`apply_det_eq_one`](../TameModulus.lean/03-apply_det_eq_one.md#frag-54219d3a) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 <!-- /frag:links -->
 
 <a id="frag-8b1a1a93"></a>

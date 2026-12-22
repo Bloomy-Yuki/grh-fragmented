@@ -42,8 +42,8 @@ content_hash: b94cf4dca5d0
 - [`map_evalPlaces_restrict_volume`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/12-map_evalPlaces_restrict_volume.md#frag-17feed8f) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 
 **Used by:**
-- [`integral_stdAddChar_mul_extendToAdeles`](20-integral_stdAddChar_mul_extendToAdeles.md#frag-7b0c6dcf)
 - [`integrable_extendToAdeles`](18-integrable_extendToAdeles.md#frag-947a5add)
+- [`integral_stdAddChar_mul_extendToAdeles`](20-integral_stdAddChar_mul_extendToAdeles.md#frag-7b0c6dcf)
 <!-- /frag:links -->
 
 <a id="frag-66a788c1"></a>

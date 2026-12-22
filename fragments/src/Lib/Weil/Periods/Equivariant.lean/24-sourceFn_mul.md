@@ -47,15 +47,15 @@ content_hash: 9493bcecb06b
 - [`leviPart_mul_inclX`](04-leviPart_mul_inclX.md#frag-22930081)
 
 **Used by:**
-- [`IsEquivariant.eq_sourceFn`](28-IsEquivariant.eq_sourceFn.md#frag-2bb1de2c)
 - [`sourceFn_gramForm_mul_inclX`](25-sourceFn_gramForm_mul_inclX.md#frag-ad63e90a)
+- [`IsEquivariant.eq_sourceFn`](28-IsEquivariant.eq_sourceFn.md#frag-2bb1de2c)
 <!-- /frag:links -->
 
 <a id="frag-dbc35ae4"></a>
 ## 1 · `sourceFn_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6965a6695369 noted=6965a6695369 -->

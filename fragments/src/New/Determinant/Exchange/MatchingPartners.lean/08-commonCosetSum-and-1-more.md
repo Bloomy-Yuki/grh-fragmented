@@ -40,11 +40,11 @@ content_hash: 2bef5ef63f91
 - [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`commonCosetSum_eq_sum`, `existsUnique_isPrimitiveMatrix_mul_inv_commonCosetRep`, `existsUnique_isPrimitiveMatrix_mul_commonCosetRep`, `isCommonCosetRep_commonCosetRep`](09-commonCosetSum_eq_sum-and-3-more.md#frag-4fa5afa2)
+- [`commonCosetSum_eq_sum`, `isCommonCosetRep_commonCosetRep`, `existsUnique_isPrimitiveMatrix_mul_commonCosetRep`, `existsUnique_isPrimitiveMatrix_mul_inv_commonCosetRep`](09-commonCosetSum_eq_sum-and-3-more.md#frag-4fa5afa2)
 - [`localSection`](10-localSection.md#frag-d40225dd)
-- [`exists_isPrimitiveMatrix_localSection_eq`](16-exists_isPrimitiveMatrix_localSection_eq.md#frag-048b898f)
 - [`localSection_eq_sum`](11-localSection_eq_sum.md#frag-8a9c7f3f)
-- [`exists_finset_isPrimitiveMatrix_mul_inv_commonCosetRep`](21-exists_finset_isPrimitiveMatrix_mul_inv_commonCosetRep.md#frag-8e42cbf5)
+- [`exists_isPrimitiveMatrix_localSection_eq`](16-exists_isPrimitiveMatrix_localSection_eq.md#frag-048b898f)
+- [`exists_finset_isPrimitiveMatrix_mul_inv_commonCosetRep`](21-exists_finset_isPrimitiveMatrix_mul_inv_commonCosetRep.md#frag-e27260ac)
 - [`sameSectionPairs.exists_linear_factor`](22-sameSectionPairs.exists_linear_factor.md#frag-adbc2fdb)
 <!-- /frag:links -->
 

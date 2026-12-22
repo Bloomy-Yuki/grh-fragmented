@@ -40,15 +40,15 @@ content_hash: 101e47eb6398
 - [`finMean_sum`, `finMean_const_mul`](05-finMean_eq-and-6-more.md#frag-8ff6ab35)
 
 **Used by:**
-- [`IsClassFunction.isIrreducibleChar_of_classInner_eq_intCast`](36-IsClassFunction.isIrreducibleChar_of_classInner_eq_intCast.md#frag-1e187e6f)
 - [`eq_of_eq_sum_of_classInner_eq_intCast`](33-eq_of_eq_sum_of_classInner_eq_intCast.md#frag-6b28988a)
+- [`IsClassFunction.isIrreducibleChar_of_classInner_eq_intCast`](36-IsClassFunction.isIrreducibleChar_of_classInner_eq_intCast.md#frag-1e187e6f)
 <!-- /frag:links -->
 
 <a id="frag-c3c1f926"></a>
 ## 1 · `classInner_eq_sum_of_eq_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b37aeab98e6c noted=b37aeab98e6c -->

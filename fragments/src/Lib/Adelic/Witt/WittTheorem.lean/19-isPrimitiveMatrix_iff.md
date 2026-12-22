@@ -41,16 +41,16 @@ content_hash: 7349387d918e
 - [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`HasLevelLifts.exists_orthogonal_split`](../../../../New/Spanning/RemainingTerms/Cut.lean/05-HasLevelLifts.exists_orthogonal_split.md#frag-06e74d76) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`exists_basis_hasDegreeGe`](../../../Weil/Periods/GradedLattice.lean/08-exists_basis_hasDegreeGe.md#frag-10aaf7be) · `src/Lib/Weil/Periods/GradedLattice.lean`
-- [`genIndex_det_conj_of_isIntMatrix`](../../../General/NumberTheory/LatticeCovolumes.lean/07-genIndex_det_conj_of_isIntMatrix.md#frag-37d28bf7) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
-- [`exists_gram_eq_degreeZeroPart`](../../../Weil/Periods/GradedLattice.lean/07-exists_gram_eq_degreeZeroPart.md#frag-49cecb78) · `src/Lib/Weil/Periods/GradedLattice.lean`
-- [`areMatched_stdRowDatum_stdColDatum`](../../../SiegelWeil/Tower/LineGaussSums.lean/09-areMatched_stdRowDatum_stdColDatum.md#frag-85658285) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
-- [`match_mul_stdColDatum_translate`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/04-match_mul_stdColDatum_translate.md#frag-9c424f19) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`isUnimodular`](../../../General/NumberTheory/LatticeCovolumes.lean/19-isUnimodular.md#frag-db912f7c) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
-- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md#frag-dc068af8) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`_root_.New.IsValuationPair.exists_firstCols_iff`](../../../General/LinearAlgebra/PartnerAlgebra.lean/16-_root_.New.IsValuationPair.exists_firstCols_iff.md#frag-e28e5f8f) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
 - [`isPrimitiveMatrix_iff_mem_intGL`](../../../General/LinearAlgebra/PartnerAlgebra.lean/08-isPrimitiveMatrix_iff_mem_intGL-and-1-more.md#frag-f35045ea) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
+- [`_root_.New.IsValuationPair.exists_firstCols_iff`](../../../General/LinearAlgebra/PartnerAlgebra.lean/16-_root_.New.IsValuationPair.exists_firstCols_iff.md#frag-e28e5f8f) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
+- [`genIndex_det_conj_of_isIntMatrix`](../../../General/NumberTheory/LatticeCovolumes.lean/07-genIndex_det_conj_of_isIntMatrix.md#frag-37d28bf7) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`isUnimodular`](../../../General/NumberTheory/LatticeCovolumes.lean/19-isUnimodular.md#frag-db912f7c) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`areMatched_stdRowDatum_stdColDatum`](../../../SiegelWeil/Tower/LineGaussSums.lean/09-areMatched_stdRowDatum_stdColDatum.md#frag-85658285) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`exists_gram_eq_degreeZeroPart`](../../../Weil/Periods/GradedLattice.lean/07-exists_gram_eq_degreeZeroPart.md#frag-49cecb78) · `src/Lib/Weil/Periods/GradedLattice.lean`
+- [`exists_basis_hasDegreeGe`](../../../Weil/Periods/GradedLattice.lean/08-exists_basis_hasDegreeGe.md#frag-10aaf7be) · `src/Lib/Weil/Periods/GradedLattice.lean`
+- [`match_mul_stdColDatum_translate`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/04-match_mul_stdColDatum_translate.md#frag-9c424f19) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md#frag-dc068af8) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`HasLevelLifts.exists_orthogonal_split`](../../../../New/Spanning/RemainingTerms/Cut.lean/05-HasLevelLifts.exists_orthogonal_split.md#frag-06e74d76) · `src/New/Spanning/RemainingTerms/Cut.lean`
 <!-- /frag:links -->
 
 <a id="frag-71398517"></a>

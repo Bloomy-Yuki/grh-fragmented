@@ -44,8 +44,8 @@ content_hash: a4daf8a49776
 - [`abelianization_ext`](24-abelianization_ext.md#frag-9078de42)
 
 **Used by:**
-- [`isLocalArtin_localArtin`](../../../ClassField/Local/ArtinMap.lean/13-isLocalArtin_localArtin.md#frag-c05249d8) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`abelianLift_artinMap_eq_finprod`](../../../ClassField/Global/ArtinMap.lean/10-abelianLift_artinMap_eq_finprod.md#frag-fef6e36b) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`isLocalArtin_localArtin`](../../../ClassField/Local/ArtinMap.lean/13-isLocalArtin_localArtin.md#frag-c05249d8) · `src/Lib/ClassField/Local/ArtinMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-49acdcf7"></a>

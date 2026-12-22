@@ -52,9 +52,9 @@ content_hash: 52055635408c
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
+- [`exists_natCast_eq_sum_norm_sq`](../ShortVectors.lean/11-exists_natCast_eq_sum_norm_sq.md#frag-e809c839) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`mul_neg_sum_mul_conj_mem_cmCurve_lattice`](../StandardDataProducts.lean/13-mul_neg_sum_mul_conj_mem_cmCurve_lattice.md#frag-62d15d21) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 - [`mul_sum_mul_conj_mem_lattice`](32-mul_sum_mul_conj_mem_lattice.md#frag-b228110b)
-- [`exists_natCast_eq_sum_norm_sq`](../ShortVectors.lean/11-exists_natCast_eq_sum_norm_sq.md#frag-e809c839) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 <!-- /frag:links -->
 
 <a id="frag-a7fcb061"></a>

@@ -61,7 +61,7 @@ content_hash: 8045ee4a7211
 ## 1 · `homSlice_rho` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=da1e21cfa0f0 noted=da1e21cfa0f0 -->

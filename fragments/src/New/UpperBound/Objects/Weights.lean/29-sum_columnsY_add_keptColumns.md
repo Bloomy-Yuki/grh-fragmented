@@ -49,7 +49,7 @@ content_hash: f0fcb703022d
 ## 1 · `sum_columnsY_add_keptColumns` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9f2534770238 noted=9f2534770238 -->

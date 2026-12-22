@@ -60,7 +60,7 @@ content_hash: 70d6dbc3ebf7
 ## 1 · `abelianLift_artinAt_principal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d5f48fa00b4f noted=d5f48fa00b4f -->

@@ -43,16 +43,16 @@ content_hash: bc41938361dd
 - [`GlModule.casimir`](06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0)
 
 **Used by:**
-- [`exists_isUnitaryCasimirGe_generatedModule`](../KernelFixes.lean/16-exists_isUnitaryCasimirGe_generatedModule.md#frag-4cc9eea1) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`integratedRep_dsKernel_casimir`](../KernelFixes.lean/11-integratedRep_dsKernel_casimir.md#frag-5057346b) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`isUnitaryCasimirGe`](../../FlenstedJensen/SquareIntegrability.lean/35-isUnitaryCasimirGe.md#frag-7d91e327) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`integratedRep_dsKernel_casimir`](../KernelFixes.lean/11-integratedRep_dsKernel_casimir.md#frag-5057346b) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`exists_isUnitaryCasimirGe_generatedModule`](../KernelFixes.lean/16-exists_isUnitaryCasimirGe_generatedModule.md#frag-4cc9eea1) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 <!-- /frag:links -->
 
 <a id="frag-429e2df5"></a>
 ## 1 · `casimirK_generatedModule` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f5861b3d48a0 noted=f5861b3d48a0 -->

@@ -45,8 +45,8 @@ content_hash: cabda1ce79f3
 - [`coeff_congruencePart`](../IntegralParameter.lean/22-coeff_congruencePart-and-3-more.md#frag-c56ecf65) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 
 **Used by:**
-- [`exists_rescale_theta_eq_pow_mul_one_add_smul`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/11-exists_rescale_theta_eq_pow_mul_one_add_smul.md#frag-35d9e2d8) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 - [`norm_piPrime_mul_coeff_negLogTheta_le_one`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/09-norm_piPrime_mul_coeff_negLogTheta_le_one.md#frag-7dde77bf) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`exists_rescale_theta_eq_pow_mul_one_add_smul`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/11-exists_rescale_theta_eq_pow_mul_one_add_smul.md#frag-35d9e2d8) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 - [`norm_coeff_pow_taylorVia_translatedX_recursion_lt_one`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/16-norm_coeff_pow_taylorVia_translatedX_recursion_lt_one.md#frag-9e332e48) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 - [`norm_coeff_taylorVia_translatedX_eq_one`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/19-norm_coeff_taylorVia_translatedX_eq_one.md#frag-d2e00d0d) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 <!-- /frag:links -->

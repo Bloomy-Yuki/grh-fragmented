@@ -44,9 +44,9 @@ content_hash: 5d97e3502bcd
 - [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
+- [`inv_xFin_flipSum`](05-inv_xFin_flipSum.md#frag-d80f48ed)
 - [`inv_xFin_flipSum_mulVec_mem_iff`](06-inv_xFin_flipSum_mulVec_mem_iff.md#frag-48ca45d8)
 - [`planeCoeff`](10-liftVector-and-4-more.md#frag-a76257cd)
-- [`inv_xFin_flipSum`](05-inv_xFin_flipSum.md#frag-d80f48ed)
 <!-- /frag:links -->
 
 <a id="frag-992fe0b0"></a>

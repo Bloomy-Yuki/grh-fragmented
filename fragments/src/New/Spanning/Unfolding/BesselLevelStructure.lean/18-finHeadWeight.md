@@ -40,22 +40,22 @@ content_hash: 7f8b3f76a24a
 - [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
 
 **Used by:**
+- [`exists_unit_multiple_of_prod_mem`](../../Frames/FiniteDepth.lean/09-exists_unit_multiple_of_prod_mem.md#frag-53f56f7d) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`exists_gauge_of_formMajorant_ne_zero`](../../Frames/FiniteDepth.lean/11-exists_gauge_of_formMajorant_ne_zero.md#frag-00e5d48e) · `src/New/Spanning/Frames/FiniteDepth.lean`
-- [`globalWeight`](../../MainTerm/GlobalSieve.lean/43-globalWeight.md#frag-045ebe9b) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`IsFillingData.norm_floorForm_div_massRatio_le`](../../MainTerm/FiniteSieveSystem.lean/05-IsFillingData.norm_floorForm_div_massRatio_le.md#frag-0632b992) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
-- [`exists_unit_multiple_of_prod_mem`](../../Frames/FiniteDepth.lean/09-exists_unit_multiple_of_prod_mem.md#frag-1367de88) · `src/New/Spanning/Frames/FiniteDepth.lean`
-- [`sieve`](../../MainTerm/GlobalSieve.lean/51-sieve.md#frag-1be5e5c9) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`globalWeight_scaledHead`](../../MainTerm/GlobalSieve.lean/45-globalWeight_scaledHead.md#frag-268ff2a6) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`enorm_floorForm_le`](../../Frames/FiniteShells.lean/16-enorm_floorForm_le.md#frag-46a55907) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`IsFillingData.norm_floorForm_div_massRatio_le`](../../MainTerm/FiniteSieveSystem.lean/05-IsFillingData.norm_floorForm_div_massRatio_le.md#frag-dc3c59c8) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
 - [`IsFillingData.exists_intermediateGroup_sieveSystem`](../../MainTerm/FiniteSieveSystem.lean/10-IsFillingData.exists_intermediateGroup_sieveSystem.md#frag-ad6b4b09) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
+- [`globalWeight`](../../MainTerm/GlobalSieve.lean/43-globalWeight.md#frag-045ebe9b) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`globalWeight_nonneg`](../../MainTerm/GlobalSieve.lean/44-globalWeight_nonneg.md#frag-dad608a3) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`globalWeight_scaledHead`](../../MainTerm/GlobalSieve.lean/45-globalWeight_scaledHead.md#frag-268ff2a6) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`sieve`](../../MainTerm/GlobalSieve.lean/51-sieve.md#frag-1be5e5c9) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 <!-- /frag:links -->
 
 <a id="frag-2f042f1c"></a>
 ## 1 · `finHeadWeight` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4aedadeb9af0 noted=4aedadeb9af0 -->

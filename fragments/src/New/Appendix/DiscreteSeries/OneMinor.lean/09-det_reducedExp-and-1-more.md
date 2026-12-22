@@ -41,8 +41,8 @@ content_hash: d3fcba942a9b
 - [`det_exp`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/15-det_exp.md#frag-76a99cd1) · `src/Lib/General/LinearAlgebra/MatricesNearIdentity.lean`
 
 **Used by:**
-- [`exists_norm_dsCoeff_div_cexp_sub_le`](../GaussianShape.lean/16-exists_norm_dsCoeff_div_cexp_sub_le.md#frag-bd480bb1) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
 - [`exists_weightMinors_conj_reducedExp_eq_cexp`](../GaussianShape.lean/10-exists_weightMinors_conj_reducedExp_eq_cexp.md#frag-c09300ce) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`exists_norm_dsCoeff_div_cexp_sub_le`](../GaussianShape.lean/16-exists_norm_dsCoeff_div_cexp_sub_le.md#frag-bd480bb1) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
 - [`flenstedJensen_reducedExp`](10-flenstedJensen_reducedExp.md#frag-54d8c354)
 <!-- /frag:links -->
 

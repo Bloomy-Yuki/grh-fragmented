@@ -43,17 +43,17 @@ content_hash: 2142fe6b9017
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`IsResolutionProduct`](33-IsResolutionProduct.md#frag-090bd86b)
-- [`IsResolutionProduct.jetSeries_translate`](35-IsResolutionProduct.jetSeries_translate.md#frag-0e343184)
-- [`IsResolutionProduct.theta_translate`](34-IsResolutionProduct.theta_translate.md#frag-3765e2f2)
+- [`exists_integral_isThetaFunction_twelveTaylor_eq`](../../Sharpness/BoundAttained.lean/10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-8dac9625) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
 - [`exists_isThetaProduct`](../IntegralVacuum.lean/09-exists_isThetaProduct.md#frag-4a38a739) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`exists_isVacuumExpansion`](../StandardDataProducts.lean/18-exists_isVacuumExpansion.md#frag-770edfdc) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`exists_integral_isThetaFunction_twelveTaylor_eq`](../../Sharpness/BoundAttained.lean/10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-8dac9625) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
+- [`IsResolutionProduct`](33-IsResolutionProduct.md#frag-090bd86b)
+- [`IsResolutionProduct.theta_translate`](34-IsResolutionProduct.theta_translate.md#frag-3765e2f2)
+- [`IsResolutionProduct.jetSeries_translate`](35-IsResolutionProduct.jetSeries_translate.md#frag-0e343184)
 - [`IsResolutionProduct.norm_iota_apply_le_one`](36-IsResolutionProduct.norm_iota_apply_le_one.md#frag-c5b83bf0)
 - [`exists_isResolutionProduct_of_isTightFrame`](39-exists_isResolutionProduct_of_isTightFrame.md#frag-dc04d8f7)
 - [`resolutionLinearForm_apply_eq_dotProduct`](30-resolutionLinearForm_apply_eq_dotProduct.md#frag-510a3655)
 - [`resolutionLinearForm_realImage`](31-resolutionLinearForm_realImage.md#frag-193fcac4)
-- [`sum_pullForm_resolutionLinearForm_apply`](37-sum_pullForm_resolutionLinearForm_apply.md#frag-34f57a33)
+- [`sum_pullForm_resolutionLinearForm_apply`](37-sum_pullForm_resolutionLinearForm_apply.md#frag-71f260f7)
 <!-- /frag:links -->
 
 <a id="frag-00b36ce1"></a>

@@ -41,7 +41,7 @@ content_hash: 898f9b024f8c
 - [`lineBasis`](58-cupClass-and-2-more.md#frag-5c531f3b)
 
 **Used by:**
-- [`code`](../../../PadicComparison/Duality/LineIntegration.lean/12-lineBasis_naturality.md#frag-8af6679d) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [commands](../../../PadicComparison/Duality/LineIntegration.lean/12-lineBasis_naturality.md#frag-8af6679d) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`onElements`](../../../PadicComparison/Duality/LineIntegration.lean/14-onElements.md#frag-a0734e6d) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`integrate_naturality`](../../../PadicComparison/Duality/LineIntegration.lean/16-integrate_naturality.md#frag-c761de93) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
@@ -50,7 +50,7 @@ content_hash: 898f9b024f8c
 ## 1 · `HasLineFormula` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7b2a9fea8587 noted=7b2a9fea8587 -->

@@ -45,7 +45,7 @@ content_hash: b0b6fd8a107f
 ## 1 · `HasFundDomain.pi` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8aa3b3e7adc3 noted=8aa3b3e7adc3 -->

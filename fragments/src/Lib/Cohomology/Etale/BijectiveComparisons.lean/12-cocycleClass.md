@@ -44,17 +44,17 @@ content_hash: 8eda4017e931
 **Used by:**
 - [`cocycleClass_apply`](13-cocycleClass_apply.md#frag-0bc72501)
 - [`map_cocycleClass`](15-map_cocycleClass.md#frag-174053ef)
-- [`symbolClass_succ`](../../Hodge/GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`pull_cocycleClass`](16-pull_cocycleClass.md#frag-5af47f67)
 - [`symbolClass`](../../Hodge/GrothendieckSymbol.lean/13-volumeForm-and-3-more.md#frag-8b7bb75f) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`fractionClass`](../../Hodge/GrothendieckSymbol.lean/17-formOfExteriorPower-and-1-more.md#frag-b9ae5d21) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`symbolClass_succ`](../../Hodge/GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 <!-- /frag:links -->
 
 <a id="frag-77271d4d"></a>
 ## 1 · `cocycleClass` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=502cb5190a4f noted=502cb5190a4f -->

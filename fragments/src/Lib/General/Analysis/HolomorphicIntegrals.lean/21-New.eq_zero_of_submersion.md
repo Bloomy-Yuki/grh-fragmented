@@ -39,15 +39,15 @@ content_hash: 647246e7669f
 
 **Used by:**
 - [`exists_cyclic_lower_triangular`](../../../GLn/Branching/IntegralMap.lean/03-exists_cyclic_lower_triangular.md#frag-4b16d312) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`New.Variety.eq_zero_of_eventually_eval_eq_zero`](../../Geometry/SmoothnessCriterion.lean/13-New.Variety.eq_zero_of_eventually_eval_eq_zero.md#frag-aa63e18f) · `src/Lib/General/Geometry/SmoothnessCriterion.lean`
 - [`GL.zariski_dense_unitary`](../../../GLn/SchurModule/WeylKernel.lean/31-GL.zariski_dense_unitary.md#frag-c5417ef0) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`New.Variety.eq_zero_of_eventually_eval_eq_zero`](../../Geometry/SmoothnessCriterion.lean/13-New.Variety.eq_zero_of_eventually_eval_eq_zero.md#frag-aa63e18f) · `src/Lib/General/Geometry/SmoothnessCriterion.lean`
 <!-- /frag:links -->
 
 <a id="frag-d357c71d"></a>
 ## 1 · `New.eq_zero_of_submersion` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7a19013215ba noted=7a19013215ba -->

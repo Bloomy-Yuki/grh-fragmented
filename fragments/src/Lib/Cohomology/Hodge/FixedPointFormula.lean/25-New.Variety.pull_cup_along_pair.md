@@ -57,7 +57,7 @@ content_hash: f4144f3a4067
 ## 1 · `New.Variety.pull_cup_along_pair` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=57196d28bb49 noted=57196d28bb49 -->

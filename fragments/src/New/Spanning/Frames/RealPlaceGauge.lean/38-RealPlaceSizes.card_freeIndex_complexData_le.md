@@ -50,7 +50,7 @@ content_hash: 08d9564e1074
 ## 1 · `RealPlaceSizes.card_freeIndex_complexData_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=136a038a5ebc noted=136a038a5ebc -->

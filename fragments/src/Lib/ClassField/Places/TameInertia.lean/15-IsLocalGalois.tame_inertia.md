@@ -49,7 +49,7 @@ content_hash: 0c0dea73c65e
 ## 1 · `IsLocalGalois.tame_inertia` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=65f696e4e7d2 noted=65f696e4e7d2 -->

@@ -43,10 +43,10 @@ content_hash: 4d12408889f0
 - [`isSMulRegular_completion`](../../../General/Algebra/AdicCompletion.lean/26-isSMulRegular_completion.md#frag-1c656a15) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`mem_span_pow_of_p_pow_dvd`](24-mem_span_pow_of_p_pow_dvd.md#frag-00d7dad4)
-- [`p_pow_dvd_of_dvd_aeval_mul`](22-p_pow_dvd_of_dvd_aeval_mul.md#frag-66cde164)
-- [`injective_Amax_BPlus`](25-injective_Amax_BPlus.md#frag-6e7accbc)
 - [`actAmax`](14-actAmax.md#frag-8671f329)
+- [`p_pow_dvd_of_dvd_aeval_mul`](22-p_pow_dvd_of_dvd_aeval_mul.md#frag-66cde164)
+- [`mem_span_pow_of_p_pow_dvd`](24-mem_span_pow_of_p_pow_dvd.md#frag-00d7dad4)
+- [`injective_Amax_BPlus`](25-injective_Amax_BPlus.md#frag-6e7accbc)
 <!-- /frag:links -->
 
 <a id="frag-243b906f"></a>

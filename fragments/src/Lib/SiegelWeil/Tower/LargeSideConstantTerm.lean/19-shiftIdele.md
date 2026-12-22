@@ -41,17 +41,17 @@ content_hash: 618b200d3bf9
 - [`scaleIdele`](../../../Weil/Construction/WeilData.lean/04-scaleIdele-and-1-more.md#frag-b518e7dd) · `src/Lib/Weil/Construction/WeilData.lean`
 
 **Used by:**
-- [`exists_zetaIntegral`](30-exists_zetaIntegral.md#frag-4b98def3)
-- [`integral_zetaIntegrand_of_one_le`](27-integral_zetaIntegrand_of_one_le.md#frag-ba860bee)
-- [`integral_zetaIntegrand_of_one_lt`](26-integral_zetaIntegrand_of_one_lt.md#frag-e25eb527)
 - [`baseChange_mul_lineValue_eq_coneKernel_mul`](25-baseChange_mul_lineValue_eq_coneKernel_mul.md#frag-ec30778a)
+- [`integral_zetaIntegrand_of_one_lt`](26-integral_zetaIntegrand_of_one_lt.md#frag-e25eb527)
+- [`integral_zetaIntegrand_of_one_le`](27-integral_zetaIntegrand_of_one_le.md#frag-ba860bee)
+- [`exists_zetaIntegral`](30-exists_zetaIntegral.md#frag-4b98def3)
 <!-- /frag:links -->
 
 <a id="frag-4171be15"></a>
 ## 1 · `shiftIdele` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c1b78691fe9b noted=c1b78691fe9b -->

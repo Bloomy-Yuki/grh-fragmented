@@ -45,19 +45,19 @@ content_hash: dac896254cfb
 - [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`exists_box_existsUnique_rowCoords_mem`](32-exists_box_existsUnique_rowCoords_mem.md#frag-0f36006b)
-- [`lintegral_classCutoff_eq_measure`](14-lintegral_classCutoff_eq_measure.md#frag-19d8bf98)
 - [`classUnipotentToInf_injective`](11-coe_classUnipotentToInf_apply-and-1-more.md#frag-73da6b24)
+- [`lintegral_classCutoff_eq_measure`](14-lintegral_classCutoff_eq_measure.md#frag-19d8bf98)
+- [`rowCoords_fst_mem_freeLattice`](28-rowCoords_fst_mem_freeLattice.md#frag-d4f5bf41)
 - [`exists_rowCoords_fst_eq`](29-exists_rowCoords_fst_eq.md#frag-85c12f54)
 - [`exists_rowCoords_snd_eq`](31-exists_rowCoords_snd_eq.md#frag-99005b72)
-- [`rowCoords_fst_mem_freeLattice`](28-rowCoords_fst_mem_freeLattice.md#frag-d4f5bf41)
+- [`exists_box_existsUnique_rowCoords_mem`](32-exists_box_existsUnique_rowCoords_mem.md#frag-0f36006b)
 <!-- /frag:links -->
 
 <a id="frag-98a3279b"></a>
 ## 1 · `classUnipotentToInf` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=06f3232d2e58 noted=06f3232d2e58 -->

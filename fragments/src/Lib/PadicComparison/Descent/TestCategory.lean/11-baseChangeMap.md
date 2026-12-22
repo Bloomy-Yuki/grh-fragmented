@@ -44,24 +44,24 @@ content_hash: 30fa0fd5e02f
 - [`push_comp`](../../../Cohomology/Etale/Basic.lean/33-map_id-and-2-more.md#frag-c1ab1c93) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`one_tmul_eq_zero_of_tensorPush`](../AlmostDescent.lean/17-one_tmul_eq_zero_of_tensorPush.md#frag-034f5b4f) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`HasBaseChange.baseChangeMap_bijective_freeAb_reprBy`](../../../General/Algebra/CohomologyBaseChange.lean/09-HasBaseChange.baseChangeMap_bijective_freeAb_reprBy.md#frag-047832ab) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
-- [`compatibleRootsAreLines_padicTest`](../../Crystalline/ComparisonMap.lean/24-compatibleRootsAreLines_padicTest.md#frag-0f4b2b77) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`HasBaseChange.baseChangeMap_lTensor_precompₗ`](../../../General/Algebra/CohomologyBaseChange.lean/12-HasBaseChange.baseChangeMap_lTensor_precompl.md#frag-23de87fe) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 - [`baseChangeMap_tmul`](../../../General/Algebra/CohomologyBaseChange.lean/02-baseChangeMap_tmul.md#frag-3076a6fe) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
-- [`exists_period_map`](../../HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
-- [`Comparison.IsBijective.baseChangeMap_bijective_iff`](../../../General/Algebra/CohomologyBaseChange.lean/16-Comparison.IsBijective.baseChangeMap_bijective_iff.md#frag-54fd8591) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 - [`baseChangeMap_pull`](../../../General/Algebra/CohomologyBaseChange.lean/05-baseChangeMap_pull.md#frag-6c9f432d) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
-- [`HasBaseChange.devissage`](../../../General/Algebra/CohomologyBaseChange.lean/14-HasBaseChange.devissage.md#frag-8726581b) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
-- [`CoeffCompBijective.periodAlg_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/13-CoeffCompBijective.periodAlg_of_almostCoeff.md#frag-bad35617) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`HasBaseChange.baseChangeMap_bijective_freeAb_reprBy`](../../../General/Algebra/CohomologyBaseChange.lean/09-HasBaseChange.baseChangeMap_bijective_freeAb_reprBy.md#frag-cf2d1875) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
+- [`HasBaseChange.baseChangeMap_lTensor_precompₗ`](../../../General/Algebra/CohomologyBaseChange.lean/12-HasBaseChange.baseChangeMap_lTensor_precompl.md#frag-23de87fe) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
+- [`HasBaseChange.devissage`](../../../General/Algebra/CohomologyBaseChange.lean/14-HasBaseChange.devissage.md#frag-ada0d8f0) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
+- [`Comparison.IsBijective.baseChangeMap_bijective_iff`](../../../General/Algebra/CohomologyBaseChange.lean/16-Comparison.IsBijective.baseChangeMap_bijective_iff.md#frag-c4a29450) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
+- [`compatibleRootsAreLines_padicTest`](../../Crystalline/ComparisonMap.lean/24-compatibleRootsAreLines_padicTest.md#frag-0f4b2b77) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`one_tmul_eq_zero_of_tensorPush`](../AlmostDescent.lean/17-one_tmul_eq_zero_of_tensorPush.md#frag-034f5b4f) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`HasFlatBaseChange`](12-HasFlatBaseChange-and-6-more.md#frag-d72eab46)
+- [`exists_period_map`](../../HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`CoeffCompBijective.periodAlg_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/13-CoeffCompBijective.periodAlg_of_almostCoeff.md#frag-bad35617) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-09a5b542"></a>
 ## 1 · `baseChangeMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a7b3009c6bf7 noted=a7b3009c6bf7 -->

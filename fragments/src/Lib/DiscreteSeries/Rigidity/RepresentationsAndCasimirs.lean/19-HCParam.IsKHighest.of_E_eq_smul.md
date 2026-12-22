@@ -48,7 +48,7 @@ content_hash: c985650f47ee
 ## 1 · `HCParam.IsKHighest.of_E_eq_smul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=92cd371edbec noted=92cd371edbec -->

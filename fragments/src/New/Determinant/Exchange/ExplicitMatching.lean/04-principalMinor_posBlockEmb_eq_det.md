@@ -44,16 +44,16 @@ content_hash: 2f3d1d56a4ad
 - [`principalMinor_fromBlocks`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/08-principalMinor_fromBlocks.md#frag-0bd54fb0) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`exists_mul_eq_circle_mean`](15-exists_mul_eq_circle_mean.md#frag-c865c617)
 - [`realPairWeil_stackedDetProd`](10-realPairWeil_stackedDetProd.md#frag-e2eb15a4)
 - [`realPairWeil_matchedPoly`](11-realPairWeil_matchedPoly.md#frag-fee59d6f)
+- [`exists_mul_eq_circle_mean`](15-exists_mul_eq_circle_mean.md#frag-c865c617)
 <!-- /frag:links -->
 
 <a id="frag-de707717"></a>
 ## 1 · `principalMinor_posBlockEmb_eq_det` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3bdf32660e03 noted=3bdf32660e03 -->

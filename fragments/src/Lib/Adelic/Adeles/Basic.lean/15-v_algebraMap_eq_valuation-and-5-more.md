@@ -46,68 +46,68 @@ content_hash: 5ed990968fca
 - [`LocField`, `LocInt`](04-LocField-and-5-more.md#frag-1be7107f)
 
 **Used by:**
-- [`valuation_sub_lt_one_iff_of_localArtin_eq`](../../../ClassField/Local/ArtinMap.lean/30-valuation_sub_lt_one_iff_of_localArtin_eq.md#frag-051a2d57) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`valuation_star`](40-valuation_star.md#frag-121ab0bc)
-- [`IsMarked.exists_eq_mul_neighborDiagonal_mul`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/10-IsMarked.exists_eq_mul_neighborDiagonal_mul.md#frag-1ef9741a) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`blockScaling_mem_basicDoubleCoset`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/09-blockScaling_mem_basicDoubleCoset.md#frag-28bc22a2) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`localGL_mem_localIntGL_iff`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/03-localGL_mem_localIntGL_iff.md#frag-38f47940) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 - [`exists_v_locMap_eq_pow`](21-exists_v_locMap_eq_pow.md#frag-45ca9078)
-- [`GaugeLe.restrictToY_of_diag`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/11-GaugeLe.restrictToY_of_diag.md#frag-6c29516e) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
-- [`valuation_galOfPlace`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/08-valuation_galOfPlace.md#frag-7dff9bd1) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`relIndex_norm_unit_pow`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/23-relIndex_norm_unit_pow.md#frag-8f48bdcc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](../../../ClassField/Places/DecompositionCompletion.lean/24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-9dc30dd5) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
-- [`isLocalArtin_comp_unitsMap`](../../../ClassField/Local/ArtinMap.lean/12-isLocalArtin_comp_unitsMap.md#frag-a142560f) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`abelianLift_artinAt_eq_toHom_iff_of_tame`](../../../ClassField/Global/ArtinReciprocity.lean/04-abelianLift_artinAt_eq_toHom_iff_of_tame.md#frag-ab27f4d0) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`valuation_star`](40-valuation_star.md#frag-121ab0bc)
 - [`exists_int_approx`](42-exists_int_approx.md#frag-b695fe79)
-- [`IsMarked.norm_baseChange_atUniformizer`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/18-IsMarked.norm_baseChange_atUniformizer.md#frag-bc6ad73b) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`relIndex_norm_unit_pow`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/23-relIndex_norm_unit_pow.md#frag-8f48bdcc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`abelianLift_artinAt_eq_toHom_iff_of_tame`](../../../ClassField/Global/ArtinReciprocity.lean/04-abelianLift_artinAt_eq_toHom_iff_of_tame.md#frag-ab27f4d0) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`isLocalArtin_comp_unitsMap`](../../../ClassField/Local/ArtinMap.lean/12-isLocalArtin_comp_unitsMap.md#frag-a142560f) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`valuation_sub_lt_one_iff_of_localArtin_eq`](../../../ClassField/Local/ArtinMap.lean/30-valuation_sub_lt_one_iff_of_localArtin_eq.md#frag-051a2d57) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](../../../ClassField/Places/DecompositionCompletion.lean/24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-9dc30dd5) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`exists_placeOfEmb_extension`](../../../ClassField/Places/ValuationSubrings.lean/29-exists_placeOfEmb_extension.md#frag-d3e891b5) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`New.Selmer.valuation_pow_sub_one_lt_one_of_isFrob`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/06-New.Selmer.valuation_pow_sub_one_lt_one_of_isFrob.md#frag-f7b6db21) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`valuation_galOfPlace`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/08-valuation_galOfPlace.md#frag-7dff9bd1) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`GaugeLe.restrictToY_of_diag`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/11-GaugeLe.restrictToY_of_diag.md#frag-6c29516e) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
+- [`localGL_mem_localIntGL_iff`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/03-localGL_mem_localIntGL_iff.md#frag-38f47940) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`blockScaling_mem_basicDoubleCoset`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/09-blockScaling_mem_basicDoubleCoset.md#frag-28bc22a2) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`IsMarked.exists_eq_mul_neighborDiagonal_mul`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/10-IsMarked.exists_eq_mul_neighborDiagonal_mul.md#frag-1ef9741a) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsMarked.norm_baseChange_atUniformizer`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/18-IsMarked.norm_baseChange_atUniformizer.md#frag-bc6ad73b) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`v_gradingY_genericConst_eq_ideleA_mul_star`](../../../../New/UpperBound/Seesaw/LevelIdeles.lean/05-v_gradingY_genericConst_eq_ideleA_mul_star.md#frag-fa54f425) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
+- [`adeleMap`](26-adeleMap-and-1-more.md#frag-9d3b8de9)
 - [`continuous_adeleMap`](27-adeleMap_apply-and-2-more.md#frag-0ea6884f)
+- [`instance : SemilocalField (LocProd P)`](../LocalFactors.lean/22-instance-SemilocalField-LocProd-P.md#frag-475fbd8f) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`Gf.atPlace_star_mem_iff`](../../Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-1c23dace) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`New.GaloisRep.avatarCompatAt_of_isSplit`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/04-New.GaloisRep.avatarCompatAt_of_isSplit.md#frag-296b99a6) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
-- [`instance : SemilocalField (LocProd P)`](../LocalFactors.lean/22-instance-SemilocalField-LocProd-P.md#frag-475fbd8f) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
-- [`mul_inv_mem_localIntGL_iff`](../../../Weil/Unramified/HeckeGL.lean/17-mul_inv_mem_localIntGL_iff.md#frag-4d79a454) · `src/Lib/Weil/Unramified/HeckeGL.lean`
-- [`sum_heckePolyCoeff_smul_pairWeil`](../../../Weil/Unramified/HeckeTransfer.lean/15-sum_heckePolyCoeff_smul_pairWeil.md#frag-6baccdca) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`uniformizer_mul_mem`](../../../SiegelWeil/NeighbourLattices.lean/06-uniformizer_mul_mem-and-1-more.md#frag-741466d0) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
 - [`v_add_mul_le`](../../../SiegelWeil/NeighbourLattices.lean/08-v_add_mul_le-and-4-more.md#frag-9722d286) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
-- [`adeleMap`](26-adeleMap-and-1-more.md#frag-9d3b8de9)
-- [`exists_isAnnihilatingRow_of_max`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/19-exists_isAnnihilatingRow_of_max.md#frag-a5032929) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`_root_.New.Gf.mulVec_mem_integralBox`](../../../Weil/Construction/VacuumProjections.lean/09-_root_.New.Gf.mulVec_mem_integralBox.md#frag-efed55a8) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`mul_inv_mem_localIntGL_iff`](../../../Weil/Unramified/HeckeGL.lean/17-mul_inv_mem_localIntGL_iff.md#frag-4d79a454) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`sum_heckePolyCoeff_smul_pairWeil`](../../../Weil/Unramified/HeckeTransfer.lean/15-sum_heckePolyCoeff_smul_pairWeil.md#frag-6baccdca) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`exists_isAnnihilatingRow_of_max`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/19-exists_isAnnihilatingRow_of_max.md#frag-a5032929) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`exists_dvd_algebraMap_sub`](59-exists_dvd_algebraMap_sub.md#frag-45574da5)
 - [`mem_span_iff_valuation_le`](../../Unitary/CongruenceLevels.lean/06-mem_span_iff_valuation_le.md#frag-100d874e) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`index_pow_local_le`](../../../ClassField/Global/ExistenceTheorem.lean/06-index_pow_local_le.md#frag-2e92e566) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`exists_dvd_algebraMap_sub`](59-exists_dvd_algebraMap_sub.md#frag-45574da5)
-- [`v_chosenIdele`](../../../../New/UpperBound/Seesaw/LevelIdeles.lean/03-v_chosenIdele.md#frag-50fa7074) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
-- [`v_N_eq_exp_neg_one`](../../../../New/UpperBound/Objects/LiftChains.lean/19-card_chosenPlace-and-3-more.md#frag-63690feb) · `src/New/UpperBound/Objects/LiftChains.lean`
-- [`pow_pow_mem_localCongruence`](../../../Weil/Unramified/HeckeGL.lean/07-pow_pow_mem_localCongruence.md#frag-722ac363) · `src/Lib/Weil/Unramified/HeckeGL.lean`
-- [`isSplitSquarefree_piNIdele`](../../../../New/UpperBound/Objects/Rows.lean/11-isSplitSquarefree_piNIdele.md#frag-72bbd163) · `src/New/UpperBound/Objects/Rows.lean`
-- [`smul_torsionClass_eq_zero_iff`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/03-smul_torsionClass_eq_zero_iff.md#frag-88572e33) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`exists_levelGU_invTransposeGL_le`](../../../GaloisRep/Main/CuspidalTypes.lean/06-exists_levelGU_invTransposeGL_le.md#frag-c827c2ba) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
-- [`exists_coprime_mul_mem_of_mem_integralAfter`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/10-exists_coprime_mul_mem_of_mem_integralAfter.md#frag-4ad6feaf) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`isIntegralAbove_of_finiteImage_mem`](../../../../New/Derivatives/Vacuum/Divisibility.lean/04-isIntegralAbove_of_finiteImage_mem.md#frag-65ed5f59) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`star_idem_smul_mem_translations`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/36-star_idem_smul_mem_translations.md#frag-79d60648) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
-- [`mem_integralAfter_of_nsmul_mem`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/08-mem_integralAfter_of_nsmul_mem.md#frag-a6fc9a70) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`smul_torsionClass_eq_zero_iff`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/03-smul_torsionClass_eq_zero_iff.md#frag-88572e33) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`pow_pow_mem_localCongruence`](../../../Weil/Unramified/HeckeGL.lean/07-pow_pow_mem_localCongruence.md#frag-722ac363) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`v_N_eq_exp_neg_one`](../../../../New/UpperBound/Objects/LiftChains.lean/19-card_chosenPlace-and-3-more.md#frag-63690feb) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`isSplitSquarefree_piNIdele`](../../../../New/UpperBound/Objects/Rows.lean/11-isSplitSquarefree_piNIdele.md#frag-72bbd163) · `src/New/UpperBound/Objects/Rows.lean`
+- [`v_chosenIdele`](../../../../New/UpperBound/Seesaw/LevelIdeles.lean/03-v_chosenIdele.md#frag-50fa7074) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
 - [`eq_one_of_gauss_sum_of_inert`](../../../Weil/Construction/FiniteCocycle.lean/13-eq_one_of_gauss_sum_of_inert.md#frag-d31f722a) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`isIntegralAbove_of_finiteImage_mem`](../../../../New/Derivatives/Vacuum/Divisibility.lean/04-isIntegralAbove_of_finiteImage_mem.md#frag-65ed5f59) · `src/New/Derivatives/Vacuum/Divisibility.lean`
+- [`mem_integralAfter_of_nsmul_mem`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/08-mem_integralAfter_of_nsmul_mem.md#frag-a6fc9a70) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`exists_coprime_mul_mem_of_mem_integralAfter`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/10-exists_coprime_mul_mem_of_mem_integralAfter.md#frag-4ad6feaf) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`star_idem_smul_mem_translations`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/36-star_idem_smul_mem_translations.md#frag-79d60648) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`isOpen_v_lt`](41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-63e5a628)
-- [`exists_splitPlaces_frob_mem_coset`](../../../ClassField/GreenbergWiles/SelmerRelations.lean/07-exists_splitPlaces_frob_mem_coset.md#frag-187538c7) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
-- [`exists_isFrob_notMem`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/18-exists_isFrob_notMem.md#frag-1d948bde) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`exists_mul_mem_integralAbove`](../../AutomorphicForms/PAdicGauge.lean/03-exists_mul_mem_integralAbove.md#frag-6c3ed286) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`QZChar.apply_eq_zero_of_artinMap_eq_one`](../../../ClassField/Global/ExistenceTheorem.lean/27-QZChar.apply_eq_zero_of_artinMap_eq_one.md#frag-1db86d3d) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`exists_splitPlaces_forall_exists_mem_relations`](../../../ClassField/GreenbergWiles/Relations.lean/20-exists_splitPlaces_forall_exists_mem_relations.md#frag-4b790803) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
+- [`exists_add_two_primes`](../../../ClassField/GreenbergWiles/RelationsModL.lean/06-exists_add_two_primes.md#frag-436a7b58) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`IsLargeLevel.dirichlet_fixedSUnits`](../../../ClassField/GreenbergWiles/SelmerLevels.lean/26-IsLargeLevel.dirichlet_fixedSUnits.md#frag-b3fdac25) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`card_mul_pow_le`](../../../ClassField/GreenbergWiles/SelmerRelations.lean/03-card_mul_pow_le.md#frag-a7413c33) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
+- [`exists_dvd_coprime_sup_idelesUnitOff_eq_top`](../../../ClassField/GreenbergWiles/SelmerRelations.lean/05-exists_dvd_coprime_sup_idelesUnitOff_eq_top.md#frag-65757bd6) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
+- [`exists_splitPlaces_frob_mem_coset`](../../../ClassField/GreenbergWiles/SelmerRelations.lean/07-exists_splitPlaces_frob_mem_coset.md#frag-187538c7) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
+- [`IsLargeLevel.SplitPlaces.exists_powerResidueSymbols`](../../../ClassField/GreenbergWiles/SplitPrimeReciprocity.lean/30-IsLargeLevel.SplitPlaces.exists_powerResidueSymbols.md#frag-f618436f) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
+- [`New.GaloisRep.exists_isGrunwaldChar`](../../../ClassField/Grunwald.lean/26-New.GaloisRep.exists_isGrunwaldChar.md#frag-f5de3bfc) · `src/Lib/ClassField/Grunwald.lean`
+- [`finite_vanishingCocycles`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/06-finite_vanishingCocycles.md#frag-62324ac5) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`exists_isFrob_notMem`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/18-exists_isFrob_notMem.md#frag-1d948bde) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`eventually_notMem_star_notMem`](../../../GaloisRep/Main/QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-85df8f78) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
+- [`exists_real_twist`](../../../GaloisRep/Main/QuadraticStep.lean/08-exists_real_twist.md#frag-dc7607e1) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
+- [`instance : Fintype (placesDividing E ℓ)`](../../../GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-41d0a67d) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`_root_.New.AlgHeckeChar.eventually_avatar_frob`](../../../PadicHodge/Characters.lean/48-_root_.New.AlgHeckeChar.eventually_avatar_frob.md#frag-4a4066e9) · `src/Lib/PadicHodge/Characters.lean`
 - [`badPlaces`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-1ec77384) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`exists_isTiedPrimes_singleton`](../../../../New/Congruences/Selmer/Descent.lean/08-exists_isTiedPrimes_singleton.md#frag-34e5c770) · `src/New/Congruences/Selmer/Descent.lean`
-- [`instance : Fintype (placesDividing E ℓ)`](../../../GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-41d0a67d) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
-- [`exists_add_two_primes`](../../../ClassField/GreenbergWiles/RelationsModL.lean/06-exists_add_two_primes.md#frag-436a7b58) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
-- [`_root_.New.AlgHeckeChar.eventually_avatar_frob`](../../../PadicHodge/Characters.lean/48-_root_.New.AlgHeckeChar.eventually_avatar_frob.md#frag-4a4066e9) · `src/Lib/PadicHodge/Characters.lean`
-- [`exists_splitPlaces_forall_exists_mem_relations`](../../../ClassField/GreenbergWiles/Relations.lean/20-exists_splitPlaces_forall_exists_mem_relations.md#frag-4b790803) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
-- [`finite_vanishingCocycles`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/06-finite_vanishingCocycles.md#frag-62324ac5) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`exists_isNewAuxiliaryPrime`](../../../../New/Congruences/Selmer/Mirror.lean/10-exists_isNewAuxiliaryPrime.md#frag-63b1181f) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`exists_dvd_coprime_sup_idelesUnitOff_eq_top`](../../../ClassField/GreenbergWiles/SelmerRelations.lean/05-exists_dvd_coprime_sup_idelesUnitOff_eq_top.md#frag-65757bd6) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
-- [`exists_mul_mem_integralAbove`](../../AutomorphicForms/PAdicGauge.lean/03-exists_mul_mem_integralAbove.md#frag-6c3ed286) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`eventually_notMem_star_notMem`](../../../GaloisRep/Main/QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-85df8f78) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
-- [`card_mul_pow_le`](../../../ClassField/GreenbergWiles/SelmerRelations.lean/03-card_mul_pow_le.md#frag-a7413c33) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
-- [`IsLargeLevel.dirichlet_fixedSUnits`](../../../ClassField/GreenbergWiles/SelmerLevels.lean/26-IsLargeLevel.dirichlet_fixedSUnits.md#frag-b3fdac25) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
-- [`exists_real_twist`](../../../GaloisRep/Main/QuadraticStep.lean/08-exists_real_twist.md#frag-dc7607e1) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
-- [`New.GaloisRep.exists_isGrunwaldChar`](../../../ClassField/Grunwald.lean/26-New.GaloisRep.exists_isGrunwaldChar.md#frag-f5de3bfc) · `src/Lib/ClassField/Grunwald.lean`
-- [`IsLargeLevel.SplitPlaces.exists_powerResidueSymbols`](../../../ClassField/GreenbergWiles/SplitPrimeReciprocity.lean/30-IsLargeLevel.SplitPlaces.exists_powerResidueSymbols.md#frag-f618436f) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 <!-- /frag:links -->
 
 <a id="frag-0e3c9ab2"></a>

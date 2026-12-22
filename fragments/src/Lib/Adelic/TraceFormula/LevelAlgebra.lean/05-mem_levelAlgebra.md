@@ -40,18 +40,18 @@ content_hash: 3e436a36ff94
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
-- [`liftGroupAlgebra_mem_universalLevelAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/29-liftGroupAlgebra_mem_universalLevelAlgebra.md#frag-39cd84dc) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
-- [`mapDomain_mem_universalLevelAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/04-mapDomain_mem_universalLevelAlgebra.md#frag-4c3df712) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 - [`exists_heckeAlgebra_inner_eq_inner_translate`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/03-exists_heckeAlgebra_inner_eq_inner_translate.md#frag-702ca601) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`mapDomain_mem_universalLevelAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/04-mapDomain_mem_universalLevelAlgebra.md#frag-4c3df712) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 - [`exists_heckeAlgebra_eq_asAlgebraHom`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/16-exists_heckeAlgebra_eq_asAlgebraHom.md#frag-98238cf1) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 - [`principalHeckeSplit_mem_heckeAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/18-principalHeckeSplit_mem_heckeAlgebra.md#frag-a59e5845) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
+- [`liftGroupAlgebra_mem_universalLevelAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/29-liftGroupAlgebra_mem_universalLevelAlgebra.md#frag-39cd84dc) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-bbe5dd1c"></a>
 ## 1 · `mem_levelAlgebra` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d2671b088021 noted=d2671b088021 -->

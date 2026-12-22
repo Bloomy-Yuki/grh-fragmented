@@ -45,8 +45,8 @@ content_hash: 6bd8d2d3ca12
 - [`addCommGrp_tensor_hom_ext`](../../../Cohomology/Hodge/CupProduct.lean/02-addCommGrp_tensor_hom_ext.md#frag-9b388b92) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
-- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_false`](25-HodgeTatePair.cup_comp_tensorContractionCocycle_-_false.md#frag-2cd32749)
 - [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_true`](24-HodgeTatePair.cup_comp_tensorContractionCocycle_-_true.md#frag-3d3dd8d1)
+- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_false`](25-HodgeTatePair.cup_comp_tensorContractionCocycle_-_false.md#frag-2cd32749)
 - [`HodgeTatePair.tensorContractionCocycle_comp_wedgePairing`](26-HodgeTatePair.tensorContractionCocycle_comp_wedgePairing.md#frag-d9258207)
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: 6bd8d2d3ca12
 ## 1 · `HodgeTatePair.tensorContractionCocycle` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ada84c3ae4c5 noted=ada84c3ae4c5 -->

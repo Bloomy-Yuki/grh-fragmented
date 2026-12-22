@@ -44,8 +44,8 @@ $$\text{place named by }\nu\ \longmapsto\ \nu\bmod q_1\qquad(\gcd(\nu,q_0)=1).$$
 - [`_root_.New.towerDeg`](05-_root_.New.towerDeg.md#frag-7849c389)
 
 **Used by:**
-- [`galOfPlace_placeOfInt_zeta`](29-galOfPlace_placeOfInt_zeta.md#frag-6208ce2c)
 - [`placeClass_placeOfInt`](28-placeClass_placeOfInt.md#frag-700efa93)
+- [`galOfPlace_placeOfInt_zeta`](29-galOfPlace_placeOfInt_zeta.md#frag-6208ce2c)
 <!-- /frag:links -->
 
 <a id="frag-88fa2a04"></a>

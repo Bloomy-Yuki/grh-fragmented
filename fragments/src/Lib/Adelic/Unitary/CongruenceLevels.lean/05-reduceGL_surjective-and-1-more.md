@@ -42,16 +42,16 @@ content_hash: 1bb6ad21ba4b
 - [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`exists_representation_heckeFun_inflateConj`](../../../GaloisRep/BaseChange/ShintaniLift.lean/03-exists_representation_heckeFun_inflateConj.md#frag-04dcfeb1) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
-- [`exists_reduceFamily_eq`](26-exists_reduceFamily_eq.md#frag-16a82ebd)
-- [`HasLabel`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-3734796b) · `src/Lib/GaloisRep/Main/Defs.lean`
-- [`apply_lineTranslate`](../../TraceFormula/LineStabiliser.lean/28-apply_lineTranslate.md#frag-63b040ad) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`residueRep_mem_localOperators`](../../../GaloisRep/TaylorWiles.lean/31-residueRep_mem_localOperators.md#frag-657dd073) · `src/Lib/GaloisRep/TaylorWiles.lean`
-- [`lineRep_mul_eq_self`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/32-lineRep_mul_eq_self.md#frag-ad75036e) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`exists_residueKer_eq_and_inv_mul_mem_localIntGL`](../../../Weil/Unramified/HeckeGL.lean/18-exists_residueKer_eq_and_inv_mul_mem_localIntGL.md#frag-bf748c03) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`reduceGL_liftMatrix`](../../TraceFormula/LineStabiliser.lean/16-reduceGL_liftMatrix-and-1-more.md#frag-d0259c66) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`HasParahoricType.hasProductLabel`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/13-HasParahoricType.hasProductLabel.md#frag-f724eb0f) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
 - [`lineTranslate_eq_apply_of_col_eq_smul`](../../TraceFormula/LineStabiliser.lean/26-lineTranslate_eq_apply_of_col_eq_smul.md#frag-fdb14cf1) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`apply_lineTranslate`](../../TraceFormula/LineStabiliser.lean/28-apply_lineTranslate.md#frag-63b040ad) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`exists_reduceFamily_eq`](26-exists_reduceFamily_eq.md#frag-16a82ebd)
+- [`exists_representation_heckeFun_inflateConj`](../../../GaloisRep/BaseChange/ShintaniLift.lean/03-exists_representation_heckeFun_inflateConj.md#frag-04dcfeb1) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`HasParahoricType.hasProductLabel`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/13-HasParahoricType.hasProductLabel.md#frag-f724eb0f) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`HasLabel`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-3734796b) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`residueRep_mem_localOperators`](../../../GaloisRep/TaylorWiles.lean/31-residueRep_mem_localOperators.md#frag-657dd073) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`exists_residueKer_eq_and_inv_mul_mem_localIntGL`](../../../Weil/Unramified/HeckeGL.lean/18-exists_residueKer_eq_and_inv_mul_mem_localIntGL.md#frag-bf748c03) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`lineRep_mul_eq_self`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/32-lineRep_mul_eq_self.md#frag-ad75036e) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`Variety.isOpen_congruenceGL_span`](10-Variety.isOpen_congruenceGL_span.md#frag-460d895a)
 - [`mem_levelGU_of_torsionClass_mulVec_eq`](../../../Shimura/IntegralModel/UniversalFamily.lean/20-mem_levelGU_of_torsionClass_mulVec_eq.md#frag-7c36ddde) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`New.Space.IsLastColumn.le_norm_archCoords_sub`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/13-New.Space.IsLastColumn.le_norm_archCoords_sub.md#frag-b160cb39) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`

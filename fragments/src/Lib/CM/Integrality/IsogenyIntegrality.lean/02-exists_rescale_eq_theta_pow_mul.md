@@ -48,15 +48,15 @@ content_hash: a2ebda994775
 - [`comp_mul_mem_sections`](../../Sigma/ThetaSections.lean/33-comp_mul_mem_sections.md#frag-c716ac1d) · `src/Lib/CM/Sigma/ThetaSections.lean`
 
 **Used by:**
-- [`rescale_translatedY_mem_integralSeriesRing`](04-rescale_translatedY_mem_integralSeriesRing.md#frag-077a44f1)
 - [`exists_rescale_theta_eq_theta_pow_mul`](03-exists_rescale_theta_eq_theta_pow_mul.md#frag-70840352)
+- [`rescale_translatedY_mem_integralSeriesRing`](04-rescale_translatedY_mem_integralSeriesRing.md#frag-077a44f1)
 <!-- /frag:links -->
 
 <a id="frag-0f0460a8"></a>
 ## 1 · `exists_rescale_eq_theta_pow_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9b98eb26dbc0 noted=9b98eb26dbc0 -->

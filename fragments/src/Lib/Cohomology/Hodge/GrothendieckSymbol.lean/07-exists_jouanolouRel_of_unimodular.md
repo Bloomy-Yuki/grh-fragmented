@@ -44,20 +44,20 @@ content_hash: 7aad3014c2d2
 - [`HodgeTest.baseProj`](../Site.lean/16-HodgeTest.baseProj.md#frag-e44eb019) · `src/Lib/Cohomology/Hodge/Site.lean`
 
 **Used by:**
-- [`symbolClass_succ`](35-symbolClass_succ.md#frag-490ceaeb)
-- [`smul_grothendieckSymbol_eq_fractionClass`](18-smul_grothendieckSymbol_eq_fractionClass.md#frag-5322a0ce)
-- [`symbolClass`](13-volumeForm-and-3-more.md#frag-8b7bb75f)
-- [`exists_snocRel`](27-exists_snocRel.md#frag-a751d837)
-- [`exists_jouanolouRel_of_le_unimodularLocus`](16-exists_jouanolouRel_of_le_unimodularLocus.md#frag-cf29c600)
-- [`symbolClass_one`](23-symbolClass_one.md#frag-dc6946d4)
 - [`symbolClass_baseChange`](../FixedPointFormula.lean/12-symbolClass_baseChange.md#frag-dcbb8fe4) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`symbolClass`](13-volumeForm-and-3-more.md#frag-8b7bb75f)
+- [`exists_jouanolouRel_of_le_unimodularLocus`](16-exists_jouanolouRel_of_le_unimodularLocus.md#frag-cf29c600)
+- [`smul_grothendieckSymbol_eq_fractionClass`](18-smul_grothendieckSymbol_eq_fractionClass.md#frag-5322a0ce)
+- [`symbolClass_one`](23-symbolClass_one.md#frag-dc6946d4)
+- [`exists_snocRel`](27-exists_snocRel.md#frag-a751d837)
+- [`symbolClass_succ`](35-symbolClass_succ.md#frag-490ceaeb)
 <!-- /frag:links -->
 
 <a id="frag-2ed3895d"></a>
 ## 1 · `exists_jouanolouRel_of_unimodular` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4a2c46cf0bc5 noted=4a2c46cf0bc5 -->

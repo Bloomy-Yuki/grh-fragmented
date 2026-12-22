@@ -41,10 +41,10 @@ content_hash: 7d26490b208a
 - [`H.add`](../CupProduct.lean/09-H.add-and-2-more.md#frag-96489a94) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
-- [`snocRel.exists_detTensor_boundary_eq`](34-snocRel.exists_detTensor_boundary_eq.md#frag-15727459)
-- [`symbolClass_succ`](35-symbolClass_succ.md#frag-490ceaeb)
-- [`map_cup_symbolClass_eq_map_symbolClass`](36-map_cup_symbolClass_eq_map_symbolClass.md#frag-7314dcdb)
 - [`unimodularSup_le_preimage_snoc`](25-unimodularSup_le_preimage_snoc.md#frag-90e6e7e0)
+- [`snocRel.exists_detTensor_boundary_eq`](34-snocRel.exists_detTensor_boundary_eq.md#frag-b2c86dd7)
+- [`symbolClass_succ`](35-symbolClass_succ.md#frag-f9a8e63f)
+- [`map_cup_symbolClass_eq_map_symbolClass`](36-map_cup_symbolClass_eq_map_symbolClass.md#frag-7314dcdb)
 - [`exists_snocRel`](27-exists_snocRel.md#frag-07f35860)
 <!-- /frag:links -->
 

@@ -51,7 +51,7 @@ content_hash: 58cf01d31248
 ## 1 · `adjoint_besselTranslate` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=38b1ac49f436 noted=38b1ac49f436 -->

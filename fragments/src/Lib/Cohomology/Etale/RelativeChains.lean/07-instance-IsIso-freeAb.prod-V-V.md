@@ -46,7 +46,7 @@ content_hash: 95b2728a5c13
 ## 1 · `instance : IsIso (freeAb.prod V V')` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b75b4104aa1b noted=b75b4104aa1b -->

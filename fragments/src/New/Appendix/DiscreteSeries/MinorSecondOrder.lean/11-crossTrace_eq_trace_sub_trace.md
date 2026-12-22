@@ -47,7 +47,7 @@ content_hash: 20e2e2eb94c3
 ## 1 · `crossTrace_eq_trace_sub_trace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=944c14eaf49c noted=944c14eaf49c -->

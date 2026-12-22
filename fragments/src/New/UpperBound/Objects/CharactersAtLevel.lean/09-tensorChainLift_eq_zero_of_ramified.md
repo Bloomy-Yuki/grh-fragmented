@@ -62,7 +62,7 @@ content_hash: c10add3f66a9
 ## 1 · `tensorChainLift_eq_zero_of_ramified` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fcb484c07ddb noted=fcb484c07ddb -->

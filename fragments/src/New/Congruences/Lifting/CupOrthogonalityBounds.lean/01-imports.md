@@ -42,15 +42,17 @@ content_hash: 8edf86d1c198
 - [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`LetterRoot`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-9920853a) · `src/Lib/PadicHodge/Kisin/Modules.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/General/Algebra/IntegralPowerSeries.lean`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/README.md)
+- [`src/New/Congruences/Lifting/CutExponentBounds.lean`](../CutExponentBounds.lean/README.md)
+- [`src/New/Congruences/Lifting/FewLowJumps.lean`](../FewLowJumps.lean/README.md)
+- [`src/New/Congruences/Lifting/TameCharts.lean`](../TameCharts.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-d6ca51c9"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6955ba5ececb noted=6955ba5ececb -->
@@ -64,10 +66,7 @@ import New.Congruences.Lifting.TameCharts
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-091cb158"></a>

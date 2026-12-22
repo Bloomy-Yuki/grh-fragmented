@@ -44,23 +44,23 @@ content_hash: a67b31ae9669
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`leastValLE_twelve_localPrimeSumTotal_of_le`](30-leastValLE_twelve_localPrimeSumTotal_of_le.md#frag-0544b81d)
-- [`leastValLE_twelve_of_lt`](27-leastValLE_twelve_of_lt.md#frag-134648c8)
-- [`leastValLE_six_zero_of_inert`](12-leastValLE_six_zero_of_inert.md#frag-1b54d8fe)
-- [`exists_rpow_neg_localPrimeSumTotal_le_norm_coeff`](../BoundAttained.lean/14-exists_rpow_neg_localPrimeSumTotal_le_norm_coeff.md#frag-24abc009) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
 - [`exists_integral_isThetaFunction_twelveTaylor_eq`](../BoundAttained.lean/10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-4d0e7b76) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
-- [`leastValLE_twelve_of_split`](26-leastValLE_twelve_of_split.md#frag-4f3017c6)
-- [`exists_hasNormalForm_resolutionForms`](13-exists_hasNormalForm_resolutionForms.md#frag-56d44a89)
 - [`exists_le_norm_coeff_indicatorDatum`](../BoundAttained.lean/12-exists_le_norm_coeff_indicatorDatum.md#frag-684f7c3b) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
-- [`norm_resolutionForms_le_one`](14-norm_resolutionForms_le_one.md#frag-82a7ac2f)
-- [`leastValLE_twelve`](31-leastValLE_twelve.md#frag-8bb41f83)
+- [`exists_rpow_neg_localPrimeSumTotal_le_norm_coeff`](../BoundAttained.lean/14-exists_rpow_neg_localPrimeSumTotal_le_norm_coeff.md#frag-24abc009) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
 - [`resolutionForms_eq_smul`](07-resolutionForms_eq_smul.md#frag-a1a05957)
+- [`leastValLE_six_zero_of_inert`](12-leastValLE_six_zero_of_inert.md#frag-1b54d8fe)
+- [`exists_hasNormalForm_resolutionForms`](13-exists_hasNormalForm_resolutionForms.md#frag-56d44a89)
+- [`norm_resolutionForms_le_one`](14-norm_resolutionForms_le_one.md#frag-82a7ac2f)
+- [`leastValLE_twelve_of_split`](26-leastValLE_twelve_of_split.md#frag-db92a259)
+- [`leastValLE_twelve_of_lt`](27-leastValLE_twelve_of_lt.md#frag-134648c8)
 - [`leastValLE_six_of_isNearPair`](29-leastValLE_six_of_isNearPair.md#frag-db303e99)
-- [`isIntegralAbove_resolutionVectors`](09-isIntegralAbove_resolutionVectors.md#frag-4de1a4a0)
-- [`isResolution_resolutionVectors`](06-isResolution_resolutionVectors.md#frag-57691f3d)
+- [`leastValLE_twelve_localPrimeSumTotal_of_le`](30-leastValLE_twelve_localPrimeSumTotal_of_le.md#frag-0544b81d)
+- [`leastValLE_twelve`](31-leastValLE_twelve.md#frag-8bb41f83)
 - [`phi_resolutionVectors`](05-piMBar_mul_conj-and-3-more.md#frag-a4a5216e)
-- [`norm_taylorScale`](11-norm_taylorScale.md#frag-9748fd59)
+- [`isResolution_resolutionVectors`](06-isResolution_resolutionVectors.md#frag-c17993e1)
+- [`isIntegralAbove_resolutionVectors`](09-isIntegralAbove_resolutionVectors.md#frag-4de1a4a0)
 - [`norm_taylorScale_eq_one_of_not_dvd`](10-norm_taylorScale_eq_one_of_not_dvd.md#frag-d1949a57)
+- [`norm_taylorScale`](11-norm_taylorScale.md#frag-9748fd59)
 <!-- /frag:links -->
 
 <a id="frag-d6c1d59c"></a>

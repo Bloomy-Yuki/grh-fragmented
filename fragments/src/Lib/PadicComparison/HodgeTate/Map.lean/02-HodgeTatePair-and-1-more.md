@@ -42,24 +42,24 @@ content_hash: 491ef39a3192
 
 **Used by:**
 - [`HodgeTatePair.galTwist`](../GaloisWeight.lean/05-twistGenericCoeff-and-2-more.md#frag-0051fcdd) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`HodgeTatePair.isSquareZero_toGeneric`](34-HodgeTatePair.isSquareZero_toGeneric.md#frag-0e2a71bc)
-- [`toTest`, `testMap`, `toHodgeTest`, `moduleMap`, `PairRing.sqZero` …](04-testMap-and-6-more.md#frag-0e2d4425)
+- [`hodgeTateMap_galois_twist`](../GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-e64c1fe3) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
 - [`instance : Category HodgeTatePair`](03-instance-Category-HodgeTatePair.md#frag-1548a8b0)
-- [`map_fst_add_mulMu_add`](07-map_fst_add_mulMu_add.md#frag-21a12efc)
-- [`HodgeTatePair.existsUnique_hom`](33-HodgeTatePair.existsUnique_hom.md#frag-241f2cb7)
-- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_false`](25-HodgeTatePair.cup_comp_tensorContractionCocycle_-_false.md#frag-2cd32749)
-- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_true`](24-HodgeTatePair.cup_comp_tensorContractionCocycle_-_true.md#frag-3d3dd8d1)
-- [`HodgeTatePair.contractionPow_cup`](27-HodgeTatePair.contractionPow_cup.md#frag-4ccf511c)
-- [`HodgeTatePair.cross`](22-HodgeTatePair.cross.md#frag-586db465)
-- [`formCoeff`, `scalarCoeff`](09-toSqZero-and-4-more.md#frag-5c97757e)
-- [`IsChartCovered.pairRestrictBijective`](37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a)
+- [`testMap`, `moduleMap`, `toTest`, `toHodgeTest`, `PairRing.base` …](04-testMap-and-6-more.md#frag-202011d5)
 - [`proj_map_fst`](05-proj_map_fst.md#frag-63aa00fa)
 - [`map_base_add_mulMu_mul`](06-map_base_add_mulMu_mul.md#frag-95f6c668)
+- [`map_fst_add_mulMu_add`](07-map_fst_add_mulMu_add.md#frag-21a12efc)
 - [`pairAlg`](08-pairAlg.md#frag-a1174d6e)
-- [`scaleModule_comp_contractionPow`](14-scaleModule_comp_contractionPow.md#frag-b9e579d8)
-- [`HodgeTatePair.tensorContractionCocycle_comp_wedgePairing`](26-HodgeTatePair.tensorContractionCocycle_comp_wedgePairing.md#frag-d9258207)
-- [`hodgeTateMap_galois_twist`](../GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-e64c1fe3) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`formCoeff`, `scalarCoeff`](09-toSqZero-and-4-more.md#frag-5c97757e)
 - [`act_comp_contractionPow`](13-act_comp_contractionPow.md#frag-f1da59bd)
+- [`scaleModule_comp_contractionPow`](14-scaleModule_comp_contractionPow.md#frag-b9e579d8)
+- [`HodgeTatePair.cross`](22-HodgeTatePair.cross.md#frag-586db465)
+- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_true`](24-HodgeTatePair.cup_comp_tensorContractionCocycle_-_true.md#frag-3d3dd8d1)
+- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_false`](25-HodgeTatePair.cup_comp_tensorContractionCocycle_-_false.md#frag-2cd32749)
+- [`HodgeTatePair.tensorContractionCocycle_comp_wedgePairing`](26-HodgeTatePair.tensorContractionCocycle_comp_wedgePairing.md#frag-d9258207)
+- [`HodgeTatePair.contractionPow_cup`](27-HodgeTatePair.contractionPow_cup.md#frag-4ccf511c)
+- [`HodgeTatePair.existsUnique_hom`](33-HodgeTatePair.existsUnique_hom.md#frag-241f2cb7)
+- [`HodgeTatePair.isSquareZero_toGeneric`](34-HodgeTatePair.isSquareZero_toGeneric.md#frag-0e2a71bc)
+- [`IsChartCovered.pairRestrictBijective`](37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a)
 - [`contractionPow`](11-contractionPow.md#frag-979713fa)
 <!-- /frag:links -->
 

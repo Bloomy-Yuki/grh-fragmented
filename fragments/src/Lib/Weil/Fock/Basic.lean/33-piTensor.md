@@ -45,18 +45,18 @@ content_hash: c0f8e50c826f
 - [`_root_.MeasurableEquiv.curry_apply_eq`](31-_root_.MeasurableEquiv.curry_apply_eq.md#frag-a8e8811c)
 
 **Used by:**
-- [`piTensor_polyVector`, `fockInner_piTensor`, `piTensor_apply`](34-piTensor_apply-and-2-more.md#frag-4b605628)
 - [`prod_mem_holomorphicData`](../../DualPair/HolomorphicData.lean/03-prod_mem_holomorphicData.md#frag-64ea4518) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
-- [`isEdge_of_isJointHarmonic`](../../Lift.lean/24-isEdge_of_isJointHarmonic.md#frag-9686c618) · `src/Lib/Weil/Lift.lean`
-- [`integral_fockInner_mul_typeKernel_ne_zero`](../../Lift.lean/22-integral_fockInner_mul_typeKernel_ne_zero.md#frag-a6cde36c) · `src/Lib/Weil/Lift.lean`
+- [`piTensor_apply`, `piTensor_polyVector`, `fockInner_piTensor`](34-piTensor_apply-and-2-more.md#frag-d8498495)
 - [`realWeil_piTensor`](39-realWeil_piTensor.md#frag-e824389b)
+- [`integral_fockInner_mul_typeKernel_ne_zero`](../../Lift.lean/22-integral_fockInner_mul_typeKernel_ne_zero.md#frag-a6cde36c) · `src/Lib/Weil/Lift.lean`
+- [`isEdge_of_isJointHarmonic`](../../Lift.lean/24-isEdge_of_isJointHarmonic.md#frag-9686c618) · `src/Lib/Weil/Lift.lean`
 <!-- /frag:links -->
 
 <a id="frag-8746ce8b"></a>
 ## 1 · `piTensor` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=418e7a83e76c noted=418e7a83e76c -->

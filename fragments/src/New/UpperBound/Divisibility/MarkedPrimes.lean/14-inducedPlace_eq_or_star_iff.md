@@ -45,10 +45,10 @@ content_hash: 1247aec6f26f
 - [`smul_eq_self_iff_of_inert`, `smul_eq_star_iff_of_inert`](../../../Derivatives/Field/PrimeDecomposition.lean/48-smul_eq_self_iff_of_inert-and-1-more.md#frag-71ffd133) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 
 **Used by:**
-- [`IsExceptional.hasExceptionalOrbits`](16-IsExceptional.hasExceptionalOrbits.md#frag-422780e4)
-- [`IsMarked.card_mul_transferExponent_add_sum_lowColumns_le`](27-IsMarked.card_mul_transferExponent_add_sum_lowColumns_le.md#frag-9cdf5724)
 - [`exists_orbit_of_mem_aPlaces`](../MarkOperator.lean/04-exists_orbit_of_mem_aPlaces.md#frag-a308fa67) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
+- [`IsExceptional.hasExceptionalOrbits`](16-IsExceptional.hasExceptionalOrbits.md#frag-422780e4)
 - [`IsMarked.notMem_bPlaces`](18-IsMarked.notMem_bPlaces.md#frag-f4bcff7e)
+- [`IsMarked.card_mul_transferExponent_add_sum_lowColumns_le`](27-IsMarked.card_mul_transferExponent_add_sum_lowColumns_le.md#frag-9cdf5724)
 <!-- /frag:links -->
 
 <a id="frag-ed869e24"></a>

@@ -62,7 +62,7 @@ content_hash: 49704017c837
 ## 1 · `Exchange.IsEdgeFamily.modTransposedLift_formRep_inv_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6f748ee78355 noted=6f748ee78355 -->

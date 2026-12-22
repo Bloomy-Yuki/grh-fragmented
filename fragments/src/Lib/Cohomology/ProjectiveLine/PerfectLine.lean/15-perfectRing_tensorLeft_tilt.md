@@ -54,7 +54,7 @@ content_hash: e2655b20d2c5
 ## 1 · `perfectRing_tensorLeft_tilt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=14690ca9789a noted=14690ca9789a -->

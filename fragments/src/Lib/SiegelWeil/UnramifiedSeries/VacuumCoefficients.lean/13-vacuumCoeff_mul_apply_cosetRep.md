@@ -46,9 +46,9 @@ content_hash: 26556f6097ab
 - [`vacuumCoeff_mul_mul_of_mem`](07-vacuumCoeff_mul_mul_of_mem.md#frag-e8b4f503)
 
 **Used by:**
-- [`eq_zero_of_rallisSeries_eq_zero_of_tsum_le`](../RallisSeries.lean/17-eq_zero_of_rallisSeries_eq_zero_of_tsum_le.md#frag-7afba8b8) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
-- [`rallisSeries_union`](../RallisSeries.lean/15-rallisSeries_union.md#frag-c3ab778c) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
 - [`rallisSeries_mul_of_mem_localLevel`](../RallisSeries.lean/07-rallisSeries_mul_of_mem_localLevel.md#frag-e92fc29a) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`rallisSeries_union`](../RallisSeries.lean/15-rallisSeries_union.md#frag-c3ab778c) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`eq_zero_of_rallisSeries_eq_zero_of_tsum_le`](../RallisSeries.lean/17-eq_zero_of_rallisSeries_eq_zero_of_tsum_le.md#frag-7afba8b8) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
 <!-- /frag:links -->
 
 <a id="frag-0b9c14cc"></a>

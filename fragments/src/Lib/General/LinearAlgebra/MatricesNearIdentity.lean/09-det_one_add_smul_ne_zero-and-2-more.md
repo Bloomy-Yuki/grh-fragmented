@@ -42,11 +42,11 @@ content_hash: 57b01a676bad
 - [`det_one_add_ne_zero`, `norm_smul_le_of_le_one`](06-norm_trace_mul_le-and-6-more.md#frag-aa0544a5)
 
 **Used by:**
-- [`conjTranspose_inv_one_add_smul_mul_form`](20-conjTranspose_inv_one_add_smul_mul_form.md#frag-32731eec)
 - [`inv_one_add_smul_mul_mul_one_add_smul`](17-inv_one_add_smul_mul_mul_one_add_smul.md#frag-b578a2bb)
+- [`conjTranspose_inv_one_add_smul_mul_form`](20-conjTranspose_inv_one_add_smul_mul_form.md#frag-32731eec)
 - [`hasDerivAt_integral_inv_one_add_smul_mul`](10-hasDerivAt_integral_inv_one_add_smul_mul.md#frag-8376b9fd)
-- [`exp_logOneAdd`](18-exp_logOneAdd.md#frag-60022e42)
 - [`intervalIntegrable_trace_mul_inv_one_add_smul_mul`, `integral_trace_mul_inv_one_add_smul_mul`](13-intervalIntegrable_trace_mul_inv_one_add_smul_mul-and-1-more.md#frag-dba66de6)
+- [`exp_logOneAdd`](18-exp_logOneAdd.md#frag-60022e42)
 - [`logOneAdd_mem_unitaryLie`](21-logOneAdd_mem_unitaryLie.md#frag-de978d83)
 <!-- /frag:links -->
 

@@ -42,20 +42,20 @@ content_hash: aa97aa9dd120
 - [`idem_compl`, `idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-1ad00dcd) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`v_denominatorIdele`, `coe_inv_denominatorIdele`](28-coe_inv_denominatorIdele-and-1-more.md#frag-6250b7d0)
+- [`coe_inv_denominatorIdele`, `v_denominatorIdele`](28-coe_inv_denominatorIdele-and-1-more.md#frag-f9ea563c)
+- [`isSaturating_diagGL`](29-isSaturating_diagGL.md#frag-b6ef8b98)
+- [`IsSaturating.v_det_eq_prod`](30-IsSaturating.v_det_eq_prod.md#frag-94c671ab)
+- [`glMultiplier_mul_diagGL_mul`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-bd4f6cab)
+- [`chiFin_denominatorIdele_inv`](38-chiFin_denominatorIdele_inv.md#frag-b087afaa)
 - [`chiFin_denominatorIdele_star`](39-chiFin_star-and-1-more.md#frag-639fd134)
 - [`glMultiplier_fromBlocks`](46-glMultiplier_fromBlocks.md#frag-7b30207c)
-- [`isSaturating_diagGL`](29-isSaturating_diagGL.md#frag-858c42ba)
-- [`IsSaturating.v_det_eq_prod`](30-IsSaturating.v_det_eq_prod.md#frag-94c671ab)
-- [`chiFin_denominatorIdele_inv`](38-chiFin_denominatorIdele_inv.md#frag-b087afaa)
-- [`glMultiplier_mul_diagGL_mul`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-bd4f6cab)
 <!-- /frag:links -->
 
 <a id="frag-f1c5bff4"></a>
 ## 1 · `denominatorIdele` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9cd21ae6ab6c noted=9cd21ae6ab6c -->

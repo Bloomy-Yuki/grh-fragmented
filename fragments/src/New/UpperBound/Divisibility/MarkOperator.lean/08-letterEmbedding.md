@@ -43,16 +43,16 @@ content_hash: 6331d7a824d8
 - [`embeddingToward_mem_embValRing`](07-embeddingToward_mem_embValRing.md#frag-34ff8ffd)
 
 **Used by:**
-- [`IsMarked.exists_frobeniusCycle`](12-IsMarked.exists_frobeniusCycle.md#frag-b3f6ef88)
+- [`dvd_letterEmbedding_sub_pow`](10-dvd_letterEmbedding_sub_pow.md#frag-ece551c5)
+- [`IsMarked.exists_frobeniusCycle`](12-IsMarked.exists_frobeniusCycle.md#frag-c48934a4)
 - [`IsMarked.isOntoUpToColength_scaledHeckeOperator`](13-IsMarked.isOntoUpToColength_scaledHeckeOperator.md#frag-bf4ca9f4)
-- [`dvd_letterEmbedding_sub_pow`](10-dvd_letterEmbedding_sub_pow.md#frag-ec3f5def)
 <!-- /frag:links -->
 
 <a id="frag-5317698a"></a>
 ## 1 · `letterEmbedding` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6cdb800d3a8e noted=6cdb800d3a8e -->

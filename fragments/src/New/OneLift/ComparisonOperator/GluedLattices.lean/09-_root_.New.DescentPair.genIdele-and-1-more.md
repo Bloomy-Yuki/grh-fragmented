@@ -41,20 +41,20 @@ content_hash: 5a0f61aba98c
 - [`generator_spec`](../../../../Lib/Weil/DualPair/Defs.lean/21-generator_mem-and-5-more.md#frag-1636f9bd) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`DividedLattice.exists_reducedInverse_eq`](19-DividedLattice.exists_reducedInverse_eq.md#frag-0144ab0c)
 - [`idem_mul_mem_of_inv_mul_mem`](../GluedForms.lean/05-idem_mul_mem_of_inv_mul_mem.md#frag-1f0eabee) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`reduction_levelModulus_eq_zero_iff`](11-reduction_levelModulus_eq_zero_iff.md#frag-243e876d)
-- [`exists_congruenceGroup_inv_eq_one_sub`](29-exists_congruenceGroup_inv_eq_one_sub.md#frag-27c202f7)
-- [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a)
 - [`norm_schur_inv_cols_le_weylGauge`](../GluedForms.lean/13-norm_schur_inv_cols_le_weylGauge.md#frag-68be0f2d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`DividedLattice.reducedInverse`](17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352)
 - [`genIdele_apply_of_notMem`](10-genIdele_apply_of_notMem.md#frag-e56b97b9)
+- [`reduction_levelModulus_eq_zero_iff`](11-reduction_levelModulus_eq_zero_iff.md#frag-8c2b5fb1)
+- [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a)
+- [`DividedLattice.reducedInverse`](17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352)
 - [`DividedLattice.reduceAt_conj_eq_one`](18-DividedLattice.reduceAt_conj_eq_one.md#frag-e642b99f)
-- [`exists_divisor_assoc_stackOverGenScalar`](35-exists_divisor_assoc_stackOverGenScalar.md#frag-52d7e9ff)
-- [`exists_isGlued`](38-exists_isGlued.md#frag-864c45e4)
-- [`exists_mul_glueMatrix_eq`](37-exists_mul_glueMatrix_eq.md#frag-8a3601fa)
-- [`glueMatrix`](30-glueMatrix.md#frag-94945bfb)
+- [`DividedLattice.exists_reducedInverse_eq`](19-DividedLattice.exists_reducedInverse_eq.md#frag-0144ab0c)
+- [`exists_congruenceGroup_inv_eq_one_sub`](29-exists_congruenceGroup_inv_eq_one_sub.md#frag-27c202f7)
 - [`genResidue`](12-genResidue.md#frag-e006f3f8)
+- [`glueMatrix`](30-glueMatrix.md#frag-94945bfb)
+- [`exists_divisor_assoc_stackOverGenScalar`](35-exists_divisor_assoc_stackOverGenScalar.md#frag-5c5c14f4)
+- [`exists_mul_glueMatrix_eq`](37-exists_mul_glueMatrix_eq.md#frag-8a3601fa)
+- [`exists_isGlued`](38-exists_isGlued.md#frag-864c45e4)
 <!-- /frag:links -->
 
 <a id="frag-d2d25b2f"></a>

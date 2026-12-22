@@ -43,10 +43,10 @@ content_hash: e6b4743b1aed
 - [`congruencePart`](21-congruencePart.md#frag-b4422d98)
 
 **Used by:**
+- [`isSeriesGenerator_formalParam`](../FormalParameter.lean/05-isSeriesGenerator_formalParam.md#frag-79a5a0b2) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`exists_rescale_piPrime_formalParam_eq`](../FormalParameter.lean/08-exists_rescale_piPrime_formalParam_eq.md#frag-0d2b0089) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`norm_coeff_le_one_of_lt`](../FormalParameter.lean/11-norm_coeff_le_one_of_lt.md#frag-516e998d) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`congruencePart_eq_sum`](23-congruencePart_eq_sum.md#frag-5a28c91c)
-- [`isSeriesGenerator_formalParam`](../FormalParameter.lean/05-isSeriesGenerator_formalParam.md#frag-79a5a0b2) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`congruencePart_subst_formalParam`](../FormalParameter.lean/06-constantCoeff_formalParam-and-3-more.md#frag-0bba0518) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`congruencePart_subst`](24-congruencePart_subst.md#frag-2f46f428)
 <!-- /frag:links -->

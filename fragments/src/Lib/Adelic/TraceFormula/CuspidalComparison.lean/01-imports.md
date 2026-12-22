@@ -37,15 +37,16 @@ content_hash: 167e44e84fc2
 
 **Depends on:**
 - [`CMType`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`](../../AutomorphicForms/HeckeEigenforms.lean/README.md)
+- [`src/Lib/Adelic/TraceFormula/LevelCut.lean`](../LevelCut.lean/README.md)
+- [`src/Lib/Adelic/TraceFormula/TraceComparison.lean`](../TraceComparison.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-66598f1e"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=01ae9ccbbf63 noted=01ae9ccbbf63 -->
@@ -58,10 +59,7 @@ import Lib.Adelic.TraceFormula.TraceComparison
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-70ba6a76"></a>

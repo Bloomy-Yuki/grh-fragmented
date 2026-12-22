@@ -39,21 +39,21 @@ content_hash: fe201f185561
 - [`sqrtNegDInt`](18-sqrtNegDInt.md#frag-c49668f4)
 
 **Used by:**
+- [`eq_d_of_span_eq_sq`](../../../CM/ChowlaSelberg.lean/02-eq_d_of_span_eq_sq.md#frag-f2e01583) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`classGroup_sq_bijective`](../../../CM/ChowlaSelberg.lean/03-classGroup_sq_bijective.md#frag-e7ef614c) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`eulerFactor_mul_eq_prod_inv`](../../../CM/ChowlaSelberg.lean/04-eulerFactor_mul_eq_prod_inv.md#frag-358afe27) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`QuadField.star_ne_of_chiK_eq_one`](../../../CM/FormalGroup/PrimeNotation.lean/23-QuadField.star_ne_of_chiK_eq_one.md#frag-5158e09b) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
-- [`sqrtNegDInE_sq`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/08-coe_sqrtNegDInE-and-7-more.md#frag-66171330) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`different_eq_span_and_adjoin_betaK`](20-different_eq_span_and_adjoin_betaK.md#frag-6d76de9c)
-- [`classGroup_sq_bijective`](../../../CM/ChowlaSelberg.lean/03-classGroup_sq_bijective.md#frag-e7ef614c) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`New.GaloisRep.isSplitPrimeToDisc_below_of_prime_norm`](../../../GaloisRep/Main/SeedRepresentation.lean/06-New.GaloisRep.isSplitPrimeToDisc_below_of_prime_norm.md#frag-ea341c70) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`eq_d_of_span_eq_sq`](../../../CM/ChowlaSelberg.lean/02-eq_d_of_span_eq_sq.md#frag-f2e01583) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`different_eq_span_and_adjoin_betaK`](20-different_eq_span_and_adjoin_betaK.md#frag-6d76de9c)
 - [`map_sqrtNegDInt_sq`](26-map_sqrtNegDInt_sq.md#frag-f53ea8a1)
+- [`sqrtNegDInE_sq`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/08-coe_sqrtNegDInE-and-7-more.md#frag-66171330) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 <!-- /frag:links -->
 
 <a id="frag-c3e8acec"></a>
 ## 1 · `sqrtNegDInt_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d97822f52bc4 noted=d97822f52bc4 -->

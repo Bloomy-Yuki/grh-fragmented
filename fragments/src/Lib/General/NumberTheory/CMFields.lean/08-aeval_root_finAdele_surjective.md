@@ -48,7 +48,7 @@ content_hash: 14fe0d40eaf9
 ## 1 · `aeval_root_finAdele_surjective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2fcc85fe7874 noted=2fcc85fe7874 -->

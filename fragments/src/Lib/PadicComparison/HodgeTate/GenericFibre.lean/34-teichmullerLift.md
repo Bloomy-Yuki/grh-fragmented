@@ -43,9 +43,9 @@ content_hash: 8a0e010728b5
 - [`Thickening`](09-Thickening-and-2-more.md#frag-68078f71)
 
 **Used by:**
-- [`teichmullerCoordinate`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/14-teichmullerCoordinate.md#frag-021975e4) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`thickeningOver.teichmullerLift_epsTilt`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/08-thickeningOver.teichmullerLift_epsTilt.md#frag-079da966) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`thickeningOver.teichmullerLift_map`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/13-thickeningOver.teichmullerLift_map.md#frag-5a050016) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`teichmullerCoordinate`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/14-teichmullerCoordinate.md#frag-021975e4) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`teichmullerCoordinate_comp_proj_charTwist`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/16-teichmullerCoordinate_comp_proj_charTwist.md#frag-8f19559d) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`exists_teichmuller_coordinate`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/17-exists_teichmuller_coordinate.md#frag-9f475c05) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 <!-- /frag:links -->
@@ -54,7 +54,7 @@ content_hash: 8a0e010728b5
 ## 1 · `teichmullerLift` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b0820e702d68 noted=b0820e702d68 -->

@@ -55,7 +55,7 @@ content_hash: a016fb22f383
 ## 1 · `sectionPoint_apply_eq_zero_of_floorOf_lt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f958a5b2a750 noted=f958a5b2a750 -->

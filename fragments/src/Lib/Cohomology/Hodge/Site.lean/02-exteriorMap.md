@@ -38,27 +38,27 @@ content_hash: f5d1852714b2
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exteriorMap_formBasis`](13-exteriorMap_formBasis.md#frag-0173eb5c)
-- [`HodgeTest.repr_withIndex_map`](15-HodgeTest.repr_withIndex_map.md#frag-0fa30c9b)
+- [`pullbackAlong_cross_sectionEquiv`](../Kunneth.lean/03-pullbackAlong_cross_sectionEquiv.md#frag-7a9b392d) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`exists_basis_forms_lerayHirsch`](../Kunneth.lean/04-exists_basis_forms_lerayHirsch.md#frag-c3d80c53) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`exteriorMap_iota`](03-exteriorMap_iota.md#frag-81fbc09f)
+- [`exteriorMap_smul`](04-exteriorMap_smul.md#frag-73b95629)
 - [`exteriorMap_iotaMulti`](05-exteriorMap_iotaMulti.md#frag-51b5034b)
 - [`exteriorAlg`](11-exteriorAlg.md#frag-65548870)
-- [`exteriorMap_smul`](04-exteriorMap_smul.md#frag-73b95629)
-- [`contraction`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/17-contraction.md#frag-781adf27) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
-- [`pullbackAlong_cross_sectionEquiv`](../Kunneth.lean/03-pullbackAlong_cross_sectionEquiv.md#frag-7a9b392d) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
-- [`exteriorMap_iota`](03-exteriorMap_iota.md#frag-81fbc09f)
+- [`exteriorMap_formBasis`](13-exteriorMap_formBasis.md#frag-0173eb5c)
+- [`HodgeTest.repr_withIndex_map`](15-HodgeTest.repr_withIndex_map.md#frag-573a46b6)
 - [`algebraMapInv_exteriorMap`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/16-algebraMapInv_exteriorMap.md#frag-955a2a15) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
+- [`contraction`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/17-contraction.md#frag-781adf27) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
 - [`exteriorMapSnd`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/19-exteriorMapSnd.md#frag-99ea654b) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
-- [`scaleModule_comp_contractionPow`](../../../PadicComparison/HodgeTate/Map.lean/14-scaleModule_comp_contractionPow.md#frag-b9e579d8) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`contraction_mul`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/21-contraction_mul.md#frag-c3776bcf) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
-- [`exists_basis_forms_lerayHirsch`](../Kunneth.lean/04-exists_basis_forms_lerayHirsch.md#frag-c3d80c53) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
 - [`contraction_ι_mul`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/20-contraction_-_mul.md#frag-e0dff150) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
+- [`contraction_mul`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/21-contraction_mul.md#frag-c3776bcf) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
+- [`scaleModule_comp_contractionPow`](../../../PadicComparison/HodgeTate/Map.lean/14-scaleModule_comp_contractionPow.md#frag-b9e579d8) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-df497ba8"></a>
 ## 1 · `exteriorMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9a0d2d825232 noted=9a0d2d825232 -->

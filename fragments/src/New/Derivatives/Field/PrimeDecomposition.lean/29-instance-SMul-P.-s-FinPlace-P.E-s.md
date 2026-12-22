@@ -48,7 +48,7 @@ content_hash: 2dca7c099635
 ## 1 · `instance : SMul (P.Φ s) (FinPlace (P.E s))` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bf92a0ff4458 noted=bf92a0ff4458 -->

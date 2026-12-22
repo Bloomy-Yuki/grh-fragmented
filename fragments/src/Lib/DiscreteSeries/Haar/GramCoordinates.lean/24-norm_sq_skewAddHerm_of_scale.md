@@ -49,7 +49,7 @@ content_hash: f8d6bf1a5463
 ## 1 · `norm_sq_skewAddHerm_of_scale` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=606506b6396f noted=606506b6396f -->

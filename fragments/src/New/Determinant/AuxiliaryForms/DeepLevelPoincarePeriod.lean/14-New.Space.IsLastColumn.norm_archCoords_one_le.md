@@ -55,7 +55,7 @@ content_hash: 2f4fe6861f5e
 ## 1 · `New.Space.IsLastColumn.norm_archCoords_one_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=32e375c752dd noted=32e375c752dd -->

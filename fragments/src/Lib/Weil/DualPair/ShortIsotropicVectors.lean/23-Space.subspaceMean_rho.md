@@ -57,7 +57,7 @@ content_hash: 59367bf6b406
 ## 1 · `Space.subspaceMean_rho` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2a908d7fc8be noted=2a908d7fc8be -->

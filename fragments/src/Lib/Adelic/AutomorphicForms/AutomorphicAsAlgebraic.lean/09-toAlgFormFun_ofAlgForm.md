@@ -49,8 +49,8 @@ content_hash: eb715c46cec5
 **Used by:**
 - [`isForm_ofAlgForm`](10-isForm_ofAlgForm.md#frag-3d79af55)
 - [`toAlgForm`](11-toAlgForm.md#frag-54106751)
-- [`integral_mul_eq_classIntegral`](18-integral_mul_eq_classIntegral.md#frag-b233fba0)
 - [`toAlgForm_eq_toAlgFormFun`](12-ofAlgForm_toAlgForm-and-1-more.md#frag-c1bde261)
+- [`integral_mul_eq_classIntegral`](18-integral_mul_eq_classIntegral.md#frag-b233fba0)
 <!-- /frag:links -->
 
 <a id="frag-9483c73d"></a>

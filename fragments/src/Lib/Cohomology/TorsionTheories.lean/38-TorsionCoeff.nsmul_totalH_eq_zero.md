@@ -41,15 +41,15 @@ content_hash: 2b0843a2d33f
 - [`CoeffAction`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-faee7206) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`TorsionCoeff.pullbackAlong_abCoker_pi_surjective`](40-TorsionCoeff.pullbackAlong_abCoker_pi_surjective.md#frag-60b99052)
 - [`exists_isLerayHirschBasis_of_isCohomDense`](../ProjectiveLine/TiltedLineFormula.lean/08-exists_isLerayHirschBasis_of_isCohomDense.md#frag-8bd2abf3) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`TorsionCoeff.pullbackAlong_abCoker_pi_surjective`](40-TorsionCoeff.pullbackAlong_abCoker_pi_surjective.md#frag-60b99052)
 <!-- /frag:links -->
 
 <a id="frag-868c2978"></a>
 ## 1 · `TorsionCoeff.nsmul_totalH_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0b5a3a60914b noted=0b5a3a60914b -->

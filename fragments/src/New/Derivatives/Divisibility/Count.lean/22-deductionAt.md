@@ -40,17 +40,17 @@ content_hash: b708ff3f997e
 - [`New.deductionTerm`](../NullFrames.lean/06-New.deductionTerm-and-1-more.md#frag-ee5e247b) · `src/New/Derivatives/Divisibility/NullFrames.lean`
 
 **Used by:**
-- [`mul_sum_deductionTerm_le`](30-mul_sum_deductionTerm_le.md#frag-041a7f1c)
+- [`deductionAt_nonneg`](27-deductionAt_nonneg.md#frag-e4384a9e)
 - [`summable_deductionAt`](28-summable_deductionAt.md#frag-1549c6f9)
 - [`mul_tsum_deductionAt`](29-mul_tsum_deductionAt.md#frag-4875c66a)
-- [`deductionAt_nonneg`](27-deductionAt_nonneg.md#frag-e4384a9e)
+- [`mul_sum_deductionTerm_le`](30-mul_sum_deductionTerm_le.md#frag-041a7f1c)
 <!-- /frag:links -->
 
 <a id="frag-38bd8d2d"></a>
 ## 1 · `deductionAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=55c5880634ed noted=55c5880634ed -->

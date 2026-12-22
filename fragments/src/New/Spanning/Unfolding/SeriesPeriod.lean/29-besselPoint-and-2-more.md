@@ -51,14 +51,14 @@ content_hash: 76feecd33812
 **Used by:**
 - [`seesawConst`](../../../Reduction/ShortAndEnough.lean/11-seesawConst-and-3-more.md#frag-14ecd268) · `src/New/Reduction/ShortAndEnough.lean`
 - [`exists_lowerChain_poincare_eq`](../../../Reduction/ShortAndEnough.lean/14-exists_lowerChain_poincare_eq.md#frag-cff6c078) · `src/New/Reduction/ShortAndEnough.lean`
-- [`comap_scaledPoincare_eq_comap_goodPoincare`](../../SecondMoment/SpanningTheorem.lean/20-comap_scaledPoincare_eq_comap_goodPoincare.md#frag-3afd18b6) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`normalizedPoincare_mem_integralVectors`](../../../Reduction/ShortAndEnough.lean/18-normalizedPoincare_mem_integralVectors.md#frag-5d89f66d) · `src/New/Reduction/ShortAndEnough.lean`
+- [`coe_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/12-coe_normalizedPoincare.md#frag-dbaef752) · `src/New/Reduction/ShortAndEnough.lean`
 - [`span_short_integralRamified_eq_top`](../../../Reduction/ShortAndEnough.lean/16-span_short_integralRamified_eq_top.md#frag-60945be7) · `src/New/Reduction/ShortAndEnough.lean`
-- [`poincare_eq_poincareMap_comp`](30-poincare_eq_poincareMap_comp.md#frag-66bbe1da)
+- [`normalizedPoincare_mem_integralVectors`](../../../Reduction/ShortAndEnough.lean/18-normalizedPoincare_mem_integralVectors.md#frag-5d89f66d) · `src/New/Reduction/ShortAndEnough.lean`
+- [`goodPoincare`](../../SecondMoment/SpanningTheorem.lean/05-goodPoincare-and-1-more.md#frag-e2ddc9f9) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
 - [`scaledPoincare`](../../SecondMoment/SpanningTheorem.lean/09-scaledPoincare.md#frag-6d78be8c) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
 - [`hasAmplitudeBlocks_scaledPoincare`](../../SecondMoment/SpanningTheorem.lean/10-hasAmplitudeBlocks_scaledPoincare.md#frag-bbb0850f) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`coe_normalizedPoincare`](../../../Reduction/ShortAndEnough.lean/12-coe_normalizedPoincare.md#frag-dbaef752) · `src/New/Reduction/ShortAndEnough.lean`
-- [`goodPoincare`](../../SecondMoment/SpanningTheorem.lean/05-goodPoincare-and-1-more.md#frag-e2ddc9f9) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`comap_scaledPoincare_eq_comap_goodPoincare`](../../SecondMoment/SpanningTheorem.lean/20-comap_scaledPoincare_eq_comap_goodPoincare.md#frag-3afd18b6) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`poincare_eq_poincareMap_comp`](30-poincare_eq_poincareMap_comp.md#frag-66bbe1da)
 <!-- /frag:links -->
 
 <a id="frag-665c3aca"></a>

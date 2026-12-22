@@ -50,7 +50,7 @@ content_hash: dbedc071f77f
 ## 1 · `measurePreserving_realHomeomorph` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=084553e446d1 noted=084553e446d1 -->

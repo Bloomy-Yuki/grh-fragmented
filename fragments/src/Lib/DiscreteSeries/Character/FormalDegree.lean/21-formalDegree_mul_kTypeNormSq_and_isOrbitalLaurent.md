@@ -70,8 +70,8 @@ content_hash: 1f44c40e8536
 - [`_root_.New.formalDegree_pos`](../../FlenstedJensen/SquareIntegrability.lean/21-integrable-and-3-more.md#frag-c23a0ed5) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 
 **Used by:**
-- [`neg_one_pow_mul_sum_integral_dsKernel`](24-neg_one_pow_mul_sum_integral_dsKernel.md#frag-3527dbc6)
 - [`formalDegree_eq_weylDimensionPoly`](22-formalDegree_eq_weylDimensionPoly.md#frag-f10aebec)
+- [`neg_one_pow_mul_sum_integral_dsKernel`](24-neg_one_pow_mul_sum_integral_dsKernel.md#frag-3527dbc6)
 <!-- /frag:links -->
 
 <a id="frag-aeb5ed90"></a>

@@ -47,7 +47,7 @@ content_hash: 644df4745a69
 ## 1 · `inv_pow_twenty_mul_pow_nStar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d7d1cc70714b noted=d7d1cc70714b -->

@@ -44,13 +44,13 @@ content_hash: 1e21f6ccd36a
 - [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`Space.CuspFrame.radicalCovered`](20-Space.CuspFrame.radicalCovered.md#frag-13eea91d)
-- [`Space.mem_Gamma_of_adeleMatrix_eq_radicalElem`, `Space.map_radicalElem`](16-Space.map_radicalElem-and-1-more.md#frag-2098f9bf)
-- [`adelicCoords_evalInf_ne_zero`, `adelicCoords_gram_eq_zero`, `adelicCoords_gram`, `isIntBounded_adelicCoords`, `adelicCoords_injective`](06-adelicCoords_gram-and-5-more.md#frag-4c869f00)
+- [`adelicCoords_gram`, `adelicCoords_gram_eq_zero`, `adelicCoords_injective`, `adelicCoords_evalInf_ne_zero`, `isIntBounded_adelicCoords`](06-adelicCoords_gram-and-5-more.md#frag-83539528)
 - [`mem_dilationGroup_of_ratEmbed_mem_radical`](07-mem_dilationGroup_of_ratEmbed_mem_radical.md#frag-893e60e2)
+- [`Space.adelicCoords_mul_add_mul_eq_one`](15-Space.adelicCoords_mul_add_mul_eq_one.md#frag-f395cd24)
+- [`Space.map_radicalElem`, `Space.mem_Gamma_of_adeleMatrix_eq_radicalElem`](16-Space.map_radicalElem-and-1-more.md#frag-550f795c)
 - [`Space.exists_mem_Gamma_adeleMatrix_mul_eq_radicalElem`](17-Space.exists_mem_Gamma_adeleMatrix_mul_eq_radicalElem.md#frag-89679618)
 - [`Space.isCocompact_radical`](19-Space.isCocompact_radical.md#frag-8a70766b)
-- [`Space.adelicCoords_mul_add_mul_eq_one`](15-Space.adelicCoords_mul_add_mul_eq_one.md#frag-f395cd24)
+- [`Space.CuspFrame.radicalCovered`](20-Space.CuspFrame.radicalCovered.md#frag-13eea91d)
 - [`Space.exists_cuspFrame`](21-Space.exists_cuspFrame.md#frag-c7acf2e5)
 <!-- /frag:links -->
 

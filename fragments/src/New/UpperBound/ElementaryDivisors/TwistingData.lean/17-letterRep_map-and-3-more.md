@@ -46,14 +46,14 @@ content_hash: 5223e661323e
 - [`linSubst`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-a4ccc598) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`polyAction_map_monomial`](../Edges.lean/15-polyAction_map_monomial.md#frag-15b7bc91) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 - [`letterRep_mul_frobContraction`](../AveragingMap.lean/13-letterRep_mul_frobContraction.md#frag-1730345d) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
 - [`residue_mem_translatesIn`](../Edges.lean/14-residue_mem_translatesIn.md#frag-edd278c0) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
-- [`abs_weight_defectWeight_le`](20-abs_weight_defectWeight_le.md#frag-78fc6360)
-- [`defectWeight_eq`](../RootLemma.lean/19-defectWeight_eq.md#frag-b29e0fa7) · `src/New/UpperBound/ElementaryDivisors/RootLemma.lean`
-- [`abs_scaledIndexWeight_sub_scaledIndexWeight_sub_entryWeight_le`](../FrobeniusFactors.lean/27-abs_scaledIndexWeight_sub_scaledIndexWeight_sub_entryWeight_.md#frag-bfa0b965) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
-- [`sum_P_pow_le`](19-sum_P_pow_le.md#frag-c6030ba9)
+- [`polyAction_map_monomial`](../Edges.lean/15-polyAction_map_monomial.md#frag-15b7bc91) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 - [`FrobeniusCycle.defectWeight_dotProduct_permStep`](../DefectCount.lean/22-FrobeniusCycle.defectWeight_dotProduct_permStep.md#frag-d55ea848) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`abs_scaledIndexWeight_sub_scaledIndexWeight_sub_entryWeight_le`](../FrobeniusFactors.lean/27-abs_scaledIndexWeight_sub_scaledIndexWeight_sub_entryWeight_.md#frag-bfa0b965) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
+- [`defectWeight_eq`](../RootLemma.lean/19-defectWeight_eq.md#frag-b29e0fa7) · `src/New/UpperBound/ElementaryDivisors/RootLemma.lean`
+- [`sum_P_pow_le`](19-sum_P_pow_le.md#frag-c6030ba9)
+- [`abs_weight_defectWeight_le`](20-abs_weight_defectWeight_le.md#frag-78fc6360)
 - [`HasBoundedIncrements.frobPower_mul_slope_le`](../RootLemma.lean/25-HasBoundedIncrements.frobPower_mul_slope_le.md#frag-0588e2fd) · `src/New/UpperBound/ElementaryDivisors/RootLemma.lean`
 - [`defectWeight_sub_mem_Icc`](18-defectWeight_sub_mem_Icc.md#frag-a1f03acb)
 <!-- /frag:links -->

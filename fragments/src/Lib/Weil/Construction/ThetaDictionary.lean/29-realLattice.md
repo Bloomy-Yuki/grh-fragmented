@@ -40,21 +40,21 @@ content_hash: b2bbaaa4a5de
 - [`realImageHom`](06-realImageHom.md#frag-afeaa3c6)
 
 **Used by:**
+- [`relIndex_map_nsmul_idealLattice`](../FourierInversion.lean/11-relIndex_map_nsmul_idealLattice.md#frag-cc951ccd) · `src/Lib/Weil/Construction/FourierInversion.lean`
+- [`mem_realLattice`](30-mem_realLattice.md#frag-67fa2953)
+- [`instance : IsFullRankLattice (realLattice E n)`](31-instance-IsFullRankLattice-realLattice-E-n.md#frag-faf5a0be)
+- [`mem_thetaSpace_iff_isThetaFunction`](37-mem_thetaSpace_iff_isThetaFunction.md#frag-40c0a0c8)
 - [`isAppellHumbert_realLattice`](38-isAppellHumbert_realLattice.md#frag-101f667a)
 - [`dualLattice_fockForm_le_realLattice`](39-dualLattice_fockForm_le_realLattice.md#frag-364c359a)
-- [`Space.isThetaFunction_iff`](41-Space.isThetaFunction_iff.md#frag-36ee3f94)
-- [`mem_thetaSpace_iff_isThetaFunction`](37-mem_thetaSpace_iff_isThetaFunction.md#frag-40c0a0c8)
 - [`finrank_thetaSpace_realLattice`](40-finrank_thetaSpace_realLattice.md#frag-5702ea1b)
-- [`mem_realLattice`](30-mem_realLattice.md#frag-67fa2953)
-- [`relIndex_map_nsmul_idealLattice`](../FourierInversion.lean/11-relIndex_map_nsmul_idealLattice.md#frag-cc951ccd) · `src/Lib/Weil/Construction/FourierInversion.lean`
-- [`instance : IsFullRankLattice (realLattice E n)`](31-instance-IsFullRankLattice-realLattice-E-n.md#frag-faf5a0be)
+- [`Space.isThetaFunction_iff`](41-Space.isThetaFunction_iff.md#frag-36ee3f94)
 <!-- /frag:links -->
 
 <a id="frag-35e72033"></a>
 ## 1 · `realLattice` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b439f893ee50 noted=b439f893ee50 -->

@@ -59,8 +59,8 @@ content_hash: a3ad1ff74adc
 - [`conj_lineElement_mem_lineStabilizer_iff`](14-conj_lineElement_mem_lineStabilizer_iff.md#frag-bcf7356e)
 - [`lineLower_eq_sum`](34-lineLower_eq_sum.md#frag-3a756ed6)
 - [`lowerCosetRep_inv_mul_mem_lineStabilizer_iff`](23-lowerCosetRep_inv_mul_mem_lineStabilizer_iff.md#frag-7cd069dd)
-- [`apply_liftMatrix_eq`](30-apply_liftMatrix_eq-and-2-more.md#frag-c61f2a11)
 - [`lineTranslate_eq_apply_of_col_eq_smul`](26-lineTranslate_eq_apply_of_col_eq_smul.md#frag-fdb14cf1)
+- [`apply_liftMatrix_eq`](30-apply_liftMatrix_eq-and-2-more.md#frag-c61f2a11)
 - [`raiseCosetRep_inv_mul_mem_lineStabilizer_iff`](22-raiseCosetRep_inv_mul_mem_lineStabilizer_iff.md#frag-b4077443)
 - [`keepsLineMod_lineElement`](41-keepsLineMod_lineElement.md#frag-9a1b0405)
 <!-- /frag:links -->

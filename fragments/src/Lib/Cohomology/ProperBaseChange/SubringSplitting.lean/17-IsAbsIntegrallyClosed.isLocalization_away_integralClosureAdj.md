@@ -49,7 +49,7 @@ content_hash: 2657eeaa2001
 ## 1 · `IsAbsIntegrallyClosed.isLocalization_away_integralClosureAdjoin` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0529dc7ae189 noted=0529dc7ae189 -->

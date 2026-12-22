@@ -43,15 +43,15 @@ content_hash: b3695d674141
 - [`targetParameter_eq`](../../../Reduction/Data/LevelAndTwists.lean/11-targetParameter_eq.md#frag-cb3e895b) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
-- [`log_filling_besselDegree_mem_Icc`](12-log_filling_besselDegree_mem_Icc.md#frag-673e66e9)
 - [`filling_besselDegree_eq_exp_sum`](11-filling_besselDegree_eq_exp_sum.md#frag-d050e1f6)
+- [`log_filling_besselDegree_mem_Icc`](12-log_filling_besselDegree_mem_Icc.md#frag-673e66e9)
 <!-- /frag:links -->
 
 <a id="frag-1c8ad671"></a>
 ## 1 · `targetParameter_sub_mem_Icc` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=33fa5eb70e24 noted=33fa5eb70e24 -->

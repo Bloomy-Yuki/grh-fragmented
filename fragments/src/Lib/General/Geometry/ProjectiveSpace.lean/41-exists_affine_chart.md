@@ -55,8 +55,8 @@ content_hash: 85585442117c
 - [`PointFn.evalSection`](../LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-217d0a6d) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`of_isHomogeneousCoords`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/15-of_isHomogeneousCoords.md#frag-12fdf3f3) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`exists_mul_pow_mem_formSpan_of_isSection`](../SerreTheorem.lean/11-exists_mul_pow_mem_formSpan_of_isSection.md#frag-3a139ab0) · `src/Lib/General/Geometry/SerreTheorem.lean`
+- [`of_isHomogeneousCoords`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/15-of_isHomogeneousCoords.md#frag-12fdf3f3) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 <!-- /frag:links -->
 
 <a id="frag-0387de89"></a>

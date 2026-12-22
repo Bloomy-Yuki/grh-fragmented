@@ -43,19 +43,19 @@ content_hash: 76244f433ae2
 
 **Used by:**
 - [`map_orbitPoint_cellLaw_top`](16-map_orbitPoint_cellLaw_top.md#frag-04d6e329)
-- [`RealPlaceSizes.gauge`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/44-RealPlaceSizes.gauge.md#frag-05586070) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`RealPlaceSizes.leGramFibre_mconv_floorMeasure`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/15-RealPlaceSizes.leGramFibre_mconv_floorMeasure.md#frag-33040ff6) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`RealPlaceSizes.complexData`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/13-RealPlaceSizes.complexData.md#frag-5f37bb3d) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`leFibreMeasure_floorQuadric`](../FloorFibre.lean/12-leFibreMeasure_floorQuadric.md#frag-6f6e88ac) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
+- [`leFibreMeasure_floorQuadric`](../FloorFibre.lean/12-leFibreMeasure_floorQuadric.md#frag-786c46b0) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
 - [`leFibreMeasure_frameVector`](../FloorFibre.lean/14-leFibreMeasure_frameVector.md#frag-9b8796c4) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
+- [`RealPlaceSizes.complexData`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/13-RealPlaceSizes.complexData.md#frag-5f37bb3d) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`RealPlaceSizes.leGramFibre_mconv_floorMeasure`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/15-RealPlaceSizes.leGramFibre_mconv_floorMeasure.md#frag-33040ff6) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`RealPlaceSizes.norm_sq_mulVec_of_fixed`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/31-RealPlaceSizes.norm_sq_mulVec_of_fixed.md#frag-cf504c56) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`RealPlaceSizes.gauge`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/44-RealPlaceSizes.gauge.md#frag-05586070) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 <!-- /frag:links -->
 
 <a id="frag-90e63c62"></a>
 ## 1 · `complexBasis` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=19329a57b977 noted=19329a57b977 -->

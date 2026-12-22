@@ -36,7 +36,7 @@
 | 24 | [`Selmer.IsLatticeIn.charpoly_eq_map`](24-Selmer.IsLatticeIn.charpoly_eq_map.md) | lemma | 591–604 | — | — | ⬜ | *not described yet* |
 | 25 | [`eventually_exists_isLatticeIn`](25-eventually_exists_isLatticeIn.md) | lemma | 607–695 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DecompositionCompletion.lean](../../../ClassField/Places/DecompositionCompletion.lean/README.md) · [Eigenvalues.lean](../../../General/LinearAlgebra/Eigenvalues.lean/README.md) · [MatrixNormBounds.lean](../../../General/LinearAlgebra/MatrixNormBounds.lean/README.md) · [CoefficientRings.lean](../../../General/NumberTheory/CoefficientRings.lean/README.md) · [TestCategory.lean](../../../PadicComparison/Descent/TestCategory.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Places/DecompositionCompletion.lean`](../../../ClassField/Places/DecompositionCompletion.lean/README.md) · [`src/Lib/General/LinearAlgebra/Eigenvalues.lean`](../../../General/LinearAlgebra/Eigenvalues.lean/README.md) · [`src/Lib/General/LinearAlgebra/MatrixNormBounds.lean`](../../../General/LinearAlgebra/MatrixNormBounds.lean/README.md) · [`src/Lib/General/NumberTheory/CoefficientRings.lean`](../../../General/NumberTheory/CoefficientRings.lean/README.md) · [`src/Lib/PadicComparison/Descent/TestCategory.lean`](../../../PadicComparison/Descent/TestCategory.lean/README.md)
 
-**Used by files:** [Pseudorepresentations.lean](../Pseudorepresentations.lean/README.md) · [CrystallineLimit.lean](../../../PadicHodge/Limit/CrystallineLimit.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean`](../Pseudorepresentations.lean/README.md) · [`src/Lib/PadicHodge/Limit/CrystallineLimit.lean`](../../../PadicHodge/Limit/CrystallineLimit.lean/README.md)
 <!-- /frag:index -->

@@ -41,12 +41,12 @@ content_hash: 175820fdcb03
 - [`Hall.ext`](../../Green/HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 
 **Used by:**
+- [`exists_baseChange_hasLabel`](../../../GaloisRep/BaseChange/ShintaniLift.lean/09-exists_baseChange_hasLabel.md#frag-f4fdb9b5) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`Lift.exists_lift_of_descendsTo`](10-Lift.exists_lift_of_descendsTo.md#frag-c3444321)
+- [`Lift.evalGL_mem_virtualChars`](13-Lift.lift_constOne-and-2-more.md#frag-30aed34a)
 - [`evalGL_map_eq_of_lift`](../LiftingGreenCharacters.lean/11-evalGL_map_eq_of_lift.md#frag-1965becb) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`lift_detChar`](../LiftingGreenCharacters.lean/13-lift_detChar.md#frag-2c1e6120) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
-- [`Lift.evalGL_mem_virtualChars`](13-Lift.lift_constOne-and-2-more.md#frag-30aed34a)
 - [`lift_labelChar_of_not_isRoot_one`](../LiftingGreenCharacters.lean/19-lift_labelChar_of_not_isRoot_one.md#frag-6a78e718) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
-- [`Lift.exists_lift_of_descendsTo`](10-Lift.exists_lift_of_descendsTo.md#frag-c3444321)
-- [`exists_baseChange_hasLabel`](../../../GaloisRep/BaseChange/ShintaniLift.lean/09-exists_baseChange_hasLabel.md#frag-f4fdb9b5) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 <!-- /frag:links -->
 
 <a id="frag-9475a5c3"></a>

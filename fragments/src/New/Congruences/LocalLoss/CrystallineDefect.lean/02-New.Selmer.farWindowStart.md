@@ -43,7 +43,7 @@ content_hash: 12cffa9daf1d
 
 **Used by:**
 - [`New.Selmer.fitsWindows_and_image_neg_sub_one`](03-New.Selmer.fitsWindows_and_image_neg_sub_one.md#frag-0cce4f2b)
-- [`New.Selmer.normLength_dualDefect_le_defectBound_of_isTameType`](18-New.Selmer.normLength_dualDefect_le_defectBound_of_isTameTyp.md#frag-29b85029)
+- [`New.Selmer.normLength_dualDefect_le_defectBound_of_isTameType`](18-New.Selmer.normLength_dualDefect_le_defectBound_of_isTameTyp.md#frag-cad0fe99)
 - [`New.Selmer.normLength_dualDefect_le_of_isSummandClass`](19-New.Selmer.normLength_dualDefect_le_of_isSummandClass.md#frag-d413603f)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 12cffa9daf1d
 ## 1 · `New.Selmer.farWindowStart` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8bb552da93d3 noted=8bb552da93d3 -->

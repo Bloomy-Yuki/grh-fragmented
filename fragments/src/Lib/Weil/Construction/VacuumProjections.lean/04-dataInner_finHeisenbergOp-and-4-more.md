@@ -51,20 +51,20 @@ content_hash: 3d95ca89bbc9
 
 **Used by:**
 - [`weilMatrixCoeff_finHeisenbergOp_eq_zero`](../../../GaloisRep/Main/ThetaLift.lean/05-weilMatrixCoeff_finHeisenbergOp_eq_zero.md#frag-41d2fb92) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`finHeisenbergOp_vacElem`](25-finHeisenbergOp_vacElem.md#frag-4abf3e7d)
-- [`dataInner_finHeisenbergOp_vacElem_eq_zero_of_sub_notMem`](31-dataInner_finHeisenbergOp_vacElem_eq_zero_of_sub_notMem.md#frag-743435e8)
 - [`exists_isSharp_of_two_mul_card_le`](../../../GaloisRep/Main/ThetaLift.lean/06-exists_isSharp_of_two_mul_card_le.md#frag-c9737421) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
 - [`dataInner_projOn`](22-dataInner_projOn.md#frag-f7766fa6)
+- [`finHeisenbergOp_vacElem`](25-finHeisenbergOp_vacElem.md#frag-4abf3e7d)
+- [`dataInner_finHeisenbergOp_vacElem_eq_zero_of_sub_notMem`](31-dataInner_finHeisenbergOp_vacElem_eq_zero_of_sub_notMem.md#frag-743435e8)
 - [`dataInner_finHeisenbergOp_rep_vacElem`](32-dataInner_finHeisenbergOp_rep_vacElem.md#frag-fd0ef4b9)
 - [`rho_finVec_mem_finitePart`](49-rho_finVec_mem_finitePart.md#frag-f5adb0a6)
 - [`schrodingerOp_single_eq_mean_translate_projOn`](../../DualPair/Defs.lean/35-schrodingerOp_single_eq_mean_translate_projOn.md#frag-3a157154) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`New.Parameters.norm_omega_vac_le`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/14-New.Parameters.norm_omega_vac_le.md#frag-0c8ae358) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`projOn_rho`](12-projOn_rho.md#frag-2c267b18)
 - [`commute_rho_schrodingerOp`](../../MixedModel/NamedData.lean/05-commute_rho_schrodingerOp.md#frag-6607ba89) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`tsum_constTerm_agreesWithStringMap`](../../Periods/ConstantTerm.lean/27-tsum_constTerm_agreesWithStringMap.md#frag-ade08f18) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`hasSum_theta_slice`](../../MixedModel/ZeroTerm.lean/25-hasSum_theta_slice.md#frag-c790fd48) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`constTerm_congr_rat`](../../Periods/ConstantTerm.lean/18-constTerm_congr_rat.md#frag-e50d9074) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`tsum_constTerm_agreesWithStringMap`](../../Periods/ConstantTerm.lean/27-tsum_constTerm_agreesWithStringMap.md#frag-ade08f18) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`dataInner_traceChar`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/05-dataInner_traceChar.md#frag-ff0dd5aa) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`New.Parameters.norm_omega_vac_le`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/14-New.Parameters.norm_omega_vac_le.md#frag-0c8ae358) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-5e558ce0"></a>

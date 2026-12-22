@@ -41,17 +41,17 @@ content_hash: 8244118b9af0
 
 **Used by:**
 - [`eq_zero_of_coprime_factors`](../CoprimeFactors.lean/48-eq_zero_of_coprime_factors.md#frag-2726a9b5) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`IsInvariantDistribution.eq_zero_of_isImage`](37-IsInvariantDistribution.eq_zero_of_isImage.md#frag-9cc100ed)
 - [`IsInvariantDistribution.map_compactMean`](16-IsInvariantDistribution.map_compactMean.md#frag-b66c6084)
-- [`IsInvariantDistribution.exists_linearMap_eq_of_isImage`](36-IsInvariantDistribution.exists_linearMap_eq_of_isImage.md#frag-dc2627db)
 - [`IsInvariantDistribution.eq_of_isImage`](29-IsInvariantDistribution.eq_of_isImage.md#frag-eaf5b794)
+- [`IsInvariantDistribution.exists_linearMap_eq_of_isImage`](36-IsInvariantDistribution.exists_linearMap_eq_of_isImage.md#frag-dc2627db)
+- [`IsInvariantDistribution.eq_zero_of_isImage`](37-IsInvariantDistribution.eq_zero_of_isImage.md#frag-9cc100ed)
 <!-- /frag:links -->
 
 <a id="frag-4db86b89"></a>
 ## 1 · `IsInvariantDistribution` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6852b8cccf17 noted=6852b8cccf17 -->

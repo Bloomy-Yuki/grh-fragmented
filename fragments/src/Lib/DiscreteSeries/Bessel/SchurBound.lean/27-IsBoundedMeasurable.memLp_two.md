@@ -46,7 +46,7 @@ content_hash: aaf048ff1a1b
 ## 1 · `IsBoundedMeasurable.memLp_two` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9edc695d45d9 noted=9edc695d45d9 -->

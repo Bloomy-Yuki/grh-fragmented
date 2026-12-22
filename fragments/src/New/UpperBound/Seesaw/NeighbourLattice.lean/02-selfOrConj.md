@@ -40,31 +40,31 @@ content_hash: e7faeb27ae35
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`exists_finHeisenbergOp_vacElem_eq_of_coprime`](../NeighbourVacuum.lean/10-exists_finHeisenbergOp_vacElem_eq_of_coprime.md#frag-01b09767) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
-- [`isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRep`](../NeighbourVacuum.lean/15-isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRe.md#frag-0f53b8e0) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
-- [`matchesDenominators_lastDoubleLift`](../AdmissibleEvaluation.lean/29-matchesDenominators_lastDoubleLift.md#frag-0f7bd5af) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`isAdmissibleCombination_arrowProduct_translatedPointDatumY`](../GoodDatum.lean/17-isAdmissibleCombination_arrowProduct_translatedPointDatumY.md#frag-13915ddb) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`awayLattice_le_weightedTranslations`](44-awayLattice_le_weightedTranslations.md#frag-34476ac9)
-- [`isAdmissibleEval_doubleLiftEvalY`](../GoodDatum.lean/08-isAdmissibleEval_doubleLiftEvalY.md#frag-39d388d7) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`exists_arrowProduct_eq_smul_finHeisenbergOp`](../GoodDatum.lean/12-exists_arrowProduct_eq_smul_finHeisenbergOp.md#frag-4644f871) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`evalAt_neighbourLift_eq_zero`](../AdmissibleEvaluation.lean/18-evalAt_neighbourLift_eq_zero.md#frag-58d0f158) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`conjTranspose_iFin_mulVec_mem`](../AdmissibleEvaluation.lean/21-conjTranspose_iFin_mulVec_mem.md#frag-6a1dd367) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027)
-- [`exists_sum_finHeisenbergOp_neighbourTranslation_eq`](../NeighbourVacuum.lean/14-exists_sum_finHeisenbergOp_neighbourTranslation_eq.md#frag-7849da83) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
-- [`conjTranspose_latticeLift_mulVec_mem`](../AdmissibleEvaluation.lean/19-conjTranspose_latticeLift_mulVec_mem.md#frag-8e078c35) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`exists_isAdmissibleCombination_evaluatedDatum`](../GoodDatum.lean/18-exists_isAdmissibleCombination_evaluatedDatum.md#frag-a03e1b1a) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`isScalingAtM_of_eq_one_or_eq`](../GoodDatum.lean/06-isScalingAtM_of_eq_one_or_eq.md#frag-ac6d03eb) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 - [`MatchesDenominators`](../AdmissibleEvaluation.lean/10-liftVector-and-4-more.md#frag-c7bc5ba8) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`evalAt_neighbourLift_eq_zero`](../AdmissibleEvaluation.lean/18-evalAt_neighbourLift_eq_zero.md#frag-d2f55eb3) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`conjTranspose_latticeLift_mulVec_mem`](../AdmissibleEvaluation.lean/19-conjTranspose_latticeLift_mulVec_mem.md#frag-8e078c35) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`conjTranspose_iFin_mulVec_mem`](../AdmissibleEvaluation.lean/21-conjTranspose_iFin_mulVec_mem.md#frag-6a1dd367) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 - [`isAdmissibleEval_finEval`](../AdmissibleEvaluation.lean/24-isAdmissibleEval_finEval.md#frag-d7f28c65) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 - [`matchesDenominators_middleDoubleLift`](../AdmissibleEvaluation.lean/26-matchesDenominators_middleDoubleLift.md#frag-e0d050b0) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`matchesDenominators_lastDoubleLift`](../AdmissibleEvaluation.lean/29-matchesDenominators_lastDoubleLift.md#frag-0f7bd5af) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`isScalingAtM_of_eq_one_or_eq`](../GoodDatum.lean/06-isScalingAtM_of_eq_one_or_eq.md#frag-ac6d03eb) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`isAdmissibleEval_doubleLiftEvalY`](../GoodDatum.lean/08-isAdmissibleEval_doubleLiftEvalY.md#frag-39d388d7) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`exists_arrowProduct_eq_smul_finHeisenbergOp`](../GoodDatum.lean/12-exists_arrowProduct_eq_smul_finHeisenbergOp.md#frag-4644f871) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`isAdmissibleCombination_arrowProduct_translatedPointDatumY`](../GoodDatum.lean/17-isAdmissibleCombination_arrowProduct_translatedPointDatumY.md#frag-13915ddb) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`exists_isAdmissibleCombination_evaluatedDatum`](../GoodDatum.lean/18-exists_isAdmissibleCombination_evaluatedDatum.md#frag-a03e1b1a) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027)
+- [`awayLattice_le_weightedTranslations`](44-awayLattice_le_weightedTranslations.md#frag-34476ac9)
 - [`v_selfOrConj_eq_one`](../NeighbourVacuum.lean/09-v_selfOrConj_eq_one.md#frag-f02d5f6e) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`exists_finHeisenbergOp_vacElem_eq_of_coprime`](../NeighbourVacuum.lean/10-exists_finHeisenbergOp_vacElem_eq_of_coprime.md#frag-01b09767) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`exists_sum_finHeisenbergOp_neighbourTranslation_eq`](../NeighbourVacuum.lean/14-exists_sum_finHeisenbergOp_neighbourTranslation_eq.md#frag-7849da83) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRep`](../NeighbourVacuum.lean/15-isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRe.md#frag-2f2298ad) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
 <!-- /frag:links -->
 
 <a id="frag-7aa67988"></a>
 ## 1 · `selfOrConj` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=be301e477fe2 noted=be301e477fe2 -->

@@ -53,7 +53,7 @@ content_hash: 33d8e2315a59
 ## 1 · `mem_of_inv_ideleM_mem_integralOff` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c8d0d0d188b8 noted=c8d0d0d188b8 -->

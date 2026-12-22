@@ -50,7 +50,7 @@ content_hash: 581ed5e16ae5
 ## 1 · `leadingMinorAlong_newRowOrder_top` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=41b0f2dc7aa2 noted=41b0f2dc7aa2 -->

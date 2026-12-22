@@ -49,8 +49,8 @@ content_hash: 536dc6247aa8
 - [`hasSum_integral_mul_rallisSeries`](09-hasSum_integral_mul_rallisSeries.md#frag-4775eeee)
 
 **Used by:**
-- [`isForm_rallisSeries`](13-isForm_rallisSeries.md#frag-3fc5b1a2)
 - [`realConv_eq_zero_of_lift_eq_zero`](../../RallisInner/SharpData.lean/12-realConv_eq_zero_of_lift_eq_zero.md#frag-7171c42d) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`isForm_rallisSeries`](13-isForm_rallisSeries.md#frag-3fc5b1a2)
 <!-- /frag:links -->
 
 <a id="frag-6f1c6ca1"></a>

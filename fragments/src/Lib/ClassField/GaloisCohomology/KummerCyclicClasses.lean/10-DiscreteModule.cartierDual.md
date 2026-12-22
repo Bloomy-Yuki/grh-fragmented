@@ -40,23 +40,23 @@ content_hash: 4c1a950a541c
 - [`unitsModule`](06-unitsModule-and-3-more.md#frag-ad41d816)
 
 **Used by:**
-- [`card_dual_cocycles_le_of_trivial`](../../LocalDuality/DualityInequality.lean/04-card_dual_cocycles_le_of_trivial.md#frag-05041fab) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`card_mul_card_le_of_le_pairingAnnihilator`](../../LocalDuality/DualityInequality.lean/06-card_mul_card_le_of_le_pairingAnnihilator.md#frag-0b30b09f) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_card_dvd`](../../LocalDuality/CrystallineDuality.lean/35-Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_.md#frag-0c984b8b) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`DiscreteModule.local_duality_card_dvd`](../../LocalDuality/DualityInequality.lean/08-DiscreteModule.local_duality_card_dvd.md#frag-31811c5e) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`Period.dual_reduction_equivariant`](../../LocalDuality/CrystallineDuality.lean/34-Period.dual_reduction_equivariant.md#frag-4c0bd836) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`eq_zero_of_evalCup_eq_zero_of_trivialOn`](../../LocalDuality/DualityInequality.lean/05-eq_zero_of_evalCup_eq_zero_of_trivialOn.md#frag-5cb215ae) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`card_mul_card_le_of_orthogonal`](../../LocalDuality/DualityInequality.lean/07-card_mul_card_le_of_orthogonal.md#frag-749270a9) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`finite_Z1`](../../LocalDuality/KummerFiniteness.lean/10-finite_Z1.md#frag-8edb00de) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
 - [`DiscreteModule.evalCup`](12-DiscreteModule.evalCup.md#frag-c1c0f689)
+- [`Period.dual_reduction_equivariant`](../../LocalDuality/CrystallineDuality.lean/34-Period.dual_reduction_equivariant.md#frag-4c0bd836) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_card_dvd`](../../LocalDuality/CrystallineDuality.lean/35-Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_.md#frag-0c984b8b) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal`](../../LocalDuality/CrystallineDuality.lean/36-Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal.md#frag-e6597bd9) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`card_dual_cocycles_le_of_trivial`](../../LocalDuality/DualityInequality.lean/04-card_dual_cocycles_le_of_trivial.md#frag-05041fab) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`eq_zero_of_evalCup_eq_zero_of_trivialOn`](../../LocalDuality/DualityInequality.lean/05-eq_zero_of_evalCup_eq_zero_of_trivialOn.md#frag-5cb215ae) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`card_mul_card_le_of_le_pairingAnnihilator`](../../LocalDuality/DualityInequality.lean/06-card_mul_card_le_of_le_pairingAnnihilator.md#frag-0b30b09f) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`card_mul_card_le_of_orthogonal`](../../LocalDuality/DualityInequality.lean/07-card_mul_card_le_of_orthogonal.md#frag-749270a9) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`DiscreteModule.local_duality_card_dvd`](../../LocalDuality/DualityInequality.lean/08-DiscreteModule.local_duality_card_dvd.md#frag-31811c5e) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`finite_Z1`](../../LocalDuality/KummerFiniteness.lean/10-finite_Z1.md#frag-8edb00de) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
 <!-- /frag:links -->
 
 <a id="frag-979fb578"></a>
 ## 1 · `DiscreteModule.cartierDual` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=15bba02478b3 noted=15bba02478b3 -->

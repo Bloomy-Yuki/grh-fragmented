@@ -49,7 +49,7 @@ content_hash: 584ba6f8ae1d
 
 **Used by:**
 - [`smul_grothendieckSymbol_eq_fractionClass`](18-smul_grothendieckSymbol_eq_fractionClass.md#frag-5322a0ce)
-- [`fractionClass_smul_eq_zero`](19-fractionClass_smul_eq_zero.md#frag-addfe09b)
+- [`fractionClass_smul_eq_zero`](19-fractionClass_smul_eq_zero.md#frag-df4ad335)
 - [`grothendieckSymbol_transformation`](20-grothendieckSymbol_transformation.md#frag-ce40f59a)
 <!-- /frag:links -->
 

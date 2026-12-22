@@ -42,7 +42,7 @@
 | 30 | [`enorm_integral_besselS_mul`](30-enorm_integral_besselS_mul.md) | lemma | 674–711 | — | — | ⬜ | *not described yet* |
 | 31 | [`enorm_besselS_mul`](31-enorm_besselS_mul.md) | lemma | 714–721 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../Basic.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bessel/Basic.lean`](../Basic.lean/README.md)
 
-**Used by files:** [LargeFunction.lean](../../../../New/Spanning/Bessel/LargeFunction.lean/README.md) · [Orthonormality.lean](../../../../New/Spanning/Bessel/Orthonormality.lean/README.md) · [SobolevBound.lean](../../../../New/Spanning/Bessel/SobolevBound.lean/README.md)
+**Used by files:** [`src/New/Spanning/Bessel/LargeFunction.lean`](../../../../New/Spanning/Bessel/LargeFunction.lean/README.md) · [`src/New/Spanning/Bessel/Orthonormality.lean`](../../../../New/Spanning/Bessel/Orthonormality.lean/README.md) · [`src/New/Spanning/Bessel/SobolevBound.lean`](../../../../New/Spanning/Bessel/SobolevBound.lean/README.md)
 <!-- /frag:index -->

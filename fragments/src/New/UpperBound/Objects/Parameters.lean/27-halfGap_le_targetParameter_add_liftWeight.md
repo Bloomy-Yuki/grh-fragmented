@@ -48,8 +48,8 @@ content_hash: 4253ae2007f6
 
 **Used by:**
 - [`targetParameter_add_liftWeight_gap`](29-targetParameter_add_liftWeight_gap.md#frag-15df6895)
-- [`gridParam_injective`](37-gridParam_injective.md#frag-1eefeb24)
 - [`isSeparated_gridCentres`](32-isSeparated_gridCentres.md#frag-cf2f4c05)
+- [`gridParam_injective`](37-gridParam_injective.md#frag-1eefeb24)
 - [`gridSigns_eq_mul_sign`](41-gridSigns_eq_mul_sign.md#frag-f7fe1177)
 <!-- /frag:links -->
 

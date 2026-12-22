@@ -36,7 +36,7 @@
 | 24 | [`PlaceData.headDensity_sq_mul_eq_modulus`](24-PlaceData.headDensity_sq_mul_eq_modulus.md) | lemma | 717–740 | — | — | ⬜ | *not described yet* |
 | 25 | [`Gauge.headDensity_mul_lintegral_le_mul_pairingNormSq`](25-Gauge.headDensity_mul_lintegral_le_mul_pairingNormSq.md) | theorem | 743–837 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Densities.lean](../Densities.lean/README.md)
+**Uses files:** [`src/New/Spanning/Frames/Densities.lean`](../Densities.lean/README.md)
 
-**Used by files:** [FiniteDepth.lean](../FiniteDepth.lean/README.md) · [Gains.lean](../Gains.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/FiniteDepth.lean`](../FiniteDepth.lean/README.md) · [`src/New/Spanning/Frames/Gains.lean`](../Gains.lean/README.md)
 <!-- /frag:index -->

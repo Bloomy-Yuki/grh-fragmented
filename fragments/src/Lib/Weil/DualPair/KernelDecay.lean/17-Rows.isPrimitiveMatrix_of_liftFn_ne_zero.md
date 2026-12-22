@@ -56,9 +56,9 @@ content_hash: ad8a6de6e3a4
 - [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`pairTheta_modDatum_decay_of_rightInv`](21-pairTheta_modDatum_decay_of_rightInv.md#frag-3c4e3833)
 - [`SiegelWeil.IsSharpFn.isPrimitiveMatrix`](../../../SiegelWeil/RallisInner/SharpData.lean/16-SiegelWeil.IsSharpFn.isPrimitiveMatrix.md#frag-8ce58332) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`pairTheta_modDatum_decay`](20-pairTheta_modDatum_decay.md#frag-af8130cb)
+- [`pairTheta_modDatum_decay_of_rightInv`](21-pairTheta_modDatum_decay_of_rightInv.md#frag-3c4e3833)
 <!-- /frag:links -->
 
 <a id="frag-f56f3cad"></a>

@@ -43,12 +43,12 @@ content_hash: 19d78b847933
 - [`WeilData.conj_scaleIdele_mul`](../AdelicRepresentation.lean/02-WeilData.conj_scaleIdele_mul.md#frag-63b11ee6) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
-- [`resolutionLinearForm_realImage`](../../../../New/Derivatives/Vacuum/TightFrames.lean/31-resolutionLinearForm_realImage.md#frag-193fcac4) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`im_traceOne_mul_normSq_realImage`](26-im_traceOne_mul_normSq_realImage.md#frag-42daea1b)
-- [`injective_realImageHom`](07-realImage_add-and-3-more.md#frag-6f92f247)
 - [`realImageHom`](06-realImageHom.md#frag-afeaa3c6)
-- [`dualLattice_fockForm_le_realLattice`](39-dualLattice_fockForm_le_realLattice.md#frag-be473a1d)
+- [`injective_realImageHom`](07-realImage_add-and-3-more.md#frag-6f92f247)
+- [`im_traceOne_mul_normSq_realImage`](26-im_traceOne_mul_normSq_realImage.md#frag-42daea1b)
 - [`instance : IsFullRankLattice (realLattice E n)`](31-instance-IsFullRankLattice-realLattice-E-n.md#frag-faf5a0be)
+- [`dualLattice_fockForm_le_realLattice`](39-dualLattice_fockForm_le_realLattice.md#frag-be473a1d)
+- [`resolutionLinearForm_realImage`](../../../../New/Derivatives/Vacuum/TightFrames.lean/31-resolutionLinearForm_realImage.md#frag-193fcac4) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 <!-- /frag:links -->
 
 <a id="frag-a5447372"></a>

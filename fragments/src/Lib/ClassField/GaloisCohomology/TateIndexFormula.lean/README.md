@@ -23,7 +23,7 @@
 | 11 | [`New.Tate.index_formula`](11-New.Tate.index_formula.md) | lemma | 332–396 | — | — | ⬜ | *not described yet* |
 | 12 | [`New.tate_index_formula_norm`](12-New.tate_index_formula_norm.md) | lemma | 399–487 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DecompositionCyclotomic.lean](../../Places/DecompositionCyclotomic.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Places/DecompositionCyclotomic.lean`](../../Places/DecompositionCyclotomic.lean/README.md)
 
-**Used by files:** [KummerFiniteness.lean](../../LocalDuality/KummerFiniteness.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`](../../LocalDuality/KummerFiniteness.lean/README.md)
 <!-- /frag:index -->

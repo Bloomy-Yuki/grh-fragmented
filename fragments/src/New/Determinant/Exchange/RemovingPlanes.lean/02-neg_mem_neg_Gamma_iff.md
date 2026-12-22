@@ -45,15 +45,15 @@ content_hash: 8ea4c4df51e6
 - [`mem_Gamma_iff_range`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/07-mem_Gamma_iff_range.md#frag-8db04251) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
 **Used by:**
-- [`formNegEquiv`](../../Chain/TriangleLifts.lean/03-formNegEquiv.md#frag-8a482b7f) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`integral_neg_quotMeasure`](../../Chain/TriangleLifts.lean/02-integral_neg_quotMeasure.md#frag-edbd2cad) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`formNegEquiv`](../../Chain/TriangleLifts.lean/03-formNegEquiv.md#frag-8a482b7f) · `src/New/Determinant/Chain/TriangleLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-7e0bc51e"></a>
 ## 1 · `neg_mem_neg_Gamma_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=01ce0381bab3 noted=01ce0381bab3 -->

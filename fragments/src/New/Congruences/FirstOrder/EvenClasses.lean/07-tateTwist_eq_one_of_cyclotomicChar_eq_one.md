@@ -52,7 +52,7 @@ content_hash: 0a35b0c481e1
 ## 1 · `tateTwist_eq_one_of_cyclotomicChar_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=509d03445452 noted=509d03445452 -->

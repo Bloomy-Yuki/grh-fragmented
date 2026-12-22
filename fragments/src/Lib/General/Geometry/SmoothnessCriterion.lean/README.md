@@ -30,7 +30,7 @@
 | 18 | [`New.Variety.exists_smooth_open_of_standardSmooth_away`](18-New.Variety.exists_smooth_open_of_standardSmooth_away.md) | lemma | 374–394 | — | — | ⬜ | *not described yet* |
 | 19 | [`New.Variety.exists_landsIn_smoothOfRelativeDimension`](19-New.Variety.exists_landsIn_smoothOfRelativeDimension.md) | lemma | 397–491 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HolomorphicIntegrals.lean](../../Analysis/HolomorphicIntegrals.lean/README.md) · [HolomorphicFamilies.lean](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/README.md)
+**Uses files:** [`src/Lib/General/Analysis/HolomorphicIntegrals.lean`](../../Analysis/HolomorphicIntegrals.lean/README.md) · [`src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/README.md)
 
-**Used by files:** [UniversalFamily.lean](../../../Shimura/ThetaModuli/UniversalFamily.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`](../../../Shimura/ThetaModuli/UniversalFamily.lean/README.md)
 <!-- /frag:index -->

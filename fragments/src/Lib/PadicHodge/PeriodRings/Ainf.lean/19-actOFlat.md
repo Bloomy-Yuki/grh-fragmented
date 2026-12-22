@@ -49,7 +49,7 @@ content_hash: 01a5097399d2
 ## 1 · `actOFlat` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0f6eea974a21 noted=0f6eea974a21 -->

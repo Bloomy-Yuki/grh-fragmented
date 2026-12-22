@@ -47,10 +47,10 @@ content_hash: c78b0e29e6d7
 - [`toPlaces`](../../MainTerm/FillingLevel.lean/04-entrySet-and-1-more.md#frag-660b8e06) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 
 **Used by:**
-- [`mem_besselU_iff_toFibers`](25-mem_besselU_iff_toFibers.md#frag-1a00db11)
 - [`mem_unitaryLevel_iff_toFibers`](23-mem_unitaryLevel_iff_toFibers.md#frag-d68e337c)
-- [`extendedBesselChar_eq_prod_toFibers`](27-extendedBesselChar_eq_prod_toFibers.md#frag-da7fdfe6)
+- [`mem_besselU_iff_toFibers`](25-mem_besselU_iff_toFibers.md#frag-1a00db11)
 - [`measurableEmbedding_toFibers`](26-measurableEmbedding_toFibers.md#frag-f70ed5f3)
+- [`extendedBesselChar_eq_prod_toFibers`](27-extendedBesselChar_eq_prod_toFibers.md#frag-da7fdfe6)
 - [`IsFillingData.exists_intermediateGroup_places`](32-IsFillingData.exists_intermediateGroup_places.md#frag-8f81ac2a)
 <!-- /frag:links -->
 

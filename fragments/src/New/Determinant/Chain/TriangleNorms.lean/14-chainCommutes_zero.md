@@ -40,15 +40,15 @@ content_hash: 72c1af818d0e
 - [`weightedChain_zero_apply`, `weightedChain_succ_apply`](09-weightedChain_zero_apply-and-1-more.md#frag-0baa9b68)
 
 **Used by:**
-- [`HasSquareModuli.exists_chainCommutes`](16-HasSquareModuli.exists_chainCommutes.md#frag-1db9e9b9)
 - [`IsTriangle.exists_chainCommutes`](15-IsTriangle.exists_chainCommutes.md#frag-8248889d)
+- [`HasSquareModuli.exists_chainCommutes`](16-HasSquareModuli.exists_chainCommutes.md#frag-1db9e9b9)
 <!-- /frag:links -->
 
 <a id="frag-762e0bc8"></a>
 ## 1 · `chainCommutes_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5da8bce17aad noted=5da8bce17aad -->

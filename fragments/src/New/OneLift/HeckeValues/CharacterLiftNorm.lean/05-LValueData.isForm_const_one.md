@@ -43,6 +43,7 @@ content_hash: 0100f9353a4a
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`AlgForm`, `Space.weightRep`, `ofAlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`highestVector`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
+- [`smoothFunctions`](../../../../Lib/Adelic/Hecke/ClassSums.lean/24-smoothFunctions.md#frag-db565f95) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`rightStabilizer`](../../../../Lib/Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`gramForm_highestVector_self`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/16-gramForm_highestVector_self.md#frag-f67c0f2e) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`LValueData.isHCParam_zero`](../CharacterLift.lean/25-LValueData.isHCParam_zero.md#frag-c9e05c81) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
@@ -117,7 +118,7 @@ TODO(agent): one line saying what this block is.
   rw [← h_one]
   exact isForm_ofAlgForm X.isHCParam_zero ψ
 ```
-<sub>`frag:db98d033` · L157–164 · uses [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`highestVector`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`rightStabilizer`](../../../../Lib/Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51), [`Space.weightRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca), [`ofAlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`gramForm_highestVector_self`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/16-gramForm_highestVector_self.md#frag-f67c0f2e) +2 more</sub>
+<sub>`frag:db98d033` · L157–164 · uses [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`highestVector`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`smoothFunctions`](../../../../Lib/Adelic/Hecke/ClassSums.lean/24-smoothFunctions.md#frag-db565f95), [`rightStabilizer`](../../../../Lib/Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51), [`Space.weightRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca), [`ofAlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

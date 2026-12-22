@@ -38,37 +38,37 @@ content_hash: ece546d90f76
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsStationary`](../../../../New/Appendix/DiscreteSeries/Positions.lean/05-IsStationary.md#frag-08fc5029) · `src/New/Appendix/DiscreteSeries/Positions.lean`
+- [`sum_trace_coordProj_mul`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/07-sum_trace_coordProj_mul.md#frag-602eb6cd) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`exists_weightMinors_conj_reducedExp_eq_cexp`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/10-exists_weightMinors_conj_reducedExp_eq_cexp.md#frag-92439a19) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`norm_trace_paramAddRho_sub_trace_lowestKType_le`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/11-norm_trace_paramAddRho_sub_trace_lowestKType_le.md#frag-c9d18fae) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`exists_weightMinors_neg_paramAddRho_eq_cexp`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/13-exists_weightMinors_neg_paramAddRho_eq_cexp.md#frag-fdbf3ea4) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`exists_norm_dsCoeff_div_cexp_sub_le`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/16-exists_norm_dsCoeff_div_cexp_sub_le.md#frag-5db6ff51) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`norm_sq_add_re_trace_le`](../../../../New/Appendix/DiscreteSeries/Localization.lean/04-norm_sq_add_re_trace_le.md#frag-e62cb03f) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`norm_sq_le_rows_add_columns_add_block`](../../../../New/Appendix/DiscreteSeries/Localization.lean/11-norm_sq_le_rows_add_columns_add_block.md#frag-561fa52b) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`norm_onBlock_gram_sub_one_le`](../../../../New/Appendix/DiscreteSeries/Localization.lean/12-norm_onBlock_gram_sub_one_le.md#frag-62d21a87) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`IsLaplaceDatum.phase_logOneAdd`](../../../../New/Appendix/DiscreteSeries/Localization.lean/17-IsLaplaceDatum.phase_logOneAdd.md#frag-f83663cc) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`intDiagonal_mul_sub_one_eq_zero`](../../../../New/Appendix/DiscreteSeries/Localization.lean/24-intDiagonal_mul_sub_one_eq_zero.md#frag-cbfb9891) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`IsLaplaceDatum.norm_intDiagonal_mul_subOnePair_sq_le`](../../../../New/Appendix/DiscreteSeries/Localization.lean/31-IsLaplaceDatum.norm_intDiagonal_mul_subOnePair_sq_le.md#frag-fac010c9) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le`](../../../../New/Appendix/DiscreteSeries/Localization.lean/32-IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le.md#frag-c44690fa) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePair_le`](../../../../New/Appendix/DiscreteSeries/Localization.lean/35-IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePai.md#frag-e4811a62) · `src/New/Appendix/DiscreteSeries/Localization.lean`
 - [`IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add_of_near`](../../../../New/Appendix/DiscreteSeries/Periods.lean/13-IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add_of_near.md#frag-122b2a1e) · `src/New/Appendix/DiscreteSeries/Periods.lean`
-- [`norm_sq_add_re_trace_le`](../../../../New/Appendix/DiscreteSeries/Localization.lean/04-norm_sq_add_re_trace_le.md#frag-1ae13ce1) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`IsStationary`](../../../../New/Appendix/DiscreteSeries/Positions.lean/05-IsStationary.md#frag-08fc5029) · `src/New/Appendix/DiscreteSeries/Positions.lean`
+- [`formAdjoint_intDiagonal`](../../../../New/Appendix/DiscreteSeries/Positions.lean/06-formAdjoint_mul-and-8-more.md#frag-df9aea82) · `src/New/Appendix/DiscreteSeries/Positions.lean`
+- [`IsStationary.pow_mulVec_col_zero`](../../../../New/Appendix/DiscreteSeries/Positions.lean/16-IsStationary.pow_mulVec_col_zero.md#frag-3e8c075c) · `src/New/Appendix/DiscreteSeries/Positions.lean`
+- [`IsStationary.gram_pow_mulVec`](../../../../New/Appendix/DiscreteSeries/Positions.lean/17-IsStationary.gram_pow_mulVec.md#frag-c05f1b97) · `src/New/Appendix/DiscreteSeries/Positions.lean`
+- [`IsStationary.phase_eq`](../../../../New/Appendix/DiscreteSeries/Positions.lean/19-IsStationary.phase_eq.md#frag-3eb09540) · `src/New/Appendix/DiscreteSeries/Positions.lean`
+- [`intDiagonal_mul_positionVec`](../../../../New/Appendix/DiscreteSeries/StationaryPosition.lean/31-intDiagonal_mul_positionVec.md#frag-e192b853) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
+- [`AreSeparatedNodes.norm_pow_mulVec_positionVec_le`](../../../../New/Appendix/DiscreteSeries/StationaryPosition.lean/32-AreSeparatedNodes.norm_pow_mulVec_positionVec_le.md#frag-8c5fd13b) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
+- [`exists_intDiagonal_mul_positionIsometry`](../../../../New/Appendix/DiscreteSeries/StationaryPosition.lean/33-exists_intDiagonal_mul_positionIsometry.md#frag-85ff269b) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
 - [`IsSteep.exists_isStationary`](../../../../New/Appendix/DiscreteSeries/StationaryPosition.lean/35-IsSteep.exists_isStationary.md#frag-1b082033) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
 - [`_root_.New.HCParam.phase`](../../../../New/Appendix/DiscreteSeries/SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
-- [`IsStationary.pow_mulVec_col_zero`](../../../../New/Appendix/DiscreteSeries/Positions.lean/16-IsStationary.pow_mulVec_col_zero.md#frag-3e8c075c) · `src/New/Appendix/DiscreteSeries/Positions.lean`
-- [`IsStationary.phase_eq`](../../../../New/Appendix/DiscreteSeries/Positions.lean/19-IsStationary.phase_eq.md#frag-3eb09540) · `src/New/Appendix/DiscreteSeries/Positions.lean`
-- [`exists_weightMinors_neg_paramAddRho_eq_cexp`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/13-exists_weightMinors_neg_paramAddRho_eq_cexp.md#frag-42cc4fed) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
-- [`IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le`](../../../../New/Appendix/DiscreteSeries/Localization.lean/32-IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le.md#frag-50a2c09e) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`norm_sq_le_rows_add_columns_add_block`](../../../../New/Appendix/DiscreteSeries/Localization.lean/11-norm_sq_le_rows_add_columns_add_block.md#frag-561fa52b) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`exists_norm_dsCoeff_div_cexp_sub_le`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/16-exists_norm_dsCoeff_div_cexp_sub_le.md#frag-5db6ff51) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
-- [`sum_trace_coordProj_mul`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/07-sum_trace_coordProj_mul.md#frag-602eb6cd) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
-- [`norm_onBlock_gram_sub_one_le`](../../../../New/Appendix/DiscreteSeries/Localization.lean/12-norm_onBlock_gram_sub_one_le.md#frag-62d21a87) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`exists_intDiagonal_mul_positionIsometry`](../../../../New/Appendix/DiscreteSeries/StationaryPosition.lean/33-exists_intDiagonal_mul_positionIsometry.md#frag-85ff269b) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
-- [`AreSeparatedNodes.norm_pow_mulVec_positionVec_le`](../../../../New/Appendix/DiscreteSeries/StationaryPosition.lean/32-AreSeparatedNodes.norm_pow_mulVec_positionVec_le.md#frag-8c5fd13b) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
-- [`exists_weightMinors_conj_reducedExp_eq_cexp`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/10-exists_weightMinors_conj_reducedExp_eq_cexp.md#frag-92439a19) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
-- [`IsLaplaceDatum.norm_intDiagonal_mul_subOnePair_sq_le`](../../../../New/Appendix/DiscreteSeries/Localization.lean/31-IsLaplaceDatum.norm_intDiagonal_mul_subOnePair_sq_le.md#frag-ba1e8ee4) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`IsStationary.gram_pow_mulVec`](../../../../New/Appendix/DiscreteSeries/Positions.lean/17-IsStationary.gram_pow_mulVec.md#frag-c05f1b97) · `src/New/Appendix/DiscreteSeries/Positions.lean`
-- [`norm_trace_paramAddRho_sub_trace_lowestKType_le`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/11-norm_trace_paramAddRho_sub_trace_lowestKType_le.md#frag-c9d18fae) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
-- [`intDiagonal_mul_sub_one_eq_zero`](../../../../New/Appendix/DiscreteSeries/Localization.lean/24-intDiagonal_mul_sub_one_eq_zero.md#frag-cbfb9891) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`formAdjoint_intDiagonal`](../../../../New/Appendix/DiscreteSeries/Positions.lean/06-formAdjoint_mul-and-8-more.md#frag-df9aea82) · `src/New/Appendix/DiscreteSeries/Positions.lean`
-- [`intDiagonal_mul_positionVec`](../../../../New/Appendix/DiscreteSeries/StationaryPosition.lean/31-intDiagonal_mul_positionVec.md#frag-e192b853) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
-- [`IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePair_le`](../../../../New/Appendix/DiscreteSeries/Localization.lean/35-IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePai.md#frag-e4811a62) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`IsLaplaceDatum.phase_logOneAdd`](../../../../New/Appendix/DiscreteSeries/Localization.lean/17-IsLaplaceDatum.phase_logOneAdd.md#frag-f83663cc) · `src/New/Appendix/DiscreteSeries/Localization.lean`
 <!-- /frag:links -->
 
 <a id="frag-795bd353"></a>
 ## 1 · `intDiagonal` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d63009d17f33 noted=d63009d17f33 -->

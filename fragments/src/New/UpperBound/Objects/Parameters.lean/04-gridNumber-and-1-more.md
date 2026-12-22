@@ -45,21 +45,21 @@ content_hash: a1f63c3dc72f
 
 **Used by:**
 - [`New.Data.exists_isSteep`](../../../Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/03-New.Data.exists_isSteep.md#frag-1ac43a8c) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
-- [`two_mul_gap_le_abs_gridParam_sub`](39-two_mul_gap_le_abs_gridParam_sub.md#frag-08fd38de)
-- [`card_gridIndex`, `negCount_gridSigns_eq_sum`](11-card_gridIndex-and-1-more.md#frag-0956a170)
-- [`gridParam_injective`](37-gridParam_injective.md#frag-1eefeb24)
-- [`even_gridParam_add_card_sub_one`](38-even_gridParam_add_card_sub_one.md#frag-316cd125)
-- [`gridParam_add_lowering`](34-gridParam_add_lowering.md#frag-75c286d6)
 - [`gridSigns`, `gridParam`](06-gridSigns-and-1-more.md#frag-761e250e)
-- [`isHCParam_paramY`](../Rows.lean/30-isHCParam_paramY.md#frag-7d6dfb8d) · `src/New/UpperBound/Objects/Rows.lean`
+- [`gridParam_false`](07-gridParam_false.md#frag-fb62442a)
+- [`gridParam_true`](08-gridParam_true.md#frag-b80b6e0a)
 - [`neg_gridParam_true`](09-neg_gridParam_true.md#frag-7ddca8ce)
+- [`card_gridIndex`, `negCount_gridSigns_eq_sum`](11-card_gridIndex-and-1-more.md#frag-0956a170)
 - [`gridSigns_eq_one`](19-gridSigns_eq_one.md#frag-7fdb679e)
 - [`gridParam_interlace`](22-gridParam_interlace.md#frag-9e5c1f99)
-- [`gridParam_true`](08-gridParam_true.md#frag-b80b6e0a)
 - [`abs_gridParam_le`](23-abs_gridParam_le.md#frag-c25e4133)
-- [`isParam_gridParam`](42-isParam_gridParam.md#frag-d8420130)
+- [`gridParam_add_lowering`](34-gridParam_add_lowering.md#frag-fe2fcd2b)
+- [`gridParam_injective`](37-gridParam_injective.md#frag-1eefeb24)
+- [`even_gridParam_add_card_sub_one`](38-even_gridParam_add_card_sub_one.md#frag-316cd125)
+- [`two_mul_gap_le_abs_gridParam_sub`](39-two_mul_gap_le_abs_gridParam_sub.md#frag-08fd38de)
 - [`gridSigns_eq_mul_sign`](41-gridSigns_eq_mul_sign.md#frag-f7fe1177)
-- [`gridParam_false`](07-gridParam_false.md#frag-fb62442a)
+- [`isParam_gridParam`](42-isParam_gridParam.md#frag-d8420130)
+- [`isHCParam_paramY`](../Rows.lean/30-isHCParam_paramY.md#frag-7d6dfb8d) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-761cd520"></a>

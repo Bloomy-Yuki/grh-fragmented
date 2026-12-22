@@ -46,7 +46,7 @@ content_hash: 8e891eac1bc0
 ## 1 · `instance : hF.complexData.groupMeasure.IsHaarMeasure` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6e1e84109ad4 noted=6e1e84109ad4 -->

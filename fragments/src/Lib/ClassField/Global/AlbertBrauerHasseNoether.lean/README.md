@@ -40,7 +40,7 @@
 | 28 | [`exists_map_norm_eq_of_abelianLift_artinAt_eq_one`](28-exists_map_norm_eq_of_abelianLift_artinAt_eq_one.md) | lemma | 643–736 | — | — | ⬜ | *not described yet* |
 | 29 | [`albert_brauer_hasse_noether`](29-albert_brauer_hasse_noether.md) | lemma | 739–793 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ArtinMap.lean](../ArtinMap.lean/README.md) · [ContinuationAtOne.lean](../../HeckeL/ContinuationAtOne.lean/README.md) · [SUnitsAndClassNumber.lean](../../../General/NumberTheory/SUnitsAndClassNumber.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Global/ArtinMap.lean`](../ArtinMap.lean/README.md) · [`src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`](../../HeckeL/ContinuationAtOne.lean/README.md) · [`src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/README.md)
 
-**Used by files:** [ArtinReciprocity.lean](../ArtinReciprocity.lean/README.md) · [SelmerModules.lean](../../../GaloisRep/Main/SelmerModules.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/Global/ArtinReciprocity.lean`](../ArtinReciprocity.lean/README.md) · [`src/Lib/GaloisRep/Main/SelmerModules.lean`](../../../GaloisRep/Main/SelmerModules.lean/README.md)
 <!-- /frag:index -->

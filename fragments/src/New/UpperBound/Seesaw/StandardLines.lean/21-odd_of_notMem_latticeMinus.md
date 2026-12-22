@@ -52,7 +52,7 @@ content_hash: f5bf7eb2b267
 ## 1 · `odd_of_notMem_latticeMinus` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=37ac836737eb noted=37ac836737eb -->

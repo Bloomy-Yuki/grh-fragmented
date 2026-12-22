@@ -49,7 +49,7 @@ content_hash: b449ac1390c8
 ## 1 · `orderOf_chiMLocalRoot` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f0e207bbd771 noted=f0e207bbd771 -->

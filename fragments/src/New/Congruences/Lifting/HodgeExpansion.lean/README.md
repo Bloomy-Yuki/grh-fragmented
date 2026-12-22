@@ -41,7 +41,7 @@
 | 29 | [`exists_sub_smul_one_eq_E_mul`](29-exists_sub_smul_one_eq_E_mul.md) | lemma | 741–748 | — | — | ⬜ | *not described yet* |
 | 30 | [`exists_sum_smul_mem_locKisinPart_sup`](30-exists_sum_smul_mem_locKisinPart_sup.md) | lemma | 751–825 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MatrixNormBounds.lean](../../../../Lib/General/LinearAlgebra/MatrixNormBounds.lean/README.md) · [ExponentLattices.lean](../ExponentLattices.lean/README.md)
+**Uses files:** [`src/Lib/General/LinearAlgebra/MatrixNormBounds.lean`](../../../../Lib/General/LinearAlgebra/MatrixNormBounds.lean/README.md) · [`src/New/Congruences/Lifting/ExponentLattices.lean`](../ExponentLattices.lean/README.md)
 
-**Used by files:** [CupProductBound.lean](../CupProductBound.lean/README.md)
+**Used by files:** [`src/New/Congruences/Lifting/CupProductBound.lean`](../CupProductBound.lean/README.md)
 <!-- /frag:index -->

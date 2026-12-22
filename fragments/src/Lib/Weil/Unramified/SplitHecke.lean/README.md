@@ -35,7 +35,7 @@
 | 23 | [`heckeSplit_mem_of_heckePolyOp`](23-heckeSplit_mem_of_heckePolyOp.md) | theorem | 512–543 | — | — | ⬜ | *not described yet* |
 | 24 | [`exists_heckeSplit_eq_smul`](24-exists_heckeSplit_eq_smul.md) | theorem | 546–570 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Eigenvalues.lean](../../../General/LinearAlgebra/Eigenvalues.lean/README.md) · [HeckeGL.lean](../HeckeGL.lean/README.md)
+**Uses files:** [`src/Lib/General/LinearAlgebra/Eigenvalues.lean`](../../../General/LinearAlgebra/Eigenvalues.lean/README.md) · [`src/Lib/Weil/Unramified/HeckeGL.lean`](../HeckeGL.lean/README.md)
 
-**Used by files:** [OffPlace.lean](../../../Adelic/TraceFormula/OffPlace.lean/README.md) · [CommutingHeckeFamilies.lean](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/README.md) · [Defs.lean](../../../GaloisRep/Main/Defs.lean/README.md) · [Model.lean](../../../Shimura/HeckeTower/Model.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/OffPlace.lean`](../../../Adelic/TraceFormula/OffPlace.lean/README.md) · [`src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/README.md) · [`src/Lib/GaloisRep/Main/Defs.lean`](../../../GaloisRep/Main/Defs.lean/README.md) · [`src/Lib/Shimura/HeckeTower/Model.lean`](../../../Shimura/HeckeTower/Model.lean/README.md)
 <!-- /frag:index -->

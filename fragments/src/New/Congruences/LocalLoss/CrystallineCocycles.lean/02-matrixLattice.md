@@ -43,18 +43,18 @@ content_hash: d67b4de17aea
 - [`actionRep`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-133b77e9) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
-- [`New.Selmer.relLength_ribetCocycles_le`](../TateDualBound.lean/07-New.Selmer.relLength_ribetCocycles_le.md#frag-20e50362) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
 - [`hasJumps_localLattice_summandRep`](../../FirstOrder/TraceRelations.lean/26-hasJumps_localLattice_summandRep.md#frag-2618536f) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`localLattice`](../LocalLattices.lean/03-localLattice.md#frag-b7b9b228) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
-- [`New.Selmer.comesFromClass_of_mem_ribetCocycles`](../TateDualBound.lean/06-New.Selmer.comesFromClass_of_mem_ribetCocycles.md#frag-c4af61c9) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
 - [`New.Selmer.relLength_le_of_comesFromClass`](../TateDualBound.lean/05-New.Selmer.relLength_le_of_comesFromClass.md#frag-c7decd19) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
+- [`New.Selmer.comesFromClass_of_mem_ribetCocycles`](../TateDualBound.lean/06-New.Selmer.comesFromClass_of_mem_ribetCocycles.md#frag-c4af61c9) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
+- [`New.Selmer.relLength_ribetCocycles_le`](../TateDualBound.lean/07-New.Selmer.relLength_ribetCocycles_le.md#frag-262ec32d) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-4ebcf6ab"></a>
 ## 1 · `matrixLattice` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2a93be19755e noted=2a93be19755e -->

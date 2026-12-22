@@ -41,18 +41,18 @@ content_hash: 86c796d23728
 - [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 
 **Used by:**
+- [`orbit_injective`](20-orbit_injective.md#frag-ce52d31b)
+- [`countTerm_orbit`](21-countTerm_orbit.md#frag-97ea7b13)
+- [`support_countTerm_subset_range_orbit`](22-support_countTerm_subset_range_orbit.md#frag-de366004)
 - [`finite_support_countTerm_definite`](23-finite_support_countTerm_definite.md#frag-27ef7afa)
 - [`trace_definiteForms_eq_finsum_countTerm`](26-trace_definiteForms_eq_finsum_countTerm.md#frag-9673fb40)
-- [`countTerm_orbit`](21-countTerm_orbit.md#frag-97ea7b13)
-- [`orbit_injective`](20-orbit_injective.md#frag-ce52d31b)
-- [`support_countTerm_subset_range_orbit`](22-support_countTerm_subset_range_orbit.md#frag-de366004)
 <!-- /frag:links -->
 
 <a id="frag-cde11d6e"></a>
 ## 1 · `orbit` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=81692679b571 noted=81692679b571 -->

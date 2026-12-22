@@ -47,16 +47,16 @@ content_hash: 0e8742a96097
 - [`pow_dvd_of_pow_dvd_algebraMap_sub`](17-pow_dvd_of_pow_dvd_algebraMap_sub.md#frag-e83fc491)
 
 **Used by:**
-- [`Pairing.IsScaledCupCoboundary.of_isSafePath`](../../../New/Congruences/Lifting/CupProductBound.lean/17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-aa8da93c) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`Pairing.nsmul_modPairing_eq_coboundary`](../../../New/Congruences/Lifting/CupProductBound.lean/16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-b0be593a) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`TateTwist.smallPart_spec`](26-TateTwist.smallPart_spec.md#frag-f3f3aab9)
+- [`Pairing.nsmul_modPairing_eq_coboundary`](../../../New/Congruences/Lifting/CupProductBound.lean/16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-b0be593a) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.IsScaledCupCoboundary.of_isSafePath`](../../../New/Congruences/Lifting/CupProductBound.lean/17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-aa8da93c) · `src/New/Congruences/Lifting/CupProductBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-67ab84e5"></a>
 ## 1 · `TateTwist.eq_zero_of_mk_one_mem_smallPart` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a5678ee6adad noted=a5678ee6adad -->

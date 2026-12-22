@@ -43,8 +43,8 @@ content_hash: fce774ce193f
 - [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
-- [`HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChart`](18-HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChar.md#frag-b6a23de7)
 - [`IntegralPlace.ae_vectorOfLastEntry_mem_lastVectorQuadric`](15-IntegralPlace.ae_vectorOfLastEntry_mem_lastVectorQuadric.md#frag-d6e7db38)
+- [`HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChart`](18-HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChar.md#frag-b6a23de7)
 <!-- /frag:links -->
 
 <a id="frag-bbd8313b"></a>

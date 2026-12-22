@@ -44,6 +44,8 @@ content_hash: 48af3bdeb386
 - [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`weylGram`](../../../GLn/SchurModule/Basic.lean/14-tableauWeight-and-2-more.md#frag-6e18d205) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`LevelForm.inner_eq_stdClassSum`](32-LevelForm.inner_eq_stdClassSum.md#frag-1e08835b)
+- [`map_classSum`](../../Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-46f7c071) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`mul_classSum`](../../Hecke/ClassSums.lean/40-classSum_comm-and-2-more.md#frag-62c85a4f) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
 - [`New.Data.CriticalPair.exists_norm_map_inner_trivialLift_eq_mul`](../../../../New/OneLift/HeckeValues/AlgebraicPartSize.lean/08-New.Data.CriticalPair.exists_norm_map_inner_trivialLift_eq_m.md#frag-bc730f7a) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
@@ -110,7 +112,7 @@ TODO(agent): one line saying what this block is.
 
 end InnerProduct
 ```
-<sub>`frag:4a7d9f5b` · L696–713 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`gramForm_apply`](../../../GLn/SchurModule/SchurOrthogonality.lean/03-gramForm_apply.md#frag-398246f7), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`weylGram`](../../../GLn/SchurModule/Basic.lean/14-tableauWeight-and-2-more.md#frag-6e18d205), [`LevelForm.inner_eq_stdClassSum`](32-LevelForm.inner_eq_stdClassSum.md#frag-1e08835b)</sub>
+<sub>`frag:4a7d9f5b` · L696–713 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`gramForm_apply`](../../../GLn/SchurModule/SchurOrthogonality.lean/03-gramForm_apply.md#frag-398246f7), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`weylGram`](../../../GLn/SchurModule/Basic.lean/14-tableauWeight-and-2-more.md#frag-6e18d205), [`LevelForm.inner_eq_stdClassSum`](32-LevelForm.inner_eq_stdClassSum.md#frag-1e08835b), [`map_classSum`](../../Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-46f7c071) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

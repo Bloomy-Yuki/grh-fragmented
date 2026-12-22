@@ -50,6 +50,7 @@ content_hash: 74f51f3616d3
 - [`hasFiniteType_of_isLevel`](../../../Adelic/Reduction/DefiniteClassSums.lean/06-hasFiniteType_of_isLevel.md#frag-14308542) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
 - [`New.Space.compLeft_comp_funLeft_mem_forms`](04-New.Space.compLeft_comp_funLeft_mem_forms.md#frag-08843cec)
 - [`New.Space.restrict_compLeft_comp_funLeft_mem_levelSpace`](05-New.Space.restrict_compLeft_comp_funLeft_mem_levelSpace.md#frag-d57affb6)
+- [`exists_transporter`](../../../Adelic/Hecke/ClassSums.lean/08-exists_transporter.md#frag-c6f3a1a7) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`cosetFn`](../../../Shimura/HeckeTower/HeckeData.lean/04-cosetFn.md#frag-e8c5cfe4) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`New.trace_eq_weighted_sum`](../../../Shimura/TraceFormula/DefiniteTrace.lean/04-New.trace_eq_weighted_sum.md#frag-f888f056) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
 - [`New.Space.range_domRestrict_levelSpace_eq_coindV_inf`](07-New.Space.range_domRestrict_levelSpace_eq_coindV_inf.md#frag-21641945)
@@ -188,7 +189,7 @@ TODO(agent): one line saying what this block is.
 
 end TwistedTraceSum
 ```
-<sub>`frag:ecc2f5de` · L261–327 · uses [`HasFiniteType`](../../../Adelic/Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72), [`Γf`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c), [`hasFiniteType_of_isLevel`](../../../Adelic/Reduction/DefiniteClassSums.lean/06-hasFiniteType_of_isLevel.md#frag-14308542), [`New.Space.compLeft_comp_funLeft_mem_forms`](04-New.Space.compLeft_comp_funLeft_mem_forms.md#frag-08843cec), [`New.Space.restrict_compLeft_comp_funLeft_mem_levelSpace`](05-New.Space.restrict_compLeft_comp_funLeft_mem_levelSpace.md#frag-d57affb6), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embFin`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) +10 more</sub>
+<sub>`frag:ecc2f5de` · L261–327 · uses [`HasFiniteType`](../../../Adelic/Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72), [`Γf`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c), [`hasFiniteType_of_isLevel`](../../../Adelic/Reduction/DefiniteClassSums.lean/06-hasFiniteType_of_isLevel.md#frag-14308542), [`New.Space.compLeft_comp_funLeft_mem_forms`](04-New.Space.compLeft_comp_funLeft_mem_forms.md#frag-08843cec), [`New.Space.restrict_compLeft_comp_funLeft_mem_levelSpace`](05-New.Space.restrict_compLeft_comp_funLeft_mem_levelSpace.md#frag-d57affb6), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embFin`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

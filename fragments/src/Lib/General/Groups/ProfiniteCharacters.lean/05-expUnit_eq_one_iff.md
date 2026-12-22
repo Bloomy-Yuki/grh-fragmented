@@ -51,7 +51,7 @@ content_hash: 782ecda1e29f
 ## 1 · `expUnit_eq_one_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=98956401f1c7 noted=98956401f1c7 -->

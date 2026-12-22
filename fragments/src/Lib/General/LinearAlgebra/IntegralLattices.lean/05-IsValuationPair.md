@@ -38,37 +38,37 @@ content_hash: 755e7c10a711
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`isValuationPair_valuationSubring`](06-isValuationPair_valuationSubring.md#frag-01984b1a)
-- [`_root_.New.IsValuationPair.exists_firstCols_iff`](../PartnerAlgebra.lean/16-_root_.New.IsValuationPair.exists_firstCols_iff.md#frag-0bb49012) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
-- [`IsValuationPair.exists_row_op`](../HermiteForm.lean/04-IsValuationPair.exists_row_op.md#frag-0c9cb3f0) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
-- [`exists_eq_firstCols`](../../../../New/Determinant/Chain/SquareLaw.lean/19-exists_eq_firstCols.md#frag-0e220f35) · `src/New/Determinant/Chain/SquareLaw.lean`
-- [`exists_invTransposeGL_inv_eq`](17-exists_invTransposeGL_inv_eq.md#frag-124944ec)
-- [`isValuationPair_residueRing`](../../../Weil/DualPair/Defs.lean/20-isValuationPair_residueRing.md#frag-1a71e1ac) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`isValuationPair_Ô`](../../../Adelic/Adeles/IdeleModulus.lean/10-isValuationPair_O.md#frag-22134edc) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
-- [`IsValuationPair.exists_clear_col`](../HermiteForm.lean/05-IsValuationPair.exists_clear_col.md#frag-4e01a347) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
 - [`SemilocalField`](../../../Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
-- [`New.IsValuationPair.smith_normal_form`](14-New.IsValuationPair.smith_normal_form.md#frag-5a0fce89)
-- [`exists_mul_mem_iwasawaSet`](../../../Adelic/TraceFormula/CoprimeFactors.lean/21-exists_mul_mem_iwasawaSet.md#frag-6f5b511a) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`IsAdelic`](25-IsAdelic.md#frag-70545a74)
-- [`IsValuationPair.exists_isPrimitiveMatrix_mul`](../HermiteForm.lean/07-IsValuationPair.exists_isPrimitiveMatrix_mul.md#frag-83208c98) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
-- [`inv_distribHaarChar_GL_eq_genIndex_det`](../../Measure/HaarModulus.lean/20-inv_distribHaarChar_GL_eq_genIndex_det.md#frag-941df323) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`exists_columnSpace_eq_smul_coordProjector`](../../../Adelic/TraceFormula/CoprimeFactors.lean/18-exists_columnSpace_eq_smul_coordProjector.md#frag-95017523) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
 - [`exists_mem_iwasawaSet_semiconjBy`](../../../Adelic/TraceFormula/CoprimeFactors.lean/20-exists_mem_iwasawaSet_semiconjBy.md#frag-c3b0e984) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`New.IsValuationPair.exists_pivot_dvd`](12-New.IsValuationPair.exists_pivot_dvd.md#frag-cdc29bdc)
-- [`IsValuationPair.exists_mul_clear_cols`](../HermiteForm.lean/08-IsValuationPair.exists_mul_clear_cols.md#frag-d82b9764) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
-- [`IsValuationPair.top`](07-IsValuationPair.top.md#frag-d85de79b)
-- [`_root_.New.IsValuationPair.isBezout`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/16-_root_.New.IsValuationPair.isBezout.md#frag-df09f455) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`New.IsValuationPair.directed_span_pivot`](11-New.IsValuationPair.directed_span_pivot.md#frag-e4dea460)
+- [`exists_mul_mem_iwasawaSet`](../../../Adelic/TraceFormula/CoprimeFactors.lean/21-exists_mul_mem_iwasawaSet.md#frag-6f5b511a) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
 - [`isValuationPair_top`](../HermiteForm.lean/03-isValuationPair_top.md#frag-f0ce1d10) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
-- [`_root_.New.IsValuationPair.exists_square_colLattice_eq`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/15-_root_.New.IsValuationPair.exists_square_colLattice_eq.md#frag-faabdf5e) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`IsValuationPair.exists_row_op`](../HermiteForm.lean/04-IsValuationPair.exists_row_op.md#frag-0c9cb3f0) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
+- [`IsValuationPair.exists_clear_col`](../HermiteForm.lean/05-IsValuationPair.exists_clear_col.md#frag-4e01a347) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
 - [`IsValuationPair.hermite`](../HermiteForm.lean/06-IsValuationPair.hermite.md#frag-ffa325c6) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
+- [`IsValuationPair.exists_isPrimitiveMatrix_mul`](../HermiteForm.lean/07-IsValuationPair.exists_isPrimitiveMatrix_mul.md#frag-83208c98) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
+- [`IsValuationPair.exists_mul_clear_cols`](../HermiteForm.lean/08-IsValuationPair.exists_mul_clear_cols.md#frag-d82b9764) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
+- [`isValuationPair_valuationSubring`](06-isValuationPair_valuationSubring.md#frag-01984b1a)
+- [`IsValuationPair.top`](07-IsValuationPair.top.md#frag-d85de79b)
+- [`New.IsValuationPair.directed_span_pivot`](11-New.IsValuationPair.directed_span_pivot.md#frag-e4dea460)
+- [`New.IsValuationPair.exists_pivot_dvd`](12-New.IsValuationPair.exists_pivot_dvd.md#frag-cdc29bdc)
+- [`New.IsValuationPair.smith_normal_form`](14-New.IsValuationPair.smith_normal_form.md#frag-5a0fce89)
+- [`exists_invTransposeGL_inv_eq`](17-exists_invTransposeGL_inv_eq.md#frag-124944ec)
+- [`IsAdelic`](25-IsAdelic.md#frag-70545a74)
+- [`_root_.New.IsValuationPair.exists_firstCols_iff`](../PartnerAlgebra.lean/16-_root_.New.IsValuationPair.exists_firstCols_iff.md#frag-0bb49012) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
+- [`inv_distribHaarChar_GL_eq_genIndex_det`](../../Measure/HaarModulus.lean/20-inv_distribHaarChar_GL_eq_genIndex_det.md#frag-941df323) · `src/Lib/General/Measure/HaarModulus.lean`
+- [`isValuationPair_residueRing`](../../../Weil/DualPair/Defs.lean/20-isValuationPair_residueRing.md#frag-1a71e1ac) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`exists_eq_firstCols`](../../../../New/Determinant/Chain/SquareLaw.lean/19-exists_eq_firstCols.md#frag-0e220f35) · `src/New/Determinant/Chain/SquareLaw.lean`
+- [`_root_.New.IsValuationPair.exists_square_colLattice_eq`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/15-_root_.New.IsValuationPair.exists_square_colLattice_eq.md#frag-faabdf5e) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`_root_.New.IsValuationPair.isBezout`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/16-_root_.New.IsValuationPair.isBezout.md#frag-df09f455) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 <!-- /frag:links -->
 
 <a id="frag-8125a730"></a>
 ## 1 · `IsValuationPair` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe05b588ba42 noted=fe05b588ba42 -->

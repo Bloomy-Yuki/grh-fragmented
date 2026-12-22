@@ -44,24 +44,24 @@ content_hash: cadc00c4386f
 - [`relDifferentGen`](../../Field/PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 
 **Used by:**
-- [`exists_isTightFrame_factor_eq_add`](25-exists_isTightFrame_factor_eq_add.md#frag-0919f0d3)
 - [`sum_dualVector_mul_conj`](17-sum_dualVector_mul_conj.md#frag-1a629179)
-- [`hasLogUpper_pow_ceilLogQ₁`](37-hasLogUpper_pow_ceilLogQ1.md#frag-1a70c819)
-- [`dualResolutionFactor`](23-dualResolutionFactor.md#frag-3195a592)
 - [`sum_mul_conj_dualVector`](18-sum_mul_conj_dualVector.md#frag-4429c77a)
 - [`q₁_dvd_pow_ceilLogQ₁`](19-q1_dvd_pow_ceilLogQ1.md#frag-4e4134ae)
 - [`finiteImage_dualVector_mem`](20-finiteImage_dualVector_mem.md#frag-66f93328)
-- [`le_b_of_eq_dualResolutionFactor`](38-le_b_of_eq_dualResolutionFactor.md#frag-6a720d62)
-- [`norm_phi_dualVector_le`](34-norm_phi_dualVector_le.md#frag-7bb09d2b)
+- [`dualResolutionFactor`](23-dualResolutionFactor.md#frag-3195a592)
+- [`exists_isTightFrame_factor_eq_add`](25-exists_isTightFrame_factor_eq_add.md#frag-0919f0d3)
 - [`exists_isTightFrame_coprime`](26-exists_isTightFrame_coprime.md#frag-910213fe)
+- [`norm_phi_dualVector_le`](34-norm_phi_dualVector_le.md#frag-7bb09d2b)
 - [`ceilLogQ₁_le`](35-ceilLogQ1_le.md#frag-916a544f)
-- [`natDegree_cyclotomicQuotient`, `monic_cyclotomicQuotient`, `X_sub_C_mul_cyclotomicQuotient`](15-X_sub_C_mul_cyclotomicQuotient-and-2-more.md#frag-0919bea8)
-- [`trace_coeff_cyclotomicQuotient_div_mul_pow`](16-trace_coeff_cyclotomicQuotient_div_mul_pow.md#frag-33d66bf4)
-- [`norm_phi_coeff_cyclotomicQuotient_le`](32-norm_phi_coeff_cyclotomicQuotient_le.md#frag-68f5dfd0)
-- [`exists_hasUnitLinearForm`](29-exists_hasUnitLinearForm.md#frag-43ff6b09)
-- [`norm_map_zeta_mul_dualVector`](27-norm_map_zeta_mul_dualVector.md#frag-5f16ecb0)
-- [`exists_short_isTightFrame_coprime`](39-exists_short_isTightFrame_coprime.md#frag-b1fd02ec)
+- [`hasLogUpper_pow_ceilLogQ₁`](37-hasLogUpper_pow_ceilLogQ1.md#frag-5177f15c)
+- [`le_b_of_eq_dualResolutionFactor`](38-le_b_of_eq_dualResolutionFactor.md#frag-6a720d62)
+- [`X_sub_C_mul_cyclotomicQuotient`, `natDegree_cyclotomicQuotient`, `monic_cyclotomicQuotient`](15-X_sub_C_mul_cyclotomicQuotient-and-2-more.md#frag-f07f8b35)
+- [`trace_coeff_cyclotomicQuotient_div_mul_pow`](16-trace_coeff_cyclotomicQuotient_div_mul_pow.md#frag-7b177fc3)
+- [`norm_phi_coeff_cyclotomicQuotient_le`](32-norm_phi_coeff_cyclotomicQuotient_le.md#frag-89262523)
 - [`isTightFrame_sumElim_inv_pow_orbit`](24-isTightFrame_sumElim_inv_pow_orbit.md#frag-cbf7c47c)
+- [`norm_map_zeta_mul_dualVector`](27-norm_map_zeta_mul_dualVector.md#frag-5f16ecb0)
+- [`exists_hasUnitLinearForm`](29-exists_hasUnitLinearForm.md#frag-9b9a64fa)
+- [`exists_short_isTightFrame_coprime`](39-exists_short_isTightFrame_coprime.md#frag-b1fd02ec)
 <!-- /frag:links -->
 
 <a id="frag-b65b8a43"></a>

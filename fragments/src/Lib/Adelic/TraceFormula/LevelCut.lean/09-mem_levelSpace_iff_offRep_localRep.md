@@ -54,7 +54,7 @@ content_hash: e4e023b77663
 ## 1 · `mem_levelSpace_iff_offRep_localRep` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b0cf35ab7bc7 noted=b0cf35ab7bc7 -->

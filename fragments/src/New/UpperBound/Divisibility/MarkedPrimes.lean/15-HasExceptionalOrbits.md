@@ -46,15 +46,15 @@ content_hash: 889f7a61b3ec
 - [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8)
 
 **Used by:**
-- [`IsExceptional.hasExceptionalOrbits`](16-IsExceptional.hasExceptionalOrbits.md#frag-554cc910)
 - [`IsMarked.isOntoUpToColength_scaledHeckeOperator`](../MarkOperator.lean/13-IsMarked.isOntoUpToColength_scaledHeckeOperator.md#frag-bf4ca9f4) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
+- [`IsExceptional.hasExceptionalOrbits`](16-IsExceptional.hasExceptionalOrbits.md#frag-554cc910)
 <!-- /frag:links -->
 
 <a id="frag-a2549a1f"></a>
 ## 1 · `HasExceptionalOrbits` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8e2a79556fad noted=8e2a79556fad -->

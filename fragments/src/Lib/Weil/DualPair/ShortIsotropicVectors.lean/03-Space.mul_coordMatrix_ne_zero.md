@@ -43,8 +43,8 @@ content_hash: f4b93cacad7f
 
 **Used by:**
 - [`mul_eq_zero_of_zeroTerm_ne_zero`](../../../SiegelWeil/RallisInner/Doubling.lean/14-mul_eq_zero_of_zeroTerm_ne_zero.md#frag-2eebbc38) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`Space.coordMatrix_mul_ne_zero`](04-Space.coordMatrix_mul_ne_zero.md#frag-a6f11571)
 - [`pairTheta_decay_of_injective`](../KernelDecay.lean/14-pairTheta_decay_of_injective.md#frag-e0c941dd) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`Space.coordMatrix_mul_ne_zero`](04-Space.coordMatrix_mul_ne_zero.md#frag-a6f11571)
 <!-- /frag:links -->
 
 <a id="frag-881099c2"></a>

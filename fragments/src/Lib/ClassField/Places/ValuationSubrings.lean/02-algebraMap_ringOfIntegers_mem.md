@@ -39,23 +39,23 @@ content_hash: 56306980ade6
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`inertiaGroup_le_range_toGalPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/12-inertiaGroup_le_range_toGalPlus.md#frag-1c925ea0) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
-- [`valuation_gaussSum_eq_one_of_valuation_eq_one`](../../../Cyclotomic/Stickelberger.lean/11-valuation_gaussSum_eq_one_of_valuation_eq_one.md#frag-41a6156b) · `src/Lib/Cyclotomic/Stickelberger.lean`
-- [`New.Variety.algebraMap_mem_of_isLocalization`](../../../Shimura/Eigenspace.lean/07-New.Variety.algebraMap_mem_of_isLocalization.md#frag-468ee025) · `src/Lib/Shimura/Eigenspace.lean`
 - [`artin_reciprocity_cyclotomic`](../../Global/ArtinReciprocity.lean/05-artin_reciprocity_cyclotomic.md#frag-5a5079a4) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
-- [`finite_ramified`](20-finite_ramified.md#frag-67179da3)
-- [`exists_isPlaceOver_of_val_ne_one`](19-exists_isPlaceOver_of_val_ne_one.md#frag-733c8dd0)
 - [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](../DecompositionCompletion.lean/24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-9dc30dd5) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
-- [`stickelberger`](../../../Cyclotomic/Stickelberger.lean/07-stickelberger.md#frag-b8a9fa44) · `src/Lib/Cyclotomic/Stickelberger.lean`
 - [`centrePrime`](03-centrePrime.md#frag-d30be1da)
 - [`isEquiv`](09-isEquiv.md#frag-deb9cf29)
+- [`exists_isPlaceOver_of_val_ne_one`](19-exists_isPlaceOver_of_val_ne_one.md#frag-733c8dd0)
+- [`finite_ramified`](20-finite_ramified.md#frag-67179da3)
+- [`stickelberger`](../../../Cyclotomic/Stickelberger.lean/07-stickelberger.md#frag-b8a9fa44) · `src/Lib/Cyclotomic/Stickelberger.lean`
+- [`valuation_gaussSum_eq_one_of_valuation_eq_one`](../../../Cyclotomic/Stickelberger.lean/11-valuation_gaussSum_eq_one_of_valuation_eq_one.md#frag-41a6156b) · `src/Lib/Cyclotomic/Stickelberger.lean`
+- [`New.Variety.algebraMap_mem_of_isLocalization`](../../../Shimura/Eigenspace.lean/07-New.Variety.algebraMap_mem_of_isLocalization.md#frag-468ee025) · `src/Lib/Shimura/Eigenspace.lean`
+- [`inertiaGroup_le_range_toGalPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/12-inertiaGroup_le_range_toGalPlus.md#frag-1c925ea0) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-e3147c0d"></a>
 ## 1 · `algebraMap_ringOfIntegers_mem` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=185bbb3a52f1 noted=185bbb3a52f1 -->

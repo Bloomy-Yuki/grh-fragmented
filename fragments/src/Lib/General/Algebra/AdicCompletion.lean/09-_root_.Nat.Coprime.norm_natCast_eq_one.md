@@ -46,7 +46,7 @@ content_hash: 7e2f654bf12e
 ## 1 · `_root_.Nat.Coprime.norm_natCast_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cbd920585eb8 noted=cbd920585eb8 -->

@@ -41,12 +41,12 @@ content_hash: 28ecc68fe24b
 - [`mem_bicommutant_iff`](07-mem_bicommutant_iff-and-1-more.md#frag-1cee75c8)
 
 **Used by:**
-- [`mem_S_of_E_pow_mul_mem_bicommutant`](../../RadiusLemma.lean/05-mem_S_of_E_pow_mul_mem_bicommutant.md#frag-519d5359) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`adjoinEDivP_le_bicommutant`](19-adjoinEDivP_le_bicommutant.md#frag-584acbf1)
-- [`exists_bicommutant_mul_phi_E_eq_one`](25-exists_bicommutant_mul_phi_E_eq_one.md#frag-5e58bfd3)
-- [`adjoinEDivPClosure_eq_bicommutant`](22-adjoinEDivPClosure_eq_bicommutant.md#frag-71f2f3db)
-- [`exists_bicommutant_mul_p_eq_one`](16-exists_bicommutant_mul_p_eq_one.md#frag-8e7fb336)
 - [`Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf`](../../Crystalline/FixedRatios.lean/10-Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf.md#frag-afa5839b) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
+- [`exists_bicommutant_mul_p_eq_one`](16-exists_bicommutant_mul_p_eq_one.md#frag-8e7fb336)
+- [`adjoinEDivP_le_bicommutant`](19-adjoinEDivP_le_bicommutant.md#frag-584acbf1)
+- [`adjoinEDivPClosure_eq_bicommutant`](22-adjoinEDivPClosure_eq_bicommutant.md#frag-71f2f3db)
+- [`exists_bicommutant_mul_phi_E_eq_one`](25-exists_bicommutant_mul_phi_E_eq_one.md#frag-5e58bfd3)
+- [`mem_S_of_E_pow_mul_mem_bicommutant`](../../RadiusLemma.lean/05-mem_S_of_E_pow_mul_mem_bicommutant.md#frag-519d5359) · `src/Lib/PadicHodge/RadiusLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-f576f161"></a>

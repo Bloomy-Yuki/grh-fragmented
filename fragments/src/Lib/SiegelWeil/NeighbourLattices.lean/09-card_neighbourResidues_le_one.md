@@ -50,7 +50,7 @@ content_hash: 3ca7f97202ea
 ## 1 · `card_neighbourResidues_le_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=03ebe0afb40f noted=03ebe0afb40f -->

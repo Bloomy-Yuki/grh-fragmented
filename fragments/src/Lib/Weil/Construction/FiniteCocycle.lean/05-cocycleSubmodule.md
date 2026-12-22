@@ -50,7 +50,7 @@ content_hash: bcabffc75953
 ## 1 · `cocycleSubmodule` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7a8bca2366ab noted=7a8bca2366ab -->

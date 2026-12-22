@@ -39,15 +39,15 @@ content_hash: 1279cb64c7fe
 - [`residueCard`, `ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-6e90084f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
-- [`IsLocalGalois.exists_ordRat_eq_intCast`](20-IsLocalGalois.exists_ordRat_eq_intCast.md#frag-2cfac979)
 - [`IsLocalExtension`](15-IsLocalExtension.md#frag-85ff46ec)
+- [`IsLocalGalois.exists_ordRat_eq_intCast`](20-IsLocalGalois.exists_ordRat_eq_intCast.md#frag-2cfac979)
 <!-- /frag:links -->
 
 <a id="frag-f0ad35f4"></a>
 ## 1 · `IsRamificationData` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=acd88d21397a noted=acd88d21397a -->

@@ -40,18 +40,18 @@ content_hash: d412bf4fc213
 - [`evalInf`](03-evalInf.md#frag-1c345c59)
 
 **Used by:**
-- [`G.toUnitary`](23-G.toUnitary.md#frag-121eb792)
-- [`New.Exchange.integral_theta_pairWeil_stabilizer_eq_zero`](../../../../New/Determinant/Exchange/NegativeIndices.lean/13-New.Exchange.integral_theta_pairWeil_stabilizer_eq_zero.md#frag-39509f56) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 - [`mk_one_mem_unipotentRadical`](../../AutomorphicForms/UnipotentRadical.lean/07-mk_one_mem_unipotentRadical.md#frag-3b0967c9) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
 - [`gram_mkAdelicGL`](../ComponentsAndBlockSums.lean/29-gram_mkAdelicGL.md#frag-6c42c123) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`G.toUnitary`](23-G.toUnitary.md#frag-121eb792)
 - [`exists_mem_maxCompact_actsOnFrame`](../../Witt/IwasawaDecomposition.lean/21-exists_mem_maxCompact_actsOnFrame.md#frag-e6a78db5) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [`New.Exchange.integral_theta_pairWeil_stabilizer_eq_zero`](../../../../New/Determinant/Exchange/NegativeIndices.lean/13-New.Exchange.integral_theta_pairWeil_stabilizer_eq_zero.md#frag-39509f56) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 <!-- /frag:links -->
 
 <a id="frag-cc815ae8"></a>
 ## 1 · `matrix_ext_𝔸` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9dd66c4d4336 noted=9dd66c4d4336 -->

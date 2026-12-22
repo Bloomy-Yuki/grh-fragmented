@@ -42,11 +42,11 @@ content_hash: 4483066f94c0
 - [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`extendedBesselChar_toPlaces_eq_reducedChar`](31-extendedBesselChar_toPlaces_eq_reducedChar.md#frag-497d9700)
 - [`trace_besselTranslate_eq_mul_reducedChar`](30-trace_besselTranslate_eq_mul_reducedChar.md#frag-4bc608ab)
+- [`extendedBesselChar_toPlaces_eq_reducedChar`](31-extendedBesselChar_toPlaces_eq_reducedChar.md#frag-d83b332a)
 - [`re_sum_coeff_mul_trace_besselTranslate_le`](36-re_sum_coeff_mul_trace_besselTranslate_le.md#frag-7f9fc88f)
-- [`integral_extendedBesselChar_conj_eq`](32-integral_extendedBesselChar_conj_eq.md#frag-08f717d8)
 - [`reducedCharMean_conj`](29-reducedCharMean_conj.md#frag-369c963d)
+- [`integral_extendedBesselChar_conj_eq`](32-integral_extendedBesselChar_conj_eq.md#frag-08f717d8)
 - [`sum_norm_reducedCharMean_sq_le`](35-sum_norm_reducedCharMean_sq_le.md#frag-5744219f)
 <!-- /frag:links -->
 

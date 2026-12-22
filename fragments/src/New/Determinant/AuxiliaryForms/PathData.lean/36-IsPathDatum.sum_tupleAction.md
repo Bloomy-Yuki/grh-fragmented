@@ -48,7 +48,7 @@ content_hash: 07718b8e8314
 ## 1 · `IsPathDatum.sum_tupleAction` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b7b2c76cb5c6 noted=b7b2c76cb5c6 -->

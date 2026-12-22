@@ -44,15 +44,15 @@ content_hash: 67f35dec9a78
 
 **Used by:**
 - [`eq_smul_translatedBlockFn`](58-eq_smul_translatedBlockFn.md#frag-6e69a840)
-- [`eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio`](72-eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio.md#frag-e3e7f13d)
 - [`levelTranslate_idem_smul`](71-levelTranslate_idem_smul.md#frag-f8c84a5e)
+- [`eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio`](72-eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio.md#frag-e3e7f13d)
 <!-- /frag:links -->
 
 <a id="frag-8e26fb7d"></a>
 ## 1 · `levelTranslate_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d3bf110dbce noted=2d3bf110dbce -->

@@ -40,14 +40,14 @@ content_hash: 92c5badade65
 - [`New.identDistrib_orbitMeasure_comp`](26-New.identDistrib_orbitMeasure_comp.md#frag-c822b257)
 
 **Used by:**
-- [`New.exists_integral_comp_quotMeasure_eq_smul`](../UnfoldingInStages.lean/02-New.exists_integral_comp_quotMeasure_eq_smul.md#frag-03f3687c) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
-- [`geometricSide_translate`](../../TraceFormula/ReduciblePolynomials.lean/10-geometricSide_translate.md#frag-19d32165) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
+- [`integral_comp_mul_right`](../../AutomorphicForms/RealConvolution.lean/20-integral_comp_mul_right.md#frag-f193cfe9) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`integral_unipotentRadical_eq_zero`](../../AutomorphicForms/UnipotentRadical.lean/12-integral_unipotentRadical_eq_zero.md#frag-4ca75b3e) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
+- [`New.exists_integral_comp_quotMeasure_eq_smul`](../UnfoldingInStages.lean/02-New.exists_integral_comp_quotMeasure_eq_smul.md#frag-03f3687c) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
+- [`New.integral_integral_quotMeasure_translate`](../UnfoldingInStages.lean/08-New.integral_integral_quotMeasure_translate.md#frag-b68f5262) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
 - [`integral_comp_tripleRotate`](../../TraceFormula/OrbitalUnfolding.lean/22-integral_comp_tripleRotate.md#frag-4fb49ce6) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`geometricSide_translate`](../../TraceFormula/ReduciblePolynomials.lean/10-geometricSide_translate.md#frag-19d32165) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
 - [`IsBoundedMeasurable.identDistrib_norm_translate`](../../../DiscreteSeries/Bessel/SchurBound.lean/13-IsBoundedMeasurable.identDistrib_norm_translate.md#frag-71bba917) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
 - [`IsBoundedMeasurable.integral_inner_translate`](../../../DiscreteSeries/Bessel/SchurBound.lean/16-IsBoundedMeasurable.integral_inner_translate.md#frag-aad7ff0e) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
-- [`New.integral_integral_quotMeasure_translate`](../UnfoldingInStages.lean/08-New.integral_integral_quotMeasure_translate.md#frag-b68f5262) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
-- [`integral_comp_mul_right`](../../AutomorphicForms/RealConvolution.lean/20-integral_comp_mul_right.md#frag-f193cfe9) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`sq_lintegral_enorm_inner_le`](../../../../New/Spanning/Frames/RealBandLimits.lean/10-sq_lintegral_enorm_inner_le.md#frag-fad2526b) · `src/New/Spanning/Frames/RealBandLimits.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 92c5badade65
 ## 1 · `New.identDistrib_orbitMeasure_mul_right` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cb04ddaf3312 noted=cb04ddaf3312 -->

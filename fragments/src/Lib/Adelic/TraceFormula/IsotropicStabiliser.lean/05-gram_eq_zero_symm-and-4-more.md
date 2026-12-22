@@ -47,8 +47,8 @@ content_hash: a8a2d26660fa
 
 **Used by:**
 - [`mem_spanStabilizer_iff`](09-mem_spanStabilizer_iff.md#frag-0eadf25d)
-- [`charpoly_radical_mul`](13-charpoly_radical_mul.md#frag-77dd353b)
 - [`orthogonal_mul`](10-orthogonal_mul.md#frag-7df9b921)
+- [`charpoly_radical_mul`](13-charpoly_radical_mul.md#frag-77dd353b)
 - [`exists_norm_partialKernel_spanStabilizer_le`](../Convergence.lean/20-exists_norm_partialKernel_spanStabilizer_le.md#frag-45dc65f0) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 <!-- /frag:links -->
 

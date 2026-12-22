@@ -39,13 +39,13 @@ content_hash: 74930b1b3860
 
 **Used by:**
 - [`volume_map_mul_mul_adele`](../../../Adelic/Adeles/IdeleModulus.lean/19-volume_map_mul_mul_adele.md#frag-13760963) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
-- [`lineTermBasis`](../../../SiegelWeil/Tower/LineTerms.lean/13-lineTermSplitting-and-1-more.md#frag-1865a3e2) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
-- [`zeroTerm_graphSplitting`](../../../SiegelWeil/RallisInner/Doubling.lean/11-zeroTerm_graphSplitting.md#frag-45800bc5) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`frameAt_lineTermSplitting`](../../../SiegelWeil/Tower/LineTerms.lean/15-frameAt_lineTermSplitting.md#frag-524c78a6) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`InClass.tensor`](../../../ClassField/LocalDuality/CrystallineDuality.lean/20-InClass.tensor.md#frag-52a419f0) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`zeroTerm_graphSplitting`](../../../SiegelWeil/RallisInner/Doubling.lean/11-zeroTerm_graphSplitting.md#frag-45800bc5) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`lineTermBasis`](../../../SiegelWeil/Tower/LineTerms.lean/13-lineTermSplitting-and-1-more.md#frag-1865a3e2) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`frameAt_lineTermSplitting`](../../../SiegelWeil/Tower/LineTerms.lean/15-frameAt_lineTermSplitting.md#frag-524c78a6) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`New.U.kroneckerHom`](03-New.U.kroneckerHom.md#frag-6980af99)
 - [`adaptedHomBasis`](../../MixedModel/AdaptedSplitting.lean/06-adaptedHomBasis.md#frag-a1e6e3fa) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
-- [`homSlice_eq_adapted_slice`, `frameAt_homSource`](../../MixedModel/AdaptedSplitting.lean/07-frameAt_homSource-and-1-more.md#frag-a8be024e) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`frameAt_homSource`, `homSlice_eq_adapted_slice`](../../MixedModel/AdaptedSplitting.lean/07-frameAt_homSource-and-1-more.md#frag-ca30e132) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`adaptedTargetBasis`](../../MixedModel/TargetZeroTerm.lean/02-adaptedTargetBasis.md#frag-e4f49095) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: 74930b1b3860
 ## 1 · `New.kroneckerGL` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5835248e822f noted=5835248e822f -->

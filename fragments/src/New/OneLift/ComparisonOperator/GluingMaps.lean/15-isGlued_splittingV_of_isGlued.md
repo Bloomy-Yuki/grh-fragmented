@@ -51,7 +51,7 @@ content_hash: 8a7e3cccc3aa
 ## 1 · `isGlued_splittingV_of_isGlued` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1646a286d5de noted=1646a286d5de -->

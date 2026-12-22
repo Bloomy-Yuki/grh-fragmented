@@ -28,7 +28,7 @@
 | 16 | [`New.newDirection`](16-New.newDirection.md) | def | 376–380 | — | — | ⬜ | *not described yet* |
 | 17 | [`New.exists_newDirection_dvd`](17-New.exists_newDirection_dvd.md) | lemma | 383–478 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../../../../Lib/Cohomology/Etale/Basic.lean/README.md) · [SeriesCongruences.lean](../../../../Lib/General/Algebra/SeriesCongruences.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Etale/Basic.lean`](../../../../Lib/Cohomology/Etale/Basic.lean/README.md) · [`src/Lib/General/Algebra/SeriesCongruences.lean`](../../../../Lib/General/Algebra/SeriesCongruences.lean/README.md)
 
-**Used by files:** [Count.lean](../Count.lean/README.md)
+**Used by files:** [`src/New/Derivatives/Divisibility/Count.lean`](../Count.lean/README.md)
 <!-- /frag:index -->

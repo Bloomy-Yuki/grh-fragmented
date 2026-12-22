@@ -44,15 +44,15 @@ content_hash: c76129aaf5e5
 - [`liftWeight_le_two_mul_b`](../../../Reduction/Data/LevelAndTwists.lean/07-liftWeight_le_weight_add-and-1-more.md#frag-910b283b) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
-- [`flatKernelWeight_antiholomorphicWeight_bounds`](../ProductsSpan.lean/10-flatKernelWeight_antiholomorphicWeight_bounds.md#frag-08830583) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`exists_eval_smul_paddedMinorProd`](../ProductsSpan.lean/06-exists_eval_smul_paddedMinorProd.md#frag-b7bccbfa) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`flatKernelWeight_antiholomorphicWeight_bounds`](../ProductsSpan.lean/10-flatKernelWeight_antiholomorphicWeight_bounds.md#frag-08830583) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 <!-- /frag:links -->
 
 <a id="frag-9f3fbf96"></a>
 ## 1 · `two_mul_card_detIndex_add_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d2f0735353f3 noted=d2f0735353f3 -->

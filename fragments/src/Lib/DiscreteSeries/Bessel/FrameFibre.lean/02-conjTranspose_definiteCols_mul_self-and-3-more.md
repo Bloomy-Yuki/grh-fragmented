@@ -49,8 +49,8 @@ content_hash: 9a321299dd8a
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`_root_.New.LeGramFibre.mconv_embedH_le`](04-_root_.New.LeGramFibre.mconv_embedH_le.md#frag-b19b17f9)
 - [`leFibreMeasure_definiteCols`](03-leFibreMeasure_definiteCols.md#frag-f071aa6b)
+- [`_root_.New.LeGramFibre.mconv_embedH_le`](04-_root_.New.LeGramFibre.mconv_embedH_le.md#frag-b19b17f9)
 - [`_root_.New.LeGramFibre.mconv_fixerHaar_le`](11-_root_.New.LeGramFibre.mconv_fixerHaar_le.md#frag-fae566d1)
 <!-- /frag:links -->
 

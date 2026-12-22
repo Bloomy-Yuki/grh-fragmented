@@ -49,8 +49,8 @@ content_hash: e1ab2cc24f3d
 - [`termsOver.mul`](../BesselLevelStructure.lean/10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-7dc00672) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 
 **Used by:**
-- [`hilbertSchmidtNorm_besselTranslate_comp`](13-hilbertSchmidtNorm_besselTranslate_comp.md#frag-2c343f3a)
 - [`besselTranslate_mul_left`](11-besselTranslate_mul_left.md#frag-96ff6d79)
+- [`hilbertSchmidtNorm_besselTranslate_comp`](13-hilbertSchmidtNorm_besselTranslate_comp.md#frag-2c343f3a)
 <!-- /frag:links -->
 
 <a id="frag-5f40d060"></a>

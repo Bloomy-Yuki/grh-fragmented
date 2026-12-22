@@ -49,7 +49,7 @@ content_hash: 79add9b51ed4
 ## 1 · `isHomogeneous_columnDetProd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dc59b64b4b88 noted=dc59b64b4b88 -->

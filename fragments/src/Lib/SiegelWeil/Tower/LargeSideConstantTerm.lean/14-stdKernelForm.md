@@ -51,19 +51,19 @@ content_hash: 38a79cba1cf9
 
 **Used by:**
 - [`stdKernelForm_apply`, `integral_stdKernelForm`](15-stdKernelForm_apply-and-1-more.md#frag-5582fa1c)
-- [`coneKernel_eq`](20-coneKernel_eq.md#frag-5ce94619)
+- [`exists_lineValue_eq`](16-exists_lineValue_eq.md#frag-cae32059)
 - [`coneKernel`](17-coneKernel-and-1-more.md#frag-6eabb009)
 - [`LineValueFactors`](18-LineValueFactors.md#frag-74ddfc19)
+- [`coneKernel_eq`](20-coneKernel_eq.md#frag-5ce94619)
 - [`integral_coneKernel`](22-integral_coneKernel.md#frag-8dc17741)
 - [`baseChange_mul_lineValue_eq_coneKernel_mul`](25-baseChange_mul_lineValue_eq_coneKernel_mul.md#frag-aadd13ec)
-- [`exists_lineValue_eq`](16-exists_lineValue_eq.md#frag-cae32059)
 <!-- /frag:links -->
 
 <a id="frag-8ac4dfdb"></a>
 ## 1 · `stdKernelForm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dd3040d88501 noted=dd3040d88501 -->

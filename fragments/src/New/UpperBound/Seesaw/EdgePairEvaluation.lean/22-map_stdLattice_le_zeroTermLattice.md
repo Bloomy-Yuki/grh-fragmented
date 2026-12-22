@@ -48,16 +48,16 @@ content_hash: e7f576b34f70
 - [`IsIntMatrix.mulVec`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-5ef09b4f) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`exists_zeroTermLattice_eq_map`](25-exists_zeroTermLattice_eq_map.md#frag-4511f244)
 - [`zeroTermLattice_splitting_eq`](../AdmissibleEvaluation.lean/16-zeroTermLattice_splitting_eq.md#frag-a7f7472b) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 - [`mem_zeroTermLattice_iff`](23-mem_zeroTermLattice_iff.md#frag-dff9871c)
+- [`exists_zeroTermLattice_eq_map`](25-exists_zeroTermLattice_eq_map.md#frag-4511f244)
 <!-- /frag:links -->
 
 <a id="frag-30dc1ee3"></a>
 ## 1 · `map_stdLattice_le_zeroTermLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=776d8866d881 noted=776d8866d881 -->

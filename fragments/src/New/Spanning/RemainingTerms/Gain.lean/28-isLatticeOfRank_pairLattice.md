@@ -45,15 +45,15 @@ content_hash: 085f7e749050
 - [`isLatticeOfRank_and_pairDiscriminant_le`](27-isLatticeOfRank_and_pairDiscriminant_le.md#frag-eba437f8)
 
 **Used by:**
-- [`one_le_pairDiscriminant`](29-one_le_pairDiscriminant.md#frag-22cab543)
 - [`exists_isLabelledPair_of_isNearPairOverAgreeingBlock`](../Count.lean/05-exists_isLabelledPair_of_isNearPairOverAgreeingBlock.md#frag-2689a89f) · `src/New/Spanning/RemainingTerms/Count.lean`
+- [`one_le_pairDiscriminant`](29-one_le_pairDiscriminant.md#frag-22cab543)
 <!-- /frag:links -->
 
 <a id="frag-bdfd287b"></a>
 ## 1 · `isLatticeOfRank_pairLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e0a29693abef noted=e0a29693abef -->

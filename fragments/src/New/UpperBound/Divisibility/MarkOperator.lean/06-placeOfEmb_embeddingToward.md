@@ -50,7 +50,7 @@ content_hash: 80e73c8417be
 ## 1 · `placeOfEmb_embeddingToward` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6ec6749e3347 noted=6ec6749e3347 -->

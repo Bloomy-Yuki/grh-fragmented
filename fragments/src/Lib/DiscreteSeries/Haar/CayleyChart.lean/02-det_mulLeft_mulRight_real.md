@@ -39,8 +39,8 @@ content_hash: 01e30bd3813a
 
 **Used by:**
 - [`abs_det_skew_congruence`](09-abs_det_skew_congruence.md#frag-306b833b)
-- [`abs_det_skewAddHerm_mulLeft_comp`](../GramPolar.lean/09-abs_det_skewAddHerm_mulLeft_comp.md#frag-7706ed7e) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`lintegral_eq_det_mul_comp_mul_mul`](../GramCoordinates.lean/15-lintegral_eq_det_mul_comp_mul_mul.md#frag-fa2584ab) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
+- [`abs_det_skewAddHerm_mulLeft_comp`](../GramPolar.lean/09-abs_det_skewAddHerm_mulLeft_comp.md#frag-7706ed7e) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 <!-- /frag:links -->
 
 <a id="frag-7aa27ba5"></a>

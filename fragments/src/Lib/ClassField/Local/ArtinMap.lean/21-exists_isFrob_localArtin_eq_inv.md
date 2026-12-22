@@ -48,8 +48,8 @@ content_hash: 1461ff8bf038
 
 **Used by:**
 - [`exists_mem_inertiaGroup_localArtin_eq`](22-exists_mem_inertiaGroup_localArtin_eq.md#frag-4ccf6f7b)
-- [`GaloisRep.Attached.local_global_of_eigencharacter`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/14-GaloisRep.Attached.local_global_of_eigencharacter.md#frag-bb6ad4fa) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`exists_localArtin_eq_of_isFrob_pow`](23-exists_localArtin_eq_of_isFrob_pow.md#frag-ca0e4062)
+- [`GaloisRep.Attached.local_global_of_eigencharacter`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/14-GaloisRep.Attached.local_global_of_eigencharacter.md#frag-bb6ad4fa) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 <!-- /frag:links -->
 
 <a id="frag-0db00502"></a>

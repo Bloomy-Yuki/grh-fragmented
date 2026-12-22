@@ -46,7 +46,7 @@ content_hash: b162cfe1e895
 ## 1 · `instance : IsIso (proj p 0 0)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=17b09cedc50e noted=17b09cedc50e -->

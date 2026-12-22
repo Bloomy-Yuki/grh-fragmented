@@ -54,7 +54,7 @@ content_hash: 369f9a51f6f7
 ## 1 · `coeff_exponentSeries_eq_zero_of_lt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3df8a4e00cc9 noted=3df8a4e00cc9 -->

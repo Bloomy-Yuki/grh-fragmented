@@ -37,15 +37,16 @@ content_hash: "372742e50186"
 
 **Depends on:**
 - [`SemilocalField`](../../../Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/ClassField/HeckeCharacter/TameModulus.lean`](../../../ClassField/HeckeCharacter/TameModulus.lean/README.md)
+- [`src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`](../../SingularForms/UnimodularCoefficients.lean/README.md)
+- [`src/Lib/Weil/MixedModel/Slices.lean`](../../../Weil/MixedModel/Slices.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-7b9e3517"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bea8249ff6a7 noted=bea8249ff6a7 -->
@@ -58,10 +59,7 @@ import Lib.Weil.MixedModel.Slices
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-8175e4ff"></a>

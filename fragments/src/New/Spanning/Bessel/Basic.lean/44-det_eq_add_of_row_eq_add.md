@@ -45,7 +45,7 @@ content_hash: ebf385fa1c4b
 ## 1 · `det_eq_add_of_row_eq_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8f23e29be939 noted=8f23e29be939 -->

@@ -41,8 +41,8 @@ content_hash: 2f76f501d35e
 - [`mem_obeying_cocycleRelations`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/08-mem_obeying_cocycleRelations.md#frag-68b33cca) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 
 **Used by:**
-- [`ribetCocycles.apply_eq_zero`](../../FirstOrder/TraceRelations.lean/10-ribetCocycles.apply_eq_zero.md#frag-2deb51b5) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`isCharacterCocycle_of_mem_formsMod`](../../FirstOrder/FittingBlock.lean/25-isCharacterCocycle_of_mem_formsMod.md#frag-58a801de) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
+- [`ribetCocycles.apply_eq_zero`](../../FirstOrder/TraceRelations.lean/10-ribetCocycles.apply_eq_zero.md#frag-2deb51b5) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`ribetCocycles.exists_graph_subrepresentation`](15-ribetCocycles.exists_graph_subrepresentation.md#frag-7fed1eb9)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 2f76f501d35e
 ## 1 · `mem_ribetCocycles` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=239ba3e7531d noted=239ba3e7531d -->

@@ -47,7 +47,7 @@ content_hash: bfcebf0beb1a
 ## 1 · `New.Selmer.noMultipleNear_of_forall_not_dvd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=67d2bf10e775 noted=67d2bf10e775 -->

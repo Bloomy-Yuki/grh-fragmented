@@ -42,26 +42,26 @@ content_hash: 878d45697091
 - [`translatedPointDatumY`](57-residueMatrixCount-and-1-more.md#frag-59f848db)
 
 **Used by:**
-- [`exists_unfoldStage_eq_algFormCoeff_of_sourceFn`](../UnfoldingStages.lean/24-exists_unfoldStage_eq_algFormCoeff_of_sourceFn.md#frag-1b60d530) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`evaluatedDatum_out`](../UnfoldingStages.lean/31-evaluatedDatum_out.md#frag-24674e23) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`map_evaluatedDatum_of_conj_mem`](../UnfoldingStages.lean/30-map_evaluatedDatum_of_conj_mem.md#frag-5175c204) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`exists_isAdmissibleCombination_evaluatedDatum`](../GoodDatum.lean/18-exists_isAdmissibleCombination_evaluatedDatum.md#frag-e3c3258a) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 - [`exists_isAdmissibleCombination_gluedVacuum`](../GoodDatum.lean/19-exists_isAdmissibleCombination_gluedVacuum.md#frag-7233414e) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`unfoldStage_eq_zero_of_scalingGenerator`](../UnfoldingStages.lean/35-unfoldStage_eq_zero_of_scalingGenerator.md#frag-7bc0094d) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`exists_lowerChainUpTo_poincareAt_eq`](../SeesawIdentity.lean/21-exists_lowerChainUpTo_poincareAt_eq.md#frag-7ff744f0) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`exists_unfoldStage_eq_algFormCoeff`](../UnfoldingStages.lean/26-exists_unfoldStage_eq_algFormCoeff.md#frag-8072d705) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`evaluatedTensor`](../SeesawIdentity.lean/17-evaluatedTensor.md#frag-807f90e7) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`exists_isAdmissibleCombination_evaluatedDatum`](../GoodDatum.lean/18-exists_isAdmissibleCombination_evaluatedDatum.md#frag-a03e1b1a) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`exists_zeroTerm_eq_integrated`](../UnfoldingStages.lean/23-exists_zeroTerm_eq_integrated.md#frag-b4503ec7) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`isInvariant_seesawDatum`](../SeesawIdentity.lean/20-isInvariant_seesawDatum.md#frag-be19b1b9) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`evaluatedTensor_mk`](../SeesawIdentity.lean/18-evaluatedTensor_mk.md#frag-e6a5598e) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`isInvariant_seesawDatum`](../SeesawIdentity.lean/20-isInvariant_seesawDatum.md#frag-be19b1b9) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`exists_lowerChainUpTo_poincareAt_eq`](../SeesawIdentity.lean/21-exists_lowerChainUpTo_poincareAt_eq.md#frag-7ff744f0) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`exists_zeroTerm_eq_integrated`](../UnfoldingStages.lean/23-exists_zeroTerm_eq_integrated.md#frag-b4503ec7) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`exists_unfoldStage_eq_algFormCoeff_of_sourceFn`](../UnfoldingStages.lean/24-exists_unfoldStage_eq_algFormCoeff_of_sourceFn.md#frag-1b60d530) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`exists_unfoldStageOn_even_eq_sourceFn`](../UnfoldingStages.lean/25-exists_unfoldStageOn_even_eq_sourceFn.md#frag-fc49023d) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`exists_unfoldStage_eq_algFormCoeff`](../UnfoldingStages.lean/26-exists_unfoldStage_eq_algFormCoeff.md#frag-8072d705) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`map_evaluatedDatum_of_conj_mem`](../UnfoldingStages.lean/30-map_evaluatedDatum_of_conj_mem.md#frag-5175c204) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`evaluatedDatum_out`](../UnfoldingStages.lean/31-evaluatedDatum_out.md#frag-24674e23) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`unfoldStage_eq_zero_of_scalingGenerator`](../UnfoldingStages.lean/35-unfoldStage_eq_zero_of_scalingGenerator.md#frag-7bc0094d) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-4a7f453a"></a>
 ## 1 · `evaluatedDatum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=31998e431b55 noted=31998e431b55 -->

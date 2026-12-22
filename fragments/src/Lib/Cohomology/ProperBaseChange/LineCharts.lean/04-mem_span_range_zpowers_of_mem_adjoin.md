@@ -46,7 +46,7 @@ content_hash: cf775ffd3aca
 ## 1 · `mem_span_range_zpowers_of_mem_adjoin` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ffdae6dcec01 noted=ffdae6dcec01 -->

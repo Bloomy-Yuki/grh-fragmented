@@ -48,15 +48,15 @@ content_hash: c7df350a40bb
 - [`mulMu_thickeningProj`](29-mulMu_thickeningProj-and-1-more.md#frag-6f60e315)
 
 **Used by:**
-- [`pairAlg`](../Map.lean/08-pairAlg.md#frag-a1174d6e) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`thickeningOver.oneSubMu`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/04-thickeningOver.oneSubMu.md#frag-aa30196e) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`pairAlg`](../Map.lean/08-pairAlg.md#frag-a1174d6e) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-d989e4ea"></a>
 ## 1 · `map_mulMu` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aa389319b4bb noted=aa389319b4bb -->

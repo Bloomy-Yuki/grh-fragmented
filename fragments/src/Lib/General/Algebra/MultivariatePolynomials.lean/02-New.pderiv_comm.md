@@ -38,15 +38,15 @@ content_hash: be199917d7ff
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.Fischer.fockLaplacian_eq_zero_of_pderiv_eq_zero`](../../../DiscreteSeries/Theta/LocalCorrespondence.lean/15-New.Fischer.fockLaplacian_eq_zero_of_pderiv_eq_zero.md#frag-0fecd0c8) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`Fock.raiseOp_comm`](../../../DiscreteSeries/Theta/FockDualPair.lean/02-Fock.raiseOp_comm.md#frag-285c9768) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
-- [`DiscreteSeries.inner_polarisation_eq_zero`](../../../DiscreteSeries/Theta/FockJointHarmonics.lean/10-DiscreteSeries.inner_polarisation_eq_zero.md#frag-4a1436f3) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
 - [`Fock.lowerOp_comm`](../../../DiscreteSeries/Theta/FockDualPair.lean/03-Fock.lowerOp_comm.md#frag-9bea48ca) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
-- [`polyMatrixCoeff_eq_holMinorsPi_mul_conj`](../../../SiegelWeil/Reproduction.lean/04-polyMatrixCoeff_eq_holMinorsPi_mul_conj.md#frag-a093012b) · `src/Lib/SiegelWeil/Reproduction.lean`
+- [`Fock.lowerOp_raiseOp`](../../../DiscreteSeries/Theta/FockDualPair.lean/04-Fock.lowerOp_raiseOp.md#frag-e654c178) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`DiscreteSeries.inner_polarisation_eq_zero`](../../../DiscreteSeries/Theta/FockJointHarmonics.lean/10-DiscreteSeries.inner_polarisation_eq_zero.md#frag-4a1436f3) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
 - [`IsLayering.isKHighest_and_isTermwiseHarmonic`](../../../DiscreteSeries/Theta/LocalCorrespondence.lean/06-IsLayering.isKHighest_and_isTermwiseHarmonic.md#frag-a3793f5c) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`New.Fischer.fockLaplacian_eq_zero_of_pderiv_eq_zero`](../../../DiscreteSeries/Theta/LocalCorrespondence.lean/15-New.Fischer.fockLaplacian_eq_zero_of_pderiv_eq_zero.md#frag-0fecd0c8) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`polyMatrixCoeff_eq_holMinorsPi_mul_conj`](../../../SiegelWeil/Reproduction.lean/04-polyMatrixCoeff_eq_holMinorsPi_mul_conj.md#frag-a093012b) · `src/Lib/SiegelWeil/Reproduction.lean`
 - [`harmonic_induction`](../../../Weil/Fock/OscillatorPair.lean/07-harmonic_induction.md#frag-a950e37f) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 - [`fockMatrixCoeff_eq_fockInner`](../../../Weil/Fock/OscillatorPair.lean/11-fockMatrixCoeff_eq_fockInner.md#frag-c9ef8f9a) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`Fock.lowerOp_raiseOp`](../../../DiscreteSeries/Theta/FockDualPair.lean/04-Fock.lowerOp_raiseOp.md#frag-e654c178) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-a2766553"></a>

@@ -40,21 +40,21 @@ content_hash: d4bc7ee1c580
 - [`permArray`](../Basic.lean/07-hookNumber-and-7-more.md#frag-be8f623e) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`mem_holomorphicData_of_highestVector`](../../../Weil/DualPair/HolomorphicData.lean/04-mem_holomorphicData_of_highestVector.md#frag-0f6392af) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 - [`IsHCParam.gramForm_conjWeylRep_eq_dsCoeff`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/24-IsHCParam.gramForm_conjWeylRep_eq_dsCoeff.md#frag-5f0fc4dd) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`exists_isDualPairing_of_isHCParam`](../../Dual.lean/41-exists_isDualPairing_of_isHCParam.md#frag-66febdd1) · `src/Lib/GLn/Dual.lean`
-- [`normalizedDescent_eq_smul_star_lift_swap`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/55-normalizedDescent_eq_smul_star_lift_swap.md#frag-8c8b5b15) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`New.exists_lift_ofAlgForm_eq_smul`](../../../Weil/CompactLift/DefiniteThetaLift.lean/05-New.exists_lift_ofAlgForm_eq_smul.md#frag-96d89f4a) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
+- [`mem_holomorphicData_of_highestVector`](../../../Weil/DualPair/HolomorphicData.lean/04-mem_holomorphicData_of_highestVector.md#frag-0f6392af) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
+- [`DescentPair.thetaLift`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/06-DescentPair.thetaLift.md#frag-f3106f31) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.ofAlgForm_vectorKernelForm`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/15-DescentPair.ofAlgForm_vectorKernelForm.md#frag-97a838ab) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`exists_unitary_schur_rep`](../../../../New/Spanning/Bessel/FillingData.lean/04-exists_unitary_schur_rep.md#frag-bad1abd7) · `src/New/Spanning/Bessel/FillingData.lean`
-- [`DescentPair.thetaLift`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/06-DescentPair.thetaLift.md#frag-f3106f31) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`normalizedDescent_eq_smul_star_lift_swap`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/55-normalizedDescent_eq_smul_star_lift_swap.md#frag-8c8b5b15) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-9f1d462a"></a>
 ## 1 · `star_highestVector` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5e870e7dfd6b noted=5e870e7dfd6b -->

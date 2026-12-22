@@ -39,19 +39,19 @@ content_hash: 7b69195f44ef
 - [`structureMap`](03-affineSpace-and-9-more.md#frag-f9a36040)
 
 **Used by:**
-- [`New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/26-New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup.md#frag-09ceecf2) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`exists_diagonal_pointClass`](../../../Cohomology/Hodge/FixedPointFormula.lean/21-exists_diagonal_pointClass.md#frag-274033e2) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`mem_offPoints_iff`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/04-mem_offPoints_iff.md#frag-601ef851) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/25-New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne.md#frag-69f555d7) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`New.Variety.map_pointClass_eq_sum_of_injective`](../../../Cohomology/PointClass/LinearIndependence.lean/14-New.Variety.map_pointClass_eq_sum_of_injective.md#frag-d0274bd0) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`New.Variety.exists_map_separating_class`](../../../Cohomology/PointClass/LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/25-New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne.md#frag-69f555d7) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/26-New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup.md#frag-09ceecf2) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 <!-- /frag:links -->
 
 <a id="frag-f5aad43c"></a>
 ## 1 · `map_map_structureMap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=063f0c5f4e0a noted=063f0c5f4e0a -->

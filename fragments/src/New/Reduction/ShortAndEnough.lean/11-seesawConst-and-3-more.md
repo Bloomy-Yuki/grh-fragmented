@@ -56,16 +56,16 @@ Here $\mathcal{P}$ is the Poincaré map, $e_0$ the projection to the good part, 
 
 **Used by:**
 - [`exists_lowerChain_poincare_eq`](14-exists_lowerChain_poincare_eq.md#frag-cff6c078)
-- [`normalizedPoincare_mem_integralVectors`](18-normalizedPoincare_mem_integralVectors.md#frag-5d89f66d)
-- [`span_short_integralRamified_eq_top`](16-span_short_integralRamified_eq_top.md#frag-60945be7)
-- [`range_normalizedPoincare`](21-range_normalizedPoincare.md#frag-714bbaa7)
 - [`coe_normalizedPoincare`](12-coe_normalizedPoincare.md#frag-dbaef752)
+- [`span_short_integralRamified_eq_top`](16-span_short_integralRamified_eq_top.md#frag-60945be7)
+- [`normalizedPoincare_mem_integralVectors`](18-normalizedPoincare_mem_integralVectors.md#frag-5d89f66d)
+- [`range_normalizedPoincare`](21-range_normalizedPoincare.md#frag-714bbaa7)
 - [`normSqAt_normalizedPoincare`](15-normSqAt_normalizedPoincare.md#frag-21c8367a)
 - [`star_inequality`](../MainInequality.lean/02-star_inequality.md#frag-01ce88ed) · `src/New/Reduction/MainInequality.lean`
-- [`exists_le_finrank_iSup_range_normalizedPoincare`](24-exists_le_finrank_iSup_range_normalizedPoincare.md#frag-46a6d043)
-- [`indexLe_normalizedPoincare`](20-indexLe_normalizedPoincare.md#frag-935cf12a)
-- [`enough_forms`](25-enough_forms.md#frag-b480b736)
 - [`indexLe_of_mem_image_normalizedPoincare`](19-indexLe_of_mem_image_normalizedPoincare.md#frag-ca21031b)
+- [`indexLe_normalizedPoincare`](20-indexLe_normalizedPoincare.md#frag-935cf12a)
+- [`exists_le_finrank_iSup_range_normalizedPoincare`](24-exists_le_finrank_iSup_range_normalizedPoincare.md#frag-46a6d043)
+- [`enough_forms`](25-enough_forms.md#frag-b480b736)
 <!-- /frag:links -->
 
 <a id="frag-14ecd268"></a>

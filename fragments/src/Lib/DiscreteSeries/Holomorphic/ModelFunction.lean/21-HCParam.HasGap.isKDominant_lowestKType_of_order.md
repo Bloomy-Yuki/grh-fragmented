@@ -44,15 +44,15 @@ content_hash: c3ee174c5476
 - [`HCParam.HasGap.isKDominant_lowestKType`](../../FlenstedJensen/CasimirEigenfunction.lean/08-HCParam.HasGap.isKDominant_lowestKType.md#frag-afac8021) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 
 **Used by:**
-- [`dsCoeff_eq_holMinors_lowestKType`](24-dsCoeff_eq_holMinors_lowestKType.md#frag-f1267663)
 - [`eventually_flenstedJensen_eq_holMinors_of_mem_blockDiagAlg`](23-eventually_flenstedJensen_eq_holMinors_of_mem_blockDiagAlg.md#frag-f1bcafe5)
+- [`dsCoeff_eq_holMinors_lowestKType`](24-dsCoeff_eq_holMinors_lowestKType.md#frag-f1267663)
 <!-- /frag:links -->
 
 <a id="frag-5781258a"></a>
 ## 1 · `HCParam.HasGap.isKDominant_lowestKType_of_order` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a2ec6bf0ec1d noted=a2ec6bf0ec1d -->

@@ -50,7 +50,7 @@
 | 38 | [`normalizedShift_prod_comp_of_mem_lattice`](38-normalizedShift_prod_comp_of_mem_lattice.md) | lemma | 883–910 | — | — | ⬜ | *not described yet* |
 | 39 | [`exists_isResolutionProduct_of_isTightFrame`](39-exists_isResolutionProduct_of_isTightFrame.md) | lemma | 913–1001 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PAdicGauge.lean](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/README.md) · [ChowlaSelberg.lean](../../../../Lib/CM/ChowlaSelberg.lean/README.md) · [HolomorphicFamilies.lean](../../../../Lib/Shimura/Uniformisation/HolomorphicFamilies.lean/README.md) · [FourierInversion.lean](../../../../Lib/Weil/Construction/FourierInversion.lean/README.md) · [WeilData.lean](../../Field/WeilData.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/README.md) · [`src/Lib/CM/ChowlaSelberg.lean`](../../../../Lib/CM/ChowlaSelberg.lean/README.md) · [`src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`](../../../../Lib/Shimura/Uniformisation/HolomorphicFamilies.lean/README.md) · [`src/Lib/Weil/Construction/FourierInversion.lean`](../../../../Lib/Weil/Construction/FourierInversion.lean/README.md) · [`src/New/Derivatives/Field/WeilData.lean`](../../Field/WeilData.lean/README.md)
 
-**Used by files:** [ThetaProducts.lean](../../FormalGroup/ThetaProducts.lean/README.md) · [IntegralVacuum.lean](../IntegralVacuum.lean/README.md)
+**Used by files:** [`src/New/Derivatives/FormalGroup/ThetaProducts.lean`](../../FormalGroup/ThetaProducts.lean/README.md) · [`src/New/Derivatives/Vacuum/IntegralVacuum.lean`](../IntegralVacuum.lean/README.md)
 <!-- /frag:index -->

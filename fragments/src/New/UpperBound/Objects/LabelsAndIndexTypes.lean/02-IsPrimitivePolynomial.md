@@ -39,28 +39,28 @@ content_hash: 9a18b275c67d
 - [`IsLabel`](../../../../Lib/LocalGL/Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 
 **Used by:**
-- [`IsPrimitivePolynomial.scaleRoots`](04-IsPrimitivePolynomial.scaleRoots.md#frag-0a4651b1)
 - [`isLiftSetting_descentPair`](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/03-isLiftSetting_descentPair.md#frag-26b3ecce) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`IsPrimitivePolynomial.two_le_card_pow`](03-IsPrimitivePolynomial.two_le_card_pow.md#frag-3d7c4605)
 - [`IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynomial`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/11-IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynom.md#frag-43f3ad3b) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots_and_exists_pow_eq`](07-IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots_and_exists.md#frag-6f7cc622)
-- [`IsLiftSetting`](../../../Congruences/GaloisRepresentations/SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`New.card_not_primitive_mul_le`](../../../Spanning/MainTerm/BadTypes.lean/05-New.card_not_primitive_mul_le.md#frag-8df781ee) · `src/New/Spanning/MainTerm/BadTypes.lean`
-- [`New.totient_le_mul_card_isPrimitivePolynomial`](../../../Spanning/MainTerm/BadTypes.lean/03-New.totient_le_mul_card_isPrimitivePolynomial.md#frag-93c75eea) · `src/New/Spanning/MainTerm/BadTypes.lean`
-- [`mem_goodTuples`](11-mem_goodTuples.md#frag-940ee384)
-- [`IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots`](06-IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots.md#frag-9d294574)
-- [`New.re_coeff_one_sub_sum_tupleIdem_le`](../../../Spanning/MainTerm/BadTypes.lean/07-New.re_coeff_one_sub_sum_tupleIdem_le.md#frag-a7700a4a) · `src/New/Spanning/MainTerm/BadTypes.lean`
-- [`goodTuples`](10-goodTuples.md#frag-ae96b52a)
-- [`IsPrimitivePolynomial.pow_geom_sum_eq_prod_aroots`](05-IsPrimitivePolynomial.pow_geom_sum_eq_prod_aroots.md#frag-d927f9d8)
-- [`exists_isPrimitivePolynomial`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/02-exists_isPrimitivePolynomial.md#frag-e3e118eb) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`IsLiftSetting.exists_isCommonRootPower`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/13-IsLiftSetting.exists_isCommonRootPower.md#frag-ff5a8c4a) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsLiftSetting`](../../../Congruences/GaloisRepresentations/SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`New.totient_le_mul_card_isPrimitivePolynomial`](../../../Spanning/MainTerm/BadTypes.lean/03-New.totient_le_mul_card_isPrimitivePolynomial.md#frag-b6e8bea9) · `src/New/Spanning/MainTerm/BadTypes.lean`
+- [`New.card_not_primitive_mul_le`](../../../Spanning/MainTerm/BadTypes.lean/05-New.card_not_primitive_mul_le.md#frag-e5122502) · `src/New/Spanning/MainTerm/BadTypes.lean`
+- [`New.re_coeff_one_sub_sum_tupleIdem_le`](../../../Spanning/MainTerm/BadTypes.lean/07-New.re_coeff_one_sub_sum_tupleIdem_le.md#frag-a7700a4a) · `src/New/Spanning/MainTerm/BadTypes.lean`
+- [`exists_isPrimitivePolynomial`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/02-exists_isPrimitivePolynomial.md#frag-e3e118eb) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`IsPrimitivePolynomial.two_le_card_pow`](03-IsPrimitivePolynomial.two_le_card_pow.md#frag-3d7c4605)
+- [`IsPrimitivePolynomial.scaleRoots`](04-IsPrimitivePolynomial.scaleRoots.md#frag-0a4651b1)
+- [`IsPrimitivePolynomial.pow_geom_sum_eq_prod_aroots`](05-IsPrimitivePolynomial.pow_geom_sum_eq_prod_aroots.md#frag-d927f9d8)
+- [`IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots`](06-IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots.md#frag-9d294574)
+- [`IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots_and_exists_pow_eq`](07-IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots_and_exists.md#frag-6f7cc622)
+- [`goodTuples`](10-goodTuples.md#frag-ae96b52a)
+- [`mem_goodTuples`](11-mem_goodTuples.md#frag-940ee384)
 <!-- /frag:links -->
 
 <a id="frag-bbc82503"></a>
 ## 1 · `IsPrimitivePolynomial` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cbd03490cc88 noted=cbd03490cc88 -->

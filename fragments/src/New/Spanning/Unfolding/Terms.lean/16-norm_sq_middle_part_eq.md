@@ -52,7 +52,7 @@ content_hash: 2e483d00052e
 ## 1 · `norm_sq_middle_part_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1b989f443464 noted=1b989f443464 -->

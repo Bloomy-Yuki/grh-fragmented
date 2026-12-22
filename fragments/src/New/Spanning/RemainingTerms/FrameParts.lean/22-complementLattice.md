@@ -44,7 +44,7 @@ content_hash: 0e25f70e88de
 - [`gram_classCoordX₀`](../BorderedDeterminant.lean/09-gram_classCoordX0.md#frag-11a7715d) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 
 **Used by:**
-- [`submoduleIndex_smul_complementLattice`, `coe_mem_complementLattice`](23-coe_mem_complementLattice-and-1-more.md#frag-d31f4276)
+- [`coe_mem_complementLattice`, `submoduleIndex_smul_complementLattice`](23-coe_mem_complementLattice-and-1-more.md#frag-da5fba8f)
 - [`IsFrameSet.encard_le_of_conjTranspose_mul_eq`](../FramesOverLattice.lean/15-IsFrameSet.encard_le_of_conjTranspose_mul_eq.md#frag-fe722f7a) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 0e25f70e88de
 ## 1 · `complementLattice` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e513c107c65 noted=7e513c107c65 -->

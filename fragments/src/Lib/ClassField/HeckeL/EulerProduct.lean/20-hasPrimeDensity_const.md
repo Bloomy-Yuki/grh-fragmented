@@ -44,12 +44,12 @@ content_hash: c3a3b77de816
 - [`HasPrimeDensity.sum`](18-HasPrimeDensity.sum.md#frag-c563dbe2)
 
 **Used by:**
-- [`New.frequently_prime_uniformizer_div_mem_of_adeleNorm_mem`](../../Global/AlbertBrauerHasseNoether.lean/15-New.frequently_prime_uniformizer_div_mem_of_adeleNorm_mem.md#frag-224285cf) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`New.exists_hasPrimeDensity_addChar_uniformizer`](../../Global/AlbertBrauerHasseNoether.lean/11-New.exists_hasPrimeDensity_addChar_uniformizer.md#frag-46691d6d) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`hasPrimeDensity_card_degree_one`](22-hasPrimeDensity_card_degree_one.md#frag-5ce3e311)
+- [`New.frequently_prime_uniformizer_div_mem_of_adeleNorm_mem`](../../Global/AlbertBrauerHasseNoether.lean/15-New.frequently_prime_uniformizer_div_mem_of_adeleNorm_mem.md#frag-224285cf) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`artinMap_surjective`](../../Global/NormTheorems.lean/03-artinMap_surjective.md#frag-e091d257) · `src/Lib/ClassField/Global/NormTheorems.lean`
 - [`eulerProd_ne_zero`](../ContinuationAtOne.lean/31-eulerProd_ne_zero.md#frag-7f3671d7) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
 - [`frequently_prime_q`](21-frequently_prime_q.md#frag-cd1dbbf0)
-- [`artinMap_surjective`](../../Global/NormTheorems.lean/03-artinMap_surjective.md#frag-e091d257) · `src/Lib/ClassField/Global/NormTheorems.lean`
+- [`hasPrimeDensity_card_degree_one`](22-hasPrimeDensity_card_degree_one.md#frag-5ce3e311)
 <!-- /frag:links -->
 
 <a id="frag-54fe3e4f"></a>

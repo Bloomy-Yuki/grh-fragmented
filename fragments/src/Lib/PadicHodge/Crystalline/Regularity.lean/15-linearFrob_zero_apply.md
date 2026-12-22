@@ -45,8 +45,8 @@ content_hash: 59463bd28a9a
 - [`tensorAction_gp_eq_tensorAction_frobGal`](12-IsAdmissible.of_jointly_injective-and-1-more.md#frag-3947c71d)
 
 **Used by:**
-- [`IsCrystalline.linearFrob_eq_one`](22-IsCrystalline.linearFrob_eq_one.md#frag-34847d14)
 - [`linearFrob_pow`](17-linearFrob_pow.md#frag-847409fa)
+- [`IsCrystalline.linearFrob_eq_one`](22-IsCrystalline.linearFrob_eq_one.md#frag-34847d14)
 - [`IsPotentiallyCrystalline.eventually_linearFrob_eq_one`](23-IsPotentiallyCrystalline.eventually_linearFrob_eq_one.md#frag-8aa468ac)
 - [`New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia_fixes`](28-New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia.md#frag-b5d33ca9)
 <!-- /frag:links -->
@@ -55,7 +55,7 @@ content_hash: 59463bd28a9a
 ## 1 · `linearFrob_zero_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8c19b8ce9949 noted=8c19b8ce9949 -->

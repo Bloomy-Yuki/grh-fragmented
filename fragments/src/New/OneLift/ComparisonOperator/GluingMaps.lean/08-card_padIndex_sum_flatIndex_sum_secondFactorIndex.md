@@ -53,7 +53,7 @@ content_hash: db209be70de6
 ## 1 · `card_padIndex_sum_flatIndex_sum_secondFactorIndex` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=493551920de3 noted=493551920de3 -->

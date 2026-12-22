@@ -47,10 +47,10 @@ content_hash: 67da7ebdffd3
 **Used by:**
 - [`asAlgebraHom_offRep_apply`](06-asAlgebraHom_offRep_apply.md#frag-2b4adc10)
 - [`mem_levelSpace_cutLevel_iff`](08-mem_levelSpace_cutLevel_iff.md#frag-d8c97494)
-- [`meanAt`](16-meanAt.md#frag-84570b53)
 - [`localAction`](11-localAction.md#frag-cc5664c1)
-- [`commute_offAction_localAction`](13-commute_offAction_localAction.md#frag-8b4e6116)
+- [`meanAt`](16-meanAt.md#frag-84570b53)
 - [`offAction`](10-offAction.md#frag-9de24d9e)
+- [`commute_offAction_localAction`](13-commute_offAction_localAction.md#frag-8b4e6116)
 <!-- /frag:links -->
 
 <a id="frag-c77b3a7d"></a>

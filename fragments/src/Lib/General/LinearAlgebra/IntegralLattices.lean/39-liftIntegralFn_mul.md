@@ -41,8 +41,8 @@ content_hash: 76dcae9e6651
 - [`liftIntegralFn_map_subtype`, `liftIntegralFn_of_not_isIntMatrix`](36-liftIntegralFn_map_subtype-and-2-more.md#frag-2b4a72b2)
 
 **Used by:**
-- [`liftFn_comp_mul`](../../../../New/UpperBound/Objects/LiftLawsModuloN.lean/19-liftFn_comp_mul-and-1-more.md#frag-61fa783e) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 - [`pairWeil_modDatum_stdLevel`](../../../Weil/DualPair/KernelLaws.lean/09-pairWeil_modDatum_stdLevel.md#frag-860d28c1) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`liftFn_comp_mul`](../../../../New/UpperBound/Objects/LiftLawsModuloN.lean/19-liftFn_comp_mul-and-1-more.md#frag-61fa783e) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 <!-- /frag:links -->
 
 <a id="frag-ab2d75e1"></a>

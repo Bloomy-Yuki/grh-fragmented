@@ -40,14 +40,14 @@ content_hash: 7fb534d8e79e
 - [`intGL.map`](../../../General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`apply_sum_colVector`](13-apply_sum_colVector.md#frag-4c5b159b)
-- [`apply_eq_of_residueCol_eq`](07-apply_eq_of_residueCol_eq.md#frag-587e5d95)
 - [`reduceParahoric_mulVec_residueCol`](06-reduceParahoric_mulVec_residueCol.md#frag-61852d0a)
-- [`apply_colVector`](12-apply_colVector.md#frag-6e17919a)
+- [`apply_eq_of_residueCol_eq`](07-apply_eq_of_residueCol_eq.md#frag-587e5d95)
 - [`map_colVector_eq_sum`](11-map_colVector_eq_sum.md#frag-86c7efa5)
+- [`apply_colVector`](12-apply_colVector.md#frag-6e17919a)
+- [`apply_sum_colVector`](13-apply_sum_colVector.md#frag-efee8a30)
 - [`exists_compactMean_and_swap_eq_sum`](14-exists_compactMean_and_swap_eq_sum.md#frag-b1fdb97a)
-- [`colVector_residueCol`, `colVector_eq_zero_of_not_exists`](09-colVector_residueCol-and-1-more.md#frag-2a467d16)
 - [`colVector`](08-colVector.md#frag-8063efb5)
+- [`colVector_residueCol`, `colVector_eq_zero_of_not_exists`](09-colVector_residueCol-and-1-more.md#frag-2a467d16)
 <!-- /frag:links -->
 
 <a id="frag-4077911b"></a>

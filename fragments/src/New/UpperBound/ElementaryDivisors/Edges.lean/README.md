@@ -52,7 +52,7 @@
 | 40 | [`allEdgesForms_le_defectConditions`](40-allEdgesForms_le_defectConditions.md) | lemma | 825–836 | — | — | ⬜ | *not described yet* |
 | 41 | [`IsEdgePairing.pow_dvd_pairing_letterRep`](41-IsEdgePairing.pow_dvd_pairing_letterRep.md) | lemma | 839–871 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HermiteForm.lean](../../../../Lib/General/LinearAlgebra/HermiteForm.lean/README.md) · [HallAlgebra.lean](../../../../Lib/LocalGL/Green/HallAlgebra.lean/README.md) · [InvariantAverage.lean](../InvariantAverage.lean/README.md) · [RootLemma.lean](../RootLemma.lean/README.md)
+**Uses files:** [`src/Lib/General/LinearAlgebra/HermiteForm.lean`](../../../../Lib/General/LinearAlgebra/HermiteForm.lean/README.md) · [`src/Lib/LocalGL/Green/HallAlgebra.lean`](../../../../Lib/LocalGL/Green/HallAlgebra.lean/README.md) · [`src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`](../InvariantAverage.lean/README.md) · [`src/New/UpperBound/ElementaryDivisors/RootLemma.lean`](../RootLemma.lean/README.md)
 
-**Used by files:** [AveragingMap.lean](../AveragingMap.lean/README.md)
+**Used by files:** [`src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`](../AveragingMap.lean/README.md)
 <!-- /frag:index -->

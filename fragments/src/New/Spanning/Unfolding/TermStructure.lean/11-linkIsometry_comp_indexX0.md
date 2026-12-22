@@ -54,7 +54,7 @@ content_hash: 8fb9c099f8a7
 ## 1 · `linkIsometry_comp_indexX₀` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8ea63d3ea285 noted=8ea63d3ea285 -->

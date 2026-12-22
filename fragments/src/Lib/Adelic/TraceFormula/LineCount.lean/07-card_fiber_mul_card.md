@@ -38,15 +38,15 @@ content_hash: 050b512a7f03
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`card_forms_taking_one_at_two_vectors_mul_sq`](09-card_forms_taking_one_at_two_vectors_mul_sq.md#frag-cf878dc8)
 - [`card_forms_missing_line`](08-card_forms_missing_line.md#frag-f9275528)
+- [`card_forms_taking_one_at_two_vectors_mul_sq`](09-card_forms_taking_one_at_two_vectors_mul_sq.md#frag-cf878dc8)
 <!-- /frag:links -->
 
 <a id="frag-34f033e2"></a>
 ## 1 · `card_fiber_mul_card` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=58d7ae3c7300 noted=58d7ae3c7300 -->

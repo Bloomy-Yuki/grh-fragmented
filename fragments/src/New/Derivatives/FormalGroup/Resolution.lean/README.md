@@ -25,7 +25,7 @@
 | 13 | [`rescale_mem_multiSeriesRing`](13-rescale_mem_multiSeriesRing.md) | lemma | 229–250 | — | — | ⬜ | *not described yet* |
 | 14 | [`pderiv_mem_multiSeriesRing`](14-pderiv_mem_multiSeriesRing.md) | lemma | 253–277 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LogTheta.lean](../../../../Lib/CM/Integrality/LogTheta.lean/README.md) · [ThetaJets.lean](../../../../Lib/Weil/Construction/ThetaJets.lean/README.md)
+**Uses files:** [`src/Lib/CM/Integrality/LogTheta.lean`](../../../../Lib/CM/Integrality/LogTheta.lean/README.md) · [`src/Lib/Weil/Construction/ThetaJets.lean`](../../../../Lib/Weil/Construction/ThetaJets.lean/README.md)
 
-**Used by files:** [ThetaProducts.lean](../ThetaProducts.lean/README.md) · [JetIntegrality.lean](../../Vacuum/JetIntegrality.lean/README.md) · [Scale.lean](../../Vacuum/Scale.lean/README.md)
+**Used by files:** [`src/New/Derivatives/FormalGroup/ThetaProducts.lean`](../ThetaProducts.lean/README.md) · [`src/New/Derivatives/Vacuum/JetIntegrality.lean`](../../Vacuum/JetIntegrality.lean/README.md) · [`src/New/Derivatives/Vacuum/Scale.lean`](../../Vacuum/Scale.lean/README.md)
 <!-- /frag:index -->

@@ -40,26 +40,26 @@ content_hash: f44d9b8af944
 - [`exists_toGalPlus_eq_ite`](07-exists_toGalPlus_eq_ite.md#frag-b8f70751)
 
 **Used by:**
-- [`cyclotomicPlus_eq_one_of_mem_inertiaAbove`, `cyclotomicPlus_apply`](15-cyclotomicPlus_apply-and-3-more.md#frag-063187a5)
+- [`toGalPlus_ofGalPlus`, `toGalPlus_ofGalPlus_of_mem`, `toGalPlus_ofGalPlus_of_notMem`, `ofGalPlus_toGalPlus`](09-toGalPlus_ofGalPlus-and-3-more.md#frag-34186c83)
 - [`continuous_ofGalPlus`](10-continuous_ofGalPlus.md#frag-08cadd4e)
-- [`comp_ofGalPlus_mem_Z1`](33-comp_ofGalPlus_mem_Z1.md#frag-16db78cb)
-- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d)
-- [`inertiaGroup_le_range_toGalPlus`](12-inertiaGroup_le_range_toGalPlus.md#frag-1c925ea0)
-- [`toGalPlus_ofGalPlus_of_mem`, `toGalPlus_ofGalPlus`, `toGalPlus_ofGalPlus_of_notMem`, `ofGalPlus_toGalPlus`](09-toGalPlus_ofGalPlus-and-3-more.md#frag-2d865776)
 - [`ofGalPlus_mul_eq_or`](11-ofGalPlus_mul_eq_or.md#frag-34bf070d)
-- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
-- [`cyclotomicPlus`](14-cyclotomicPlus.md#frag-a8140993)
+- [`inertiaGroup_le_range_toGalPlus`](12-inertiaGroup_le_range_toGalPlus.md#frag-1c925ea0)
 - [`ofGalPlus_mem_inertiaAbove`](13-ofGalPlus_mem_inertiaAbove.md#frag-abd8747e)
+- [`cyclotomicPlus`](14-cyclotomicPlus.md#frag-a8140993)
+- [`cyclotomicPlus_apply`, `cyclotomicPlus_eq_one_of_mem_inertiaAbove`](15-cyclotomicPlus_apply-and-3-more.md#frag-e0a462e4)
+- [`cyclotomicPlusMod_apply`](19-cyclotomicPlusMod_apply-and-2-more.md#frag-f5d7ac69)
+- [`comp_ofGalPlus_mem_Z1`](33-comp_ofGalPlus_mem_Z1.md#frag-16db78cb)
+- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-949f0c32)
 - [`IsKummerMap.sum_eq_zero`](36-IsKummerMap.sum_eq_zero.md#frag-bec0046a)
 - [`exists_apply_eq_nsmul_of_mem_evenClasses`](38-exists_apply_eq_nsmul_of_mem_evenClasses.md#frag-e832409b)
-- [`cyclotomicPlusMod_apply`](19-cyclotomicPlusMod_apply-and-2-more.md#frag-f5d7ac69)
+- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
 <!-- /frag:links -->
 
 <a id="frag-87840b15"></a>
 ## 1 · `ofGalPlus` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dcb06485096b noted=dcb06485096b -->

@@ -41,19 +41,19 @@ content_hash: 1e0ed3e88eec
 - [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 
 **Used by:**
-- [`reduceGL_liftMatrix_updateCol`, `col_reduceGL_liftMatrix_updateCol`, `reduceGL_liftMatrix_updateRow`](18-reduceGL_liftMatrix_updateRow-and-2-more.md#frag-1c84e548)
-- [`sphericalMeanElement`](24-lineHecke-and-6-more.md#frag-30a0aa3f)
-- [`lineLower_eq_sum`](34-lineLower_eq_sum.md#frag-3a756ed6)
-- [`lowerCosetRep_mem_doubleCoset`](20-lowerCosetRep_mem_doubleCoset.md#frag-6d0100ca)
-- [`lowerCosetRep_inv_mul_mem_lineStabilizer_iff`](23-lowerCosetRep_inv_mul_mem_lineStabilizer_iff.md#frag-7cd069dd)
-- [`reduceGL_liftMatrix_val`, `reduceGL_liftMatrix`](16-reduceGL_liftMatrix-and-1-more.md#frag-838e27f1)
-- [`lineRaise_eq_sum`](33-lineRaise_eq_sum.md#frag-9b56f469)
+- [`reduceGL_liftMatrix`, `reduceGL_liftMatrix_val`](16-reduceGL_liftMatrix-and-1-more.md#frag-d0259c66)
+- [`raiseCosetRep`, `lowerCosetRep`](17-raiseCosetRep-and-1-more.md#frag-de0fe070)
+- [`reduceGL_liftMatrix_updateRow`, `reduceGL_liftMatrix_updateCol`, `col_reduceGL_liftMatrix_updateCol`](18-reduceGL_liftMatrix_updateRow-and-2-more.md#frag-650f7da2)
 - [`raiseCosetRep_mem_doubleCoset`](19-raiseCosetRep_mem_doubleCoset.md#frag-a2755da9)
-- [`sphericalMean_mem`](31-sphericalMean_mem.md#frag-aec856c2)
-- [`lowerCosetRep`, `raiseCosetRep`](17-raiseCosetRep-and-1-more.md#frag-b2c887a5)
+- [`lowerCosetRep_mem_doubleCoset`](20-lowerCosetRep_mem_doubleCoset.md#frag-6d0100ca)
 - [`raiseCosetRep_inv_mul_mem_lineStabilizer_iff`](22-raiseCosetRep_inv_mul_mem_lineStabilizer_iff.md#frag-b4077443)
+- [`lowerCosetRep_inv_mul_mem_lineStabilizer_iff`](23-lowerCosetRep_inv_mul_mem_lineStabilizer_iff.md#frag-7cd069dd)
+- [`sphericalMeanElement`](24-lineHecke-and-6-more.md#frag-30a0aa3f)
 - [`apply_liftMatrix_eq`, `sphericalMean_apply`](30-apply_liftMatrix_eq-and-2-more.md#frag-c61f2a11)
+- [`sphericalMean_mem`](31-sphericalMean_mem.md#frag-aec856c2)
 - [`sphericalMean_apply_translate`](32-sphericalMean_apply_translate.md#frag-d1de46c8)
+- [`lineRaise_eq_sum`](33-lineRaise_eq_sum.md#frag-9b56f469)
+- [`lineLower_eq_sum`](34-lineLower_eq_sum.md#frag-3a756ed6)
 - [`raiseCosetRep_apply_lineLower`](35-raiseCosetRep_apply_lineLower.md#frag-d3b8a934)
 <!-- /frag:links -->
 
@@ -61,7 +61,7 @@ content_hash: 1e0ed3e88eec
 ## 1 · `liftMatrix` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=15aa30dda53e noted=15aa30dda53e -->

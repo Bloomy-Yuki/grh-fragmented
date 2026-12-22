@@ -39,8 +39,8 @@ content_hash: bc51db087493
 - [`entireL`](../../General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-7fc41bb9) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
-- [`LSeries_lambdaKResidueClass_eq_add_logDerivMean`](../../../New/Reduction/Zeros/PrimeError.lean/15-LSeries_lambdaKResidueClass_eq_add_logDerivMean.md#frag-281ece85) · `src/New/Reduction/Zeros/PrimeError.lean`
 - [`New.hasSum_residueClass_one`](../Primes.lean/09-New.hasSum_residueClass_one.md#frag-93666a1a) · `src/Lib/Analytic/Primes.lean`
+- [`LSeries_lambdaKResidueClass_eq_add_logDerivMean`](../../../New/Reduction/Zeros/PrimeError.lean/15-LSeries_lambdaKResidueClass_eq_add_logDerivMean.md#frag-281ece85) · `src/New/Reduction/Zeros/PrimeError.lean`
 <!-- /frag:links -->
 
 <a id="frag-c4349639"></a>

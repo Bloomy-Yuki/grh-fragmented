@@ -46,15 +46,15 @@ content_hash: 784a69303dc0
 - [`New.Filling.exists_mul_eq_of_col_mem_range`](../../../General/LinearAlgebra/IntegralLattices.lean/03-New.Filling.exists_mul_eq_of_col_mem_range.md#frag-0d1f07ba) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`New.SiegelWeil.siegel_weil_one_vector`](../../OneVector/SiegelClassSum.lean/05-New.SiegelWeil.siegel_weil_one_vector.md#frag-0bc9744e) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`norm_zeroTerm_parabolic_mul`](24-norm_zeroTerm_parabolic_mul.md#frag-0f5fde97)
-- [`zeroTerm_doubleDatum_rho`](../../RallisInner/Doubling.lean/12-zeroTerm_doubleDatum_rho.md#frag-20c485ea) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`zeroTerm_lagrangian_isometrySplitting_comp`](15-zeroTerm_lagrangian_isometrySplitting_comp.md#frag-35878cea)
-- [`zeroTerm_graphSplitting`](../../RallisInner/Doubling.lean/11-zeroTerm_graphSplitting.md#frag-45800bc5) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`New.SiegelWeil.zeroTerm_shearSplitting`](../../OneVector/SiegelClassSum.lean/04-New.SiegelWeil.zeroTerm_shearSplitting.md#frag-55807b8b) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`New.SiegelWeil.exists_zeroTerm_transferPoint_eq`](36-New.SiegelWeil.exists_zeroTerm_transferPoint_eq.md#frag-6a91f151)
-- [`norm_zeroTerm_vacElem_pos`](26-norm_zeroTerm_vacElem_pos.md#frag-760df7b8)
 - [`exists_lagrangian_equiv_containing`](18-exists_lagrangian_equiv_containing.md#frag-8e3a79c9)
+- [`norm_zeroTerm_parabolic_mul`](24-norm_zeroTerm_parabolic_mul.md#frag-0f5fde97)
+- [`norm_zeroTerm_vacElem_pos`](26-norm_zeroTerm_vacElem_pos.md#frag-760df7b8)
+- [`New.SiegelWeil.exists_zeroTerm_transferPoint_eq`](36-New.SiegelWeil.exists_zeroTerm_transferPoint_eq.md#frag-6a91f151)
+- [`New.SiegelWeil.zeroTerm_shearSplitting`](../../OneVector/SiegelClassSum.lean/04-New.SiegelWeil.zeroTerm_shearSplitting.md#frag-55807b8b) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`New.SiegelWeil.siegel_weil_one_vector`](../../OneVector/SiegelClassSum.lean/05-New.SiegelWeil.siegel_weil_one_vector.md#frag-0bc9744e) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`zeroTerm_graphSplitting`](../../RallisInner/Doubling.lean/11-zeroTerm_graphSplitting.md#frag-45800bc5) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`zeroTerm_doubleDatum_rho`](../../RallisInner/Doubling.lean/12-zeroTerm_doubleDatum_rho.md#frag-20c485ea) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 <!-- /frag:links -->
 
 <a id="frag-1e63eca7"></a>

@@ -20,7 +20,7 @@
 | 8 | [`adjointIsometry`](08-adjointIsometry.md) | def | 232–241 | — | — | ⬜ | *not described yet* |
 | 9 | [`enorm_integral_pairKernel_cut_le`](09-enorm_integral_pairKernel_cut_le.md) | theorem | 244–289 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [OpenCellBound.lean](../OpenCellBound.lean/README.md)
+**Uses files:** [`src/New/Spanning/Bessel/OpenCellBound.lean`](../OpenCellBound.lean/README.md)
 
-**Used by files:** [Size.lean](../../RemainingTerms/Size.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/Size.lean`](../../RemainingTerms/Size.lean/README.md)
 <!-- /frag:index -->

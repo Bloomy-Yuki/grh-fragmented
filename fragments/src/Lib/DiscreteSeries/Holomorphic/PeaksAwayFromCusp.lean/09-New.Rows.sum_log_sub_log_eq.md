@@ -46,7 +46,7 @@ content_hash: 0a4fb4368487
 ## 1 · `New.Rows.sum_log_sub_log_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3c56002997e1 noted=3c56002997e1 -->

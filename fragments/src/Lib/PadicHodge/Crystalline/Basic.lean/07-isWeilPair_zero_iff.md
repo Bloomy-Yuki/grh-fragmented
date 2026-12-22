@@ -41,21 +41,21 @@ content_hash: 384ee32ac44e
 - [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`isGoodAt_iff`](../../Characters.lean/09-isGoodAt_iff.md#frag-0bd3a82f) · `src/Lib/PadicHodge/Characters.lean`
-- [`linearFrob_pow`](../Regularity.lean/17-linearFrob_pow.md#frag-847409fa) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
-- [`IsWeilPair.inv`](../Regularity.lean/06-IsWeilPair.inv.md#frag-932ecf79) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
-- [`New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia_fixes`](../Regularity.lean/28-New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia.md#frag-b5d33ca9) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
-- [`exists_tameChart`](../../../../New/Congruences/Lifting/TameCharts.lean/16-exists_tameChart.md#frag-bbf44b58) · `src/New/Congruences/Lifting/TameCharts.lean`
-- [`TameChart.linearFrob_eq_one`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/19-TameChart.linearFrob_eq_one.md#frag-d8c505fe) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
-- [`IsAdmissible.of_pairing`](../Regularity.lean/27-IsAdmissible.of_pairing.md#frag-f3835dc8) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`isWeilPair_zero_iff`](../../../GaloisRep/Main/LocalConditions.lean/07-isWeilPair_zero_iff.md#frag-fe2fa7a2) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`isGoodAt_iff`](../../Characters.lean/09-isGoodAt_iff.md#frag-0bd3a82f) · `src/Lib/PadicHodge/Characters.lean`
+- [`IsWeilPair.inv`](../Regularity.lean/06-IsWeilPair.inv.md#frag-932ecf79) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`linearFrob_pow`](../Regularity.lean/17-linearFrob_pow.md#frag-847409fa) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`IsAdmissible.of_pairing`](../Regularity.lean/27-IsAdmissible.of_pairing.md#frag-f3835dc8) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia_fixes`](../Regularity.lean/28-New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia.md#frag-b5d33ca9) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`TameChart.linearFrob_eq_one`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/19-TameChart.linearFrob_eq_one.md#frag-d8c505fe) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`exists_tameChart`](../../../../New/Congruences/Lifting/TameCharts.lean/16-exists_tameChart.md#frag-bbf44b58) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-d819f2d8"></a>
 ## 1 · `isWeilPair_zero_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=65caaf336b88 noted=65caaf336b88 -->

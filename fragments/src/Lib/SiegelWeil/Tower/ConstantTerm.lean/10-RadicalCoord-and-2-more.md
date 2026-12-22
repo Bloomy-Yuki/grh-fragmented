@@ -41,14 +41,14 @@ content_hash: 29b47014b3d1
 - [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
-- [`radicalHomeomorph`](17-radicalHomeomorph-and-1-more.md#frag-230ce00f)
-- [`lintegral_radicalHaar`](19-lintegral_radicalHaar.md#frag-72df378c)
-- [`isHaarMeasure_radicalHaar`](18-isHaarMeasure_radicalHaar.md#frag-889c393f)
-- [`lintegral_radicalHaar_conj_lineLevi`](20-lintegral_radicalHaar_conj_lineLevi.md#frag-8f56eb90)
-- [`radicalPoint_mul`](14-radicalPoint_mul.md#frag-d6d98d67)
 - [`isClosedEmbedding_radicalPoint`](13-isClosedEmbedding_radicalPoint.md#frag-f9c07629)
-- [`radicalPoint_hermitianPart`](12-radicalPoint_hermitianPart.md#frag-21d2103b)
+- [`radicalPoint_mul`](14-radicalPoint_mul.md#frag-d6d98d67)
+- [`radicalHomeomorph`](17-radicalHomeomorph-and-1-more.md#frag-230ce00f)
+- [`isHaarMeasure_radicalHaar`](18-isHaarMeasure_radicalHaar.md#frag-889c393f)
+- [`lintegral_radicalHaar`](19-lintegral_radicalHaar.md#frag-72df378c)
+- [`lintegral_radicalHaar_conj_lineLevi`](20-lintegral_radicalHaar_conj_lineLevi.md#frag-8f56eb90)
 - [`coe_hermitianPart`](11-coe_hermitianPart.md#frag-2ef7f1b5)
+- [`radicalPoint_hermitianPart`](12-radicalPoint_hermitianPart.md#frag-21d2103b)
 - [`mem_radicalSubgroup_iff`](16-mem_radicalSubgroup_iff-and-2-more.md#frag-ccc0bcde)
 - [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786)
 <!-- /frag:links -->

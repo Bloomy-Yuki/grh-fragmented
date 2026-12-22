@@ -42,10 +42,10 @@ content_hash: bb4806afa8f8
 - [`exists_orthonormal_frame_Ô`](15-exists_orthonormal_frame_O.md#frag-534ab56d)
 
 **Used by:**
-- [`star_normNegOne_mul_self`](../../Unitary/ComponentsAndBlockSums.lean/34-star_normNegOne_mul_self.md#frag-24614c66) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
-- [`Weil.normNegOne`](../../Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
-- [`New.prod_div_norm_eq_one_of_mem_idelesUnitOff`](../../../ClassField/Global/CMSplittingCharacters.lean/28-New.prod_div_norm_eq_one_of_mem_idelesUnitOff.md#frag-b66fe8ec) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`New.mem_closure_range_norm_of_apply_eq`](../../Landherr.lean/04-New.mem_closure_range_norm_of_apply_eq.md#frag-d6193104) · `src/Lib/Adelic/Landherr.lean`
+- [`Weil.normNegOne`](../../Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`star_normNegOne_mul_self`](../../Unitary/ComponentsAndBlockSums.lean/34-star_normNegOne_mul_self.md#frag-24614c66) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`New.prod_div_norm_eq_one_of_mem_idelesUnitOff`](../../../ClassField/Global/CMSplittingCharacters.lean/28-New.prod_div_norm_eq_one_of_mem_idelesUnitOff.md#frag-b66fe8ec) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`exists_unitary_mul_unit`](../../../Weil/DualPair/GaloisLaw.lean/07-exists_unitary_mul_unit.md#frag-fb4a90cd) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
 <!-- /frag:links -->
 

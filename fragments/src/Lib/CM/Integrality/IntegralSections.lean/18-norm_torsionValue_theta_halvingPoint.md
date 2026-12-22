@@ -49,9 +49,9 @@ content_hash: ca6092691ad1
 
 **Used by:**
 - [`norm_translatedX_halvingPoint_sub`](21-norm_translatedX_halvingPoint_sub.md#frag-13f1e0e2)
-- [`norm_coeff_le_one_of_hasIntegralValues`](24-norm_coeff_le_one_of_hasIntegralValues.md#frag-2007ecf9)
 - [`norm_deriv_translatedX_halvingPoint`](22-norm_deriv_translatedX_halvingPoint.md#frag-af5f2e52)
 - [`norm_coeff_le_one_of_norm_eval_halvingPoint_le_one`](23-norm_coeff_le_one_of_norm_eval_halvingPoint_le_one.md#frag-d666a79c)
+- [`norm_coeff_le_one_of_hasIntegralValues`](24-norm_coeff_le_one_of_hasIntegralValues.md#frag-2007ecf9)
 <!-- /frag:links -->
 
 <a id="frag-93072f38"></a>

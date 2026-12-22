@@ -51,7 +51,7 @@ content_hash: af97a7bd0ff8
 ## 1 · `HasCellRank.of_mem_doubleCoset` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1df55905f02f noted=1df55905f02f -->

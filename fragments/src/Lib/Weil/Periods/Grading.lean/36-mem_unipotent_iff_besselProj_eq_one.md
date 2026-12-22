@@ -56,7 +56,7 @@ content_hash: 934636f91f47
 ## 1 · `mem_unipotent_iff_besselProj_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8f6b8dbd7cd7 noted=8f6b8dbd7cd7 -->

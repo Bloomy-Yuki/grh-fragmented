@@ -50,7 +50,7 @@ content_hash: 48f573dce63d
 ## 1 · `valueAt_zero_polyVector_glOp_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c3909d1a8249 noted=c3909d1a8249 -->

@@ -35,16 +35,15 @@ content_hash: 4590c0c76b2f
 <!-- frag:links -->
 **Source:** [`src/Lib/ClassField/Places/GaloisDefs.lean` L2–38](../../../../../../src/Lib/ClassField/Places/GaloisDefs.lean#L2-L38) · **File overview:** [GaloisDefs.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Base.lean`](../../../Base.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-c9fe1400"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=10a32ce118b6 noted=10a32ce118b6 -->
@@ -55,10 +54,7 @@ import Lib.Base
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-a3463f0c"></a>

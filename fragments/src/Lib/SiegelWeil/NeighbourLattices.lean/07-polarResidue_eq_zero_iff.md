@@ -51,7 +51,7 @@ content_hash: bcb2906949e7
 ## 1 · `polarResidue_eq_zero_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b315106bb9d9 noted=b315106bb9d9 -->

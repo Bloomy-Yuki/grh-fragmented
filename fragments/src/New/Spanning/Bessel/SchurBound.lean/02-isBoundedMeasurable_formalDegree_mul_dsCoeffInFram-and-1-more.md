@@ -48,8 +48,8 @@ content_hash: 4df8debcb3bd
 - [`l2_opNorm_single`](../../../../Lib/General/Analysis/GaussianIntegral.lean/02-l2_opNorm_single-and-2-more.md#frag-6b5d7f4e) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 
 **Used by:**
-- [`IsBesselFunction.hasSchurBound_of_convolve_eq`](10-IsBesselFunction.hasSchurBound_of_convolve_eq.md#frag-20ebc3de)
 - [`exists_derivative_kernels`](07-exists_derivative_kernels.md#frag-35bcd227)
+- [`IsBesselFunction.hasSchurBound_of_convolve_eq`](10-IsBesselFunction.hasSchurBound_of_convolve_eq.md#frag-20ebc3de)
 - [`exists_mem_filtration_smear_word`](03-exists_mem_filtration_smear_word.md#frag-dbeea3c8)
 <!-- /frag:links -->
 

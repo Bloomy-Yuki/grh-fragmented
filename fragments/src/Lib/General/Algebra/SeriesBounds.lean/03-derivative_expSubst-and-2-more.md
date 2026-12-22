@@ -44,8 +44,8 @@ content_hash: 7f433e37d3e5
 - [`expSubst_logOf`](06-expSubst_logOf.md#frag-f5702033)
 - [`mem_of_expSubst_smul_eq`](19-mem_of_expSubst_smul_eq.md#frag-322713f4)
 - [`expSubst_mem_of_pow_mem`](20-expSubst_mem_of_pow_mem.md#frag-da22eef3)
-- [`exists_rescale_theta_eq_pow_mul_one_add_smul`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/11-exists_rescale_theta_eq_pow_mul_one_add_smul.md#frag-35d9e2d8) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 - [`mul_coeff_two_negLogTheta_mem_valRingCp`](../../../CM/Integrality/LogTheta.lean/20-mul_coeff_two_negLogTheta_mem_valRingCp.md#frag-4bac2fea) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`exists_rescale_theta_eq_pow_mul_one_add_smul`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/11-exists_rescale_theta_eq_pow_mul_one_add_smul.md#frag-35d9e2d8) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 - [`exists_negLogTheta_frobenius_congruence`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/12-exists_negLogTheta_frobenius_congruence.md#frag-4e485e7a) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 <!-- /frag:links -->
 

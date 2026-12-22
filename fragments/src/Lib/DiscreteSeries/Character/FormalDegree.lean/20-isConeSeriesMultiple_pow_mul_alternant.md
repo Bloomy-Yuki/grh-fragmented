@@ -51,7 +51,7 @@ content_hash: be09c56677bf
 ## 1 · `isConeSeriesMultiple_pow_mul_alternant` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2002c8f846a2 noted=2002c8f846a2 -->

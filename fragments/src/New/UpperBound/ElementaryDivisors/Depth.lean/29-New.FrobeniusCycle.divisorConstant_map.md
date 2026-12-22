@@ -48,7 +48,7 @@ content_hash: 4c20df8f27b2
 ## 1 · `New.FrobeniusCycle.divisorConstant_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=79453f000f24 noted=79453f000f24 -->

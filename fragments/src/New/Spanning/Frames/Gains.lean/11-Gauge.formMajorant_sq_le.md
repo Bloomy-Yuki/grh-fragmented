@@ -53,7 +53,7 @@ content_hash: 32bfc097d4c2
 ## 1 · `Gauge.formMajorant_sq_le` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2cae392170e6 noted=2cae392170e6 -->

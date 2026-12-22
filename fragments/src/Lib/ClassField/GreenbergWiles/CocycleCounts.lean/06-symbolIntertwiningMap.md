@@ -44,8 +44,8 @@ content_hash: d455f6995aed
 - [`fixedSUnitsRep`](../SelmerLevels.lean/13-fixedSUnitsRep.md#frag-46e5f00e) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 
 **Used by:**
+- [`mem_range_symbolIntertwiningMap`](07-mem_range_symbolIntertwiningMap.md#frag-601d09ba)
 - [`exists_mem_trivialisedCocycles_of_mem_ker`](09-exists_mem_trivialisedCocycles_of_mem_ker.md#frag-09a256f1)
-- [`mem_range_symbolIntertwiningMap`](07-mem_range_symbolIntertwiningMap.md#frag-17324173)
 - [`New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanProjective`](12-New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanPro.md#frag-6ad03e6b)
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: d455f6995aed
 ## 1 · `symbolIntertwiningMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e3ef67f1d694 noted=e3ef67f1d694 -->

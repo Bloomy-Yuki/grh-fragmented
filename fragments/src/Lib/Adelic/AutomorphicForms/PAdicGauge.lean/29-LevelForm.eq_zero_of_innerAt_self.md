@@ -46,11 +46,12 @@ content_hash: 0265974463d7
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`weylGramOver_posDef`](../../../GLn/SchurModule/WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`classSum_pos`](../../Hecke/ClassSums.lean/15-classSum_pos.md#frag-0fa46b0f) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
-- [`orthogonal_range_heckePolyOnForms_le_ker`](../../../../New/OneLift/TestedForms.lean/27-orthogonal_range_heckePolyOnForms_le_ker.md#frag-6c053676) · `src/New/OneLift/TestedForms.lean`
-- [`innerAt_heckePolyOnForms_eq_zero`](../../../../New/OneLift/TestedForms.lean/26-innerAt_heckePolyOnForms_eq_zero.md#frag-9ee89c1c) · `src/New/OneLift/TestedForms.lean`
 - [`instance : NormedAddCommGroup (S.LevelForm H χ κ e)`](30-instance-NormedAddCommGroup-S.LevelForm-H-e.md#frag-9fdc2c30)
+- [`innerAt_heckePolyOnForms_eq_zero`](../../../../New/OneLift/TestedForms.lean/26-innerAt_heckePolyOnForms_eq_zero.md#frag-9ee89c1c) · `src/New/OneLift/TestedForms.lean`
+- [`orthogonal_range_heckePolyOnForms_le_ker`](../../../../New/OneLift/TestedForms.lean/27-orthogonal_range_heckePolyOnForms_le_ker.md#frag-6c053676) · `src/New/OneLift/TestedForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-f8437904"></a>
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
   have hc_ne : σ ∘ φ c.out ≠ 0 := by simpa [_root_.funext_iff] using hc
   exact (classSum_pos h_nonneg (weylGramOver_posDef.dotProduct_mulVec_pos hc_ne)).ne' h_zero
 ```
-<sub>`frag:56be9ae0` · L624–633 · uses [`StdClasses`](11-StdClasses.md#frag-314cf58a), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`levelSpace_ext_doubleCosets`](../HeckeEigenforms.lean/03-levelSpace_ext_doubleCosets.md#frag-7eda67fb), [`LevelForm.innerAt_eq_stdClassSum`](27-LevelForm.innerAt_eq_stdClassSum.md#frag-ed91c40c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`weylGramOver_posDef`](../../../GLn/SchurModule/WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1)</sub>
+<sub>`frag:56be9ae0` · L624–633 · uses [`StdClasses`](11-StdClasses.md#frag-314cf58a), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`levelSpace_ext_doubleCosets`](../HeckeEigenforms.lean/03-levelSpace_ext_doubleCosets.md#frag-7eda67fb), [`LevelForm.innerAt_eq_stdClassSum`](27-LevelForm.innerAt_eq_stdClassSum.md#frag-ed91c40c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`weylGramOver_posDef`](../../../GLn/SchurModule/WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

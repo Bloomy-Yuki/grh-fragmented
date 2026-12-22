@@ -40,59 +40,59 @@ content_hash: 24d133781808
 - [`ClosurePlace`, `Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`tiedSelmer`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`dualSelmer_frob_add_conj_frob_eq_zero`](../Mirror.lean/17-dualSelmer_frob_add_conj_frob_eq_zero.md#frag-09bf1ad6) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`mem_obeying_tieRelations_iff`](../Count.lean/05-mem_obeying_tieRelations_iff.md#frag-0bf8ea89) · `src/New/Congruences/Selmer/Count.lean`
-- [`exists_totalTiedLength_le`](../Descent.lean/20-exists_totalTiedLength_le.md#frag-0df55a8c) · `src/New/Congruences/Selmer/Descent.lean`
-- [`exists_isTiedPrimes_singleton`](../Descent.lean/08-exists_isTiedPrimes_singleton.md#frag-1517bbc5) · `src/New/Congruences/Selmer/Descent.lean`
-- [`selmerOnLine_zero`](../Untied.lean/14-selmerOnLine_zero.md#frag-17b718d5) · `src/New/Congruences/Selmer/Untied.lean`
-- [`nonempty_twistPolynomials_of_isTiedPrimes`](../Line.lean/20-nonempty_twistPolynomials_of_isTiedPrimes.md#frag-1ddfbd5a) · `src/New/Congruences/Selmer/Line.lean`
-- [`tiedSelmer_update_le`](../Descent.lean/13-tiedSelmer_update_le.md#frag-2111e0ba) · `src/New/Congruences/Selmer/Descent.lean`
-- [`mirrorForm_self_eq_zero`](../Mirror.lean/18-mirrorForm_self_eq_zero.md#frag-2496caad) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`frobInTameImage`](../Mirror.lean/13-frobInTameImage.md#frag-27ae1871) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`exists_slope_totalTiedLength_lt`](../Descent.lean/18-exists_slope_totalTiedLength_lt.md#frag-2af16512) · `src/New/Congruences/Selmer/Descent.lean`
-- [`lineDirection`](../Untied.lean/09-lineDirection.md#frag-2ba63149) · `src/New/Congruences/Selmer/Untied.lean`
-- [`length_tiedSelmer_pow_le`](../Descent.lean/16-length_tiedSelmer_pow_le.md#frag-321ab7fb) · `src/New/Congruences/Selmer/Descent.lean`
-- [`selmerOnLine`](../Untied.lean/10-selmerOnLine-and-1-more.md#frag-33dd8daa) · `src/New/Congruences/Selmer/Untied.lean`
-- [`IsNewAuxiliaryPrime`, `code`](../SelmerData.lean/16-IsNewAuxiliaryPrime.md#frag-37d67d01) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`tiedSelmer_insert_inf_ker_le`](../Descent.lean/12-tiedSelmer_insert_inf_ker_le.md#frag-3d5b01ae) · `src/New/Congruences/Selmer/Descent.lean`
-- [`IsTiedPrimes.universalChar_eq_one_add_X`](../OneSystem.lean/05-IsTiedPrimes.universalChar_eq_one_add_X.md#frag-431cb70e) · `src/New/Congruences/Selmer/OneSystem.lean`
-- [`length_dualSelmer_le`](../Mirror.lean/25-length_dualSelmer_le.md#frag-450180ad) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`exists_isTiedPrimes_length_tiedSelmer_le`](../Descent.lean/19-exists_isTiedPrimes_length_tiedSelmer_le.md#frag-4b898c8e) · `src/New/Congruences/Selmer/Descent.lean`
-- [`mirrorForm_add_swap_eq_zero`](../Mirror.lean/19-mirrorForm_add_swap_eq_zero.md#frag-4cf599e4) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`length_tiedSelmer_le_of_isUnit`](../Descent.lean/15-length_tiedSelmer_le_of_isUnit.md#frag-4ebcc89b) · `src/New/Congruences/Selmer/Descent.lean`
-- [`γ₀_mem_reductionKerInfConj`](../Mirror.lean/08-0_mem_reductionKerInfConj.md#frag-5cf2e9b1) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`apply_γ_eq_zero`](../SelmerData.lean/12-apply_-_eq_zero.md#frag-5ead8209) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`IsAuxPrimeDataAt`](03-IsAuxPrimeDataAt.md#frag-5fb5edf5)
 - [`New.Selmer.exists_isAuxPrimeDataAt`](10-New.Selmer.exists_isAuxPrimeDataAt.md#frag-631f7b14)
-- [`tiePolynomial`](../Untied.lean/12-tiePolynomial.md#frag-67075414) · `src/New/Congruences/Selmer/Untied.lean`
-- [`finite_tiedSelmer`](../Descent.lean/09-finite_tiedSelmer.md#frag-6f686a4f) · `src/New/Congruences/Selmer/Descent.lean`
-- [`exists_boundsSelmer_and_eval_dvd`](../Line.lean/13-exists_boundsSelmer_and_eval_dvd.md#frag-702e2ced) · `src/New/Congruences/Selmer/Line.lean`
 - [`IsTiedPrimes`](12-IsTiedPrimes.md#frag-8348508d)
-- [`mirrorForm_eq_zero`](../Mirror.lean/22-mirrorForm_eq_zero.md#frag-849402de) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`tieRelations_union`](../Line.lean/06-tieRelations_union.md#frag-84da4b31) · `src/New/Congruences/Selmer/Line.lean`
-- [`tieRelations`](14-tieRelations.md#frag-925a6e7f)
-- [`groupRingEval_element_eq_mul_prod_eulerFactor`](../StickelbergerLine.lean/21-groupRingEval_element_eq_mul_prod_eulerFactor.md#frag-93a82e1b) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`IsTiedPrimes.apply_idOrConjInv_of_slope_ne_zero`](13-IsTiedPrimes.apply_idOrConjInv_of_slope_ne_zero.md#frag-986d754d)
-- [`exists_length_tiedSelmer_insert_le`](../Descent.lean/14-exists_length_tiedSelmer_insert_le.md#frag-9abf57c3) · `src/New/Congruences/Selmer/Descent.lean`
-- [`sub_one_smul_eq_of_isAuxPrimeDataAt`](../Untied.lean/18-sub_one_smul_eq_of_isAuxPrimeDataAt.md#frag-9bcb930d) · `src/New/Congruences/Selmer/Untied.lean`
+- [`tieRelations`](14-tieRelations.md#frag-925a6e7f)
+- [`mem_obeying_tieRelations_iff`](../Count.lean/05-mem_obeying_tieRelations_iff.md#frag-0bf8ea89) · `src/New/Congruences/Selmer/Count.lean`
+- [`exists_isTiedPrimes_singleton`](../Descent.lean/08-exists_isTiedPrimes_singleton.md#frag-1517bbc5) · `src/New/Congruences/Selmer/Descent.lean`
+- [`finite_tiedSelmer`](../Descent.lean/09-finite_tiedSelmer.md#frag-6f686a4f) · `src/New/Congruences/Selmer/Descent.lean`
 - [`selmerModule_inf_ker_le`](../Descent.lean/10-selmerModule_inf_ker_le.md#frag-9e000060) · `src/New/Congruences/Selmer/Descent.lean`
-- [`IsTiedPrimes.insert_of_isNewAuxiliaryPrime`](../SelmerData.lean/18-IsTiedPrimes.insert_of_isNewAuxiliaryPrime.md#frag-a31401bd) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`exists_twistPolynomials`](../Line.lean/21-exists_twistPolynomials.md#frag-ca8cb8c9) · `src/New/Congruences/Selmer/Line.lean`
-- [`exists_isNewAuxiliaryPrime`](../Mirror.lean/10-exists_isNewAuxiliaryPrime.md#frag-d2d1194e) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`gaussVal_tiePolynomial_le`](../Line.lean/09-gaussVal_tiePolynomial_le.md#frag-d6061756) · `src/New/Congruences/Selmer/Line.lean`
-- [`exists_boundsSelmer_ellVal_eval_le`](../Line.lean/15-exists_boundsSelmer_ellVal_eval_le.md#frag-d98f79bb) · `src/New/Congruences/Selmer/Line.lean`
+- [`tiedSelmer_insert_inf_ker_le`](../Descent.lean/12-tiedSelmer_insert_inf_ker_le.md#frag-3d5b01ae) · `src/New/Congruences/Selmer/Descent.lean`
+- [`tiedSelmer_update_le`](../Descent.lean/13-tiedSelmer_update_le.md#frag-2111e0ba) · `src/New/Congruences/Selmer/Descent.lean`
+- [`exists_length_tiedSelmer_insert_le`](../Descent.lean/14-exists_length_tiedSelmer_insert_le.md#frag-9abf57c3) · `src/New/Congruences/Selmer/Descent.lean`
+- [`length_tiedSelmer_le_of_isUnit`](../Descent.lean/15-length_tiedSelmer_le_of_isUnit.md#frag-4ebcc89b) · `src/New/Congruences/Selmer/Descent.lean`
+- [`length_tiedSelmer_pow_le`](../Descent.lean/16-length_tiedSelmer_pow_le.md#frag-321ab7fb) · `src/New/Congruences/Selmer/Descent.lean`
 - [`totalTiedLength`](../Descent.lean/17-totalTiedLength.md#frag-de188237) · `src/New/Congruences/Selmer/Descent.lean`
-- [`length_tiedSelmer_erase_le`](../Line.lean/12-length_tiedSelmer_erase_le.md#frag-df4aab8d) · `src/New/Congruences/Selmer/Line.lean`
-- [`exists_linearMap_apply_eq_dualSelmer_conj`](../Mirror.lean/23-exists_linearMap_apply_eq_dualSelmer_conj.md#frag-e88f2f95) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`exists_slope_totalTiedLength_lt`](../Descent.lean/18-exists_slope_totalTiedLength_lt.md#frag-2af16512) · `src/New/Congruences/Selmer/Descent.lean`
+- [`exists_isTiedPrimes_length_tiedSelmer_le`](../Descent.lean/19-exists_isTiedPrimes_length_tiedSelmer_le.md#frag-64b1c3cc) · `src/New/Congruences/Selmer/Descent.lean`
+- [`exists_totalTiedLength_le`](../Descent.lean/20-exists_totalTiedLength_le.md#frag-0df55a8c) · `src/New/Congruences/Selmer/Descent.lean`
 - [`exists_isTiedPrimes_card_le_and_length_le`](../Descent.lean/21-exists_isTiedPrimes_card_le_and_length_le.md#frag-f52976eb) · `src/New/Congruences/Selmer/Descent.lean`
+- [`tieRelations_union`](../Line.lean/06-tieRelations_union.md#frag-84da4b31) · `src/New/Congruences/Selmer/Line.lean`
+- [`gaussVal_tiePolynomial_le`](../Line.lean/09-gaussVal_tiePolynomial_le.md#frag-d6061756) · `src/New/Congruences/Selmer/Line.lean`
+- [`length_tiedSelmer_erase_le`](../Line.lean/12-length_tiedSelmer_erase_le.md#frag-df4aab8d) · `src/New/Congruences/Selmer/Line.lean`
+- [`exists_boundsSelmer_and_eval_dvd`](../Line.lean/13-exists_boundsSelmer_and_eval_dvd.md#frag-702e2ced) · `src/New/Congruences/Selmer/Line.lean`
+- [`exists_boundsSelmer_ellVal_eval_le`](../Line.lean/15-exists_boundsSelmer_ellVal_eval_le.md#frag-d98f79bb) · `src/New/Congruences/Selmer/Line.lean`
+- [`nonempty_twistPolynomials_of_isTiedPrimes`](../Line.lean/20-nonempty_twistPolynomials_of_isTiedPrimes.md#frag-1ddfbd5a) · `src/New/Congruences/Selmer/Line.lean`
+- [`exists_twistPolynomials`](../Line.lean/21-exists_twistPolynomials.md#frag-ca8cb8c9) · `src/New/Congruences/Selmer/Line.lean`
+- [`γ₀_mem_reductionKerInfConj`](../Mirror.lean/08-0_mem_reductionKerInfConj.md#frag-5cf2e9b1) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`exists_isNewAuxiliaryPrime`](../Mirror.lean/10-exists_isNewAuxiliaryPrime.md#frag-d2d1194e) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`frobInTameImage`](../Mirror.lean/13-frobInTameImage.md#frag-27ae1871) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`dualSelmer_frob_add_conj_frob_eq_zero`](../Mirror.lean/17-dualSelmer_frob_add_conj_frob_eq_zero.md#frag-09bf1ad6) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mirrorForm_self_eq_zero`](../Mirror.lean/18-mirrorForm_self_eq_zero.md#frag-2496caad) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mirrorForm_add_swap_eq_zero`](../Mirror.lean/19-mirrorForm_add_swap_eq_zero.md#frag-4cf599e4) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mirrorForm_eq_zero`](../Mirror.lean/22-mirrorForm_eq_zero.md#frag-849402de) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`exists_linearMap_apply_eq_dualSelmer_conj`](../Mirror.lean/23-exists_linearMap_apply_eq_dualSelmer_conj.md#frag-e88f2f95) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`length_dualSelmer_le`](../Mirror.lean/25-length_dualSelmer_le.md#frag-450180ad) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`IsTiedPrimes.universalChar_eq_one_add_X`](../OneSystem.lean/05-IsTiedPrimes.universalChar_eq_one_add_X.md#frag-431cb70e) · `src/New/Congruences/Selmer/OneSystem.lean`
+- [`tiedSelmer`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`apply_γ_eq_zero`](../SelmerData.lean/12-apply_-_eq_zero.md#frag-5ead8209) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [commands, `IsNewAuxiliaryPrime`](../SelmerData.lean/16-IsNewAuxiliaryPrime.md#frag-53f262cd) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`IsTiedPrimes.insert_of_isNewAuxiliaryPrime`](../SelmerData.lean/18-IsTiedPrimes.insert_of_isNewAuxiliaryPrime.md#frag-a31401bd) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`groupRingEval_element_eq_mul_prod_eulerFactor`](../StickelbergerLine.lean/21-groupRingEval_element_eq_mul_prod_eulerFactor.md#frag-93a82e1b) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`lineDirection`](../Untied.lean/09-lineDirection.md#frag-2ba63149) · `src/New/Congruences/Selmer/Untied.lean`
+- [`selmerOnLine`](../Untied.lean/10-selmerOnLine-and-1-more.md#frag-33dd8daa) · `src/New/Congruences/Selmer/Untied.lean`
+- [`tiePolynomial`](../Untied.lean/12-tiePolynomial.md#frag-67075414) · `src/New/Congruences/Selmer/Untied.lean`
+- [`selmerOnLine_zero`](../Untied.lean/14-selmerOnLine_zero.md#frag-17b718d5) · `src/New/Congruences/Selmer/Untied.lean`
+- [`sub_one_smul_eq_of_isAuxPrimeDataAt`](../Untied.lean/18-sub_one_smul_eq_of_isAuxPrimeDataAt.md#frag-9bcb930d) · `src/New/Congruences/Selmer/Untied.lean`
 <!-- /frag:links -->
 
 <a id="frag-9ef6bd32"></a>
 ## 1 · `Selmer.AuxPrimeData` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=56ada0c0bf2c noted=56ada0c0bf2c -->

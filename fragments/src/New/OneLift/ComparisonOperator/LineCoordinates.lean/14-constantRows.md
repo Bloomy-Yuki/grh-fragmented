@@ -43,30 +43,30 @@ content_hash: 26d735d3e153
 - [`AddedIndex`, `RowChoice.rows`](13-RowChoice.classRep-and-6-more.md#frag-9f253293)
 
 **Used by:**
-- [`aeval_smul_X_stackedDetProdCoords`](29-aeval_smul_X_stackedDetProdCoords.md#frag-1015497e)
-- [`comp_eval_stackedDetProdCoords_eq_of_toPoly_eq`](24-comp_eval_stackedDetProdCoords_eq_of_toPoly_eq.md#frag-21329cb2)
-- [`weylNormSq_stackedDetProdCoords_le`](27-weylNormSq_stackedDetProdCoords_le.md#frag-2c193a63)
 - [`New.Data.renameRowsCols_stackedDetProd_eq_sum`](../FirstFactors.lean/02-New.Data.renameRowsCols_stackedDetProd_eq_sum.md#frag-4586eb4d) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
-- [`matchedPoly_constantRows`](../ThreeExchanges.lean/24-matchedPoly_constantRows.md#frag-55827ce2) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`hasWeightNormSqLeIf_stackedDetProd`](23-hasWeightNormSqLeIf_stackedDetProd.md#frag-582fe4ae)
-- [`toPoly_comp_eval_stackedDetProdCoords`](25-toPoly_comp_eval_stackedDetProdCoords.md#frag-5f979fca)
-- [`modKernelBilin_stackedDetProdCoords_equivariant`](../FirstFactors.lean/06-modKernelBilin_stackedDetProdCoords_equivariant.md#frag-670d964c) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`constantRows_mul_transpose_eq_mul_fromBlocks`](../FirstFactors.lean/04-constantRows_mul_transpose_eq_mul_fromBlocks.md#frag-960827ad) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`modKernelBilin_stackedDetProdCoords_equivariant`](../FirstFactors.lean/06-modKernelBilin_stackedDetProdCoords_equivariant.md#frag-a1fcebd2) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`weylGauge_modKernelBilin_stackedDetProdCoords_le_one`](../FirstFactors.lean/08-weylGauge_modKernelBilin_stackedDetProdCoords_le_one.md#frag-73a78585) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
-- [`toPoly_stackedDetProdCoords`](28-toPoly_stackedDetProdCoords.md#frag-742f9f72)
-- [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](../ThreeExchanges.lean/26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-8a59476a) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`exists_isHomogeneousOverEntries_smul_stackedDetProdCoords`](32-exists_isHomogeneousOverEntries_smul_stackedDetProdCoords.md#frag-8c78fb21)
-- [`constantRows_mul_transpose_eq_mul_fromBlocks`](../FirstFactors.lean/04-constantRows_mul_transpose_eq_mul_fromBlocks.md#frag-9445b145) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`stackedDetProdCoords`](15-stackedDetProdCoords-and-1-more.md#frag-ada1905a)
 - [`hasWeightNormSqLeIf_stackedDet`](22-hasWeightNormSqLeIf_stackedDet.md#frag-c7016f27)
-- [`stdClassSum_thirdExchangeKernel_eq_productDatum`](../ThreeExchanges.lean/29-stdClassSum_thirdExchangeKernel_eq_productDatum.md#frag-e46fb787) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`hasWeightNormSqLeIf_stackedDetProd`](23-hasWeightNormSqLeIf_stackedDetProd.md#frag-bc3835a0)
+- [`comp_eval_stackedDetProdCoords_eq_of_toPoly_eq`](24-comp_eval_stackedDetProdCoords_eq_of_toPoly_eq.md#frag-21329cb2)
+- [`toPoly_comp_eval_stackedDetProdCoords`](25-toPoly_comp_eval_stackedDetProdCoords.md#frag-5f979fca)
+- [`weylNormSq_stackedDetProdCoords_le`](27-weylNormSq_stackedDetProdCoords_le.md#frag-2c193a63)
+- [`toPoly_stackedDetProdCoords`](28-toPoly_stackedDetProdCoords.md#frag-742f9f72)
+- [`aeval_smul_X_stackedDetProdCoords`](29-aeval_smul_X_stackedDetProdCoords.md#frag-1015497e)
+- [`exists_isHomogeneousOverEntries_smul_stackedDetProdCoords`](32-exists_isHomogeneousOverEntries_smul_stackedDetProdCoords.md#frag-8c78fb21)
 - [`thirdExchangeKernel`](../ThreeExchanges.lean/20-thirdExchangeKernel.md#frag-eaad09d7) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`matchedPoly_constantRows`](../ThreeExchanges.lean/24-matchedPoly_constantRows.md#frag-55827ce2) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](../ThreeExchanges.lean/26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-8a59476a) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`stdClassSum_thirdExchangeKernel_eq_productDatum`](../ThreeExchanges.lean/29-stdClassSum_thirdExchangeKernel_eq_productDatum.md#frag-e46fb787) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-12b882cb"></a>
 ## 1 · `constantRows` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a10285f33073 noted=a10285f33073 -->

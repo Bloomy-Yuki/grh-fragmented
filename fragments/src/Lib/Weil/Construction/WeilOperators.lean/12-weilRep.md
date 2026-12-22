@@ -42,23 +42,23 @@ content_hash: 249174b78a1d
 - [`weilOp_mul`](09-weilOp_mul.md#frag-3039019b)
 
 **Used by:**
-- [`code`](19-commands.md#frag-2568fe44)
-- [`norm_weilRep_le`](17-norm_weilRep_le.md#frag-3f8703ce)
-- [`OrthogonalSum.weilRep_tmul`](28-OrthogonalSum.weilRep_tmul.md#frag-73d0f347)
-- [`realWeil_eq_integral`](../../Fock/WeightedNorms.lean/19-realWeil_eq_integral.md#frag-839d8e20) · `src/Lib/Weil/Fock/WeightedNorms.lean`
-- [`conj_delta_mul_weilRep_vacElem`](16-conj_delta_mul_weilRep_vacElem.md#frag-83e403f6)
-- [`weilRep_heisenbergOp`, `weilRep_apply_eq_integral`, `weilRep_eq_integral`](14-weilRep_heisenbergOp-and-2-more.md#frag-9089e016)
 - [`dataInner_vacElem_omega_vacElem`](../AdelicRepresentation.lean/18-dataInner_vacElem_omega_vacElem.md#frag-b4c16f73) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`modelInner_weilRep`](13-modelInner_weilRep.md#frag-c1a32771)
+- [`weilRep_heisenbergOp`, `weilRep_eq_integral`, `weilRep_apply_eq_integral`](14-weilRep_heisenbergOp-and-2-more.md#frag-9089e016)
 - [`weilRep_apply_of_vacuum_smul`](15-weilRep_apply_of_vacuum_smul.md#frag-c5e6c5b9)
+- [`conj_delta_mul_weilRep_vacElem`](16-conj_delta_mul_weilRep_vacElem.md#frag-83e403f6)
+- [`norm_weilRep_le`](17-norm_weilRep_le.md#frag-3f8703ce)
 - [`continuous_weilRep`](18-continuous_weilRep.md#frag-f27b0ff6)
+- [commands](19-commands.md#frag-2568fe44)
+- [`OrthogonalSum.weilRep_tmul`](28-OrthogonalSum.weilRep_tmul.md#frag-73d0f347)
+- [`realWeil_eq_integral`](../../Fock/WeightedNorms.lean/19-realWeil_eq_integral.md#frag-839d8e20) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 <!-- /frag:links -->
 
 <a id="frag-8d8dcc3b"></a>
 ## 1 · `weilRep` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0b1ad5204ef1 noted=0b1ad5204ef1 -->

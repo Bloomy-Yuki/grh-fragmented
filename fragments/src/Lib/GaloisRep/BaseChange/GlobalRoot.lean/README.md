@@ -43,7 +43,7 @@
 | 31 | [`New.exists_isUnit_aeval_and_isRootQuotient_of_isSelfAdjoint`](31-New.exists_isUnit_aeval_and_isRootQuotient_of_isSelfAdjoint.md) | lemma | 880–962 | — | — | ⬜ | *not described yet* |
 | 32 | [`New.exists_global_root`](32-New.exists_global_root.md) | lemma | 965–1068 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CMSplittingCharacters.lean](../../../ClassField/Global/CMSplittingCharacters.lean/README.md) · [ExistenceTheorem.lean](../../../ClassField/Global/ExistenceTheorem.lean/README.md) · [CommutingHeckeFamilies.lean](../CommutingHeckeFamilies.lean/README.md) · [CMFields.lean](../../../General/NumberTheory/CMFields.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Global/CMSplittingCharacters.lean`](../../../ClassField/Global/CMSplittingCharacters.lean/README.md) · [`src/Lib/ClassField/Global/ExistenceTheorem.lean`](../../../ClassField/Global/ExistenceTheorem.lean/README.md) · [`src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`](../CommutingHeckeFamilies.lean/README.md) · [`src/Lib/General/NumberTheory/CMFields.lean`](../../../General/NumberTheory/CMFields.lean/README.md)
 
-**Used by files:** [TwistedTraceIdentity.lean](../TwistedTraceIdentity.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`](../TwistedTraceIdentity.lean/README.md)
 <!-- /frag:index -->

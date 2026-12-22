@@ -44,11 +44,11 @@ content_hash: 515c23251b9b
 - [`bijective_restrict_genericPt`](../Uniformisation/HolomorphicFamilies.lean/05-bijective_restrict_genericPt.md#frag-68514156) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 
 **Used by:**
-- [`New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta`](../IntegralModel/UniversalFamily.lean/05-New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta.md#frag-30b7a78e) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`exists_section_of_hasThetaCoords`](20-exists_section_of_hasThetaCoords.md#frag-9b02c241)
-- [`exists_isIsogenyOfMatrix`](../Uniformisation/TorusModel.lean/18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`thetaEval_injective`](10-thetaEval_injective.md#frag-b48a9f96)
+- [`exists_section_of_hasThetaCoords`](20-exists_section_of_hasThetaCoords.md#frag-9b02c241)
 - [`exists_hom_of_hasThetaCoords`](21-exists_hom_of_hasThetaCoords.md#frag-d16ddadc)
+- [`New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta`](../IntegralModel/UniversalFamily.lean/05-New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta.md#frag-30b7a78e) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`exists_isIsogenyOfMatrix`](../Uniformisation/TorusModel.lean/18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-5cf8c1e4"></a>

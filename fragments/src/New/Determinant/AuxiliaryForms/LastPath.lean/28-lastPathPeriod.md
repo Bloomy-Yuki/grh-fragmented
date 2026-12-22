@@ -49,20 +49,20 @@ content_hash: bc55406406e4
 - [`lastPathChain`, `lastPathBlockPoint`](27-lastPathKernel-and-4-more.md#frag-d462e12e)
 
 **Used by:**
-- [`exists_lowerChain_integral_and_weylNormSq_le`](../SpanningForms.lean/26-exists_lowerChain_integral_and_weylNormSq_le.md#frag-0f4792eb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`exists_lastPathPeriod_mem_smul_norm_le`](35-exists_lastPathPeriod_mem_smul_norm_le.md#frag-fb801df6)
+- [`isProportional_lastPathPeriod`](37-isProportional_lastPathPeriod.md#frag-7e5014da)
 - [`exists_mul_lastPathPeriod_mem_embValRing`](../SpanningForms.lean/08-exists_mul_lastPathPeriod_mem_embValRing.md#frag-28ad4160) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`exists_integral_lowerChainUpTo_eq_lastPathPeriod`](../SpanningForms.lean/12-exists_integral_lowerChainUpTo_eq_lastPathPeriod.md#frag-4019f8c5) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`norm_lastPathPeriod_le`](../SpanningForms.lean/11-norm_lastPathPeriod_le.md#frag-46d085ca) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`isProportional_lastPathPeriod`](37-isProportional_lastPathPeriod.md#frag-55abd114)
-- [`exists_dualPairing_eq_mul_lastPathPeriod`](../SpanningForms.lean/25-exists_dualPairing_eq_mul_lastPathPeriod.md#frag-7ad65529) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`exists_lastPathPeriod_mem_smul_norm_le`](35-exists_lastPathPeriod_mem_smul_norm_le.md#frag-d4816b52)
+- [`exists_integral_lowerChainUpTo_eq_lastPathPeriod`](../SpanningForms.lean/12-exists_integral_lowerChainUpTo_eq_lastPathPeriod.md#frag-7a9b83cb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`exists_dualPairing_eq_mul_lastPathPeriod`](../SpanningForms.lean/25-exists_dualPairing_eq_mul_lastPathPeriod.md#frag-f53e87a6) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`exists_lowerChain_integral_and_weylNormSq_le`](../SpanningForms.lean/26-exists_lowerChain_integral_and_weylNormSq_le.md#frag-0f4792eb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-1866b89d"></a>
 ## 1 · `lastPathPeriod` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aa31e822e015 noted=aa31e822e015 -->

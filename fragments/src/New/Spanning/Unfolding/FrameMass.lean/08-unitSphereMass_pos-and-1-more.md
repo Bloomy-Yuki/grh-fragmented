@@ -42,11 +42,11 @@ content_hash: 92300888cbd7
 - [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
 
 **Used by:**
+- [`prod_unitSphereMass_mul_div_eq`](../FillingAdmissible.lean/16-prod_unitSphereMass_mul_div_eq.md#frag-65a103ee) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`inv_pow_le_frameMass`](12-inv_pow_le_frameMass.md#frag-3fcafa72)
 - [`prod_unitSphereMass_pos`](15-prod_unitSphereMass_pos-and-2-more.md#frag-4c8a641f)
-- [`prod_unitSphereMass_mul_div_eq`](../FillingAdmissible.lean/16-prod_unitSphereMass_mul_div_eq.md#frag-65a103ee) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`prod_frameMass_mul_openCellConst_eq`](20-prod_frameMass_mul_openCellConst_eq.md#frag-b49c5dd7)
 - [`card_mul_card_classes_mul_prod_le`](../FillingAdmissible.lean/19-card_mul_card_classes_mul_prod_le.md#frag-cfd4e507) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`prod_frameMass_mul_openCellConst_eq`](20-prod_frameMass_mul_openCellConst_eq.md#frag-b49c5dd7)
 <!-- /frag:links -->
 
 <a id="frag-f4578391"></a>

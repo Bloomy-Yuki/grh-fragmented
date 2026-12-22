@@ -44,10 +44,10 @@ content_hash: d454427afd2c
 - [`gram_frameAt`](../IsotropicSplitting.lean/51-gram_frameAt.md#frag-f65e4734) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
-- [`conjTranspose_isotropicBasisFin_iFin_mulVec_finFrameVector`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/13-conjTranspose_isotropicBasisFin_iFin_mulVec_finFrameVector.md#frag-29fce271) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`IsAdapted.finFrameVector_mem_integralBox`](16-IsAdapted.finFrameVector_mem_integralBox.md#frag-97ede009)
-- [`star_dot_finFrameVector`](15-star_dot_finFrameVector.md#frag-ab6ebede)
 - [`exists_eq_finFrameVector`](14-exists_eq_finFrameVector.md#frag-c3a56a5d)
+- [`star_dot_finFrameVector`](15-star_dot_finFrameVector.md#frag-ab6ebede)
+- [`IsAdapted.finFrameVector_mem_integralBox`](16-IsAdapted.finFrameVector_mem_integralBox.md#frag-97ede009)
+- [`conjTranspose_isotropicBasisFin_iFin_mulVec_finFrameVector`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/13-conjTranspose_isotropicBasisFin_iFin_mulVec_finFrameVector.md#frag-29fce271) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 <!-- /frag:links -->
 
 <a id="frag-7b59d832"></a>

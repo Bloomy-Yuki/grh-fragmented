@@ -40,11 +40,11 @@ content_hash: 4a79d7633e66
 - [`IsIntMatrix`](../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
+- [`homSlice_zero_planeDatum`](../../SiegelWeil/Tower/LargeSideConstantTerm.lean/06-homSlice_zero_planeDatum.md#frag-7d13f871) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`IntegralFrame.stdDatum_blocks`](../MixedModel/Slices.lean/23-IntegralFrame.stdDatum_blocks.md#frag-e35682e0) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`hasIntegrableTerms_localDatum_of_eq_stdDatum`](../../../New/Determinant/Exchange/LargeTriple.lean/06-hasIntegrableTerms_localDatum_of_eq_stdDatum.md#frag-9e495f30) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`stdColDatum_transpose_eq_stdDatum`](../../../New/Determinant/Exchange/LargeTriple.lean/20-stdColDatum_transpose_eq_stdDatum.md#frag-20065167) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`homSlice_localDatum_stdColDatum`](../../../New/Determinant/Exchange/RemovingPlanes.lean/12-homSlice_localDatum_stdColDatum.md#frag-5af3d834) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`homSlice_zero_planeDatum`](../../SiegelWeil/Tower/LargeSideConstantTerm.lean/06-homSlice_zero_planeDatum.md#frag-7d13f871) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`hasIntegrableTerms_localDatum_of_eq_stdDatum`](../../../New/Determinant/Exchange/LargeTriple.lean/06-hasIntegrableTerms_localDatum_of_eq_stdDatum.md#frag-9e495f30) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`IntegralFrame.stdDatum_blocks`](../MixedModel/Slices.lean/23-IntegralFrame.stdDatum_blocks.md#frag-e35682e0) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`IntegralFrame.exists_stdRowDatum_eq_stdDatum`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/02-IntegralFrame.exists_stdRowDatum_eq_stdDatum.md#frag-fd15ed95) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 4a79d7633e66
 ## 1 · `IntegralFrame.stdDatum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd19b939c4d3 noted=fd19b939c4d3 -->

@@ -49,8 +49,8 @@ content_hash: 335d7444ea6b
 **Used by:**
 - [`range_arrowTensor`](14-range_arrowTensor.md#frag-23ead44f)
 - [`exists_arrowProduct_eq_smul_finHeisenbergOp`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/12-exists_arrowProduct_eq_smul_finHeisenbergOp.md#frag-7232ba96) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`arrowTensor_doubleLiftGluing`](../../../../New/UpperBound/Seesaw/NeighbourVacuum.lean/13-arrowTensor_doubleLiftGluing.md#frag-86d8c775) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
 - [`finHeisenbergOp_vacElem_eq_smul_arrowTensor`](../../../../New/UpperBound/Seesaw/NeighbourVacuum.lean/12-finHeisenbergOp_vacElem_eq_smul_arrowTensor.md#frag-8f007a96) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`arrowTensor_doubleLiftGluing`](../../../../New/UpperBound/Seesaw/NeighbourVacuum.lean/13-arrowTensor_doubleLiftGluing.md#frag-86d8c775) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
 <!-- /frag:links -->
 
 <a id="frag-7fafbe7d"></a>

@@ -39,7 +39,7 @@
 | 27 | [`IsTest.isRadical_span_idempotent`](27-IsTest.isRadical_span_idempotent.md) | lemma | 590–620 | — | — | ⬜ | *not described yet* |
 | 28 | [`hasPartitions_locConstCoeff`](28-hasPartitions_locConstCoeff.md) | lemma | 623–659 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [BijectiveComparisons.lean](../BijectiveComparisons.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Etale/BijectiveComparisons.lean`](../BijectiveComparisons.lean/README.md)
 
-**Used by files:** [FilteredLimits.lean](../FilteredLimits.lean/README.md) · [RelativeChains.lean](../RelativeChains.lean/README.md) · [EtaleCharts.lean](../../../General/Geometry/EtaleCharts.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/Etale/FilteredLimits.lean`](../FilteredLimits.lean/README.md) · [`src/Lib/Cohomology/Etale/RelativeChains.lean`](../RelativeChains.lean/README.md) · [`src/Lib/General/Geometry/EtaleCharts.lean`](../../../General/Geometry/EtaleCharts.lean/README.md)
 <!-- /frag:index -->

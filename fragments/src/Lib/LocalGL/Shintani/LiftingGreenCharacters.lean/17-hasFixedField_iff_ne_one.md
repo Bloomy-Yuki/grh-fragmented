@@ -39,8 +39,8 @@ content_hash: d56ef55f5fd8
 - [`HasFixedField`](../CosetDescent.lean/02-galActionGL-and-5-more.md#frag-3e1665c7) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 
 **Used by:**
-- [`DescendsTo.card_mul_classInner`](18-DescendsTo.card_mul_classInner.md#frag-2aa37add)
 - [`isLocalMatching_shintani`](../../../GaloisRep/BaseChange/ShintaniLift.lean/08-isLocalMatching_shintani.md#frag-3129dbb8) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`DescendsTo.card_mul_classInner`](18-DescendsTo.card_mul_classInner.md#frag-2aa37add)
 - [`lift_labelChar_of_not_isRoot_one`](19-lift_labelChar_of_not_isRoot_one.md#frag-6a78e718)
 <!-- /frag:links -->
 

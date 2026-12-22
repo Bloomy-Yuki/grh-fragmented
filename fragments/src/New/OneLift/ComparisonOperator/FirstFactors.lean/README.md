@@ -31,7 +31,7 @@
 | 19 | [`exists_star_leftSideSeries_eq_classSum`](19-exists_star_leftSideSeries_eq_classSum.md) | lemma | 607–683 | — | — | ⬜ | *not described yet* |
 | 20 | [`exists_isIntegralAndSmall_leftSideSeries`](20-exists_isIntegralAndSmall_leftSideSeries.md) | lemma | 686–808 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FitTwists.lean](../../../Determinant/Twist/FitTwists.lean/README.md) · [LineCoordinates.lean](../LineCoordinates.lean/README.md) · [DefiniteKernelSize.lean](../../../UpperBound/Kernels/DefiniteKernelSize.lean/README.md) · [Estimates.lean](../../../UpperBound/Size/Estimates.lean/README.md)
+**Uses files:** [`src/New/Determinant/Twist/FitTwists.lean`](../../../Determinant/Twist/FitTwists.lean/README.md) · [`src/New/OneLift/ComparisonOperator/LineCoordinates.lean`](../LineCoordinates.lean/README.md) · [`src/New/UpperBound/Kernels/DefiniteKernelSize.lean`](../../../UpperBound/Kernels/DefiniteKernelSize.lean/README.md) · [`src/New/UpperBound/Size/Estimates.lean`](../../../UpperBound/Size/Estimates.lean/README.md)
 
-**Used by files:** [SpanningForms.lean](../../../Determinant/AuxiliaryForms/SpanningForms.lean/README.md) · [ThreeExchanges.lean](../ThreeExchanges.lean/README.md) · [AlgebraicPartIntegrality.lean](../../HeckeValues/AlgebraicPartIntegrality.lean/README.md)
+**Used by files:** [`src/New/Determinant/AuxiliaryForms/SpanningForms.lean`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/README.md) · [`src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`](../ThreeExchanges.lean/README.md) · [`src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`](../../HeckeValues/AlgebraicPartIntegrality.lean/README.md)
 <!-- /frag:index -->

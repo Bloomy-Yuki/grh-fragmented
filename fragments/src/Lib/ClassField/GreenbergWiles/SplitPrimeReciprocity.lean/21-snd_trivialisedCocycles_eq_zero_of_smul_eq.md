@@ -51,7 +51,7 @@ content_hash: 4c4f511119bc
 ## 1 · `snd_trivialisedCocycles_eq_zero_of_smul_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8387b42d3ddb noted=8387b42d3ddb -->

@@ -48,7 +48,7 @@ content_hash: a766d085f012
 ## 1 · `measurable_lineSum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=66fcf07d9729 noted=66fcf07d9729 -->

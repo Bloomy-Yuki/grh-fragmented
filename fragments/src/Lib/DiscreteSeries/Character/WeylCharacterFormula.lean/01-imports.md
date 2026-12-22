@@ -35,16 +35,16 @@ content_hash: cc8011018e78
 <!-- frag:links -->
 **Source:** [`src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean` L2–66](../../../../../../src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean#L2-L66) · **File overview:** [WeylCharacterFormula.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/GLn/SchurModule/SchurOrthogonality.lean`](../../../GLn/SchurModule/SchurOrthogonality.lean/README.md)
+- [`src/Lib/General/LinearAlgebra/Eigenvalues.lean`](../../../General/LinearAlgebra/Eigenvalues.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-c8afacbb"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=28abef1bf4bd noted=28abef1bf4bd -->
@@ -56,10 +56,7 @@ import Lib.General.LinearAlgebra.Eigenvalues
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-80be5b29"></a>

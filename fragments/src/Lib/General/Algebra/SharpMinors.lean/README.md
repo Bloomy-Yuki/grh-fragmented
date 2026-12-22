@@ -23,7 +23,7 @@
 | 11 | [`isLeast_length_quotient_rowLattice`](11-isLeast_length_quotient_rowLattice.md) | lemma | 254–279 | — | — | ⬜ | *not described yet* |
 | 12 | [`isLeast_length_matrixKernel`](12-isLeast_length_matrixKernel.md) | theorem | 282–299 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FittingIdealsAndLengths.lean](../FittingIdealsAndLengths.lean/README.md)
+**Uses files:** [`src/Lib/General/Algebra/FittingIdealsAndLengths.lean`](../FittingIdealsAndLengths.lean/README.md)
 
-**Used by files:** [OneSystem.lean](../../../../New/Congruences/Selmer/OneSystem.lean/README.md)
+**Used by files:** [`src/New/Congruences/Selmer/OneSystem.lean`](../../../../New/Congruences/Selmer/OneSystem.lean/README.md)
 <!-- /frag:index -->

@@ -40,23 +40,23 @@ content_hash: 4b68e6f8bc29
 - [`ribetCocyclesIn`](12-ribetCocyclesIn.md#frag-9bde2d10)
 
 **Used by:**
-- [`mem_ribetCocycles`](14-mem_ribetCocycles.md#frag-166940fa)
-- [`ribetCocycles.mem_selmerModule`](../../FirstOrder/TraceRelations.lean/11-ribetCocycles.mem_selmerModule.md#frag-18fdb69b) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`New.Selmer.relLength_ribetCocycles_le`](../TateDualBound.lean/07-New.Selmer.relLength_ribetCocycles_le.md#frag-20e50362) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
-- [`ribetCocycles.apply_eq_zero`](../../FirstOrder/TraceRelations.lean/10-ribetCocycles.apply_eq_zero.md#frag-2deb51b5) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`IsCharacterCocycle`](../../FirstOrder/FittingBlock.lean/10-IsCharacterCocycle.md#frag-45b979f5) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
 - [`isCharacterCocycle_of_mem_formsMod`](../../FirstOrder/FittingBlock.lean/25-isCharacterCocycle_of_mem_formsMod.md#frag-58a801de) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
-- [`crystallineColength`](18-coefficientEmbedding-and-3-more.md#frag-a16a9469)
+- [`ribetCocycles.apply_eq_zero`](../../FirstOrder/TraceRelations.lean/10-ribetCocycles.apply_eq_zero.md#frag-2deb51b5) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`ribetCocycles.mem_selmerModule`](../../FirstOrder/TraceRelations.lean/11-ribetCocycles.mem_selmerModule.md#frag-18fdb69b) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`hasTriangleCost_of_isCharacterCocycle`](../../FirstOrder/TraceRelations.lean/23-hasTriangleCost_of_isCharacterCocycle.md#frag-bb2d18a5) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`New.Selmer.comesFromClass_of_mem_ribetCocycles`](../TateDualBound.lean/06-New.Selmer.comesFromClass_of_mem_ribetCocycles.md#frag-c4af61c9) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
+- [`mem_ribetCocycles`](14-mem_ribetCocycles.md#frag-166940fa)
 - [`ribetCocycles.exists_graph_subrepresentation`](15-ribetCocycles.exists_graph_subrepresentation.md#frag-e665657b)
+- [`crystallineColength`](18-coefficientEmbedding-and-3-more.md#frag-a16a9469)
+- [`New.Selmer.comesFromClass_of_mem_ribetCocycles`](../TateDualBound.lean/06-New.Selmer.comesFromClass_of_mem_ribetCocycles.md#frag-c4af61c9) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
+- [`New.Selmer.relLength_ribetCocycles_le`](../TateDualBound.lean/07-New.Selmer.relLength_ribetCocycles_le.md#frag-262ec32d) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-30ff222f"></a>
 ## 1 · `ribetCocycles` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9dfca405a9ca noted=9dfca405a9ca -->

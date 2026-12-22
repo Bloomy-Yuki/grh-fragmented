@@ -50,19 +50,19 @@ content_hash: 0c7d0be509ad
 - [`IsCompatibleAt`](03-IsCompatibleAt.md#frag-74defb55)
 
 **Used by:**
-- [`New.GaloisRep.sphericalCompat_of_split`](../SplitCase.lean/17-New.GaloisRep.sphericalCompat_of_split.md#frag-58cd2153) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 - [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`SphericalCompat.exists_attached`](07-SphericalCompat.exists_attached.md#frag-8657f76c)
-- [`New.GaloisRep.sphericalCompat_of_odd`](../OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-b1e52741) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`SphericalCompat.isCompatibleAt`](08-SphericalCompat.isCompatibleAt.md#frag-ce4038d2)
 - [`New.GaloisRep.sphericalCompat_std`](../AllRanks.lean/12-New.GaloisRep.sphericalCompat_std.md#frag-f5c011d5) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`SphericalCompat.exists_attached`](07-SphericalCompat.exists_attached.md#frag-8657f76c)
+- [`SphericalCompat.isCompatibleAt`](08-SphericalCompat.isCompatibleAt.md#frag-ce4038d2)
+- [`New.GaloisRep.sphericalCompat_of_odd`](../OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-db43cb9c) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`New.GaloisRep.sphericalCompat_of_split`](../SplitCase.lean/17-New.GaloisRep.sphericalCompat_of_split.md#frag-58cd2153) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 <!-- /frag:links -->
 
 <a id="frag-9374c50a"></a>
 ## 1 · `SphericalCompat` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=be9201ecaf0d noted=be9201ecaf0d -->

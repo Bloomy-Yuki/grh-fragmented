@@ -47,7 +47,7 @@ content_hash: e7a3608773bf
 - [`map_weightRep`](../../GLn/SchurModule/SchurNorm.lean/14-map_weightRep.md#frag-e1e193c0) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
 
 **Used by:**
-- [`padicModel_mem_uniformClosure`](20-padicModel_mem_uniformClosure.md#frag-788fa8a4)
+- [`padicModel_mem_uniformClosure`](20-padicModel_mem_uniformClosure.md#frag-c5055112)
 <!-- /frag:links -->
 
 <a id="frag-8e9d18ae"></a>

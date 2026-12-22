@@ -47,7 +47,7 @@ content_hash: cc2325b8f738
 ## 1 · `IsHCParam.image_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=255e239b1513 noted=255e239b1513 -->

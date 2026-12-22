@@ -50,7 +50,7 @@ content_hash: 2edf748288e7
 ## 1 · `ThetaTori.ThetaTorus.thetaCoord_add_torsionLift` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dc7caff36251 noted=dc7caff36251 -->

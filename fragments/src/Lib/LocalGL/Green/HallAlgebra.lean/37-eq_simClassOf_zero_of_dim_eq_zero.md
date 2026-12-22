@@ -43,10 +43,10 @@ content_hash: 2312afb5b894
 - [`simClassOf_eq_of_equiv`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-070f6819)
 
 **Used by:**
-- [`classInner_evalGL_prod`](44-classInner_evalGL_prod.md#frag-446b8249)
 - [`greenCuspidal_eq_zero_of_dim_lt_one`](../CuspidalFunctions.lean/09-greenCuspidal_eq_zero_of_dim_lt_one.md#frag-5b49e5d4) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
-- [`evalGL_labelChar_mul_det`](../LabelCharacters.lean/23-evalGL_labelChar_mul_det.md#frag-b23176d0) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`mul_apply_of_dim_zero`](38-mul_apply_of_dim_zero.md#frag-b473098a)
+- [`classInner_evalGL_prod`](44-classInner_evalGL_prod.md#frag-446b8249)
+- [`evalGL_labelChar_mul_det`](../LabelCharacters.lean/23-evalGL_labelChar_mul_det.md#frag-b23176d0) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`exists_rankInner_labelChar_eq_finMean`](../../Shintani/LiftingGreenCharacters.lean/05-exists_rankInner_labelChar_eq_finMean.md#frag-e397a6f4) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: 2312afb5b894
 ## 1 · `eq_simClassOf_zero_of_dim_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0f6b36c3913e noted=0f6b36c3913e -->

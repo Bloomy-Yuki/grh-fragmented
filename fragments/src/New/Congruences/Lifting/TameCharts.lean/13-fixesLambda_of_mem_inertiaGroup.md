@@ -52,7 +52,7 @@ content_hash: 61ff62b45ac7
 ## 1 · `fixesLambda_of_mem_inertiaGroup` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=69075a802fe7 noted=69075a802fe7 -->

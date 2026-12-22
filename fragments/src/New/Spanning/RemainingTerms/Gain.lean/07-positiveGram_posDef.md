@@ -48,7 +48,7 @@ content_hash: a791b4465315
 ## 1 · `positiveGram_posDef` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9f3dc7657cb4 noted=9f3dc7657cb4 -->

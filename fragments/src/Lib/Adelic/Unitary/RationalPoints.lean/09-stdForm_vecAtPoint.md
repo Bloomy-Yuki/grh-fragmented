@@ -43,23 +43,23 @@ content_hash: 7232cdd46ee6
 - [`map_J`](../GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 
 **Used by:**
-- [`beta_vecAtPoint_eq_one`](../../../Weil/Construction/AdelicRepresentation.lean/24-beta_vecAtPoint_eq_one.md#frag-18164e5e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`smul_mem_baseLattice_of_trace_int`](../../Reduction/FirstMinimumShortBases.lean/33-smul_mem_baseLattice_of_trace_int.md#frag-1ae82f12) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
-- [`eq_zero_of_isotropic_of_definite`](../../Reduction/FirstMinimumShortBases.lean/28-eq_zero_of_isotropic_of_definite.md#frag-1dc3dca6) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`isIntegral_form`](../../Reduction/FirstMinimumShortBases.lean/22-isIntegral_form.md#frag-45e8799b) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`norm_form_le`](../../Reduction/FirstMinimumShortBases.lean/25-norm_form_le.md#frag-9e2e7660) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`eq_zero_of_isotropic_of_definite`](../../Reduction/FirstMinimumShortBases.lean/28-eq_zero_of_isotropic_of_definite.md#frag-1dc3dca6) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`smul_mem_baseLattice_of_trace_int`](../../Reduction/FirstMinimumShortBases.lean/33-smul_mem_baseLattice_of_trace_int.md#frag-1ae82f12) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`New.Rows.IsPeak.le_firstMinimum`](../../../DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/23-New.Rows.IsPeak.le_firstMinimum.md#frag-9cb5be9a) · `src/Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean`
+- [`New.Exchange.exists_torus_mul_quasiReflection_fixes`](../../../SiegelWeil/Formula/StrongApproximation.lean/02-New.Exchange.exists_torus_mul_quasiReflection_fixes.md#frag-7c85c5d0) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
+- [`beta_vecAtPoint_eq_one`](../../../Weil/Construction/AdelicRepresentation.lean/24-beta_vecAtPoint_eq_one.md#frag-18164e5e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.rho_add_of_mem_adelicPoints`](../../../Weil/DualPair/ShortIsotropicVectors.lean/20-Space.rho_add_of_mem_adelicPoints.md#frag-49cd5274) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 - [`_root_.New.Space.exists_height_mul_inv_le_max`](../../../Weil/DualPair/ThetaLiftConvergence.lean/03-_root_.New.Space.exists_height_mul_inv_le_max.md#frag-62739609) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
-- [`New.Exchange.exists_torus_mul_quasiReflection_fixes`](../../../SiegelWeil/Formula/StrongApproximation.lean/02-New.Exchange.exists_torus_mul_quasiReflection_fixes.md#frag-7c85c5d0) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
 - [`New.Parameters.exists_intCast_eq_norm_archCoords_sq`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/10-New.Parameters.exists_intCast_eq_norm_archCoords_sq.md#frag-7d3f720e) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`New.Rows.IsPeak.le_firstMinimum`](../../../DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/23-New.Rows.IsPeak.le_firstMinimum.md#frag-9cb5be9a) · `src/Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean`
-- [`norm_form_le`](../../Reduction/FirstMinimumShortBases.lean/25-norm_form_le.md#frag-9e2e7660) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 <!-- /frag:links -->
 
 <a id="frag-1857e15a"></a>
 ## 1 · `stdForm_vecAtPoint` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=26023f39860d noted=26023f39860d -->

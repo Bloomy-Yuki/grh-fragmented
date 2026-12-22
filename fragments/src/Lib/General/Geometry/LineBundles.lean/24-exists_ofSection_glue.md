@@ -46,9 +46,9 @@ content_hash: 45335cfc2636
 - [`ofSection_topIso_hom`, `ofSection_appTop`, `ofSection_ΓSpecIso_inv`](23-ofSection_appTop-and-2-more.md#frag-51451942)
 
 **Used by:**
-- [`IsFrame.exists_eq_mul`](39-IsFrame.exists_eq_mul.md#frag-174630ec)
-- [`exists_isSection_eq_mul`](29-exists_isSection_eq_mul.md#frag-19bbe833)
 - [`exists_ofSection`](25-exists_ofSection-and-3-more.md#frag-2e0e2fc3)
+- [`exists_isSection_eq_mul`](29-exists_isSection_eq_mul.md#frag-19bbe833)
+- [`IsFrame.exists_eq_mul`](39-IsFrame.exists_eq_mul.md#frag-174630ec)
 <!-- /frag:links -->
 
 <a id="frag-1b057f96"></a>

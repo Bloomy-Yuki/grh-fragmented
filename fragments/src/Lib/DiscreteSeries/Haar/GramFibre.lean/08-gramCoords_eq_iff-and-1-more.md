@@ -44,8 +44,8 @@ content_hash: 5028e39549d1
 **Used by:**
 - [`leFibreMeasure_dualCols`](../../Bessel/FrameFibre.lean/09-leFibreMeasure_dualCols.md#frag-2adc2aee) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
 - [`gramCoords_dualFrameOfGram_mul`](../../../../New/Spanning/Bessel/MeanValue.lean/20-gramCoords_dualFrameOfGram_mul.md#frag-cf16b32f) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`setLIntegral_openCell_frame_coords_le`](../../../../New/Spanning/Bessel/MeanValue.lean/23-setLIntegral_openCell_frame_coords_le.md#frag-512e1087) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`leFibreMeasure_conjTranspose_mul_mul`](09-leFibreMeasure_conjTranspose_mul_mul.md#frag-d4a68fa3)
+- [`setLIntegral_openCell_frame_coords_le`](../../../../New/Spanning/Bessel/MeanValue.lean/23-setLIntegral_openCell_frame_coords_le.md#frag-512e1087) · `src/New/Spanning/Bessel/MeanValue.lean`
 <!-- /frag:links -->
 
 <a id="frag-fdedf8d4"></a>

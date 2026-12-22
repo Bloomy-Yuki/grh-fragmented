@@ -48,8 +48,8 @@ content_hash: d5a91aa1f3bc
 - [`order_subst`](02-order_subst.md#frag-2cbfd31a)
 
 **Used by:**
-- [`reducedOrder_rescale`](13-reducedOrder_rescale.md#frag-6e52fd26)
 - [`isUnit_coeff_primeNorm_of_rescale_formalParam_eq`](../FormalParameter.lean/07-isUnit_coeff_primeNorm_of_rescale_formalParam_eq.md#frag-af86985f) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`reducedOrder_rescale`](13-reducedOrder_rescale.md#frag-6e52fd26)
 - [`reducedOrder_aeval_translatedX_le`](20-reducedOrder_aeval_translatedX_le.md#frag-d189666c)
 <!-- /frag:links -->
 

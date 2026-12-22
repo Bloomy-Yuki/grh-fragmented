@@ -44,19 +44,19 @@ content_hash: e3be97254e0d
 - [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
-- [`IsPadicAt.residueCard_eq`, `IsPadicAt.isUniformiser_iff`](19-IsPadicAt.residueCard_eq-and-1-more.md#frag-0218e8d3)
 - [`_root_.New.IsPadicAt.below`](../../Local/ArtinMap.lean/15-_root_.New.IsPadicAt.below.md#frag-240a0450) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`nonempty_isCompletionEmb_of_isPadicAt`](18-nonempty_isCompletionEmb_of_isPadicAt.md#frag-36078038)
-- [`IsPlaceOver.exists_isCompletionEmb`](20-IsPlaceOver.exists_isCompletionEmb.md#frag-6972bc06)
 - [`isNormCompatible`](../../Local/ArtinMap.lean/18-isNormCompatible.md#frag-d7d9c9db) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`IsCompletionEmb`](15-IsCompletionEmb.md#frag-dfd3a11b)
+- [`nonempty_isCompletionEmb_of_isPadicAt`](18-nonempty_isCompletionEmb_of_isPadicAt.md#frag-36078038)
+- [`IsPadicAt.residueCard_eq`, `IsPadicAt.isUniformiser_iff`](19-IsPadicAt.residueCard_eq-and-1-more.md#frag-0218e8d3)
+- [`IsPlaceOver.exists_isCompletionEmb`](20-IsPlaceOver.exists_isCompletionEmb.md#frag-6972bc06)
 <!-- /frag:links -->
 
 <a id="frag-ffd6e5f4"></a>
 ## 1 · `IsPadicAt` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b91a88d76c5b noted=b91a88d76c5b -->

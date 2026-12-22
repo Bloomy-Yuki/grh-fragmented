@@ -45,8 +45,8 @@ content_hash: b8dd0c022b10
 - [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](../../Places/DecompositionCompletion.lean/24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-15e14453) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 
 **Used by:**
-- [`exists_map_eq_map_pow_of_isTameGenerator`](../../../../New/Congruences/Selmer/GeneralTheorem.lean/05-exists_map_eq_map_pow_of_isTameGenerator.md#frag-079f72eb) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
 - [`tame_inertia`](36-tame_inertia.md#frag-db46ab2a)
+- [`exists_map_eq_map_pow_of_isTameGenerator`](../../../../New/Congruences/Selmer/GeneralTheorem.lean/05-exists_map_eq_map_pow_of_isTameGenerator.md#frag-079f72eb) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-c2ea7977"></a>

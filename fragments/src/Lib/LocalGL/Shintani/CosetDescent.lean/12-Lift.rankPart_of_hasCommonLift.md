@@ -50,7 +50,7 @@ content_hash: aac7954e0f06
 ## 1 · `Lift.rankPart_of_hasCommonLift` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d5091f944360 noted=d5091f944360 -->

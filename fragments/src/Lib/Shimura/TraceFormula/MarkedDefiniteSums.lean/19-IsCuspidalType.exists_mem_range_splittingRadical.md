@@ -51,7 +51,7 @@ content_hash: 30cfd4632ae2
 ## 1 · `IsCuspidalType.exists_mem_range_splittingRadical` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=71c826a67e45 noted=71c826a67e45 -->

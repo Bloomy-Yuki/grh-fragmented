@@ -42,12 +42,12 @@ content_hash: c645e125468c
 
 **Used by:**
 - [`PlaceData.exists_mem_congruenceSubgroup_of_inner_ne_zero`](../../../../New/Spanning/Frames/BesselVector.lean/15-PlaceData.exists_mem_congruenceSubgroup_of_inner_ne_zero.md#frag-4662fa25) · `src/New/Spanning/Frames/BesselVector.lean`
-- [`PlaceData.inv_mul_mem_congruenceSubgroup_iff`](../../../../New/Spanning/MainTerm/KloostermanSum.lean/05-PlaceData.inv_mul_out_mem-and-5-more.md#frag-501b4071) · `src/New/Spanning/MainTerm/KloostermanSum.lean`
 - [`setLIntegral_congruenceSubgroup_integral_sq`](../../../../New/Spanning/Frames/BesselVector.lean/22-setLIntegral_congruenceSubgroup_integral_sq.md#frag-5d8c8918) · `src/New/Spanning/Frames/BesselVector.lean`
-- [`IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besselVector_apply`](../../../../New/Spanning/MainTerm/KloostermanSum.lean/07-IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besse.md#frag-830c6ffa) · `src/New/Spanning/MainTerm/KloostermanSum.lean`
-- [`IsFillingData.cosetAmplitude_eq_kloostermanSum_smul`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/30-IsFillingData.cosetAmplitude_eq_kloostermanSum_smul.md#frag-b8fc60a9) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`PlaceData.besselVector_mul_right`](../../../../New/Spanning/Frames/TopCorrelation.lean/14-PlaceData.besselVector_mul_right.md#frag-b92c6beb) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`lintegral_inner_besselVector_sq_mul_le`](../../../../New/Spanning/Frames/BesselVector.lean/31-lintegral_inner_besselVector_sq_mul_le.md#frag-ca4cca1b) · `src/New/Spanning/Frames/BesselVector.lean`
+- [`PlaceData.besselVector_mul_right`](../../../../New/Spanning/Frames/TopCorrelation.lean/14-PlaceData.besselVector_mul_right.md#frag-b92c6beb) · `src/New/Spanning/Frames/TopCorrelation.lean`
+- [`IsFillingData.cosetAmplitude_eq_kloostermanSum_smul`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/30-IsFillingData.cosetAmplitude_eq_kloostermanSum_smul.md#frag-b8fc60a9) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`PlaceData.inv_mul_mem_congruenceSubgroup_iff`](../../../../New/Spanning/MainTerm/KloostermanSum.lean/05-PlaceData.inv_mul_out_mem-and-5-more.md#frag-501b4071) · `src/New/Spanning/MainTerm/KloostermanSum.lean`
+- [`IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besselVector_apply`](../../../../New/Spanning/MainTerm/KloostermanSum.lean/07-IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besse.md#frag-830c6ffa) · `src/New/Spanning/MainTerm/KloostermanSum.lean`
 - [`sum_sq_norm_integral_extendedBesselChar_conjugate_le`](../../../../New/Spanning/Unfolding/Moments.lean/33-sum_sq_norm_integral_extendedBesselChar_conjugate_le.md#frag-ef9209ca) · `src/New/Spanning/Unfolding/Moments.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: c645e125468c
 ## 1 · `conj_mem_unitaryLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=600270037509 noted=600270037509 -->

@@ -54,10 +54,10 @@ content_hash: f1ae00377ec5
 - [`coe_inv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-13e40d92) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`trace_mul_eq_trace_add_sum_of_inducesOn`](13-trace_mul_eq_trace_add_sum_of_inducesOn.md#frag-3ed035f6)
-- [`IsStationary.isLaplaceDatum`](../PositionGroup.lean/16-IsStationary.isLaplaceDatum.md#frag-654129fd) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`exists_inducedHom_eq`](../PositionGroup.lean/15-exists_inducedHom_eq.md#frag-818fc2b8) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 - [`isometry_formAdjoint_conj`](../PositionGroup.lean/10-isometry_formAdjoint_conj.md#frag-ad4d84a7) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`exists_inducedHom_eq`](../PositionGroup.lean/15-exists_inducedHom_eq.md#frag-818fc2b8) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`IsStationary.isLaplaceDatum`](../PositionGroup.lean/16-IsStationary.isLaplaceDatum.md#frag-654129fd) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`trace_mul_eq_trace_add_sum_of_inducesOn`](13-trace_mul_eq_trace_add_sum_of_inducesOn.md#frag-3ed035f6)
 - [`IsStationary.phase_eq`](19-IsStationary.phase_eq.md#frag-3eb09540)
 - [`IsPosition.trace_eq`](18-IsPosition.trace_eq.md#frag-53c758a7)
 - [`vec_orthogonal_sub_one_mul`](../PositionGroup.lean/07-vec_orthogonal_sub_one_mul.md#frag-3aaf9890) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`

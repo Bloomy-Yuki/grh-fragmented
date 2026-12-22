@@ -47,11 +47,11 @@ content_hash: 2542a7f7dda4
 - [`paramsCorrespond_leftPair`](../../../UpperBound/Objects/Parameters.lean/49-paramsCorrespond_leftPair.md#frag-03d72558) · `src/New/UpperBound/Objects/Parameters.lean`
 
 **Used by:**
-- [`exists_triangleLift_reversalScalar_eq`](../ChainNorms.lean/16-exists_triangleLift_reversalScalar_eq.md#frag-5badd9fb) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`exists_squareLaw_triangleReversedLift`](../ChainNorms.lean/09-exists_squareLaw_triangleReversedLift.md#frag-83153d1c) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`exists_isTriangle`](../ChainNorms.lean/19-exists_isTriangle.md#frag-accd21eb) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`exists_inner_triangleLift_eq`](../ChainNorms.lean/17-exists_inner_triangleLift_eq.md#frag-bb43cdca) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`exists_squareLaw_triangleTransposedLift`](../ChainNorms.lean/07-exists_squareLaw_triangleTransposedLift.md#frag-edf6e80e) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_squareLaw_triangleReversedLift`](../ChainNorms.lean/09-exists_squareLaw_triangleReversedLift.md#frag-83153d1c) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_triangleLift_reversalScalar_eq`](../ChainNorms.lean/16-exists_triangleLift_reversalScalar_eq.md#frag-5badd9fb) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_inner_triangleLift_eq`](../ChainNorms.lean/17-exists_inner_triangleLift_eq.md#frag-bb43cdca) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_isTriangle`](../ChainNorms.lean/19-exists_isTriangle.md#frag-accd21eb) · `src/New/Determinant/Chain/ChainNorms.lean`
 <!-- /frag:links -->
 
 <a id="frag-18b31996"></a>

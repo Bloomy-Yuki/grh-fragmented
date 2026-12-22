@@ -43,19 +43,19 @@ content_hash: 1febe7056b86
 - [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`New.Exchange.centreCoeff_eq_zero_of_not_representedBy`](../../../../New/Determinant/Exchange/NegativeIndices.lean/15-New.Exchange.centreCoeff_eq_zero_of_not_representedBy.md#frag-343d8f44) · `src/New/Determinant/Exchange/NegativeIndices.lean`
-- [`instance (x : Matrix m p E) : DiscreteTopology (V.ratStabil…`](09-instance-x-Matrix-m-p-E-DiscreteTopology-V.ratStabil.md#frag-452765df)
 - [`_root_.New.Space.mem_ratStabilizer`](08-_root_.New.Space.mem_ratStabilizer.md#frag-5de01b3e)
-- [`centreCoeff_eq_integral_stabilizer`](17-centreCoeff_eq_integral_stabilizer.md#frag-7dfb4ab8)
-- [`centreCoeff_eq_integral_ratStabilizer`](16-centreCoeff_eq_integral_ratStabilizer.md#frag-8657521b)
+- [`instance (x : Matrix m p E) : DiscreteTopology (V.ratStabil…`](09-instance-x-Matrix-m-p-E-DiscreteTopology-V.ratStabil.md#frag-452765df)
 - [`fixesLeft_thetaTerm_mul`](13-thetaTerm_mul_ratEmbed_mul-and-1-more.md#frag-aebc810c)
+- [`centreCoeff_eq_integral_ratStabilizer`](16-centreCoeff_eq_integral_ratStabilizer.md#frag-8657521b)
+- [`centreCoeff_eq_integral_stabilizer`](17-centreCoeff_eq_integral_stabilizer.md#frag-7dfb4ab8)
+- [`New.Exchange.centreCoeff_eq_zero_of_not_representedBy`](../../../../New/Determinant/Exchange/NegativeIndices.lean/15-New.Exchange.centreCoeff_eq_zero_of_not_representedBy.md#frag-343d8f44) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 <!-- /frag:links -->
 
 <a id="frag-6a25fedd"></a>
 ## 1 · `_root_.New.Space.ratStabilizer` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d3b295ae3edc noted=d3b295ae3edc -->

@@ -48,7 +48,7 @@ content_hash: f6e80a302111
 ## 1 · `gradedLatticeBasis_mulVec_apply_inr` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=47cfd80dbd40 noted=47cfd80dbd40 -->

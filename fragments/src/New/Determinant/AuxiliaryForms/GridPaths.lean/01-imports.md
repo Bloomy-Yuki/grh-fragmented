@@ -35,16 +35,15 @@ content_hash: da45dc89e690
 <!-- frag:links -->
 **Source:** [`src/New/Determinant/AuxiliaryForms/GridPaths.lean` L2–32](../../../../../../src/New/Determinant/AuxiliaryForms/GridPaths.lean#L2-L32) · **File overview:** [GridPaths.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Base.lean`](../../../../Lib/Base.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-e8d157c9"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=10a32ce118b6 noted=10a32ce118b6 -->
@@ -55,10 +54,7 @@ import Lib.Base
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-0f4c2c1f"></a>

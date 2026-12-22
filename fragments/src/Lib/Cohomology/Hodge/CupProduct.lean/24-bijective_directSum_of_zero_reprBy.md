@@ -48,7 +48,7 @@ content_hash: 9307312a1228
 ## 1 · `bijective_directSum_of_zero_reprBy` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d8b1ca159ad4 noted=d8b1ca159ad4 -->

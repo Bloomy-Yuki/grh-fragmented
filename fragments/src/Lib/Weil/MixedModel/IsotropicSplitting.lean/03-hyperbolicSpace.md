@@ -47,36 +47,36 @@ content_hash: 6a30d45cafce
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`Exchange.isOrthoIntegral_hyperbolicSpace_x_inv`](07-Exchange.isOrthoIntegral_hyperbolicSpace_x_inv.md#frag-03441c91)
-- [`New.SiegelWeil.siegel_weil_one_vector`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/05-New.SiegelWeil.siegel_weil_one_vector.md#frag-0bc9744e) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`Exchange.hyperbolicSum`](15-Exchange.hyperbolicSum.md#frag-0d56ca49)
 - [`New.SiegelWeil.shearSplitting`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/02-New.SiegelWeil.shearSplitting.md#frag-102fba1c) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`New.SiegelWeil.eq_lagrangian_of_notMem_range_shear`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/03-New.SiegelWeil.eq_lagrangian_of_notMem_range_shear.md#frag-18040a4f) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`weilMultiplier_conj_levi`](../ThetaInvariance.lean/09-weilMultiplier_conj_levi.md#frag-2781fa84) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`exists_theta_homSlice_eq_mul_frameChar`](../../Periods/DescentVanishing.lean/33-exists_theta_homSlice_eq_mul_frameChar.md#frag-32641020) · `src/Lib/Weil/Periods/DescentVanishing.lean`
-- [`DescentsVanish.integral_frameChar_eq_zero`](../../Periods/DescentVanishing.lean/34-DescentsVanish.integral_frameChar_eq_zero.md#frag-39981acf) · `src/Lib/Weil/Periods/DescentVanishing.lean`
-- [`integral_blockEmb_eq_zero_of_descentsVanish`](../../Periods/DescentVanishing.lean/39-integral_blockEmb_eq_zero_of_descentsVanish.md#frag-3b13fdbc) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`New.SiegelWeil.zeroTerm_shearSplitting`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/04-New.SiegelWeil.zeroTerm_shearSplitting.md#frag-a1c14905) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`New.SiegelWeil.siegel_weil_one_vector`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/05-New.SiegelWeil.siegel_weil_one_vector.md#frag-f520d116) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`New.SiegelWeil.siegel_weil_fourierCoeff`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/11-New.SiegelWeil.siegel_weil_fourierCoeff.md#frag-9fe9f893) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`New.SiegelWeil.exists_mixedValue_eq_gaussian_mul`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/13-New.SiegelWeil.exists_mixedValue_eq_gaussian_mul.md#frag-fff961f6) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`New.classSum_eq_mul_normDensity`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/18-New.classSum_eq_mul_normDensity.md#frag-494ffd36) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`New.hyperbolicSplitting`](../AdaptedSplitting.lean/03-New.hyperbolicSplitting.md#frag-4d9545e2) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
-- [`New.SiegelWeil.zeroTerm_shearSplitting`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/04-New.SiegelWeil.zeroTerm_shearSplitting.md#frag-55807b8b) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`exists_isAdapted_and_frame_eq`](53-exists_isAdapted_and_frame_eq.md#frag-6f9de384)
-- [`New.SiegelWeil.exists_mixedValue_eq_gaussian_mul`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/13-New.SiegelWeil.exists_mixedValue_eq_gaussian_mul.md#frag-72814e36) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`Exchange.isOrthoIntegral_hyperbolicSpace_x`](06-Exchange.isOrthoIntegral_hyperbolicSpace_x.md#frag-815d2b1f)
 - [`exists_isBaseAdapted_comp_removePlanes`](../AdaptedSplitting.lean/13-exists_isBaseAdapted_comp_removePlanes.md#frag-86e636a3) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
-- [`exists_zeroTerm`](../ZeroTerm.lean/03-exists_zeroTerm.md#frag-870fa522) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`exists_hyperbolic_levi_multiplier_nonneg`](../ThetaInvariance.lean/04-exists_hyperbolic_levi_multiplier_nonneg.md#frag-97c3fdec) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`Exchange.isOrthoIntegral_hyperbolicSpace_x`](06-Exchange.isOrthoIntegral_hyperbolicSpace_x.md#frag-815d2b1f)
+- [`Exchange.isOrthoIntegral_hyperbolicSpace_x_inv`](07-Exchange.isOrthoIntegral_hyperbolicSpace_x_inv.md#frag-03441c91)
 - [`Exchange.isOrthoIntegral_hyperbolicSpace`](08-Exchange.isOrthoIntegral_hyperbolicSpace-and-4-more.md#frag-99cb3924)
-- [`integral_conj_pairTheta_mul_algFormCoeff_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/05-integral_conj_pairTheta_mul_algFormCoeff_eq_zero.md#frag-9c3b3df5) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`New.SiegelWeil.siegel_weil_fourierCoeff`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/11-New.SiegelWeil.siegel_weil_fourierCoeff.md#frag-9fe9f893) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`DescentsVanish.integral_frameChar_mul_blockPeriod_eq_zero`](../../Periods/DescentVanishing.lean/35-DescentsVanish.integral_frameChar_mul_blockPeriod_eq_zero.md#frag-c3c3d909) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`Exchange.hyperbolicSum`](15-Exchange.hyperbolicSum.md#frag-0d56ca49)
+- [`exists_isAdapted_and_frame_eq`](53-exists_isAdapted_and_frame_eq.md#frag-d5591d9d)
+- [`exists_hyperbolic_levi_multiplier_nonneg`](../ThetaInvariance.lean/04-exists_hyperbolic_levi_multiplier_nonneg.md#frag-c58a8631) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`weilMultiplier_conj_levi`](../ThetaInvariance.lean/09-weilMultiplier_conj_levi.md#frag-f1b777ca) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`exists_zeroTerm`](../ZeroTerm.lean/03-exists_zeroTerm.md#frag-870fa522) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`hasIntegrableTerms_hyperbolicSplitting_of_isRapid`](../../Periods/DescentVanishing.lean/32-hasIntegrableTerms_hyperbolicSplitting_of_isRapid.md#frag-ec7a5e0f) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`exists_theta_homSlice_eq_mul_frameChar`](../../Periods/DescentVanishing.lean/33-exists_theta_homSlice_eq_mul_frameChar.md#frag-32641020) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`DescentsVanish.integral_frameChar_eq_zero`](../../Periods/DescentVanishing.lean/34-DescentsVanish.integral_frameChar_eq_zero.md#frag-3a9c8473) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`DescentsVanish.integral_frameChar_mul_blockPeriod_eq_zero`](../../Periods/DescentVanishing.lean/35-DescentsVanish.integral_frameChar_mul_blockPeriod_eq_zero.md#frag-c3c3d909) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`integral_blockEmb_eq_zero_of_descentsVanish`](../../Periods/DescentVanishing.lean/39-integral_blockEmb_eq_zero_of_descentsVanish.md#frag-3b13fdbc) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`integral_conj_pairTheta_mul_algFormCoeff_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/05-integral_conj_pairTheta_mul_algFormCoeff_eq_zero.md#frag-9c3b3df5) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-6295ae0f"></a>
 ## 1 · `hyperbolicSpace` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2f044405cf49 noted=2f044405cf49 -->

@@ -49,7 +49,7 @@ content_hash: 8e9b137d263d
 ## 1 · `PlaceData.IsPairingKernel.measurable_deepModulus` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e5646cc69e0e noted=e5646cc69e0e -->

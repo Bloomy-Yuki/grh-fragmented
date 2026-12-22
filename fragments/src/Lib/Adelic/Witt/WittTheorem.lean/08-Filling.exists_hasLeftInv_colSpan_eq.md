@@ -39,21 +39,21 @@ content_hash: 48e19219288a
 - [`HasLeftInv`, `colSpan`](02-HasLeftInv-and-3-more.md#frag-cc00981d)
 
 **Used by:**
-- [`exists_mul_eq_of_finAdeleMatrix_mul_eq`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/03-exists_mul_eq_of_finAdeleMatrix_mul_eq.md#frag-0309ffb2) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`hasLevelLifts_of_col_mem`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/24-hasLevelLifts_of_col_mem.md#frag-0d0e6704) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`exists_sub_one_mul_eq_isotropicFramePair_mul_add`](../../../../New/Spanning/RemainingTerms/Gain.lean/21-exists_sub_one_mul_eq_isotropicFramePair_mul_add.md#frag-13ac365b) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`exists_isPrimitiveMatrix_mul_finAdeleMatrix`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/06-exists_isPrimitiveMatrix_mul_finAdeleMatrix.md#frag-4d9a839f) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
-- [`exists_isKernelExtension`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/05-exists_isKernelExtension.md#frag-6c2efb01) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
-- [`isotropicRowsIndex_mul_torsionIndex_ne_zero`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/12-isotropicRowsIndex_mul_torsionIndex_ne_zero.md#frag-81e9a8ce) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`nonempty_linkSplitting`](../../../../New/Spanning/RemainingTerms/Cut.lean/17-nonempty_linkSplitting.md#frag-ee14c3e6) · `src/New/Spanning/RemainingTerms/Cut.lean`
 - [`Lagrangian.exists_completeSplitting`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/08-Lagrangian.exists_completeSplitting.md#frag-f3ea1357) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`nonempty_linkSplitting`](../../../../New/Spanning/RemainingTerms/Cut.lean/17-nonempty_linkSplitting.md#frag-ee14c3e6) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`exists_mul_eq_of_finAdeleMatrix_mul_eq`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/03-exists_mul_eq_of_finAdeleMatrix_mul_eq.md#frag-0309ffb2) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`exists_sub_one_mul_eq_isotropicFramePair_mul_add`](../../../../New/Spanning/RemainingTerms/Gain.lean/21-exists_sub_one_mul_eq_isotropicFramePair_mul_add.md#frag-13ac365b) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`isotropicRowsIndex_mul_torsionIndex_ne_zero`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/12-isotropicRowsIndex_mul_torsionIndex_ne_zero.md#frag-81e9a8ce) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`hasLevelLifts_of_col_mem`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/24-hasLevelLifts_of_col_mem.md#frag-0d0e6704) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`exists_isKernelExtension`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/05-exists_isKernelExtension.md#frag-6c2efb01) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
+- [`exists_isPrimitiveMatrix_mul_finAdeleMatrix`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/06-exists_isPrimitiveMatrix_mul_finAdeleMatrix.md#frag-4d9a839f) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-ca475b1f"></a>
 ## 1 · `Filling.exists_hasLeftInv_colSpan_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a6734d39876f noted=a6734d39876f -->

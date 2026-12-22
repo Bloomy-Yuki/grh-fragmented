@@ -39,34 +39,34 @@ content_hash: e0d1b059cfa2
 - [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)
 
 **Used by:**
-- [`New.GaloisRep.mem_or_star_mem_insert_filter_of_isSplitPrimeToDisc`](../../../GaloisRep/Main/SeedRepresentation.lean/12-New.GaloisRep.mem_or_star_mem_insert_filter_of_isSplitPrimeT.md#frag-12d7eeda) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`betaKInE_mul_star_notMem_of_star_eq`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/50-betaKInE_mul_star_notMem_of_star_eq.md#frag-15655506) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`New.exists_sq_eq_q_of_star_eq`](../../../General/NumberTheory/FrobeniusOrbits.lean/05-New.exists_sq_eq_q_of_star_eq.md#frag-17a6a638) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
-- [`New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q`](../../../Shimura/HeckeTower/HeckeData.lean/11-New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q.md#frag-31cdee30) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`localGroupAlgebra_le_endPreserving`](../../../GaloisRep/TaylorWiles.lean/06-localGroupAlgebra_le_endPreserving.md#frag-3448ae35) · `src/Lib/GaloisRep/TaylorWiles.lean`
-- [`New.two_notMem_of_star_eq`](../../../General/NumberTheory/FrobeniusOrbits.lean/04-New.two_notMem_of_star_eq.md#frag-377202ad) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
 - [`QuadField.star_ne_of_chiK_eq_one`](../../../CM/FormalGroup/PrimeNotation.lean/23-QuadField.star_ne_of_chiK_eq_one.md#frag-5158e09b) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
-- [`New.GaloisRep.isSafe_and_mem_of_mem_iff`](../../../GaloisRep/Main/SeedRepresentation.lean/16-New.GaloisRep.isSafe_and_mem_of_mem_iff.md#frag-588f63a3) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`IsMarked.maxCompactAt_le_levelX`](../../../../New/UpperBound/Divisibility/MarkedPrimes.lean/24-IsMarked.maxCompactAt_le_levelX.md#frag-7c1aa338) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
-- [`isSplitLevel_piNPlaces`](../../../../New/UpperBound/Objects/Columns.lean/30-isSplitLevel_piNPlaces.md#frag-8076e05b) · `src/New/UpperBound/Objects/Columns.lean`
-- [`nonempty_infinitePlace_equiv_finPlace`](../../../../New/Derivatives/Field/WeilData.lean/06-nonempty_infinitePlace_equiv_finPlace.md#frag-826c0bb1) · `src/New/Derivatives/Field/WeilData.lean`
-- [`natCast_mem_of_mem_nonInducedPlaces`](../../../../New/UpperBound/Divisibility/SetupAtLevel.lean/03-star_inducedPlace_mem_nonInducedPlaces-and-1-more.md#frag-9786d45d) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`star_mem_piNPlaces_iff`](../../../../New/UpperBound/Objects/Columns.lean/29-mem_piNPlaces-and-1-more.md#frag-b7b32c5d) · `src/New/UpperBound/Objects/Columns.lean`
-- [`New.GaloisRep.isSafe_of_notMem_image_below`](../../../GaloisRep/Main/SeedRepresentation.lean/17-New.GaloisRep.isSafe_of_notMem_image_below.md#frag-b9938b18) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`v_star_alpha_apply`](../../../../New/Derivatives/Field/WeilData.lean/18-v_star_alpha_apply.md#frag-ba02868a) · `src/New/Derivatives/Field/WeilData.lean`
+- [`exists_mul_conj_eq_pow`](../../../CM/FormalGroup/PrimeNotation.lean/24-exists_mul_conj_eq_pow.md#frag-f2cb7da5) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`IsPlaceOver.conjPlace_star`](../../../ClassField/Global/CMSplittingCharacters.lean/35-conjPlace_conjPlace-and-2-more.md#frag-c3c4ff3e) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`placeOfEmb_comp_star`](../../../ClassField/Places/ValuationSubrings.lean/34-placeOfEmb_comp_star.md#frag-d461bd03) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
-- [`exists_smul_eq_or_star`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/46-exists_smul_eq_or_star.md#frag-da949d53) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`primeBelowPlus_star`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/03-primeBelowPlus_star-and-1-more.md#frag-ec7525f6) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`New.GaloisRep.mem_or_star_mem_insert_filter_of_isSplitPrimeToDisc`](../../../GaloisRep/Main/SeedRepresentation.lean/12-New.GaloisRep.mem_or_star_mem_insert_filter_of_isSplitPrimeT.md#frag-12d7eeda) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.isSafe_and_mem_of_mem_iff`](../../../GaloisRep/Main/SeedRepresentation.lean/16-New.GaloisRep.isSafe_and_mem_of_mem_iff.md#frag-588f63a3) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.isSafe_of_notMem_image_below`](../../../GaloisRep/Main/SeedRepresentation.lean/17-New.GaloisRep.isSafe_of_notMem_image_below.md#frag-b9938b18) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`localGroupAlgebra_le_endPreserving`](../../../GaloisRep/TaylorWiles.lean/06-localGroupAlgebra_le_endPreserving.md#frag-3448ae35) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`New.two_notMem_of_star_eq`](../../../General/NumberTheory/FrobeniusOrbits.lean/04-New.two_notMem_of_star_eq.md#frag-377202ad) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
+- [`New.exists_sq_eq_q_of_star_eq`](../../../General/NumberTheory/FrobeniusOrbits.lean/05-New.exists_sq_eq_q_of_star_eq.md#frag-17a6a638) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
 - [`New.finite_prime_q_star_eq`](../../../General/NumberTheory/FrobeniusOrbits.lean/06-New.finite_prime_q_star_eq.md#frag-f20fcb7e) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
-- [`exists_mul_conj_eq_pow`](../../../CM/FormalGroup/PrimeNotation.lean/24-exists_mul_conj_eq_pow.md#frag-f2cb7da5) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
+- [`New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q`](../../../Shimura/HeckeTower/HeckeData.lean/11-New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q.md#frag-31cdee30) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`primeBelowPlus_star`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/03-primeBelowPlus_star-and-1-more.md#frag-ec7525f6) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`exists_smul_eq_or_star`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/46-exists_smul_eq_or_star.md#frag-da949d53) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`betaKInE_mul_star_notMem_of_star_eq`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/50-betaKInE_mul_star_notMem_of_star_eq.md#frag-15655506) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`nonempty_infinitePlace_equiv_finPlace`](../../../../New/Derivatives/Field/WeilData.lean/06-nonempty_infinitePlace_equiv_finPlace.md#frag-826c0bb1) · `src/New/Derivatives/Field/WeilData.lean`
+- [`v_star_alpha_apply`](../../../../New/Derivatives/Field/WeilData.lean/18-v_star_alpha_apply.md#frag-ba02868a) · `src/New/Derivatives/Field/WeilData.lean`
+- [`IsMarked.maxCompactAt_le_levelX`](../../../../New/UpperBound/Divisibility/MarkedPrimes.lean/24-IsMarked.maxCompactAt_le_levelX.md#frag-7c1aa338) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`natCast_mem_of_mem_nonInducedPlaces`](../../../../New/UpperBound/Divisibility/SetupAtLevel.lean/03-star_inducedPlace_mem_nonInducedPlaces-and-1-more.md#frag-9786d45d) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`star_mem_piNPlaces_iff`](../../../../New/UpperBound/Objects/Columns.lean/29-mem_piNPlaces-and-1-more.md#frag-b7b32c5d) · `src/New/UpperBound/Objects/Columns.lean`
+- [`isSplitLevel_piNPlaces`](../../../../New/UpperBound/Objects/Columns.lean/30-isSplitLevel_piNPlaces.md#frag-8076e05b) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
 <a id="frag-726c9f20"></a>
 ## 1 · `mem_star_place` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2830c4f4ac3c noted=2830c4f4ac3c -->

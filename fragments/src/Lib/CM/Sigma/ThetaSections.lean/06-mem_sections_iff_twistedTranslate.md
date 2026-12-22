@@ -41,8 +41,8 @@ content_hash: 457f70a6e530
 - [`thetaShift_of_mem`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/26-thetaShift_of_mem.md#frag-5ea013f8) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
-- [`twistedTranslate_comp_mem`](49-twistedTranslate_comp_mem.md#frag-47847633)
 - [`comp_mul_mem_sections`](33-comp_mul_mem_sections.md#frag-f23abd6b)
+- [`twistedTranslate_comp_mem`](49-twistedTranslate_comp_mem.md#frag-47847633)
 <!-- /frag:links -->
 
 <a id="frag-08af1ec8"></a>

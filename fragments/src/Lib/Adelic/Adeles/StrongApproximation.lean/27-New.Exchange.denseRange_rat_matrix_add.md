@@ -41,9 +41,9 @@ content_hash: 8d83c910a45e
 - [`strong_approximation`](25-strong_approximation.md#frag-e1134be1)
 
 **Used by:**
-- [`New.Exchange.IsAutFunction.apply_eq_apply_one`](../../../SiegelWeil/Formula/StrongApproximation.lean/04-New.Exchange.IsAutFunction.apply_eq_apply_one.md#frag-0bee8a02) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
-- [`weak_approximation`](../../Unitary/WeakApproximation.lean/19-weak_approximation.md#frag-352a40c5) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
 - [`Core.exists_form_pos_and_unit`](../../Landherr.lean/07-Core.exists_form_pos_and_unit.md#frag-96e20ffb) · `src/Lib/Adelic/Landherr.lean`
+- [`weak_approximation`](../../Unitary/WeakApproximation.lean/19-weak_approximation.md#frag-352a40c5) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
+- [`New.Exchange.IsAutFunction.apply_eq_apply_one`](../../../SiegelWeil/Formula/StrongApproximation.lean/04-New.Exchange.IsAutFunction.apply_eq_apply_one.md#frag-0bee8a02) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
 - [`ShearInvariant.partialMean_radicalCentre_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/38-ShearInvariant.partialMean_radicalCentre_mul.md#frag-a7f5ad0a) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`borderedCentreCoeff_radicalElement_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/40-borderedCentreCoeff_radicalElement_mul.md#frag-f4b23d02) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 <!-- /frag:links -->

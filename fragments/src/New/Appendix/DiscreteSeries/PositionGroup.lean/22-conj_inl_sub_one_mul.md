@@ -40,16 +40,16 @@ content_hash: 5e63c98bf6b7
 - [`conj_inl_sub_one`](20-conj_inl_sub_one.md#frag-19542e77)
 
 **Used by:**
-- [`IsPosition.exists_conj_inl_eq`](25-IsPosition.exists_conj_inl_eq.md#frag-1b5a5bef)
 - [`lowersFlag_conj_inl_sub_one`](23-lowersFlag_conj_inl_sub_one.md#frag-55127d21)
 - [`inducesOn_conj_inl_sub_one`](24-inducesOn_conj_inl_sub_one.md#frag-e5010f3d)
+- [`IsPosition.exists_conj_inl_eq`](25-IsPosition.exists_conj_inl_eq.md#frag-1b5a5bef)
 <!-- /frag:links -->
 
 <a id="frag-b8283f0a"></a>
 ## 1 · `conj_inl_sub_one_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3e459bb126f1 noted=3e459bb126f1 -->

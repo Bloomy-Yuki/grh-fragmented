@@ -38,9 +38,9 @@ content_hash: c155f7395297
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`sum_range_char_add`](07-sum_range_char_add.md#frag-088ebcd2)
-- [`norm_sum_char_sub_le`](08-norm_sum_char_sub_le.md#frag-34388ff3)
-- [`charMean_eq_zero`, `norm_charMean_le_one`](06-norm_charMean_le_one-and-1-more.md#frag-79db7b43)
+- [`norm_charMean_le_one`, `charMean_eq_zero`](06-norm_charMean_le_one-and-1-more.md#frag-e2ed0338)
+- [`sum_range_char_add`](07-sum_range_char_add.md#frag-3558cc73)
+- [`norm_sum_char_sub_le`](08-norm_sum_char_sub_le.md#frag-3949cddc)
 - [`norm_regularL_le_linear`](14-norm_regularL_le_linear.md#frag-d5772c11)
 <!-- /frag:links -->
 
@@ -48,7 +48,7 @@ content_hash: c155f7395297
 ## 1 · `charMean` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=31ad8881226a noted=31ad8881226a -->

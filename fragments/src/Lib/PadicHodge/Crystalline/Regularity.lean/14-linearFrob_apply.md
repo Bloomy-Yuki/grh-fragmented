@@ -47,13 +47,13 @@ content_hash: 1253c715d2d8
 - [`tensorAction_smul`](../Basic.lean/27-baseChange_eq_periodTensorMap-and-1-more.md#frag-30663056) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`New.GaloisRep.exists_periodTensorMap_eq_linearFrob`](../../Limit/TraceLimit.lean/09-New.GaloisRep.exists_periodTensorMap_eq_linearFrob.md#frag-24b1c9a2) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`linearFrob_zero_apply`](15-linearFrob_zero_apply.md#frag-2bb577c8)
-- [`linearFrob_twist_cyclotomicGp`](20-linearFrob_twist_cyclotomicGp.md#frag-57f4a90e)
-- [`linearFrob_mul`](16-linearFrob_mul.md#frag-7c713847)
-- [`linearFrob_baseChangePairing`](26-linearFrob_baseChangePairing.md#frag-93a146f6)
 - [`sum_linearFrob_apply_eq_zero`](../../../PadicComparison/CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-c3fbc3cf) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`isKilledBy_X_sub_C_of_unramified_char`](../../Characters.lean/37-isKilledBy_X_sub_C_of_unramified_char.md#frag-d7de8be9) · `src/Lib/PadicHodge/Characters.lean`
+- [`linearFrob_zero_apply`](15-linearFrob_zero_apply.md#frag-2bb577c8)
+- [`linearFrob_mul`](16-linearFrob_mul.md#frag-7c713847)
+- [`linearFrob_twist_cyclotomicGp`](20-linearFrob_twist_cyclotomicGp.md#frag-57f4a90e)
+- [`linearFrob_baseChangePairing`](26-linearFrob_baseChangePairing.md#frag-93a146f6)
+- [`New.GaloisRep.exists_periodTensorMap_eq_linearFrob`](../../Limit/TraceLimit.lean/09-New.GaloisRep.exists_periodTensorMap_eq_linearFrob.md#frag-24b1c9a2) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`sum_coeff_smul_conjForm_apply_eq_zero`](../../../../New/Congruences/Lifting/TameCharts.lean/04-sum_coeff_smul_conjForm_apply_eq_zero.md#frag-e9f0994f) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 

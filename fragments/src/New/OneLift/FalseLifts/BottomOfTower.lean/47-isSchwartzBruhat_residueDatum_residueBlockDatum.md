@@ -51,7 +51,7 @@ content_hash: 0282b2e47672
 ## 1 · `isSchwartzBruhat_residueDatum_residueBlockDatum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=54d74736c0e0 noted=54d74736c0e0 -->

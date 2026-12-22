@@ -66,8 +66,8 @@ content_hash: 9f0b50e9d922
 
 **Used by:**
 - [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_isHigmanProjective`](13-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_isHigmanProje.md#frag-6f58a421)
-- [`exists_hasFewCocycles_torsion`](../RelationsModL.lean/15-exists_hasFewCocycles_torsion.md#frag-8e6f2d62) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
 - [`New.IsLargeLevel.SplitPlaces.card_trivialisedCocycles_eq_of_isHigmanProjective`](14-New.IsLargeLevel.SplitPlaces.card_trivialisedCocycles_eq_of_.md#frag-f30321f3)
+- [`exists_hasFewCocycles_torsion`](../RelationsModL.lean/15-exists_hasFewCocycles_torsion.md#frag-8e6f2d62) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
 <!-- /frag:links -->
 
 <a id="frag-4d39e35a"></a>

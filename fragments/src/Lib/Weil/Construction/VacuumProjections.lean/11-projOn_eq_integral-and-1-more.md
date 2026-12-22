@@ -49,9 +49,9 @@ content_hash: 435cbe049c79
 - [`projOn_rho`](12-projOn_rho.md#frag-2c267b18)
 - [`finHeisenbergOp_projOn`](21-finHeisenbergOp_projOn.md#frag-ad1eab5a)
 - [`omega_projOn`](37-omega_projOn.md#frag-c926ac71)
+- [`map_projOn_eq_const`](20-map_projOn_eq_const.md#frag-d689e3d1)
 - [`projOn_finHeisenbergOp`](28-projOn_finHeisenbergOp.md#frag-b5a71178)
 - [`omega_vacElem_sum`](44-omega_vacElem_sum.md#frag-cffe96d8)
-- [`map_projOn_eq_const`](20-map_projOn_eq_const.md#frag-d689e3d1)
 - [`commute_schrodingerOp`](../../MixedModel/NamedData.lean/03-commute_schrodingerOp.md#frag-eabb7916) · `src/Lib/Weil/MixedModel/NamedData.lean`
 <!-- /frag:links -->
 

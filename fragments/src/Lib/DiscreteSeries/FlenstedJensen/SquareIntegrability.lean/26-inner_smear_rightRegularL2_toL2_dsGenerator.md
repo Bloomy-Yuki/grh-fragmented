@@ -48,15 +48,15 @@ content_hash: 03d6a44e4e10
 - [`integrable_bump_inv_smul`](../RightDerivatives.lean/22-integrable_bump_inv_smul.md#frag-60b23af3) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 
 **Used by:**
-- [`inner_toL2_dsGenerator_rightRegularL2`](29-inner_toL2_dsGenerator_rightRegularL2.md#frag-37a44107)
 - [`rightRegularL2_toL2_eq_smear`](27-rightRegularL2_toL2_eq_smear.md#frag-3882253e)
+- [`inner_toL2_dsGenerator_rightRegularL2`](29-inner_toL2_dsGenerator_rightRegularL2.md#frag-37a44107)
 <!-- /frag:links -->
 
 <a id="frag-9f62f855"></a>
 ## 1 · `inner_smear_rightRegularL2_toL2_dsGenerator` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0f40e6b12f5c noted=0f40e6b12f5c -->

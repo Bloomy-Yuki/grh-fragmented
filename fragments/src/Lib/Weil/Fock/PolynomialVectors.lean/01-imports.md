@@ -35,16 +35,17 @@ content_hash: 3c5dfffa71ae
 <!-- frag:links -->
 **Source:** [`src/Lib/Weil/Fock/PolynomialVectors.lean` L2–4](../../../../../../src/Lib/Weil/Fock/PolynomialVectors.lean#L2-L4) · **File overview:** [PolynomialVectors.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/DiscreteSeries/Theta/FockDualPair.lean`](../../../DiscreteSeries/Theta/FockDualPair.lean/README.md)
+- [`src/Lib/General/LinearAlgebra/MatricesNearIdentity.lean`](../../../General/LinearAlgebra/MatricesNearIdentity.lean/README.md)
+- [`src/Lib/Weil/Fock/WeightedNorms.lean`](../WeightedNorms.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-6c32a432"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9d891dc1b0b8 noted=9d891dc1b0b8 -->
@@ -57,10 +58,7 @@ import Lib.Weil.Fock.WeightedNorms
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <!-- frag:nav -->

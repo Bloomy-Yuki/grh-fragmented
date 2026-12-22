@@ -52,7 +52,7 @@ content_hash: e33e227362d7
 ## 1 · `prod_factorial_mul_coeff_linSubst` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dd4324c43582 noted=dd4324c43582 -->

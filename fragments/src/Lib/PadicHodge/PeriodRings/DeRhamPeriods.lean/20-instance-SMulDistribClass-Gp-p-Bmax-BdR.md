@@ -48,7 +48,7 @@ content_hash: 805c63f37360
 ## 1 · `instance : SMulDistribClass (Gp p) Bmax BdR` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bf9577f66bbe noted=bf9577f66bbe -->

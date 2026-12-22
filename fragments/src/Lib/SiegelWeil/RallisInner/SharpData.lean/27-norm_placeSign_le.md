@@ -42,15 +42,15 @@ content_hash: 9de033ed0790
 
 **Used by:**
 - [`vacuumSum_eq_L_div_eulerProd`](34-vacuumSum_eq_L_div_eulerProd.md#frag-3f11784a)
-- [`LValueData.eulerProd_indicator_placeSign`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/24-LValueData.eulerProd_indicator_placeSign.md#frag-9133d536) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`eulerProd_placeSign_ne_zero`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/23-eulerProd_placeSign_ne_zero.md#frag-c0ffbbc9) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`LValueData.eulerProd_indicator_placeSign`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/24-LValueData.eulerProd_indicator_placeSign.md#frag-9133d536) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 <!-- /frag:links -->
 
 <a id="frag-dc55d2a4"></a>
 ## 1 · `norm_placeSign_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dd0dce296b95 noted=dd0dce296b95 -->

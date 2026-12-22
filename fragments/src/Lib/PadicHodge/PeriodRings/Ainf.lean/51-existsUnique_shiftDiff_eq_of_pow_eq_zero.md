@@ -47,7 +47,7 @@ content_hash: 6bd2096a63dd
 ## 1 · `existsUnique_shiftDiff_eq_of_pow_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c13e1e61c75d noted=c13e1e61c75d -->

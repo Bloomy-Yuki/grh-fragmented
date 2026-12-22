@@ -47,8 +47,8 @@ content_hash: d873cc4c33c1
 - [`TameChar.pow`](../../../Reduction/Data/LevelAndTwists.lean/22-TameChar.pow.md#frag-a92f2139) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
-- [`mul_kernelPairing_mem_embValRing`](15-mul_kernelPairing_mem_embValRing.md#frag-1634709b)
 - [`norm_sq_trivialLift_eq_sum`](14-norm_sq_trivialLift_eq_sum.md#frag-1665c189)
+- [`mul_kernelPairing_mem_embValRing`](15-mul_kernelPairing_mem_embValRing.md#frag-1634709b)
 - [`isIntegralMeasure_integralAlgebraicPart`](16-isIntegralMeasure_integralAlgebraicPart.md#frag-1e562d56)
 <!-- /frag:links -->
 
@@ -56,7 +56,7 @@ content_hash: d873cc4c33c1
 ## 1 · `kernelPairing` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=07bae24c46a7 noted=07bae24c46a7 -->

@@ -40,16 +40,16 @@ content_hash: deff0ecad9b0
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`gram_linkMetric_eq_gram_sourceCols`](11-gram_linkMetric_eq_gram_sourceCols.md#frag-f07ce5fe)
 - [`gram_linkForm_eq_gram_sourceCols_sub`](12-gram_linkForm_eq_gram_sourceCols_sub.md#frag-76d21ab9)
 - [`one_le_mul_linkDiscSq`](13-one_le_mul_linkDiscSq.md#frag-81732ca3)
-- [`gram_linkMetric_eq_gram_sourceCols`](11-gram_linkMetric_eq_gram_sourceCols.md#frag-f07ce5fe)
 <!-- /frag:links -->
 
 <a id="frag-5da6a8c6"></a>
 ## 1 · `conjTranspose_mul_mul_apply_eq_dotProduct` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=21889aa555ac noted=21889aa555ac -->

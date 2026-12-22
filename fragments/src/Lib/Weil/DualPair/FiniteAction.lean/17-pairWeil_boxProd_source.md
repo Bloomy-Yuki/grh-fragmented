@@ -50,9 +50,9 @@ content_hash: 7d7062ab9d46
 - [`pairWeil_apply`](../WeilAction.lean/11-pairChar_apply-and-2-more.md#frag-fe02d217) · `src/Lib/Weil/DualPair/WeilAction.lean`
 
 **Used by:**
-- [`integral_conj_pairTheta_mul_algFormCoeff_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/05-integral_conj_pairTheta_mul_algFormCoeff_eq_zero.md#frag-9c3b3df5) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`theta_splitWeil_doubleDatum`](../../../SiegelWeil/RallisInner/Doubling.lean/17-theta_splitWeil_doubleDatum.md#frag-a07f600a) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`modKernel_sum_left`](../KernelLaws.lean/16-modKernel_sum_left.md#frag-e7018aad) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`integral_conj_pairTheta_mul_algFormCoeff_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/05-integral_conj_pairTheta_mul_algFormCoeff_eq_zero.md#frag-9c3b3df5) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-f26de8b6"></a>

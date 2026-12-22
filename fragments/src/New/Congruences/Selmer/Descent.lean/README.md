@@ -32,7 +32,7 @@
 | 20 | [`exists_totalTiedLength_le`](20-exists_totalTiedLength_le.md) | lemma | 649–681 | — | — | ⬜ | *not described yet* |
 | 21 | [`exists_isTiedPrimes_card_le_and_length_le`](21-exists_isTiedPrimes_card_le_and_length_le.md) | theorem | 684–742 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DivisibleSelmerModules.lean](../../../../Lib/GaloisRep/Main/DivisibleSelmerModules.lean/README.md) · [Mirror.lean](../Mirror.lean/README.md) · [OneSystem.lean](../OneSystem.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/Main/DivisibleSelmerModules.lean`](../../../../Lib/GaloisRep/Main/DivisibleSelmerModules.lean/README.md) · [`src/New/Congruences/Selmer/Mirror.lean`](../Mirror.lean/README.md) · [`src/New/Congruences/Selmer/OneSystem.lean`](../OneSystem.lean/README.md)
 
-**Used by files:** [Line.lean](../Line.lean/README.md)
+**Used by files:** [`src/New/Congruences/Selmer/Line.lean`](../Line.lean/README.md)
 <!-- /frag:index -->

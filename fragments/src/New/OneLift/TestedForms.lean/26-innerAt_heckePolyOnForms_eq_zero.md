@@ -52,7 +52,7 @@ content_hash: f594e858309b
 ## 1 · `innerAt_heckePolyOnForms_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=96f14a1b6a02 noted=96f14a1b6a02 -->

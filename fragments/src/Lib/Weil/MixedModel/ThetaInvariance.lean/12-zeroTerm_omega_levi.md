@@ -63,8 +63,8 @@ content_hash: 6bffeeb63575
 - [`eq_inv_chiAdelic_of_norm_sq_of_phase`](10-eq_inv_chiAdelic_of_norm_sq_of_phase.md#frag-9fe99c39)
 
 **Used by:**
-- [`zeroTerm_omega`](14-zeroTerm_omega.md#frag-552117e9)
 - [`slice_omega_levi`](13-slice_omega_levi.md#frag-896e28de)
+- [`zeroTerm_omega`](14-zeroTerm_omega.md#frag-552117e9)
 <!-- /frag:links -->
 
 <a id="frag-9b8ff35a"></a>

@@ -38,15 +38,15 @@ content_hash: 78a9df2b50fa
 **Depends on:**
 - [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/README.md)
+- [`src/New/Appendix/DiscreteSeries/SteepParameters.lean`](../SteepParameters.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-84399cc9"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=432d6ebbadc3 noted=432d6ebbadc3 -->
@@ -58,10 +58,7 @@ import New.Appendix.DiscreteSeries.SteepParameters
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-25048152"></a>

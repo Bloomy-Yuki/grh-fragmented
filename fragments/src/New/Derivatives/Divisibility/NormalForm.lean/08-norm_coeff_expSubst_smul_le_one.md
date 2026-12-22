@@ -51,7 +51,7 @@ content_hash: a7adb801ecdf
 ## 1 · `norm_coeff_expSubst_smul_le_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d83649ee13db noted=d83649ee13db -->

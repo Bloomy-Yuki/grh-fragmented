@@ -41,41 +41,41 @@ content_hash: d6ca8eafc5fb
 - [`carry_smul_mem_Z2`](14-carry_smul_mem_Z2.md#frag-f17a7dba)
 
 **Used by:**
-- [`resH2_cyclicClass_eq_zero_of_nsmul_eq`](../ShapiroCorestriction.lean/15-resH2_cyclicClass_eq_zero_of_nsmul_eq.md#frag-08581e4d) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
-- [`abelianLift_artinAt_eq_one_iff`](../../Local/ArtinMap.lean/28-abelianLift_artinAt_eq_one_iff.md#frag-19746479) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`abelianLift_artinAt_principal`](../../Local/ArtinMap.lean/27-abelianLift_artinAt_principal.md#frag-31792331) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`abelianLift_artinAt_eq_of_cyclicClass_eq`](../../Global/ArtinReciprocity.lean/12-abelianLift_artinAt_eq_of_cyclicClass_eq.md#frag-36c0cd54) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
-- [`cyclicClass_eq_zero_iff_norm`](../KummerCyclicClasses.lean/26-cyclicClass_eq_zero_iff_norm.md#frag-36e71151) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
-- [`albert_brauer_hasse_noether`](../../Global/AlbertBrauerHasseNoether.lean/29-albert_brauer_hasse_noether.md#frag-4861916a) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`Cohomology.char_eq_zero_of_cyclicClass_eq_zero`](../../LocalDuality/DualityInequality.lean/02-Cohomology.char_eq_zero_of_cyclicClass_eq_zero.md#frag-517bc0a7) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`pairMapH2_classOfInvariant_of_ordRat_eq`](../../Local/InvariantMap.lean/07-pairMapH2_classOfInvariant_of_ordRat_eq.md#frag-51eccb9b) · `src/Lib/ClassField/Local/InvariantMap.lean`
-- [`QZChar.exists_eq_cyclicClass_of_resH2_eq_zero`](../KummerCyclicClasses.lean/22-QZChar.exists_eq_cyclicClass_of_resH2_eq_zero.md#frag-642b77c3) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
-- [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-7144f842) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`IsClassOfInvariant`](20-IsClassOfInvariant.md#frag-7b06a2ff)
-- [`hasse_norm`](../../Global/NormTheorems.lean/05-hasse_norm.md#frag-8145ac29) · `src/Lib/ClassField/Global/NormTheorems.lean`
-- [`resH2_ker_cyclicClass_eq_zero`](../../Global/ArtinReciprocity.lean/11-resH2_ker_cyclicClass_eq_zero.md#frag-864d26c4) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
-- [`QZChar.exists_corestrictH0_eq_of_cyclicClass_eq_zero`](../KummerCyclicClasses.lean/23-QZChar.exists_corestrictH0_eq_of_cyclicClass_eq_zero.md#frag-87c3be3a) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
-- [`mk_eq_neg_cyclicClass_ofZModCocycle`](../KummerCyclicClasses.lean/16-mk_eq_neg_cyclicClass_ofZModCocycle.md#frag-8a5345f5) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
-- [`IsTotallyPositive.exists_resH2_cyclicClass_eq_zero`](../../Global/AlbertBrauerHasseNoether.lean/06-IsTotallyPositive.exists_resH2_cyclicClass_eq_zero.md#frag-8fa7dbd7) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`isLocalArtin_comp_unitsMap`](../../Local/ArtinMap.lean/12-isLocalArtin_comp_unitsMap.md#frag-a142560f) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`localArtin_localNorm_eq_of_isCompletionEmb`](../../Local/ArtinMap.lean/17-localArtin_localNorm_eq_of_isCompletionEmb.md#frag-b1f43c6f) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`isLocalArtin_localArtin`](../../Local/ArtinMap.lean/13-isLocalArtin_localArtin.md#frag-c05249d8) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`mem_zmultiples_of_index_prime`](../../Local/InvariantMap.lean/03-mem_zmultiples_of_index_prime.md#frag-c157bd40) · `src/Lib/ClassField/Local/InvariantMap.lean`
-- [`denseRange_localArtin`](../../Local/ArtinMap.lean/20-denseRange_localArtin.md#frag-c2c6242b) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`resH2_cyclicClass_eq_zero`](../ShapiroCorestriction.lean/16-resH2_cyclicClass_eq_zero.md#frag-c3b05eb1) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
-- [`QZChar.cyclicClass_spec`](../KummerCyclicClasses.lean/24-QZChar.cyclicClass_spec.md#frag-c89ec2f3) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
-- [`artin_reciprocity`](../../Global/ArtinReciprocity.lean/14-artin_reciprocity.md#frag-cbbbf924) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
 - [`IsLocalArtin`](23-IsLocalArtin.md#frag-d2810938)
-- [`isNormCompatible`](../../Local/ArtinMap.lean/18-isNormCompatible.md#frag-d7d9c9db) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`mk_eq_neg_cyclicClass_ofZModCocycle`](../KummerCyclicClasses.lean/16-mk_eq_neg_cyclicClass_ofZModCocycle.md#frag-8a5345f5) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`QZChar.exists_eq_cyclicClass_of_resH2_eq_zero`](../KummerCyclicClasses.lean/22-QZChar.exists_eq_cyclicClass_of_resH2_eq_zero.md#frag-642b77c3) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`QZChar.exists_corestrictH0_eq_of_cyclicClass_eq_zero`](../KummerCyclicClasses.lean/23-QZChar.exists_corestrictH0_eq_of_cyclicClass_eq_zero.md#frag-87c3be3a) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`QZChar.cyclicClass_spec`](../KummerCyclicClasses.lean/24-QZChar.cyclicClass_spec.md#frag-c89ec2f3) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`cyclicClass_eq_zero_iff_norm`](../KummerCyclicClasses.lean/26-cyclicClass_eq_zero_iff_norm.md#frag-36e71151) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`cyclicClass_corestrictH0`](../ShapiroCorestriction.lean/13-cyclicClass_corestrictH0.md#frag-df7b2da0) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`resH2_cyclicClass_eq_zero_of_nsmul_eq`](../ShapiroCorestriction.lean/15-resH2_cyclicClass_eq_zero_of_nsmul_eq.md#frag-08581e4d) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`resH2_cyclicClass_eq_zero`](../ShapiroCorestriction.lean/16-resH2_cyclicClass_eq_zero.md#frag-c3b05eb1) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`IsTotallyPositive.exists_resH2_cyclicClass_eq_zero`](../../Global/AlbertBrauerHasseNoether.lean/06-IsTotallyPositive.exists_resH2_cyclicClass_eq_zero.md#frag-8fa7dbd7) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`albert_brauer_hasse_noether`](../../Global/AlbertBrauerHasseNoether.lean/29-albert_brauer_hasse_noether.md#frag-4861916a) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`resH2_ker_cyclicClass_eq_zero`](../../Global/ArtinReciprocity.lean/11-resH2_ker_cyclicClass_eq_zero.md#frag-864d26c4) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`abelianLift_artinAt_eq_of_cyclicClass_eq`](../../Global/ArtinReciprocity.lean/12-abelianLift_artinAt_eq_of_cyclicClass_eq.md#frag-36c0cd54) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`artin_reciprocity`](../../Global/ArtinReciprocity.lean/14-artin_reciprocity.md#frag-cbbbf924) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`hasse_norm`](../../Global/NormTheorems.lean/05-hasse_norm.md#frag-8145ac29) · `src/Lib/ClassField/Global/NormTheorems.lean`
+- [`isLocalArtin_comp_unitsMap`](../../Local/ArtinMap.lean/12-isLocalArtin_comp_unitsMap.md#frag-a142560f) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`isLocalArtin_localArtin`](../../Local/ArtinMap.lean/13-isLocalArtin_localArtin.md#frag-c05249d8) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`localArtin_localNorm_eq_of_isCompletionEmb`](../../Local/ArtinMap.lean/17-localArtin_localNorm_eq_of_isCompletionEmb.md#frag-b1f43c6f) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`isNormCompatible`](../../Local/ArtinMap.lean/18-isNormCompatible.md#frag-d7d9c9db) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`denseRange_localArtin`](../../Local/ArtinMap.lean/20-denseRange_localArtin.md#frag-c2c6242b) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`abelianLift_artinAt_principal`](../../Local/ArtinMap.lean/27-abelianLift_artinAt_principal.md#frag-31792331) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`abelianLift_artinAt_eq_one_iff`](../../Local/ArtinMap.lean/28-abelianLift_artinAt_eq_one_iff.md#frag-19746479) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`valuation_smul_div_sub_lt_one`](../../Local/ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-f1528acf) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`mem_zmultiples_of_index_prime`](../../Local/InvariantMap.lean/03-mem_zmultiples_of_index_prime.md#frag-c157bd40) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-7144f842) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`pairMapH2_classOfInvariant_of_ordRat_eq`](../../Local/InvariantMap.lean/07-pairMapH2_classOfInvariant_of_ordRat_eq.md#frag-51eccb9b) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`Cohomology.char_eq_zero_of_cyclicClass_eq_zero`](../../LocalDuality/DualityInequality.lean/02-Cohomology.char_eq_zero_of_cyclicClass_eq_zero.md#frag-f102705c) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 <!-- /frag:links -->
 
 <a id="frag-a0ec8896"></a>
 ## 1 · `cyclicClass` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b717bfb7454e noted=b717bfb7454e -->

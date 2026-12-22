@@ -39,15 +39,15 @@ content_hash: 6318861fb375
 - [`tiltMap`](../../../PadicHodge/PeriodRings/AxTheorem.lean/02-tiltMap.md#frag-9e6782e6) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
-- [`PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq`](../../ToricTower.lean/29-PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq.md#frag-4f74f7d5) · `src/Lib/PadicComparison/ToricTower.lean`
 - [`dvd_of_untilt_dvd`](07-dvd_of_untilt_dvd.md#frag-9c696265)
+- [`PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq`](../../ToricTower.lean/29-PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq.md#frag-4f74f7d5) · `src/Lib/PadicComparison/ToricTower.lean`
 <!-- /frag:links -->
 
 <a id="frag-a298b65f"></a>
 ## 1 · `tiltPiEquiv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f89f7595f1bd noted=f89f7595f1bd -->

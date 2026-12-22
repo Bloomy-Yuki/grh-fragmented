@@ -49,14 +49,14 @@ content_hash: cbd750b6e345
 - [`IsHermitianInvolution`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`IsPosition.trace_eq`](18-IsPosition.trace_eq.md#frag-53c758a7)
+- [`inducesOn`](../PositionGroup.lean/08-inducesOn.md#frag-b66aedac) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`isometry_formAdjoint_conj`](../PositionGroup.lean/10-isometry_formAdjoint_conj.md#frag-ad4d84a7) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 - [`inducedHom_eq`](../PositionGroup.lean/13-inducedHom_eq.md#frag-60c86489) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 - [`exists_inducedHom_eq`](../PositionGroup.lean/15-exists_inducedHom_eq.md#frag-818fc2b8) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`isometry_formAdjoint_conj`](../PositionGroup.lean/10-isometry_formAdjoint_conj.md#frag-ad4d84a7) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`hasLeftInv`](10-exists_mul_eq_zero_and_mul_initCols_eq_one-and-1-more.md#frag-ade411f5)
 - [`exists_mul_eq_zero_and_mul_eq_one`](09-exists_mul_eq_zero_and_mul_eq_one.md#frag-b4fa6acc)
-- [`inducesOn`](../PositionGroup.lean/08-inducesOn.md#frag-b66aedac) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`hasLeftInv`](10-exists_mul_eq_zero_and_mul_initCols_eq_one-and-1-more.md#frag-ade411f5)
 - [`trace_mul_eq_of_mul_initCols_eq_zero`](12-trace_mul_eq_of_mul_initCols_eq_zero.md#frag-b7a672bd)
+- [`IsPosition.trace_eq`](18-IsPosition.trace_eq.md#frag-53c758a7)
 - [`formAdjoint_conj_mul`](../PositionGroup.lean/09-formAdjoint_conj_mul.md#frag-fc567b0f) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 - [`trace_mul_eq_trace_add_sum_of_inducesOn`](13-trace_mul_eq_trace_add_sum_of_inducesOn.md#frag-3ed035f6)
 - [`IsPosition.exists_mul_eq_frameCols_and_besselLength_le`](../../../Spanning/Bessel/LargeFunction.lean/11-IsPosition.exists_mul_eq_frameCols_and_besselLength_le.md#frag-7de835bc) · `src/New/Spanning/Bessel/LargeFunction.lean`

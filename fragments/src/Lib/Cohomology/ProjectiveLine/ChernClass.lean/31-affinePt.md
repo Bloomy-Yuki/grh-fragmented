@@ -39,19 +39,19 @@ content_hash: 9ffcb7f089d4
 - [`projLine`](23-projLine.md#frag-8aee368c)
 
 **Used by:**
-- [`rootPairsToProdLine`](../../../PadicComparison/Duality/GoodPairs.lean/18-rootPairsToProdLine.md#frag-28bcd6b2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`isUnit_unimodularRow_affinePt_iff`, `affinePt_injective`, `map_affinePt`](32-map_affinePt-and-2-more.md#frag-4151c41c)
-- [`basePt`](35-affineChart-and-1-more.md#frag-8096d1eb)
+- [`map_affinePt`, `isUnit_unimodularRow_affinePt_iff`, `affinePt_injective`](32-map_affinePt-and-2-more.md#frag-d94e30a7)
 - [`affinePt_eq_map`](33-affinePt_eq_map.md#frag-9a558038)
+- [`basePt`](35-affineChart-and-1-more.md#frag-8096d1eb)
 - [`affineToLines`](../../../PadicComparison/Duality/GoodPairs.lean/07-affineToLines-and-1-more.md#frag-ad8a27f0) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`multihomogeneousIdeal_eq_top_iff`](../../../PadicComparison/Duality/GoodPairs.lean/08-multihomogeneousIdeal_eq_top_iff.md#frag-bc6791a0) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`rootPairsToProdLine`](../../../PadicComparison/Duality/GoodPairs.lean/18-rootPairsToProdLine.md#frag-28bcd6b2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 <!-- /frag:links -->
 
 <a id="frag-0cc300b2"></a>
 ## 1 · `affinePt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ce85e7f27d82 noted=ce85e7f27d82 -->

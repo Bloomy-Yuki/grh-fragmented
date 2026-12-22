@@ -48,7 +48,7 @@ content_hash: 59a60ef2a157
 ## 1 · `GradeZeroPart.J_eq_zero_of_add_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=df97a024d104 noted=df97a024d104 -->

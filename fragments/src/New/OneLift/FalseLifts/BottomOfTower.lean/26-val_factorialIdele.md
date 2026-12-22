@@ -46,7 +46,7 @@ content_hash: e898059023ba
 ## 1 · `val_factorialIdele` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=78bab46a795f noted=78bab46a795f -->

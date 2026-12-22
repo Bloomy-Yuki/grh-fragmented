@@ -46,7 +46,7 @@ content_hash: 4e5a4f117479
 ## 1 · `New.induction_on_double` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4b97c6bffc14 noted=4b97c6bffc14 -->

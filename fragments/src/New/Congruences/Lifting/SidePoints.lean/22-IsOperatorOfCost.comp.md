@@ -48,7 +48,7 @@ content_hash: d49be6c61d83
 ## 1 · `IsOperatorOfCost.comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7f85467819fd noted=7f85467819fd -->

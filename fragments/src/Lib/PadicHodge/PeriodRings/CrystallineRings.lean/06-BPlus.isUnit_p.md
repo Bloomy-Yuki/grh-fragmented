@@ -41,19 +41,19 @@ content_hash: b4a4de8600b7
 **Used by:**
 - [`Bmax.pUnit`](../../Crystalline/Basic.lean/32-Bmax.pUnit.md#frag-0110e56e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`fontaine_regularity`](../../Crystalline/Regularity.lean/08-fontaine_regularity.md#frag-02571739) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
-- [`Bmax.exists_frobEnd_sub_eq_and_coe_eq`](../DeRhamPeriods.lean/24-Bmax.exists_frobEnd_sub_eq_and_coe_eq.md#frag-347be1bb) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`adjoinEDivP_le_bicommutant`](../../Kisin/Bicommutant.lean/19-adjoinEDivP_le_bicommutant.md#frag-584acbf1) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`adjoinEDivPClosure_eq_bicommutant`](../../Kisin/Bicommutant.lean/22-adjoinEDivPClosure_eq_bicommutant.md#frag-71f2f3db) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
-- [`BPlus.eq_zero_of_forall_pow_dvd`](37-BPlus.eq_zero_of_forall_pow_dvd.md#frag-929f375a)
 - [`amaxImage.p_pow_mul_mem_of_dvd_mu`](32-amaxImage.p_pow_mul_mem_of_dvd_mu.md#frag-b4b168b7)
 - [`BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero`](35-BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero.md#frag-f98122db)
+- [`BPlus.eq_zero_of_forall_pow_dvd`](37-BPlus.eq_zero_of_forall_pow_dvd.md#frag-929f375a)
+- [`Bmax.exists_frobEnd_sub_eq_and_coe_eq`](../DeRhamPeriods.lean/24-Bmax.exists_frobEnd_sub_eq_and_coe_eq.md#frag-347be1bb) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 <!-- /frag:links -->
 
 <a id="frag-50e6e314"></a>
 ## 1 · `BPlus.isUnit_p` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=250d51271d16 noted=250d51271d16 -->

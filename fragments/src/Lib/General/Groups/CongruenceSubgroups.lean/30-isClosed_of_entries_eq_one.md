@@ -39,23 +39,23 @@ content_hash: 81c1d47eff26
 - [`U`](19-U-and-1-more.md#frag-99293d36)
 
 **Used by:**
+- [`measurePreserving_conj_bessel`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/05-measurePreserving_conj_bessel.md#frag-19d2e4e5) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`IsUnimodularHaar.of_freeEntries`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/07-IsUnimodularHaar.of_freeEntries.md#frag-dbf9081c) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`isCompact_homogeneousBall`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/31-isCompact_homogeneousBall.md#frag-2a2c9df2) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`measurableSet_floorGroup`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/38-measurableSet_floorGroup-and-2-more.md#frag-464b56f5) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`ae_mem_floorUnipotent`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/45-ae_mem_floorUnipotent.md#frag-a04fbe5b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`ae_ascConv_mem_unipotentBelow`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/62-ae_ascConv_mem_unipotentBelow.md#frag-2fc48f04) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`instance : IsClosed (SetLike.coe 𝔰.besselGraph)`](../../../../New/Spanning/Bessel/Average.lean/05-instance-IsClosed-SetLike.coe-s.besselGraph-and-1-more.md#frag-7a17d3d8) · `src/New/Spanning/Bessel/Average.lean`
+- [`measurableSet_isNear`](../../../../New/Spanning/Frames/Correlations.lean/11-measurableSet_isNear.md#frag-a276bf44) · `src/New/Spanning/Frames/Correlations.lean`
 - [`IntegralPlace.exists_right_invariant_measure_besselH`](../../../../New/Spanning/Frames/StandardLevel.lean/09-IntegralPlace.exists_right_invariant_measure_besselH.md#frag-1503b58e) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`exists_isCompact_fiberPairing_support`](../../../../New/Spanning/Frames/TopFloor.lean/17-exists_isCompact_fiberPairing_support.md#frag-16bfaaf0) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`measurePreserving_conj_bessel`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/05-measurePreserving_conj_bessel.md#frag-19d2e4e5) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`isCompact_homogeneousBall`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/31-isCompact_homogeneousBall.md#frag-2a2c9df2) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`ae_ascConv_mem_unipotentBelow`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/62-ae_ascConv_mem_unipotentBelow.md#frag-2fc48f04) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`measurableSet_floorGroup`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/38-measurableSet_floorGroup-and-2-more.md#frag-464b56f5) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`instance : IsClosed (SetLike.coe 𝔰.besselGraph)`](../../../../New/Spanning/Bessel/Average.lean/05-instance-IsClosed-SetLike.coe-s.besselGraph-and-1-more.md#frag-7a17d3d8) · `src/New/Spanning/Bessel/Average.lean`
-- [`ae_mem_floorUnipotent`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/45-ae_mem_floorUnipotent.md#frag-a04fbe5b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`measurableSet_isNear`](../../../../New/Spanning/Frames/Correlations.lean/11-measurableSet_isNear.md#frag-a276bf44) · `src/New/Spanning/Frames/Correlations.lean`
-- [`IsUnimodularHaar.of_freeEntries`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/07-IsUnimodularHaar.of_freeEntries.md#frag-dbf9081c) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 <!-- /frag:links -->
 
 <a id="frag-6c501c31"></a>
 ## 1 · `isClosed_of_entries_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9f994a252ae6 noted=9f994a252ae6 -->

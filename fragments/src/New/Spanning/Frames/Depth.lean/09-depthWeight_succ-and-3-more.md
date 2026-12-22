@@ -44,9 +44,9 @@ content_hash: 15c41fadd774
 - [`depth_ne_zero`, `depth_ne_top`, `depth_mul_left`](07-depth_ne_zero-and-5-more.md#frag-ada0dda5)
 
 **Used by:**
+- [`lintegral_invDepthWeight_succ_le`](16-lintegral_invDepthWeight_succ_le.md#frag-bf69f77b)
 - [`lintegral_depthWeight_succ_le`](27-lintegral_depthWeight_succ_le.md#frag-8ec0259a)
 - [`Gauge.lintegral_invDepthWeight_floorMeasure_le`](../OneFrame.lean/11-Gauge.lintegral_invDepthWeight_floorMeasure_le.md#frag-bd54684f) · `src/New/Spanning/Frames/OneFrame.lean`
-- [`lintegral_invDepthWeight_succ_le`](16-lintegral_invDepthWeight_succ_le.md#frag-bf69f77b)
 - [`Gauge.lintegral_deepModulus_sq_le`](../Gains.lean/07-Gauge.lintegral_deepModulus_sq_le.md#frag-4671870b) · `src/New/Spanning/Frames/Gains.lean`
 - [`lintegral_depthWeight_le`](28-lintegral_depthWeight_le.md#frag-021db6b1)
 <!-- /frag:links -->

@@ -46,16 +46,16 @@ content_hash: 4a5ff8b6d46b
 - [`antitone_raisedOrdersAtZero`, `shiftedOrders_raisedOrdersAtZero_add_ruleBound`](15-mem_stopPoints_of_mem_pointsOver-and-3-more.md#frag-bdb94424)
 
 **Used by:**
+- [`SidePairing.exists_stop_of_isLongGap`](../CutExponentBounds.lean/21-SidePairing.exists_stop_of_isLongGap.md#frag-d44e6818) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
 - [`SidePairing.exists_isSafePath_of_stop`](20-SidePairing.exists_isSafePath_of_stop.md#frag-a330f065)
 - [`SidePairing.isSafeMoveFst_of_neg_le_jumps`](31-SidePairing.isSafeMoveFst_of_neg_le_jumps.md#frag-c6cf0fbe)
-- [`SidePairing.exists_stop_of_isLongGap`](../CutExponentBounds.lean/21-SidePairing.exists_stop_of_isLongGap.md#frag-d44e6818) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-20050ada"></a>
 ## 1 · `SidePairing.isSafeMoveFst_of_killsCokernel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=758fd3d5d455 noted=758fd3d5d455 -->

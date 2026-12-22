@@ -40,16 +40,16 @@ content_hash: f1197ed23065
 - [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)
 
 **Used by:**
+- [`IsVacuum.norm_le_one`](08-IsVacuum.norm_le_one.md#frag-c022ea7f)
 - [`OrthogonalSum.measurePreserving_equiv`](../WeilOperators.lean/24-OrthogonalSum.measurePreserving_equiv-and-1-more.md#frag-65534f6b) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`measurePreserving_equiv`](../WeilOperators.lean/33-measurePreserving_equiv.md#frag-9160734b) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`IsVacuum.norm_le_one`](08-IsVacuum.norm_le_one.md#frag-c022ea7f)
 <!-- /frag:links -->
 
 <a id="frag-84af331a"></a>
 ## 1 · `IsVacuum.integral_norm_sq_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=000ba93388dd noted=000ba93388dd -->

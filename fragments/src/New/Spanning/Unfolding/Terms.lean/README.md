@@ -48,7 +48,7 @@
 | 36 | [`termsOver.eq_and_mem_classUnipotent₀`](36-termsOver.eq_and_mem_classUnipotent0.md) | lemma | 663–682 | — | — | ⬜ | *not described yet* |
 | 37 | [`isIntegral_frameProducts`](37-isIntegral_frameProducts.md) | lemma | 685–697 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Box.lean](../../RemainingTerms/Box.lean/README.md) · [SiegelLemma.lean](../../RemainingTerms/SiegelLemma.lean/README.md) · [BesselLevelStructure.lean](../BesselLevelStructure.lean/README.md)
+**Uses files:** [`src/New/Spanning/RemainingTerms/Box.lean`](../../RemainingTerms/Box.lean/README.md) · [`src/New/Spanning/RemainingTerms/SiegelLemma.lean`](../../RemainingTerms/SiegelLemma.lean/README.md) · [`src/New/Spanning/Unfolding/BesselLevelStructure.lean`](../BesselLevelStructure.lean/README.md)
 
-**Used by files:** [OrbitSize.lean](../../RemainingTerms/OrbitSize.lean/README.md) · [Link.lean](../Link.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/OrbitSize.lean`](../../RemainingTerms/OrbitSize.lean/README.md) · [`src/New/Spanning/Unfolding/Link.lean`](../Link.lean/README.md)
 <!-- /frag:index -->

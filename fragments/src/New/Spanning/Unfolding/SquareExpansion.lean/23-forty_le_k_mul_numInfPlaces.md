@@ -50,7 +50,7 @@ content_hash: 444e656de635
 ## 1 · `forty_le_k_mul_numInfPlaces` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a4bce6c30973 noted=a4bce6c30973 -->

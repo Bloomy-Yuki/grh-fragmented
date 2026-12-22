@@ -51,7 +51,7 @@ content_hash: cfb8309bc59f
 ## 1 · `exists_isOperatorOfCost_mem_deepElements_raiseOrder` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=273583e2bc6b noted=273583e2bc6b -->

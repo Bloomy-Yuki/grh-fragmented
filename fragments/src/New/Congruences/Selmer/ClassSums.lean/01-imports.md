@@ -38,15 +38,19 @@ content_hash: 4f879b6ac2ee
 **Depends on:**
 - [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`](../../GaloisRepresentations/SelmerHypotheses.lean/README.md)
+- [`src/New/Congruences/Selmer/AuxiliaryPrimes.lean`](../AuxiliaryPrimes.lean/README.md)
+- [`src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/README.md)
+- [`src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/README.md)
+- [`src/New/OneLift/HeckeValues/PeriodAtOne.lean`](../../../OneLift/HeckeValues/PeriodAtOne.lean/README.md)
+- [`src/New/OneLift/HeckeValues/TwistedRatio.lean`](../../../OneLift/HeckeValues/TwistedRatio.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-71034d63"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52091dd06a17 noted=52091dd06a17 -->
@@ -62,10 +66,7 @@ import New.OneLift.HeckeValues.TwistedRatio
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-a78895c0"></a>

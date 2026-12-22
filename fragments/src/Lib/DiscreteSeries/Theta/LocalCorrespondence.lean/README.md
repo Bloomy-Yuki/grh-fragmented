@@ -37,7 +37,7 @@
 | 25 | [`integratedRep_oscRows_eq_zero`](25-integratedRep_oscRows_eq_zero.md) | theorem | 749–765 | — | — | ⬜ | *not described yet* |
 | 26 | [`exists_bump_integratedRep_eq`](26-exists_bump_integratedRep_eq.md) | theorem | 768–850 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [KernelFixes.lean](../../Rigidity/KernelFixes.lean/README.md) · [CasimirComparison.lean](../CasimirComparison.lean/README.md) · [FockJointHarmonics.lean](../FockJointHarmonics.lean/README.md) · [OscillatorPair.lean](../../../Weil/Fock/OscillatorPair.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`](../../Rigidity/KernelFixes.lean/README.md) · [`src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`](../CasimirComparison.lean/README.md) · [`src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`](../FockJointHarmonics.lean/README.md) · [`src/Lib/Weil/Fock/OscillatorPair.lean`](../../../Weil/Fock/OscillatorPair.lean/README.md)
 
-**Used by files:** [Lift.lean](../../../Weil/Lift.lean/README.md)
+**Used by files:** [`src/Lib/Weil/Lift.lean`](../../../Weil/Lift.lean/README.md)
 <!-- /frag:index -->

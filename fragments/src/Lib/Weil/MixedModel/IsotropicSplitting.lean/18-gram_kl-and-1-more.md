@@ -40,12 +40,12 @@ content_hash: 3ea7d01f33a0
 - [`conjTranspose_mul_J_mul_swap`](../../../Adelic/Unitary/GramMatrix.lean/07-conjTranspose_mul_J_mul_swap.md#frag-a039546b) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 
 **Used by:**
-- [`lCoord_mul_lAdelic`, `lCoord_mul_iAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-5551d685)
-- [`k_mul_add_l_mul_eq_one`](64-k_mul_add_l_mul_eq_one.md#frag-98f59df3)
-- [`symm`](19-symm.md#frag-aab982fe)
-- [`code`](21-kCoord-and-2-more.md#frag-ce1385db)
 - [`homSource`](../../DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`symm`](19-symm.md#frag-aab982fe)
+- [commands](21-kCoord-and-2-more.md#frag-ce1385db)
+- [`lCoord_mul_lAdelic`, `lCoord_mul_iAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-5551d685)
 - [`exists_mem_siegelParabolic_mul_l_eq`](61-exists_mem_siegelParabolic_mul_l_eq.md#frag-f6db0e9a)
+- [`k_mul_add_l_mul_eq_one`](64-k_mul_add_l_mul_eq_one.md#frag-98f59df3)
 <!-- /frag:links -->
 
 <a id="frag-8b0e636f"></a>

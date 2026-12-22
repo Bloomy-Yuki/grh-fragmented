@@ -61,7 +61,7 @@
 | 49 | [`sum_trace_dualOperator`](49-sum_trace_dualOperator.md) | lemma | 1003–1021 | — | — | ⬜ | *not described yet* |
 | 50 | [`exists_isAverage`](50-exists_isAverage.md) | theorem | 1024–1058 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../../../../Lib/GLn/SchurModule/Basic.lean/README.md) · [BesselGroups.lean](../../../../Lib/General/Groups/BesselGroups.lean/README.md)
+**Uses files:** [`src/Lib/GLn/SchurModule/Basic.lean`](../../../../Lib/GLn/SchurModule/Basic.lean/README.md) · [`src/Lib/General/Groups/BesselGroups.lean`](../../../../Lib/General/Groups/BesselGroups.lean/README.md)
 
-**Used by files:** [Edges.lean](../Edges.lean/README.md)
+**Used by files:** [`src/New/UpperBound/ElementaryDivisors/Edges.lean`](../Edges.lean/README.md)
 <!-- /frag:index -->

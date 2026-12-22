@@ -39,27 +39,27 @@ content_hash: a289bb81e794
 - [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9)
 
 **Used by:**
-- [`exists_place_generates_of_notMem_latticeMinus`](../../../../New/UpperBound/Seesaw/StandardLines.lean/22-exists_place_generates_of_notMem_latticeMinus.md#frag-04f895d1) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`v_star_piM_mul_chosenRatio`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/04-v_star_piM_mul_chosenRatio.md#frag-1ce1cd28) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`exists_dvd_dvd_mul_adeleMap_eq`](../../../GaloisRep/Hilbert90/UnitaryGroups.lean/15-exists_dvd_dvd_mul_adeleMap_eq.md#frag-36425175) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
-- [`v_neg_inv_sqrtNegDInE_mul_alpha_mul_star`](../../../../New/Derivatives/Field/WeilData.lean/24-v_neg_inv_sqrtNegDInE_mul_alpha_mul_star.md#frag-53bb82e9) · `src/New/Derivatives/Field/WeilData.lean`
-- [`Grading.lineIdele_inv_mul_stringSum_mem_iff`](../../../../New/UpperBound/Seesaw/StandardLines.lean/08-Grading.lineIdele_inv_mul_stringSum_mem_iff.md#frag-59367e29) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`Seesaw.IsSplitSquarefree.v_algebraMap`](../../../../New/UpperBound/Seesaw/StandardLines.lean/06-Seesaw.IsSplitSquarefree.v_algebraMap.md#frag-623f4179) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`exists_lineFinFactor_uniformizer_eq`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/08-exists_lineFinFactor_uniformizer_eq.md#frag-78a6ad69) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
-- [`q₁_mul_alpha_mem`](../../../../New/Derivatives/Field/WeilData.lean/20-q1_mul_alpha_mem.md#frag-c4327881) · `src/New/Derivatives/Field/WeilData.lean`
-- [`smul_idem_smul_mem_lattice`](../../../Weil/Periods/LatticeBounds.lean/06-smul_idem_smul_mem_lattice.md#frag-cc24f11b) · `src/Lib/Weil/Periods/LatticeBounds.lean`
-- [`mulVec_mem_translations`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/09-mulVec_mem_translations.md#frag-d00da353) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 - [`exists_level_tate_integral`](../../../ClassField/HeckeL/ContinuationAtOne.lean/21-exists_level_tate_integral.md#frag-e066f446) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
 - [`mem_localLevel_congruenceLevel`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/24-mem_localLevel_congruenceLevel.md#frag-e63d0789) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`exists_pole_of_notMem_latticeMinus`](../../../../New/UpperBound/Seesaw/StandardLines.lean/20-exists_pole_of_notMem_latticeMinus.md#frag-ee2254d8) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`exists_dvd_dvd_mul_adeleMap_eq`](../../../GaloisRep/Hilbert90/UnitaryGroups.lean/15-exists_dvd_dvd_mul_adeleMap_eq.md#frag-36425175) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
+- [`exists_lineFinFactor_uniformizer_eq`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/08-exists_lineFinFactor_uniformizer_eq.md#frag-78a6ad69) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
+- [`smul_idem_smul_mem_lattice`](../../../Weil/Periods/LatticeBounds.lean/06-smul_idem_smul_mem_lattice.md#frag-cc24f11b) · `src/Lib/Weil/Periods/LatticeBounds.lean`
 - [`v_alpha_mul_star_mul_relDifferentGen`](../../../../New/Derivatives/Field/WeilData.lean/19-v_alpha_mul_star_mul_relDifferentGen.md#frag-f9debee8) · `src/New/Derivatives/Field/WeilData.lean`
+- [`q₁_mul_alpha_mem`](../../../../New/Derivatives/Field/WeilData.lean/20-q1_mul_alpha_mem.md#frag-c4327881) · `src/New/Derivatives/Field/WeilData.lean`
+- [`v_neg_inv_sqrtNegDInE_mul_alpha_mul_star`](../../../../New/Derivatives/Field/WeilData.lean/24-v_neg_inv_sqrtNegDInE_mul_alpha_mul_star.md#frag-53bb82e9) · `src/New/Derivatives/Field/WeilData.lean`
+- [`v_star_piM_mul_chosenRatio`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/04-v_star_piM_mul_chosenRatio.md#frag-1ce1cd28) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`mulVec_mem_translations`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/09-mulVec_mem_translations.md#frag-d00da353) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`Seesaw.IsSplitSquarefree.v_algebraMap`](../../../../New/UpperBound/Seesaw/StandardLines.lean/06-Seesaw.IsSplitSquarefree.v_algebraMap.md#frag-623f4179) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`Grading.lineIdele_inv_mul_stringSum_mem_iff`](../../../../New/UpperBound/Seesaw/StandardLines.lean/08-Grading.lineIdele_inv_mul_stringSum_mem_iff.md#frag-59367e29) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`exists_pole_of_notMem_latticeMinus`](../../../../New/UpperBound/Seesaw/StandardLines.lean/20-exists_pole_of_notMem_latticeMinus.md#frag-ee2254d8) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`exists_place_generates_of_notMem_latticeMinus`](../../../../New/UpperBound/Seesaw/StandardLines.lean/22-exists_place_generates_of_notMem_latticeMinus.md#frag-04f895d1) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 <!-- /frag:links -->
 
 <a id="frag-3ba5d860"></a>
 ## 1 · `finAdele_mul_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c95795b1ab01 noted=c95795b1ab01 -->

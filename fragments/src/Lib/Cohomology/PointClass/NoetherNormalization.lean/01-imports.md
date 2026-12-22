@@ -35,16 +35,18 @@ content_hash: ee22d6ab3e17
 <!-- frag:links -->
 **Source:** [`src/Lib/Cohomology/PointClass/NoetherNormalization.lean` L2–61](../../../../../../src/Lib/Cohomology/PointClass/NoetherNormalization.lean#L2-L61) · **File overview:** [NoetherNormalization.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Algebra/MultivariatePolynomials.lean`](../../../General/Algebra/MultivariatePolynomials.lean/README.md)
+- [`src/Lib/General/Geometry/PointsOfProperSchemes.lean`](../../../General/Geometry/PointsOfProperSchemes.lean/README.md)
+- [`src/Lib/General/Geometry/ProjectiveSpace.lean`](../../../General/Geometry/ProjectiveSpace.lean/README.md)
+- [`src/Lib/PadicComparison/Descent/TestCategory.lean`](../../../PadicComparison/Descent/TestCategory.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-d88254d0"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ff5100a7bdb4 noted=ff5100a7bdb4 -->
@@ -58,10 +60,7 @@ import Lib.PadicComparison.Descent.TestCategory
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-ca9c69d1"></a>

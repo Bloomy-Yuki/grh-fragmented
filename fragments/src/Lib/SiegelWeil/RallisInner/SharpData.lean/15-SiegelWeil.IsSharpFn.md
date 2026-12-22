@@ -50,20 +50,20 @@ content_hash: 2871f8e20a11
 - [`Modulus.reductionGL`](../../../Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 
 **Used by:**
-- [`SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_mem_stdLevel_of_notMem`](19-SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_mem_stdLevel.md#frag-1ef70bd1)
-- [`SiegelWeil.isSharpFn_of_mul_eq_one`](22-SiegelWeil.isSharpFn_of_mul_eq_one.md#frag-5b529dca)
-- [`SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_notMem_stdLevel`](20-SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_notMem_stdLe.md#frag-89848d81)
-- [`DescentPair.isSharpFn_blockFn`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/24-DescentPair.isSharpFn_blockFn.md#frag-8a64be8f) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`SiegelWeil.IsSharpFn.isSharp`](21-SiegelWeil.IsSharpFn.isSharp.md#frag-978b7e02)
 - [`SiegelWeil.IsSharpFn.isPrimitiveMatrix`](16-SiegelWeil.IsSharpFn.isPrimitiveMatrix.md#frag-af5bba3d)
 - [`SiegelWeil.IsSharpFn.eq_zero_or_eq_zero`](17-SiegelWeil.IsSharpFn.eq_zero_or_eq_zero.md#frag-d3a431f8)
+- [`SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_mem_stdLevel_of_notMem`](19-SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_mem_stdLevel.md#frag-1ef70bd1)
+- [`SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_notMem_stdLevel`](20-SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_notMem_stdLe.md#frag-89848d81)
+- [`SiegelWeil.IsSharpFn.isSharp`](21-SiegelWeil.IsSharpFn.isSharp.md#frag-978b7e02)
+- [`SiegelWeil.isSharpFn_of_mul_eq_one`](22-SiegelWeil.isSharpFn_of_mul_eq_one.md#frag-5b529dca)
+- [`DescentPair.isSharpFn_blockFn`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/24-DescentPair.isSharpFn_blockFn.md#frag-8a64be8f) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 <!-- /frag:links -->
 
 <a id="frag-f4234bb5"></a>
 ## 1 · `SiegelWeil.IsSharpFn` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3b2396b98eaa noted=3b2396b98eaa -->

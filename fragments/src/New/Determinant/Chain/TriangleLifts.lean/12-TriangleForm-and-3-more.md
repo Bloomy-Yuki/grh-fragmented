@@ -58,39 +58,39 @@ content_hash: b8805343ca7f
 - [`formNegEquiv`](03-formNegEquiv.md#frag-8a482b7f)
 
 **Used by:**
-- [`triangleRep_weightedChain_eq_self`](../../AuxiliaryForms/FirstPath.lean/05-triangleRep_weightedChain_eq_self.md#frag-0585169c) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`exists_hasSum_inner_triangleFirstLift`](27-exists_hasSum_inner_triangleFirstLift.md#frag-08276fce)
-- [`triangleTransposedLift_eq_sum`, `triangleReversedLift_eq_sum`, `triangleLift_eq_triangleDatumLift`](30-triangleLift_eq_triangleDatumLift-and-2-more.md#frag-0846a427)
-- [`exists_hasSum_triangleRallisTerm`](26-exists_hasSum_triangleRallisTerm.md#frag-19f7aaf2)
-- [`gridLevelForms_eq_map_transposedChain`](../../AuxiliaryForms/FirstPath.lean/09-gridLevelForms_eq_map_transposedChain.md#frag-1e34b3e0) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`exists_triangleLift_reversalScalar_eq`](../ChainNorms.lean/16-exists_triangleLift_reversalScalar_eq.md#frag-2799503a) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`exists_triangleLift_triangleTransposedLift_comm`](../ChainNorms.lean/08-exists_triangleLift_triangleTransposedLift_comm.md#frag-2e6f563f) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`triangleRep_weightedChain_eq_self`](../../AuxiliaryForms/FirstPath.lean/05-triangleRep_weightedChain_eq_self.md#frag-e7eb391e) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
 - [`integral_transposedChain_mul_weightedChain`](../../AuxiliaryForms/FirstPath.lean/06-integral_transposedChain_mul_weightedChain.md#frag-2fd8c6aa) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`triangleRallisTerm`, `triangleFirstLift`](22-triangleFirstLift-and-2-more.md#frag-3333940c)
-- [`exists_isTriangle`](../ChainNorms.lean/19-exists_isTriangle.md#frag-33956eca) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`exists_inner_triangleReversedLift_eq`](../ChainNorms.lean/15-exists_inner_triangleReversedLift_eq.md#frag-3b2a01d1) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`triangleDatumLift`, `triangleTransposedLift`, `triangleReversedLift`](29-triangleKernel-and-8-more.md#frag-3fcdd3e0)
-- [`mem_triangleBase_of_inner_eq_inner_triangleFirstLift`](24-mem_triangleBase_of_inner_eq_inner_triangleFirstLift.md#frag-4c3da045)
-- [`exists_triangleTransposedLift_adjoint_comm`](../ChainNorms.lean/18-exists_triangleTransposedLift_adjoint_comm.md#frag-505c7279) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`inner_lowerChainAtLevel`](../ChainNorms.lean/24-inner_lowerChainAtLevel.md#frag-559b1cb2) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`triangleEmbedding`](16-triangleEmbedding.md#frag-67456460)
+- [`gridLevelForms_eq_map_transposedChain`](../../AuxiliaryForms/FirstPath.lean/09-gridLevelForms_eq_map_transposedChain.md#frag-1e34b3e0) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
 - [`exists_squareLaw_triangleTransposedLift`](../ChainNorms.lean/07-exists_squareLaw_triangleTransposedLift.md#frag-7b131f6b) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`exists_inner_triangleTransposedLift_eq`](../ChainNorms.lean/14-exists_inner_triangleTransposedLift_eq.md#frag-7fb7bd91) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`triangleBase`](14-triangleBaseLevel-and-1-more.md#frag-9cbc89f7)
-- [`triangleNegEquiv_succ_apply`](13-triangleNegEquiv_succ_apply.md#frag-a22a81b7)
-- [`triangleNegEquiv_triangleRep`](17-triangleNegEquiv_triangleRep.md#frag-a970ef0e)
-- [`exists_inner_triangleLift_eq`](../ChainNorms.lean/17-exists_inner_triangleLift_eq.md#frag-bb43cdca) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`exists_triangleLift_triangleReversedLift_comm`](../ChainNorms.lean/11-exists_triangleLift_triangleReversedLift_comm.md#frag-bd3e0619) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_triangleLift_triangleTransposedLift_comm`](../ChainNorms.lean/08-exists_triangleLift_triangleTransposedLift_comm.md#frag-2e6f563f) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`exists_squareLaw_triangleReversedLift`](../ChainNorms.lean/09-exists_squareLaw_triangleReversedLift.md#frag-dcca0a6d) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`exists_triangleRep_triangleLift_eq_smul`](20-exists_triangleRep_triangleLift_eq_smul.md#frag-e70ed7ec)
+- [`exists_triangleLift_triangleReversedLift_comm`](../ChainNorms.lean/11-exists_triangleLift_triangleReversedLift_comm.md#frag-bd3e0619) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_inner_triangleTransposedLift_eq`](../ChainNorms.lean/14-exists_inner_triangleTransposedLift_eq.md#frag-cd7640a0) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_inner_triangleReversedLift_eq`](../ChainNorms.lean/15-exists_inner_triangleReversedLift_eq.md#frag-3b2a01d1) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_triangleLift_reversalScalar_eq`](../ChainNorms.lean/16-exists_triangleLift_reversalScalar_eq.md#frag-2799503a) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_inner_triangleLift_eq`](../ChainNorms.lean/17-exists_inner_triangleLift_eq.md#frag-bb43cdca) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_triangleTransposedLift_adjoint_comm`](../ChainNorms.lean/18-exists_triangleTransposedLift_adjoint_comm.md#frag-505c7279) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_isTriangle`](../ChainNorms.lean/19-exists_isTriangle.md#frag-33956eca) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`inner_lowerChainAtLevel`](../ChainNorms.lean/24-inner_lowerChainAtLevel.md#frag-559b1cb2) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`triangleNegEquiv_succ_apply`](13-triangleNegEquiv_succ_apply.md#frag-a22a81b7)
+- [`triangleBase`](14-triangleBaseLevel-and-1-more.md#frag-9cbc89f7)
 - [`mem_triangleBase_iff`](15-mem_triangleBase_iff.md#frag-e9acaa4d)
+- [`triangleEmbedding`](16-triangleEmbedding.md#frag-67456460)
+- [`triangleNegEquiv_triangleRep`](17-triangleNegEquiv_triangleRep.md#frag-a970ef0e)
+- [`exists_triangleRep_triangleLift_eq_smul`](20-exists_triangleRep_triangleLift_eq_smul.md#frag-e70ed7ec)
+- [`triangleFirstLift`, `triangleRallisTerm`](22-triangleFirstLift-and-2-more.md#frag-b6515518)
+- [`mem_triangleBase_of_inner_eq_inner_triangleFirstLift`](24-mem_triangleBase_of_inner_eq_inner_triangleFirstLift.md#frag-7489d66e)
+- [`exists_hasSum_triangleRallisTerm`](26-exists_hasSum_triangleRallisTerm.md#frag-19f7aaf2)
+- [`exists_hasSum_inner_triangleFirstLift`](27-exists_hasSum_inner_triangleFirstLift.md#frag-08276fce)
+- [`triangleTransposedLift`, `triangleReversedLift`, `triangleDatumLift`](29-triangleKernel-and-8-more.md#frag-66260162)
+- [`triangleTransposedLift_eq_sum`, `triangleReversedLift_eq_sum`, `triangleLift_eq_triangleDatumLift`](30-triangleLift_eq_triangleDatumLift-and-2-more.md#frag-0846a427)
 - [`triangleRep_triangleNegEquiv_of_mem_triangleBaseLevel`](18-triangleBaseLevel_le_stdLevel-and-2-more.md#frag-f3f8a03b)
-- [`IsFlatRestriction.integral_lowerChainUpTo`](../../AuxiliaryForms/FirstPath.lean/14-IsFlatRestriction.integral_lowerChainUpTo.md#frag-39c6ca14) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`exists_inner_weightedChain_eq`](../NormOfChain.lean/09-exists_inner_weightedChain_eq.md#frag-58ddf8bb) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`lowerChainAtLevel_injective`](../ChainNorms.lean/25-lowerChainAtLevel_injective.md#frag-c56b15d2) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`eq_zero_of_weightedChain_triangleLift_eq_zero`](../../AuxiliaryForms/FirstPath.lean/07-eq_zero_of_weightedChain_triangleLift_eq_zero.md#frag-f901a338) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`eq_zero_of_triangleFirstLift_eq_zero`](25-eq_zero_of_triangleFirstLift_eq_zero.md#frag-486a56cc)
+- [`IsFlatRestriction.integral_lowerChainUpTo`](../../AuxiliaryForms/FirstPath.lean/14-IsFlatRestriction.integral_lowerChainUpTo.md#frag-39c6ca14) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`lowerChainAtLevel_injective`](../ChainNorms.lean/25-lowerChainAtLevel_injective.md#frag-c56b15d2) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_inner_weightedChain_eq`](../NormOfChain.lean/09-exists_inner_weightedChain_eq.md#frag-58ddf8bb) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`hasLevel_triangleNegEquiv`](19-hasLevel_triangleNegEquiv.md#frag-69b6294a)
+- [`eq_zero_of_triangleFirstLift_eq_zero`](25-eq_zero_of_triangleFirstLift_eq_zero.md#frag-486a56cc)
 <!-- /frag:links -->
 
 <a id="frag-c69b9dc3"></a>

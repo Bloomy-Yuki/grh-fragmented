@@ -48,7 +48,7 @@ content_hash: f2f4832c37bf
 ## 1 · `SieveSystem.sum_nonneg_and_lowerSemicontinuousAt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ab9180d3f198 noted=ab9180d3f198 -->

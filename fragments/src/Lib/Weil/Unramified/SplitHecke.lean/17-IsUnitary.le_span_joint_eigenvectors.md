@@ -37,6 +37,7 @@ content_hash: a4a32b6be1e3
 
 **Depends on:**
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsUnitary`](../../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`sphericalAt`](04-sphericalAt.md#frag-c4595a11)
 - [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008)
@@ -45,7 +46,8 @@ content_hash: a4a32b6be1e3
 - [`heckeSplit_adjoint`](12-heckeSplit_adjoint.md#frag-d03c7425)
 - [`eigenvector_of_pow_adjoint`](16-eigenvector_of_pow_adjoint.md#frag-64047200)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsUnitary.le_span_hecke_eigenvectors`](18-IsUnitary.le_span_hecke_eigenvectors.md#frag-404e9099)
 <!-- /frag:links -->
 
 <a id="frag-2db571de"></a>
@@ -71,7 +73,7 @@ lemma IsUnitary.le_span_joint_eigenvectors [Module ℂ W] {π : Representation �
     U ≤ Submodule.span ℂ {x ∈ U | ∃ c : FinPlace E → ℕ → ℂ,
       ∀ w ∈ S, ∀ (hw : w.IsSplit) (j : ℕ), heckeSplit π hw j x = c w j • x} := by
 ```
-<sub>`frag:2db571de` · L324–336 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`sphericalAt`](04-sphericalAt.md#frag-c4595a11), [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008)</sub>
+<sub>`frag:2db571de` · L324–336 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsUnitary`](../../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`sphericalAt`](04-sphericalAt.md#frag-c4595a11), [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

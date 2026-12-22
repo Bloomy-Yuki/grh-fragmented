@@ -42,17 +42,17 @@ content_hash: e0e721c0246d
 - [`multinomialExponent`](../Edges.lean/25-multinomialExponent-and-1-more.md#frag-7fd837c0) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 
 **Used by:**
-- [`partialAverage_univ_mulVec_mem_defectConditions`](23-partialAverage_univ_mulVec_mem_defectConditions.md#frag-1ac677b0)
+- [`partialAverage_empty`](22-partialAverage_empty.md#frag-f6797c46)
+- [`partialAverage_univ_mulVec_mem_defectConditions`](23-partialAverage_univ_mulVec_mem_defectConditions.md#frag-fe47ae08)
 - [`pow_dvd_pairing_partialAverage_insert_sub`](24-pow_dvd_pairing_partialAverage_insert_sub.md#frag-33b98940)
 - [`exists_average_mem_defectConditions_and_dvd_sub`](25-exists_average_mem_defectConditions_and_dvd_sub.md#frag-c4577307)
-- [`partialAverage_empty`](22-partialAverage_empty.md#frag-f6797c46)
 <!-- /frag:links -->
 
 <a id="frag-16258e77"></a>
 ## 1 · `partialAverage` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8e4b7968ae9a noted=8e4b7968ae9a -->

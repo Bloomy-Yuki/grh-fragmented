@@ -54,7 +54,7 @@ content_hash: e3cd10cef15d
 ## 1 · `frequently_isSplit_notMem_places` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8a1bf9502a84 noted=8a1bf9502a84 -->

@@ -92,7 +92,7 @@
 | 80 | [`descentPairing_eq_zero_of_not_hasIntegralBlockRatio`](80-descentPairing_eq_zero_of_not_hasIntegralBlockRatio.md) | lemma | 1553–1583 | — | — | ⬜ | *not described yet* |
 | 81 | [`descentsVanish_of_hyperplaneSumsAnnihilate`](81-descentsVanish_of_hyperplaneSumsAnnihilate.md) | theorem | 1586–1621 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DescentVanishing.lean](../../../../Lib/Weil/Periods/DescentVanishing.lean/README.md) · [AuxiliaryPair.lean](../../../UpperBound/Objects/AuxiliaryPair.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Periods/DescentVanishing.lean`](../../../../Lib/Weil/Periods/DescentVanishing.lean/README.md) · [`src/New/UpperBound/Objects/AuxiliaryPair.lean`](../../../UpperBound/Objects/AuxiliaryPair.lean/README.md)
 
-**Used by files:** [BaseLevelOfLabel.lean](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/README.md) · [HyperbolicPlaneStep.lean](../HyperbolicPlaneStep.lean/README.md)
+**Used by files:** [`src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/README.md) · [`src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`](../HyperbolicPlaneStep.lean/README.md)
 <!-- /frag:index -->

@@ -40,9 +40,9 @@
 | 28 | [`exists_isNeighbourVector_mulVec`](28-exists_isNeighbourVector_mulVec.md) | theorem | 650–689 | — | — | ⬜ | *not described yet* |
 | 29 | [`q_mul_norm_finMultiplier_mul_sq_le`](29-q_mul_norm_finMultiplier_mul_sq_le.md) | theorem | 692–750 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FiniteMultiplier.lean](../../Weil/Construction/FiniteMultiplier.lean/README.md) · [HeckeGL.lean](../../Weil/Unramified/HeckeGL.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Construction/FiniteMultiplier.lean`](../../Weil/Construction/FiniteMultiplier.lean/README.md) · [`src/Lib/Weil/Unramified/HeckeGL.lean`](../../Weil/Unramified/HeckeGL.lean/README.md)
 
-**Used by files:** [VacuumCoefficients.lean](../UnramifiedSeries/VacuumCoefficients.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`](../UnramifiedSeries/VacuumCoefficients.lean/README.md)
 
 **External packages:** `Mathlib`
 <!-- /frag:index -->

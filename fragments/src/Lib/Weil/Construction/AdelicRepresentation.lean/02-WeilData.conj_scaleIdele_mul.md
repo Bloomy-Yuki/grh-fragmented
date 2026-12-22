@@ -39,17 +39,17 @@ content_hash: 7a84b479f5f2
 - [`scaleIdele`](../WeilData.lean/04-scaleIdele-and-1-more.md#frag-b518e7dd) · `src/Lib/Weil/Construction/WeilData.lean`
 
 **Used by:**
-- [`im_traceOne_mul_normSq_realImage`](../ThetaDictionary.lean/26-im_traceOne_mul_normSq_realImage.md#frag-42daea1b) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`realVec_realCoord_add`](13-realVec_realCoord_add.md#frag-61743d16)
 - [`adelicSum`](04-adelicSum.md#frag-6dd420eb)
+- [`realVec_realCoord_add`](13-realVec_realCoord_add.md#frag-61743d16)
 - [`scaleIdele_fst_ne_zero`](../ThetaDictionary.lean/05-realImage_apply-and-1-more.md#frag-a2b85bef) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`im_traceOne_mul_normSq_realImage`](../ThetaDictionary.lean/26-im_traceOne_mul_normSq_realImage.md#frag-42daea1b) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 <!-- /frag:links -->
 
 <a id="frag-63b11ee6"></a>
 ## 1 · `WeilData.conj_scaleIdele_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ca42ad5ec135 noted=ca42ad5ec135 -->

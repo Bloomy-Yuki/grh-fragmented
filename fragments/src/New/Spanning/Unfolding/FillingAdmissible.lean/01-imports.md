@@ -38,15 +38,19 @@ content_hash: 1f7b76ae4886
 **Depends on:**
 - [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/General/Groups/IndexOfProduct.lean`](../../../../Lib/General/Groups/IndexOfProduct.lean/README.md)
+- [`src/New/Spanning/Unfolding/FrameMass.lean`](../FrameMass.lean/README.md)
+- [`src/New/Spanning/Unfolding/PoincareSeries.lean`](../PoincareSeries.lean/README.md)
+- [`src/New/Spanning/Unfolding/ReducedGroups.lean`](../ReducedGroups.lean/README.md)
+- [`src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`](../../../UpperBound/Seesaw/EdgePairEvaluation.lean/README.md)
+- [`src/New/UpperBound/Size/ShortColumns.lean`](../../../UpperBound/Size/ShortColumns.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-022ba1eb"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3982193f6e26 noted=3982193f6e26 -->
@@ -62,10 +66,7 @@ import New.UpperBound.Size.ShortColumns
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-01963ad7"></a>

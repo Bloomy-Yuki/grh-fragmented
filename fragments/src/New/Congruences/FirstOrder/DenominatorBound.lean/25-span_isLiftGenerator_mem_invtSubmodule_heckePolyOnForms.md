@@ -57,7 +57,7 @@ content_hash: 95a4c84ebd8e
 ## 1 · `span_isLiftGenerator_mem_invtSubmodule_heckePolyOnForms` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1d112c8284c4 noted=1d112c8284c4 -->

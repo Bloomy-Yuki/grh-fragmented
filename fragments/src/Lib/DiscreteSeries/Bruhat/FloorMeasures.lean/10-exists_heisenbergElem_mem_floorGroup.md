@@ -47,8 +47,8 @@ content_hash: 19c6f075e7de
 - [`inv_mul_mem_floorGroup_succ`](09-inv_mul_mem_floorGroup_succ.md#frag-facbe41e)
 
 **Used by:**
-- [`exists_eq_heisenbergElem_of_mem`](16-exists_eq_heisenbergElem_of_mem.md#frag-94b6b905)
 - [`exists_floorGroup_mul_floorUnipotent`](11-exists_floorGroup_mul_floorUnipotent.md#frag-bf3edb41)
+- [`exists_eq_heisenbergElem_of_mem`](16-exists_eq_heisenbergElem_of_mem.md#frag-94b6b905)
 <!-- /frag:links -->
 
 <a id="frag-a021d212"></a>

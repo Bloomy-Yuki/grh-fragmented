@@ -49,7 +49,7 @@ content_hash: f2cd58a2147d
 ## 1 · `swap_mul_transvectionGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5987877b761b noted=5987877b761b -->

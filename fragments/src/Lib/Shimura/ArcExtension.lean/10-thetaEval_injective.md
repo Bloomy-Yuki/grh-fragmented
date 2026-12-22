@@ -50,8 +50,8 @@ content_hash: ccd28dc1e829
 
 **Used by:**
 - [`exists_theta_evaluation`](12-exists_theta_evaluation.md#frag-060360c3)
-- [`exists_sections_of_translation_stable`](14-exists_sections_of_translation_stable.md#frag-23459141)
 - [`lift_commutator_iff_weil_pairing`](13-lift_commutator_iff_weil_pairing.md#frag-4ae61a55)
+- [`exists_sections_of_translation_stable`](14-exists_sections_of_translation_stable.md#frag-23459141)
 <!-- /frag:links -->
 
 <a id="frag-2d9d708d"></a>

@@ -46,7 +46,7 @@ content_hash: eeb0ada2d0f4
 ## 1 · `isUnit_totient_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a0c19c9e227e noted=a0c19c9e227e -->

@@ -23,7 +23,7 @@
 | 11 | [`IsFinAdelePresentation`](11-IsFinAdelePresentation.md) | structure | 194–208 | — | — | ⬜ | *not described yet* |
 | 12 | [`adjoinRoot_cm_presentation`](12-adjoinRoot_cm_presentation.md) | lemma | 211–230 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [IdeleModulus.lean](../../../Adelic/Adeles/IdeleModulus.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Adeles/IdeleModulus.lean`](../../../Adelic/Adeles/IdeleModulus.lean/README.md)
 
-**Used by files:** [ChangingSigns.lean](../../../Adelic/TraceFormula/ChangingSigns.lean/README.md) · [Grunwald.lean](../../../ClassField/Grunwald.lean/README.md) · [GlobalRoot.lean](../../../GaloisRep/BaseChange/GlobalRoot.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/ChangingSigns.lean`](../../../Adelic/TraceFormula/ChangingSigns.lean/README.md) · [`src/Lib/ClassField/Grunwald.lean`](../../../ClassField/Grunwald.lean/README.md) · [`src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`](../../../GaloisRep/BaseChange/GlobalRoot.lean/README.md)
 <!-- /frag:index -->

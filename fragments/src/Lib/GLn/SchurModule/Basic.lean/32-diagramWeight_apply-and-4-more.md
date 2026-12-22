@@ -45,41 +45,41 @@ content_hash: dff3e1097cc5
 - [`WeylIndexFamily`, `nablaBasis`, `highestPoly`, `detPow`](06-BasisTableau-and-9-more.md#frag-e6923771)
 
 **Used by:**
-- [`normalisedJumps_eq_map_hcParameter`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/11-normalisedJumps_eq_map_hcParameter.md#frag-16efd6d8) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`diagramWeight_eq_add_succ`, `diagramWeight_eq_zero_of_le_succ`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/02-diagramWeight_eq_add_succ-and-1-more.md#frag-23faa624) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`exists_lowestKType_eq_ite`](../../../../New/Spanning/Bessel/FillingData.lean/10-exists_lowestKType_eq_ite.md#frag-345dc67e) · `src/New/Spanning/Bessel/FillingData.lean`
-- [`weyl_character`](../SchurMatrix.lean/18-weyl_character.md#frag-4c75c4e4) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
-- [`New.mem_uniformClosure_weylRep_coeff`](../../../GaloisRep/WeightCongruence.lean/10-New.mem_uniformClosure_weylRep_coeff.md#frag-4eaa9783) · `src/Lib/GaloisRep/WeightCongruence.lean`
-- [`GL.diagramWeight_zero_eq_sum_min_mul`](../../Dual.lean/04-GL.diagramWeight_zero_eq_sum_min_mul-and-2-more.md#frag-53c37968) · `src/Lib/GLn/Dual.lean`
-- [`FitsRanks.sum_diagramWeight_eq_boxes`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/16-FitsRanks.sum_diagramWeight_eq_boxes.md#frag-5ac6b215) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`New.IsHCParam.paramsCorrespond_iff`](../../../Weil/CompactLift/DefiniteThetaLift.lean/03-New.IsHCParam.paramsCorrespond_iff.md#frag-68bfc4b2) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
-- [`norm_schur_diagonal_piecewise_inv_le`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/12-norm_schur_diagonal_piecewise_inv_le.md#frag-6c6ac17d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`exists_isTableauBasis`](../SchurMatrix.lean/03-exists_isTableauBasis.md#frag-7c01ed47) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
-- [`isHCParam_paramY`](../../../../New/UpperBound/Objects/Rows.lean/30-isHCParam_paramY.md#frag-7d6dfb8d) · `src/New/UpperBound/Objects/Rows.lean`
-- [`map_jumps_sub_eq_map_targetParameter`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/14-map_jumps_sub_eq_map_targetParameter.md#frag-82df9650) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`hcParameter_descentPair`](../../../../New/UpperBound/Objects/Rows.lean/36-hcParameter_descentPair.md#frag-8b403a57) · `src/New/UpperBound/Objects/Rows.lean`
-- [`diagramWeight_eq_succ_add`](../WeylKernel.lean/15-diagramWeight_eq_succ_add.md#frag-99b06597) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
-- [`FitsParams.isJointHighest_productOfMinors`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/48-FitsParams.isJointHighest_productOfMinors.md#frag-aa738415) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`New.exists_smul_schurCoeffPoly_eq_jointHarmonic`](../../../Weil/CompactLift/DefiniteThetaLift.lean/04-New.exists_smul_schurCoeffPoly_eq_jointHarmonic.md#frag-b0d13fc8) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
-- [`exists_isBranchingMap`](../../../../New/UpperBound/Objects/Columns.lean/38-exists_isBranchingMap.md#frag-b307d413) · `src/New/UpperBound/Objects/Columns.lean`
-- [`New.Variety.exists_isCoefficientSystem`](../../../Shimura/Transfer/WeightOccurs.lean/22-New.Variety.exists_isCoefficientSystem.md#frag-bb998e00) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
-- [`cast_diagramWeight_columnCount`](../../../../New/UpperBound/Objects/Columns.lean/35-card_X-and-2-more.md#frag-c132995a) · `src/New/UpperBound/Objects/Columns.lean`
-- [`LValueData.isHCParam_zero`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/25-LValueData.isHCParam_zero.md#frag-c9e05c81) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`IsHCParam.add_eq_neg_sum_of_neg`](../../Dual.lean/38-IsHCParam.add_eq_neg_sum_of_neg.md#frag-cf226437) · `src/Lib/GLn/Dual.lean`
 - [`rowSubst_branchVector`](../../Branching/NormBound.lean/04-rowSubst_branchVector.md#frag-d1c8f802) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`GL.diagramWeight_zero_eq_sum_min_mul`](../../Dual.lean/04-GL.diagramWeight_zero_eq_sum_min_mul-and-2-more.md#frag-53c37968) · `src/Lib/GLn/Dual.lean`
+- [`exists_isDualIsometry`](../../Dual.lean/15-exists_isDualIsometry.md#frag-f8fed444) · `src/Lib/GLn/Dual.lean`
+- [`IsHCParam.add_eq_neg_sum_of_neg`](../../Dual.lean/38-IsHCParam.add_eq_neg_sum_of_neg.md#frag-cf226437) · `src/Lib/GLn/Dual.lean`
+- [`exists_isTableauBasis`](../SchurMatrix.lean/03-exists_isTableauBasis.md#frag-7c01ed47) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
+- [`weyl_character`](../SchurMatrix.lean/18-weyl_character.md#frag-4c75c4e4) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
+- [`diagramWeight_eq_succ_add`](../WeylKernel.lean/15-diagramWeight_eq_succ_add.md#frag-99b06597) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`paramsCorrespond_of_isHCParam`](../../../GaloisRep/Main/ThetaLift.lean/08-paramsCorrespond_of_isHCParam.md#frag-f4623851) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
+- [`New.mem_uniformClosure_weylRep_coeff`](../../../GaloisRep/WeightCongruence.lean/10-New.mem_uniformClosure_weylRep_coeff.md#frag-4eaa9783) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`New.Variety.exists_isCoefficientSystem`](../../../Shimura/Transfer/WeightOccurs.lean/22-New.Variety.exists_isCoefficientSystem.md#frag-bb998e00) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`New.IsHCParam.paramsCorrespond_iff`](../../../Weil/CompactLift/DefiniteThetaLift.lean/03-New.IsHCParam.paramsCorrespond_iff.md#frag-68bfc4b2) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
+- [`New.exists_smul_schurCoeffPoly_eq_jointHarmonic`](../../../Weil/CompactLift/DefiniteThetaLift.lean/04-New.exists_smul_schurCoeffPoly_eq_jointHarmonic.md#frag-b0d13fc8) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
+- [`normalisedJumps_eq_map_hcParameter`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/11-normalisedJumps_eq_map_hcParameter.md#frag-16efd6d8) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`map_jumps_sub_eq_map_targetParameter`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/14-map_jumps_sub_eq_map_targetParameter.md#frag-82df9650) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`diagramWeight_eq_add_succ`, `diagramWeight_eq_zero_of_le_succ`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/02-diagramWeight_eq_add_succ-and-1-more.md#frag-23faa624) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`exists_isBranchingPairing`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/08-exists_isBranchingPairing.md#frag-f82fc897) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`hcParameter_sub_one`](../../../../New/Determinant/AuxiliaryForms/RegularParameters.lean/02-abs_hcParameter_le_of_isHCParam-and-1-more.md#frag-daa9aecd) · `src/New/Determinant/AuxiliaryForms/RegularParameters.lean`
 - [`exists_isHCParam_of_le`](../../../../New/Determinant/AuxiliaryForms/RegularParameters.lean/06-exists_isHCParam_of_le.md#frag-def2729d) · `src/New/Determinant/AuxiliaryForms/RegularParameters.lean`
-- [`paramsCorrespond_of_isHCParam`](../../../GaloisRep/Main/ThetaLift.lean/08-paramsCorrespond_of_isHCParam.md#frag-f4623851) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`exists_isBranchingPairing`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/08-exists_isBranchingPairing.md#frag-f82fc897) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`exists_isDualIsometry`](../../Dual.lean/15-exists_isDualIsometry.md#frag-f8fed444) · `src/Lib/GLn/Dual.lean`
+- [`norm_schur_diagonal_piecewise_inv_le`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/12-norm_schur_diagonal_piecewise_inv_le.md#frag-6c6ac17d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`LValueData.isHCParam_zero`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/25-LValueData.isHCParam_zero.md#frag-c9e05c81) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`exists_lowestKType_eq_ite`](../../../../New/Spanning/Bessel/FillingData.lean/10-exists_lowestKType_eq_ite.md#frag-345dc67e) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`FitsRanks.sum_diagramWeight_eq_boxes`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/16-FitsRanks.sum_diagramWeight_eq_boxes.md#frag-5ac6b215) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`FitsParams.isJointHighest_productOfMinors`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/48-FitsParams.isJointHighest_productOfMinors.md#frag-aa738415) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`cast_diagramWeight_columnCount`](../../../../New/UpperBound/Objects/Columns.lean/35-card_X-and-2-more.md#frag-c132995a) · `src/New/UpperBound/Objects/Columns.lean`
+- [`exists_isBranchingMap`](../../../../New/UpperBound/Objects/Columns.lean/38-exists_isBranchingMap.md#frag-b307d413) · `src/New/UpperBound/Objects/Columns.lean`
+- [`isHCParam_paramY`](../../../../New/UpperBound/Objects/Rows.lean/30-isHCParam_paramY.md#frag-7d6dfb8d) · `src/New/UpperBound/Objects/Rows.lean`
+- [`hcParameter_descentPair`](../../../../New/UpperBound/Objects/Rows.lean/36-hcParameter_descentPair.md#frag-8b403a57) · `src/New/UpperBound/Objects/Rows.lean`
 - [`exists_int_branching_of_weylKernel`](../../Branching/IntegralMap.lean/10-exists_int_branching_of_weylKernel.md#frag-0984c797) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`New.HasWeightNormSqLe.mul`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/05-New.HasWeightNormSqLe.mul.md#frag-9872d393) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`comulMatrix_mulVec_weylEval`](../GramMatrix.lean/24-comulMatrix_mulVec_weylEval.md#frag-fe441128) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`norm_weylEval_le_one_of_integral`](../../../../New/UpperBound/Size/ShortColumns.lean/07-norm_weylEval_le_one_of_integral.md#frag-31931a90) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`New.HasWeightNormSqLe.mul`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/05-New.HasWeightNormSqLe.mul.md#frag-9872d393) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`minorProd_eq_sum`](../../../../New/Derivatives/Divisibility/Count.lean/35-minorProd_eq_sum.md#frag-8ffd1c7a) · `src/New/Derivatives/Divisibility/Count.lean`
 - [`exists_norm_schurJet_le_norm_jet_minorProd`](../../../../New/Derivatives/Divisibility/Count.lean/36-exists_norm_schurJet_le_norm_jet_minorProd.md#frag-90e1dbca) · `src/New/Derivatives/Divisibility/Count.lean`
 - [`New.toPoly_coeff_nablaBasis`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/34-New.toPoly_coeff_nablaBasis.md#frag-cf5ed071) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`New.Rows.exists_int_weylRep_invariant_fockPoly_eq_smul_monomial`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/36-New.Rows.exists_int_weylRep_invariant_fockPoly_eq_smul_monom.md#frag-d2ad0da4) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`norm_weylEval_le_one_of_integral`](../../../../New/UpperBound/Size/ShortColumns.lean/07-norm_weylEval_le_one_of_integral.md#frag-31931a90) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-ffa56f9e"></a>

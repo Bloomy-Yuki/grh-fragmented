@@ -43,30 +43,30 @@ content_hash: 2b004215c073
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
+- [`IsLaplaceDatum.phase_pow_mul`](../Localization.lean/16-IsLaplaceDatum.phase_pow_mul.md#frag-afed0e01) · `src/New/Appendix/DiscreteSeries/Localization.lean`
 - [`IsLaplaceDatum.phase_logOneAdd`](../Localization.lean/17-IsLaplaceDatum.phase_logOneAdd.md#frag-0afefbf1) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`IsLaplaceDatum.laplace_method`](../Periods.lean/22-IsLaplaceDatum.laplace_method.md#frag-0b3518fd) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`IsLaplaceDatum.norm_intDiagonal_mul_subOnePair_sq_le`](../Localization.lean/31-IsLaplaceDatum.norm_intDiagonal_mul_subOnePair_sq_le.md#frag-fac010c9) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le`](../Localization.lean/32-IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le.md#frag-c44690fa) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`IsLaplaceDatum.exists_laplaceIntegrand_eq_and_onBlock_eq`](../Localization.lean/33-IsLaplaceDatum.exists_laplaceIntegrand_eq_and_onBlock_eq.md#frag-d822ccf8) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`IsLaplaceDatum.norm_snd_sq`](../Localization.lean/34-IsLaplaceDatum.norm_snd_sq.md#frag-e650c833) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePair_le`](../Localization.lean/35-IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePai.md#frag-b771044e) · `src/New/Appendix/DiscreteSeries/Localization.lean`
 - [`IsLaplaceDatum.norm_laplaceIntegrand`](../Periods.lean/06-eighteen_mul_le_of_mul_pow_three_le-and-1-more.md#frag-0faf5abe) · `src/New/Appendix/DiscreteSeries/Periods.lean`
 - [`IsLaplaceDatum.norm_laplaceIntegrand_le_of_far`](../Periods.lean/07-IsLaplaceDatum.norm_laplaceIntegrand_le_of_far.md#frag-295d3d90) · `src/New/Appendix/DiscreteSeries/Periods.lean`
-- [`IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add`](../Periods.lean/18-IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add.md#frag-348b2541) · `src/New/Appendix/DiscreteSeries/Periods.lean`
 - [`IsLaplaceDatum.one_div_four_le_norm_laplaceIntegrand`](../Periods.lean/12-IsLaplaceDatum.one_div_four_le_norm_laplaceIntegrand.md#frag-62a0c908) · `src/New/Appendix/DiscreteSeries/Periods.lean`
 - [`IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add_of_near`](../Periods.lean/13-IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add_of_near.md#frag-6ce339fc) · `src/New/Appendix/DiscreteSeries/Periods.lean`
 - [`IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add`](../Periods.lean/14-IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add.md#frag-84cb18ed) · `src/New/Appendix/DiscreteSeries/Periods.lean`
-- [`IsStationary.isLaplaceDatum`](../PositionGroup.lean/16-IsStationary.isLaplaceDatum.md#frag-8f69d4ff) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add_mul_pow`](../Periods.lean/17-IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add_mul_p.md#frag-8fb166cb) · `src/New/Appendix/DiscreteSeries/Periods.lean`
-- [`IsLaplaceDatum.phase_pow_mul`](../Localization.lean/16-IsLaplaceDatum.phase_pow_mul.md#frag-afed0e01) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePair_le`](../Localization.lean/35-IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePai.md#frag-b771044e) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le`](../Localization.lean/32-IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le.md#frag-c44690fa) · `src/New/Appendix/DiscreteSeries/Localization.lean`
 - [`IsLaplaceDatum.norm_laplaceIntegrand_le_pow`](../Periods.lean/15-IsLaplaceDatum.norm_laplaceIntegrand_le_pow.md#frag-c9c3d8ad) · `src/New/Appendix/DiscreteSeries/Periods.lean`
-- [`IsLaplaceDatum.exists_laplaceIntegrand_eq_and_onBlock_eq`](../Localization.lean/33-IsLaplaceDatum.exists_laplaceIntegrand_eq_and_onBlock_eq.md#frag-d822ccf8) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`IsLaplaceDatum.norm_snd_sq`](../Localization.lean/34-IsLaplaceDatum.norm_snd_sq.md#frag-e650c833) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`IsLaplaceDatum.norm_intDiagonal_mul_subOnePair_sq_le`](../Localization.lean/31-IsLaplaceDatum.norm_intDiagonal_mul_subOnePair_sq_le.md#frag-fac010c9) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add_mul_pow`](../Periods.lean/17-IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add_mul_p.md#frag-8fb166cb) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add`](../Periods.lean/18-IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add.md#frag-348b2541) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`IsLaplaceDatum.laplace_method`](../Periods.lean/22-IsLaplaceDatum.laplace_method.md#frag-0b3518fd) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`IsStationary.isLaplaceDatum`](../PositionGroup.lean/16-IsStationary.isLaplaceDatum.md#frag-8f69d4ff) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 <!-- /frag:links -->
 
 <a id="frag-3aaecc7a"></a>
 ## 1 · `IsLaplaceDatum` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd3f367db512 noted=fd3f367db512 -->

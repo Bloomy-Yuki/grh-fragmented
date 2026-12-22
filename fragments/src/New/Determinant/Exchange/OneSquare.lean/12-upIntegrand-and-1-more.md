@@ -45,17 +45,17 @@ content_hash: ec97f59bc6b0
 - [`G.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`integrable_upIntegrand`](15-integrable_upIntegrand.md#frag-069261fe)
-- [`upIntegrand_sub`, `upIntegrand_add`](13-upIntegrand_add-and-1-more.md#frag-0887fad6)
-- [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-232a0180)
-- [`integral_sum_upIntegrand_eq_mul`](20-integral_sum_upIntegrand_eq_mul.md#frag-5487382c)
+- [`upIntegrand_add`, `upIntegrand_sub`](13-upIntegrand_add-and-1-more.md#frag-c21728c1)
 - [`exists_upIntegrand_bound`](14-exists_upIntegrand_bound.md#frag-892385ee)
-- [`exists_integral_upIntegrand_eq_mul_integral_lift`](21-exists_integral_upIntegrand_eq_mul_integral_lift.md#frag-8b10c658)
-- [`integral_upIntegrand`](18-integral_upIntegrand.md#frag-e51391b7)
+- [`integrable_upIntegrand`](15-integrable_upIntegrand.md#frag-069261fe)
 - [`exists_norm_integral_upIntegrand_sub_le`](16-exists_norm_integral_upIntegrand_sub_le.md#frag-ed4a6b84)
-- [`integral_integral_sum_downIntegrand`](25-integral_integral_sum_downIntegrand.md#frag-38c0a244)
+- [`integral_upIntegrand`](18-integral_upIntegrand.md#frag-e51391b7)
+- [`integral_sum_upIntegrand_eq_mul`](20-integral_sum_upIntegrand_eq_mul.md#frag-5487382c)
+- [`exists_integral_upIntegrand_eq_mul_integral_lift`](21-exists_integral_upIntegrand_eq_mul_integral_lift.md#frag-a64d3c34)
+- [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-232a0180)
 - [`integrable_downIntegrand`](17-integrable_downIntegrand.md#frag-440bbecd)
 - [`integral_downIntegrand`](19-integral_downIntegrand.md#frag-9e639209)
+- [`integral_integral_sum_downIntegrand`](25-integral_integral_sum_downIntegrand.md#frag-38c0a244)
 <!-- /frag:links -->
 
 <a id="frag-27f0af80"></a>

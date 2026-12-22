@@ -50,7 +50,7 @@ content_hash: 548c6c9faac3
 ## 1 · `evalGL_map_eq_of_lift` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b2d070d1b03f noted=b2d070d1b03f -->

@@ -49,7 +49,7 @@ content_hash: 1b188729819d
 ## 1 · `IsTameUnit` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cac052c4f735 noted=cac052c4f735 -->

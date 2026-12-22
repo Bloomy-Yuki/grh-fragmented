@@ -76,7 +76,7 @@
 | 64 | [`k_mul_add_l_mul_eq_one`](64-k_mul_add_l_mul_eq_one.md) | lemma | 1267–1274 | — | — | ⬜ | *not described yet* |
 | 65 | [`siegelParabolic_sup_symm_eq_top`](65-siegelParabolic_sup_symm_eq_top.md) | lemma | 1277–1315 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Eigenvalues.lean](../../../General/LinearAlgebra/Eigenvalues.lean/README.md) · [AdelicRepresentation.lean](../../Construction/AdelicRepresentation.lean/README.md)
+**Uses files:** [`src/Lib/General/LinearAlgebra/Eigenvalues.lean`](../../../General/LinearAlgebra/Eigenvalues.lean/README.md) · [`src/Lib/Weil/Construction/AdelicRepresentation.lean`](../../Construction/AdelicRepresentation.lean/README.md)
 
-**Used by files:** [IwasawaDecomposition.lean](../../../Adelic/Witt/IwasawaDecomposition.lean/README.md) · [RealTheta.lean](../RealTheta.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Witt/IwasawaDecomposition.lean`](../../../Adelic/Witt/IwasawaDecomposition.lean/README.md) · [`src/Lib/Weil/MixedModel/RealTheta.lean`](../RealTheta.lean/README.md)
 <!-- /frag:index -->

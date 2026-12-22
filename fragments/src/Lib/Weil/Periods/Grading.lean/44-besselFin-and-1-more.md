@@ -42,39 +42,39 @@ content_hash: f7e2f1b3503f
 - [`inclX`](07-inclX.md#frag-f731f0c0)
 
 **Used by:**
-- [`mem_besselFin_iff`, `mk_mem_besselGroup`](../RealAndFinitePoints.lean/03-mem_besselReal_iff-and-3-more.md#frag-122bf958) · `src/Lib/Weil/Periods/RealAndFinitePoints.lean`
-- [`exists_ratEquiv_mul_classPoint`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/13-exists_ratEquiv_mul_classPoint.md#frag-24873b59) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`HasBoundedOrbit`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-27bac2f5) · `src/Lib/Weil/Periods/PointLattice.lean`
 - [`snd_mem_besselFin`](46-snd_mem_besselFin.md#frag-3018744a)
-- [`_root_.New.Grading.exists_integral_eq_sum_over_cut`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/14-_root_.New.Grading.exists_integral_eq_sum_over_cut.md#frag-3c1fae5a) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
-- [`sourceFn_mul_of_mem_stdPrincipalLevel`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/19-sourceFn_mul_of_mem_stdPrincipalLevel.md#frag-3c741e6f) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`instance : IsClosed (Y.besselFin : Set (Gf E ι))`](47-instance-IsClosed-Y.besselFin-Set-Gf-E.md#frag-47c57713)
+- [`exists_finite_representatives`](../LatticeBounds.lean/10-exists_finite_representatives.md#frag-e3b29619) · `src/Lib/Weil/Periods/LatticeBounds.lean`
+- [`HasBoundedOrbit`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-27bac2f5) · `src/Lib/Weil/Periods/PointLattice.lean`
+- [`mem_besselFin_iff`, `mk_mem_besselGroup`](../RealAndFinitePoints.lean/03-mem_besselReal_iff-and-3-more.md#frag-122bf958) · `src/Lib/Weil/Periods/RealAndFinitePoints.lean`
 - [`besselProdEquiv`](../RealAndFinitePoints.lean/04-besselProdEquiv.md#frag-5925ac1d) · `src/Lib/Weil/Periods/RealAndFinitePoints.lean`
-- [`lintegral_besselGroup_cutoff_mul`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/11-lintegral_besselGroup_cutoff_mul.md#frag-5b29f693) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
-- [`exists_integral_eq_mul_integral_besselReal`](../RealAndFinitePoints.lean/07-exists_integral_eq_mul_integral_besselReal.md#frag-7fa6db5e) · `src/Lib/Weil/Periods/RealAndFinitePoints.lean`
 - [`isHaarMeasure_map_besselProdEquiv`](../RealAndFinitePoints.lean/05-isHaarMeasure_map_besselProdEquiv.md#frag-89f86a02) · `src/Lib/Weil/Periods/RealAndFinitePoints.lean`
-- [`smul_map_stringMapFin_latticePlus_le`](../../../../New/UpperBound/Seesaw/Frequency.lean/10-smul_map_stringMapFin_latticePlus_le.md#frag-a3316f93) · `src/New/UpperBound/Seesaw/Frequency.lean`
+- [`isMulRightInvariant_haar_besselReal_besselFin`](../RealAndFinitePoints.lean/06-isMulRightInvariant_haar_besselReal_besselFin.md#frag-f3939745) · `src/Lib/Weil/Periods/RealAndFinitePoints.lean`
+- [`exists_integral_eq_mul_integral_besselReal`](../RealAndFinitePoints.lean/07-exists_integral_eq_mul_integral_besselReal.md#frag-d5969687) · `src/Lib/Weil/Periods/RealAndFinitePoints.lean`
+- [`classPoint_mem_besselFin`, `classPoint_eq_inclXFin`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/10-classPoint_eq_inclXFin-and-3-more.md#frag-f18992cb) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_ratEquiv_mul_classPoint`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/13-exists_ratEquiv_mul_classPoint.md#frag-24873b59) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_eq_unipotent_mul_inclX`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-e4dc7922) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`sourceFn_mul_of_mem_stdPrincipalLevel`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/19-sourceFn_mul_of_mem_stdPrincipalLevel.md#frag-3c741e6f) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`exists_integral_besselMeasure_eq_sum`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/25-exists_integral_besselMeasure_eq_sum.md#frag-a8a0e44d) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`exists_integral_poincareSeries_eq_period`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-ab918dda) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`isMulRightInvariant_haar_besselReal_besselFin`](../RealAndFinitePoints.lean/06-isMulRightInvariant_haar_besselReal_besselFin.md#frag-b82b9f26) · `src/Lib/Weil/Periods/RealAndFinitePoints.lean`
-- [`exists_finite_representatives`](../LatticeBounds.lean/10-exists_finite_representatives.md#frag-e3b29619) · `src/Lib/Weil/Periods/LatticeBounds.lean`
-- [`exists_eq_unipotent_mul_inclX`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-e4dc7922) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`HasBoundedOrbit.of_forall`](../../../../New/UpperBound/Seesaw/Sandwich.lean/11-HasBoundedOrbit.of_forall.md#frag-e71f9924) · `src/New/UpperBound/Seesaw/Sandwich.lean`
 - [`hasDegreeGe_zero_ratCoordMatrixFin`](../../../../New/UpperBound/Seesaw/Frequency.lean/05-stringMapFin_stringProj-and-2-more.md#frag-e823e642) · `src/New/UpperBound/Seesaw/Frequency.lean`
-- [`classPoint_mem_besselFin`, `classPoint_eq_inclXFin`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/10-classPoint_eq_inclXFin-and-3-more.md#frag-f18992cb) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`SpansLattice.hasBoundedOrbit_zero`](../../../../New/UpperBound/Seesaw/Sandwich.lean/12-SpansLattice.hasBoundedOrbit_zero.md#frag-f803030e) · `src/New/UpperBound/Seesaw/Sandwich.lean`
 - [`hasDegreeGe_zero_mul_mul_sub`](../../../../New/UpperBound/Seesaw/Frequency.lean/06-hasDegreeGe_zero_mul_mul_sub.md#frag-fff742a8) · `src/New/UpperBound/Seesaw/Frequency.lean`
-- [`LatticeSplitsAt.conj_scalarFin_mem`](../../../../New/UpperBound/Seesaw/Sandwich.lean/07-LatticeSplitsAt.conj_scalarFin_mem.md#frag-001b290e) · `src/New/UpperBound/Seesaw/Sandwich.lean`
-- [`inclXFin_scalarFin_map_evalAt`](../../../../New/UpperBound/Seesaw/Sandwich.lean/06-inclXFin_scalarFin_map_evalAt.md#frag-44b7b818) · `src/New/UpperBound/Seesaw/Sandwich.lean`
-- [`Grading.inclXFin_mem_levelOf`](../../../../New/UpperBound/Seesaw/GluedLevel.lean/05-Grading.inclXFin_mem_levelOf.md#frag-4d773ac6) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
-- [`Grading.exists_inclXFin_sub_one_eq`](../../../../New/UpperBound/Seesaw/GluedLevel.lean/02-Grading.exists_inclXFin_sub_one_eq.md#frag-571413ea) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
-- [`exists_lattice_inclXFin_mul_eq`](../PointLattice.lean/20-exists_lattice_inclXFin_mul_eq.md#frag-61399002) · `src/Lib/Weil/Periods/PointLattice.lean`
-- [`Grading.inclXFin_mem_stdLevel`](../../../../New/UpperBound/Seesaw/GluedLevel.lean/03-Grading.inclXFin_mem_stdLevel.md#frag-ac240efa) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
+- [`smul_map_stringMapFin_latticePlus_le`](../../../../New/UpperBound/Seesaw/Frequency.lean/10-smul_map_stringMapFin_latticePlus_le.md#frag-a3316f93) · `src/New/UpperBound/Seesaw/Frequency.lean`
+- [`lintegral_besselGroup_cutoff_mul`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/11-lintegral_besselGroup_cutoff_mul.md#frag-5b29f693) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
+- [`_root_.New.Grading.exists_integral_eq_sum_over_cut`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/14-_root_.New.Grading.exists_integral_eq_sum_over_cut.md#frag-f53d3ee1) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
+- [`HasBoundedOrbit.of_forall`](../../../../New/UpperBound/Seesaw/Sandwich.lean/11-HasBoundedOrbit.of_forall.md#frag-e71f9924) · `src/New/UpperBound/Seesaw/Sandwich.lean`
+- [`SpansLattice.hasBoundedOrbit_zero`](../../../../New/UpperBound/Seesaw/Sandwich.lean/12-SpansLattice.hasBoundedOrbit_zero.md#frag-f803030e) · `src/New/UpperBound/Seesaw/Sandwich.lean`
+- [`ratCoordMatrixFin_inclXFin`, `inclX_inr`](45-ratCoordMatrixFin_inclXFin-and-1-more.md#frag-fc501482)
 - [`exists_inclXFin_eq_of_mulVec_eq`](../PointLattice.lean/19-exists_inclXFin_eq_of_mulVec_eq.md#frag-bdb574d2) · `src/Lib/Weil/Periods/PointLattice.lean`
-- [`inclXFin_mem_stdPrincipalLevel_iff`, `finiteEquiv_inclXFin`, `inclXFin_mem_stdLevel_iff`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/44-coe_adelicEquiv_inclX-and-5-more.md#frag-d98ad18a) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`inclX_inr`, `ratCoordMatrixFin_inclXFin`](45-ratCoordMatrixFin_inclXFin-and-1-more.md#frag-e6090eb7)
+- [`exists_lattice_inclXFin_mul_eq`](../PointLattice.lean/20-exists_lattice_inclXFin_mul_eq.md#frag-61399002) · `src/Lib/Weil/Periods/PointLattice.lean`
+- [`finiteEquiv_inclXFin`, `inclXFin_mem_stdLevel_iff`, `inclXFin_mem_stdPrincipalLevel_iff`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/44-coe_adelicEquiv_inclX-and-5-more.md#frag-dc850eba) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`finEval_arrowProduct_equivariant`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/51-finEval_arrowProduct_equivariant.md#frag-eb019713) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`Grading.exists_inclXFin_sub_one_eq`](../../../../New/UpperBound/Seesaw/GluedLevel.lean/02-Grading.exists_inclXFin_sub_one_eq.md#frag-861c24af) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
+- [`Grading.inclXFin_mem_stdLevel`](../../../../New/UpperBound/Seesaw/GluedLevel.lean/03-Grading.inclXFin_mem_stdLevel.md#frag-ac240efa) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
+- [`Grading.inclXFin_mem_levelOf`](../../../../New/UpperBound/Seesaw/GluedLevel.lean/05-Grading.inclXFin_mem_levelOf.md#frag-4d773ac6) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
 - [`inclXFin_scalarFin_mulVec`](../../../../New/UpperBound/Seesaw/Sandwich.lean/04-inclXFin_scalarFin_mulVec.md#frag-ed0960fd) · `src/New/UpperBound/Seesaw/Sandwich.lean`
+- [`inclXFin_scalarFin_map_evalAt`](../../../../New/UpperBound/Seesaw/Sandwich.lean/06-inclXFin_scalarFin_map_evalAt.md#frag-dfcc70cc) · `src/New/UpperBound/Seesaw/Sandwich.lean`
+- [`LatticeSplitsAt.conj_scalarFin_mem`](../../../../New/UpperBound/Seesaw/Sandwich.lean/07-LatticeSplitsAt.conj_scalarFin_mem.md#frag-001b290e) · `src/New/UpperBound/Seesaw/Sandwich.lean`
 <!-- /frag:links -->
 
 <a id="frag-c4d1fa20"></a>

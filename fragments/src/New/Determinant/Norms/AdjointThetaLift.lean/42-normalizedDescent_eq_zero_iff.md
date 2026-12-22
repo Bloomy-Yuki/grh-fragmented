@@ -50,7 +50,7 @@ content_hash: 153ee9899714
 ## 1 · `normalizedDescent_eq_zero_iff` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4893ff336932 noted=4893ff336932 -->

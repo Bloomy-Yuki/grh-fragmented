@@ -40,12 +40,12 @@ content_hash: b17e3d316713
 
 **Used by:**
 - [`algCompletion`](../../../PadicComparison/Descent/TestCategory.lean/18-algCompletion.md#frag-9d08880e) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
-- [`instance : SMulDistribClass (Gp p) R BdRPlus`](../../../PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-183d43c6) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
-- [`Amax.exists_lift`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/10-Amax.exists_lift.md#frag-20b335aa) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`primitivePeriodMap_app_tmul`](../../../PadicComparison/Primitive/Periods.lean/10-primitivePeriodMap_app_tmul.md#frag-28aec163) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`hasCrysComparison_of_witt`](../../../PadicComparison/Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`exists_period_twist`](../../../PadicComparison/CrystallineFrobenius.lean/09-exists_period_twist.md#frag-a16ac4b2) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`exists_periodAlg_iso_genericAlg`](../../../PadicComparison/HodgeTate/GenericFibre.lean/24-exists_periodAlg_iso_genericAlg.md#frag-f561851e) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`primitivePeriodMap_app_tmul`](../../../PadicComparison/Primitive/Periods.lean/10-primitivePeriodMap_app_tmul.md#frag-28aec163) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`Amax.exists_lift`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/10-Amax.exists_lift.md#frag-20b335aa) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`instance : SMulDistribClass (Gp p) R BdRPlus`](../../../PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-183d43c6) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 <!-- /frag:links -->
 
 <a id="frag-64f5ca14"></a>

@@ -42,12 +42,12 @@ content_hash: 200b1522d417
 - [`New.Heisenberg`](../../Construction/HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
-- [`MixedModel.exists_fockMoment_slice_le`](../../MixedModel/FockSections.lean/03-MixedModel.exists_fockMoment_slice_le.md#frag-139b2f4a) · `src/Lib/Weil/MixedModel/FockSections.lean`
 - [`denseRange_polyVector`](../PolynomialVectors.lean/12-denseRange_polyVector.md#frag-263e9a6d) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
-- [`integral_thetaOnRealData_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/13-integral_thetaOnRealData_eq_zero.md#frag-4d22b69d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`isSchwartzVector_realBoxProd`](../../../../New/Determinant/Exchange/RealVectors.lean/05-isSchwartzVector_realBoxProd.md#frag-57d9d31b) · `src/New/Determinant/Exchange/RealVectors.lean`
 - [`fockMoment_realWeil_le`](20-fockMoment_realWeil_le.md#frag-8e05bde5)
+- [`MixedModel.exists_fockMoment_slice_le`](../../MixedModel/FockSections.lean/03-MixedModel.exists_fockMoment_slice_le.md#frag-139b2f4a) · `src/Lib/Weil/MixedModel/FockSections.lean`
 - [`lintegral_fockMoment_realHeisenbergOp_fourier_ne_top`](../../MixedModel/FockSections.lean/08-lintegral_fockMoment_realHeisenbergOp_fourier_ne_top.md#frag-ebb1a9f3) · `src/Lib/Weil/MixedModel/FockSections.lean`
+- [`isSchwartzVector_realBoxProd`](../../../../New/Determinant/Exchange/RealVectors.lean/05-isSchwartzVector_realBoxProd.md#frag-57d9d31b) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`integral_thetaOnRealData_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/13-integral_thetaOnRealData_eq_zero.md#frag-4d22b69d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-fca43eca"></a>

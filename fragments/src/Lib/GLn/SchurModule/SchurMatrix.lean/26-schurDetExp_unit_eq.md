@@ -46,7 +46,7 @@ content_hash: 9a0970a1907c
 ## 1 · `schurDetExp_unit_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a1c2bdad9a0d noted=a1c2bdad9a0d -->

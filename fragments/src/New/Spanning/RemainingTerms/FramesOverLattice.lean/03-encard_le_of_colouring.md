@@ -43,17 +43,17 @@ content_hash: c4192a8252f9
 - [`tsum_le_relIndex_pow_mul`](../../Unfolding/ReducedPoints.lean/11-tsum_le_relIndex_pow_mul.md#frag-1f4b6ddf) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 
 **Used by:**
-- [`IsFrameSet.encard_le_of_le_termLattice`](16-IsFrameSet.encard_le_of_le_termLattice.md#frag-1a36d844)
 - [`IsFrameSet.encard_le_of_sharedVectors_eq`](13-IsFrameSet.encard_le_of_sharedVectors_eq.md#frag-32df82a7)
-- [`encard_le_of_vecMul_mem_smul`](../LatticesOfCorank.lean/15-encard_le_of_vecMul_mem_smul.md#frag-e49bcc6e) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 - [`IsFrameSet.encard_le_of_conjTranspose_mul_eq`](15-IsFrameSet.encard_le_of_conjTranspose_mul_eq.md#frag-fe722f7a)
+- [`IsFrameSet.encard_le_of_le_termLattice`](16-IsFrameSet.encard_le_of_le_termLattice.md#frag-1a36d844)
+- [`encard_le_of_vecMul_mem_smul`](../LatticesOfCorank.lean/15-encard_le_of_vecMul_mem_smul.md#frag-e49bcc6e) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 <!-- /frag:links -->
 
 <a id="frag-cb69619d"></a>
 ## 1 · `encard_le_of_colouring` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=69f829f471ca noted=69f829f471ca -->

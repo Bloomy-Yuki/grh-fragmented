@@ -61,7 +61,7 @@ content_hash: 142dcbbcae6c
 ## 1 · `x₀Part_mem_integralOff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2bb0960b3b16 noted=2bb0960b3b16 -->

@@ -47,7 +47,7 @@ content_hash: 001643d6ff20
 ## 1 · `triangleEmbedding` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=297593a5a0c2 noted=297593a5a0c2 -->

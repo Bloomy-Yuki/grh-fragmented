@@ -40,9 +40,9 @@ content_hash: 427fde08a9cf
 - [`monomialDeg`](36-monomialDeg-and-1-more.md#frag-a6c6cec3)
 
 **Used by:**
-- [`exists_taylorVia_eq_theta_pow_mul`](../../Integrality/IntegralSections.lean/29-exists_taylorVia_eq_theta_pow_mul.md#frag-7e23afdd) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`exists_mem_span_monomialSection_eq_theta_pow_mul_eval`](../../Integrality/IntegralSections.lean/10-exists_mem_span_monomialSection_eq_theta_pow_mul_eval.md#frag-8a8930c2) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`exists_eq_theta_pow_mul_eval`](../../Integrality/IntegralSections.lean/04-exists_eq_theta_pow_mul_eval.md#frag-d8161319) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`exists_mem_span_monomialSection_eq_theta_pow_mul_eval`](../../Integrality/IntegralSections.lean/10-exists_mem_span_monomialSection_eq_theta_pow_mul_eval.md#frag-8a8930c2) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`exists_taylorVia_eq_theta_pow_mul`](../../Integrality/IntegralSections.lean/29-exists_taylorVia_eq_theta_pow_mul.md#frag-7e23afdd) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`mul_theta_mem_span_monomialSection`](47-mul_theta_mem_span_monomialSection.md#frag-df3bacd6)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 427fde08a9cf
 ## 1 · `mk_mem_spanningExponents` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8227d6bd9a7c noted=8227d6bd9a7c -->

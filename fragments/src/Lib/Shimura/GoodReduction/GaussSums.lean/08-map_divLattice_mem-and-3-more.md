@@ -52,19 +52,19 @@ content_hash: 9ab6721d2c98
 - [`exists_theta_identity`](../MultiplicativeNorm.lean/16-exists_theta_identity.md#frag-4f7675a6) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`hasShiftBound_of_torsionAction`](../MultiplicativeNorm.lean/22-hasShiftBound_of_torsionAction.md#frag-59c15d0c) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`normShift_normShift_of_mem`](10-normShift_normShift_of_mem.md#frag-66eb297e)
-- [`poincareSeries_add`](19-poincareSeries_add.md#frag-0748dd76)
-- [`isContPeriodic_poincareSeries`](20-isContPeriodic_poincareSeries.md#frag-08d1805d)
-- [`hasSum_poincareSeries_mulKernel`](22-hasSum_poincareSeries_mulKernel.md#frag-095cad26)
+- [`multiplier_eq_exp`](12-multiplier_eq_exp.md#frag-f7a3ad19)
 - [`nsmul`](13-nsmul.md#frag-0c3fa4b4)
 - [`exp_eq_of_mem_lattice`](18-exp_eq_of_mem_lattice.md#frag-491bcdb6)
-- [`isAmpleType`, `normShift_comm`, `multiplier_sq`](../MultiplicativeNorm.lean/03-normShift_comm-and-2-more.md#frag-578d184d) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`eventually_hasShiftBound`](../MultiplicativeNorm.lean/23-eventually_hasShiftBound.md#frag-62b0adbe) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`exists_sum_normShift_eq_smul`](../MultiplicativeNorm.lean/13-exists_sum_normShift_eq_smul.md#frag-717f9a24) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`isSelfAdjoint_quotMean_pow`](23-isSelfAdjoint_quotMean_pow.md#frag-7dd9efb0)
-- [`poincareSeries_eq_conj_poincareSeries_star`](../MultiplicativeNorm.lean/15-poincareSeries_eq_conj_poincareSeries_star.md#frag-9a093857) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`poincareSeries_add`](19-poincareSeries_add.md#frag-8cd11a84)
+- [`isContPeriodic_poincareSeries`](20-isContPeriodic_poincareSeries.md#frag-d0917a6e)
+- [`hasSum_poincareSeries_mulKernel`](22-hasSum_poincareSeries_mulKernel.md#frag-095cad26)
+- [`isSelfAdjoint_quotMean_pow`](23-isSelfAdjoint_quotMean_pow.md#frag-93ea1014)
+- [`normShift_comm`, `multiplier_sq`, `isAmpleType`](../MultiplicativeNorm.lean/03-normShift_comm-and-2-more.md#frag-70b50a27) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`sizeAt_add`](../MultiplicativeNorm.lean/04-sizeAt_add.md#frag-d4246b29) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`multiplier_eq_exp`](12-multiplier_eq_exp.md#frag-f7a3ad19)
 - [`exists_averagedPullback_eq_smul`](../MultiplicativeNorm.lean/12-exists_averagedPullback_eq_smul.md#frag-f933e3b9) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`exists_sum_normShift_eq_smul`](../MultiplicativeNorm.lean/13-exists_sum_normShift_eq_smul.md#frag-717f9a24) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`poincareSeries_eq_conj_poincareSeries_star`](../MultiplicativeNorm.lean/15-poincareSeries_eq_conj_poincareSeries_star.md#frag-9a093857) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`eventually_hasShiftBound`](../MultiplicativeNorm.lean/23-eventually_hasShiftBound.md#frag-62b0adbe) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 <!-- /frag:links -->
 
 <a id="frag-0fb84531"></a>

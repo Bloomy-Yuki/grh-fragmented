@@ -42,30 +42,30 @@ content_hash: 7ca7bf5f5ca8
 - [`levelOf_le_stdLevel`, `mem_levelOf`](19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208)
 
 **Used by:**
-- [`omega_fockDatum_star`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/53-omega_fockDatum_star.md#frag-1b782957) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`instance : Fact (χ.comp (levelOf.reduction S.placeAt H) =ᶠ[…`](../../AutomorphicForms/PAdicGauge.lean/35-instance-Fact-.comp-levelOf.reduction-S.placeAt-H-f.md#frag-2f340781) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`LevelPlaces.LevelForm.inner_eq_petersson`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/02-LevelPlaces.LevelForm.inner_eq_petersson.md#frag-376d2bb1) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`finite_range_levelTranslate`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/57-finite_range_levelTranslate.md#frag-391b74c5) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`isOfFinOrder_level_char`](../../AutomorphicForms/PAdicGauge.lean/34-isOfFinOrder_level_char.md#frag-60edef7d) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`LevelForm.innerAt_eq_stdClassSum`](../../AutomorphicForms/PAdicGauge.lean/27-LevelForm.innerAt_eq_stdClassSum.md#frag-6348d7e1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`map_liftResidue_mem_levelSpace`](42-map_liftResidue_mem_levelSpace.md#frag-8350a672)
-- [`translatedBlockFn_leftMul`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/53-translatedBlockFn_leftMul.md#frag-8a74f4c3) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`levelSpace_levelOf_apply`](38-levelSpace_levelOf_apply.md#frag-9c95639b)
-- [`principalForms`](../../../../New/UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a) · `src/New/UpperBound/Objects/Rows.lean`
-- [`apply_liftResidue_eq`](41-apply_liftResidue_eq.md#frag-ac3c582e)
-- [`levelRep`](43-levelRep.md#frag-acdca9ee)
-- [`kernelForm`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/12-kernelForm.md#frag-ade70b39) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`LevelForm.apply_mul_eq_smul`](../../AutomorphicForms/PAdicGauge.lean/26-LevelForm.apply_mul_eq_smul.md#frag-b4296c24) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`levelChar`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-d8355916) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`LevelForm`](../../AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`LevelForm.apply_mul_eq_smul`](../../AutomorphicForms/PAdicGauge.lean/26-LevelForm.apply_mul_eq_smul.md#frag-b4296c24) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`LevelForm.innerAt_eq_stdClassSum`](../../AutomorphicForms/PAdicGauge.lean/27-LevelForm.innerAt_eq_stdClassSum.md#frag-6348d7e1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`isOfFinOrder_level_char`](../../AutomorphicForms/PAdicGauge.lean/34-isOfFinOrder_level_char.md#frag-60edef7d) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`instance : Fact (χ.comp (levelOf.reduction S.placeAt H) =ᶠ[…`](../../AutomorphicForms/PAdicGauge.lean/35-instance-Fact-.comp-levelOf.reduction-S.placeAt-H-f.md#frag-2f340781) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`levelSpace_levelOf_apply`](38-levelSpace_levelOf_apply.md#frag-9c95639b)
+- [`apply_liftResidue_eq`](41-apply_liftResidue_eq.md#frag-ac3c582e)
+- [`map_liftResidue_mem_levelSpace`](42-map_liftResidue_mem_levelSpace.md#frag-8350a672)
+- [`levelRep`](43-levelRep.md#frag-acdca9ee)
+- [`translatedBlockFn_leftMul`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/53-translatedBlockFn_leftMul.md#frag-8a74f4c3) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`finite_range_levelTranslate`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/57-finite_range_levelTranslate.md#frag-391b74c5) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`LevelPlaces.LevelForm.inner_eq_petersson`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/02-LevelPlaces.LevelForm.inner_eq_petersson.md#frag-376d2bb1) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`kernelForm`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/12-kernelForm.md#frag-ade70b39) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`levelChar`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-d8355916) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`omega_fockDatum_star`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/53-omega_fockDatum_star.md#frag-1b782957) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`lowerChain_mem_levelSpace`](../../../../New/UpperBound/Objects/RowChain.lean/21-lowerChain_mem_levelSpace.md#frag-edafc02b) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`principalForms`](../../../../New/UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-8de71884"></a>
 ## 1 · `levelOf.reduction` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=22d4b8d05f75 noted=22d4b8d05f75 -->

@@ -40,15 +40,15 @@ content_hash: 451a84cbd9e6
 - [`OFlat`](../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`PadicTest.isLine_compatibleRoots`](31-PadicTest.isLine_compatibleRoots.md#frag-014d5e1c)
 - [`periodicSeq.koszulExact_shift`](20-periodicSeq.koszulExact_shift.md#frag-2a6f89d7)
+- [`PadicTest.isLine_compatibleRoots`](31-PadicTest.isLine_compatibleRoots.md#frag-014d5e1c)
 <!-- /frag:links -->
 
 <a id="frag-767d0f69"></a>
 ## 1 · `periodicSeq.shift` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=df69f4fbee3b noted=df69f4fbee3b -->

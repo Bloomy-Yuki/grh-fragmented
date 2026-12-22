@@ -43,21 +43,21 @@ content_hash: 6a3f907dec26
 - [`le_level_inr`](25-besselFrame_castSucc-and-5-more.md#frag-0d4f872d)
 
 **Used by:**
-- [`mulVec_mem_isotropicSpan_one`](../../../../New/Spanning/Unfolding/TermStructure.lean/48-mulVec_mem_isotropicSpan_one-and-1-more.md#frag-13d1b396) · `src/New/Spanning/Unfolding/TermStructure.lean`
-- [`exists_intGL_mulVec_mem_commonVectors`](../../../../New/Spanning/Frames/StandardLevel.lean/25-exists_intGL_mulVec_mem_commonVectors.md#frag-27792eee) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`col_frameMiddle_sub_mem`](../../../../New/Spanning/RemainingTerms/SchurOrbit.lean/05-col_frameMiddle_sub_mem.md#frag-2923f866) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`besselH_apply_eq_or`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/53-simpleRootSum_eq_zero_of_mem_besselH-and-1-more.md#frag-49e4418d) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`eq_one_of_mem_besselU_of_fix`](28-eq_one_of_mem_besselU_of_fix.md#frag-70c27103)
 - [`submatrix_mul_besselFrame`](29-submatrix_mul_besselFrame.md#frag-a3234454)
+- [`besselH_apply_eq_or`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/53-simpleRootSum_eq_zero_of_mem_besselH-and-1-more.md#frag-49e4418d) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`exists_sub_one_mul_frameCols_eq`](../../../../New/Spanning/Bessel/LargeFunction.lean/05-exists_sub_one_mul_frameCols_eq.md#frag-ae9deda8) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`exists_sub_one_mul_definiteCols_eq`](../../../../New/Spanning/Bessel/LargeFunction.lean/06-exists_sub_one_mul_definiteCols_eq.md#frag-cd827f8c) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`exists_intGL_mulVec_mem_commonVectors`](../../../../New/Spanning/Frames/StandardLevel.lean/25-exists_intGL_mulVec_mem_commonVectors.md#frag-27792eee) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`col_frameMiddle_sub_mem`](../../../../New/Spanning/RemainingTerms/SchurOrbit.lean/05-col_frameMiddle_sub_mem.md#frag-2923f866) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`mulVec_mem_isotropicSpan_one`](../../../../New/Spanning/Unfolding/TermStructure.lean/48-mulVec_mem_isotropicSpan_one-and-1-more.md#frag-13d1b396) · `src/New/Spanning/Unfolding/TermStructure.lean`
 <!-- /frag:links -->
 
 <a id="frag-304a9080"></a>
 ## 1 · `apply_inr_of_mem_besselU` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=445fc4267b46 noted=445fc4267b46 -->

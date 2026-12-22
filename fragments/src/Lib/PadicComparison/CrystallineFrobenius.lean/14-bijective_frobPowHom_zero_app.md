@@ -54,7 +54,7 @@ content_hash: 30237f9f8557
 ## 1 · `bijective_frobPowHom_zero_app` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c45e24a4d39e noted=c45e24a4d39e -->

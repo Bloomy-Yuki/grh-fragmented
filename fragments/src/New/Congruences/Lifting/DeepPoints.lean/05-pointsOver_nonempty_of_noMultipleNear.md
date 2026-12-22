@@ -55,7 +55,7 @@ content_hash: dcdd70071013
 ## 1 · `pointsOver_nonempty_of_noMultipleNear` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=defbea91182a noted=defbea91182a -->

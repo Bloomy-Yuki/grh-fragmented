@@ -43,14 +43,14 @@ content_hash: 008c395ad8ca
 - [`cutBessel`](16-cutBessel.md#frag-0d25475c)
 
 **Used by:**
-- [`integral_mul_tsum_cutBessel`, `integrable_mul_tsum_cutBessel`](25-integrable_mul_cutBessel-and-6-more.md#frag-5d20792d)
+- [`integrable_mul_tsum_cutBessel`, `integral_mul_tsum_cutBessel`](25-integrable_mul_cutBessel-and-6-more.md#frag-a443ef45)
 <!-- /frag:links -->
 
 <a id="frag-bcf16f33"></a>
 ## 1 · `mul_tsum_cutBessel` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5c6e402ce3c3 noted=5c6e402ce3c3 -->

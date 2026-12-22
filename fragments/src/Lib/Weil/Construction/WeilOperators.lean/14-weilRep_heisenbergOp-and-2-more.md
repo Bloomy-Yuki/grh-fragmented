@@ -48,9 +48,9 @@ content_hash: daf4a8e36e45
 - [`integrated_apply_eq_integral`](../HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-300403b1) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
-- [`fockMatrixCoeff_heisenbergDeriv_single`](../../Fock/PolynomialVectors.lean/05-fockMatrixCoeff_heisenbergDeriv_single.md#frag-332afe6b) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 - [`omega_rho`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-7f558400) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`conj_delta_mul_weilRep_vacElem`](16-conj_delta_mul_weilRep_vacElem.md#frag-d369d9a8)
+- [`fockMatrixCoeff_heisenbergDeriv_single`](../../Fock/PolynomialVectors.lean/05-fockMatrixCoeff_heisenbergDeriv_single.md#frag-332afe6b) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 - [`differentiableAt_realWeil_polyVector`](../../Fock/PolynomialVectors.lean/15-differentiableAt_realWeil_polyVector.md#frag-6939cbcd) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 - [`weilRep_apply_of_vacuum_smul`](15-weilRep_apply_of_vacuum_smul.md#frag-d1b34a6b)
 - [`OrthogonalSum.weilRep_tmul`](28-OrthogonalSum.weilRep_tmul.md#frag-de411b70)

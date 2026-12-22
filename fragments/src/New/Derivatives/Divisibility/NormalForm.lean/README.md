@@ -37,7 +37,7 @@
 | 25 | [`residue_coeff_pderiv_couplingSum`](25-residue_coeff_pderiv_couplingSum.md) | lemma | 432–448 | — | — | ⬜ | *not described yet* |
 | 26 | [`exists_eq_single_of_residue_coeff_pderiv_ne_zero`](26-exists_eq_single_of_residue_coeff_pderiv_ne_zero.md) | lemma | 451–462 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SeriesBounds.lean](../../../../Lib/General/Algebra/SeriesBounds.lean/README.md) · [SeriesCongruences.lean](../../../../Lib/General/Algebra/SeriesCongruences.lean/README.md) · [PadicLimitsValuation.lean](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/README.md)
+**Uses files:** [`src/Lib/General/Algebra/SeriesBounds.lean`](../../../../Lib/General/Algebra/SeriesBounds.lean/README.md) · [`src/Lib/General/Algebra/SeriesCongruences.lean`](../../../../Lib/General/Algebra/SeriesCongruences.lean/README.md) · [`src/Lib/General/NumberTheory/PadicLimitsValuation.lean`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/README.md)
 
-**Used by files:** [ThetaProducts.lean](../../FormalGroup/ThetaProducts.lean/README.md)
+**Used by files:** [`src/New/Derivatives/FormalGroup/ThetaProducts.lean`](../../FormalGroup/ThetaProducts.lean/README.md)
 <!-- /frag:index -->

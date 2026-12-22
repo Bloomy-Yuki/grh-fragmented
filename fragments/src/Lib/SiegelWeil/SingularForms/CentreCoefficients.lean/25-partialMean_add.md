@@ -51,7 +51,7 @@ content_hash: 34a02f8db430
 ## 1 · `partialMean_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=925c8c48b3be noted=925c8c48b3be -->

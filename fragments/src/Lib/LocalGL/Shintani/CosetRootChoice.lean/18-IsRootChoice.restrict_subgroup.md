@@ -46,7 +46,7 @@ content_hash: 56a6e7c552e3
 ## 1 · `IsRootChoice.restrict_subgroup` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6759e8215003 noted=6759e8215003 -->

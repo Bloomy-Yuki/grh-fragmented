@@ -42,21 +42,21 @@ content_hash: 89526812ba82
 - [`HasWeight.one`](31-HasWeight.one.md#frag-a168f093)
 
 **Used by:**
-- [`exists_hasEmptyRow`](../../../../New/OneLift/HeckeValues/AlgebraicPartSize.lean/11-exists_hasEmptyRow.md#frag-289a4751) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
-- [`exists_root_prod_integralAlgebraicPart`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/18-exists_root_prod_integralAlgebraicPart.md#frag-34fc60e4) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`finite_setOf_hasWeight`](41-finite_setOf_hasWeight.md#frag-3f8936ea)
 - [`exists_mem_tameChars`](38-exists_mem_tameChars.md#frag-4e8b682a)
-- [`_root_.New.exists_norm_le_norm_twisted_classSum`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/03-_root_.New.exists_norm_le_norm_twisted_classSum.md#frag-67a5281f) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`exists_isTestForm_le_norm_inner_trivialLift`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/19-exists_isTestForm_le_norm_inner_trivialLift.md#frag-9a33f5e7) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`finite_tameChars`](40-finite_tameChars.md#frag-e92e16d2)
+- [`finite_setOf_hasWeight`](41-finite_setOf_hasWeight.md#frag-3f8936ea)
 - [`tameCharOfAuxiliary`](../../../../New/Congruences/Selmer/ClassSums.lean/13-tameCharOfAuxiliary.md#frag-ecded894) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`exists_hasEmptyRow`](../../../../New/OneLift/HeckeValues/AlgebraicPartSize.lean/11-exists_hasEmptyRow.md#frag-289a4751) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`_root_.New.exists_norm_le_norm_twisted_classSum`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/03-_root_.New.exists_norm_le_norm_twisted_classSum.md#frag-6b24ccb9) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`exists_root_prod_integralAlgebraicPart`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/18-exists_root_prod_integralAlgebraicPart.md#frag-ed873be5) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`exists_isTestForm_le_norm_inner_trivialLift`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/19-exists_isTestForm_le_norm_inner_trivialLift.md#frag-9a33f5e7) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-88587c2e"></a>
 ## 1 · `tameChars` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=227eca03dfb4 noted=227eca03dfb4 -->

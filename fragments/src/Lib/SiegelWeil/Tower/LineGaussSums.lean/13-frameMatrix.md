@@ -43,8 +43,8 @@ content_hash: bf82df1accf0
 - [`SemilocalField`](../../../Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
 **Used by:**
-- [`stdRowDatum_frameAt_lineTermSplitting`](19-stdRowDatum_frameAt_lineTermSplitting.md#frag-0214f0f2)
 - [`isPrimitiveMatrix_frameMatrix`](14-isPrimitiveMatrix_frameMatrix.md#frag-0e11a32f)
+- [`stdRowDatum_frameAt_lineTermSplitting`](19-stdRowDatum_frameAt_lineTermSplitting.md#frag-0214f0f2)
 - [`exists_lineTerm_localDatum`](20-exists_lineTerm_localDatum.md#frag-560d85b1)
 <!-- /frag:links -->
 

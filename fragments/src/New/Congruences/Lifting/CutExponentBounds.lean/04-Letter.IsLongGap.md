@@ -41,22 +41,22 @@ content_hash: d1d7af6b82d4
 - [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
 **Used by:**
-- [`SidePairing.exists_stop_of_isLongGap`](21-SidePairing.exists_stop_of_isLongGap.md#frag-071d08fc)
-- [`_root_.New.Lift.KummerChart.Letter.hasSignBefore_or_isLongGap`](27-_root_.New.Lift.KummerChart.Letter.hasSignBefore_or_isLongGa.md#frag-30dd53bf)
-- [`_root_.New.Lift.KummerChart.Letter.isLongGap_two_zero`](32-_root_.New.Lift.KummerChart.Letter.isLongGap_two_zero.md#frag-3f269b71)
-- [`SidePairing.isScaledCupCoboundary_any_pattern`](36-SidePairing.isScaledCupCoboundary_any_pattern.md#frag-6b01f173)
-- [`SidePairing.isScaledCupCoboundary_sparse_thick`](30-SidePairing.isScaledCupCoboundary_sparse_thick.md#frag-85e0a805)
-- [`_root_.New.Lift.KummerChart.Letter.IsNearestCut.hasSignBefore_or_isLongGap_of_two_sizes`](35-_root_.New.Lift.KummerChart.Letter.IsNearestCut.hasSignBefor.md#frag-8b2571f5)
-- [`exists_mem_pointsOver_ruleBound_le_of_isLongGap`](20-exists_mem_pointsOver_ruleBound_le_of_isLongGap.md#frag-b4cdaf3b)
-- [`SidePairing.isScaledCupCoboundary_of_cut_windows`](24-SidePairing.isScaledCupCoboundary_of_cut_windows.md#frag-cc5fc41b)
 - [`pointsOver_longGapDepth_nonempty`](18-pointsOver_longGapDepth_nonempty.md#frag-d6aaeb22)
+- [`exists_mem_pointsOver_ruleBound_le_of_isLongGap`](20-exists_mem_pointsOver_ruleBound_le_of_isLongGap.md#frag-b4cdaf3b)
+- [`SidePairing.exists_stop_of_isLongGap`](21-SidePairing.exists_stop_of_isLongGap.md#frag-071d08fc)
+- [`SidePairing.isScaledCupCoboundary_of_cut_windows`](24-SidePairing.isScaledCupCoboundary_of_cut_windows.md#frag-cc5fc41b)
+- [`_root_.New.Lift.KummerChart.Letter.hasSignBefore_or_isLongGap`](27-_root_.New.Lift.KummerChart.Letter.hasSignBefore_or_isLongGa.md#frag-30dd53bf)
+- [`SidePairing.isScaledCupCoboundary_sparse_thick`](30-SidePairing.isScaledCupCoboundary_sparse_thick.md#frag-85e0a805)
+- [`_root_.New.Lift.KummerChart.Letter.isLongGap_two_zero`](32-_root_.New.Lift.KummerChart.Letter.isLongGap_two_zero.md#frag-3f269b71)
+- [`_root_.New.Lift.KummerChart.Letter.IsNearestCut.hasSignBefore_or_isLongGap_of_two_sizes`](35-_root_.New.Lift.KummerChart.Letter.IsNearestCut.hasSignBefor.md#frag-8b2571f5)
+- [`SidePairing.isScaledCupCoboundary_any_pattern`](36-SidePairing.isScaledCupCoboundary_any_pattern.md#frag-6b01f173)
 <!-- /frag:links -->
 
 <a id="frag-fbf92358"></a>
 ## 1 · `Letter.IsLongGap` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f008d5eb341d noted=f008d5eb341d -->

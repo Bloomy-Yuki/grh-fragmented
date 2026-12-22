@@ -35,16 +35,16 @@ content_hash: 190bb1e6f0ff
 <!-- frag:links -->
 **Source:** [`src/Lib/Cyclotomic/OddSha.lean` L2–83](../../../../../src/Lib/Cyclotomic/OddSha.lean#L2-L83) · **File overview:** [OddSha.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`](../../ClassField/GaloisCohomology/TameSelmerCocycles.lean/README.md)
+- [`src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`](../Kolyvagin/ReciprocityComponentBounds.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-49fca383"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6dbd6c84bb5e noted=6dbd6c84bb5e -->
@@ -56,10 +56,7 @@ import Lib.Cyclotomic.Kolyvagin.ReciprocityComponentBounds
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-16129a1a"></a>

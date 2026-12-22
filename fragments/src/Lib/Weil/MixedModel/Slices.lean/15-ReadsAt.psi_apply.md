@@ -45,15 +45,15 @@ content_hash: 0c3adb2f9d21
 
 **Used by:**
 - [`exists_linear_centreCoeff`](../../../SiegelWeil/Tower/LineGaussSums.lean/24-exists_linear_centreCoeff.md#frag-81370522) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
-- [`ReadsAt.sliceDatum_eq_prod_setIntegral_smul`](18-ReadsAt.sliceDatum_eq_prod_setIntegral_smul.md#frag-9bfb9122)
 - [`ReadsAt.hasIntegralConductor_psi`](16-ReadsAt.hasIntegralConductor_psi.md#frag-eb036352)
+- [`ReadsAt.sliceDatum_eq_prod_setIntegral_smul`](18-ReadsAt.sliceDatum_eq_prod_setIntegral_smul.md#frag-9bfb9122)
 <!-- /frag:links -->
 
 <a id="frag-1136e64f"></a>
 ## 1 · `ReadsAt.psi_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2b6377843cf6 noted=2b6377843cf6 -->

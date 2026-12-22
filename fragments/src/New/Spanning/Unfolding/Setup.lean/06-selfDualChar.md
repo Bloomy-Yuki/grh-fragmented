@@ -40,19 +40,19 @@ content_hash: 9c04b8fa6c8e
 - [`ψf`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 
 **Used by:**
-- [`charOnPlaces_evalPlaces`](../../MainTerm/GlobalSieve.lean/04-charOnPlaces_evalPlaces-and-1-more.md#frag-0967a623) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`code`](../BesselLevelStructure.lean/01-imports.md#frag-0a5ba3e3) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`prod_wave_simpleRootSum_adelicToInf`](../BesselLevelStructure.lean/14-prod_wave_simpleRootSum_adelicToInf.md#frag-1048ff40) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`unipotentChar_eq_of_mem_principalLevel`](../BesselLevelStructure.lean/43-unipotentChar_eq_of_mem_principalLevel.md#frag-17e3c68b) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`forall_selfDualChar_mul_eq_one_iff`](../BesselLevelStructure.lean/32-forall_selfDualChar_mul_eq_one_iff.md#frag-2bdcdac0) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`forall_charOnPlaces_mul_eq_one_iff`](../../MainTerm/FillingLevel.lean/15-forall_charOnPlaces_mul_eq_one_iff.md#frag-77f26ba8) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`unipotentChar`](33-ideleM-and-4-more.md#frag-7a11114f)
-- [`selfDualChar_eq_one_of_mem`](../BesselLevelStructure.lean/33-selfDualChar_eq_one_of_mem.md#frag-7f648615) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`selfDualChar_apply`](../../MainTerm/GlobalSieve.lean/02-selfDualChar_apply.md#frag-8a85dd9d) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`pairOccursAt_succ`](../Climbing.lean/40-pairOccursAt_succ.md#frag-8e52752f) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`norm_selfDualChar`](../BesselLevelStructure.lean/12-simpleRootSum_ratToAdelic-and-2-more.md#frag-9d1c3d60) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`vecMul_frameImage_dotProduct_cons_init_eq_of_agrees`](../Climbing.lean/50-vecMul_frameImage_dotProduct_cons_init_eq_of_agrees.md#frag-e0c72c07) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`charOnPlaces`](../../MainTerm/GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`charOnPlaces_evalPlaces`](../../MainTerm/GlobalSieve.lean/04-charOnPlaces_evalPlaces-and-1-more.md#frag-0967a623) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [commands](../BesselLevelStructure.lean/01-imports.md#frag-0a5ba3e3) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`norm_selfDualChar`](../BesselLevelStructure.lean/12-simpleRootSum_ratToAdelic-and-2-more.md#frag-9d1c3d60) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`prod_wave_simpleRootSum_adelicToInf`](../BesselLevelStructure.lean/14-prod_wave_simpleRootSum_adelicToInf.md#frag-1048ff40) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`forall_selfDualChar_mul_eq_one_iff`](../BesselLevelStructure.lean/32-forall_selfDualChar_mul_eq_one_iff.md#frag-2bdcdac0) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`selfDualChar_eq_one_of_mem`](../BesselLevelStructure.lean/33-selfDualChar_eq_one_of_mem.md#frag-7f648615) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`unipotentChar_eq_of_mem_principalLevel`](../BesselLevelStructure.lean/43-unipotentChar_eq_of_mem_principalLevel.md#frag-17e3c68b) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`pairOccursAt_succ`](../Climbing.lean/40-pairOccursAt_succ.md#frag-8e52752f) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`vecMul_frameImage_dotProduct_cons_init_eq_of_agrees`](../Climbing.lean/50-vecMul_frameImage_dotProduct_cons_init_eq_of_agrees.md#frag-e0c72c07) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`unipotentChar`](33-ideleM-and-4-more.md#frag-7a11114f)
 - [`unipotentChar_ratToFin_conj`](../TermStructure.lean/52-unipotentChar_ratToFin_conj.md#frag-f7a0ce38) · `src/New/Spanning/Unfolding/TermStructure.lean`
 <!-- /frag:links -->
 
@@ -60,7 +60,7 @@ content_hash: 9c04b8fa6c8e
 ## 1 · `selfDualChar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=229b9cf4baae noted=229b9cf4baae -->

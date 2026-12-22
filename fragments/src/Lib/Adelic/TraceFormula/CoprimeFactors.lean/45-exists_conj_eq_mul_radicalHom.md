@@ -52,7 +52,7 @@ content_hash: 4c068c62bf76
 ## 1 · `exists_conj_eq_mul_radicalHom` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=da52be142b5d noted=da52be142b5d -->

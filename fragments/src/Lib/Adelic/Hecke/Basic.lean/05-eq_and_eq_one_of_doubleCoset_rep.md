@@ -38,16 +38,16 @@ content_hash: 3ff696da66cd
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`eq_of_origin_eq_of_mem_parahoric`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/25-eq_of_origin_eq_of_mem_parahoric.md#frag-2055b69b) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`eq_and_mem_classUnipotent_of_besselS`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/46-eq_and_mem_classUnipotent_of_besselS.md#frag-8116b4fe) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`eq_and_eq_of_coset_eq`](../../../Shimura/TraceFormula/DefiniteTrace.lean/17-eq_and_eq_of_coset_eq.md#frag-ba81ef96) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
+- [`eq_and_mem_classUnipotent_of_besselS`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/46-eq_and_mem_classUnipotent_of_besselS.md#frag-8116b4fe) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`eq_of_origin_eq_of_mem_parahoric`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/25-eq_of_origin_eq_of_mem_parahoric.md#frag-2055b69b) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 <!-- /frag:links -->
 
 <a id="frag-26adfe8e"></a>
 ## 1 · `eq_and_eq_one_of_doubleCoset_rep` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=74135f18e2dc noted=74135f18e2dc -->

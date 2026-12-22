@@ -43,8 +43,8 @@ content_hash: 8691df11df2e
 - [`abs_twoRho_le`](11-abs_twoRho_le-and-1-more.md#frag-88321cfd)
 
 **Used by:**
-- [`abs_conjHolomorphicWeight_le`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/23-abs_conjHolomorphicWeight_le.md#frag-48885956) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`norm_rightDeriv_dsCoeffSmooth_le`](../SquareIntegrability.lean/37-norm_rightDeriv_dsCoeffSmooth_le.md#frag-731cdf88) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`abs_conjHolomorphicWeight_le`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/23-abs_conjHolomorphicWeight_le.md#frag-48885956) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`exists_mem_filtration_smear_word`](../../../../New/Spanning/Bessel/SchurBound.lean/03-exists_mem_filtration_smear_word.md#frag-dbeea3c8) · `src/New/Spanning/Bessel/SchurBound.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 8691df11df2e
 ## 1 · `abs_lowestKType_le` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f79dd9e3cd2c noted=f79dd9e3cd2c -->

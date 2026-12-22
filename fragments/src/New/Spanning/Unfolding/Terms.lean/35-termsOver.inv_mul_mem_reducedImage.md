@@ -54,7 +54,7 @@ content_hash: 4352680a949f
 ## 1 · `termsOver.inv_mul_mem_reducedImage` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8bc986a8eac0 noted=8bc986a8eac0 -->

@@ -51,7 +51,7 @@ content_hash: 9b8adb1bfeaf
 ## 1 · `lintegral_besselGraph_mul_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5a7efe8b2c61 noted=5a7efe8b2c61 -->

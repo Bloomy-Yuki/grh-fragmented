@@ -43,15 +43,15 @@ content_hash: 996fde770535
 - [`vacuumCoeff`, `cosetRep`](../VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-063b1d90) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
 
 **Used by:**
-- [`vacuumSum_eq_L_div_eulerProd`](../../RallisInner/SharpData.lean/34-vacuumSum_eq_L_div_eulerProd.md#frag-16fb3e42) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`vacuumSum_pair`](../../RallisInner/SharpData.lean/33-vacuumSum_pair.md#frag-4873999c) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`vacuumSum_eq_L_div_eulerProd`](../../RallisInner/SharpData.lean/34-vacuumSum_eq_L_div_eulerProd.md#frag-16fb3e42) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`rallisSeries_const`](21-rallisSeries_const-and-2-more.md#frag-55e93fa8)
-- [`vacuumSum_union`](24-vacuumSum_union.md#frag-758e5b80)
-- [`vacuumSum_empty`](23-vacuumSum_empty.md#frag-8361c7a4)
-- [`tendsto_vacuumSum_inter`](25-tendsto_vacuumSum_inter.md#frag-8b456632)
-- [`LValueData.inner_thetaLift_constForm_self`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/22-LValueData.inner_thetaLift_constForm_self.md#frag-9ee465f1) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`vacuumSum_eq_tsum`](22-vacuumSum_eq_tsum.md#frag-a5d7cfa8)
+- [`vacuumSum_empty`](23-vacuumSum_empty.md#frag-8361c7a4)
+- [`vacuumSum_union`](24-vacuumSum_union.md#frag-758e5b80)
+- [`tendsto_vacuumSum_inter`](25-tendsto_vacuumSum_inter.md#frag-c8a20e58)
 - [`vacuumSum_eq_of_hasProd`](26-vacuumSum_eq_of_hasProd.md#frag-a60ff581)
+- [`LValueData.inner_thetaLift_constForm_self`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/22-LValueData.inner_thetaLift_constForm_self.md#frag-9ee465f1) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`LValueData.inner_trivialLift_self_eq_L`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/25-LValueData.inner_trivialLift_self_eq_L.md#frag-c1e0c6cd) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 <!-- /frag:links -->
 
@@ -59,7 +59,7 @@ content_hash: 996fde770535
 ## 1 · `vacuumSum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=de2b9eb5a52d noted=de2b9eb5a52d -->

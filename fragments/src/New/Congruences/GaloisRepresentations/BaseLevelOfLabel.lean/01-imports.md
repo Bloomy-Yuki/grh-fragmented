@@ -41,15 +41,16 @@ content_hash: e717d8f1c48d
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/GaloisRep/TaylorWiles.lean`](../../../../Lib/GaloisRep/TaylorWiles.lean/README.md)
+- [`src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`](../RowsAndColumnsFromLabels.lean/README.md)
+- [`src/New/OneLift/FalseLifts/BottomOfTower.lean`](../../../OneLift/FalseLifts/BottomOfTower.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-0f441e59"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=89750348647c noted=89750348647c -->
@@ -62,10 +63,7 @@ import New.OneLift.FalseLifts.BottomOfTower
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-54cf9af3"></a>

@@ -52,7 +52,7 @@ content_hash: c73326619947
 ## 1 · `atPlace_iterate_galoisGf_mem_localIntGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3f9c8941d5cb noted=3f9c8941d5cb -->

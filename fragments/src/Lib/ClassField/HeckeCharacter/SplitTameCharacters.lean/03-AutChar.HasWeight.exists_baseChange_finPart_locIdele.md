@@ -50,9 +50,9 @@ content_hash: 6ece66c441ef
 - [`star_singleAdele`](../../../Adelic/Adeles/Basic.lean/78-star_singleAdele.md#frag-abcfd64b) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`AutChar.HasWeight.baseChange_finPart_locIdele_eq_one`](05-AutChar.HasWeight.baseChange_finPart_locIdele_eq_one.md#frag-3520ca1f)
 - [`charUnramifiedAt`](../../Avatar/HeckeBaseChange.lean/06-charUnramifiedAt.md#frag-7ebb432f) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
 - [`AutChar.HasWeight.baseChange_finPart_locIdele`](04-AutChar.HasWeight.baseChange_finPart_locIdele.md#frag-92fd25e7)
+- [`AutChar.HasWeight.baseChange_finPart_locIdele_eq_one`](05-AutChar.HasWeight.baseChange_finPart_locIdele_eq_one.md#frag-3520ca1f)
 <!-- /frag:links -->
 
 <a id="frag-eebdda8d"></a>

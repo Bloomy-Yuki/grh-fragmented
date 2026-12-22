@@ -40,10 +40,10 @@ content_hash: b97f36c5bafa
 - [`stackedDet`](../ExchangeData.lean/03-stackedDet-and-1-more.md#frag-41dccf25) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 
 **Used by:**
-- [`aeval_smul_X_stackedDetProdCoords`](../LineCoordinates.lean/29-aeval_smul_X_stackedDetProdCoords.md#frag-1015497e) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`modKernelBilin_stackedDetProdCoords_equivariant`](../FirstFactors.lean/06-modKernelBilin_stackedDetProdCoords_equivariant.md#frag-670d964c) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
-- [`detKernel_stdEmbFin_mul`](../../HeckeValues/PeriodAtOne.lean/06-detKernel_stdEmbFin_mul.md#frag-77bf7c4e) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 - [`realPairWeil_stackedDetProd`](../../../Determinant/Exchange/ExplicitMatching.lean/10-realPairWeil_stackedDetProd.md#frag-e2eb15a4) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`modKernelBilin_stackedDetProdCoords_equivariant`](../FirstFactors.lean/06-modKernelBilin_stackedDetProdCoords_equivariant.md#frag-670d964c) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`aeval_smul_X_stackedDetProdCoords`](../LineCoordinates.lean/29-aeval_smul_X_stackedDetProdCoords.md#frag-1015497e) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
+- [`detKernel_stdEmbFin_mul`](../../HeckeValues/PeriodAtOne.lean/06-detKernel_stdEmbFin_mul.md#frag-77bf7c4e) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 <!-- /frag:links -->
 
 <a id="frag-756b4e27"></a>

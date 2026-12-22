@@ -50,8 +50,8 @@ content_hash: 49ff27cf97cb
 - [`thetaLarge`](../../../Weil/DualPair/ThetaIntegrals.lean/14-thetaLarge-and-1-more.md#frag-9b79801e) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 
 **Used by:**
-- [`integrable_coneKernel`](21-integrable_coneKernel.md#frag-74aa8c08)
 - [`exists_lineValue_eq`](16-exists_lineValue_eq.md#frag-ec0781cb)
+- [`integrable_coneKernel`](21-integrable_coneKernel.md#frag-74aa8c08)
 - [`integral_coneKernel`](22-integral_coneKernel.md#frag-8dc17741)
 - [`exists_thetaLarge_cone_eq_mul`](../../../../New/Determinant/Exchange/ConeImage.lean/18-exists_thetaLarge_cone_eq_mul.md#frag-cb0cedb9) · `src/New/Determinant/Exchange/ConeImage.lean`
 - [`exists_thetaLarge_cone_eq`](../../../../New/Determinant/Exchange/ConeImage.lean/19-exists_thetaLarge_cone_eq.md#frag-dbc0544b) · `src/New/Determinant/Exchange/ConeImage.lean`

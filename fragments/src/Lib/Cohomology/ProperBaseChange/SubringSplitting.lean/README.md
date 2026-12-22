@@ -41,7 +41,7 @@
 | 29 | [`absIntegrallyClosedSubrings.IsSplitting.exists_map_eq_and_map_eq`](29-absIntegrallyClosedSubrings.IsSplitting.exists_map_eq_and_ma.md) | lemma | 466–494 | — | — | ⬜ | *not described yet* |
 | 30 | [`absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietorisExact`](30-absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietor.md) | lemma | 497–599 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LineCharts.lean](../LineCharts.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/ProperBaseChange/LineCharts.lean`](../LineCharts.lean/README.md)
 
-**Used by files:** [Theorem.lean](../Theorem.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/ProperBaseChange/Theorem.lean`](../Theorem.lean/README.md)
 <!-- /frag:index -->

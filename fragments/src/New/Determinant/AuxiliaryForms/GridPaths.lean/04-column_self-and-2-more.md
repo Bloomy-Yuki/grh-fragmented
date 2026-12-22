@@ -40,14 +40,14 @@ content_hash: dad4f7eb5d80
 - [`GridPath`](02-GridPath.md#frag-ed0c5eca)
 
 **Used by:**
-- [`edges_column`](../GridFirstColumns.lean/13-edges_column-and-1-more.md#frag-027d0a0e) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`formRep_formMap_column_tupleAction`](../GridFirstColumns.lean/10-formRep_formMap_column_tupleAction.md#frag-4dedebb1) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`edges_column`](../GridFirstColumns.lean/13-edges_column-and-1-more.md#frag-027d0a0e) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`transposedChain_eq_sum`](../GridFirstColumns.lean/19-transposedChain_eq_sum.md#frag-ff56c0e5) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`bounds_of_mem_squares`](06-squares_append-and-4-more.md#frag-04b54ce7)
-- [`eq_and_le_of_mem_edges`](../PathData.lean/42-eq_and_le_of_mem_edges.md#frag-1264a6f5) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`eq_row`](05-eq_row.md#frag-255516a8)
+- [`bounds_of_mem_squares`](06-squares_append-and-4-more.md#frag-04b54ce7)
 - [`Turn.exists_corner_of_lt`](16-Turn.exists_corner_of_lt.md#frag-4ff8182e)
 - [`Turn.exists_half_true_eq_of_gt`](17-Turn.exists_half_true_eq_of_gt.md#frag-767d8514)
+- [`eq_and_le_of_mem_edges`](../PathData.lean/42-eq_and_le_of_mem_edges.md#frag-1264a6f5) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 <!-- /frag:links -->
 
 <a id="frag-88f24617"></a>

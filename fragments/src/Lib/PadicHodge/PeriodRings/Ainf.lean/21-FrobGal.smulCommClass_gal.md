@@ -46,7 +46,7 @@ content_hash: b0c702136d18
 ## 1 · `FrobGal.smulCommClass_gal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc6ea7b59150 noted=bc6ea7b59150 -->

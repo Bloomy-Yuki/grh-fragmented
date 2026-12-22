@@ -53,20 +53,20 @@ content_hash: 09925a12bc6a
 - [`gridParam_interlace`](../../../UpperBound/Objects/Parameters.lean/22-gridParam_interlace.md#frag-db3c299d) · `src/New/UpperBound/Objects/Parameters.lean`
 
 **Used by:**
-- [`sqrt_weylNormSq_lastPathKernel_le`](../SpanningForms.lean/10-sqrt_weylNormSq_lastPathKernel_le.md#frag-22d35de1) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`exists_mul_lastPathPeriod_mem_embValRing`](../SpanningForms.lean/08-exists_mul_lastPathPeriod_mem_embValRing.md#frag-37bb4397) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`norm_lastPathPeriod_le`](../SpanningForms.lean/11-norm_lastPathPeriod_le.md#frag-7a62836a) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`lastPathPairing`](16-lastPathPairing.md#frag-f54ddd82)
 - [`norm_dotProduct_lastPathBranching_mulVec_le`](18-norm_dotProduct_lastPathBranching_mulVec_le.md#frag-af2d0e12)
 - [`IsPathDatum.sum_lastPathPairing_omega_invariant`](32-IsPathDatum.sum_lastPathPairing_omega_invariant.md#frag-cb2535f2)
-- [`exists_lastPathPeriod_mem_smul_norm_le`](35-exists_lastPathPeriod_mem_smul_norm_le.md#frag-d4816b52)
+- [`exists_lastPathPeriod_mem_smul_norm_le`](35-exists_lastPathPeriod_mem_smul_norm_le.md#frag-fb801df6)
 - [`exists_norm_mul_lastPathPairing_le_one`](../SpanningForms.lean/07-exists_norm_mul_lastPathPairing_le_one.md#frag-f3612ffe) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`lastPathPairing`](16-lastPathPairing.md#frag-f54ddd82)
-- [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-25f1e4a0)
+- [`exists_mul_lastPathPeriod_mem_embValRing`](../SpanningForms.lean/08-exists_mul_lastPathPeriod_mem_embValRing.md#frag-37bb4397) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`sqrt_weylNormSq_lastPathKernel_le`](../SpanningForms.lean/10-sqrt_weylNormSq_lastPathKernel_le.md#frag-22d35de1) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`norm_lastPathPeriod_le`](../SpanningForms.lean/11-norm_lastPathPeriod_le.md#frag-7a62836a) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`exists_integral_eq_lastPathPairing`](19-exists_integral_eq_lastPathPairing.md#frag-6b8446b2)
 - [`lastPathToAlgForm`](21-lastPathToAlgForm.md#frag-c13a55bf)
-- [`lastPathChain`, `lastPathEdgeDatum`, `lastPathKernel`](27-lastPathKernel-and-4-more.md#frag-d462e12e)
-- [`exists_lastPathBranching_equivariant`](17-exists_lastPathBranching_equivariant.md#frag-5991e57f)
+- [`lastPathChain`, `lastPathKernel`, `lastPathEdgeDatum`](27-lastPathKernel-and-4-more.md#frag-d462e12e)
+- [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-25f1e4a0)
 - [`isBranchingPairing_lastPathBranching`](15-isBranchingPairing_lastPathBranching.md#frag-79e4da77)
+- [`exists_lastPathBranching_equivariant`](17-exists_lastPathBranching_equivariant.md#frag-5991e57f)
 <!-- /frag:links -->
 
 <a id="frag-75770549"></a>

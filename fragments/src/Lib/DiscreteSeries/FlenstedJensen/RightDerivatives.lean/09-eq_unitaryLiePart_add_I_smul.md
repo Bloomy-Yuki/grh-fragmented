@@ -41,19 +41,19 @@ content_hash: bb8d370eab8e
 
 **Used by:**
 - [`rightDeriv_apply_eq_of_hasFDerivAt`](18-rightDeriv_apply_eq_of_hasFDerivAt.md#frag-114bfd8f)
-- [`rightDeriv_smear`](26-rightDeriv_smear.md#frag-2e712676)
 - [`rightDeriv_comp_clm`](19-rightDeriv_comp_clm.md#frag-41e65725)
-- [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`rightDeriv_smear`](26-rightDeriv_smear.md#frag-2e712676)
+- [`fderiv_eq_on_blockDiagAlg`](../../Holomorphic/MaximalCompactMinors.lean/07-fderiv_eq_on_blockDiagAlg.md#frag-91f2c212) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`exists_integration_by_parts`](../../Rigidity/KernelFixes.lean/10-exists_integration_by_parts.md#frag-8bacd641) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`integratedRep_oscRows_eq_zero`](../../Theta/LocalCorrespondence.lean/25-integratedRep_oscRows_eq_zero.md#frag-8fe348ac) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`fderiv_eq_on_blockDiagAlg`](../../Holomorphic/MaximalCompactMinors.lean/07-fderiv_eq_on_blockDiagAlg.md#frag-91f2c212) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
+- [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 <!-- /frag:links -->
 
 <a id="frag-a72e2f1a"></a>
 ## 1 · `eq_unitaryLiePart_add_I_smul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bb32eeca1940 noted=bb32eeca1940 -->

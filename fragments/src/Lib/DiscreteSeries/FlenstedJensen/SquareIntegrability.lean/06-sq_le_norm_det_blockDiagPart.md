@@ -45,8 +45,8 @@ content_hash: 6dc779303d65
 - [`U.norm_inv`](../../../General/LinearAlgebra/HermitianMatrices.lean/19-U.norm_inv.md#frag-325a1472) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`DiscreteSeries.norm_dsCoeff_le_pow`](11-DiscreteSeries.norm_dsCoeff_le_pow.md#frag-5af1def7)
 - [`New.Orbital.sq_norm_mul_norm_prod_sub_le`](../../Character/MultiplicityOrbitalIntegral.lean/09-New.Orbital.sq_norm_mul_norm_prod_sub_le.md#frag-914ca194) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`DiscreteSeries.norm_dsCoeff_le_pow`](11-DiscreteSeries.norm_dsCoeff_le_pow.md#frag-5af1def7)
 <!-- /frag:links -->
 
 <a id="frag-57bc0f9e"></a>

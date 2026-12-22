@@ -43,11 +43,11 @@ content_hash: d25550a0432a
 - [`Comparison.pull_apply`](21-Comparison.pull_apply.md#frag-661e1ca9)
 
 **Used by:**
-- [`H.pi_bijective`](31-H.pi_bijective.md#frag-2baf8791)
-- [`ContinuousUpTo.of_cech`](../../../Cohomology/Etale/FilteredLimits.lean/04-ContinuousUpTo.of_cech.md#frag-71b258cb) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`Comparison.devissage`](../../../Cohomology/Etale/BijectiveComparisons.lean/20-Comparison.devissage.md#frag-75fea74b) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`ContinuousUpTo.of_cech`](../../../Cohomology/Etale/FilteredLimits.lean/04-ContinuousUpTo.of_cech.md#frag-71b258cb) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`relFreeAb.eq_zero_and_exists_glued_of_iSup`](../../../Cohomology/Etale/RelativeChains.lean/23-relFreeAb.eq_zero_and_exists_glued_of_iSup.md#frag-834dd891) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`isBijective_relFreeAb_tautologicalSection`](../../../Cohomology/TorsionTheories.lean/16-isBijective_relFreeAb_tautologicalSection.md#frag-9ad2d5e6) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`H.pi_bijective`](31-H.pi_bijective.md#frag-2baf8791)
 <!-- /frag:links -->
 
 <a id="frag-1259dd5a"></a>

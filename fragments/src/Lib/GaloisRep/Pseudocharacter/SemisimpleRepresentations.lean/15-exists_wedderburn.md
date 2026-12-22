@@ -42,10 +42,10 @@ content_hash: d42d014ea46c
 
 **Used by:**
 - [`New.GaloisRep.exists_rep_span_diagonal`](../../Main/CuspidalTypes.lean/11-New.GaloisRep.exists_rep_span_diagonal.md#frag-864429a7) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
-- [`IsTraceNondeg.comp`](17-IsTraceNondeg.comp.md#frag-86b2ee27)
-- [`New.IsTraceNondeg.exists_cancel_chars`](22-New.IsTraceNondeg.exists_cancel_chars.md#frag-8896b72e)
 - [`exists_rep_of_trace_identities`](../Pseudorepresentations.lean/27-exists_rep_of_trace_identities.md#frag-ecd6d02a) · `src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean`
+- [`IsTraceNondeg.comp`](17-IsTraceNondeg.comp.md#frag-86b2ee27)
 - [`IsTraceNondeg.exists_conj_of_trace_eq`](18-IsTraceNondeg.exists_conj_of_trace_eq.md#frag-fa434b09)
+- [`New.IsTraceNondeg.exists_cancel_chars`](22-New.IsTraceNondeg.exists_cancel_chars.md#frag-8896b72e)
 <!-- /frag:links -->
 
 <a id="frag-fffd8927"></a>

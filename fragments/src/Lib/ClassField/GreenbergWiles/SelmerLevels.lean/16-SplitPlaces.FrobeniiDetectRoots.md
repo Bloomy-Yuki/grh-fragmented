@@ -42,19 +42,19 @@ content_hash: a77b8aa08c6c
 - [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`exists_splitPlaces_forall_exists_mem_relations`](../Relations.lean/20-exists_splitPlaces_forall_exists_mem_relations.md#frag-1250c8f2) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
-- [`le_stabilizer`](../RelationsModL.lean/07-le_stabilizer.md#frag-2f8b1b85) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
-- [`card_torsionBy_cocycles_mul_pow_le`](../RelationsModL.lean/16-card_torsionBy_cocycles_mul_pow_le.md#frag-7c207d24) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
-- [`exists_hasFewCocycles_torsion`](../RelationsModL.lean/15-exists_hasFewCocycles_torsion.md#frag-a5df670e) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
 - [`New.IsLargeLevel.SplitPlaces.fixes_sub_of_frobeniiDetectRoots`](../CocycleCounts.lean/15-New.IsLargeLevel.SplitPlaces.fixes_sub_of_frobeniiDetectRoot.md#frag-b75344f8) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
 - [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](../CocycleCounts.lean/22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md#frag-c8a03a7c) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`exists_splitPlaces_forall_exists_mem_relations`](../Relations.lean/20-exists_splitPlaces_forall_exists_mem_relations.md#frag-1250c8f2) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
+- [`le_stabilizer`](../RelationsModL.lean/07-le_stabilizer.md#frag-2f8b1b85) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`exists_hasFewCocycles_torsion`](../RelationsModL.lean/15-exists_hasFewCocycles_torsion.md#frag-a5df670e) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`card_torsionBy_cocycles_mul_pow_le`](../RelationsModL.lean/16-card_torsionBy_cocycles_mul_pow_le.md#frag-7c207d24) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
 <!-- /frag:links -->
 
 <a id="frag-36f95808"></a>
 ## 1 · `SplitPlaces.FrobeniiDetectRoots` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e14d2d6749e noted=7e14d2d6749e -->

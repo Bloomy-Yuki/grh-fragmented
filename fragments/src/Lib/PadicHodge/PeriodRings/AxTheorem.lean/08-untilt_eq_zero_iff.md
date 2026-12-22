@@ -46,7 +46,7 @@ content_hash: bd5c1de545c9
 ## 1 · `untilt_eq_zero_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=35148d0511e3 noted=35148d0511e3 -->

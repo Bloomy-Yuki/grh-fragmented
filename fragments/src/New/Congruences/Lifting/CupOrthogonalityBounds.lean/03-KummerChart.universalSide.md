@@ -44,16 +44,16 @@ content_hash: 107fc62335d3
 - [`KummerChart.letterJumps`](02-IsTameType-and-1-more.md#frag-1bb8c9a4)
 
 **Used by:**
-- [`KummerChart.dualDefect_le_of_few_low_weights`](14-KummerChart.dualDefect_le_of_few_low_weights.md#frag-29870343)
 - [`KummerChart.sum_jumpMultiplicity_le`](11-KummerChart.sum_jumpMultiplicity_le.md#frag-50c506bb)
 - [`KummerChart.pow_smul_mem_cupOrthogonal_of_isScaledCupCoboundary`](12-KummerChart.pow_smul_mem_cupOrthogonal_of_isScaledCupCobound.md#frag-cb204329)
+- [`KummerChart.dualDefect_le_of_few_low_weights`](14-KummerChart.dualDefect_le_of_few_low_weights.md#frag-29870343)
 <!-- /frag:links -->
 
 <a id="frag-47d7fc50"></a>
 ## 1 · `KummerChart.universalSide` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0997b1c3ec89 noted=0997b1c3ec89 -->

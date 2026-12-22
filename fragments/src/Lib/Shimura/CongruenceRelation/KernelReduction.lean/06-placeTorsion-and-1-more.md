@@ -47,20 +47,20 @@ content_hash: 9f6180f0752f
 - [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 
 **Used by:**
-- [`finrank_le_of_placeTorsion`](../../Deformation/TangentCount.lean/12-finrank_le_of_placeTorsion.md#frag-007b7479) · `src/Lib/Shimura/Deformation/TangentCount.lean`
 - [`placeTorsionMap_comp`](07-placeTorsionMap_comp.md#frag-16d3d6b9)
+- [`torsionReduction`](23-torsionReduction.md#frag-db3cc971)
+- [`torsionReduction_eq_iff`](24-torsionReduction_eq_iff.md#frag-af9ecf72)
+- [`exists_param_pow_card_eq_zero`](26-exists_param_pow_card_eq_zero.md#frag-9ce46511)
+- [`TangentBoundData`](../../Deformation/TangentBound.lean/18-TangentBoundData.md#frag-ee0f488e) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`eq_zero_of_forall_snd_logarithm_eq_zero`](../../Deformation/TangentBound.lean/19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-88864baa) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`_root_.New.Variety.finrank_tangent_le_card_index_sub_one`](../../Deformation/TangentBound.lean/20-_root_.New.Variety.finrank_tangent_le_card_index_sub_one.md#frag-87d0dcb2) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`exists_local_universal_point`](../../Deformation/TangentCount.lean/03-exists_local_universal_point.md#frag-6011b1e8) · `src/Lib/Shimura/Deformation/TangentCount.lean`
+- [`IsLocalParameter`](../../Deformation/TangentCount.lean/07-IsLocalParameter.md#frag-5c182e5c) · `src/Lib/Shimura/Deformation/TangentCount.lean`
 - [`exists_isLocalParameter`](../../Deformation/TangentCount.lean/08-exists_isLocalParameter.md#frag-1a668f44) · `src/Lib/Shimura/Deformation/TangentCount.lean`
 - [`pow_eq_div_of_isLocalParameter`](../../Deformation/TangentCount.lean/09-pow_eq_div_of_isLocalParameter.md#frag-38d3af5f) · `src/Lib/Shimura/Deformation/TangentCount.lean`
-- [`IsLocalParameter`](../../Deformation/TangentCount.lean/07-IsLocalParameter.md#frag-5c182e5c) · `src/Lib/Shimura/Deformation/TangentCount.lean`
-- [`exists_local_universal_point`](../../Deformation/TangentCount.lean/03-exists_local_universal_point.md#frag-6011b1e8) · `src/Lib/Shimura/Deformation/TangentCount.lean`
-- [`eq_zero_of_forall_snd_logarithm_eq_zero`](../../Deformation/TangentBound.lean/19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-6491eabe) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`eq_zero_of_isLocalParameter`](../../Deformation/TangentCount.lean/11-eq_zero_of_isLocalParameter.md#frag-78fe1ab6) · `src/Lib/Shimura/Deformation/TangentCount.lean`
-- [`_root_.New.Variety.finrank_tangent_le_card_index_sub_one`](../../Deformation/TangentBound.lean/20-_root_.New.Variety.finrank_tangent_le_card_index_sub_one.md#frag-87d0dcb2) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`apply_eq_zero_of_apply_universal_eq_zero`](../../Deformation/TangentCount.lean/10-apply_eq_zero_of_apply_universal_eq_zero.md#frag-9374723a) · `src/Lib/Shimura/Deformation/TangentCount.lean`
-- [`exists_param_pow_card_eq_zero`](26-exists_param_pow_card_eq_zero.md#frag-9ce46511)
-- [`torsionReduction_eq_iff`](24-torsionReduction_eq_iff.md#frag-af9ecf72)
-- [`torsionReduction`](23-torsionReduction.md#frag-db3cc971)
-- [`TangentBoundData`](../../Deformation/TangentBound.lean/18-TangentBoundData.md#frag-ee0f488e) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`eq_zero_of_isLocalParameter`](../../Deformation/TangentCount.lean/11-eq_zero_of_isLocalParameter.md#frag-78fe1ab6) · `src/Lib/Shimura/Deformation/TangentCount.lean`
+- [`finrank_le_of_placeTorsion`](../../Deformation/TangentCount.lean/12-finrank_le_of_placeTorsion.md#frag-007b7479) · `src/Lib/Shimura/Deformation/TangentCount.lean`
 <!-- /frag:links -->
 
 <a id="frag-bac989a3"></a>

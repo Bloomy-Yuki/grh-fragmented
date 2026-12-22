@@ -41,15 +41,15 @@ content_hash: 7cf7c4a3d0bf
 - [`exists_firstCols_eq_mul`](13-exists_firstCols_eq_mul.md#frag-3d1ea136)
 
 **Used by:**
-- [`right_mul`](21-right_mul.md#frag-0eb4a602)
 - [`_root_.New.IsValuationPair.exists_firstCols_iff`](16-_root_.New.IsValuationPair.exists_firstCols_iff.md#frag-e28e5f8f)
+- [`right_mul`](21-right_mul.md#frag-0eb4a602)
 <!-- /frag:links -->
 
 <a id="frag-8b6e5d64"></a>
 ## 1 · `exists_mul_eq_firstCols_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e87581e124b2 noted=e87581e124b2 -->

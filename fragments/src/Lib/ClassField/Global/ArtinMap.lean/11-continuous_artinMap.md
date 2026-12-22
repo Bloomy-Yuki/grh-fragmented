@@ -42,15 +42,15 @@ content_hash: 53d901a2b758
 
 **Used by:**
 - [`New.chebotarev`](../Chebotarev.lean/02-New.chebotarev.md#frag-39929866) · `src/Lib/ClassField/Global/Chebotarev.lean`
-- [`isStep_stepField`](../../Grunwald.lean/15-isStep_stepField.md#frag-42c9851a) · `src/Lib/ClassField/Grunwald.lean`
 - [`exists_comp_artinMap_of_ker_le`](../ExistenceTheorem.lean/28-exists_comp_artinMap_of_ker_le.md#frag-e860c3d3) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`isStep_stepField`](../../Grunwald.lean/15-isStep_stepField.md#frag-42c9851a) · `src/Lib/ClassField/Grunwald.lean`
 <!-- /frag:links -->
 
 <a id="frag-1f13992a"></a>
 ## 1 · `continuous_artinMap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=31150e62a8fe noted=31150e62a8fe -->

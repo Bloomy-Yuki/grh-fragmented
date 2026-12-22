@@ -47,7 +47,7 @@ content_hash: 58e5bc938a47
 ## 1 · `mapRel_image_cocycleRelations` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=41b286fcc52e noted=41b286fcc52e -->

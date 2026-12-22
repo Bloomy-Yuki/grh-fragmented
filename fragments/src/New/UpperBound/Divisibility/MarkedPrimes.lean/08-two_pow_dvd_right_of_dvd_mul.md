@@ -45,7 +45,7 @@ content_hash: ff99163d0f34
 ## 1 · `two_pow_dvd_right_of_dvd_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f40be14958b5 noted=f40be14958b5 -->

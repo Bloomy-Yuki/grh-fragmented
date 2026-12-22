@@ -38,15 +38,15 @@ content_hash: 58a6ed5cda20
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`trace_maximalRealSubfield_eq_add_star`, `norm_maximalRealSubfield_eq_mul_star`](07-complexConj_apply_eq_star-and-2-more.md#frag-65c00d8b)
 - [`gal_maximalReal_induction`](../../../ClassField/Global/CMSplittingCharacters.lean/03-gal_maximalReal_induction.md#frag-ae73dd96) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`trace_maximalRealSubfield_eq_add_star`, `norm_maximalRealSubfield_eq_mul_star`](07-complexConj_apply_eq_star-and-2-more.md#frag-65c00d8b)
 <!-- /frag:links -->
 
 <a id="frag-a33642c0"></a>
 ## 1 · `pair_complexConj_eq_univ` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fde04933c985 noted=fde04933c985 -->

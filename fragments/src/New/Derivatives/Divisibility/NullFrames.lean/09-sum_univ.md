@@ -46,7 +46,7 @@ content_hash: 50d6780c64a1
 ## 1 · `sum_univ` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3f0e25f2e7a9 noted=3f0e25f2e7a9 -->

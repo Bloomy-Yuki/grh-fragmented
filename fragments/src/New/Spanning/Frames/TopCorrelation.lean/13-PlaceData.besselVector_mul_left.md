@@ -51,8 +51,8 @@ content_hash: 2e18bdfc7c3e
 - [`PlaceData.besselVector_apply`](12-PlaceData.besselVector_apply.md#frag-3d09a7f7)
 
 **Used by:**
-- [`fiberPairing_mulVec`](../TopFloor.lean/16-fiberPairing_mulVec.md#frag-9761094f) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`_root_.New.Floors.PlaceData.scaledOrbitalIntegral_mul_left`](../TopFloor.lean/13-_root_.New.Floors.PlaceData.scaledOrbitalIntegral_mul_left.md#frag-e7c2617b) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`fiberPairing_mulVec`](../TopFloor.lean/16-fiberPairing_mulVec.md#frag-9761094f) · `src/New/Spanning/Frames/TopFloor.lean`
 <!-- /frag:links -->
 
 <a id="frag-25c1ca54"></a>

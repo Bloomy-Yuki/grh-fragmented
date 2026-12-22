@@ -43,25 +43,25 @@ content_hash: 0eb473b0da76
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`baseChange_poissonVariable`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/18-baseChange_poissonVariable.md#frag-0a2acd79) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
-- [`norm_mul_det_flipScalar_zpow_le_one`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/06-norm_mul_det_flipScalar_zpow_le_one.md#frag-22a0e537) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`divStar_principalIdele_mem_sup`](20-divStar_principalIdele_mem_sup.md#frag-247b4271)
-- [`divStar_eq_of_eq_mul_star`](15-divStar_eq_of_eq_mul_star.md#frag-2d44c36d)
 - [`baseChange_apply_inf`](../AlgebraicValues.lean/12-baseChange_apply_inf.md#frag-3841ba43) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
-- [`det_eq_divStar_mul`](../../../Weil/DualPair/MixedModel.lean/14-det_eq_divStar_mul.md#frag-4124ebbe) · `src/Lib/Weil/DualPair/MixedModel.lean`
-- [`AutChar.HasWeight.exists_baseChange_finPart_locIdele`](../SplitTameCharacters.lean/03-AutChar.HasWeight.exists_baseChange_finPart_locIdele.md#frag-498ce9ad) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
-- [`Modulus.exists_modKernel_flip`](../../../Weil/DualPair/Flip.lean/18-Modulus.exists_modKernel_flip.md#frag-65f826fb) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`New.apply_mul_scalarFin_divStar_principalIdele`](../../../GaloisRep/Main/AttachedRepresentations.lean/17-New.apply_mul_scalarFin_divStar_principalIdele.md#frag-720299b0) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
-- [`toUnits_divStar_pow`](../../../../New/UpperBound/Seesaw/StandardLines.lean/03-powerIdele_eq_mul-and-2-more.md#frag-77e825a0) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 - [`exists_baseChangeAlgebraic_apply_eq`](../AlgebraicValues.lean/16-exists_baseChangeAlgebraic_apply_eq.md#frag-835cc496) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
-- [`New.AutChar.exists_pair_heckeCoeff_ne`](../../../GaloisRep/Main/AllRanks.lean/03-New.AutChar.exists_pair_heckeCoeff_ne.md#frag-85568bf7) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`divStar_eq_iff`](../SplittingCharacters.lean/02-divStar_eq_iff-and-1-more.md#frag-865852cc) · `src/Lib/ClassField/HeckeCharacter/SplittingCharacters.lean`
-- [`exists_isScalingAt_valuation_pow_iff`](../../../../New/UpperBound/Size/ShortColumns.lean/23-exists_isScalingAt_valuation_pow_iff.md#frag-90b4935f) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`divStar_eq_of_eq_mul_star`](15-divStar_eq_of_eq_mul_star.md#frag-2d44c36d)
+- [`divStar_principalIdele_mem_sup`](20-divStar_principalIdele_mem_sup.md#frag-247b4271)
+- [`AutChar.HasWeight.exists_baseChange_finPart_locIdele`](../SplitTameCharacters.lean/03-AutChar.HasWeight.exists_baseChange_finPart_locIdele.md#frag-498ce9ad) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`AutChar.HasWeight.baseChange_finPart_locIdele`](../SplitTameCharacters.lean/04-AutChar.HasWeight.baseChange_finPart_locIdele.md#frag-92fd25e7) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
-- [`flipScale_mul_divStar_ideleA`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/05-flipScale_mul_divStar_ideleA.md#frag-9460297d) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`Modulus.exists_pairWeil_vacTranslate`](../../../Weil/DualPair/Flip.lean/16-Modulus.exists_pairWeil_vacTranslate.md#frag-bd2687ab) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`exists_realTargetZeroTerm_realPairWeil`](../../../Weil/MixedModel/TargetZeroTerm.lean/13-exists_realTargetZeroTerm_realPairWeil.md#frag-bd85bcd9) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`divStar_eq_iff`](../SplittingCharacters.lean/02-divStar_eq_iff-and-1-more.md#frag-865852cc) · `src/Lib/ClassField/HeckeCharacter/SplittingCharacters.lean`
+- [`New.AutChar.exists_pair_heckeCoeff_ne`](../../../GaloisRep/Main/AllRanks.lean/03-New.AutChar.exists_pair_heckeCoeff_ne.md#frag-85568bf7) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.apply_mul_scalarFin_divStar_principalIdele`](../../../GaloisRep/Main/AttachedRepresentations.lean/17-New.apply_mul_scalarFin_divStar_principalIdele.md#frag-720299b0) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`SiegelWeil.vacuumCoeff_eq_spaceChar`](../../../SiegelWeil/RallisInner/SharpData.lean/25-SiegelWeil.vacuumCoeff_eq_spaceChar.md#frag-dd32d511) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`baseChange_poissonVariable`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/18-baseChange_poissonVariable.md#frag-0a2acd79) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
+- [`Modulus.exists_pairWeil_vacTranslate`](../../../Weil/DualPair/Flip.lean/16-Modulus.exists_pairWeil_vacTranslate.md#frag-bd2687ab) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`Modulus.exists_modKernel_flip`](../../../Weil/DualPair/Flip.lean/18-Modulus.exists_modKernel_flip.md#frag-65f826fb) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`det_eq_divStar_mul`](../../../Weil/DualPair/MixedModel.lean/14-det_eq_divStar_mul.md#frag-4124ebbe) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`exists_realTargetZeroTerm_realPairWeil`](../../../Weil/MixedModel/TargetZeroTerm.lean/13-exists_realTargetZeroTerm_realPairWeil.md#frag-bd85bcd9) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`norm_mul_det_flipScalar_zpow_le_one`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/06-norm_mul_det_flipScalar_zpow_le_one.md#frag-22a0e537) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`flipScale_mul_divStar_ideleA`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/05-flipScale_mul_divStar_ideleA.md#frag-9460297d) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`toUnits_divStar_pow`](../../../../New/UpperBound/Seesaw/StandardLines.lean/03-powerIdele_eq_mul-and-2-more.md#frag-77e825a0) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`exists_isScalingAt_valuation_pow_iff`](../../../../New/UpperBound/Size/ShortColumns.lean/23-exists_isScalingAt_valuation_pow_iff.md#frag-90b4935f) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`AutChar.baseChange`](06-AutChar.baseChange.md#frag-9990e820)
 <!-- /frag:links -->
 

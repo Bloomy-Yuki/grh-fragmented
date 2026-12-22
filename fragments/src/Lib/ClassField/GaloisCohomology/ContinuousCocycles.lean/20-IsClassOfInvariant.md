@@ -46,17 +46,17 @@ content_hash: 210a34169f5c
 - [`cyclicClass`](15-cyclicClass.md#frag-a0ec8896)
 
 **Used by:**
-- [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-3e007067) · `src/Lib/ClassField/Local/InvariantMap.lean`
-- [`Cohomology.isClassOfInvariant_classOfInvariant_of_exists`](22-Cohomology.isClassOfInvariant_classOfInvariant_of_exists.md#frag-5121b136)
-- [`isClassOfInvariant_classOfInvariant`](../../Local/InvariantMap.lean/06-isClassOfInvariant_classOfInvariant.md#frag-a70f2b84) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`Cohomology.classOfInvariant`](21-Cohomology.classOfInvariant.md#frag-d13affe3)
+- [`Cohomology.isClassOfInvariant_classOfInvariant_of_exists`](22-Cohomology.isClassOfInvariant_classOfInvariant_of_exists.md#frag-5121b136)
+- [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-3e007067) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`isClassOfInvariant_classOfInvariant`](../../Local/InvariantMap.lean/06-isClassOfInvariant_classOfInvariant.md#frag-a70f2b84) · `src/Lib/ClassField/Local/InvariantMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-7b06a2ff"></a>
 ## 1 · `IsClassOfInvariant` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6de803efc712 noted=6de803efc712 -->

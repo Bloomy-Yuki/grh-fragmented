@@ -46,7 +46,7 @@ content_hash: 8af2b9191c94
 ## 1 · `IsLowestTerm.pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c0d444a14221 noted=c0d444a14221 -->

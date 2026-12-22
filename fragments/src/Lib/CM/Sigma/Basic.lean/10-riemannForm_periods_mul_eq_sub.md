@@ -46,7 +46,7 @@ content_hash: ffec909c7426
 ## 1 · `riemannForm_periods_mul_eq_sub` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52fbb41ebbe8 noted=52fbb41ebbe8 -->

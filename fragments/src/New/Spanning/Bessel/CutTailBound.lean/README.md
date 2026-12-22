@@ -28,7 +28,7 @@
 | 16 | [`exists_isDecayMajorant_besselAverage`](16-exists_isDecayMajorant_besselAverage.md) | lemma | 369–428 | — | — | ⬜ | *not described yet* |
 | 17 | [`exists_isCutPair_besselAverage`](17-exists_isCutPair_besselAverage.md) | lemma | 431–499 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LargeFunction.lean](../LargeFunction.lean/README.md)
+**Uses files:** [`src/New/Spanning/Bessel/LargeFunction.lean`](../LargeFunction.lean/README.md)
 
-**Used by files:** [FillingData.lean](../FillingData.lean/README.md)
+**Used by files:** [`src/New/Spanning/Bessel/FillingData.lean`](../FillingData.lean/README.md)
 <!-- /frag:index -->

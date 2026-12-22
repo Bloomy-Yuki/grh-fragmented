@@ -25,7 +25,7 @@
 | 13 | [`algebraicIndependent_embedding_two_mul`](13-algebraicIndependent_embedding_two_mul.md) | lemma | 333–368 | — | — | ⬜ | *not described yet* |
 | 14 | [`map_prod_rootCoeffEval_eq_zero`](14-map_prod_rootCoeffEval_eq_zero.md) | lemma | 371–439 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Base.lean](../../Base.lean/README.md)
+**Uses files:** [`src/Lib/Base.lean`](../../Base.lean/README.md)
 
-**Used by files:** [TowerExistence.lean](../../Shimura/IntegralModel/TowerExistence.lean/README.md) · [MarkedDefiniteSums.lean](../../Shimura/TraceFormula/MarkedDefiniteSums.lean/README.md) · [Lefschetz.lean](../../Shimura/Transfer/Lefschetz.lean/README.md) · [HeckeTransfer.lean](../../Weil/Unramified/HeckeTransfer.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/IntegralModel/TowerExistence.lean`](../../Shimura/IntegralModel/TowerExistence.lean/README.md) · [`src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`](../../Shimura/TraceFormula/MarkedDefiniteSums.lean/README.md) · [`src/Lib/Shimura/Transfer/Lefschetz.lean`](../../Shimura/Transfer/Lefschetz.lean/README.md) · [`src/Lib/Weil/Unramified/HeckeTransfer.lean`](../../Weil/Unramified/HeckeTransfer.lean/README.md)
 <!-- /frag:index -->

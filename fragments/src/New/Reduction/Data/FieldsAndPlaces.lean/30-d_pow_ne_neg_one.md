@@ -41,10 +41,10 @@ $$d^{\,n}\not\equiv-1\pmod{q_0}\qquad(n\geq0).$$
 - [`sixty_four_lt_d`](10-sixty_four_lt_d.md#frag-6247f3f9)
 
 **Used by:**
-- [`placeClass_placeOfInt_eq_neg_one_iff`](31-placeClass_placeOfInt_eq_neg_one_iff.md#frag-2ac94f78)
-- [`natCast_eq_neg_one_of_star_eq`](../../../Derivatives/Field/PrimeDecomposition.lean/52-natCast_eq_neg_one_of_star_eq.md#frag-6fe7f89f) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`cmSign_eq_of_mem_bPlaces`](../../../Congruences/LocalLoss/Basic.lean/11-cmSign_eq_of_mem_bPlaces.md#frag-a8f643f3) · `src/New/Congruences/LocalLoss/Basic.lean`
+- [`natCast_eq_neg_one_of_star_eq`](../../../Derivatives/Field/PrimeDecomposition.lean/52-natCast_eq_neg_one_of_star_eq.md#frag-6fe7f89f) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`ne_d_of_placeClass_eq`](../../../Derivatives/Sharpness/NearPairs.lean/02-ne_d_of_placeClass_eq.md#frag-c5f4b1a8) · `src/New/Derivatives/Sharpness/NearPairs.lean`
+- [`placeClass_placeOfInt_eq_neg_one_iff`](31-placeClass_placeOfInt_eq_neg_one_iff.md#frag-2ac94f78)
 - [`IsMarked.notMem_bPlaces`](../../../UpperBound/Divisibility/MarkedPrimes.lean/18-IsMarked.notMem_bPlaces.md#frag-f4bcff7e) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 <!-- /frag:links -->
 

@@ -38,9 +38,9 @@ content_hash: a116acc355db
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`polya_vinogradov`](../PolyaVinogradov.lean/10-polya_vinogradov.md#frag-d9811a46) · `src/Lib/Analytic/PolyaVinogradov.lean`
 - [`zero_density_quadTwist`](../QuadraticTwist.lean/28-zero_density_quadTwist.md#frag-6ae4fe6f) · `src/Lib/Analytic/QuadraticTwist.lean`
 - [`New.gammaFactor_eq_zero_or_LFunction_one_sub_eq_zero`](04-New.gammaFactor_eq_zero_or_LFunction_one_sub_eq_zero.md#frag-ccf325ec)
-- [`polya_vinogradov`](../PolyaVinogradov.lean/10-polya_vinogradov.md#frag-d9811a46) · `src/Lib/Analytic/PolyaVinogradov.lean`
 <!-- /frag:links -->
 
 <a id="frag-16c42e61"></a>

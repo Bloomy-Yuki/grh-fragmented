@@ -42,28 +42,28 @@ content_hash: 331d7230c7af
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`isRamifiedRatio_quotientRatio`](20-isRamifiedRatio_quotientRatio.md#frag-027812b1)
-- [`exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant`](../NormOfChain.lean/14-exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant.md#frag-099ebb86) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`isRamifiedRatio_of_mem_sigma`, `prod_quotientRatio_nonneg`, `prod_quotientRatio_one`](../NormOfChain.lean/11-isRamifiedRatio_of_mem_sigma-and-3-more.md#frag-219d6eab) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`exists_triangleLift_triangleTransposedLift_comm`](../ChainNorms.lean/08-exists_triangleLift_triangleTransposedLift_comm.md#frag-24db30af) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_triangleLift_triangleTransposedLift_comm`](../ChainNorms.lean/08-exists_triangleLift_triangleTransposedLift_comm.md#frag-2e6f563f) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`exists_isTriangle`](../ChainNorms.lean/19-exists_isTriangle.md#frag-33956eca) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`HasAbsUpToNormPower.exists_norm_div_eq_mul_prod_quotientRatio`](../NormOfChain.lean/12-HasAbsUpToNormPower.exists_norm_div_eq_mul_prod_quotientRati.md#frag-555059d1) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`exists_inner_weightedChain_eq`](../NormOfChain.lean/09-exists_inner_weightedChain_eq.md#frag-58ddf8bb) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`exists_adjoint_chain_comp_eq_smul_rallisProduct`](../NormOfChain.lean/13-exists_adjoint_chain_comp_eq_smul_rallisProduct.md#frag-5afb3ed9) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`exists_div_chainDeterminant_one_eq`](../NormOfChain.lean/15-exists_div_chainDeterminant_one_eq.md#frag-696fe7b5) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`exists_chainDeterminant_one_div_eq`](../../Twist/LongForms.lean/07-exists_chainDeterminant_one_div_eq.md#frag-69dcf90b) · `src/New/Determinant/Twist/LongForms.lean`
-- [`exists_chainDeterminant_pos_and_div_chainDeterminant_one_eq`](../NormOfChain.lean/16-exists_chainDeterminant_pos_and_div_chainDeterminant_one_eq.md#frag-9d907874) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`exists_inner_chain_eq`](../NormOfChain.lean/10-exists_inner_chain_eq.md#frag-a67ad24a) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`heightLe_chainDeterminant_one_div`](../../Twist/LongForms.lean/08-heightLe_chainDeterminant_one_div.md#frag-a93108c9) · `src/New/Determinant/Twist/LongForms.lean`
-- [`HasSmallRatios.heightLe_inv_rpow_mul_prod_quotientRatio`](../NormOfChain.lean/17-HasSmallRatios.heightLe_inv_rpow_mul_prod_quotientRatio.md#frag-da77fb10) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`quotientRatio_add_eq_lRatioProd`](19-quotientRatio_add_eq_lRatioProd.md#frag-f7a943c5)
+- [`isRamifiedRatio_quotientRatio`](20-isRamifiedRatio_quotientRatio.md#frag-027812b1)
+- [`exists_inner_weightedChain_eq`](../NormOfChain.lean/09-exists_inner_weightedChain_eq.md#frag-58ddf8bb) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`exists_inner_chain_eq`](../NormOfChain.lean/10-exists_inner_chain_eq.md#frag-a67ad24a) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`isRamifiedRatio_of_mem_sigma`, `prod_quotientRatio_one`, `prod_quotientRatio_nonneg`](../NormOfChain.lean/11-isRamifiedRatio_of_mem_sigma-and-3-more.md#frag-219d6eab) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`HasAbsUpToNormPower.exists_norm_div_eq_mul_prod_quotientRatio`](../NormOfChain.lean/12-HasAbsUpToNormPower.exists_norm_div_eq_mul_prod_quotientRati.md#frag-555059d1) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`exists_adjoint_chain_comp_eq_smul_rallisProduct`](../NormOfChain.lean/13-exists_adjoint_chain_comp_eq_smul_rallisProduct.md#frag-a6f6f9c4) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant`](../NormOfChain.lean/14-exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant.md#frag-099ebb86) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`exists_div_chainDeterminant_one_eq`](../NormOfChain.lean/15-exists_div_chainDeterminant_one_eq.md#frag-696fe7b5) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`exists_chainDeterminant_pos_and_div_chainDeterminant_one_eq`](../NormOfChain.lean/16-exists_chainDeterminant_pos_and_div_chainDeterminant_one_eq.md#frag-9d907874) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`HasSmallRatios.heightLe_inv_rpow_mul_prod_quotientRatio`](../NormOfChain.lean/17-HasSmallRatios.heightLe_inv_rpow_mul_prod_quotientRatio.md#frag-da77fb10) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`exists_chainDeterminant_one_div_eq`](../../Twist/LongForms.lean/07-exists_chainDeterminant_one_div_eq.md#frag-69dcf90b) · `src/New/Determinant/Twist/LongForms.lean`
+- [`heightLe_chainDeterminant_one_div`](../../Twist/LongForms.lean/08-heightLe_chainDeterminant_one_div.md#frag-a93108c9) · `src/New/Determinant/Twist/LongForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-f84d8140"></a>
 ## 1 · `quotientRatio` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d46de7b3a83 noted=8d46de7b3a83 -->

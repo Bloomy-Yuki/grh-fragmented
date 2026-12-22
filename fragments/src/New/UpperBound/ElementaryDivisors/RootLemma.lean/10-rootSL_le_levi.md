@@ -47,7 +47,7 @@ content_hash: 8609cae66bc6
 ## 1 · `rootSL_le_levi` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=adffedcb7cdb noted=adffedcb7cdb -->

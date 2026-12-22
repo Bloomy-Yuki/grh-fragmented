@@ -43,9 +43,9 @@ content_hash: e5db7f939e17
 
 **Used by:**
 - [`exists_int_branching_of_weylKernel`](../../Branching/IntegralMap.lean/10-exists_int_branching_of_weylKernel.md#frag-0984c797) · `src/Lib/GLn/Branching/IntegralMap.lean`
+- [`range_nablaCombination`](12-range_nablaCombination.md#frag-8f06b02a)
 - [`sum_schur_smul_nablaBasis`](21-sum_schur_smul_nablaBasis.md#frag-35649d9a)
 - [`New.mem_uniformClosure_weylRep_coeff`](../../../GaloisRep/WeightCongruence.lean/10-New.mem_uniformClosure_weylRep_coeff.md#frag-4eaa9783) · `src/Lib/GaloisRep/WeightCongruence.lean`
-- [`range_nablaCombination`](12-range_nablaCombination.md#frag-8f06b02a)
 <!-- /frag:links -->
 
 <a id="frag-902a00b1"></a>

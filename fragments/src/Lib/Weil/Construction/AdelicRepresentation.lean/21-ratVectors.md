@@ -43,34 +43,34 @@ content_hash: ff426b58db03
 - [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`exists_isThetaFunctional`](35-exists_isThetaFunctional.md#frag-0443393e)
-- [`IsThetaFunctional.comp`](41-IsThetaFunctional.comp.md#frag-057dac31)
-- [`IsThetaFunctional`, `IsRatInvariant`](25-IsRatInvariant-and-1-more.md#frag-0e4aa9a1)
-- [`theta_boxProd`](../CanonicalTheta.lean/10-theta_boxProd.md#frag-182baa9e) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
-- [`quotMean_eq_mul_modelInner`](30-quotMean_eq_mul_modelInner.md#frag-1cf63a4e)
-- [`IsThetaFunctional.quotMean_eq_one`](26-IsThetaFunctional.isRatInvariant-and-1-more.md#frag-2502b5b8)
-- [`theta_omega_rho_vacElem_eq_prod_lineTheta`](../CanonicalTheta.lean/06-theta_omega_rho_vacElem_eq_prod_lineTheta.md#frag-2c287c14) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
-- [`isContPeriodic`](29-isContPeriodic.md#frag-3cd4242a)
-- [`vacElem_apply_eq_prod_lineTheta`](../CanonicalTheta.lean/09-vacElem_apply_eq_prod_lineTheta.md#frag-463f6ead) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
-- [`theta_eq_theta_omega`](../CanonicalTheta.lean/07-theta_eq_theta_omega.md#frag-4ab08fe6) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
-- [`theta_omega_eq_of_mapsTo_ratVectors`](../CanonicalTheta.lean/05-theta_omega_eq_of_mapsTo_ratVectors.md#frag-5262e52d) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
-- [`instance : CompactSpace ((n → 𝔸 E) ⧸ V.ratVectors)`](23-instance-CompactSpace-n-A-E-V.ratVectors.md#frag-5c5dde8b)
-- [`isDualFamily_beta_sq`](27-isDualFamily_beta_sq.md#frag-657f1da3)
-- [`rawTheta`](42-rawTheta-and-1-more.md#frag-75ebf9b8)
-- [`exists_eq_apply_smul`](36-exists_eq_apply_smul.md#frag-91dd599f)
-- [`dataInner_eq_quotMean`](49-dataInner_eq_quotMean.md#frag-a8420375)
-- [`exists_mapsTo_ratVectors`](../CanonicalTheta.lean/03-exists_mapsTo_ratVectors.md#frag-b8ad7be1) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
-- [`hasSum_modelInner`](31-hasSum_modelInner.md#frag-c3d34f91)
-- [`kAdelic_mulVec_mem_ratVectors`](../../MixedModel/IsotropicSplitting.lean/57-kAdelic_mulVec_mem_ratVectors.md#frag-d6f47a5e) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`_root_.New.CoordChange.exists_theta_omega_map`](../CanonicalTheta.lean/02-_root_.New.CoordChange.exists_theta_omega_map.md#frag-dcf571a9) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
 - [`mem_ratVectors_iff`](22-mem_ratVectors_iff.md#frag-e12218e0)
+- [`instance : CompactSpace ((n → 𝔸 E) ⧸ V.ratVectors)`](23-instance-CompactSpace-n-A-E-V.ratVectors.md#frag-5c5dde8b)
+- [`IsRatInvariant`, `IsThetaFunctional`](25-IsRatInvariant-and-1-more.md#frag-6e88e250)
+- [`IsThetaFunctional.quotMean_eq_one`](26-IsThetaFunctional.isRatInvariant-and-1-more.md#frag-2502b5b8)
+- [`isDualFamily_beta_sq`](27-isDualFamily_beta_sq.md#frag-d72ec835)
+- [`isContPeriodic`](29-isContPeriodic.md#frag-3cd4242a)
+- [`quotMean_eq_mul_modelInner`](30-quotMean_eq_mul_modelInner.md#frag-9e7d3c45)
+- [`hasSum_modelInner`](31-hasSum_modelInner.md#frag-c7141ac4)
+- [`exists_isThetaFunctional`](35-exists_isThetaFunctional.md#frag-0443393e)
+- [`exists_eq_apply_smul`](36-exists_eq_apply_smul.md#frag-91dd599f)
+- [`IsThetaFunctional.comp`](41-IsThetaFunctional.comp.md#frag-057dac31)
+- [`rawTheta`](42-rawTheta-and-1-more.md#frag-75ebf9b8)
+- [`dataInner_eq_quotMean`](49-dataInner_eq_quotMean.md#frag-a8420375)
+- [`_root_.New.CoordChange.exists_theta_omega_map`](../CanonicalTheta.lean/02-_root_.New.CoordChange.exists_theta_omega_map.md#frag-e639fb92) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
+- [`exists_mapsTo_ratVectors`](../CanonicalTheta.lean/03-exists_mapsTo_ratVectors.md#frag-b8ad7be1) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
+- [`theta_omega_eq_of_mapsTo_ratVectors`](../CanonicalTheta.lean/05-theta_omega_eq_of_mapsTo_ratVectors.md#frag-ff785b95) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
+- [`theta_omega_rho_vacElem_eq_prod_lineTheta`](../CanonicalTheta.lean/06-theta_omega_rho_vacElem_eq_prod_lineTheta.md#frag-2c287c14) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
+- [`theta_eq_theta_omega`](../CanonicalTheta.lean/07-theta_eq_theta_omega.md#frag-8a4561e2) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
+- [`vacElem_apply_eq_prod_lineTheta`](../CanonicalTheta.lean/09-vacElem_apply_eq_prod_lineTheta.md#frag-463f6ead) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
+- [`theta_boxProd`](../CanonicalTheta.lean/10-theta_boxProd.md#frag-182baa9e) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
+- [`kAdelic_mulVec_mem_ratVectors`](../../MixedModel/IsotropicSplitting.lean/57-kAdelic_mulVec_mem_ratVectors.md#frag-d6f47a5e) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 <!-- /frag:links -->
 
 <a id="frag-7be325d9"></a>
 ## 1 · `ratVectors` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=34897e41a855 noted=34897e41a855 -->

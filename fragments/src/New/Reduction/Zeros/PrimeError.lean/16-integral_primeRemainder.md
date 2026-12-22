@@ -48,9 +48,9 @@ The right side is meromorphic on $\mathbb{C}$, which gives the continuation used
 - [`laplace_pow`](../../../../Lib/Analytic/EntireLFunction.lean/06-laplace_pow.md#frag-ab9f98ad) · `src/Lib/Analytic/EntireLFunction.lean`
 
 **Used by:**
-- [`eventually_abs_primeRemainder_le`](../PrimeNumberTheorem.lean/12-eventually_abs_primeRemainder_le.md#frag-1210e943) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
-- [`isPolar_primeRemainder`](20-isPolar_primeRemainder.md#frag-1bb2ddd0)
 - [`ofReal_re_logDerivMean_one`](17-ofReal_re_logDerivMean_one.md#frag-d58bfb49)
+- [`isPolar_primeRemainder`](20-isPolar_primeRemainder.md#frag-1bb2ddd0)
+- [`eventually_abs_primeRemainder_le`](../PrimeNumberTheorem.lean/12-eventually_abs_primeRemainder_le.md#frag-1210e943) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-05cdc896"></a>

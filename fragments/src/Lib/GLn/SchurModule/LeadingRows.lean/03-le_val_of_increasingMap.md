@@ -47,7 +47,7 @@ content_hash: 88ccd9525d6e
 ## 1 · `le_val_of_increasingMap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=010499d1f8de noted=010499d1f8de -->

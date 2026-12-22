@@ -40,25 +40,25 @@ content_hash: c64762cd1787
 - [`U.one_le_norm`](../../../General/LinearAlgebra/HermitianMatrices.lean/20-U.one_le_norm.md#frag-68018655) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`orbitalIntegral_eq_zero`](../../TraceFormula/TraceComparison.lean/04-orbitalIntegral_eq_zero.md#frag-33bb565e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`majorant_le_mul_majorant_mul`](../../TraceFormula/KernelBound.lean/14-majorant_le_mul_majorant_mul.md#frag-37801d3c) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
 - [`dist_conj_one_le`](../Cuspidality.lean/28-dist_conj_one_le.md#frag-3e112dae) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`exists_norm_le_of_radicalCovered`](../Cuspidality.lean/31-exists_norm_le_of_radicalCovered.md#frag-3e2603ab) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`norm_mul_le_majorant`](../../TraceFormula/Convergence.lean/12-norm_mul_le_majorant.md#frag-4bdbb6f1) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
-- [`New.Space.IsLastColumn.norm_archCoords_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/15-New.Space.IsLastColumn.norm_archCoords_le.md#frag-8c8e28ee) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
-- [`majorant_le_pow_mul`](../../TraceFormula/Convergence.lean/13-majorant_le_pow_mul.md#frag-942d7433) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 - [`IsCuspKernel.integral_mul_eq_zero`](../UnipotentRadical.lean/11-IsCuspKernel.integral_mul_eq_zero.md#frag-b0b11d9c) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
+- [`norm_mul_le_majorant`](../../TraceFormula/Convergence.lean/12-norm_mul_le_majorant.md#frag-4bdbb6f1) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
+- [`majorant_le_pow_mul`](../../TraceFormula/Convergence.lean/13-majorant_le_pow_mul.md#frag-942d7433) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 - [`exists_tsum_enorm_kernelTerm_le_height`](../../TraceFormula/Convergence.lean/15-exists_tsum_enorm_kernelTerm_le_height.md#frag-c04ada32) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
-- [`mul_orbitalIntegral_eq_zero`](../../TraceFormula/TraceComparison.lean/03-mul_orbitalIntegral_eq_zero.md#frag-eb52d991) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`New.Exchange.norm_poincare_period_sub_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/25-New.Exchange.norm_poincare_period_sub_le.md#frag-f9f5fe4c) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
+- [`majorant_le_mul_majorant_mul`](../../TraceFormula/KernelBound.lean/14-majorant_le_mul_majorant_mul.md#frag-37801d3c) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
 - [`integrable_mul_tripleKernel`](../../TraceFormula/OrbitalUnfolding.lean/23-integrable_mul_tripleKernel.md#frag-fce7a649) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`mul_orbitalIntegral_eq_zero`](../../TraceFormula/TraceComparison.lean/03-mul_orbitalIntegral_eq_zero.md#frag-eb52d991) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`orbitalIntegral_eq_zero`](../../TraceFormula/TraceComparison.lean/04-orbitalIntegral_eq_zero.md#frag-33bb565e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`New.Space.IsLastColumn.norm_archCoords_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/15-New.Space.IsLastColumn.norm_archCoords_le.md#frag-8c8e28ee) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
+- [`New.Exchange.norm_poincare_period_sub_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/25-New.Exchange.norm_poincare_period_sub_le.md#frag-f9f5fe4c) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-47ede995"></a>
 ## 1 · `le_prod_opNorm` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f15669576416 noted=f15669576416 -->

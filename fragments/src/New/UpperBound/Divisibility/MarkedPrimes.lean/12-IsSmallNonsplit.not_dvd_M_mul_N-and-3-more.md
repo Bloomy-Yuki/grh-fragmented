@@ -55,18 +55,18 @@ content_hash: 17208dc51c71
 **Used by:**
 - [`IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum`](../LocalDivisibility.lean/06-IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum.md#frag-00232a70) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`GaugeLe.restrictToY`](../ChainValuation.lean/12-GaugeLe.restrictToY.md#frag-0a67f5ec) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
-- [`IsExceptional.hasExceptionalOrbits`](16-IsExceptional.hasExceptionalOrbits.md#frag-422780e4)
-- [`exists_isFullMark`](13-exists_isFullMark.md#frag-51598e38)
-- [`IsMarked.natCast_mem_asIdeal`](23-IsMarked.natCast_mem_asIdeal-and-2-more.md#frag-73b63fae)
-- [`isSplitLevel_nonInducedPlaces`](../SetupAtLevel.lean/04-isSplitLevel_nonInducedPlaces.md#frag-7a783fd8) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`natCast_mem_of_mem_nonInducedPlaces`](../SetupAtLevel.lean/03-star_inducedPlace_mem_nonInducedPlaces-and-1-more.md#frag-9786d45d) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`inducedPlace_eq_or_star_iff`](14-inducedPlace_eq_or_star_iff.md#frag-9c7d4a89)
-- [`exists_mem_inducedPlace_one_le_norm`](../ValuationAtLevel.lean/03-exists_mem_inducedPlace_one_le_norm.md#frag-c5bf8255) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](../HeckeEdges.lean/36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`IsMarked.neighborCharge_ne_zero_or_partner`](../ValuationAtNonSplitPrimes.lean/09-IsMarked.neighborCharge_ne_zero_or_partner.md#frag-7eecf8fb) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`IsMarked.neg_pow_mul_mem_placesInducingConj_iff`, `IsMarked.neg_pow_mul_mem_placesInducing_iff`, `IsMarked.inducedPlace_placeOfInt_neg_mul`](17-IsMarked.card_le-and-4-more.md#frag-8e389b86)
-- [`IsMarked.exists_frobeniusCycle`](../MarkOperator.lean/12-IsMarked.exists_frobeniusCycle.md#frag-b3f6ef88) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
+- [`exists_isFullMark`](13-exists_isFullMark.md#frag-51598e38)
+- [`inducedPlace_eq_or_star_iff`](14-inducedPlace_eq_or_star_iff.md#frag-9c7d4a89)
+- [`IsExceptional.hasExceptionalOrbits`](16-IsExceptional.hasExceptionalOrbits.md#frag-422780e4)
+- [`IsMarked.natCast_mem_asIdeal`](23-IsMarked.natCast_mem_asIdeal-and-2-more.md#frag-73b63fae)
+- [`natCast_mem_of_mem_nonInducedPlaces`](../SetupAtLevel.lean/03-star_inducedPlace_mem_nonInducedPlaces-and-1-more.md#frag-9786d45d) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`isSplitLevel_nonInducedPlaces`](../SetupAtLevel.lean/04-isSplitLevel_nonInducedPlaces.md#frag-7a783fd8) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`exists_mem_inducedPlace_one_le_norm`](../ValuationAtLevel.lean/03-exists_mem_inducedPlace_one_le_norm.md#frag-c5bf8255) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`dvd_letterEmbedding_sub_pow`](../MarkOperator.lean/10-dvd_letterEmbedding_sub_pow.md#frag-ec3f5def) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
+- [`IsMarked.exists_frobeniusCycle`](../MarkOperator.lean/12-IsMarked.exists_frobeniusCycle.md#frag-b3f6ef88) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
+- [`IsMarked.inducedPlace_placeOfInt_neg_mul`, `IsMarked.neg_pow_mul_mem_placesInducing_iff`, `IsMarked.neg_pow_mul_mem_placesInducingConj_iff`](17-IsMarked.card_le-and-4-more.md#frag-f6745486)
+- [`IsMarked.neighborCharge_ne_zero_or_partner`](../ValuationAtNonSplitPrimes.lean/09-IsMarked.neighborCharge_ne_zero_or_partner.md#frag-7eecf8fb) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-39d2fa12"></a>

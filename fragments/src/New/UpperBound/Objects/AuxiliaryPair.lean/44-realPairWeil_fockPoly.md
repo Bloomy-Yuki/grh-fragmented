@@ -50,8 +50,8 @@ content_hash: ee8b373edd80
 - [`fockRowSubst_tensorPoly`](43-fockRowSubst_tensorPoly.md#frag-81c3e88c)
 
 **Used by:**
-- [`omega_fockDatum_star`](53-omega_fockDatum_star.md#frag-1b782957)
 - [`isAdelicHol_star_goodForms`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/22-isAdelicHol_star_goodForms.md#frag-91884ed5) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`omega_fockDatum_star`](53-omega_fockDatum_star.md#frag-1b782957)
 <!-- /frag:links -->
 
 <a id="frag-5f0f3d66"></a>

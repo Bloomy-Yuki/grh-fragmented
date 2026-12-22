@@ -50,7 +50,7 @@ content_hash: "045624996176"
 ## 1 · `schur_diagonal_eq_prod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b5b78b056859 noted=b5b78b056859 -->

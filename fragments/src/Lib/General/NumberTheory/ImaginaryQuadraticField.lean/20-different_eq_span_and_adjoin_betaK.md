@@ -46,11 +46,11 @@ content_hash: bac84e072248
 - [`dvd_differentIdeal_of_mem_sq`](../EmbeddingsAndDifferent.lean/03-ne_zero_of_differentIdeal_eq_span-and-1-more.md#frag-c1c51d17) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 
 **Used by:**
-- [`q_eq_iff_chiK_ne_neg_one`](34-q_eq_iff_chiK_ne_neg_one.md#frag-10689860)
-- [`adjoin_betaKInE_zetaInt_eq_top`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/14-differentIdeal_eq_span_derivative_cyclotomic-and-2-more.md#frag-1a72b140) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`map_differentIdeal_eq_span_sqrtNegDInE`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/08-coe_sqrtNegDInE-and-7-more.md#frag-851833e7) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`QuadField.area_eq_of_eq_scaledIdeal`](../../../CM/GoodReduction.lean/15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-e0948090) · `src/Lib/CM/GoodReduction.lean`
 - [`eq_d_of_span_eq_sq`](../../../CM/ChowlaSelberg.lean/02-eq_d_of_span_eq_sq.md#frag-f2e01583) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`QuadField.area_eq_of_eq_scaledIdeal`](../../../CM/GoodReduction.lean/15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-e0948090) · `src/Lib/CM/GoodReduction.lean`
+- [`q_eq_iff_chiK_ne_neg_one`](34-q_eq_iff_chiK_ne_neg_one.md#frag-10689860)
+- [`map_differentIdeal_eq_span_sqrtNegDInE`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/08-coe_sqrtNegDInE-and-7-more.md#frag-851833e7) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`adjoin_betaKInE_zetaInt_eq_top`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/14-differentIdeal_eq_span_derivative_cyclotomic-and-2-more.md#frag-1a72b140) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 <!-- /frag:links -->
 
 <a id="frag-beed974b"></a>

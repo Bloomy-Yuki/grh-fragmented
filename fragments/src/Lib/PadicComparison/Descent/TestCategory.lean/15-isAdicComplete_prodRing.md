@@ -48,7 +48,7 @@ content_hash: f233747d2833
 ## 1 · `isAdicComplete_prodRing` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bdec3ac73258 noted=bdec3ac73258 -->

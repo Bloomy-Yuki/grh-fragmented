@@ -42,10 +42,10 @@ content_hash: a4d25bd95d41
 - [`sphereDensity`](../../Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-815ff690) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 
 **Used by:**
+- [`lintegral_hyperboloidMeasure`](12-lintegral_hyperboloidMeasure.md#frag-75c5d4ed)
 - [`star_dotProduct_hyperboloidPoint`](13-star_dotProduct_hyperboloidPoint.md#frag-0e6560c8)
 - [`lintegral_slice_eq_hyperboloid`](14-lintegral_slice_eq_hyperboloid.md#frag-1e72a09c)
 - [`map_orbitPoint_cellLaw_top`](16-map_orbitPoint_cellLaw_top.md#frag-5f2ed321)
-- [`lintegral_hyperboloidMeasure`](12-lintegral_hyperboloidMeasure.md#frag-75c5d4ed)
 - [`isDisintegration_hyperboloidMeasure`](15-isDisintegration_hyperboloidMeasure.md#frag-ab6c7bfb)
 <!-- /frag:links -->
 

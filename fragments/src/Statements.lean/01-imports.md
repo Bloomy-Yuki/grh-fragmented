@@ -36,8 +36,6 @@ The only import of this file is Mathlib. The four propositions below therefore d
 **Source:** [`src/Statements.lean` L2–2](../../../src/Statements.lean#L2-L2) · **File overview:** [Statements.lean](README.md)
 
 **Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
 
 <a id="frag-59d1d763"></a>

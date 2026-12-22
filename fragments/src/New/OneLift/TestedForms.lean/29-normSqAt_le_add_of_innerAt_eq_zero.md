@@ -52,7 +52,7 @@ content_hash: a6b76daf1e0d
 ## 1 · `normSqAt_le_add_of_innerAt_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7856668363fe noted=7856668363fe -->

@@ -48,7 +48,7 @@ content_hash: 1970cc7d58dd
 ## 1 · `IsLieChart.of_isEtaleChart` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d402d02f01d5 noted=d402d02f01d5 -->

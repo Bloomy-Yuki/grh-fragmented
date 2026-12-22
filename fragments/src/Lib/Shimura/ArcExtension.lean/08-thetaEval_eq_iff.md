@@ -45,11 +45,11 @@ content_hash: 0417b110afe8
 - [`apply_thetaChart_ne_zero`](06-apply_thetaChart_ne_zero.md#frag-c102c26a)
 
 **Used by:**
-- [`exists_theta_evaluation`](12-exists_theta_evaluation.md#frag-060360c3)
 - [`thetaEval_coordSection`](09-thetaEval_coordSection.md#frag-2100faf3)
-- [`exists_sections_of_translation_stable`](14-exists_sections_of_translation_stable.md#frag-23459141)
-- [`exists_thetaEval_eq_smul_thetaShift`](11-exists_thetaEval_eq_smul_thetaShift.md#frag-884383d6)
 - [`thetaEval_injective`](10-thetaEval_injective.md#frag-b48a9f96)
+- [`exists_thetaEval_eq_smul_thetaShift`](11-exists_thetaEval_eq_smul_thetaShift.md#frag-884383d6)
+- [`exists_theta_evaluation`](12-exists_theta_evaluation.md#frag-060360c3)
+- [`exists_sections_of_translation_stable`](14-exists_sections_of_translation_stable.md#frag-23459141)
 <!-- /frag:links -->
 
 <a id="frag-904bd150"></a>

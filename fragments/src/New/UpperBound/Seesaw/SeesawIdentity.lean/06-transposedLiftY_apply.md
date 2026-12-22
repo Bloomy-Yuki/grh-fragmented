@@ -60,7 +60,7 @@ content_hash: 33e9aee2a8d6
 ## 1 · `transposedLiftY_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=28b42ce89cf2 noted=28b42ce89cf2 -->

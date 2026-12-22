@@ -49,9 +49,9 @@ content_hash: 225d24f93f03
 - [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d)
 
 **Used by:**
+- [`shortRows`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-f05cf9f1) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`norm_shortRows_mul_transpose_le_one`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/07-norm_shortRows_mul_transpose_le_one.md#frag-9f454e31) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`sqrt_weylNormSq_smul_eval_stackedDetProdCoords_le`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/12-sqrt_weylNormSq_smul_eval_stackedDetProdCoords_le.md#frag-e09b7672) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
-- [`shortRows`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-f05cf9f1) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`New.Space.card_stdClasses_le`](../../../../New/UpperBound/Size/ClassCount.lean/06-New.Space.card_stdClasses_le.md#frag-fe620112) · `src/New/UpperBound/Size/ClassCount.lean`
 <!-- /frag:links -->
 

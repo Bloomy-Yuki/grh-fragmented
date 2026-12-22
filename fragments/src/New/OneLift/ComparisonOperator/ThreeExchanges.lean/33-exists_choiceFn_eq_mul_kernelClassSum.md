@@ -59,7 +59,7 @@ content_hash: 9fc04fed2f96
 ## 1 · `exists_choiceFn_eq_mul_kernelClassSum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ad58d71ec023 noted=ad58d71ec023 -->

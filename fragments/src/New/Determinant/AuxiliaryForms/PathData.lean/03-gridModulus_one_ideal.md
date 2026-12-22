@@ -41,10 +41,10 @@ content_hash: 8975257c4703
 - [`ideal_untwistedModulus_eq_span`](../../../OneLift/ComparisonOperator/ExchangeData.lean/06-ideal_untwistedModulus_eq_span.md#frag-4cf6815a) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 
 **Used by:**
-- [`lastPathLevel_le_principalLevel`](../LastPath.lean/25-lastPathLevel_le_principalLevel.md#frag-15249308) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`gridLevelForms_eq_map_transposedChain`](../FirstPath.lean/09-gridLevelForms_eq_map_transposedChain.md#frag-1e34b3e0) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
 - [`map_transposedChain_le_gridLevelForms`](../FirstPath.lean/08-map_transposedChain_le_gridLevelForms.md#frag-37c605a1) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`gridLevelForms_eq_map_transposedChain`](../FirstPath.lean/09-gridLevelForms_eq_map_transposedChain.md#frag-1e34b3e0) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
 - [`exists_petersson_eq_diagonalPeriodForm`](../GridFirstColumns.lean/09-exists_petersson_eq_diagonalPeriodForm.md#frag-a37f9fd2) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`lastPathLevel_le_principalLevel`](../LastPath.lean/25-lastPathLevel_le_principalLevel.md#frag-15249308) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`levelOfSubgroup_bot_le_triangleBaseLevel`](../../Chain/TriangleLifts.lean/18-triangleBaseLevel_le_stdLevel-and-2-more.md#frag-e6c5eafb) · `src/New/Determinant/Chain/TriangleLifts.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 8975257c4703
 ## 1 · `gridModulus_one_ideal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8281e731909b noted=8281e731909b -->

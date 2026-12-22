@@ -43,20 +43,20 @@ content_hash: 2fb169578052
 - [`adeleExtension_algebraMap`](33-adeleExtension_algebraMap-and-3-more.md#frag-e674b38f)
 
 **Used by:**
-- [`norm_mul_det_flipScalar_zpow_le_one`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/06-norm_mul_det_flipScalar_zpow_le_one.md#frag-22a0e537) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`norm_detCharAt_diagN_le`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/02-norm_detCharAt_diagN_le.md#frag-60063303) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`norm_padic_eq_prod`](../../HeckeCharacter/AlgebraicValues.lean/18-norm_padic_eq_prod.md#frag-6dffef3e) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
 - [`_root_.New.map_inv_weightEmbedding_comp_conj`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/40-_root_.New.map_inv_weightEmbedding_comp_conj.md#frag-b91a509c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`IsMarked.norm_baseChange_atUniformizer`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/18-IsMarked.norm_baseChange_atUniformizer.md#frag-bc6ad73b) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`norm_padic_eq_prod`](../../HeckeCharacter/AlgebraicValues.lean/18-norm_padic_eq_prod.md#frag-6dffef3e) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
+- [`norm_mul_det_flipScalar_zpow_le_one`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/06-norm_mul_det_flipScalar_zpow_le_one.md#frag-22a0e537) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`weylGauge_cartanProduct_le`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/14-weylGauge_cartanProduct_le.md#frag-e23683fa) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`weylGauge_le_one_iff_mem_span`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/14-weylGauge_le_one_iff_mem_span.md#frag-f1e6b35b) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
+- [`norm_detCharAt_diagN_le`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/02-norm_detCharAt_diagN_le.md#frag-60063303) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`IsMarked.norm_baseChange_atUniformizer`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/18-IsMarked.norm_baseChange_atUniformizer.md#frag-bc6ad73b) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-5d39aa25"></a>
 ## 1 · `adeleExtension_star` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6d1aa1ac52af noted=6d1aa1ac52af -->

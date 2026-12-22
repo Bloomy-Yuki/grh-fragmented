@@ -40,22 +40,22 @@ content_hash: c11dc7573537
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`hasDerivAt_curve`](16-hasDerivAt_curve.md#frag-060c0a0d)
-- [`hasDerivAt_smear`](25-hasDerivAt_smear.md#frag-5f4b229c)
 - [`restrictU_rightDerivMatrix_eq_zero`](13-restrictU_rightDerivMatrix_eq_zero.md#frag-a09b9de9)
-- [`SmoothU.continuous`, `rightDeriv_restrictU`](15-rightDeriv_restrictU-and-1-more.md#frag-a9fe1c6b)
-- [`norm_bump_smul_sub_le_indicator`](21-norm_bump_smul_sub_le_indicator.md#frag-cdb2f9c4)
 - [`rightDeriv`](14-rightDeriv.md#frag-ea69a1bf)
-- [`rightDeriv_comp_clm`](19-rightDeriv_comp_clm.md#frag-05868a9b)
+- [`rightDeriv_restrictU`, `SmoothU.continuous`](15-rightDeriv_restrictU-and-1-more.md#frag-bc5a004d)
+- [`hasDerivAt_curve`](16-hasDerivAt_curve.md#frag-060c0a0d)
+- [`norm_bump_smul_sub_le_indicator`](21-norm_bump_smul_sub_le_indicator.md#frag-cdb2f9c4)
+- [`hasDerivAt_smear`](25-hasDerivAt_smear.md#frag-5f4b229c)
 - [`New.HCParam.dsCoeffSmooth`](../CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`HCParam.DsModule`](../SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`casimir_dsCoeffSmooth`](../CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-64b20e12) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`exists_smear_dsCoeffSmooth_eq`](../SquareIntegrability.lean/17-exists_smear_dsCoeffSmooth_eq.md#frag-74eb383a) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`Bumps`](20-Bumps-and-1-more.md#frag-81203c6f)
 - [`apply_casimirK_rightDeriv_of_lowest_weight`](../CasimirEigenfunction.lean/35-apply_casimirK_rightDeriv_of_lowest_weight.md#frag-8dd97ebe) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`rightDeriv_smear`](26-rightDeriv_smear.md#frag-bb0da38e)
-- [`rightDeriv_apply_eq_of_hasFDerivAt`](18-rightDeriv_apply_eq_of_hasFDerivAt.md#frag-ccf133c2)
+- [`casimir_dsCoeffSmooth`](../CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-64b20e12) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`hasDerivAt_rightDeriv_expU`](17-hasDerivAt_rightDeriv_expU.md#frag-d57f678c)
+- [`rightDeriv_apply_eq_of_hasFDerivAt`](18-rightDeriv_apply_eq_of_hasFDerivAt.md#frag-ccf133c2)
+- [`rightDeriv_comp_clm`](19-rightDeriv_comp_clm.md#frag-05868a9b)
+- [`Bumps`](20-Bumps-and-1-more.md#frag-81203c6f)
+- [`rightDeriv_smear`](26-rightDeriv_smear.md#frag-bb0da38e)
+- [`HCParam.DsModule`](../SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`exists_smear_dsCoeffSmooth_eq`](../SquareIntegrability.lean/17-exists_smear_dsCoeffSmooth_eq.md#frag-74eb383a) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 <!-- /frag:links -->
 
 <a id="frag-0282158d"></a>

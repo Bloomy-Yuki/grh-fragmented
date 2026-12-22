@@ -51,7 +51,7 @@ content_hash: 94d15af4f593
 ## 1 · `RealPlaceSizes.lengthLeAt_of_lengthAt_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=48e762dd920e noted=48e762dd920e -->

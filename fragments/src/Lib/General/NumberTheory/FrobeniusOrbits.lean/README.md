@@ -24,7 +24,7 @@
 | 12 | [`aroots_pow_eq_frobenius_orbit`](12-aroots_pow_eq_frobenius_orbit.md) | lemma | 258–275 | — | — | ⬜ | *not described yet* |
 | 13 | [Short theorems: `exists_pow_card_pow_eq_of_root`, `New.sum_eq_add_sum_units`](13-exists_pow_card_pow_eq_of_root-and-1-more.md) | theorems | 278–293 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../../../Adelic/Adeles/Basic.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Adeles/Basic.lean`](../../../Adelic/Adeles/Basic.lean/README.md)
 
-**Used by files:** [MinkowskiTheorems.lean](../../../Adelic/Reduction/MinkowskiTheorems.lean/README.md) · [Grunwald.lean](../../../ClassField/Grunwald.lean/README.md) · [Stickelberger.lean](../../../Cyclotomic/Stickelberger.lean/README.md) · [PsiKTypes.lean](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/README.md) · [CuspidalFunctions.lean](../../../LocalGL/Green/CuspidalFunctions.lean/README.md) · [FiniteCocycle.lean](../../../Weil/Construction/FiniteCocycle.lean/README.md) · [AuxiliaryPrimes.lean](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`](../../../Adelic/Reduction/MinkowskiTheorems.lean/README.md) · [`src/Lib/ClassField/Grunwald.lean`](../../../ClassField/Grunwald.lean/README.md) · [`src/Lib/Cyclotomic/Stickelberger.lean`](../../../Cyclotomic/Stickelberger.lean/README.md) · [`src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/README.md) · [`src/Lib/LocalGL/Green/CuspidalFunctions.lean`](../../../LocalGL/Green/CuspidalFunctions.lean/README.md) · [`src/Lib/Weil/Construction/FiniteCocycle.lean`](../../../Weil/Construction/FiniteCocycle.lean/README.md) · [`src/New/Congruences/Selmer/AuxiliaryPrimes.lean`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/README.md)
 <!-- /frag:index -->

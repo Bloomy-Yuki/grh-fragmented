@@ -49,17 +49,17 @@ content_hash: 3c4e3258216d
 - [`frobPow`](../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-5161ff89) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 
 **Used by:**
-- [`map_J_tensorAction_eq_pull`](16-map_J_tensorAction_eq_pull.md#frag-1557dd4b)
 - [`bijective_frobPowHom_zero_app`](14-bijective_frobPowHom_zero_app.md#frag-6795de93)
+- [`map_J_tensorAction_eq_pull`](16-map_J_tensorAction_eq_pull.md#frag-1557dd4b)
+- [`sum_linearFrob_apply_eq_zero`](17-sum_linearFrob_apply_eq_zero.md#frag-cb2e49da)
 - [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-923c4a1d)
-- [`sum_linearFrob_apply_eq_zero`](17-sum_linearFrob_apply_eq_zero.md#frag-c3fbc3cf)
 <!-- /frag:links -->
 
 <a id="frag-0ff74cc5"></a>
 ## 1 · `frobPowHom` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aac9cb7271d6 noted=aac9cb7271d6 -->

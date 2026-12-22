@@ -52,7 +52,7 @@ content_hash: c7da2a26ce14
 ## 1 · `mulVec_apply_inl_of_mem_floorGroup` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e0aad8311d5a noted=e0aad8311d5a -->

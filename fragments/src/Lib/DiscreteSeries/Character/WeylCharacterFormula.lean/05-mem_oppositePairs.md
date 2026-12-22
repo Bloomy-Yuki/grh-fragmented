@@ -47,7 +47,7 @@ content_hash: ca81374bdae3
 ## 1 · `mem_oppositePairs` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=de50369ca89e noted=de50369ca89e -->

@@ -40,34 +40,34 @@ content_hash: 2df07135c830
 - [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
 **Used by:**
-- [`exists_eq_map_affinePoint_of_mul_eq_zero`](12-exists_eq_map_affinePoint_of_mul_eq_zero.md#frag-03904dbc)
-- [`New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup`](../ProjectiveNonvanishing.lean/26-New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup.md#frag-09ceecf2) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`mk`](04-mk.md#frag-0f6f9461)
-- [`stdChart`](14-stdChart.md#frag-1a9d5640)
-- [`eq_zero_of_cup_eq_zero_of_isTodaCancellation`](../ProjectiveNonvanishing.lean/22-eq_zero_of_cup_eq_zero_of_isTodaCancellation.md#frag-288c8bd1) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`projSpace.map_unitsExtClass_eq_map_of_comp_eq`](../ProjectiveNonvanishing.lean/20-projSpace.map_unitsExtClass_eq_map_of_comp_eq.md#frag-2f25735f) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_injective`](25-New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_inj.md#frag-34ce53f5)
-- [`projSpace.exists_hodgeTateMap_pointClass_line`](../ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`projSpace.cutsOutLocus_stdChart_zero_X`](../ProjectiveNonvanishing.lean/10-projSpace.cutsOutLocus_stdChart_zero_X.md#frag-4f684ba6) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`projSpace.exists_map_eq_map_of_isTodaCancellation`](../ProjectiveNonvanishing.lean/21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-633c05bb) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`affinePoint`](07-affinePoint.md#frag-692f8d9f)
-- [`projSpace.relFreeAb_mk_stdChart_one_eq_zero`](../ProjectiveNonvanishing.lean/11-projSpace.relFreeAb_mk_stdChart_one_eq_zero.md#frag-702b2fea) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`New.Variety.isChartCovered_graph_projection`](../LinearIndependence.lean/11-New.Variety.isChartCovered_graph_projection.md#frag-853bb936) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`New.Variety.projSpace.pointClass_eq_pointClass_affinePoint`](../ProjectiveNonvanishing.lean/24-New.Variety.projSpace.pointClass_eq_pointClass_affinePoint.md#frag-a14351c2) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`hasAtlas`](15-hasAtlas.md#frag-a3ed1368)
-- [`map_mk`](09-map_mk.md#frag-b39e8bdf)
-- [`lineProductMap`](17-lineProductMap.md#frag-c0e8e9fa)
 - [`New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet`](../LinearIndependence.lean/17-New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet.md#frag-c387d5cc) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`isUnit_and_exists_eq_affinePoint_of_mul_eq_zero`](13-isUnit_and_exists_eq_affinePoint_of_mul_eq_zero.md#frag-d6d71999)
 - [`New.Variety.exists_map_separating_class`](../LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`projSpace.cutsOutLocus_stdChart_zero_X`](../ProjectiveNonvanishing.lean/10-projSpace.cutsOutLocus_stdChart_zero_X.md#frag-4f684ba6) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.relFreeAb_mk_stdChart_one_eq_zero`](../ProjectiveNonvanishing.lean/11-projSpace.relFreeAb_mk_stdChart_one_eq_zero.md#frag-702b2fea) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.map_unitsExtClass_eq_map_of_comp_eq`](../ProjectiveNonvanishing.lean/20-projSpace.map_unitsExtClass_eq_map_of_comp_eq.md#frag-2f25735f) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.exists_map_eq_map_of_isTodaCancellation`](../ProjectiveNonvanishing.lean/21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-cc1862f0) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`eq_zero_of_cup_eq_zero_of_isTodaCancellation`](../ProjectiveNonvanishing.lean/22-eq_zero_of_cup_eq_zero_of_isTodaCancellation.md#frag-288c8bd1) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.exists_hodgeTateMap_pointClass_line`](../ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-6815950f) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.projSpace.pointClass_eq_pointClass_affinePoint`](../ProjectiveNonvanishing.lean/24-New.Variety.projSpace.pointClass_eq_pointClass_affinePoint.md#frag-ec17f8a9) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup`](../ProjectiveNonvanishing.lean/26-New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup.md#frag-b815be7a) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-b7adad86) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`mk`](04-mk.md#frag-0f6f9461)
+- [`affinePoint`](07-affinePoint.md#frag-692f8d9f)
+- [`map_mk`](09-map_mk.md#frag-b39e8bdf)
+- [`exists_eq_map_affinePoint_of_mul_eq_zero`](12-exists_eq_map_affinePoint_of_mul_eq_zero.md#frag-a6131f6d)
+- [`isUnit_and_exists_eq_affinePoint_of_mul_eq_zero`](13-isUnit_and_exists_eq_affinePoint_of_mul_eq_zero.md#frag-d6d71999)
+- [`stdChart`](14-stdChart.md#frag-1a9d5640)
+- [`hasAtlas`](15-hasAtlas.md#frag-a3ed1368)
+- [`lineProductMap`](17-lineProductMap.md#frag-c0e8e9fa)
+- [`New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_injective`](25-New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_inj.md#frag-40323a21)
 <!-- /frag:links -->
 
 <a id="frag-c2b4a387"></a>
 ## 1 · `New.Variety.projSpace` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ec13a2b33251 noted=ec13a2b33251 -->

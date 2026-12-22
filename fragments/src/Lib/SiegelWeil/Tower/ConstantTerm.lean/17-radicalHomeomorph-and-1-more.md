@@ -41,8 +41,8 @@ content_hash: f4cf7b6bfdb1
 - [`isClosedEmbedding_radicalPoint`](13-isClosedEmbedding_radicalPoint.md#frag-32dae5a3)
 
 **Used by:**
-- [`lintegral_radicalHaar`](19-lintegral_radicalHaar.md#frag-72df378c)
 - [`isHaarMeasure_radicalHaar`](18-isHaarMeasure_radicalHaar.md#frag-889c393f)
+- [`lintegral_radicalHaar`](19-lintegral_radicalHaar.md#frag-72df378c)
 - [`lintegral_radicalHaar_conj_lineLevi`](20-lintegral_radicalHaar_conj_lineLevi.md#frag-58a4d4c1)
 <!-- /frag:links -->
 

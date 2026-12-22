@@ -53,7 +53,7 @@ content_hash: c2b5f70065f6
 ## 1 · `HasMatrixSize.inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=710316b9ad35 noted=710316b9ad35 -->

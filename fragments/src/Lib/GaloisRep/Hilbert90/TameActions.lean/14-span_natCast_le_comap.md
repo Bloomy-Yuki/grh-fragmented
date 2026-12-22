@@ -45,7 +45,7 @@ content_hash: 4b3eb00ab169
 ## 1 · `span_natCast_le_comap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8ba9e6d1ca26 noted=8ba9e6d1ca26 -->

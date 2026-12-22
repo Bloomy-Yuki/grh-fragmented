@@ -46,7 +46,7 @@ content_hash: 4d05c5ab31b3
 ## 1 · `pair_mk` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d7d35c551002 noted=d7d35c551002 -->

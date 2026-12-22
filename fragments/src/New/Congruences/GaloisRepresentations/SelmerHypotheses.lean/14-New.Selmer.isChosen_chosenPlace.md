@@ -52,7 +52,7 @@ content_hash: 93d46679b394
 ## 1 · `New.Selmer.isChosen_chosenPlace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2f46c95aed2b noted=2f46c95aed2b -->

@@ -52,7 +52,7 @@ content_hash: 07c7379e6589
 ## 1 · `exists_apply_conj_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=03d16958e65a noted=03d16958e65a -->

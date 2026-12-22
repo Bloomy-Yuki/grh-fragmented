@@ -47,7 +47,7 @@ content_hash: 325a5e675223
 ## 1 · `valuation_eq_one_of_ne_ratPlace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2fe70a8c06e6 noted=2fe70a8c06e6 -->

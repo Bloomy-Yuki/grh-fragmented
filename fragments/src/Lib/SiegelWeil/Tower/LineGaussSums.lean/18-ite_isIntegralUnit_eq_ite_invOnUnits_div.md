@@ -40,15 +40,15 @@ content_hash: 07d80350e03e
 - [`IsIntegralUnit`, `invOnUnits`](../../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-9d5f0150) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
 **Used by:**
-- [`exists_lineTerm_localDatum`](20-exists_lineTerm_localDatum.md#frag-560d85b1)
 - [`exists_lineValue_eq`](../LargeSideConstantTerm.lean/16-exists_lineValue_eq.md#frag-ec0781cb) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`exists_lineTerm_localDatum`](20-exists_lineTerm_localDatum.md#frag-560d85b1)
 <!-- /frag:links -->
 
 <a id="frag-aa23ca59"></a>
 ## 1 · `ite_isIntegralUnit_eq_ite_invOnUnits_div` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9193d409d5b5 noted=9193d409d5b5 -->

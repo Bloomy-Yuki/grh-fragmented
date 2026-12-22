@@ -59,7 +59,7 @@ content_hash: 66340e15fe00
 ## 1 · `sum_heckePolyCoeff_smul_pairWeil_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eb121fcf6498 noted=eb121fcf6498 -->

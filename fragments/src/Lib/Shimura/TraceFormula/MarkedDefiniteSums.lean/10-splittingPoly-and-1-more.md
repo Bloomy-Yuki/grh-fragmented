@@ -39,10 +39,10 @@ content_hash: ccdcd7351cc2
 - [`exists_idempotent_mod`](09-exists_idempotent_mod.md#frag-a2fc8a94)
 
 **Used by:**
+- [`splittingIdempotent_ne_zero_and_ne_one`](12-splittingIdempotent_ne_zero_and_ne_one.md#frag-6df7fe99)
+- [`splittingRadical_aeval_conj`](16-splittingRadical_aeval_conj.md#frag-4631965d)
 - [`exists_splittingRadical_conj`](17-exists_splittingRadical_conj.md#frag-29f8a505)
 - [`finite_tripleBlock_inter_support`](40-finite_tripleBlock_inter_support.md#frag-3d9acfa7)
-- [`splittingRadical_aeval_conj`](16-splittingRadical_aeval_conj.md#frag-4631965d)
-- [`splittingIdempotent_ne_zero_and_ne_one`](12-splittingIdempotent_ne_zero_and_ne_one.md#frag-6df7fe99)
 - [`isIdempotentElem_splittingIdempotent`](11-isIdempotentElem_splittingIdempotent.md#frag-ab168a82)
 - [`splittingIdempotent_conj`](13-aeval_units_conj-and-1-more.md#frag-e4c7b6d2)
 - [`IsCuspidalType.exists_mem_range_splittingRadical`](19-IsCuspidalType.exists_mem_range_splittingRadical.md#frag-ec1a31b8)

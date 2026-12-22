@@ -45,27 +45,27 @@ content_hash: 8a7f4998b994
 - [`PointFn.ofSection`](../LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`LineBundle.IsProjEmbedding.compactSpace_complexPoint`](../../../Shimura/Uniformisation/LieExponential.lean/20-LineBundle.IsProjEmbedding.compactSpace_complexPoint.md#frag-17aec946) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
-- [`exists_hom_isHomogeneousCoords_of_cover`](31-exists_hom_isHomogeneousCoords_of_cover.md#frag-19e1e127)
-- [`_root_.New.ProjSpace.exists_isHomogeneousCoords`](23-_root_.New.ProjSpace.exists_isHomogeneousCoords.md#frag-30c3ec58)
 - [`exists_map_of_coords`](../DenseComplexPoints.lean/08-exists_map_of_coords.md#frag-30d8cc65) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
-- [`ProjSpace.landsIn_chart_iff_isUnit`](09-ProjSpace.landsIn_chart_iff_isUnit.md#frag-54341d3f)
 - [`ProjSpace.map_coordSection_mul`](05-ProjSpace.map_coordSection_mul.md#frag-58f80a3d)
-- [`_root_.New.ProjSpace.hom_ext_of_coordSection_eq`](28-_root_.New.ProjSpace.hom_ext_of_coordSection_eq.md#frag-75d8f804)
-- [`exists_isClosedImmersion`](40-exists_isClosedImmersion.md#frag-75e0fde6)
 - [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054)
-- [`_root_.New.isProjEmbedding_projSpace`](30-_root_.New.isProjEmbedding_projSpace.md#frag-85fa59a6)
-- [`exists_picClass_eq_pull_hyperplane`](34-exists_picClass_eq_pull_hyperplane.md#frag-8940d89a)
+- [`ProjSpace.landsIn_chart_iff_isUnit`](09-ProjSpace.landsIn_chart_iff_isUnit.md#frag-54341d3f)
 - [`_root_.New.ProjSpace.exists_hom_mul_coordSection_eq`](22-_root_.New.ProjSpace.exists_hom_mul_coordSection_eq.md#frag-9bc604b6)
+- [`_root_.New.ProjSpace.exists_isHomogeneousCoords`](23-_root_.New.ProjSpace.exists_isHomogeneousCoords.md#frag-30c3ec58)
+- [`_root_.New.ProjSpace.hom_ext_of_coordSection_eq`](28-_root_.New.ProjSpace.hom_ext_of_coordSection_eq.md#frag-75d8f804)
 - [`_root_.New.ProjSpace.isProper_specZIsTerminal_from`](29-_root_.New.ProjSpace.isProper_specZIsTerminal_from.md#frag-b3b18f3b)
-- [`levelPoint`](../../../Shimura/ThetaModuli/UniversalFamily.lean/09-levelPoint.md#frag-bf945938) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`New.Variety.ThetaNull.exists_isLinearSystem`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/03-New.Variety.ThetaNull.exists_isLinearSystem.md#frag-da099ebd) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`exists_affine_chart`](41-exists_affine_chart.md#frag-e94090d7)
-- [`exists_isHomogeneousCoords_levelCoords`](../../../Shimura/ThetaModuli/UniversalFamily.lean/08-exists_isHomogeneousCoords_levelCoords.md#frag-f5b5d33f) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`_root_.New.isProjEmbedding_projSpace`](30-_root_.New.isProjEmbedding_projSpace.md#frag-85fa59a6)
+- [`exists_hom_isHomogeneousCoords_of_cover`](31-exists_hom_isHomogeneousCoords_of_cover.md#frag-893a7b13)
+- [`exists_picClass_eq_pull_hyperplane`](34-exists_picClass_eq_pull_hyperplane.md#frag-8940d89a)
 - [`IsLinearSystem.exists_hom_projSpace`](35-IsLinearSystem.exists_hom_projSpace.md#frag-feb91241)
-- [`_root_.New.ProjSpace.surjective_eval₂Hom_coordFraction`](27-_root_.New.ProjSpace.surjective_eval2Hom_coordFraction.md#frag-1f4de77a)
-- [`_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle`](13-_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle.md#frag-6fb2ddb8)
+- [`exists_isClosedImmersion`](40-exists_isClosedImmersion.md#frag-f6d9292d)
+- [`exists_affine_chart`](41-exists_affine_chart.md#frag-e94090d7)
+- [`New.Variety.ThetaNull.exists_isLinearSystem`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/03-New.Variety.ThetaNull.exists_isLinearSystem.md#frag-da099ebd) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`exists_isHomogeneousCoords_levelCoords`](../../../Shimura/ThetaModuli/UniversalFamily.lean/08-exists_isHomogeneousCoords_levelCoords.md#frag-f5b5d33f) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`levelPoint`](../../../Shimura/ThetaModuli/UniversalFamily.lean/09-levelPoint.md#frag-bf945938) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`LineBundle.IsProjEmbedding.compactSpace_complexPoint`](../../../Shimura/Uniformisation/LieExponential.lean/20-LineBundle.IsProjEmbedding.compactSpace_complexPoint.md#frag-17aec946) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
+- [`_root_.New.ProjSpace.surjective_eval₂Hom_coordFraction`](27-_root_.New.ProjSpace.surjective_eval2Hom_coordFraction.md#frag-4e77f03b)
 - [`ProjSpace.coordRatio_mul`](06-ProjSpace.coordRatio_mul.md#frag-c930eef1)
+- [`_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle`](13-_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle.md#frag-6fb2ddb8)
 <!-- /frag:links -->
 
 <a id="frag-36c33089"></a>

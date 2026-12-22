@@ -44,8 +44,8 @@ content_hash: 326e4075c018
 - [`mk_cosetRep`](04-mk_cosetRep-and-2-more.md#frag-46c6d36e)
 
 **Used by:**
-- [`summable_norm_vacuumCoeff_union`](24-summable_norm_vacuumCoeff_union.md#frag-bcdb4766)
 - [`rallisSeries_union`](../RallisSeries.lean/15-rallisSeries_union.md#frag-c3ab778c) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`summable_norm_vacuumCoeff_union`](24-summable_norm_vacuumCoeff_union.md#frag-bcdb4766)
 <!-- /frag:links -->
 
 <a id="frag-3aba0dd0"></a>

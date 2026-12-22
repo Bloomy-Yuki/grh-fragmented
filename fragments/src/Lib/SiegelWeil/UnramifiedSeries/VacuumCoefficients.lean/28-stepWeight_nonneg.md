@@ -41,15 +41,15 @@ content_hash: a65829b0e1ef
 - [`stepWeight`](27-stepWeight.md#frag-571159d0)
 
 **Used by:**
-- [`summable_stepWeight`](36-summable_stepWeight.md#frag-78dac958)
 - [`tsum_stepWeight_conjClosure_singleton_le`](32-tsum_stepWeight_conjClosure_singleton_le.md#frag-8e53588f)
+- [`summable_stepWeight`](36-summable_stepWeight.md#frag-78dac958)
 <!-- /frag:links -->
 
 <a id="frag-75eee94b"></a>
 ## 1 · `stepWeight_nonneg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=48dfd53022a0 noted=48dfd53022a0 -->

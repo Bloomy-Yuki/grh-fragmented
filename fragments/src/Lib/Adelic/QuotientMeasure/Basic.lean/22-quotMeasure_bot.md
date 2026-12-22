@@ -41,9 +41,9 @@ content_hash: fb1274497006
 - [`identDistrib_orbitMeasure`](10-identDistrib_orbitMeasure.md#frag-7bd8dcb4)
 
 **Used by:**
+- [`instance [CompactSpace G] : IsMulRightInvariant μ`](30-instance-CompactSpace-G-IsMulRightInvariant.md#frag-fdb01c91)
 - [`IsIdempotentKernel.integral_mul_conj_translate`](../../../DiscreteSeries/Bessel/SchurBound.lean/19-IsIdempotentKernel.integral_mul_conj_translate.md#frag-8f19793f) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
 - [`exists_centreCoeff_eq_mul_of_isPeriodIdentity`](../../../../New/Determinant/Exchange/LargeTriple.lean/35-exists_centreCoeff_eq_mul_of_isPeriodIdentity.md#frag-dfba0cd9) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`instance [CompactSpace G] : IsMulRightInvariant μ`](30-instance-CompactSpace-G-IsMulRightInvariant.md#frag-fdb01c91)
 <!-- /frag:links -->
 
 <a id="frag-ffe1a365"></a>

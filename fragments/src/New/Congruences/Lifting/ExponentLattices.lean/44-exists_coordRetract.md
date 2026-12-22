@@ -44,8 +44,8 @@ content_hash: ec52c8b2a034
 - [`sum_map_smul_eq_zero_of_mem_kisinLoc`](42-sum_map_smul_eq_zero_of_mem_valueFieldPoints-and-2-more.md#frag-832b0347)
 
 **Used by:**
-- [`coordRetract_smul`](46-coordRetract_smul.md#frag-a7c32ab0)
 - [`coordRetract`](45-coordRetract.md#frag-f8f8a16b)
+- [`coordRetract_smul`](46-coordRetract_smul.md#frag-a7c32ab0)
 <!-- /frag:links -->
 
 <a id="frag-9db888cb"></a>

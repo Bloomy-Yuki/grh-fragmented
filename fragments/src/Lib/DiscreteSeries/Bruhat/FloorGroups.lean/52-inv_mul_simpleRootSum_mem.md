@@ -43,8 +43,8 @@ content_hash: e2eddb399e9d
 - [`besselFrame_injective`](../../../Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-af1a4b55) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`unipotentChar_eq_of_mem_principalLevel`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/43-unipotentChar_eq_of_mem_principalLevel.md#frag-17e3c68b) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`IntegralPlace.extendedBesselChar_eq`](../../../../New/Spanning/Frames/BesselVector.lean/04-IntegralPlace.extendedBesselChar_eq.md#frag-4bc90642) · `src/New/Spanning/Frames/BesselVector.lean`
+- [`unipotentChar_eq_of_mem_principalLevel`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/43-unipotentChar_eq_of_mem_principalLevel.md#frag-17e3c68b) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 <!-- /frag:links -->
 
 <a id="frag-a4363deb"></a>

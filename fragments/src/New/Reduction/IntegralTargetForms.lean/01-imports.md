@@ -40,8 +40,8 @@ $$y \text{ integral at } \iota \iff \Theta_\vartheta y \text{ integral at } \iot
 **Depends on:**
 - [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/Determinant/Chain/NormOfChain.lean`](../../Determinant/Chain/NormOfChain.lean/README.md)
+- [`src/New/Reduction/Lattices/TwistedLattice.lean`](../Lattices/TwistedLattice.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-9a622518"></a>

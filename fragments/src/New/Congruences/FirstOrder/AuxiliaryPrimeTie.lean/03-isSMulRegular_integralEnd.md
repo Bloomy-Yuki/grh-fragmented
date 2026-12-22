@@ -51,7 +51,7 @@ content_hash: 5e2e4f25c96a
 ## 1 · `isSMulRegular_integralEnd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1d998fdd5704 noted=1d998fdd5704 -->

@@ -48,7 +48,7 @@ content_hash: 90d3d0c46896
 ## 1 · `chiK_pow_eq_one_or_neg_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ae38e74d7e5a noted=ae38e74d7e5a -->

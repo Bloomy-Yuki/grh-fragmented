@@ -42,16 +42,16 @@ content_hash: 56154474ba31
 - [`isotropicSpan_eq_map`](27-isotropicSpan_eq_map.md#frag-3ffe95b1)
 
 **Used by:**
-- [`commonIsotropic_besselU_mul`](../TermStructure.lean/49-commonIsotropic_besselU_mul.md#frag-1f6171b0) · `src/New/Spanning/Unfolding/TermStructure.lean`
 - [`frameImage_one_mulVec_mem_commonIsotropic_iff`](../../RemainingTerms/Denominators.lean/08-frameImage_one_mulVec_mem_commonIsotropic_iff.md#frag-7db22ee4) · `src/New/Spanning/RemainingTerms/Denominators.lean`
 - [`mem_commonIsotropic`](29-mem_commonIsotropic.md#frag-ecc4e840)
+- [`commonIsotropic_besselU_mul`](../TermStructure.lean/49-commonIsotropic_besselU_mul.md#frag-1f6171b0) · `src/New/Spanning/Unfolding/TermStructure.lean`
 <!-- /frag:links -->
 
 <a id="frag-5c21fb10"></a>
 ## 1 · `mem_isotropicSpan_coe` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=54ad1f81595e noted=54ad1f81595e -->

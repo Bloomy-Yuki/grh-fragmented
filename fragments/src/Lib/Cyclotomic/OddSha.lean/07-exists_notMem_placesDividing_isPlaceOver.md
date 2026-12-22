@@ -53,7 +53,7 @@ content_hash: 80d7c914c39e
 ## 1 · `exists_notMem_placesDividing_isPlaceOver` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=95ff369ad687 noted=95ff369ad687 -->

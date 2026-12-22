@@ -44,7 +44,7 @@ content_hash: 96f02fd0972d
 ## 1 · `instance : PolishSpace Rˣ` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0b5a6cb66f78 noted=0b5a6cb66f78 -->

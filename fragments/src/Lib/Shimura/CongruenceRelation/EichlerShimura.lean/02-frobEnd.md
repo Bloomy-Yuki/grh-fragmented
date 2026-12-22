@@ -40,15 +40,15 @@ content_hash: 2a575caf1854
 
 **Used by:**
 - [`frobEnd_app`](03-frobEnd_app.md#frag-241cc603)
-- [`congruence_relation`](05-congruence_relation.md#frag-4c58c314)
 - [`ellAdicPull_frobEnd`](04-ellAdicPull_frobEnd.md#frag-c9066ce5)
+- [`congruence_relation`](05-congruence_relation.md#frag-4c58c314)
 <!-- /frag:links -->
 
 <a id="frag-74b59075"></a>
 ## 1 · `frobEnd` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4949baab0a54 noted=4949baab0a54 -->

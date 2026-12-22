@@ -55,7 +55,7 @@ content_hash: beb1bfc7d2c0
 ## 1 · `finite_relations` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e05b034298b5 noted=e05b034298b5 -->

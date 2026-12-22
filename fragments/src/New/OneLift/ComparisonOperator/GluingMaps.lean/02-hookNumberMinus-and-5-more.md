@@ -44,29 +44,29 @@ content_hash: db2e6589a371
 - [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 
 **Used by:**
-- [`isComparisonOperator_comparisonOp`](../../LiftVolumeHeight.lean/20-isComparisonOperator_comparisonOp.md#frag-892183dd) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`inner_goodLift_comparisonOp`](../../LiftVolumeHeight.lean/11-inner_goodLift_comparisonOp.md#frag-b1de34a4) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`card_prod_mul_card_tightFrameIndex_mul_sq_le`](../../LiftVolumeHeight.lean/18-card_prod_mul_card_tightFrameIndex_mul_sq_le.md#frag-b7f6e690) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`inner_goodLift_comparisonOp`](../../LiftVolumeHeight.lean/11-inner_goodLift_comparisonOp.md#frag-db08f866) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`isOrthogonalToFalseLifts_comparisonOp`](../../LiftVolumeHeight.lean/12-isOrthogonalToFalseLifts_comparisonOp.md#frag-f4328a4b) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`card_prod_mul_card_tightFrameIndex_mul_sq_le`](../../LiftVolumeHeight.lean/18-card_prod_mul_card_tightFrameIndex_mul_sq_le.md#frag-b7f6e690) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`isComparisonOperator_comparisonOp`](../../LiftVolumeHeight.lean/20-isComparisonOperator_comparisonOp.md#frag-892183dd) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`mul_mul_thetaKernelPairing_mem_rapidFunctions`](31-mul_mul_thetaKernelPairing_mem_rapidFunctions.md#frag-6f6136d4)
-- [`exists_tight_frame_formTuples`](../../LiftVolumeHeight.lean/15-exists_tight_frame_formTuples.md#frag-77dec016) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`thetaKernelPairing_adjoint_glue_eq_zero`](49-thetaKernelPairing_adjoint_glue_eq_zero.md#frag-b8008789)
-- [`normSqAt_comparisonOp_le`](../../LiftVolumeHeight.lean/19-normSqAt_comparisonOp_le.md#frag-38a272d8) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`comparisonOp_eq_sum`](../../LiftVolumeHeight.lean/16-comparisonOp_eq_sum.md#frag-45107b1c) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`inner_adjoint_glue`](26-inner_adjoint_glue.md#frag-4a9053d3)
-- [`glue_mem_integralForms`](33-glue_mem_integralForms.md#frag-58ac8d8b)
-- [`inner_periodLift`](54-inner_periodLift-and-1-more.md#frag-666aac7f)
-- [`normSqAt_glue_le`](43-normSqAt_glue_le.md#frag-6e75225f)
-- [`periodLift_injective`](56-periodLift_injective.md#frag-9755b602)
-- [`inner_adjoint_glue_goodLift_eq_integral`](30-inner_adjoint_glue_goodLift_eq_integral.md#frag-9cd30606)
-- [`twistFactor_mul_inner_adjoint_glue`](52-twistFactor_mul_inner_adjoint_glue.md#frag-a15b9c10)
-- [`inner_adjoint_glue_goodLift_eq_sum_integral`](32-inner_adjoint_glue_goodLift_eq_sum_integral.md#frag-a3a302dc)
-- [`weylNormSq_evalForm_productForm_le`](41-weylNormSq_evalForm_productForm_le.md#frag-a58c9670)
-- [`periodLift`](53-periodLift.md#frag-d5a86e76)
-- [`conj_normalizedDescent_glue`](29-conj_normalizedDescent_glue.md#frag-dc28e439)
-- [`glue`](25-glue.md#frag-de4eadb8)
-- [`formTupleNormSq`](04-formTupleNormSq.md#frag-dfd7e8ef)
+- [`exists_tight_frame_formTuples`](../../LiftVolumeHeight.lean/15-exists_tight_frame_formTuples.md#frag-77dec016) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`IsIntegralFormTuple`](03-IsIntegralFormTuple.md#frag-e44f2394)
+- [`formTupleNormSq`](04-formTupleNormSq.md#frag-dfd7e8ef)
+- [`glue`](25-glue.md#frag-de4eadb8)
+- [`inner_adjoint_glue`](26-inner_adjoint_glue.md#frag-4a9053d3)
+- [`conj_normalizedDescent_glue`](29-conj_normalizedDescent_glue.md#frag-dc28e439)
+- [`inner_adjoint_glue_goodLift_eq_integral`](30-inner_adjoint_glue_goodLift_eq_integral.md#frag-9cd30606)
+- [`inner_adjoint_glue_goodLift_eq_sum_integral`](32-inner_adjoint_glue_goodLift_eq_sum_integral.md#frag-a3a302dc)
+- [`glue_mem_integralForms`](33-glue_mem_integralForms.md#frag-58ac8d8b)
+- [`weylNormSq_evalForm_productForm_le`](41-weylNormSq_evalForm_productForm_le.md#frag-a58c9670)
+- [`normSqAt_glue_le`](43-normSqAt_glue_le.md#frag-6e75225f)
+- [`twistFactor_mul_inner_adjoint_glue`](52-twistFactor_mul_inner_adjoint_glue.md#frag-a15b9c10)
+- [`periodLift`](53-periodLift.md#frag-d5a86e76)
+- [`inner_periodLift`](54-inner_periodLift-and-1-more.md#frag-666aac7f)
+- [`periodLift_injective`](56-periodLift_injective.md#frag-9755b602)
+- [`comparisonOp_eq_sum`](../../LiftVolumeHeight.lean/16-comparisonOp_eq_sum.md#frag-45107b1c) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`normSqAt_comparisonOp_le`](../../LiftVolumeHeight.lean/19-normSqAt_comparisonOp_le.md#frag-38a272d8) · `src/New/OneLift/LiftVolumeHeight.lean`
 <!-- /frag:links -->
 
 <a id="frag-3d6f8067"></a>

@@ -46,7 +46,7 @@ content_hash: d2fe58d1330b
 ## 1 · `tsum_quotient_cardQuot_inv_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=97a44007d77f noted=97a44007d77f -->

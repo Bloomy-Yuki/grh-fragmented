@@ -38,20 +38,21 @@ content_hash: b7111a159c2c
 **Depends on:**
 - [`LevelForm.innerAt`](25-LevelForm.innerAt.md#frag-c09dbd4c)
 - [`LevelForm.innerAt_eq_stdClassSum`](27-LevelForm.innerAt_eq_stdClassSum.md#frag-ed91c40c)
+- [`map_classSum`](../../Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-46f7c071) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`gramForm_apply`](../../../GLn/SchurModule/SchurOrthogonality.lean/03-gramForm_apply.md#frag-398246f7) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`star_dotProduct_mulVec_comm`](../../Witt/WittTheorem.lean/03-star_dotProduct_mulVec_comm.md#frag-b2039605) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`weylGramOver_posDef`](../../../GLn/SchurModule/WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 
 **Used by:**
-- [`normSqAt_le_add_of_innerAt_eq_zero`](../../../../New/OneLift/TestedForms.lean/29-normSqAt_le_add_of_innerAt_eq_zero.md#frag-83d4233f) · `src/New/OneLift/TestedForms.lean`
 - [`instance : NormedAddCommGroup (S.LevelForm H χ κ e)`](30-instance-NormedAddCommGroup-S.LevelForm-H-e.md#frag-9fdc2c30)
+- [`normSqAt_le_add_of_innerAt_eq_zero`](../../../../New/OneLift/TestedForms.lean/29-normSqAt_le_add_of_innerAt_eq_zero.md#frag-83d4233f) · `src/New/OneLift/TestedForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-ffc2798f"></a>
 ## 1 · `LevelForm.conj_innerAt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=245944e5a966 noted=245944e5a966 -->
@@ -62,7 +63,7 @@ lemma LevelForm.conj_innerAt : σ⁻¹ (conj (σ (φ'.innerAt σ φ))) = φ.inne
   simp [innerAt_eq_stdClassSum, starRingEnd_apply, map_classSum, gramForm_apply,
     star_dotProduct_mulVec_comm weylGramOver_posDef.1]
 ```
-<sub>`frag:ffc2798f` · L614–618 · uses [`LevelForm.innerAt`](25-LevelForm.innerAt.md#frag-c09dbd4c), [`LevelForm.innerAt_eq_stdClassSum`](27-LevelForm.innerAt_eq_stdClassSum.md#frag-ed91c40c), [`gramForm_apply`](../../../GLn/SchurModule/SchurOrthogonality.lean/03-gramForm_apply.md#frag-398246f7), [`star_dotProduct_mulVec_comm`](../../Witt/WittTheorem.lean/03-star_dotProduct_mulVec_comm.md#frag-b2039605), [`weylGramOver_posDef`](../../../GLn/SchurModule/WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1)</sub>
+<sub>`frag:ffc2798f` · L614–618 · uses [`LevelForm.innerAt`](25-LevelForm.innerAt.md#frag-c09dbd4c), [`LevelForm.innerAt_eq_stdClassSum`](27-LevelForm.innerAt_eq_stdClassSum.md#frag-ed91c40c), [`map_classSum`](../../Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-46f7c071), [`gramForm_apply`](../../../GLn/SchurModule/SchurOrthogonality.lean/03-gramForm_apply.md#frag-398246f7), [`star_dotProduct_mulVec_comm`](../../Witt/WittTheorem.lean/03-star_dotProduct_mulVec_comm.md#frag-b2039605), [`weylGramOver_posDef`](../../../GLn/SchurModule/WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

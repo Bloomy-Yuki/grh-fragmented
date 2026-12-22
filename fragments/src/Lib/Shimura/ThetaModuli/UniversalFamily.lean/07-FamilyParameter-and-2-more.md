@@ -47,15 +47,15 @@ content_hash: 1a09d6bf03d3
 - [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
 **Used by:**
-- [`exists_smooth_near_arc`](23-exists_smooth_near_arc.md#frag-0c2b5c0c)
-- [`isHomogeneousCoords_levelPoint`](10-isHomogeneousCoords_levelPoint.md#frag-299a8ff3)
-- [`exists_finite_isDenseFamily`](22-exists_finite_isDenseFamily.md#frag-2c4acfcc)
-- [`ThetaClosure`, `coordBundle`](11-ThetaClosure-and-3-more.md#frag-79c1f197)
-- [`point_eq_of_isLevelIso`](20-point_eq_of_isLevelIso.md#frag-93868f8b)
-- [`holomorphicAt_complexPoint`](18-holomorphicAt_complexPoint.md#frag-b5c1d358)
-- [`levelPoint`](09-levelPoint.md#frag-bf945938)
-- [`holomorphicAt_uniformisation`](19-holomorphicAt_uniformisation.md#frag-c9801a45)
 - [`exists_isHomogeneousCoords_levelCoords`](08-exists_isHomogeneousCoords_levelCoords.md#frag-f5b5d33f)
+- [`levelPoint`](09-levelPoint.md#frag-bf945938)
+- [`isHomogeneousCoords_levelPoint`](10-isHomogeneousCoords_levelPoint.md#frag-299a8ff3)
+- [`ThetaClosure`, `coordBundle`](11-ThetaClosure-and-3-more.md#frag-79c1f197)
+- [`holomorphicAt_complexPoint`](18-holomorphicAt_complexPoint.md#frag-b5c1d358)
+- [`holomorphicAt_uniformisation`](19-holomorphicAt_uniformisation.md#frag-c9801a45)
+- [`point_eq_of_isLevelIso`](20-point_eq_of_isLevelIso.md#frag-93868f8b)
+- [`exists_finite_isDenseFamily`](22-exists_finite_isDenseFamily.md#frag-2c4acfcc)
+- [`exists_smooth_near_arc`](23-exists_smooth_near_arc.md#frag-0c2b5c0c)
 <!-- /frag:links -->
 
 <a id="frag-d6fa3177"></a>

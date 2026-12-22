@@ -42,10 +42,10 @@ content_hash: d9168a034f74
 
 **Used by:**
 - [`IsUniformiser.card_quotient_span_eq_pow`](09-IsUniformiser.card_quotient_span_eq_pow.md#frag-202dd26a)
-- [`exists_kummerChart`](../../../PadicHodge/Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-8e613668) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
-- [`IsLocalGalois.exists_isUniformiser`](12-IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat-and-3-more.md#frag-8efc95bc)
 - [`IsUniformiser.exists_valuationVia_eq_zpow`](10-IsUniformiser.exists_valuationVia_eq_zpow.md#frag-b5bfafa4)
+- [`IsLocalGalois.exists_isUniformiser`](12-IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat-and-3-more.md#frag-8efc95bc)
 - [`associated_pow_neg_of_irreducible`](../../../PadicHodge/Kisin/KummerChartExistence.lean/16-associated_pow_neg_of_irreducible.md#frag-f6e52bc6) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`exists_kummerChart`](../../../PadicHodge/Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-8e613668) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 <!-- /frag:links -->
 
 <a id="frag-bea70c9e"></a>

@@ -51,17 +51,17 @@ content_hash: 576bd3183035
 - [`Space.mul_mem_ratMatrices`](../ConstantTerm.lean/10-Space.mul_mem_ratMatrices.md#frag-1c8e86cb) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 
 **Used by:**
-- [`instance : MulAction (Y.ratBessel × V'.ratParabolic d) (rat…`](05-instance-MulAction-Y.ratBessel-V-.ratParabolic-d-rat.md#frag-055fbea4)
-- [`classTerm_smul`](10-classTerm_smul.md#frag-74c5f141)
 - [`nonnegMaps_le_comap_ratSubst`](04-nonnegMaps_le_comap_ratSubst.md#frag-a1cb82f4)
+- [`instance : MulAction (Y.ratBessel × V'.ratParabolic d) (rat…`](05-instance-MulAction-Y.ratBessel-V-.ratParabolic-d-rat.md#frag-055fbea4)
 - [`mk_out_smul`](06-mk_out_smul.md#frag-a2b54999)
+- [`classTerm_smul`](10-classTerm_smul.md#frag-74c5f141)
 <!-- /frag:links -->
 
 <a id="frag-d14607c5"></a>
 ## 1 · `ratSubst` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=694d3aaf5ea9 noted=694d3aaf5ea9 -->

@@ -41,19 +41,19 @@ content_hash: 7cdd8ca4ccc7
 - [`mem_bicommutant_of_mul`](15-mem_bicommutant_of_mul.md#frag-f576f161)
 
 **Used by:**
-- [`exists_mul_eq_one_add_z_smul`](../../RadiusLemma.lean/18-exists_mul_eq_one_add_z_smul.md#frag-057dffc3) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`IsPeriodMatrix.exists_frame`](../PeriodMatrixFrame.lean/16-IsPeriodMatrix.exists_frame.md#frag-19e038cb) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
 - [`exists_spanning_matrix`](../PeriodMatrixBasis.lean/22-exists_spanning_matrix.md#frag-5ef36447) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`map_dvd_of_forall_mul_eq_smul_map`](../PeriodMatrixFrame.lean/09-map_dvd_of_forall_mul_eq_smul_map.md#frag-8d820f12) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
 - [`exists_dotProduct_pow_smul_sub_mul_mem_span_pow`](../PeriodMatrixBasis.lean/24-exists_dotProduct_pow_smul_sub_mul_mem_span_pow.md#frag-d2a9e24a) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`IsChartOf.exists_mem_bicommutant_of_fixed`](../PeriodMatrixBasis.lean/37-IsChartOf.exists_mem_bicommutant_of_fixed.md#frag-fa509846) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`map_dvd_of_forall_mul_eq_smul_map`](../PeriodMatrixFrame.lean/09-map_dvd_of_forall_mul_eq_smul_map.md#frag-8d820f12) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
+- [`IsPeriodMatrix.exists_frame`](../PeriodMatrixFrame.lean/16-IsPeriodMatrix.exists_frame.md#frag-19e038cb) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
+- [`exists_mul_eq_one_add_z_smul`](../../RadiusLemma.lean/18-exists_mul_eq_one_add_z_smul.md#frag-057dffc3) · `src/Lib/PadicHodge/RadiusLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-8e7fb336"></a>
 ## 1 · `exists_bicommutant_mul_p_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0ecd5db96182 noted=0ecd5db96182 -->

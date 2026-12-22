@@ -44,10 +44,10 @@ content_hash: b227af5728a0
 - [`isOpen_ker`, `apply_principalIdele_mul_prod_eq_one`](08-isOpen_ker-and-1-more.md#frag-1fbff3b8)
 
 **Used by:**
-- [`integral_mul_finIdeleAbs_rpow_eq_eulerProd_mul`](13-integral_mul_finIdeleAbs_rpow_eq_eulerProd_mul.md#frag-bf8cf37c)
-- [`exists_hasPrimeDensity_neg_natCast`](29-exists_hasPrimeDensity_neg_natCast.md#frag-e5b4a734)
 - [`exists_monoidHom_asIdeal_eq_heckeCoeff`](12-exists_monoidHom_asIdeal_eq_heckeCoeff.md#frag-e60fcc7c)
+- [`integral_mul_finIdeleAbs_rpow_eq_eulerProd_mul`](13-integral_mul_finIdeleAbs_rpow_eq_eulerProd_mul.md#frag-bf8cf37c)
 - [`continuousOn_eulerProd`](28-continuousOn_eulerProd.md#frag-fd56efbf)
+- [`exists_hasPrimeDensity_neg_natCast`](29-exists_hasPrimeDensity_neg_natCast.md#frag-e5b4a734)
 - [`eulerProd_ne_zero`](31-eulerProd_ne_zero.md#frag-7f3671d7)
 <!-- /frag:links -->
 

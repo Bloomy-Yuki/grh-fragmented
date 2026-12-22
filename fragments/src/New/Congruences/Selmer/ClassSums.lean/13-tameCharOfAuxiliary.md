@@ -45,8 +45,8 @@ content_hash: 93203319fea5
 - [`coprime_prod_q_of_isAuxiliary`](12-coprime_prod_q_of_isAuxiliary.md#frag-28a2b310)
 
 **Used by:**
-- [`_root_.New.Data.TameChar.zpowOfAuxiliary`](../LValueSystems.lean/09-_root_.New.Data.TameChar.zpowOfAuxiliary.md#frag-2e2f4d3a) · `src/New/Congruences/Selmer/LValueSystems.lean`
 - [`exists_tameChar_invAvatar_eq`](15-exists_tameChar_invAvatar_eq.md#frag-deb1a793)
+- [`_root_.New.Data.TameChar.zpowOfAuxiliary`](../LValueSystems.lean/09-_root_.New.Data.TameChar.zpowOfAuxiliary.md#frag-2e2f4d3a) · `src/New/Congruences/Selmer/LValueSystems.lean`
 - [`exists_groupRingEval_eq_of_isIntegralMeasure`](../LValueSystems.lean/10-exists_groupRingEval_eq_of_isIntegralMeasure.md#frag-eced120c) · `src/New/Congruences/Selmer/LValueSystems.lean`
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: 93203319fea5
 ## 1 · `tameCharOfAuxiliary` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a6aa9555b356 noted=a6aa9555b356 -->

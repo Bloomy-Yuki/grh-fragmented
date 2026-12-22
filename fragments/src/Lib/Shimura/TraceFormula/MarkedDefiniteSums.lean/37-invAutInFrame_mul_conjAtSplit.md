@@ -52,7 +52,7 @@ content_hash: 2a6324fc8b02
 ## 1 · `invAutInFrame_mul_conjAtSplit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d2cf29111e3c noted=d2cf29111e3c -->

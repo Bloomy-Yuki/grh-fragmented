@@ -43,10 +43,10 @@ content_hash: 3eedf18901d5
 - [`FrobeniusDatum`](../../../../Lib/GaloisRep/Main/Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6) · `src/Lib/GaloisRep/Main/Defs.lean`
 
 **Used by:**
-- [`New.Selmer.isConjApart_of_injective_primeBelowPlus`](../TrianglePrimes.lean/22-New.Selmer.isConjApart_of_injective_primeBelowPlus.md#frag-261fe2a6) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 - [`primeBelowPlus_mem_of_mem_conjClosure`](35-primeBelowPlus_mem_of_mem_conjClosure.md#frag-c6b1729e)
-- [`IsKummerMap.sum_eq_zero`](36-IsKummerMap.sum_eq_zero.md#frag-bec0046a)
+- [`New.Selmer.isConjApart_of_injective_primeBelowPlus`](../TrianglePrimes.lean/22-New.Selmer.isConjApart_of_injective_primeBelowPlus.md#frag-261fe2a6) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 - [`exists_isFrob_familyPlace`](23-exists_familyPlace_eq-and-2-more.md#frag-e31c3ac4)
+- [`IsKummerMap.sum_eq_zero`](36-IsKummerMap.sum_eq_zero.md#frag-bec0046a)
 <!-- /frag:links -->
 
 <a id="frag-ec7525f6"></a>

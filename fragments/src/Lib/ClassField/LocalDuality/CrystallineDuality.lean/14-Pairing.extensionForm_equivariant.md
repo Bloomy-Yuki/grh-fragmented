@@ -51,7 +51,7 @@ content_hash: 56f8ecad21c6
 ## 1 · `Pairing.extensionForm_equivariant` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3e7bc7711060 noted=3e7bc7711060 -->

@@ -40,15 +40,15 @@ content_hash: cebbdce16562
 - [`continuous_of_equivariant_emb`](04-continuous_of_equivariant_emb.md#frag-99849dfb)
 
 **Used by:**
-- [`isOpenEmbedding_galois_restrict`](13-isOpenEmbedding_galois_restrict.md#frag-d31c70dd)
 - [`isClosedEmbedding_galois_restrict`](12-isClosedEmbedding_galois_restrict.md#frag-f6322bf4)
+- [`isOpenEmbedding_galois_restrict`](13-isOpenEmbedding_galois_restrict.md#frag-d31c70dd)
 <!-- /frag:links -->
 
 <a id="frag-5c5ca237"></a>
 ## 1 · `isClosedEmbedding_of_smul_eq_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5a54bcc61e6b noted=5a54bcc61e6b -->

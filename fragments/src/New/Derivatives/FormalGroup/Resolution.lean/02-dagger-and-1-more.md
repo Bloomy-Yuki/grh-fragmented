@@ -38,23 +38,23 @@ content_hash: 16dd7520393f
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsTightFrame.isResolution`](../../Vacuum/StandardDataProducts.lean/04-IsTightFrame.isResolution.md#frag-18338bbe) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`IsResolution.sum_conj_mul`](03-IsResolution.sum_conj_mul.md#frag-2a508293)
-- [`IsVacuumExpansion`](../../Vacuum/StandardDataProducts.lean/16-IsVacuumExpansion.md#frag-50386362) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`IsResolution.sum_conj_mul`](03-IsResolution.sum_conj_mul.md#frag-e0b4c76e)
+- [`daggerForms`](07-daggerForms.md#frag-d839a180)
+- [`dvd_pow_sub_sum_partner`](../ThetaProducts.lean/09-dvd_pow_sub_sum_partner.md#frag-cbf262f9) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`isResolution_resolutionVectors`](../../Sharpness/Cases.lean/06-isResolution_resolutionVectors.md#frag-57691f3d) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`exists_isVacuumExpansion`](../../Vacuum/StandardDataProducts.lean/18-exists_isVacuumExpansion.md#frag-770edfdc) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`resolutionForms_eq_smul`](../../Sharpness/Cases.lean/07-resolutionForms_eq_smul.md#frag-a1a05957) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`leastValLE_six_zero_of_inert`](../../Sharpness/Cases.lean/12-leastValLE_six_zero_of_inert.md#frag-81df9a9a) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`norm_periodFactor_mul_daggerForms_le_one`](../../Vacuum/Scale.lean/06-norm_periodFactor_mul_daggerForms_le_one.md#frag-86f2da32) · `src/New/Derivatives/Vacuum/Scale.lean`
-- [`map_linearSeries_smul_dagger_resolutionVectors`](../../Vacuum/StandardDataProducts.lean/20-map_linearSeries_smul_dagger_resolutionVectors.md#frag-8706062a) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`resolutionForms_eq_smul`](../../Sharpness/Cases.lean/07-resolutionForms_eq_smul.md#frag-a1a05957) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`dvd_pow_sub_sum_partner`](../ThetaProducts.lean/09-dvd_pow_sub_sum_partner.md#frag-cbf262f9) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`dagger_resolutionVectors`](../../Vacuum/StandardDataProducts.lean/03-dagger_resolutionVectors.md#frag-d29f1b7e) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`daggerForms`](07-daggerForms.md#frag-d839a180)
+- [`IsTightFrame.isResolution`](../../Vacuum/StandardDataProducts.lean/04-IsTightFrame.isResolution.md#frag-18338bbe) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`IsVacuumExpansion`](../../Vacuum/StandardDataProducts.lean/16-IsVacuumExpansion.md#frag-50386362) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`exists_isVacuumExpansion`](../../Vacuum/StandardDataProducts.lean/18-exists_isVacuumExpansion.md#frag-770edfdc) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`map_linearSeries_smul_dagger_resolutionVectors`](../../Vacuum/StandardDataProducts.lean/20-map_linearSeries_smul_dagger_resolutionVectors.md#frag-8706062a) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 - [`mem_thetaMultiples_of_jetSeries_eq_prod`](../../Vacuum/StandardDataProducts.lean/21-mem_thetaMultiples_of_jetSeries_eq_prod.md#frag-e1e5e1fd) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`Parameters.isResolution_resolutionVectors_zeta_pow`](../../Vacuum/StandardDataProducts.lean/05-Parameters.isResolution_resolutionVectors_zeta_pow.md#frag-18ebdc57) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 - [`IsResolution.sum_smul_linearSeries`](08-IsResolution.sum_smul_linearSeries.md#frag-36abd830)
-- [`exists_hasNormalForm`](../ThetaProducts.lean/16-exists_hasNormalForm.md#frag-644edccf) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`piPrimeInt_dvd_sum_linearSeries_sub_coupling`](../ThetaProducts.lean/11-piPrimeInt_dvd_sum_linearSeries_sub_coupling.md#frag-b9e84d2f) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`exists_hasNormalForm`](../ThetaProducts.lean/16-exists_hasNormalForm.md#frag-644edccf) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`Parameters.isResolution_resolutionVectors_zeta_pow`](../../Vacuum/StandardDataProducts.lean/05-Parameters.isResolution_resolutionVectors_zeta_pow.md#frag-18ebdc57) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 - [`exists_jetSeries_map_eq_thetaProd_pow_mul`](../../Vacuum/StandardDataProducts.lean/22-exists_jetSeries_map_eq_thetaProd_pow_mul.md#frag-f6da8c8c) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 <!-- /frag:links -->
 

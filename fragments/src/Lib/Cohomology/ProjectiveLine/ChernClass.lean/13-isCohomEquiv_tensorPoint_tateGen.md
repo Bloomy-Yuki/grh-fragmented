@@ -53,9 +53,9 @@ content_hash: 6a5ff1294d0c
 - [`abCoker.π`, `abCoker`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`TorsionCoeff.tateAction_comm`](17-TorsionCoeff.tateAction_comm.md#frag-24bb951e)
 - [`TorsionCoeff.tateAction`](14-TorsionCoeff.tateAction.md#frag-5d62c9c2)
 - [`TorsionCoeff.pullbackAlong_tensorPoint_tateAction`](15-TorsionCoeff.pullbackAlong_tensorPoint_tateAction.md#frag-d9152056)
+- [`TorsionCoeff.tateAction_comm`](17-TorsionCoeff.tateAction_comm.md#frag-24bb951e)
 <!-- /frag:links -->
 
 <a id="frag-c7315a7b"></a>

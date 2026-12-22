@@ -19,7 +19,7 @@
 | 7 | [`finite_hodgeTateMaps`](07-finite_hodgeTateMaps.md) | instance | 162–171 | — | — | ⬜ | *not described yet* |
 | 8 | [`hasJumps_of_basis`](08-hasJumps_of_basis.md) | lemma | 174–194 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CoefficientRings.lean](../../../General/NumberTheory/CoefficientRings.lean/README.md) · [TateSen.lean](../../TateSen.lean/README.md)
+**Uses files:** [`src/Lib/General/NumberTheory/CoefficientRings.lean`](../../../General/NumberTheory/CoefficientRings.lean/README.md) · [`src/Lib/PadicHodge/TateSen.lean`](../../TateSen.lean/README.md)
 
-**Used by files:** [HodgeTateJumps.lean](../HodgeTateJumps.lean/README.md) · [KummerChartExistence.lean](../../Kisin/KummerChartExistence.lean/README.md)
+**Used by files:** [`src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`](../HodgeTateJumps.lean/README.md) · [`src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`](../../Kisin/KummerChartExistence.lean/README.md)
 <!-- /frag:index -->

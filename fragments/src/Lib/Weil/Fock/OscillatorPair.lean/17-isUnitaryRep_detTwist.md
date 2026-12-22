@@ -50,8 +50,8 @@ content_hash: 2d9ff0d2d853
 
 **Used by:**
 - [`oscillatorRep_detTwist_inr`](23-oscillatorRep_detTwist_inr.md#frag-07101007)
-- [`polyMatrixCoeff_paddedMinorProd_ne_zero_and_bounded`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/05-polyMatrixCoeff_paddedMinorProd_ne_zero_and_bounded.md#frag-0ccceef4) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`oscillatorRep_detTwist_inl`](24-oscillatorRep_detTwist_inl.md#frag-5c1e6ec4)
+- [`polyMatrixCoeff_paddedMinorProd_ne_zero_and_bounded`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/05-polyMatrixCoeff_paddedMinorProd_ne_zero_and_bounded.md#frag-0ccceef4) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 <!-- /frag:links -->
 
 <a id="frag-84e915ee"></a>

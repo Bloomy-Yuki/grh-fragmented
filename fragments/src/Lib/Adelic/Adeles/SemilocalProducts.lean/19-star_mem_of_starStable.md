@@ -39,15 +39,15 @@ content_hash: e26aa5f0702d
 - [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`adeleOfLocal_star`](22-adeleOfLocal_star.md#frag-3f271a0f)
 - [`instance : StarRing (LocProd S)`](20-instance-StarRing-LocProd-S.md#frag-5627e9ea)
+- [`adeleOfLocal_star`](22-adeleOfLocal_star.md#frag-3f271a0f)
 <!-- /frag:links -->
 
 <a id="frag-d2ed331d"></a>
 ## 1 · `star_mem_of_starStable` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a17e64495828 noted=a17e64495828 -->

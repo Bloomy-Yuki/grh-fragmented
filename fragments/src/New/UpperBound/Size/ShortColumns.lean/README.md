@@ -61,7 +61,7 @@
 | 49 | [`span_isShort_eq_top`](49-span_isShort_eq_top.md) | lemma | 1057–1079 | — | — | ⬜ | *not described yet* |
 | 50 | [`span_isShort_ramifiedSourceForms_eq_top`](50-span_isShort_ramifiedSourceForms_eq_top.md) | lemma | 1082–1101 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PrimeNotation.lean](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/README.md) · [Dual.lean](../../../../Lib/GLn/Dual.lean/README.md) · [JetConjugatesAndBounds.lean](../../Kernels/JetConjugatesAndBounds.lean/README.md) · [Columns.lean](../../Objects/Columns.lean/README.md)
+**Uses files:** [`src/Lib/CM/FormalGroup/PrimeNotation.lean`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/README.md) · [`src/Lib/GLn/Dual.lean`](../../../../Lib/GLn/Dual.lean/README.md) · [`src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`](../../Kernels/JetConjugatesAndBounds.lean/README.md) · [`src/New/UpperBound/Objects/Columns.lean`](../../Objects/Columns.lean/README.md)
 
-**Used by files:** [NearPairs.lean](../../../Derivatives/Sharpness/NearPairs.lean/README.md) · [CentralAction.lean](../../../OneLift/HeckeValues/CentralAction.lean/README.md) · [FillingAdmissible.lean](../../../Spanning/Unfolding/FillingAdmissible.lean/README.md) · [GoodDatum.lean](../../Seesaw/GoodDatum.lean/README.md) · [ClassCount.lean](../ClassCount.lean/README.md)
+**Used by files:** [`src/New/Derivatives/Sharpness/NearPairs.lean`](../../../Derivatives/Sharpness/NearPairs.lean/README.md) · [`src/New/OneLift/HeckeValues/CentralAction.lean`](../../../OneLift/HeckeValues/CentralAction.lean/README.md) · [`src/New/Spanning/Unfolding/FillingAdmissible.lean`](../../../Spanning/Unfolding/FillingAdmissible.lean/README.md) · [`src/New/UpperBound/Seesaw/GoodDatum.lean`](../../Seesaw/GoodDatum.lean/README.md) · [`src/New/UpperBound/Size/ClassCount.lean`](../ClassCount.lean/README.md)
 <!-- /frag:index -->

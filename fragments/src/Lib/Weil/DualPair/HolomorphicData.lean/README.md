@@ -22,7 +22,7 @@
 | 10 | [`mul_modKernel_mem_rapidFunctions`](10-mul_modKernel_mem_rapidFunctions.md) | lemma | 317–337 | — | — | ⬜ | *not described yet* |
 | 11 | [`mul_modKernel_mem_rapidOfLevel`](11-mul_modKernel_mem_rapidOfLevel.md) | lemma | 340–357 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TameModulus.lean](../../../ClassField/HeckeCharacter/TameModulus.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/HeckeCharacter/TameModulus.lean`](../../../ClassField/HeckeCharacter/TameModulus.lean/README.md)
 
-**Used by files:** [PeaksAwayFromCusp.lean](../../../DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/README.md) · [Reproduction.lean](../../../SiegelWeil/Reproduction.lean/README.md) · [ExchangeData.lean](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean`](../../../DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/README.md) · [`src/Lib/SiegelWeil/Reproduction.lean`](../../../SiegelWeil/Reproduction.lean/README.md) · [`src/New/OneLift/ComparisonOperator/ExchangeData.lean`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/README.md)
 <!-- /frag:index -->

@@ -45,19 +45,19 @@ content_hash: 58e312f5e8e7
 - [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`IsRegularFamily`](12-IsRegularFamily.md#frag-0696a4d4)
-- [`heightLe_chainDeterminant_one_div`](../LongForms.lean/08-heightLe_chainDeterminant_one_div.md#frag-2929c2b2) · `src/New/Determinant/Twist/LongForms.lean`
 - [`HasSmallRatios.heightLe_inv_rpow_mul_prod`](../../Chain/Moduli.lean/14-HasSmallRatios.heightLe_inv_rpow_mul_prod.md#frag-3c93e4a5) · `src/New/Determinant/Chain/Moduli.lean`
-- [`exists_hasSmallRatios_heightLe_liftDeterminant_div`](../LongForms.lean/06-exists_hasSmallRatios_heightLe_liftDeterminant_div.md#frag-5f3b7936) · `src/New/Determinant/Twist/LongForms.lean`
-- [`HasSmallRatios.heightLe_inv_rpow_mul_prod_turnRatio`](../LongForms.lean/04-HasSmallRatios.heightLe_inv_rpow_mul_prod_turnRatio.md#frag-929f3f20) · `src/New/Determinant/Twist/LongForms.lean`
 - [`HasSmallRatios.heightLe_inv_rpow_mul_prod_quotientRatio`](../../Chain/NormOfChain.lean/17-HasSmallRatios.heightLe_inv_rpow_mul_prod_quotientRatio.md#frag-da77fb10) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`IsRegularFamily`](12-IsRegularFamily.md#frag-0696a4d4)
+- [`HasSmallRatios.heightLe_inv_rpow_mul_prod_turnRatio`](../LongForms.lean/04-HasSmallRatios.heightLe_inv_rpow_mul_prod_turnRatio.md#frag-929f3f20) · `src/New/Determinant/Twist/LongForms.lean`
+- [`exists_hasSmallRatios_heightLe_liftDeterminant_div`](../LongForms.lean/06-exists_hasSmallRatios_heightLe_liftDeterminant_div.md#frag-5f3b7936) · `src/New/Determinant/Twist/LongForms.lean`
+- [`heightLe_chainDeterminant_one_div`](../LongForms.lean/08-heightLe_chainDeterminant_one_div.md#frag-2929c2b2) · `src/New/Determinant/Twist/LongForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-877357c2"></a>
 ## 1 · `HasSmallRatios` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a5f1aadb0319 noted=a5f1aadb0319 -->

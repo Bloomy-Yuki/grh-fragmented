@@ -45,9 +45,9 @@ content_hash: 6d83842473c0
 - [`reducedImage_besselH_le_vectorFixer`](09-reducedImage_besselH_le_vectorFixer.md#frag-2f0f3940)
 
 **Used by:**
-- [`levelPrime_pow_le_meetNorm_of_mem_fixer`](../MomentBounds.lean/06-levelPrime_pow_le_meetNorm_of_mem_fixer.md#frag-13baebc8) · `src/New/Spanning/Unfolding/MomentBounds.lean`
-- [`mem_fixer_insert`](16-mem_fixer_insert.md#frag-19f1f17f)
 - [`IsFillingData.exists_intermediateGroup_one_place`](../../Frames/FixedLines.lean/16-IsFillingData.exists_intermediateGroup_one_place.md#frag-5b0a6fa3) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`mem_fixer_insert`](16-mem_fixer_insert.md#frag-19f1f17f)
+- [`levelPrime_pow_le_meetNorm_of_mem_fixer`](../MomentBounds.lean/06-levelPrime_pow_le_meetNorm_of_mem_fixer.md#frag-13baebc8) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 - [`sum_secondMoment_le`](../MomentBounds.lean/16-sum_secondMoment_le.md#frag-7e7e494d) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 <!-- /frag:links -->
 

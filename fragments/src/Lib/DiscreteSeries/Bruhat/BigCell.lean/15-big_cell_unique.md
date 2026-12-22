@@ -40,15 +40,15 @@ content_hash: 786d45f63f8c
 - [`big_cell_factors_unique`](14-big_cell_factors_unique.md#frag-36a333ad)
 
 **Used by:**
-- [`hasSum_besselOrbitalIntegral_cosetAmplitude`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/25-hasSum_besselOrbitalIntegral_cosetAmplitude.md#frag-0cd90fac) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`injective_bigCellTerm`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/13-injective_bigCellTerm-and-1-more.md#frag-9549321a) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`hasSum_besselOrbitalIntegral_cosetAmplitude`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/25-hasSum_besselOrbitalIntegral_cosetAmplitude.md#frag-0cd90fac) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 <!-- /frag:links -->
 
 <a id="frag-540407b7"></a>
 ## 1 · `big_cell_unique` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=16eb719424f5 noted=16eb719424f5 -->

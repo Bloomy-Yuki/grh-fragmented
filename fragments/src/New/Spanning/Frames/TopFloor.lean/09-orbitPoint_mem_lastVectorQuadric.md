@@ -49,16 +49,16 @@ content_hash: 13018668be38
 - [`mulVec_mem_lastVectorQuadric`](05-mulVec_mem_lastVectorQuadric.md#frag-4860e682)
 
 **Used by:**
-- [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](../../MainTerm/SiegelTopBound.lean/24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-34ad38cc) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`floorForm_top_eq_integral_floorQuadric`](21-floorForm_top_eq_integral_floorQuadric.md#frag-93409f3e)
 - [`exists_step_function_eqOn_fiberPairing`](20-exists_step_function_eqOn_fiberPairing.md#frag-aa5f2e86)
+- [`floorForm_top_eq_integral_floorQuadric`](21-floorForm_top_eq_integral_floorQuadric.md#frag-93409f3e)
+- [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](../../MainTerm/SiegelTopBound.lean/24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-34ad38cc) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-5b81a8fc"></a>
 ## 1 · `orbitPoint_mem_lastVectorQuadric` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cb613fb5cb82 noted=cb613fb5cb82 -->

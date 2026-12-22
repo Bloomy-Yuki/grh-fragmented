@@ -52,50 +52,50 @@ where $a(v)\in(\mathbb Z/q_1)^\times$ is the residue that names $v$.
 - [`two_dvd_q₀`](08-two_dvd_q0-and-1-more.md#frag-59fcd4c4)
 
 **Used by:**
-- [`exists_unit_prod_phi_eq_one_and_mul_star_eq`](../../../Derivatives/Field/WeilData.lean/23-exists_unit_prod_phi_eq_one_and_mul_star_eq.md#frag-16a91604) · `src/New/Derivatives/Field/WeilData.lean`
-- [`exists_char_hasWeight`](../../../Derivatives/Field/ChosenPlaces.lean/14-exists_char_hasWeight.md#frag-29ee8101) · `src/New/Derivatives/Field/ChosenPlaces.lean`
-- [`norm_zeta_eq_one`](33-norm_zeta_eq_one.md#frag-2ee51447)
-- [`trace_coeff_cyclotomicQuotient_div_mul_pow`](../../../Derivatives/Vacuum/ShortVectors.lean/16-trace_coeff_cyclotomicQuotient_div_mul_pow.md#frag-33d66bf4) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`placeClass_eq_cmSign_mul_pow`](../../../Congruences/LocalLoss/Basic.lean/09-placeClass_eq_cmSign_mul_pow.md#frag-da3e9edd) · `src/New/Congruences/LocalLoss/Basic.lean`
+- [`cmSign_eq_of_mem_bPlaces`](../../../Congruences/LocalLoss/Basic.lean/11-cmSign_eq_of_mem_bPlaces.md#frag-a8f643f3) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`New.Selmer.notMem_bPlaces_of_coefficientEmbedding_eq_pow`](../../../Congruences/LocalLoss/CrystallineDefect.lean/08-New.Selmer.notMem_bPlaces_of_coefficientEmbedding_eq_pow.md#frag-4c73a2bc) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
+- [`prod_phi_zeta_pow_pow_liftWeight_zero_eq_one`](../../../Derivatives/Field/ChosenPlaces.lean/13-prod_phi_zeta_pow_pow_liftWeight_zero_eq_one.md#frag-c680637c) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`exists_char_hasWeight`](../../../Derivatives/Field/ChosenPlaces.lean/14-exists_char_hasWeight.md#frag-29ee8101) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`exists_abs_log_le_and_apply_deltaE_eq`](../../../Derivatives/Field/ChosenPlaces.lean/19-exists_abs_log_le_and_apply_deltaE_eq.md#frag-cccd2f9c) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`zetaInt`](../../../Derivatives/Field/PrimeDecomposition.lean/05-zetaInt.md#frag-fa46a62f) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`isPrimitiveRoot_zetaInt`](../../../Derivatives/Field/PrimeDecomposition.lean/06-coe_zetaInt-and-1-more.md#frag-aef9ba3b) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`instance : HasPrimitiveRoot5040 (P.E s)`](../../../Derivatives/Field/PrimeDecomposition.lean/09-instance-HasPrimitiveRoot5040-P.E-s.md#frag-5f401b86) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`galOfPlace_placeOfInt_zeta`](29-galOfPlace_placeOfInt_zeta.md#frag-6208ce2c)
-- [`norm_phi_coeff_cyclotomicQuotient_le`](../../../Derivatives/Vacuum/ShortVectors.lean/32-norm_phi_coeff_cyclotomicQuotient_le.md#frag-68f5dfd0) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`norm_zeta_pow_eq_one`](../../../Derivatives/Field/WeilData.lean/21-twelve_dvd_q1-and-1-more.md#frag-d9428757) · `src/New/Derivatives/Field/WeilData.lean`
+- [`norm_zeta_sub_one_eq_one`](../../../Derivatives/Field/WeilData.lean/22-norm_zeta_sub_one_eq_one.md#frag-e13ccf9c) · `src/New/Derivatives/Field/WeilData.lean`
+- [`exists_unit_prod_phi_eq_one_and_mul_star_eq`](../../../Derivatives/Field/WeilData.lean/23-exists_unit_prod_phi_eq_one_and_mul_star_eq.md#frag-16a91604) · `src/New/Derivatives/Field/WeilData.lean`
+- [`isTightFrame_orbit`](../../../Derivatives/Vacuum/ShortVectors.lean/13-isTightFrame_orbit.md#frag-bebceb6c) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`trace_coeff_cyclotomicQuotient_div_mul_pow`](../../../Derivatives/Vacuum/ShortVectors.lean/16-trace_coeff_cyclotomicQuotient_div_mul_pow.md#frag-33d66bf4) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`isTightFrame_sumElim_inv_pow_orbit`](../../../Derivatives/Vacuum/ShortVectors.lean/24-isTightFrame_sumElim_inv_pow_orbit.md#frag-cbf7c47c) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`norm_map_zeta_mul_dualVector`](../../../Derivatives/Vacuum/ShortVectors.lean/27-norm_map_zeta_mul_dualVector.md#frag-8462050e) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`exists_isTightFrame_of_coprime`](../../../Derivatives/Vacuum/ShortVectors.lean/30-exists_isTightFrame_of_coprime.md#frag-99d4d53e) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`cmSign_eq_of_mem_bPlaces`](../../../Congruences/LocalLoss/Basic.lean/11-cmSign_eq_of_mem_bPlaces.md#frag-a8f643f3) · `src/New/Congruences/LocalLoss/Basic.lean`
-- [`isPrimitiveRoot_zetaInt`](../../../Derivatives/Field/PrimeDecomposition.lean/06-coe_zetaInt-and-1-more.md#frag-aef9ba3b) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`exists_zeta_pow_eq`](32-exists_zeta_pow_eq.md#frag-b24ba014)
-- [`isTightFrame_orbit`](../../../Derivatives/Vacuum/ShortVectors.lean/13-isTightFrame_orbit.md#frag-bebceb6c) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`prod_phi_zeta_pow_pow_liftWeight_zero_eq_one`](../../../Derivatives/Field/ChosenPlaces.lean/13-prod_phi_zeta_pow_pow_liftWeight_zero_eq_one.md#frag-c680637c) · `src/New/Derivatives/Field/ChosenPlaces.lean`
-- [`isTightFrame_sumElim_inv_pow_orbit`](../../../Derivatives/Vacuum/ShortVectors.lean/24-isTightFrame_sumElim_inv_pow_orbit.md#frag-cbf7c47c) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`exists_abs_log_le_and_apply_deltaE_eq`](../../../Derivatives/Field/ChosenPlaces.lean/19-exists_abs_log_le_and_apply_deltaE_eq.md#frag-cccd2f9c) · `src/New/Derivatives/Field/ChosenPlaces.lean`
-- [`norm_zeta_pow_eq_one`](../../../Derivatives/Field/WeilData.lean/21-twelve_dvd_q1-and-1-more.md#frag-d9428757) · `src/New/Derivatives/Field/WeilData.lean`
-- [`placeClass_eq_cmSign_mul_pow`](../../../Congruences/LocalLoss/Basic.lean/09-placeClass_eq_cmSign_mul_pow.md#frag-da3e9edd) · `src/New/Congruences/LocalLoss/Basic.lean`
-- [`norm_zeta_sub_one_eq_one`](../../../Derivatives/Field/WeilData.lean/22-norm_zeta_sub_one_eq_one.md#frag-e13ccf9c) · `src/New/Derivatives/Field/WeilData.lean`
-- [`isTightFrame_zeta_pow`](../../../Derivatives/Vacuum/TightFrames.lean/19-isTightFrame_zeta_pow.md#frag-e15244a1) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`norm_phi_coeff_cyclotomicQuotient_le`](../../../Derivatives/Vacuum/ShortVectors.lean/32-norm_phi_coeff_cyclotomicQuotient_le.md#frag-68f5dfd0) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`exists_coprime_isTightFrame_sq`](../../../Derivatives/Vacuum/StandardDataProducts.lean/12-exists_coprime_isTightFrame_sq.md#frag-f58484d0) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`zetaInt`](../../../Derivatives/Field/PrimeDecomposition.lean/05-zetaInt.md#frag-fa46a62f) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`isTightFrame_zeta_pow`](../../../Derivatives/Vacuum/TightFrames.lean/19-isTightFrame_zeta_pow.md#frag-e15244a1) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`galOfPlace_placeOfInt_zeta`](29-galOfPlace_placeOfInt_zeta.md#frag-6208ce2c)
+- [`exists_zeta_pow_eq`](32-exists_zeta_pow_eq.md#frag-b24ba014)
+- [`norm_zeta_eq_one`](33-norm_zeta_eq_one.md#frag-2ee51447)
+- [`apply_Phi_eq_Phi_placePerm`](../../../Derivatives/Field/PrimeDecomposition.lean/04-apply_Phi_eq_Phi_placePerm.md#frag-883345ac) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`exists_smul_eq_or_star`](../../../Derivatives/Field/PrimeDecomposition.lean/46-exists_smul_eq_or_star.md#frag-da949d53) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`norm_pow_sub_conj_partner_le`](../../../Derivatives/FormalGroup/ThetaProducts.lean/07-norm_pow_sub_conj_partner_le.md#frag-c30514cc) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`coe_trace_eq_sum`](../../../Derivatives/Vacuum/TightFrames.lean/09-coe_trace_eq_sum-and-1-more.md#frag-65c0b48f) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`norm_iota_vacuumRoot`](../../../Derivatives/Vacuum/TightFrames.lean/13-norm_iota_vacuumRoot.md#frag-0a707542) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`prod_phi_eq_norm`](34-prod_phi_eq_norm.md#frag-2c8b31e2)
-- [`coe_trace_eq_sum`](../../../Derivatives/Vacuum/TightFrames.lean/09-coe_trace_eq_sum-and-1-more.md#frag-65c0b48f) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`apply_Phi_eq_Phi_placePerm`](../../../Derivatives/Field/PrimeDecomposition.lean/04-apply_Phi_eq_Phi_placePerm.md#frag-883345ac) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`norm_pow_sub_conj_partner_le`](../../../Derivatives/FormalGroup/ThetaProducts.lean/07-norm_pow_sub_conj_partner_le.md#frag-c30514cc) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`exists_smul_eq_or_star`](../../../Derivatives/Field/PrimeDecomposition.lean/46-exists_smul_eq_or_star.md#frag-da949d53) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`dvd_letterEmbedding_sub_pow`](../../../UpperBound/Divisibility/MarkOperator.lean/10-dvd_letterEmbedding_sub_pow.md#frag-ec3f5def) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
 - [`inducedPlace_mul`, `inducedPlace_neg_pow_mul_of_odd`](../../../UpperBound/Divisibility/MarkedPrimes.lean/12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-f242d264) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`sum_dualVector_mul_conj`](../../../Derivatives/Vacuum/ShortVectors.lean/17-sum_dualVector_mul_conj.md#frag-c75782b4) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`map_galOfPlaceInt_zetaInt_inj`](../../../Derivatives/Field/PrimeDecomposition.lean/37-map_galOfPlaceInt_zetaInt_inj.md#frag-0d3b77f4) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`ne_two_of_not_dvd_q₁`](../../../Derivatives/Field/PrimeDecomposition.lean/34-ne_two_of_not_dvd_q1-and-1-more.md#frag-1541d106) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`one_lt_q₁`](../../../Derivatives/Vacuum/ShortVectors.lean/22-exists_pow_add_conj_pow_eq_intCast-and-1-more.md#frag-5db22977) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`natCast_eq_neg_one_of_star_eq`](../../../Derivatives/Field/PrimeDecomposition.lean/52-natCast_eq_neg_one_of_star_eq.md#frag-6fe7f89f) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`Parameters.exists_large_isSparse`](../Existence.lean/07-Parameters.exists_large_isSparse.md#frag-a4706a87) · `src/New/Reduction/Data/Existence.lean`
 - [`exists_unit_mul_zetaInt_sub_real`](../../../Derivatives/Field/PrimeDecomposition.lean/18-exists_unit_mul_zetaInt_sub_real.md#frag-c72c3f16) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`IsExceptional.m_dvd_orderOf`](../../../UpperBound/Divisibility/MarkedPrimes.lean/09-IsExceptional.m_dvd_orderOf.md#frag-e89ca058) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`ne_two_of_not_dvd_q₁`](../../../Derivatives/Field/PrimeDecomposition.lean/34-ne_two_of_not_dvd_q1-and-1-more.md#frag-1541d106) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`natCast_eq_neg_one_of_star_eq`](../../../Derivatives/Field/PrimeDecomposition.lean/52-natCast_eq_neg_one_of_star_eq.md#frag-6fe7f89f) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`one_lt_q₁`](../../../Derivatives/Vacuum/ShortVectors.lean/22-exists_pow_add_conj_pow_eq_intCast-and-1-more.md#frag-5db22977) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`Parameters.exists_large_isSparse`](../Existence.lean/07-Parameters.exists_large_isSparse.md#frag-a4706a87) · `src/New/Reduction/Data/Existence.lean`
 - [`two_pow_le`](../Existence.lean/29-one_le-and-5-more.md#frag-fa6cc973) · `src/New/Reduction/Data/Existence.lean`
+- [`IsExceptional.m_dvd_orderOf`](../../../UpperBound/Divisibility/MarkedPrimes.lean/09-IsExceptional.m_dvd_orderOf.md#frag-e89ca058) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`map_galOfPlaceInt_eq_pow_iff_eq_frobElem_pow`](../../../Derivatives/Field/PrimeDecomposition.lean/38-map_galOfPlaceInt_eq_pow_iff_eq_frobElem_pow.md#frag-7907a5e8) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`IsNearPair.partner_eq`](../../../Derivatives/Sharpness/NearPairs.lean/06-IsNearPair.ne_d-and-6-more.md#frag-faaafdc2) · `src/New/Derivatives/Sharpness/NearPairs.lean`
 - [`placeOfInt_mul_mem_aPlaces_iff`](../../../UpperBound/Divisibility/JetExponent.lean/05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-9cdd5e2a) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 - [`exists_orbit_of_mem_aPlaces`](../../../UpperBound/Divisibility/MarkOperator.lean/04-exists_orbit_of_mem_aPlaces.md#frag-a308fa67) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
-- [`IsNearPair.partner_eq`](../../../Derivatives/Sharpness/NearPairs.lean/06-IsNearPair.ne_d-and-6-more.md#frag-faaafdc2) · `src/New/Derivatives/Sharpness/NearPairs.lean`
 <!-- /frag:links -->
 
 <a id="frag-50336869"></a>

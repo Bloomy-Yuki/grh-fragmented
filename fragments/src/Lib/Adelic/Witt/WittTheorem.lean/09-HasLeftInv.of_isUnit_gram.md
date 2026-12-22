@@ -45,7 +45,7 @@ content_hash: 717157cb4f45
 ## 1 · `HasLeftInv.of_isUnit_gram` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=07145ada6bde noted=07145ada6bde -->

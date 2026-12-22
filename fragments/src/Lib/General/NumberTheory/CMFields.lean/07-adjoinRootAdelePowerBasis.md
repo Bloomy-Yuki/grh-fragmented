@@ -48,7 +48,7 @@ content_hash: 4f3582613913
 ## 1 · `adjoinRootAdelePowerBasis` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0849ba70be1f noted=0849ba70be1f -->

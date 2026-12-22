@@ -46,8 +46,8 @@ content_hash: cbdd3973f32b
 
 **Used by:**
 - [`hodgeTateMap_symbolClass`](../../PointClass/ProjectiveNonvanishing.lean/07-hodgeTateMap_symbolClass.md#frag-26af07b5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`hodgeTateMap_map`](../../../PadicComparison/HodgeTate/Map.lean/20-hodgeTateMap_map.md#frag-c7b36a58) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`restrictToPairs_map`](../../../PadicComparison/HodgeTate/Map.lean/19-restrictToPairs_map.md#frag-edbd32cb) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`hodgeTateMap_map`](../../../PadicComparison/HodgeTate/Map.lean/20-hodgeTateMap_map.md#frag-c7b36a58) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-3bee3e64"></a>

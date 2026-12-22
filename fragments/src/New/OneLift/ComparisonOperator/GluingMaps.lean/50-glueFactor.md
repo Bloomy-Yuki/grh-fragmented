@@ -43,16 +43,16 @@ content_hash: b943b6cefde7
 - [`firstFactorScale`](17-firstFactorScale.md#frag-be822ea9)
 
 **Used by:**
-- [`twistFactor_mul_inner_adjoint_glue`](52-twistFactor_mul_inner_adjoint_glue.md#frag-24ba99e7)
-- [`inner_periodLift`](54-inner_periodLift-and-1-more.md#frag-666aac7f)
 - [`glueFactor_ne_zero`](51-glueFactor_ne_zero.md#frag-bf2dfed0)
+- [`twistFactor_mul_inner_adjoint_glue`](52-twistFactor_mul_inner_adjoint_glue.md#frag-a15b9c10)
+- [`inner_periodLift`](54-inner_periodLift-and-1-more.md#frag-666aac7f)
 <!-- /frag:links -->
 
 <a id="frag-6a0179f0"></a>
 ## 1 · `glueFactor` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1dd225057dba noted=1dd225057dba -->

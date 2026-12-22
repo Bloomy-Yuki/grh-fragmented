@@ -42,16 +42,16 @@ content_hash: 3032f85443b0
 - [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`exists_card_cocycles_le`](21-exists_card_cocycles_le.md#frag-0b7593da)
-- [`exists_splitPlaces_forall_exists_mem_relations`](20-exists_splitPlaces_forall_exists_mem_relations.md#frag-1250c8f2)
 - [`avoids_one`](19-avoids_one.md#frag-aa834ba3)
+- [`exists_splitPlaces_forall_exists_mem_relations`](20-exists_splitPlaces_forall_exists_mem_relations.md#frag-1250c8f2)
+- [`exists_card_cocycles_le`](21-exists_card_cocycles_le.md#frag-0b7593da)
 <!-- /frag:links -->
 
 <a id="frag-cea3398c"></a>
 ## 1 · `Avoids` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bff7d442e33c noted=bff7d442e33c -->

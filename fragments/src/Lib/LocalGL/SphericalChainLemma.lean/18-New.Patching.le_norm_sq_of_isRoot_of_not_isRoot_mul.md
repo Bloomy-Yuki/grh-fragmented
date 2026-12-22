@@ -37,6 +37,7 @@ content_hash: c762e0c2a810
 **Source:** [`src/Lib/LocalGL/SphericalChainLemma.lean` L550–559](../../../../../src/Lib/LocalGL/SphericalChainLemma.lean#L550-L559) · **File overview:** [SphericalChainLemma.lean](README.md)
 
 **Depends on:**
+- [`IsUnitary`](../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`localIntGL`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`heckePoly`](../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-637e9040) · `src/Lib/GaloisRep/Main/Defs.lean`
@@ -53,7 +54,7 @@ content_hash: c762e0c2a810
 ## 1 · `New.Patching.le_norm_sq_of_isRoot_of_not_isRoot_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=beb7e9050787 noted=beb7e9050787 -->
@@ -69,7 +70,7 @@ lemma New.Patching.le_norm_sq_of_isRoot_of_not_isRoot_mul (hB : IsUnitary ρ.ρ 
   obtain ⟨h_bound, -⟩ := chain_lemma hB hx hx_ne hP_eq ht (v_uniformizer w)
   exact h_bound c hc hqc
 ```
-<sub>`frag:8dff121a` · L550–559 · uses [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`heckePoly`](../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-637e9040), [`FinPlace.q`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`heckeGL`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce), [`New.Patching.chain_lemma`](17-New.Patching.chain_lemma.md#frag-3e22e71b), [`v_uniformizer`](../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87)</sub>
+<sub>`frag:8dff121a` · L550–559 · uses [`IsUnitary`](../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c), [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`heckePoly`](../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-637e9040), [`FinPlace.q`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`heckeGL`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce), [`New.Patching.chain_lemma`](17-New.Patching.chain_lemma.md#frag-3e22e71b), [`v_uniformizer`](../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

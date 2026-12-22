@@ -41,25 +41,25 @@ content_hash: de1c1a4b9a20
 - [`reprMap`](03-H-and-9-more.md#frag-2e386cb7)
 
 **Used by:**
-- [`placesFiniteOn`](../../ProperBaseChange/PlaceSpace.lean/19-placesFiniteOn.md#frag-2e4e7c49) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
-- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
-- [`isZeroLocusFamily_zeroPoints`](../ProperFunctors.lean/14-isZeroLocusFamily_zeroPoints.md#frag-51f07951) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre`](../../ProperBaseChange/Theorem.lean/16-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre.md#frag-54c9d7d6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killingPlaces`](../../ProperBaseChange/Theorem.lean/14-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killin.md#frag-572099a9) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`New.Variety.IsProperOver.proper_base_change`](../../ProperBaseChange/Theorem.lean/17-New.Variety.IsProperOver.proper_base_change.md#frag-617e4824) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`isRelAffine_zeroPoints`, `baseChangeOf.ext`](../FilteredLimits.lean/22-isRelAffine_zeroPoints-and-2-more.md#frag-93e3a41c) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`isZeroLocusFamily_zeroPoints`](../ProperFunctors.lean/14-isZeroLocusFamily_zeroPoints.md#frag-51f07951) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`placesFiniteOn`](../../ProperBaseChange/PlaceSpace.lean/19-placesFiniteOn.md#frag-2e4e7c49) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killingPlaces`](../../ProperBaseChange/Theorem.lean/14-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killin.md#frag-eef4c971) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre`](../../ProperBaseChange/Theorem.lean/16-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre.md#frag-54c9d7d6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.IsProperOver.proper_base_change`](../../ProperBaseChange/Theorem.lean/17-New.Variety.IsProperOver.proper_base_change.md#frag-9d2d7930) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`IsProperOver.injective_map_residue`](../../ProperBaseChange/Theorem.lean/19-IsProperOver.injective_map_residue.md#frag-c1c80480) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`IsProperOver.isOpen_zero_set_and_eq_zero`](../../ProperBaseChange/Theorem.lean/25-IsProperOver.isOpen_zero_set_and_eq_zero.md#frag-049c407d) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`IsRelAffine.hasCohomDenseImage_of_lifts`](../ProperFunctors.lean/18-IsRelAffine.hasCohomDenseImage_of_lifts.md#frag-1947bfe0) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`map_unitPoints_ι_eq_zero_of_forall_dvd`, `unitPoints_singleton_le_of_forall_dvd`](../../ProperBaseChange/Theorem.lean/21-unitPoints_singleton_le_of_forall_dvd-and-1-more.md#frag-27bf7171) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 - [`unitPoints_le_range_reprMap`](../FilteredLimits.lean/20-IsRelAffine.baseChange-and-2-more.md#frag-5f665a15) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
-- [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](../../ProperBaseChange/Theorem.lean/24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-973e6988) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`map_unitPoints_ι_add_eq_zero`](../../ProperBaseChange/Theorem.lean/22-map_unitPoints_-_add_eq_zero.md#frag-98b87f44) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`IsRelAffine.hasCohomDenseImage_of_lifts`](../ProperFunctors.lean/18-IsRelAffine.hasCohomDenseImage_of_lifts.md#frag-1947bfe0) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`unitPoints_singleton_le_of_forall_dvd`, `map_unitPoints_ι_eq_zero_of_forall_dvd`](../../ProperBaseChange/Theorem.lean/21-unitPoints_singleton_le_of_forall_dvd-and-1-more.md#frag-2a96adc6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`map_unitPoints_ι_add_eq_zero`](../../ProperBaseChange/Theorem.lean/22-map_unitPoints_-_add_eq_zero.md#frag-c21a94f4) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`unitVanishingIdeal`](../../ProperBaseChange/Theorem.lean/23-unitVanishingIdeal.md#frag-effd8e6d) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`botLocusBaseChange`](../../ProperBaseChange/Theorem.lean/30-botLocusBaseChange.md#frag-02a7eb41) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](../../ProperBaseChange/Theorem.lean/24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-c4bfad3b) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`IsProperOver.isOpen_zero_set_and_eq_zero`](../../ProperBaseChange/Theorem.lean/25-IsProperOver.isOpen_zero_set_and_eq_zero.md#frag-049c407d) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`geomPoints`](../EllAdicCohomology.lean/04-geomPoints.md#frag-40e2ced2) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 - [`baseChangeTransition`](../FilteredLimits.lean/27-baseChangeFunctor-and-1-more.md#frag-14e02f11) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`IsProperOver.isTestCohomEquiv_field_extension`](../../ProperBaseChange/Theorem.lean/20-IsProperOver.isTestCohomEquiv_field_extension.md#frag-4025c804) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`geomPoints`](../EllAdicCohomology.lean/04-geomPoints.md#frag-40e2ced2) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
+- [`botLocusBaseChange`](../../ProperBaseChange/Theorem.lean/30-botLocusBaseChange.md#frag-02a7eb41) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`isProperOver_botLocusBaseChange`](../../ProperBaseChange/Theorem.lean/31-isProperOver_botLocusBaseChange.md#frag-6a971da8) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`IdealFamily.isDetectedAtPoints_of_proper`](../../ProperBaseChange/Theorem.lean/32-IdealFamily.isDetectedAtPoints_of_proper.md#frag-bf682a54) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->

@@ -45,8 +45,8 @@ content_hash: 5711284574ac
 - [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
-- [`injective_apply_heisenbergOp`](38-injective_apply_heisenbergOp.md#frag-0a400d5b)
 - [`exists_eq_apply_smul`](36-exists_eq_apply_smul.md#frag-91dd599f)
+- [`injective_apply_heisenbergOp`](38-injective_apply_heisenbergOp.md#frag-0a400d5b)
 <!-- /frag:links -->
 
 <a id="frag-67ecde00"></a>

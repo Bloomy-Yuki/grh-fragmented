@@ -38,17 +38,17 @@ content_hash: 0b14d3a646ba
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`LValueData.blockMass_eq_blockMeanSquare_div`](18-LValueData.blockMass_eq_blockMeanSquare_div.md#frag-e197cd46)
 - [`LValueData.isSharp_blockDatum`](19-LValueData.isSharp_blockDatum.md#frag-3c8ee485)
-- [`LValueData.blockMass_eq_blockMeanSquare_div`](18-LValueData.blockMass_eq_blockMeanSquare_div.md#frag-7a8f20e4)
+- [`LValueData.blockMeanSquare_mul_relIndex_mul_prod_eq_pow`](20-LValueData.blockMeanSquare_mul_relIndex_mul_prod_eq_pow.md#frag-f24357b7)
 - [`LValueData.inner_thetaLift_constForm_self`](22-LValueData.inner_thetaLift_constForm_self.md#frag-9ee465f1)
-- [`LValueData.blockMeanSquare_mul_relIndex_mul_prod_eq_pow`](20-LValueData.blockMeanSquare_mul_relIndex_mul_prod_eq_pow.md#frag-efb1b95c)
 <!-- /frag:links -->
 
 <a id="frag-4d319a59"></a>
 ## 1 · `LValueData.blockMeanSquare` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dd8ee12c032b noted=dd8ee12c032b -->

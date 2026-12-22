@@ -30,7 +30,7 @@
 | 18 | [`goodProjTranslate_mem_integralForms`](18-goodProjTranslate_mem_integralForms.md) | lemma | 519–547 | — | — | ⬜ | *not described yet* |
 | 19 | [`normSqAt_goodProjTranslate_le`](19-normSqAt_goodProjTranslate_le.md) | lemma | 550–597 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PrimeSums.lean](../../../Reduction/PrimeSums.lean/README.md) · [FillingAdmissible.lean](../../../Spanning/Unfolding/FillingAdmissible.lean/README.md) · [ChainDatumExpansion.lean](../../Divisibility/ChainDatumExpansion.lean/README.md) · [RowChain.lean](../../Objects/RowChain.lean/README.md) · [Estimates.lean](../Estimates.lean/README.md)
+**Uses files:** [`src/New/Reduction/PrimeSums.lean`](../../../Reduction/PrimeSums.lean/README.md) · [`src/New/Spanning/Unfolding/FillingAdmissible.lean`](../../../Spanning/Unfolding/FillingAdmissible.lean/README.md) · [`src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`](../../Divisibility/ChainDatumExpansion.lean/README.md) · [`src/New/UpperBound/Objects/RowChain.lean`](../../Objects/RowChain.lean/README.md) · [`src/New/UpperBound/Size/Estimates.lean`](../Estimates.lean/README.md)
 
-**Used by files:** [LongForms.lean](../../../Determinant/Twist/LongForms.lean/README.md) · [ShortAndEnough.lean](../../../Reduction/ShortAndEnough.lean/README.md)
+**Used by files:** [`src/New/Determinant/Twist/LongForms.lean`](../../../Determinant/Twist/LongForms.lean/README.md) · [`src/New/Reduction/ShortAndEnough.lean`](../../../Reduction/ShortAndEnough.lean/README.md)
 <!-- /frag:index -->

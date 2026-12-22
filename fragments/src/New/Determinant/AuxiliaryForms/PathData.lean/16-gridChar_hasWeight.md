@@ -42,22 +42,22 @@ content_hash: 61b07e559699
 - [`hasWeight_liftChar`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-5465bcc9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
-- [`gridChar_hasWeight_lastPathDetExp`](../LastPath.lean/26-gridChar_hasWeight_lastPathDetExp.md#frag-083e0905) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`isEdgeFamily_triangleKernel`](../../Chain/TriangleLifts.lean/32-isEdgeFamily_triangleKernel-and-1-more.md#frag-18b31996) · `src/New/Determinant/Chain/TriangleLifts.lean`
-- [`gridChar_det`](25-gridChar_det.md#frag-23f85d72)
-- [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](../LastPath.lean/36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-25f1e4a0) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`isEdgeFamily_grid_succ_right`](18-isEdgeFamily_grid_succ_right.md#frag-2862d1e6)
-- [`isEdgeFamily_grid_succ_left`](17-isEdgeFamily_grid_succ_left.md#frag-7f62d0a1)
-- [`exists_triangleRep_triangleLift_eq_smul`](../../Chain/TriangleLifts.lean/20-exists_triangleRep_triangleLift_eq_smul.md#frag-958b4e6b) · `src/New/Determinant/Chain/TriangleLifts.lean`
-- [`lastPathKernel`](../LastPath.lean/27-lastPathKernel-and-4-more.md#frag-b43f6e87) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`gridChar_detFin_eq_one`](../FirstPath.lean/02-gridChar_detFin_eq_one.md#frag-e84a8a24) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`gridChar_hasWeight_lastPathDetExp`](../LastPath.lean/26-gridChar_hasWeight_lastPathDetExp.md#frag-083e0905) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`lastPathKernel`](../LastPath.lean/27-lastPathKernel-and-4-more.md#frag-b43f6e87) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](../LastPath.lean/36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-25f1e4a0) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`isEdgeFamily_grid_succ_left`](17-isEdgeFamily_grid_succ_left.md#frag-7f62d0a1)
+- [`isEdgeFamily_grid_succ_right`](18-isEdgeFamily_grid_succ_right.md#frag-2862d1e6)
+- [`gridChar_det`](25-gridChar_det.md#frag-23f85d72)
+- [`exists_triangleRep_triangleLift_eq_smul`](../../Chain/TriangleLifts.lean/20-exists_triangleRep_triangleLift_eq_smul.md#frag-958b4e6b) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`isEdgeFamily_triangleKernel`](../../Chain/TriangleLifts.lean/32-isEdgeFamily_triangleKernel-and-1-more.md#frag-18b31996) · `src/New/Determinant/Chain/TriangleLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-1ded8c49"></a>
 ## 1 · `gridChar_hasWeight` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9d55c0340727 noted=9d55c0340727 -->

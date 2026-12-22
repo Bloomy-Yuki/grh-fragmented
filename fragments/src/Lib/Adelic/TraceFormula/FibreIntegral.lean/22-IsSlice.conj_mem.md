@@ -46,7 +46,7 @@ content_hash: 8eac1b9a7222
 ## 1 · `IsSlice.conj_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=633fe1c0dae2 noted=633fe1c0dae2 -->

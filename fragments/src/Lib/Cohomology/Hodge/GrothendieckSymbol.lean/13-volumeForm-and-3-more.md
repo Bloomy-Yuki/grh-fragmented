@@ -56,25 +56,25 @@ content_hash: f66c03a79359
 - [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`snocRel.exists_detTensor_boundary_eq`](34-snocRel.exists_detTensor_boundary_eq.md#frag-15727459)
-- [`symbolClass_succ`](35-symbolClass_succ.md#frag-490ceaeb)
 - [`smul_grothendieckSymbol_eq_fractionClass`](18-smul_grothendieckSymbol_eq_fractionClass.md#frag-5322a0ce)
-- [`snocRel.detTensor`](33-snocRel.detTensor.md#frag-a4cac604)
 - [`symbolClass_one`](23-symbolClass_one.md#frag-dc6946d4)
-- [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-0058d610) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`IsInducedByCoords.map_symbolClass`](21-IsInducedByCoords.map_symbolClass.md#frag-077bc558)
+- [`snocRel.detTensor`](33-snocRel.detTensor.md#frag-a4cac604)
+- [`snocRel.exists_detTensor_boundary_eq`](34-snocRel.exists_detTensor_boundary_eq.md#frag-b2c86dd7)
+- [`symbolClass_succ`](35-symbolClass_succ.md#frag-490ceaeb)
 - [`exists_isLocalSymbol_of_charts_near_diagonal`](../DiagonalClass.lean/06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-50b9f275) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
-- [`IsLocalSymbol`](41-IsLocalSymbol.md#frag-69558345)
-- [`map_cup_symbolClass_eq_map_symbolClass`](36-map_cup_symbolClass_eq_map_symbolClass.md#frag-7314dcdb)
-- [`symbolClass_transformation`](22-symbolClass_transformation.md#frag-7a9d2c90)
-- [`EtaleChart.symbolClass_eq_of_cutsOutLocus`](38-EtaleChart.symbolClass_eq_of_cutsOutLocus.md#frag-7cf60f5f)
-- [`hodgeTateMap_symbolClass`](../../PointClass/ProjectiveNonvanishing.lean/07-hodgeTateMap_symbolClass.md#frag-9687f2db) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`symbolClass_baseChange`](../FixedPointFormula.lean/12-symbolClass_baseChange.md#frag-9f53c1e3) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-0058d610) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`grothendieckSymbol`](15-grothendieckSymbol.md#frag-e5444f64)
-- [`fractionClass_smul_eq_zero`](19-fractionClass_smul_eq_zero.md#frag-addfe09b)
+- [`IsInducedByCoords.map_symbolClass`](21-IsInducedByCoords.map_symbolClass.md#frag-077bc558)
+- [`symbolClass_transformation`](22-symbolClass_transformation.md#frag-7a9d2c90)
+- [`map_cup_symbolClass_eq_map_symbolClass`](36-map_cup_symbolClass_eq_map_symbolClass.md#frag-7314dcdb)
+- [`EtaleChart.symbolClass_eq_of_cutsOutLocus`](38-EtaleChart.symbolClass_eq_of_cutsOutLocus.md#frag-7cf60f5f)
+- [`IsLocalSymbol`](41-IsLocalSymbol.md#frag-69558345)
+- [`hodgeTateMap_symbolClass`](../../PointClass/ProjectiveNonvanishing.lean/07-hodgeTateMap_symbolClass.md#frag-9687f2db) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`someUnitLocus_le_unimodularLocus`](14-someUnitLocus_le_unimodularLocus.md#frag-b33cc5c6)
-- [`fractionClass`](17-formOfExteriorPower-and-1-more.md#frag-b9ae5d21)
 - [`exists_jouanolouRel_of_le_unimodularLocus`](16-exists_jouanolouRel_of_le_unimodularLocus.md#frag-cf29c600)
+- [`fractionClass`](17-formOfExteriorPower-and-1-more.md#frag-b9ae5d21)
+- [`fractionClass_smul_eq_zero`](19-fractionClass_smul_eq_zero.md#frag-df4ad335)
 - [`grothendieckSymbol_transformation`](20-grothendieckSymbol_transformation.md#frag-f3f06fcc)
 <!-- /frag:links -->
 

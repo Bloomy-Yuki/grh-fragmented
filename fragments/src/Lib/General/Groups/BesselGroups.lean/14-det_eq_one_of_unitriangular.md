@@ -38,27 +38,27 @@ content_hash: 8c2dacfce4ce
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_measurePreserving_freeEntries`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/06-exists_measurePreserving_freeEntries.md#frag-12ffffff) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 - [`Core.two_pow_sq_le_encard_profileBases`](../../../Adelic/Reduction/FiniteVolume.lean/18-Core.two_pow_sq_le_encard_profileBases.md#frag-2dc314de) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
-- [`unitriangularEquiv`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/06-unitriangularEquiv.md#frag-36d8402b) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
-- [`det_eq_one_of_hasDegreeGe_one`](../../../Weil/Periods/ConstantTerm.lean/04-det_ratCoordMatrix-and-2-more.md#frag-3e1a47ad) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`leadingMinor_submatrix_mul_of_mem_partialUnitriangularGroup`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/35-leadingMinor_submatrix_mul_of_mem_partialUnitriangularGroup.md#frag-437a0357) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
-- [`IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/16-IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset.md#frag-46a51622) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 - [`liftUnitriangular`](../../../DiscreteSeries/Bessel/Basic.lean/20-liftUnitriangular.md#frag-72214c26) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
-- [`det_firstEntry_reduceGL_eq_one_of_mem_proIwahori`](../../../../New/Congruences/FirstOrder/OnePrime.lean/31-det_firstEntry_reduceGL_eq_one_of_mem_proIwahori.md#frag-7aad5461) · `src/New/Congruences/FirstOrder/OnePrime.lean`
-- [`zeroTerm_omega_of_inclMatrix`](../../../Weil/Periods/ConstantTerm.lean/08-zeroTerm_omega_of_inclMatrix.md#frag-8362d0f2) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`exists_measurePreserving_freeEntries`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/06-exists_measurePreserving_freeEntries.md#frag-12ffffff) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`leadingMinor_submatrix_mul_of_mem_partialUnitriangularGroup`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/35-leadingMinor_submatrix_mul_of_mem_partialUnitriangularGroup.md#frag-437a0357) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`exists_proIwahori_coe_eq_of_residue_unitriangular`](../../../LocalGL/Iwahori/ParahoricStructure.lean/16-exists_proIwahori_coe_eq_of_residue_unitriangular.md#frag-8fea3cd5) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`exists_unitriangular_mul_map_mem_matrix`](../../../Weil/Periods/BesselIntegral.lean/03-exists_unitriangular_mul_map_mem_matrix.md#frag-9afd48ab) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`norm_coeff_le_norm_sum_frameVector`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/07-norm_coeff_le_norm_sum_frameVector.md#frag-dca15b4e) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
-- [`head_prod_mul_dual_mem_ofSize`](../../../../New/Spanning/Frames/TwoGauges.lean/06-head_prod_mul_dual_mem_ofSize.md#frag-f8ccea07) · `src/New/Spanning/Frames/TwoGauges.lean`
+- [`det_eq_one_of_hasDegreeGe_one`](../../../Weil/Periods/ConstantTerm.lean/04-det_ratCoordMatrix-and-2-more.md#frag-3e1a47ad) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`zeroTerm_omega_of_inclMatrix`](../../../Weil/Periods/ConstantTerm.lean/08-zeroTerm_omega_of_inclMatrix.md#frag-8362d0f2) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`det_firstEntry_reduceGL_eq_one_of_mem_proIwahori`](../../../../New/Congruences/FirstOrder/OnePrime.lean/31-det_firstEntry_reduceGL_eq_one_of_mem_proIwahori.md#frag-7aad5461) · `src/New/Congruences/FirstOrder/OnePrime.lean`
 - [`New.inv_apply_eStar_eq_sum_frameVector`](../../../../New/Spanning/Bessel/OpenCellBound.lean/06-New.inv_apply_eStar_eq_sum_frameVector.md#frag-f9a42cf1) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`head_prod_mul_dual_mem_ofSize`](../../../../New/Spanning/Frames/TwoGauges.lean/06-head_prod_mul_dual_mem_ofSize.md#frag-f8ccea07) · `src/New/Spanning/Frames/TwoGauges.lean`
+- [`norm_coeff_le_norm_sum_frameVector`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/07-norm_coeff_le_norm_sum_frameVector.md#frag-dca15b4e) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`unitriangularEquiv`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/06-unitriangularEquiv.md#frag-36d8402b) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
+- [`IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/16-IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset.md#frag-46a51622) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-223aa65f"></a>
 ## 1 · `det_eq_one_of_unitriangular` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3bef9cdc9bb7 noted=3bef9cdc9bb7 -->

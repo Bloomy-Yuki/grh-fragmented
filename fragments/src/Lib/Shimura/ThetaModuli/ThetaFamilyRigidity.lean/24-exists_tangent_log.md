@@ -49,7 +49,7 @@ content_hash: 76a0a93ce401
 ## 1 · `exists_tangent_log` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3bb848e7c8df noted=3bb848e7c8df -->

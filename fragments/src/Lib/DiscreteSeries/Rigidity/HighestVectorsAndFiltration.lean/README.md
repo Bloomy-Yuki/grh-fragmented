@@ -38,7 +38,7 @@
 | 26 | [`IsUnitaryRep.form_apply_eq_form_inv_apply`](26-IsUnitaryRep.form_apply_eq_form_inv_apply.md) | theorem | 945–949 | — | — | ⬜ | *not described yet* |
 | 27 | [`IsDerivedAction.form_E_eq_sign_mul`](27-IsDerivedAction.form_E_eq_sign_mul.md) | theorem | 952–983 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HighestVectorExtension.lean](../../Holomorphic/HighestVectorExtension.lean/README.md) · [Eigenvalues.lean](../../../General/LinearAlgebra/Eigenvalues.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`](../../Holomorphic/HighestVectorExtension.lean/README.md) · [`src/Lib/General/LinearAlgebra/Eigenvalues.lean`](../../../General/LinearAlgebra/Eigenvalues.lean/README.md)
 
-**Used by files:** [SquareIntegrability.lean](../../FlenstedJensen/SquareIntegrability.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`](../../FlenstedJensen/SquareIntegrability.lean/README.md)
 <!-- /frag:index -->

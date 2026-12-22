@@ -44,22 +44,22 @@ content_hash: a5dee1e0a281
 
 **Used by:**
 - [`ofSplitPlace_conj_eq_mul`](../../TraceFormula/CoprimeFactors.lean/31-ofSplitPlace_conj_eq_mul.md#frag-144a1b90) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`pairWeil_basicCosetRep_inv`](../../../Weil/Unramified/HeckeTransfer.lean/14-pairWeil_basicCosetRep_inv.md#frag-251c9dfb) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`atPlace_ofSplitPlaces`](../ComponentsAndBlockSums.lean/18-atPlace_ofSplitPlaces.md#frag-3f6c1366) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
-- [`conj_mem_blockLocus_iff`](../../TraceFormula/CoprimeFactors.lean/36-conj_mem_blockLocus_iff.md#frag-43acfb9a) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`pairWeil_transposeGL_basicCosetRep`](../../../Weil/Unramified/HeckeTransfer.lean/13-pairWeil_transposeGL_basicCosetRep.md#frag-7dd6300b) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`evalAt_conjAtSplit`](../../../Shimura/HeckeTower/Model.lean/04-conjAtSplit_unitary-and-4-more.md#frag-8a9b174c) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`exists_atPlace_eq`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/43-exists_atPlace_eq.md#frag-a550fb7e) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`semiconjBy_aeval_atPlace_conj`](../../TraceFormula/CoprimeFactors.lean/35-semiconjBy_aeval_atPlace_conj.md#frag-aa51ed46) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`conj_mem_blockLocus_iff`](../../TraceFormula/CoprimeFactors.lean/36-conj_mem_blockLocus_iff.md#frag-43acfb9a) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
 - [`mem_levelSpace_cutLevel_iff`](../../TraceFormula/LevelCut.lean/08-mem_levelSpace_cutLevel_iff.md#frag-d8c97494) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`atPlace_ofSplitPlaces`](../ComponentsAndBlockSums.lean/18-atPlace_ofSplitPlaces.md#frag-3f6c1366) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`reduceFamily_ofSplitPlace`](../CongruenceLevels.lean/25-reduceFamily_ofSplitPlace.md#frag-e979c911) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`evalAt_conjAtSplit`](../../../Shimura/HeckeTower/Model.lean/04-conjAtSplit_unitary-and-4-more.md#frag-8a9b174c) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`pairWeil_transposeGL_basicCosetRep`](../../../Weil/Unramified/HeckeTransfer.lean/13-pairWeil_transposeGL_basicCosetRep.md#frag-7dd6300b) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`pairWeil_basicCosetRep_inv`](../../../Weil/Unramified/HeckeTransfer.lean/14-pairWeil_basicCosetRep_inv.md#frag-251c9dfb) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`exists_atPlace_eq`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/43-exists_atPlace_eq.md#frag-a550fb7e) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 <!-- /frag:links -->
 
 <a id="frag-f97cb341"></a>
 ## 1 · `atPlace_ofSplitPlace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b04493cc7e5c noted=b04493cc7e5c -->

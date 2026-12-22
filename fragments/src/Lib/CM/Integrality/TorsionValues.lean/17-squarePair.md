@@ -40,25 +40,25 @@ content_hash: d5aad1fd19ad
 - [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
+- [`squarePair_snd`](../IntegralSections.lean/14-squarePair_snd.md#frag-92f179c1) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`norm_det_squarePair_halvingPoint`](../IntegralSections.lean/17-norm_det_squarePair_halvingPoint.md#frag-5e777d22) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`norm_torsionValue_theta_halvingPoint`](../IntegralSections.lean/18-norm_torsionValue_theta_halvingPoint.md#frag-87fd3c80) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`norm_torsionValue_sigma_halvingPoint`](../IntegralSections.lean/19-norm_torsionValue_sigma_halvingPoint.md#frag-67ef7082) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`norm_translatedX_halvingPoint_sub`](../IntegralSections.lean/21-norm_translatedX_halvingPoint_sub.md#frag-13f1e0e2) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`norm_det_squarePair_halvingPoint`](../IntegralSections.lean/17-norm_det_squarePair_halvingPoint.md#frag-1bdc211d) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`squarePair_fst_eq_zero_iff`, `squarePair_snd_eq_zero_iff`, `squarePair_ne_zero`](18-squarePair_fst_eq_zero_iff-and-2-more.md#frag-fd185712)
+- [`norm_squarePair_add_of_mem`](19-norm_squarePair_add_of_mem.md#frag-6f500a18)
+- [`squarePair_two_mul`](22-squarePair_two_mul.md#frag-f3d3d6c8)
 - [`squarePair_two_pow_mul`](23-squarePair_two_pow_mul.md#frag-223fb4b1)
 - [`norm_squarePair_two_pow_mul`](24-norm_squarePair_two_pow_mul.md#frag-4177ded0)
-- [`norm_squarePair`](26-norm_squarePair.md#frag-49c734eb)
-- [`norm_torsionValue_sigma_halvingPoint`](../IntegralSections.lean/19-norm_torsionValue_sigma_halvingPoint.md#frag-67ef7082) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`norm_squarePair_add_of_mem`](19-norm_squarePair_add_of_mem.md#frag-6f500a18)
-- [`squarePair_snd_eq_zero_iff`, `squarePair_ne_zero`, `squarePair_fst_eq_zero_iff`](18-squarePair_fst_eq_zero_iff-and-2-more.md#frag-74e9d120)
+- [`norm_squarePair`](26-norm_squarePair.md#frag-8370cfa3)
 - [`max_norm_torsionValue`](27-max_norm_torsionValue.md#frag-7b234247)
-- [`norm_torsionValue_theta_halvingPoint`](../IntegralSections.lean/18-norm_torsionValue_theta_halvingPoint.md#frag-87fd3c80) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`squarePair_snd`](../IntegralSections.lean/14-squarePair_snd.md#frag-92f179c1) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`squarePair_two_mul`](22-squarePair_two_mul.md#frag-f3d3d6c8)
 <!-- /frag:links -->
 
 <a id="frag-898cc3d9"></a>
 ## 1 · `squarePair` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e948e5b0ffd2 noted=e948e5b0ffd2 -->

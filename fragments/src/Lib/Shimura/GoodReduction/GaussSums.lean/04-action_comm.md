@@ -38,24 +38,24 @@ content_hash: 9e2e38f5fcd0
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`isContPeriodic_poincareSeries`](20-isContPeriodic_poincareSeries.md#frag-08d1805d)
-- [`hasShiftBound_one_of_ker`](../MultiplicativeNorm.lean/20-hasShiftBound_one_of_ker.md#frag-1e82d6cb) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`action_injective`](05-action_injective.md#frag-22dbb4b9)
-- [`normShift_comp_inverse_eq`](../MultiplicativeNorm.lean/07-normShift_comp_inverse_eq.md#frag-3cea2a2f) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`isContPeriodic_poincareSeries`](20-isContPeriodic_poincareSeries.md#frag-08d1805d)
 - [`exp_mul_sub_eq_of_sub_mem`](21-exp_mul_sub_eq_of_sub_mem.md#frag-461f322d)
+- [`hasSum_poincareSeries_mulKernel`](22-hasSum_poincareSeries_mulKernel.md#frag-6cd2b427)
+- [`normShift_comp_inverse_eq`](../MultiplicativeNorm.lean/07-normShift_comp_inverse_eq.md#frag-3cea2a2f) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`sum_normShift_eq_zero`](../MultiplicativeNorm.lean/14-sum_normShift_eq_zero.md#frag-f5ad68e5) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`poincareSeries_eq_conj_poincareSeries_star`](../MultiplicativeNorm.lean/15-poincareSeries_eq_conj_poincareSeries_star.md#frag-78fc7657) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`hasShiftBound_one_of_ker`](../MultiplicativeNorm.lean/20-hasShiftBound_one_of_ker.md#frag-1e82d6cb) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`isHermitianAction_pullForm`](../MultiplicativeNorm.lean/21-isHermitianAction_pullForm.md#frag-51e3bdc7) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`hasShiftBound_of_torsionAction`](../MultiplicativeNorm.lean/22-hasShiftBound_of_torsionAction.md#frag-59c15d0c) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`hasSum_poincareSeries_mulKernel`](22-hasSum_poincareSeries_mulKernel.md#frag-6cd2b427)
-- [`poincareSeries_eq_conj_poincareSeries_star`](../MultiplicativeNorm.lean/15-poincareSeries_eq_conj_poincareSeries_star.md#frag-78fc7657) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`_root_.New.ThetaTori.hasMultiplicativeNorm_of_expanding`](../MultiplicativeNorm.lean/25-_root_.New.ThetaTori.hasMultiplicativeNorm_of_expanding.md#frag-ede4b46a) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`sum_normShift_eq_zero`](../MultiplicativeNorm.lean/14-sum_normShift_eq_zero.md#frag-f5ad68e5) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 <!-- /frag:links -->
 
 <a id="frag-bb75ce6f"></a>
 ## 1 · `action_comm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ff27c33cb8c1 noted=ff27c33cb8c1 -->

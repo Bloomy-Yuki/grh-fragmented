@@ -47,7 +47,7 @@ content_hash: 19c2326948d9
 ## 1 · `mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7376fb8ca616 noted=7376fb8ca616 -->

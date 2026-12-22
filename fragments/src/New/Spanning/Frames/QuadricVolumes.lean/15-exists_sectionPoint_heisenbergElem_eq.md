@@ -55,7 +55,7 @@ content_hash: 00fb443efeef
 ## 1 · `exists_sectionPoint_heisenbergElem_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eb832669ff74 noted=eb832669ff74 -->

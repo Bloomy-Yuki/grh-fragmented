@@ -37,15 +37,14 @@ content_hash: ea4915e07724
 
 **Depends on:**
 - [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/ClassField/Places/Ideles.lean`](../../Places/Ideles.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-a7b9ce8d"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9a6c2fb4c91b noted=9a6c2fb4c91b -->
@@ -56,10 +55,7 @@ import Lib.ClassField.Places.Ideles
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-998d13e0"></a>

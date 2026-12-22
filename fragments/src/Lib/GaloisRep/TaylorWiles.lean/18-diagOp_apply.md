@@ -43,12 +43,12 @@ content_hash: 683bc00f4130
 - [`Isotypic.iSupIndep_val`](../Main/AllRanks.lean/25-Isotypic.iSupIndep_val.md#frag-5585ca86) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 
 **Used by:**
+- [`systemAction`](21-systemAction.md#frag-4c736746)
+- [`localOperators.commute_heckeAction`](29-localOperators.commute_heckeAction.md#frag-dbf00f94)
 - [`diagOp_toSmoothForm_typeProjection`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/31-diagOp_toSmoothForm_typeProjection.md#frag-21fd62a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`heckeEigenvalues_mem_heckeAlgebra`](../../../New/Congruences/FirstOrder/TiedTraces.lean/13-heckeEigenvalues_mem_heckeAlgebra.md#frag-419a0679) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`systemAction`](21-systemAction.md#frag-4c736746)
-- [`heckeAction_mul_norm_mul_eq_zero`](../../../New/Congruences/FirstOrder/TiedTraces.lean/33-heckeAction_mul_norm_mul_eq_zero.md#frag-da9d9237) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`localOperators.commute_heckeAction`](29-localOperators.commute_heckeAction.md#frag-dbf00f94)
 - [`weightedSum_mul_heckeAction_eq_of_eigen`](../../../New/Congruences/FirstOrder/TiedTraces.lean/23-weightedSum_mul_heckeAction_eq_of_eigen.md#frag-f0662426) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`heckeAction_mul_norm_mul_eq_zero`](../../../New/Congruences/FirstOrder/TiedTraces.lean/33-heckeAction_mul_norm_mul_eq_zero.md#frag-da9d9237) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 
 <a id="frag-15e19048"></a>

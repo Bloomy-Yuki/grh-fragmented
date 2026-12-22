@@ -24,7 +24,7 @@
 | 12 | [`exists_linear_thetaLarge`](12-exists_linear_thetaLarge.md) | lemma | 245–286 | — | — | ⬜ | *not described yet* |
 | 13 | [`exists_isEquivariantLift_eq_thetaLarge_sub_smul`](13-exists_isEquivariantLift_eq_thetaLarge_sub_smul.md) | lemma | 289–371 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MatchingPartners.lean](../MatchingPartners.lean/README.md)
+**Uses files:** [`src/New/Determinant/Exchange/MatchingPartners.lean`](../MatchingPartners.lean/README.md)
 
-**Used by files:** [LargeTriple.lean](../LargeTriple.lean/README.md)
+**Used by files:** [`src/New/Determinant/Exchange/LargeTriple.lean`](../LargeTriple.lean/README.md)
 <!-- /frag:index -->

@@ -51,8 +51,8 @@ content_hash: ac35cf54476f
 - [`residueAt`](13-residueAt-and-3-more.md#frag-057a3447)
 
 **Used by:**
-- [`SplitTameChar.invOnUnits_mul_finPart_div_star_eq_one`](../TameModulus.lean/23-SplitTameChar.invOnUnits_mul_finPart_div_star_eq_one.md#frag-39cea522) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`SplitTameChar.character_detFin_eq_of_mem_stdLevel`](../TameModulus.lean/10-SplitTameChar.character_detFin_eq_of_mem_stdLevel.md#frag-62065994) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`SplitTameChar.invOnUnits_mul_finPart_div_star_eq_one`](../TameModulus.lean/23-SplitTameChar.invOnUnits_mul_finPart_div_star_eq_one.md#frag-39cea522) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 <!-- /frag:links -->
 
 <a id="frag-209962b6"></a>

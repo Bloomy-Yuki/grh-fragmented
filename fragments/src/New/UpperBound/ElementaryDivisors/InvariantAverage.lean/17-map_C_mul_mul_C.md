@@ -46,7 +46,7 @@ content_hash: f00bbc1b57e8
 ## 1 · `map_C_mul_mul_C` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3d5c97ef2940 noted=3d5c97ef2940 -->

@@ -72,8 +72,8 @@ content_hash: 1b8f0a200936
 - [`hasSum_petersson_rallisSeries`](../../UnramifiedSeries/RallisSeries.lean/11-hasSum_petersson_rallisSeries.md#frag-a11b8e57) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
 
 **Used by:**
-- [`carrierForm_ne_zero`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/11-carrierForm_ne_zero.md#frag-6e2b93cd) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`realConv_holMinorsPi_eq_zero_of_lift_eq_zero`](../../Reproduction.lean/08-realConv_holMinorsPi_eq_zero_of_lift_eq_zero.md#frag-db9a637a) · `src/Lib/SiegelWeil/Reproduction.lean`
+- [`carrierForm_ne_zero`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/11-carrierForm_ne_zero.md#frag-6e2b93cd) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-4dca16be"></a>

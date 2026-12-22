@@ -41,7 +41,7 @@
 | 29 | [`re_dotProduct_mulVec_le_of_forall_dotProduct_eq`](29-re_dotProduct_mulVec_le_of_forall_dotProduct_eq.md) | lemma | 664–692 | — | — | ⬜ | *not described yet* |
 | 30 | [`weylNormSq_mulVec_le_of_equivariant`](30-weylNormSq_mulVec_le_of_equivariant.md) | lemma | 695–760 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LeadingRows.lean](../../SchurModule/LeadingRows.lean/README.md)
+**Uses files:** [`src/Lib/GLn/SchurModule/LeadingRows.lean`](../../SchurModule/LeadingRows.lean/README.md)
 
-**Used by files:** [IntegralMap.lean](../IntegralMap.lean/README.md)
+**Used by files:** [`src/Lib/GLn/Branching/IntegralMap.lean`](../IntegralMap.lean/README.md)
 <!-- /frag:index -->

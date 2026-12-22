@@ -49,7 +49,7 @@ content_hash: 7a8309320477
 ## 1 · `TimesBNat.wangComplex` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=58378cba2771 noted=58378cba2771 -->

@@ -48,7 +48,7 @@ content_hash: d9da8ddaee89
 ## 1 · `partialAverage_empty` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8b985655ba7a noted=8b985655ba7a -->

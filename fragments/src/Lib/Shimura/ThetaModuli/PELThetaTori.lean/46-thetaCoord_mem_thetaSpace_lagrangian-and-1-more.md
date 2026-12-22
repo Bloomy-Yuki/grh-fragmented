@@ -47,8 +47,8 @@ content_hash: 0f4f97b90914
 
 **Used by:**
 - [`formSpan_eq_normBall`](55-formSpan_eq_normBall.md#frag-2fb028aa)
-- [`ThetaTori.PeriodMap.multiplier_eq_of_pullback`](../../Uniformisation/TorusModel.lean/03-ThetaTori.PeriodMap.multiplier_eq_of_pullback.md#frag-901e1811) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`thetaCoord_vector_ne_zero`](56-thetaCoord_vector_ne_zero.md#frag-f66532cb)
+- [`ThetaTori.PeriodMap.multiplier_eq_of_pullback`](../../Uniformisation/TorusModel.lean/03-ThetaTori.PeriodMap.multiplier_eq_of_pullback.md#frag-901e1811) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-9c9e8f7c"></a>

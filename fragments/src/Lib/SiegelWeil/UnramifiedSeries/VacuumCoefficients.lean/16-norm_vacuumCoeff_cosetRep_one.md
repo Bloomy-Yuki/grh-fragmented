@@ -55,7 +55,7 @@ content_hash: 537e27cf5363
 ## 1 · `norm_vacuumCoeff_cosetRep_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=66939dd77df6 noted=66939dd77df6 -->

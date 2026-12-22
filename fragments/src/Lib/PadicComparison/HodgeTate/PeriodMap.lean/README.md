@@ -17,7 +17,7 @@
 | 5 | [`exists_period_map`](05-exists_period_map.md) | lemma | 174–263 | — | — | ⬜ | *not described yet* |
 | 6 | [`New.Variety.exists_hasHodgeTateWeight`](06-New.Variety.exists_hasHodgeTateWeight.md) | lemma | 266–389 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LocalConditions.lean](../../../GaloisRep/Main/LocalConditions.lean/README.md) · [GaloisWeight.lean](../GaloisWeight.lean/README.md) · [ComparisonTheorem.lean](../../Primitive/ComparisonTheorem.lean/README.md) · [Periods.lean](../../Primitive/Periods.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/Main/LocalConditions.lean`](../../../GaloisRep/Main/LocalConditions.lean/README.md) · [`src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`](../GaloisWeight.lean/README.md) · [`src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`](../../Primitive/ComparisonTheorem.lean/README.md) · [`src/Lib/PadicComparison/Primitive/Periods.lean`](../../Primitive/Periods.lean/README.md)
 
-**Used by files:** [CrystallineFrobenius.lean](../../CrystallineFrobenius.lean/README.md)
+**Used by files:** [`src/Lib/PadicComparison/CrystallineFrobenius.lean`](../../CrystallineFrobenius.lean/README.md)
 <!-- /frag:index -->

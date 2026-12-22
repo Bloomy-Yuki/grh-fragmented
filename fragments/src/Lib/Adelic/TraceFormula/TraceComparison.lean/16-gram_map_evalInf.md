@@ -50,7 +50,7 @@ content_hash: bfa2368bd2d4
 ## 1 · `gram_map_evalInf` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=519051416897 noted=519051416897 -->

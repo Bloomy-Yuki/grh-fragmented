@@ -42,13 +42,13 @@ content_hash: 3587bba9f9a2
 - [`E_apply_E_apply`](10-map_single_mul_single-and-3-more.md#frag-448040fb)
 
 **Used by:**
-- [`New.sum_norm_sq_le_sum_re_inner_lie`](../HighestVectorsAndFiltration.lean/18-New.sum_norm_sq_le_sum_re_inner_lie.md#frag-38257b06) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`generatedModule`](17-generatedModule.md#frag-51b47024)
 - [`exists_isKHighest_inner_eq_mean_coefficient`](../../Character/MultiplicityOrbitalIntegral.lean/05-exists_isKHighest_inner_eq_mean_coefficient.md#frag-53d8f68f) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`New.casimirKValue_lowestKType_add_le`](../HighestVectorsAndFiltration.lean/16-New.casimirKValue_lowestKType_add_le.md#frag-7249ae7a) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
-- [`HCParam.IsKHighest.norm_apply_le_mul_norm`](../HighestVectorsAndFiltration.lean/14-HCParam.IsKHighest.norm_apply_le_mul_norm.md#frag-a7bda0bb) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`HCParam.IsKHighest.finite_filtration`](../HighestVectorsAndFiltration.lean/08-HCParam.IsKHighest.finite_filtration.md#frag-a9e83c81) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`HCParam.IsKHighest.norm_apply_le_mul_norm`](../HighestVectorsAndFiltration.lean/14-HCParam.IsKHighest.norm_apply_le_mul_norm.md#frag-a7bda0bb) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`New.casimirKValue_lowestKType_add_le`](../HighestVectorsAndFiltration.lean/16-New.casimirKValue_lowestKType_add_le.md#frag-7249ae7a) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`New.sum_norm_sq_le_sum_re_inner_lie`](../HighestVectorsAndFiltration.lean/18-New.sum_norm_sq_le_sum_re_inner_lie.md#frag-38257b06) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`New.exists_detecting_family`](../HighestVectorsAndFiltration.lean/21-New.exists_detecting_family.md#frag-d2b0ba5a) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`generatedModule`](17-generatedModule.md#frag-51b47024)
 <!-- /frag:links -->
 
 <a id="frag-8accc8f2"></a>

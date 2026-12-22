@@ -48,7 +48,7 @@ content_hash: d63c9c20aa0f
 ## 1 · `swap_indexSign` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bed19ff12636 noted=bed19ff12636 -->

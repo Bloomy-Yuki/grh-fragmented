@@ -51,7 +51,7 @@ content_hash: 9c5a58bf7019
 ## 1 · `alternatingSignForm_polyVec_X_pow_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=da4b4d0bfbdf noted=da4b4d0bfbdf -->

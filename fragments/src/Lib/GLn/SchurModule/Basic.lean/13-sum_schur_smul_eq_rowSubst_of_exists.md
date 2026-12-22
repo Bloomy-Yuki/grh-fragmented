@@ -41,15 +41,15 @@ content_hash: da249f77345d
 - [`schur`](12-schur.md#frag-75d0b57b)
 
 **Used by:**
-- [`sum_schur_smul_nablaBasis`](../SchurMatrix.lean/21-sum_schur_smul_nablaBasis.md#frag-35649d9a) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 - [`GL.schur_eq_of_expansion`](../SchurMatrix.lean/16-GL.schur_eq_of_expansion.md#frag-ca038c2c) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
+- [`sum_schur_smul_nablaBasis`](../SchurMatrix.lean/21-sum_schur_smul_nablaBasis.md#frag-35649d9a) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 <!-- /frag:links -->
 
 <a id="frag-5f800a01"></a>
 ## 1 · `sum_schur_smul_eq_rowSubst_of_exists` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=78e5fea6ee6c noted=78e5fea6ee6c -->

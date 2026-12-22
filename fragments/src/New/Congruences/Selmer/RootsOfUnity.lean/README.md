@@ -36,7 +36,7 @@
 | 24 | [`exists_ellVal_eval_piecewise_le_add`](24-exists_ellVal_eval_piecewise_le_add.md) | lemma | 459–507 | — | — | ⬜ | *not described yet* |
 | 25 | [`exists_rootsOfUnity_ellVal_eval_le_add`](25-exists_rootsOfUnity_ellVal_eval_le_add.md) | theorem | 510–555 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [GaussValuation.lean](../../../../Lib/General/NumberTheory/GaussValuation.lean/README.md)
+**Uses files:** [`src/Lib/General/NumberTheory/GaussValuation.lean`](../../../../Lib/General/NumberTheory/GaussValuation.lean/README.md)
 
-**Used by files:** [GeneralTheorem.lean](../GeneralTheorem.lean/README.md)
+**Used by files:** [`src/New/Congruences/Selmer/GeneralTheorem.lean`](../GeneralTheorem.lean/README.md)
 <!-- /frag:index -->

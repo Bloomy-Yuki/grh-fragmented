@@ -49,7 +49,7 @@
 | 37 | [`instance : w.asIdeal.LiesOver (w.below K).asIdeal`](37-instance-w.asIdeal.LiesOver-w.below-K-.asIdeal.md) | instance | 655–671 | — | — | ⬜ | *not described yet* |
 | 38 | [`New.FinPlace.ncard_mul_ramificationIdx_mul_inertiaDeg`](38-New.FinPlace.ncard_mul_ramificationIdx_mul_inertiaDeg.md) | lemma | 674–699 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../../../Adelic/Adeles/Basic.lean/README.md) · [ProfiniteGalois.lean](../ProfiniteGalois.lean/README.md) · [AdicCompletion.lean](../../../General/Algebra/AdicCompletion.lean/README.md) · [Topology.lean](../../../General/Topology.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Adeles/Basic.lean`](../../../Adelic/Adeles/Basic.lean/README.md) · [`src/Lib/ClassField/Places/ProfiniteGalois.lean`](../ProfiniteGalois.lean/README.md) · [`src/Lib/General/Algebra/AdicCompletion.lean`](../../../General/Algebra/AdicCompletion.lean/README.md) · [`src/Lib/General/Topology.lean`](../../../General/Topology.lean/README.md)
 
-**Used by files:** [ChowlaSelberg.lean](../../../CM/ChowlaSelberg.lean/README.md) · [LocalFields.lean](../LocalFields.lean/README.md) · [PrimeDecomposition.lean](../../../../New/Derivatives/Field/PrimeDecomposition.lean/README.md)
+**Used by files:** [`src/Lib/CM/ChowlaSelberg.lean`](../../../CM/ChowlaSelberg.lean/README.md) · [`src/Lib/ClassField/Places/LocalFields.lean`](../LocalFields.lean/README.md) · [`src/New/Derivatives/Field/PrimeDecomposition.lean`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/README.md)
 <!-- /frag:index -->

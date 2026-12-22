@@ -53,7 +53,7 @@ content_hash: e33cab67d6e9
 ## 1 · `New.Variety.ResiduePlace.extendedIdeal_le_ker_residueValue_comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=691493e93a57 noted=691493e93a57 -->

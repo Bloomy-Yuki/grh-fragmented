@@ -46,7 +46,7 @@ content_hash: 33c173fdfd2b
 ## 1 · `pow_dvd_iff_evalₐ_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c1b750d7899e noted=c1b750d7899e -->

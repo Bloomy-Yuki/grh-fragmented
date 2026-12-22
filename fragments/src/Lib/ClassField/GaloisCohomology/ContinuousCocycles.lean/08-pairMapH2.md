@@ -41,20 +41,20 @@ content_hash: b7b8fe7009f1
 - [`B2`](06-B2.md#frag-6292d48d)
 
 **Used by:**
+- [`resH2`, `Hom.mapH2`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0)
 - [`shapiroH2`](../ShapiroCorestriction.lean/06-shapiroZ1-and-2-more.md#frag-162331cf) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
-- [`pairMapH2_classOfInvariant`](../../Local/InvariantMap.lean/08-pairMapH2_classOfInvariant.md#frag-1dfcebb7) · `src/Lib/ClassField/Local/InvariantMap.lean`
-- [`albert_brauer_hasse_noether`](../../Global/AlbertBrauerHasseNoether.lean/29-albert_brauer_hasse_noether.md#frag-4861916a) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`pairMapH2_classOfInvariant_of_ordRat_eq`](../../Local/InvariantMap.lean/07-pairMapH2_classOfInvariant_of_ordRat_eq.md#frag-51eccb9b) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`resH2_subgroupOf_eq_zero_symm`](../ShapiroCorestriction.lean/18-resH2_subgroupOf_eq_zero_symm.md#frag-53ff55e4) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
-- [`Hom.mapH2`, `resH2`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-9b8c727c)
+- [`albert_brauer_hasse_noether`](../../Global/AlbertBrauerHasseNoether.lean/29-albert_brauer_hasse_noether.md#frag-4861916a) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`localArtin_localNorm_eq_of_isCompletionEmb`](../../Local/ArtinMap.lean/17-localArtin_localNorm_eq_of_isCompletionEmb.md#frag-b1f43c6f) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`pairMapH2_classOfInvariant_of_ordRat_eq`](../../Local/InvariantMap.lean/07-pairMapH2_classOfInvariant_of_ordRat_eq.md#frag-dc509303) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`pairMapH2_classOfInvariant`](../../Local/InvariantMap.lean/08-pairMapH2_classOfInvariant.md#frag-1dfcebb7) · `src/Lib/ClassField/Local/InvariantMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-4b399738"></a>
 ## 1 · `pairMapH2` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=90440074c8c0 noted=90440074c8c0 -->

@@ -46,12 +46,12 @@ content_hash: 98128a9d8a60
 
 **Used by:**
 - [`Hom.wittMap_mem_kisinLoc`](19-Hom.wittMap_mem_kisinLoc.md#frag-2347337f)
-- [`exists_sub_mem_deepElements_of_smul_sub_mem`](../FewLowJumps.lean/05-exists_sub_mem_deepElements_of_smul_sub_mem.md#frag-2add412f) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`phi_smul_mem_kisinLoc`](39-phi_smul_mem_kisinLoc.md#frag-2e5500ee)
 - [`prod_frobEUnit_zpow_smul_mem_kisinLoc_iff`](32-prod_frobEUnit_zpow_smul_mem_kisinLoc_iff-and-1-more.md#frag-68a896d9)
-- [`pointsOver_nonempty_of_killsCokernel`](../SidePoints.lean/28-pointsOver_nonempty_of_killsCokernel.md#frag-7455b439) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`PairingSide.pointsOver_nonempty_of_long_gap`](../LongGap.lean/16-PairingSide.pointsOver_nonempty_of_long_gap.md#frag-d070ad24) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`phi_smul_mem_kisinLoc`](39-phi_smul_mem_kisinLoc.md#frag-2e5500ee)
 - [`span_kisinLoc`](41-span_kisinLoc.md#frag-d0e32e72)
+- [`exists_sub_mem_deepElements_of_smul_sub_mem`](../FewLowJumps.lean/05-exists_sub_mem_deepElements_of_smul_sub_mem.md#frag-2add412f) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`PairingSide.pointsOver_nonempty_of_long_gap`](../LongGap.lean/16-PairingSide.pointsOver_nonempty_of_long_gap.md#frag-d070ad24) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`pointsOver_nonempty_of_killsCokernel`](../SidePoints.lean/28-pointsOver_nonempty_of_killsCokernel.md#frag-7455b439) · `src/New/Congruences/Lifting/SidePoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-1e7da7e6"></a>

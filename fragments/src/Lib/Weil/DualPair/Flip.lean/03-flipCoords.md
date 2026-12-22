@@ -53,27 +53,27 @@ content_hash: d43a9c9abc27
 - [`star_mem_Ô`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`adjointCoords`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/02-adjointCoords.md#frag-09462ecb) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`theta_arrowProduct`](../TwoEdges.lean/05-theta_arrowProduct.md#frag-0b3ab571) · `src/Lib/Weil/DualPair/TwoEdges.lean`
-- [`exists_pairTheta_flip`](10-exists_pairTheta_flip.md#frag-0ef43d50)
-- [`flipCoords_map_schrodingerOp`](09-flipCoords_map_schrodingerOp.md#frag-15bc4dcf)
-- [`arrowProduct_apply`](../TwoEdges.lean/03-arrowProduct_apply.md#frag-1e7ab1ea) · `src/Lib/Weil/DualPair/TwoEdges.lean`
-- [`Modulus.flipCoords_map_vacTranslate`](17-Modulus.flipCoords_map_vacTranslate.md#frag-35e8db50)
-- [`flipCoords_map_omega`](05-flipCoords_map_omega.md#frag-3f12cc95)
-- [`realMap_flipCoords_polyVector`](12-realMap_flipCoords_polyVector.md#frag-545ed6a3)
 - [`flipCoords_apply`](04-flipCoords_apply.md#frag-5b25a394)
-- [`IsSchwartzVector.adjointDatum`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/05-IsSchwartzVector.adjointDatum.md#frag-a42c874b) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_theta_flipCoords_map_eq_mul`](08-exists_theta_flipCoords_map_eq_mul.md#frag-a5e717d4)
-- [`injective_arrowTensor`](../TwoEdges.lean/12-injective_arrowTensor.md#frag-c6c46d38) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`flipCoords_map_omega`](05-flipCoords_map_omega.md#frag-4465de89)
 - [`flipCoords_map_pairWeil`](07-flipCoords_map_pairWeil.md#frag-d4c6edd5)
+- [`exists_theta_flipCoords_map_eq_mul`](08-exists_theta_flipCoords_map_eq_mul.md#frag-a5e717d4)
+- [`flipCoords_map_schrodingerOp`](09-flipCoords_map_schrodingerOp.md#frag-15bc4dcf)
+- [`exists_pairTheta_flip`](10-exists_pairTheta_flip.md#frag-0ef43d50)
+- [`realMap_flipCoords_polyVector`](12-realMap_flipCoords_polyVector.md#frag-545ed6a3)
+- [`Modulus.flipCoords_map_vacTranslate`](17-Modulus.flipCoords_map_vacTranslate.md#frag-35e8db50)
 - [`arrowProduct`](../TwoEdges.lean/02-flipSum-and-4-more.md#frag-f41d76aa) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`arrowProduct_apply`](../TwoEdges.lean/03-arrowProduct_apply.md#frag-1e7ab1ea) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`theta_arrowProduct`](../TwoEdges.lean/05-theta_arrowProduct.md#frag-0b3ab571) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`injective_arrowTensor`](../TwoEdges.lean/12-injective_arrowTensor.md#frag-c6c46d38) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`adjointCoords`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/02-adjointCoords.md#frag-09462ecb) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`IsSchwartzVector.adjointDatum`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/05-IsSchwartzVector.adjointDatum.md#frag-a42c874b) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-1f5c93d0"></a>
 ## 1 · `flipCoords` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd873d250e34 noted=fd873d250e34 -->

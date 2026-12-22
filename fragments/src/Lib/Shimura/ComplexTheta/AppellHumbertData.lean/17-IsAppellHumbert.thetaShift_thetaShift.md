@@ -42,12 +42,12 @@ content_hash: 2b270bc11e87
 
 **Used by:**
 - [`IsAppellHumbert.thetaShift_comm`](21-IsAppellHumbert.thetaShift_comm.md#frag-1e61473b)
-- [`IsAppellHumbert.sum_shift_mul_shift`](../../ThetaNormality/NormalGeneration.lean/03-IsAppellHumbert.sum_shift_mul_shift.md#frag-34ac0a56) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`_root_.New.IsAppellHumbert.sizeAt_thetaShift`](../../GoodReduction/TorsionSizes.lean/07-_root_.New.IsAppellHumbert.sizeAt_thetaShift.md#frag-4e906c45) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`IsAppellHumbert.thetaShift_add_eq_smul_of_mem`](27-IsAppellHumbert.thetaShift_add_eq_smul_of_mem.md#frag-70b8a521)
-- [`exists_smul_thetaNorm_eq`](../../ThetaNormality/NormalGeneration.lean/15-exists_smul_thetaNorm_eq.md#frag-7854ec3b) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`IsAppellHumbert.normalizedShift_normalizedShift`](../DimensionFormula.lean/31-IsAppellHumbert.normalizedShift_normalizedShift.md#frag-7c891f16) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`IsAppellHumbert.linearIndependent_thetaShiftEnd_out`](../DimensionFormula.lean/18-IsAppellHumbert.linearIndependent_thetaShiftEnd_out.md#frag-8d28f98e) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`IsAppellHumbert.normalizedShift_normalizedShift`](../DimensionFormula.lean/31-IsAppellHumbert.normalizedShift_normalizedShift.md#frag-7c891f16) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`_root_.New.IsAppellHumbert.sizeAt_thetaShift`](../../GoodReduction/TorsionSizes.lean/07-_root_.New.IsAppellHumbert.sizeAt_thetaShift.md#frag-4e906c45) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`IsAppellHumbert.sum_shift_mul_shift`](../../ThetaNormality/NormalGeneration.lean/03-IsAppellHumbert.sum_shift_mul_shift.md#frag-34ac0a56) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`exists_smul_thetaNorm_eq`](../../ThetaNormality/NormalGeneration.lean/15-exists_smul_thetaNorm_eq.md#frag-7854ec3b) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 <!-- /frag:links -->
 
 <a id="frag-e11b753c"></a>

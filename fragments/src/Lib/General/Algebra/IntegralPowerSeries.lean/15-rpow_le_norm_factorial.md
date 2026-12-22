@@ -47,7 +47,7 @@ content_hash: ec23105874da
 ## 1 · `rpow_le_norm_factorial` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3ea71523b86f noted=3ea71523b86f -->

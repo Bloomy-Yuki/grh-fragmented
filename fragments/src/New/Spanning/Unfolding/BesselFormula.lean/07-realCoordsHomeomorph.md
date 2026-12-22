@@ -50,7 +50,7 @@ content_hash: 80b0ce11d9d8
 ## 1 · `realCoordsHomeomorph` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4c16a10f85e8 noted=4c16a10f85e8 -->

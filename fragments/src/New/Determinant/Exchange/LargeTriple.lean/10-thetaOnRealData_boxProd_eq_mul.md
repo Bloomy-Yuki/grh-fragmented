@@ -63,8 +63,8 @@ content_hash: 12468de5087a
 - [`theta_boxProd_target`](../../../../Lib/Weil/DualPair/FiniteAction.lean/16-homSigns_sum_source-and-2-more.md#frag-9adb9222) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 
 **Used by:**
-- [`integral_thetaOnRealData_eq_zero`](../TheoremForPartners.lean/13-integral_thetaOnRealData_eq_zero.md#frag-4d22b69d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`IsWittBump.isPeriodIdentity`](../RealVectors.lean/26-IsWittBump.isPeriodIdentity.md#frag-b1f1419b) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`integral_thetaOnRealData_eq_zero`](../TheoremForPartners.lean/13-integral_thetaOnRealData_eq_zero.md#frag-4d22b69d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-95944ad3"></a>

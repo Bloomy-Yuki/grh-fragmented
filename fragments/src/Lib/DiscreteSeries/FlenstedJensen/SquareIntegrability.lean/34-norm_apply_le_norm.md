@@ -47,8 +47,8 @@ content_hash: a764d8826c09
 
 **Used by:**
 - [`isUnitaryCasimirGe_dsAction`](36-isUnitaryCasimirGe_dsAction.md#frag-3d3c7398)
-- [`coeff_eq_dsCoeff_of_isKHighest`](../../Rigidity/KernelFixes.lean/17-coeff_eq_dsCoeff_of_isKHighest.md#frag-4c2202a6) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`norm_rightDeriv_dsCoeffSmooth_le`](37-norm_rightDeriv_dsCoeffSmooth_le.md#frag-731cdf88)
+- [`coeff_eq_dsCoeff_of_isKHighest`](../../Rigidity/KernelFixes.lean/17-coeff_eq_dsCoeff_of_isKHighest.md#frag-4c2202a6) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 <!-- /frag:links -->
 
 <a id="frag-0c9a30b4"></a>

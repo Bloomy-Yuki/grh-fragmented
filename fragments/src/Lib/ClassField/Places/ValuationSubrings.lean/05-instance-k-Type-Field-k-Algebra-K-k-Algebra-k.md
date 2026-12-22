@@ -44,7 +44,7 @@ content_hash: a249c935451a
 ## 1 · `instance {k : Type*} [Field k] [Algebra K k] [Algebra k Ω]…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=607fbcfa1f27 noted=607fbcfa1f27 -->

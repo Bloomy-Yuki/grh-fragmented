@@ -39,8 +39,8 @@ Opening of the file on weights, level and twists. The data fix a CM field $E$, s
 - [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/README.md)
+- [`src/New/Derivatives/Field/ChosenPlaces.lean`](../../../Derivatives/Field/ChosenPlaces.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-5796f3b9"></a>

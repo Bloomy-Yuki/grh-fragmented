@@ -45,11 +45,11 @@ content_hash: 82917cf05ea6
 - [`HasCellRank.abs_norm_subframeMinor`](33-HasCellRank.abs_norm_subframeMinor.md#frag-78f448ca)
 
 **Used by:**
+- [`HasCellRank.maxGauge_eq`](36-HasCellRank.maxGauge_eq.md#frag-a25ab143)
+- [`nonempty_linkSplitting`](../Cut.lean/17-nonempty_linkSplitting.md#frag-ee14c3e6) · `src/New/Spanning/RemainingTerms/Cut.lean`
 - [`exists_hasLevelLifts_linkDiscSq_le`](../LinkLattice.lean/26-exists_hasLevelLifts_linkDiscSq_le.md#frag-04e61e24) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`sq_tsum_amplitudeMajorant_doubleCoset_le`](../SchurOrbit.lean/28-sq_tsum_amplitudeMajorant_doubleCoset_le.md#frag-07032774) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`tsum_amplitudeMajorant_orbit_le`](../SchurOrbit.lean/31-tsum_amplitudeMajorant_orbit_le.md#frag-20231538) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`HasCellRank.maxGauge_eq`](36-HasCellRank.maxGauge_eq.md#frag-a25ab143)
-- [`nonempty_linkSplitting`](../Cut.lean/17-nonempty_linkSplitting.md#frag-ee14c3e6) · `src/New/Spanning/RemainingTerms/Cut.lean`
 <!-- /frag:links -->
 
 <a id="frag-65611ff8"></a>

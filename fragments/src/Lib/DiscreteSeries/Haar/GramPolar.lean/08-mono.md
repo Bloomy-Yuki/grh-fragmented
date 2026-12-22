@@ -46,7 +46,7 @@ content_hash: 78d1efa67c7a
 ## 1 · `mono` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=68cbb6b138e9 noted=68cbb6b138e9 -->

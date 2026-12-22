@@ -42,8 +42,8 @@ content_hash: 8873bc080e88
 - [`fockSpace`](22-fockSpace-and-4-more.md#frag-847e0d4f)
 
 **Used by:**
-- [`fixesLeft_modKernelStdSpace`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/16-fixesLeft_modKernelStdSpace.md#frag-1fb6eaae) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
 - [`New.Exchange.eval_eq_zero_of_rotation_fixed`](../../../../New/Determinant/Exchange/NegativeIndices.lean/07-New.Exchange.eval_eq_zero_of_rotation_fixed.md#frag-e7e6e733) · `src/New/Determinant/Exchange/NegativeIndices.lean`
+- [`fixesLeft_modKernelStdSpace`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/16-fixesLeft_modKernelStdSpace.md#frag-1fb6eaae) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
 <!-- /frag:links -->
 
 <a id="frag-eeb8d421"></a>

@@ -51,7 +51,7 @@ content_hash: 2630dc142c7d
 ## 1 · `hilbertSchmidtNorm_comp_orthoProj_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=93903b783cb5 noted=93903b783cb5 -->

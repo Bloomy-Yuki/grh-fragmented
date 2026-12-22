@@ -48,8 +48,8 @@ content_hash: 829b8260bab6
 - [`valued_generator`](../../../../Lib/Weil/DualPair/Defs.lean/21-generator_mem-and-5-more.md#frag-2e7b1f79) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`hasLatticeBounds_of_unfoldStage_ne_zero`](39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-97021564)
 - [`exists_isStageCut`](../Cut.lean/05-exists_isStageCut.md#frag-f4fd5244) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`hasLatticeBounds_of_unfoldStage_ne_zero`](39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-97021564)
 <!-- /frag:links -->
 
 <a id="frag-37f5c0d4"></a>

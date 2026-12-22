@@ -47,7 +47,7 @@ content_hash: ddf4679923a6
 ## 1 · `instance : DiscreteTopology (lineStabilizer X)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3d3ab3270284 noted=3d3ab3270284 -->

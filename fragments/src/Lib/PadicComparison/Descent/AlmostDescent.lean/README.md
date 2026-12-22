@@ -43,7 +43,7 @@
 | 31 | [`isAcyclicAt_perfectTilt`](31-isAcyclicAt_perfectTilt.md) | lemma | 959–979 | — | — | ⬜ | *not described yet* |
 | 32 | [`isAcyclicOnPerfect_almostCoeff`](32-isAcyclicOnPerfect_almostCoeff.md) | lemma | 982–998 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [RelativeChains.lean](../../../Cohomology/Etale/RelativeChains.lean/README.md) · [PerfectAlgebras.lean](../../../General/Algebra/PerfectAlgebras.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Etale/RelativeChains.lean`](../../../Cohomology/Etale/RelativeChains.lean/README.md) · [`src/Lib/General/Algebra/PerfectAlgebras.lean`](../../../General/Algebra/PerfectAlgebras.lean/README.md)
 
-**Used by files:** [DepthVanishing.lean](../../../Cohomology/Hodge/DepthVanishing.lean/README.md) · [PeriodCoefficients.lean](../../Primitive/PeriodCoefficients.lean/README.md) · [ToricTower.lean](../../ToricTower.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/Hodge/DepthVanishing.lean`](../../../Cohomology/Hodge/DepthVanishing.lean/README.md) · [`src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`](../../Primitive/PeriodCoefficients.lean/README.md) · [`src/Lib/PadicComparison/ToricTower.lean`](../../ToricTower.lean/README.md)
 <!-- /frag:index -->

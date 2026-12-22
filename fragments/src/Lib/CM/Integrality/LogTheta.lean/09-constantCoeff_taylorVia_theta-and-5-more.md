@@ -56,19 +56,19 @@ content_hash: aa30c89db6fb
 - [`derivative_derivative_negLogTheta`](11-derivative_derivative_negLogTheta.md#frag-475d4575)
 - [`X_sq_dvd_taylorVia_translatedX`](14-X_sq_dvd_taylorVia_translatedX.md#frag-34e315d2)
 - [`translatedY_add_mem_multiSeriesRing`](38-translatedY_add_mem_multiSeriesRing.md#frag-878237c5)
-- [`prod_rescale_theta_mem`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/23-prod_rescale_theta_mem.md#frag-30b4c979) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
-- [`exists_rescale_theta_eq_pow_mul_one_add_smul`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/11-exists_rescale_theta_eq_pow_mul_one_add_smul.md#frag-35d9e2d8) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`expSubst_negLogThetaPart_sub_mem`](../../../../New/Derivatives/FormalGroup/Exponent.lean/14-expSubst_negLogThetaPart_sub_mem.md#frag-3943a946) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`expSubst_smul_negLogTheta_sub_rescale_eq`](13-expSubst_smul_negLogTheta_sub_rescale_eq.md#frag-3f840c9e)
-- [`expSubst_sub_rescale_eq`](12-expSubst_sub_rescale_eq.md#frag-3fec045b)
-- [`mul_coeff_two_negLogTheta_mem_valRingCp`](20-mul_coeff_two_negLogTheta_mem_valRingCp.md#frag-4bac2fea)
-- [`exists_negLogTheta_frobenius_congruence`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/12-exists_negLogTheta_frobenius_congruence.md#frag-4e485e7a) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`norm_piPrime_mul_coeff_negLogTheta_le_one`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/09-norm_piPrime_mul_coeff_negLogTheta_le_one.md#frag-7dde77bf) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`expSubst_sub_rescale_mem`](19-expSubst_sub_rescale_mem.md#frag-889a8a86)
-- [`norm_coeff_smul_negLogTheta_sub_rescale_le`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/10-norm_coeff_smul_negLogTheta_sub_rescale_le.md#frag-b8281ec2) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`exists_rescale_theta_eq_mul_expSubst`](../../../../New/Derivatives/FormalGroup/Exponent.lean/16-exists_rescale_theta_eq_mul_expSubst.md#frag-c0dbd609) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`constantCoeff_negLogThetaPart`](../../../../New/Derivatives/FormalGroup/Exponent.lean/13-constantCoeff_negLogThetaPart.md#frag-ccdb1b76) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`expSubst_rescale_sub_mem_of_pow_eq_one`](../../FormalGroup/FormalParameter.lean/03-expSubst_rescale_sub_mem_of_pow_eq_one.md#frag-db0cbc85) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`expSubst_sub_rescale_eq`](12-expSubst_sub_rescale_eq.md#frag-3fec045b)
+- [`expSubst_smul_negLogTheta_sub_rescale_eq`](13-expSubst_smul_negLogTheta_sub_rescale_eq.md#frag-3f840c9e)
+- [`expSubst_sub_rescale_mem`](19-expSubst_sub_rescale_mem.md#frag-889a8a86)
+- [`mul_coeff_two_negLogTheta_mem_valRingCp`](20-mul_coeff_two_negLogTheta_mem_valRingCp.md#frag-4bac2fea)
+- [`constantCoeff_negLogThetaPart`](../../../../New/Derivatives/FormalGroup/Exponent.lean/13-constantCoeff_negLogThetaPart.md#frag-ccdb1b76) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`expSubst_negLogThetaPart_sub_mem`](../../../../New/Derivatives/FormalGroup/Exponent.lean/14-expSubst_negLogThetaPart_sub_mem.md#frag-3943a946) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`exists_rescale_theta_eq_mul_expSubst`](../../../../New/Derivatives/FormalGroup/Exponent.lean/16-exists_rescale_theta_eq_mul_expSubst.md#frag-c0dbd609) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`norm_piPrime_mul_coeff_negLogTheta_le_one`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/09-norm_piPrime_mul_coeff_negLogTheta_le_one.md#frag-7dde77bf) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`norm_coeff_smul_negLogTheta_sub_rescale_le`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/10-norm_coeff_smul_negLogTheta_sub_rescale_le.md#frag-b8281ec2) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`exists_rescale_theta_eq_pow_mul_one_add_smul`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/11-exists_rescale_theta_eq_pow_mul_one_add_smul.md#frag-35d9e2d8) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`exists_negLogTheta_frobenius_congruence`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/12-exists_negLogTheta_frobenius_congruence.md#frag-4e485e7a) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`prod_rescale_theta_mem`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/23-prod_rescale_theta_mem.md#frag-30b4c979) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
 - [`pderiv_mem_jetRing`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/07-pderiv_mem_jetRing.md#frag-2472588c) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
 - [`norm_constantCoeff_le_of_mem_jetRing`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/06-norm_constantCoeff_le_of_mem_jetRing.md#frag-574ac476) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
 <!-- /frag:links -->

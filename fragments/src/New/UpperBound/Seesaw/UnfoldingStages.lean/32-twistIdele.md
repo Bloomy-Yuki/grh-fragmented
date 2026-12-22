@@ -42,17 +42,17 @@ content_hash: 6bd3f867c8d6
 - [`chosenIdele`](../../Objects/Rows.lean/08-chosenIdele.md#frag-f3545908) · `src/New/UpperBound/Objects/Rows.lean`
 
 **Used by:**
-- [`valued_twistIdele`](33-valued_twistIdele.md#frag-37f5c0d4)
-- [`hasLatticeBounds_of_unfoldStage_ne_zero`](39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-5997472d)
 - [`IsStageCut`](../Cut.lean/04-IsStageCut.md#frag-ded3de8c) · `src/New/UpperBound/Seesaw/Cut.lean`
 - [`exists_isStageCut`](../Cut.lean/05-exists_isStageCut.md#frag-f4fd5244) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`valued_twistIdele`](33-valued_twistIdele.md#frag-37f5c0d4)
+- [`hasLatticeBounds_of_unfoldStage_ne_zero`](39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-5997472d)
 <!-- /frag:links -->
 
 <a id="frag-6fb128af"></a>
 ## 1 · `twistIdele` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=560e294ac2b1 noted=560e294ac2b1 -->

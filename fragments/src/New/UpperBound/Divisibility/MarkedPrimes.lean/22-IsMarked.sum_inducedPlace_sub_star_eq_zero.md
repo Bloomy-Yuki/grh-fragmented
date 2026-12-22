@@ -53,7 +53,7 @@ content_hash: 65890e9b6554
 ## 1 · `IsMarked.sum_inducedPlace_sub_star_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0e9534cfdcef noted=0e9534cfdcef -->

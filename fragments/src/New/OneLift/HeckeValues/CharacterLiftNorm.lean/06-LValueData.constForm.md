@@ -41,18 +41,18 @@ content_hash: 2eae0b8f7e09
 - [`LValueData.isForm_const_one`](05-LValueData.isForm_const_one.md#frag-10135732)
 
 **Used by:**
-- [`LValueData.hasLiftHeckePolynomial_trivialLift`](09-LValueData.hasLiftHeckePolynomial_trivialLift.md#frag-5419e0eb)
-- [`LValueData.formAction_trivialLift`](../TwistedRatio.lean/14-LValueData.formAction_trivialLift.md#frag-972f3323) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
-- [`LValueData.inner_thetaLift_constForm_self`](22-LValueData.inner_thetaLift_constForm_self.md#frag-9ee465f1)
-- [`LValueData.trivialLift_eq_smul_thetaLift`](07-LValueData.trivialLift_eq_smul_thetaLift.md#frag-db27a3d8)
+- [`LValueData.trivialLift_eq_smul_thetaLift`](07-LValueData.trivialLift_eq_smul_thetaLift.md#frag-fc09f81f)
 - [`LValueData.lift_fockDatum_const_one`](08-LValueData.lift_fockDatum_const_one.md#frag-fbb29b0b)
+- [`LValueData.hasLiftHeckePolynomial_trivialLift`](09-LValueData.hasLiftHeckePolynomial_trivialLift.md#frag-5419e0eb)
+- [`LValueData.inner_thetaLift_constForm_self`](22-LValueData.inner_thetaLift_constForm_self.md#frag-9ee465f1)
+- [`LValueData.formAction_trivialLift`](../TwistedRatio.lean/14-LValueData.formAction_trivialLift.md#frag-972f3323) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 <!-- /frag:links -->
 
 <a id="frag-dde882e1"></a>
 ## 1 · `LValueData.constForm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6a4fb74a274c noted=6a4fb74a274c -->

@@ -17,7 +17,7 @@
 | 5 | [`ThetaLargeVanishes.of_add_plane`](05-ThetaLargeVanishes.of_add_plane.md) | theorem | 77–146 | — | — | ⬜ | *not described yet* |
 | 6 | [`ThetaLargeVanishes.of_add_planes`](06-ThetaLargeVanishes.of_add_planes.md) | theorem | 149–194 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FunctionalEquation.lean](../../../../Lib/SiegelWeil/Tower/FunctionalEquation.lean/README.md) · [ConeImage.lean](../ConeImage.lean/README.md) · [RemovingPlanes.lean](../RemovingPlanes.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`](../../../../Lib/SiegelWeil/Tower/FunctionalEquation.lean/README.md) · [`src/New/Determinant/Exchange/ConeImage.lean`](../ConeImage.lean/README.md) · [`src/New/Determinant/Exchange/RemovingPlanes.lean`](../RemovingPlanes.lean/README.md)
 
-**Used by files:** [TheoremForPartners.lean](../TheoremForPartners.lean/README.md)
+**Used by files:** [`src/New/Determinant/Exchange/TheoremForPartners.lean`](../TheoremForPartners.lean/README.md)
 <!-- /frag:index -->

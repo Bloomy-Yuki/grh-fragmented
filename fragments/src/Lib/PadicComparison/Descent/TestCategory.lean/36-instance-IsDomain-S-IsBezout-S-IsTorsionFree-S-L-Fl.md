@@ -44,7 +44,7 @@ content_hash: abc0f6d4c735
 ## 1 · `instance [IsDomain S] [IsBezout S] [IsTorsionFree S L] : Fl…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d9426d0ed751 noted=d9426d0ed751 -->

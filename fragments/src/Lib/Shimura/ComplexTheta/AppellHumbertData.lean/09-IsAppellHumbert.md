@@ -39,56 +39,56 @@ content_hash: 4fb25e1ae785
 - [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
 
 **Used by:**
-- [`ThetaTori.isAppellHumbert_canonicalMultiplier`](../DimensionFormula.lean/30-ThetaTori.isAppellHumbert_canonicalMultiplier.md#frag-0f2636a2) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
-- [`isAppellHumbert_realLattice`](../../../Weil/Construction/ThetaDictionary.lean/38-isAppellHumbert_realLattice.md#frag-101f667a) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`code`](../DimensionFormula.lean/01-imports.md#frag-112a6d83) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
-- [`isAppellHumbert_fockForm`](../../../Weil/Construction/ThetaDictionary.lean/03-fockForm_apply-and-2-more.md#frag-1c79b102) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`exists_smul_thetaNorm_eq`](../../ThetaNormality/NormalGeneration.lean/15-exists_smul_thetaNorm_eq.md#frag-21149ac1) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`IsAppellHumbert.exists_mem_thetaSpace_ne_zero`](../DimensionFormula.lean/05-IsAppellHumbert.exists_mem_thetaSpace_ne_zero.md#frag-277d3fd5) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
-- [`isAppellHumbert_multiplier`](../../../CM/Sigma/ThetaSections.lean/02-isAppellHumbert_multiplier.md#frag-335466b0) · `src/Lib/CM/Sigma/ThetaSections.lean`
-- [`dualLattice_fockForm_le_realLattice`](../../../Weil/Construction/ThetaDictionary.lean/39-dualLattice_fockForm_le_realLattice.md#frag-364c359a) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`riemann_relation`](../../ThetaNormality/RiemannRelation.lean/08-riemann_relation.md#frag-36896159) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
-- [`IsAppellHumbert.sum_shift_mul_shift`](../../ThetaNormality/NormalGeneration.lean/03-IsAppellHumbert.sum_shift_mul_shift.md#frag-37b975c4) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`exists_factor_of_automorphy`](33-exists_factor_of_automorphy.md#frag-3c339ad9)
-- [`isAppellHumbert`](../../GoodReduction/GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`isAppellHumbert_hermitianForm`](../../../CM/Sigma/Basic.lean/07-isAppellHumbert_hermitianForm.md#frag-d4800cc0) · `src/Lib/CM/Sigma/Basic.lean`
+- [`IsAppellHumbert.finrank_thetaSpace_nsmul`](../../../CM/Sigma/Basic.lean/12-IsAppellHumbert.finrank_thetaSpace_nsmul.md#frag-6a0167b2) · `src/Lib/CM/Sigma/Basic.lean`
+- [`IsAppellHumbert.thetaSpace_two_eq_span_pair`](../../../CM/Sigma/Basic.lean/19-IsAppellHumbert.thetaSpace_two_eq_span_pair.md#frag-e8836747) · `src/Lib/CM/Sigma/Basic.lean`
 - [`IsAppellHumbert.weierstrassPMulSq_ne_zero`](../../../CM/Sigma/Basic.lean/20-IsAppellHumbert.weierstrassPMulSq_ne_zero.md#frag-4742c48b) · `src/Lib/CM/Sigma/Basic.lean`
 - [`IsAppellHumbert.theta_eq_zero_iff_mem_lattice`](../../../CM/Sigma/Basic.lean/21-IsAppellHumbert.theta_eq_zero_iff_mem_lattice.md#frag-4c3caac5) · `src/Lib/CM/Sigma/Basic.lean`
-- [`_root_.New.IsAppellHumbert.sizeAt_thetaShift`](../../GoodReduction/TorsionSizes.lean/07-_root_.New.IsAppellHumbert.sizeAt_thetaShift.md#frag-4e906c45) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
-- [`hasShiftBound_of_torsionAction`](../../GoodReduction/MultiplicativeNorm.lean/22-hasShiftBound_of_torsionAction.md#frag-59c15d0c) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`bddAbove_of_mem_sizes`](../../GoodReduction/TorsionSizes.lean/15-bddAbove_of_mem_sizes.md#frag-62dae216) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
-- [`New.exists_isAppellHumbert_of_analyticAt`](../../Uniformisation/AppellHumbert.lean/11-New.exists_isAppellHumbert_of_analyticAt.md#frag-64d606b0) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
-- [`New.exists_linear_logDeriv_of_periodic`](../../Uniformisation/AppellHumbert.lean/07-New.exists_linear_logDeriv_of_periodic.md#frag-67d03fb4) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
-- [`IsAppellHumbert.finrank_thetaSpace_nsmul`](../../../CM/Sigma/Basic.lean/12-IsAppellHumbert.finrank_thetaSpace_nsmul.md#frag-6a0167b2) · `src/Lib/CM/Sigma/Basic.lean`
-- [`normBall_pow`](../../ThetaNormality/NormalGeneration.lean/17-normBall_pow.md#frag-6a93abf8) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`IsAppellHumbert.normalizedShift_normalizedShift`](../DimensionFormula.lean/31-IsAppellHumbert.normalizedShift_normalizedShift.md#frag-6fd0b5d5) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
-- [`IsAmpleType`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-7bd6e9a9) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
-- [`IsAppellHumbert.isUnit_natCard_dualLattice_quotient_of_nsmul_mem`](../../ThetaNormality/NormalGeneration.lean/04-IsAppellHumbert.isUnit_natCard_dualLattice_quotient_of_nsmul.md#frag-89f3aa37) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`finrank_thetaSpace_realLattice`](../../../Weil/Construction/ThetaDictionary.lean/40-finrank_thetaSpace_realLattice.md#frag-8d6c1eba) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`HasThetaCoords`](../../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
-- [`normBall_pow_pow`](../../ThetaNormality/NormalGeneration.lean/18-normBall_pow_pow.md#frag-92d6bdb7) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`IsAppellHumbert.poincareTerm`](15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-945bfa73)
-- [`isAppellHumbert_periodLattice`, `isAppellHumbert_latticeOver_lagrangian`](../../ThetaModuli/PELThetaTori.lean/32-isAppellHumbert_periodLattice-and-1-more.md#frag-964eec76) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`_root_.New.IsAppellHumbert.valuation_exp_riemannForm`](../../GoodReduction/TorsionSizes.lean/06-_root_.New.IsAppellHumbert.valuation_exp_riemannForm.md#frag-9db8c63e) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
-- [`IsAppellHumbert.thetaSpace_two_eq_span`](../../../CM/Sigma/Basic.lean/23-IsAppellHumbert.thetaSpace_two_eq_span.md#frag-a04d92c8) · `src/Lib/CM/Sigma/Basic.lean`
-- [`mem_of_mem_normBall`](../../ThetaNormality/NormalGeneration.lean/16-mem_of_mem_normBall.md#frag-a69e1f3f) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`New.isAppellHumbert_of_double_eq`](../../Uniformisation/AppellHumbert.lean/09-New.isAppellHumbert_of_double_eq.md#frag-a8b28032) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
-- [`exists_isIsogenyOfMatrix`](../../Uniformisation/TorusModel.lean/18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`isAppellHumbert_of_le`](../../ThetaModuli/PELThetaTori.lean/31-isAppellHumbert_of_le.md#frag-b058019a) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zero`](../DimensionFormula.lean/26-New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zer.md#frag-b24b7613) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
-- [`IsAppellHumbert.add`, `IsAppellHumbert.neg`](18-IsAppellHumbert.add-and-1-more.md#frag-b9242558)
-- [`isAppellHumbert_hermitianForm`](../../../CM/Sigma/Basic.lean/07-isAppellHumbert_hermitianForm.md#frag-d4800cc0) · `src/Lib/CM/Sigma/Basic.lean`
 - [`IsAppellHumbert.deriv_theta_ne_zero`](../../../CM/Sigma/Basic.lean/22-IsAppellHumbert.deriv_theta_ne_zero.md#frag-d99ec991) · `src/Lib/CM/Sigma/Basic.lean`
-- [`IsAppellHumbert.mul_riemannPhase`](20-IsAppellHumbert.mul_riemannPhase.md#frag-db6d9d2b)
+- [`IsAppellHumbert.thetaSpace_two_eq_span`](../../../CM/Sigma/Basic.lean/23-IsAppellHumbert.thetaSpace_two_eq_span.md#frag-a04d92c8) · `src/Lib/CM/Sigma/Basic.lean`
+- [`isAppellHumbert_multiplier`](../../../CM/Sigma/ThetaSections.lean/02-isAppellHumbert_multiplier.md#frag-335466b0) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`IsAppellHumbert.poincareTerm`](15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-945bfa73)
+- [`IsAppellHumbert.add`, `IsAppellHumbert.neg`](18-IsAppellHumbert.add-and-1-more.md#frag-b9242558)
 - [`IsAppellHumbert.nsmul`](19-IsAppellHumbert.nsmul.md#frag-de5da256)
-- [`IsAppellHumbert.thetaSpace_two_eq_span_pair`](../../../CM/Sigma/Basic.lean/19-IsAppellHumbert.thetaSpace_two_eq_span_pair.md#frag-e8836747) · `src/Lib/CM/Sigma/Basic.lean`
+- [`IsAppellHumbert.mul_riemannPhase`](20-IsAppellHumbert.mul_riemannPhase.md#frag-db6d9d2b)
 - [`IsAppellHumbert.exp_mul_mem_thetaSpace`](25-IsAppellHumbert.exp_mul_mem_thetaSpace.md#frag-fb3b291d)
+- [`exists_factor_of_automorphy`](33-exists_factor_of_automorphy.md#frag-3c339ad9)
+- [commands](../DimensionFormula.lean/01-imports.md#frag-112a6d83) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`IsAppellHumbert.exists_mem_thetaSpace_ne_zero`](../DimensionFormula.lean/05-IsAppellHumbert.exists_mem_thetaSpace_ne_zero.md#frag-277d3fd5) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zero`](../DimensionFormula.lean/26-New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zer.md#frag-b24b7613) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`ThetaTori.isAppellHumbert_canonicalMultiplier`](../DimensionFormula.lean/30-ThetaTori.isAppellHumbert_canonicalMultiplier.md#frag-0f2636a2) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`IsAppellHumbert.normalizedShift_normalizedShift`](../DimensionFormula.lean/31-IsAppellHumbert.normalizedShift_normalizedShift.md#frag-6fd0b5d5) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`isAppellHumbert`](../../GoodReduction/GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`hasShiftBound_of_torsionAction`](../../GoodReduction/MultiplicativeNorm.lean/22-hasShiftBound_of_torsionAction.md#frag-59c15d0c) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`IsAmpleType`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-7bd6e9a9) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`_root_.New.IsAppellHumbert.valuation_exp_riemannForm`](../../GoodReduction/TorsionSizes.lean/06-_root_.New.IsAppellHumbert.valuation_exp_riemannForm.md#frag-9db8c63e) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`_root_.New.IsAppellHumbert.sizeAt_thetaShift`](../../GoodReduction/TorsionSizes.lean/07-_root_.New.IsAppellHumbert.sizeAt_thetaShift.md#frag-4e906c45) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`bddAbove_of_mem_sizes`](../../GoodReduction/TorsionSizes.lean/15-bddAbove_of_mem_sizes.md#frag-62dae216) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`isAppellHumbert_of_le`](../../ThetaModuli/PELThetaTori.lean/31-isAppellHumbert_of_le.md#frag-b058019a) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`isAppellHumbert_periodLattice`, `isAppellHumbert_latticeOver_lagrangian`](../../ThetaModuli/PELThetaTori.lean/32-isAppellHumbert_periodLattice-and-1-more.md#frag-964eec76) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`IsAppellHumbert.sum_shift_mul_shift`](../../ThetaNormality/NormalGeneration.lean/03-IsAppellHumbert.sum_shift_mul_shift.md#frag-37b975c4) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`IsAppellHumbert.isUnit_natCard_dualLattice_quotient_of_nsmul_mem`](../../ThetaNormality/NormalGeneration.lean/04-IsAppellHumbert.isUnit_natCard_dualLattice_quotient_of_nsmul.md#frag-89f3aa37) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`exists_smul_thetaNorm_eq`](../../ThetaNormality/NormalGeneration.lean/15-exists_smul_thetaNorm_eq.md#frag-21149ac1) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`mem_of_mem_normBall`](../../ThetaNormality/NormalGeneration.lean/16-mem_of_mem_normBall.md#frag-a69e1f3f) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`normBall_pow`](../../ThetaNormality/NormalGeneration.lean/17-normBall_pow.md#frag-6a93abf8) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`normBall_pow_pow`](../../ThetaNormality/NormalGeneration.lean/18-normBall_pow_pow.md#frag-92d6bdb7) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`riemann_relation`](../../ThetaNormality/RiemannRelation.lean/08-riemann_relation.md#frag-36896159) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`New.exists_linear_logDeriv_of_periodic`](../../Uniformisation/AppellHumbert.lean/07-New.exists_linear_logDeriv_of_periodic.md#frag-67d03fb4) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
+- [`New.isAppellHumbert_of_double_eq`](../../Uniformisation/AppellHumbert.lean/09-New.isAppellHumbert_of_double_eq.md#frag-a8b28032) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
+- [`New.exists_isAppellHumbert_of_analyticAt`](../../Uniformisation/AppellHumbert.lean/11-New.exists_isAppellHumbert_of_analyticAt.md#frag-64d606b0) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
+- [`HasThetaCoords`](../../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`exists_isIsogenyOfMatrix`](../../Uniformisation/TorusModel.lean/18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`isAppellHumbert_fockForm`](../../../Weil/Construction/ThetaDictionary.lean/03-fockForm_apply-and-2-more.md#frag-1c79b102) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`isAppellHumbert_realLattice`](../../../Weil/Construction/ThetaDictionary.lean/38-isAppellHumbert_realLattice.md#frag-101f667a) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`dualLattice_fockForm_le_realLattice`](../../../Weil/Construction/ThetaDictionary.lean/39-dualLattice_fockForm_le_realLattice.md#frag-364c359a) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`finrank_thetaSpace_realLattice`](../../../Weil/Construction/ThetaDictionary.lean/40-finrank_thetaSpace_realLattice.md#frag-8d6c1eba) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 <!-- /frag:links -->
 
 <a id="frag-851e2806"></a>
 ## 1 · `IsAppellHumbert` — class
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aba5302aadc2 noted=aba5302aadc2 -->

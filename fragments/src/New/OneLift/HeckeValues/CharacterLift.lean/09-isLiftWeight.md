@@ -43,22 +43,22 @@ content_hash: c5469d83b1d2
 - [`mixedWeight`](../../../../Lib/GLn/Dual.lean/19-mixedWeight-and-1-more.md#frag-35dbd596) · `src/Lib/GLn/Dual.lean`
 
 **Used by:**
-- [`LValueData.map_trivialLift`](32-LValueData.map_trivialLift.md#frag-17a8b108)
-- [`fockPoly_eq_schurCoeffPoly`](17-fockPoly_eq_schurCoeffPoly.md#frag-1a55a7a9)
-- [`schurJet_jetSeries_eq_kernelForm`](24-schurJet_jetSeries_eq_kernelForm.md#frag-2bd07a9a)
-- [`LValueData.fitsParams_descentPair`](26-LValueData.fitsParams_descentPair.md#frag-3537a6a4)
-- [`LValueData.integral_fockInner_realPairWeil`](../CharacterLiftNorm.lean/21-LValueData.integral_fockInner_realPairWeil.md#frag-56f2617e) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`kernelForm_of_rowLength_eq_zero`](19-kernelForm_of_rowLength_eq_zero.md#frag-70ef61ad)
-- [`theta_pairThetaKernel_omega_fockDatum`](18-theta_pairThetaKernel_omega_fockDatum.md#frag-c3cba373)
 - [`smul_kernelForm_apply`](../AlgebraicPartIntegrality.lean/05-smul_kernelForm_apply.md#frag-dd9e4a1b) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`liftKernel`](10-charW_hasWeight-and-2-more.md#frag-e4525317)
+- [`fockPoly_eq_schurCoeffPoly`](17-fockPoly_eq_schurCoeffPoly.md#frag-1a55a7a9)
+- [`theta_pairThetaKernel_omega_fockDatum`](18-theta_pairThetaKernel_omega_fockDatum.md#frag-c3cba373)
+- [`kernelForm_of_rowLength_eq_zero`](19-kernelForm_of_rowLength_eq_zero.md#frag-70ef61ad)
+- [`schurJet_jetSeries_eq_kernelForm`](24-schurJet_jetSeries_eq_kernelForm.md#frag-2bd07a9a)
+- [`LValueData.fitsParams_descentPair`](26-LValueData.fitsParams_descentPair.md#frag-3537a6a4)
+- [`LValueData.map_trivialLift`](32-LValueData.map_trivialLift.md#frag-17a8b108)
+- [`LValueData.integral_fockInner_realPairWeil`](../CharacterLiftNorm.lean/21-LValueData.integral_fockInner_realPairWeil.md#frag-56f2617e) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 <!-- /frag:links -->
 
 <a id="frag-322bd1e4"></a>
 ## 1 · `isLiftWeight` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a5ceba79dcf2 noted=a5ceba79dcf2 -->

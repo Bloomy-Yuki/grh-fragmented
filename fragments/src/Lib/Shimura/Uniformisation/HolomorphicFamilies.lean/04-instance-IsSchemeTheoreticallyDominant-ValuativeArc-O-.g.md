@@ -46,7 +46,7 @@ content_hash: c5e71d7277f8
 ## 1 · `instance : IsSchemeTheoreticallyDominant ‹ValuativeArc O›.g…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=51ebfb5654cb noted=51ebfb5654cb -->

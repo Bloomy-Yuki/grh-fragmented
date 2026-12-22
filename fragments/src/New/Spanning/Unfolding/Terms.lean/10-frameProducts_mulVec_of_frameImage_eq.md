@@ -44,12 +44,12 @@ content_hash: 853fe6610665
 - [`frameImage_one_mulVec`](../BesselLevelStructure.lean/20-frameImage_one_mulVec-and-2-more.md#frag-1ecd34d4) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 
 **Used by:**
-- [`CharsAgree.leadingMinor_ne_zero`](../Climbing.lean/59-CharsAgree.leadingMinor_ne_zero.md#frag-092292f5) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`HasCellRank.exists_shared_frame_vector`](../../RemainingTerms/BorderedDeterminant.lean/27-HasCellRank.exists_shared_frame_vector.md#frag-0b1cbe66) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
-- [`HasCellRank.frameProducts_mulVec_eq_zero_of_shared`](../../RemainingTerms/Denominators.lean/04-HasCellRank.frameProducts_mulVec_eq_zero_of_shared.md#frag-3b7cc36b) · `src/New/Spanning/RemainingTerms/Denominators.lean`
-- [`termDisc_eq_zero_iff_exists`](../Link.lean/52-termDisc_eq_zero_iff_exists.md#frag-81b2ed6f) · `src/New/Spanning/Unfolding/Link.lean`
-- [`HasCellRank.abs_norm_det_updateRow_paddedLeading`](../../RemainingTerms/BorderedDeterminant.lean/32-HasCellRank.abs_norm_det_updateRow_paddedLeading.md#frag-d4204116) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`HasCellRank.unique`](../../RemainingTerms/BorderedDeterminant.lean/28-HasCellRank.unique.md#frag-ee454f41) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`HasCellRank.abs_norm_det_updateRow_paddedLeading`](../../RemainingTerms/BorderedDeterminant.lean/32-HasCellRank.abs_norm_det_updateRow_paddedLeading.md#frag-d4204116) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`HasCellRank.frameProducts_mulVec_eq_zero_of_shared`](../../RemainingTerms/Denominators.lean/04-HasCellRank.frameProducts_mulVec_eq_zero_of_shared.md#frag-3b7cc36b) · `src/New/Spanning/RemainingTerms/Denominators.lean`
+- [`CharsAgree.leadingMinor_ne_zero`](../Climbing.lean/59-CharsAgree.leadingMinor_ne_zero.md#frag-092292f5) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`termDisc_eq_zero_iff_exists`](../Link.lean/52-termDisc_eq_zero_iff_exists.md#frag-81b2ed6f) · `src/New/Spanning/Unfolding/Link.lean`
 - [`HasCellRank.isLeast_normOnePairOccursFrom`](../TermStructure.lean/42-HasCellRank.isLeast_normOnePairOccursFrom.md#frag-ff916f23) · `src/New/Spanning/Unfolding/TermStructure.lean`
 <!-- /frag:links -->
 
@@ -57,7 +57,7 @@ content_hash: 853fe6610665
 ## 1 · `frameProducts_mulVec_of_frameImage_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9b7df10ddf7a noted=9b7df10ddf7a -->

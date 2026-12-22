@@ -61,7 +61,7 @@ content_hash: 202b7be8e96b
 ## 1 · `torsionPoint_comp_of_heckeIsogeny` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=50fa99f2fa1a noted=50fa99f2fa1a -->

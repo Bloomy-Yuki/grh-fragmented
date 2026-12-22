@@ -45,15 +45,15 @@ content_hash: 45af71bc2b49
 - [`finrank_eq_two_mul_card_infinitePlace`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-864ffc10) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 
 **Used by:**
-- [`smul_schrodingerOp_mem_standardData`](16-smul_schrodingerOp_mem_standardData.md#frag-9b6c88a1)
 - [`_root_.New.Modulus.card_residueRing_le`](15-_root_.New.Modulus.card_residueRing_le.md#frag-b788f352)
+- [`smul_schrodingerOp_mem_standardData`](16-smul_schrodingerOp_mem_standardData.md#frag-9b6c88a1)
 <!-- /frag:links -->
 
 <a id="frag-08cca921"></a>
 ## 1 · `absNorm_span_natCast_eq_pow_numInfPlaces` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b0c0b33a58a8 noted=b0c0b33a58a8 -->

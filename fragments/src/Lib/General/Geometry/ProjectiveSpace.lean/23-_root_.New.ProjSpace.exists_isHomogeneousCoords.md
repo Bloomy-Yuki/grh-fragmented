@@ -48,11 +48,11 @@ content_hash: a0d29596bb98
 
 **Used by:**
 - [`IsCoordsWithUnit.exists_descend_of_injective`](../../../Cohomology/PointClass/NoetherNormalization.lean/28-IsCoordsWithUnit.exists_descend_of_injective.md#frag-0b7a2a28) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
-- [`LineBundle.IsProjEmbedding.compactSpace_complexPoint`](../../../Shimura/Uniformisation/LieExponential.lean/20-LineBundle.IsProjEmbedding.compactSpace_complexPoint.md#frag-17aec946) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 - [`exists_hom_isHomogeneousCoords_of_cover`](31-exists_hom_isHomogeneousCoords_of_cover.md#frag-19e1e127)
 - [`exists_affine_chart`](41-exists_affine_chart.md#frag-e94090d7)
 - [`exists_reduced_projective_closure`](../../../Shimura/ThetaModuli/FlatClosure.lean/28-exists_reduced_projective_closure.md#frag-f4532b17) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
 - [`exists_isHomogeneousCoords_levelCoords`](../../../Shimura/ThetaModuli/UniversalFamily.lean/08-exists_isHomogeneousCoords_levelCoords.md#frag-f5b5d33f) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`LineBundle.IsProjEmbedding.compactSpace_complexPoint`](../../../Shimura/Uniformisation/LieExponential.lean/20-LineBundle.IsProjEmbedding.compactSpace_complexPoint.md#frag-17aec946) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 <!-- /frag:links -->
 
 <a id="frag-30c3ec58"></a>

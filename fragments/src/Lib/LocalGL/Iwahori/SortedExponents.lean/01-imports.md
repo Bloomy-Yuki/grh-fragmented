@@ -35,16 +35,17 @@ content_hash: 690db52e69a6
 <!-- frag:links -->
 **Source:** [`src/Lib/LocalGL/Iwahori/SortedExponents.lean` L2–74](../../../../../../src/Lib/LocalGL/Iwahori/SortedExponents.lean#L2-L74) · **File overview:** [SortedExponents.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`](../QuadraticRelation.lean/README.md)
+- [`src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`](../../Shintani/LiftingGreenCharacters.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-fc9b0e94"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c2b7cb0089c5 noted=c2b7cb0089c5 -->
@@ -56,10 +57,7 @@ import Lib.LocalGL.Shintani.LiftingGreenCharacters
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-b4d0324b"></a>
@@ -141,7 +139,7 @@ variable {F : Type*} [Field F] [Valued F ℤᵐ⁰] {N : ℕ}
   {ρ : Rep ℂ (GL (Fin N) F)} [IsSmoothRep ρ.ρ]
   {ϖ : Fˣ} {θ : Fin N → Fˣ →* ℂˣ} {l : ρ →ₗ[ℂ] ℂ} {x : ρ} {τ : (Fin N → Fˣ) → ℂ}
 ```
-<sub>`frag:b4d0324b` · L6–74</sub>
+<sub>`frag:b4d0324b` · L6–74 · uses [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

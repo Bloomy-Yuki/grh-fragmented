@@ -46,7 +46,7 @@ content_hash: a1d30a459f8d
 ## 1 · `rankOneRep` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d8b904b6b006 noted=d8b904b6b006 -->

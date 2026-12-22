@@ -35,16 +35,16 @@ content_hash: 26bb6a647cec
 <!-- frag:links -->
 **Source:** [`src/New/Derivatives/Field/PrimeDecomposition.lean` L2–36](../../../../../../src/New/Derivatives/Field/PrimeDecomposition.lean#L2-L36) · **File overview:** [PrimeDecomposition.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/ClassField/Places/ValuationSubrings.lean`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/README.md)
+- [`src/New/Reduction/Data/FieldsAndPlaces.lean`](../../../Reduction/Data/FieldsAndPlaces.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-5a19e714"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fcc9033b29dc noted=fcc9033b29dc -->
@@ -56,10 +56,7 @@ import New.Reduction.Data.FieldsAndPlaces
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-fa3a2839"></a>

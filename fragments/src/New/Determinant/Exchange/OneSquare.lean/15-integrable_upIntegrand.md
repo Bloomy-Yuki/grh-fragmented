@@ -46,15 +46,15 @@ content_hash: 7b2a08e3f9bf
 - [`exists_upIntegrand_bound`](14-exists_upIntegrand_bound.md#frag-892385ee)
 
 **Used by:**
-- [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-232a0180)
 - [`exists_integral_upIntegrand_eq_mul_integral_lift`](21-exists_integral_upIntegrand_eq_mul_integral_lift.md#frag-8b10c658)
+- [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-232a0180)
 <!-- /frag:links -->
 
 <a id="frag-069261fe"></a>
 ## 1 · `integrable_upIntegrand` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9088d8385365 noted=9088d8385365 -->

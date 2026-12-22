@@ -46,9 +46,9 @@ content_hash: 054b11d4ecf1
 - [`New.compUpTo_zero_apply`, `New.compUpTo_succ_apply`](03-New.compUpTo_zero_apply-and-1-more.md#frag-07a41877)
 
 **Used by:**
-- [`gaugeLe_compositeLift_at_N`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/18-gaugeLe_compositeLift_at_N.md#frag-282f78b6) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`isJointlyInvariant_of_plainTensor`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/19-isJointlyInvariant_of_plainTensor.md#frag-a6a604c2) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`map_pure`](12-map_pure.md#frag-bc055ad8)
+- [`isJointlyInvariant_of_plainTensor`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/19-isJointlyInvariant_of_plainTensor.md#frag-a6a604c2) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`gaugeLe_compositeLift_at_N`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/18-gaugeLe_compositeLift_at_N.md#frag-282f78b6) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-e9e4d3c4"></a>

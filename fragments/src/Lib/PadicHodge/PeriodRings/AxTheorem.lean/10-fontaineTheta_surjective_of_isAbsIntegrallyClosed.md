@@ -41,8 +41,8 @@ content_hash: a7b690bdb153
 - [`untilt_surjective_of_isAbsIntegrallyClosed`](09-untilt_surjective_of_isAbsIntegrallyClosed.md#frag-2847578f)
 
 **Used by:**
-- [`thickeningProj_surjective`](../../../PadicComparison/HodgeTate/GenericFibre.lean/10-thickeningProj_surjective.md#frag-c185a78f) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`thetaIso`](../../../PadicComparison/Descent/TestCovers.lean/11-thetaIso.md#frag-cc56d3ba) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`thickeningProj_surjective`](../../../PadicComparison/HodgeTate/GenericFibre.lean/10-thickeningProj_surjective.md#frag-c185a78f) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`theta_surjective`](../Ainf.lean/43-frobEnd_bijective-and-6-more.md#frag-d496a243) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: a7b690bdb153
 ## 1 · `fontaineTheta_surjective_of_isAbsIntegrallyClosed` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c3011fdbdb4d noted=c3011fdbdb4d -->

@@ -49,7 +49,7 @@
 | 37 | [`New.SiegelWeil.sum_norm_mul_norm_zeroTerm_le`](37-New.SiegelWeil.sum_norm_mul_norm_zeroTerm_le.md) | lemma | 922–959 | — | — | ⬜ | *not described yet* |
 | 38 | [`New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm`](38-New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm.md) | lemma | 962–1032 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MixedModel.lean](../../../Weil/DualPair/MixedModel.lean/README.md) · [HeckeTransfer.lean](../../../Weil/Unramified/HeckeTransfer.lean/README.md)
+**Uses files:** [`src/Lib/Weil/DualPair/MixedModel.lean`](../../../Weil/DualPair/MixedModel.lean/README.md) · [`src/Lib/Weil/Unramified/HeckeTransfer.lean`](../../../Weil/Unramified/HeckeTransfer.lean/README.md)
 
-**Used by files:** [StrongApproximation.lean](../StrongApproximation.lean/README.md) · [WeilRange.lean](../WeilRange.lean/README.md) · [HyperbolicPlaneStep.lean](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/Formula/StrongApproximation.lean`](../StrongApproximation.lean/README.md) · [`src/Lib/SiegelWeil/Formula/WeilRange.lean`](../WeilRange.lean/README.md) · [`src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/README.md)
 <!-- /frag:index -->

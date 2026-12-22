@@ -36,7 +36,7 @@
 | 24 | [`neg_one_pow_mul_sum_integral_dsKernel`](24-neg_one_pow_mul_sum_integral_dsKernel.md) | theorem | 548–606 | — | — | ⬜ | *not described yet* |
 | 25 | [`harish_chandra_degree_and_orbital`](25-harish_chandra_degree_and_orbital.md) | theorem | 609–631 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MultiplicityOrbitalIntegral.lean](../MultiplicityOrbitalIntegral.lean/README.md) · [OpenOrbitIntegral.lean](../OpenOrbitIntegral.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`](../MultiplicityOrbitalIntegral.lean/README.md) · [`src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`](../OpenOrbitIntegral.lean/README.md)
 
-**Used by files:** [TraceComparison.lean](../../../Adelic/TraceFormula/TraceComparison.lean/README.md) · [FillingData.lean](../../../../New/Spanning/Bessel/FillingData.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/TraceComparison.lean`](../../../Adelic/TraceFormula/TraceComparison.lean/README.md) · [`src/New/Spanning/Bessel/FillingData.lean`](../../../../New/Spanning/Bessel/FillingData.lean/README.md)
 <!-- /frag:index -->

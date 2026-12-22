@@ -51,7 +51,7 @@ content_hash: 2fe63013d4f1
 ## 1 · `torsionValue_translatedYThetaCube_sq_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db7469bb8f0e noted=db7469bb8f0e -->

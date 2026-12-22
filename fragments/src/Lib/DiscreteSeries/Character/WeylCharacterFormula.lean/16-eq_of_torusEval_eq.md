@@ -40,12 +40,12 @@ content_hash: 3bee0d3d8823
 - [`torusEval_eq_sum`](03-torusEval_eq_sum.md#frag-044eb571)
 
 **Used by:**
-- [`integral_conj_kTypeChar`](../MultiplicityOrbitalIntegral.lean/03-integral_conj_kTypeChar.md#frag-0dfae24f) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`prod_noncompact_neg`](../FormalDegree.lean/07-prod_noncompact_neg.md#frag-1c94bfdd) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
-- [`weyl_denominator`](39-weyl_denominator.md#frag-2a05ecbd)
-- [`torusEval_comp_eq_mul_iff`](19-torusEval_comp_eq_mul_iff.md#frag-4ee7fbdb)
+- [`integral_conj_kTypeChar`](../MultiplicityOrbitalIntegral.lean/03-integral_conj_kTypeChar.md#frag-0dfae24f) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`New.Orbital.exists_alternant_eq_rootProd_mul`](../MultiplicityOrbitalIntegral.lean/13-New.Orbital.exists_alternant_eq_rootProd_mul.md#frag-6645ebec) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`linearCombination_apply_conj`](../MultiplicityOrbitalIntegral.lean/17-linearCombination_apply_conj.md#frag-c575f1a0) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`torusEval_comp_eq_mul_iff`](19-torusEval_comp_eq_mul_iff.md#frag-4ee7fbdb)
+- [`weyl_denominator`](39-weyl_denominator.md#frag-2a05ecbd)
 <!-- /frag:links -->
 
 <a id="frag-32dce8ad"></a>

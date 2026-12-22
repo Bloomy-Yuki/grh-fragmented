@@ -40,18 +40,18 @@ content_hash: cc171ccd1998
 - [`cellChart`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/08-cellChart-and-2-more.md#frag-d9174f4d) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 
 **Used by:**
-- [`IsCutBessel.descent_last_entry_of_norm_le_one`](07-IsCutBessel.descent_last_entry_of_norm_le_one.md#frag-0a1fcfc9)
-- [`exists_hasLocalBounds_of_isCutBessel`](26-exists_hasLocalBounds_of_isCutBessel.md#frag-1ef7a9d7)
 - [`IsCutBessel.continuous_normalizedCellIntegral`](03-IsCutBessel.continuous_normalizedCellIntegral.md#frag-9733ed38)
+- [`IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry`](05-IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry.md#frag-f4f27e8f)
+- [`IsCutBessel.descent_last_entry_of_norm_le_one`](07-IsCutBessel.descent_last_entry_of_norm_le_one.md#frag-0a1fcfc9)
 - [`IsCutBessel.integrable_and_integral_wave_mul_inner_normalizedCellIntegral`](08-IsCutBessel.integrable_and_integral_wave_mul_inner_normalize.md#frag-a09d25ab)
-- [`IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry`](05-IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry.md#frag-de2c8602)
+- [`exists_hasLocalBounds_of_isCutBessel`](26-exists_hasLocalBounds_of_isCutBessel.md#frag-1ef7a9d7)
 <!-- /frag:links -->
 
 <a id="frag-97612392"></a>
 ## 1 · `normalizedCellIntegral` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7541c7fb414b noted=7541c7fb414b -->

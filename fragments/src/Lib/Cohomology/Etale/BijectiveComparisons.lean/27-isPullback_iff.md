@@ -38,14 +38,14 @@ content_hash: 81c1a1c19ee4
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`isPullback_cech`](29-isPullback_cech.md#frag-8bc932ea)
+- [`isBijective_of_fibres`](41-isBijective_of_fibres.md#frag-25d8ce2e)
+- [`HasUniversalPoints.isBijective_subfunctor`](45-HasUniversalPoints.isBijective-and-1-more.md#frag-2fddba90)
 - [`isRelAffine_ι_of_forall_map_mem_iff`](../FilteredLimits.lean/21-isRelAffine_-_of_forall_map_mem_iff.md#frag-1048fcb5) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`IsRelAffine.preimage`](../ProperFunctors.lean/02-IsRelAffine.preimage-and-1-more.md#frag-17054a65) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`IsRelAffine.hasCohomDenseImage_of_lifts`](../ProperFunctors.lean/18-IsRelAffine.hasCohomDenseImage_of_lifts.md#frag-1947bfe0) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`isBijective_of_fibres`](41-isBijective_of_fibres.md#frag-25d8ce2e)
-- [`HasUniversalPoints.isBijective_subfunctor`](45-HasUniversalPoints.isBijective-and-1-more.md#frag-2fddba90)
 - [`IsCohomDense.of_affine_cover`](../ProperFunctors.lean/19-IsCohomDense.of_affine_cover.md#frag-4debf82f) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`of_isPullback`](../ProperFunctors.lean/21-of_isPullback.md#frag-57f0acf0) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`isPullback_cech`](29-isPullback_cech.md#frag-8bc932ea)
 - [`sliceEquiv`](../../TorsionTheories.lean/18-sliceEquiv.md#frag-a83f1f84) · `src/Lib/Cohomology/TorsionTheories.lean`
 <!-- /frag:links -->
 

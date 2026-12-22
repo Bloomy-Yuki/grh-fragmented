@@ -51,15 +51,15 @@ content_hash: 48d14262cbbd
 - [`ellVal_zero`](02-norm_coe_le_one-and-3-more.md#frag-b62f30a1)
 
 **Used by:**
-- [`sum_min_ellVal_sub_le`](../../../../New/Congruences/Selmer/RootsOfUnity.lean/15-sum_min_ellVal_sub_le.md#frag-19875238) · `src/New/Congruences/Selmer/RootsOfUnity.lean`
 - [`exists_eq_C_mul_map_residue_ne_zero`](12-exists_eq_C_mul_map_residue_ne_zero.md#frag-c5f9a0bf)
+- [`sum_min_ellVal_sub_le`](../../../../New/Congruences/Selmer/RootsOfUnity.lean/15-sum_min_ellVal_sub_le.md#frag-19875238) · `src/New/Congruences/Selmer/RootsOfUnity.lean`
 - [`exists_ellVal_eval_update_le_add`](../../../../New/Congruences/Selmer/RootsOfUnity.lean/23-exists_ellVal_eval_update_le_add.md#frag-7e3d5bb4) · `src/New/Congruences/Selmer/RootsOfUnity.lean`
-- [`exists_point_ellVal_universalChar_le`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/24-exists_point_ellVal_universalChar_le.md#frag-786459e0) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`gaussVal_X_sub_C`](16-gaussVal_X_sub_C.md#frag-91a3a8fa)
 - [`exists_boundsSelmer_ellVal_eval_le`](../../../../New/Congruences/Selmer/Line.lean/15-exists_boundsSelmer_ellVal_eval_le.md#frag-a00ebb9a) · `src/New/Congruences/Selmer/Line.lean`
+- [`exists_point_ellVal_universalChar_le`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/24-exists_point_ellVal_universalChar_le.md#frag-786459e0) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`gaussVal_one`](15-gaussVal_one-and-3-more.md#frag-9aa60a93)
 - [`gaussVal_tiePolynomial_le`](../../../../New/Congruences/Selmer/Line.lean/09-gaussVal_tiePolynomial_le.md#frag-143ba3a7) · `src/New/Congruences/Selmer/Line.lean`
 - [`exists_polynomial_one_sub_mul_one_sub_inv`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/09-exists_polynomial_one_sub_mul_one_sub_inv.md#frag-4929dae1) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
-- [`gaussVal_one`](15-gaussVal_one-and-3-more.md#frag-9aa60a93)
 - [`exists_polynomial_eulerFactor`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/10-exists_polynomial_eulerFactor.md#frag-a57fb267) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`exists_forall_ellVal_eval_eq_gaussVal`](14-exists_forall_ellVal_eval_eq_gaussVal.md#frag-259dd98c)
 <!-- /frag:links -->

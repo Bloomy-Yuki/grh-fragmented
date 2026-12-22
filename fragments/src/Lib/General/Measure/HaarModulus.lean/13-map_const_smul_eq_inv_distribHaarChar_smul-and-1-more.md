@@ -40,9 +40,9 @@ content_hash: 79564cd95735
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_integralPlace`](../../../../New/Spanning/MainTerm/FillingLevel.lean/18-exists_integralPlace.md#frag-069e9d81) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`measurePreserving_idele_mul`](../../../ClassField/HeckeL/IdelicThetaSum.lean/07-measurePreserving_idele_mul.md#frag-98df1abb) · `src/Lib/ClassField/HeckeL/IdelicThetaSum.lean`
 - [`map_mulVec_haar_finAdele`](../../../Adelic/Adeles/IdeleModulus.lean/16-map_mulVec_haar_finAdele.md#frag-b38d9ef2) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
+- [`measurePreserving_idele_mul`](../../../ClassField/HeckeL/IdelicThetaSum.lean/07-measurePreserving_idele_mul.md#frag-98df1abb) · `src/Lib/ClassField/HeckeL/IdelicThetaSum.lean`
+- [`exists_integralPlace`](../../../../New/Spanning/MainTerm/FillingLevel.lean/18-exists_integralPlace.md#frag-069e9d81) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-ca7dfce4"></a>

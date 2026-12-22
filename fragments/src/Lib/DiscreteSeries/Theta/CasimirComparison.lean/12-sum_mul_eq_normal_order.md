@@ -39,8 +39,8 @@ content_hash: 135259dd8b4a
 - [`sum_add_scalar_mul_add_scalar`](11-sum_add_scalar_mul_add_scalar.md#frag-906bc0fa)
 
 **Used by:**
-- [`centredCasimir_swap_oscRows`](23-centredCasimir_swap_oscRows.md#frag-85543ec6)
 - [`centredCasimir_oscRows`](22-centredCasimir_oscRows.md#frag-8bce72f4)
+- [`centredCasimir_swap_oscRows`](23-centredCasimir_swap_oscRows.md#frag-85543ec6)
 <!-- /frag:links -->
 
 <a id="frag-db52ddf3"></a>

@@ -39,38 +39,38 @@ content_hash: df2cb826415d
 - [`HasColumnsBelow`](../../../../Lib/GLn/Dual.lean/27-HasColumnsBelow.md#frag-b3969ba9) · `src/Lib/GLn/Dual.lean`
 
 **Used by:**
-- [`reducedInverse_mul_eq_iff`](32-reducedInverse_mul_eq_iff.md#frag-001d0fb7)
-- [`IsGlued`](26-IsGlued.md#frag-0919a024)
-- [`reduceAt_liftMod_congruenceGroup`](24-reduceAt_liftMod_congruenceGroup.md#frag-126593f7)
-- [`isBlockNormalised_iff`](31-isBlockNormalised_iff.md#frag-14e83530)
+- [commands](../GluedForms.lean/01-imports.md#frag-27710c65) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`denominatorExponent`](../GluedForms.lean/11-denominatorExponent.md#frag-17a2e486) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`code`](../GluedForms.lean/01-imports.md#frag-27710c65) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`DividedSplitting.algFormRep_conj_block_eq_self`](../../FalseLifts/PeriodsOfFalseLifts.lean/14-DividedSplitting.algFormRep_conj_block_eq_self.md#frag-30b34e3d) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-399b7956) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`isBlockNormalised_mul_iff`](34-isBlockNormalised_mul_iff.md#frag-49658c63)
-- [`mem_congruenceGroup_iff`](23-mem_congruenceGroup_iff.md#frag-57ae4f80)
-- [`productForm`](28-productForm.md#frag-5bd8c007)
-- [`exists_divisor_assoc_stackOverGenScalar`](35-exists_divisor_assoc_stackOverGenScalar.md#frag-5c5c14f4)
+- [`genResidue`](12-genResidue.md#frag-e006f3f8)
+- [`genResidue_smul_eq_inclMatrix_iff`](13-genResidue_smul_eq_inclMatrix_iff.md#frag-c1dbb131)
 - [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c)
-- [`exists_mul_glueMatrix_eq`](37-exists_mul_glueMatrix_eq.md#frag-8a3601fa)
-- [`IsGlued.indicator_eq_sum`](27-IsGlued.indicator_eq_sum.md#frag-9cd11dab)
-- [`exists_isGlued`](38-exists_isGlued.md#frag-9e627cc0)
 - [`rowFixingLevel_le_levelOf`](21-rowFixingLevel_le_levelOf.md#frag-a12f47ca)
 - [`congruenceGroup`](22-congruenceGroup.md#frag-a74a697f)
+- [`mem_congruenceGroup_iff`](23-mem_congruenceGroup_iff.md#frag-57ae4f80)
+- [`reduceAt_liftMod_congruenceGroup`](24-reduceAt_liftMod_congruenceGroup.md#frag-126593f7)
 - [`IsBlockNormalised`](25-IsBlockNormalised.md#frag-c1a855ec)
-- [`genResidue_smul_eq_inclMatrix_iff`](13-genResidue_smul_eq_inclMatrix_iff.md#frag-c1dbb131)
-- [`mul_congruenceGroup_eq_smul_iff`](33-mul_congruenceGroup_eq_smul_iff.md#frag-c1fd432e)
-- [`splittingV`](../GluingMaps.lean/11-splittingV.md#frag-d6b1297e) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`genResidue`](12-genResidue.md#frag-e006f3f8)
+- [`IsGlued`](26-IsGlued.md#frag-0919a024)
+- [`IsGlued.indicator_eq_sum`](27-IsGlued.indicator_eq_sum.md#frag-9cd11dab)
+- [`productForm`](28-productForm.md#frag-5bd8c007)
 - [`exists_congruenceGroup_inv_eq_one_sub`](29-exists_congruenceGroup_inv_eq_one_sub.md#frag-ea44e615)
+- [`isBlockNormalised_iff`](31-isBlockNormalised_iff.md#frag-14e83530)
+- [`reducedInverse_mul_eq_iff`](32-reducedInverse_mul_eq_iff.md#frag-001d0fb7)
+- [`mul_congruenceGroup_eq_smul_iff`](33-mul_congruenceGroup_eq_smul_iff.md#frag-c1fd432e)
+- [`isBlockNormalised_mul_iff`](34-isBlockNormalised_mul_iff.md#frag-49658c63)
+- [`exists_divisor_assoc_stackOverGenScalar`](35-exists_divisor_assoc_stackOverGenScalar.md#frag-5c5c14f4)
 - [`exists_genResidue_mul_stackOverGenScalar_eq_zero`](36-exists_genResidue_mul_stackOverGenScalar_eq_zero.md#frag-f1ca9932)
+- [`exists_mul_glueMatrix_eq`](37-exists_mul_glueMatrix_eq.md#frag-8a3601fa)
+- [`exists_isGlued`](38-exists_isGlued.md#frag-9e627cc0)
+- [`splittingV`](../GluingMaps.lean/11-splittingV.md#frag-d6b1297e) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`DividedSplitting.algFormRep_conj_block_eq_self`](../../FalseLifts/PeriodsOfFalseLifts.lean/14-DividedSplitting.algFormRep_conj_block_eq_self.md#frag-30b34e3d) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-399b7956) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-85c0d5e6"></a>
 ## 1 · `DividedSplitting` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe52ee7c0517 noted=fe52ee7c0517 -->

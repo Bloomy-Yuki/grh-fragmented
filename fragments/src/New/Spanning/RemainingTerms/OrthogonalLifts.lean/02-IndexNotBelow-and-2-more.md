@@ -41,23 +41,23 @@ content_hash: 708313ceffb4
 - [`framePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
-- [`IsOrthogonalLift.eq_mul_of_isotropicRows_mul_eq_zero`](../LinkLattice.lean/23-IsOrthogonalLift.eq_mul_of_isotropicRows_mul_eq_zero.md#frag-053d5591) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`IsOrthogonalLift`](03-IsOrthogonalLift.md#frag-096cec27)
-- [`hasLevelLifts_of_col_mem`](../LinkLattice.lean/24-hasLevelLifts_of_col_mem.md#frag-0d0e6704) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`IsOrthogonalLift.exists_mul_classOf_eq_and_linkMatrix_mul_eq`](../LinkLattice.lean/07-IsOrthogonalLift.exists_mul_classOf_eq_and_linkMatrix_mul_eq.md#frag-0ed66c40) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`IsOrthogonalLift.exists_basis_orthogonal`](../LinkLattice.lean/02-IsOrthogonalLift.exists_basis_orthogonal.md#frag-1c510030) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`IsOrthogonalLift.toCols₁_mul_self`](11-IsOrthogonalLift.toCols1_mul_self.md#frag-57ca9a0e)
-- [`IsOrthogonalLift.col_mem_colLattice_isotropicFramePair`](../LinkLattice.lean/08-IsOrthogonalLift.col_mem_colLattice_isotropicFramePair.md#frag-65c4653b) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`exists_orthogonal_lift`](05-exists_orthogonal_lift.md#frag-77c3d732)
-- [`IsOrthogonalLift.apply_inl`](06-IsOrthogonalLift.apply_inl.md#frag-87455be3)
-- [`exists_lifts_linkDiscSq_le`](../LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`classOf`](../LinkLattice.lean/03-classOf.md#frag-95881d72) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`classCoord_orthogonal`](../LinkLattice.lean/04-classCoord_orthogonal.md#frag-9e8012ee) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`IsOrthogonalLift.gram_add_border`](12-IsOrthogonalLift.gram_add_border.md#frag-005757ab)
-- [`abs_norm_det_gram_eq_abs_norm_subframeMinor_sq`](14-abs_norm_det_gram_eq_abs_norm_subframeMinor_sq.md#frag-37378393)
-- [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](../LinkLattice.lean/10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-449a8003) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`IsOrthogonalLift.gram_classOf_add_border`](../LinkLattice.lean/09-IsOrthogonalLift.gram_classOf_add_border.md#frag-58d080c1) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`IsOrthogonalLift.exists_mul_classOf_eq_and_linkMatrix_mul_eq`](../LinkLattice.lean/07-IsOrthogonalLift.exists_mul_classOf_eq_and_linkMatrix_mul_eq.md#frag-0ed66c40) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`IsOrthogonalLift.col_mem_colLattice_isotropicFramePair`](../LinkLattice.lean/08-IsOrthogonalLift.col_mem_colLattice_isotropicFramePair.md#frag-65c4653b) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`exists_lifts_linkDiscSq_le`](../LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`IsOrthogonalLift.eq_mul_of_isotropicRows_mul_eq_zero`](../LinkLattice.lean/23-IsOrthogonalLift.eq_mul_of_isotropicRows_mul_eq_zero.md#frag-053d5591) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`hasLevelLifts_of_col_mem`](../LinkLattice.lean/24-hasLevelLifts_of_col_mem.md#frag-0d0e6704) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`IsOrthogonalLift`](03-IsOrthogonalLift.md#frag-096cec27)
+- [`exists_orthogonal_lift`](05-exists_orthogonal_lift.md#frag-77c3d732)
+- [`IsOrthogonalLift.apply_inl`](06-IsOrthogonalLift.apply_inl.md#frag-87455be3)
+- [`IsOrthogonalLift.toCols₁_mul_self`](11-IsOrthogonalLift.toCols1_mul_self.md#frag-57ca9a0e)
 - [`IsOrthogonalLift.toCols₁_mul_lastPair`](../LinkLattice.lean/06-IsOrthogonalLift.toCols1_mul_toCols2-and-3-more.md#frag-aa1f4e40) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`IsOrthogonalLift.gram_classOf_add_border`](../LinkLattice.lean/09-IsOrthogonalLift.gram_classOf_add_border.md#frag-a3cf5e5b) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](../LinkLattice.lean/10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-449a8003) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`IsOrthogonalLift.gram_add_border`](12-IsOrthogonalLift.gram_add_border.md#frag-005757ab)
+- [`abs_norm_det_gram_eq_abs_norm_subframeMinor_sq`](14-abs_norm_det_gram_eq_abs_norm_subframeMinor_sq.md#frag-47f89484)
 <!-- /frag:links -->
 
 <a id="frag-7503c273"></a>

@@ -56,7 +56,7 @@ content_hash: 162b632e359a
 ## 1 · `span_mem_invtSubmodule_heckePolyOnForms` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bbe5b0a0609c noted=bbe5b0a0609c -->

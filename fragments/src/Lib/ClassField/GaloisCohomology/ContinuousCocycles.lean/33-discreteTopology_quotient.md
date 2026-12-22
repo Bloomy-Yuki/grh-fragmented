@@ -46,7 +46,7 @@ content_hash: d582f7d0fc82
 ## 1 · `discreteTopology_quotient` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=217b95f447b0 noted=217b95f447b0 -->

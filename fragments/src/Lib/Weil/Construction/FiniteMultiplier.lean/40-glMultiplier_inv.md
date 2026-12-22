@@ -44,8 +44,8 @@ content_hash: b2036b7818be
 - [`chiFin_denominatorIdele_inv`](38-chiFin_denominatorIdele_inv.md#frag-b087afaa)
 
 **Used by:**
-- [`upsilon_mul_finMultiplier`](55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-006ade63)
 - [`glMultiplier_star_inv_mul`](47-glMultiplier_star_inv_mul.md#frag-2070e61e)
+- [`upsilon_mul_finMultiplier`](55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-006ade63)
 <!-- /frag:links -->
 
 <a id="frag-85b26f38"></a>

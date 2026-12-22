@@ -51,7 +51,7 @@ content_hash: 7dbfe6a92f24
 ## 1 · `multiplier_eq_exp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=54525701df99 noted=54525701df99 -->

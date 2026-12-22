@@ -39,20 +39,20 @@ content_hash: d08e6ec14260
 - [`entryCoeff`](15-entryRow-and-3-more.md#frag-e061e0c8)
 
 **Used by:**
-- [`exists_eval_entryFormValue_eq_pow_deepOrder`](24-exists_eval_entryFormValue_eq_pow_deepOrder.md#frag-01691bcf)
+- [`entryFormValue_pow`](20-entryFormValue_pow.md#frag-500a2bd5)
+- [`exists_specializeShallow_polyAction_X_eq_sub`](21-exists_specializeShallow_polyAction_X_eq_sub.md#frag-79fb0d8e)
+- [`exists_eval_entryFormValue_eq_dotProduct`](23-exists_eval_entryFormValue_eq_dotProduct.md#frag-52237245)
+- [`exists_eval_entryFormValue_eq_pow_deepOrder`](24-exists_eval_entryFormValue_eq_pow_deepOrder.md#frag-094cdbd3)
 - [`entryFormValue_injective`](25-entryFormValue_injective.md#frag-1664df77)
 - [`specializeShallow_polyOfCoeffs_mem_vanishingIdeal_pow`](26-specializeShallow_polyOfCoeffs_mem_vanishingIdeal_pow.md#frag-3ce45159)
 - [`exists_le_weight_of_mem_deepForms`](27-exists_le_weight_of_mem_deepForms.md#frag-4de3cda4)
-- [`entryFormValue_pow`](20-entryFormValue_pow.md#frag-500a2bd5)
-- [`exists_eval_entryFormValue_eq_dotProduct`](23-exists_eval_entryFormValue_eq_dotProduct.md#frag-52237245)
-- [`exists_specializeShallow_polyAction_X_eq_sub`](21-exists_specializeShallow_polyAction_X_eq_sub.md#frag-653a5682)
 <!-- /frag:links -->
 
 <a id="frag-5dccce95"></a>
 ## 1 · `entryFormValue` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=154428e81ed2 noted=154428e81ed2 -->

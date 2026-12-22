@@ -45,12 +45,14 @@ content_hash: fc561da39f21
 - [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rightStabilizer`](../../../../Lib/Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`kernelForm_invariant`](14-kernelForm_invariant.md#frag-2a56c04a)
+- [`apply_doubleCoset_out`](../../../../Lib/Adelic/Hecke/ClassSums.lean/12-apply_doubleCoset_out.md#frag-a8c8bd43) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`classSum_eq_relIndex_smul`](../../../../Lib/Adelic/Hecke/ClassSums.lean/18-classSum_eq_relIndex_smul.md#frag-80fb38c8) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
-- [`exists_isTestForm_le_norm_inner_trivialLift`](../TwistedValueHeights.lean/19-exists_isTestForm_le_norm_inner_trivialLift.md#frag-0bf1f6c6) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`inner_trivialLift`](22-inner_trivialLift.md#frag-ae5d3fb9)
 - [`LValueData.normalizedCentralOp_trivialLift`](../CentralAction.lean/06-LValueData.normalizedCentralOp_trivialLift.md#frag-e9f47aad) · `src/New/OneLift/HeckeValues/CentralAction.lean`
+- [`inner_trivialLift`](22-inner_trivialLift.md#frag-ae5d3fb9)
+- [`exists_isTestForm_le_norm_inner_trivialLift`](../TwistedValueHeights.lean/19-exists_isTestForm_le_norm_inner_trivialLift.md#frag-0bf1f6c6) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-76354612"></a>
@@ -108,7 +110,7 @@ TODO(agent): one line saying what this block is.
   rw [Subgroup.relIndex_self, Nat.cast_one, one_smul] at h_translate
   exact h_translate.symm
 ```
-<sub>`frag:4e4b497a` · L304–321 · uses [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`kernelForm`](12-kernelForm.md#frag-ade70b39), [`chosenLevel`](13-chosenLevel-and-1-more.md#frag-da6b2bc1), [`rightStabilizer`](../../../../Lib/Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51), [`kernelForm_invariant`](14-kernelForm_invariant.md#frag-2a56c04a), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789)</sub>
+<sub>`frag:4e4b497a` · L304–321 · uses [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`kernelForm`](12-kernelForm.md#frag-ade70b39), [`chosenLevel`](13-chosenLevel-and-1-more.md#frag-da6b2bc1), [`rightStabilizer`](../../../../Lib/Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51), [`kernelForm_invariant`](14-kernelForm_invariant.md#frag-2a56c04a), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`apply_doubleCoset_out`](../../../../Lib/Adelic/Hecke/ClassSums.lean/12-apply_doubleCoset_out.md#frag-a8c8bd43), [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

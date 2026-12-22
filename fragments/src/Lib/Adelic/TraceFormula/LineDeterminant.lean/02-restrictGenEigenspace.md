@@ -38,22 +38,22 @@ content_hash: f585867995a7
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`trace_pow_mul_eq_sum`](06-trace_pow_mul_eq_sum.md#frag-03f89686)
+- [`restrictGenEigenspace_pow`](03-restrictGenEigenspace_pow.md#frag-ff3bc2dc)
+- [`trace_restrictGenEigenspace_mul`](04-trace_restrictGenEigenspace_mul.md#frag-a7f1a88a)
+- [`trace_restrictGenEigenspace_pow_mul`](05-trace_restrictGenEigenspace_pow_mul.md#frag-cd952268)
+- [`trace_pow_mul_eq_sum`](06-trace_pow_mul_eq_sum.md#frag-206948e1)
+- [`trace_restrictGenEigenspace_eq`](09-trace_restrictGenEigenspace_eq.md#frag-c0106778)
 - [`trace_restrictGenEigenspace_eq_of_ne_zero`](10-trace_restrictGenEigenspace_eq_of_ne_zero.md#frag-17e67d7f)
-- [`finrank_range_restrictGenEigenspace_eq`](23-finrank_range_restrictGenEigenspace_eq.md#frag-1ad8979c)
 - [`trace_restrictGenEigenspace_one`](11-trace_restrictGenEigenspace_one.md#frag-3fad3d42)
 - [`restrict_maxGenEigenspace`](19-restrict_maxGenEigenspace.md#frag-5e9abb7b)
-- [`trace_restrictGenEigenspace_mul`](04-trace_restrictGenEigenspace_mul.md#frag-a7f1a88a)
-- [`trace_restrictGenEigenspace_eq`](09-trace_restrictGenEigenspace_eq.md#frag-c0106778)
-- [`trace_restrictGenEigenspace_pow_mul`](05-trace_restrictGenEigenspace_pow_mul.md#frag-cd952268)
-- [`restrictGenEigenspace_pow`](03-restrictGenEigenspace_pow.md#frag-ff3bc2dc)
+- [`finrank_range_restrictGenEigenspace_eq`](23-finrank_range_restrictGenEigenspace_eq.md#frag-1ad8979c)
 <!-- /frag:links -->
 
 <a id="frag-204dc49b"></a>
 ## 1 · `restrictGenEigenspace` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=abd8fb39395b noted=abd8fb39395b -->

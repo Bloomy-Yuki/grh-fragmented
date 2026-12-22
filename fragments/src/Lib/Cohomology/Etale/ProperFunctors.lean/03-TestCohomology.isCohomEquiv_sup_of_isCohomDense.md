@@ -53,7 +53,7 @@ content_hash: d3659703eb72
 ## 1 · `TestCohomology.isCohomEquiv_sup_of_isCohomDense` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=17453691661a noted=17453691661a -->

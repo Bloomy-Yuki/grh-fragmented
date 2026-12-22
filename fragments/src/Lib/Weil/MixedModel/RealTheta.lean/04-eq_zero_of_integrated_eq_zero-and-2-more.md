@@ -55,8 +55,8 @@ content_hash: eefd05293008
 **Used by:**
 - [`IsAdapted.exists_map_vacVector_apply_zero_omega_eq`](19-IsAdapted.exists_map_vacVector_apply_zero_omega_eq.md#frag-b28181ba)
 - [`entireTheta_eq_integral`](07-entireTheta_eq_integral.md#frag-48add9cd)
-- [`taylor_line_eq_subst_jetSeries`](../../../../New/Derivatives/Vacuum/TightFrames.lean/21-taylor_line_eq_subst_jetSeries.md#frag-6ef5aacb) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`theta_integrated_polyVector_eq_integral_entireTheta`](09-theta_integrated_polyVector_eq_integral_entireTheta.md#frag-8979fbed)
+- [`taylor_line_eq_subst_jetSeries`](../../../../New/Derivatives/Vacuum/TightFrames.lean/21-taylor_line_eq_subst_jetSeries.md#frag-6ef5aacb) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`Parameters.map_jet_eq_integral`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/22-Parameters.map_jet_eq_integral.md#frag-d0c55b1f) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 

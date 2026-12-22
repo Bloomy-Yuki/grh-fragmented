@@ -39,15 +39,15 @@ content_hash: cea6a432c3ba
 - [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`det_mem_ofSize_of_last_row`](23-det_mem_ofSize_of_last_row.md#frag-11cef3c6)
 - [`det_mem_ofSize`](22-det_mem_ofSize.md#frag-ac889b02)
+- [`det_mem_ofSize_of_last_row`](23-det_mem_ofSize_of_last_row.md#frag-11cef3c6)
 <!-- /frag:links -->
 
 <a id="frag-9841164a"></a>
 ## 1 · `sum_fin_mem_ofSize` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=724d48057662 noted=724d48057662 -->

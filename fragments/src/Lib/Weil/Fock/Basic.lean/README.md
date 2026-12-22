@@ -51,7 +51,7 @@
 | 39 | [`realWeil_piTensor`](39-realWeil_piTensor.md) | lemma | 967–981 | — | — | ⬜ | *not described yet* |
 | 40 | [`realBoxProd_polyVector`](40-realBoxProd_polyVector.md) | lemma | 984–1005 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HermitianMatrices.lean](../../../General/LinearAlgebra/HermitianMatrices.lean/README.md) · [HaarModulus.lean](../../../General/Measure/HaarModulus.lean/README.md) · [IntegralOperators.lean](../../../General/Measure/IntegralOperators.lean/README.md) · [WeilOperators.lean](../../Construction/WeilOperators.lean/README.md)
+**Uses files:** [`src/Lib/General/LinearAlgebra/HermitianMatrices.lean`](../../../General/LinearAlgebra/HermitianMatrices.lean/README.md) · [`src/Lib/General/Measure/HaarModulus.lean`](../../../General/Measure/HaarModulus.lean/README.md) · [`src/Lib/General/Measure/IntegralOperators.lean`](../../../General/Measure/IntegralOperators.lean/README.md) · [`src/Lib/Weil/Construction/WeilOperators.lean`](../../Construction/WeilOperators.lean/README.md)
 
-**Used by files:** [FockDualPair.lean](../../../DiscreteSeries/Theta/FockDualPair.lean/README.md) · [AdelicRepresentation.lean](../../Construction/AdelicRepresentation.lean/README.md) · [WeightedNorms.lean](../WeightedNorms.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Theta/FockDualPair.lean`](../../../DiscreteSeries/Theta/FockDualPair.lean/README.md) · [`src/Lib/Weil/Construction/AdelicRepresentation.lean`](../../Construction/AdelicRepresentation.lean/README.md) · [`src/Lib/Weil/Fock/WeightedNorms.lean`](../WeightedNorms.lean/README.md)
 <!-- /frag:index -->

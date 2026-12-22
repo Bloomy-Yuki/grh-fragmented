@@ -38,9 +38,9 @@ content_hash: ae879d20ece3
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le`](32-IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le.md#frag-50a2c09e)
 - [`norm_sq_le_rows_add_columns_add_block`](11-norm_sq_le_rows_add_columns_add_block.md#frag-561fa52b)
 - [`norm_onBlock_gram_sub_one_le`](12-norm_onBlock_gram_sub_one_le.md#frag-62d21a87)
+- [`IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le`](32-IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le.md#frag-c44690fa)
 - [`IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePair_le`](35-IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePai.md#frag-e4811a62)
 - [`norm_onBlock_le`](10-norm_onBlock_le.md#frag-7812e93e)
 - [`IsLaplaceDatum.exists_laplaceIntegrand_eq_and_onBlock_eq`](33-IsLaplaceDatum.exists_laplaceIntegrand_eq_and_onBlock_eq.md#frag-d822ccf8)

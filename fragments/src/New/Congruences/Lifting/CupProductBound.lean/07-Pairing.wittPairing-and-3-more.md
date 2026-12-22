@@ -51,14 +51,14 @@ content_hash: d0d102a3f30c
 - [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 
 **Used by:**
-- [`Pairing.nsmul_modPairing_eq_coboundary`](16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-2a1e59da)
-- [`Pairing.phi_smul_sub_mem_smallPart`](15-Pairing.phi_smul_sub_mem_smallPart.md#frag-3c194b9b)
 - [`Pairing.smul_wittPairing`](11-Pairing.smul_wittPairing.md#frag-763f43d4)
+- [`Pairing.phi_smul_sub_mem_smallPart`](15-Pairing.phi_smul_sub_mem_smallPart.md#frag-3c194b9b)
+- [`Pairing.nsmul_modPairing_eq_coboundary`](16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-2a1e59da)
 - [`Pairing.IsScaledCupCoboundary.of_isSafePath`](17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-aa8da93c)
-- [`SidePairing.exists_isSafePath_of_stop`](../SafeMoves.lean/20-SidePairing.exists_isSafePath_of_stop.md#frag-a330f065) · `src/New/Congruences/Lifting/SafeMoves.lean`
-- [`isSafe_sum`](../SidePoints.lean/17-isSafe_sum.md#frag-a37c4d95) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`isSafePath_refl`](../SafeMoves.lean/22-isSafePath_refl-and-1-more.md#frag-ab269854) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`SidePairing.isSafe_of_orders`](../SafeMoves.lean/05-SidePairing.isSafe_of_orders.md#frag-b2946a2f) · `src/New/Congruences/Lifting/SafeMoves.lean`
+- [`SidePairing.exists_isSafePath_of_stop`](../SafeMoves.lean/20-SidePairing.exists_isSafePath_of_stop.md#frag-a330f065) · `src/New/Congruences/Lifting/SafeMoves.lean`
+- [`isSafePath_refl`](../SafeMoves.lean/22-isSafePath_refl-and-1-more.md#frag-ab269854) · `src/New/Congruences/Lifting/SafeMoves.lean`
+- [`isSafe_sum`](../SidePoints.lean/17-isSafe_sum.md#frag-a37c4d95) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`Pairing.IsSafePath`](08-Pairing.IsSafePath.md#frag-5ca8d91e)
 <!-- /frag:links -->
 

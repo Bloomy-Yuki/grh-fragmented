@@ -45,7 +45,7 @@ content_hash: dab4f9c3a343
 ## 1 · `_root_.PeriodPair.σ` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4ecbb8f942e0 noted=4ecbb8f942e0 -->

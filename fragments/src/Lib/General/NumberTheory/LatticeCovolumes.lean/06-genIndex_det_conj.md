@@ -50,7 +50,7 @@ content_hash: feb4fc9e4ca2
 ## 1 · `genIndex_det_conj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=47b9bcec5608 noted=47b9bcec5608 -->

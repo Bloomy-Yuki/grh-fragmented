@@ -40,17 +40,17 @@ content_hash: 8a148a3f602d
 - [`poissonConst`](22-GlobalHead-and-6-more.md#frag-b018be9f)
 
 **Used by:**
-- [`sq_sum_globalWeight_le`](50-sq_sum_globalWeight_le.md#frag-4d5142cd)
 - [`densitySum_succ_le_mul_densitySum_add`](31-densitySum_succ_le_mul_densitySum_add.md#frag-5c4c6330)
-- [`sieve`](51-sieve.md#frag-aaf1ea06)
 - [`densitySum_le`](32-densitySum_le.md#frag-f2cc2212)
+- [`sq_sum_globalWeight_le`](50-sq_sum_globalWeight_le.md#frag-4d5142cd)
+- [`sieve`](51-sieve.md#frag-aaf1ea06)
 <!-- /frag:links -->
 
 <a id="frag-af49aae7"></a>
 ## 1 · `poissonConst_nonneg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6f7bb11359f9 noted=6f7bb11359f9 -->

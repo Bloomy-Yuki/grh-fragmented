@@ -40,15 +40,15 @@ content_hash: 09144e2d2d1a
 - [`IsAppellHumbert.apply_smul_of_nonpos`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/40-IsAppellHumbert.apply_smul_of_nonpos.md#frag-1477e399) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
-- [`sections_le_span_monomialSection`](48-sections_le_span_monomialSection.md#frag-c994e679)
 - [`CMLattice.exists_eq_const_mul_twistedTranslate_theta`](../../ConjugateCurve.lean/17-CMLattice.exists_eq_const_mul_twistedTranslate_theta.md#frag-df21726c) · `src/Lib/CM/ConjugateCurve.lean`
+- [`sections_le_span_monomialSection`](48-sections_le_span_monomialSection.md#frag-c994e679)
 <!-- /frag:links -->
 
 <a id="frag-51343948"></a>
 ## 1 · `sections_zero_le_const` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f368fa6fcf44 noted=f368fa6fcf44 -->

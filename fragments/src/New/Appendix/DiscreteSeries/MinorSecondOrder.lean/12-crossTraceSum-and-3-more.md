@@ -44,19 +44,19 @@ content_hash: bd0e493a1e85
 
 **Used by:**
 - [`exists_expMinor_eq_cexp`](13-exists_expMinor_eq_cexp.md#frag-049ade74)
-- [`exists_det_one_add_proj_mul_eq_exp`](32-exists_det_one_add_proj_mul_eq_exp.md#frag-0c33f686)
-- [`crossTraceSum_coordProj_eq`](../OneMinor.lean/23-crossTraceSum_coordProj_eq.md#frag-0c5c2021) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`norm_crossTraceSum_sub_le`](../OneMinor.lean/19-norm_crossTraceSum_sub_le.md#frag-21e88467) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`differentiable_logMinorQuadratic_scaleCross`](28-differentiable_logMinorQuadratic_scaleCross.md#frag-573432c9)
-- [`logMinorRemainder_conj`](19-logMinorRemainder_conj.md#frag-5c2fbfad)
 - [`logMinorRemainder_eq_zero`](18-logMinorRemainder_eq_zero.md#frag-6473cc3e)
+- [`logMinorRemainder_conj`](19-logMinorRemainder_conj.md#frag-5c2fbfad)
+- [`differentiable_logMinorQuadratic_scaleCross`](28-differentiable_logMinorQuadratic_scaleCross.md#frag-573432c9)
+- [`exists_det_one_add_proj_mul_eq_exp`](32-exists_det_one_add_proj_mul_eq_exp.md#frag-0c33f686)
+- [`norm_crossTraceSum_sub_le`](../OneMinor.lean/19-norm_crossTraceSum_sub_le.md#frag-21e88467) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
+- [`crossTraceSum_coordProj_eq`](../OneMinor.lean/23-crossTraceSum_coordProj_eq.md#frag-0c5c2021) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
 - [`exists_principalMinor_conj_reducedExp_eq_cexp`](../OneMinor.lean/26-exists_principalMinor_conj_reducedExp_eq_cexp.md#frag-fbc39aa3) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`differentiable_expMinor_scaleCross`](27-differentiable_expMinor_scaleCross.md#frag-1cb5c37f)
 - [`expMinor_eq_cexp_logMinorQuadratic_add_logMinorRemainder`](14-expMinor_eq_cexp_logMinorQuadratic_add_logMinorRemainder.md#frag-c86697f4)
 - [`expMinor_mul_mem_slitPlane`](16-expMinor_mul_mem_slitPlane.md#frag-d7f5fe16)
+- [`differentiable_expMinor_scaleCross`](27-differentiable_expMinor_scaleCross.md#frag-1cb5c37f)
+- [`norm_logMinorRemainder_le_of_norm_le`](15-norm_logMinorRemainder_le_of_norm_le.md#frag-f864d5f2)
 - [`logMinorRemainder_scaleCross_neg`](30-logMinorRemainder_scaleCross_neg.md#frag-264301e4)
-- [`norm_logMinorRemainder_le_of_norm_le`](15-norm_logMinorRemainder_le_of_norm_le.md#frag-334393ff)
-- [`norm_logMinorRemainder_le`](31-norm_logMinorRemainder_le.md#frag-679c4309)
+- [`norm_logMinorRemainder_le`](31-norm_logMinorRemainder_le.md#frag-d1b70b27)
 <!-- /frag:links -->
 
 <a id="frag-ebb717be"></a>

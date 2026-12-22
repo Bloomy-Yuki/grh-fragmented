@@ -48,25 +48,25 @@ content_hash: 64f6478f82ff
 - [`thetaGeneric_mu`](08-thetaGeneric_mu.md#frag-c3b3791f)
 
 **Used by:**
-- [`projSpace.exists_hodgeTateMap_pointClass_line`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`thickeningOver.shortExact_oneSubMu`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/05-thickeningOver.shortExact_oneSubMu.md#frag-5826f1b9) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`IsChartCovered.pairRestrictBijective`](../Map.lean/37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`projSpace.exists_map_eq_map_of_isTodaCancellation`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-633c05bb) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`proj_map_fst`](../Map.lean/05-proj_map_fst.md#frag-63aa00fa) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`mulMu_proj_mul`](30-mulMu_proj_mul.md#frag-6d5eb426)
-- [`proj_mulMu`, `mulMu_thickeningProj`](29-mulMu_thickeningProj-and-1-more.md#frag-79d6af4e)
-- [`teichmullerCoordinate_comp_proj_charTwist`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/16-teichmullerCoordinate_comp_proj_charTwist.md#frag-8f19559d) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`exists_teichmuller_coordinate`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/17-exists_teichmuller_coordinate.md#frag-9f475c05) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`pull_mk₀_comp_contractionPow_one_eq_pull_extClass_oneSubMu`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/06-pull_mk0_comp_contractionPow_one_eq_pull_extClass_oneSubMu.md#frag-a5e7d597) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`PairRing`](../Map.lean/04-testMap-and-6-more.md#frag-df5d0a0b) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`teichmullerCoordinate_comp_proj_charTwist`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/16-teichmullerCoordinate_comp_proj_charTwist.md#frag-a904b4c5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`exists_teichmuller_coordinate`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/17-exists_teichmuller_coordinate.md#frag-9f475c05) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.exists_map_eq_map_of_isTodaCancellation`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-cc1862f0) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.exists_hodgeTateMap_pointClass_line`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`proj_mulMu`, `mulMu_thickeningProj`](29-mulMu_thickeningProj-and-1-more.md#frag-79d6af4e)
+- [`mulMu_proj_mul`](30-mulMu_proj_mul.md#frag-6d5eb426)
 - [`exact_mulMu_proj`](33-exact_mulMu_proj.md#frag-fb0a2699)
-- [`thickeningOver.teichmullerLift_epsTilt`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/08-thickeningOver.teichmullerLift_epsTilt.md#frag-079da966) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`map_fst_add_mulMu_add`](../Map.lean/07-map_fst_add_mulMu_add.md#frag-21a12efc) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`thickeningOver.mulMu_twist`](../GaloisWeight.lean/04-thickeningOver.mulMu_twist.md#frag-39cf7cd8) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`map_base_add_mulMu_mul`](../Map.lean/06-map_base_add_mulMu_mul.md#frag-3e188e30) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`pairAlg`](../Map.lean/08-pairAlg.md#frag-a1174d6e) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`PairRing`](../Map.lean/04-testMap-and-6-more.md#frag-df5d0a0b) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`proj_map_fst`](../Map.lean/05-proj_map_fst.md#frag-63aa00fa) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`IsChartCovered.pairRestrictBijective`](../Map.lean/37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`thickeningOver.oneSubMu`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/04-thickeningOver.oneSubMu.md#frag-aa30196e) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`thickeningOver.teichmullerLift_epsTilt`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/08-thickeningOver.teichmullerLift_epsTilt.md#frag-079da966) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`thickeningOver.mulMu_twist`](../GaloisWeight.lean/04-thickeningOver.mulMu_twist.md#frag-39cf7cd8) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
 - [`map_mulMu`](31-map_mulMu.md#frag-d989e4ea)
+- [`map_base_add_mulMu_mul`](../Map.lean/06-map_base_add_mulMu_mul.md#frag-95f6c668) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`map_fst_add_mulMu_add`](../Map.lean/07-map_fst_add_mulMu_add.md#frag-21a12efc) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`pairAlg`](../Map.lean/08-pairAlg.md#frag-a1174d6e) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-c87a9873"></a>

@@ -38,23 +38,23 @@ content_hash: 0c06c4d813e1
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`HasNoSmallRelations.lt_of_powMinor_eq_zero`, `HasNoSmallRelations.inv_apply_eq_zero_and_eq_of_powMinor_eq_zero`](07-HasNoSmallRelations.lt_of_powMinor_eq_zero-and-1-more.md#frag-0b44d02a)
-- [`HasNoSmallRelations.inv_scalar_on_blocks`](06-HasNoSmallRelations.inv_scalar_on_blocks.md#frag-11c121d2)
-- [`exists_surjective_comp_eq_of_powMinor_diagonal_eq_zero`](14-exists_surjective_comp_eq_of_powMinor_diagonal_eq_zero.md#frag-168bf0ee)
-- [`charpoly_eq_of_powMinor_ne_zero`](09-charpoly_eq_of_powMinor_ne_zero.md#frag-432759cc)
-- [`exists_factor_charpoly`](04-exists_factor_charpoly.md#frag-442c8b40)
-- [`exists_eq_of_powMinor_diagonal_eq_zero`](11-exists_eq_of_powMinor_diagonal_eq_zero.md#frag-586d4b69)
-- [`card_eq_and_charpoly_eq`](16-card_eq_and_charpoly_eq.md#frag-5e334399)
 - [`map_powMinor`](03-map_powMinor.md#frag-6a7870c0)
+- [`exists_factor_charpoly`](04-exists_factor_charpoly.md#frag-442c8b40)
+- [`powMinor_diagonal_X_mul_eq_zero`](05-powMinor_diagonal_X_mul_eq_zero.md#frag-aefe215d)
+- [`HasNoSmallRelations.inv_scalar_on_blocks`](06-HasNoSmallRelations.inv_scalar_on_blocks.md#frag-11c121d2)
+- [`HasNoSmallRelations.lt_of_powMinor_eq_zero`, `HasNoSmallRelations.inv_apply_eq_zero_and_eq_of_powMinor_eq_zero`](07-HasNoSmallRelations.lt_of_powMinor_eq_zero-and-1-more.md#frag-0b44d02a)
 - [`powMinor_eq_zero_of_aeval_eq_zero`](08-powMinor_eq_zero_of_aeval_eq_zero.md#frag-7392e448)
-- [`powMinor_diagonal_X_mul_eq_zero`](05-powMinor_diagonal_X_mul_eq_zero.md#frag-88425581)
+- [`charpoly_eq_of_powMinor_ne_zero`](09-charpoly_eq_of_powMinor_ne_zero.md#frag-432759cc)
+- [`exists_eq_of_powMinor_diagonal_eq_zero`](11-exists_eq_of_powMinor_diagonal_eq_zero.md#frag-586d4b69)
+- [`exists_surjective_comp_eq_of_powMinor_diagonal_eq_zero`](14-exists_surjective_comp_eq_of_powMinor_diagonal_eq_zero.md#frag-168bf0ee)
+- [`card_eq_and_charpoly_eq`](16-card_eq_and_charpoly_eq.md#frag-5e334399)
 <!-- /frag:links -->
 
 <a id="frag-aff400a3"></a>
 ## 1 · `powMinor` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52b8ab5b0c01 noted=52b8ab5b0c01 -->

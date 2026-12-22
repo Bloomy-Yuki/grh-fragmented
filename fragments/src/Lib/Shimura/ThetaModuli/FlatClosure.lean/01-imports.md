@@ -35,16 +35,17 @@ content_hash: 19dc4cf2a809
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/ThetaModuli/FlatClosure.lean` L2–69](../../../../../../src/Lib/Shimura/ThetaModuli/FlatClosure.lean#L2-L69) · **File overview:** [FlatClosure.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Algebra/MultivariatePolynomials.lean`](../../../General/Algebra/MultivariatePolynomials.lean/README.md)
+- [`src/Lib/General/Geometry/GeometricPoints.lean`](../../../General/Geometry/GeometricPoints.lean/README.md)
+- [`src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`](../../../General/LinearAlgebra/MatrixPolynomials.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-39785a13"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dd99b9c606ad noted=dd99b9c606ad -->
@@ -57,10 +58,7 @@ import Lib.General.LinearAlgebra.MatrixPolynomials
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-3e36f5c5"></a>

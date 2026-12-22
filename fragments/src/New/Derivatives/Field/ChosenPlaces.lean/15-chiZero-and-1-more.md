@@ -41,15 +41,15 @@ content_hash: d597f50616f2
 - [`exists_char_hasWeight`](14-exists_char_hasWeight.md#frag-945ada89)
 
 **Used by:**
-- [`untwistedLiftChar`](../../../Reduction/Data/LevelAndTwists.lean/19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-9380a914) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`chiZero_hasWeight`, `chiM_hasWeight`](16-chiZero_hasWeight-and-1-more.md#frag-9f33ccb2)
 - [`carrierChar`](../../../OneLift/ComparisonOperator/ExchangeData.lean/09-PadIndex-and-9-more.md#frag-cd5c1615) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
-- [`exchangePair`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/04-exchangePair.md#frag-0a7d3e1b) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`twistedChiMPow_mul_upsilonU1_pow`, `twistedChiMPow_inv_mul_upsilonU1_pow`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/13-twistedChiMPow_inv_mul_upsilonU1_pow-and-1-more.md#frag-1e00c70c) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`untwistedLiftChar_hasWeight`](../../../Reduction/Data/LevelAndTwists.lean/20-untwistedLiftChar_hasWeight.md#frag-215e7ae0) · `src/New/Reduction/Data/LevelAndTwists.lean`
-- [`heightLe_inv_ratio`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/20-heightLe_inv_ratio.md#frag-3705544e) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`untwistedLiftChar`](../../../Reduction/Data/LevelAndTwists.lean/19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-9380a914) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`quotientPair`](../../../Determinant/Chain/Moduli.lean/16-quotientPair.md#frag-432aade4) · `src/New/Determinant/Chain/Moduli.lean`
 - [`twistedChiMPow`](../../../OneLift/ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-69bceada) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`exchangePair`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/04-exchangePair.md#frag-0a7d3e1b) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`twistedChiMPow_inv_mul_upsilonU1_pow`, `twistedChiMPow_mul_upsilonU1_pow`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/13-twistedChiMPow_inv_mul_upsilonU1_pow-and-1-more.md#frag-2d354a72) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`heightLe_inv_ratio`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/20-heightLe_inv_ratio.md#frag-3705544e) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`untwistedLiftChar_hasWeight`](../../../Reduction/Data/LevelAndTwists.lean/20-untwistedLiftChar_hasWeight.md#frag-215e7ae0) · `src/New/Reduction/Data/LevelAndTwists.lean`
 <!-- /frag:links -->
 
 <a id="frag-7278d9d3"></a>

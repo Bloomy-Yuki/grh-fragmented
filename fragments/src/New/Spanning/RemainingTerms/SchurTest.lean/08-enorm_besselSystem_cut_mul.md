@@ -40,15 +40,15 @@ content_hash: 6827dabb79d4
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`lintegral_boxCutoff_le_of_average`](11-lintegral_boxCutoff_le_of_average.md#frag-b1972480)
 - [`lintegral_classCutoff_mul_sq_le`](09-lintegral_classCutoff_mul_sq_le.md#frag-d20a1183)
+- [`lintegral_boxCutoff_le_of_average`](11-lintegral_boxCutoff_le_of_average.md#frag-b1972480)
 <!-- /frag:links -->
 
 <a id="frag-f9b0ac22"></a>
 ## 1 · `enorm_besselSystem_cut_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=126fcc448909 noted=126fcc448909 -->

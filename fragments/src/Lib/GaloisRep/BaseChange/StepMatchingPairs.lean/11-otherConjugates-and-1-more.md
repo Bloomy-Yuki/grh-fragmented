@@ -43,10 +43,10 @@ content_hash: 60ba4edf8810
 - [`Variety.leftTranslation`](../CommutingHeckeFamilies.lean/13-Variety.leftTranslation-and-1-more.md#frag-c53b6257) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 
 **Used by:**
-- [`isHeckeStableAt_biInvariantPairs`](15-isHeckeStableAt_biInvariantPairs.md#frag-02ab2200)
 - [`biInvariantPairs`](12-biInvariantPairs.md#frag-7b4d3b2e)
-- [`isMatchingPairAbove_of_mem_biInvariantPairs`](14-isMatchingPairAbove_of_mem_biInvariantPairs.md#frag-9b6968b5)
 - [`mem_localLevel_placesAbove_image`](13-mem_localLevel_placesAbove_image.md#frag-bb219bea)
+- [`isMatchingPairAbove_of_mem_biInvariantPairs`](14-isMatchingPairAbove_of_mem_biInvariantPairs.md#frag-9b6968b5)
+- [`isHeckeStableAt_biInvariantPairs`](15-isHeckeStableAt_biInvariantPairs.md#frag-02ab2200)
 - [`exists_isHeckeStableMatching`](16-exists_isHeckeStableMatching.md#frag-de55345c)
 <!-- /frag:links -->
 

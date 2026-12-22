@@ -48,7 +48,7 @@ content_hash: 2e90beb4c27e
 ## 1 · `expMinor_eq_cexp_logMinorQuadratic_add_logMinorRemainder` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b5ae1a413d7f noted=b5ae1a413d7f -->

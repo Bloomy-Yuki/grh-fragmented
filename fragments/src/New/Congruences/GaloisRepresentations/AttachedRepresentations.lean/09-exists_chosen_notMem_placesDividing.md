@@ -51,8 +51,8 @@ content_hash: 6ed2bc5eb104
 - [`q_eq_levelPrime`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-c0e96e76) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 
 **Used by:**
-- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../../Selmer/TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 - [`exists_cyclotomicChar_pow_sub_one_dvd_pow_padicValNat`](../../FirstOrder/DenominatorBound.lean/03-exists_cyclotomicChar_pow_sub_one_dvd_pow_padicValNat.md#frag-580e67f5) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../../Selmer/TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-1f305bf1"></a>

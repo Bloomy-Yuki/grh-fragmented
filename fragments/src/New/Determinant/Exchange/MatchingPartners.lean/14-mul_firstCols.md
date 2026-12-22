@@ -39,15 +39,15 @@ content_hash: ea3094fc983d
 - [`firstCols`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/03-invLastRows-and-1-more.md#frag-f326ac41) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
 
 **Used by:**
-- [`match_mem_of_stdColDatum`](../StableSpacesStandardData.lean/05-match_mem_of_stdColDatum.md#frag-b9d65646) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`sameSectionPairs.translate_mem`](15-sameSectionPairs.translate_mem.md#frag-f6f16dc2)
+- [`match_mem_of_stdColDatum`](../StableSpacesStandardData.lean/05-match_mem_of_stdColDatum.md#frag-b9d65646) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
 <a id="frag-987b072e"></a>
 ## 1 · `mul_firstCols` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3d1b6c52856c noted=3d1b6c52856c -->

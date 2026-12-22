@@ -43,16 +43,16 @@ content_hash: 9ae3dc7e5b71
 
 **Used by:**
 - [`exists_crysPeriodAlgebra`](05-exists_crysPeriodAlgebra.md#frag-78e4a43a)
+- [`CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd`](15-CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd.md#frag-aa605063)
 - [`compatibleRootsAreLines_crysTest`](21-compatibleRootsAreLines_crysTest.md#frag-7a83fcef)
 - [`toRingHom_algebraMap_witt_eq`](../../CrystallineFrobenius.lean/15-toRingHom_algebraMap_witt_eq.md#frag-a92e2f33) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd`](15-CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd.md#frag-aa605063)
 <!-- /frag:links -->
 
 <a id="frag-8b4516bb"></a>
 ## 1 · `integersToPdQuotient_untilt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=668a80de0d1b noted=668a80de0d1b -->

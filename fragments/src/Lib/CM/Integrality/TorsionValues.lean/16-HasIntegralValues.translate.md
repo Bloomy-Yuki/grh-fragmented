@@ -49,7 +49,7 @@ content_hash: f8af42349bb3
 ## 1 · `HasIntegralValues.translate` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=05e00459596b noted=05e00459596b -->

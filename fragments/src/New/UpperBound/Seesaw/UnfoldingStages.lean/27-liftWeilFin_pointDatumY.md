@@ -47,15 +47,15 @@ content_hash: a370b37df808
 - [`thetaKernelY_omega_pointDatumY_eq_smul`](../../Objects/Rows.lean/24-thetaKernelY_omega_pointDatumY_eq_smul.md#frag-36019bf1) · `src/New/UpperBound/Objects/Rows.lean`
 
 **Used by:**
-- [`evaluatedDatum_out`](31-evaluatedDatum_out.md#frag-24674e23)
 - [`liftWeilFin_translatedPointDatumY`](29-liftWeilFin_translatedPointDatumY.md#frag-460ac1b0)
+- [`evaluatedDatum_out`](31-evaluatedDatum_out.md#frag-24674e23)
 <!-- /frag:links -->
 
 <a id="frag-6f41027c"></a>
 ## 1 · `liftWeilFin_pointDatumY` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4329b9d9c1ca noted=4329b9d9c1ca -->

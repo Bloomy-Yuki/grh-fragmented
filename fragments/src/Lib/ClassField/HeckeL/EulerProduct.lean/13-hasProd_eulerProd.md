@@ -43,17 +43,17 @@ content_hash: 714a99e883a9
 - [`one_add_neg_mul_cpow_mem_slitPlane_of_norm_le_one`](09-one_add_neg_mul_cpow_mem_slitPlane_of_norm_le_one.md#frag-0843b275)
 
 **Used by:**
+- [`eulerProd_one_eq_zeta_mul`](../../../CM/ChowlaSelberg.lean/05-eulerProd_one_eq_zeta_mul.md#frag-e0af8245) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`eulerProd_erase`](14-eulerProd_erase.md#frag-743cc46a)
 - [`hasSum_eulerProd`](17-hasSum_eulerProd.md#frag-23a3aaf8)
 - [`vacuumSum_eq_L_div_eulerProd`](../../../SiegelWeil/RallisInner/SharpData.lean/34-vacuumSum_eq_L_div_eulerProd.md#frag-3f11784a) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`eulerProd_erase`](14-eulerProd_erase.md#frag-743cc46a)
-- [`eulerProd_one_eq_zeta_mul`](../../../CM/ChowlaSelberg.lean/05-eulerProd_one_eq_zeta_mul.md#frag-e0af8245) · `src/Lib/CM/ChowlaSelberg.lean`
 <!-- /frag:links -->
 
 <a id="frag-0de36a83"></a>
 ## 1 · `hasProd_eulerProd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c556f3d75831 noted=c556f3d75831 -->

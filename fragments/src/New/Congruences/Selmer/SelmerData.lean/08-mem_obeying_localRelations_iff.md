@@ -52,7 +52,7 @@ content_hash: 8e282af4131d
 ## 1 · `mem_obeying_localRelations_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=31971a7f77eb noted=31971a7f77eb -->

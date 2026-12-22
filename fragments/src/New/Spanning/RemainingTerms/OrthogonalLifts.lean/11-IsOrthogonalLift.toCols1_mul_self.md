@@ -43,15 +43,15 @@ content_hash: e2dffad2c6fb
 - [`IsOrthogonalLift.toCols₁_eq_fromRows`](08-IsOrthogonalLift.toCols1_eq_fromRows.md#frag-743aa79c)
 
 **Used by:**
-- [`IsOrthogonalLift.toCols₁_mul_toCols₂`](../LinkLattice.lean/06-IsOrthogonalLift.toCols1_mul_toCols2-and-3-more.md#frag-34afffd4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`IsOrthogonalLift.exists_basis_orthogonal`](../LinkLattice.lean/02-IsOrthogonalLift.exists_basis_orthogonal.md#frag-8b6c40d9) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`IsOrthogonalLift.toCols₁_mul_toCols₂`](../LinkLattice.lean/06-IsOrthogonalLift.toCols1_mul_toCols2-and-3-more.md#frag-34afffd4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-57ca9a0e"></a>
 ## 1 · `IsOrthogonalLift.toCols₁_mul_self` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2dd91ba4fcf2 noted=2dd91ba4fcf2 -->

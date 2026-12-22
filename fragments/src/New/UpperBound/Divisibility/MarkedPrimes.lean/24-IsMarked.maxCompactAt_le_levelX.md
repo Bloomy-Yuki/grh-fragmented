@@ -54,9 +54,9 @@ content_hash: b5206dab3fc6
 - [`principalLevel_le_levelX`](../../Objects/Columns.lean/33-principalLevel_le_levelX.md#frag-7fd47c8d) · `src/New/UpperBound/Objects/Columns.lean`
 
 **Used by:**
+- [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](../HeckeEdges.lean/36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 - [`IsMarked.scaledHeckeOperator`](25-IsMarked.scaledHeckeOperator.md#frag-496f09f3)
 - [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](../ValuationAtNonSplitPrimes.lean/33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-5150dffc) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](../HeckeEdges.lean/36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 <!-- /frag:links -->
 
 <a id="frag-a647dc5d"></a>

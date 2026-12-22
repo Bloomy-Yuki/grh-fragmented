@@ -38,10 +38,10 @@ content_hash: db5b8d08a71a
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsOrderTwo.scaledDisc_mul_of_isogeny`](25-IsOrderTwo.scaledDisc_mul_of_isogeny.md#frag-348f887a)
-- [`scaledDisc_t`](29-isOrderTwo_t-and-3-more.md#frag-49f4670a)
 - [`scaledDisc_congr`](17-deriv_derivWeierstrassP_eq_sumInvPow-and-3-more.md#frag-99448641)
 - [`IsOrderTwo.scaledDisc_eq`](20-IsOrderTwo.scaledDisc_eq.md#frag-9e63049a)
+- [`IsOrderTwo.scaledDisc_mul_of_isogeny`](25-IsOrderTwo.scaledDisc_mul_of_isogeny.md#frag-348f887a)
+- [`scaledDisc_t`](29-isOrderTwo_t-and-3-more.md#frag-49f4670a)
 <!-- /frag:links -->
 
 <a id="frag-f57ed4e4"></a>

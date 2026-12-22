@@ -41,17 +41,17 @@ content_hash: bbbe562caad4
 - [`smul_tPeriod`](../PeriodRings/DeRhamPeriods.lean/18-smul_tPeriod-and-1-more.md#frag-c9d72039) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 
 **Used by:**
-- [`smul_mem_hodgeFil`](../Kisin/KummerChartDeRham.lean/13-phiInvToBdR_eq_zero_iff-and-1-more.md#frag-1e81d4b3) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
-- [`BdR.exists_sub_mem_of_smul_sub_mem`](17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-5f361128)
 - [`isHodgeTateFrame_of_hodgeMatrix`](../Crystalline/HodgeTateJumps.lean/05-isHodgeTateFrame_of_hodgeMatrix.md#frag-9af81499) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`smul_mem_hodgeFil`](../Kisin/KummerChartDeRham.lean/13-phiInvToBdR_eq_zero_iff-and-1-more.md#frag-1e81d4b3) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`exists_span_formsOfType_mod_pred`](../Kisin/Modules.lean/42-exists_span_formsOfType_mod_pred.md#frag-aa73e5ea) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`BdR.exists_sub_mem_of_smul_sub_mem`](17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-5f361128)
 <!-- /frag:links -->
 
 <a id="frag-15fd6388"></a>
 ## 1 · `smul_tUnit_zpow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9dc61e702da6 noted=9dc61e702da6 -->

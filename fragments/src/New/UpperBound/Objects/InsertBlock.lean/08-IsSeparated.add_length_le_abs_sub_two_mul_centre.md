@@ -49,7 +49,7 @@ content_hash: dc21d6029b41
 ## 1 · `IsSeparated.add_length_le_abs_sub_two_mul_centre` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b4b7a8f392ca noted=b4b7a8f392ca -->

@@ -41,9 +41,9 @@ content_hash: d93c3c7cdad1
 - [`exists_idempotent_mod`](09-exists_idempotent_mod.md#frag-a2fc8a94)
 
 **Used by:**
-- [`exists_splittingRadical_conj`](17-exists_splittingRadical_conj.md#frag-29f8a505)
 - [`splittingRadical`](14-splittingRadical.md#frag-38779848)
 - [`splittingRadical_aeval_conj`](16-splittingRadical_aeval_conj.md#frag-5555cb9f)
+- [`exists_splittingRadical_conj`](17-exists_splittingRadical_conj.md#frag-29f8a505)
 - [`IsCuspidalType.exists_mem_range_splittingRadical`](19-IsCuspidalType.exists_mem_range_splittingRadical.md#frag-ec1a31b8)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: d93c3c7cdad1
 ## 1 · `isIdempotentElem_splittingIdempotent` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8bbe1333be02 noted=8bbe1333be02 -->

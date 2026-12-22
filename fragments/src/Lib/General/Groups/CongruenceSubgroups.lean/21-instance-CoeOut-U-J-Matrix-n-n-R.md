@@ -45,7 +45,7 @@ content_hash: 5137d461d1e1
 ## 1 · `instance : CoeOut (U J) (Matrix n n R)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c5b2867cc0ed noted=c5b2867cc0ed -->

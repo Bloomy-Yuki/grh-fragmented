@@ -39,8 +39,8 @@ content_hash: e2bf7a5688a7
 
 **Used by:**
 - [`flipCoords`](../../DualPair/Flip.lean/03-flipCoords.md#frag-1f5c93d0) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`realMap_flipCoords_polyVector`](../../DualPair/Flip.lean/12-realMap_flipCoords_polyVector.md#frag-56e4522c) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`flipCoords_apply`](../../DualPair/Flip.lean/04-flipCoords_apply.md#frag-5b25a394) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`realMap_flipCoords_polyVector`](../../DualPair/Flip.lean/12-realMap_flipCoords_polyVector.md#frag-56e4522c) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`Modulus.flipCoords_map_vacTranslate`](../../DualPair/Flip.lean/17-Modulus.flipCoords_map_vacTranslate.md#frag-9fdeec8c) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`IsSchwartzVector.adjointDatum`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/05-IsSchwartzVector.adjointDatum.md#frag-a42c874b) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
@@ -49,7 +49,7 @@ content_hash: e2bf7a5688a7
 ## 1 · `starCoordEquiv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7a69f05856ac noted=7a69f05856ac -->

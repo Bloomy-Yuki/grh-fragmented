@@ -38,23 +38,23 @@ content_hash: 0605792a787e
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_kernel_isDisintegration_coordinateBox_le`](../../../../New/Spanning/Frames/StandardLevel.lean/23-exists_kernel_isDisintegration_coordinateBox_le.md#frag-1e98b99d) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`IntegralPlace.exists_kernel_isDisintegration_le`](../../../SiegelWeil/OneVector/StandardQuadrics.lean/06-IntegralPlace.exists_kernel_isDisintegration_le.md#frag-249e0c6c) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
-- [`IsSolvedIn.exists_blockChart`](../FourierKernels.lean/22-IsSolvedIn.exists_blockChart.md#frag-2a27df81) · `src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`
-- [`IsSolvedIn`](07-IsSolvedIn.md#frag-2b5b16e2)
-- [`IsSolvedIn.setLIntegral_le`](../FourierKernels.lean/23-IsSolvedIn.setLIntegral_le.md#frag-3353f3fe) · `src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`
 - [`preimage_blockChart_coordinateBox`](../FourierKernels.lean/14-preimage_blockChart_coordinateBox.md#frag-7314df9f) · `src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`
-- [`volume_coordinateBox`](03-volume_coordinateBox.md#frag-9ac3cd06)
-- [`IsSolvedIn.fourierSqNormLe`](../FourierKernels.lean/24-IsSolvedIn.fourierSqNormLe.md#frag-b35f0533) · `src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`
 - [`measurableSet_coordinateBox`](../FourierKernels.lean/15-measurableSet_coordinateBox.md#frag-c5af5ffe) · `src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`
+- [`IsSolvedIn.exists_blockChart`](../FourierKernels.lean/22-IsSolvedIn.exists_blockChart.md#frag-2a27df81) · `src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`
+- [`IsSolvedIn.setLIntegral_le`](../FourierKernels.lean/23-IsSolvedIn.setLIntegral_le.md#frag-3353f3fe) · `src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`
+- [`IsSolvedIn.fourierSqNormLe`](../FourierKernels.lean/24-IsSolvedIn.fourierSqNormLe.md#frag-ce1e77fd) · `src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`
+- [`volume_coordinateBox`](03-volume_coordinateBox.md#frag-9ac3cd06)
+- [`IsSolvedIn`](07-IsSolvedIn.md#frag-2b5b16e2)
 - [`IsDisintegration.isSolvedIn_quadricMeasure`](16-IsDisintegration.isSolvedIn_quadricMeasure.md#frag-eaa52072)
+- [`IntegralPlace.exists_kernel_isDisintegration_le`](../../../SiegelWeil/OneVector/StandardQuadrics.lean/06-IntegralPlace.exists_kernel_isDisintegration_le.md#frag-4d2e8f11) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
+- [`exists_kernel_isDisintegration_coordinateBox_le`](../../../../New/Spanning/Frames/StandardLevel.lean/23-exists_kernel_isDisintegration_coordinateBox_le.md#frag-1e98b99d) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-24fe522c"></a>
 ## 1 · `coordinateBox` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c6a432aa6060 noted=c6a432aa6060 -->

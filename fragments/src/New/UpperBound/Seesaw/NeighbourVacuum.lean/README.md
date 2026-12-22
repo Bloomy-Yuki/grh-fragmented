@@ -26,7 +26,7 @@
 | 14 | [`exists_sum_finHeisenbergOp_neighbourTranslation_eq`](14-exists_sum_finHeisenbergOp_neighbourTranslation_eq.md) | lemma | 287–318 | — | — | ⬜ | *not described yet* |
 | 15 | [`isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRep`](15-isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRe.md) | theorem | 321–399 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [NeighbourLattice.lean](../NeighbourLattice.lean/README.md)
+**Uses files:** [`src/New/UpperBound/Seesaw/NeighbourLattice.lean`](../NeighbourLattice.lean/README.md)
 
-**Used by files:** [AdmissibleEvaluation.lean](../AdmissibleEvaluation.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`](../AdmissibleEvaluation.lean/README.md)
 <!-- /frag:index -->

@@ -49,7 +49,7 @@ content_hash: 8b8aae03a37a
 ## 1 · `detOn_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eca81c81ea9a noted=eca81c81ea9a -->

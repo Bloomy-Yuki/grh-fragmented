@@ -50,7 +50,7 @@ content_hash: 4a062185b50a
 ## 1 · `carrierChar_hasWeight_sub_card` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=62976ddcc76a noted=62976ddcc76a -->

@@ -57,7 +57,7 @@ content_hash: de17ad838631
 ## 1 · `norm_div_massRatio_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ce6896a94590 noted=ce6896a94590 -->

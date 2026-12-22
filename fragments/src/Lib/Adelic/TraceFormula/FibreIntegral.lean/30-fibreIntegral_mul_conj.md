@@ -47,7 +47,7 @@ content_hash: 51edc7d980da
 ## 1 · `fibreIntegral_mul_conj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d437af7c496d noted=d437af7c496d -->

@@ -46,7 +46,7 @@ content_hash: 25cf352f4f06
 ## 1 · `eval₂_restrictToLine` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=44bd2fb7e28d noted=44bd2fb7e28d -->

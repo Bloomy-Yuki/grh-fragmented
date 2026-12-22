@@ -52,8 +52,8 @@ content_hash: 5a09c4d07220
 - [`card_GL_dvd_chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/26-isChosen_star_iff-and-1-more.md#frag-ffc7f907) · `src/New/UpperBound/Objects/LiftChains.lean`
 
 **Used by:**
-- [`pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove`](../../FirstOrder/TraceRelations.lean/29-pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove.md#frag-25a8f56a) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`exists_cyclotomicChar_pow_sub_one_dvd_pow_padicValNat`](../../FirstOrder/DenominatorBound.lean/03-exists_cyclotomicChar_pow_sub_one_dvd_pow_padicValNat.md#frag-580e67f5) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove`](../../FirstOrder/TraceRelations.lean/29-pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove.md#frag-25a8f56a) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`ellVal_levelPrime_pow_sub_one_le`](07-ellVal_levelPrime_pow_sub_one_le.md#frag-79b096fb)
 <!-- /frag:links -->
 

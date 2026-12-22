@@ -46,7 +46,7 @@ content_hash: d5775502b5ff
 ## 1 · `instance : Coe (MvPolynomial ι ℂ) (fockSpace ε)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=51305600b58c noted=51305600b58c -->

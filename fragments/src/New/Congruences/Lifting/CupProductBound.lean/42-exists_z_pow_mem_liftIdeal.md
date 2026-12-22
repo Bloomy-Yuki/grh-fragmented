@@ -47,8 +47,8 @@ content_hash: efe8b1e8f815
 - [`mem_liftIdeal_zero_of_mem_liftIdeal_one_letterFrob`](36-mem_liftIdeal_zero_of_mem_liftIdeal_one_letterFrob.md#frag-3b470ef8)
 
 **Used by:**
-- [`killsCokernel_of_isUnramified`](44-killsCokernel_of_isUnramified.md#frag-7cd15851)
 - [`killsCokernel_zero_zero_of_small_jumps`](43-killsCokernel_zero_zero_of_small_jumps.md#frag-82193ac1)
+- [`killsCokernel_of_isUnramified`](44-killsCokernel_of_isUnramified.md#frag-7cd15851)
 - [`killsCokernel_zero_of_jumps_le`](46-killsCokernel_zero_of_jumps_le.md#frag-d8677312)
 <!-- /frag:links -->
 

@@ -47,7 +47,7 @@ content_hash: 555a08044d49
 ## 1 · `exists_place_above` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=08d101f8b05e noted=08d101f8b05e -->

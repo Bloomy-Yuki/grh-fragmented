@@ -40,10 +40,10 @@ content_hash: 865e7e17f591
 - [`shortExact_of_app`](../../../Cohomology/Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`isCohomEquiv_of_locallyZero`](../../../Cohomology/Etale/RelativeChains.lean/11-isCohomEquiv_of_locallyZero.md#frag-4a1df8e6) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`cohomology_eq_zero_of_locallyZero`](../../../Cohomology/Etale/RelativeChains.lean/10-cohomology_eq_zero_of_locallyZero.md#frag-76d59e3b) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
-- [`Theory.mulClass_congr_of_eq_on_zeros`](../../../Cohomology/ProjectiveLine/ChernClass.lean/21-Theory.mulClass_congr_of_eq_on_zeros.md#frag-85a15042) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`isCohomEquiv_of_locallyZero`](../../../Cohomology/Etale/RelativeChains.lean/11-isCohomEquiv_of_locallyZero.md#frag-4a1df8e6) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`shortExact_kummerSeq`](../../../Cohomology/ProjectiveLine/ChernClass.lean/06-shortExact_kummerSeq.md#frag-b4c54736) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`Theory.mulClass_congr_of_eq_on_zeros`](../../../Cohomology/ProjectiveLine/ChernClass.lean/21-Theory.mulClass_congr_of_eq_on_zeros.md#frag-85a15042) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`exists_acyclic_cover`](29-exists_acyclic_cover.md#frag-d314f325)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 865e7e17f591
 ## 1 · `kerComplex_shortExact` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=149a13793306 noted=149a13793306 -->

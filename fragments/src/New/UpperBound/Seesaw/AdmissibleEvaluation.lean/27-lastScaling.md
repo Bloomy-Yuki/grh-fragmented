@@ -40,16 +40,16 @@ content_hash: 3722ef5ed750
 - [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 
 **Used by:**
-- [`matchesDenominators_lastDoubleLift`](29-matchesDenominators_lastDoubleLift.md#frag-0f7bd5af)
+- [`liftsNeighbours_lastDoubleLift`](28-liftsNeighbours_lastDoubleLift.md#frag-8a136d8d)
+- [`matchesDenominators_lastDoubleLift`](29-matchesDenominators_lastDoubleLift.md#frag-34190d29)
 - [`isScalingAtM_lastScaling`](../GoodDatum.lean/07-isScalingAtM_one-and-2-more.md#frag-35f5d819) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`liftsNeighbours_lastDoubleLift`](28-liftsNeighbours_lastDoubleLift.md#frag-57df95e2)
 <!-- /frag:links -->
 
 <a id="frag-ccd61f7a"></a>
 ## 1 · `lastScaling` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=576722424557 noted=576722424557 -->

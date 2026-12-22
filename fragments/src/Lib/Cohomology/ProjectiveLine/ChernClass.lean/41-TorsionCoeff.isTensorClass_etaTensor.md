@@ -43,7 +43,7 @@ content_hash: "867613246e29"
 - [`exists_isTensorClass`](../../TorsionTheories.lean/06-exists_isTensorClass.md#frag-4308316d) · `src/Lib/Cohomology/TorsionTheories.lean`
 
 **Used by:**
-- [`map_restrictAlong_etaTensorClass`, `etaTensorClass_naturality`](43-etaTensorClass_naturality-and-1-more.md#frag-7942d15e)
+- [`etaTensorClass_naturality`, `map_restrictAlong_etaTensorClass`](43-etaTensorClass_naturality-and-1-more.md#frag-aa414d4a)
 - [`etaTensorClass_of_hasFlatValues`](46-etaTensorClass_of_hasFlatValues.md#frag-87fd11e5)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: "867613246e29"
 ## 1 · `TorsionCoeff.isTensorClass_etaTensor` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fb5ae392af30 noted=fb5ae392af30 -->

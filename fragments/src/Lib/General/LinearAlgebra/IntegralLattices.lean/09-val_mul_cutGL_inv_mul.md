@@ -46,7 +46,7 @@ content_hash: 8b9655d4bceb
 ## 1 · `val_mul_cutGL_inv_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9c551137bc34 noted=9c551137bc34 -->

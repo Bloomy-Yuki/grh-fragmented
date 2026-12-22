@@ -44,20 +44,20 @@ content_hash: da4015a7c11d
 - [`twistedPairWeil`](../../DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-68058b4d) · `src/Lib/Weil/DualPair/WeilAction.lean`
 
 **Used by:**
-- [`tsum_agreeingTranslates`](20-tsum_agreeingTranslates.md#frag-0b6f6e07)
-- [`hasSum_unfoldStep`](23-hasSum_unfoldStep.md#frag-13e6949d)
-- [`tsum_integral_classTerm_agreeingClasses`](21-tsum_integral_classTerm_agreeingClasses.md#frag-18a7603f)
-- [`exists_tsum_enorm_classTerm_mul_le`](24-exists_tsum_enorm_classTerm_mul_le.md#frag-1b28944d)
 - [`continuous_classTerm`](09-continuous_classTerm.md#frag-280e3fc6)
-- [`hasSum_integral_classTerm`](13-hasSum_integral_classTerm.md#frag-295c6449)
-- [`tsum_integral_eq_of_not_survives`](16-tsum_integral_eq_of_not_survives.md#frag-34363273)
-- [`exists_tsum_enorm_classTerm_le`](11-exists_tsum_enorm_classTerm_le.md#frag-3f3c1476)
-- [`integral_tsum_classTerm_eq_zero`](15-integral_tsum_classTerm_eq_zero.md#frag-6f60b4d7)
 - [`classTerm_smul`](10-classTerm_smul.md#frag-74c5f141)
-- [`tsum_classTerm`](19-tsum_classTerm.md#frag-81cab361)
-- [`exists_classTerm_mul_eq_of_not_survives`](14-exists_classTerm_mul_eq_of_not_survives.md#frag-92b8bc2f)
+- [`exists_tsum_enorm_classTerm_le`](11-exists_tsum_enorm_classTerm_le.md#frag-3f3c1476)
 - [`lintegral_tsum_enorm_classTerm_lt_top`](12-lintegral_tsum_enorm_classTerm_lt_top.md#frag-adee1810)
+- [`hasSum_integral_classTerm`](13-hasSum_integral_classTerm.md#frag-295c6449)
+- [`exists_classTerm_mul_eq_of_not_survives`](14-exists_classTerm_mul_eq_of_not_survives.md#frag-92b8bc2f)
+- [`integral_tsum_classTerm_eq_zero`](15-integral_tsum_classTerm_eq_zero.md#frag-6f60b4d7)
+- [`tsum_integral_eq_of_not_survives`](16-tsum_integral_eq_of_not_survives.md#frag-34363273)
+- [`tsum_classTerm`](19-tsum_classTerm.md#frag-81cab361)
+- [`tsum_agreeingTranslates`](20-tsum_agreeingTranslates.md#frag-0b6f6e07)
+- [`tsum_integral_classTerm_agreeingClasses`](21-tsum_integral_classTerm_agreeingClasses.md#frag-18a7603f)
 - [`exists_equiv_agreeingTranslates`](22-exists_equiv_agreeingTranslates.md#frag-d00a96fe)
+- [`hasSum_unfoldStep`](23-hasSum_unfoldStep.md#frag-13e6949d)
+- [`exists_tsum_enorm_classTerm_mul_le`](24-exists_tsum_enorm_classTerm_mul_le.md#frag-1b28944d)
 - [`exists_tsum_enorm_unfoldStep_mul_le`](25-exists_tsum_enorm_unfoldStep_mul_le.md#frag-e87c7a4f)
 <!-- /frag:links -->
 
@@ -65,7 +65,7 @@ content_hash: da4015a7c11d
 ## 1 · `classTerm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1c924f9199b4 noted=1c924f9199b4 -->

@@ -54,9 +54,9 @@ content_hash: 6ca592ab5a8b
 - [`extendedCoord_oneIndex_eq_self`](17-extendedCoord_oneIndex_eq_self.md#frag-e1403f17)
 
 **Used by:**
-- [`exists_mul_eq_one_add_z_smul`](../../RadiusLemma.lean/18-exists_mul_eq_one_add_z_smul.md#frag-057dffc3) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`z_dvd_sub`](28-z_dvd_sub.md#frag-0f60d0d9)
 - [`Lift.Chart.exists_wittFq_mul_eq_of_eq_mul`](../../Crystalline/FixedRatios.lean/09-Lift.Chart.exists_wittFq_mul_eq_of_eq_mul.md#frag-e2d8f89a) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
+- [`z_dvd_sub`](28-z_dvd_sub.md#frag-0f60d0d9)
+- [`exists_mul_eq_one_add_z_smul`](../../RadiusLemma.lean/18-exists_mul_eq_one_add_z_smul.md#frag-057dffc3) · `src/Lib/PadicHodge/RadiusLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-3c216931"></a>

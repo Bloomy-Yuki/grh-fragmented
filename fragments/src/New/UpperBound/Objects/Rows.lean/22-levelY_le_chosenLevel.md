@@ -40,10 +40,10 @@ content_hash: 9796b262816b
 - [`chosenLevel`](../LiftChains.lean/25-chosenLevel.md#frag-8c43dd59) · `src/New/UpperBound/Objects/LiftChains.lean`
 
 **Used by:**
-- [`weylNormSq_lastPathConjDelta_le`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/24-weylNormSq_lastPathConjDelta_le.md#frag-73242c4e) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`exists_isFlatRestriction_range_eq_top`](../../../Determinant/AuxiliaryForms/FirstPath.lean/13-exists_isFlatRestriction_range_eq_top.md#frag-910988bf) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`mk_mem_cutPoints_zero`](../../Seesaw/Cut.lean/09-mk_mem_cutPoints_zero-and-3-more.md#frag-91f5456f) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`weylNormSq_lastPathConjDelta_le`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/24-weylNormSq_lastPathConjDelta_le.md#frag-73242c4e) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`levelOfSubgroup_bot_le_triangleBaseLevel`](../../../Determinant/Chain/TriangleLifts.lean/18-triangleBaseLevel_le_stdLevel-and-2-more.md#frag-e6c5eafb) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`mk_mem_cutPoints_zero`](../../Seesaw/Cut.lean/09-mk_mem_cutPoints_zero-and-3-more.md#frag-91f5456f) · `src/New/UpperBound/Seesaw/Cut.lean`
 - [`integral_mul_liftY_poincareAt`](../../Seesaw/SeesawIdentity.lean/15-integral_mul_liftY_poincareAt.md#frag-ef852225) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 9796b262816b
 ## 1 · `levelY_le_chosenLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db1dc4e03566 noted=db1dc4e03566 -->

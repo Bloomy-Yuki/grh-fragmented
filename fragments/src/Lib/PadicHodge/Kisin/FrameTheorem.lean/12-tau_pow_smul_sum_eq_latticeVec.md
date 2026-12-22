@@ -46,16 +46,16 @@ content_hash: 8368657de459
 - [`smul_comb_eq_latticeVec`](11-smul_comb_eq_latticeVec.md#frag-8e9ac8bc)
 
 **Used by:**
-- [`frobEUnit_pow_smul_phi_smul_mem_kisinModule`](32-frobEUnit_pow_smul_phi_smul_mem_kisinModule.md#frag-57da4c1a)
 - [`exists_comb_eq_tau_pow_smul_of_mem_ainfLattice`](20-exists_comb_eq_tau_pow_smul_of_mem_ainfLattice.md#frag-69f6ba08)
 - [`tau_pow_smul_mem_ainfLattice_of_mem_kisinAinf`](31-tau_pow_smul_mem_ainfLattice_of_mem_kisinAinf-and-1-more.md#frag-ca457686)
+- [`frobEUnit_pow_smul_phi_smul_mem_kisinModule`](32-frobEUnit_pow_smul_phi_smul_mem_kisinModule.md#frag-57da4c1a)
 <!-- /frag:links -->
 
 <a id="frag-c4f825cf"></a>
 ## 1 · `tau_pow_smul_sum_eq_latticeVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1bd2cb30f5ef noted=1bd2cb30f5ef -->

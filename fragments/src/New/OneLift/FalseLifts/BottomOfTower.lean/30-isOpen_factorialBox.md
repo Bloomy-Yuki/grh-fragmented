@@ -49,7 +49,7 @@ content_hash: 1acba1e2570c
 ## 1 · `isOpen_factorialBox` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=307c4bd56654 noted=307c4bd56654 -->

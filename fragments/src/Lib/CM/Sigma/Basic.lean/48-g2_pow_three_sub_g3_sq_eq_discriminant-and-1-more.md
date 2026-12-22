@@ -44,9 +44,9 @@ content_hash: 32f75cff2444
 
 **Used by:**
 - [`New.kronecker_limit`](../../KroneckerLimit.lean/22-New.kronecker_limit.md#frag-a26d9d9c) · `src/Lib/CM/KroneckerLimit.lean`
-- [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](../../GoodReduction.lean/10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-b57a6a64) · `src/Lib/CM/GoodReduction.lean`
-- [`exists_galConjugate`](../../ConjugateCurve.lean/14-exists_galConjugate.md#frag-c22a55e7) · `src/Lib/CM/ConjugateCurve.lean`
 - [`CMLattice.chowla_selberg`](../../ChowlaSelberg.lean/20-CMLattice.chowla_selberg.md#frag-dd2c77fa) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`exists_galConjugate`](../../ConjugateCurve.lean/14-exists_galConjugate.md#frag-c22a55e7) · `src/Lib/CM/ConjugateCurve.lean`
+- [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](../../GoodReduction.lean/10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-b57a6a64) · `src/Lib/CM/GoodReduction.lean`
 <!-- /frag:links -->
 
 <a id="frag-1f128d00"></a>

@@ -45,13 +45,13 @@ content_hash: bf51c6f81dc6
 - [`isCoprime_denominator_numerator`](09-isCoprime_denominator_numerator.md#frag-a5759c92)
 
 **Used by:**
-- [`isRelAffine_killingPlaces`](21-isRelAffine_killingPlaces.md#frag-32d800f6)
-- [`projHom_mem_killingPlaces`](24-projHom_mem_killingPlaces.md#frag-396bbc64)
-- [`mem_fractionGraph_projHom`](23-mem_fractionGraph_projHom.md#frag-4567c8ee)
 - [`placeGraph`](16-placeGraph.md#frag-718cb161)
-- [`mem_finiteValueSubring_iff`](22-mem_finiteValueSubring_iff.md#frag-837b75b9)
-- [`placeGraph_unique`](20-placeGraph_unique.md#frag-de07dc2e)
 - [`placeGraph_map`](17-placeGraph_map.md#frag-e290dc8c)
+- [`placeGraph_unique`](20-placeGraph_unique.md#frag-de07dc2e)
+- [`isRelAffine_killingPlaces`](21-isRelAffine_killingPlaces.md#frag-32d800f6)
+- [`mem_finiteValueSubring_iff`](22-mem_finiteValueSubring_iff.md#frag-837b75b9)
+- [`mem_fractionGraph_projHom`](23-mem_fractionGraph_projHom.md#frag-4567c8ee)
+- [`projHom_mem_killingPlaces`](24-projHom_mem_killingPlaces.md#frag-396bbc64)
 <!-- /frag:links -->
 
 <a id="frag-6002022a"></a>

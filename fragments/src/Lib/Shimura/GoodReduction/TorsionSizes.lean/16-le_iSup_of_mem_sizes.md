@@ -40,9 +40,9 @@ content_hash: e6aa72b14111
 - [`bddAbove_of_mem_sizes`](15-bddAbove_of_mem_sizes.md#frag-7012737d)
 
 **Used by:**
+- [`hasShiftBound_one_of_ker`](../MultiplicativeNorm.lean/20-hasShiftBound_one_of_ker.md#frag-1e82d6cb) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`mul_le_iSup_of_hasShiftBound`](17-mul_le_iSup_of_hasShiftBound.md#frag-139ccb57)
 - [`LatticeForm.HasShiftBound.of_isPosRiemann_sub`](19-LatticeForm.HasShiftBound.of_isPosRiemann_sub.md#frag-1798a74f)
-- [`hasShiftBound_one_of_ker`](../MultiplicativeNorm.lean/20-hasShiftBound_one_of_ker.md#frag-1e82d6cb) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`exists_forall_valuation_thetaCoord_zero_le`](../../ThetaNormality/RiemannRelation.lean/11-exists_forall_valuation_thetaCoord_zero_le.md#frag-85084357) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: e6aa72b14111
 ## 1 · `le_iSup_of_mem_sizes` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ba5745c1a532 noted=ba5745c1a532 -->

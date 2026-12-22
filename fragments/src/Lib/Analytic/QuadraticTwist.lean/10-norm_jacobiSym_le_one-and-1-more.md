@@ -39,9 +39,9 @@ content_hash: b5f0de7afdbd
 
 **Used by:**
 - [`exists_summable_mul_norm_sum_jacobiSym_le`](19-exists_summable_mul_norm_sum_jacobiSym_le.md#frag-915339bf)
-- [`sum_thetaTailIntegral_le`](22-sum_thetaTailIntegral_le.md#frag-4053a054)
-- [`sum_integral_norm_thetaSeries_div_le`](21-sum_integral_norm_thetaSeries_div_le.md#frag-4e96db82)
 - [`sum_sq_thetaSeries_jacobiSym_le`](20-sum_sq_thetaSeries_jacobiSym_le.md#frag-854d4730)
+- [`sum_integral_norm_thetaSeries_div_le`](21-sum_integral_norm_thetaSeries_div_le.md#frag-4e96db82)
+- [`sum_thetaTailIntegral_le`](22-sum_thetaTailIntegral_le.md#frag-4053a054)
 <!-- /frag:links -->
 
 <a id="frag-e4967140"></a>

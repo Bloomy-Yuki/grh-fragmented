@@ -38,7 +38,7 @@ content_hash: 7ab019b58c17
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`finite_quotient_pairingKernel`](26-finite_quotient_pairingKernel.md#frag-47adb4bb)
+- [`finite_quotient_pairingKernel`](26-finite_quotient_pairingKernel.md#frag-81db53c9)
 - [`exists_rep_of_trace_identities`](27-exists_rep_of_trace_identities.md#frag-ecd6d02a)
 <!-- /frag:links -->
 
@@ -46,7 +46,7 @@ content_hash: 7ab019b58c17
 ## 1 · `pairingKernel` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9c7b32003b8e noted=9c7b32003b8e -->

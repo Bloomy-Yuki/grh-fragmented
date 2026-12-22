@@ -49,7 +49,7 @@ content_hash: 25ae00ff9bfc
 ## 1 · `ballFormAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=74cc5a56b9e0 noted=74cc5a56b9e0 -->

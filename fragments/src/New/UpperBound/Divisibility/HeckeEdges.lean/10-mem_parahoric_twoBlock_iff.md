@@ -47,7 +47,7 @@ content_hash: 733ce2162e91
 ## 1 · `mem_parahoric_twoBlock_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=de24312bd6c7 noted=de24312bd6c7 -->

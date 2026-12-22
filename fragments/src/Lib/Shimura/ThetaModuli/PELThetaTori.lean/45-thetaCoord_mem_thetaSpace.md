@@ -46,11 +46,11 @@ content_hash: 56baa3a67d18
 - [`IsAppellHumbert.thetaShift_mem_of_mem_dualLattice`](../../ComplexTheta/AppellHumbertData.lean/29-IsAppellHumbert.thetaShift_mem_of_mem_dualLattice.md#frag-24490cad) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
-- [`formSpan_eq_normBall`](55-formSpan_eq_normBall.md#frag-2fb028aa)
-- [`ThetaTori.PeriodMap.multiplier_eq_of_pullback`](../../Uniformisation/TorusModel.lean/03-ThetaTori.PeriodMap.multiplier_eq_of_pullback.md#frag-901e1811) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`thetaCoord_eq_normalizedShift`](48-thetaCoord_eq_normalizedShift.md#frag-912cc168)
-- [`ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFamily`](../../Uniformisation/TorusModel.lean/04-ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFam.md#frag-93e680ef) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`formSpan_eq_normBall`](55-formSpan_eq_normBall.md#frag-2fb028aa)
 - [`thetaCoord_vector_ne_zero`](56-thetaCoord_vector_ne_zero.md#frag-f66532cb)
+- [`ThetaTori.PeriodMap.multiplier_eq_of_pullback`](../../Uniformisation/TorusModel.lean/03-ThetaTori.PeriodMap.multiplier_eq_of_pullback.md#frag-901e1811) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFamily`](../../Uniformisation/TorusModel.lean/04-ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFam.md#frag-93e680ef) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-304cf994"></a>

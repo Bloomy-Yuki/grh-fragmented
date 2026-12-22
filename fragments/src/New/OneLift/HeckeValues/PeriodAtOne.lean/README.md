@@ -21,7 +21,7 @@
 | 9 | [`sum_heckePolyCoeff_smul_modDatum_eq_modDatum`](09-sum_heckePolyCoeff_smul_modDatum_eq_modDatum.md) | lemma | 225–271 | — | — | ⬜ | *not described yet* |
 | 10 | [`detPeriod_insert`](10-detPeriod_insert.md) | lemma | 274–319 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DefiniteKernelSize.lean](../../../UpperBound/Kernels/DefiniteKernelSize.lean/README.md)
+**Uses files:** [`src/New/UpperBound/Kernels/DefiniteKernelSize.lean`](../../../UpperBound/Kernels/DefiniteKernelSize.lean/README.md)
 
-**Used by files:** [ClassSums.lean](../../../Congruences/Selmer/ClassSums.lean/README.md)
+**Used by files:** [`src/New/Congruences/Selmer/ClassSums.lean`](../../../Congruences/Selmer/ClassSums.lean/README.md)
 <!-- /frag:index -->

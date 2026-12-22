@@ -51,9 +51,9 @@ content_hash: d33177c849a8
 - [`New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero`](../../AbelianScheme/TangentCoordinates.lean/24-New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero.md#frag-7711095b) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 
 **Used by:**
+- [`exists_factor_of_conj_pow_smul_factors`](../../CongruenceRelation/HeckeNeighbours.lean/20-exists_factor_of_conj_pow_smul_factors.md#frag-c47a779e) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`IsTwistedReduction.comp_nsmul_id_eq_zero`](../../CongruenceRelation/HeckeNeighbours.lean/27-IsTwistedReduction.comp_nsmul_id_eq_zero.md#frag-5f65a7fd) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`eq_of_lift_star_sub`](../../Deformation/TangentBound.lean/17-eq_of_lift_star_sub.md#frag-6fc8fe1c) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`exists_factor_of_conj_pow_smul_factors`](../../CongruenceRelation/HeckeNeighbours.lean/20-exists_factor_of_conj_pow_smul_factors.md#frag-c47a779e) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 <!-- /frag:links -->
 
 <a id="frag-4eff124f"></a>

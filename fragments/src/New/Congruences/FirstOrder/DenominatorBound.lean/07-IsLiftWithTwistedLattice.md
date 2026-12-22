@@ -57,15 +57,15 @@ content_hash: 0fcf09c39830
 - [`HasDivisibleSelmerLengthLe`](../../GaloisRepresentations/SelmerHypotheses.lean/21-HasDivisibleSelmerLengthLe.md#frag-31232e75) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 
 **Used by:**
-- [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-bd468a3b)
 - [`exists_isCommonRibetElement_ellVal_le`](16-exists_isCommonRibetElement_ellVal_le.md#frag-d464fe9a)
+- [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-bd468a3b)
 <!-- /frag:links -->
 
 <a id="frag-de46d34e"></a>
 ## 1 · `IsLiftWithTwistedLattice` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=96d01963d18b noted=96d01963d18b -->

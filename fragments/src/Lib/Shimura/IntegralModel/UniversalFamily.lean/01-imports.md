@@ -35,16 +35,18 @@ content_hash: f21ae835a787
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/IntegralModel/UniversalFamily.lean` L2–68](../../../../../../src/Lib/Shimura/IntegralModel/UniversalFamily.lean#L2-L68) · **File overview:** [UniversalFamily.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Geometry/GaloisCovers.lean`](../../../General/Geometry/GaloisCovers.lean/README.md)
+- [`src/Lib/General/Geometry/SerreTheorem.lean`](../../../General/Geometry/SerreTheorem.lean/README.md)
+- [`src/Lib/Shimura/HeckeTower/Model.lean`](../../HeckeTower/Model.lean/README.md)
+- [`src/Lib/Shimura/Uniformisation/TorusModel.lean`](../../Uniformisation/TorusModel.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-4ef96a85"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dcf8794049bc noted=dcf8794049bc -->
@@ -58,10 +60,7 @@ import Lib.Shimura.Uniformisation.TorusModel
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-e129cc59"></a>

@@ -40,15 +40,15 @@ content_hash: 4a2aab8ea523
 - [`crystallineLoss`](../Basic.lean/05-crystallineLoss-and-1-more.md#frag-be958b1f) · `src/New/Congruences/LocalLoss/Basic.lean`
 
 **Used by:**
-- [`New.Selmer.cube_le_crystallineLoss_of_dvd`](07-New.Selmer.cube_le_crystallineLoss_of_dvd.md#frag-a6bfebe2)
 - [`New.Selmer.two_mul_lt_mul_crystallineLoss_succ`](06-New.Selmer.two_mul_lt_mul_crystallineLoss_succ.md#frag-b03a8b34)
+- [`New.Selmer.cube_le_crystallineLoss_of_dvd`](07-New.Selmer.cube_le_crystallineLoss_of_dvd.md#frag-a6bfebe2)
 <!-- /frag:links -->
 
 <a id="frag-4c060ca3"></a>
 ## 1 · `New.Selmer.le_crystallineLoss_of_pow_dvd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=117def657a42 noted=117def657a42 -->

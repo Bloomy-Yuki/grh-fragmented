@@ -49,16 +49,16 @@ content_hash: 04a40c451ba0
 - [`agreesWithStringMap_mul_iff`](../BesselIntegral.lean/16-agreesWithStringMap_mul_iff.md#frag-0c64c813) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 
 **Used by:**
-- [`exists_equiv_agreeingTranslates`](22-exists_equiv_agreeingTranslates.md#frag-7f7a88d5)
-- [`tsum_integral_classTerm_agreeingClasses`](21-tsum_integral_classTerm_agreeingClasses.md#frag-a96adf11)
 - [`tsum_agreeingTranslates`](20-tsum_agreeingTranslates.md#frag-e15579b6)
+- [`tsum_integral_classTerm_agreeingClasses`](21-tsum_integral_classTerm_agreeingClasses.md#frag-a96adf11)
+- [`exists_equiv_agreeingTranslates`](22-exists_equiv_agreeingTranslates.md#frag-7f7a88d5)
 <!-- /frag:links -->
 
 <a id="frag-78e047a8"></a>
 ## 1 · `smul_mem_agreeingClasses_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=20faa9a39925 noted=20faa9a39925 -->

@@ -40,24 +40,24 @@ content_hash: f6c6146df286
 - [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`exists_freeEntries_unipotentOf_eq_shear`](../UnipotentHaarMeasure.lean/11-exists_freeEntries_unipotentOf_eq_shear.md#frag-01164f29) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`exists_measurePreserving_freeEntries`](../UnipotentHaarMeasure.lean/06-exists_measurePreserving_freeEntries.md#frag-12ffffff) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`injective_measurePreserving_freeEntries₀`](../UnipotentHaarMeasure.lean/14-injective_measurePreserving_freeEntries0.md#frag-1e290065) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`exists_measurePreserving_linearEquiv_freeEntries`](../UnipotentHaarMeasure.lean/10-exists_measurePreserving_linearEquiv_freeEntries.md#frag-28615884) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`exists_measurePreserving_freeEntries`](../UnipotentHaarMeasure.lean/06-exists_measurePreserving_freeEntries.md#frag-88e8f5c3) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 - [`IsUnimodularHaar.of_freeEntries`](../UnipotentHaarMeasure.lean/07-IsUnimodularHaar.of_freeEntries.md#frag-33a23b95) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`measurePreserving_freeEntries_besselHaar₀`](../UnipotentHaarMeasure.lean/13-measurePreserving_freeEntries_besselHaar0.md#frag-3bf69c0c) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`lintegral_dualColumnGaussian_inv_besselHaar`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/09-lintegral_dualColumnGaussian_inv_besselHaar.md#frag-3c628a0d) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`injective_freeEntries_besselU`](../UnipotentHaarMeasure.lean/16-injective_freeEntries_besselU.md#frag-5d1dd162) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`measurePreserving_freeEntries_besselHaar`](../UnipotentHaarMeasure.lean/18-measurePreserving_freeEntries_besselHaar.md#frag-aafeb073) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`exists_measurableEquiv_freeEntries_eq_prod`](../UnipotentHaarMeasure.lean/17-exists_measurableEquiv_freeEntries_eq_prod.md#frag-ae1b1ff5) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`exists_measurePreserving_linearEquiv_freeEntries`](../UnipotentHaarMeasure.lean/10-exists_measurePreserving_linearEquiv_freeEntries.md#frag-ff56b75a) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`exists_freeEntries_unipotentOf_eq_shear`](../UnipotentHaarMeasure.lean/11-exists_freeEntries_unipotentOf_eq_shear.md#frag-bd7ea5f4) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 - [`injective_freeEntries_besselU0`](../UnipotentHaarMeasure.lean/12-injective_freeEntries_besselU0.md#frag-e0527302) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`measurePreserving_freeEntries_besselHaar₀`](../UnipotentHaarMeasure.lean/13-measurePreserving_freeEntries_besselHaar0.md#frag-560412fa) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`injective_measurePreserving_freeEntries₀`](../UnipotentHaarMeasure.lean/14-injective_measurePreserving_freeEntries0.md#frag-1e290065) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`injective_freeEntries_besselU`](../UnipotentHaarMeasure.lean/16-injective_freeEntries_besselU.md#frag-d4e3940b) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`exists_measurableEquiv_freeEntries_eq_prod`](../UnipotentHaarMeasure.lean/17-exists_measurableEquiv_freeEntries_eq_prod.md#frag-ae1b1ff5) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`measurePreserving_freeEntries_besselHaar`](../UnipotentHaarMeasure.lean/18-measurePreserving_freeEntries_besselHaar.md#frag-e1af33a0) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`lintegral_dualColumnGaussian_inv_besselHaar`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/09-lintegral_dualColumnGaussian_inv_besselHaar.md#frag-3c628a0d) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 <!-- /frag:links -->
 
 <a id="frag-93453f36"></a>
 ## 1 · `freeEntries` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1308ec640ae4 noted=1308ec640ae4 -->

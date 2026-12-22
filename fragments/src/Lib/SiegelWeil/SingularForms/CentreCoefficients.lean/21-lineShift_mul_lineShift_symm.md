@@ -48,15 +48,15 @@ content_hash: 2debbeb99c4d
 - [`comp_kAdelic`](../../../Weil/MixedModel/ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-4d59cc26) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 
 **Used by:**
-- [`shiftedMean_symm_lineShift_mul`](29-shiftedMean_symm_lineShift_mul.md#frag-5fafa0b9)
 - [`centreCoeff_lineShift_symm_mul_lineShift`](22-centreCoeff_lineShift_symm_mul_lineShift.md#frag-a9cacc95)
+- [`shiftedMean_symm_lineShift_mul`](29-shiftedMean_symm_lineShift_mul.md#frag-5fafa0b9)
 <!-- /frag:links -->
 
 <a id="frag-457191d7"></a>
 ## 1 · `lineShift_mul_lineShift_symm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e5f87fba8351 noted=e5f87fba8351 -->

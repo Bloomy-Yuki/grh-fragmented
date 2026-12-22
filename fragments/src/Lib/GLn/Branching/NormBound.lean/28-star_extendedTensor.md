@@ -47,7 +47,7 @@ content_hash: 3bc7e13c57af
 ## 1 · `star_extendedTensor` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=05fa8df26e64 noted=05fa8df26e64 -->

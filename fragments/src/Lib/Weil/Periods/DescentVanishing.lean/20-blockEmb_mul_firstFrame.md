@@ -51,7 +51,7 @@ content_hash: b1523d018ec9
 ## 1 · `blockEmb_mul_firstFrame` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f90636f481ff noted=f90636f481ff -->

@@ -51,7 +51,7 @@ content_hash: 2751c40544a4
 ## 1 · `HCParam.HasGap.two_mul_sum_lowestKType` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=57647ef84768 noted=57647ef84768 -->

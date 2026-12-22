@@ -53,7 +53,7 @@ content_hash: 98ff7c13b17a
 ## 1 · `matchesDenominators_middleDoubleLift` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b083482c4a13 noted=b083482c4a13 -->

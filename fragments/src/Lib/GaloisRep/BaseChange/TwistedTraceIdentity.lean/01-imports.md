@@ -35,16 +35,18 @@ content_hash: 0a392fb5199b
 <!-- frag:links -->
 **Source:** [`src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean` L2–47](../../../../../../src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean#L2-L47) · **File overview:** [TwistedTraceIdentity.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/README.md)
+- [`src/Lib/Adelic/Landherr.lean`](../../../Adelic/Landherr.lean/README.md)
+- [`src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`](../GlobalRoot.lean/README.md)
+- [`src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`](../../../Shimura/TraceFormula/DefiniteTrace.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-129e3681"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bbaf85e3d15d noted=bbaf85e3d15d -->
@@ -58,10 +60,7 @@ import Lib.Shimura.TraceFormula.DefiniteTrace
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-a2253d0e"></a>

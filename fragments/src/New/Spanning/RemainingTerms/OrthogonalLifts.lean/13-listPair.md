@@ -43,17 +43,17 @@ content_hash: 4067e82bdfc1
 
 **Used by:**
 - [`classCoord_mul_listPair`](../LinkLattice.lean/06-IsOrthogonalLift.toCols1_mul_toCols2-and-3-more.md#frag-0e0b14c3) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`isotropicRowsIndex_mul_dvd_submoduleIndex`](19-isotropicRowsIndex_mul_dvd_submoduleIndex.md#frag-1c7ce0f1)
-- [`abs_norm_det_gram_eq_abs_norm_subframeMinor_sq`](14-abs_norm_det_gram_eq_abs_norm_subframeMinor_sq.md#frag-37378393)
-- [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](../LinkLattice.lean/10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-449a8003) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](../LinkLattice.lean/10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-a60931cb) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`exists_lifts_linkDiscSq_le`](../LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`abs_norm_det_gram_eq_abs_norm_subframeMinor_sq`](14-abs_norm_det_gram_eq_abs_norm_subframeMinor_sq.md#frag-47f89484)
+- [`isotropicRowsIndex_mul_dvd_submoduleIndex`](19-isotropicRowsIndex_mul_dvd_submoduleIndex.md#frag-1c7ce0f1)
 <!-- /frag:links -->
 
 <a id="frag-372eef4e"></a>
 ## 1 · `listPair` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3944b5fc95cc noted=3944b5fc95cc -->

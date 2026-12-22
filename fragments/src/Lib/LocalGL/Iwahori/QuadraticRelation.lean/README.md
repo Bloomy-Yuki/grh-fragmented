@@ -28,7 +28,7 @@
 | 16 | [`IsExponent.apply_diagGL_apply_diagGL_mul_permGL`](16-IsExponent.apply_diagGL_apply_diagGL_mul_permGL.md) | lemma | 427–470 | — | — | ⬜ | *not described yet* |
 | 17 | [`IsExponent.apply_monomial_translate`](17-IsExponent.apply_monomial_translate.md) | lemma | 473–503 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ComponentsAndBlockSums.lean](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/README.md) · [Eigenvalues.lean](../../../General/LinearAlgebra/Eigenvalues.lean/README.md) · [ParahoricStructure.lean](../ParahoricStructure.lean/README.md) · [HolomorphicFamilies.lean](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/README.md) · [`src/Lib/General/LinearAlgebra/Eigenvalues.lean`](../../../General/LinearAlgebra/Eigenvalues.lean/README.md) · [`src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`](../ParahoricStructure.lean/README.md) · [`src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/README.md)
 
-**Used by files:** [HeckeDegrees.lean](../HeckeDegrees.lean/README.md) · [SortedExponents.lean](../SortedExponents.lean/README.md) · [TestFunction.lean](../../../Shimura/TraceFormula/TestFunction.lean/README.md)
+**Used by files:** [`src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`](../HeckeDegrees.lean/README.md) · [`src/Lib/LocalGL/Iwahori/SortedExponents.lean`](../SortedExponents.lean/README.md) · [`src/Lib/Shimura/TraceFormula/TestFunction.lean`](../../../Shimura/TraceFormula/TestFunction.lean/README.md)
 <!-- /frag:index -->

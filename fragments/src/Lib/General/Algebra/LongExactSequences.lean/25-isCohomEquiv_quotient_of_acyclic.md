@@ -43,17 +43,17 @@ content_hash: 9f9ed5da5b25
 
 **Used by:**
 - [`HasPartitions.isCohomDense_partition`](../../../Cohomology/Etale/DenseSubfunctors.lean/23-HasPartitions.isCohomDense_partition.md#frag-1bf1ea91) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
-- [`isCohomEquiv_of_locallyZero`](../../../Cohomology/Etale/RelativeChains.lean/11-isCohomEquiv_of_locallyZero.md#frag-4a1df8e6) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`TestCohomology.mayer_vietoris_bijective`](../../../Cohomology/Etale/ProperFunctors.lean/06-TestCohomology.mayer_vietoris_bijective.md#frag-5a9ce5ab) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`Theory.mulClass_congr_of_eq_on_zeros`](../../../Cohomology/ProjectiveLine/ChernClass.lean/21-Theory.mulClass_congr_of_eq_on_zeros.md#frag-85a15042) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`isCohomEquiv_of_locallyZero`](../../../Cohomology/Etale/RelativeChains.lean/11-isCohomEquiv_of_locallyZero.md#frag-4a1df8e6) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`isCohomEquiv_of_le`](../../../Cohomology/Etale/RelativeChains.lean/18-isCohomEquiv_of_le.md#frag-939554a1) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
+- [`Theory.mulClass_congr_of_eq_on_zeros`](../../../Cohomology/ProjectiveLine/ChernClass.lean/21-Theory.mulClass_congr_of_eq_on_zeros.md#frag-85a15042) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 <!-- /frag:links -->
 
 <a id="frag-0e870ede"></a>
 ## 1 · `isCohomEquiv_quotient_of_acyclic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d9dc8978ce59 noted=d9dc8978ce59 -->

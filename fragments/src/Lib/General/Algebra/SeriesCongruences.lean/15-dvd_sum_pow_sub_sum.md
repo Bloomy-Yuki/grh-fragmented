@@ -39,16 +39,16 @@ content_hash: ba5f32cd7b6b
 
 **Used by:**
 - [`dvd_subst_coupling`](../../../../New/Derivatives/Divisibility/Count.lean/13-dvd_subst_coupling.md#frag-269ee891) · `src/New/Derivatives/Divisibility/Count.lean`
-- [`dvd_sum_subst_sub_couplingSum`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/12-dvd_sum_subst_sub_couplingSum.md#frag-92c07701) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`dvd_pow_sub_sum_partner`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/09-dvd_pow_sub_sum_partner.md#frag-c02fb93e) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`New.dvd_sum_pow_mul_of_root_dvd`](../../../../New/Derivatives/Divisibility/NullFrames.lean/04-New.dvd_sum_pow_mul_of_root_dvd.md#frag-d29964f3) · `src/New/Derivatives/Divisibility/NullFrames.lean`
+- [`dvd_pow_sub_sum_partner`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/09-dvd_pow_sub_sum_partner.md#frag-c02fb93e) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`dvd_sum_subst_sub_couplingSum`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/12-dvd_sum_subst_sub_couplingSum.md#frag-92c07701) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 <!-- /frag:links -->
 
 <a id="frag-a02e1154"></a>
 ## 1 · `dvd_sum_pow_sub_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=541969f8150a noted=541969f8150a -->

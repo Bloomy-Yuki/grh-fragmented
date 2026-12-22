@@ -54,18 +54,18 @@ content_hash: 390ba48f0911
 **Used by:**
 - [`valueAt_mem_hodgeFil_of_mem_ainfLattice`](25-valueAt_mem_hodgeFil_of_mem_ainfLattice.md#frag-157f6fcc)
 - [`valueAt_smul_sub`](33-valueAt_smul_sub.md#frag-c67b9658)
-- [`JumpLattice.letterProj_mem_constantsModE`](../LongGap.lean/08-JumpLattice.letterProj_mem_constantsModE.md#frag-3e99f371) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`apply_phi_pow_succ_smul_mem_hodgeFil_zero`](../HodgeExpansion.lean/10-apply_phi_pow_succ_smul_mem_hodgeFil_zero.md#frag-d6eb31ae) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`JumpLattice.letterProj_mem_constantsModE`](../LongGap.lean/08-JumpLattice.letterProj_mem_constantsModE.md#frag-3e99f371) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`galMonoid_smul_mem_kisinLocAinf`](21-galMonoid_smul_mem_kisinLocAinf.md#frag-b03fc2d3)
-- [`frobEUnit_zpow_smul_mem_withOrders_add`](28-frobEUnit_zpow_smul_mem_withOrders_add.md#frag-0b258cb0)
 - [`frobEUnit_zpow_smul_mem_kisinLoc_iff`](17-frobEUnit_zpow_smul_mem_kisinLoc_iff.md#frag-1e1609ed)
+- [`frobEUnit_zpow_smul_mem_withOrders_add`](28-frobEUnit_zpow_smul_mem_withOrders_add.md#frag-0b258cb0)
 - [`zTauUnit_inv_smul_sub_mem_kisinLocAinf`](37-zTauUnit_inv_smul_sub_mem_kisinLocAinf.md#frag-bf474911)
 - [`kisinLoc_induction`](16-kisinLoc_induction.md#frag-2cb59156)
+- [`span_kisinLoc`](41-span_kisinLoc.md#frag-d0e32e72)
+- [`valueAt_mem_valueField`](43-valueAt_mem_valueField.md#frag-b49e0d97)
+- [`coordRetract_sum`](47-coordRetract_sum.md#frag-eef5772d)
 - [`exists_valueAt_depthStepOperator_sub_smul_mem`](63-exists_valueAt_depthStepOperator_sub_smul_mem.md#frag-693c16f8)
 - [`exists_valueAt_sub_mem_hodgeFil_succ`](64-exists_valueAt_sub_mem_hodgeFil_succ.md#frag-b2456be3)
-- [`valueAt_mem_valueField`](43-valueAt_mem_valueField.md#frag-b49e0d97)
-- [`span_kisinLoc`](41-span_kisinLoc.md#frag-d0e32e72)
-- [`coordRetract_sum`](47-coordRetract_sum.md#frag-eef5772d)
 - [`Hom.wittMap_mem_kisinLoc`](19-Hom.wittMap_mem_kisinLoc.md#frag-2347337f)
 - [`phi_smul_mem_kisinLoc`](39-phi_smul_mem_kisinLoc.md#frag-2e5500ee)
 <!-- /frag:links -->

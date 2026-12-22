@@ -43,8 +43,8 @@ content_hash: 19f2f7c13d5a
 - [`baseChangePairing_map`](../Basic.lean/25-baseChangePairing_map.md#frag-812e9dbf) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`linearFrob_baseChangePairing`](26-linearFrob_baseChangePairing.md#frag-93a146f6)
 - [`IsAdmissible.of_bilinear`](25-IsAdmissible.of_bilinear.md#frag-bd5400bc)
+- [`linearFrob_baseChangePairing`](26-linearFrob_baseChangePairing.md#frag-93a146f6)
 <!-- /frag:links -->
 
 <a id="frag-4944f7b5"></a>

@@ -51,7 +51,7 @@ content_hash: 68ef47b7a2bb
 ## 1 · `ext_gramForm_left` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d14465d32da1 noted=d14465d32da1 -->

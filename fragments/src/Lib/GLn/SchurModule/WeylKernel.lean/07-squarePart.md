@@ -39,19 +39,19 @@ content_hash: cd7210453efc
 - [`rankAt`, `WeylIndexFamily`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-ed5b8c73) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`exists_int_branching_of_weylKernel`](../../Branching/IntegralMap.lean/10-exists_int_branching_of_weylKernel.md#frag-0984c797) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`exists_eval_detPowToPoly_eq_mul_branchKernel`](../../Branching/IntegralMap.lean/09-exists_eval_detPowToPoly_eq_mul_branchKernel.md#frag-0f14e891) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`GL.exists_squarePart_eq`](../../Dual.lean/03-GL.exists_squarePart_eq.md#frag-1041c7fd) · `src/Lib/GLn/Dual.lean`
-- [`span_weylEval_eq_top`](../../Branching/NormBound.lean/27-span_weylEval_eq_top.md#frag-2e821eee) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`schur_squarePart_mulVec`](08-schur_squarePart_mulVec.md#frag-3a20334c)
-- [`weylEval_dotProduct_weylGram_mulVec_weylEval`](../../Branching/NormBound.lean/25-weylEval_dotProduct_weylGram_mulVec_weylEval.md#frag-4b4861f1) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`GL.exists_star_matrix`](../../Dual.lean/12-GL.exists_star_matrix.md#frag-4bd65282) · `src/Lib/GLn/Dual.lean`
-- [`GL.ext_schur_weylEval`](32-GL.ext_schur_weylEval.md#frag-7c71a3e1)
-- [`map_branchKernel`](../../Branching/IntegralMap.lean/05-map_branchKernel.md#frag-a4417bb5) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`weylNormSq_mulVec_le_of_equivariant`](../../Branching/NormBound.lean/30-weylNormSq_mulVec_le_of_equivariant.md#frag-ac291fc6) · `src/Lib/GLn/Branching/NormBound.lean`
 - [`branchKernel`](../../Branching/IntegralMap.lean/04-branchKernel-and-1-more.md#frag-b5c72da2) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`det_mul_dotProduct_mulVec_eq_extendedTensor`](../../Branching/NormBound.lean/26-det_mul_dotProduct_mulVec_eq_extendedTensor.md#frag-bcb6ae98) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`map_branchKernel`](../../Branching/IntegralMap.lean/05-map_branchKernel.md#frag-a4417bb5) · `src/Lib/GLn/Branching/IntegralMap.lean`
 - [`branchKernel_blockScalar`](../../Branching/IntegralMap.lean/07-branchKernel_blockScalar.md#frag-dc19b979) · `src/Lib/GLn/Branching/IntegralMap.lean`
+- [`exists_eval_detPowToPoly_eq_mul_branchKernel`](../../Branching/IntegralMap.lean/09-exists_eval_detPowToPoly_eq_mul_branchKernel.md#frag-0f14e891) · `src/Lib/GLn/Branching/IntegralMap.lean`
+- [`exists_int_branching_of_weylKernel`](../../Branching/IntegralMap.lean/10-exists_int_branching_of_weylKernel.md#frag-0984c797) · `src/Lib/GLn/Branching/IntegralMap.lean`
+- [`weylEval_dotProduct_weylGram_mulVec_weylEval`](../../Branching/NormBound.lean/25-weylEval_dotProduct_weylGram_mulVec_weylEval.md#frag-4b4861f1) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`det_mul_dotProduct_mulVec_eq_extendedTensor`](../../Branching/NormBound.lean/26-det_mul_dotProduct_mulVec_eq_extendedTensor.md#frag-e1cd0509) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`span_weylEval_eq_top`](../../Branching/NormBound.lean/27-span_weylEval_eq_top.md#frag-2e821eee) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`weylNormSq_mulVec_le_of_equivariant`](../../Branching/NormBound.lean/30-weylNormSq_mulVec_le_of_equivariant.md#frag-ac291fc6) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`GL.exists_squarePart_eq`](../../Dual.lean/03-GL.exists_squarePart_eq.md#frag-1041c7fd) · `src/Lib/GLn/Dual.lean`
+- [`GL.exists_star_matrix`](../../Dual.lean/12-GL.exists_star_matrix.md#frag-4bd65282) · `src/Lib/GLn/Dual.lean`
+- [`schur_squarePart_mulVec`](08-schur_squarePart_mulVec.md#frag-3a20334c)
+- [`GL.ext_schur_weylEval`](32-GL.ext_schur_weylEval.md#frag-7c71a3e1)
 <!-- /frag:links -->
 
 <a id="frag-7a585f46"></a>

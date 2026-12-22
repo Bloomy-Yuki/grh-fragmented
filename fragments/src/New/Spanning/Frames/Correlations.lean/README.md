@@ -38,7 +38,7 @@
 | 26 | [Short theorems: `partialCorrelation_eq_integral_succ`, `enorm_partialCorrelation_le`](26-partialCorrelation_eq_integral_succ-and-1-more.md) | theorems | 549–565 | — | — | ⬜ | *not described yet* |
 | 27 | [`partialCorrelation_mul_left`](27-partialCorrelation_mul_left.md) | lemma | 568–611 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Levels.lean](../Levels.lean/README.md) · [TwoGauges.lean](../TwoGauges.lean/README.md)
+**Uses files:** [`src/New/Spanning/Frames/Levels.lean`](../Levels.lean/README.md) · [`src/New/Spanning/Frames/TwoGauges.lean`](../TwoGauges.lean/README.md)
 
-**Used by files:** [QuadricVolumes.lean](../QuadricVolumes.lean/README.md) · [RealPlaceGauge.lean](../RealPlaceGauge.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/QuadricVolumes.lean`](../QuadricVolumes.lean/README.md) · [`src/New/Spanning/Frames/RealPlaceGauge.lean`](../RealPlaceGauge.lean/README.md)
 <!-- /frag:index -->

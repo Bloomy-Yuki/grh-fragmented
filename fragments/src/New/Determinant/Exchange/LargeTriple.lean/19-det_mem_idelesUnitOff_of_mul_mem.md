@@ -59,7 +59,7 @@ content_hash: 283d211109c1
 ## 1 · `det_mem_idelesUnitOff_of_mul_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cab4f09d6598 noted=cab4f09d6598 -->

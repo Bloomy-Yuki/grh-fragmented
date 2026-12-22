@@ -41,11 +41,11 @@ content_hash: cca70f84c451
 - [`invTransposeGL`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`intGL_map_reduceAboveM`](30-intGL_map_reduceAboveM.md#frag-12bd8308)
 - [`idOrInvAdjoint_true`, `idOrInvAdjoint_false`](26-idOrInvAdjoint_false-and-1-more.md#frag-e2f179cf)
-- [`actionAt`, `vectorFixer`](../Climbing.lean/05-actionAt-and-2-more.md#frag-6a6dd005) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`intGL_map_reduceAboveM`](30-intGL_map_reduceAboveM.md#frag-12bd8308)
 - [`index_comap_vectorFixer`](../../Frames/FixedLines.lean/13-index_comap_vectorFixer.md#frag-703fcb8c) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`reduction_eq_one_iff`](35-reduction_eq_one_iff.md#frag-7463fed2)
+- [`actionAt`, `vectorFixer`](../Climbing.lean/05-actionAt-and-2-more.md#frag-6a6dd005) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`eq_of_forall_actionAt_eq`](../Climbing.lean/47-actionAt_reduction-and-3-more.md#frag-fb81a1fc) · `src/New/Spanning/Unfolding/Climbing.lean`
 <!-- /frag:links -->
 

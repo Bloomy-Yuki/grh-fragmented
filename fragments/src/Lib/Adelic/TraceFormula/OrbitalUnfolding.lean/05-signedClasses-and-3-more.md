@@ -53,21 +53,21 @@ content_hash: 6b0994c3f037
 - [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 
 **Used by:**
-- [`card_mem_signedClasses`](../TraceComparison.lean/18-card_mem_signedClasses.md#frag-018310f6) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`exists_tsum_signedClasses_eq`](../TraceComparison.lean/14-exists_tsum_signedClasses_eq.md#frag-0c7337ec) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`frameClass_mem_signedClasses_iff`](../TraceComparison.lean/15-frameClass_mem_signedClasses_iff.md#frag-25d0b06e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`exists_geometricSide_singleton_eq`](../TraceComparison.lean/20-exists_geometricSide_singleton_eq.md#frag-49b5034f) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`exists_perm_signedClasses`](../TraceComparison.lean/12-exists_perm_signedClasses.md#frag-9e3d806a) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`exists_tsum_signedClasses_eq`](../TraceComparison.lean/14-exists_tsum_signedClasses_eq.md#frag-a8f749fa) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`frameClass_mem_signedClasses_iff`](../TraceComparison.lean/15-frameClass_mem_signedClasses_iff.md#frag-25d0b06e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`card_mem_signedClasses`](../TraceComparison.lean/18-card_mem_signedClasses.md#frag-018310f6) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`exists_geometricSide_singleton_eq`](../TraceComparison.lean/20-exists_geometricSide_singleton_eq.md#frag-49b5034f) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`polyTerm_charpoly`, `fixesLeft_orbitalIntegrand`, `measurable_orbitalIntegrand`](09-polyTerm_charpoly-and-3-more.md#frag-21977cbb)
 - [`orbitalIntegral_unfold`](17-orbitalIntegral_unfold.md#frag-8f2c0ef8)
+- [`integrable_mul_tripleKernel`](23-integrable_mul_tripleKernel.md#frag-fce7a649)
 - [`mul_orbitalIntegral_eq_zero`](../TraceComparison.lean/03-mul_orbitalIntegral_eq_zero.md#frag-eb52d991) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`orbitalIntegral_eq_prod_mul`](../TraceComparison.lean/07-orbitalIntegral_eq_prod_mul.md#frag-f48f2651) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`integrable_mul_tripleKernel`](23-integrable_mul_tripleKernel.md#frag-fce7a649)
+- [`orbitalIntegral_eq_zero`](../TraceComparison.lean/04-orbitalIntegral_eq_zero.md#frag-4598a29e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`exists_classIntegral_eq`](../TraceComparison.lean/11-exists_classIntegral_eq.md#frag-17097c80) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`orbitalIntegral_eq_zero`](../TraceComparison.lean/04-orbitalIntegral_eq_zero.md#frag-33bb565e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`exists_frameClass_eq_of_classIntegral_ne_zero`](10-exists_frameClass_eq_of_classIntegral_ne_zero.md#frag-6ee4e207)
-- [`geometricSide_singleton_eq_zero_of_norm_ne_one`](../TraceComparison.lean/05-geometricSide_singleton_eq_zero_of_norm_ne_one.md#frag-95ebc042) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`hasSum_classIntegral`](16-hasSum_classIntegral.md#frag-976088db)
+- [`geometricSide_singleton_eq_zero_of_norm_ne_one`](../TraceComparison.lean/05-geometricSide_singleton_eq_zero_of_norm_ne_one.md#frag-95ebc042) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 <!-- /frag:links -->
 
 <a id="frag-fb9f791c"></a>

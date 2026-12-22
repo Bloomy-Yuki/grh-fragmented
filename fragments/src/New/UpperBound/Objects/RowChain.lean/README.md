@@ -34,7 +34,7 @@
 | 22 | [Short definitions: `lowerChainAtLevel`, `firstBlockLift`](22-lowerChainAtLevel-and-1-more.md) | definitions | 434–447 | — | — | ⬜ | *not described yet* |
 | 23 | [`lowerChain_principalRep`](23-lowerChain_principalRep.md) | lemma | 450–493 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Rows.lean](../Rows.lean/README.md)
+**Uses files:** [`src/New/UpperBound/Objects/Rows.lean`](../Rows.lean/README.md)
 
-**Used by files:** [DeepLevelVanishing.lean](../../../Determinant/AuxiliaryForms/DeepLevelVanishing.lean/README.md) · [TriangleNorms.lean](../../../Determinant/Chain/TriangleNorms.lean/README.md) · [UnfoldingStages.lean](../../Seesaw/UnfoldingStages.lean/README.md) · [ArchimedeanSize.lean](../../Size/ArchimedeanSize.lean/README.md)
+**Used by files:** [`src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`](../../../Determinant/AuxiliaryForms/DeepLevelVanishing.lean/README.md) · [`src/New/Determinant/Chain/TriangleNorms.lean`](../../../Determinant/Chain/TriangleNorms.lean/README.md) · [`src/New/UpperBound/Seesaw/UnfoldingStages.lean`](../../Seesaw/UnfoldingStages.lean/README.md) · [`src/New/UpperBound/Size/ArchimedeanSize.lean`](../../Size/ArchimedeanSize.lean/README.md)
 <!-- /frag:index -->

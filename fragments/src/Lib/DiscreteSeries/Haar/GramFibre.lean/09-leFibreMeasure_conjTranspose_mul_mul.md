@@ -41,15 +41,15 @@ content_hash: a00888d476b8
 - [`measurePreserving_mul_mul_add_mul`](08-gramCoords_eq_iff-and-1-more.md#frag-efa2d8a9)
 
 **Used by:**
-- [`leFibreMeasure_dualCols`](../../Bessel/FrameFibre.lean/09-leFibreMeasure_dualCols.md#frag-2adc2aee) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
 - [`_root_.New.LeGramFibre.mconv_embedH_le`](../../Bessel/FrameFibre.lean/04-_root_.New.LeGramFibre.mconv_embedH_le.md#frag-b19b17f9) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
+- [`leFibreMeasure_dualCols`](../../Bessel/FrameFibre.lean/09-leFibreMeasure_dualCols.md#frag-2adc2aee) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
 <!-- /frag:links -->
 
 <a id="frag-d4a68fa3"></a>
 ## 1 · `leFibreMeasure_conjTranspose_mul_mul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aac48fe671ff noted=aac48fe671ff -->

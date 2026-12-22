@@ -41,69 +41,69 @@ content_hash: 27bb5e7f72ad
 - [`genIndex`](../../../General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
 
 **Used by:**
-- [`sum_sq_norm_integral_extendedBesselChar_conjugate_le`](../../../../New/Spanning/Unfolding/Moments.lean/33-sum_sq_norm_integral_extendedBesselChar_conjugate_le.md#frag-00326c9f) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`integral_extendedBesselChar_conj_eq`](../../../../New/Spanning/Unfolding/Moments.lean/32-integral_extendedBesselChar_conj_eq.md#frag-08f717d8) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`modulus_le_inv_of_le_cardQuot`](../../../../New/Spanning/Frames/FiniteShells.lean/17-modulus_le_inv_of_le_cardQuot.md#frag-0f78e13e) · `src/New/Spanning/Frames/FiniteShells.lean`
-- [`IsFillingData.exists_intermediateGroup_norm_floorForm_div_le`](../../../../New/Spanning/MainTerm/FiniteSieveSystem.lean/08-IsFillingData.exists_intermediateGroup_norm_floorForm_div_le.md#frag-108de33b) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
-- [`IsFillingData.reduction_eq_one`](../../../../New/Spanning/Frames/FixedLines.lean/12-IsFillingData.reduction_eq_one.md#frag-12b60492) · `src/New/Spanning/Frames/FixedLines.lean`
+- [commands](../ClassGaussSums.lean/01-imports.md#frag-9b720d0b) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
+- [`integers`](03-integers.md#frag-6a44d18c)
 - [`data_normalised`](04-data_normalised.md#frag-16cfb7c2)
-- [`IsFillingData.enorm_floorForm_zero_mul_le`](../../../../New/Spanning/MainTerm/FiniteSieveSystem.lean/06-IsFillingData.enorm_floorForm_zero_mul_le.md#frag-198a0f83) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
-- [`code`](../../../../New/Spanning/Frames/FiniteShells.lean/01-imports.md#frag-1ac0e5e1) · `src/New/Spanning/Frames/FiniteShells.lean`
-- [`measurableEmbedding_toFibers`](../../../../New/Spanning/Frames/FixedLines.lean/26-measurableEmbedding_toFibers.md#frag-2667b951) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`topEichlerMatrix`](16-topEichlerMatrix.md#frag-92845f0b)
 - [`IntegralPlace.psi_skew_eq_one_iff`](27-IntegralPlace.psi_skew_eq_one_iff.md#frag-2b8ff25d)
+- [commands](../ResidueClasses.lean/01-imports.md#frag-5fa2aeb7) · `src/Lib/SiegelWeil/OneVector/ResidueClasses.lean`
+- [commands](../SemilocalDensityBounds.lean/01-imports.md#frag-bfb457bc) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
+- [`card_eq_card_pair_sum`](../StandardQuadrics.lean/03-card_eq_card_pair_sum.md#frag-d031cb7a) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
+- [commands](../../../../New/Spanning/Frames/BesselVector.lean/01-imports.md#frag-3a48f268) · `src/New/Spanning/Frames/BesselVector.lean`
+- [`IntegralPlace.isDisintegration_normFiberMeasure`](../../../../New/Spanning/Frames/FiberMeasures.lean/11-IntegralPlace.isDisintegration_normFiberMeasure.md#frag-73ad360c) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [commands](../../../../New/Spanning/Frames/FiniteDepth.lean/01-imports.md#frag-9e8f4c99) · `src/New/Spanning/Frames/FiniteDepth.lean`
+- [commands](../../../../New/Spanning/Frames/FiniteShells.lean/01-imports.md#frag-1ac0e5e1) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`modulus_le_inv_of_le_cardQuot`](../../../../New/Spanning/Frames/FiniteShells.lean/17-modulus_le_inv_of_le_cardQuot.md#frag-0f78e13e) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`modulus_le_half`](../../../../New/Spanning/Frames/FiniteShells.lean/18-modulus_le_half.md#frag-d4c84c28) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`modulus_le_volume_nonunits`](../../../../New/Spanning/Frames/FiniteShells.lean/19-modulus_le_volume_nonunits.md#frag-d9039865) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`volume_integers_diff_intUnits_le`](../../../../New/Spanning/Frames/FixedLines.lean/06-volume_integers_diff_intUnits_le.md#frag-2ca380a9) · `src/New/Spanning/Frames/FixedLines.lean`
-- [`IntegralPlace.modulus_eq_of_inv_mul_mem_units`](../../../../New/Spanning/Frames/TopCorrelation.lean/10-IntegralPlace.modulus_eq_of_inv_mul_mem_units.md#frag-2d55ce37) · `src/New/Spanning/Frames/TopCorrelation.lean`
+- [`range_toPlaces_latticeStabilizer`](../../../../New/Spanning/Frames/FixedLines.lean/08-range_toPlaces_latticeStabilizer.md#frag-5f4deaa1) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`IsFillingData.reduction_eq_one`](../../../../New/Spanning/Frames/FixedLines.lean/12-IsFillingData.reduction_eq_one.md#frag-12b60492) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`IsFillingData.massIntegral_mul_le_of_relIndex_eq`](../../../../New/Spanning/Frames/FixedLines.lean/15-IsFillingData.massIntegral_mul_le_of_relIndex_eq.md#frag-2e3323dc) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`measurableEmbedding_toFibers`](../../../../New/Spanning/Frames/FixedLines.lean/26-measurableEmbedding_toFibers.md#frag-2667b951) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`IsFillingData.exists_intermediateGroup_places`](../../../../New/Spanning/Frames/FixedLines.lean/32-IsFillingData.exists_intermediateGroup_places.md#frag-7411ebe5) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`PlaceData.congruenceSubgroup`](../../../../New/Spanning/Frames/StandardLevel.lean/05-PlaceData.congruenceSubgroup-and-1-more.md#frag-6cc0295b) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`exists_unit_forall_apply_eq_of_inv_smul_sub_mem`](../../../../New/Spanning/Frames/TopCorrelation.lean/05-exists_unit_forall_apply_eq_of_inv_smul_sub_mem.md#frag-fefb4d47) · `src/New/Spanning/Frames/TopCorrelation.lean`
+- [`exists_step_function_extension`](../../../../New/Spanning/Frames/TopCorrelation.lean/06-exists_step_function_extension.md#frag-57d35b60) · `src/New/Spanning/Frames/TopCorrelation.lean`
+- [`IntegralPlace.modulus_eq_of_inv_mul_mem_units`](../../../../New/Spanning/Frames/TopCorrelation.lean/10-IntegralPlace.modulus_eq_of_inv_mul_mem_units.md#frag-2d55ce37) · `src/New/Spanning/Frames/TopCorrelation.lean`
+- [`PlaceData.scaledOrbitalIntegral`](../../../../New/Spanning/Frames/TopCorrelation.lean/11-PlaceData.scaledOrbitalIntegral.md#frag-eafef6d8) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`frameGram_top_eq_of_mem_besselH`](../../../../New/Spanning/Frames/TopCorrelation.lean/18-frameGram_top_eq_of_mem_besselH.md#frag-3599301b) · `src/New/Spanning/Frames/TopCorrelation.lean`
+- [commands](../../../../New/Spanning/Frames/TopFloor.lean/01-imports.md#frag-43fe3935) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`PlaceData.lastEntryDensity`](../../../../New/Spanning/Frames/TopFloor.lean/22-PlaceData.lastEntryDensity.md#frag-bda2aba2) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`gramScalar_mul_headDensity`](../../../../New/Spanning/MainTerm/EnergyEstimate.lean/12-gramScalar_mul_headDensity.md#frag-f7316621) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
+- [`IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le`](../../../../New/Spanning/MainTerm/EnergyEstimate.lean/14-IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le.md#frag-d3f91528) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
+- [`IsFillingData`](../../../../New/Spanning/MainTerm/FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 - [`exists_integralPlace`](../../../../New/Spanning/MainTerm/FillingLevel.lean/18-exists_integralPlace.md#frag-369655e1) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`code`](../../../../New/Spanning/Frames/BesselVector.lean/01-imports.md#frag-3a48f268) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`isMulLeftInvariant_haar_inv`](../../../../New/Spanning/MainTerm/FillingLevel.lean/19-isMulLeftInvariant_haar_inv.md#frag-4060eab6) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`code`](../../../../New/Spanning/Frames/TopFloor.lean/01-imports.md#frag-43fe3935) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`exists_isFillingData`](../../../../New/Spanning/MainTerm/FillingLevel.lean/22-exists_isFillingData.md#frag-62c6cb0f) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`IsFillingData.massIntegral_full_le`](../../../../New/Spanning/MainTerm/FiniteSieveSystem.lean/03-IsFillingData.massIntegral_full_le.md#frag-ac57ab89) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
+- [`norm_div_massRatio_le`](../../../../New/Spanning/MainTerm/FiniteSieveSystem.lean/04-norm_div_massRatio_le.md#frag-6ae2fd37) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
+- [`IsFillingData.norm_floorForm_div_massRatio_le`](../../../../New/Spanning/MainTerm/FiniteSieveSystem.lean/05-IsFillingData.norm_floorForm_div_massRatio_le.md#frag-dc3c59c8) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
+- [`IsFillingData.enorm_floorForm_zero_mul_le`](../../../../New/Spanning/MainTerm/FiniteSieveSystem.lean/06-IsFillingData.enorm_floorForm_zero_mul_le.md#frag-198a0f83) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
+- [`IsFillingData.norm_floorForm_zero_div_massRatio_le`](../../../../New/Spanning/MainTerm/FiniteSieveSystem.lean/07-IsFillingData.norm_floorForm_zero_div_massRatio_le.md#frag-e1dabe20) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
+- [`IsFillingData.exists_intermediateGroup_norm_floorForm_div_le`](../../../../New/Spanning/MainTerm/FiniteSieveSystem.lean/08-IsFillingData.exists_intermediateGroup_norm_floorForm_div_le.md#frag-108de33b) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
+- [`IsFillingData.posSemidef_lastEntryDensity`](../../../../New/Spanning/MainTerm/FiniteSieveSystem.lean/09-IsFillingData.posSemidef_lastEntryDensity.md#frag-c0153fb8) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
+- [`IsFillingData.exists_intermediateGroup_sieveSystem`](../../../../New/Spanning/MainTerm/FiniteSieveSystem.lean/10-IsFillingData.exists_intermediateGroup_sieveSystem.md#frag-ad6b4b09) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
+- [`_root_.New.Floors.IntegralPlace.modulus_evalPlaces_rpow_half`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/19-_root_.New.Floors.IntegralPlace.modulus_evalPlaces_rpow_half.md#frag-88d2d1c5) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`PlaceData.UnipotentCosets`](../../../../New/Spanning/MainTerm/KloostermanSum.lean/04-PlaceData.UnipotentCosets-and-1-more.md#frag-d2b3a0f4) · `src/New/Spanning/MainTerm/KloostermanSum.lean`
+- [`ψf_adelicFrequency_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/06-f_adelicFrequency_mul.md#frag-db9d65df) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`IsFillingData.exists_scaledSiegelConst_eq_and_massRatio_le`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/11-IsFillingData.exists_scaledSiegelConst_eq_and_massRatio_le.md#frag-8f8efd7a) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`siegel_constant_eq`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/12-siegel_constant_eq.md#frag-70a1165d) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`hasCompactSupport_testFunction`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/13-hasCompactSupport_testFunction.md#frag-4b81be22) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`orbitPoint_toPlaces_translateByClassReps`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/21-orbitPoint_toPlaces_translateByClassReps.md#frag-4c0880a5) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`exists_step_function_extension`](../../../../New/Spanning/Frames/TopCorrelation.lean/06-exists_step_function_extension.md#frag-57d35b60) · `src/New/Spanning/Frames/TopCorrelation.lean`
-- [`IsFillingData`](../../../../New/Spanning/MainTerm/FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`range_toPlaces_latticeStabilizer`](../../../../New/Spanning/Frames/FixedLines.lean/08-range_toPlaces_latticeStabilizer.md#frag-5f4deaa1) · `src/New/Spanning/Frames/FixedLines.lean`
-- [`code`](../ResidueClasses.lean/01-imports.md#frag-5fa2aeb7) · `src/Lib/SiegelWeil/OneVector/ResidueClasses.lean`
-- [`exists_isFillingData`](../../../../New/Spanning/MainTerm/FillingLevel.lean/22-exists_isFillingData.md#frag-62c6cb0f) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`integers`](03-integers.md#frag-6a44d18c)
-- [`norm_div_massRatio_le`](../../../../New/Spanning/MainTerm/FiniteSieveSystem.lean/04-norm_div_massRatio_le.md#frag-6ae2fd37) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
-- [`PlaceData.congruenceSubgroup`](../../../../New/Spanning/Frames/StandardLevel.lean/05-PlaceData.congruenceSubgroup-and-1-more.md#frag-6cc0295b) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`siegel_constant_eq`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/12-siegel_constant_eq.md#frag-70a1165d) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`IsFillingData.siegel_sum_le_lintegral_sphere`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/22-IsFillingData.siegel_sum_le_lintegral_sphere.md#frag-72582f46) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`IntegralPlace.isDisintegration_normFiberMeasure`](../../../../New/Spanning/Frames/FiberMeasures.lean/11-IntegralPlace.isDisintegration_normFiberMeasure.md#frag-73ad360c) · `src/New/Spanning/Frames/FiberMeasures.lean`
-- [`IsFillingData.exists_intermediateGroup_places`](../../../../New/Spanning/Frames/FixedLines.lean/32-IsFillingData.exists_intermediateGroup_places.md#frag-7411ebe5) · `src/New/Spanning/Frames/FixedLines.lean`
-- [`_root_.New.Floors.IntegralPlace.modulus_evalPlaces_rpow_half`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/19-_root_.New.Floors.IntegralPlace.modulus_evalPlaces_rpow_half.md#frag-88d2d1c5) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`IsFillingData.exists_scaledSiegelConst_eq_and_massRatio_le`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/11-IsFillingData.exists_scaledSiegelConst_eq_and_massRatio_le.md#frag-8f8efd7a) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`topEichlerMatrix`](16-topEichlerMatrix.md#frag-92845f0b)
-- [`code`](../ClassGaussSums.lean/01-imports.md#frag-9b720d0b) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
-- [`code`](../../../../New/Spanning/Frames/FiniteDepth.lean/01-imports.md#frag-9e8f4c99) · `src/New/Spanning/Frames/FiniteDepth.lean`
-- [`IsFillingData.massIntegral_full_le`](../../../../New/Spanning/MainTerm/FiniteSieveSystem.lean/03-IsFillingData.massIntegral_full_le.md#frag-ac57ab89) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
-- [`IsFillingData.exists_intermediateGroup_sieveSystem`](../../../../New/Spanning/MainTerm/FiniteSieveSystem.lean/10-IsFillingData.exists_intermediateGroup_sieveSystem.md#frag-ad6b4b09) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
 - [`x₀Part_mem_integralOff`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/23-x0Part_mem_integralOff.md#frag-b14141ad) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`PlaceData.lastEntryDensity`](../../../../New/Spanning/Frames/TopFloor.lean/22-PlaceData.lastEntryDensity.md#frag-bda2aba2) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`code`](../SemilocalDensityBounds.lean/01-imports.md#frag-bfb457bc) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
-- [`IsFillingData.posSemidef_lastEntryDensity`](../../../../New/Spanning/MainTerm/FiniteSieveSystem.lean/09-IsFillingData.posSemidef_lastEntryDensity.md#frag-c0153fb8) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
-- [`card_eq_card_pair_sum`](../StandardQuadrics.lean/03-card_eq_card_pair_sum.md#frag-d031cb7a) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
 - [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-d200321f) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`PlaceData.UnipotentCosets`](../../../../New/Spanning/MainTerm/KloostermanSum.lean/04-PlaceData.UnipotentCosets-and-1-more.md#frag-d2b3a0f4) · `src/New/Spanning/MainTerm/KloostermanSum.lean`
-- [`IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le`](../../../../New/Spanning/MainTerm/EnergyEstimate.lean/14-IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le.md#frag-d3f91528) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
-- [`modulus_le_half`](../../../../New/Spanning/Frames/FiniteShells.lean/18-modulus_le_half.md#frag-d4c84c28) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`extendedBesselChar_toPlaces_eq_reducedChar`](../../../../New/Spanning/Unfolding/Moments.lean/31-extendedBesselChar_toPlaces_eq_reducedChar.md#frag-d83b332a) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`modulus_le_volume_nonunits`](../../../../New/Spanning/Frames/FiniteShells.lean/19-modulus_le_volume_nonunits.md#frag-d9039865) · `src/New/Spanning/Frames/FiniteShells.lean`
-- [`ψf_adelicFrequency_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/06-f_adelicFrequency_mul.md#frag-db9d65df) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`IsFillingData.norm_floorForm_div_massRatio_le`](../../../../New/Spanning/MainTerm/FiniteSieveSystem.lean/05-IsFillingData.norm_floorForm_div_massRatio_le.md#frag-dc3c59c8) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
-- [`IsFillingData.norm_floorForm_zero_div_massRatio_le`](../../../../New/Spanning/MainTerm/FiniteSieveSystem.lean/07-IsFillingData.norm_floorForm_zero_div_massRatio_le.md#frag-e1dabe20) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
-- [`PlaceData.scaledOrbitalIntegral`](../../../../New/Spanning/Frames/TopCorrelation.lean/11-PlaceData.scaledOrbitalIntegral.md#frag-eafef6d8) · `src/New/Spanning/Frames/TopCorrelation.lean`
-- [`gramScalar_mul_headDensity`](../../../../New/Spanning/MainTerm/EnergyEstimate.lean/12-gramScalar_mul_headDensity.md#frag-f7316621) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
-- [`exists_unit_forall_apply_eq_of_inv_smul_sub_mem`](../../../../New/Spanning/Frames/TopCorrelation.lean/05-exists_unit_forall_apply_eq_of_inv_smul_sub_mem.md#frag-fefb4d47) · `src/New/Spanning/Frames/TopCorrelation.lean`
+- [`integral_extendedBesselChar_conj_eq`](../../../../New/Spanning/Unfolding/Moments.lean/32-integral_extendedBesselChar_conj_eq.md#frag-08f717d8) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`sum_sq_norm_integral_extendedBesselChar_conjugate_le`](../../../../New/Spanning/Unfolding/Moments.lean/33-sum_sq_norm_integral_extendedBesselChar_conjugate_le.md#frag-00326c9f) · `src/New/Spanning/Unfolding/Moments.lean`
 <!-- /frag:links -->
 
 <a id="frag-6b7ab891"></a>
 ## 1 · `IntegralPlace` — class
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db1f0420fa78 noted=db1f0420fa78 -->

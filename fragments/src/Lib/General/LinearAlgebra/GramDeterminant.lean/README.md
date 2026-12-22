@@ -19,7 +19,7 @@
 | 7 | [`norm_det_formGram_le`](07-norm_det_formGram_le.md) | lemma | 124–135 | — | — | ⬜ | *not described yet* |
 | 8 | [`norm_det_pairing_sq_le`](08-norm_det_pairing_sq_le.md) | lemma | 138–151 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MinorProducts.lean](../MinorProducts.lean/README.md)
+**Uses files:** [`src/Lib/General/LinearAlgebra/MinorProducts.lean`](../MinorProducts.lean/README.md)
 
-**Used by files:** [TwistedLattice.lean](../../../../New/Reduction/Lattices/TwistedLattice.lean/README.md)
+**Used by files:** [`src/New/Reduction/Lattices/TwistedLattice.lean`](../../../../New/Reduction/Lattices/TwistedLattice.lean/README.md)
 <!-- /frag:index -->

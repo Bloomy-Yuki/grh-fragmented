@@ -44,15 +44,15 @@ content_hash: 86a8c3a89d8c
 - [`cocycles`](04-cocycles-and-1-more.md#frag-823ec41b)
 
 **Used by:**
-- [`exists_card_cocycles_le`](21-exists_card_cocycles_le.md#frag-04aae6bf)
 - [`form_sum_eq_zero`](15-form_sum_eq_zero.md#frag-5ac4e3d8)
+- [`exists_card_cocycles_le`](21-exists_card_cocycles_le.md#frag-04aae6bf)
 <!-- /frag:links -->
 
 <a id="frag-8ced89c7"></a>
 ## 1 · `apply_eq_zero_of_notMem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=181c8b56b1f1 noted=181c8b56b1f1 -->

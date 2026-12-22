@@ -53,7 +53,7 @@ content_hash: a84570f1bd9b
 ## 1 · `New.second_inequality` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6ad5fcbacffe noted=6ad5fcbacffe -->

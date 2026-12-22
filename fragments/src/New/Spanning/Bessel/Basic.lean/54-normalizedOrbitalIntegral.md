@@ -42,18 +42,18 @@ content_hash: 9beb48a71116
 - [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
+- [`HasLocalBounds`](55-HasLocalBounds.md#frag-f8e27bee)
+- [`normalizedCellIntegral`](../../Frames/RealBandLimits.lean/02-normalizedCellIntegral.md#frag-97612392) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry`](../../Frames/RealBandLimits.lean/05-IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry.md#frag-f4f27e8f) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`IsCutBessel.descent_last_entry_of_norm_le_one`](../../Frames/RealBandLimits.lean/07-IsCutBessel.descent_last_entry_of_norm_le_one.md#frag-4892d92f) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`prod_bandLimit_eq_gram`](../../MainTerm/EnergyEstimate.lean/13-prod_bandLimit_eq_gram.md#frag-747c6730) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
-- [`normalizedCellIntegral`](../../Frames/RealBandLimits.lean/02-normalizedCellIntegral.md#frag-97612392) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry`](../../Frames/RealBandLimits.lean/05-IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry.md#frag-de2c8602) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`HasLocalBounds`](55-HasLocalBounds.md#frag-f8e27bee)
 <!-- /frag:links -->
 
 <a id="frag-53176578"></a>
 ## 1 · `normalizedOrbitalIntegral` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f808b48c0417 noted=f808b48c0417 -->

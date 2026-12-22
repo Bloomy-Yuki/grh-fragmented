@@ -45,8 +45,8 @@ content_hash: 73fb5b32ea75
 - [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`exists_mul_eq_circle_mean`](15-exists_mul_eq_circle_mean.md#frag-c865c617)
 - [`realPairWeil_stackedDetProd`](10-realPairWeil_stackedDetProd.md#frag-e2eb15a4)
+- [`exists_mul_eq_circle_mean`](15-exists_mul_eq_circle_mean.md#frag-c865c617)
 - [`realPairWeil_matchedPoly`](11-realPairWeil_matchedPoly.md#frag-fee59d6f)
 <!-- /frag:links -->
 

@@ -34,7 +34,7 @@
 | 22 | [`prod_besselIntegrand`](22-prod_besselIntegrand.md) | lemma | 369–394 | — | — | ⬜ | *not described yet* |
 | 23 | [`exists_besselFn_eq_integral`](23-exists_besselFn_eq_integral.md) | theorem | 397–463 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Equivariant.lean](../../../../Lib/Weil/Periods/Equivariant.lean/README.md) · [PoincareSeries.lean](../PoincareSeries.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Periods/Equivariant.lean`](../../../../Lib/Weil/Periods/Equivariant.lean/README.md) · [`src/New/Spanning/Unfolding/PoincareSeries.lean`](../PoincareSeries.lean/README.md)
 
-**Used by files:** [SeriesPeriod.lean](../SeriesPeriod.lean/README.md)
+**Used by files:** [`src/New/Spanning/Unfolding/SeriesPeriod.lean`](../SeriesPeriod.lean/README.md)
 <!-- /frag:index -->

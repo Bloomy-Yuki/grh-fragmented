@@ -47,11 +47,11 @@ content_hash: 1dfdf59fff05
 - [`New.measure_sublevel_ne_zero`](../../../../Lib/DiscreteSeries/Haar/TotalMass.lean/17-New.isCompact_U_norm_le-and-1-more.md#frag-fc00b432) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
 
 **Used by:**
-- [`isBesselFunction_besselAverage`](27-isBesselFunction_besselAverage.md#frag-06122f0f)
-- [`besselBallVolume_le_of_period`](32-besselBallVolume_le_of_period.md#frag-168f8a40)
-- [`convolve_besselAverage`](28-convolve_besselAverage.md#frag-3555bf22)
-- [`integrable_besselIntegrand`](25-integrable_besselIntegrand.md#frag-88a7d226)
 - [`exists_isDecayMajorant_besselAverage`](../CutTailBound.lean/16-exists_isDecayMajorant_besselAverage.md#frag-ab53a581) · `src/New/Spanning/Bessel/CutTailBound.lean`
+- [`integrable_besselIntegrand`](25-integrable_besselIntegrand.md#frag-88a7d226)
+- [`isBesselFunction_besselAverage`](27-isBesselFunction_besselAverage.md#frag-06122f0f)
+- [`convolve_besselAverage`](28-convolve_besselAverage.md#frag-3555bf22)
+- [`besselBallVolume_le_of_period`](32-besselBallVolume_le_of_period.md#frag-168f8a40)
 - [`exists_isCutPair_besselAverage`](../CutTailBound.lean/17-exists_isCutPair_besselAverage.md#frag-2296eaa4) · `src/New/Spanning/Bessel/CutTailBound.lean`
 <!-- /frag:links -->
 

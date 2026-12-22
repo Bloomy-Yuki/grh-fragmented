@@ -43,22 +43,22 @@ content_hash: c2b252f50126
 - [`isUniformiser_iff`](../ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-99a3e41d) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
-- [`ordRat_fixedFieldOf_decompGroup`](27-ordRat_fixedFieldOf_decompGroup.md#frag-0ecc1659)
-- [`IsIwahoriEigen.eq_of_localArtin_eq`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/08-IsIwahoriEigen.eq_of_localArtin_eq.md#frag-1111ae90) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`exists_isTameGeneratorFor`](../../GreenbergWiles/SelmerLevels.lean/03-exists_isTameGeneratorFor.md#frag-70e51321) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
-- [`ordRat_nonneg_iff`](30-ordRat_nonneg_iff.md#frag-9b8fc5d9)
 - [`isLocalArtin_comp_unitsMap`](../../Local/ArtinMap.lean/12-isLocalArtin_comp_unitsMap.md#frag-a142560f) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`ramification_in_tower`](34-ramification_in_tower.md#frag-c2b42346)
-- [`ordRat_smul`](32-ordRat_smul.md#frag-cabfa926)
 - [`exists_tameGenerator`](../../Local/ArtinMap.lean/32-exists_tameGenerator.md#frag-d3e030be) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`ordRat_fixedFieldOf_decompGroup`](27-ordRat_fixedFieldOf_decompGroup.md#frag-0ecc1659)
+- [`ordRat_nonneg_iff`](30-ordRat_nonneg_iff.md#frag-9b8fc5d9)
 - [`ordRat_ofBase`](31-ordRat_ofBase.md#frag-d88f6d90)
+- [`ordRat_smul`](32-ordRat_smul.md#frag-cabfa926)
+- [`ramification_in_tower`](34-ramification_in_tower.md#frag-c2b42346)
+- [`IsIwahoriEigen.eq_of_localArtin_eq`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/08-IsIwahoriEigen.eq_of_localArtin_eq.md#frag-1111ae90) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 <!-- /frag:links -->
 
 <a id="frag-cf2d4c44"></a>
 ## 1 · `exists_uniformiser` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e8f5d6d16f1 noted=7e8f5d6d16f1 -->

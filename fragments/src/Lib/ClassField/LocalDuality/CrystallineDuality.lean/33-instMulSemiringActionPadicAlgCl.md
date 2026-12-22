@@ -44,7 +44,7 @@ content_hash: 2833f52980c6
 ## 1 · `instMulSemiringActionPadicAlgCl` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fcfe2db75ad0 noted=fcfe2db75ad0 -->

@@ -44,9 +44,9 @@ content_hash: ae0ca55744f5
 - [`thetaBPlus_eq_zero_iff`](36-thetaBPlus_eq_zero_iff.md#frag-ff7dccfe)
 
 **Used by:**
-- [`BdRPlus.isUnit_iff`](44-BdRPlus.isUnit_iff.md#frag-0b7f0b7e)
 - [`Lift.Chart.IsChartOf.dvd_extendToBPlus`](../../Crystalline/FixedRatios.lean/05-Lift.Chart.IsChartOf.dvd_extendToBPlus.md#frag-263f5faa) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
 - [`exists_isHodgeFrame`](../../Crystalline/HodgeTateJumps.lean/09-exists_isHodgeFrame.md#frag-5bcd8a08) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`BdRPlus.isUnit_iff`](44-BdRPlus.isUnit_iff.md#frag-0b7f0b7e)
 - [`BdRPlus.exists_associated_xi_pow`](45-BdRPlus.exists_associated_xi_pow.md#frag-82c39d16)
 - [`algebraMap_mem_hodgeFil_one_iff`](../../TateSen.lean/14-algebraMap_mem_hodgeFil_one_iff.md#frag-f06dcebe) · `src/Lib/PadicHodge/TateSen.lean`
 <!-- /frag:links -->

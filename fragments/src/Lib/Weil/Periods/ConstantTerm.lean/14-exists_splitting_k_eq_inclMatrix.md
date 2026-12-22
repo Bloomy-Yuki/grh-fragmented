@@ -46,15 +46,15 @@ content_hash: bd00b0e4e94f
 - [`inclMatrix_transpose_mul_self`](../../../General/LinearAlgebra/BlockEmbeddings.lean/04-map_inclMatrix-and-3-more.md#frag-1604a633) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
 
 **Used by:**
-- [`continuous_classTerm`](../Unfolding.lean/09-continuous_classTerm.md#frag-280e3fc6) · `src/Lib/Weil/Periods/Unfolding.lean`
 - [`exists_splitting_constTerm`](17-exists_splitting_constTerm.md#frag-45c06217)
-- [`constTerm_mul_of_mem_ratBessel`](29-constTerm_mul_of_mem_ratBessel.md#frag-5b75e61d)
-- [`exists_tsum_enorm_classTerm_le`](../Unfolding.lean/11-exists_tsum_enorm_classTerm_le.md#frag-63d7f523) · `src/Lib/Weil/Periods/Unfolding.lean`
 - [`constTerm_eq_homBicharacter_mul`](21-constTerm_eq_homBicharacter_mul.md#frag-940dfe04)
-- [`constTerm_mul_of_mem_unipotent`](31-constTerm_mul_of_mem_unipotent.md#frag-9a8092dc)
-- [`exists_tsum_enorm_constTerm_le`](24-exists_tsum_enorm_constTerm_le.md#frag-a6dd0c9f)
 - [`hasSum_constTerm_out`](23-hasSum_constTerm_out.md#frag-ca0cbd4d)
+- [`exists_tsum_enorm_constTerm_le`](24-exists_tsum_enorm_constTerm_le.md#frag-a6dd0c9f)
+- [`constTerm_mul_of_mem_ratBessel`](29-constTerm_mul_of_mem_ratBessel.md#frag-5b75e61d)
+- [`constTerm_mul_of_mem_unipotent`](31-constTerm_mul_of_mem_unipotent.md#frag-9a8092dc)
 - [`continuous_unfoldStep`](35-continuous_unfoldStep.md#frag-d8e89edd)
+- [`continuous_classTerm`](../Unfolding.lean/09-continuous_classTerm.md#frag-280e3fc6) · `src/Lib/Weil/Periods/Unfolding.lean`
+- [`exists_tsum_enorm_classTerm_le`](../Unfolding.lean/11-exists_tsum_enorm_classTerm_le.md#frag-63d7f523) · `src/Lib/Weil/Periods/Unfolding.lean`
 <!-- /frag:links -->
 
 <a id="frag-07fc02b8"></a>

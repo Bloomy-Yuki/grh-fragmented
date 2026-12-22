@@ -51,7 +51,7 @@ content_hash: d3673d113add
 ## 1 · `isSchwartzVector_integral_coneIntegrand` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b8441443b771 noted=b8441443b771 -->

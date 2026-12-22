@@ -45,16 +45,16 @@ content_hash: c076ca87b94f
 - [`residueUnit`](../OnePrime.lean/29-residueUnit.md#frag-2f4f4748) · `src/New/Congruences/FirstOrder/OnePrime.lean`
 
 **Used by:**
-- [`tameTrace_smul_eq_diamond_sub_one`](24-tameTrace_smul_eq_diamond_sub_one.md#frag-0bac9935)
-- [`weightedSum_indLine_mem_levelSpace`](29-weightedSum_indLine_mem_levelSpace.md#frag-0ca4e89c)
-- [`weightedSum_indDet_mul_tameTrace`](27-weightedSum_indDet_mul_tameTrace.md#frag-222f4006)
-- [`aevalHecke`](25-aevalHecke.md#frag-3e91b7d2)
-- [`tameTrace_smul_eq_aevalHecke`](26-tameTrace_smul_eq_aevalHecke.md#frag-5a139a95)
+- [`nonempty_localChoice`](03-nonempty_localChoice.md#frag-d5540b0f)
 - [`indLine`](04-indLine-and-2-more.md#frag-716cb5a7)
 - [`mem_parahoricEigenspace_line`](11-mem_parahoricEigenspace_line.md#frag-759e1a31)
-- [`exists_aevalHecke_weightedSum`](30-exists_aevalHecke_weightedSum.md#frag-d088c74f)
-- [`nonempty_localChoice`](03-nonempty_localChoice.md#frag-d5540b0f)
 - [`mem_parahoricEigenspace_det`](12-mem_parahoricEigenspace_det.md#frag-e1fa5341)
+- [`tameTrace_smul_eq_diamond_sub_one`](24-tameTrace_smul_eq_diamond_sub_one.md#frag-0bac9935)
+- [`aevalHecke`](25-aevalHecke.md#frag-3e91b7d2)
+- [`tameTrace_smul_eq_aevalHecke`](26-tameTrace_smul_eq_aevalHecke.md#frag-5a139a95)
+- [`weightedSum_indDet_mul_tameTrace`](27-weightedSum_indDet_mul_tameTrace.md#frag-222f4006)
+- [`weightedSum_indLine_mem_levelSpace`](29-weightedSum_indLine_mem_levelSpace.md#frag-0ca4e89c)
+- [`exists_aevalHecke_weightedSum`](30-exists_aevalHecke_weightedSum.md#frag-d088c74f)
 - [`map_aevalHecke_valMinAbs_mul_tameTrace`](31-map_aevalHecke_valMinAbs_mul_tameTrace.md#frag-ff81e6af)
 <!-- /frag:links -->
 
@@ -62,7 +62,7 @@ content_hash: c076ca87b94f
 ## 1 · `LocalChoice` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3ffd605399cf noted=3ffd605399cf -->

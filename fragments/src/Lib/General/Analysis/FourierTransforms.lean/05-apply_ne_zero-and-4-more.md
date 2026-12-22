@@ -48,10 +48,10 @@ content_hash: 6743c18d47dd
 - [`quotMean_eq_ite`](06-quotMean_eq_ite.md#frag-8a6ff748)
 - [`fourier_inversion`](09-fourier_inversion.md#frag-bee5ffbc)
 - [`mul_quotMean_translate`](08-mul_quotMean_translate.md#frag-13d65d54)
-- [`centreCoeff_rat_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/08-centreCoeff_rat_mul.md#frag-3ebe8aaa) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`centreCoeff_mul_right_sub_smul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/04-centreCoeff_mul_right_sub_smul.md#frag-53347e1b) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
-- [`centreCoeff_eq_mul_of_shiftedMean_eq_smul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/31-centreCoeff_eq_mul_of_shiftedMean_eq_smul.md#frag-9fcbee55) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`continuous_centreCoeff`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/06-continuous_centreCoeff.md#frag-bf6bb5b2) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`centreCoeff_rat_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/08-centreCoeff_rat_mul.md#frag-3ebe8aaa) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`centreCoeff_eq_mul_of_shiftedMean_eq_smul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/31-centreCoeff_eq_mul_of_shiftedMean_eq_smul.md#frag-9fcbee55) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-c3eb120a"></a>

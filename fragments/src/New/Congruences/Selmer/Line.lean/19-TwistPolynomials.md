@@ -51,17 +51,17 @@ content_hash: e7f2d64fd366
 - [`pointChar`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-d0740b0a) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 
 **Used by:**
-- [`exists_twistPolynomials`](21-exists_twistPolynomials.md#frag-1bfcc579)
-- [`nonempty_twistPolynomials_of_isTiedPrimes`](20-nonempty_twistPolynomials_of_isTiedPrimes.md#frag-1ddfbd5a)
 - [`twist`](../GeneralTheorem.lean/07-twist.md#frag-7eda752a) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
 - [`exists_anticyclotomic_twist`](../GeneralTheorem.lean/14-exists_anticyclotomic_twist.md#frag-8f9414fb) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
+- [`nonempty_twistPolynomials_of_isTiedPrimes`](20-nonempty_twistPolynomials_of_isTiedPrimes.md#frag-1ddfbd5a)
+- [`exists_twistPolynomials`](21-exists_twistPolynomials.md#frag-1bfcc579)
 <!-- /frag:links -->
 
 <a id="frag-de78c382"></a>
 ## 1 · `TwistPolynomials` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7cf416941ede noted=7cf416941ede -->

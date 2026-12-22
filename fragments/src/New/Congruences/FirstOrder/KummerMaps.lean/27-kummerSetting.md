@@ -55,19 +55,19 @@ content_hash: 8bddd4122d4d
 
 **Used by:**
 - [`IsKummerMap`](28-IsKummerMap.md#frag-00df526d)
-- [`exists_apply_toGalPlus_eq_ofZMod`](42-exists_apply_toGalPlus_eq_ofZMod.md#frag-2d67eb02)
-- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
 - [`IsKummerMap.hasKummerType`](32-IsKummerMap.hasKummerType.md#frag-5ff3ab72)
-- [`card_reductions_le`](44-card_reductions_le.md#frag-857f39af)
 - [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-949f0c32)
 - [`IsKummerMap.sum_eq_zero`](36-IsKummerMap.sum_eq_zero.md#frag-bec0046a)
+- [`exists_apply_toGalPlus_eq_ofZMod`](42-exists_apply_toGalPlus_eq_ofZMod.md#frag-2d67eb02)
+- [`card_reductions_le`](44-card_reductions_le.md#frag-f3f2407a)
+- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
 <!-- /frag:links -->
 
 <a id="frag-1e38cfa9"></a>
 ## 1 · `kummerSetting` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ab4e3e313f68 noted=ab4e3e313f68 -->

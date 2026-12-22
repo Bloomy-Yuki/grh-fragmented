@@ -50,7 +50,7 @@ content_hash: 7970004f4986
 ## 1 · `tendsto_sum_modelInner_heisenbergOp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=06ab4ebef44a noted=06ab4ebef44a -->

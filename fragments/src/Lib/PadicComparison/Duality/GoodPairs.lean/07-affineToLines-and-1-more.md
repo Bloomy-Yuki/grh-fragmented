@@ -45,9 +45,9 @@ content_hash: 887a67f720f4
 - [`mono_of_app_injective`](../../../Cohomology/Etale/DenseSubfunctors.lean/02-mono_of_app_injective.md#frag-aabc7bd4) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 
 **Used by:**
-- [`isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimage`](22-isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimag.md#frag-468b1efe)
 - [`multihomogeneousIdeal_eq_top_iff`](08-multihomogeneousIdeal_eq_top_iff.md#frag-92de8951)
 - [`isFiniteLerayHirsch_principal_open`](21-isFiniteLerayHirsch_principal_open.md#frag-f050036f)
+- [`isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimage`](22-isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimag.md#frag-468b1efe)
 <!-- /frag:links -->
 
 <a id="frag-ad8a27f0"></a>

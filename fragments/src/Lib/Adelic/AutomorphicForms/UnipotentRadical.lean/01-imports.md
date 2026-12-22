@@ -35,16 +35,16 @@ content_hash: de63b39326a9
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean` L2–47](../../../../../../src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean#L2-L47) · **File overview:** [UnipotentRadical.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`](../RealConvolution.lean/README.md)
+- [`src/Lib/DiscreteSeries/CuspKernel.lean`](../../../DiscreteSeries/CuspKernel.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-1cbb90ae"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=604be3c6611d noted=604be3c6611d -->
@@ -56,10 +56,7 @@ import Lib.DiscreteSeries.CuspKernel
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-3a80e48e"></a>

@@ -51,7 +51,7 @@ content_hash: abfe213c3419
 ## 1 · `IsFiniteTypeAt.aeval_eq_zero_of_roots` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b285ef1c4aa6 noted=b285ef1c4aa6 -->

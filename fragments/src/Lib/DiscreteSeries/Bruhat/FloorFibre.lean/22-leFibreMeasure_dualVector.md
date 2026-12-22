@@ -53,7 +53,7 @@ content_hash: 73d82dd9dec9
 ## 1 · `leFibreMeasure_dualVector` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d78357a87aa7 noted=d78357a87aa7 -->

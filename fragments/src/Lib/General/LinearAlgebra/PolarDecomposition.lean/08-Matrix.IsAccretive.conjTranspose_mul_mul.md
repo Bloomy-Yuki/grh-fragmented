@@ -45,7 +45,7 @@ content_hash: 8055ebfbe5eb
 ## 1 · `Matrix.IsAccretive.conjTranspose_mul_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=28bf82bbb6c6 noted=28bf82bbb6c6 -->

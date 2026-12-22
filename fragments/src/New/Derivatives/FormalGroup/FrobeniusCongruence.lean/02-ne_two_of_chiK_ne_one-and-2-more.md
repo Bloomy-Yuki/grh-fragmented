@@ -42,12 +42,12 @@ content_hash: 98fc6a97e935
 - [`exists_primeNorm_eq_pow`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/03-exists_primeNorm_eq_pow-and-2-more.md#frag-144ac9f9) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 
 **Used by:**
-- [`norm_piPrime_le_rpow`](04-norm_piPrime_le_rpow.md#frag-37f78154)
-- [`CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert`](../Exponent.lean/35-CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert.md#frag-393eb9f9) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`CMLattice.exists_exponent_tsum`](../Exponent.lean/37-CMLattice.exists_exponent_tsum.md#frag-6d2ead36) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`norm_piPrime_mul_coeff_negLogTheta_le_one`](09-norm_piPrime_mul_coeff_negLogTheta_le_one.md#frag-7dde77bf)
 - [`leastFlatDegree_lt`](../Exponent.lean/07-chiK_eq_zero_of_ramified-and-2-more.md#frag-b8a74044) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert`](../Exponent.lean/35-CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert.md#frag-393eb9f9) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`CMLattice.exists_exponentSeries_tsum_of_ramified`](../Exponent.lean/36-CMLattice.exists_exponentSeries_tsum_of_ramified.md#frag-ce028f63) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`CMLattice.exists_exponent_tsum`](../Exponent.lean/37-CMLattice.exists_exponent_tsum.md#frag-6d2ead36) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`norm_piPrime_le_rpow`](04-norm_piPrime_le_rpow.md#frag-37f78154)
+- [`norm_piPrime_mul_coeff_negLogTheta_le_one`](09-norm_piPrime_mul_coeff_negLogTheta_le_one.md#frag-7dde77bf)
 - [`norm_coeff_taylorVia_translatedX_eq_one`](19-norm_coeff_taylorVia_translatedX_eq_one.md#frag-d2e00d0d)
 - [`exists_rescale_theta_eq_pow_mul_aeval`](08-exists_rescale_theta_eq_pow_mul_aeval.md#frag-e5351c31)
 - [`norm_coeff_pow_taylorVia_translatedX_recursion_lt_one`](16-norm_coeff_pow_taylorVia_translatedX_recursion_lt_one.md#frag-9e332e48)

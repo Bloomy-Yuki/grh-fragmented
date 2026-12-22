@@ -35,16 +35,19 @@ content_hash: b715a1e32bc7
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/AbelianScheme/Pairings.lean` L2–49](../../../../../../src/Lib/Shimura/AbelianScheme/Pairings.lean#L2-L49) · **File overview:** [Pairings.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Unitary/Defs.lean`](../../../Adelic/Unitary/Defs.lean/README.md)
+- [`src/Lib/Cohomology/Etale/Basic.lean`](../../../Cohomology/Etale/Basic.lean/README.md)
+- [`src/Lib/General/Geometry/ProjectiveSpace.lean`](../../../General/Geometry/ProjectiveSpace.lean/README.md)
+- [`src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/README.md)
+- [`src/Lib/Shimura/AbelianScheme/Basic.lean`](../Basic.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-b7358cbc"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0cdea887d10f noted=0cdea887d10f -->
@@ -59,10 +62,7 @@ import Lib.Shimura.AbelianScheme.Basic
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-a66f75c5"></a>

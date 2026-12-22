@@ -50,7 +50,7 @@
 | 38 | [`exists_mem_inertiaGroup_derivativeSum_insert_eq_of_isJacobiFamily`](38-exists_mem_inertiaGroup_derivativeSum_insert_eq_of_isJacobiF.md) | lemma | 980–1022 | — | — | ⬜ | *not described yet* |
 | 39 | [`exists_isKolyvaginSystem`](39-exists_isKolyvaginSystem.md) | lemma | 1025–1100 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SelmerLevels.lean](../../../ClassField/GreenbergWiles/SelmerLevels.lean/README.md) · [Stickelberger.lean](../../Stickelberger.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`](../../../ClassField/GreenbergWiles/SelmerLevels.lean/README.md) · [`src/Lib/Cyclotomic/Stickelberger.lean`](../../Stickelberger.lean/README.md)
 
-**Used by files:** [ReciprocityComponentBounds.lean](../ReciprocityComponentBounds.lean/README.md)
+**Used by files:** [`src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`](../ReciprocityComponentBounds.lean/README.md)
 <!-- /frag:index -->

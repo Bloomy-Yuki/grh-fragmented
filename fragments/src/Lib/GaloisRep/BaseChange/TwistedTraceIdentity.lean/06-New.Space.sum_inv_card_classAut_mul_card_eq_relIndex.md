@@ -43,6 +43,8 @@ content_hash: 2ec8050fe3ec
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`classAut`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`classSum`](../../../Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`classSum_eq_relIndex_smul`](../../../Adelic/Hecke/ClassSums.lean/18-classSum_eq_relIndex_smul.md#frag-80fb38c8) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`card_classAut_out`](../../../Adelic/Hecke/ClassSums.lean/09-card_classAut_out.md#frag-a949d45e) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`mem_classAut`](../../../Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-622e754f) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
   rw [h_sum, h_one]
   simp
 ```
-<sub>`frag:0b9ad40c` · L195–208 · uses [`classSum`](../../../Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`Γf`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c), [`classAut`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`mem_classAut`](../../../Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-622e754f)</sub>
+<sub>`frag:0b9ad40c` · L195–208 · uses [`classSum`](../../../Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`Γf`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c), [`classSum_eq_relIndex_smul`](../../../Adelic/Hecke/ClassSums.lean/18-classSum_eq_relIndex_smul.md#frag-80fb38c8), [`classAut`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`card_classAut_out`](../../../Adelic/Hecke/ClassSums.lean/09-card_classAut_out.md#frag-a949d45e), [`mem_classAut`](../../../Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-622e754f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -45,9 +45,9 @@ content_hash: 126e4e422caa
 - [`quotientMeasureFrom_eq_succ_mconv`](../Levels.lean/17-quotientMeasureFrom_eq_succ_mconv.md#frag-4e24b863) · `src/New/Spanning/Frames/Levels.lean`
 
 **Used by:**
-- [`partialCorrelation_heisenbergElem_eq_integral`](../QuadricPlancherel.lean/08-partialCorrelation_heisenbergElem_eq_integral.md#frag-092bb3b4) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
-- [`enorm_partialCorrelation_le`, `partialCorrelation_eq_integral_succ`](26-partialCorrelation_eq_integral_succ-and-1-more.md#frag-2c9b5514)
+- [`partialCorrelation_eq_integral_succ`, `enorm_partialCorrelation_le`](26-partialCorrelation_eq_integral_succ-and-1-more.md#frag-68b523e6)
 - [`partialCorrelation_mul_left`](27-partialCorrelation_mul_left.md#frag-615d49d2)
+- [`partialCorrelation_heisenbergElem_eq_integral`](../QuadricPlancherel.lean/08-partialCorrelation_heisenbergElem_eq_integral.md#frag-092bb3b4) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 <!-- /frag:links -->
 
 <a id="frag-124a8b81"></a>

@@ -47,7 +47,7 @@ content_hash: e9d2c6b340af
 ## 1 · `logOf_expSubst` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d3c28cdc696d noted=d3c28cdc696d -->

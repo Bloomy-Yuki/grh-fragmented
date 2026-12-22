@@ -35,9 +35,12 @@ Opening of the final step of the reduction: a bound $R_{q_0}(x) \leq x^{-1/2+\va
 <!-- frag:links -->
 **Source:** [`src/New/Reduction/OneSidedBound.lean` L2–27](../../../../../src/New/Reduction/OneSidedBound.lean#L2-L27) · **File overview:** [OneSidedBound.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Reduction/Data/Existence.lean`](../Data/Existence.lean/README.md)
+- [`src/New/Reduction/MainInequality.lean`](../MainInequality.lean/README.md)
+- [`src/New/Reduction/Zeros/Criterion.lean`](../Zeros/Criterion.lean/README.md)
+- [`src/New/Reduction/Zeros/PrimeNumberTheorem.lean`](../Zeros/PrimeNumberTheorem.lean/README.md)
+- [`src/Statements.lean`](../../../Statements.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-080a6482"></a>

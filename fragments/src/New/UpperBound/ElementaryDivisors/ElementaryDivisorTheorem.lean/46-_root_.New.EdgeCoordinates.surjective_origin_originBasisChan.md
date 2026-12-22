@@ -49,7 +49,7 @@ content_hash: ea0a2775b991
 ## 1 · `_root_.New.EdgeCoordinates.surjective_origin_originBasisChange` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f2e98500d085 noted=f2e98500d085 -->

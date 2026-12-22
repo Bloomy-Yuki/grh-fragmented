@@ -43,8 +43,8 @@ content_hash: 10055a4ce324
 
 **Used by:**
 - [`QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one`](../../../ClassField/Global/ExistenceTheorem.lean/32-QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one.md#frag-2bbedee1) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`mem_of_forall_abelianLift`](23-mem_of_forall_abelianLift.md#frag-33e09a75)
 - [`exists_comp_artinMap`](../../../ClassField/Global/ExistenceTheorem.lean/33-exists_comp_artinMap.md#frag-efd45445) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`mem_of_forall_abelianLift`](23-mem_of_forall_abelianLift.md#frag-33e09a75)
 <!-- /frag:links -->
 
 <a id="frag-ac8969bf"></a>

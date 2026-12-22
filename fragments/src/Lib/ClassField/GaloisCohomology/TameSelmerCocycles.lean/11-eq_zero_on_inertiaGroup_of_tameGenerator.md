@@ -53,7 +53,7 @@ content_hash: 6734f4a50d08
 ## 1 · `eq_zero_on_inertiaGroup_of_tameGenerator` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=820562d615c2 noted=820562d615c2 -->

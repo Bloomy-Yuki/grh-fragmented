@@ -45,7 +45,7 @@ content_hash: 3f7737854c8c
 ## 1 · `instance [IsHausdorff (Ideal.span {π}) N] : Fact (shiftDiff…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c08df0de73a9 noted=c08df0de73a9 -->

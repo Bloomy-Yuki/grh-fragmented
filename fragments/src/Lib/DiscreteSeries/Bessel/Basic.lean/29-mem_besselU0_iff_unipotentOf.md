@@ -47,11 +47,11 @@ content_hash: 0c00f49d1670
 - [`embedH_eq_one_of_mem_besselU0`](28-embedH_eq_one_of_mem_besselU0.md#frag-0bcfdd3b)
 
 **Used by:**
+- [`_root_.New.LeGramFibre.mconv_fixerHaar_le`](../FrameFibre.lean/11-_root_.New.LeGramFibre.mconv_fixerHaar_le.md#frag-fae566d1) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
+- [`injective_freeEntries_besselU0`](../UnipotentHaarMeasure.lean/12-injective_freeEntries_besselU0.md#frag-bccb1f66) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`coe_eq_eichlerMatrix_of_mem_besselU0`](../UnipotentHaarMeasure.lean/23-continuous_eichlerVectors-and-7-more.md#frag-8d2f6c60) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 - [`frameVolume_mul_left`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/05-frameVolume_mul_left.md#frag-837a140c) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
 - [`frameX₀Part_eichlerShift_inv_mul`](../../../../New/Spanning/RemainingTerms/SchurOrbit.lean/14-frameX0Part_eichlerShift_inv_mul.md#frag-8c301260) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`coe_eq_eichlerMatrix_of_mem_besselU0`](../UnipotentHaarMeasure.lean/23-continuous_eichlerVectors-and-7-more.md#frag-8d2f6c60) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`injective_freeEntries_besselU0`](../UnipotentHaarMeasure.lean/12-injective_freeEntries_besselU0.md#frag-bccb1f66) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`_root_.New.LeGramFibre.mconv_fixerHaar_le`](../FrameFibre.lean/11-_root_.New.LeGramFibre.mconv_fixerHaar_le.md#frag-fae566d1) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
 <!-- /frag:links -->
 
 <a id="frag-2257007a"></a>

@@ -50,7 +50,7 @@ content_hash: cd6d4c2d5c88
 ## 1 · `galMonoid_smul_eq_toGp_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ee2a89c25a57 noted=ee2a89c25a57 -->

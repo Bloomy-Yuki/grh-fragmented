@@ -38,15 +38,15 @@ content_hash: df88f69b305f
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsClosedClass.relFreeAb_iSup_commaUnitLocus`](08-IsClosedClass.relFreeAb_iSup_commaUnitLocus.md#frag-3d05796e)
-- [`DepthVanishing.subsingleton_of_isWeaklyRegular`](09-DepthVanishing.subsingleton_of_isWeaklyRegular.md#frag-7e2731cf)
+- [`IsClosedClass.relFreeAb_iSup_commaUnitLocus`](08-IsClosedClass.relFreeAb_iSup_commaUnitLocus.md#frag-ec11b78d)
+- [`DepthVanishing.subsingleton_of_isWeaklyRegular`](09-DepthVanishing.subsingleton_of_isWeaklyRegular.md#frag-b90ea75e)
 <!-- /frag:links -->
 
 <a id="frag-81817338"></a>
 ## 1 · `commaUnitLocus` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ef08a9a8a219 noted=ef08a9a8a219 -->

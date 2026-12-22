@@ -46,19 +46,19 @@ content_hash: 8c5cdd9ac527
 
 **Used by:**
 - [`subst_seriesToCp_subst`](06-rescale_subst-and-1-more.md#frag-0577fb05)
-- [`taylorVia_translatedX_mem_integralSeriesRing`](18-taylorVia_translatedX_mem_integralSeriesRing.md#frag-282bd354)
-- [`exists_seriesToCp_eq_of_rescale_eq`](33-exists_seriesToCp_eq_of_rescale_eq.md#frag-32e08f8c)
 - [`generator_mem`](09-generator_mem.md#frag-82e982a5)
+- [`taylorVia_translatedX_mem_integralSeriesRing`](18-taylorVia_translatedX_mem_integralSeriesRing.md#frag-282bd354)
 - [`mem_range_seriesToCp_of_rescale_eq`](28-mem_range_seriesToCp_of_rescale_eq.md#frag-8475cbc0)
-- [`exists_functional_equation_exponentSeries`](../../../../New/Derivatives/FormalGroup/Exponent.lean/20-exists_functional_equation_exponentSeries.md#frag-02ffaefd) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`exists_seriesToCp_eq_of_rescale_eq`](33-exists_seriesToCp_eq_of_rescale_eq.md#frag-32e08f8c)
 - [`exists_rescale_piPrime_formalParam_eq`](../FormalParameter.lean/08-exists_rescale_piPrime_formalParam_eq.md#frag-0d2b0089) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
-- [`of_mem`](12-of_mem.md#frag-193c382b)
-- [`CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert`](../../../../New/Derivatives/FormalGroup/Exponent.lean/35-CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert.md#frag-393eb9f9) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`exists_rescale_eq_smul_X_sub_X_pow`](29-exists_rescale_eq_smul_X_sub_X_pow.md#frag-4bb86149)
-- [`CMLattice.exists_exponent_tsum`](../../../../New/Derivatives/FormalGroup/Exponent.lean/37-CMLattice.exists_exponent_tsum.md#frag-6d2ead36) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`exists_seriesToCp_eq_and_C_dvd_sub`](../../../../New/Derivatives/FormalGroup/Exponent.lean/06-exists_seriesToCp_eq_and_C_dvd_sub.md#frag-8fcd0551) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`exists_congruencePart_eq_smul_X_pow_add`](../../../../New/Derivatives/FormalGroup/Exponent.lean/04-exists_congruencePart_eq_smul_X_pow_add.md#frag-94b2a878) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`rescale_mem_range_seriesToCp`](../FormalParameter.lean/10-rescale_mem_range_seriesToCp.md#frag-a5c60edc) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`of_mem`](12-of_mem.md#frag-193c382b)
+- [`exists_rescale_eq_smul_X_sub_X_pow`](29-exists_rescale_eq_smul_X_sub_X_pow.md#frag-4bb86149)
+- [`exists_congruencePart_eq_smul_X_pow_add`](../../../../New/Derivatives/FormalGroup/Exponent.lean/04-exists_congruencePart_eq_smul_X_pow_add.md#frag-94b2a878) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`exists_seriesToCp_eq_and_C_dvd_sub`](../../../../New/Derivatives/FormalGroup/Exponent.lean/06-exists_seriesToCp_eq_and_C_dvd_sub.md#frag-8fcd0551) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`exists_functional_equation_exponentSeries`](../../../../New/Derivatives/FormalGroup/Exponent.lean/20-exists_functional_equation_exponentSeries.md#frag-02ffaefd) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert`](../../../../New/Derivatives/FormalGroup/Exponent.lean/35-CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert.md#frag-393eb9f9) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`CMLattice.exists_exponent_tsum`](../../../../New/Derivatives/FormalGroup/Exponent.lean/37-CMLattice.exists_exponent_tsum.md#frag-6d2ead36) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`norm_coeff_formalParam_of_eq_primeNorm_pow`](../../../../New/Derivatives/Sharpness/OneCurve.lean/18-norm_coeff_formalParam_of_eq_primeNorm_pow.md#frag-ede0cc7f) · `src/New/Derivatives/Sharpness/OneCurve.lean`
 - [`exists_scaled_formalParam`](../FormalParameter.lean/09-exists_scaled_formalParam.md#frag-50111827) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`exists_mul_eq_one`](13-exists_mul_eq_one.md#frag-93a5aa93)

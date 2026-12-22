@@ -48,7 +48,7 @@ content_hash: 0929b0c26a20
 ## 1 · `comp_translation_eq_translation_comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=df410663725e noted=df410663725e -->

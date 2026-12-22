@@ -42,12 +42,12 @@ content_hash: 52ada73e65ef
 - [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b) · `src/New/UpperBound/Objects/LiftChains.lean`
 
 **Used by:**
-- [`New.Selmer.exists_mFoldTwist_hasDenominatorsLe`](../../FitTwistsExist.lean/19-New.Selmer.exists_mFoldTwist_hasDenominatorsLe.md#frag-1b18d141) · `src/New/Congruences/FitTwistsExist.lean`
-- [`New.Selmer.denominatorLe_range_goodLift`](../../FitTwistsExist.lean/17-New.Selmer.denominatorLe_range_goodLift.md#frag-383eb90c) · `src/New/Congruences/FitTwistsExist.lean`
 - [`denominatorLe_clearingBound`](../DenominatorBound.lean/39-denominatorLe_clearingBound.md#frag-3b87e94f) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`add_denominatorError_le_mul_clearingBound`](08-add_denominatorError_le_mul_clearingBound.md#frag-5d3781d3)
-- [`New.Selmer.sum_clearingBound_add_padicValNat_le`](../../FitTwistsExist.lean/12-New.Selmer.sum_clearingBound_add_padicValNat_le.md#frag-7e295cb0) · `src/New/Congruences/FitTwistsExist.lean`
+- [`add_denominatorError_le_mul_clearingBound`](08-add_denominatorError_le_mul_clearingBound.md#frag-9e5248ff)
+- [`New.Selmer.sum_clearingBound_add_padicValNat_le`](../../FitTwistsExist.lean/12-New.Selmer.sum_clearingBound_add_padicValNat_le.md#frag-c7d8a53d) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.Selmer.denominatorLe_range_goodLift`](../../FitTwistsExist.lean/17-New.Selmer.denominatorLe_range_goodLift.md#frag-383eb90c) · `src/New/Congruences/FitTwistsExist.lean`
 - [`New.Selmer.denominatorLe_span_trivialLift`](../../FitTwistsExist.lean/18-New.Selmer.denominatorLe_span_trivialLift.md#frag-84caeac5) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.Selmer.exists_mFoldTwist_hasDenominatorsLe`](../../FitTwistsExist.lean/19-New.Selmer.exists_mFoldTwist_hasDenominatorsLe.md#frag-1b18d141) · `src/New/Congruences/FitTwistsExist.lean`
 - [`New.exists_isRegularFamily`](../../FitTwistsExist.lean/20-New.exists_isRegularFamily.md#frag-cd182b5e) · `src/New/Congruences/FitTwistsExist.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 52ada73e65ef
 ## 1 · `clearingBound` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=122bd10219b0 noted=122bd10219b0 -->

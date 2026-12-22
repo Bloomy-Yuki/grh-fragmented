@@ -43,9 +43,9 @@ content_hash: 813f124cb096
 - [`RealPlace.subframeBlock`](21-RealPlace.subframeCols-and-1-more.md#frag-dfa8dba3)
 
 **Used by:**
-- [`RealPlace.exists_isTriangularBasis`](27-RealPlace.exists_isTriangularBasis.md#frag-3bfd3d42)
 - [`RealPlace.inclMatrix_mul_dualProducts`](25-RealPlace.inclMatrix_mul_dualProducts-and-1-more.md#frag-3e181f42)
 - [`RealPlace.IsTriangularBasis`](26-RealPlace.IsTriangularBasis.md#frag-5e012748)
+- [`RealPlace.exists_isTriangularBasis`](27-RealPlace.exists_isTriangularBasis.md#frag-3bfd3d42)
 - [`isNegativeBasis`](29-isNegativeBasis.md#frag-d7da1419)
 - [`conjTranspose_frameCols_mul_J₁_mul_sub_eq_zero`](35-conjTranspose_frameCols_mul_J1_mul_sub_eq_zero-and-1-more.md#frag-da405d15)
 <!-- /frag:links -->
@@ -54,7 +54,7 @@ content_hash: 813f124cb096
 ## 1 · `RealPlace.dualProducts` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aeb6f7ff1c8f noted=aeb6f7ff1c8f -->

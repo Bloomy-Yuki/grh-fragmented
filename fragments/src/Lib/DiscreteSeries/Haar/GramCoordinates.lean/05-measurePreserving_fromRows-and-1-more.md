@@ -40,10 +40,10 @@ content_hash: 9ff34722fb72
 
 **Used by:**
 - [`lintegral_eq_unipotent_coords`](../../Bessel/FrameFibre.lean/08-lintegral_eq_unipotent_coords.md#frag-1d1e5c64) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
-- [`map_joinCols_prod_volume`](../GramFibre.lean/10-map_joinCols_prod_volume.md#frag-56dec4d3) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 - [`mul_joinCol`](11-joinCol_inl-and-7-more.md#frag-92511ade)
-- [`LeGramFibre.append`](../GramFibre.lean/12-LeGramFibre.append.md#frag-d46d6488) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`map_joinCols_prod_volume`](../GramFibre.lean/10-map_joinCols_prod_volume.md#frag-56dec4d3) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 - [`map_mul_joinCols_prod_eq_map_mconv`](../GramFibre.lean/11-map_mul_joinCols_prod_eq_map_mconv.md#frag-eda4be3e) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`LeGramFibre.append`](../GramFibre.lean/12-LeGramFibre.append.md#frag-d46d6488) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 <!-- /frag:links -->
 
 <a id="frag-1a5587d9"></a>

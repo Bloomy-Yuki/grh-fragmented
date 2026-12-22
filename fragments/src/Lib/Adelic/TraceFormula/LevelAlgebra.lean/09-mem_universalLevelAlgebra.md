@@ -40,18 +40,18 @@ content_hash: e92f5f94c42d
 - [`levelAlgebra`](04-levelAlgebra.md#frag-7c471df5)
 
 **Used by:**
-- [`liftGroupAlgebra_mem_universalLevelAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/29-liftGroupAlgebra_mem_universalLevelAlgebra.md#frag-39cd84dc) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
-- [`mapDomain_mem_universalLevelAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/04-mapDomain_mem_universalLevelAlgebra.md#frag-4c3df712) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
-- [`exists_heckeAlgebra_inner_eq_inner_translate`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/03-exists_heckeAlgebra_inner_eq_inner_translate.md#frag-702ca601) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`universalLevelAlgebra_le`](10-universalLevelAlgebra_le.md#frag-88e97e46)
+- [`exists_heckeAlgebra_inner_eq_inner_translate`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/03-exists_heckeAlgebra_inner_eq_inner_translate.md#frag-702ca601) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`mapDomain_mem_universalLevelAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/04-mapDomain_mem_universalLevelAlgebra.md#frag-4c3df712) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 - [`principalHeckeSplit_mem_heckeAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/18-principalHeckeSplit_mem_heckeAlgebra.md#frag-a59e5845) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
+- [`liftGroupAlgebra_mem_universalLevelAlgebra`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/29-liftGroupAlgebra_mem_universalLevelAlgebra.md#frag-39cd84dc) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-cc750e69"></a>
 ## 1 · `mem_universalLevelAlgebra` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=658eceaac8b9 noted=658eceaac8b9 -->

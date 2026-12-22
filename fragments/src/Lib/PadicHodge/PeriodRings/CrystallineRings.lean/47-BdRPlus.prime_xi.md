@@ -42,15 +42,15 @@ content_hash: 8d227b6e4aed
 **Used by:**
 - [`New.Period.exists_norm_thetaBdR_mul_le`](../../Limit/TraceLimit.lean/02-New.Period.exists_norm_thetaBdR_mul_le.md#frag-02c41807) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`instance : IsDomain BdRPlus`](48-instance-IsDomain-BdRPlus.md#frag-2c29f4f9)
-- [`prime_tPeriod`](../../TateSen.lean/10-prime_tPeriod.md#frag-3013d8ae) · `src/Lib/PadicHodge/TateSen.lean`
 - [`instance : IsDiscreteValuationRing BdRPlus`](49-instance-IsDiscreteValuationRing-BdRPlus-and-4-more.md#frag-eda415e3)
+- [`prime_tPeriod`](../../TateSen.lean/10-prime_tPeriod.md#frag-3013d8ae) · `src/Lib/PadicHodge/TateSen.lean`
 <!-- /frag:links -->
 
 <a id="frag-1784b7b5"></a>
 ## 1 · `BdRPlus.prime_xi` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e73bfd034aa7 noted=e73bfd034aa7 -->

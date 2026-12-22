@@ -50,7 +50,7 @@ content_hash: c5dff869beb0
 ## 1 · `IsStationary.trace_eq_and_phase_eq` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=efad67716308 noted=efad67716308 -->

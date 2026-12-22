@@ -46,7 +46,7 @@ content_hash: 3e91008bf0d2
 ## 1 · `inv_mconv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5e673a29c34e noted=5e673a29c34e -->

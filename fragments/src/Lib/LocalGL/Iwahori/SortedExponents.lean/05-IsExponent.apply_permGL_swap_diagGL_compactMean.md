@@ -41,14 +41,16 @@ content_hash: 48c084c40786
 - [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`IsExponent.apply_monomial_translate`](../QuadraticRelation.lean/17-IsExponent.apply_monomial_translate.md#frag-e7089759) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
+- [`compactMean_mem_levelSpace`](../../../Adelic/Hecke/ClassSums.lean/37-compactMean_mem_levelSpace-and-1-more.md#frag-a0482dde) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`mem_proIwahori_iff_blockParahoric`](../QuadraticRelation.lean/02-mem_blockParahoric-and-1-more.md#frag-ba2b07e8) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
 - [`diagGL_mul_permGL`](../ParahoricStructure.lean/03-permGL_mem_intGL-and-2-more.md#frag-d7ada328) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 
 **Used by:**
-- [`IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero`](12-IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero.md#frag-0b06da3d)
 - [`IsExponent.quadratic_relation_stepTorus`](11-IsExponent.quadratic_relation_stepTorus.md#frag-65d5dad3)
+- [`IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero`](12-IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero.md#frag-0b06da3d)
 <!-- /frag:links -->
 
 <a id="frag-d1d9ed82"></a>
@@ -69,7 +71,7 @@ lemma IsExponent.apply_permGL_swap_diagGL_compactMean [CompactSpace 𝒪[F]] {ξ
     l (ρ (permGL (Equiv.swap i j)) (ρ (diagGL t) (compactMean ρ.ρ proIwahori z))) =
       ξ (t ∘ Equiv.swap i j) * l (ρ (permGL (Equiv.swap i j)) (compactMean ρ.ρ proIwahori z)) := by
 ```
-<sub>`frag:d1d9ed82` · L120–127 · uses [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5), [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df)</sub>
+<sub>`frag:d1d9ed82` · L120–127 · uses [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5), [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
     simp_all [dominantTorus, log_le_iff_le_exp, Monotone]
     grind
 ```
-<sub>`frag:0a2080fe` · L129–136 · uses [`IsExponent.apply_monomial_translate`](../QuadraticRelation.lean/17-IsExponent.apply_monomial_translate.md#frag-e7089759), [`mem_proIwahori_iff_blockParahoric`](../QuadraticRelation.lean/02-mem_blockParahoric-and-1-more.md#frag-ba2b07e8), [`diagGL_mul_permGL`](../ParahoricStructure.lean/03-permGL_mem_intGL-and-2-more.md#frag-d7ada328), [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a)</sub>
+<sub>`frag:0a2080fe` · L129–136 · uses [`IsExponent.apply_monomial_translate`](../QuadraticRelation.lean/17-IsExponent.apply_monomial_translate.md#frag-e7089759), [`compactMean_mem_levelSpace`](../../../Adelic/Hecke/ClassSums.lean/37-compactMean_mem_levelSpace-and-1-more.md#frag-a0482dde), [`mem_proIwahori_iff_blockParahoric`](../QuadraticRelation.lean/02-mem_blockParahoric-and-1-more.md#frag-ba2b07e8), [`diagGL_mul_permGL`](../ParahoricStructure.lean/03-permGL_mem_intGL-and-2-more.md#frag-d7ada328), [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

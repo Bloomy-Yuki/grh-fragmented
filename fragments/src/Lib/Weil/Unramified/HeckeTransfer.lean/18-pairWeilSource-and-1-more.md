@@ -45,9 +45,9 @@ content_hash: 48ab0bd6bf09
 - [`G`, `GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`hecke_transfer_of_equivariant`](21-hecke_transfer_of_equivariant.md#frag-027e0420)
-- [`heckePolyOp_pairWeilTarget`](20-heckePolyOp_pairWeilTarget.md#frag-35c34830)
 - [`pairWeilSource_apply`, `pairWeilTarget_apply`](19-pairWeilSource_apply-and-1-more.md#frag-6e642eff)
+- [`heckePolyOp_pairWeilTarget`](20-heckePolyOp_pairWeilTarget.md#frag-dee2eca7)
+- [`hecke_transfer_of_equivariant`](21-hecke_transfer_of_equivariant.md#frag-027e0420)
 <!-- /frag:links -->
 
 <a id="frag-05c649d6"></a>

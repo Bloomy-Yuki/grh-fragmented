@@ -52,7 +52,7 @@
 | 40 | [Short theorems: `single_mem_intVectors`, `col_mem_colLattice`](40-single_mem_intVectors-and-1-more.md) | theorems | 861–871 | — | — | ⬜ | *not described yet* |
 | 41 | [`New.exists_mulVec_eq_of_annihilator`](41-New.exists_mulVec_eq_of_annihilator.md) | lemma | 874–921 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../../../Adelic/Hecke/Basic.lean/README.md) · [BesselGroups.lean](../../Groups/BesselGroups.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Hecke/Basic.lean`](../../../Adelic/Hecke/Basic.lean/README.md) · [`src/Lib/General/Groups/BesselGroups.lean`](../../Groups/BesselGroups.lean/README.md)
 
-**Used by files:** [HaarModulus.lean](../../Measure/HaarModulus.lean/README.md) · [PositiveType.lean](../../../../New/Spanning/SecondMoment/PositiveType.lean/README.md)
+**Used by files:** [`src/Lib/General/Measure/HaarModulus.lean`](../../Measure/HaarModulus.lean/README.md) · [`src/New/Spanning/SecondMoment/PositiveType.lean`](../../../../New/Spanning/SecondMoment/PositiveType.lean/README.md)
 <!-- /frag:index -->

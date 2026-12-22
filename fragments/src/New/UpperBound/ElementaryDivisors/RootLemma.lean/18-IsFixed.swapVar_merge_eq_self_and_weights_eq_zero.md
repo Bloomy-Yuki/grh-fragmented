@@ -51,7 +51,7 @@ content_hash: 6d206c611db8
 ## 1 · `IsFixed.swapVar_merge_eq_self_and_weights_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2de10b875cea noted=2de10b875cea -->

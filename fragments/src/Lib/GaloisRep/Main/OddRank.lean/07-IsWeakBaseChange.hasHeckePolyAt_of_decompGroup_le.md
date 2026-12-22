@@ -52,15 +52,15 @@ content_hash: 1ec9019c7cfb
 - [`IsPlaceOver.isMatched_of_decompGroup_le`](06-IsPlaceOver.isMatched_of_decompGroup_le.md#frag-e602a04d)
 
 **Used by:**
-- [`IsWeakBaseChange.isCompatibleAt_of_attached`](11-IsWeakBaseChange.isCompatibleAt_of_attached.md#frag-c326a983)
 - [`IsWeakBaseChange.attached_comp_stepKerInclusion`](09-IsWeakBaseChange.attached_comp_stepKerInclusion.md#frag-eaa4904a)
+- [`IsWeakBaseChange.isCompatibleAt_of_attached`](11-IsWeakBaseChange.isCompatibleAt_of_attached.md#frag-c326a983)
 <!-- /frag:links -->
 
 <a id="frag-44dad832"></a>
 ## 1 · `IsWeakBaseChange.hasHeckePolyAt_of_decompGroup_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dbe069e68fd6 noted=dbe069e68fd6 -->

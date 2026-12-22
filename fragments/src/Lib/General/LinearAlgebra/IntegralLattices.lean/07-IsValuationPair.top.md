@@ -45,7 +45,7 @@ content_hash: 1bc6c1c9dd1e
 ## 1 · `IsValuationPair.top` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3ced1710f255 noted=3ced1710f255 -->

@@ -40,20 +40,20 @@ content_hash: 077b424ae3fe
 - [`New.weylRep`](../SchurMatrix.lean/29-New.weylRep.md#frag-01e75152) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 
 **Used by:**
-- [`exists_padic_field_of_form_values`](../../../GaloisRep/WeightCongruence.lean/05-exists_padic_field_of_form_values.md#frag-0667fb4e) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [`New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq`](../../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/10-New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq.md#frag-4011d192) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 - [`New.apply_mul_scalarFin_divStar_principalIdele`](../../../GaloisRep/Main/AttachedRepresentations.lean/17-New.apply_mul_scalarFin_divStar_principalIdele.md#frag-720299b0) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
-- [`restrictToY`](../../../../New/UpperBound/Objects/Columns.lean/42-restrictToY.md#frag-7b0d9475) · `src/New/UpperBound/Objects/Columns.lean`
-- [`weightRep_column_apply`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/32-weightRep_column_apply.md#frag-882c3e42) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`exists_padic_field_of_form_values`](../../../GaloisRep/WeightCongruence.lean/05-exists_padic_field_of_form_values.md#frag-0667fb4e) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [`New.Variety.weightRep_entryConj_eq_twistedWeylRep`](../../../Shimura/Transfer/WeightOccurs.lean/18-New.Variety.weightRep_entryConj_eq_twistedWeylRep.md#frag-b569be18) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`lastPathPairing_lastPathChain_mem_smoothInvariants`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/33-lastPathPairing_lastPathChain_mem_smoothInvariants.md#frag-bd0b5a4d) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`weightRep_column_apply`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/32-weightRep_column_apply.md#frag-882c3e42) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`restrictToY`](../../../../New/UpperBound/Objects/Columns.lean/42-restrictToY.md#frag-7b0d9475) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
 <a id="frag-315dcef6"></a>
 ## 1 · `stdSpace_weightRep_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=308b6ecd5828 noted=308b6ecd5828 -->

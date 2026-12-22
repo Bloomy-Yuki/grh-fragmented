@@ -39,16 +39,16 @@ content_hash: 4a084e3d74c6
 - [`Comparison`](04-CoeffAction-and-9-more.md#frag-098c4add)
 
 **Used by:**
+- [`pull_trans`](42-pull_trans.md#frag-5154803b)
 - [`IsBijective.trans_iff`, `IsBijective.trans`](../BijectiveComparisons.lean/36-IsBijective.trans_iff-and-3-more.md#frag-00c4a44d) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
-- [`pull_trans`](42-pull_trans.md#frag-5154803b)
 <!-- /frag:links -->
 
 <a id="frag-0d4dedfd"></a>
 ## 1 · `Comparison.trans` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=585c1dd54389 noted=585c1dd54389 -->

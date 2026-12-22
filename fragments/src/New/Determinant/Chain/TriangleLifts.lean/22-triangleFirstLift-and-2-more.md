@@ -49,11 +49,11 @@ content_hash: d8c4e7dbb3e9
 - [`gridChar`](../../AuxiliaryForms/PathData.lean/10-gridKernel-and-2-more.md#frag-9fddc4d7) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
-- [`exists_hasSum_inner_triangleFirstLift`](27-exists_hasSum_inner_triangleFirstLift.md#frag-08276fce)
-- [`exists_hasSum_triangleRallisTerm`](26-exists_hasSum_triangleRallisTerm.md#frag-19f7aaf2)
-- [`mem_triangleBase_of_inner_eq_inner_triangleFirstLift`](24-mem_triangleBase_of_inner_eq_inner_triangleFirstLift.md#frag-4c3da045)
-- [`eq_zero_of_triangleFirstLift_eq_zero`](25-eq_zero_of_triangleFirstLift_eq_zero.md#frag-7737eece)
 - [`exists_isTriangle`](../ChainNorms.lean/19-exists_isTriangle.md#frag-accd21eb) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`mem_triangleBase_of_inner_eq_inner_triangleFirstLift`](24-mem_triangleBase_of_inner_eq_inner_triangleFirstLift.md#frag-7489d66e)
+- [`eq_zero_of_triangleFirstLift_eq_zero`](25-eq_zero_of_triangleFirstLift_eq_zero.md#frag-7737eece)
+- [`exists_hasSum_triangleRallisTerm`](26-exists_hasSum_triangleRallisTerm.md#frag-19f7aaf2)
+- [`exists_hasSum_inner_triangleFirstLift`](27-exists_hasSum_inner_triangleFirstLift.md#frag-08276fce)
 <!-- /frag:links -->
 
 <a id="frag-b6515518"></a>

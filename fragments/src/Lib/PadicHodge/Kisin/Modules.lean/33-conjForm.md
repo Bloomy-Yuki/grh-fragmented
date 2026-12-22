@@ -41,17 +41,17 @@ content_hash: 53b6aba2f55d
 - [`FrobGroup.inr`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 
 **Used by:**
-- [`form_gal_smul`](34-form_gal_smul.md#frag-9e108ddf)
-- [`smul_mem_kisinAinf`](../FrameTheorem.lean/44-smul_mem_kisinAinf.md#frag-da95811f) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`conjForm_mem_forms`](../FrameTheorem.lean/43-conjForm_mem_forms.md#frag-e56ccf65) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`equivariant_iff_basisValues`](../FrameTheorem.lean/03-equivariant_iff_basisValues.md#frag-fc8faeb0) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`conjForm_mem_forms`](../FrameTheorem.lean/43-conjForm_mem_forms.md#frag-e56ccf65) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`smul_mem_kisinAinf`](../FrameTheorem.lean/44-smul_mem_kisinAinf.md#frag-da95811f) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`form_gal_smul`](34-form_gal_smul.md#frag-9e108ddf)
 <!-- /frag:links -->
 
 <a id="frag-98acc4de"></a>
 ## 1 · `conjForm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=01cac1c88565 noted=01cac1c88565 -->

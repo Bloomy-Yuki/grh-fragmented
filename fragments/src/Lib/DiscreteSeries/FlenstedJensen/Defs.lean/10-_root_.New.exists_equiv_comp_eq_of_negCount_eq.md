@@ -40,9 +40,9 @@ content_hash: ed31003b121c
 - [`negCount_neg_add`](09-negCount_neg_add-and-4-more.md#frag-30ce076b)
 
 **Used by:**
+- [`gridSpace_subdiag`](../../../../New/Determinant/AuxiliaryForms/PathData.lean/20-gridSpace_subdiag.md#frag-58866cf6) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`exists_isBaseAdapted`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/08-exists_isBaseAdapted.md#frag-3127d66c) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`exists_equiv_diagonal_signs`](../../../../New/UpperBound/Objects/Parameters.lean/14-exists_equiv_diagonal_signs.md#frag-38f0e7a4) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`gridSpace_subdiag`](../../../../New/Determinant/AuxiliaryForms/PathData.lean/20-gridSpace_subdiag.md#frag-58866cf6) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`exists_conjTranspose_mul_gradedGram_mul_eq_signMatrix`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/18-exists_conjTranspose_mul_gradedGram_mul_eq_signMatrix.md#frag-946befcf) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 <!-- /frag:links -->
 

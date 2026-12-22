@@ -45,7 +45,7 @@ content_hash: a569a47e1813
 ## 1 · `New.Rows.tendsto_prod_div_sqrt_atImInfty` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=669c519e46f2 noted=669c519e46f2 -->

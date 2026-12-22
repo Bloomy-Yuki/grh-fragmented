@@ -39,13 +39,13 @@ content_hash: 31e14bf5bed7
 - [`IsValuationPair`](05-IsValuationPair.md#frag-8125a730)
 
 **Used by:**
-- [`integral_indicator_iwasawaSet_mul`](../../../Adelic/TraceFormula/CoprimeFactors.lean/41-integral_indicator_iwasawaSet_mul.md#frag-071acf00) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`IsHeckeFunction.heckeFun_adjoint`](18-IsHeckeFunction.heckeFun_adjoint.md#frag-2b3eb180)
-- [`IsHeckeFunction.heckeFun_comm`](21-IsHeckeFunction.heckeFun_comm.md#frag-2dd6bbb6)
 - [`instance : SemilocalField (LocProd P)`](../../../Adelic/Adeles/LocalFactors.lean/22-instance-SemilocalField-LocProd-P.md#frag-475fbd8f) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
-- [`exists_eq_one_add_mul_mul_and_map_trace_ne_zero`](../../../GaloisRep/Main/CuspidalTypes.lean/04-exists_eq_one_add_mul_mul_and_map_trace_ne_zero.md#frag-4e3ec99e) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
-- [`IsHeckeFunction.apply_invTransposeGL_inv`](19-IsHeckeFunction.apply_invTransposeGL_inv.md#frag-a5f319a8)
 - [`isSlice_blockLocus`](../../../Adelic/TraceFormula/CoprimeFactors.lean/38-isSlice_blockLocus.md#frag-e9168825) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`integral_indicator_iwasawaSet_mul`](../../../Adelic/TraceFormula/CoprimeFactors.lean/41-integral_indicator_iwasawaSet_mul.md#frag-071acf00) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`exists_eq_one_add_mul_mul_and_map_trace_ne_zero`](../../../GaloisRep/Main/CuspidalTypes.lean/04-exists_eq_one_add_mul_mul_and_map_trace_ne_zero.md#frag-4e3ec99e) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
+- [`IsHeckeFunction.heckeFun_adjoint`](18-IsHeckeFunction.heckeFun_adjoint.md#frag-2b3eb180)
+- [`IsHeckeFunction.apply_invTransposeGL_inv`](19-IsHeckeFunction.apply_invTransposeGL_inv.md#frag-a5f319a8)
+- [`IsHeckeFunction.heckeFun_comm`](21-IsHeckeFunction.heckeFun_comm.md#frag-2dd6bbb6)
 <!-- /frag:links -->
 
 <a id="frag-01984b1a"></a>

@@ -57,15 +57,15 @@ content_hash: 53b67af769e9
 - [`Exchange.exists_conj_modKernel_eq_swap`](../../../../Lib/Weil/DualPair/Flip.lean/19-Exchange.exists_conj_modKernel_eq_swap.md#frag-cc579a30) · `src/Lib/Weil/DualPair/Flip.lean`
 
 **Used by:**
-- [`exists_inner_triangleReversedLift_eq`](15-exists_inner_triangleReversedLift_eq.md#frag-71d5acd5)
 - [`exists_inner_triangleTransposedLift_eq`](14-exists_inner_triangleTransposedLift_eq.md#frag-7fb7bd91)
+- [`exists_inner_triangleReversedLift_eq`](15-exists_inner_triangleReversedLift_eq.md#frag-71d5acd5)
 <!-- /frag:links -->
 
 <a id="frag-50c00ae2"></a>
 ## 1 · `exists_conj_modKernel_leftPair_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a88686e6eb65 noted=a88686e6eb65 -->

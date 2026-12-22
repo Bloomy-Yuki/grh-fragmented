@@ -45,7 +45,7 @@ content_hash: be102f5bc532
 ## 1 · `apply_eq_of_mkQ_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4f471dc190ab noted=4f471dc190ab -->

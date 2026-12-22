@@ -42,15 +42,15 @@ content_hash: cefab822e043
 - [`ThetaFamily.IsModelledOn`](../FamilyFromPoints.lean/07-Variety.ThetaNull.IsNonvanishingIndex-and-1-more.md#frag-2d8a4214) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 
 **Used by:**
-- [`exists_smooth_near_arc`](23-exists_smooth_near_arc.md#frag-0c2b5c0c)
 - [`exists_hasThetaFibres`](17-exists_hasThetaFibres.md#frag-e3ac118a)
+- [`exists_smooth_near_arc`](23-exists_smooth_near_arc.md#frag-0c2b5c0c)
 <!-- /frag:links -->
 
 <a id="frag-f3ba05bd"></a>
 ## 1 · `HasThetaFibres` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=93c91decb305 noted=93c91decb305 -->

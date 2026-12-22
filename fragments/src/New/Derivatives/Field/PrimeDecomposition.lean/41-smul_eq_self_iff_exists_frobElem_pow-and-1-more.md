@@ -45,10 +45,10 @@ content_hash: cef72f430327
 - [`isIdOrConjWithSign_refl`, `isIdOrConjWithSign_star`](32-isIdOrConjWithSign_refl-and-2-more.md#frag-dd22275f)
 
 **Used by:**
-- [`smul_eq_self_iff_eq_one`](../WeilData.lean/02-smul_eq_self_iff_eq_one-and-1-more.md#frag-14d5c9a0) · `src/New/Derivatives/Field/WeilData.lean`
 - [`smul_eq_self_iff_of_inert`, `smul_eq_star_iff_of_inert`](48-smul_eq_self_iff_of_inert-and-1-more.md#frag-71ffd133)
-- [`smul_ne_star`](54-smul_ne_star.md#frag-6e1099a7)
+- [`smul_eq_self_iff_eq_one`](../WeilData.lean/02-smul_eq_self_iff_eq_one-and-1-more.md#frag-14d5c9a0) · `src/New/Derivatives/Field/WeilData.lean`
 - [`natCast_eq_neg_one_of_star_eq`](52-natCast_eq_neg_one_of_star_eq.md#frag-6fe7f89f)
+- [`smul_ne_star`](54-smul_ne_star.md#frag-6e1099a7)
 <!-- /frag:links -->
 
 <a id="frag-2793bcb4"></a>

@@ -40,21 +40,21 @@ content_hash: 02b9ca22f4aa
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
+- [`HyperbolicBasis.gram_floorBasis`](34-HyperbolicBasis.gram_floorBasis.md#frag-76edcbff)
+- [`HyperbolicBasis.measurePreserving_mulVec`](35-HyperbolicBasis.measurePreserving_mulVec.md#frag-f88bf092)
+- [`Place.isDisintegration_map_quadricMeasure`](../../../SiegelWeil/OneVector/StandardQuadrics.lean/02-Place.isDisintegration_map_quadricMeasure.md#frag-c17ca76c) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
+- [`HyperbolicBasis.measurePreserving_inclMatrix_flatChart`](../../../../New/Spanning/Frames/FiberMeasures.lean/16-HyperbolicBasis.measurePreserving_inclMatrix_flatChart.md#frag-91ec804a) · `src/New/Spanning/Frames/FiberMeasures.lean`
 - [`gram_inclMatrix_floorIndexEnum`](../../../../New/Spanning/Frames/Levels.lean/10-gram_inclMatrix_floorIndexEnum.md#frag-2b84f038) · `src/New/Spanning/Frames/Levels.lean`
 - [`floorQuadricMeasure_castSucc_eq_map`](../../../../New/Spanning/Frames/Levels.lean/11-floorQuadricMeasure_castSucc_eq_map.md#frag-47cf99fe) · `src/New/Spanning/Frames/Levels.lean`
-- [`HyperbolicBasis.gram_floorBasis`](34-HyperbolicBasis.gram_floorBasis.md#frag-76edcbff)
-- [`IntegralPlace.exists_isIntMatrix_hyperbolicBasis`](../../../../New/Spanning/Frames/StandardLevel.lean/10-IntegralPlace.exists_isIntMatrix_hyperbolicBasis.md#frag-824f6b0c) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`HyperbolicBasis.measurePreserving_inclMatrix_flatChart`](../../../../New/Spanning/Frames/FiberMeasures.lean/16-HyperbolicBasis.measurePreserving_inclMatrix_flatChart.md#frag-91ec804a) · `src/New/Spanning/Frames/FiberMeasures.lean`
-- [`Place.isDisintegration_map_quadricMeasure`](../../../SiegelWeil/OneVector/StandardQuadrics.lean/02-Place.isDisintegration_map_quadricMeasure.md#frag-c17ca76c) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
-- [`HyperbolicBasis.measurePreserving_mulVec`](35-HyperbolicBasis.measurePreserving_mulVec.md#frag-f88bf092)
 - [`inclMatrix_mulVec_flatChart_eq_heisenbergElem_mulVec`](../../../../New/Spanning/Frames/Levels.lean/12-inclMatrix_mulVec_flatChart_eq_heisenbergElem_mulVec.md#frag-fe501cc1) · `src/New/Spanning/Frames/Levels.lean`
+- [`IntegralPlace.exists_isIntMatrix_hyperbolicBasis`](../../../../New/Spanning/Frames/StandardLevel.lean/10-IntegralPlace.exists_isIntMatrix_hyperbolicBasis.md#frag-824f6b0c) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-ca353f9a"></a>
 ## 1 · `gram_inclMatrix` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=215c958cdbce noted=215c958cdbce -->

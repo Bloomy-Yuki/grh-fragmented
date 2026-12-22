@@ -44,15 +44,15 @@ content_hash: c806575bf607
 - [`U.block_val`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/24-U.block_val.md#frag-0b639e66) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`restrictToY`](../../../../New/UpperBound/Objects/Columns.lean/42-restrictToY.md#frag-7b0d9475) · `src/New/UpperBound/Objects/Columns.lean`
 - [`lastPathPairing_lastPathChain_mem_smoothInvariants`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/33-lastPathPairing_lastPathChain_mem_smoothInvariants.md#frag-bd0b5a4d) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`restrictToY`](../../../../New/UpperBound/Objects/Columns.lean/42-restrictToY.md#frag-7b0d9475) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
 <a id="frag-9ece790f"></a>
 ## 1 · `block_embFin` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=42c263acc204 noted=42c263acc204 -->

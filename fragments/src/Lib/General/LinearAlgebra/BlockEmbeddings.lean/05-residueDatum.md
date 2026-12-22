@@ -42,30 +42,30 @@ content_hash: 13738d5e0d52
 - [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`blockDatum_val`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/68-blockDatum_val.md#frag-02c5f556) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`Rows.liftFn_eq_residueDatum`](../../Algebra/LevelModulus.lean/10-Rows.liftFn_eq_residueDatum.md#frag-08676887) · `src/Lib/General/Algebra/LevelModulus.lean`
-- [`liftFn_charOfTamePart_det_eq_residueDatum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/04-liftFn_charOfTamePart_det_eq_residueDatum.md#frag-1d5dd1f9) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
+- [`Rows.liftFn_eq_residueDatum`](../../Algebra/LevelModulus.lean/10-Rows.liftFn_eq_residueDatum.md#frag-9dc7eb0f) · `src/Lib/General/Algebra/LevelModulus.lean`
+- [`isSchwartzBruhat_residueDatum`](../../Algebra/LevelModulus.lean/12-isSchwartzBruhat_residueDatum.md#frag-8b2c9c6a) · `src/Lib/General/Algebra/LevelModulus.lean`
+- [`sum_heckePolyCoeff_smul_pairWeil`](../../../Weil/Unramified/HeckeTransfer.lean/15-sum_heckePolyCoeff_smul_pairWeil.md#frag-ee88145f) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`sum_heckePolyCoeff_smul_pairWeil_transposeGL`](../../../Weil/Unramified/HeckeTransfer.lean/16-sum_heckePolyCoeff_smul_pairWeil_transposeGL.md#frag-27baca44) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`LValueData.map_pairWeilFinite_blockDatum`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/31-LValueData.map_pairWeilFinite_blockDatum.md#frag-3215216d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`sum_heckePolyCoeff_smul_pairWeil_inv`](../../../Weil/Unramified/HeckeTransfer.lean/17-sum_heckePolyCoeff_smul_pairWeil_inv.md#frag-cc83fba5) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`heckePolyOp_pairWeilTarget`](../../../Weil/Unramified/HeckeTransfer.lean/20-heckePolyOp_pairWeilTarget.md#frag-35c34830) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`translatedBlockFn`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/46-translatedBlockFn.md#frag-3cf9fc98) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`residueDatum_of_eq_map`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/50-residueDatum_of_eq_map.md#frag-3de84353) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`sum_heckePolyCoeff_smul_modDatum_eq_modDatum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/09-sum_heckePolyCoeff_smul_modDatum_eq_modDatum.md#frag-4685b799) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
-- [`residueDatum_of_notMem`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/52-exists_eq_map_of_mem_integralBox-and-1-more.md#frag-5bbc162a) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`residueDatum_singleton_mul`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/05-residueDatum_singleton_mul.md#frag-614e6213) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
-- [`liftFn_eq_residueDatum`](../../../../New/UpperBound/Objects/Columns.lean/14-liftFn_eq_residueDatum.md#frag-6a4f0cc8) · `src/New/UpperBound/Objects/Columns.lean`
-- [`sum_heckePolyCoeff_smul_pairWeil`](../../../Weil/Unramified/HeckeTransfer.lean/15-sum_heckePolyCoeff_smul_pairWeil.md#frag-6baccdca) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`isSchwartzBruhat_residueDatum_residueBlockDatum`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/47-isSchwartzBruhat_residueDatum_residueBlockDatum.md#frag-709b1a26) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`instance (A : Gf E r) : IsSchwartzBruhat O.places (O.transl…`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/48-instance-A-Gf-E-r-IsSchwartzBruhat-O.places-O.transl.md#frag-842bdd67) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`isSchwartzBruhat_residueDatum`](../../Algebra/LevelModulus.lean/12-isSchwartzBruhat_residueDatum.md#frag-8b2c9c6a) · `src/Lib/General/Algebra/LevelModulus.lean`
-- [`sum_heckePolyCoeff_smul_pairWeil_inv`](../../../Weil/Unramified/HeckeTransfer.lean/17-sum_heckePolyCoeff_smul_pairWeil_inv.md#frag-cc83fba5) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`residueDatum_of_eq_map`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/50-residueDatum_of_eq_map.md#frag-947bd828) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`residueDatum_of_notMem`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/52-exists_eq_map_of_mem_integralBox-and-1-more.md#frag-5bbc162a) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`blockDatum_val`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/68-blockDatum_val.md#frag-02c5f556) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`LValueData.map_pairWeilFinite_blockDatum`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/31-LValueData.map_pairWeilFinite_blockDatum.md#frag-3215216d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`liftFn_charOfTamePart_det_eq_residueDatum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/04-liftFn_charOfTamePart_det_eq_residueDatum.md#frag-1d5dd1f9) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
+- [`residueDatum_singleton_mul`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/05-residueDatum_singleton_mul.md#frag-614e6213) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
+- [`sum_heckePolyCoeff_smul_modDatum_eq_modDatum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/09-sum_heckePolyCoeff_smul_modDatum_eq_modDatum.md#frag-4685b799) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
+- [`liftFn_eq_residueDatum`](../../../../New/UpperBound/Objects/Columns.lean/14-liftFn_eq_residueDatum.md#frag-6a4f0cc8) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
 <a id="frag-a1b1eade"></a>
 ## 1 · `residueDatum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=909589f79a34 noted=909589f79a34 -->

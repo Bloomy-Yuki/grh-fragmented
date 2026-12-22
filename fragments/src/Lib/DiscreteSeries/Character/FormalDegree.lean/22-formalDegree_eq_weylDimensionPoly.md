@@ -52,7 +52,7 @@ content_hash: abb1579f2770
 ## 1 · `formalDegree_eq_weylDimensionPoly` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=78f3fe1dba1d noted=78f3fe1dba1d -->

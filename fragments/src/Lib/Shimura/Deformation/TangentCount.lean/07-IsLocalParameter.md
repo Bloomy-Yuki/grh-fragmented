@@ -50,7 +50,7 @@ content_hash: e6546f77c7e8
 ## 1 · `IsLocalParameter` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5aa2fd820def noted=5aa2fd820def -->

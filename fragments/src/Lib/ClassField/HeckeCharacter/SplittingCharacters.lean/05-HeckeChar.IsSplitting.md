@@ -40,8 +40,8 @@ content_hash: 3de2e797dccf
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`_root_.New.HeckeChar.IsSplitting.autChar`](08-_root_.New.HeckeChar.IsSplitting.autChar.md#frag-202f25fb)
 - [`_root_.New.HeckeChar.isSplitting_iff`](07-_root_.New.HeckeChar.isSplitting_iff.md#frag-4cc37c0e)
+- [`_root_.New.HeckeChar.IsSplitting.autChar`](08-_root_.New.HeckeChar.IsSplitting.autChar.md#frag-202f25fb)
 - [`spaceChar_autChar`](09-spaceChar_autChar-and-4-more.md#frag-6e5f1d9b)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 3de2e797dccf
 ## 1 · `HeckeChar.IsSplitting` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=762ba60e5372 noted=762ba60e5372 -->

@@ -54,7 +54,7 @@ content_hash: 1afd5739b2fb
 ## 1 · `LValueData.centralRep_mem_range_groupAlgAction` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0acb76b505ee noted=0acb76b505ee -->

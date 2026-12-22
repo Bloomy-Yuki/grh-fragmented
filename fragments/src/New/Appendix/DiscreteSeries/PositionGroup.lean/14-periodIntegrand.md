@@ -52,7 +52,7 @@ content_hash: a55687b35ff0
 ## 1 · `periodIntegrand` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b8a0668e6792 noted=b8a0668e6792 -->

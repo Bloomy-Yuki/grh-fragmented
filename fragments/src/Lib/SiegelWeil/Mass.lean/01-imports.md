@@ -37,15 +37,16 @@ content_hash: d19f136f7422
 
 **Depends on:**
 - [`CMType`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Adelic/Reduction/DefiniteClassSums.lean`](../../Adelic/Reduction/DefiniteClassSums.lean/README.md)
+- [`src/Lib/ClassField/HeckeL/EulerProduct.lean`](../../ClassField/HeckeL/EulerProduct.lean/README.md)
+- [`src/Lib/Weil/Construction/FiniteMultiplier.lean`](../../Weil/Construction/FiniteMultiplier.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-24cb0f76"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=754259a4a872 noted=754259a4a872 -->
@@ -58,10 +59,7 @@ import Lib.Weil.Construction.FiniteMultiplier
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-a1520f56"></a>

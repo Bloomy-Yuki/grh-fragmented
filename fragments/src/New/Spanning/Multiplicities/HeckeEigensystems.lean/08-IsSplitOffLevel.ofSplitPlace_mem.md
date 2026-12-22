@@ -58,7 +58,7 @@ content_hash: c8d5231a66fa
 ## 1 · `IsSplitOffLevel.ofSplitPlace_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c254704755b3 noted=c254704755b3 -->

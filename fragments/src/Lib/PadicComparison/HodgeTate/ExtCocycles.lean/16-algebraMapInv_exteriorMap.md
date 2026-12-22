@@ -47,7 +47,7 @@ content_hash: b7b1794b8e80
 ## 1 · `algebraMapInv_exteriorMap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5cf1273a5924 noted=5cf1273a5924 -->

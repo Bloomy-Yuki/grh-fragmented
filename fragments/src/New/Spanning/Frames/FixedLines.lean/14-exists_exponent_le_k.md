@@ -47,7 +47,7 @@ content_hash: 2edbe1b5a733
 ## 1 · `exists_exponent_le_k` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=16c878bda99d noted=16c878bda99d -->

@@ -40,14 +40,14 @@ content_hash: 0286ecd19fa8
 - [`IsHolOfWeight`, `IsBorelMatrix`, `diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-cafff014) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`code`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/16-two_mul_card_pow_three_le_nStar-and-1-more.md#frag-4769e8f0) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [commands](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/16-two_mul_card_pow_three_le_nStar-and-1-more.md#frag-4769e8f0) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-56b45fe6"></a>
 ## 1 · `IsHolOfWeight.continuous` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0183914bd382 noted=0183914bd382 -->

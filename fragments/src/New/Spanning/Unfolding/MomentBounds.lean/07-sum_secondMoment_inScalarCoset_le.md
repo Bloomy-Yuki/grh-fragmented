@@ -57,7 +57,7 @@ content_hash: 1e4cbfc8c368
 ## 1 · `sum_secondMoment_inScalarCoset_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1010c07a31bb noted=1010c07a31bb -->

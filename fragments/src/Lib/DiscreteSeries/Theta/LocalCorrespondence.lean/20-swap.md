@@ -51,7 +51,7 @@ content_hash: d33ec8074450
 ## 1 · `swap` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a63413589193 noted=a63413589193 -->

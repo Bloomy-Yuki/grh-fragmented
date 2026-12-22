@@ -26,7 +26,7 @@
 | 14 | [`New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one`](14-New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one.md) | lemma | 428–501 | — | — | ⬜ | *not described yet* |
 | 15 | [`New.GaloisRep.Attached.isLabelledAt`](15-New.GaloisRep.Attached.isLabelledAt.md) | lemma | 504–542 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ShintaniLift.lean](../../BaseChange/ShintaniLift.lean/README.md) · [IwahoriCompatibility.lean](../IwahoriCompatibility.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`](../../BaseChange/ShintaniLift.lean/README.md) · [`src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`](../IwahoriCompatibility.lean/README.md)
 
-**Used by files:** [SelmerHypotheses.lean](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/README.md)
+**Used by files:** [`src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/README.md)
 <!-- /frag:index -->

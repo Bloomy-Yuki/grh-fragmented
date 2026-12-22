@@ -49,7 +49,7 @@ content_hash: 1c95e78bc0af
 ## 1 · `valuation_smul_div_sub_one_lt_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6a052238ad70 noted=6a052238ad70 -->

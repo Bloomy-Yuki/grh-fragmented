@@ -20,7 +20,7 @@
 | 8 | [`card_le_card_filter_vecMul_eq_zero`](08-card_le_card_filter_vecMul_eq_zero.md) | lemma | 149–156 | — | — | ⬜ | *not described yet* |
 | 9 | [`card_mul_sum_det_eq_zero_le`](09-card_mul_sum_det_eq_zero_le.md) | lemma | 159–224 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Defs.lean](../../../../Lib/Adelic/Unitary/Defs.lean/README.md) · [FiniteFourier.lean](../../../../Lib/General/Analysis/FiniteFourier.lean/README.md) · [IntegralLattices.lean](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Unitary/Defs.lean`](../../../../Lib/Adelic/Unitary/Defs.lean/README.md) · [`src/Lib/General/Analysis/FiniteFourier.lean`](../../../../Lib/General/Analysis/FiniteFourier.lean/README.md) · [`src/Lib/General/LinearAlgebra/IntegralLattices.lean`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/README.md)
 
-**Used by files:** [FewTranslates.lean](../FewTranslates.lean/README.md) · [MomentBounds.lean](../../Unfolding/MomentBounds.lean/README.md)
+**Used by files:** [`src/New/Spanning/SecondMoment/FewTranslates.lean`](../FewTranslates.lean/README.md) · [`src/New/Spanning/Unfolding/MomentBounds.lean`](../../Unfolding/MomentBounds.lean/README.md)
 <!-- /frag:index -->

@@ -52,7 +52,7 @@ content_hash: 9ee751f46c5d
 ## 1 · `New.Data.norm_gridLevelGen` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3f9c3b0a919d noted=3f9c3b0a919d -->

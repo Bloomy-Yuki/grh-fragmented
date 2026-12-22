@@ -41,15 +41,15 @@ content_hash: 5cd027ea3ebd
 - [`involutive_oppositeIndex`](04-involutive_oppositeIndex.md#frag-3673c6a0)
 
 **Used by:**
-- [`leFibreMeasure_dualPoint`](18-leFibreMeasure_dualPoint.md#frag-5a184796)
 - [`leFibreMeasure_frameVector`](14-leFibreMeasure_frameVector.md#frag-dbd8ece9)
+- [`leFibreMeasure_dualPoint`](18-leFibreMeasure_dualPoint.md#frag-5a184796)
 <!-- /frag:links -->
 
 <a id="frag-a4edcbca"></a>
 ## 1 · `range_oppositeIndex_val` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=606d8a5f4ac7 noted=606d8a5f4ac7 -->

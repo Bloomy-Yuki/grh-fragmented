@@ -52,7 +52,7 @@ content_hash: be31afa61697
 ## 1 · `New.Parameters.exists_eq_star_map_star_and_placePerm_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a0957a7ba8ad noted=a0957a7ba8ad -->

@@ -50,7 +50,7 @@ content_hash: 4dfa6a51ed71
 ## 1 · `length_le_divisibleSelmerLength` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1084c0bcba9b noted=1084c0bcba9b -->

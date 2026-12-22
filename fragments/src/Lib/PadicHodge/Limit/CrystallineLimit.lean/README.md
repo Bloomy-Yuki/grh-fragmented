@@ -29,7 +29,7 @@
 | 17 | [`baseChange_mem_nsmulRange_and_eq_zero_of_eq_zero`](17-baseChange_mem_nsmulRange_and_eq_zero_of_eq_zero.md) | lemma | 609–650 | — | — | ⬜ | *not described yet* |
 | 18 | [`isCrystalline_of_trace_limit`](18-isCrystalline_of_trace_limit.md) | lemma | 653–757 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SemisimpleRepresentations.lean](../../../GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/README.md) · [PadicLimitsValuation.lean](../../../General/NumberTheory/PadicLimitsValuation.lean/README.md) · [PeriodMatrixFrame.lean](../../Kisin/PeriodMatrixFrame.lean/README.md) · [RadiusLemma.lean](../../RadiusLemma.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`](../../../GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/README.md) · [`src/Lib/General/NumberTheory/PadicLimitsValuation.lean`](../../../General/NumberTheory/PadicLimitsValuation.lean/README.md) · [`src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`](../../Kisin/PeriodMatrixFrame.lean/README.md) · [`src/Lib/PadicHodge/RadiusLemma.lean`](../../RadiusLemma.lean/README.md)
 
-**Used by files:** [HeckeBaseChange.lean](../../../ClassField/Avatar/HeckeBaseChange.lean/README.md) · [TraceLimit.lean](../TraceLimit.lean/README.md) · [Eigenspace.lean](../../../Shimura/Eigenspace.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/Avatar/HeckeBaseChange.lean`](../../../ClassField/Avatar/HeckeBaseChange.lean/README.md) · [`src/Lib/PadicHodge/Limit/TraceLimit.lean`](../TraceLimit.lean/README.md) · [`src/Lib/Shimura/Eigenspace.lean`](../../../Shimura/Eigenspace.lean/README.md)
 <!-- /frag:index -->

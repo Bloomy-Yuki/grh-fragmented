@@ -53,7 +53,7 @@ content_hash: 315f6916888d
 ## 1 · `measurableSet_exists_mul_mem_level` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a8101b07141d noted=a8101b07141d -->

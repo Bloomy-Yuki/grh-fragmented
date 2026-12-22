@@ -52,7 +52,7 @@ content_hash: 84b39129e364
 ## 1 · `crysBaseChangeAdj` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=92bd86b09730 noted=92bd86b09730 -->

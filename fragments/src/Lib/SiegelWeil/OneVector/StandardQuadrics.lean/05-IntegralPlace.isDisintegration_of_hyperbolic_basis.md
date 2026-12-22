@@ -51,7 +51,7 @@ content_hash: d5431d98e142
 ## 1 · `IntegralPlace.isDisintegration_of_hyperbolic_basis` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0c3b51341d90 noted=0c3b51341d90 -->

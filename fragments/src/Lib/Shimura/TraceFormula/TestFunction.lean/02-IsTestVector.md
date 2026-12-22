@@ -46,16 +46,16 @@ content_hash: ec963a7e4393
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
-- [`New.Variety.IsTestEigenform`](../../Transfer/WeightOccurs.lean/08-New.Variety.IsTestEigenform.md#frag-16826602) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](../../../GaloisRep/Main/SeedRepresentation.lean/21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-bae6de01) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`exists_test_function`](11-exists_test_function.md#frag-d3d09422)
+- [`New.Variety.IsTestEigenform`](../../Transfer/WeightOccurs.lean/08-New.Variety.IsTestEigenform.md#frag-16826602) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 <!-- /frag:links -->
 
 <a id="frag-08cd6887"></a>
 ## 1 · `IsTestVector` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2bc6d84cce15 noted=2bc6d84cce15 -->

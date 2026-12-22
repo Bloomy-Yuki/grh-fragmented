@@ -51,10 +51,10 @@ content_hash: 03c351991028
 - [`hasHeckePolyAt_iff`](29-hasHeckePolyAt_iff.md#frag-cb39aa3a)
 
 **Used by:**
-- [`New.GaloisRep.IsTypeLevel.levelSpace_le_span`](../../../GaloisRep/Main/SplitCase.lean/14-New.GaloisRep.IsTypeLevel.levelSpace_le_span.md#frag-27b562a4) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`le_of_isotypic_mem`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/16-le_of_isotypic_mem.md#frag-773302e1) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
-- [`formsOfLevel_le_of_eigensystem`](../../../GaloisRep/TaylorWiles.lean/19-formsOfLevel_le_of_eigensystem.md#frag-a6942502) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`New.GaloisRep.exists_eigenform_rank_one`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/03-New.GaloisRep.exists_eigenform_rank_one.md#frag-f687e888) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
+- [`New.GaloisRep.IsTypeLevel.levelSpace_le_span`](../../../GaloisRep/Main/SplitCase.lean/14-New.GaloisRep.IsTypeLevel.levelSpace_le_span.md#frag-27b562a4) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`formsOfLevel_le_of_eigensystem`](../../../GaloisRep/TaylorWiles.lean/19-formsOfLevel_le_of_eigensystem.md#frag-a6942502) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`le_of_isotypic_mem`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/16-le_of_isotypic_mem.md#frag-773302e1) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 <!-- /frag:links -->
 
 <a id="frag-91b06512"></a>

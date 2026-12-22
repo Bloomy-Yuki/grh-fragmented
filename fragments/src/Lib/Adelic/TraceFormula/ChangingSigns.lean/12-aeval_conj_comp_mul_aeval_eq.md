@@ -40,15 +40,15 @@ content_hash: 0178165ee719
 - [`map_aeval_matrix`](../../../General/LinearAlgebra/MatrixPolynomials.lean/07-map_aeval_matrix.md#frag-ba6129b9) · `src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`
 
 **Used by:**
-- [`exists_aeval_hasSignType_mul_iff`](15-exists_aeval_hasSignType_mul_iff.md#frag-93da2ab3)
 - [`gram_aeval_eq_map_mul_aeval`](14-gram_aeval_eq_map_mul_aeval.md#frag-c80d2923)
+- [`exists_aeval_hasSignType_mul_iff`](15-exists_aeval_hasSignType_mul_iff.md#frag-93da2ab3)
 <!-- /frag:links -->
 
 <a id="frag-c813a002"></a>
 ## 1 · `aeval_conj_comp_mul_aeval_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=154e2aa68611 noted=154e2aa68611 -->

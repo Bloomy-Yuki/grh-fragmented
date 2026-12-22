@@ -44,15 +44,15 @@ content_hash: 2a1d565d51a9
 
 **Used by:**
 - [`hasSum_constTerm`](25-hasSum_constTerm.md#frag-368626e4)
-- [`tsum_classTerm`](../Unfolding.lean/19-tsum_classTerm.md#frag-81cab361) · `src/Lib/Weil/Periods/Unfolding.lean`
 - [`tsum_constTerm_agreesWithStringMap`](27-tsum_constTerm_agreesWithStringMap.md#frag-ade08f18)
+- [`tsum_classTerm`](../Unfolding.lean/19-tsum_classTerm.md#frag-81cab361) · `src/Lib/Weil/Periods/Unfolding.lean`
 <!-- /frag:links -->
 
 <a id="frag-ca0cbd4d"></a>
 ## 1 · `hasSum_constTerm_out` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b3895283f7b9 noted=b3895283f7b9 -->

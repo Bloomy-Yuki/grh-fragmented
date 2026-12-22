@@ -44,8 +44,8 @@ content_hash: 2b1a3325021c
 - [`toAlgAut_surjective`](../../Places/ProfiniteGalois.lean/05-toAlgAut_surjective.md#frag-a64121e7) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
 
 **Used by:**
-- [`exists_trivialisation_of_mem`](../SelmerRelations.lean/02-exists_trivialisation_of_mem.md#frag-4897d9f3) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
 - [`IsLargeLevel.dirichlet_fixedSUnits`](26-IsLargeLevel.dirichlet_fixedSUnits.md#frag-b3fdac25)
+- [`exists_trivialisation_of_mem`](../SelmerRelations.lean/02-exists_trivialisation_of_mem.md#frag-4897d9f3) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
 - [`IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_valuation`](../SplitPrimeReciprocity.lean/27-IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_v.md#frag-e40dfe21) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 <!-- /frag:links -->
 

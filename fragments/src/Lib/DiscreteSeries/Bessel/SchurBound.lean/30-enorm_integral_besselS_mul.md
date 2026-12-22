@@ -48,8 +48,8 @@ content_hash: e0ca616b24b9
 - [`simpleRootSum`](../../Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`New.sum_enorm_sq_integral_mul_star`](../../../../New/Spanning/Bessel/OpenCellBound.lean/08-New.sum_enorm_sq_integral_mul_star.md#frag-06828059) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 - [`enorm_besselS_mul`](31-enorm_besselS_mul.md#frag-aced7685)
+- [`New.sum_enorm_sq_integral_mul_star`](../../../../New/Spanning/Bessel/OpenCellBound.lean/08-New.sum_enorm_sq_integral_mul_star.md#frag-06828059) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-5535a34a"></a>

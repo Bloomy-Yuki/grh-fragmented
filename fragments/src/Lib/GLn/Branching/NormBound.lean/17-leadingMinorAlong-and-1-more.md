@@ -42,12 +42,12 @@ content_hash: 664b248bbcbb
 
 **Used by:**
 - [`leadingMinorAlong_newRowOrder_zero`](21-leadingMinorAlong_newRowOrder_zero.md#frag-0309c8d0)
+- [`leadingMinorAlong_newRowOrder_top`](22-leadingMinorAlong_newRowOrder_top.md#frag-f7e882a3)
 - [`prod_det_blockScalar_branchRows`](23-prod_det_blockScalar_branchRows.md#frag-14aea202)
 - [`extendedTensor_dotProduct`](24-extendedTensor_dotProduct.md#frag-2dfc08a4)
 - [`weylEval_dotProduct_weylGram_mulVec_weylEval`](25-weylEval_dotProduct_weylGram_mulVec_weylEval.md#frag-4b4861f1)
-- [`leadingMinorAlong_newRowOrder_top`](22-leadingMinorAlong_newRowOrder_top.md#frag-f7e882a3)
-- [`extendedTensor`](19-extendedTensor.md#frag-1b52ed8a)
 - [`branchVector_eq_prod_tableauPoly`](18-branchVector_eq_prod_tableauPoly.md#frag-562e740f)
+- [`extendedTensor`](19-extendedTensor.md#frag-1b52ed8a)
 <!-- /frag:links -->
 
 <a id="frag-50c7e557"></a>

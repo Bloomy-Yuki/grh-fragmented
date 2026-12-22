@@ -54,7 +54,7 @@ content_hash: 9a6624ccde88
 ## 1 · `pointsOver_nonempty_of_sum_cost_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=de17d82d34bf noted=de17d82d34bf -->

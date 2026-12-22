@@ -45,15 +45,15 @@ content_hash: a22ecf8dc04f
 - [`_root_.New.ProjSpace.exists_isHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/23-_root_.New.ProjSpace.exists_isHomogeneousCoords.md#frag-30c3ec58) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
-- [`isHomogeneousCoords_levelPoint`](10-isHomogeneousCoords_levelPoint.md#frag-299a8ff3)
 - [`levelPoint`](09-levelPoint.md#frag-bf945938)
+- [`isHomogeneousCoords_levelPoint`](10-isHomogeneousCoords_levelPoint.md#frag-299a8ff3)
 <!-- /frag:links -->
 
 <a id="frag-f5b5d33f"></a>
 ## 1 · `exists_isHomogeneousCoords_levelCoords` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2583302daf1b noted=2583302daf1b -->

@@ -44,9 +44,9 @@ content_hash: 5436a9acf724
 - [`New.QZChar.comap`](../../GaloisCohomology/ShapiroCorestriction.lean/02-New.QZChar.comap.md#frag-3afa2435) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 
 **Used by:**
-- [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](../../../GaloisRep/BaseChange/GlobalRoot.lean/06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-3311d1ff) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
-- [`hasse_norm`](05-hasse_norm.md#frag-8145ac29)
 - [`exists_char_isProGalois_ker`](../CMSplittingCharacters.lean/06-exists_char_isProGalois_ker.md#frag-9bd6e34b) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`hasse_norm`](05-hasse_norm.md#frag-8145ac29)
+- [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](../../../GaloisRep/BaseChange/GlobalRoot.lean/06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-3311d1ff) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 <!-- /frag:links -->
 
 <a id="frag-16ee580e"></a>

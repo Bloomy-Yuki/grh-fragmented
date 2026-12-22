@@ -47,8 +47,8 @@ content_hash: "319318531543"
 - [`Parameters.IsVacuumCombination`](24-Parameters.IsVacuumCombination.md#frag-48053e83)
 
 **Used by:**
-- [`New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/02-New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le.md#frag-90e520ca) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`sqrt_weylNormSq_lastPathKernel_le`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/10-sqrt_weylNormSq_lastPathKernel_le.md#frag-b1516396) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/02-New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le.md#frag-90e520ca) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`isVacuumCombination_vacuumDatum`](../ThetaLiftGauge.lean/21-isVacuumCombination_vacuumDatum.md#frag-cd45505f) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 <!-- /frag:links -->
 
@@ -56,7 +56,7 @@ content_hash: "319318531543"
 ## 1 · `Parameters.isVacuumCombination_of_isAdmissibleCombination` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a2835f7c2aa4 noted=a2835f7c2aa4 -->

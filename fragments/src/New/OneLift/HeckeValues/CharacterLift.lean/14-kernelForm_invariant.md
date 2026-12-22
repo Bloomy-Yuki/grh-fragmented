@@ -50,8 +50,8 @@ content_hash: fc7e335234da
 - [`New.rep_apply_apply`](../../../../Lib/General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
-- [`trivialLift_eq_stdClassSum_translate`](15-trivialLift_eq_stdClassSum_translate.md#frag-4e4b497a)
 - [`LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent`](../CentralAction.lean/12-LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent.md#frag-70bbd54a) · `src/New/OneLift/HeckeValues/CentralAction.lean`
+- [`trivialLift_eq_stdClassSum_translate`](15-trivialLift_eq_stdClassSum_translate.md#frag-4e4b497a)
 - [`LValueData.trivialLift_eq_smul_thetaLift`](../CharacterLiftNorm.lean/07-LValueData.trivialLift_eq_smul_thetaLift.md#frag-db27a3d8) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 <!-- /frag:links -->
 

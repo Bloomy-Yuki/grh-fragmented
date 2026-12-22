@@ -53,8 +53,8 @@ content_hash: 17ea67ae72cb
 - [`exists_isAdditive_comp_eq_of_isIsogeny`](../../AbelianScheme/IsogenyFlatness.lean/04-exists_isAdditive_comp_eq_of_isIsogeny.md#frag-ba9f42bf) · `src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean`
 
 **Used by:**
-- [`eq_zero_of_forall_snd_logarithm_eq_zero`](19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-6491eabe)
 - [`eq_of_lift_star_sub`](17-eq_of_lift_star_sub.md#frag-6fc8fe1c)
+- [`eq_zero_of_forall_snd_logarithm_eq_zero`](19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-6491eabe)
 <!-- /frag:links -->
 
 <a id="frag-25c1fee2"></a>

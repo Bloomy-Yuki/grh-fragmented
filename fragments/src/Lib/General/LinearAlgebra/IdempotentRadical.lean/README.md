@@ -21,7 +21,7 @@
 | 9 | [`radicalHom_mul_mul_sub_mem_upperBlocks`](09-radicalHom_mul_mul_sub_mem_upperBlocks.md) | lemma | 168–186 | — | — | ⬜ | *not described yet* |
 | 10 | [`semiconjBy_radicalHom_aeval_sub`](10-semiconjBy_radicalHom_aeval_sub.md) | lemma | 189–208 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MatrixPolynomials.lean](../MatrixPolynomials.lean/README.md)
+**Uses files:** [`src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`](../MatrixPolynomials.lean/README.md)
 
-**Used by files:** [TestFunction.lean](../../../Adelic/TraceFormula/TestFunction.lean/README.md) · [MarkedDefiniteSums.lean](../../../Shimura/TraceFormula/MarkedDefiniteSums.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/TestFunction.lean`](../../../Adelic/TraceFormula/TestFunction.lean/README.md) · [`src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`](../../../Shimura/TraceFormula/MarkedDefiniteSums.lean/README.md)
 <!-- /frag:index -->

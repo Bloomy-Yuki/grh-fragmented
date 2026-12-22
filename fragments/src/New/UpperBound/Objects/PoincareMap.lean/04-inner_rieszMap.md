@@ -47,7 +47,7 @@ content_hash: f464e77d8bfb
 ## 1 · `inner_rieszMap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ee7ce73ab89f noted=ee7ce73ab89f -->

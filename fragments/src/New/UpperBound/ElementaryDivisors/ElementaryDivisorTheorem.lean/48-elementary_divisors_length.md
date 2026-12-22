@@ -55,7 +55,7 @@ content_hash: d241f7ca07af
 ## 1 · `elementary_divisors_length` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f28ab82b16fc noted=f28ab82b16fc -->

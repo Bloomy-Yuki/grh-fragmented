@@ -44,17 +44,17 @@ content_hash: 261c49893607
 - [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f) · `src/New/UpperBound/Objects/Columns.lean`
 
 **Used by:**
-- [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-5150dffc)
-- [`IsMarked.ω_heckeSplit_mem_raises`](32-IsMarked.-_heckeSplit_mem_raises.md#frag-6610af91)
 - [`liftKernel_omega_heckeSplit`](30-liftKernel_omega_heckeSplit.md#frag-83c35beb)
 - [`liftKernel_lift_heckeSplit`](31-liftKernel_lift_heckeSplit.md#frag-a27f4111)
+- [`IsMarked.ω_heckeSplit_mem_raises`](32-IsMarked.-_heckeSplit_mem_raises.md#frag-cd97f9d4)
+- [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-5150dffc)
 <!-- /frag:links -->
 
 <a id="frag-7f23c1b6"></a>
 ## 1 · `liftTargetRep` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7be3a7545c6e noted=7be3a7545c6e -->

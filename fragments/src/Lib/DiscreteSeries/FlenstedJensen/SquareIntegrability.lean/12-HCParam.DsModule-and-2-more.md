@@ -44,36 +44,36 @@ content_hash: 0b5e052756cb
 - [`self_mem_filtration`](../../Rigidity/RepresentationsAndCasimirs.lean/14-filtration_mono-and-2-more.md#frag-d04c2c3e) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 
 **Used by:**
-- [`exists_smear_dsCoeffSmooth_eq`](17-exists_smear_dsCoeffSmooth_eq.md#frag-02c446f7)
-- [`inner_toL2_rightRegularL2`, `continuous_rightRegularL2_toL2_dsGenerator`](25-inner_toL2_rightRegularL2-and-1-more.md#frag-070ce3a3)
-- [`norm_apply_le_norm`](34-norm_apply_le_norm.md#frag-0c9a30b4)
-- [`instance : InnerProductSpace ℂ l.DsModule`, `instance : NormedAddCommGroup l.DsModule`](32-instance-NormedAddCommGroup-l.DsModule-and-1-more.md#frag-2ec1b642)
-- [`exists_decay_bound`](18-exists_decay_bound.md#frag-32da72a4)
-- [`isUnitaryCasimirGe_dsAction`](36-isUnitaryCasimirGe_dsAction.md#frag-3d3c7398)
-- [`toL2`](23-toL2.md#frag-3ea926e1)
-- [`coeff_eq_dsCoeff_of_isKHighest`](../../Rigidity/KernelFixes.lean/17-coeff_eq_dsCoeff_of_isKHighest.md#frag-4c2202a6) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`mean_coefficient_lowering`](../../Character/MultiplicityOrbitalIntegral.lean/04-mean_coefficient_lowering.md#frag-4ef0deaf) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`exists_isKHighest_inner_eq_mean_coefficient`](../../Character/MultiplicityOrbitalIntegral.lean/05-exists_isKHighest_inner_eq_mean_coefficient.md#frag-53d8f68f) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`mean_coefficient_eq_sum_norm_sq`](../../Character/MultiplicityOrbitalIntegral.lean/06-mean_coefficient_eq_sum_norm_sq.md#frag-d6d220d0) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`exists_kType_multiplicity`](../../Character/MultiplicityOrbitalIntegral.lean/07-exists_kType_multiplicity.md#frag-7288139f) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`exists_smear_dsCoeffSmooth_eq`](17-exists_smear_dsCoeffSmooth_eq.md#frag-02c446f7)
+- [`exists_decay_bound`](18-exists_decay_bound.md#frag-32da72a4)
 - [`integrable_mul_norm_pow`](20-integrable_mul_norm_pow.md#frag-7732139b)
-- [`isDerivedAction_toL2_and_inner_toL2`](30-isDerivedAction_toL2_and_inner_toL2.md#frag-7c8edde7)
-- [`HCParam.HasLargeGap.norm_sq_eq_formalDegree_mul_integral`](../../../../New/Spanning/Bessel/SchurBound.lean/06-HCParam.HasLargeGap.norm_sq_eq_formalDegree_mul_integral.md#frag-7ffe5130) · `src/New/Spanning/Bessel/SchurBound.lean`
+- [`integrable`, `memLp`, `_root_.New.formalDegree_pos`, `integrable_dsKernel_mul_norm_pow`](21-integrable-and-3-more.md#frag-e3a8315f)
+- [`toL2`](23-toL2.md#frag-3ea926e1)
+- [`inner_toL2_rightRegularL2`, `continuous_rightRegularL2_toL2_dsGenerator`](25-inner_toL2_rightRegularL2-and-1-more.md#frag-070ce3a3)
 - [`rightRegularL2_toL2_eq_smear`](27-rightRegularL2_toL2_eq_smear.md#frag-a12e99ff)
 - [`inner_toL2_dsGenerator_rightRegularL2`](29-inner_toL2_dsGenerator_rightRegularL2.md#frag-b31654a2)
-- [`memLp`, `integrable`, `integrable_dsKernel_mul_norm_pow`, `_root_.New.formalDegree_pos`](21-integrable-and-3-more.md#frag-b6e6cbf7)
-- [`mean_coefficient_eq_sum_norm_sq`](../../Character/MultiplicityOrbitalIntegral.lean/06-mean_coefficient_eq_sum_norm_sq.md#frag-d29e1e73) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`isDerivedAction_toL2`](28-isDerivedAction_toL2.md#frag-3b158337)
-- [`norm_rightDeriv_dsCoeffSmooth_le`](37-norm_rightDeriv_dsCoeffSmooth_le.md#frag-731cdf88)
+- [`isDerivedAction_toL2_and_inner_toL2`](30-isDerivedAction_toL2_and_inner_toL2.md#frag-7c8edde7)
+- [`instance : NormedAddCommGroup l.DsModule`, `instance : InnerProductSpace ℂ l.DsModule`](32-instance-NormedAddCommGroup-l.DsModule-and-1-more.md#frag-de8c36e1)
+- [`norm_apply_le_norm`](34-norm_apply_le_norm.md#frag-0c9a30b4)
+- [`isUnitaryCasimirGe_dsAction`](36-isUnitaryCasimirGe_dsAction.md#frag-3d3c7398)
+- [`coeff_eq_dsCoeff_of_isKHighest`](../../Rigidity/KernelFixes.lean/17-coeff_eq_dsCoeff_of_isKHighest.md#frag-4c2202a6) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`HCParam.HasLargeGap.norm_sq_eq_formalDegree_mul_integral`](../../../../New/Spanning/Bessel/SchurBound.lean/06-HCParam.HasLargeGap.norm_sq_eq_formalDegree_mul_integral.md#frag-7ffe5130) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`isKHighest_dsGenerator`](14-isKHighest_dsGenerator.md#frag-79e92a3f)
+- [`isDerivedAction_toL2`](28-isDerivedAction_toL2.md#frag-3b158337)
 - [`isUnitaryCasimirGe`](35-isUnitaryCasimirGe.md#frag-7d91e327)
-- [`exists_mem_filtration_smear_word`](../../../../New/Spanning/Bessel/SchurBound.lean/03-exists_mem_filtration_smear_word.md#frag-dbeea3c8) · `src/New/Spanning/Bessel/SchurBound.lean`
-- [`exists_derivative_kernels`](../../../../New/Spanning/Bessel/SchurBound.lean/07-exists_derivative_kernels.md#frag-35bcd227) · `src/New/Spanning/Bessel/SchurBound.lean`
-- [`HCParam.HasLargeGap.exists_bump_conv_dsKernel`](../../Rigidity/KernelFixes.lean/09-HCParam.HasLargeGap.exists_bump_conv_dsKernel.md#frag-3e0c4b2e) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`norm_dsGenerator`](33-norm_dsGenerator.md#frag-7a7fd1f7)
-- [`inner_smear_rightRegularL2_toL2_dsGenerator`](26-inner_smear_rightRegularL2_toL2_dsGenerator.md#frag-9f62f855)
+- [`norm_rightDeriv_dsCoeffSmooth_le`](37-norm_rightDeriv_dsCoeffSmooth_le.md#frag-731cdf88)
+- [`exists_mem_filtration_smear_word`](../../../../New/Spanning/Bessel/SchurBound.lean/03-exists_mem_filtration_smear_word.md#frag-e5fc1538) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`_root_.New.dsCoeff_schur_orthogonality`](22-_root_.New.dsCoeff_schur_orthogonality.md#frag-a3166ac3)
-- [`integratedRep_eq_zero_of_notMem_rootCone`](../../Rigidity/KernelFixes.lean/13-integratedRep_eq_zero_of_notMem_rootCone.md#frag-bdc17fa1) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`inner_smear_rightRegularL2_toL2_dsGenerator`](26-inner_smear_rightRegularL2_toL2_dsGenerator.md#frag-9f62f855)
+- [`norm_dsGenerator`](33-norm_dsGenerator.md#frag-7a7fd1f7)
 - [`integral_formalDegree_mul_two_div_norm_pow_le`](43-integral_formalDegree_mul_two_div_norm_pow_le.md#frag-f048e098)
+- [`HCParam.HasLargeGap.exists_bump_conv_dsKernel`](../../Rigidity/KernelFixes.lean/09-HCParam.HasLargeGap.exists_bump_conv_dsKernel.md#frag-3e0c4b2e) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`integratedRep_eq_zero_of_notMem_rootCone`](../../Rigidity/KernelFixes.lean/13-integratedRep_eq_zero_of_notMem_rootCone.md#frag-bdc17fa1) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`exists_derivative_kernels`](../../../../New/Spanning/Bessel/SchurBound.lean/07-exists_derivative_kernels.md#frag-35bcd227) · `src/New/Spanning/Bessel/SchurBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-4aa2fb5f"></a>

@@ -37,7 +37,7 @@
 | 25 | [`weilMatrixCoeff_mul`](25-weilMatrixCoeff_mul.md) | lemma | 636–669 | — | — | ⬜ | *not described yet* |
 | 26 | [`exists_integral_isotropic_frame`](26-exists_integral_isotropic_frame.md) | lemma | 672–700 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [WeilRange.lean](../../Formula/WeilRange.lean/README.md) · [VacuumCoefficients.lean](../../UnramifiedSeries/VacuumCoefficients.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/Formula/WeilRange.lean`](../../Formula/WeilRange.lean/README.md) · [`src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`](../../UnramifiedSeries/VacuumCoefficients.lean/README.md)
 
-**Used by files:** [SharpData.lean](../SharpData.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/RallisInner/SharpData.lean`](../SharpData.lean/README.md)
 <!-- /frag:index -->

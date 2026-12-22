@@ -51,7 +51,7 @@ content_hash: 252dd5d86c04
 ## 1 · `hasSum_constTerm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6ccaf8397fcf noted=6ccaf8397fcf -->

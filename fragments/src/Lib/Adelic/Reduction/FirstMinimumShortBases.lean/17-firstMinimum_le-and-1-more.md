@@ -42,17 +42,17 @@ content_hash: 85ca2ef4f804
 
 **Used by:**
 - [`exists_height_le_mul`](../../AutomorphicForms/Basic.lean/23-exists_height_le_mul.md#frag-288022ca) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
-- [`mulVec_eq_self_of_norm_sub_one_le`](../../TraceFormula/KernelBound.lean/10-mulVec_eq_self_of_norm_sub_one_le.md#frag-32ec4d9d) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
 - [`firstMinimum_le_norm_of_inner_int`](35-firstMinimum_le_norm_of_inner_int.md#frag-580648d2)
+- [`New.Rows.inf_le_firstMinimum_sum`](42-New.Rows.inf_le_firstMinimum_sum.md#frag-b557fb92)
+- [`mulVec_eq_self_of_norm_sub_one_le`](../../TraceFormula/KernelBound.lean/10-mulVec_eq_self_of_norm_sub_one_le.md#frag-32ec4d9d) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
 - [`_root_.New.Space.exists_height_mul_inv_le_max`](../../../Weil/DualPair/ThetaLiftConvergence.lean/03-_root_.New.Space.exists_height_mul_inv_le_max.md#frag-62739609) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`New.Space.IsLastColumn.le_norm_archCoords_sub`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/13-New.Space.IsLastColumn.le_norm_archCoords_sub.md#frag-b160cb39) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
 - [`firstMinimum_mul_le_hom`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/04-firstMinimum_mul_le_hom.md#frag-73d20e81) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 - [`le_norm_realCoord`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/07-le_norm_realCoord.md#frag-80ff961e) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`New.Space.IsLastColumn.le_norm_archCoords_sub`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/13-New.Space.IsLastColumn.le_norm_archCoords_sub.md#frag-b160cb39) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
-- [`New.Rows.inf_le_firstMinimum_sum`](42-New.Rows.inf_le_firstMinimum_sum.md#frag-b557fb92)
 - [`one_le_norm_archCoords`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/21-one_le_norm_archCoords.md#frag-f13ee655) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
+- [`one_le_height`](../../AutomorphicForms/Basic.lean/22-one_le_height-and-1-more.md#frag-cdcb1989) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`firstMinimum_move_eq_one`](29-one_le_firstMinimum-and-1-more.md#frag-50666ecc)
 - [`firstMinimum_le_paddedSpace`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/14-firstMinimum_le_paddedSpace.md#frag-762edf38) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`one_le_height`](../../AutomorphicForms/Basic.lean/22-one_le_height-and-1-more.md#frag-cdcb1989) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 <!-- /frag:links -->
 
 <a id="frag-13f13042"></a>

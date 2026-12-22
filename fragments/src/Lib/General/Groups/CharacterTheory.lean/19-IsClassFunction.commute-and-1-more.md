@@ -39,27 +39,27 @@ content_hash: 2cdc3dc71dd2
 - [`IsClassFunction`](02-finMean-and-5-more.md#frag-1bd884ed)
 
 **Used by:**
-- [`hyperplaneSum_mul_labelIdem`](../../../LocalGL/Green/LabelCharacters.lean/17-hyperplaneSum_mul_labelIdem.md#frag-3491f50f) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`IsClassFunction.exists_block_eq_algebraMap`](29-IsClassFunction.exists_block_eq_algebraMap.md#frag-b47f858a)
-- [`sum_norm_sq_conv_le`](46-sum_norm_sq_conv_le.md#frag-0222c152)
+- [`hyperplaneSum_mul_labelIdem`](../../../LocalGL/Green/LabelCharacters.lean/17-hyperplaneSum_mul_labelIdem.md#frag-3491f50f) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`sum_coeff_labelIdem_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/07-sum_coeff_labelIdem_radicalHom.md#frag-e768ace1) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
 - [`exists_representation_heckeFun_inflateConj`](../../../GaloisRep/BaseChange/ShintaniLift.lean/03-exists_representation_heckeFun_inflateConj.md#frag-04dcfeb1) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
-- [`range_groupAlgAction_mem_invtSubmodule`](../../../../New/OneLift/TestedForms.lean/22-range_groupAlgAction_mem_invtSubmodule.md#frag-153ec2aa) · `src/New/OneLift/TestedForms.lean`
+- [`exists_baseChange_hasLabel`](../../../GaloisRep/BaseChange/ShintaniLift.lean/09-exists_baseChange_hasLabel.md#frag-f4fdb9b5) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`HasParahoricType.hasProductLabel`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/13-HasParahoricType.hasProductLabel.md#frag-f724eb0f) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`asAlgebraHom_piTensorElem_mulSingle`](23-asAlgebraHom_piTensorElem_mulSingle.md#frag-9c904f73)
+- [`IsChar.asAlgebraHom_groupAlgElem_eq_zero`](40-IsChar.asAlgebraHom_groupAlgElem_eq_zero.md#frag-55a7bca7)
+- [`IsChar.asAlgebraHom_groupAlgElem_eq_zero_iff`](41-IsChar.asAlgebraHom_groupAlgElem_eq_zero_iff.md#frag-fb39b477)
+- [`New.IsCentralProj.isChar_card_mul_coeff`](42-New.IsCentralProj.isChar_card_mul_coeff.md#frag-8c827c19)
+- [`self_adjoint`](45-self_adjoint.md#frag-d98855dc)
+- [`sum_norm_sq_conv_le`](46-sum_norm_sq_conv_le.md#frag-0222c152)
+- [`sum_evalGL_prod_eq_zero_iff`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/02-sum_evalGL_prod_eq_zero_iff.md#frag-ea0dfa44) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`trivialLift_mem_range_typeProjection`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/05-trivialLift_mem_range_typeProjection.md#frag-21991730) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`singleLift_asAlgebraHom`](../../../../New/Determinant/Chain/NormOfChain.lean/19-singleLift_asAlgebraHom.md#frag-50c08529) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`IsChar.asAlgebraHom_groupAlgElem_eq_zero`](40-IsChar.asAlgebraHom_groupAlgElem_eq_zero.md#frag-55a7bca7)
-- [`New.IsCentralProj.isChar_card_mul_coeff`](42-New.IsCentralProj.isChar_card_mul_coeff.md#frag-8c827c19)
-- [`asAlgebraHom_piTensorElem_mulSingle`](23-asAlgebraHom_piTensorElem_mulSingle.md#frag-9c904f73)
 - [`asAlgebraHom_hyperplaneSum`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/16-asAlgebraHom_hyperplaneSum.md#frag-aed62db9) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`range_groupAlgAction_mem_invtSubmodule`](../../../../New/OneLift/TestedForms.lean/22-range_groupAlgAction_mem_invtSubmodule.md#frag-153ec2aa) · `src/New/OneLift/TestedForms.lean`
 - [`levelRepresentation_goodIdempotentAbove_eq`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/13-levelRepresentation_goodIdempotentAbove_eq.md#frag-b5b411c1) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`lowerChain_goodProjTranslate_apply`](../../../../New/UpperBound/Size/ArchimedeanSize.lean/17-lowerChain_goodProjTranslate_apply.md#frag-d3aac6cf) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`self_adjoint`](45-self_adjoint.md#frag-d98855dc)
 - [`HasAmplitudeBlocks.hilbertSchmidtNorm_asAlgebraHom_comp_sq_le`](../../../../New/Spanning/Unfolding/Moments.lean/37-HasAmplitudeBlocks.hilbertSchmidtNorm_asAlgebraHom_comp_sq_l.md#frag-e4b82158) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`sum_coeff_labelIdem_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/07-sum_coeff_labelIdem_radicalHom.md#frag-e768ace1) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
-- [`sum_evalGL_prod_eq_zero_iff`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/02-sum_evalGL_prod_eq_zero_iff.md#frag-ea0dfa44) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
-- [`exists_baseChange_hasLabel`](../../../GaloisRep/BaseChange/ShintaniLift.lean/09-exists_baseChange_hasLabel.md#frag-f4fdb9b5) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
-- [`HasParahoricType.hasProductLabel`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/13-HasParahoricType.hasProductLabel.md#frag-f724eb0f) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
-- [`IsChar.asAlgebraHom_groupAlgElem_eq_zero_iff`](41-IsChar.asAlgebraHom_groupAlgElem_eq_zero_iff.md#frag-fb39b477)
+- [`lowerChain_goodProjTranslate_apply`](../../../../New/UpperBound/Size/ArchimedeanSize.lean/17-lowerChain_goodProjTranslate_apply.md#frag-d3aac6cf) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-d00f127a"></a>

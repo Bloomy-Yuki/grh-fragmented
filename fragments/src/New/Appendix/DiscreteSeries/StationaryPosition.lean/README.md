@@ -46,7 +46,7 @@
 | 34 | [`IsPosition.formAdjoint_mul_mul_eq`](34-IsPosition.formAdjoint_mul_mul_eq.md) | lemma | 740–751 | — | — | ⬜ | *not described yet* |
 | 35 | [`IsSteep.exists_isStationary`](35-IsSteep.exists_isStationary.md) | theorem | 754–815 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ResidueSums.lean](../../../../Lib/General/Algebra/ResidueSums.lean/README.md) · [HolomorphicFamilies.lean](../../../../Lib/Shimura/Uniformisation/HolomorphicFamilies.lean/README.md) · [Positions.lean](../Positions.lean/README.md)
+**Uses files:** [`src/Lib/General/Algebra/ResidueSums.lean`](../../../../Lib/General/Algebra/ResidueSums.lean/README.md) · [`src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`](../../../../Lib/Shimura/Uniformisation/HolomorphicFamilies.lean/README.md) · [`src/New/Appendix/DiscreteSeries/Positions.lean`](../Positions.lean/README.md)
 
-**Used by files:** [PositionGroup.lean](../PositionGroup.lean/README.md)
+**Used by files:** [`src/New/Appendix/DiscreteSeries/PositionGroup.lean`](../PositionGroup.lean/README.md)
 <!-- /frag:index -->

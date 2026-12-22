@@ -44,17 +44,17 @@ content_hash: c54b46845846
 - [`map_comp`](../Basic.lean/33-map_id-and-2-more.md#frag-e1588403) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`New.Variety.ellAdicCohom.transfer`](../ProperFunctors.lean/30-New.Variety.ellAdicCohom.transfer.md#frag-296ac510) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`ellAdicCohom.map_galoisAction`](07-ellAdicCohom.map_galoisAction.md#frag-434849ec)
-- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 - [`ellAdicCohom`](05-ellAdicCohom.md#frag-72dc8191)
+- [`ellAdicCohom.map_galoisAction`](07-ellAdicCohom.map_galoisAction.md#frag-434849ec)
+- [`New.Variety.ellAdicCohom.transfer`](../ProperFunctors.lean/30-New.Variety.ellAdicCohom.transfer.md#frag-296ac510) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 <!-- /frag:links -->
 
 <a id="frag-179382cd"></a>
 ## 1 · `ellAdicPull.comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dcacac7008ed noted=dcacac7008ed -->

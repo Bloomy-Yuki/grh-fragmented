@@ -52,9 +52,9 @@ content_hash: a849999e6ee5
 - [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`ThetaLargeVanishes.of_add_planes`](../VanishingDescends.lean/06-ThetaLargeVanishes.of_add_planes.md#frag-8ed404f7) · `src/New/Determinant/Exchange/VanishingDescends.lean`
-- [`exists_equalRankThetaRatio_eq_const`](../TheoremForPartners.lean/24-exists_equalRankThetaRatio_eq_const.md#frag-ba47dafb) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exists_rowColExchangeIdentity_removing_plane`](19-exists_rowColExchangeIdentity_removing_plane.md#frag-f02570e0)
+- [`exists_equalRankThetaRatio_eq_const`](../TheoremForPartners.lean/24-exists_equalRankThetaRatio_eq_const.md#frag-ba47dafb) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`ThetaLargeVanishes.of_add_planes`](../VanishingDescends.lean/06-ThetaLargeVanishes.of_add_planes.md#frag-8ed404f7) · `src/New/Determinant/Exchange/VanishingDescends.lean`
 <!-- /frag:links -->
 
 <a id="frag-acd1dfad"></a>

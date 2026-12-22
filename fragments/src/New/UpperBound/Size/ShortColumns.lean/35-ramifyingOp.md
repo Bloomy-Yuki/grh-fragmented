@@ -44,19 +44,19 @@ content_hash: 98287bedc323
 - [`scalingGenerator`](24-scalingGenerator.md#frag-28088f95)
 
 **Used by:**
-- [`isShort_ramifyingOp`](48-isShort_ramifyingOp.md#frag-27a3e41f)
-- [`finrank_ker_ramifyingOp_le`](45-finrank_ker_ramifyingOp_le.md#frag-347c7643)
-- [`span_isShort_ramifiedSourceForms_eq_top`](50-span_isShort_ramifiedSourceForms_eq_top.md#frag-5622871f)
-- [`ramifyingOp_cons`, `ramifyingOp_empty`](44-ramifyingOp_empty-and-1-more.md#frag-5680243c)
 - [`ramifiedSourceForms_eq_range`](36-ramifiedSourceForms_eq_range.md#frag-a3a7ded7)
+- [`ramifyingOp_empty`, `ramifyingOp_cons`](44-ramifyingOp_empty-and-1-more.md#frag-8f8cdda3)
+- [`finrank_ker_ramifyingOp_le`](45-finrank_ker_ramifyingOp_le.md#frag-d7807d4f)
 - [`le_finrank_ramifiedSourceForms`](46-le_finrank_ramifiedSourceForms.md#frag-d2a26a9f)
+- [`isShort_ramifyingOp`](48-isShort_ramifyingOp.md#frag-27a3e41f)
+- [`span_isShort_ramifiedSourceForms_eq_top`](50-span_isShort_ramifiedSourceForms_eq_top.md#frag-5622871f)
 <!-- /frag:links -->
 
 <a id="frag-528a8cb8"></a>
 ## 1 · `ramifyingOp` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=38c06b114a68 noted=38c06b114a68 -->

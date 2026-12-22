@@ -61,8 +61,8 @@ content_hash: 765810c2fc25
 - [`Parameters.hasConjugateGrowth_schurCoeffPoly`](33-Parameters.hasConjugateGrowth_schurCoeffPoly.md#frag-5e0976f3)
 
 **Used by:**
-- [`New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/02-New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le.md#frag-90e520ca) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`sqrt_weylNormSq_lastPathKernel_le`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/10-sqrt_weylNormSq_lastPathKernel_le.md#frag-b1516396) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/02-New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le.md#frag-90e520ca) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`sqrt_weylNormSq_jetMap_le`](../../Size/ArchimedeanSize.lean/09-sqrt_weylNormSq_jetMap_le.md#frag-dce0a014) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 <!-- /frag:links -->
 
@@ -70,7 +70,7 @@ content_hash: 765810c2fc25
 ## 1 · `Parameters.sqrt_weylNormSq_schurJet_le_of_isVacuumCombination` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8c5b90fc9a92 noted=8c5b90fc9a92 -->

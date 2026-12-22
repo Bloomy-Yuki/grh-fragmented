@@ -38,26 +38,26 @@ content_hash: 61e100f907ee
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.tate_index_formula_norm`](12-New.tate_index_formula_norm.md#frag-20b8ea8f)
-- [`cokerKerIndex_eq_pow_finrank`, `cokerKerIndex_natCast_ne_zero`](07-cokerKerIndex_natCast_ne_zero-and-1-more.md#frag-232a0b08)
-- [`cokerKerIndex_natCast_eq_of_ne_zero`](05-cokerKerIndex_natCast_eq_of_ne_zero.md#frag-2334674f)
-- [`cokerKerIndex_natCast_eq_index_range_powMonoidHom_div`](../../Global/ExistenceTheorem.lean/04-idelesPowAt_one-and-2-more.md#frag-31f411b9) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`New.Tate.index_formula`](11-New.Tate.index_formula.md#frag-33a49270)
-- [`cokerKerIndex_comp`](03-cokerKerIndex_comp.md#frag-3e0412f8)
-- [`cokerKerIndex_natCast_eq_pow_finrank`](06-cokerKerIndex_natCast_eq_pow_finrank.md#frag-5513eecd)
+- [`cokerKerIndex_comp`](03-cokerKerIndex_comp.md#frag-f708272f)
 - [`cokerKerIndex_mul_of_exact`](04-cokerKerIndex_mul_of_exact.md#frag-5c6da7ed)
-- [`index_range_pow_eq`](../../Global/ExistenceTheorem.lean/05-index_range_pow_eq.md#frag-6a3b8090) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`New.cokerKerIndex_local_units`](../../LocalDuality/KummerFiniteness.lean/07-New.cokerKerIndex_local_units.md#frag-7836cf57) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
+- [`cokerKerIndex_natCast_eq_of_ne_zero`](05-cokerKerIndex_natCast_eq_of_ne_zero.md#frag-7886aae2)
+- [`cokerKerIndex_natCast_eq_pow_finrank`](06-cokerKerIndex_natCast_eq_pow_finrank.md#frag-5513eecd)
+- [`cokerKerIndex_natCast_ne_zero`, `cokerKerIndex_eq_pow_finrank`](07-cokerKerIndex_natCast_ne_zero-and-1-more.md#frag-8b753ec0)
+- [`New.Tate.index_formula`](11-New.Tate.index_formula.md#frag-86465ad0)
+- [`New.tate_index_formula_norm`](12-New.tate_index_formula_norm.md#frag-20b8ea8f)
 - [`relIndex_norm_unit_pow`](../../Global/AlbertBrauerHasseNoether.lean/23-relIndex_norm_unit_pow.md#frag-8f48bdcc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`card_kummer_cocycles`](../../LocalDuality/KummerFiniteness.lean/08-card_kummer_cocycles.md#frag-b522362b) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
+- [`cokerKerIndex_natCast_eq_index_range_powMonoidHom_div`](../../Global/ExistenceTheorem.lean/04-idelesPowAt_one-and-2-more.md#frag-31f411b9) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`index_range_pow_eq`](../../Global/ExistenceTheorem.lean/05-index_range_pow_eq.md#frag-6a3b8090) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`mem_zmultiples_of_index_prime`](../../Local/InvariantMap.lean/03-mem_zmultiples_of_index_prime.md#frag-c157bd40) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`New.cokerKerIndex_local_units`](../../LocalDuality/KummerFiniteness.lean/07-New.cokerKerIndex_local_units.md#frag-b0b29eba) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
+- [`card_kummer_cocycles`](../../LocalDuality/KummerFiniteness.lean/08-card_kummer_cocycles.md#frag-b522362b) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
 <!-- /frag:links -->
 
 <a id="frag-f3f5230d"></a>
 ## 1 · `cokerKerIndex` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8bc63ee2dbc3 noted=8bc63ee2dbc3 -->

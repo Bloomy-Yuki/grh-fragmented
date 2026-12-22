@@ -43,43 +43,43 @@ content_hash: 48aa2b27e3f0
 - [`IsLinearSystem.isSection`](../../General/Geometry/ProjectiveSpace.lean/15-IsLinearSystem.isSection.md#frag-8412c71b) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
-- [`exists_isSectionLift_coordSection`](11-exists_isSectionLift_coordSection.md#frag-0fd03e4b)
 - [`New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPullbackAlong`](../IntegralModel/UniversalFamily.lean/09-New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPul.md#frag-3851083f) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`IsSectionLift.comp`](14-IsSectionLift.comp.md#frag-3c0d2772)
-- [`IsThetaStructure.pull_eq_of_picClass_eq`](22-IsThetaStructure.pull_eq_of_picClass_eq.md#frag-663f2a70)
 - [`IsSectionLift.picClass_eq`](06-H0_smul-and-1-more.md#frag-79ab0ea9)
-- [`isSectionLift_pullSections`](12-isSectionLift_pullSections.md#frag-81e7e5b2)
-- [`IsSectionLift.exists_eq_smul`](15-IsSectionLift.exists_eq_smul.md#frag-831a695b)
-- [`FullLevelStructure.exists_pullback`](../ThetaModuli/ThetaFamilyRigidity.lean/26-FullLevelStructure.exists_pullback.md#frag-92c3fcda) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
-- [`IsSectionLift.pull_eq_of_coordSection`](10-IsSectionLift.pull_eq_of_coordSection.md#frag-93afc5e9)
-- [`IsThetaStructure.pull_eq_of_intertwines`](21-IsThetaStructure.pull_eq_of_intertwines.md#frag-990ff0a2)
 - [`exists_isSectionLift`](09-exists_isSectionLift.md#frag-9a36d89e)
-- [`IsThetaStructure`](20-IsThetaStructure.md#frag-d128137f)
+- [`IsSectionLift.pull_eq_of_coordSection`](10-IsSectionLift.pull_eq_of_coordSection.md#frag-93afc5e9)
+- [`exists_isSectionLift_coordSection`](11-exists_isSectionLift_coordSection.md#frag-0fd03e4b)
+- [`isSectionLift_pullSections`](12-isSectionLift_pullSections.md#frag-81e7e5b2)
+- [`IsSectionLift.comp`](14-IsSectionLift.comp.md#frag-3c0d2772)
+- [`IsSectionLift.exists_eq_smul`](15-IsSectionLift.exists_eq_smul.md#frag-831a695b)
 - [`IsSectionLift.injective`](16-IsSectionLift.injective.md#frag-e59b9e15)
-- [`exists_theta_evaluation`](../ArcExtension.lean/12-exists_theta_evaluation.md#frag-060360c3) · `src/Lib/Shimura/ArcExtension.lean`
-- [`FullLevelStructure`](../ThetaModuli/ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
-- [`IsTranslationLift.pow`](18-IsTranslationLift.pow.md#frag-07e8e453)
+- [`IsThetaStructure`](20-IsThetaStructure.md#frag-d128137f)
+- [`IsThetaStructure.pull_eq_of_intertwines`](21-IsThetaStructure.pull_eq_of_intertwines.md#frag-990ff0a2)
+- [`IsThetaStructure.pull_eq_of_picClass_eq`](22-IsThetaStructure.pull_eq_of_picClass_eq.md#frag-663f2a70)
+- [`FullLevelStructure.exists_pullback`](../ThetaModuli/ThetaFamilyRigidity.lean/26-FullLevelStructure.exists_pullback.md#frag-92c3fcda) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`exists_thetaEval_eq_smul_thetaShift`](../ArcExtension.lean/11-exists_thetaEval_eq_smul_thetaShift.md#frag-14e34086) · `src/Lib/Shimura/ArcExtension.lean`
-- [`IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift`](23-IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift.md#frag-1ec854a7)
-- [`exists_isTranslationLift_top_of_dualLattice`](../ArcExtension.lean/16-exists_isTranslationLift_top_of_dualLattice.md#frag-23af3ff9) · `src/Lib/Shimura/ArcExtension.lean`
-- [`exists_isTranslationLift_iff`](19-exists_isTranslationLift_iff.md#frag-2d6faf32)
-- [`code`](../ArcExtension.lean/15-commands.md#frag-3c7c5b8a) · `src/Lib/Shimura/ArcExtension.lean`
-- [`exists_isTranslationLift_of_mem_dualLattice`](../Uniformisation/TorusModel.lean/11-exists_isTranslationLift_of_mem_dualLattice.md#frag-4906e436) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`exists_isTranslationLift_of_dualLattice`](../Uniformisation/TorusModel.lean/12-exists_isTranslationLift_of_dualLattice.md#frag-5e92ed85) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`FullLevelStructure.exists_isTranslationLift`](../ThetaModuli/ThetaFamilyRigidity.lean/25-FullLevelStructure.exists_isTranslationLift.md#frag-67ebecbd) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
-- [`IsTranslationLift.mul`](17-IsTranslationLift.mul.md#frag-751b55f3)
+- [`exists_theta_evaluation`](../ArcExtension.lean/12-exists_theta_evaluation.md#frag-060360c3) · `src/Lib/Shimura/ArcExtension.lean`
 - [`lift_commutator_iff_weil_pairing`](../ArcExtension.lean/13-lift_commutator_iff_weil_pairing.md#frag-778d20a9) · `src/Lib/Shimura/ArcExtension.lean`
 - [`exists_sections_of_translation_stable`](../ArcExtension.lean/14-exists_sections_of_translation_stable.md#frag-9cd91841) · `src/Lib/Shimura/ArcExtension.lean`
+- [commands](../ArcExtension.lean/15-commands.md#frag-3c7c5b8a) · `src/Lib/Shimura/ArcExtension.lean`
+- [`exists_isTranslationLift_top_of_dualLattice`](../ArcExtension.lean/16-exists_isTranslationLift_top_of_dualLattice.md#frag-23af3ff9) · `src/Lib/Shimura/ArcExtension.lean`
 - [`exists_hom_of_hasThetaCoords`](../ArcExtension.lean/21-exists_hom_of_hasThetaCoords.md#frag-d16ddadc) · `src/Lib/Shimura/ArcExtension.lean`
-- [`Variety.exists_isThetaStructure`](../ThetaModuli/FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-02aee4d4) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`eventually_span_coordSection`](../../General/Geometry/SerreTheorem.lean/13-eventually_span_coordSection.md#frag-07875dc9) · `src/Lib/General/Geometry/SerreTheorem.lean`
-- [`New.ThetaObject.TorusModel.sum_pullSections_translation_mem_map_span`](../IntegralModel/UniversalFamily.lean/07-New.ThetaObject.TorusModel.sum_pullSections_translation_mem_.md#frag-1b047dc5) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`IsTranslationLift.mul`](17-IsTranslationLift.mul.md#frag-751b55f3)
+- [`IsTranslationLift.pow`](18-IsTranslationLift.pow.md#frag-07e8e453)
+- [`exists_isTranslationLift_iff`](19-exists_isTranslationLift_iff.md#frag-2d6faf32)
+- [`IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift`](23-IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift.md#frag-3be81919)
+- [`FullLevelStructure`](../ThetaModuli/ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`FullLevelStructure.exists_isTranslationLift`](../ThetaModuli/ThetaFamilyRigidity.lean/25-FullLevelStructure.exists_isTranslationLift.md#frag-67ebecbd) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`exists_isTranslationLift_of_mem_dualLattice`](../Uniformisation/TorusModel.lean/11-exists_isTranslationLift_of_mem_dualLattice.md#frag-4906e436) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`exists_isTranslationLift_of_dualLattice`](../Uniformisation/TorusModel.lean/12-exists_isTranslationLift_of_dualLattice.md#frag-5e92ed85) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`eventually_span_coordSection`](../../General/Geometry/SerreTheorem.lean/13-eventually_span_coordSection.md#frag-d43fd4d8) · `src/Lib/General/Geometry/SerreTheorem.lean`
 - [`thetaEval_coordSection`](../ArcExtension.lean/09-thetaEval_coordSection.md#frag-2100faf3) · `src/Lib/Shimura/ArcExtension.lean`
 - [`New.ThetaObject.TorusModel.mem_map_span_of_periodic`](../IntegralModel/UniversalFamily.lean/06-New.ThetaObject.TorusModel.mem_map_span_of_periodic.md#frag-296c3654) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`HasSpanningCoords`](../ThetaModuli/ThetaFamilyRigidity.lean/27-HasSpanningCoords-and-1-more.md#frag-3247ebfa) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`New.ThetaObject.TorusModel.sum_pullSections_translation_mem_map_span`](../IntegralModel/UniversalFamily.lean/07-New.ThetaObject.TorusModel.sum_pullSections_translation_mem_.md#frag-1b047dc5) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp_eq`](../IntegralModel/UniversalFamily.lean/10-New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp.md#frag-b62d6451) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`coordSection_val`](04-coordSection_val-and-1-more.md#frag-75e6ecfd)
 - [`pullSections_coordSection`](13-pullSections_coordSection.md#frag-78b65753)
-- [`New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp_eq`](../IntegralModel/UniversalFamily.lean/10-New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp.md#frag-b62d6451) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`Variety.exists_isThetaStructure`](../ThetaModuli/FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-02aee4d4) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`HasSpanningCoords`](../ThetaModuli/ThetaFamilyRigidity.lean/27-HasSpanningCoords-and-1-more.md#frag-3247ebfa) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 <!-- /frag:links -->
 
 <a id="frag-8dead5ab"></a>

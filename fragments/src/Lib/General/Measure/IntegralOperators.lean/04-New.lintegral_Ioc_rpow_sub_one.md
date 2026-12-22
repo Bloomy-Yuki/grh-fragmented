@@ -45,7 +45,7 @@ content_hash: 06ed247cfc83
 ## 1 · `New.lintegral_Ioc_rpow_sub_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=821c3f486ecd noted=821c3f486ecd -->

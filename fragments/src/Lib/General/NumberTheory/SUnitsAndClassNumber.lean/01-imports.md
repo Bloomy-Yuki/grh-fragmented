@@ -35,16 +35,16 @@ content_hash: 32ae15c3b4d7
 <!-- frag:links -->
 **Source:** [`src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean` L2–3](../../../../../../src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean#L2-L3) · **File overview:** [SUnitsAndClassNumber.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/CM/Sigma/Basic.lean`](../../../CM/Sigma/Basic.lean/README.md)
+- [`src/Lib/ClassField/Places/Ideles.lean`](../../../ClassField/Places/Ideles.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-14b50e2e"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4114eedb95d4 noted=4114eedb95d4 -->
@@ -56,10 +56,7 @@ import Lib.ClassField.Places.Ideles
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <!-- frag:nav -->

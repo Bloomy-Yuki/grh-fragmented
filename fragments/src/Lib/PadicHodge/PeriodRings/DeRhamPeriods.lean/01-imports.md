@@ -37,15 +37,15 @@ content_hash: 9124bebf0240
 
 **Depends on:**
 - [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/ClassField/Places/DecompositionCyclotomic.lean`](../../../ClassField/Places/DecompositionCyclotomic.lean/README.md)
+- [`src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`](../CrystallineRings.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-97265c97"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=979fb66d2999 noted=979fb66d2999 -->
@@ -57,10 +57,7 @@ import Lib.PadicHodge.PeriodRings.CrystallineRings
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-680e86ae"></a>

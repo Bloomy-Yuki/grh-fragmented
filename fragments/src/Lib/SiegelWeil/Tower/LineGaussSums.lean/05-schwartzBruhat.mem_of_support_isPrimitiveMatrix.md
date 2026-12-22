@@ -49,7 +49,7 @@ content_hash: 2332038cc3f5
 ## 1 · `schwartzBruhat.mem_of_support_isPrimitiveMatrix` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=59096681e524 noted=59096681e524 -->

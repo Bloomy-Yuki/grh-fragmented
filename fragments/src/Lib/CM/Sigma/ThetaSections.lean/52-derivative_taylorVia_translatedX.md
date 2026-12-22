@@ -43,19 +43,19 @@ content_hash: 7ff9562d27c4
 - [`derivative_taylorVia`](50-constantCoeff_taylorVia-and-3-more.md#frag-13bfd03a)
 
 **Used by:**
-- [`pderiv_translatedX_subst_linearSeries`](../../Integrality/LogTheta.lean/34-pderiv_translatedX_subst_linearSeries.md#frag-0ed0f77b) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`map_taylorAtZero_translatedX_and_translatedY`](../../ConjugateCurve.lean/03-map_taylorAtZero_translatedX_and_translatedY.md#frag-b14a34fc) · `src/Lib/CM/ConjugateCurve.lean`
 - [`X_sq_dvd_taylorVia_translatedX`](../../Integrality/LogTheta.lean/14-X_sq_dvd_taylorVia_translatedX.md#frag-34e315d2) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`coeff_two_taylorVia_translatedX`](../../Integrality/LogTheta.lean/15-coeff_two_taylorVia_translatedX.md#frag-7f64b0fe) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`map_taylorAtZero_translatedX_and_translatedY`](../../ConjugateCurve.lean/03-map_taylorAtZero_translatedX_and_translatedY.md#frag-b14a34fc) · `src/Lib/CM/ConjugateCurve.lean`
-- [`derivative_derivative_taylorVia_translatedX`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/14-derivative_derivative_taylorVia_translatedX.md#frag-b9c68712) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`pderiv_translatedX_subst_linearSeries`](../../Integrality/LogTheta.lean/34-pderiv_translatedX_subst_linearSeries.md#frag-0ed0f77b) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`derivative_taylorVia_translatedX_sq`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/13-derivative_taylorVia_translatedX_sq.md#frag-ceadc461) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`derivative_derivative_taylorVia_translatedX`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/14-derivative_derivative_taylorVia_translatedX.md#frag-b9c68712) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 <!-- /frag:links -->
 
 <a id="frag-8e7d4008"></a>
 ## 1 · `derivative_taylorVia_translatedX` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cad0c1dbf88f noted=cad0c1dbf88f -->

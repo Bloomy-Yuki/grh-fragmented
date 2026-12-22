@@ -35,7 +35,7 @@
 | 23 | [`IsInfinitesimal.nsmul_eq_zero`](23-IsInfinitesimal.nsmul_eq_zero.md) | lemma | 556–566 | — | — | ⬜ | *not described yet* |
 | 24 | [`New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero`](24-New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero.md) | lemma | 569–620 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PointsOfProperSchemes.lean](../../../General/Geometry/PointsOfProperSchemes.lean/README.md)
+**Uses files:** [`src/Lib/General/Geometry/PointsOfProperSchemes.lean`](../../../General/Geometry/PointsOfProperSchemes.lean/README.md)
 
-**Used by files:** [ThetaFamilyRigidity.lean](../../ThetaModuli/ThetaFamilyRigidity.lean/README.md) · [HolomorphicFamilies.lean](../../Uniformisation/HolomorphicFamilies.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`](../../ThetaModuli/ThetaFamilyRigidity.lean/README.md) · [`src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`](../../Uniformisation/HolomorphicFamilies.lean/README.md)
 <!-- /frag:index -->

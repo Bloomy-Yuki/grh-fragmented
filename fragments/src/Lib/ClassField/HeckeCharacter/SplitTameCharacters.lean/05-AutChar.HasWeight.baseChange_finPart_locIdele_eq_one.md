@@ -51,7 +51,7 @@ content_hash: a34259436014
 ## 1 · `AutChar.HasWeight.baseChange_finPart_locIdele_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fddd01d4a4e8 noted=fddd01d4a4e8 -->

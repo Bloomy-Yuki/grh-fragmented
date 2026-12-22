@@ -37,15 +37,15 @@ content_hash: a370ae65eefd
 
 **Depends on:**
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Weil/Construction/CanonicalTheta.lean`](../../Construction/CanonicalTheta.lean/README.md)
+- [`src/Lib/Weil/DualPair/WeilAction.lean`](../WeilAction.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-1a1ccf53"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a14719c70405 noted=a14719c70405 -->
@@ -57,10 +57,7 @@ import Lib.Weil.DualPair.WeilAction
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-2733ba3f"></a>

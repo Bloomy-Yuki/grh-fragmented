@@ -79,8 +79,8 @@ content_hash: cdc0eacde76a
 - [`modKernel_mul_stdLevel_right`](../../../../Lib/Weil/DualPair/KernelLaws.lean/11-modKernel_mul_stdLevel_right.md#frag-c9ef8aa9) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 
 **Used by:**
-- [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-2552c71f)
 - [`stdClassSum_period_eq_zero`](13-stdClassSum_period_eq_zero.md#frag-db9e39b2)
+- [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-2552c71f)
 <!-- /frag:links -->
 
 <a id="frag-d76b5a65"></a>

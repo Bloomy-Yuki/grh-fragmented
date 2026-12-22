@@ -43,7 +43,7 @@
 | 31 | [`norm_logMinorRemainder_le`](31-norm_logMinorRemainder_le.md) | lemma | 573–604 | — | — | ⬜ | *not described yet* |
 | 32 | [`exists_det_one_add_proj_mul_eq_exp`](32-exists_det_one_add_proj_mul_eq_exp.md) | theorem | 607–642 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MatricesNearIdentity.lean](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/README.md)
+**Uses files:** [`src/Lib/General/LinearAlgebra/MatricesNearIdentity.lean`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/README.md)
 
-**Used by files:** [OneMinor.lean](../OneMinor.lean/README.md)
+**Used by files:** [`src/New/Appendix/DiscreteSeries/OneMinor.lean`](../OneMinor.lean/README.md)
 <!-- /frag:index -->

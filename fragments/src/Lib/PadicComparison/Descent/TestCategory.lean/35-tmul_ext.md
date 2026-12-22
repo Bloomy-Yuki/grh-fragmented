@@ -38,19 +38,19 @@ content_hash: 083088c13591
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`wittLocConstCancelIso`](../../Primitive/Periods.lean/08-wittLocConstCancelIso.md#frag-1074f3cc) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`finite_and_primitive_comparison`](../../Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-27fb3d60) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 - [`exists_tensor_twist`](../../CrystallineFrobenius.lean/07-exists_tensor_twist.md#frag-3825d6a6) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d1f4ab1a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`exists_periodAlg_iso_genericAlg`](../../HodgeTate/GenericFibre.lean/24-exists_periodAlg_iso_genericAlg.md#frag-f561851e) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`finite_and_primitive_comparison`](../../Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-27fb3d60) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d1f4ab1a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`nonempty_completion_wittOfMaxIdeal_iso`](../../Primitive/PeriodCoefficients.lean/12-nonempty_completion_wittOfMaxIdeal_iso.md#frag-f8b63b6b) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`wittLocConstCancelIso`](../../Primitive/Periods.lean/08-wittLocConstCancelIso.md#frag-1074f3cc) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 <!-- /frag:links -->
 
 <a id="frag-bdfc6aa6"></a>
 ## 1 · `tmul_ext` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1d5e92f5d3ea noted=1d5e92f5d3ea -->

@@ -38,11 +38,11 @@ content_hash: 1a734361094d
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`flenstedJensen_corner_mul_mul_corner`](22-flenstedJensen_corner_mul_mul_corner.md#frag-175c127b)
-- [`eventually_exists_eq_corner_mul_mul_corner`](16-eventually_exists_eq_corner_mul_mul_corner.md#frag-5fde0b5c)
+- [`IsInCornerBlock.mul_mul`](11-IsInCornerBlock.mul_mul.md#frag-bbe720ea)
 - [`IsInCornerBlock.conj_sub_one`](12-IsInCornerBlock.conj_sub_one.md#frag-62048dfe)
 - [`IsInCornerBlock.isBorelMatrix_and_diagChar_eq_one`](13-IsInCornerBlock.isBorelMatrix_and_diagChar_eq_one.md#frag-a598818a)
-- [`IsInCornerBlock.mul_mul`](11-IsInCornerBlock.mul_mul.md#frag-bbe720ea)
+- [`eventually_exists_eq_corner_mul_mul_corner`](16-eventually_exists_eq_corner_mul_mul_corner.md#frag-a220fec5)
+- [`flenstedJensen_corner_mul_mul_corner`](22-flenstedJensen_corner_mul_mul_corner.md#frag-175c127b)
 - [`dsCoeff_eq_holMinors_lowestKType`](24-dsCoeff_eq_holMinors_lowestKType.md#frag-f1267663)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 1a734361094d
 ## 1 · `IsInCornerBlock` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e32b1f146ba2 noted=e32b1f146ba2 -->

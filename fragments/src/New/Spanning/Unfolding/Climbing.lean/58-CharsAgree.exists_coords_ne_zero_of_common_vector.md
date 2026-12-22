@@ -53,8 +53,8 @@ content_hash: 2238d28ad6ac
 **Used by:**
 - [`CharsAgree.leadingMinor_ne_zero`](59-CharsAgree.leadingMinor_ne_zero.md#frag-092292f5)
 - [`CharsAgree.exists_hasCellRank`](60-CharsAgree.exists_hasCellRank.md#frag-2cadd034)
-- [`CharsAgree.disjoint_flagSpan_coe`](../TermStructure.lean/44-CharsAgree.disjoint_flagSpan_coe.md#frag-3823e4bb) · `src/New/Spanning/Unfolding/TermStructure.lean`
 - [`CharsAgree.disjoint_flagSpan_one`](../TermStructure.lean/43-CharsAgree.disjoint_flagSpan_one.md#frag-3efa9eb2) · `src/New/Spanning/Unfolding/TermStructure.lean`
+- [`CharsAgree.disjoint_flagSpan_coe`](../TermStructure.lean/44-CharsAgree.disjoint_flagSpan_coe.md#frag-3823e4bb) · `src/New/Spanning/Unfolding/TermStructure.lean`
 <!-- /frag:links -->
 
 <a id="frag-95a9ae49"></a>

@@ -42,15 +42,15 @@ content_hash: 74dff2aa98da
 - [`embedH`](../Basic.lean/18-embedH.md#frag-b2b28ba4) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`lintegral_gramSection_le`](../../../../New/Spanning/Bessel/MeanValue.lean/25-lintegral_gramSection_le.md#frag-0220933e) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`lintegral_fixerHaar`, `lintegral_fixerHaar_eq_unipotentOf`](../../../../New/Spanning/Bessel/MeanValue.lean/02-lintegral_fixerHaar-and-1-more.md#frag-1ee868d5) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram`](../../../../New/Spanning/Bessel/MeanValue.lean/13-lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram.md#frag-3bbcf851) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`New.RealPlace.lintegral_lintegral_gramSection_le`](../../../../New/Spanning/Bessel/SobolevBound.lean/09-New.RealPlace.lintegral_lintegral_gramSection_le.md#frag-78c0acc0) · `src/New/Spanning/Bessel/SobolevBound.lean`
-- [`lintegral_eq_dualFrameOfGram_mul`](../../../../New/Spanning/Bessel/MeanValue.lean/14-lintegral_eq_dualFrameOfGram_mul.md#frag-86390000) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`lintegral_fixerHaar_eq_inv`](../../../../New/Spanning/Bessel/MeanValue.lean/03-lintegral_fixerHaar_eq_inv.md#frag-a54b8c2b) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`_root_.New.LeGramFibre.mconv_fixerHaar_le`](11-_root_.New.LeGramFibre.mconv_fixerHaar_le.md#frag-ae2e32f5)
-- [`leGramFibre_gramSectionMeasure`](../../../../New/Spanning/Bessel/MeanValue.lean/24-leGramFibre_gramSectionMeasure.md#frag-da1ecb17) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`lintegral_fixerHaar`, `lintegral_fixerHaar_eq_unipotentOf`](../../../../New/Spanning/Bessel/MeanValue.lean/02-lintegral_fixerHaar-and-1-more.md#frag-1ee868d5) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`lintegral_fixerHaar_eq_inv`](../../../../New/Spanning/Bessel/MeanValue.lean/03-lintegral_fixerHaar_eq_inv.md#frag-a54b8c2b) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram`](../../../../New/Spanning/Bessel/MeanValue.lean/13-lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram.md#frag-3bbcf851) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`lintegral_eq_dualFrameOfGram_mul`](../../../../New/Spanning/Bessel/MeanValue.lean/14-lintegral_eq_dualFrameOfGram_mul.md#frag-86390000) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`gramSectionMeasure`](../../../../New/Spanning/Bessel/MeanValue.lean/19-gramSectionMeasure-and-1-more.md#frag-db8f0140) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`leGramFibre_gramSectionMeasure`](../../../../New/Spanning/Bessel/MeanValue.lean/24-leGramFibre_gramSectionMeasure.md#frag-da1ecb17) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`lintegral_gramSection_le`](../../../../New/Spanning/Bessel/MeanValue.lean/25-lintegral_gramSection_le.md#frag-b387a2d8) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`New.RealPlace.lintegral_lintegral_gramSection_le`](../../../../New/Spanning/Bessel/SobolevBound.lean/09-New.RealPlace.lintegral_lintegral_gramSection_le.md#frag-78c0acc0) · `src/New/Spanning/Bessel/SobolevBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-0fa21637"></a>

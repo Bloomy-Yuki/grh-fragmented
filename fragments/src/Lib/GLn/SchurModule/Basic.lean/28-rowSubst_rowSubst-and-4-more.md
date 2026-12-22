@@ -46,25 +46,25 @@ content_hash: 8196ca3c9fb9
 - [`jet_eq_sum`, `jet_monomial`](08-GL.genericMatrixAt_map_evalMatrix-and-2-more.md#frag-471b6142)
 
 **Used by:**
-- [`rowSubst_weylKernel_permArray`](../WeylKernel.lean/16-rowSubst_weylKernel_permArray.md#frag-122af0c5) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
-- [`fockPairing_weylKernel_permArray_self`](../GramMatrix.lean/03-fockPairing_weylKernel_permArray_self.md#frag-37faa84a) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`GL.schur_conjTranspose_weylGram_schur`](../SchurNorm.lean/02-GL.schur_conjTranspose_weylGram_schur.md#frag-3a75c3ea) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
-- [`New.mem_uniformClosure_weylRep_coeff`](../../../GaloisRep/WeightCongruence.lean/10-New.mem_uniformClosure_weylRep_coeff.md#frag-4eaa9783) · `src/Lib/GaloisRep/WeightCongruence.lean`
-- [`toPoly_schur`](../WeylKernel.lean/27-toPoly_schur.md#frag-9970db4d) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 - [`branchKernel_blockScalar`](../../Branching/IntegralMap.lean/07-branchKernel_blockScalar.md#frag-dc19b979) · `src/Lib/GLn/Branching/IntegralMap.lean`
+- [`fockPairing_weylKernel_permArray_self`](../GramMatrix.lean/03-fockPairing_weylKernel_permArray_self.md#frag-37faa84a) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 - [`schur_mul_left`](../SchurMatrix.lean/24-schur_mul_left.md#frag-ed62e48f) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 - [`schur_mul_right`](../SchurMatrix.lean/25-schur_mul_right.md#frag-edc0c76d) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
-- [`span_fillingPoly`](../TensorModel.lean/16-span_fillingPoly.md#frag-65fb0334) · `src/Lib/GLn/SchurModule/TensorModel.lean`
+- [`GL.schur_conjTranspose_weylGram_schur`](../SchurNorm.lean/02-GL.schur_conjTranspose_weylGram_schur.md#frag-3a75c3ea) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
+- [`rowSubst_weylKernel_permArray`](../WeylKernel.lean/16-rowSubst_weylKernel_permArray.md#frag-122af0c5) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`toPoly_schur`](../WeylKernel.lean/27-toPoly_schur.md#frag-9970db4d) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`New.mem_uniformClosure_weylRep_coeff`](../../../GaloisRep/WeightCongruence.lean/10-New.mem_uniformClosure_weylRep_coeff.md#frag-4eaa9783) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [`nabla_le_span_nablaBasis_mul_detPow`](../SchurMatrix.lean/10-nabla_le_span_nablaBasis_mul_detPow.md#frag-b77b4717) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
+- [`span_fillingPoly`](../TensorModel.lean/16-span_fillingPoly.md#frag-65fb0334) · `src/Lib/GLn/SchurModule/TensorModel.lean`
 - [`fockPairing_star_self_pos`](31-fockPairing_star_self_pos.md#frag-48b3810f)
+- [`instance : NormedAddCommGroup (MvPolynomial ι ℂ)`](../../../DiscreteSeries/Theta/FockDualPair.lean/32-instance-NormedAddCommGroup-MvPolynomial-C.md#frag-bddda712) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`inner_X_mul`](../../../DiscreteSeries/Theta/FockDualPair.lean/34-inner_X_mul.md#frag-7f657b55) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`exists_toPoly_eq_sum_multinomialMonomial`](../GramMatrix.lean/12-exists_toPoly_eq_sum_multinomialMonomial.md#frag-815e3259) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`instance : NormedAddCommGroup (MvPolynomial ι ℂ)`](../../../DiscreteSeries/Theta/FockDualPair.lean/32-instance-NormedAddCommGroup-MvPolynomial-C.md#frag-bddda712) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`prod_factorial_mul_coeff_linSubst`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/05-prod_factorial_mul_coeff_linSubst.md#frag-edbcfc71) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
 - [`map_fockPairing`](29-map_fockPairing.md#frag-44a63e2a)
-- [`norm_schurJet_jetSeries_le_of_charges`](../../../../New/Derivatives/Vacuum/Divisibility.lean/07-norm_schurJet_jetSeries_le_of_charges.md#frag-6b0f481b) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`norm_jet_jetSeries_le_one`](../../../../New/Derivatives/Vacuum/Divisibility.lean/02-norm_jet_jetSeries_le_one.md#frag-92fc07ad) · `src/New/Derivatives/Vacuum/Divisibility.lean`
 - [`map_schurJet`](../../../Weil/CompactLift/ThetaKernelDefs.lean/13-dotProduct_schurJet_mulVec-and-2-more.md#frag-c25c03fc) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
+- [`norm_jet_jetSeries_le_one`](../../../../New/Derivatives/Vacuum/Divisibility.lean/02-norm_jet_jetSeries_le_one.md#frag-92fc07ad) · `src/New/Derivatives/Vacuum/Divisibility.lean`
+- [`norm_schurJet_jetSeries_le_of_charges`](../../../../New/Derivatives/Vacuum/Divisibility.lean/07-norm_schurJet_jetSeries_le_of_charges.md#frag-6b0f481b) · `src/New/Derivatives/Vacuum/Divisibility.lean`
 - [`Parameters.map_jet_eq_integral`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/22-Parameters.map_jet_eq_integral.md#frag-d0c55b1f) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 

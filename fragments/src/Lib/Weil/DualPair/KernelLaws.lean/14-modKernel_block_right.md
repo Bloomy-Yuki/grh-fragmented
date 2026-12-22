@@ -55,8 +55,8 @@ content_hash: 4e375a13d9b5
 - [`theta_boxProd_target`](../FiniteAction.lean/16-homSigns_sum_source-and-2-more.md#frag-9adb9222) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 
 **Used by:**
-- [`Rows.modKernelStdSpace_block`](26-Rows.modKernelStdSpace_block.md#frag-4f4aac7d)
 - [`modKernel_sum_right`](15-modKernel_sum_right.md#frag-fd14761c)
+- [`Rows.modKernelStdSpace_block`](26-Rows.modKernelStdSpace_block.md#frag-4f4aac7d)
 <!-- /frag:links -->
 
 <a id="frag-d542e46a"></a>

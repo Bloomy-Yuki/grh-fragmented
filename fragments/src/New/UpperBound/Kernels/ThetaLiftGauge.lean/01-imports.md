@@ -41,15 +41,16 @@ content_hash: b14b6e3a028e
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`Kernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Weil/DualPair/KernelLaws.lean`](../../../../Lib/Weil/DualPair/KernelLaws.lean/README.md)
+- [`src/New/Derivatives/Vacuum/Divisibility.lean`](../../../Derivatives/Vacuum/Divisibility.lean/README.md)
+- [`src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`](../JetConjugatesAndBounds.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-731ba9c2"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e37176e59dde noted=e37176e59dde -->
@@ -62,10 +63,7 @@ import New.UpperBound.Kernels.JetConjugatesAndBounds
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-6cd17220"></a>

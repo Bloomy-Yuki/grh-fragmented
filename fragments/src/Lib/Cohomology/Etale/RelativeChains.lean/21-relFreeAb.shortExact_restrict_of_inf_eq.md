@@ -49,7 +49,7 @@ content_hash: 3a824ec47950
 ## 1 · `relFreeAb.shortExact_restrict_of_inf_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b539ab28dcce noted=b539ab28dcce -->

@@ -44,36 +44,36 @@ content_hash: acadd4b113b6
 - [`vacuumCoeff`, `cosetRep`](03-vacuumCoeff-and-1-more.md#frag-063b1d90)
 
 **Used by:**
-- [`IsSharp.petersson_lift_eq_integral`](../../RallisInner/SharpData.lean/11-IsSharp.petersson_lift_eq_integral.md#frag-0a45b5fa) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`isAutomorphic_rallisSeries`](../RallisSeries.lean/12-isAutomorphic_rallisSeries.md#frag-1233648b) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
-- [`tendstoUniformly_rallisSeries`](../RallisSeries.lean/04-tendstoUniformly_rallisSeries.md#frag-1247cc55) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
-- [`eq_zero_of_rallisSeries_eq_zero_of_tsum_le`](../RallisSeries.lean/17-eq_zero_of_rallisSeries_eq_zero_of_tsum_le.md#frag-1ac4b19c) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
-- [`exists_form_eq_rallisSeries`](../RallisSeries.lean/14-exists_form_eq_rallisSeries.md#frag-1c569a65) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
-- [`realConv_rallisSeries`](../RallisSeries.lean/10-realConv_rallisSeries.md#frag-1ef7b7a5) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
-- [`hasSum_integral_mul_rallisSeries`](../RallisSeries.lean/09-hasSum_integral_mul_rallisSeries.md#frag-250028b3) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
-- [`eq_zero_of_rallisSeries_eq_zero`](../RallisSeries.lean/19-eq_zero_of_rallisSeries_eq_zero.md#frag-2e5299cc) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
-- [`isForm_rallisSeries`](../RallisSeries.lean/13-isForm_rallisSeries.md#frag-3fc5b1a2) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
-- [`rallisSeries_const`](../RallisSeries.lean/21-rallisSeries_const-and-2-more.md#frag-55e93fa8) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
-- [`liftSeries`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/33-rallisTerm-and-1-more.md#frag-6811fcb6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`IsSharp.petersson_lift_eq_integral`](../../RallisInner/SharpData.lean/11-IsSharp.petersson_lift_eq_integral.md#frag-cfb8986d) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`realConv_eq_zero_of_lift_eq_zero`](../../RallisInner/SharpData.lean/12-realConv_eq_zero_of_lift_eq_zero.md#frag-7171c42d) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`vacuumSum_union`](../RallisSeries.lean/24-vacuumSum_union.md#frag-758e5b80) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
-- [`exists_petersson_formLift_eq_rallisSeries`](../../RallisInner/SharpData.lean/13-exists_petersson_formLift_eq_rallisSeries.md#frag-810867fa) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`rallisSeries_union`](../RallisSeries.lean/15-rallisSeries_union.md#frag-837d2eac) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`exists_petersson_formLift_eq_rallisSeries`](../../RallisInner/SharpData.lean/13-exists_petersson_formLift_eq_rallisSeries.md#frag-f3b41e25) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`rallis_inner_product_cosetTerm`](../../RallisInner/SharpData.lean/14-rallis_inner_product_cosetTerm.md#frag-f2f1d5d4) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`tendstoUniformly_rallisSeries`](../RallisSeries.lean/04-tendstoUniformly_rallisSeries.md#frag-1247cc55) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`norm_rallisSeries_le`, `continuous_rallisSeries`, `rallisSeries_comp_mul_left`](../RallisSeries.lean/05-norm_rallisSeries_le-and-2-more.md#frag-f91f267f) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
 - [`rallisSeries_comp_mul_right`](../RallisSeries.lean/06-rallisSeries_comp_mul_right.md#frag-9120aa35) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
 - [`rallisSeries_mul_of_mem_localLevel`](../RallisSeries.lean/07-rallisSeries_mul_of_mem_localLevel.md#frag-a0ecfa9a) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
-- [`hasSum_petersson_rallisSeries`](../RallisSeries.lean/11-hasSum_petersson_rallisSeries.md#frag-a11b8e57) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
-- [`LValueData.inner_thetaLift_constForm_self`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/22-LValueData.inner_thetaLift_constForm_self.md#frag-a838e3ce) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`continuous_rallisSeries`, `rallisSeries_comp_mul_left`, `norm_rallisSeries_le`](../RallisSeries.lean/05-norm_rallisSeries_le-and-2-more.md#frag-a8e00c41) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
-- [`hasLevel_rallisSeries_of_disjoint`](../RallisSeries.lean/18-hasLevel_rallisSeries_of_disjoint.md#frag-b7000006) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
 - [`hasLevel_rallisSeries`](../RallisSeries.lean/08-hasLevel_rallisSeries.md#frag-d8774748) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
-- [`rallis_inner_product_cosetTerm`](../../RallisInner/SharpData.lean/14-rallis_inner_product_cosetTerm.md#frag-f2f1d5d4) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`hasSum_integral_mul_rallisSeries`](../RallisSeries.lean/09-hasSum_integral_mul_rallisSeries.md#frag-4775eeee) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`realConv_rallisSeries`](../RallisSeries.lean/10-realConv_rallisSeries.md#frag-6f1c6ca1) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`hasSum_petersson_rallisSeries`](../RallisSeries.lean/11-hasSum_petersson_rallisSeries.md#frag-a11b8e57) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`isAutomorphic_rallisSeries`](../RallisSeries.lean/12-isAutomorphic_rallisSeries.md#frag-1233648b) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`isForm_rallisSeries`](../RallisSeries.lean/13-isForm_rallisSeries.md#frag-3fc5b1a2) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`exists_form_eq_rallisSeries`](../RallisSeries.lean/14-exists_form_eq_rallisSeries.md#frag-1c569a65) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`rallisSeries_union`](../RallisSeries.lean/15-rallisSeries_union.md#frag-837d2eac) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`eq_zero_of_rallisSeries_eq_zero_of_tsum_le`](../RallisSeries.lean/17-eq_zero_of_rallisSeries_eq_zero_of_tsum_le.md#frag-1ac4b19c) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`hasLevel_rallisSeries_of_disjoint`](../RallisSeries.lean/18-hasLevel_rallisSeries_of_disjoint.md#frag-b7000006) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`eq_zero_of_rallisSeries_eq_zero`](../RallisSeries.lean/19-eq_zero_of_rallisSeries_eq_zero.md#frag-2e5299cc) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`rallisSeries_const`](../RallisSeries.lean/21-rallisSeries_const-and-2-more.md#frag-55e93fa8) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`vacuumSum_union`](../RallisSeries.lean/24-vacuumSum_union.md#frag-758e5b80) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`liftSeries`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/33-rallisTerm-and-1-more.md#frag-6811fcb6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`LValueData.inner_thetaLift_constForm_self`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/22-LValueData.inner_thetaLift_constForm_self.md#frag-a838e3ce) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 <!-- /frag:links -->
 
 <a id="frag-b169a956"></a>
 ## 1 · `rallisSeries` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4e0d702296a1 noted=4e0d702296a1 -->

@@ -43,10 +43,10 @@ content_hash: 9b9eef51dd4c
 - [`sum_moebius_simClassOf_endOnSub`](03-moebius_mul_constOne-and-1-more.md#frag-39d51037)
 
 **Used by:**
-- [`rankInner_greenCuspidal_mulMoebius`](20-rankInner_greenCuspidal_mulMoebius.md#frag-238a98ab)
-- [`rankInner_greenTau`](../TauFunctions.lean/26-rankInner_greenTau.md#frag-a73b3447) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`greenCuspidal_simClassOf_eq_mul`](13-greenCuspidal_simClassOf_eq_mul.md#frag-b1e39c0b)
+- [`rankInner_greenCuspidal_mulMoebius`](20-rankInner_greenCuspidal_mulMoebius.md#frag-238a98ab)
 - [`isCuspidal_greenTau`](../TauFunctions.lean/17-isCuspidal_greenTau.md#frag-dab225cb) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`rankInner_greenTau`](../TauFunctions.lean/26-rankInner_greenTau.md#frag-a73b3447) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 <!-- /frag:links -->
 
 <a id="frag-7b5bf6aa"></a>

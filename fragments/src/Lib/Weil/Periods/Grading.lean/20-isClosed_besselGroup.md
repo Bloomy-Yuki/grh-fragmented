@@ -48,7 +48,7 @@ content_hash: bacbe180717d
 ## 1 · `isClosed_besselGroup` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f36060419ea5 noted=f36060419ea5 -->

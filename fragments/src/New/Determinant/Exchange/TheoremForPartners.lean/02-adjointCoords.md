@@ -42,17 +42,17 @@ content_hash: 1fc8bf83ac34
 - [`star_normNegOne_mul_self`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/34-star_normNegOne_mul_self.md#frag-24614c66) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`exists_localDatum_adjointDatum_eq_smul`](08-exists_localDatum_adjointDatum_eq_smul.md#frag-1509437e)
 - [`adjointCoords_finEquiv_apply`](03-adjointCoords_finEquiv_apply.md#frag-17a60f13)
 - [`adjointDatum`](04-adjointDatum.md#frag-54302688)
 - [`IsSchwartzVector.adjointDatum`](05-IsSchwartzVector.adjointDatum.md#frag-a42c874b)
+- [`exists_localDatum_adjointDatum_eq_smul`](08-exists_localDatum_adjointDatum_eq_smul.md#frag-1509437e)
 <!-- /frag:links -->
 
 <a id="frag-09462ecb"></a>
 ## 1 · `adjointCoords` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ce05eabc5b5e noted=ce05eabc5b5e -->

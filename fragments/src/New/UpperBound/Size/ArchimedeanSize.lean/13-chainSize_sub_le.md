@@ -56,7 +56,7 @@ content_hash: 81b7a7a33d2f
 ## 1 · `chainSize_sub_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3841622b8539 noted=3841622b8539 -->

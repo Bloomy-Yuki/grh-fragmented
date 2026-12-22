@@ -52,7 +52,7 @@ content_hash: bf5794d9006a
 ## 1 · `vacuumCoeff_eq_one_of_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=61d79cb7f31a noted=61d79cb7f31a -->

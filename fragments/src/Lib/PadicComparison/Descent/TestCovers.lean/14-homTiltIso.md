@@ -53,19 +53,19 @@ content_hash: c10db81a7f2e
 - [`fontaineTheta_map_tiltMap`](../../../PadicHodge/PeriodRings/AxTheorem.lean/06-fontaineTheta_map_tiltMap.md#frag-60780d2b) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
-- [`PadicTest.isLine_compatibleRoots`](../../ToricTower.lean/31-PadicTest.isLine_compatibleRoots.md#frag-014d5e1c) · `src/Lib/PadicComparison/ToricTower.lean`
 - [`hasFlatBaseChange_freeAb_tiltPointsSum`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/17-hasFlatBaseChange_freeAb_tiltPointsSum.md#frag-278d9a95) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
 - [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`exists_faithfullyFlat_padicTest`](../AlmostDescent.lean/08-exists_faithfullyFlat_padicTest.md#frag-9d50262a) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`exists_isPointwiseSurjective_and_isAcyclicAt`](../AlmostDescent.lean/30-exists_isPointwiseSurjective_and_isAcyclicAt.md#frag-c7e22bc1) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`instance : tilt.Full`](15-instance-tilt.Full.md#frag-d07ee661)
+- [`PadicTest.isLine_compatibleRoots`](../../ToricTower.lean/31-PadicTest.isLine_compatibleRoots.md#frag-014d5e1c) · `src/Lib/PadicComparison/ToricTower.lean`
 <!-- /frag:links -->
 
 <a id="frag-9befbe34"></a>
 ## 1 · `homTiltIso` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d1a222db3ec2 noted=d1a222db3ec2 -->

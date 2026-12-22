@@ -40,26 +40,26 @@ content_hash: 65419781834b
 - [`IsModerate`, `height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-4d16fb57) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 
 **Used by:**
-- [`Space.periodPairing`](../../Seesaw.lean/21-Space.periodPairing.md#frag-10f7126c) · `src/Lib/Weil/Seesaw.lean`
-- [`integral_mul_lift_eq_integral_mul_lift_swap`](26-integral_mul_lift_eq_integral_mul_lift_swap.md#frag-1eb29e4e)
-- [`Exchange.integrable_mul_weight_mul_forms`](../../Seesaw.lean/25-Exchange.integrable_mul_weight_mul_forms.md#frag-2a5361b0) · `src/Lib/Weil/Seesaw.lean`
-- [`Exchange.seesaw_periods`](../../Seesaw.lean/28-Exchange.seesaw_periods.md#frag-530d2ac5) · `src/Lib/Weil/Seesaw.lean`
-- [`rowLineKernel`](../../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/09-rowLineKernel.md#frag-77565f44) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`Exchange.exists_continuousLinearMap_eq_integral_kernel_mul_forms`](../../Seesaw.lean/24-Exchange.exists_continuousLinearMap_eq_integral_kernel_mul_f.md#frag-7f28373c) · `src/Lib/Weil/Seesaw.lean`
-- [`subdiagWeight`](../../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/06-subdiagWeight.md#frag-a0d53fc0) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`Exchange.IsSeesawMatched`](../../Seesaw.lean/27-Exchange.IsSeesawMatched.md#frag-b90ab2bc) · `src/Lib/Weil/Seesaw.lean`
 - [`integrable_prod_weightFn`](25-integrable_prod_weightFn.md#frag-b91f7369)
-- [`Exchange.integrable_kernel_mul_forms`](../../Seesaw.lean/23-Exchange.integrable_kernel_mul_forms.md#frag-ca2b83fe) · `src/Lib/Weil/Seesaw.lean`
-- [`Exchange.integral_kernel_mul_forms_eq_integral_periodPairing`](../../Seesaw.lean/26-Exchange.integral_kernel_mul_forms_eq_integral_periodPairing.md#frag-d6078891) · `src/Lib/Weil/Seesaw.lean`
+- [`integral_mul_lift_eq_integral_mul_lift_swap`](26-integral_mul_lift_eq_integral_mul_lift_swap.md#frag-1eb29e4e)
 - [`Space.integrable_moderate_mul_forms`](../../Seesaw.lean/20-Space.integrable_moderate_mul_forms.md#frag-e67cb7ac) · `src/Lib/Weil/Seesaw.lean`
+- [`Space.periodPairing`](../../Seesaw.lean/21-Space.periodPairing.md#frag-10f7126c) · `src/Lib/Weil/Seesaw.lean`
+- [`Exchange.integrable_kernel_mul_forms`](../../Seesaw.lean/23-Exchange.integrable_kernel_mul_forms.md#frag-ca2b83fe) · `src/Lib/Weil/Seesaw.lean`
+- [`Exchange.exists_continuousLinearMap_eq_integral_kernel_mul_forms`](../../Seesaw.lean/24-Exchange.exists_continuousLinearMap_eq_integral_kernel_mul_f.md#frag-7f28373c) · `src/Lib/Weil/Seesaw.lean`
+- [`Exchange.integrable_mul_weight_mul_forms`](../../Seesaw.lean/25-Exchange.integrable_mul_weight_mul_forms.md#frag-2a5361b0) · `src/Lib/Weil/Seesaw.lean`
+- [`Exchange.integral_kernel_mul_forms_eq_integral_periodPairing`](../../Seesaw.lean/26-Exchange.integral_kernel_mul_forms_eq_integral_periodPairing.md#frag-d6078891) · `src/Lib/Weil/Seesaw.lean`
+- [`Exchange.IsSeesawMatched`](../../Seesaw.lean/27-Exchange.IsSeesawMatched.md#frag-b90ab2bc) · `src/Lib/Weil/Seesaw.lean`
+- [`Exchange.seesaw_periods`](../../Seesaw.lean/28-Exchange.seesaw_periods.md#frag-530d2ac5) · `src/Lib/Weil/Seesaw.lean`
+- [`subdiagWeight`](../../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/06-subdiagWeight.md#frag-a0d53fc0) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`columnLineKernel`](../../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/07-columnLineKernel.md#frag-ee76f454) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`rowLineKernel`](../../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/09-rowLineKernel.md#frag-77565f44) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 <!-- /frag:links -->
 
 <a id="frag-6ee2a14c"></a>
 ## 1 · `Space.ModerateWeight` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=093acaa416b6 noted=093acaa416b6 -->

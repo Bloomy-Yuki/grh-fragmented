@@ -49,12 +49,12 @@ content_hash: 519e16f65e0b
 
 **Used by:**
 - [`ellVal_add_le_of_addVal_le`](../../../../New/Congruences/FirstOrder/RibetElement.lean/06-ellVal_add_le_of_addVal_le.md#frag-2d177dc5) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`IsMainSummandLike.normLength_congruenceTerm_le`](../../../../New/Congruences/Selmer/MainSummands.lean/09-IsMainSummandLike.normLength_congruenceTerm_le.md#frag-60a68fe8) · `src/New/Congruences/Selmer/MainSummands.lean`
 - [`New.Selmer.normLength_dualDefect_le_of_noMultipleNear`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/18-New.Selmer.normLength_dualDefect_le_of_noMultipleNear.md#frag-cddab486) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`IsMainSummandLike.normLength_congruenceTerm_le`](../../../../New/Congruences/Selmer/MainSummands.lean/09-IsMainSummandLike.normLength_congruenceTerm_le.md#frag-60a68fe8) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`exists_length_le_loss_add_crystallineSelmerLength`](../../../../New/Congruences/FirstOrder/RibetElement.lean/09-exists_length_le_loss_add_crystallineSelmerLength.md#frag-eee8baea) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`exists_boundsSelmer_ellVal_eval_le`](../../../../New/Congruences/Selmer/Line.lean/15-exists_boundsSelmer_ellVal_eval_le.md#frag-a00ebb9a) · `src/New/Congruences/Selmer/Line.lean`
 - [`twistedLengthLe_pointChar`](../../../../New/Congruences/Selmer/Line.lean/16-twistedLengthLe_pointChar.md#frag-8d88b9e8) · `src/New/Congruences/Selmer/Line.lean`
 - [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-951cbcb4) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`exists_boundsSelmer_ellVal_eval_le`](../../../../New/Congruences/Selmer/Line.lean/15-exists_boundsSelmer_ellVal_eval_le.md#frag-a00ebb9a) · `src/New/Congruences/Selmer/Line.lean`
-- [`exists_length_le_loss_add_crystallineSelmerLength`](../../../../New/Congruences/FirstOrder/RibetElement.lean/09-exists_length_le_loss_add_crystallineSelmerLength.md#frag-eee8baea) · `src/New/Congruences/FirstOrder/RibetElement.lean`
 - [`eventually_length_shaOdd_le`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/03-oddClassBound_ne_zero-and-2-more.md#frag-ca5ad9d0) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`New.Selmer.eventually_exists_lettersReadThick`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/09-New.Selmer.eventually_exists_lettersReadThick.md#frag-cc8b33ea) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 <!-- /frag:links -->

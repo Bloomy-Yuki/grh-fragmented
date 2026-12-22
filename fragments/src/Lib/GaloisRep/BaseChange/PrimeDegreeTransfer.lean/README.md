@@ -39,7 +39,7 @@
 | 27 | [`exists_eigenvector_of_isTransferLevel`](27-exists_eigenvector_of_isTransferLevel.md) | lemma | 738–901 | — | — | ⬜ | *not described yet* |
 | 28 | [`exists_isWeakBaseChange_of_matching`](28-exists_isWeakBaseChange_of_matching.md) | lemma | 904–971 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CongruenceLevelMatching.lean](../CongruenceLevelMatching.lean/README.md) · [StepMatchingPairs.lean](../StepMatchingPairs.lean/README.md) · [TwistedTraceIdentity.lean](../TwistedTraceIdentity.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`](../CongruenceLevelMatching.lean/README.md) · [`src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`](../StepMatchingPairs.lean/README.md) · [`src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`](../TwistedTraceIdentity.lean/README.md)
 
-**Used by files:** [IwahoriEigenforms.lean](../IwahoriEigenforms.lean/README.md) · [ShintaniLift.lean](../ShintaniLift.lean/README.md) · [OddRank.lean](../../Main/OddRank.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`](../IwahoriEigenforms.lean/README.md) · [`src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`](../ShintaniLift.lean/README.md) · [`src/Lib/GaloisRep/Main/OddRank.lean`](../../Main/OddRank.lean/README.md)
 <!-- /frag:index -->

@@ -58,12 +58,12 @@ content_hash: 78d4c2c18fd8
 - [`mem_besselU`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
+- [`range_toPlaces_latticeStabilizer`](../../Frames/FixedLines.lean/08-range_toPlaces_latticeStabilizer.md#frag-5aca3187) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`isMulLeftInvariant_haar_inv`](19-isMulLeftInvariant_haar_inv.md#frag-e4a1f71e)
 - [`IsFillingData.exists_injective_mem_besselU_and_isIntegralOff`](../GlobalToLocal.lean/27-IsFillingData.exists_injective_mem_besselU_and_isIntegralOff.md#frag-01ed0471) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`IsFillingData.exists_scaledSiegelConst_eq_and_massRatio_le`](../SiegelTopBound.lean/11-IsFillingData.exists_scaledSiegelConst_eq_and_massRatio_le.md#frag-448585ad) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`extendedBesselChar_toPlaces_eq_reducedChar`](../../Unfolding/Moments.lean/31-extendedBesselChar_toPlaces_eq_reducedChar.md#frag-497d9700) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`range_toPlaces_latticeStabilizer`](../../Frames/FixedLines.lean/08-range_toPlaces_latticeStabilizer.md#frag-5aca3187) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`integral_extendedBesselChar_conj_eq`](../../Unfolding/Moments.lean/32-integral_extendedBesselChar_conj_eq.md#frag-d7d6de18) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`isMulLeftInvariant_haar_inv`](19-isMulLeftInvariant_haar_inv.md#frag-e4a1f71e)
 <!-- /frag:links -->
 
 <a id="frag-49862f3f"></a>

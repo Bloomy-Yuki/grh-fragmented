@@ -47,23 +47,23 @@ content_hash: 24f302d7d3c8
 - [`IsAppellHumbert.exp_mul_mem_thetaSpace`](25-IsAppellHumbert.exp_mul_mem_thetaSpace.md#frag-30d7329a)
 - [`IsAppellHumbert.thetaShift_mem`](28-IsAppellHumbert.thetaShift_mem.md#frag-94b20bff)
 - [`IsAppellHumbert.thetaShift_mem_of_mem_dualLattice`](29-IsAppellHumbert.thetaShift_mem_of_mem_dualLattice.md#frag-a2a0d6be)
-- [`continuous_uncurry_thetaShift`](../DimensionFormula.lean/08-continuous_uncurry_thetaShift.md#frag-0fad7d91) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
-- [`New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zero`](../DimensionFormula.lean/26-New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zer.md#frag-1671cd88) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`thetaSpace.mul`](31-thetaSpace.mul.md#frag-39277c0c)
-- [`IsAppellHumbert.apply_smul_of_nonpos`](40-IsAppellHumbert.apply_smul_of_nonpos.md#frag-86ef8900)
 - [`thetaSpace.pow`](32-thetaSpace.pow.md#frag-94332a8a)
-- [`differentiable_pairingMean`](../DimensionFormula.lean/12-differentiable_pairingMean.md#frag-b464faa2) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`IsAppellHumbert.isCompact_range_norm_thetaShift`](39-IsAppellHumbert.isCompact_range_norm_thetaShift.md#frag-c970149b)
+- [`IsAppellHumbert.apply_smul_of_nonpos`](40-IsAppellHumbert.apply_smul_of_nonpos.md#frag-86ef8900)
+- [`continuous_uncurry_thetaShift`](../DimensionFormula.lean/08-continuous_uncurry_thetaShift.md#frag-0fad7d91) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`differentiable_pairingMean`](../DimensionFormula.lean/12-differentiable_pairingMean.md#frag-b464faa2) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zero`](../DimensionFormula.lean/26-New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zer.md#frag-1671cd88) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`thetaShift_of_mem`](26-thetaShift_of_mem.md#frag-5ea013f8)
 - [`addSubgroupOf_dualLattice_nsmul_eq_range`](../../../CM/Sigma/Basic.lean/11-addSubgroupOf_dualLattice_nsmul_eq_range.md#frag-0c208c15) · `src/Lib/CM/Sigma/Basic.lean`
-- [`pow`](../../ThetaNormality/NormalGeneration.lean/14-pow.md#frag-21d23e7d) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`isCutOutAt_reduction`](../../ThetaNormality/RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-7b5c1387) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
-- [`normBall_pow`](../../ThetaNormality/NormalGeneration.lean/17-normBall_pow.md#frag-a54f86c3) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`exists_hom_of_hasThetaCoords`](../../ArcExtension.lean/21-exists_hom_of_hasThetaCoords.md#frag-d16ddadc) · `src/Lib/Shimura/ArcExtension.lean`
 - [`exists_mul_sigma_sq_eq_translatedX_mul_theta_sq`](../../../CM/Sigma/ThetaSections.lean/18-exists_mul_sigma_sq_eq_translatedX_mul_theta_sq.md#frag-da383108) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`exists_hom_of_hasThetaCoords`](../../ArcExtension.lean/21-exists_hom_of_hasThetaCoords.md#frag-d16ddadc) · `src/Lib/Shimura/ArcExtension.lean`
 - [`_root_.New.ThetaTori.hasMultiplicativeNorm_of_expanding`](../../GoodReduction/MultiplicativeNorm.lean/25-_root_.New.ThetaTori.hasMultiplicativeNorm_of_expanding.md#frag-ede4b46a) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean`](../DimensionFormula.lean/03-IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean.md#frag-76b20e4a) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`pow`](../../ThetaNormality/NormalGeneration.lean/14-pow.md#frag-21d23e7d) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`normBall_pow`](../../ThetaNormality/NormalGeneration.lean/17-normBall_pow.md#frag-a54f86c3) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`isCutOutAt_reduction`](../../ThetaNormality/RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-7b5c1387) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`IsAppellHumbert.thetaShift_thetaShift`](17-IsAppellHumbert.thetaShift_thetaShift.md#frag-c6fcb143)
+- [`IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean`](../DimensionFormula.lean/03-IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean.md#frag-76b20e4a) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-4a32871b"></a>

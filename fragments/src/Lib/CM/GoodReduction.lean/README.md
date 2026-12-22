@@ -53,7 +53,7 @@
 | 41 | [`norm_disc_eq_one`](41-norm_disc_eq_one.md) | lemma | 852–872 | — | — | ⬜ | *not described yet* |
 | 42 | [`norm_lt_one_of_eq_mul_add_mul`](42-norm_lt_one_of_eq_mul_add_mul.md) | lemma | 875–889 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ThetaSections.lean](../Sigma/ThetaSections.lean/README.md)
+**Uses files:** [`src/Lib/CM/Sigma/ThetaSections.lean`](../Sigma/ThetaSections.lean/README.md)
 
-**Used by files:** [ConjugateCurve.lean](../ConjugateCurve.lean/README.md) · [FiniteLattices.lean](../FiniteLattices.lean/README.md) · [TorsionValues.lean](../Integrality/TorsionValues.lean/README.md)
+**Used by files:** [`src/Lib/CM/ConjugateCurve.lean`](../ConjugateCurve.lean/README.md) · [`src/Lib/CM/FiniteLattices.lean`](../FiniteLattices.lean/README.md) · [`src/Lib/CM/Integrality/TorsionValues.lean`](../Integrality/TorsionValues.lean/README.md)
 <!-- /frag:index -->

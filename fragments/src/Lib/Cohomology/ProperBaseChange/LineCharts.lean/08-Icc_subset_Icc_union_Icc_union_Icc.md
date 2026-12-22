@@ -46,7 +46,7 @@ content_hash: 160534c669a5
 ## 1 · `Icc_subset_Icc_union_Icc_union_Icc` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=229bafd828ce noted=229bafd828ce -->

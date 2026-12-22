@@ -47,7 +47,7 @@ content_hash: adfe1bab9ee8
 ## 1 · `New.mem_rename_range_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=179cc4cf2731 noted=179cc4cf2731 -->

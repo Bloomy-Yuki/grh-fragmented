@@ -48,7 +48,7 @@ content_hash: 817c5305549c
 ## 1 · `le_order_subst_coupling_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0a41cfa04038 noted=0a41cfa04038 -->

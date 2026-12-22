@@ -41,18 +41,18 @@ content_hash: 37f26a6482fd
 - [`apply_eq_one_apply_of_mem_floorGroup`, `mem_unipotentBelow`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-4898efa9)
 
 **Used by:**
-- [`heisenbergMeasure_mconv_dirac`](../FloorMeasures.lean/46-heisenbergMeasure_mconv_dirac.md#frag-380e250f) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`existsUnique_prod_of_mem_unipotentBelow`](../FloorMeasures.lean/19-existsUnique_prod_of_mem_unipotentBelow.md#frag-5842cbae) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`unipotentBelow_induction`](../FloorMeasures.lean/15-unipotentBelow_induction.md#frag-7e3b867f) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`exists_eq_heisenbergElem_of_mem`](../FloorMeasures.lean/16-exists_eq_heisenbergElem_of_mem.md#frag-94b6b905) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`bijOn_mulVec_eStar`](../FloorMeasures.lean/17-bijOn_mulVec_eStar.md#frag-aac57632) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`existsUnique_prod_of_mem_unipotentBelow`](../FloorMeasures.lean/19-existsUnique_prod_of_mem_unipotentBelow.md#frag-5842cbae) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`heisenbergMeasure_mconv_dirac`](../FloorMeasures.lean/46-heisenbergMeasure_mconv_dirac.md#frag-380e250f) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 <!-- /frag:links -->
 
 <a id="frag-821bf1da"></a>
 ## 1 · `eq_one_of_mem_floorGroup_inf` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=54f5bdf34fec noted=54f5bdf34fec -->

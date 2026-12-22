@@ -49,15 +49,15 @@ content_hash: 3039af444d22
 - [`principalLevel_le_chosenLevel`](../../Objects/LiftChains.lean/28-range_chosenPlace-and-1-more.md#frag-cbd4cce3) · `src/New/UpperBound/Objects/LiftChains.lean`
 
 **Used by:**
-- [`scalarFin_scalingGenerator_mem_chosenLevel`](27-scalarFin_scalingGenerator_mem_maxCompactAt-and-1-more.md#frag-017c0b2a)
 - [`mem_levelX_of_mem_mirabolic`](../../Divisibility/SetupAtLevel.lean/10-mem_levelX_of_mem_mirabolic.md#frag-b5ade06b) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`scalarFin_scalingGenerator_mem_chosenLevel`](27-scalarFin_scalingGenerator_mem_maxCompactAt-and-1-more.md#frag-017c0b2a)
 <!-- /frag:links -->
 
 <a id="frag-4093f036"></a>
 ## 1 · `inf_supportedOn_le_chosenLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=29da1fd3c997 noted=29da1fd3c997 -->

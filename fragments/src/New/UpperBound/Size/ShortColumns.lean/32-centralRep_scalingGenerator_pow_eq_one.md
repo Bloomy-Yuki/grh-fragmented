@@ -52,7 +52,7 @@ content_hash: 8bb9f4564fd6
 ## 1 · `centralRep_scalingGenerator_pow_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bbf1fad09b7b noted=bbf1fad09b7b -->

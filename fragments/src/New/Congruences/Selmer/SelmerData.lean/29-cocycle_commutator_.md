@@ -50,7 +50,7 @@ content_hash: af337038d9b8
 ## 1 · `cocycle_commutator_γ` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0370e24d358a noted=0370e24d358a -->

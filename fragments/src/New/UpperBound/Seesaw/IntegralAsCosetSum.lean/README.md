@@ -25,7 +25,7 @@
 | 13 | [`integral_withDensity_mul_eq_mul`](13-integral_withDensity_mul_eq_mul.md) | lemma | 366–373 | — | — | ⬜ | *not described yet* |
 | 14 | [`_root_.New.Grading.exists_integral_eq_sum_over_cut`](14-_root_.New.Grading.exists_integral_eq_sum_over_cut.md) | lemma | 376–450 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [BesselIntegral.lean](../../../../Lib/Weil/Periods/BesselIntegral.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Periods/BesselIntegral.lean`](../../../../Lib/Weil/Periods/BesselIntegral.lean/README.md)
 
-**Used by files:** [Cut.lean](../Cut.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Seesaw/Cut.lean`](../Cut.lean/README.md)
 <!-- /frag:index -->

@@ -44,12 +44,12 @@ content_hash: 7a79f3d0bd34
 - [`map`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
-- [`hasLineFormula_of_isTodaCancellation`](20-hasLineFormula_of_isTodaCancellation.md#frag-0577e243)
+- [`projSpace.exists_map_eq_map_of_isTodaCancellation`](../../PointClass/ProjectiveNonvanishing.lean/21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-cc1862f0) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`eq_zero_of_cup_eq_zero_of_isTodaCancellation`](../../PointClass/ProjectiveNonvanishing.lean/22-eq_zero_of_cup_eq_zero_of_isTodaCancellation.md#frag-288c8bd1) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`IsTodaCancellation.pullbackAlong_comp_map_eq`](14-IsTodaCancellation.pullbackAlong_comp_map_eq.md#frag-2b878d2e)
 - [`exists_isTodaCancellation`](16-exists_isTodaCancellation.md#frag-5d117bca)
+- [`hasLineFormula_of_isTodaCancellation`](20-hasLineFormula_of_isTodaCancellation.md#frag-0577e243)
 - [`exists_isTodaCancellation_etaClass_of_squares`](22-exists_isTodaCancellation_etaClass_of_squares.md#frag-a8a5a4b1)
-- [`projSpace.exists_map_eq_map_of_isTodaCancellation`](../../PointClass/ProjectiveNonvanishing.lean/21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-cc1862f0) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`exists_isTodaCancellation_etaClass`](23-exists_isTodaCancellation_etaClass.md#frag-dae84570)
 <!-- /frag:links -->
 
@@ -57,7 +57,7 @@ content_hash: 7a79f3d0bd34
 ## 1 · `IsTodaCancellation` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8b283716492b noted=8b283716492b -->

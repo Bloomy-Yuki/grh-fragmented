@@ -45,7 +45,7 @@ content_hash: 7e91947c1607
 ## 1 · `KummerChart.chart_isChartOf` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ba1fbc5f84ea noted=ba1fbc5f84ea -->

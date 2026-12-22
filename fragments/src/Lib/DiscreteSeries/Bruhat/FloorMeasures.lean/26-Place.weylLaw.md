@@ -42,20 +42,20 @@ content_hash: 5096dffa8ef5
 - [`floorWeyl`](../FloorGroups.lean/09-weylElem-and-1-more.md#frag-42a98a79) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`le_partialGroupMeasure_boxSet`](../../../../New/Spanning/Frames/StandardLevel.lean/36-le_partialGroupMeasure_boxSet.md#frag-146a5642) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`volume_intUnits_le_weylLaw_boxSet`](../../../../New/Spanning/Frames/StandardLevel.lean/35-volume_intUnits_le_weylLaw_boxSet.md#frag-147e150d) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`PlaceData.lintegral_floorQuadricMeasure_eq`](../../../../New/Spanning/Frames/QuadricVolumes.lean/14-PlaceData.lintegral_floorQuadricMeasure_eq.md#frag-56aaa419) · `src/New/Spanning/Frames/QuadricVolumes.lean`
 - [`floorMeasure`](../../../../New/Spanning/Frames/Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357) · `src/New/Spanning/Frames/Levels.lean`
-- [`descConv_floorMeasure_succ`](../../../../New/Spanning/Frames/Levels.lean/18-descConv_floorMeasure_succ.md#frag-8ee9c4b0) · `src/New/Spanning/Frames/Levels.lean`
-- [`lintegral_weylRatio_mul`](../../../../New/Spanning/Frames/Levels.lean/20-lintegral_weylRatio_mul.md#frag-d51a2549) · `src/New/Spanning/Frames/Levels.lean`
 - [`ae_floorMeasure_mem`](../../../../New/Spanning/Frames/Levels.lean/15-ae_floorMeasure_mem.md#frag-f663dbf5) · `src/New/Spanning/Frames/Levels.lean`
+- [`descConv_floorMeasure_succ`](../../../../New/Spanning/Frames/Levels.lean/18-descConv_floorMeasure_succ.md#frag-e0b8691d) · `src/New/Spanning/Frames/Levels.lean`
+- [`lintegral_weylRatio_mul`](../../../../New/Spanning/Frames/Levels.lean/20-lintegral_weylRatio_mul.md#frag-d51a2549) · `src/New/Spanning/Frames/Levels.lean`
+- [`PlaceData.lintegral_floorQuadricMeasure_eq`](../../../../New/Spanning/Frames/QuadricVolumes.lean/14-PlaceData.lintegral_floorQuadricMeasure_eq.md#frag-56aaa419) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`volume_intUnits_le_weylLaw_boxSet`](../../../../New/Spanning/Frames/StandardLevel.lean/35-volume_intUnits_le_weylLaw_boxSet.md#frag-147e150d) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`le_partialGroupMeasure_boxSet`](../../../../New/Spanning/Frames/StandardLevel.lean/36-le_partialGroupMeasure_boxSet.md#frag-146a5642) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-d806b5d4"></a>
 ## 1 · `Place.weylLaw` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc37d5063bcd noted=bc37d5063bcd -->

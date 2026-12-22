@@ -42,8 +42,8 @@ content_hash: 355e50cf2b82
 - [`primeBelowPlus`](02-IsNuSplitPlace-and-1-more.md#frag-07996f96)
 
 **Used by:**
-- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d)
 - [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9)
+- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d)
 - [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 355e50cf2b82
 ## 1 · `mem_familyPrimes` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=528248e2885d noted=528248e2885d -->

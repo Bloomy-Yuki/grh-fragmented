@@ -42,8 +42,8 @@ content_hash: feac7b156934
 - [`flatFq`](../Charts.lean/02-flatFq.md#frag-1a51b2f4) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 
 **Used by:**
-- [`isTameType_of_roots`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/02-isTameType_of_roots.md#frag-1050c666) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
 - [`exists_eq_one_and_sum_smul_eq_zero`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/28-exists_eq_one_and_sum_smul_eq_zero.md#frag-324887e1) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`isTameType_of_roots`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/02-isTameType_of_roots.md#frag-1050c666) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-426f72e1"></a>

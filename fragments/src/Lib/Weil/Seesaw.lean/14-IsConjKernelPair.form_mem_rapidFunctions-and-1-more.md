@@ -53,11 +53,11 @@ content_hash: b1a340340452
 - [`IsEdgeFamily.isPairEdge`](09-IsEdgeFamily.isPairEdge-and-3-more.md#frag-d5d6bd22)
 
 **Used by:**
-- [`Exchange.integrable_mul_weight_mul_forms`](25-Exchange.integrable_mul_weight_mul_forms.md#frag-2a5361b0)
-- [`Exchange.integrable_kernel_mul_forms`](23-Exchange.integrable_kernel_mul_forms.md#frag-ca2b83fe)
 - [`Space.integrable_moderate_mul_forms`](20-Space.integrable_moderate_mul_forms.md#frag-e67cb7ac)
-- [`IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift`](18-IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift.md#frag-38ca316a)
+- [`Exchange.integrable_kernel_mul_forms`](23-Exchange.integrable_kernel_mul_forms.md#frag-ca2b83fe)
+- [`Exchange.integrable_mul_weight_mul_forms`](25-Exchange.integrable_mul_weight_mul_forms.md#frag-2a5361b0)
 - [`IsEdgeFamily.isArrow_modDatum`](16-IsEdgeFamily.isArrow_modDatum.md#frag-6f1c9ebe)
+- [`IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift`](18-IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift.md#frag-38ca316a)
 - [`Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTransposedLift`](../../../New/Determinant/Chain/TriangleLifts.lean/11-Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTrans.md#frag-e2789735) · `src/New/Determinant/Chain/TriangleLifts.lean`
 <!-- /frag:links -->
 

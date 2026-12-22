@@ -49,11 +49,11 @@ content_hash: b06ac45e3418
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`norm_iota_periodFactor_eq_one`](../../Vacuum/TightFrames.lean/16-norm_iota_periodFactor_eq_one.md#frag-10fbe522) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`isIntegralAbove_resolutionVectors`](../../Sharpness/Cases.lean/09-isIntegralAbove_resolutionVectors.md#frag-4e2002ec) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`isIntegralAbove_of_finiteImage_mem`](../../Vacuum/Divisibility.lean/04-isIntegralAbove_of_finiteImage_mem.md#frag-65ed5f59) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`exists_datum_norm_modKernel_sub_polyMatrixCoeff_le`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/03-exists_datum_norm_modKernel_sub_polyMatrixCoeff_le.md#frag-8eb0c46e) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`norm_iota_periodFactor_eq_one`](../../Vacuum/TightFrames.lean/16-norm_iota_periodFactor_eq_one.md#frag-10fbe522) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`generator_inv_mul_normQ_mul_star_mem`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/05-generator_inv_mul_normQ_mul_star_mem.md#frag-a29d48fb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`exists_datum_norm_modKernel_sub_polyMatrixCoeff_le`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/03-exists_datum_norm_modKernel_sub_polyMatrixCoeff_le.md#frag-8eb0c46e) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 <!-- /frag:links -->
 
 <a id="frag-923345e3"></a>

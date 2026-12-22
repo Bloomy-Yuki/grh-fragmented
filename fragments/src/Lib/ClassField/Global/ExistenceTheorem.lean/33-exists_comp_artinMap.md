@@ -49,9 +49,9 @@ content_hash: c3dc47337729
 - [`QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one`](32-QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one.md#frag-7001515a)
 
 **Used by:**
-- [`New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/08-New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots.md#frag-98a5cc60) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`exists_nsmul_eq_zero_abelianLift_artinMap_eq_of_apply_principalIdele_eq_one`](../../Grunwald.lean/03-exists_nsmul_eq_zero_abelianLift_artinMap_eq_of_apply_princi.md#frag-e9cbc88f) · `src/Lib/ClassField/Grunwald.lean`
 - [`exists_avatar`](../../../PadicHodge/Characters.lean/02-exists_avatar.md#frag-ed925841) · `src/Lib/PadicHodge/Characters.lean`
+- [`New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/08-New.Selmer.exists_anticyclotomicChar_of_frob_fixes_roots.md#frag-98a5cc60) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-53da87eb"></a>

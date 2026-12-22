@@ -40,15 +40,15 @@ content_hash: 3a2055db167c
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59)
 - [`HasTwistParahoricType`](19-HasTwistParahoricType.md#frag-b35e62bc)
+- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59)
 <!-- /frag:links -->
 
 <a id="frag-856dabb9"></a>
 ## 1 · `isSplit_twistPlace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1b941565d4cb noted=1b941565d4cb -->

@@ -52,7 +52,7 @@ content_hash: e365e485dfd1
 ## 1 · `abelianLift_artinMap_eq_finprod_of_exists` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c3f55f28de8f noted=c3f55f28de8f -->

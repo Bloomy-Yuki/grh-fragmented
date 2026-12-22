@@ -41,16 +41,16 @@ content_hash: b01110b42f0e
 - [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`eq_zero_of_coprime_factors`](48-eq_zero_of_coprime_factors.md#frag-2726a9b5)
-- [`isImage_blockLocus_smul`](42-isImage_blockLocus_smul.md#frag-a7331e64)
 - [`isSlice_blockLocus`](38-isSlice_blockLocus.md#frag-e9168825)
+- [`isImage_blockLocus_smul`](42-isImage_blockLocus_smul.md#frag-a7331e64)
+- [`eq_zero_of_coprime_factors`](48-eq_zero_of_coprime_factors.md#frag-2726a9b5)
 <!-- /frag:links -->
 
 <a id="frag-5066b233"></a>
 ## 1 · `atSplitContinuous_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=68991d25c9a4 noted=68991d25c9a4 -->

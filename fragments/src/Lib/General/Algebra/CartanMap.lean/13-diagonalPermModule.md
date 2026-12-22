@@ -41,18 +41,18 @@ content_hash: 60ed030b62ab
 
 **Used by:**
 - [`New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_hasFewCocycles`](../../../ClassField/GreenbergWiles/CocycleCounts.lean/19-New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_h.md#frag-29f29556) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective`](31-IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective.md#frag-7c0a01b5)
+- [`FiniteKilledFixedInj.diagonalPermModule`](15-FiniteKilledFixedInj.diagonalPermModule.md#frag-d678536d)
+- [`isHigmanProjective_diagonalPermModule`](16-isHigmanProjective_diagonalPermModule.md#frag-f2609dc5)
 - [`exists_diagonalPermModule_isHigmanProjective`](17-exists_diagonalPermModule_isHigmanProjective.md#frag-7c62df94)
 - [`apply_diagonalPermModule_eq_of_affine`](30-apply_diagonalPermModule_eq_of_affine.md#frag-9a141b2a)
-- [`FiniteKilledFixedInj.diagonalPermModule`](15-FiniteKilledFixedInj.diagonalPermModule.md#frag-aead9b8f)
-- [`isHigmanProjective_diagonalPermModule`](16-isHigmanProjective_diagonalPermModule.md#frag-f2609dc5)
+- [`IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective`](31-IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective.md#frag-7c0a01b5)
 <!-- /frag:links -->
 
 <a id="frag-8385797a"></a>
 ## 1 · `diagonalPermModule` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=864b35b17ef0 noted=864b35b17ef0 -->

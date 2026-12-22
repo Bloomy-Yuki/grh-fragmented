@@ -40,17 +40,17 @@ content_hash: b1e459fe6b9d
 - [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`wittLocConst`](../../Primitive/Periods.lean/04-wittLocConst.md#frag-0dd5adb7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`exists_ellAdicCoeff_modShortExact`](../../../Cohomology/Etale/EllAdicCohomology.lean/09-exists_ellAdicCoeff_modShortExact.md#frag-17381271) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
-- [`finite_and_primitive_comparison`](../../Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-27fb3d60) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`primitivePeriodMap_isBijective`](../../Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`ellAdicCoeff`](../../../Cohomology/Etale/EllAdicCohomology.lean/02-ellAdicCoeff-and-1-more.md#frag-3b92a486) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
-- [`PadicTest.bijective_locConstAlg_map_algebraMap`](../../Primitive/PeriodCoefficients.lean/16-PadicTest.bijective_locConstAlg_map_algebraMap.md#frag-425eb91e) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`exists_ellAdicCoeff_modShortExact_pow`](../../../Cohomology/Etale/EllAdicCohomology.lean/08-exists_ellAdicCoeff_modShortExact_pow.md#frag-4a09a05e) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
-- [`oFlatLocConst`, `primitiveMap`](../../Primitive/PeriodCoefficients.lean/19-oFlatLocConst-and-1-more.md#frag-6a4f2be3) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`exists_ellAdicCoeff_modShortExact`](../../../Cohomology/Etale/EllAdicCohomology.lean/09-exists_ellAdicCoeff_modShortExact.md#frag-17381271) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 - [`perfectRing_locConstAlg`](26-perfectRing_locConstAlg-and-3-more.md#frag-79bf9953)
+- [`finite_and_primitive_comparison`](../../Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-27fb3d60) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`PadicTest.bijective_locConstAlg_map_algebraMap`](../../Primitive/PeriodCoefficients.lean/16-PadicTest.bijective_locConstAlg_map_algebraMap.md#frag-425eb91e) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`locConstToTilt`](../../Primitive/PeriodCoefficients.lean/18-locConstToTilt.md#frag-919855b2) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`oFlatLocConst`, `primitiveMap`](../../Primitive/PeriodCoefficients.lean/19-oFlatLocConst-and-1-more.md#frag-6a4f2be3) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`wittLocConst`](../../Primitive/Periods.lean/04-wittLocConst.md#frag-0dd5adb7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`IsReductionMod.comp_wittLocConstBaseChange`](../../Primitive/Periods.lean/12-IsReductionMod.comp_wittLocConstBaseChange.md#frag-a23332bb) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`primitivePeriodMap_isBijective`](../../Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 <!-- /frag:links -->
 
 <a id="frag-e2a6d5a8"></a>

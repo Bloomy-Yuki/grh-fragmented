@@ -51,17 +51,17 @@ content_hash: a5b6c51a0faf
 - [`mulMoebius`, `moebius`](../../Green/HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-7d6b01c9) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 
 **Used by:**
-- [`evalGL_map_eq_of_lift`](../LiftingGreenCharacters.lean/11-evalGL_map_eq_of_lift.md#frag-1965becb) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
-- [`Lift.evalGL_mem_virtualChars`](13-Lift.lift_constOne-and-2-more.md#frag-30aed34a)
 - [`exists_baseChange_hasLabel`](../../../GaloisRep/BaseChange/ShintaniLift.lean/09-exists_baseChange_hasLabel.md#frag-f4fdb9b5) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
-- [`descendsTo_induceClassFn_greenCuspidal_mulMoebius`](24-descendsTo_induceClassFn_greenCuspidal_mulMoebius.md#frag-1c188956)
-- [`isClassFunction_labelIdem_coeff`](../../Green/LabelCharacters.lean/16-isClassFunction_labelIdem_coeff.md#frag-1c8f0700) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`Lift.evalGL_mem_virtualChars`](13-Lift.lift_constOne-and-2-more.md#frag-30aed34a)
+- [`evalGL_map_eq_of_lift`](../LiftingGreenCharacters.lean/11-evalGL_map_eq_of_lift.md#frag-1965becb) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`sum_coeff_labelIdem_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/07-sum_coeff_labelIdem_radicalHom.md#frag-e768ace1) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
 - [`IsLabel.isIrreducibleChar_labelChar`](../../Green/LabelCharacters.lean/11-IsLabel.isIrreducibleChar_labelChar.md#frag-30bd3882) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`labelIdem_orthogonal`](../../Green/LabelCharacters.lean/15-labelIdem_orthogonal.md#frag-3826d885) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`isClassFunction_labelIdem_coeff`](../../Green/LabelCharacters.lean/16-isClassFunction_labelIdem_coeff.md#frag-1c8f0700) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`DescendsTo.induceClassFn_parabolic`](15-DescendsTo.induceClassFn_parabolic.md#frag-586e4caa)
-- [`lift_brauerLift_pow_of_forall_eq_one`](../LiftingGreenCharacters.lean/09-lift_brauerLift_pow_of_forall_eq_one.md#frag-8d92af93) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`descendsTo_induceClassFn_greenCuspidal_mulMoebius`](24-descendsTo_induceClassFn_greenCuspidal_mulMoebius.md#frag-1c188956)
 - [`descendsTo_induceClassFn_of_rankInner_eq`](25-descendsTo_induceClassFn_of_rankInner_eq.md#frag-d9e041f8)
-- [`sum_coeff_labelIdem_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/07-sum_coeff_labelIdem_radicalHom.md#frag-e768ace1) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
+- [`lift_brauerLift_pow_of_forall_eq_one`](../LiftingGreenCharacters.lean/09-lift_brauerLift_pow_of_forall_eq_one.md#frag-8d92af93) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`Lift.sub`](14-Lift.sub.md#frag-2abf6047)
 - [`Lift.mulMoebius`](18-Lift.mulMoebius.md#frag-606f1ca0)
 <!-- /frag:links -->

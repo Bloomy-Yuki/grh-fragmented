@@ -44,8 +44,8 @@ content_hash: f48f1afdaab7
 - [`asAlgebraHom_eq_sum`](../../../Lib/General/Groups/CharacterTheory.lean/19-IsClassFunction.commute-and-1-more.md#frag-498893a3) · `src/Lib/General/Groups/CharacterTheory.lean`
 
 **Used by:**
-- [`LValueData.centralRep_mem_range_groupAlgAction`](../HeckeValues/CentralAction.lean/09-LValueData.centralRep_mem_range_groupAlgAction.md#frag-12c16cc3) · `src/New/OneLift/HeckeValues/CentralAction.lean`
 - [`IsLiftSetting.range_typeProjection_mem_invtSubmodule`](../../Congruences/GaloisRepresentations/SelmerHypotheses.lean/39-IsLiftSetting.range_typeProjection_mem_invtSubmodule.md#frag-85b60508) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`LValueData.centralRep_mem_range_groupAlgAction`](../HeckeValues/CentralAction.lean/09-LValueData.centralRep_mem_range_groupAlgAction.md#frag-12c16cc3) · `src/New/OneLift/HeckeValues/CentralAction.lean`
 <!-- /frag:links -->
 
 <a id="frag-a95b9964"></a>

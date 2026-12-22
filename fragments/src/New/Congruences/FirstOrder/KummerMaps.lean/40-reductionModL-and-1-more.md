@@ -44,14 +44,14 @@ content_hash: b7205c4a594d
 - [`IsKummerMap`](28-IsKummerMap.md#frag-00df526d)
 
 **Used by:**
-- [`New.Selmer.TriangleEntry.exists_mayFollow`](../TrianglePrimes.lean/15-New.Selmer.TriangleEntry.exists_mayFollow.md#frag-0144b6a3) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`New.Selmer.exists_isKummerMap_notMem_span`](../TrianglePrimes.lean/05-New.Selmer.exists_isKummerMap_notMem_span.md#frag-65ae47af) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 - [`card_reductions_le`](44-card_reductions_le.md#frag-857f39af)
-- [`New.Selmer.exists_separating_element`](../TrianglePrimes.lean/07-New.Selmer.exists_separating_element.md#frag-a75859e6) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`New.Selmer.exists_isKummerMap_notMem_span`](../TrianglePrimes.lean/05-New.Selmer.exists_isKummerMap_notMem_span.md#frag-65ae47af) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`New.Selmer.exists_separating_element`](../TrianglePrimes.lean/07-New.Selmer.exists_separating_element.md#frag-a825747d) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 - [`New.Selmer.TriangleEntry.MayFollow`](../TrianglePrimes.lean/13-New.Selmer.TriangleEntry.MayFollow.md#frag-d6d1e23a) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`New.Selmer.TriangleEntry.exists_mayFollow`](../TrianglePrimes.lean/15-New.Selmer.TriangleEntry.exists_mayFollow.md#frag-0144b6a3) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 - [`New.Selmer.TriangleEntry.exists_forall_mayFollow`](../TrianglePrimes.lean/17-New.Selmer.TriangleEntry.exists_forall_mayFollow.md#frag-d79718eb) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`finite_kummerReductions`](43-finite_kummerReductions.md#frag-1f821b13)
-- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
+- [`finite_kummerReductions`](43-finite_kummerReductions.md#frag-bfaeeafb)
+- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-670dd6f1)
 <!-- /frag:links -->
 
 <a id="frag-60694cf2"></a>

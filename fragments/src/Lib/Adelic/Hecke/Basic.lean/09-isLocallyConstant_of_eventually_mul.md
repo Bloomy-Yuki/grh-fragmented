@@ -38,20 +38,20 @@ content_hash: dd5d78b9b320
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IntegralPlace.continuous_extendedBesselChar`](../../../../New/Spanning/Frames/BesselVector.lean/07-IntegralPlace.continuous_extendedBesselChar.md#frag-3677b896) · `src/New/Spanning/Frames/BesselVector.lean`
-- [`Pairing.isCupCoboundary_of_eq_coboundary`](../../../../New/Congruences/Lifting/CupProductBound.lean/12-Pairing.isCupCoboundary_of_eq_coboundary.md#frag-385038be) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`crysCocycles.continuous_comp`](../../../PadicHodge/BlochKato.lean/16-crysCocycles.continuous_comp.md#frag-390fa783) · `src/Lib/PadicHodge/BlochKato.lean`
-- [`continuous_character_smul_form`](../../../GaloisRep/WeightCongruence.lean/18-continuous_character_smul_form.md#frag-5ea270a6) · `src/Lib/GaloisRep/WeightCongruence.lean`
-- [`classIntegral_eq_integral`](../../Reduction/DefiniteClassSums.lean/13-classIntegral_eq_integral.md#frag-cd8395d3) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
-- [`finProjAction`](../../../Weil/Construction/FiniteCocycle.lean/02-finProjAction.md#frag-e6d35339) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 - [`isAutomorphic_algFormCoeff`](../../AutomorphicForms/AutomorphicAsAlgebraic.lean/05-isAutomorphic_algFormCoeff.md#frag-f6680e5e) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
+- [`classIntegral_eq_integral`](../../Reduction/DefiniteClassSums.lean/13-classIntegral_eq_integral.md#frag-cd8395d3) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
+- [`continuous_character_smul_form`](../../../GaloisRep/WeightCongruence.lean/18-continuous_character_smul_form.md#frag-5ea270a6) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`crysCocycles.continuous_comp`](../../../PadicHodge/BlochKato.lean/16-crysCocycles.continuous_comp.md#frag-390fa783) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`finProjAction`](../../../Weil/Construction/FiniteCocycle.lean/02-finProjAction.md#frag-e6d35339) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`Pairing.isCupCoboundary_of_eq_coboundary`](../../../../New/Congruences/Lifting/CupProductBound.lean/12-Pairing.isCupCoboundary_of_eq_coboundary.md#frag-385038be) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`IntegralPlace.continuous_extendedBesselChar`](../../../../New/Spanning/Frames/BesselVector.lean/07-IntegralPlace.continuous_extendedBesselChar.md#frag-3677b896) · `src/New/Spanning/Frames/BesselVector.lean`
 <!-- /frag:links -->
 
 <a id="frag-06a73a11"></a>
 ## 1 · `isLocallyConstant_of_eventually_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a2997f5a7bcd noted=a2997f5a7bcd -->

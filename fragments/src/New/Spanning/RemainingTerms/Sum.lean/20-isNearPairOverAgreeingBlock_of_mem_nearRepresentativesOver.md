@@ -52,7 +52,7 @@ content_hash: c914ef48acda
 ## 1 · `isNearPairOverAgreeingBlock_of_mem_nearRepresentativesOver` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b9e0fd3267ba noted=b9e0fd3267ba -->

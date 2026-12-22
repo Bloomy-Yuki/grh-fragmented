@@ -39,25 +39,25 @@ content_hash: a298c482475d
 - [`twistedNorm`](02-twistedNorm.md#frag-36398821)
 
 **Used by:**
-- [`cocyclesSplit_comap_proIwahori`](../IwahoriEigenforms.lean/18-cocyclesSplit_comap_proIwahori.md#frag-316c1828) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`New.IsBaseChangeMaps.semiconjBy_twistedNorm`](../TwistedTraceIdentity.lean/19-New.IsBaseChangeMaps.semiconjBy_twistedNorm.md#frag-32e7d09d) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`New.IsMatchingRoots.exists_bijOn_of_ne_zero`](../TwistedTraceIdentity.lean/23-New.IsMatchingRoots.exists_bijOn_of_ne_zero.md#frag-3d14514e) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 - [`U.hasse_principle_coboundary`](../../../Adelic/Landherr.lean/17-U.hasse_principle_coboundary.md#frag-630b41d3) · `src/Lib/Adelic/Landherr.lean`
-- [`New.exists_isMatchingRoots`](../TwistedTraceIdentity.lean/22-New.exists_isMatchingRoots.md#frag-64fef051) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`twistedNorm_succ'`](08-twistedNorm_succ.md#frag-8559ac51)
-- [`New.IsBaseChangeMaps.twistedNorm_conj`](../TwistedTraceIdentity.lean/18-New.IsBaseChangeMaps.twistedNorm_conj.md#frag-885c9d96) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`New.cocyclesSplit_and_isMatchingPair_of_congruence`](../CongruenceLevelMatching.lean/10-New.cocyclesSplit_and_isMatchingPair_of_congruence.md#frag-8fae5c43) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`isMatchingPairAbove_proIwahori`](../IwahoriEigenforms.lean/20-isMatchingPairAbove_proIwahori.md#frag-bda5e7ef) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`unitary_hilbert90_at_level`](../../Hilbert90/UnitaryGroups.lean/13-unitary_hilbert90_at_level.md#frag-d32caafe) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
 - [`New.exists_isNormRoot_and_mem_of_mem`](../CongruenceLevelMatching.lean/09-New.exists_isNormRoot_and_mem_of_mem.md#frag-e370f9b5) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`New.cocyclesSplit_and_isMatchingPair_of_congruence`](../CongruenceLevelMatching.lean/10-New.cocyclesSplit_and_isMatchingPair_of_congruence.md#frag-8fae5c43) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`twistedNorm_succ'`](08-twistedNorm_succ.md#frag-8559ac51)
+- [`cocyclesSplit_comap_proIwahori`](../IwahoriEigenforms.lean/18-cocyclesSplit_comap_proIwahori.md#frag-316c1828) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`isMatchingPairAbove_proIwahori`](../IwahoriEigenforms.lean/20-isMatchingPairAbove_proIwahori.md#frag-bda5e7ef) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`New.IsBaseChangeMaps.twistedNorm_conj`](../TwistedTraceIdentity.lean/18-New.IsBaseChangeMaps.twistedNorm_conj.md#frag-885c9d96) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`New.IsBaseChangeMaps.semiconjBy_twistedNorm`](../TwistedTraceIdentity.lean/19-New.IsBaseChangeMaps.semiconjBy_twistedNorm.md#frag-32e7d09d) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`New.exists_isMatchingRoots`](../TwistedTraceIdentity.lean/22-New.exists_isMatchingRoots.md#frag-64fef051) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`New.IsMatchingRoots.exists_bijOn_of_ne_zero`](../TwistedTraceIdentity.lean/23-New.IsMatchingRoots.exists_bijOn_of_ne_zero.md#frag-3d14514e) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 - [`IsTameAtLevel.hilbert90_gl`](../../Hilbert90/TameActions.lean/26-IsTameAtLevel.hilbert90_gl.md#frag-f8ab4dd3) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`unitary_hilbert90_at_level`](../../Hilbert90/UnitaryGroups.lean/13-unitary_hilbert90_at_level.md#frag-d32caafe) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
 <!-- /frag:links -->
 
 <a id="frag-3da732c4"></a>
 ## 1 · `map_twistedNorm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d1f17fec2df3 noted=d1f17fec2df3 -->

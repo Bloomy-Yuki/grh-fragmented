@@ -45,16 +45,16 @@ content_hash: 540f3775192e
 - [`val_factorialIdele`](26-val_factorialIdele.md#frag-71eabaac)
 
 **Used by:**
-- [`mem_of_eventually_coset`](35-mem_of_eventually_coset.md#frag-15f9a5b8)
-- [`eventually_const`](34-eventually_const.md#frag-29bc9b05)
 - [`antitone_factorialBox`](33-antitone_factorialBox.md#frag-57c24d6f)
+- [`eventually_const`](34-eventually_const.md#frag-29bc9b05)
+- [`mem_of_eventually_coset`](35-mem_of_eventually_coset.md#frag-15f9a5b8)
 <!-- /frag:links -->
 
 <a id="frag-0ddbbae3"></a>
 ## 1 · `mem_factorialBox_iff_exists` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4287bd577a20 noted=4287bd577a20 -->

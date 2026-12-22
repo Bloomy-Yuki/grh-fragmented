@@ -35,16 +35,15 @@ content_hash: b764fa6c5cc8
 <!-- frag:links -->
 **Source:** [`src/New/OneLift/HeckeValues/PeriodAtOne.lean` L2–41](../../../../../../src/New/OneLift/HeckeValues/PeriodAtOne.lean#L2-L41) · **File overview:** [PeriodAtOne.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/UpperBound/Kernels/DefiniteKernelSize.lean`](../../../UpperBound/Kernels/DefiniteKernelSize.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-c2a9096d"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d6a0ff83a171 noted=d6a0ff83a171 -->
@@ -55,10 +54,7 @@ import New.UpperBound.Kernels.DefiniteKernelSize
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-8a24dd46"></a>

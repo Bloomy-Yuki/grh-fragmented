@@ -47,10 +47,10 @@ content_hash: ca83a0fac14e
 - [`integralAfter`](../../../Derivatives/Vacuum/IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-ab192b79) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 
 **Used by:**
-- [`IsWeakChainDatum.projOn_translateDatum_eq_self`](../ValuationAtNonSplitPrimes.lean/17-IsWeakChainDatum.projOn_translateDatum_eq_self.md#frag-0d2054f0) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`vacuumProjFinPart_translateDatum`](../ChainDatumExpansion.lean/03-vacuumProjFinPart_translateDatum.md#frag-24585745) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`exists_supported_translateDatum_eq`](05-exists_supported_translateDatum_eq.md#frag-499ec02d)
 - [`IsWeakChainDatum.translateDatum_mem_standardData`](07-IsWeakChainDatum.translateDatum_mem_standardData.md#frag-de43e779)
+- [`IsWeakChainDatum.projOn_translateDatum_eq_self`](../ValuationAtNonSplitPrimes.lean/17-IsWeakChainDatum.projOn_translateDatum_eq_self.md#frag-0d2054f0) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-e6d11ba3"></a>

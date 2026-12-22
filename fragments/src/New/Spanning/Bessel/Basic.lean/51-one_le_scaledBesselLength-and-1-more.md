@@ -42,12 +42,12 @@ content_hash: 2a25cc7becea
 - [`besselLength`](02-besselLength.md#frag-39c24e8b)
 
 **Used by:**
-- [`pow_mul_pow_mul_prod_enorm_le`](../../Unfolding/AmplitudeSums.lean/15-pow_mul_pow_mul_prod_enorm_le.md#frag-dddaf988) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`scaledBesselLength_pow_mul_enorm_besselAverage_le`](../CutTailBound.lean/07-scaledBesselLength_pow_mul_enorm_besselAverage_le.md#frag-f28ee18a) · `src/New/Spanning/Bessel/CutTailBound.lean`
 - [`New.IsCutPair.integrable_cut`](../Orthonormality.lean/05-New.IsCutPair.integrable_cut.md#frag-e2fec35a) · `src/New/Spanning/Bessel/Orthonormality.lean`
 - [`one_le_scaledBesselLengthProd`, `scaledBesselLength_le_scaledBesselLengthProd`](../../Unfolding/AmplitudeSums.lean/12-one_le_scaledBesselLengthProd-and-1-more.md#frag-eaf854be) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
-- [`scaledBesselLength_pow_mul_enorm_besselAverage_le`](../CutTailBound.lean/07-scaledBesselLength_pow_mul_enorm_besselAverage_le.md#frag-f28ee18a) · `src/New/Spanning/Bessel/CutTailBound.lean`
-- [`le_scaledBesselLengthProd_mul`](../../Unfolding/AmplitudeSums.lean/14-le_scaledBesselLengthProd_mul.md#frag-4f73b27a) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`pow_mul_pow_mul_prod_enorm_le`](../../Unfolding/AmplitudeSums.lean/15-pow_mul_pow_mul_prod_enorm_le.md#frag-dddaf988) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 - [`IsDecayMajorant.lintegral_sq_besselCut_sub_le`](../CutTailBound.lean/14-IsDecayMajorant.lintegral_sq_besselCut_sub_le.md#frag-628bae8b) · `src/New/Spanning/Bessel/CutTailBound.lean`
+- [`le_scaledBesselLengthProd_mul`](../../Unfolding/AmplitudeSums.lean/14-le_scaledBesselLengthProd_mul.md#frag-4f73b27a) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-6e478e74"></a>

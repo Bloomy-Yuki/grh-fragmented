@@ -52,8 +52,8 @@ content_hash: 8a7ca5298356
 - [`norm_apply_le_l2_opNorm`](../../../General/Analysis/GaussianIntegral.lean/02-l2_opNorm_single-and-2-more.md#frag-5e01aac4) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 
 **Used by:**
-- [`HCParam.IsKHighest.coeffMap_eq_zero`](23-HCParam.IsKHighest.coeffMap_eq_zero.md#frag-77d0f88c)
 - [`HCParam.IsKHighest.norm_apply_le_of_mem_filtration`](15-HCParam.IsKHighest.norm_apply_le_of_mem_filtration.md#frag-b25a09e7)
+- [`HCParam.IsKHighest.coeffMap_eq_zero`](23-HCParam.IsKHighest.coeffMap_eq_zero.md#frag-77d0f88c)
 <!-- /frag:links -->
 
 <a id="frag-0dd2cf8e"></a>

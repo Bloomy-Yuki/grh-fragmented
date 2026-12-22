@@ -48,7 +48,7 @@ content_hash: 6d16e07e1fdb
 ## 1 · `twoRho_lt_twoRho` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eff55a86f0cc noted=eff55a86f0cc -->

@@ -53,7 +53,7 @@ content_hash: cc7e60202666
 ## 1 · `eq_zero_on_decompGroup` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=34401e6608a8 noted=34401e6608a8 -->

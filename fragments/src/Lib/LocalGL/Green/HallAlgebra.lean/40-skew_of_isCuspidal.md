@@ -42,8 +42,8 @@ content_hash: 4b54b1910632
 - [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc)
 
 **Used by:**
-- [`rankInner_labelChar`](../LabelCharacters.lean/10-rankInner_labelChar.md#frag-c851bb89) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`skew_greenTau_labelChar_eq_zero`](../LabelCharacters.lean/08-skew_greenTau_labelChar_eq_zero.md#frag-da9989af) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`rankInner_labelChar`](../LabelCharacters.lean/10-rankInner_labelChar.md#frag-c851bb89) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-579b6251"></a>

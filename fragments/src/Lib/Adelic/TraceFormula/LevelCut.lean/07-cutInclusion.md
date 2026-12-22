@@ -44,8 +44,8 @@ content_hash: fc078cb4af9b
 - [`levelSpace_anti`](../../Hecke/Basic.lean/14-heckeFun_eq_sum_toFinset-and-2-more.md#frag-0edd7c92) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
-- [`trace_offAction_mul_mean`](18-trace_offAction_mul_mean.md#frag-21d62be8)
-- [`meanAt_comp_cutInclusion`, `coe_cutInclusion_meanAt_apply`](17-coe_raiseAt_apply-and-4-more.md#frag-870c47b1)
+- [`coe_cutInclusion_meanAt_apply`, `meanAt_comp_cutInclusion`](17-coe_raiseAt_apply-and-4-more.md#frag-ef8eb247)
+- [`trace_offAction_mul_mean`](18-trace_offAction_mul_mean.md#frag-f9ab2138)
 - [`lineRelation_offAction`](20-lineRelation_offAction.md#frag-d0f60da6)
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: fc078cb4af9b
 ## 1 · `cutInclusion` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=76de44cd4929 noted=76de44cd4929 -->

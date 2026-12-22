@@ -39,38 +39,38 @@ content_hash: ba893508cd22
 
 **Used by:**
 - [`eventually_mem_spanOn_atPlace_mem_localIntGL`](../../../Adelic/TraceFormula/CuspidalComparison.lean/02-eventually_mem_spanOn_atPlace_mem_localIntGL.md#frag-27625863) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
-- [`exists_iwahori_hecke_element`](../../TraceFormula/TestFunction.lean/09-exists_iwahori_hecke_element.md#frag-345f9407) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
-- [`spanOn_mono`](../../../Adelic/TraceFormula/LineStabiliser.lean/43-spanOn_mono.md#frag-49bab85c) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`spanOn.exists_mem_of_cosetFn_ne_zero`](08-spanOn.exists_mem_of_cosetFn_ne_zero.md#frag-632a3a6a)
-- [`heckeAlgebra`](24-heckeAlgebra.md#frag-6b2736b9)
-- [`convIndicator_mapDomain_offPlace`](../../../Adelic/TraceFormula/OffPlace.lean/04-convIndicator_mapDomain_offPlace.md#frag-7078c6fa) · `src/Lib/Adelic/TraceFormula/OffPlace.lean`
-- [`New.Variety.prod_map_tauHecke_mem_spanOn`](../../Transfer/WeightOccurs.lean/04-New.Variety.prod_map_tauHecke_mem_spanOn.md#frag-75e77e15) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
-- [`exists_atPlace_eq_of_convIndicator_ne_zero`](../../../Adelic/TraceFormula/OffPlace.lean/06-exists_atPlace_eq_of_convIndicator_ne_zero.md#frag-791dca52) · `src/Lib/Adelic/TraceFormula/OffPlace.lean`
 - [`exists_auxiliary_place`](../../../Adelic/TraceFormula/CuspidalComparison.lean/03-exists_auxiliary_place.md#frag-7f42dfde) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
-- [`isRegularHecke_pow_succ_of_strictlyDominantAt`](../../TraceFormula/TestFunction.lean/08-isRegularHecke_pow_succ_of_strictlyDominantAt.md#frag-8a91c509) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
-- [`Model.eventually_cosetSum_mul_prod_of_legPullback_comp`](../Model.lean/28-Model.eventually_cosetSum_mul_prod_of_legPullback_comp.md#frag-8da22098) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`New.Variety.occursInWeight_of_isTestEigenform`](../../Transfer/WeightOccurs.lean/09-New.Variety.occursInWeight_of_isTestEigenform.md#frag-8df3c4d6) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
-- [`exists_local_hecke_element`](../../TraceFormula/TestFunction.lean/03-exists_local_hecke_element.md#frag-9762b3d0) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
-- [`doubleCosetSum_mem_spanOn`](../../../Adelic/TraceFormula/LineStabiliser.lean/04-doubleCosetSum_mem_spanOn.md#frag-a0a61e8d) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`mem_heckeAlgebra_of_mem_fixedToEigen`](../Model.lean/13-mem_heckeAlgebra_of_mem_fixedToEigen.md#frag-b58cd037) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`asAlgebraHom_offRep_apply`](../../../Adelic/TraceFormula/LevelCut.lean/06-asAlgebraHom_offRep_apply.md#frag-cb9776a1) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`lineHecke_pow_mem_spanOn`](../../../Adelic/TraceFormula/LineStabiliser.lean/44-lineHecke_pow_mem_spanOn.md#frag-cc6fa27f) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`exists_test_function`](../../TraceFormula/TestFunction.lean/11-exists_test_function.md#frag-d3d09422) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
-- [`New.Variety.Model.isNullHecke_mul_of_kills_weight`](../../Eigenspace.lean/08-New.Variety.Model.isNullHecke_mul_of_kills_weight.md#frag-d79f3e91) · `src/Lib/Shimura/Eigenspace.lean`
-- [`IsCuspidalAt.convIndicator_offPlace`](../../../Adelic/TraceFormula/OffPlace.lean/05-IsCuspidalAt.convIndicator_offPlace.md#frag-df2e7d40) · `src/Lib/Adelic/TraceFormula/OffPlace.lean`
-- [`isRegularHecke_of_strictlyDominantAt`](../../TraceFormula/TestFunction.lean/07-isRegularHecke_of_strictlyDominantAt.md#frag-e6f82adf) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 - [`trace_eq_of_trace_cutLevel_eq`](../../../Adelic/TraceFormula/LevelCut.lean/21-trace_eq_of_trace_cutLevel_eq.md#frag-e848ddc3) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`doubleCosetSum_mem_spanOn`](../../../Adelic/TraceFormula/LineStabiliser.lean/04-doubleCosetSum_mem_spanOn.md#frag-a0a61e8d) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`spanOn_mono`](../../../Adelic/TraceFormula/LineStabiliser.lean/43-spanOn_mono.md#frag-49bab85c) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`lineHecke_pow_mem_spanOn`](../../../Adelic/TraceFormula/LineStabiliser.lean/44-lineHecke_pow_mem_spanOn.md#frag-cc6fa27f) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`convIndicator_mapDomain_offPlace`](../../../Adelic/TraceFormula/OffPlace.lean/04-convIndicator_mapDomain_offPlace.md#frag-7078c6fa) · `src/Lib/Adelic/TraceFormula/OffPlace.lean`
+- [`IsCuspidalAt.convIndicator_offPlace`](../../../Adelic/TraceFormula/OffPlace.lean/05-IsCuspidalAt.convIndicator_offPlace.md#frag-df2e7d40) · `src/Lib/Adelic/TraceFormula/OffPlace.lean`
+- [`exists_atPlace_eq_of_convIndicator_ne_zero`](../../../Adelic/TraceFormula/OffPlace.lean/06-exists_atPlace_eq_of_convIndicator_ne_zero.md#frag-791dca52) · `src/Lib/Adelic/TraceFormula/OffPlace.lean`
+- [`New.Variety.Model.isNullHecke_mul_of_kills_weight`](../../Eigenspace.lean/08-New.Variety.Model.isNullHecke_mul_of_kills_weight.md#frag-d79f3e91) · `src/Lib/Shimura/Eigenspace.lean`
+- [`spanOn.exists_mem_of_cosetFn_ne_zero`](08-spanOn.exists_mem_of_cosetFn_ne_zero.md#frag-632a3a6a)
 - [`spanOn.mul`](09-spanOn.mul.md#frag-ea43f69a)
-- [`Model.IsHeckeAction`](../Model.lean/27-Model.IsHeckeAction.md#frag-f365ee14) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`heckeSum_mem_spanOn`](../Model.lean/16-mem_GU_centralScalar-and-3-more.md#frag-f5302e4b) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`heckeAlgebra`](24-heckeAlgebra.md#frag-6b2736b9)
 - [`heckeAlgebra.val_mem_spanOn`](25-levelGU_le_GU-and-2-more.md#frag-f90a0928)
+- [`mem_heckeAlgebra_of_mem_fixedToEigen`](../Model.lean/13-mem_heckeAlgebra_of_mem_fixedToEigen.md#frag-b58cd037) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`heckeSum_mem_spanOn`](../Model.lean/16-mem_GU_centralScalar-and-3-more.md#frag-f5302e4b) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`Model.IsHeckeAction`](../Model.lean/27-Model.IsHeckeAction.md#frag-f365ee14) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`Model.eventually_cosetSum_mul_prod_of_legPullback_comp`](../Model.lean/28-Model.eventually_cosetSum_mul_prod_of_legPullback_comp.md#frag-d5d4f05a) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`exists_local_hecke_element`](../../TraceFormula/TestFunction.lean/03-exists_local_hecke_element.md#frag-9762b3d0) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
+- [`isRegularHecke_of_strictlyDominantAt`](../../TraceFormula/TestFunction.lean/07-isRegularHecke_of_strictlyDominantAt.md#frag-e6f82adf) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
+- [`isRegularHecke_pow_succ_of_strictlyDominantAt`](../../TraceFormula/TestFunction.lean/08-isRegularHecke_pow_succ_of_strictlyDominantAt.md#frag-8a91c509) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
+- [`exists_iwahori_hecke_element`](../../TraceFormula/TestFunction.lean/09-exists_iwahori_hecke_element.md#frag-345f9407) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
+- [`exists_test_function`](../../TraceFormula/TestFunction.lean/11-exists_test_function.md#frag-d3d09422) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
+- [`New.Variety.prod_map_tauHecke_mem_spanOn`](../../Transfer/WeightOccurs.lean/04-New.Variety.prod_map_tauHecke_mem_spanOn.md#frag-75e77e15) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`New.Variety.occursInWeight_of_isTestEigenform`](../../Transfer/WeightOccurs.lean/09-New.Variety.occursInWeight_of_isTestEigenform.md#frag-8df3c4d6) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 <!-- /frag:links -->
 
 <a id="frag-45d16a39"></a>
 ## 1 · `spanOn` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=64c4a2670b10 noted=64c4a2670b10 -->

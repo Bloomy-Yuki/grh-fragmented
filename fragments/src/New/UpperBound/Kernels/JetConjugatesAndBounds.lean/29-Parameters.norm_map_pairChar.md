@@ -56,7 +56,7 @@ content_hash: ff48aa89e18b
 ## 1 · `Parameters.norm_map_pairChar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c08b3639b403 noted=c08b3639b403 -->

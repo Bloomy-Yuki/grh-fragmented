@@ -49,7 +49,7 @@ content_hash: a23b4ec71f81
 ## 1 · `KummerChart.le_of_mem_jumpSet_tateDualSide` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1453115f2a21 noted=1453115f2a21 -->

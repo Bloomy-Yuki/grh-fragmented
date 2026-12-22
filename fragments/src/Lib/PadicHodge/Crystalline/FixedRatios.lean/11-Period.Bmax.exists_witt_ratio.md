@@ -45,9 +45,9 @@ content_hash: 18955229b8c9
 - [`Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf`](10-Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf.md#frag-d4ba4551)
 
 **Used by:**
+- [`crysCocycles.apply_eq_zero_of_cyclotomicGp`](../../BlochKato.lean/32-crysCocycles.apply_eq_zero_of_cyclotomicGp.md#frag-cc2d81ba) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`fontaine_regularity`](../Regularity.lean/08-fontaine_regularity.md#frag-02571739) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`IsWeilPair.smul_eq_of_fixed_nearOne`](../Regularity.lean/13-IsWeilPair.smul_eq_of_fixed_nearOne.md#frag-56d499b4) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
-- [`crysCocycles.apply_eq_zero_of_cyclotomicGp`](../../BlochKato.lean/32-crysCocycles.apply_eq_zero_of_cyclotomicGp.md#frag-cc2d81ba) · `src/Lib/PadicHodge/BlochKato.lean`
 <!-- /frag:links -->
 
 <a id="frag-bc737d02"></a>

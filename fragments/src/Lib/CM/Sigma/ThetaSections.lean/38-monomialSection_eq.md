@@ -42,19 +42,19 @@ content_hash: 1d200a7feb0f
 - [`translatedYThetaCube_eq_translatedY_mul_theta_cube`](23-translatedYThetaCube_eq_translatedY_mul_theta_cube.md#frag-46ecd1a7)
 
 **Used by:**
-- [`exists_integral_isThetaFunction_twelveTaylor_eq`](../../../../New/Derivatives/Sharpness/BoundAttained.lean/10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-8dac9625) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
-- [`theta_pow_mul_eval_eq_sum_range`](../../Integrality/IntegralSections.lean/09-theta_pow_mul_eval_eq_sum_range.md#frag-95733d08) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`exists_eq_theta_pow_mul_eval`](../../Integrality/IntegralSections.lean/04-exists_eq_theta_pow_mul_eval.md#frag-d8161319) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`theta_pow_mul_eval_eq_sum`](../../Integrality/IntegralSections.lean/08-theta_pow_mul_eval_eq_sum.md#frag-de01ebc9) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`taylorAtZero_monomialSection_eq`](50-constantCoeff_taylorVia-and-3-more.md#frag-e4e73e69)
+- [`theta_pow_mul_eval_eq_sum_range`](../../Integrality/IntegralSections.lean/09-theta_pow_mul_eval_eq_sum_range.md#frag-95733d08) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`monomialSection_mem`](39-monomialSection_mem.md#frag-eaab4a96)
+- [`taylorAtZero_monomialSection_eq`](50-constantCoeff_taylorVia-and-3-more.md#frag-e4e73e69)
+- [`exists_integral_isThetaFunction_twelveTaylor_eq`](../../../../New/Derivatives/Sharpness/BoundAttained.lean/10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-8dac9625) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
 <!-- /frag:links -->
 
 <a id="frag-b479b566"></a>
 ## 1 · `monomialSection_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6dc58da63f2b noted=6dc58da63f2b -->

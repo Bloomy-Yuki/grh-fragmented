@@ -43,15 +43,15 @@ content_hash: d8e7dcbe7e67
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`snd_mem_besselFin`](46-snd_mem_besselFin.md#frag-3018744a)
 - [`mem_besselGroup_iff_sub_one`](17-mem_besselGroup_iff_sub_one.md#frag-9ef11650)
+- [`snd_mem_besselFin`](46-snd_mem_besselFin.md#frag-3018744a)
 <!-- /frag:links -->
 
 <a id="frag-4a48c2a6"></a>
 ## 1 · `mem_besselGroup` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f4e6c72e9271 noted=f4e6c72e9271 -->

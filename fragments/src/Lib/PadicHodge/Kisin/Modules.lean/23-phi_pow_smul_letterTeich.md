@@ -42,15 +42,15 @@ content_hash: 116ae5ab69b3
 - [`FrobGroup.phi_pow_smul`](../KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-e34223e0) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 
 **Used by:**
-- [`phi_pow_smul_constantAt`](../../../../New/Congruences/Lifting/CupProductBound.lean/23-mem_liftIdeal_iff-and-2-more.md#frag-3852f0a9) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`phi_pow_smul_mem_letterPart_iff`](26-gal_smul_mem_letterPart-and-3-more.md#frag-7d330a88)
+- [`phi_pow_smul_constantAt`](../../../../New/Congruences/Lifting/CupProductBound.lean/23-mem_liftIdeal_iff-and-2-more.md#frag-3852f0a9) · `src/New/Congruences/Lifting/CupProductBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-0631bc8c"></a>
 ## 1 · `phi_pow_smul_letterTeich` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=24506bea4d55 noted=24506bea4d55 -->

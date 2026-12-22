@@ -52,7 +52,7 @@ content_hash: 258bdfdc9b29
 ## 1 · `Hom.wittMap_coordRetract` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=08d2513a2190 noted=08d2513a2190 -->

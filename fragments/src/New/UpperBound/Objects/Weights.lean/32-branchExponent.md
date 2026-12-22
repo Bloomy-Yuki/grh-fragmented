@@ -42,22 +42,22 @@ content_hash: 8527c559be0e
 - [`weightY`](25-weightY.md#frag-f3030c70)
 
 **Used by:**
-- [`weylNormSq_restrictedChain_le`](../../Size/ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-0677f356) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`GaugeLe.restrictToY_of_diag`](../../Divisibility/ChainValuation.lean/11-GaugeLe.restrictToY_of_diag.md#frag-6c29516e) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 - [`weylNormSq_restrictToY_le`](../../Divisibility/ChainValuation.lean/13-weylNormSq_restrictToY_le.md#frag-3277813e) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 - [`IsBranchingMap`](../Columns.lean/36-IsBranchingMap.md#frag-3cb53005) · `src/New/UpperBound/Objects/Columns.lean`
-- [`sum_branchExponent`](37-sum_branchExponent.md#frag-3d3b1e07)
-- [`GaugeLe.restrictToY_of_diag`](../../Divisibility/ChainValuation.lean/11-GaugeLe.restrictToY_of_diag.md#frag-6c29516e) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 - [`restrictToY`](../Columns.lean/42-restrictToY.md#frag-7b0d9475) · `src/New/UpperBound/Objects/Columns.lean`
-- [`branchExponent_eq`](35-branchExponent_eq.md#frag-98a70f5c)
+- [`branchExponent_eq`](35-branchExponent_eq.md#frag-ad2c7f58)
+- [`branchExponent_eq_sum_columns`](36-branchExponent_eq_sum_columns.md#frag-eb8336eb)
+- [`sum_branchExponent`](37-sum_branchExponent.md#frag-3d3b1e07)
 - [`exists_integral_eq_mul_inner_restrictToFormY`](../../Seesaw/SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-a798de57) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`branchExponent_eq_sum_columns`](36-branchExponent_eq_sum_columns.md#frag-bed07dd0)
+- [`weylNormSq_restrictedChain_le`](../../Size/ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-0677f356) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-8fb74b0f"></a>
 ## 1 · `branchExponent` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=859e5b3a6d82 noted=859e5b3a6d82 -->

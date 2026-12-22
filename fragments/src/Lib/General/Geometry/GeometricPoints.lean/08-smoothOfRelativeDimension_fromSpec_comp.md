@@ -46,7 +46,7 @@ content_hash: 600a213f6c9d
 ## 1 · `smoothOfRelativeDimension_fromSpec_comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b80f79221baa noted=b80f79221baa -->

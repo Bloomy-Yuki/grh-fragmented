@@ -39,8 +39,8 @@ content_hash: 613786222d4f
 - [`exists_section_mem`](02-exists_section_mem.md#frag-c195e7ae)
 
 **Used by:**
-- [`IsGaloisCovering.etale_of_isPullback`](../GaloisCovers.lean/28-IsGaloisCovering.etale_of_isPullback.md#frag-7f6185b8) · `src/Lib/General/Geometry/GaloisCovers.lean`
 - [`New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints`](../../../Cohomology/Etale/ProperFunctors.lean/28-New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints.md#frag-afcca1dd) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`IsGaloisCovering.etale_of_isPullback`](../GaloisCovers.lean/28-IsGaloisCovering.etale_of_isPullback.md#frag-7f6185b8) · `src/Lib/General/Geometry/GaloisCovers.lean`
 - [`IsDenseFamily.of_fibres`](05-IsDenseFamily.of_fibres.md#frag-b26490b1)
 - [`LineBundle.IsProjEmbedding.nonempty_uniformisation`](../../../Shimura/Uniformisation/LieExponential.lean/23-LineBundle.IsProjEmbedding.nonempty_uniformisation.md#frag-b780fd56) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 <!-- /frag:links -->
@@ -49,7 +49,7 @@ content_hash: 613786222d4f
 ## 1 · `exists_point_over` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b0b92a8e4a9d noted=b0b92a8e4a9d -->

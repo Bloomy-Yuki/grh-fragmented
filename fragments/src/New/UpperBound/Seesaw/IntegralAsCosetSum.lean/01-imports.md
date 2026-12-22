@@ -35,16 +35,15 @@ content_hash: a56756384783
 <!-- frag:links -->
 **Source:** [`src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean` L2–45](../../../../../../src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean#L2-L45) · **File overview:** [IntegralAsCosetSum.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Weil/Periods/BesselIntegral.lean`](../../../../Lib/Weil/Periods/BesselIntegral.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-55a30ef0"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b87f598667c7 noted=b87f598667c7 -->
@@ -55,10 +54,7 @@ import Lib.Weil.Periods.BesselIntegral
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-428c5ee1"></a>

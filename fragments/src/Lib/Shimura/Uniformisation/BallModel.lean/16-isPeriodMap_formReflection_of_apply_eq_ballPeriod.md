@@ -52,7 +52,7 @@ content_hash: 59f5e8fe4323
 ## 1 · `isPeriodMap_formReflection_of_apply_eq_ballPeriod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=500b14a76782 noted=500b14a76782 -->

@@ -47,15 +47,15 @@ content_hash: ae73d2013752
 - [`Shape.BesselIndex`, `Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`IntegralPlace.exists_isLatticeData`](18-IntegralPlace.exists_isLatticeData.md#frag-0875df86)
 - [`IntegralPlace.IsLargeLatticeData`](08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7)
+- [`IntegralPlace.exists_isLatticeData`](18-IntegralPlace.exists_isLatticeData.md#frag-0875df86)
 <!-- /frag:links -->
 
 <a id="frag-cf607fa7"></a>
 ## 1 · `IntegralPlace.IsLatticeData` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fb3286e51a2a noted=fb3286e51a2a -->

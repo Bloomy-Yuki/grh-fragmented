@@ -42,19 +42,19 @@ content_hash: b041a8a54612
 - [`apply_inr_of_mem_besselU`](27-apply_inr_of_mem_besselU.md#frag-304a9080)
 
 **Used by:**
-- [`NormOnePairOccursFrom.besselU_mul`](../../../../New/Spanning/Unfolding/Link.lean/09-NormOnePairOccursFrom.besselU_mul.md#frag-08c7f6f1) · `src/New/Spanning/Unfolding/Link.lean`
-- [`frameGram_inv_mul_mul`](31-frameGram_inv_mul_mul.md#frag-485aeb63)
 - [`frameMatrix_mul`](30-frameMatrix_mul.md#frag-7222b0bb)
+- [`frameGram_inv_mul_mul`](31-frameGram_inv_mul_mul.md#frag-485aeb63)
 - [`frameVector_eq_sum`](../../../../New/Spanning/Bessel/Basic.lean/07-frameVector_eq_sum.md#frag-a3c03269) · `src/New/Spanning/Bessel/Basic.lean`
-- [`frameImage_mul_of_mem_besselU0`](../../../../New/Spanning/Unfolding/Terms.lean/06-frameImage_mul-and-1-more.md#frag-afea8a29) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`New.inv_apply_eStar_eq_sum_frameVector`](../../../../New/Spanning/Bessel/OpenCellBound.lean/06-New.inv_apply_eStar_eq_sum_frameVector.md#frag-f9a42cf1) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`NormOnePairOccursFrom.besselU_mul`](../../../../New/Spanning/Unfolding/Link.lean/09-NormOnePairOccursFrom.besselU_mul.md#frag-08c7f6f1) · `src/New/Spanning/Unfolding/Link.lean`
+- [`frameImage_mul_of_mem_besselU0`](../../../../New/Spanning/Unfolding/Terms.lean/06-frameImage_mul-and-1-more.md#frag-afea8a29) · `src/New/Spanning/Unfolding/Terms.lean`
 <!-- /frag:links -->
 
 <a id="frag-a3234454"></a>
 ## 1 · `submatrix_mul_besselFrame` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fdeb92fa9762 noted=fdeb92fa9762 -->

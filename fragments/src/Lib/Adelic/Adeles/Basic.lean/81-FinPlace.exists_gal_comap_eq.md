@@ -41,11 +41,11 @@ content_hash: d803b07a573e
 - [`FinPlace.mem_comap`](79-FinPlace.mem_comap-and-2-more.md#frag-fc4c3227)
 
 **Used by:**
-- [`q_eq_and_comap_ne_self_of_decompGroup_le`](../../../ClassField/Global/ArtinMap.lean/04-q_eq_and_comap_ne_self_of_decompGroup_le.md#frag-4828f289) · `src/Lib/ClassField/Global/ArtinMap.lean`
 - [`index_re_le_sum_of_hasPrimeDensity`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/12-index_re_le_sum_of_hasPrimeDensity.md#frag-609e66dc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`q_eq_and_comap_ne_self_of_decompGroup_le`](../../../ClassField/Global/ArtinMap.lean/04-q_eq_and_comap_ne_self_of_decompGroup_le.md#frag-4828f289) · `src/Lib/ClassField/Global/ArtinMap.lean`
 - [`exists_quadraticIdeleChar_eq_neg_one`](../../../ClassField/Global/CMSplittingCharacters.lean/18-exists_quadraticIdeleChar_eq_neg_one.md#frag-8a9ae701) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
-- [`isMatchingPairAbove_of_mem_biInvariantPairs`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/14-isMatchingPairAbove_of_mem_biInvariantPairs.md#frag-9b6968b5) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`FinPlace.induction_on_comap`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/17-FinPlace.induction_on_comap.md#frag-bc9c6936) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`isMatchingPairAbove_of_mem_biInvariantPairs`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/14-isMatchingPairAbove_of_mem_biInvariantPairs.md#frag-9b6968b5) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 <!-- /frag:links -->
 
 <a id="frag-41089c7f"></a>

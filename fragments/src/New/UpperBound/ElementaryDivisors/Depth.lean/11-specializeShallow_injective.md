@@ -47,7 +47,7 @@ content_hash: e6781a025f04
 ## 1 · `specializeShallow_injective` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=802691154eaa noted=802691154eaa -->

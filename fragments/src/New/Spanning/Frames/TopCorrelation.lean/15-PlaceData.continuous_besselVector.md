@@ -40,15 +40,15 @@ content_hash: bddd3262ecc6
 - [`PlaceData.IntermediateGroup.besselVector`](../BesselVector.lean/13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-d26ebb79) · `src/New/Spanning/Frames/BesselVector.lean`
 
 **Used by:**
-- [`identDistrib_unfoldedPairing`](29-identDistrib_unfoldedPairing.md#frag-9212965b)
 - [`inner_scaledOrbitalIntegral`](23-inner_scaledOrbitalIntegral.md#frag-d0661183)
+- [`identDistrib_unfoldedPairing`](29-identDistrib_unfoldedPairing.md#frag-9212965b)
 <!-- /frag:links -->
 
 <a id="frag-bef430d2"></a>
 ## 1 · `PlaceData.continuous_besselVector` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=307ff987d7ee noted=307ff987d7ee -->

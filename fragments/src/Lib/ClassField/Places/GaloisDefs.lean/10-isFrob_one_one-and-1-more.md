@@ -39,9 +39,9 @@ content_hash: 27a138167225
 - [`IsFrob`](05-unitsRep-and-2-more.md#frag-0131d1a0)
 
 **Used by:**
-- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 - [`existsUnique_unramified_char`](../LocalFields.lean/22-existsUnique_unramified_char.md#frag-b6e2e02a) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`pow`](../TameInertia.lean/20-mul-and-1-more.md#frag-c58838d1) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 <!-- /frag:links -->
 
 <a id="frag-7e866e11"></a>

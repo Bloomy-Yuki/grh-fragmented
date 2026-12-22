@@ -44,18 +44,18 @@ content_hash: 443bbfd35234
 - [`Gf.supportedOn_mono`](08-mem_stdLevel_iff-and-8-more.md#frag-2c9104f5)
 
 **Used by:**
-- [`embedGL_mem_supportedOn`](../../../../New/UpperBound/Objects/Columns.lean/10-embedGL_mem_supportedOn-and-2-more.md#frag-0a8bad08) · `src/New/UpperBound/Objects/Columns.lean`
-- [`Rows.exists_reductionGL_eq`](../../../ClassField/HeckeCharacter/TameModulus.lean/11-Rows.exists_reductionGL_eq.md#frag-7dc1eb3f) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
-- [`IsMarked.map_ofSplitPlaces_neighborDiagonal`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/11-IsMarked.map_ofSplitPlaces_neighborDiagonal.md#frag-963a1028) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`ofSplitPlaces_mem_stdLevel`](20-ofSplitPlaces_mem_stdLevel.md#frag-b0d1507e)
 - [`SplitTameChar.exists_atPlaces_eq`](../../../ClassField/HeckeCharacter/TameModulus.lean/09-SplitTameChar.exists_atPlaces_eq.md#frag-b9349450) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`Rows.exists_reductionGL_eq`](../../../ClassField/HeckeCharacter/TameModulus.lean/11-Rows.exists_reductionGL_eq.md#frag-7dc1eb3f) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`IsMarked.map_ofSplitPlaces_neighborDiagonal`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/11-IsMarked.map_ofSplitPlaces_neighborDiagonal.md#frag-963a1028) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`embedGL_mem_supportedOn`](../../../../New/UpperBound/Objects/Columns.lean/10-embedGL_mem_supportedOn-and-2-more.md#frag-0a8bad08) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
 <a id="frag-2c9b4bf7"></a>
 ## 1 · `ofSplitPlaces_mem_supportedOn` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=290763875806 noted=290763875806 -->

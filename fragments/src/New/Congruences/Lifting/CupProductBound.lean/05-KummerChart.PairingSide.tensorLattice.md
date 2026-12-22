@@ -40,8 +40,8 @@ content_hash: 62584a1c14ad
 - [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
 **Used by:**
-- [`SidePairing.isSafe_of_orders`](../SafeMoves.lean/05-SidePairing.isSafe_of_orders.md#frag-b2946a2f) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`wittPairing_constantAt_and_extensionForm`](../SafeMoves.lean/02-wittPairing_constantAt_and_extensionForm.md#frag-dbeedbdc) · `src/New/Congruences/Lifting/SafeMoves.lean`
+- [`SidePairing.isSafe_of_orders`](../SafeMoves.lean/05-SidePairing.isSafe_of_orders.md#frag-b2946a2f) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`map_wittPairing_extensionForm`](../SidePoints.lean/39-map_wittPairing_extensionForm.md#frag-ddbf7a3c) · `src/New/Congruences/Lifting/SidePoints.lean`
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 62584a1c14ad
 ## 1 · `KummerChart.PairingSide.tensorLattice` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e605d1d22c2d noted=e605d1d22c2d -->

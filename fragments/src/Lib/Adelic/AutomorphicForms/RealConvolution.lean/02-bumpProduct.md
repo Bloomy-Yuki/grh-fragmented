@@ -40,15 +40,15 @@ content_hash: 94f935b22970
 - [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`isHalfEdge_of_oscillatorPair`](../../../Weil/Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-5dd51ee9) · `src/Lib/Weil/Lift.lean`
 - [`isCuspKernel_typeKernel`](07-isCuspKernel_typeKernel.md#frag-91761c33)
+- [`isHalfEdge_of_oscillatorPair`](../../../Weil/Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-5dd51ee9) · `src/Lib/Weil/Lift.lean`
 <!-- /frag:links -->
 
 <a id="frag-d3d0835a"></a>
 ## 1 · `bumpProduct` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ce3b72116e00 noted=ce3b72116e00 -->

@@ -39,8 +39,8 @@ content_hash: 9fe6cb0f05b3
 - [`PadicField`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-78f2e812) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`exists_inducesPlace`](12-exists_inducesPlace.md#frag-47ee671c)
 - [`denseRange_emb_padicAlgCl`](07-denseRange_emb_padicAlgCl.md#frag-6851a929)
+- [`exists_inducesPlace`](12-exists_inducesPlace.md#frag-47ee671c)
 - [`nonempty_isCompletionEmb_of_isPadicAt`](18-nonempty_isCompletionEmb_of_isPadicAt.md#frag-6bc02aec)
 <!-- /frag:links -->
 
@@ -48,7 +48,7 @@ content_hash: 9fe6cb0f05b3
 ## 1 · `padic_mem_topologicalClosure` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5078ae807303 noted=5078ae807303 -->

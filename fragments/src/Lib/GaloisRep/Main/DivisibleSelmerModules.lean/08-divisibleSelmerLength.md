@@ -53,7 +53,7 @@ content_hash: 07f5985be323
 ## 1 · `divisibleSelmerLength` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7f2a72da7774 noted=7f2a72da7774 -->

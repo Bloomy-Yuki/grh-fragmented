@@ -53,7 +53,7 @@ content_hash: "73727e499309"
 ## 1 · `wittPairing_constantAt_and_extensionForm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=273dd22bf89c noted=273dd22bf89c -->

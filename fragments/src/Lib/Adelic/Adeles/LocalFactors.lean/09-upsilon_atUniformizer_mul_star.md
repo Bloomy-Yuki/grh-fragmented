@@ -44,8 +44,8 @@ content_hash: bbcfa53278ec
 - [`HeckeChar.atUniformizer`, `HeckeChar.finPart`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-1b3859bd) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:**
-- [`avatar_conjGal_mul_frob`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/10-avatar_conjGal_mul_frob.md#frag-a59375da) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`upsilon_locFullIdele_eq_neg_one_of_star_eq`](../../../ClassField/Global/CMSplittingCharacters.lean/25-upsilon_locFullIdele_eq_neg_one_of_star_eq.md#frag-ad31e63b) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`avatar_conjGal_mul_frob`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/10-avatar_conjGal_mul_frob.md#frag-a59375da) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 <!-- /frag:links -->
 
 <a id="frag-6ae661f9"></a>

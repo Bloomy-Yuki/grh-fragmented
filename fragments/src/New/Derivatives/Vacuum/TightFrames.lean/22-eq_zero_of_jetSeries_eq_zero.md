@@ -46,9 +46,9 @@ content_hash: 3a864a666a56
 - [`realVac`](../../../../Lib/Weil/Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554) · `src/Lib/Weil/Fock/Basic.lean`
 
 **Used by:**
-- [`eq_zero_of_map_eq_zero`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/06-eq_zero_of_map_eq_zero.md#frag-41a9dc3d) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`New.Parameters.exists_isJetConjugation`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/04-New.Parameters.exists_isJetConjugation.md#frag-f343c5be) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`New.Space.map_selfDualAddChar_of_isJetConjugate`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/03-New.Space.map_selfDualAddChar_of_isJetConjugate.md#frag-fe37433f) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`New.Parameters.exists_isJetConjugation`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/04-New.Parameters.exists_isJetConjugation.md#frag-f343c5be) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`eq_zero_of_map_eq_zero`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/06-eq_zero_of_map_eq_zero.md#frag-41a9dc3d) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-700d2643"></a>

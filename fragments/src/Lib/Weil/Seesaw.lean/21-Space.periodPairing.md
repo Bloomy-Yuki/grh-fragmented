@@ -45,26 +45,26 @@ content_hash: a9dbf9a1ef02
 - [`Space.integrable_moderate_mul_forms`](20-Space.integrable_moderate_mul_forms.md#frag-e67cb7ac)
 
 **Used by:**
-- [`Exchange.seesaw_periods`](28-Exchange.seesaw_periods.md#frag-0cf3dc1c)
-- [`diagonalPeriodForm_formRep`](../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/06-diagonalPeriodForm_formRep.md#frag-2eb5a2ca) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`Exchange.integral_kernel_mul_forms_eq_integral_periodPairing`](26-Exchange.integral_kernel_mul_forms_eq_integral_periodPairing.md#frag-d6078891)
+- [`Exchange.IsSeesawMatched`](27-Exchange.IsSeesawMatched.md#frag-b90ab2bc)
+- [`Exchange.seesaw_periods`](28-Exchange.seesaw_periods.md#frag-530d2ac5)
+- [`columnPeriod`](../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/14-columnPeriod.md#frag-a737d22b) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`rowPeriod`](../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/15-rowPeriod.md#frag-e0591bfb) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`periodPairing_columnLineKernel_eq`](../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/25-periodPairing_columnLineKernel_eq.md#frag-cd360beb) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`columnPeriod_eq_mul_rowPeriod`](../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/26-columnPeriod_eq_mul_rowPeriod.md#frag-eb988b30) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`exists_forall_diagonalPeriodForm_ne_zero`](../../../New/Determinant/AuxiliaryForms/FirstPath.lean/10-exists_forall_diagonalPeriodForm_ne_zero.md#frag-7472beaa) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
 - [`IsFlatRestriction.integral_lowerChainUpTo`](../../../New/Determinant/AuxiliaryForms/FirstPath.lean/14-IsFlatRestriction.integral_lowerChainUpTo.md#frag-39c6ca14) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`diagonalPeriodForm_formRep`](../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/06-diagonalPeriodForm_formRep.md#frag-2eb5a2ca) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`exists_petersson_eq_diagonalPeriodForm`](../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/09-exists_petersson_eq_diagonalPeriodForm.md#frag-a37f9fd2) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`isProportional_lastPathPeriod`](../../../New/Determinant/AuxiliaryForms/LastPath.lean/37-isProportional_lastPathPeriod.md#frag-55abd114) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`diagonalPeriodForm`](../../../New/Determinant/AuxiliaryForms/PathData.lean/46-diagonalPeriodForm.md#frag-5e1232ad) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
-- [`Exchange.integral_kernel_mul_forms_eq_integral_periodPairing`](26-Exchange.integral_kernel_mul_forms_eq_integral_periodPairing.md#frag-67053100)
-- [`exists_forall_diagonalPeriodForm_ne_zero`](../../../New/Determinant/AuxiliaryForms/FirstPath.lean/10-exists_forall_diagonalPeriodForm_ne_zero.md#frag-7472beaa) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`periodPairing_columnLineKernel_eq`](../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/25-periodPairing_columnLineKernel_eq.md#frag-8a02231d) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`exists_petersson_eq_diagonalPeriodForm`](../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/09-exists_petersson_eq_diagonalPeriodForm.md#frag-a37f9fd2) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`columnPeriod`](../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/14-columnPeriod.md#frag-a737d22b) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`Exchange.IsSeesawMatched`](27-Exchange.IsSeesawMatched.md#frag-b90ab2bc)
-- [`rowPeriod`](../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/15-rowPeriod.md#frag-e0591bfb) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`columnPeriod_eq_mul_rowPeriod`](../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/26-columnPeriod_eq_mul_rowPeriod.md#frag-eb988b30) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 <!-- /frag:links -->
 
 <a id="frag-10f7126c"></a>
 ## 1 · `Space.periodPairing` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=305009f96f28 noted=305009f96f28 -->

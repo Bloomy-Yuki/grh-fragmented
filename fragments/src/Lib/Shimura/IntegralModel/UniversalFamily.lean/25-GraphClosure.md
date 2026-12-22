@@ -43,27 +43,27 @@ content_hash: fb54a0fd3c36
 - [`ModuliPoint.act`](../../Uniformisation/AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
-- [`UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq`](../TowerExistence.lean/12-UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq.md#frag-3d840f0c) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`New.Variety.UniversalFamily.GraphClosure.exists_forall_eq_apply_mk_of_translate`](../TowerExistence.lean/06-New.Variety.UniversalFamily.GraphClosure.exists_forall_eq_ap.md#frag-405e04d2) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`holomorphicAt_point`](../BallImmersion.lean/08-holomorphicAt_point.md#frag-48855b44) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
-- [`exists_arc_centre_eq`](../BallImmersion.lean/10-exists_arc_centre_eq.md#frag-5145fd15) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
-- [`New.Variety.UniversalFamily.GraphClosure.congruenceRelation`](../TowerExistence.lean/03-New.Variety.UniversalFamily.GraphClosure.congruenceRelation.md#frag-59a94b8b) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`point_surjective`](../BallImmersion.lean/11-point_surjective.md#frag-5ae51694) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
-- [`UniversalFamily.GraphClosure.point_comp_proj_towerPairs`](../TowerExistence.lean/10-UniversalFamily.GraphClosure.point_comp_proj_towerPairs.md#frag-65c73f67) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`instance (C : U.GraphClosure γ ν) : HasProjEmbedding C.sche…`](27-instance-HasProjEmbedding-X.total.hom-and-2-more.md#frag-6f40a5ba)
-- [`New.Variety.exists_model`](../TowerExistence.lean/13-New.Variety.exists_model.md#frag-857ea4e3) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`UniversalFamily.GraphClosure.exists_deck_towerPairs`](../TowerExistence.lean/11-UniversalFamily.GraphClosure.exists_deck_towerPairs.md#frag-a44e5f23) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`GraphClosure.exists_level_point_eq`](28-GraphClosure.exists_level_point_eq.md#frag-aad29be2)
-- [`New.Variety.UniversalFamily.GraphClosure.exists_point_act_eq`](../TowerExistence.lean/05-New.Variety.UniversalFamily.GraphClosure.exists_point_act_eq.md#frag-df61824a) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-e7f4a83c) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`exists_arc`](../BallImmersion.lean/09-exists_arc.md#frag-f16fffe5) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`exists_arc_centre_eq`](../BallImmersion.lean/10-exists_arc_centre_eq.md#frag-5145fd15) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`point_surjective`](../BallImmersion.lean/11-point_surjective.md#frag-5ae51694) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`New.Variety.UniversalFamily.GraphClosure.congruenceRelation`](../TowerExistence.lean/03-New.Variety.UniversalFamily.GraphClosure.congruenceRelation.md#frag-59a94b8b) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-e7f4a83c) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`New.Variety.UniversalFamily.GraphClosure.exists_point_act_eq`](../TowerExistence.lean/05-New.Variety.UniversalFamily.GraphClosure.exists_point_act_eq.md#frag-df61824a) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`New.Variety.UniversalFamily.GraphClosure.exists_forall_eq_apply_mk_of_translate`](../TowerExistence.lean/06-New.Variety.UniversalFamily.GraphClosure.exists_forall_eq_ap.md#frag-405e04d2) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`UniversalFamily.GraphClosure.point_comp_proj_towerPairs`](../TowerExistence.lean/10-UniversalFamily.GraphClosure.point_comp_proj_towerPairs.md#frag-65c73f67) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`UniversalFamily.GraphClosure.exists_deck_towerPairs`](../TowerExistence.lean/11-UniversalFamily.GraphClosure.exists_deck_towerPairs.md#frag-a44e5f23) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq`](../TowerExistence.lean/12-UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq.md#frag-3d840f0c) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`New.Variety.exists_model`](../TowerExistence.lean/13-New.Variety.exists_model.md#frag-857ea4e3) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`instance (C : U.GraphClosure γ ν) : HasProjEmbedding C.sche…`](27-instance-HasProjEmbedding-X.total.hom-and-2-more.md#frag-6f40a5ba)
+- [`GraphClosure.exists_level_point_eq`](28-GraphClosure.exists_level_point_eq.md#frag-aad29be2)
 <!-- /frag:links -->
 
 <a id="frag-a566bbc4"></a>
 ## 1 · `GraphClosure` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=93118073414d noted=93118073414d -->

@@ -49,15 +49,15 @@ content_hash: 2671ed3aca59
 **Used by:**
 - [`mem_liftIdeal_of_mul_eq_mul_smul_sub`](33-mem_liftIdeal_of_mul_eq_mul_smul_sub.md#frag-3dae2fee)
 - [`PairingSide.projTrivial_coeff_sub_mem_withOrders`](../LongGap.lean/13-PairingSide.projTrivial_coeff_sub_mem_withOrders.md#frag-68632b71) · `src/New/Congruences/Lifting/LongGap.lean`
-- [`pointsOver_nonempty_of_killsCokernel`](../SidePoints.lean/28-pointsOver_nonempty_of_killsCokernel.md#frag-7455b439) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`PairingSide.pointsOver_nonempty_of_long_gap`](../LongGap.lean/16-PairingSide.pointsOver_nonempty_of_long_gap.md#frag-d070ad24) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`pointsOver_nonempty_of_killsCokernel`](../SidePoints.lean/28-pointsOver_nonempty_of_killsCokernel.md#frag-7455b439) · `src/New/Congruences/Lifting/SidePoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-360a4e2c"></a>
 ## 1 · `constantAt_mem_stdOrdersPart` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b1f8643cb4be noted=b1f8643cb4be -->

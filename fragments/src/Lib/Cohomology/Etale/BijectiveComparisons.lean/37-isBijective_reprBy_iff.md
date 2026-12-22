@@ -46,16 +46,16 @@ content_hash: e6cc8a91266d
 - [`Comparison.bijective_iff_of_comm_sq`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-0b085fb7) · `src/Lib/General/Algebra/LongExactSequences.lean`
 
 **Used by:**
-- [`HasPartitions.isCohomDense_partition`](../DenseSubfunctors.lean/23-HasPartitions.isCohomDense_partition.md#frag-1bf1ea91) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`isBijective_of_repr`](38-isBijective_of_repr.md#frag-257d1474)
-- [`Comparison.IsBijective.transfer`](../../../PadicComparison/Descent/AlmostDescent.lean/28-Comparison.IsBijective.transfer.md#frag-3068dd5c) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`subsingleton_H_freeAb_tiltPointsSum`](../../ProjectiveLine/PerfectLine.lean/16-subsingleton_H_freeAb_tiltPointsSum.md#frag-6aa7d3a1) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
-- [`IsLine.of_acyclic`](../../../PadicComparison/ToricTower.lean/12-IsLine.of_acyclic.md#frag-77b9e596) · `src/Lib/PadicComparison/ToricTower.lean`
-- [`surjective_restrict_of_quotient_sieve`](../../TorsionTheories.lean/07-surjective_restrict_of_quotient_sieve.md#frag-acc7b469) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`exists_isPointwiseSurjective_and_isAcyclicAt`](../../../PadicComparison/Descent/AlmostDescent.lean/30-exists_isPointwiseSurjective_and_isAcyclicAt.md#frag-c7e22bc1) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`HasPartitions.isCohomDense_partition`](../DenseSubfunctors.lean/23-HasPartitions.isCohomDense_partition.md#frag-1bf1ea91) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`IsAcyclicOver.of_bijective`](../FilteredLimits.lean/11-IsAcyclicOver.of_bijective.md#frag-f8b09141) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`subsingleton_H_freeAb_tiltPointsSum`](../../ProjectiveLine/PerfectLine.lean/16-subsingleton_H_freeAb_tiltPointsSum.md#frag-6aa7d3a1) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
 - [`isCohomEquiv_tensorCoeff_gluing`](../../ProjectiveLine/PerfectLine.lean/22-isCohomEquiv_tensorCoeff_gluing.md#frag-fa100695) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`surjective_restrict_of_quotient_sieve`](../../TorsionTheories.lean/07-surjective_restrict_of_quotient_sieve.md#frag-acc7b469) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`map_eq_zero_of_dies_along_quotient_sieve`](../../TorsionTheories.lean/08-map_eq_zero_of_dies_along_quotient_sieve.md#frag-fc8aa2e5) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`Comparison.IsBijective.transfer`](../../../PadicComparison/Descent/AlmostDescent.lean/28-Comparison.IsBijective.transfer.md#frag-3068dd5c) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`exists_isPointwiseSurjective_and_isAcyclicAt`](../../../PadicComparison/Descent/AlmostDescent.lean/30-exists_isPointwiseSurjective_and_isAcyclicAt.md#frag-c7e22bc1) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`IsLine.of_acyclic`](../../../PadicComparison/ToricTower.lean/12-IsLine.of_acyclic.md#frag-77b9e596) · `src/Lib/PadicComparison/ToricTower.lean`
 <!-- /frag:links -->
 
 <a id="frag-2f86f947"></a>

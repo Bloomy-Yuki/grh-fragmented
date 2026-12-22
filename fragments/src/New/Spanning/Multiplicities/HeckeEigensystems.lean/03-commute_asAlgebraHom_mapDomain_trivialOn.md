@@ -52,7 +52,7 @@ content_hash: 668bce8d0abe
 ## 1 · `commute_asAlgebraHom_mapDomain_trivialOn` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d747195dfc6d noted=d747195dfc6d -->

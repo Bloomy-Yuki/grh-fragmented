@@ -50,7 +50,7 @@ content_hash: e579442b9f5d
 ## 1 · `Pic.ParallelogramLaw.pairing_add_add_pairing_sub` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1aa30ab82b95 noted=1aa30ab82b95 -->

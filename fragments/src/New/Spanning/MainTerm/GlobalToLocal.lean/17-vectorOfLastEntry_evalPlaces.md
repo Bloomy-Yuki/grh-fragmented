@@ -44,15 +44,15 @@ content_hash: ef7bd8c84059
 - [`star_evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/21-star_evalPlaces.md#frag-e201a2fa) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 
 **Used by:**
-- [`IsFillingData.siegel_sum_le_lintegral_sphere`](../SiegelTopBound.lean/22-IsFillingData.siegel_sum_le_lintegral_sphere.md#frag-261cd823) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`IsFillingData.testFunction_mulVec`](../SiegelTopBound.lean/14-IsFillingData.testFunction_mulVec.md#frag-734f1e39) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`IsFillingData.siegel_sum_le_lintegral_sphere`](../SiegelTopBound.lean/22-IsFillingData.siegel_sum_le_lintegral_sphere.md#frag-261cd823) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-35470dd8"></a>
 ## 1 · `vectorOfLastEntry_evalPlaces` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3ac894a7dd2a noted=3ac894a7dd2a -->

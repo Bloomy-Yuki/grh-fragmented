@@ -26,7 +26,7 @@
 | 14 | [`hasLineFormula_of_lerayHirsch_ne_zero`](14-hasLineFormula_of_lerayHirsch_ne_zero.md) | lemma | 385–473 | — | — | ⬜ | *not described yet* |
 | 15 | [`hasLineFormula_locallyConstant`](15-hasLineFormula_locallyConstant.md) | lemma | 476–530 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TiltedLineFormula.lean](../TiltedLineFormula.lean/README.md) · [LineIntegration.lean](../../../PadicComparison/Duality/LineIntegration.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`](../TiltedLineFormula.lean/README.md) · [`src/Lib/PadicComparison/Duality/LineIntegration.lean`](../../../PadicComparison/Duality/LineIntegration.lean/README.md)
 
-**Used by files:** [SmoothBaseChange.lean](../../SmoothBaseChange.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/SmoothBaseChange.lean`](../../SmoothBaseChange.lean/README.md)
 <!-- /frag:index -->

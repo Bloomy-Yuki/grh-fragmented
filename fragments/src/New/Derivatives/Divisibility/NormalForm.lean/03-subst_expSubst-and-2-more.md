@@ -40,8 +40,8 @@ content_hash: 079e7b252ee8
 - [`expSubst`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 
 **Used by:**
-- [`rescale_thetaProd_eq_mul_expSubst`](../../FormalGroup/ThetaProducts.lean/15-rescale_thetaProd_eq_mul_expSubst.md#frag-10c11d76) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`HasNormalForm.exists_subst_eq_mul_expSubst`](10-HasNormalForm.exists_subst_eq_mul_expSubst.md#frag-b84d3662)
+- [`rescale_thetaProd_eq_mul_expSubst`](../../FormalGroup/ThetaProducts.lean/15-rescale_thetaProd_eq_mul_expSubst.md#frag-10c11d76) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`dvd_subst_coupling`](../Count.lean/13-dvd_subst_coupling.md#frag-269ee891) · `src/New/Derivatives/Divisibility/Count.lean`
 - [`rescale_couplingSum`](07-rescale_couplingSum.md#frag-347df845)
 <!-- /frag:links -->

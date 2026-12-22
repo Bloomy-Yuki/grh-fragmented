@@ -39,15 +39,15 @@ content_hash: d11f0079e46a
 - [`New.exists_eigencharacter_of_ne_bot`](10-New.exists_eigencharacter_of_ne_bot.md#frag-92420af1)
 
 **Used by:**
-- [`exists_sorted_isIwahoriEigen_of_diagGL_smul`](../../../LocalGL/Iwahori/SortedExponents.lean/19-exists_sorted_isIwahoriEigen_of_diagGL_smul.md#frag-1df567ba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`New.GaloisRep.exists_central_eigenform`](../../../GaloisRep/Main/SeedRepresentation.lean/05-New.GaloisRep.exists_central_eigenform.md#frag-7cc0c743) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`exists_sorted_isIwahoriEigen_of_diagGL_smul`](../../../LocalGL/Iwahori/SortedExponents.lean/19-exists_sorted_isIwahoriEigen_of_diagGL_smul.md#frag-1df567ba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 <!-- /frag:links -->
 
 <a id="frag-ebf00d2d"></a>
 ## 1 · `New.exists_eigencharacter` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a6a217e94304 noted=a6a217e94304 -->

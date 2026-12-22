@@ -45,7 +45,7 @@ content_hash: 3fadf77e76ea
 ## 1 · `padicInt_sum_four_squares` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5cbf05256301 noted=5cbf05256301 -->

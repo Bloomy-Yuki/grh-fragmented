@@ -42,21 +42,21 @@ content_hash: afd5e6d7581f
 - [`glMultiplier_star`](43-glMultiplier_star.md#frag-8f84091a)
 
 **Used by:**
-- [`upsilon_mul_finMultiplier`](55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-006ade63)
-- [`isAdmissibleCombination_weil_of_mem_localLevel`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/11-isAdmissibleCombination_weil_of_mem_localLevel.md#frag-690b11bf) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`omega_finHeisenbergOp_intVacuum`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/12-omega_finHeisenbergOp_intVacuum.md#frag-785f3538) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
 - [`weilMatrixCoeff_mul`](../../../SiegelWeil/RallisInner/Doubling.lean/25-weilMatrixCoeff_mul.md#frag-86ecc3bc) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`adelicAction`](../AdelicRepresentation.lean/09-adelicAction.md#frag-9c3e95d9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`finMultiplier_mul_smul_mul_eq`](../FiniteCocycle.lean/07-finMultiplier_mul_smul_mul_eq.md#frag-d450f885) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
-- [`projOn_omega`](../VacuumProjections.lean/39-projOn_omega.md#frag-e4ce8864) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`finProjAction`](../FiniteCocycle.lean/02-finProjAction.md#frag-e6d35339) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`finMultiplier_mul_smul_mul_eq`](../FiniteCocycle.lean/07-finMultiplier_mul_smul_mul_eq.md#frag-d450f885) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`upsilon_mul_finMultiplier`](55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-006ade63)
+- [`projOn_omega`](../VacuumProjections.lean/39-projOn_omega.md#frag-e4ce8864) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`omega_finHeisenbergOp_intVacuum`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/12-omega_finHeisenbergOp_intVacuum.md#frag-785f3538) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
+- [`isAdmissibleCombination_weil_of_mem_localLevel`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/11-isAdmissibleCombination_weil_of_mem_localLevel.md#frag-690b11bf) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 <!-- /frag:links -->
 
 <a id="frag-6d855a66"></a>
 ## 1 · `finMultiplier_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ff80c215b4f2 noted=ff80c215b4f2 -->

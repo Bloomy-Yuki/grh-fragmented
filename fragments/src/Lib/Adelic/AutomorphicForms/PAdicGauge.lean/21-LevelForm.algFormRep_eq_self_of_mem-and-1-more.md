@@ -51,8 +51,8 @@ content_hash: caad65240b2c
 - [`maxCompactAt_le_levelOf`](17-maxCompactAt_le_levelOf.md#frag-20b7272f)
 
 **Used by:**
-- [`heckePolyOnForms`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`LevelPlaces.LevelForm.innerAt_heckePolyOnForms`](../../../../New/OneLift/TestedForms.lean/16-LevelPlaces.LevelForm.innerAt_heckePolyOnForms.md#frag-ca4600b7) · `src/New/OneLift/TestedForms.lean`
+- [`heckePolyOnForms`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-1a9c1976"></a>

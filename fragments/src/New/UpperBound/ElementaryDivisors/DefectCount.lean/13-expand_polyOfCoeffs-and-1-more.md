@@ -42,8 +42,8 @@ content_hash: c384f909d3e3
 - [`residueExponent`](09-residueExponent.md#frag-b64c5cd4)
 
 **Used by:**
-- [`FrobeniusCycle.polyAction_powerPacking`](15-FrobeniusCycle.polyAction_powerPacking.md#frag-6962b26b)
 - [`coeff_powerPacking`](14-coeff_powerPacking.md#frag-8cba7712)
+- [`FrobeniusCycle.polyAction_powerPacking`](15-FrobeniusCycle.polyAction_powerPacking.md#frag-6962b26b)
 <!-- /frag:links -->
 
 <a id="frag-7889cf6d"></a>

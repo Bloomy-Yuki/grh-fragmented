@@ -55,7 +55,7 @@ content_hash: 62fd903b676e
 ## 1 · `isForm_rallisSeries` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d72bd22d99f1 noted=d72bd22d99f1 -->

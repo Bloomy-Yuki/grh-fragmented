@@ -18,7 +18,7 @@
 | 6 | [`integral_theta_mul_algFormCoeff_add`](06-integral_theta_mul_algFormCoeff_add.md) | lemma | 253–281 | — | — | ⬜ | *not described yet* |
 | 7 | [`isThetaLift_thetaKernel`](07-isThetaLift_thetaKernel.md) | lemma | 284–363 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [AutomorphicAsAlgebraic.lean](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/README.md) · [HolomorphicFamilies.lean](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/README.md) · [ThetaKernelDefs.lean](../ThetaKernelDefs.lean/README.md) · [Lift.lean](../../Lift.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/README.md) · [`src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/README.md) · [`src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`](../ThetaKernelDefs.lean/README.md) · [`src/Lib/Weil/Lift.lean`](../../Lift.lean/README.md)
 
-**Used by files:** [ThetaLift.lean](../../../GaloisRep/Main/ThetaLift.lean/README.md) · [CharacterLift.lean](../../../../New/OneLift/HeckeValues/CharacterLift.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Main/ThetaLift.lean`](../../../GaloisRep/Main/ThetaLift.lean/README.md) · [`src/New/OneLift/HeckeValues/CharacterLift.lean`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/README.md)
 <!-- /frag:index -->

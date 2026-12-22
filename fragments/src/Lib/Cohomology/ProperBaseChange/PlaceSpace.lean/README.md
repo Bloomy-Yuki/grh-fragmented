@@ -42,7 +42,7 @@
 | 30 | [`finiteValueSubring_mem_or_inv_mem`](30-finiteValueSubring_mem_or_inv_mem.md) | lemma | 594–600 | — | — | ⬜ | *not described yet* |
 | 31 | [`exists_eq_projHom_comp_of_le_finiteValueSubring`](31-exists_eq_projHom_comp_of_le_finiteValueSubring.md) | lemma | 603–617 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FilteredLimits.lean](../../Etale/FilteredLimits.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Etale/FilteredLimits.lean`](../../Etale/FilteredLimits.lean/README.md)
 
-**Used by files:** [PointsOfProperSchemes.lean](../../../General/Geometry/PointsOfProperSchemes.lean/README.md)
+**Used by files:** [`src/Lib/General/Geometry/PointsOfProperSchemes.lean`](../../../General/Geometry/PointsOfProperSchemes.lean/README.md)
 <!-- /frag:index -->

@@ -50,7 +50,7 @@ content_hash: 91cf68c96a04
 ## 1 · `exists_empty_eq_sum_and_insert_eq_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3daf9628d4bf noted=3daf9628d4bf -->

@@ -44,8 +44,8 @@ content_hash: 789531103ba7
 - [`New.Variety.eq_pull_zero_section`](15-New.Variety.eq_pull_zero_section.md#frag-babf44c4)
 
 **Used by:**
-- [`eq_of_comp_eq_of_pull_picClass_eq`](../../CongruenceRelation/HeckeNeighbours.lean/21-eq_of_comp_eq_of_pull_picClass_eq.md#frag-0fc74d20) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`pairing_smul_eq_of_comp_eq_smul`](../../CongruenceRelation/HeckeNeighbours.lean/19-pairing_smul_eq_of_comp_eq_smul.md#frag-15ae65f8) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`eq_of_comp_eq_of_pull_picClass_eq`](../../CongruenceRelation/HeckeNeighbours.lean/21-eq_of_comp_eq_of_pull_picClass_eq.md#frag-0fc74d20) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`isLinear_and_pairing_eq_of_reduction`](../../Deformation/TangentBound.lean/08-isLinear_and_pairing_eq_of_reduction.md#frag-9a0c2a08) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 <!-- /frag:links -->
 

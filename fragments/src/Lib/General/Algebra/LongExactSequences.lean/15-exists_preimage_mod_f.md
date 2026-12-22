@@ -47,7 +47,7 @@ content_hash: 47e76c603faf
 ## 1 · `exists_preimage_mod_f` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9b21a327918e noted=9b21a327918e -->

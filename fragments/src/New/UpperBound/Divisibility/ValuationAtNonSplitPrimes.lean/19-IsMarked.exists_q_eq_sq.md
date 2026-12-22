@@ -53,7 +53,7 @@ content_hash: 34a855358f0b
 ## 1 · `IsMarked.exists_q_eq_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6cc97540c033 noted=6cc97540c033 -->

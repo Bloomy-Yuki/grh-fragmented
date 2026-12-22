@@ -47,7 +47,7 @@ content_hash: cd57cce3ae7d
 ## 1 · `mem_image_tsupport_of_fibreIntegral_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e2ac7656076d noted=e2ac7656076d -->

@@ -45,36 +45,36 @@ content_hash: 2b7ac7ea9e4a
 - [`amplitude`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-98704a8b) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`IsFillingData.exists_injective_mem_besselU_and_isIntegralOff`](../GlobalToLocal.lean/27-IsFillingData.exists_injective_mem_besselU_and_isIntegralOff.md#frag-01ed0471) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`IsFillingData.sum_sq_norm_sum_cosetAmplitude_le_headSumNormSq`](../SiegelTopBound.lean/19-IsFillingData.sum_sq_norm_sum_cosetAmplitude_le_headSumNormS.md#frag-09af02be) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`IsFillingData.extendedBesselChar_toPlaces_translateByClassReps`](../GlobalToLocal.lean/28-IsFillingData.extendedBesselChar_toPlaces_translateByClassRe.md#frag-227a0a51) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`isIntegralOff_weylElem_mul`](../GlobalToLocal.lean/10-isIntegralOff_weylElem_mul.md#frag-43432c03) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`IsFillingData.exists_scaledSiegelConst_eq_and_massRatio_le`](../SiegelTopBound.lean/11-IsFillingData.exists_scaledSiegelConst_eq_and_massRatio_le.md#frag-448585ad) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le_fiberPairing`](../SiegelTopBound.lean/20-IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le_fiberPai.md#frag-46fc0e4b) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`exists_isIntegralOff_toPlaces_eq`](10-exists_isIntegralOff_toPlaces_eq.md#frag-49862f3f)
-- [`mem_unitaryLevel_iff`](11-mem_unitaryLevel_iff.md#frag-531e0781)
 - [`range_toPlaces_latticeStabilizer`](../../Frames/FixedLines.lean/08-range_toPlaces_latticeStabilizer.md#frag-5aca3187) · `src/New/Spanning/Frames/FixedLines.lean`
-- [`IsFillingData.psi_simpleRootSum_eq_unipotentChar`](../GlobalToLocal.lean/21-IsFillingData.psi_simpleRootSum_eq_unipotentChar.md#frag-6f220753) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`sum_norm_sum_cosetAmplitude_sq_le`](../EnergyEstimate.lean/15-sum_norm_sum_cosetAmplitude_sq_le.md#frag-7db2e95a) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
-- [`isIntegralOff_of_mem_termsOver`](../GlobalToLocal.lean/09-isIntegralOff_of_mem_termsOver.md#frag-87da0b24) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`mem_latticeStabilizer_iff`](12-mem_latticeStabilizer_iff.md#frag-90e178e0)
-- [`IsFillingData.card_reducedImage_mul_measure_congruenceSubgroup_eq`](../GlobalToLocal.lean/24-IsFillingData.card_reducedImage_mul_measure_congruenceSubgro.md#frag-9d644c92) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`IsFillingData.mem_principalLevel_iff`](../GlobalToLocal.lean/20-IsFillingData.mem_principalLevel_iff-and-1-more.md#frag-9e2f7a37) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`IsFillingData.classes_eq_and_eq_of_inv_mul_mem_congruenceSubgroup`](../SiegelTopBound.lean/17-IsFillingData.classes_eq_and_eq_of_inv_mul_mem_congruenceSub.md#frag-9f110b58) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`IsFillingData.scaledOrbitalIntegral_smul_eq_cosetAmplitude`](../GlobalToLocal.lean/31-IsFillingData.scaledOrbitalIntegral_smul_eq_cosetAmplitude.md#frag-b0dfcdf2) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`x₀Part_mem_integralOff`](../SiegelTopBound.lean/23-x0Part_mem_integralOff.md#frag-b14141ad) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`IsFillingData.cosetAmplitude_eq_kloostermanSum_smul`](../GlobalToLocal.lean/30-IsFillingData.cosetAmplitude_eq_kloostermanSum_smul.md#frag-b8fc60a9) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](../SiegelTopBound.lean/24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-d200321f) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le`](../EnergyEstimate.lean/14-IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le.md#frag-d3f91528) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
-- [`NamesLink`](../GlobalToLocal.lean/11-NamesLink.md#frag-d8499601) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`sum_norm_sum_cosetAmplitude_sq_le`](../EnergyEstimate.lean/15-sum_norm_sum_cosetAmplitude_sq_le.md#frag-7db2e95a) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
+- [`exists_isIntegralOff_toPlaces_eq`](10-exists_isIntegralOff_toPlaces_eq.md#frag-49862f3f)
+- [`mem_unitaryLevel_iff`](11-mem_unitaryLevel_iff.md#frag-c0d2e3b1)
+- [`mem_latticeStabilizer_iff`](12-mem_latticeStabilizer_iff.md#frag-90e178e0)
 - [`isMulLeftInvariant_haar_inv`](19-isMulLeftInvariant_haar_inv.md#frag-e4a1f71e)
+- [`isIntegralOff_of_mem_termsOver`](../GlobalToLocal.lean/09-isIntegralOff_of_mem_termsOver.md#frag-b8da3d9e) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`isIntegralOff_weylElem_mul`](../GlobalToLocal.lean/10-isIntegralOff_weylElem_mul.md#frag-43432c03) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`NamesLink`](../GlobalToLocal.lean/11-NamesLink.md#frag-d8499601) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`exists_amplitudeSum_eq_sum_cosetAmplitude`](../GlobalToLocal.lean/16-exists_amplitudeSum_eq_sum_cosetAmplitude.md#frag-f17ceeb3) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`IsFillingData.mem_principalLevel_iff`](../GlobalToLocal.lean/20-IsFillingData.mem_principalLevel_iff-and-1-more.md#frag-9e2f7a37) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`IsFillingData.psi_simpleRootSum_eq_unipotentChar`](../GlobalToLocal.lean/21-IsFillingData.psi_simpleRootSum_eq_unipotentChar.md#frag-6f220753) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`IsFillingData.card_reducedImage_mul_measure_congruenceSubgroup_eq`](../GlobalToLocal.lean/24-IsFillingData.card_reducedImage_mul_measure_congruenceSubgro.md#frag-9d644c92) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`IsFillingData.mem_termsOver_iff`](../GlobalToLocal.lean/26-IsFillingData.mem_termsOver_iff.md#frag-f357cd42) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`hasSum_besselOrbitalIntegral_cosetAmplitude`](../GlobalToLocal.lean/25-hasSum_besselOrbitalIntegral_cosetAmplitude.md#frag-0cd90fac) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`IsFillingData.exists_injective_mem_besselU_and_isIntegralOff`](../GlobalToLocal.lean/27-IsFillingData.exists_injective_mem_besselU_and_isIntegralOff.md#frag-a65205e4) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`IsFillingData.extendedBesselChar_toPlaces_translateByClassReps`](../GlobalToLocal.lean/28-IsFillingData.extendedBesselChar_toPlaces_translateByClassRe.md#frag-227a0a51) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`IsFillingData.cosetAmplitude_eq_kloostermanSum_smul`](../GlobalToLocal.lean/30-IsFillingData.cosetAmplitude_eq_kloostermanSum_smul.md#frag-cbc49f0c) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`IsFillingData.scaledOrbitalIntegral_smul_eq_cosetAmplitude`](../GlobalToLocal.lean/31-IsFillingData.scaledOrbitalIntegral_smul_eq_cosetAmplitude.md#frag-b0dfcdf2) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`IsFillingData.exists_scaledSiegelConst_eq_and_massRatio_le`](../SiegelTopBound.lean/11-IsFillingData.exists_scaledSiegelConst_eq_and_massRatio_le.md#frag-448585ad) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`IsFillingData.classes_eq_and_eq_of_inv_mul_mem_congruenceSubgroup`](../SiegelTopBound.lean/17-IsFillingData.classes_eq_and_eq_of_inv_mul_mem_congruenceSub.md#frag-9f110b58) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`IsFillingData.sum_sq_norm_sum_cosetAmplitude_le_headSumNormSq`](../SiegelTopBound.lean/19-IsFillingData.sum_sq_norm_sum_cosetAmplitude_le_headSumNormS.md#frag-09af02be) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le_fiberPairing`](../SiegelTopBound.lean/20-IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le_fiberPai.md#frag-46fc0e4b) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`x₀Part_mem_integralOff`](../SiegelTopBound.lean/23-x0Part_mem_integralOff.md#frag-b14141ad) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](../SiegelTopBound.lean/24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-d200321f) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`linkSecondMoment_isOpenElement_le`](../EnergyEstimate.lean/16-linkSecondMoment_isOpenElement_le.md#frag-f8f0d6ab) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
+- [`hasSum_besselOrbitalIntegral_cosetAmplitude`](../GlobalToLocal.lean/25-hasSum_besselOrbitalIntegral_cosetAmplitude.md#frag-251fdc6a) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`finite_boundedNonzeroIntegers`, `finite_quotient_boundedNonzeroIntegers`](03-finite_boundedNonzeroIntegers-and-1-more.md#frag-62a24064)
-- [`entry_mem_entrySet`](../GlobalToLocal.lean/07-entry_mem_entrySet.md#frag-92dd8d29) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`leadingMinor_mem_boundedNonzeroIntegers`](../GlobalToLocal.lean/06-leadingMinor_mem_boundedNonzeroIntegers.md#frag-edcaf161) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`entry_mem_entrySet`](../GlobalToLocal.lean/07-entry_mem_entrySet.md#frag-92dd8d29) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 <!-- /frag:links -->
 
 <a id="frag-5c54a2bd"></a>

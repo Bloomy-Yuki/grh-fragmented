@@ -26,7 +26,7 @@
 | 14 | [`map_weightRep`](14-map_weightRep.md) | lemma | 371–377 | — | — | ⬜ | *not described yet* |
 | 15 | [`gramForm_map_weightRep`](15-gramForm_map_weightRep.md) | lemma | 380–401 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SmoothAlgebraicForms.lean](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/README.md)
 
-**Used by files:** [AutomorphicAsAlgebraic.lean](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/README.md) · [HeckeEigenforms.lean](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/README.md) · [Dual.lean](../../Dual.lean/README.md) · [AttachedRepresentations.lean](../../../GaloisRep/Main/AttachedRepresentations.lean/README.md) · [WeightOccurs.lean](../../../Shimura/Transfer/WeightOccurs.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/README.md) · [`src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/README.md) · [`src/Lib/GLn/Dual.lean`](../../Dual.lean/README.md) · [`src/Lib/GaloisRep/Main/AttachedRepresentations.lean`](../../../GaloisRep/Main/AttachedRepresentations.lean/README.md) · [`src/Lib/Shimura/Transfer/WeightOccurs.lean`](../../../Shimura/Transfer/WeightOccurs.lean/README.md)
 <!-- /frag:index -->

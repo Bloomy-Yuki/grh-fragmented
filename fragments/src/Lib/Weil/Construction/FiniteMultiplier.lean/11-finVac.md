@@ -40,26 +40,26 @@ content_hash: 401a578b7481
 - [`_root_.New.stdLattice`, `selfDualAddChar`, `traceOneAdele`, `half`](03-_root_.New.stdLattice-and-3-more.md#frag-87c85281)
 
 **Used by:**
-- [`cocycleIntegrand_eq`](../FiniteCocycle.lean/03-cocycleIntegrand_eq.md#frag-5030390e) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
-- [`vacuumFn_apply`](../ProductsAndTransport.lean/13-vacuumFn_apply.md#frag-601bb1d3) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`adelicSum`](../AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](../../MixedModel/ZeroTerm.lean/20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-73f28e9e) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`vacuumFn_mulVec_of_mem_maxCompact`](../../DualPair/WeilAction.lean/24-vacuumFn_mulVec_of_mem_maxCompact.md#frag-7a11123a) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`finProjAction`](../FiniteCocycle.lean/02-finProjAction.md#frag-e6d35339) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`cocycleIntegrand_eq`](../FiniteCocycle.lean/03-cocycleIntegrand_eq.md#frag-5030390e) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 - [`exists_gauss_sum_finProjAction`](../FiniteCocycle.lean/08-exists_gauss_sum_finProjAction.md#frag-7cc735f4) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
-- [`dataInner_vacElem_smul_vacElem`](../VacuumProjections.lean/16-dataInner_vacElem_smul_vacElem.md#frag-9a27f460) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`_root_.New.finAction`](../FiniteCocycle.lean/15-_root_.New.finAction.md#frag-b0d5146c) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 - [`finVac_of_mem`, `finVac_of_notMem`](12-finVac_of_mem-and-1-more.md#frag-b176cc56)
-- [`dataInner_finHeisenbergOp_vacElem_vacElem`](../VacuumProjections.lean/24-dataInner_finHeisenbergOp_vacElem_vacElem.md#frag-b5d354f5) · `src/Lib/Weil/Construction/VacuumProjections.lean`
-- [`semichar_mul_self`](19-semichar_mul_self.md#frag-b642f484)
 - [`finVac_add`](18-finVac_add.md#frag-ca98a675)
-- [`finProjAction`](../FiniteCocycle.lean/02-finProjAction.md#frag-e6d35339) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`semichar_mul_self`](19-semichar_mul_self.md#frag-b642f484)
+- [`vacuumFn_apply`](../ProductsAndTransport.lean/13-vacuumFn_apply.md#frag-601bb1d3) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`dataInner_vacElem_smul_vacElem`](../VacuumProjections.lean/16-dataInner_vacElem_smul_vacElem.md#frag-9a27f460) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`dataInner_finHeisenbergOp_vacElem_vacElem`](../VacuumProjections.lean/24-dataInner_finHeisenbergOp_vacElem_vacElem.md#frag-b5d354f5) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`vacuumFn_mulVec_of_mem_maxCompact`](../../DualPair/WeilAction.lean/24-vacuumFn_mulVec_of_mem_maxCompact.md#frag-7a11123a) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](../../MixedModel/ZeroTerm.lean/20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-73f28e9e) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-4cae930d"></a>
 ## 1 · `finVac` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b365eedc496f noted=b365eedc496f -->

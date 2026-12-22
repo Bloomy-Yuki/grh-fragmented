@@ -40,15 +40,15 @@ content_hash: 39861387657c
 - [`edges`, `formMap`](39-columnEdge-and-3-more.md#frag-81ae9134)
 
 **Used by:**
-- [`sum_formMap_eq_of_squareLaw`](../Turns.lean/35-sum_formMap_eq_of_squareLaw.md#frag-41cf6b76) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`transposedChain_eq_sum`](../GridFirstColumns.lean/19-transposedChain_eq_sum.md#frag-ff56c0e5) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`sum_formMap_eq_of_squareLaw`](../Turns.lean/35-sum_formMap_eq_of_squareLaw.md#frag-41cf6b76) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 <!-- /frag:links -->
 
 <a id="frag-677fd96e"></a>
 ## 1 · `formMap_congr` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2fabd902eb8e noted=2fabd902eb8e -->

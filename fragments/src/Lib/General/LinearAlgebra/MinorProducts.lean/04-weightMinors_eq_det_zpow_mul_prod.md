@@ -41,15 +41,15 @@ content_hash: a2d884ec367d
 - [`principalMinor_of_forall`, `DiscreteSeries.principalMinor_of_forall_not`](../HermitianMatrices.lean/11-continuous_principalMinor-and-7-more.md#frag-380a5fc5) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`weightMinors_add_ite`](07-weightMinors_add_ite.md#frag-1ee9a06f)
-- [`prod_weightMinors_toSquareBlock`](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/31-prod_weightMinors_toSquareBlock.md#frag-3974fc6e) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`weightMinors_diagonal_mul`](09-weightMinors_diagonal_mul.md#frag-5d8e74ef)
-- [`weightMinors_const`](06-weightMinors_const.md#frag-680e512b)
-- [`norm_det_blockDiagPart_pow_le`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/09-norm_det_blockDiagPart_pow_le.md#frag-6f38fb8b) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`norm_weightMinors_sq_le_exp`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/09-norm_weightMinors_sq_le_exp.md#frag-a561f7f2) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
 - [`le_norm_weightMinors_twoPowDiagConj`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/07-le_norm_weightMinors_twoPowDiagConj.md#frag-af30766a) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`exists_weightMinors_conj_reducedExp_eq_cexp`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/10-exists_weightMinors_conj_reducedExp_eq_cexp.md#frag-c09300ce) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`prod_weightMinors_toSquareBlock`](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/31-prod_weightMinors_toSquareBlock.md#frag-3974fc6e) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`norm_det_blockDiagPart_pow_le`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/09-norm_det_blockDiagPart_pow_le.md#frag-6f38fb8b) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`analyticAt_weightMinors`](05-analyticAt_weightMinors.md#frag-f11b1b45)
+- [`weightMinors_const`](06-weightMinors_const.md#frag-680e512b)
+- [`weightMinors_add_ite`](07-weightMinors_add_ite.md#frag-1ee9a06f)
+- [`weightMinors_diagonal_mul`](09-weightMinors_diagonal_mul.md#frag-5d8e74ef)
+- [`norm_weightMinors_sq_le_exp`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/09-norm_weightMinors_sq_le_exp.md#frag-a561f7f2) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`exists_weightMinors_conj_reducedExp_eq_cexp`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/10-exists_weightMinors_conj_reducedExp_eq_cexp.md#frag-c09300ce) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
 <!-- /frag:links -->
 
 <a id="frag-de075b30"></a>

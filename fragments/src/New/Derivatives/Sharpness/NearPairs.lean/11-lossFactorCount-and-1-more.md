@@ -41,17 +41,17 @@ content_hash: c4c9331085c6
 - [`b`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`x_pow_le_lossFactorCount`, `padicValNat_factorial_lossFactorCount_le`, `padicValNat_factorial_le_add_lossProduct`, `lossProduct_ne_zero`](12-lossProduct_ne_zero-and-3-more.md#frag-134eba1c)
-- [`lossFactorCount_div_sub_one_le`](15-lossFactorCount_div_sub_one_le.md#frag-1ecc0357)
-- [`padicValNat_factorial_sub_min_le`](../Cases.lean/19-padicValNat_factorial_sub_min_le.md#frag-61502478) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`powerDegree_add_partnerDegree_le_of_k_lt`](../Cases.lean/25-powerDegree_add_partnerDegree_le_of_k_lt.md#frag-664c34cb) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`norm_map_mul_intVacuum_le`](../BoundAttained.lean/13-norm_map_mul_intVacuum_le.md#frag-a7b6e4ba) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
-- [`error_le_padicValNat_lossProduct`](25-error_le_padicValNat_lossProduct.md#frag-abc03a9c)
-- [`div_le_lossFactorCount`](../Cases.lean/17-div_le_lossFactorCount.md#frag-df224e11) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`div_le_lossFactorCount`](../Cases.lean/17-div_le_lossFactorCount.md#frag-e793ca6a) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`padicValNat_factorial_sub_min_le`](../Cases.lean/19-padicValNat_factorial_sub_min_le.md#frag-bf9e7965) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`powerDegree_add_partnerDegree_le_of_k_lt`](../Cases.lean/25-powerDegree_add_partnerDegree_le_of_k_lt.md#frag-6d5f217b) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`leastValLE_twelve_of_lt`](../Cases.lean/27-leastValLE_twelve_of_lt.md#frag-ff16919c) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`leastValLE_twelve_localPrimeSumTotal_of_le`](../Cases.lean/30-leastValLE_twelve_localPrimeSumTotal_of_le.md#frag-0544b81d) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`padicValNat_factorial_lossFactorCount_le`, `padicValNat_factorial_le_add_lossProduct`, `x_pow_le_lossFactorCount`, `lossProduct_ne_zero`](12-lossProduct_ne_zero-and-3-more.md#frag-7e7f73a5)
+- [`lossFactorCount_div_sub_one_le`](15-lossFactorCount_div_sub_one_le.md#frag-1ecc0357)
+- [`error_le_padicValNat_lossProduct`](25-error_le_padicValNat_lossProduct.md#frag-abc03a9c)
 - [`exists_rpow_neg_localPrimeSumTotal_le_norm_coeff`](../BoundAttained.lean/14-exists_rpow_neg_localPrimeSumTotal_le_norm_coeff.md#frag-24abc009) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
-- [`gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add`](../Cases.lean/21-gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add.md#frag-7ffcdbed) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add`](../Cases.lean/21-gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add.md#frag-f84aa0b0) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`leastValLE_twelve_localPrimeSumTotal_of_le`](../Cases.lean/30-leastValLE_twelve_localPrimeSumTotal_of_le.md#frag-0544b81d) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`leastValLE_twelve`](../Cases.lean/31-leastValLE_twelve.md#frag-8bb41f83) · `src/New/Derivatives/Sharpness/Cases.lean`
 <!-- /frag:links -->
 

@@ -46,8 +46,8 @@ content_hash: a74dff5ee6b7
 - [`IsHermitianInvolution.isUnit`](../../General/LinearAlgebra/HermitianMatrices.lean/18-IsHermitianInvolution.isUnit-and-2-more.md#frag-20bfb4dd) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`_root_.New.Space.exists_height_mul_inv_le_max`](../../Weil/DualPair/ThetaLiftConvergence.lean/03-_root_.New.Space.exists_height_mul_inv_le_max.md#frag-62739609) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`IsCuspKernel.integral_mul_eq_zero`](../../Adelic/AutomorphicForms/UnipotentRadical.lean/11-IsCuspKernel.integral_mul_eq_zero.md#frag-b0b11d9c) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
+- [`_root_.New.Space.exists_height_mul_inv_le_max`](../../Weil/DualPair/ThetaLiftConvergence.lean/03-_root_.New.Space.exists_height_mul_inv_le_max.md#frag-62739609) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 <!-- /frag:links -->
 
 <a id="frag-c05d73d9"></a>

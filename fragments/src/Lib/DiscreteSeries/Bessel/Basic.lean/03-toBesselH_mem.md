@@ -40,25 +40,25 @@ content_hash: d468aed1e1e4
 - [`toBesselH`](02-toBesselH.md#frag-2923d17c)
 
 **Used by:**
-- [`besselChar_inclX`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/06-besselChar_inclX-and-1-more.md#frag-0743bd8c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`lintegral_fixerHaar_eq_inv`](../../../../New/Spanning/Bessel/MeanValue.lean/03-lintegral_fixerHaar_eq_inv.md#frag-08302b96) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`measurePreserving_conj_bessel`](../UnipotentHaarMeasure.lean/05-measurePreserving_conj_bessel.md#frag-19d2e4e5) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`gramSchmidtMatrix_besselS_mul`](../../../../New/Spanning/Bessel/Basic.lean/31-gramSchmidtMatrix_besselS_mul.md#frag-1bb2d79b) · `src/New/Spanning/Bessel/Basic.lean`
-- [`RealPlaceSizes.complexData`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/13-RealPlaceSizes.complexData.md#frag-5f37bb3d) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`IsBesselFunction.smul_of_invariant`](../../../../New/Spanning/Bessel/CutTailBound.lean/08-IsBesselFunction.smul_of_invariant.md#frag-5f514a26) · `src/New/Spanning/Bessel/CutTailBound.lean`
 - [`mul_embedH_mem_besselFixer`](23-mul_embedH_mem_besselFixer.md#frag-a0623a0c)
-- [`New.IsBesselFunction.integral_mul_conj_embedH_mul`](../../../../New/Spanning/Bessel/Orthonormality.lean/02-New.IsBesselFunction.integral_mul_conj_embedH_mul.md#frag-b6fe0687) · `src/New/Spanning/Bessel/Orthonormality.lean`
+- [`measurePreserving_conj_bessel`](../UnipotentHaarMeasure.lean/05-measurePreserving_conj_bessel.md#frag-19d2e4e5) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`Shape.embedH_mem_besselS`](../../../../New/Spanning/Bessel/Average.lean/02-Shape.embedH_mem_besselS-and-1-more.md#frag-f8a9f53a) · `src/New/Spanning/Bessel/Average.lean`
 - [`besselGraph_fst_mem_besselS`](../../../../New/Spanning/Bessel/Average.lean/11-besselGraph_fst_mem_besselS.md#frag-c446f948) · `src/New/Spanning/Bessel/Average.lean`
 - [`orthoFrame_besselS_mul`](../../../../New/Spanning/Bessel/Basic.lean/25-orthoFrame_besselS_mul.md#frag-f075ac48) · `src/New/Spanning/Bessel/Basic.lean`
-- [`Shape.embedH_mem_besselS`](../../../../New/Spanning/Bessel/Average.lean/02-Shape.embedH_mem_besselS-and-1-more.md#frag-f8a9f53a) · `src/New/Spanning/Bessel/Average.lean`
+- [`gramSchmidtMatrix_besselS_mul`](../../../../New/Spanning/Bessel/Basic.lean/31-gramSchmidtMatrix_besselS_mul.md#frag-1bb2d79b) · `src/New/Spanning/Bessel/Basic.lean`
+- [`IsBesselFunction.smul_of_invariant`](../../../../New/Spanning/Bessel/CutTailBound.lean/08-IsBesselFunction.smul_of_invariant.md#frag-5f514a26) · `src/New/Spanning/Bessel/CutTailBound.lean`
+- [`lintegral_fixerHaar_eq_inv`](../../../../New/Spanning/Bessel/MeanValue.lean/03-lintegral_fixerHaar_eq_inv.md#frag-08302b96) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`New.IsBesselFunction.integral_mul_conj_embedH_mul`](../../../../New/Spanning/Bessel/Orthonormality.lean/02-New.IsBesselFunction.integral_mul_conj_embedH_mul.md#frag-b6fe0687) · `src/New/Spanning/Bessel/Orthonormality.lean`
+- [`RealPlaceSizes.complexData`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/13-RealPlaceSizes.complexData.md#frag-5f37bb3d) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`exists_besselS_mem_termsOver`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/49-exists_besselS_mem_termsOver.md#frag-f9a44890) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`besselChar_inclX`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/06-besselChar_inclX-and-1-more.md#frag-0743bd8c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-07072f5c"></a>
 ## 1 · `toBesselH_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fbbf24b72ed1 noted=fbbf24b72ed1 -->

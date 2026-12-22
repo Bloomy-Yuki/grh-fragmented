@@ -47,7 +47,7 @@ content_hash: 70db3326eb2e
 ## 1 · `sum_evalGL_prod_rankPart` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e121d9dc844a noted=e121d9dc844a -->

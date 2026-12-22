@@ -48,8 +48,8 @@ content_hash: e4ede4eeafeb
 - [`lintegral_encard_rat_points`](02-lintegral_encard_rat_points.md#frag-a1d382e3)
 
 **Used by:**
-- [`Space.exists_encard_le_of_mem_profileBases`](../FiniteVolume.lean/24-Space.exists_encard_le_of_mem_profileBases.md#frag-1240f2e5) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`Core.encard_hermitian_le`](../FiniteVolume.lean/14-Core.encard_hermitian_le.md#frag-43d6da6f) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`Space.exists_encard_le_of_mem_profileBases`](../FiniteVolume.lean/24-Space.exists_encard_le_of_mem_profileBases.md#frag-1240f2e5) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 <!-- /frag:links -->
 
 <a id="frag-90e6034d"></a>

@@ -40,35 +40,35 @@ content_hash: c3052db9eaf2
 - [`labelIdem`](../TauFunctions.lean/09-labelIdem.md#frag-a6a5e337) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 
 **Used by:**
-- [`goodIdempotentAbove`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/11-goodIdempotentAbove.md#frag-1505a918) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`typeProjection`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/34-typeProjection-and-1-more.md#frag-185ebdd7) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`IsFormOfType`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/19-IsFormOfType.md#frag-196be7fa) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`trivialLift_mem_range_typeProjection`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/05-trivialLift_mem_range_typeProjection.md#frag-21991730) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`sum_coeff_tupleIdem_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/11-sum_coeff_tupleIdem_radicalHom.md#frag-31eb1e2c) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
-- [`New.prod_le_re_tupleIdem_coeff_one`](../../../../New/Spanning/MainTerm/BadTypes.lean/06-New.prod_le_re_tupleIdem_coeff_one.md#frag-33fee7cd) · `src/New/Spanning/MainTerm/BadTypes.lean`
-- [`tupleIdem_orthogonal`, `isCentralProj_tupleIdem`, `isCentralProj_sum_tupleIdem`](19-isCentralProj_tupleIdem-and-2-more.md#frag-3c281b69)
-- [`e₀`](../../../../New/UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
-- [`trace_heckeOnGood_eq_sum`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/06-trace_heckeOnGood_eq_sum.md#frag-47de7889) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
-- [`exists_baseLevel`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-4e0cbf49) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`trace_mul_tupleIdem_eq`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/07-trace_mul_tupleIdem_eq.md#frag-6bc59586) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
-- [`range_tupleIdem_le`](../../../../New/Determinant/Chain/NormOfChain.lean/18-range_tupleIdem_le.md#frag-6dcdd4bd) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`isCuspidalAt_convIndicator_tupleIdem`](../../../Adelic/TraceFormula/CuspidalType.lean/12-isCuspidalAt_convIndicator_tupleIdem.md#frag-84ff730a) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
-- [`New.re_coeff_one_sub_sum_tupleIdem_le`](../../../../New/Spanning/MainTerm/BadTypes.lean/07-New.re_coeff_one_sub_sum_tupleIdem_le.md#frag-879ccf4b) · `src/New/Spanning/MainTerm/BadTypes.lean`
-- [`hyperplaneSum_mul_e₀`](../../../../New/UpperBound/Objects/LabelsAndIndexTypes.lean/27-hyperplaneSum_mul_e0.md#frag-a471f752) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
-- [`IsFormOfType.isRepOfType_normalisedRep`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/20-IsFormOfType.isRepOfType_normalisedRep.md#frag-abcf7ba8) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`isCentralProj_tupleIdem`, `tupleIdem_orthogonal`, `isCentralProj_sum_tupleIdem`](19-isCentralProj_tupleIdem-and-2-more.md#frag-5e326609)
+- [`trivialLift_mem_range_typeProjection`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/05-trivialLift_mem_range_typeProjection.md#frag-21991730) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`toSmoothForm_typeProjection`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/06-toSmoothForm_typeProjection.md#frag-b311be68) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`levelRepresentation_goodIdempotentAbove_eq`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/13-levelRepresentation_goodIdempotentAbove_eq.md#frag-b5b411c1) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`range_goodLift_le`](../../../../New/Determinant/Chain/NormOfChain.lean/20-range_goodLift_le.md#frag-d3304ab1) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`hasProductLabel_of_tupleIdem_apply_ne_zero`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/14-hasProductLabel_of_tupleIdem_apply_ne_zero.md#frag-d8bf6436) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`exists_isMainSummand_descentPair`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/07-chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms.md#frag-ed98481f) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`hasProductLabel_of_tupleIdem_apply_ne_zero`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/14-hasProductLabel_of_tupleIdem_apply_ne_zero.md#frag-d8bf6436) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`IsFormOfType`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/19-IsFormOfType.md#frag-196be7fa) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`IsFormOfType.isRepOfType_normalisedRep`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/20-IsFormOfType.isRepOfType_normalisedRep.md#frag-abcf7ba8) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`exists_baseLevel`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-4e0cbf49) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`exists_isMainSummand_descentPair`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`typeProjection`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/34-typeProjection-and-1-more.md#frag-185ebdd7) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`range_tupleIdem_le`](../../../../New/Determinant/Chain/NormOfChain.lean/18-range_tupleIdem_le.md#frag-6dcdd4bd) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`range_goodLift_le`](../../../../New/Determinant/Chain/NormOfChain.lean/20-range_goodLift_le.md#frag-d3304ab1) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`New.prod_le_re_tupleIdem_coeff_one`](../../../../New/Spanning/MainTerm/BadTypes.lean/06-New.prod_le_re_tupleIdem_coeff_one.md#frag-33fee7cd) · `src/New/Spanning/MainTerm/BadTypes.lean`
+- [`New.re_coeff_one_sub_sum_tupleIdem_le`](../../../../New/Spanning/MainTerm/BadTypes.lean/07-New.re_coeff_one_sub_sum_tupleIdem_le.md#frag-879ccf4b) · `src/New/Spanning/MainTerm/BadTypes.lean`
+- [`trace_heckeOnGood_eq_sum`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/06-trace_heckeOnGood_eq_sum.md#frag-47de7889) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`trace_mul_tupleIdem_eq`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/07-trace_mul_tupleIdem_eq.md#frag-6bc59586) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`goodIdempotentAbove`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/11-goodIdempotentAbove.md#frag-1505a918) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`levelRepresentation_goodIdempotentAbove_eq`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/13-levelRepresentation_goodIdempotentAbove_eq.md#frag-b5b411c1) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`e₀`](../../../../New/UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`hyperplaneSum_mul_e₀`](../../../../New/UpperBound/Objects/LabelsAndIndexTypes.lean/27-hyperplaneSum_mul_e0.md#frag-a471f752) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 <!-- /frag:links -->
 
 <a id="frag-7bc4aa60"></a>
 ## 1 · `tupleIdem` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d6e6eddf19b noted=2d6e6eddf19b -->

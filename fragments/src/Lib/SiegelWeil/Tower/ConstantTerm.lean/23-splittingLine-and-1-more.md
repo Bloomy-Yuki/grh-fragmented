@@ -41,15 +41,15 @@ content_hash: 2590b3dea02a
 - [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`splittingLine_mem_orbit`](37-splittingLine_mem_orbit.md#frag-0daa9467)
-- [`exists_unfold_constant_term`](38-exists_unfold_constant_term.md#frag-48336143)
 - [`mem_lineStabilizer_iff`](24-mem_lineStabilizer_iff.md#frag-a25bb6aa)
 - [`lineSum_splittingLine`](33-lineSum_splittingLine.md#frag-be89abb3)
-- [`exists_radicalElement_eq_mul_lineLevi`](29-exists_radicalElement_eq_mul_lineLevi.md#frag-2c5518fd)
+- [`splittingLine_mem_orbit`](37-splittingLine_mem_orbit.md#frag-0daa9467)
+- [`exists_unfold_constant_term`](38-exists_unfold_constant_term.md#frag-48336143)
 - [`instance : DiscreteTopology (lineStabilizer X)`](25-instance-DiscreteTopology-lineStabilizer-X.md#frag-3ab597a5)
 - [`lineLevi_mem_lineStabilizer`](28-lineLevi_mem_lineStabilizer.md#frag-6cdc370d)
+- [`exists_radicalElement_eq_mul_lineLevi`](29-exists_radicalElement_eq_mul_lineLevi.md#frag-2c5518fd)
+- [`isCocompact_lineStabilizer_subgroupOf`](30-isCocompact_lineStabilizer_subgroupOf.md#frag-d55e3e23)
 - [`exists_integral_lineStabilizer`](31-exists_integral_lineStabilizer.md#frag-83b2614f)
-- [`isCocompact_lineStabilizer_subgroupOf`](30-isCocompact_lineStabilizer_subgroupOf.md#frag-c919296e)
 <!-- /frag:links -->
 
 <a id="frag-bbe38f7f"></a>

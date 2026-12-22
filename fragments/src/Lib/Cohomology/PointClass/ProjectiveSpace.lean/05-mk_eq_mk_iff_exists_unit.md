@@ -40,18 +40,18 @@ content_hash: 97e06c9aae76
 - [`mk`](04-mk.md#frag-0f6f9461)
 
 **Used by:**
+- [`New.Variety.exists_map_separating_class`](../LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`mk_eq_mk_iff_cross_mul`](06-mk_eq_mk_iff_cross_mul.md#frag-80d96269)
+- [`mk_mem_stdChart_iff`](08-mk_mem_stdChart_iff.md#frag-775c25cf)
 - [`exists_eq_map_affinePoint_of_mul_eq_zero`](12-exists_eq_map_affinePoint_of_mul_eq_zero.md#frag-03904dbc)
 - [`New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_injective`](25-New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_inj.md#frag-34ce53f5)
-- [`mk_mem_stdChart_iff`](08-mk_mem_stdChart_iff.md#frag-775c25cf)
-- [`mk_eq_mk_iff_cross_mul`](06-mk_eq_mk_iff_cross_mul.md#frag-80d96269)
-- [`New.Variety.exists_map_separating_class`](../LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 <!-- /frag:links -->
 
 <a id="frag-f53fea60"></a>
 ## 1 · `mk_eq_mk_iff_exists_unit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4572a940adf0 noted=4572a940adf0 -->

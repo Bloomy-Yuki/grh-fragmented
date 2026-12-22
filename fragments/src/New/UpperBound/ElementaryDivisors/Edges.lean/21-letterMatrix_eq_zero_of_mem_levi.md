@@ -48,7 +48,7 @@ content_hash: f192629da731
 ## 1 · `letterMatrix_eq_zero_of_mem_levi` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=25267c3620ae noted=25267c3620ae -->

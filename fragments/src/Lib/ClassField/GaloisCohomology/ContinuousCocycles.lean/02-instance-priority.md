@@ -44,7 +44,7 @@ content_hash: 658bf47855bd
 ## 1 · `instance (priority` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=86446e142513 noted=86446e142513 -->

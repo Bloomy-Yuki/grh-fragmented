@@ -47,17 +47,17 @@ content_hash: 842a76c42856
 - [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`submoduleIndex_ideleM_smul_isotropicRows_dvd`](../../RemainingTerms/LinkLattice.lean/22-submoduleIndex_ideleM_smul_isotropicRows_dvd.md#frag-2611ecee) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`IsFrameSet.encard_le_of_sharedVectors_eq`](../../RemainingTerms/FramesOverLattice.lean/13-IsFrameSet.encard_le_of_sharedVectors_eq.md#frag-32df82a7) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
-- [`submoduleIndex_smul_ne_zero`](13-submoduleIndex_smul_ne_zero.md#frag-8b4c2c59)
 - [`encard_le_of_vecMul_mem_smul`](../../RemainingTerms/LatticesOfCorank.lean/15-encard_le_of_vecMul_mem_smul.md#frag-e49bcc6e) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
+- [`submoduleIndex_ideleM_smul_isotropicRows_dvd`](../../RemainingTerms/LinkLattice.lean/22-submoduleIndex_ideleM_smul_isotropicRows_dvd.md#frag-2611ecee) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`submoduleIndex_smul_ne_zero`](13-submoduleIndex_smul_ne_zero.md#frag-8b4c2c59)
 <!-- /frag:links -->
 
 <a id="frag-349e9087"></a>
 ## 1 · `submoduleIndex_smul_intVectors` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db4a9460829b noted=db4a9460829b -->

@@ -55,7 +55,7 @@ content_hash: ed9e6d1893cb
 ## 1 · `_root_.New.NormOnePairOccursFrom.flagSpan_coe_sup_commonIsotropic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7644f66c7c9c noted=7644f66c7c9c -->

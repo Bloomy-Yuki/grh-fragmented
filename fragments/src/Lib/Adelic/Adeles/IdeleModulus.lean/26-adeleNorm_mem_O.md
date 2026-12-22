@@ -43,17 +43,17 @@ content_hash: b1182666dc9c
 - [`denseRange_algebraMap_Ô`](../Basic.lean/60-denseRange_algebraMap_O.md#frag-ed9af69a) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`invHeckeIsogeny_mem_GUPlus`](../../../Shimura/HeckeTower/Model.lean/19-invHeckeIsogeny_mem_GUPlus.md#frag-23391fa4) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifiedAt`](../../../GaloisRep/Main/SeedRepresentation.lean/10-New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifi.md#frag-35b050c0) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`New.nonempty_splittingChar_of_cmTypeOver`](../../../ClassField/Grunwald.lean/18-New.nonempty_splittingChar_of_cmTypeOver.md#frag-8026c42f) · `src/Lib/ClassField/Grunwald.lean`
 - [`v_adeleNorm_eq_one`](28-v_adeleNorm_eq_one-and-2-more.md#frag-9265c1f9)
+- [`New.nonempty_splittingChar_of_cmTypeOver`](../../../ClassField/Grunwald.lean/18-New.nonempty_splittingChar_of_cmTypeOver.md#frag-8026c42f) · `src/Lib/ClassField/Grunwald.lean`
+- [`New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifiedAt`](../../../GaloisRep/Main/SeedRepresentation.lean/10-New.GaloisRep.centralChar_mem_algHeckeChars_and_charUnramifi.md#frag-35b050c0) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`invHeckeIsogeny_mem_GUPlus`](../../../Shimura/HeckeTower/Model.lean/19-invHeckeIsogeny_mem_GUPlus.md#frag-23391fa4) · `src/Lib/Shimura/HeckeTower/Model.lean`
 <!-- /frag:links -->
 
 <a id="frag-0fa8be78"></a>
 ## 1 · `adeleNorm_mem_Ô` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d0dcc3800a05 noted=d0dcc3800a05 -->

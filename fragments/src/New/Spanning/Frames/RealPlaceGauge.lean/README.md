@@ -65,7 +65,7 @@
 | 53 | [`RealPlaceSizes.lengthLeAt_of_lengthAt_le`](53-RealPlaceSizes.lengthLeAt_of_lengthAt_le.md) | lemma | 1401–1408 | — | — | ⬜ | *not described yet* |
 | 54 | [`RealPlaceSizes.lengthAt_le_of_lengthLeAt`](54-RealPlaceSizes.lengthAt_le_of_lengthLeAt.md) | lemma | 1411–1429 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../../../../Lib/CM/Sigma/Basic.lean/README.md) · [FrameFibre.lean](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/README.md) · [FloorFibre.lean](../../../../Lib/DiscreteSeries/Bruhat/FloorFibre.lean/README.md) · [SphereFibres.lean](../../../../Lib/DiscreteSeries/Bruhat/SphereFibres.lean/README.md) · [HeisenbergModel.lean](../../../../Lib/Weil/Construction/HeisenbergModel.lean/README.md) · [Basic.lean](../../Bessel/Basic.lean/README.md) · [Correlations.lean](../Correlations.lean/README.md)
+**Uses files:** [`src/Lib/CM/Sigma/Basic.lean`](../../../../Lib/CM/Sigma/Basic.lean/README.md) · [`src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/README.md) · [`src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`](../../../../Lib/DiscreteSeries/Bruhat/FloorFibre.lean/README.md) · [`src/Lib/DiscreteSeries/Bruhat/SphereFibres.lean`](../../../../Lib/DiscreteSeries/Bruhat/SphereFibres.lean/README.md) · [`src/Lib/Weil/Construction/HeisenbergModel.lean`](../../../../Lib/Weil/Construction/HeisenbergModel.lean/README.md) · [`src/New/Spanning/Bessel/Basic.lean`](../../Bessel/Basic.lean/README.md) · [`src/New/Spanning/Frames/Correlations.lean`](../Correlations.lean/README.md)
 
-**Used by files:** [RealShells.lean](../RealShells.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/RealShells.lean`](../RealShells.lean/README.md)
 <!-- /frag:index -->

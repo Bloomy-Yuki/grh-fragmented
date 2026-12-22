@@ -39,18 +39,18 @@ content_hash: 790d77e2779f
 - [`TestFunction`](02-TestFunction.md#frag-f635279c)
 
 **Used by:**
-- [`geometricSide_translate`](../ReduciblePolynomials.lean/10-geometricSide_translate.md#frag-19d32165) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
-- [`TestFunction.exists_isLevel_invariant`](../KernelBound.lean/03-TestFunction.exists_isLevel_invariant.md#frag-4232cd28) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
 - [`TestFunction.sum_compactMean_conjugate_eq_zero`](../FibreIntegral.lean/17-TestFunction.sum_compactMean_conjugate_eq_zero.md#frag-52ad9f7c) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
 - [`TestFunction.exists_eq_sum_tensor`](../FibreIntegral.lean/19-TestFunction.exists_eq_sum_tensor.md#frag-5acec575) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
 - [`TestFunction.map_eq_zero_of_integral_eq_zero`](../FibreIntegral.lean/20-TestFunction.map_eq_zero_of_integral_eq_zero.md#frag-c9ca3779) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
+- [`TestFunction.exists_isLevel_invariant`](../KernelBound.lean/03-TestFunction.exists_isLevel_invariant.md#frag-4232cd28) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
+- [`geometricSide_translate`](../ReduciblePolynomials.lean/10-geometricSide_translate.md#frag-19d32165) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
 <!-- /frag:links -->
 
 <a id="frag-10df84d9"></a>
 ## 1 · `TestFunction.translate_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6c1a8b846c10 noted=6c1a8b846c10 -->

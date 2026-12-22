@@ -38,9 +38,9 @@ content_hash: 271c4a657f15
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`volume_map_mulVec_adele`](../../../Adelic/Adeles/IdeleModulus.lean/17-volume_map_mulVec_adele.md#frag-bb839149) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`volume_map_mul_mul_adele`](../../../Adelic/Adeles/IdeleModulus.lean/19-volume_map_mul_mul_adele.md#frag-13760963) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`map_conjugate_selfAdjoint`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/03-map_conjugate_selfAdjoint.md#frag-13ee1d58) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`volume_map_mulVec_adele`](../../../Adelic/Adeles/IdeleModulus.lean/17-volume_map_mulVec_adele.md#frag-bb839149) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 <!-- /frag:links -->
 
 <a id="frag-0b1ae30a"></a>

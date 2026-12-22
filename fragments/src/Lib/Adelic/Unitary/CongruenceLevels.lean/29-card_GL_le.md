@@ -38,17 +38,17 @@ content_hash: 89f960ebd568
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`relIndex_principalLevel_le`](37-relIndex_principalLevel_le.md#frag-c56dbcf3)
 - [`firstFactorSize_sq_le_exp`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/05-firstFactorSize_sq_le_exp.md#frag-5bfdf778) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`card_residueGL_mul_b_pow_le`](../../../../New/Spanning/RemainingTerms/Size.lean/08-card_residueGL_mul_b_pow_le.md#frag-8712c49c) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`log_chosenGroupOrder_le`](../../../../New/UpperBound/Objects/LiftChains.lean/35-log_chosenGroupOrder_le.md#frag-a309bf17) · `src/New/UpperBound/Objects/LiftChains.lean`
-- [`relIndex_principalLevel_le`](37-relIndex_principalLevel_le.md#frag-c56dbcf3)
 <!-- /frag:links -->
 
 <a id="frag-0ed21baf"></a>
 ## 1 · `card_GL_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=08c0fc85bb2e noted=08c0fc85bb2e -->

@@ -44,7 +44,7 @@ content_hash: 35a467830c4d
 ## 1 · `instance : Module.Finite A (homogeneousSubmodule J A d)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fb0789b815af noted=fb0789b815af -->

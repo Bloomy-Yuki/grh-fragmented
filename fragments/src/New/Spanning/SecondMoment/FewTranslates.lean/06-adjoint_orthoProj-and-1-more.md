@@ -39,10 +39,10 @@ content_hash: e231492f49d0
 - [`orthoProj`](05-orthoProj.md#frag-1f280152)
 
 **Used by:**
-- [`isNearIsometry_of_hilbertSchmidtNorm_le`](11-isNearIsometry_of_hilbertSchmidtNorm_le.md#frag-171d7ad0)
+- [`hilbertSchmidtNorm_orthoProj_sq`](07-hilbertSchmidtNorm_orthoProj_sq.md#frag-aa9dfba5)
 - [`hilbertSchmidtNorm_comp_orthoProj_le`](08-hilbertSchmidtNorm_comp_orthoProj_le.md#frag-180e1b4e)
 - [`hilbertSchmidtNorm_orthoProj_comp_sq`](09-hilbertSchmidtNorm_orthoProj_comp_sq.md#frag-3ef1e920)
-- [`hilbertSchmidtNorm_orthoProj_sq`](07-hilbertSchmidtNorm_orthoProj_sq.md#frag-aa9dfba5)
+- [`isNearIsometry_of_hilbertSchmidtNorm_le`](11-isNearIsometry_of_hilbertSchmidtNorm_le.md#frag-171d7ad0)
 <!-- /frag:links -->
 
 <a id="frag-c16a40a6"></a>

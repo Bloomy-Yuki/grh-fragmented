@@ -57,7 +57,7 @@
 | 45 | [`map_valMinAbs_eq_zero_of_shift`](45-map_valMinAbs_eq_zero_of_shift.md) | lemma | 884–899 | — | — | ⬜ | *not described yet* |
 | 46 | [`exists_map_nsmul_mul_sub_one_eq_sum_mul`](46-exists_map_nsmul_mul_sub_one_eq_sum_mul.md) | lemma | 902–940 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HeckeGL.lean](../../../../Lib/Weil/Unramified/HeckeGL.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Unramified/HeckeGL.lean`](../../../../Lib/Weil/Unramified/HeckeGL.lean/README.md)
 
-**Used by files:** [TiedTraces.lean](../TiedTraces.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/TiedTraces.lean`](../TiedTraces.lean/README.md)
 <!-- /frag:index -->

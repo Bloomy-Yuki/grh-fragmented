@@ -39,23 +39,23 @@ content_hash: b4c484ac92d1
 - [`AreMatched`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/04-AreMatched.md#frag-4dfb19db) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
 
 **Used by:**
-- [`sum_formMap_eq_of_squareLaw`](../../AuxiliaryForms/Turns.lean/35-sum_formMap_eq_of_squareLaw.md#frag-0d50c1c5) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`exists_squareLaw_grid_hasAbsUpToNormPower`](../../AuxiliaryForms/Turns.lean/28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-2502717f) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`SquareLaw.exists_sum_matrixFourier_eq_sum_nextDatum`](22-SquareLaw.exists_sum_matrixFourier_eq_sum_nextDatum.md#frag-28067d70)
-- [`SquareLaw.sum_eq_nextDatum`](09-SquareLaw.sum_eq_nextDatum.md#frag-55386219)
-- [`SquareLaw.card_mul_apply_fromRows_eq`](08-SquareLaw.card_mul_apply_fromRows_eq.md#frag-6ef4c338)
-- [`exists_squareLaw_triangleTransposedLift`](../ChainNorms.lean/07-exists_squareLaw_triangleTransposedLift.md#frag-7b131f6b) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`sum_eq_of_squareLaw`](../../AuxiliaryForms/Turns.lean/21-sum_eq_of_squareLaw.md#frag-82346da3) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`one_square_identity_of_isEdgeFamily`](../../Exchange/OneSquare.lean/30-one_square_identity_of_isEdgeFamily.md#frag-86fea685) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`columnPeriod_eq_mul_rowPeriod`](../../AuxiliaryForms/DiagonalTurns.lean/26-columnPeriod_eq_mul_rowPeriod.md#frag-a48a6955) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`sum_eq_of_squareLaw`](../../AuxiliaryForms/Turns.lean/21-sum_eq_of_squareLaw.md#frag-82346da3) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`exists_squareLaw_grid_hasAbsUpToNormPower`](../../AuxiliaryForms/Turns.lean/28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-27b4f146) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`sum_formMap_eq_of_squareLaw`](../../AuxiliaryForms/Turns.lean/35-sum_formMap_eq_of_squareLaw.md#frag-0d50c1c5) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`exists_squareLaw_triangleTransposedLift`](../ChainNorms.lean/07-exists_squareLaw_triangleTransposedLift.md#frag-7b131f6b) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`exists_squareLaw_triangleReversedLift`](../ChainNorms.lean/09-exists_squareLaw_triangleReversedLift.md#frag-dcca0a6d) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`SquareLaw.card_mul_apply_fromRows_eq`](08-SquareLaw.card_mul_apply_fromRows_eq.md#frag-6ef4c338)
+- [`SquareLaw.sum_eq_nextDatum`](09-SquareLaw.sum_eq_nextDatum.md#frag-55386219)
+- [`SquareLaw.exists_sum_matrixFourier_eq_sum_nextDatum`](22-SquareLaw.exists_sum_matrixFourier_eq_sum_nextDatum.md#frag-28067d70)
+- [`one_square_identity_of_isEdgeFamily`](../../Exchange/OneSquare.lean/30-one_square_identity_of_isEdgeFamily.md#frag-86fea685) · `src/New/Determinant/Exchange/OneSquare.lean`
 <!-- /frag:links -->
 
 <a id="frag-7fd0ae3b"></a>
 ## 1 · `SquareLaw` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8c3cc68deee9 noted=8c3cc68deee9 -->

@@ -51,7 +51,7 @@ content_hash: 141c221699fc
 ## 1 · `volume_preimage_idele_mul_adelicBox` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1be012499e6a noted=1be012499e6a -->

@@ -44,19 +44,19 @@ content_hash: 0e20add5ee76
 - [`mem_pointsOver_of_le`](11-mem_pointsOver_of_le.md#frag-49867223)
 
 **Used by:**
-- [`SidePairing.exists_mem_stopPoints_isSafeMoveSnd`](34-SidePairing.exists_mem_stopPoints_isSafeMoveSnd.md#frag-94f81c94)
-- [`SidePairing.isScaledCupCoboundary_of_jumps_nonpos`](../DeepPoints.lean/12-SidePairing.isScaledCupCoboundary_of_jumps_nonpos.md#frag-abbce3fc) · `src/New/Congruences/Lifting/DeepPoints.lean`
 - [`SidePairing.isScaledCupCoboundary_of_cut_windows`](../CutExponentBounds.lean/24-SidePairing.isScaledCupCoboundary_of_cut_windows.md#frag-ccc32f2a) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
-- [`exists_relLength_le_and_isScaledCupCoboundary`](../FewLowJumps.lean/28-exists_relLength_le_and_isScaledCupCoboundary.md#frag-d0c4b184) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`SidePairing.exists_mem_stopPoints_isSafeMoveFst`](35-SidePairing.exists_mem_stopPoints_isSafeMoveFst.md#frag-ecefa4b7)
 - [`SidePairing.isScaledCupCoboundary_of_gap`](../DeepPoints.lean/07-SidePairing.isScaledCupCoboundary_of_gap.md#frag-f5c8bbeb) · `src/New/Congruences/Lifting/DeepPoints.lean`
+- [`SidePairing.isScaledCupCoboundary_of_jumps_nonpos`](../DeepPoints.lean/12-SidePairing.isScaledCupCoboundary_of_jumps_nonpos.md#frag-abbce3fc) · `src/New/Congruences/Lifting/DeepPoints.lean`
+- [`exists_relLength_le_and_isScaledCupCoboundary`](../FewLowJumps.lean/28-exists_relLength_le_and_isScaledCupCoboundary.md#frag-d0c4b184) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`SidePairing.exists_mem_stopPoints_isSafeMoveSnd`](34-SidePairing.exists_mem_stopPoints_isSafeMoveSnd.md#frag-94f81c94)
+- [`SidePairing.exists_mem_stopPoints_isSafeMoveFst`](35-SidePairing.exists_mem_stopPoints_isSafeMoveFst.md#frag-ecefa4b7)
 <!-- /frag:links -->
 
 <a id="frag-20d7eed7"></a>
 ## 1 · `mem_standardPoints_of_plainDepth` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd2b545f0b83 noted=fd2b545f0b83 -->

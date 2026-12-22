@@ -48,17 +48,17 @@ content_hash: 020a4ea2dd69
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`exists_isFrob`](28-exists_isFrob.md#frag-0cf15049)
 - [`abelianLift_artinAt_eq_one_iff`](../../Local/ArtinMap.lean/28-abelianLift_artinAt_eq_one_iff.md#frag-19746479) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`ordRat_eq_zero_iff`](29-ordRat_eq_zero_iff.md#frag-57ea2876)
-- [`decompGroup_le`](37-decompGroup_le.md#frag-6a5881db)
-- [`ordRat_nonneg_iff`](30-ordRat_nonneg_iff.md#frag-9b8fc5d9)
-- [`ramification_in_tower`](34-ramification_in_tower.md#frag-c2b42346)
-- [`exists_ordRat_eq_intCast`](33-exists_ordRat_eq_intCast.md#frag-d119158f)
 - [`exists_tameGenerator`](../../Local/ArtinMap.lean/32-exists_tameGenerator.md#frag-d3e030be) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`exists_isFrob`](28-exists_isFrob.md#frag-0cf15049)
+- [`ordRat_eq_zero_iff`](29-ordRat_eq_zero_iff.md#frag-57ea2876)
+- [`ordRat_nonneg_iff`](30-ordRat_nonneg_iff.md#frag-9b8fc5d9)
 - [`ordRat_ofBase`](31-ordRat_ofBase.md#frag-d88f6d90)
-- [`ordRat_fixedFieldOf_decompGroup`](27-ordRat_fixedFieldOf_decompGroup.md#frag-0ecc1659)
+- [`exists_ordRat_eq_intCast`](33-exists_ordRat_eq_intCast.md#frag-d119158f)
+- [`ramification_in_tower`](34-ramification_in_tower.md#frag-c2b42346)
+- [`decompGroup_le`](37-decompGroup_le.md#frag-6a5881db)
 - [`exists_uniformiser`](26-exists_uniformiser.md#frag-cf2d4c44)
+- [`ordRat_fixedFieldOf_decompGroup`](27-ordRat_fixedFieldOf_decompGroup.md#frag-0ecc1659)
 <!-- /frag:links -->
 
 <a id="frag-37966a40"></a>

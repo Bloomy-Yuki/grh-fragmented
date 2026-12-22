@@ -38,38 +38,38 @@ content_hash: 727d9b74bf89
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`LeGramFibre`](../../../DiscreteSeries/Haar/GramFibre.lean/02-LeGramFibre.md#frag-002ebfb6) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
-- [`LeGramFibre.append`](../../../DiscreteSeries/Haar/GramFibre.lean/12-LeGramFibre.append.md#frag-00c932b2) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
-- [`leGramFibre_haar`](../../../DiscreteSeries/Haar/GramFibre.lean/05-leGramFibre_haar.md#frag-0ad44b78) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
-- [`of_measurePreserving`](06-of_measurePreserving.md#frag-2652f52c)
-- [`leFibreMeasure_heisenbergMeasure`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/21-leFibreMeasure_heisenbergMeasure.md#frag-26b20147) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
-- [`congr`, `mono`](07-mono-and-1-more.md#frag-272def66)
-- [`leFibreMeasure_dualCols`](../../../DiscreteSeries/Bessel/FrameFibre.lean/09-leFibreMeasure_dualCols.md#frag-2adc2aee) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
-- [`leFibreMeasure_dualPoint`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/18-leFibreMeasure_dualPoint.md#frag-32e6fd89) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
-- [`smul`](08-smul.md#frag-52c81e3b)
-- [`leFibreMeasure_floorQuadric`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/12-leFibreMeasure_floorQuadric.md#frag-786c46b0) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
 - [`leFibreMeasure_definiteCols`](../../../DiscreteSeries/Bessel/FrameFibre.lean/03-leFibreMeasure_definiteCols.md#frag-78a68457) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
-- [`of_coordinates`](05-of_coordinates.md#frag-7990d6b3)
-- [`leFibreMeasure_quadricMeasure`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/11-leFibreMeasure_quadricMeasure.md#frag-7d42037c) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
-- [`leFibreMeasure_frameVector`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/14-leFibreMeasure_frameVector.md#frag-9b8796c4) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
-- [`LeGramFibre.insert`](../../../DiscreteSeries/Haar/GramFibre.lean/16-LeGramFibre.insert.md#frag-9ec050fb) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
-- [`leGramFibre_dirac`](../../../DiscreteSeries/Haar/GramFibre.lean/14-leGramFibre_dirac.md#frag-a5145649) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
-- [`LeGramFibre.append_vector`](../../../DiscreteSeries/Haar/GramFibre.lean/13-LeGramFibre.append_vector.md#frag-aa3bd589) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
-- [`leFibreMeasure_coords`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/03-leFibreMeasure_coords.md#frag-aab8e0aa) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
 - [`_root_.New.LeGramFibre.mconv_embedH_le`](../../../DiscreteSeries/Bessel/FrameFibre.lean/04-_root_.New.LeGramFibre.mconv_embedH_le.md#frag-b19b17f9) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
-- [`comp_homeomorph`](09-comp_homeomorph.md#frag-c86ba419)
-- [`map_prod`](11-map_prod.md#frag-d36ce163)
-- [`leFibreMeasure_conjTranspose_mul_mul`](../../../DiscreteSeries/Haar/GramFibre.lean/09-leFibreMeasure_conjTranspose_mul_mul.md#frag-d4a68fa3) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`leFibreMeasure_dualCols`](../../../DiscreteSeries/Bessel/FrameFibre.lean/09-leFibreMeasure_dualCols.md#frag-afa8945c) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
+- [`leFibreMeasure_coords`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/03-leFibreMeasure_coords.md#frag-aab8e0aa) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
+- [`leFibreMeasure_quadricMeasure`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/11-leFibreMeasure_quadricMeasure.md#frag-7d42037c) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
+- [`leFibreMeasure_floorQuadric`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/12-leFibreMeasure_floorQuadric.md#frag-786c46b0) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
+- [`leFibreMeasure_frameVector`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/14-leFibreMeasure_frameVector.md#frag-9b8796c4) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
+- [`leFibreMeasure_dualPoint`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/18-leFibreMeasure_dualPoint.md#frag-32e6fd89) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
+- [`leFibreMeasure_heisenbergMeasure`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/21-leFibreMeasure_heisenbergMeasure.md#frag-26b20147) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
 - [`leFibreMeasure_dualVector`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/22-leFibreMeasure_dualVector.md#frag-db7b4c0f) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
-- [`map`](12-map.md#frag-e230a6da)
+- [`LeGramFibre`](../../../DiscreteSeries/Haar/GramFibre.lean/02-LeGramFibre.md#frag-002ebfb6) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`leGramFibre_haar`](../../../DiscreteSeries/Haar/GramFibre.lean/05-leGramFibre_haar.md#frag-0ad44b78) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`leFibreMeasure_conjTranspose_mul_mul`](../../../DiscreteSeries/Haar/GramFibre.lean/09-leFibreMeasure_conjTranspose_mul_mul.md#frag-d4a68fa3) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`LeGramFibre.append`](../../../DiscreteSeries/Haar/GramFibre.lean/12-LeGramFibre.append.md#frag-00c932b2) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`LeGramFibre.append_vector`](../../../DiscreteSeries/Haar/GramFibre.lean/13-LeGramFibre.append_vector.md#frag-aa3bd589) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`leGramFibre_dirac`](../../../DiscreteSeries/Haar/GramFibre.lean/14-leGramFibre_dirac.md#frag-a5145649) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`LeGramFibre.insert`](../../../DiscreteSeries/Haar/GramFibre.lean/16-LeGramFibre.insert.md#frag-9ec050fb) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`of_coordinates`](05-of_coordinates.md#frag-7990d6b3)
+- [`of_measurePreserving`](06-of_measurePreserving.md#frag-2652f52c)
+- [`mono`, `congr`](07-mono-and-1-more.md#frag-bd9c9fa7)
+- [`smul`](08-smul.md#frag-52c81e3b)
+- [`comp_homeomorph`](09-comp_homeomorph.md#frag-c86ba419)
 - [`trans`](10-trans.md#frag-e8d33ad2)
+- [`map_prod`](11-map_prod.md#frag-d36ce163)
+- [`map`](12-map.md#frag-e230a6da)
 <!-- /frag:links -->
 
 <a id="frag-6ec2c5a8"></a>
 ## 1 · `LeFibreMeasure` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=44ebe2cdff91 noted=44ebe2cdff91 -->

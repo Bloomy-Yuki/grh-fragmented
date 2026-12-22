@@ -41,29 +41,29 @@ content_hash: 289e7a2f455f
 - [`HasZariskiDescent`](../Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-33a9aa63) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`exists_move_kernel_of_eq_imp_eq`](../../PadicComparison/Duality/LineIntegration.lean/08-exists_move_kernel_of_eq_imp_eq.md#frag-06d2c064) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`Theory.onZeros`](37-Theory.onZeros.md#frag-0c5cdd15)
-- [`code`](../ProjectiveLine/TiltedLineFormula.lean/17-TorsionCoeff.sliceEquiv_mulClass.md#frag-10ed9c51) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`etaOneClass_eq_zero_of_hasUniversalPoints`](../ProjectiveLine/ConstantLineFormula.lean/07-etaOneClass_eq_zero_of_hasUniversalPoints.md#frag-2473c8de) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq_zero`](../ProjectiveLine/ConstantLineFormula.lean/12-lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq.md#frag-2ae3d92f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`oneLocConst`](32-oneLocConst.md#frag-48d7d632)
-- [`hasLineFormula_of_lerayHirsch_ne_zero`](../ProjectiveLine/ConstantLineFormula.lean/14-hasLineFormula_of_lerayHirsch_ne_zero.md#frag-58df4113) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`exists_move_kernel`](../../PadicComparison/Duality/LineIntegration.lean/09-exists_move_kernel.md#frag-5aa0d187) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst`](../ProjectiveLine/ConstantLineFormula.lean/06-comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst.md#frag-5b03c5c1) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`TorsionCoeff.tateAction`](../ProjectiveLine/ChernClass.lean/14-TorsionCoeff.tateAction.md#frag-5d62c9c2) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`exists_isLerayHirschBasis_of_isCohomDense`](../ProjectiveLine/TiltedLineFormula.lean/08-exists_isLerayHirschBasis_of_isCohomDense.md#frag-62c023b2) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`code`](../../PadicComparison/Duality/LineIntegration.lean/12-lineBasis_naturality.md#frag-8af6679d) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`etaAt`](../ProjectiveLine/ChernClass.lean/51-etaAt.md#frag-a6a3628d) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`TorsionCoeff.onElements`](33-TorsionCoeff.onElements.md#frag-f4f6080a)
-- [`map_restrictAlong_restrictAlong`](../../PadicComparison/Duality/LineIntegration.lean/10-map_restrictAlong_restrictAlong.md#frag-f68d8636) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst`](../ProjectiveLine/ConstantLineFormula.lean/06-comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst.md#frag-5b03c5c1) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`etaOneClass_eq_zero_of_hasUniversalPoints`](../ProjectiveLine/ConstantLineFormula.lean/07-etaOneClass_eq_zero_of_hasUniversalPoints.md#frag-9faec28f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq_zero`](../ProjectiveLine/ConstantLineFormula.lean/12-lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq.md#frag-2ae3d92f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`hasLineFormula_of_lerayHirsch_ne_zero`](../ProjectiveLine/ConstantLineFormula.lean/14-hasLineFormula_of_lerayHirsch_ne_zero.md#frag-58df4113) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`exists_isLerayHirschBasis_of_isCohomDense`](../ProjectiveLine/TiltedLineFormula.lean/08-exists_isLerayHirschBasis_of_isCohomDense.md#frag-62c023b2) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [commands](../ProjectiveLine/TiltedLineFormula.lean/17-TorsionCoeff.sliceEquiv_mulClass.md#frag-10ed9c51) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`Theory`](22-Theory.md#frag-faff0a9f)
+- [`oneLocConst`](32-oneLocConst.md#frag-48d7d632)
+- [`TorsionCoeff.onElements`](33-TorsionCoeff.onElements.md#frag-f4f6080a)
+- [`Theory.onZeros`](37-Theory.onZeros.md#frag-0c5cdd15)
+- [`exists_move_kernel_of_eq_imp_eq`](../../PadicComparison/Duality/LineIntegration.lean/08-exists_move_kernel_of_eq_imp_eq.md#frag-06d2c064) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`exists_move_kernel`](../../PadicComparison/Duality/LineIntegration.lean/09-exists_move_kernel.md#frag-5aa0d187) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`map_restrictAlong_restrictAlong`](../../PadicComparison/Duality/LineIntegration.lean/10-map_restrictAlong_restrictAlong.md#frag-f68d8636) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [commands](../../PadicComparison/Duality/LineIntegration.lean/12-lineBasis_naturality.md#frag-8af6679d) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-56bc14a4"></a>
 ## 1 · `TorsionCoeff` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db74fffd13f2 noted=db74fffd13f2 -->

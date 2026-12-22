@@ -44,9 +44,9 @@ content_hash: 5ba204e3ef58
 - [`transvectionGL_mem_proIwahori`](../ParahoricStructure.lean/20-transvectionGL_mem_proIwahori-and-2-more.md#frag-647892f7) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 
 **Used by:**
+- [`exists_iwahoriHeckeHom_injective`](13-exists_iwahoriHeckeHom_injective.md#frag-fa02cb11)
 - [`IsExponent.apply_permGL_swap_compactMean_ne_zero`](../SortedExponents.lean/14-IsExponent.apply_permGL_swap_compactMean_ne_zero.md#frag-0d79cfba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`IsExponent.exists_sorted`](../SortedExponents.lean/15-IsExponent.exists_sorted.md#frag-d8783dd4) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`exists_iwahoriHeckeHom_injective`](13-exists_iwahoriHeckeHom_injective.md#frag-fa02cb11)
 <!-- /frag:links -->
 
 <a id="frag-ea7b6f8c"></a>

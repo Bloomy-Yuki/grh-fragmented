@@ -32,7 +32,7 @@
 | 20 | [`map_integrated`](20-map_integrated.md) | lemma | 441–456 | — | — | ⬜ | *not described yet* |
 | 21 | [`starCoordEquiv`](21-starCoordEquiv.md) | def | 459–474 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [VacuumProjections.lean](../VacuumProjections.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Construction/VacuumProjections.lean`](../VacuumProjections.lean/README.md)
 
-**Used by files:** [NamedData.lean](../../MixedModel/NamedData.lean/README.md) · [RealTheta.lean](../../MixedModel/RealTheta.lean/README.md)
+**Used by files:** [`src/Lib/Weil/MixedModel/NamedData.lean`](../../MixedModel/NamedData.lean/README.md) · [`src/Lib/Weil/MixedModel/RealTheta.lean`](../../MixedModel/RealTheta.lean/README.md)
 <!-- /frag:index -->

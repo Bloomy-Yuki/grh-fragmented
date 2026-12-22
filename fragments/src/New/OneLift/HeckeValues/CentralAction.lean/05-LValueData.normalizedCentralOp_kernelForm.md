@@ -53,9 +53,9 @@ content_hash: 88574bae7e12
 - [`kernelValue`](../CharacterLift.lean/08-kernelValue.md#frag-780c6ab5) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 
 **Used by:**
-- [`CriticalPair.smul_apply_trivialLiftClassSum`](../TwistedValueHeights.lean/08-CriticalPair.smul_apply_trivialLiftClassSum.md#frag-6445269f) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent`](12-LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent.md#frag-70bbd54a)
 - [`LValueData.normalizedCentralOp_trivialLift`](06-LValueData.normalizedCentralOp_trivialLift.md#frag-e9f47aad)
+- [`LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent`](12-LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent.md#frag-70bbd54a)
+- [`CriticalPair.smul_apply_trivialLiftClassSum`](../TwistedValueHeights.lean/08-CriticalPair.smul_apply_trivialLiftClassSum.md#frag-6445269f) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-eeece01b"></a>

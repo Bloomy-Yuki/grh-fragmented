@@ -57,19 +57,19 @@ content_hash: a1596f7b5d49
 - [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
-- [`omega_fockDatum_star`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/53-omega_fockDatum_star.md#frag-1b782957) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`weilMatrixCoeff_integrated`](../../../SiegelWeil/RallisInner/SharpData.lean/05-weilMatrixCoeff_integrated.md#frag-f4f0f772) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`theta_pairWeil_schurCoeffPoly`](../../CompactLift/ThetaKernelDefs.lean/18-theta_pairWeil_schurCoeffPoly.md#frag-5f5579d6) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
-- [`exists_zeroTerm_eq_integrated`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/23-exists_zeroTerm_eq_integrated.md#frag-b95f637b) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`theta_pairThetaKernel_omega_fockDatum`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/18-theta_pairThetaKernel_omega_fockDatum.md#frag-c3cba373) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`modKernelStdSpace_embFin_mul`](../../../../New/UpperBound/Kernels/DefiniteKernelSize.lean/02-modKernelStdSpace_embFin_mul.md#frag-e0761bba) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
-- [`weilMatrixCoeff_integrated`](../../../SiegelWeil/RallisInner/SharpData.lean/05-weilMatrixCoeff_integrated.md#frag-f4f0f772) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`omega_fockDatum_star`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/53-omega_fockDatum_star.md#frag-1b782957) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`exists_zeroTerm_eq_integrated`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/23-exists_zeroTerm_eq_integrated.md#frag-b95f637b) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-e3b8d735"></a>
 ## 1 · `pairWeil_integrated_all` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f0c6263e7236 noted=f0c6263e7236 -->

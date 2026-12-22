@@ -48,8 +48,8 @@ content_hash: 7719b6506e50
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`exists_summable_zeroTerm_bound`](08-exists_summable_zeroTerm_bound.md#frag-0e932094)
 - [`exists_siegel_set`](04-exists_siegel_set.md#frag-3ad3749d)
+- [`exists_summable_zeroTerm_bound`](08-exists_summable_zeroTerm_bound.md#frag-0e932094)
 <!-- /frag:links -->
 
 <a id="frag-fa69631c"></a>

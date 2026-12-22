@@ -41,15 +41,15 @@ content_hash: 27a813c5fc11
 - [`toAlgAut_surjective`](05-toAlgAut_surjective.md#frag-a64121e7)
 
 **Used by:**
-- [`isOpenEmbedding_galois_restrict`](13-isOpenEmbedding_galois_restrict.md#frag-d31c70dd)
 - [`isClosedEmbedding_galois_restrict`](12-isClosedEmbedding_galois_restrict.md#frag-f6322bf4)
+- [`isOpenEmbedding_galois_restrict`](13-isOpenEmbedding_galois_restrict.md#frag-d31c70dd)
 <!-- /frag:links -->
 
 <a id="frag-ca2c971e"></a>
 ## 1 · `index_range_eq_finrank_of_smul_eq_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=16edeb540f9f noted=16edeb540f9f -->

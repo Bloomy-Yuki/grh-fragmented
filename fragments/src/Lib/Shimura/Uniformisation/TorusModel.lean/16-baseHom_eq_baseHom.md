@@ -48,7 +48,7 @@ content_hash: 7887435c8e8d
 ## 1 · `baseHom_eq_baseHom` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=774bc7e9c358 noted=774bc7e9c358 -->

@@ -48,7 +48,7 @@ content_hash: 2610298fcab8
 ## 1 · `inclMatrix_mul_mul_conjTranspose_apply_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d95dc50ee95c noted=d95dc50ee95c -->

@@ -41,15 +41,15 @@ content_hash: 5f45009c28a2
 - [`map_I_mul_sqrt_sq`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/08-map_I_mul_sqrt_sq.md#frag-aa30b57a) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 
 **Used by:**
-- [`exists_seriesToCp_eq_exponentSeries_of_ramified`](24-exists_seriesToCp_eq_exponentSeries_of_ramified.md#frag-3eff87c2)
 - [`norm_piPrime_pow_div_le`](11-norm_piPrime_pow_div_le.md#frag-f70e51d5)
+- [`exists_seriesToCp_eq_exponentSeries_of_ramified`](24-exists_seriesToCp_eq_exponentSeries_of_ramified.md#frag-3eff87c2)
 <!-- /frag:links -->
 
 <a id="frag-1cbaa8a2"></a>
 ## 1 · `piPrime_sq_of_ramified` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=74d4d83a3601 noted=74d4d83a3601 -->

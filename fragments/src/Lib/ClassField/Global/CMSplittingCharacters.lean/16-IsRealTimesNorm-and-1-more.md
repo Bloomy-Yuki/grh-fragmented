@@ -39,11 +39,11 @@ content_hash: 2d526c334186
 - [`CMType`, `𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`upsilon_eq_quadraticIdeleChar`](24-upsilon_eq_quadraticIdeleChar.md#frag-26f9c05b)
-- [`upsilon_eq_one_of_isRealTimesNorm`](20-upsilon_eq_one_of_isRealTimesNorm-and-1-more.md#frag-38b25dcc)
 - [`exists_quadraticIdeleChar_eq_neg_one`](18-exists_quadraticIdeleChar_eq_neg_one.md#frag-8a9ae701)
-- [`isRealTimesNorm_of_upsilon_eq_one`](23-isRealTimesNorm_of_upsilon_eq_one.md#frag-8f1cd2d3)
+- [`upsilon_eq_one_of_isRealTimesNorm`](20-upsilon_eq_one_of_isRealTimesNorm-and-1-more.md#frag-38b25dcc)
 - [`isRealTimesNorm_of_finPart_eq_one`](22-isRealTimesNorm_of_finPart_eq_one.md#frag-e4ff9500)
+- [`isRealTimesNorm_of_upsilon_eq_one`](23-isRealTimesNorm_of_upsilon_eq_one.md#frag-8f1cd2d3)
+- [`upsilon_eq_quadraticIdeleChar`](24-upsilon_eq_quadraticIdeleChar.md#frag-26f9c05b)
 - [`υ_star_eq_inv_and_apply_eq`](27-_star_eq_inv_and_apply_eq.md#frag-268dbd04)
 <!-- /frag:links -->
 

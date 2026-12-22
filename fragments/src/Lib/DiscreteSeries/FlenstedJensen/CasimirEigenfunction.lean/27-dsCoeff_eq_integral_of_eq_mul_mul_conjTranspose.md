@@ -53,7 +53,7 @@ content_hash: 65ece81551af
 ## 1 · `dsCoeff_eq_integral_of_eq_mul_mul_conjTranspose` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=975abbb81b20 noted=975abbb81b20 -->

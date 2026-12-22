@@ -36,7 +36,7 @@
 | 24 | [`adjoint_apply_mem_ofSize`](24-adjoint_apply_mem_ofSize.md) | lemma | 674–694 | — | — | ⬜ | *not described yet* |
 | 25 | [`HasMatrixSize.inv`](25-HasMatrixSize.inv.md) | lemma | 697–710 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FloorGroups.lean](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/README.md)
 
-**Used by files:** [Levels.lean](../Levels.lean/README.md) · [TwoGauges.lean](../TwoGauges.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/Levels.lean`](../Levels.lean/README.md) · [`src/New/Spanning/Frames/TwoGauges.lean`](../TwoGauges.lean/README.md)
 <!-- /frag:index -->

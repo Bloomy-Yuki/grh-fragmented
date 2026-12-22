@@ -41,24 +41,24 @@ content_hash: 64a1a0ea3a42
 - [`IsConjApart`](../../Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-1779e506) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 
 **Used by:**
+- [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212)
+- [commands](04-BaseLevel.md#frag-d5feb81d)
 - [`reindexResidueGL`](24-reindexResidueGL.md#frag-2f52d0cc)
-- [`New.Selmer.exists_isPrimeTriangle`](../../../New/Congruences/FirstOrder/TrianglePrimes.lean/23-New.Selmer.exists_isPrimeTriangle.md#frag-3e76d8f5) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`tameTrace_smul_eq_aevalHecke`](../../../New/Congruences/FirstOrder/TiedTraces.lean/26-tameTrace_smul_eq_aevalHecke.md#frag-5a139a95) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`integralEnd_mul_apply`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/02-integralEnd_mul_apply.md#frag-be17e9fd) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`exists_taylorWilesPlaces_hasRootChain`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/11-exists_taylorWilesPlaces_hasRootChain.md#frag-8759a1a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`LocalChoice`](../../../New/Congruences/FirstOrder/TiedTraces.lean/02-LocalChoice.md#frag-67c88107) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`nonempty_localChoice`](../../../New/Congruences/FirstOrder/TiedTraces.lean/03-nonempty_localChoice.md#frag-d5540b0f) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`indLine`](../../../New/Congruences/FirstOrder/TiedTraces.lean/04-indLine-and-2-more.md#frag-716cb5a7) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`placeRep`](../../../New/Congruences/FirstOrder/TiedTraces.lean/07-placeRep-and-1-more.md#frag-770d34e6) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`exists_taylorWilesPlaces_hasRootChain`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/11-exists_taylorWilesPlaces_hasRootChain.md#frag-8759a1a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`integralEnd_mul_apply`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/02-integralEnd_mul_apply.md#frag-be17e9fd) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212)
-- [`nonempty_localChoice`](../../../New/Congruences/FirstOrder/TiedTraces.lean/03-nonempty_localChoice.md#frag-d5540b0f) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`code`](04-BaseLevel.md#frag-d5feb81d)
+- [`tameTrace_smul_eq_aevalHecke`](../../../New/Congruences/FirstOrder/TiedTraces.lean/26-tameTrace_smul_eq_aevalHecke.md#frag-5a139a95) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`New.Selmer.exists_isPrimeTriangle`](../../../New/Congruences/FirstOrder/TrianglePrimes.lean/23-New.Selmer.exists_isPrimeTriangle.md#frag-3e76d8f5) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-89eab70b"></a>
 ## 1 · `TaylorWilesPlaces` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a055f93f3c4 noted=3a055f93f3c4 -->

@@ -42,16 +42,16 @@ content_hash: 715d891c05b8
 - [`eq_of_pow_eq_one_of_val_sub_lt`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/05-eq_of_pow_eq_one_of_val_sub_lt.md#frag-430dd901) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 
 **Used by:**
-- [`ellVal_stickelbergerChar_tameGenerator_sub_one_le`](../../Selmer/LValueSystems.lean/11-ellVal_stickelbergerChar_tameGenerator_sub_one_le.md#frag-0d6dde93) · `src/New/Congruences/Selmer/LValueSystems.lean`
 - [`norm_pow_sub_pow_eq_one`](../RowsAndColumnsFromLabels.lean/02-norm_pow_sub_pow_eq_one.md#frag-ccb5b1f7) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`ellVal_det_sub_one_le_card_mul`](../RowsAndColumnsFromLabels.lean/03-ellVal_det_sub_one_le_card_mul.md#frag-f05d063f) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`ellVal_stickelbergerChar_tameGenerator_sub_one_le`](../../Selmer/LValueSystems.lean/11-ellVal_stickelbergerChar_tameGenerator_sub_one_le.md#frag-0d6dde93) · `src/New/Congruences/Selmer/LValueSystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-e0219f81"></a>
 ## 1 · `norm_natCast_le_norm_sub_of_pow_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a129c4a6d997 noted=a129c4a6d997 -->

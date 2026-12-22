@@ -49,8 +49,8 @@ content_hash: 37ce8a6acf20
 - [`finFrameVector_zero`](12-finFrameVector_zero.md#frag-9bec8ab8)
 
 **Used by:**
-- [`exists_zeroTermFin_finHeisenbergOp_eq_smul`](31-exists_zeroTermFin_finHeisenbergOp_eq_smul.md#frag-614de069)
 - [`zeroTermFin_vacElem_ne_zero`](18-zeroTermFin_vacElem_ne_zero.md#frag-95bde726)
+- [`exists_zeroTermFin_finHeisenbergOp_eq_smul`](31-exists_zeroTermFin_finHeisenbergOp_eq_smul.md#frag-614de069)
 <!-- /frag:links -->
 
 <a id="frag-eff2842c"></a>

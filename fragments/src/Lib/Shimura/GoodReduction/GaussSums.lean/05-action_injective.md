@@ -39,12 +39,12 @@ content_hash: 08102213a888
 - [`action_comm`](04-action_comm.md#frag-bb75ce6f)
 
 **Used by:**
-- [`card_mulKernel`](14-card_mulKernel.md#frag-3f9aa9af)
 - [`action_isInvertible`](06-action_isInvertible.md#frag-4e8af63f)
-- [`isHermitianAction_pullForm`](../MultiplicativeNorm.lean/21-isHermitianAction_pullForm.md#frag-51e3bdc7) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`card_mulKernel`](14-card_mulKernel.md#frag-3f9aa9af)
+- [`instance : Fintype (h.MulKernel a)`](15-instance-Fintype-h.MulKernel-a.md#frag-bc4a621e)
 - [`hasSum_poincareSeries_mulKernel`](22-hasSum_poincareSeries_mulKernel.md#frag-6cd2b427)
 - [`isSelfAdjoint_quotMean_pow`](23-isSelfAdjoint_quotMean_pow.md#frag-7dd9efb0)
-- [`instance : Fintype (h.MulKernel a)`](15-instance-Fintype-h.MulKernel-a.md#frag-bc4a621e)
+- [`isHermitianAction_pullForm`](../MultiplicativeNorm.lean/21-isHermitianAction_pullForm.md#frag-51e3bdc7) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`hasMultiplicativeNorm_of_frequently_hasShiftBound`](../MultiplicativeNorm.lean/24-hasMultiplicativeNorm_of_frequently_hasShiftBound.md#frag-c2774eef) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 <!-- /frag:links -->
 

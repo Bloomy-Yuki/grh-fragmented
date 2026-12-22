@@ -47,7 +47,7 @@ content_hash: bc4e3a2602b6
 ## 1 · `Form.toL2` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dda5ee53d157 noted=dda5ee53d157 -->

@@ -37,7 +37,7 @@
 | 25 | [`measurePreserving_prod_parameters`](25-measurePreserving_prod_parameters.md) | lemma | 348–369 | — | — | ⬜ | *not described yet* |
 | 26 | [`integral_ideleClass_tsum`](26-integral_ideleClass_tsum.md) | lemma | 372–420 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HeckeBaseChange.lean](../../../ClassField/Avatar/HeckeBaseChange.lean/README.md) · [TameModulus.lean](../../../ClassField/HeckeCharacter/TameModulus.lean/README.md) · [RealConeIntegral.lean](../RealConeIntegral.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Avatar/HeckeBaseChange.lean`](../../../ClassField/Avatar/HeckeBaseChange.lean/README.md) · [`src/Lib/ClassField/HeckeCharacter/TameModulus.lean`](../../../ClassField/HeckeCharacter/TameModulus.lean/README.md) · [`src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`](../RealConeIntegral.lean/README.md)
 
-**Used by files:** [LargeSideConstantTerm.lean](../LargeSideConstantTerm.lean/README.md) · [TwistedRatio.lean](../../../../New/OneLift/HeckeValues/TwistedRatio.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`](../LargeSideConstantTerm.lean/README.md) · [`src/New/OneLift/HeckeValues/TwistedRatio.lean`](../../../../New/OneLift/HeckeValues/TwistedRatio.lean/README.md)
 <!-- /frag:index -->

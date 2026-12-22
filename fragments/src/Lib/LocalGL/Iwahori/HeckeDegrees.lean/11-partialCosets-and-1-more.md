@@ -41,27 +41,27 @@ content_hash: f8b1ff21c04d
 - [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
-- [`partialHecke_hyperplane_count_of_invariant`](24-partialHecke_hyperplane_count_of_invariant.md#frag-05e4f247)
-- [`partialHecke_zero_eq_heckeGL`, `hasFiniteCosets_partialCosets`](13-hasFiniteCosets_partialCosets-and-1-more.md#frag-227e2b6e)
-- [`mem_partialCosets_iff_residueKer`](16-mem_partialCosets_iff_residueKer.md#frag-25f13855)
-- [`card_echelonRows_mem_residueKer`](20-card_echelonRows_mem_residueKer.md#frag-8d6cdfbe)
-- [`sum_echelonRows_indicator_partialCosets_eq`](23-sum_echelonRows_indicator_partialCosets_eq.md#frag-8e59f32d)
-- [`partialHecke_dual`](27-partialHecke_dual.md#frag-94ec95ca)
-- [`inv_mul_mem_partialCosets_iff`](15-inv_mul_mem_partialCosets_iff.md#frag-b1c8e633)
-- [`mul_mem_partialCosets_iff`](12-mul_mem_partialCosets_iff.md#frag-b796e1ff)
+- [`mul_mem_partialCosets_iff`](12-mul_mem_partialCosets_iff.md#frag-e71a4a3d)
+- [`hasFiniteCosets_partialCosets`, `partialHecke_zero_eq_heckeGL`](13-hasFiniteCosets_partialCosets-and-1-more.md#frag-3d28d1c0)
 - [`partialHecke_top_eq_zero`](14-partialHecke_top_eq_zero.md#frag-badf7001)
+- [`inv_mul_mem_partialCosets_iff`](15-inv_mul_mem_partialCosets_iff.md#frag-b1c8e633)
+- [`mem_partialCosets_iff_residueKer`](16-mem_partialCosets_iff_residueKer.md#frag-789240bd)
+- [`card_echelonRows_mem_residueKer`](20-card_echelonRows_mem_residueKer.md#frag-8d6cdfbe)
 - [`partialHecke_zero_right`](22-partialHecke_zero_right.md#frag-ec563144)
-- [`partialHecke_hyperplane_count`](25-partialHecke_hyperplane_count.md#frag-30afc55d)
-- [`New.Patching.compactMean_apply_inv_partialHecke_one_succ`](../../SphericalChainLemma.lean/06-New.Patching.compactMean_apply_inv_partialHecke_one_succ.md#frag-41924d1b) · `src/Lib/LocalGL/SphericalChainLemma.lean`
-- [`New.Patching.apply_inv_partialHecke_zero_top`](../../SphericalChainLemma.lean/07-New.Patching.apply_inv_partialHecke_zero_top.md#frag-46b67ae0) · `src/Lib/LocalGL/SphericalChainLemma.lean`
-- [`New.Patching.chain_lemma`](../../SphericalChainLemma.lean/17-New.Patching.chain_lemma.md#frag-5604a985) · `src/Lib/LocalGL/SphericalChainLemma.lean`
-- [`New.Patching.eq_apply_partialHecke_zero_top`](../../SphericalChainLemma.lean/04-New.Patching.eq_apply_partialHecke_zero_top.md#frag-6ba6de70) · `src/Lib/LocalGL/SphericalChainLemma.lean`
-- [`IsExponent.apply_partialHecke`](26-IsExponent.apply_partialHecke.md#frag-822e5f37)
-- [`New.Patching.eq_zero_of_partialHecke_zero_top`](../../SphericalChainLemma.lean/08-New.Patching.eq_zero_of_partialHecke_zero_top.md#frag-88b043c1) · `src/Lib/LocalGL/SphericalChainLemma.lean`
-- [`New.Patching.partialHecke_hyperplane_count_dual`](../../SphericalChainLemma.lean/09-New.Patching.partialHecke_hyperplane_count_dual.md#frag-8bb8ad05) · `src/Lib/LocalGL/SphericalChainLemma.lean`
-- [`New.Patching.eq_apply_partialHecke_one_top`](../../SphericalChainLemma.lean/05-New.Patching.eq_apply_partialHecke_one_top.md#frag-8dc8201a) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`sum_echelonRows_indicator_partialCosets_eq`](23-sum_echelonRows_indicator_partialCosets_eq.md#frag-a80ed378)
+- [`partialHecke_hyperplane_count_of_invariant`](24-partialHecke_hyperplane_count_of_invariant.md#frag-05e4f247)
+- [`partialHecke_dual`](27-partialHecke_dual.md#frag-94ec95ca)
 - [`IsIwahoriEigen.exists_hasHeckePolyAt`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/05-IsIwahoriEigen.exists_hasHeckePolyAt.md#frag-c1fb0bae) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`partialHecke_mem_levelSpace`](21-partialHecke_mem_levelSpace.md#frag-e885b13a)
+- [`partialHecke_hyperplane_count`](25-partialHecke_hyperplane_count.md#frag-30afc55d)
+- [`IsExponent.apply_partialHecke`](26-IsExponent.apply_partialHecke.md#frag-822e5f37)
+- [`New.Patching.eq_apply_partialHecke_zero_top`](../../SphericalChainLemma.lean/04-New.Patching.eq_apply_partialHecke_zero_top.md#frag-6ba6de70) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Patching.eq_apply_partialHecke_one_top`](../../SphericalChainLemma.lean/05-New.Patching.eq_apply_partialHecke_one_top.md#frag-8dc8201a) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Patching.compactMean_apply_inv_partialHecke_one_succ`](../../SphericalChainLemma.lean/06-New.Patching.compactMean_apply_inv_partialHecke_one_succ.md#frag-41924d1b) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Patching.apply_inv_partialHecke_zero_top`](../../SphericalChainLemma.lean/07-New.Patching.apply_inv_partialHecke_zero_top.md#frag-d8af255b) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Patching.eq_zero_of_partialHecke_zero_top`](../../SphericalChainLemma.lean/08-New.Patching.eq_zero_of_partialHecke_zero_top.md#frag-88b043c1) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Patching.partialHecke_hyperplane_count_dual`](../../SphericalChainLemma.lean/09-New.Patching.partialHecke_hyperplane_count_dual.md#frag-8bb8ad05) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Patching.chain_lemma`](../../SphericalChainLemma.lean/17-New.Patching.chain_lemma.md#frag-5604a985) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-eef684e7"></a>

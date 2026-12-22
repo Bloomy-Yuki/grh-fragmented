@@ -42,20 +42,20 @@ content_hash: bf4054fd22ce
 - [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
-- [`edgeHeckeOperator`](36-depthPower-and-1-more.md#frag-532c306a)
-- [`elementary_divisors`](47-elementary_divisors.md#frag-6efa2d7e)
-- [`edgeHeckeOperator_apply`](37-edgeHeckeOperator_apply.md#frag-72564aa0)
-- [`_root_.New.EdgeCoordinates.surjective_origin_originBasisChange`](46-_root_.New.EdgeCoordinates.surjective_origin_originBasisChan.md#frag-a1aca339)
-- [`elementary_divisors_length`](48-elementary_divisors_length.md#frag-b345a07e)
-- [`IsEdgePairing.edgeHeckeOperator_regroup`](39-IsEdgePairing.edgeHeckeOperator_regroup.md#frag-b564ad29)
 - [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](../../Divisibility/HeckeEdges.lean/36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`edgeHeckeOperator`](36-depthPower-and-1-more.md#frag-532c306a)
+- [`edgeHeckeOperator_apply`](37-edgeHeckeOperator_apply.md#frag-72564aa0)
+- [`IsEdgePairing.edgeHeckeOperator_regroup`](39-IsEdgePairing.edgeHeckeOperator_regroup.md#frag-b564ad29)
+- [`_root_.New.EdgeCoordinates.surjective_origin_originBasisChange`](46-_root_.New.EdgeCoordinates.surjective_origin_originBasisChan.md#frag-a1aca339)
+- [`elementary_divisors`](47-elementary_divisors.md#frag-6efa2d7e)
+- [`elementary_divisors_length`](48-elementary_divisors_length.md#frag-b345a07e)
 <!-- /frag:links -->
 
 <a id="frag-a5e01c5a"></a>
 ## 1 · `EdgeCoordinates` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c12ecf695401 noted=c12ecf695401 -->

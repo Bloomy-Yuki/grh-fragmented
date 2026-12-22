@@ -42,10 +42,10 @@ content_hash: 26a0c69cc086
 - [`mem_blockDiagAlg`](../MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-af570852) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 
 **Used by:**
+- [`exists_chart_exp_lowerLiePart_mul_borel`](../../FlenstedJensen/FlagDensities.lean/10-exists_chart_exp_lowerLiePart_mul_borel.md#frag-f6116091) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`HCParam.IsKHighest.isHolOfWeight_coeffMap`](23-HCParam.IsKHighest.isHolOfWeight_coeffMap.md#frag-aaab03d3)
 - [`eventually_exists_isCircleFactorization`](27-eventually_exists_isCircleFactorization.md#frag-08100cdb)
 - [`eventually_exists_eq_lower_mul_borel`](../ModelFunction.lean/15-eventually_exists_eq_lower_mul_borel.md#frag-9b6ea62d) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
-- [`HCParam.IsKHighest.isHolOfWeight_coeffMap`](23-HCParam.IsKHighest.isHolOfWeight_coeffMap.md#frag-aaab03d3)
-- [`exists_chart_exp_lowerLiePart_mul_borel`](../../FlenstedJensen/FlagDensities.lean/10-exists_chart_exp_lowerLiePart_mul_borel.md#frag-f6116091) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
 <!-- /frag:links -->
 
 <a id="frag-245cf5e9"></a>

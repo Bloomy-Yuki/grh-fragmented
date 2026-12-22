@@ -52,7 +52,7 @@ content_hash: cc21bad149d6
 ## 1 · `formAdjoint_stringMap_mul_stringMap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fae4c406f8a4 noted=fae4c406f8a4 -->

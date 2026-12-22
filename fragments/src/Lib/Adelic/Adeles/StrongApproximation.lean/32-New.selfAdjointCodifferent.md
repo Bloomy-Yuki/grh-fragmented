@@ -41,18 +41,18 @@ content_hash: 18dec390edbb
 - [`ψf`](../AdditiveCharacter.lean/06-f.md#frag-1c31161d) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 
 **Used by:**
-- [`New.exists_fundamentalDomain_real`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/06-New.exists_fundamentalDomain_real.md#frag-01a16d02) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`New.isOpen_selfAdjointCodifferent`](33-New.isOpen_selfAdjointCodifferent.md#frag-95c710f8)
-- [`New.norm_sub_one_le_of_normDensity_eq`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/20-New.norm_sub_one_le_of_normDensity_eq.md#frag-d0c80e8a) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`instance : MeasureSpace (selfAdjoint (𝔸f E))`](35-instance-MeasureSpace-selfAdjoint-Af-E-and-1-more.md#frag-dbaa84d6)
 - [`lintegral_gauss_sum_le_idealZeta`](../../../SiegelWeil/Mass.lean/18-lintegral_gauss_sum_le_idealZeta.md#frag-ed7217ef) · `src/Lib/SiegelWeil/Mass.lean`
+- [`New.exists_fundamentalDomain_real`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/06-New.exists_fundamentalDomain_real.md#frag-01a16d02) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`New.norm_sub_one_le_of_normDensity_eq`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/20-New.norm_sub_one_le_of_normDensity_eq.md#frag-d0c80e8a) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 <!-- /frag:links -->
 
 <a id="frag-6bb3c5c2"></a>
 ## 1 · `New.selfAdjointCodifferent` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ef8ed1298152 noted=ef8ed1298152 -->

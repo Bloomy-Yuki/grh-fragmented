@@ -46,7 +46,7 @@ content_hash: 9095501a350c
 ## 1 · `norm_frame_mulVec_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=710a6208e85f noted=710a6208e85f -->

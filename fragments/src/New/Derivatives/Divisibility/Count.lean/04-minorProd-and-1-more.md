@@ -39,19 +39,19 @@ content_hash: c26ce94aa4fb
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`norm_jet_minorProd_le_of_hasNormalForm`](33-norm_jet_minorProd_le_of_hasNormalForm.md#frag-00980006)
-- [`minorProd_eq_sum`](35-minorProd_eq_sum.md#frag-0a7142ac)
-- [`omega_mem_raises_of_jet_minorProd_le`](../../../UpperBound/Kernels/ThetaLiftGauge.lean/10-omega_mem_raises_of_jet_minorProd_le.md#frag-20579e26) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
-- [`norm_jet_columnDetProd_subst`](19-norm_jet_columnDetProd_subst.md#frag-24c82aa1)
-- [`exists_norm_schurJet_le_norm_jet_minorProd`](36-exists_norm_schurJet_le_norm_jet_minorProd.md#frag-26fa1643)
-- [`norm_jet_minorProd_jetSeries_le`](../../Vacuum/Divisibility.lean/06-norm_jet_minorProd_jetSeries_le.md#frag-60d2063a) · `src/New/Derivatives/Vacuum/Divisibility.lean`
 - [`jet_columnDetProd_subst`](12-jet_columnDetProd_subst.md#frag-6ed099fd)
+- [`norm_jet_columnDetProd_subst`](19-norm_jet_columnDetProd_subst.md#frag-24c82aa1)
 - [`norm_jet_minorProd_le_of_isChargeExponent`](31-norm_jet_minorProd_le_of_isChargeExponent.md#frag-85124ff1)
 - [`norm_jet_minorProd_le_of_charges`](32-norm_jet_minorProd_le_of_charges.md#frag-e8919968)
-- [`isHomogeneous_det_directionVar`](10-isHomogeneous_det_directionVar.md#frag-55763556)
+- [`norm_jet_minorProd_le_of_hasNormalForm`](33-norm_jet_minorProd_le_of_hasNormalForm.md#frag-00980006)
+- [`minorProd_eq_sum`](35-minorProd_eq_sum.md#frag-0a7142ac)
+- [`exists_norm_schurJet_le_norm_jet_minorProd`](36-exists_norm_schurJet_le_norm_jet_minorProd.md#frag-26fa1643)
+- [`norm_jet_minorProd_jetSeries_le`](../../Vacuum/Divisibility.lean/06-norm_jet_minorProd_jetSeries_le.md#frag-60d2063a) · `src/New/Derivatives/Vacuum/Divisibility.lean`
+- [`omega_mem_raises_of_jet_minorProd_le`](../../../UpperBound/Kernels/ThetaLiftGauge.lean/10-omega_mem_raises_of_jet_minorProd_le.md#frag-20579e26) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`card_directionVar_le`](05-card_directionVar_le.md#frag-756e7019)
-- [`columnDetProd`](08-columnDetProd.md#frag-aa5af877)
 - [`directionSubst`](06-directionSubst.md#frag-c596f94a)
+- [`columnDetProd`](08-columnDetProd.md#frag-aa5af877)
+- [`isHomogeneous_det_directionVar`](10-isHomogeneous_det_directionVar.md#frag-d4cfffe6)
 <!-- /frag:links -->
 
 <a id="frag-741d4a9e"></a>

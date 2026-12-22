@@ -50,7 +50,7 @@ content_hash: a5e71d49d034
 ## 1 · `valueField_eq_adjoin_union` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e56ec5631560 noted=e56ec5631560 -->

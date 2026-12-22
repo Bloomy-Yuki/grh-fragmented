@@ -43,9 +43,9 @@ content_hash: 08ea1f996d82
 
 **Used by:**
 - [`UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq`](../../IntegralModel/TowerExistence.lean/12-UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq.md#frag-41076ddc) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`eq_and_eq_of_coset_eq`](../../TraceFormula/DefiniteTrace.lean/17-eq_and_eq_of_coset_eq.md#frag-ba81ef96) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
 - [`Model.point_comp_deck_injective`](../../Transfer/Lefschetz.lean/07-Model.point_comp_deck_injective.md#frag-4a7c62af) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 - [`existsUnique_isFixedPair`](../../Transfer/Lefschetz.lean/12-existsUnique_isFixedPair.md#frag-a7e0c440) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`eq_and_eq_of_coset_eq`](../../TraceFormula/DefiniteTrace.lean/17-eq_and_eq_of_coset_eq.md#frag-ba81ef96) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
 - [`eq_of_isFixedPair_of_class_eq`](../../Transfer/Lefschetz.lean/21-eq_of_isFixedPair_of_class_eq.md#frag-d94b9a0b) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: 08ea1f996d82
 ## 1 · `IsNeat.eq_one_of_mem_levelGU` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c6a7541411da noted=c6a7541411da -->

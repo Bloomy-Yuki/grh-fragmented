@@ -50,7 +50,7 @@ content_hash: 2b932e310eb3
 ## 1 · `card_mul_prod_frameMass_le` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8e751ea8797f noted=8e751ea8797f -->

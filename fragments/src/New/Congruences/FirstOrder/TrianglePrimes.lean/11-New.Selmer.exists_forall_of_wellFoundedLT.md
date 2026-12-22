@@ -46,7 +46,7 @@ content_hash: d0d836f3efc5
 ## 1 · `New.Selmer.exists_forall_of_wellFoundedLT` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3ac36ac2d96b noted=3ac36ac2d96b -->

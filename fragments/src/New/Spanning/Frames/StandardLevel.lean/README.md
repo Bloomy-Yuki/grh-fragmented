@@ -48,7 +48,7 @@
 | 36 | [`le_partialGroupMeasure_boxSet`](36-le_partialGroupMeasure_boxSet.md) | theorem | 1017–1047 | — | — | ⬜ | *not described yet* |
 | 37 | [`isHaarMeasure_groupMeasure`](37-isHaarMeasure_groupMeasure.md) | instance | 1050–1072 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [StandardQuadrics.lean](../../../../Lib/SiegelWeil/OneVector/StandardQuadrics.lean/README.md) · [QuadricPlancherel.lean](../QuadricPlancherel.lean/README.md) · [BesselLevelStructure.lean](../../Unfolding/BesselLevelStructure.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`](../../../../Lib/SiegelWeil/OneVector/StandardQuadrics.lean/README.md) · [`src/New/Spanning/Frames/QuadricPlancherel.lean`](../QuadricPlancherel.lean/README.md) · [`src/New/Spanning/Unfolding/BesselLevelStructure.lean`](../../Unfolding/BesselLevelStructure.lean/README.md)
 
-**Used by files:** [BesselVector.lean](../BesselVector.lean/README.md) · [FiberMeasures.lean](../FiberMeasures.lean/README.md) · [FillingLevel.lean](../../MainTerm/FillingLevel.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/BesselVector.lean`](../BesselVector.lean/README.md) · [`src/New/Spanning/Frames/FiberMeasures.lean`](../FiberMeasures.lean/README.md) · [`src/New/Spanning/MainTerm/FillingLevel.lean`](../../MainTerm/FillingLevel.lean/README.md)
 <!-- /frag:index -->

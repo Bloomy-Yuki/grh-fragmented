@@ -47,8 +47,8 @@ content_hash: 0fd0d0290ec3
 - [`mem_O_locProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
 **Used by:**
-- [`isSchwartzBruhat_liftFn`](15-isSchwartzBruhat_liftFn.md#frag-8f8779f8)
 - [`schrodingerOpAt_directDatum_mem_raises`](../../Divisibility/ValuationAtLevel.lean/05-schrodingerOpAt_directDatum_mem_raises.md#frag-ceb83925) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`isSchwartzBruhat_liftFn`](15-isSchwartzBruhat_liftFn.md#frag-8f8779f8)
 <!-- /frag:links -->
 
 <a id="frag-6a4f0cc8"></a>

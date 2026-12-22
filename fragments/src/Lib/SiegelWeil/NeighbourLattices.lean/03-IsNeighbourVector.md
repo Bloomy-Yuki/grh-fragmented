@@ -40,29 +40,29 @@ content_hash: 954f8201eef1
 - [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`IsNeighbourVector.polarResidue_ne_zero`](13-IsNeighbourVector.polarResidue_ne_zero.md#frag-9cb0dc32)
+- [`IsNeighbourVector.line`](14-IsNeighbourVector.line.md#frag-de877639)
+- [`IsNeighbourVector.smul`](15-IsNeighbourVector.smul.md#frag-a5e2b7fa)
+- [`IsNeighbourVector.exists_smul_sub_mem`](16-IsNeighbourVector.exists_smul_sub_mem.md#frag-8e5a78f7)
+- [`IsNeighbourVector.star_dotProduct_sub_eq_zero_of_ne`](17-IsNeighbourVector.star_dotProduct_sub_eq_zero_of_ne.md#frag-c964aaee)
+- [`IsNeighbourVector.v_star_dotProduct_le`](18-IsNeighbourVector.v_star_dotProduct_le.md#frag-85e2a069)
+- [`IsNeighbourVector.residue_eq_of_smul_mem`](19-IsNeighbourVector.residue_eq_of_smul_mem.md#frag-8297bdda)
 - [`IsNeighbourVector.exists_mul_add_eq_one`](20-IsNeighbourVector.exists_mul_add_eq_one.md#frag-25108766)
 - [`IsNeighbourVector.exists_mapsNeighbour`](23-IsNeighbourVector.exists_mapsNeighbour.md#frag-2c7106f6)
-- [`exists_family_mapsNeighbour`](27-exists_family_mapsNeighbour.md#frag-5b5d35d0)
-- [`MapsNeighbour.of_polarResidue_eq`](26-MapsNeighbour.of_polarResidue_eq.md#frag-643e3b6b)
-- [`exists_steps_q_mul_norm_finMultiplier_le`](../UnramifiedSeries/VacuumCoefficients.lean/37-exists_steps_q_mul_norm_finMultiplier_le.md#frag-7deea2dd) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
-- [`IsNeighbourVector.residue_eq_of_smul_mem`](19-IsNeighbourVector.residue_eq_of_smul_mem.md#frag-8297bdda)
-- [`IsNeighbourVector.v_star_dotProduct_le`](18-IsNeighbourVector.v_star_dotProduct_le.md#frag-85e2a069)
-- [`IsNeighbourVector.exists_smul_sub_mem`](16-IsNeighbourVector.exists_smul_sub_mem.md#frag-8e5a78f7)
-- [`IsNeighbourVector.polarResidue_ne_zero`](13-IsNeighbourVector.polarResidue_ne_zero.md#frag-9cb0dc32)
-- [`IsNeighbourVector.smul`](15-IsNeighbourVector.smul.md#frag-a5e2b7fa)
-- [`q_mul_norm_finMultiplier_mul_sq_le`](29-q_mul_norm_finMultiplier_mul_sq_le.md#frag-b953e2fa)
 - [`MapsNeighbour.of_smul`](24-MapsNeighbour.of_smul.md#frag-b961a9da)
-- [`IsNeighbourVector.star_dotProduct_sub_eq_zero_of_ne`](17-IsNeighbourVector.star_dotProduct_sub_eq_zero_of_ne.md#frag-c964aaee)
-- [`exists_isNeighbourVector_mulVec`](28-exists_isNeighbourVector_mulVec.md#frag-d8f30399)
-- [`IsNeighbourVector.line`](14-IsNeighbourVector.line.md#frag-de877639)
 - [`IsNeighbourVector.polarResidue_dot_sub_mem`](25-IsNeighbourVector.polarResidue_dot_sub_mem.md#frag-e0e72bb6)
+- [`MapsNeighbour.of_polarResidue_eq`](26-MapsNeighbour.of_polarResidue_eq.md#frag-643e3b6b)
+- [`exists_family_mapsNeighbour`](27-exists_family_mapsNeighbour.md#frag-5b5d35d0)
+- [`exists_isNeighbourVector_mulVec`](28-exists_isNeighbourVector_mulVec.md#frag-d8f30399)
+- [`q_mul_norm_finMultiplier_mul_sq_le`](29-q_mul_norm_finMultiplier_mul_sq_le.md#frag-b953e2fa)
+- [`exists_steps_q_mul_norm_finMultiplier_le`](../UnramifiedSeries/VacuumCoefficients.lean/37-exists_steps_q_mul_norm_finMultiplier_le.md#frag-7deea2dd) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-1e05eafc"></a>
 ## 1 · `IsNeighbourVector` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a20254be01b noted=3a20254be01b -->

@@ -37,15 +37,15 @@ content_hash: 6dced43ae149
 
 **Depends on:**
 - [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/OneLift/ComparisonOperator/OneExchange.lean`](../OneExchange.lean/README.md)
+- [`src/New/OneLift/TestedForms.lean`](../../TestedForms.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-012e5d0e"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b4c8191a85c5 noted=b4c8191a85c5 -->
@@ -57,10 +57,7 @@ import New.OneLift.TestedForms
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-1369a912"></a>

@@ -48,8 +48,8 @@ content_hash: 1a2db84a9abc
 - [`mem_flagSpan`](../../Unfolding/TermStructure.lean/34-mem_flagSpan.md#frag-8182ffb0) · `src/New/Spanning/Unfolding/TermStructure.lean`
 
 **Used by:**
-- [`HasCellRank.linearIndependent_mkQ_frameImage_one_and_sup_eq`](10-HasCellRank.linearIndependent_mkQ_frameImage_one_and_sup_eq.md#frag-cd1cf147)
 - [`HasCellRank.linearIndependent_mkQ_frameImage_coe_and_sup_eq`](09-HasCellRank.linearIndependent_mkQ_frameImage_coe_and_sup_eq.md#frag-eef8b574)
+- [`HasCellRank.linearIndependent_mkQ_frameImage_one_and_sup_eq`](10-HasCellRank.linearIndependent_mkQ_frameImage_one_and_sup_eq.md#frag-cd1cf147)
 <!-- /frag:links -->
 
 <a id="frag-bc7e2588"></a>

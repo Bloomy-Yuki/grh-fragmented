@@ -45,7 +45,7 @@
 | 33 | [`vacuumSum_pair`](33-vacuumSum_pair.md) | lemma | 966–990 | — | — | ⬜ | *not described yet* |
 | 34 | [`vacuumSum_eq_L_div_eulerProd`](34-vacuumSum_eq_L_div_eulerProd.md) | theorem | 993–1041 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LevelModulus.lean](../../../General/Algebra/LevelModulus.lean/README.md) · [Doubling.lean](../Doubling.lean/README.md) · [RallisSeries.lean](../../UnramifiedSeries/RallisSeries.lean/README.md)
+**Uses files:** [`src/Lib/General/Algebra/LevelModulus.lean`](../../../General/Algebra/LevelModulus.lean/README.md) · [`src/Lib/SiegelWeil/RallisInner/Doubling.lean`](../Doubling.lean/README.md) · [`src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`](../../UnramifiedSeries/RallisSeries.lean/README.md)
 
-**Used by files:** [ThetaLift.lean](../../../GaloisRep/Main/ThetaLift.lean/README.md) · [Reproduction.lean](../../Reproduction.lean/README.md) · [AdjointThetaLift.lean](../../../../New/Determinant/Norms/AdjointThetaLift.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Main/ThetaLift.lean`](../../../GaloisRep/Main/ThetaLift.lean/README.md) · [`src/Lib/SiegelWeil/Reproduction.lean`](../../Reproduction.lean/README.md) · [`src/New/Determinant/Norms/AdjointThetaLift.lean`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/README.md)
 <!-- /frag:index -->

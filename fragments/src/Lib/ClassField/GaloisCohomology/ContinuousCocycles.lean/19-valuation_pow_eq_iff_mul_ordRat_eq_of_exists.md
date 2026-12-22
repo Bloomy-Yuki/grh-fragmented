@@ -50,7 +50,7 @@ content_hash: 030b16f12c0c
 ## 1 · `valuation_pow_eq_iff_mul_ordRat_eq_of_exists` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52bac12e360b noted=52bac12e360b -->

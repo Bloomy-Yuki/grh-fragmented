@@ -41,15 +41,15 @@ content_hash: 11acd944b856
 - [`differentIdeal_eq_top`](10-differentIdeal_eq_top.md#frag-23d62571)
 
 **Used by:**
-- [`New.exists_fundamentalDomain_real`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/06-New.exists_fundamentalDomain_real.md#frag-961af397) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`Filling.exists_fundamental_domain_im_skew`](../LatticeCovolumes.lean/27-Filling.exists_fundamental_domain_im_skew.md#frag-9f02ea12) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`New.exists_fundamentalDomain_real`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/06-New.exists_fundamentalDomain_real.md#frag-961af397) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 <!-- /frag:links -->
 
 <a id="frag-2bd0ba06"></a>
 ## 1 · `abs_discr_eq_discr_maximalRealSubfield_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7ee952c78859 noted=7ee952c78859 -->

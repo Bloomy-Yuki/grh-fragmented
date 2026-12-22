@@ -43,16 +43,16 @@ content_hash: c99426b4a94b
 - [`v_star_apply`](../../../../Lib/Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-8443ce44) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`exists_place_generates_of_notMem_latticeMinus`](22-exists_place_generates_of_notMem_latticeMinus.md#frag-04f895d1)
 - [`Seesaw.IsSplitSquarefree.algebraMap_mem_Ô`](07-Seesaw.IsSplitSquarefree.algebraMap_mem_O.md#frag-cb1abd17)
 - [`exists_pole_of_notMem_latticeMinus`](20-exists_pole_of_notMem_latticeMinus.md#frag-ee2254d8)
+- [`exists_place_generates_of_notMem_latticeMinus`](22-exists_place_generates_of_notMem_latticeMinus.md#frag-04f895d1)
 <!-- /frag:links -->
 
 <a id="frag-623f4179"></a>
 ## 1 · `Seesaw.IsSplitSquarefree.v_algebraMap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c5a9523e235c noted=c5a9523e235c -->

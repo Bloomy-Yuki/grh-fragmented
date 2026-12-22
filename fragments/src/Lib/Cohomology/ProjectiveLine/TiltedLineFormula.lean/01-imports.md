@@ -37,15 +37,15 @@ content_hash: 3735cbd55595
 
 **Depends on:**
 - [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`](../PerfectLine.lean/README.md)
+- [`src/Lib/Cohomology/ProperBaseChange/Theorem.lean`](../../ProperBaseChange/Theorem.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-8fb2a614"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=005285f84f61 noted=005285f84f61 -->
@@ -57,10 +57,7 @@ import Lib.Cohomology.ProperBaseChange.Theorem
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-c08d78f9"></a>

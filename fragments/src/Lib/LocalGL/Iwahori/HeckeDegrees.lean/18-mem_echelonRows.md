@@ -40,8 +40,8 @@ content_hash: 3a02b830a58d
 - [`echelonRows`](17-echelonRows.md#frag-e315942f)
 
 **Used by:**
-- [`partialHecke_hyperplane_count_of_invariant`](24-partialHecke_hyperplane_count_of_invariant.md#frag-05e4f247)
 - [`card_echelonRows_mem_residueKer`](20-card_echelonRows_mem_residueKer.md#frag-24dd1f2f)
+- [`partialHecke_hyperplane_count_of_invariant`](24-partialHecke_hyperplane_count_of_invariant.md#frag-05e4f247)
 <!-- /frag:links -->
 
 <a id="frag-136be592"></a>

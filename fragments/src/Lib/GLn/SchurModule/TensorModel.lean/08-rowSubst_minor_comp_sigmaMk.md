@@ -50,7 +50,7 @@ content_hash: b05b16578736
 ## 1 · `rowSubst_minor_comp_sigmaMk` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=afeef76a7e41 noted=afeef76a7e41 -->

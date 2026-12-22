@@ -49,13 +49,13 @@ content_hash: 10bf273ad7bd
 - [`Space.boxProd_projOn`](../../MixedModel/NamedData.lean/18-Space.boxProd_projOn.md#frag-14d53255) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`rho_fromCols_boxProd`](../../../SiegelWeil/RallisInner/Doubling.lean/08-doubleDatum_apply-and-2-more.md#frag-00bb8eac) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`boxProd_integrated`](08-boxProd_integrated.md#frag-32f293b6)
-- [`thetaOnRealData_boxProd_eq_mul`](../../../../New/Determinant/Exchange/LargeTriple.lean/10-thetaOnRealData_boxProd_eq_mul.md#frag-49c72eed) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`homHeisenbergOp_arrowProduct`](../../DualPair/TwoEdges.lean/06-homHeisenbergOp_arrowProduct.md#frag-636a1184) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`finHeisenbergOp_arrowProduct`](../../DualPair/TwoEdges.lean/08-finHeisenbergOp_arrowProduct.md#frag-a7b6e692) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`injective_arrowTensor`](../../DualPair/TwoEdges.lean/12-injective_arrowTensor.md#frag-c6c46d38) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`exists_theta_boxProd_eq_mul`](../../MixedModel/ThetaInvariance.lean/20-exists_theta_boxProd_eq_mul.md#frag-bcc9e941) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`exists_theta_boxProd_ne_zero`](../../MixedModel/ThetaInvariance.lean/21-exists_theta_boxProd_ne_zero.md#frag-85ebbbd9) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`exists_zeroTerm`](../../MixedModel/ZeroTerm.lean/03-exists_zeroTerm.md#frag-870fa522) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`finHeisenbergOp_arrowProduct`](../../DualPair/TwoEdges.lean/08-finHeisenbergOp_arrowProduct.md#frag-a7b6e692) · `src/Lib/Weil/DualPair/TwoEdges.lean`
-- [`exists_theta_boxProd_eq_mul`](../../MixedModel/ThetaInvariance.lean/20-exists_theta_boxProd_eq_mul.md#frag-bcc9e941) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`injective_arrowTensor`](../../DualPair/TwoEdges.lean/12-injective_arrowTensor.md#frag-c6c46d38) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`thetaOnRealData_boxProd_eq_mul`](../../../../New/Determinant/Exchange/LargeTriple.lean/10-thetaOnRealData_boxProd_eq_mul.md#frag-49c72eed) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`theta_boxProd`](../CanonicalTheta.lean/10-theta_boxProd.md#frag-182baa9e) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
 - [`Space.boxProd_schrodingerOp`](../../MixedModel/NamedData.lean/20-Space.boxProd_schrodingerOp.md#frag-5c3935ac) · `src/Lib/Weil/MixedModel/NamedData.lean`
 <!-- /frag:links -->

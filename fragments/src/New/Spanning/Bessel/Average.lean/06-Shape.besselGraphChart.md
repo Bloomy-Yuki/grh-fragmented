@@ -43,19 +43,19 @@ content_hash: 4c62d0787394
 - [`Shape.mem_besselGraph`](04-Shape.mem_besselGraph-and-1-more.md#frag-7de23412)
 
 **Used by:**
-- [`isBesselFunction_besselAverage`](../LargeFunction.lean/27-isBesselFunction_besselAverage.md#frag-06122f0f) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`Shape.besselGraphMeasure_isMulLeftInvariant`](09-Shape.besselGraphMeasure_isMulLeftInvariant.md#frag-79d9b352)
-- [`instance : 𝔰.besselGraphMeasure.IsOpenPosMeasure`, `Shape.besselGraphMeasure`, `Shape.besselGraphMeasure_finiteOnCompacts`](07-Shape.besselGraphMeasure-and-2-more.md#frag-9568d000)
-- [`exists_sub_one_mul_frameCols_eq`](../LargeFunction.lean/05-exists_sub_one_mul_frameCols_eq.md#frag-ae9deda8) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`Shape.besselGraphMeasure`, `instance : 𝔰.besselGraphMeasure.IsOpenPosMeasure`, `Shape.besselGraphMeasure_finiteOnCompacts`](07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935)
 - [`Shape.besselGraphMeasure_isMulRightInvariant`](08-Shape.besselGraphMeasure_isMulRightInvariant.md#frag-bfc8c5ba)
+- [`Shape.besselGraphMeasure_isMulLeftInvariant`](09-Shape.besselGraphMeasure_isMulLeftInvariant.md#frag-79d9b352)
+- [`exists_sub_one_mul_frameCols_eq`](../LargeFunction.lean/05-exists_sub_one_mul_frameCols_eq.md#frag-ae9deda8) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`exists_sub_one_mul_definiteCols_eq`](../LargeFunction.lean/06-exists_sub_one_mul_definiteCols_eq.md#frag-cd827f8c) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`isBesselFunction_besselAverage`](../LargeFunction.lean/27-isBesselFunction_besselAverage.md#frag-06122f0f) · `src/New/Spanning/Bessel/LargeFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-d2ebbc08"></a>
 ## 1 · `Shape.besselGraphChart` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b30e2c2af007 noted=b30e2c2af007 -->

@@ -39,88 +39,88 @@ content_hash: 0dcfc29aa6fa
 - [`intVectors`](22-intVectors-and-2-more.md#frag-d5da5c90)
 
 **Used by:**
-- [`boundsDecay_prod`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/37-boundsDecay_prod.md#frag-08212198) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`denomIndex_ne_zero`](../../../Adelic/Adeles/SemilocalProducts.lean/13-denomIndex_ne_zero.md#frag-3d9b170f) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
-- [`absNorm_denominator_le`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/08-absNorm_denominator_le.md#frag-44aacebd) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`sum_frequencies_le`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/10-sum_frequencies_le.md#frag-44bcc96c) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`frequencyDecay`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/07-frequencyDecay-and-1-more.md#frag-7ecb2aa4) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`denomIndex_lt_of_mul_mem_of_mul_notMem`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/16-denomIndex_lt_of_mul_mem_of_mul_notMem.md#frag-9dc8916a) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`frequency_term_le`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/09-frequency_term_le.md#frag-b6940a37) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`dualIndex`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/17-dualIndex.md#frag-d4567885) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`torsionIndex`, `isotropicRowsIndex`](../../../../New/Spanning/RemainingTerms/BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-01d87d9a) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
-- [`submoduleIndex_ideleM_smul_isotropicRows_dvd`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/22-submoduleIndex_ideleM_smul_isotropicRows_dvd.md#frag-073870ca) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`exists_colLattice_fromCols_eq`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/24-exists_colLattice_fromCols_eq.md#frag-08d39c44) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`frequencyDecay`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/07-frequencyDecay-and-1-more.md#frag-7ecb2aa4) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`absNorm_denominator_le`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/08-absNorm_denominator_le.md#frag-44aacebd) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`frequency_term_le`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/09-frequency_term_le.md#frag-f820a5bf) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`sum_frequencies_le`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/10-sum_frequencies_le.md#frag-44bcc96c) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`boundsDecay_prod`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/37-boundsDecay_prod.md#frag-08212198) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`colLattice_le`](37-colLattice_le.md#frag-a9b72644)
+- [`col_mem_colLattice`](40-single_mem_intVectors-and-1-more.md#frag-58aa7cb7)
+- [`toAddSubgroup_colLattice`](../../Measure/HaarModulus.lean/24-toAddSubgroup_colLattice.md#frag-d3bf4dd7) · `src/Lib/General/Measure/HaarModulus.lean`
+- [`submoduleIndex_colLattice_div`](../../Measure/HaarModulus.lean/25-submoduleIndex_colLattice_div.md#frag-425454cc) · `src/Lib/General/Measure/HaarModulus.lean`
+- [`submoduleIndex_colLattice_intVectors`](../../Measure/HaarModulus.lean/26-submoduleIndex_colLattice_intVectors.md#frag-e51b5e45) · `src/Lib/General/Measure/HaarModulus.lean`
+- [`exists_preimageLattice_eq_colLattice`](../../NumberTheory/LatticeCovolumes.lean/09-exists_preimageLattice_eq_colLattice.md#frag-6cb8b1fa) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`submoduleIndex_intVectors_mul_genIndex_det`](../../NumberTheory/LatticeCovolumes.lean/11-submoduleIndex_intVectors_mul_genIndex_det.md#frag-f490a8fa) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`isotropicRowsIndex`, `torsionIndex`](../../../../New/Spanning/RemainingTerms/BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-efc9ea9a) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`submoduleIndex_termLattice`](../../../../New/Spanning/RemainingTerms/Cut.lean/09-submoduleIndex_termLattice.md#frag-d8680861) · `src/New/Spanning/RemainingTerms/Cut.lean`
 - [`HasLevelLifts.discriminant_sq_le`](../../../../New/Spanning/RemainingTerms/Cut.lean/12-HasLevelLifts.discriminant_sq_le.md#frag-0a6f8d2a) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`exists_conjTranspose_mul_eq_of_row_mem`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/20-exists_conjTranspose_mul_eq_of_row_mem.md#frag-0da7dc59) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`termLattice`, `classLatticeX₀`](../../../../New/Spanning/RemainingTerms/Data.lean/02-classLatticeX0-and-9-more.md#frag-2ec4693d) · `src/New/Spanning/RemainingTerms/Data.lean`
+- [`colLattice_mul`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/11-colLattice_mul.md#frag-61872a5b) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`exists_isIntMatrix_mul_eq`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/12-exists_isIntMatrix_mul_eq.md#frag-c7277173) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 - [`colLattice_mul_le`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/13-colLattice_mul_le.md#frag-194bed01) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`exists_range_eq_colLattice`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/14-exists_range_eq_colLattice.md#frag-7947fda8) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`_root_.New.IsValuationPair.exists_square_colLattice_eq`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/15-_root_.New.IsValuationPair.exists_square_colLattice_eq.md#frag-faabdf5e) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`IsLatticeOfRank`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/17-IsLatticeOfRank.md#frag-d0845573) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`genIndex_det_gram_eq_of_colLattice_eq`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/20-genIndex_det_gram_eq_of_colLattice_eq.md#frag-8d3e8a3f) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`discriminant_colLattice`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/21-discriminant_colLattice.md#frag-8046a652) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`exists_colLattice_fromCols_eq`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/24-exists_colLattice_fromCols_eq.md#frag-bf9fd887) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 - [`exists_colLattice_eq_of_submoduleIndex_ne_zero`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/25-exists_colLattice_eq_of_submoduleIndex_ne_zero.md#frag-199e6115) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`IsFrameSet.encard_le_of_le_termLattice`](../../../../New/Spanning/RemainingTerms/FramesOverLattice.lean/16-IsFrameSet.encard_le_of_le_termLattice.md#frag-1a36d844) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`exists_colLattice_mul_eq_of_le`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/27-exists_colLattice_mul_eq_of_le.md#frag-c653c8b2) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`IsLatticeOfRank.discriminant_eq_mul_submoduleIndex`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/29-IsLatticeOfRank.discriminant_eq_mul_submoduleIndex.md#frag-690c9c9d) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`colLattice_le_preimageLattice_iff`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/31-colLattice_le_preimageLattice_iff.md#frag-aa5492a0) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`map_colLattice_finAdeleMatrix_mul`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/32-map_colLattice_finAdeleMatrix_mul.md#frag-e00bdf02) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`saturatedLattice`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/36-saturatedLattice.md#frag-2b7ee42c) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`IsLatticeOfRank.exists_eq_colLattice_sublatticeBasis_mul`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/39-IsLatticeOfRank.exists_eq_colLattice_sublatticeBasis_mul.md#frag-b0baaee8) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`tsum_submoduleIndex_colLattice_inv_pow_le`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/41-tsum_submoduleIndex_colLattice_inv_pow_le.md#frag-e29230d5) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`exists_isIntMatrix_mul_eq_of_col_mem`, `colLattice_smul`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/04-exists_isIntMatrix_mul_eq_of_col_mem-and-2-more.md#frag-a3cef71f) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`submoduleIndex_colLattice_mul`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/06-submoduleIndex_colLattice_mul.md#frag-7ae45cc8) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`submoduleIndex_colLattice_gram_transpose`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/07-submoduleIndex_colLattice_gram_transpose.md#frag-dcdcfb8c) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`submoduleIndex_smul_saturatedLattice`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/09-submoduleIndex_smul_saturatedLattice.md#frag-3e069f32) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`exists_isLift`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/18-exists_isLift.md#frag-82329421) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`submoduleIndex_gram_eq_discriminant_sq`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/19-submoduleIndex_gram_eq_discriminant_sq.md#frag-b4587fdc) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`exists_conjTranspose_mul_eq_of_row_mem`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/20-exists_conjTranspose_mul_eq_of_row_mem.md#frag-0da7dc59) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`IsLift.exists_conjTranspose_framePartX₀_mul_eq_neg`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/21-IsLift.exists_conjTranspose_framePartX0_mul_eq_neg.md#frag-2d1fd0f0) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`IsFrameSet.encard_le_of_le_termLattice`](../../../../New/Spanning/RemainingTerms/FramesOverLattice.lean/16-IsFrameSet.encard_le_of_le_termLattice.md#frag-73de3797) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`IsFrameSet.encard_le_of_frameProducts_eq`](../../../../New/Spanning/RemainingTerms/FramesOverLattice.lean/17-IsFrameSet.encard_le_of_frameProducts_eq.md#frag-7d2cf7e8) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`IsFrameSet.encard_le`](../../../../New/Spanning/RemainingTerms/FramesOverLattice.lean/18-IsFrameSet.encard_le.md#frag-d1ad4043) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`map_commonPart_le`](../../../../New/Spanning/RemainingTerms/Gain.lean/24-map_commonPart_le.md#frag-e165dd77) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`InverseRowsCongruent`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/03-InverseRowsCongruent.md#frag-e5af1d7b) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
+- [`inv_mul_mem_of_inverseRowsCongruent`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/04-inv_mul_mem_of_inverseRowsCongruent.md#frag-eae240d0) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
+- [`sub_mem_smul_intVectors_of_values`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/14-sub_mem_smul_intVectors_of_values.md#frag-59f73ead) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
+- [`encard_le_of_vecMul_mem_smul`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/15-encard_le_of_vecMul_mem_smul.md#frag-e49bcc6e) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
+- [`encard_rowVanishesModPiN_le`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/16-encard_rowVanishesModPiN_le.md#frag-b25c38a5) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
+- [`exists_saturatedLattice_encard_rowVanishesModPiN_le`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/17-exists_saturatedLattice_encard_rowVanishesModPiN_le.md#frag-3d7b9ab8) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
+- [`IsOrthogonalLift.col_mem_colLattice_isotropicFramePair`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/08-IsOrthogonalLift.col_mem_colLattice_isotropicFramePair.md#frag-65c4653b) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`exists_lifts_linkDiscSq_le`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`submoduleIndex_ideleM_smul_isotropicRows_dvd`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/22-submoduleIndex_ideleM_smul_isotropicRows_dvd.md#frag-073870ca) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`hasLevelLifts_of_col_mem`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/24-hasLevelLifts_of_col_mem.md#frag-d4ea99cd) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`exists_basis_mulVec_mem_ideleM_smul`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/25-exists_basis_mulVec_mem_ideleM_smul.md#frag-674af7d2) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`submoduleIndex_colLattice_dvd_preimageLattice`](../../../../New/Spanning/RemainingTerms/OrthogonalLifts.lean/15-submoduleIndex_colLattice_dvd_preimageLattice.md#frag-af03876e) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
+- [`torsionIndex_dvd_submoduleIndex`](../../../../New/Spanning/RemainingTerms/OrthogonalLifts.lean/18-torsionIndex_dvd_submoduleIndex.md#frag-ed0b26fc) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
 - [`isotropicRowsIndex_mul_dvd_submoduleIndex`](../../../../New/Spanning/RemainingTerms/OrthogonalLifts.lean/19-isotropicRowsIndex_mul_dvd_submoduleIndex.md#frag-1c7ce0f1) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
 - [`col_frameMiddle_sub_mem`](../../../../New/Spanning/RemainingTerms/SchurOrbit.lean/05-col_frameMiddle_sub_mem.md#frag-1e0cac9c) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`encard_rowVanishesModPiN_le`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/16-encard_rowVanishesModPiN_le.md#frag-20e8a03c) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
-- [`saturatedLattice`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/36-saturatedLattice.md#frag-2b7ee42c) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`IsLift.exists_conjTranspose_framePartX₀_mul_eq_neg`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/21-IsLift.exists_conjTranspose_framePartX0_mul_eq_neg.md#frag-2d1fd0f0) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`termLattice`, `classLatticeX₀`](../../../../New/Spanning/RemainingTerms/Data.lean/02-classLatticeX0-and-9-more.md#frag-2ec4693d) · `src/New/Spanning/RemainingTerms/Data.lean`
-- [`submoduleIndex_intVectors_mul_genIndex_det`](../../NumberTheory/LatticeCovolumes.lean/11-submoduleIndex_intVectors_mul_genIndex_det.md#frag-30f616d3) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
-- [`submoduleIndex_smul_intVectors`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/12-submoduleIndex_smul_intVectors.md#frag-349e9087) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`exists_saturatedLattice_encard_rowVanishesModPiN_le`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/17-exists_saturatedLattice_encard_rowVanishesModPiN_le.md#frag-3d7b9ab8) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
-- [`submoduleIndex_smul_saturatedLattice`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/09-submoduleIndex_smul_saturatedLattice.md#frag-3e069f32) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`submoduleIndex_colLattice_div`](../../Measure/HaarModulus.lean/25-submoduleIndex_colLattice_div.md#frag-425454cc) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`HasCellRank.exists_isLatticeTranslate`](../../../../New/Spanning/RemainingTerms/SchurOrbit.lean/17-HasCellRank.exists_isLatticeTranslate.md#frag-5034c049) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`IsFrameSet.encard_le_of_frameProducts_eq`](../../../../New/Spanning/RemainingTerms/FramesOverLattice.lean/17-IsFrameSet.encard_le_of_frameProducts_eq.md#frag-541f183f) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
-- [`col_mem_colLattice`](40-single_mem_intVectors-and-1-more.md#frag-58aa7cb7)
-- [`sub_mem_smul_intVectors_of_values`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/14-sub_mem_smul_intVectors_of_values.md#frag-59f73ead) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
-- [`colLattice_mul`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/11-colLattice_mul.md#frag-61872a5b) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`torsionIndex_dvd_submoduleIndex`](../../../../New/Spanning/RemainingTerms/OrthogonalLifts.lean/18-torsionIndex_dvd_submoduleIndex.md#frag-63a839e1) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
-- [`submoduleIndex_colLattice_gram_transpose`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/07-submoduleIndex_colLattice_gram_transpose.md#frag-63ddb055) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`IsOrthogonalLift.col_mem_colLattice_isotropicFramePair`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/08-IsOrthogonalLift.col_mem_colLattice_isotropicFramePair.md#frag-65c4653b) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`exists_basis_mulVec_mem_ideleM_smul`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/25-exists_basis_mulVec_mem_ideleM_smul.md#frag-674af7d2) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`IsLatticeOfRank.discriminant_eq_mul_submoduleIndex`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/29-IsLatticeOfRank.discriminant_eq_mul_submoduleIndex.md#frag-690c9c9d) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`exists_colLattice_mul_eq_of_le`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/27-exists_colLattice_mul_eq_of_le.md#frag-6a928a00) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`exists_preimageLattice_eq_colLattice`](../../NumberTheory/LatticeCovolumes.lean/09-exists_preimageLattice_eq_colLattice.md#frag-6cb8b1fa) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
-- [`submoduleIndex_colLattice_mul`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/06-submoduleIndex_colLattice_mul.md#frag-74ef3a0b) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`exists_range_eq_colLattice`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/14-exists_range_eq_colLattice.md#frag-7947fda8) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`discriminant_colLattice`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/21-discriminant_colLattice.md#frag-8046a652) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`exists_isLift`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/18-exists_isLift.md#frag-82329421) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`sublatticeDiscriminant_mul_index_sq_le`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/13-sublatticeDiscriminant_mul_index_sq_le.md#frag-86b11267) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
-- [`exists_lifts_linkDiscSq_le`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`genIndex_det_gram_eq_of_colLattice_eq`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/20-genIndex_det_gram_eq_of_colLattice_eq.md#frag-8d3e8a3f) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`colLattice_smul`, `exists_isIntMatrix_mul_eq_of_col_mem`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/04-exists_isIntMatrix_mul_eq_of_col_mem-and-2-more.md#frag-907e549f) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`colLattice_le`](37-colLattice_le.md#frag-a9b72644)
-- [`colLattice_le_preimageLattice_iff`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/31-colLattice_le_preimageLattice_iff.md#frag-aa5492a0) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`submoduleIndex_colLattice_dvd_preimageLattice`](../../../../New/Spanning/RemainingTerms/OrthogonalLifts.lean/15-submoduleIndex_colLattice_dvd_preimageLattice.md#frag-af03876e) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
-- [`sublatticeIndex`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/09-sublatticeDiscriminant-and-1-more.md#frag-b0326021) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
-- [`IsLatticeOfRank.exists_eq_colLattice_sublatticeBasis_mul`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/39-IsLatticeOfRank.exists_eq_colLattice_sublatticeBasis_mul.md#frag-b0baaee8) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`submoduleIndex_gram_eq_discriminant_sq`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/19-submoduleIndex_gram_eq_discriminant_sq.md#frag-b4587fdc) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`exists_isIntMatrix_mul_eq`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/12-exists_isIntMatrix_mul_eq.md#frag-c7277173) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`IsLatticeOfRank`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/17-IsLatticeOfRank.md#frag-d0845573) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`IsFrameSet.encard_le`](../../../../New/Spanning/RemainingTerms/FramesOverLattice.lean/18-IsFrameSet.encard_le.md#frag-d1ad4043) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
-- [`toAddSubgroup_colLattice`](../../Measure/HaarModulus.lean/24-toAddSubgroup_colLattice.md#frag-d3bf4dd7) · `src/Lib/General/Measure/HaarModulus.lean`
-- [`hasLevelLifts_of_col_mem`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/24-hasLevelLifts_of_col_mem.md#frag-d4ea99cd) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`submoduleIndex_termLattice`](../../../../New/Spanning/RemainingTerms/Cut.lean/09-submoduleIndex_termLattice.md#frag-d8680861) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`map_colLattice_finAdeleMatrix_mul`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/32-map_colLattice_finAdeleMatrix_mul.md#frag-e00bdf02) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`map_commonPart_le`](../../../../New/Spanning/RemainingTerms/Gain.lean/24-map_commonPart_le.md#frag-e165dd77) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`tsum_submoduleIndex_colLattice_inv_pow_le`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/41-tsum_submoduleIndex_colLattice_inv_pow_le.md#frag-e29230d5) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`encard_le_of_vecMul_mem_smul`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/15-encard_le_of_vecMul_mem_smul.md#frag-e49bcc6e) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
-- [`submoduleIndex_colLattice_intVectors`](../../Measure/HaarModulus.lean/26-submoduleIndex_colLattice_intVectors.md#frag-e51b5e45) · `src/Lib/General/Measure/HaarModulus.lean`
-- [`InverseRowsCongruent`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/03-InverseRowsCongruent.md#frag-e5af1d7b) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 - [`tsum_orbit_le_of_isLatticeTranslate`](../../../../New/Spanning/RemainingTerms/SchurOrbit.lean/18-tsum_orbit_le_of_isLatticeTranslate.md#frag-e62a5152) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`inv_mul_mem_of_inverseRowsCongruent`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/04-inv_mul_mem_of_inverseRowsCongruent.md#frag-eae240d0) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
-- [`_root_.New.IsValuationPair.exists_square_colLattice_eq`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/15-_root_.New.IsValuationPair.exists_square_colLattice_eq.md#frag-faabdf5e) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`one_le_pairDiscriminant`](../../../../New/Spanning/RemainingTerms/Gain.lean/29-one_le_pairDiscriminant.md#frag-22cab543) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`lattice`](../../../Weil/Periods/PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43) · `src/Lib/Weil/Periods/PointLattice.lean`
-- [`coe_mem_saturatedLattice`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/08-coe_mem_saturatedLattice.md#frag-39b3b2e0) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`isIntMatrix_mul_finAdeleMatrix_inv_smul`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/05-isIntMatrix_mul_finAdeleMatrix_inv_smul.md#frag-7dc7dc01) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`saturatedLattice_le`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/37-saturatedLattice_le-and-2-more.md#frag-82af6b32) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`genIndex_det_orthogonal_mul_submoduleIndex_sq`](../../NumberTheory/LatticeCovolumes.lean/13-genIndex_det_orthogonal_mul_submoduleIndex_sq.md#frag-85a9fd2c) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
-- [`genIndex_sq_mul_abs_norm_eq`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/16-genIndex_sq_mul_abs_norm_eq.md#frag-95580e24) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
-- [`linkVectors_mulVec_perpToPositive_mem`](../../../../New/Spanning/RemainingTerms/LinkVectors.lean/09-linkVectors_mulVec_perpToPositive_mem.md#frag-986b33c2) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
-- [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-a60931cb) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`submoduleIndex_pairLattice_dvd_torsionIndex`](../../../../New/Spanning/RemainingTerms/Gain.lean/26-submoduleIndex_pairLattice_dvd_torsionIndex.md#frag-b8aefef5) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`sublatticeIndex`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/09-sublatticeDiscriminant-and-1-more.md#frag-b0326021) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
+- [`sublatticeDiscriminant_mul_index_sq_le`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/13-sublatticeDiscriminant_mul_index_sq_le.md#frag-86b11267) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
+- [`submoduleIndex_smul_intVectors`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/12-submoduleIndex_smul_intVectors.md#frag-349e9087) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`genIndex_det_orthogonal_mul_submoduleIndex_sq`](../../NumberTheory/LatticeCovolumes.lean/13-genIndex_det_orthogonal_mul_submoduleIndex_sq.md#frag-e9a3db7a) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
 - [`Filling.jacobi_perp_discriminant`](../../NumberTheory/LatticeCovolumes.lean/14-Filling.jacobi_perp_discriminant.md#frag-c9638d63) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
-- [`exists_lift_mem_linkedX₀_iff_exists_orthogonal`](../../../../New/Spanning/RemainingTerms/LinkVectors.lean/11-exists_lift_mem_linkedX0_iff_exists_orthogonal.md#frag-d0a391e4) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
+- [`lattice`](../../../Weil/Periods/PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43) · `src/Lib/Weil/Periods/PointLattice.lean`
+- [`saturatedLattice_le`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/37-saturatedLattice_le-and-2-more.md#frag-82af6b32) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`isIntMatrix_mul_finAdeleMatrix_inv_smul`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/05-isIntMatrix_mul_finAdeleMatrix_inv_smul.md#frag-7dc7dc01) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`coe_mem_saturatedLattice`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/08-coe_mem_saturatedLattice.md#frag-39b3b2e0) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`submoduleIndex_pairLattice_dvd_torsionIndex`](../../../../New/Spanning/RemainingTerms/Gain.lean/26-submoduleIndex_pairLattice_dvd_torsionIndex.md#frag-b8aefef5) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`one_le_pairDiscriminant`](../../../../New/Spanning/RemainingTerms/Gain.lean/29-one_le_pairDiscriminant.md#frag-22cab543) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`unimodularLattice`](../../../../New/Spanning/RemainingTerms/LatticesOfCorank.lean/05-BoundedDiscSublattice-and-1-more.md#frag-db547ee4) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
+- [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](../../../../New/Spanning/RemainingTerms/LinkLattice.lean/10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-a60931cb) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`linkVectors_mulVec_perpToPositive_mem`](../../../../New/Spanning/RemainingTerms/LinkVectors.lean/09-linkVectors_mulVec_perpToPositive_mem.md#frag-986b33c2) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
 - [`elim_mem_preimageLattice_classCoord_iff`](../../../../New/Spanning/RemainingTerms/LinkVectors.lean/10-elim_mem_preimageLattice_classCoord_iff.md#frag-fbd277be) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
+- [`exists_lift_mem_linkedX₀_iff_exists_orthogonal`](../../../../New/Spanning/RemainingTerms/LinkVectors.lean/11-exists_lift_mem_linkedX0_iff_exists_orthogonal.md#frag-d0a391e4) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
+- [`genIndex_sq_mul_abs_norm_eq`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/16-genIndex_sq_mul_abs_norm_eq.md#frag-95580e24) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-96c85ece"></a>

@@ -42,10 +42,10 @@ content_hash: 606795de340b
 - [`valuation_eq_one_of_pow_eq_one`](05-sizeAt_mul-and-2-more.md#frag-86bbdfa8)
 
 **Used by:**
-- [`mul_le_iSup_of_hasShiftBound`](17-mul_le_iSup_of_hasShiftBound.md#frag-139ccb57)
 - [`hasShiftBound_one_of_ker`](../MultiplicativeNorm.lean/20-hasShiftBound_one_of_ker.md#frag-1e82d6cb) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`bddAbove_of_mem_sizes`](15-bddAbove_of_mem_sizes.md#frag-62dae216)
 - [`hasMultiplicativeNorm_of_frequently_hasShiftBound`](../MultiplicativeNorm.lean/24-hasMultiplicativeNorm_of_frequently_hasShiftBound.md#frag-c2774eef) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`bddAbove_of_mem_sizes`](15-bddAbove_of_mem_sizes.md#frag-62dae216)
+- [`mul_le_iSup_of_hasShiftBound`](17-mul_le_iSup_of_hasShiftBound.md#frag-139ccb57)
 <!-- /frag:links -->
 
 <a id="frag-c75d5e16"></a>

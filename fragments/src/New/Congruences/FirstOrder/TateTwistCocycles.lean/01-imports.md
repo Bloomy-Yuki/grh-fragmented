@@ -39,15 +39,16 @@ content_hash: d5bbe27a7759
 - [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`CMFieldWithRoot5040`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-8e7c1403) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/PadicHodge/BlochKato.lean`](../../../../Lib/PadicHodge/BlochKato.lean/README.md)
+- [`src/New/Congruences/FirstOrder/EvenClasses.lean`](../EvenClasses.lean/README.md)
+- [`src/New/Congruences/FirstOrder/FittingBlock.lean`](../FittingBlock.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-0bf2431a"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d15570759edc noted=d15570759edc -->
@@ -60,10 +61,7 @@ import New.Congruences.FirstOrder.FittingBlock
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-b3232a32"></a>

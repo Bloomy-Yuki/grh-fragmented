@@ -40,18 +40,18 @@ content_hash: d0cdbe244dbc
 - [`PlaceData.scaledOrbitalIntegral`](../TopCorrelation.lean/11-PlaceData.scaledOrbitalIntegral.md#frag-eafef6d8) · `src/New/Spanning/Frames/TopCorrelation.lean`
 
 **Used by:**
-- [`IsFillingData.sum_sq_norm_sum_cosetAmplitude_le_headSumNormSq`](../../MainTerm/SiegelTopBound.lean/19-IsFillingData.sum_sq_norm_sum_cosetAmplitude_le_headSumNormS.md#frag-09af02be) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`lintegral_headSumNormSq_eq`](11-lintegral_headSumNormSq_eq.md#frag-0f617c88)
-- [`sum_headSumNormSq_le_fiberPairing`](15-sum_headSumNormSq_le_fiberPairing.md#frag-3a560b49)
 - [`PlaceData.headSumNormSq_eq_sum`](07-PlaceData.headSumNormSq_eq_sum.md#frag-5cb2c27a)
 - [`PlaceData.headSumNormSq_nonneg`](08-PlaceData.headSumNormSq_nonneg.md#frag-a4a46145)
+- [`lintegral_headSumNormSq_eq`](11-lintegral_headSumNormSq_eq.md#frag-0f617c88)
+- [`sum_headSumNormSq_le_fiberPairing`](15-sum_headSumNormSq_le_fiberPairing.md#frag-3a560b49)
+- [`IsFillingData.sum_sq_norm_sum_cosetAmplitude_le_headSumNormSq`](../../MainTerm/SiegelTopBound.lean/19-IsFillingData.sum_sq_norm_sum_cosetAmplitude_le_headSumNormS.md#frag-09af02be) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-1fad9873"></a>
 ## 1 · `PlaceData.headSumNormSq` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b85ec67c1efa noted=b85ec67c1efa -->

@@ -50,7 +50,7 @@ content_hash: e2e6cd1b4963
 ## 1 · `norm_principalMinor_twoPowDiagConj_mono` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=69c0d4150f2a noted=69c0d4150f2a -->

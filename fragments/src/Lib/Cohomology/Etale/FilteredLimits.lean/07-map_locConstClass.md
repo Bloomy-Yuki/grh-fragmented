@@ -42,9 +42,9 @@ content_hash: 90ab7213d8bf
 - [`freeAb.hom_ext`](../Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
+- [`IsAcyclicOver.isCohomEquiv`](09-IsAcyclicOver.isCohomEquiv.md#frag-f8106f9b)
 - [`continuousUpTo_locConstCoeff`](13-continuousUpTo_locConstCoeff.md#frag-82a80f09)
 - [`New.Variety.ResiduePlace.antitoneFamily_map_locConstClass_eq_of_baseRingMap_eq`](../../ProperBaseChange/Theorem.lean/09-New.Variety.ResiduePlace.antitoneFamily_map_locConstClass_eq.md#frag-d9be7d08) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`IsAcyclicOver.isCohomEquiv`](09-IsAcyclicOver.isCohomEquiv.md#frag-f8106f9b)
 <!-- /frag:links -->
 
 <a id="frag-19eeb415"></a>

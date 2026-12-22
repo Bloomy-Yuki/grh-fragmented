@@ -41,10 +41,10 @@ content_hash: 6950f1e3f811
 - [`notMem_lt_notMem_iff`](09-notMem_lt_notMem_iff.md#frag-8f0ad338)
 
 **Used by:**
-- [`hasTwistParahoricType_levelSpace`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/15-hasTwistParahoricType_levelSpace.md#frag-51e295e5) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`submatrix_mul_of_mem_rangeParabolic`](13-submatrix_mul_of_mem_rangeParabolic.md#frag-51f149fc)
-- [`smul_chosenGLRep_eq_apply_of_triangular`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/60-smul_chosenGLRep_eq_apply_of_triangular.md#frag-8e490a00) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`hasTwistParahoricType_levelSpace`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/15-hasTwistParahoricType_levelSpace.md#frag-51e295e5) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`mem_levelGroup_of_reduceAt`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/45-mem_levelGroup_of_reduceAt.md#frag-e204e4b4) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`smul_chosenGLRep_eq_apply_of_triangular`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/60-smul_chosenGLRep_eq_apply_of_triangular.md#frag-8e490a00) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 <!-- /frag:links -->
 
 <a id="frag-c9fb4d00"></a>

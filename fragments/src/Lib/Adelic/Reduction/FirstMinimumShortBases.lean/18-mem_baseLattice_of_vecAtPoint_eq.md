@@ -52,7 +52,7 @@ content_hash: a81af80b8f7d
 ## 1 · `mem_baseLattice_of_vecAtPoint_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5633dc04ec65 noted=5633dc04ec65 -->

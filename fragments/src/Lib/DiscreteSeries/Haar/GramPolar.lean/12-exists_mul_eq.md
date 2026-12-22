@@ -45,8 +45,8 @@ content_hash: 32df67d4de13
 - [`IsHermitianInvolution.isUnit`](../../../General/LinearAlgebra/HermitianMatrices.lean/18-IsHermitianInvolution.isUnit-and-2-more.md#frag-20bfb4dd) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`preimage_gramCoords_ae_eq_image`](15-preimage_gramCoords_ae_eq_image.md#frag-454dcdaa)
 - [`ae_isUnit_add`](13-ae_isUnit_add.md#frag-70a9fb99)
+- [`preimage_gramCoords_ae_eq_image`](15-preimage_gramCoords_ae_eq_image.md#frag-454dcdaa)
 <!-- /frag:links -->
 
 <a id="frag-e011fe18"></a>

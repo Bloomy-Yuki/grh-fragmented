@@ -43,15 +43,15 @@ content_hash: 1f16457fbe22
 - [`prod_q_chosenPlace`](../../Objects/LiftChains.lean/22-prod_q_chosenPlace.md#frag-c8a69855) · `src/New/UpperBound/Objects/LiftChains.lean`
 
 **Used by:**
-- [`absNorm_pow_mul_card_dvd_residueMatrixCount_pow`](../GoodDatum.lean/16-absNorm_pow_mul_card_dvd_residueMatrixCount_pow.md#frag-5ae3a2a0) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 - [`card_le_residueMatrixCount`](../Cut.lean/12-card_le_residueMatrixCount.md#frag-aabedc9f) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`absNorm_pow_mul_card_dvd_residueMatrixCount_pow`](../GoodDatum.lean/16-absNorm_pow_mul_card_dvd_residueMatrixCount_pow.md#frag-5ae3a2a0) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 <!-- /frag:links -->
 
 <a id="frag-07d60796"></a>
 ## 1 · `absNorm_piM` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a2c4bedb14c4 noted=a2c4bedb14c4 -->

@@ -49,7 +49,7 @@ content_hash: 713fcecd16a8
 ## 1 · `sectionCoeff_conjTranspose_top_apply` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=abde9ae4f414 noted=abde9ae4f414 -->

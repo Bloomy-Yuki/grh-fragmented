@@ -35,16 +35,15 @@ content_hash: ac142340c4d8
 <!-- frag:links -->
 **Source:** [`src/Lib/Cyclotomic/Voronoi.lean` L2–36](../../../../../src/Lib/Cyclotomic/Voronoi.lean#L2-L36) · **File overview:** [Voronoi.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Analytic/ZeroSymmetry.lean`](../../Analytic/ZeroSymmetry.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-bc4f050b"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0914bbfc73bb noted=0914bbfc73bb -->
@@ -55,10 +54,7 @@ import Lib.Analytic.ZeroSymmetry
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-ec56a661"></a>

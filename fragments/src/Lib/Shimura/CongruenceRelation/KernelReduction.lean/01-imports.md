@@ -35,16 +35,15 @@ content_hash: 20c21ce0df38
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/CongruenceRelation/KernelReduction.lean` L2–63](../../../../../../src/Lib/Shimura/CongruenceRelation/KernelReduction.lean#L2-L63) · **File overview:** [KernelReduction.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Shimura/HeckeTower/Model.lean`](../../HeckeTower/Model.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-7b6b649d"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6e1a1c7c70b0 noted=6e1a1c7c70b0 -->
@@ -55,10 +54,7 @@ import Lib.Shimura.HeckeTower.Model
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-7692bcd1"></a>

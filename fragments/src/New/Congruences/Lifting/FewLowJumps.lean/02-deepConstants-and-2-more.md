@@ -49,19 +49,19 @@ content_hash: 98e3be0a4c9f
 - [`deepElements`, `localizedProjTrivial`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-285b8c41) · `src/New/Congruences/Lifting/SidePoints.lean`
 
 **Used by:**
-- [`relLength_constantAt_range_deepConstants_le`](16-relLength_constantAt_range_deepConstants_le.md#frag-006c16f2)
-- [`relLength_constantAt_deepConstants_le`](22-relLength_constantAt_deepConstants_le.md#frag-129174f0)
-- [`relLength_deepConstants_negativeWindowDepth_le`](21-relLength_deepConstants_negativeWindowDepth_le.md#frag-24965e0b)
 - [`relLength_deepConstants_raiseOrder_le`](08-relLength_deepConstants_raiseOrder_le.md#frag-2c9fc126)
-- [`relLength_deepConstants_le`](11-relLength_deepConstants_le.md#frag-824e5921)
-- [`relLength_deepConstants_add_one_le`](15-relLength_deepConstants_add_one_le.md#frag-a79a644b)
-- [`exists_relLength_le_and_isScaledCupCoboundary`](28-exists_relLength_le_and_isScaledCupCoboundary.md#frag-d0c4b184)
-- [`relLength_iInf_comap_deepConstants_le`](27-relLength_iInf_comap_deepConstants_le.md#frag-d0f4e726)
-- [`pow_smul_constantAt_mem_deepConstants`](14-pow_smul_constantAt_mem_deepConstants.md#frag-d8fbe5d9)
 - [`relLength_deepConstants_le_sum_cost`](10-relLength_deepConstants_le_sum_cost.md#frag-e649fd49)
-- [`isSafeMoveFst_of_negativeWindowDepth`](26-isSafeMoveFst_of_negativeWindowDepth.md#frag-2585e6f5)
+- [`relLength_deepConstants_le`](11-relLength_deepConstants_le.md#frag-824e5921)
+- [`pow_smul_constantAt_mem_deepConstants`](14-pow_smul_constantAt_mem_deepConstants.md#frag-d8fbe5d9)
+- [`relLength_deepConstants_add_one_le`](15-relLength_deepConstants_add_one_le.md#frag-adabae14)
+- [`relLength_constantAt_range_deepConstants_le`](16-relLength_constantAt_range_deepConstants_le.md#frag-abeb4b2b)
+- [`relLength_deepConstants_negativeWindowDepth_le`](21-relLength_deepConstants_negativeWindowDepth_le.md#frag-24965e0b)
+- [`relLength_constantAt_deepConstants_le`](22-relLength_constantAt_deepConstants_le.md#frag-129174f0)
+- [`relLength_iInf_comap_deepConstants_le`](27-relLength_iInf_comap_deepConstants_le.md#frag-f49792e3)
+- [`exists_relLength_le_and_isScaledCupCoboundary`](28-exists_relLength_le_and_isScaledCupCoboundary.md#frag-d0c4b184)
 - [`sum_cost_one_Ico_negativeWindowDepth_le`](20-sum_cost_one_Ico_negativeWindowDepth_le.md#frag-58316850)
-- [`improvedOrders_add_negativeWindowDepth_one_pos`](25-improvedOrders_add_negativeWindowDepth_one_pos.md#frag-7ba15d02)
+- [`improvedOrders_add_negativeWindowDepth_one_pos`](25-improvedOrders_add_negativeWindowDepth_one_pos.md#frag-c8aca414)
+- [`isSafeMoveFst_of_negativeWindowDepth`](26-isSafeMoveFst_of_negativeWindowDepth.md#frag-2585e6f5)
 <!-- /frag:links -->
 
 <a id="frag-30cd6f44"></a>

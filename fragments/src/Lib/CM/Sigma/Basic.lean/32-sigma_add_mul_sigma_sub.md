@@ -41,10 +41,10 @@ content_hash: e016925e7c4d
 - [`_root_.PeriodPair.weierstrassPMulSq_of_mem`, `_root_.PeriodPair.weierstrassPMulSq_of_notMem`](14-_root_.PeriodPair.weierstrassPMulSq_of_mem-and-1-more.md#frag-923135a8)
 
 **Used by:**
-- [`New.sigma_two_mul`](35-New.sigma_two_mul.md#frag-953f4d83)
-- [`theta_add_mul_theta_sub`](../ThetaSections.lean/16-theta_add_mul_theta_sub.md#frag-9fa2d377) · `src/Lib/CM/Sigma/ThetaSections.lean`
-- [`theta_sq`](../ThetaSections.lean/11-theta_sq.md#frag-a50333d7) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`IsOrderTwo.weierstrassP_ne`](../../GoodReduction.lean/18-IsOrderTwo.weierstrassP_ne.md#frag-e8fe9e91) · `src/Lib/CM/GoodReduction.lean`
+- [`New.sigma_two_mul`](35-New.sigma_two_mul.md#frag-953f4d83)
+- [`theta_sq`](../ThetaSections.lean/11-theta_sq.md#frag-a50333d7) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`theta_add_mul_theta_sub`](../ThetaSections.lean/16-theta_add_mul_theta_sub.md#frag-9fa2d377) · `src/Lib/CM/Sigma/ThetaSections.lean`
 <!-- /frag:links -->
 
 <a id="frag-688669e2"></a>

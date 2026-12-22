@@ -40,9 +40,9 @@ content_hash: e342c5149716
 - [`principalUnits`, `galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-388c6151) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
-- [`derivative_sub_frob_mem_principalUnits`](26-derivative_sub_frob_mem_principalUnits.md#frag-3f0213b5)
-- [`eq_of_mem_principalUnits`](04-eq_of_mem_principalUnits.md#frag-7105294a)
 - [`_root_.New.IsFrob.sub_nsmul_mem_principalUnits`](03-_root_.New.IsFrob.sub_nsmul_mem_principalUnits.md#frag-fc63f6ff)
+- [`eq_of_mem_principalUnits`](04-eq_of_mem_principalUnits.md#frag-7105294a)
+- [`derivative_sub_frob_mem_principalUnits`](26-derivative_sub_frob_mem_principalUnits.md#frag-3f0213b5)
 - [`mem_cycloGalGroup_of_mem_inertiaGroup`](05-mem_cycloGalGroup_of_mem_inertiaGroup.md#frag-e48b6bdb)
 <!-- /frag:links -->
 

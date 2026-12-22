@@ -40,24 +40,24 @@ content_hash: afeee45d7d91
 
 **Used by:**
 - [`isDualFamily_ratAdeles`](../../../Adelic/Adeles/StrongApproximation.lean/21-isDualFamily_ratAdeles.md#frag-12728dca) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
-- [`mul_quotMean_translate`](08-mul_quotMean_translate.md#frag-13d65d54)
-- [`quotMean_eq_ite`](06-quotMean_eq_ite.md#frag-3d393dbb)
-- [`IsPosRiemann.isDualFamily`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/38-IsPosRiemann.isDualFamily.md#frag-3dc85d88) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`isDualFamily_ratMatrices`](../../../Adelic/Adeles/StrongApproximation.lean/22-isDualFamily_ratMatrices.md#frag-4aecb82d) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
-- [`zero_apply`, `conj_apply`, `eq_of_forall_apply_out_eq`, `isContPeriodic_mul`, `apply_ne_zero`](05-apply_ne_zero-and-4-more.md#frag-5f429666)
-- [`New.exists_isAddFundamentalDomain_realAdele`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/08-New.exists_isAddFundamentalDomain_realAdele.md#frag-b9c5cd1e) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`hasSum_theta_slice`](../../../Weil/MixedModel/ZeroTerm.lean/25-hasSum_theta_slice.md#frag-c790fd48) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`isDualFamily_beta_sq`](../../../Weil/Construction/AdelicRepresentation.lean/27-isDualFamily_beta_sq.md#frag-d72ec835) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`eq_zero_of_quotMean_mul_eq_zero`](10-eq_zero_of_quotMean_mul_eq_zero.md#frag-e708ff3d)
+- [`apply_ne_zero`, `zero_apply`, `conj_apply`, `isContPeriodic_mul`, `eq_of_forall_apply_out_eq`](05-apply_ne_zero-and-4-more.md#frag-c3eb120a)
+- [`quotMean_eq_ite`](06-quotMean_eq_ite.md#frag-3d393dbb)
 - [`tsum_coeff_eq_quotMean`](07-tsum_coeff_eq_quotMean.md#frag-f0966a5d)
+- [`mul_quotMean_translate`](08-mul_quotMean_translate.md#frag-13d65d54)
 - [`fourier_inversion`](09-fourier_inversion.md#frag-f9b86306)
+- [`eq_zero_of_quotMean_mul_eq_zero`](10-eq_zero_of_quotMean_mul_eq_zero.md#frag-e708ff3d)
+- [`IsPosRiemann.isDualFamily`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/38-IsPosRiemann.isDualFamily.md#frag-3dc85d88) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`New.exists_isAddFundamentalDomain_realAdele`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/08-New.exists_isAddFundamentalDomain_realAdele.md#frag-b9c5cd1e) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`isDualFamily_beta_sq`](../../../Weil/Construction/AdelicRepresentation.lean/27-isDualFamily_beta_sq.md#frag-d72ec835) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`hasSum_theta_slice`](../../../Weil/MixedModel/ZeroTerm.lean/25-hasSum_theta_slice.md#frag-c790fd48) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-c8fd4b2c"></a>
 ## 1 · `IsDualFamily` — class
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e1e3604bf546 noted=e1e3604bf546 -->

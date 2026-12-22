@@ -38,11 +38,11 @@ content_hash: 0321e4ef6a81
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`weight_le_weight_corner`](11-weight_le_weight_corner.md#frag-255e7438)
-- [`pairwise_half_le_norm_squareCorner_sub`](12-pairwise_half_le_norm_squareCorner_sub.md#frag-4990605d)
-- [`sum_coset_weight_le`](14-sum_coset_weight_le.md#frag-7d8e1a88)
 - [`squareIndex_squareCorner`](10-squareIndex_squareCorner.md#frag-82830de4)
-- [`sum_weight_corner_le`](13-sum_weight_corner_le.md#frag-dae81ee5)
+- [`weight_le_weight_corner`](11-weight_le_weight_corner.md#frag-255e7438)
+- [`pairwise_half_le_norm_squareCorner_sub`](12-pairwise_half_le_norm_squareCorner_sub.md#frag-e478823e)
+- [`sum_weight_corner_le`](13-sum_weight_corner_le.md#frag-f7b12375)
+- [`sum_coset_weight_le`](14-sum_coset_weight_le.md#frag-7d8e1a88)
 - [`norm_sub_lt_one_of_squareIndex_eq`](09-norm_sub_lt_one_of_squareIndex_eq.md#frag-77212eb0)
 <!-- /frag:links -->
 

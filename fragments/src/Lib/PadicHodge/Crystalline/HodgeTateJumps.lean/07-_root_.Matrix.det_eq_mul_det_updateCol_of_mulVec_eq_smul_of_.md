@@ -46,7 +46,7 @@ content_hash: 3eb1d70c93fa
 ## 1 · `_root_.Matrix.det_eq_mul_det_updateCol_of_mulVec_eq_smul_of_apply_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cbf68dac00be noted=cbf68dac00be -->

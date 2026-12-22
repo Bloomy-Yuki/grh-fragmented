@@ -45,20 +45,20 @@ content_hash: 8a01d0f71f83
 - [`pointLift`](08-pointLift.md#frag-9b570b21)
 
 **Used by:**
-- [`exists_isTestForm_inner_kernelForm_eq`](../HeckeValues/TwistedValueHeights.lean/15-exists_isTestForm_inner_kernelForm_eq.md#frag-080db785) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`inner_pointForm_kernelForm`](../HeckeValues/TwistedValueHeights.lean/13-inner_pointForm_kernelForm.md#frag-1b61e229) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`inner_pointForm`](11-inner_pointForm.md#frag-519177c9)
-- [`isTestForm_trivialLiftClassSum_pointForm`](../HeckeValues/TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-7363a6cf) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`normalizedDescent_pointForm`](14-normalizedDescent_pointForm.md#frag-7b9aba71)
-- [`pointForm_mem_integralForms`](../HeckeValues/TwistedValueHeights.lean/05-pointForm_mem_integralForms.md#frag-926acee1) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`stdClassSum_period_eq_zero`](../FalseLifts/PeriodsOfFalseLifts.lean/13-stdClassSum_period_eq_zero.md#frag-ffd45bbb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`pointForm_mem_integralForms`](../HeckeValues/TwistedValueHeights.lean/05-pointForm_mem_integralForms.md#frag-926acee1) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`inner_pointForm_kernelForm`](../HeckeValues/TwistedValueHeights.lean/13-inner_pointForm_kernelForm.md#frag-1b61e229) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`isTestForm_trivialLiftClassSum_pointForm`](../HeckeValues/TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-7363a6cf) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`exists_isTestForm_inner_kernelForm_eq`](../HeckeValues/TwistedValueHeights.lean/15-exists_isTestForm_inner_kernelForm_eq.md#frag-080db785) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`inner_pointForm`](11-inner_pointForm.md#frag-519177c9)
+- [`normalizedDescent_pointForm`](14-normalizedDescent_pointForm.md#frag-f87a9ad1)
 <!-- /frag:links -->
 
 <a id="frag-c09e3340"></a>
 ## 1 · `pointForm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=23b363da59ee noted=23b363da59ee -->

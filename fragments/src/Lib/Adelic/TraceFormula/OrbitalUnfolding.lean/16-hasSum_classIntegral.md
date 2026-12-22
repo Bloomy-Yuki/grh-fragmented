@@ -49,15 +49,15 @@ content_hash: 862654fa5785
 - [`xFin`](../../Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 
 **Used by:**
-- [`exists_geometricSide_singleton_eq`](../TraceComparison.lean/20-exists_geometricSide_singleton_eq.md#frag-49b5034f) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`geometricSide_singleton_eq_zero_of_norm_ne_one`](../TraceComparison.lean/05-geometricSide_singleton_eq_zero_of_norm_ne_one.md#frag-95ebc042) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`exists_geometricSide_singleton_eq`](../TraceComparison.lean/20-exists_geometricSide_singleton_eq.md#frag-49b5034f) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 <!-- /frag:links -->
 
 <a id="frag-976088db"></a>
 ## 1 · `hasSum_classIntegral` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f4bdf7c7f2c1 noted=f4bdf7c7f2c1 -->

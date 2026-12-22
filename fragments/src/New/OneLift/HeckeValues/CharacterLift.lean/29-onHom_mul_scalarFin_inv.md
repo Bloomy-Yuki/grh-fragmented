@@ -50,7 +50,7 @@ content_hash: 76ace442ca5b
 ## 1 · `onHom_mul_scalarFin_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=34e9a2814490 noted=34e9a2814490 -->

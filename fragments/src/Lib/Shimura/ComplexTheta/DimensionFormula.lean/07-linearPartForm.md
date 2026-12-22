@@ -39,17 +39,17 @@ content_hash: 6795f48fc149
 - [`RealComplexForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
-- [`IsAppellHumbert.exists_injective_to_dual_quotient`](15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-041e1f4d)
-- [`pairingMean_neg`](13-pairingMean_neg.md#frag-7174c8d3)
-- [`differentiable_pairingMean`](12-differentiable_pairingMean.md#frag-b464faa2)
 - [`pairingIntegrand`](09-pairingIntegrand.md#frag-c59003b5)
+- [`differentiable_pairingMean`](12-differentiable_pairingMean.md#frag-b464faa2)
+- [`pairingMean_neg`](13-pairingMean_neg.md#frag-7174c8d3)
+- [`IsAppellHumbert.exists_injective_to_dual_quotient`](15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-041e1f4d)
 <!-- /frag:links -->
 
 <a id="frag-125baab2"></a>
 ## 1 · `linearPartForm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aeb59782ddc8 noted=aeb59782ddc8 -->

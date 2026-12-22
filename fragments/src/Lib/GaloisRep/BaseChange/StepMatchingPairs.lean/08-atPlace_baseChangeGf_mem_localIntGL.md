@@ -51,7 +51,7 @@ content_hash: 7e712a13972a
 ## 1 · `atPlace_baseChangeGf_mem_localIntGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2dcfc1ceab88 noted=2dcfc1ceab88 -->

@@ -45,33 +45,33 @@ content_hash: 39bb185f7e46
 - [`sigma_mem_thetaSpace`](../Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-7c78afee) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
-- [`theta_eq_of_latticeModule_eq`](../../FiniteLattices.lean/09-theta_eq_of_latticeModule_eq.md#frag-1896cab2) · `src/Lib/CM/FiniteLattices.lean`
 - [`rescale_thetaQuotient_of_conj_isogeny`](../../ConjugateCurve.lean/18-rescale_thetaQuotient_of_conj_isogeny.md#frag-4bf3f49b) · `src/Lib/CM/ConjugateCurve.lean`
-- [`exists_rescale_theta_eq_theta_pow_mul`](../../Integrality/IsogenyIntegrality.lean/03-exists_rescale_theta_eq_theta_pow_mul.md#frag-70840352) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
 - [`twistedTranslate_theta_add_two_mul`](../../ConjugateCurve.lean/23-twistedTranslate_theta_add_two_mul.md#frag-9830a752) · `src/Lib/CM/ConjugateCurve.lean`
+- [`theta_eq_of_latticeModule_eq`](../../FiniteLattices.lean/09-theta_eq_of_latticeModule_eq.md#frag-1896cab2) · `src/Lib/CM/FiniteLattices.lean`
+- [`exists_norm_twistedTranslate_theta_le`](../../FiniteLattices.lean/10-exists_norm_twistedTranslate_theta_le.md#frag-fa8e8b75) · `src/Lib/CM/FiniteLattices.lean`
+- [`exists_rescale_theta_eq_theta_pow_mul`](../../Integrality/IsogenyIntegrality.lean/03-exists_rescale_theta_eq_theta_pow_mul.md#frag-70840352) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
+- [`twistedTranslate_theta_of_mem`](05-twistedTranslate_theta_of_mem.md#frag-eec136b7)
+- [`monomialSection_mem`](39-monomialSection_mem.md#frag-eaab4a96)
 - [`sections_le_span_monomialSection`](48-sections_le_span_monomialSection.md#frag-c994e679)
 - [`exists_rescale_theta_eq_pow_mul_aeval`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/08-exists_rescale_theta_eq_pow_mul_aeval.md#frag-e5351c31) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`monomialSection_mem`](39-monomialSection_mem.md#frag-eaab4a96)
-- [`twistedTranslate_theta_of_mem`](05-twistedTranslate_theta_of_mem.md#frag-eec136b7)
-- [`exists_norm_twistedTranslate_theta_le`](../../FiniteLattices.lean/10-exists_norm_twistedTranslate_theta_le.md#frag-fa8e8b75) · `src/Lib/CM/FiniteLattices.lean`
-- [`rescale_translatedY_mem_integralSeriesRing`](../../Integrality/IsogenyIntegrality.lean/04-rescale_translatedY_mem_integralSeriesRing.md#frag-077a44f1) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
-- [`constantCoeff_taylorVia_theta`](../../Integrality/LogTheta.lean/09-constantCoeff_taylorVia_theta-and-5-more.md#frag-3ed36a67) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`theta_two_mul`](../../Integrality/Doubling.lean/05-theta_two_mul.md#frag-482e44a0) · `src/Lib/CM/Integrality/Doubling.lean`
-- [`exists_rescale_theta_eq_pow_mul_of_mem_quadInt`](../../FormalGroup/InseparableDegree.lean/19-exists_rescale_theta_eq_pow_mul_of_mem_quadInt.md#frag-901bc5a1) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
 - [`twistedTranslate_add_self_apply_zero`](../../ConjugateCurve.lean/22-twistedTranslate_add_self_apply_zero.md#frag-a0e3ba4b) · `src/Lib/CM/ConjugateCurve.lean`
+- [`exists_rescale_theta_eq_pow_mul_of_mem_quadInt`](../../FormalGroup/InseparableDegree.lean/19-exists_rescale_theta_eq_pow_mul_of_mem_quadInt.md#frag-901bc5a1) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
 - [`insepDegree_le`](../../FormalGroup/InseparableDegree.lean/21-insepDegree_le.md#frag-ca7b9e3c) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
+- [`theta_two_mul`](../../Integrality/Doubling.lean/05-theta_two_mul.md#frag-482e44a0) · `src/Lib/CM/Integrality/Doubling.lean`
+- [`rescale_translatedY_mem_integralSeriesRing`](../../Integrality/IsogenyIntegrality.lean/04-rescale_translatedY_mem_integralSeriesRing.md#frag-077a44f1) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
 - [`deriv_theta_sq`](../../Integrality/LogTheta.lean/07-deriv_theta_sq.md#frag-fc868ae3) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`norm_torsionValue_sigma_sq_t`](../../FormalGroup/InseparableDegree.lean/15-norm_torsionValue_sigma_sq_t.md#frag-2041588f) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
-- [`exists_conj_isogeny_sections`](../../ConjugateCurve.lean/09-exists_conj_isogeny_sections.md#frag-2b7a6d41) · `src/Lib/CM/ConjugateCurve.lean`
-- [`eq_zero_of_even_of_eq_theta_pow_mul_eval`](../../Integrality/IntegralSections.lean/06-eq_zero_of_even_of_eq_theta_pow_mul_eval.md#frag-553fb9b8) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`constantCoeff_taylorVia_theta`](../../Integrality/LogTheta.lean/09-constantCoeff_taylorVia_theta-and-5-more.md#frag-3ed36a67) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`exists_conjugate_point`](../../ConjugateCurve.lean/07-exists_conjugate_point.md#frag-8f37f237) · `src/Lib/CM/ConjugateCurve.lean`
-- [`add_t_notMem_of_norm_eq_one`](../../Integrality/IntegralSections.lean/20-add_t_notMem_of_norm_eq_one-and-2-more.md#frag-9ba94e33) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`twistedTranslate_t_sigma_zero_pow_four`](../../Integrality/Doubling.lean/04-twistedTranslate_t_sigma_zero_pow_four.md#frag-be0b7efe) · `src/Lib/CM/Integrality/Doubling.lean`
-- [`deriv_twistedTranslate_theta_comp_mul_ne_zero`](41-deriv_twistedTranslate_theta_comp_mul_ne_zero.md#frag-c1f61e78)
-- [`translatedX_mul_translatedX_add_t`](22-translatedX_mul_translatedX_add_t.md#frag-da148f4c)
-- [`monomialSection_neg_t_ne_zero`](44-monomialSection_neg_t_ne_zero.md#frag-de50f15f)
+- [`exists_conj_isogeny_sections`](../../ConjugateCurve.lean/09-exists_conj_isogeny_sections.md#frag-2b7a6d41) · `src/Lib/CM/ConjugateCurve.lean`
 - [`mul_t_mem_of_conj_isogeny_mul_t_mem`](../../ConjugateCurve.lean/11-mul_t_mem_of_conj_isogeny_mul_t_mem.md#frag-e8c2f937) · `src/Lib/CM/ConjugateCurve.lean`
+- [`norm_torsionValue_sigma_sq_t`](../../FormalGroup/InseparableDegree.lean/15-norm_torsionValue_sigma_sq_t.md#frag-2041588f) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
+- [`twistedTranslate_t_sigma_zero_pow_four`](../../Integrality/Doubling.lean/04-twistedTranslate_t_sigma_zero_pow_four.md#frag-be0b7efe) · `src/Lib/CM/Integrality/Doubling.lean`
+- [`eq_zero_of_even_of_eq_theta_pow_mul_eval`](../../Integrality/IntegralSections.lean/06-eq_zero_of_even_of_eq_theta_pow_mul_eval.md#frag-553fb9b8) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`add_t_notMem_of_norm_eq_one`](../../Integrality/IntegralSections.lean/20-add_t_notMem_of_norm_eq_one-and-2-more.md#frag-9ba94e33) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`squarePair_fst_eq_zero_iff`](../../Integrality/TorsionValues.lean/18-squarePair_fst_eq_zero_iff-and-2-more.md#frag-fd185712) · `src/Lib/CM/Integrality/TorsionValues.lean`
+- [`translatedX_mul_translatedX_add_t`](22-translatedX_mul_translatedX_add_t.md#frag-da148f4c)
+- [`deriv_twistedTranslate_theta_comp_mul_ne_zero`](41-deriv_twistedTranslate_theta_comp_mul_ne_zero.md#frag-c1f61e78)
+- [`monomialSection_neg_t_ne_zero`](44-monomialSection_neg_t_ne_zero.md#frag-de50f15f)
 <!-- /frag:links -->
 
 <a id="frag-9c34ae63"></a>

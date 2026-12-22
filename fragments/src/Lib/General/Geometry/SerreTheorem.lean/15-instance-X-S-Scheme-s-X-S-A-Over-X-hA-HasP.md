@@ -45,7 +45,7 @@ content_hash: b039d2be5ddd
 ## 1 · `instance {X S : Scheme} {s : X ⟶ S} {A : Over X} [hA : HasP…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ab5164106eb5 noted=ab5164106eb5 -->

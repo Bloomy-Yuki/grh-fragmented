@@ -46,12 +46,12 @@ content_hash: c7f718c233f2
 - [`hom_ext`](../../Construction/HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-a0940cee) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
-- [`Exchange.seesaw_periods`](../../Seesaw.lean/28-Exchange.seesaw_periods.md#frag-0cf3dc1c) · `src/Lib/Weil/Seesaw.lean`
+- [`map_eq_zero_of_map_integrated_eq_zero`](../../Construction/VacuumProjections.lean/38-map_eq_zero_of_map_integrated_eq_zero.md#frag-d8fe71a6) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`hasDerivAt_realWeil`](19-hasDerivAt_realWeil.md#frag-8277e317)
+- [`Exchange.seesaw_periods`](../../Seesaw.lean/28-Exchange.seesaw_periods.md#frag-0cf3dc1c) · `src/Lib/Weil/Seesaw.lean`
+- [`exists_mul_eq_circle_mean`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/15-exists_mul_eq_circle_mean.md#frag-c865c617) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`New.Exchange.exists_isometry_fock_functional_eq_zero`](../../../../New/Determinant/Exchange/NegativeIndices.lean/11-New.Exchange.exists_isometry_fock_functional_eq_zero.md#frag-91d0109b) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 - [`integral_theta_tripleWeil_eq_lift_comp`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/04-integral_theta_tripleWeil_eq_lift_comp.md#frag-a80e8fc3) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`exists_mul_eq_circle_mean`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/15-exists_mul_eq_circle_mean.md#frag-c865c617) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`map_eq_zero_of_map_integrated_eq_zero`](../../Construction/VacuumProjections.lean/38-map_eq_zero_of_map_integrated_eq_zero.md#frag-d8fe71a6) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 <!-- /frag:links -->
 
 <a id="frag-cdc7c9d7"></a>

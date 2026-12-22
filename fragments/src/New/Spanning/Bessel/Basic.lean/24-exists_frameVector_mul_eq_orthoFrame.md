@@ -46,8 +46,8 @@ content_hash: 7a70471508fd
 - [`frameVector_eq_sum`](07-frameVector_eq_sum.md#frag-a3c03269)
 
 **Used by:**
-- [`besselLength_le_of_norm_orthoFrame`](34-besselLength_le_of_norm_orthoFrame.md#frag-2fee5ab1)
 - [`one_le_norm_mul_norm_orthoFrame`](27-one_le_norm_mul_norm_orthoFrame.md#frag-b69e7a2c)
+- [`besselLength_le_of_norm_orthoFrame`](34-besselLength_le_of_norm_orthoFrame.md#frag-2fee5ab1)
 - [`besselLength_le_of_dual`](35-besselLength_le_of_dual.md#frag-cce82366)
 <!-- /frag:links -->
 

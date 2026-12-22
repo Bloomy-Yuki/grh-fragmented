@@ -50,7 +50,7 @@ content_hash: 59d68e7b793e
 ## 1 · `sum_two_div_two_pow_le_log_sub` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4238b63c9559 noted=4238b63c9559 -->

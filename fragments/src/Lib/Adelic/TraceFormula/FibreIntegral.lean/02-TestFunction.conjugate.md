@@ -40,21 +40,21 @@ content_hash: b77042293145
 - [`TestFunction.translate`](../TestFunction.lean/04-TestFunction.translate.md#frag-b057dc30) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 
 **Used by:**
-- [`IsImage.conjugate`](27-IsImage.conjugate.md#frag-02453d0d)
-- [`TestFunction.isSmoothRep_conjugate`](04-TestFunction.isSmoothRep_conjugate-and-1-more.md#frag-1cbe07dd)
 - [`eq_zero_of_coprime_factors`](../CoprimeFactors.lean/48-eq_zero_of_coprime_factors.md#frag-2726a9b5) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`IsInvariantDistribution`](15-IsInvariantDistribution.md#frag-4db86b89)
-- [`TestFunction.sum_compactMean_conjugate_eq_zero`](17-TestFunction.sum_compactMean_conjugate_eq_zero.md#frag-52ad9f7c)
-- [`IsInvariantDistribution.eq_zero_of_isImage`](37-IsInvariantDistribution.eq_zero_of_isImage.md#frag-67488762)
 - [`TestFunction.conjugate_apply`](03-TestFunction.conjugate_apply.md#frag-a5f829e5)
+- [`TestFunction.isSmoothRep_conjugate`](04-TestFunction.isSmoothRep_conjugate-and-1-more.md#frag-1cbe07dd)
+- [`IsInvariantDistribution`](15-IsInvariantDistribution.md#frag-4db86b89)
 - [`IsInvariantDistribution.map_compactMean`](16-IsInvariantDistribution.map_compactMean.md#frag-b66c6084)
+- [`TestFunction.sum_compactMean_conjugate_eq_zero`](17-TestFunction.sum_compactMean_conjugate_eq_zero.md#frag-654dc363)
+- [`IsImage.conjugate`](27-IsImage.conjugate.md#frag-f3a88e4f)
+- [`IsInvariantDistribution.eq_zero_of_isImage`](37-IsInvariantDistribution.eq_zero_of_isImage.md#frag-67488762)
 <!-- /frag:links -->
 
 <a id="frag-c733df44"></a>
 ## 1 · `TestFunction.conjugate` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cb1e4885d018 noted=cb1e4885d018 -->

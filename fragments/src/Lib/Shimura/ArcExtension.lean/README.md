@@ -32,7 +32,7 @@
 | 20 | [`exists_section_of_hasThetaCoords`](20-exists_section_of_hasThetaCoords.md) | lemma | 463–576 | — | — | ⬜ | *not described yet* |
 | 21 | [`exists_hom_of_hasThetaCoords`](21-exists_hom_of_hasThetaCoords.md) | lemma | 579–654 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [GeometricPoints.lean](../../General/Geometry/GeometricPoints.lean/README.md) · [ThetaGroup.lean](../ThetaGroup.lean/README.md) · [NormalGeneration.lean](../ThetaNormality/NormalGeneration.lean/README.md) · [HolomorphicFamilies.lean](../Uniformisation/HolomorphicFamilies.lean/README.md)
+**Uses files:** [`src/Lib/General/Geometry/GeometricPoints.lean`](../../General/Geometry/GeometricPoints.lean/README.md) · [`src/Lib/Shimura/ThetaGroup.lean`](../ThetaGroup.lean/README.md) · [`src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`](../ThetaNormality/NormalGeneration.lean/README.md) · [`src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`](../Uniformisation/HolomorphicFamilies.lean/README.md)
 
-**Used by files:** [TorusModel.lean](../Uniformisation/TorusModel.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/Uniformisation/TorusModel.lean`](../Uniformisation/TorusModel.lean/README.md)
 <!-- /frag:index -->

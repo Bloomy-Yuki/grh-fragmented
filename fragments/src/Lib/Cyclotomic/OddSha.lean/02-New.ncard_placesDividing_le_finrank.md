@@ -49,7 +49,7 @@ content_hash: b1954a62627d
 ## 1 · `New.ncard_placesDividing_le_finrank` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3299e1dbba0d noted=3299e1dbba0d -->

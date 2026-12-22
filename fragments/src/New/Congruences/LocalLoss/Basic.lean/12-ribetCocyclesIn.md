@@ -40,21 +40,21 @@ content_hash: cc99d052816a
 - [`cocycleRelations`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/07-cocycleRelations.md#frag-c7062014) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 
 **Used by:**
-- [`ribetCocycles`](13-ribetCocycles.md#frag-30ff222f)
-- [`exists_smul_eq_zero_of_mem_ribetCocyclesIn`](../../FirstOrder/RibetLemma.lean/16-exists_smul_eq_zero_of_mem_ribetCocyclesIn.md#frag-4f741fc0) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`mem_ribetCocyclesVanishingOn`](../../FirstOrder/FittingBlock.lean/08-mem_ribetCocyclesVanishingOn.md#frag-6a79a4c6) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
 - [`ribetCocyclesVanishingOn`](../../FirstOrder/FittingBlock.lean/07-ribetCocyclesVanishingOn.md#frag-8ee225b3) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
+- [`mem_ribetCocyclesVanishingOn`](../../FirstOrder/FittingBlock.lean/08-mem_ribetCocyclesVanishingOn.md#frag-6a79a4c6) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
 - [`exists_block_rows`](../../FirstOrder/FittingBlock.lean/24-exists_block_rows.md#frag-92bec63d) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
 - [`mem_ribetCocyclesIn_iff`](../../FirstOrder/RibetLemma.lean/14-mem_ribetCocyclesIn_iff.md#frag-aae1899e) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`length_ribetCocyclesVanishingOn_divisibleQuot_le`](../../FirstOrder/RibetLemma.lean/17-length_ribetCocyclesVanishingOn_divisibleQuot_le.md#frag-ae4b7326) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
 - [`comp_mem_ribetCocyclesIn_iff`](../../FirstOrder/RibetLemma.lean/15-comp_mem_ribetCocyclesIn_iff.md#frag-d700d72e) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`exists_smul_eq_zero_of_mem_ribetCocyclesIn`](../../FirstOrder/RibetLemma.lean/16-exists_smul_eq_zero_of_mem_ribetCocyclesIn.md#frag-4f741fc0) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`length_ribetCocyclesVanishingOn_divisibleQuot_le`](../../FirstOrder/RibetLemma.lean/17-length_ribetCocyclesVanishingOn_divisibleQuot_le.md#frag-ae4b7326) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`ribetCocycles`](13-ribetCocycles.md#frag-30ff222f)
 <!-- /frag:links -->
 
 <a id="frag-9bde2d10"></a>
 ## 1 · `ribetCocyclesIn` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8c8ad4ae8e40 noted=8c8ad4ae8e40 -->

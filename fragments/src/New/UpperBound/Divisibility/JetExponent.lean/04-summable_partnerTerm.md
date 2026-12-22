@@ -42,8 +42,8 @@ content_hash: b1b0eeb3b1c2
 - [`longRow`, `lowBoxes`, `lowColumns`](02-lowColumns-and-3-more.md#frag-233ba259)
 
 **Used by:**
-- [`localPrimeSum_add_le_mul_tsum_partnerTerm_add`](21-localPrimeSum_add_le_mul_tsum_partnerTerm_add.md#frag-46f26dd7)
 - [`sub_le_predictedDivisibility`](19-sub_le_predictedDivisibility.md#frag-9154faef)
+- [`localPrimeSum_add_le_mul_tsum_partnerTerm_add`](21-localPrimeSum_add_le_mul_tsum_partnerTerm_add.md#frag-46f26dd7)
 <!-- /frag:links -->
 
 <a id="frag-bebf8cb8"></a>

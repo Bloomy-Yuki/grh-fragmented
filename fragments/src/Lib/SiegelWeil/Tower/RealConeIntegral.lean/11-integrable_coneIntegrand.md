@@ -46,16 +46,16 @@ content_hash: 567a8d5bb324
 - [`continuous_coneIntegrand`](10-continuous_coneIntegrand.md#frag-cd9dc168)
 
 **Used by:**
+- [`integrable_theta_cone`](../LargeSideConstantTerm.lean/08-integrable_theta_cone.md#frag-fa1b89e7) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`integral_coneKernel`](../LargeSideConstantTerm.lean/22-integral_coneKernel.md#frag-8dc17741) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`isSchwartzVector_integral_coneIntegrand`](12-isSchwartzVector_integral_coneIntegrand.md#frag-b0d7c901)
-- [`integrable_theta_cone`](../LargeSideConstantTerm.lean/08-integrable_theta_cone.md#frag-fa1b89e7) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-057063b1"></a>
 ## 1 · `integrable_coneIntegrand` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=648a86e3f6b8 noted=648a86e3f6b8 -->

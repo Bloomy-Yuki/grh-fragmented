@@ -46,7 +46,7 @@ content_hash: 8380cdc9bcbc
 ## 1 · `continuous_joinCols` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a298c05868ce noted=a298c05868ce -->

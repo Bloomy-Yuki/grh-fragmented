@@ -46,21 +46,21 @@ content_hash: 4b3dd864f7e7
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`HasDivisibleSelmerLengthLe`](21-HasDivisibleSelmerLengthLe.md#frag-31232e75)
-- [`IsTwistedLattice.cyclotomicChar_eq_one`](19-IsTwistedLattice.cyclotomicChar_eq_one.md#frag-322bcabe)
-- [`ribet_columns`](../../FirstOrder/RibetElement.lean/10-ribet_columns.md#frag-417810d7) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`IsTwistedLattice.twistRep_eq_one_of_mem_inertiaAbove`](../../FirstOrder/TraceRelations.lean/21-IsTwistedLattice.twistRep_eq_one_of_mem_inertiaAbove.md#frag-42b882fb) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`IsTwistedLattice.twistRep_apply_eq_of_eq_one`](../../FirstOrder/TraceRelations.lean/20-IsTwistedLattice.twistRep_apply_eq_of_eq_one.md#frag-55cc50d2) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../../Selmer/TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-951cbcb4) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 - [`eventually_exists_twistedLattice_and_block_lattices`](../../FirstOrder/RibetElement.lean/07-eventually_exists_twistedLattice_and_block_lattices.md#frag-a0921f73) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`ribet_columns`](../../FirstOrder/RibetElement.lean/10-ribet_columns.md#frag-417810d7) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`IsTwistedLattice.twistRep_apply_eq_of_eq_one`](../../FirstOrder/TraceRelations.lean/20-IsTwistedLattice.twistRep_apply_eq_of_eq_one.md#frag-55cc50d2) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`IsTwistedLattice.twistRep_eq_one_of_mem_inertiaAbove`](../../FirstOrder/TraceRelations.lean/21-IsTwistedLattice.twistRep_eq_one_of_mem_inertiaAbove.md#frag-42b882fb) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`IsTwistedLattice.cyclotomicChar_eq_one`](19-IsTwistedLattice.cyclotomicChar_eq_one.md#frag-322bcabe)
 - [`HasTwistedLattice`](20-HasTwistedLattice-and-1-more.md#frag-e7f01395)
+- [`HasDivisibleSelmerLengthLe`](21-HasDivisibleSelmerLengthLe.md#frag-31232e75)
+- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../../Selmer/TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-951cbcb4) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-263b0907"></a>
 ## 1 · `IsTwistedLattice` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e1bfcadfc896 noted=e1bfcadfc896 -->

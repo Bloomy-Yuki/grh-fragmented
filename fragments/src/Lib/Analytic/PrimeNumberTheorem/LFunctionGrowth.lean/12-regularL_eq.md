@@ -41,15 +41,15 @@ content_hash: a5ac44d278a2
 
 **Used by:**
 - [`norm_regularL_le_linear`](14-norm_regularL_le_linear.md#frag-d5772c11)
-- [`norm_regularL_le_sq`](16-norm_regularL_le_sq.md#frag-f47e8e61)
 - [`norm_LSeries_le_mul_norm_regularL`](15-norm_LSeries_le_mul_norm_regularL.md#frag-fbed18a1)
+- [`norm_regularL_le_sq`](16-norm_regularL_le_sq.md#frag-f47e8e61)
 <!-- /frag:links -->
 
 <a id="frag-847f4269"></a>
 ## 1 · `regularL_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=03b6de06ed6a noted=03b6de06ed6a -->

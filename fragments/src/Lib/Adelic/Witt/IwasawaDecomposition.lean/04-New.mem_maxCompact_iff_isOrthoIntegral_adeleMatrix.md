@@ -48,15 +48,15 @@ content_hash: c0d495226170
 - [`G.adeleMatrix_snd`](../../Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-5593cbdf) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`IsAdapted.mul_of_mem_maxCompact`](12-IsAdapted.mul_of_mem_maxCompact.md#frag-496203b6)
 - [`IsAdapted.inv_mul_mem_maxCompact`](11-IsAdapted.inv_mul_mem_maxCompact.md#frag-8ed051be)
+- [`IsAdapted.mul_of_mem_maxCompact`](12-IsAdapted.mul_of_mem_maxCompact.md#frag-496203b6)
 <!-- /frag:links -->
 
 <a id="frag-dd0d52dc"></a>
 ## 1 · `New.mem_maxCompact_iff_isOrthoIntegral_adeleMatrix` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a3d02ef324e1 noted=a3d02ef324e1 -->

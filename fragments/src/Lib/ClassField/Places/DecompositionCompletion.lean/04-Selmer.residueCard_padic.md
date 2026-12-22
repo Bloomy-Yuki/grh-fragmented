@@ -41,18 +41,18 @@ content_hash: 97e872daa5c6
 - [`valRingBelowEquivPadicInt`](03-valRingBelowEquivPadicInt.md#frag-5852f62c)
 
 **Used by:**
+- [`Period.card_quotient_span_localFieldOf`](../../LocalDuality/CrystallineDuality.lean/31-Period.card_quotient_span_localFieldOf.md#frag-b1fe21a4) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`isLocalGalois_padic`](05-isLocalGalois_padic.md#frag-612e3d0a)
+- [`exists_apply_eq_pow`](../TameInertia.lean/17-exists_apply_eq_pow.md#frag-fb3bd950) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`exists_isFrob_and_dense`](../../../PadicHodge/Characters.lean/28-exists_isFrob_and_dense.md#frag-121703a3) · `src/Lib/PadicHodge/Characters.lean`
 - [`exists_kummerChart`](../../../PadicHodge/Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-22e0d18c) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
-- [`isLocalGalois_padic`](05-isLocalGalois_padic.md#frag-612e3d0a)
-- [`Period.card_quotient_span_localFieldOf`](../../LocalDuality/CrystallineDuality.lean/31-Period.card_quotient_span_localFieldOf.md#frag-b1fe21a4) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`exists_apply_eq_pow`](../TameInertia.lean/17-exists_apply_eq_pow.md#frag-fb3bd950) · `src/Lib/ClassField/Places/TameInertia.lean`
 <!-- /frag:links -->
 
 <a id="frag-6c828208"></a>
 ## 1 · `Selmer.residueCard_padic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a8d6bd79e32 noted=3a8d6bd79e32 -->

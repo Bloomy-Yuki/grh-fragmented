@@ -47,21 +47,21 @@ content_hash: ca9e6be38a8f
 - [`exists_isTensorClass`](../../TorsionTheories.lean/06-exists_isTensorClass.md#frag-4308316d) · `src/Lib/Cohomology/TorsionTheories.lean`
 
 **Used by:**
-- [`exists_isTodaCancellation_etaClass_of_squares`](../TiltedLineFormula.lean/22-exists_isTodaCancellation_etaClass_of_squares.md#frag-00776d78) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`map_etaClass_eq_zero_of_coboundary`](47-map_etaClass_eq_zero_of_coboundary.md#frag-00bd5423)
-- [`hasLineFormula_of_isTodaCancellation`](../TiltedLineFormula.lean/20-hasLineFormula_of_isTodaCancellation.md#frag-0577e243) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`TorsionCoeff.sliceEquiv_mulClass`](../TiltedLineFormula.lean/17-TorsionCoeff.sliceEquiv_mulClass.md#frag-1a924904) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`mulClass_eq_comp_etaAt`](56-mulClass_eq_comp_etaAt.md#frag-1d952233)
-- [`exists_etaClass_supported_diagonal`](49-exists_etaClass_supported_diagonal.md#frag-2f850d63)
-- [`isLerayHirschBasis_lineBasis_of_injective`](../TiltedLineFormula.lean/19-isLerayHirschBasis_lineBasis_of_injective.md#frag-345aef5a) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`TorsionCoeff.isTensorClass_etaTensor`](41-TorsionCoeff.isTensorClass_etaTensor.md#frag-525fd490)
-- [`comp_etaAt_basePt`](57-comp_etaAt_basePt.md#frag-5af43b62)
-- [`isFiniteLerayHirsch_of_prod_projLine`](../../../PadicComparison/Duality/GoodPairs.lean/14-isFiniteLerayHirsch_of_prod_projLine.md#frag-7a12cca2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`pullbackAlong_etaClass_eq_zero_of_isUnit`](48-pullbackAlong_etaClass_eq_zero_of_isUnit.md#frag-8359bdc1)
-- [`etaTensorClass_of_hasFlatValues`](46-etaTensorClass_of_hasFlatValues.md#frag-87fd11e5)
 - [`map_restrictAlong_etaClass`](45-map_restrictAlong_etaClass.md#frag-8b3102e1)
+- [`etaTensorClass_of_hasFlatValues`](46-etaTensorClass_of_hasFlatValues.md#frag-87fd11e5)
+- [`map_etaClass_eq_zero_of_coboundary`](47-map_etaClass_eq_zero_of_coboundary.md#frag-00bd5423)
+- [`pullbackAlong_etaClass_eq_zero_of_isUnit`](48-pullbackAlong_etaClass_eq_zero_of_isUnit.md#frag-ba8180ab)
+- [`exists_etaClass_supported_diagonal`](49-exists_etaClass_supported_diagonal.md#frag-57ecd493)
+- [`mulClass_eq_comp_etaAt`](56-mulClass_eq_comp_etaAt.md#frag-1d952233)
+- [`comp_etaAt_basePt`](57-comp_etaAt_basePt.md#frag-5af43b62)
 - [`isLerayHirschBasis_lineBasis_of_basis`](../ConstantLineFormula.lean/02-isLerayHirschBasis_lineBasis_of_basis.md#frag-d07094ba) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`TorsionCoeff.sliceEquiv_mulClass`](../TiltedLineFormula.lean/17-TorsionCoeff.sliceEquiv_mulClass.md#frag-1a924904) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`isLerayHirschBasis_lineBasis_of_injective`](../TiltedLineFormula.lean/19-isLerayHirschBasis_lineBasis_of_injective.md#frag-345aef5a) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`hasLineFormula_of_isTodaCancellation`](../TiltedLineFormula.lean/20-hasLineFormula_of_isTodaCancellation.md#frag-0577e243) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`exists_isTodaCancellation_etaClass_of_squares`](../TiltedLineFormula.lean/22-exists_isTodaCancellation_etaClass_of_squares.md#frag-a8a5a4b1) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`exists_isTodaCancellation_etaClass`](../TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-dae84570) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`isFiniteLerayHirsch_of_prod_projLine`](../../../PadicComparison/Duality/GoodPairs.lean/14-isFiniteLerayHirsch_of_prod_projLine.md#frag-7a12cca2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`etaTensorClass`](42-etaTensorClass.md#frag-9d8f1344)
 <!-- /frag:links -->
 

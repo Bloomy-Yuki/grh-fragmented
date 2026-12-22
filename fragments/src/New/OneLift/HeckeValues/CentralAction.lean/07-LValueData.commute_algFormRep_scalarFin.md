@@ -53,7 +53,7 @@ content_hash: f4b9e7f4b61b
 ## 1 · `LValueData.commute_algFormRep_scalarFin` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=86aeb8131b0f noted=86aeb8131b0f -->

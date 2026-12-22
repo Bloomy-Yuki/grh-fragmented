@@ -45,7 +45,7 @@ content_hash: e1a6f941e006
 ## 1 · `AddMonoidHom.card_pow_succ_eq_card_mul_card_range_mul_card_ker` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=90bcadacbcdf noted=90bcadacbcdf -->

@@ -47,7 +47,7 @@ content_hash: 56e441b9184b
 ## 1 · `mem_H0` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3f21bd155d20 noted=3f21bd155d20 -->

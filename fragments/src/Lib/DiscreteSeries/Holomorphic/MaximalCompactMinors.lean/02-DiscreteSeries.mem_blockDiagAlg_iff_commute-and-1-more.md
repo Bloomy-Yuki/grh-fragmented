@@ -42,24 +42,24 @@ content_hash: ae5145ecbfc9
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`mem_maxCompactU`](06-mem_maxCompactU.md#frag-2357a903)
-- [`signBlocks_preserves_form`](../../FlenstedJensen/FlagDensities.lean/26-signBlocks_mem_blockDiagAlg-and-2-more.md#frag-30174365) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`exp_lowerLiePart_zero_mem_blockDiagAlg`](../HighestVectorExtension.lean/19-exp_lowerLiePart_zero_mem_blockDiagAlg.md#frag-4798b6c7) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 - [`sign_mul_orbital_eq_integral_weightMinors_div`](../../Character/OpenOrbitIntegral.lean/10-sign_mul_orbital_eq_integral_weightMinors_div.md#frag-48065dd3) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`blockDiagAlg.inv_mem`](14-blockDiagAlg.inv_mem.md#frag-5eecdf5c)
-- [`exists_analytic_path`](../HighestVectorExtension.lean/11-exists_analytic_path.md#frag-6b924328) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
-- [`exp_neg_lowerMask_mem_blockDiagAlg`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/07-exp_neg_lowerMask_apply_of_le-and-3-more.md#frag-8f988125) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`fderiv_eq_on_blockDiagAlg`](07-fderiv_eq_on_blockDiagAlg.md#frag-91f2c212)
-- [`blockDiagPart_mul_right`](13-blockDiagPart_mul_right-and-1-more.md#frag-986025ef)
-- [`blockDiagPart_mul_left`](12-blockDiagPart_mul_left.md#frag-9f326cfe)
-- [`mem_blockDiagAlg`](04-mem_blockDiagAlg-and-4-more.md#frag-af570852)
 - [`exists_entry_large_outside_orbit`](../../Character/OpenOrbitIntegral.lean/18-exists_entry_large_outside_orbit.md#frag-cb2d86ac) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`signBlocks_preserves_form`](../../FlenstedJensen/FlagDensities.lean/26-signBlocks_mem_blockDiagAlg-and-2-more.md#frag-30174365) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
 - [`New.exists_expU_eq_maxCompactU`](../HighestVectorExtension.lean/02-New.exists_expU_eq_maxCompactU.md#frag-d72e51dc) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
-- [`norm_trace_conj_coordProj_mul_sub_le`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/15-norm_trace_conj_coordProj_mul_sub_le.md#frag-ab0210bd) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`diagTorusK`](08-diagTorusK.md#frag-c7ca2758)
+- [`exists_analytic_path`](../HighestVectorExtension.lean/11-exists_analytic_path.md#frag-6b924328) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`exp_lowerLiePart_zero_mem_blockDiagAlg`](../HighestVectorExtension.lean/19-exp_lowerLiePart_zero_mem_blockDiagAlg.md#frag-4798b6c7) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`mem_blockDiagAlg`](04-mem_blockDiagAlg-and-4-more.md#frag-af570852)
+- [`mem_maxCompactU`](06-mem_maxCompactU.md#frag-2357a903)
+- [`fderiv_eq_on_blockDiagAlg`](07-fderiv_eq_on_blockDiagAlg.md#frag-91f2c212)
+- [`blockDiagPart_mul_left`](12-blockDiagPart_mul_left.md#frag-9f326cfe)
+- [`blockDiagPart_mul_right`](13-blockDiagPart_mul_right-and-1-more.md#frag-986025ef)
+- [`blockDiagAlg.inv_mem`](14-blockDiagAlg.inv_mem.md#frag-5eecdf5c)
+- [`exp_neg_lowerMask_mem_blockDiagAlg`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/07-exp_neg_lowerMask_apply_of_le-and-3-more.md#frag-8f988125) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
 - [`HCParam.IsKHighest.coef_mul_triangular`](../HighestVectorExtension.lean/17-HCParam.IsKHighest.coef_mul_triangular.md#frag-d95470ee) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
-- [`IsHolOfWeight.circle_mean_weightMinors`](../HighestVectorExtension.lean/29-IsHolOfWeight.circle_mean_weightMinors.md#frag-f00cb26d) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 - [`circle_mean_of_isCircleFactorization`](../HighestVectorExtension.lean/28-circle_mean_of_isCircleFactorization.md#frag-ff2054a3) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`IsHolOfWeight.circle_mean_weightMinors`](../HighestVectorExtension.lean/29-IsHolOfWeight.circle_mean_weightMinors.md#frag-f00cb26d) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`diagTorusK`](08-diagTorusK.md#frag-c7ca2758)
+- [`norm_trace_conj_coordProj_mul_sub_le`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/15-norm_trace_conj_coordProj_mul_sub_le.md#frag-ab0210bd) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
 <!-- /frag:links -->
 
 <a id="frag-e1cc2d26"></a>

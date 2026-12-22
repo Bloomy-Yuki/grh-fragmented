@@ -53,7 +53,7 @@ content_hash: 50388b4a4ba0
 ## 1 · `thetaStabilizer` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=036a9b6c9e4a noted=036a9b6c9e4a -->

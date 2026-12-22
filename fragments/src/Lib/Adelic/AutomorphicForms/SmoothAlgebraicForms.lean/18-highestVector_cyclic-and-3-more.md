@@ -49,10 +49,10 @@ content_hash: 603280e0a4e4
 **Used by:**
 - [`IsHCParam.exists_decreasingPosition_eq`](20-IsHCParam.exists_decreasingPosition_eq.md#frag-9be3ca61)
 - [`IsHCParam.eq_hcParameter`](19-IsHCParam.eq_hcParameter.md#frag-0740d663)
-- [`IsHCParam.gramForm_conjWeylRep_eq_dsCoeff`](24-IsHCParam.gramForm_conjWeylRep_eq_dsCoeff.md#frag-5f0fc4dd)
-- [`IsHCParam.prod_formalDegree`](25-IsHCParam.prod_formalDegree.md#frag-77d466d0)
 - [`IsHCParam.hasGap`](22-IsHCParam.hasGap.md#frag-c877aabb)
 - [`IsHCParam.lowestKType_eq`](23-IsHCParam.lowestKType_eq.md#frag-f020f4b3)
+- [`IsHCParam.gramForm_conjWeylRep_eq_dsCoeff`](24-IsHCParam.gramForm_conjWeylRep_eq_dsCoeff.md#frag-5f0fc4dd)
+- [`IsHCParam.prod_formalDegree`](25-IsHCParam.prod_formalDegree.md#frag-77d466d0)
 <!-- /frag:links -->
 
 <a id="frag-fce0d1ff"></a>

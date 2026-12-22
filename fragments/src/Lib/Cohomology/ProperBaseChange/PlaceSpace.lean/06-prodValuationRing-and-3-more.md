@@ -43,19 +43,19 @@ content_hash: 29a14ce9f48e
 - [`ResiduePlace`](05-ResiduePlace.md#frag-fcf48e6c)
 
 **Used by:**
-- [`mem_finiteValueSubring_iff`](22-mem_finiteValueSubring_iff.md#frag-0169cec7)
-- [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04)
-- [`exists_isLocalHom_eq_projHom_comp`](27-exists_isLocalHom_eq_projHom_comp.md#frag-594e7945)
 - [`exists_valuativeLift_hasCohomDenseImage`](../../Etale/ProperFunctors.lean/25-exists_valuativeLift_hasCohomDenseImage.md#frag-86aa2e96) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`fractionGraph`](10-fractionGraph.md#frag-a4f7a0b3)
+- [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04)
 - [`placeSpace`](13-placeSpace.md#frag-fabe6882)
+- [`mem_finiteValueSubring_iff`](22-mem_finiteValueSubring_iff.md#frag-0169cec7)
+- [`exists_isLocalHom_eq_projHom_comp`](27-exists_isLocalHom_eq_projHom_comp.md#frag-594e7945)
 - [`isProperOver_placeSpace`](28-isProperOver_placeSpace.md#frag-fafcde14)
-- [`projHom_mem_killingPlaces`](24-projHom_mem_killingPlaces.md#frag-396bbc64)
 - [`mem_fractionGraph_projHom`](23-mem_fractionGraph_projHom.md#frag-4567c8ee)
+- [`projHom_mem_killingPlaces`](24-projHom_mem_killingPlaces.md#frag-396bbc64)
 - [`exists_valuationSubring_eq_finiteValueSubring`](29-exists_valuationSubring_eq_finiteValueSubring.md#frag-c50ae303)
 - [`exists_eq_projHom_comp_of_le_finiteValueSubring`](31-exists_eq_projHom_comp_of_le_finiteValueSubring.md#frag-d9104f7c)
-- [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-ab617447)
 - [`ne_zero_of_notMem_valuationSubring`](07-ne_zero_of_notMem_valuationSubring.md#frag-bd37b031)
+- [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-ab617447)
 <!-- /frag:links -->
 
 <a id="frag-1f8121d6"></a>

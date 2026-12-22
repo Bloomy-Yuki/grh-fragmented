@@ -35,16 +35,15 @@ content_hash: 3fbf8383f2a3
 <!-- frag:links -->
 **Source:** [`src/New/Congruences/FirstOrder/RibetMatrices.lean` L2–47](../../../../../../src/New/Congruences/FirstOrder/RibetMatrices.lean#L2-L47) · **File overview:** [RibetMatrices.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Congruences/FirstOrder/FittingBlock.lean`](../FittingBlock.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-1433e6a7"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=da902e9e7f48 noted=da902e9e7f48 -->
@@ -55,10 +54,7 @@ import New.Congruences.FirstOrder.FittingBlock
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-45993a8d"></a>

@@ -38,31 +38,31 @@ content_hash: 0174e26e57af
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`kernelProduct`](../../../../New/UpperBound/Objects/LiftChains.lean/10-kernelProduct.md#frag-05c349c6) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`New.compUpTo_zero_apply`, `New.compUpTo_succ_apply`](03-New.compUpTo_zero_apply-and-1-more.md#frag-07a41877)
-- [`chain`](../../../../New/UpperBound/Objects/LiftChains.lean/02-chain.md#frag-0b80e894) · `src/New/UpperBound/Objects/LiftChains.lean`
-- [`lowerChainUpTo`](../../../../New/UpperBound/Objects/RowChain.lean/14-lastLevel-and-2-more.md#frag-135277fc) · `src/New/UpperBound/Objects/RowChain.lean`
-- [`IsWeakChainDatum.exists_sum_heckeSplit_chain_eq_pow_smul`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/25-IsWeakChainDatum.exists_sum_heckeSplit_chain_eq_pow_smul.md#frag-15226a4c) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`compUpTo_gluedLift_eq_smul`](../../../../New/UpperBound/Objects/LiftLawsModuloN.lean/55-compUpTo_gluedLift_eq_smul.md#frag-1d122a91) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
-- [`IsJointlyInvariant.sum_chain_eq_sum_kernelProduct`](../../../../New/UpperBound/Objects/LiftChains.lean/13-IsJointlyInvariant.sum_chain_eq_sum_kernelProduct.md#frag-1fe39064) · `src/New/UpperBound/Objects/LiftChains.lean`
-- [`upOperator_compUpTo_direct`](../../../../New/UpperBound/Objects/LiftLawsModuloN.lean/53-upOperator_compUpTo_direct.md#frag-47eaf534) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
-- [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-5150dffc) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`doubleLiftChain`](../../../../New/UpperBound/Objects/LiftChains.lean/06-doubleLiftChain-and-1-more.md#frag-529f7fa4) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`pure`](06-New.TensorChain-and-1-more.md#frag-53f5f5de)
-- [`compUpTo_direct_mem_ramified`](../../../../New/UpperBound/Objects/LiftLawsModuloN.lean/52-compUpTo_direct_mem_ramified.md#frag-716eb9d1) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
-- [`compUpTo_liftInPairs_tmul`](17-compUpTo_liftInPairs_tmul.md#frag-88f62dbe)
-- [`weightedChain`](../../../../New/Determinant/Chain/TriangleNorms.lean/08-weightedChain.md#frag-c6c56620) · `src/New/Determinant/Chain/TriangleNorms.lean`
-- [`IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/34-IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow.md#frag-c9edef1e) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`lift_ofPairs`](19-lift_ofPairs.md#frag-caf595c1)
-- [`ofPairs`](18-ofPairs.md#frag-d4d74d87)
 - [`lift_pure`](09-lift_zero_apply-and-2-more.md#frag-f6a33002)
+- [`compUpTo_liftInPairs_tmul`](17-compUpTo_liftInPairs_tmul.md#frag-88f62dbe)
+- [`ofPairs`](18-ofPairs.md#frag-d4d74d87)
+- [`lift_ofPairs`](19-lift_ofPairs.md#frag-caf595c1)
+- [`weightedChain`](../../../../New/Determinant/Chain/TriangleNorms.lean/08-weightedChain.md#frag-c6c56620) · `src/New/Determinant/Chain/TriangleNorms.lean`
+- [`IsWeakChainDatum.exists_sum_heckeSplit_chain_eq_pow_smul`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/25-IsWeakChainDatum.exists_sum_heckeSplit_chain_eq_pow_smul.md#frag-15226a4c) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-5150dffc) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/34-IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow.md#frag-c9edef1e) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`chain`](../../../../New/UpperBound/Objects/LiftChains.lean/02-chain.md#frag-0b80e894) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`doubleLiftChain`](../../../../New/UpperBound/Objects/LiftChains.lean/06-doubleLiftChain-and-1-more.md#frag-529f7fa4) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`kernelProduct`](../../../../New/UpperBound/Objects/LiftChains.lean/10-kernelProduct.md#frag-05c349c6) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`IsJointlyInvariant.sum_chain_eq_sum_kernelProduct`](../../../../New/UpperBound/Objects/LiftChains.lean/13-IsJointlyInvariant.sum_chain_eq_sum_kernelProduct.md#frag-1fe39064) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`compUpTo_direct_mem_ramified`](../../../../New/UpperBound/Objects/LiftLawsModuloN.lean/52-compUpTo_direct_mem_ramified.md#frag-716eb9d1) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
+- [`upOperator_compUpTo_direct`](../../../../New/UpperBound/Objects/LiftLawsModuloN.lean/53-upOperator_compUpTo_direct.md#frag-47eaf534) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
+- [`compUpTo_gluedLift_eq_smul`](../../../../New/UpperBound/Objects/LiftLawsModuloN.lean/55-compUpTo_gluedLift_eq_smul.md#frag-1d122a91) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
+- [`lowerChainUpTo`](../../../../New/UpperBound/Objects/RowChain.lean/14-lastLevel-and-2-more.md#frag-135277fc) · `src/New/UpperBound/Objects/RowChain.lean`
 <!-- /frag:links -->
 
 <a id="frag-53fc5ade"></a>
 ## 1 · `New.compUpTo` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fc6ee3a88a83 noted=fc6ee3a88a83 -->

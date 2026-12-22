@@ -46,18 +46,18 @@ content_hash: 2d2a50e8b9d5
 - [`sum_schur_smul_eq_rowSubst_of_exists`](../Basic.lean/13-sum_schur_smul_eq_rowSubst_of_exists.md#frag-5f800a01) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`schur_mulVec_weylEval`](34-schur_mulVec_weylEval.md#frag-390f6b6d)
-- [`GL.vecMul_schur_eq_iff`](../WeylKernel.lean/26-GL.vecMul_schur_eq_iff.md#frag-3af93970) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 - [`weylGram_mul_fockPairing`](../GramMatrix.lean/04-weylGram_mul_fockPairing.md#frag-4a95d0d6) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`kernelForm_of_rowLength_eq_zero`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/19-kernelForm_of_rowLength_eq_zero.md#frag-70ef61ad) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`New.schur_mulVec_coeff_nablaBasis`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/35-New.schur_mulVec_coeff_nablaBasis.md#frag-88fc0e5f) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
-- [`nablaCombination_schur_row`](../TensorModel.lean/14-fillingMatrixOver_mulVec_weylEval-and-2-more.md#frag-8f78490e) · `src/Lib/GLn/SchurModule/TensorModel.lean`
-- [`minorProd_eq_sum`](../../../../New/Derivatives/Divisibility/Count.lean/35-minorProd_eq_sum.md#frag-8ffd1c7a) · `src/New/Derivatives/Divisibility/Count.lean`
-- [`twoSidedSubst_firstColsCoord`](../../../../New/OneLift/ComparisonOperator/DeterminantProducts.lean/06-twoSidedSubst_firstColsCoord.md#frag-a48ba792) · `src/New/OneLift/ComparisonOperator/DeterminantProducts.lean`
 - [`schur_map`](22-schur_map.md#frag-ad737160)
-- [`schur_apply_eq_prod`](27-schur_apply_eq_prod.md#frag-e007958e)
 - [`schur_mul_left`](24-schur_mul_left.md#frag-ed62e48f)
 - [`schur_mul_right`](25-schur_mul_right.md#frag-edc0c76d)
+- [`schur_apply_eq_prod`](27-schur_apply_eq_prod.md#frag-e007958e)
+- [`schur_mulVec_weylEval`](34-schur_mulVec_weylEval.md#frag-390f6b6d)
+- [`nablaCombination_schur_row`](../TensorModel.lean/14-fillingMatrixOver_mulVec_weylEval-and-2-more.md#frag-8f78490e) · `src/Lib/GLn/SchurModule/TensorModel.lean`
+- [`GL.vecMul_schur_eq_iff`](../WeylKernel.lean/26-GL.vecMul_schur_eq_iff.md#frag-3af93970) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`minorProd_eq_sum`](../../../../New/Derivatives/Divisibility/Count.lean/35-minorProd_eq_sum.md#frag-8ffd1c7a) · `src/New/Derivatives/Divisibility/Count.lean`
+- [`twoSidedSubst_firstColsCoord`](../../../../New/OneLift/ComparisonOperator/DeterminantProducts.lean/06-twoSidedSubst_firstColsCoord.md#frag-a48ba792) · `src/New/OneLift/ComparisonOperator/DeterminantProducts.lean`
+- [`New.schur_mulVec_coeff_nablaBasis`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/35-New.schur_mulVec_coeff_nablaBasis.md#frag-88fc0e5f) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`kernelForm_of_rowLength_eq_zero`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/19-kernelForm_of_rowLength_eq_zero.md#frag-70ef61ad) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 <!-- /frag:links -->
 
 <a id="frag-b6564035"></a>

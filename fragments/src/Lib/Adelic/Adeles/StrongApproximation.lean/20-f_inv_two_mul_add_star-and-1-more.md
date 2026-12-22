@@ -43,18 +43,18 @@ content_hash: 1ea92710c9a3
 - [`stdAddChar_eq_mul_ψf`](10-isOfFinOrder_-f-and-4-more.md#frag-3eb7f0a0)
 
 **Used by:**
-- [`vacuumFn_eq_exp_mul_ite`](../../../Weil/Construction/WeilData.lean/07-vacuumFn_eq_exp_mul_ite.md#frag-07979012) · `src/Lib/Weil/Construction/WeilData.lean`
-- [`semichar_eq_ψf`](../../../Weil/Construction/FiniteMultiplier.lean/09-semichar_eq_-f.md#frag-45d80bbc) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
-- [`gauss_sum_sq_le`](../../../SiegelWeil/Mass.lean/17-gauss_sum_sq_le.md#frag-77e0223a) · `src/Lib/SiegelWeil/Mass.lean`
 - [`exists_lagrangian_xiForm`](../../../Shimura/IntegralModel/PELDataExistence.lean/10-exists_lagrangian_xiForm.md#frag-ce806978) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
+- [`gauss_sum_sq_le`](../../../SiegelWeil/Mass.lean/17-gauss_sum_sq_le.md#frag-77e0223a) · `src/Lib/SiegelWeil/Mass.lean`
 - [`New.norm_sub_one_le_of_normDensity_eq`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/20-New.norm_sub_one_le_of_normDensity_eq.md#frag-d0c80e8a) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`semichar_eq_ψf`](../../../Weil/Construction/FiniteMultiplier.lean/09-semichar_eq_-f.md#frag-45d80bbc) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`vacuumFn_eq_exp_mul_ite`](../../../Weil/Construction/WeilData.lean/07-vacuumFn_eq_exp_mul_ite.md#frag-07979012) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`ψf_adelicFrequency_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/06-f_adelicFrequency_mul.md#frag-d27a4647) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`adelicHeisenberg`](../../../Weil/Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
-- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_eq_zero`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/11-New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_.md#frag-35004703) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`homSlice_radicalElement`](../../../Weil/DualPair/MixedModel.lean/18-homSlice_radicalElement.md#frag-4ca6f116) · `src/Lib/Weil/DualPair/MixedModel.lean`
-- [`besselChar_eq_unipotentChar`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/08-besselChar_eq_unipotentChar.md#frag-8668b8b2) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`formAdjoint_mul_self_mulVec_apply_eq_of_survives`](../../../Weil/Periods/BesselIntegral.lean/14-formAdjoint_mul_self_mulVec_apply_eq_of_survives.md#frag-9c05684a) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 - [`New.exists_isAddFundamentalDomain_realAdele`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/08-New.exists_isAddFundamentalDomain_realAdele.md#frag-b9c5cd1e) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`adelicHeisenberg`](../../../Weil/Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`homSlice_radicalElement`](../../../Weil/DualPair/MixedModel.lean/18-homSlice_radicalElement.md#frag-4ca6f116) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`formAdjoint_mul_self_mulVec_apply_eq_of_survives`](../../../Weil/Periods/BesselIntegral.lean/14-formAdjoint_mul_self_mulVec_apply_eq_of_survives.md#frag-9c05684a) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_eq_zero`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/11-New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_.md#frag-35004703) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`besselChar_eq_unipotentChar`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/08-besselChar_eq_unipotentChar.md#frag-8668b8b2) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-8de53107"></a>

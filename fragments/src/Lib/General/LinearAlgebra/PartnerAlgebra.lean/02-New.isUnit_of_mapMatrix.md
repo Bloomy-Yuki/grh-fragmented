@@ -38,12 +38,12 @@ content_hash: a29e37f1bb7b
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_map_coe_eq_firstCols`](18-exists_map_coe_eq_firstCols.md#frag-1a623b54)
-- [`Rows.isPrimitiveMatrix_of_liftFn_ne_zero`](../../../Weil/DualPair/KernelDecay.lean/17-Rows.isPrimitiveMatrix_of_liftFn_ne_zero.md#frag-60c53b50) · `src/Lib/Weil/DualPair/KernelDecay.lean`
-- [`New.exists_isRootQuotient_of_isNormRoot`](../../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/13-New.exists_isRootQuotient_of_isNormRoot.md#frag-65c25ef6) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 - [`isUnit_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 - [`Rows.exists_reductionGL_eq`](../../../ClassField/HeckeCharacter/TameModulus.lean/11-Rows.exists_reductionGL_eq.md#frag-7dc1eb3f) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`New.exists_isRootQuotient_of_isNormRoot`](../../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/13-New.exists_isRootQuotient_of_isNormRoot.md#frag-65c25ef6) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`exists_map_coe_eq_firstCols`](18-exists_map_coe_eq_firstCols.md#frag-1a623b54)
 - [`New.Variety.finite_isSignedFrame_classes`](../../../Shimura/TraceFormula/DefiniteTrace.lean/08-New.Variety.finite_isSignedFrame_classes.md#frag-ca73edd8) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
+- [`Rows.isPrimitiveMatrix_of_liftFn_ne_zero`](../../../Weil/DualPair/KernelDecay.lean/17-Rows.isPrimitiveMatrix_of_liftFn_ne_zero.md#frag-60c53b50) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 - [`hasLeftInv_of_edgePointDatum_ne_zero`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/17-hasLeftInv_of_edgePointDatum_ne_zero.md#frag-d6c7bbbc) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: a29e37f1bb7b
 ## 1 · `New.isUnit_of_mapMatrix` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a13c8b6b2e51 noted=a13c8b6b2e51 -->

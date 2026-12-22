@@ -45,18 +45,18 @@ content_hash: d713bb69b990
 - [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 
 **Used by:**
-- [`StraightPoint`](30-StraightPoint.md#frag-392c27f1)
-- [`AgreesOnClosure.lineShift_mul`, `AgreesOnClosure.mul`, `AgreesOnClosure.closurePart_self`](20-AgreesOnClosure.closurePart_self-and-3-more.md#frag-5748ccdd)
-- [`exists_straightPoint`](35-exists_straightPoint.md#frag-88f1fc1e)
-- [`exists_centreCoeff_ne_zero`](33-exists_centreCoeff_ne_zero.md#frag-cad94564)
+- [`AgreesOnClosure.closurePart_self`, `AgreesOnClosure.mul`, `AgreesOnClosure.lineShift_mul`](20-AgreesOnClosure.closurePart_self-and-3-more.md#frag-fa438900)
 - [`AgreesOnClosure.actsOnFrame`](21-AgreesOnClosure.actsOnFrame.md#frag-dd12c361)
+- [`StraightPoint`](30-StraightPoint.md#frag-392c27f1)
+- [`exists_centreCoeff_ne_zero`](33-exists_centreCoeff_ne_zero.md#frag-cad94564)
+- [`exists_straightPoint`](35-exists_straightPoint.md#frag-d23d3923)
 <!-- /frag:links -->
 
 <a id="frag-d445d92f"></a>
 ## 1 · `AgreesOnClosure` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=75930ebed045 noted=75930ebed045 -->

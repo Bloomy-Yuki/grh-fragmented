@@ -58,7 +58,7 @@ content_hash: 398847eafe75
 ## 1 · `liftKernel_lift_heckeSplit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=04a875962f0b noted=04a875962f0b -->

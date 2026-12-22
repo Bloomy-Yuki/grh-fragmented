@@ -45,18 +45,18 @@ content_hash: f4ab3f7141b3
 - [`mem_GUPlus_of_mem_levelGU`](../../HeckeTower/HeckeData.lean/32-mem_GU_of_gram_eq-and-2-more.md#frag-cb8d1e7a) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 
 **Used by:**
+- [`dualComponent_mem_matrix`](../../TraceFormula/MarkedDefiniteSums.lean/35-dualComponent_mem_matrix.md#frag-8d0f8904) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`finsum_countTerm_eq_zero_of_reducible`](../../TraceFormula/MarkedDefiniteSums.lean/42-finsum_countTerm_eq_zero_of_reducible.md#frag-bd3df7c8) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`finsum_markedTerm_eq_of_irreducible`](../../TraceFormula/MarkedDefiniteSums.lean/49-finsum_markedTerm_eq_of_irreducible.md#frag-997842bb) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 - [`frameLattice_le_solutionLattice_and_card`](../Lefschetz.lean/09-frameLattice_le_solutionLattice_and_card.md#frag-762abc35) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 - [`Model.isNullHecke_of_isNullFamily`](../Lefschetz.lean/25-Model.isNullHecke_of_isNullFamily.md#frag-7e224adb) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`dualComponent_mem_matrix`](../../TraceFormula/MarkedDefiniteSums.lean/35-dualComponent_mem_matrix.md#frag-8d0f8904) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
-- [`finsum_markedTerm_eq_of_irreducible`](../../TraceFormula/MarkedDefiniteSums.lean/49-finsum_markedTerm_eq_of_irreducible.md#frag-997842bb) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
-- [`finsum_countTerm_eq_zero_of_reducible`](../../TraceFormula/MarkedDefiniteSums.lean/42-finsum_countTerm_eq_zero_of_reducible.md#frag-bd3df7c8) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-cd9368bc"></a>
 ## 1 · `heckeAlgebra.mem_GUPlus_of_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=76aa04fdcd7c noted=76aa04fdcd7c -->

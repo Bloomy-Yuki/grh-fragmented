@@ -44,7 +44,7 @@ content_hash: 14cf0f8cd94a
 ## 1 · `instance : Finite (G ⋊[α] Γ)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=48a808719151 noted=48a808719151 -->

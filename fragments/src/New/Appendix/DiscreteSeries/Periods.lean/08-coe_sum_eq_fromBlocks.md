@@ -49,7 +49,7 @@ content_hash: 4ff2c68fcabe
 ## 1 · `coe_sum_eq_fromBlocks` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2e77371db0ec noted=2e77371db0ec -->

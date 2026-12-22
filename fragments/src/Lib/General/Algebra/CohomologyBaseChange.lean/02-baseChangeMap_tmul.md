@@ -49,7 +49,7 @@ content_hash: da170d1b5df7
 ## 1 · `baseChangeMap_tmul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2cab2aa556cf noted=2cab2aa556cf -->

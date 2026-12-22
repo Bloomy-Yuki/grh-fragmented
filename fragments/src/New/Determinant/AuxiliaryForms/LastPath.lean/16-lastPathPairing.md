@@ -39,23 +39,23 @@ content_hash: ca37566c71a6
 - [`LastPathVector`, `lastPathBranching`](14-LastPathVector-and-3-more.md#frag-75770549)
 
 **Used by:**
-- [`lastPathPeriod`](28-lastPathPeriod.md#frag-1866b89d)
-- [`exists_mul_lastPathPeriod_mem_embValRing`](../SpanningForms.lean/08-exists_mul_lastPathPeriod_mem_embValRing.md#frag-37bb4397) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`isProportional_lastPathPeriod`](37-isProportional_lastPathPeriod.md#frag-55abd114)
-- [`IsPathDatum.sum_lastPathPairing_mul_level`](34-IsPathDatum.sum_lastPathPairing_mul_level.md#frag-6a8ef583)
 - [`exists_integral_eq_lastPathPairing`](19-exists_integral_eq_lastPathPairing.md#frag-6b8446b2)
-- [`norm_lastPathPeriod_le`](../SpanningForms.lean/11-norm_lastPathPeriod_le.md#frag-7a62836a) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`exists_norm_mul_lastPathPairing_le_one`](../SpanningForms.lean/07-exists_norm_mul_lastPathPairing_le_one.md#frag-9faecc94) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`lastPathPairing_lastPathChain_mem_smoothInvariants`](33-lastPathPairing_lastPathChain_mem_smoothInvariants.md#frag-a26f8e5e)
+- [`lastPathPeriod`](28-lastPathPeriod.md#frag-1866b89d)
 - [`IsPathDatum.sum_lastPathPairing_omega_invariant`](32-IsPathDatum.sum_lastPathPairing_omega_invariant.md#frag-cb2535f2)
-- [`exists_lastPathPeriod_mem_smul_norm_le`](35-exists_lastPathPeriod_mem_smul_norm_le.md#frag-d4816b52)
+- [`lastPathPairing_lastPathChain_mem_smoothInvariants`](33-lastPathPairing_lastPathChain_mem_smoothInvariants.md#frag-a26f8e5e)
+- [`IsPathDatum.sum_lastPathPairing_mul_level`](34-IsPathDatum.sum_lastPathPairing_mul_level.md#frag-6a8ef583)
+- [`exists_lastPathPeriod_mem_smul_norm_le`](35-exists_lastPathPeriod_mem_smul_norm_le.md#frag-fb801df6)
+- [`isProportional_lastPathPeriod`](37-isProportional_lastPathPeriod.md#frag-55abd114)
+- [`exists_norm_mul_lastPathPairing_le_one`](../SpanningForms.lean/07-exists_norm_mul_lastPathPairing_le_one.md#frag-f3612ffe) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`exists_mul_lastPathPeriod_mem_embValRing`](../SpanningForms.lean/08-exists_mul_lastPathPeriod_mem_embValRing.md#frag-37bb4397) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`norm_lastPathPeriod_le`](../SpanningForms.lean/11-norm_lastPathPeriod_le.md#frag-7a62836a) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-f54ddd82"></a>
 ## 1 · `lastPathPairing` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=94b22b6bc495 noted=94b22b6bc495 -->

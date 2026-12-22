@@ -48,7 +48,7 @@ content_hash: 6427a06aa74e
 ## 1 · `enorm_mul_height_pow_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6dff5f8b7608 noted=6dff5f8b7608 -->

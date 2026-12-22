@@ -46,7 +46,7 @@ content_hash: cece0b5cf78e
 ## 1 · `continuous_diagTorus` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=196c97196345 noted=196c97196345 -->

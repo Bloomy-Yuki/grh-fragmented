@@ -39,8 +39,8 @@ content_hash: 32009aefe7f7
 - [`length_quot_span_eq_addVal`](../FittingIdealsAndLengths.lean/12-length_quot_span_eq_addVal-and-1-more.md#frag-793eae76) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 
 **Used by:**
-- [`length_selmerModule_divisibleQuot_le`](../../../../New/Congruences/Selmer/Line.lean/03-length_selmerModule_divisibleQuot_le.md#frag-7594b0d6) · `src/New/Congruences/Selmer/Line.lean`
 - [`length_ribetCocyclesVanishingOn_divisibleQuot_le`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/17-length_ribetCocyclesVanishingOn_divisibleQuot_le.md#frag-ae4b7326) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`length_selmerModule_divisibleQuot_le`](../../../../New/Congruences/Selmer/Line.lean/03-length_selmerModule_divisibleQuot_le.md#frag-7594b0d6) · `src/New/Congruences/Selmer/Line.lean`
 <!-- /frag:links -->
 
 <a id="frag-7bbbacbe"></a>

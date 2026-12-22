@@ -48,7 +48,7 @@ content_hash: 2e12743ab0b9
 ## 1 · `counitCoeff` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b8e2c2bfdf27 noted=b8e2c2bfdf27 -->

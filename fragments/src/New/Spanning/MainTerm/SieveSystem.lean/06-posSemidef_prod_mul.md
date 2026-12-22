@@ -45,7 +45,7 @@ content_hash: edbca63716d7
 ## 1 · `posSemidef_prod_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=48d69a3e26dd noted=48d69a3e26dd -->

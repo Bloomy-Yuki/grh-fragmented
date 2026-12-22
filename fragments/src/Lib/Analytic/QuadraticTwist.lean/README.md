@@ -40,7 +40,7 @@
 | 28 | [`zero_density_quadTwist`](28-zero_density_quadTwist.md) | lemma | 782–843 | — | — | ⬜ | *not described yet* |
 | 29 | [`exists_entireL_quadTwist_ne_zero`](29-exists_entireL_quadTwist_ne_zero.md) | lemma | 846–895 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DirichletTheta.lean](../DirichletTheta.lean/README.md) · [EntireLFunction.lean](../EntireLFunction.lean/README.md)
+**Uses files:** [`src/Lib/Analytic/DirichletTheta.lean`](../DirichletTheta.lean/README.md) · [`src/Lib/Analytic/EntireLFunction.lean`](../EntireLFunction.lean/README.md)
 
-**Used by files:** [Criterion.lean](../../../New/Reduction/Zeros/Criterion.lean/README.md)
+**Used by files:** [`src/New/Reduction/Zeros/Criterion.lean`](../../../New/Reduction/Zeros/Criterion.lean/README.md)
 <!-- /frag:index -->

@@ -45,19 +45,19 @@ content_hash: c842f1bc7559
 - [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381) · `src/Lib/Weil/Construction/ThetaJets.lean`
 
 **Used by:**
+- [`smul_kernelForm_apply`](../AlgebraicPartIntegrality.lean/05-smul_kernelForm_apply.md#frag-dd9e4a1b) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`trivialLift_apply_eq_sum_smul`](../AlgebraicPartIntegrality.lean/12-trivialLift_apply_eq_sum_smul.md#frag-7fab8e9f) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`LValueData.normalizedCentralOp_kernelForm`](../CentralAction.lean/05-LValueData.normalizedCentralOp_kernelForm.md#frag-413cc88e) · `src/New/OneLift/HeckeValues/CentralAction.lean`
+- [`kernelForm`](12-kernelForm.md#frag-ade70b39)
 - [`kernelForm_invariant`](14-kernelForm_invariant.md#frag-5a855414)
 - [`kernelForm_of_rowLength_eq_zero`](19-kernelForm_of_rowLength_eq_zero.md#frag-70ef61ad)
-- [`trivialLift_apply_eq_sum_smul`](../AlgebraicPartIntegrality.lean/12-trivialLift_apply_eq_sum_smul.md#frag-7fab8e9f) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
-- [`kernelForm`](12-kernelForm.md#frag-ade70b39)
-- [`smul_kernelForm_apply`](../AlgebraicPartIntegrality.lean/05-smul_kernelForm_apply.md#frag-dd9e4a1b) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 <!-- /frag:links -->
 
 <a id="frag-780c6ab5"></a>
 ## 1 · `kernelValue` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b2dfe77bf2ce noted=b2dfe77bf2ce -->

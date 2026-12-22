@@ -52,26 +52,26 @@ content_hash: 37e5e296c6ed
 - [`homSigns`](../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTransposedLift`](../../../New/Determinant/Chain/TriangleLifts.lean/11-Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTrans.md#frag-122e3153) · `src/New/Determinant/Chain/TriangleLifts.lean`
-- [`code`](../../../New/Determinant/Chain/ChainNorms.lean/01-imports.md#frag-29fabba1) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`gridKernel`](../../../New/Determinant/AuxiliaryForms/PathData.lean/10-gridKernel-and-2-more.md#frag-511795e9) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
-- [`triangleKernel`, `triangleDatumLift`, `triangleTransposedLift`, `triangleReversedLift`](../../../New/Determinant/Chain/TriangleLifts.lean/29-triangleKernel-and-8-more.md#frag-6eb42b8b) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`isConjKernelPair_kernelPair`](05-isConjKernelPair_kernelPair.md#frag-84fda2c9)
-- [`code`](../../../New/Determinant/Chain/TriangleLifts.lean/28-exists_flipPoly_map_conj_eq.md#frag-897bda09) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`isEdgeFamily_of_paramsCorrespond`](06-isEdgeFamily_of_paramsCorrespond.md#frag-e80d72bc)
-- [`Exchange.seesaw_periods`](28-Exchange.seesaw_periods.md#frag-0cf3dc1c)
-- [`IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift`](18-IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift.md#frag-38ca316a)
-- [`one_square_identity_of_isEdgeFamily`](../../../New/Determinant/Exchange/OneSquare.lean/30-one_square_identity_of_isEdgeFamily.md#frag-86fea685) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`liftMove`, `transposedMove`](../../../New/Determinant/AuxiliaryForms/PathData.lean/24-transposedMove-and-1-more.md#frag-8d066140) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`gridKernel`](../../../New/Determinant/AuxiliaryForms/PathData.lean/10-gridKernel-and-2-more.md#frag-511795e9) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [commands](../../../New/Determinant/Chain/ChainNorms.lean/01-imports.md#frag-29fabba1) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTransposedLift`](../../../New/Determinant/Chain/TriangleLifts.lean/11-Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTrans.md#frag-122e3153) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [commands](../../../New/Determinant/Chain/TriangleLifts.lean/28-exists_flipPoly_map_conj_eq.md#frag-897bda09) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`triangleKernel`, `triangleDatumLift`, `triangleTransposedLift`, `triangleReversedLift`](../../../New/Determinant/Chain/TriangleLifts.lean/29-triangleKernel-and-8-more.md#frag-6eb42b8b) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`IsEdgeFamily.exists_lift_eq_realConv`](17-IsEdgeFamily.exists_lift_eq_realConv.md#frag-a5649000)
+- [`IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift`](18-IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift.md#frag-38ca316a)
 - [`Exchange.IsSeesawMatched`](27-Exchange.IsSeesawMatched.md#frag-b90ab2bc)
+- [`Exchange.seesaw_periods`](28-Exchange.seesaw_periods.md#frag-0cf3dc1c)
+- [`liftMove`, `transposedMove`](../../../New/Determinant/AuxiliaryForms/PathData.lean/24-transposedMove-and-1-more.md#frag-8d066140) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`triangleLift`](../../../New/Determinant/Chain/TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-c723c416) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`one_square_identity_of_isEdgeFamily`](../../../New/Determinant/Exchange/OneSquare.lean/30-one_square_identity_of_isEdgeFamily.md#frag-86fea685) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`formRep_transposedChain_eq_self`](../../../New/Determinant/AuxiliaryForms/FirstPath.lean/04-formRep_transposedChain_eq_self.md#frag-3d17f0e8) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`pointTransposedLift`](../../../New/Determinant/AuxiliaryForms/PathData.lean/21-pointTransposedLift.md#frag-6a81d46d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
-- [`Exchange.IsEdgeFamily.modTransposedLift_formRep_inv_apply`](../../../New/Determinant/Chain/TriangleLifts.lean/08-Exchange.IsEdgeFamily.modTransposedLift_formRep_inv_apply.md#frag-9b551210) · `src/New/Determinant/Chain/TriangleLifts.lean`
-- [`Exchange.modTransposedLift_eq_sum`](../../../New/Determinant/Chain/TriangleLifts.lean/05-Exchange.modTransposedLift_eq_sum.md#frag-bbd846b9) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`pointTransposedLift_eq_sum`](../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/18-pointTransposedLift_eq_sum.md#frag-c9bd6b17) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`pointTransposedLift`](../../../New/Determinant/AuxiliaryForms/PathData.lean/21-pointTransposedLift.md#frag-6a81d46d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`Exchange.modTransposedLift_eq_sum`](../../../New/Determinant/Chain/TriangleLifts.lean/05-Exchange.modTransposedLift_eq_sum.md#frag-bbd846b9) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`Exchange.IsEdgeFamily.modTransposedLift_apply`](../../../New/Determinant/Chain/TriangleLifts.lean/07-Exchange.IsEdgeFamily.modTransposedLift_apply.md#frag-f54fffa0) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`Exchange.IsEdgeFamily.modTransposedLift_formRep_inv_apply`](../../../New/Determinant/Chain/TriangleLifts.lean/08-Exchange.IsEdgeFamily.modTransposedLift_formRep_inv_apply.md#frag-9b551210) · `src/New/Determinant/Chain/TriangleLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-c07c7890"></a>

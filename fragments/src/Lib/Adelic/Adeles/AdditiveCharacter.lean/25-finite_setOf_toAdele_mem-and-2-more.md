@@ -45,15 +45,15 @@ content_hash: c8d132f79085
 
 **Used by:**
 - [`isCompact_setOf_le_ideleAbs_det`](../../Reduction/FiniteVolume.lean/03-isCompact_setOf_le_ideleAbs_det.md#frag-26e6d5c7) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
-- [`finite_classUnipotent_inter_compact`](../../../../New/Spanning/Unfolding/Setup.lean/23-finite_classUnipotent_inter_compact.md#frag-4cb299ef) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`New.Core.exists_eq_zero_of_zpow_mul_mem`](../../Reduction/MinkowskiTheorems.lean/30-New.Core.exists_eq_zero_of_zpow_mul_mem.md#frag-92d552f1) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
-- [`summable_modelInner`](../../../Weil/Construction/AdelicRepresentation.lean/28-summable_modelInner.md#frag-06655fee) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`tsum_enorm_slice_le`](../../../Weil/MixedModel/ZeroTerm.lean/23-tsum_enorm_slice_le.md#frag-0c7a164b) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`finite_classUnipotent_inter_compact`](../../../../New/Spanning/Unfolding/Setup.lean/23-finite_classUnipotent_inter_compact.md#frag-4cb299ef) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`finite_latticeBall`](../../Reduction/FirstMinimumShortBases.lean/30-finite_latticeBall.md#frag-32e51e02) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`finite_frameLattice_of_frameLength_le`](../../Reduction/MinkowskiTheorems.lean/17-finite_frameLattice_of_frameLength_le.md#frag-75c0e392) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
 - [`instance : DiscreteTopology (classLattice g ⊥ Q)`](../../../Shimura/Uniformisation/AdelicFrames.lean/24-instance-DiscreteTopology-classLattice-g-Q.md#frag-e332e2cb) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
-- [`exists_isBoundedDualBasis`](../../Reduction/FiniteVolume.lean/10-exists_isBoundedDualBasis.md#frag-1714416e) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`summable_modelInner`](../../../Weil/Construction/AdelicRepresentation.lean/28-summable_modelInner.md#frag-06655fee) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`tsum_enorm_slice_le`](../../../Weil/MixedModel/ZeroTerm.lean/23-tsum_enorm_slice_le.md#frag-0c7a164b) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`exists_isCompact_of_bounded_frame`](../../Reduction/DefiniteClassSums.lean/03-exists_isCompact_of_bounded_frame.md#frag-bbc1a73a) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
+- [`exists_isBoundedDualBasis`](../../Reduction/FiniteVolume.lean/10-exists_isBoundedDualBasis.md#frag-1714416e) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 <!-- /frag:links -->
 
 <a id="frag-7626c85c"></a>

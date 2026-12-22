@@ -39,26 +39,26 @@ content_hash: c2104e3c0f34
 - [`parabolic`](08-BesselIndex.level-and-6-more.md#frag-78670901)
 
 **Used by:**
-- [`Lift.mul`](../../../LocalGL/Shintani/CosetDescent.lean/17-Lift.mul.md#frag-1d955843) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
-- [`DescendsTo.induceClassFn_parabolic`](../../../LocalGL/Shintani/CosetDescent.lean/15-DescendsTo.induceClassFn_parabolic.md#frag-4360b538) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
-- [`HasParahoricType`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/09-HasParahoricType.md#frag-46f2e918) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
-- [`hasTwistParahoricType_levelSpace`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/15-hasTwistParahoricType_levelSpace.md#frag-51e295e5) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`surjective_reindexGL_comp_blockHom_zero`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/11-surjective_reindexGL_comp_blockHom_zero.md#frag-57d336e3) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
-- [`sum_evalGL_prod_eq_zero_iff`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/02-sum_evalGL_prod_eq_zero_iff.md#frag-5fb9cb9f) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
-- [`lastLevelChar`](../../../../New/UpperBound/Objects/RowChain.lean/20-lastLevelChar.md#frag-80caf2d0) · `src/New/UpperBound/Objects/RowChain.lean`
-- [`New.exists_reindexGL_apply_eq_smul_of_finsum_ne_zero`](../../../LocalGL/Iwahori/SortedExponents.lean/22-New.exists_reindexGL_apply_eq_smul_of_finsum_ne_zero.md#frag-863413de) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`classInner_evalGL_prod`](../../../LocalGL/Green/HallAlgebra.lean/44-classInner_evalGL_prod.md#frag-8913fbf0) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
-- [`New.apply_eq_prod_smul_of_valuation_lt_one`](../../../LocalGL/Iwahori/SortedExponents.lean/26-New.apply_eq_prod_smul_of_valuation_lt_one.md#frag-991ee80e) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`New.reindexGL_apply_eq_prod_smul_of_blockTriangular`](../../../LocalGL/Iwahori/SortedExponents.lean/24-New.reindexGL_apply_eq_prod_smul_of_blockTriangular.md#frag-9c6da483) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`kTypeChar_diagTorusK_eq_trace_schur`](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/32-kTypeChar_diagTorusK_eq_trace_schur.md#frag-a6012c8a) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`HasParahoricType`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/09-HasParahoricType.md#frag-46f2e918) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`surjective_reindexGL_comp_blockHom_zero`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/11-surjective_reindexGL_comp_blockHom_zero.md#frag-57d336e3) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
 - [`HasParahoricType.hasProductLabel`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/13-HasParahoricType.hasProductLabel.md#frag-f724eb0f) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`classInner_evalGL_prod`](../../../LocalGL/Green/HallAlgebra.lean/44-classInner_evalGL_prod.md#frag-8913fbf0) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`New.exists_reindexGL_apply_eq_smul_of_finsum_ne_zero`](../../../LocalGL/Iwahori/SortedExponents.lean/22-New.exists_reindexGL_apply_eq_smul_of_finsum_ne_zero.md#frag-a8181127) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`New.reindexGL_apply_eq_prod_smul_of_blockTriangular`](../../../LocalGL/Iwahori/SortedExponents.lean/24-New.reindexGL_apply_eq_prod_smul_of_blockTriangular.md#frag-9c6da483) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`New.apply_eq_prod_smul_of_valuation_lt_one`](../../../LocalGL/Iwahori/SortedExponents.lean/26-New.apply_eq_prod_smul_of_valuation_lt_one.md#frag-991ee80e) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`DescendsTo.induceClassFn_parabolic`](../../../LocalGL/Shintani/CosetDescent.lean/15-DescendsTo.induceClassFn_parabolic.md#frag-4360b538) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`Lift.mul`](../../../LocalGL/Shintani/CosetDescent.lean/17-Lift.mul.md#frag-1d955843) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`sum_evalGL_prod_eq_zero_iff`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/02-sum_evalGL_prod_eq_zero_iff.md#frag-5fb9cb9f) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`hasTwistParahoricType_levelSpace`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/15-hasTwistParahoricType_levelSpace.md#frag-51e295e5) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`lastLevelChar`](../../../../New/UpperBound/Objects/RowChain.lean/20-lastLevelChar.md#frag-80caf2d0) · `src/New/UpperBound/Objects/RowChain.lean`
 <!-- /frag:links -->
 
 <a id="frag-8b60c436"></a>
 ## 1 · `blockHom` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=73ec590b8027 noted=73ec590b8027 -->

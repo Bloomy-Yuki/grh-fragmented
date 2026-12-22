@@ -40,23 +40,23 @@ content_hash: fbba97c9d25e
 - [`cyclotomicCharMod_eq_of_isPrimitiveRoot`](07-cyclotomicCharMod_eq_of_isPrimitiveRoot.md#frag-2bd03887)
 
 **Used by:**
-- [`reductionKer`](../../../../New/Congruences/Selmer/Count.lean/03-reductionModule-and-1-more.md#frag-14ac57e7) · `src/New/Congruences/Selmer/Count.lean`
-- [`exists_isFrob_notMem`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/18-exists_isFrob_notMem.md#frag-1d948bde) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`New.Selmer.exists_isAuxPrimeDataAt`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/10-New.Selmer.exists_isAuxPrimeDataAt.md#frag-32714a6c) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`artin_reciprocity_cyclotomic`](../../Global/ArtinReciprocity.lean/05-artin_reciprocity_cyclotomic.md#frag-5a5079a4) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`finite_cocycles_unramified_outside`](../../GreenbergWiles/SelmerLevels.lean/08-finite_cocycles_unramified_outside.md#frag-cc5cbe23) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`valuation_smul_div_sub_lt_one`](../../Local/ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-f1528acf) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`exists_isFrob_notMem`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/18-exists_isFrob_notMem.md#frag-1d948bde) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`cyclotomicKerPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/16-cyclotomicKerPlus.md#frag-df404b76) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`New.Selmer.TriangleEntry.exists_mayFollow`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/15-New.Selmer.TriangleEntry.exists_mayFollow.md#frag-f94c3e37) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 - [`New.Selmer.TriangleEntry.nonempty`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/16-New.Selmer.TriangleEntry.nonempty.md#frag-706a562b) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 - [`exists_normal_fixer_index_coprime`](../../../../New/Congruences/Lifting/TameCharts.lean/10-exists_normal_fixer_index_coprime.md#frag-8fc06dea) · `src/New/Congruences/Lifting/TameCharts.lean`
-- [`finite_cocycles_unramified_outside`](../../GreenbergWiles/SelmerLevels.lean/08-finite_cocycles_unramified_outside.md#frag-cc5cbe23) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
-- [`cyclotomicKerPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/16-cyclotomicKerPlus.md#frag-df404b76) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
-- [`valuation_smul_div_sub_lt_one`](../../Local/ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-f1528acf) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`New.Selmer.TriangleEntry.exists_mayFollow`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/15-New.Selmer.TriangleEntry.exists_mayFollow.md#frag-f94c3e37) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`New.Selmer.exists_isAuxPrimeDataAt`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/10-New.Selmer.exists_isAuxPrimeDataAt.md#frag-32714a6c) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`reductionKer`](../../../../New/Congruences/Selmer/Count.lean/03-reductionModule-and-1-more.md#frag-14ac57e7) · `src/New/Congruences/Selmer/Count.lean`
 <!-- /frag:links -->
 
 <a id="frag-406d6e8a"></a>
 ## 1 · `isOpen_ker_cyclotomicCharMod` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9484f970c02a noted=9484f970c02a -->

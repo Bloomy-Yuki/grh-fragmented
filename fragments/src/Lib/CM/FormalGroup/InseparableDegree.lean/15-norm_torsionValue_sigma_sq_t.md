@@ -52,7 +52,7 @@ content_hash: 814bf18cca3a
 ## 1 · `norm_torsionValue_sigma_sq_t` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=75e614c7c090 noted=75e614c7c090 -->

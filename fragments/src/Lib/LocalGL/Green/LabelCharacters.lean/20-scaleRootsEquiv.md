@@ -39,8 +39,8 @@ content_hash: 6b46db3c5cba
 - [`IsFaithfulMulChar`](../TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-ee8496a1) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 
 **Used by:**
-- [`evalGL_labelChar_mul_det`](23-evalGL_labelChar_mul_det.md#frag-b23176d0)
 - [`IsLabel.scaleRoots`](21-IsLabel.scaleRoots.md#frag-ce36956b)
+- [`evalGL_labelChar_mul_det`](23-evalGL_labelChar_mul_det.md#frag-b23176d0)
 - [`IsPrimitivePolynomial.scaleRoots`](../../../../New/UpperBound/Objects/LabelsAndIndexTypes.lean/04-IsPrimitivePolynomial.scaleRoots.md#frag-f9fbe6a7) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 <!-- /frag:links -->
 
@@ -48,7 +48,7 @@ content_hash: 6b46db3c5cba
 ## 1 · `scaleRootsEquiv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=296ec976f45e noted=296ec976f45e -->

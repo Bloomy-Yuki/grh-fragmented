@@ -53,8 +53,8 @@ content_hash: 396164af1593
 - [`hodgeFil_anti`, `mul_mem_hodgeFil`](../../TateSen.lean/12-mem_hodgeFil-and-3-more.md#frag-f3cdb36c) · `src/Lib/PadicHodge/TateSen.lean`
 
 **Used by:**
-- [`exists_map_eq_pow_smul`](../../Kisin/PeriodMatrixBasis.lean/35-exists_map_eq_pow_smul.md#frag-5a26e113) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`Bmax.exists_padic_eq_of_frobEnd_fixed`](03-Bmax.exists_padic_eq_of_frobEnd_fixed.md#frag-767ddb96)
+- [`exists_map_eq_pow_smul`](../../Kisin/PeriodMatrixBasis.lean/35-exists_map_eq_pow_smul.md#frag-5a26e113) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 <!-- /frag:links -->
 
 <a id="frag-3fc350e2"></a>

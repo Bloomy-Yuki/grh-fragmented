@@ -50,7 +50,7 @@ content_hash: 5c9e44968197
 ## 1 · `IsInertiaSpectrum.of_conjPlace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4b77bc3c58bf noted=4b77bc3c58bf -->

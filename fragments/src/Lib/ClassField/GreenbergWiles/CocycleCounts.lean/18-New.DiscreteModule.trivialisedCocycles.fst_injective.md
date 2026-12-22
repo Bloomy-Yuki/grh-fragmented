@@ -48,7 +48,7 @@ content_hash: 13079d2c180e
 ## 1 · `New.DiscreteModule.trivialisedCocycles.fst_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9139b5ed0df3 noted=9139b5ed0df3 -->

@@ -44,15 +44,15 @@ content_hash: c4cf864ff31a
 - [`IsLocalGalois.isLocalExtension`](18-IsLocalGalois.isLocalExtension.md#frag-b03f5c03)
 
 **Used by:**
+- [`mem_zmultiples_of_index_prime`](../../Local/InvariantMap.lean/03-mem_zmultiples_of_index_prime.md#frag-c157bd40) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`mem_zmultiples_of_resH2_eq_zero`](../../Local/InvariantMap.lean/04-mem_zmultiples_of_resH2_eq_zero.md#frag-11df70eb) · `src/Lib/ClassField/Local/InvariantMap.lean`
-- [`exists_isFrob_and_dense`](../../../PadicHodge/Characters.lean/28-exists_isFrob_and_dense.md#frag-121703a3) · `src/Lib/PadicHodge/Characters.lean`
-- [`exists_kummerChart`](../../../PadicHodge/Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-22e0d18c) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
-- [`DiscreteModule.local_duality_card_dvd`](../../LocalDuality/DualityInequality.lean/08-DiscreteModule.local_duality_card_dvd.md#frag-680ee79e) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`finite_Z1`](../../LocalDuality/KummerFiniteness.lean/10-finite_Z1.md#frag-8edb00de) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
+- [`_root_.New.Cohomology.resH2_classOfInvariant`](../../Local/InvariantMap.lean/09-_root_.New.Cohomology.resH2_classOfInvariant.md#frag-c918dd2f) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`exists_resH2_classOfInvariant_eq`](../../Local/InvariantMap.lean/12-exists_resH2_classOfInvariant_eq.md#frag-90d9eec1) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`Period.card_quotient_span_localFieldOf`](../../LocalDuality/CrystallineDuality.lean/31-Period.card_quotient_span_localFieldOf.md#frag-b1fe21a4) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`mem_zmultiples_of_index_prime`](../../Local/InvariantMap.lean/03-mem_zmultiples_of_index_prime.md#frag-c157bd40) · `src/Lib/ClassField/Local/InvariantMap.lean`
-- [`_root_.New.Cohomology.resH2_classOfInvariant`](../../Local/InvariantMap.lean/09-_root_.New.Cohomology.resH2_classOfInvariant.md#frag-c918dd2f) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`DiscreteModule.local_duality_card_dvd`](../../LocalDuality/DualityInequality.lean/08-DiscreteModule.local_duality_card_dvd.md#frag-680ee79e) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`finite_Z1`](../../LocalDuality/KummerFiniteness.lean/10-finite_Z1.md#frag-8edb00de) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
+- [`exists_isFrob_and_dense`](../../../PadicHodge/Characters.lean/28-exists_isFrob_and_dense.md#frag-121703a3) · `src/Lib/PadicHodge/Characters.lean`
+- [`exists_kummerChart`](../../../PadicHodge/Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-22e0d18c) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`IsLocalGalois.exists_ordRat_eq_intCast`](20-IsLocalGalois.exists_ordRat_eq_intCast.md#frag-2cfac979)
 <!-- /frag:links -->
 

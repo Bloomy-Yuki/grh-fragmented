@@ -40,14 +40,17 @@ content_hash: 8193c78d3391
 - [`dominantTorus`](08-blockParahoric-and-1-more.md#frag-2a01c98a)
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`proIwahori`](10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df)
+- [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`map_compactMean_of_factor`](../../../Adelic/Hecke/ClassSums.lean/36-map_compactMean_of_factor.md#frag-249a9496) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`compactMean_apply`](../../../Adelic/Hecke/ClassSums.lean/34-map_compactMean-and-2-more.md#frag-1e12cb27) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`unitriangular`](../../../General/Groups/BesselGroups.lean/11-unitriangular.md#frag-1d4775f4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`exists_unipotent_conj_mem_proIwahori`](24-exists_unipotent_conj_mem_proIwahori.md#frag-f318bebe)
 - [`conj_unitriangular_mem_proIwahori`](25-conj_unitriangular_mem_proIwahori.md#frag-7ccadd5b)
 
 **Used by:**
-- [`IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero`](../SortedExponents.lean/12-IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero.md#frag-0b06da3d) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`heckeFun_iwahoriDoubleCoset_mul`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/22-heckeFun_iwahoriDoubleCoset_mul.md#frag-b2a605ca) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero`](../SortedExponents.lean/12-IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero.md#frag-0b06da3d) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`IsExponent.exists_sorted`](../SortedExponents.lean/15-IsExponent.exists_sorted.md#frag-d8783dd4) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 <!-- /frag:links -->
 
@@ -71,7 +74,7 @@ lemma compactMean_diagGL_compactMean_diagGL (ht : t ∈ dominantTorus) (ht' : t'
     compactMean ρ.ρ proIwahori (ρ (diagGL t) (compactMean ρ.ρ proIwahori (ρ (diagGL t') x))) =
       compactMean ρ.ρ proIwahori (ρ (diagGL (t * t')) x) := by
 ```
-<sub>`frag:ae55ba2b` · L531–540 · uses [`dominantTorus`](08-blockParahoric-and-1-more.md#frag-2a01c98a), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88)</sub>
+<sub>`frag:ae55ba2b` · L531–540 · uses [`dominantTorus`](08-blockParahoric-and-1-more.md#frag-2a01c98a), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +106,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨u, conj_unitriangular_mem_proIwahori ht hu, ?_⟩
   simpa [Representation.inv_apply_eq_iff] using hx_fix
 ```
-<sub>`frag:afd210da` · L542–553 · uses [`unitriangular`](../../../General/Groups/BesselGroups.lean/11-unitriangular.md#frag-1d4775f4), [`proIwahori`](10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`exists_unipotent_conj_mem_proIwahori`](24-exists_unipotent_conj_mem_proIwahori.md#frag-f318bebe), [`conj_unitriangular_mem_proIwahori`](25-conj_unitriangular_mem_proIwahori.md#frag-7ccadd5b)</sub>
+<sub>`frag:afd210da` · L542–553 · uses [`map_compactMean_of_factor`](../../../Adelic/Hecke/ClassSums.lean/36-map_compactMean_of_factor.md#frag-249a9496), [`compactMean_apply`](../../../Adelic/Hecke/ClassSums.lean/34-map_compactMean-and-2-more.md#frag-1e12cb27), [`unitriangular`](../../../General/Groups/BesselGroups.lean/11-unitriangular.md#frag-1d4775f4), [`proIwahori`](10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`exists_unipotent_conj_mem_proIwahori`](24-exists_unipotent_conj_mem_proIwahori.md#frag-f318bebe), [`conj_unitriangular_mem_proIwahori`](25-conj_unitriangular_mem_proIwahori.md#frag-7ccadd5b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,15 +40,15 @@ content_hash: 4cf9b157915d
 
 **Used by:**
 - [`measureReal_eq_inv_stdLevelIndex`](../../Reduction/DefiniteClassSums.lean/08-measureReal_eq_inv_stdLevelIndex-and-1-more.md#frag-4312606b) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
-- [`integral_indicator_smul_quotient`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/10-integral_indicator_smul_quotient.md#frag-44893a3b) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
 - [`IsSharp.integral_ite_eq_mass`](../../../SiegelWeil/RallisInner/SharpData.lean/04-IsSharp.integral_ite_eq_mass.md#frag-b908f8f3) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`integral_indicator_smul_quotient`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/10-integral_indicator_smul_quotient.md#frag-44893a3b) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
 <!-- /frag:links -->
 
 <a id="frag-c2415315"></a>
 ## 1 · `measure_inter_eq_inv_relIndex` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=978ac9cdabe7 noted=978ac9cdabe7 -->

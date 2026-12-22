@@ -44,17 +44,17 @@ content_hash: e924bf6be42d
 - [`gridBlockEquiv`](04-gridNumber-and-1-more.md#frag-7aae2ec4)
 
 **Used by:**
-- [`boxes_lastPathColumns_le_natB_mul`](../../../Determinant/AuxiliaryForms/LastPath.lean/23-boxes_lastPathColumns_le_natB_mul.md#frag-528f1bf7) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`New.Data.exists_eq_zero_of_orthogonal_gridLevelForms`](../../../Determinant/AuxiliaryForms/DeepLevelVanishing.lean/20-New.Data.exists_eq_zero_of_orthogonal_gridLevelForms.md#frag-698bc3f9) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`abs_paramW_le`](../../../Spanning/Bessel/FillingData.lean/09-abs_paramW_le.md#frag-b9313b8e) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`natAbs_lastPathDetExp_le`](../../../Determinant/AuxiliaryForms/LastPath.lean/22-card_lastPathIndex_le-and-1-more.md#frag-bcd070f3) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`boxes_lastPathColumns_le_natB_mul`](../../../Determinant/AuxiliaryForms/LastPath.lean/23-boxes_lastPathColumns_le_natB_mul.md#frag-528f1bf7) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`abs_paramW_le`](../../../Spanning/Bessel/FillingData.lean/09-abs_paramW_le.md#frag-b9313b8e) · `src/New/Spanning/Bessel/FillingData.lean`
 <!-- /frag:links -->
 
 <a id="frag-c25e4133"></a>
 ## 1 · `abs_gridParam_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=405b878ea60e noted=405b878ea60e -->

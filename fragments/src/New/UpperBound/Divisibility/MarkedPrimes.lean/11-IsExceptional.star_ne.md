@@ -46,8 +46,8 @@ content_hash: 74b5f60fdb33
 - [`IsExceptional.m_dvd_orderOf`](09-IsExceptional.m_dvd_orderOf.md#frag-7ed5d163)
 
 **Used by:**
-- [`IsExceptional.hasExceptionalOrbits`](16-IsExceptional.hasExceptionalOrbits.md#frag-422780e4)
 - [`exists_isFullMark`](13-exists_isFullMark.md#frag-51598e38)
+- [`IsExceptional.hasExceptionalOrbits`](16-IsExceptional.hasExceptionalOrbits.md#frag-422780e4)
 <!-- /frag:links -->
 
 <a id="frag-8f7b3f36"></a>

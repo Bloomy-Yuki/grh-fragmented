@@ -47,7 +47,7 @@ content_hash: 09c8a80da1f9
 ## 1 · `rowSubst_permMatrix_minor` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3e23d24485a6 noted=3e23d24485a6 -->

@@ -53,14 +53,14 @@ content_hash: f08003e2fa59
 - [`map_mulMu`](../GenericFibre.lean/31-map_mulMu.md#frag-d989e4ea) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 
 **Used by:**
-- [`PairH.map`](17-PairH.map.md#frag-4f4f19f5)
-- [`toSqZero`, `toGeneric`](09-toSqZero-and-4-more.md#frag-55a14bf8)
-- [`IsChartCovered.pairRestrictBijective`](37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a)
 - [`pull_mk₀_comp_contractionPow_one_eq_pull_extClass_oneSubMu`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/06-pull_mk0_comp_contractionPow_one_eq_pull_extClass_oneSubMu.md#frag-a5e7d597) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`hodgeTateMap_map`](20-hodgeTateMap_map.md#frag-c7b36a58)
-- [`PairH`](15-PairH.md#frag-da28c46b)
 - [`hodgeTateMap_galois_twist`](../GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-e64c1fe3) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`toSqZero`, `toGeneric`](09-toSqZero-and-4-more.md#frag-55a14bf8)
+- [`PairH`](15-PairH.md#frag-da28c46b)
+- [`PairH.map`](17-PairH.map.md#frag-4f4f19f5)
 - [`restrictToPairs_map`](19-restrictToPairs_map.md#frag-edbd32cb)
+- [`hodgeTateMap_map`](20-hodgeTateMap_map.md#frag-c7b36a58)
+- [`IsChartCovered.pairRestrictBijective`](37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a)
 <!-- /frag:links -->
 
 <a id="frag-af9701b0"></a>

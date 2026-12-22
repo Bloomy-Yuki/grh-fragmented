@@ -44,25 +44,25 @@ content_hash: 4a23455feb14
 - [`phiInvToBdR_mem_valueField`](../KummerChartDeRham.lean/18-phiInvToBdR_mem_valueField-and-1-more.md#frag-840a2620) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 
 **Used by:**
-- [`JumpLattice.exists_taylor_expansion_of_mem_stdOrdersPart`](../../../../New/Congruences/Lifting/LongGap.lean/10-JumpLattice.exists_taylor_expansion_of_mem_stdOrdersPart.md#frag-01ee71d9) · `src/New/Congruences/Lifting/LongGap.lean`
-- [`letterProj_mem_stdOrdersPart`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/19-letterProj_mem_stdOrdersPart.md#frag-0eb1b0ac) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`sum_map_smul_eq_zero_of_sum_smul_eq_zero`](../FrameTheorem.lean/21-sum_map_smul_eq_zero_of_sum_smul_eq_zero.md#frag-18287325) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`span_phi_pow_smul_n_eq_valueFieldPoints`](../FrameTheorem.lean/26-span_phi_pow_smul_n_eq_valueFieldPoints.md#frag-19c4b14a) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`kisinLoc`, `kisinModule`](13-kisinModule-and-9-more.md#frag-4f2a9c77)
-- [`sum_map_smul_eq_zero_of_mem_valueFieldPoints`](../../../../New/Congruences/Lifting/ExponentLattices.lean/42-sum_map_smul_eq_zero_of_mem_valueFieldPoints-and-2-more.md#frag-656a1477) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`valueFieldPoints_frobKisinAinf_eq_span`](../FrameTheorem.lean/36-valueFieldPoints_frobKisinAinf_eq_span.md#frag-7d56a808) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`phi_pow_smul_n_mem_valueFieldPoints`](../FrameTheorem.lean/18-phi_pow_smul_n_mem_valueFieldPoints.md#frag-80823952) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`mem_stdOrdersPart_iff`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/15-mem_stdOrdersPart_iff.md#frag-94508d0d) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`sum_map_smul_eq_zero_of_sum_smul_eq_zero`](../FrameTheorem.lean/21-sum_map_smul_eq_zero_of_sum_smul_eq_zero.md#frag-18287325) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`span_phi_pow_smul_n_eq_valueFieldPoints`](../FrameTheorem.lean/26-span_phi_pow_smul_n_eq_valueFieldPoints.md#frag-defd8f39) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`pow_smul_mem_span_of_mem_valueFieldPoints`](../FrameTheorem.lean/28-pow_smul_mem_span_of_mem_valueFieldPoints.md#frag-bcb686df) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`JumpLattice.letterProj_mem_constantsModE`](../../../../New/Congruences/Lifting/LongGap.lean/08-JumpLattice.letterProj_mem_constantsModE.md#frag-d6fc675f) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`FrameProperties`](../FrameTheorem.lean/33-FrameProperties.md#frag-e3f8324f) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`valueFieldPoints_frobKisinAinf_eq_span`](../FrameTheorem.lean/36-valueFieldPoints_frobKisinAinf_eq_span.md#frag-7d56a808) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`kisinModule`, `kisinLoc`](13-kisinModule-and-9-more.md#frag-ae7954d1)
+- [`sum_map_smul_eq_zero_of_mem_valueFieldPoints`](../../../../New/Congruences/Lifting/ExponentLattices.lean/42-sum_map_smul_eq_zero_of_mem_valueFieldPoints-and-2-more.md#frag-656a1477) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`mem_stdOrdersPart_iff`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/15-mem_stdOrdersPart_iff.md#frag-94508d0d) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`letterProj_mem_stdOrdersPart`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/19-letterProj_mem_stdOrdersPart.md#frag-0eb1b0ac) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`JumpLattice.letterProj_mem_constantsModE`](../../../../New/Congruences/Lifting/LongGap.lean/08-JumpLattice.letterProj_mem_constantsModE.md#frag-d6fc675f) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`JumpLattice.exists_taylor_expansion_of_mem_stdOrdersPart`](../../../../New/Congruences/Lifting/LongGap.lean/10-JumpLattice.exists_taylor_expansion_of_mem_stdOrdersPart.md#frag-01ee71d9) · `src/New/Congruences/Lifting/LongGap.lean`
 <!-- /frag:links -->
 
 <a id="frag-ee0a8f78"></a>
 ## 1 · `valueFieldPoints` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9ba4d75fc91e noted=9ba4d75fc91e -->

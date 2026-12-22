@@ -44,16 +44,16 @@ content_hash: eb4b36a5c32c
 - [`gaussVal_prod_X_sub_C`](17-gaussVal_prod_X_sub_C.md#frag-2577575a)
 
 **Used by:**
+- [`ellVal_eval_add_card_mul`](../../../../New/Congruences/Selmer/RootsOfUnity.lean/11-ellVal_eval_add_card_mul.md#frag-447bd2ea) · `src/New/Congruences/Selmer/RootsOfUnity.lean`
 - [`sum_card_rootsOfValuation_mul_le`](../../../../New/Congruences/Selmer/RootsOfUnity.lean/13-sum_card_rootsOfValuation_mul_le.md#frag-1792321d) · `src/New/Congruences/Selmer/RootsOfUnity.lean`
 - [`sum_min_ellVal_sub_le`](../../../../New/Congruences/Selmer/RootsOfUnity.lean/15-sum_min_ellVal_sub_le.md#frag-19875238) · `src/New/Congruences/Selmer/RootsOfUnity.lean`
-- [`ellVal_eval_add_card_mul`](../../../../New/Congruences/Selmer/RootsOfUnity.lean/11-ellVal_eval_add_card_mul.md#frag-447bd2ea) · `src/New/Congruences/Selmer/RootsOfUnity.lean`
 <!-- /frag:links -->
 
 <a id="frag-f532f404"></a>
 ## 1 · `gaussVal_eq_add_sum_roots` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d395ecb57150 noted=d395ecb57150 -->

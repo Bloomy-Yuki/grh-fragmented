@@ -51,8 +51,8 @@ content_hash: e8418d466934
 
 **Used by:**
 - [`exists_rat_approx_unipotentChar_eq`](47-exists_rat_approx_unipotentChar_eq.md#frag-0a3257f9)
-- [`exists_ratBessel_mul_mem_coset`](../SeriesPeriod.lean/20-exists_ratBessel_mul_mem_coset.md#frag-acaeea7c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`exists_besselS_mem_termsOver`](49-exists_besselS_mem_termsOver.md#frag-f9a44890)
+- [`exists_ratBessel_mul_mem_coset`](../SeriesPeriod.lean/20-exists_ratBessel_mul_mem_coset.md#frag-acaeea7c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-f80514d1"></a>

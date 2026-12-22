@@ -51,7 +51,7 @@ content_hash: 8abfdb3d935c
 ## 1 · `IsHeckeStableMatching` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=36728fbdc7d9 noted=36728fbdc7d9 -->

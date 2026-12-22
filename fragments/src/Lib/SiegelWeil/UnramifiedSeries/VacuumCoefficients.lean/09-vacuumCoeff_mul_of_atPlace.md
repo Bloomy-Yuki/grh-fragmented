@@ -53,7 +53,7 @@ content_hash: 54c4817bc0d8
 ## 1 · `vacuumCoeff_mul_of_atPlace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc12ad4a122b noted=bc12ad4a122b -->

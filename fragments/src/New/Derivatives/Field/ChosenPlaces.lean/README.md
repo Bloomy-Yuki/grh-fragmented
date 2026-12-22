@@ -34,7 +34,7 @@
 | 22 | [`rootDisc_mem_Icc`](22-rootDisc_mem_Icc.md) | lemma | 474–488 | — | — | ⬜ | *not described yet* |
 | 23 | [`hasLogBound_rootDisc`](23-hasLogBound_rootDisc.md) | instance | 491–499 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Magnitudes.lean](../../../Reduction/Data/Magnitudes.lean/README.md)
+**Uses files:** [`src/New/Reduction/Data/Magnitudes.lean`](../../../Reduction/Data/Magnitudes.lean/README.md)
 
-**Used by files:** [ShortVectors.lean](../../Vacuum/ShortVectors.lean/README.md) · [LevelAndTwists.lean](../../../Reduction/Data/LevelAndTwists.lean/README.md)
+**Used by files:** [`src/New/Derivatives/Vacuum/ShortVectors.lean`](../../Vacuum/ShortVectors.lean/README.md) · [`src/New/Reduction/Data/LevelAndTwists.lean`](../../../Reduction/Data/LevelAndTwists.lean/README.md)
 <!-- /frag:index -->

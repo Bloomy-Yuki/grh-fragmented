@@ -41,8 +41,8 @@ content_hash: 42da07fca57c
 - [`lattice_le_iff`](08-lattice_le_iff.md#frag-16c234d0)
 
 **Used by:**
-- [`exists_lattice_inclXFin_mul_eq`](20-exists_lattice_inclXFin_mul_eq.md#frag-75d2e22f)
 - [`exists_finite_representatives`](../LatticeBounds.lean/10-exists_finite_representatives.md#frag-c553b94e) · `src/Lib/Weil/Periods/LatticeBounds.lean`
+- [`exists_lattice_inclXFin_mul_eq`](20-exists_lattice_inclXFin_mul_eq.md#frag-75d2e22f)
 - [`SpansLattice.hasBoundedOrbit_zero`](../../../../New/UpperBound/Seesaw/Sandwich.lean/12-SpansLattice.hasBoundedOrbit_zero.md#frag-f803030e) · `src/New/UpperBound/Seesaw/Sandwich.lean`
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 42da07fca57c
 ## 1 · `lattice_eq_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=37eca4ffab31 noted=37eca4ffab31 -->

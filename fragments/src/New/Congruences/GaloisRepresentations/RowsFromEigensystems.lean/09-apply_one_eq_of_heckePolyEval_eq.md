@@ -55,7 +55,7 @@ content_hash: ff6bc18b7159
 ## 1 · `apply_one_eq_of_heckePolyEval_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=72c8b71ae4f5 noted=72c8b71ae4f5 -->

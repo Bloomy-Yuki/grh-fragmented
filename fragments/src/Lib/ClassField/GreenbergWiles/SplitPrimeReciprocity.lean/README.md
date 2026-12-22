@@ -42,7 +42,7 @@
 | 30 | [`IsLargeLevel.SplitPlaces.exists_powerResidueSymbols`](30-IsLargeLevel.SplitPlaces.exists_powerResidueSymbols.md) | theorem | 912–951 | — | — | ⬜ | *not described yet* |
 | 31 | [`IsLargeLevel.SplitPlaces.power_residue_reciprocity`](31-IsLargeLevel.SplitPlaces.power_residue_reciprocity.md) | lemma | 954–988 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SelmerLevels.lean](../SelmerLevels.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`](../SelmerLevels.lean/README.md)
 
-**Used by files:** [CocycleCounts.lean](../CocycleCounts.lean/README.md) · [SelmerRelations.lean](../SelmerRelations.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`](../CocycleCounts.lean/README.md) · [`src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`](../SelmerRelations.lean/README.md)
 <!-- /frag:index -->

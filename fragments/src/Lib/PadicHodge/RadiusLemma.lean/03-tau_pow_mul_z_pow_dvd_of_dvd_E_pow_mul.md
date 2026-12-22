@@ -48,7 +48,7 @@ content_hash: 26e1741c8611
 - [`theta_z_ne_zero`](../Kisin/Bicommutant.lean/05-theta_z_dvd_p-and-1-more.md#frag-702de7d1) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 
 **Used by:**
-- [`tau_pow_dvd_of_dvd_E_pow_mul`, `tau_mul_z_pow_dvd_of_dvd_E_pow_mul`](04-tau_mul_z_pow_dvd_of_dvd_E_pow_mul-and-1-more.md#frag-17fa2034)
+- [`tau_mul_z_pow_dvd_of_dvd_E_pow_mul`, `tau_pow_dvd_of_dvd_E_pow_mul`](04-tau_mul_z_pow_dvd_of_dvd_E_pow_mul-and-1-more.md#frag-c5a68da8)
 <!-- /frag:links -->
 
 <a id="frag-733e87b0"></a>

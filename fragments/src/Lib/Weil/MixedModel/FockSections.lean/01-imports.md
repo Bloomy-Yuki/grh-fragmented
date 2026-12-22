@@ -35,16 +35,16 @@ content_hash: 4505c21275e1
 <!-- frag:links -->
 **Source:** [`src/Lib/Weil/MixedModel/FockSections.lean` L2–53](../../../../../../src/Lib/Weil/MixedModel/FockSections.lean#L2-L53) · **File overview:** [FockSections.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Analysis/MeanValueAndTaylor.lean`](../../../General/Analysis/MeanValueAndTaylor.lean/README.md)
+- [`src/Lib/Weil/Fock/WeightedNorms.lean`](../../Fock/WeightedNorms.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-b2ae76e6"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=481e32247902 noted=481e32247902 -->
@@ -56,10 +56,7 @@ import Lib.Weil.Fock.WeightedNorms
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-ba4bfa1a"></a>

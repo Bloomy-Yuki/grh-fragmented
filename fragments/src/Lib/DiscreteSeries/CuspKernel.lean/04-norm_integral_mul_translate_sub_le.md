@@ -47,7 +47,7 @@ content_hash: 7086d03d71e3
 ## 1 · `norm_integral_mul_translate_sub_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e0d79f3df7f9 noted=e0d79f3df7f9 -->

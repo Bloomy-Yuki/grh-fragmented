@@ -39,8 +39,8 @@ content_hash: c5b1bbec307c
 
 **Used by:**
 - [`norm_map_stdClassSum_gramForm_le`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/19-norm_map_stdClassSum_gramForm_le.md#frag-2e036800) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`norm_dotProduct_mulVec_le_of_isDualPairing`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/06-norm_dotProduct_mulVec_le_of_isDualPairing.md#frag-53286b29) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`sqrt_weylNormSq_le_of_dual`](../../../General/LinearAlgebra/MatrixNormBounds.lean/05-sqrt_weylNormSq_le_of_dual.md#frag-b0e8be82) · `src/Lib/General/LinearAlgebra/MatrixNormBounds.lean`
+- [`norm_dotProduct_mulVec_le_of_isDualPairing`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/06-norm_dotProduct_mulVec_le_of_isDualPairing.md#frag-53286b29) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 <!-- /frag:links -->
 
 <a id="frag-697b6cb8"></a>

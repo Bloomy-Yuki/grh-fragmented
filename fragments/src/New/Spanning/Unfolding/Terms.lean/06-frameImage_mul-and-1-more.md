@@ -48,12 +48,12 @@ content_hash: ab063ad1f8f2
 - [`submatrix_mul_besselFrame`](../../../../Lib/Adelic/Witt/WittTheorem.lean/29-submatrix_mul_besselFrame.md#frag-a3234454) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`eq_one_of_mul_eq_mul_of_termDisc_ne_zero`](../../RemainingTerms/Size.lean/10-eq_one_of_mul_eq_mul_of_termDisc_ne_zero.md#frag-24531b73) · `src/New/Spanning/RemainingTerms/Size.lean`
-- [`col_frameMiddle_sub_mem`](../../RemainingTerms/SchurOrbit.lean/05-col_frameMiddle_sub_mem.md#frag-2923f866) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`HasCellRank.sharedVectors_mul_of_mem_besselU0`](../../RemainingTerms/FrameCount.lean/15-HasCellRank.sharedVectors_mul_of_mem_besselU0.md#frag-b40df456) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 - [`exists_frameImage_mul_eq_add_fromRows`](../../RemainingTerms/FrameCount.lean/29-exists_frameImage_mul_eq_add_fromRows.md#frag-52d107eb) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 - [`map_commonPart_le`](../../RemainingTerms/Gain.lean/24-map_commonPart_le.md#frag-5f371e8d) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`col_frameMiddle_sub_mem`](../../RemainingTerms/SchurOrbit.lean/05-col_frameMiddle_sub_mem.md#frag-2923f866) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`eq_one_of_mul_eq_mul_of_termDisc_ne_zero`](../../RemainingTerms/Size.lean/10-eq_one_of_mul_eq_mul_of_termDisc_ne_zero.md#frag-24531b73) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`frameImage_inv_mul_eq_iff`](07-frameImage_inv_mul_eq_iff.md#frag-7e36d545)
-- [`HasCellRank.sharedVectors_mul_of_mem_besselU0`](../../RemainingTerms/FrameCount.lean/15-HasCellRank.sharedVectors_mul_of_mem_besselU0.md#frag-b40df456) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 <!-- /frag:links -->
 
 <a id="frag-57f64cad"></a>

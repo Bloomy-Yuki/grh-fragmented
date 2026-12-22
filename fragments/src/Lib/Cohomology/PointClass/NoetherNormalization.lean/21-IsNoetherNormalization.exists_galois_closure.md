@@ -49,7 +49,7 @@ content_hash: e71886a483b1
 ## 1 · `IsNoetherNormalization.exists_galois_closure` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=79bc9dc91553 noted=79bc9dc91553 -->

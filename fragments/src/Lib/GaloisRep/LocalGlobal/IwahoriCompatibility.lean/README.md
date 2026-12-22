@@ -29,7 +29,7 @@
 | 17 | [`mul_sub_one_eq_smul_sub_one`](17-mul_sub_one_eq_smul_sub_one.md) | lemma | 639–687 | — | — | ⬜ | *not described yet* |
 | 18 | [`hecke_eq_frob_on_parahoricEigenspace`](18-hecke_eq_frob_on_parahoricEigenspace.md) | lemma | 690–765 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [IwahoriEigenforms.lean](../../BaseChange/IwahoriEigenforms.lean/README.md) · [AllRanks.lean](../../Main/AllRanks.lean/README.md) · [SortedExponents.lean](../../../LocalGL/Iwahori/SortedExponents.lean/README.md) · [SphericalExponents.lean](../../../LocalGL/Iwahori/SphericalExponents.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`](../../BaseChange/IwahoriEigenforms.lean/README.md) · [`src/Lib/GaloisRep/Main/AllRanks.lean`](../../Main/AllRanks.lean/README.md) · [`src/Lib/LocalGL/Iwahori/SortedExponents.lean`](../../../LocalGL/Iwahori/SortedExponents.lean/README.md) · [`src/Lib/LocalGL/Iwahori/SphericalExponents.lean`](../../../LocalGL/Iwahori/SphericalExponents.lean/README.md)
 
-**Used by files:** [LabelCompatibility.lean](../LabelCompatibility.lean/README.md) · [TiedTraces.lean](../../../../New/Congruences/FirstOrder/TiedTraces.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`](../LabelCompatibility.lean/README.md) · [`src/New/Congruences/FirstOrder/TiedTraces.lean`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/README.md)
 <!-- /frag:index -->

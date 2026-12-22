@@ -56,7 +56,7 @@ content_hash: a8c23fc73f91
 ## 1 · `_root_.New.AlgHeckeChar.avatar_frob` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=297b010c287a noted=297b010c287a -->

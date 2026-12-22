@@ -45,9 +45,9 @@ content_hash: 7591050a326b
 - [`skewCoords_I_smul_hermOfReal`](../GramCoordinates.lean/17-conjTranspose_hermOfReal-and-4-more.md#frag-54feabf0) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
 
 **Used by:**
+- [`LeGramFibre.le_haar`](../GramFibre.lean/04-LeGramFibre.le_haar.md#frag-f0e14a1e) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 - [`leGramFibre_haar`](../GramFibre.lean/05-leGramFibre_haar.md#frag-0ad44b78) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 - [`isProbabilityMeasure_haarU`](../TotalMass.lean/13-isProbabilityMeasure_haarU.md#frag-9948a363) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
-- [`LeGramFibre.le_haar`](../GramFibre.lean/04-LeGramFibre.le_haar.md#frag-f0e14a1e) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 <!-- /frag:links -->
 
 <a id="frag-e7346c7f"></a>

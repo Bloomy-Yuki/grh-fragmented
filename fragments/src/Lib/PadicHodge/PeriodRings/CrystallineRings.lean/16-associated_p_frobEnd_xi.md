@@ -47,10 +47,10 @@ content_hash: c7778aa80cf8
 - [`isUnit_of_dvd_sub`](../../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-ef06137c) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`Bmax.exists_frobEnd_sub_eq_and_coe_eq`](../DeRhamPeriods.lean/24-Bmax.exists_frobEnd_sub_eq_and_coe_eq.md#frag-347be1bb) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`exists_bicommutant_mul_phi_E_eq_one`](../../Kisin/Bicommutant.lean/25-exists_bicommutant_mul_phi_E_eq_one.md#frag-5e58bfd3) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
-- [`exists_tPeriod`](../DeRhamPeriods.lean/07-exists_tPeriod.md#frag-9fb4ef35) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`isUnit_smul_of_dvd_mu`](17-isUnit_smul_of_dvd_mu.md#frag-d4c86d15)
+- [`exists_tPeriod`](../DeRhamPeriods.lean/07-exists_tPeriod.md#frag-9fb4ef35) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
+- [`Bmax.exists_frobEnd_sub_eq_and_coe_eq`](../DeRhamPeriods.lean/24-Bmax.exists_frobEnd_sub_eq_and_coe_eq.md#frag-347be1bb) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 <!-- /frag:links -->
 
 <a id="frag-7539d2a6"></a>

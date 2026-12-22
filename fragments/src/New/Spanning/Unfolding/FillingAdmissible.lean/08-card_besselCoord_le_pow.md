@@ -48,7 +48,7 @@ content_hash: 09f5d5d89f60
 ## 1 · `card_besselCoord_le_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=307de27c69a8 noted=307de27c69a8 -->

@@ -39,21 +39,21 @@ content_hash: 645a777e8f72
 - [`exteriorMap`](../../../Cohomology/Hodge/Site.lean/02-exteriorMap.md#frag-df497ba8) · `src/Lib/Cohomology/Hodge/Site.lean`
 
 **Used by:**
-- [`contraction_one`](18-contraction_one.md#frag-22a0298a)
-- [`code`](../GaloisWeight.lean/06-HodgeTatePair.contractionPow_galTwist.md#frag-5c7c29c7) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`contraction_ι_mul`](20-contraction_-_mul.md#frag-77e74623)
 - [`pull_mk₀_comp_contractionPow_one_eq_pull_extClass_oneSubMu`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/06-pull_mk0_comp_contractionPow_one_eq_pull_extClass_oneSubMu.md#frag-a5e7d597) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`scaleModule_comp_contractionPow`](../Map.lean/14-scaleModule_comp_contractionPow.md#frag-b9e579d8) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`contraction_one`](18-contraction_one.md#frag-22a0298a)
+- [`contraction_ι_mul`](20-contraction_-_mul.md#frag-77e74623)
 - [`contraction_mul`](21-contraction_mul.md#frag-c3776bcf)
-- [`act_comp_contractionPow`](../Map.lean/13-act_comp_contractionPow.md#frag-f1da59bd) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [commands](../GaloisWeight.lean/06-HodgeTatePair.contractionPow_galTwist.md#frag-5c7c29c7) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
 - [`contractionCocycle`](../Map.lean/10-contractionCocycle.md#frag-fb36739c) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`act_comp_contractionPow`](../Map.lean/13-act_comp_contractionPow.md#frag-f1da59bd) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`scaleModule_comp_contractionPow`](../Map.lean/14-scaleModule_comp_contractionPow.md#frag-b9e579d8) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-781adf27"></a>
 ## 1 · `contraction` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=81df364ab898 noted=81df364ab898 -->

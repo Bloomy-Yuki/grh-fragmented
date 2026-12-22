@@ -39,26 +39,26 @@ content_hash: 65eb8aca2db4
 - [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`exists_norm_modKernel_sub_fockInner_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/12-exists_norm_modKernel_sub_fockInner_le.md#frag-2c50314b) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`norm_integral_mul_holMinorsPi_mul_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/26-norm_integral_mul_holMinorsPi_mul_le.md#frag-30821076) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`integral_norm_holMinorsPi_mul_pow_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/23-integral_norm_holMinorsPi_mul_pow_le.md#frag-51ec09b5) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`exists_choiceFn_approx`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/20-exists_choiceFn_approx.md#frag-572768f4) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`maxOpNorm_sum_one_le`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/04-paddedMinorProd_mem_supported-and-1-more.md#frag-5969cda8) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`integrable_mul_holMinorsPi`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/24-integrable_mul_holMinorsPi.md#frag-74b065f4) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`norm_pairHomInf_le_mul`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/06-norm_pairHomInf_le_mul.md#frag-84c17944) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`norm_apply_one_le_of_forall_isPeak`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/28-norm_apply_one_le_of_forall_isPeak.md#frag-89c4f475) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`integrable_holMinorsPi`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/25-integrable_holMinorsPi.md#frag-c32edafc) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`integrable_norm_holMinorsPi_mul_pow`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/20-integrable_norm_holMinorsPi_mul_pow.md#frag-c729cd3a) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 - [`exists_datum_norm_modKernel_sub_polyMatrixCoeff_le`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/03-exists_datum_norm_modKernel_sub_polyMatrixCoeff_le.md#frag-dbf6718a) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`norm_holMinorsPi_mul_pow_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/19-norm_holMinorsPi_mul_pow_le.md#frag-dfa71791) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`maxOpNorm_sum_one_le`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/04-paddedMinorProd_mem_supported-and-1-more.md#frag-5969cda8) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`exists_choiceFn_approx`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/20-exists_choiceFn_approx.md#frag-572768f4) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`norm_pairHomInf_le_mul`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/06-norm_pairHomInf_le_mul.md#frag-84c17944) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`exists_norm_modKernel_sub_fockInner_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/12-exists_norm_modKernel_sub_fockInner_le.md#frag-2c50314b) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 - [`one_le_maxOpNorm`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/13-one_le_maxOpNorm.md#frag-e963d8f4) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`norm_holMinorsPi_mul_pow_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/19-norm_holMinorsPi_mul_pow_le.md#frag-dfa71791) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`integrable_norm_holMinorsPi_mul_pow`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/20-integrable_norm_holMinorsPi_mul_pow.md#frag-c729cd3a) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`integral_norm_holMinorsPi_mul_pow_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/23-integral_norm_holMinorsPi_mul_pow_le.md#frag-e3cc09a6) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`integrable_mul_holMinorsPi`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/24-integrable_mul_holMinorsPi.md#frag-74b065f4) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`integrable_holMinorsPi`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/25-integrable_holMinorsPi.md#frag-c32edafc) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`norm_integral_mul_holMinorsPi_mul_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/26-norm_integral_mul_holMinorsPi_mul_le.md#frag-b08df489) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`norm_apply_one_le_of_forall_isPeak`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/28-norm_apply_one_le_of_forall_isPeak.md#frag-89c4f475) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-e345ea0c"></a>
 ## 1 · `maxOpNorm` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8de22c711008 noted=8de22c711008 -->

@@ -41,7 +41,7 @@ content_hash: 2e76bf9febfb
 - [`coe_div_mem_integer_of_mem_dominantTorus`](05-coe_div_mem_integer_of_mem_dominantTorus.md#frag-ed88e250)
 
 **Used by:**
-- [`existsUnique_inv_mul_mem_proIwahori`](07-existsUnique_inv_mul_mem_proIwahori.md#frag-5e366c27)
+- [`existsUnique_inv_mul_mem_proIwahori`](07-existsUnique_inv_mul_mem_proIwahori.md#frag-e805fce7)
 - [`heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul`](08-heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul.md#frag-8e7f7fb7)
 <!-- /frag:links -->
 

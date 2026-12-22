@@ -46,7 +46,7 @@ content_hash: 9d750e20669c
 ## 1 · `coe_unitSignEquiv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=adda05872d94 noted=adda05872d94 -->

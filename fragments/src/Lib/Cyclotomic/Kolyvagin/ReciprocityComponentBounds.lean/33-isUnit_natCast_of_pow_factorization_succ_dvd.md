@@ -46,7 +46,7 @@ content_hash: be41d8f2127c
 ## 1 · `isUnit_natCast_of_pow_factorization_succ_dvd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=857d7899ec60 noted=857d7899ec60 -->

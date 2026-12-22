@@ -52,9 +52,9 @@ content_hash: 0e6d50e12c51
 - [`places_twistModulus`](31-places_twistModulus.md#frag-9d1f8097)
 
 **Used by:**
-- [`isTameFor_twistedChiMPow`](33-isTameFor_twistedChiMPow.md#frag-13fcf867)
 - [`exists_mul_norm_sq_detPeriod_eq`](../../../Congruences/Selmer/ClassSums.lean/07-exists_mul_norm_sq_detPeriod_eq.md#frag-43c056fa) · `src/New/Congruences/Selmer/ClassSums.lean`
 - [`CriticalPair.isTameFor_mul`](../../../Determinant/Chain/Moduli.lean/22-CriticalPair.isTameFor_mul-and-1-more.md#frag-84d66c52) · `src/New/Determinant/Chain/Moduli.lean`
+- [`isTameFor_twistedChiMPow`](33-isTameFor_twistedChiMPow.md#frag-13fcf867)
 <!-- /frag:links -->
 
 <a id="frag-9cc94010"></a>

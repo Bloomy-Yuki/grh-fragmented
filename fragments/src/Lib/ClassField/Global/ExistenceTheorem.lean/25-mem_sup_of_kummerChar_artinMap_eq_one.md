@@ -60,8 +60,8 @@ content_hash: ba87b6675d38
 - [`eq_zero_of_forall_hom_eq_zero`](../../../General/Groups/ProfiniteCharacters.lean/06-exists_extend-and-1-more.md#frag-19128a6d) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 
 **Used by:**
-- [`QZChar.apply_eq_zero_of_artinMap_eq_one`](27-QZChar.apply_eq_zero_of_artinMap_eq_one.md#frag-1db86d3d)
 - [`exists_kummer_chars`](26-exists_kummer_chars.md#frag-f2b9f1a5)
+- [`QZChar.apply_eq_zero_of_artinMap_eq_one`](27-QZChar.apply_eq_zero_of_artinMap_eq_one.md#frag-1db86d3d)
 <!-- /frag:links -->
 
 <a id="frag-f7975d0e"></a>

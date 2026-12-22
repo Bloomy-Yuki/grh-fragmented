@@ -42,6 +42,7 @@ content_hash: 4d1d4b73600c
 - [`blockParahoric`, `dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`map_compactMean_of_factor`](../../../Adelic/Hecke/ClassSums.lean/36-map_compactMean_of_factor.md#frag-249a9496) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`IsExponent.apply_proIwahori`](14-IsExponent.apply_compactMean-and-1-more.md#frag-2ec1fc1a)
 - [`exists_iwasawa_bruhat`](../ParahoricStructure.lean/22-exists_iwasawa_bruhat.md#frag-e1057ac8) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
@@ -127,7 +128,7 @@ TODO(agent): one line saying what this block is.
     simpa [Representation.inv_apply_eq_iff] using hy ⟨_, h_conj⟩
   exact ⟨u, conj_unitriangular_mem_proIwahori hd ⟨hu, hu_iw⟩, h_fix⟩
 ```
-<sub>`frag:6b77eaaa` · L443–470 · uses [`IsExponent.apply_proIwahori`](14-IsExponent.apply_compactMean-and-1-more.md#frag-2ec1fc1a), [`exists_iwasawa_bruhat`](../ParahoricStructure.lean/22-exists_iwasawa_bruhat.md#frag-e1057ac8), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`diagGL_mul_permGL`](../ParahoricStructure.lean/03-permGL_mem_intGL-and-2-more.md#frag-d7ada328), [`conj_monomial_mem_blockParahoric`](05-conj_monomial_mem_blockParahoric.md#frag-0230fb96), [`mem_proIwahori_iff_blockParahoric`](02-mem_blockParahoric-and-1-more.md#frag-ba2b07e8) +1 more</sub>
+<sub>`frag:6b77eaaa` · L443–470 · uses [`map_compactMean_of_factor`](../../../Adelic/Hecke/ClassSums.lean/36-map_compactMean_of_factor.md#frag-249a9496), [`IsExponent.apply_proIwahori`](14-IsExponent.apply_compactMean-and-1-more.md#frag-2ec1fc1a), [`exists_iwasawa_bruhat`](../ParahoricStructure.lean/22-exists_iwasawa_bruhat.md#frag-e1057ac8), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`diagGL_mul_permGL`](../ParahoricStructure.lean/03-permGL_mem_intGL-and-2-more.md#frag-d7ada328), [`conj_monomial_mem_blockParahoric`](05-conj_monomial_mem_blockParahoric.md#frag-0230fb96) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

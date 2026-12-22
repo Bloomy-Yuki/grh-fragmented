@@ -45,8 +45,8 @@ content_hash: 9a1c0bd92c6e
 - [`not_dvd_q₁_mul_d_of_modEq_one`](../PrimeDecomposition.lean/53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-1f3f6124) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 
 **Used by:**
-- [`intValuation_piM`](../../../UpperBound/Objects/LiftChains.lean/20-intValuation_piM.md#frag-4523de30) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`intValuation_piN`](../../../UpperBound/Objects/LiftChains.lean/19-card_chosenPlace-and-3-more.md#frag-8c78787d) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`intValuation_piM`](../../../UpperBound/Objects/LiftChains.lean/20-intValuation_piM.md#frag-4523de30) · `src/New/UpperBound/Objects/LiftChains.lean`
 <!-- /frag:links -->
 
 <a id="frag-70a39941"></a>

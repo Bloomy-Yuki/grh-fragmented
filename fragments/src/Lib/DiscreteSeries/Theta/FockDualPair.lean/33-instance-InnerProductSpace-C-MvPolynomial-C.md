@@ -44,7 +44,7 @@ content_hash: e4e78486ec42
 ## 1 · `instance : InnerProductSpace ℂ (MvPolynomial ι ℂ)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dafd7144a194 noted=dafd7144a194 -->

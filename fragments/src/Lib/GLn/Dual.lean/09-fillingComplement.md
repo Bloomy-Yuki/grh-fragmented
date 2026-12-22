@@ -49,7 +49,7 @@ content_hash: 9567e01ca1c3
 ## 1 · `fillingComplement` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a888a9430583 noted=a888a9430583 -->

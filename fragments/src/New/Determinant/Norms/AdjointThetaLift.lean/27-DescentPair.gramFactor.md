@@ -41,8 +41,8 @@ content_hash: dbcc45d95a56
 - [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
-- [`DescentPair.stdLevelIndex_mul_blockMass`](28-DescentPair.stdLevelIndex_mul_blockMass.md#frag-3499bba9)
 - [`exists_stdLevelIndex_lastLevel_eq`](../../Chain/ChainNorms.lean/23-exists_stdLevelIndex_lastLevel_eq.md#frag-a9bd5db9) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`DescentPair.stdLevelIndex_mul_blockMass`](28-DescentPair.stdLevelIndex_mul_blockMass.md#frag-3499bba9)
 - [`DescentPair.gramFactor_div_card`](32-DescentPair.gramFactor_div_card.md#frag-c955b8eb)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: dbcc45d95a56
 ## 1 · `DescentPair.gramFactor` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=94f084c11c0f noted=94f084c11c0f -->

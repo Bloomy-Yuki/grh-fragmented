@@ -51,7 +51,7 @@ content_hash: 07d428651b28
 ## 1 · `sublatticeDiscriminant_pos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c9e06b1a27cf noted=c9e06b1a27cf -->

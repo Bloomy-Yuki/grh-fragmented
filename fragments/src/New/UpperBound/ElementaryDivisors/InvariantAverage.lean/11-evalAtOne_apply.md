@@ -47,7 +47,7 @@ content_hash: c009167b7356
 ## 1 · `evalAtOne_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5dddd66cc5a4 noted=5dddd66cc5a4 -->

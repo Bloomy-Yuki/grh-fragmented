@@ -38,10 +38,10 @@ content_hash: bea753bbf50d
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_of_not_dvd_coeff_tensorDualExcept`](09-exists_of_not_dvd_coeff_tensorDualExcept.md#frag-3f32560d)
 - [`map_tensorDualExcept`](08-map_tensorDualExcept.md#frag-b94152f4)
-- [`contractOtherCopies`](14-contractOtherCopies.md#frag-bd7b5fa9)
+- [`exists_of_not_dvd_coeff_tensorDualExcept`](09-exists_of_not_dvd_coeff_tensorDualExcept.md#frag-b65baaaf)
 - [`tensorDualExcept_mem_restrictTotalDegree`](10-tensorDualExcept_mem_restrictTotalDegree.md#frag-c3cec179)
+- [`contractOtherCopies`](14-contractOtherCopies.md#frag-bd7b5fa9)
 - [`abs_weight_div_sub_defect_le`](19-abs_weight_div_sub_defect_le.md#frag-dde3fe87)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: bea753bbf50d
 ## 1 · `tensorDualExcept` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=16bb29b1d766 noted=16bb29b1d766 -->

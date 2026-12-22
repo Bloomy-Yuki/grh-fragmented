@@ -44,10 +44,10 @@ content_hash: 0f4806ac99ee
 **Used by:**
 - [`_root_.New.IsPadicAt.below`](../../../ClassField/Local/ArtinMap.lean/15-_root_.New.IsPadicAt.below.md#frag-92e6e207) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`mem_localLevel_congruenceLevel`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/24-mem_localLevel_congruenceLevel.md#frag-e63d0789) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`invHeckeIsogeny_mem_GUPlus`](../../../Shimura/HeckeTower/Model.lean/19-invHeckeIsogeny_mem_GUPlus.md#frag-23391fa4) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`reduceGL_map_locMap`](../../../GaloisRep/BaseChange/ShintaniLift.lean/04-reduceGL_map_locMap.md#frag-361669e0) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
-- [`isLocalMatching_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/21-isLocalMatching_proIwahori.md#frag-482253d0) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`isMatchingPairAbove_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/20-isMatchingPairAbove_proIwahori.md#frag-bda5e7ef) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`isLocalMatching_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/21-isLocalMatching_proIwahori.md#frag-482253d0) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`reduceGL_map_locMap`](../../../GaloisRep/BaseChange/ShintaniLift.lean/04-reduceGL_map_locMap.md#frag-361669e0) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`invHeckeIsogeny_mem_GUPlus`](../../../Shimura/HeckeTower/Model.lean/19-invHeckeIsogeny_mem_GUPlus.md#frag-23391fa4) · `src/Lib/Shimura/HeckeTower/Model.lean`
 <!-- /frag:links -->
 
 <a id="frag-ffc79fc3"></a>

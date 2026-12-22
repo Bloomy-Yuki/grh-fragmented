@@ -55,10 +55,10 @@ content_hash: 4f2156f03e92
 - [`isSeriesGenerator_translatedY`](../../FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 
 **Used by:**
+- [`rescale_translatedY_mem_of_mem_quadInt`](../../FormalGroup/InseparableDegree.lean/12-rescale_translatedY_mem_of_mem_quadInt.md#frag-ef41bb74) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
 - [`rescale_translatedY_mem_and_rescale_theta_eq`](05-rescale_translatedY_mem_and_rescale_theta_eq.md#frag-03c091e2)
 - [`norm_le_one_of_mapsTo_lattice`](06-norm_le_one_of_mapsTo_lattice.md#frag-6cfd0d4a)
 - [`rescale_translatedY_mem_of_mem_normPairClosure`](../LogTheta.lean/18-rescale_translatedY_mem_of_mem_normPairClosure.md#frag-a3d943e7) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`rescale_translatedY_mem_of_mem_quadInt`](../../FormalGroup/InseparableDegree.lean/12-rescale_translatedY_mem_of_mem_quadInt.md#frag-ef41bb74) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
 <!-- /frag:links -->
 
 <a id="frag-1ee14d0d"></a>

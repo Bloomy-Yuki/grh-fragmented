@@ -45,15 +45,15 @@ content_hash: d8c5c4ca2014
 - [`leviPart_eq_one_iff`, `leviPart_inclX`](03-continuous_leviPart-and-4-more.md#frag-7d7f48fa)
 
 **Used by:**
-- [`besselRealToPi_surjective`](../../../../New/Spanning/Unfolding/BesselFormula.lean/14-besselRealToPi_surjective.md#frag-6773b2b8) · `src/New/Spanning/Unfolding/BesselFormula.lean`
 - [`sourceFn_mul`](24-sourceFn_mul.md#frag-dbc35ae4)
+- [`besselRealToPi_surjective`](../../../../New/Spanning/Unfolding/BesselFormula.lean/14-besselRealToPi_surjective.md#frag-6773b2b8) · `src/New/Spanning/Unfolding/BesselFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-22930081"></a>
 ## 1 · `leviPart_mul_inclX` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6c111cc82356 noted=6c111cc82356 -->

@@ -50,7 +50,7 @@ content_hash: 2380fc51bf1b
 ## 1 · `differentiableAt_cayleyChartInv_mul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1c81228e4605 noted=1c81228e4605 -->

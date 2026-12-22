@@ -46,19 +46,19 @@ content_hash: 262e579b0668
 - [`frameGram_translateByClassReps`](27-frameGram_translateByClassReps.md#frag-800bd46e)
 
 **Used by:**
-- [`frameImage_eq_frameImage_one_of_close`](../Packing.lean/14-frameImage_eq_frameImage_one_of_close.md#frag-0823c14a) · `src/New/Spanning/Unfolding/Packing.lean`
-- [`isIntegral_termDisc`](../../RemainingTerms/Size.lean/14-isIntegral_termDisc.md#frag-0b8e9b4d) · `src/New/Spanning/RemainingTerms/Size.lean`
-- [`prod_kernelBound_le`](../../RemainingTerms/SchurOrbit.lean/25-prod_kernelBound_le.md#frag-47f65c26) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`leadingMinor_mem_boundedNonzeroIntegers`](../../MainTerm/GlobalToLocal.lean/06-leadingMinor_mem_boundedNonzeroIntegers.md#frag-c2d06db3) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`IsFrameSet.isIntegral_frameProducts`](../../RemainingTerms/FramesOverLattice.lean/07-IsFrameSet.mono-and-1-more.md#frag-fb043939) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 - [`isIntegral_sharedVectors`](../../RemainingTerms/FramesOverLattice.lean/10-isIntegral_sharedVectors.md#frag-fe652af0) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`prod_kernelBound_le`](../../RemainingTerms/SchurOrbit.lean/25-prod_kernelBound_le.md#frag-47f65c26) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`isIntegral_termDisc`](../../RemainingTerms/Size.lean/14-isIntegral_termDisc.md#frag-0b8e9b4d) · `src/New/Spanning/RemainingTerms/Size.lean`
+- [`frameImage_eq_frameImage_one_of_close`](../Packing.lean/14-frameImage_eq_frameImage_one_of_close.md#frag-0823c14a) · `src/New/Spanning/Unfolding/Packing.lean`
 <!-- /frag:links -->
 
 <a id="frag-4ac60188"></a>
 ## 1 · `isIntegral_frameProducts` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=81234909dff0 noted=81234909dff0 -->

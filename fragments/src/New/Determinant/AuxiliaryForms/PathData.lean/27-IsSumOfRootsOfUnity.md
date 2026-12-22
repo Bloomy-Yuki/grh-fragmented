@@ -38,20 +38,20 @@ content_hash: b4bb9b083f0e
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`of_isOfFinOrder`, `mul_left`, `mono`, `zero`](28-zero-and-3-more.md#frag-01d84d95)
-- [`isSumOfRootsOfUnity_turned`](../Turns.lean/19-isSumOfRootsOfUnity_turned.md#frag-1b2d2dae) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`IsPathDatum`](32-IsPathDatum.md#frag-82b3fd71)
 - [`isSumOfRootsOfUnity_firstPointDatum`](../GridFirstColumns.lean/16-isSumOfRootsOfUnity_firstPointDatum.md#frag-9abdb28f) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`sum`](29-sum.md#frag-a81877fa)
 - [`isPathDatum_firstPathDatum`](../GridFirstColumns.lean/27-isPathDatum_firstPathDatum.md#frag-aba71ddf) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`zero`, `of_isOfFinOrder`, `mono`, `mul_left`](28-zero-and-3-more.md#frag-d58eb114)
+- [`sum`](29-sum.md#frag-a81877fa)
 - [`mul_mem_nsmul`](30-mul_mem_nsmul.md#frag-c7c752b1)
+- [`IsPathDatum`](32-IsPathDatum.md#frag-82b3fd71)
+- [`isSumOfRootsOfUnity_turned`](../Turns.lean/19-isSumOfRootsOfUnity_turned.md#frag-1b2d2dae) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 <!-- /frag:links -->
 
 <a id="frag-f6b7d0d6"></a>
 ## 1 · `IsSumOfRootsOfUnity` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a5e5d910206d noted=a5e5d910206d -->

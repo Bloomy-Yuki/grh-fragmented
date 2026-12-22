@@ -35,16 +35,17 @@ content_hash: 3f4c37880f24
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/TraceFormula/Convergence.lean` L2–39](../../../../../../src/Lib/Adelic/TraceFormula/Convergence.lean#L2-L39) · **File overview:** [Convergence.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`](../../AutomorphicForms/Cuspidality.lean/README.md)
+- [`src/Lib/Adelic/TraceFormula/IsotropicStabiliser.lean`](../IsotropicStabiliser.lean/README.md)
+- [`src/Lib/Adelic/TraceFormula/KernelBound.lean`](../KernelBound.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-4f845617"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc235cc558c7 noted=bc235cc558c7 -->
@@ -57,10 +58,7 @@ import Lib.Adelic.TraceFormula.KernelBound
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-c96cb810"></a>

@@ -46,16 +46,16 @@ content_hash: e2e53ee612d3
 - [`phi_mul`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-7ae41fde) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
+- [`map_zetaLinearSeries`](../../Vacuum/IntegralVacuum.lean/28-map_zetaLinearSeries.md#frag-bcbea902) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`New.Parameters.exists_eq_star_map_star_and_placePerm_eq`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/06-New.Parameters.exists_eq_star_map_star_and_placePerm_eq.md#frag-79dcf752) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`New.Data.CriticalPair.exists_norm_map_inner_trivialLift_eq_mul`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/08-New.Data.CriticalPair.exists_norm_map_inner_trivialLift_eq_m.md#frag-bc730f7a) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
-- [`map_zetaLinearSeries`](../../Vacuum/IntegralVacuum.lean/28-map_zetaLinearSeries.md#frag-bcbea902) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 <!-- /frag:links -->
 
 <a id="frag-883345ac"></a>
 ## 1 · `apply_Phi_eq_Phi_placePerm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1cb236b3781f noted=1cb236b3781f -->

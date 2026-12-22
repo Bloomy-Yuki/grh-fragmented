@@ -52,8 +52,8 @@ content_hash: 2c5b84855bab
 - [`exists_equiv_schur_one_row_eq_symPowMatrix`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/41-exists_equiv_schur_one_row_eq_symPowMatrix.md#frag-1e3f6856) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 
 **Used by:**
-- [`card_besselCoord_mul_factorial_le`](09-card_besselCoord_mul_factorial_le.md#frag-0eb9e63e)
 - [`card_besselSystem_le_pow`](07-card_besselSystem_le_pow.md#frag-7a1e59f1)
+- [`card_besselCoord_mul_factorial_le`](09-card_besselCoord_mul_factorial_le.md#frag-0eb9e63e)
 <!-- /frag:links -->
 
 <a id="frag-7a2c472b"></a>

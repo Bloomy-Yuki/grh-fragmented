@@ -40,15 +40,15 @@ content_hash: b581a87a9825
 
 **Used by:**
 - [`New.eventually_integral_conj_weightMinors_mul_dsCoeff`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/17-New.eventually_integral_conj_weightMinors_mul_dsCoeff.md#frag-78ea3ce5) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`IsHolOfWeight.integral_mul_conj_holMinorsPi`](../../../DiscreteSeries/Holomorphic/ModelFunction.lean/08-IsHolOfWeight.integral_mul_conj_holMinorsPi.md#frag-9f8e7701) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 - [`IsHolOfWeight.integral_mul_conj_weightMinors`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/30-IsHolOfWeight.integral_mul_conj_weightMinors.md#frag-d1aad90a) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`IsHolOfWeight.integral_mul_conj_holMinorsPi`](../../../DiscreteSeries/Holomorphic/ModelFunction.lean/08-IsHolOfWeight.integral_mul_conj_holMinorsPi.md#frag-9f8e7701) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-ec996dbe"></a>
 ## 1 · `New.integral_eq_of_circle_mean` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c47f1a71449f noted=c47f1a71449f -->

@@ -41,11 +41,13 @@ content_hash: b398cbd9ec39
 - [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`Space.forms`, `Space.formTranslation`](../SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`IsUnitary`](../../Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`smoothPairing`](../SmoothAlgebraicForms.lean/09-smoothPairing.md#frag-717bbf6f) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`gramForm_conjWeylRep`](../../../GLn/SchurModule/SchurNorm.lean/13-gramForm_conjWeylRep.md#frag-1ade3cab) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
 - [`smoothPairing_formTranslation`](../SmoothAlgebraicForms.lean/11-smoothPairing_formTranslation.md#frag-d23e4553) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
+- [`smoothInvariants`](../../Hecke/ClassSums.lean/07-smoothInvariants.md#frag-3840e413) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`Γf`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`pairing_mem_smoothInvariants`](../SmoothAlgebraicForms.lean/08-pairing_mem_smoothInvariants.md#frag-8120cbbd) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`weylGramOver_posDef`](../../../GLn/SchurModule/WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
@@ -54,12 +56,14 @@ content_hash: b398cbd9ec39
 - [`stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isOpen_stdLevel`, `isCompact_stdLevel`](../../Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7ff2595c) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`classSum_pos`](../../Hecke/ClassSums.lean/15-classSum_pos.md#frag-0fa46b0f) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`apply_doubleCoset_out`](../../Hecke/ClassSums.lean/12-apply_doubleCoset_out.md#frag-a8c8bd43) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`classIntegral`](../../Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
-- [`Space.isUnitary_formTranslation`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/06-Space.isUnitary_formTranslation-and-1-more.md#frag-23bc2114) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
-- [`Space.invariantForm`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/05-Space.invariantForm.md#frag-51944109) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
 - [`le_span_isSphericalOff`](31-le_span_isSphericalOff.md#frag-937c381c)
+- [`Space.invariantForm`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/05-Space.invariantForm.md#frag-51944109) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`Space.isUnitary_formTranslation`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/06-Space.isUnitary_formTranslation-and-1-more.md#frag-23bc2114) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
 - [`heckeAction_mul_norm_mul_eq_zero`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/33-heckeAction_mul_norm_mul_eq_zero.md#frag-da9d9237) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 
@@ -89,7 +93,7 @@ adelic unitary group (`New.IsUnitary`). -/
 lemma exists_isUnitary_formTranslation :
     ∃ B : V.forms κ →ₗ⋆[ℂ] V.forms κ →ₗ[ℂ] ℂ, IsUnitary (V.formTranslation κ) B := by
 ```
-<sub>`frag:4730f38a` · L351–366 · uses [`CMType`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Space.forms`](../SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`Space.formTranslation`](../SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098)</sub>
+<sub>`frag:4730f38a` · L351–366 · uses [`CMType`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Space.forms`](../SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`IsUnitary`](../../Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c), [`Space.formTranslation`](../SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +131,7 @@ TODO(agent): one line saying what this block is.
   change 0 < classIntegral V.Γf (stdLevel E n) f
   exact smul_pos (by positivity [isCompact_stdLevel.relIndex_ne_zero hf_open]) h_sum
 ```
-<sub>`frag:87baffa4` · L368–385 · uses [`smoothPairing`](../SmoothAlgebraicForms.lean/09-smoothPairing.md#frag-717bbf6f), [`gramForm_conjWeylRep`](../../../GLn/SchurModule/SchurNorm.lean/13-gramForm_conjWeylRep.md#frag-1ade3cab), [`smoothPairing_formTranslation`](../SmoothAlgebraicForms.lean/11-smoothPairing_formTranslation.md#frag-d23e4553), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`Γf`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c), [`pairing_mem_smoothInvariants`](../SmoothAlgebraicForms.lean/08-pairing_mem_smoothInvariants.md#frag-8120cbbd), [`weylGramOver_posDef`](../../../GLn/SchurModule/WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1) +7 more</sub>
+<sub>`frag:87baffa4` · L368–385 · uses [`smoothPairing`](../SmoothAlgebraicForms.lean/09-smoothPairing.md#frag-717bbf6f), [`gramForm_conjWeylRep`](../../../GLn/SchurModule/SchurNorm.lean/13-gramForm_conjWeylRep.md#frag-1ade3cab), [`smoothPairing_formTranslation`](../SmoothAlgebraicForms.lean/11-smoothPairing_formTranslation.md#frag-d23e4553), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`smoothInvariants`](../../Hecke/ClassSums.lean/07-smoothInvariants.md#frag-3840e413), [`Γf`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c), [`pairing_mem_smoothInvariants`](../SmoothAlgebraicForms.lean/08-pairing_mem_smoothInvariants.md#frag-8120cbbd) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

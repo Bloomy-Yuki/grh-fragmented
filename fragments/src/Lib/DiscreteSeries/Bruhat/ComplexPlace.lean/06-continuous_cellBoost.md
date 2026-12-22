@@ -48,7 +48,7 @@ content_hash: 760272c8eaf5
 ## 1 · `continuous_cellBoost` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=08e29f3b6b81 noted=08e29f3b6b81 -->

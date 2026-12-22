@@ -48,7 +48,7 @@ content_hash: 686a6a98bab8
 ## 1 · `re_comp_symm_apply_self_pos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1ce5c3a78ffc noted=1ce5c3a78ffc -->

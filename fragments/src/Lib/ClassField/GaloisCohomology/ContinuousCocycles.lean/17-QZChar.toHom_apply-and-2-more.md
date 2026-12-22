@@ -40,8 +40,8 @@ content_hash: 5a11c0bb6eaa
 - [`QZ`](09-actionRep-and-7-more.md#frag-f5747a83)
 
 **Used by:**
-- [`exists_reciprocity_character`](../../Global/ArtinReciprocity.lean/08-exists_reciprocity_character.md#frag-3066efb3) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
 - [`QZChar.apply_pow`](../../Global/ArtinReciprocity.lean/06-abelianLift_add_eq_mul-and-1-more.md#frag-450764f3) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`exists_reciprocity_character`](../../Global/ArtinReciprocity.lean/08-exists_reciprocity_character.md#frag-3066efb3) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
 - [`QZChar.sup_le_ker_abelianLift_artinMap`](../../Global/ExistenceTheorem.lean/08-QZChar.sup_le_ker_abelianLift_artinMap.md#frag-abae8db6) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`artinMap_surjective`](../../Global/NormTheorems.lean/03-artinMap_surjective.md#frag-e091d257) · `src/Lib/ClassField/Global/NormTheorems.lean`
 - [`QZChar.abelianLift`](18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0)

@@ -35,9 +35,10 @@ This file proves a prime number theorem for the remainder $R_q$ of the weighted 
 <!-- frag:links -->
 **Source:** [`src/New/Reduction/Zeros/PrimeNumberTheorem.lean` L2–38](../../../../../../src/New/Reduction/Zeros/PrimeNumberTheorem.lean#L2-L38) · **File overview:** [PrimeNumberTheorem.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Analytic/PrimeNumberTheorem/Tauberian.lean`](../../../../Lib/Analytic/PrimeNumberTheorem/Tauberian.lean/README.md)
+- [`src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`](../../../../Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean/README.md)
+- [`src/New/Reduction/Zeros/PrimeError.lean`](../PrimeError.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-5b0babf5"></a>

@@ -49,13 +49,13 @@ content_hash: b8fffe29ae2b
 - [`mul_card_gridIndex_add_pow_three_le`](43-mul_card_gridIndex_add_pow_three_le.md#frag-0ae2c9fd)
 
 **Used by:**
-- [`isEdgeFamily_triangleKernel`](../../../Determinant/Chain/TriangleLifts.lean/32-isEdgeFamily_triangleKernel-and-1-more.md#frag-18b31996) · `src/New/Determinant/Chain/TriangleLifts.lean`
-- [`paramsCorrespond_paramY`](../RowChain.lean/07-paramsCorrespond_paramY.md#frag-23c6a594) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`isEdgeFamily_grid_succ_right`](../../../Determinant/AuxiliaryForms/PathData.lean/18-isEdgeFamily_grid_succ_right.md#frag-2862d1e6) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
-- [`eq_zero_of_triangleFirstLift_eq_zero`](../../../Determinant/Chain/TriangleLifts.lean/25-eq_zero_of_triangleFirstLift_eq_zero.md#frag-486a56cc) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`exists_triangleRep_triangleLift_eq_smul`](../../../Determinant/Chain/TriangleLifts.lean/20-exists_triangleRep_triangleLift_eq_smul.md#frag-958b4e6b) · `src/New/Determinant/Chain/TriangleLifts.lean`
-- [`paramsCorrespond_grid`](47-paramsCorrespond_grid.md#frag-abeedbb2)
+- [`eq_zero_of_triangleFirstLift_eq_zero`](../../../Determinant/Chain/TriangleLifts.lean/25-eq_zero_of_triangleFirstLift_eq_zero.md#frag-486a56cc) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`exists_hasSum_triangleRallisTerm`](../../../Determinant/Chain/TriangleLifts.lean/26-exists_hasSum_triangleRallisTerm.md#frag-dfffcffc) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`isEdgeFamily_triangleKernel`](../../../Determinant/Chain/TriangleLifts.lean/32-isEdgeFamily_triangleKernel-and-1-more.md#frag-18b31996) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`paramsCorrespond_grid`](47-paramsCorrespond_grid.md#frag-abeedbb2)
+- [`paramsCorrespond_paramY`](../RowChain.lean/07-paramsCorrespond_paramY.md#frag-23c6a594) · `src/New/UpperBound/Objects/RowChain.lean`
 <!-- /frag:links -->
 
 <a id="frag-d11420fa"></a>

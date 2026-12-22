@@ -40,11 +40,11 @@ content_hash: 3c2482594f1d
 
 **Used by:**
 - [`pull_whiskerRight`](40-pull_whiskerRight.md#frag-3635665a)
-- [`Comparison.pull_cup`](../../Hodge/CupProduct.lean/34-Comparison.pull_cup.md#frag-4b3e8c17) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
-- [`hodgeTateMap_scale`](../../../PadicComparison/HodgeTate/Map.lean/21-hodgeTateMap_scale.md#frag-56cae496) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`Comparison.pull_comp_restrictAlong`](../../Hodge/CupProduct.lean/33-Comparison.pull_comp_restrictAlong.md#frag-c26d7ee8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`naturality`](../../Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-cb4a4814) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`cup_map`](../../Hodge/CupProduct.lean/31-cup_map.md#frag-e92e309b) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`Comparison.pull_comp_restrictAlong`](../../Hodge/CupProduct.lean/33-Comparison.pull_comp_restrictAlong.md#frag-c26d7ee8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`Comparison.pull_cup`](../../Hodge/CupProduct.lean/34-Comparison.pull_cup.md#frag-4b3e8c17) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`hodgeTateMap_scale`](../../../PadicComparison/HodgeTate/Map.lean/21-hodgeTateMap_scale.md#frag-56cae496) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-13c5267f"></a>

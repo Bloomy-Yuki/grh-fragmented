@@ -51,7 +51,7 @@ content_hash: 31aea39646cf
 ## 1 · `isHermitianAction_pullForm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f4c310949d61 noted=f4c310949d61 -->

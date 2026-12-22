@@ -41,16 +41,16 @@ content_hash: 97b615e53bbe
 - [`norm_eq_integral_norm`](15-add_apply-and-6-more.md#frag-48ff3b7c)
 
 **Used by:**
-- [`norm_integrated_flip_le`](../WeilOperators.lean/07-norm_integrated_flip_le.md#frag-8a287026) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`modelInner`](21-modelInner.md#frag-90af4dad)
 - [`Rep.integrated`](30-Rep.integrated.md#frag-c69c7eb2)
+- [`norm_integrated_flip_le`](../WeilOperators.lean/07-norm_integrated_flip_le.md#frag-8a287026) · `src/Lib/Weil/Construction/WeilOperators.lean`
 <!-- /frag:links -->
 
 <a id="frag-02823fd7"></a>
 ## 1 · `kernelIntegral` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a6622094387 noted=3a6622094387 -->

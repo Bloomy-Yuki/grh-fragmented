@@ -39,15 +39,15 @@ content_hash: f0bb7c7295f9
 - [`CMType`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/Spanning/Frames/StandardLevel.lean`](../../Frames/StandardLevel.lean/README.md)
+- [`src/New/Spanning/MainTerm/GlobalSieve.lean`](../GlobalSieve.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-40153b59"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=105ca165f0df noted=105ca165f0df -->
@@ -59,10 +59,7 @@ import New.Spanning.MainTerm.GlobalSieve
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-16ef06ec"></a>

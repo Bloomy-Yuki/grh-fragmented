@@ -42,17 +42,17 @@ content_hash: 4aaaca3eab9b
 - [`partialCorrelation`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-530ae8c5) · `src/New/Spanning/Frames/Correlations.lean`
 
 **Used by:**
+- [`PlaceData.IsPairingKernel.measurable_deepModulus`](05-PlaceData.IsPairingKernel.measurable_deepModulus.md#frag-fd86be7f)
+- [`PlaceData.IsPairingKernel.pivotL1Norm_le_sum_deepModulus`](06-PlaceData.IsPairingKernel.pivotL1Norm_le_sum_deepModulus.md#frag-e1fcb412)
 - [`Gauge.lintegral_deepModulus_sq_le`](07-Gauge.lintegral_deepModulus_sq_le.md#frag-2427f3e8)
 - [`Gauge.pivotL1Norm_sq_le_of_deep`](08-Gauge.pivotL1Norm_sq_le_of_deep.md#frag-4b118168)
-- [`PlaceData.IsPairingKernel.pivotL1Norm_le_sum_deepModulus`](06-PlaceData.IsPairingKernel.pivotL1Norm_le_sum_deepModulus.md#frag-50cb054e)
-- [`PlaceData.IsPairingKernel.measurable_deepModulus`](05-PlaceData.IsPairingKernel.measurable_deepModulus.md#frag-fd86be7f)
 <!-- /frag:links -->
 
 <a id="frag-32b47dd3"></a>
 ## 1 · `PlaceData.deepModulus` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5455e9306c9d noted=5455e9306c9d -->

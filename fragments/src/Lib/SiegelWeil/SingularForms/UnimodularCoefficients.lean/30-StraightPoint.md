@@ -44,18 +44,18 @@ content_hash: d47599139382
 - [`symm`](../../../Weil/MixedModel/IsotropicSplitting.lean/19-symm.md#frag-aab982fe) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
-- [`isIntMatrix_of_shiftedMean_ne_zero`](36-isIntMatrix_of_shiftedMean_ne_zero.md#frag-43cfe6d9)
 - [`symm`](31-symm.md#frag-5b226076)
+- [`exists_straightPoint`](35-exists_straightPoint.md#frag-d23d3923)
+- [`isIntMatrix_of_shiftedMean_ne_zero`](36-isIntMatrix_of_shiftedMean_ne_zero.md#frag-43cfe6d9)
 - [`shiftedMean_add_of_isIntMatrix`](37-shiftedMean_add_of_isIntMatrix.md#frag-60cc925f)
 - [`centreCoeff_eq_zero_of_unimodular`](39-centreCoeff_eq_zero_of_unimodular.md#frag-9adb5105)
-- [`exists_straightPoint`](35-exists_straightPoint.md#frag-d23d3923)
 <!-- /frag:links -->
 
 <a id="frag-392c27f1"></a>
 ## 1 · `StraightPoint` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe61f380ee22 noted=fe61f380ee22 -->

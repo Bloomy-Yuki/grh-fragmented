@@ -48,10 +48,10 @@ content_hash: cf40a229981a
 
 **Used by:**
 - [`Rows.weylNormSq_deltaForm_le`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/15-Rows.weylNormSq_deltaForm_le.md#frag-5fdfb9fc) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`LevelForm.innerAt_eq_stdClassSum`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/27-LevelForm.innerAt_eq_stdClassSum.md#frag-6348d7e1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`DescentPair.exists_invariant_pairing_eq_innerAt`](../../../../New/OneLift/TestedForms.lean/15-DescentPair.exists_invariant_pairing_eq_innerAt.md#frag-bc49eff5) · `src/New/OneLift/TestedForms.lean`
 - [`LevelForm.innerAt`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/25-LevelForm.innerAt.md#frag-c09dbd4c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`LevelForm.innerAt_eq_stdClassSum`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/27-LevelForm.innerAt_eq_stdClassSum.md#frag-6348d7e1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`exists_frame_weightRep_eq_intCast`](../../../../New/OneLift/LiftVolumeHeight.lean/14-exists_frame_weightRep_eq_intCast.md#frag-daa28673) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`DescentPair.exists_invariant_pairing_eq_innerAt`](../../../../New/OneLift/TestedForms.lean/15-DescentPair.exists_invariant_pairing_eq_innerAt.md#frag-bc49eff5) · `src/New/OneLift/TestedForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-9ffefb21"></a>

@@ -49,7 +49,7 @@ content_hash: 53ac3da2a03f
 ## 1 · `IsTameExponent.mem_inertiaGroup` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d893be54fe9 noted=2d893be54fe9 -->

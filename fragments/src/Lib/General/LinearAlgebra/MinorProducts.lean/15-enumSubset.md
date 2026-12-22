@@ -38,20 +38,20 @@ content_hash: 725cbfbaea12
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.exists_toPoly_eq_det_and_weylNormSq_le`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/12-New.exists_toPoly_eq_det_and_weylNormSq_le.md#frag-1724ea12) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`New.exists_toPoly_single_eq`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/11-New.exists_toPoly_single_eq.md#frag-20905da0) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`sum_norm_det_fromCols_sq_le`](21-sum_norm_det_fromCols_sq_le.md#frag-46e91a70)
-- [`det_fromCols_eq_sum_minors`](19-det_fromCols_eq_sum_minors.md#frag-5ea216cf)
+- [`det_mul_eq_sum_increasing`](../../../GLn/SchurModule/TensorModel.lean/03-det_mul_eq_sum_increasing.md#frag-a531496f) · `src/Lib/GLn/SchurModule/TensorModel.lean`
 - [`alternatingMap_eq_sum_minors`](16-alternatingMap_eq_sum_minors.md#frag-95ff39b1)
 - [`det_mul_eq_sum_minors`](17-det_mul_eq_sum_minors.md#frag-a157fdf7)
-- [`det_mul_eq_sum_increasing`](../../../GLn/SchurModule/TensorModel.lean/03-det_mul_eq_sum_increasing.md#frag-a531496f) · `src/Lib/GLn/SchurModule/TensorModel.lean`
+- [`det_fromCols_eq_sum_minors`](19-det_fromCols_eq_sum_minors.md#frag-a514f173)
+- [`sum_norm_det_fromCols_sq_le`](21-sum_norm_det_fromCols_sq_le.md#frag-46e91a70)
+- [`New.exists_toPoly_single_eq`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/11-New.exists_toPoly_single_eq.md#frag-26f99123) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
+- [`New.exists_toPoly_eq_det_and_weylNormSq_le`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/12-New.exists_toPoly_eq_det_and_weylNormSq_le.md#frag-1724ea12) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 <!-- /frag:links -->
 
 <a id="frag-f2802ed8"></a>
 ## 1 · `enumSubset` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=70b9814251a5 noted=70b9814251a5 -->

@@ -39,10 +39,10 @@ content_hash: 7240e39edd21
 - [`frobenius_norm_mul_of_unitary`](06-norm_trace_mul_le-and-6-more.md#frag-8e3f1bac)
 
 **Used by:**
-- [`IsExpansion.mul`](../../../../New/Appendix/DiscreteSeries/MinorSecondOrder.lean/08-IsExpansion.mul.md#frag-148c5570) · `src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`
 - [`isExpansion_exp`](../../../../New/Appendix/DiscreteSeries/MinorSecondOrder.lean/07-isExpansion_exp.md#frag-7625995b) · `src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`
-- [`norm_cross_le`, `norm_mul_proj_le`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/16-norm_mul_proj_le-and-1-more.md#frag-919d4b13) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
+- [`IsExpansion.mul`](../../../../New/Appendix/DiscreteSeries/MinorSecondOrder.lean/08-IsExpansion.mul.md#frag-148c5570) · `src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`
 - [`IsExpansion.exists_det_one_add_mul_eq_exp`](../../../../New/Appendix/DiscreteSeries/MinorSecondOrder.lean/09-IsExpansion.exists_det_one_add_mul_eq_exp.md#frag-97f51bb8) · `src/New/Appendix/DiscreteSeries/MinorSecondOrder.lean`
+- [`norm_mul_proj_le`, `norm_cross_le`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/16-norm_mul_proj_le-and-1-more.md#frag-fe64aab7) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
 - [`norm_cross_sub_le`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/17-norm_cross_sub_le.md#frag-e39d943f) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
 <!-- /frag:links -->
 

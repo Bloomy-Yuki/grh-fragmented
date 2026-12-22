@@ -64,7 +64,7 @@
 | 52 | [`tendsto_E₄_atImInfty`](52-tendsto_E4_atImInfty.md) | lemma | 1040–1050 | — | — | ⬜ | *not described yet* |
 | 53 | [`exists_lattice_of_g₂_g₃`](53-exists_lattice_of_g2_g3.md) | lemma | 1053–1077 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ImaginaryQuadraticField.lean](../../../General/NumberTheory/ImaginaryQuadraticField.lean/README.md) · [DimensionFormula.lean](../../../Shimura/ComplexTheta/DimensionFormula.lean/README.md)
+**Uses files:** [`src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/README.md) · [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`](../../../Shimura/ComplexTheta/DimensionFormula.lean/README.md)
 
-**Used by files:** [KroneckerLimit.lean](../../KroneckerLimit.lean/README.md) · [IntegralPowerSeries.lean](../../../General/Algebra/IntegralPowerSeries.lean/README.md) · [MeanValueAndTaylor.lean](../../../General/Analysis/MeanValueAndTaylor.lean/README.md) · [SUnitsAndClassNumber.lean](../../../General/NumberTheory/SUnitsAndClassNumber.lean/README.md) · [RealPlaceGauge.lean](../../../../New/Spanning/Frames/RealPlaceGauge.lean/README.md)
+**Used by files:** [`src/Lib/CM/KroneckerLimit.lean`](../../KroneckerLimit.lean/README.md) · [`src/Lib/General/Algebra/IntegralPowerSeries.lean`](../../../General/Algebra/IntegralPowerSeries.lean/README.md) · [`src/Lib/General/Analysis/MeanValueAndTaylor.lean`](../../../General/Analysis/MeanValueAndTaylor.lean/README.md) · [`src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/README.md) · [`src/New/Spanning/Frames/RealPlaceGauge.lean`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/README.md)
 <!-- /frag:index -->

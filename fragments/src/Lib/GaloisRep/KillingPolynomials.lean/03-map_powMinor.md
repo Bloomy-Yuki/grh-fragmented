@@ -39,16 +39,16 @@ content_hash: 4eb9dc6d15f5
 - [`powMinor`](02-powMinor.md#frag-aff400a3)
 
 **Used by:**
-- [`card_eq_and_charpoly_eq`](16-card_eq_and_charpoly_eq.md#frag-5e334399)
-- [`powMinor_diagonal_X_mul_eq_zero`](05-powMinor_diagonal_X_mul_eq_zero.md#frag-88425581)
 - [`exists_factor_charpoly`](04-exists_factor_charpoly.md#frag-e4a335e3)
+- [`powMinor_diagonal_X_mul_eq_zero`](05-powMinor_diagonal_X_mul_eq_zero.md#frag-88425581)
+- [`card_eq_and_charpoly_eq`](16-card_eq_and_charpoly_eq.md#frag-5e334399)
 <!-- /frag:links -->
 
 <a id="frag-6a7870c0"></a>
 ## 1 · `map_powMinor` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8774c896eb55 noted=8774c896eb55 -->

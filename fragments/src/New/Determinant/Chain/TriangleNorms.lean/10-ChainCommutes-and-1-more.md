@@ -39,14 +39,14 @@ content_hash: 4c6c6a299d58
 - [`weightedChain`](08-weightedChain.md#frag-c6c56620)
 
 **Used by:**
-- [`IsTriangle.ne_zero_of_chainCommutes`](19-IsTriangle.ne_zero_of_chainCommutes.md#frag-037752ec)
 - [`ChainCommutes.succ`](11-ChainCommutes.succ.md#frag-0b6bf4f8)
-- [`IsTriangle.exists_chainCommutes_and_chainAdjoint`](17-IsTriangle.exists_chainCommutes_and_chainAdjoint.md#frag-294b82c4)
-- [`HasSquareModuli.exists_chainCommutes`](16-HasSquareModuli.exists_chainCommutes.md#frag-4dcbf572)
 - [`chainCommutes_zero`](14-chainCommutes_zero.md#frag-762e0bc8)
 - [`IsTriangle.exists_chainCommutes`](15-IsTriangle.exists_chainCommutes.md#frag-8248889d)
-- [`IsTriangle.exists_inner_weightedChain_eq`](22-IsTriangle.exists_inner_weightedChain_eq.md#frag-d055e9cf)
+- [`HasSquareModuli.exists_chainCommutes`](16-HasSquareModuli.exists_chainCommutes.md#frag-4dcbf572)
+- [`IsTriangle.exists_chainCommutes_and_chainAdjoint`](17-IsTriangle.exists_chainCommutes_and_chainAdjoint.md#frag-294b82c4)
+- [`IsTriangle.ne_zero_of_chainCommutes`](19-IsTriangle.ne_zero_of_chainCommutes.md#frag-037752ec)
 - [`IsTriangle.inner_weightedChain_succ`](21-IsTriangle.inner_weightedChain_succ.md#frag-e237c811)
+- [`IsTriangle.exists_inner_weightedChain_eq`](22-IsTriangle.exists_inner_weightedChain_eq.md#frag-d055e9cf)
 - [`ChainAdjoint.succ`](12-ChainAdjoint.succ.md#frag-c6c71c73)
 - [`IsTriangle.exists_chainAdjoint`](13-IsTriangle.exists_chainAdjoint.md#frag-e8ab85ad)
 <!-- /frag:links -->

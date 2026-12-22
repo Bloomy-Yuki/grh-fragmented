@@ -59,7 +59,7 @@ content_hash: c73b05cddef5
 ## 1 · `New.GaloisRep.mem_or_star_mem_insert_filter_of_isSplitPrimeToDisc` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=32cfc99a6e3b noted=32cfc99a6e3b -->

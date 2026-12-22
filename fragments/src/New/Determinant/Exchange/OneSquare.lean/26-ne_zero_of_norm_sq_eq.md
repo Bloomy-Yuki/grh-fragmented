@@ -38,15 +38,15 @@ content_hash: e7a3c125c510
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`one_square_identity_of_isEdgeFamily`](30-one_square_identity_of_isEdgeFamily.md#frag-01bdf0c0)
 - [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-232a0180)
+- [`one_square_identity_of_isEdgeFamily`](30-one_square_identity_of_isEdgeFamily.md#frag-01bdf0c0)
 <!-- /frag:links -->
 
 <a id="frag-eef2b0f8"></a>
 ## 1 · `ne_zero_of_norm_sq_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3c9c8bc0b897 noted=3c9c8bc0b897 -->

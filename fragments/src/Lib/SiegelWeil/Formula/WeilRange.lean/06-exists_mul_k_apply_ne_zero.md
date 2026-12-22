@@ -50,7 +50,7 @@ content_hash: 5a9e3b907a7d
 ## 1 · `exists_mul_k_apply_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a93f6dfed820 noted=a93f6dfed820 -->

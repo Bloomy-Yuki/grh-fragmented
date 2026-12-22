@@ -43,14 +43,14 @@ content_hash: aa85042ea0a5
 - [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`Pairing.nsmul_modPairing_eq_coboundary`](../../../../New/Congruences/Lifting/CupProductBound.lean/16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-2a1e59da) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`Pairing.modPairing_rho`](15-Pairing.modPairing_rho.md#frag-37c11ca2)
-- [`Pairing.isCupCoboundary_of_eq_coboundary`](../../../../New/Congruences/Lifting/CupProductBound.lean/12-Pairing.isCupCoboundary_of_eq_coboundary.md#frag-385038be) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`cupOrthogonal`](08-cupOrthogonal.md#frag-f3db133b)
+- [`Pairing.modPairing_rho`](15-Pairing.modPairing_rho.md#frag-ae988028)
 - [`Pairing.wittPairing`](../../../../New/Congruences/Lifting/CupProductBound.lean/07-Pairing.wittPairing-and-3-more.md#frag-921a711a) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`map_wittPairing_extensionForm`](../../../../New/Congruences/Lifting/SidePoints.lean/39-map_wittPairing_extensionForm.md#frag-9ef8dbb8) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`Pairing.isCupCoboundary_of_eq_coboundary`](../../../../New/Congruences/Lifting/CupProductBound.lean/12-Pairing.isCupCoboundary_of_eq_coboundary.md#frag-423cfde2) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.nsmul_modPairing_eq_coboundary`](../../../../New/Congruences/Lifting/CupProductBound.lean/16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-2a1e59da) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`Pairing.IsScaledCupCoboundary.of_isSafePath`](../../../../New/Congruences/Lifting/CupProductBound.lean/17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-aa8da93c) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`wittPairing_wittFst_mulZeta`](../../../../New/Congruences/Lifting/SidePoints.lean/15-wittFst_inclKer-and-2-more.md#frag-e27e0410) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`cupOrthogonal`](08-cupOrthogonal.md#frag-f3db133b)
+- [`map_wittPairing_extensionForm`](../../../../New/Congruences/Lifting/SidePoints.lean/39-map_wittPairing_extensionForm.md#frag-9ef8dbb8) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`Pairing.IsScaledCupCoboundary`](../../../../New/Congruences/Lifting/CupProductBound.lean/09-Pairing.IsScaledCupCoboundary.md#frag-d587cb70) · `src/New/Congruences/Lifting/CupProductBound.lean`
 <!-- /frag:links -->
 

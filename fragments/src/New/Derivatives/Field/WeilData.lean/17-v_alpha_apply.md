@@ -45,15 +45,15 @@ content_hash: dafa9e816afe
 
 **Used by:**
 - [`v_star_alpha_apply`](18-v_star_alpha_apply.md#frag-ba02868a)
-- [`q₁_mul_alpha_mem`](20-q1_mul_alpha_mem.md#frag-c4327881)
 - [`v_alpha_mul_star_mul_relDifferentGen`](19-v_alpha_mul_star_mul_relDifferentGen.md#frag-f9debee8)
+- [`q₁_mul_alpha_mem`](20-q1_mul_alpha_mem.md#frag-c4327881)
 <!-- /frag:links -->
 
 <a id="frag-e6783dce"></a>
 ## 1 · `v_alpha_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bd2fcfb63452 noted=bd2fcfb63452 -->

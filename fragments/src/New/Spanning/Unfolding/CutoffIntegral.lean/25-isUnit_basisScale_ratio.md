@@ -44,15 +44,15 @@ content_hash: e545436d3da7
 - [`basisScale`](../Setup.lean/04-reduction-and-4-more.md#frag-8deece9e) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`exists_fundamental_domain_freeLattice`](27-exists_fundamental_domain_freeLattice.md#frag-160fd94c)
 - [`freeLattice`](26-freeLattice.md#frag-4e8207fe)
+- [`exists_fundamental_domain_freeLattice`](27-exists_fundamental_domain_freeLattice.md#frag-160fd94c)
 <!-- /frag:links -->
 
 <a id="frag-7c61258a"></a>
 ## 1 · `isUnit_basisScale_ratio` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f588a40bd6f2 noted=f588a40bd6f2 -->

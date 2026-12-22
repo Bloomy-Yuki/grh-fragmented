@@ -46,7 +46,7 @@ content_hash: 66c46d6a9911
 ## 1 · `exists_isPrimitiveRoot_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3afd99080eb4 noted=3afd99080eb4 -->

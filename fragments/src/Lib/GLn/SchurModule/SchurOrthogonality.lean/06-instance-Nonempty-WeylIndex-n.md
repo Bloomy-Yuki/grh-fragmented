@@ -46,7 +46,7 @@ content_hash: b5d8ef2cd073
 ## 1 · `instance : Nonempty (WeylIndex n κ)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4ee73e7b6566 noted=4ee73e7b6566 -->

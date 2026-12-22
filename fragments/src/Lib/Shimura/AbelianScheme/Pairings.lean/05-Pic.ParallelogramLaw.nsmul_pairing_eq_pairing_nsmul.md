@@ -48,7 +48,7 @@ content_hash: 2871629ff462
 ## 1 · `Pic.ParallelogramLaw.nsmul_pairing_eq_pairing_nsmul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=86966997bae2 noted=86966997bae2 -->

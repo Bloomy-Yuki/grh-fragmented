@@ -46,8 +46,8 @@ content_hash: df4c26c1e102
 - [`landsIn_iInf`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`lift`](17-lift.md#frag-881ccd7c)
 - [`UniversalFamily.isHolomorphicImmersionAt_datumPoint`](../../IntegralModel/BallImmersion.lean/07-UniversalFamily.isHolomorphicImmersionAt_datumPoint.md#frag-b99d9269) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`lift`](17-lift.md#frag-881ccd7c)
 <!-- /frag:links -->
 
 <a id="frag-133fd0d2"></a>

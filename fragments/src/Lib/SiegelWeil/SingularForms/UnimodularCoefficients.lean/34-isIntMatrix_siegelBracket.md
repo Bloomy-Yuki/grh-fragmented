@@ -58,7 +58,7 @@ content_hash: c525f2d21e9a
 ## 1 · `isIntMatrix_siegelBracket` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=26e81923dbc2 noted=26e81923dbc2 -->

@@ -46,7 +46,7 @@ content_hash: e9026dd0e660
 ## 1 · `exists_div_two_eq_and_isEven_sub` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ef8541ea6317 noted=ef8541ea6317 -->

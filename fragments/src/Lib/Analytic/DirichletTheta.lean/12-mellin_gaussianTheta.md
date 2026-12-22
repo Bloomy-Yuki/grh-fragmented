@@ -42,8 +42,8 @@ content_hash: e964374de922
 - [`mellin_pow_mul_comp_sq`](10-cpow_smul_thetaSeries-and-2-more.md#frag-92e0e41d)
 
 **Used by:**
-- [`mellin_gaussianTheta_char`](24-mellin_gaussianTheta_char.md#frag-9aa814d6)
 - [`mellin_thetaSeries`](13-mellin_thetaSeries-and-1-more.md#frag-9e1fa2d1)
+- [`mellin_gaussianTheta_char`](24-mellin_gaussianTheta_char.md#frag-9aa814d6)
 <!-- /frag:links -->
 
 <a id="frag-14032d52"></a>

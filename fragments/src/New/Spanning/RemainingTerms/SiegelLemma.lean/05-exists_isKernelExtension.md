@@ -42,8 +42,8 @@ content_hash: 6d8879d6c25e
 - [`mul_eq_zero_of_colSpan_le_ker`](03-finAdeleMatrix_conjTranspose-and-3-more.md#frag-a13cd6f1)
 
 **Used by:**
-- [`IsOrthogonalLift.exists_basis_orthogonal`](../LinkLattice.lean/02-IsOrthogonalLift.exists_basis_orthogonal.md#frag-8b6c40d9) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`nonempty_linkSplitting`](../Cut.lean/17-nonempty_linkSplitting.md#frag-ee14c3e6) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`IsOrthogonalLift.exists_basis_orthogonal`](../LinkLattice.lean/02-IsOrthogonalLift.exists_basis_orthogonal.md#frag-8b6c40d9) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-9ec62600"></a>

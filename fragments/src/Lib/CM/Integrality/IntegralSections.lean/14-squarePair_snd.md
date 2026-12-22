@@ -49,7 +49,7 @@ content_hash: 2f31207571fd
 ## 1 · `squarePair_snd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6f695c4d371d noted=6f695c4d371d -->

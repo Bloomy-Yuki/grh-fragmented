@@ -42,8 +42,8 @@ content_hash: 334e8e25bbe7
 
 **Used by:**
 - [`testToPdReduction`](../../../PadicComparison/Crystalline/ComparisonMap.lean/08-testToPdReduction.md#frag-1ea87536) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`primitiveMap`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/19-oFlatLocConst-and-1-more.md#frag-9970f707) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`thetaIso`](../../../PadicComparison/Descent/TestCovers.lean/11-thetaIso.md#frag-cc56d3ba) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`primitiveMap`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/19-oFlatLocConst-and-1-more.md#frag-9970f707) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`wittLocConstBaseChange`](../../../PadicComparison/Primitive/Periods.lean/06-wittLocConstBaseChange.md#frag-e6322951) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 334e8e25bbe7
 ## 1 · `baseChangeTranspose` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a7b2446017e0 noted=a7b2446017e0 -->

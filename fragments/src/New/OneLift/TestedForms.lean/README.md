@@ -42,7 +42,7 @@
 | 30 | [`mem_sup_ker_sup_range_of_isOrthogonalToFalseLifts`](30-mem_sup_ker_sup_range_of_isOrthogonalToFalseLifts.md) | lemma | 602–627 | — | — | ⬜ | *not described yet* |
 | 31 | [`normSqAt_starProjection_le`](31-normSqAt_starProjection_le.md) | lemma | 630–668 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LabelCharacters.lean](../../../Lib/LocalGL/Green/LabelCharacters.lean/README.md) · [AuxiliaryPair.lean](../../UpperBound/Objects/AuxiliaryPair.lean/README.md)
+**Uses files:** [`src/Lib/LocalGL/Green/LabelCharacters.lean`](../../../Lib/LocalGL/Green/LabelCharacters.lean/README.md) · [`src/New/UpperBound/Objects/AuxiliaryPair.lean`](../../UpperBound/Objects/AuxiliaryPair.lean/README.md)
 
-**Used by files:** [SelmerHypotheses.lean](../../Congruences/GaloisRepresentations/SelmerHypotheses.lean/README.md) · [FitTwists.lean](../../Determinant/Twist/FitTwists.lean/README.md) · [GluedLattices.lean](../ComparisonOperator/GluedLattices.lean/README.md)
+**Used by files:** [`src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`](../../Congruences/GaloisRepresentations/SelmerHypotheses.lean/README.md) · [`src/New/Determinant/Twist/FitTwists.lean`](../../Determinant/Twist/FitTwists.lean/README.md) · [`src/New/OneLift/ComparisonOperator/GluedLattices.lean`](../ComparisonOperator/GluedLattices.lean/README.md)
 <!-- /frag:index -->

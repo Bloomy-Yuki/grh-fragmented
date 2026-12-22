@@ -47,7 +47,7 @@ content_hash: 0e0d2d58bb20
 ## 1 · `instance : IsAbsIntegrallyClosed c.ProdRing` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=50519429262b noted=50519429262b -->

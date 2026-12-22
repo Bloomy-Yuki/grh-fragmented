@@ -43,19 +43,19 @@ content_hash: 0b4f1c5f76e6
 - [`InScalarCoset`](../Climbing.lean/17-IsOpenElement-and-1-more.md#frag-1c07ff36) · `src/New/Spanning/Unfolding/Climbing.lean`
 
 **Used by:**
+- [`secondMoment_fixer_univ_le`](../MomentBounds.lean/10-secondMoment_fixer_univ_le.md#frag-b90eae66) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 - [`secondMoment_fixer_isOpenElement_le`](../MomentBounds.lean/11-secondMoment_fixer_isOpenElement_le.md#frag-041e8624) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 - [`AvoidsScalarCosets.not_normOnePairOccursFrom_zero`](25-AvoidsScalarCosets.not_normOnePairOccursFrom_zero.md#frag-8470c7b3)
 - [`AvoidsScalarCosets.amplitudeSum_compl_besselS_eq`](32-AvoidsScalarCosets.amplitudeSum_compl_besselS_eq.md#frag-aa4a502d)
-- [`avoidsScalarCosets_setOf_exists_apply_eq`](35-avoidsScalarCosets_setOf_exists_apply_eq.md#frag-ab32c919)
-- [`secondMoment_fixer_univ_le`](../MomentBounds.lean/10-secondMoment_fixer_univ_le.md#frag-b90eae66) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 - [`sqrt_secondMoment_compl_besselS_le`](33-sqrt_secondMoment_compl_besselS_le.md#frag-c54db36c)
+- [`avoidsScalarCosets_setOf_exists_apply_eq`](35-avoidsScalarCosets_setOf_exists_apply_eq.md#frag-ab32c919)
 <!-- /frag:links -->
 
 <a id="frag-e75859df"></a>
 ## 1 · `AvoidsScalarCosets` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=17b5f33e1643 noted=17b5f33e1643 -->

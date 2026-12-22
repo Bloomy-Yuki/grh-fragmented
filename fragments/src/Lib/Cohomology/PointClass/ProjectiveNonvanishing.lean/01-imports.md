@@ -37,15 +37,17 @@ content_hash: a04f31d4c83c
 
 **Depends on:**
 - [`EmbeddedInQpBar`](../../../PadicComparison/HodgeTate/GenericFibre.lean/04-EmbeddedInQpBar-and-2-more.md#frag-ab4d2bf5) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Cohomology/Hodge/FixedPointFormula.lean`](../../Hodge/FixedPointFormula.lean/README.md)
+- [`src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`](../ProjectiveSpace.lean/README.md)
+- [`src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`](../../ProjectiveLine/TiltedLineFormula.lean/README.md)
+- [`src/Lib/PadicComparison/HodgeTate/Map.lean`](../../../PadicComparison/HodgeTate/Map.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-dc6eb1a6"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a208cf5946f2 noted=a208cf5946f2 -->
@@ -59,10 +61,7 @@ import Lib.PadicComparison.HodgeTate.Map
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-d5e92dbd"></a>

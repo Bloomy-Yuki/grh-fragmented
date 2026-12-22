@@ -46,17 +46,17 @@ content_hash: fe63c4e821a4
 - [`conjColumnsAtInfinity`](02-conjColumnsAtInfinity.md#frag-e4a2e7f0)
 
 **Used by:**
-- [`exists_tsum_schurWeight_le`](../SchurOrbit.lean/21-exists_tsum_schurWeight_le.md#frag-21977a22) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`exists_isAddFundamentalDomain_columnLattice`](13-exists_isAddFundamentalDomain_columnLattice.md#frag-3a354bf2)
 - [`instance {S : Filling E 𝔰} {c : S.Classes} [HasPrimitiveRoo…`](10-instance-S-Filling-E-s-c-S.Classes-HasPrimitiveRoo.md#frag-60a271dc)
 - [`span_columnLattice`](11-span_columnLattice.md#frag-82302714)
+- [`exists_isAddFundamentalDomain_columnLattice`](13-exists_isAddFundamentalDomain_columnLattice.md#frag-3a354bf2)
+- [`exists_tsum_schurWeight_le`](../SchurOrbit.lean/21-exists_tsum_schurWeight_le.md#frag-21977a22) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 <!-- /frag:links -->
 
 <a id="frag-dbd91f4d"></a>
 ## 1 · `mem_columnLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4b691ab3d47f noted=4b691ab3d47f -->

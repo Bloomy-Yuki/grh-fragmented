@@ -45,7 +45,7 @@ content_hash: 45683e18bf84
 ## 1 · `IsTightFrame.repeat_vectors` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=88c71ae94d04 noted=88c71ae94d04 -->

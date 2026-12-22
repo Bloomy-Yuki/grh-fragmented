@@ -53,15 +53,15 @@ content_hash: 1b4bc0a87892
 - [`modKernel_mul_stdLevel_left`](../KernelLaws.lean/10-modKernel_mul_stdLevel_left.md#frag-20da2cc7) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 
 **Used by:**
-- [`mul_modKernel_mem_rapidOfLevel`](11-mul_modKernel_mem_rapidOfLevel.md#frag-5fc926cc)
 - [`mul_modKernel_mem_rapidFunctions`](10-mul_modKernel_mem_rapidFunctions.md#frag-fee57dcb)
+- [`mul_modKernel_mem_rapidOfLevel`](11-mul_modKernel_mem_rapidOfLevel.md#frag-5fc926cc)
 <!-- /frag:links -->
 
 <a id="frag-8c32eeb2"></a>
 ## 1 · `modKernel_mul_of_reductionGL_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=607759073586 noted=607759073586 -->

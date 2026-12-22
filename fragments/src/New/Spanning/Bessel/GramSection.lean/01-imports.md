@@ -37,15 +37,15 @@ content_hash: bb994ee11da8
 
 **Depends on:**
 - [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/General/Analysis/HolomorphicIntegrals.lean`](../../../../Lib/General/Analysis/HolomorphicIntegrals.lean/README.md)
+- [`src/New/Spanning/Bessel/Basic.lean`](../Basic.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-cf79284f"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a02474ea1bfe noted=a02474ea1bfe -->
@@ -57,10 +57,7 @@ import New.Spanning.Bessel.Basic
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-d9b9a05d"></a>

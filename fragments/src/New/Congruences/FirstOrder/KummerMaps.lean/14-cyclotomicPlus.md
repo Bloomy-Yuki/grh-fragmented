@@ -42,19 +42,19 @@ content_hash: afb297db30ed
 - [`ofGalPlus_mul_eq_or`](11-ofGalPlus_mul_eq_or.md#frag-34bf070d)
 
 **Used by:**
-- [`cyclotomicPlus_eq_one_of_mem_inertiaAbove`, `cyclotomicPlus_eq_one_of_isComplexConj`, `cyclotomicPlus_apply`, `continuous_cyclotomicPlus`](15-cyclotomicPlus_apply-and-3-more.md#frag-063187a5)
-- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d)
-- [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9)
-- [`cyclotomicPlusMod_eq_one`](21-tateTwistPlus_-and-2-more.md#frag-279a3b72)
-- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
+- [`cyclotomicPlus_apply`, `continuous_cyclotomicPlus`, `cyclotomicPlus_eq_one_of_mem_inertiaAbove`, `cyclotomicPlus_eq_one_of_isComplexConj`](15-cyclotomicPlus_apply-and-3-more.md#frag-e0a462e4)
 - [`cyclotomicPlusMod`](18-cyclotomicPlusMod.md#frag-a685a62e)
+- [`cyclotomicPlusMod_eq_one`](21-tateTwistPlus_-and-2-more.md#frag-279a3b72)
+- [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9)
+- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d)
+- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
 <!-- /frag:links -->
 
 <a id="frag-a8140993"></a>
 ## 1 · `cyclotomicPlus` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f0a0874e49eb noted=f0a0874e49eb -->

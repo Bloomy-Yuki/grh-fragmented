@@ -45,7 +45,7 @@ content_hash: d9f80eda4d01
 ## 1 · `continuous_coeff_charpoly` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=94d91dc1a8c3 noted=94d91dc1a8c3 -->

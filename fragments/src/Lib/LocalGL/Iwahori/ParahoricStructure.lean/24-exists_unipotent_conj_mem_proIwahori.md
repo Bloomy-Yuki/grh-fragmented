@@ -45,9 +45,9 @@ content_hash: 2324cccac12e
 
 **Used by:**
 - [`existsUnique_inv_mul_mem_proIwahori`](../HeckeDegrees.lean/07-existsUnique_inv_mul_mem_proIwahori.md#frag-5e366c27) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`dominant_doubleCoset_mul`](../../../Shimura/TraceFormula/TestFunction.lean/04-dominant_doubleCoset_mul.md#frag-6fb66c57) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 - [`compactMean_diagGL_compactMean_diagGL`](26-compactMean_diagGL_compactMean_diagGL.md#frag-afd210da)
 - [`exists_twistedConj_mem_conjProIwahori`](38-exists_twistedConj_mem_conjProIwahori.md#frag-b337b2e8)
+- [`dominant_doubleCoset_mul`](../../../Shimura/TraceFormula/TestFunction.lean/04-dominant_doubleCoset_mul.md#frag-6fb66c57) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-f318bebe"></a>

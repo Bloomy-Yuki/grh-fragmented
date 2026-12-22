@@ -56,8 +56,8 @@ content_hash: 48af59b219bd
 - [`isCharacterCocycle_of_mem_formsMod`](../FittingBlock.lean/25-isCharacterCocycle_of_mem_formsMod.md#frag-e00bd66f) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
 
 **Used by:**
-- [`exists_unit_rows_mem_tiedRows`](45-exists_unit_rows_mem_tiedRows.md#frag-112a39c7)
 - [`exists_mem_fittingIdeal_character`](42-exists_mem_fittingIdeal_character.md#frag-314c96c9)
+- [`exists_unit_rows_mem_tiedRows`](45-exists_unit_rows_mem_tiedRows.md#frag-112a39c7)
 <!-- /frag:links -->
 
 <a id="frag-88cd142c"></a>

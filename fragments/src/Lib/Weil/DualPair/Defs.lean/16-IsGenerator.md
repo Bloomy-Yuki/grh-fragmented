@@ -50,7 +50,7 @@ content_hash: a015e68cb872
 ## 1 · `IsGenerator` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5f004c961c88 noted=5f004c961c88 -->

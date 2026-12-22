@@ -50,7 +50,7 @@ content_hash: 1e6ff47547d3
 ## 1 · `realMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d22f2f2d036e noted=d22f2f2d036e -->

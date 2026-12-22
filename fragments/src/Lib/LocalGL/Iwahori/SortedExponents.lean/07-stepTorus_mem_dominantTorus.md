@@ -40,8 +40,8 @@ content_hash: 12d25c58df12
 - [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 
 **Used by:**
-- [`IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero`](12-IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero.md#frag-0b06da3d)
 - [`IsExponent.quadratic_relation_stepTorus`](11-IsExponent.quadratic_relation_stepTorus.md#frag-65d5dad3)
+- [`IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero`](12-IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero.md#frag-0b06da3d)
 - [`IsExponent.exists_sorted`](15-IsExponent.exists_sorted.md#frag-d8783dd4)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 12d25c58df12
 ## 1 · `stepTorus_mem_dominantTorus` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6c898a3cb3e2 noted=6c898a3cb3e2 -->

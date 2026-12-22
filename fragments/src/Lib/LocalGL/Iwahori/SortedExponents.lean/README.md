@@ -40,7 +40,7 @@
 | 28 | [`Polynomial.prod_X_sub_C_eq_prod_pow_of_card_fiber`](28-Polynomial.prod_X_sub_C_eq_prod_pow_of_card_fiber.md) | lemma | 870–877 | — | — | ⬜ | *not described yet* |
 | 29 | [`New.exists_sorted_of_detChar`](29-New.exists_sorted_of_detChar.md) | lemma | 880–967 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [QuadraticRelation.lean](../QuadraticRelation.lean/README.md) · [LiftingGreenCharacters.lean](../../Shintani/LiftingGreenCharacters.lean/README.md)
+**Uses files:** [`src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`](../QuadraticRelation.lean/README.md) · [`src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`](../../Shintani/LiftingGreenCharacters.lean/README.md)
 
-**Used by files:** [IwahoriCompatibility.lean](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/README.md)
 <!-- /frag:index -->

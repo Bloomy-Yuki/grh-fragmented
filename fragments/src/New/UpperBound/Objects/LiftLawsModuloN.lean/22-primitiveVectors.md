@@ -38,17 +38,17 @@ content_hash: a47b143b000f
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`compUpTo_gluedLift_eq_smul`](55-compUpTo_gluedLift_eq_smul.md#frag-1d122a91)
 - [`doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain`](../../Divisibility/ValuationAtLevel.lean/15-doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain.md#frag-4f5f822f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`sum_charDatum_lastColDatum`](50-sum_charDatum_lastColDatum.md#frag-7c593818)
 - [`glued_eq_direct_direct_upOperator`](51-glued_eq_direct_direct_upOperator.md#frag-895a3aec)
+- [`compUpTo_gluedLift_eq_smul`](55-compUpTo_gluedLift_eq_smul.md#frag-1d122a91)
 <!-- /frag:links -->
 
 <a id="frag-6e2f937a"></a>
 ## 1 · `primitiveVectors` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=97832266ce2f noted=97832266ce2f -->

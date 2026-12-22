@@ -43,8 +43,8 @@ content_hash: c20a529c627b
 **Used by:**
 - [`CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd`](../../../PadicComparison/Crystalline/ComparisonMap.lean/15-CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd.md#frag-aa605063) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`koszulExact_lineEnvelope`](../../../PadicComparison/Crystalline/ComparisonMap.lean/20-koszulExact_lineEnvelope.md#frag-b9fb02f4) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`p_mul_theta_mul_theta_z_dvd_pow`](../../../../New/Congruences/Lifting/ExponentLattices.lean/05-p_mul_theta_mul_theta_z_dvd_pow.md#frag-258d8e7f) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`associated_teichmuller_pow_sub_one`](../../Kisin/PeriodMatrixBasis.lean/08-associated_teichmuller_pow_sub_one.md#frag-76138206) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`p_mul_theta_mul_theta_z_dvd_pow`](../../../../New/Congruences/Lifting/ExponentLattices.lean/05-p_mul_theta_mul_theta_z_dvd_pow.md#frag-258d8e7f) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-037626bb"></a>

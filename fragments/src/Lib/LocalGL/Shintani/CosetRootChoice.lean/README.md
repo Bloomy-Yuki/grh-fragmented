@@ -32,7 +32,7 @@
 | 20 | [`IsRootChoice.conjCount_root`](20-IsRootChoice.conjCount_root.md) | lemma | 489–503 | — | — | ⬜ | *not described yet* |
 | 21 | [`DescendsOnCoset.induce`](21-DescendsOnCoset.induce.md) | lemma | 506–574 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TameActions.lean](../../../GaloisRep/Hilbert90/TameActions.lean/README.md) · [HallAlgebra.lean](../../Green/HallAlgebra.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/Hilbert90/TameActions.lean`](../../../GaloisRep/Hilbert90/TameActions.lean/README.md) · [`src/Lib/LocalGL/Green/HallAlgebra.lean`](../../Green/HallAlgebra.lean/README.md)
 
-**Used by files:** [CosetDescent.lean](../CosetDescent.lean/README.md)
+**Used by files:** [`src/Lib/LocalGL/Shintani/CosetDescent.lean`](../CosetDescent.lean/README.md)
 <!-- /frag:index -->

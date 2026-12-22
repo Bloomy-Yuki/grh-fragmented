@@ -58,7 +58,7 @@ content_hash: e78a650b8034
 ## 1 · `ReadsAt.pairWeil_localDatum_of_mem_stdLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3106b1a9a8ff noted=3106b1a9a8ff -->

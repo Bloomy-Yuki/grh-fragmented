@@ -46,8 +46,8 @@ content_hash: 920e8fcee758
 
 **Used by:**
 - [`exists_polynomial_of_even`](27-exists_polynomial_of_even.md#frag-8dae607a)
-- [`exists_mem_span_monomialSection_eq_theta_pow_mul_eval`](10-exists_mem_span_monomialSection_eq_theta_pow_mul_eval.md#frag-8a8930c2)
 - [`theta_pow_mul_eval_eq_sum`](08-theta_pow_mul_eval_eq_sum.md#frag-de01ebc9)
+- [`exists_mem_span_monomialSection_eq_theta_pow_mul_eval`](10-exists_mem_span_monomialSection_eq_theta_pow_mul_eval.md#frag-8a8930c2)
 - [`mem_span_monomialSection`](25-mem_span_monomialSection.md#frag-1670a3c5)
 <!-- /frag:links -->
 

@@ -44,15 +44,15 @@ content_hash: 00d280df6f07
 - [`rowSubst_detPow`](../../SchurModule/SchurMatrix.lean/09-rowSubst_detPow.md#frag-b0bbe164) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 
 **Used by:**
-- [`exists_int_branching_of_weylKernel`](10-exists_int_branching_of_weylKernel.md#frag-0984c797)
 - [`exists_eval_detPowToPoly_eq_mul_branchKernel`](09-exists_eval_detPowToPoly_eq_mul_branchKernel.md#frag-0f14e891)
+- [`exists_int_branching_of_weylKernel`](10-exists_int_branching_of_weylKernel.md#frag-0984c797)
 <!-- /frag:links -->
 
 <a id="frag-8a3d3700"></a>
 ## 1 · `detPowToPoly_smul_schur_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0acd374b9855 noted=0acd374b9855 -->

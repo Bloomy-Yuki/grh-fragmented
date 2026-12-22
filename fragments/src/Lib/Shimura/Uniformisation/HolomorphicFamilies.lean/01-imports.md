@@ -35,16 +35,19 @@ content_hash: 49359ba31c44
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean` L2–70](../../../../../../src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean#L2-L70) · **File overview:** [HolomorphicFamilies.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/GLn/SchurModule/Basic.lean`](../../../GLn/SchurModule/Basic.lean/README.md)
+- [`src/Lib/General/Geometry/ProjectiveSpace.lean`](../../../General/Geometry/ProjectiveSpace.lean/README.md)
+- [`src/Lib/PadicComparison/Descent/TestCategory.lean`](../../../PadicComparison/Descent/TestCategory.lean/README.md)
+- [`src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`](../../AbelianScheme/TangentCoordinates.lean/README.md)
+- [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`](../../ComplexTheta/AppellHumbertData.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-28ff5897"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4fcfec15141e noted=4fcfec15141e -->
@@ -59,10 +62,7 @@ import Lib.Shimura.ComplexTheta.AppellHumbertData
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-3fa5af73"></a>

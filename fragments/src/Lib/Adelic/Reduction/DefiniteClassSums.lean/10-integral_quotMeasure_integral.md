@@ -50,7 +50,7 @@ content_hash: f7859b0571f9
 ## 1 · `integral_quotMeasure_integral` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=353d15634c4e noted=353d15634c4e -->

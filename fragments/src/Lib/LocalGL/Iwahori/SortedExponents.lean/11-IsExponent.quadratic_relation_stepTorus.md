@@ -40,6 +40,7 @@ content_hash: 0ac8ef4ba48e
 - [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`stepTorus`](06-stepTorus.md#frag-4dbef960)
+- [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`IsExponent.apply_permGL_swap_diagGL_compactMean`](05-IsExponent.apply_permGL_swap_diagGL_compactMean.md#frag-d1d9ed82)
@@ -82,7 +83,7 @@ private lemma IsExponent.quadratic_relation_stepTorus {ξ : (Fin N → Fˣ) →*
           l (ρ (permGL (Equiv.swap i j)) (compactMean ρ.ρ proIwahori z)) +
         (Nat.card 𝓀[F] - 1) • κ := by
 ```
-<sub>`frag:5dba0587` · L196–211 · uses [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`stepTorus`](06-stepTorus.md#frag-4dbef960), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed)</sub>
+<sub>`frag:5dba0587` · L196–211 · uses [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`stepTorus`](06-stepTorus.md#frag-4dbef960), [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +123,7 @@ TODO(agent): one line saying what this block is.
   exact quadratic_relation hcov κ hl.apply_proIwahori h_fix fun u hu ↦
     hκ u hu (v_mulSingle_neg_inv_mul_mulSingle_eq_one hu)
 ```
-<sub>`frag:65d5dad3` · L213–232 · uses [`stepTorus`](06-stepTorus.md#frag-4dbef960), [`IsExponent.apply_permGL_swap_diagGL_compactMean`](05-IsExponent.apply_permGL_swap_diagGL_compactMean.md#frag-d1d9ed82), [`stepTorus_mem_dominantTorus`](07-stepTorus_mem_dominantTorus.md#frag-3ee5d61b), [`transvectionGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-543104f0), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`transvectionGL_apply_diagGL_compactMean`](04-transvectionGL_apply_diagGL_compactMean.md#frag-84490d81), [`transvectionGL_mem_proIwahori`](../ParahoricStructure.lean/20-transvectionGL_mem_proIwahori-and-2-more.md#frag-647892f7) +3 more</sub>
+<sub>`frag:65d5dad3` · L213–232 · uses [`stepTorus`](06-stepTorus.md#frag-4dbef960), [`IsExponent.apply_permGL_swap_diagGL_compactMean`](05-IsExponent.apply_permGL_swap_diagGL_compactMean.md#frag-d1d9ed82), [`stepTorus_mem_dominantTorus`](07-stepTorus_mem_dominantTorus.md#frag-3ee5d61b), [`transvectionGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-543104f0), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`transvectionGL_apply_diagGL_compactMean`](04-transvectionGL_apply_diagGL_compactMean.md#frag-84490d81) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

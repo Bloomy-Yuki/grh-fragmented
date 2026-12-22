@@ -50,7 +50,7 @@ content_hash: 10f0470c217c
 ## 1 · `evalClassReps` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=491766b8cc70 noted=491766b8cc70 -->

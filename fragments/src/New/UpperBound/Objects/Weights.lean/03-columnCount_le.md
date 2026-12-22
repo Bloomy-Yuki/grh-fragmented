@@ -50,7 +50,7 @@ content_hash: 5695573bcb59
 ## 1 · `columnCount_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c3267d88a2cf noted=c3267d88a2cf -->

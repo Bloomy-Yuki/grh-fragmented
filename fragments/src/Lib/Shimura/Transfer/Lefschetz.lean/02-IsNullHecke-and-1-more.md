@@ -43,15 +43,15 @@ content_hash: 25b7d80f3c91
 - [`tauHecke`](../../HeckeTower/Model.lean/23-tauHecke.md#frag-400edc6f) · `src/Lib/Shimura/HeckeTower/Model.lean`
 
 **Used by:**
+- [`New.Variety.Model.isNullHecke_mul_of_kills_weight`](../../Eigenspace.lean/08-New.Variety.Model.isNullHecke_mul_of_kills_weight.md#frag-d79f3e91) · `src/Lib/Shimura/Eigenspace.lean`
 - [`Model.isNullHecke_of_isNullFamily`](25-Model.isNullHecke_of_isNullFamily.md#frag-3f1c1f35)
 - [`New.Variety.trace_definiteForms_rep_eq_zero_of_isNullHecke`](../WeightOccurs.lean/07-New.Variety.trace_definiteForms_rep_eq_zero_of_isNullHecke.md#frag-cf53a7eb) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
-- [`New.Variety.Model.isNullHecke_mul_of_kills_weight`](../../Eigenspace.lean/08-New.Variety.Model.isNullHecke_mul_of_kills_weight.md#frag-d79f3e91) · `src/Lib/Shimura/Eigenspace.lean`
-- [`New.Variety.Model.exists_galois_rep`](../../Eigenspace.lean/12-New.Variety.Model.exists_galois_rep.md#frag-060a722a) · `src/Lib/Shimura/Eigenspace.lean`
 - [`New.GaloisRep.exists_padicRep_of_pel`](../../../GaloisRep/Main/SeedRepresentation.lean/15-New.GaloisRep.exists_padicRep_of_pel.md#frag-20611e7c) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`New.Variety.Model.jumpsRelAt_of_isEigenQuotient`](../../Eigenspace.lean/09-New.Variety.Model.jumpsRelAt_of_isEigenQuotient.md#frag-66391d68) · `src/Lib/Shimura/Eigenspace.lean`
 - [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](../../../GaloisRep/Main/SeedRepresentation.lean/21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-ad418236) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`New.Variety.IsCoefficientSystem`](../WeightOccurs.lean/20-New.Variety.IsCoefficientSystem.md#frag-ca976e8b) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`New.Variety.Model.jumpsRelAt_of_isEigenQuotient`](../../Eigenspace.lean/09-New.Variety.Model.jumpsRelAt_of_isEigenQuotient.md#frag-66391d68) · `src/Lib/Shimura/Eigenspace.lean`
+- [`New.Variety.Model.exists_galois_rep`](../../Eigenspace.lean/12-New.Variety.Model.exists_galois_rep.md#frag-060a722a) · `src/Lib/Shimura/Eigenspace.lean`
 - [`New.Variety.occursInWeight_of_isTestEigenform`](../WeightOccurs.lean/09-New.Variety.occursInWeight_of_isTestEigenform.md#frag-e18faed9) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`New.Variety.IsCoefficientSystem`](../WeightOccurs.lean/20-New.Variety.IsCoefficientSystem.md#frag-ca976e8b) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 <!-- /frag:links -->
 
 <a id="frag-4a27a160"></a>

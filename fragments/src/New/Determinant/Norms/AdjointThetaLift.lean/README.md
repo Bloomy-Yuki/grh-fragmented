@@ -61,7 +61,7 @@
 | 49 | [`heckePolyOnForms_liftHeckeRoot_singleLift_eq_zero`](49-heckePolyOnForms_liftHeckeRoot_singleLift_eq_zero.md) | theorem | 1122–1142 | — | — | ⬜ | *not described yet* |
 | 50 | [`singleLift_principalRep`](50-singleLift_principalRep.md) | theorem | 1145–1162 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [IndexOfProduct.lean](../../../../Lib/General/Groups/IndexOfProduct.lean/README.md) · [SharpData.lean](../../../../Lib/SiegelWeil/RallisInner/SharpData.lean/README.md) · [CharacterLift.lean](../../../OneLift/HeckeValues/CharacterLift.lean/README.md) · [HeckeEigensystems.lean](../../../Spanning/Multiplicities/HeckeEigensystems.lean/README.md)
+**Uses files:** [`src/Lib/General/Groups/IndexOfProduct.lean`](../../../../Lib/General/Groups/IndexOfProduct.lean/README.md) · [`src/Lib/SiegelWeil/RallisInner/SharpData.lean`](../../../../Lib/SiegelWeil/RallisInner/SharpData.lean/README.md) · [`src/New/OneLift/HeckeValues/CharacterLift.lean`](../../../OneLift/HeckeValues/CharacterLift.lean/README.md) · [`src/New/Spanning/Multiplicities/HeckeEigensystems.lean`](../../../Spanning/Multiplicities/HeckeEigensystems.lean/README.md)
 
-**Used by files:** [CharacterLiftNorm.lean](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/README.md) · [EqualMultiplicities.lean](../../../Spanning/Multiplicities/EqualMultiplicities.lean/README.md)
+**Used by files:** [`src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/README.md) · [`src/New/Spanning/Multiplicities/EqualMultiplicities.lean`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/README.md)
 <!-- /frag:index -->

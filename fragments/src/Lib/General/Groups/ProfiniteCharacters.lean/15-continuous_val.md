@@ -39,17 +39,17 @@ content_hash: f53398ce3475
 - [`QZChar`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
-- [`exists_eval_eq`](21-exists_eval_eq.md#frag-02b70212)
-- [`continuous_abelianLift`](17-abelianLift_mk-and-2-more.md#frag-0943583b)
-- [`instance (χ : QZChar G) : Fact (toHom χ).ker.IsOpen`](16-instance-QZChar-G-Fact-toHom-.ker.IsOpen.md#frag-81e235f8)
 - [`isOpen_of_forall_pow_mem`](../../../ClassField/Local/ArtinMap.lean/09-isOpen_of_forall_pow_mem.md#frag-8e4f44dc) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`instance (χ : QZChar G) : Fact (toHom χ).ker.IsOpen`](16-instance-QZChar-G-Fact-toHom-.ker.IsOpen.md#frag-81e235f8)
+- [`continuous_abelianLift`](17-abelianLift_mk-and-2-more.md#frag-0943583b)
+- [`exists_eval_eq`](21-exists_eval_eq.md#frag-02b70212)
 <!-- /frag:links -->
 
 <a id="frag-1e3daee8"></a>
 ## 1 · `continuous_val` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8cf4e7816d8a noted=8cf4e7816d8a -->

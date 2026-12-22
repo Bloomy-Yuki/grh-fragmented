@@ -53,10 +53,10 @@ content_hash: ea71e63ce449
 - [`mem_centredBlock`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/04-mem_doubledBlock-and-3-more.md#frag-b5595775) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
 
 **Used by:**
-- [`paramsCorrespond_neg_gridParam_insert_first`](48-paramsCorrespond_neg_gridParam_insert_first.md#frag-16657d43)
-- [`paramsCorrespond_descentPair`](../Rows.lean/42-paramsCorrespond_descentPair.md#frag-1a3530b3) · `src/New/UpperBound/Objects/Rows.lean`
 - [`paramsCorrespond_grid_succ_left`](44-paramsCorrespond_grid_succ_left.md#frag-53f8d096)
 - [`paramsCorrespond_grid_succ_right`](46-paramsCorrespond_grid_succ_right.md#frag-5b003d31)
+- [`paramsCorrespond_neg_gridParam_insert_first`](48-paramsCorrespond_neg_gridParam_insert_first.md#frag-16657d43)
+- [`paramsCorrespond_descentPair`](../Rows.lean/42-paramsCorrespond_descentPair.md#frag-1a3530b3) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-b1a9d040"></a>

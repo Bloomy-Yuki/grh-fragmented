@@ -45,15 +45,15 @@ content_hash: 5d74668643b8
 - [`solutionLattice`](08-solutionLattice-and-1-more.md#frag-a605bf21)
 
 **Used by:**
-- [`Model.isNullHecke_of_isNullFamily`](25-Model.isNullHecke_of_isNullFamily.md#frag-7e224adb)
 - [`Model.isTangentPoly_localTerm`](23-Model.isTangentPoly_localTerm.md#frag-b9ce5ccf)
+- [`Model.isNullHecke_of_isNullFamily`](25-Model.isNullHecke_of_isNullFamily.md#frag-7e224adb)
 <!-- /frag:links -->
 
 <a id="frag-6e1756cd"></a>
 ## 1 · `isLevelIso_act_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=33260a875ab3 noted=33260a875ab3 -->

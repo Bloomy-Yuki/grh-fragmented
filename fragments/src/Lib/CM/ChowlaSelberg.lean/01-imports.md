@@ -37,15 +37,19 @@ content_hash: 9b084842d565
 
 **Depends on:**
 - [`PrimeSevenModEight`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Analytic/EntireLFunction.lean`](../../Analytic/EntireLFunction.lean/README.md)
+- [`src/Lib/CM/ConjugateCurve.lean`](../ConjugateCurve.lean/README.md)
+- [`src/Lib/CM/KroneckerLimit.lean`](../KroneckerLimit.lean/README.md)
+- [`src/Lib/CM/Integrality/IsogenyIntegrality.lean`](../Integrality/IsogenyIntegrality.lean/README.md)
+- [`src/Lib/ClassField/HeckeL/EulerProduct.lean`](../../ClassField/HeckeL/EulerProduct.lean/README.md)
+- [`src/Lib/ClassField/Places/ValuationSubrings.lean`](../../ClassField/Places/ValuationSubrings.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-6f7fcce6"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2bc49ae182cf noted=2bc49ae182cf -->
@@ -61,10 +65,7 @@ import Lib.ClassField.Places.ValuationSubrings
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-5b8ead29"></a>

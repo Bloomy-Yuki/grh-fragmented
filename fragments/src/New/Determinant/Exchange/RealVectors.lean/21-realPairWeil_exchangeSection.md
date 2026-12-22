@@ -58,7 +58,7 @@ content_hash: 58fbf590c3cd
 ## 1 · `realPairWeil_exchangeSection` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=adcc985b84c2 noted=adcc985b84c2 -->

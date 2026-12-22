@@ -47,7 +47,7 @@
 | 35 | [`span_eq_or_exists_span_eq_mul`](35-span_eq_or_exists_span_eq_mul.md) | lemma | 610–632 | — | — | ⬜ | *not described yet* |
 | 36 | [`prime_inert_or_eq_mul`](36-prime_inert_or_eq_mul.md) | lemma | 635–654 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [EmbeddingsAndDifferent.lean](../EmbeddingsAndDifferent.lean/README.md)
+**Uses files:** [`src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`](../EmbeddingsAndDifferent.lean/README.md)
 
-**Used by files:** [EntireLFunction.lean](../../../Analytic/EntireLFunction.lean/README.md) · [Basic.lean](../../../CM/Sigma/Basic.lean/README.md) · [HeckeData.lean](../../../Shimura/HeckeTower/HeckeData.lean/README.md) · [FieldsAndPlaces.lean](../../../../New/Reduction/Data/FieldsAndPlaces.lean/README.md)
+**Used by files:** [`src/Lib/Analytic/EntireLFunction.lean`](../../../Analytic/EntireLFunction.lean/README.md) · [`src/Lib/CM/Sigma/Basic.lean`](../../../CM/Sigma/Basic.lean/README.md) · [`src/Lib/Shimura/HeckeTower/HeckeData.lean`](../../../Shimura/HeckeTower/HeckeData.lean/README.md) · [`src/New/Reduction/Data/FieldsAndPlaces.lean`](../../../../New/Reduction/Data/FieldsAndPlaces.lean/README.md)
 <!-- /frag:index -->

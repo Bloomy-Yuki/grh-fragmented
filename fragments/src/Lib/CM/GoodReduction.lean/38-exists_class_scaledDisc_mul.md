@@ -47,8 +47,8 @@ content_hash: 450323358c43
 - [`mul_mem_iff_of_halfIdeal`](33-mul_mem_iff_of_halfIdeal.md#frag-3b412a5e)
 
 **Used by:**
-- [`prod_scaledDisc_t`](40-prod_scaledDisc_t.md#frag-0da3a956)
 - [`norm_scaledDisc_le_one`](39-norm_scaledDisc_le_one.md#frag-bd6f335a)
+- [`prod_scaledDisc_t`](40-prod_scaledDisc_t.md#frag-0da3a956)
 <!-- /frag:links -->
 
 <a id="frag-74073851"></a>

@@ -45,14 +45,14 @@ content_hash: 6a77f5a46d43
 - [`intValuation_piN`](../LiftChains.lean/19-card_chosenPlace-and-3-more.md#frag-8c78787d) · `src/New/UpperBound/Objects/LiftChains.lean`
 
 **Used by:**
-- [`inclXFin_mem_chosenLevel`](../../Seesaw/UnfoldingStages.lean/14-inclXFin_mem_chosenLevel.md#frag-05c6bac4) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`filling`](../../../Spanning/Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
-- [`hasLatticeBounds_of_unfoldStage_ne_zero`](../../Seesaw/UnfoldingStages.lean/39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-97021564) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`exists_space_isStd_of_le_and_gram_eq_of_lt`](13-exists_space_isStd_of_le_and_gram_eq_of_lt.md#frag-98c09117)
-- [`isAdmissibleEval_doubleLiftEvalY`](../../Seesaw/GoodDatum.lean/08-isAdmissibleEval_doubleLiftEvalY.md#frag-b5e07b70) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`unfoldStage_eq_zero_of_latticeSplitsAt`](../../Seesaw/UnfoldingStages.lean/38-unfoldStage_eq_zero_of_latticeSplitsAt.md#frag-c8071916) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`map_stringMapFin_latticePlus_gradingY`](../../Seesaw/UnfoldingStages.lean/36-map_stringMapFin_latticePlus_gradingY.md#frag-ce366277) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`smul_mem_cutPoints_iff`](../../Seesaw/Cut.lean/10-smul_mem_cutPoints_iff.md#frag-f38007e2) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`isAdmissibleEval_doubleLiftEvalY`](../../Seesaw/GoodDatum.lean/08-isAdmissibleEval_doubleLiftEvalY.md#frag-b5e07b70) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`inclXFin_mem_chosenLevel`](../../Seesaw/UnfoldingStages.lean/14-inclXFin_mem_chosenLevel.md#frag-05c6bac4) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`map_stringMapFin_latticePlus_gradingY`](../../Seesaw/UnfoldingStages.lean/36-map_stringMapFin_latticePlus_gradingY.md#frag-ce366277) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`unfoldStage_eq_zero_of_latticeSplitsAt`](../../Seesaw/UnfoldingStages.lean/38-unfoldStage_eq_zero_of_latticeSplitsAt.md#frag-c8071916) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`hasLatticeBounds_of_unfoldStage_ne_zero`](../../Seesaw/UnfoldingStages.lean/39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-97021564) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-3be57554"></a>

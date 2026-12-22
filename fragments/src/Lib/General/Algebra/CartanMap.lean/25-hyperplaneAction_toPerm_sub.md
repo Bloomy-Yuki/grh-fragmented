@@ -49,7 +49,7 @@ content_hash: 8cbb8ea38e58
 ## 1 · `hyperplaneAction_toPerm_sub` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=55b39018446c noted=55b39018446c -->

@@ -42,16 +42,16 @@ content_hash: 0e3565fa9c77
 
 **Used by:**
 - [`finMean_labelChar_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/06-finMean_labelChar_radicalHom.md#frag-17ea4ef7) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
+- [`skew_greenTau_labelChar_eq_zero`](../LabelCharacters.lean/08-skew_greenTau_labelChar_eq_zero.md#frag-da9989af) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`rankInner_labelChar_mul_constOne`](../LabelCharacters.lean/09-rankInner_labelChar_mul_constOne.md#frag-a2725dcd) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`rankInner_labelChar`](../LabelCharacters.lean/10-rankInner_labelChar.md#frag-c851bb89) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`skew_greenTau_labelChar_eq_zero`](../LabelCharacters.lean/08-skew_greenTau_labelChar_eq_zero.md#frag-da9989af) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-dab225cb"></a>
 ## 1 · `isCuspidal_greenTau` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e30db0c4ee70 noted=e30db0c4ee70 -->

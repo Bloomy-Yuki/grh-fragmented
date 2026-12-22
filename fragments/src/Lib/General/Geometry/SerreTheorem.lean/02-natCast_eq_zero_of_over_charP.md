@@ -40,17 +40,17 @@ content_hash: f7803b277e92
 
 **Used by:**
 - [`exists_absFrobenius`](03-exists_absFrobenius.md#frag-87011def)
-- [`isLinear_and_pairing_eq_of_reduction`](../../../Shimura/Deformation/TangentBound.lean/08-isLinear_and_pairing_eq_of_reduction.md#frag-9a0c2a08) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`comp_absFrobenius`](05-comp_absFrobenius-and-2-more.md#frag-aef2ce72)
 - [`IsTwistedReduction.exists_comp_eq_smul`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/29-IsTwistedReduction.exists_comp_eq_smul.md#frag-e1db40fb) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`AgreeModEps.ringChar_smul_and_smul_eq_zero`](../../../Shimura/Deformation/TangentBound.lean/05-AgreeModEps.ringChar_smul_and_smul_eq_zero.md#frag-eef69f2a) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`isLinear_and_pairing_eq_of_reduction`](../../../Shimura/Deformation/TangentBound.lean/08-isLinear_and_pairing_eq_of_reduction.md#frag-9a0c2a08) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-8de5c6b6"></a>
 ## 1 · `natCast_eq_zero_of_over_charP` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b0b7460a7414 noted=b0b7460a7414 -->

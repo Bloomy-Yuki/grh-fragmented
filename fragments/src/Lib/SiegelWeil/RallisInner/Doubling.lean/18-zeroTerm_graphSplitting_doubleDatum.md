@@ -51,15 +51,15 @@ content_hash: 92f8d8729a5c
 - [`dataInner_pairWeil`](../../../Weil/DualPair/WeilAction.lean/13-dataInner_pairWeil.md#frag-1a949feb) · `src/Lib/Weil/DualPair/WeilAction.lean`
 
 **Used by:**
-- [`exists_doubling_bound`](20-exists_doubling_bound.md#frag-081cf9b8)
 - [`integral_conj_theta_mul_theta`](19-integral_conj_theta_mul_theta.md#frag-bd75785a)
+- [`exists_doubling_bound`](20-exists_doubling_bound.md#frag-081cf9b8)
 <!-- /frag:links -->
 
 <a id="frag-93bb9a96"></a>
 ## 1 · `zeroTerm_graphSplitting_doubleDatum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5f05210a6ecb noted=5f05210a6ecb -->

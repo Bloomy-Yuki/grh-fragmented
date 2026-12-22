@@ -35,16 +35,15 @@ content_hash: e72d8cc34f3a
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/Unitary/CongruenceLevels.lean` L2–49](../../../../../../src/Lib/Adelic/Unitary/CongruenceLevels.lean#L2-L49) · **File overview:** [CongruenceLevels.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`](../ComponentsAndBlockSums.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-1f50c801"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=51b7e1a0b7ba noted=51b7e1a0b7ba -->
@@ -55,10 +54,7 @@ import Lib.Adelic.Unitary.ComponentsAndBlockSums
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-c61b177a"></a>

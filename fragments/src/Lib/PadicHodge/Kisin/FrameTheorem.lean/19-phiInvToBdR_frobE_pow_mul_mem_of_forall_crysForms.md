@@ -60,10 +60,10 @@ content_hash: 2495c5d5fa00
 - [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 
 **Used by:**
-- [`tau_dvd_of_forall_crysForms`](23-tau_dvd_of_forall_crysForms.md#frag-3414b93d)
-- [`mem_smul_kisinAinf_of_forall_crysForms`](30-mem_smul_kisinAinf_of_forall_crysForms.md#frag-5a0ae8be)
 - [`sum_map_smul_eq_zero_of_sum_smul_eq_zero`](21-sum_map_smul_eq_zero_of_sum_smul_eq_zero.md#frag-b33bbd42)
+- [`tau_dvd_of_forall_crysForms`](23-tau_dvd_of_forall_crysForms.md#frag-3414b93d)
 - [`linearIndependent_n`](27-linearIndependent_n-and-2-more.md#frag-ef0cc761)
+- [`mem_smul_kisinAinf_of_forall_crysForms`](30-mem_smul_kisinAinf_of_forall_crysForms.md#frag-5a0ae8be)
 <!-- /frag:links -->
 
 <a id="frag-780ff8b2"></a>

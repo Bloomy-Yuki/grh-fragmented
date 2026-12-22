@@ -51,7 +51,7 @@ content_hash: 254bc1a977ed
 ## 1 · `eventually_eq_one_of_finite_image_inertia` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9344c2763b0d noted=9344c2763b0d -->

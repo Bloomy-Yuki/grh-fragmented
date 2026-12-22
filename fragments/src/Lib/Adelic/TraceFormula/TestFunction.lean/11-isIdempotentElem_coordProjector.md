@@ -39,28 +39,28 @@ content_hash: a8b515087ed7
 - [`coordProjector`](10-coordProjector.md#frag-b3beaa03)
 
 **Used by:**
-- [`isImage_blockLocus_smul`](../CoprimeFactors.lean/42-isImage_blockLocus_smul.md#frag-027a6a69) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`map_radicalHom_coordProjector`](12-map_radicalHom_coordProjector.md#frag-23dd7afc)
-- [`eq_zero_of_coprime_factors`](../CoprimeFactors.lean/48-eq_zero_of_coprime_factors.md#frag-2726a9b5) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`sum_coeff_tupleIdem_radicalHom`](../CuspidalType.lean/11-sum_coeff_tupleIdem_radicalHom.md#frag-31eb1e2c) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
-- [`finMean_labelChar_radicalHom`](../CuspidalType.lean/06-finMean_labelChar_radicalHom.md#frag-3b0ae107) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
-- [`IsCuspidalAt`](13-IsCuspidalAt.md#frag-3ce3dde0)
-- [`exists_mem_iwasawaSet_semiconjBy`](../CoprimeFactors.lean/20-exists_mem_iwasawaSet_semiconjBy.md#frag-6b2f21b0) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`exists_mem_iwasawaSet_semiconjBy`](../CoprimeFactors.lean/20-exists_mem_iwasawaSet_semiconjBy.md#frag-c3b0e984) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
 - [`exists_mul_mem_iwasawaSet`](../CoprimeFactors.lean/21-exists_mul_mem_iwasawaSet.md#frag-6f5b511a) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`exists_radicalHom_reduceGL_eq`](14-exists_radicalHom_reduceGL_eq.md#frag-857fb405)
-- [`simClassOf_radicalHom`](../CuspidalType.lean/04-simClassOf_radicalHom.md#frag-906f3db2) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
-- [`IsCuspidalAt.exists_sum_translate_eq_zero`](15-IsCuspidalAt.exists_sum_translate_eq_zero.md#frag-beffec03)
-- [`integral_indicator_iwasawaSet_mul`](../CoprimeFactors.lean/41-integral_indicator_iwasawaSet_mul.md#frag-c09432ff) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`sum_coeff_labelIdem_radicalHom`](../CuspidalType.lean/07-sum_coeff_labelIdem_radicalHom.md#frag-c8c4dcc7) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
-- [`isCuspidalAt_convIndicator_tupleIdem`](../CuspidalType.lean/12-isCuspidalAt_convIndicator_tupleIdem.md#frag-d33742b3) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
 - [`isSlice_blockLocus`](../CoprimeFactors.lean/38-isSlice_blockLocus.md#frag-e9168825) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`integral_indicator_iwasawaSet_mul`](../CoprimeFactors.lean/41-integral_indicator_iwasawaSet_mul.md#frag-c09432ff) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`isImage_blockLocus_smul`](../CoprimeFactors.lean/42-isImage_blockLocus_smul.md#frag-027a6a69) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`eq_zero_of_coprime_factors`](../CoprimeFactors.lean/48-eq_zero_of_coprime_factors.md#frag-2726a9b5) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`simClassOf_radicalHom`](../CuspidalType.lean/04-simClassOf_radicalHom.md#frag-906f3db2) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
+- [`finMean_labelChar_radicalHom`](../CuspidalType.lean/06-finMean_labelChar_radicalHom.md#frag-3b0ae107) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
+- [`sum_coeff_labelIdem_radicalHom`](../CuspidalType.lean/07-sum_coeff_labelIdem_radicalHom.md#frag-c8c4dcc7) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
+- [`sum_coeff_tupleIdem_radicalHom`](../CuspidalType.lean/11-sum_coeff_tupleIdem_radicalHom.md#frag-31eb1e2c) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
+- [`isCuspidalAt_convIndicator_tupleIdem`](../CuspidalType.lean/12-isCuspidalAt_convIndicator_tupleIdem.md#frag-d33742b3) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
+- [`map_radicalHom_coordProjector`](12-map_radicalHom_coordProjector.md#frag-23dd7afc)
+- [`IsCuspidalAt`](13-IsCuspidalAt.md#frag-3ce3dde0)
+- [`exists_radicalHom_reduceGL_eq`](14-exists_radicalHom_reduceGL_eq.md#frag-857fb405)
+- [`IsCuspidalAt.exists_sum_translate_eq_zero`](15-IsCuspidalAt.exists_sum_translate_eq_zero.md#frag-d8bcd8c1)
 <!-- /frag:links -->
 
 <a id="frag-f2a443e9"></a>
 ## 1 · `isIdempotentElem_coordProjector` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d8c220196204 noted=d8c220196204 -->

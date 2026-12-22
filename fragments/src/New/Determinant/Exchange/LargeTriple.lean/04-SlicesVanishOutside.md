@@ -44,20 +44,20 @@ content_hash: a1803ca6e2fb
 - [`stdForm`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`rowColExchangeIdentity_of_periods`](37-rowColExchangeIdentity_of_periods.md#frag-0a0c8741)
+- [`centreCoeff_thetaIntegral_localDatum_eq_zero`](08-centreCoeff_thetaIntegral_localDatum_eq_zero.md#frag-cc376250)
 - [`thetaTerm_eq_and_centreCoeff_eq_zero`](09-thetaTerm_eq_and_centreCoeff_eq_zero.md#frag-3287a9b3)
+- [`hasIntegrableTerms_and_centreCoeff_thetaLarge_eq_zero`](33-hasIntegrableTerms_and_centreCoeff_thetaLarge_eq_zero.md#frag-ce104370)
 - [`exists_centreCoeff_eq_mul_of_isPeriodIdentity`](35-exists_centreCoeff_eq_mul_of_isPeriodIdentity.md#frag-7226b470)
 - [`exists_thetaLarge_eq_smul_of_isPeriodIdentity`](36-exists_thetaLarge_eq_smul_of_isPeriodIdentity.md#frag-a18125b8)
+- [`rowColExchangeIdentity_of_periods`](37-rowColExchangeIdentity_of_periods.md#frag-0a0c8741)
 - [`exists_rowColExchangeIdentity_sum`](../RealVectors.lean/27-exists_rowColExchangeIdentity_sum.md#frag-b36ba364) · `src/New/Determinant/Exchange/RealVectors.lean`
-- [`centreCoeff_thetaIntegral_localDatum_eq_zero`](08-centreCoeff_thetaIntegral_localDatum_eq_zero.md#frag-cc376250)
-- [`hasIntegrableTerms_and_centreCoeff_thetaLarge_eq_zero`](33-hasIntegrableTerms_and_centreCoeff_thetaLarge_eq_zero.md#frag-ce104370)
 <!-- /frag:links -->
 
 <a id="frag-bccc7b39"></a>
 ## 1 · `SlicesVanishOutside` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4ccfffcd4457 noted=4ccfffcd4457 -->

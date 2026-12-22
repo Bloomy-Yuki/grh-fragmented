@@ -60,8 +60,8 @@ content_hash: 4c8c5a0208ba
 - [`comp_restrict_pull_map`](05-comp_restrict_pull_map.md#frag-30f27aea)
 
 **Used by:**
-- [`lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq_zero`](12-lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq.md#frag-1cce1634)
 - [`etaOneClass_eq_zero_of_hasUniversalPoints`](07-etaOneClass_eq_zero_of_hasUniversalPoints.md#frag-2473c8de)
+- [`lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq_zero`](12-lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq.md#frag-1cce1634)
 <!-- /frag:links -->
 
 <a id="frag-d9eb5e24"></a>

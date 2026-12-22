@@ -42,8 +42,8 @@ content_hash: 9d2ccf7577e6
 - [`mem_idelesUnitOff`](03-locIdele_apply_self-and-9-more.md#frag-6309ca65)
 
 **Used by:**
-- [`exists_valuation_eq_exp_mul`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/05-exists_valuation_eq_exp_mul.md#frag-34a48010) · `src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`
 - [`finIdeleAbs_adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/29-finIdeleAbs_adeleNorm.md#frag-4222dac9) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
+- [`exists_valuation_eq_exp_mul`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/05-exists_valuation_eq_exp_mul.md#frag-34a48010) · `src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`
 - [`exists_isScalarFrame_of_gram_eq`](../../../Shimura/HeckeTower/HeckeData.lean/31-exists_isScalarFrame_of_gram_eq.md#frag-63870bff) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`relIndex_norm_unit_pow`](../../Global/AlbertBrauerHasseNoether.lean/23-relIndex_norm_unit_pow.md#frag-8f48bdcc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 <!-- /frag:links -->

@@ -38,18 +38,18 @@ content_hash: 30ce5a92810e
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`PadicTest.perfectRing_quotient_tiltNearZeros`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/21-PadicTest.perfectRing_quotient_tiltNearZeros.md#frag-1682d10f) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`injective_rTensor_of_field_maps_factor`](13-injective_rTensor_of_field_maps_factor.md#frag-47d5229b)
 - [`exists_tensorPush_ne_zero_of_isChain`](../../../PadicComparison/Descent/AlmostDescent.lean/19-exists_tensorPush_ne_zero_of_isChain.md#frag-56ea00de) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`exists_tensorPush_ne_zero_and_dvd_total`](../../../PadicComparison/Descent/AlmostDescent.lean/25-exists_tensorPush_ne_zero_and_dvd_total.md#frag-5a517696) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`exists_perfect_valuationRing_factor`](../../../PadicComparison/Descent/AlmostDescent.lean/21-exists_perfect_valuationRing_factor.md#frag-cda2da3c) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`exists_tensorPush_ne_zero_and_dvd_total`](../../../PadicComparison/Descent/AlmostDescent.lean/25-exists_tensorPush_ne_zero_and_dvd_total.md#frag-5a517696) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`PadicTest.perfectRing_quotient_tiltNearZeros`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/21-PadicTest.perfectRing_quotient_tiltNearZeros.md#frag-1682d10f) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-5a1c27b7"></a>
 ## 1 · `isReduced_of_perfectRing` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cd93c069afc1 noted=cd93c069afc1 -->

@@ -49,7 +49,7 @@ content_hash: 66367ddd06ef
 ## 1 · `copyExponent_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ef9cb8826b48 noted=ef9cb8826b48 -->

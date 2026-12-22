@@ -49,9 +49,9 @@ content_hash: 4e3aa4627787
 - [`betaKInE_mem_or_star_mem`](12-betaKInE_mem_or_star_mem.md#frag-49ff4ca3)
 
 **Used by:**
-- [`sum_mul_conj_mem_quadInt`](../../Vacuum/TightFrames.lean/11-sum_mul_conj_mem_quadInt.md#frag-3809fee4) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`v_neg_inv_sqrtNegDInE_mul_alpha_mul_star`](24-v_neg_inv_sqrtNegDInE_mul_alpha_mul_star.md#frag-53bb82e9)
 - [`ideleAbs_alpha_eq_prod`](30-ideleAbs_alpha_eq_prod.md#frag-67d741f9)
+- [`sum_mul_conj_mem_quadInt`](../../Vacuum/TightFrames.lean/11-sum_mul_conj_mem_quadInt.md#frag-3809fee4) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`New.Parameters.exists_intCast_eq_norm_archCoords_sq`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/10-New.Parameters.exists_intCast_eq_norm_archCoords_sq.md#frag-7d3f720e) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 

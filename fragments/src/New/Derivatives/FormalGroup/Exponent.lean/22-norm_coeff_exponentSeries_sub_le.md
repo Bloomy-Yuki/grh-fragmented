@@ -49,15 +49,15 @@ content_hash: 5c0356ee07ed
 - [`norm_piPrime_pow_div_le`](11-norm_piPrime_pow_div_le.md#frag-ac7e4340)
 
 **Used by:**
-- [`exists_seriesToCp_eq_exponentSeries_of_ramified`](24-exists_seriesToCp_eq_exponentSeries_of_ramified.md#frag-3eff87c2)
 - [`exists_seriesToCp_eq_exponentSeries_of_inert`](23-exists_seriesToCp_eq_exponentSeries_of_inert.md#frag-c31fd4a7)
+- [`exists_seriesToCp_eq_exponentSeries_of_ramified`](24-exists_seriesToCp_eq_exponentSeries_of_ramified.md#frag-3eff87c2)
 <!-- /frag:links -->
 
 <a id="frag-11b32c2d"></a>
 ## 1 · `norm_coeff_exponentSeries_sub_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=346a9988015b noted=346a9988015b -->

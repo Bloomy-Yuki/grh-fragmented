@@ -43,16 +43,16 @@ content_hash: bba4cb949693
 - [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`New.Selmer.relLength_ribetCocycles_le`](07-New.Selmer.relLength_ribetCocycles_le.md#frag-20e50362)
-- [`New.Selmer.comesFromClass_of_mem_ribetCocycles`](06-New.Selmer.comesFromClass_of_mem_ribetCocycles.md#frag-c4af61c9)
 - [`New.Selmer.relLength_le_of_comesFromClass`](05-New.Selmer.relLength_le_of_comesFromClass.md#frag-c7decd19)
+- [`New.Selmer.comesFromClass_of_mem_ribetCocycles`](06-New.Selmer.comesFromClass_of_mem_ribetCocycles.md#frag-c4af61c9)
+- [`New.Selmer.relLength_ribetCocycles_le`](07-New.Selmer.relLength_ribetCocycles_le.md#frag-20e50362)
 <!-- /frag:links -->
 
 <a id="frag-f3792a21"></a>
 ## 1 · `New.Selmer.ComesFromClass` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=333bce6c2882 noted=333bce6c2882 -->

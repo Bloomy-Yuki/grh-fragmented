@@ -49,57 +49,57 @@ content_hash: 23256054d4ea
 - [`stdOrders`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-4e016f40) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
 **Used by:**
-- [`LiesOver`](../SidePoints.lean/14-LiesOver.md#frag-0056a1a0) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`relLength_constantAt_range_deepConstants_le`](../FewLowJumps.lean/16-relLength_constantAt_range_deepConstants_le.md#frag-006c16f2) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`relLength_constantAt_deepConstants_le`](../FewLowJumps.lean/22-relLength_constantAt_deepConstants_le.md#frag-129174f0) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`mem_deepElements_iff_mem_range_and_invariantsMod`](../FewLowJumps.lean/03-mem_locKisinPart_kerWithOrders_iff-and-2-more.md#frag-17ee00ef) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`mem_liftIdeal_iff`, `phi_pow_smul_constantAt`, `p_pow_mem_liftIdeal_self`](23-mem_liftIdeal_iff-and-2-more.md#frag-e3eeecf5)
 - [`mul_E_pow_mem_liftIdeal_one`](24-mul_E_pow_mem_liftIdeal_one.md#frag-1a32523e)
-- [`deepElements`, `pointsOver`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-285b8c41) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`constantAt_mem_stdOrdersPart`](27-constantAt_mem_stdOrdersPart.md#frag-360a4e2c)
-- [`phi_pow_smul_constantAt`, `mem_liftIdeal_iff`, `p_pow_mem_liftIdeal_self`](23-mem_liftIdeal_iff-and-2-more.md#frag-3852f0a9)
-- [`mem_liftIdeal_of_mul_eq_mul_smul_sub`](33-mem_liftIdeal_of_mul_eq_mul_smul_sub.md#frag-3dae2fee)
-- [`pointsOver_nonempty_of_costs`](../SidePoints.lean/35-pointsOver_nonempty_of_costs.md#frag-529b2361) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`projTrivial_depthOperator_eq_zero`](../SidePoints.lean/31-projTrivial_depthOperator_eq_zero.md#frag-5b4e64fa) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`PairingSide.projTrivial_coeff_sub_mem_withOrders`](../LongGap.lean/13-PairingSide.projTrivial_coeff_sub_mem_withOrders.md#frag-68632b71) · `src/New/Congruences/Lifting/LongGap.lean`
-- [`pointsOver_nonempty_of_killsCokernel`](../SidePoints.lean/28-pointsOver_nonempty_of_killsCokernel.md#frag-7455b439) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`phi_pow_smul_mem_liftIdeal_iff`](28-phi_pow_smul_mem_liftIdeal_iff.md#frag-766458ee)
+- [`mem_liftIdeal_of_mul_eq_mul_smul_sub`](33-mem_liftIdeal_of_mul_eq_mul_smul_sub.md#frag-3dae2fee)
+- [`exists_forall_z_pow_mem_liftIdeal`](41-exists_forall_z_pow_mem_liftIdeal.md#frag-f7aef677)
+- [`mem_deepElements_iff_mem_range_and_invariantsMod`](../FewLowJumps.lean/03-mem_locKisinPart_kerWithOrders_iff-and-2-more.md#frag-17ee00ef) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`pow_smul_constantAt_mem_deepConstants`](../FewLowJumps.lean/14-pow_smul_constantAt_mem_deepConstants.md#frag-d8fbe5d9) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`relLength_deepConstants_add_one_le`](../FewLowJumps.lean/15-relLength_deepConstants_add_one_le.md#frag-adabae14) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`wittPairing_constantAt_one`](../SidePoints.lean/38-wittPairing_constantAt_one.md#frag-b59fab46) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`projTrivial_sum_of_liesOver`](../SafeMoves.lean/10-liesOver_of_mem_pointsOver-and-2-more.md#frag-c1b42951) · `src/New/Congruences/Lifting/SafeMoves.lean`
+- [`relLength_constantAt_range_deepConstants_le`](../FewLowJumps.lean/16-relLength_constantAt_range_deepConstants_le.md#frag-abeb4b2b) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`relLength_constantAt_deepConstants_le`](../FewLowJumps.lean/22-relLength_constantAt_deepConstants_le.md#frag-129174f0) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`relLength_iInf_comap_deepConstants_le`](../FewLowJumps.lean/27-relLength_iInf_comap_deepConstants_le.md#frag-f49792e3) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`exists_relLength_le_and_isScaledCupCoboundary`](../FewLowJumps.lean/28-exists_relLength_le_and_isScaledCupCoboundary.md#frag-d0c4b184) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`PairingSide.projTrivial_coeff_sub_mem_withOrders`](../LongGap.lean/13-PairingSide.projTrivial_coeff_sub_mem_withOrders.md#frag-c4385c14) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`PairingSide.exists_wittMap_sub_smul_constantAt_mem_of_long_gap`](../LongGap.lean/15-PairingSide.exists_wittMap_sub_smul_constantAt_mem_of_long_g.md#frag-c9d42897) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`PairingSide.pointsOver_nonempty_of_long_gap`](../LongGap.lean/16-PairingSide.pointsOver_nonempty_of_long_gap.md#frag-d070ad24) · `src/New/Congruences/Lifting/LongGap.lean`
-- [`exists_relLength_le_and_isScaledCupCoboundary`](../FewLowJumps.lean/28-exists_relLength_le_and_isScaledCupCoboundary.md#frag-d0c4b184) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`relLength_iInf_comap_deepConstants_le`](../FewLowJumps.lean/27-relLength_iInf_comap_deepConstants_le.md#frag-d0f4e726) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`pow_smul_constantAt_mem_deepConstants`](../FewLowJumps.lean/14-pow_smul_constantAt_mem_deepConstants.md#frag-d8fbe5d9) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`projTrivial_sum_of_liesOver`](../SafeMoves.lean/10-liesOver_of_mem_pointsOver-and-2-more.md#frag-c1b42951) · `src/New/Congruences/Lifting/SafeMoves.lean`
+- [`deepElements`, `pointsOver`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-285b8c41) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`LiesOver`](../SidePoints.lean/14-LiesOver.md#frag-0056a1a0) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`pointsOver_nonempty_of_killsCokernel`](../SidePoints.lean/28-pointsOver_nonempty_of_killsCokernel.md#frag-7455b439) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`projTrivial_depthOperator_eq_zero`](../SidePoints.lean/31-projTrivial_depthOperator_eq_zero.md#frag-5b4e64fa) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`pointsOver_nonempty_of_costs`](../SidePoints.lean/35-pointsOver_nonempty_of_costs.md#frag-529b2361) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`zTauUnit_inv_smul_sub_mem_kerWithOrders`](../SidePoints.lean/36-zTauUnit_inv_smul_sub_mem_kerWithOrders-and-1-more.md#frag-f4a6897a) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`exists_forall_z_pow_mem_liftIdeal`](41-exists_forall_z_pow_mem_liftIdeal.md#frag-f7aef677)
-- [`p_pow_mul_z_pow_div_mem_liftIdeal`](40-p_pow_mul_z_pow_div_mem_liftIdeal.md#frag-00358f7a)
-- [`p_pow_mul_z_pow_mem_liftIdeal_of_le`](39-p_pow_mul_z_pow_mem_liftIdeal_of_le.md#frag-0a455e09)
-- [`p_pow_mul_z_pow_pred_mem_liftIdeal`](38-p_pow_mul_z_pow_pred_mem_liftIdeal.md#frag-107ec3e7)
-- [`killsCokernel_of_p_pow_mem_liftIdeal`](26-killsCokernel_of_p_pow_mem_liftIdeal.md#frag-124e29a0)
-- [`mem_liftIdeal_of_mul_E_pow`](37-mem_liftIdeal_of_mul_E_pow.md#frag-12994655)
-- [`mem_liftIdeal_of_eq_zTau_mul_smul_sub`](34-mem_liftIdeal_of_eq_zTau_mul_smul_sub.md#frag-3ab858c2)
-- [`mem_liftIdeal_zero_of_mem_liftIdeal_one_letterFrob`](36-mem_liftIdeal_zero_of_mem_liftIdeal_one_letterFrob.md#frag-3b470ef8)
-- [`exists_z_pow_mem_liftIdeal`](42-exists_z_pow_mem_liftIdeal.md#frag-416c8050)
-- [`mem_liftIdeal_of_eq_mul_smul_sub`](35-mem_liftIdeal_of_eq_mul_smul_sub.md#frag-4fdfa01f)
-- [`PairingSide.exists_lift_pow_smul_of_killsCokernel_stepBack`](../LongGap.lean/14-PairingSide.exists_lift_pow_smul_of_killsCokernel_stepBack.md#frag-50933dc2) · `src/New/Congruences/Lifting/LongGap.lean`
-- [`killsCokernel_of_isUnramified`](44-killsCokernel_of_isUnramified.md#frag-7cd15851)
-- [`exists_lift_of_mem_liftIdeal`](30-exists_lift_of_mem_liftIdeal.md#frag-ada439a2)
-- [`p_pow_mul_z_pow_mem_liftIdeal_iff`](29-p_pow_mul_z_pow_mem_liftIdeal_iff.md#frag-bc254383)
+- [`wittPairing_constantAt_one`](../SidePoints.lean/38-wittPairing_constantAt_one.md#frag-b59fab46) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`liftIdeal_le_of_p_pow_mem`](25-liftIdeal_le_of_p_pow_mem.md#frag-d7ea6836)
-- [`killsCokernel_zero_of_jumps_le`](46-killsCokernel_zero_of_jumps_le.md#frag-d8677312)
+- [`killsCokernel_of_p_pow_mem_liftIdeal`](26-killsCokernel_of_p_pow_mem_liftIdeal.md#frag-124e29a0)
+- [`p_pow_mul_z_pow_mem_liftIdeal_iff`](29-p_pow_mul_z_pow_mem_liftIdeal_iff.md#frag-bc254383)
+- [`exists_lift_of_mem_liftIdeal`](30-exists_lift_of_mem_liftIdeal.md#frag-ada439a2)
+- [`mem_liftIdeal_of_eq_zTau_mul_smul_sub`](34-mem_liftIdeal_of_eq_zTau_mul_smul_sub.md#frag-3ab858c2)
+- [`mem_liftIdeal_of_eq_mul_smul_sub`](35-mem_liftIdeal_of_eq_mul_smul_sub.md#frag-4fdfa01f)
+- [`mem_liftIdeal_zero_of_mem_liftIdeal_one_letterFrob`](36-mem_liftIdeal_zero_of_mem_liftIdeal_one_letterFrob.md#frag-3b470ef8)
+- [`mem_liftIdeal_of_mul_E_pow`](37-mem_liftIdeal_of_mul_E_pow.md#frag-8d83b07d)
+- [`p_pow_mul_z_pow_pred_mem_liftIdeal`](38-p_pow_mul_z_pow_pred_mem_liftIdeal.md#frag-107ec3e7)
+- [`p_pow_mul_z_pow_mem_liftIdeal_of_le`](39-p_pow_mul_z_pow_mem_liftIdeal_of_le.md#frag-864b7709)
+- [`p_pow_mul_z_pow_div_mem_liftIdeal`](40-p_pow_mul_z_pow_div_mem_liftIdeal.md#frag-b62e37ca)
+- [`exists_z_pow_mem_liftIdeal`](42-exists_z_pow_mem_liftIdeal.md#frag-d764aa0b)
+- [`killsCokernel_of_isUnramified`](44-killsCokernel_of_isUnramified.md#frag-7cd15851)
 - [`exists_p_pow_mul_z_pow_mem_liftIdeal_and_le`](45-exists_p_pow_mul_z_pow_mem_liftIdeal_and_le.md#frag-f24c931d)
-- [`pointsOver_nonempty_of_fitsWindows`](../DeepPoints.lean/09-pointsOver_nonempty_of_fitsWindows.md#frag-003bd502) · `src/New/Congruences/Lifting/DeepPoints.lean`
-- [`SidePairing.isScaledCupCoboundary_of_gap`](../DeepPoints.lean/07-SidePairing.isScaledCupCoboundary_of_gap.md#frag-0f1db5c0) · `src/New/Congruences/Lifting/DeepPoints.lean`
-- [`pointsOver_nonempty_of_jumps_nonpos`](../DeepPoints.lean/10-pointsOver_nonempty_of_jumps_nonpos.md#frag-500f5c27) · `src/New/Congruences/Lifting/DeepPoints.lean`
-- [`killsCokernel_zero_zero_of_small_jumps`](43-killsCokernel_zero_zero_of_small_jumps.md#frag-82193ac1)
-- [`killsCokernel_of_isKillingCut`](../CutExponentBounds.lean/14-killsCokernel_of_isKillingCut.md#frag-84f39a70) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
-- [`killsCokernel_zero_of_next_le`](../CutExponentBounds.lean/13-killsCokernel_zero_of_next_le.md#frag-86acd2d9) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
-- [`pointsOver_longGapDepth_nonempty`](../CutExponentBounds.lean/18-pointsOver_longGapDepth_nonempty.md#frag-8d7d5948) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
+- [`killsCokernel_zero_of_jumps_le`](46-killsCokernel_zero_of_jumps_le.md#frag-d8677312)
+- [`PairingSide.exists_lift_pow_smul_of_killsCokernel_stepBack`](../LongGap.lean/14-PairingSide.exists_lift_pow_smul_of_killsCokernel_stepBack.md#frag-50933dc2) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_jump`](../CupOrthogonalityBounds.lean/13-KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_ju.md#frag-a5f7d1d6) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`killsCokernel_zero_zero_of_small_jumps`](43-killsCokernel_zero_zero_of_small_jumps.md#frag-82193ac1)
+- [`killsCokernel_zero_of_next_le`](../CutExponentBounds.lean/13-killsCokernel_zero_of_next_le.md#frag-86acd2d9) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
+- [`killsCokernel_of_isKillingCut`](../CutExponentBounds.lean/14-killsCokernel_of_isKillingCut.md#frag-84f39a70) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
+- [`pointsOver_longGapDepth_nonempty`](../CutExponentBounds.lean/18-pointsOver_longGapDepth_nonempty.md#frag-8d7d5948) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
 - [`pointsOver_nonempty_of_gap`](../DeepPoints.lean/06-pointsOver_nonempty_of_gap.md#frag-d26bfcd7) · `src/New/Congruences/Lifting/DeepPoints.lean`
-- [`SidePairing.isScaledCupCoboundary_of_killsCokernel`](../DeepPoints.lean/13-SidePairing.isScaledCupCoboundary_of_killsCokernel.md#frag-fc32450e) · `src/New/Congruences/Lifting/DeepPoints.lean`
+- [`SidePairing.isScaledCupCoboundary_of_gap`](../DeepPoints.lean/07-SidePairing.isScaledCupCoboundary_of_gap.md#frag-0f1db5c0) · `src/New/Congruences/Lifting/DeepPoints.lean`
+- [`pointsOver_nonempty_of_fitsWindows`](../DeepPoints.lean/09-pointsOver_nonempty_of_fitsWindows.md#frag-003bd502) · `src/New/Congruences/Lifting/DeepPoints.lean`
+- [`pointsOver_nonempty_of_jumps_nonpos`](../DeepPoints.lean/10-pointsOver_nonempty_of_jumps_nonpos.md#frag-500f5c27) · `src/New/Congruences/Lifting/DeepPoints.lean`
 - [`SidePairing.isScaledCupCoboundary_of_jumps_nonpos`](../DeepPoints.lean/12-SidePairing.isScaledCupCoboundary_of_jumps_nonpos.md#frag-fc3c6470) · `src/New/Congruences/Lifting/DeepPoints.lean`
+- [`SidePairing.isScaledCupCoboundary_of_killsCokernel`](../DeepPoints.lean/13-SidePairing.isScaledCupCoboundary_of_killsCokernel.md#frag-fc32450e) · `src/New/Congruences/Lifting/DeepPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-03c16b50"></a>

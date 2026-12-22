@@ -40,15 +40,15 @@ content_hash: b25da1007221
 
 **Used by:**
 - [`wittVector_ringHom_ext_of_teichmuller`](../../../PadicHodge/PeriodRings/AxTheorem.lean/04-wittVector_ringHom_ext_of_teichmuller.md#frag-5946ff0b) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
-- [`actAmax`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/14-actAmax.md#frag-8671f329) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`OC.toPadicIntAlgHom`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/07-OC.toPadicIntAlgHom.md#frag-d8a7e435) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`actAmax`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/14-actAmax.md#frag-8671f329) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 <!-- /frag:links -->
 
 <a id="frag-11b2430b"></a>
 ## 1 · `New.Adic.ringHom_ext_of_approx` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1459b654a4d4 noted=1459b654a4d4 -->

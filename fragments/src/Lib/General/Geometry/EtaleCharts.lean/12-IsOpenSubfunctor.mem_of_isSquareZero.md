@@ -42,8 +42,8 @@ content_hash: 25e3593668d8
 - [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`EtaleChart.restrict`](35-EtaleChart.restrict.md#frag-4611ea3c)
 - [`preimage_lift_le_preimage_scaledGraph`](../../../Cohomology/Hodge/FixedPointFormula.lean/13-preimage_lift_le_preimage_scaledGraph.md#frag-dc8f4d2b) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`EtaleChart.restrict`](35-EtaleChart.restrict.md#frag-4611ea3c)
 <!-- /frag:links -->
 
 <a id="frag-119e8c0b"></a>

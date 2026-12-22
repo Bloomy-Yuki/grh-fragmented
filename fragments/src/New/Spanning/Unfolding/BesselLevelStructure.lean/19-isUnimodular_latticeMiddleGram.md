@@ -43,9 +43,9 @@ content_hash: 78aa2001f599
 - [`mem_intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`isUnimodular_latticeMiddle`](22-isUnimodular_latticeMiddle.md#frag-7bec2837)
 - [`IntegralPlace.exists_isIntMatrix_hyperbolicBasis`](../../Frames/StandardLevel.lean/10-IntegralPlace.exists_isIntMatrix_hyperbolicBasis.md#frag-824f6b0c) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`IntegralPlace.exists_isLatticeData`](../../Frames/StandardLevel.lean/18-IntegralPlace.exists_isLatticeData.md#frag-9a82b04e) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`isUnimodular_latticeMiddle`](22-isUnimodular_latticeMiddle.md#frag-7bec2837)
 <!-- /frag:links -->
 
 <a id="frag-625c5eca"></a>

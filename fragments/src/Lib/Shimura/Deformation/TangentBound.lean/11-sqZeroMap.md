@@ -38,21 +38,21 @@ content_hash: d64d7b286c2e
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`sqZeroSpecMap_point_lift`](15-sqZeroSpecMap_point_lift.md#frag-0e8574de)
-- [`sqZeroSpecMap`](14-sqZeroSpecMap.md#frag-108dfd2f)
 - [`toSqZeroSpec`](12-toSqZeroSpec.md#frag-11c207d5)
 - [`exists_point_lift`](13-exists_point_lift.md#frag-2bafc2af)
-- [`eq_zero_of_forall_snd_logarithm_eq_zero`](19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-6491eabe)
-- [`_root_.New.Variety.finrank_tangent_le_card_index_sub_one`](20-_root_.New.Variety.finrank_tangent_le_card_index_sub_one.md#frag-87d0dcb2)
+- [`sqZeroSpecMap`](14-sqZeroSpecMap.md#frag-108dfd2f)
+- [`sqZeroSpecMap_point_lift`](15-sqZeroSpecMap_point_lift.md#frag-0e8574de)
 - [`isInfinitesimal_of_comp_eq_zero`](16-isInfinitesimal_of_comp_eq_zero.md#frag-c6709ee0)
 - [`TangentBoundData`](18-TangentBoundData.md#frag-ee0f488e)
+- [`eq_zero_of_forall_snd_logarithm_eq_zero`](19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-6491eabe)
+- [`_root_.New.Variety.finrank_tangent_le_card_index_sub_one`](20-_root_.New.Variety.finrank_tangent_le_card_index_sub_one.md#frag-87d0dcb2)
 <!-- /frag:links -->
 
 <a id="frag-35223d80"></a>
 ## 1 · `sqZeroMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1c67b0831128 noted=1c67b0831128 -->

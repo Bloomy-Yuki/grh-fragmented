@@ -42,14 +42,14 @@ content_hash: 305c022e723b
 - [`ofSection_eq`](15-ofSection_eq-and-1-more.md#frag-8177e322)
 
 **Used by:**
-- [`New.Variety.ofSection_eq_zero_of_specializes`](../SmoothnessCriterion.lean/15-New.Variety.ofSection_eq_zero_of_specializes.md#frag-01e62d9e) · `src/Lib/General/Geometry/SmoothnessCriterion.lean`
-- [`ProjSpace.landsIn_chart_iff_isUnit`](../ProjectiveSpace.lean/09-ProjSpace.landsIn_chart_iff_isUnit.md#frag-05197615) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
-- [`of_affine`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/14-of_affine.md#frag-09ce8802) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
-- [`exists_landsIn_opens_iff_isUnit`](../ProjectiveSpace.lean/32-exists_landsIn_opens_iff_isUnit.md#frag-2df2a6fa) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
-- [`IsSection.isFrame_of_eq_mul`](30-IsSection.isFrame_of_eq_mul.md#frag-a81832ba)
-- [`exists_mem_eventually_specializes`](../GaloisCovers.lean/09-exists_mem_eventually_specializes.md#frag-b644b0a8) · `src/Lib/General/Geometry/GaloisCovers.lean`
-- [`isDenseFamily_of_isChartPresentation`](../../../Shimura/ThetaModuli/FlatClosure.lean/24-isDenseFamily_of_isChartPresentation.md#frag-cc496566) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
 - [`pointFn_ext`](../DenseComplexPoints.lean/06-pointFn_ext.md#frag-f998445a) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
+- [`exists_mem_eventually_specializes`](../GaloisCovers.lean/09-exists_mem_eventually_specializes.md#frag-b644b0a8) · `src/Lib/General/Geometry/GaloisCovers.lean`
+- [`IsSection.isFrame_of_eq_mul`](30-IsSection.isFrame_of_eq_mul.md#frag-a81832ba)
+- [`ProjSpace.landsIn_chart_iff_isUnit`](../ProjectiveSpace.lean/09-ProjSpace.landsIn_chart_iff_isUnit.md#frag-05197615) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`exists_landsIn_opens_iff_isUnit`](../ProjectiveSpace.lean/32-exists_landsIn_opens_iff_isUnit.md#frag-2df2a6fa) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`New.Variety.ofSection_eq_zero_of_specializes`](../SmoothnessCriterion.lean/15-New.Variety.ofSection_eq_zero_of_specializes.md#frag-01e62d9e) · `src/Lib/General/Geometry/SmoothnessCriterion.lean`
+- [`isDenseFamily_of_isChartPresentation`](../../../Shimura/ThetaModuli/FlatClosure.lean/24-isDenseFamily_of_isChartPresentation.md#frag-cc496566) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
+- [`of_affine`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/14-of_affine.md#frag-09ce8802) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 <!-- /frag:links -->
 
 <a id="frag-c9d00754"></a>

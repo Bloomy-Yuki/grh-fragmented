@@ -50,7 +50,7 @@ content_hash: 8d776b6a7d48
 ## 1 · `besselPeriod_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5a273861e489 noted=5a273861e489 -->

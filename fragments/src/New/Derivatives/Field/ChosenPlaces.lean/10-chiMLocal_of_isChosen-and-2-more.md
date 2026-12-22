@@ -47,13 +47,13 @@ content_hash: b6e218df2d18
 
 **Used by:**
 - [`chiMLocal_apply_eq_one_of_pow_q₁_eq_one`](11-chiMLocal_apply_eq_one_of_pow_q1_eq_one.md#frag-76cf3127)
-- [`chiMLocal_zpow_mul_pow_eq_one`](12-chiMLocal_zpow_mul_pow_eq_one-and-1-more.md#frag-76585e9a)
 - [`IsLiftSetting.exists_isCommonRootPower_of_eq_X_sub_one`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/12-IsLiftSetting.exists_isCommonRootPower_of_eq_X_sub_one.md#frag-b736e954) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`chiMLocal_zpow_mul_pow_eq_one`](12-chiMLocal_zpow_mul_pow_eq_one-and-1-more.md#frag-76585e9a)
 - [`chiMLocal_zpow_ne_one_iff_isChosen`](../../../UpperBound/Objects/LiftChains.lean/33-chiMLocal_zpow_ne_one_iff_isChosen.md#frag-daa6855d) · `src/New/UpperBound/Objects/LiftChains.lean`
-- [`exists_char_hasWeight`](14-exists_char_hasWeight.md#frag-29ee8101)
-- [`heightLe_inv_ratio`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/20-heightLe_inv_ratio.md#frag-3705544e) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`exists_char_hasWeight`](14-exists_char_hasWeight.md#frag-29ee8101)
 - [`chiMLocal_zpow_eq_one_of_not_isChosen`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/03-k_add_six_le_t-and-6-more.md#frag-4e38aafe) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`heightLe_inv_ratio`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/20-heightLe_inv_ratio.md#frag-3705544e) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-6fd5b522"></a>

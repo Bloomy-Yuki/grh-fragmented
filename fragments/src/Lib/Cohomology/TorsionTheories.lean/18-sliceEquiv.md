@@ -57,10 +57,10 @@ content_hash: f52a18d1a6ec
 - [`isPullback_iff`](../Etale/BijectiveComparisons.lean/27-isPullback_iff.md#frag-2edaca94) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
 **Used by:**
+- [`isLerayHirschBasis_lineBasis_of_basis`](../ProjectiveLine/ConstantLineFormula.lean/02-isLerayHirschBasis_lineBasis_of_basis.md#frag-d07094ba) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`TorsionCoeff.sliceEquiv_mulClass`](../ProjectiveLine/TiltedLineFormula.lean/17-TorsionCoeff.sliceEquiv_mulClass.md#frag-1a924904) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`isLerayHirschBasis_lineBasis_of_injective`](../ProjectiveLine/TiltedLineFormula.lean/19-isLerayHirschBasis_lineBasis_of_injective.md#frag-345aef5a) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`hasLineFormula_of_isTodaCancellation`](../ProjectiveLine/TiltedLineFormula.lean/20-hasLineFormula_of_isTodaCancellation.md#frag-702d7822) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`isLerayHirschBasis_lineBasis_of_basis`](../ProjectiveLine/ConstantLineFormula.lean/02-isLerayHirschBasis_lineBasis_of_basis.md#frag-d07094ba) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-7789da6c"></a>

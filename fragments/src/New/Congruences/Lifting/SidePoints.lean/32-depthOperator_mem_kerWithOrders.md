@@ -54,7 +54,7 @@ content_hash: 589221dd9524
 ## 1 · `depthOperator_mem_kerWithOrders` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bb56dcdfd3d6 noted=bb56dcdfd3d6 -->

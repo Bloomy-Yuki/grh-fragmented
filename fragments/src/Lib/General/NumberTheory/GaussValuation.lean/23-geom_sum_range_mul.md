@@ -45,7 +45,7 @@ content_hash: 25974fe65741
 ## 1 · `geom_sum_range_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=115b54545480 noted=115b54545480 -->

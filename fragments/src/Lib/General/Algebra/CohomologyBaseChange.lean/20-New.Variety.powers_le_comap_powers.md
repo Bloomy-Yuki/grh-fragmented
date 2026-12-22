@@ -38,18 +38,18 @@ content_hash: 35fcccff63a4
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`thetaGeneric`](../../../PadicComparison/HodgeTate/GenericFibre.lean/06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-3c6229a4) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`thickeningOver.teichmullerLift_map`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/13-thickeningOver.teichmullerLift_map.md#frag-5a050016) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`mapThickening`](../../../PadicComparison/HodgeTate/GenericFibre.lean/18-mapThickening.md#frag-62dfeac0) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`algebraGenericRing`](../../../PadicComparison/HodgeTate/GenericFibre.lean/04-EmbeddedInQpBar-and-2-more.md#frag-74c2c775) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`thetaGeneric`](../../../PadicComparison/HodgeTate/GenericFibre.lean/06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-3c6229a4) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`mapGeneric`](../../../PadicComparison/HodgeTate/GenericFibre.lean/16-mapGeneric.md#frag-9c4caab2) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`mapThickening`](../../../PadicComparison/HodgeTate/GenericFibre.lean/18-mapThickening.md#frag-62dfeac0) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 <!-- /frag:links -->
 
 <a id="frag-40e385dc"></a>
 ## 1 · `New.Variety.powers_le_comap_powers` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=29618fe8c7e9 noted=29618fe8c7e9 -->

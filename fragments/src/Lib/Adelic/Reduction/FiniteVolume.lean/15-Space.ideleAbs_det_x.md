@@ -48,7 +48,7 @@ content_hash: 095a5aa6d0fa
 ## 1 · `Space.ideleAbs_det_x` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7f1a8d6e4d61 noted=7f1a8d6e4d61 -->

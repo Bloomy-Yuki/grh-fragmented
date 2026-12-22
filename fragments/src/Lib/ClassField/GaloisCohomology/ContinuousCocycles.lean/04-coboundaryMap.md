@@ -38,27 +38,27 @@ content_hash: 2b80001c9857
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_mem_trivialisedCocycles_of_mem_ker`](../../GreenbergWiles/CocycleCounts.lean/09-exists_mem_trivialisedCocycles_of_mem_ker.md#frag-09a256f1) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`exists_padicInt_eq_pow_smul_of_frobEnd_eq`](../../../PadicHodge/BlochKato.lean/26-exists_padicInt_eq_pow_smul_of_frobEnd_eq.md#frag-0b4f5213) · `src/Lib/PadicHodge/BlochKato.lean`
-- [`mem_range_symbolIntertwiningMap`](../../GreenbergWiles/CocycleCounts.lean/07-mem_range_symbolIntertwiningMap.md#frag-17324173) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`exists_pow_mul_coboundary_integral`](../../../PadicHodge/BlochKato.lean/23-exists_pow_mul_coboundary_integral.md#frag-19ec1891) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`coboundary`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-713ebdd2)
 - [`symbolIntertwiningMap`](../../GreenbergWiles/CocycleCounts.lean/06-symbolIntertwiningMap.md#frag-285e4d6f) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`IsPotentiallyCrystalline.exists_coboundary_eq_smul`](../../../PadicHodge/BlochKato.lean/31-IsPotentiallyCrystalline.exists_coboundary_eq_smul.md#frag-28aac951) · `src/Lib/PadicHodge/BlochKato.lean`
-- [`card_mul_pow_le`](../../GreenbergWiles/SelmerRelations.lean/03-card_mul_pow_le.md#frag-399570b6) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
+- [`mem_range_symbolIntertwiningMap`](../../GreenbergWiles/CocycleCounts.lean/07-mem_range_symbolIntertwiningMap.md#frag-17324173) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`exists_mem_trivialisedCocycles_of_mem_ker`](../../GreenbergWiles/CocycleCounts.lean/09-exists_mem_trivialisedCocycles_of_mem_ker.md#frag-09a256f1) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanProjective`](../../GreenbergWiles/CocycleCounts.lean/12-New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanPro.md#frag-6ad03e6b) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
 - [`RelationSetting`](../../GreenbergWiles/Relations.lean/03-RelationSetting.md#frag-4b97ca99) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
+- [`card_mul_pow_le`](../../GreenbergWiles/SelmerRelations.lean/03-card_mul_pow_le.md#frag-399570b6) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
 - [`trivialised_mem_selmer`](../../GreenbergWiles/SelmerRelations.lean/09-trivialised_mem_selmer.md#frag-596924c3) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
 - [`card_relations_ge`](../../GreenbergWiles/SelmerRelations.lean/10-card_relations_ge.md#frag-6ac059b1) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
-- [`New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanProjective`](../../GreenbergWiles/CocycleCounts.lean/12-New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanPro.md#frag-6ad03e6b) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`coboundary`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-713ebdd2)
-- [`crysCocycles.finrank_eq`](../../../PadicHodge/BlochKato.lean/29-crysCocycles.finrank_eq.md#frag-8e94819e) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`exists_pow_mul_coboundary_integral`](../../../PadicHodge/BlochKato.lean/23-exists_pow_mul_coboundary_integral.md#frag-19ec1891) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`exists_padicInt_eq_pow_smul_of_frobEnd_eq`](../../../PadicHodge/BlochKato.lean/26-exists_padicInt_eq_pow_smul_of_frobEnd_eq.md#frag-286dd5ab) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`rank_comap_coboundary_eq`](../../../PadicHodge/BlochKato.lean/27-rank_comap_coboundary_eq.md#frag-d60372cd) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`crysCocycles.finrank_eq`](../../../PadicHodge/BlochKato.lean/29-crysCocycles.finrank_eq.md#frag-8e94819e) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`IsPotentiallyCrystalline.exists_coboundary_eq_smul`](../../../PadicHodge/BlochKato.lean/31-IsPotentiallyCrystalline.exists_coboundary_eq_smul.md#frag-28aac951) · `src/Lib/PadicHodge/BlochKato.lean`
 <!-- /frag:links -->
 
 <a id="frag-f1172f4a"></a>
 ## 1 · `coboundaryMap` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=21add34e32cd noted=21add34e32cd -->

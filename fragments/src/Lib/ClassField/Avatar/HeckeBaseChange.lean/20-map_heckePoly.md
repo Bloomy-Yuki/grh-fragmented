@@ -46,7 +46,7 @@ content_hash: cf32732d1316
 ## 1 · `map_heckePoly` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=514d12d6adef noted=514d12d6adef -->

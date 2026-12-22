@@ -46,8 +46,8 @@ content_hash: 6e241a7c56d5
 - [`IsSectionLift.pull_eq_of_coordSection`](10-IsSectionLift.pull_eq_of_coordSection.md#frag-93afc5e9)
 
 **Used by:**
-- [`IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift`](23-IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift.md#frag-1ec854a7)
 - [`IsThetaStructure.pull_eq_of_picClass_eq`](22-IsThetaStructure.pull_eq_of_picClass_eq.md#frag-663f2a70)
+- [`IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift`](23-IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift.md#frag-1ec854a7)
 <!-- /frag:links -->
 
 <a id="frag-990ff0a2"></a>

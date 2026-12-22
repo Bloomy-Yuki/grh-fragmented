@@ -45,7 +45,7 @@ content_hash: 2163b6506e71
 ## 1 · `mem_twoWindows` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=97308eabd1f3 noted=97308eabd1f3 -->

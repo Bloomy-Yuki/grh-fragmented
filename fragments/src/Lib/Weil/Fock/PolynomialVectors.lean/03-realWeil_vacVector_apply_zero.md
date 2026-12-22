@@ -51,7 +51,7 @@ content_hash: 790c3fc184c3
 ## 1 · `realWeil_vacVector_apply_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4049e67c66dc noted=4049e67c66dc -->

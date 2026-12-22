@@ -35,16 +35,18 @@ content_hash: 1c15f5d4af79
 <!-- frag:links -->
 **Source:** [`src/Lib/General/Analysis/HolomorphicIntegrals.lean` L2–50](../../../../../../src/Lib/General/Analysis/HolomorphicIntegrals.lean#L2-L50) · **File overview:** [HolomorphicIntegrals.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Analysis/GaussianIntegral.lean`](../GaussianIntegral.lean/README.md)
+- [`src/Lib/General/Groups/CongruenceSubgroups.lean`](../../Groups/CongruenceSubgroups.lean/README.md)
+- [`src/Lib/General/Measure/HaarNormalisation.lean`](../../Measure/HaarNormalisation.lean/README.md)
+- [`src/Lib/General/Topology.lean`](../../Topology.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-58d3a61f"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2b0907335731 noted=2b0907335731 -->
@@ -58,10 +60,7 @@ import Lib.General.Topology
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-88eb2c1f"></a>

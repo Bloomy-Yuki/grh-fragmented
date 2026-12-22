@@ -46,15 +46,15 @@ content_hash: 4b4241b40951
 - [`zTauUnit_inv_smul_sub_mem_kerWithOrders`](../SidePoints.lean/36-zTauUnit_inv_smul_sub_mem_kerWithOrders-and-1-more.md#frag-f4a6897a) · `src/New/Congruences/Lifting/SidePoints.lean`
 
 **Used by:**
-- [`SidePairing.isSafeMoveFst_of_killsCokernel`](16-SidePairing.isSafeMoveFst_of_killsCokernel.md#frag-20050ada)
 - [`isSafeMoveFst_of_negativeWindowDepth`](../FewLowJumps.lean/26-isSafeMoveFst_of_negativeWindowDepth.md#frag-9fa71649) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`SidePairing.isSafeMoveFst_of_killsCokernel`](16-SidePairing.isSafeMoveFst_of_killsCokernel.md#frag-20050ada)
 <!-- /frag:links -->
 
 <a id="frag-be2cd371"></a>
 ## 1 · `SidePairing.isSafeMoveFst_of_orders` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0acf622ae278 noted=0acf622ae278 -->

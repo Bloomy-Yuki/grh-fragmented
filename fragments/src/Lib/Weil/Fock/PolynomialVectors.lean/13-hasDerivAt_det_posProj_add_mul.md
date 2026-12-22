@@ -49,7 +49,7 @@ content_hash: b8ef9317e3af
 ## 1 · `hasDerivAt_det_posProj_add_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2bcb551e19c3 noted=2bcb551e19c3 -->

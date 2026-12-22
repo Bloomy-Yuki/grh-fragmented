@@ -52,7 +52,7 @@ content_hash: "288760770520"
 ## 1 · `pairCountScale_le_mainSecondMoment` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1c85c8f9c82f noted=1c85c8f9c82f -->

@@ -47,7 +47,7 @@ content_hash: 0a9b35d516b1
 ## 1 · `instance : Fintype (D.Eigensystem L)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7db478c70925 noted=7db478c70925 -->

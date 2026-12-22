@@ -49,16 +49,16 @@ content_hash: 3eeae38a6467
 - [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 
 **Used by:**
-- [`lift_polyVector_blockDatum_eq_zero`](../PeriodsOfFalseLifts.lean/02-lift_polyVector_blockDatum_eq_zero.md#frag-492bcfa9) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`DescentsVanish.bddAbove_lift`](11-DescentsVanish.bddAbove_lift.md#frag-a46604e0)
 - [`DescentsVanish.of_isEmpty`](15-DescentsVanish.of_isEmpty.md#frag-f3d6ced9)
+- [`lift_polyVector_blockDatum_eq_zero`](../PeriodsOfFalseLifts.lean/02-lift_polyVector_blockDatum_eq_zero.md#frag-492bcfa9) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-a8e1749f"></a>
 ## 1 · `lift_pairThetaKer_swap_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1921bd2f5209 noted=1921bd2f5209 -->

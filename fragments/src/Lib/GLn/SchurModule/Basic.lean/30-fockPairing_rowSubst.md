@@ -43,8 +43,8 @@ content_hash: ab42994be63d
 **Used by:**
 - [`fockPairing_weylKernel_permArray_self`](../GramMatrix.lean/03-fockPairing_weylKernel_permArray_self.md#frag-37faa84a) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 - [`weylGram_mul_fockPairing`](../GramMatrix.lean/04-weylGram_mul_fockPairing.md#frag-4a95d0d6) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`New.schur_mulVec_coeff_nablaBasis`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/35-New.schur_mulVec_coeff_nablaBasis.md#frag-88fc0e5f) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`twoSidedSubst_firstColsCoord`](../../../../New/OneLift/ComparisonOperator/DeterminantProducts.lean/06-twoSidedSubst_firstColsCoord.md#frag-a48ba792) · `src/New/OneLift/ComparisonOperator/DeterminantProducts.lean`
+- [`New.schur_mulVec_coeff_nablaBasis`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/35-New.schur_mulVec_coeff_nablaBasis.md#frag-88fc0e5f) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 <!-- /frag:links -->
 
 <a id="frag-02c78f90"></a>

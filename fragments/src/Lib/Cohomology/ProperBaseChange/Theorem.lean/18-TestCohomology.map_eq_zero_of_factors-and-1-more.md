@@ -43,10 +43,10 @@ content_hash: a56d941ce27b
 - [`TestCohomology.map_comp`](../../Etale/FilteredLimits.lean/22-isRelAffine_zeroPoints-and-2-more.md#frag-f9d61cec) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 
 **Used by:**
-- [`IsProperOver.isOpen_zero_set_and_eq_zero`](25-IsProperOver.isOpen_zero_set_and_eq_zero.md#frag-049c407d)
-- [`map_unitPoints_ι_eq_zero_of_forall_dvd`](21-unitPoints_singleton_le_of_forall_dvd-and-1-more.md#frag-27bf7171)
 - [`IsProperOver.isTestCohomEquiv_field_extension`](20-IsProperOver.isTestCohomEquiv_field_extension.md#frag-4025c804)
+- [`map_unitPoints_ι_eq_zero_of_forall_dvd`](21-unitPoints_singleton_le_of_forall_dvd-and-1-more.md#frag-27bf7171)
 - [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-973e6988)
+- [`IsProperOver.isOpen_zero_set_and_eq_zero`](25-IsProperOver.isOpen_zero_set_and_eq_zero.md#frag-049c407d)
 <!-- /frag:links -->
 
 <a id="frag-66ac6196"></a>

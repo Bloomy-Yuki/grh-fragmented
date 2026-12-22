@@ -47,7 +47,7 @@ content_hash: 36523cf6c6a4
 ## 1 · `firstFactorScale_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b1a49524fcc8 noted=b1a49524fcc8 -->

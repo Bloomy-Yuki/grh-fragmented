@@ -39,15 +39,15 @@ content_hash: 8ff98b847dc1
 - [`kroneckerPi`](03-kroneckerPi.md#frag-73849197)
 
 **Used by:**
-- [`schurMap_leviMonomialValues_mul`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/31-schurMap_leviMonomialValues_mul-and-2-more.md#frag-1f0a608d) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
 - [`exists_weylBesselEquiv`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/46-exists_weylBesselEquiv.md#frag-34b0dab0) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`exists_depthScaling_mul_letterRep_eq`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/20-exists_depthScaling_mul_letterRep_eq.md#frag-5b1995bb) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
-- [`letterRep`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`exists_unitary_besselFn_mul`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/28-exists_unitary_besselFn_mul.md#frag-8f1b1fc4) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
-- [`dualOperator_conjSubst`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/30-dualOperator_conjSubst.md#frag-c181e445) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
 - [`kroneckerPi_symPowMatrix_eq_letterRep`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/28-kroneckerPi_symPowMatrix_eq_letterRep.md#frag-c76672fe) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`exists_depthScaling_mul_letterRep_eq`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/20-exists_depthScaling_mul_letterRep_eq.md#frag-5b1995bb) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 - [`commute_depthScaling_letterRep`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/22-commute_depthScaling_letterRep.md#frag-d10328f7) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 - [`substitutionOperator_map_eq_conj`](../../../../New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean/08-substitutionOperator_map_eq_conj.md#frag-d1f9be38) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
+- [`dualOperator_conjSubst`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/30-dualOperator_conjSubst.md#frag-c181e445) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
+- [`schurMap_leviMonomialValues_mul`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/31-schurMap_leviMonomialValues_mul-and-2-more.md#frag-1f0a608d) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
+- [`letterRep`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 <!-- /frag:links -->
 
 <a id="frag-60c5dccd"></a>

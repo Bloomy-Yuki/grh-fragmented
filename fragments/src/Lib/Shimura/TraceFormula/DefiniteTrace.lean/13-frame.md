@@ -40,23 +40,23 @@ content_hash: 119c0a54cfbe
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`finite_definiteForms_and_trace_eq_finsum_definiteClass`](24-finite_definiteForms_and_trace_eq_finsum_definiteClass.md#frag-0ef0c25e)
-- [`coset_eq_mk_iff`](16-coset_eq_mk_iff.md#frag-12a570e9)
-- [`finite_support_countTerm_definite`](23-finite_support_countTerm_definite.md#frag-27ef7afa)
 - [`isSignedFrame_frame`](14-isSignedFrame_frame.md#frag-93ae3c68)
-- [`trace_definiteForms_eq_finsum_countTerm`](26-trace_definiteForms_eq_finsum_countTerm.md#frag-9673fb40)
-- [`countTerm_orbit`](21-countTerm_orbit.md#frag-97ea7b13)
-- [`trace_definiteForms_eq_finsum_definiteClass`](25-finite_definiteForms-and-1-more.md#frag-9b28983d)
 - [`coset`](15-coset.md#frag-b96a55e7)
+- [`coset_eq_mk_iff`](16-coset_eq_mk_iff.md#frag-12a570e9)
 - [`eq_and_eq_of_coset_eq`](17-eq_and_eq_of_coset_eq.md#frag-ba81ef96)
 - [`isSignedFrame_one_iff`](18-isSignedFrame_one_iff.md#frag-fa01f3d7)
+- [`countTerm_orbit`](21-countTerm_orbit.md#frag-97ea7b13)
+- [`finite_support_countTerm_definite`](23-finite_support_countTerm_definite.md#frag-27ef7afa)
+- [`finite_definiteForms_and_trace_eq_finsum_definiteClass`](24-finite_definiteForms_and_trace_eq_finsum_definiteClass.md#frag-0ef0c25e)
+- [`trace_definiteForms_eq_finsum_definiteClass`](25-finite_definiteForms-and-1-more.md#frag-9b28983d)
+- [`trace_definiteForms_eq_finsum_countTerm`](26-trace_definiteForms_eq_finsum_countTerm.md#frag-9673fb40)
 <!-- /frag:links -->
 
 <a id="frag-a404027f"></a>
 ## 1 · `frame` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1071e5c8eaa0 noted=1071e5c8eaa0 -->

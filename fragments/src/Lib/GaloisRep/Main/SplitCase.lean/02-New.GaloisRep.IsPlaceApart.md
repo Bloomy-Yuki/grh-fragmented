@@ -56,7 +56,7 @@ content_hash: 4bce5d103c62
 ## 1 · `New.GaloisRep.IsPlaceApart` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f0c7a0e646b3 noted=f0c7a0e646b3 -->

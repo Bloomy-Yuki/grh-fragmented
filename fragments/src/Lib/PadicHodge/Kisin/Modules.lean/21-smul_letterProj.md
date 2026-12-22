@@ -46,16 +46,16 @@ content_hash: c4de1d4c2693
 - [`frobGroup_smul_smul`](10-frobGroup_smul_smul.md#frag-3b4cd8af)
 
 **Used by:**
-- [`phi_pow_smul_constantAt`](../../../../New/Congruences/Lifting/CupProductBound.lean/23-mem_liftIdeal_iff-and-2-more.md#frag-3852f0a9) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`gal_smul_letterProj`](22-gal_smul_letterProj.md#frag-59350947)
 - [`phi_pow_smul_mem_letterPart_iff`](26-gal_smul_mem_letterPart-and-3-more.md#frag-7d330a88)
+- [`phi_pow_smul_constantAt`](../../../../New/Congruences/Lifting/CupProductBound.lean/23-mem_liftIdeal_iff-and-2-more.md#frag-3852f0a9) · `src/New/Congruences/Lifting/CupProductBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-1617aa80"></a>
 ## 1 · `smul_letterProj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ebbf0aa11e84 noted=ebbf0aa11e84 -->

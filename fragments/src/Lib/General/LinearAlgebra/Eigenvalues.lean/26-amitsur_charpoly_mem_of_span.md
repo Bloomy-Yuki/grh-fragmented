@@ -38,10 +38,10 @@ content_hash: 4e1d0269d162
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`Selmer.exists_adjugate_polynomial`](../../../../New/Congruences/FirstOrder/RibetMethod.lean/04-Selmer.exists_adjugate_polynomial.md#frag-2e37d50f) · `src/New/Congruences/FirstOrder/RibetMethod.lean`
 - [`amitsur_charpoly_comp_coeff_mem_range`](../../../../New/Congruences/FirstOrder/RibetMethod.lean/03-amitsur_charpoly_comp_coeff_mem_range.md#frag-516bebed) · `src/New/Congruences/FirstOrder/RibetMethod.lean`
-- [`exists_family_algHom_charpoly_mem`](../../../../New/Congruences/FirstOrder/RibetMethod.lean/07-exists_family_algHom_charpoly_mem.md#frag-74e49b54) · `src/New/Congruences/FirstOrder/RibetMethod.lean`
+- [`Selmer.exists_adjugate_polynomial`](../../../../New/Congruences/FirstOrder/RibetMethod.lean/04-Selmer.exists_adjugate_polynomial.md#frag-2e37d50f) · `src/New/Congruences/FirstOrder/RibetMethod.lean`
 - [`Selmer.exists_ribet_polynomial`](../../../../New/Congruences/FirstOrder/RibetMethod.lean/06-Selmer.exists_ribet_polynomial.md#frag-e5e513c7) · `src/New/Congruences/FirstOrder/RibetMethod.lean`
+- [`exists_family_algHom_charpoly_mem`](../../../../New/Congruences/FirstOrder/RibetMethod.lean/07-exists_family_algHom_charpoly_mem.md#frag-74e49b54) · `src/New/Congruences/FirstOrder/RibetMethod.lean`
 <!-- /frag:links -->
 
 <a id="frag-defec6fd"></a>

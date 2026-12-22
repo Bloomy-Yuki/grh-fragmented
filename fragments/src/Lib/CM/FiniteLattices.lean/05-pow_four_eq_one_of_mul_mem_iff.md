@@ -50,7 +50,7 @@ content_hash: 0c857375a02c
 ## 1 · `pow_four_eq_one_of_mul_mem_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=59ebade3d884 noted=59ebade3d884 -->

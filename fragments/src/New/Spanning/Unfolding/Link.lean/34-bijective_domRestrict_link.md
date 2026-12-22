@@ -42,14 +42,14 @@ content_hash: 7c51f3214239
 - [`finrank_link`](33-finrank_link.md#frag-77baf999)
 
 **Used by:**
-- [`linkTargetEquiv`, `linkSourceEquiv`](35-linkSourceEquiv-and-1-more.md#frag-745b1b2d)
+- [`linkSourceEquiv`, `linkTargetEquiv`](35-linkSourceEquiv-and-1-more.md#frag-cb395364)
 <!-- /frag:links -->
 
 <a id="frag-319f8952"></a>
 ## 1 · `bijective_domRestrict_link` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=97cf37b13693 noted=97cf37b13693 -->

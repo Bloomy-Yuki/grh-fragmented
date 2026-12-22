@@ -44,16 +44,16 @@ content_hash: 2227ea5a750f
 
 **Used by:**
 - [`New.isCompact_selfAdjointCodifferent`](34-New.isCompact_selfAdjointCodifferent.md#frag-3f4e00cd)
+- [`instance : MeasureSpace (selfAdjoint (𝔸f E))`](35-instance-MeasureSpace-selfAdjoint-Af-E-and-1-more.md#frag-dbaa84d6)
 - [`New.exists_isAddFundamentalDomain_realAdele`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/08-New.exists_isAddFundamentalDomain_realAdele.md#frag-b9c5cd1e) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`New.norm_sub_one_le_of_normDensity_eq`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/20-New.norm_sub_one_le_of_normDensity_eq.md#frag-d0c80e8a) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`instance : MeasureSpace (selfAdjoint (𝔸f E))`](35-instance-MeasureSpace-selfAdjoint-Af-E-and-1-more.md#frag-dbaa84d6)
 <!-- /frag:links -->
 
 <a id="frag-95c710f8"></a>
 ## 1 · `New.isOpen_selfAdjointCodifferent` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5f3eeebb62e8 noted=5f3eeebb62e8 -->

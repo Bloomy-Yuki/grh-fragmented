@@ -56,19 +56,21 @@ content_hash: c1bb772956da
 - [`levelOf.reduction`](../../Unitary/CongruenceLevels.lean/20-levelOf.reduction.md#frag-8de71884) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`LevelForm.apply_mul_eq_smul`](26-LevelForm.apply_mul_eq_smul.md#frag-b4296c24)
+- [`classIntegral_eq_inv_smul_classSum`](../../Hecke/ClassSums.lean/21-classIntegral_eq_inv_smul_classSum.md#frag-f3b5dc0a) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`levelOf_le_stdLevel`](../../Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`map_classSum`](../../Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-46f7c071) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
-- [`LevelForm.inner_eq_stdClassSum`](32-LevelForm.inner_eq_stdClassSum.md#frag-1e08835b)
-- [`LevelPlaces.LevelForm.inner_eq_petersson`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/02-LevelPlaces.LevelForm.inner_eq_petersson.md#frag-376d2bb1) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`LevelForm.eq_zero_of_innerAt_self`](29-LevelForm.eq_zero_of_innerAt_self.md#frag-56be9ae0)
-- [`CriticalPair.smul_apply_trivialLiftClassSum`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/08-CriticalPair.smul_apply_trivialLiftClassSum.md#frag-6445269f) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`instance : NormedAddCommGroup (S.LevelForm H χ κ e)`](30-instance-NormedAddCommGroup-S.LevelForm-H-e.md#frag-9fdc2c30)
-- [`inner_eq_stdClassSum_gramForm`](../../../../New/OneLift/TestedForms.lean/05-inner_eq_stdClassSum_gramForm.md#frag-a4af7f0f) · `src/New/OneLift/TestedForms.lean`
-- [`norm_sq_trivialLift_eq_sum`](../../../../New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean/14-norm_sq_trivialLift_eq_sum.md#frag-e09a9fdf) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
-- [`normSqAt_eq_re_innerAt`](../../../../New/OneLift/TestedForms.lean/28-normSqAt_eq_re_innerAt.md#frag-e2518969) · `src/New/OneLift/TestedForms.lean`
-- [`normalizedDescent_eq_inner_vectorKernelForm`](../../../../New/Determinant/Norms/VectorKernel.lean/10-normalizedDescent_eq_inner_vectorKernelForm.md#frag-f2a2e25c) · `src/New/Determinant/Norms/VectorKernel.lean`
 - [`LevelForm.conj_innerAt`](28-LevelForm.conj_innerAt.md#frag-ffc2798f)
+- [`LevelForm.eq_zero_of_innerAt_self`](29-LevelForm.eq_zero_of_innerAt_self.md#frag-56be9ae0)
+- [`instance : NormedAddCommGroup (S.LevelForm H χ κ e)`](30-instance-NormedAddCommGroup-S.LevelForm-H-e.md#frag-9fdc2c30)
+- [`LevelForm.inner_eq_stdClassSum`](32-LevelForm.inner_eq_stdClassSum.md#frag-1e08835b)
+- [`normalizedDescent_eq_inner_vectorKernelForm`](../../../../New/Determinant/Norms/VectorKernel.lean/10-normalizedDescent_eq_inner_vectorKernelForm.md#frag-f2a2e25c) · `src/New/Determinant/Norms/VectorKernel.lean`
+- [`norm_sq_trivialLift_eq_sum`](../../../../New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean/14-norm_sq_trivialLift_eq_sum.md#frag-e09a9fdf) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`LevelPlaces.LevelForm.inner_eq_petersson`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/02-LevelPlaces.LevelForm.inner_eq_petersson.md#frag-376d2bb1) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`CriticalPair.smul_apply_trivialLiftClassSum`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/08-CriticalPair.smul_apply_trivialLiftClassSum.md#frag-6445269f) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`inner_eq_stdClassSum_gramForm`](../../../../New/OneLift/TestedForms.lean/05-inner_eq_stdClassSum_gramForm.md#frag-a4af7f0f) · `src/New/OneLift/TestedForms.lean`
+- [`normSqAt_eq_re_innerAt`](../../../../New/OneLift/TestedForms.lean/28-normSqAt_eq_re_innerAt.md#frag-e2518969) · `src/New/OneLift/TestedForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-ed91c40c"></a>
@@ -134,7 +136,7 @@ TODO(agent): one line saying what this block is.
   rw [h_integral, classIntegral_eq_inv_smul_classSum h_left h_right levelOf_le_stdLevel]
   simp [f, Rat.smul_def, map_classSum]
 ```
-<sub>`frag:6348d7e1` · L588–611 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`LevelForm.innerAt`](25-LevelForm.innerAt.md#frag-c09dbd4c), [`stdLevelIndex`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`classIntegral`](../../Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) +13 more</sub>
+<sub>`frag:6348d7e1` · L588–611 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`LevelForm.innerAt`](25-LevelForm.innerAt.md#frag-c09dbd4c), [`stdLevelIndex`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`classIntegral`](../../Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

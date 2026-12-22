@@ -53,7 +53,7 @@ content_hash: 7d7a98d77c09
 ## 1 · `frameImage_mulVec_mem_commonIsotropic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=73163241a9c2 noted=73163241a9c2 -->

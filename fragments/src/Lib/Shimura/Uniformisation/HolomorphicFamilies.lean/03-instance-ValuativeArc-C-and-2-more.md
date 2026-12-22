@@ -40,20 +40,20 @@ content_hash: af4da957aba9
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`isTopologicalAddGroup_complexPoint`](../LieExponential.lean/21-isTopologicalAddGroup_complexPoint.md#frag-00d3e27c) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
-- [`instance : TopologicalSpace (ComplexPoint A)`](../LieExponential.lean/12-instance-TopologicalSpace-ComplexPoint-A.md#frag-06cf3a4c) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 - [`New.Uniformisation.appell_humbert`](../AppellHumbert.lean/12-New.Uniformisation.appell_humbert.md#frag-0d50acca) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
-- [`LineBundle.IsProjEmbedding.compactSpace_complexPoint`](../LieExponential.lean/20-LineBundle.IsProjEmbedding.compactSpace_complexPoint.md#frag-17aec946) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
-- [`ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFamily`](../TorusModel.lean/04-ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFam.md#frag-58176f6f) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`ThetaTori.PeriodMap.multiplier_eq_of_pullback`](../TorusModel.lean/03-ThetaTori.PeriodMap.multiplier_eq_of_pullback.md#frag-5ed9e800) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`holomorphicAt_of_analyticAt_chart_comp`](../LieExponential.lean/22-holomorphicAt_of_analyticAt_chart_comp.md#frag-6b064cd4) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
-- [`exists_point_of_relations_eq_zero`](../LieExponential.lean/18-exists_point_of_relations_eq_zero.md#frag-850a4ac4) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
-- [`surjective_fderiv_relations`](../LieExponential.lean/16-surjective_fderiv_relations.md#frag-877b84db) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
-- [`LineBundle.IsProjEmbedding.nonempty_uniformisation`](../LieExponential.lean/23-LineBundle.IsProjEmbedding.nonempty_uniformisation.md#frag-b780fd56) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
-- [`exists_holomorphic_chart`](../LieExponential.lean/19-exists_holomorphic_chart.md#frag-c00627f0) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
-- [`ofSection_aeval_eq_eval`](../LieExponential.lean/15-ofSection_aeval_eq_eval.md#frag-c6d3f156) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
-- [`lift`](17-lift.md#frag-e6f4a272)
 - [`atGeneric_eq`](07-atGeneric_eq.md#frag-f52da819)
+- [`lift`](17-lift.md#frag-e6f4a272)
+- [`instance : TopologicalSpace (ComplexPoint A)`](../LieExponential.lean/12-instance-TopologicalSpace-ComplexPoint-A.md#frag-06cf3a4c) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
+- [`ofSection_aeval_eq_eval`](../LieExponential.lean/15-ofSection_aeval_eq_eval.md#frag-c6d3f156) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
+- [`surjective_fderiv_relations`](../LieExponential.lean/16-surjective_fderiv_relations.md#frag-877b84db) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
+- [`exists_point_of_relations_eq_zero`](../LieExponential.lean/18-exists_point_of_relations_eq_zero.md#frag-850a4ac4) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
+- [`exists_holomorphic_chart`](../LieExponential.lean/19-exists_holomorphic_chart.md#frag-c00627f0) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
+- [`LineBundle.IsProjEmbedding.compactSpace_complexPoint`](../LieExponential.lean/20-LineBundle.IsProjEmbedding.compactSpace_complexPoint.md#frag-969382bb) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
+- [`isTopologicalAddGroup_complexPoint`](../LieExponential.lean/21-isTopologicalAddGroup_complexPoint.md#frag-00d3e27c) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
+- [`holomorphicAt_of_analyticAt_chart_comp`](../LieExponential.lean/22-holomorphicAt_of_analyticAt_chart_comp.md#frag-6b064cd4) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
+- [`LineBundle.IsProjEmbedding.nonempty_uniformisation`](../LieExponential.lean/23-LineBundle.IsProjEmbedding.nonempty_uniformisation.md#frag-b780fd56) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
+- [`ThetaTori.PeriodMap.multiplier_eq_of_pullback`](../TorusModel.lean/03-ThetaTori.PeriodMap.multiplier_eq_of_pullback.md#frag-5ed9e800) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFamily`](../TorusModel.lean/04-ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFam.md#frag-58176f6f) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-afce509a"></a>

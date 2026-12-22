@@ -35,16 +35,17 @@ content_hash: a0446372603a
 <!-- frag:links -->
 **Source:** [`src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean` L2–62](../../../../../../src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean#L2-L62) · **File overview:** [IwahoriEigenforms.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`](../PrimeDegreeTransfer.lean/README.md)
+- [`src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`](../../LocalGlobal/LocalFormTypes.lean/README.md)
+- [`src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`](../../../LocalGL/Iwahori/HeckeDegrees.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-5b2870e2"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2fecf5016858 noted=2fecf5016858 -->
@@ -57,10 +58,7 @@ import Lib.LocalGL.Iwahori.HeckeDegrees
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-29763f7a"></a>

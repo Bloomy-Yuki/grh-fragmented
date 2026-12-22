@@ -52,7 +52,7 @@ content_hash: 6d3868018c73
 ## 1 · `hasLogBound_deltaE` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ad4ffc4d985c noted=ad4ffc4d985c -->

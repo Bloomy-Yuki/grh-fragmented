@@ -42,19 +42,19 @@ content_hash: c4aec1eff9c9
 - [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
+- [`continuous_cellBoost`](06-continuous_cellBoost.md#frag-c5ec48c4)
+- [`cellChart`](08-cellChart-and-2-more.md#frag-d9174f4d)
+- [`cellChart_top_of_one_le`, `cellBoost_mem_floorGroup`, `measurable_cellChart`, `realFrameGram_cellChart`](09-cellChart_top_of_one_le-and-6-more.md#frag-c40f1cb0)
 - [`cartan_decomposition`](10-cartan_decomposition.md#frag-4d1998d0)
 - [`map_orbitPoint_cellLaw_top`](16-map_orbitPoint_cellLaw_top.md#frag-5f2ed321)
 - [`IsCutBessel.continuous_normalizedCellIntegral`](../../../../New/Spanning/Frames/RealBandLimits.lean/03-IsCutBessel.continuous_normalizedCellIntegral.md#frag-663363c1) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`realFrameGram_cellChart`, `cellBoost_mem_floorGroup`, `cellChart_top_of_one_le`, `measurable_cellChart`](09-cellChart_top_of_one_le-and-6-more.md#frag-8a526ef8)
-- [`continuous_cellBoost`](06-continuous_cellBoost.md#frag-c5ec48c4)
-- [`cellChart`](08-cellChart-and-2-more.md#frag-d9174f4d)
 <!-- /frag:links -->
 
 <a id="frag-063bdc54"></a>
 ## 1 · `cellBoost` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c6d4b789e4e2 noted=c6d4b789e4e2 -->

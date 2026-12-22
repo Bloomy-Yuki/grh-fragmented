@@ -36,23 +36,24 @@ content_hash: 6974bfcb899c
 **Source:** [`src/Lib/LocalGL/Iwahori/ParahoricStructure.lean` L617–676](../../../../../../src/Lib/LocalGL/Iwahori/ParahoricStructure.lean#L617-L676) · **File overview:** [ParahoricStructure.lean](README.md)
 
 **Depends on:**
+- [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
 - [`exists_iwahori_hecke_element`](../../../Shimura/TraceFormula/TestFunction.lean/09-exists_iwahori_hecke_element.md#frag-85156a80) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
-- [`isLocalMatching_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/21-isLocalMatching_proIwahori.md#frag-02f0278d) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`isMatchingPairAbove_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/20-isMatchingPairAbove_proIwahori.md#frag-2b476507) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`IsIwahoriMatchingPolynomial`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/11-IsIwahoriMatchingPolynomial.md#frag-32e519df) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`exists_inv_mul_mul_map_eq_diagGL_mul`](40-exists_inv_mul_mul_map_eq_diagGL_mul.md#frag-55549039)
-- [`isRegularHecke_of_strictlyDominantAt`](../../../Shimura/TraceFormula/TestFunction.lean/07-isRegularHecke_of_strictlyDominantAt.md#frag-5e17d446) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
-- [`mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/09-mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm.md#frag-7538536f) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`proIwahori_doubleCoset_match`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/12-proIwahori_doubleCoset_match.md#frag-77fa14b1) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`heckeFun_iwahoriDoubleCoset_eq_card_smul`](../HeckeDegrees.lean/04-heckeFun_iwahoriDoubleCoset_eq_card_smul.md#frag-7f6f6834) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul`](../HeckeDegrees.lean/08-heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul.md#frag-86ef9f53) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`heckeFun_iwahoriDoubleCoset_mul`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/22-heckeFun_iwahoriDoubleCoset_mul.md#frag-b2a605ca) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`exists_twisted_conj_diag_and_twistedNorm_conj`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/04-exists_twisted_conj_diag_and_twistedNorm_conj.md#frag-c7438415) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`exists_conj_map_eq_twistedNorm_diagGL`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/05-exists_conj_map_eq_twistedNorm_diagGL.md#frag-c8c36dba) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/09-mem_iwahoriDoubleCoset_of_conj_map_eq_twistedNorm.md#frag-7538536f) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`IsIwahoriMatchingPolynomial`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/11-IsIwahoriMatchingPolynomial.md#frag-32e519df) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`proIwahori_doubleCoset_match`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/12-proIwahori_doubleCoset_match.md#frag-d15c9556) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`isMatchingPairAbove_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/20-isMatchingPairAbove_proIwahori.md#frag-2b476507) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`isLocalMatching_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/21-isLocalMatching_proIwahori.md#frag-02f0278d) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`heckeFun_iwahoriDoubleCoset_mul`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/22-heckeFun_iwahoriDoubleCoset_mul.md#frag-b2a605ca) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`heckeFun_iwahoriDoubleCoset_eq_card_smul`](../HeckeDegrees.lean/04-heckeFun_iwahoriDoubleCoset_eq_card_smul.md#frag-7f6f6834) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul`](../HeckeDegrees.lean/08-heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul.md#frag-86ef9f53) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`exists_twistedConj_mem_conjProIwahori`](38-exists_twistedConj_mem_conjProIwahori.md#frag-fbcc3a56)
+- [`exists_inv_mul_mul_map_eq_diagGL_mul`](40-exists_inv_mul_mul_map_eq_diagGL_mul.md#frag-55549039)
+- [`isRegularHecke_of_strictlyDominantAt`](../../../Shimura/TraceFormula/TestFunction.lean/07-isRegularHecke_of_strictlyDominantAt.md#frag-5e17d446) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-d4d7e0ab"></a>
@@ -129,7 +130,7 @@ end New
 
 end CyclicSubrep
 ```
-<sub>`frag:00da3f03` · L639–644 · uses [`smoothVectorRep`](#frag-0bf9d7eb)</sub>
+<sub>`frag:00da3f03` · L639–644 · uses [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`smoothVectorRep`](#frag-0bf9d7eb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

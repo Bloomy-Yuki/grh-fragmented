@@ -53,7 +53,7 @@ content_hash: 23606dd365b2
 ## 1 · `largeWeightTrace_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=943e7e42eaa4 noted=943e7e42eaa4 -->

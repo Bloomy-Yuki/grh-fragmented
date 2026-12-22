@@ -46,11 +46,11 @@ content_hash: c007df95d9a8
 - [`minorsMatrix_transpose`](../TensorModel.lean/07-minorsMatrix_transpose.md#frag-8d65538f) · `src/Lib/GLn/SchurModule/TensorModel.lean`
 
 **Used by:**
-- [`exists_isDualPairing_of_isHCParam`](../../Dual.lean/41-exists_isDualPairing_of_isHCParam.md#frag-66febdd1) · `src/Lib/GLn/Dual.lean`
-- [`spansBranchingMaps_of_equivariant`](../../Branching/IntegralMap.lean/11-spansBranchingMaps_of_equivariant.md#frag-7b29b61e) · `src/Lib/GLn/Branching/IntegralMap.lean`
 - [`_root_.New.weylGramOver_mul_weylRep`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/39-_root_.New.weylGramOver_mul_weylRep.md#frag-b190c152) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`exists_unitary_schur_rep`](../../../../New/Spanning/Bessel/FillingData.lean/04-exists_unitary_schur_rep.md#frag-bad1abd7) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`spansBranchingMaps_of_equivariant`](../../Branching/IntegralMap.lean/11-spansBranchingMaps_of_equivariant.md#frag-7b29b61e) · `src/Lib/GLn/Branching/IntegralMap.lean`
 - [`det_mul_dotProduct_mulVec_eq_extendedTensor`](../../Branching/NormBound.lean/26-det_mul_dotProduct_mulVec_eq_extendedTensor.md#frag-bcb6ae98) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`exists_isDualPairing_of_isHCParam`](../../Dual.lean/41-exists_isDualPairing_of_isHCParam.md#frag-66febdd1) · `src/Lib/GLn/Dual.lean`
+- [`exists_unitary_schur_rep`](../../../../New/Spanning/Bessel/FillingData.lean/04-exists_unitary_schur_rep.md#frag-bad1abd7) · `src/New/Spanning/Bessel/FillingData.lean`
 <!-- /frag:links -->
 
 <a id="frag-4ffe6084"></a>

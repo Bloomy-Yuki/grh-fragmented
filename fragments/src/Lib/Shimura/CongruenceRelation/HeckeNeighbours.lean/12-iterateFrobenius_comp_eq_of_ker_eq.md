@@ -50,7 +50,7 @@ content_hash: 23ca3dd17ffc
 ## 1 · `iterateFrobenius_comp_eq_of_ker_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7027f84d8090 noted=7027f84d8090 -->

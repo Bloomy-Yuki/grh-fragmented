@@ -40,12 +40,12 @@ content_hash: 032978f985e2
 - [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
-- [`eventually_span_coordSection`](../../../General/Geometry/SerreTheorem.lean/13-eventually_span_coordSection.md#frag-07875dc9) · `src/Lib/General/Geometry/SerreTheorem.lean`
-- [`eventually_mem_formSpan_of_mul_pow`](../../../General/Geometry/SerreTheorem.lean/09-eventually_mem_formSpan_of_mul_pow.md#frag-1a80534c) · `src/Lib/General/Geometry/SerreTheorem.lean`
-- [`formSpan_eq_normBall`](../../ThetaModuli/PELThetaTori.lean/55-formSpan_eq_normBall.md#frag-2fb028aa) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`eventually_mem_formSpan_of_mul`](../../../General/Geometry/SerreTheorem.lean/08-eventually_mem_formSpan_of_mul.md#frag-980fa376) · `src/Lib/General/Geometry/SerreTheorem.lean`
-- [`exists_mul_pow_mem_formSpan_of_isSection`](../../../General/Geometry/SerreTheorem.lean/11-exists_mul_pow_mem_formSpan_of_isSection.md#frag-984ae420) · `src/Lib/General/Geometry/SerreTheorem.lean`
 - [`mul_mem_formSpan_succ`](../../../General/Geometry/SerreTheorem.lean/07-mul_mem_formSpan_succ.md#frag-9c4dd9c0) · `src/Lib/General/Geometry/SerreTheorem.lean`
+- [`eventually_mem_formSpan_of_mul`](../../../General/Geometry/SerreTheorem.lean/08-eventually_mem_formSpan_of_mul.md#frag-980fa376) · `src/Lib/General/Geometry/SerreTheorem.lean`
+- [`eventually_mem_formSpan_of_mul_pow`](../../../General/Geometry/SerreTheorem.lean/09-eventually_mem_formSpan_of_mul_pow.md#frag-1a80534c) · `src/Lib/General/Geometry/SerreTheorem.lean`
+- [`exists_mul_pow_mem_formSpan_of_isSection`](../../../General/Geometry/SerreTheorem.lean/11-exists_mul_pow_mem_formSpan_of_isSection.md#frag-984ae420) · `src/Lib/General/Geometry/SerreTheorem.lean`
+- [`eventually_span_coordSection`](../../../General/Geometry/SerreTheorem.lean/13-eventually_span_coordSection.md#frag-07875dc9) · `src/Lib/General/Geometry/SerreTheorem.lean`
+- [`formSpan_eq_normBall`](../../ThetaModuli/PELThetaTori.lean/55-formSpan_eq_normBall.md#frag-a0ffb851) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`map_homogeneousSubmodule_eq_formSpan`](07-map_homogeneousSubmodule_eq_formSpan.md#frag-d3ea8b85)
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: 032978f985e2
 ## 1 · `formSpan` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ce2e7c7349a3 noted=ce2e7c7349a3 -->

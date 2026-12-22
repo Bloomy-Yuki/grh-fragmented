@@ -42,8 +42,8 @@ content_hash: b9a5ddfe48c5
 - [`New.trace_mul_comp_proj_comp_eq_finsum_cosetFn`](03-New.trace_mul_comp_proj_comp_eq_finsum_cosetFn.md#frag-a2d9d20b)
 
 **Used by:**
-- [`finite_definiteForms_and_trace_eq_finsum_definiteClass`](24-finite_definiteForms_and_trace_eq_finsum_definiteClass.md#frag-6862dffd)
 - [`New.Space.isSampleTotal_twisted_trace`](../../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/08-New.Space.isSampleTotal_twisted_trace.md#frag-ecc2f5de) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`finite_definiteForms_and_trace_eq_finsum_definiteClass`](24-finite_definiteForms_and_trace_eq_finsum_definiteClass.md#frag-6862dffd)
 <!-- /frag:links -->
 
 <a id="frag-f888f056"></a>

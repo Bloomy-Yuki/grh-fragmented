@@ -50,7 +50,7 @@ content_hash: 4227187550f7
 ## 1 · `IsBesselFunction.convolve_of_integrable` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=99198f089d46 noted=99198f089d46 -->

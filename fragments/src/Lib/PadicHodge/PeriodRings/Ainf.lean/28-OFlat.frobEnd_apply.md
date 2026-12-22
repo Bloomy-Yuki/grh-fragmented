@@ -42,15 +42,15 @@ content_hash: e9e3a9335fd3
 - [`tiltMap_id`](../AxTheorem.lean/03-coeff_tiltMap-and-2-more.md#frag-9ae8b94f) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
-- [`frobEnd_eq_frobenius`, `frobEnd_teichmuller`](37-frobEnd_eq_frobenius-and-9-more.md#frag-55fcbff0)
 - [`not_dvd_det_of_frobenius`](../../Kisin/PeriodMatrixFrame.lean/07-not_dvd_det_of_frobenius.md#frag-7203507b) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
+- [`frobEnd_eq_frobenius`, `frobEnd_teichmuller`](37-frobEnd_eq_frobenius-and-9-more.md#frag-55fcbff0)
 <!-- /frag:links -->
 
 <a id="frag-b5ad9981"></a>
 ## 1 · `OFlat.frobEnd_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eed0be4150da noted=eed0be4150da -->

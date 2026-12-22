@@ -44,8 +44,8 @@ content_hash: a7cedfff89cd
 - [`Matrix.IsAccretive.setOf_mem_nhds`](../../../General/LinearAlgebra/PolarDecomposition.lean/06-Matrix.IsAccretive.setOf_mem_nhds.md#frag-c334d3df) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 
 **Used by:**
-- [`hasFDerivAt_unitary_factor_of_mem_openOrbit`](12-hasFDerivAt_unitary_factor_of_mem_openOrbit.md#frag-2dd8ec50)
 - [`openOrbit_mem_nhds`](11-openOrbit_mem_nhds.md#frag-78570165)
+- [`hasFDerivAt_unitary_factor_of_mem_openOrbit`](12-hasFDerivAt_unitary_factor_of_mem_openOrbit.md#frag-2dd8ec50)
 <!-- /frag:links -->
 
 <a id="frag-fada6329"></a>

@@ -51,8 +51,8 @@ content_hash: 2ec0cf209cd8
 - [`gaugeLe_chainCombination`](08-gaugeLe_chainCombination.md#frag-d9ecf056)
 
 **Used by:**
-- [`IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow`](../ValuationAtNonSplitPrimes.lean/34-IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow.md#frag-c9edef1e) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`IsWeakChainDatum.gaugeLe_restrictedChain_of_mem_raises`](../LocalDivisibility.lean/04-IsWeakChainDatum.gaugeLe_restrictedChain_of_mem_raises.md#frag-f60761d2) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow`](../ValuationAtNonSplitPrimes.lean/34-IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow.md#frag-c9edef1e) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-40f9ab93"></a>

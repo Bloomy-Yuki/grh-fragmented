@@ -47,7 +47,7 @@ content_hash: c8d7c42df7fe
 ## 1 · `New.exists_equiv_decreasingPosition_smul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3e0fe2576b9b noted=3e0fe2576b9b -->

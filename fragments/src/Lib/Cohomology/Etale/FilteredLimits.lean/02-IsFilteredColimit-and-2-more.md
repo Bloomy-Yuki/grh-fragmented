@@ -42,18 +42,18 @@ content_hash: e0e45c8c85b8
 - [`BijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/07-BijectiveUpTo.md#frag-ca460487) · `src/Lib/General/Algebra/LongExactSequences.lean`
 
 **Used by:**
-- [`IsCohomContinuous.isFilteredColimit_antitoneFamily`](26-IsCohomContinuous.isFilteredColimit_antitoneFamily.md#frag-102b2087)
-- [`New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn`](../../ProperBaseChange/Theorem.lean/13-New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn.md#frag-260c5eaa) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`New.Variety.absIntegrallyClosedSubrings.exists_cocone_iSup`](../../ProperBaseChange/Theorem.lean/02-New.Variety.absIntegrallyClosedSubrings.exists_cocone_iSup.md#frag-3382a28b) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`isFilteredColimit_iff_bijective`](03-isFilteredColimit_iff_bijective.md#frag-3f00326f)
-- [`injective_of_isFilteredColimit_of_map_eq_zero`](../ProperFunctors.lean/09-injective_of_isFilteredColimit_of_map_eq_zero.md#frag-4376dcbd) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`continuousUpTo_locConstCoeff`](13-continuousUpTo_locConstCoeff.md#frag-82a80f09)
-- [`IsTestCohomEquiv.of_connected`](../ProperFunctors.lean/17-IsTestCohomEquiv.of_connected.md#frag-8e03dff0) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`isFilteredColimit_locConstSpec`](05-isFilteredColimit_locConstSpec.md#frag-ce37e015)
+- [`continuousUpTo_locConstCoeff`](13-continuousUpTo_locConstCoeff.md#frag-82a80f09)
+- [`IsCohomContinuous.isFilteredColimit_antitoneFamily`](26-IsCohomContinuous.isFilteredColimit_antitoneFamily.md#frag-102b2087)
 - [`IsCohomContinuous.isFilteredColimit_adjoin`](28-IsCohomContinuous.isFilteredColimit_adjoin.md#frag-d0a3f0d0)
+- [`injective_of_isFilteredColimit_of_map_eq_zero`](../ProperFunctors.lean/09-injective_of_isFilteredColimit_of_map_eq_zero.md#frag-4376dcbd) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`surjective_of_isFilteredColimit_of_exists_lift`](../ProperFunctors.lean/10-surjective_of_isFilteredColimit_of_exists_lift.md#frag-dcb9f4e2) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`TestCohomology.antitoneFamily`](25-TestCohomology.antitoneFamily.md#frag-0e52ad4a)
+- [`IsTestCohomEquiv.of_connected`](../ProperFunctors.lean/17-IsTestCohomEquiv.of_connected.md#frag-8e03dff0) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`New.Variety.absIntegrallyClosedSubrings.exists_cocone_iSup`](../../ProperBaseChange/Theorem.lean/02-New.Variety.absIntegrallyClosedSubrings.exists_cocone_iSup.md#frag-3382a28b) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn`](../../ProperBaseChange/Theorem.lean/13-New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn.md#frag-260c5eaa) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`ContinuousUpTo.of_cech`](04-ContinuousUpTo.of_cech.md#frag-71b258cb)
+- [`TestCohomology.antitoneFamily`](25-TestCohomology.antitoneFamily.md#frag-0e52ad4a)
 - [`IsCohomContinuous`](23-pullbackOver-and-2-more.md#frag-1f9a7111)
 - [`IsCohomContinuous.of_hasCohomDenseImage`](30-IsCohomContinuous.of_hasCohomDenseImage.md#frag-2ad1a2a8)
 <!-- /frag:links -->

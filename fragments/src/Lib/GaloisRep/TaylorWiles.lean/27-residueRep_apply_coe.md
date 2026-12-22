@@ -53,7 +53,7 @@ content_hash: b358b0762945
 ## 1 · `residueRep_apply_coe` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=915422e63cbd noted=915422e63cbd -->

@@ -35,16 +35,18 @@ content_hash: 35a2f69b9177
 <!-- frag:links -->
 **Source:** [`src/New/Congruences/FirstOrder/TiedTraces.lean` L2–59](../../../../../../src/New/Congruences/FirstOrder/TiedTraces.lean#L2-L59) · **File overview:** [TiedTraces.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`](../../../../Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean/README.md)
+- [`src/Lib/GaloisRep/TaylorWiles.lean`](../../../../Lib/GaloisRep/TaylorWiles.lean/README.md)
+- [`src/Lib/LocalGL/SphericalChainLemma.lean`](../../../../Lib/LocalGL/SphericalChainLemma.lean/README.md)
+- [`src/New/Congruences/FirstOrder/OnePrime.lean`](../OnePrime.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-6a71b40d"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=134ecbdef468 noted=134ecbdef468 -->
@@ -58,10 +60,7 @@ import New.Congruences.FirstOrder.OnePrime
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-500933e1"></a>

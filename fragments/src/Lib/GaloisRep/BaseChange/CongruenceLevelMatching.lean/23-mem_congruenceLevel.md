@@ -42,17 +42,17 @@ content_hash: 6dd0b7aad3ef
 - [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`congruenceLevel_adeleOneOn_eq_localIntGL_of_mem`](32-congruenceLevel_adeleOneOn_eq_localIntGL_of_mem.md#frag-291f2a04)
-- [`exists_isBaseChangeLevel`](35-exists_isBaseChangeLevel.md#frag-b8ff369d)
-- [`comap_localLevel_congruenceLevel_le`](33-comap_localLevel_congruenceLevel_le.md#frag-d3b2af68)
 - [`mem_localLevel_congruenceLevel`](24-mem_localLevel_congruenceLevel.md#frag-e63d0789)
+- [`congruenceLevel_adeleOneOn_eq_localIntGL_of_mem`](32-congruenceLevel_adeleOneOn_eq_localIntGL_of_mem.md#frag-291f2a04)
+- [`comap_localLevel_congruenceLevel_le`](33-comap_localLevel_congruenceLevel_le.md#frag-d3b2af68)
+- [`exists_isBaseChangeLevel`](35-exists_isBaseChangeLevel.md#frag-b8ff369d)
 <!-- /frag:links -->
 
 <a id="frag-4bff2a03"></a>
 ## 1 · `mem_congruenceLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f3c15ea741f7 noted=f3c15ea741f7 -->

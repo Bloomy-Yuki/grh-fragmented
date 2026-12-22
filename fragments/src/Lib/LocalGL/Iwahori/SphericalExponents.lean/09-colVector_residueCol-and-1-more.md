@@ -42,8 +42,8 @@ content_hash: 8c4ce0f08559
 - [`apply_eq_of_residueCol_eq`](07-apply_eq_of_residueCol_eq.md#frag-89244339)
 
 **Used by:**
-- [`apply_colVector`](12-apply_colVector.md#frag-6e17919a)
 - [`map_colVector_eq_sum`](11-map_colVector_eq_sum.md#frag-86c7efa5)
+- [`apply_colVector`](12-apply_colVector.md#frag-6e17919a)
 <!-- /frag:links -->
 
 <a id="frag-2a467d16"></a>

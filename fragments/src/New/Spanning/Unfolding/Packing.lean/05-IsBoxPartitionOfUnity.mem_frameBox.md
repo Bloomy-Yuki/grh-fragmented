@@ -52,7 +52,7 @@ content_hash: 31fb8a524e23
 ## 1 · `IsBoxPartitionOfUnity.mem_frameBox` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f21ead575c9d noted=f21ead575c9d -->

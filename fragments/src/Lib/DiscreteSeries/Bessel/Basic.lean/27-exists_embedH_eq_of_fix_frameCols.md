@@ -48,8 +48,8 @@ content_hash: 4a4d836a5127
 - [`unipotentOf_mem_besselU0`](22-unipotentOf_mem_besselU0.md#frag-c373db73)
 
 **Used by:**
-- [`exists_eq_mul_gramSection_mul`](../../../../New/Spanning/Bessel/GramSection.lean/31-exists_eq_mul_gramSection_mul.md#frag-0da5675f) · `src/New/Spanning/Bessel/GramSection.lean`
 - [`mem_besselU0_iff_unipotentOf`](29-mem_besselU0_iff_unipotentOf.md#frag-3b6e16cc)
+- [`exists_eq_mul_gramSection_mul`](../../../../New/Spanning/Bessel/GramSection.lean/31-exists_eq_mul_gramSection_mul.md#frag-0da5675f) · `src/New/Spanning/Bessel/GramSection.lean`
 <!-- /frag:links -->
 
 <a id="frag-80b69d3e"></a>

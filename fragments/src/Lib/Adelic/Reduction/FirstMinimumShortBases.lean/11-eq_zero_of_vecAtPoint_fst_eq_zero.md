@@ -42,18 +42,18 @@ content_hash: f9e4eabcd0be
 - [`ext`](../../Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
 **Used by:**
-- [`eq_zero_of_isotropic_of_definite`](28-eq_zero_of_isotropic_of_definite.md#frag-1dc3dca6)
 - [`adelicCoords_evalInf_ne_zero`](../../AutomorphicForms/Cuspidality.lean/06-adelicCoords_gram-and-5-more.md#frag-4c869f00) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`eq_zero_of_isotropic_of_definite`](28-eq_zero_of_isotropic_of_definite.md#frag-1dc3dca6)
+- [`norm_archCoords_pos`](31-norm_archCoords_pos.md#frag-bd9098d5)
 - [`New.Rows.IsPeak.le_firstMinimum`](../../../DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/23-New.Rows.IsPeak.le_firstMinimum.md#frag-9cb5be9a) · `src/Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean`
 - [`New.Parameters.one_le_norm_archCoords_sub`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/11-New.Parameters.one_le_norm_archCoords_sub.md#frag-b421ab0b) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`norm_archCoords_pos`](31-norm_archCoords_pos.md#frag-bd9098d5)
 <!-- /frag:links -->
 
 <a id="frag-28e8be3d"></a>
 ## 1 · `eq_zero_of_vecAtPoint_fst_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a0594b48fe26 noted=a0594b48fe26 -->

@@ -52,7 +52,7 @@ content_hash: 495d9055260a
 ## 1 · `signedShift_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ea196eb38ece noted=ea196eb38ece -->

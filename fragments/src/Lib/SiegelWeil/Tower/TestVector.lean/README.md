@@ -32,7 +32,7 @@
 | 20 | [`lineTermReal_tateVector`](20-lineTermReal_tateVector.md) | lemma | 362–409 | — | — | ⬜ | *not described yet* |
 | 21 | [`coneIntegrand_tateVector`](21-coneIntegrand_tateVector.md) | theorem | 412–448 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [RealConeIntegral.lean](../RealConeIntegral.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`](../RealConeIntegral.lean/README.md)
 
-**Used by files:** [FunctionalEquation.lean](../FunctionalEquation.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`](../FunctionalEquation.lean/README.md)
 <!-- /frag:index -->

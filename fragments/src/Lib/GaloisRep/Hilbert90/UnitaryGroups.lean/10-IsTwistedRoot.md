@@ -47,7 +47,7 @@ content_hash: 1b1bdbcc633d
 ## 1 · `IsTwistedRoot` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4ae2487b04cc noted=4ae2487b04cc -->

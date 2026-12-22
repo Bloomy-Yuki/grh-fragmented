@@ -51,8 +51,8 @@ content_hash: 2eef63a7fb33
 - [`sqrt_weylNormSq_sum_le`](../../../General/LinearAlgebra/MatrixNormBounds.lean/06-sqrt_weylNormSq_sum_le.md#frag-7ce508c7) · `src/Lib/General/LinearAlgebra/MatrixNormBounds.lean`
 
 **Used by:**
-- [`weylNormSq_evalForm_productForm_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/41-weylNormSq_evalForm_productForm_le.md#frag-6ad78873) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`weylNormSq_lastPathConjDelta_le`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/24-weylNormSq_lastPathConjDelta_le.md#frag-73242c4e) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`weylNormSq_evalForm_productForm_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/41-weylNormSq_evalForm_productForm_le.md#frag-6ad78873) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`isShort_deltaForm`](../../../../New/UpperBound/Size/ShortColumns.lean/11-isShort_deltaForm.md#frag-c82acce3) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 

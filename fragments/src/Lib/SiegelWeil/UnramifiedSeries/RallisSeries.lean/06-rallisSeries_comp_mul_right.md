@@ -53,7 +53,7 @@ content_hash: 01fd6b034be6
 ## 1 · `rallisSeries_comp_mul_right` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=10a8cf5260be noted=10a8cf5260be -->

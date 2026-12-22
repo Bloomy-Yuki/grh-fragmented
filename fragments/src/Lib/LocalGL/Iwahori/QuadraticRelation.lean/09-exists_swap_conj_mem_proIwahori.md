@@ -46,8 +46,8 @@ content_hash: 5c1ec62e2946
 - [`conj_monomial_mem_blockParahoric`](05-conj_monomial_mem_blockParahoric.md#frag-0230fb96)
 
 **Used by:**
-- [`IsExponent.apply_permGL_swap_compactMean_of_forall_transvectionGL`](../SortedExponents.lean/10-IsExponent.apply_permGL_swap_compactMean_of_forall_transvect.md#frag-8b29bcf1) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`quadratic_relation`](11-quadratic_relation.md#frag-c57fbe9b)
+- [`IsExponent.apply_permGL_swap_compactMean_of_forall_transvectionGL`](../SortedExponents.lean/10-IsExponent.apply_permGL_swap_compactMean_of_forall_transvect.md#frag-8b29bcf1) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 <!-- /frag:links -->
 
 <a id="frag-11f54a52"></a>

@@ -38,20 +38,21 @@ content_hash: d88e6f00abf0
 **Depends on:**
 - [`HasFiniteType`](../../Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`rightRegular`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-25912e41) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`smoothFunctions`](../../Hecke/ClassSums.lean/24-smoothFunctions.md#frag-db565f95) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`rightStabilizer`](../../Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
-- [`New.Space.range_domRestrict_levelSpace_eq_coindV_inf`](../../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/07-New.Space.range_domRestrict_levelSpace_eq_coindV_inf.md#frag-21641945) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 - [`deltaForm`](16-deltaForm.md#frag-8319cd9d)
-- [`kernelForm`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/12-kernelForm.md#frag-ade70b39) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`New.Space.range_domRestrict_levelSpace_eq_coindV_inf`](../../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/07-New.Space.range_domRestrict_levelSpace_eq_coindV_inf.md#frag-21641945) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 - [`vectorKernelForm`](../../../../New/Determinant/Norms/VectorKernel.lean/08-vectorKernelForm.md#frag-c0738374) · `src/New/Determinant/Norms/VectorKernel.lean`
+- [`kernelForm`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/12-kernelForm.md#frag-ade70b39) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 <!-- /frag:links -->
 
 <a id="frag-b493a6a8"></a>
 ## 1 · `mem_smoothFunctions_of_eigen` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aea4b1fd8b64 noted=aea4b1fd8b64 -->
@@ -75,7 +76,7 @@ lemma mem_smoothFunctions_of_eigen [IsTopologicalGroup G] (hK : IsOpen (K : Set 
     simpa [hk] using congrFun (hf k) g
   exact (rightStabilizer f).isOpen_of_mem_nhds (hK.isOpenMap_subtype_val.nhds_le 1 h_fix)
 ```
-<sub>`frag:b493a6a8` · L117–134 · uses [`HasFiniteType`](../../Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72), [`rightRegular`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-25912e41), [`rightStabilizer`](../../Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51)</sub>
+<sub>`frag:b493a6a8` · L117–134 · uses [`HasFiniteType`](../../Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72), [`rightRegular`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-25912e41), [`smoothFunctions`](../../Hecke/ClassSums.lean/24-smoothFunctions.md#frag-db565f95), [`rightStabilizer`](../../Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

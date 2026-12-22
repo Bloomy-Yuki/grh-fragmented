@@ -50,8 +50,8 @@ content_hash: ae441b926f20
 - [`prod_phi_eq_norm`](../../../Reduction/Data/FieldsAndPlaces.lean/34-prod_phi_eq_norm.md#frag-59bf9181) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`norm_iota_vacuumRoot`](../../Vacuum/TightFrames.lean/13-norm_iota_vacuumRoot.md#frag-0a707542) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`norm_gal_vacuumRoot`](31-norm_gal_vacuumRoot.md#frag-8bbd8502)
+- [`norm_iota_vacuumRoot`](../../Vacuum/TightFrames.lean/13-norm_iota_vacuumRoot.md#frag-0a707542) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 <!-- /frag:links -->
 
 <a id="frag-52cd1983"></a>

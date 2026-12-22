@@ -52,7 +52,7 @@ content_hash: 2ac8b448af87
 ## 1 · `one_le_norm_phi_relDifferentGen` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a0de5b730148 noted=a0de5b730148 -->

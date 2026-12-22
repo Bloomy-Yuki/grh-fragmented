@@ -39,15 +39,16 @@ content_hash: cffd9a3e9ede
 - [`CMType`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`, `GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Adelic/AutomorphicForms/Basic.lean`](../Basic.lean/README.md)
+- [`src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean`](../../QuotientMeasure/IwasawaUnfolding.lean/README.md)
+- [`src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`](../../../DiscreteSeries/Rigidity/KernelFixes.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-0ba8e859"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6f1ce1dc3dcd noted=6f1ce1dc3dcd -->
@@ -60,10 +61,7 @@ import Lib.DiscreteSeries.Rigidity.KernelFixes
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-64899a1f"></a>

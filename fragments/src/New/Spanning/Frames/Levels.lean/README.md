@@ -40,7 +40,7 @@
 | 28 | [`lintegral_mul_left_eq_of_factor`](28-lintegral_mul_left_eq_of_factor.md) | lemma | 838–881 | — | — | ⬜ | *not described yet* |
 | 29 | [`lintegral_partialGroupMeasure_weylElem_inv_mul`](29-lintegral_partialGroupMeasure_weylElem_inv_mul.md) | lemma | 884–919 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FloorMeasures.lean](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/README.md) · [Lengths.lean](../Lengths.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/README.md) · [`src/New/Spanning/Frames/Lengths.lean`](../Lengths.lean/README.md)
 
-**Used by files:** [Correlations.lean](../Correlations.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/Correlations.lean`](../Correlations.lean/README.md)
 <!-- /frag:index -->

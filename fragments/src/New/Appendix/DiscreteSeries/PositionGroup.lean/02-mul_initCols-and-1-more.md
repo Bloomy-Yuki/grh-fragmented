@@ -39,8 +39,8 @@ content_hash: fdeabcd63770
 - [`initCols`](../Positions.lean/02-formAdjoint-and-1-more.md#frag-534f234a) · `src/New/Appendix/DiscreteSeries/Positions.lean`
 
 **Used by:**
-- [`inducedHom_eq`](13-inducedHom_eq.md#frag-60c86489)
 - [`formAdjoint_conj_mul`](09-formAdjoint_conj_mul.md#frag-fc567b0f)
+- [`inducedHom_eq`](13-inducedHom_eq.md#frag-60c86489)
 - [`LowersFlag.inv`](03-LowersFlag.inv.md#frag-d4c448e5)
 <!-- /frag:links -->
 

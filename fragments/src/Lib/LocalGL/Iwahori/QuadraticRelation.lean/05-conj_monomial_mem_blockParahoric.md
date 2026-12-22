@@ -43,19 +43,19 @@ content_hash: 9c082af60f06
 - [`conj_monomial_apply_self_mem`](04-conj_monomial_apply_self_mem.md#frag-ef11fe44)
 
 **Used by:**
-- [`New.conj_diagGL_mulSingle_mem_blockParahoric`](../SphericalExponents.lean/19-New.conj_diagGL_mulSingle_mem_blockParahoric.md#frag-53eaf5be) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
-- [`IsExponent.apply_diagGL_apply_diagGL_mul_permGL`](16-IsExponent.apply_diagGL_apply_diagGL_mul_permGL.md#frag-6b77eaaa)
-- [`New.Patching.compactMean_apply_inv_partialHecke_one_succ`](../../SphericalChainLemma.lean/06-New.Patching.compactMean_apply_inv_partialHecke_one_succ.md#frag-75f0d4b6) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 - [`exists_swap_conj_mem_proIwahori`](09-exists_swap_conj_mem_proIwahori.md#frag-7e2f096b)
-- [`conj_diagGL_mulSingle_zero_mem_blockParahoric`](../SphericalExponents.lean/17-conj_diagGL_mulSingle_zero_mem_blockParahoric.md#frag-dc65304f) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
 - [`exists_iwahoriHeckeHom_injective`](13-exists_iwahoriHeckeHom_injective.md#frag-fa02cb11)
+- [`IsExponent.apply_diagGL_apply_diagGL_mul_permGL`](16-IsExponent.apply_diagGL_apply_diagGL_mul_permGL.md#frag-6b77eaaa)
+- [`conj_diagGL_mulSingle_zero_mem_blockParahoric`](../SphericalExponents.lean/17-conj_diagGL_mulSingle_zero_mem_blockParahoric.md#frag-dc65304f) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
+- [`New.conj_diagGL_mulSingle_mem_blockParahoric`](../SphericalExponents.lean/19-New.conj_diagGL_mulSingle_mem_blockParahoric.md#frag-53eaf5be) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
+- [`New.Patching.compactMean_apply_inv_partialHecke_one_succ`](../../SphericalChainLemma.lean/06-New.Patching.compactMean_apply_inv_partialHecke_one_succ.md#frag-75f0d4b6) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-0230fb96"></a>
 ## 1 · `conj_monomial_mem_blockParahoric` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=78dc8520e2c4 noted=78dc8520e2c4 -->

@@ -39,35 +39,35 @@ content_hash: e09fd82b87c6
 - [`IsClassFunction`](02-finMean-and-5-more.md#frag-1bd884ed)
 
 **Used by:**
-- [`self_adjoint`](45-self_adjoint.md#frag-13d7c796)
-- [`map`, `one_sub`](25-piTensorElem_mul_eq_zero-and-2-more.md#frag-18c0ef1b)
-- [`IsCentralProj.isClassFunction`, `IsCentralProj.isIdempotentElem`](21-IsCentralProj.isIdempotentElem-and-1-more.md#frag-1cff48db)
-- [`normSqAt_starProjection_le`](../../../../New/OneLift/TestedForms.lean/31-normSqAt_starProjection_le.md#frag-1f8bf037) · `src/New/OneLift/TestedForms.lean`
-- [`HasAmplitudeBlocks.hilbertSchmidtNorm_one_sub_piTensorElem_comp_sq_le`](../../../../New/Spanning/Unfolding/Moments.lean/39-HasAmplitudeBlocks.hilbertSchmidtNorm_one_sub_piTensorElem_c.md#frag-26446017) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`HasAmplitudeBlocks.hilbertSchmidtNorm_asAlgebraHom_comp_sq_le`](../../../../New/Spanning/Unfolding/Moments.lean/37-HasAmplitudeBlocks.hilbertSchmidtNorm_asAlgebraHom_comp_sq_l.md#frag-2c12c36e) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`_root_.New.IsCentralProj.isSymmetricProjection`](../../../../New/Spanning/Unfolding/Moments.lean/02-_root_.New.IsCentralProj.isSymmetricProjection.md#frag-48e2bf61) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`sum_norm_sq_coeff_of_isCentralProj`](../../../../New/Spanning/Unfolding/Moments.lean/26-sum_norm_sq_coeff_of_isCentralProj.md#frag-5b52ee0a) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`isCentralProj_tupleIdem`, `isCentralProj_sum_tupleIdem`](../../../LocalGL/Green/LabelCharacters.lean/19-isCentralProj_tupleIdem-and-2-more.md#frag-5e326609) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sum_smul_sub_besselTranslate_sq_le`](../../../../New/Spanning/Unfolding/Moments.lean/25-HasAmplitudeBlocks.hilbertSchmidtNorm_sum_smul_sub_besselTra.md#frag-8d152bee) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`New.IsCentralProj.norm_coeff_le_one`](44-New.IsCentralProj.norm_coeff_le_one.md#frag-a80e09cb)
+- [`IsCentralProj.isIdempotentElem`, `IsCentralProj.isClassFunction`](21-IsCentralProj.isIdempotentElem-and-1-more.md#frag-aebdbfe6)
+- [`one_sub`, `map`](25-piTensorElem_mul_eq_zero-and-2-more.md#frag-88944ac3)
 - [`piTensorElem`](26-piTensorElem.md#frag-b2dd8ff6)
 - [`New.IsCentralProj.isChar_card_mul_coeff`](42-New.IsCentralProj.isChar_card_mul_coeff.md#frag-b8c2e176)
-- [`bad_types_rare`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/15-bad_types_rare.md#frag-bdc2419c) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`mem_sup_ker_sup_range_of_isOrthogonalToFalseLifts`](../../../../New/OneLift/TestedForms.lean/30-mem_sup_ker_sup_range_of_isOrthogonalToFalseLifts.md#frag-c8369d45) · `src/New/OneLift/TestedForms.lean`
 - [`New.IsCentralProj.exists_character_eq_and_finrank_le_card`](43-New.IsCentralProj.exists_character_eq_and_finrank_le_card.md#frag-cc8c8492)
-- [`isCentralProj_goodIdempotentAbove`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/12-isCentralProj_goodIdempotentAbove.md#frag-ce3455b0) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`isCentralProj_e₀`](../../../../New/UpperBound/Objects/LabelsAndIndexTypes.lean/26-isCentralProj_e0.md#frag-d335cf28) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
-- [`HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp`](../../../../New/Spanning/Unfolding/Moments.lean/40-HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp.md#frag-e235d8ec) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`innerAt_groupAlgAction`](../../../../New/OneLift/TestedForms.lean/24-innerAt_groupAlgAction.md#frag-e7d293a4) · `src/New/OneLift/TestedForms.lean`
-- [`re_sum_coeff_mul_trace_besselTranslate_le`](../../../../New/Spanning/Unfolding/Moments.lean/36-re_sum_coeff_mul_trace_besselTranslate_le.md#frag-e880b505) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`New.IsCentralProj.norm_coeff_le_one`](44-New.IsCentralProj.norm_coeff_le_one.md#frag-a80e09cb)
+- [`self_adjoint`](45-self_adjoint.md#frag-13d7c796)
 - [`sum_norm_sq_conv_le`](46-sum_norm_sq_conv_le.md#frag-f584e064)
+- [`isCentralProj_tupleIdem`, `isCentralProj_sum_tupleIdem`](../../../LocalGL/Green/LabelCharacters.lean/19-isCentralProj_tupleIdem-and-2-more.md#frag-5e326609) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`innerAt_groupAlgAction`](../../../../New/OneLift/TestedForms.lean/24-innerAt_groupAlgAction.md#frag-e7d293a4) · `src/New/OneLift/TestedForms.lean`
+- [`mem_sup_ker_sup_range_of_isOrthogonalToFalseLifts`](../../../../New/OneLift/TestedForms.lean/30-mem_sup_ker_sup_range_of_isOrthogonalToFalseLifts.md#frag-c8369d45) · `src/New/OneLift/TestedForms.lean`
+- [`normSqAt_starProjection_le`](../../../../New/OneLift/TestedForms.lean/31-normSqAt_starProjection_le.md#frag-1f8bf037) · `src/New/OneLift/TestedForms.lean`
+- [`isCentralProj_goodIdempotentAbove`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/12-isCentralProj_goodIdempotentAbove.md#frag-ce3455b0) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`bad_types_rare`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/15-bad_types_rare.md#frag-bdc2419c) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`_root_.New.IsCentralProj.isSymmetricProjection`](../../../../New/Spanning/Unfolding/Moments.lean/02-_root_.New.IsCentralProj.isSymmetricProjection.md#frag-48e2bf61) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sum_smul_sub_besselTranslate_sq_le`](../../../../New/Spanning/Unfolding/Moments.lean/25-HasAmplitudeBlocks.hilbertSchmidtNorm_sum_smul_sub_besselTra.md#frag-8d152bee) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`sum_norm_sq_coeff_of_isCentralProj`](../../../../New/Spanning/Unfolding/Moments.lean/26-sum_norm_sq_coeff_of_isCentralProj.md#frag-5b52ee0a) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`re_sum_coeff_mul_trace_besselTranslate_le`](../../../../New/Spanning/Unfolding/Moments.lean/36-re_sum_coeff_mul_trace_besselTranslate_le.md#frag-e880b505) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`HasAmplitudeBlocks.hilbertSchmidtNorm_asAlgebraHom_comp_sq_le`](../../../../New/Spanning/Unfolding/Moments.lean/37-HasAmplitudeBlocks.hilbertSchmidtNorm_asAlgebraHom_comp_sq_l.md#frag-2c12c36e) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`HasAmplitudeBlocks.hilbertSchmidtNorm_one_sub_piTensorElem_comp_sq_le`](../../../../New/Spanning/Unfolding/Moments.lean/39-HasAmplitudeBlocks.hilbertSchmidtNorm_one_sub_piTensorElem_c.md#frag-26446017) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp`](../../../../New/Spanning/Unfolding/Moments.lean/40-HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp.md#frag-e235d8ec) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`isCentralProj_e₀`](../../../../New/UpperBound/Objects/LabelsAndIndexTypes.lean/26-isCentralProj_e0.md#frag-d335cf28) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 <!-- /frag:links -->
 
 <a id="frag-959ae135"></a>
 ## 1 · `IsCentralProj` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e84f2d797a0c noted=e84f2d797a0c -->

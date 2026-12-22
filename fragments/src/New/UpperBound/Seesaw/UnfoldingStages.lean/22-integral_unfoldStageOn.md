@@ -69,7 +69,7 @@ content_hash: bf98e363508b
 ## 1 · `integral_unfoldStageOn` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7f41926e6d63 noted=7f41926e6d63 -->

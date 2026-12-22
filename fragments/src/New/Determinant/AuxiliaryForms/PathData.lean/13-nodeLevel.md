@@ -42,25 +42,25 @@ content_hash: 2849c7745df2
 - [`reduceToTriangle`](07-reduceToTriangle.md#frag-39bb4177)
 
 **Used by:**
-- [`IsPathDatum.sum_lastPathPairing_omega_invariant`](../LastPath.lean/32-IsPathDatum.sum_lastPathPairing_omega_invariant.md#frag-01d0f733) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`IsAdmissibleFamily`](31-EdgeTuple-and-9-more.md#frag-02ffff30)
-- [`lastPathLevel_le_principalLevel`](../LastPath.lean/25-lastPathLevel_le_principalLevel.md#frag-15249308) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`map_eq_one_and_edgeChar_eq_one_of_mem_nodeLevel`](../GridFirstColumns.lean/22-map_eq_one_and_edgeChar_eq_one_of_mem_nodeLevel.md#frag-30ee0a39) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`lastPathLevel`](../LastPath.lean/24-lastPathLevel.md#frag-38fec8f9) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`levelIndex`](14-levelIndex-and-1-more.md#frag-436c4a37)
 - [`firstPointDatum_invariant`](../GridFirstColumns.lean/23-firstPointDatum_invariant.md#frag-496ee684) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`IsPathDatum.sum_lastPathPairing_mul_level`](../LastPath.lean/34-IsPathDatum.sum_lastPathPairing_mul_level.md#frag-6a8ef583) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`levelIndex_eq_card_GL_untwisted`](26-levelIndex_eq_card_GL_untwisted.md#frag-6c68d196)
-- [`card_levelCosets_eq`](../GridFirstColumns.lean/29-card_levelCosets_eq.md#frag-7ce90a1e) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`fintypeQuotientNodeLevel`, `LevelCosets`](../GridFirstColumns.lean/24-fintypeQuotientNodeLevel-and-4-more.md#frag-fe46dc9d) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`firstPathDatum_invariant`](../GridFirstColumns.lean/25-firstPathDatum_invariant.md#frag-cce6e8a2) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`LevelCosets`, `fintypeQuotientNodeLevel`](../GridFirstColumns.lean/24-fintypeQuotientNodeLevel-and-4-more.md#frag-de050567) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`card_levelCosets_eq`](../GridFirstColumns.lean/29-card_levelCosets_eq.md#frag-7ce90a1e) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`lastPathLevel`](../LastPath.lean/24-lastPathLevel.md#frag-38fec8f9) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`lastPathLevel_le_principalLevel`](../LastPath.lean/25-lastPathLevel_le_principalLevel.md#frag-15249308) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`IsPathDatum.sum_lastPathPairing_omega_invariant`](../LastPath.lean/32-IsPathDatum.sum_lastPathPairing_omega_invariant.md#frag-01d0f733) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`IsPathDatum.sum_lastPathPairing_mul_level`](../LastPath.lean/34-IsPathDatum.sum_lastPathPairing_mul_level.md#frag-6a8ef583) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`levelIndex`](14-levelIndex-and-1-more.md#frag-436c4a37)
+- [`levelIndex_eq_card_GL_untwisted`](26-levelIndex_eq_card_GL_untwisted.md#frag-6c68d196)
+- [`IsAdmissibleFamily`](31-EdgeTuple-and-9-more.md#frag-02ffff30)
 <!-- /frag:links -->
 
 <a id="frag-6f8103f8"></a>
 ## 1 · `nodeLevel` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=10e2ebf9c7fc noted=10e2ebf9c7fc -->

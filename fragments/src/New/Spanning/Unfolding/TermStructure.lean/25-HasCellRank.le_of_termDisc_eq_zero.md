@@ -43,15 +43,15 @@ content_hash: 455ea04822a4
 **Used by:**
 - [`HasCellRank.linkedX₀_eq_top`](26-HasCellRank.linkedX0_eq_top.md#frag-2358388d)
 - [`HasCellRank.finrank_linkedX₀_add_sub`](32-HasCellRank.finrank_linkedX0_add_sub.md#frag-2638bc86)
-- [`HasCellRank.flagSpan_one_sup_commonIsotropic`, `HasCellRank.flagSpan_coe_sup_commonIsotropic`](45-HasCellRank.flagSpan_one_sup_commonIsotropic-and-3-more.md#frag-8f81871d)
 - [`HasCellRank.isLeast_normOnePairOccursFrom`](42-HasCellRank.isLeast_normOnePairOccursFrom.md#frag-ff916f23)
+- [`HasCellRank.flagSpan_one_sup_commonIsotropic`, `HasCellRank.flagSpan_coe_sup_commonIsotropic`](45-HasCellRank.flagSpan_one_sup_commonIsotropic-and-3-more.md#frag-8f81871d)
 <!-- /frag:links -->
 
 <a id="frag-f64b96dd"></a>
 ## 1 · `HasCellRank.le_of_termDisc_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c8b20e948b48 noted=c8b20e948b48 -->

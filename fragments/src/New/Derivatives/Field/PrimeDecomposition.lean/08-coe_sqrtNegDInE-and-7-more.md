@@ -57,19 +57,19 @@ content_hash: 9818c99ab653
 
 **Used by:**
 - [`norm_pow_sub_conj_partner_le`](../../FormalGroup/ThetaProducts.lean/07-norm_pow_sub_conj_partner_le.md#frag-c30514cc) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`exists_isPeak_carrierForm`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/12-exists_isPeak_carrierForm.md#frag-45894255) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`star_deltaE`](23-deltaE_def-and-2-more.md#frag-68049fc9)
+- [`exists_isPeak_carrierForm`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/12-exists_isPeak_carrierForm.md#frag-45894255) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`eq_zero_of_integral_choiceFn_thetaKernelPairing`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/24-eq_zero_of_integral_choiceFn_thetaKernelPairing.md#frag-fbfa1b9f) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`exists_unit_mul_zetaInt_sub_real`](18-exists_unit_mul_zetaInt_sub_real.md#frag-c72c3f16)
 - [`span_derivative_cyclotomic_dvd_differentIdeal`](12-span_derivative_cyclotomic_dvd_differentIdeal.md#frag-db844a90)
 - [`conductor_mem_differentIdeal`, `differentIdeal_eq_span_relDifferentGen_mul`](17-relDifferentGen_dvd_q1-and-5-more.md#frag-f23f5245)
-- [`finiteImage_dualVector_mem`](../../Vacuum/ShortVectors.lean/20-finiteImage_dualVector_mem.md#frag-66f93328) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`cmSign_eq_of_mem_bPlaces`](../../../Congruences/LocalLoss/Basic.lean/11-cmSign_eq_of_mem_bPlaces.md#frag-a8f643f3) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`not_dvd_q₁_of_star_eq`](51-not_dvd_q1_of_star_eq.md#frag-7247be9f)
 - [`betaKInE_mem_or_star_mem`](../WeilData.lean/12-betaKInE_mem_or_star_mem.md#frag-81d448b7) · `src/New/Derivatives/Field/WeilData.lean`
-- [`cmSign_eq_of_mem_bPlaces`](../../../Congruences/LocalLoss/Basic.lean/11-cmSign_eq_of_mem_bPlaces.md#frag-a8f643f3) · `src/New/Congruences/LocalLoss/Basic.lean`
+- [`finiteImage_dualVector_mem`](../../Vacuum/ShortVectors.lean/20-finiteImage_dualVector_mem.md#frag-66f93328) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`betaKInE_mul_star_notMem_of_star_eq`](50-betaKInE_mul_star_notMem_of_star_eq.md#frag-15655506)
-- [`norm_map_zeta_mul_dualVector`](../../Vacuum/ShortVectors.lean/27-norm_map_zeta_mul_dualVector.md#frag-8462050e) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`v_alpha_mul_star_mul_relDifferentGen`](../WeilData.lean/19-v_alpha_mul_star_mul_relDifferentGen.md#frag-f9debee8) · `src/New/Derivatives/Field/WeilData.lean`
+- [`norm_map_zeta_mul_dualVector`](../../Vacuum/ShortVectors.lean/27-norm_map_zeta_mul_dualVector.md#frag-8462050e) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 <!-- /frag:links -->
 
 <a id="frag-b068862f"></a>

@@ -57,7 +57,7 @@ content_hash: 2b809801f273
 ## 1 · `range_tupleIdem_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=47f561b775d4 noted=47f561b775d4 -->

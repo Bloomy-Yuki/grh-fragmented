@@ -43,19 +43,19 @@ content_hash: f8792780b22c
 - [`volÔ_ne_zero`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/08-volume_LocInt-and-1-more.md#frag-2241789a) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 
 **Used by:**
-- [`sq_tsum_amplitudeMajorant_doubleCoset_le`](../../RemainingTerms/SchurOrbit.lean/28-sq_tsum_amplitudeMajorant_doubleCoset_le.md#frag-07032774) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`secondMoment_remainingTerms_le`](../../RemainingTerms/Sum.lean/23-secondMoment_remainingTerms_le.md#frag-100adf61) · `src/New/Spanning/RemainingTerms/Sum.lean`
-- [`tsum_amplitudeMajorant_orbit_le`](../../RemainingTerms/SchurOrbit.lean/31-tsum_amplitudeMajorant_orbit_le.md#frag-20231538) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`tsum_schurIntegral_le`](../../RemainingTerms/SchurOrbit.lean/27-tsum_schurIntegral_le.md#frag-38b6b3bb) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`hasAmplitudeBlocks_smul_of_inner_eq`](../Moments.lean/04-hasAmplitudeBlocks_smul_of_inner_eq.md#frag-3c27b6af) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`sq_tsum_amplitudeMajorant_doubleCoset_le`](../../RemainingTerms/SchurOrbit.lean/28-sq_tsum_amplitudeMajorant_doubleCoset_le.md#frag-07032774) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`tsum_amplitudeMajorant_orbit_le`](../../RemainingTerms/SchurOrbit.lean/31-tsum_amplitudeMajorant_orbit_le.md#frag-20231538) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`sqrt_secondMoment_add_le`](../../RemainingTerms/Size.lean/06-sqrt_secondMoment_add_le.md#frag-78298b35) · `src/New/Spanning/RemainingTerms/Size.lean`
-- [`secondMoment_sub_cut_le`](../../RemainingTerms/Size.lean/09-secondMoment_sub_cut_le.md#frag-878504ce) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`sum_norm_amplitudeSum_sub_cut_le`](../../RemainingTerms/Size.lean/07-sum_norm_amplitudeSum_sub_cut_le.md#frag-8de9c243) · `src/New/Spanning/RemainingTerms/Size.lean`
+- [`secondMoment_sub_cut_le`](../../RemainingTerms/Size.lean/09-secondMoment_sub_cut_le.md#frag-878504ce) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`enorm_amplitudeSum_le_orbitBound_top`](../../RemainingTerms/Size.lean/17-enorm_amplitudeSum_le_orbitBound_top.md#frag-acfca881) · `src/New/Spanning/RemainingTerms/Size.lean`
-- [`inv_pow_mul_unipotentCovolume_mul_card_le`](../AmplitudeSums.lean/22-inv_pow_mul_unipotentCovolume_mul_card_le.md#frag-b0cd49b3) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
-- [`lintegral_classCutoff_eq_unipotentCovolume`](../CutoffIntegral.lean/33-lintegral_classCutoff_eq_unipotentCovolume.md#frag-c1ed0022) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
-- [`integral_classCutoff_eq_unipotentCovolume`](../AmplitudeSums.lean/30-integral_classCutoff_eq_unipotentCovolume.md#frag-c6401195) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 - [`enorm_amplitudeSum_mul_le`](../../RemainingTerms/Sum.lean/21-enorm_amplitudeSum_mul_le.md#frag-d1f07ae4) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`secondMoment_remainingTerms_le`](../../RemainingTerms/Sum.lean/23-secondMoment_remainingTerms_le.md#frag-100adf61) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`inv_pow_mul_unipotentCovolume_mul_card_le`](../AmplitudeSums.lean/22-inv_pow_mul_unipotentCovolume_mul_card_le.md#frag-b0cd49b3) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`integral_classCutoff_eq_unipotentCovolume`](../AmplitudeSums.lean/30-integral_classCutoff_eq_unipotentCovolume.md#frag-c6401195) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`lintegral_classCutoff_eq_unipotentCovolume`](../CutoffIntegral.lean/33-lintegral_classCutoff_eq_unipotentCovolume.md#frag-c1ed0022) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`hasAmplitudeBlocks_smul_of_inner_eq`](../Moments.lean/04-hasAmplitudeBlocks_smul_of_inner_eq.md#frag-3c27b6af) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`besselTranslate_apply`](../Moments.lean/08-besselTranslate_apply.md#frag-d47d9670) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`HasAmplitudeBlocks.adjoint_comp_rep_mul_right`](../Moments.lean/15-HasAmplitudeBlocks.adjoint_comp_rep_mul_right.md#frag-f6944590) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`trace_besselTranslate_eq_mul_reducedChar`](../Moments.lean/30-trace_besselTranslate_eq_mul_reducedChar.md#frag-f74f6191) · `src/New/Spanning/Unfolding/Moments.lean`

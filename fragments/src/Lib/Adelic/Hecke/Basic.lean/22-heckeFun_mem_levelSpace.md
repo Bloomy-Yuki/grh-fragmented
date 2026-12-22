@@ -43,8 +43,8 @@ content_hash: 39f7d5409341
 
 **Used by:**
 - [`IsHeckeFunction.heckeFun_mem`](23-IsHeckeFunction.heckeFun_mem.md#frag-76d28c55)
-- [`exists_local_hecke_element`](../../../Shimura/TraceFormula/TestFunction.lean/03-exists_local_hecke_element.md#frag-a9307e7c) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 - [`partialHecke_mem_levelSpace`](../../../LocalGL/Iwahori/HeckeDegrees.lean/21-partialHecke_mem_levelSpace.md#frag-e885b13a) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`exists_local_hecke_element`](../../../Shimura/TraceFormula/TestFunction.lean/03-exists_local_hecke_element.md#frag-a9307e7c) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-dafa085a"></a>

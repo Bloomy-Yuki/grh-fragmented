@@ -60,8 +60,8 @@ content_hash: 3fe4122eb8b0
 - [`extendToBPlus_mul`](../../Kisin/Bicommutant.lean/10-extendToBPlus_ainfToBPlus-and-2-more.md#frag-2b232ba1) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 
 **Used by:**
-- [`IsChartOf.exists_mulVec_extendToBPlus_eq_smul`](../../Kisin/PeriodMatrixBasis.lean/39-IsChartOf.exists_mulVec_extendToBPlus_eq_smul.md#frag-0cc9e27e) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`Lift.Chart.IsChartOf.extendedCoord_eq_mul_of_eq_mul`](07-Lift.Chart.IsChartOf.extendedCoord_eq_mul_of_eq_mul.md#frag-a8bf373c)
+- [`IsChartOf.exists_mulVec_extendToBPlus_eq_smul`](../../Kisin/PeriodMatrixBasis.lean/39-IsChartOf.exists_mulVec_extendToBPlus_eq_smul.md#frag-0cc9e27e) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 <!-- /frag:links -->
 
 <a id="frag-b0f135e8"></a>

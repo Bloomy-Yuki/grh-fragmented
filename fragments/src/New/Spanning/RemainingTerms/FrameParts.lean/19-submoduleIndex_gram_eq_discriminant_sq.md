@@ -59,7 +59,7 @@ content_hash: 29f4575dd6f2
 ## 1 · `submoduleIndex_gram_eq_discriminant_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=485a0a830548 noted=485a0a830548 -->

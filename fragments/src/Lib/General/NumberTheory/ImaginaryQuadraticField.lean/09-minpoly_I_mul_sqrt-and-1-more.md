@@ -41,12 +41,12 @@ content_hash: 3c8b079b6c95
 
 **Used by:**
 - [`embOfSqrt`, `instance : Unique (InfinitePlace (QuadField d))`](10-instance-IsTotallyComplex-QuadField-d-and-2-more.md#frag-fff03f08)
-- [`New.Variety.pair_star_eq_univ`](../../../Shimura/Transfer/WeightOccurs.lean/14-New.Variety.pair_star_eq_univ-and-2-more.md#frag-1661dc59) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](../../../CM/GoodReduction.lean/10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-b57a6a64) · `src/Lib/CM/GoodReduction.lean`
+- [`QuadField.area_eq_of_eq_scaledIdeal`](../../../CM/GoodReduction.lean/15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-e0948090) · `src/Lib/CM/GoodReduction.lean`
 - [`instance : IsQuadraticExtension ℚ (QuadField d)`](13-instance-IsQuadraticExtension-Q-QuadField-d-and-1-more.md#frag-3848f579)
 - [`different_eq_span_and_adjoin_betaK`](20-different_eq_span_and_adjoin_betaK.md#frag-6d76de9c)
-- [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](../../../CM/GoodReduction.lean/10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-b57a6a64) · `src/Lib/CM/GoodReduction.lean`
+- [`New.Variety.pair_star_eq_univ`](../../../Shimura/Transfer/WeightOccurs.lean/14-New.Variety.pair_star_eq_univ-and-2-more.md#frag-1661dc59) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`QuadField.exists_algebraMap_eq_of_star_eq`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/05-QuadField.exists_algebraMap_eq_of_star_eq.md#frag-be0e09e0) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`QuadField.area_eq_of_eq_scaledIdeal`](../../../CM/GoodReduction.lean/15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-e0948090) · `src/Lib/CM/GoodReduction.lean`
 <!-- /frag:links -->
 
 <a id="frag-1a0622c5"></a>

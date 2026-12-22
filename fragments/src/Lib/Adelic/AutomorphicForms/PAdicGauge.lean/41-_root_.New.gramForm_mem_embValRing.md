@@ -51,8 +51,8 @@ content_hash: 98bad69628ed
 - [`gramForm_apply`](../../../GLn/SchurModule/SchurOrthogonality.lean/03-gramForm_apply.md#frag-398246f7) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 
 **Used by:**
-- [`mul_kernelPairing_mem_embValRing`](../../../../New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean/15-mul_kernelPairing_mem_embValRing.md#frag-a808a441) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`norm_nsmul_inner_le_one`](43-norm_nsmul_inner_le_one.md#frag-cd6b8910)
+- [`mul_kernelPairing_mem_embValRing`](../../../../New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean/15-mul_kernelPairing_mem_embValRing.md#frag-a808a441) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`CriticalPair.trivialLiftClassSum_mem`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/07-CriticalPair.trivialLiftClassSum_mem.md#frag-f4a36dd2) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 

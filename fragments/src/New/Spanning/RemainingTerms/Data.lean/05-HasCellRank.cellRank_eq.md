@@ -49,7 +49,7 @@ content_hash: d18e90ddc01d
 ## 1 · `HasCellRank.cellRank_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=83ba15522ddd noted=83ba15522ddd -->

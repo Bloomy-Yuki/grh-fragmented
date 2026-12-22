@@ -48,9 +48,9 @@ content_hash: 59fcadecf475
 - [`inner_lowerChainAtLevel`](24-inner_lowerChainAtLevel.md#frag-559b1cb2)
 
 **Used by:**
-- [`injective_lift_targetLattice`](../../../Reduction/IntegralTargetForms.lean/05-injective_lift_targetLattice.md#frag-56ab73ea) · `src/New/Reduction/IntegralTargetForms.lean`
-- [`exists_adjoint_chain_comp_eq_smul_rallisProduct`](../NormOfChain.lean/13-exists_adjoint_chain_comp_eq_smul_rallisProduct.md#frag-5afb3ed9) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`chainDeterminant_pos`](../NormOfChain.lean/06-chainDeterminant_pos.md#frag-eb112249) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`exists_adjoint_chain_comp_eq_smul_rallisProduct`](../NormOfChain.lean/13-exists_adjoint_chain_comp_eq_smul_rallisProduct.md#frag-5afb3ed9) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`injective_lift_targetLattice`](../../../Reduction/IntegralTargetForms.lean/05-injective_lift_targetLattice.md#frag-56ab73ea) · `src/New/Reduction/IntegralTargetForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-671b19e6"></a>

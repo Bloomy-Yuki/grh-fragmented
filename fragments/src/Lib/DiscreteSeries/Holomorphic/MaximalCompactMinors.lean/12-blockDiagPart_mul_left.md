@@ -52,7 +52,7 @@ content_hash: 4042b2c1198f
 ## 1 · `blockDiagPart_mul_left` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=df6b8b7ca43d noted=df6b8b7ca43d -->

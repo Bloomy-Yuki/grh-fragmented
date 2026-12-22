@@ -37,7 +37,7 @@
 | 25 | [`New.Variety.pull_cup_along_pair`](25-New.Variety.pull_cup_along_pair.md) | lemma | 984–1016 | — | — | ⬜ | *not described yet* |
 | 26 | [`New.Variety.IsPointSum.cup_pointClass`](26-New.Variety.IsPointSum.cup_pointClass.md) | lemma | 1019–1088 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Defs.lean](../../../Adelic/Unitary/Defs.lean/README.md) · [DiagonalClass.lean](../DiagonalClass.lean/README.md) · [Kunneth.lean](../Kunneth.lean/README.md) · [MultivariatePolynomials.lean](../../../General/Algebra/MultivariatePolynomials.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Unitary/Defs.lean`](../../../Adelic/Unitary/Defs.lean/README.md) · [`src/Lib/Cohomology/Hodge/DiagonalClass.lean`](../DiagonalClass.lean/README.md) · [`src/Lib/Cohomology/Hodge/Kunneth.lean`](../Kunneth.lean/README.md) · [`src/Lib/General/Algebra/MultivariatePolynomials.lean`](../../../General/Algebra/MultivariatePolynomials.lean/README.md)
 
-**Used by files:** [ProjectiveNonvanishing.lean](../../PointClass/ProjectiveNonvanishing.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`](../../PointClass/ProjectiveNonvanishing.lean/README.md)
 <!-- /frag:index -->

@@ -38,11 +38,11 @@ content_hash: 18a1e48ffc07
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`map_restrict_haar_eq`](10-map_restrict_haar_eq.md#frag-053841ca)
-- [`isMulLeftInvariant_measure_smul_inv`](09-isMulLeftInvariant_measure_smul_inv.md#frag-0c8be6e4)
-- [`measure_smul_map_restrict_eq_smul_inv`](08-measure_smul_map_restrict_eq_smul_inv.md#frag-3eb8812c)
 - [`map_restrict_apply_preimage_mul_mul`](06-map_restrict_apply_preimage_mul_mul.md#frag-c8072266)
 - [`isMulLeftInvariant_map_restrict`](07-isMulLeftInvariant_map_restrict.md#frag-cb21d1d6)
+- [`measure_smul_map_restrict_eq_smul_inv`](08-measure_smul_map_restrict_eq_smul_inv.md#frag-3eb8812c)
+- [`isMulLeftInvariant_measure_smul_inv`](09-isMulLeftInvariant_measure_smul_inv.md#frag-0c8be6e4)
+- [`map_restrict_haar_eq`](10-map_restrict_haar_eq.md#frag-053841ca)
 - [`isMulLeftInvariant_haar_inv`](../../../../New/Spanning/MainTerm/FillingLevel.lean/19-isMulLeftInvariant_haar_inv.md#frag-e4a1f71e) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 18a1e48ffc07
 ## 1 · `HasStableLifts` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7b21fbd9e0ab noted=7b21fbd9e0ab -->

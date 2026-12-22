@@ -42,15 +42,15 @@ content_hash: 7e36371da705
 - [`smul_algebraMap_eq_algebraMap_smul`](../../../General/Algebra/AdicCompletion.lean/22-smul_algebraMap_eq_algebraMap_smul-and-1-more.md#frag-a7ee6c14) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`pow_smul_mem_span_of_unit`](../../RadiusLemma.lean/14-pow_smul_mem_span_of_unit.md#frag-39efb3bc) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`exists_pow_mul_mem_amaxImage`](../PeriodMatrixBasis.lean/19-exists_pow_mul_mem_amaxImage.md#frag-3cc7de45) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`tau_mul_z_dvd_smul_sub`](../../RadiusLemma.lean/08-tau_mul_z_dvd_smul_sub.md#frag-46ea0f34) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`eq_zero_of_map_ainfToBPlus_eq_zero`](12-eq_zero_of_map_ainfToBPlus_eq_zero.md#frag-5ecf385e)
 - [`smul_extendToBPlus_mem_bicommutant`](13-smul_extendToBPlus_mem_bicommutant.md#frag-7b0abd07)
 - [`eventually_approx_sum_extendedCoord`](23-eventually_approx_sum_extendedCoord.md#frag-96eff7c8)
-- [`eventually_exists_pow_mul_eq_add_z_mul`](27-eventually_exists_pow_mul_eq_add_z_mul.md#frag-9aa8634d)
-- [`extendedCoord_oneIndex_ev`](../../RadiusLemma.lean/11-extendedCoord_oneIndex_ev.md#frag-ab823ec2) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`exists_pow_mul_extendedCoord_eq_add`](26-exists_pow_mul_extendedCoord_eq_add.md#frag-d2d4fa76)
+- [`eventually_exists_pow_mul_eq_add_z_mul`](27-eventually_exists_pow_mul_eq_add_z_mul.md#frag-9aa8634d)
+- [`exists_pow_mul_mem_amaxImage`](../PeriodMatrixBasis.lean/19-exists_pow_mul_mem_amaxImage.md#frag-3cc7de45) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`tau_mul_z_dvd_smul_sub`](../../RadiusLemma.lean/08-tau_mul_z_dvd_smul_sub.md#frag-46ea0f34) · `src/Lib/PadicHodge/RadiusLemma.lean`
+- [`extendedCoord_oneIndex_ev`](../../RadiusLemma.lean/11-extendedCoord_oneIndex_ev.md#frag-ab823ec2) · `src/Lib/PadicHodge/RadiusLemma.lean`
+- [`pow_smul_mem_span_of_unit`](../../RadiusLemma.lean/14-pow_smul_mem_span_of_unit.md#frag-39efb3bc) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`exists_ainfToBPlus_eq_p_pow_mul_sub_z_mul`](../../RadiusLemma.lean/15-exists_ainfToBPlus_eq_p_pow_mul_sub_z_mul.md#frag-fd6f7cf7) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`frobEnd_extendToBPlus_eq_extendToBPlus_frobEnd_of_comm`](../PeriodMatrixBasis.lean/12-frobEnd_extendToBPlus_eq_extendToBPlus_frobEnd_of_comm.md#frag-afa97da4) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 <!-- /frag:links -->

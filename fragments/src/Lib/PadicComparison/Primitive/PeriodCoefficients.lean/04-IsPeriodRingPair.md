@@ -43,21 +43,21 @@ content_hash: 6929721c5f5b
 - [`xi`, `tau`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`exists_primitive_period_comparison`](../Periods.lean/14-exists_primitive_period_comparison.md#frag-22f839d7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`isPeriodRingPair_OC`](05-isPeriodRingPair_OC.md#frag-43b32d9a)
 - [`CrysPeriodAlgebra`](../../Crystalline/ComparisonMap.lean/02-instance-Module.Flat-Amax-Bmax-and-2-more.md#frag-8a8b660a) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`IsPeriodRingPair.pFlat_smul_eq_zero`](07-IsPeriodRingPair.pFlat_smul_eq_zero.md#frag-b81b02cd)
 - [`exists_period_map`](../../HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-bacf0860) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`isPeriodRingPair_OC`](05-isPeriodRingPair_OC.md#frag-43b32d9a)
+- [`IsPeriodRingPair.pFlat_smul_eq_zero`](07-IsPeriodRingPair.pFlat_smul_eq_zero.md#frag-b81b02cd)
+- [`nonempty_completion_wittOfMaxIdeal_iso`](12-nonempty_completion_wittOfMaxIdeal_iso.md#frag-d1b55445)
 - [`CoeffCompBijective.periodAlg_of_almostCoeff`](13-CoeffCompBijective.periodAlg_of_almostCoeff.md#frag-bad35617)
 - [`primitivePeriodMap_isBijective`](../Periods.lean/13-primitivePeriodMap_isBijective.md#frag-d0be4651) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`nonempty_completion_wittOfMaxIdeal_iso`](12-nonempty_completion_wittOfMaxIdeal_iso.md#frag-d1b55445)
+- [`exists_primitive_period_comparison`](../Periods.lean/14-exists_primitive_period_comparison.md#frag-22f839d7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 <!-- /frag:links -->
 
 <a id="frag-1c875f4d"></a>
 ## 1 · `IsPeriodRingPair` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d3f57f71817c noted=d3f57f71817c -->

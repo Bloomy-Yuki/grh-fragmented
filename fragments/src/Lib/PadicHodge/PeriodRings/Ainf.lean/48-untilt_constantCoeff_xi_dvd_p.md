@@ -41,17 +41,17 @@ content_hash: "718262782397"
 - [`associated_p_xi_sub_teichmuller`](47-associated_p_xi_sub_teichmuller.md#frag-b5f54924)
 
 **Used by:**
-- [`isPerfectTorsionFree_tilt`](../../../PadicComparison/Descent/TestCovers.lean/08-isPerfectTorsionFree_tilt.md#frag-4328941c) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`exists_crysPeriodAlgebra`](../../../PadicComparison/Crystalline/ComparisonMap.lean/05-exists_crysPeriodAlgebra.md#frag-78e4a43a) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`theta_eq_zero_iff_xi_dvd`](50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba)
+- [`isPerfectTorsionFree_tilt`](../../../PadicComparison/Descent/TestCovers.lean/08-isPerfectTorsionFree_tilt.md#frag-4328941c) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`ker_theta`](../../../PadicComparison/Descent/TestCovers.lean/09-ker_theta.md#frag-c4a79530) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`theta_eq_zero_iff_xi_dvd`](50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba)
 <!-- /frag:links -->
 
 <a id="frag-76b8fa1d"></a>
 ## 1 · `untilt_constantCoeff_xi_dvd_p` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6c11a1823e72 noted=6c11a1823e72 -->

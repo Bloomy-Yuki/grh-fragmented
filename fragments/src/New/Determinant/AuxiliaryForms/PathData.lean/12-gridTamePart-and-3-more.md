@@ -45,73 +45,73 @@ content_hash: d8b2365ea6d6
 - [`triangleModulus`](04-triangleTwist-and-3-more.md#frag-0410643f)
 
 **Used by:**
+- [`gridChar_detFin_eq_one`](../FirstPath.lean/02-gridChar_detFin_eq_one.md#frag-e84a8a24) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`map_eq_one_and_edgeChar_eq_one_of_mem_nodeLevel`](../GridFirstColumns.lean/22-map_eq_one_and_edgeChar_eq_one_of_mem_nodeLevel.md#frag-711b1f16) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`gridChar_hasWeight_lastPathDetExp`](../LastPath.lean/26-gridChar_hasWeight_lastPathDetExp.md#frag-083e0905) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`gridChar_hasWeight`](16-gridChar_hasWeight.md#frag-1ded8c49)
 - [`gridChar_det`](25-gridChar_det.md#frag-23f85d72)
-- [`map_eq_one_and_edgeChar_eq_one_of_mem_nodeLevel`](../GridFirstColumns.lean/22-map_eq_one_and_edgeChar_eq_one_of_mem_nodeLevel.md#frag-711b1f16) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`gridChar_detFin_eq_one`](../FirstPath.lean/02-gridChar_detFin_eq_one.md#frag-e84a8a24) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`edgeChar`, `IsVerticalEdge`, `IsAdmissibleFamily`, `EdgeTuple`, `tupleAction` …](31-EdgeTuple-and-9-more.md#frag-e9f2f923)
-- [`exists_hasSum_inner_triangleFirstLift`](../../Chain/TriangleLifts.lean/27-exists_hasSum_inner_triangleFirstLift.md#frag-08276fce) · `src/New/Determinant/Chain/TriangleLifts.lean`
-- [`inner_lowerChainAtLevel`](../../Chain/ChainNorms.lean/24-inner_lowerChainAtLevel.md#frag-196c72ca) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`gridLevelForms_eq_map_transposedChain`](../FirstPath.lean/09-gridLevelForms_eq_map_transposedChain.md#frag-1e34b3e0) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`exists_triangleLift_triangleTransposedLift_comm`](../../Chain/ChainNorms.lean/08-exists_triangleLift_triangleTransposedLift_comm.md#frag-24db30af) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`integral_transposedChain_mul_weightedChain`](../FirstPath.lean/06-integral_transposedChain_mul_weightedChain.md#frag-2fd8c6aa) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`exists_isTriangle`](../../Chain/ChainNorms.lean/19-exists_isTriangle.md#frag-33956eca) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`IsFlatRestriction.integral_lowerChainUpTo`](../FirstPath.lean/14-IsFlatRestriction.integral_lowerChainUpTo.md#frag-39c6ca14) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`exists_inner_chain_eq`](../../Chain/NormOfChain.lean/10-exists_inner_chain_eq.md#frag-52b47981) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`isProportional_lastPathPeriod`](../LastPath.lean/37-isProportional_lastPathPeriod.md#frag-55abd114) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`exists_triangleGLCard_eq_mul_levelIndex`](../GridFirstColumns.lean/05-exists_triangleGLCard_eq_mul_levelIndex.md#frag-58a705b1) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`exists_inner_weightedChain_eq`](../../Chain/NormOfChain.lean/09-exists_inner_weightedChain_eq.md#frag-58ddf8bb) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`exists_diagonalPeriodForm_transposedChain_eq`](../GridFirstColumns.lean/30-exists_diagonalPeriodForm_transposedChain_eq.md#frag-6490664b) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`triangleGLCard_false_eq_prod`](../../Chain/ChainNorms.lean/22-triangleGLCard_false_eq_prod.md#frag-7402620e) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`card_levelCosets_eq`](../GridFirstColumns.lean/29-card_levelCosets_eq.md#frag-7ce90a1e) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`exists_stdLevelIndex_lastLevel_eq`](../../Chain/ChainNorms.lean/23-exists_stdLevelIndex_lastLevel_eq.md#frag-a9bd5db9) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`lowerChainAtLevel_injective`](../../Chain/ChainNorms.lean/25-lowerChainAtLevel_injective.md#frag-c56b15d2) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`isSharp_pointDatum`](../../Chain/TriangleLifts.lean/21-isSharp_pointDatum.md#frag-dc085273) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`edgeChar`, `EdgeTuple`, `NodeFamily`, `IsVerticalEdge`, `tuplesOn` …](31-EdgeTuple-and-9-more.md#frag-e9f2f923)
 - [`triangleRep_weightedChain_eq_self`](../FirstPath.lean/05-triangleRep_weightedChain_eq_self.md#frag-e7eb391e) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`integral_transposedChain_mul_weightedChain`](../FirstPath.lean/06-integral_transposedChain_mul_weightedChain.md#frag-2fd8c6aa) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
 - [`eq_zero_of_weightedChain_triangleLift_eq_zero`](../FirstPath.lean/07-eq_zero_of_weightedChain_triangleLift_eq_zero.md#frag-f901a338) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`sum_formMap_eq_of_squareLaw`](../Turns.lean/35-sum_formMap_eq_of_squareLaw.md#frag-0d50c1c5) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`newTuple_apply_of_mem`, `oldColumn_oldTuple`, `oldTuple_apply_of_mem`](../Turns.lean/06-oldColumn_oldTuple-and-9-more.md#frag-106d7b54) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`exists_isPathDatum`](../Turns.lean/20-exists_isPathDatum.md#frag-1c194b70) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`exists_transfersPeriods_off_diagonal`](../Turns.lean/36-exists_transfersPeriods_off_diagonal.md#frag-1d587efe) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`eq_and_le_of_mem_edges`](42-eq_and_le_of_mem_edges.md#frag-1ed29603)
-- [`card_matrix_le_edgeMatrixCountBound`](37-card_matrix_le_edgeMatrixCountBound.md#frag-25e6c0b8)
-- [`IsTurn`](../Turns.lean/04-IsTurn.md#frag-327aac28) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`mem_tuplesOn`, `edgeCharProd_mul`, `isOfFinOrder_edgeCharProd`](33-IsPathDatum.mono-and-6-more.md#frag-36d6acc7)
-- [`Corner`](../Turns.lean/02-Corner.md#frag-3a539caa) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`isTurn_innerCorner`](../Turns.lean/33-isTurn_innerCorner.md#frag-3d4a4b1f) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`TwoGridPath.edges`](44-TwoGridPath.edges.md#frag-3f5690c2)
-- [`rowEdge`, `edges`, `columnEdge`](39-columnEdge-and-3-more.md#frag-5918b066)
-- [`newEdges`, `oldEdges`](../Turns.lean/03-oldEdges-and-2-more.md#frag-5bf25675) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`gridLevelForms_eq_map_transposedChain`](../FirstPath.lean/09-gridLevelForms_eq_map_transposedChain.md#frag-1e34b3e0) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`IsFlatRestriction.integral_lowerChainUpTo`](../FirstPath.lean/14-IsFlatRestriction.integral_lowerChainUpTo.md#frag-39c6ca14) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`exists_triangleGLCard_eq_mul_levelIndex`](../GridFirstColumns.lean/05-exists_triangleGLCard_eq_mul_levelIndex.md#frag-9ceed219) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`card_levelCosets_eq`](../GridFirstColumns.lean/29-card_levelCosets_eq.md#frag-d6f095c0) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`exists_diagonalPeriodForm_transposedChain_eq`](../GridFirstColumns.lean/30-exists_diagonalPeriodForm_transposedChain_eq.md#frag-6490664b) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`isProportional_lastPathPeriod`](../LastPath.lean/37-isProportional_lastPathPeriod.md#frag-55abd114) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`exists_triangleLift_triangleTransposedLift_comm`](../../Chain/ChainNorms.lean/08-exists_triangleLift_triangleTransposedLift_comm.md#frag-2e6f563f) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_isTriangle`](../../Chain/ChainNorms.lean/19-exists_isTriangle.md#frag-33956eca) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`triangleGLCard_false_eq_prod`](../../Chain/ChainNorms.lean/22-triangleGLCard_false_eq_prod.md#frag-7402620e) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_stdLevelIndex_lastLevel_eq`](../../Chain/ChainNorms.lean/23-exists_stdLevelIndex_lastLevel_eq.md#frag-cc0d5128) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`inner_lowerChainAtLevel`](../../Chain/ChainNorms.lean/24-inner_lowerChainAtLevel.md#frag-559b1cb2) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`lowerChainAtLevel_injective`](../../Chain/ChainNorms.lean/25-lowerChainAtLevel_injective.md#frag-c56b15d2) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_inner_weightedChain_eq`](../../Chain/NormOfChain.lean/09-exists_inner_weightedChain_eq.md#frag-58ddf8bb) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`exists_inner_chain_eq`](../../Chain/NormOfChain.lean/10-exists_inner_chain_eq.md#frag-52b47981) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`isSharp_pointDatum`](../../Chain/TriangleLifts.lean/21-isSharp_pointDatum.md#frag-dc085273) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`exists_hasSum_inner_triangleFirstLift`](../../Chain/TriangleLifts.lean/27-exists_hasSum_inner_triangleFirstLift.md#frag-08276fce) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`sum_tuplesOn_union`](../GridFirstColumns.lean/12-sum_tuplesOn_union.md#frag-7a133918) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`mem_edges_first`](../GridFirstColumns.lean/13-edges_column-and-1-more.md#frag-d5440262) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`firstPathDatum_invariant`](../GridFirstColumns.lean/25-firstPathDatum_invariant.md#frag-cce6e8a2) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`sum_firstPathDatum_mul`](../GridFirstColumns.lean/28-sum_firstPathDatum_mul.md#frag-627391aa) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`nodeLevel`](13-nodeLevel.md#frag-6f8103f8)
-- [`sum_tuplesOn_union`](../GridFirstColumns.lean/12-sum_tuplesOn_union.md#frag-7a133918) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`IsPathDatum`](32-IsPathDatum.md#frag-82b3fd71)
-- [`card_tuplesOn_le`](38-card_tuplesOn_le.md#frag-87241a66)
-- [`card_tuplesOn_edges_le`](45-card_tuplesOn_edges_le.md#frag-a46e3c3c)
+- [`edgeCharProd_mul`, `isOfFinOrder_edgeCharProd`, `mem_tuplesOn`](33-IsPathDatum.mono-and-6-more.md#frag-40f60d0b)
 - [`sum_tuplesOn_insert`](34-sum_tuplesOn_insert.md#frag-ab8b59d1)
-- [`firstPathDatum_invariant`](../GridFirstColumns.lean/25-firstPathDatum_invariant.md#frag-cce6e8a2) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`mem_edges_first`](../GridFirstColumns.lean/13-edges_column-and-1-more.md#frag-d5440262) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`hasLeftInv_of_edgePointDatum_ne_zero`](../GridFirstColumns.lean/17-hasLeftInv_of_edgePointDatum_ne_zero.md#frag-0a530f91) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`isSumOfRootsOfUnity_turned`](../Turns.lean/19-isSumOfRootsOfUnity_turned.md#frag-1b2d2dae) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`columnFourier`, `sumGL`, `newMatrix`, `oldMatrix`, `newTuple` …](../Turns.lean/05-oldMatrix-and-9-more.md#frag-1b944e5c) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`sum_tuplesOn_newEdges`](../Turns.lean/09-sum_tuplesOn_newEdges.md#frag-1dac81a2) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`sum_eq_of_squareLaw`](../Turns.lean/21-sum_eq_of_squareLaw.md#frag-3b01572c) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`sum_tuplesOn_oldEdges`](../Turns.lean/08-sum_tuplesOn_oldEdges.md#frag-3d4b9986) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`exists_turned_eq`](../Turns.lean/17-exists_turned_eq.md#frag-40b60d23) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`formRep_formMap_column_tupleAction`](../GridFirstColumns.lean/10-formRep_formMap_column_tupleAction.md#frag-4dedebb1) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`levelIndex_eq_card_GL_untwisted`](26-levelIndex_eq_card_GL_untwisted.md#frag-6c68d196)
-- [`hasLeftInv_of_turned_ne_zero`](../Turns.lean/18-hasLeftInv_of_turned_ne_zero.md#frag-7083ec85) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`columnFourier_tupleAction`](../Turns.lean/11-columnFourier_tupleAction.md#frag-83af1242) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`areMatched_columnFourier`](../Turns.lean/15-areMatched_columnFourier.md#frag-b19774b0) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`hasLeftInv_of_columnFourier_ne_zero`](../Turns.lean/12-hasLeftInv_of_columnFourier_ne_zero.md#frag-b9e601bf) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`card_matrix_le_edgeMatrixCountBound`](37-card_matrix_le_edgeMatrixCountBound.md#frag-25e6c0b8)
+- [`card_tuplesOn_le`](38-card_tuplesOn_le.md#frag-87241a66)
+- [`columnEdge`, `rowEdge`, `edges`](39-columnEdge-and-3-more.md#frag-92bbd00a)
+- [`eq_and_le_of_mem_edges`](42-eq_and_le_of_mem_edges.md#frag-1ed29603)
+- [`TwoGridPath.edges`](44-TwoGridPath.edges.md#frag-3f5690c2)
+- [`card_tuplesOn_edges_le`](45-card_tuplesOn_edges_le.md#frag-a46e3c3c)
+- [`Corner`](../Turns.lean/02-Corner.md#frag-3a539caa) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`oldEdges`, `newEdges`](../Turns.lean/03-oldEdges-and-2-more.md#frag-e05b220a) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`IsTurn`](../Turns.lean/04-IsTurn.md#frag-327aac28) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`oldColumn_oldTuple`, `oldTuple_apply_of_mem`, `newTuple_apply_of_mem`](../Turns.lean/06-oldColumn_oldTuple-and-9-more.md#frag-14ba63d1) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`exists_isPathDatum`](../Turns.lean/20-exists_isPathDatum.md#frag-1c194b70) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`isTurn_innerCorner`](../Turns.lean/33-isTurn_innerCorner.md#frag-3d4a4b1f) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`sum_formMap_eq_of_squareLaw`](../Turns.lean/35-sum_formMap_eq_of_squareLaw.md#frag-0d50c1c5) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`exists_transfersPeriods_off_diagonal`](../Turns.lean/36-exists_transfersPeriods_off_diagonal.md#frag-1d587efe) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`formRep_formMap_column_tupleAction`](../GridFirstColumns.lean/10-formRep_formMap_column_tupleAction.md#frag-7fd5850d) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`diagonalPeriodForm_tupleAction`](../GridFirstColumns.lean/11-diagonalPeriodForm_tupleAction.md#frag-bab14e72) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`pointTransposedLift_eq_sum`](../GridFirstColumns.lean/18-pointTransposedLift_eq_sum.md#frag-c9bd6b17) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`turned_tupleAction`](../Turns.lean/16-turned_tupleAction.md#frag-d131b50b) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`edgePointDatum`](../GridFirstColumns.lean/14-edgePointDatum-and-2-more.md#frag-d9bcc2ab) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`hasLeftInv_of_edgePointDatum_ne_zero`](../GridFirstColumns.lean/17-hasLeftInv_of_edgePointDatum_ne_zero.md#frag-0a530f91) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`pointTransposedLift_eq_sum`](../GridFirstColumns.lean/18-pointTransposedLift_eq_sum.md#frag-c9bd6b17) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`transposedChain_eq_sum`](../GridFirstColumns.lean/19-transposedChain_eq_sum.md#frag-ff56c0e5) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`LevelCosets`](../GridFirstColumns.lean/24-fintypeQuotientNodeLevel-and-4-more.md#frag-de050567) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`card_levelCosets_le`](../GridFirstColumns.lean/26-card_levelCosets_le.md#frag-f340f6aa) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`transposedChain_eq_sum`](../GridFirstColumns.lean/19-transposedChain_eq_sum.md#frag-ff56c0e5) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`levelIndex_eq_card_GL_untwisted`](26-levelIndex_eq_card_GL_untwisted.md#frag-6c68d196)
+- [`oldMatrix`, `newMatrix`, `oldTuple`, `newTuple`, `columnFourier` …](../Turns.lean/05-oldMatrix-and-9-more.md#frag-b91dbe54) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`sum_tuplesOn_oldEdges`](../Turns.lean/08-sum_tuplesOn_oldEdges.md#frag-3d4b9986) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`sum_tuplesOn_newEdges`](../Turns.lean/09-sum_tuplesOn_newEdges.md#frag-1dac81a2) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`columnFourier_tupleAction`](../Turns.lean/11-columnFourier_tupleAction.md#frag-83af1242) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`hasLeftInv_of_columnFourier_ne_zero`](../Turns.lean/12-hasLeftInv_of_columnFourier_ne_zero.md#frag-b9e601bf) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`areMatched_columnFourier`](../Turns.lean/15-areMatched_columnFourier.md#frag-b19774b0) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`turned_tupleAction`](../Turns.lean/16-turned_tupleAction.md#frag-d131b50b) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`exists_turned_eq`](../Turns.lean/17-exists_turned_eq.md#frag-40b60d23) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`hasLeftInv_of_turned_ne_zero`](../Turns.lean/18-hasLeftInv_of_turned_ne_zero.md#frag-7083ec85) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`isSumOfRootsOfUnity_turned`](../Turns.lean/19-isSumOfRootsOfUnity_turned.md#frag-1b2d2dae) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`sum_eq_of_squareLaw`](../Turns.lean/21-sum_eq_of_squareLaw.md#frag-82346da3) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 <!-- /frag:links -->
 
 <a id="frag-61759184"></a>

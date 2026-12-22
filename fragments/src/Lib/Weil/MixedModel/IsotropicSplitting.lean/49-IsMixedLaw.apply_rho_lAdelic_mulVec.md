@@ -50,7 +50,7 @@ content_hash: c38f2a2aad1a
 ## 1 · `IsMixedLaw.apply_rho_lAdelic_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=04fd029e86dd noted=04fd029e86dd -->

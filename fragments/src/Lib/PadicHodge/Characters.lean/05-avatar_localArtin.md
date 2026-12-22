@@ -51,12 +51,12 @@ content_hash: 73c73ea2554e
 - [`avatar_apply_of_artinMap_eq`](04-continuous_avatar-and-1-more.md#frag-a54f0345)
 
 **Used by:**
-- [`stickelbergerChar_tameGenerator_ne_one_and_pow_eq_one`](../../../New/Congruences/Selmer/LValueSystems.lean/06-stickelbergerChar_tameGenerator_ne_one_and_pow_eq_one.md#frag-1e9de573) · `src/New/Congruences/Selmer/LValueSystems.lean`
-- [`normalizingAvatar_eq_of_isFrob_inv`](../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/31-normalizingAvatar_eq_of_isFrob_inv.md#frag-37817735) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`_root_.New.AlgHeckeChar.avatar_frob`](47-_root_.New.AlgHeckeChar.avatar_frob.md#frag-4d5606fa)
-- [`stickelbergerChar_eq_one_of_mem_inertiaAbove`](../../../New/Congruences/Selmer/LValueSystems.lean/05-stickelbergerChar_eq_one_of_mem_inertiaAbove.md#frag-d206b217) · `src/New/Congruences/Selmer/LValueSystems.lean`
-- [`avatarCompatAt_of_type_eq_zero`](49-avatarCompatAt_of_type_eq_zero.md#frag-e93235d4)
 - [`New.GaloisRep.avatar_baseChange`](../../ClassField/Avatar/LocalGlobalCompatibility.lean/02-New.GaloisRep.avatar_baseChange.md#frag-ec1b66af) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
+- [`_root_.New.AlgHeckeChar.avatar_frob`](47-_root_.New.AlgHeckeChar.avatar_frob.md#frag-4d5606fa)
+- [`avatarCompatAt_of_type_eq_zero`](49-avatarCompatAt_of_type_eq_zero.md#frag-e93235d4)
+- [`normalizingAvatar_eq_of_isFrob_inv`](../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/31-normalizingAvatar_eq_of_isFrob_inv.md#frag-37817735) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`stickelbergerChar_eq_one_of_mem_inertiaAbove`](../../../New/Congruences/Selmer/LValueSystems.lean/05-stickelbergerChar_eq_one_of_mem_inertiaAbove.md#frag-d206b217) · `src/New/Congruences/Selmer/LValueSystems.lean`
+- [`stickelbergerChar_tameGenerator_ne_one_and_pow_eq_one`](../../../New/Congruences/Selmer/LValueSystems.lean/06-stickelbergerChar_tameGenerator_ne_one_and_pow_eq_one.md#frag-1e9de573) · `src/New/Congruences/Selmer/LValueSystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-306c4849"></a>

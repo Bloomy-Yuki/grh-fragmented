@@ -51,7 +51,7 @@ content_hash: 673751f04f4c
 ## 1 · `IsIntegralFormTuple` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=de91586f1e08 noted=de91586f1e08 -->

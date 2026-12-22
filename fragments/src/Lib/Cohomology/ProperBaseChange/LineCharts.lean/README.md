@@ -29,7 +29,7 @@
 | 17 | [`exists_eq_basicOpen_of_isClopen_of_preimage_eq`](17-exists_eq_basicOpen_of_isClopen_of_preimage_eq.md) | lemma | 556–605 | — | — | ⬜ | *not described yet* |
 | 18 | [`exists_eq_locConstSpec_map_sub_map`](18-exists_eq_locConstSpec_map_sub_map.md) | lemma | 608–660 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MultivariatePolynomials.lean](../../../General/Algebra/MultivariatePolynomials.lean/README.md) · [TestCategory.lean](../../../PadicComparison/Descent/TestCategory.lean/README.md)
+**Uses files:** [`src/Lib/General/Algebra/MultivariatePolynomials.lean`](../../../General/Algebra/MultivariatePolynomials.lean/README.md) · [`src/Lib/PadicComparison/Descent/TestCategory.lean`](../../../PadicComparison/Descent/TestCategory.lean/README.md)
 
-**Used by files:** [SubringSplitting.lean](../SubringSplitting.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`](../SubringSplitting.lean/README.md)
 <!-- /frag:index -->

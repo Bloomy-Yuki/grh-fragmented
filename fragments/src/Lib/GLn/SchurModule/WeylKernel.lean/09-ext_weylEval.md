@@ -43,12 +43,12 @@ content_hash: 54abca94ea0e
 
 **Used by:**
 - [`exists_int_branching_of_weylKernel`](../../Branching/IntegralMap.lean/10-exists_int_branching_of_weylKernel.md#frag-0984c797) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`span_isShort_eq_top`](../../../../New/UpperBound/Size/ShortColumns.lean/12-span_isShort_eq_top.md#frag-7037d9ae) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`GL.ext_schur_weylEval`](32-GL.ext_schur_weylEval.md#frag-7c71a3e1)
-- [`GL.weylGram_eq_submatrix`](19-GL.weylGram_eq_submatrix.md#frag-a7e77b74)
+- [`span_weylEval_eq_top`](../../Branching/NormBound.lean/27-span_weylEval_eq_top.md#frag-f67f2aa2) · `src/Lib/GLn/Branching/NormBound.lean`
 - [`comulMatrix_isometry`](../GramMatrix.lean/26-comulMatrix_isometry.md#frag-b5ce59a2) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 - [`comulMatrix_equivariant`](../GramMatrix.lean/27-comulMatrix_equivariant.md#frag-d2c8a72c) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`span_weylEval_eq_top`](../../Branching/NormBound.lean/27-span_weylEval_eq_top.md#frag-f67f2aa2) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`GL.weylGram_eq_submatrix`](19-GL.weylGram_eq_submatrix.md#frag-a7e77b74)
+- [`GL.ext_schur_weylEval`](32-GL.ext_schur_weylEval.md#frag-7c71a3e1)
+- [`span_isShort_eq_top`](../../../../New/UpperBound/Size/ShortColumns.lean/12-span_isShort_eq_top.md#frag-7037d9ae) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-25abc1d6"></a>

@@ -48,9 +48,9 @@ content_hash: b5eefa0ac15c
 - [`Filling.frameDisc_frameGram_inv_mul_mul_of_mem_besselU`](12-Filling.frameDisc_frameGram_inv_mul_mul_of_mem_besselU.md#frag-d60cdac2)
 
 **Used by:**
+- [`HasCellRank.mul_of_mem_classUnipotent₀`](../../RemainingTerms/FramesOverLattice.lean/05-HasCellRank.mul_of_mem_classUnipotent0.md#frag-ca6fb21a) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 - [`HasCellRank.of_mem_doubleCoset`](../../RemainingTerms/SchurOrbit.lean/02-HasCellRank.of_mem_doubleCoset.md#frag-042f6cc6) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`enorm_amplitudeSum_le_tsum_termSize`](../../RemainingTerms/Size.lean/24-enorm_amplitudeSum_le_tsum_termSize.md#frag-87cb955a) · `src/New/Spanning/RemainingTerms/Size.lean`
-- [`HasCellRank.mul_of_mem_classUnipotent₀`](../../RemainingTerms/FramesOverLattice.lean/05-HasCellRank.mul_of_mem_classUnipotent0.md#frag-ca6fb21a) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-e2d26b82"></a>

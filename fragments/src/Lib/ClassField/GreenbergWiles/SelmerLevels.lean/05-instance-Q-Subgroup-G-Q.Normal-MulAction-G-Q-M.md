@@ -44,7 +44,7 @@ content_hash: ad32789314eb
 ## 1 · `instance (Q : Subgroup G) [Q.Normal] : MulAction (G ⧸ Q) (M…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7db778b25383 noted=7db778b25383 -->

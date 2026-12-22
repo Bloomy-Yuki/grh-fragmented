@@ -44,15 +44,15 @@ content_hash: 4a279e08fbfb
 - [`polyAction_rowValue_coordRows`](23-polyAction_rowValue_coordRows.md#frag-ecfd6a5f)
 
 **Used by:**
-- [`isCharacterCocycle_of_tiedRows`](39-isCharacterCocycle_of_tiedRows.md#frag-c9971387)
 - [`exists_tiedRows_addVal_det_le`](38-exists_tiedRows_addVal_det_le.md#frag-eb979348)
+- [`isCharacterCocycle_of_tiedRows`](39-isCharacterCocycle_of_tiedRows.md#frag-c9971387)
 <!-- /frag:links -->
 
 <a id="frag-d8170117"></a>
 ## 1 · `coordRows_linearCombination_mem_tiedRows` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=307ec93309da noted=307ec93309da -->

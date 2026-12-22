@@ -45,7 +45,7 @@ content_hash: bfba50a130f2
 ## 1 · `natCast_dvd_sub_of_cast_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc946473b184 noted=bc946473b184 -->

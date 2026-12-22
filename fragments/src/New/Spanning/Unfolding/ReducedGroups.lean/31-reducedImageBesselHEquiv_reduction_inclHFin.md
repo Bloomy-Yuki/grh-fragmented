@@ -57,7 +57,7 @@ content_hash: ab7a780cb3cb
 ## 1 · `reducedImageBesselHEquiv_reduction_inclHFin` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=63bd21b44bd3 noted=63bd21b44bd3 -->

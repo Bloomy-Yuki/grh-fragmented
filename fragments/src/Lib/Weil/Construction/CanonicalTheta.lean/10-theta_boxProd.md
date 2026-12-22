@@ -55,8 +55,8 @@ content_hash: 487bdd7ebf15
 - [`ext_of_vacElem`](../AdelicRepresentation.lean/20-ext_of_vacElem.md#frag-9f7f0eaa) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
-- [`modKernel_reindex`](../../DualPair/KernelLaws.lean/25-modKernel_reindex.md#frag-7b950482) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`theta_boxProd_target`, `theta_boxProd_source`](../../DualPair/FiniteAction.lean/16-homSigns_sum_source-and-2-more.md#frag-9adb9222) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`modKernel_reindex`](../../DualPair/KernelLaws.lean/25-modKernel_reindex.md#frag-7b950482) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 <!-- /frag:links -->
 
 <a id="frag-ec6f5d2c"></a>

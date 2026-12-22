@@ -47,7 +47,7 @@ content_hash: bf28faa79999
 ## 1 · `apply_mem_inf_iInf_maxGenEigenspace_of_commute_restrict` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ecd1203e3414 noted=ecd1203e3414 -->

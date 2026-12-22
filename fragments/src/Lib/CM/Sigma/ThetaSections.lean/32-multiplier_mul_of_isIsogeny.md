@@ -44,8 +44,8 @@ content_hash: 66a12c2352f7
 - [`area_pos`](../Basic.lean/04-area_pos.md#frag-e129ebc3) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
-- [`twistedTranslate_comp_mem`](49-twistedTranslate_comp_mem.md#frag-47847633)
 - [`comp_mul_mem_sections`](33-comp_mul_mem_sections.md#frag-f23abd6b)
+- [`twistedTranslate_comp_mem`](49-twistedTranslate_comp_mem.md#frag-47847633)
 <!-- /frag:links -->
 
 <a id="frag-47d3c223"></a>

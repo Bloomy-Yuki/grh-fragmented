@@ -39,14 +39,14 @@ content_hash: f1e24f8d2eb5
 - [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
+- [`re_form_lt_of_mem_positiveBall`](09-re_form_lt_of_mem_positiveBall.md#frag-8d2d29e3)
 - [`exists_form_along_ballPeriod`](12-exists_form_along_ballPeriod.md#frag-0f748173)
 - [`exists_analyticFamily_positiveBall`](17-exists_analyticFamily_positiveBall.md#frag-5c47dbf0)
-- [`AnalyticFamily.exists_ballPoint_eq`](22-AnalyticFamily.exists_ballPoint_eq.md#frag-5de5e72c)
-- [`re_form_lt_of_mem_positiveBall`](09-re_form_lt_of_mem_positiveBall.md#frag-8d2d29e3)
 - [`exists_ball_chart`](18-exists_ball_chart.md#frag-cf5d2f58)
+- [`AnalyticFamily.exists_ballPoint_eq`](22-AnalyticFamily.exists_ballPoint_eq.md#frag-ff32bde9)
 - [`exists_isBallFamily`](27-exists_isBallFamily.md#frag-e255d1c4)
-- [`isPeriodMap_formReflection_of_apply_eq_ballPeriod`](16-isPeriodMap_formReflection_of_apply_eq_ballPeriod.md#frag-04b90447)
 - [`exists_eq_formReflection`](08-exists_eq_formReflection.md#frag-d47b7599)
+- [`isPeriodMap_formReflection_of_apply_eq_ballPeriod`](16-isPeriodMap_formReflection_of_apply_eq_ballPeriod.md#frag-04b90447)
 <!-- /frag:links -->
 
 <a id="frag-032484e8"></a>

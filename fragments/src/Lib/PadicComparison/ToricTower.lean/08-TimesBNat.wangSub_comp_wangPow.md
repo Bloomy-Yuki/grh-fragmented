@@ -48,7 +48,7 @@ content_hash: 199339218f04
 ## 1 · `TimesBNat.wangSub_comp_wangPow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b32d455de0a7 noted=b32d455de0a7 -->

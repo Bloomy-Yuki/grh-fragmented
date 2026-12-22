@@ -53,7 +53,7 @@ content_hash: 849e68284b1d
 ## 1 · `Space.rho_omega` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=176734b4f206 noted=176734b4f206 -->

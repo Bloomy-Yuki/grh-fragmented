@@ -51,7 +51,7 @@ content_hash: 26dc2b759c3e
 ## 1 · `isUnit_fst_unimodularRow_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2578906744a9 noted=2578906744a9 -->

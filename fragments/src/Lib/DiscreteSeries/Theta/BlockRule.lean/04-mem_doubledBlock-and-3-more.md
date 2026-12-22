@@ -41,12 +41,12 @@ content_hash: 953f2d63dced
 **Used by:**
 - [`exists_matched_of_entries_eq`](07-exists_matched_of_entries_eq.md#frag-5067b29d)
 - [`entries_eq_of_exists_matched`](08-entries_eq_of_exists_matched.md#frag-8a46f303)
-- [`isParam_paramV`](../../../../New/UpperBound/Objects/Rows.lean/41-isParam_paramV.md#frag-3f9b03df) · `src/New/UpperBound/Objects/Rows.lean`
-- [`IsSeparated.disjoint_entries_block`](../../../../New/UpperBound/Objects/InsertBlock.lean/09-IsSeparated.disjoint_entries_block.md#frag-5eca5397) · `src/New/UpperBound/Objects/InsertBlock.lean`
 - [`image_neg_centredBlock`](05-image_neg_centredBlock.md#frag-90146005)
+- [`IsSeparated.disjoint_entries_block`](../../../../New/UpperBound/Objects/InsertBlock.lean/09-IsSeparated.disjoint_entries_block.md#frag-5eca5397) · `src/New/UpperBound/Objects/InsertBlock.lean`
 - [`IsSeparated.odd_add_card_of_mem_entries`](../../../../New/UpperBound/Objects/InsertBlock.lean/11-IsSeparated.odd_add_card_of_mem_entries.md#frag-bc4bd99b) · `src/New/UpperBound/Objects/InsertBlock.lean`
 - [`isSeparated_gridCentres`](../../../../New/UpperBound/Objects/Parameters.lean/32-isSeparated_gridCentres.md#frag-cf2f4c05) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`isParam_gridParam`](../../../../New/UpperBound/Objects/Parameters.lean/42-isParam_gridParam.md#frag-d8420130) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`isParam_paramV`](../../../../New/UpperBound/Objects/Rows.lean/41-isParam_paramV.md#frag-3f9b03df) · `src/New/UpperBound/Objects/Rows.lean`
 - [`IsSeparated.card_entries`](../../../../New/UpperBound/Objects/InsertBlock.lean/10-IsSeparated.card_entries.md#frag-b2dec08f) · `src/New/UpperBound/Objects/InsertBlock.lean`
 <!-- /frag:links -->
 

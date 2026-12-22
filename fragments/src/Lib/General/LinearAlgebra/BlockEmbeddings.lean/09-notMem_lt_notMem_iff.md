@@ -46,7 +46,7 @@ content_hash: b1ba8e0b1a68
 ## 1 · `notMem_lt_notMem_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=45a40bf9403d noted=45a40bf9403d -->

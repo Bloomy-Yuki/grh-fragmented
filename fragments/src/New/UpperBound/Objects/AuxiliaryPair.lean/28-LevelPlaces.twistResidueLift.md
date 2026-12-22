@@ -41,14 +41,14 @@ content_hash: f86fa3269e7a
 - [`liftResidue`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 
 **Used by:**
-- [`LevelPlaces.reduceAt_twistResidueLift_inr`, `LevelPlaces.reduceAt_twistResidueLift_inl`, `LevelPlaces.reduceFamily_twistResidueLift`](29-LevelPlaces.reduceFamily_twistResidueLift-and-2-more.md#frag-0083243a)
+- [`LevelPlaces.reduceFamily_twistResidueLift`, `LevelPlaces.reduceAt_twistResidueLift_inl`, `LevelPlaces.reduceAt_twistResidueLift_inr`](29-LevelPlaces.reduceFamily_twistResidueLift-and-2-more.md#frag-ec40c017)
 <!-- /frag:links -->
 
 <a id="frag-84535cc9"></a>
 ## 1 · `LevelPlaces.twistResidueLift` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=93723bb0c8a8 noted=93723bb0c8a8 -->

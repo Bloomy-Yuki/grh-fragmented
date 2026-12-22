@@ -50,9 +50,9 @@ content_hash: 72da4800f506
 - [`taylorAtZero_monomialSection`](04-taylorAtZero_monomialSection.md#frag-161b0f0e)
 
 **Used by:**
-- [`rescale_thetaQuotient_of_conj_isogeny`](18-rescale_thetaQuotient_of_conj_isogeny.md#frag-4bf3f49b)
 - [`conj_isogeny_mul_mem_lattice`](10-conj_isogeny_mul_mem_lattice.md#frag-72241d12)
 - [`mul_t_mem_of_conj_isogeny_mul_t_mem`](11-mul_t_mem_of_conj_isogeny_mul_t_mem.md#frag-e8c2f937)
+- [`rescale_thetaQuotient_of_conj_isogeny`](18-rescale_thetaQuotient_of_conj_isogeny.md#frag-4bf3f49b)
 <!-- /frag:links -->
 
 <a id="frag-2ad64c3e"></a>

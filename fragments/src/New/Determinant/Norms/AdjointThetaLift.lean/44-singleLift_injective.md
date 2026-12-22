@@ -59,10 +59,10 @@ content_hash: 9a633a0eb26f
 - [`ofAlgForm_singleLift`](43-ofAlgForm_singleLift.md#frag-aa658093)
 
 **Used by:**
-- [`IsComparisonOperator.exists_normDet_sq_mul_det_eq`](../../../OneLift/LiftVolumeHeight.lean/25-IsComparisonOperator.exists_normDet_sq_mul_det_eq.md#frag-171df5cb) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`finrank_range_goodLift`](../../../OneLift/LiftVolumeHeight.lean/21-finrank_range_goodLift.md#frag-55d96628) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`isAdelicHol_star_goodForms`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/22-isAdelicHol_star_goodForms.md#frag-91884ed5) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`normDet_goodLift_sq_pos`](../../Chain/NormOfChain.lean/04-normDet_goodLift_sq_pos-and-1-more.md#frag-f9f42625) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`isAdelicHol_star_goodForms`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/22-isAdelicHol_star_goodForms.md#frag-91884ed5) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`finrank_range_goodLift`](../../../OneLift/LiftVolumeHeight.lean/21-finrank_range_goodLift.md#frag-55d96628) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`IsComparisonOperator.exists_normDet_sq_mul_det_eq`](../../../OneLift/LiftVolumeHeight.lean/25-IsComparisonOperator.exists_normDet_sq_mul_det_eq.md#frag-171df5cb) · `src/New/OneLift/LiftVolumeHeight.lean`
 <!-- /frag:links -->
 
 <a id="frag-5907ddf5"></a>

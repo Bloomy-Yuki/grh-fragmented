@@ -51,7 +51,7 @@ content_hash: dfe8a3d6a994
 ## 1 · `HCParam.IsKHighest.norm_apply_le_of_mem_filtration` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ff2a5b8d8b9e noted=ff2a5b8d8b9e -->

@@ -48,18 +48,18 @@ content_hash: 6f4f1ab654d0
 - [`exists_spaceY_xFin_eq`](../../Objects/Rows.lean/16-exists_spaceY_xFin_eq.md#frag-90bc5b0b) · `src/New/UpperBound/Objects/Rows.lean`
 
 **Used by:**
-- [`inclXFin_mem_chosenLevel`](../UnfoldingStages.lean/14-inclXFin_mem_chosenLevel.md#frag-05c6bac4) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`hasLatticeBounds_of_unfoldStage_ne_zero`](../UnfoldingStages.lean/39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-97021564) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`isAdmissibleEval_doubleLiftEvalY`](../GoodDatum.lean/08-isAdmissibleEval_doubleLiftEvalY.md#frag-b5e07b70) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`map_stringMapFin_latticePlus_gradingY`](../UnfoldingStages.lean/36-map_stringMapFin_latticePlus_gradingY.md#frag-ce366277) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`smul_mem_cutPoints_iff`](../Cut.lean/10-smul_mem_cutPoints_iff.md#frag-f38007e2) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`isAdmissibleEval_doubleLiftEvalY`](../GoodDatum.lean/08-isAdmissibleEval_doubleLiftEvalY.md#frag-b5e07b70) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`inclXFin_mem_chosenLevel`](../UnfoldingStages.lean/14-inclXFin_mem_chosenLevel.md#frag-05c6bac4) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`map_stringMapFin_latticePlus_gradingY`](../UnfoldingStages.lean/36-map_stringMapFin_latticePlus_gradingY.md#frag-ce366277) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`hasLatticeBounds_of_unfoldStage_ne_zero`](../UnfoldingStages.lean/39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-97021564) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-c828a529"></a>
 ## 1 · `spansLattice_gradingY` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=10e828651089 noted=10e828651089 -->

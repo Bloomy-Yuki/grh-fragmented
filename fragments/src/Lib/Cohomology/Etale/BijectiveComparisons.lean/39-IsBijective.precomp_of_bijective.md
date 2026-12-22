@@ -53,7 +53,7 @@ content_hash: 31f5451ea2e9
 ## 1 · `IsBijective.precomp_of_bijective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a02357bae3b noted=3a02357bae3b -->

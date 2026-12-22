@@ -53,7 +53,7 @@ content_hash: e96e91eb3d0d
 ## 1 · `IsMatch.isEigenDirection_of_polarisation` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1c8e669f8086 noted=1c8e669f8086 -->

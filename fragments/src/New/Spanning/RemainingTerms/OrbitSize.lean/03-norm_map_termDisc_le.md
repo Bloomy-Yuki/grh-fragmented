@@ -51,7 +51,7 @@ content_hash: 2eaa98d7d719
 ## 1 · `norm_map_termDisc_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1e4a039e3105 noted=1e4a039e3105 -->

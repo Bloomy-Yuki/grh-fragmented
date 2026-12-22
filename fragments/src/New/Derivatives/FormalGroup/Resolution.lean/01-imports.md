@@ -37,15 +37,15 @@ content_hash: ea8d91e48174
 
 **Depends on:**
 - [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/CM/Integrality/LogTheta.lean`](../../../../Lib/CM/Integrality/LogTheta.lean/README.md)
+- [`src/Lib/Weil/Construction/ThetaJets.lean`](../../../../Lib/Weil/Construction/ThetaJets.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-e79e9480"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7c01c7da7d66 noted=7c01c7da7d66 -->
@@ -57,10 +57,7 @@ import Lib.Weil.Construction.ThetaJets
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-4bbef6a8"></a>

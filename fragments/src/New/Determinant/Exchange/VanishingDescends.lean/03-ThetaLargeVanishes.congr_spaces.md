@@ -49,7 +49,7 @@ content_hash: fa2e56f8fe22
 ## 1 · `ThetaLargeVanishes.congr_spaces` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4406cc1bd458 noted=4406cc1bd458 -->

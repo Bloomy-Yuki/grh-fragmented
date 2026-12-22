@@ -39,9 +39,9 @@ content_hash: 22555b5e0321
 - [`norm_pow_sub_one_le_norm_sub_one`](25-norm_pow_sub_one_le_norm_sub_one.md#frag-4618dea5)
 
 **Used by:**
-- [`New.Period.exists_norm_normalizedTrace_le`](../../TateSen.lean/04-New.Period.exists_norm_normalizedTrace_le.md#frag-2293d32e) · `src/Lib/PadicHodge/TateSen.lean`
 - [`exists_inertia_cyclotomicGp_eq`](../../../ClassField/Places/TameInertia.lean/19-exists_inertia_cyclotomicGp_eq.md#frag-5a7c74c7) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`ellVal_sub_one_of_isPrimitiveRoot`](../../../General/NumberTheory/GaussValuation.lean/25-ellVal_sub_one_of_isPrimitiveRoot.md#frag-de978723) · `src/Lib/General/NumberTheory/GaussValuation.lean`
+- [`New.Period.exists_norm_normalizedTrace_le`](../../TateSen.lean/04-New.Period.exists_norm_normalizedTrace_le.md#frag-2293d32e) · `src/Lib/PadicHodge/TateSen.lean`
 <!-- /frag:links -->
 
 <a id="frag-607395b0"></a>

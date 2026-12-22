@@ -42,10 +42,10 @@ content_hash: a6108c7e1bdf
 - [`algebraMap_ringOfIntegers_mem`](02-algebraMap_ringOfIntegers_mem.md#frag-e3147c0d)
 
 **Used by:**
-- [`IsPlaceOver.exists_above`](21-IsPlaceOver.exists_above.md#frag-0df489c4)
-- [`ordRat_inv_smul`](../../GreenbergWiles/SelmerLevels.lean/25-ordRat_inv_smul.md#frag-380fed9a) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`ofBase_mem_sUnits`](../../GreenbergWiles/SelmerLevels.lean/15-ofBase_mem_sUnits.md#frag-3b8b7db8) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`PlaceAboveLevel.bijective_orbits`](../../GreenbergWiles/SelmerLevels.lean/23-PlaceAboveLevel.bijective_orbits.md#frag-58509a90) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`ordRat_inv_smul`](../../GreenbergWiles/SelmerLevels.lean/25-ordRat_inv_smul.md#frag-380fed9a) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`IsPlaceOver.exists_above`](21-IsPlaceOver.exists_above.md#frag-0df489c4)
 - [`apply_eq_zero_of_mem_obeying_crysRelations`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/04-apply_eq_zero_of_mem_obeying_crysRelations.md#frag-64485dd4) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
 <!-- /frag:links -->
 

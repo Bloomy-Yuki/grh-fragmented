@@ -40,15 +40,15 @@ content_hash: 35dfe5226204
 - [`mem_star_place`](../../../Adelic/Adeles/Basic.lean/31-mem_star_place.md#frag-726c9f20) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`New.HasPrimitiveRoot5040.isSplit_of_two_mem`](07-New.HasPrimitiveRoot5040.isSplit_of_two_mem-and-1-more.md#frag-0ed85228)
 - [`New.exists_sq_eq_q_of_star_eq`](05-New.exists_sq_eq_q_of_star_eq.md#frag-17a6a638)
+- [`New.HasPrimitiveRoot5040.isSplit_of_two_mem`](07-New.HasPrimitiveRoot5040.isSplit_of_two_mem-and-1-more.md#frag-0ed85228)
 <!-- /frag:links -->
 
 <a id="frag-377202ad"></a>
 ## 1 · `New.two_notMem_of_star_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0460697288d3 noted=0460697288d3 -->

@@ -41,19 +41,19 @@ content_hash: 7c942aeccae9
 
 **Used by:**
 - [`lowersFlag_positionSum`, `exists_sub_one_mul_eq_initCols_mul`, `positionSum_mul`](05-lowersFlag_positionSum-and-2-more.md#frag-0c595747)
-- [`IsStationary.integrable_periodIntegrand_and_measure_le`](17-IsStationary.integrable_periodIntegrand_and_measure_le.md#frag-139633ec)
-- [`IsPosition.exists_conj_inl_eq`](25-IsPosition.exists_conj_inl_eq.md#frag-19354849)
-- [`inducedHom_val`](12-inducedHom_val.md#frag-44493351)
-- [`IsStationary.isLaplaceDatum`](16-IsStationary.isLaplaceDatum.md#frag-654129fd)
 - [`vec_orthogonal_sub_one_mul`](07-vec_orthogonal_sub_one_mul.md#frag-966de9d3)
-- [`isometry_formAdjoint_conj`](10-isometry_formAdjoint_conj.md#frag-ad4d84a7)
 - [`inducesOn`](08-inducesOn.md#frag-b53850ea)
-- [`inducedHom`](11-inducedHom.md#frag-b5684ee1)
 - [`formAdjoint_conj_mul`](09-formAdjoint_conj_mul.md#frag-c068c7a4)
+- [`isometry_formAdjoint_conj`](10-isometry_formAdjoint_conj.md#frag-ad4d84a7)
+- [`inducedHom`](11-inducedHom.md#frag-b5684ee1)
+- [`inducedHom_val`](12-inducedHom_val.md#frag-44493351)
 - [`inducedHom_eq`](13-inducedHom_eq.md#frag-c7a83ddd)
 - [`periodIntegrand`](14-periodIntegrand.md#frag-caef93de)
-- [`IsStationary.period_lower_bound_of_surjective`](18-IsStationary.period_lower_bound_of_surjective.md#frag-e4253116)
 - [`exists_inducedHom_eq`](15-exists_inducedHom_eq.md#frag-e902fd0b)
+- [`IsStationary.isLaplaceDatum`](16-IsStationary.isLaplaceDatum.md#frag-8f69d4ff)
+- [`IsStationary.integrable_periodIntegrand_and_measure_le`](17-IsStationary.integrable_periodIntegrand_and_measure_le.md#frag-4f558d7e)
+- [`IsStationary.period_lower_bound_of_surjective`](18-IsStationary.period_lower_bound_of_surjective.md#frag-e4253116)
+- [`IsPosition.exists_conj_inl_eq`](25-IsPosition.exists_conj_inl_eq.md#frag-19354849)
 - [`exists_besselPairHom_fst_eq`](../../../Spanning/Bessel/LargeFunction.lean/15-exists_besselPairHom_fst_eq.md#frag-ff46f0f5) · `src/New/Spanning/Bessel/LargeFunction.lean`
 <!-- /frag:links -->
 

@@ -45,15 +45,15 @@ content_hash: 14aee515e5a7
 
 **Used by:**
 - [`prod_mem_of_formMajorant_ne_zero`](../FiniteDepth.lean/08-prod_mem_of_formMajorant_ne_zero.md#frag-1390bb0e) · `src/New/Spanning/Frames/FiniteDepth.lean`
-- [`head_entries_mem_ofSize`](09-head_entries_mem_ofSize.md#frag-5b8339a9)
 - [`formMajorant_eq_zero_of_lt`](../RealShells.lean/12-formMajorant_eq_zero_of_lt.md#frag-dcf8555e) · `src/New/Spanning/Frames/RealShells.lean`
+- [`head_entries_mem_ofSize`](09-head_entries_mem_ofSize.md#frag-5b8339a9)
 <!-- /frag:links -->
 
 <a id="frag-a2d1b366"></a>
 ## 1 · `head_products_mem_ofSize` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=42e991ee0c0c noted=42e991ee0c0c -->

@@ -58,7 +58,7 @@ content_hash: 4bbf26040a1a
 ## 1 · `termSize_sq_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=71d4b0c833da noted=71d4b0c833da -->

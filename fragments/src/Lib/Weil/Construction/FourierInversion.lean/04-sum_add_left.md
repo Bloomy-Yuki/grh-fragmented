@@ -48,7 +48,7 @@ content_hash: d451ee54546b
 ## 1 · `sum_add_left` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6386f06a6881 noted=6386f06a6881 -->

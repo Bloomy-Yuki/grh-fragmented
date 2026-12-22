@@ -45,7 +45,7 @@ content_hash: 46ab8ec42b3f
 ## 1 · `sum_lt_sum_of_ne_top` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=60e45147f926 noted=60e45147f926 -->

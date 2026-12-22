@@ -35,16 +35,17 @@ content_hash: 081e54b50e22
 <!-- frag:links -->
 **Source:** [`src/Lib/General/Algebra/IntegralPowerSeries.lean` L2–42](../../../../../../src/Lib/General/Algebra/IntegralPowerSeries.lean#L2-L42) · **File overview:** [IntegralPowerSeries.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/CM/Sigma/Basic.lean`](../../../CM/Sigma/Basic.lean/README.md)
+- [`src/Lib/GLn/SchurModule/Basic.lean`](../../../GLn/SchurModule/Basic.lean/README.md)
+- [`src/Lib/General/Algebra/AdicCompletion.lean`](../AdicCompletion.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-14d73014"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=df8fd93dde25 noted=df8fd93dde25 -->
@@ -57,10 +58,7 @@ import Lib.General.Algebra.AdicCompletion
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-ff78475c"></a>

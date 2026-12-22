@@ -44,9 +44,9 @@ content_hash: 6daab0284da3
 - [`finite_setOf_valued_val_ne_one`, `idelesUnitOff_mono`, `mem_idelesUnitOff`](03-locIdele_apply_self-and-9-more.md#frag-4eb6f86a)
 
 **Used by:**
-- [`New.Selmer.exists_isAuxPrimeDataAt`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/10-New.Selmer.exists_isAuxPrimeDataAt.md#frag-32714a6c) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`exists_dvd_coprime_sup_idelesUnitOff_eq_top`](../../GreenbergWiles/SelmerRelations.lean/05-exists_dvd_coprime_sup_idelesUnitOff_eq_top.md#frag-65757bd6) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
 - [`exists_superset_sup_idelesUnitOff_eq_top`](15-exists_superset_sup_idelesUnitOff_eq_top.md#frag-ba1a6ca5)
+- [`New.Selmer.exists_isAuxPrimeDataAt`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/10-New.Selmer.exists_isAuxPrimeDataAt.md#frag-32714a6c) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-015d7466"></a>

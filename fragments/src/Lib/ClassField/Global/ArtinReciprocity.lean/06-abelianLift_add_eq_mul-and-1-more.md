@@ -43,9 +43,9 @@ content_hash: 4da1677b9a84
 - [`QZChar.toHom`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4978f937) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
-- [`abelianLift_artinMap_principalIdele_eq_one_iff`](16-abelianLift_artinMap_principalIdele_eq_one_iff.md#frag-12b0cb7c)
 - [`exists_reciprocity_character`](08-exists_reciprocity_character.md#frag-3066efb3)
 - [`reciprocityChars`](13-reciprocityChars-and-1-more.md#frag-50b5bb7a)
+- [`abelianLift_artinMap_principalIdele_eq_one_iff`](16-abelianLift_artinMap_principalIdele_eq_one_iff.md#frag-12b0cb7c)
 <!-- /frag:links -->
 
 <a id="frag-ef453fad"></a>

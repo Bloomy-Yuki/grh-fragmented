@@ -50,7 +50,7 @@ content_hash: 6865459fa208
 ## 1 · `localSection_eq_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b2784da7e55c noted=b2784da7e55c -->

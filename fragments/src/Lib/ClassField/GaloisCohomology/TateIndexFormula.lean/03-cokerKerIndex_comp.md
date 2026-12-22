@@ -39,9 +39,9 @@ content_hash: c22ad3a929db
 - [`cokerKerIndex`](02-cokerKerIndex.md#frag-f3f5230d)
 
 **Used by:**
+- [`cokerKerIndex_mul_of_exact`](04-cokerKerIndex_mul_of_exact.md#frag-ec109369)
 - [`cokerKerIndex_natCast_eq_of_ne_zero`](05-cokerKerIndex_natCast_eq_of_ne_zero.md#frag-2334674f)
 - [`New.Tate.index_formula`](11-New.Tate.index_formula.md#frag-33a49270)
-- [`cokerKerIndex_mul_of_exact`](04-cokerKerIndex_mul_of_exact.md#frag-ec109369)
 <!-- /frag:links -->
 
 <a id="frag-f708272f"></a>

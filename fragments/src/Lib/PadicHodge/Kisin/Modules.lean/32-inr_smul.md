@@ -48,7 +48,7 @@ content_hash: 3274a8bdebb0
 ## 1 · `inr_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e28d59091e2e noted=e28d59091e2e -->

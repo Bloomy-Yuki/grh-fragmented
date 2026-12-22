@@ -40,15 +40,15 @@ content_hash: "595378311503"
 - [`WeilData`](../WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`CoordChange`](../ProductsAndTransport.lean/11-CoordChange.md#frag-1c7d38de) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Adelic/Landherr.lean`](../../../Adelic/Landherr.lean/README.md)
+- [`src/Lib/Weil/MixedModel/ThetaInvariance.lean`](../../MixedModel/ThetaInvariance.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-8ee2ffb3"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9e418dc8c7ef noted=9e418dc8c7ef -->
@@ -60,10 +60,7 @@ import Lib.Weil.MixedModel.ThetaInvariance
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-e8a6204d"></a>

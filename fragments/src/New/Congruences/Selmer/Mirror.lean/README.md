@@ -36,7 +36,7 @@
 | 24 | [`mem_conjDualHom_of_apply_eq`](24-mem_conjDualHom_of_apply_eq.md) | lemma | 668–699 | — | — | ⬜ | *not described yet* |
 | 25 | [`length_dualSelmer_le`](25-length_dualSelmer_le.md) | theorem | 702–751 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Count.lean](../Count.lean/README.md)
+**Uses files:** [`src/New/Congruences/Selmer/Count.lean`](../Count.lean/README.md)
 
-**Used by files:** [Descent.lean](../Descent.lean/README.md)
+**Used by files:** [`src/New/Congruences/Selmer/Descent.lean`](../Descent.lean/README.md)
 <!-- /frag:index -->

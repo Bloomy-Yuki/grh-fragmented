@@ -47,7 +47,7 @@ content_hash: 660b55ea8d58
 ## 1 · `untilt_mapMonoidHom_idealQuotientMk` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=03b8205bd2bd noted=03b8205bd2bd -->

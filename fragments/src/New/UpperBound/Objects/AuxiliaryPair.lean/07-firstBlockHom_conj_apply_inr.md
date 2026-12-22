@@ -51,7 +51,7 @@ content_hash: 47005bd0444b
 ## 1 · `firstBlockHom_conj_apply_inr` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b08adb7de93d noted=b08adb7de93d -->

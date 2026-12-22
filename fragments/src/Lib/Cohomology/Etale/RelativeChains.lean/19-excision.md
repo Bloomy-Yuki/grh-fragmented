@@ -47,15 +47,15 @@ content_hash: 6698960bece2
 **Used by:**
 - [`relFreeAb.eq_zero_and_exists_glued_of_iSup`](23-relFreeAb.eq_zero_and_exists_glued_of_iSup.md#frag-834dd891)
 - [`relFreeAb.exists_glued_class`](24-relFreeAb.exists_glued_class.md#frag-9050090d)
-- [`hodge_excision`](../../Hodge/GrothendieckSymbol.lean/39-hodge_excision.md#frag-999d9ace) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`EtaleChart.exists_section_isCohomEquiv`](../../Hodge/GrothendieckSymbol.lean/37-EtaleChart.exists_section_isCohomEquiv.md#frag-d35b718b) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`hodge_excision`](../../Hodge/GrothendieckSymbol.lean/39-hodge_excision.md#frag-999d9ace) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 <!-- /frag:links -->
 
 <a id="frag-4541c7f7"></a>
 ## 1 · `excision` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=523512e347ff noted=523512e347ff -->

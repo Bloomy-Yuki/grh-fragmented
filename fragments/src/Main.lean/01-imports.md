@@ -35,9 +35,8 @@ Makes the results of `New.Main` available to the file that states the headline t
 <!-- frag:links -->
 **Source:** [`src/Main.lean` L2–3](../../../src/Main.lean#L2-L3) · **File overview:** [Main.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Main.lean`](../New/Main.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-6291ab8b"></a>

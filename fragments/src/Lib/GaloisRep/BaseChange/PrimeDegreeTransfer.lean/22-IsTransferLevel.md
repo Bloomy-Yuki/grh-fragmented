@@ -57,9 +57,9 @@ content_hash: 2c41c77a76b8
 - [`sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/04-sphericalAt.md#frag-c4595a11) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 
 **Used by:**
-- [`IsTransferLevel.supportedOn_le_comap`, `IsTransferLevel.maxCompactAt_le_of_below_mem`, `IsTransferLevel.isSplit_of_below_mem`, `IsTransferLevel.supportedOn_le_of_below_mem`](24-IsTransferLevel.isSplit_of_below_mem-and-3-more.md#frag-12e36268)
-- [`IsTransferLevel.exists_isCommutingHeckeFamily_comap`](25-IsTransferLevel.exists_isCommutingHeckeFamily_comap.md#frag-3363a44f)
 - [`exists_isTransferLevel`](23-exists_isTransferLevel.md#frag-3e24a0a2)
+- [`IsTransferLevel.isSplit_of_below_mem`, `IsTransferLevel.maxCompactAt_le_of_below_mem`, `IsTransferLevel.supportedOn_le_comap`, `IsTransferLevel.supportedOn_le_of_below_mem`](24-IsTransferLevel.isSplit_of_below_mem-and-3-more.md#frag-9daf001a)
+- [`IsTransferLevel.exists_isCommutingHeckeFamily_comap`](25-IsTransferLevel.exists_isCommutingHeckeFamily_comap.md#frag-3363a44f)
 - [`exists_eigenvector_of_isTransferLevel`](27-exists_eigenvector_of_isTransferLevel.md#frag-fbf6a207)
 <!-- /frag:links -->
 
@@ -67,7 +67,7 @@ content_hash: 2c41c77a76b8
 ## 1 · `IsTransferLevel` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7d40451843af noted=7d40451843af -->

@@ -54,8 +54,8 @@ content_hash: f0921c881cf5
 **Used by:**
 - [`New.Variety.IsPointSum.cup_pointClass`](26-New.Variety.IsPointSum.cup_pointClass.md#frag-ed419692)
 - [`pointClass_eq_of_functions_eq`](24-pointClass_eq_of_functions_eq.md#frag-ebe260ae)
-- [`New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup`](../../PointClass/ProjectiveNonvanishing.lean/26-New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup.md#frag-09ceecf2) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`New.Variety.map_pointClass_eq_sum`](../../PointClass/LinearIndependence.lean/10-New.Variety.map_pointClass_eq_sum.md#frag-ed5dba6a) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup`](../../PointClass/ProjectiveNonvanishing.lean/26-New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup.md#frag-09ceecf2) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 <!-- /frag:links -->
 
 <a id="frag-972cb888"></a>

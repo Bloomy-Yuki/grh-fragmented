@@ -23,7 +23,7 @@
 | 11 | [`integrable_coneIntegrand`](11-integrable_coneIntegrand.md) | lemma | 244–261 | — | — | ⬜ | *not described yet* |
 | 12 | [`isSchwartzVector_integral_coneIntegrand`](12-isSchwartzVector_integral_coneIntegrand.md) | lemma | 264–274 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [UnimodularCoefficients.lean](../../SingularForms/UnimodularCoefficients.lean/README.md) · [PrincipalIdeles.lean](../PrincipalIdeles.lean/README.md) · [Slices.lean](../../../Weil/MixedModel/Slices.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`](../../SingularForms/UnimodularCoefficients.lean/README.md) · [`src/Lib/SiegelWeil/Tower/PrincipalIdeles.lean`](../PrincipalIdeles.lean/README.md) · [`src/Lib/Weil/MixedModel/Slices.lean`](../../../Weil/MixedModel/Slices.lean/README.md)
 
-**Used by files:** [FiniteTateIntegral.lean](../FiniteTateIntegral.lean/README.md) · [TestVector.lean](../TestVector.lean/README.md) · [TargetZeroTerm.lean](../../../Weil/MixedModel/TargetZeroTerm.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`](../FiniteTateIntegral.lean/README.md) · [`src/Lib/SiegelWeil/Tower/TestVector.lean`](../TestVector.lean/README.md) · [`src/Lib/Weil/MixedModel/TargetZeroTerm.lean`](../../../Weil/MixedModel/TargetZeroTerm.lean/README.md)
 <!-- /frag:index -->

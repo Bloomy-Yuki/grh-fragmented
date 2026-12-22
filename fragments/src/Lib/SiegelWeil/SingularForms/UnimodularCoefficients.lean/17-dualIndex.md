@@ -43,17 +43,17 @@ content_hash: 54846cf0f467
 - [`siegelBracket`](10-siegelBracket.md#frag-8bfb2b66)
 
 **Used by:**
-- [`dualIndex_lt_dualIndex_mul_of_det_inv_notMem`](18-dualIndex_lt_dualIndex_mul_of_det_inv_notMem.md#frag-05b756d7)
-- [`isIntMatrix_of_shiftedMean_ne_zero`](36-isIntMatrix_of_shiftedMean_ne_zero.md#frag-271e08d5)
-- [`centreCoeff_eq_zero_of_unimodular`](39-centreCoeff_eq_zero_of_unimodular.md#frag-9adb5105)
+- [`dualIndex_lt_dualIndex_mul_of_det_inv_notMem`](18-dualIndex_lt_dualIndex_mul_of_det_inv_notMem.md#frag-e03978fd)
 - [`dualIndex_lt_of_actsOnFrame`](29-dualIndex_lt_of_actsOnFrame.md#frag-f93e6d2a)
+- [`isIntMatrix_of_shiftedMean_ne_zero`](36-isIntMatrix_of_shiftedMean_ne_zero.md#frag-43cfe6d9)
+- [`centreCoeff_eq_zero_of_unimodular`](39-centreCoeff_eq_zero_of_unimodular.md#frag-9adb5105)
 <!-- /frag:links -->
 
 <a id="frag-d4567885"></a>
 ## 1 · `dualIndex` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c330c669762c noted=c330c669762c -->

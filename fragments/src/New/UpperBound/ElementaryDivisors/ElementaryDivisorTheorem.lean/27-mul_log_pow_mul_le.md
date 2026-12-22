@@ -41,15 +41,15 @@ content_hash: 39c7e8bc987f
 - [`q`, `P`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
-- [`mul_defectThreshold_le_mul_degree`](30-mul_defectThreshold_le_mul_degree.md#frag-65f65798)
 - [`multinomialExponent_mul_le_degree`](28-multinomialExponent_mul_le_degree.md#frag-e12d7632)
+- [`mul_defectThreshold_le_mul_degree`](30-mul_defectThreshold_le_mul_degree.md#frag-65f65798)
 <!-- /frag:links -->
 
 <a id="frag-415545ac"></a>
 ## 1 · `mul_log_pow_mul_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=008bc1919432 noted=008bc1919432 -->

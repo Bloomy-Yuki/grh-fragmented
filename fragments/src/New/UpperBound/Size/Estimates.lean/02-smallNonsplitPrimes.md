@@ -40,28 +40,28 @@ content_hash: 34423473b8d8
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
-- [`weylNormSq_restrictedChain_le`](../ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-0677f356) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`two_mul_sum_gain_mul_log`](../ArchimedeanSize.lean/05-two_mul_sum_gain_mul_log.md#frag-0d0ca32f) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`exists_err_gaugeLe_compositeLift`](../../Divisibility/LocalDivisibility.lean/15-exists_err_gaugeLe_compositeLift.md#frag-1f269ce4) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
-- [`allowedLoss`](16-allowedLoss.md#frag-2320ce59)
-- [`log_invGainFactor_le`](../../../Reduction/ShortAndEnough.lean/09-log_invGainFactor_le.md#frag-4178d27f) · `src/New/Reduction/ShortAndEnough.lean`
-- [`sum_log_smallNonsplitPrimes_union_le`](../../../Reduction/ShortAndEnough.lean/08-sum_log_smallNonsplitPrimes_union_le.md#frag-5df84b89) · `src/New/Reduction/ShortAndEnough.lean`
-- [`span_short_integralRamified_eq_top`](../../../Reduction/ShortAndEnough.lean/16-span_short_integralRamified_eq_top.md#frag-60945be7) · `src/New/Reduction/ShortAndEnough.lean`
-- [`chainSize_sub_le`](../ArchimedeanSize.lean/13-chainSize_sub_le.md#frag-6a7a1ac4) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`weylNormSq_compositeLift_le`](../ArchimedeanSize.lean/15-weylNormSq_compositeLift_le.md#frag-86bf4644) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 - [`invGainFactor`](../../../Reduction/ShortAndEnough.lean/05-gainExponent-and-1-more.md#frag-9591e106) · `src/New/Reduction/ShortAndEnough.lean`
-- [`exists_colengthDvd_gaugeLe_compositeLift`](../../Divisibility/LocalDivisibility.lean/14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-a7e06bf3) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`prime_of_mem_smallNonsplitPrimes_union`](../../../Reduction/ShortAndEnough.lean/06-prime_of_mem_smallNonsplitPrimes_union.md#frag-b92a16dc) · `src/New/Reduction/ShortAndEnough.lean`
-- [`chiK_eq_one_or_le_of_notMem_smallNonsplitPrimes`](../../Divisibility/LocalDivisibility.lean/12-chiK_eq_one_or_le_of_notMem_smallNonsplitPrimes.md#frag-c4516052) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
-- [`mainAmount_sub_add_two_mul_sum_gain`](../ArchimedeanSize.lean/06-mainAmount_sub_add_two_mul_sum_gain.md#frag-c9c92100) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`sum_log_smallNonsplitPrimes_union_le`](../../../Reduction/ShortAndEnough.lean/08-sum_log_smallNonsplitPrimes_union_le.md#frag-5df84b89) · `src/New/Reduction/ShortAndEnough.lean`
+- [`log_invGainFactor_le`](../../../Reduction/ShortAndEnough.lean/09-log_invGainFactor_le.md#frag-bfc6de64) · `src/New/Reduction/ShortAndEnough.lean`
+- [`span_short_integralRamified_eq_top`](../../../Reduction/ShortAndEnough.lean/16-span_short_integralRamified_eq_top.md#frag-60945be7) · `src/New/Reduction/ShortAndEnough.lean`
 - [`mem_smallNonsplitPrimes_iff_isSmallNonsplit`](../../Divisibility/LocalDivisibility.lean/11-mem_smallNonsplitPrimes_iff_isSmallNonsplit.md#frag-fe151ad5) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`chiK_eq_one_or_le_of_notMem_smallNonsplitPrimes`](../../Divisibility/LocalDivisibility.lean/12-chiK_eq_one_or_le_of_notMem_smallNonsplitPrimes.md#frag-c4516052) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`exists_colengthDvd_gaugeLe_compositeLift`](../../Divisibility/LocalDivisibility.lean/14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-a7e06bf3) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`exists_err_gaugeLe_compositeLift`](../../Divisibility/LocalDivisibility.lean/15-exists_err_gaugeLe_compositeLift.md#frag-1f269ce4) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`two_mul_sum_gain_mul_log`](../ArchimedeanSize.lean/05-two_mul_sum_gain_mul_log.md#frag-0d0ca32f) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`mainAmount_sub_add_two_mul_sum_gain`](../ArchimedeanSize.lean/06-mainAmount_sub_add_two_mul_sum_gain.md#frag-c9c92100) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`chainSize_sub_le`](../ArchimedeanSize.lean/13-chainSize_sub_le.md#frag-6a7a1ac4) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`weylNormSq_restrictedChain_le`](../ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-66c22e86) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`weylNormSq_compositeLift_le`](../ArchimedeanSize.lean/15-weylNormSq_compositeLift_le.md#frag-86bf4644) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`allowedLoss`](16-allowedLoss.md#frag-2320ce59)
 <!-- /frag:links -->
 
 <a id="frag-4d37fcfa"></a>
 ## 1 · `smallNonsplitPrimes` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=05d6863a2dbd noted=05d6863a2dbd -->

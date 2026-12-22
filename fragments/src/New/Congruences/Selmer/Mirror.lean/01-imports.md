@@ -35,16 +35,15 @@ content_hash: 856cb691e3b6
 <!-- frag:links -->
 **Source:** [`src/New/Congruences/Selmer/Mirror.lean` L2–42](../../../../../../src/New/Congruences/Selmer/Mirror.lean#L2-L42) · **File overview:** [Mirror.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Congruences/Selmer/Count.lean`](../Count.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-c95bb23d"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=63beaa7faeeb noted=63beaa7faeeb -->
@@ -55,10 +54,7 @@ import New.Congruences.Selmer.Count
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-90322cde"></a>

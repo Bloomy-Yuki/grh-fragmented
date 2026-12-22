@@ -55,7 +55,7 @@ content_hash: 9adf5a41f82f
 ## 1 · `HasCellRank.det_subframeBlock_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=328b4f52aeb9 noted=328b4f52aeb9 -->

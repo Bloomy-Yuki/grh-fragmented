@@ -46,7 +46,7 @@ content_hash: fe1eca45abd8
 ## 1 · `shiftDiff_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4b13104062c8 noted=4b13104062c8 -->

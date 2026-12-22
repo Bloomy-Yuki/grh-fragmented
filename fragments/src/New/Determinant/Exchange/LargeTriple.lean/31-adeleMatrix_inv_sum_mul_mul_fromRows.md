@@ -50,7 +50,7 @@ content_hash: 57431400c9ab
 ## 1 · `adeleMatrix_inv_sum_mul_mul_fromRows` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=558dcfa17112 noted=558dcfa17112 -->

@@ -47,7 +47,7 @@ content_hash: 706ffe1a9a05
 ## 1 · `New.Orbital.kTypeChar_mul_mul_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=139563571c5d noted=139563571c5d -->

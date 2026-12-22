@@ -45,23 +45,23 @@ which enters the order of the root of unity $\zeta$ and bounds the exponents in 
 - [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
-- [`tsum_partnerMinTerm_add_le`](../../../Derivatives/Sharpness/NearPairs.lean/22-tsum_partnerMinTerm_add_le.md#frag-187a47ca) · `src/New/Derivatives/Sharpness/NearPairs.lean`
-- [`error_le_padicValNat_lossProduct`](../../../Derivatives/Sharpness/NearPairs.lean/25-error_le_padicValNat_lossProduct.md#frag-1e5bac6d) · `src/New/Derivatives/Sharpness/NearPairs.lean`
-- [`mul_rank_lt_two_pow`](../Existence.lean/16-mul_rank_lt_two_pow.md#frag-26a8f1a6) · `src/New/Reduction/Data/Existence.lean`
-- [`IsNearPair`](../../../Derivatives/Sharpness/NearPairs.lean/05-IsNearPair.md#frag-2dd4716a) · `src/New/Derivatives/Sharpness/NearPairs.lean`
-- [`partnerMinTerm_le_of_not_isNearPair`](../../../Derivatives/Sharpness/NearPairs.lean/23-partnerMinTerm_le_of_not_isNearPair.md#frag-53c9fa31) · `src/New/Derivatives/Sharpness/NearPairs.lean`
-- [`Parameters.exists_isSparse`](../Existence.lean/08-Parameters.exists_isSparse.md#frag-664ab7f5) · `src/New/Reduction/Data/Existence.lean`
-- [`New.Parameters.IsSparse`](../AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-7af679f6) · `src/New/Reduction/Data/AdmissibleData.lean`
-- [`gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add`](../../../Derivatives/Sharpness/Cases.lean/21-gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add.md#frag-7ffcdbed) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`_root_.New.l₀_le_mul`, `_root_.New.mul_lt_l₀`](04-_root_.New.mul_lt_l0-and-1-more.md#frag-8d1dbf86)
-- [`partnerMinSum_le`](../../../Derivatives/Sharpness/NearPairs.lean/24-partnerMinSum_le.md#frag-91761136) · `src/New/Derivatives/Sharpness/NearPairs.lean`
-- [`HasExceptionalOrbits`](../../../UpperBound/Divisibility/MarkedPrimes.lean/15-HasExceptionalOrbits.md#frag-a2549a1f) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
-- [`_root_.New.towerDeg_eq`](06-_root_.New.towerDeg_eq.md#frag-b528bc27)
-- [`ceilLogLifts_le_l₀`](../../../UpperBound/Divisibility/MarkedPrimes.lean/06-IsExceptional.chiK_eq_neg_one-and-3-more.md#frag-ba4a52de) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
-- [`isLargeDegree_of_le_card`](../../../UpperBound/Divisibility/MarkOperator.lean/02-isLargeDegree_of_le_card.md#frag-bb335539) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
-- [`notMem_bPlaces_of_two_partners`](../../../Derivatives/Sharpness/NearPairs.lean/04-notMem_bPlaces_of_two_partners.md#frag-e299e428) · `src/New/Derivatives/Sharpness/NearPairs.lean`
 - [`notMem_bPlaces_of_short_arc`](../../../Congruences/LocalLoss/Basic.lean/10-notMem_bPlaces_of_short_arc.md#frag-ef5c722a) · `src/New/Congruences/LocalLoss/Basic.lean`
+- [`gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add`](../../../Derivatives/Sharpness/Cases.lean/21-gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add.md#frag-7ffcdbed) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`notMem_bPlaces_of_two_partners`](../../../Derivatives/Sharpness/NearPairs.lean/04-notMem_bPlaces_of_two_partners.md#frag-e299e428) · `src/New/Derivatives/Sharpness/NearPairs.lean`
+- [`IsNearPair`](../../../Derivatives/Sharpness/NearPairs.lean/05-IsNearPair.md#frag-2dd4716a) · `src/New/Derivatives/Sharpness/NearPairs.lean`
+- [`tsum_partnerMinTerm_add_le`](../../../Derivatives/Sharpness/NearPairs.lean/22-tsum_partnerMinTerm_add_le.md#frag-187a47ca) · `src/New/Derivatives/Sharpness/NearPairs.lean`
+- [`partnerMinTerm_le_of_not_isNearPair`](../../../Derivatives/Sharpness/NearPairs.lean/23-partnerMinTerm_le_of_not_isNearPair.md#frag-53c9fa31) · `src/New/Derivatives/Sharpness/NearPairs.lean`
+- [`partnerMinSum_le`](../../../Derivatives/Sharpness/NearPairs.lean/24-partnerMinSum_le.md#frag-91761136) · `src/New/Derivatives/Sharpness/NearPairs.lean`
+- [`error_le_padicValNat_lossProduct`](../../../Derivatives/Sharpness/NearPairs.lean/25-error_le_padicValNat_lossProduct.md#frag-1e5bac6d) · `src/New/Derivatives/Sharpness/NearPairs.lean`
+- [`New.Parameters.IsSparse`](../AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-7af679f6) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`Parameters.exists_isSparse`](../Existence.lean/08-Parameters.exists_isSparse.md#frag-664ab7f5) · `src/New/Reduction/Data/Existence.lean`
+- [`mul_rank_lt_two_pow`](../Existence.lean/16-mul_rank_lt_two_pow.md#frag-26a8f1a6) · `src/New/Reduction/Data/Existence.lean`
+- [`_root_.New.mul_lt_l₀`, `_root_.New.l₀_le_mul`](04-_root_.New.mul_lt_l0-and-1-more.md#frag-a6cce66e)
+- [`_root_.New.towerDeg_eq`](06-_root_.New.towerDeg_eq.md#frag-b528bc27)
 - [`m_pow_le_two_pow_l₀`](../Sizes.lean/06-r_le_two_mul_k-and-2-more.md#frag-f5102932) · `src/New/Reduction/Data/Sizes.lean`
+- [`isLargeDegree_of_le_card`](../../../UpperBound/Divisibility/MarkOperator.lean/02-isLargeDegree_of_le_card.md#frag-bb335539) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
+- [`ceilLogLifts_le_l₀`](../../../UpperBound/Divisibility/MarkedPrimes.lean/06-IsExceptional.chiK_eq_neg_one-and-3-more.md#frag-ba4a52de) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`HasExceptionalOrbits`](../../../UpperBound/Divisibility/MarkedPrimes.lean/15-HasExceptionalOrbits.md#frag-a2549a1f) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-e70c8120"></a>

@@ -49,7 +49,7 @@ content_hash: 1708d1f42445
 ## 1 · `GradeZeroPart.proj_pos_mul_J` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d53f3959d038 noted=d53f3959d038 -->

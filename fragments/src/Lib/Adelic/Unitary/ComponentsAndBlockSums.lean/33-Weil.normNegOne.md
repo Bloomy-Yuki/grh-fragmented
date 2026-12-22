@@ -42,45 +42,45 @@ content_hash: b3362974fd9f
 - [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`liftsNeighbours_middleDoubleLift`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/25-liftsNeighbours_middleDoubleLift.md#frag-0a4fc11d) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`exists_class_star_idem_mul_mem_iff`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/36-exists_class_star_idem_mul_mem_iff.md#frag-102554ab) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`adjointCoords_finEquiv_apply`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/03-adjointCoords_finEquiv_apply.md#frag-17a60f13) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`exists_add_neighbourTranslation_mem_iff`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/37-exists_add_neighbourTranslation_mem_iff.md#frag-1ddcd613) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`neighbourTranslation`, `neighbourAxis`, `neighbourCoeff`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-22d22ef7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`star_normNegOne_mul_self`](34-star_normNegOne_mul_self.md#frag-24614c66)
-- [`flipScale`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/03-flipScale.md#frag-250e7f7f) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`star_idem_mul_neighbour_add_translation`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/35-star_idem_mul_neighbour_add_translation.md#frag-27f33dd7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`Seesaw.flipSpace`](../../../Weil/DualPair/Flip.lean/06-Seesaw.flipSpace.md#frag-332ade32) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`star_idem_smul_neighbourTranslation`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/38-star_idem_smul_neighbourTranslation.md#frag-4861f579) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`normNegOneIdele`](35-normNegOneIdele.md#frag-56f81938)
-- [`negSource`](../../../Weil/DualPair/FiniteAction.lean/20-negSource.md#frag-570f7310) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`liftsNeighbours_lastDoubleLift`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/28-liftsNeighbours_lastDoubleLift.md#frag-57df95e2) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`IsNeighbourVector`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/07-IsNeighbourVector.md#frag-580e4c5a) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`map_negSource_modDatum`](../../../Weil/DualPair/KernelLaws.lean/20-map_negSource_modDatum.md#frag-58801846) · `src/Lib/Weil/DualPair/KernelLaws.lean`
-- [`star_normNegOne_mul_neighbourCoeff_sub_lastTarget`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/19-star_normNegOne_mul_neighbourCoeff_sub_lastTarget.md#frag-5cff23e0) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`hyperbolicSpace`](../../../Weil/MixedModel/IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`exists_arrowProduct_eq_smul_finHeisenbergOp`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/12-exists_arrowProduct_eq_smul_finHeisenbergOp.md#frag-7232ba96) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`coe_flipScale`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/04-coe_flipScale.md#frag-73b53a14) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`arrowTensor_doubleLiftGluing`](../../../../New/UpperBound/Seesaw/NeighbourVacuum.lean/13-arrowTensor_doubleLiftGluing.md#frag-86d8c775) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
-- [`finHeisenbergOp_vacElem_eq_smul_arrowTensor`](../../../../New/UpperBound/Seesaw/NeighbourVacuum.lean/12-finHeisenbergOp_vacElem_eq_smul_arrowTensor.md#frag-8f007a96) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
-- [`neighbourMatrix_mulVec`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/23-neighbourMatrix_mulVec.md#frag-aa6ca835) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`isAdmissibleEval_doubleLiftEvalY`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/08-isAdmissibleEval_doubleLiftEvalY.md#frag-b5e07b70) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`normNegOne_mem`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/16-normNegOne_mem-and-4-more.md#frag-c812e68b) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`exists_integral_isotropic_frame`](../../../SiegelWeil/RallisInner/Doubling.lean/26-exists_integral_isotropic_frame.md#frag-cdd33f64) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`exists_localDatum_adjointDatum_eq_smul`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/08-exists_localDatum_adjointDatum_eq_smul.md#frag-d012575e) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`eq_one_of_gauss_sum_of_inert`](../../../Weil/Construction/FiniteCocycle.lean/13-eq_one_of_gauss_sum_of_inert.md#frag-d31f722a) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
-- [`idem_mul_neighbour_add_translation_mem`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/47-idem_mul_neighbour_add_translation_mem.md#frag-d4953678) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`flipScale_mul_divStar_ideleA`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/05-flipScale_mul_divStar_ideleA.md#frag-db46dfb5) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`negSource`](../../../Weil/DualPair/FiniteAction.lean/20-negSource.md#frag-570f7310) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`Seesaw.flipSpace`](../../../Weil/DualPair/Flip.lean/06-Seesaw.flipSpace.md#frag-332ade32) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`Modulus.normNegOne`](../../../Weil/DualPair/KernelLaws.lean/19-Modulus.normNegOne.md#frag-dc206deb) · `src/Lib/Weil/DualPair/KernelLaws.lean`
-- [`exists_sum_finHeisenbergOp_neighbourTranslation_eq`](../../../../New/UpperBound/Seesaw/NeighbourVacuum.lean/14-exists_sum_finHeisenbergOp_neighbourTranslation_eq.md#frag-debf469a) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`map_negSource_modDatum`](../../../Weil/DualPair/KernelLaws.lean/20-map_negSource_modDatum.md#frag-58801846) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`hyperbolicSpace`](../../../Weil/MixedModel/IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`adjointCoords_finEquiv_apply`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/03-adjointCoords_finEquiv_apply.md#frag-17a60f13) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exists_localDatum_adjointDatum_eq_smul`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/08-exists_localDatum_adjointDatum_eq_smul.md#frag-d012575e) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`flipScale`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/03-flipScale.md#frag-250e7f7f) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`coe_flipScale`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/04-coe_flipScale.md#frag-73b53a14) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`liftsNeighbours_middleDoubleLift`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/25-liftsNeighbours_middleDoubleLift.md#frag-11d4cdc2) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`liftsNeighbours_lastDoubleLift`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/28-liftsNeighbours_lastDoubleLift.md#frag-8a136d8d) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`flipScale_mul_divStar_ideleA`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/05-flipScale_mul_divStar_ideleA.md#frag-db46dfb5) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`isAdmissibleEval_doubleLiftEvalY`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/08-isAdmissibleEval_doubleLiftEvalY.md#frag-b5e07b70) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`exists_arrowProduct_eq_smul_finHeisenbergOp`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/12-exists_arrowProduct_eq_smul_finHeisenbergOp.md#frag-7232ba96) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`IsNeighbourVector`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/07-IsNeighbourVector.md#frag-580e4c5a) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`neighbourAxis`, `neighbourCoeff`, `neighbourTranslation`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-25c553f2) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`normNegOne_mem`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/16-normNegOne_mem-and-4-more.md#frag-c812e68b) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`star_normNegOne_mul_neighbourCoeff_sub_lastTarget`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/19-star_normNegOne_mul_neighbourCoeff_sub_lastTarget.md#frag-5cff23e0) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`star_neighbourAxis_dotProduct`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/22-star_neighbourAxis_dotProduct-and-1-more.md#frag-e5cadd15) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`neighbourMatrix_mulVec`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/23-neighbourMatrix_mulVec.md#frag-aa6ca835) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`star_idem_mul_neighbour_add_translation`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/35-star_idem_mul_neighbour_add_translation.md#frag-27f33dd7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`exists_class_star_idem_mul_mem_iff`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/36-exists_class_star_idem_mul_mem_iff.md#frag-102554ab) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`exists_add_neighbourTranslation_mem_iff`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/37-exists_add_neighbourTranslation_mem_iff.md#frag-1ddcd613) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`star_idem_smul_neighbourTranslation`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/38-star_idem_smul_neighbourTranslation.md#frag-4861f579) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`idem_mul_neighbour_add_translation_mem`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/47-idem_mul_neighbour_add_translation_mem.md#frag-d4953678) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`finHeisenbergOp_vacElem_eq_smul_arrowTensor`](../../../../New/UpperBound/Seesaw/NeighbourVacuum.lean/12-finHeisenbergOp_vacElem_eq_smul_arrowTensor.md#frag-8f007a96) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`arrowTensor_doubleLiftGluing`](../../../../New/UpperBound/Seesaw/NeighbourVacuum.lean/13-arrowTensor_doubleLiftGluing.md#frag-86d8c775) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`exists_sum_finHeisenbergOp_neighbourTranslation_eq`](../../../../New/UpperBound/Seesaw/NeighbourVacuum.lean/14-exists_sum_finHeisenbergOp_neighbourTranslation_eq.md#frag-debf469a) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
 <!-- /frag:links -->
 
 <a id="frag-2e2c389e"></a>
 ## 1 · `Weil.normNegOne` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=daabc2f81382 noted=daabc2f81382 -->

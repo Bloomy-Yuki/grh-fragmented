@@ -43,8 +43,8 @@ content_hash: 2411ae5eeb3e
 - [`GlModule.E_self_E_apply_eq_smul`](03-GlModule.E_self_E_apply_eq_smul.md#frag-e1761399)
 
 **Used by:**
-- [`HCParam.IsKHighest.casimirK_bound_of_highest`](12-HCParam.IsKHighest.casimirK_bound_of_highest.md#frag-30457234)
 - [`HCParam.IsKHighest.finite_filtration`](08-HCParam.IsKHighest.finite_filtration.md#frag-a9e83c81)
+- [`HCParam.IsKHighest.casimirK_bound_of_highest`](12-HCParam.IsKHighest.casimirK_bound_of_highest.md#frag-30457234)
 <!-- /frag:links -->
 
 <a id="frag-78ba7387"></a>

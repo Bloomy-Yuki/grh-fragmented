@@ -48,7 +48,7 @@ content_hash: 612f88274211
 ## 1 · `adeleNorm_adeleNorm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5a0e29d69fdf noted=5a0e29d69fdf -->

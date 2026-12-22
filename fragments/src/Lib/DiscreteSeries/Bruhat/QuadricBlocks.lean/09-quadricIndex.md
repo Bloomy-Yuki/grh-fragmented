@@ -39,17 +39,17 @@ content_hash: 32062eb00cb1
 - [`skewPart`](../../../General/Measure/QuadricDisintegration.lean/04-skewPart-and-4-more.md#frag-68df0977) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 
 **Used by:**
+- [`IsDisintegration.lintegral_quadricIndex`](11-IsDisintegration.lintegral_quadricIndex.md#frag-812f93da)
 - [`IsDisintegration.lintegral_lintegral_comm`](12-IsDisintegration.lintegral_lintegral_comm.md#frag-2be4f942)
 - [`flatChart_sumElim_comp_symm`](14-flatChart_sumElim_comp_symm.md#frag-2f6adde8)
 - [`IsDisintegration.isSolvedIn_quadricMeasure`](16-IsDisintegration.isSolvedIn_quadricMeasure.md#frag-553353fb)
-- [`IsDisintegration.lintegral_quadricIndex`](11-IsDisintegration.lintegral_quadricIndex.md#frag-812f93da)
 <!-- /frag:links -->
 
 <a id="frag-6b278f27"></a>
 ## 1 · `quadricIndex` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f25e9a5ee389 noted=f25e9a5ee389 -->

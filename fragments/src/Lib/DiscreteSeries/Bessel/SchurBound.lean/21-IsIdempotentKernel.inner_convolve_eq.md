@@ -41,16 +41,16 @@ content_hash: 1c7b1733c7b9
 - [`IsIdempotentKernel.isBoundedMeasurable_of_inner_eq`](20-IsIdempotentKernel.isBoundedMeasurable_of_inner_eq.md#frag-4c079cbf)
 
 **Used by:**
-- [`IsIdempotentKernel.integral_inner_convolve_mul`](24-IsIdempotentKernel.integral_inner_convolve_mul.md#frag-4bae5e59)
-- [`IsIdempotentKernel.integrable_inner_convolve`](23-IsIdempotentKernel.integrable_inner_convolve.md#frag-91ba92c9)
 - [`IsIdempotentKernel.norm_convolve_sq`](22-IsIdempotentKernel.norm_convolve_sq.md#frag-c7112b56)
+- [`IsIdempotentKernel.integrable_inner_convolve`](23-IsIdempotentKernel.integrable_inner_convolve.md#frag-91ba92c9)
+- [`IsIdempotentKernel.integral_inner_convolve_mul`](24-IsIdempotentKernel.integral_inner_convolve_mul.md#frag-4bae5e59)
 <!-- /frag:links -->
 
 <a id="frag-3696b8f7"></a>
 ## 1 · `IsIdempotentKernel.inner_convolve_eq` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=35ba21ecc8fc noted=35ba21ecc8fc -->

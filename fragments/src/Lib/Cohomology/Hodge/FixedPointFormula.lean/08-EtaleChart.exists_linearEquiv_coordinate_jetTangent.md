@@ -51,7 +51,7 @@ content_hash: 536e80167d0b
 ## 1 · `EtaleChart.exists_linearEquiv_coordinate_jetTangent` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=20b34150fa45 noted=20b34150fa45 -->

@@ -52,7 +52,7 @@ content_hash: 199b8c9a9338
 ## 1 · `idem_add_star_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7dd68c4ec14d noted=7dd68c4ec14d -->

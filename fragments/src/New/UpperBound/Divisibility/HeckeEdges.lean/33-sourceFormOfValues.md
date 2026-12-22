@@ -50,8 +50,8 @@ content_hash: 174c25fec5c8
 - [`classAut_levelX_zero_eq_bot`](../../Objects/Columns.lean/40-isBranchingMap_branching-and-1-more.md#frag-c5b7bca8) · `src/New/UpperBound/Objects/Columns.lean`
 
 **Used by:**
-- [`range_sourceFormOfValues`](35-range_sourceFormOfValues.md#frag-10cee483)
 - [`sourceFormOfValues_apply_rep`](34-sourceFormOfValues_apply_rep.md#frag-1795c095)
+- [`range_sourceFormOfValues`](35-range_sourceFormOfValues.md#frag-10cee483)
 - [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c)
 <!-- /frag:links -->
 
@@ -59,7 +59,7 @@ content_hash: 174c25fec5c8
 ## 1 · `sourceFormOfValues` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=07845037bb51 noted=07845037bb51 -->

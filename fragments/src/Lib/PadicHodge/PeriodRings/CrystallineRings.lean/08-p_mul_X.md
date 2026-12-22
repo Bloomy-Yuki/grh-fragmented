@@ -40,20 +40,20 @@ content_hash: b82e62b0982f
 - [`xi`](../Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
+- [`extendedCoord_oneIndex_aeval_mem_adjoinEDivP`](../../Kisin/Bicommutant.lean/21-extendedCoord_oneIndex_aeval_mem_adjoinEDivP.md#frag-7b955786) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`Amax.p_pow_dvd_of_mem_pow`](11-Amax.p_pow_dvd_of_mem_pow.md#frag-bfb23ca0)
+- [`Amax.exists_algebraMap_eq_p_pow_mul_sub`](13-Amax.exists_algebraMap_eq_p_pow_mul_sub.md#frag-bfab072e)
+- [`exists_reduction_mod_p`](21-exists_reduction_mod_p.md#frag-dfa0c121)
+- [`New.Period.exists_Ainf_eq_of_contraction`](53-New.Period.exists_Ainf_eq_of_contraction.md#frag-8b9a52b8)
 - [`BdRPlus.associated_xi_tPeriod`](../DeRhamPeriods.lean/17-BdRPlus.associated_xi_tPeriod.md#frag-4260d688) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`exists_z_pow_eq`](../../RadiusLemma.lean/09-exists_z_pow_eq.md#frag-72d0a6aa) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`extendedCoord_oneIndex_aeval_mem_adjoinEDivP`](../../Kisin/Bicommutant.lean/21-extendedCoord_oneIndex_aeval_mem_adjoinEDivP.md#frag-7b955786) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
-- [`New.Period.exists_Ainf_eq_of_contraction`](53-New.Period.exists_Ainf_eq_of_contraction.md#frag-8b9a52b8)
-- [`Amax.exists_algebraMap_eq_p_pow_mul_sub`](13-Amax.exists_algebraMap_eq_p_pow_mul_sub.md#frag-bfab072e)
-- [`Amax.p_pow_dvd_of_mem_pow`](11-Amax.p_pow_dvd_of_mem_pow.md#frag-bfb23ca0)
-- [`exists_reduction_mod_p`](21-exists_reduction_mod_p.md#frag-dfa0c121)
 <!-- /frag:links -->
 
 <a id="frag-80f22181"></a>
 ## 1 · `p_mul_X` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4fffbf22a49c noted=4fffbf22a49c -->

@@ -59,7 +59,7 @@ content_hash: d971d7bde256
 ## 1 · `exists_diagonal_map_scaledGraph_eq_sum_pointClass` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=47ebe47f8783 noted=47ebe47f8783 -->

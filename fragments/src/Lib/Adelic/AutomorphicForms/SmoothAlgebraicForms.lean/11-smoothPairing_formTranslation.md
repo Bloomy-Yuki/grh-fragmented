@@ -43,19 +43,20 @@ content_hash: c3cece2ab97f
 - [`Space.forms`, `Space.formTranslation`](07-Space.forms-and-1-more.md#frag-b8d69e42)
 - [`smoothPairing`](09-smoothPairing.md#frag-717bbf6f)
 - [`smoothPairing_apply`](10-smoothPairing_apply.md#frag-4f1fa144)
+- [`classIntegral_map_mul_right`](../../Hecke/ClassSums.lean/23-classIntegral_add-and-1-more.md#frag-64a4f1bc) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`pairing_mem_smoothInvariants`](08-pairing_mem_smoothInvariants.md#frag-8120cbbd)
 
 **Used by:**
 - [`exists_isUnitary_formTranslation`](../HeckeEigenforms.lean/25-exists_isUnitary_formTranslation.md#frag-87baffa4) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
-- [`DescentPair.exists_invariant_pairing_eq_innerAt`](../../../../New/OneLift/TestedForms.lean/15-DescentPair.exists_invariant_pairing_eq_innerAt.md#frag-bc49eff5) · `src/New/OneLift/TestedForms.lean`
 - [`LValueData.inner_centralRep_centralRep`](../../../../New/OneLift/HeckeValues/CentralAction.lean/03-LValueData.coe_centralRep_apply-and-1-more.md#frag-eb010c48) · `src/New/OneLift/HeckeValues/CentralAction.lean`
+- [`DescentPair.exists_invariant_pairing_eq_innerAt`](../../../../New/OneLift/TestedForms.lean/15-DescentPair.exists_invariant_pairing_eq_innerAt.md#frag-bc49eff5) · `src/New/OneLift/TestedForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-d23e4553"></a>
 ## 1 · `smoothPairing_formTranslation` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=68ce2f9d785b noted=68ce2f9d785b -->
@@ -77,7 +78,7 @@ end SmoothFormPairing
 
 end New
 ```
-<sub>`frag:d23e4553` · L278–293 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Space.weightRep`](04-Space.weightRep-and-6-more.md#frag-20ed14ca), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Space.forms`](07-Space.forms-and-1-more.md#frag-b8d69e42), [`smoothPairing`](09-smoothPairing.md#frag-717bbf6f), [`Space.formTranslation`](07-Space.forms-and-1-more.md#frag-65249098), [`smoothPairing_apply`](10-smoothPairing_apply.md#frag-4f1fa144) +1 more</sub>
+<sub>`frag:d23e4553` · L278–293 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Space.weightRep`](04-Space.weightRep-and-6-more.md#frag-20ed14ca), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Space.forms`](07-Space.forms-and-1-more.md#frag-b8d69e42), [`smoothPairing`](09-smoothPairing.md#frag-717bbf6f), [`Space.formTranslation`](07-Space.forms-and-1-more.md#frag-65249098), [`smoothPairing_apply`](10-smoothPairing_apply.md#frag-4f1fa144) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

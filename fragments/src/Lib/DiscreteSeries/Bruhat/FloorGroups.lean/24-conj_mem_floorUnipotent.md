@@ -43,15 +43,15 @@ content_hash: f3c7bf1c1b9c
 - [`conj_mem_unipotentBelow`](23-conj_mem_unipotentBelow.md#frag-724dd6a5)
 
 **Used by:**
-- [`partialCorrelation_heisenbergElem_eq_integral`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/08-partialCorrelation_heisenbergElem_eq_integral.md#frag-092bb3b4) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [`Gauge.exists_centre_of_isNear`](../../../../New/Spanning/Frames/OneFrame.lean/19-Gauge.exists_centre_of_isNear.md#frag-4479ffd5) · `src/New/Spanning/Frames/OneFrame.lean`
+- [`partialCorrelation_heisenbergElem_eq_integral`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/08-partialCorrelation_heisenbergElem_eq_integral.md#frag-092bb3b4) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 <!-- /frag:links -->
 
 <a id="frag-c9975780"></a>
 ## 1 · `conj_mem_floorUnipotent` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=08db76c88aae noted=08db76c88aae -->

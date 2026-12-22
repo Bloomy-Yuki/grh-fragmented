@@ -55,7 +55,7 @@ content_hash: 64f64847a316
 ## 1 · `extendedCoord_oneIndex_ev` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e5a73c6f8b0 noted=7e5a73c6f8b0 -->

@@ -48,7 +48,7 @@ content_hash: 166596d29bd1
 ## 1 · `invDepthWeight_mul_left` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=acbf9de147db noted=acbf9de147db -->

@@ -46,11 +46,11 @@ content_hash: 9f0236a0e125
 - [`restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`isFiniteLerayHirsch_of_integrate_params`](29-isFiniteLerayHirsch_of_integrate_params.md#frag-0b5a60f9)
 - [`mulClassOp`](../GoodPairs.lean/13-mulClassOp.md#frag-0b9c3b23) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`isFiniteLerayHirsch_of_retract`](28-isFiniteLerayHirsch_of_retract.md#frag-4c88847d)
 - [`isFiniteLerayHirsch_of_prod_projLine`](../GoodPairs.lean/14-isFiniteLerayHirsch_of_prod_projLine.md#frag-7a12cca2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`NaturalOp.integrate`](22-NaturalOp.integrate.md#frag-bbb0feb9)
+- [`isFiniteLerayHirsch_of_retract`](28-isFiniteLerayHirsch_of_retract.md#frag-e2b6ba16)
+- [`isFiniteLerayHirsch_of_integrate_params`](29-isFiniteLerayHirsch_of_integrate_params.md#frag-0b5a60f9)
 - [`isFiniteLerayHirsch_topPoints_of_surjective`](30-isFiniteLerayHirsch_topPoints_of_surjective.md#frag-e4e6b198)
 <!-- /frag:links -->
 

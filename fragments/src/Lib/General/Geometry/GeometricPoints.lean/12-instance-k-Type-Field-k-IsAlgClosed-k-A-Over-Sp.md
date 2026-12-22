@@ -47,7 +47,7 @@ content_hash: 2416a88e754c
 ## 1 · `instance {k : Type} [Field k] [IsAlgClosed k] (A : Over (Sp…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ea558741888c noted=ea558741888c -->

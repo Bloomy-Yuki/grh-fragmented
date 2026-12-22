@@ -47,7 +47,7 @@ content_hash: b8cd4238f571
 ## 1 · `smul_eq_adeleMatrix_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2968123a7670 noted=2968123a7670 -->

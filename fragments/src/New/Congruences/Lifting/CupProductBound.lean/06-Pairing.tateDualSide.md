@@ -47,7 +47,7 @@ content_hash: a56ddec1e00f
 ## 1 · `Pairing.tateDualSide` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a5dac40bda46 noted=a5dac40bda46 -->

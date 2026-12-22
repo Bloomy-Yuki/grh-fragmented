@@ -45,21 +45,21 @@ content_hash: c5ad60772ab0
 - [`ellVal_le_ellVal`](../PadicLimitsValuation.lean/13-ellVal_le_ellVal.md#frag-f587d157) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 
 **Used by:**
-- [`ellVal_eval_eq_of_roots_eq_zero`](18-ellVal_eval_eq_of_roots_eq_zero.md#frag-1a6d2d58)
 - [`ellVal_val_mul`](03-ellVal_val_mul.md#frag-1f057a53)
+- [`ellVal_eval_eq_of_roots_eq_zero`](18-ellVal_eval_eq_of_roots_eq_zero.md#frag-1a6d2d58)
 - [`norm_groupRingEval_one_element_le_one`](../../../../New/Congruences/Selmer/StickelbergerSystems.lean/16-norm_groupRingEval_one_element_le_one.md#frag-466349df) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
-- [`β_ne_top`](../../../../New/Congruences/Selmer/StickelbergerSystems.lean/17-_ne_top.md#frag-03084e41) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
-- [`sum_min_ellVal_sub_le`](../../../../New/Congruences/Selmer/RootsOfUnity.lean/15-sum_min_ellVal_sub_le.md#frag-19875238) · `src/New/Congruences/Selmer/RootsOfUnity.lean`
 - [`isSmallTwist_twist`](../../../../New/Congruences/Selmer/GeneralTheorem.lean/12-isSmallTwist_twist.md#frag-198c65e4) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
 - [`ellVal_le_of_norm_eq_mul_pow`](../../../../New/Congruences/Selmer/LValueSystems.lean/15-ellVal_le_of_norm_eq_mul_pow.md#frag-4dc0875a) · `src/New/Congruences/Selmer/LValueSystems.lean`
+- [`sum_min_ellVal_sub_le`](../../../../New/Congruences/Selmer/RootsOfUnity.lean/15-sum_min_ellVal_sub_le.md#frag-19875238) · `src/New/Congruences/Selmer/RootsOfUnity.lean`
+- [`β_ne_top`](../../../../New/Congruences/Selmer/StickelbergerSystems.lean/17-_ne_top.md#frag-03084e41) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
 - [`ellAddVal`](05-ellAddVal.md#frag-2c5c612f)
 - [`gaussVal_le_eval_zero`](11-gaussVal_le_coeff-and-5-more.md#frag-48430cf9)
-- [`exists_point_ellVal_universalChar_le`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/24-exists_point_ellVal_universalChar_le.md#frag-786459e0) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
-- [`ellVal_pow_sub_one_le`](27-ellVal_pow_sub_one_le.md#frag-bd2c6e54)
 - [`exists_eq_C_mul_map_residue_ne_zero`](12-exists_eq_C_mul_map_residue_ne_zero.md#frag-c5f9a0bf)
+- [`ellVal_pow_sub_one_le`](27-ellVal_pow_sub_one_le.md#frag-bd2c6e54)
+- [`exists_point_ellVal_universalChar_le`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/24-exists_point_ellVal_universalChar_le.md#frag-786459e0) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`ellVal_neg`](06-ellAddVal_apply-and-9-more.md#frag-53634d05)
-- [`ellVal_inv_sub_inv`, `ellVal_eq_of_lt_ellVal_sub`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/04-le_ellVal_add-and-2-more.md#frag-6d616350) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`ellVal_sub_one_of_isPrimitiveRoot`](25-ellVal_sub_one_of_isPrimitiveRoot.md#frag-de978723)
+- [`ellVal_eq_of_lt_ellVal_sub`, `ellVal_inv_sub_inv`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/04-le_ellVal_add-and-2-more.md#frag-d9d4f1f1) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`ellVal_one_sub_mul_eq`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/06-ellVal_one_sub_mul_eq.md#frag-e5e6fc45) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 <!-- /frag:links -->
 

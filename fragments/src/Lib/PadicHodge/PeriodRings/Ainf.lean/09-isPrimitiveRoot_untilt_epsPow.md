@@ -40,19 +40,19 @@ content_hash: f717a66fcdbc
 - [`exists_tilt_lift_of_character`](07-exists_tilt_lift_of_character.md#frag-ddd46c35)
 
 **Used by:**
-- [`PadicTest.exists_rootSystem_periodicSeq`](../../../PadicComparison/ToricTower.lean/30-PadicTest.exists_rootSystem_periodicSeq.md#frag-10f7caa5) · `src/Lib/PadicComparison/ToricTower.lean`
-- [`theta_tau_ne_zero`](43-frobEnd_bijective-and-6-more.md#frag-271a7814)
-- [`PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq`](../../../PadicComparison/ToricTower.lean/29-PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq.md#frag-4f74f7d5) · `src/Lib/PadicComparison/ToricTower.lean`
-- [`untilt_epsTilt`](11-epsPow_one-and-1-more.md#frag-82252826)
-- [`isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt`](../../../../New/Congruences/Lifting/ExponentLattices.lean/10-isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt.md#frag-a3fe2aac) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd`](../../../PadicComparison/Crystalline/ComparisonMap.lean/15-CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd.md#frag-aa605063) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq`](../../../PadicComparison/ToricTower.lean/29-PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq.md#frag-4f74f7d5) · `src/Lib/PadicComparison/ToricTower.lean`
+- [`PadicTest.exists_rootSystem_periodicSeq`](../../../PadicComparison/ToricTower.lean/30-PadicTest.exists_rootSystem_periodicSeq.md#frag-10f7caa5) · `src/Lib/PadicComparison/ToricTower.lean`
+- [`untilt_epsTilt`](11-epsPow_one-and-1-more.md#frag-82252826)
+- [`theta_tau_ne_zero`](43-frobEnd_bijective-and-6-more.md#frag-271a7814)
+- [`isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt`](../../../../New/Congruences/Lifting/ExponentLattices.lean/10-isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt.md#frag-a3fe2aac) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-05828a72"></a>
 ## 1 · `isPrimitiveRoot_untilt_epsPow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=94c41c62c628 noted=94c41c62c628 -->

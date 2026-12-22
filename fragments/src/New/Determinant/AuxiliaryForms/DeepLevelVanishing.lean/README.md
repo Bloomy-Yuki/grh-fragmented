@@ -31,7 +31,7 @@
 | 19 | [`New.Data.norm_gridLevelGen`](19-New.Data.norm_gridLevelGen.md) | lemma | 707–719 | — | — | ⬜ | *not described yet* |
 | 20 | [`New.Data.exists_eq_zero_of_orthogonal_gridLevelForms`](20-New.Data.exists_eq_zero_of_orthogonal_gridLevelForms.md) | lemma | 722–803 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [OrbitalUnfolding.lean](../../../../Lib/Adelic/TraceFormula/OrbitalUnfolding.lean/README.md) · [PositionGroup.lean](../../../Appendix/DiscreteSeries/PositionGroup.lean/README.md) · [DeepLevelPoincarePeriod.lean](../DeepLevelPoincarePeriod.lean/README.md) · [PathData.lean](../PathData.lean/README.md) · [RowChain.lean](../../../UpperBound/Objects/RowChain.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`](../../../../Lib/Adelic/TraceFormula/OrbitalUnfolding.lean/README.md) · [`src/New/Appendix/DiscreteSeries/PositionGroup.lean`](../../../Appendix/DiscreteSeries/PositionGroup.lean/README.md) · [`src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`](../DeepLevelPoincarePeriod.lean/README.md) · [`src/New/Determinant/AuxiliaryForms/PathData.lean`](../PathData.lean/README.md) · [`src/New/UpperBound/Objects/RowChain.lean`](../../../UpperBound/Objects/RowChain.lean/README.md)
 
-**Used by files:** [FirstPath.lean](../FirstPath.lean/README.md)
+**Used by files:** [`src/New/Determinant/AuxiliaryForms/FirstPath.lean`](../FirstPath.lean/README.md)
 <!-- /frag:index -->

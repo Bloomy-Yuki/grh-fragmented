@@ -23,7 +23,7 @@
 | 11 | [`exists_gram_mul_eq_gram_degreeZeroPart`](11-exists_gram_mul_eq_gram_degreeZeroPart.md) | lemma | 252–297 | — | — | ⬜ | *not described yet* |
 | 12 | [`exists_isGraded`](12-exists_isGraded.md) | lemma | 300–356 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PointLattice.lean](../PointLattice.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Periods/PointLattice.lean`](../PointLattice.lean/README.md)
 
-**Used by files:** [Sandwich.lean](../../../../New/UpperBound/Seesaw/Sandwich.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Seesaw/Sandwich.lean`](../../../../New/UpperBound/Seesaw/Sandwich.lean/README.md)
 <!-- /frag:index -->

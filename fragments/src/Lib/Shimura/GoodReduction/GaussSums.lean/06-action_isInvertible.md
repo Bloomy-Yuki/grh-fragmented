@@ -39,15 +39,15 @@ content_hash: b29b7bfc4ceb
 - [`action_injective`](05-action_injective.md#frag-28e556ce)
 
 **Used by:**
-- [`exists_sum_normShift_eq_smul`](../MultiplicativeNorm.lean/13-exists_sum_normShift_eq_smul.md#frag-91f01d77) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`averagedPullback_mem_thetaSpace`](../MultiplicativeNorm.lean/10-averagedPullback_mem_thetaSpace.md#frag-f289f03c) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`exists_sum_normShift_eq_smul`](../MultiplicativeNorm.lean/13-exists_sum_normShift_eq_smul.md#frag-91f01d77) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 <!-- /frag:links -->
 
 <a id="frag-4e8af63f"></a>
 ## 1 · `action_isInvertible` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=10efd1cba363 noted=10efd1cba363 -->

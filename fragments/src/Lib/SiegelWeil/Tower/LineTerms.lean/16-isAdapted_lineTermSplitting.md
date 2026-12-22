@@ -43,12 +43,12 @@ content_hash: 5b0735dacba8
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`framePoint_lineTermSplitting_diag`](../TestVector.lean/19-framePoint_lineTermSplitting_diag.md#frag-1997215a) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
-- [`lineTermReal`](../../../Weil/MixedModel/Slices.lean/10-lineTermReal.md#frag-25f5f9b8) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`exists_lineTerm_localDatum`](../LineGaussSums.lean/20-exists_lineTerm_localDatum.md#frag-560d85b1) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
-- [`lineTermReal_tateVector`](../TestVector.lean/20-lineTermReal_tateVector.md#frag-8941b05d) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
-- [`lineTermReal_true_eq_realTargetZeroTerm`](../../../Weil/MixedModel/TargetZeroTerm.lean/07-lineTermReal_true_eq_realTargetZeroTerm.md#frag-dc339633) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 - [`exists_fockMoment_lineTermReal_le`](../RealConeIntegral.lean/07-exists_fockMoment_lineTermReal_le.md#frag-f0230253) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
+- [`framePoint_lineTermSplitting_diag`](../TestVector.lean/19-framePoint_lineTermSplitting_diag.md#frag-c8615c3e) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`lineTermReal_tateVector`](../TestVector.lean/20-lineTermReal_tateVector.md#frag-8941b05d) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`lineTermReal`](../../../Weil/MixedModel/Slices.lean/10-lineTermReal.md#frag-25f5f9b8) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`lineTermReal_true_eq_realTargetZeroTerm`](../../../Weil/MixedModel/TargetZeroTerm.lean/07-lineTermReal_true_eq_realTargetZeroTerm.md#frag-dc339633) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-282c17d4"></a>

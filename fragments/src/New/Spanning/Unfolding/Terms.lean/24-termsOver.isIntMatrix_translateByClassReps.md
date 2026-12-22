@@ -42,19 +42,19 @@ content_hash: 51c435d71671
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`IsFrameSet.encard_le_of_sharedVectors_eq`](../../RemainingTerms/FramesOverLattice.lean/13-IsFrameSet.encard_le_of_sharedVectors_eq.md#frag-32df82a7) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
-- [`isIntegral_frameProducts`](37-isIntegral_frameProducts.md#frag-4ac60188)
-- [`termsOver.isIntegral_inl_besselFrame`](../Packing.lean/11-termsOver.isIntegral_inl_besselFrame.md#frag-5faa81a6) · `src/New/Spanning/Unfolding/Packing.lean`
-- [`exists_lifts_linkDiscSq_le`](../../RemainingTerms/LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`col_framePartX₀_sub_mem`](../../RemainingTerms/FrameParts.lean/16-col_framePartX0_sub_mem.md#frag-dc92759a) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`isIntegral_sharedVectors`](../../RemainingTerms/FramesOverLattice.lean/10-isIntegral_sharedVectors.md#frag-fe652af0) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`IsFrameSet.encard_le_of_sharedVectors_eq`](../../RemainingTerms/FramesOverLattice.lean/13-IsFrameSet.encard_le_of_sharedVectors_eq.md#frag-32df82a7) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
+- [`exists_lifts_linkDiscSq_le`](../../RemainingTerms/LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`termsOver.isIntegral_inl_besselFrame`](../Packing.lean/11-termsOver.isIntegral_inl_besselFrame.md#frag-5faa81a6) · `src/New/Spanning/Unfolding/Packing.lean`
+- [`isIntegral_frameProducts`](37-isIntegral_frameProducts.md#frag-4ac60188)
 <!-- /frag:links -->
 
 <a id="frag-2049e6e3"></a>
 ## 1 · `termsOver.isIntMatrix_translateByClassReps` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=59fd8eaa341c noted=59fd8eaa341c -->

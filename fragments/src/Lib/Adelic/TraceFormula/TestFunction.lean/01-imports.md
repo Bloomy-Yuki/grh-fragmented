@@ -35,16 +35,17 @@ content_hash: f497c7e857c5
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/TraceFormula/TestFunction.lean` L2–35](../../../../../../src/Lib/Adelic/TraceFormula/TestFunction.lean#L2-L35) · **File overview:** [TestFunction.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Adeles/LocalFactors.lean`](../../Adeles/LocalFactors.lean/README.md)
+- [`src/Lib/General/LinearAlgebra/IdempotentRadical.lean`](../../../General/LinearAlgebra/IdempotentRadical.lean/README.md)
+- [`src/Lib/Weil/Unramified/HeckeGL.lean`](../../../Weil/Unramified/HeckeGL.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-16f9e933"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=205b857d5cbb noted=205b857d5cbb -->
@@ -57,10 +58,7 @@ import Lib.Weil.Unramified.HeckeGL
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-4cb8d49f"></a>

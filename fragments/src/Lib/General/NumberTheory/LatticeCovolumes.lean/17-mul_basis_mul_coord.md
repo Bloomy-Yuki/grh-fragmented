@@ -40,15 +40,15 @@ content_hash: "121146665897"
 
 **Used by:**
 - [`gram_coord`](18-gram_coord.md#frag-059d12ea)
-- [`isotropicRowsIndex_mul_dvd_submoduleIndex`](../../../../New/Spanning/RemainingTerms/OrthogonalLifts.lean/19-isotropicRowsIndex_mul_dvd_submoduleIndex.md#frag-99afde7a) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
 - [`isUnimodular`](19-isUnimodular.md#frag-db912f7c)
+- [`isotropicRowsIndex_mul_dvd_submoduleIndex`](../../../../New/Spanning/RemainingTerms/OrthogonalLifts.lean/19-isotropicRowsIndex_mul_dvd_submoduleIndex.md#frag-99afde7a) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-85d22dcc"></a>
 ## 1 · `mul_basis_mul_coord` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd72c3f81bdf noted=fd72c3f81bdf -->

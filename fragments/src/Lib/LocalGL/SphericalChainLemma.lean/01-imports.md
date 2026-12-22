@@ -35,16 +35,16 @@ content_hash: f18bd4a0c513
 <!-- frag:links -->
 **Source:** [`src/Lib/LocalGL/SphericalChainLemma.lean` L2–43](../../../../../src/Lib/LocalGL/SphericalChainLemma.lean#L2-L43) · **File overview:** [SphericalChainLemma.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/GaloisRep/Main/Defs.lean`](../../GaloisRep/Main/Defs.lean/README.md)
+- [`src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`](../Iwahori/HeckeDegrees.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-a4236db7"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c0db6f70d575 noted=c0db6f70d575 -->
@@ -56,10 +56,7 @@ import Lib.LocalGL.Iwahori.HeckeDegrees
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-88986cf2"></a>

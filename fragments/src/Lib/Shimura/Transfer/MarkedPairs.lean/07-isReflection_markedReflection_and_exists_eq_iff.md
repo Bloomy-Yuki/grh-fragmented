@@ -44,8 +44,8 @@ content_hash: 5d4d1ae0e1a6
 - [`exists_eq_markedReflection_iff_of_ratConj_eq`](06-exists_eq_markedReflection_iff_of_ratConj_eq.md#frag-d2bb70ba)
 
 **Used by:**
-- [`exists_isFixedPair_of_countTerm_ne_zero`](../Lefschetz.lean/17-exists_isFixedPair_of_countTerm_ne_zero.md#frag-4ac8ef3f) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 - [`existsUnique_isFixedPair`](../Lefschetz.lean/12-existsUnique_isFixedPair.md#frag-a7e0c440) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`exists_isFixedPair_of_countTerm_ne_zero`](../Lefschetz.lean/17-exists_isFixedPair_of_countTerm_ne_zero.md#frag-4ac8ef3f) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 - [`exists_isBallFamily`](../../Uniformisation/BallModel.lean/27-exists_isBallFamily.md#frag-e255d1c4) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: 5d4d1ae0e1a6
 ## 1 · `isReflection_markedReflection_and_exists_eq_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=98ef4f8a3442 noted=98ef4f8a3442 -->

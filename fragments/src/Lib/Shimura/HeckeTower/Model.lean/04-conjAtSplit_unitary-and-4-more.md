@@ -53,15 +53,15 @@ content_hash: 1eb0d87d672e
 - [`atPlace_ofSplitPlace_of_ne`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-1a4dce28) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`invHeckeIsogeny_mem_GUPlus`](19-invHeckeIsogeny_mem_GUPlus.md#frag-23391fa4)
 - [`conjAtSplit_dualComponent_mem_levelGU`](10-conjAtSplit_dualComponent_mem_levelGU.md#frag-2711e640)
 - [`commute_inv_conjAtSplit_dualComponent_mul`](11-commute_inv_conjAtSplit_dualComponent_mul.md#frag-9211e77e)
-- [`countTerm_mul_conjAtSplit`](../../TraceFormula/MarkedDefiniteSums.lean/36-countTerm_mul_conjAtSplit.md#frag-bb74a497) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`invHeckeIsogeny_mem_GUPlus`](19-invHeckeIsogeny_mem_GUPlus.md#frag-23391fa4)
 - [`SafePlace.mem_levelSpace_conjAtSplit`](20-SafePlace.mem_levelSpace_conjAtSplit.md#frag-d4fa2f9d)
+- [`countTerm_mul_conjAtSplit`](../../TraceFormula/MarkedDefiniteSums.lean/36-countTerm_mul_conjAtSplit.md#frag-bb74a497) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 - [`invHeckeIsogeny_inv_mulVec_of_ne`](../../CongruenceRelation/HeckeNeighbours.lean/05-invHeckeIsogeny_inv_mulVec_of_ne.md#frag-29c0fb3f) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`conj_conjAtSplit`](05-conj_conjAtSplit.md#frag-7b1c7bfe)
-- [`New.Variety.prod_map_tauHecke_mem_spanOn`](../../Transfer/WeightOccurs.lean/04-New.Variety.prod_map_tauHecke_mem_spanOn.md#frag-a6924aaa) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`exists_test_function`](../../TraceFormula/TestFunction.lean/11-exists_test_function.md#frag-f9b8779c) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
+- [`New.Variety.prod_map_tauHecke_mem_spanOn`](../../Transfer/WeightOccurs.lean/04-New.Variety.prod_map_tauHecke_mem_spanOn.md#frag-a6924aaa) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`localAut_mul_conjAtSplit`](../../TraceFormula/MarkedDefiniteSums.lean/23-localAut_mul-and-2-more.md#frag-557d61dc) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 - [`exists_iwahori_hecke_element`](../../TraceFormula/TestFunction.lean/09-exists_iwahori_hecke_element.md#frag-85156a80) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 <!-- /frag:links -->

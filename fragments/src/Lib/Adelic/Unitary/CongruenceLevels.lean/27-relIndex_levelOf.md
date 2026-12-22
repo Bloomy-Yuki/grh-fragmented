@@ -41,22 +41,22 @@ content_hash: f4e0a1f883d3
 - [`exists_reduceFamily_eq`](26-exists_reduceFamily_eq.md#frag-af551788)
 
 **Used by:**
-- [`relIndex_latticeStabilizer`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/13-relIndex_latticeStabilizer.md#frag-4e38e5a9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`stdLevelIndex_lastLevel_eq_prod`](../../../../New/Determinant/Chain/ChainNorms.lean/21-stdLevelIndex_lastLevel_eq_prod.md#frag-c393d6c6) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`triangleGLCard_false_eq_prod`](../../../../New/Determinant/Chain/ChainNorms.lean/22-triangleGLCard_false_eq_prod.md#frag-7402620e) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`exists_stdLevelIndex_lastLevel_eq`](../../../../New/Determinant/Chain/ChainNorms.lean/23-exists_stdLevelIndex_lastLevel_eq.md#frag-a9bd5db9) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`DescentPair.stdLevelIndex_levelGroup_mul_card`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/31-DescentPair.stdLevelIndex_levelGroup_mul_card.md#frag-c2e03cca) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`stdLevelIndex_lastLevel_eq_prod`](../../../../New/Determinant/Chain/ChainNorms.lean/21-stdLevelIndex_lastLevel_eq_prod.md#frag-c393d6c6) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`LValueData.stdLevelIndex_chosenLevel`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/15-LValueData.stdLevelIndex_chosenLevel.md#frag-c73fa67f) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`finrank_principalForms_spaceW`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/03-finrank_principalForms_spaceW.md#frag-cb8cba94) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`LValueData.relIndex_descentResidueLevel`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/16-LValueData.relIndex_descentResidueLevel.md#frag-f3623388) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`DescentPair.isSharp_blockDatum`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/26-DescentPair.isSharp_blockDatum.md#frag-faf92d98) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`DescentPair.stdLevelIndex_levelGroup_mul_card`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/31-DescentPair.stdLevelIndex_levelGroup_mul_card.md#frag-c2e03cca) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`LValueData.stdLevelIndex_chosenLevel`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/15-LValueData.stdLevelIndex_chosenLevel.md#frag-c73fa67f) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`LValueData.relIndex_descentResidueLevel`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/16-LValueData.relIndex_descentResidueLevel.md#frag-f3623388) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`finrank_principalForms_spaceW`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/03-finrank_principalForms_spaceW.md#frag-cb8cba94) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`relIndex_latticeStabilizer`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/13-relIndex_latticeStabilizer.md#frag-4e38e5a9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 <!-- /frag:links -->
 
 <a id="frag-fd788cd7"></a>
 ## 1 · `relIndex_levelOf` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9bbf9284fff1 noted=9bbf9284fff1 -->

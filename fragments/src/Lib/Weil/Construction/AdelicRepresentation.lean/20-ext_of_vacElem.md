@@ -43,10 +43,10 @@ content_hash: 7e9b6f587cb2
 
 **Used by:**
 - [`theta_boxProd`](../CanonicalTheta.lean/10-theta_boxProd.md#frag-182baa9e) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
-- [`IsAdapted.slice_omega_vacElem`](../../MixedModel/ZeroTerm.lean/27-IsAdapted.slice_omega_vacElem.md#frag-3ae4510f) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`exists_zeroTerm_omega_eq_smul`](../../MixedModel/ThetaInvariance.lean/07-exists_zeroTerm_omega_eq_smul.md#frag-901eee99) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`omega_integrated`](../VacuumProjections.lean/15-omega_integrated.md#frag-a081f1ce) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`map_eq_zero_of_map_integrated_eq_zero`](../VacuumProjections.lean/38-map_eq_zero_of_map_integrated_eq_zero.md#frag-d8fe71a6) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`exists_zeroTerm_omega_eq_smul`](../../MixedModel/ThetaInvariance.lean/07-exists_zeroTerm_omega_eq_smul.md#frag-901eee99) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`IsAdapted.slice_omega_vacElem`](../../MixedModel/ZeroTerm.lean/27-IsAdapted.slice_omega_vacElem.md#frag-3ae4510f) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-9f7f0eaa"></a>

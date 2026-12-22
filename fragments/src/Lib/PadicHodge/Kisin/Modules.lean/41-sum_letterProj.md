@@ -44,8 +44,8 @@ content_hash: 398f41890916
 
 **Used by:**
 - [`JumpLattice.kisinModule_eq_span_of_trivial`](../../../../New/Congruences/Lifting/CupProductBound.lean/20-JumpLattice.kisinModule_eq_span_of_trivial.md#frag-90e51c69) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`projTrivial_sum_of_liesOver`](../../../../New/Congruences/Lifting/SafeMoves.lean/10-liesOver_of_mem_pointsOver-and-2-more.md#frag-c1b42951) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`frobEUnit_pow_smul_mem_frobKisinAinf_one`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/20-frobEUnit_pow_smul_mem_frobKisinAinf_one.md#frag-f281541f) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`projTrivial_sum_of_liesOver`](../../../../New/Congruences/Lifting/SafeMoves.lean/10-liesOver_of_mem_pointsOver-and-2-more.md#frag-c1b42951) · `src/New/Congruences/Lifting/SafeMoves.lean`
 <!-- /frag:links -->
 
 <a id="frag-cd4a36be"></a>

@@ -48,64 +48,64 @@ content_hash: 832b200d2f72
 - [`Isotypic`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 
 **Used by:**
-- [`residueRep`](26-residueRep.md#frag-04509f30)
 - [`repOff_eq_of_mem_trivialOn`](09-repOff_eq_of_mem_trivialOn.md#frag-3308b9ad)
 - [`formsOfLevel_le_levelSpace`](16-formsOfLevel_le_levelSpace.md#frag-52caf256)
+- [`formsOfLevel_le_of_eigensystem`](19-formsOfLevel_le_of_eigensystem.md#frag-a6942502)
+- [`residueRep`](26-residueRep.md#frag-04509f30)
+- [`residueRep_apply_coe`](27-residueRep_apply_coe.md#frag-8ad83edf)
 - [`mem_formsOfLevel_empty_iff_residueRep_fixed`](28-mem_formsOfLevel_empty_iff_residueRep_fixed.md#frag-54d628f2)
 - [`residueRep_mulSingle`](30-residueRep_mulSingle.md#frag-739f0a0d)
-- [`residueRep_apply_coe`](27-residueRep_apply_coe.md#frag-8ad83edf)
-- [`formsOfLevel_le_of_eigensystem`](19-formsOfLevel_le_of_eigensystem.md#frag-a6942502)
 - [`exists_localOperators_aeval_hecke`](33-exists_localOperators_aeval_hecke.md#frag-a720f3ac)
 - [`toSmoothForm_mem_levelSpace_repOff`](../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/16-toSmoothForm_mem_levelSpace_repOff.md#frag-e25bac5f) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`exists_baseLevel`](../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-047c0b8f) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`tameTrace_smul_eq_diamond_sub_one`](../../../New/Congruences/FirstOrder/TiedTraces.lean/24-tameTrace_smul_eq_diamond_sub_one.md#frag-0bac9935) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`exists_diagOp_mem_ellIntegralForms`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/16-exists_diagOp_mem_ellIntegralForms.md#frag-0c99a703) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`weightedSum_indLine_mem_levelSpace`](../../../New/Congruences/FirstOrder/TiedTraces.lean/29-weightedSum_indLine_mem_levelSpace.md#frag-0ca4e89c) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`typeProjection_sub_starProjection_mem_of_isOrthogonalToFalseLifts`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/28-typeProjection_sub_starProjection_mem_of_isOrthogonalToFalse.md#frag-0cee474b) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`heckeAction_pow_apply`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/10-heckeAction_pow_apply.md#frag-0f5952aa) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`heckeAction_mul_norm_mul_eq_zero`](../../../New/Congruences/FirstOrder/TiedTraces.lean/33-heckeAction_mul_norm_mul_eq_zero.md#frag-12648ab3) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`IsOffLevel`](08-IsOffLevel.md#frag-5302fd23)
 - [`FormEnd`, `integralEnd`](10-FormEnd-and-1-more.md#frag-192f466a)
-- [`localFormRep_apply_eq_lineRep`](../../../New/Congruences/FirstOrder/TiedTraces.lean/09-localFormRep_apply_eq_lineRep.md#frag-2d4650b1) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`formsOfLevel_base_le`](11-formsOfLevel_base_le.md#frag-fd3a27e5)
+- [`instance : FiniteDimensional ℂ (D.formsOfLevel L)`](12-instance-FiniteDimensional-C-D.formsOfLevel-L.md#frag-d9035e22)
+- [`instance : Fintype (D.Eigensystem L)`](13-instance-Fintype-D.Eigensystem-L.md#frag-6b34f75a)
 - [`eventually_isOffLevel`](15-eventually_isOffLevel.md#frag-36f1d53a)
 - [`formEnd_ext`](20-formEnd_ext.md#frag-38d6e2bb)
-- [`heckeEigenvalues_mem_heckeAlgebra`](../../../New/Congruences/FirstOrder/TiedTraces.lean/13-heckeEigenvalues_mem_heckeAlgebra.md#frag-419a0679) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`systemAction`](21-systemAction.md#frag-4c736746)
-- [`IsOffLevel`](08-IsOffLevel.md#frag-5302fd23)
-- [`tameTrace_smul_eq_aevalHecke`](../../../New/Congruences/FirstOrder/TiedTraces.lean/26-tameTrace_smul_eq_aevalHecke.md#frag-5a139a95) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`mem_levelSpace_proIwahori`](../../../New/Congruences/FirstOrder/TiedTraces.lean/10-mem_levelSpace_proIwahori.md#frag-69b98946) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`instance : Fintype (D.Eigensystem L)`](13-instance-Fintype-D.Eigensystem-L.md#frag-6b34f75a)
-- [`lineRep_mul_eq_self`](../../../New/Congruences/FirstOrder/TiedTraces.lean/32-lineRep_mul_eq_self.md#frag-70f48244) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`mem_parahoricEigenspace_line`](../../../New/Congruences/FirstOrder/TiedTraces.lean/11-mem_parahoricEigenspace_line.md#frag-759e1a31) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`diagOp_typeProjection_eq_zero_of_mem_span`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/32-diagOp_typeProjection_eq_zero_of_mem_span.md#frag-7a4f2d82) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`exists_higman_operator`](35-exists_higman_operator.md#frag-7d6a86e9)
-- [`exists_norm_apply_eq_smul`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/08-exists_norm_apply_eq_smul.md#frag-869999ec) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`weightedSum_mul_heckeAction_eq_of_eigen`](../../../New/Congruences/FirstOrder/TiedTraces.lean/23-weightedSum_mul_heckeAction_eq_of_eigen.md#frag-8dff2394) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`smul_top_coeff_mem_ellIntegralForms`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/13-smul_top_coeff_mem_ellIntegralForms.md#frag-945ef980) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
 - [`isClosed_heckeAlgebra`](23-isClosed_heckeAlgebra.md#frag-a02d2b9b)
-- [`weightedSum_indDet_mul_tameTrace`](../../../New/Congruences/FirstOrder/TiedTraces.lean/27-weightedSum_indDet_mul_tameTrace.md#frag-aebee53f) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`exists_aevalHecke_weightedSum`](../../../New/Congruences/FirstOrder/TiedTraces.lean/30-exists_aevalHecke_weightedSum.md#frag-b23ccbb8) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-bd468a3b) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`integralEnd_mul_apply`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/02-integralEnd_mul_apply.md#frag-be17e9fd) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
 - [`localOperators`](25-localOperators.md#frag-d128e847)
+- [`exists_higman_operator`](35-exists_higman_operator.md#frag-7d6a86e9)
+- [`integralEnd_mul_apply`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/02-integralEnd_mul_apply.md#frag-be17e9fd) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`exists_norm_apply_eq_smul`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/08-exists_norm_apply_eq_smul.md#frag-869999ec) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`heckeAction_pow_apply`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/10-heckeAction_pow_apply.md#frag-0f5952aa) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
 - [`norm_mul_heckeAction_apply`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/11-norm_mul_heckeAction_apply.md#frag-d8210bc6) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`instance : FiniteDimensional ℂ (D.formsOfLevel L)`](12-instance-FiniteDimensional-C-D.formsOfLevel-L.md#frag-d9035e22)
-- [`exists_heckePolyOnForms_eq_zero`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/18-exists_heckePolyOnForms_eq_zero.md#frag-defd2872) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`mem_parahoricEigenspace_det`](../../../New/Congruences/FirstOrder/TiedTraces.lean/12-mem_parahoricEigenspace_det.md#frag-e1fa5341) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`sum_mul_residueRep_apply_eq_smul`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/12-sum_mul_residueRep_apply_eq_smul.md#frag-e99b4d22) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`map_aevalHecke_valMinAbs_mul_tameTrace`](../../../New/Congruences/FirstOrder/TiedTraces.lean/31-map_aevalHecke_valMinAbs_mul_tameTrace.md#frag-eeefef14) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`formsOfLevel_base_le`](11-formsOfLevel_base_le.md#frag-fd3a27e5)
-- [`exists_mul_traceElement_tameGenerator_eq_frob`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/05-exists_mul_traceElement_tameGenerator_eq_frob.md#frag-0fa07a5e) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`smul_top_coeff_mem_ellIntegralForms`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/13-smul_top_coeff_mem_ellIntegralForms.md#frag-945ef980) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`exists_diagOp_mem_ellIntegralForms`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/16-exists_diagOp_mem_ellIntegralForms.md#frag-0c99a703) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-bd468a3b) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_heckePolyOnForms_eq_zero`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/18-exists_heckePolyOnForms_eq_zero.md#frag-defd2872) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`typeProjection_sub_starProjection_mem_of_isOrthogonalToFalseLifts`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/28-typeProjection_sub_starProjection_mem_of_isOrthogonalToFalse.md#frag-0cee474b) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`diagOp_typeProjection_eq_zero_of_mem_span`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/32-diagOp_typeProjection_eq_zero_of_mem_span.md#frag-7a4f2d82) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`localFormRep_apply_eq_lineRep`](../../../New/Congruences/FirstOrder/TiedTraces.lean/09-localFormRep_apply_eq_lineRep.md#frag-2d4650b1) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`mem_levelSpace_proIwahori`](../../../New/Congruences/FirstOrder/TiedTraces.lean/10-mem_levelSpace_proIwahori.md#frag-69b98946) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`mem_parahoricEigenspace_line`](../../../New/Congruences/FirstOrder/TiedTraces.lean/11-mem_parahoricEigenspace_line.md#frag-759e1a31) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`mem_parahoricEigenspace_det`](../../../New/Congruences/FirstOrder/TiedTraces.lean/12-mem_parahoricEigenspace_det.md#frag-e1fa5341) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`heckeEigenvalues_mem_heckeAlgebra`](../../../New/Congruences/FirstOrder/TiedTraces.lean/13-heckeEigenvalues_mem_heckeAlgebra.md#frag-419a0679) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`weightedSum_mul_heckeAction_eq_of_eigen`](../../../New/Congruences/FirstOrder/TiedTraces.lean/23-weightedSum_mul_heckeAction_eq_of_eigen.md#frag-8dff2394) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`tameTrace_smul_eq_diamond_sub_one`](../../../New/Congruences/FirstOrder/TiedTraces.lean/24-tameTrace_smul_eq_diamond_sub_one.md#frag-0bac9935) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`tameTrace_smul_eq_aevalHecke`](../../../New/Congruences/FirstOrder/TiedTraces.lean/26-tameTrace_smul_eq_aevalHecke.md#frag-5a139a95) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`weightedSum_indDet_mul_tameTrace`](../../../New/Congruences/FirstOrder/TiedTraces.lean/27-weightedSum_indDet_mul_tameTrace.md#frag-aebee53f) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`weightedSum_indLine_mem_levelSpace`](../../../New/Congruences/FirstOrder/TiedTraces.lean/29-weightedSum_indLine_mem_levelSpace.md#frag-0ca4e89c) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`exists_aevalHecke_weightedSum`](../../../New/Congruences/FirstOrder/TiedTraces.lean/30-exists_aevalHecke_weightedSum.md#frag-d088c74f) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`map_aevalHecke_valMinAbs_mul_tameTrace`](../../../New/Congruences/FirstOrder/TiedTraces.lean/31-map_aevalHecke_valMinAbs_mul_tameTrace.md#frag-ff81e6af) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`lineRep_mul_eq_self`](../../../New/Congruences/FirstOrder/TiedTraces.lean/32-lineRep_mul_eq_self.md#frag-70f48244) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`heckeAction_mul_norm_mul_eq_zero`](../../../New/Congruences/FirstOrder/TiedTraces.lean/33-heckeAction_mul_norm_mul_eq_zero.md#frag-12648ab3) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`exists_baseLevel`](../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-047c0b8f) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`diagOp`](17-diagOp.md#frag-59ca37da)
 - [`diagOp_apply`](18-diagOp_apply.md#frag-15e19048)
 - [`heckeAlgebra`](22-heckeAlgebra-and-1-more.md#frag-20d91a3c)
-- [`diagOp_toSmoothForm_typeProjection`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/31-diagOp_toSmoothForm_typeProjection.md#frag-21fd62a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`diagOp`](17-diagOp.md#frag-59ca37da)
-- [`exists_heckeAlgebra_ribetElement`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/15-exists_heckeAlgebra_ribetElement.md#frag-627f36f9) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`exists_taylorWilesPlaces_hasRootChain`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/11-exists_taylorWilesPlaces_hasRootChain.md#frag-8759a1a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`exists_indicator_isCongruent`](../../../New/Congruences/FirstOrder/TiedTraces.lean/18-exists_indicator_isCongruent.md#frag-8b1409ce) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`charpoly_coeff_mem_heckeAlgebra`](../../../New/Congruences/FirstOrder/TiedTraces.lean/16-charpoly_coeff_mem_heckeAlgebra.md#frag-9b22c424) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`exists_eventually_hasRootChain_mostFrobeniiAt`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/10-exists_eventually_hasRootChain_mostFrobeniiAt.md#frag-cba65b95) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`traceElement`](../../../New/Congruences/FirstOrder/TiedTraces.lean/19-traceElement.md#frag-daaf6895) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`exists_mul_traceElement_tameGenerator_eq_frob`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/05-exists_mul_traceElement_tameGenerator_eq_frob.md#frag-0fa07a5e) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
 - [`exists_deformed_norm_family`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/07-exists_deformed_norm_family.md#frag-e1af716a) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`exists_heckeAlgebra_ribetElement`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/15-exists_heckeAlgebra_ribetElement.md#frag-b4a583e3) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`exists_eventually_hasRootChain_mostFrobeniiAt`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/10-exists_eventually_hasRootChain_mostFrobeniiAt.md#frag-cba65b95) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_taylorWilesPlaces_hasRootChain`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/11-exists_taylorWilesPlaces_hasRootChain.md#frag-8759a1a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`diagOp_toSmoothForm_typeProjection`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/31-diagOp_toSmoothForm_typeProjection.md#frag-21fd62a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`charpoly_coeff_mem_heckeAlgebra`](../../../New/Congruences/FirstOrder/TiedTraces.lean/16-charpoly_coeff_mem_heckeAlgebra.md#frag-a46276c5) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`exists_indicator_isCongruent`](../../../New/Congruences/FirstOrder/TiedTraces.lean/18-exists_indicator_isCongruent.md#frag-8b1409ce) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`traceElement`](../../../New/Congruences/FirstOrder/TiedTraces.lean/19-traceElement.md#frag-daaf6895) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 
 <a id="frag-6c833e84"></a>

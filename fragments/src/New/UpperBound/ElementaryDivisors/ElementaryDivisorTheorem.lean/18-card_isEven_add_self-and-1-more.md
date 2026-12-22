@@ -38,12 +38,12 @@ content_hash: 40875cfe11f8
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_isEdgeCondition`](35-exists_isEdgeCondition.md#frag-49fa359d)
 - [`IsMarked.isOntoUpToColength_scaledHeckeOperator`](../../Divisibility/MarkOperator.lean/13-IsMarked.isOntoUpToColength_scaledHeckeOperator.md#frag-bf4ca9f4) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
-- [`mul_defectThreshold_le_mul_degree`](30-mul_defectThreshold_le_mul_degree.md#frag-65f65798)
-- [`mul_degree_add_lt_P_pow`](25-mul_degree_add_lt_P_pow.md#frag-8c1ebec7)
+- [`exists_isEdgeCondition`](35-exists_isEdgeCondition.md#frag-49fa359d)
 - [`four_le_mul`](22-congruencePrecision_le_mul_log-and-3-more.md#frag-9c865080)
+- [`mul_degree_add_lt_P_pow`](25-mul_degree_add_lt_P_pow.md#frag-8c1ebec7)
 - [`multinomialExponent_mul_le_degree`](28-multinomialExponent_mul_le_degree.md#frag-e12d7632)
+- [`mul_defectThreshold_le_mul_degree`](30-mul_defectThreshold_le_mul_degree.md#frag-65f65798)
 <!-- /frag:links -->
 
 <a id="frag-86d564e5"></a>

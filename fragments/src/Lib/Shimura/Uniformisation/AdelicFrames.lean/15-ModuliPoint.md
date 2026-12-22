@@ -41,61 +41,61 @@ content_hash: bffbcdc5c07c
 - [`IsSignedFrame`, `IsReflection`](09-torsionClass-and-6-more.md#frag-ad5764ff)
 
 **Used by:**
-- [`exists_comp_datumPoint_act`](../../IntegralModel/UniversalFamily.lean/33-exists_comp_datumPoint_act.md#frag-0e54f6ac) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`Model.point_comp_deck_injective`](../../Transfer/Lefschetz.lean/07-Model.point_comp_deck_injective.md#frag-2b1c5736) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`instance {S : Scheme} {F : Discrete κ ⥤ Over S} : HasLimit F`](../../IntegralModel/UniversalFamily.lean/12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-2c6b033e) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup`](../../CongruenceRelation/HeckeNeighbours.lean/35-New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup.md#frag-2f6a2a93) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`New.Variety.Model`](../../HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`ModuliPoint.isLevelIso_act_of_inv_eq`](../../IntegralModel/BallImmersion.lean/04-ModuliPoint.isLevelIso_act_of_inv_eq.md#frag-2fe24d22) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
-- [`isDenseFamily_datumPoint`](../../IntegralModel/UniversalFamily.lean/32-isDenseFamily_datumPoint.md#frag-313f3802) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq`](../../IntegralModel/TowerExistence.lean/12-UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq.md#frag-3d840f0c) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`New.Variety.UniversalFamily.GraphClosure.exists_forall_eq_apply_mk_of_translate`](../../IntegralModel/TowerExistence.lean/06-New.Variety.UniversalFamily.GraphClosure.exists_forall_eq_ap.md#frag-405e04d2) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`exists_isFixedPair_of_countTerm_ne_zero`](../../Transfer/Lefschetz.lean/17-exists_isFixedPair_of_countTerm_ne_zero.md#frag-4ac8ef3f) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`ModuliPoint.exists_finite_analyticFamily_isLevelIso`](../../IntegralModel/BallImmersion.lean/06-ModuliPoint.exists_finite_analyticFamily_isLevelIso.md#frag-c702bd2a) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`exists_arc`](../../IntegralModel/BallImmersion.lean/09-exists_arc.md#frag-f16fffe5) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`exists_arc_centre_eq`](../../IntegralModel/BallImmersion.lean/10-exists_arc_centre_eq.md#frag-5145fd15) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
-- [`IsFixedPair.ratConj_reflection_eq`](../../Transfer/Lefschetz.lean/22-IsFixedPair.ratConj_reflection_eq.md#frag-524a0bd5) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`New.Variety.UniversalFamily.GraphClosure.congruenceRelation`](../../IntegralModel/TowerExistence.lean/03-New.Variety.UniversalFamily.GraphClosure.congruenceRelation.md#frag-59a94b8b) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`point_surjective`](../../IntegralModel/BallImmersion.lean/11-point_surjective.md#frag-5ae51694) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`New.Variety.UniversalFamily.GraphClosure.congruenceRelation`](../../IntegralModel/TowerExistence.lean/03-New.Variety.UniversalFamily.GraphClosure.congruenceRelation.md#frag-59a94b8b) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../../IntegralModel/TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-e7f4a83c) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`New.Variety.UniversalFamily.GraphClosure.exists_point_act_eq`](../../IntegralModel/TowerExistence.lean/05-New.Variety.UniversalFamily.GraphClosure.exists_point_act_eq.md#frag-df61824a) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`New.Variety.UniversalFamily.GraphClosure.exists_forall_eq_apply_mk_of_translate`](../../IntegralModel/TowerExistence.lean/06-New.Variety.UniversalFamily.GraphClosure.exists_forall_eq_ap.md#frag-405e04d2) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`UniversalFamily.GraphClosure.point_comp_proj_towerPairs`](../../IntegralModel/TowerExistence.lean/10-UniversalFamily.GraphClosure.point_comp_proj_towerPairs.md#frag-65c73f67) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`isLevelIso_act_iff`](../../Transfer/Lefschetz.lean/14-isLevelIso_act_iff.md#frag-6e1756cd) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`eval_one_localTerm_ne_zero`](../../Transfer/Lefschetz.lean/15-eval_one_localTerm_ne_zero.md#frag-6f0fd1d2) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`AnalyticFamily.ballPoint`](../BallModel.lean/20-AnalyticFamily.ballPoint.md#frag-6fce54f3) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`IsBallFamily`](../BallModel.lean/26-IsBallFamily.md#frag-7099d777) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`IsFixedPair.conj`](../../Transfer/Lefschetz.lean/11-IsFixedPair.conj.md#frag-7399cf2c) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`UniversalFamily.GraphClosure.exists_deck_towerPairs`](../../IntegralModel/TowerExistence.lean/11-UniversalFamily.GraphClosure.exists_deck_towerPairs.md#frag-a44e5f23) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq`](../../IntegralModel/TowerExistence.lean/12-UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq.md#frag-3d840f0c) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`New.Variety.exists_model`](../../IntegralModel/TowerExistence.lean/13-New.Variety.exists_model.md#frag-857ea4e3) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`eval_one_localTerm`](../../Transfer/Lefschetz.lean/13-eval_one_localTerm.md#frag-85c09946) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`instance {S : Scheme} {F : Discrete κ ⥤ Over S} : HasLimit F`](../../IntegralModel/UniversalFamily.lean/12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-2c6b033e) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`ThetaFamily.IsPointOf`](../../IntegralModel/UniversalFamily.lean/13-ThetaFamily.IsPointOf.md#frag-ba4f729b) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`Variety.UniversalFamily.exists_isPointOf`](../../IntegralModel/UniversalFamily.lean/15-Variety.UniversalFamily.exists_isPointOf.md#frag-87edee38) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`Variety.UniversalFamily.datumPoint`](../../IntegralModel/UniversalFamily.lean/16-Variety.UniversalFamily.datumPoint.md#frag-937b6d04) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`point_eq_of_isLevelIso`](../../ThetaModuli/UniversalFamily.lean/20-point_eq_of_isLevelIso.md#frag-93868f8b) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`IsFixedPair`](../../Transfer/Lefschetz.lean/10-IsFixedPair.md#frag-97d1cfbf) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`cmEmbedding`](16-cmEmbedding-and-4-more.md#frag-a447bf97)
-- [`UniversalFamily.GraphClosure.exists_deck_towerPairs`](../../IntegralModel/TowerExistence.lean/11-UniversalFamily.GraphClosure.exists_deck_towerPairs.md#frag-a44e5f23) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`GraphClosure.exists_level_point_eq`](../../IntegralModel/UniversalFamily.lean/28-GraphClosure.exists_level_point_eq.md#frag-aad29be2) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`exists_isBallFamily`](../BallModel.lean/27-exists_isBallFamily.md#frag-aafdbc0d) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`triple_class_eq_iff`](../../Transfer/Lefschetz.lean/06-triple_class_eq_iff.md#frag-ad48810a) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`Model.point_mem_range_of_class_eq`](../../Transfer/Lefschetz.lean/19-Model.point_mem_range_of_class_eq.md#frag-b7a31466) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`Model.isTangentPoly_localTerm`](../../Transfer/Lefschetz.lean/23-Model.isTangentPoly_localTerm.md#frag-b9ce5ccf) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`ThetaFamily.IsPointOf`](../../IntegralModel/UniversalFamily.lean/13-ThetaFamily.IsPointOf.md#frag-ba4f729b) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`ThetaFamily.IsPointOf.of_generic`](../../IntegralModel/UniversalFamily.lean/18-ThetaFamily.IsPointOf.of_generic.md#frag-c2895b82) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`ModuliPoint.exists_finite_analyticFamily_isLevelIso`](../../IntegralModel/BallImmersion.lean/06-ModuliPoint.exists_finite_analyticFamily_isLevelIso.md#frag-c45cb24d) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
-- [`Model.exists_isFixedPair_of_point_eq`](../../Transfer/Lefschetz.lean/20-Model.exists_isFixedPair_of_point_eq.md#frag-c521fab5) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`IsFixedPair.isSignedFrame`](../../Transfer/Lefschetz.lean/16-IsFixedPair.isSignedFrame.md#frag-c845e6e9) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`existsUnique_isFixedPair`](../../Transfer/Lefschetz.lean/12-existsUnique_isFixedPair.md#frag-d576fd31) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`eq_of_isFixedPair_of_class_eq`](../../Transfer/Lefschetz.lean/21-eq_of_isFixedPair_of_class_eq.md#frag-d94b9a0b) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`New.Variety.UniversalFamily.GraphClosure.exists_point_act_eq`](../../IntegralModel/TowerExistence.lean/05-New.Variety.UniversalFamily.GraphClosure.exists_point_act_eq.md#frag-df61824a) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`Model.bijOn_points_setOf_class_eq`](../../Transfer/Lefschetz.lean/24-Model.bijOn_points_setOf_class_eq.md#frag-e17a16f8) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../../IntegralModel/TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-e7f4a83c) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`GraphClosure.exists_level_point_eq`](../../IntegralModel/UniversalFamily.lean/28-GraphClosure.exists_level_point_eq.md#frag-aad29be2) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`isDenseFamily_datumPoint`](../../IntegralModel/UniversalFamily.lean/32-isDenseFamily_datumPoint.md#frag-313f3802) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`exists_comp_datumPoint_act`](../../IntegralModel/UniversalFamily.lean/33-exists_comp_datumPoint_act.md#frag-0e54f6ac) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`smooth_and_isDenseFamily_and_exists_comp_eq_act`](../../IntegralModel/UniversalFamily.lean/34-smooth_and_isDenseFamily_and_exists_comp_eq_act.md#frag-eafb11f8) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`point_eq_of_isLevelIso`](../../ThetaModuli/UniversalFamily.lean/20-point_eq_of_isLevelIso.md#frag-93868f8b) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`triple_class_eq_iff`](../../Transfer/Lefschetz.lean/06-triple_class_eq_iff.md#frag-ad48810a) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`Model.point_comp_deck_injective`](../../Transfer/Lefschetz.lean/07-Model.point_comp_deck_injective.md#frag-2b1c5736) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`IsFixedPair`](../../Transfer/Lefschetz.lean/10-IsFixedPair.md#frag-97d1cfbf) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`IsFixedPair.conj`](../../Transfer/Lefschetz.lean/11-IsFixedPair.conj.md#frag-7399cf2c) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`existsUnique_isFixedPair`](../../Transfer/Lefschetz.lean/12-existsUnique_isFixedPair.md#frag-d576fd31) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`eval_one_localTerm`](../../Transfer/Lefschetz.lean/13-eval_one_localTerm.md#frag-85c09946) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`isLevelIso_act_iff`](../../Transfer/Lefschetz.lean/14-isLevelIso_act_iff.md#frag-6e1756cd) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`eval_one_localTerm_ne_zero`](../../Transfer/Lefschetz.lean/15-eval_one_localTerm_ne_zero.md#frag-6f0fd1d2) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`IsFixedPair.isSignedFrame`](../../Transfer/Lefschetz.lean/16-IsFixedPair.isSignedFrame.md#frag-c845e6e9) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`exists_isFixedPair_of_countTerm_ne_zero`](../../Transfer/Lefschetz.lean/17-exists_isFixedPair_of_countTerm_ne_zero.md#frag-b656c529) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 - [`Model.comp_leg_eq_of_comp_deck_eq`](../../Transfer/Lefschetz.lean/18-Model.comp_leg_eq_of_comp_deck_eq.md#frag-f0da458e) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`exists_arc`](../../IntegralModel/BallImmersion.lean/09-exists_arc.md#frag-f16fffe5) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`Model.point_mem_range_of_class_eq`](../../Transfer/Lefschetz.lean/19-Model.point_mem_range_of_class_eq.md#frag-b7a31466) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`Model.exists_isFixedPair_of_point_eq`](../../Transfer/Lefschetz.lean/20-Model.exists_isFixedPair_of_point_eq.md#frag-c521fab5) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`eq_of_isFixedPair_of_class_eq`](../../Transfer/Lefschetz.lean/21-eq_of_isFixedPair_of_class_eq.md#frag-d94b9a0b) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`IsFixedPair.ratConj_reflection_eq`](../../Transfer/Lefschetz.lean/22-IsFixedPair.ratConj_reflection_eq.md#frag-524a0bd5) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`Model.isTangentPoly_localTerm`](../../Transfer/Lefschetz.lean/23-Model.isTangentPoly_localTerm.md#frag-b9ce5ccf) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`Model.bijOn_points_setOf_class_eq`](../../Transfer/Lefschetz.lean/24-Model.bijOn_points_setOf_class_eq.md#frag-e17a16f8) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`cmEmbedding`](16-cmEmbedding-and-4-more.md#frag-a447bf97)
 - [`ModuliPoint.act`](19-ModuliPoint.act.md#frag-f325f9e7)
-- [`New.Variety.Model`](../../HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`AnalyticFamily.ballPoint`](../BallModel.lean/20-AnalyticFamily.ballPoint.md#frag-6fce54f3) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`AnalyticFamily.exists_ballPoint_eq`](../BallModel.lean/22-AnalyticFamily.exists_ballPoint_eq.md#frag-ff32bde9) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`IsBallFamily`](../BallModel.lean/26-IsBallFamily.md#frag-7099d777) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`exists_isBallFamily`](../BallModel.lean/27-exists_isBallFamily.md#frag-aafdbc0d) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-53eeadff"></a>
 ## 1 · `ModuliPoint` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=55cda3ee140e noted=55cda3ee140e -->

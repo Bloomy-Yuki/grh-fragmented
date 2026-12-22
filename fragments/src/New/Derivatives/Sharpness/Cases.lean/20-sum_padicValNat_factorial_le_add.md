@@ -51,7 +51,7 @@ content_hash: fbfce75d2fa1
 ## 1 · `sum_padicValNat_factorial_le_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e64f9b888b2e noted=e64f9b888b2e -->

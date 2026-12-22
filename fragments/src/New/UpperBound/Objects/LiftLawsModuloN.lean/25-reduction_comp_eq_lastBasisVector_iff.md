@@ -44,15 +44,15 @@ content_hash: 184c28ef55cd
 - [`reduction_eq_zero_iff`, `reduction_eq_one_iff`](24-reduction_eq_zero_iff-and-1-more.md#frag-d99e2ac8)
 
 **Used by:**
-- [`directDatum_apply`](28-directDatum_apply.md#frag-912ee026)
 - [`lastRowDatum_apply`](27-lastRowDatum_apply.md#frag-98e76463)
+- [`directDatum_apply`](28-directDatum_apply.md#frag-912ee026)
 <!-- /frag:links -->
 
 <a id="frag-d4dc2584"></a>
 ## 1 · `reduction_comp_eq_lastBasisVector_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=355d14a231e1 noted=355d14a231e1 -->

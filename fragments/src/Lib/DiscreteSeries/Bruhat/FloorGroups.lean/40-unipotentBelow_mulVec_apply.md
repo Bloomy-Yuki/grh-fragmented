@@ -43,15 +43,15 @@ content_hash: 5100eac638e3
 - [`level_le_or_exists_eq_eStar`](39-level_le_or_exists_eq_eStar.md#frag-c455dccd)
 
 **Used by:**
-- [`dualColumnGaussian_succ_mul_heisenbergElem`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/05-dualColumnGaussian_succ_mul_heisenbergElem.md#frag-cee7fba0) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`IsOrthogonalBelow.congrBelow_mulVec`](../../../../New/Spanning/Frames/Lengths.lean/10-IsOrthogonalBelow.congrBelow_mulVec.md#frag-fe3d60d3) · `src/New/Spanning/Frames/Lengths.lean`
+- [`dualColumnGaussian_succ_mul_heisenbergElem`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/05-dualColumnGaussian_succ_mul_heisenbergElem.md#frag-cee7fba0) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 <!-- /frag:links -->
 
 <a id="frag-7d7709b3"></a>
 ## 1 · `unipotentBelow_mulVec_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b20361029d60 noted=b20361029d60 -->

@@ -52,24 +52,24 @@ content_hash: 5627b5d8bf9d
 - [`eulerFactor`](11-eulerFactor.md#frag-d7b0168f)
 
 **Used by:**
-- [`code`](../GeneralTheorem.lean/01-imports.md#frag-14959b31) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
-- [`exists_twistPolynomials`](../Line.lean/21-exists_twistPolynomials.md#frag-1bfcc579) · `src/New/Congruences/Selmer/Line.lean`
-- [`nonempty_twistPolynomials_of_isTiedPrimes`](../Line.lean/20-nonempty_twistPolynomials_of_isTiedPrimes.md#frag-1ddfbd5a) · `src/New/Congruences/Selmer/Line.lean`
-- [`exists_stickelbergerSystem_ellVal_ratio_le`](../LValueSystems.lean/16-exists_stickelbergerSystem_ellVal_ratio_le.md#frag-211e271d) · `src/New/Congruences/Selmer/LValueSystems.lean`
-- [`groupRingEval_element_union`](18-groupRingEval_element_union.md#frag-2b6ecb5e)
-- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`eventually_le_ellVal_sub`](../StickelbergerLine.lean/20-eventually_le_ellVal_sub.md#frag-71acafe7) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [commands](../GeneralTheorem.lean/01-imports.md#frag-14959b31) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
 - [`exists_stickelbergerSystem_β_le_and_norm_eq`](../LValueSystems.lean/14-exists_stickelbergerSystem_-_le_and_norm_eq.md#frag-84827a87) · `src/New/Congruences/Selmer/LValueSystems.lean`
+- [`exists_stickelbergerSystem_ellVal_ratio_le`](../LValueSystems.lean/16-exists_stickelbergerSystem_ellVal_ratio_le.md#frag-211e271d) · `src/New/Congruences/Selmer/LValueSystems.lean`
 - [`TwistPolynomials`](../Line.lean/19-TwistPolynomials.md#frag-de78c382) · `src/New/Congruences/Selmer/Line.lean`
+- [`nonempty_twistPolynomials_of_isTiedPrimes`](../Line.lean/20-nonempty_twistPolynomials_of_isTiedPrimes.md#frag-1ddfbd5a) · `src/New/Congruences/Selmer/Line.lean`
+- [`exists_twistPolynomials`](../Line.lean/21-exists_twistPolynomials.md#frag-1bfcc579) · `src/New/Congruences/Selmer/Line.lean`
+- [`eventually_le_ellVal_sub`](../StickelbergerLine.lean/20-eventually_le_ellVal_sub.md#frag-71acafe7) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`β`](14-fragment.md#frag-eaaa1ef1)
+- [`groupRingEval_element_union`](18-groupRingEval_element_union.md#frag-2b6ecb5e)
 - [`IsSmallTwist.isAuxTwist`](../TwistingTheorem.lean/04-IsSmallTwist.isAuxTwist.md#frag-ff6e1a47) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-6c0788f2"></a>
 ## 1 · `StickelbergerSystem` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bb058bd7cfc7 noted=bb058bd7cfc7 -->

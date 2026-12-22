@@ -45,8 +45,8 @@ This is what later removes the pole at $s=1$ of the transform of $R_q(e^v)$.
 - [`integral_primeRemainder`](16-integral_primeRemainder.md#frag-05cdc896)
 
 **Used by:**
-- [`eventually_abs_primeRemainder_le`](../PrimeNumberTheorem.lean/12-eventually_abs_primeRemainder_le.md#frag-1210e943) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
 - [`isPolar_primeRemainder`](20-isPolar_primeRemainder.md#frag-1bb2ddd0)
+- [`eventually_abs_primeRemainder_le`](../PrimeNumberTheorem.lean/12-eventually_abs_primeRemainder_le.md#frag-1210e943) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-44134596"></a>

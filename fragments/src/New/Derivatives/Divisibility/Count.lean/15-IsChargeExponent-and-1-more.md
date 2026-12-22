@@ -39,13 +39,13 @@ content_hash: e4ca30c92c9f
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`norm_schurJet_jetSeries_le_of_charges`](../../Vacuum/Divisibility.lean/07-norm_schurJet_jetSeries_le_of_charges.md#frag-00d3217e) · `src/New/Derivatives/Vacuum/Divisibility.lean`
 - [`dvd_subst_coupling_directionSubst_of_charges`](18-dvd_subst_coupling_directionSubst_of_charges.md#frag-5bda7276)
 - [`norm_jet_minorProd_le_of_isChargeExponent`](31-norm_jet_minorProd_le_of_isChargeExponent.md#frag-85124ff1)
 - [`norm_jet_minorProd_le_of_charges`](32-norm_jet_minorProd_le_of_charges.md#frag-ba50830b)
-- [`norm_jet_columnDetProd_subst`](19-norm_jet_columnDetProd_subst.md#frag-24c82aa1)
+- [`norm_schurJet_jetSeries_le_of_charges`](../../Vacuum/Divisibility.lean/07-norm_schurJet_jetSeries_le_of_charges.md#frag-00d3217e) · `src/New/Derivatives/Vacuum/Divisibility.lean`
 - [`fillingCharge_zero`](16-fillingCharge_zero.md#frag-d88b68b9)
 - [`fillingCharge_congr`](17-fillingCharge_congr.md#frag-f8928d77)
+- [`norm_jet_columnDetProd_subst`](19-norm_jet_columnDetProd_subst.md#frag-24c82aa1)
 <!-- /frag:links -->
 
 <a id="frag-84ee1c10"></a>

@@ -50,8 +50,8 @@ content_hash: d7189d7b5027
 - [`ainfToBPlus_mem_bicommutant`](07-mem_bicommutant_iff-and-1-more.md#frag-72576fdb)
 
 **Used by:**
-- [`IsPeriodMatrix.exists_frame`](../PeriodMatrixFrame.lean/16-IsPeriodMatrix.exists_frame.md#frag-19e038cb) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
 - [`IsChartOf.exists_isPeriodMatrixOf`](../PeriodMatrixBasis.lean/40-IsChartOf.exists_isPeriodMatrixOf.md#frag-222f40f5) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`IsPeriodMatrix.exists_frame`](../PeriodMatrixFrame.lean/16-IsPeriodMatrix.exists_frame.md#frag-19e038cb) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
 <!-- /frag:links -->
 
 <a id="frag-b3f863e9"></a>

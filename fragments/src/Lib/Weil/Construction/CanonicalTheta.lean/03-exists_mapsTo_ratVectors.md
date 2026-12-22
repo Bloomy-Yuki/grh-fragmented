@@ -43,16 +43,16 @@ content_hash: 8f3b49a8a668
 - [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`theta_boxProd`](10-theta_boxProd.md#frag-182baa9e)
-- [`theta_eq_theta_omega`](07-theta_eq_theta_omega.md#frag-4ab08fe6)
 - [`theta_omega_eq_of_mapsTo_ratVectors`](05-theta_omega_eq_of_mapsTo_ratVectors.md#frag-5262e52d)
+- [`theta_eq_theta_omega`](07-theta_eq_theta_omega.md#frag-4ab08fe6)
+- [`theta_boxProd`](10-theta_boxProd.md#frag-182baa9e)
 <!-- /frag:links -->
 
 <a id="frag-b8ad7be1"></a>
 ## 1 · `exists_mapsTo_ratVectors` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f2d19a6569cc noted=f2d19a6569cc -->

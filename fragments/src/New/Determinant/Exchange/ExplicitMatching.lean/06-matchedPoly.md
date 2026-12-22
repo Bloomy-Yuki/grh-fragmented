@@ -40,24 +40,24 @@ content_hash: 8caec63dce7f
 - [`pairedDetProd`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/31-pairedDetProd.md#frag-01b66073) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 
 **Used by:**
-- [`exists_mul_apply_eq_apply_matchedPoly`](18-exists_mul_apply_eq_apply_matchedPoly.md#frag-0b05af58)
-- [`exists_mul_stdClassSum_eq_integral_modKernel`](24-exists_mul_stdClassSum_eq_integral_modKernel.md#frag-107902ee)
-- [`matchedPoly_of_isEmpty`](27-matchedPoly_of_isEmpty.md#frag-2b8fc0a2)
-- [`matchedPoly_constantRows`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/24-matchedPoly_constantRows.md#frag-55827ce2) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`exists_stdClassSum_eq_of_exchange`](22-exists_stdClassSum_eq_of_exchange.md#frag-64fc6e66)
-- [`exists_mul_stdClassSum_eq_carrierForm`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/08-exists_mul_stdClassSum_eq_carrierForm.md#frag-71767cbb) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`matchedPoly_smul`](07-matchedPoly_smul.md#frag-72ee9913)
-- [`exists_stackedDetProd_eq_sum_unitary`](17-exists_stackedDetProd_eq_sum_unitary.md#frag-78943e38)
-- [`exists_stdClassSum_eq_mul_integral_modKernel`](23-exists_stdClassSum_eq_mul_integral_modKernel.md#frag-7c0599da)
 - [`realPairWeil_matchedPoly`](11-realPairWeil_matchedPoly.md#frag-99a813a1)
+- [`exists_stackedDetProd_eq_sum_unitary`](17-exists_stackedDetProd_eq_sum_unitary.md#frag-78943e38)
+- [`exists_mul_apply_eq_apply_matchedPoly`](18-exists_mul_apply_eq_apply_matchedPoly.md#frag-5036c127)
+- [`exists_stdClassSum_eq_of_exchange`](22-exists_stdClassSum_eq_of_exchange.md#frag-fed9e059)
+- [`exists_stdClassSum_eq_mul_integral_modKernel`](23-exists_stdClassSum_eq_mul_integral_modKernel.md#frag-7c0599da)
+- [`exists_mul_stdClassSum_eq_integral_modKernel`](24-exists_mul_stdClassSum_eq_integral_modKernel.md#frag-69db6b27)
+- [`matchedPoly_of_isEmpty`](27-matchedPoly_of_isEmpty.md#frag-2b8fc0a2)
 - [`integral_modKernel_matchedPoly_of_isEmpty`](29-integral_modKernel_matchedPoly_of_isEmpty.md#frag-d108d6e3)
+- [`exists_mul_stdClassSum_eq_carrierForm`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/08-exists_mul_stdClassSum_eq_carrierForm.md#frag-71767cbb) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`matchedPoly_constantRows`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/24-matchedPoly_constantRows.md#frag-55827ce2) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-9ade5a38"></a>
 ## 1 · `matchedPoly` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a74fb4e95060 noted=a74fb4e95060 -->

@@ -46,7 +46,7 @@ content_hash: cc742b27ac45
 ## 1 · `exists_inl_inl_eq_of_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3ed3ea8ca8ec noted=3ed3ea8ca8ec -->

@@ -51,9 +51,9 @@ content_hash: 9b28778f5659
 - [`CriticalPair.ratio_lowerPoint`](20-CriticalPair.ratio_lowerPoint.md#frag-d72cd528)
 
 **Used by:**
+- [`exists_isTwistMeasure_of_z_eq_one`](../../../Congruences/Selmer/ClassSums.lean/10-exists_isTwistMeasure_of_z_eq_one.md#frag-c77f17dc) · `src/New/Congruences/Selmer/ClassSums.lean`
 - [`CriticalPair.lValueProd_mul_inv_eq`](../../../Determinant/Chain/Moduli.lean/05-CriticalPair.lValueProd_mul_inv_eq.md#frag-3c1f53e7) · `src/New/Determinant/Chain/Moduli.lean`
 - [`heckeValueProd_eq_mul_prod_ratio_sq`](../TwistedValueHeights.lean/23-heckeValueProd_eq_mul_prod_ratio_sq.md#frag-a85b0220) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`exists_isTwistMeasure_of_z_eq_one`](../../../Congruences/Selmer/ClassSums.lean/10-exists_isTwistMeasure_of_z_eq_one.md#frag-c77f17dc) · `src/New/Congruences/Selmer/ClassSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-e071c5c4"></a>

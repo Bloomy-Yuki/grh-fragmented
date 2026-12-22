@@ -52,9 +52,9 @@ content_hash: c6975f97d447
 - [`idelesPowAt_one`](04-idelesPowAt_one-and-2-more.md#frag-0876cab7)
 
 **Used by:**
-- [`IsLargeLevel.SplitPlaces.snd_eq_zero_of_snd_generators_eq_zero`](../../GreenbergWiles/SplitPrimeReciprocity.lean/24-IsLargeLevel.SplitPlaces.snd_eq_zero_of_snd_generators_eq_ze.md#frag-430bd8ae) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`subgroupOf_comap_idelesPowAt_le_range_powMonoidHom`](24-subgroupOf_comap_idelesPowAt_le_range_powMonoidHom.md#frag-4f91f1da)
 - [`finite_cocycles_unramified_outside`](../../GreenbergWiles/SelmerLevels.lean/08-finite_cocycles_unramified_outside.md#frag-cc5cbe23) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`IsLargeLevel.SplitPlaces.snd_eq_zero_of_snd_generators_eq_zero`](../../GreenbergWiles/SplitPrimeReciprocity.lean/24-IsLargeLevel.SplitPlaces.snd_eq_zero_of_snd_generators_eq_ze.md#frag-430bd8ae) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 <!-- /frag:links -->
 
 <a id="frag-073c79a4"></a>

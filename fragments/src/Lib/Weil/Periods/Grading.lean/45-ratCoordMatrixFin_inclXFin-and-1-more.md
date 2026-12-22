@@ -49,11 +49,11 @@ content_hash: 0dccdc916661
 - [`ratCoordMatrix_inr`](42-ratCoordMatrix_inr.md#frag-f97ddbeb)
 
 **Used by:**
-- [`inclXFin_scalarFin_map_evalAt`](../../../../New/UpperBound/Seesaw/Sandwich.lean/06-inclXFin_scalarFin_map_evalAt.md#frag-44b7b818) · `src/New/UpperBound/Seesaw/Sandwich.lean`
+- [`inclX_mk_one_snd`](../Equivariant.lean/06-inclX_mk_one_snd.md#frag-f9d33aed) · `src/Lib/Weil/Periods/Equivariant.lean`
 - [`exists_inclXFin_eq_of_mulVec_eq`](../PointLattice.lean/19-exists_inclXFin_eq_of_mulVec_eq.md#frag-4ec5446d) · `src/Lib/Weil/Periods/PointLattice.lean`
 - [`Grading.exists_inclXFin_sub_one_eq`](../../../../New/UpperBound/Seesaw/GluedLevel.lean/02-Grading.exists_inclXFin_sub_one_eq.md#frag-571413ea) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
 - [`inclXFin_scalarFin_mulVec`](../../../../New/UpperBound/Seesaw/Sandwich.lean/04-inclXFin_scalarFin_mulVec.md#frag-ed0960fd) · `src/New/UpperBound/Seesaw/Sandwich.lean`
-- [`inclX_mk_one_snd`](../Equivariant.lean/06-inclX_mk_one_snd.md#frag-f9d33aed) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`inclXFin_scalarFin_map_evalAt`](../../../../New/UpperBound/Seesaw/Sandwich.lean/06-inclXFin_scalarFin_map_evalAt.md#frag-44b7b818) · `src/New/UpperBound/Seesaw/Sandwich.lean`
 - [`sourceFn_classSection`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/14-sourceFn_classSection.md#frag-0924589c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`exists_eq_unipotent_mul_inclX`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-b0640bf7) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`finEval_arrowProduct_equivariant`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/51-finEval_arrowProduct_equivariant.md#frag-ecccfaf8) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`

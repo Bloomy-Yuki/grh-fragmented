@@ -42,9 +42,9 @@ content_hash: 500057e032c8
 - [`IsAppellHumbert.thetaShift_add_eq_smul_of_mem`](../AppellHumbertData.lean/27-IsAppellHumbert.thetaShift_add_eq_smul_of_mem.md#frag-70b8a521) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
-- [`IsAppellHumbert.exists_injective_to_dual_quotient`](15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-041e1f4d)
-- [`pairingMean_neg`](13-pairingMean_neg.md#frag-7174c8d3)
 - [`differentiable_pairingMean`](12-differentiable_pairingMean.md#frag-b464faa2)
+- [`pairingMean_neg`](13-pairingMean_neg.md#frag-7174c8d3)
+- [`IsAppellHumbert.exists_injective_to_dual_quotient`](15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-041e1f4d)
 <!-- /frag:links -->
 
 <a id="frag-769f0a7e"></a>

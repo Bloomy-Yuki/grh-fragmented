@@ -46,7 +46,7 @@ content_hash: 0055a7f30b14
 ## 1 · `norm_le_two_mul_re_add_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e270e7113a0d noted=e270e7113a0d -->

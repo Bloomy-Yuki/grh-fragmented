@@ -43,18 +43,18 @@ content_hash: c2e8133f34be
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`instance (y : n → 𝔸f E) : IsSchwartzBruhat S (schrodingerAc…`](25-instance-y-n-Af-E-IsSchwartzBruhat-S-schrodingerAc.md#frag-03a7ac8e)
 - [`schrodingerAct_schrodingerAct`](20-schrodingerAct_schrodingerAct.md#frag-088505a4)
-- [`schrodingerAct_star_idem_smul`](24-schrodingerAct_star_idem_smul.md#frag-4eaae9b0)
 - [`semichar_smul_schrodingerAct`](21-semichar_smul_schrodingerAct.md#frag-c03068f8)
 - [`schrodingerAct_idem`](23-schrodingerAct_idem.md#frag-d6f1777f)
+- [`schrodingerAct_star_idem_smul`](24-schrodingerAct_star_idem_smul.md#frag-4eaae9b0)
+- [`instance (y : n → 𝔸f E) : IsSchwartzBruhat S (schrodingerAc…`](25-instance-y-n-Af-E-IsSchwartzBruhat-S-schrodingerAc.md#frag-03a7ac8e)
 <!-- /frag:links -->
 
 <a id="frag-69e012ee"></a>
 ## 1 · `schrodingerAct_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f1bd4ca6622f noted=f1bd4ca6622f -->

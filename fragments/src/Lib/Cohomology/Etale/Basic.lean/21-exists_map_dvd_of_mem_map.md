@@ -38,9 +38,9 @@ content_hash: d6d6ea873690
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../../ProperBaseChange/Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-69d0c1ad) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`absIntegrallyClosedSubrings.exists_mem_extendedIdeal_dvd`](../../ProperBaseChange/SubringSplitting.lean/08-absIntegrallyClosedSubrings.exists_mem_extendedIdeal_dvd.md#frag-71ee1d89) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
 - [`New.Variety.absIntegrallyClosedSubrings.exists_cocone_iSup`](../../ProperBaseChange/Theorem.lean/02-New.Variety.absIntegrallyClosedSubrings.exists_cocone_iSup.md#frag-78ac465f) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../../ProperBaseChange/Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-69d0c1ad) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-62f2b1a4"></a>

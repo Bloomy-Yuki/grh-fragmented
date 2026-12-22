@@ -44,16 +44,16 @@ content_hash: f6fb4e2c6344
 - [`isTameAtLevel_one`](../../../GaloisRep/Hilbert90/TameActions.lean/06-isTameAtLevel_one.md#frag-19bc8134) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
 
 **Used by:**
-- [`witt_Ô`](23-witt_O.md#frag-26a10570)
 - [`New.exists_orthonormal_Ô`](16-New.exists_orthonormal_O.md#frag-d420cc04)
 - [`New.exists_unit_star_mul_self_eq`](17-New.exists_unit_star_mul_self_eq.md#frag-d94b3716)
+- [`witt_Ô`](23-witt_O.md#frag-26a10570)
 <!-- /frag:links -->
 
 <a id="frag-534ab56d"></a>
 ## 1 · `exists_orthonormal_frame_Ô` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d65623f6705a noted=d65623f6705a -->

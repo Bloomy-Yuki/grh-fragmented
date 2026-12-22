@@ -45,29 +45,29 @@ content_hash: e0bcb7ff4204
 - [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
+- [`AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt`](../../IntegralModel/BallImmersion.lean/05-AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt.md#frag-a8bfb8ce) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`ModuliPoint.exists_finite_analyticFamily_isLevelIso`](../../IntegralModel/BallImmersion.lean/06-ModuliPoint.exists_finite_analyticFamily_isLevelIso.md#frag-c702bd2a) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`UniversalFamily.isHolomorphicImmersionAt_datumPoint`](../../IntegralModel/BallImmersion.lean/07-UniversalFamily.isHolomorphicImmersionAt_datumPoint.md#frag-14420723) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`holomorphicAt_point`](../../IntegralModel/BallImmersion.lean/08-holomorphicAt_point.md#frag-48855b44) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`Variety.UniversalFamily`](../../IntegralModel/UniversalFamily.lean/11-Variety.UniversalFamily.md#frag-c3a3f954) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`FamilyParameter`](../../ThetaModuli/UniversalFamily.lean/07-FamilyParameter-and-2-more.md#frag-d6fa3177) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`holomorphicAt_complexPoint`](../../ThetaModuli/UniversalFamily.lean/18-holomorphicAt_complexPoint.md#frag-b5c1d358) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`holomorphicAt_uniformisation`](../../ThetaModuli/UniversalFamily.lean/19-holomorphicAt_uniformisation.md#frag-c9801a45) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 - [`IsGenericParameter`](../../ThetaModuli/UniversalFamily.lean/21-IsGenericParameter.md#frag-5854b76d) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 - [`AnalyticFamily.exists_analytic_thetaCoord`](05-AnalyticFamily.exists_analytic_thetaCoord.md#frag-5a4affa1)
 - [`exists_analyticFamily_positiveBall`](17-exists_analyticFamily_positiveBall.md#frag-5c47dbf0)
 - [`AnalyticFamily.ballPoint`](20-AnalyticFamily.ballPoint.md#frag-6fce54f3)
-- [`IsBallFamily`](26-IsBallFamily.md#frag-7099d777)
-- [`AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt`](../../IntegralModel/BallImmersion.lean/05-AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt.md#frag-a8bfb8ce) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
-- [`exists_isBallFamily`](27-exists_isBallFamily.md#frag-aafdbc0d)
-- [`holomorphicAt_complexPoint`](../../ThetaModuli/UniversalFamily.lean/18-holomorphicAt_complexPoint.md#frag-b5c1d358) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`Variety.UniversalFamily`](../../IntegralModel/UniversalFamily.lean/11-Variety.UniversalFamily.md#frag-c3a3f954) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`ModuliPoint.exists_finite_analyticFamily_isLevelIso`](../../IntegralModel/BallImmersion.lean/06-ModuliPoint.exists_finite_analyticFamily_isLevelIso.md#frag-c702bd2a) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
-- [`holomorphicAt_uniformisation`](../../ThetaModuli/UniversalFamily.lean/19-holomorphicAt_uniformisation.md#frag-c9801a45) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`FamilyParameter`](../../ThetaModuli/UniversalFamily.lean/07-FamilyParameter-and-2-more.md#frag-d6fa3177) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 - [`AnalyticFamily.heckeTranslate`](21-AnalyticFamily.heckeTranslate.md#frag-fef8af8c)
 - [`AnalyticFamily.exists_ballPoint_eq`](22-AnalyticFamily.exists_ballPoint_eq.md#frag-ff32bde9)
+- [`IsBallFamily`](26-IsBallFamily.md#frag-7099d777)
+- [`exists_isBallFamily`](27-exists_isBallFamily.md#frag-aafdbc0d)
 <!-- /frag:links -->
 
 <a id="frag-65703540"></a>
 ## 1 · `AnalyticFamily` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=812068a75630 noted=812068a75630 -->

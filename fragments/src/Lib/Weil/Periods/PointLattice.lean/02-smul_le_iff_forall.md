@@ -40,20 +40,20 @@ content_hash: 09b8cebaf157
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`star_smul_latticePlus_le`, `formFin_star_smul_mem`, `star_smul_latticePlus_le_latticeMinus`](18-formFin_star_smul_mem-and-2-more.md#frag-2781a239)
-- [`LatticeSplitsAt.idem_smul_sub_stringProj_mem`](../../../../New/UpperBound/Seesaw/Sandwich.lean/05-LatticeSplitsAt.idem_smul_sub_stringProj_mem.md#frag-2a65e80f) · `src/New/UpperBound/Seesaw/Sandwich.lean`
-- [`latticeSplitsAt_of_generates`](../../../../New/UpperBound/Seesaw/Sandwich.lean/09-latticeSplitsAt_of_generates.md#frag-60b87b7e) · `src/New/UpperBound/Seesaw/Sandwich.lean`
 - [`finite_image_latticeMinus`](../LatticeBounds.lean/08-finite_image_latticeMinus.md#frag-71587301) · `src/Lib/Weil/Periods/LatticeBounds.lean`
-- [`smul_latticeMinus_le_of_map_latticePlus`](../../../../New/UpperBound/Seesaw/Sandwich.lean/08-smul_latticeMinus_le_of_map_latticePlus.md#frag-9824429f) · `src/New/UpperBound/Seesaw/Sandwich.lean`
-- [`SpansLattice.hasLatticeBounds_or_latticeSplitsAt`](../../../../New/UpperBound/Seesaw/Sandwich.lean/10-SpansLattice.hasLatticeBounds_or_latticeSplitsAt.md#frag-aacfbdcf) · `src/New/UpperBound/Seesaw/Sandwich.lean`
 - [`HasLatticeBounds.latticeMinus_componentOn`](../LatticeBounds.lean/09-HasLatticeBounds.latticeMinus_componentOn.md#frag-d4114244) · `src/Lib/Weil/Periods/LatticeBounds.lean`
+- [`formFin_star_smul_mem`, `star_smul_latticePlus_le`, `star_smul_latticePlus_le_latticeMinus`](18-formFin_star_smul_mem-and-2-more.md#frag-87fc43cb)
+- [`LatticeSplitsAt.idem_smul_sub_stringProj_mem`](../../../../New/UpperBound/Seesaw/Sandwich.lean/05-LatticeSplitsAt.idem_smul_sub_stringProj_mem.md#frag-2a65e80f) · `src/New/UpperBound/Seesaw/Sandwich.lean`
+- [`smul_latticeMinus_le_of_map_latticePlus`](../../../../New/UpperBound/Seesaw/Sandwich.lean/08-smul_latticeMinus_le_of_map_latticePlus.md#frag-9824429f) · `src/New/UpperBound/Seesaw/Sandwich.lean`
+- [`latticeSplitsAt_of_generates`](../../../../New/UpperBound/Seesaw/Sandwich.lean/09-latticeSplitsAt_of_generates.md#frag-60b87b7e) · `src/New/UpperBound/Seesaw/Sandwich.lean`
+- [`SpansLattice.hasLatticeBounds_or_latticeSplitsAt`](../../../../New/UpperBound/Seesaw/Sandwich.lean/10-SpansLattice.hasLatticeBounds_or_latticeSplitsAt.md#frag-aacfbdcf) · `src/New/UpperBound/Seesaw/Sandwich.lean`
 <!-- /frag:links -->
 
 <a id="frag-101b9c9b"></a>
 ## 1 · `smul_le_iff_forall` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ab556bd117c7 noted=ab556bd117c7 -->

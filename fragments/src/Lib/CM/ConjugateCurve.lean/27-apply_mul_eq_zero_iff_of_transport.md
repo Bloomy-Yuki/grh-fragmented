@@ -50,7 +50,7 @@ content_hash: 0ace139b2b57
 ## 1 · `apply_mul_eq_zero_iff_of_transport` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b79f133affd4 noted=b79f133affd4 -->

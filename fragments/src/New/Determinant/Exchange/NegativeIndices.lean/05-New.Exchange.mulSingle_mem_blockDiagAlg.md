@@ -44,15 +44,15 @@ content_hash: 423eaa627e4c
 - [`mem_maxCompactU`](../../../../Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/06-mem_maxCompactU.md#frag-2357a903) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 
 **Used by:**
-- [`New.Exchange.realPairWeil_mulSingle_mem_map_homogeneousSubmodule`](10-New.Exchange.realPairWeil_mulSingle_mem_map_homogeneousSubmo.md#frag-b188cd2b)
 - [`New.Exchange.realPairWeil_rotation_polyVector`](06-New.Exchange.realPairWeil_rotation_polyVector.md#frag-d2031036)
+- [`New.Exchange.realPairWeil_mulSingle_mem_map_homogeneousSubmodule`](10-New.Exchange.realPairWeil_mulSingle_mem_map_homogeneousSubmo.md#frag-b188cd2b)
 <!-- /frag:links -->
 
 <a id="frag-5388dd4f"></a>
 ## 1 · `New.Exchange.mulSingle_mem_blockDiagAlg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=734fd61bc9e2 noted=734fd61bc9e2 -->

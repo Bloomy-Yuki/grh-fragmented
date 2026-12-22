@@ -41,8 +41,8 @@ content_hash: 94624352d395
 - [`smodEq_span_pow_iff_dvd`](../../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-db4877f8) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`mu_dvd_of_theta_frobEnd`](57-mu_dvd_of_theta_frobEnd.md#frag-1115a66d)
 - [`OFlat.isHausdorff_and_shiftDiff_surjective`](55-OFlat.isHausdorff_and_shiftDiff_surjective.md#frag-9c539a42)
+- [`mu_dvd_of_theta_frobEnd`](57-mu_dvd_of_theta_frobEnd.md#frag-1115a66d)
 <!-- /frag:links -->
 
 <a id="frag-993727b5"></a>

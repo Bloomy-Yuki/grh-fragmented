@@ -40,8 +40,8 @@ content_hash: 49aa6e811c9a
 - [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 
 **Used by:**
-- [`IsMatch.isEigenDirection_of_polarisation`](24-IsMatch.isEigenDirection_of_polarisation.md#frag-2cea8c3e)
 - [`IsMatch.sum_cols_le_sum_rows`](06-IsMatch.sum_cols_le_sum_rows.md#frag-48ba9c4a)
+- [`IsMatch.isEigenDirection_of_polarisation`](24-IsMatch.isEigenDirection_of_polarisation.md#frag-2cea8c3e)
 - [`IsMatch.exists_isMatchedPair_of_outer`](../LocalCorrespondence.lean/10-IsMatch.exists_isMatchedPair_of_outer.md#frag-bbe7e115) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`IsMatch.isLayering`](../LocalCorrespondence.lean/13-IsMatch.isLayering.md#frag-f45b20be) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`IsMatch.isEigenDirection_of_swap_polarisation`](25-IsMatch.isEigenDirection_of_swap_polarisation.md#frag-d0b3effb)

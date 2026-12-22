@@ -43,8 +43,8 @@ content_hash: ee98bf953902
 - [`height_pos`](22-one_le_height-and-1-more.md#frag-9393128f)
 
 **Used by:**
-- [`integral_thetaIntegral_lineRadical`](../../../SiegelWeil/Tower/ConstantTerm.lean/09-integral_thetaIntegral_lineRadical.md#frag-2c900a0d) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`isRapid_of_isCocompact`](32-isRapid_of_isCocompact.md#frag-2dc7a306)
+- [`integral_thetaIntegral_lineRadical`](../../../SiegelWeil/Tower/ConstantTerm.lean/09-integral_thetaIntegral_lineRadical.md#frag-2c900a0d) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`IsTargetBounded.isAutFunction_thetaIntegral`](../../../Weil/DualPair/ThetaIntegrals.lean/19-IsTargetBounded.isAutFunction_thetaIntegral.md#frag-ac69313d) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: ee98bf953902
 ## 1 · `exists_mul_height_pow_le` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4830aabbffdf noted=4830aabbffdf -->

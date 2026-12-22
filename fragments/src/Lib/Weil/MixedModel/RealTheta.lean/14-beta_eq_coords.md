@@ -44,10 +44,10 @@ content_hash: bf2247bf6442
 - [`conjTranspose_coord`](../IsotropicSplitting.lean/25-conjTranspose_coord.md#frag-8755c397) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
+- [`isMixedLaw_comp_rho`](15-isMixedLaw_comp_rho.md#frag-babc78cf)
 - [`isContPeriodic_along_k`](../ZeroTerm.lean/02-isContPeriodic_along_k.md#frag-25512220) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`exists_zeroTerm`](../ZeroTerm.lean/03-exists_zeroTerm.md#frag-870fa522) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`zeroTerm_rho_kAdelic`, `zeroTerm_rho_iAdelic`](../ZeroTerm.lean/05-zeroTerm_apply-and-2-more.md#frag-9a5a6ea0) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`isMixedLaw_comp_rho`](15-isMixedLaw_comp_rho.md#frag-babc78cf)
 - [`hasSum_theta_slice`](../ZeroTerm.lean/25-hasSum_theta_slice.md#frag-c790fd48) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: bf2247bf6442
 ## 1 · `beta_eq_coords` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f8bb6356b611 noted=f8bb6356b611 -->

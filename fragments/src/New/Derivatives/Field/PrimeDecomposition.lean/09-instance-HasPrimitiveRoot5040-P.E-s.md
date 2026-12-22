@@ -50,7 +50,7 @@ content_hash: 326e454dd3db
 ## 1 · `instance : HasPrimitiveRoot5040 (P.E s)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9e0708b9ce0a noted=9e0708b9ce0a -->

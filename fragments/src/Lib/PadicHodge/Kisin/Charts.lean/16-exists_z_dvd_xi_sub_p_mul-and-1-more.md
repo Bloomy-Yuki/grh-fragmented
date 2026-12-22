@@ -41,12 +41,12 @@ content_hash: 0aec143c053d
 - [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`z_dvd_of_dvd_E_pow_mul`](../Bicommutant.lean/31-z_dvd_of_dvd_E_pow_mul.md#frag-3c1de275) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`eventually_exists_pow_mul_eq_add_z_mul`](../Bicommutant.lean/27-eventually_exists_pow_mul_eq_add_z_mul.md#frag-9aa8634d) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`z_dvd_of_dvd_E_pow_mul`](../Bicommutant.lean/31-z_dvd_of_dvd_E_pow_mul.md#frag-3c1de275) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`seriesMap_injective`](17-seriesMap_injective.md#frag-e2fb8767)
 - [`exists_adicBasis_coord_eq_self`](28-exists_adicBasis_coord_eq_self.md#frag-2d5cc960)
 - [`exists_spanning_matrix`](../PeriodMatrixBasis.lean/22-exists_spanning_matrix.md#frag-5ef36447) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`exists_basis`](../PeriodMatrixBasis.lean/26-exists_basis.md#frag-e0b8e96f) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`seriesMap_injective`](17-seriesMap_injective.md#frag-e2fb8767)
 <!-- /frag:links -->
 
 <a id="frag-e2a710f5"></a>

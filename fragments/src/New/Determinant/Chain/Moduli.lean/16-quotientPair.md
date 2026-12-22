@@ -48,22 +48,22 @@ content_hash: 66f7ac1502f7
 - [`nat_le_of_hasLogBound`, `le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) · `src/New/Reduction/Data/Magnitudes.lean`
 
 **Used by:**
-- [`isRamifiedRatio_quotientRatio`](20-isRamifiedRatio_quotientRatio.md#frag-027812b1)
-- [`exists_triangleLift_triangleReversedLift_comm`](../ChainNorms.lean/11-exists_triangleLift_triangleReversedLift_comm.md#frag-16ac2058) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`exists_triangleLift_triangleTransposedLift_comm`](../ChainNorms.lean/08-exists_triangleLift_triangleTransposedLift_comm.md#frag-24db30af) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`quotientPair_character`, `isRamified_quotientPair`](17-quotientPair_character-and-1-more.md#frag-4e371e47)
-- [`exists_squareLaw_triangleTransposedLift`](../ChainNorms.lean/07-exists_squareLaw_triangleTransposedLift.md#frag-7b131f6b) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`gridChar_mul_leftPairChar`](../ChainNorms.lean/06-gridChar_mul_leftPairChar.md#frag-bd775584) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`exists_squareLaw_triangleReversedLift`](../ChainNorms.lean/09-exists_squareLaw_triangleReversedLift.md#frag-dcca0a6d) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`card_gridIndex_le_quotientPair_negWeight`](../ChainNorms.lean/05-card_gridIndex_le_quotientPair_negWeight.md#frag-ef23e517) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`gridChar_mul_leftPairChar`](../ChainNorms.lean/06-gridChar_mul_leftPairChar.md#frag-bd775584) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_squareLaw_triangleTransposedLift`](../ChainNorms.lean/07-exists_squareLaw_triangleTransposedLift.md#frag-7b131f6b) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_triangleLift_triangleTransposedLift_comm`](../ChainNorms.lean/08-exists_triangleLift_triangleTransposedLift_comm.md#frag-24db30af) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_squareLaw_triangleReversedLift`](../ChainNorms.lean/09-exists_squareLaw_triangleReversedLift.md#frag-dcca0a6d) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_triangleLift_triangleReversedLift_comm`](../ChainNorms.lean/11-exists_triangleLift_triangleReversedLift_comm.md#frag-16ac2058) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`quotientPair_character`, `isRamified_quotientPair`](17-quotientPair_character-and-1-more.md#frag-4e371e47)
 - [`quotientRatio_add_eq_lRatioProd`](19-quotientRatio_add_eq_lRatioProd.md#frag-f7a943c5)
+- [`isRamifiedRatio_quotientRatio`](20-isRamifiedRatio_quotientRatio.md#frag-027812b1)
 <!-- /frag:links -->
 
 <a id="frag-432aade4"></a>
 ## 1 · `quotientPair` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=51e3db1bcb3d noted=51e3db1bcb3d -->

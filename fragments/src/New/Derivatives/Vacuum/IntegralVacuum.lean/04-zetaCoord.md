@@ -43,11 +43,11 @@ content_hash: 3e600f69d6d8
 - [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`exists_rational_translate_eq`](29-exists_rational_translate_eq.md#frag-3a3ea6a5)
-- [`exists_isThetaProduct`](09-exists_isThetaProduct.md#frag-4a38a739)
+- [`zetaCoord_smul`](05-zetaCoord_smul.md#frag-9f81ee92)
 - [`zetaCoordThetaTranslate`](06-zetaCoordThetaTranslate-and-1-more.md#frag-5c971887)
 - [`IsThetaProduct.theta_eq_one`](08-IsThetaProduct.theta_eq_one.md#frag-803b9e46)
-- [`zetaCoord_smul`](05-zetaCoord_smul.md#frag-9f81ee92)
+- [`exists_isThetaProduct`](09-exists_isThetaProduct.md#frag-4a38a739)
+- [`exists_rational_translate_eq`](29-exists_rational_translate_eq.md#frag-3a3ea6a5)
 - [`exists_isJetConjugate_translates`](31-exists_isJetConjugate_translates.md#frag-c015c68a)
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 3e600f69d6d8
 ## 1 · `zetaCoord` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=847d77538e75 noted=847d77538e75 -->

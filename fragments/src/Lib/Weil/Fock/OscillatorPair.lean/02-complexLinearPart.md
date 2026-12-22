@@ -40,15 +40,15 @@ content_hash: 28f7577df1ed
 
 **Used by:**
 - [`linSubst_variableMinor`](../../../SiegelWeil/Reproduction.lean/02-linSubst_variableMinor.md#frag-041735eb) · `src/Lib/SiegelWeil/Reproduction.lean`
-- [`fockInner_detTwist_pos`](19-fockInner_detTwist_pos.md#frag-138cce75)
-- [`fockMatrixCoeff_X_mul`](09-fockMatrixCoeff_X_mul.md#frag-1f8130e7)
-- [`complexLinearPart_apply`](03-complexLinearPart_apply.md#frag-35575b69)
-- [`polyMatrixCoeff_paddedMinorProd`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/09-polyMatrixCoeff_paddedMinorProd.md#frag-48d94ccc) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`instance : Invertible (complexLinearPart u)`](06-instance-Invertible-complexLinearPart-u.md#frag-4d1830f7)
-- [`fockMatrixCoeff_eq_fockInner`](11-fockMatrixCoeff_eq_fockInner.md#frag-581ee201)
 - [`polyMatrixCoeff_eq_holMinorsPi_mul_conj`](../../../SiegelWeil/Reproduction.lean/04-polyMatrixCoeff_eq_holMinorsPi_mul_conj.md#frag-8a0bdd3d) · `src/Lib/SiegelWeil/Reproduction.lean`
-- [`det_complexLinearPart`](04-det_complexLinearPart.md#frag-8a9b355f)
+- [`complexLinearPart_apply`](03-complexLinearPart_apply.md#frag-35575b69)
+- [`det_complexLinearPart`](04-det_complexLinearPart.md#frag-c7870eca)
+- [`instance : Invertible (complexLinearPart u)`](06-instance-Invertible-complexLinearPart-u.md#frag-4d1830f7)
 - [`fockMatrixCoeff_pderiv`](08-fockMatrixCoeff_pderiv.md#frag-af4283c2)
+- [`fockMatrixCoeff_X_mul`](09-fockMatrixCoeff_X_mul.md#frag-1f8130e7)
+- [`fockMatrixCoeff_eq_fockInner`](11-fockMatrixCoeff_eq_fockInner.md#frag-581ee201)
+- [`fockInner_detTwist_pos`](19-fockInner_detTwist_pos.md#frag-138cce75)
+- [`polyMatrixCoeff_paddedMinorProd`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/09-polyMatrixCoeff_paddedMinorProd.md#frag-48d94ccc) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`fockInner_realPairWeil_variableMinor_pow_eq_self`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/10-fockInner_realPairWeil_variableMinor_pow_eq_self.md#frag-d7321fcc) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
@@ -56,7 +56,7 @@ content_hash: 28f7577df1ed
 ## 1 · `complexLinearPart` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8395751a17e2 noted=8395751a17e2 -->

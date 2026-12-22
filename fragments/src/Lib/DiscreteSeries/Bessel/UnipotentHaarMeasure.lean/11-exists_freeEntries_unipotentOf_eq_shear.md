@@ -46,8 +46,8 @@ content_hash: 209ce89d52ad
 - [`skewOfReal`](../../../General/LinearAlgebra/HermitianMatrices.lean/16-skewOfReal.md#frag-01255770) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`measurePreserving_freeEntries_besselHaar₀`](13-measurePreserving_freeEntries_besselHaar0.md#frag-3bf69c0c)
 - [`injective_freeEntries_besselU0`](12-injective_freeEntries_besselU0.md#frag-bccb1f66)
+- [`measurePreserving_freeEntries_besselHaar₀`](13-measurePreserving_freeEntries_besselHaar0.md#frag-3bf69c0c)
 <!-- /frag:links -->
 
 <a id="frag-bd7ea5f4"></a>

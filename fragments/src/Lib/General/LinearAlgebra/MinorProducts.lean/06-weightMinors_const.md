@@ -49,7 +49,7 @@ content_hash: efaa5487b954
 ## 1 · `weightMinors_const` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cab107630c14 noted=cab107630c14 -->

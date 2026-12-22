@@ -38,12 +38,12 @@ content_hash: 697b1c5ff74d
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`_root_.CategoryTheory.Functor.mulPairing`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-3711217f) · `src/Lib/Cohomology/Hodge/Site.lean`
-- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_true`](../../../PadicComparison/HodgeTate/Map.lean/24-HodgeTatePair.cup_comp_tensorContractionCocycle_-_true.md#frag-68602604) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`hasLineFormula_of_isTodaCancellation`](../../ProjectiveLine/TiltedLineFormula.lean/20-hasLineFormula_of_isTodaCancellation.md#frag-702d7822) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_false`](../../../PadicComparison/HodgeTate/Map.lean/25-HodgeTatePair.cup_comp_tensorContractionCocycle_-_false.md#frag-8603ae28) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`HodgeTatePair.tensorContractionCocycle`](../../../PadicComparison/HodgeTate/Map.lean/23-HodgeTatePair.tensorContractionCocycle.md#frag-89fdd9f5) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`abTensor_hom_ext`](05-abTensor_hom_ext.md#frag-babb4b55)
+- [`_root_.CategoryTheory.Functor.mulPairing`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-3711217f) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`hasLineFormula_of_isTodaCancellation`](../../ProjectiveLine/TiltedLineFormula.lean/20-hasLineFormula_of_isTodaCancellation.md#frag-702d7822) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`HodgeTatePair.tensorContractionCocycle`](../../../PadicComparison/HodgeTate/Map.lean/23-HodgeTatePair.tensorContractionCocycle.md#frag-89fdd9f5) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_true`](../../../PadicComparison/HodgeTate/Map.lean/24-HodgeTatePair.cup_comp_tensorContractionCocycle_-_true.md#frag-68602604) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_false`](../../../PadicComparison/HodgeTate/Map.lean/25-HodgeTatePair.cup_comp_tensorContractionCocycle_-_false.md#frag-8603ae28) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`HodgeTatePair.tensorContractionCocycle_comp_wedgePairing`](../../../PadicComparison/HodgeTate/Map.lean/26-HodgeTatePair.tensorContractionCocycle_comp_wedgePairing.md#frag-d9258207) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 697b1c5ff74d
 ## 1 · `addCommGrp_tensor_hom_ext` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=df7abb79c92b noted=df7abb79c92b -->

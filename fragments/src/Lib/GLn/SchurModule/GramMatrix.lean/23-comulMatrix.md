@@ -41,19 +41,19 @@ content_hash: e336a0e04bff
 
 **Used by:**
 - [`comulMatrix_mulVec_weylEval`](24-comulMatrix_mulVec_weylEval.md#frag-034844e8)
+- [`vecMul_comulMatrix_eq_iff`](25-vecMul_comulMatrix_eq_iff.md#frag-e085fb62)
+- [`comulMatrix_isometry`](26-comulMatrix_isometry.md#frag-a7a1dd0a)
+- [`comulMatrix_equivariant`](27-comulMatrix_equivariant.md#frag-d2c8a72c)
 - [`comulMatrix_isometry_and_equivariant`](28-comulMatrix_isometry_and_equivariant.md#frag-803f4f6b)
 - [`hasLeftInv_comulMatrix`](29-hasLeftInv_comulMatrix.md#frag-9504783a)
-- [`comulMatrix_isometry`](26-comulMatrix_isometry.md#frag-a7a1dd0a)
 - [`_root_.New.weylNormSq_le_mul_of_toPoly_eq`](30-_root_.New.weylNormSq_le_mul_of_toPoly_eq.md#frag-c5ecf3c0)
-- [`vecMul_comulMatrix_eq_iff`](25-vecMul_comulMatrix_eq_iff.md#frag-c97aebed)
-- [`comulMatrix_equivariant`](27-comulMatrix_equivariant.md#frag-d2c8a72c)
 <!-- /frag:links -->
 
 <a id="frag-b337b370"></a>
 ## 1 · `comulMatrix` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7ef8164c71b5 noted=7ef8164c71b5 -->

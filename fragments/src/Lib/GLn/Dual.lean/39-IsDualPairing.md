@@ -47,17 +47,17 @@ content_hash: 3130772dae85
 - [`weylNormSq`](../SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 
 **Used by:**
+- [`IsDualPairing.ofAlgForm_apply`](40-IsDualPairing.ofAlgForm_apply.md#frag-e1021022)
+- [`exists_isDualPairing_of_isHCParam`](41-exists_isDualPairing_of_isHCParam.md#frag-c73ab962)
 - [`norm_dotProduct_mulVec_le_of_isDualPairing`](../../../New/Determinant/AuxiliaryForms/LastPath.lean/06-norm_dotProduct_mulVec_le_of_isDualPairing.md#frag-53286b29) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`isDualPairing_dualPairing`](../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/14-isDualPairing_dualPairing.md#frag-856d8fb8) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`exists_isDualPairing_of_isHCParam`](41-exists_isDualPairing_of_isHCParam.md#frag-c73ab962)
-- [`IsDualPairing.ofAlgForm_apply`](40-IsDualPairing.ofAlgForm_apply.md#frag-e1021022)
 <!-- /frag:links -->
 
 <a id="frag-0b349f83"></a>
 ## 1 · `IsDualPairing` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d988be94b32 noted=2d988be94b32 -->

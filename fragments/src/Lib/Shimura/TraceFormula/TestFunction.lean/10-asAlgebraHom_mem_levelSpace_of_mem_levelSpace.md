@@ -50,7 +50,7 @@ content_hash: 5fb6d081cfd2
 ## 1 · `asAlgebraHom_mem_levelSpace_of_mem_levelSpace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=47914f6b8cda noted=47914f6b8cda -->

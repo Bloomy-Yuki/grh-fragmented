@@ -47,7 +47,7 @@ content_hash: 985628ad4146
 ## 1 · `IsBlockRule.neg_signs` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=343d44805378 noted=343d44805378 -->

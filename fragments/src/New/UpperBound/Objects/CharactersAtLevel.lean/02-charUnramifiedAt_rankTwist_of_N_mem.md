@@ -56,7 +56,7 @@ content_hash: ff55c282fcd9
 ## 1 · `charUnramifiedAt_rankTwist_of_N_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f60a31cbe026 noted=f60a31cbe026 -->

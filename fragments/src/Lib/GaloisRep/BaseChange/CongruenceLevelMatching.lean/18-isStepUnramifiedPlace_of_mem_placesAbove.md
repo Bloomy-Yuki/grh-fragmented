@@ -52,7 +52,7 @@ content_hash: 1983d24e1012
 ## 1 · `isStepUnramifiedPlace_of_mem_placesAbove` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=12cca40345d9 noted=12cca40345d9 -->

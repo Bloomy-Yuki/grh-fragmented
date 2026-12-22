@@ -42,10 +42,10 @@ content_hash: bdd19c3216fa
 - [`dotProduct_positiveGram_mulVec_eq_sum_add`](21-dotProduct_positiveGram_mulVec_eq_sum_add-and-1-more.md#frag-3213713e)
 
 **Used by:**
+- [`eq_zero_of_linkSource_or_linkTarget_eq_zero`](25-eq_zero_of_linkSource_or_linkTarget_eq_zero.md#frag-bb4a5586)
+- [`_root_.New.mem_link_iff_orthogonal`](47-_root_.New.mem_link_iff_orthogonal.md#frag-9e0f8354)
 - [`termDisc_eq_zero_iff_exists`](52-termDisc_eq_zero_iff_exists.md#frag-81b2ed6f)
 - [`form_self_eq_zero_iff_mem_commonIsotropic`](../TermStructure.lean/17-form_self_eq_zero_iff_mem_commonIsotropic.md#frag-8c8335c3) · `src/New/Spanning/Unfolding/TermStructure.lean`
-- [`_root_.New.mem_link_iff_orthogonal`](47-_root_.New.mem_link_iff_orthogonal.md#frag-9e0f8354)
-- [`eq_zero_of_linkSource_or_linkTarget_eq_zero`](25-eq_zero_of_linkSource_or_linkTarget_eq_zero.md#frag-bb4a5586)
 <!-- /frag:links -->
 
 <a id="frag-93b89a06"></a>

@@ -39,15 +39,15 @@ content_hash: 5e65e533eb50
 - [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
-- [`mapDomain_mem_universalLevelAlgebra`](04-mapDomain_mem_universalLevelAlgebra.md#frag-4c3df712)
 - [`exists_heckeAlgebra_inner_eq_inner_translate`](../EqualMultiplicities.lean/03-exists_heckeAlgebra_inner_eq_inner_translate.md#frag-702ca601) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`mapDomain_mem_universalLevelAlgebra`](04-mapDomain_mem_universalLevelAlgebra.md#frag-4c3df712)
 <!-- /frag:links -->
 
 <a id="frag-d644c454"></a>
 ## 1 · `mem_levelSpace_iff_forall_apply_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a154948e9efd noted=a154948e9efd -->

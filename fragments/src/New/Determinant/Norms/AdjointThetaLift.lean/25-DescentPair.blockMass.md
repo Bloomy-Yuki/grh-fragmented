@@ -39,16 +39,16 @@ content_hash: 226a1b49f180
 - [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
+- [`DescentPair.isSharp_blockDatum`](26-DescentPair.isSharp_blockDatum.md#frag-faf92d98)
 - [`DescentPair.stdLevelIndex_mul_blockMass`](28-DescentPair.stdLevelIndex_mul_blockMass.md#frag-3499bba9)
 - [`LValueData.blockMass_eq_blockMeanSquare_div`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/18-LValueData.blockMass_eq_blockMeanSquare_div.md#frag-7a8f20e4) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`DescentPair.isSharp_blockDatum`](26-DescentPair.isSharp_blockDatum.md#frag-faf92d98)
 <!-- /frag:links -->
 
 <a id="frag-18a3bed1"></a>
 ## 1 · `DescentPair.blockMass` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f43b9a10a2f9 noted=f43b9a10a2f9 -->

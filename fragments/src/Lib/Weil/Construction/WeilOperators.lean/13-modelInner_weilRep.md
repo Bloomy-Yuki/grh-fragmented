@@ -41,10 +41,10 @@ content_hash: eb24cdde44b1
 - [`weilRep`](12-weilRep.md#frag-8d8dcc3b)
 
 **Used by:**
-- [`code`](14-weilRep_heisenbergOp-and-2-more.md#frag-0c249ff5)
-- [`conj_delta_mul_weilRep_vacElem`](16-conj_delta_mul_weilRep_vacElem.md#frag-d369d9a8)
 - [`realConv_holMinorsPi_eq_zero_of_lift_eq_zero`](../../../SiegelWeil/Reproduction.lean/08-realConv_holMinorsPi_eq_zero_of_lift_eq_zero.md#frag-db9a637a) · `src/Lib/SiegelWeil/Reproduction.lean`
 - [`dataInner_omega`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-e24ea380) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [commands](14-weilRep_heisenbergOp-and-2-more.md#frag-0c249ff5)
+- [`conj_delta_mul_weilRep_vacElem`](16-conj_delta_mul_weilRep_vacElem.md#frag-d369d9a8)
 - [`fockMatrixCoeff_one_left`](../../Fock/OscillatorPair.lean/10-fockMatrixCoeff_one_left.md#frag-f377d4e1) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: eb24cdde44b1
 ## 1 · `modelInner_weilRep` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cb388a984488 noted=cb388a984488 -->

@@ -61,11 +61,11 @@ content_hash: d08d149d1acd
 - [`hasSum_petersson_rallisSeries`](../../UnramifiedSeries/RallisSeries.lean/11-hasSum_petersson_rallisSeries.md#frag-a11b8e57) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
 
 **Used by:**
-- [`eq_zero_of_triangleFirstLift_eq_zero`](../../../../New/Determinant/Chain/TriangleLifts.lean/25-eq_zero_of_triangleFirstLift_eq_zero.md#frag-486a56cc) · `src/New/Determinant/Chain/TriangleLifts.lean`
-- [`singleLift_injective`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/44-singleLift_injective.md#frag-640b8939) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`toAlgForm_formLift_ne_zero`](../../../GaloisRep/Main/ThetaLift.lean/11-toAlgForm_formLift_ne_zero.md#frag-9b20d1b1) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
-- [`exists_hasSum_rallisTerm_inner_singleLift`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/45-exists_hasSum_rallisTerm_inner_singleLift.md#frag-a06304be) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`eq_zero_of_triangleFirstLift_eq_zero`](../../../../New/Determinant/Chain/TriangleLifts.lean/25-eq_zero_of_triangleFirstLift_eq_zero.md#frag-486a56cc) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`exists_hasSum_triangleRallisTerm`](../../../../New/Determinant/Chain/TriangleLifts.lean/26-exists_hasSum_triangleRallisTerm.md#frag-dfffcffc) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`singleLift_injective`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/44-singleLift_injective.md#frag-640b8939) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`exists_hasSum_rallisTerm_inner_singleLift`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/45-exists_hasSum_rallisTerm_inner_singleLift.md#frag-a06304be) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 <!-- /frag:links -->
 
 <a id="frag-c3501498"></a>

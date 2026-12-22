@@ -49,7 +49,7 @@ content_hash: 0d445c3bdeea
 ## 1 · `mem_localIntGL_unit_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=449db88df60d noted=449db88df60d -->

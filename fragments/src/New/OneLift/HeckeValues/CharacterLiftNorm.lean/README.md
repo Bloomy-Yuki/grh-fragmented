@@ -36,7 +36,7 @@
 | 24 | [`LValueData.eulerProd_indicator_placeSign`](24-LValueData.eulerProd_indicator_placeSign.md) | lemma | 563–593 | — | — | ⬜ | *not described yet* |
 | 25 | [`LValueData.inner_trivialLift_self_eq_L`](25-LValueData.inner_trivialLift_self_eq_L.md) | lemma | 596–642 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [AdjointThetaLift.lean](../../../Determinant/Norms/AdjointThetaLift.lean/README.md)
+**Uses files:** [`src/New/Determinant/Norms/AdjointThetaLift.lean`](../../../Determinant/Norms/AdjointThetaLift.lean/README.md)
 
-**Used by files:** [FitTwists.lean](../../../Determinant/Twist/FitTwists.lean/README.md) · [CentralAction.lean](../CentralAction.lean/README.md)
+**Used by files:** [`src/New/Determinant/Twist/FitTwists.lean`](../../../Determinant/Twist/FitTwists.lean/README.md) · [`src/New/OneLift/HeckeValues/CentralAction.lean`](../CentralAction.lean/README.md)
 <!-- /frag:index -->

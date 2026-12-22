@@ -62,7 +62,9 @@ content_hash: 8f8ee9df56e7
 - [`addedDatum`](../LineCoordinates.lean/16-addedDatum.md#frag-6fea7210) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`stackedDetProdCoords`](../LineCoordinates.lean/15-stackedDetProdCoords-and-1-more.md#frag-ada1905a) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`exists_conj_modKernel_eq_mul_modKernel_neg`](../../../../Lib/Weil/DualPair/KernelLaws.lean/21-exists_conj_modKernel_eq_mul_modKernel_neg.md#frag-58a2f11f) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`classSum_mul`, `mul_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/40-classSum_comm-and-2-more.md#frag-ade54ebf) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`map_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-46f7c071) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
 - [`exists_isIntegralAndSmall_leftSideSeries`](20-exists_isIntegralAndSmall_leftSideSeries.md#frag-95532724)
@@ -174,7 +176,7 @@ TODO(agent): one line saying what this block is.
   rw [Pi.star_apply, Pi.smul_apply, smul_eq_mul, h_scalar, h_series]
   simp [h_coord, map_classSum, θ, ← Int.cast_smul_eq_zsmul ℂ H]
 ```
-<sub>`frag:ca6b3d6c` · L646–683 · uses [`exists_conj_modKernel_eq_mul_modKernel_neg`](../../../../Lib/Weil/DualPair/KernelLaws.lean/21-exists_conj_modKernel_eq_mul_modKernel_neg.md#frag-58a2f11f), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`firstFactorChar`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-5ad06eda), [`modKernelStdSpace`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-ad496f2b), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543) +16 more</sub>
+<sub>`frag:ca6b3d6c` · L646–683 · uses [`exists_conj_modKernel_eq_mul_modKernel_neg`](../../../../Lib/Weil/DualPair/KernelLaws.lean/21-exists_conj_modKernel_eq_mul_modKernel_neg.md#frag-58a2f11f), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`firstFactorChar`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-5ad06eda), [`modKernelStdSpace`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-ad496f2b), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

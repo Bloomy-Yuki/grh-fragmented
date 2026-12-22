@@ -44,10 +44,10 @@ content_hash: 41aac20d4482
 - [`diagGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`HasBoundedIncrements.shiftCoeff_aeval_mem`](37-HasBoundedIncrements.shiftCoeff_aeval_mem.md#frag-25b14b74)
-- [`shiftCoeff_aeval_swapTransvection_X`](34-shiftCoeff_aeval_swapTransvection_X.md#frag-57153b74)
-- [`polyAction_swapTransvection_X`](22-polyAction_swapTransvection_X.md#frag-708709e8)
 - [`swapTransvection_mem_rootSL`](21-swapTransvection_mem_rootSL.md#frag-7513b5e5)
+- [`polyAction_swapTransvection_X`](22-polyAction_swapTransvection_X.md#frag-ce530536)
+- [`shiftCoeff_aeval_swapTransvection_X`](34-shiftCoeff_aeval_swapTransvection_X.md#frag-57153b74)
+- [`HasBoundedIncrements.shiftCoeff_aeval_mem`](37-HasBoundedIncrements.shiftCoeff_aeval_mem.md#frag-c34a39e4)
 <!-- /frag:links -->
 
 <a id="frag-019a265f"></a>

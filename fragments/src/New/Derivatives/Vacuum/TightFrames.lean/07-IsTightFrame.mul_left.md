@@ -48,7 +48,7 @@ content_hash: 6e39f82c9b8e
 ## 1 · `IsTightFrame.mul_left` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a4ceb17d0415 noted=a4ceb17d0415 -->

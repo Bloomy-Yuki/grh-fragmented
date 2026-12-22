@@ -44,7 +44,7 @@ content_hash: 3111fd95d2ef
 ## 1 · `instance {Z : Scheme} (s : Z) : Flat (fromSpecStalk Z s)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=900a56e42052 noted=900a56e42052 -->

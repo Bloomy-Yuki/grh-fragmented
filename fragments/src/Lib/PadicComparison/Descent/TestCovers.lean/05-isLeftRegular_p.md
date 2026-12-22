@@ -40,16 +40,16 @@ content_hash: 9e4c462baaeb
 - [`IsCell`](../TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-bd342d32) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
-- [`eq_zero_of_algebraMap_genericRing`](../../HodgeTate/GenericFibre.lean/03-eq_zero_of_algebraMap_genericRing.md#frag-0f710823) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`isPerfectTorsionFree_tilt`](08-isPerfectTorsionFree_tilt.md#frag-4328941c)
 - [`ker_theta`](09-ker_theta.md#frag-c4a79530)
+- [`eq_zero_of_algebraMap_genericRing`](../../HodgeTate/GenericFibre.lean/03-eq_zero_of_algebraMap_genericRing.md#frag-0f710823) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 <!-- /frag:links -->
 
 <a id="frag-af6443d4"></a>
 ## 1 · `isLeftRegular_p` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a0dfa1e5dae6 noted=a0dfa1e5dae6 -->

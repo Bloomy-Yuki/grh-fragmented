@@ -46,56 +46,56 @@ content_hash: 08ebd0f9ba7c
 - [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`teichReduction`, `crysClasses`](../../CrystallineFrobenius.lean/12-teichReduction-and-2-more.md#frag-05c750e9) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`frobPowHom`](../../CrystallineFrobenius.lean/13-frobPowHom.md#frag-0ff74cc5) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`map_J_tensorAction_eq_pull`](../../CrystallineFrobenius.lean/16-map_J_tensorAction_eq_pull.md#frag-1557dd4b) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`IsCompleteTorsionFree.existsUnique_witt_lift`](../../Crystalline/DividedPowerEnvelope.lean/06-IsCompleteTorsionFree.existsUnique_witt_lift.md#frag-4201e260) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`toPdReduction`](../../Crystalline/ComparisonMap.lean/07-toPdReduction.md#frag-e83e7412) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`bijective_comp_toPdReduction_app`](../../Crystalline/ComparisonMap.lean/11-bijective_comp_toPdReduction_app.md#frag-d6d5ae48) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd`](../../Crystalline/ComparisonMap.lean/15-CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd.md#frag-aa605063) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`pdQuotientMk_lineEnvelope_var_ofAdd_one`](../../Crystalline/ComparisonMap.lean/17-pdQuotientMk_lineEnvelope_var_ofAdd_one.md#frag-912bcb22) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`lineEnvelope.point`](../../Crystalline/ComparisonMap.lean/18-lineEnvelope.point.md#frag-7f146d80) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`bijective_pointMap_lineEnvelope_point`](../../Crystalline/ComparisonMap.lean/19-bijective_pointMap_lineEnvelope_point.md#frag-5e802e3e) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`koszulExact_lineEnvelope`](../../Crystalline/ComparisonMap.lean/20-koszulExact_lineEnvelope.md#frag-6519221e) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`bijective_frobPowHom_zero_app`](../../CrystallineFrobenius.lean/14-bijective_frobPowHom_zero_app.md#frag-6795de93) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`IsCompleteTorsionFree.monoidHom_lift_bijective`](../../Crystalline/DividedPowerEnvelope.lean/05-IsCompleteTorsionFree.monoidHom_lift_bijective.md#frag-6a149e19) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 - [`HasFlatBaseChange.pdReduction_reprBy`](../../Crystalline/ComparisonMap.lean/26-HasFlatBaseChange.pdReduction_reprBy.md#frag-6b108506) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`lineEnvelope.point`](../../Crystalline/ComparisonMap.lean/18-lineEnvelope.point.md#frag-7f146d80) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`IsCompleteTorsionFree.isLocalHom_pdQuotientMk`](../../Crystalline/DividedPowerEnvelope.lean/04-IsCompleteTorsionFree.isLocalHom_pdQuotientMk.md#frag-c31d47c5) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`IsCompleteTorsionFree.monoidHom_lift_bijective`](../../Crystalline/DividedPowerEnvelope.lean/05-IsCompleteTorsionFree.monoidHom_lift_bijective.md#frag-6a149e19) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`IsCompleteTorsionFree.existsUnique_witt_lift`](../../Crystalline/DividedPowerEnvelope.lean/06-IsCompleteTorsionFree.existsUnique_witt_lift.md#frag-79bd89d5) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`teichReduction`, `crysClasses`](../../CrystallineFrobenius.lean/12-teichReduction-and-2-more.md#frag-05c750e9) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`frobPowHom`](../../CrystallineFrobenius.lean/13-frobPowHom.md#frag-0ff74cc5) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`bijective_frobPowHom_zero_app`](../../CrystallineFrobenius.lean/14-bijective_frobPowHom_zero_app.md#frag-6795de93) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`toRingHom_algebraMap_witt_eq`](../../CrystallineFrobenius.lean/15-toRingHom_algebraMap_witt_eq.md#frag-88ad5b2e) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`pdQuotientMk_lineEnvelope_var_ofAdd_one`](../../Crystalline/ComparisonMap.lean/17-pdQuotientMk_lineEnvelope_var_ofAdd_one.md#frag-912bcb22) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`map_J_tensorAction_eq_pull`](../../CrystallineFrobenius.lean/16-map_J_tensorAction_eq_pull.md#frag-1557dd4b) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`sum_linearFrob_apply_eq_zero`](../../CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-cb2e49da) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-923c4a1d) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`pdReduction`](05-pdReduction.md#frag-9cd689ae)
-- [`CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd`](../../Crystalline/ComparisonMap.lean/15-CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd.md#frag-aa605063) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`IsCompleteTorsionFree.isLocalHom_pdQuotientMk`](../../Crystalline/DividedPowerEnvelope.lean/04-IsCompleteTorsionFree.isLocalHom_pdQuotientMk.md#frag-c31d47c5) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
-- [`sum_linearFrob_apply_eq_zero`](../../CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-cb2e49da) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`bijective_comp_toPdReduction_app`](../../Crystalline/ComparisonMap.lean/11-bijective_comp_toPdReduction_app.md#frag-d6d5ae48) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`toPdReduction`](../../Crystalline/ComparisonMap.lean/07-toPdReduction.md#frag-e83e7412) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`compatibleRootsAreLines_crysTest`](../../Crystalline/ComparisonMap.lean/21-compatibleRootsAreLines_crysTest.md#frag-7a83fcef) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`exists_period_twist`](../../CrystallineFrobenius.lean/09-exists_period_twist.md#frag-a16ac4b2) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`IsPeriodRingPair`](../../Primitive/PeriodCoefficients.lean/04-IsPeriodRingPair.md#frag-1c875f4d) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`IsCompleteTorsionFree.bijective_one_sub_smul`](../../Crystalline/DividedPowerEnvelope.lean/17-IsCompleteTorsionFree.bijective_one_sub_smul.md#frag-2ae49393) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
-- [`primitivePeriodMap_isBijective`](../../Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`HasFlatBaseChange.isBijective_of_isReductionMod`](../../Completion.lean/21-HasFlatBaseChange.isBijective_of_isReductionMod.md#frag-4cbbd94a) · `src/Lib/PadicComparison/Completion.lean`
-- [`isCompleteTorsionFree_completion`](07-isCompleteTorsionFree_completion.md#frag-7cc92df8)
-- [`bijective_pullₗ_toCrysBaseChange`](../../Crystalline/ComparisonMap.lean/34-bijective_pulll_toCrysBaseChange.md#frag-80535b54) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`IsCompleteTorsionFree.p_mem_pdIdeal`](../../Crystalline/DividedPowerEnvelope.lean/03-IsCompleteTorsionFree.p_mem_pdIdeal.md#frag-8414b58d) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
-- [`crysBaseChange`, `toCrysBaseChange`](../../Crystalline/ComparisonMap.lean/32-crysBaseChange-and-1-more.md#frag-912c6a7c) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`exists_period_twist`](../../CrystallineFrobenius.lean/09-exists_period_twist.md#frag-dc17dd81) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`IsCompleteTorsionFree.isDerivedComplete`, `IsCompleteTorsionFree.isSMulRegular_natCast`](../../Completion.lean/15-IsCompleteTorsionFree.isDerivedComplete-and-1-more.md#frag-989b934d) · `src/Lib/PadicComparison/Completion.lean`
+- [`HasFlatBaseChange.isBijective_of_isReductionMod`](../../Completion.lean/21-HasFlatBaseChange.isBijective_of_isReductionMod.md#frag-4cbbd94a) · `src/Lib/PadicComparison/Completion.lean`
+- [`exists_isCompletionBijective_witt_tensor`](../../Crystalline/ComparisonMap.lean/13-exists_isCompletionBijective_witt_tensor.md#frag-eecc3f52) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`crysComparison`](../../Crystalline/ComparisonMap.lean/30-crysComparison.md#frag-bd159d8b) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d1f4ab1a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`crysBaseChange`, `toCrysBaseChange`](../../Crystalline/ComparisonMap.lean/32-crysBaseChange-and-1-more.md#frag-912c6a7c) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`bijective_pullₗ_toCrysBaseChange`](../../Crystalline/ComparisonMap.lean/34-bijective_pulll_toCrysBaseChange.md#frag-80535b54) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`span_range_crysComparison_pull_eq_top`](../../Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-f7600505) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`IsCompleteTorsionFree.p_mem_pdIdeal`](../../Crystalline/DividedPowerEnvelope.lean/03-IsCompleteTorsionFree.p_mem_pdIdeal.md#frag-8414b58d) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`IsCompleteTorsionFree.bijective_one_sub_smul`](../../Crystalline/DividedPowerEnvelope.lean/17-IsCompleteTorsionFree.bijective_one_sub_smul.md#frag-2ae49393) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`isCompleteTorsionFree_completion`](07-isCompleteTorsionFree_completion.md#frag-7cc92df8)
 - [`isCompleteTorsionFree_wittVector`](29-isCompleteTorsionFree_wittVector.md#frag-dc29f4ac)
 - [`isReductionMod_constantCoeff_and_isCompleteTorsionFree`](32-isReductionMod_constantCoeff_and_isCompleteTorsionFree.md#frag-e234f6f2)
-- [`exists_isCompletionBijective_witt_tensor`](../../Crystalline/ComparisonMap.lean/13-exists_isCompletionBijective_witt_tensor.md#frag-eecc3f52) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`span_range_crysComparison_pull_eq_top`](../../Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-f7600505) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`Envelope`](../../Crystalline/DividedPowerEnvelope.lean/12-Envelope.md#frag-07715298) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
-- [`exists_map_dividedPow_succ`](../../Crystalline/DividedPowerEnvelope.lean/16-exists_map_dividedPow_succ.md#frag-0b71f9a5) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
-- [`lineEnvelope.var`, `lineEnvelope.incl`, `lineGen`, `lineEnvelope`](../../Crystalline/ComparisonMap.lean/16-_root_.NNRat.equivIcoProdNat-and-4-more.md#frag-128feeb8) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`code`](../../Crystalline/DividedPowerEnvelope.lean/01-imports.md#frag-2af9bb1f) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
-- [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`IsPeriodRingPair`](../../Primitive/PeriodCoefficients.lean/04-IsPeriodRingPair.md#frag-1c875f4d) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d1f4ab1a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`primitivePeriodMap_isBijective`](../../Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`crysPeriodCoeff`](../../Crystalline/ComparisonMap.lean/02-instance-Module.Flat-Amax-Bmax-and-2-more.md#frag-cba3dd55) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`crysThickening`](../../Crystalline/ComparisonMap.lean/06-crysThickening.md#frag-4d52c2d1) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`instance : CoeSort (CrysTest S) Type`](../../Crystalline/DividedPowerEnvelope.lean/08-instance-CoeSort-CrysTest-S-Type.md#frag-6d4995ab) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`lineGen`, `lineEnvelope`, `lineEnvelope.incl`, `lineEnvelope.var`](../../Crystalline/ComparisonMap.lean/16-_root_.NNRat.equivIcoProdNat-and-4-more.md#frag-a0d57880) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`crysBaseChangeAdj`](../../Crystalline/ComparisonMap.lean/33-crysBaseChangeAdj.md#frag-7017ef5f) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [commands](../../Crystalline/DividedPowerEnvelope.lean/01-imports.md#frag-2af9bb1f) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`instance : CoeSort (CrysTest S) Type`](../../Crystalline/DividedPowerEnvelope.lean/08-instance-CoeSort-CrysTest-S-Type.md#frag-6d4995ab) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`Envelope`](../../Crystalline/DividedPowerEnvelope.lean/12-Envelope.md#frag-07715298) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`Envelope.existsUnique_lift`](../../Crystalline/DividedPowerEnvelope.lean/13-Envelope.existsUnique_lift.md#frag-ae7c7d4d) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`exists_preEnvelope_basis`](../../Crystalline/DividedPowerEnvelope.lean/15-exists_preEnvelope_basis.md#frag-ce576835) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`exists_map_dividedPow_succ`](../../Crystalline/DividedPowerEnvelope.lean/16-exists_map_dividedPow_succ.md#frag-0b71f9a5) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`koszulExact_baseChange_of_sub_comp_eq_smul`](../../Crystalline/DividedPowerEnvelope.lean/19-koszulExact_baseChange_of_sub_comp_eq_smul.md#frag-f72d8d99) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 - [`koszulExact_pd_line`](../../Crystalline/DividedPowerEnvelope.lean/20-koszulExact_pd_line.md#frag-86d5ee7a) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 - [`CrysTest.restrictScalars`](06-CrysTest.restrictScalars.md#frag-8b151e01)
-- [`Envelope.existsUnique_lift`](../../Crystalline/DividedPowerEnvelope.lean/13-Envelope.existsUnique_lift.md#frag-ae7c7d4d) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
-- [`crysPeriodCoeff`](../../Crystalline/ComparisonMap.lean/02-instance-Module.Flat-Amax-Bmax-and-2-more.md#frag-cba3dd55) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`exists_preEnvelope_basis`](../../Crystalline/DividedPowerEnvelope.lean/15-exists_preEnvelope_basis.md#frag-ce576835) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
-- [`koszulExact_baseChange_of_sub_comp_eq_smul`](../../Crystalline/DividedPowerEnvelope.lean/19-koszulExact_baseChange_of_sub_comp_eq_smul.md#frag-f72d8d99) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 <!-- /frag:links -->
 
 <a id="frag-026bebcd"></a>

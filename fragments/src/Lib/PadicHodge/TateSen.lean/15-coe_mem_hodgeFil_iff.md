@@ -41,15 +41,15 @@ content_hash: a9e3072b6809
 - [`hodgeFil_anti`, `algebraMap_mem_hodgeFil_zero`](12-mem_hodgeFil-and-3-more.md#frag-f3cdb36c)
 
 **Used by:**
-- [`mem_withOrders_improvedOrders`](../../../New/Congruences/Lifting/ExponentLattices.lean/58-mem_withOrders_improvedOrders.md#frag-0bca506f) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`rank_comap_frob_sub_prod_eq`](../BlochKato.lean/28-rank_comap_frob_sub_prod_eq.md#frag-8467da60) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`mem_withOrders_improvedOrders`](../../../New/Congruences/Lifting/ExponentLattices.lean/58-mem_withOrders_improvedOrders.md#frag-0bca506f) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-903386e2"></a>
 ## 1 · `coe_mem_hodgeFil_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7266397da1e7 noted=7266397da1e7 -->

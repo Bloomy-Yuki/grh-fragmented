@@ -50,7 +50,7 @@ content_hash: c66ad5eb3ac7
 ## 1 · `specializeShallow_polyOfCoeffs_ne_zero` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=22b69bcde0fe noted=22b69bcde0fe -->

@@ -53,7 +53,7 @@ content_hash: 681e428bcc9f
 ## 1 · `isUnimodularHaar_besselHaar₀` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d1d90ca7b5a9 noted=d1d90ca7b5a9 -->

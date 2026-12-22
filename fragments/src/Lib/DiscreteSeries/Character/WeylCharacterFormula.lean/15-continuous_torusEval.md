@@ -45,7 +45,7 @@ content_hash: a10c863069fc
 ## 1 · `continuous_torusEval` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9708a3147aa2 noted=9708a3147aa2 -->

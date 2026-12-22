@@ -43,13 +43,13 @@ content_hash: 0f6820b355a4
 
 **Used by:**
 - [`IsHeckeFunctionRelation`](20-IsHeckeFunctionRelation.md#frag-4164def0)
-- [`exists_isWeakBaseChange_of_matching`](../PrimeDegreeTransfer.lean/28-exists_isWeakBaseChange_of_matching.md#frag-74c118c6) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`exists_eigenvector_of_isTransferLevel`](../PrimeDegreeTransfer.lean/27-exists_eigenvector_of_isTransferLevel.md#frag-fbf6a207) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`IsTransferLevel.exists_isCommutingHeckeFamily_comap`](../PrimeDegreeTransfer.lean/25-IsTransferLevel.exists_isCommutingHeckeFamily_comap.md#frag-3363a44f) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`trace_restrict_heckeFamily_ne_zero_of_hasNonzeroTraceAround`](../PrimeDegreeTransfer.lean/18-trace_restrict_heckeFamily_ne_zero_of_hasNonzeroTraceAround.md#frag-46b4504a) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`isCommutingHeckeFamily_of_isLocalRetraction`](21-isCommutingHeckeFamily_of_isLocalRetraction.md#frag-48c7d831)
-- [`exists_isHeckeFunctionRelation`](22-exists_isHeckeFunctionRelation.md#frag-958cca0b)
+- [`exists_isWeakBaseChange_of_matching`](../PrimeDegreeTransfer.lean/28-exists_isWeakBaseChange_of_matching.md#frag-74c118c6) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`IsCommutingHeckeFamily`](19-IsCommutingHeckeFamily.md#frag-e1c1b1a2)
+- [`isCommutingHeckeFamily_of_isLocalRetraction`](21-isCommutingHeckeFamily_of_isLocalRetraction.md#frag-48c7d831)
+- [`exists_isHeckeFunctionRelation`](22-exists_isHeckeFunctionRelation.md#frag-fabf0689)
+- [`trace_restrict_heckeFamily_ne_zero_of_hasNonzeroTraceAround`](../PrimeDegreeTransfer.lean/18-trace_restrict_heckeFamily_ne_zero_of_hasNonzeroTraceAround.md#frag-46b4504a) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`IsTransferLevel.exists_isCommutingHeckeFamily_comap`](../PrimeDegreeTransfer.lean/25-IsTransferLevel.exists_isCommutingHeckeFamily_comap.md#frag-3363a44f) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 <!-- /frag:links -->
 
 <a id="frag-4fb46e1a"></a>

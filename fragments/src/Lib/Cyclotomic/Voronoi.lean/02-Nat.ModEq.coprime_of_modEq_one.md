@@ -44,7 +44,7 @@ content_hash: 59583b37efc5
 ## 1 · `Nat.ModEq.coprime_of_modEq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=404f450b10d5 noted=404f450b10d5 -->

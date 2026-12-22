@@ -39,7 +39,7 @@
 | 27 | [`Exchange.IsSeesawMatched`](27-Exchange.IsSeesawMatched.md) | def | 659–689 | — | — | ⬜ | *not described yet* |
 | 28 | [`Exchange.seesaw_periods`](28-Exchange.seesaw_periods.md) | lemma | 692–791 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [KernelLaws.lean](../DualPair/KernelLaws.lean/README.md) · [Lift.lean](../Lift.lean/README.md)
+**Uses files:** [`src/Lib/Weil/DualPair/KernelLaws.lean`](../DualPair/KernelLaws.lean/README.md) · [`src/Lib/Weil/Lift.lean`](../Lift.lean/README.md)
 
-**Used by files:** [OneSquare.lean](../../../New/Determinant/Exchange/OneSquare.lean/README.md) · [Rows.lean](../../../New/UpperBound/Objects/Rows.lean/README.md)
+**Used by files:** [`src/New/Determinant/Exchange/OneSquare.lean`](../../../New/Determinant/Exchange/OneSquare.lean/README.md) · [`src/New/UpperBound/Objects/Rows.lean`](../../../New/UpperBound/Objects/Rows.lean/README.md)
 <!-- /frag:index -->

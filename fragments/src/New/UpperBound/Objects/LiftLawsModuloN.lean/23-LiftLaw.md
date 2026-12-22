@@ -42,28 +42,28 @@ content_hash: ec54bcbe23dc
 - [`lastRowDatum`, `directDatum`](20-lastRowDatum-and-5-more.md#frag-3729bd76)
 
 **Used by:**
-- [`apply_liftFn_indicator_eq_zero`](43-apply_liftFn_indicator_eq_zero.md#frag-145cd08b)
-- [`mirrorDatum_eq_unitCorner`](46-mirrorDatum_eq_unitCorner.md#frag-1599ebc9)
-- [`compUpTo_gluedLift_eq_smul`](55-compUpTo_gluedLift_eq_smul.md#frag-1d122a91)
 - [`liftLaw_liftAtN`](../../Divisibility/ValuationAtLevel.lean/11-liftLaw_liftAtN.md#frag-2c6119fe) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`upOperator_compUpTo_direct`](53-upOperator_compUpTo_direct.md#frag-47eaf534)
 - [`mem_ramified`](41-mem_ramified.md#frag-52771282)
-- [`upOperator_direct`](49-upOperator_direct.md#frag-53cc3bf3)
-- [`mirror_eq_upOperator_direct`](47-mirror_eq_upOperator_direct.md#frag-61ea7b3a)
-- [`compUpTo_direct_mem_ramified`](52-compUpTo_direct_mem_ramified.md#frag-716eb9d1)
-- [`sum_charDatum_lastColDatum`](50-sum_charDatum_lastColDatum.md#frag-7c593818)
 - [`apply_liftFn_eq_zero_of_smul_invariant`](42-apply_liftFn_eq_zero_of_smul_invariant.md#frag-7e58e926)
-- [`mirror_eq_direct_upOperator`](48-mirror_eq_direct_upOperator.md#frag-87b77595)
-- [`glued_eq_direct_direct_upOperator`](51-glued_eq_direct_direct_upOperator.md#frag-895a3aec)
+- [`apply_liftFn_indicator_eq_zero`](43-apply_liftFn_indicator_eq_zero.md#frag-145cd08b)
 - [`inclGL_lastColDatum`](44-inclGL_lastColDatum.md#frag-b01ab4b2)
 - [`charDatum_inclGL`](45-charDatum_inclGL.md#frag-f0a23f22)
+- [`mirrorDatum_eq_unitCorner`](46-mirrorDatum_eq_unitCorner.md#frag-1599ebc9)
+- [`mirror_eq_upOperator_direct`](47-mirror_eq_upOperator_direct.md#frag-61ea7b3a)
+- [`mirror_eq_direct_upOperator`](48-mirror_eq_direct_upOperator.md#frag-87b77595)
+- [`upOperator_direct`](49-upOperator_direct.md#frag-53cc3bf3)
+- [`sum_charDatum_lastColDatum`](50-sum_charDatum_lastColDatum.md#frag-7c593818)
+- [`glued_eq_direct_direct_upOperator`](51-glued_eq_direct_direct_upOperator.md#frag-895a3aec)
+- [`compUpTo_direct_mem_ramified`](52-compUpTo_direct_mem_ramified.md#frag-716eb9d1)
+- [`upOperator_compUpTo_direct`](53-upOperator_compUpTo_direct.md#frag-47eaf534)
+- [`compUpTo_gluedLift_eq_smul`](55-compUpTo_gluedLift_eq_smul.md#frag-1d122a91)
 <!-- /frag:links -->
 
 <a id="frag-5de22410"></a>
 ## 1 · `LiftLaw` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2166d500004b noted=2166d500004b -->

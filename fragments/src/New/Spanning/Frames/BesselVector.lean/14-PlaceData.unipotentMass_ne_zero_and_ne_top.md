@@ -41,15 +41,15 @@ content_hash: ea4aaafdf20c
 - [`floorModulus`](../Levels.lean/07-floorModulus-and-2-more.md#frag-5c3d19c5) · `src/New/Spanning/Frames/Levels.lean`
 
 **Used by:**
-- [`lintegral_enorm_sq_besselVector`](30-lintegral_enorm_sq_besselVector.md#frag-d83e039e)
 - [`unipotentMass_mul_inner_besselVector`](25-unipotentMass_mul_inner_besselVector.md#frag-db291112)
+- [`lintegral_enorm_sq_besselVector`](30-lintegral_enorm_sq_besselVector.md#frag-d83e039e)
 <!-- /frag:links -->
 
 <a id="frag-0b12d4ad"></a>
 ## 1 · `PlaceData.unipotentMass_ne_zero_and_ne_top` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ae837eef3b10 noted=ae837eef3b10 -->

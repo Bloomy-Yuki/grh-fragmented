@@ -51,7 +51,7 @@ content_hash: b8f4b0dad00e
 ## 1 · `proj_map_fst` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6a51c1ba02c7 noted=6a51c1ba02c7 -->

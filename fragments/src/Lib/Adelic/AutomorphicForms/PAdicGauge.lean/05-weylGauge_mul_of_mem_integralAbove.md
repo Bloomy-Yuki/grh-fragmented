@@ -48,17 +48,17 @@ content_hash: 32c6eefa554c
 
 **Used by:**
 - [`weylGauge_le_one_iff`](06-weylGauge_smul-and-2-more.md#frag-0b468001)
-- [`IsShort.sub_translate`](../../../../New/UpperBound/Size/ShortColumns.lean/06-IsShort.sub_translate.md#frag-15ce6e13) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`Rows.weylGauge_deltaForm_le`](14-Rows.weylGauge_deltaForm_le.md#frag-33493547)
-- [`range_sourceFormOfValues`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/35-range_sourceFormOfValues.md#frag-3c4e216f) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`upOperator_mem_integralFormsAt`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/10-upOperator_mem_integralFormsAt.md#frag-4ec3d2e8) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`colengthDvd_integralFormsAt_diagPointN`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/09-colengthDvd_integralFormsAt_diagPointN.md#frag-5e2268a7) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`LValueData.normalizedCentralOp_inv_mem_integralForms`](../../../../New/OneLift/HeckeValues/CentralAction.lean/11-LValueData.normalizedCentralOp_inv_mem_integralForms.md#frag-64b7c5ec) · `src/New/OneLift/HeckeValues/CentralAction.lean`
 - [`norm_schur_inv_cols_le_weylGauge`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/13-norm_schur_inv_cols_le_weylGauge.md#frag-68be0f2d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`LValueData.normalizedCentralOp_inv_mem_integralForms`](../../../../New/OneLift/HeckeValues/CentralAction.lean/11-LValueData.normalizedCentralOp_inv_mem_integralForms.md#frag-64b7c5ec) · `src/New/OneLift/HeckeValues/CentralAction.lean`
 - [`pointForm_mem_integralForms`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/05-pointForm_mem_integralForms.md#frag-926acee1) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`_root_.New.DescentPair.exists_smul_mem_integralForms_maximal`](../../../../New/OneLift/LiftVolumeHeight.lean/06-_root_.New.DescentPair.exists_smul_mem_integralForms_maximal.md#frag-9b7cf8af) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`colengthDvd_integralFormsAt_diagPointN`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/09-colengthDvd_integralFormsAt_diagPointN.md#frag-5e2268a7) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
+- [`upOperator_mem_integralFormsAt`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/10-upOperator_mem_integralFormsAt.md#frag-4ec3d2e8) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
+- [`range_sourceFormOfValues`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/35-range_sourceFormOfValues.md#frag-3c4e216f) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 - [`omega_mem_raises_of_schurJet_le`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/09-omega_mem_raises_of_schurJet_le.md#frag-d6af93c3) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`goodProjTranslate_mem_integralForms`](../../../../New/UpperBound/Size/ArchimedeanSize.lean/18-goodProjTranslate_mem_integralForms.md#frag-f88085c8) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`IsShort.sub_translate`](../../../../New/UpperBound/Size/ShortColumns.lean/06-IsShort.sub_translate.md#frag-15ce6e13) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-109b6a1d"></a>

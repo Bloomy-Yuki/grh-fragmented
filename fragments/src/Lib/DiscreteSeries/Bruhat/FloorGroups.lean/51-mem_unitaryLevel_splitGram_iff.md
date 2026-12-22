@@ -43,15 +43,15 @@ content_hash: e6054f092837
 - [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`mem_unitaryLevel_of_besselU_mul`](54-mem_unitaryLevel_of_besselU_mul.md#frag-a62fcff6)
 - [`inv_mul_simpleRootSum_mem`](52-inv_mul_simpleRootSum_mem.md#frag-efdb7f51)
+- [`mem_unitaryLevel_of_besselU_mul`](54-mem_unitaryLevel_of_besselU_mul.md#frag-a62fcff6)
 <!-- /frag:links -->
 
 <a id="frag-c798c790"></a>
 ## 1 · `mem_unitaryLevel_splitGram_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f4571fe5628b noted=f4571fe5628b -->

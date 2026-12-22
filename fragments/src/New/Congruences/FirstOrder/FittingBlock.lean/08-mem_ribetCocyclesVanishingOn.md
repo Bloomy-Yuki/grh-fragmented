@@ -49,7 +49,7 @@ content_hash: ca48728889e6
 ## 1 · `mem_ribetCocyclesVanishingOn` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=23675afb3b32 noted=23675afb3b32 -->

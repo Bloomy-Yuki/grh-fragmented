@@ -45,15 +45,15 @@ content_hash: 3abb371e023a
 - [`tameCharOfAuxiliary`](../ClassSums.lean/13-tameCharOfAuxiliary.md#frag-ecded894) · `src/New/Congruences/Selmer/ClassSums.lean`
 
 **Used by:**
-- [`apply_insert_eq_mul_eulerFactor`](12-apply_insert_eq_mul_eulerFactor.md#frag-1f14d1cb)
 - [`exists_groupRingEval_eq_of_isIntegralMeasure`](10-exists_groupRingEval_eq_of_isIntegralMeasure.md#frag-8c215644)
+- [`apply_insert_eq_mul_eulerFactor`](12-apply_insert_eq_mul_eulerFactor.md#frag-1f14d1cb)
 <!-- /frag:links -->
 
 <a id="frag-2e2f4d3a"></a>
 ## 1 · `_root_.New.Data.TameChar.zpowOfAuxiliary` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e52fc7938282 noted=e52fc7938282 -->

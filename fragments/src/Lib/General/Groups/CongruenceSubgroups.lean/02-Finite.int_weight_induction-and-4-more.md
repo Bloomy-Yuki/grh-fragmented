@@ -43,9 +43,9 @@ content_hash: 01638bb8de60
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`hasDegreeGe_of_survives`](../../../Weil/Periods/BesselIntegral.lean/17-hasDegreeGe_of_survives.md#frag-5c0ff02a) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 - [`isLaplaceHarmonic_of_isKHighest`](../../../DiscreteSeries/Theta/FockDualPair.lean/41-isLaplaceHarmonic_of_isKHighest.md#frag-d6eb61c9) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`agreesWithStringMap_mul_iff`](../../../Weil/Periods/BesselIntegral.lean/16-agreesWithStringMap_mul_iff.md#frag-e8b0f97b) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`hasDegreeGe_of_survives`](../../../Weil/Periods/BesselIntegral.lean/17-hasDegreeGe_of_survives.md#frag-5c0ff02a) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 - [`New.reindex_equiv`](03-New.reindex_equiv.md#frag-3745d8b2)
 <!-- /frag:links -->
 

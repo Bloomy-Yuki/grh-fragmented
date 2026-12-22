@@ -60,7 +60,7 @@ content_hash: 57a2fb734b04
 ## 1 · `integral_transposedLift_mul_transposedLift` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=831ec0e585e3 noted=831ec0e585e3 -->

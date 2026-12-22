@@ -51,15 +51,15 @@ content_hash: d412e3eaf9e0
 - [`coboundary_mem_obeying_tieRelations`](06-coboundary_mem_obeying_tieRelations.md#frag-8e673e11)
 
 **Used by:**
-- [`length_add_length_tiedSelmer_le`](15-length_add_length_tiedSelmer_le.md#frag-429a348b)
 - [`tiedSetting`](10-tiedSetting.md#frag-798b5c1b)
+- [`length_add_length_tiedSelmer_le`](15-length_add_length_tiedSelmer_le.md#frag-429a348b)
 <!-- /frag:links -->
 
 <a id="frag-76d633c1"></a>
 ## 1 · `coboundary_mem_selmerModule` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a5a64aa8ccd5 noted=a5a64aa8ccd5 -->

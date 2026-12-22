@@ -35,7 +35,7 @@
 | 23 | [`x₀Part_mem_integralOff`](23-x0Part_mem_integralOff.md) | lemma | 855–868 | — | — | ⬜ | *not described yet* |
 | 24 | [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md) | theorem | 871–1012 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SiegelClassSum.lean](../../../../Lib/SiegelWeil/OneVector/SiegelClassSum.lean/README.md) · [TopFloor.lean](../../Frames/TopFloor.lean/README.md) · [GlobalToLocal.lean](../GlobalToLocal.lean/README.md) · [ReducedGroups.lean](../../Unfolding/ReducedGroups.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`](../../../../Lib/SiegelWeil/OneVector/SiegelClassSum.lean/README.md) · [`src/New/Spanning/Frames/TopFloor.lean`](../../Frames/TopFloor.lean/README.md) · [`src/New/Spanning/MainTerm/GlobalToLocal.lean`](../GlobalToLocal.lean/README.md) · [`src/New/Spanning/Unfolding/ReducedGroups.lean`](../../Unfolding/ReducedGroups.lean/README.md)
 
-**Used by files:** [FiniteSieveSystem.lean](../FiniteSieveSystem.lean/README.md)
+**Used by files:** [`src/New/Spanning/MainTerm/FiniteSieveSystem.lean`](../FiniteSieveSystem.lean/README.md)
 <!-- /frag:index -->

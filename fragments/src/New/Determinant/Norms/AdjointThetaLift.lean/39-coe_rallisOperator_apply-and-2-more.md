@@ -56,8 +56,8 @@ content_hash: 7e84cad2afa9
 - [`fitsParams_descentPair`](../../../UpperBound/Objects/Rows.lean/43-fitsParams_descentPair.md#frag-15e2d549) · `src/New/UpperBound/Objects/Rows.lean`
 
 **Used by:**
-- [`exists_adjoint_singleLift_comp_eq`](47-exists_adjoint_singleLift_comp_eq.md#frag-0052a6f7)
 - [`exists_inner_weightedChain_eq`](../../Chain/NormOfChain.lean/09-exists_inner_weightedChain_eq.md#frag-701e7be5) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`exists_adjoint_singleLift_comp_eq`](47-exists_adjoint_singleLift_comp_eq.md#frag-0052a6f7)
 - [`exists_hecke_eq_rallisOperator`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/09-exists_hecke_eq_rallisOperator.md#frag-9ec0dc3b) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`coe_adjoint_singleLift`](40-coe_adjoint_singleLift.md#frag-303fcd30)
 <!-- /frag:links -->

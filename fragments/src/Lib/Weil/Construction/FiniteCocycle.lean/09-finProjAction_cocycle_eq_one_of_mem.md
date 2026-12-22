@@ -49,8 +49,8 @@ content_hash: f5801abc822b
 - [`finMultiplier_eq_one_of_mem`, `finMultiplier_ne_zero`](../FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-3e7df9b4) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
-- [`mem_cocycleRadical`](14-mem_cocycleRadical.md#frag-0312fbe1)
 - [`norm_cocycle_eq_one`](10-norm_cocycle_eq_one.md#frag-5f09872f)
+- [`mem_cocycleRadical`](14-mem_cocycleRadical.md#frag-0312fbe1)
 <!-- /frag:links -->
 
 <a id="frag-b5652be7"></a>

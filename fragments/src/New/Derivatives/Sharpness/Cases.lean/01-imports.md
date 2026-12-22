@@ -35,16 +35,17 @@ content_hash: 9fbaca0d77c3
 <!-- frag:links -->
 **Source:** [`src/New/Derivatives/Sharpness/Cases.lean` L2–54](../../../../../../src/New/Derivatives/Sharpness/Cases.lean#L2-L54) · **File overview:** [Cases.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Derivatives/Sharpness/Couplings.lean`](../Couplings.lean/README.md)
+- [`src/New/Derivatives/Sharpness/NearPairs.lean`](../NearPairs.lean/README.md)
+- [`src/New/Derivatives/Vacuum/Scale.lean`](../../Vacuum/Scale.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-16e835d9"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=32eb1be19bd3 noted=32eb1be19bd3 -->
@@ -57,10 +58,7 @@ import New.Derivatives.Vacuum.Scale
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-fa7ab953"></a>

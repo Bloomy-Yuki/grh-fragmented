@@ -45,7 +45,7 @@ content_hash: 762ec82b9690
 ## 1 · `sum_norm_sq_eq_re_trace` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=03b1544d9d30 noted=03b1544d9d30 -->

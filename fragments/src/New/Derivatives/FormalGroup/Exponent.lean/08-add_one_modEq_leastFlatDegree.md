@@ -50,7 +50,7 @@ content_hash: 90b1472cef5e
 ## 1 · `add_one_modEq_leastFlatDegree` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f97e4410ebf8 noted=f97e4410ebf8 -->

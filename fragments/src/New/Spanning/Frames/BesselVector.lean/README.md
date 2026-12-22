@@ -44,7 +44,7 @@
 | 32 | [`pairingNormSq_mul_le_massRatio`](32-pairingNormSq_mul_le_massRatio.md) | theorem | 682–711 | — | — | ⬜ | *not described yet* |
 | 33 | [`enorm_integral_extendedBesselChar_eq_enorm_mul`](33-enorm_integral_extendedBesselChar_eq_enorm_mul.md) | theorem | 714–756 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Densities.lean](../Densities.lean/README.md) · [StandardLevel.lean](../StandardLevel.lean/README.md)
+**Uses files:** [`src/New/Spanning/Frames/Densities.lean`](../Densities.lean/README.md) · [`src/New/Spanning/Frames/StandardLevel.lean`](../StandardLevel.lean/README.md)
 
-**Used by files:** [FiniteDepth.lean](../FiniteDepth.lean/README.md) · [TopCorrelation.lean](../TopCorrelation.lean/README.md) · [KloostermanSum.lean](../../MainTerm/KloostermanSum.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/FiniteDepth.lean`](../FiniteDepth.lean/README.md) · [`src/New/Spanning/Frames/TopCorrelation.lean`](../TopCorrelation.lean/README.md) · [`src/New/Spanning/MainTerm/KloostermanSum.lean`](../../MainTerm/KloostermanSum.lean/README.md)
 <!-- /frag:index -->

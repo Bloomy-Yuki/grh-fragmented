@@ -61,8 +61,8 @@ content_hash: ce42a4697c0c
 - [`gaussSum_add_sub_gaussSum_mem_centrePrime_of_nsmul_eq_zero`](14-gaussSum_add_sub_gaussSum_mem_centrePrime_of_nsmul_eq_zero.md#frag-b79fedb1)
 
 **Used by:**
-- [`nsmul_component_eq_zero`](../Kolyvagin/ReciprocityComponentBounds.lean/24-nsmul_component_eq_zero.md#frag-55df35f3) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`exists_isKolyvaginSystem`](../Kolyvagin/DerivativeCocycles.lean/39-exists_isKolyvaginSystem.md#frag-cd350c0c) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`nsmul_component_eq_zero`](../Kolyvagin/ReciprocityComponentBounds.lean/24-nsmul_component_eq_zero.md#frag-55df35f3) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-9b8b7e78"></a>

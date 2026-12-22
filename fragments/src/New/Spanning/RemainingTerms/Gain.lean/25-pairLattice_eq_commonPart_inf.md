@@ -40,15 +40,15 @@ content_hash: 83805bc5c58b
 - [`pairLattice`, `commonPart`, `termLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-b52f5cef) · `src/New/Spanning/RemainingTerms/Data.lean`
 
 **Used by:**
-- [`isLatticeOfRank_and_pairDiscriminant_le`](27-isLatticeOfRank_and_pairDiscriminant_le.md#frag-47d751ee)
 - [`submoduleIndex_pairLattice_dvd_torsionIndex`](26-submoduleIndex_pairLattice_dvd_torsionIndex.md#frag-b8aefef5)
+- [`isLatticeOfRank_and_pairDiscriminant_le`](27-isLatticeOfRank_and_pairDiscriminant_le.md#frag-47d751ee)
 <!-- /frag:links -->
 
 <a id="frag-df041a32"></a>
 ## 1 · `pairLattice_eq_commonPart_inf` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=98b44ef5594a noted=98b44ef5594a -->

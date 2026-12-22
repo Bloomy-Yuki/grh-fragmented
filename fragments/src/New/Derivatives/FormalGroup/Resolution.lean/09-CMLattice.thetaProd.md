@@ -42,26 +42,26 @@ content_hash: 2b44b6f1c034
 - [`θ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
-- [`exists_prod_rescale_rescale_thetaProd_eq`](../../Sharpness/Couplings.lean/26-exists_prod_rescale_rescale_thetaProd_eq.md#frag-07014e9b) · `src/New/Derivatives/Sharpness/Couplings.lean`
-- [`rescale_thetaProd_eq_mul_expSubst`](../ThetaProducts.lean/15-rescale_thetaProd_eq_mul_expSubst.md#frag-10c11d76) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`rescale_thetaProd`](12-rescale_thetaProd.md#frag-1d3e1d41)
-- [`leastValLE_of_rescale`](../../Sharpness/LeastValuation.lean/21-leastValLE_of_rescale.md#frag-2645fb59) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
-- [`scaledThetaProd_eq_prod_subst`](../../Sharpness/LeastValuation.lean/26-scaledThetaProd_eq_prod_subst.md#frag-3dbd4802) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
-- [`scaledThetaProd`](../../Sharpness/LeastValuation.lean/24-scaledThetaProd.md#frag-3ec31589) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
-- [`leastValLE_partnerDegree_of_isCouplingFamily`](../../Sharpness/Couplings.lean/27-leastValLE_partnerDegree_of_isCouplingFamily.md#frag-5a1f2457) · `src/New/Derivatives/Sharpness/Couplings.lean`
-- [`CMLattice.exists_prod_twistedTranslate_eq_thetaProd_mul`](../../Vacuum/StandardDataProducts.lean/06-CMLattice.exists_prod_twistedTranslate_eq_thetaProd_mul.md#frag-64bcf794) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`constantCoeff_thetaProd`, `isLowestTerm_thetaProd`](../../Sharpness/LeastValuation.lean/18-constantCoeff_thetaProd-and-3-more.md#frag-6516accd) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
-- [`LeastValLE`](../../Sharpness/LeastValuation.lean/17-LeastValLE.md#frag-6c124201) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
-- [`CMLattice.thetaProd_smul`](../../Sharpness/Cases.lean/03-CMLattice.thetaProd_smul.md#frag-7c181e13) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`LeastValLE.exists_monomial`](../../Sharpness/LeastValuation.lean/22-LeastValLE.exists_monomial.md#frag-8973c230) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
+- [`rescale_thetaProd_eq_mul_expSubst`](../ThetaProducts.lean/15-rescale_thetaProd_eq_mul_expSubst.md#frag-e023b808) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`exists_integral_isThetaFunction_twelveTaylor_eq`](../../Sharpness/BoundAttained.lean/10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-8dac9625) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
-- [`leastValLE_of_copySubst`](../../Sharpness/LeastValuation.lean/20-leastValLE_of_copySubst.md#frag-95264211) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
+- [`CMLattice.thetaProd_smul`](../../Sharpness/Cases.lean/03-CMLattice.thetaProd_smul.md#frag-7c181e13) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`isUnit_of_rescale_thetaProd_eq`](../../Sharpness/Couplings.lean/25-isUnit_of_rescale_thetaProd_eq.md#frag-9c10361e) · `src/New/Derivatives/Sharpness/Couplings.lean`
-- [`norm_jet_thetaProd_pow_mul_le_one`](../../Vacuum/JetIntegrality.lean/08-norm_jet_thetaProd_pow_mul_le_one.md#frag-ac7834ed) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
-- [`thetaProd_mem_jetRing`](../../Vacuum/JetIntegrality.lean/05-mem_jetRing_of_mem_multiSeriesRing-and-4-more.md#frag-b23cc063) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
+- [`exists_prod_rescale_rescale_thetaProd_eq`](../../Sharpness/Couplings.lean/26-exists_prod_rescale_rescale_thetaProd_eq.md#frag-07014e9b) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`leastValLE_partnerDegree_of_isCouplingFamily`](../../Sharpness/Couplings.lean/27-leastValLE_partnerDegree_of_isCouplingFamily.md#frag-5a1f2457) · `src/New/Derivatives/Sharpness/Couplings.lean`
 - [`leastValLE_six_of_isCouplingFamily`](../../Sharpness/Couplings.lean/28-leastValLE_six_of_isCouplingFamily.md#frag-b581003d) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`LeastValLE`](../../Sharpness/LeastValuation.lean/17-LeastValLE.md#frag-6c124201) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
+- [`constantCoeff_thetaProd`, `isLowestTerm_thetaProd`](../../Sharpness/LeastValuation.lean/18-constantCoeff_thetaProd-and-3-more.md#frag-6516accd) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
+- [`leastValLE_of_copySubst`](../../Sharpness/LeastValuation.lean/20-leastValLE_of_copySubst.md#frag-95264211) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
+- [`leastValLE_of_rescale`](../../Sharpness/LeastValuation.lean/21-leastValLE_of_rescale.md#frag-2645fb59) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
+- [`LeastValLE.exists_monomial`](../../Sharpness/LeastValuation.lean/22-LeastValLE.exists_monomial.md#frag-8973c230) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
+- [`scaledThetaProd`](../../Sharpness/LeastValuation.lean/24-scaledThetaProd.md#frag-3ec31589) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
+- [`scaledThetaProd_eq_prod_subst`](../../Sharpness/LeastValuation.lean/26-scaledThetaProd_eq_prod_subst.md#frag-3dbd4802) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
 - [`leastValLE_of_unit_coefficients`](../../Sharpness/LeastValuation.lean/30-leastValLE_of_unit_coefficients.md#frag-b927e36c) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
 - [`leastValLE_zero_of_span`](../../Sharpness/LeastValuation.lean/31-leastValLE_zero_of_span.md#frag-d2bf53ad) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
+- [`thetaProd_mem_jetRing`](../../Vacuum/JetIntegrality.lean/05-mem_jetRing_of_mem_multiSeriesRing-and-4-more.md#frag-b23cc063) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
+- [`norm_jet_thetaProd_pow_mul_le_one`](../../Vacuum/JetIntegrality.lean/08-norm_jet_thetaProd_pow_mul_le_one.md#frag-ac7834ed) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
+- [`CMLattice.exists_prod_twistedTranslate_eq_thetaProd_mul`](../../Vacuum/StandardDataProducts.lean/06-CMLattice.exists_prod_twistedTranslate_eq_thetaProd_mul.md#frag-64bcf794) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 - [`mem_thetaMultiples_of_jetSeries_eq_prod`](../../Vacuum/StandardDataProducts.lean/21-mem_thetaMultiples_of_jetSeries_eq_prod.md#frag-d6249cf4) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 <!-- /frag:links -->
 
@@ -69,7 +69,7 @@ content_hash: 2b44b6f1c034
 ## 1 · `CMLattice.thetaProd` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8b22a4b9a58a noted=8b22a4b9a58a -->

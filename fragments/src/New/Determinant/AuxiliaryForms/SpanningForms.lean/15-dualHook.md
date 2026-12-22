@@ -42,16 +42,16 @@ content_hash: 204696695e3e
 - [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 
 **Used by:**
-- [`exists_lowerChain_integral_and_weylNormSq_le`](26-exists_lowerChain_integral_and_weylNormSq_le.md#frag-0f4792eb)
-- [`mem_embValRing_of_dualPairing_eq_dualHook_mul`](17-mem_embValRing_of_dualPairing_eq_dualHook_mul.md#frag-335be37d)
 - [`dualHook_mul_exp_le`](16-dualHook_mul_exp_le.md#frag-f7733070)
+- [`mem_embValRing_of_dualPairing_eq_dualHook_mul`](17-mem_embValRing_of_dualPairing_eq_dualHook_mul.md#frag-335be37d)
+- [`exists_lowerChain_integral_and_weylNormSq_le`](26-exists_lowerChain_integral_and_weylNormSq_le.md#frag-0f4792eb)
 <!-- /frag:links -->
 
 <a id="frag-dfdbc986"></a>
 ## 1 · `dualHook` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=62c89158dd86 noted=62c89158dd86 -->

@@ -44,7 +44,7 @@
 | 32 | [`exists_planeConstantTerm_eq_thetaLarge_cone`](32-exists_planeConstantTerm_eq_thetaLarge_cone.md) | theorem | 904–922 | — | — | ⬜ | *not described yet* |
 | 33 | [`exists_planeConstantTerm_eq_thetaLarge_dualCone`](33-exists_planeConstantTerm_eq_thetaLarge_dualCone.md) | theorem | 925–951 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ConstantTerm.lean](../ConstantTerm.lean/README.md) · [FiniteTateIntegral.lean](../FiniteTateIntegral.lean/README.md) · [LineGaussSums.lean](../LineGaussSums.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/Tower/ConstantTerm.lean`](../ConstantTerm.lean/README.md) · [`src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`](../FiniteTateIntegral.lean/README.md) · [`src/Lib/SiegelWeil/Tower/LineGaussSums.lean`](../LineGaussSums.lean/README.md)
 
-**Used by files:** [FunctionalEquation.lean](../FunctionalEquation.lean/README.md) · [ConeImage.lean](../../../../New/Determinant/Exchange/ConeImage.lean/README.md) · [LargeTriple.lean](../../../../New/Determinant/Exchange/LargeTriple.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`](../FunctionalEquation.lean/README.md) · [`src/New/Determinant/Exchange/ConeImage.lean`](../../../../New/Determinant/Exchange/ConeImage.lean/README.md) · [`src/New/Determinant/Exchange/LargeTriple.lean`](../../../../New/Determinant/Exchange/LargeTriple.lean/README.md)
 <!-- /frag:index -->

@@ -46,7 +46,7 @@ content_hash: 80fbdb1a2aa9
 ## 1 · `IsRootQuotient.mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cfb5c75adbb8 noted=cfb5c75adbb8 -->

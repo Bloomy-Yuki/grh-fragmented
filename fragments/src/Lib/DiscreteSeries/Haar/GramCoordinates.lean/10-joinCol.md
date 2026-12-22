@@ -40,22 +40,22 @@ content_hash: 752c642fa4c9
 - [`toCol`](06-toCol.md#frag-7c72c346)
 
 **Used by:**
-- [`apply_gramCoords_joinCol`](../TotalMass.lean/11-apply_gramCoords_joinCol.md#frag-056851de) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
-- [`dualFrameOfGram`](../../../../New/Spanning/Bessel/MeanValue.lean/07-dualFrameOfGram.md#frag-08b19f7e) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`HasGramDensity.succ`](../TotalMass.lean/10-HasGramDensity.succ.md#frag-176bf100) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
-- [`continuous_joinCol`, `measurePreserving_joinCol`, `joinCol_inl`, `mul_joinCol`, `joinCol_inr`](11-joinCol_inl-and-7-more.md#frag-1cdf498f)
-- [`HasGramDensity.lintegral_conjTranspose_mulVec`](../TotalMass.lean/09-HasGramDensity.lintegral_conjTranspose_mulVec.md#frag-4dc4cf99) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
-- [`lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram`](../../../../New/Spanning/Bessel/MeanValue.lean/13-lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram.md#frag-53b61b14) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`joinCol_castSucc`, `joinCol_last`](../../../../New/Spanning/Bessel/MeanValue.lean/06-joinCol_castSucc-and-1-more.md#frag-65dcdbd4) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`LeGramFibre.insert`](../GramFibre.lean/16-LeGramFibre.insert.md#frag-8dab24d0) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`joinCol_inl`, `joinCol_inr`, `continuous_joinCol`, `measurePreserving_joinCol`, `mul_joinCol`](11-joinCol_inl-and-7-more.md#frag-664a9f54)
 - [`LeGramFibre.append_vector`](../GramFibre.lean/13-LeGramFibre.append_vector.md#frag-aa3bd589) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`LeGramFibre.insert`](../GramFibre.lean/16-LeGramFibre.insert.md#frag-8dab24d0) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`HasGramDensity.lintegral_conjTranspose_mulVec`](../TotalMass.lean/09-HasGramDensity.lintegral_conjTranspose_mulVec.md#frag-4dc4cf99) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
+- [`HasGramDensity.succ`](../TotalMass.lean/10-HasGramDensity.succ.md#frag-7ec07a18) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
+- [`apply_gramCoords_joinCol`](../TotalMass.lean/11-apply_gramCoords_joinCol.md#frag-056851de) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
+- [`joinCol_castSucc`, `joinCol_last`](../../../../New/Spanning/Bessel/MeanValue.lean/06-joinCol_castSucc-and-1-more.md#frag-65dcdbd4) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`dualFrameOfGram`](../../../../New/Spanning/Bessel/MeanValue.lean/07-dualFrameOfGram.md#frag-08b19f7e) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram`](../../../../New/Spanning/Bessel/MeanValue.lean/13-lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram.md#frag-53b61b14) · `src/New/Spanning/Bessel/MeanValue.lean`
 <!-- /frag:links -->
 
 <a id="frag-cbfc6846"></a>
 ## 1 · `joinCol` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dd6978c5f53b noted=dd6978c5f53b -->

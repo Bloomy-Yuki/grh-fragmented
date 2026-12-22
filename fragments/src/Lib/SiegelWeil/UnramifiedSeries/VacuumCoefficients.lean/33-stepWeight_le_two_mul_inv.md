@@ -50,7 +50,7 @@ content_hash: d7c96a2dfdd6
 ## 1 · `stepWeight_le_two_mul_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=00fbf37efdd5 noted=00fbf37efdd5 -->

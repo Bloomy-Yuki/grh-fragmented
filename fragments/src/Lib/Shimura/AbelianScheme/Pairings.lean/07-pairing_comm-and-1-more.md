@@ -42,9 +42,9 @@ content_hash: fe7c0fe1c560
 - [`pull_comp`](../../../General/Geometry/LineBundles.lean/49-pull_picClass-and-2-more.md#frag-3487761b) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`pairing_pow_smul_adjoint`](../../ThetaModuli/ThetaFamilyRigidity.lean/11-pairing_pow_smul_adjoint.md#frag-0d96cead) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
-- [`eq_of_comp_eq_of_pull_picClass_eq`](../../CongruenceRelation/HeckeNeighbours.lean/21-eq_of_comp_eq_of_pull_picClass_eq.md#frag-0fc74d20) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`exists_factor_of_conj_pow_smul_factors`](../../CongruenceRelation/HeckeNeighbours.lean/20-exists_factor_of_conj_pow_smul_factors.md#frag-c47a779e) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`eq_of_comp_eq_of_pull_picClass_eq`](../../CongruenceRelation/HeckeNeighbours.lean/21-eq_of_comp_eq_of_pull_picClass_eq.md#frag-0fc74d20) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`pairing_pow_smul_adjoint`](../../ThetaModuli/ThetaFamilyRigidity.lean/11-pairing_pow_smul_adjoint.md#frag-0d96cead) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`pairing_smul_eq_of_comp_eq_smul`](../../CongruenceRelation/HeckeNeighbours.lean/19-pairing_smul_eq_of_comp_eq_smul.md#frag-15ae65f8) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`IsTwistedReduction.comp_nsmul_id_eq_zero`](../../CongruenceRelation/HeckeNeighbours.lean/27-IsTwistedReduction.comp_nsmul_id_eq_zero.md#frag-5f65a7fd) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelGU`](../../IntegralModel/UniversalFamily.lean/23-ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelG.md#frag-cb1eb029) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`

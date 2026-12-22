@@ -47,28 +47,28 @@ content_hash: cdbc6bbf0b70
 - [`exists_decay_bound`](18-exists_decay_bound.md#frag-32da72a4)
 
 **Used by:**
-- [`HCParam.HasLargeGap.isIdempotentKernel_dsKernel`](../../Rigidity/KernelFixes.lean/08-HCParam.HasLargeGap.isIdempotentKernel_dsKernel.md#frag-4fb8e993) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`_root_.New.dsCoeff_schur_orthogonality`](22-_root_.New.dsCoeff_schur_orthogonality.md#frag-a3166ac3)
+- [`HCParam.HasLargeGap.isIdempotentKernel_dsKernel`](../../Rigidity/KernelFixes.lean/08-HCParam.HasLargeGap.isIdempotentKernel_dsKernel.md#frag-4fb8e993) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`integratedRep_eq_zero_of_notMem_rootCone`](../../Rigidity/KernelFixes.lean/13-integratedRep_eq_zero_of_notMem_rootCone.md#frag-bdc17fa1) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`toL2`](23-toL2.md#frag-3ea926e1)
 - [`exists_kType_multiplicity`](../../Character/MultiplicityOrbitalIntegral.lean/07-exists_kType_multiplicity.md#frag-7288139f) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`toL2`](23-toL2.md#frag-3ea926e1)
 - [`integral_formalDegree_mul_two_div_norm_pow_le`](43-integral_formalDegree_mul_two_div_norm_pow_le.md#frag-f048e098)
-- [`New.Exchange.poincare_period_translatedCoeff_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/11-New.Exchange.poincare_period_translatedCoeff_eq_zero.md#frag-0ba23b37) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`besselBallVolume_le_of_period`](../../../../New/Spanning/Bessel/LargeFunction.lean/32-besselBallVolume_le_of_period.md#frag-168f8a40) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`IsBesselFunction.lintegral_enorm_sq_integral_inner_translate`](../../../../New/Spanning/Bessel/SchurBound.lean/08-IsBesselFunction.lintegral_enorm_sq_integral_inner_translate.md#frag-178ea3bb) · `src/New/Spanning/Bessel/SchurBound.lean`
-- [`convolve_besselAverage`](../../../../New/Spanning/Bessel/LargeFunction.lean/28-convolve_besselAverage.md#frag-3555bf22) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`integrable_besselAverage`](../../../../New/Spanning/Bessel/LargeFunction.lean/30-integrable_besselAverage.md#frag-41981a6f) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`integral_norm_holMinorsPi_mul_pow_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/23-integral_norm_holMinorsPi_mul_pow_le.md#frag-51ec09b5) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`New.Exchange.norm_typeKernel_inv_mul_sub_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/09-New.Exchange.norm_typeKernel_inv_mul_sub_le.md#frag-79c2e432) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`integral_norm_holMinorsPi_sq_pos`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/22-integral_norm_holMinorsPi_sq_pos.md#frag-8407c39c) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent`](../../Character/FormalDegree.lean/21-formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent.md#frag-f78c6e52) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
 - [`New.Exchange.integral_typeKernelMajorant_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/08-New.Exchange.integral_typeKernelMajorant_le.md#frag-8a76ead0) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`lintegral_formalDegree_mul_decay_le`](../../../../New/Spanning/Bessel/CutTailBound.lean/03-lintegral_formalDegree_mul_decay_le.md#frag-9c08419e) · `src/New/Spanning/Bessel/CutTailBound.lean`
-- [`formalDegree_mul_volume_ball_le`](../../../../New/Spanning/Bessel/CutTailBound.lean/05-formalDegree_mul_volume_ball_le.md#frag-aac8f98f) · `src/New/Spanning/Bessel/CutTailBound.lean`
+- [`New.Exchange.norm_typeKernel_inv_mul_sub_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/09-New.Exchange.norm_typeKernel_inv_mul_sub_le.md#frag-79c2e432) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.poincare_period_translatedCoeff_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/11-New.Exchange.poincare_period_translatedCoeff_eq_zero.md#frag-0ba23b37) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`New.Exchange.norm_dsKernel_mul_pow_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/13-New.Exchange.norm_dsKernel_mul_pow_le.md#frag-bb95640a) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`New.Exchange.integral_translatedCoeff_mul_eq_prod`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/14-New.Exchange.integral_translatedCoeff_mul_eq_prod.md#frag-c0367e11) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`exists_besselSystem`](../../../../New/Spanning/Bessel/FillingData.lean/14-exists_besselSystem.md#frag-c65938ee) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`integral_norm_holMinorsPi_sq_pos`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/22-integral_norm_holMinorsPi_sq_pos.md#frag-8407c39c) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`integral_norm_holMinorsPi_mul_pow_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/23-integral_norm_holMinorsPi_mul_pow_le.md#frag-51ec09b5) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`lintegral_formalDegree_mul_decay_le`](../../../../New/Spanning/Bessel/CutTailBound.lean/03-lintegral_formalDegree_mul_decay_le.md#frag-9c08419e) · `src/New/Spanning/Bessel/CutTailBound.lean`
 - [`formalDegree_mul_lintegral_decay_le`](../../../../New/Spanning/Bessel/CutTailBound.lean/04-formalDegree_mul_lintegral_decay_le.md#frag-de8c2037) · `src/New/Spanning/Bessel/CutTailBound.lean`
-- [`formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent`](../../Character/FormalDegree.lean/21-formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent.md#frag-f78c6e52) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`formalDegree_mul_volume_ball_le`](../../../../New/Spanning/Bessel/CutTailBound.lean/05-formalDegree_mul_volume_ball_le.md#frag-aac8f98f) · `src/New/Spanning/Bessel/CutTailBound.lean`
+- [`exists_besselSystem`](../../../../New/Spanning/Bessel/FillingData.lean/14-exists_besselSystem.md#frag-c65938ee) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`convolve_besselAverage`](../../../../New/Spanning/Bessel/LargeFunction.lean/28-convolve_besselAverage.md#frag-3555bf22) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`integrable_besselAverage`](../../../../New/Spanning/Bessel/LargeFunction.lean/30-integrable_besselAverage.md#frag-41981a6f) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`besselBallVolume_le_of_period`](../../../../New/Spanning/Bessel/LargeFunction.lean/32-besselBallVolume_le_of_period.md#frag-168f8a40) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`IsBesselFunction.lintegral_enorm_sq_integral_inner_translate`](../../../../New/Spanning/Bessel/SchurBound.lean/08-IsBesselFunction.lintegral_enorm_sq_integral_inner_translate.md#frag-178ea3bb) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`re_integratedRep_dsKernel_pos`](../../Rigidity/KernelFixes.lean/14-re_integratedRep_dsKernel_pos.md#frag-f163ee5c) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 <!-- /frag:links -->
 

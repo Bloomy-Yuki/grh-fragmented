@@ -42,7 +42,7 @@
 | 30 | [`apply_diagonalPermModule_eq_of_affine`](30-apply_diagonalPermModule_eq_of_affine.md) | lemma | 564–616 | — | — | ⬜ | *not described yet* |
 | 31 | [`IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective`](31-IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective.md) | lemma | 619–685 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ContinuousCocycles.lean](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/README.md)
 
-**Used by files:** [DualityInequality.lean](../../../ClassField/LocalDuality/DualityInequality.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/LocalDuality/DualityInequality.lean`](../../../ClassField/LocalDuality/DualityInequality.lean/README.md)
 <!-- /frag:index -->

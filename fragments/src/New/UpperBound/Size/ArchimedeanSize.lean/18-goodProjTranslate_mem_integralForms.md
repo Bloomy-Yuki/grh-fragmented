@@ -58,8 +58,8 @@ content_hash: a3f1f88561e5
 - [`norm_le_one_of_isIntegral`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/23-norm_le_one_of_isIntegral-and-1-more.md#frag-a8685b3e) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
-- [`normalizedPoincare_mem_integralVectors`](../../../Reduction/ShortAndEnough.lean/18-normalizedPoincare_mem_integralVectors.md#frag-5d89f66d) · `src/New/Reduction/ShortAndEnough.lean`
 - [`exists_span_isAuxiliaryForm_eq_top`](../../../Determinant/Twist/LongForms.lean/03-exists_span_isAuxiliaryForm_eq_top.md#frag-d8c5f710) · `src/New/Determinant/Twist/LongForms.lean`
+- [`normalizedPoincare_mem_integralVectors`](../../../Reduction/ShortAndEnough.lean/18-normalizedPoincare_mem_integralVectors.md#frag-5d89f66d) · `src/New/Reduction/ShortAndEnough.lean`
 <!-- /frag:links -->
 
 <a id="frag-877e8f2a"></a>

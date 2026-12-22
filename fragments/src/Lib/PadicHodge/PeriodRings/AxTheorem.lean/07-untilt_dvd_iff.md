@@ -38,14 +38,14 @@ content_hash: 9fe2e78e0c4a
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`z_dvd_sub`](../../Kisin/Bicommutant.lean/28-z_dvd_sub.md#frag-0f60d0d9) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
-- [`zTau_mul_E_dvd_smul_sub`](../../Kisin/KummerChartDeRham.lean/11-zTau_mul_E_dvd_smul_sub.md#frag-265a4def) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
-- [`OFlat.exists_dvd_pow`](../Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-601bb6b2) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`exists_crysPeriodAlgebra`](../../../PadicComparison/Crystalline/ComparisonMap.lean/05-exists_crysPeriodAlgebra.md#frag-78e4a43a) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`dvd_of_untilt_dvd`](../../../PadicComparison/Descent/TestCovers.lean/07-dvd_of_untilt_dvd.md#frag-9c696265) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`z_dvd_sub`](../../Kisin/Bicommutant.lean/28-z_dvd_sub.md#frag-0f60d0d9) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`zTau_mul_E_dvd_smul_sub`](../../Kisin/KummerChartDeRham.lean/11-zTau_mul_E_dvd_smul_sub.md#frag-265a4def) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`theta_eq_zero_iff_dvd_of_untilt_dvd`](../Ainf.lean/39-theta_eq_zero_iff_dvd_of_untilt_dvd.md#frag-d419d0c3) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`OFlat.exists_dvd_pow`](../Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-601bb6b2) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`untilt_eq_zero_iff`](08-untilt_eq_zero_iff.md#frag-a03fdb07)
 - [`instance : ValuationRing (PreTilt R p)`](11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-aa6091c4)
-- [`theta_eq_zero_iff_dvd_of_untilt_dvd`](../Ainf.lean/39-theta_eq_zero_iff_dvd_of_untilt_dvd.md#frag-d419d0c3) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 <!-- /frag:links -->
 
 <a id="frag-0ae50fcb"></a>

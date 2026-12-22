@@ -39,17 +39,17 @@ content_hash: 0a8f754a4f8f
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`productDatum`](../ThreeExchanges.lean/27-productDatum.md#frag-1afdea23) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`rowStabilizer`](03-rowStabilizer.md#frag-d97c92d6)
 - [`columnDatum_mul_ite_eq_ite_mem_rowStabilizer`](05-columnDatum_mul_ite_eq_ite_mem_rowStabilizer.md#frag-2e74e120)
 - [`stdClassSum_rowStabilizer_eq`](17-stdClassSum_rowStabilizer_eq.md#frag-3e748f3f)
-- [`rowStabilizer`](03-rowStabilizer.md#frag-d97c92d6)
+- [`productDatum`](../ThreeExchanges.lean/27-productDatum.md#frag-1afdea23) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-882533eb"></a>
 ## 1 · `FixesColsOff` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d661771debc8 noted=d661771debc8 -->

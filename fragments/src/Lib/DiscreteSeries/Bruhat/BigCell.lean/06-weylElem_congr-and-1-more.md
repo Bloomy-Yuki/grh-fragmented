@@ -47,8 +47,8 @@ content_hash: d038430169d5
 - [`IsIntMatrix.sub`](../../../General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-ad46f0ed) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`weylElem_padTuple`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/13-injective_bigCellTerm-and-1-more.md#frag-5b962712) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`big_cell_factors_unique`](14-big_cell_factors_unique.md#frag-dfcf183c)
+- [`weylElem_padTuple`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/13-injective_bigCellTerm-and-1-more.md#frag-5b962712) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`heisenbergElem_mem_intGL`](07-heisenbergElem_mem_intGL.md#frag-5f1e8638)
 - [`weylOn_mem_intGL`](08-weylOn_mem_intGL.md#frag-ffb6f447)
 <!-- /frag:links -->

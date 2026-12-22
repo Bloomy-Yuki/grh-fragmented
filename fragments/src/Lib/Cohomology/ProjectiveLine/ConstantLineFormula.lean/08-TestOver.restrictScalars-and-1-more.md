@@ -44,9 +44,9 @@ content_hash: f5c67dee6539
 - [`sectionMap`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-0731ca77) · `src/Lib/Cohomology/TorsionTheories.lean`
 
 **Used by:**
-- [`isBijective_restrict_restrictScalars_iff`](../../SmoothBaseChange.lean/06-isBijective_restrict_restrictScalars_iff.md#frag-27a1d264) · `src/Lib/Cohomology/SmoothBaseChange.lean`
+- [`hasUniversalPoints_structurePt`](09-hasUniversalPoints_structurePt.md#frag-fe337466)
+- [`isBijective_restrict_restrictScalars_iff`](../../SmoothBaseChange.lean/06-isBijective_restrict_restrictScalars_iff.md#frag-f4e05c18) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [`isTestCohomEquiv_baseChangeTransition`](../../SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-c686dcaa) · `src/Lib/Cohomology/SmoothBaseChange.lean`
-- [`hasUniversalPoints_structurePt`](09-hasUniversalPoints_structurePt.md#frag-fd05d393)
 <!-- /frag:links -->
 
 <a id="frag-18927a53"></a>

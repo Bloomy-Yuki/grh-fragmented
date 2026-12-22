@@ -56,7 +56,7 @@ content_hash: 4731961d1a86
 ## 1 · `hasJumpsAt_zero_of_finite_image_inertia` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a4ba7e6bc951 noted=a4ba7e6bc951 -->

@@ -42,69 +42,69 @@ content_hash: c9ea7857cc36
 - [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`exists_padic_field_of_form_values`](../../../GaloisRep/WeightCongruence.lean/05-exists_padic_field_of_form_values.md#frag-0667fb4e) · `src/Lib/GaloisRep/WeightCongruence.lean`
-- [`weylNormSq_restrictedChain_le`](../../../../New/UpperBound/Size/ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-0677f356) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`firstFactorSize_sq_le_exp`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/05-firstFactorSize_sq_le_exp.md#frag-0a1baf7b) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
-- [`range_sourceFormOfValues`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/35-range_sourceFormOfValues.md#frag-10cee483) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`rationalPart_eq`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/23-rationalPart_eq.md#frag-12896e4a) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`lift_modDatum_eq_zero_of_mem_span`](../../../SiegelWeil/Reproduction.lean/09-lift_modDatum_eq_zero_of_mem_span.md#frag-13429c1f) · `src/Lib/SiegelWeil/Reproduction.lean`
-- [`sourceFormOfValues_apply_rep`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/34-sourceFormOfValues_apply_rep.md#frag-1795c095) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`New.Selmer.isNegligible_padicValNat_card_stdClasses`](../../../../New/Congruences/FitTwistsExist.lean/11-New.Selmer.isNegligible_padicValNat_card_stdClasses.md#frag-17dd85b2) · `src/New/Congruences/FitTwistsExist.lean`
-- [`Selmer.DenominatorLe.norm_card_mul_inner_starProjection_le`](../../../../New/OneLift/HeckeValues/CentralAction.lean/14-Selmer.DenominatorLe.norm_card_mul_inner_starProjection_le.md#frag-1a72d772) · `src/New/OneLift/HeckeValues/CentralAction.lean`
-- [`RowChoice`, `SecondFactorClasses`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
-- [`New.Selmer.exists_mFoldTwist_hasDenominatorsLe`](../../../../New/Congruences/FitTwistsExist.lean/19-New.Selmer.exists_mFoldTwist_hasDenominatorsLe.md#frag-1b18d141) · `src/New/Congruences/FitTwistsExist.lean`
-- [`IsJointlyInvariant.sum_chain_eq_sum_kernelProduct`](../../../../New/UpperBound/Objects/LiftChains.lean/13-IsJointlyInvariant.sum_chain_eq_sum_kernelProduct.md#frag-1fe39064) · `src/New/UpperBound/Objects/LiftChains.lean`
-- [`eq_of_origin_eq_of_mem_parahoric`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/25-eq_of_origin_eq_of_mem_parahoric.md#frag-2055b69b) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`mul_sumDegreeOf_le`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/06-mul_sumDegreeOf_le.md#frag-20bdaae7) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`HeckeEdges`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/19-HeckeEdges.md#frag-287c7fd4) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`trivialLift_apply`](../../../../New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean/06-trivialLift_apply.md#frag-307f01b1) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
-- [`LValueData.isOrthogonalToFalseLifts_sum_normalizedCentralOp_inv`](../../../../New/OneLift/HeckeValues/CentralAction.lean/13-LValueData.isOrthogonalToFalseLifts_sum_normalizedCentralOp_.md#frag-3347d88a) · `src/New/OneLift/HeckeValues/CentralAction.lean`
-- [`TrivialLiftIndex`](../../../../New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean/11-TrivialLiftIndex-and-1-more.md#frag-36251e73) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
-- [`sum_classPoints_succ`](../../../../New/UpperBound/Objects/LiftChains.lean/12-sum_classPoints_succ.md#frag-37e86d9a) · `src/New/UpperBound/Objects/LiftChains.lean`
-- [`reproducing_formula_modKernel`](../../../SiegelWeil/Reproduction.lean/10-reproducing_formula_modKernel.md#frag-3855bc06) · `src/Lib/SiegelWeil/Reproduction.lean`
-- [`New.Data.CriticalPair.normSqAt_trivialLift_le`](../../../../New/OneLift/HeckeValues/AlgebraicPartSize.lean/03-New.Data.CriticalPair.normSqAt_trivialLift_le.md#frag-39e1071f) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`exists_reps_integralAbove`](12-exists_reps_integralAbove.md#frag-3d4388cb)
-- [`card_stdClasses_le_exp`](../../../../New/UpperBound/Size/Estimates.lean/15-card_stdClasses_le_exp.md#frag-4c26c891) · `src/New/UpperBound/Size/Estimates.lean`
-- [`exists_isIntegralMeasure_norm_sq_detPeriod`](../../../../New/Congruences/Selmer/ClassSums.lean/09-exists_isIntegralMeasure_norm_sq_detPeriod.md#frag-55861ca8) · `src/New/Congruences/Selmer/ClassSums.lean`
-- [`card_stdClasses_le_exp_mul_log`](../../../../New/UpperBound/Size/Estimates.lean/14-card_stdClasses_le_exp_mul_log.md#frag-56a315ab) · `src/New/UpperBound/Size/Estimates.lean`
-- [`LevelForm.eq_zero_of_innerAt_self`](29-LevelForm.eq_zero_of_innerAt_self.md#frag-56be9ae0)
-- [`card_stdClasses_le_exp_of_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/38-card_stdClasses_le_exp_of_le.md#frag-5850af88) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`ClassEdges`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/18-ClassEdges.md#frag-5d8d5fc9) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`colengthDvd_integralFormsAt_diagPointN`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/09-colengthDvd_integralFormsAt_diagPointN.md#frag-5e2268a7) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`card_stdClasses_lastPathLevel_le`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/09-card_stdClasses_lastPathLevel_le.md#frag-6cd602d1) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent`](../../../../New/OneLift/HeckeValues/CentralAction.lean/12-LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent.md#frag-70bbd54a) · `src/New/OneLift/HeckeValues/CentralAction.lean`
-- [`IsJointlyInvariant.sum_chain_mem_nsmul`](../../../../New/UpperBound/Objects/LiftChains.lean/16-IsJointlyInvariant.sum_chain_mem_nsmul.md#frag-7346aeb9) · `src/New/UpperBound/Objects/LiftChains.lean`
-- [`norm_lastPathPeriod_le`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/11-norm_lastPathPeriod_le.md#frag-7a62836a) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`_root_.New.LevelPlaces.LevelForm.normSqAt_pos`](../../../../New/OneLift/LiftVolumeHeight.lean/05-_root_.New.LevelPlaces.LevelForm.normSqAt_pos.md#frag-7b6cf043) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`Selmer.DenominatorLe.norm_inner_starProjection_le`](../../../../New/OneLift/HeckeValues/CentralAction.lean/15-Selmer.DenominatorLe.norm_inner_starProjection_le.md#frag-7d61dc16) · `src/New/OneLift/HeckeValues/CentralAction.lean`
-- [`New.Selmer.sum_clearingBound_add_padicValNat_le`](../../../../New/Congruences/FitTwistsExist.lean/12-New.Selmer.sum_clearingBound_add_padicValNat_le.md#frag-7e295cb0) · `src/New/Congruences/FitTwistsExist.lean`
 - [`instance : Fintype (StdClasses K)`](13-instance-Fintype-StdClasses-K.md#frag-86d85663)
-- [`chainCombination_eq_sum`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/06-chainCombination_eq_sum.md#frag-89b29738) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
-- [`embFin_rationalPart`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/22-embFin_rationalPart.md#frag-933a6b36) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`New.Space.stdClasses_eq_of_gram_eq`](../../../../New/UpperBound/Size/ClassCount.lean/05-New.Space.stdClasses_eq_of_gram_eq.md#frag-95cde41e) · `src/New/UpperBound/Size/ClassCount.lean`
-- [`exists_isTestForm_le_norm_inner_trivialLift`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/19-exists_isTestForm_le_norm_inner_trivialLift.md#frag-9a33f5e7) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`_root_.New.DescentPair.exists_smul_mem_integralForms_maximal`](../../../../New/OneLift/LiftVolumeHeight.lean/06-_root_.New.DescentPair.exists_smul_mem_integralForms_maximal.md#frag-9b7cf8af) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`nonempty_heckeEdges`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/21-nonempty_heckeEdges.md#frag-a69b4a9b) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`New.Space.card_stdClasses_le`](../../../../New/UpperBound/Size/ClassCount.lean/06-New.Space.card_stdClasses_le.md#frag-a6e999a0) · `src/New/UpperBound/Size/ClassCount.lean`
-- [`sumDegreeOf`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/04-sumDegreeOf.md#frag-bdd81ced) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`classPoints_of_le`](../../../../New/UpperBound/Objects/LiftChains.lean/09-classPoints_of_le.md#frag-beed7c41) · `src/New/UpperBound/Objects/LiftChains.lean`
-- [`M_pow_denominatorExponent_sq_mul_le_exp`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/40-M_pow_denominatorExponent_sq_mul_le_exp.md#frag-bf902ec7) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`padicModel_mem_uniformClosure`](../../../GaloisRep/WeightCongruence.lean/20-padicModel_mem_uniformClosure.md#frag-c5055112) · `src/Lib/GaloisRep/WeightCongruence.lean`
-- [`New.exists_isRegularFamily`](../../../../New/Congruences/FitTwistsExist.lean/20-New.exists_isRegularFamily.md#frag-cd182b5e) · `src/New/Congruences/FitTwistsExist.lean`
-- [`exists_lastPathPeriod_mem_smul_norm_le`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/35-exists_lastPathPeriod_mem_smul_norm_le.md#frag-d4816b52) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`weylNormSq_stdClassSum_stdClassSum_le`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/15-weylNormSq_stdClassSum_stdClassSum_le.md#frag-d4d71a3a) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`LevelForm.eq_zero_of_innerAt_self`](29-LevelForm.eq_zero_of_innerAt_self.md#frag-56be9ae0)
 - [`ValueIndex`](44-ValueIndex-and-2-more.md#frag-de4a1d3a)
-- [`classPoints`](../../../../New/UpperBound/Objects/LiftChains.lean/08-IsJointlyInvariant-and-1-more.md#frag-e7bc5297) · `src/New/UpperBound/Objects/LiftChains.lean`
-- [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`sourceFormOfValues`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/33-sourceFormOfValues.md#frag-eba8d172) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`exists_padic_field_of_form_values`](../../../GaloisRep/WeightCongruence.lean/05-exists_padic_field_of_form_values.md#frag-0667fb4e) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`padicModel_mem_uniformClosure`](../../../GaloisRep/WeightCongruence.lean/20-padicModel_mem_uniformClosure.md#frag-c5055112) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`lift_modDatum_eq_zero_of_mem_span`](../../../SiegelWeil/Reproduction.lean/09-lift_modDatum_eq_zero_of_mem_span.md#frag-13429c1f) · `src/Lib/SiegelWeil/Reproduction.lean`
+- [`reproducing_formula_modKernel`](../../../SiegelWeil/Reproduction.lean/10-reproducing_formula_modKernel.md#frag-e0c7cc41) · `src/Lib/SiegelWeil/Reproduction.lean`
+- [`New.Selmer.isNegligible_padicValNat_card_stdClasses`](../../../../New/Congruences/FitTwistsExist.lean/11-New.Selmer.isNegligible_padicValNat_card_stdClasses.md#frag-ae84c01e) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.Selmer.sum_clearingBound_add_padicValNat_le`](../../../../New/Congruences/FitTwistsExist.lean/12-New.Selmer.sum_clearingBound_add_padicValNat_le.md#frag-c7d8a53d) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.Selmer.exists_mFoldTwist_hasDenominatorsLe`](../../../../New/Congruences/FitTwistsExist.lean/19-New.Selmer.exists_mFoldTwist_hasDenominatorsLe.md#frag-1b18d141) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.exists_isRegularFamily`](../../../../New/Congruences/FitTwistsExist.lean/20-New.exists_isRegularFamily.md#frag-cd182b5e) · `src/New/Congruences/FitTwistsExist.lean`
+- [`exists_isIntegralMeasure_norm_sq_detPeriod`](../../../../New/Congruences/Selmer/ClassSums.lean/09-exists_isIntegralMeasure_norm_sq_detPeriod.md#frag-55861ca8) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`exists_lastPathPeriod_mem_smul_norm_le`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/35-exists_lastPathPeriod_mem_smul_norm_le.md#frag-fb801df6) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`card_stdClasses_lastPathLevel_le`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/09-card_stdClasses_lastPathLevel_le.md#frag-6cd602d1) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`norm_lastPathPeriod_le`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/11-norm_lastPathPeriod_le.md#frag-7a62836a) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`SecondFactorClasses`, `RowChoice`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`firstFactorSize_sq_le_exp`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/05-firstFactorSize_sq_le_exp.md#frag-0a1baf7b) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`weylNormSq_stdClassSum_stdClassSum_le`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/15-weylNormSq_stdClassSum_stdClassSum_le.md#frag-d4d71a3a) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`card_stdClasses_le_exp_of_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/38-card_stdClasses_le_exp_of_le.md#frag-5850af88) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`M_pow_denominatorExponent_sq_mul_le_exp`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/40-M_pow_denominatorExponent_sq_mul_le_exp.md#frag-bf902ec7) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`trivialLift_apply`](../../../../New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean/06-trivialLift_apply.md#frag-531a9cd7) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`TrivialLiftIndex`](../../../../New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean/11-TrivialLiftIndex-and-1-more.md#frag-36251e73) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`New.Data.CriticalPair.normSqAt_trivialLift_le`](../../../../New/OneLift/HeckeValues/AlgebraicPartSize.lean/03-New.Data.CriticalPair.normSqAt_trivialLift_le.md#frag-39e1071f) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent`](../../../../New/OneLift/HeckeValues/CentralAction.lean/12-LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent.md#frag-7619b30f) · `src/New/OneLift/HeckeValues/CentralAction.lean`
+- [`LValueData.isOrthogonalToFalseLifts_sum_normalizedCentralOp_inv`](../../../../New/OneLift/HeckeValues/CentralAction.lean/13-LValueData.isOrthogonalToFalseLifts_sum_normalizedCentralOp_.md#frag-3347d88a) · `src/New/OneLift/HeckeValues/CentralAction.lean`
+- [`Selmer.DenominatorLe.norm_card_mul_inner_starProjection_le`](../../../../New/OneLift/HeckeValues/CentralAction.lean/14-Selmer.DenominatorLe.norm_card_mul_inner_starProjection_le.md#frag-70a0623f) · `src/New/OneLift/HeckeValues/CentralAction.lean`
+- [`Selmer.DenominatorLe.norm_inner_starProjection_le`](../../../../New/OneLift/HeckeValues/CentralAction.lean/15-Selmer.DenominatorLe.norm_inner_starProjection_le.md#frag-a7753198) · `src/New/OneLift/HeckeValues/CentralAction.lean`
+- [`exists_isTestForm_le_norm_inner_trivialLift`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/19-exists_isTestForm_le_norm_inner_trivialLift.md#frag-9a33f5e7) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`_root_.New.LevelPlaces.LevelForm.normSqAt_pos`](../../../../New/OneLift/LiftVolumeHeight.lean/05-_root_.New.LevelPlaces.LevelForm.normSqAt_pos.md#frag-7b6cf043) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`_root_.New.DescentPair.exists_smul_mem_integralForms_maximal`](../../../../New/OneLift/LiftVolumeHeight.lean/06-_root_.New.DescentPair.exists_smul_mem_integralForms_maximal.md#frag-9b7cf8af) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`chainCombination_eq_sum`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/06-chainCombination_eq_sum.md#frag-89b29738) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
+- [`sumDegreeOf`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/04-sumDegreeOf.md#frag-bdd81ced) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
+- [`mul_sumDegreeOf_le`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/06-mul_sumDegreeOf_le.md#frag-20bdaae7) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
+- [`colengthDvd_integralFormsAt_diagPointN`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/09-colengthDvd_integralFormsAt_diagPointN.md#frag-5e2268a7) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
+- [`ClassEdges`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/18-ClassEdges.md#frag-5d8d5fc9) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`HeckeEdges`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/19-HeckeEdges.md#frag-287c7fd4) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`nonempty_heckeEdges`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/21-nonempty_heckeEdges.md#frag-a69b4a9b) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`embFin_rationalPart`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/22-embFin_rationalPart.md#frag-933a6b36) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`rationalPart_eq`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/23-rationalPart_eq.md#frag-12896e4a) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`eq_of_origin_eq_of_mem_parahoric`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/25-eq_of_origin_eq_of_mem_parahoric.md#frag-2055b69b) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 - [`heckeSplit_apply_rep`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/26-heckeSplit_apply_rep.md#frag-edf7139d) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`sourceFormOfValues`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/33-sourceFormOfValues.md#frag-eba8d172) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`sourceFormOfValues_apply_rep`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/34-sourceFormOfValues_apply_rep.md#frag-1795c095) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`range_sourceFormOfValues`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/35-range_sourceFormOfValues.md#frag-10cee483) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`classPoints`](../../../../New/UpperBound/Objects/LiftChains.lean/08-IsJointlyInvariant-and-1-more.md#frag-e7bc5297) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`classPoints_of_le`](../../../../New/UpperBound/Objects/LiftChains.lean/09-classPoints_of_le.md#frag-beed7c41) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`sum_classPoints_succ`](../../../../New/UpperBound/Objects/LiftChains.lean/12-sum_classPoints_succ.md#frag-37e86d9a) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`IsJointlyInvariant.sum_chain_eq_sum_kernelProduct`](../../../../New/UpperBound/Objects/LiftChains.lean/13-IsJointlyInvariant.sum_chain_eq_sum_kernelProduct.md#frag-a9ce0501) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`IsJointlyInvariant.sum_chain_mem_nsmul`](../../../../New/UpperBound/Objects/LiftChains.lean/16-IsJointlyInvariant.sum_chain_mem_nsmul.md#frag-7346aeb9) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`weylNormSq_restrictedChain_le`](../../../../New/UpperBound/Size/ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-0677f356) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`New.Space.stdClasses_eq_of_gram_eq`](../../../../New/UpperBound/Size/ClassCount.lean/05-New.Space.stdClasses_eq_of_gram_eq.md#frag-95cde41e) · `src/New/UpperBound/Size/ClassCount.lean`
+- [`New.Space.card_stdClasses_le`](../../../../New/UpperBound/Size/ClassCount.lean/06-New.Space.card_stdClasses_le.md#frag-a6e999a0) · `src/New/UpperBound/Size/ClassCount.lean`
+- [`card_stdClasses_le_exp_mul_log`](../../../../New/UpperBound/Size/Estimates.lean/14-card_stdClasses_le_exp_mul_log.md#frag-56a315ab) · `src/New/UpperBound/Size/Estimates.lean`
+- [`card_stdClasses_le_exp`](../../../../New/UpperBound/Size/Estimates.lean/15-card_stdClasses_le_exp.md#frag-4c26c891) · `src/New/UpperBound/Size/Estimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-314cf58a"></a>
 ## 1 · `StdClasses` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ab3cf80c3a32 noted=ab3cf80c3a32 -->

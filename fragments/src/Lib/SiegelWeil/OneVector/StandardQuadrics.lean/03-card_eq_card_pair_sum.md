@@ -40,15 +40,15 @@ content_hash: aa4e16790c9b
 - [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 
 **Used by:**
-- [`IntegralPlace.isDisintegration_of_hyperbolic_basis`](05-IntegralPlace.isDisintegration_of_hyperbolic_basis.md#frag-6208ca8e)
 - [`IntegralPlace.exists_hyperbolic_basis`](04-IntegralPlace.exists_hyperbolic_basis.md#frag-bb8c88c3)
+- [`IntegralPlace.isDisintegration_of_hyperbolic_basis`](05-IntegralPlace.isDisintegration_of_hyperbolic_basis.md#frag-6208ca8e)
 <!-- /frag:links -->
 
 <a id="frag-d031cb7a"></a>
 ## 1 · `card_eq_card_pair_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=007af71e3430 noted=007af71e3430 -->

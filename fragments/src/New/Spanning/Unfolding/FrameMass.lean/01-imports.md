@@ -38,15 +38,15 @@ content_hash: 39a27f67b666
 **Depends on:**
 - [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`](../../../../Lib/SiegelWeil/OneVector/SiegelClassSum.lean/README.md)
+- [`src/New/Spanning/Bessel/FillingData.lean`](../../Bessel/FillingData.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-445b1058"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=622417a53a61 noted=622417a53a61 -->
@@ -58,10 +58,7 @@ import New.Spanning.Bessel.FillingData
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-45b5b117"></a>

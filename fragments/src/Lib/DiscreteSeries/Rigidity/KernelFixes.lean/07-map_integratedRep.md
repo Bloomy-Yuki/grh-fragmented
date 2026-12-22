@@ -42,19 +42,19 @@ content_hash: 42562bd577ff
 - [`New.strongIntegral_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/05-New.strongIntegral_apply-and-1-more.md#frag-2e294b7b) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
+- [`integratedRep_eq_zero_of_notMem_rootCone`](13-integratedRep_eq_zero_of_notMem_rootCone.md#frag-bdc17fa1)
+- [`re_integratedRep_dsKernel_pos`](14-re_integratedRep_dsKernel_pos.md#frag-f163ee5c)
 - [`integratedRep_fix_of_isKHighest`](18-integratedRep_fix_of_isKHighest.md#frag-08c73f91)
 - [`map_integratedRep_dsKernel`](../../Theta/LocalCorrespondence.lean/21-map_integratedRep_dsKernel.md#frag-0beb6616) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`integral_piTensor_eq_integratedRep`](../../../Weil/Lift.lean/17-integral_piTensor_eq_integratedRep.md#frag-b830682c) · `src/Lib/Weil/Lift.lean`
-- [`integratedRep_eq_zero_of_notMem_rootCone`](13-integratedRep_eq_zero_of_notMem_rootCone.md#frag-bdc17fa1)
-- [`re_integratedRep_dsKernel_pos`](14-re_integratedRep_dsKernel_pos.md#frag-f163ee5c)
 <!-- /frag:links -->
 
 <a id="frag-395f039a"></a>
 ## 1 · `map_integratedRep` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f7996ae90d38 noted=f7996ae90d38 -->

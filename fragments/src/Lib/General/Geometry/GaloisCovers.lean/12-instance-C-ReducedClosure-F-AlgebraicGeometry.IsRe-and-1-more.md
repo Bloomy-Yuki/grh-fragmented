@@ -39,9 +39,9 @@ content_hash: fe4bb034f346
 - [`ReducedClosure`](11-ReducedClosure.md#frag-1ee829b3)
 
 **Used by:**
-- [`ReducedClosure.exists_lift`](16-ReducedClosure.exists_lift.md#frag-14b1274f)
 - [`ReducedClosure.point_comp_proj`](13-ReducedClosure.point_comp_proj.md#frag-224a0f31)
 - [`ReducedClosure.hom_ext`](15-ReducedClosure.hom_ext.md#frag-3d79400c)
+- [`ReducedClosure.exists_lift`](16-ReducedClosure.exists_lift.md#frag-14b1274f)
 - [`holomorphicAt_point`](../../../Shimura/IntegralModel/BallImmersion.lean/08-holomorphicAt_point.md#frag-ad21d77a) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`point_surjective`](../../../Shimura/IntegralModel/BallImmersion.lean/11-point_surjective.md#frag-beb3210e) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 <!-- /frag:links -->

@@ -48,8 +48,8 @@ content_hash: d567b25525b9
 - [`constantCoeff_rescale`](../IntegralParameter.lean/04-constantCoeff_rescale-and-2-more.md#frag-6dc18a04) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 
 **Used by:**
-- [`insepDegree_mul`](14-insepDegree_mul-and-2-more.md#frag-a0dff329)
 - [`isUnit_coeff_primeNorm_of_rescale_formalParam_eq`](../FormalParameter.lean/07-isUnit_coeff_primeNorm_of_rescale_formalParam_eq.md#frag-af86985f) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`insepDegree_mul`](14-insepDegree_mul-and-2-more.md#frag-a0dff329)
 - [`insepDegree_le`](21-insepDegree_le.md#frag-ca7b9e3c)
 <!-- /frag:links -->
 
@@ -57,7 +57,7 @@ content_hash: d567b25525b9
 ## 1 · `reducedOrder_rescale` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9f9477a796ce noted=9f9477a796ce -->

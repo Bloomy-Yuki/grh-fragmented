@@ -48,7 +48,7 @@ content_hash: d5eea0dd56fb
 ## 1 · `posProj_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=70a399aa2991 noted=70a399aa2991 -->

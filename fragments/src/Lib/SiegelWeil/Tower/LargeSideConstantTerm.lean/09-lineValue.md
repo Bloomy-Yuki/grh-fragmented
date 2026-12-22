@@ -46,21 +46,21 @@ content_hash: cb088480839f
 - [`lineTerm`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-5e7b0e67) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 
 **Used by:**
-- [`theta_lineTerm_levi`](10-theta_lineTerm_levi.md#frag-179e8518)
+- [`theta_lineTerm_levi`](10-theta_lineTerm_levi.md#frag-7f198e68)
+- [`tsum_lineValue_poisson`](11-tsum_lineValue_poisson.md#frag-c4703831)
 - [`zetaIntegrand`](12-zetaIntegrand.md#frag-4575a5ad)
-- [`LineValueFactors`](18-LineValueFactors.md#frag-74ddfc19)
-- [`tsum_lineValue_poisson`](11-tsum_lineValue_poisson.md#frag-7ecf208c)
 - [`zetaIntegrand_eq_tsum`](13-zetaIntegrand_eq_tsum.md#frag-8b2fe7a4)
-- [`baseChange_mul_lineValue_eq_coneKernel_mul`](25-baseChange_mul_lineValue_eq_coneKernel_mul.md#frag-aadd13ec)
-- [`lineValue_zero_of_factor`](24-lineValue_zero_of_factor.md#frag-b22fea98)
 - [`exists_lineValue_eq`](16-exists_lineValue_eq.md#frag-cae32059)
+- [`LineValueFactors`](18-LineValueFactors.md#frag-74ddfc19)
+- [`lineValue_zero_of_factor`](24-lineValue_zero_of_factor.md#frag-b22fea98)
+- [`baseChange_mul_lineValue_eq_coneKernel_mul`](25-baseChange_mul_lineValue_eq_coneKernel_mul.md#frag-ec30778a)
 <!-- /frag:links -->
 
 <a id="frag-dff5ff91"></a>
 ## 1 · `lineValue` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=73235beb8718 noted=73235beb8718 -->

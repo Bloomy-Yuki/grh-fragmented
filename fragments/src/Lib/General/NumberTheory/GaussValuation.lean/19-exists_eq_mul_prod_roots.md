@@ -44,15 +44,15 @@ content_hash: 9372fa91f211
 - [`ellVal_eval_eq_of_roots_eq_zero`](18-ellVal_eval_eq_of_roots_eq_zero.md#frag-369fe228)
 
 **Used by:**
-- [`ellVal_eval_eq_add_sum_roots`](21-ellVal_eval_eq_add_sum_roots.md#frag-2ef73495)
 - [`gaussVal_eq_add_sum_roots`](20-gaussVal_eq_add_sum_roots.md#frag-f532f404)
+- [`ellVal_eval_eq_add_sum_roots`](21-ellVal_eval_eq_add_sum_roots.md#frag-2ef73495)
 <!-- /frag:links -->
 
 <a id="frag-ea2f10e7"></a>
 ## 1 · `exists_eq_mul_prod_roots` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9a3f2a0b4a5b noted=9a3f2a0b4a5b -->

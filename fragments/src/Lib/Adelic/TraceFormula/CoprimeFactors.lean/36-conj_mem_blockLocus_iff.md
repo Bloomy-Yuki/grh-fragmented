@@ -47,15 +47,15 @@ content_hash: b89832432f7a
 - [`semiconjBy_aeval_atPlace_conj`](35-semiconjBy_aeval_atPlace_conj.md#frag-aa51ed46)
 
 **Used by:**
-- [`isImage_blockLocus_smul`](42-isImage_blockLocus_smul.md#frag-a7331e64)
 - [`isSlice_blockLocus`](38-isSlice_blockLocus.md#frag-e9168825)
+- [`isImage_blockLocus_smul`](42-isImage_blockLocus_smul.md#frag-a7331e64)
 <!-- /frag:links -->
 
 <a id="frag-43acfb9a"></a>
 ## 1 · `conj_mem_blockLocus_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b59e71625668 noted=b59e71625668 -->

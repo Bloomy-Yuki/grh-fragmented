@@ -48,7 +48,7 @@ content_hash: 7c67ca4480b6
 ## 1 · `stdForm_homSigns` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=438e9ef7e848 noted=438e9ef7e848 -->

@@ -53,7 +53,7 @@ content_hash: 5f2712d49530
 ## 1 · `_root_.New.finAction` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a3261f589c20 noted=a3261f589c20 -->

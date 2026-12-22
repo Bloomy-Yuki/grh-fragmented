@@ -50,7 +50,7 @@ content_hash: 9c6ca7e7fbb5
 ## 1 · `baseChangeAlgebraic_exponent` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=41e38acd9962 noted=41e38acd9962 -->

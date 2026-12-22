@@ -47,15 +47,15 @@ content_hash: 52eaefb809b4
 - [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57)
 
 **Used by:**
-- [`compUpTo_gluedLift_eq_smul`](55-compUpTo_gluedLift_eq_smul.md#frag-2e60f189)
 - [`upOperator_compUpTo_direct`](53-upOperator_compUpTo_direct.md#frag-47eaf534)
+- [`compUpTo_gluedLift_eq_smul`](55-compUpTo_gluedLift_eq_smul.md#frag-2e60f189)
 <!-- /frag:links -->
 
 <a id="frag-716eb9d1"></a>
 ## 1 · `compUpTo_direct_mem_ramified` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3ccf5557be24 noted=3ccf5557be24 -->

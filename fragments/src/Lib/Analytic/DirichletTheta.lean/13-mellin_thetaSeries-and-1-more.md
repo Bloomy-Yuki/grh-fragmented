@@ -41,10 +41,10 @@ content_hash: 33efe674133f
 - [`mellin_gaussianTheta`](12-mellin_gaussianTheta.md#frag-14032d52)
 
 **Used by:**
-- [`norm_mul_mollifier_sub_le`](../QuadraticTwist.lean/06-norm_mul_mollifier_sub_le.md#frag-6330c17d) · `src/Lib/Analytic/QuadraticTwist.lean`
 - [`mellin_thetaSeries_moebius`](14-mellin_thetaSeries_moebius.md#frag-a47059fd)
-- [`mollifier_differentiableOn_and_bounded`](../QuadraticTwist.lean/04-mollifier_differentiableOn_and_bounded.md#frag-1b963b60) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`norm_mul_mollifier_sub_le`](../QuadraticTwist.lean/06-norm_mul_mollifier_sub_le.md#frag-6330c17d) · `src/Lib/Analytic/QuadraticTwist.lean`
 - [`thetaTailIntegral_eq_add`](../QuadraticTwist.lean/03-thetaTailIntegral_eq_add-and-1-more.md#frag-32611ab6) · `src/Lib/Analytic/QuadraticTwist.lean`
+- [`mollifier_differentiableOn_and_bounded`](../QuadraticTwist.lean/04-mollifier_differentiableOn_and_bounded.md#frag-1b963b60) · `src/Lib/Analytic/QuadraticTwist.lean`
 - [`sum_thetaTailIntegral_le`](../QuadraticTwist.lean/22-sum_thetaTailIntegral_le.md#frag-4053a054) · `src/Lib/Analytic/QuadraticTwist.lean`
 <!-- /frag:links -->
 

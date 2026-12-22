@@ -45,7 +45,7 @@ content_hash: a743aa200985
 ## 1 · `instance : CoeSort (CrysTest S) Type` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0458de1d2756 noted=0458de1d2756 -->

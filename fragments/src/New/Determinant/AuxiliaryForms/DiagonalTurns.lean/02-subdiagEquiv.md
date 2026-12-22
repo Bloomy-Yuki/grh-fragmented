@@ -41,21 +41,21 @@ content_hash: 61ddf3b124b8
 
 **Used by:**
 - [`gridSigns_subdiagEquiv`, `gridSpace_subdiagEquiv`](03-gridSigns_subdiagEquiv-and-1-more.md#frag-08e2aa11)
-- [`isProportional_of_columnPeriod`](19-isProportional_of_columnPeriod.md#frag-313f0456)
 - [`subdiagMap`](04-subdiagMap.md#frag-3a3ef8b6)
-- [`gridChar_subdiag`](16-gridChar_subdiag.md#frag-3a98d934)
-- [`modKernel_eq_columnLineKernel_mul`](17-modKernel_eq_columnLineKernel_mul.md#frag-61b20a75)
-- [`rowLineKernel_mul_modKernel`](18-rowLineKernel_mul_modKernel.md#frag-64a0f22b)
-- [`IsProportional.exists_rowPeriod_eq_mul`](20-IsProportional.exists_rowPeriod_eq_mul.md#frag-65c232af)
-- [`diagonalCorner`](11-diagonalCorner.md#frag-c126c588)
 - [`reindex_subdiagMap`](05-reindex_subdiagMap-and-1-more.md#frag-d65d8c52)
+- [`diagonalCorner`](11-diagonalCorner.md#frag-c126c588)
+- [`gridChar_subdiag`](16-gridChar_subdiag.md#frag-3a98d934)
+- [`modKernel_eq_columnLineKernel_mul`](17-modKernel_eq_columnLineKernel_mul.md#frag-729ff197)
+- [`rowLineKernel_mul_modKernel`](18-rowLineKernel_mul_modKernel.md#frag-c9c7a671)
+- [`isProportional_of_columnPeriod`](19-isProportional_of_columnPeriod.md#frag-313f0456)
+- [`IsProportional.exists_rowPeriod_eq_mul`](20-IsProportional.exists_rowPeriod_eq_mul.md#frag-65c232af)
 <!-- /frag:links -->
 
 <a id="frag-dffe154f"></a>
 ## 1 · `subdiagEquiv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=08bb8e37e13a noted=08bb8e37e13a -->

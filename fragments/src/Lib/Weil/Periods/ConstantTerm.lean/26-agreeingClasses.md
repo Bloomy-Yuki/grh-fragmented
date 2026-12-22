@@ -41,13 +41,13 @@ content_hash: 830c7eb33c0a
 - [`nonnegMaps`, `AgreesWithStringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
-- [`hasSum_unfoldStep`](../Unfolding.lean/23-hasSum_unfoldStep.md#frag-13e6949d) · `src/Lib/Weil/Periods/Unfolding.lean`
-- [`tsum_integral_classTerm_agreeingClasses`](../Unfolding.lean/21-tsum_integral_classTerm_agreeingClasses.md#frag-18a7603f) · `src/Lib/Weil/Periods/Unfolding.lean`
-- [`smul_mem_agreeingClasses_iff`](../Unfolding.lean/18-smul_mem_agreeingClasses_iff.md#frag-78e047a8) · `src/Lib/Weil/Periods/Unfolding.lean`
-- [`exists_equiv_agreeingTranslates`](../Unfolding.lean/22-exists_equiv_agreeingTranslates.md#frag-7f7a88d5) · `src/Lib/Weil/Periods/Unfolding.lean`
-- [`agreeingTranslates`](../Unfolding.lean/17-agreeingTranslates.md#frag-80478181) · `src/Lib/Weil/Periods/Unfolding.lean`
 - [`tsum_constTerm_agreesWithStringMap`](27-tsum_constTerm_agreesWithStringMap.md#frag-8937d89b)
+- [`agreeingTranslates`](../Unfolding.lean/17-agreeingTranslates.md#frag-80478181) · `src/Lib/Weil/Periods/Unfolding.lean`
+- [`smul_mem_agreeingClasses_iff`](../Unfolding.lean/18-smul_mem_agreeingClasses_iff.md#frag-78e047a8) · `src/Lib/Weil/Periods/Unfolding.lean`
 - [`tsum_agreeingTranslates`](../Unfolding.lean/20-tsum_agreeingTranslates.md#frag-e15579b6) · `src/Lib/Weil/Periods/Unfolding.lean`
+- [`tsum_integral_classTerm_agreeingClasses`](../Unfolding.lean/21-tsum_integral_classTerm_agreeingClasses.md#frag-18a7603f) · `src/Lib/Weil/Periods/Unfolding.lean`
+- [`exists_equiv_agreeingTranslates`](../Unfolding.lean/22-exists_equiv_agreeingTranslates.md#frag-d00a96fe) · `src/Lib/Weil/Periods/Unfolding.lean`
+- [`hasSum_unfoldStep`](../Unfolding.lean/23-hasSum_unfoldStep.md#frag-13e6949d) · `src/Lib/Weil/Periods/Unfolding.lean`
 - [`exists_tsum_enorm_unfoldStep_mul_le`](../Unfolding.lean/25-exists_tsum_enorm_unfoldStep_mul_le.md#frag-e87c7a4f) · `src/Lib/Weil/Periods/Unfolding.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 830c7eb33c0a
 ## 1 · `agreeingClasses` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ff515129c2a6 noted=ff515129c2a6 -->

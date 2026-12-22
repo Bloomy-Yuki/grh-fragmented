@@ -42,15 +42,15 @@ content_hash: 427b903c2241
 - [`New.Filling.exists_mul_eq_of_col_mem_range`](../../../General/LinearAlgebra/IntegralLattices.lean/03-New.Filling.exists_mul_eq_of_col_mem_range.md#frag-0d1f07ba) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`exists_doubling_bound`](20-exists_doubling_bound.md#frag-081cf9b8)
 - [`integral_conj_theta_mul_theta`](19-integral_conj_theta_mul_theta.md#frag-bd75785a)
+- [`exists_doubling_bound`](20-exists_doubling_bound.md#frag-081cf9b8)
 <!-- /frag:links -->
 
 <a id="frag-47e5bfe9"></a>
 ## 1 · `graphSplitting_lagrangian_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=df8916e03aa3 noted=df8916e03aa3 -->

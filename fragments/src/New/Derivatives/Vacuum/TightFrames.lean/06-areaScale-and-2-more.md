@@ -41,64 +41,64 @@ content_hash: df96dd75aa0a
 - [`cmPeriod`](02-cmCurve-and-1-more.md#frag-592a470f)
 
 **Used by:**
-- [`IsResolutionProduct`](33-IsResolutionProduct.md#frag-090bd86b)
-- [`IsResolutionProduct.jetSeries_translate`](35-IsResolutionProduct.jetSeries_translate.md#frag-0e343184)
-- [`zetaLinearSeries`](../IntegralVacuum.lean/06-zetaCoordThetaTranslate-and-1-more.md#frag-15b1f283) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`resolutionLinearForm_realImage`](31-resolutionLinearForm_realImage.md#frag-193fcac4)
-- [`norm_gal_periodFactor_div_mul_areaScale_sq`](../IntegralVacuum.lean/26-norm_gal_periodFactor_div_mul_areaScale_sq.md#frag-20ab6eb8) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`sum_pullForm_resolutionLinearForm_apply`](37-sum_pullForm_resolutionLinearForm_apply.md#frag-34f57a33)
-- [`map_zetaLinearSeries`](../IntegralVacuum.lean/28-map_zetaLinearSeries.md#frag-4b25b3a5) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`IsVacuumExpansion`](../StandardDataProducts.lean/16-IsVacuumExpansion.md#frag-50386362) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`exists_isVacuumExpansion`](../StandardDataProducts.lean/18-exists_isVacuumExpansion.md#frag-770edfdc) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 - [`exists_integral_isThetaFunction_twelveTaylor_eq`](../../Sharpness/BoundAttained.lean/10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-8dac9625) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
 - [`norm_jet_jetSeries_le_one`](../Divisibility.lean/02-norm_jet_jetSeries_le_one.md#frag-92fc07ad) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`exists_jetSeries_map_eq_thetaProd_pow_mul`](../StandardDataProducts.lean/22-exists_jetSeries_map_eq_thetaProd_pow_mul.md#frag-a6d8596f) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 - [`exists_hasNormalForm_jetSeries`](../Divisibility.lean/05-exists_hasNormalForm_jetSeries.md#frag-af352d42) · `src/New/Derivatives/Vacuum/Divisibility.lean`
+- [`zetaLinearSeries`](../IntegralVacuum.lean/06-zetaCoordThetaTranslate-and-1-more.md#frag-15b1f283) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`norm_gal_periodFactor_div_mul_areaScale_sq`](../IntegralVacuum.lean/26-norm_gal_periodFactor_div_mul_areaScale_sq.md#frag-3f98f17d) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`map_zetaLinearSeries`](../IntegralVacuum.lean/28-map_zetaLinearSeries.md#frag-4b25b3a5) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`IsThetaProduct.isJetConjugate_of_map_taylorAtZero_eq`](../IntegralVacuum.lean/30-IsThetaProduct.isJetConjugate_of_map_taylorAtZero_eq.md#frag-b3d5e14b) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`exists_isJetConjugate_translates`](../IntegralVacuum.lean/31-exists_isJetConjugate_translates.md#frag-c015c68a) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`IsVacuumExpansion`](../StandardDataProducts.lean/16-IsVacuumExpansion.md#frag-50386362) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`exists_isVacuumExpansion`](../StandardDataProducts.lean/18-exists_isVacuumExpansion.md#frag-770edfdc) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`exists_jetSeries_map_eq_thetaProd_pow_mul`](../StandardDataProducts.lean/22-exists_jetSeries_map_eq_thetaProd_pow_mul.md#frag-f6da8c8c) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`resolutionLinearForm_realImage`](31-resolutionLinearForm_realImage.md#frag-193fcac4)
+- [`IsResolutionProduct`](33-IsResolutionProduct.md#frag-090bd86b)
+- [`IsResolutionProduct.jetSeries_translate`](35-IsResolutionProduct.jetSeries_translate.md#frag-0e343184)
+- [`sum_pullForm_resolutionLinearForm_apply`](37-sum_pullForm_resolutionLinearForm_apply.md#frag-71f260f7)
 - [`exists_isResolutionProduct_of_isTightFrame`](39-exists_isResolutionProduct_of_isTightFrame.md#frag-dc04d8f7)
-- [`HasUnitLinearForm`](../ShortVectors.lean/28-HasUnitLinearForm.md#frag-088d8bb1) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`norm_iota_periodFactor_eq_one`](16-norm_iota_periodFactor_eq_one.md#frag-10fbe522)
+- [`Parameters.resolutionForms`, `taylorScale`](../../Sharpness/Cases.lean/04-Parameters.resolutionForms-and-2-more.md#frag-d6c1d59c) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`jetScale_ne_zero`](../IntegralVacuum.lean/25-jetScale_ne_zero.md#frag-312dc3b1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`exists_hasUnitLinearForm`](../ShortVectors.lean/29-exists_hasUnitLinearForm.md#frag-43ff6b09) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`norm_periodFactor_mul_daggerForms_le_one`](../Scale.lean/06-norm_periodFactor_mul_daggerForms_le_one.md#frag-7fc545b4) · `src/New/Derivatives/Vacuum/Scale.lean`
+- [`HasUnitLinearForm`](../ShortVectors.lean/28-HasUnitLinearForm.md#frag-088d8bb1) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`exists_hasUnitLinearForm`](../ShortVectors.lean/29-exists_hasUnitLinearForm.md#frag-43ff6b09) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`norm_iota_periodFactor`, `norm_periodFactor_mul_conj_le_one`](15-norm_iota_periodFactor-and-1-more.md#frag-91e441d8)
-- [`taylorScale`, `Parameters.resolutionForms`](../../Sharpness/Cases.lean/04-Parameters.resolutionForms-and-2-more.md#frag-d46697b1) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`exists_ne_zero_algPart_eq_mul_L`](../../../OneLift/HeckeValues/TwistedRatio.lean/06-exists_ne_zero_algPart_eq_mul_L.md#frag-007d90eb) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
-- [`norm_schurJet_jetSeries_le_of_charges`](../Divisibility.lean/07-norm_schurJet_jetSeries_le_of_charges.md#frag-00d3217e) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`exists_isTestForm_le_norm_inner_trivialLift`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/19-exists_isTestForm_le_norm_inner_trivialLift.md#frag-0bf1f6c6) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`smul_kernelForm_apply`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/05-smul_kernelForm_apply.md#frag-140057c6) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
-- [`Parameters.norm_jet_le_of_isVacuumCombination`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/30-Parameters.norm_jet_le_of_isVacuumCombination.md#frag-1462e8ae) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`New.Parameters.IsJetConjugation`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/02-New.Parameters.IsJetConjugation.md#frag-1518bf43) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`LValueData.map_trivialLift`](../../../OneLift/HeckeValues/CharacterLift.lean/32-LValueData.map_trivialLift.md#frag-17a8b108) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`norm_jet_jetSeries_le_pow`](../Divisibility.lean/03-norm_jet_jetSeries_le_pow.md#frag-1ee7c7ba) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`mem_raises_of_standardData`](../../../UpperBound/Kernels/ThetaLiftGauge.lean/11-mem_raises_of_standardData.md#frag-206d0c5b) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
-- [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](../../../Determinant/AuxiliaryForms/LastPath.lean/36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-25f1e4a0) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`New.Data.CriticalPair.exists_norm_map_inner_trivialLift_eq_mul`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/08-New.Data.CriticalPair.exists_norm_map_inner_trivialLift_eq_m.md#frag-3f6d82fe) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
-- [`eq_zero_of_map_eq_zero`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/06-eq_zero_of_map_eq_zero.md#frag-41a9dc3d) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`New.Data.CriticalPair.norm_trivialLift_sq_eq_mul_inner`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/07-New.Data.CriticalPair.norm_trivialLift_sq_eq_mul_inner.md#frag-49163150) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
-- [`weylGauge_denomBound_smul_pointKernel_le_one`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/07-weylGauge_denomBound_smul_pointKernel_le_one.md#frag-4ef20dd9) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`norm_iota_periodFactor_eq_one`](16-norm_iota_periodFactor_eq_one.md#frag-b98129ac)
 - [`twelveTaylor`](../../Sharpness/BoundAttained.lean/09-twelveSpace-and-2-more.md#frag-553d338b) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
-- [`norm_modKernelScale_mul_modKernelStdSpace_le`](../../../UpperBound/Kernels/DefiniteKernelSize.lean/12-norm_modKernelScale_mul_modKernelStdSpace_le.md#frag-59123c27) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
-- [`norm_jetScale_sq`](../Scale.lean/07-norm_jetScale_sq.md#frag-5e510be3) · `src/New/Derivatives/Vacuum/Scale.lean`
-- [`Parameters.map_jet_eq_integral`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/22-Parameters.map_jet_eq_integral.md#frag-5ed4454f) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`trivialLift`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-5fb6ca57) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`norm_jet_minorProd_jetSeries_le`](../Divisibility.lean/06-norm_jet_minorProd_jetSeries_le.md#frag-60d2063a) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`pointKernel`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/04-instance-l-R-D.HasLogUpper-D.t-l-D.HasLogUpper-p.z-and-2-more.md#frag-8c649367) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
-- [`modKernelScale`](../../../UpperBound/Kernels/DefiniteKernelSize.lean/04-modKernelScale.md#frag-9138d31d) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
-- [`vacuumScale_pow_mul_pow_rowLengthSum_ne_zero`](../../../OneLift/HeckeValues/TwistedRatio.lean/03-cast_chosenGroupOrder_mul_denomBound_sq_ne_zero-and-5-more.md#frag-94e2ce02) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 - [`norm_conj_piMBar_mul_jetScale_sq`](../../Sharpness/Cases.lean/05-piMBar_mul_conj-and-3-more.md#frag-95c4ad5c) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`map_apply_finVec`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/07-map_apply_finVec.md#frag-98803a61) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`mem_raises_predictedDivisibility`](../../../UpperBound/Kernels/ThetaLiftGauge.lean/12-mem_raises_predictedDivisibility.md#frag-b134312c) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`norm_jet_jetSeries_le_pow`](../Divisibility.lean/03-norm_jet_jetSeries_le_pow.md#frag-1ee7c7ba) · `src/New/Derivatives/Vacuum/Divisibility.lean`
+- [`norm_jet_minorProd_jetSeries_le`](../Divisibility.lean/06-norm_jet_minorProd_jetSeries_le.md#frag-60d2063a) · `src/New/Derivatives/Vacuum/Divisibility.lean`
+- [`norm_schurJet_jetSeries_le_of_charges`](../Divisibility.lean/07-norm_schurJet_jetSeries_le_of_charges.md#frag-00d3217e) · `src/New/Derivatives/Vacuum/Divisibility.lean`
+- [`norm_jetScale_sq`](../Scale.lean/07-norm_jetScale_sq.md#frag-5e510be3) · `src/New/Derivatives/Vacuum/Scale.lean`
 - [`lastPathKernel`](../../../Determinant/AuxiliaryForms/LastPath.lean/27-lastPathKernel-and-4-more.md#frag-b43f6e87) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`liftKernel`](../../../UpperBound/Objects/Columns.lean/45-liftKernel.md#frag-b607e60f) · `src/New/UpperBound/Objects/Columns.lean`
-- [`Parameters.norm_jet_translate_le`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/23-Parameters.norm_jet_translate_le.md#frag-bcf5ecc0) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`norm_modKernelScale_mul_modKernelStdSpace_le_one`](../../../UpperBound/Kernels/DefiniteKernelSize.lean/07-norm_modKernelScale_mul_modKernelStdSpace_le_one.md#frag-d22cbd20) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
-- [`Parameters.sqrt_weylNormSq_schurJet_le_of_isVacuumCombination`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/34-Parameters.sqrt_weylNormSq_schurJet_le_of_isVacuumCombinatio.md#frag-e6f44517) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](../../../Determinant/AuxiliaryForms/LastPath.lean/36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-25f1e4a0) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`pointKernel`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/04-instance-l-R-D.HasLogUpper-D.t-l-D.HasLogUpper-p.z-and-2-more.md#frag-8c649367) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`smul_kernelForm_apply`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/05-smul_kernelForm_apply.md#frag-140057c6) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`weylGauge_denomBound_smul_pointKernel_le_one`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/07-weylGauge_denomBound_smul_pointKernel_le_one.md#frag-4ef20dd9) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`New.Data.CriticalPair.norm_trivialLift_sq_eq_mul_inner`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/07-New.Data.CriticalPair.norm_trivialLift_sq_eq_mul_inner.md#frag-49163150) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`New.Data.CriticalPair.exists_norm_map_inner_trivialLift_eq_mul`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/08-New.Data.CriticalPair.exists_norm_map_inner_trivialLift_eq_m.md#frag-3f6d82fe) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`LValueData.map_trivialLift`](../../../OneLift/HeckeValues/CharacterLift.lean/32-LValueData.map_trivialLift.md#frag-90305ea4) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`trivialLift`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-5fb6ca57) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`vacuumScale_pow_mul_pow_rowLengthSum_ne_zero`](../../../OneLift/HeckeValues/TwistedRatio.lean/03-cast_chosenGroupOrder_mul_denomBound_sq_ne_zero-and-5-more.md#frag-94e2ce02) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
+- [`exists_ne_zero_algPart_eq_mul_L`](../../../OneLift/HeckeValues/TwistedRatio.lean/06-exists_ne_zero_algPart_eq_mul_L.md#frag-007d90eb) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 - [`exists_ofAlgForm_trivialLift_eq_smul_lift`](../../../OneLift/HeckeValues/TwistedRatio.lean/15-exists_ofAlgForm_trivialLift_eq_smul_lift.md#frag-e80e7fc8) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
+- [`exists_isTestForm_le_norm_inner_trivialLift`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/19-exists_isTestForm_le_norm_inner_trivialLift.md#frag-9a33f5e7) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`IsMarked.ω_ofSplitPlaces_mem_raises`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/14-IsMarked.-_ofSplitPlaces_mem_raises.md#frag-f0c9b048) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`modKernelScale`](../../../UpperBound/Kernels/DefiniteKernelSize.lean/04-modKernelScale.md#frag-9138d31d) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
+- [`norm_modKernelScale_mul_modKernelStdSpace_le_one`](../../../UpperBound/Kernels/DefiniteKernelSize.lean/07-norm_modKernelScale_mul_modKernelStdSpace_le_one.md#frag-d22cbd20) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
+- [`norm_modKernelScale_mul_modKernelStdSpace_le`](../../../UpperBound/Kernels/DefiniteKernelSize.lean/12-norm_modKernelScale_mul_modKernelStdSpace_le.md#frag-59123c27) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
+- [`New.Parameters.IsJetConjugation`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/02-New.Parameters.IsJetConjugation.md#frag-1518bf43) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`New.Parameters.exists_isJetConjugation`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/04-New.Parameters.exists_isJetConjugation.md#frag-f343c5be) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`eq_zero_of_map_eq_zero`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/06-eq_zero_of_map_eq_zero.md#frag-41a9dc3d) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`map_apply_finVec`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/07-map_apply_finVec.md#frag-98803a61) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`Parameters.map_jet_eq_integral`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/22-Parameters.map_jet_eq_integral.md#frag-5ed4454f) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`Parameters.norm_jet_translate_le`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/23-Parameters.norm_jet_translate_le.md#frag-bcf5ecc0) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`Parameters.norm_jet_le_of_isVacuumCombination`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/30-Parameters.norm_jet_le_of_isVacuumCombination.md#frag-2102e228) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`Parameters.sqrt_weylNormSq_schurJet_le_of_isVacuumCombination`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/34-Parameters.sqrt_weylNormSq_schurJet_le_of_isVacuumCombinatio.md#frag-e6f44517) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`mem_raises_of_standardData`](../../../UpperBound/Kernels/ThetaLiftGauge.lean/11-mem_raises_of_standardData.md#frag-206d0c5b) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`mem_raises_predictedDivisibility`](../../../UpperBound/Kernels/ThetaLiftGauge.lean/12-mem_raises_predictedDivisibility.md#frag-b134312c) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`smul_mem_raises_of_dvd`](../../../UpperBound/Kernels/ThetaLiftGauge.lean/13-smul_mem_raises_of_dvd.md#frag-f4b81c76) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`liftKernel`](../../../UpperBound/Objects/Columns.lean/45-liftKernel.md#frag-b607e60f) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
 <a id="frag-ef0e12ae"></a>

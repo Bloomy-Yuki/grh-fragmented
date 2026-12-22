@@ -46,7 +46,7 @@ content_hash: 40213242d43c
 ## 1 · `leastFlatDegree_pos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d43988459a93 noted=d43988459a93 -->

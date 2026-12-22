@@ -39,29 +39,29 @@ content_hash: b7fb5e7b7522
 - [`New.compUpTo`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/02-New.compUpTo.md#frag-53fc5ade) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 
 **Used by:**
-- [`ChainAdjoint`, `ChainCommutes`](10-ChainCommutes-and-1-more.md#frag-09348463)
-- [`weightedChain_zero_apply`, `weightedChain_succ_apply`](09-weightedChain_zero_apply-and-1-more.md#frag-0baa9b68)
-- [`inner_lowerChainAtLevel`](../ChainNorms.lean/24-inner_lowerChainAtLevel.md#frag-196c72ca) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`gridLevelForms_eq_map_transposedChain`](../../AuxiliaryForms/FirstPath.lean/09-gridLevelForms_eq_map_transposedChain.md#frag-1e34b3e0) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`IsTriangle.inner_weightedChain_succ`](21-IsTriangle.inner_weightedChain_succ.md#frag-2666adaf)
-- [`integral_transposedChain_mul_weightedChain`](../../AuxiliaryForms/FirstPath.lean/06-integral_transposedChain_mul_weightedChain.md#frag-2fd8c6aa) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`IsFlatRestriction.integral_lowerChainUpTo`](../../AuxiliaryForms/FirstPath.lean/14-IsFlatRestriction.integral_lowerChainUpTo.md#frag-39c6ca14) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`ChainAdjoint.succ`](12-ChainAdjoint.succ.md#frag-4bcb1f3b)
-- [`IsTriangle.exists_inner_weightedChain_eq`](22-IsTriangle.exists_inner_weightedChain_eq.md#frag-53ae5e12)
-- [`exists_inner_weightedChain_eq`](../NormOfChain.lean/09-exists_inner_weightedChain_eq.md#frag-58ddf8bb) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`IsTriangle.ne_zero_of_chainCommutes`](19-IsTriangle.ne_zero_of_chainCommutes.md#frag-aabc6b71)
-- [`IsTriangle.eq_zero_of_weightedChain_eq_zero`](18-IsTriangle.eq_zero_of_weightedChain_eq_zero.md#frag-b0122d25)
-- [`lowerChainAtLevel_injective`](../ChainNorms.lean/25-lowerChainAtLevel_injective.md#frag-c56b15d2) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`ChainCommutes.succ`](11-ChainCommutes.succ.md#frag-dc417947)
 - [`triangleRep_weightedChain_eq_self`](../../AuxiliaryForms/FirstPath.lean/05-triangleRep_weightedChain_eq_self.md#frag-e7eb391e) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`integral_transposedChain_mul_weightedChain`](../../AuxiliaryForms/FirstPath.lean/06-integral_transposedChain_mul_weightedChain.md#frag-2fd8c6aa) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
 - [`eq_zero_of_weightedChain_triangleLift_eq_zero`](../../AuxiliaryForms/FirstPath.lean/07-eq_zero_of_weightedChain_triangleLift_eq_zero.md#frag-f901a338) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`gridLevelForms_eq_map_transposedChain`](../../AuxiliaryForms/FirstPath.lean/09-gridLevelForms_eq_map_transposedChain.md#frag-1e34b3e0) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`IsFlatRestriction.integral_lowerChainUpTo`](../../AuxiliaryForms/FirstPath.lean/14-IsFlatRestriction.integral_lowerChainUpTo.md#frag-39c6ca14) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`inner_lowerChainAtLevel`](../ChainNorms.lean/24-inner_lowerChainAtLevel.md#frag-559b1cb2) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`lowerChainAtLevel_injective`](../ChainNorms.lean/25-lowerChainAtLevel_injective.md#frag-c56b15d2) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_inner_weightedChain_eq`](../NormOfChain.lean/09-exists_inner_weightedChain_eq.md#frag-58ddf8bb) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`weightedChain_zero_apply`, `weightedChain_succ_apply`](09-weightedChain_zero_apply-and-1-more.md#frag-0baa9b68)
+- [`ChainCommutes`, `ChainAdjoint`](10-ChainCommutes-and-1-more.md#frag-51b0133b)
+- [`ChainCommutes.succ`](11-ChainCommutes.succ.md#frag-dc417947)
+- [`ChainAdjoint.succ`](12-ChainAdjoint.succ.md#frag-4bcb1f3b)
+- [`IsTriangle.eq_zero_of_weightedChain_eq_zero`](18-IsTriangle.eq_zero_of_weightedChain_eq_zero.md#frag-e9f75514)
+- [`IsTriangle.ne_zero_of_chainCommutes`](19-IsTriangle.ne_zero_of_chainCommutes.md#frag-aabc6b71)
+- [`IsTriangle.inner_weightedChain_succ`](21-IsTriangle.inner_weightedChain_succ.md#frag-e237c811)
+- [`IsTriangle.exists_inner_weightedChain_eq`](22-IsTriangle.exists_inner_weightedChain_eq.md#frag-53ae5e12)
 <!-- /frag:links -->
 
 <a id="frag-c6c56620"></a>
 ## 1 · `weightedChain` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1e6066b1a796 noted=1e6066b1a796 -->

@@ -42,11 +42,11 @@ content_hash: 122fc5dc55d0
 - [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`star_idem_mul_star_residueOverN`](../../Seesaw/NeighbourLattice.lean/34-star_idem_mul_star_residueOverN.md#frag-369ca06a) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`sum_translate_eq_gluedDatum`](../Columns.lean/25-sum_translate_eq_gluedDatum.md#frag-3ffc7020) · `src/New/UpperBound/Objects/Columns.lean`
-- [`exists_sub_mem_and_sub_star_mem_iff`](../Columns.lean/24-exists_sub_mem_and_sub_star_mem_iff.md#frag-aa0ba225) · `src/New/UpperBound/Objects/Columns.lean`
-- [`doubleLiftGluing_eq_sum_schrodingerOpAt`](../Columns.lean/26-doubleLiftGluing_eq_sum_schrodingerOpAt.md#frag-be15aa99) · `src/New/UpperBound/Objects/Columns.lean`
 - [`star_residueOverN_mul_self`](../Columns.lean/22-star_residueOverN_mul_self.md#frag-de5e1b19) · `src/New/UpperBound/Objects/Columns.lean`
+- [`exists_sub_mem_and_sub_star_mem_iff`](../Columns.lean/24-exists_sub_mem_and_sub_star_mem_iff.md#frag-aa0ba225) · `src/New/UpperBound/Objects/Columns.lean`
+- [`sum_translate_eq_gluedDatum`](../Columns.lean/25-sum_translate_eq_gluedDatum.md#frag-3ffc7020) · `src/New/UpperBound/Objects/Columns.lean`
+- [`doubleLiftGluing_eq_sum_schrodingerOpAt`](../Columns.lean/26-doubleLiftGluing_eq_sum_schrodingerOpAt.md#frag-be15aa99) · `src/New/UpperBound/Objects/Columns.lean`
+- [`star_idem_mul_star_residueOverN`](../../Seesaw/NeighbourLattice.lean/34-star_idem_mul_star_residueOverN.md#frag-369ca06a) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-7ba09972"></a>

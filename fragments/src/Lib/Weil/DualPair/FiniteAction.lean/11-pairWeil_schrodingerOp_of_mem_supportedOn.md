@@ -59,13 +59,13 @@ content_hash: c4c40dff739f
 - [`G.onHom_mem_supportedOn`, `onHom_snd_inv_mulVec`](02-Exchange.detOn_preimage_star-and-4-more.md#frag-e5dab8a4)
 
 **Used by:**
-- [`pairWeilFinite_schrodingerOpAt`](../../../../New/UpperBound/Objects/Columns.lean/17-pairWeilFinite_schrodingerOpAt.md#frag-063fba67) · `src/New/UpperBound/Objects/Columns.lean`
-- [`pairWeil_basicCosetRep_inv`](../../Unramified/HeckeTransfer.lean/14-pairWeil_basicCosetRep_inv.md#frag-251c9dfb) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`pairWeil_transposeGL_basicCosetRep`](../../Unramified/HeckeTransfer.lean/13-pairWeil_transposeGL_basicCosetRep.md#frag-7dd6300b) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`normalizedDescent_classForm_mul`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/07-normalizedDescent_classForm_mul.md#frag-88306145) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`Modulus.exists_pairWeil_vacTranslate`](../Flip.lean/16-Modulus.exists_pairWeil_vacTranslate.md#frag-bd2687ab) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`exists_pairWeil_blockDatum_eq_smul`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/69-exists_pairWeil_blockDatum_eq_smul.md#frag-d8ac912d) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`pairWeil_transposeGL_basicCosetRep`](../../Unramified/HeckeTransfer.lean/13-pairWeil_transposeGL_basicCosetRep.md#frag-7dd6300b) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`pairWeil_basicCosetRep_inv`](../../Unramified/HeckeTransfer.lean/14-pairWeil_basicCosetRep_inv.md#frag-251c9dfb) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`ReadsAt.pairWeil_localDatum_of_mem_supportedOn`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/05-ReadsAt.pairWeil_localDatum_of_mem_supportedOn.md#frag-df3f19b5) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
+- [`normalizedDescent_classForm_mul`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/07-normalizedDescent_classForm_mul.md#frag-88306145) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`exists_pairWeil_blockDatum_eq_smul`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/69-exists_pairWeil_blockDatum_eq_smul.md#frag-d8ac912d) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`pairWeilFinite_schrodingerOpAt`](../../../../New/UpperBound/Objects/Columns.lean/17-pairWeilFinite_schrodingerOpAt.md#frag-063fba67) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
 <a id="frag-388619b5"></a>

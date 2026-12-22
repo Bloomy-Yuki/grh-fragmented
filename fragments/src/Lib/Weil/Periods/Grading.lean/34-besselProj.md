@@ -47,9 +47,9 @@ content_hash: 4860acb745b3
 - [`submatrix_inl_ratCoordMatrix_mul`](33-submatrix_inl_ratCoordMatrix_mul.md#frag-eed31321)
 
 **Used by:**
-- [`mul_inv_inclX_besselProj_mem_unipotent`, `besselProj_mem_Gamma`](37-mul_inv_inclX_besselProj_mem_unipotent-and-1-more.md#frag-0b392ca4)
-- [`besselProj_inclX`, `continuous_besselProj`, `adeleMatrix_besselProj`](35-adeleMatrix_besselProj-and-2-more.md#frag-1069a869)
+- [`adeleMatrix_besselProj`, `continuous_besselProj`, `besselProj_inclX`](35-adeleMatrix_besselProj-and-2-more.md#frag-f661e4e5)
 - [`mem_unipotent_iff_besselProj_eq_one`](36-mem_unipotent_iff_besselProj_eq_one.md#frag-627b40ab)
+- [`mul_inv_inclX_besselProj_mem_unipotent`, `besselProj_mem_Gamma`](37-mul_inv_inclX_besselProj_mem_unipotent-and-1-more.md#frag-0b392ca4)
 - [`exists_besselGroup_proj`](38-exists_besselGroup_proj.md#frag-a1d8f13d)
 - [`exists_unipotent_mul_inclX`](39-exists_unipotent_mul_inclX.md#frag-e456c27c)
 <!-- /frag:links -->
@@ -58,7 +58,7 @@ content_hash: 4860acb745b3
 ## 1 · `besselProj` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9cd8a1e34965 noted=9cd8a1e34965 -->

@@ -46,7 +46,7 @@ content_hash: c302518c2ec0
 ## 1 · `_root_.New.U.smul_matrix_eq_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=66ed3fe92aa3 noted=66ed3fe92aa3 -->

@@ -47,7 +47,7 @@ content_hash: 5ae4fd161434
 ## 1 · `div_invOnUnits` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=546c73198a29 noted=546c73198a29 -->

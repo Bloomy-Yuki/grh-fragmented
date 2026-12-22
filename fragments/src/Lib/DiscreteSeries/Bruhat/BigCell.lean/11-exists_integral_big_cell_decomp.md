@@ -53,8 +53,8 @@ content_hash: d56f27b0e50e
 - [`exists_eq_mul_floorWeyl_mul_of_mem_intGL`](10-exists_eq_mul_floorWeyl_mul_of_mem_intGL.md#frag-8bdf33ab)
 
 **Used by:**
-- [`big_cell_factors_mem_intGL`](16-big_cell_factors_mem_intGL.md#frag-7ffd444f)
 - [`exists_big_cell_decomp`](12-exists_big_cell_decomp.md#frag-e456a887)
+- [`big_cell_factors_mem_intGL`](16-big_cell_factors_mem_intGL.md#frag-7ffd444f)
 <!-- /frag:links -->
 
 <a id="frag-9931bd4b"></a>

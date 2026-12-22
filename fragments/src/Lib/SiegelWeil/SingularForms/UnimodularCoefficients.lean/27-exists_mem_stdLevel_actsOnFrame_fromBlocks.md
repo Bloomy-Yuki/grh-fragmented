@@ -52,7 +52,7 @@ content_hash: 823622169c94
 ## 1 · `exists_mem_stdLevel_actsOnFrame_fromBlocks` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc43bed01f9d noted=bc43bed01f9d -->

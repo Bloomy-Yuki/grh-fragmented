@@ -46,7 +46,7 @@ content_hash: 38de9f7b6347
 ## 1 · `coeff_mul_C_sub_X_mul_C_of_notMem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e9bd488610f noted=7e9bd488610f -->

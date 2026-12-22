@@ -47,8 +47,8 @@ content_hash: 13d66fa02af0
 - [`multiplier_quadGen_mul`](28-multiplier_quadGen_mul.md#frag-5bb1efc1)
 
 **Used by:**
-- [`normalizedShift_prod_comp_of_mem_lattice`](../../../../New/Derivatives/Vacuum/TightFrames.lean/38-normalizedShift_prod_comp_of_mem_lattice.md#frag-1ac8c9d9) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`exists_int_twistedTranslate_theta_eq_neg_one_zpow`](31-exists_int_twistedTranslate_theta_eq_neg_one_zpow.md#frag-d80f3c92)
+- [`normalizedShift_prod_comp_of_mem_lattice`](../../../../New/Derivatives/Vacuum/TightFrames.lean/38-normalizedShift_prod_comp_of_mem_lattice.md#frag-1ac8c9d9) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 <!-- /frag:links -->
 
 <a id="frag-c23396ec"></a>

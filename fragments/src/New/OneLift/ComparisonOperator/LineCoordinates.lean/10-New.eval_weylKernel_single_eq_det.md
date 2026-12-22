@@ -49,7 +49,7 @@ content_hash: 8b96007a0202
 ## 1 · `New.eval_weylKernel_single_eq_det` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=38fdff06f8d6 noted=38fdff06f8d6 -->

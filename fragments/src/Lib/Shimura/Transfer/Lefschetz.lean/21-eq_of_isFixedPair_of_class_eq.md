@@ -53,7 +53,7 @@ content_hash: 9dbeca983513
 ## 1 · `eq_of_isFixedPair_of_class_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e1a7744abca1 noted=e1a7744abca1 -->

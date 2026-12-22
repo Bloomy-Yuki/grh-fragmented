@@ -50,7 +50,7 @@ content_hash: f36c65a0a825
 ## 1 · `schurMap_aeval` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5ee8d3c5e1a1 noted=5ee8d3c5e1a1 -->

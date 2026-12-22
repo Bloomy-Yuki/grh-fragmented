@@ -57,7 +57,7 @@ content_hash: 5576b8b30c90
 ## 1 · `gluedDoubleLiftDatum_translateDatum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d0caf8ff64d2 noted=d0caf8ff64d2 -->

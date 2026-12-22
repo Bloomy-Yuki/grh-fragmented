@@ -48,9 +48,9 @@ content_hash: 95d3dab924cc
 - [`gaussVal_zero_comp_C_mul_X`](11-gaussVal_le_coeff-and-5-more.md#frag-0244f6fb)
 
 **Used by:**
-- [`exists_ellVal_eval_eq_gaussVal`, `gaussVal_mul`](15-gaussVal_one-and-3-more.md#frag-00a6a906)
-- [`exists_ellVal_eval_le_gaussVal`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/13-exists_ellVal_eval_le_gaussVal.md#frag-3bf949f8) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`gaussVal_mul`, `exists_ellVal_eval_eq_gaussVal`](15-gaussVal_one-and-3-more.md#frag-c3a37be3)
 - [`exists_boundsSelmer_ellVal_eval_le`](../../../../New/Congruences/Selmer/Line.lean/15-exists_boundsSelmer_ellVal_eval_le.md#frag-a00ebb9a) · `src/New/Congruences/Selmer/Line.lean`
+- [`exists_ellVal_eval_le_gaussVal`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/13-exists_ellVal_eval_le_gaussVal.md#frag-3bf949f8) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 <!-- /frag:links -->
 
 <a id="frag-5c9f0802"></a>

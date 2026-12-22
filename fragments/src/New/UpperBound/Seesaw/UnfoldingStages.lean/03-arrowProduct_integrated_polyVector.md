@@ -58,7 +58,7 @@ content_hash: ea590b22ce24
 ## 1 · `arrowProduct_integrated_polyVector` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=03c8eda422a7 noted=03c8eda422a7 -->

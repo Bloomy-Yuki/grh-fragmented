@@ -46,8 +46,8 @@ content_hash: cfba8c67cfc0
 - [`exists_mul_twoAtInfinity_pow_mul_eq_toAdele`](02-exists_mul_twoAtInfinity_pow_mul_eq_toAdele.md#frag-9918a49f)
 
 **Used by:**
-- [`Core.isCompact_unitBoxGL`](17-Core.isCompact_unitBoxGL.md#frag-11867997)
 - [`exists_isCompact_profileBases`](05-exists_isCompact_profileBases.md#frag-442ec6d3)
+- [`Core.isCompact_unitBoxGL`](17-Core.isCompact_unitBoxGL.md#frag-11867997)
 - [`exists_ideleAbs_le_of_isCompact`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/27-exists_ideleAbs_le_of_isCompact.md#frag-536b773b) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 <!-- /frag:links -->
 

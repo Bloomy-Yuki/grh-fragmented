@@ -39,8 +39,8 @@ content_hash: 0ef8ee9b37aa
 - [`thetaSeries`, `gaussianTheta`](02-gaussianMonomial-and-3-more.md#frag-a351369c)
 
 **Used by:**
-- [`mollifier_differentiableOn_and_bounded`](../QuadraticTwist.lean/04-mollifier_differentiableOn_and_bounded.md#frag-1b963b60) · `src/Lib/Analytic/QuadraticTwist.lean`
 - [`hasMellin_thetaSeries_char`](25-hasMellin_thetaSeries_char.md#frag-f2e5a43d)
+- [`mollifier_differentiableOn_and_bounded`](../QuadraticTwist.lean/04-mollifier_differentiableOn_and_bounded.md#frag-1b963b60) · `src/Lib/Analytic/QuadraticTwist.lean`
 - [`mellin_thetaSeries`](13-mellin_thetaSeries-and-1-more.md#frag-9e1fa2d1)
 - [`gaussianMellin_eq`](11-gaussianMellin_eq.md#frag-339775e4)
 - [`mellin_gaussianTheta`](12-mellin_gaussianTheta.md#frag-90ea9d10)

@@ -59,21 +59,21 @@ content_hash: e2593cb39f15
 - [`headWeight`](../../MainTerm/SieveSystem.lean/02-dampedPower-and-1-more.md#frag-c3e4e534) · `src/New/Spanning/MainTerm/SieveSystem.lean`
 
 **Used by:**
-- [`IsCutBessel.norm_floorForm_zero_le`](../RealBandLimits.lean/22-IsCutBessel.norm_floorForm_zero_le.md#frag-1e88ceaa) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`pairingNormSq_le`](11-pairingNormSq_le.md#frag-209871fb)
-- [`IsCutBessel.descent_last_entry_of_norm_le_one`](../RealBandLimits.lean/07-IsCutBessel.descent_last_entry_of_norm_le_one.md#frag-4892d92f) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`formConst_mul_setLIntegral_compl_positionBall_le`](21-formConst_mul_setLIntegral_compl_positionBall_le.md#frag-5a4f2df4)
 - [`IsCutBessel.continuous_normalizedCellIntegral`](../RealBandLimits.lean/03-IsCutBessel.continuous_normalizedCellIntegral.md#frag-663363c1) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`exists_sq_le_realDepth`](14-exists_sq_le_realDepth.md#frag-7dfd3764)
-- [`floorForm_eq_zero_of_lt`](13-floorForm_eq_zero_of_lt.md#frag-88612d8a)
-- [`IsCutBessel.integrable_and_integral_wave_mul_floorForm_succ`](../RealBandLimits.lean/25-IsCutBessel.integrable_and_integral_wave_mul_floorForm_succ.md#frag-a334834a) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`norm_floorForm_le`](25-norm_floorForm_le.md#frag-c19f8cf1)
-- [`formConst_mul_lintegral_le`](20-formConst_mul_lintegral_le.md#frag-c766e231)
-- [`IsCutBessel.norm_floorForm_heads_le`](../RealBandLimits.lean/24-IsCutBessel.norm_floorForm_heads_le.md#frag-d6106d16) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`IsCutBessel.norm_floorForm_wave_le`](../RealBandLimits.lean/23-IsCutBessel.norm_floorForm_wave_le.md#frag-dc2808b1) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`formMajorant_eq_zero_of_lt`](12-formMajorant_eq_zero_of_lt.md#frag-dcf8555e)
 - [`IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry`](../RealBandLimits.lean/05-IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry.md#frag-de2c8602) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`IsCutBessel.descent_last_entry_of_norm_le_one`](../RealBandLimits.lean/07-IsCutBessel.descent_last_entry_of_norm_le_one.md#frag-4892d92f) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`IsCutBessel.formIntegrandL1Norm_zero_eq`](../RealBandLimits.lean/13-IsCutBessel.formIntegrandL1Norm_zero_eq.md#frag-e73e6e24) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`IsCutBessel.norm_floorForm_zero_le`](../RealBandLimits.lean/22-IsCutBessel.norm_floorForm_zero_le.md#frag-1e88ceaa) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`IsCutBessel.norm_floorForm_wave_le`](../RealBandLimits.lean/23-IsCutBessel.norm_floorForm_wave_le.md#frag-dc2808b1) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`IsCutBessel.norm_floorForm_heads_le`](../RealBandLimits.lean/24-IsCutBessel.norm_floorForm_heads_le.md#frag-d6106d16) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`IsCutBessel.integrable_and_integral_wave_mul_floorForm_succ`](../RealBandLimits.lean/25-IsCutBessel.integrable_and_integral_wave_mul_floorForm_succ.md#frag-a334834a) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`pairingNormSq_le`](11-pairingNormSq_le.md#frag-209871fb)
+- [`formMajorant_eq_zero_of_lt`](12-formMajorant_eq_zero_of_lt.md#frag-dcf8555e)
+- [`floorForm_eq_zero_of_lt`](13-floorForm_eq_zero_of_lt.md#frag-88612d8a)
+- [`exists_sq_le_realDepth`](14-exists_sq_le_realDepth.md#frag-7dfd3764)
+- [`formConst_mul_lintegral_le`](20-formConst_mul_lintegral_le.md#frag-c766e231)
+- [`formConst_mul_setLIntegral_compl_positionBall_le`](21-formConst_mul_setLIntegral_compl_positionBall_le.md#frag-5a4f2df4)
+- [`norm_floorForm_le`](25-norm_floorForm_le.md#frag-c19f8cf1)
 - [`isShell_dyadicShell`](19-isShell_dyadicShell.md#frag-db3204ba)
 - [`exists_gauge_isHead`](10-exists_gauge_isHead.md#frag-97cbec2f)
 - [`IsCutBessel.scaledVolumeRatio_mul_pow_div_pow_le`](../RealBandLimits.lean/19-IsCutBessel.scaledVolumeRatio_mul_pow_div_pow_le.md#frag-b6bd72d8) · `src/New/Spanning/Frames/RealBandLimits.lean`

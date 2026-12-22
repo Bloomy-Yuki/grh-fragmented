@@ -52,7 +52,7 @@ content_hash: efb00757991f
 ## 1 · `IsLatticeOfRank.map_of_unitary` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9323cc1cf55f noted=9323cc1cf55f -->

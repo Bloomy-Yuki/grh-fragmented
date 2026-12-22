@@ -38,8 +38,8 @@ content_hash: 1c6f65a051d2
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsProperOver.isTestCohomEquiv_field_extension`](../../../Cohomology/ProperBaseChange/Theorem.lean/20-IsProperOver.isTestCohomEquiv_field_extension.md#frag-4025c804) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`exists_isCoincidenceSet`](../../../Cohomology/Hodge/FixedPointFormula.lean/03-exists_isCoincidenceSet.md#frag-6af49aeb) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`IsProperOver.isTestCohomEquiv_field_extension`](../../../Cohomology/ProperBaseChange/Theorem.lean/20-IsProperOver.isTestCohomEquiv_field_extension.md#frag-4025c804) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`IsTwistedReduction.exists_comp_eq_smul`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/29-IsTwistedReduction.exists_comp_eq_smul.md#frag-e1db40fb) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`cartier`](../../../Shimura/CongruenceRelation/KernelReduction.lean/03-cartier.md#frag-fb2f7618) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 <!-- /frag:links -->
@@ -48,7 +48,7 @@ content_hash: 1c6f65a051d2
 ## 1 · `New.nullstellensatz_exists_le_ker` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d1fb54d507ea noted=d1fb54d507ea -->

@@ -45,11 +45,11 @@ content_hash: 803a56a8bd02
 - [`G.continuous_reindex`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-444a15d8) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
 **Used by:**
+- [`reindex_subdiagMap`, `height_subdiagMap`](05-reindex_subdiagMap-and-1-more.md#frag-d65d8c52)
+- [`subdiagWeight`](06-subdiagWeight.md#frag-a0d53fc0)
 - [`columnLineKernel_weightFn`](08-columnLineKernel_weightFn.md#frag-26a9aad4)
 - [`rowLineKernel_weightFn`](10-rowLineKernel_weightFn.md#frag-64b61145)
 - [`modKernel_eq_columnLineKernel_mul`](17-modKernel_eq_columnLineKernel_mul.md#frag-729ff197)
-- [`height_subdiagMap`, `reindex_subdiagMap`](05-reindex_subdiagMap-and-1-more.md#frag-845528f4)
-- [`subdiagWeight`](06-subdiagWeight.md#frag-a0d53fc0)
 - [`rowLineKernel_mul_modKernel`](18-rowLineKernel_mul_modKernel.md#frag-c9c7a671)
 <!-- /frag:links -->
 
@@ -57,7 +57,7 @@ content_hash: 803a56a8bd02
 ## 1 · `subdiagMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c46069ad0e6e noted=c46069ad0e6e -->

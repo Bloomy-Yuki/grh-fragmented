@@ -43,15 +43,15 @@ content_hash: f44b86f679a4
 - [`mem_O_locProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
 **Used by:**
-- [`directDatum_apply`](28-directDatum_apply.md#frag-912ee026)
 - [`lastRowDatum_apply`](27-lastRowDatum_apply.md#frag-98e76463)
+- [`directDatum_apply`](28-directDatum_apply.md#frag-912ee026)
 <!-- /frag:links -->
 
 <a id="frag-d614d23c"></a>
 ## 1 · `liftFn_indicator_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9a80b09dc177 noted=9a80b09dc177 -->

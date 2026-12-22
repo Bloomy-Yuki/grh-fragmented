@@ -48,8 +48,8 @@ content_hash: 3b3b2be2cadb
 - [`isClassOfInvariant_classOfInvariant`](../../Local/InvariantMap.lean/06-isClassOfInvariant_classOfInvariant.md#frag-a70f2b84) · `src/Lib/ClassField/Local/InvariantMap.lean`
 
 **Used by:**
-- [`eq_zero_of_evalCup_eq_zero_of_trivialOn`](05-eq_zero_of_evalCup_eq_zero_of_trivialOn.md#frag-a516dbb0)
 - [`denseRange_localArtin`](../../Local/ArtinMap.lean/20-denseRange_localArtin.md#frag-c2c6242b) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`eq_zero_of_evalCup_eq_zero_of_trivialOn`](05-eq_zero_of_evalCup_eq_zero_of_trivialOn.md#frag-a516dbb0)
 <!-- /frag:links -->
 
 <a id="frag-f102705c"></a>

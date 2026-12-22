@@ -40,16 +40,16 @@ content_hash: 60e152d88977
 - [`pairHom`](12-pairHom.md#frag-25b5538e)
 
 **Used by:**
+- [`norm_pairHom_le`](14-norm_pairHom_le.md#frag-f8175b6e)
 - [`oscillatorRep_detTwist_inr`](23-oscillatorRep_detTwist_inr.md#frag-07101007)
 - [`oscillatorRep_detTwist_inl`](24-oscillatorRep_detTwist_inl.md#frag-5c1e6ec4)
-- [`norm_pairHom_le`](14-norm_pairHom_le.md#frag-f8175b6e)
 <!-- /frag:links -->
 
 <a id="frag-4726368e"></a>
 ## 1 · `coe_pairHom` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=96726d302e1d noted=96726d302e1d -->

@@ -42,17 +42,17 @@ content_hash: 5dab88e6d271
 
 **Used by:**
 - [`IsHCParam.gramForm_conjWeylRep_eq_dsCoeff`](24-IsHCParam.gramForm_conjWeylRep_eq_dsCoeff.md#frag-5f0fc4dd)
-- [`New.IsHCParam.paramsCorrespond_iff`](../../../Weil/CompactLift/DefiniteThetaLift.lean/03-New.IsHCParam.paramsCorrespond_iff.md#frag-68bfc4b2) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`IsHCParam.prod_formalDegree`](25-IsHCParam.prod_formalDegree.md#frag-77d466d0)
-- [`exists_unitary_schur_rep`](../../../../New/Spanning/Bessel/FillingData.lean/04-exists_unitary_schur_rep.md#frag-bad1abd7) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`New.IsHCParam.paramsCorrespond_iff`](../../../Weil/CompactLift/DefiniteThetaLift.lean/03-New.IsHCParam.paramsCorrespond_iff.md#frag-68bfc4b2) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`exists_isBranchingPairing`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/08-exists_isBranchingPairing.md#frag-f82fc897) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`exists_unitary_schur_rep`](../../../../New/Spanning/Bessel/FillingData.lean/04-exists_unitary_schur_rep.md#frag-bad1abd7) · `src/New/Spanning/Bessel/FillingData.lean`
 <!-- /frag:links -->
 
 <a id="frag-c877aabb"></a>
 ## 1 · `IsHCParam.hasGap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ef6652961f26 noted=ef6652961f26 -->

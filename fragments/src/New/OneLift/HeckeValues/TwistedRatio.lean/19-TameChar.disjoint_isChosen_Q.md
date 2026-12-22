@@ -50,7 +50,7 @@ content_hash: e62522b92d29
 ## 1 · `TameChar.disjoint_isChosen_Q` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=303f2f267fcc noted=303f2f267fcc -->

@@ -46,17 +46,17 @@ content_hash: 273ba9f19e3f
 - [`finrank_linkedX₀_add_one`](31-finrank_linkedX0_add_one.md#frag-8a2cabf3)
 
 **Used by:**
+- [`HasCellRank.finrank_link_inf_le`](../../RemainingTerms/Cut.lean/14-HasCellRank.finrank_link_inf_le.md#frag-dc43401f) · `src/New/Spanning/RemainingTerms/Cut.lean`
 - [`HasCellRank.finrank_link_inf_eq_add_two`](../../RemainingTerms/Cut.lean/15-HasCellRank.finrank_link_inf_eq_add_two.md#frag-0894c512) · `src/New/Spanning/RemainingTerms/Cut.lean`
 - [`le_finrank_commonLink_add`](../../RemainingTerms/Gain.lean/04-le_finrank_commonLink_add.md#frag-37ff7436) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`termDisc_eq_zero_iff_of_link_eq`](../../RemainingTerms/Gain.lean/05-termDisc_eq_zero_iff_of_link_eq.md#frag-533e6aee) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`HasCellRank.finrank_link_inf_le`](../../RemainingTerms/Cut.lean/14-HasCellRank.finrank_link_inf_le.md#frag-dc43401f) · `src/New/Spanning/RemainingTerms/Cut.lean`
 <!-- /frag:links -->
 
 <a id="frag-2638bc86"></a>
 ## 1 · `HasCellRank.finrank_linkedX₀_add_sub` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=91f1c5bc61b3 noted=91f1c5bc61b3 -->

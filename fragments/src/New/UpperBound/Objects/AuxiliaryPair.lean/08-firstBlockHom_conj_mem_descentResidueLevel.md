@@ -49,8 +49,8 @@ content_hash: 4b2c037fb759
 - [`firstBlockHom_conj_apply_inr`](07-firstBlockHom_conj_apply_inr.md#frag-c6c9db2f)
 
 **Used by:**
-- [`chosenGLRep`](17-chosenGLRep.md#frag-3e57cecc)
 - [`residueLevelChar_firstBlockHom_conj`](15-residueLevelChar_firstBlockHom_conj.md#frag-f427096d)
+- [`chosenGLRep`](17-chosenGLRep.md#frag-3e57cecc)
 <!-- /frag:links -->
 
 <a id="frag-1161388d"></a>

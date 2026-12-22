@@ -39,19 +39,19 @@ content_hash: ffae7906852e
 - [`orbitMeasure`](../Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-495b9207) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
+- [`New.integral_quotMeasure_eq_integral_cosetMeasure`](05-New.integral_quotMeasure_eq_integral_cosetMeasure.md#frag-41c05395)
+- [`New.dense_eq_zero_of_integral_cosetMeasure_eq_zero`](06-New.dense_eq_zero_of_integral_cosetMeasure_eq_zero.md#frag-98534cdb)
+- [`New.eq_zero_of_integral_cosetMeasure_eq_zero`, `New.dense_re_eq_zero_of_integral_cosetMeasure_eq_zero`](07-New.eq_zero_of_integral_cosetMeasure_eq_zero-and-1-more.md#frag-57a7709c)
 - [`New.integral_quotMeasure_eq_integral_cosetMeasure_prod`](09-New.integral_quotMeasure_eq_integral_cosetMeasure_prod.md#frag-10af656b)
 - [`New.Exchange.exists_integral_stages_eq_mul`](10-New.Exchange.exists_integral_stages_eq_mul.md#frag-28dd6b3c)
-- [`New.integral_quotMeasure_eq_integral_cosetMeasure`](05-New.integral_quotMeasure_eq_integral_cosetMeasure.md#frag-41c05395)
-- [`New.eq_zero_of_integral_cosetMeasure_eq_zero`, `New.dense_re_eq_zero_of_integral_cosetMeasure_eq_zero`](07-New.eq_zero_of_integral_cosetMeasure_eq_zero-and-1-more.md#frag-57a7709c)
 - [`blockQuotMeasure`](../../../Weil/Periods/DescentVanishing.lean/26-blockQuotMeasure.md#frag-811203d5) · `src/Lib/Weil/Periods/DescentVanishing.lean`
-- [`New.dense_eq_zero_of_integral_cosetMeasure_eq_zero`](06-New.dense_eq_zero_of_integral_cosetMeasure_eq_zero.md#frag-98534cdb)
 <!-- /frag:links -->
 
 <a id="frag-0e0f5976"></a>
 ## 1 · `New.cosetMeasure` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8f02d71277d3 noted=8f02d71277d3 -->

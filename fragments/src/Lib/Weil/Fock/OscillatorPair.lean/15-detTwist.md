@@ -40,21 +40,21 @@ content_hash: 02908789e8b3
 - [`fockSpace`, `realWeil`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) · `src/Lib/Weil/Fock/Basic.lean`
 
 **Used by:**
-- [`isUnitaryRep_detTwist`](17-isUnitaryRep_detTwist.md#frag-1037e3a7)
-- [`isDerivedAction_detTwist`](18-isDerivedAction_detTwist.md#frag-291ad564)
 - [`prod_mem_holomorphicData`](../../DualPair/HolomorphicData.lean/03-prod_mem_holomorphicData.md#frag-64ea4518) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
-- [`oscillatorPair_detTwist`](25-oscillatorPair_detTwist.md#frag-89934aa6)
-- [`isEdge_of_isJointHarmonic`](../../Lift.lean/24-isEdge_of_isJointHarmonic.md#frag-9686c618) · `src/Lib/Weil/Lift.lean`
+- [`isUnitaryRep_detTwist`](17-isUnitaryRep_detTwist.md#frag-84e915ee)
+- [`isDerivedAction_detTwist`](18-isDerivedAction_detTwist.md#frag-291ad564)
 - [`fockInner_detTwist_pos`](19-fockInner_detTwist_pos.md#frag-a9ff5b8c)
 - [`oscillatorRep_detTwist_inr`](23-oscillatorRep_detTwist_inr.md#frag-d3b22a99)
 - [`oscillatorRep_detTwist_inl`](24-oscillatorRep_detTwist_inl.md#frag-fe2173c4)
+- [`oscillatorPair_detTwist`](25-oscillatorPair_detTwist.md#frag-89934aa6)
+- [`isEdge_of_isJointHarmonic`](../../Lift.lean/24-isEdge_of_isJointHarmonic.md#frag-9686c618) · `src/Lib/Weil/Lift.lean`
 <!-- /frag:links -->
 
 <a id="frag-5541725f"></a>
 ## 1 · `detTwist` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ef9aa8ae6aa5 noted=ef9aa8ae6aa5 -->

@@ -46,7 +46,7 @@ content_hash: 582726631ef9
 ## 1 · `_root_.New.single_mul_single_sub_single_mul_single` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6ebbd60a381f noted=6ebbd60a381f -->

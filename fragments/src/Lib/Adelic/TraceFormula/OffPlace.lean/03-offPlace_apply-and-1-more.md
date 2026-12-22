@@ -43,8 +43,8 @@ content_hash: db59908ebf26
 - [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`convIndicator_mapDomain_offPlace`](04-convIndicator_mapDomain_offPlace.md#frag-a3844072)
 - [`apply_eq_offRep_localRep`](../LevelCut.lean/05-apply_eq_offRep_localRep-and-2-more.md#frag-c77b3a7d) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`convIndicator_mapDomain_offPlace`](04-convIndicator_mapDomain_offPlace.md#frag-a3844072)
 - [`commute_offPlace_ofSplitPlace`](../LevelCut.lean/03-commute_offPlace_ofSplitPlace-and-1-more.md#frag-8ebf8260) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 - [`mem_levelSpace_cutLevel_iff`](../LevelCut.lean/08-mem_levelSpace_cutLevel_iff.md#frag-d8c97494) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 <!-- /frag:links -->

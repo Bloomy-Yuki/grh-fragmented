@@ -40,8 +40,8 @@ content_hash: 59f9da89f41f
 - [`IsTameAtLevel.exists_dvd_sum_sub_one`, `IsTameAtLevel.apply_eq_self`, `IsTameAtLevel.pos`, `IsTameAtLevel.mem_of_forall_sub_mem`](02-IsTameAtLevel.apply_eq_self-and-4-more.md#frag-32490187)
 
 **Used by:**
-- [`isTameAtLevel_adjoinRoot_of_forall_mk_eq_mk_map`](../UnitaryGroups.lean/05-isTameAtLevel_adjoinRoot_of_forall_mk_eq_mk_map.md#frag-4391f421) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
 - [`isTameAtLevel_quotientNatMap`](19-isTameAtLevel_quotientNatMap.md#frag-bf602b7e)
+- [`isTameAtLevel_adjoinRoot_of_forall_mk_eq_mk_map`](../UnitaryGroups.lean/05-isTameAtLevel_adjoinRoot_of_forall_mk_eq_mk_map.md#frag-4391f421) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
 <!-- /frag:links -->
 
 <a id="frag-98115e01"></a>

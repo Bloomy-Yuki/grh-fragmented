@@ -43,9 +43,9 @@ content_hash: 162cf2b19da3
 
 **Used by:**
 - [`smul`](27-bind_one-and-2-more.md#frag-19f82d7e)
+- [`of_eq_isOfFinOrder_smul`](29-of_eq_isOfFinOrder_smul.md#frag-c413a6db)
 - [`map_bilinear`](30-map_bilinear.md#frag-38510205)
 - [`New.Seesaw.IsAdmissibleCombination.pure`](33-New.Seesaw.IsAdmissibleCombination.pure.md#frag-8ac45a79)
-- [`of_eq_isOfFinOrder_smul`](29-of_eq_isOfFinOrder_smul.md#frag-c413a6db)
 <!-- /frag:links -->
 
 <a id="frag-5b2d3727"></a>

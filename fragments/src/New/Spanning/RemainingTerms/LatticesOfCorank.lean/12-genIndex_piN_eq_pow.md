@@ -49,7 +49,7 @@ content_hash: 1b33d8491f0f
 ## 1 · `genIndex_piN_eq_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b5cedf804857 noted=b5cedf804857 -->

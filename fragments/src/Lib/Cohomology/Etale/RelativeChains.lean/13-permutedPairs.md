@@ -39,15 +39,15 @@ content_hash: a076399ad79c
 - [`cech`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-4db63bab) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`exists_transfer_map`](14-exists_transfer_map.md#frag-64a12401)
 - [`New.Variety.IsGaloisCovering.isCohomDense_permutedPairs`](../ProperFunctors.lean/29-New.Variety.IsGaloisCovering.isCohomDense_permutedPairs.md#frag-ada1b900) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`exists_transfer_map`](14-exists_transfer_map.md#frag-64a12401)
 <!-- /frag:links -->
 
 <a id="frag-4f7179f3"></a>
 ## 1 · `permutedPairs` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a99d3aec5962 noted=a99d3aec5962 -->

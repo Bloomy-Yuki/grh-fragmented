@@ -39,16 +39,16 @@ content_hash: bfa6849575e6
 - [`shiftDiff`](13-shiftDiff.md#frag-55be49b8)
 
 **Used by:**
-- [`exists_ev_eq_frobEnd_pow`](../../../PadicHodge/RadiusLemma.lean/16-exists_ev_eq_frobEnd_pow.md#frag-1bc559e6) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`exists_kummerChart`](../../../PadicHodge/Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-22e0d18c) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
-- [`dvd_smul_sub_of_fixesLambda`](../../../PadicHodge/Kisin/Charts.lean/36-dvd_smul_sub_of_fixesLambda.md#frag-30e1e69f) · `src/Lib/PadicHodge/Kisin/Charts.lean`
-- [`Witt.exists_map_sub_mul_map_eq`](../../../PadicHodge/PeriodRings/Ainf.lean/34-Witt.exists_map_sub_mul_map_eq.md#frag-6393ebdc) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`IsDerivedComplete.exists_apply_eq_of_approx`](../../../PadicComparison/Completion.lean/03-IsDerivedComplete.of_isAdicComplete-and-2-more.md#frag-71e56a5b) · `src/Lib/PadicComparison/Completion.lean`
-- [`Witt.dvd_of_mem_of_constantCoeff_dvd`](../../../PadicHodge/PeriodRings/Ainf.lean/36-Witt.dvd_of_mem_of_constantCoeff_dvd.md#frag-76251b51) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`Amax.exists_sub_mul_frobEnd_eq`](../../../PadicHodge/PeriodRings/DeRhamPeriods.lean/05-Amax.exists_sub_mul_frobEnd_eq.md#frag-7fdfcb1b) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`exists_isUnit_mul_frobenius_smul_eq`](../../../PadicHodge/Characters.lean/24-exists_isUnit_mul_frobenius_smul_eq.md#frag-7fec417a) · `src/Lib/PadicHodge/Characters.lean`
 - [`frobEnd_mem`](../../../PadicHodge/Kisin/Charts.lean/31-frobEnd_mem.md#frag-d3a7131a) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`dvd_smul_sub_of_fixesLambda`](../../../PadicHodge/Kisin/Charts.lean/36-dvd_smul_sub_of_fixesLambda.md#frag-30e1e69f) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`exists_kummerChart`](../../../PadicHodge/Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-22e0d18c) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`Witt.exists_map_sub_mul_map_eq`](../../../PadicHodge/PeriodRings/Ainf.lean/34-Witt.exists_map_sub_mul_map_eq.md#frag-6393ebdc) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Witt.dvd_of_mem_of_constantCoeff_dvd`](../../../PadicHodge/PeriodRings/Ainf.lean/36-Witt.dvd_of_mem_of_constantCoeff_dvd.md#frag-76251b51) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`exists_p_pow_mul_eq_add`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/23-exists_p_pow_mul_eq_add.md#frag-e0395fdc) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`Amax.exists_sub_mul_frobEnd_eq`](../../../PadicHodge/PeriodRings/DeRhamPeriods.lean/05-Amax.exists_sub_mul_frobEnd_eq.md#frag-7fdfcb1b) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
+- [`exists_ev_eq_frobEnd_pow`](../../../PadicHodge/RadiusLemma.lean/16-exists_ev_eq_frobEnd_pow.md#frag-1bc559e6) · `src/Lib/PadicHodge/RadiusLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-0c2600b8"></a>

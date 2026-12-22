@@ -42,12 +42,12 @@ content_hash: e63d69181c3a
 - [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 
 **Used by:**
-- [`frobEUnit_zpow_smul_mem_kisinLoc_iff`](../../../../New/Congruences/Lifting/ExponentLattices.lean/17-frobEUnit_zpow_smul_mem_kisinLoc_iff.md#frag-1e1609ed) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`smul_sub_phiInvToBdR_mul_mem_hodgeFil_succ`](../../../../New/Congruences/Lifting/ExponentLattices.lean/60-smul_sub_phiInvToBdR_mul_mem_hodgeFil_succ.md#frag-350980c8) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`valueField_eq_adjoin_union`](19-valueField_eq_adjoin_union.md#frag-3ff1f3f3)
 - [`phi_pow_smul_n_mem_valueFieldPoints`](../FrameTheorem.lean/18-phi_pow_smul_n_mem_valueFieldPoints.md#frag-64ab963f) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`valueAt_mem_valueField`](../../../../New/Congruences/Lifting/ExponentLattices.lean/43-valueAt_mem_valueField.md#frag-b49e0d97) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`valueField_eq_adjoin_union`](19-valueField_eq_adjoin_union.md#frag-3ff1f3f3)
 - [`valueFieldPoints`](../Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`frobEUnit_zpow_smul_mem_kisinLoc_iff`](../../../../New/Congruences/Lifting/ExponentLattices.lean/17-frobEUnit_zpow_smul_mem_kisinLoc_iff.md#frag-1e1609ed) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`valueAt_mem_valueField`](../../../../New/Congruences/Lifting/ExponentLattices.lean/43-valueAt_mem_valueField.md#frag-b49e0d97) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`smul_sub_phiInvToBdR_mul_mem_hodgeFil_succ`](../../../../New/Congruences/Lifting/ExponentLattices.lean/60-smul_sub_phiInvToBdR_mul_mem_hodgeFil_succ.md#frag-350980c8) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`valueField_zero_le`](21-valueField_zero_le.md#frag-55052a83)
 <!-- /frag:links -->
 

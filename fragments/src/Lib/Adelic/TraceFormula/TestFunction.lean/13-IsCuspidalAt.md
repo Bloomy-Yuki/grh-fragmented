@@ -48,21 +48,21 @@ content_hash: 5987c4fa43de
 
 **Used by:**
 - [`eq_zero_of_coprime_factors`](../CoprimeFactors.lean/48-eq_zero_of_coprime_factors.md#frag-40e06f08) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`geometricSide_singleton_eq_zero`](../ReduciblePolynomials.lean/12-geometricSide_singleton_eq_zero.md#frag-49c60cc4) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
-- [`isCuspidalAt_convIndicator_tupleIdem`](../CuspidalType.lean/12-isCuspidalAt_convIndicator_tupleIdem.md#frag-84ff730a) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
 - [`trace_eq_of_isCuspidalAt`](../CuspidalComparison.lean/04-trace_eq_of_isCuspidalAt.md#frag-bf6c731a) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
-- [`IsCuspidalAt.convIndicator_mul`](16-IsCuspidalAt.convIndicator_mul.md#frag-c3dccbc0)
-- [`trace_mul_tupleIdem_eq`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/07-trace_mul_tupleIdem_eq.md#frag-d7f7af86) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
-- [`IsCuspidalAt.exists_sum_translate_eq_zero`](15-IsCuspidalAt.exists_sum_translate_eq_zero.md#frag-d8bcd8c1)
-- [`trace_comparison`](../TraceComparison.lean/21-trace_comparison.md#frag-da05420e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`isCuspidalAt_convIndicator_tupleIdem`](../CuspidalType.lean/12-isCuspidalAt_convIndicator_tupleIdem.md#frag-84ff730a) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
 - [`IsCuspidalAt.convIndicator_offPlace`](../OffPlace.lean/05-IsCuspidalAt.convIndicator_offPlace.md#frag-df2e7d40) · `src/Lib/Adelic/TraceFormula/OffPlace.lean`
+- [`geometricSide_singleton_eq_zero`](../ReduciblePolynomials.lean/12-geometricSide_singleton_eq_zero.md#frag-49c60cc4) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
+- [`IsCuspidalAt.exists_sum_translate_eq_zero`](15-IsCuspidalAt.exists_sum_translate_eq_zero.md#frag-d8bcd8c1)
+- [`IsCuspidalAt.convIndicator_mul`](16-IsCuspidalAt.convIndicator_mul.md#frag-c3dccbc0)
+- [`trace_comparison`](../TraceComparison.lean/21-trace_comparison.md#frag-da05420e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`trace_mul_tupleIdem_eq`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/07-trace_mul_tupleIdem_eq.md#frag-d7f7af86) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 <!-- /frag:links -->
 
 <a id="frag-3ce3dde0"></a>
 ## 1 · `IsCuspidalAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2f8aafeca5b4 noted=2f8aafeca5b4 -->

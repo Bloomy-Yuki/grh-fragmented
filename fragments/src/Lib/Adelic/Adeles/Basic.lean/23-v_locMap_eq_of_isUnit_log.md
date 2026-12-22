@@ -50,7 +50,7 @@ content_hash: 9996a6b6c03c
 ## 1 · `v_locMap_eq_of_isUnit_log` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0e1cc176cf81 noted=0e1cc176cf81 -->

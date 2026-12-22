@@ -53,7 +53,7 @@ content_hash: ffb28a05375e
 ## 1 · `exists_map_eq_of_mem_latticeStabilizer` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6af4ebd07189 noted=6af4ebd07189 -->

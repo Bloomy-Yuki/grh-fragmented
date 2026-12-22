@@ -39,25 +39,25 @@ content_hash: 86cc9e267e1d
 - [`classInner`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-87677f1e) · `src/Lib/General/Groups/CharacterTheory.lean`
 
 **Used by:**
-- [`descendsTo_induceClassFn_greenCuspidal_mulMoebius`](../CosetDescent.lean/24-descendsTo_induceClassFn_greenCuspidal_mulMoebius.md#frag-07eee7f2) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
-- [`Lift.rankPart_of_hasCommonLift`](../CosetDescent.lean/12-Lift.rankPart_of_hasCommonLift.md#frag-14343773) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
-- [`lift_detChar`](../LiftingGreenCharacters.lean/13-lift_detChar.md#frag-2c1e6120) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
-- [`exists_norm_char_semidirect`](../CosetDescent.lean/20-exists_norm_char_semidirect.md#frag-48c114f4) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
-- [`Lift.lift_constOne`](../CosetDescent.lean/13-Lift.lift_constOne-and-2-more.md#frag-4f54098d) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
-- [`lift_labelChar_of_not_isRoot_one`](../LiftingGreenCharacters.lean/19-lift_labelChar_of_not_isRoot_one.md#frag-6a78e718) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`DescendsTo`](../CosetDescent.lean/02-galActionGL-and-5-more.md#frag-74c0cf67) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`hasCommonLift_of_gal_trivial`](../CosetDescent.lean/11-hasCommonLift_of_gal_trivial.md#frag-8ba5ba89) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`Lift.rankPart_of_hasCommonLift`](../CosetDescent.lean/12-Lift.rankPart_of_hasCommonLift.md#frag-14343773) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`Lift.lift_constOne`](../CosetDescent.lean/13-Lift.lift_constOne-and-2-more.md#frag-4f54098d) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`exists_norm_char_semidirect`](../CosetDescent.lean/20-exists_norm_char_semidirect.md#frag-48c114f4) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`descendsTo_induceClassFn_greenCuspidal_mulMoebius`](../CosetDescent.lean/24-descendsTo_induceClassFn_greenCuspidal_mulMoebius.md#frag-07eee7f2) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`descendsTo_induceClassFn_of_rankInner_eq`](../CosetDescent.lean/25-descendsTo_induceClassFn_of_rankInner_eq.md#frag-d9e041f8) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`exists_lift_brauerLift`](../CosetDescent.lean/27-exists_lift_brauerLift.md#frag-9a4475e8) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`IsRootChoice.index_mul_finMean_eq_classInner`](17-IsRootChoice.index_mul_finMean_eq_classInner.md#frag-a7239945)
-- [`DescendsOnCoset.induce`](21-DescendsOnCoset.induce.md#frag-d95d41cf)
-- [`descendsTo_induceClassFn_of_rankInner_eq`](../CosetDescent.lean/25-descendsTo_induceClassFn_of_rankInner_eq.md#frag-d9e041f8) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`IsRootChoice.descendsOnCoset_comp`](19-IsRootChoice.descendsOnCoset_comp.md#frag-fdcf6980)
-- [`induceClassFn_mem_virtualChars`](06-induceClassFn_mem_virtualChars.md#frag-2807274e)
+- [`DescendsOnCoset.induce`](21-DescendsOnCoset.induce.md#frag-f1a05546)
+- [`lift_detChar`](../LiftingGreenCharacters.lean/13-lift_detChar.md#frag-2c1e6120) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`lift_labelChar_of_not_isRoot_one`](../LiftingGreenCharacters.lean/19-lift_labelChar_of_not_isRoot_one.md#frag-6a78e718) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`conjCount_conj`](04-conjCount_conj.md#frag-733341f5)
-- [`IsRootChoice.conjCount_root`](20-IsRootChoice.conjCount_root.md#frag-aae52b33)
 - [`classInner_induceClassFn_of_surjective`](05-classInner_induceClassFn_of_surjective.md#frag-b7107921)
-- [`Lift.mul`](../CosetDescent.lean/17-Lift.mul.md#frag-1d955843) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`induceClassFn_mem_virtualChars`](06-induceClassFn_mem_virtualChars.md#frag-2807274e)
+- [`IsRootChoice.conjCount_root`](20-IsRootChoice.conjCount_root.md#frag-aae52b33)
 - [`DescendsTo.induceClassFn_parabolic`](../CosetDescent.lean/15-DescendsTo.induceClassFn_parabolic.md#frag-4360b538) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`Lift.mul`](../CosetDescent.lean/17-Lift.mul.md#frag-1d955843) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`exists_torus_induced_descendsTo`](../CosetDescent.lean/26-exists_torus_induced_descendsTo.md#frag-571f66dd) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 <!-- /frag:links -->
 

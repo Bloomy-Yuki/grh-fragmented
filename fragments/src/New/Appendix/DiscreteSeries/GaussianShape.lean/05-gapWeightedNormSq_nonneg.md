@@ -48,7 +48,7 @@ content_hash: 89320f9dcf01
 ## 1 · `gapWeightedNormSq_nonneg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=57547a5d7efd noted=57547a5d7efd -->

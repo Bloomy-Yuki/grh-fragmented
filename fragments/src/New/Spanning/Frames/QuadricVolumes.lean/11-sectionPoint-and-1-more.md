@@ -43,18 +43,18 @@ content_hash: 04ec9790f7e7
 - [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 
 **Used by:**
-- [`sectionPoint_apply_eq_zero_of_floorOf_lt`](16-sectionPoint_apply_eq_zero_of_floorOf_lt.md#frag-068228e4)
-- [`measurable_sectionPoint`](12-measurable_sectionPoint.md#frag-3bb611c0)
-- [`Gauge.partialCorrelation_mul_eq_integral_sectionPoint`](../Gains.lean/20-Gauge.partialCorrelation_mul_eq_integral_sectionPoint.md#frag-5cca99ff) · `src/New/Spanning/Frames/Gains.lean`
 - [`lintegral_depth_pow_section_le`](../Depth.lean/15-lintegral_depth_pow_section_le.md#frag-77cc934a) · `src/New/Spanning/Frames/Depth.lean`
+- [`Gauge.partialCorrelation_mul_eq_integral_sectionPoint`](../Gains.lean/20-Gauge.partialCorrelation_mul_eq_integral_sectionPoint.md#frag-a8560d82) · `src/New/Spanning/Frames/Gains.lean`
 - [`Gauge.lintegral_section_le`](../Gains.lean/21-Gauge.lintegral_section_le.md#frag-7c7e58cf) · `src/New/Spanning/Frames/Gains.lean`
-- [`Size.sectionPoint_mem_vecsOfSize`](17-Size.sectionPoint_mem_vecsOfSize.md#frag-835ab1da)
+- [`measurable_sectionPoint`](12-measurable_sectionPoint.md#frag-3bb611c0)
+- [`orbitPoint_floorWeyl_inv_mul`](13-orbitPoint_floorWeyl_inv_mul.md#frag-c6bb391c)
 - [`exists_sectionPoint_heisenbergElem_eq`](15-exists_sectionPoint_heisenbergElem_eq.md#frag-87b204bd)
+- [`sectionPoint_apply_eq_zero_of_floorOf_lt`](16-sectionPoint_apply_eq_zero_of_floorOf_lt.md#frag-068228e4)
+- [`Size.sectionPoint_mem_vecsOfSize`](17-Size.sectionPoint_mem_vecsOfSize.md#frag-835ab1da)
+- [`congrBelow_sectionPoint_orbitPoint`](20-congrBelow_sectionPoint_orbitPoint.md#frag-c7788bc8)
 - [`Gauge.sectionPoint_mem_vecsOfSize_of_isNear`](22-Gauge.sectionPoint_mem_vecsOfSize_of_isNear.md#frag-9de7c06d)
 - [`Gauge.setLIntegral_sectionMeasure_le`](23-Gauge.setLIntegral_sectionMeasure_le.md#frag-afb35939)
-- [`orbitPoint_floorWeyl_inv_mul`](13-orbitPoint_floorWeyl_inv_mul.md#frag-c6bb391c)
-- [`congrBelow_sectionPoint_orbitPoint`](20-congrBelow_sectionPoint_orbitPoint.md#frag-c7788bc8)
-- [`PlaceData.lintegral_floorQuadricMeasure_eq`](14-PlaceData.lintegral_floorQuadricMeasure_eq.md#frag-56aaa419)
+- [`PlaceData.lintegral_floorQuadricMeasure_eq`](14-PlaceData.lintegral_floorQuadricMeasure_eq.md#frag-b9037b19)
 <!-- /frag:links -->
 
 <a id="frag-6b932627"></a>

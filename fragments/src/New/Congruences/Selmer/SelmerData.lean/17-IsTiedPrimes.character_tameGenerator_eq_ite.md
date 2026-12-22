@@ -43,8 +43,8 @@ content_hash: f87e62ff4131
 - [`IsAuxiliary`](../AuxiliaryPrimes.lean/04-IsAuxiliary.md#frag-6107d4fa) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 
 **Used by:**
-- [`IsTiedPrimes.universalChar_tame_gen`](../OneSystem.lean/07-IsTiedPrimes.universalChar_tame_gen.md#frag-0bcc469d) · `src/New/Congruences/Selmer/OneSystem.lean`
 - [`exists_isNewAuxiliaryPrime`](../Mirror.lean/10-exists_isNewAuxiliaryPrime.md#frag-63b1181f) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`IsTiedPrimes.universalChar_tame_gen`](../OneSystem.lean/07-IsTiedPrimes.universalChar_tame_gen.md#frag-0bcc469d) · `src/New/Congruences/Selmer/OneSystem.lean`
 <!-- /frag:links -->
 
 <a id="frag-323cddf2"></a>

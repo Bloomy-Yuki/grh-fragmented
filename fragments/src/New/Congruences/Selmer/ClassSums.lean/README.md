@@ -26,7 +26,7 @@
 | 14 | [`invAvatar_eq_of_artinMap_eq`](14-invAvatar_eq_of_artinMap_eq.md) | lemma | 439–450 | — | — | ⬜ | *not described yet* |
 | 15 | [`exists_tameChar_invAvatar_eq`](15-exists_tameChar_invAvatar_eq.md) | lemma | 453–501 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SelmerHypotheses.lean](../../GaloisRepresentations/SelmerHypotheses.lean/README.md) · [AuxiliaryPrimes.lean](../AuxiliaryPrimes.lean/README.md) · [ThreeExchanges.lean](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/README.md) · [AlgebraicPartIntegrality.lean](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/README.md) · [PeriodAtOne.lean](../../../OneLift/HeckeValues/PeriodAtOne.lean/README.md) · [TwistedRatio.lean](../../../OneLift/HeckeValues/TwistedRatio.lean/README.md)
+**Uses files:** [`src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`](../../GaloisRepresentations/SelmerHypotheses.lean/README.md) · [`src/New/Congruences/Selmer/AuxiliaryPrimes.lean`](../AuxiliaryPrimes.lean/README.md) · [`src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/README.md) · [`src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/README.md) · [`src/New/OneLift/HeckeValues/PeriodAtOne.lean`](../../../OneLift/HeckeValues/PeriodAtOne.lean/README.md) · [`src/New/OneLift/HeckeValues/TwistedRatio.lean`](../../../OneLift/HeckeValues/TwistedRatio.lean/README.md)
 
-**Used by files:** [LValueSystems.lean](../LValueSystems.lean/README.md)
+**Used by files:** [`src/New/Congruences/Selmer/LValueSystems.lean`](../LValueSystems.lean/README.md)
 <!-- /frag:index -->

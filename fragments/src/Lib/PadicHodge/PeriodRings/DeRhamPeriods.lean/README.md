@@ -36,7 +36,7 @@
 | 24 | [`Bmax.exists_frobEnd_sub_eq_and_coe_eq`](24-Bmax.exists_frobEnd_sub_eq_and_coe_eq.md) | lemma | 438–473 | — | — | ⬜ | *not described yet* |
 | 25 | [`Bmax.fundamental_sequence_surjective`](25-Bmax.fundamental_sequence_surjective.md) | lemma | 476–494 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DecompositionCyclotomic.lean](../../../ClassField/Places/DecompositionCyclotomic.lean/README.md) · [CrystallineRings.lean](../CrystallineRings.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Places/DecompositionCyclotomic.lean`](../../../ClassField/Places/DecompositionCyclotomic.lean/README.md) · [`src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`](../CrystallineRings.lean/README.md)
 
-**Used by files:** [Basic.lean](../../Crystalline/Basic.lean/README.md) · [Charts.lean](../../Kisin/Charts.lean/README.md)
+**Used by files:** [`src/Lib/PadicHodge/Crystalline/Basic.lean`](../../Crystalline/Basic.lean/README.md) · [`src/Lib/PadicHodge/Kisin/Charts.lean`](../../Kisin/Charts.lean/README.md)
 <!-- /frag:index -->

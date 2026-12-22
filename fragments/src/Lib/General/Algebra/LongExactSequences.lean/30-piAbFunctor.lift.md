@@ -47,7 +47,7 @@ content_hash: 6324ba05329d
 ## 1 · `piAbFunctor.lift` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52378f39a533 noted=52378f39a533 -->

@@ -46,7 +46,7 @@ content_hash: 610f3b1bc0b2
 ## 1 · `card_line` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=16dc20704a22 noted=16dc20704a22 -->

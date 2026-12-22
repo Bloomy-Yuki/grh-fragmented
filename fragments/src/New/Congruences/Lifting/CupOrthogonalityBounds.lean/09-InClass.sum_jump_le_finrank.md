@@ -48,7 +48,7 @@ content_hash: 815fad722a3e
 ## 1 · `InClass.sum_jump_le_finrank` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d7ed03c8d2f noted=2d7ed03c8d2f -->

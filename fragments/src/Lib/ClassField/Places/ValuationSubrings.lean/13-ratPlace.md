@@ -40,17 +40,17 @@ content_hash: 7a5ca920a560
 - [`prime_span_natCast_rat`](12-absNorm_span_natCast_rat-and-1-more.md#frag-07b181b8)
 
 **Used by:**
+- [`q_ratPlace`](14-q_ratPlace.md#frag-a66c1411)
+- [`valuation_eq_one_of_ne_ratPlace`](15-valuation_eq_one_of_ne_ratPlace.md#frag-710a7a8e)
 - [`valuation_ratPlace`, `isPlaceOver_ratPlace_of_valuation_lt_one`](16-valuation_ratPlace-and-1-more.md#frag-0dc06822)
 - [`exists_rat_place_of_prime`](17-exists_rat_place_of_prime.md#frag-642d6fe0)
-- [`valuation_eq_one_of_ne_ratPlace`](15-valuation_eq_one_of_ne_ratPlace.md#frag-710a7a8e)
-- [`q_ratPlace`](14-q_ratPlace.md#frag-a66c1411)
 <!-- /frag:links -->
 
 <a id="frag-941e7f18"></a>
 ## 1 · `ratPlace` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e4b340e5fcf0 noted=e4b340e5fcf0 -->

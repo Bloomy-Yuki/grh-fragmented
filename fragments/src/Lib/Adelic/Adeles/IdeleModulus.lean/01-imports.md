@@ -37,15 +37,15 @@ content_hash: 569c0de07200
 
 **Depends on:**
 - [`𝔸`](../Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/ClassField/Places/Ideles.lean`](../../../ClassField/Places/Ideles.lean/README.md)
+- [`src/Lib/Weil/DualPair/Kronecker.lean`](../../../Weil/DualPair/Kronecker.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-86cdeb68"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a02ff80b1426 noted=a02ff80b1426 -->
@@ -57,10 +57,7 @@ import Lib.Weil.DualPair.Kronecker
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-ba8db678"></a>

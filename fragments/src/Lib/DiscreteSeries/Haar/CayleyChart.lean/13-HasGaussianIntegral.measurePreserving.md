@@ -41,10 +41,10 @@ content_hash: c5972447303e
 - [`New.addHaar_eq_of_integral_eq_one`](../../../General/Measure/HaarNormalisation.lean/02-New.addHaar_eq_of_integral_eq_one.md#frag-c7a1200a) · `src/Lib/General/Measure/HaarNormalisation.lean`
 
 **Used by:**
-- [`measurePreserving_conjTranspose`](../GramCoordinates.lean/12-measurePreserving_conjTranspose.md#frag-020e6791) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
-- [`HasGaussianIntegral.exists_measurePreserving_equiv`](14-HasGaussianIntegral.exists_measurePreserving_equiv.md#frag-101aee45)
 - [`exists_measurePreserving_linearEquiv_freeEntries`](../../Bessel/UnipotentHaarMeasure.lean/10-exists_measurePreserving_linearEquiv_freeEntries.md#frag-28615884) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`HasGaussianIntegral.exists_measurePreserving_equiv`](14-HasGaussianIntegral.exists_measurePreserving_equiv.md#frag-101aee45)
 - [`measurePreserving_joinCols`](../GramCoordinates.lean/04-measurePreserving_joinCols.md#frag-53991bdb) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
+- [`measurePreserving_conjTranspose`](../GramCoordinates.lean/12-measurePreserving_conjTranspose.md#frag-020e6791) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
 - [`lintegral_eq_comp_skewAddHerm`](../GramCoordinates.lean/25-lintegral_eq_comp_skewAddHerm.md#frag-b42785cf) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
 - [`measurePreserving_mul_add_mul`](../GramFibre.lean/07-measurePreserving_mul_add_mul.md#frag-dfd778b9) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 - [`New.RealPlace.exists_real_coordinates`](../../../../New/Spanning/Bessel/SobolevBound.lean/06-New.RealPlace.exists_real_coordinates.md#frag-f4401307) · `src/New/Spanning/Bessel/SobolevBound.lean`
@@ -54,7 +54,7 @@ content_hash: c5972447303e
 ## 1 · `HasGaussianIntegral.measurePreserving` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=91cd72f6ee97 noted=91cd72f6ee97 -->

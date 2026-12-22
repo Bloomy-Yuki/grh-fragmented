@@ -50,7 +50,7 @@ content_hash: 4b767080ad4d
 ## 1 · `smul_ne_star` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e8d61e1efcb noted=7e8d61e1efcb -->

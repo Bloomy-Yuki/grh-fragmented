@@ -38,21 +38,21 @@ content_hash: 81f7b4046e2c
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_isAddHaarMeasure_skewAdjoint`](../../../../New/Spanning/MainTerm/FillingLevel.lean/13-exists_isAddHaarMeasure_skewAdjoint.md#frag-05d999d3) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`continuous_lintegral_flatChart`](30-continuous_lintegral_flatChart.md#frag-1b6b15d4)
-- [`IntegralPlace.psi_skew_eq_one_iff`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/27-IntegralPlace.psi_skew_eq_one_iff.md#frag-439e0c99) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
-- [`map_skewMeasure_mul_unit`](20-map_skewMeasure_mul_unit.md#frag-53f2a679)
-- [`quadricIndex`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/09-quadricIndex.md#frag-6b278f27) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
 - [`heisenbergElem_mul`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/06-heisenbergElem_mul.md#frag-75e2e437) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`exists_heisenbergElem_mulVec_eq`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/07-exists_heisenbergElem_mulVec_eq.md#frag-f55006df) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`heisenbergElem_inv`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/21-heisenbergElem_inv.md#frag-d5481022) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`quadricIndex`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/09-quadricIndex.md#frag-6b278f27) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
+- [`map_skewMeasure_mul_unit`](20-map_skewMeasure_mul_unit.md#frag-53f2a679)
+- [`continuous_lintegral_flatChart`](30-continuous_lintegral_flatChart.md#frag-1b6b15d4)
+- [`skewMeasure_setOf_mul_mem`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/07-skewMeasure_setOf_mul_mem.md#frag-dcc7af4d) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`IntegralPlace.psi_skew_eq_one_iff`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/27-IntegralPlace.psi_skew_eq_one_iff.md#frag-439e0c99) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`IntegralPlace.tendsto_average_skew`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/30-IntegralPlace.tendsto_average_skew.md#frag-f9c38d53) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`measurePreserving_orbitPoint`](../../../../New/Spanning/Frames/Levels.lean/13-measurePreserving_orbitPoint.md#frag-8635b000) · `src/New/Spanning/Frames/Levels.lean`
+- [`lintegral_heisenbergElem_skewMeasure_le`](../../../../New/Spanning/Frames/QuadricVolumes.lean/09-lintegral_heisenbergElem_skewMeasure_le.md#frag-d752913d) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`exists_isAddHaarMeasure_skewAdjoint`](../../../../New/Spanning/MainTerm/FillingLevel.lean/13-exists_isAddHaarMeasure_skewAdjoint.md#frag-05d999d3) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 - [`New.map_heisenbergElem_finAdele`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/39-New.map_heisenbergElem_finAdele.md#frag-b9cc8e2a) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`New.besselU_dense`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/40-New.besselU_dense.md#frag-c7ebc1bb) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`heisenbergElem_inv`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/21-heisenbergElem_inv.md#frag-d5481022) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`lintegral_heisenbergElem_skewMeasure_le`](../../../../New/Spanning/Frames/QuadricVolumes.lean/09-lintegral_heisenbergElem_skewMeasure_le.md#frag-d752913d) · `src/New/Spanning/Frames/QuadricVolumes.lean`
-- [`skewMeasure_setOf_mul_mem`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/07-skewMeasure_setOf_mul_mem.md#frag-dcc7af4d) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
-- [`exists_heisenbergElem_mulVec_eq`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/07-exists_heisenbergElem_mulVec_eq.md#frag-f55006df) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`IntegralPlace.tendsto_average_skew`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/30-IntegralPlace.tendsto_average_skew.md#frag-f9c38d53) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
-- [`map_skewMeasure_hermitianMul`](19-map_skewMeasure_hermitianMul.md#frag-f0dc0e77)
+- [`map_skewMeasure_hermitianMul`](19-map_skewMeasure_hermitianMul.md#frag-f43e0e14)
 - [`lintegral_form_eq_lintegral_flatChart`](29-lintegral_form_eq_lintegral_flatChart.md#frag-faae3716)
 <!-- /frag:links -->
 

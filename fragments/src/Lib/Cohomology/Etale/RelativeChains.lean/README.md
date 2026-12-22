@@ -36,7 +36,7 @@
 | 24 | [`relFreeAb.exists_glued_class`](24-relFreeAb.exists_glued_class.md) | lemma | 491–508 | — | — | ⬜ | *not described yet* |
 | 25 | [`relFreeAb.prod`](25-relFreeAb.prod.md) | def | 511–524 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DenseSubfunctors.lean](../DenseSubfunctors.lean/README.md) · [CupProduct.lean](../../Hodge/CupProduct.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/Etale/DenseSubfunctors.lean`](../DenseSubfunctors.lean/README.md) · [`src/Lib/Cohomology/Hodge/CupProduct.lean`](../../Hodge/CupProduct.lean/README.md)
 
-**Used by files:** [ProperFunctors.lean](../ProperFunctors.lean/README.md) · [TorsionTheories.lean](../../TorsionTheories.lean/README.md) · [AlmostDescent.lean](../../../PadicComparison/Descent/AlmostDescent.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/Etale/ProperFunctors.lean`](../ProperFunctors.lean/README.md) · [`src/Lib/Cohomology/TorsionTheories.lean`](../../TorsionTheories.lean/README.md) · [`src/Lib/PadicComparison/Descent/AlmostDescent.lean`](../../../PadicComparison/Descent/AlmostDescent.lean/README.md)
 <!-- /frag:index -->

@@ -45,9 +45,9 @@ content_hash: 264bb105f3bb
 - [`New.derivWeierstrassP_eq_zero_iff`](../Sigma/Basic.lean/36-New.derivWeierstrassP_eq_zero_iff.md#frag-a7aa7c57) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
-- [`g₂_eq_of_two_cosets`](24-g2_eq_of_two_cosets.md#frag-036ecc7a)
-- [`deriv_derivWeierstrassP_of_two_cosets`](23-deriv_derivWeierstrassP_of_two_cosets.md#frag-0539a31d)
 - [`six_mul_sumInvPow_t`](../FiniteLattices.lean/03-six_mul_sumInvPow_t.md#frag-7b7c7de7) · `src/Lib/CM/FiniteLattices.lean`
+- [`deriv_derivWeierstrassP_of_two_cosets`](23-deriv_derivWeierstrassP_of_two_cosets.md#frag-0539a31d)
+- [`g₂_eq_of_two_cosets`](24-g2_eq_of_two_cosets.md#frag-036ecc7a)
 - [`IsOrderTwo.scaledDisc_mul_of_isogeny`](25-IsOrderTwo.scaledDisc_mul_of_isogeny.md#frag-348f887a)
 - [`scaledDisc_two_isogeny`](34-scaledDisc_two_isogeny.md#frag-d6f471ef)
 <!-- /frag:links -->

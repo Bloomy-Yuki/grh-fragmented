@@ -44,19 +44,19 @@ content_hash: 8308b9df054e
 - [`principalHeckeSplit_mem_heckeAlgebra`](18-principalHeckeSplit_mem_heckeAlgebra.md#frag-730077e6)
 
 **Used by:**
-- [`exists_mem_eigenPart_of_heckeSplit_eq_smul`](33-exists_mem_eigenPart_of_heckeSplit_eq_smul.md#frag-04a38925)
 - [`coe_heckeOperator_apply`](20-coe_heckeOperator_apply.md#frag-390b6759)
+- [`eigenPart`](21-eigenPart.md#frag-672d1110)
+- [`mem_eigenPart`, `smul_mul_heckeOperator_sub_smul_apply`](22-mem_eigenPart-and-2-more.md#frag-4a1c275c)
 - [`exists_hecke_proj_eigenPart`](23-exists_hecke_proj_eigenPart.md#frag-3b3205a2)
 - [`iSupIndep_eigenPart`](32-coe_heckeOnGood_apply-and-3-more.md#frag-3c48e751)
-- [`mem_eigenPart`, `smul_mul_heckeOperator_sub_smul_apply`](22-mem_eigenPart-and-2-more.md#frag-4a1c275c)
-- [`eigenPart`](21-eigenPart.md#frag-672d1110)
+- [`exists_mem_eigenPart_of_heckeSplit_eq_smul`](33-exists_mem_eigenPart_of_heckeSplit_eq_smul.md#frag-04a38925)
 <!-- /frag:links -->
 
 <a id="frag-ba915649"></a>
 ## 1 · `heckeOperator` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fc95f7d57ac4 noted=fc95f7d57ac4 -->

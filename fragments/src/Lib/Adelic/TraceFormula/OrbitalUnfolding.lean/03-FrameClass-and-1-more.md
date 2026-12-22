@@ -41,19 +41,19 @@ content_hash: 417946b5c533
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`classIntegral`, `signedClasses`](05-signedClasses-and-3-more.md#frag-1b1ac133)
-- [`exists_geometricSide_singleton_eq`](../TraceComparison.lean/20-exists_geometricSide_singleton_eq.md#frag-49b5034f) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`signedClasses`, `classIntegral`](05-signedClasses-and-3-more.md#frag-fb9f791c)
 - [`exists_frameClass_eq_of_classIntegral_ne_zero`](10-exists_frameClass_eq_of_classIntegral_ne_zero.md#frag-6ee4e207)
 - [`geometricSide_singleton_eq_zero_of_norm_ne_one`](../TraceComparison.lean/05-geometricSide_singleton_eq_zero_of_norm_ne_one.md#frag-95ebc042) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`exists_perm_signedClasses`](../TraceComparison.lean/12-exists_perm_signedClasses.md#frag-9e3d806a) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`card_mem_signedClasses`](../TraceComparison.lean/18-card_mem_signedClasses.md#frag-018310f6) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`exists_tsum_signedClasses_eq`](../TraceComparison.lean/14-exists_tsum_signedClasses_eq.md#frag-0c7337ec) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`orbitalIntegral_unfold`](17-orbitalIntegral_unfold.md#frag-105aac3c)
-- [`frameClass_eq_iff_mem_orbit`](07-frameClass_eq_iff_mem_orbit.md#frag-130830f8)
-- [`exists_classIntegral_eq`](../TraceComparison.lean/11-exists_classIntegral_eq.md#frag-17097c80) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`exists_geometricSide_singleton_eq`](../TraceComparison.lean/20-exists_geometricSide_singleton_eq.md#frag-49b5034f) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`frameClass_eq_iff`](04-frameClass_eq_iff.md#frag-1c432401)
-- [`frameClass_mem_signedClasses_iff`](../TraceComparison.lean/15-frameClass_mem_signedClasses_iff.md#frag-25d0b06e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`frameClass_eq_iff_mem_orbit`](07-frameClass_eq_iff_mem_orbit.md#frag-130830f8)
 - [`hasSum_classIntegral`](16-hasSum_classIntegral.md#frag-976088db)
+- [`orbitalIntegral_unfold`](17-orbitalIntegral_unfold.md#frag-8f2c0ef8)
+- [`exists_classIntegral_eq`](../TraceComparison.lean/11-exists_classIntegral_eq.md#frag-a0884863) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`exists_tsum_signedClasses_eq`](../TraceComparison.lean/14-exists_tsum_signedClasses_eq.md#frag-0c7337ec) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`frameClass_mem_signedClasses_iff`](../TraceComparison.lean/15-frameClass_mem_signedClasses_iff.md#frag-25d0b06e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`card_mem_signedClasses`](../TraceComparison.lean/18-card_mem_signedClasses.md#frag-018310f6) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 <!-- /frag:links -->
 
 <a id="frag-842f5688"></a>

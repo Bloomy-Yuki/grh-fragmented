@@ -39,19 +39,19 @@ content_hash: 08599823150a
 - [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
-- [`QZChar.ideleChar`](../../../ClassField/Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-0871e535) · `src/Lib/ClassField/Grunwald.lean`
 - [`QZChar.commutator_le_commutator_ker`](../../../ClassField/Global/ExistenceTheorem.lean/29-QZChar.commutator_le_commutator_ker.md#frag-21c1f48e) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`QZChar.ideleChar`](../../../ClassField/Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-0871e535) · `src/Lib/ClassField/Grunwald.lean`
 - [`isStep_stepField`](../../../ClassField/Grunwald.lean/15-isStep_stepField.md#frag-42c9851a) · `src/Lib/ClassField/Grunwald.lean`
+- [`exists_isCuspidalType`](../../../GaloisRep/Main/CuspidalTypes.lean/05-exists_isCuspidalType.md#frag-f02656b7) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
 - [`coe_expUnit_ofAdd_mk`](04-coe_expUnit_ofAdd_mk.md#frag-99128bff)
 - [`expUnit_eq_one_iff`](05-expUnit_eq_one_iff.md#frag-ca2b1001)
-- [`exists_isCuspidalType`](../../../GaloisRep/Main/CuspidalTypes.lean/05-exists_isCuspidalType.md#frag-f02656b7) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
 <!-- /frag:links -->
 
 <a id="frag-8e957f45"></a>
 ## 1 · `expUnit` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e414afa5520a noted=e414afa5520a -->

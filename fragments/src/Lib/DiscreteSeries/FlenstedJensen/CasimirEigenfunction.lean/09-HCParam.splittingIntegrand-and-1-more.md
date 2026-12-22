@@ -45,9 +45,9 @@ content_hash: e1d542132d13
 - [`splittingIntegrand_mul_borel`](12-splittingIntegrand_mul_borel.md#frag-7ca1a4f7)
 - [`splittingIntegral_mul_conjTranspose_mul`](13-splittingIntegral_mul_conjTranspose_mul.md#frag-9724e1a3)
 - [`flenstedJensen_eq_integral_of_eq_mul_mul_conjTranspose`](19-flenstedJensen_eq_integral_of_eq_mul_mul_conjTranspose.md#frag-c2e0fae5)
-- [`flenstedJensen_eq_of_accretive`](17-flenstedJensen_eq_of_accretive.md#frag-0f887125)
-- [`fderiv_splittingIntegral_eq_zero`](16-fderiv_splittingIntegral_eq_zero.md#frag-3b687a14)
 - [`analyticAt_splittingIntegral`](14-analyticAt_splittingIntegral.md#frag-7b4340c7)
+- [`fderiv_splittingIntegral_eq_zero`](16-fderiv_splittingIntegral_eq_zero.md#frag-7dc255d0)
+- [`flenstedJensen_eq_of_accretive`](17-flenstedJensen_eq_of_accretive.md#frag-0f887125)
 <!-- /frag:links -->
 
 <a id="frag-78c662c1"></a>

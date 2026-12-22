@@ -48,8 +48,8 @@ content_hash: 7ad8ec7468ed
 - [`negSource`](../../../Weil/DualPair/FiniteAction.lean/20-negSource.md#frag-570f7310) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 
 **Used by:**
-- [`doubleDatum_apply_fromCols`](09-doubleDatum_apply_fromCols.md#frag-0bed7925)
 - [`theta_doubleDatum`](08-doubleDatum_apply-and-2-more.md#frag-c806b2ff)
+- [`doubleDatum_apply_fromCols`](09-doubleDatum_apply_fromCols.md#frag-0bed7925)
 <!-- /frag:links -->
 
 <a id="frag-57de57fc"></a>

@@ -46,15 +46,15 @@ content_hash: b0507232181b
 - [`IsSplitSquarefree.isConjDisjoint`, `star_idem_mul_self`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-db0443bc)
 
 **Used by:**
-- [`star_neighbourTranslation_dotProduct_eq_zero`](../NeighbourVacuum.lean/06-star_neighbourTranslation_dotProduct_eq_zero.md#frag-12348647) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
 - [`existsUnique_sub_neighbourCosetRep_mem`](52-existsUnique_sub_neighbourCosetRep_mem.md#frag-b9870c98)
+- [`star_neighbourTranslation_dotProduct_eq_zero`](../NeighbourVacuum.lean/06-star_neighbourTranslation_dotProduct_eq_zero.md#frag-12348647) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
 <!-- /frag:links -->
 
 <a id="frag-09e66eed"></a>
 ## 1 · `idem_conjClosure_smul_neighbourTranslation` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=66abafb42911 noted=66abafb42911 -->

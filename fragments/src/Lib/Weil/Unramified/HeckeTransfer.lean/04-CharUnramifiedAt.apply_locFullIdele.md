@@ -45,8 +45,8 @@ content_hash: 617c92b6df85
 - [`CharUnramifiedAt.apply_locIdele_eq_zpow`](../../../ClassField/HeckeL/ContinuationAtOne.lean/02-CharUnramifiedAt.apply_locIdele_eq_zpow.md#frag-26ad8a08) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
 
 **Used by:**
-- [`spaceChar_div_sqrt_ideleAbs_pow`](12-spaceChar_div_sqrt_ideleAbs_pow.md#frag-c0dbbdc7)
 - [`CharUnramifiedAt.det_maxCompactAt_eq_one`](08-CharUnramifiedAt.det_maxCompactAt_eq_one.md#frag-c2ce423a)
+- [`spaceChar_div_sqrt_ideleAbs_pow`](12-spaceChar_div_sqrt_ideleAbs_pow.md#frag-c0dbbdc7)
 - [`SiegelWeil.hasHeckePolynomial_of_apply_eq_smul_det`](26-SiegelWeil.hasHeckePolynomial_of_apply_eq_smul_det.md#frag-cc097974)
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: 617c92b6df85
 ## 1 · `CharUnramifiedAt.apply_locFullIdele` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a73d0398d212 noted=a73d0398d212 -->

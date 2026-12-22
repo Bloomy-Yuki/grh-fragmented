@@ -39,37 +39,37 @@ content_hash: 410aedc0bb06
 - [`CMBase`](02-CMBase.md#frag-92afa7d9)
 
 **Used by:**
-- [`positiveBall`](../BallModel.lean/07-positiveBall-and-1-more.md#frag-032484e8) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`isPeriodMap_formReflection_of_apply_eq_ballPeriod`](../BallModel.lean/16-isPeriodMap_formReflection_of_apply_eq_ballPeriod.md#frag-04b90447) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`ballFormAt`](../BallModel.lean/10-ballFormAt.md#frag-0584ee75) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`exists_ball_chart`](../BallModel.lean/18-exists_ball_chart.md#frag-0a9c2a8c) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`exists_form_along_ballPeriod`](../BallModel.lean/12-exists_form_along_ballPeriod.md#frag-0f748173) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt`](../../IntegralModel/BallImmersion.lean/05-AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt.md#frag-a8bfb8ce) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`UniversalFamily.isHolomorphicImmersionAt_datumPoint`](../../IntegralModel/BallImmersion.lean/07-UniversalFamily.isHolomorphicImmersionAt_datumPoint.md#frag-14420723) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
-- [`exists_smooth_near_arc`](../../ThetaModuli/UniversalFamily.lean/23-exists_smooth_near_arc.md#frag-1d4e4305) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`eventually_isUnit_of_analyticAt_of_apply_ne_zero`](../BallModel.lean/04-eventually_isUnit_of_analyticAt_of_apply_ne_zero.md#frag-27f289d8) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../../IntegralModel/TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-4082c9dd) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`holomorphicAt_point`](../../IntegralModel/BallImmersion.lean/08-holomorphicAt_point.md#frag-48855b44) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
-- [`ballEnd`, `fibreEnd`](../BallModel.lean/23-fibreEnd-and-1-more.md#frag-53a81ab9) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`IsGenericParameter`](../../ThetaModuli/UniversalFamily.lean/21-IsGenericParameter.md#frag-5854b76d) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`ballPeriod`](../BallModel.lean/06-ballPeriod.md#frag-588d4eb2) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`AnalyticFamily.exists_analytic_thetaCoord`](../BallModel.lean/05-AnalyticFamily.exists_analytic_thetaCoord.md#frag-5a4affa1) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`exists_analyticFamily_positiveBall`](../BallModel.lean/17-exists_analyticFamily_positiveBall.md#frag-5c47dbf0) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`AnalyticFamily.exists_ballPoint_eq`](../BallModel.lean/22-AnalyticFamily.exists_ballPoint_eq.md#frag-5de5e72c) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`AnalyticFamily`](../BallModel.lean/03-AnalyticFamily.md#frag-65703540) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`AnalyticFamily.ballPoint`](../BallModel.lean/20-AnalyticFamily.ballPoint.md#frag-6fce54f3) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`IsBallFamily`](../BallModel.lean/26-IsBallFamily.md#frag-7099d777) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`holomorphicAt_complexPoint`](../../ThetaModuli/UniversalFamily.lean/18-holomorphicAt_complexPoint.md#frag-7b37b75c) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`ballFormAt_ballPeriod`](../BallModel.lean/11-ballFormAt_ballPeriod.md#frag-803a1c70) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`re_form_lt_of_mem_positiveBall`](../BallModel.lean/09-re_form_lt_of_mem_positiveBall.md#frag-8d2d29e3) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt`](../../IntegralModel/BallImmersion.lean/05-AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt.md#frag-964a9300) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../../IntegralModel/TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-4082c9dd) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`Variety.UniversalFamily`](../../IntegralModel/UniversalFamily.lean/11-Variety.UniversalFamily.md#frag-c3a3f954) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`holomorphicAt_uniformisation`](../../ThetaModuli/UniversalFamily.lean/19-holomorphicAt_uniformisation.md#frag-c9801a45) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`exists_eq_formReflection`](../BallModel.lean/08-exists_eq_formReflection.md#frag-d47b7599) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`FamilyParameter`, `FamilyParameter.torus`](../../ThetaModuli/UniversalFamily.lean/07-FamilyParameter-and-2-more.md#frag-d6fa3177) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`exists_isBallFamily`](../BallModel.lean/27-exists_isBallFamily.md#frag-e255d1c4) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`holomorphicAt_complexPoint`](../../ThetaModuli/UniversalFamily.lean/18-holomorphicAt_complexPoint.md#frag-b5c1d358) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`holomorphicAt_uniformisation`](../../ThetaModuli/UniversalFamily.lean/19-holomorphicAt_uniformisation.md#frag-c9801a45) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`IsGenericParameter`](../../ThetaModuli/UniversalFamily.lean/21-IsGenericParameter.md#frag-5854b76d) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`exists_smooth_near_arc`](../../ThetaModuli/UniversalFamily.lean/23-exists_smooth_near_arc.md#frag-1d4e4305) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`AnalyticFamily`](../BallModel.lean/03-AnalyticFamily.md#frag-65703540) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`eventually_isUnit_of_analyticAt_of_apply_ne_zero`](../BallModel.lean/04-eventually_isUnit_of_analyticAt_of_apply_ne_zero.md#frag-27f289d8) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`AnalyticFamily.exists_analytic_thetaCoord`](../BallModel.lean/05-AnalyticFamily.exists_analytic_thetaCoord.md#frag-5a4affa1) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`ballPeriod`](../BallModel.lean/06-ballPeriod.md#frag-588d4eb2) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`positiveBall`](../BallModel.lean/07-positiveBall-and-1-more.md#frag-032484e8) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`exists_eq_formReflection`](../BallModel.lean/08-exists_eq_formReflection.md#frag-d47b7599) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`re_form_lt_of_mem_positiveBall`](../BallModel.lean/09-re_form_lt_of_mem_positiveBall.md#frag-8d2d29e3) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`ballFormAt`](../BallModel.lean/10-ballFormAt.md#frag-0584ee75) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`ballFormAt_ballPeriod`](../BallModel.lean/11-ballFormAt_ballPeriod.md#frag-803a1c70) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`exists_form_along_ballPeriod`](../BallModel.lean/12-exists_form_along_ballPeriod.md#frag-0f748173) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`hasFDerivAt_ballPeriod`, `finrank_realVectors_eq_finrank_ballFibre`](../BallModel.lean/15-hasFDerivAt_ballPeriod-and-1-more.md#frag-f875a938) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`isPeriodMap_formReflection_of_apply_eq_ballPeriod`](../BallModel.lean/16-isPeriodMap_formReflection_of_apply_eq_ballPeriod.md#frag-04b90447) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`exists_analyticFamily_positiveBall`](../BallModel.lean/17-exists_analyticFamily_positiveBall.md#frag-5c47dbf0) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`exists_ball_chart`](../BallModel.lean/18-exists_ball_chart.md#frag-cf5d2f58) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`AnalyticFamily.ballPoint`](../BallModel.lean/20-AnalyticFamily.ballPoint.md#frag-6fce54f3) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`AnalyticFamily.exists_ballPoint_eq`](../BallModel.lean/22-AnalyticFamily.exists_ballPoint_eq.md#frag-ff32bde9) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`ballEnd`, `fibreEnd`](../BallModel.lean/23-fibreEnd-and-1-more.md#frag-53a81ab9) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`IsBallFamily`](../BallModel.lean/26-IsBallFamily.md#frag-7099d777) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`exists_isBallFamily`](../BallModel.lean/27-exists_isBallFamily.md#frag-e255d1c4) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`isDenseFamily_datumPoint`](../../IntegralModel/UniversalFamily.lean/32-isDenseFamily_datumPoint.md#frag-a3154960) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`injective_of_re_pos`](../BallModel.lean/13-_root_.Set.Nonempty.exists_retraction-and-1-more.md#frag-c92199d3) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`re_comp_symm_apply_self_pos`](../BallModel.lean/14-re_comp_symm_apply_self_pos.md#frag-d5fe46de) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`AnalyticFamily.heckeTranslate`](../BallModel.lean/21-AnalyticFamily.heckeTranslate.md#frag-fef8af8c) · `src/Lib/Shimura/Uniformisation/BallModel.lean`

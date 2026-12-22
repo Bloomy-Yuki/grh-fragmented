@@ -48,15 +48,15 @@ content_hash: 68a446fde5e9
 - [`mem_vanishingAbove`](../NeighbourLattice.lean/30-mem_vanishingAbove-and-2-more.md#frag-6df898ee) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 
 **Used by:**
-- [`finHeisenbergOp_comm_neighbourTranslation`](08-finHeisenbergOp_comm_neighbourTranslation.md#frag-e6b109d4)
 - [`finHeisenbergOp_neighbourTranslation_add`](07-finHeisenbergOp_neighbourTranslation_add.md#frag-f870114f)
+- [`finHeisenbergOp_comm_neighbourTranslation`](08-finHeisenbergOp_comm_neighbourTranslation.md#frag-e6b109d4)
 <!-- /frag:links -->
 
 <a id="frag-12348647"></a>
 ## 1 · `star_neighbourTranslation_dotProduct_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b0a3a7f77f76 noted=b0a3a7f77f76 -->

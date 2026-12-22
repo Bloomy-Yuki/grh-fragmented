@@ -40,9 +40,9 @@ content_hash: d8a0f9cf7aba
 - [`New.Filling.exists_mul_eq_of_col_mem_range`](03-New.Filling.exists_mul_eq_of_col_mem_range.md#frag-0d1f07ba)
 
 **Used by:**
+- [`Space.nonempty_cuspFrame`](../../../Adelic/AutomorphicForms/Cuspidality.lean/12-Space.nonempty_cuspFrame.md#frag-92d7c5ed) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`exists_mul_eq_of_finAdeleMatrix_mul_eq`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/03-exists_mul_eq_of_finAdeleMatrix_mul_eq.md#frag-0309ffb2) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`exists_sub_one_mul_eq_isotropicFramePair_mul_add`](../../../../New/Spanning/RemainingTerms/Gain.lean/21-exists_sub_one_mul_eq_isotropicFramePair_mul_add.md#frag-13ac365b) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`Space.nonempty_cuspFrame`](../../../Adelic/AutomorphicForms/Cuspidality.lean/12-Space.nonempty_cuspFrame.md#frag-92d7c5ed) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`ker_conjTranspose_mul_transpose`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/15-ker_conjTranspose_mul_transpose.md#frag-954e2f74) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 <!-- /frag:links -->
 

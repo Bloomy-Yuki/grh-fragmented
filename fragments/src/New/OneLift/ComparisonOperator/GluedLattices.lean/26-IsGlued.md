@@ -56,7 +56,7 @@ content_hash: fbc8620a2362
 ## 1 · `IsGlued` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2b22411f176e noted=2b22411f176e -->

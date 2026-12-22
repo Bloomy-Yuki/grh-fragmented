@@ -41,15 +41,15 @@ content_hash: fa07895fb9e0
 - [`unitaryLiePart`](08-unitaryLiePart.md#frag-79c7d9ba)
 
 **Used by:**
-- [`hasDerivAt_curve`](16-hasDerivAt_curve.md#frag-060c0a0d)
 - [`restrictU_rightDerivMatrix_eq_zero`](13-restrictU_rightDerivMatrix_eq_zero.md#frag-22359f6f)
+- [`hasDerivAt_curve`](16-hasDerivAt_curve.md#frag-060c0a0d)
 <!-- /frag:links -->
 
 <a id="frag-44085d76"></a>
 ## 1 · `rightDerivMatrix_apply_apply` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=340515e53378 noted=340515e53378 -->

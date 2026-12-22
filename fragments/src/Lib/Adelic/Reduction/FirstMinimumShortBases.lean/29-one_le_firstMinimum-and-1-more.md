@@ -45,10 +45,10 @@ content_hash: 2d870742b3ba
 - [`firstMinimum_le_one`](17-firstMinimum_le-and-1-more.md#frag-293ad75e)
 
 **Used by:**
-- [`exists_short_basis_stdSpace`](41-exists_short_basis_stdSpace.md#frag-00194509)
-- [`firstMinimum_le_paddedSpace`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/14-firstMinimum_le_paddedSpace.md#frag-762edf38) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`New.exists_principal_near_of_mem_differentIdeal`](../../Adeles/SemilocalProducts.lean/02-New.exists_principal_near_of_mem_differentIdeal.md#frag-82146b40) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
+- [`exists_short_basis_stdSpace`](41-exists_short_basis_stdSpace.md#frag-00194509)
 - [`New.Space.IsLastColumn.le_norm_archCoords_sub`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/13-New.Space.IsLastColumn.le_norm_archCoords_sub.md#frag-b160cb39) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
+- [`firstMinimum_le_paddedSpace`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/14-firstMinimum_le_paddedSpace.md#frag-762edf38) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`one_le_norm_archCoords`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/21-one_le_norm_archCoords.md#frag-f13ee655) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 - [`isCocompact_of_definite`](../DefiniteClassSums.lean/05-isCocompact_of_definite-and-2-more.md#frag-0e343f63) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
 - [`exists_norm_theta_sub_zeroTerm_le`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/10-exists_norm_theta_sub_zeroTerm_le.md#frag-beca78fc) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`

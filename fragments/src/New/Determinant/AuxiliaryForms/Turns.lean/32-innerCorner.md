@@ -40,17 +40,17 @@ content_hash: 802afad1e4b4
 - [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) · `src/New/UpperBound/Objects/Parameters.lean`
 
 **Used by:**
-- [`sum_formMap_eq_of_squareLaw`](35-sum_formMap_eq_of_squareLaw.md#frag-0d50c1c5)
-- [`exists_transfersPeriods_off_diagonal`](36-exists_transfersPeriods_off_diagonal.md#frag-1d587efe)
 - [`isTurn_innerCorner`](33-isTurn_innerCorner.md#frag-3d4a4b1f)
 - [`edges_eq_oldEdges_innerCorner`, `edges_update_eq_newEdges_innerCorner`](34-edges_eq_oldEdges_innerCorner-and-1-more.md#frag-562f7b21)
+- [`sum_formMap_eq_of_squareLaw`](35-sum_formMap_eq_of_squareLaw.md#frag-0d50c1c5)
+- [`exists_transfersPeriods_off_diagonal`](36-exists_transfersPeriods_off_diagonal.md#frag-1d587efe)
 <!-- /frag:links -->
 
 <a id="frag-962b5e71"></a>
 ## 1 · `innerCorner` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c99dd225816d noted=c99dd225816d -->

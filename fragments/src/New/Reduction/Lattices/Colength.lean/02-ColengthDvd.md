@@ -42,29 +42,29 @@ $$\forall n,\ \forall\Phi_1,\dots,\Phi_n\in M,\ \exists m\in M_n(\mathcal{O}):\ 
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_err_gaugeLe_compositeLift`](../../../UpperBound/Divisibility/LocalDivisibility.lean/15-exists_err_gaugeLe_compositeLift.md#frag-0f498d36) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
-- [`ColengthDvd.of_dvd`, `ColengthDvd.of_le`](03-ColengthDvd.of_le-and-1-more.md#frag-1a6b0136)
-- [`exists_colengthDvd_gaugeLe_compositeLift`](../../../UpperBound/Divisibility/LocalDivisibility.lean/14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-23b077c2) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`ColengthDvd.of_le`, `ColengthDvd.of_dvd`](03-ColengthDvd.of_le-and-1-more.md#frag-aca88abf)
+- [`ColengthDvd.trans`](04-ColengthDvd.trans.md#frag-59eaa7f8)
 - [`ColengthDvd.comap`](05-ColengthDvd.comap.md#frag-34fb6abf)
+- [`ColengthDvd.map`](06-ColengthDvd.map.md#frag-db8a10ea)
+- [`ColengthDvd.comp`](07-ColengthDvd.comp.md#frag-eb074f3a)
+- [`IsOntoUpToColength`](08-IsOntoUpToColength.md#frag-760866c6)
+- [`colengthDvd_inf_comap_span`](10-colengthDvd_inf_comap_span.md#frag-621f62aa)
+- [`ColengthDvd.of_det_dvd`](11-ColengthDvd.of_det_dvd.md#frag-57fd2f09)
+- [`colengthDvd_top_smul_top`](12-colengthDvd_top_smul_top.md#frag-9cd3bde9)
+- [`colengthDvd_sup_span`](13-colengthDvd_sup_span.md#frag-d0b70a92)
+- [`ColengthDvd.relLength_le`](14-ColengthDvd.relLength_le.md#frag-7c59c9a7)
+- [`indexLe_of_colengthDvd`](../TwistedLattice.lean/13-indexLe_of_colengthDvd.md#frag-ccf215cd) · `src/New/Reduction/Lattices/TwistedLattice.lean`
 - [`exists_colengthDvd_gaugeLe_divisibilityError`](../../ShortAndEnough.lean/04-exists_colengthDvd_gaugeLe_divisibilityError.md#frag-3f62351a) · `src/New/Reduction/ShortAndEnough.lean`
+- [`indexLe_of_mem_image_normalizedPoincare`](../../ShortAndEnough.lean/19-indexLe_of_mem_image_normalizedPoincare.md#frag-e01f8667) · `src/New/Reduction/ShortAndEnough.lean`
 - [`colengthDvd_span_pow_monomials`](../../../UpperBound/Divisibility/ColengthAtLevel.lean/02-colengthDvd_span_pow_monomials.md#frag-43acfe59) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
 - [`colengthDvd_integralFormsAt_diagPointN`](../../../UpperBound/Divisibility/ColengthAtLevel.lean/09-colengthDvd_integralFormsAt_diagPointN.md#frag-560624ff) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`ColengthDvd.of_det_dvd`](11-ColengthDvd.of_det_dvd.md#frag-57fd2f09)
-- [`colengthDvd_mul_mul_of_smul_top_le`](../../../UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean/08-colengthDvd_mul_mul_of_smul_top_le.md#frag-5868fea6) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`ColengthDvd.trans`](04-ColengthDvd.trans.md#frag-59eaa7f8)
-- [`colengthDvd_inf_comap_span`](10-colengthDvd_inf_comap_span.md#frag-621f62aa)
-- [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](../../../UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean/45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-71937a64) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`IsOntoUpToColength`](08-IsOntoUpToColength.md#frag-760866c6)
-- [`ColengthDvd.relLength_le`](14-ColengthDvd.relLength_le.md#frag-7c59c9a7)
-- [`exists_colengthDvd_upIntegralForms_pow`](../../../UpperBound/Divisibility/ColengthAtLevel.lean/12-exists_colengthDvd_upIntegralForms_pow.md#frag-80070469) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`colengthDvd_top_smul_top`](12-colengthDvd_top_smul_top.md#frag-9cd3bde9)
-- [`colengthDvd_sup_span`](13-colengthDvd_sup_span.md#frag-a6043e80)
-- [`elementary_divisors`](../../../UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean/47-elementary_divisors.md#frag-afd5065d) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`indexLe_of_colengthDvd`](../TwistedLattice.lean/13-indexLe_of_colengthDvd.md#frag-ccf215cd) · `src/New/Reduction/Lattices/TwistedLattice.lean`
 - [`colengthDvd_comap_upOperator_pow`](../../../UpperBound/Divisibility/ColengthAtLevel.lean/11-colengthDvd_comap_upOperator_pow.md#frag-ce7bec0f) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`ColengthDvd.map`](06-ColengthDvd.map.md#frag-db8a10ea)
-- [`indexLe_of_mem_image_normalizedPoincare`](../../ShortAndEnough.lean/19-indexLe_of_mem_image_normalizedPoincare.md#frag-e01f8667) · `src/New/Reduction/ShortAndEnough.lean`
-- [`ColengthDvd.comp`](07-ColengthDvd.comp.md#frag-eb074f3a)
+- [`exists_colengthDvd_upIntegralForms_pow`](../../../UpperBound/Divisibility/ColengthAtLevel.lean/12-exists_colengthDvd_upIntegralForms_pow.md#frag-80070469) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
+- [`exists_colengthDvd_gaugeLe_compositeLift`](../../../UpperBound/Divisibility/LocalDivisibility.lean/14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-23b077c2) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`exists_err_gaugeLe_compositeLift`](../../../UpperBound/Divisibility/LocalDivisibility.lean/15-exists_err_gaugeLe_compositeLift.md#frag-0f498d36) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`colengthDvd_mul_mul_of_smul_top_le`](../../../UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean/08-colengthDvd_mul_mul_of_smul_top_le.md#frag-5868fea6) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](../../../UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean/45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-71937a64) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`elementary_divisors`](../../../UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean/47-elementary_divisors.md#frag-afd5065d) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-2d07059e"></a>

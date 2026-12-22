@@ -52,8 +52,8 @@ content_hash: c4b201eb64bc
 - [`xi_mul_tau`](../../../PadicHodge/PeriodRings/Ainf.lean/13-xi_mul_tau.md#frag-3d54dbb4) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`IsChartCovered.pairRestrictBijective`](../Map.lean/37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`HodgeTatePair.isSquareZero_toGeneric`](../Map.lean/34-HodgeTatePair.isSquareZero_toGeneric.md#frag-c093fc5d) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`IsChartCovered.pairRestrictBijective`](../Map.lean/37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-fb0a2699"></a>

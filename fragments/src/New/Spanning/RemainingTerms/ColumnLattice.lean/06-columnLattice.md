@@ -42,20 +42,20 @@ content_hash: cd730b00e2a4
 - [`conjColumnsAtInfinity`](02-conjColumnsAtInfinity.md#frag-e4a2e7f0)
 
 **Used by:**
-- [`exists_tsum_schurWeight_le`](../SchurOrbit.lean/21-exists_tsum_schurWeight_le.md#frag-21977a22) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`span_columnLattice`](11-span_columnLattice.md#frag-23b2846d)
-- [`tsum_schurIntegral_le`](../SchurOrbit.lean/27-tsum_schurIntegral_le.md#frag-38b6b3bb) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`exists_isAddFundamentalDomain_columnLattice`](13-exists_isAddFundamentalDomain_columnLattice.md#frag-3a354bf2)
-- [`instance {S : Filling E 𝔰} {c : S.Classes} [HasPrimitiveRoo…`](10-instance-S-Filling-E-s-c-S.Classes-HasPrimitiveRoo.md#frag-60a271dc)
 - [`mem_columnLattice`](07-mem_columnLattice.md#frag-dbd91f4d)
 - [`instance {S : Filling E 𝔰} {c : S.Classes} : Countable (S.c…`](08-instance-S-Filling-E-s-c-S.Classes-Countable-S.c.md#frag-ddcd13f1)
+- [`instance {S : Filling E 𝔰} {c : S.Classes} [HasPrimitiveRoo…`](10-instance-S-Filling-E-s-c-S.Classes-HasPrimitiveRoo.md#frag-60a271dc)
+- [`span_columnLattice`](11-span_columnLattice.md#frag-23b2846d)
+- [`exists_isAddFundamentalDomain_columnLattice`](13-exists_isAddFundamentalDomain_columnLattice.md#frag-82295121)
+- [`exists_tsum_schurWeight_le`](../SchurOrbit.lean/21-exists_tsum_schurWeight_le.md#frag-e2c6aa3c) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`tsum_schurIntegral_le`](../SchurOrbit.lean/27-tsum_schurIntegral_le.md#frag-38b6b3bb) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 <!-- /frag:links -->
 
 <a id="frag-695ad440"></a>
 ## 1 · `columnLattice` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=17bd0d8cf086 noted=17bd0d8cf086 -->

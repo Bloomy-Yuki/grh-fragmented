@@ -48,15 +48,15 @@ content_hash: 7d4ecf48cf1f
 - [`integral_piTensor_eq_integratedRep`](17-integral_piTensor_eq_integratedRep.md#frag-ff103343)
 
 **Used by:**
-- [`integral_fockInner_mul_typeKernel_ne_zero`](22-integral_fockInner_mul_typeKernel_ne_zero.md#frag-410a406e)
 - [`lift_piTensor_integratedRep`](20-lift_piTensor_integratedRep.md#frag-493f6067)
+- [`integral_fockInner_mul_typeKernel_ne_zero`](22-integral_fockInner_mul_typeKernel_ne_zero.md#frag-410a406e)
 <!-- /frag:links -->
 
 <a id="frag-0488c790"></a>
 ## 1 · `integral_typeKernel_smul_piTensor` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=428457163a42 noted=428457163a42 -->

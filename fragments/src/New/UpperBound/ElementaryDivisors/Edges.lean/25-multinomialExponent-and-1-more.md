@@ -41,28 +41,28 @@ content_hash: dca719d8c3df
 - [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`multinomialExponent_le_mul_log`](../ElementaryDivisorTheorem.lean/21-multinomialExponent_le_mul_log.md#frag-0a953808) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`IsEdgePairing.pairingMap_mul_nearInverse_one`](../ElementaryDivisorTheorem.lean/42-IsEdgePairing.pairingMap_mul_nearInverse_one.md#frag-0b4f4a67) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`multinomialExponent_mul_le_degree`](../ElementaryDivisorTheorem.lean/28-multinomialExponent_mul_le_degree.md#frag-0fa7d71b) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 - [`partialAverage`](../AveragingMap.lean/21-partialAverage.md#frag-16258e77) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`IsEdgePairing.pairing_mul_eq_pow_mul_dotProduct`](27-IsEdgePairing.pairing_mul_eq_pow_mul_dotProduct.md#frag-2ca529e3)
-- [`pow_dvd_pairing_partialAverage_insert_sub`](../AveragingMap.lean/24-pow_dvd_pairing_partialAverage_insert_sub.md#frag-33b98940) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](../ElementaryDivisorTheorem.lean/45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-3b06e852) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`IsEdgeCondition.exists_finset_smul_top_le_range_sup_span`](../ElementaryDivisorTheorem.lean/44-IsEdgeCondition.exists_finset_smul_top_le_range_sup_span.md#frag-466fff61) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`exists_isEdgeCondition`](../ElementaryDivisorTheorem.lean/35-exists_isEdgeCondition.md#frag-49fa359d) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`IsEdgeCondition`](../ElementaryDivisorTheorem.lean/31-IsEdgeCondition.md#frag-5f283d9d) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`two_le_mul_multinomialExponent`](../ElementaryDivisorTheorem.lean/20-two_le_mul_multinomialExponent.md#frag-700b2ad2) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`mul_multinomialExponent_le_divisorConstant`](../ElementaryDivisorTheorem.lean/29-mul_multinomialExponent_le_divisorConstant.md#frag-72e60c9d) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`congruencePrecision`](../ElementaryDivisorTheorem.lean/19-congruencePrecision.md#frag-a7c8cbb0) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`exists_average_mem_defectConditions_and_dvd_sub`](../AveragingMap.lean/25-exists_average_mem_defectConditions_and_dvd_sub.md#frag-c4577307) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`IsEdgeCondition.pow_dvd_mul_sub_smul_one`](../ElementaryDivisorTheorem.lean/43-IsEdgeCondition.pow_dvd_mul_sub_smul_one.md#frag-e097fb7f) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`exists_isEdgePairing`](28-exists_isEdgePairing.md#frag-f03cdcb1)
 - [`partialAverage_empty`](../AveragingMap.lean/22-partialAverage_empty.md#frag-f6797c46) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
 - [`partialAverage_univ_mulVec_mem_defectConditions`](../AveragingMap.lean/23-partialAverage_univ_mulVec_mem_defectConditions.md#frag-fe47ae08) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
-- [`IsEdgePairing.transpose_mul_diagonal_mul`](../ElementaryDivisorTheorem.lean/38-IsEdgePairing.transpose_mul_diagonal_mul.md#frag-6feb5fec) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`IsEdgePairing.pow_dvd_pairing_letterRep`](41-IsEdgePairing.pow_dvd_pairing_letterRep.md#frag-762e9eeb)
-- [`IsEdgePairing.edgeHeckeOperator_regroup`](../ElementaryDivisorTheorem.lean/39-IsEdgePairing.edgeHeckeOperator_regroup.md#frag-b564ad29) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`pow_dvd_pairing_partialAverage_insert_sub`](../AveragingMap.lean/24-pow_dvd_pairing_partialAverage_insert_sub.md#frag-33b98940) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`exists_average_mem_defectConditions_and_dvd_sub`](../AveragingMap.lean/25-exists_average_mem_defectConditions_and_dvd_sub.md#frag-cc42cd6d) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
+- [`IsEdgePairing.pairing_mul_eq_pow_mul_dotProduct`](27-IsEdgePairing.pairing_mul_eq_pow_mul_dotProduct.md#frag-2ca529e3)
+- [`exists_isEdgePairing`](28-exists_isEdgePairing.md#frag-f03cdcb1)
+- [`congruencePrecision`](../ElementaryDivisorTheorem.lean/19-congruencePrecision.md#frag-a7c8cbb0) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`two_le_mul_multinomialExponent`](../ElementaryDivisorTheorem.lean/20-two_le_mul_multinomialExponent.md#frag-700b2ad2) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`multinomialExponent_le_mul_log`](../ElementaryDivisorTheorem.lean/21-multinomialExponent_le_mul_log.md#frag-0a953808) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`multinomialExponent_mul_le_degree`](../ElementaryDivisorTheorem.lean/28-multinomialExponent_mul_le_degree.md#frag-0fa7d71b) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`mul_multinomialExponent_le_divisorConstant`](../ElementaryDivisorTheorem.lean/29-mul_multinomialExponent_le_divisorConstant.md#frag-85d9a66e) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`IsEdgeCondition`](../ElementaryDivisorTheorem.lean/31-IsEdgeCondition.md#frag-5f283d9d) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`exists_isEdgeCondition`](../ElementaryDivisorTheorem.lean/35-exists_isEdgeCondition.md#frag-49fa359d) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`IsEdgePairing.pairingMap_mul_nearInverse_one`](../ElementaryDivisorTheorem.lean/42-IsEdgePairing.pairingMap_mul_nearInverse_one.md#frag-f9c4847e) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`IsEdgeCondition.pow_dvd_mul_sub_smul_one`](../ElementaryDivisorTheorem.lean/43-IsEdgeCondition.pow_dvd_mul_sub_smul_one.md#frag-e097fb7f) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`IsEdgeCondition.exists_finset_smul_top_le_range_sup_span`](../ElementaryDivisorTheorem.lean/44-IsEdgeCondition.exists_finset_smul_top_le_range_sup_span.md#frag-466fff61) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](../ElementaryDivisorTheorem.lean/45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-3b06e852) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 - [`IsEdgePairing.dotProduct_letterRep_mulVec`](26-IsEdgePairing.dotProduct_letterRep_mulVec.md#frag-e4f299a9)
+- [`IsEdgePairing.pow_dvd_pairing_letterRep`](41-IsEdgePairing.pow_dvd_pairing_letterRep.md#frag-762e9eeb)
+- [`IsEdgePairing.transpose_mul_diagonal_mul`](../ElementaryDivisorTheorem.lean/38-IsEdgePairing.transpose_mul_diagonal_mul.md#frag-6feb5fec) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`IsEdgePairing.edgeHeckeOperator_regroup`](../ElementaryDivisorTheorem.lean/39-IsEdgePairing.edgeHeckeOperator_regroup.md#frag-b564ad29) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-7fd837c0"></a>

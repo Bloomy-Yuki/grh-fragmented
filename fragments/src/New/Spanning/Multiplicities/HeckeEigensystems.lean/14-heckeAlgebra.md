@@ -47,30 +47,30 @@ content_hash: fc412d0a3b92
 - [`offLevelGroup`](07-offLevelGroup.md#frag-880f1b17)
 
 **Used by:**
-- [`exists_rallisTerm_eq_inner`](../EqualMultiplicities.lean/04-exists_rallisTerm_eq_inner.md#frag-012b7593) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
-- [`exists_hecke_proj_eigenPart`](23-exists_hecke_proj_eigenPart.md#frag-162b327d)
-- [`commute_heckeAlgebra_principalRep`](30-commute_heckeAlgebra_principalRep.md#frag-168a16fe)
-- [`mem_heckeAlgebra`](15-mem_heckeAlgebra.md#frag-357b3b07)
 - [`exists_heckeAlgebra_inner_eq_inner_translate`](../EqualMultiplicities.lean/03-exists_heckeAlgebra_inner_eq_inner_translate.md#frag-396cec66) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
-- [`heckeOnGood`](31-heckeOnGood.md#frag-3eb6a37d)
+- [`exists_rallisTerm_eq_inner`](../EqualMultiplicities.lean/04-exists_rallisTerm_eq_inner.md#frag-012b7593) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`exists_heckeAlgebra_eq_mul_inner_of_hasSum_rallisTerm`](../EqualMultiplicities.lean/05-exists_heckeAlgebra_eq_mul_inner_of_hasSum_rallisTerm.md#frag-c27b4428) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`trace_heckeOnGood_eq_sum`](../EqualMultiplicities.lean/06-trace_heckeOnGood_eq_sum.md#frag-47de7889) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
-- [`exists_heckeAlgebra_eq_mul_inner_of_hasSum_rallisTerm`](../EqualMultiplicities.lean/05-exists_heckeAlgebra_eq_mul_inner_of_hasSum_rallisTerm.md#frag-4aaf6e06) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`trace_mul_tupleIdem_eq`](../EqualMultiplicities.lean/07-trace_mul_tupleIdem_eq.md#frag-6bc59586) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
-- [`principalHeckeSplit_mem_heckeAlgebra`](18-principalHeckeSplit_mem_heckeAlgebra.md#frag-730077e6)
 - [`trace_heckeOnGood_eq`, `charpoly_heckeOnGood_eq`, `det_heckeOnGood_eq`](../EqualMultiplicities.lean/08-trace_heckeOnGood_eq-and-2-more.md#frag-7a87e65b) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`exists_hecke_eq_rallisOperator`](../EqualMultiplicities.lean/09-exists_hecke_eq_rallisOperator.md#frag-8dbeddfa) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`trace_heckeOnGood_eq_finrank`](../EqualMultiplicities.lean/13-trace_heckeOnGood_eq_finrank.md#frag-988c131d) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
-- [`heckeOperator`](19-heckeOperator.md#frag-ba915649)
-- [`coe_heckeOnGood_apply`](32-coe_heckeOnGood_apply-and-3-more.md#frag-ccb6c89a)
-- [`smul_mul_heckeOperator_sub_smul_apply`](22-mem_eigenPart-and-2-more.md#frag-cfa1f97b)
+- [`mem_heckeAlgebra`](15-mem_heckeAlgebra.md#frag-357b3b07)
 - [`exists_heckeAlgebra_eq_asAlgebraHom`](16-exists_heckeAlgebra_eq_asAlgebraHom.md#frag-db39a75b)
+- [`principalHeckeSplit_mem_heckeAlgebra`](18-principalHeckeSplit_mem_heckeAlgebra.md#frag-730077e6)
+- [`heckeOperator`](19-heckeOperator.md#frag-ba915649)
+- [`smul_mul_heckeOperator_sub_smul_apply`](22-mem_eigenPart-and-2-more.md#frag-cfa1f97b)
+- [`exists_hecke_proj_eigenPart`](23-exists_hecke_proj_eigenPart.md#frag-162b327d)
+- [`commute_heckeAlgebra_principalRep`](30-commute_heckeAlgebra_principalRep.md#frag-168a16fe)
+- [`heckeOnGood`](31-heckeOnGood.md#frag-3eb6a37d)
+- [`coe_heckeOnGood_apply`](32-coe_heckeOnGood_apply-and-3-more.md#frag-ccb6c89a)
 <!-- /frag:links -->
 
 <a id="frag-cc34bd5b"></a>
 ## 1 · `heckeAlgebra` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f1b53596c0ae noted=f1b53596c0ae -->

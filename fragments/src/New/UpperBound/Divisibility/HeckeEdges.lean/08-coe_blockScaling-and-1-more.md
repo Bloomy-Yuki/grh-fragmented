@@ -40,9 +40,9 @@ content_hash: 54898838aebc
 - [`blockScaling`](07-blockScaling.md#frag-6481b863)
 
 **Used by:**
-- [`smul_transpose_map_eq_letterMatrix`](27-smul_transpose_map_eq_letterMatrix.md#frag-04fe31cf)
 - [`blockScaling_mem_basicDoubleCoset`](09-blockScaling_mem_basicDoubleCoset.md#frag-28bc22a2)
 - [`conj_blockScaling_mem_localIntGL_iff`](11-conj_blockScaling_mem_localIntGL_iff.md#frag-ad381a21)
+- [`smul_transpose_map_eq_letterMatrix`](27-smul_transpose_map_eq_letterMatrix.md#frag-04fe31cf)
 - [`conj_mem_localIntGL_of_transposeGL_mem_parahoric`](12-conj_mem_localIntGL_of_transposeGL_mem_parahoric.md#frag-c19c1091)
 <!-- /frag:links -->
 

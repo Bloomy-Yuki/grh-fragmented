@@ -40,17 +40,17 @@ content_hash: 5248aaba5bf5
 - [`AutChar`](03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73)
 
 **Used by:**
-- [`realSlice_realPairWeil`](../../../Weil/MixedModel/TargetZeroTerm.lean/10-realSlice_realPairWeil.md#frag-566f9568) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 - [`HasWeight.zpow`](34-HasWeight.zpow.md#frag-717d648c)
 - [`tameChars`](37-tameChars.md#frag-88587c2e)
 - [`New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/31-New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum.md#frag-a7efe6e1) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`realSlice_realPairWeil`](../../../Weil/MixedModel/TargetZeroTerm.lean/10-realSlice_realPairWeil.md#frag-566f9568) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-a168f093"></a>
 ## 1 · `HasWeight.one` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d8cc33924b2f noted=d8cc33924b2f -->

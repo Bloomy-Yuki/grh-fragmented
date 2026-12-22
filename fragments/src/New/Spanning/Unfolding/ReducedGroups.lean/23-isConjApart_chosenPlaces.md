@@ -47,7 +47,7 @@ content_hash: c289e0a74504
 ## 1 · `isConjApart_chosenPlaces` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0a158ba2901c noted=0a158ba2901c -->

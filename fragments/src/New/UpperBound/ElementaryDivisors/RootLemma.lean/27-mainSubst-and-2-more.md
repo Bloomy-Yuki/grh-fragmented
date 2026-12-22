@@ -47,16 +47,16 @@ content_hash: fa0568cc8d0d
 - [`adicFiltration`](03-IsRealFiltration-and-1-more.md#frag-96a37017)
 
 **Used by:**
-- [`HasBoundedIncrements.shiftCoeff_aeval_mem`](37-HasBoundedIncrements.shiftCoeff_aeval_mem.md#frag-25b14b74)
 - [`HasBoundedIncrements.aeval_mem_and_sub_mem_iteratedGaussFiltration`](30-HasBoundedIncrements.aeval_mem_and_sub_mem_iteratedGaussFilt.md#frag-30244873)
-- [`HasBoundedIncrements.weight_zeroOrder_mul_card_le`](43-HasBoundedIncrements.weight_zeroOrder_mul_card_le.md#frag-36e86cf5)
 - [`shiftCoeff_aeval_swapTransvection_X`](34-shiftCoeff_aeval_swapTransvection_X.md#frag-57153b74)
-- [`coeff_mergedCoeff_aeval_mainSubst`](42-coeff_mergedCoeff_aeval_mainSubst.md#frag-5de0daea)
 - [`HasBoundedIncrements.subst_swapVar_mem_iteratedGaussFiltration`](35-HasBoundedIncrements.subst_swapVar_mem_iteratedGaussFiltrati.md#frag-7d50726c)
-- [`pow_dvd_coeff_mergedCoeff`](40-pow_dvd_coeff_mergedCoeff.md#frag-22e26f96)
-- [`C_monomial_mul_X_mem_iteratedGaussFiltration`](29-C_monomial_mul_X_mem_iteratedGaussFiltration.md#frag-5ba6ee2b)
+- [`HasBoundedIncrements.shiftCoeff_aeval_mem`](37-HasBoundedIncrements.shiftCoeff_aeval_mem.md#frag-c34a39e4)
+- [`coeff_mergedCoeff_aeval_mainSubst`](42-coeff_mergedCoeff_aeval_mainSubst.md#frag-5de0daea)
+- [`HasBoundedIncrements.weight_zeroOrder_mul_card_le`](43-HasBoundedIncrements.weight_zeroOrder_mul_card_le.md#frag-36e86cf5)
 - [`algebraMap_mem_iteratedGaussFiltration`](28-algebraMap_mem_iteratedGaussFiltration.md#frag-b516de8e)
+- [`C_monomial_mul_X_mem_iteratedGaussFiltration`](29-C_monomial_mul_X_mem_iteratedGaussFiltration.md#frag-5ba6ee2b)
 - [`frobeniusError_mul_X_mem`](32-frobeniusError_mul_X_mem.md#frag-e564ae04)
+- [`pow_dvd_coeff_mergedCoeff`](40-pow_dvd_coeff_mergedCoeff.md#frag-22e26f96)
 <!-- /frag:links -->
 
 <a id="frag-c4cd1b75"></a>

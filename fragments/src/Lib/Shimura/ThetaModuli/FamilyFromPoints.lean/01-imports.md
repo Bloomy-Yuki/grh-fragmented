@@ -35,16 +35,17 @@ content_hash: 40d65d6495e0
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean` L2–52](../../../../../../src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean#L2-L52) · **File overview:** [FamilyFromPoints.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Geometry/SerreTheorem.lean`](../../../General/Geometry/SerreTheorem.lean/README.md)
+- [`src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`](../../ThetaNormality/RiemannRelation.lean/README.md)
+- [`src/Lib/Shimura/Uniformisation/TorusModel.lean`](../../Uniformisation/TorusModel.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-450b6006"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2c0c0afcf0ff noted=2c0c0afcf0ff -->
@@ -57,10 +58,7 @@ import Lib.Shimura.Uniformisation.TorusModel
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-2df00382"></a>

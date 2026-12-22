@@ -59,25 +59,25 @@ content_hash: ea112193c1c5
 - [`TameChar.pow`](../../../Reduction/Data/LevelAndTwists.lean/22-TameChar.pow.md#frag-a92f2139) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
-- [`algFormRep_lowerChain`](../RowChain.lean/19-algFormRep_lowerChain.md#frag-25202c9d) · `src/New/UpperBound/Objects/RowChain.lean`
-- [`formRep_lowerChainUpTo_eq_lowerChainUpTo_smul`](../RowChain.lean/18-formRep_lowerChainUpTo_eq_lowerChainUpTo_smul.md#frag-2f806dd6) · `src/New/UpperBound/Objects/RowChain.lean`
-- [`thetaKernelY_omega_pointDatumY_eq_smul`](24-thetaKernelY_omega_pointDatumY_eq_smul.md#frag-36019bf1)
-- [`eq_one_of_mem_lastResidueLevel`, `mem_lastResidueLevel`](../RowChain.lean/12-mem_lastResidueLevel-and-1-more.md#frag-52c70af5) · `src/New/UpperBound/Objects/RowChain.lean`
-- [`lowerChain_mem_levelSpace`](../RowChain.lean/21-lowerChain_mem_levelSpace.md#frag-68d267a3) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`mem_lastResidueLevel`, `eq_one_of_mem_lastResidueLevel`](../RowChain.lean/12-mem_lastResidueLevel-and-1-more.md#frag-7dd219dd) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`mem_parabolic_of_mem_lastResidueLevel`](../RowChain.lean/13-mem_parabolic_of_mem_lastResidueLevel.md#frag-869fd1fe) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`formRep_liftY`](../RowChain.lean/17-formRep_liftY.md#frag-a48deedd) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`formRep_lowerChainUpTo_eq_lowerChainUpTo_smul`](../RowChain.lean/18-formRep_lowerChainUpTo_eq_lowerChainUpTo_smul.md#frag-2f806dd6) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`algFormRep_lowerChain`](../RowChain.lean/19-algFormRep_lowerChain.md#frag-25202c9d) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`lowerChain_mem_levelSpace`](../RowChain.lean/21-lowerChain_mem_levelSpace.md#frag-68d267a3) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`lowerChain_principalRep`](../RowChain.lean/23-lowerChain_principalRep.md#frag-c1dded81) · `src/New/UpperBound/Objects/RowChain.lean`
-- [`isArrow_datumY`](../RowChain.lean/08-isArrow_datumY.md#frag-1ec83348) · `src/New/UpperBound/Objects/RowChain.lean`
-- [`finHeisenbergOp_generator_smul_pointDatumY`](../../Seesaw/UnfoldingStages.lean/34-finHeisenbergOp_generator_smul_pointDatumY.md#frag-2c8f62f7) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`translatedPointDatumY`](../../Seesaw/EdgePairEvaluation.lean/57-residueMatrixCount-and-1-more.md#frag-59f848db) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`liftWeilFin_pointDatumY`](../../Seesaw/UnfoldingStages.lean/27-liftWeilFin_pointDatumY.md#frag-6f41027c) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`twistedPairWeil_datumY_of_mem_levelY`](../../Seesaw/SeesawIdentity.lean/08-twistedPairWeil_datumY_of_mem_levelY.md#frag-75468f77) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`isAdmissibleCombination_translatedPointDatumY`](../../Seesaw/GoodDatum.lean/15-isAdmissibleCombination_translatedPointDatumY.md#frag-afd4be2c) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`thetaKernelY_omega_pointDatumY_eq_smul`](24-thetaKernelY_omega_pointDatumY_eq_smul.md#frag-36019bf1)
 - [`datumY`](../RowChain.lean/06-datumY.md#frag-c38f9e9e) · `src/New/UpperBound/Objects/RowChain.lean`
-- [`transposedLiftY`](../../Seesaw/SeesawIdentity.lean/05-ConjFormY-and-1-more.md#frag-25a3f8ca) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`isArrow_swap_thetaKernelY_datumY`, `isArrow_thetaKernelY_datumY`](../RowChain.lean/09-isArrow_thetaKernelY_datumY-and-1-more.md#frag-5626c7cc) · `src/New/UpperBound/Objects/RowChain.lean`
-- [`integral_mul_liftY`](../../Seesaw/SeesawIdentity.lean/07-integral_mul_liftY.md#frag-74ae7b31) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`isArrow_datumY`](../RowChain.lean/08-isArrow_datumY.md#frag-1ec83348) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`translatedPointDatumY`](../../Seesaw/EdgePairEvaluation.lean/57-residueMatrixCount-and-1-more.md#frag-59f848db) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`isAdmissibleCombination_translatedPointDatumY`](../../Seesaw/GoodDatum.lean/15-isAdmissibleCombination_translatedPointDatumY.md#frag-afd4be2c) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`twistedPairWeil_datumY_of_mem_levelY`](../../Seesaw/SeesawIdentity.lean/08-twistedPairWeil_datumY_of_mem_levelY.md#frag-75468f77) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`liftWeilFin_pointDatumY`](../../Seesaw/UnfoldingStages.lean/27-liftWeilFin_pointDatumY.md#frag-6f41027c) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`finHeisenbergOp_generator_smul_pointDatumY`](../../Seesaw/UnfoldingStages.lean/34-finHeisenbergOp_generator_smul_pointDatumY.md#frag-2c8f62f7) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`isArrow_thetaKernelY_datumY`, `isArrow_swap_thetaKernelY_datumY`](../RowChain.lean/09-isArrow_thetaKernelY_datumY-and-1-more.md#frag-b4b6849e) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`liftY`](../RowChain.lean/10-liftY.md#frag-c1beda91) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`transposedLiftY`](../../Seesaw/SeesawIdentity.lean/05-ConjFormY-and-1-more.md#frag-25a3f8ca) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`integral_mul_liftY`](../../Seesaw/SeesawIdentity.lean/07-integral_mul_liftY.md#frag-74ae7b31) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`lastLevelChar`](../RowChain.lean/20-lastLevelChar.md#frag-80caf2d0) · `src/New/UpperBound/Objects/RowChain.lean`
 <!-- /frag:links -->
 

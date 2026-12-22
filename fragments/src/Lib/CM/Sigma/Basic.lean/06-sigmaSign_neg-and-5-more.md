@@ -48,23 +48,23 @@ content_hash: 3b97172c5cdc
 
 **Used by:**
 - [`comp_neg_mem_thetaSpace`](24-comp_neg_mem_thetaSpace.md#frag-707b4371)
-- [`multiplier_eq_canonicalMultiplier`](../ThetaSections.lean/30-multiplier_eq_canonicalMultiplier.md#frag-0af3d253) · `src/Lib/CM/Sigma/ThetaSections.lean`
-- [`theta_half_period_eq_neg`](25-theta_half_period_eq_neg.md#frag-1334f180)
 - [`twistedTranslate_add_self_apply_neg`](../../ConjugateCurve.lean/21-taylorAtZero_monomialSection_eq_taylorVia-and-2-more.md#frag-418ef6da) · `src/Lib/CM/ConjugateCurve.lean`
-- [`twistedTranslate_comp_mem`](../ThetaSections.lean/49-twistedTranslate_comp_mem.md#frag-47847633) · `src/Lib/CM/Sigma/ThetaSections.lean`
-- [`hermitianForm_mul_of_isIsogeny`](../ThetaSections.lean/26-hermitianForm_mul_of_isIsogeny.md#frag-7c8c0753) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`exists_norm_twistedTranslate_theta_le`](../../FiniteLattices.lean/10-exists_norm_twistedTranslate_theta_le.md#frag-fa8e8b75) · `src/Lib/CM/FiniteLattices.lean`
+- [`torsionValue_eq`](../../Integrality/TorsionValues.lean/09-torsionValue_eq.md#frag-a1b448d4) · `src/Lib/CM/Integrality/TorsionValues.lean`
+- [`theta_half_period_eq_neg`](25-theta_half_period_eq_neg.md#frag-1334f180)
 - [`theta_neg`](../ThetaSections.lean/10-theta_neg.md#frag-9cc86e7a) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`theta_add_mul_theta_sub`](../ThetaSections.lean/16-theta_add_mul_theta_sub.md#frag-9fa2d377) · `src/Lib/CM/Sigma/ThetaSections.lean`
-- [`torsionValue_eq`](../../Integrality/TorsionValues.lean/09-torsionValue_eq.md#frag-a1b448d4) · `src/Lib/CM/Integrality/TorsionValues.lean`
-- [`exists_norm_twistedTranslate_theta_le`](../../FiniteLattices.lean/10-exists_norm_twistedTranslate_theta_le.md#frag-fa8e8b75) · `src/Lib/CM/FiniteLattices.lean`
+- [`hermitianForm_mul_of_isIsogeny`](../ThetaSections.lean/26-hermitianForm_mul_of_isIsogeny.md#frag-7c8c0753) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`multiplier_eq_canonicalMultiplier`](../ThetaSections.lean/30-multiplier_eq_canonicalMultiplier.md#frag-0af3d253) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`twistedTranslate_comp_mem`](../ThetaSections.lean/49-twistedTranslate_comp_mem.md#frag-47847633) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`weierstrassPMulSq_mem_thetaSpace`](17-weierstrassPMulSq_mem_thetaSpace.md#frag-b015a436)
 - [`sigma_add_mul_sigma_sub_mem_thetaSpace`](31-sigma_add_mul_sigma_sub_mem_thetaSpace.md#frag-e9fce9fb)
-- [`exists_isIsogeny_of_mul_mem_lattice`](08-exists_isIsogeny_of_mul_mem_lattice.md#frag-1d09ab3d)
-- [`riemannForm_periods_mul_eq_sub`](10-riemannForm_periods_mul_eq_sub.md#frag-62c6e897)
-- [`pi_mul_I_mul_riemannForm_eq`](../../Integrality/TorsionValues.lean/11-pi_mul_I_mul_riemannForm_eq.md#frag-8502abf9) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`twistedTranslate_theta_add_two_mul`](../../ConjugateCurve.lean/23-twistedTranslate_theta_add_two_mul.md#frag-9830a752) · `src/Lib/CM/ConjugateCurve.lean`
-- [`instance : IsPosRiemann L.hermitianForm`](09-instance-IsPosRiemann-L.hermitianForm.md#frag-d3259543)
+- [`pi_mul_I_mul_riemannForm_eq`](../../Integrality/TorsionValues.lean/11-pi_mul_I_mul_riemannForm_eq.md#frag-8502abf9) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`isAppellHumbert_hermitianForm`](07-isAppellHumbert_hermitianForm.md#frag-d4800cc0)
+- [`exists_isIsogeny_of_mul_mem_lattice`](08-exists_isIsogeny_of_mul_mem_lattice.md#frag-1d09ab3d)
+- [`instance : IsPosRiemann L.hermitianForm`](09-instance-IsPosRiemann-L.hermitianForm.md#frag-d3259543)
+- [`riemannForm_periods_mul_eq_sub`](10-riemannForm_periods_mul_eq_sub.md#frag-62c6e897)
 - [`exists_int_twistedTranslate_theta_eq_neg_one_zpow`](../ThetaSections.lean/31-exists_int_twistedTranslate_theta_eq_neg_one_zpow.md#frag-d80f3c92) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`addSubgroupOf_dualLattice_nsmul_eq_range`](11-addSubgroupOf_dualLattice_nsmul_eq_range.md#frag-0c208c15)
 <!-- /frag:links -->

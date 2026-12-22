@@ -54,7 +54,7 @@ content_hash: 07c0e388b50a
 ## 1 · `apply_mem_allEdgesForms` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f95e3a0cf2ff noted=f95e3a0cf2ff -->

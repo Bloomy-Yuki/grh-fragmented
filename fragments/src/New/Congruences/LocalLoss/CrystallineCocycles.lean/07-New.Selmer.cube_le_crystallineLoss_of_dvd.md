@@ -49,7 +49,7 @@ content_hash: 26dae3d90f5a
 ## 1 · `New.Selmer.cube_le_crystallineLoss_of_dvd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=41ae0c9841b6 noted=41ae0c9841b6 -->

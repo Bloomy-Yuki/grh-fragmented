@@ -51,20 +51,20 @@ content_hash: 8392947299ef
 
 **Used by:**
 - [`choiceFn`](12-choiceFn.md#frag-1e4e8eaa)
-- [`carrierForm_ne_zero`](../ThreeExchanges.lean/11-carrierForm_ne_zero.md#frag-5a99c197) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`integral_carrierForm_mul_eq_card_mul_choiceFn`](../ThreeExchanges.lean/25-integral_carrierForm_mul_eq_card_mul_choiceFn.md#frag-696b318a) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`exists_mul_stdClassSum_eq_carrierForm`](../ThreeExchanges.lean/08-exists_mul_stdClassSum_eq_carrierForm.md#frag-71767cbb) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`exists_sum_choiceFn_eq_integral`](../ProductsSpan.lean/15-exists_sum_choiceFn_eq_integral.md#frag-800893f4) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`exists_choiceFn_approx`](../ProductsSpan.lean/20-exists_choiceFn_approx.md#frag-c690dd47) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`exists_isPeak_carrierForm`](../ProductsSpan.lean/12-exists_isPeak_carrierForm.md#frag-e9092a02) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`carrierForm_mem_rapidOfLevel_and_isAdelicHol`](../ThreeExchanges.lean/09-carrierForm_mem_rapidOfLevel_and_isAdelicHol.md#frag-ef516697) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`exists_sum_choiceFn_eq_integral`](../ProductsSpan.lean/15-exists_sum_choiceFn_eq_integral.md#frag-e070dcf1) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`exists_choiceFn_approx`](../ProductsSpan.lean/20-exists_choiceFn_approx.md#frag-c690dd47) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`exists_mul_stdClassSum_eq_carrierForm`](../ThreeExchanges.lean/08-exists_mul_stdClassSum_eq_carrierForm.md#frag-89dd3204) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`carrierForm_mem_rapidOfLevel_and_isAdelicHol`](../ThreeExchanges.lean/09-carrierForm_mem_rapidOfLevel_and_isAdelicHol.md#frag-f34adbda) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`carrierForm_ne_zero`](../ThreeExchanges.lean/11-carrierForm_ne_zero.md#frag-5a99c197) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`integral_carrierForm_mul_eq_card_mul_choiceFn`](../ThreeExchanges.lean/25-integral_carrierForm_mul_eq_card_mul_choiceFn.md#frag-775cd889) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-363edba8"></a>
 ## 1 · `carrierForm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d6e0103316d0 noted=d6e0103316d0 -->

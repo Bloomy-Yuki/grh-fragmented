@@ -41,21 +41,21 @@ content_hash: 51c9ef37de56
 - [`IdealFamily.zerosCoeff`](25-IdealFamily.zerosCoeff.md#frag-4abaee7f)
 
 **Used by:**
-- [`Theory.onZeros`](37-Theory.onZeros.md#frag-0c5cdd15)
-- [`TorsionCoeff.pullbackAlong_oneLocConst_surjective`](44-TorsionCoeff.pullbackAlong_oneLocConst_surjective.md#frag-42f3a2cd)
+- [`Theory.mulClass_congr_of_eq_on_zeros`](../ProjectiveLine/ChernClass.lean/21-Theory.mulClass_congr_of_eq_on_zeros.md#frag-85a15042) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`IdealFamily.bijective_toZerosCoeff`](27-IdealFamily.bijective_toZerosCoeff.md#frag-61a44360)
 - [`Theory.isZariskiLocallyTop_ker_toZerosCoeff`](35-Theory.isZariskiLocallyTop_ker_toZerosCoeff.md#frag-6a458d73)
-- [`Theory.mulClass_congr_of_eq_on_zeros`](../ProjectiveLine/ChernClass.lean/21-Theory.mulClass_congr_of_eq_on_zeros.md#frag-85a15042) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`Theory.isCohomDense_botLocus`](36-Theory.isCohomDense_botLocus.md#frag-97633900)
-- [`IdealFamily.isCohomEquiv_constToZeros`](43-IdealFamily.isCohomEquiv_constToZeros.md#frag-b4143e4a)
+- [`Theory.onZeros`](37-Theory.onZeros.md#frag-0c5cdd15)
 - [`IdealFamily.constToZeros`](41-IdealFamily.constToZeros.md#frag-c6a3dfbe)
+- [`IdealFamily.isCohomEquiv_constToZeros`](43-IdealFamily.isCohomEquiv_constToZeros.md#frag-b4143e4a)
+- [`TorsionCoeff.pullbackAlong_oneLocConst_surjective`](44-TorsionCoeff.pullbackAlong_oneLocConst_surjective.md#frag-42f3a2cd)
 <!-- /frag:links -->
 
 <a id="frag-9efb4890"></a>
 ## 1 · `IdealFamily.toZerosCoeff` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ed8feb00f871 noted=ed8feb00f871 -->

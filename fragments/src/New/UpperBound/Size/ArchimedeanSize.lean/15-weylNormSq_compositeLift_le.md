@@ -63,7 +63,7 @@ content_hash: 57d87ce190e3
 ## 1 · `weylNormSq_compositeLift_le` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=645a9e687627 noted=645a9e687627 -->

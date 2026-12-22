@@ -43,17 +43,17 @@ content_hash: 2977a9764904
 - [`mem_GUPlus_of_mem_levelGU`](../../HeckeTower/HeckeData.lean/32-mem_GU_of_gram_eq-and-2-more.md#frag-cb8d1e7a) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 
 **Used by:**
-- [`UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq`](12-UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq.md#frag-3d840f0c)
 - [`UniversalFamily.GraphClosure.point_comp_proj_towerPairs`](10-UniversalFamily.GraphClosure.point_comp_proj_towerPairs.md#frag-65c73f67)
-- [`New.Variety.exists_model`](13-New.Variety.exists_model.md#frag-857ea4e3)
 - [`UniversalFamily.GraphClosure.exists_deck_towerPairs`](11-UniversalFamily.GraphClosure.exists_deck_towerPairs.md#frag-a44e5f23)
+- [`UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq`](12-UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq.md#frag-3d840f0c)
+- [`New.Variety.exists_model`](13-New.Variety.exists_model.md#frag-857ea4e3)
 <!-- /frag:links -->
 
 <a id="frag-fc7fd4db"></a>
 ## 1 · `towerPairs` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4365a437653f noted=4365a437653f -->

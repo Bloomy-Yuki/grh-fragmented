@@ -39,8 +39,8 @@ content_hash: d1ccc2c2da9b
 - [`skewCoords`](../../../General/LinearAlgebra/HermitianMatrices.lean/17-skewCoords.md#frag-37f8fd77) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`HasGramDensity.succ`](10-HasGramDensity.succ.md#frag-176bf100)
 - [`HasGramDensity.lintegral_conjTranspose_mulVec`](09-HasGramDensity.lintegral_conjTranspose_mulVec.md#frag-1a8cac33)
+- [`HasGramDensity.succ`](10-HasGramDensity.succ.md#frag-7ec07a18)
 - [`exists_hasGramDensity`](12-exists_hasGramDensity.md#frag-5fb29b7c)
 <!-- /frag:links -->
 
@@ -48,7 +48,7 @@ content_hash: d1ccc2c2da9b
 ## 1 · `outerCoords` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=778d52eb1052 noted=778d52eb1052 -->

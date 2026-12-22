@@ -49,8 +49,8 @@ content_hash: 758fc3c37ab0
 - [`isUnimodular_latticeMiddle`](../../Unfolding/BesselLevelStructure.lean/22-isUnimodular_latticeMiddle.md#frag-7bec2837) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 
 **Used by:**
-- [`IsFillingData.cosetAmplitude_eq_kloostermanSum_smul`](30-IsFillingData.cosetAmplitude_eq_kloostermanSum_smul.md#frag-b8fc60a9)
 - [`exists_amplitudeSum_eq_sum_cosetAmplitude`](16-exists_amplitudeSum_eq_sum_cosetAmplitude.md#frag-f17ceeb3)
+- [`IsFillingData.cosetAmplitude_eq_kloostermanSum_smul`](30-IsFillingData.cosetAmplitude_eq_kloostermanSum_smul.md#frag-b8fc60a9)
 <!-- /frag:links -->
 
 <a id="frag-b8da3d9e"></a>

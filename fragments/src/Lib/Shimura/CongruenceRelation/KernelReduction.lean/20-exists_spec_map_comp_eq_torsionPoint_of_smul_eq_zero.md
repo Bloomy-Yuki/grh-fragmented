@@ -52,7 +52,7 @@ content_hash: b6a1b9e405cf
 ## 1 · `exists_spec_map_comp_eq_torsionPoint_of_smul_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=57343c679a59 noted=57343c679a59 -->

@@ -47,17 +47,17 @@ content_hash: fa6063d21914
 - [`Space.rho_add_of_mem_adelicPoints`](20-Space.rho_add_of_mem_adelicPoints.md#frag-0c4f6491)
 
 **Used by:**
-- [`Space.exists_norm_sub_subspaceMean_le`](28-Space.exists_norm_sub_subspaceMean_le.md#frag-2b834020)
-- [`Space.subspaceMean_rho`](23-Space.subspaceMean_rho.md#frag-6f958424)
-- [`subspaceMean_theta_sub_zeroTerm_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/09-subspaceMean_theta_sub_zeroTerm_eq_zero.md#frag-824b81c4) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`Space.exists_eq_subspaceMean`](22-Space.exists_eq_subspaceMean.md#frag-a168ae68)
+- [`Space.subspaceMean_rho`](23-Space.subspaceMean_rho.md#frag-6f958424)
+- [`Space.exists_norm_sub_subspaceMean_le`](28-Space.exists_norm_sub_subspaceMean_le.md#frag-2b834020)
+- [`subspaceMean_theta_sub_zeroTerm_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/09-subspaceMean_theta_sub_zeroTerm_eq_zero.md#frag-824b81c4) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 <!-- /frag:links -->
 
 <a id="frag-eb2b8219"></a>
 ## 1 · `Space.isContPeriodic_ratPoints` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dcfb018600ba noted=dcfb018600ba -->

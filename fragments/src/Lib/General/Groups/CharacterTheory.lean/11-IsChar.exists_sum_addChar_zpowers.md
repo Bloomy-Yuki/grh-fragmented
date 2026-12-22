@@ -43,9 +43,9 @@ content_hash: d93a5fbfb5a9
 - [`sum_finMean_mul_addChar`](10-sum_finMean_mul_addChar.md#frag-f2e6d2dc)
 
 **Used by:**
-- [`IsChar.norm_apply_le`](14-IsChar.norm_apply_le.md#frag-15747303)
-- [`IsChar.isIntegral`](13-IsChar.isIntegral.md#frag-320fbd8d)
 - [`IsChar.apply_inv`](12-IsChar.apply_inv.md#frag-dca5213a)
+- [`IsChar.isIntegral`](13-IsChar.isIntegral.md#frag-320fbd8d)
+- [`IsChar.norm_apply_le`](14-IsChar.norm_apply_le.md#frag-15747303)
 <!-- /frag:links -->
 
 <a id="frag-6d4e94a9"></a>

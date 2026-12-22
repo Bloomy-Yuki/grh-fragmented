@@ -8,7 +8,7 @@
 <!-- frag:index -->
 | Entry | Type | Fragments | Reviewed | Avg health | Needs attention |
 |---|---|---|---|---|---|
-| [Adelic/](Adelic/README.md) | folder | 1322 | 0/1322 | — | 1322 not described |
+| [Adelic/](Adelic/README.md) | folder | 1359 | 0/1359 | — | 1359 not described |
 | [Analytic/](Analytic/README.md) | folder | 141 | 0/141 | — | 141 not described |
 | [ClassField/](ClassField/README.md) | folder | 926 | 0/926 | — | 926 not described |
 | [CM/](CM/README.md) | folder | 445 | 0/445 | — | 445 not described |

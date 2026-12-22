@@ -58,9 +58,9 @@ content_hash: 972a3303fe91
 - [`moebius_eq_one_of_dim_eq_zero`](../CuspidalFunctions.lean/05-moebius_eq_one_of_dim_eq_zero.md#frag-756c8baf) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
 
 **Used by:**
+- [`skew_greenTau_labelChar_eq_zero`](../LabelCharacters.lean/08-skew_greenTau_labelChar_eq_zero.md#frag-da9989af) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`rankInner_labelChar_mul_constOne`](../LabelCharacters.lean/09-rankInner_labelChar_mul_constOne.md#frag-a2725dcd) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`rankInner_labelChar`](../LabelCharacters.lean/10-rankInner_labelChar.md#frag-c851bb89) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`skew_greenTau_labelChar_eq_zero`](../LabelCharacters.lean/08-skew_greenTau_labelChar_eq_zero.md#frag-da9989af) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-466d6710"></a>

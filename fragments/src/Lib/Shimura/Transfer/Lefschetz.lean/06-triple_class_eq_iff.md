@@ -54,7 +54,7 @@ content_hash: 9b8b4984e440
 ## 1 · `triple_class_eq_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=22cd6cea6389 noted=22cd6cea6389 -->

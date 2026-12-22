@@ -43,27 +43,27 @@ content_hash: 9e0cfbb584ee
 - [`weylGramOver_eq_transpose_mul`](23-weylGramOver_eq_transpose_mul-and-2-more.md#frag-098b396d)
 
 **Used by:**
-- [`gramForm_vectorKernel`](../../../../New/Determinant/Norms/VectorKernel.lean/04-gramForm_vectorKernel.md#frag-0d77b7ef) · `src/New/Determinant/Norms/VectorKernel.lean`
-- [`norm_map_stdClassSum_gramForm_le`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/19-norm_map_stdClassSum_gramForm_le.md#frag-2e036800) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`span_conjWeylRep_eq_top`](../Polarisation.lean/02-span_conjWeylRep_eq_top.md#frag-30b02961) · `src/Lib/GLn/SchurModule/Polarisation.lean`
-- [`posDef_valueMetric`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/46-posDef_valueMetric.md#frag-3a09e88e) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`conj_gramForm`](../SchurOrthogonality.lean/08-conj_gramForm.md#frag-4ec67276) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
-- [`norm_dotProduct_mulVec_le_of_isDualPairing`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/06-norm_dotProduct_mulVec_le_of_isDualPairing.md#frag-53286b29) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`LevelForm.eq_zero_of_innerAt_self`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/29-LevelForm.eq_zero_of_innerAt_self.md#frag-56be9ae0) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`toPoly_injective`](28-toPoly_injective.md#frag-5778cdad)
-- [`exists_tightFrame`](../GramMatrix.lean/20-exists_tightFrame.md#frag-5fbab206) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`ext_gramForm_left`](../SchurOrthogonality.lean/09-ext_gramForm_left.md#frag-7824f05b) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
-- [`spansBranchingMaps_of_equivariant`](../../Branching/IntegralMap.lean/11-spansBranchingMaps_of_equivariant.md#frag-7b29b61e) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`_root_.New.LevelPlaces.LevelForm.normSqAt_pos`](../../../../New/OneLift/LiftVolumeHeight.lean/05-_root_.New.LevelPlaces.LevelForm.normSqAt_pos.md#frag-7b6cf043) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`coe_weylNormSq`](../GramMatrix.lean/17-coe_weylNormSq.md#frag-87326120) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 - [`exists_isUnitary_formTranslation`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/25-exists_isUnitary_formTranslation.md#frag-87baffa4) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
-- [`range_toPoly`](29-range_toPoly.md#frag-882d28b3)
-- [`weylNormSq_nonneg`](../GramMatrix.lean/15-weylNormSq_nonneg-and-2-more.md#frag-9e0a4365) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`sqrt_weylNormSq_le_of_dual`](../../../General/LinearAlgebra/MatrixNormBounds.lean/05-sqrt_weylNormSq_le_of_dual.md#frag-b0e8be82) · `src/Lib/General/LinearAlgebra/MatrixNormBounds.lean`
-- [`instance : NormedAddCommGroup (SecondFactorFormValues j)`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/02-hookNumberMinus-and-5-more.md#frag-b5b713cd) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`exists_unitary_schur_rep`](../../../../New/Spanning/Bessel/FillingData.lean/04-exists_unitary_schur_rep.md#frag-bad1abd7) · `src/New/Spanning/Bessel/FillingData.lean`
-- [`_root_.New.weylNormSq_le_mul_of_toPoly_eq`](../GramMatrix.lean/30-_root_.New.weylNormSq_le_mul_of_toPoly_eq.md#frag-c5ecf3c0) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`norm_map_stdClassSum_gramForm_le`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/19-norm_map_stdClassSum_gramForm_le.md#frag-2e036800) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`LevelForm.conj_innerAt`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/28-LevelForm.conj_innerAt.md#frag-ffc2798f) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`LevelForm.eq_zero_of_innerAt_self`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/29-LevelForm.eq_zero_of_innerAt_self.md#frag-56be9ae0) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`posDef_valueMetric`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/46-posDef_valueMetric.md#frag-3a09e88e) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`spansBranchingMaps_of_equivariant`](../../Branching/IntegralMap.lean/11-spansBranchingMaps_of_equivariant.md#frag-7b29b61e) · `src/Lib/GLn/Branching/IntegralMap.lean`
+- [`weylNormSq_nonneg`](../GramMatrix.lean/15-weylNormSq_nonneg-and-2-more.md#frag-9e0a4365) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`coe_weylNormSq`](../GramMatrix.lean/17-coe_weylNormSq.md#frag-87326120) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`exists_tightFrame`](../GramMatrix.lean/20-exists_tightFrame.md#frag-5fbab206) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`_root_.New.weylNormSq_le_mul_of_toPoly_eq`](../GramMatrix.lean/30-_root_.New.weylNormSq_le_mul_of_toPoly_eq.md#frag-c5ecf3c0) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`span_conjWeylRep_eq_top`](../Polarisation.lean/02-span_conjWeylRep_eq_top.md#frag-30b02961) · `src/Lib/GLn/SchurModule/Polarisation.lean`
+- [`conj_gramForm`](../SchurOrthogonality.lean/08-conj_gramForm.md#frag-4ec67276) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
+- [`ext_gramForm_left`](../SchurOrthogonality.lean/09-ext_gramForm_left.md#frag-7824f05b) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
+- [`toPoly_injective`](28-toPoly_injective.md#frag-5778cdad)
+- [`range_toPoly`](29-range_toPoly.md#frag-882d28b3)
+- [`sqrt_weylNormSq_le_of_dual`](../../../General/LinearAlgebra/MatrixNormBounds.lean/05-sqrt_weylNormSq_le_of_dual.md#frag-b0e8be82) · `src/Lib/General/LinearAlgebra/MatrixNormBounds.lean`
+- [`norm_dotProduct_mulVec_le_of_isDualPairing`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/06-norm_dotProduct_mulVec_le_of_isDualPairing.md#frag-53286b29) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`gramForm_vectorKernel`](../../../../New/Determinant/Norms/VectorKernel.lean/04-gramForm_vectorKernel.md#frag-0d77b7ef) · `src/New/Determinant/Norms/VectorKernel.lean`
+- [`instance : NormedAddCommGroup (SecondFactorFormValues j)`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/02-hookNumberMinus-and-5-more.md#frag-b5b713cd) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`_root_.New.LevelPlaces.LevelForm.normSqAt_pos`](../../../../New/OneLift/LiftVolumeHeight.lean/05-_root_.New.LevelPlaces.LevelForm.normSqAt_pos.md#frag-7b6cf043) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`exists_unitary_schur_rep`](../../../../New/Spanning/Bessel/FillingData.lean/04-exists_unitary_schur_rep.md#frag-bad1abd7) · `src/New/Spanning/Bessel/FillingData.lean`
 <!-- /frag:links -->
 
 <a id="frag-39b058f1"></a>

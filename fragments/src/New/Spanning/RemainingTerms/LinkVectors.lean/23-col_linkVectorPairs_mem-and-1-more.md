@@ -47,8 +47,8 @@ content_hash: 9feaccd8fc28
 - [`linkSource`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-0c03c2dc) · `src/New/Spanning/Unfolding/Link.lean`
 
 **Used by:**
-- [`gram_linkVectorPairs`](27-gram_linkVectorPairs.md#frag-b4b84ac8)
 - [`conjTranspose_linkVectorPairs_mul_mulVec_apply`](24-conjTranspose_linkVectorPairs_mul_mulVec_apply.md#frag-d2e0643a)
+- [`gram_linkVectorPairs`](27-gram_linkVectorPairs.md#frag-b4b84ac8)
 <!-- /frag:links -->
 
 <a id="frag-b5ce87d1"></a>

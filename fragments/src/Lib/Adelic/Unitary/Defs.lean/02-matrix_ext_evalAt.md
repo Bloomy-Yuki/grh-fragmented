@@ -49,7 +49,7 @@ content_hash: 756a340896b3
 ## 1 · `matrix_ext_evalAt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c8a6eb503e9d noted=c8a6eb503e9d -->

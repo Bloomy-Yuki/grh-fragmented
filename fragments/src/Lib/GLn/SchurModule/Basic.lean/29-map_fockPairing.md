@@ -40,18 +40,18 @@ content_hash: 1f1a27c41d95
 - [`map_jet`](28-rowSubst_rowSubst-and-4-more.md#frag-00dd833b)
 
 **Used by:**
-- [`comp_eval_stackedDetProdCoords_eq_of_toPoly_eq`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/24-comp_eval_stackedDetProdCoords_eq_of_toPoly_eq.md#frag-21329cb2) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`fockPairing_weylKernel_permArray_self`](../GramMatrix.lean/03-fockPairing_weylKernel_permArray_self.md#frag-37faa84a) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`twoSidedSubst_firstColsCoord`](../../../../New/OneLift/ComparisonOperator/DeterminantProducts.lean/06-twoSidedSubst_firstColsCoord.md#frag-a48ba792) · `src/New/OneLift/ComparisonOperator/DeterminantProducts.lean`
 - [`instance : NormedAddCommGroup (MvPolynomial ι ℂ)`](../../../DiscreteSeries/Theta/FockDualPair.lean/32-instance-NormedAddCommGroup-MvPolynomial-C.md#frag-bddda712) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`fockPairing_toPoly_nablaBasis_eq_mulVec`](../GramMatrix.lean/02-fockPairing_toPoly_nablaBasis_eq_mulVec.md#frag-ef84dc21) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`fockPairing_weylKernel_permArray_self`](../GramMatrix.lean/03-fockPairing_weylKernel_permArray_self.md#frag-37faa84a) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`twoSidedSubst_firstColsCoord`](../../../../New/OneLift/ComparisonOperator/DeterminantProducts.lean/06-twoSidedSubst_firstColsCoord.md#frag-a48ba792) · `src/New/OneLift/ComparisonOperator/DeterminantProducts.lean`
+- [`comp_eval_stackedDetProdCoords_eq_of_toPoly_eq`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/24-comp_eval_stackedDetProdCoords_eq_of_toPoly_eq.md#frag-21329cb2) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 <!-- /frag:links -->
 
 <a id="frag-44a63e2a"></a>
 ## 1 · `map_fockPairing` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d595cb532d6 noted=8d595cb532d6 -->

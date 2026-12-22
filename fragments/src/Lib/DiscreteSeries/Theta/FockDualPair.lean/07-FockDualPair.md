@@ -38,37 +38,37 @@ content_hash: 25687a57f642
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsMatch.three_mul_sum_sq_sub`](../CasimirComparison.lean/10-IsMatch.three_mul_sum_sq_sub.md#frag-0261deae) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
-- [`integral_typeKernel_smul_piTensor`](../../../Weil/Lift.lean/18-integral_typeKernel_smul_piTensor.md#frag-0488c790) · `src/Lib/Weil/Lift.lean`
-- [`FitsParams.lowestKType_eq_staircaseWeight`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/49-FitsParams.lowestKType_eq_staircaseWeight.md#frag-1cd222d2) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`_root_.New.OscillatorRep`](../../../Weil/Fock/OscillatorPair.lean/20-_root_.New.OscillatorRep.md#frag-26218bcc) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`FockDualPair.IsMatchedPair.swap`](27-FockDualPair.IsMatchedPair.swap.md#frag-34e8f960)
-- [`FockDualPair.std`, `swap`](08-FockDualPair.std-and-1-more.md#frag-37829be6)
-- [`code`](../FockJointHarmonics.lean/01-imports.md#frag-389b3f0e) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
-- [`lift_piTensor_integratedRep`](../../../Weil/Lift.lean/20-lift_piTensor_integratedRep.md#frag-3ba51528) · `src/Lib/Weil/Lift.lean`
-- [`centre`](../CasimirComparison.lean/15-centre-and-4-more.md#frag-595a93eb) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
-- [`New.Fischer.fockLaplacian_eq_zero_of_pderiv_eq_zero`](../LocalCorrespondence.lean/15-New.Fischer.fockLaplacian_eq_zero_of_pderiv_eq_zero.md#frag-59f8cd00) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`prod_mem_holomorphicData`](../../../Weil/DualPair/HolomorphicData.lean/03-prod_mem_holomorphicData.md#frag-64ea4518) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
-- [`prod_variableMinor_mem_holomorphicData`](../../../SiegelWeil/Reproduction.lean/05-prod_variableMinor_mem_holomorphicData.md#frag-8960f04e) · `src/Lib/SiegelWeil/Reproduction.lean`
-- [`isCuspKernel_typeKernel_neg_of_isJointHarmonic`](../../../Weil/Lift.lean/19-isCuspKernel_typeKernel_neg_of_isJointHarmonic.md#frag-a2478a77) · `src/Lib/Weil/Lift.lean`
-- [`IsMatch.centred_casimirValue_eq`](../CasimirComparison.lean/26-IsMatch.centred_casimirValue_eq.md#frag-a3fbeb04) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
-- [`FockDualPair.matchingPoint`](../FockJointHarmonics.lean/17-FockDualPair.matchingPoint.md#frag-a51e14e1) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
-- [`integral_fockInner_mul_typeKernel_ne_zero`](../../../Weil/Lift.lean/22-integral_fockInner_mul_typeKernel_ne_zero.md#frag-a6cde36c) · `src/Lib/Weil/Lift.lean`
-- [`code`](../LocalCorrespondence.lean/01-imports.md#frag-bae52dcd) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`integral_mul_lift_eq_lift_piTensor`](../../../Weil/Lift.lean/21-integral_mul_lift_eq_lift_piTensor.md#frag-c851d9cc) · `src/Lib/Weil/Lift.lean`
-- [`IsLayering`](../LocalCorrespondence.lean/04-IsLayering.md#frag-ca1ef5f0) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`swap`](../LocalCorrespondence.lean/20-swap.md#frag-cada4526) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`code`](25-IsMatch.md#frag-ccc1a39d)
-- [`IsMatch.three_mul_sum_sq_sub_of_le`](../CasimirComparison.lean/09-IsMatch.three_mul_sum_sq_sub_of_le.md#frag-d49bbb72) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
-- [`isHalfEdge_of_oscillatorPair`](../../../Weil/Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-f94b9e1b) · `src/Lib/Weil/Lift.lean`
 - [`FockDualPair.centredParam_injective`](../CasimirComparison.lean/08-FockDualPair.centredParam_injective.md#frag-fc373a30) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
+- [`IsMatch.three_mul_sum_sq_sub_of_le`](../CasimirComparison.lean/09-IsMatch.three_mul_sum_sq_sub_of_le.md#frag-d49bbb72) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
+- [`IsMatch.three_mul_sum_sq_sub`](../CasimirComparison.lean/10-IsMatch.three_mul_sum_sq_sub.md#frag-0261deae) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
+- [`centre`](../CasimirComparison.lean/15-centre-and-4-more.md#frag-595a93eb) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
+- [`IsMatch.centred_casimirValue_eq`](../CasimirComparison.lean/26-IsMatch.centred_casimirValue_eq.md#frag-a3fbeb04) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
+- [`FockDualPair.std`, `swap`](08-FockDualPair.std-and-1-more.md#frag-37829be6)
+- [commands](25-IsMatch.md#frag-ccc1a39d)
+- [`FockDualPair.IsMatchedPair.swap`](27-FockDualPair.IsMatchedPair.swap.md#frag-34e8f960)
+- [commands](../FockJointHarmonics.lean/01-imports.md#frag-389b3f0e) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
+- [`FockDualPair.matchingPoint`](../FockJointHarmonics.lean/17-FockDualPair.matchingPoint.md#frag-a51e14e1) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
+- [commands](../LocalCorrespondence.lean/01-imports.md#frag-bae52dcd) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`IsLayering`](../LocalCorrespondence.lean/04-IsLayering.md#frag-ca1ef5f0) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`New.Fischer.fockLaplacian_eq_zero_of_pderiv_eq_zero`](../LocalCorrespondence.lean/15-New.Fischer.fockLaplacian_eq_zero_of_pderiv_eq_zero.md#frag-59f8cd00) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`swap`](../LocalCorrespondence.lean/20-swap.md#frag-cada4526) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`prod_variableMinor_mem_holomorphicData`](../../../SiegelWeil/Reproduction.lean/05-prod_variableMinor_mem_holomorphicData.md#frag-8960f04e) · `src/Lib/SiegelWeil/Reproduction.lean`
+- [`prod_mem_holomorphicData`](../../../Weil/DualPair/HolomorphicData.lean/03-prod_mem_holomorphicData.md#frag-64ea4518) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
+- [`_root_.New.OscillatorRep`](../../../Weil/Fock/OscillatorPair.lean/20-_root_.New.OscillatorRep.md#frag-26218bcc) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`integral_typeKernel_smul_piTensor`](../../../Weil/Lift.lean/18-integral_typeKernel_smul_piTensor.md#frag-0488c790) · `src/Lib/Weil/Lift.lean`
+- [`isCuspKernel_typeKernel_neg_of_isJointHarmonic`](../../../Weil/Lift.lean/19-isCuspKernel_typeKernel_neg_of_isJointHarmonic.md#frag-a2478a77) · `src/Lib/Weil/Lift.lean`
+- [`lift_piTensor_integratedRep`](../../../Weil/Lift.lean/20-lift_piTensor_integratedRep.md#frag-3ba51528) · `src/Lib/Weil/Lift.lean`
+- [`integral_mul_lift_eq_lift_piTensor`](../../../Weil/Lift.lean/21-integral_mul_lift_eq_lift_piTensor.md#frag-c851d9cc) · `src/Lib/Weil/Lift.lean`
+- [`integral_fockInner_mul_typeKernel_ne_zero`](../../../Weil/Lift.lean/22-integral_fockInner_mul_typeKernel_ne_zero.md#frag-a6cde36c) · `src/Lib/Weil/Lift.lean`
+- [`isHalfEdge_of_oscillatorPair`](../../../Weil/Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-f94b9e1b) · `src/Lib/Weil/Lift.lean`
+- [`FitsParams.lowestKType_eq_staircaseWeight`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/49-FitsParams.lowestKType_eq_staircaseWeight.md#frag-1cd222d2) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-e563c7a7"></a>
 ## 1 · `FockDualPair` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=334230e932f5 noted=334230e932f5 -->

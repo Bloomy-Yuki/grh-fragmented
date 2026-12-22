@@ -46,7 +46,7 @@ content_hash: 8d8e5fb1ff20
 ## 1 · `HeckeChar.norm_atUniformizer` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e7faeff02528 noted=e7faeff02528 -->

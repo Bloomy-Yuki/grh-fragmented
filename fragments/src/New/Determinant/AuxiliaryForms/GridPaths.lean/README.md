@@ -31,7 +31,7 @@
 | 19 | [`exists_turn`](19-exists_turn.md) | lemma | 356–376 | — | — | ⬜ | *not described yet* |
 | 20 | [`turn_induction`](20-turn_induction.md) | lemma | 379–411 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Base.lean](../../../../Lib/Base.lean/README.md)
+**Uses files:** [`src/Lib/Base.lean`](../../../../Lib/Base.lean/README.md)
 
-**Used by files:** [PathData.lean](../PathData.lean/README.md) · [Moduli.lean](../../Chain/Moduli.lean/README.md)
+**Used by files:** [`src/New/Determinant/AuxiliaryForms/PathData.lean`](../PathData.lean/README.md) · [`src/New/Determinant/Chain/Moduli.lean`](../../Chain/Moduli.lean/README.md)
 <!-- /frag:index -->

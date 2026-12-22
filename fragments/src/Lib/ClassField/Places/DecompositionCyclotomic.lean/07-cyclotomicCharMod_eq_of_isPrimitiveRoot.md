@@ -40,18 +40,18 @@ content_hash: e1a3122c8425
 - [`smul_eq_pow_cyclotomicCharMod`](06-eq_of_val_sub_lt_one-and-1-more.md#frag-8fd30752)
 
 **Used by:**
-- [`isOpen_ker_cyclotomicCharMod`](20-isOpen_ker_cyclotomicCharMod.md#frag-406d6e8a)
-- [`New.Selmer.smul_eq_pow_of_coefficientEmbedding_eq_pow`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/05-New.Selmer.smul_eq_pow_of_coefficientEmbedding_eq_pow.md#frag-4a32423b) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`exists_cyclotomicGp_eq_of_isClosed`](../TameInertia.lean/18-exists_cyclotomicGp_eq_of_isClosed.md#frag-c59fc585) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`cyclotomicCharMod_eq_iff`](08-cyclotomicCharMod_eq_iff.md#frag-d39382d8)
+- [`isOpen_ker_cyclotomicCharMod`](20-isOpen_ker_cyclotomicCharMod.md#frag-406d6e8a)
+- [`exists_cyclotomicGp_eq_of_isClosed`](../TameInertia.lean/18-exists_cyclotomicGp_eq_of_isClosed.md#frag-c59fc585) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`four_dvd_cyclotomicChar_sub_one`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/06-four_dvd_cyclotomicChar_sub_one.md#frag-da9dd690) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
+- [`New.Selmer.smul_eq_pow_of_coefficientEmbedding_eq_pow`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/05-New.Selmer.smul_eq_pow_of_coefficientEmbedding_eq_pow.md#frag-4a32423b) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 <!-- /frag:links -->
 
 <a id="frag-2bd03887"></a>
 ## 1 · `cyclotomicCharMod_eq_of_isPrimitiveRoot` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=27367c74d4cf noted=27367c74d4cf -->

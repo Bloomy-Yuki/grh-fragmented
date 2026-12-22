@@ -39,9 +39,9 @@ content_hash: 1309616db78a
 - [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`mem_isotropicSpan`](35-mem_isotropicSpan.md#frag-3c779056)
 - [`isotropicSpan_le_colSpan_frameImage`](18-isotropicSpan_le_colSpan_frameImage.md#frag-73e04f98)
 - [`mem_flagSpan`](34-mem_flagSpan.md#frag-8182ffb0)
+- [`mem_isotropicSpan`](35-mem_isotropicSpan.md#frag-3c779056)
 <!-- /frag:links -->
 
 <a id="frag-362f631b"></a>

@@ -39,16 +39,16 @@ content_hash: c8fc5f752888
 - [`quadTwist`](../../General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-e92afe68) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
+- [`exists_card_zero_quadTwist_le`](26-exists_card_zero_quadTwist_le.md#frag-e209be75)
 - [`IsBadPrime`](27-IsBadPrime.md#frag-3b53de14)
 - [`zero_density_quadTwist`](28-zero_density_quadTwist.md#frag-6ae4fe6f)
-- [`exists_card_zero_quadTwist_le`](26-exists_card_zero_quadTwist_le.md#frag-7f63cb2c)
 <!-- /frag:links -->
 
 <a id="frag-ea1d297c"></a>
 ## 1 · `IsPrimeWithTwistZero` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d8bf756b92bc noted=d8bf756b92bc -->

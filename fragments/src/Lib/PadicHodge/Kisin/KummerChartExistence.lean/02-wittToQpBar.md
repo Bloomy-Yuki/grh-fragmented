@@ -42,18 +42,18 @@ content_hash: 7a79115c6bca
 - [`theta`, `Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`isTameType_of_roots`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/02-isTameType_of_roots.md#frag-1050c666) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
-- [`exists_kummerChart`](18-exists_kummerChart.md#frag-22e0d18c)
-- [`fixes_roots_iff_fixesLambda`](09-fixes_roots_iff_fixesLambda.md#frag-28e507a3)
-- [`smul_algebraMap_wittFq_eq_iff`](04-smul_algebraMap_wittFq_eq_iff.md#frag-3b6d19f6)
 - [`coe_wittToQpBar`, `wittToQpBar_injective`](03-coe_wittToQpBar-and-1-more.md#frag-9eda34f3)
+- [`smul_algebraMap_wittFq_eq_iff`](04-smul_algebraMap_wittFq_eq_iff.md#frag-44f3da18)
+- [`fixes_roots_iff_fixesLambda`](09-fixes_roots_iff_fixesLambda.md#frag-28e507a3)
+- [`exists_kummerChart`](18-exists_kummerChart.md#frag-22e0d18c)
+- [`isTameType_of_roots`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/02-isTameType_of_roots.md#frag-1050c666) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-bbc795f1"></a>
 ## 1 · `wittToQpBar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7860441ed2de noted=7860441ed2de -->

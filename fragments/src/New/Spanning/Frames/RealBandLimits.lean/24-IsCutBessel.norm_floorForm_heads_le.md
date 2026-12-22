@@ -53,7 +53,7 @@ content_hash: 288d00b13989
 ## 1 · `IsCutBessel.norm_floorForm_heads_le` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=91ffc44f7feb noted=91ffc44f7feb -->

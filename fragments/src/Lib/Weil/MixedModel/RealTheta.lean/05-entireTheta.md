@@ -40,42 +40,42 @@ content_hash: 8308836fb59f
 - [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554) · `src/Lib/Weil/Fock/Basic.lean`
 
 **Used by:**
-- [`Space.entireTheta_vacElem_ne_zero`, `Space.entireTheta_rho`, `Space.entireThetaHom_apply`, `Space.injective_entireThetaHom`](../../Construction/ThetaDictionary.lean/33-Space.entireThetaHom_apply-and-3-more.md#frag-00f5f33b) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`IsResolutionProduct`](../../../../New/Derivatives/Vacuum/TightFrames.lean/33-IsResolutionProduct.md#frag-090bd86b) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`Space.entireThetaHom`](../../Construction/ThetaDictionary.lean/32-Space.entireThetaHom.md#frag-1f2df073) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`jetSeries_eq_prod`](../../../../New/Derivatives/Vacuum/TightFrames.lean/27-jetSeries_eq_prod.md#frag-25285c77) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`Space.isThetaFunction_iff`](../../Construction/ThetaDictionary.lean/41-Space.isThetaFunction_iff.md#frag-36ee3f94) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`Space.isThetaFunction_vacElem`](../../Construction/ThetaDictionary.lean/36-Space.isThetaFunction_vacElem.md#frag-465f9024) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`entireTheta_eq_integral`](07-entireTheta_eq_integral.md#frag-48add9cd)
-- [`exists_smul_vac_eq_sum`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/03-exists_smul_vac_eq_sum.md#frag-4a674b49) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`exists_integral_isThetaFunction_twelveTaylor_eq`](../../../../New/Derivatives/Sharpness/BoundAttained.lean/10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-4d0e7b76) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
+- [`Space.exists_smul_entireTheta_vacElem_eq`](../../Construction/FourierInversion.lean/19-Space.exists_smul_entireTheta_vacElem_eq.md#frag-fb8303f9) · `src/Lib/Weil/Construction/FourierInversion.lean`
 - [`Space.fourier_inversion`](../../Construction/FourierInversion.lean/20-Space.fourier_inversion.md#frag-4e634e15) · `src/Lib/Weil/Construction/FourierInversion.lean`
-- [`jetSeries_eq_prod_of_entireTheta_smul`](../../../../New/Derivatives/Vacuum/TightFrames.lean/26-jetSeries_eq_prod_of_entireTheta_smul.md#frag-53c61f1d) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`exists_isResolutionProduct_of_isTightFrame`](../../../../New/Derivatives/Vacuum/TightFrames.lean/39-exists_isResolutionProduct_of_isTightFrame.md#frag-5aab8b7c) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`Space.entireTheta_finHeisenbergOp`](../../Construction/ThetaDictionary.lean/35-Space.entireTheta_finHeisenbergOp.md#frag-5df2862a) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`entireTheta_zero`, `theta_eq_prod_of_entireTheta_smul`](../../../../New/Derivatives/Vacuum/TightFrames.lean/25-entireTheta_zero-and-1-more.md#frag-6567b0d3) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`Space.exists_smul_entireTheta_vacElem_eq`](../../Construction/FourierInversion.lean/19-Space.exists_smul_entireTheta_vacElem_eq.md#frag-6918a529) · `src/Lib/Weil/Construction/FourierInversion.lean`
-- [`entireTheta_translate_finiteImage`](../../Construction/ThetaJets.lean/12-entireTheta_translate_finiteImage.md#frag-6a9c8b6d) · `src/Lib/Weil/Construction/ThetaJets.lean`
-- [`Space.range_apply_finVec_eq_range_ratShift_entireTheta`](../../Construction/ThetaDictionary.lean/34-Space.range_apply_finVec_eq_range_ratShift_entireTheta.md#frag-6cb95603) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`taylor_line_eq_subst_jetSeries`](../../../../New/Derivatives/Vacuum/TightFrames.lean/21-taylor_line_eq_subst_jetSeries.md#frag-6ef5aacb) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`exists_norm_le_norm_indicatorDatum`](../../../../New/Derivatives/Sharpness/BoundAttained.lean/11-exists_norm_le_norm_indicatorDatum.md#frag-72061578) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
-- [`eq_zero_of_jetSeries_eq_zero`](../../../../New/Derivatives/Vacuum/TightFrames.lean/22-eq_zero_of_jetSeries_eq_zero.md#frag-76087723) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`exists_isVacuumExpansion`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/18-exists_isVacuumExpansion.md#frag-770edfdc) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`exists_mul_vacElem_integral_bounded`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/13-exists_mul_vacElem_integral_bounded.md#frag-7aaba4f1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`IsResolutionProduct.jetSeries_translate`](../../../../New/Derivatives/Vacuum/TightFrames.lean/35-IsResolutionProduct.jetSeries_translate.md#frag-87408e53) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`theta_integrated_polyVector_eq_integral_entireTheta`](09-theta_integrated_polyVector_eq_integral_entireTheta.md#frag-895fe459)
-- [`IsThetaProduct`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/07-IsThetaProduct.md#frag-b270e041) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`differentiable_entireTheta`](08-differentiable_entireTheta.md#frag-c107d37e)
-- [`exists_intVacuum_eq_sum_of_isThetaFunction`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/17-exists_intVacuum_eq_sum_of_isThetaFunction.md#frag-c30bf499) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`Space.exists_fourier_coefficients`](../../Construction/FourierInversion.lean/22-Space.exists_fourier_coefficients.md#frag-d74b0149) · `src/Lib/Weil/Construction/FourierInversion.lean`
 - [`Space.exists_entireTheta_eq_of_isThetaFunction`](../../Construction/FourierInversion.lean/21-Space.exists_entireTheta_eq_of_isThetaFunction.md#frag-ee6e0ddd) · `src/Lib/Weil/Construction/FourierInversion.lean`
+- [`Space.exists_fourier_coefficients`](../../Construction/FourierInversion.lean/22-Space.exists_fourier_coefficients.md#frag-d74b0149) · `src/Lib/Weil/Construction/FourierInversion.lean`
+- [`Space.entireThetaHom`](../../Construction/ThetaDictionary.lean/32-Space.entireThetaHom.md#frag-1f2df073) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`Space.entireThetaHom_apply`, `Space.injective_entireThetaHom`, `Space.entireTheta_vacElem_ne_zero`, `Space.entireTheta_rho`](../../Construction/ThetaDictionary.lean/33-Space.entireThetaHom_apply-and-3-more.md#frag-ca436674) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`Space.range_apply_finVec_eq_range_ratShift_entireTheta`](../../Construction/ThetaDictionary.lean/34-Space.range_apply_finVec_eq_range_ratShift_entireTheta.md#frag-6cb95603) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`Space.entireTheta_finHeisenbergOp`](../../Construction/ThetaDictionary.lean/35-Space.entireTheta_finHeisenbergOp.md#frag-5df2862a) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`Space.isThetaFunction_vacElem`](../../Construction/ThetaDictionary.lean/36-Space.isThetaFunction_vacElem.md#frag-465f9024) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`Space.isThetaFunction_iff`](../../Construction/ThetaDictionary.lean/41-Space.isThetaFunction_iff.md#frag-d51b4bf5) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`entireTheta_translate_finiteImage`](../../Construction/ThetaJets.lean/12-entireTheta_translate_finiteImage.md#frag-6a9c8b6d) · `src/Lib/Weil/Construction/ThetaJets.lean`
+- [`entireTheta_eq_integral`](07-entireTheta_eq_integral.md#frag-62e130e7)
+- [`differentiable_entireTheta`](08-differentiable_entireTheta.md#frag-c107d37e)
+- [`theta_integrated_polyVector_eq_integral_entireTheta`](09-theta_integrated_polyVector_eq_integral_entireTheta.md#frag-895fe459)
+- [`exists_integral_isThetaFunction_twelveTaylor_eq`](../../../../New/Derivatives/Sharpness/BoundAttained.lean/10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-4d0e7b76) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
+- [`exists_norm_le_norm_indicatorDatum`](../../../../New/Derivatives/Sharpness/BoundAttained.lean/11-exists_norm_le_norm_indicatorDatum.md#frag-72061578) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
+- [`exists_smul_vac_eq_sum`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/03-exists_smul_vac_eq_sum.md#frag-4a674b49) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`IsThetaProduct`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/07-IsThetaProduct.md#frag-b270e041) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`exists_mul_vacElem_integral_bounded`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/13-exists_mul_vacElem_integral_bounded.md#frag-7aaba4f1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`exists_intVacuum_eq_sum_of_isThetaFunction`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/17-exists_intVacuum_eq_sum_of_isThetaFunction.md#frag-c30bf499) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`exists_isVacuumExpansion`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/18-exists_isVacuumExpansion.md#frag-770edfdc) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`taylor_line_eq_subst_jetSeries`](../../../../New/Derivatives/Vacuum/TightFrames.lean/21-taylor_line_eq_subst_jetSeries.md#frag-7b557d08) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`eq_zero_of_jetSeries_eq_zero`](../../../../New/Derivatives/Vacuum/TightFrames.lean/22-eq_zero_of_jetSeries_eq_zero.md#frag-76087723) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`entireTheta_zero`, `theta_eq_prod_of_entireTheta_smul`](../../../../New/Derivatives/Vacuum/TightFrames.lean/25-entireTheta_zero-and-1-more.md#frag-6567b0d3) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`jetSeries_eq_prod_of_entireTheta_smul`](../../../../New/Derivatives/Vacuum/TightFrames.lean/26-jetSeries_eq_prod_of_entireTheta_smul.md#frag-c7f1a7df) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`jetSeries_eq_prod`](../../../../New/Derivatives/Vacuum/TightFrames.lean/27-jetSeries_eq_prod.md#frag-25285c77) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`IsResolutionProduct`](../../../../New/Derivatives/Vacuum/TightFrames.lean/33-IsResolutionProduct.md#frag-090bd86b) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`IsResolutionProduct.jetSeries_translate`](../../../../New/Derivatives/Vacuum/TightFrames.lean/35-IsResolutionProduct.jetSeries_translate.md#frag-87408e53) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`exists_isResolutionProduct_of_isTightFrame`](../../../../New/Derivatives/Vacuum/TightFrames.lean/39-exists_isResolutionProduct_of_isTightFrame.md#frag-5aab8b7c) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 <!-- /frag:links -->
 
 <a id="frag-a7516955"></a>
 ## 1 · `entireTheta` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c77ea3211158 noted=c77ea3211158 -->

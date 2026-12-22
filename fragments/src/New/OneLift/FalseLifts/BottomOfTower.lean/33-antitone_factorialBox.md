@@ -47,7 +47,7 @@ content_hash: 8c9967fd1880
 ## 1 · `antitone_factorialBox` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=83eb66dabdf8 noted=83eb66dabdf8 -->

@@ -46,7 +46,7 @@ content_hash: d58468f4473c
 ## 1 · `instance [SMul S A] [SMulDistribClass FrobGal S A] : SMulDi…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3aac25d1d1e6 noted=3aac25d1d1e6 -->

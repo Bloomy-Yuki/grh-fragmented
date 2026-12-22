@@ -42,11 +42,11 @@ content_hash: 9e2a73e51e2c
 - [`mul_sigma_mul_deriv_sigma_eq_of_mul_sigma_sq_eq`](20-mul_sigma_mul_deriv_sigma_eq_of_mul_sigma_sq_eq.md#frag-3b57b422)
 
 **Used by:**
+- [`norm_translatedY_le_one`](../../Integrality/IntegralSections.lean/20-add_t_notMem_of_norm_eq_one-and-2-more.md#frag-e751fd9e) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`rescale_translatedY_mem_integralSeriesRing`](../../Integrality/IsogenyIntegrality.lean/04-rescale_translatedY_mem_integralSeriesRing.md#frag-077a44f1) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
+- [`sigma_sq_eq_and_translatedYThetaCube_eq`](24-sigma_sq_eq_and_translatedYThetaCube_eq.md#frag-ca4ae7cf)
 - [`translatedYThetaCube_sq_add`](25-translatedYThetaCube_sq_add.md#frag-4901fe61)
 - [`monomialSection_eq`](38-monomialSection_eq.md#frag-b479b566)
-- [`sigma_sq_eq_and_translatedYThetaCube_eq`](24-sigma_sq_eq_and_translatedYThetaCube_eq.md#frag-ca4ae7cf)
-- [`norm_translatedY_le_one`](../../Integrality/IntegralSections.lean/20-add_t_notMem_of_norm_eq_one-and-2-more.md#frag-e751fd9e) · `src/Lib/CM/Integrality/IntegralSections.lean`
 <!-- /frag:links -->
 
 <a id="frag-46ecd1a7"></a>

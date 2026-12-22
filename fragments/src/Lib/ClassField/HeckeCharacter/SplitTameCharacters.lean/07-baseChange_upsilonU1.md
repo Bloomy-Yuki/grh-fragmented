@@ -49,7 +49,7 @@ content_hash: 60c438d4c1f9
 ## 1 · `baseChange_upsilonU1` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c6b70ffb6257 noted=c6b70ffb6257 -->

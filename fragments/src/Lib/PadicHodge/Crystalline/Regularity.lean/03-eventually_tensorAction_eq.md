@@ -40,17 +40,17 @@ content_hash: 30a2b3649ca3
 - [`fixedPeriods`, `tensorAction`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-2faa8575) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`linearIndependent_of_mem_fixedPeriods`](../../Limit/CrystallineLimit.lean/11-linearIndependent_of_mem_fixedPeriods.md#frag-3af8f722) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`IsAdmissible.exists_basis`](10-IsAdmissible.exists_basis.md#frag-509938fc)
-- [`linearFrob_apply`](14-linearFrob_apply.md#frag-ab0de1b0)
 - [`IsAdmissible.of_retraction`](11-IsAdmissible.of_retraction.md#frag-c18e68da)
+- [`linearFrob_apply`](14-linearFrob_apply.md#frag-ab0de1b0)
+- [`linearIndependent_of_mem_fixedPeriods`](../../Limit/CrystallineLimit.lean/11-linearIndependent_of_mem_fixedPeriods.md#frag-3af8f722) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-30026729"></a>
 ## 1 · `eventually_tensorAction_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=23df4bece659 noted=23df4bece659 -->

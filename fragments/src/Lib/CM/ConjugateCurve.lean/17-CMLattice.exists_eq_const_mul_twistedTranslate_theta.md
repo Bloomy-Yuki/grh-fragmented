@@ -52,7 +52,7 @@ content_hash: 0aa2feaa3c23
 ## 1 · `CMLattice.exists_eq_const_mul_twistedTranslate_theta` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=47c049bd67bb noted=47c049bd67bb -->

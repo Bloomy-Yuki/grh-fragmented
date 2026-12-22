@@ -50,7 +50,7 @@ content_hash: 78b4415bbab1
 ## 1 · `norm_det_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52b6dac2519e noted=52b6dac2519e -->

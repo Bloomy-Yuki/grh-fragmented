@@ -47,7 +47,7 @@ content_hash: d48b0f23f48f
 ## 1 · `map_restrict_haar_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cb25de557b75 noted=cb25de557b75 -->

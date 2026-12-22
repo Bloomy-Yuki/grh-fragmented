@@ -41,15 +41,15 @@ content_hash: 7712ac596bb9
 - [`Lift.exists_adicBasis`](../../../General/Algebra/AdicCompletion.lean/35-Lift.exists_adicBasis.md#frag-65672f7a) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`mem_span_of_forall_mem_span_preimage`](../../Limit/CrystallineLimit.lean/16-mem_span_of_forall_mem_span_preimage.md#frag-7b7afa5c) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`bijective_pullₗ_toCrysBaseChange`](../../../PadicComparison/Crystalline/ComparisonMap.lean/34-bijective_pulll_toCrysBaseChange.md#frag-a86d6d70) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`mem_span_of_forall_mem_span_preimage`](../../Limit/CrystallineLimit.lean/16-mem_span_of_forall_mem_span_preimage.md#frag-7b7afa5c) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-66cb43ca"></a>
 ## 1 · `Amax.nonempty_adicBasis` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d9b7c6d57f9a noted=d9b7c6d57f9a -->

@@ -48,8 +48,8 @@ content_hash: 827d33dea9e7
 
 **Used by:**
 - [`exists_length_selmerModule_pow_le`](../../../../New/Congruences/Selmer/Descent.lean/05-exists_length_selmerModule_pow_le.md#frag-c0e0d881) · `src/New/Congruences/Selmer/Descent.lean`
-- [`length_selmerModule_divisibleQuot_le`](../../../../New/Congruences/Selmer/Line.lean/03-length_selmerModule_divisibleQuot_le.md#frag-7594b0d6) · `src/New/Congruences/Selmer/Line.lean`
 - [`length_selmerModule_le_divisibleQuot`](07-length_selmerModule_le_divisibleQuot.md#frag-a0f61533)
+- [`length_selmerModule_divisibleQuot_le`](../../../../New/Congruences/Selmer/Line.lean/03-length_selmerModule_divisibleQuot_le.md#frag-7594b0d6) · `src/New/Congruences/Selmer/Line.lean`
 <!-- /frag:links -->
 
 <a id="frag-3b023760"></a>

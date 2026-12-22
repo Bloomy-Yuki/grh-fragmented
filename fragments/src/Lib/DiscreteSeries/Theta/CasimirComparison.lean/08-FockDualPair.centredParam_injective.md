@@ -48,7 +48,7 @@ content_hash: 1b82d554b653
 ## 1 · `FockDualPair.centredParam_injective` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3290e624924a noted=3290e624924a -->

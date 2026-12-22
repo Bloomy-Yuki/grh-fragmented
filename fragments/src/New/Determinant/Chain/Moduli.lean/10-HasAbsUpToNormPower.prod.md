@@ -48,7 +48,7 @@ content_hash: 66c6520e5659
 ## 1 · `HasAbsUpToNormPower.prod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cf153857f990 noted=cf153857f990 -->

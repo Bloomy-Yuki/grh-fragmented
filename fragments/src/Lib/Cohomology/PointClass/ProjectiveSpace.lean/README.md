@@ -36,7 +36,7 @@
 | 24 | [`New.Variety.injective_H_map_of_comp_eq_nsmul`](24-New.Variety.injective_H_map_of_comp_eq_nsmul.md) | lemma | 555–574 | — | — | ⬜ | *not described yet* |
 | 25 | [`New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_injective`](25-New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_inj.md) | lemma | 577–663 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [NoetherNormalization.lean](../NoetherNormalization.lean/README.md) · [PeriodCoefficients.lean](../../../PadicComparison/Primitive/PeriodCoefficients.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/PointClass/NoetherNormalization.lean`](../NoetherNormalization.lean/README.md) · [`src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/README.md)
 
-**Used by files:** [ProjectiveNonvanishing.lean](../ProjectiveNonvanishing.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`](../ProjectiveNonvanishing.lean/README.md)
 <!-- /frag:index -->

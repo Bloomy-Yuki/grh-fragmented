@@ -50,11 +50,11 @@ content_hash: ac5bf9a6953d
 - [`heckeFun_basicDoubleCoset_inv`](30-heckeFun_basicDoubleCoset_inv.md#frag-4314881c)
 
 **Used by:**
-- [`GaloisRep.exists_padicModel_hecke_contraction`](../../../GaloisRep/WeightCongruence.lean/15-GaloisRep.exists_padicModel_hecke_contraction.md#frag-06d3f4d9) · `src/Lib/GaloisRep/WeightCongruence.lean`
-- [`heckeGL_zero`](34-heckeGL_zero.md#frag-1eec708e)
 - [`New.HasHeckePolyAt.coeff_pred_mem`](../../../GaloisRep/Main/SplitCase.lean/04-New.HasHeckePolyAt.coeff_pred_mem.md#frag-d710fb24) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`heckePolyOp_eq_sum`](../HeckeTransfer.lean/06-heckePolyOp_eq_sum.md#frag-f10f032a) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`GaloisRep.exists_padicModel_hecke_contraction`](../../../GaloisRep/WeightCongruence.lean/15-GaloisRep.exists_padicModel_hecke_contraction.md#frag-06d3f4d9) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [`asAlgebraHom_heckeSum`](../../../Shimura/HeckeTower/Model.lean/21-asAlgebraHom_heckeSum.md#frag-ff240b80) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`heckeGL_zero`](34-heckeGL_zero.md#frag-1eec708e)
+- [`heckePolyOp_eq_sum`](../HeckeTransfer.lean/06-heckePolyOp_eq_sum.md#frag-f10f032a) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 <!-- /frag:links -->
 
 <a id="frag-37b30192"></a>

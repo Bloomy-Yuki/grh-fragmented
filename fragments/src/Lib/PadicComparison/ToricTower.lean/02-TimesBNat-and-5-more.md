@@ -46,21 +46,21 @@ content_hash: 7e8549fd891d
 - [`freeAbMap`](../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`TimesBNat.wangSub`, `TimesBNat.wangPow`](07-TimesBNat.wangSub-and-1-more.md#frag-2aa1d1ba)
 - [`IsClosedClass.of_prod_nat`](../Crystalline/ComparisonMap.lean/22-IsClosedClass.of_prod_nat.md#frag-2b5dcbf0) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`IsLine.of_acyclic`](12-IsLine.of_acyclic.md#frag-77b9e596)
-- [`TimesBNat.shiftEnd_naturality`](05-TimesBNat.shiftEnd_naturality.md#frag-a24da9b8)
 - [`Comparison.IsBijective.isBijectiveOn_of_compatibleRoots`](../Crystalline/ComparisonMap.lean/23-Comparison.IsBijective.isBijectiveOn_of_compatibleRoots.md#frag-ba8a763c) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`TimesBNat.wangComplex`](09-TimesBNat.wangComplex.md#frag-c17b5016)
-- [`compatibleRoots`](14-compatibleRoots.md#frag-f075e1cc)
+- [`TimesBNat.shiftEnd_naturality`](05-TimesBNat.shiftEnd_naturality.md#frag-a24da9b8)
 - [`TimesBNat.shortExact_induced`](06-TimesBNat.shortExact_induced.md#frag-fcebdfce)
+- [`TimesBNat.wangSub`, `TimesBNat.wangPow`](07-TimesBNat.wangSub-and-1-more.md#frag-2aa1d1ba)
+- [`TimesBNat.wangComplex`](09-TimesBNat.wangComplex.md#frag-c17b5016)
+- [`IsLine.of_acyclic`](12-IsLine.of_acyclic.md#frag-cd592827)
+- [`compatibleRoots`](14-compatibleRoots.md#frag-f075e1cc)
 - [`compatibleRootsAreLines_padicTest`](../Crystalline/ComparisonMap.lean/24-compatibleRootsAreLines_padicTest.md#frag-0f4b2b77) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`compatibleRootsAt`, `CompatibleRootsAreLines`](16-compatibleRootsAt-and-2-more.md#frag-7ae0e6f7)
-- [`compatibleRoots.atOne`](15-compatibleRoots.atOne.md#frag-899531fc)
 - [`TimesBNat.isLine_fst`](03-TimesBNat.isLine_fst.md#frag-c49524e5)
-- [`PadicTest.isLine_compatibleRoots`](31-PadicTest.isLine_compatibleRoots.md#frag-014d5e1c)
-- [`compatibleRootsAreLines_crysTest`](../Crystalline/ComparisonMap.lean/21-compatibleRootsAreLines_crysTest.md#frag-7a83fcef) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`compatibleRoots.atOne`](15-compatibleRoots.atOne.md#frag-899531fc)
+- [`compatibleRootsAt`, `CompatibleRootsAreLines`](16-compatibleRootsAt-and-2-more.md#frag-7ae0e6f7)
 - [`lineEnvelope.point`](../Crystalline/ComparisonMap.lean/18-lineEnvelope.point.md#frag-7f146d80) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`compatibleRootsAreLines_crysTest`](../Crystalline/ComparisonMap.lean/21-compatibleRootsAreLines_crysTest.md#frag-7a83fcef) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`PadicTest.isLine_compatibleRoots`](31-PadicTest.isLine_compatibleRoots.md#frag-b0b81430)
 <!-- /frag:links -->
 
 <a id="frag-6f34d434"></a>

@@ -53,7 +53,7 @@ content_hash: 302d3d80b824
 ## 1 · `CharsAgree.hasCellRank_of_add_finrank_eq` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8c76490a5d9f noted=8c76490a5d9f -->

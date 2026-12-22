@@ -43,12 +43,12 @@ content_hash: 908f3221b4dd
 - [`multiplier_mul_of_isIsogeny`](32-multiplier_mul_of_isIsogeny.md#frag-47d3c223)
 
 **Used by:**
-- [`exists_rescale_eq_theta_pow_mul`](../../Integrality/IsogenyIntegrality.lean/02-exists_rescale_eq_theta_pow_mul.md#frag-0f0460a8) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
-- [`theta_eq_of_latticeModule_eq`](../../FiniteLattices.lean/09-theta_eq_of_latticeModule_eq.md#frag-1896cab2) · `src/Lib/CM/FiniteLattices.lean`
 - [`exists_conj_isogeny_sections`](../../ConjugateCurve.lean/09-exists_conj_isogeny_sections.md#frag-2b7a6d41) · `src/Lib/CM/ConjugateCurve.lean`
 - [`rescale_thetaQuotient_of_conj_isogeny`](../../ConjugateCurve.lean/18-rescale_thetaQuotient_of_conj_isogeny.md#frag-4bf3f49b) · `src/Lib/CM/ConjugateCurve.lean`
 - [`exists_forall_apply_mul_eq_pow_mul`](../../ConjugateCurve.lean/26-exists_forall_apply_mul_eq_pow_mul.md#frag-d0aec351) · `src/Lib/CM/ConjugateCurve.lean`
+- [`theta_eq_of_latticeModule_eq`](../../FiniteLattices.lean/09-theta_eq_of_latticeModule_eq.md#frag-1896cab2) · `src/Lib/CM/FiniteLattices.lean`
 - [`exists_rescale_sigma_sq_eq`](../../FormalGroup/InseparableDegree.lean/17-exists_rescale_sigma_sq_eq.md#frag-d7893eb6) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
+- [`exists_rescale_eq_theta_pow_mul`](../../Integrality/IsogenyIntegrality.lean/02-exists_rescale_eq_theta_pow_mul.md#frag-0f0460a8) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
 - [`exists_rescale_theta_eq_pow_mul_aeval`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/08-exists_rescale_theta_eq_pow_mul_aeval.md#frag-e5351c31) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 <!-- /frag:links -->
 

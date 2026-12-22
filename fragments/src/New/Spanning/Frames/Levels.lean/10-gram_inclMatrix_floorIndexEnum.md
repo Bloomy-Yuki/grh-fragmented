@@ -53,7 +53,7 @@ content_hash: d8473f373d0b
 ## 1 · `gram_inclMatrix_floorIndexEnum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=14f39511c932 noted=14f39511c932 -->

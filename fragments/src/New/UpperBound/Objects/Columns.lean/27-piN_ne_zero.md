@@ -49,7 +49,7 @@ content_hash: 01242711ddab
 ## 1 · `piN_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4cc9c3eeb52e noted=4cc9c3eeb52e -->

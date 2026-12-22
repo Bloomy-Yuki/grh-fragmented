@@ -50,7 +50,7 @@ content_hash: e0d327dfc777
 ## 1 · `Gauge.IsShell.inv_height_mul_height` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c5d22589903f noted=c5d22589903f -->

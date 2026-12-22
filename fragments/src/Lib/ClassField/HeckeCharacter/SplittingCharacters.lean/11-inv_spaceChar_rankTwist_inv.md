@@ -48,7 +48,7 @@ content_hash: 78da47d639ae
 ## 1 · `inv_spaceChar_rankTwist_inv` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5ab6ebfc4c1e noted=5ab6ebfc4c1e -->

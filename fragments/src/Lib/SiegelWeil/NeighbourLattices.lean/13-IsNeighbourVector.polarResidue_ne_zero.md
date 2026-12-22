@@ -50,7 +50,7 @@ content_hash: 2ec85fdf4ee0
 ## 1 · `IsNeighbourVector.polarResidue_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7149ff512dc8 noted=7149ff512dc8 -->

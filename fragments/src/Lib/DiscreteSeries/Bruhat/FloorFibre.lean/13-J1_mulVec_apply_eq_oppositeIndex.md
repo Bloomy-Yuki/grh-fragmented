@@ -43,15 +43,15 @@ content_hash: 83d66db48266
 - [`splitGram_mulVec_apply`](../FloorGroups.lean/26-splitGram_col-and-4-more.md#frag-648b51f8) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`leFibreMeasure_dualPoint`](18-leFibreMeasure_dualPoint.md#frag-5a184796)
 - [`leFibreMeasure_frameVector`](14-leFibreMeasure_frameVector.md#frag-dbd8ece9)
+- [`leFibreMeasure_dualPoint`](18-leFibreMeasure_dualPoint.md#frag-5a184796)
 <!-- /frag:links -->
 
 <a id="frag-89c7e50a"></a>
 ## 1 · `J₁_mulVec_apply_eq_oppositeIndex` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6a5848cae69d noted=6a5848cae69d -->

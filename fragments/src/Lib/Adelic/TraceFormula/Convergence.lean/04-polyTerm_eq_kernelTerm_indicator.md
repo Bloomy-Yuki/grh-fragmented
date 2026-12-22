@@ -43,8 +43,8 @@ content_hash: 81e23010022e
 - [`polyTerm`, `kernelTerm`](03-kernelTerm-and-2-more.md#frag-8be26b9c)
 
 **Used by:**
-- [`exists_tsum_enorm_irreducibleTerm_le`](19-exists_tsum_enorm_irreducibleTerm_le.md#frag-0b09145c)
 - [`summable_polyTerm`](17-summable_polyTerm.md#frag-0fec8cd7)
+- [`exists_tsum_enorm_irreducibleTerm_le`](19-exists_tsum_enorm_irreducibleTerm_le.md#frag-0b09145c)
 - [`exists_norm_tsum_polyTerm_le`](21-exists_norm_tsum_polyTerm_le.md#frag-61d53c08)
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 81e23010022e
 ## 1 · `polyTerm_eq_kernelTerm_indicator` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ce6312b1b19d noted=ce6312b1b19d -->

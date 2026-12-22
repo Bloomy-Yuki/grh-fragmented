@@ -40,7 +40,7 @@
 | 28 | [`liftsNeighbours_lastDoubleLift`](28-liftsNeighbours_lastDoubleLift.md) | lemma | 761–825 | — | — | ⬜ | *not described yet* |
 | 29 | [`matchesDenominators_lastDoubleLift`](29-matchesDenominators_lastDoubleLift.md) | lemma | 828–860 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [NeighbourVacuum.lean](../NeighbourVacuum.lean/README.md)
+**Uses files:** [`src/New/UpperBound/Seesaw/NeighbourVacuum.lean`](../NeighbourVacuum.lean/README.md)
 
-**Used by files:** [GoodDatum.lean](../GoodDatum.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Seesaw/GoodDatum.lean`](../GoodDatum.lean/README.md)
 <!-- /frag:index -->

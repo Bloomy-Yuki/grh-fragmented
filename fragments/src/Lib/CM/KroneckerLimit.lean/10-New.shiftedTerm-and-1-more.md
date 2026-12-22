@@ -39,15 +39,15 @@ content_hash: 50f49f01079c
 
 **Used by:**
 - [`New.continuous_uncurry_shiftedTerm`, `New.continuous_meanError`](11-New.continuous_uncurry_shiftedTerm-and-1-more.md#frag-14d9aa60)
-- [`New.hasSum_shiftedTerm`](15-New.hasSum_shiftedTerm.md#frag-1641ca59)
-- [`New.sub_one_mul_tsum_norm_mul_add_rpow`](21-New.sub_one_mul_tsum_norm_mul_add_rpow.md#frag-417f4ff1)
 - [`New.integral_shiftedTerm`](14-New.integral_shiftedTerm.md#frag-51d58180)
+- [`New.hasSum_shiftedTerm`](15-New.hasSum_shiftedTerm.md#frag-1641ca59)
 - [`New.tsum_meanError_row_one`](16-New.tsum_meanError_row_one.md#frag-8d08383e)
-- [`New.regularPart`](18-New.regularPart.md#frag-52a05ad5)
-- [`New.tsum_meanError_one`](17-New.tsum_meanError_one.md#frag-5420eb66)
+- [`New.sub_one_mul_tsum_norm_mul_add_rpow`](21-New.sub_one_mul_tsum_norm_mul_add_rpow.md#frag-417f4ff1)
+- [`New.tendstoUniformlyOn_sum_meanError`](12-New.tendstoUniformlyOn_sum_meanError.md#frag-fac81e14)
 - [`New.summable_meanError`, `New.continuousOn_tsum_meanError`](13-New.summable_meanError-and-1-more.md#frag-5b0c3a1e)
+- [`New.tsum_meanError_one`](17-New.tsum_meanError_one.md#frag-aa3669dd)
+- [`New.regularPart`](18-New.regularPart.md#frag-52a05ad5)
 - [`New.continuousWithinAt_regularPart`](19-New.continuousWithinAt_regularPart.md#frag-dabb0798)
-- [`New.tendstoUniformlyOn_sum_meanError`](12-New.tendstoUniformlyOn_sum_meanError.md#frag-e38dcffe)
 <!-- /frag:links -->
 
 <a id="frag-99aad517"></a>

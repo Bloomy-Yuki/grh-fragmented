@@ -47,9 +47,9 @@ content_hash: 5f63b7cfc40c
 - [`nodeLevel`](13-nodeLevel.md#frag-6f8103f8)
 
 **Used by:**
+- [`card_levelCosets_eq`](../GridFirstColumns.lean/29-card_levelCosets_eq.md#frag-7ce90a1e) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](../LastPath.lean/36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-25f1e4a0) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`isProportional_lastPathPeriod`](../LastPath.lean/37-isProportional_lastPathPeriod.md#frag-55abd114) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`card_levelCosets_eq`](../GridFirstColumns.lean/29-card_levelCosets_eq.md#frag-7ce90a1e) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-8b3af6b9"></a>

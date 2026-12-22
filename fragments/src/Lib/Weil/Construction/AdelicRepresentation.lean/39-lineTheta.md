@@ -43,16 +43,16 @@ content_hash: 161cb6098255
 - [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
+- [`exists_isThetaFunctional_signedSpace`](40-exists_isThetaFunctional_signedSpace.md#frag-fd8c7fd9)
 - [`theta_omega_rho_vacElem_eq_prod_lineTheta`](../CanonicalTheta.lean/06-theta_omega_rho_vacElem_eq_prod_lineTheta.md#frag-2c287c14) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
 - [`vacElem_apply_eq_prod_lineTheta`](../CanonicalTheta.lean/09-vacElem_apply_eq_prod_lineTheta.md#frag-463f6ead) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
-- [`exists_isThetaFunctional_signedSpace`](40-exists_isThetaFunctional_signedSpace.md#frag-c62b714d)
 <!-- /frag:links -->
 
 <a id="frag-d8377db7"></a>
 ## 1 · `lineTheta` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=17315524d246 noted=17315524d246 -->

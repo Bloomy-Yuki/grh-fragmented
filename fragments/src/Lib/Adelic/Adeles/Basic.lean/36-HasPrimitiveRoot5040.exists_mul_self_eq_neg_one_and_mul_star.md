@@ -42,20 +42,20 @@ content_hash: 260f67453fed
 - [`HasPrimitiveRoot5040.exists_add_star_eq_one_mul_star_eq_two`](35-HasPrimitiveRoot5040.exists_add_star_eq_one_mul_star_eq_two.md#frag-3ce795d4)
 
 **Used by:**
-- [`New.HasPrimitiveRoot5040.isSplit_of_two_mem`, `New.HasPrimitiveRoot5040.exists_sq_eq_q_of_inert`](../../../General/NumberTheory/FrobeniusOrbits.lean/07-New.HasPrimitiveRoot5040.isSplit_of_two_mem-and-1-more.md#frag-0ed85228) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
-- [`differentIdeal_eq_top`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/10-differentIdeal_eq_top.md#frag-23d62571) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
+- [`New.isAdelic_Ô`](../LocalFactors.lean/11-New.isAdelic_O.md#frag-fef96a51) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`exists_norm_uniformiser`](../../../GaloisRep/Main/QuadraticStep.lean/04-exists_norm_uniformiser.md#frag-54364c7a) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
-- [`exists_mem_classUnipotent_eq_one_add_smul`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/05-exists_mem_classUnipotent_eq_one_add_smul.md#frag-92f3a725) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`differentIdeal_eq_top`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/10-differentIdeal_eq_top.md#frag-23d62571) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
+- [`New.HasPrimitiveRoot5040.isSplit_of_two_mem`, `New.HasPrimitiveRoot5040.exists_sq_eq_q_of_inert`](../../../General/NumberTheory/FrobeniusOrbits.lean/07-New.HasPrimitiveRoot5040.isSplit_of_two_mem-and-1-more.md#frag-0ed85228) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
 - [`exists_star_eq_neg_and_im_pos`](../../../Shimura/IntegralModel/PELDataExistence.lean/04-exists_star_eq_neg_and_im_pos.md#frag-a1a7efa0) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
 - [`eq_one_of_gauss_sum_of_inert`](../../../Weil/Construction/FiniteCocycle.lean/13-eq_one_of_gauss_sum_of_inert.md#frag-d31f722a) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
-- [`New.isAdelic_Ô`](../LocalFactors.lean/11-New.isAdelic_O.md#frag-fef96a51) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`exists_mem_classUnipotent_eq_one_add_smul`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/05-exists_mem_classUnipotent_eq_one_add_smul.md#frag-92f3a725) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-812be00c"></a>
 ## 1 · `HasPrimitiveRoot5040.exists_mul_self_eq_neg_one_and_mul_star_eq_two` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52de251e48f6 noted=52de251e48f6 -->

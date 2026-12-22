@@ -43,9 +43,9 @@ content_hash: 627d61943c51
 - [`orbitPoint_eq_iff`](16-orbitPoint_eq_iff-and-1-more.md#frag-a86eef13)
 
 **Used by:**
+- [`cartan_decomposition`](../ComplexPlace.lean/10-cartan_decomposition.md#frag-4d1998d0) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`exists_factor_orbitPoint`](../FloorMeasures.lean/57-exists_factor_orbitPoint.md#frag-1eece287) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`mul_inv_mem_besselH_of_orbitPoint_eq`](../../../../New/Spanning/Frames/TopFloor.lean/03-mul_inv_mem_besselH_of_orbitPoint_eq.md#frag-4b08928e) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`cartan_decomposition`](../ComplexPlace.lean/10-cartan_decomposition.md#frag-4d1998d0) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 <!-- /frag:links -->
 
 <a id="frag-dbcd38ab"></a>

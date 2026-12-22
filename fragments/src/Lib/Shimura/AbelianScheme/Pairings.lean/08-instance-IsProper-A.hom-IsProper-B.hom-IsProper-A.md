@@ -44,7 +44,7 @@ content_hash: 683d25080f79
 ## 1 · `instance [IsProper A.hom] [IsProper B.hom] : IsProper (A ⊗…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d6ff0388f14a noted=d6ff0388f14a -->

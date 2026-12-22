@@ -41,21 +41,21 @@ content_hash: 96742834df9e
 - [`residue_eq_zero_iff_valuation_lt_one`](../../../LocalGL/Iwahori/ParahoricStructure.lean/05-residue_eq_zero_iff_valuation_lt_one-and-1-more.md#frag-07e103bd) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 
 **Used by:**
-- [`residue_eq_zero_iff_v_ne_one`](../../../SiegelWeil/NeighbourLattices.lean/08-v_add_mul_le-and-4-more.md#frag-041ebccd) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
-- [`partialHecke_hyperplane_count_of_invariant`](../../../LocalGL/Iwahori/HeckeDegrees.lean/24-partialHecke_hyperplane_count_of_invariant.md#frag-05e4f247) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`Rows.liftFn_eq_residueDatum`](../../../General/Algebra/LevelModulus.lean/10-Rows.liftFn_eq_residueDatum.md#frag-08676887) · `src/Lib/General/Algebra/LevelModulus.lean`
-- [`residueDatum_of_eq_map`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/50-residueDatum_of_eq_map.md#frag-3de84353) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`eq_residueUnit`](../../../../New/Congruences/FirstOrder/OnePrime.lean/30-eq_residueUnit-and-4-more.md#frag-4ca6fd68) · `src/New/Congruences/FirstOrder/OnePrime.lean`
-- [`HasSimpleZero.charpoly_ne_pow`](../../../Adelic/TraceFormula/TestFunction.lean/19-HasSimpleZero.charpoly_ne_pow.md#frag-66b420ce) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`coe_reduceGL`, `reduceGL_apply_eq_zero_iff`](../../../Adelic/TraceFormula/LineStabiliser.lean/12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-6c348bf5) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`translatedBlockFn_eq_one_of_hasIntegralBlockRatio`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/59-translatedBlockFn_eq_one_of_hasIntegralBlockRatio.md#frag-99b3dc95) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`keepsLineMod_lineElement`](../../../Adelic/TraceFormula/LineStabiliser.lean/41-keepsLineMod_lineElement.md#frag-9a1b0405) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`exists_isAnnihilatingRow_of_max`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/19-exists_isAnnihilatingRow_of_max.md#frag-a5032929) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`exists_residueKer_eq_and_inv_mul_mem_localIntGL`](18-exists_residueKer_eq_and_inv_mul_mem_localIntGL.md#frag-bf748c03)
+- [`HasSimpleZero.charpoly_ne_pow`](../../../Adelic/TraceFormula/TestFunction.lean/19-HasSimpleZero.charpoly_ne_pow.md#frag-66b420ce) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
+- [`Rows.liftFn_eq_residueDatum`](../../../General/Algebra/LevelModulus.lean/10-Rows.liftFn_eq_residueDatum.md#frag-08676887) · `src/Lib/General/Algebra/LevelModulus.lean`
+- [`partialHecke_hyperplane_count_of_invariant`](../../../LocalGL/Iwahori/HeckeDegrees.lean/24-partialHecke_hyperplane_count_of_invariant.md#frag-05e4f247) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`polarResidue_eq_residue`](../../../SiegelWeil/NeighbourLattices.lean/06-uniformizer_mul_mem-and-1-more.md#frag-c9c79530) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
+- [`residue_eq_zero_iff_v_ne_one`](../../../SiegelWeil/NeighbourLattices.lean/08-v_add_mul_le-and-4-more.md#frag-041ebccd) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
 - [`map_residueOrZero_mul`](10-map_residueOrZero_mul.md#frag-e28ded81)
-- [`polarResidue_eq_zero_iff`](../../../SiegelWeil/NeighbourLattices.lean/07-polarResidue_eq_zero_iff.md#frag-96157783) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
+- [`exists_residueKer_eq_and_inv_mul_mem_localIntGL`](18-exists_residueKer_eq_and_inv_mul_mem_localIntGL.md#frag-bf748c03)
+- [`eq_residueUnit`](../../../../New/Congruences/FirstOrder/OnePrime.lean/30-eq_residueUnit-and-4-more.md#frag-4ca6fd68) · `src/New/Congruences/FirstOrder/OnePrime.lean`
+- [`exists_isAnnihilatingRow_of_max`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/19-exists_isAnnihilatingRow_of_max.md#frag-a5032929) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`residueDatum_of_eq_map`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/50-residueDatum_of_eq_map.md#frag-3de84353) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`translatedBlockFn_eq_one_of_hasIntegralBlockRatio`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/59-translatedBlockFn_eq_one_of_hasIntegralBlockRatio.md#frag-99b3dc95) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`keepsLineMod_of_mem_doubleCoset`](../../../Adelic/TraceFormula/LineStabiliser.lean/42-keepsLineMod_of_mem_doubleCoset.md#frag-9d1f3426) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`polarResidue_eq_zero_iff`](../../../SiegelWeil/NeighbourLattices.lean/07-polarResidue_eq_zero_iff.md#frag-96157783) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
 - [`v_mul_inv_le_one_iff`](16-v_mul_inv_le_one_iff.md#frag-f1bb862f)
 <!-- /frag:links -->
 

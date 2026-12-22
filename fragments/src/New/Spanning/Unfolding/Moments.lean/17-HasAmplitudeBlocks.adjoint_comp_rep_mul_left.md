@@ -54,7 +54,7 @@ content_hash: d423d60f7aba
 ## 1 · `HasAmplitudeBlocks.adjoint_comp_rep_mul_left` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9321eb7fecf2 noted=9321eb7fecf2 -->

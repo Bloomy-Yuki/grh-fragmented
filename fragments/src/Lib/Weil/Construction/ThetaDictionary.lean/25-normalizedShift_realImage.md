@@ -52,7 +52,7 @@ content_hash: 7960e1ea2934
 ## 1 · `normalizedShift_realImage` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d60046147580 noted=d60046147580 -->

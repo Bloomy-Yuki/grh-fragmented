@@ -39,9 +39,9 @@ content_hash: cd556ed95e99
 - [`idealZeta`](09-idealZeta.md#frag-286c357b)
 
 **Used by:**
+- [`lintegral_gauss_sum_le_idealZeta`](18-lintegral_gauss_sum_le_idealZeta.md#frag-ed7217ef)
 - [`lintegral_contentIndex_pow_le`](../OneVector/FinitePlaceDensity.lean/15-lintegral_contentIndex_pow_le.md#frag-50bc9609) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`lintegral_enorm_classGaussSum_le_idealZeta`](../OneVector/SemilocalDensityBounds.lean/04-lintegral_enorm_classGaussSum_le_idealZeta.md#frag-bb9d19a2) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
-- [`lintegral_gauss_sum_le_idealZeta`](18-lintegral_gauss_sum_le_idealZeta.md#frag-ed7217ef)
 <!-- /frag:links -->
 
 <a id="frag-442158da"></a>

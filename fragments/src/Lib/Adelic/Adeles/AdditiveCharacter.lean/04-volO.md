@@ -38,40 +38,40 @@ content_hash: beb57afd95cc
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`two_pow_mul_pairCountScale_mul_le`](../../../../New/Spanning/RemainingTerms/OrbitSize.lean/11-two_pow_mul_pairCountScale_mul_le.md#frag-0b047f6c) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
-- [`sum_ratPoint_le_mul_add_integral_of_fourier_le`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/21-sum_ratPoint_le_mul_add_integral_of_fourier_le.md#frag-0f4e9736) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`exists_fundamental_domain_classLattice`](../../../General/NumberTheory/LatticeCovolumes.lean/22-exists_fundamental_domain_classLattice.md#frag-10326446) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
-- [`exists_fundamental_domain_freeLattice`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/27-exists_fundamental_domain_freeLattice.md#frag-160fd94c) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
-- [`map_evalPlaces_restrict_volume`](../SemilocalProducts.lean/12-map_evalPlaces_restrict_volume.md#frag-17feed8f) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
-- [`unipotentCovolume`, `siegelConst`](../../../../New/Spanning/Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`volÔ_ne_zero`](08-volume_LocInt-and-1-more.md#frag-2241789a)
+- [`instance : MeasureSpace (𝔸f E)`](09-instance-MeasureSpace-Af-E-and-1-more.md#frag-b688ca1d)
+- [`volume_Ô`](10-volume_O.md#frag-94d25858)
+- [`exists_hasFundDomain`](20-exists_hasFundDomain.md#frag-3b681cc6)
+- [`map_evalPlaces_restrict_volume`](../SemilocalProducts.lean/12-map_evalPlaces_restrict_volume.md#frag-17feed8f) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
+- [`exists_fundamental_domain_classLattice`](../../../General/NumberTheory/LatticeCovolumes.lean/22-exists_fundamental_domain_classLattice.md#frag-10326446) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`gauss_sum_sq_le`](../../../SiegelWeil/Mass.lean/17-gauss_sum_sq_le.md#frag-27dc7a56) · `src/Lib/SiegelWeil/Mass.lean`
+- [`lintegral_gauss_sum_le_idealZeta`](../../../SiegelWeil/Mass.lean/18-lintegral_gauss_sum_le_idealZeta.md#frag-d76929e6) · `src/Lib/SiegelWeil/Mass.lean`
+- [`New.norm_sub_one_le_of_normDensity_eq`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/20-New.norm_sub_one_le_of_normDensity_eq.md#frag-8e8ec654) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`New.abs_log_mass_ratio_sub_le`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/21-New.abs_log_mass_ratio_sub_le.md#frag-8596a373) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`prod_poissonConst_eq`](../../../../New/Spanning/MainTerm/EnergyEstimate.lean/08-prod_poissonConst_eq.md#frag-6fe312ed) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
+- [`sieve_constant_le`](../../../../New/Spanning/MainTerm/EnergyEstimate.lean/10-sieve_constant_le.md#frag-90dafd23) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
+- [`sum_ratPoint_le_mul_add_integral_of_fourier_le`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/21-sum_ratPoint_le_mul_add_integral_of_fourier_le.md#frag-35a5813f) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`poissonConst`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/22-GlobalHead-and-6-more.md#frag-b018be9f) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`siegel_constant_eq`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/12-siegel_constant_eq.md#frag-70a1165d) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`IsFillingData.enorm_normDensity_le_mul_lintegral_normFiberMeasure`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/15-IsFillingData.enorm_normDensity_le_mul_lintegral_normFiberMe.md#frag-2263ed4c) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`IsFillingData.siegel_sum_le_lintegral_sphere`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/22-IsFillingData.siegel_sum_le_lintegral_sphere.md#frag-261cd823) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`gauss_sum_sq_le`](../../../SiegelWeil/Mass.lean/17-gauss_sum_sq_le.md#frag-27dc7a56) · `src/Lib/SiegelWeil/Mass.lean`
-- [`scaledSiegelConst_le`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/21-scaledSiegelConst_le.md#frag-30989a55) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`exists_hasFundDomain`](20-exists_hasFundDomain.md#frag-3b681cc6)
-- [`prod_frameMass_mul_openCellConst_eq`](../../../../New/Spanning/Unfolding/FrameMass.lean/20-prod_frameMass_mul_openCellConst_eq.md#frag-49f0aa4c) · `src/New/Spanning/Unfolding/FrameMass.lean`
+- [`two_pow_mul_pairCountScale_mul_le`](../../../../New/Spanning/RemainingTerms/OrbitSize.lean/11-two_pow_mul_pairCountScale_mul_le.md#frag-0b047f6c) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
 - [`pairingBoundConst_le`](../../../../New/Spanning/RemainingTerms/OrbitSize.lean/12-pairingBoundConst_le.md#frag-6a96c674) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
-- [`prod_poissonConst_eq`](../../../../New/Spanning/MainTerm/EnergyEstimate.lean/08-prod_poissonConst_eq.md#frag-6fe312ed) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
-- [`siegel_constant_eq`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/12-siegel_constant_eq.md#frag-70a1165d) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`unipotentCovolume_pos`](../../../../New/Spanning/Unfolding/Setup.lean/32-unipotentCovolume_pos.md#frag-72380e27) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`unipotentCovolume_eq_prod`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/18-unipotentCovolume_eq_prod.md#frag-7c1b3bdd) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
-- [`New.abs_log_mass_ratio_sub_le`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/21-New.abs_log_mass_ratio_sub_le.md#frag-8596a373) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`prod_norm_basisScale_sq_div_eq`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/17-prod_norm_basisScale_sq_div_eq.md#frag-8a58b239) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
-- [`New.norm_sub_one_le_of_normDensity_eq`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/20-New.norm_sub_one_le_of_normDensity_eq.md#frag-8e8ec654) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`sieve_constant_le`](../../../../New/Spanning/MainTerm/EnergyEstimate.lean/10-sieve_constant_le.md#frag-90dafd23) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
-- [`volume_Ô`](10-volume_O.md#frag-94d25858)
+- [`unipotentCovolume_eq_prod`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/18-unipotentCovolume_eq_prod.md#frag-7c1b3bdd) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`exists_fundamental_domain_freeLattice`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/27-exists_fundamental_domain_freeLattice.md#frag-160fd94c) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`scaledSiegelConst_le`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/21-scaledSiegelConst_le.md#frag-30989a55) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`prod_frameMass_mul_openCellConst_eq`](../../../../New/Spanning/Unfolding/FrameMass.lean/20-prod_frameMass_mul_openCellConst_eq.md#frag-49f0aa4c) · `src/New/Spanning/Unfolding/FrameMass.lean`
+- [`unipotentCovolume`, `siegelConst`](../../../../New/Spanning/Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsAdmissible`](../../../../New/Spanning/Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`poissonConst`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/22-GlobalHead-and-6-more.md#frag-b018be9f) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`instance : MeasureSpace (𝔸f E)`](09-instance-MeasureSpace-Af-E-and-1-more.md#frag-b688ca1d)
-- [`lintegral_gauss_sum_le_idealZeta`](../../../SiegelWeil/Mass.lean/18-lintegral_gauss_sum_le_idealZeta.md#frag-d76929e6) · `src/Lib/SiegelWeil/Mass.lean`
+- [`unipotentCovolume_pos`](../../../../New/Spanning/Unfolding/Setup.lean/32-unipotentCovolume_pos.md#frag-72380e27) · `src/New/Spanning/Unfolding/Setup.lean`
 <!-- /frag:links -->
 
 <a id="frag-a69b8f5b"></a>
 ## 1 · `volÔ` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1a3dabaa1ad7 noted=1a3dabaa1ad7 -->

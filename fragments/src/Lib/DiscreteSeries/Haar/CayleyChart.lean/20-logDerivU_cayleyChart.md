@@ -43,8 +43,8 @@ content_hash: 69492385e9fd
 - [`IsHermitianInvolution.det_ne_zero`](../../../General/LinearAlgebra/HermitianMatrices.lean/15-IsHermitianInvolution.det_ne_zero.md#frag-420a7f85) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`differentiableAtU_cayleyChart`](27-differentiableAtU_cayleyChart-and-2-more.md#frag-5cc49b4c)
 - [`cayleyChart_jacobian`](26-cayleyChart_jacobian.md#frag-8ba968df)
+- [`differentiableAtU_cayleyChart`](27-differentiableAtU_cayleyChart-and-2-more.md#frag-5cc49b4c)
 <!-- /frag:links -->
 
 <a id="frag-e25d1c15"></a>

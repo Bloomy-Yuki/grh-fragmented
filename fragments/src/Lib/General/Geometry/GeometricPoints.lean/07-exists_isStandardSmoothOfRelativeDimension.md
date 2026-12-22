@@ -46,7 +46,7 @@ content_hash: 86376ea5d413
 ## 1 · `exists_isStandardSmoothOfRelativeDimension` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2c0193ca1a08 noted=2c0193ca1a08 -->

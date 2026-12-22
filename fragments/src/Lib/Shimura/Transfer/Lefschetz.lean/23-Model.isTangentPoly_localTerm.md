@@ -60,7 +60,7 @@ content_hash: 13e5432cc3ba
 ## 1 · `Model.isTangentPoly_localTerm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7654c62b9124 noted=7654c62b9124 -->

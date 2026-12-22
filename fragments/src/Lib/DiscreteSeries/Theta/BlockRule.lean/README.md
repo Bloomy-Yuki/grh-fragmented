@@ -35,7 +35,7 @@
 | 23 | [`isBlockRule_iff_of_character`](23-isBlockRule_iff_of_character.md) | theorem | 448–465 | — | — | ⬜ | *not described yet* |
 | 24 | [`isBlockRule_iff_of_character_conj`](24-isBlockRule_iff_of_character_conj.md) | theorem | 468–492 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FockDualPair.lean](../FockDualPair.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Theta/FockDualPair.lean`](../FockDualPair.lean/README.md)
 
-**Used by files:** [Lift.lean](../../../Weil/Lift.lean/README.md) · [InsertBlock.lean](../../../../New/UpperBound/Objects/InsertBlock.lean/README.md)
+**Used by files:** [`src/Lib/Weil/Lift.lean`](../../../Weil/Lift.lean/README.md) · [`src/New/UpperBound/Objects/InsertBlock.lean`](../../../../New/UpperBound/Objects/InsertBlock.lean/README.md)
 <!-- /frag:index -->

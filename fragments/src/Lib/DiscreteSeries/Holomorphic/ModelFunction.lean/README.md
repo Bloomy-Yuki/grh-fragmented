@@ -36,7 +36,7 @@
 | 24 | [`dsCoeff_eq_holMinors_lowestKType`](24-dsCoeff_eq_holMinors_lowestKType.md) | theorem | 633–673 | — | — | ⬜ | *not described yet* |
 | 25 | [`dsCoeff_eq_holMinors`](25-dsCoeff_eq_holMinors.md) | theorem | 676–742 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SquareIntegrability.lean](../../FlenstedJensen/SquareIntegrability.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`](../../FlenstedJensen/SquareIntegrability.lean/README.md)
 
-**Used by files:** [Reproduction.lean](../../../SiegelWeil/Reproduction.lean/README.md) · [ThetaKernelEstimates.lean](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/Reproduction.lean`](../../../SiegelWeil/Reproduction.lean/README.md) · [`src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/README.md)
 <!-- /frag:index -->

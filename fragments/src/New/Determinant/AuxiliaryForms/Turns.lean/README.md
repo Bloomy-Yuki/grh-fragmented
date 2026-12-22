@@ -47,7 +47,7 @@
 | 35 | [`sum_formMap_eq_of_squareLaw`](35-sum_formMap_eq_of_squareLaw.md) | lemma | 964–1014 | — | — | ⬜ | *not described yet* |
 | 36 | [`exists_transfersPeriods_off_diagonal`](36-exists_transfersPeriods_off_diagonal.md) | lemma | 1017–1082 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PathData.lean](../PathData.lean/README.md) · [Moduli.lean](../../Chain/Moduli.lean/README.md) · [OneSquare.lean](../../Exchange/OneSquare.lean/README.md)
+**Uses files:** [`src/New/Determinant/AuxiliaryForms/PathData.lean`](../PathData.lean/README.md) · [`src/New/Determinant/Chain/Moduli.lean`](../../Chain/Moduli.lean/README.md) · [`src/New/Determinant/Exchange/OneSquare.lean`](../../Exchange/OneSquare.lean/README.md)
 
-**Used by files:** [DiagonalTurns.lean](../DiagonalTurns.lean/README.md)
+**Used by files:** [`src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`](../DiagonalTurns.lean/README.md)
 <!-- /frag:index -->

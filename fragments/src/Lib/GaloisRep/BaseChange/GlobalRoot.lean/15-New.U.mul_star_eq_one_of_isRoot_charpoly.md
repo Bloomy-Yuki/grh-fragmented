@@ -49,7 +49,7 @@ content_hash: 5119e6804dee
 ## 1 · `New.U.mul_star_eq_one_of_isRoot_charpoly` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7414ec6b3c05 noted=7414ec6b3c05 -->

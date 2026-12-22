@@ -48,8 +48,8 @@ content_hash: 52301123cf25
 - [`fockPairing_rowSubst`](../../../../Lib/GLn/SchurModule/Basic.lean/30-fockPairing_rowSubst.md#frag-02c78f90) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`aeval_smul_X_stackedDetProdCoords`](../LineCoordinates.lean/29-aeval_smul_X_stackedDetProdCoords.md#frag-1015497e) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`modKernelBilin_stackedDetProdCoords_equivariant`](../FirstFactors.lean/06-modKernelBilin_stackedDetProdCoords_equivariant.md#frag-670d964c) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`aeval_smul_X_stackedDetProdCoords`](../LineCoordinates.lean/29-aeval_smul_X_stackedDetProdCoords.md#frag-1015497e) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 <!-- /frag:links -->
 
 <a id="frag-4168e479"></a>

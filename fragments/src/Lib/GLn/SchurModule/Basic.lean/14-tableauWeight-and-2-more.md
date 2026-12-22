@@ -41,68 +41,68 @@ content_hash: 98ed1071d5f9
 - [`rowSubst`, `GL.nablaCombination`](07-hookNumber-and-7-more.md#frag-ab7e2941)
 
 **Used by:**
+- [`exists_kTypeChar_diagTorusK_eq_torusEval`](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/36-exists_kTypeChar_diagTorusK_eq_torusEval.md#frag-61ee51a5) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`schur_diagonal`](../SchurMatrix.lean/19-schur_one-and-1-more.md#frag-1237289c) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 - [`sum_tableauWeight`](../SchurMatrix.lean/31-sum_tableauWeight.md#frag-1f5c3ee7) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
-- [`mul_sumDegreeOf_le`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/06-mul_sumDegreeOf_le.md#frag-20bdaae7) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
+- [`sum_tableauWeight_le`](../SchurMatrix.lean/32-sum_tableauWeight_le.md#frag-56990b7b) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 - [`map_nablaBasis_eq_map_weylKernel_mul_weylEval`](../SchurMatrix.lean/40-map_nablaBasis_eq_map_weylKernel_mul_weylEval.md#frag-3f459113) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
-- [`sum_tableauWeight_le`](../SchurMatrix.lean/32-sum_tableauWeight_le.md#frag-4ce52efd) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
-- [`colengthDvd_integralFormsAt_diagPointN`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/09-colengthDvd_integralFormsAt_diagPointN.md#frag-5e2268a7) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`exists_kTypeChar_diagTorusK_eq_torusEval`](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/36-exists_kTypeChar_diagTorusK_eq_torusEval.md#frag-61ee51a5) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`norm_schur_diagonal_piecewise_inv_le`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/12-norm_schur_diagonal_piecewise_inv_le.md#frag-6c6ac17d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`mem_range_scalar_of_commute_schur`](../WeylKernel.lean/33-mem_range_scalar_of_commute_schur.md#frag-7c4d4566) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`norm_schur_diagonal_piecewise_inv_le`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/12-norm_schur_diagonal_piecewise_inv_le.md#frag-6c6ac17d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`sumDegreeOf`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/04-sumDegreeOf.md#frag-bdd81ced) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`exists_smul_rowSubst_extremalFilling`](../../Branching/NormBound.lean/15-exists_smul_rowSubst_extremalFilling.md#frag-00c49b1c) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`weylKernel_mul_weylKernel_eq_prod_minor`](../../Branching/NormBound.lean/11-weylKernel_mul_weylKernel_eq_prod_minor.md#frag-0d6dac39) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`exists_eval_detPowToPoly_eq_mul_branchKernel`](../../Branching/IntegralMap.lean/09-exists_eval_detPowToPoly_eq_mul_branchKernel.md#frag-0f14e891) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`weylKernel_eq_sum_fillingPoly`](../WeylKernel.lean/21-weylKernel_eq_sum_fillingPoly.md#frag-11a4e800) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
-- [`rowSubst_weylKernel_permArray`](../WeylKernel.lean/16-rowSubst_weylKernel_permArray.md#frag-122af0c5) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
-- [`toPoly_weylEval`](../WeylKernel.lean/18-toPoly_weylEval.md#frag-1abc9097) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
-- [`New.eval_weylKernel_single_eq_det`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/10-New.eval_weylKernel_single_eq_det.md#frag-1ad7b060) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`weylKernel_borelMul`](../WeylKernel.lean/12-weylKernel_borelMul.md#frag-1c05b0a9) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
-- [`fockPoly_highestVector`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/47-fockPoly_highestVector.md#frag-204cdcfb) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`New.exists_toPoly_single_eq`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/11-New.exists_toPoly_single_eq.md#frag-20905da0) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`weylKernel_permArray_eq_prod_minor`](../../Branching/NormBound.lean/05-weylKernel_permArray_eq_prod_minor.md#frag-31af7781) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`nablaBasis_eq_weylEval_smul_weylKernel_of_lt`](../SchurMatrix.lean/38-nablaBasis_eq_weylEval_smul_weylKernel_of_lt.md#frag-31ff8996) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
-- [`weylGram_mul_fockPairing`](../GramMatrix.lean/04-weylGram_mul_fockPairing.md#frag-4a95d0d6) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`weylEval_dotProduct_weylGram_mulVec_weylEval`](../../Branching/NormBound.lean/25-weylEval_dotProduct_weylGram_mulVec_weylEval.md#frag-4b4861f1) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`GL.eval_weylKernel_permArray`](../SchurMatrix.lean/37-GL.eval_weylKernel_permArray.md#frag-66978dcb) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
+- [`mul_sumDegreeOf_le`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/06-mul_sumDegreeOf_le.md#frag-20bdaae7) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
+- [`colengthDvd_integralFormsAt_diagPointN`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/09-colengthDvd_integralFormsAt_diagPointN.md#frag-5e2268a7) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
+- [`map_branchKernel`](../../Branching/IntegralMap.lean/05-map_branchKernel.md#frag-a4417bb5) · `src/Lib/GLn/Branching/IntegralMap.lean`
+- [`exists_eval_detPowToPoly_eq_mul_branchKernel`](../../Branching/IntegralMap.lean/09-exists_eval_detPowToPoly_eq_mul_branchKernel.md#frag-2135067a) · `src/Lib/GLn/Branching/IntegralMap.lean`
 - [`exists_int_branching_of_weylKernel`](../../Branching/IntegralMap.lean/10-exists_int_branching_of_weylKernel.md#frag-76433dec) · `src/Lib/GLn/Branching/IntegralMap.lean`
 - [`spansBranchingMaps_of_equivariant`](../../Branching/IntegralMap.lean/11-spansBranchingMaps_of_equivariant.md#frag-7b29b61e) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`toPoly_eq_rename_fockPoly`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/16-toPoly_eq_rename_fockPoly.md#frag-85448d94) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`sum_weylGram_smul_eq_weylKernel_of_exists`](15-sum_weylGram_smul_eq_weylKernel_of_exists.md#frag-86f63d6f)
-- [`New.HasWeightNormSqLe.one`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/04-New.HasWeightNormSqLe.one.md#frag-88b5a6a1) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`fockPairing_weylKernel_permArray_self`](../GramMatrix.lean/03-fockPairing_weylKernel_permArray_self.md#frag-8f6e3eaa) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`toPoly_schur`](../WeylKernel.lean/27-toPoly_schur.md#frag-9970db4d) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
-- [`weylKernel_mem_nablaFamily`](../SchurMatrix.lean/36-weylKernel_mem_nablaFamily.md#frag-a28df14c) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
-- [`map_branchKernel`](../../Branching/IntegralMap.lean/05-map_branchKernel.md#frag-a4417bb5) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`GL.weylGram_eq_submatrix`](../WeylKernel.lean/19-GL.weylGram_eq_submatrix.md#frag-a7e77b74) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
-- [`map_weylKernel`](../WeylKernel.lean/10-map_weylKernel-and-1-more.md#frag-af455dae) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
-- [`New.exists_smul_schurCoeffPoly_eq_jointHarmonic`](../../../Weil/CompactLift/DefiniteThetaLift.lean/04-New.exists_smul_schurCoeffPoly_eq_jointHarmonic.md#frag-b0d13fc8) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
-- [`comulMatrix_isometry`](../GramMatrix.lean/26-comulMatrix_isometry.md#frag-b5ce59a2) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`letterPoly_highestVector_mem_holomorphicData`](../../../SiegelWeil/Reproduction.lean/07-letterPoly_highestVector_mem_holomorphicData.md#frag-cbd13d92) · `src/Lib/SiegelWeil/Reproduction.lean`
-- [`weylKernel_symm`](../WeylKernel.lean/11-weylKernel_symm.md#frag-db438dcd) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 - [`branchVector`](../../Branching/NormBound.lean/03-branchVector.md#frag-ddb9060e) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`weylRep_coeff_eq_prod_weightMinors`](../SchurOrthogonality.lean/14-weylRep_coeff_eq_prod_weightMinors.md#frag-eba13165) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
+- [`weylKernel_permArray_eq_prod_minor`](../../Branching/NormBound.lean/05-weylKernel_permArray_eq_prod_minor.md#frag-da80fdf4) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`weylKernel_mul_weylKernel_eq_prod_minor`](../../Branching/NormBound.lean/11-weylKernel_mul_weylKernel_eq_prod_minor.md#frag-0d6dac39) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`exists_smul_rowSubst_extremalFilling`](../../Branching/NormBound.lean/15-exists_smul_rowSubst_extremalFilling.md#frag-00c49b1c) · `src/Lib/GLn/Branching/NormBound.lean`
 - [`exists_smul_weylKernel_mul_eq_toPoly`](../../Branching/NormBound.lean/16-exists_smul_weylKernel_mul_eq_toPoly.md#frag-f496b1e9) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`weylEval_dotProduct_weylGram_mulVec_weylEval`](../../Branching/NormBound.lean/25-weylEval_dotProduct_weylGram_mulVec_weylEval.md#frag-4b4861f1) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`sum_weylGram_smul_eq_weylKernel_of_exists`](15-sum_weylGram_smul_eq_weylKernel_of_exists.md#frag-f4e9597a)
+- [`fockPairing_weylKernel_permArray_self`](../GramMatrix.lean/03-fockPairing_weylKernel_permArray_self.md#frag-8f6e3eaa) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`weylGram_mul_fockPairing`](../GramMatrix.lean/04-weylGram_mul_fockPairing.md#frag-4a95d0d6) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`comulMatrix_isometry`](../GramMatrix.lean/26-comulMatrix_isometry.md#frag-b5ce59a2) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`weylKernel_mem_nablaFamily`](../SchurMatrix.lean/36-weylKernel_mem_nablaFamily.md#frag-a28df14c) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
+- [`GL.eval_weylKernel_permArray`](../SchurMatrix.lean/37-GL.eval_weylKernel_permArray.md#frag-66978dcb) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
+- [`nablaBasis_eq_weylEval_smul_weylKernel_of_lt`](../SchurMatrix.lean/38-nablaBasis_eq_weylEval_smul_weylKernel_of_lt.md#frag-3ea54309) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
+- [`weylRep_coeff_eq_prod_weightMinors`](../SchurOrthogonality.lean/14-weylRep_coeff_eq_prod_weightMinors.md#frag-eba13165) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
+- [`map_weylKernel`](../WeylKernel.lean/10-map_weylKernel-and-1-more.md#frag-af455dae) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`weylKernel_symm`](../WeylKernel.lean/11-weylKernel_symm.md#frag-db438dcd) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`weylKernel_borelMul`](../WeylKernel.lean/12-weylKernel_borelMul.md#frag-1c05b0a9) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`rowSubst_weylKernel_permArray`](../WeylKernel.lean/16-rowSubst_weylKernel_permArray.md#frag-eab75da0) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`toPoly_weylEval`](../WeylKernel.lean/18-toPoly_weylEval.md#frag-67fa7b97) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`GL.weylGram_eq_submatrix`](../WeylKernel.lean/19-GL.weylGram_eq_submatrix.md#frag-a7e77b74) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`weylKernel_eq_sum_fillingPoly`](../WeylKernel.lean/21-weylKernel_eq_sum_fillingPoly.md#frag-9f1bccfb) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 - [`fillingMatrix_transpose_mul_self`](../WeylKernel.lean/22-fillingMatrix_transpose_mul_self.md#frag-ff85d027) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
-- [`gramForm_conjWeylRep`](../SchurNorm.lean/13-gramForm_conjWeylRep.md#frag-064d2887) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
-- [`fockPairing_toPoly_nablaBasis_eq_mulVec`](../GramMatrix.lean/02-fockPairing_toPoly_nablaBasis_eq_mulVec.md#frag-103b1a6c) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`weylNormSq_cartanProduct`](../../Dual.lean/34-weylNormSq_cartanProduct.md#frag-37e39c62) · `src/Lib/GLn/Dual.lean`
+- [`toPoly_schur`](../WeylKernel.lean/27-toPoly_schur.md#frag-9970db4d) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`letterPoly_highestVector_mem_holomorphicData`](../../../SiegelWeil/Reproduction.lean/07-letterPoly_highestVector_mem_holomorphicData.md#frag-cbd13d92) · `src/Lib/SiegelWeil/Reproduction.lean`
+- [`New.exists_smul_schurCoeffPoly_eq_jointHarmonic`](../../../Weil/CompactLift/DefiniteThetaLift.lean/04-New.exists_smul_schurCoeffPoly_eq_jointHarmonic.md#frag-b0d13fc8) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
+- [`New.HasWeightNormSqLe.one`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/04-New.HasWeightNormSqLe.one.md#frag-88b5a6a1) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
+- [`New.eval_weylKernel_single_eq_det`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/10-New.eval_weylKernel_single_eq_det.md#frag-1ad7b060) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
+- [`New.exists_toPoly_single_eq`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/11-New.exists_toPoly_single_eq.md#frag-20905da0) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
+- [`toPoly_eq_rename_fockPoly`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/16-toPoly_eq_rename_fockPoly.md#frag-85448d94) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`fockPoly_highestVector`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/47-fockPoly_highestVector.md#frag-204cdcfb) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`map_inner_self_eq`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/36-map_inner_self_eq.md#frag-4a7d9f5b) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`toPoly_injective`](../WeylKernel.lean/28-toPoly_injective.md#frag-5778cdad) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
-- [`GL.exists_weylGram_mul_eq_hookNumber_dual_smul`](../../Dual.lean/17-GL.exists_weylGram_mul_eq_hookNumber_dual_smul.md#frag-5d9de551) · `src/Lib/GLn/Dual.lean`
-- [`exists_tightFrame`](../GramMatrix.lean/20-exists_tightFrame.md#frag-5fbab206) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`exists_isDualPairing_of_isHCParam`](../../Dual.lean/41-exists_isDualPairing_of_isHCParam.md#frag-66febdd1) · `src/Lib/GLn/Dual.lean`
-- [`weylGram_isSymm`](../WeylKernel.lean/23-weylGramOver_eq_transpose_mul-and-2-more.md#frag-70702407) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
-- [`GL.MixedCartanEmbedding`](../../Dual.lean/20-GL.MixedCartanEmbedding.md#frag-7966c756) · `src/Lib/GLn/Dual.lean`
-- [`comulMatrix_isometry_and_equivariant`](../GramMatrix.lean/28-comulMatrix_isometry_and_equivariant.md#frag-803f4f6b) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 - [`GL.IsDualIsometry`](../../Dual.lean/14-GL.IsDualIsometry.md#frag-82da9acc) · `src/Lib/GLn/Dual.lean`
-- [`weylNormSq`](../GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`GL.schur_conjTranspose_weylGram_schur`](../SchurNorm.lean/02-GL.schur_conjTranspose_weylGram_schur.md#frag-97549916) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
-- [`toPoly`, `weylGramOver`](16-weylGramOver-and-3-more.md#frag-a32a34a6)
-- [`_root_.New.weylNormSq_le_mul_of_toPoly_eq`](../GramMatrix.lean/30-_root_.New.weylNormSq_le_mul_of_toPoly_eq.md#frag-c5ecf3c0) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`exists_weylGram_mulVec_eq_hookNumber_smul`](../GramMatrix.lean/06-exists_weylGram_mulVec_eq_hookNumber_smul.md#frag-cd03b0df) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 - [`exists_dual_isometry`](../../Dual.lean/16-exists_dual_isometry.md#frag-fb0978f7) · `src/Lib/GLn/Dual.lean`
+- [`GL.exists_weylGram_mul_eq_hookNumber_dual_smul`](../../Dual.lean/17-GL.exists_weylGram_mul_eq_hookNumber_dual_smul.md#frag-5d9de551) · `src/Lib/GLn/Dual.lean`
+- [`GL.MixedCartanEmbedding`](../../Dual.lean/20-GL.MixedCartanEmbedding.md#frag-7966c756) · `src/Lib/GLn/Dual.lean`
+- [`weylNormSq_cartanProduct`](../../Dual.lean/34-weylNormSq_cartanProduct.md#frag-37e39c62) · `src/Lib/GLn/Dual.lean`
+- [`exists_isDualPairing_of_isHCParam`](../../Dual.lean/41-exists_isDualPairing_of_isHCParam.md#frag-66febdd1) · `src/Lib/GLn/Dual.lean`
+- [`weylGramOver`, `toPoly`](16-weylGramOver-and-3-more.md#frag-d5fe0dc8)
+- [`fockPairing_toPoly_nablaBasis_eq_mulVec`](../GramMatrix.lean/02-fockPairing_toPoly_nablaBasis_eq_mulVec.md#frag-103b1a6c) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`exists_weylGram_mulVec_eq_hookNumber_smul`](../GramMatrix.lean/06-exists_weylGram_mulVec_eq_hookNumber_smul.md#frag-cd03b0df) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`weylNormSq`](../GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`exists_tightFrame`](../GramMatrix.lean/20-exists_tightFrame.md#frag-5fbab206) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`comulMatrix_isometry_and_equivariant`](../GramMatrix.lean/28-comulMatrix_isometry_and_equivariant.md#frag-803f4f6b) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`_root_.New.weylNormSq_le_mul_of_toPoly_eq`](../GramMatrix.lean/30-_root_.New.weylNormSq_le_mul_of_toPoly_eq.md#frag-c5ecf3c0) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`GL.schur_conjTranspose_weylGram_schur`](../SchurNorm.lean/02-GL.schur_conjTranspose_weylGram_schur.md#frag-97549916) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
+- [`gramForm_conjWeylRep`](../SchurNorm.lean/13-gramForm_conjWeylRep.md#frag-064d2887) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
+- [`weylGram_isSymm`](../WeylKernel.lean/23-weylGramOver_eq_transpose_mul-and-2-more.md#frag-70702407) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`toPoly_injective`](../WeylKernel.lean/28-toPoly_injective.md#frag-5778cdad) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 <!-- /frag:links -->
 
 <a id="frag-2eeaf8c2"></a>

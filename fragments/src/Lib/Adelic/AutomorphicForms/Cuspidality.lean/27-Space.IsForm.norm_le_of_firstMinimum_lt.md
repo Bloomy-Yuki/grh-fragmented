@@ -53,7 +53,7 @@ content_hash: a80f4dd6c37b
 ## 1 · `Space.IsForm.norm_le_of_firstMinimum_lt` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fc66232dd65e noted=fc66232dd65e -->

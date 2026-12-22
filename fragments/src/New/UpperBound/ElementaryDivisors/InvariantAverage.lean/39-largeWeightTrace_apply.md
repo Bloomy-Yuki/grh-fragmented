@@ -41,15 +41,15 @@ content_hash: 7721d3d0adcf
 - [`largeWeightRep`](35-largeWeightRep.md#frag-2a607303)
 
 **Used by:**
-- [`averagePart_monomial_eq_zero_of_lt`](47-averagePart_monomial_eq_zero_of_lt.md#frag-e54f9911)
 - [`averagePart_conjSubst`](42-averagePart_conjSubst.md#frag-e6cfa7a5)
+- [`averagePart_monomial_eq_zero_of_lt`](47-averagePart_monomial_eq_zero_of_lt.md#frag-e54f9911)
 <!-- /frag:links -->
 
 <a id="frag-2aa673f1"></a>
 ## 1 · `largeWeightTrace_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9d98762294dd noted=9d98762294dd -->

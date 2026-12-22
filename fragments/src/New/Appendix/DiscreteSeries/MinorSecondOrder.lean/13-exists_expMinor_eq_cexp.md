@@ -43,9 +43,9 @@ content_hash: 41f436cd9358
 - [`crossTrace_eq_trace_sub_trace`](11-crossTrace_eq_trace_sub_trace.md#frag-8d16c3cb)
 
 **Used by:**
-- [`expMinor_mul_mem_slitPlane`](16-expMinor_mul_mem_slitPlane.md#frag-05a4797e)
-- [`norm_logMinorRemainder_le_of_norm_le`](15-norm_logMinorRemainder_le_of_norm_le.md#frag-334393ff)
 - [`expMinor_eq_cexp_logMinorQuadratic_add_logMinorRemainder`](14-expMinor_eq_cexp_logMinorQuadratic_add_logMinorRemainder.md#frag-c86697f4)
+- [`norm_logMinorRemainder_le_of_norm_le`](15-norm_logMinorRemainder_le_of_norm_le.md#frag-334393ff)
+- [`expMinor_mul_mem_slitPlane`](16-expMinor_mul_mem_slitPlane.md#frag-05a4797e)
 <!-- /frag:links -->
 
 <a id="frag-58d0b4c6"></a>

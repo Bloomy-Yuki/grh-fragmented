@@ -46,7 +46,7 @@ content_hash: 417e1264020a
 ## 1 · `isOpenEmbedding_coe_generalLinearGroup` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9e316872eb70 noted=9e316872eb70 -->

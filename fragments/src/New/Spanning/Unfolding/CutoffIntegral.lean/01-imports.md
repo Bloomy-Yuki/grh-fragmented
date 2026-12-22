@@ -41,15 +41,15 @@ content_hash: d2f04515dbf7
 - [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/README.md)
+- [`src/New/Spanning/Unfolding/Packing.lean`](../Packing.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-abee9d1d"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=da53e165b432 noted=da53e165b432 -->
@@ -61,10 +61,7 @@ import New.Spanning.Unfolding.Packing
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-faf9def0"></a>

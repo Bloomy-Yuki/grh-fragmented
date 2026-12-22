@@ -39,9 +39,9 @@ content_hash: 46c4c2de6af3
 - [`norm_le_one_of_isIntegral`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/23-norm_le_one_of_isIntegral-and-1-more.md#frag-a8685b3e) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
-- [`mem_raises_neg_divisibilityBound`](../ValuationAtNonSplitPrimes.lean/03-mem_raises_neg_divisibilityBound.md#frag-34ad32ba) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`weylGauge_denomBound_smul_pointKernel_le_one`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/07-weylGauge_denomBound_smul_pointKernel_le_one.md#frag-4ef20dd9) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`schrodingerOpAt_directDatum_mem_raises`](../ValuationAtLevel.lean/05-schrodingerOpAt_directDatum_mem_raises.md#frag-ceb83925) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`mem_raises_neg_divisibilityBound`](../ValuationAtNonSplitPrimes.lean/03-mem_raises_neg_divisibilityBound.md#frag-34ad32ba) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`IsMarked.ω_ofSplitPlaces_mem_raises`](../ValuationAtNonSplitPrimes.lean/14-IsMarked.-_ofSplitPlaces_mem_raises.md#frag-f0c9b048) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 46c4c2de6af3
 ## 1 · `norm_star_piMBar_le_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d8d960a934d7 noted=d8d960a934d7 -->

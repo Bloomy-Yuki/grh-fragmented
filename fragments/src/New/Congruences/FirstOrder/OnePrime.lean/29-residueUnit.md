@@ -41,22 +41,22 @@ content_hash: b9b88a3ca6b0
 - [`residueOrZero`](../../../../Lib/Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 
 **Used by:**
-- [`mem_parahoricEigenspace_det`](../TiedTraces.lean/12-mem_parahoricEigenspace_det.md#frag-0f790e4e) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`firstEntry_reduceGL`, `eq_residueUnit`, `det_reduceGL`](30-eq_residueUnit-and-4-more.md#frag-224bbca2)
+- [`eq_residueUnit`, `firstEntry_reduceGL`, `det_reduceGL`](30-eq_residueUnit-and-4-more.md#frag-4ca6fd68)
+- [`LocalChoice`](../TiedTraces.lean/02-LocalChoice.md#frag-67c88107) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`nonempty_localChoice`](../TiedTraces.lean/03-nonempty_localChoice.md#frag-afea9f87) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`diamond`](../TiedTraces.lean/04-indLine-and-2-more.md#frag-a9ca8906) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`indDet_diamond`](../TiedTraces.lean/06-indDet_diamond.md#frag-a83cb5b0) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`mem_parahoricEigenspace_line`](../TiedTraces.lean/11-mem_parahoricEigenspace_line.md#frag-759e1a31) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`mem_parahoricEigenspace_det`](../TiedTraces.lean/12-mem_parahoricEigenspace_det.md#frag-e1fa5341) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`tameTrace_smul_eq_diamond_sub_one`](../TiedTraces.lean/24-tameTrace_smul_eq_diamond_sub_one.md#frag-24460afc) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`tameTrace_smul_eq_aevalHecke`](../TiedTraces.lean/26-tameTrace_smul_eq_aevalHecke.md#frag-2b70b8ad) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`LocalChoice`](../TiedTraces.lean/02-LocalChoice.md#frag-67c88107) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`mem_parahoricEigenspace_line`](../TiedTraces.lean/11-mem_parahoricEigenspace_line.md#frag-759e1a31) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`indDet_diamond`](../TiedTraces.lean/06-indDet_diamond.md#frag-a83cb5b0) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`diamond`](../TiedTraces.lean/04-indLine-and-2-more.md#frag-a9ca8906) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`nonempty_localChoice`](../TiedTraces.lean/03-nonempty_localChoice.md#frag-afea9f87) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 
 <a id="frag-2f4f4748"></a>
 ## 1 · `residueUnit` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4148729b576f noted=4148729b576f -->

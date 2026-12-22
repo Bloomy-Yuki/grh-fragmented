@@ -41,20 +41,20 @@ content_hash: 3d3bad0cb117
 - [`sqrt_weylNormSq_le_of_dual`](05-sqrt_weylNormSq_le_of_dual.md#frag-8d5d8c60)
 
 **Used by:**
-- [`weylNormSq_restrictedChain_le`](../../../../New/UpperBound/Size/ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-0677f356) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`normSqAt_glue_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/43-normSqAt_glue_le.md#frag-0acd3f44) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`normSqAt_goodProjTranslate_le`](../../../../New/UpperBound/Size/ArchimedeanSize.lean/19-normSqAt_goodProjTranslate_le.md#frag-2e1a30c1) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`normSqAt_comparisonOp_le`](../../../../New/OneLift/LiftVolumeHeight.lean/19-normSqAt_comparisonOp_le.md#frag-38a272d8) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`New.Data.CriticalPair.normSqAt_trivialLift_le`](../../../../New/OneLift/HeckeValues/AlgebraicPartSize.lean/03-New.Data.CriticalPair.normSqAt_trivialLift_le.md#frag-39e1071f) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`Rows.weylNormSq_deltaForm_le`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/15-Rows.weylNormSq_deltaForm_le.md#frag-5fdfb9fc) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`sqrt_weylNormSq_classSum_le`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/52-sqrt_weylNormSq_classSum_le.md#frag-6c1bc389) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`normSqAt_glue_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/43-normSqAt_glue_le.md#frag-0acd3f44) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`New.Data.CriticalPair.normSqAt_trivialLift_le`](../../../../New/OneLift/HeckeValues/AlgebraicPartSize.lean/03-New.Data.CriticalPair.normSqAt_trivialLift_le.md#frag-39e1071f) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`normSqAt_comparisonOp_le`](../../../../New/OneLift/LiftVolumeHeight.lean/19-normSqAt_comparisonOp_le.md#frag-38a272d8) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`weylNormSq_restrictedChain_le`](../../../../New/UpperBound/Size/ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-0677f356) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`normSqAt_goodProjTranslate_le`](../../../../New/UpperBound/Size/ArchimedeanSize.lean/19-normSqAt_goodProjTranslate_le.md#frag-2e1a30c1) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-7ce508c7"></a>
 ## 1 · `sqrt_weylNormSq_sum_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=005acb23fc09 noted=005acb23fc09 -->

@@ -43,21 +43,21 @@ content_hash: f61db3219142
 - [`levelSpace_ext_doubleCosets`](03-levelSpace_ext_doubleCosets.md#frag-7eda67fb)
 
 **Used by:**
+- [`freeLevelEquiv_apply`](20-freeLevelEquiv_apply.md#frag-a9d10e39)
+- [`freeLevelEquiv_symm_apply`](21-freeLevelEquiv_symm_apply.md#frag-9d83ca78)
+- [`finrank_levelSpace_smoothFormRep`](24-finrank_levelSpace_smoothFormRep.md#frag-cc3947fb)
+- [`New.GaloisRep.exists_eigenform_rank_one`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/03-New.GaloisRep.exists_eigenform_rank_one.md#frag-f687e888) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
+- [`sourceFormCoords`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/49-sourceFormCoords.md#frag-8fb198e8) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`sourceFormOfValues`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/33-sourceFormOfValues.md#frag-eba8d172) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 - [`sourceFormOfValues_apply_rep`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/34-sourceFormOfValues_apply_rep.md#frag-1795c095) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 - [`span_isShort_eq_top`](../../../../New/UpperBound/Size/ShortColumns.lean/12-span_isShort_eq_top.md#frag-7037d9ae) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`sourceFormCoords`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/49-sourceFormCoords.md#frag-8fb198e8) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`freeLevelEquiv_symm_apply`](21-freeLevelEquiv_symm_apply.md#frag-9d83ca78)
-- [`freeLevelEquiv_apply`](20-freeLevelEquiv_apply.md#frag-a9d10e39)
-- [`finrank_levelSpace_smoothFormRep`](24-finrank_levelSpace_smoothFormRep.md#frag-cc3947fb)
-- [`sourceFormOfValues`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/33-sourceFormOfValues.md#frag-eba8d172) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`New.GaloisRep.exists_eigenform_rank_one`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/03-New.GaloisRep.exists_eigenform_rank_one.md#frag-f687e888) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 <!-- /frag:links -->
 
 <a id="frag-88a998f3"></a>
 ## 1 · `freeLevelEquiv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2ecf8b062690 noted=2ecf8b062690 -->

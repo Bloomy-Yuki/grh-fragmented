@@ -47,7 +47,7 @@ content_hash: 86e7b17bcf86
 ## 1 · `trace_leviTensor` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=01a60427a952 noted=01a60427a952 -->

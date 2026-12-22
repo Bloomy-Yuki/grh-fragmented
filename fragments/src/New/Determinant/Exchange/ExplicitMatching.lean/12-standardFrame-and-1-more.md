@@ -40,10 +40,10 @@ content_hash: 9aa5f268529c
 - [`diagTorus`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`exists_mul_apply_eq_apply_matchedPoly`](18-exists_mul_apply_eq_apply_matchedPoly.md#frag-0b05af58)
-- [`exists_stackedDetProd_eq_sum_unitary`](17-exists_stackedDetProd_eq_sum_unitary.md#frag-78943e38)
-- [`exists_mul_eq_circle_mean`](15-exists_mul_eq_circle_mean.md#frag-c865c617)
 - [`stackedDet_standardFrame`](14-stackedDet_standardFrame.md#frag-f1443e0c)
+- [`exists_mul_eq_circle_mean`](15-exists_mul_eq_circle_mean.md#frag-de2fc676)
+- [`exists_stackedDetProd_eq_sum_unitary`](17-exists_stackedDetProd_eq_sum_unitary.md#frag-78943e38)
+- [`exists_mul_apply_eq_apply_matchedPoly`](18-exists_mul_apply_eq_apply_matchedPoly.md#frag-0b05af58)
 <!-- /frag:links -->
 
 <a id="frag-027f3809"></a>

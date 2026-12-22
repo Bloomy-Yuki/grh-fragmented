@@ -46,7 +46,7 @@ content_hash: 2bbc35d2cdc9
 ## 1 · `_root_.New.Floors.integral_prod_prod_prod_prod_symm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1131044b936f noted=1131044b936f -->

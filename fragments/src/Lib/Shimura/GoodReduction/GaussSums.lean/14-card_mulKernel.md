@@ -42,15 +42,15 @@ content_hash: d418d70c0641
 - [`action_injective`](05-action_injective.md#frag-28e556ce)
 
 **Used by:**
-- [`exists_theta_identity`](../MultiplicativeNorm.lean/16-exists_theta_identity.md#frag-4f7675a6) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`instance : Fintype (h.MulKernel a)`](15-instance-Fintype-h.MulKernel-a.md#frag-bc4a621e)
+- [`exists_theta_identity`](../MultiplicativeNorm.lean/16-exists_theta_identity.md#frag-4f7675a6) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 <!-- /frag:links -->
 
 <a id="frag-3f9aa9af"></a>
 ## 1 · `card_mulKernel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e339a9b18f53 noted=e339a9b18f53 -->

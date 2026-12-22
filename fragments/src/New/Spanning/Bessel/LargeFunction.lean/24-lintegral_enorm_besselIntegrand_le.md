@@ -49,16 +49,16 @@ content_hash: e75955819d2e
 - [`norm_dsCoeffInFrame_le`](22-norm_dsCoeffInFrame_le.md#frag-1715bf93)
 
 **Used by:**
+- [`integrable_besselIntegrand`](25-integrable_besselIntegrand.md#frag-88a7d226)
 - [`isBesselFunction_besselAverage`](27-isBesselFunction_besselAverage.md#frag-06122f0f)
 - [`convolve_besselAverage`](28-convolve_besselAverage.md#frag-3555bf22)
-- [`integrable_besselIntegrand`](25-integrable_besselIntegrand.md#frag-88a7d226)
 <!-- /frag:links -->
 
 <a id="frag-956bac54"></a>
 ## 1 · `lintegral_enorm_besselIntegrand_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6436859239fa noted=6436859239fa -->

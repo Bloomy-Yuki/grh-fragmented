@@ -45,7 +45,7 @@ content_hash: 05090a6a4dcc
 ## 1 · `eq_sum_pow_of_sub_pow_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=57864a47f573 noted=57864a47f573 -->

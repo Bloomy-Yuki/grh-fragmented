@@ -47,7 +47,7 @@ content_hash: 3d33e7624f15
 ## 1 · `diagonalAtPlaces_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=737be0d3bf6c noted=737be0d3bf6c -->

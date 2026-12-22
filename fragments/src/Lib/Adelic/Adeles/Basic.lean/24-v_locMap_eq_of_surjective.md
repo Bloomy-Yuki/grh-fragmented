@@ -42,20 +42,20 @@ content_hash: 39d8c43dd344
 - [`v_locMap_eq_of_isUnit_log`](23-v_locMap_eq_of_isUnit_log.md#frag-c711b560)
 
 **Used by:**
-- [`cocyclesSplit_comap_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/18-cocyclesSplit_comap_proIwahori.md#frag-316c1828) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`exists_dvd_dvd_mul_adeleMap_eq`](../../../GaloisRep/Hilbert90/UnitaryGroups.lean/15-exists_dvd_dvd_mul_adeleMap_eq.md#frag-36425175) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
-- [`isLocalMatching_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/21-isLocalMatching_proIwahori.md#frag-482253d0) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`v_conjLoc`](39-v_conjLoc.md#frag-5c5964a1)
-- [`valuation_galOfPlace`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/08-valuation_galOfPlace.md#frag-7dff9bd1) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`relIndex_norm_unit_pow`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/23-relIndex_norm_unit_pow.md#frag-8f48bdcc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`cocyclesSplit_comap_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/18-cocyclesSplit_comap_proIwahori.md#frag-316c1828) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`isMatchingPairAbove_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/20-isMatchingPairAbove_proIwahori.md#frag-bda5e7ef) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`isLocalMatching_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/21-isLocalMatching_proIwahori.md#frag-482253d0) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`exists_dvd_dvd_mul_adeleMap_eq`](../../../GaloisRep/Hilbert90/UnitaryGroups.lean/15-exists_dvd_dvd_mul_adeleMap_eq.md#frag-36425175) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
+- [`valuation_galOfPlace`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/08-valuation_galOfPlace.md#frag-7dff9bd1) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 <!-- /frag:links -->
 
 <a id="frag-372fe9f2"></a>
 ## 1 · `v_locMap_eq_of_surjective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fab699bbce93 noted=fab699bbce93 -->

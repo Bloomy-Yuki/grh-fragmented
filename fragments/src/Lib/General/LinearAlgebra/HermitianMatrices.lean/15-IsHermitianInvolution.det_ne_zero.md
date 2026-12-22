@@ -39,32 +39,32 @@ content_hash: 32e180512e11
 - [`IsHermitianInvolution`](14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3)
 
 **Used by:**
-- [`cayleyChart_cayleyChartInv`](../../../DiscreteSeries/Haar/CayleyChart.lean/23-cayleyChart_cayleyChartInv.md#frag-03593727) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
-- [`hasDerivAt_curve`](../../../DiscreteSeries/FlenstedJensen/RightDerivatives.lean/16-hasDerivAt_curve.md#frag-060c0a0d) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
-- [`rightDerivMatrix`](../../../DiscreteSeries/FlenstedJensen/RightDerivatives.lean/11-rightDerivMatrix.md#frag-06c1c098) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
-- [`RealPlace.exists_isTriangularBasis`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/27-RealPlace.exists_isTriangularBasis.md#frag-3bfd3d42) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
 - [`sign_mul_orbital_eq_integral_weightMinors_div`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/10-sign_mul_orbital_eq_integral_weightMinors_div.md#frag-48065dd3) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`cayleyChart_injOn`](../../../DiscreteSeries/Haar/CayleyChart.lean/22-cayleyChart_injOn.md#frag-582e736a) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
-- [`RealPlace.IsTriangularBasis`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/26-RealPlace.IsTriangularBasis.md#frag-5e012748) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
-- [`unitaryLiePart`](../../../DiscreteSeries/FlenstedJensen/RightDerivatives.lean/08-unitaryLiePart.md#frag-79c7d9ba) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
-- [`instance : (volume (α`](../../../DiscreteSeries/Haar/CayleyChart.lean/33-instance-volume.md#frag-7b474883) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
-- [`orbital_eq_char_sub_offOrbitIntegral`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/15-orbital_eq_char_sub_offOrbitIntegral.md#frag-90befe24) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`IsWittBump.eventually_bump_frameProjection_ne_zero`](../../../../New/Determinant/Exchange/RealVectors.lean/25-IsWittBump.eventually_bump_frameProjection_ne_zero.md#frag-97c6db33) · `src/New/Determinant/Exchange/RealVectors.lean`
-- [`exists_rowColExchangeIdentity_sum`](../../../../New/Determinant/Exchange/RealVectors.lean/27-exists_rowColExchangeIdentity_sum.md#frag-b36ba364) · `src/New/Determinant/Exchange/RealVectors.lean`
 - [`kTypeNormSq_mul_kTypeChar_eq_integral`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/12-kTypeNormSq_mul_kTypeChar_eq_integral.md#frag-b6313843) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`New.exists_polar`](../PolarDecomposition.lean/05-New.exists_polar.md#frag-b6626102) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
+- [`orbital_eq_char_sub_offOrbitIntegral`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/15-orbital_eq_char_sub_offOrbitIntegral.md#frag-90befe24) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
 - [`analyticAt_offOrbitIntegral`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/16-analyticAt_offOrbitIntegral.md#frag-c9797807) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
 - [`exists_entry_large_outside_orbit`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/18-exists_entry_large_outside_orbit.md#frag-cb2d86ac) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`unitaryLiePart`](../../../DiscreteSeries/FlenstedJensen/RightDerivatives.lean/08-unitaryLiePart.md#frag-79c7d9ba) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
+- [`rightDerivMatrix`](../../../DiscreteSeries/FlenstedJensen/RightDerivatives.lean/11-rightDerivMatrix.md#frag-06c1c098) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
+- [`hasDerivAt_curve`](../../../DiscreteSeries/FlenstedJensen/RightDerivatives.lean/16-hasDerivAt_curve.md#frag-060c0a0d) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 - [`logDerivU_cayleyChart`](../../../DiscreteSeries/Haar/CayleyChart.lean/20-logDerivU_cayleyChart.md#frag-e0befed4) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
-- [`RealPlace.IsNegativeBasis`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/22-RealPlace.IsNegativeBasis.md#frag-e0d8c634) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
+- [`cayleyChart_injOn`](../../../DiscreteSeries/Haar/CayleyChart.lean/22-cayleyChart_injOn.md#frag-582e736a) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
+- [`cayleyChart_cayleyChartInv`](../../../DiscreteSeries/Haar/CayleyChart.lean/23-cayleyChart_cayleyChartInv.md#frag-03593727) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
+- [`instance : (volume (α`](../../../DiscreteSeries/Haar/CayleyChart.lean/33-instance-volume.md#frag-7b474883) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 - [`U.norm_det`](18-IsHermitianInvolution.isUnit-and-2-more.md#frag-f2830fa7)
+- [`New.exists_polar`](../PolarDecomposition.lean/05-New.exists_polar.md#frag-b6626102) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
+- [`IsWittBump.eventually_bump_frameProjection_ne_zero`](../../../../New/Determinant/Exchange/RealVectors.lean/25-IsWittBump.eventually_bump_frameProjection_ne_zero.md#frag-97c6db33) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`exists_rowColExchangeIdentity_sum`](../../../../New/Determinant/Exchange/RealVectors.lean/27-exists_rowColExchangeIdentity_sum.md#frag-b36ba364) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`RealPlace.IsNegativeBasis`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/22-RealPlace.IsNegativeBasis.md#frag-e0d8c634) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
+- [`RealPlace.IsTriangularBasis`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/26-RealPlace.IsTriangularBasis.md#frag-5e012748) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
+- [`RealPlace.exists_isTriangularBasis`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/27-RealPlace.exists_isTriangularBasis.md#frag-3bfd3d42) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
 <!-- /frag:links -->
 
 <a id="frag-420a7f85"></a>
 ## 1 · `IsHermitianInvolution.det_ne_zero` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2c50f128535d noted=2c50f128535d -->

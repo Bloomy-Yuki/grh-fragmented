@@ -58,7 +58,7 @@ content_hash: adfe877e6120
 ## 1 · `partialMean_radicalCentre_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d813f727d087 noted=d813f727d087 -->

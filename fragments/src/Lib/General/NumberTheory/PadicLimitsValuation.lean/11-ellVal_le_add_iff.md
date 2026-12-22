@@ -41,8 +41,8 @@ content_hash: dc50c662bf90
 - [`ellVal`](../../../GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
-- [`Selmer.dvd_iff_ellVal_le`, `ellVal_le_iff`](12-ellVal_le_iff-and-1-more.md#frag-4b33ea00)
 - [`CoeffRing.dvd_iff_ellVal_le`](../CoefficientInclusion.lean/03-CoeffRing.coe_toIntQpBar-and-4-more.md#frag-b3db35e6) · `src/Lib/General/NumberTheory/CoefficientInclusion.lean`
+- [`ellVal_le_iff`, `Selmer.dvd_iff_ellVal_le`](12-ellVal_le_iff-and-1-more.md#frag-7c9d3c6e)
 <!-- /frag:links -->
 
 <a id="frag-b832dca5"></a>

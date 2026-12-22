@@ -40,18 +40,18 @@ content_hash: 84a3d8e566e0
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`besselBallVolume_ne_top`](../../../../New/Spanning/Bessel/LargeFunction.lean/20-besselBallVolume_ne_top-and-1-more.md#frag-6138554d) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`integral_decay_le`](20-integral_decay_le.md#frag-e71eb948)
 - [`lintegral_decay_le`](21-lintegral_decay_le.md#frag-b647d735)
 - [`IsLaplaceDatum.laplace_method`](../../../../New/Appendix/DiscreteSeries/Periods.lean/22-IsLaplaceDatum.laplace_method.md#frag-c4051a09) · `src/New/Appendix/DiscreteSeries/Periods.lean`
 - [`New.Exchange.norm_le_half_of_le_firstMinimum`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/16-New.Exchange.norm_le_half_of_le_firstMinimum.md#frag-e3d4950c) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`integral_decay_le`](20-integral_decay_le.md#frag-e71eb948)
+- [`besselBallVolume_ne_top`](../../../../New/Spanning/Bessel/LargeFunction.lean/20-besselBallVolume_ne_top-and-1-more.md#frag-6138554d) · `src/New/Spanning/Bessel/LargeFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-4a6bd180"></a>
 ## 1 · `measure_ball_ne_top_of_isProperMap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=96e96c50b704 noted=96e96c50b704 -->

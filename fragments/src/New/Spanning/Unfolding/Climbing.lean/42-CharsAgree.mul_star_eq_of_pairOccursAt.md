@@ -52,7 +52,7 @@ content_hash: 400b1bc6de00
 ## 1 · `CharsAgree.mul_star_eq_of_pairOccursAt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0b80f0b23b12 noted=0b80f0b23b12 -->

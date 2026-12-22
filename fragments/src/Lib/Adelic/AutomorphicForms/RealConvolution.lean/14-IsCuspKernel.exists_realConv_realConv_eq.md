@@ -51,7 +51,7 @@ content_hash: de41f2b6b1e7
 ## 1 · `IsCuspKernel.exists_realConv_realConv_eq` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5710213f7e66 noted=5710213f7e66 -->

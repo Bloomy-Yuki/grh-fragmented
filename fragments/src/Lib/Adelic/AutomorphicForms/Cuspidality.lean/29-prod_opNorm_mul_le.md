@@ -46,7 +46,7 @@ content_hash: 549e298fe31a
 ## 1 · `prod_opNorm_mul_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a8a4fde153ac noted=a8a4fde153ac -->

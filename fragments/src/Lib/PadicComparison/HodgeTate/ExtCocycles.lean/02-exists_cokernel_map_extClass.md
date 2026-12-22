@@ -46,7 +46,7 @@ content_hash: 51fdc4f0af5c
 ## 1 · `exists_cokernel_map_extClass` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9c9f71b72e15 noted=9c9f71b72e15 -->

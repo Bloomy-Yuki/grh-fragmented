@@ -49,7 +49,7 @@ content_hash: 8c403b096d64
 ## 1 · `squarePair_two_pow_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b6c1f6efe4e2 noted=b6c1f6efe4e2 -->

@@ -38,21 +38,21 @@ content_hash: 43726f2bcd42
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`norm_le`, `ne_zero`, `of_norm_le`](16-norm_le-and-2-more.md#frag-fa6cc565)
 - [`New.Rows.exists_isPeak`](17-New.Rows.exists_isPeak.md#frag-5d7b261b)
-- [`ne_zero`, `of_norm_le`, `norm_le`](16-norm_le-and-2-more.md#frag-5e364d27)
-- [`norm_apply_one_le_of_forall_isPeak`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/28-norm_apply_one_le_of_forall_isPeak.md#frag-89c4f475) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`New.Rows.IsPeak.le_firstMinimum`](23-New.Rows.IsPeak.le_firstMinimum.md#frag-bf0061fb)
-- [`exists_choiceFn_approx`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/20-exists_choiceFn_approx.md#frag-c690dd47) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`New.Rows.exists_isPeak_of_mem_rapidOfLevel`](18-New.Rows.exists_isPeak_of_mem_rapidOfLevel.md#frag-e09dee00)
+- [`New.Rows.IsPeak.le_firstMinimum`](23-New.Rows.IsPeak.le_firstMinimum.md#frag-bf0061fb)
 - [`exists_isPeak_carrierForm`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/12-exists_isPeak_carrierForm.md#frag-e9092a02) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`exists_choiceFn_approx`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/20-exists_choiceFn_approx.md#frag-c690dd47) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`eq_zero_of_integral_choiceFn_thetaKernelPairing`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/24-eq_zero_of_integral_choiceFn_thetaKernelPairing.md#frag-fbfa1b9f) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`norm_apply_one_le_of_forall_isPeak`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/28-norm_apply_one_le_of_forall_isPeak.md#frag-89c4f475) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-71892d1a"></a>
 ## 1 · `New.Rows.IsPeak` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=54f7a3d7ed48 noted=54f7a3d7ed48 -->

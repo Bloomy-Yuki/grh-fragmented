@@ -58,7 +58,7 @@ content_hash: 942e83d88ede
 ## 1 · `exists_kummer_chars` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=71dd1548b6fb noted=71dd1548b6fb -->

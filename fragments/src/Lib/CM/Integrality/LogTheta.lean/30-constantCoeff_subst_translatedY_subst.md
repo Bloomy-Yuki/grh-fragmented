@@ -42,8 +42,8 @@ content_hash: 08589b14d8d3
 - [`hasSubst_translatedY_subst`, `constantCoeff_translatedY_subst_linearSeries`](27-constantCoeff_translatedY_subst_linearSeries-and-1-more.md#frag-701178df)
 
 **Used by:**
-- [`exists_mul_eq_one_of_mem_multiSeriesRing`](32-exists_mul_eq_one_of_mem_multiSeriesRing.md#frag-5b722361)
 - [`norm_constantCoeff_le_of_mem_multiSeriesRing`](31-norm_constantCoeff_le_of_mem_multiSeriesRing.md#frag-8e8def87)
+- [`exists_mul_eq_one_of_mem_multiSeriesRing`](32-exists_mul_eq_one_of_mem_multiSeriesRing.md#frag-5b722361)
 <!-- /frag:links -->
 
 <a id="frag-2ea626c9"></a>

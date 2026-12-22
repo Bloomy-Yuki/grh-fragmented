@@ -48,7 +48,7 @@ content_hash: a24f22a989ba
 ## 1 · `instance : IsDomain BdRPlus` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b3ce7306d8ae noted=b3ce7306d8ae -->

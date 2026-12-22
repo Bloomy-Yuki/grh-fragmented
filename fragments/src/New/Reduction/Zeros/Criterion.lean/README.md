@@ -14,10 +14,10 @@ The proof uses Landau's lemma, so an upper bound is enough. The choice of a $d$ 
 
 | # | Fragment | Kind | Lines | Health | Risk | Reviewed | Summary |
 |---|---|---|---|---|---|---|---|
-| 1 | [Imports and module setup](01-imports.md) | imports | 2–31 | 9/10 | low | ⬜ | Header of the one-sided criterion: upper bounds x^(β−1) for prime remainders exclude zero… |
-| 2 | [`New.LFunction_ne_zero_of_primeRemainder_le`](02-New.LFunction_ne_zero_of_primeRemainder_le.md) | theorem | 34–95 | 8/10 | high | ⬜ | One-sided criterion: if R_{q₀}(x) ≤ x^(β−1) for large x and all primes d ≡ d₀ mod q₀, the… |
+| 1 | [Imports and module setup](01-imports.md) | imports | 2–31 | 9/10 | low | ⬜ | Header of the one-sided criterion: upper bounds x^(β−1) for prime remainders exclude zeros of L(s, ψ) with Re s > β. |
+| 2 | [`New.LFunction_ne_zero_of_primeRemainder_le`](02-New.LFunction_ne_zero_of_primeRemainder_le.md) | theorem | 34–95 | 8/10 | high | ⬜ | One-sided criterion: if R_{q₀}(x) ≤ x^(β−1) for large x and all primes d ≡ d₀ mod q₀, then L(ρ, ψ) ≠ 0 for Re ρ > β, ρ… |
 
-**Uses files:** [Landau.lean](../../../../Lib/Analytic/Landau.lean/README.md) · [QuadraticTwist.lean](../../../../Lib/Analytic/QuadraticTwist.lean/README.md) · [PrimeError.lean](../PrimeError.lean/README.md)
+**Uses files:** [`src/Lib/Analytic/Landau.lean`](../../../../Lib/Analytic/Landau.lean/README.md) · [`src/Lib/Analytic/QuadraticTwist.lean`](../../../../Lib/Analytic/QuadraticTwist.lean/README.md) · [`src/New/Reduction/Zeros/PrimeError.lean`](../PrimeError.lean/README.md)
 
-**Used by files:** [OneSidedBound.lean](../../OneSidedBound.lean/README.md)
+**Used by files:** [`src/New/Reduction/OneSidedBound.lean`](../../OneSidedBound.lean/README.md)
 <!-- /frag:index -->

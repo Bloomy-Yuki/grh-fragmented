@@ -50,13 +50,13 @@ content_hash: 473acdccfd7a
 - [`formAdjoint_apply`](28-formAdjoint_apply.md#frag-a194fdcf)
 
 **Used by:**
-- [`submatrix_inl_ratCoordMatrix_mul`](33-submatrix_inl_ratCoordMatrix_mul.md#frag-3b01da19)
 - [`isCocompact_ratBessel`](../BesselIntegral.lean/04-isCocompact_ratBessel.md#frag-4634a575) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`mem_unipotent_iff_besselProj_eq_one`](36-mem_unipotent_iff_besselProj_eq_one.md#frag-627b40ab)
+- [`hasDegreeGe_zero_of_mem_besselGroup`](30-hasDegreeGe_zero_of_mem_besselGroup.md#frag-f08cd2cb)
 - [`submatrix_inl_ratCoordMatrix_unitary`](32-submatrix_inl_ratCoordMatrix_unitary.md#frag-6439eb2a)
+- [`submatrix_inl_ratCoordMatrix_mul`](33-submatrix_inl_ratCoordMatrix_mul.md#frag-3b01da19)
+- [`mem_unipotent_iff_besselProj_eq_one`](36-mem_unipotent_iff_besselProj_eq_one.md#frag-627b40ab)
 - [`hasDegreeGe_zero_mul_stringMap_mul_sub`](52-hasDegreeGe_zero_mul_stringMap_mul_sub.md#frag-a4e0b7be)
 - [`exists_integral_eq_mul_inner_restrictToFormY`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-a798de57) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`hasDegreeGe_zero_of_mem_besselGroup`](30-hasDegreeGe_zero_of_mem_besselGroup.md#frag-f08cd2cb)
 <!-- /frag:links -->
 
 <a id="frag-9763ce49"></a>

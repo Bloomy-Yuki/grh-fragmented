@@ -41,15 +41,15 @@ content_hash: 0650bd86caf4
 - [`thetaChar_apply_pow`](11-thetaChar_apply_pow.md#frag-996b8b9a)
 
 **Used by:**
-- [`charName`](15-charName.md#frag-94f85ae1)
 - [`evalGL_labelChar_mul_det`](../LabelCharacters.lean/23-evalGL_labelChar_mul_det.md#frag-b23176d0) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`charName`](15-charName.md#frag-94f85ae1)
 <!-- /frag:links -->
 
 <a id="frag-7ab0a61c"></a>
 ## 1 · `thetaChar_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=26af42483e31 noted=26af42483e31 -->

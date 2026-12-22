@@ -47,7 +47,7 @@ content_hash: ca4f7b84d7e4
 ## 1 · `transport_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=84ba238e213b noted=84ba238e213b -->

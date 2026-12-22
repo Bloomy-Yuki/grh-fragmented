@@ -40,32 +40,32 @@ content_hash: 78dc1d529a7b
 - [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
-- [`continuous_vectorOfLastEntry`](04-continuous_vectorOfLastEntry.md#frag-041358c4)
-- [`orbitPoint_top_translateByClassReps_inv`](../../MainTerm/GlobalToLocal.lean/03-orbitPoint_top_translateByClassReps_inv.md#frag-244bec1a) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`vectorOfLastEntry_eq_mulVec`](../FiberMeasures.lean/10-vectorOfLastEntry_eq_mulVec.md#frag-bbd8313b) · `src/New/Spanning/Frames/FiberMeasures.lean`
 - [`IntegralPlace.ae_vectorOfLastEntry_mem_lastVectorQuadric`](../FiberMeasures.lean/15-IntegralPlace.ae_vectorOfLastEntry_mem_lastVectorQuadric.md#frag-247c7bfb) · `src/New/Spanning/Frames/FiberMeasures.lean`
-- [`IsFillingData.siegel_sum_le_lintegral_sphere`](../../MainTerm/SiegelTopBound.lean/22-IsFillingData.siegel_sum_le_lintegral_sphere.md#frag-261cd823) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](../../MainTerm/SiegelTopBound.lean/24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-34ad38cc) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`vectorOfLastEntry_evalPlaces`](../../MainTerm/GlobalToLocal.lean/17-vectorOfLastEntry_evalPlaces.md#frag-35470dd8) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`hasCompactSupport_testFunction`](../../MainTerm/SiegelTopBound.lean/13-hasCompactSupport_testFunction.md#frag-360590f1) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`HyperbolicBasis.integral_floorQuadricMeasure_top`](../FiberMeasures.lean/19-HyperbolicBasis.integral_floorQuadricMeasure_top.md#frag-41783ee9) · `src/New/Spanning/Frames/FiberMeasures.lean`
-- [`orbitPoint_toPlaces_translateByClassReps`](../../MainTerm/SiegelTopBound.lean/21-orbitPoint_toPlaces_translateByClassReps.md#frag-4c0880a5) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChart`](../FiberMeasures.lean/18-HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChar.md#frag-670a80b0) · `src/New/Spanning/Frames/FiberMeasures.lean`
-- [`IsFillingData.testFunction_mulVec`](../../MainTerm/SiegelTopBound.lean/14-IsFillingData.testFunction_mulVec.md#frag-734f1e39) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`continuous_lastEntryDensity`](../TopFloor.lean/24-continuous_lastEntryDensity.md#frag-7dccfdde) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`sum_lastEntryDensity_nonneg`](../TopFloor.lean/27-sum_lastEntryDensity_nonneg.md#frag-8dfdc29a) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`vectorOfLastEntry_eq_mulVec`](../FiberMeasures.lean/10-vectorOfLastEntry_eq_mulVec.md#frag-93cc6af4) · `src/New/Spanning/Frames/FiberMeasures.lean`
-- [`form_vectorOfLastEntry`](03-form_vectorOfLastEntry.md#frag-b0119ccd)
-- [`_root_.New.Floors.PlaceData.sum_lastEntryDensity_eq`](../TopFloor.lean/26-_root_.New.Floors.PlaceData.sum_lastEntryDensity_eq.md#frag-b8c43ce7) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`HyperbolicBasis.integral_floorQuadricMeasure_top`](../FiberMeasures.lean/19-HyperbolicBasis.integral_floorQuadricMeasure_top.md#frag-41783ee9) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`form_vectorOfLastEntry`](03-form_vectorOfLastEntry.md#frag-c8fa4f7f)
+- [`continuous_vectorOfLastEntry`](04-continuous_vectorOfLastEntry.md#frag-041358c4)
 - [`PlaceData.lastEntryDensity`](../TopFloor.lean/22-PlaceData.lastEntryDensity.md#frag-bda2aba2) · `src/New/Spanning/Frames/TopFloor.lean`
-- [`sum_lastEntryDensity_nonneg_and_eq_inv_mul_lintegral`](../TopFloor.lean/28-sum_lastEntryDensity_nonneg_and_eq_inv_mul_lintegral.md#frag-d19a9c55) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`integral_lastEntryDensity`](../TopFloor.lean/23-integral_lastEntryDensity.md#frag-de5e708e) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`continuous_lastEntryDensity`](../TopFloor.lean/24-continuous_lastEntryDensity.md#frag-7dccfdde) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`_root_.New.Floors.PlaceData.sum_lastEntryDensity_eq`](../TopFloor.lean/26-_root_.New.Floors.PlaceData.sum_lastEntryDensity_eq.md#frag-b8c43ce7) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`sum_lastEntryDensity_nonneg`](../TopFloor.lean/27-sum_lastEntryDensity_nonneg.md#frag-8dfdc29a) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`sum_lastEntryDensity_nonneg_and_eq_inv_mul_lintegral`](../TopFloor.lean/28-sum_lastEntryDensity_nonneg_and_eq_inv_mul_lintegral.md#frag-d375e4ba) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`orbitPoint_top_translateByClassReps_inv`](../../MainTerm/GlobalToLocal.lean/03-orbitPoint_top_translateByClassReps_inv.md#frag-244bec1a) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`vectorOfLastEntry_evalPlaces`](../../MainTerm/GlobalToLocal.lean/17-vectorOfLastEntry_evalPlaces.md#frag-35470dd8) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`hasCompactSupport_testFunction`](../../MainTerm/SiegelTopBound.lean/13-hasCompactSupport_testFunction.md#frag-4b81be22) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`IsFillingData.testFunction_mulVec`](../../MainTerm/SiegelTopBound.lean/14-IsFillingData.testFunction_mulVec.md#frag-9a1b3ded) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`orbitPoint_toPlaces_translateByClassReps`](../../MainTerm/SiegelTopBound.lean/21-orbitPoint_toPlaces_translateByClassReps.md#frag-4c0880a5) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`IsFillingData.siegel_sum_le_lintegral_sphere`](../../MainTerm/SiegelTopBound.lean/22-IsFillingData.siegel_sum_le_lintegral_sphere.md#frag-72582f46) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](../../MainTerm/SiegelTopBound.lean/24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-34ad38cc) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-968d4da7"></a>
 ## 1 · `vectorOfLastEntry` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d69046306bd noted=8d69046306bd -->

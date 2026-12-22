@@ -41,8 +41,8 @@ content_hash: 7a89a9b6436e
 - [`reductionGL`, `inclGL`](09-inclGL-and-2-more.md#frag-c55ebe90)
 
 **Used by:**
-- [`directDatum_mul_mul_of_mem_mirabolic`](33-directDatum_mul_mul_of_mem_mirabolic.md#frag-24da92d4)
 - [`directDatum_ne_zero_of_mem_mirabolic`](31-directDatum_ne_zero_of_mem_mirabolic.md#frag-370d992f)
+- [`directDatum_mul_mul_of_mem_mirabolic`](33-directDatum_mul_mul_of_mem_mirabolic.md#frag-24da92d4)
 - [`mirrorDatum_mul_mul_of_mem_mirabolic`](34-mirrorDatum_mul_mul_of_mem_mirabolic.md#frag-9addf44d)
 - [`mirabolic_fix_upOperator`](35-mirabolic_fix_upOperator.md#frag-d2119160)
 <!-- /frag:links -->
@@ -51,7 +51,7 @@ content_hash: 7a89a9b6436e
 ## 1 · `mem_mirabolic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=af1976134295 noted=af1976134295 -->

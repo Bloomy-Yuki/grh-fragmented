@@ -38,23 +38,23 @@ content_hash: 6ed141704dfe
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsSlice.isImage_zero`](28-IsSlice.isImage_zero.md#frag-2370dbc0)
-- [`eq_zero_of_coprime_factors`](../CoprimeFactors.lean/48-eq_zero_of_coprime_factors.md#frag-2726a9b5) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`IsSlice.isLocallyConstant_fibreIntegral_conj`](34-IsSlice.isLocallyConstant_fibreIntegral_conj.md#frag-4279ea2b)
-- [`IsSlice.conj_mem`](22-IsSlice.conj_mem.md#frag-6133d122)
-- [`IsSlice.fibreIntegral_conj_eq`](33-IsSlice.fibreIntegral_conj_eq.md#frag-7921a06b)
-- [`IsInvariantDistribution.eq_zero_of_isImage`](37-IsInvariantDistribution.eq_zero_of_isImage.md#frag-9cc100ed)
-- [`IsSlice.exists_isImage`](35-IsSlice.exists_isImage.md#frag-c325d0e0)
 - [`isSlice_blockLocus`](../CoprimeFactors.lean/38-isSlice_blockLocus.md#frag-da24987e) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`IsInvariantDistribution.exists_linearMap_eq_of_isImage`](36-IsInvariantDistribution.exists_linearMap_eq_of_isImage.md#frag-dc2627db)
+- [`eq_zero_of_coprime_factors`](../CoprimeFactors.lean/48-eq_zero_of_coprime_factors.md#frag-2726a9b5) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`IsSlice.conj_mem`](22-IsSlice.conj_mem.md#frag-6133d122)
+- [`IsSlice.isImage_zero`](28-IsSlice.isImage_zero.md#frag-2370dbc0)
 - [`IsInvariantDistribution.eq_of_isImage`](29-IsInvariantDistribution.eq_of_isImage.md#frag-eaf5b794)
+- [`IsSlice.fibreIntegral_conj_eq`](33-IsSlice.fibreIntegral_conj_eq.md#frag-7921a06b)
+- [`IsSlice.isLocallyConstant_fibreIntegral_conj`](34-IsSlice.isLocallyConstant_fibreIntegral_conj.md#frag-4279ea2b)
+- [`IsSlice.exists_isImage`](35-IsSlice.exists_isImage.md#frag-c325d0e0)
+- [`IsInvariantDistribution.exists_linearMap_eq_of_isImage`](36-IsInvariantDistribution.exists_linearMap_eq_of_isImage.md#frag-dc2627db)
+- [`IsInvariantDistribution.eq_zero_of_isImage`](37-IsInvariantDistribution.eq_zero_of_isImage.md#frag-9cc100ed)
 <!-- /frag:links -->
 
 <a id="frag-be20dd50"></a>
 ## 1 · `IsSlice` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=76a1016e3865 noted=76a1016e3865 -->

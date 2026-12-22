@@ -40,21 +40,21 @@ content_hash: 71105dfce782
 - [`tPeriodAmax`](08-tPeriodAmax.md#frag-3f72c4ce)
 
 **Used by:**
-- [`prime_tPeriod`](../../TateSen.lean/10-prime_tPeriod.md#frag-3013d8ae) · `src/Lib/PadicHodge/TateSen.lean`
-- [`tPeriod_def`](11-tPeriod_def.md#frag-51393192)
-- [`exists_isHodgeFrame`](../../Crystalline/HodgeTateJumps.lean/09-exists_isHodgeFrame.md#frag-5bcd8a08) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
-- [`tUnit`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-6c9d2943) · `src/Lib/PadicHodge/TateSen.lean`
-- [`BdRPlus.associated_xi_tPeriod`](17-BdRPlus.associated_xi_tPeriod.md#frag-bb1fbbc2)
 - [`exists_eq_hodgeMatrix`](../../Crystalline/HodgeTateJumps.lean/06-exists_eq_hodgeMatrix.md#frag-c80e92df) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
-- [`smul_tPeriod`](18-smul_tPeriod-and-1-more.md#frag-c9d72039)
+- [`exists_isHodgeFrame`](../../Crystalline/HodgeTateJumps.lean/09-exists_isHodgeFrame.md#frag-5bcd8a08) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`phiInvToBdR_frobE_zpow_mem_hodgeFil`](../../Kisin/KummerChartDeRham.lean/17-phiInvToBdR_frobE_zpow_mem_hodgeFil.md#frag-ce80b6b3) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`tPeriod_def`](11-tPeriod_def.md#frag-51393192)
+- [`BdRPlus.associated_xi_tPeriod`](17-BdRPlus.associated_xi_tPeriod.md#frag-bb1fbbc2)
+- [`smul_tPeriod`](18-smul_tPeriod-and-1-more.md#frag-c9d72039)
+- [`prime_tPeriod`](../../TateSen.lean/10-prime_tPeriod.md#frag-3013d8ae) · `src/Lib/PadicHodge/TateSen.lean`
+- [`tUnit`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-6c9d2943) · `src/Lib/PadicHodge/TateSen.lean`
 <!-- /frag:links -->
 
 <a id="frag-c6daac89"></a>
 ## 1 · `tPeriod` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=826c2be6b1ac noted=826c2be6b1ac -->

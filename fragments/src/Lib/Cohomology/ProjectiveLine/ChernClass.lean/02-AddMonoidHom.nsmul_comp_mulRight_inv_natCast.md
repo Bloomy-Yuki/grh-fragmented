@@ -39,15 +39,15 @@ content_hash: dd9964fe16f1
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`isCohomEquiv_tensorPoint_tateGen`](13-isCohomEquiv_tensorPoint_tateGen.md#frag-7081b851)
 - [`tateModule_apply_inv_mem_rootsOfUnity`](10-tateModule_apply_inv_mem_rootsOfUnity.md#frag-ffc3d97e)
+- [`isCohomEquiv_tensorPoint_tateGen`](13-isCohomEquiv_tensorPoint_tateGen.md#frag-7081b851)
 <!-- /frag:links -->
 
 <a id="frag-dc9e965a"></a>
 ## 1 · `AddMonoidHom.nsmul_comp_mulRight_inv_natCast` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=912a9207d93e noted=912a9207d93e -->

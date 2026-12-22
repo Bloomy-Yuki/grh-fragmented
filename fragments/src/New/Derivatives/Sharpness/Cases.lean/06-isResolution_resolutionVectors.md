@@ -45,8 +45,8 @@ content_hash: 11d7f8512c43
 - [`phi_resolutionVectors`, `piMBar_mul_conj`](05-piMBar_mul_conj-and-3-more.md#frag-a4a5216e)
 
 **Used by:**
-- [`exists_hasNormalForm_resolutionForms`](13-exists_hasNormalForm_resolutionForms.md#frag-4ecce95c)
 - [`leastValLE_six_zero_of_inert`](12-leastValLE_six_zero_of_inert.md#frag-81df9a9a)
+- [`exists_hasNormalForm_resolutionForms`](13-exists_hasNormalForm_resolutionForms.md#frag-4ecce95c)
 <!-- /frag:links -->
 
 <a id="frag-c17993e1"></a>

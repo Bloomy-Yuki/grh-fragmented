@@ -49,7 +49,7 @@ content_hash: 5f9cf49f8ab8
 ## 1 · `measurePreserving_half_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=593a0a244bc0 noted=593a0a244bc0 -->

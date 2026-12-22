@@ -51,7 +51,7 @@ content_hash: 6504bce738c2
 ## 1 · `exists_card_rootsOfValuation_mul_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=51fe0e405181 noted=51fe0e405181 -->

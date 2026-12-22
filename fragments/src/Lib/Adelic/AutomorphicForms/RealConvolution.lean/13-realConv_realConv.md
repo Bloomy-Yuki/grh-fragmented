@@ -43,9 +43,9 @@ content_hash: fa1927774367
 - [`IsBoundedMeasurable.comp`](../../../General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-b8d8f5cf) · `src/Lib/General/Measure/IdempotentKernel.lean`
 
 **Used by:**
-- [`Space.exists_form_eq_realConv`](19-Space.exists_form_eq_realConv.md#frag-26460687)
 - [`IsCuspKernel.exists_realConv_realConv_eq`](14-IsCuspKernel.exists_realConv_realConv_eq.md#frag-850886c0)
 - [`IsIdempotentKernel.realConv_translate_realConv`](15-IsIdempotentKernel.realConv_translate_realConv.md#frag-8a467628)
+- [`Space.exists_form_eq_realConv`](19-Space.exists_form_eq_realConv.md#frag-26460687)
 <!-- /frag:links -->
 
 <a id="frag-9c083654"></a>

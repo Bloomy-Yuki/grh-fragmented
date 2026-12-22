@@ -54,7 +54,7 @@ content_hash: 11c560d58733
 ## 1 · `invAvatar_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f55a2249bf71 noted=f55a2249bf71 -->

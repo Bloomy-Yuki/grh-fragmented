@@ -50,7 +50,7 @@ content_hash: 7073026a63a2
 ## 1 · `fillingComplement_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d2019bd5e014 noted=d2019bd5e014 -->

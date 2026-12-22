@@ -40,14 +40,14 @@ content_hash: 627da75f2b85
 
 **Used by:**
 - [`trace_star_mul_self_eq_norm_sq`](06-norm_trace_mul_le-and-6-more.md#frag-1a97f5e6)
-- [`norm_sq_add_re_trace_le`](../../../../New/Appendix/DiscreteSeries/Localization.lean/04-norm_sq_add_re_trace_le.md#frag-1ae13ce1) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`sum_norm_lie_coordProj_sq`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/06-sum_norm_lie_coordProj_sq.md#frag-e504291f) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
 - [`gapWeightedNormSq_neg_paramAddRho_le`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/12-gapWeightedNormSq_neg_paramAddRho_le.md#frag-3b60714e) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`norm_sq_add_re_trace_le`](../../../../New/Appendix/DiscreteSeries/Localization.lean/04-norm_sq_add_re_trace_le.md#frag-1ae13ce1) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`norm_sub_one_sq`](../../../../New/Appendix/DiscreteSeries/Localization.lean/05-norm_sub_one_sq.md#frag-99a5b4cc) · `src/New/Appendix/DiscreteSeries/Localization.lean`
 - [`norm_onBlock_le`](../../../../New/Appendix/DiscreteSeries/Localization.lean/10-norm_onBlock_le.md#frag-7812e93e) · `src/New/Appendix/DiscreteSeries/Localization.lean`
 - [`norm_sq_le_rows_add_columns_add_block`](../../../../New/Appendix/DiscreteSeries/Localization.lean/11-norm_sq_le_rows_add_columns_add_block.md#frag-8932937c) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`sum_norm_conj_coordProj_sub_le`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/14-sum_norm_conj_coordProj_sub_le.md#frag-8a24ebe0) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`norm_sub_one_sq`](../../../../New/Appendix/DiscreteSeries/Localization.lean/05-norm_sub_one_sq.md#frag-99a5b4cc) · `src/New/Appendix/DiscreteSeries/Localization.lean`
 - [`norm_apply_le`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/11-norm_apply_le-and-2-more.md#frag-9d8faf33) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`sum_norm_lie_coordProj_sq`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/06-sum_norm_lie_coordProj_sq.md#frag-e504291f) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`sum_norm_conj_coordProj_sub_le`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/14-sum_norm_conj_coordProj_sub_le.md#frag-8a24ebe0) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
 - [`norm_lie_coordProj_sq_of_mem_unitaryLie`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/22-norm_lie_coordProj_sq_of_mem_unitaryLie.md#frag-fdc78705) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 627da75f2b85
 ## 1 · `frobenius_norm_sq_eq_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e778990e890 noted=7e778990e890 -->

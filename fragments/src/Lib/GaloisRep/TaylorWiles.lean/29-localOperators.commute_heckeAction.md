@@ -58,7 +58,7 @@ content_hash: e7a330751c35
 ## 1 · `localOperators.commute_heckeAction` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=16f3bdacaa23 noted=16f3bdacaa23 -->

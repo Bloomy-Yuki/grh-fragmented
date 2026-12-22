@@ -40,27 +40,27 @@ content_hash: 6cb0d62d5ba7
 - [`skewOfReal`](../../../General/LinearAlgebra/HermitianMatrices.lean/16-skewOfReal.md#frag-01255770) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`cayleyChart_cayleyChartInv`](23-cayleyChart_cayleyChartInv.md#frag-03593727)
-- [`measurableSet_det_cayleyDenom_ne_zero`, `det_cayleyDenom_one_ne_zero`, `continuous_cayleyDenom`](19-volU_pos-and-4-more.md#frag-0815c5af)
-- [`cayleyChart_jacobian`](26-cayleyChart_jacobian.md#frag-325e2dfa)
-- [`Haar.lintegral_chart_rotate_le`](30-Haar.lintegral_chart_rotate_le.md#frag-40203937)
-- [`measurableEmbedding_cayleyChart`](24-measurableEmbedding_cayleyChart.md#frag-43708ecb)
-- [`ae_isUnit_add_one`](../GramPolar.lean/04-ae_isUnit_add_one.md#frag-44d4c467) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`abs_det_logDerivU_cayleyChart`, `differentiableAtU_cayleyChart`, `abs_det_skewCoords_comp_logDerivU_cayleyChart`](27-differentiableAtU_cayleyChart-and-2-more.md#frag-485f2bcc)
-- [`lintegral_eq_cayleyChart_mul`](../GramPolar.lean/16-lintegral_eq_cayleyChart_mul.md#frag-49ba7d07) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`cayleyChart_injOn`](22-cayleyChart_injOn.md#frag-582e736a)
-- [`lintegral_eq_cayleyChart`](25-lintegral_eq_cayleyChart.md#frag-6267755c)
 - [`lintegral_openOrbit_le`](../../FlenstedJensen/FlagDensities.lean/15-lintegral_openOrbit_le.md#frag-635e19c3) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`cayleyChart`](17-cayleyChart.md#frag-63dd9147)
-- [`haarU`, `cayleyDensity`](18-cayleyDensity-and-4-more.md#frag-6770b9d1)
-- [`instance : (volume (α`](33-instance-volume.md#frag-7b474883)
 - [`gram_two_smul_inv_cayleyDenom_sub_one`](16-gram_two_smul_inv_cayleyDenom_sub_one.md#frag-8f81c1a4)
-- [`preimage_gramCoords_ae_eq_image`](../GramPolar.lean/15-preimage_gramCoords_ae_eq_image.md#frag-926fcb35) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`abs_det_skewAddHerm_symm_comp`](../GramPolar.lean/10-abs_det_skewAddHerm_symm_comp.md#frag-9b866404) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`cayleyChart`](17-cayleyChart.md#frag-63dd9147)
+- [`cayleyDensity`, `haarU`](18-cayleyDensity-and-4-more.md#frag-94b20119)
+- [`det_cayleyDenom_one_ne_zero`, `continuous_cayleyDenom`, `measurableSet_det_cayleyDenom_ne_zero`](19-volU_pos-and-4-more.md#frag-a71347bb)
+- [`logDerivU_cayleyChart`](20-logDerivU_cayleyChart.md#frag-e25d1c15)
+- [`cayleyChart_injOn`](22-cayleyChart_injOn.md#frag-582e736a)
+- [`cayleyChart_cayleyChartInv`](23-cayleyChart_cayleyChartInv.md#frag-0fc3fb76)
+- [`measurableEmbedding_cayleyChart`](24-measurableEmbedding_cayleyChart.md#frag-43708ecb)
+- [`lintegral_eq_cayleyChart`](25-lintegral_eq_cayleyChart.md#frag-6267755c)
+- [`cayleyChart_jacobian`](26-cayleyChart_jacobian.md#frag-325e2dfa)
+- [`differentiableAtU_cayleyChart`, `abs_det_skewCoords_comp_logDerivU_cayleyChart`, `abs_det_logDerivU_cayleyChart`](27-differentiableAtU_cayleyChart-and-2-more.md#frag-5cc49b4c)
+- [`Haar.lintegral_chart_rotate_le`](30-Haar.lintegral_chart_rotate_le.md#frag-40203937)
 - [`lintegral_comp_le_haarU`](31-lintegral_comp_le_haarU.md#frag-a62c9828)
+- [`instance : (volume (α`](33-instance-volume.md#frag-7b474883)
+- [`ae_isUnit_add_one`](../GramPolar.lean/04-ae_isUnit_add_one.md#frag-44d4c467) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`abs_det_skewAddHerm_symm_comp`](../GramPolar.lean/10-abs_det_skewAddHerm_symm_comp.md#frag-9b866404) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`exists_hasFDerivAt_cayleyChart_mul`](../GramPolar.lean/11-exists_hasFDerivAt_cayleyChart_mul.md#frag-a9168003) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`injOn_cayleyChart_mul`](../GramPolar.lean/14-injOn_cayleyChart_mul.md#frag-abd542a1) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`logDerivU_cayleyChart`](20-logDerivU_cayleyChart.md#frag-e0befed4)
+- [`preimage_gramCoords_ae_eq_image`](../GramPolar.lean/15-preimage_gramCoords_ae_eq_image.md#frag-926fcb35) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`lintegral_eq_cayleyChart_mul`](../GramPolar.lean/16-lintegral_eq_cayleyChart_mul.md#frag-957311f3) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`lintegral_eq`](../GramPolar.lean/17-lintegral_eq.md#frag-f250f5d8) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 <!-- /frag:links -->
 
@@ -68,7 +68,7 @@ content_hash: 6cb0d62d5ba7
 ## 1 · `cayleyDenom` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c49410f22a4b noted=c49410f22a4b -->

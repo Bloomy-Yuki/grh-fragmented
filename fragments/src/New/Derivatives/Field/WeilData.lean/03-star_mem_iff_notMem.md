@@ -43,10 +43,10 @@ content_hash: 120b5731fc41
 - [`not_dvd_q₁_mul_d_of_modEq_one`](../PrimeDecomposition.lean/53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-1f3f6124) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 
 **Used by:**
-- [`isChosen_star_iff`](../../../UpperBound/Objects/LiftChains.lean/26-isChosen_star_iff-and-1-more.md#frag-0d8924e0) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`intValuation_eq_of_mul_star`](04-intValuation_eq_of_mul_star.md#frag-4e77e237)
 - [`nonempty_infinitePlace_equiv_finPlace`](06-nonempty_infinitePlace_equiv_finPlace.md#frag-826c0bb1)
 - [`star_mem_piNPlaces_iff`](../../../UpperBound/Objects/Columns.lean/29-mem_piNPlaces-and-1-more.md#frag-b7b32c5d) · `src/New/UpperBound/Objects/Columns.lean`
+- [`isChosen_star_iff`](../../../UpperBound/Objects/LiftChains.lean/26-isChosen_star_iff-and-1-more.md#frag-0d8924e0) · `src/New/UpperBound/Objects/LiftChains.lean`
 <!-- /frag:links -->
 
 <a id="frag-329b160d"></a>

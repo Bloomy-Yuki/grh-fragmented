@@ -47,15 +47,15 @@ content_hash: 2c97e0ffae95
 - [`levi`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
-- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md#frag-00d3f495)
 - [`New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal`](15-New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal.md#frag-a2dec1e8)
+- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md#frag-00d3f495)
 <!-- /frag:links -->
 
 <a id="frag-d4b6fe0a"></a>
 ## 1 · `New.Space.Splitting.VanishesAtSelfDual` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=993a3f7c6fef noted=993a3f7c6fef -->

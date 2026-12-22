@@ -43,15 +43,15 @@ content_hash: 67b95cf2d1b2
 - [`exists_isPullbackVia`](08-exists_isPullbackVia.md#frag-12eabcc8)
 
 **Used by:**
-- [`IsThetaStructure.pull_eq_of_picClass_eq`](22-IsThetaStructure.pull_eq_of_picClass_eq.md#frag-663f2a70)
 - [`exists_isTranslationLift_iff`](19-exists_isTranslationLift_iff.md#frag-e6c5d5e1)
+- [`IsThetaStructure.pull_eq_of_picClass_eq`](22-IsThetaStructure.pull_eq_of_picClass_eq.md#frag-663f2a70)
 <!-- /frag:links -->
 
 <a id="frag-9a36d89e"></a>
 ## 1 · `exists_isSectionLift` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1ddada1bd5d5 noted=1ddada1bd5d5 -->

@@ -39,21 +39,21 @@ content_hash: 67449870d2bb
 
 **Used by:**
 - [`apply_insert_eq_mul_eulerFactor`](../LValueSystems.lean/12-apply_insert_eq_mul_eulerFactor.md#frag-1f14d1cb) · `src/New/Congruences/Selmer/LValueSystems.lean`
-- [`groupRingEval_element_union`](18-groupRingEval_element_union.md#frag-2b6ecb5e)
-- [`ellVal_eulerFactor_le`](../StickelbergerLine.lean/08-ellVal_eulerFactor_le.md#frag-3666f02a) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
-- [`groupRingEval_element_eq_mul_prod_eulerFactor`](../StickelbergerLine.lean/21-groupRingEval_element_eq_mul_prod_eulerFactor.md#frag-5a3eeee3) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`ellVal_eulerFactor_le`](../StickelbergerLine.lean/08-ellVal_eulerFactor_le.md#frag-65b37fbc) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`exists_polynomial_eulerFactor`](../StickelbergerLine.lean/10-exists_polynomial_eulerFactor.md#frag-8a06914f) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`groupRingEval_element_eq_mul_prod_eulerFactor`](../StickelbergerLine.lean/21-groupRingEval_element_eq_mul_prod_eulerFactor.md#frag-93a82e1b) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`exists_congruence_lineChar_element`](../StickelbergerLine.lean/22-exists_congruence_lineChar_element.md#frag-fe8da2f5) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`ellVal_one_element_singleton_le`](../StickelbergerLine.lean/23-ellVal_one_element_singleton_le.md#frag-a18ddca3) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`eulerFactor_nil`, `eulerFactor_cons`](12-eulerFactor_nil-and-2-more.md#frag-5f1b540e)
 - [`StickelbergerSystem`](13-StickelbergerSystem.md#frag-6c0788f2)
-- [`exists_polynomial_eulerFactor`](../StickelbergerLine.lean/10-exists_polynomial_eulerFactor.md#frag-8a06914f) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
-- [`ellVal_one_element_singleton_le`](../StickelbergerLine.lean/23-ellVal_one_element_singleton_le.md#frag-a18ddca3) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
-- [`exists_congruence_lineChar_element`](../StickelbergerLine.lean/22-exists_congruence_lineChar_element.md#frag-fe8da2f5) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`groupRingEval_element_union`](18-groupRingEval_element_union.md#frag-2b6ecb5e)
 <!-- /frag:links -->
 
 <a id="frag-d7b0168f"></a>
 ## 1 · `eulerFactor` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=14add92158f2 noted=14add92158f2 -->

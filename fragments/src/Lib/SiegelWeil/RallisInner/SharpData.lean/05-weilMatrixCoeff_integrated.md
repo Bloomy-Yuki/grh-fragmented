@@ -59,7 +59,7 @@ content_hash: 154c209c7ce9
 ## 1 · `weilMatrixCoeff_integrated` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=416949459a8f noted=416949459a8f -->

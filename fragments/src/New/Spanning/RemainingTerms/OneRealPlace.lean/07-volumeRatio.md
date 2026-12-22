@@ -40,24 +40,24 @@ content_hash: c21e64d427ea
 - [`frameVolume`](02-frameVolume-and-1-more.md#frag-374125cc)
 
 **Used by:**
-- [`exists_tsum_schurWeight_le`](../SchurOrbit.lean/21-exists_tsum_schurWeight_le.md#frag-21977a22) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`volumeRatio_inv`, `measurable_volumeRatio`, `volumeRatio_mul_left`, `volumeRatio_pos`](08-volumeRatio_pos-and-3-more.md#frag-3166c33c)
-- [`RealPlace.IsNegativeBasis.volumeRatio_eq`](23-RealPlace.IsNegativeBasis.volumeRatio_eq.md#frag-3686aa95)
-- [`RealPlace.exists_majorant_volumeRatio_inv_pow`](43-RealPlace.exists_majorant_volumeRatio_inv_pow.md#frag-396890c7)
-- [`norm_det_mul_le_volumeRatio`](36-norm_det_mul_le_volumeRatio.md#frag-417ee92c)
+- [`volumeRatio_pos`, `volumeRatio_inv`, `volumeRatio_mul_left`, `measurable_volumeRatio`](08-volumeRatio_pos-and-3-more.md#frag-d4d852a8)
 - [`RealPlace.volumeRatio_eq_norm_det`](12-RealPlace.frameLeftInverse_mul_frameCols-and-3-more.md#frag-5290414a)
-- [`tsum_schurWeight_ratToInf_mul`](../SchurOrbit.lean/26-tsum_schurWeight_ratToInf_mul.md#frag-8a327154) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`RealPlace.IsNegativeBasis.volumeRatio_eq`](23-RealPlace.IsNegativeBasis.volumeRatio_eq.md#frag-f5d6a8ac)
+- [`norm_det_mul_le_volumeRatio`](36-norm_det_mul_le_volumeRatio.md#frag-417ee92c)
+- [`RealPlace.exists_majorant_volumeRatio_inv_pow`](43-RealPlace.exists_majorant_volumeRatio_inv_pow.md#frag-8510b8d3)
 - [`tsum_schurWeight_fibre_le`](../SchurOrbit.lean/19-tsum_schurWeight_fibre_le.md#frag-9580c1ea) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`HasCellRank.exists_majorant_lintegral_le_kernelBound`](../SchurOrbit.lean/20-HasCellRank.exists_majorant_lintegral_le_kernelBound.md#frag-d852ef60) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`amplitudeMajorant_sq_le`](../SchurTest.lean/05-amplitudeMajorant_sq_le.md#frag-ef3c81c0) · `src/New/Spanning/RemainingTerms/SchurTest.lean`
+- [`exists_tsum_schurWeight_le`](../SchurOrbit.lean/21-exists_tsum_schurWeight_le.md#frag-21977a22) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`tsum_schurWeight_ratToInf_mul`](../SchurOrbit.lean/26-tsum_schurWeight_ratToInf_mul.md#frag-8a327154) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`schurWeight`](../SchurTest.lean/02-boxCutoff-and-3-more.md#frag-f0763d7a) · `src/New/Spanning/RemainingTerms/SchurTest.lean`
+- [`amplitudeMajorant_sq_le`](../SchurTest.lean/05-amplitudeMajorant_sq_le.md#frag-ef3c81c0) · `src/New/Spanning/RemainingTerms/SchurTest.lean`
 <!-- /frag:links -->
 
 <a id="frag-ca537f51"></a>
 ## 1 · `volumeRatio` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=563b6271dbe7 noted=563b6271dbe7 -->

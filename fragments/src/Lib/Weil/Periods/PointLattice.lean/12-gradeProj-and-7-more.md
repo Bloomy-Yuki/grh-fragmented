@@ -56,41 +56,41 @@ content_hash: d0d08d8c7fe3
 
 **Used by:**
 - [`degreeZeroPart_mulVec_gradeProj`](../GradedLattice.lean/10-degreeZeroPart_mulVec_gradeProj.md#frag-6cdf66dc) · `src/Lib/Weil/Periods/GradedLattice.lean`
-- [`isGraded`](../../../../New/UpperBound/Seesaw/StandardLines.lean/13-isGraded.md#frag-7d04e36f) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`IsGraded.mulVec_mem_of_homogeneous`](../../../../New/UpperBound/Seesaw/Frequency.lean/03-IsGraded.mulVec_mem_of_homogeneous.md#frag-a79b461a) · `src/New/UpperBound/Seesaw/Frequency.lean`
 - [`exists_isGraded`](../GradedLattice.lean/12-exists_isGraded.md#frag-f6f074d3) · `src/Lib/Weil/Periods/GradedLattice.lean`
-- [`exists_place_generates_of_notMem_latticeMinus`](../../../../New/UpperBound/Seesaw/StandardLines.lean/22-exists_place_generates_of_notMem_latticeMinus.md#frag-04f895d1) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`smul_map_stringMapFin_latticePlus_le`](../../../../New/UpperBound/Seesaw/Frequency.lean/10-smul_map_stringMapFin_latticePlus_le.md#frag-08d8fa7f) · `src/New/UpperBound/Seesaw/Frequency.lean`
-- [`stringProj_eq_self_iff`, `stringProj_eq_of_mem_latticePlus`, `stringProj_apply_inr`, `mem_latticePlus`, `stringProj_apply_inl` …](13-stringProj_apply_inl-and-9-more.md#frag-0e38f7e3)
-- [`stringProj_stringMapFin`, `stringMapFin_stringProj`](../../../../New/UpperBound/Seesaw/Frequency.lean/05-stringMapFin_stringProj-and-2-more.md#frag-1e27fdd8) · `src/New/UpperBound/Seesaw/Frequency.lean`
-- [`LatticeSplitsAt.idem_smul_sub_stringProj_mem`](../../../../New/UpperBound/Seesaw/Sandwich.lean/05-LatticeSplitsAt.idem_smul_sub_stringProj_mem.md#frag-2a65e80f) · `src/New/UpperBound/Seesaw/Sandwich.lean`
-- [`formFin_stringProj`, `mem_latticeMinus_iff_formFin`](14-formFin_stringProj-and-1-more.md#frag-3cffc637)
-- [`stringProj_stringSum`](../StringPowers.lean/14-stringProj_stringSum-and-1-more.md#frag-40463ab6) · `src/Lib/Weil/Periods/StringPowers.lean`
-- [`mem_latticePlus_iff_formFin`](17-mem_latticePlus_iff_formFin.md#frag-4463de53)
-- [`mem_lattice_and_stringProj_eq_zero_iff`](../../../../New/UpperBound/Seesaw/StandardLines.lean/16-mem_lattice_and_stringProj_eq_zero_iff.md#frag-4aa8cda2) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`exists_inclXFin_eq_of_mulVec_eq`](19-exists_inclXFin_eq_of_mulVec_eq.md#frag-4ec5446d)
-- [`exists_stringSum_eq`](../StringPowers.lean/15-exists_stringSum_eq.md#frag-63240261) · `src/Lib/Weil/Periods/StringPowers.lean`
-- [`mem_latticePlus_iff`](../../../../New/UpperBound/Seesaw/StandardLines.lean/15-mem_latticePlus_iff.md#frag-6cbd8543) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`IsGraded.mulVec_mem_of_homogeneous`](../../../../New/UpperBound/Seesaw/Frequency.lean/03-IsGraded.mulVec_mem_of_homogeneous.md#frag-a79b461a) · `src/New/UpperBound/Seesaw/Frequency.lean`
+- [`isGraded`](../../../../New/UpperBound/Seesaw/StandardLines.lean/13-isGraded.md#frag-7d04e36f) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 - [`finite_image_latticeMinus`](../LatticeBounds.lean/08-finite_image_latticeMinus.md#frag-71587301) · `src/Lib/Weil/Periods/LatticeBounds.lean`
-- [`stringProj_eq_of_formFin_eq`](15-stringProj_eq_of_formFin_eq.md#frag-80d89ea8)
-- [`exists_isPrimitiveMatrix_basis`](16-exists_isPrimitiveMatrix_basis.md#frag-8200a016)
-- [`mem_latticeMinus_iff`](../../../../New/UpperBound/Seesaw/StandardLines.lean/14-mem_latticeMinus_iff.md#frag-a86a80a3) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 - [`HasLatticeBounds.latticeMinus_componentOn`](../LatticeBounds.lean/09-HasLatticeBounds.latticeMinus_componentOn.md#frag-d4114244) · `src/Lib/Weil/Periods/LatticeBounds.lean`
+- [`stringProj_apply_inl`, `stringProj_apply_inr`, `stringProj_eq_self_iff`, `stringProj_stringProj`, `mem_latticeMinus` …](13-stringProj_apply_inl-and-9-more.md#frag-71efacec)
+- [`formFin_stringProj`, `mem_latticeMinus_iff_formFin`](14-formFin_stringProj-and-1-more.md#frag-3cffc637)
+- [`stringProj_eq_of_formFin_eq`](15-stringProj_eq_of_formFin_eq.md#frag-d152b3ec)
+- [`exists_isPrimitiveMatrix_basis`](16-exists_isPrimitiveMatrix_basis.md#frag-bbacd761)
+- [`mem_latticePlus_iff_formFin`](17-mem_latticePlus_iff_formFin.md#frag-a93f6c91)
+- [`exists_inclXFin_eq_of_mulVec_eq`](19-exists_inclXFin_eq_of_mulVec_eq.md#frag-bdb574d2)
+- [`stringProj_stringSum`](../StringPowers.lean/14-stringProj_stringSum-and-1-more.md#frag-40463ab6) · `src/Lib/Weil/Periods/StringPowers.lean`
+- [`exists_stringSum_eq`](../StringPowers.lean/15-exists_stringSum_eq.md#frag-63240261) · `src/Lib/Weil/Periods/StringPowers.lean`
+- [`stringMapFin_stringProj`, `stringProj_stringMapFin`](../../../../New/UpperBound/Seesaw/Frequency.lean/05-stringMapFin_stringProj-and-2-more.md#frag-f1fae071) · `src/New/UpperBound/Seesaw/Frequency.lean`
+- [`smul_map_stringMapFin_latticePlus_le`](../../../../New/UpperBound/Seesaw/Frequency.lean/10-smul_map_stringMapFin_latticePlus_le.md#frag-08d8fa7f) · `src/New/UpperBound/Seesaw/Frequency.lean`
 - [`inclXFin_scalarFin_mulVec`](../../../../New/UpperBound/Seesaw/Sandwich.lean/04-inclXFin_scalarFin_mulVec.md#frag-ed0960fd) · `src/New/UpperBound/Seesaw/Sandwich.lean`
+- [`LatticeSplitsAt.idem_smul_sub_stringProj_mem`](../../../../New/UpperBound/Seesaw/Sandwich.lean/05-LatticeSplitsAt.idem_smul_sub_stringProj_mem.md#frag-2a65e80f) · `src/New/UpperBound/Seesaw/Sandwich.lean`
+- [`mem_latticeMinus_iff`](../../../../New/UpperBound/Seesaw/StandardLines.lean/14-mem_latticeMinus_iff.md#frag-a86a80a3) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`mem_latticePlus_iff`](../../../../New/UpperBound/Seesaw/StandardLines.lean/15-mem_latticePlus_iff.md#frag-6cbd8543) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`mem_lattice_and_stringProj_eq_zero_iff`](../../../../New/UpperBound/Seesaw/StandardLines.lean/16-mem_lattice_and_stringProj_eq_zero_iff.md#frag-4aa8cda2) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`exists_place_generates_of_notMem_latticeMinus`](../../../../New/UpperBound/Seesaw/StandardLines.lean/22-exists_place_generates_of_notMem_latticeMinus.md#frag-04f895d1) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 - [`HasBoundedOrbit.of_forall`](../../../../New/UpperBound/Seesaw/Sandwich.lean/11-HasBoundedOrbit.of_forall.md#frag-e71f9924) · `src/New/UpperBound/Seesaw/Sandwich.lean`
-- [`SpansLattice.hasLatticeBounds_or_latticeSplitsAt`](../../../../New/UpperBound/Seesaw/Sandwich.lean/10-SpansLattice.hasLatticeBounds_or_latticeSplitsAt.md#frag-21b82a21) · `src/New/UpperBound/Seesaw/Sandwich.lean`
-- [`star_smul_latticePlus_le`, `formFin_star_smul_mem`, `star_smul_latticePlus_le_latticeMinus`](18-formFin_star_smul_mem-and-2-more.md#frag-2781a239)
-- [`odd_and_exists_place_of_notMem_latticeMinus`](../../../../New/UpperBound/Seesaw/StandardLines.lean/23-odd_and_exists_place_of_notMem_latticeMinus.md#frag-4c898881) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`exists_pole_of_notMem_latticeMinus`](../../../../New/UpperBound/Seesaw/StandardLines.lean/20-exists_pole_of_notMem_latticeMinus.md#frag-5744049e) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`latticeSplitsAt_of_generates`](../../../../New/UpperBound/Seesaw/Sandwich.lean/09-latticeSplitsAt_of_generates.md#frag-60b87b7e) · `src/New/UpperBound/Seesaw/Sandwich.lean`
+- [`exists_finite_representatives`](../LatticeBounds.lean/10-exists_finite_representatives.md#frag-c553b94e) · `src/Lib/Weil/Periods/LatticeBounds.lean`
+- [`formFin_star_smul_mem`, `star_smul_latticePlus_le`, `star_smul_latticePlus_le_latticeMinus`](18-formFin_star_smul_mem-and-2-more.md#frag-87fc43cb)
 - [`exists_lattice_inclXFin_mul_eq`](20-exists_lattice_inclXFin_mul_eq.md#frag-61399002)
 - [`LatticeSplitsAt`](../../../../New/UpperBound/Seesaw/Sandwich.lean/02-LatticeSplitsAt.md#frag-9a76bd48) · `src/New/UpperBound/Seesaw/Sandwich.lean`
-- [`map_stringMapFin_latticePlus`](../../../../New/UpperBound/Seesaw/StandardLines.lean/19-map_stringMapFin_latticePlus.md#frag-abfcc1e0) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 - [`smul_latticeMinus_le_of_map_latticePlus`](../../../../New/UpperBound/Seesaw/Sandwich.lean/08-smul_latticeMinus_le_of_map_latticePlus.md#frag-bad44d52) · `src/New/UpperBound/Seesaw/Sandwich.lean`
-- [`exists_finite_representatives`](../LatticeBounds.lean/10-exists_finite_representatives.md#frag-c553b94e) · `src/Lib/Weil/Periods/LatticeBounds.lean`
-- [`stringSum_mem_latticeMinus_iff`](../../../../New/UpperBound/Seesaw/StandardLines.lean/17-stringSum_mem_latticeMinus_iff.md#frag-d1d5158b) · `src/New/UpperBound/Seesaw/StandardLines.lean`
-- [`odd_of_notMem_latticeMinus`](../../../../New/UpperBound/Seesaw/StandardLines.lean/21-odd_of_notMem_latticeMinus.md#frag-de1d40ba) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`latticeSplitsAt_of_generates`](../../../../New/UpperBound/Seesaw/Sandwich.lean/09-latticeSplitsAt_of_generates.md#frag-7a0e5a06) · `src/New/UpperBound/Seesaw/Sandwich.lean`
+- [`SpansLattice.hasLatticeBounds_or_latticeSplitsAt`](../../../../New/UpperBound/Seesaw/Sandwich.lean/10-SpansLattice.hasLatticeBounds_or_latticeSplitsAt.md#frag-21b82a21) · `src/New/UpperBound/Seesaw/Sandwich.lean`
 - [`SpansLattice.hasBoundedOrbit_zero`](../../../../New/UpperBound/Seesaw/Sandwich.lean/12-SpansLattice.hasBoundedOrbit_zero.md#frag-f803030e) · `src/New/UpperBound/Seesaw/Sandwich.lean`
+- [`stringSum_mem_latticeMinus_iff`](../../../../New/UpperBound/Seesaw/StandardLines.lean/17-stringSum_mem_latticeMinus_iff.md#frag-d1d5158b) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`map_stringMapFin_latticePlus`](../../../../New/UpperBound/Seesaw/StandardLines.lean/19-map_stringMapFin_latticePlus.md#frag-abfcc1e0) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`exists_pole_of_notMem_latticeMinus`](../../../../New/UpperBound/Seesaw/StandardLines.lean/20-exists_pole_of_notMem_latticeMinus.md#frag-5744049e) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`odd_of_notMem_latticeMinus`](../../../../New/UpperBound/Seesaw/StandardLines.lean/21-odd_of_notMem_latticeMinus.md#frag-de1d40ba) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`odd_and_exists_place_of_notMem_latticeMinus`](../../../../New/UpperBound/Seesaw/StandardLines.lean/23-odd_and_exists_place_of_notMem_latticeMinus.md#frag-4c898881) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 - [`stringSum_mem_latticePlus_iff`](../../../../New/UpperBound/Seesaw/StandardLines.lean/18-stringSum_mem_latticePlus_iff.md#frag-bfeda86f) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 - [`stringMapFin_stringPower`](../StringPowers.lean/16-stringMapFin_stringPower.md#frag-47deb819) · `src/Lib/Weil/Periods/StringPowers.lean`
 - [`stringMapFin_stringSum`](../StringPowers.lean/17-stringMapFin_stringSum.md#frag-88938901) · `src/Lib/Weil/Periods/StringPowers.lean`

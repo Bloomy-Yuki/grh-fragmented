@@ -39,28 +39,28 @@ content_hash: fa6d8ccf1695
 - [`parabolic`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`firstEntry_conj_diagGL`](23-firstEntry_conj_diagGL.md#frag-0d6bacf9)
-- [`firstEntry_reduceGL`, `reduceGL_mem_residueLineStabilizer_iff`](30-eq_residueUnit-and-4-more.md#frag-224bbca2)
-- [`firstEntry`](21-firstEntry.md#frag-237e64bc)
-- [`tameTrace_smul_eq_aevalHecke`](../TiedTraces.lean/26-tameTrace_smul_eq_aevalHecke.md#frag-5a139a95) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`exists_mul_traceElement_tameGenerator_eq_frob`](../AuxiliaryPrimeTie.lean/05-exists_mul_traceElement_tameGenerator_eq_frob.md#frag-64820d73) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`mem_levelSpace_proIwahori`](../TiedTraces.lean/10-mem_levelSpace_proIwahori.md#frag-69b98946) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`lineRep_mul_eq_self`](../TiedTraces.lean/32-lineRep_mul_eq_self.md#frag-70f48244) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`indLine`](../TiedTraces.lean/04-indLine-and-2-more.md#frag-716cb5a7) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`coe_firstEntry`](22-coe_firstEntry.md#frag-74e30f86)
-- [`mem_parahoricEigenspace_line`](../TiedTraces.lean/11-mem_parahoricEigenspace_line.md#frag-759e1a31) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`det_firstEntry_reduceGL_eq_one_of_mem_proIwahori`](31-det_firstEntry_reduceGL_eq_one_of_mem_proIwahori.md#frag-7aad5461)
 - [`mem_residueLineStabilizer`, `mul_apply_zero_of_mem_residueLineStabilizer`](20-mem_residueLineStabilizer-and-1-more.md#frag-a40973fb)
-- [`lineRep`](../TiedTraces.lean/07-placeRep-and-1-more.md#frag-c221e429) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`firstEntry`](21-firstEntry.md#frag-237e64bc)
+- [`coe_firstEntry`](22-coe_firstEntry.md#frag-74e30f86)
+- [`firstEntry_conj_diagGL`](23-firstEntry_conj_diagGL.md#frag-0d6bacf9)
 - [`transfer_firstEntry_diagGL`](24-transfer_firstEntry_diagGL.md#frag-cfcf148b)
+- [`reduceGL_mem_residueLineStabilizer_iff`, `firstEntry_reduceGL`](30-eq_residueUnit-and-4-more.md#frag-82cfbaad)
+- [`det_firstEntry_reduceGL_eq_one_of_mem_proIwahori`](31-det_firstEntry_reduceGL_eq_one_of_mem_proIwahori.md#frag-7aad5461)
+- [`indLine`](../TiedTraces.lean/04-indLine-and-2-more.md#frag-716cb5a7) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`lineRep`](../TiedTraces.lean/07-placeRep-and-1-more.md#frag-c221e429) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`mem_levelSpace_proIwahori`](../TiedTraces.lean/10-mem_levelSpace_proIwahori.md#frag-69b98946) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`mem_parahoricEigenspace_line`](../TiedTraces.lean/11-mem_parahoricEigenspace_line.md#frag-759e1a31) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`tameTrace_smul_eq_aevalHecke`](../TiedTraces.lean/26-tameTrace_smul_eq_aevalHecke.md#frag-5a139a95) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`map_aevalHecke_valMinAbs_mul_tameTrace`](../TiedTraces.lean/31-map_aevalHecke_valMinAbs_mul_tameTrace.md#frag-eeefef14) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`lineRep_mul_eq_self`](../TiedTraces.lean/32-lineRep_mul_eq_self.md#frag-70f48244) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 
 <a id="frag-e2df1542"></a>
 ## 1 · `residueLineStabilizer` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=843fa02063bd noted=843fa02063bd -->

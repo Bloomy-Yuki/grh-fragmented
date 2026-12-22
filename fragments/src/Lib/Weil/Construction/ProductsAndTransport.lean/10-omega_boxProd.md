@@ -43,11 +43,11 @@ content_hash: 3e2af4acf281
 
 **Used by:**
 - [`theta_boxProd`](../CanonicalTheta.lean/10-theta_boxProd.md#frag-182baa9e) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
-- [`modKernel_reindex`](../../DualPair/KernelLaws.lean/25-modKernel_reindex.md#frag-7b950482) · `src/Lib/Weil/DualPair/KernelLaws.lean`
-- [`theta_omega_ratEmbed`](../../MixedModel/ThetaInvariance.lean/22-theta_omega_ratEmbed.md#frag-a01d3355) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`pairWeil_boxProd_target`](../../DualPair/FiniteAction.lean/18-pairWeil_boxProd_target.md#frag-a7fcced2) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`arrowProduct_twistedPairWeil`](../../DualPair/TwoEdges.lean/10-arrowProduct_twistedPairWeil.md#frag-e535204a) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`pairWeil_boxProd_source`](../../DualPair/FiniteAction.lean/17-pairWeil_boxProd_source.md#frag-f6398ddc) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`pairWeil_boxProd_target`](../../DualPair/FiniteAction.lean/18-pairWeil_boxProd_target.md#frag-a7fcced2) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`modKernel_reindex`](../../DualPair/KernelLaws.lean/25-modKernel_reindex.md#frag-7b950482) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`arrowProduct_twistedPairWeil`](../../DualPair/TwoEdges.lean/10-arrowProduct_twistedPairWeil.md#frag-e535204a) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`theta_omega_ratEmbed`](../../MixedModel/ThetaInvariance.lean/22-theta_omega_ratEmbed.md#frag-a01d3355) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 <!-- /frag:links -->
 
 <a id="frag-f9280ed1"></a>

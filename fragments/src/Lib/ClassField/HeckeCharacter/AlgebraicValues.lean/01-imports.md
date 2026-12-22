@@ -38,15 +38,16 @@ content_hash: 183fb9efd710
 **Depends on:**
 - [`AlgHeckeChar`](../../Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/ClassField/HeckeL/EulerProduct.lean`](../../HeckeL/EulerProduct.lean/README.md)
+- [`src/Lib/Cohomology/Etale/Basic.lean`](../../../Cohomology/Etale/Basic.lean/README.md)
+- [`src/Lib/Weil/Construction/FiniteMultiplier.lean`](../../../Weil/Construction/FiniteMultiplier.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-999f319a"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=175e3ee359db noted=175e3ee359db -->
@@ -60,10 +61,7 @@ import Lib.Weil.Construction.FiniteMultiplier
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-7bff59b9"></a>

@@ -39,14 +39,14 @@ content_hash: c24ea475fe74
 - [`FrobeniusCycle`](04-FrobeniusCycle.md#frag-8206d67e)
 
 **Used by:**
-- [`mem_translatesIn_of_pow_smul_mem`](../ElementaryDivisorTheorem.lean/32-mem_translatesIn_of_pow_smul_mem.md#frag-2bd7c7a9) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`pow_dvd_letterRep_mulVec_of_mem_allEdgesForms`](../Edges.lean/39-pow_dvd_letterRep_mulVec_of_mem_allEdgesForms.md#frag-8629f59a) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 - [`mulVec_mulVec_eq_self_of_mem_originFunctions`](../Edges.lean/37-mulVec_mulVec_eq_self_of_mem_originFunctions.md#frag-90519eee) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 - [`pow_add_dvd_of_le_defect`](../Edges.lean/38-pow_add_dvd_of_le_defect.md#frag-cbd65938) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
-- [`FrobeniusCycle.finrank_defectConditions_mul_pow_le`](../DefectCount.lean/26-FrobeniusCycle.finrank_defectConditions_mul_pow_le.md#frag-041ff79d) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
-- [`exists_le_weight_of_mem_deepForms`](../Depth.lean/27-exists_le_weight_of_mem_deepForms.md#frag-4de3cda4) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
-- [`FrobeniusCycle.index_mul_relIndex_le`](../DefectCount.lean/31-FrobeniusCycle.index_mul_relIndex_le.md#frag-70dd9a90) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`pow_dvd_letterRep_mulVec_of_mem_allEdgesForms`](../Edges.lean/39-pow_dvd_letterRep_mulVec_of_mem_allEdgesForms.md#frag-8629f59a) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`mem_translatesIn_of_pow_smul_mem`](../ElementaryDivisorTheorem.lean/32-mem_translatesIn_of_pow_smul_mem.md#frag-2bd7c7a9) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 - [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](../../Divisibility/HeckeEdges.lean/36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`FrobeniusCycle.finrank_defectConditions_mul_pow_le`](../DefectCount.lean/26-FrobeniusCycle.finrank_defectConditions_mul_pow_le.md#frag-041ff79d) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`FrobeniusCycle.index_mul_relIndex_le`](../DefectCount.lean/31-FrobeniusCycle.index_mul_relIndex_le.md#frag-70dd9a90) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`exists_le_weight_of_mem_deepForms`](../Depth.lean/27-exists_le_weight_of_mem_deepForms.md#frag-4de3cda4) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
 <!-- /frag:links -->
 
 <a id="frag-4d127c26"></a>

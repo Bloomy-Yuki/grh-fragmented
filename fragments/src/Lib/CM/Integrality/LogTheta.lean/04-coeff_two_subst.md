@@ -38,8 +38,8 @@ content_hash: a0f4501a0ab6
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`mul_coeff_two_negLogTheta_mem_valRingCp`](20-mul_coeff_two_negLogTheta_mem_valRingCp.md#frag-4bac2fea)
 - [`IsSeriesGenerator.norm_coeff_two_le_one`](05-IsSeriesGenerator.norm_coeff_two_le_one.md#frag-986fc551)
+- [`mul_coeff_two_negLogTheta_mem_valRingCp`](20-mul_coeff_two_negLogTheta_mem_valRingCp.md#frag-4bac2fea)
 <!-- /frag:links -->
 
 <a id="frag-fc6c0d16"></a>

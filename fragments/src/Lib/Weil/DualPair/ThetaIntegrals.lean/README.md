@@ -31,7 +31,7 @@
 | 19 | [`IsTargetBounded.isAutFunction_thetaIntegral`](19-IsTargetBounded.isAutFunction_thetaIntegral.md) | lemma | 499–515 | — | — | ⬜ | *not described yet* |
 | 20 | [`ReadsAt.isTargetBounded`](20-ReadsAt.isTargetBounded.md) | lemma | 518–537 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CentreCoefficients.lean](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/README.md) · [FiniteAction.lean](../FiniteAction.lean/README.md) · [KernelDecay.lean](../KernelDecay.lean/README.md) · [MixedModel.lean](../MixedModel.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/README.md) · [`src/Lib/Weil/DualPair/FiniteAction.lean`](../FiniteAction.lean/README.md) · [`src/Lib/Weil/DualPair/KernelDecay.lean`](../KernelDecay.lean/README.md) · [`src/Lib/Weil/DualPair/MixedModel.lean`](../MixedModel.lean/README.md)
 
-**Used by files:** [WeilRange.lean](../../../SiegelWeil/Formula/WeilRange.lean/README.md) · [ConstantTerm.lean](../../../SiegelWeil/Tower/ConstantTerm.lean/README.md) · [Slices.lean](../../MixedModel/Slices.lean/README.md) · [DescentVanishing.lean](../../Periods/DescentVanishing.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/Formula/WeilRange.lean`](../../../SiegelWeil/Formula/WeilRange.lean/README.md) · [`src/Lib/SiegelWeil/Tower/ConstantTerm.lean`](../../../SiegelWeil/Tower/ConstantTerm.lean/README.md) · [`src/Lib/Weil/MixedModel/Slices.lean`](../../MixedModel/Slices.lean/README.md) · [`src/Lib/Weil/Periods/DescentVanishing.lean`](../../Periods/DescentVanishing.lean/README.md)
 <!-- /frag:index -->

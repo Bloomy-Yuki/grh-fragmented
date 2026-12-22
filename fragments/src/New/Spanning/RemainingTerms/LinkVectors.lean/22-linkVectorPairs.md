@@ -44,17 +44,17 @@ content_hash: 68d477b295fc
 
 **Used by:**
 - [`minorNorm_sq_le_linkDiscSq_mul`](../Cut.lean/08-minorNorm_sq_le_linkDiscSq_mul.md#frag-0a3512af) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`linkVectorPairs_mul_linkMetric_mul`](26-linkVectorPairs_mul_linkMetric_mul.md#frag-6cd7f54a)
-- [`linkSource_col_linkVectorPairs`, `col_linkVectorPairs_mem`](23-col_linkVectorPairs_mem-and-1-more.md#frag-8bfb2c89)
-- [`gram_linkVectorPairs`](27-gram_linkVectorPairs.md#frag-b4b84ac8)
+- [`col_linkVectorPairs_mem`, `linkSource_col_linkVectorPairs`](23-col_linkVectorPairs_mem-and-1-more.md#frag-b5ce87d1)
 - [`conjTranspose_linkVectorPairs_mul_mulVec_apply`](24-conjTranspose_linkVectorPairs_mul_mulVec_apply.md#frag-d2e0643a)
+- [`linkVectorPairs_mul_linkMetric_mul`](26-linkVectorPairs_mul_linkMetric_mul.md#frag-a8aadf87)
+- [`gram_linkVectorPairs`](27-gram_linkVectorPairs.md#frag-b4b84ac8)
 <!-- /frag:links -->
 
 <a id="frag-8330a042"></a>
 ## 1 · `linkVectorPairs` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7a51a2b58850 noted=7a51a2b58850 -->

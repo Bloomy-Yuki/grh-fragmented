@@ -42,16 +42,16 @@ content_hash: e07bbf4ac149
 - [`weight_add_x_pow_le_two_mul_b`](../../../Reduction/Data/LevelAndTwists.lean/04-weight_le_b-and-2-more.md#frag-0df8e36a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
+- [`div_le_lossFactorCount`](17-div_le_lossFactorCount.md#frag-df224e11)
 - [`sum_padicValNat_factorial_le_add`](20-sum_padicValNat_factorial_le_add.md#frag-996f1fbb)
 - [`powerDegree_add_partnerDegree_le_of_isNearPair`](23-powerDegree_add_partnerDegree_le_of_isNearPair.md#frag-9dcfb550)
-- [`div_le_lossFactorCount`](17-div_le_lossFactorCount.md#frag-df224e11)
 <!-- /frag:links -->
 
 <a id="frag-d748854d"></a>
 ## 1 · `le_two_mul_b` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b890f3bdf36d noted=b890f3bdf36d -->

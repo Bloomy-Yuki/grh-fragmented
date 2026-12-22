@@ -49,7 +49,7 @@ content_hash: 4c53c5361188
 ## 1 · `preimage_pointMap_elemKillingMaps_sup` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=628d8667521e noted=628d8667521e -->

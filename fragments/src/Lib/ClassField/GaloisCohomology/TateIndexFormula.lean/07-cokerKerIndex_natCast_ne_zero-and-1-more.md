@@ -40,10 +40,10 @@ content_hash: 0d88686afa2e
 - [`cokerKerIndex_natCast_eq_pow_finrank`](06-cokerKerIndex_natCast_eq_pow_finrank.md#frag-5513eecd)
 
 **Used by:**
-- [`grunwald`](../../Grunwald.lean/05-grunwald.md#frag-6589ee0b) · `src/Lib/ClassField/Grunwald.lean`
-- [`New.cokerKerIndex_local_units`](../../LocalDuality/KummerFiniteness.lean/07-New.cokerKerIndex_local_units.md#frag-7836cf57) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
 - [`relIndex_norm_unit_pow`](../../Global/AlbertBrauerHasseNoether.lean/23-relIndex_norm_unit_pow.md#frag-8f48bdcc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`index_sup_idelesPowAt_le`](../../Global/ExistenceTheorem.lean/12-index_sup_idelesPowAt_le.md#frag-fb654e0f) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`grunwald`](../../Grunwald.lean/05-grunwald.md#frag-6589ee0b) · `src/Lib/ClassField/Grunwald.lean`
+- [`New.cokerKerIndex_local_units`](../../LocalDuality/KummerFiniteness.lean/07-New.cokerKerIndex_local_units.md#frag-7836cf57) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
 <!-- /frag:links -->
 
 <a id="frag-8b753ec0"></a>

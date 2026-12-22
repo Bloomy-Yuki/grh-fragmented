@@ -52,7 +52,7 @@ content_hash: 9d2698cebcee
 ## 1 · `isDiscreteSeriesBessel_filling_besselSystem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=31d47ab948a8 noted=31d47ab948a8 -->

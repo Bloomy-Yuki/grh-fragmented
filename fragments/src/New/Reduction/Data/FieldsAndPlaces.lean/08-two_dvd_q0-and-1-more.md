@@ -38,11 +38,11 @@ Two small divisibility facts for later use: $2\mid q_0$ and $3\mid q_0$, so that
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`placeMulEquiv_placeOfInt`](27-placeMulEquiv_placeOfInt.md#frag-032ec2d6)
-- [`expand_towerDeg_cyclotomic`](24-expand_towerDeg_cyclotomic-and-1-more.md#frag-71e33e07)
-- [`exists_zeta_pow_eq`](32-exists_zeta_pow_eq.md#frag-b24ba014)
 - [`dvd_d_add_one_div_four_of_dvd_q₁`](09-dvd_d_add_one_div_four_of_dvd_q1.md#frag-d47cd8dd)
+- [`expand_towerDeg_cyclotomic`](24-expand_towerDeg_cyclotomic-and-1-more.md#frag-71e33e07)
 - [`two_pow_dvd_q₁`](26-isPrimitiveRoot_zeta-and-5-more.md#frag-d7e5d4da)
+- [`placeMulEquiv_placeOfInt`](27-placeMulEquiv_placeOfInt.md#frag-032ec2d6)
+- [`exists_zeta_pow_eq`](32-exists_zeta_pow_eq.md#frag-b24ba014)
 <!-- /frag:links -->
 
 <a id="frag-59fcd4c4"></a>

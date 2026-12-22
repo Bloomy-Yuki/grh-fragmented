@@ -37,15 +37,18 @@ content_hash: 202519d561b2
 
 **Depends on:**
 - [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/README.md)
+- [`src/Lib/ClassField/HeckeCharacter/TameModulus.lean`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/README.md)
+- [`src/Lib/GLn/Dual.lean`](../../../../Lib/GLn/Dual.lean/README.md)
+- [`src/Lib/General/Algebra/LevelModulus.lean`](../../../../Lib/General/Algebra/LevelModulus.lean/README.md)
+- [`src/Lib/Weil/Unramified/HeckeTransfer.lean`](../../../../Lib/Weil/Unramified/HeckeTransfer.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-5790b6e3"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3cc632c141d0 noted=3cc632c141d0 -->
@@ -60,10 +63,7 @@ import Lib.Weil.Unramified.HeckeTransfer
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-5e82e7d3"></a>

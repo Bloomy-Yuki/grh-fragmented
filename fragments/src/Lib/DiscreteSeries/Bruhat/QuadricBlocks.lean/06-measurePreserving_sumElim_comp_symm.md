@@ -40,16 +40,16 @@ content_hash: eb802b4e13af
 - [`measurePreserving_sumElim`](../../../General/Measure/QuadricDisintegration.lean/08-measurePreserving_sumElim-and-1-more.md#frag-482c066f) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 
 **Used by:**
-- [`IsDisintegration.isSolvedIn_quadricMeasure`](16-IsDisintegration.isSolvedIn_quadricMeasure.md#frag-553353fb)
-- [`measurePreserving_join_coordinates`](15-measurePreserving_join_coordinates.md#frag-6ff076ae)
 - [`isSolvedIn_volume`](08-isSolvedIn_volume.md#frag-91f7300c)
+- [`measurePreserving_join_coordinates`](15-measurePreserving_join_coordinates.md#frag-6ff076ae)
+- [`IsDisintegration.isSolvedIn_quadricMeasure`](16-IsDisintegration.isSolvedIn_quadricMeasure.md#frag-553353fb)
 <!-- /frag:links -->
 
 <a id="frag-4443f258"></a>
 ## 1 · `measurePreserving_sumElim_comp_symm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aebeb51ddcbf noted=aebeb51ddcbf -->

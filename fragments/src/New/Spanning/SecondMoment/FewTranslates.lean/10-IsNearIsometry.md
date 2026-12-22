@@ -40,21 +40,21 @@ content_hash: 166ab8600dba
 - [`orthoProj`](05-orthoProj.md#frag-1f280152)
 
 **Used by:**
-- [`IsNearIsometry.mono`](12-IsNearIsometry.mono.md#frag-13228f76)
-- [`isSpread_goodPoincare`](../SpanningTheorem.lean/21-isSpread_goodPoincare.md#frag-3408dff8) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`isSpread_of_second_moment`](20-isSpread_of_second_moment.md#frag-5338b869)
-- [`IsNearIsometry.proj_comp`](16-IsNearIsometry.proj_comp.md#frag-5dd4a726)
-- [`isNearIsometry_e₀_comp_scaledPoincare`](../SpanningTheorem.lean/16-isNearIsometry_e0_comp_scaledPoincare.md#frag-6bd76d6a) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`IsNearIsometry.finrank_range_pos`](13-IsNearIsometry.finrank_range_pos.md#frag-a515ce86)
 - [`isNearIsometry_of_hilbertSchmidtNorm_le`](11-isNearIsometry_of_hilbertSchmidtNorm_le.md#frag-c3110889)
-- [`HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp`](../../Unfolding/Moments.lean/40-HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp.md#frag-dd00240e) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`IsNearIsometry.mono`](12-IsNearIsometry.mono.md#frag-13228f76)
+- [`IsNearIsometry.finrank_range_pos`](13-IsNearIsometry.finrank_range_pos.md#frag-a515ce86)
+- [`IsNearIsometry.proj_comp`](16-IsNearIsometry.proj_comp.md#frag-5dd4a726)
+- [`isSpread_of_second_moment`](20-isSpread_of_second_moment.md#frag-5338b869)
+- [`isNearIsometry_e₀_comp_scaledPoincare`](../SpanningTheorem.lean/16-isNearIsometry_e0_comp_scaledPoincare.md#frag-6bd76d6a) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`isSpread_goodPoincare`](../SpanningTheorem.lean/21-isSpread_goodPoincare.md#frag-3408dff8) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
+- [`HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp`](../../Unfolding/Moments.lean/40-HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp.md#frag-e235d8ec) · `src/New/Spanning/Unfolding/Moments.lean`
 <!-- /frag:links -->
 
 <a id="frag-e8266ab2"></a>
 ## 1 · `IsNearIsometry` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bf2c17444485 noted=bf2c17444485 -->

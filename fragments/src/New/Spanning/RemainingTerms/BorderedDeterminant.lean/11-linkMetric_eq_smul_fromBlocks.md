@@ -50,7 +50,7 @@ content_hash: 11ad2fa23e33
 ## 1 · `linkMetric_eq_smul_fromBlocks` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4b003f359ae9 noted=4b003f359ae9 -->

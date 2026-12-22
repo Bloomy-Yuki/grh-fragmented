@@ -50,7 +50,7 @@ content_hash: 351044d84f3a
 ## 1 · `IsBoundedMeasurable.identDistrib_norm_translate` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9141f6453a90 noted=9141f6453a90 -->

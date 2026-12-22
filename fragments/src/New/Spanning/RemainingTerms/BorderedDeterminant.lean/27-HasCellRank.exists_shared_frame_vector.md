@@ -48,8 +48,8 @@ content_hash: 13882cf3310d
 
 **Used by:**
 - [`HasCellRank.abs_norm_det_updateRow_paddedLeading`](32-HasCellRank.abs_norm_det_updateRow_paddedLeading.md#frag-d4204116)
-- [`HasCellRank.exists_frameImage_one_mulVec_eq`](../FrameCount.lean/13-HasCellRank.exists_frameImage_one_mulVec_eq.md#frag-e219c6f8) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 - [`HasCellRank.mulVec_eStar_eq_zero_and_sum_indexX₀_le`](../FrameCount.lean/02-HasCellRank.mulVec_eStar_eq_zero_and_sum_indexX0_le.md#frag-e74944df) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`HasCellRank.exists_frameImage_one_mulVec_eq`](../FrameCount.lean/13-HasCellRank.exists_frameImage_one_mulVec_eq.md#frag-e219c6f8) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 <!-- /frag:links -->
 
 <a id="frag-d42ed923"></a>

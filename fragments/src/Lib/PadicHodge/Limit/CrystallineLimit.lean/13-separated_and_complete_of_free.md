@@ -50,7 +50,7 @@ content_hash: 2eefcad56dc4
 ## 1 · `separated_and_complete_of_free` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=424996d09929 noted=424996d09929 -->

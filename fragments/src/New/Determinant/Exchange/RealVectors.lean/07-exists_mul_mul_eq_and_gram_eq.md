@@ -49,7 +49,7 @@ content_hash: 16c06f8f6cc4
 ## 1 · `exists_mul_mul_eq_and_gram_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8a79747b5143 noted=8a79747b5143 -->

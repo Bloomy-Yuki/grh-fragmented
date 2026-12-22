@@ -41,15 +41,15 @@ content_hash: 125357ffaa4c
 
 **Used by:**
 - [`decreasingPosition_paramW`](../../../Spanning/SecondMoment/SpanningTheorem.lean/02-decreasingPosition_paramW.md#frag-10c2b210) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
-- [`fitsParams_descentPair`](43-fitsParams_descentPair.md#frag-7e81b391)
 - [`negCount_signsW`](34-negCount_signsW.md#frag-d662af36)
+- [`fitsParams_descentPair`](43-fitsParams_descentPair.md#frag-7e81b391)
 <!-- /frag:links -->
 
 <a id="frag-30793170"></a>
 ## 1 · `card_filter_basisNumber` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=777d5f1252e1 noted=777d5f1252e1 -->

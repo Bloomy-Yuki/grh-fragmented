@@ -46,9 +46,9 @@ content_hash: 0ae667715df3
 - [`isEquiv`](../../../ClassField/Places/ValuationSubrings.lean/09-isEquiv.md#frag-711a9363) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
-- [`exists_isQuadraticStep`](19-exists_isQuadraticStep.md#frag-16e0a10b)
-- [`apply_eq_of_mem_decompGroup_of_sq_eq`](12-apply_eq_of_mem_decompGroup_of_sq_eq.md#frag-623dd2ee)
 - [`apply_eq_of_mem_inertiaGroup_of_sq_eq`](11-apply_eq_of_mem_inertiaGroup_of_sq_eq.md#frag-f5d28fb4)
+- [`apply_eq_of_mem_decompGroup_of_sq_eq`](12-apply_eq_of_mem_decompGroup_of_sq_eq.md#frag-623dd2ee)
+- [`exists_isQuadraticStep`](19-exists_isQuadraticStep.md#frag-16e0a10b)
 <!-- /frag:links -->
 
 <a id="frag-2fa1650c"></a>

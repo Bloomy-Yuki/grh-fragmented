@@ -55,29 +55,29 @@ content_hash: 3d7ee18d4b08
 - [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 
 **Used by:**
-- [`globalWeight`](43-globalWeight.md#frag-045ebe9b)
-- [`densitySum`, `entryDensity`](24-entryDensity-and-1-more.md#frag-0adf1eb6)
-- [`densitySum_succ_le_mul_densitySum_add`](31-densitySum_succ_le_mul_densitySum_add.md#frag-5c4c6330)
+- [`entryDensity`, `densitySum`](24-entryDensity-and-1-more.md#frag-cad1f332)
 - [`entryDensity_scaledEntry`](25-entryDensity_scaledEntry.md#frag-89b4f279)
-- [`sieve`](51-sieve.md#frag-aaf1ea06)
 - [`re_le_of_last_entries_ne`](29-re_le_of_last_entries_ne.md#frag-ad8ace09)
-- [`densitySum_le`](32-densitySum_le.md#frag-b3f34acd)
 - [`re_sum_sum_le_densitySum_add`](30-re_sum_sum_le_densitySum_add.md#frag-cc9f0149)
+- [`densitySum_succ_le_mul_densitySum_add`](31-densitySum_succ_le_mul_densitySum_add.md#frag-5c4c6330)
+- [`densitySum_le`](32-densitySum_le.md#frag-b3f34acd)
+- [`globalWeight`](43-globalWeight.md#frag-045ebe9b)
 - [`globalWeight_nonneg`](44-globalWeight_nonneg.md#frag-dad608a3)
+- [`sieve`](51-sieve.md#frag-aaf1ea06)
 - [`lowerSemicontinuousAt_entryDensity`](27-lowerSemicontinuousAt_entryDensity.md#frag-27ca2694)
 - [`entryDensity_nonneg`, `scaledHead_snoc`](26-scaledHead_snoc-and-1-more.md#frag-d70805ad)
 - [`densitySum_succ_le`](28-densitySum_succ_le.md#frag-ea6b7529)
 - [`boundsDecay_prod`](37-boundsDecay_prod.md#frag-7ad0ba41)
 - [`globalWeight_scaledHead`](45-globalWeight_scaledHead.md#frag-268ff2a6)
 - [`isIntegral_headProduct_and_norm_le`](46-isIntegral_headProduct_and_norm_le.md#frag-07bdfc39)
+- [`globalWeight_scaledHead_le`](47-globalWeight_scaledHead_le.md#frag-91e37db8)
 - [`sum_globalWeight_le`](48-sum_globalWeight_le.md#frag-1c914de7)
 - [`sq_sum_globalWeight_le`](50-sq_sum_globalWeight_le.md#frag-6c7c4e85)
-- [`globalWeight_scaledHead_le`](47-globalWeight_scaledHead_le.md#frag-91e37db8)
-- [`one_le_pow_mul_prod_poissonConst`](49-one_le_pow_mul_prod_poissonConst.md#frag-4f748e22)
-- [`sieve_constant_le`](../EnergyEstimate.lean/10-sieve_constant_le.md#frag-5e664149) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
 - [`prod_poissonConst_eq`](../EnergyEstimate.lean/08-prod_poissonConst_eq.md#frag-6fe312ed) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
+- [`sieve_constant_le`](../EnergyEstimate.lean/10-sieve_constant_le.md#frag-5e664149) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
 - [`sum_norm_sum_cosetAmplitude_sq_le`](../EnergyEstimate.lean/15-sum_norm_sum_cosetAmplitude_sq_le.md#frag-98a873c5) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
 - [`poissonConst_nonneg`](23-poissonConst_nonneg.md#frag-af49aae7)
+- [`one_le_pow_mul_prod_poissonConst`](49-one_le_pow_mul_prod_poissonConst.md#frag-4f748e22)
 <!-- /frag:links -->
 
 <a id="frag-ca9f1c34"></a>

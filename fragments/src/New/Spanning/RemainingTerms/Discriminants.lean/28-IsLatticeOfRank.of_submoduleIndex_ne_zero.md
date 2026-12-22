@@ -52,7 +52,7 @@ content_hash: 92e000519e61
 ## 1 · `IsLatticeOfRank.of_submoduleIndex_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5a25f867e5c1 noted=5a25f867e5c1 -->

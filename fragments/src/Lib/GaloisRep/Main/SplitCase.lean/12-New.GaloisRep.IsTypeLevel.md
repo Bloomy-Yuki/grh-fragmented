@@ -48,17 +48,17 @@ content_hash: 81dcbca6d9cb
 - [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 
 **Used by:**
-- [`New.GaloisRep.IsTypeLevel.levelSpace_le_span`](14-New.GaloisRep.IsTypeLevel.levelSpace_le_span.md#frag-097a2a04)
-- [`New.GaloisRep.sphericalCompat_of_split`](17-New.GaloisRep.sphericalCompat_of_split.md#frag-0cfa1b8b)
 - [`New.GaloisRep.exists_isTypeLevel`](13-New.GaloisRep.exists_isTypeLevel.md#frag-5ef19298)
+- [`New.GaloisRep.IsTypeLevel.levelSpace_le_span`](14-New.GaloisRep.IsTypeLevel.levelSpace_le_span.md#frag-097a2a04)
 - [`New.GaloisRep.exists_rep_of_free_weight`](15-New.GaloisRep.exists_rep_of_free_weight.md#frag-b6b343d6)
+- [`New.GaloisRep.sphericalCompat_of_split`](17-New.GaloisRep.sphericalCompat_of_split.md#frag-0cfa1b8b)
 <!-- /frag:links -->
 
 <a id="frag-b2e758f5"></a>
 ## 1 · `New.GaloisRep.IsTypeLevel` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=159c80047717 noted=159c80047717 -->

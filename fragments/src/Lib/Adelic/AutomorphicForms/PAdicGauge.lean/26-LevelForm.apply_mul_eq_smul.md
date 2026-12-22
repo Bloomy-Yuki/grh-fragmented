@@ -50,7 +50,7 @@ content_hash: 14e5d911f2b9
 ## 1 · `LevelForm.apply_mul_eq_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db758cee8d79 noted=db758cee8d79 -->

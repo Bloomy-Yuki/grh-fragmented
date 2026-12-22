@@ -36,9 +36,9 @@ Opening of the file that fixes the parameters $(q_0,d)$ and studies the field $E
 <!-- frag:links -->
 **Source:** [`src/New/Reduction/Data/FieldsAndPlaces.lean` L2–58](../../../../../../src/New/Reduction/Data/FieldsAndPlaces.lean#L2-L58) · **File overview:** [FieldsAndPlaces.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/ClassField/Places/DecompositionCyclotomic.lean`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/README.md)
+- [`src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-eef2d365"></a>

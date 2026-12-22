@@ -85,8 +85,8 @@ content_hash: 9e9d61962b5f
 - [`Comparison.id_pull`](../../Etale/Basic.lean/37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-5ff6ba19) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`map_cup_symbolClass_eq_map_symbolClass`](36-map_cup_symbolClass_eq_map_symbolClass.md#frag-7314dcdb)
 - [`New.Variety.IsPointSum.cup_pointClass`](../FixedPointFormula.lean/26-New.Variety.IsPointSum.cup_pointClass.md#frag-ed419692) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`map_cup_symbolClass_eq_map_symbolClass`](36-map_cup_symbolClass_eq_map_symbolClass.md#frag-7314dcdb)
 <!-- /frag:links -->
 
 <a id="frag-f9a8e63f"></a>

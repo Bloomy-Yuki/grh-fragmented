@@ -39,17 +39,17 @@ content_hash: 3282810ab1ac
 - [`FinPlace.comap`](16-FinPlace.comap-and-1-more.md#frag-62d65ec4)
 
 **Used by:**
+- [`adeleMap`](26-adeleMap-and-1-more.md#frag-9d3b8de9)
 - [`continuous_adeleMap`](27-adeleMap_apply-and-2-more.md#frag-0ea6884f)
-- [`New.Selmer.eventually_primeBelowPlus_notMem`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/14-New.Selmer.eventually_primeBelowPlus_notMem.md#frag-35bf6888) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`relIndex_norm_unit_pow`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/23-relIndex_norm_unit_pow.md#frag-8f48bdcc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`exists_map_norm_eq_of_abelianLift_artinAt_eq_one`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/28-exists_map_norm_eq_of_abelianLift_artinAt_eq_one.md#frag-ec95b5f5) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`New.chebotarev`](../../../ClassField/Global/Chebotarev.lean/02-New.chebotarev.md#frag-39929866) · `src/Lib/ClassField/Global/Chebotarev.lean`
 - [`finite_relations`](../../../ClassField/GreenbergWiles/Relations.lean/08-finite_relations.md#frag-7f6df0ff) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
-- [`exists_isWeakBaseChange_of_matching`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/28-exists_isWeakBaseChange_of_matching.md#frag-8c994b43) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`relIndex_norm_unit_pow`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/23-relIndex_norm_unit_pow.md#frag-8f48bdcc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`adeleMap`](26-adeleMap-and-1-more.md#frag-9d3b8de9)
-- [`exists_openNormalSubgroup_forall_eq_zero`](../../../../New/Congruences/Selmer/OneSystem.lean/17-exists_openNormalSubgroup_forall_eq_zero.md#frag-a51295ee) · `src/New/Congruences/Selmer/OneSystem.lean`
-- [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](../../../GaloisRep/Main/SeedRepresentation.lean/21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-bae6de01) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`finite_cocycles_unramified_outside`](../../../ClassField/GreenbergWiles/SelmerLevels.lean/08-finite_cocycles_unramified_outside.md#frag-cc5cbe23) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
-- [`exists_map_norm_eq_of_abelianLift_artinAt_eq_one`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/28-exists_map_norm_eq_of_abelianLift_artinAt_eq_one.md#frag-ec95b5f5) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`exists_isWeakBaseChange_of_matching`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/28-exists_isWeakBaseChange_of_matching.md#frag-8c994b43) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](../../../GaloisRep/Main/SeedRepresentation.lean/21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-bae6de01) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.Selmer.eventually_primeBelowPlus_notMem`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/14-New.Selmer.eventually_primeBelowPlus_notMem.md#frag-35bf6888) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`exists_openNormalSubgroup_forall_eq_zero`](../../../../New/Congruences/Selmer/OneSystem.lean/17-exists_openNormalSubgroup_forall_eq_zero.md#frag-a51295ee) · `src/New/Congruences/Selmer/OneSystem.lean`
 <!-- /frag:links -->
 
 <a id="frag-97d1dad9"></a>

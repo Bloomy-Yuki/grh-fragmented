@@ -43,23 +43,23 @@ content_hash: 7fd46be8d15b
 - [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`n_mem_kisinAinf`](../FrameTheorem.lean/17-n_mem_kisinAinf.md#frag-03f4b27b) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`apply_eq_of_mem_fracSpan`](31-apply_eq_of_mem_fracSpan.md#frag-0e3b017f)
-- [`exists_mem_bicommutant_of_mem_kisinModule`](../FrameTheorem.lean/29-exists_mem_bicommutant_of_mem_kisinModule.md#frag-3e72cb26) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`mem_forms_iff`](../FrameTheorem.lean/13-mem_forms_iff.md#frag-4bcf2425) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms`](../FrameTheorem.lean/19-phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms.md#frag-564de797) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`coord_mem_hodgeFil_zero_and_mem_valueField`](../FrameTheorem.lean/14-coord_mem_hodgeFil_zero_and_mem_valueField.md#frag-f67aa8b7) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`frobE_pow_smul_apply_comb`](../FrameTheorem.lean/15-frobE_pow_smul_apply_comb.md#frag-692a693f) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`frobE_pow_mul_apply_smul_n`](../FrameTheorem.lean/16-frobE_pow_mul_apply_smul_n.md#frag-78ae0db1) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`form_gal_smul`](34-form_gal_smul.md#frag-9e108ddf)
+- [`n_mem_kisinAinf`](../FrameTheorem.lean/17-n_mem_kisinAinf.md#frag-03f4b27b) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms`](../FrameTheorem.lean/19-phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms.md#frag-564de797) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`pow_smul_mem_span_of_mem_valueFieldPoints`](../FrameTheorem.lean/28-pow_smul_mem_span_of_mem_valueFieldPoints.md#frag-b6e79942) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`coord_mem_hodgeFil_zero_and_mem_valueField`](../FrameTheorem.lean/14-coord_mem_hodgeFil_zero_and_mem_valueField.md#frag-f67aa8b7) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`exists_mem_bicommutant_of_mem_kisinModule`](../FrameTheorem.lean/29-exists_mem_bicommutant_of_mem_kisinModule.md#frag-3e72cb26) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`apply_eq_of_mem_fracSpan`](31-apply_eq_of_mem_fracSpan.md#frag-0e3b017f)
+- [`form_gal_smul`](34-form_gal_smul.md#frag-9e108ddf)
 <!-- /frag:links -->
 
 <a id="frag-6774cb58"></a>
 ## 1 · `basisValues` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5ea17c2e91b6 noted=5ea17c2e91b6 -->

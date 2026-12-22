@@ -49,15 +49,15 @@ content_hash: ec12b6e9fade
 - [`r_add_six_le_t`](../../../Reduction/Data/Magnitudes.lean/33-r_add_six_le_t.md#frag-10eab6fc) · `src/New/Reduction/Data/Magnitudes.lean`
 
 **Used by:**
-- [`exists_squareLaw_triangleReversedLift`](09-exists_squareLaw_triangleReversedLift.md#frag-83153d1c)
 - [`exists_squareLaw_triangleTransposedLift`](07-exists_squareLaw_triangleTransposedLift.md#frag-edf6e80e)
+- [`exists_squareLaw_triangleReversedLift`](09-exists_squareLaw_triangleReversedLift.md#frag-83153d1c)
 <!-- /frag:links -->
 
 <a id="frag-ef23e517"></a>
 ## 1 · `card_gridIndex_le_quotientPair_negWeight` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=562f31e0ad56 noted=562f31e0ad56 -->

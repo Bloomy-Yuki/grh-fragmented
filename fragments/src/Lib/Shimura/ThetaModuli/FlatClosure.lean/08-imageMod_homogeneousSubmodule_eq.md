@@ -41,8 +41,8 @@ content_hash: edbea2b53901
 - [`restrictSupport_le_homogeneousSubmodule`](06-restrictSupport_le_homogeneousSubmodule.md#frag-09dd9d31)
 
 **Used by:**
-- [`eq_map_and_flat_of_isCutOut`](17-eq_map_and_flat_of_isCutOut.md#frag-1c69b230)
 - [`IsCutOut.ncard_diff_leadingExponents_le`](15-IsCutOut.ncard_diff_leadingExponents_le.md#frag-33c2bff0)
+- [`eq_map_and_flat_of_isCutOut`](17-eq_map_and_flat_of_isCutOut.md#frag-1c69b230)
 <!-- /frag:links -->
 
 <a id="frag-e68219c5"></a>

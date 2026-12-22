@@ -41,18 +41,18 @@ content_hash: 1f2a79c5f9b9
 - [`GalLattice.tateDual`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-819d5618)
 
 **Used by:**
-- [`SidePairing`](../../../../New/Congruences/Lifting/SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`Pairing.tateDualSide`](../../../../New/Congruences/Lifting/CupProductBound.lean/06-Pairing.tateDualSide.md#frag-964a786b) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`Pairing.modPairing`](07-Pairing.modPairing-and-1-more.md#frag-9eee32c1)
-- [`New.Selmer.relLength_le_of_comesFromClass`](../../../../New/Congruences/LocalLoss/TateDualBound.lean/05-New.Selmer.relLength_le_of_comesFromClass.md#frag-d272cbbc) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
 - [`cupOrthogonal`](08-cupOrthogonal.md#frag-f3db133b)
+- [`Pairing.tateDualSide`](../../../../New/Congruences/Lifting/CupProductBound.lean/06-Pairing.tateDualSide.md#frag-964a786b) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`SidePairing`](../../../../New/Congruences/Lifting/SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`New.Selmer.relLength_le_of_comesFromClass`](../../../../New/Congruences/LocalLoss/TateDualBound.lean/05-New.Selmer.relLength_le_of_comesFromClass.md#frag-d272cbbc) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-dfce91c8"></a>
 ## 1 · `Pairing` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ca992bc1b629 noted=ca992bc1b629 -->

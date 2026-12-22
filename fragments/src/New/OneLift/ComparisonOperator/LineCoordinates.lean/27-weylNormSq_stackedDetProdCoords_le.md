@@ -59,7 +59,7 @@ content_hash: 58818875d64e
 ## 1 · `weylNormSq_stackedDetProdCoords_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=95048f3b3c0e noted=95048f3b3c0e -->

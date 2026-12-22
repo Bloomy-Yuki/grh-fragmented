@@ -46,7 +46,7 @@ content_hash: 6ab6c2fe486c
 ## 1 · `IsLabel.scaleRoots` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=98ae62919866 noted=98ae62919866 -->

@@ -50,7 +50,7 @@ content_hash: 62db3da20dc5
 ## 1 · `hasAtlas` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=45a1f45ea303 noted=45a1f45ea303 -->

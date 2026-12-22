@@ -53,7 +53,7 @@ content_hash: 446aa3774af8
 ## 1 · `pairWeil_flipScalar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cbac87c1d1ff noted=cbac87c1d1ff -->

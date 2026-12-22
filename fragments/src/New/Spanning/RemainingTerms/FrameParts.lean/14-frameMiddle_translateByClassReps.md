@@ -48,16 +48,16 @@ content_hash: f6ed25ea5145
 - [`classCoord_eq_fromBlocks`](../BorderedDeterminant.lean/07-classCoord_eq_fromBlocks.md#frag-ff874342) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 
 **Used by:**
-- [`frameMiddle_translateByClassReps_sub`](../SchurOrbit.lean/15-frameMiddle_translateByClassReps_sub.md#frag-056040c8) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`frameMiddle_translateByClassReps_mul_classCoordX₀`](15-frameMiddle_translateByClassReps_mul_classCoordX0.md#frag-db042096)
 - [`col_framePartX₀_sub_mem`](16-col_framePartX0_sub_mem.md#frag-dc92759a)
+- [`frameMiddle_translateByClassReps_sub`](../SchurOrbit.lean/15-frameMiddle_translateByClassReps_sub.md#frag-056040c8) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 <!-- /frag:links -->
 
 <a id="frag-44a69b85"></a>
 ## 1 · `frameMiddle_translateByClassReps` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f2881d651d2f noted=f2881d651d2f -->

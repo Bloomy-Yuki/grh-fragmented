@@ -40,35 +40,35 @@ content_hash: 8d264f06732e
 - [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`exists_freeEntries_unipotentOf_eq_shear`](../UnipotentHaarMeasure.lean/11-exists_freeEntries_unipotentOf_eq_shear.md#frag-01164f29) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`sum_isFreeEntry₀_add_sum_diag`](../UnipotentHaarMeasure.lean/09-sum_isFreeEntry0_add_sum_diag.md#frag-047695b3) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`injective_measurePreserving_freeEntries₀`](../UnipotentHaarMeasure.lean/14-injective_measurePreserving_freeEntries0.md#frag-1e290065) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`exists_measurePreserving_linearEquiv_freeEntries`](../UnipotentHaarMeasure.lean/10-exists_measurePreserving_linearEquiv_freeEntries.md#frag-28615884) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`measurePreserving_freeEntries_besselHaar₀`](../UnipotentHaarMeasure.lean/13-measurePreserving_freeEntries_besselHaar0.md#frag-3bf69c0c) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`injective_freeEntries_besselU`](../UnipotentHaarMeasure.lean/16-injective_freeEntries_besselU.md#frag-5d1dd162) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`exists_measurableEquiv_freeEntries_eq_prod`](../UnipotentHaarMeasure.lean/17-exists_measurableEquiv_freeEntries_eq_prod.md#frag-60e6bcb5) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`measurePreserving_freeEntries_besselHaar`](../UnipotentHaarMeasure.lean/18-measurePreserving_freeEntries_besselHaar.md#frag-aafeb073) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 - [`isFreeEntry₀_iff_level`, `isFreeEntry_iff_level`](../UnipotentHaarMeasure.lean/08-continuous_unipotentOf-and-3-more.md#frag-c88edecd) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`sum_isFreeEntry₀_add_sum_diag`](../UnipotentHaarMeasure.lean/09-sum_isFreeEntry0_add_sum_diag.md#frag-681d50bb) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`exists_measurePreserving_linearEquiv_freeEntries`](../UnipotentHaarMeasure.lean/10-exists_measurePreserving_linearEquiv_freeEntries.md#frag-ff56b75a) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`exists_freeEntries_unipotentOf_eq_shear`](../UnipotentHaarMeasure.lean/11-exists_freeEntries_unipotentOf_eq_shear.md#frag-bd7ea5f4) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 - [`injective_freeEntries_besselU0`](../UnipotentHaarMeasure.lean/12-injective_freeEntries_besselU0.md#frag-e0527302) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`inl_ne_coe_isFreeEntry`, `coe_isFreeEntry_ne_eStar`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/19-inl_ne_coe_isFreeEntry-and-2-more.md#frag-0121c69d) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`measurePreserving_freeEntries_besselHaar₀`](../UnipotentHaarMeasure.lean/13-measurePreserving_freeEntries_besselHaar0.md#frag-560412fa) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`injective_measurePreserving_freeEntries₀`](../UnipotentHaarMeasure.lean/14-injective_measurePreserving_freeEntries0.md#frag-1e290065) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`injective_freeEntries_besselU`](../UnipotentHaarMeasure.lean/16-injective_freeEntries_besselU.md#frag-5d1dd162) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`exists_measurableEquiv_freeEntries_eq_prod`](../UnipotentHaarMeasure.lean/17-exists_measurableEquiv_freeEntries_eq_prod.md#frag-ae1b1ff5) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`measurePreserving_freeEntries_besselHaar`](../UnipotentHaarMeasure.lean/18-measurePreserving_freeEntries_besselHaar.md#frag-aafeb073) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [commands](12-actOnCols-and-2-more.md#frag-6b02128f)
+- [`lintegral_dualColumnGaussian_inv_besselHaar`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/09-lintegral_dualColumnGaussian_inv_besselHaar.md#frag-3c628a0d) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`besselU_mul_apply_eq_add`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/05-besselU_mul_apply_eq_add.md#frag-8d46d304) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [commands, `det_toSquareBlockProp_isFreeEntry`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/08-det_toSquareBlockProp_isFreeEntry.md#frag-803b6059) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
 - [`transpose_toSquareBlockProp_mulVec`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/09-transpose_toSquareBlockProp_mulVec.md#frag-049c0b91) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
-- [`exists_box_existsUnique_rowCoords_mem`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/32-exists_box_existsUnique_rowCoords_mem.md#frag-0f36006b) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`freeRowCoords`, `rowCoords`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/12-freeRowCoords-and-2-more.md#frag-dd7039ae) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`measurePreserving_rowCoords`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/13-measurePreserving_rowCoords.md#frag-b20516f0) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`prod_norm_basisScale_sq_div_eq`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/17-prod_norm_basisScale_sq_div_eq.md#frag-8a58b239) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`inl_ne_coe_isFreeEntry`, `coe_isFreeEntry_ne_eStar`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/19-inl_ne_coe_isFreeEntry-and-2-more.md#frag-0121c69d) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`freeBlock`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/23-freeBlock.md#frag-f5705241) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`freeBlock_mulVec`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/24-freeBlock_mulVec-and-1-more.md#frag-bec0a1c7) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`isUnit_basisScale_ratio`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/25-isUnit_basisScale_ratio.md#frag-7c61258a) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`freeLattice`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/26-freeLattice.md#frag-4e8207fe) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
 - [`exists_fundamental_domain_freeLattice`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/27-exists_fundamental_domain_freeLattice.md#frag-160fd94c) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
 - [`rowCoords_fst_mem_freeLattice`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/28-rowCoords_fst_mem_freeLattice.md#frag-2eb8c35e) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
-- [`lintegral_dualColumnGaussian_inv_besselHaar`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/09-lintegral_dualColumnGaussian_inv_besselHaar.md#frag-3c628a0d) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`exists_classUnipotent_frameMatrix_eq`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/08-exists_classUnipotent_frameMatrix_eq.md#frag-4791ff40) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`freeLattice`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/26-freeLattice.md#frag-4e8207fe) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
-- [`rowCoords`, `freeRowCoords`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/12-freeRowCoords-and-2-more.md#frag-50d10fbf) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
-- [`code`](12-actOnCols-and-2-more.md#frag-6b02128f)
-- [`isUnit_basisScale_ratio`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/25-isUnit_basisScale_ratio.md#frag-7c61258a) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
-- [`code`, `det_toSquareBlockProp_isFreeEntry`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/08-det_toSquareBlockProp_isFreeEntry.md#frag-803b6059) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
 - [`exists_rowCoords_fst_eq`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/29-exists_rowCoords_fst_eq.md#frag-85c12f54) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
-- [`prod_norm_basisScale_sq_div_eq`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/17-prod_norm_basisScale_sq_div_eq.md#frag-8a58b239) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
-- [`besselU_mul_apply_eq_add`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/05-besselU_mul_apply_eq_add.md#frag-8d46d304) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
-- [`measurePreserving_rowCoords`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/13-measurePreserving_rowCoords.md#frag-b20516f0) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`exists_box_existsUnique_rowCoords_mem`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/32-exists_box_existsUnique_rowCoords_mem.md#frag-0f36006b) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
 - [`exists_eichler_classUnipotent`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/06-exists_eichler_classUnipotent.md#frag-bbdb2c21) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`freeBlock_mulVec`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/24-freeBlock_mulVec-and-1-more.md#frag-bec0a1c7) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
-- [`freeBlock`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/23-freeBlock.md#frag-f5705241) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`exists_classUnipotent_frameMatrix_eq`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/08-exists_classUnipotent_frameMatrix_eq.md#frag-4791ff40) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-d4bc1ae8"></a>

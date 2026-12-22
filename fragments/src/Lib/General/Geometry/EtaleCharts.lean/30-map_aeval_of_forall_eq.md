@@ -38,15 +38,15 @@ content_hash: 490378e6c5bd
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`EtaleChart.exists_eq_iff_coordinate_eq`](48-EtaleChart.exists_eq_iff_coordinate_eq.md#frag-69f63d59)
 - [`existsUnique_lift_of_etale_polyEval`](31-existsUnique_lift_of_etale_polyEval.md#frag-bb266065)
+- [`EtaleChart.exists_eq_iff_coordinate_eq`](48-EtaleChart.exists_eq_iff_coordinate_eq.md#frag-69f63d59)
 <!-- /frag:links -->
 
 <a id="frag-a3eadd45"></a>
 ## 1 · `map_aeval_of_forall_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c9b0b388a034 noted=c9b0b388a034 -->

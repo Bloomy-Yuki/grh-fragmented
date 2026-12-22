@@ -55,7 +55,7 @@ content_hash: dcf03a41b0e4
 ## 1 · `heisenbergElem_mulVec_single_eStar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=18b6e6441b43 noted=18b6e6441b43 -->

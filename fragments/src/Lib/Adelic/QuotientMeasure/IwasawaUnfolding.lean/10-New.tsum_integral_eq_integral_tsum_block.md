@@ -48,7 +48,7 @@ content_hash: d4b94dce86ce
 ## 1 · `New.tsum_integral_eq_integral_tsum_block` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=366ab211452d noted=366ab211452d -->

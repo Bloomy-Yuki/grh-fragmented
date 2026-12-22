@@ -41,15 +41,15 @@ content_hash: 21db538a3a10
 
 **Used by:**
 - [`exists_three_values`](../../GreenbergWiles/SelmerRelations.lean/08-exists_three_values.md#frag-0b394b5d) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
-- [`isComplexConj_cmConj`](../../../GaloisRep/Main/SelmerModules.lean/03-isComplexConj_cmConj.md#frag-0b59057e) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`cmConj`](../../../GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-0c053a8a) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`isComplexConj_cmConj`](../../../GaloisRep/Main/SelmerModules.lean/03-isComplexConj_cmConj.md#frag-0b59057e) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 <!-- /frag:links -->
 
 <a id="frag-c058cea4"></a>
 ## 1 · `exists_isComplexConj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db29dc71fdf4 noted=db29dc71fdf4 -->

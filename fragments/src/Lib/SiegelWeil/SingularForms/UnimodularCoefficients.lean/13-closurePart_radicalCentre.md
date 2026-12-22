@@ -52,7 +52,7 @@ content_hash: ca1ca7f7addc
 ## 1 · `closurePart_radicalCentre` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e7d1f54d7d99 noted=e7d1f54d7d99 -->

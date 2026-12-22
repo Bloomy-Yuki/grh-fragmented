@@ -41,16 +41,16 @@ content_hash: e5e9de9e60bf
 - [`liftInPairs`](08-liftInPairs-and-1-more.md#frag-861422f2)
 
 **Used by:**
-- [`map_ofPairs`](20-map_ofPairs.md#frag-5d2d73a3)
-- [`doubleLiftChain_eq_zero_of_ramified`](../../../../New/UpperBound/Objects/CharactersAtLevel.lean/10-doubleLiftChain_eq_zero_of_ramified.md#frag-75640f7d) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
 - [`lift_ofPairs`](19-lift_ofPairs.md#frag-caf595c1)
+- [`map_ofPairs`](20-map_ofPairs.md#frag-bfac33d4)
+- [`doubleLiftChain_eq_zero_of_ramified`](../../../../New/UpperBound/Objects/CharactersAtLevel.lean/10-doubleLiftChain_eq_zero_of_ramified.md#frag-75640f7d) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-d4d74d87"></a>
 ## 1 · `ofPairs` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b6d2e02bbe46 noted=b6d2e02bbe46 -->

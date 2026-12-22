@@ -31,7 +31,7 @@
 | 19 | [`New.integral_conj_weightMinors_lowestKType_mul_dsCoeff`](19-New.integral_conj_weightMinors_lowestKType_mul_dsCoeff.md) | theorem | 499–511 | — | — | ⬜ | *not described yet* |
 | 20 | [`New.integral_conj_weightMinors_mul_dsCoeff_eq_zero`](20-New.integral_conj_weightMinors_mul_dsCoeff_eq_zero.md) | theorem | 514–527 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CasimirEigenfunction.lean](../CasimirEigenfunction.lean/README.md) · [FrobeniusOrbits.lean](../../../General/NumberTheory/FrobeniusOrbits.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`](../CasimirEigenfunction.lean/README.md) · [`src/Lib/General/NumberTheory/FrobeniusOrbits.lean`](../../../General/NumberTheory/FrobeniusOrbits.lean/README.md)
 
-**Used by files:** [SquareIntegrability.lean](../SquareIntegrability.lean/README.md) · [SchurOrthogonality.lean](../../../GLn/SchurModule/SchurOrthogonality.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`](../SquareIntegrability.lean/README.md) · [`src/Lib/GLn/SchurModule/SchurOrthogonality.lean`](../../../GLn/SchurModule/SchurOrthogonality.lean/README.md)
 <!-- /frag:index -->

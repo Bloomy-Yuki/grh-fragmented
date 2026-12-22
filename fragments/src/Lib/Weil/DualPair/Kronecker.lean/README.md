@@ -15,7 +15,7 @@
 | 3 | [`New.U.kroneckerHom`](03-New.U.kroneckerHom.md) | def | 36–50 | — | — | ⬜ | *not described yet* |
 | 4 | [`New.map_kronecker`](04-New.map_kronecker.md) | lemma | 53–58 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CongruenceSubgroups.lean](../../../General/Groups/CongruenceSubgroups.lean/README.md)
+**Uses files:** [`src/Lib/General/Groups/CongruenceSubgroups.lean`](../../../General/Groups/CongruenceSubgroups.lean/README.md)
 
-**Used by files:** [IdeleModulus.lean](../../../Adelic/Adeles/IdeleModulus.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Adeles/IdeleModulus.lean`](../../../Adelic/Adeles/IdeleModulus.lean/README.md)
 <!-- /frag:index -->

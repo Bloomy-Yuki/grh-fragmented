@@ -28,7 +28,7 @@
 | 16 | [`isAffinelyCovered_algPointsOf`](16-isAffinelyCovered_algPointsOf.md) | lemma | 477–512 | — | — | ⬜ | *not described yet* |
 | 17 | [`New.Variety.exists_hom_of_rel`](17-New.Variety.exists_hom_of_rel.md) | lemma | 515–582 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PlaceSpace.lean](../../../Cohomology/ProperBaseChange/PlaceSpace.lean/README.md) · [EtaleCharts.lean](../EtaleCharts.lean/README.md) · [Basic.lean](../../../Shimura/AbelianScheme/Basic.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`](../../../Cohomology/ProperBaseChange/PlaceSpace.lean/README.md) · [`src/Lib/General/Geometry/EtaleCharts.lean`](../EtaleCharts.lean/README.md) · [`src/Lib/Shimura/AbelianScheme/Basic.lean`](../../../Shimura/AbelianScheme/Basic.lean/README.md)
 
-**Used by files:** [ProperFunctors.lean](../../../Cohomology/Etale/ProperFunctors.lean/README.md) · [NoetherNormalization.lean](../../../Cohomology/PointClass/NoetherNormalization.lean/README.md) · [IsogenyFlatness.lean](../../../Shimura/AbelianScheme/IsogenyFlatness.lean/README.md) · [TangentCoordinates.lean](../../../Shimura/AbelianScheme/TangentCoordinates.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/Etale/ProperFunctors.lean`](../../../Cohomology/Etale/ProperFunctors.lean/README.md) · [`src/Lib/Cohomology/PointClass/NoetherNormalization.lean`](../../../Cohomology/PointClass/NoetherNormalization.lean/README.md) · [`src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean`](../../../Shimura/AbelianScheme/IsogenyFlatness.lean/README.md) · [`src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`](../../../Shimura/AbelianScheme/TangentCoordinates.lean/README.md)
 <!-- /frag:index -->

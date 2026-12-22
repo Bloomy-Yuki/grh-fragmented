@@ -51,7 +51,7 @@
 | 39 | [`IsChartOf.exists_mulVec_extendToBPlus_eq_smul`](39-IsChartOf.exists_mulVec_extendToBPlus_eq_smul.md) | lemma | 926–1008 | — | — | ⬜ | *not described yet* |
 | 40 | [`IsChartOf.exists_isPeriodMatrixOf`](40-IsChartOf.exists_isPeriodMatrixOf.md) | lemma | 1011–1101 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HodgeTateJumps.lean](../../Crystalline/HodgeTateJumps.lean/README.md) · [Regularity.lean](../../Crystalline/Regularity.lean/README.md)
+**Uses files:** [`src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`](../../Crystalline/HodgeTateJumps.lean/README.md) · [`src/Lib/PadicHodge/Crystalline/Regularity.lean`](../../Crystalline/Regularity.lean/README.md)
 
-**Used by files:** [KummerChartDeRham.lean](../KummerChartDeRham.lean/README.md) · [PeriodMatrixFrame.lean](../PeriodMatrixFrame.lean/README.md) · [RadiusLemma.lean](../../RadiusLemma.lean/README.md)
+**Used by files:** [`src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`](../KummerChartDeRham.lean/README.md) · [`src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`](../PeriodMatrixFrame.lean/README.md) · [`src/Lib/PadicHodge/RadiusLemma.lean`](../../RadiusLemma.lean/README.md)
 <!-- /frag:index -->

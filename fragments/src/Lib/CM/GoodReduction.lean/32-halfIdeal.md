@@ -47,7 +47,7 @@ content_hash: 892153021c6e
 ## 1 · `halfIdeal` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2b5885875d21 noted=2b5885875d21 -->

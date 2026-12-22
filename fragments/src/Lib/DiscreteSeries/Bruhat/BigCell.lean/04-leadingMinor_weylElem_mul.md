@@ -47,7 +47,7 @@ content_hash: 282b15869c63
 ## 1 · `leadingMinor_weylElem_mul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=78236d8da179 noted=78236d8da179 -->

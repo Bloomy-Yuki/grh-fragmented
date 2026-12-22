@@ -40,15 +40,15 @@ content_hash: 4832a015dab3
 - [`nearOne`](08-fragment-and-1-more.md#frag-eb0b93f2)
 
 **Used by:**
-- [`KummerChart.linearFrob_comp_subtype`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/18-KummerChart.linearFrob_comp_subtype.md#frag-0ef3a5ac) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 - [`PadicPlaceEmbedding.map_nearOne_comap`](../../../GaloisRep/Main/LocalConditions.lean/15-PadicPlaceEmbedding.map_nearOne_comap-and-1-more.md#frag-cf45adc3) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`KummerChart.linearFrob_comp_subtype`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/18-KummerChart.linearFrob_comp_subtype.md#frag-0ef3a5ac) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-c31dec7d"></a>
 ## 1 · `map_nearOne` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ba4a953538e8 noted=ba4a953538e8 -->

@@ -38,20 +38,20 @@ content_hash: 62b675a4ad8c
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_matrix_selmerModule_equiv`](../../../../New/Congruences/Selmer/OneSystem.lean/18-exists_matrix_selmerModule_equiv.md#frag-025be1e7) · `src/New/Congruences/Selmer/OneSystem.lean`
-- [`comp_mem_ribetCocyclesIn_iff`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/15-comp_mem_ribetCocyclesIn_iff.md#frag-5e7eff72) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`mem_obeying_cocycleRelations`](08-mem_obeying_cocycleRelations.md#frag-68b33cca)
-- [`ribetCocyclesIn`](../../../../New/Congruences/LocalLoss/Basic.lean/12-ribetCocyclesIn.md#frag-9bde2d10) · `src/New/Congruences/LocalLoss/Basic.lean`
-- [`mem_ribetCocyclesIn_iff`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/14-mem_ribetCocyclesIn_iff.md#frag-aae1899e) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
 - [`selmerModule`](../../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`mem_obeying_cocycleRelations`](08-mem_obeying_cocycleRelations.md#frag-68b33cca)
+- [`mem_ribetCocyclesIn_iff`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/14-mem_ribetCocyclesIn_iff.md#frag-aae1899e) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`comp_mem_ribetCocyclesIn_iff`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/15-comp_mem_ribetCocyclesIn_iff.md#frag-5e7eff72) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`ribetCocyclesIn`](../../../../New/Congruences/LocalLoss/Basic.lean/12-ribetCocyclesIn.md#frag-9bde2d10) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`mapRel_image_cocycleRelations`](../../../../New/Congruences/Selmer/OneSystem.lean/10-mapRel_image_cocycleRelations.md#frag-d6678792) · `src/New/Congruences/Selmer/OneSystem.lean`
+- [`exists_matrix_selmerModule_equiv`](../../../../New/Congruences/Selmer/OneSystem.lean/18-exists_matrix_selmerModule_equiv.md#frag-025be1e7) · `src/New/Congruences/Selmer/OneSystem.lean`
 <!-- /frag:links -->
 
 <a id="frag-c7062014"></a>
 ## 1 · `cocycleRelations` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=028867486885 noted=028867486885 -->

@@ -46,15 +46,15 @@ content_hash: b1cffa926ba3
 - [`targetParameter_eq`](../../../Reduction/Data/LevelAndTwists.lean/11-targetParameter_eq.md#frag-cb3e895b) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
-- [`isMainSummandWeights_descentPair`](06-isMainSummandWeights_descentPair.md#frag-cded956c)
 - [`countP_low_weights_descentPair`](05-countP_low_weights_descentPair.md#frag-efa5f3c5)
+- [`isMainSummandWeights_descentPair`](06-isMainSummandWeights_descentPair.md#frag-cded956c)
 <!-- /frag:links -->
 
 <a id="frag-a4b9c530"></a>
 ## 1 · `abs_descentPair_weight_add_liftWeight_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=886a55b1de2d noted=886a55b1de2d -->

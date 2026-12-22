@@ -44,7 +44,7 @@ content_hash: a181cf8e1574
 ## 1 · `coord₀_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=030af5355a5a noted=030af5355a5a -->

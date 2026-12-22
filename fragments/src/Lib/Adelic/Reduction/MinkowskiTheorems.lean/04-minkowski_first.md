@@ -46,8 +46,8 @@ content_hash: d4f9f4daa32c
 - [`volume_pi_ball_prod_integral`](03-volume_pi_ball_prod_integral.md#frag-ab821aeb)
 
 **Used by:**
-- [`exists_ne_zero_inv_mulVec_mem`](05-exists_ne_zero_inv_mulVec_mem.md#frag-0b4c26ae)
 - [`Core.two_pow_sq_le_encard_profileBases`](../FiniteVolume.lean/18-Core.two_pow_sq_le_encard_profileBases.md#frag-2dc314de) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`exists_ne_zero_inv_mulVec_mem`](05-exists_ne_zero_inv_mulVec_mem.md#frag-0b4c26ae)
 <!-- /frag:links -->
 
 <a id="frag-aed7e81e"></a>

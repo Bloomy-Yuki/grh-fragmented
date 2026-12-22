@@ -41,17 +41,17 @@ content_hash: 0053e7979dea
 - [`Bmax`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 
 **Used by:**
-- [`IsPotentiallyCrystalline.of_unramified_char`](35-IsPotentiallyCrystalline.of_unramified_char.md#frag-0b1a6e8b)
-- [`one_tmul_mul_toBmaxTensor_mem_dpcris`](34-one_tmul_mul_toBmaxTensor_mem_dpcris.md#frag-62966346)
-- [`isKilledBy_X_sub_C_of_unramified_char`](37-isKilledBy_X_sub_C_of_unramified_char.md#frag-d7de8be9)
 - [`tensorAction_one_tmul_mul_toBmaxTensor`](33-tensorAction_one_tmul_mul_toBmaxTensor.md#frag-fb84ac3a)
+- [`one_tmul_mul_toBmaxTensor_mem_dpcris`](34-one_tmul_mul_toBmaxTensor_mem_dpcris.md#frag-62966346)
+- [`IsPotentiallyCrystalline.of_unramified_char`](35-IsPotentiallyCrystalline.of_unramified_char.md#frag-0b1a6e8b)
+- [`isKilledBy_X_sub_C_of_unramified_char`](37-isKilledBy_X_sub_C_of_unramified_char.md#frag-d7de8be9)
 <!-- /frag:links -->
 
 <a id="frag-eab4fba1"></a>
 ## 1 · `toBmaxTensor` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1292fdad8323 noted=1292fdad8323 -->

@@ -41,15 +41,15 @@ content_hash: ebcfebc697e9
 - [`root_pow_card_pow_pred_eq_one`](../../../../Lib/LocalGL/Green/TauFunctions.lean/20-root_pow_card_pow_pred_eq_one.md#frag-99d5893f) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 
 **Used by:**
-- [`IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots`](06-IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots.md#frag-9d294574)
 - [`IsPrimitivePolynomial.scaleRoots`](04-IsPrimitivePolynomial.scaleRoots.md#frag-f9fbe6a7)
+- [`IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots`](06-IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots.md#frag-9d294574)
 <!-- /frag:links -->
 
 <a id="frag-3d7c4605"></a>
 ## 1 · `IsPrimitivePolynomial.two_le_card_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=22e170ba15fb noted=22e170ba15fb -->

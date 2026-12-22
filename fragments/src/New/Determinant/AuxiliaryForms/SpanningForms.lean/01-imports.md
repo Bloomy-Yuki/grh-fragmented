@@ -38,15 +38,17 @@ content_hash: 23dd99770106
 **Depends on:**
 - [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`](../DiagonalTurns.lean/README.md)
+- [`src/New/Determinant/AuxiliaryForms/FirstPath.lean`](../FirstPath.lean/README.md)
+- [`src/New/Determinant/AuxiliaryForms/LastPath.lean`](../LastPath.lean/README.md)
+- [`src/New/OneLift/ComparisonOperator/FirstFactors.lean`](../../../OneLift/ComparisonOperator/FirstFactors.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-dbe08a98"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b7d403c2290d noted=b7d403c2290d -->
@@ -60,10 +62,7 @@ import New.OneLift.ComparisonOperator.FirstFactors
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-6930f2e9"></a>

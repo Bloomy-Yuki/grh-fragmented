@@ -27,7 +27,7 @@
 | 15 | [`exists_isPathDatum_integral_eq`](15-exists_isPathDatum_integral_eq.md) | lemma | 437–458 | — | — | ⬜ | *not described yet* |
 | 16 | [`exists_isPathDatum_first`](16-exists_isPathDatum_first.md) | lemma | 461–488 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [DeepLevelVanishing.lean](../DeepLevelVanishing.lean/README.md) · [GridFirstColumns.lean](../GridFirstColumns.lean/README.md) · [ChainNorms.lean](../../Chain/ChainNorms.lean/README.md)
+**Uses files:** [`src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`](../DeepLevelVanishing.lean/README.md) · [`src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`](../GridFirstColumns.lean/README.md) · [`src/New/Determinant/Chain/ChainNorms.lean`](../../Chain/ChainNorms.lean/README.md)
 
-**Used by files:** [SpanningForms.lean](../SpanningForms.lean/README.md)
+**Used by files:** [`src/New/Determinant/AuxiliaryForms/SpanningForms.lean`](../SpanningForms.lean/README.md)
 <!-- /frag:index -->

@@ -60,7 +60,7 @@ content_hash: 3645a9da4039
 ## 1 · `exists_isPathDatum_first` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f9ad6a6dfbc4 noted=f9ad6a6dfbc4 -->

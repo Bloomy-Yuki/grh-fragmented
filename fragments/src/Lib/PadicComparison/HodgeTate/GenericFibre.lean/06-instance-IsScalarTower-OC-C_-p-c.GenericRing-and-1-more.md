@@ -44,14 +44,14 @@ content_hash: e2ae1f4222a2
 - [`New.Variety.powers_le_comap_powers`](../../../General/Algebra/CohomologyBaseChange.lean/20-New.Variety.powers_le_comap_powers.md#frag-40e385dc) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 
 **Used by:**
-- [`thickeningProj`, `Thickening`](09-Thickening-and-2-more.md#frag-0d098326)
-- [`exact_mulMu_proj`](33-exact_mulMu_proj.md#frag-106c1e15)
 - [`thetaGeneric_algebraMap_ainf`](07-thetaGeneric_algebraMap_ainf.md#frag-28e3999e)
-- [`mapThickening`](18-mapThickening.md#frag-62dfeac0)
-- [`thickeningProj_mapThickening`](19-thickeningProj_mapThickening.md#frag-67ba5cb5)
+- [`thetaGeneric_mu`](08-thetaGeneric_mu.md#frag-c3b3791f)
+- [`Thickening`, `thickeningProj`](09-Thickening-and-2-more.md#frag-68078f71)
 - [`ker_thetaGeneric_eq_span_xi`](11-ker_thetaGeneric_eq_span_xi.md#frag-8621f0b2)
 - [`thickeningProj_surjective_and_ker_thetaGeneric`](12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-b01802df)
-- [`thetaGeneric_mu`](08-thetaGeneric_mu.md#frag-c3b3791f)
+- [`mapThickening`](18-mapThickening.md#frag-62dfeac0)
+- [`thickeningProj_mapThickening`](19-thickeningProj_mapThickening.md#frag-67ba5cb5)
+- [`exact_mulMu_proj`](33-exact_mulMu_proj.md#frag-106c1e15)
 <!-- /frag:links -->
 
 <a id="frag-93aeac04"></a>

@@ -53,40 +53,40 @@ content_hash: 0f6495bcfa04
 - [`lCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
-- [`integral_thetaIntegral_lineRadical`](../ConstantTerm.lean/09-integral_thetaIntegral_lineRadical.md#frag-2c900a0d) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`planeConstantTerm`](../LargeSideConstantTerm.lean/05-planeConstantTerm.md#frag-3d10d028) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`hasSum_constTermAt`](../ConstantTerm.lean/06-hasSum_constTermAt.md#frag-60070b85) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`constTermAt`](../ConstantTerm.lean/03-constTermAt.md#frag-aac784e3) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`integral_thetaSmall_lineRadical_eq_mul_thetaSmall`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/14-integral_thetaSmall_lineRadical_eq_mul_thetaSmall.md#frag-bff12f88) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`lineSum_smul`](../ConstantTerm.lean/34-lineSum_smul.md#frag-d8658c69) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`RowColExchangeIdentity.of_planeConstantTerm_eq`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/16-RowColExchangeIdentity.of_planeConstantTerm_eq.md#frag-e472cec2) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`thetaTerm_lineRadical`](../ConstantTerm.lean/04-thetaTerm_lineRadical.md#frag-f0ee6b20) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`exists_equalRankThetaRatio_add_plane`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/22-exists_equalRankThetaRatio_add_plane.md#frag-f3a4aee8) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`constTermAt_smul_k`](../ConstantTerm.lean/08-constTermAt_smul_k.md#frag-f43acc0e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`constTermAt_eq_integral`](../ConstantTerm.lean/05-constTermAt_eq_integral.md#frag-f7d5ab9a) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`exists_unfold_constant_term`](../ConstantTerm.lean/38-exists_unfold_constant_term.md#frag-04dfc1b9) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`theta_lineTerm_levi`](../LargeSideConstantTerm.lean/10-theta_lineTerm_levi.md#frag-179e8518) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`eq_one_of_levi_mem_radical`](../ConstantTerm.lean/21-eq_one_of_levi_mem_radical.md#frag-1c89a2c3) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`continuous_lineLevi`](../ConstantTerm.lean/26-continuous_lineLevi.md#frag-1cddf745) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`exists_radicalElement_eq_mul_lineLevi`](../ConstantTerm.lean/29-exists_radicalElement_eq_mul_lineLevi.md#frag-2c5518fd) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`exists_planeConstantTerm_eq_integral`](../LargeSideConstantTerm.lean/29-exists_planeConstantTerm_eq_integral.md#frag-31593ac5) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`hasSum_constTermAt`](../ConstantTerm.lean/06-hasSum_constTermAt.md#frag-8244f75d) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`constTermAt_smul_k`](../ConstantTerm.lean/08-constTermAt_smul_k.md#frag-f43acc0e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`integral_thetaIntegral_lineRadical`](../ConstantTerm.lean/09-integral_thetaIntegral_lineRadical.md#frag-872ecc25) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`lineSum_smul`](../ConstantTerm.lean/34-lineSum_smul.md#frag-d8658c69) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`planeConstantTerm`](../LargeSideConstantTerm.lean/05-planeConstantTerm.md#frag-3d10d028) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`integral_thetaSmall_lineRadical_eq_mul_thetaSmall`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/14-integral_thetaSmall_lineRadical_eq_mul_thetaSmall.md#frag-bff12f88) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`RowColExchangeIdentity.of_planeConstantTerm_eq`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/16-RowColExchangeIdentity.of_planeConstantTerm_eq.md#frag-e472cec2) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`exists_equalRankThetaRatio_add_plane`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/22-exists_equalRankThetaRatio_add_plane.md#frag-f3a4aee8) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`lintegral_radicalHaar_conj_lineLevi`](../ConstantTerm.lean/20-lintegral_radicalHaar_conj_lineLevi.md#frag-58a4d4c1) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`lineLevi_mem_lineStabilizer`](../ConstantTerm.lean/28-lineLevi_mem_lineStabilizer.md#frag-6cdc370d) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`tsum_lineValue_poisson`](../LargeSideConstantTerm.lean/11-tsum_lineValue_poisson.md#frag-7ecf208c) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`exists_integral_lineStabilizer`](../ConstantTerm.lean/31-exists_integral_lineStabilizer.md#frag-83b2614f) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`lineLevi_inv_mul_lAdelic_mul_levi`](05-lineLevi_inv_mul_lAdelic_mul_levi.md#frag-bdd4bf0f)
-- [`lineLevi_inv_mul_kAdelic_mul_levi`](04-lineLevi_inv_mul_kAdelic_mul_levi.md#frag-e42e869b)
-- [`lineTerm_pairWeil_levi`](06-lineTerm_pairWeil_levi.md#frag-ec3e4acd)
+- [`eq_one_of_levi_mem_radical`](../ConstantTerm.lean/21-eq_one_of_levi_mem_radical.md#frag-ef148f5d) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`continuous_lineLevi`](../ConstantTerm.lean/26-continuous_lineLevi.md#frag-3ea8c0a9) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`exists_eq_radicalElement_mul_lineLevi_mul`](../ConstantTerm.lean/27-exists_eq_radicalElement_mul_lineLevi_mul.md#frag-f003674c) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`tsum_lineTerm`](12-tsum_lineTerm.md#frag-176839f7)
-- [`lineTerm_pairWeil_radicalElement`](../ConstantTerm.lean/36-lineTerm_pairWeil_radicalElement.md#frag-82bab0a6) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`lineTerm_eq_comp_zeroTerm`](11-lineTerm_eq_comp_zeroTerm.md#frag-8add3670)
-- [`exists_lineTerm_localDatum`](../LineGaussSums.lean/20-exists_lineTerm_localDatum.md#frag-98552bc2) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`lineLevi_mem_lineStabilizer`](../ConstantTerm.lean/28-lineLevi_mem_lineStabilizer.md#frag-6cdc370d) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`exists_radicalElement_eq_mul_lineLevi`](../ConstantTerm.lean/29-exists_radicalElement_eq_mul_lineLevi.md#frag-2c5518fd) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`exists_integral_lineStabilizer`](../ConstantTerm.lean/31-exists_integral_lineStabilizer.md#frag-83b2614f) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`exists_unfold_constant_term`](../ConstantTerm.lean/38-exists_unfold_constant_term.md#frag-04dfc1b9) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`theta_lineTerm_levi`](../LargeSideConstantTerm.lean/10-theta_lineTerm_levi.md#frag-7f198e68) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`tsum_lineValue_poisson`](../LargeSideConstantTerm.lean/11-tsum_lineValue_poisson.md#frag-7ecf208c) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`exists_planeConstantTerm_eq_integral`](../LargeSideConstantTerm.lean/29-exists_planeConstantTerm_eq_integral.md#frag-31593ac5) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`lineLevi_inv_mul_kAdelic_mul_levi`](04-lineLevi_inv_mul_kAdelic_mul_levi.md#frag-e42e869b)
+- [`lineLevi_inv_mul_lAdelic_mul_levi`](05-lineLevi_inv_mul_lAdelic_mul_levi.md#frag-bdd4bf0f)
+- [`lineTerm_pairWeil_levi`](06-lineTerm_pairWeil_levi.md#frag-f80afb7f)
 - [`lineSum_splittingLine`](../ConstantTerm.lean/33-lineSum_splittingLine.md#frag-be89abb3) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
-- [`lineTermReal_true_eq_realTargetZeroTerm`](../../../Weil/MixedModel/TargetZeroTerm.lean/07-lineTermReal_true_eq_realTargetZeroTerm.md#frag-dc339633) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`lineTerm_pairWeil_radicalElement`](../ConstantTerm.lean/36-lineTerm_pairWeil_radicalElement.md#frag-e3629050) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`lineValue`](../LargeSideConstantTerm.lean/09-lineValue.md#frag-dff5ff91) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`exists_lineValue_eq`](../LargeSideConstantTerm.lean/16-exists_lineValue_eq.md#frag-ec0781cb) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`exists_lineTerm_localDatum`](../LineGaussSums.lean/20-exists_lineTerm_localDatum.md#frag-98552bc2) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`lineTerm_eq_comp_zeroTerm`](11-lineTerm_eq_comp_zeroTerm.md#frag-8add3670)
+- [`tsum_lineTerm`](12-tsum_lineTerm.md#frag-176839f7)
 - [`lineTerm_eq_slice`](14-lineTerm_eq_slice.md#frag-f3a64c3f)
+- [`lineTermReal_true_eq_realTargetZeroTerm`](../../../Weil/MixedModel/TargetZeroTerm.lean/07-lineTermReal_true_eq_realTargetZeroTerm.md#frag-dc339633) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-64c14cf2"></a>

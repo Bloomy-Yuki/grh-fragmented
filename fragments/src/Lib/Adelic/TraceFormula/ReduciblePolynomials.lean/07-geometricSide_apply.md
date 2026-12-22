@@ -46,17 +46,17 @@ content_hash: 6fe4541862da
 - [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 
 **Used by:**
-- [`geometricSide_translate`](10-geometricSide_translate.md#frag-19d32165)
-- [`geometricSide_coe_finset`](08-geometricSide_coe_finset.md#frag-4029adce)
-- [`geometricSide_singleton_eq_zero_of_forall`](11-geometricSide_singleton_eq_zero_of_forall.md#frag-b1a583bc)
 - [`volume_mul_trace_eq`](../OrbitalUnfolding.lean/14-volume_mul_trace_eq.md#frag-d22fbce9) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`geometricSide_coe_finset`](08-geometricSide_coe_finset.md#frag-4029adce)
+- [`geometricSide_translate`](10-geometricSide_translate.md#frag-19d32165)
+- [`geometricSide_singleton_eq_zero_of_forall`](11-geometricSide_singleton_eq_zero_of_forall.md#frag-b1a583bc)
 <!-- /frag:links -->
 
 <a id="frag-40454ac3"></a>
 ## 1 · `geometricSide_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=70a6e4e05ebb noted=70a6e4e05ebb -->

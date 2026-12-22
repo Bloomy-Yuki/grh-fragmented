@@ -39,8 +39,8 @@ content_hash: 3bb4ec63f05f
 - [`enumSubset`](15-enumSubset.md#frag-f2802ed8)
 
 **Used by:**
-- [`det_fromCols_eq_sum_minors`](19-det_fromCols_eq_sum_minors.md#frag-5ea216cf)
 - [`det_mul_eq_sum_minors`](17-det_mul_eq_sum_minors.md#frag-bb63f4cd)
+- [`det_fromCols_eq_sum_minors`](19-det_fromCols_eq_sum_minors.md#frag-5ea216cf)
 <!-- /frag:links -->
 
 <a id="frag-95ff39b1"></a>

@@ -40,7 +40,7 @@ content_hash: 9e55b309e1ff
 - [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
-- [`shapiroH2`, `shapiroZ1`](06-shapiroZ1-and-2-more.md#frag-162331cf)
+- [`shapiroZ1`, `shapiroH2`](06-shapiroZ1-and-2-more.md#frag-1aaf7035)
 - [`shapiro_H0`](08-shapiro_H0.md#frag-3558660b)
 - [`DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le`](../../LocalDuality/DualityInequality.lean/03-DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le.md#frag-79971350) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 <!-- /frag:links -->
@@ -49,7 +49,7 @@ content_hash: 9e55b309e1ff
 ## 1 · `funModule_apply_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=02f960448a58 noted=02f960448a58 -->

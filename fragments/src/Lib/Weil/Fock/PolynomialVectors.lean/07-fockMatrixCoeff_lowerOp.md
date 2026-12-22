@@ -45,11 +45,11 @@ content_hash: c936a4c284ab
 - [`conj_modelInner`](../../Construction/HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-8dc8d1ef) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
-- [`fockInner_lowerOp_eq_of_hasDerivAt`](18-fockInner_lowerOp_eq_of_hasDerivAt.md#frag-22af2b77)
 - [`fockMatrixCoeff_pderiv`](../OscillatorPair.lean/08-fockMatrixCoeff_pderiv.md#frag-7315f66f) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`hasDerivAt_realWeil`](19-hasDerivAt_realWeil.md#frag-8277e317)
 - [`fockMatrixCoeff_raiseOp_lowerOp`](08-fockMatrixCoeff_raiseOp_lowerOp.md#frag-842ceefc)
 - [`fockInner_X_mul`](09-fockInner_X_mul.md#frag-9f8a9919)
+- [`fockInner_lowerOp_eq_of_hasDerivAt`](18-fockInner_lowerOp_eq_of_hasDerivAt.md#frag-22af2b77)
+- [`hasDerivAt_realWeil`](19-hasDerivAt_realWeil.md#frag-8277e317)
 <!-- /frag:links -->
 
 <a id="frag-29f5f3f7"></a>

@@ -44,15 +44,15 @@ content_hash: 4e59dd4fa1cf
 - [`letterRep_map`](../TwistingData.lean/17-letterRep_map-and-3-more.md#frag-8ebe016c) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
-- [`exists_isEdgeCondition`](../ElementaryDivisorTheorem.lean/35-exists_isEdgeCondition.md#frag-49fa359d) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 - [`exists_originFunctions_factorization_det_dvd`](36-exists_originFunctions_factorization_det_dvd.md#frag-80f582eb)
+- [`exists_isEdgeCondition`](../ElementaryDivisorTheorem.lean/35-exists_isEdgeCondition.md#frag-49fa359d) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-edd278c0"></a>
 ## 1 · `residue_mem_translatesIn` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=79eca83bb242 noted=79eca83bb242 -->

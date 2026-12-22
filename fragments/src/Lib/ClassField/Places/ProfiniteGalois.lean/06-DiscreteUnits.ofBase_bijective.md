@@ -41,14 +41,14 @@ content_hash: 9fd8b869f414
 
 **Used by:**
 - [`QZChar.exists_eq_cyclicClass_of_resH2_eq_zero`](../../GaloisCohomology/KummerCyclicClasses.lean/22-QZChar.exists_eq_cyclicClass_of_resH2_eq_zero.md#frag-24665466) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
-- [`exists_kummer_root`](../../GreenbergWiles/SplitPrimeReciprocity.lean/17-exists_kummer_root.md#frag-298275ad) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`cyclicClass_eq_zero_iff_norm`](../../GaloisCohomology/KummerCyclicClasses.lean/26-cyclicClass_eq_zero_iff_norm.md#frag-36e71151) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
-- [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-7144f842) · `src/Lib/ClassField/Local/InvariantMap.lean`
-- [`exists_unit_pow_eq_of_nsmul_eq_ofBase`](../../Global/ExistenceTheorem.lean/21-exists_unit_pow_eq_of_nsmul_eq_ofBase.md#frag-a315aad8) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`card_kummer_cocycles`](../../LocalDuality/KummerFiniteness.lean/08-card_kummer_cocycles.md#frag-b522362b) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
 - [`New.tate_index_formula_norm`](../../GaloisCohomology/TateIndexFormula.lean/12-New.tate_index_formula_norm.md#frag-d1b562ac) · `src/Lib/ClassField/GaloisCohomology/TateIndexFormula.lean`
-- [`artin_reciprocity_of_mem_component`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/14-artin_reciprocity_of_mem_component.md#frag-f3329d24) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`exists_unit_pow_eq_of_nsmul_eq_ofBase`](../../Global/ExistenceTheorem.lean/21-exists_unit_pow_eq_of_nsmul_eq_ofBase.md#frag-a315aad8) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`exists_surjective_sUnit_to_fixedSUnits`](../../GreenbergWiles/SelmerLevels.lean/24-exists_surjective_sUnit_to_fixedSUnits.md#frag-fae03bb4) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`exists_kummer_root`](../../GreenbergWiles/SplitPrimeReciprocity.lean/17-exists_kummer_root.md#frag-298275ad) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
+- [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-7144f842) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`card_kummer_cocycles`](../../LocalDuality/KummerFiniteness.lean/08-card_kummer_cocycles.md#frag-b522362b) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
+- [`artin_reciprocity_of_mem_component`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/14-artin_reciprocity_of_mem_component.md#frag-f3329d24) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-5d68df92"></a>

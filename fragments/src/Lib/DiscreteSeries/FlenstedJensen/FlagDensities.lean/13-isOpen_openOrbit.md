@@ -40,17 +40,17 @@ content_hash: e62e75952154
 - [`openOrbit_mem_nhds`](11-openOrbit_mem_nhds.md#frag-2aff8300)
 
 **Used by:**
-- [`lintegral_openOrbit_le`](15-lintegral_openOrbit_le.md#frag-635e19c3)
-- [`integral_eq_sub_setIntegral_compl_openOrbit`](21-integral_eq_sub_setIntegral_compl_openOrbit.md#frag-6fc82440)
-- [`lintegral_mul_left_eq_setLIntegral_openOrbit`](17-lintegral_mul_left_eq_setLIntegral_openOrbit.md#frag-78edba9b)
 - [`exists_entry_large_outside_orbit`](../../Character/OpenOrbitIntegral.lean/18-exists_entry_large_outside_orbit.md#frag-cb2d86ac) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`lintegral_openOrbit_le`](15-lintegral_openOrbit_le.md#frag-635e19c3)
+- [`lintegral_mul_left_eq_setLIntegral_openOrbit`](17-lintegral_mul_left_eq_setLIntegral_openOrbit.md#frag-78edba9b)
+- [`integral_eq_sub_setIntegral_compl_openOrbit`](21-integral_eq_sub_setIntegral_compl_openOrbit.md#frag-6fc82440)
 <!-- /frag:links -->
 
 <a id="frag-4b47fab5"></a>
 ## 1 · `isOpen_openOrbit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d699bc294a87 noted=d699bc294a87 -->

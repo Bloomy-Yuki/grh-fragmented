@@ -42,18 +42,18 @@ content_hash: ee79c5e35a8f
 - [`FrobGroup`, `FrobGroup.snd`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 
 **Used by:**
-- [`TateTwist.pow_smul_eq_zero`](18-TateTwist.pow_smul_eq_zero.md#frag-0693fe71)
-- [`Hom.wittMap_letterProj`](../Kisin/Modules.lean/20-mem_letterPart_iff_mulZeta-and-2-more.md#frag-09f509d6) · `src/Lib/PadicHodge/Kisin/Modules.lean`
-- [`smul_letterProj`](../Kisin/Modules.lean/21-smul_letterProj.md#frag-1617aa80) · `src/Lib/PadicHodge/Kisin/Modules.lean`
-- [`wittPairing_letterProj_left`](../../../New/Congruences/Lifting/HodgeExpansion.lean/03-wittPairing_letterProj_left.md#frag-2a8620db) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`instance [SMul (FrobGroup Γ) R] [SMulDistribClass (FrobGrou…`](10-instance-SMul-FrobGroup-R-SMulDistribClass-FrobGrou.md#frag-55eb6a80)
-- [`letterProj_mem_letterPart`](../Kisin/Modules.lean/24-letterProj_mem_letterPart.md#frag-aafaf8e9) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`TateTwist.pow_smul_eq_zero`](18-TateTwist.pow_smul_eq_zero.md#frag-0693fe71)
 - [`TateTwist.eventually_map_smul_sub_mem_smallPart`](25-TateTwist.eventually_map_smul_sub_mem_smallPart.md#frag-b92201e9)
 - [`Hom.wittMap_smul`](../Kisin/Modules.lean/16-Hom.wittMap_smul-and-2-more.md#frag-f8f288dd) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Hom.wittMap_letterProj`](../Kisin/Modules.lean/20-mem_letterPart_iff_mulZeta-and-2-more.md#frag-09f509d6) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`smul_letterProj`](../Kisin/Modules.lean/21-smul_letterProj.md#frag-1617aa80) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`letterProj_mem_letterPart`](../Kisin/Modules.lean/24-letterProj_mem_letterPart.md#frag-aafaf8e9) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`wittPairing_letterProj_left`](../../../New/Congruences/Lifting/HodgeExpansion.lean/03-wittPairing_letterProj_left.md#frag-2a8620db) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`wittFst_smul`](../../../New/Congruences/Lifting/CupProductBound.lean/10-wittFst_smul.md#frag-3a815584) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`map_wittPairing_extensionForm`](../../../New/Congruences/Lifting/SidePoints.lean/39-map_wittPairing_extensionForm.md#frag-9ef8dbb8) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`wittPairing_constantAt_one`](../../../New/Congruences/Lifting/SidePoints.lean/38-wittPairing_constantAt_one.md#frag-b59fab46) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`wittFst_inclKer`, `wittPairing_wittFst_mulZeta`](../../../New/Congruences/Lifting/SidePoints.lean/15-wittFst_inclKer-and-2-more.md#frag-b6de8f8d) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`wittPairing_constantAt_one`](../../../New/Congruences/Lifting/SidePoints.lean/38-wittPairing_constantAt_one.md#frag-b59fab46) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`map_wittPairing_extensionForm`](../../../New/Congruences/Lifting/SidePoints.lean/39-map_wittPairing_extensionForm.md#frag-9ef8dbb8) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`TateTwist.phi_smul_oneTmul`](20-TateTwist.oneTmul_surjective-and-3-more.md#frag-5a30560c)
 <!-- /frag:links -->
 

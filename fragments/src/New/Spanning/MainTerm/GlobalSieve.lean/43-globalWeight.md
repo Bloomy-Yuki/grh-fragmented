@@ -42,20 +42,20 @@ content_hash: bd540090e0ce
 - [`finHeadWeight`](../../Unfolding/BesselLevelStructure.lean/18-finHeadWeight.md#frag-2f042f1c) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 
 **Used by:**
-- [`isIntegral_headProduct_and_norm_le`](46-isIntegral_headProduct_and_norm_le.md#frag-07bdfc39)
-- [`sum_globalWeight_le`](48-sum_globalWeight_le.md#frag-1c914de7)
-- [`globalWeight_scaledHead`](45-globalWeight_scaledHead.md#frag-1c9c54a6)
-- [`sq_sum_globalWeight_le`](50-sq_sum_globalWeight_le.md#frag-6c7c4e85)
-- [`globalWeight_scaledHead_le`](47-globalWeight_scaledHead_le.md#frag-91e37db8)
-- [`sieve`](51-sieve.md#frag-aaf1ea06)
 - [`globalWeight_nonneg`](44-globalWeight_nonneg.md#frag-dad608a3)
+- [`globalWeight_scaledHead`](45-globalWeight_scaledHead.md#frag-1c9c54a6)
+- [`isIntegral_headProduct_and_norm_le`](46-isIntegral_headProduct_and_norm_le.md#frag-07bdfc39)
+- [`globalWeight_scaledHead_le`](47-globalWeight_scaledHead_le.md#frag-91e37db8)
+- [`sum_globalWeight_le`](48-sum_globalWeight_le.md#frag-1c914de7)
+- [`sq_sum_globalWeight_le`](50-sq_sum_globalWeight_le.md#frag-6c7c4e85)
+- [`sieve`](51-sieve.md#frag-aaf1ea06)
 <!-- /frag:links -->
 
 <a id="frag-045ebe9b"></a>
 ## 1 · `globalWeight` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fb24ccced7ea noted=fb24ccced7ea -->

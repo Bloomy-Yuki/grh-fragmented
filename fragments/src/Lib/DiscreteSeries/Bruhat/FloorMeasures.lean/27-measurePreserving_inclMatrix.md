@@ -41,16 +41,16 @@ content_hash: 3e5c950f8a2c
 **Used by:**
 - [`leFibreMeasure_coords`](../FloorFibre.lean/03-leFibreMeasure_coords.md#frag-0b490b01) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
 - [`map_inclMatrix_eq_floorVolume`](29-map_inclMatrix_eq_floorVolume.md#frag-9b485559)
-- [`Place.isDisintegration_map_quadricMeasure`](../../../SiegelWeil/OneVector/StandardQuadrics.lean/02-Place.isDisintegration_map_quadricMeasure.md#frag-c17ca76c) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
-- [`HyperbolicBasis.map_floorBasis_volume`](36-HyperbolicBasis.map_floorBasis_volume.md#frag-dccac244)
 - [`HyperbolicBasis.measurePreserving_mulVec`](35-HyperbolicBasis.measurePreserving_mulVec.md#frag-f88bf092)
+- [`HyperbolicBasis.map_floorBasis_volume`](36-HyperbolicBasis.map_floorBasis_volume.md#frag-dccac244)
+- [`Place.isDisintegration_map_quadricMeasure`](../../../SiegelWeil/OneVector/StandardQuadrics.lean/02-Place.isDisintegration_map_quadricMeasure.md#frag-c17ca76c) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
 <!-- /frag:links -->
 
 <a id="frag-59752bc4"></a>
 ## 1 · `measurePreserving_inclMatrix` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=015c0950db1f noted=015c0950db1f -->

@@ -42,15 +42,15 @@ content_hash: 0b602b5260b7
 - [`continuous_subst_of_constantCoeff_eq_zero`](../../../../Lib/General/Algebra/SeriesCongruences.lean/18-continuous_subst_of_constantCoeff_eq_zero.md#frag-74825ce0) · `src/Lib/General/Algebra/SeriesCongruences.lean`
 
 **Used by:**
-- [`dvd_coeff_subst_couplingSum`](14-dvd_coeff_subst_couplingSum.md#frag-204af698)
 - [`rescale_couplingSum`](07-rescale_couplingSum.md#frag-347df845)
+- [`dvd_coeff_subst_couplingSum`](14-dvd_coeff_subst_couplingSum.md#frag-204af698)
 <!-- /frag:links -->
 
 <a id="frag-6ff42be3"></a>
 ## 1 · `hasSum_subst_couplingSum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bf739adee4da noted=bf739adee4da -->

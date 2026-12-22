@@ -52,7 +52,7 @@ content_hash: b2c51ad5948f
 ## 1 · `exists_isTwistedReduction` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aa6bf0519be2 noted=aa6bf0519be2 -->

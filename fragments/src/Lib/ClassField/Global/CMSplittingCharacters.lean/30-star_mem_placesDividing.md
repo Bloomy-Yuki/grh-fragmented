@@ -43,18 +43,18 @@ content_hash: 65412ff1e562
 - [`placesDividing`](../../../GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
-- [`exists_length_cocycles_le`](../../../../New/Congruences/Selmer/Count.lean/16-exists_length_cocycles_le.md#frag-06c84d5c) · `src/New/Congruences/Selmer/Count.lean`
 - [`add_conjGal_mem_evenClasses`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/02-add_conjGal_mem_evenClasses.md#frag-2153ad2b) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
+- [`notMem_and_star_notMem_range_union_places`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/08-notMem_and_star_notMem_range_union_places.md#frag-dc9191da) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`natCast_notMem_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/20-natCast_notMem_of_mem_conjClosure.md#frag-6267eeaa) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`tiedSetting_avoids`](../../../../New/Congruences/Selmer/Count.lean/12-tiedSetting_avoids.md#frag-d4c7a65b) · `src/New/Congruences/Selmer/Count.lean`
-- [`notMem_and_star_notMem_range_union_places`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/08-notMem_and_star_notMem_range_union_places.md#frag-dc9191da) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`exists_length_cocycles_le`](../../../../New/Congruences/Selmer/Count.lean/16-exists_length_cocycles_le.md#frag-06c84d5c) · `src/New/Congruences/Selmer/Count.lean`
 <!-- /frag:links -->
 
 <a id="frag-41a329b0"></a>
 ## 1 · `star_mem_placesDividing` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2462bf2f37bc noted=2462bf2f37bc -->

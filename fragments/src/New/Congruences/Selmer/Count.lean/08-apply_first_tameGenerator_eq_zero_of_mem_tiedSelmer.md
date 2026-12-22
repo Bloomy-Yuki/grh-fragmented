@@ -47,15 +47,15 @@ content_hash: 406128778c39
 - [`mem_obeying`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-e693aef7) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 
 **Used by:**
-- [`mirrorForm_self_eq_zero`](../Mirror.lean/18-mirrorForm_self_eq_zero.md#frag-2bf7897b) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`mem_selmerModule_erase`](09-mem_selmerModule_erase.md#frag-4a2f5bb5)
+- [`mirrorForm_self_eq_zero`](../Mirror.lean/18-mirrorForm_self_eq_zero.md#frag-2bf7897b) · `src/New/Congruences/Selmer/Mirror.lean`
 <!-- /frag:links -->
 
 <a id="frag-c4bb1959"></a>
 ## 1 · `apply_first_tameGenerator_eq_zero_of_mem_tiedSelmer` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ff566bf3ba5c noted=ff566bf3ba5c -->

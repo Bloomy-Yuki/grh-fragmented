@@ -46,11 +46,11 @@ content_hash: be94d41053b8
 
 **Used by:**
 - [`HasBoundedIncrements.frobPower_mul_slope_le`](25-HasBoundedIncrements.frobPower_mul_slope_le.md#frag-0588e2fd)
-- [`HasBoundedIncrements.weight_zeroOrder_mul_card_le`](43-HasBoundedIncrements.weight_zeroOrder_mul_card_le.md#frag-36e86cf5)
+- [`HasBoundedIncrements.two_le_card_mul_frobPower_mul_slope`](26-HasBoundedIncrements.two_le_card_mul_frobPower_mul_slope.md#frag-c029d0f2)
 - [`HasBoundedIncrements.aeval_mem_and_sub_mem_iteratedGaussFiltration`](30-HasBoundedIncrements.aeval_mem_and_sub_mem_iteratedGaussFilt.md#frag-51ca31a8)
 - [`HasBoundedIncrements.subst_swapVar_mem_iteratedGaussFiltration`](35-HasBoundedIncrements.subst_swapVar_mem_iteratedGaussFiltrati.md#frag-b159881b)
-- [`HasBoundedIncrements.two_le_card_mul_frobPower_mul_slope`](26-HasBoundedIncrements.two_le_card_mul_frobPower_mul_slope.md#frag-c029d0f2)
 - [`HasBoundedIncrements.add_le_sub_zeroOrder_mul_slope_add_two`](36-HasBoundedIncrements.add_le_sub_zeroOrder_mul_slope_add_two.md#frag-da031c04)
+- [`HasBoundedIncrements.weight_zeroOrder_mul_card_le`](43-HasBoundedIncrements.weight_zeroOrder_mul_card_le.md#frag-36e86cf5)
 - [`HasBoundedIncrements.shiftCoeff_aeval_mem`](37-HasBoundedIncrements.shiftCoeff_aeval_mem.md#frag-25b14b74)
 <!-- /frag:links -->
 

@@ -40,11 +40,11 @@ content_hash: f2239bf7ed1f
 - [`exists_valuation_eq_exp_mul`](05-exists_valuation_eq_exp_mul.md#frag-6070e81a)
 
 **Used by:**
-- [`New.Selmer.exists_isAuxPrimeDataAt`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/10-New.Selmer.exists_isAuxPrimeDataAt.md#frag-32714a6c) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
-- [`grunwald`](../../../ClassField/Grunwald.lean/05-grunwald.md#frag-6589ee0b) · `src/Lib/ClassField/Grunwald.lean`
 - [`relIndex_norm_unit_pow`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/23-relIndex_norm_unit_pow.md#frag-8f48bdcc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`IsLargeLevel.dirichlet_fixedSUnits`](../../../ClassField/GreenbergWiles/SelmerLevels.lean/26-IsLargeLevel.dirichlet_fixedSUnits.md#frag-b3fdac25) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`index_sup_idelesPowAt_le`](../../../ClassField/Global/ExistenceTheorem.lean/12-index_sup_idelesPowAt_le.md#frag-fb654e0f) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`IsLargeLevel.dirichlet_fixedSUnits`](../../../ClassField/GreenbergWiles/SelmerLevels.lean/26-IsLargeLevel.dirichlet_fixedSUnits.md#frag-b3fdac25) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`grunwald`](../../../ClassField/Grunwald.lean/05-grunwald.md#frag-6589ee0b) · `src/Lib/ClassField/Grunwald.lean`
+- [`New.Selmer.exists_isAuxPrimeDataAt`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/10-New.Selmer.exists_isAuxPrimeDataAt.md#frag-32714a6c) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-6db5c295"></a>

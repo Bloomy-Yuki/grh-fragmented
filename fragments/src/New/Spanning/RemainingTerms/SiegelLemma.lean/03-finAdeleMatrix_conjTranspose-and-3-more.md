@@ -45,33 +45,33 @@ content_hash: bb340c4353bd
 - [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`IsLatticeOfRank.discriminant_pos`](../Discriminants.lean/23-IsLatticeOfRank.discriminant_pos.md#frag-0c6f4e9a) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`exists_conjTranspose_mul_eq_of_row_mem`](../FrameParts.lean/20-exists_conjTranspose_mul_eq_of_row_mem.md#frag-13711e25) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`HasIntegralLifts.isIntMatrix_linkForm`](../Cut.lean/18-HasIntegralLifts.isIntMatrix_linkForm.md#frag-1407c4d9) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`IsOrthogonalLift.gram_classOf_add_border`](../LinkLattice.lean/09-IsOrthogonalLift.gram_classOf_add_border.md#frag-58d080c1) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`IsLatticeOfRank.discriminant_map_of_unitary`](../Discriminants.lean/34-IsLatticeOfRank.discriminant_map_of_unitary.md#frag-5f9210d8) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`exists_isLift`](../FrameParts.lean/18-exists_isLift.md#frag-6519d064) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`isIntMatrix_ideleM_inv_smul_eichler`](../../Unfolding/ReducedPoints.lean/04-isIntMatrix_ideleM_inv_smul_eichler.md#frag-7b8d6270) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`genIndex_sq_mul_abs_norm_eq`](16-genIndex_sq_mul_abs_norm_eq.md#frag-95580e24)
-- [`exists_eichler_classUnipotent`](../../Unfolding/ReducedPoints.lean/06-exists_eichler_classUnipotent.md#frag-a8d16093) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`IsOrthogonalLift.eq_mul_of_isotropicRows_mul_eq_zero`](../LinkLattice.lean/23-IsOrthogonalLift.eq_mul_of_isotropicRows_mul_eq_zero.md#frag-ab178763) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`gram_finAdeleMatrix_mul`](../Gain.lean/15-gram_finAdeleMatrix_mul.md#frag-b2621a9a) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`classCoord_gram`](../BorderedDeterminant.lean/10-classCoord_gram.md#frag-d90977c2) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`isIntegral_conjTranspose_mul`](../ColumnLattice.lean/09-isIntegral_conjTranspose_mul.md#frag-d9556f61) · `src/New/Spanning/RemainingTerms/ColumnLattice.lean`
+- [`HasIntegralLifts.isIntMatrix_linkForm`](../Cut.lean/18-HasIntegralLifts.isIntMatrix_linkForm.md#frag-1407c4d9) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`IsLatticeOfRank.discriminant_pos`](../Discriminants.lean/23-IsLatticeOfRank.discriminant_pos.md#frag-0c6f4e9a) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`IsLatticeOfRank.discriminant_map_of_unitary`](../Discriminants.lean/34-IsLatticeOfRank.discriminant_map_of_unitary.md#frag-5f9210d8) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`exists_isLift`](../FrameParts.lean/18-exists_isLift.md#frag-6519d064) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`exists_conjTranspose_mul_eq_of_row_mem`](../FrameParts.lean/20-exists_conjTranspose_mul_eq_of_row_mem.md#frag-13711e25) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`gram_finAdeleMatrix_mul`](../Gain.lean/15-gram_finAdeleMatrix_mul.md#frag-b2621a9a) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`IsOrthogonalLift.gram_classOf_add_border`](../LinkLattice.lean/09-IsOrthogonalLift.gram_classOf_add_border.md#frag-58d080c1) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`IsOrthogonalLift.eq_mul_of_isotropicRows_mul_eq_zero`](../LinkLattice.lean/23-IsOrthogonalLift.eq_mul_of_isotropicRows_mul_eq_zero.md#frag-ab178763) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`sublatticeDiscriminant_sq_mul_genIndex_sq`](11-sublatticeDiscriminant_sq_mul_genIndex_sq.md#frag-fc053a17)
-- [`abs_norm_det_gram_sub_le`](../Gain.lean/08-abs_norm_det_gram_sub_le.md#frag-19c221ca) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`det_gram_ne_zero`](../Discriminants.lean/22-det_gram_ne_zero.md#frag-acaf94bf) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
-- [`one_le_ideleAbs_det_mul_sqrt`](17-one_le_ideleAbs_det_mul_sqrt.md#frag-ada46fe7)
-- [`det_gram_linkMetric_ne_zero`](../BorderedDeterminant.lean/15-det_gram_linkMetric_ne_zero.md#frag-b8b44af1) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`genIndex_sq_mul_abs_norm_eq`](16-genIndex_sq_mul_abs_norm_eq.md#frag-95580e24)
+- [`isIntMatrix_ideleM_inv_smul_eichler`](../../Unfolding/ReducedPoints.lean/04-isIntMatrix_ideleM_inv_smul_eichler.md#frag-7b8d6270) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`exists_eichler_classUnipotent`](../../Unfolding/ReducedPoints.lean/06-exists_eichler_classUnipotent.md#frag-a8d16093) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 - [`liouville_gram`](../BorderedDeterminant.lean/02-liouville_gram.md#frag-c5105b4e) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`det_gram_linkMetric_ne_zero`](../BorderedDeterminant.lean/15-det_gram_linkMetric_ne_zero.md#frag-b8b44af1) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`det_gram_ne_zero`](../Discriminants.lean/22-det_gram_ne_zero.md#frag-acaf94bf) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`abs_norm_det_gram_sub_le`](../Gain.lean/08-abs_norm_det_gram_sub_le.md#frag-19c221ca) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`one_le_ideleAbs_det_mul_sqrt`](17-one_le_ideleAbs_det_mul_sqrt.md#frag-ada46fe7)
 - [`HasCellRank.exists_framePartX₀_sub_eq`](../FrameParts.lean/25-HasCellRank.exists_framePartX0_sub_eq.md#frag-29634c25) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`HasCellRank.exists_isLatticeTranslate`](../SchurOrbit.lean/17-HasCellRank.exists_isLatticeTranslate.md#frag-bca6b809) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`nonempty_linkSplitting`](../Cut.lean/17-nonempty_linkSplitting.md#frag-ee14c3e6) · `src/New/Spanning/RemainingTerms/Cut.lean`
 - [`exists_mul_eq_of_finAdeleMatrix_mul_eq`](../FrameParts.lean/03-exists_mul_eq_of_finAdeleMatrix_mul_eq.md#frag-0309ffb2) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`exists_isKernelExtension`](05-exists_isKernelExtension.md#frag-6c2efb01)
 - [`IsOrthogonalLift.exists_basis_orthogonal`](../LinkLattice.lean/02-IsOrthogonalLift.exists_basis_orthogonal.md#frag-8b6c40d9) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`exists_isKernelExtension`](05-exists_isKernelExtension.md#frag-6c2efb01)
 - [`ker_conjTranspose_mul_transpose`](15-ker_conjTranspose_mul_transpose.md#frag-954e2f74)
 - [`siegel_lemma`](23-siegel_lemma.md#frag-b19a5058)
-- [`nonempty_linkSplitting`](../Cut.lean/17-nonempty_linkSplitting.md#frag-ee14c3e6) · `src/New/Spanning/RemainingTerms/Cut.lean`
 <!-- /frag:links -->
 
 <a id="frag-dd4ca03f"></a>

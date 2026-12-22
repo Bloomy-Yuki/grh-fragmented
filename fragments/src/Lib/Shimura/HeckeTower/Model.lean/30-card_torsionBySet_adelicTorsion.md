@@ -41,11 +41,11 @@ content_hash: 002f20d416cf
 - [`ker_frameTorsionClass_one`, `frameTorsionClass_surjective`](../../Uniformisation/AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-621d9b30) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
-- [`ThetaObject.exists_apply_eq_of_torsion`](32-ThetaObject.exists_apply_eq_of_torsion.md#frag-2dd68a4f)
-- [`coprime_card_of_le_torsionBySet`](../../IntegralModel/PELDataExistence.lean/09-coprime_card_of_le_torsionBySet.md#frag-66d5003c) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
-- [`finite_torsionBy`](35-NonzeroTorsion-and-1-more.md#frag-d0374273)
 - [`exists_residue_torsion_emb`](../../CongruenceRelation/HeckeNeighbours.lean/02-exists_residue_torsion_emb.md#frag-df6a1124) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`finrank_le_of_placeTorsion`](../../Deformation/TangentCount.lean/12-finrank_le_of_placeTorsion.md#frag-fd299dee) · `src/Lib/Shimura/Deformation/TangentCount.lean`
+- [`ThetaObject.exists_apply_eq_of_torsion`](32-ThetaObject.exists_apply_eq_of_torsion.md#frag-2dd68a4f)
+- [`finite_torsionBy`](35-NonzeroTorsion-and-1-more.md#frag-d0374273)
+- [`coprime_card_of_le_torsionBySet`](../../IntegralModel/PELDataExistence.lean/09-coprime_card_of_le_torsionBySet.md#frag-66d5003c) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
 <!-- /frag:links -->
 
 <a id="frag-cc84754b"></a>

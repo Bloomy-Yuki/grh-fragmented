@@ -45,19 +45,19 @@ content_hash: 74412d542dad
 - [`coe_piPrimeInt`](21-coe_piPrimeInt-and-1-more.md#frag-3e3acb1f)
 
 **Used by:**
-- [`instance : CharP (valRingCp p ⧸ Ideal.span {(piPrimeInt d :…`](../../../../New/Derivatives/FormalGroup/Exponent.lean/27-instance-Nontrivial-valRingCp-p-Ideal.span-piPrime-and-1-more.md#frag-16112e6c) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`exists_scaled_formalParam`](../FormalParameter.lean/09-exists_scaled_formalParam.md#frag-50111827) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
-- [`norm_conj_pow_sub_partner_le`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/08-norm_conj_pow_sub_partner_le.md#frag-8cd050b3) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`exists_hasNormalForm`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/16-exists_hasNormalForm.md#frag-a63ee18b) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`norm_jet_minorProd_le_of_isChargeExponent`](../../../../New/Derivatives/Divisibility/Count.lean/31-norm_jet_minorProd_le_of_isChargeExponent.md#frag-a6bc1a94) · `src/New/Derivatives/Divisibility/Count.lean`
+- [`instance : CharP (valRingCp p ⧸ Ideal.span {(piPrimeInt d :…`](../../../../New/Derivatives/FormalGroup/Exponent.lean/27-instance-Nontrivial-valRingCp-p-Ideal.span-piPrime-and-1-more.md#frag-16112e6c) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`norm_conj_pow_sub_partner_le`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/08-norm_conj_pow_sub_partner_le.md#frag-8cd050b3) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`dvd_pow_sub_sum_partner`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/09-dvd_pow_sub_sum_partner.md#frag-c02fb93e) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`exists_hasNormalForm`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/16-exists_hasNormalForm.md#frag-a63ee18b) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 <!-- /frag:links -->
 
 <a id="frag-dddf7962"></a>
 ## 1 · `piPrimeInt_dvd_natCast` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a1a487865bf3 noted=a1a487865bf3 -->

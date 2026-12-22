@@ -43,15 +43,15 @@ content_hash: bd94009c149e
 - [`New.weylGauge_add_le_max`](02-New.weylGauge_add_le_max.md#frag-ab4bc4d4)
 
 **Used by:**
-- [`New.Kernel.omega_mem_raises_iff`](05-New.Kernel.omega_mem_raises_iff.md#frag-6f73b55f)
 - [`New.Kernel.smul_mem_raises`](04-New.Kernel.smul_mem_raises.md#frag-a3d46500)
+- [`New.Kernel.omega_mem_raises_iff`](05-New.Kernel.omega_mem_raises_iff.md#frag-6f73b55f)
 <!-- /frag:links -->
 
 <a id="frag-c1093caf"></a>
 ## 1 · `New.Kernel.raises` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aea9345539e8 noted=aea9345539e8 -->

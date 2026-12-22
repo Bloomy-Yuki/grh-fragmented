@@ -36,7 +36,7 @@
 | 24 | [`partnerMinSum_le`](24-partnerMinSum_le.md) | lemma | 469–497 | — | — | ⬜ | *not described yet* |
 | 25 | [`error_le_padicValNat_lossProduct`](25-error_le_padicValNat_lossProduct.md) | lemma | 500–527 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ThetaProducts.lean](../../FormalGroup/ThetaProducts.lean/README.md) · [ShortColumns.lean](../../../UpperBound/Size/ShortColumns.lean/README.md)
+**Uses files:** [`src/New/Derivatives/FormalGroup/ThetaProducts.lean`](../../FormalGroup/ThetaProducts.lean/README.md) · [`src/New/UpperBound/Size/ShortColumns.lean`](../../../UpperBound/Size/ShortColumns.lean/README.md)
 
-**Used by files:** [Cases.lean](../Cases.lean/README.md) · [JetExponent.lean](../../../UpperBound/Divisibility/JetExponent.lean/README.md)
+**Used by files:** [`src/New/Derivatives/Sharpness/Cases.lean`](../Cases.lean/README.md) · [`src/New/UpperBound/Divisibility/JetExponent.lean`](../../../UpperBound/Divisibility/JetExponent.lean/README.md)
 <!-- /frag:index -->

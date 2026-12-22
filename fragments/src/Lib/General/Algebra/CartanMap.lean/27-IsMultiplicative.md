@@ -43,8 +43,8 @@ content_hash: 1b8b21fe85a7
 - [`FiniteKilledFixedInj.right_of_isShortExact`](08-FiniteKilledFixedInj.right_of_isShortExact.md#frag-68c67891)
 
 **Used by:**
-- [`apply_restrictAlong_eq_of_inv_mul_mem`](29-apply_restrictAlong_eq_of_inv_mul_mem.md#frag-53c3ad3e)
 - [`apply_eq_of_equiv`](28-apply_eq_of_equiv.md#frag-5e51f518)
+- [`apply_restrictAlong_eq_of_inv_mul_mem`](29-apply_restrictAlong_eq_of_inv_mul_mem.md#frag-53c3ad3e)
 - [`apply_diagonalPermModule_eq_of_affine`](30-apply_diagonalPermModule_eq_of_affine.md#frag-9a141b2a)
 - [`IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective`](31-IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective.md#frag-e302d54f)
 <!-- /frag:links -->
@@ -53,7 +53,7 @@ content_hash: 1b8b21fe85a7
 ## 1 · `IsMultiplicative` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0aa8482359d6 noted=0aa8482359d6 -->

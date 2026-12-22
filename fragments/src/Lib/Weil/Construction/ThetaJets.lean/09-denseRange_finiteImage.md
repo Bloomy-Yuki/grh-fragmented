@@ -40,16 +40,16 @@ content_hash: 5a5702dd3c0a
 - [`denseRange_algebraMap_finAdele`](../../../Adelic/Adeles/Basic.lean/61-denseRange_algebraMap_finAdele.md#frag-d8bbcf1c) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`mem_idealLattice_iff_ratPhase`](../ThetaDictionary.lean/16-mem_idealLattice_iff_ratPhase.md#frag-c668e1f6) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 - [`exists_finiteImage_approx`](10-exists_finiteImage_approx.md#frag-34884a2e)
 - [`exists_isJetConjugate_translates`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/31-exists_isJetConjugate_translates.md#frag-c015c68a) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`mem_idealLattice_iff_ratPhase`](../ThetaDictionary.lean/16-mem_idealLattice_iff_ratPhase.md#frag-c668e1f6) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 <!-- /frag:links -->
 
 <a id="frag-deddae5b"></a>
 ## 1 · `denseRange_finiteImage` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e32d57bd5262 noted=e32d57bd5262 -->

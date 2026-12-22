@@ -42,13 +42,13 @@ content_hash: e6e2e71940a9
 - [`coeffMap`](../TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-73d2fffb) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
-- [`one_tmul_eq_zero_of_tensorPush`](17-one_tmul_eq_zero_of_tensorPush.md#frag-034f5b4f)
 - [`tensorPush_apply`, `tensorPush_comp`](13-tensorCoeffMap_comp-and-3-more.md#frag-154a4995)
-- [`exists_tensorPush_ne_zero_and_dvd_total`](25-exists_tensorPush_ne_zero_and_dvd_total.md#frag-2d844634)
-- [`exists_maximal_tensorPush_ne_zero`](20-exists_maximal_tensorPush_ne_zero.md#frag-30d0b8ea)
-- [`exists_tensorPush_ne_zero_of_isChain`](19-exists_tensorPush_ne_zero_of_isChain.md#frag-56ea00de)
-- [`tensorPush_quotient_ne_zero`](22-tensorPush_quotient_ne_zero.md#frag-92ead70e)
 - [`eq_of_tensorPush_eq`](14-eq_of_tensorPush_eq.md#frag-b0e8daee)
+- [`one_tmul_eq_zero_of_tensorPush`](17-one_tmul_eq_zero_of_tensorPush.md#frag-c96534dc)
+- [`exists_tensorPush_ne_zero_of_isChain`](19-exists_tensorPush_ne_zero_of_isChain.md#frag-b9816f77)
+- [`exists_maximal_tensorPush_ne_zero`](20-exists_maximal_tensorPush_ne_zero.md#frag-f3d59549)
+- [`tensorPush_quotient_ne_zero`](22-tensorPush_quotient_ne_zero.md#frag-92ead70e)
+- [`exists_tensorPush_ne_zero_and_dvd_total`](25-exists_tensorPush_ne_zero_and_dvd_total.md#frag-2d844634)
 - [`isCover_of_points`](27-isCover_of_points.md#frag-bc97297b)
 <!-- /frag:links -->
 
@@ -56,7 +56,7 @@ content_hash: e6e2e71940a9
 ## 1 · `tensorPush` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4b35cfb542e8 noted=4b35cfb542e8 -->

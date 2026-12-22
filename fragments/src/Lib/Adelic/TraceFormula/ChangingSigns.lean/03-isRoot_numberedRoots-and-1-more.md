@@ -42,12 +42,12 @@ content_hash: f5d588306d90
 
 **Used by:**
 - [`exists_eigenbasis_diag_form`](06-exists_eigenbasis_diag_form.md#frag-276a12db)
-- [`orbitalIntegral_eq_zero`](../TraceComparison.lean/04-orbitalIntegral_eq_zero.md#frag-33bb565e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`exists_coprime_sign_dvd_norm_sub`](13-exists_coprime_sign_dvd_norm_sub.md#frag-3721ebf1)
+- [`orbitalIntegral_eq_zero`](../TraceComparison.lean/04-orbitalIntegral_eq_zero.md#frag-33bb565e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`exists_conj_diagonal_markedReflection`](../../../Shimura/Transfer/MarkedPairs.lean/04-exists_conj_diagonal_markedReflection.md#frag-6ce08c05) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
 - [`New.Variety.mul_trace_weylRep_eq_prod_rootCoeffEval`](../../../Shimura/Transfer/WeightOccurs.lean/12-New.Variety.mul_trace_weylRep_eq_prod_rootCoeffEval.md#frag-c1cdf17f) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
-- [`exists_ratEmbed_eq_diagTorus`](../TraceComparison.lean/08-exists_ratEmbed_eq_diagTorus.md#frag-987b8908) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`posDef_mul_interpolate_iff`](08-posDef_mul_interpolate_iff.md#frag-c65f0c71)
+- [`exists_ratEmbed_eq_diagTorus`](../TraceComparison.lean/08-exists_ratEmbed_eq_diagTorus.md#frag-987b8908) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`card_perm_posDef`](../TraceComparison.lean/17-card_perm_posDef.md#frag-cde7a38e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 <!-- /frag:links -->
 

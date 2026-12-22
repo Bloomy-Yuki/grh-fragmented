@@ -52,9 +52,9 @@ content_hash: 1c8244da50ee
 - [`DescentPair.residueBlockDatum_inv_mul_mul`](34-DescentPair.residueBlockDatum_inv_mul_mul.md#frag-fa3bf670)
 
 **Used by:**
-- [`omega_fockDatum_star`](53-omega_fockDatum_star.md#frag-1b782957)
 - [`DescentPair.omega_fockDatum_eq_inv_prod_smul`](../../../Determinant/Norms/AdjointThetaLift.lean/02-DescentPair.omega_fockDatum_eq_inv_prod_smul.md#frag-81bb5b93) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.isSharpFn_blockFn`](../../../Determinant/Norms/AdjointThetaLift.lean/24-DescentPair.isSharpFn_blockFn.md#frag-9674ce7b) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`omega_fockDatum_star`](53-omega_fockDatum_star.md#frag-1b782957)
 <!-- /frag:links -->
 
 <a id="frag-f03cb9e6"></a>

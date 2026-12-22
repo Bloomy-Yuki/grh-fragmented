@@ -43,19 +43,19 @@ content_hash: bef8564334fd
 - [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
-- [`exists_isThetaFunctional`](35-exists_isThetaFunctional.md#frag-0443393e)
-- [`isRatInvariant_ratSum`](34-ratSum_apply-and-1-more.md#frag-365798cb)
-- [`eq_smul`](37-eq_smul.md#frag-3a9ce04e)
-- [`isContPeriodic`](29-isContPeriodic.md#frag-3cd4242a)
 - [`IsThetaFunctional.isRatInvariant`, `IsThetaFunctional.quotMean_eq_one`](26-IsThetaFunctional.isRatInvariant-and-1-more.md#frag-67ecde00)
-- [`exists_eq_apply_smul`](36-exists_eq_apply_smul.md#frag-7a251d17)
-- [`exists_zeroTerm`](../../MixedModel/ZeroTerm.lean/03-exists_zeroTerm.md#frag-870fa522) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`isContPeriodic`](29-isContPeriodic.md#frag-3cd4242a)
 - [`quotMean_eq_mul_modelInner`](30-quotMean_eq_mul_modelInner.md#frag-9e7d3c45)
-- [`exists_theta_boxProd_eq_mul`](../../MixedModel/ThetaInvariance.lean/20-exists_theta_boxProd_eq_mul.md#frag-bcc9e941) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`hasSum_modelInner`](31-hasSum_modelInner.md#frag-c7141ac4)
+- [`isRatInvariant_ratSum`](34-ratSum_apply-and-1-more.md#frag-365798cb)
+- [`exists_isThetaFunctional`](35-exists_isThetaFunctional.md#frag-0443393e)
+- [`exists_eq_apply_smul`](36-exists_eq_apply_smul.md#frag-7a251d17)
+- [`eq_smul`](37-eq_smul.md#frag-3a9ce04e)
+- [`exists_theta_boxProd_eq_mul`](../../MixedModel/ThetaInvariance.lean/20-exists_theta_boxProd_eq_mul.md#frag-bcc9e941) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`exists_zeroTerm`](../../MixedModel/ZeroTerm.lean/03-exists_zeroTerm.md#frag-870fa522) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`injective_apply_heisenbergOp`](38-injective_apply_heisenbergOp.md#frag-4bb5b61e)
 - [`IsThetaFunctional.comp`](41-IsThetaFunctional.comp.md#frag-057dac31)
 - [`isThetaFunctional_rawTheta`](44-isThetaFunctional_rawTheta.md#frag-26cc048f)
-- [`injective_apply_heisenbergOp`](38-injective_apply_heisenbergOp.md#frag-4bb5b61e)
 - [`_root_.New.CoordChange.exists_theta_omega_map`](../CanonicalTheta.lean/02-_root_.New.CoordChange.exists_theta_omega_map.md#frag-dcf571a9) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
 <!-- /frag:links -->
 

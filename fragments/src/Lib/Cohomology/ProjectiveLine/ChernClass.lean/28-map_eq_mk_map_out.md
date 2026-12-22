@@ -39,15 +39,15 @@ content_hash: 7a1fe89005d0
 - [`projLine`](23-projLine.md#frag-8aee368c)
 
 **Used by:**
-- [`affinePt_eq_map`](33-affinePt_eq_map.md#frag-701349af)
 - [`unimodularRow_map`](29-unimodularRow_map.md#frag-bc457bbc)
+- [`affinePt_eq_map`](33-affinePt_eq_map.md#frag-701349af)
 <!-- /frag:links -->
 
 <a id="frag-9427937c"></a>
 ## 1 · `map_eq_mk_map_out` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0c8cc305e9ac noted=0c8cc305e9ac -->

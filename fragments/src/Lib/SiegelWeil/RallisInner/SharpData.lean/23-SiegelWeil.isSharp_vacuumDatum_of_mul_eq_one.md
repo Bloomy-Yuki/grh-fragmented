@@ -50,16 +50,16 @@ content_hash: 525cc787e30a
 - [`SiegelWeil.isSharpFn_of_mul_eq_one`](22-SiegelWeil.isSharpFn_of_mul_eq_one.md#frag-5b529dca)
 
 **Used by:**
+- [`realConv_holMinorsPi_eq_zero_of_lift_eq_zero`](../../Reproduction.lean/08-realConv_holMinorsPi_eq_zero_of_lift_eq_zero.md#frag-db9a637a) · `src/Lib/SiegelWeil/Reproduction.lean`
 - [`isSharp_pointDatum`](../../../../New/Determinant/Chain/TriangleLifts.lean/21-isSharp_pointDatum.md#frag-055b6fbf) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`carrierForm_ne_zero`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/11-carrierForm_ne_zero.md#frag-6e2b93cd) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`realConv_holMinorsPi_eq_zero_of_lift_eq_zero`](../../Reproduction.lean/08-realConv_holMinorsPi_eq_zero_of_lift_eq_zero.md#frag-db9a637a) · `src/Lib/SiegelWeil/Reproduction.lean`
 <!-- /frag:links -->
 
 <a id="frag-e6f5ab7f"></a>
 ## 1 · `SiegelWeil.isSharp_vacuumDatum_of_mul_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=20ae0f054308 noted=20ae0f054308 -->

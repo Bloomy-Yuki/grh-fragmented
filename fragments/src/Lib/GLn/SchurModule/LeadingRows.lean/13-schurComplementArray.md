@@ -40,9 +40,9 @@ content_hash: 615c98f61959
 - [`positionEntry`, `topBlock`](11-positionEntry-and-1-more.md#frag-dc8231e9)
 
 **Used by:**
-- [`aeval_fillingPoly_blockArray`](18-aeval_fillingPoly_blockArray.md#frag-02b56c43)
 - [`det_positionEntry_append`](14-det_positionEntry_append.md#frag-2566f69d)
 - [`aeval_fillingPoly_leadingWedge`](17-aeval_fillingPoly_leadingWedge.md#frag-841d7967)
+- [`aeval_fillingPoly_blockArray`](18-aeval_fillingPoly_blockArray.md#frag-02b56c43)
 - [`exists_toPoly_eq_hookNumber_smul_leadingWedge`](26-exists_toPoly_eq_hookNumber_smul_leadingWedge.md#frag-8a57f042)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 615c98f61959
 ## 1 · `schurComplementArray` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=58b3663e67fb noted=58b3663e67fb -->

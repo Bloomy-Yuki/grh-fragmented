@@ -52,7 +52,7 @@ content_hash: 5229666203b2
 ## 1 · `arrowProduct_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9acfbcd47c0b noted=9acfbcd47c0b -->

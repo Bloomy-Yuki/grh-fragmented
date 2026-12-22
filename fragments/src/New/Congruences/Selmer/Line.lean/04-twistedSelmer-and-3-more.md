@@ -56,8 +56,8 @@ content_hash: 85119464f379
 **Used by:**
 - [`divisibleLength_pointChar_le`](14-divisibleLength_pointChar_le.md#frag-379cbe37)
 - [`twistedLengthLe_pointChar`](16-twistedLengthLe_pointChar.md#frag-8d88b9e8)
-- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-951cbcb4) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 - [`divisibleSelmerLength_le_divisibleLength`](../TwistingTheorem.lean/05-divisibleSelmerLength_le_divisibleLength.md#frag-eb40d067) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-951cbcb4) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 - [`TwistedLengthLe.mono`](05-TwistedLengthLe.mono.md#frag-d511dfbd)
 <!-- /frag:links -->
 

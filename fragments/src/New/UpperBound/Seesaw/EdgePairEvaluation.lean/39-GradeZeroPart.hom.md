@@ -47,15 +47,15 @@ content_hash: c35c85dd4514
 
 **Used by:**
 - [`latticeLift_eq_latticeUnitary_add_isotropic`](../AdmissibleEvaluation.lean/14-latticeLift_eq_latticeUnitary_add_isotropic.md#frag-3397797a) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`_root_.New.Seesaw.GradeZeroPart.zeroTerm_hom_omega`](49-_root_.New.Seesaw.GradeZeroPart.zeroTerm_hom_omega.md#frag-b62bc667)
 - [`DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap`](../UnfoldingStages.lean/07-DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap.md#frag-49b7d948) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`_root_.New.Seesaw.GradeZeroPart.zeroTerm_hom_omega`](49-_root_.New.Seesaw.GradeZeroPart.zeroTerm_hom_omega.md#frag-74a90907)
 <!-- /frag:links -->
 
 <a id="frag-381093f0"></a>
 ## 1 · `GradeZeroPart.hom` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d76b912fb19 noted=8d76b912fb19 -->

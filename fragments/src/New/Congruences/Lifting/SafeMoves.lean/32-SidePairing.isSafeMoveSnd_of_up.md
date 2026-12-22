@@ -56,7 +56,7 @@ content_hash: 73ff9295f04d
 ## 1 · `SidePairing.isSafeMoveSnd_of_up` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ecc370f2f5f1 noted=ecc370f2f5f1 -->

@@ -54,7 +54,7 @@ content_hash: 9403e768c563
 ## 1 · `IsGlued.indicator_eq_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=43954265f6f3 noted=43954265f6f3 -->

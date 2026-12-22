@@ -57,7 +57,7 @@ content_hash: 883908db4567
 ## 1 · `integral_theta_mul_algFormCoeff_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fa5df8201311 noted=fa5df8201311 -->

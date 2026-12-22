@@ -46,15 +46,15 @@ content_hash: 6c6d29342d5a
 
 **Used by:**
 - [`flipCoords_map_omega`](05-flipCoords_map_omega.md#frag-3f12cc95)
-- [`homHeisenbergOp_arrowProduct`](../TwoEdges.lean/06-homHeisenbergOp_arrowProduct.md#frag-636a1184) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`exists_theta_flipCoords_map_eq_mul`](08-exists_theta_flipCoords_map_eq_mul.md#frag-e84cf2eb)
+- [`homHeisenbergOp_arrowProduct`](../TwoEdges.lean/06-homHeisenbergOp_arrowProduct.md#frag-636a1184) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 <!-- /frag:links -->
 
 <a id="frag-5b25a394"></a>
 ## 1 · `flipCoords_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f3e088aa0950 noted=f3e088aa0950 -->

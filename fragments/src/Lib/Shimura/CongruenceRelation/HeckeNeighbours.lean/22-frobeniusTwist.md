@@ -41,11 +41,11 @@ content_hash: 01019cd0bb94
 - [`absFrobenius_comm`, `comp_absFrobenius`](../../../General/Geometry/SerreTheorem.lean/05-comp_absFrobenius-and-2-more.md#frag-affd0859) · `src/Lib/General/Geometry/SerreTheorem.lean`
 
 **Used by:**
-- [`IsTwistedReduction.pull_picClass_eq_nsmul`](25-IsTwistedReduction.pull_picClass_eq_nsmul.md#frag-2420d7fb)
-- [`IsTwistedReduction.comp_nsmul_id_eq_zero`](27-IsTwistedReduction.comp_nsmul_id_eq_zero.md#frag-5f65a7fd)
-- [`IsTwistedReduction.surjective`](26-IsTwistedReduction.surjective.md#frag-8120f0bd)
 - [`IsTwistedReduction`](23-IsTwistedReduction.md#frag-c06fcb71)
 - [`exists_isTwistedReduction`](24-exists_isTwistedReduction.md#frag-d2ae276c)
+- [`IsTwistedReduction.pull_picClass_eq_nsmul`](25-IsTwistedReduction.pull_picClass_eq_nsmul.md#frag-2420d7fb)
+- [`IsTwistedReduction.surjective`](26-IsTwistedReduction.surjective.md#frag-8120f0bd)
+- [`IsTwistedReduction.comp_nsmul_id_eq_zero`](27-IsTwistedReduction.comp_nsmul_id_eq_zero.md#frag-5f65a7fd)
 - [`IsTwistedReduction.exists_comp_eq_smul`](29-IsTwistedReduction.exists_comp_eq_smul.md#frag-e1db40fb)
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: 01019cd0bb94
 ## 1 · `frobeniusTwist` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=01e8869b24c1 noted=01e8869b24c1 -->

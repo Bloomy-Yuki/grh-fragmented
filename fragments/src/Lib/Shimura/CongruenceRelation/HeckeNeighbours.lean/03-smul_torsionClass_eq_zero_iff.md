@@ -48,15 +48,15 @@ content_hash: d1e93b765750
 - [`v_algebraMap_eq_intValuation`](../../../Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-defb59c2) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`mem_torsionBySet_of_pow_smul_eq_zero_of_torsionClass_inv_mulVec_eq_zero`](08-mem_torsionBySet_of_pow_smul_eq_zero_of_torsionClass_inv_mul.md#frag-07db0e61)
 - [`torsionClass_inv_mulVec_eq_of_mem_levelTorsion`](07-torsionClass_inv_mulVec_eq_of_mem_levelTorsion.md#frag-f7e76b77)
+- [`mem_torsionBySet_of_pow_smul_eq_zero_of_torsionClass_inv_mulVec_eq_zero`](08-mem_torsionBySet_of_pow_smul_eq_zero_of_torsionClass_inv_mul.md#frag-07db0e61)
 <!-- /frag:links -->
 
 <a id="frag-88572e33"></a>
 ## 1 · `smul_torsionClass_eq_zero_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e75c7d1825b noted=7e75c7d1825b -->

@@ -49,7 +49,7 @@ content_hash: 8ca1a86a7d0f
 ## 1 · `IsFixedPair.isSignedFrame` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aeeec317b219 noted=aeeec317b219 -->

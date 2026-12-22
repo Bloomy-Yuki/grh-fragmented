@@ -43,8 +43,8 @@ content_hash: 167187779c03
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`detPeriod_mul_upsilonU1_insert`](08-detPeriod_mul_upsilonU1_insert.md#frag-2c472b0a)
 - [`exists_mul_norm_sq_detPeriod_eq`](07-exists_mul_norm_sq_detPeriod_eq.md#frag-43c056fa)
+- [`detPeriod_mul_upsilonU1_insert`](08-detPeriod_mul_upsilonU1_insert.md#frag-2c472b0a)
 - [`exists_isIntegralMeasure_norm_sq_detPeriod`](09-exists_isIntegralMeasure_norm_sq_detPeriod.md#frag-55861ca8)
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 167187779c03
 ## 1 · `hasWeight_mul_upsilonU1` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7eff79c7d2e8 noted=7eff79c7d2e8 -->

@@ -42,9 +42,9 @@ content_hash: 4b53bab08fa0
 - [`exists_algHom_lift`](../../Crystalline/HodgeTateForms.lean/03-exists_algHom_lift.md#frag-57869a17) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
 
 **Used by:**
-- [`exists_kummerChart`](18-exists_kummerChart.md#frag-22e0d18c)
 - [`Lift.Chart.IsChartOf.dvd_extendToBPlus`](../../Crystalline/FixedRatios.lean/05-Lift.Chart.IsChartOf.dvd_extendToBPlus.md#frag-263f5faa) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
 - [`smul_algebraMap_wittFq_eq_iff`](04-smul_algebraMap_wittFq_eq_iff.md#frag-3b6d19f6)
+- [`exists_kummerChart`](18-exists_kummerChart.md#frag-22e0d18c)
 - [`isTameType_of_roots`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/02-isTameType_of_roots.md#frag-1050c666) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
 <!-- /frag:links -->
 

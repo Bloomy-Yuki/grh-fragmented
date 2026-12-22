@@ -52,7 +52,7 @@
 | 40 | [`finrank_thetaSpace_realLattice`](40-finrank_thetaSpace_realLattice.md) | lemma | 647–666 | — | — | ⬜ | *not described yet* |
 | 41 | [`Space.isThetaFunction_iff`](41-Space.isThetaFunction_iff.md) | theorem | 669–698 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [AdelicFrames.lean](../../../Shimura/Uniformisation/AdelicFrames.lean/README.md) · [ThetaJets.lean](../ThetaJets.lean/README.md)
+**Uses files:** [`src/Lib/Shimura/Uniformisation/AdelicFrames.lean`](../../../Shimura/Uniformisation/AdelicFrames.lean/README.md) · [`src/Lib/Weil/Construction/ThetaJets.lean`](../ThetaJets.lean/README.md)
 
-**Used by files:** [FourierInversion.lean](../FourierInversion.lean/README.md)
+**Used by files:** [`src/Lib/Weil/Construction/FourierInversion.lean`](../FourierInversion.lean/README.md)
 <!-- /frag:index -->

@@ -40,19 +40,19 @@ content_hash: e2e2774ad45d
 - [`liftTamePart`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-01ee6540) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
-- [`productDatum`](27-productDatum.md#frag-1afdea23)
-- [`stdClassSum_thirdExchangeKernel_eq_productDatum`](29-stdClassSum_thirdExchangeKernel_eq_productDatum.md#frag-1d962016)
-- [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-8a59476a)
 - [`thirdExchangeLeftSide`](21-thirdExchangeLeftSide.md#frag-ab6be91e)
 - [`isTameFor_twistedChiMPow_mul_carrierChar`](23-isTameFor_twistedChiMPow_mul_carrierChar.md#frag-c977d369)
+- [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-8a59476a)
+- [`productDatum`](27-productDatum.md#frag-1afdea23)
 - [`stdClassSum_thirdExchangeKernel_productDatum`](28-stdClassSum_thirdExchangeKernel_productDatum.md#frag-f30d0080)
+- [`stdClassSum_thirdExchangeKernel_eq_productDatum`](29-stdClassSum_thirdExchangeKernel_eq_productDatum.md#frag-1d962016)
 <!-- /frag:links -->
 
 <a id="frag-0b95f2d9"></a>
 ## 1 · `twistedChiMod` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6e22ebb55566 noted=6e22ebb55566 -->

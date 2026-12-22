@@ -51,7 +51,7 @@ content_hash: ea4c5fe56b20
 
 **Used by:**
 - [`oddClassBound`](../../../New/Congruences/FirstOrder/TraceRelations.lean/02-oddClassBound.md#frag-86146542) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`oddClassBound_ne_zero`, `eventually_length_shaOdd_le`, `oddClassBound_le`](../../../New/Congruences/FirstOrder/TraceRelations.lean/03-oddClassBound_ne_zero-and-2-more.md#frag-a25a11ca) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`oddClassBound_ne_zero`, `oddClassBound_le`, `eventually_length_shaOdd_le`](../../../New/Congruences/FirstOrder/TraceRelations.lean/03-oddClassBound_ne_zero-and-2-more.md#frag-a25a11ca) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 <!-- /frag:links -->
 
 <a id="frag-3ba7c0ba"></a>

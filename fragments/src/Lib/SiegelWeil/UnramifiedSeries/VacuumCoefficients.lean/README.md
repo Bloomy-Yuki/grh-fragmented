@@ -50,9 +50,9 @@
 | 38 | [`norm_vacuumCoeff_le_of_mul_sq_le`](38-norm_vacuumCoeff_le_of_mul_sq_le.md) | lemma | 664–674 | — | — | ⬜ | *not described yet* |
 | 39 | [`tsum_ofReal_norm_vacuumCoeff_le`](39-tsum_ofReal_norm_vacuumCoeff_le.md) | lemma | 677–724 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PAdicGauge.lean](../../../Adelic/AutomorphicForms/PAdicGauge.lean/README.md) · [TameModulus.lean](../../../ClassField/HeckeCharacter/TameModulus.lean/README.md) · [NeighbourLattices.lean](../../NeighbourLattices.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/README.md) · [`src/Lib/ClassField/HeckeCharacter/TameModulus.lean`](../../../ClassField/HeckeCharacter/TameModulus.lean/README.md) · [`src/Lib/SiegelWeil/NeighbourLattices.lean`](../../NeighbourLattices.lean/README.md)
 
-**Used by files:** [Doubling.lean](../../RallisInner/Doubling.lean/README.md) · [RallisSeries.lean](../RallisSeries.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/RallisInner/Doubling.lean`](../../RallisInner/Doubling.lean/README.md) · [`src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`](../RallisSeries.lean/README.md)
 
 **External packages:** `Mathlib`
 <!-- /frag:index -->

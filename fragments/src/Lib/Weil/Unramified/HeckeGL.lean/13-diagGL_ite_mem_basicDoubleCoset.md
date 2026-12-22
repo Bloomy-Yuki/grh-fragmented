@@ -40,15 +40,15 @@ content_hash: 70c4ba2f3295
 - [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`exists_mem_basicDoubleCoset_residueKer_eq`](20-exists_mem_basicDoubleCoset_residueKer_eq.md#frag-3ddf7c8a)
 - [`diagGL_mem_basicDoubleCoset`](14-finrank_residueKer_diagGL-and-1-more.md#frag-4c2f51f1)
+- [`exists_mem_basicDoubleCoset_residueKer_eq`](20-exists_mem_basicDoubleCoset_residueKer_eq.md#frag-3ddf7c8a)
 <!-- /frag:links -->
 
 <a id="frag-c6b5c043"></a>
 ## 1 · `diagGL_ite_mem_basicDoubleCoset` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0d5284306725 noted=0d5284306725 -->

@@ -24,7 +24,7 @@
 | 12 | [`exists_real_block_of_actsOnFrame`](12-exists_real_block_of_actsOnFrame.md) | lemma | 280–300 | — | — | ⬜ | *not described yet* |
 | 13 | [`exists_realTargetZeroTerm_realPairWeil`](13-exists_realTargetZeroTerm_realPairWeil.md) | lemma | 303–378 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TameModulus.lean](../../../ClassField/HeckeCharacter/TameModulus.lean/README.md) · [RealConeIntegral.lean](../../../SiegelWeil/Tower/RealConeIntegral.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/HeckeCharacter/TameModulus.lean`](../../../ClassField/HeckeCharacter/TameModulus.lean/README.md) · [`src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`](../../../SiegelWeil/Tower/RealConeIntegral.lean/README.md)
 
-**Used by files:** [ConeImage.lean](../../../../New/Determinant/Exchange/ConeImage.lean/README.md)
+**Used by files:** [`src/New/Determinant/Exchange/ConeImage.lean`](../../../../New/Determinant/Exchange/ConeImage.lean/README.md)
 <!-- /frag:index -->

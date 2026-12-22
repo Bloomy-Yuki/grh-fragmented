@@ -37,15 +37,16 @@ content_hash: 558432dad492
 
 **Depends on:**
 - [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/ClassField/Global/CMSplittingCharacters.lean`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/README.md)
+- [`src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`](../../../../Lib/ClassField/HeckeCharacter/AlgebraicValues.lean/README.md)
+- [`src/New/Derivatives/Field/PrimeDecomposition.lean`](../PrimeDecomposition.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-6ccb5e3a"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bd54e9a63f01 noted=bd54e9a63f01 -->
@@ -58,10 +59,7 @@ import New.Derivatives.Field.PrimeDecomposition
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-6e1af9aa"></a>

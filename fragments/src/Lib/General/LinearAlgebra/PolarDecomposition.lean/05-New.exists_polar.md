@@ -48,11 +48,11 @@ content_hash: 68b4b0d7c839
 - [`mem_U`](../../Groups/CongruenceSubgroups.lean/20-mem_U.md#frag-a5e5dfa5) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
+- [`dsCoeff_inv`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/07-dsCoeff_inv.md#frag-90988ca1) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`dsCoeff_neg`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/08-dsCoeff_neg.md#frag-0790ac3d) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`sq_le_norm_det_blockDiagPart`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/06-sq_le_norm_det_blockDiagPart.md#frag-266c8eaa) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`dsCoeff_inv`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/07-dsCoeff_inv.md#frag-90988ca1) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`New.exists_eq_expU_mul_expU`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/03-New.exists_eq_expU_mul_expU.md#frag-cb063457) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 - [`norm_dsCoeff_sq_mul_det_pow_le_one`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/10-norm_dsCoeff_sq_mul_det_pow_le_one.md#frag-eeb44754) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`New.exists_eq_expU_mul_expU`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/03-New.exists_eq_expU_mul_expU.md#frag-cb063457) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 - [`re_integratedRep_dsKernel_pos`](../../../DiscreteSeries/Rigidity/KernelFixes.lean/14-re_integratedRep_dsKernel_pos.md#frag-f163ee5c) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 <!-- /frag:links -->
 

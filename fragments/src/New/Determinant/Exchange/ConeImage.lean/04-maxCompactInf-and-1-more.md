@@ -42,14 +42,14 @@ content_hash: 2e91f3a24859
 - [`lineVector`](../../../../Lib/Weil/MixedModel/TargetZeroTerm.lean/11-lineVector.md#frag-fcc5cdf3) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 
 **Used by:**
-- [`realSlice_eq_slice_conePoint`](09-realSlice_eq_slice_conePoint.md#frag-036f4a9c)
-- [`exists_coneIntegrand_eq_smul`](16-exists_coneIntegrand_eq_smul.md#frag-1b070acf)
-- [`sum_norm_sq_conePoint`](08-sum_norm_sq_conePoint.md#frag-34c2c350)
 - [`conePoint_apply`](05-conePoint_apply.md#frag-45ca0b91)
-- [`exists_hasPosMellinTransform_mulVec_eq_smul`](14-exists_hasPosMellinTransform_mulVec_eq_smul.md#frag-81968a78)
 - [`maxCompact_fst_mem_maxCompactU`](07-maxCompact_fst_mem_maxCompactU.md#frag-92b15e28)
-- [`hasPosMellinTransform_comp_conePoint`](13-hasPosMellinTransform_comp_conePoint.md#frag-2f3d72fe)
+- [`sum_norm_sq_conePoint`](08-sum_norm_sq_conePoint.md#frag-34c2c350)
+- [`realSlice_eq_slice_conePoint`](09-realSlice_eq_slice_conePoint.md#frag-036f4a9c)
+- [`exists_hasPosMellinTransform_mulVec_eq_smul`](14-exists_hasPosMellinTransform_mulVec_eq_smul.md#frag-81968a78)
+- [`exists_coneIntegrand_eq_smul`](16-exists_coneIntegrand_eq_smul.md#frag-1b070acf)
 - [`continuous_conePoint`](06-continuous_conePoint.md#frag-9a98b240)
+- [`hasPosMellinTransform_comp_conePoint`](13-hasPosMellinTransform_comp_conePoint.md#frag-2f3d72fe)
 <!-- /frag:links -->
 
 <a id="frag-d0b4db42"></a>

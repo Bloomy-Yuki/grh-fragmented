@@ -30,7 +30,7 @@
 | 18 | [`New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum`](18-New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum.md) | lemma | 706–784 | — | — | ⬜ | *not described yet* |
 | 19 | [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md) | theorem | 787–882 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MatchingPartners.lean](../MatchingPartners.lean/README.md)
+**Uses files:** [`src/New/Determinant/Exchange/MatchingPartners.lean`](../MatchingPartners.lean/README.md)
 
-**Used by files:** [LargeTriple.lean](../LargeTriple.lean/README.md)
+**Used by files:** [`src/New/Determinant/Exchange/LargeTriple.lean`](../LargeTriple.lean/README.md)
 <!-- /frag:index -->

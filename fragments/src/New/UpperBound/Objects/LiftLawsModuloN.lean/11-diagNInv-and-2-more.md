@@ -42,28 +42,28 @@ content_hash: 39f4ae1f08a1
 - [`residueOverN`](03-residueOverN.md#frag-9edd5532)
 
 **Used by:**
-- [`gluedLift`](54-gluedLift.md#frag-12ca14bb)
+- [`liftInPairs_gluedDoubleLiftDatum`](../../Divisibility/ValuationAtLevel.lean/14-liftInPairs_gluedDoubleLiftDatum.md#frag-e62560e9) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`upOperator`](15-upOperator.md#frag-1ac6c8aa)
-- [`exists_inclGL_eq_conj_diagNInv`](32-exists_inclGL_eq_conj_diagNInv.md#frag-471b5dbf)
-- [`liftInPairs_gluedDoubleLiftDatum`](../../Divisibility/ValuationAtLevel.lean/14-liftInPairs_gluedDoubleLiftDatum.md#frag-550698a3) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`lastRowDatum_conj_diagNInv`](29-lastRowDatum_conj_diagNInv.md#frag-5b6a5df1)
 - [`LiftLaw`](23-LiftLaw.md#frag-5de22410)
+- [`lastRowDatum_conj_diagNInv`](29-lastRowDatum_conj_diagNInv.md#frag-5b6a5df1)
+- [`exists_inclGL_eq_conj_diagNInv`](32-exists_inclGL_eq_conj_diagNInv.md#frag-471b5dbf)
+- [`mirrorDatum_mul_mul_of_mem_mirabolic`](34-mirrorDatum_mul_mul_of_mem_mirabolic.md#frag-ca2dd537)
+- [`mirabolic_fix_upOperator`](35-mirabolic_fix_upOperator.md#frag-d2119160)
 - [`mirror_eq_upOperator_direct`](47-mirror_eq_upOperator_direct.md#frag-61ea7b3a)
 - [`mirror_eq_direct_upOperator`](48-mirror_eq_direct_upOperator.md#frag-87b77595)
 - [`glued_eq_direct_direct_upOperator`](51-glued_eq_direct_direct_upOperator.md#frag-895a3aec)
-- [`mirrorDatum_mul_mul_of_mem_mirabolic`](34-mirrorDatum_mul_mul_of_mem_mirabolic.md#frag-9addf44d)
-- [`mirabolic_fix_upOperator`](35-mirabolic_fix_upOperator.md#frag-d2119160)
-- [`charDatum`, `directDatum`, `lastRowDatum`, `mirrorDatum`](20-lastRowDatum-and-5-more.md#frag-0ec29bda)
-- [`mirrorDatum_eq_unitCorner`](46-mirrorDatum_eq_unitCorner.md#frag-1599ebc9)
+- [`gluedLift`](54-gluedLift.md#frag-12ca14bb)
 - [`upOperator_mem_integralFormsAt`](../../Divisibility/ColengthAtLevel.lean/10-upOperator_mem_integralFormsAt.md#frag-4ec3d2e8) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`directDatum_mul_mul_of_mem_mirabolic`](33-directDatum_mul_mul_of_mem_mirabolic.md#frag-24da92d4)
-- [`directDatum_ne_zero_of_mem_mirabolic`](31-directDatum_ne_zero_of_mem_mirabolic.md#frag-370d992f)
-- [`exists_GL_smul_lastBasisVector`](40-exists_GL_smul_lastBasisVector.md#frag-3bb2bfe7)
-- [`atPlaces_conj_mem_mirabolic`](../../Divisibility/SetupAtLevel.lean/09-atPlaces_conj_mem_mirabolic.md#frag-55133b88) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`lastBasisVector_vecMul_lastRowColGL`, `lastRowColGL_smul_lastBasisVector`](14-lastRowColGL_col_and_row-and-2-more.md#frag-82270bc9)
+- [`charDatum`, `lastRowDatum`, `directDatum`, `mirrorDatum`](20-lastRowDatum-and-5-more.md#frag-0ec29bda)
+- [`mirrorDatum_eq_unitCorner`](46-mirrorDatum_eq_unitCorner.md#frag-1599ebc9)
 - [`directDatum_ne_zero_iff`](../../Divisibility/SetupAtLevel.lean/07-directDatum_ne_zero_iff.md#frag-c2d06369) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`atPlaces_conj_mem_mirabolic`](../../Divisibility/SetupAtLevel.lean/09-atPlaces_conj_mem_mirabolic.md#frag-55133b88) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`schrodingerOpAt_directDatum_mem_raises`](../../Divisibility/ValuationAtLevel.lean/05-schrodingerOpAt_directDatum_mem_raises.md#frag-ceb83925) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`lastRowColGL_smul_lastBasisVector`, `lastBasisVector_vecMul_lastRowColGL`](14-lastRowColGL_col_and_row-and-2-more.md#frag-eba25468)
 - [`reduction_comp_eq_lastBasisVector_iff`](25-reduction_comp_eq_lastBasisVector_iff.md#frag-d4dc2584)
+- [`directDatum_ne_zero_of_mem_mirabolic`](31-directDatum_ne_zero_of_mem_mirabolic.md#frag-370d992f)
+- [`directDatum_mul_mul_of_mem_mirabolic`](33-directDatum_mul_mul_of_mem_mirabolic.md#frag-24da92d4)
+- [`exists_GL_smul_lastBasisVector`](40-exists_GL_smul_lastBasisVector.md#frag-3bb2bfe7)
 <!-- /frag:links -->
 
 <a id="frag-c23d2649"></a>

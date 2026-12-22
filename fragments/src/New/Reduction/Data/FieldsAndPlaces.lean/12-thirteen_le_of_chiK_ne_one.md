@@ -44,10 +44,10 @@ $$\chi_K(p)\neq1\implies p\geq13 .$$
 - [`_root_.New.towerDeg`](05-_root_.New.towerDeg.md#frag-7849c389)
 
 **Used by:**
-- [`IsMarked.exists_frobeniusCycle`](../../../UpperBound/Divisibility/MarkOperator.lean/12-IsMarked.exists_frobeniusCycle.md#frag-b3f6ef88) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
-- [`leastValLE_twelve_localPrimeSumTotal_of_le`](../../../Derivatives/Sharpness/Cases.lean/30-leastValLE_twelve_localPrimeSumTotal_of_le.md#frag-be00e401) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`IsMarked.isOntoUpToColength_scaledHeckeOperator`](../../../UpperBound/Divisibility/MarkOperator.lean/13-IsMarked.isOntoUpToColength_scaledHeckeOperator.md#frag-bf4ca9f4) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
 - [`leastValLE_twelve_of_lt`](../../../Derivatives/Sharpness/Cases.lean/27-leastValLE_twelve_of_lt.md#frag-ff16919c) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`leastValLE_twelve_localPrimeSumTotal_of_le`](../../../Derivatives/Sharpness/Cases.lean/30-leastValLE_twelve_localPrimeSumTotal_of_le.md#frag-be00e401) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`IsMarked.exists_frobeniusCycle`](../../../UpperBound/Divisibility/MarkOperator.lean/12-IsMarked.exists_frobeniusCycle.md#frag-b3f6ef88) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
+- [`IsMarked.isOntoUpToColength_scaledHeckeOperator`](../../../UpperBound/Divisibility/MarkOperator.lean/13-IsMarked.isOntoUpToColength_scaledHeckeOperator.md#frag-bf4ca9f4) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
 <!-- /frag:links -->
 
 <a id="frag-7447b1a3"></a>

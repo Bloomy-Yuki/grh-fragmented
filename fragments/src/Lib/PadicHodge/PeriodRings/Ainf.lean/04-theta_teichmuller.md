@@ -39,18 +39,18 @@ content_hash: 9a03b0f1f0bf
 - [`OFlat`, `theta`](03-FrobGal-and-5-more.md#frag-ad08605d)
 
 **Used by:**
-- [`OFlat.exists_dvd_pow`](50-not_p_dvd_tau-and-4-more.md#frag-601bb6b2)
-- [`associated_teichmuller_pow_sub_one`](../../Kisin/PeriodMatrixBasis.lean/08-associated_teichmuller_pow_sub_one.md#frag-76138206) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`integersToPdQuotient_untilt`](../../../PadicComparison/Crystalline/ComparisonMap.lean/04-integersToPdQuotient_untilt.md#frag-8b4516bb) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt`](../../../../New/Congruences/Lifting/ExponentLattices.lean/10-isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt.md#frag-a3fe2aac) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd`](../../../PadicComparison/Crystalline/ComparisonMap.lean/15-CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd.md#frag-aa605063) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`associated_teichmuller_pow_sub_one`](../../Kisin/PeriodMatrixBasis.lean/08-associated_teichmuller_pow_sub_one.md#frag-76138206) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`OFlat.exists_dvd_pow`](50-not_p_dvd_tau-and-4-more.md#frag-601bb6b2)
+- [`isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt`](../../../../New/Congruences/Lifting/ExponentLattices.lean/10-isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt.md#frag-a3fe2aac) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-eea8da66"></a>
 ## 1 · `theta_teichmuller` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=afef65d7ab29 noted=afef65d7ab29 -->

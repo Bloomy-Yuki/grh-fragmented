@@ -40,22 +40,22 @@ content_hash: 2f84e78c0a75
 - [`Floors.hyperbolicGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-ba0b4a82) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`frameGram_translateByClassReps`](../Terms.lean/27-frameGram_translateByClassReps.md#frag-06eb490b) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`finiteEquiv`](../PoincareSeries.lean/10-finiteEquiv.md#frag-16ea3d9f) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`adelicToFin`, `adelicToInf`, `ratToAdelic`](12-latticeBasis-and-9-more.md#frag-17f7710c)
-- [`adelicEquiv`](../PoincareSeries.lean/05-ratEquiv-and-1-more.md#frag-2330e45a) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`isIntMatrix_ideleM_inv_smul_eichler`](../ReducedPoints.lean/04-isIntMatrix_ideleM_inv_smul_eichler.md#frag-7b8d6270) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`exists_besselU_approx`](../BesselLevelStructure.lean/42-exists_besselU_approx.md#frag-a6dbbab6) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`exists_eichler_classUnipotent`](../ReducedPoints.lean/06-exists_eichler_classUnipotent.md#frag-a8d16093) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`gram_map_evalInf_point`](../PoincareSeries.lean/07-gram_map_evalInf_point.md#frag-ae18b4c3) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`classCoord_gram`](../../RemainingTerms/BorderedDeterminant.lean/10-classCoord_gram.md#frag-d90977c2) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`exists_besselU_approx`](../BesselLevelStructure.lean/42-exists_besselU_approx.md#frag-a6dbbab6) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`adelicEquiv`](../PoincareSeries.lean/05-ratEquiv-and-1-more.md#frag-2330e45a) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`gram_map_evalInf_point`](../PoincareSeries.lean/07-gram_map_evalInf_point.md#frag-ae18b4c3) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`finiteEquiv`](../PoincareSeries.lean/10-finiteEquiv.md#frag-16ea3d9f) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`isIntMatrix_ideleM_inv_smul_eichler`](../ReducedPoints.lean/04-isIntMatrix_ideleM_inv_smul_eichler.md#frag-7b8d6270) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`exists_eichler_classUnipotent`](../ReducedPoints.lean/06-exists_eichler_classUnipotent.md#frag-a8d16093) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`ratToAdelic`, `adelicToInf`, `adelicToFin`](12-latticeBasis-and-9-more.md#frag-a26e01dd)
+- [`frameGram_translateByClassReps`](../Terms.lean/27-frameGram_translateByClassReps.md#frag-06eb490b) · `src/New/Spanning/Unfolding/Terms.lean`
 <!-- /frag:links -->
 
 <a id="frag-148b04ef"></a>
 ## 1 · `map_splitGram_ratMiddle` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=848d62879d74 noted=848d62879d74 -->

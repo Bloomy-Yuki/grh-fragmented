@@ -41,16 +41,16 @@ content_hash: c13303445232
 - [`prod_factorial_add_single`](09-prod_factorial_add_single.md#frag-77d378d1)
 
 **Used by:**
+- [`New.jet_subst_linearSeries`](../../../General/Algebra/IntegralPowerSeries.lean/09-New.jet_subst_linearSeries.md#frag-dce00c64) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 - [`exists_jet_mul_prod_X`](../../../../New/Derivatives/Sharpness/Couplings.lean/08-exists_jet_mul_prod_X.md#frag-139aa047) · `src/New/Derivatives/Sharpness/Couplings.lean`
 - [`norm_jet_le_one_of_pderiv_mem`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/02-norm_jet_le_one_of_pderiv_mem.md#frag-c76186cc) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
-- [`New.jet_subst_linearSeries`](../../../General/Algebra/IntegralPowerSeries.lean/09-New.jet_subst_linearSeries.md#frag-dce00c64) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 <!-- /frag:links -->
 
 <a id="frag-4a257c4d"></a>
 ## 1 · `jet_mul_X` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5013c78dce4e noted=5013c78dce4e -->

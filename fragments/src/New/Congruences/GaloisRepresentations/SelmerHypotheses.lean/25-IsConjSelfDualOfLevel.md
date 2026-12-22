@@ -44,19 +44,19 @@ content_hash: 62e2b6b56644
 - [`HasJumpsAt`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 
 **Used by:**
+- [`IsMainSummandLike`](26-IsMainSummandLike.md#frag-ee094026)
+- [`IsRepOfType`](36-IsRepOfType.md#frag-5ba53108)
+- [`IsConjSelfDualOfLevel.eq_one_of_mem_inertiaAbove`](../../LocalLoss/LocalLattices.lean/07-IsConjSelfDualOfLevel.eq_one_of_mem_inertiaAbove.md#frag-f03cf532) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
 - [`IsConjSelfDualOfLevel.hasJumps_localLattice`](../../LocalLoss/LocalLattices.lean/09-IsConjSelfDualOfLevel.hasJumps_localLattice.md#frag-2c6e3319) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
 - [`IsConjSelfDualOfLevel.inClass_localLattice`](../../LocalLoss/LocalLattices.lean/10-IsConjSelfDualOfLevel.inClass_localLattice.md#frag-4b8718d2) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
-- [`IsRepOfType`](36-IsRepOfType.md#frag-5ba53108)
 - [`hasJumps_and_inClass_localLattice`](../../LocalLoss/LocalLattices.lean/11-hasJumps_and_inClass_localLattice.md#frag-5cc497f7) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
-- [`IsMainSummandLike`](26-IsMainSummandLike.md#frag-ee094026)
-- [`IsConjSelfDualOfLevel.eq_one_of_mem_inertiaAbove`](../../LocalLoss/LocalLattices.lean/07-IsConjSelfDualOfLevel.eq_one_of_mem_inertiaAbove.md#frag-f03cf532) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-905cdd3d"></a>
 ## 1 · `IsConjSelfDualOfLevel` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=82153128fee8 noted=82153128fee8 -->

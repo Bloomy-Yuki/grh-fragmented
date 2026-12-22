@@ -57,7 +57,7 @@ content_hash: 08586f260b5c
 ## 1 · `Exchange.integrable_kernel_mul_forms` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1eb04c8e2044 noted=1eb04c8e2044 -->

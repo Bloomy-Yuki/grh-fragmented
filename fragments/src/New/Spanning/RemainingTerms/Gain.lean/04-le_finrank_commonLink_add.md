@@ -48,16 +48,16 @@ content_hash: 1960906e29c6
 - [`finrank_linkedX₀_add_finrank_inf_le`](../../Unfolding/TermStructure.lean/23-finrank_linkedX0_add_finrank_inf_le.md#frag-71463458) · `src/New/Spanning/Unfolding/TermStructure.lean`
 
 **Used by:**
+- [`IsNearPairOverAgreeingBlock.corank_le_and_pairDiscriminant_le`](../Sum.lean/04-IsNearPairOverAgreeingBlock.corank_le_and_pairDiscriminant_l.md#frag-d528f0f7) · `src/New/Spanning/RemainingTerms/Sum.lean`
 - [`sum_termSize_mul_not_inSameLinkClass_le`](../Sum.lean/14-sum_termSize_mul_not_inSameLinkClass_le.md#frag-0311410f) · `src/New/Spanning/RemainingTerms/Sum.lean`
 - [`sum_termSize_mul_inSameLinkClass_le`](../Sum.lean/15-sum_termSize_mul_inSameLinkClass_le.md#frag-7ba0d009) · `src/New/Spanning/RemainingTerms/Sum.lean`
-- [`IsNearPairOverAgreeingBlock.corank_le_and_pairDiscriminant_le`](../Sum.lean/04-IsNearPairOverAgreeingBlock.corank_le_and_pairDiscriminant_l.md#frag-d528f0f7) · `src/New/Spanning/RemainingTerms/Sum.lean`
 <!-- /frag:links -->
 
 <a id="frag-37ff7436"></a>
 ## 1 · `le_finrank_commonLink_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1b6ca7d95ca9 noted=1b6ca7d95ca9 -->

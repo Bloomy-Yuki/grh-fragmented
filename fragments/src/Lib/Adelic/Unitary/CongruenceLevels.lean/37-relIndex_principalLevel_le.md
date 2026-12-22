@@ -44,15 +44,15 @@ content_hash: bec1dd50989c
 - [`card_GL_le`](29-card_GL_le.md#frag-0ed21baf)
 
 **Used by:**
-- [`card_stdClasses_le_exp_mul_log`](../../../../New/UpperBound/Size/Estimates.lean/14-card_stdClasses_le_exp_mul_log.md#frag-8b33b50b) · `src/New/UpperBound/Size/Estimates.lean`
 - [`card_le_residueMatrixCount`](../../../../New/UpperBound/Seesaw/Cut.lean/12-card_le_residueMatrixCount.md#frag-aabedc9f) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`card_stdClasses_le_exp_mul_log`](../../../../New/UpperBound/Size/Estimates.lean/14-card_stdClasses_le_exp_mul_log.md#frag-8b33b50b) · `src/New/UpperBound/Size/Estimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-c56dbcf3"></a>
 ## 1 · `relIndex_principalLevel_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e4dd2e1abe45 noted=e4dd2e1abe45 -->

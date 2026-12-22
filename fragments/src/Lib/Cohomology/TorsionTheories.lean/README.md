@@ -55,7 +55,7 @@
 | 43 | [`IdealFamily.isCohomEquiv_constToZeros`](43-IdealFamily.isCohomEquiv_constToZeros.md) | lemma | 976–1028 | — | — | ⬜ | *not described yet* |
 | 44 | [`TorsionCoeff.pullbackAlong_oneLocConst_surjective`](44-TorsionCoeff.pullbackAlong_oneLocConst_surjective.md) | lemma | 1031–1071 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Defs.lean](../../Adelic/Unitary/Defs.lean/README.md) · [RelativeChains.lean](../Etale/RelativeChains.lean/README.md) · [LerayHirsch.lean](../LerayHirsch.lean/README.md) · [CohomologyBaseChange.lean](../../General/Algebra/CohomologyBaseChange.lean/README.md) · [ExtCocycles.lean](../../PadicComparison/HodgeTate/ExtCocycles.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Unitary/Defs.lean`](../../Adelic/Unitary/Defs.lean/README.md) · [`src/Lib/Cohomology/Etale/RelativeChains.lean`](../Etale/RelativeChains.lean/README.md) · [`src/Lib/Cohomology/LerayHirsch.lean`](../LerayHirsch.lean/README.md) · [`src/Lib/General/Algebra/CohomologyBaseChange.lean`](../../General/Algebra/CohomologyBaseChange.lean/README.md) · [`src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`](../../PadicComparison/HodgeTate/ExtCocycles.lean/README.md)
 
-**Used by files:** [ChernClass.lean](../ProjectiveLine/ChernClass.lean/README.md) · [PeriodCoefficients.lean](../../PadicComparison/Primitive/PeriodCoefficients.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`](../ProjectiveLine/ChernClass.lean/README.md) · [`src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`](../../PadicComparison/Primitive/PeriodCoefficients.lean/README.md)
 <!-- /frag:index -->

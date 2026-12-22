@@ -44,8 +44,8 @@ content_hash: 0a2821a9c1b5
 - [`norm_coeff_copySubst_le`](15-norm_coeff_copySubst_le.md#frag-a3c90784)
 
 **Used by:**
-- [`leastValLE_of_rescale`](21-leastValLE_of_rescale.md#frag-023c2ccc)
 - [`leastValLE_partnerDegree_of_isCouplingFamily`](../Couplings.lean/27-leastValLE_partnerDegree_of_isCouplingFamily.md#frag-74475a75) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`leastValLE_of_rescale`](21-leastValLE_of_rescale.md#frag-023c2ccc)
 <!-- /frag:links -->
 
 <a id="frag-95264211"></a>

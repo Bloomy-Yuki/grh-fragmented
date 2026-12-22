@@ -41,24 +41,24 @@ content_hash: 34da9c5b30f8
 - [`exists_avatar`](02-exists_avatar.md#frag-73d78f11)
 
 **Used by:**
-- [`continuous_avatar`, `avatar_apply_of_artinMap_eq`](04-continuous_avatar-and-1-more.md#frag-12b8e2eb)
-- [`New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040`](../../ClassField/Avatar/LocalGlobalCompatibility.lean/05-New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040.md#frag-1e7446d3) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
-- [`New.GaloisRep.avatarCompatAt_of_isSplit`](../../ClassField/Avatar/LocalGlobalCompatibility.lean/04-New.GaloisRep.avatarCompatAt_of_isSplit.md#frag-296b99a6) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 - [`New.GaloisRep.avatar_baseChange`](../../ClassField/Avatar/LocalGlobalCompatibility.lean/02-New.GaloisRep.avatar_baseChange.md#frag-2f13320c) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
-- [`avatar_localArtin`](05-avatar_localArtin.md#frag-306c4849)
-- [`_root_.New.AlgHeckeChar.eventually_avatar_frob`](48-_root_.New.AlgHeckeChar.eventually_avatar_frob.md#frag-4a4066e9)
-- [`_root_.New.AlgHeckeChar.avatar_frob`](47-_root_.New.AlgHeckeChar.avatar_frob.md#frag-4d5606fa)
+- [`New.GaloisRep.avatarCompatAt_of_isSplit`](../../ClassField/Avatar/LocalGlobalCompatibility.lean/04-New.GaloisRep.avatarCompatAt_of_isSplit.md#frag-296b99a6) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
+- [`New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040`](../../ClassField/Avatar/LocalGlobalCompatibility.lean/05-New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040.md#frag-1e7446d3) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 - [`New.GaloisRep.Attached.exists_det_eq_avatar`](../../GaloisRep/Main/AttachedRepresentations.lean/20-New.GaloisRep.Attached.exists_det_eq_avatar.md#frag-8ca37852) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
-- [`AvatarCompatAt.isSphericalAbove_of_unramified`](50-AvatarCompatAt.isSphericalAbove_of_unramified.md#frag-9dba32c4)
+- [`continuous_avatar`, `avatar_apply_of_artinMap_eq`](04-continuous_avatar-and-1-more.md#frag-12b8e2eb)
+- [`avatar_localArtin`](05-avatar_localArtin.md#frag-306c4849)
 - [`AvatarCompatAt`](46-AvatarCompatAt.md#frag-cf5a2518)
+- [`_root_.New.AlgHeckeChar.avatar_frob`](47-_root_.New.AlgHeckeChar.avatar_frob.md#frag-4d5606fa)
+- [`_root_.New.AlgHeckeChar.eventually_avatar_frob`](48-_root_.New.AlgHeckeChar.eventually_avatar_frob.md#frag-4a4066e9)
 - [`avatarCompatAt_of_type_eq_zero`](49-avatarCompatAt_of_type_eq_zero.md#frag-e93235d4)
+- [`AvatarCompatAt.isSphericalAbove_of_unramified`](50-AvatarCompatAt.isSphericalAbove_of_unramified.md#frag-9dba32c4)
 <!-- /frag:links -->
 
 <a id="frag-4f2d6ca8"></a>
 ## 1 · `avatar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=803a9c1c2753 noted=803a9c1c2753 -->

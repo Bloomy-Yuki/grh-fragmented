@@ -41,12 +41,12 @@ content_hash: 802c092f3f75
 - [`congruenceGL`](../../../General/Groups/CongruenceSubgroups.lean/17-congruenceGL.md#frag-b2f99b50) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`galoisGf_mem_localLevel_congruenceLevel_iff`](30-galoisGf_mem_localLevel_congruenceLevel_iff.md#frag-034d74bb)
-- [`congruenceLevel_adeleOneOn_eq_localIntGL_of_mem`](32-congruenceLevel_adeleOneOn_eq_localIntGL_of_mem.md#frag-291f2a04)
-- [`comap_localLevel_congruenceLevel_le`](33-comap_localLevel_congruenceLevel_le.md#frag-40f0e84f)
 - [`mem_congruenceLevel`](23-mem_congruenceLevel.md#frag-4bff2a03)
 - [`mem_localLevel_congruenceLevel`](24-mem_localLevel_congruenceLevel.md#frag-98973f4a)
-- [`isMatchingLevel_congruenceLevel`](31-isMatchingLevel_congruenceLevel.md#frag-a4ead7ba)
+- [`galoisGf_mem_localLevel_congruenceLevel_iff`](30-galoisGf_mem_localLevel_congruenceLevel_iff.md#frag-034d74bb)
+- [`isMatchingLevel_congruenceLevel`](31-isMatchingLevel_congruenceLevel.md#frag-b78f1a24)
+- [`congruenceLevel_adeleOneOn_eq_localIntGL_of_mem`](32-congruenceLevel_adeleOneOn_eq_localIntGL_of_mem.md#frag-291f2a04)
+- [`comap_localLevel_congruenceLevel_le`](33-comap_localLevel_congruenceLevel_le.md#frag-40f0e84f)
 - [`exists_isBaseChangeLevel`](35-exists_isBaseChangeLevel.md#frag-b8ff369d)
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: 802c092f3f75
 ## 1 · `congruenceLevel` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cfe47913c159 noted=cfe47913c159 -->

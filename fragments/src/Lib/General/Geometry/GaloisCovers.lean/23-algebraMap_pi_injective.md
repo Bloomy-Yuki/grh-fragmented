@@ -45,7 +45,7 @@ content_hash: ec7a94d93b65
 ## 1 · `algebraMap_pi_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bf3c569246a1 noted=bf3c569246a1 -->

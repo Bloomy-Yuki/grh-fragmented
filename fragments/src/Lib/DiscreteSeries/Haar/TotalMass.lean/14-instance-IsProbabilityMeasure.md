@@ -47,7 +47,7 @@ content_hash: e74978bebf12
 ## 1 · `instance : IsProbabilityMeasure (α` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3b186add9b68 noted=3b186add9b68 -->

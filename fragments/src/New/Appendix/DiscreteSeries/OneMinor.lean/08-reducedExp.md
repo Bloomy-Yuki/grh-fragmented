@@ -39,19 +39,19 @@ content_hash: f88efbed0b75
 - [`lowerMask`](../../../../Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean/04-lowerMask-and-1-more.md#frag-c7fbb2dd) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 
 **Used by:**
-- [`flenstedJensen_reducedExp`](10-flenstedJensen_reducedExp.md#frag-54d8c354)
 - [`exists_weightMinors_conj_reducedExp_eq_cexp`](../GaussianShape.lean/10-exists_weightMinors_conj_reducedExp_eq_cexp.md#frag-92439a19) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
-- [`det_reducedExp`](09-det_reducedExp-and-1-more.md#frag-abdae006)
-- [`exists_norm_dsCoeff_div_cexp_sub_le`](../GaussianShape.lean/16-exists_norm_dsCoeff_div_cexp_sub_le.md#frag-bd480bb1) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
-- [`exists_principalMinor_conj_reducedExp_eq_cexp`](26-exists_principalMinor_conj_reducedExp_eq_cexp.md#frag-bfaa4c55)
 - [`exists_weightMinors_neg_paramAddRho_eq_cexp`](../GaussianShape.lean/13-exists_weightMinors_neg_paramAddRho_eq_cexp.md#frag-fdbf3ea4) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`exists_norm_dsCoeff_div_cexp_sub_le`](../GaussianShape.lean/16-exists_norm_dsCoeff_div_cexp_sub_le.md#frag-bd480bb1) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`det_reducedExp`](09-det_reducedExp-and-1-more.md#frag-abdae006)
+- [`flenstedJensen_reducedExp`](10-flenstedJensen_reducedExp.md#frag-bb7a09bc)
+- [`exists_principalMinor_conj_reducedExp_eq_cexp`](26-exists_principalMinor_conj_reducedExp_eq_cexp.md#frag-bfaa4c55)
 <!-- /frag:links -->
 
 <a id="frag-63cbe871"></a>
 ## 1 · `reducedExp` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bf6b5ce40fa7 noted=bf6b5ce40fa7 -->

@@ -46,32 +46,32 @@ content_hash: dae8f0ac2db7
 - [`hasColumnsBelow_colsMinus`](10-hasColumnsBelow_colsMinus.md#frag-e83a7e94)
 
 **Used by:**
-- [`M_pow_denominatorExponent_sq_mul_le_exp`](40-M_pow_denominatorExponent_sq_mul_le_exp.md#frag-0672ea93)
-- [`normSqAt_glue_le`](43-normSqAt_glue_le.md#frag-0acd3f44)
-- [`inner_adjoint_glue_goodLift_eq_sum_integral`](32-inner_adjoint_glue_goodLift_eq_sum_integral.md#frag-0c3ce757)
-- [`firstFactorPairing_eq_mul_thirdExchangeLeftSide`](20-firstFactorPairing_eq_mul_thirdExchangeLeftSide.md#frag-22c349ec)
-- [`sum_slice_eq_zero_of_mem_falseLiftsAt`](48-sum_slice_eq_zero_of_mem_falseLiftsAt.md#frag-2be2719d)
-- [`inner_adjoint_glue`](26-inner_adjoint_glue.md#frag-4a9053d3)
-- [`glueFactor`](50-glueFactor.md#frag-6a0179f0)
-- [`weylNormSq_evalForm_productForm_le`](41-weylNormSq_evalForm_productForm_le.md#frag-6ad78873)
-- [`classAut_gluingLevel_eq_bot`](13-classAut_gluingLevel_eq_bot.md#frag-72072e77)
 - [`gluingLevel`](12-gluingLevel.md#frag-72b3f3b7)
+- [`classAut_gluingLevel_eq_bot`](13-classAut_gluingLevel_eq_bot.md#frag-72072e77)
 - [`glueLattice`](14-glueLattice.md#frag-af6a45a4)
-- [`firstFactorPairing`](19-firstFactor-and-1-more.md#frag-b7b67ff2)
-- [`thetaKernelPairing_adjoint_glue_eq_zero`](49-thetaKernelPairing_adjoint_glue_eq_zero.md#frag-b8008789)
-- [`glue_mem_integralForms`](33-glue_mem_integralForms.md#frag-c04cf265)
-- [`conj_normalizedDescent_glue`](29-conj_normalizedDescent_glue.md#frag-dc28e439)
-- [`glue`](25-glue.md#frag-de4eadb8)
 - [`isGlued_splittingV_of_isGlued`](15-isGlued_splittingV_of_isGlued.md#frag-e83f23b6)
-- [`card_prod_mul_card_tightFrameIndex_mul_sq_le`](../../LiftVolumeHeight.lean/18-card_prod_mul_card_tightFrameIndex_mul_sq_le.md#frag-f22f8516) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`isGlued_glueLattice`](16-isGlued_glueLattice-and-1-more.md#frag-feb54f76)
+- [`firstFactorPairing`](19-firstFactor-and-1-more.md#frag-b7b67ff2)
+- [`firstFactorPairing_eq_mul_thirdExchangeLeftSide`](20-firstFactorPairing_eq_mul_thirdExchangeLeftSide.md#frag-22c349ec)
+- [`glue`](25-glue.md#frag-de4eadb8)
+- [`inner_adjoint_glue`](26-inner_adjoint_glue.md#frag-4a9053d3)
+- [`conj_normalizedDescent_glue`](29-conj_normalizedDescent_glue.md#frag-dc28e439)
+- [`inner_adjoint_glue_goodLift_eq_sum_integral`](32-inner_adjoint_glue_goodLift_eq_sum_integral.md#frag-a3a302dc)
+- [`glue_mem_integralForms`](33-glue_mem_integralForms.md#frag-c04cf265)
+- [`M_pow_denominatorExponent_sq_mul_le_exp`](40-M_pow_denominatorExponent_sq_mul_le_exp.md#frag-0672ea93)
+- [`weylNormSq_evalForm_productForm_le`](41-weylNormSq_evalForm_productForm_le.md#frag-a58c9670)
+- [`normSqAt_glue_le`](43-normSqAt_glue_le.md#frag-0acd3f44)
+- [`sum_slice_eq_zero_of_mem_falseLiftsAt`](48-sum_slice_eq_zero_of_mem_falseLiftsAt.md#frag-8b638348)
+- [`thetaKernelPairing_adjoint_glue_eq_zero`](49-thetaKernelPairing_adjoint_glue_eq_zero.md#frag-b8008789)
+- [`glueFactor`](50-glueFactor.md#frag-6a0179f0)
+- [`card_prod_mul_card_tightFrameIndex_mul_sq_le`](../../LiftVolumeHeight.lean/18-card_prod_mul_card_tightFrameIndex_mul_sq_le.md#frag-f22f8516) · `src/New/OneLift/LiftVolumeHeight.lean`
 <!-- /frag:links -->
 
 <a id="frag-d6b1297e"></a>
 ## 1 · `splittingV` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6365086cffed noted=6365086cffed -->

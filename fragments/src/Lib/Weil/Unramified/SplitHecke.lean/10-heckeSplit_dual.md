@@ -47,15 +47,15 @@ content_hash: e10d2af07994
 - [`mem_sphericalAt_iff`](07-mem_sphericalAt_iff-and-1-more.md#frag-c2fb98c6)
 
 **Used by:**
-- [`New.Selmer.coeff_zero_mul_coeff_star`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/13-New.Selmer.coeff_zero_mul_coeff_star.md#frag-203afb89) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`New.HasHeckePolyAt.rightRegular_ofSplitPlace_scalar`](../../../GaloisRep/Main/AttachedRepresentations.lean/18-New.HasHeckePolyAt.rightRegular_ofSplitPlace_scalar.md#frag-90909d7b) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
+- [`New.Selmer.coeff_zero_mul_coeff_star`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/13-New.Selmer.coeff_zero_mul_coeff_star.md#frag-203afb89) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 <!-- /frag:links -->
 
 <a id="frag-6349892d"></a>
 ## 1 · `heckeSplit_dual` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dc7bca614bb7 noted=dc7bca614bb7 -->

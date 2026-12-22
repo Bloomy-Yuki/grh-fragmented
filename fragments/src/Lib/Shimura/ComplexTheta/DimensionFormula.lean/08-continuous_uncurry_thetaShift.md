@@ -47,7 +47,7 @@ content_hash: 961a36c6a894
 ## 1 · `continuous_uncurry_thetaShift` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d9811f054148 noted=d9811f054148 -->

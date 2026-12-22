@@ -58,11 +58,11 @@ content_hash: 11d4388e1d35
 - [`mem_of_locIdele_mem`](../../Places/Ideles.lean/06-mem_of_locIdele_mem.md#frag-e624f54b) · `src/Lib/ClassField/Places/Ideles.lean`
 
 **Used by:**
+- [`artin_reciprocity_cyclotomic`](../ArtinReciprocity.lean/05-artin_reciprocity_cyclotomic.md#frag-5a5079a4) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`artinMap_star`](../CMSplittingCharacters.lean/33-artinMap_star.md#frag-4181ea8f) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`map_conjNormal_eq_of_forall_artinMap_eq`](../ExistenceTheorem.lean/31-map_conjNormal_eq_of_forall_artinMap_eq.md#frag-7c6fe8e9) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one`](../ExistenceTheorem.lean/32-QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one.md#frag-2bbedee1) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](../../../GaloisRep/BaseChange/GlobalRoot.lean/06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-3311d1ff) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
-- [`artinMap_star`](../CMSplittingCharacters.lean/33-artinMap_star.md#frag-4181ea8f) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
-- [`artin_reciprocity_cyclotomic`](../ArtinReciprocity.lean/05-artin_reciprocity_cyclotomic.md#frag-5a5079a4) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
-- [`map_conjNormal_eq_of_forall_artinMap_eq`](../ExistenceTheorem.lean/31-map_conjNormal_eq_of_forall_artinMap_eq.md#frag-7c6fe8e9) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-702e4011"></a>

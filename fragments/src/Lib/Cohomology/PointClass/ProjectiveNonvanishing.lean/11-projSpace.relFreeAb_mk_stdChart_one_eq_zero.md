@@ -54,7 +54,7 @@ content_hash: b71cb750f613
 ## 1 · `projSpace.relFreeAb_mk_stdChart_one_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6457c8b71de0 noted=6457c8b71de0 -->

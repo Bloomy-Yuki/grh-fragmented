@@ -44,7 +44,7 @@ content_hash: 6065cbdd1013
 ## 1 · `instance : NeZero (differentIdeal ℤ (𝓞 E)).absNorm` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=268be81f44d1 noted=268be81f44d1 -->

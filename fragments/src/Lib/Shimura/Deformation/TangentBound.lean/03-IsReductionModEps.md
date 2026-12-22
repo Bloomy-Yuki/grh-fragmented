@@ -46,7 +46,7 @@ content_hash: ea4511d97c2f
 ## 1 · `IsReductionModEps` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=94fe0608d4c8 noted=94fe0608d4c8 -->

@@ -57,8 +57,8 @@ content_hash: e5207579eb92
 - [`vacuumSum_union`](24-vacuumSum_union.md#frag-758e5b80)
 - [`LValueData.inner_thetaLift_constForm_self`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/22-LValueData.inner_thetaLift_constForm_self.md#frag-a838e3ce) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`vacuumSum_eq_of_hasProd`](26-vacuumSum_eq_of_hasProd.md#frag-b2a25bb0)
-- [`tendsto_vacuumSum_inter`](25-tendsto_vacuumSum_inter.md#frag-8b456632)
 - [`vacuumSum_eq_tsum`](22-vacuumSum_eq_tsum.md#frag-a5d7cfa8)
+- [`tendsto_vacuumSum_inter`](25-tendsto_vacuumSum_inter.md#frag-8b456632)
 <!-- /frag:links -->
 
 <a id="frag-55e93fa8"></a>

@@ -42,15 +42,15 @@ content_hash: 4395d4c182ff
 - [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realSigns`](../AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Weil/Fock/PolynomialVectors.lean`](../../Fock/PolynomialVectors.lean/README.md)
+- [`src/Lib/Weil/MixedModel/SchwartzBruhat.lean`](../../MixedModel/SchwartzBruhat.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-f199b600"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a49d885d042b noted=a49d885d042b -->
@@ -63,10 +63,7 @@ import Lib.Weil.MixedModel.SchwartzBruhat
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-e1488801"></a>

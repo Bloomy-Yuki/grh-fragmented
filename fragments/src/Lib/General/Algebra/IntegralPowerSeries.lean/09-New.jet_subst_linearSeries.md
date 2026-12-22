@@ -45,10 +45,10 @@ content_hash: f6d97b307c6e
 - [`jet_mul_X`](../../../GLn/SchurModule/Basic.lean/10-jet_mul_X.md#frag-4a257c4d) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`taylor_line_eq_subst_jetSeries`](../../../../New/Derivatives/Vacuum/TightFrames.lean/21-taylor_line_eq_subst_jetSeries.md#frag-6ef5aacb) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`jet_columnDetProd_subst`](../../../../New/Derivatives/Divisibility/Count.lean/12-jet_columnDetProd_subst.md#frag-78fe5185) · `src/New/Derivatives/Divisibility/Count.lean`
-- [`prod_factorial_mul_coeff_copySubst`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/13-prod_factorial_mul_coeff_copySubst.md#frag-838f63b5) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
 - [`coeff_subst_linearSeries`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/02-coeff_subst_linearSeries.md#frag-894404d8) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`prod_factorial_mul_coeff_copySubst`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/13-prod_factorial_mul_coeff_copySubst.md#frag-838f63b5) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
+- [`taylor_line_eq_subst_jetSeries`](../../../../New/Derivatives/Vacuum/TightFrames.lean/21-taylor_line_eq_subst_jetSeries.md#frag-6ef5aacb) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 <!-- /frag:links -->
 
 <a id="frag-7e710afb"></a>

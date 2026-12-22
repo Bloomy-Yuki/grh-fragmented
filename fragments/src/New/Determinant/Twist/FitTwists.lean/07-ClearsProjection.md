@@ -43,16 +43,16 @@ content_hash: 288366ee2b39
 - [`e₀`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 
 **Used by:**
-- [`IsComparisonOperator.norm_padic_det_liftCompression_le`](../../../OneLift/LiftVolumeHeight.lean/26-IsComparisonOperator.norm_padic_det_liftCompression_le.md#frag-043b5acd) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`New.Selmer.DenominatorLe.clearsProjection`](../../../Congruences/FitTwistsExist.lean/02-New.Selmer.DenominatorLe.clearsProjection.md#frag-92afbfa5) · `src/New/Congruences/FitTwistsExist.lean`
 - [`HasDenominatorsLe`](08-HasDenominatorsLe.md#frag-db25d06e)
+- [`IsComparisonOperator.norm_padic_det_liftCompression_le`](../../../OneLift/LiftVolumeHeight.lean/26-IsComparisonOperator.norm_padic_det_liftCompression_le.md#frag-043b5acd) · `src/New/OneLift/LiftVolumeHeight.lean`
 <!-- /frag:links -->
 
 <a id="frag-78ba2c9c"></a>
 ## 1 · `ClearsProjection` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=24521861175e noted=24521861175e -->

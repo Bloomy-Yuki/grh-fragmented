@@ -55,7 +55,7 @@ content_hash: 5d7a5da28ba9
 ## 1 · `commute_offAction_localAction` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7a261465ed61 noted=7a261465ed61 -->

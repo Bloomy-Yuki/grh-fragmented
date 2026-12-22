@@ -50,7 +50,7 @@ content_hash: f6e33c4c5720
 ## 1 · `ker_thetaGeneric_eq_span_xi` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=04a35fb5565a noted=04a35fb5565a -->

@@ -59,16 +59,16 @@ content_hash: 8a7eb822b5eb
 - [`mul_mem_hodgeFil`](../../../../Lib/PadicHodge/TateSen.lean/12-mem_hodgeFil-and-3-more.md#frag-15d90e26) · `src/Lib/PadicHodge/TateSen.lean`
 
 **Used by:**
-- [`SidePairing.isSafeMoveSnd_cocycle`](../SafeMoves.lean/21-SidePairing.isSafeMoveSnd_cocycle.md#frag-1c55418b) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`pointsOver_longGapDepth_nonempty`](../CutExponentBounds.lean/18-pointsOver_longGapDepth_nonempty.md#frag-8d7d5948) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
+- [`SidePairing.exists_stop_of_isLongGap`](../CutExponentBounds.lean/21-SidePairing.exists_stop_of_isLongGap.md#frag-d44e6818) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
 - [`pointsOver_stopOrders_nonempty`](../DeepPoints.lean/11-pointsOver_stopOrders_nonempty.md#frag-9c16e5b8) · `src/New/Congruences/Lifting/DeepPoints.lean`
 - [`isSafeMoveFst_of_negativeWindowDepth`](../FewLowJumps.lean/26-isSafeMoveFst_of_negativeWindowDepth.md#frag-9fa71649) · `src/New/Congruences/Lifting/FewLowJumps.lean`
-- [`SidePairing.exists_isSafePath_of_stop`](../SafeMoves.lean/20-SidePairing.exists_isSafePath_of_stop.md#frag-a330f065) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`SidePairing.isSafe_of_orders`](../SafeMoves.lean/05-SidePairing.isSafe_of_orders.md#frag-b2946a2f) · `src/New/Congruences/Lifting/SafeMoves.lean`
-- [`SidePairing.isSafeMoveSnd_of_up`](../SafeMoves.lean/32-SidePairing.isSafeMoveSnd_of_up.md#frag-b4395b46) · `src/New/Congruences/Lifting/SafeMoves.lean`
-- [`SidePairing.isSafeMoveFst_of_neg_le_jumps`](../SafeMoves.lean/31-SidePairing.isSafeMoveFst_of_neg_le_jumps.md#frag-c6cf0fbe) · `src/New/Congruences/Lifting/SafeMoves.lean`
-- [`SidePairing.exists_stop_of_isLongGap`](../CutExponentBounds.lean/21-SidePairing.exists_stop_of_isLongGap.md#frag-d44e6818) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
 - [`liesOver_phi_pow_smul`](../SafeMoves.lean/10-liesOver_of_mem_pointsOver-and-2-more.md#frag-f2177daa) · `src/New/Congruences/Lifting/SafeMoves.lean`
+- [`SidePairing.exists_isSafePath_of_stop`](../SafeMoves.lean/20-SidePairing.exists_isSafePath_of_stop.md#frag-a330f065) · `src/New/Congruences/Lifting/SafeMoves.lean`
+- [`SidePairing.isSafeMoveSnd_cocycle`](../SafeMoves.lean/21-SidePairing.isSafeMoveSnd_cocycle.md#frag-1c55418b) · `src/New/Congruences/Lifting/SafeMoves.lean`
+- [`SidePairing.isSafeMoveFst_of_neg_le_jumps`](../SafeMoves.lean/31-SidePairing.isSafeMoveFst_of_neg_le_jumps.md#frag-c6cf0fbe) · `src/New/Congruences/Lifting/SafeMoves.lean`
+- [`SidePairing.isSafeMoveSnd_of_up`](../SafeMoves.lean/32-SidePairing.isSafeMoveSnd_of_up.md#frag-b4395b46) · `src/New/Congruences/Lifting/SafeMoves.lean`
 <!-- /frag:links -->
 
 <a id="frag-ef7d0481"></a>

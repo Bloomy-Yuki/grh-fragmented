@@ -40,16 +40,16 @@ content_hash: b23536992087
 - [`principalMinor_eq_det`](07-principalMinor_eq_det.md#frag-6d9ef95e)
 
 **Used by:**
-- [`principalMinor_posBlockEmb_eq_one`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/05-principalMinor_posBlockEmb_eq_one-and-2-more.md#frag-7a057d8d) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`_root_.New.weilMultiplier_fromBlocks`](../../../Weil/Construction/ProductsAndTransport.lean/09-_root_.New.weilMultiplier_fromBlocks.md#frag-8501958b) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`principalMinor_posBlockEmb_eq_det`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/04-principalMinor_posBlockEmb_eq_det.md#frag-de707717) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`principalMinor_posBlockEmb_eq_one`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/05-principalMinor_posBlockEmb_eq_one-and-2-more.md#frag-7a057d8d) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 <!-- /frag:links -->
 
 <a id="frag-0bd54fb0"></a>
 ## 1 · `principalMinor_fromBlocks` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=73ab14ed8359 noted=73ab14ed8359 -->

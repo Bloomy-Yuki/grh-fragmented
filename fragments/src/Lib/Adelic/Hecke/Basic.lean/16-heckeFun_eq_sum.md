@@ -41,11 +41,11 @@ content_hash: 996230ea7d06
 - [`mem_levelSpace`](03-mem_levelSpace-and-2-more.md#frag-e1002804)
 
 **Used by:**
-- [`exists_representation_heckeFun_inflateConj`](../../../GaloisRep/BaseChange/ShintaniLift.lean/03-exists_representation_heckeFun_inflateConj.md#frag-04dcfeb1) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
-- [`heckeCoset_eq_sum`](../../TraceFormula/LineStabiliser.lean/07-heckeCoset_eq_sum.md#frag-144e56d2) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`heckeFun_eq_sum_pullback`](17-heckeFun_eq_sum_pullback.md#frag-30a3bf5e)
-- [`heckeFun_basicDoubleCoset_inv`](../../../Weil/Unramified/HeckeGL.lean/30-heckeFun_basicDoubleCoset_inv.md#frag-565b3e18) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`heckeCoset_eq_sum`](../../TraceFormula/LineStabiliser.lean/07-heckeCoset_eq_sum.md#frag-144e56d2) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`exists_representation_heckeFun_inflateConj`](../../../GaloisRep/BaseChange/ShintaniLift.lean/03-exists_representation_heckeFun_inflateConj.md#frag-04dcfeb1) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 - [`heckeFun_iwahoriDoubleCoset_eq_card_smul`](../../../LocalGL/Iwahori/HeckeDegrees.lean/04-heckeFun_iwahoriDoubleCoset_eq_card_smul.md#frag-a6fa66da) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`heckeFun_basicDoubleCoset_inv`](../../../Weil/Unramified/HeckeGL.lean/30-heckeFun_basicDoubleCoset_inv.md#frag-565b3e18) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 <!-- /frag:links -->
 
 <a id="frag-9a838135"></a>

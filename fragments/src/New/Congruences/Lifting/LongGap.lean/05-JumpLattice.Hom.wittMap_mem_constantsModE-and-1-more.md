@@ -47,8 +47,8 @@ content_hash: 86269eb11333
 - [`frobEUnit`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 
 **Used by:**
-- [`JumpLattice.mem_withOrders_of_expansion_mem`](07-JumpLattice.mem_withOrders_of_expansion_mem.md#frag-2a52453e)
 - [`JumpLattice.mem_withOrders_of_add_E_smul_mem`](06-JumpLattice.mem_withOrders_of_add_E_smul_mem.md#frag-857a90a5)
+- [`JumpLattice.mem_withOrders_of_expansion_mem`](07-JumpLattice.mem_withOrders_of_expansion_mem.md#frag-2a52453e)
 <!-- /frag:links -->
 
 <a id="frag-a0377e38"></a>

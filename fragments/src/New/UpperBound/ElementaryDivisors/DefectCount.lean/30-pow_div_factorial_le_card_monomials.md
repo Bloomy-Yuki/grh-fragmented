@@ -46,7 +46,7 @@ content_hash: 2d0f16382416
 ## 1 · `pow_div_factorial_le_card_monomials` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1d4dd88010d2 noted=1d4dd88010d2 -->

@@ -37,15 +37,14 @@ content_hash: e28ee5ee4965
 
 **Depends on:**
 - [`IsHermitianInvolution`](../../../General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`](../GramCoordinates.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-cf34a958"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=43ba1a156a50 noted=43ba1a156a50 -->
@@ -56,10 +55,7 @@ import Lib.DiscreteSeries.Haar.GramCoordinates
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-45fcdaf7"></a>

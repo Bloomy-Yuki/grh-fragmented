@@ -40,12 +40,12 @@ content_hash: 7295d15b1353
 
 **Used by:**
 - [`map_J_inv`](05-map_J_inv.md#frag-20ee0a53)
-- [`conjTranspose_iAdelic_mul_stdForm_mul`](../../../Weil/MixedModel/IsotropicSplitting.lean/27-conjTranspose_lAdelic_mul_stdForm_mul-and-1-more.md#frag-534ab320) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`IsAdapted.inv_mul_mem_maxCompact`](../../Witt/IwasawaDecomposition.lean/11-IsAdapted.inv_mul_mem_maxCompact.md#frag-8ed051be) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`G.onHom`, `G.det`](../../../Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`G.isClosedEmbedding_adeleMatrix`](../WeakApproximation.lean/02-G.isClosedEmbedding_adeleMatrix.md#frag-10f26107) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
-- [`G.ofMatrix`](08-G.ofMatrix.md#frag-ab73b109)
+- [`conjTranspose_iAdelic_mul_stdForm_mul`](../../../Weil/MixedModel/IsotropicSplitting.lean/27-conjTranspose_lAdelic_mul_stdForm_mul-and-1-more.md#frag-534ab320) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`Space.exists_mem_Gamma_adeleMatrix_mul_eq_radicalElem`](../../AutomorphicForms/Cuspidality.lean/17-Space.exists_mem_Gamma_adeleMatrix_mul_eq_radicalElem.md#frag-e7314a73) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`G.ofMatrix`](08-G.ofMatrix.md#frag-ab73b109)
+- [`G.isClosedEmbedding_adeleMatrix`](../WeakApproximation.lean/02-G.isClosedEmbedding_adeleMatrix.md#frag-10f26107) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
 <!-- /frag:links -->
 
 <a id="frag-3c0bd495"></a>

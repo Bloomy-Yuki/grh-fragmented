@@ -47,8 +47,8 @@ content_hash: 169455b1c5ea
 - [`edgeRestriction_mulVec_apply`](31-edgeRestriction_mulVec_apply.md#frag-3012a50e)
 
 **Used by:**
-- [`exists_originFunctions_factorization_det_dvd`](36-exists_originFunctions_factorization_det_dvd.md#frag-80f582eb)
 - [`apply_mem_allEdgesForms`](34-apply_mem_allEdgesForms.md#frag-adf78ee6)
+- [`exists_originFunctions_factorization_det_dvd`](36-exists_originFunctions_factorization_det_dvd.md#frag-80f582eb)
 <!-- /frag:links -->
 
 <a id="frag-dddfa781"></a>

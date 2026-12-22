@@ -16,7 +16,7 @@
 | 4 | [`mem_levelOf_bot`](04-mem_levelOf_bot.md) | lemma | 124–135 | — | — | ⬜ | *not described yet* |
 | 5 | [`Grading.inclXFin_mem_levelOf`](05-Grading.inclXFin_mem_levelOf.md) | lemma | 138–174 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Climbing.lean](../../../Spanning/Unfolding/Climbing.lean/README.md) · [AdmissibleCombinations.lean](../AdmissibleCombinations.lean/README.md)
+**Uses files:** [`src/New/Spanning/Unfolding/Climbing.lean`](../../../Spanning/Unfolding/Climbing.lean/README.md) · [`src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`](../AdmissibleCombinations.lean/README.md)
 
-**Used by files:** [UnfoldingStages.lean](../UnfoldingStages.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Seesaw/UnfoldingStages.lean`](../UnfoldingStages.lean/README.md)
 <!-- /frag:index -->

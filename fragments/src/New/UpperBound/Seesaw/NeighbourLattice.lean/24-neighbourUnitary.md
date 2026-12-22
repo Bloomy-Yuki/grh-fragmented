@@ -46,19 +46,19 @@ content_hash: 532b876c9622
 - [`star_one_add_neighbourScale_mul`](15-star_one_add_neighbourScale_mul.md#frag-d929c314)
 
 **Used by:**
+- [`latticeUnitary`](31-kroneckerOne-and-4-more.md#frag-f77fdad4)
 - [`exists_add_neighbourTranslation_mem_iff`](37-exists_add_neighbourTranslation_mem_iff.md#frag-8595ccde)
 - [`latticeUnitary_smul`](40-coe_latticeUnitary-and-1-more.md#frag-9bc9df41)
-- [`idem_mul_neighbour_add_translation_mem`](47-idem_mul_neighbour_add_translation_mem.md#frag-9faf0ae8)
 - [`neighbourTranslation_mem_neighbourLattice`](46-neighbourTranslation_mem_neighbourLattice.md#frag-a984cac4)
+- [`idem_mul_neighbour_add_translation_mem`](47-idem_mul_neighbour_add_translation_mem.md#frag-9faf0ae8)
 - [`existsUnique_add_neighbourTranslation_mem`](48-existsUnique_add_neighbourTranslation_mem.md#frag-afdf8781)
-- [`latticeUnitary`](31-kroneckerOne-and-4-more.md#frag-f77fdad4)
 <!-- /frag:links -->
 
 <a id="frag-5bb61096"></a>
 ## 1 · `neighbourUnitary` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aabf79508d5d noted=aabf79508d5d -->

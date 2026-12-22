@@ -42,13 +42,13 @@ content_hash: 2243be36b9d1
 - [`le_firstMinimum_iff`](16-le_firstMinimum_iff.md#frag-e12e248b)
 
 **Used by:**
-- [`inv_pow_le_firstMinimum_mul`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/17-inv_pow_le_firstMinimum_mul.md#frag-3ca666bc) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`exists_norm_sub_archCoords_le`](36-exists_norm_sub_archCoords_le.md#frag-f510d3f6)
+- [`exists_short_basis`](40-exists_short_basis.md#frag-7bfdf037)
 - [`Space.height_sum_le`](../../../Weil/DualPair/KernelDecay.lean/18-Space.height_sum_le.md#frag-5a84c3d0) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 - [`_root_.New.Space.exists_height_mul_inv_le_max`](../../../Weil/DualPair/ThetaLiftConvergence.lean/03-_root_.New.Space.exists_height_mul_inv_le_max.md#frag-62739609) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`inv_pow_le_firstMinimum_mul`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/17-inv_pow_le_firstMinimum_mul.md#frag-3ca666bc) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`firstMinimum_mul_le_hom`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/04-firstMinimum_mul_le_hom.md#frag-73d20e81) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`exists_short_basis`](40-exists_short_basis.md#frag-7bfdf037)
 - [`le_norm_realCoord`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/07-le_norm_realCoord.md#frag-80ff961e) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
-- [`exists_norm_sub_archCoords_le`](36-exists_norm_sub_archCoords_le.md#frag-f510d3f6)
 <!-- /frag:links -->
 
 <a id="frag-19eb576d"></a>

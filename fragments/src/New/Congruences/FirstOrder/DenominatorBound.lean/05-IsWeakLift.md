@@ -49,19 +49,19 @@ content_hash: 7df77c576dcc
 - [`Isotypic.galRep`](../../../../Lib/GaloisRep/Main/AllRanks.lean/18-Isotypic.heckeEigenvalues-and-2-more.md#frag-abbecd78) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 
 **Used by:**
-- [`exists_linearMap_eq_smul_mem_integralForms`](33-exists_linearMap_eq_smul_mem_integralForms.md#frag-15d42d92)
-- [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-3118872d)
-- [`exists_taylorWilesPlaces_hasRootChain`](11-exists_taylorWilesPlaces_hasRootChain.md#frag-8759a1a6)
 - [`exists_eventually_hasRootChain_mostFrobeniiAt`](10-exists_eventually_hasRootChain_mostFrobeniiAt.md#frag-cba65b95)
+- [`exists_taylorWilesPlaces_hasRootChain`](11-exists_taylorWilesPlaces_hasRootChain.md#frag-8759a1a6)
+- [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-bd468a3b)
 - [`exists_heckePolyOnForms_eq_zero`](18-exists_heckePolyOnForms_eq_zero.md#frag-defd2872)
 - [`typeProjection_sub_starProjection_mem_of_isOrthogonalToFalseLifts`](28-typeProjection_sub_starProjection_mem_of_isOrthogonalToFalse.md#frag-e22840b6)
+- [`exists_linearMap_eq_smul_mem_integralForms`](33-exists_linearMap_eq_smul_mem_integralForms.md#frag-15d42d92)
 <!-- /frag:links -->
 
 <a id="frag-8a3d8a77"></a>
 ## 1 · `IsWeakLift` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e75d526127d2 noted=e75d526127d2 -->

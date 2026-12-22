@@ -50,8 +50,8 @@ content_hash: 28b60166bd4b
 - [`mu`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`projSpace.exists_hodgeTateMap_pointClass_line`](23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5)
 - [`teichmullerCoordinate_comp_proj_charTwist`](16-teichmullerCoordinate_comp_proj_charTwist.md#frag-8f19559d)
+- [`projSpace.exists_hodgeTateMap_pointClass_line`](23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5)
 <!-- /frag:links -->
 
 <a id="frag-079da966"></a>

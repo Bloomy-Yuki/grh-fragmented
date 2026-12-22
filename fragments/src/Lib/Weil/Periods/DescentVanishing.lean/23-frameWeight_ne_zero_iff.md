@@ -52,7 +52,7 @@ content_hash: 511340d692a6
 ## 1 · `frameWeight_ne_zero_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=767df32ff4ba noted=767df32ff4ba -->

@@ -43,12 +43,12 @@ content_hash: a1ca0eab2db1
 - [`residue_eq_zero_iff_valuation_lt_one`](../../../LocalGL/Iwahori/ParahoricStructure.lean/05-residue_eq_zero_iff_valuation_lt_one-and-1-more.md#frag-07e103bd) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 
 **Used by:**
+- [`isOpen_lineStabilizer`](../../../Adelic/TraceFormula/LineStabiliser.lean/10-lineStabilizer_le_localIntGL-and-1-more.md#frag-3652b798) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`exists_representation_heckeFun_inflateConj`](../../../GaloisRep/BaseChange/ShintaniLift.lean/03-exists_representation_heckeFun_inflateConj.md#frag-04dcfeb1) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 - [`isLocalMatching_shintani`](../../../GaloisRep/BaseChange/ShintaniLift.lean/08-isLocalMatching_shintani.md#frag-3129dbb8) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
-- [`isOpen_lineStabilizer`](../../../Adelic/TraceFormula/LineStabiliser.lean/10-lineStabilizer_le_localIntGL-and-1-more.md#frag-3652b798) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`exists_conj_pow_mem_stdLevel`](../../../../New/UpperBound/Seesaw/Cut.lean/03-exists_conj_pow_mem_stdLevel.md#frag-416efbc1) · `src/New/UpperBound/Seesaw/Cut.lean`
-- [`exists_eq_one_add_mul_mul_and_map_trace_ne_zero`](../../../GaloisRep/Main/CuspidalTypes.lean/04-exists_eq_one_add_mul_mul_and_map_trace_ne_zero.md#frag-4e3ec99e) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
 - [`exists_baseChange_hasLabel`](../../../GaloisRep/BaseChange/ShintaniLift.lean/09-exists_baseChange_hasLabel.md#frag-f4fdb9b5) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`exists_eq_one_add_mul_mul_and_map_trace_ne_zero`](../../../GaloisRep/Main/CuspidalTypes.lean/04-exists_eq_one_add_mul_mul_and_map_trace_ne_zero.md#frag-4e3ec99e) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
+- [`exists_conj_pow_mem_stdLevel`](../../../../New/UpperBound/Seesaw/Cut.lean/03-exists_conj_pow_mem_stdLevel.md#frag-416efbc1) · `src/New/UpperBound/Seesaw/Cut.lean`
 <!-- /frag:links -->
 
 <a id="frag-2cc8531e"></a>

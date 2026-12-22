@@ -53,7 +53,7 @@ content_hash: bdaa485dad7c
 ## 1 · `map_reducePiPrime_eq_primePowerSeries` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bbb8cd33ff7d noted=bbb8cd33ff7d -->

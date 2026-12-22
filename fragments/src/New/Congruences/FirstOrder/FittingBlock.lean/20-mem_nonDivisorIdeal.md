@@ -47,7 +47,7 @@ content_hash: 5152034f5ada
 ## 1 · `mem_nonDivisorIdeal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=97fe3c8bf97c noted=97fe3c8bf97c -->

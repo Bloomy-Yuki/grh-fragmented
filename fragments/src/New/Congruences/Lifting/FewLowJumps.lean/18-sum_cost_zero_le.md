@@ -50,7 +50,7 @@ content_hash: 8eb438dcee59
 ## 1 · `sum_cost_zero_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ad600b5ab0fd noted=ad600b5ab0fd -->

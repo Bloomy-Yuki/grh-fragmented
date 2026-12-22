@@ -43,18 +43,18 @@ content_hash: 67efaeb330d2
 - [`mem_colSpan_submatrix`](02-mem_colSpan_submatrix.md#frag-362f631b)
 
 **Used by:**
-- [`CharsAgree.disjoint_flagSpan_coe`](44-CharsAgree.disjoint_flagSpan_coe.md#frag-3823e4bb)
-- [`CharsAgree.disjoint_flagSpan_one`](43-CharsAgree.disjoint_flagSpan_one.md#frag-3efa9eb2)
 - [`HasCellRank.exists_mem_commonIsotropic`](../../RemainingTerms/Denominators.lean/07-HasCellRank.exists_mem_commonIsotropic.md#frag-758c4fc4) · `src/New/Spanning/RemainingTerms/Denominators.lean`
-- [`flagSpan_zero`](56-mem_remainingTerms_iff-and-2-more.md#frag-ccf89d9d)
 - [`flagSpan_sup_eq_isotropicSpan`](38-flagSpan_sup_eq_isotropicSpan.md#frag-e584a8a0)
+- [`CharsAgree.disjoint_flagSpan_one`](43-CharsAgree.disjoint_flagSpan_one.md#frag-3efa9eb2)
+- [`CharsAgree.disjoint_flagSpan_coe`](44-CharsAgree.disjoint_flagSpan_coe.md#frag-3823e4bb)
+- [`flagSpan_zero`](56-mem_remainingTerms_iff-and-2-more.md#frag-ccf89d9d)
 <!-- /frag:links -->
 
 <a id="frag-8182ffb0"></a>
 ## 1 · `mem_flagSpan` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2e895b24633a noted=2e895b24633a -->

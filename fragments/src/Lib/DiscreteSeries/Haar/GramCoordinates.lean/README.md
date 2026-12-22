@@ -39,7 +39,7 @@
 | 27 | [`exists_measurePreserving_hermBlocks`](27-exists_measurePreserving_hermBlocks.md) | theorem | 433–478 | — | — | ⬜ | *not described yet* |
 | 28 | [`exists_measurePreserving_hermCorner`](28-exists_measurePreserving_hermCorner.md) | theorem | 481–497 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CayleyChart.lean](../CayleyChart.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Haar/CayleyChart.lean`](../CayleyChart.lean/README.md)
 
-**Used by files:** [GramPolar.lean](../GramPolar.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Haar/GramPolar.lean`](../GramPolar.lean/README.md)
 <!-- /frag:index -->

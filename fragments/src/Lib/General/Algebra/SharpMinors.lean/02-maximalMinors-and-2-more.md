@@ -38,13 +38,13 @@ content_hash: fa5a519132e4
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_isLeast_length_selmerAtPoint`](../../../../New/Congruences/Selmer/OneSystem.lean/23-exists_isLeast_length_selmerAtPoint.md#frag-18e631fb) · `src/New/Congruences/Selmer/OneSystem.lean`
-- [`isLeast_length_matrixKernel`](12-isLeast_length_matrixKernel.md#frag-32e1c992)
-- [`isLeast_length_quotient_rowLattice`](11-isLeast_length_quotient_rowLattice.md#frag-72979c6c)
 - [`image_maximalMinors`, `mem_matrixKernel`, `smul_mem_rowLattice`](03-image_maximalMinors-and-2-more.md#frag-f334164b)
-- [`exists_matrix_selmerModule_equiv`](../../../../New/Congruences/Selmer/OneSystem.lean/18-exists_matrix_selmerModule_equiv.md#frag-025be1e7) · `src/New/Congruences/Selmer/OneSystem.lean`
-- [`length_matrixKernel_eq_length_linearMap`](04-length_matrixKernel_eq_length_linearMap.md#frag-419531d4)
+- [`isLeast_length_quotient_rowLattice`](11-isLeast_length_quotient_rowLattice.md#frag-72979c6c)
+- [`isLeast_length_matrixKernel`](12-isLeast_length_matrixKernel.md#frag-32e1c992)
+- [`exists_isLeast_length_selmerAtPoint`](../../../../New/Congruences/Selmer/OneSystem.lean/23-exists_isLeast_length_selmerAtPoint.md#frag-18e631fb) · `src/New/Congruences/Selmer/OneSystem.lean`
+- [`length_matrixKernel_eq_length_linearMap`](04-length_matrixKernel_eq_length_linearMap.md#frag-c0c7e952)
 - [`mem_matrixKernel_relationMatrix`](../../../../New/Congruences/Selmer/OneSystem.lean/14-mem_matrixKernel_relationMatrix.md#frag-5c6c1893) · `src/New/Congruences/Selmer/OneSystem.lean`
+- [`exists_matrix_selmerModule_equiv`](../../../../New/Congruences/Selmer/OneSystem.lean/18-exists_matrix_selmerModule_equiv.md#frag-fc55aadb) · `src/New/Congruences/Selmer/OneSystem.lean`
 - [`exists_matrix_selmerAtPoint_equiv`](../../../../New/Congruences/Selmer/OneSystem.lean/22-exists_matrix_selmerAtPoint_equiv.md#frag-6e426f6b) · `src/New/Congruences/Selmer/OneSystem.lean`
 - [`exists_span_row_eq_rowLattice`](09-exists_span_row_eq_rowLattice.md#frag-64a0da1f)
 <!-- /frag:links -->

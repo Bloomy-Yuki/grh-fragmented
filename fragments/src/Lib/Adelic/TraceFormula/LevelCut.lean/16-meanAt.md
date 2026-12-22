@@ -51,16 +51,16 @@ content_hash: 036b679b09a6
 - [`commute_offRep_localRep`](05-apply_eq_offRep_localRep-and-2-more.md#frag-7b7e25b4)
 
 **Used by:**
-- [`lineRelation_offAction`](20-lineRelation_offAction.md#frag-6e0cc975)
-- [`meanAt_comp_cutInclusion`, `coe_cutInclusion_meanAt_apply`](17-coe_raiseAt_apply-and-4-more.md#frag-870c47b1)
+- [`coe_cutInclusion_meanAt_apply`, `meanAt_comp_cutInclusion`](17-coe_raiseAt_apply-and-4-more.md#frag-ef8eb247)
 - [`trace_offAction_mul_mean`](18-trace_offAction_mul_mean.md#frag-f9ab2138)
+- [`lineRelation_offAction`](20-lineRelation_offAction.md#frag-d0f60da6)
 <!-- /frag:links -->
 
 <a id="frag-84570b53"></a>
 ## 1 · `meanAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=64962810dfe0 noted=64962810dfe0 -->

@@ -40,17 +40,17 @@ content_hash: 8b86cae7df95
 - [`chiK`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
-- [`one_sub_chiK_pow_div_two`](14-one_sub_chiK_pow_div_two.md#frag-211c57bf)
-- [`IsCollision.ne_and_odd_and_dvd`](../../../../New/UpperBound/Divisibility/JetExponent.lean/05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-3b054de1) · `src/New/UpperBound/Divisibility/JetExponent.lean`
-- [`mul_tsum_deductionAt`](../../../../New/Derivatives/Divisibility/Count.lean/29-mul_tsum_deductionAt.md#frag-516575a6) · `src/New/Derivatives/Divisibility/Count.lean`
-- [`IsNearPair.inert_and_odd`](../../../../New/Derivatives/Sharpness/NearPairs.lean/06-IsNearPair.ne_d-and-6-more.md#frag-8d75b9a4) · `src/New/Derivatives/Sharpness/NearPairs.lean`
 - [`instance (d p : ℕ) [Fact d.Prime] : DecidablePred (· ∈ part…`, `instance (d p : ℕ) [Fact d.Prime] : DecidablePred (· ∈ posi…`](12-instance-d-p-N-Fact-d.Prime-DecidablePred-part-and-1-more.md#frag-9289a321)
 - [`one_mem_positivePartnerExponents`](13-chiK_ne_one_of_mem_partnerExponents-and-3-more.md#frag-b9ddb8e4)
+- [`one_sub_chiK_pow_div_two`](14-one_sub_chiK_pow_div_two.md#frag-211c57bf)
+- [`mul_tsum_deductionAt`](../../../../New/Derivatives/Divisibility/Count.lean/29-mul_tsum_deductionAt.md#frag-516575a6) · `src/New/Derivatives/Divisibility/Count.lean`
 - [`norm_pow_sub_conj_partner_le`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/07-norm_pow_sub_conj_partner_le.md#frag-c30514cc) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`localPrimeSum_eq_zero`](../../../../New/UpperBound/Size/Estimates.lean/05-localPrimeSum_eq_zero.md#frag-0c247aee) · `src/New/UpperBound/Size/Estimates.lean`
-- [`localPrimeSum_eq_tsum`](../../../../New/UpperBound/Size/Estimates.lean/03-localPrimeSum_eq_tsum.md#frag-1c06464e) · `src/New/UpperBound/Size/Estimates.lean`
-- [`IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul`](../../../../New/UpperBound/Divisibility/LocalDivisibility.lean/07-IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul.md#frag-a4728f93) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`IsNearPair.inert_and_odd`](../../../../New/Derivatives/Sharpness/NearPairs.lean/06-IsNearPair.ne_d-and-6-more.md#frag-8d75b9a4) · `src/New/Derivatives/Sharpness/NearPairs.lean`
+- [`IsCollision.ne_and_odd_and_dvd`](../../../../New/UpperBound/Divisibility/JetExponent.lean/05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-3b054de1) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 - [`mul_collisionSum_le_loss`](../../../../New/UpperBound/Divisibility/JetExponent.lean/07-mul_collisionSum_le_loss.md#frag-da5a983b) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul`](../../../../New/UpperBound/Divisibility/LocalDivisibility.lean/07-IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul.md#frag-a4728f93) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`localPrimeSum_eq_tsum`](../../../../New/UpperBound/Size/Estimates.lean/03-localPrimeSum_eq_tsum.md#frag-1c06464e) · `src/New/UpperBound/Size/Estimates.lean`
+- [`localPrimeSum_eq_zero`](../../../../New/UpperBound/Size/Estimates.lean/05-localPrimeSum_eq_zero.md#frag-0c247aee) · `src/New/UpperBound/Size/Estimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-371059fa"></a>

@@ -39,11 +39,11 @@ content_hash: d7dd168e6b64
 - [`cocycles`](04-cocycles-and-1-more.md#frag-823ec41b)
 
 **Used by:**
+- [`form_sum_eq_zero`](15-form_sum_eq_zero.md#frag-5ac4e3d8)
 - [`exists_card_cocycles_le`](21-exists_card_cocycles_le.md#frag-04aae6bf)
 - [`card_torsionBy_cocycles_le`](../RelationsModL.lean/12-card_torsionBy_cocycles_le.md#frag-4657d3d7) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
-- [`form_sum_eq_zero`](15-form_sum_eq_zero.md#frag-5ac4e3d8)
-- [`isRelation_ite_form`](16-isRelation_ite_form.md#frag-8570b533)
 - [`form_one_eq_zero`](13-form_one_eq_zero.md#frag-ac4b5eb1)
+- [`isRelation_ite_form`](16-isRelation_ite_form.md#frag-8570b533)
 <!-- /frag:links -->
 
 <a id="frag-b90d712a"></a>

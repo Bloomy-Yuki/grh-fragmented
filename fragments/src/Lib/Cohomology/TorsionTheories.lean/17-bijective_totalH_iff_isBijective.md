@@ -49,8 +49,8 @@ content_hash: 98b5a2ebd625
 - [`of_comp_homClass`, `pullbackAlong_of`](../Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-452e1823) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
+- [commands](18-sliceEquiv.md#frag-7789da6c)
 - [`finite_and_primitive_comparison`](../../PadicComparison/Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-27fb3d60) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`code`](18-sliceEquiv.md#frag-7789da6c)
 <!-- /frag:links -->
 
 <a id="frag-446270bc"></a>

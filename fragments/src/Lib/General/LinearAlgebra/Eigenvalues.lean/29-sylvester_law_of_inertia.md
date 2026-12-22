@@ -39,8 +39,8 @@ content_hash: bac63a558583
 - [`signMatrix_mul_self`](../../Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-0cd1c26a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`exists_isAdapted_and_frame_eq`](../../../Weil/MixedModel/IsotropicSplitting.lean/53-exists_isAdapted_and_frame_eq.md#frag-6f9de384) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`card_perm_posDef`](../../../Adelic/TraceFormula/TraceComparison.lean/17-card_perm_posDef.md#frag-cde7a38e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`exists_isAdapted_and_frame_eq`](../../../Weil/MixedModel/IsotropicSplitting.lean/53-exists_isAdapted_and_frame_eq.md#frag-6f9de384) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 <!-- /frag:links -->
 
 <a id="frag-8b0c569f"></a>

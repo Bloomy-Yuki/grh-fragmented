@@ -39,18 +39,18 @@ content_hash: 2b2d79815a03
 - [`convIndicator`, `TestFunction.indicator`](06-TestFunction.indicator-and-1-more.md#frag-400fd2fc)
 
 **Used by:**
-- [`partialKernel_convIndicator_eq_sum`](../OrbitalUnfolding.lean/13-partialKernel_convIndicator_eq_sum.md#frag-7b39d8b4) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`convIndicator_mapDomain_liftResidue`](../CuspidalType.lean/09-convIndicator_mapDomain_liftResidue.md#frag-7f3ba432) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
 - [`convIndicator_mapDomain_liftResidue_of_notMem`](../CuspidalType.lean/10-convIndicator_mapDomain_liftResidue_of_notMem.md#frag-99620525) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
 - [`convIndicator_mapDomain_offPlace`](../OffPlace.lean/04-convIndicator_mapDomain_offPlace.md#frag-a3844072) · `src/Lib/Adelic/TraceFormula/OffPlace.lean`
 - [`exists_atPlace_eq_of_convIndicator_ne_zero`](../OffPlace.lean/06-exists_atPlace_eq_of_convIndicator_ne_zero.md#frag-f82f26c8) · `src/Lib/Adelic/TraceFormula/OffPlace.lean`
+- [`partialKernel_convIndicator_eq_sum`](../OrbitalUnfolding.lean/13-partialKernel_convIndicator_eq_sum.md#frag-7b39d8b4) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 <!-- /frag:links -->
 
 <a id="frag-490fd3bc"></a>
 ## 1 · `convIndicator_single` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=658cd382e57a noted=658cd382e57a -->

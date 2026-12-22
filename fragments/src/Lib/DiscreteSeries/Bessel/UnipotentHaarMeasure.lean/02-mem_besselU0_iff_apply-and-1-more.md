@@ -45,11 +45,11 @@ content_hash: e7d6a2f4d71e
 - [`actOnCols`](../Basic.lean/12-actOnCols-and-2-more.md#frag-1ddee29d) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`lintegral_fixerHaar_eq_inv`](../../../../New/Spanning/Bessel/MeanValue.lean/03-lintegral_fixerHaar_eq_inv.md#frag-08302b96) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`isCompact_homogeneousBall`](31-isCompact_homogeneousBall.md#frag-2a2c9df2)
+- [`isUnimodularHaar_besselHaar₀`](15-isUnimodularHaar_besselHaar0.md#frag-ce337fbc)
 - [`injective_freeEntries_besselU`](16-injective_freeEntries_besselU.md#frag-5d1dd162)
 - [`measurePreserving_freeEntries_besselHaar`](18-measurePreserving_freeEntries_besselHaar.md#frag-aafeb073)
-- [`isUnimodularHaar_besselHaar₀`](15-isUnimodularHaar_besselHaar0.md#frag-ce337fbc)
+- [`isCompact_homogeneousBall`](31-isCompact_homogeneousBall.md#frag-2a2c9df2)
+- [`lintegral_fixerHaar_eq_inv`](../../../../New/Spanning/Bessel/MeanValue.lean/03-lintegral_fixerHaar_eq_inv.md#frag-08302b96) · `src/New/Spanning/Bessel/MeanValue.lean`
 <!-- /frag:links -->
 
 <a id="frag-a95bcd53"></a>

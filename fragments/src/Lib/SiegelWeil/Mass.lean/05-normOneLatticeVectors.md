@@ -41,16 +41,16 @@ content_hash: 2715a639a924
 - [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`New.mass_eq_mass_succ_mul_normDensity`](../OneVector/SiegelClassSum.lean/19-New.mass_eq_mass_succ_mul_normDensity.md#frag-1e15e9e7) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`image_normOneLatticeVectors_eq_orbit_inter`](07-image_normOneLatticeVectors_eq_orbit_inter.md#frag-2b6c78ce)
-- [`classSum_card_norm_one_eq_mass`](08-classSum_card_norm_one_eq_mass.md#frag-82396b57)
+- [`classSum_card_norm_one_eq_mass`](08-classSum_card_norm_one_eq_mass.md#frag-c06ee953)
+- [`New.mass_eq_mass_succ_mul_normDensity`](../OneVector/SiegelClassSum.lean/19-New.mass_eq_mass_succ_mul_normDensity.md#frag-1e15e9e7) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 <!-- /frag:links -->
 
 <a id="frag-2f2ba49d"></a>
 ## 1 · `normOneLatticeVectors` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ed516cf486a9 noted=ed516cf486a9 -->

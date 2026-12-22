@@ -49,7 +49,7 @@ content_hash: 21c7b23a8566
 ## 1 · `IsClosedClass.of_prod_nat` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=30945d87be3c noted=30945d87be3c -->

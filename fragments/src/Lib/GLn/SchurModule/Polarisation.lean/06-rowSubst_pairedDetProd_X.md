@@ -48,7 +48,7 @@ content_hash: b01a87c629d7
 ## 1 · `rowSubst_pairedDetProd_X` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cca8ab536f9c noted=cca8ab536f9c -->

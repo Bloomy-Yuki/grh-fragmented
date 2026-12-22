@@ -48,7 +48,7 @@ content_hash: 681eea45b9af
 ## 1 · `frobEnd_eq_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a5a9264861c9 noted=a5a9264861c9 -->

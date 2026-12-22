@@ -49,7 +49,7 @@
 | 37 | [`eq_of_pderiv_sub_eq_of_rescale_eq`](37-eq_of_pderiv_sub_eq_of_rescale_eq.md) | lemma | 683–701 | — | — | ⬜ | *not described yet* |
 | 38 | [`translatedY_add_mem_multiSeriesRing`](38-translatedY_add_mem_multiSeriesRing.md) | lemma | 704–774 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [IsogenyIntegrality.lean](../IsogenyIntegrality.lean/README.md) · [SeriesBounds.lean](../../../General/Algebra/SeriesBounds.lean/README.md) · [PadicLimitsValuation.lean](../../../General/NumberTheory/PadicLimitsValuation.lean/README.md)
+**Uses files:** [`src/Lib/CM/Integrality/IsogenyIntegrality.lean`](../IsogenyIntegrality.lean/README.md) · [`src/Lib/General/Algebra/SeriesBounds.lean`](../../../General/Algebra/SeriesBounds.lean/README.md) · [`src/Lib/General/NumberTheory/PadicLimitsValuation.lean`](../../../General/NumberTheory/PadicLimitsValuation.lean/README.md)
 
-**Used by files:** [FormalParameter.lean](../../FormalGroup/FormalParameter.lean/README.md) · [Resolution.lean](../../../../New/Derivatives/FormalGroup/Resolution.lean/README.md)
+**Used by files:** [`src/Lib/CM/FormalGroup/FormalParameter.lean`](../../FormalGroup/FormalParameter.lean/README.md) · [`src/New/Derivatives/FormalGroup/Resolution.lean`](../../../../New/Derivatives/FormalGroup/Resolution.lean/README.md)
 <!-- /frag:index -->

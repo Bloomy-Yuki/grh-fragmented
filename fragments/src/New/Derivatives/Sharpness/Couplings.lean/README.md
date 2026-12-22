@@ -39,7 +39,7 @@
 | 27 | [`leastValLE_partnerDegree_of_isCouplingFamily`](27-leastValLE_partnerDegree_of_isCouplingFamily.md) | lemma | 533–607 | — | — | ⬜ | *not described yet* |
 | 28 | [`leastValLE_six_of_isCouplingFamily`](28-leastValLE_six_of_isCouplingFamily.md) | lemma | 610–669 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LeastValuation.lean](../LeastValuation.lean/README.md)
+**Uses files:** [`src/New/Derivatives/Sharpness/LeastValuation.lean`](../LeastValuation.lean/README.md)
 
-**Used by files:** [Cases.lean](../Cases.lean/README.md)
+**Used by files:** [`src/New/Derivatives/Sharpness/Cases.lean`](../Cases.lean/README.md)
 <!-- /frag:index -->

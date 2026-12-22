@@ -54,7 +54,7 @@ content_hash: 33ea07198d02
 ## 1 · `sqZeroSpecMap_point_lift` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=45c0128b0446 noted=45c0128b0446 -->

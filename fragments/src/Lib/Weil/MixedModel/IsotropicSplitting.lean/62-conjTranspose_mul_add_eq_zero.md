@@ -49,7 +49,7 @@ content_hash: 1a00844281c7
 ## 1 · `conjTranspose_mul_add_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=370c3c16644b noted=370c3c16644b -->

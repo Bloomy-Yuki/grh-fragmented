@@ -45,17 +45,17 @@ content_hash: 4b7394621a38
 
 **Used by:**
 - [`IsAdmissible.periodTensorMap_mem_span_fixedPeriods`](38-IsAdmissible.periodTensorMap_mem_span_fixedPeriods.md#frag-086e3a42)
-- [`New.GaloisRep.exists_periodTensorMap_eq_linearFrob`](../../Limit/TraceLimit.lean/09-New.GaloisRep.exists_periodTensorMap_eq_linearFrob.md#frag-24b1c9a2) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`linearIndependent_of_mem_fixedPeriods`](../../Limit/CrystallineLimit.lean/11-linearIndependent_of_mem_fixedPeriods.md#frag-3af8f722) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`baseChange_linearFrob`](../Regularity.lean/18-baseChange_linearFrob.md#frag-4953bb04) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`linearIndependent_of_mem_fixedPeriods`](../../Limit/CrystallineLimit.lean/11-linearIndependent_of_mem_fixedPeriods.md#frag-3af8f722) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`isCrystalline_of_trace_limit`](../../Limit/CrystallineLimit.lean/18-isCrystalline_of_trace_limit.md#frag-cc40d147) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
+- [`New.GaloisRep.exists_periodTensorMap_eq_linearFrob`](../../Limit/TraceLimit.lean/09-New.GaloisRep.exists_periodTensorMap_eq_linearFrob.md#frag-24b1c9a2) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-f15ed281"></a>
 ## 1 · `fixedPeriods.periodTensorMap_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4b1b10ac9fde noted=4b1b10ac9fde -->

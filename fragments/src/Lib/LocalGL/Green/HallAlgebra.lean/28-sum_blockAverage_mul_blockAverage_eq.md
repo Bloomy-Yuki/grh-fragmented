@@ -53,7 +53,7 @@ content_hash: aa2b1f2ae1b5
 ## 1 · `sum_blockAverage_mul_blockAverage_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c0ab708c959f noted=c0ab708c959f -->

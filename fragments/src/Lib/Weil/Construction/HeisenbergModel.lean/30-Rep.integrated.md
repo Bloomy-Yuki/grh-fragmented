@@ -41,18 +41,18 @@ content_hash: 7c86a0da318d
 - [`kernelIntegral`](20-kernelIntegral.md#frag-02823fd7)
 
 **Used by:**
-- [`Rep.integrated_tmul`](../WeilOperators.lean/29-Rep.integrated_tmul.md#frag-185ce396) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`Rep.map_integrated`, `integrated_apply_eq_integral`](33-Rep.map_integrated-and-4-more.md#frag-1ca3d092)
 - [`Rep.integrated_apply`, `Rep.map_integrated_eq_integral`](31-Rep.integrated_apply-and-1-more.md#frag-251b1cc0)
 - [`Rep.integrated_heisenbergOp`](32-Rep.integrated_heisenbergOp.md#frag-5fa7bbb8)
+- [`Rep.map_integrated`, `integrated_apply_eq_integral`](33-Rep.map_integrated-and-4-more.md#frag-1ca3d092)
 - [`norm_integrated_flip_le`](../WeilOperators.lean/07-norm_integrated_flip_le.md#frag-8a287026) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`Rep.integrated_tmul`](../WeilOperators.lean/29-Rep.integrated_tmul.md#frag-185ce396) · `src/Lib/Weil/Construction/WeilOperators.lean`
 <!-- /frag:links -->
 
 <a id="frag-c69c7eb2"></a>
 ## 1 · `Rep.integrated` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=181b5d7bdbe6 noted=181b5d7bdbe6 -->

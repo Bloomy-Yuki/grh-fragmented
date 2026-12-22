@@ -43,15 +43,15 @@ content_hash: 84ccea82b039
 - [`singleLift_injective`](../../Determinant/Norms/AdjointThetaLift.lean/44-singleLift_injective.md#frag-5907ddf5) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 
 **Used by:**
-- [`IsComparisonOperator.norm_map_det_liftCompression_le`](27-IsComparisonOperator.norm_map_det_liftCompression_le.md#frag-c929bd04)
 - [`IsComparisonOperator.norm_padic_det_liftCompression_le`](26-IsComparisonOperator.norm_padic_det_liftCompression_le.md#frag-ce1d2dde)
+- [`IsComparisonOperator.norm_map_det_liftCompression_le`](27-IsComparisonOperator.norm_map_det_liftCompression_le.md#frag-c929bd04)
 <!-- /frag:links -->
 
 <a id="frag-55d96628"></a>
 ## 1 · `finrank_range_goodLift` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0bf78c2557b6 noted=0bf78c2557b6 -->

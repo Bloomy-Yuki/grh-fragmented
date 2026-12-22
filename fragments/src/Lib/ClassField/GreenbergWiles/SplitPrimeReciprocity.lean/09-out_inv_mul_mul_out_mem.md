@@ -39,14 +39,14 @@ content_hash: f7b8d9796ae7
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`corestrict_mem`](10-corestrict_mem.md#frag-24dc2ef9)
+- [`corestrict_mem`](10-corestrict_mem.md#frag-e4ae5e4d)
 <!-- /frag:links -->
 
 <a id="frag-9383da35"></a>
 ## 1 · `out_inv_mul_mul_out_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d55f395a5bba noted=d55f395a5bba -->

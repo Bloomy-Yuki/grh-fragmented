@@ -48,7 +48,7 @@ content_hash: c6b8d4355e5b
 ## 1 · `deriv_derivWeierstrassP_of_two_cosets` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=88ac489930f0 noted=88ac489930f0 -->

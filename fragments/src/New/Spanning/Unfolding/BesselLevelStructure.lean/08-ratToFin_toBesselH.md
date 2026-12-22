@@ -44,16 +44,16 @@ content_hash: 5f0866ab5a92
 
 **Used by:**
 - [`eq_and_mem_classUnipotent_of_besselS`](46-eq_and_mem_classUnipotent_of_besselS.md#frag-8116b4fe)
+- [`exists_besselS_mem_termsOver`](49-exists_besselS_mem_termsOver.md#frag-f9a44890)
 - [`mem_besselU_of_reduction_eq_one`](../Moments.lean/27-mem_besselU_of_reduction_eq_one.md#frag-8787b5d4) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`translateByClassReps_mem_besselS`](../SquareExpansion.lean/11-translateByClassReps_mem_besselS.md#frag-a7ba4056) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
-- [`exists_besselS_mem_termsOver`](49-exists_besselS_mem_termsOver.md#frag-f9a44890)
 <!-- /frag:links -->
 
 <a id="frag-2771d4dc"></a>
 ## 1 · `ratToFin_toBesselH` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=691334501b65 noted=691334501b65 -->

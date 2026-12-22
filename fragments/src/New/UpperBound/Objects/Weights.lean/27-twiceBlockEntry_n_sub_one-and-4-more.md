@@ -61,8 +61,8 @@ content_hash: cb3b73ee74d3
 - [`branchExponent_eq_sum_columns`](36-branchExponent_eq_sum_columns.md#frag-bed07dd0)
 - [`isHCParam_paramY`](../Rows.lean/30-isHCParam_paramY.md#frag-7d6dfb8d) · `src/New/UpperBound/Objects/Rows.lean`
 - [`branchExponent_eq`](35-branchExponent_eq.md#frag-98a70f5c)
-- [`sum_columnsY_add_keptColumns`](29-sum_columnsY_add_keptColumns.md#frag-69fbc77c)
 - [`exists_isBranchingMap`](../Columns.lean/38-exists_isBranchingMap.md#frag-b307d413) · `src/New/UpperBound/Objects/Columns.lean`
+- [`sum_columnsY_add_keptColumns`](29-sum_columnsY_add_keptColumns.md#frag-69fbc77c)
 <!-- /frag:links -->
 
 <a id="frag-4dc36537"></a>

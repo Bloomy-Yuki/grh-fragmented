@@ -46,8 +46,8 @@ content_hash: 163fcd755952
 
 **Used by:**
 - [`_root_.New.Shape.besselHaar`](30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768)
-- [`New.lintegral_mul_le_of_frameMatrix_le`](../../../../New/Spanning/Bessel/SobolevBound.lean/03-New.lintegral_mul_le_of_frameMatrix_le.md#frag-203b0918) · `src/New/Spanning/Bessel/SobolevBound.lean`
 - [`measurePreserving_freeEntries_besselHaar`](../UnipotentHaarMeasure.lean/18-measurePreserving_freeEntries_besselHaar.md#frag-aafeb073) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`New.lintegral_mul_le_of_frameMatrix_le`](../../../../New/Spanning/Bessel/SobolevBound.lean/03-New.lintegral_mul_le_of_frameMatrix_le.md#frag-203b0918) · `src/New/Spanning/Bessel/SobolevBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-aebd10d3"></a>

@@ -46,27 +46,27 @@ content_hash: 2ec504a8b9cb
 - [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
-- [`isFiniteLerayHirsch_iff_of_isCohomEquiv`](27-isFiniteLerayHirsch_iff_of_isCohomEquiv.md#frag-001f6210)
-- [`isFiniteLerayHirsch_of_integrate_params`](29-isFiniteLerayHirsch_of_integrate_params.md#frag-0b5a60f9)
-- [`isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimage`](../GoodPairs.lean/22-isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimag.md#frag-3a4da2f2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`isClosedClass_isFiniteLerayHirsch`](25-isClosedClass_isFiniteLerayHirsch.md#frag-41ba38de)
-- [`isFiniteLerayHirsch_principal_open`](../GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-5823de57) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`isFiniteLerayHirsch_of_shortExact`](26-isFiniteLerayHirsch_of_shortExact.md#frag-6a0c281f)
 - [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](../../../Cohomology/SmoothBaseChange.lean/04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-6a6e66e1) · `src/Lib/Cohomology/SmoothBaseChange.lean`
-- [`isFiniteLerayHirsch_standard_etale`](../GoodPairs.lean/23-isFiniteLerayHirsch_standard_etale.md#frag-6d64c1a4) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb`](../../Primitive/ComparisonTheorem.lean/04-ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb.md#frag-9b9cd253) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`isFiniteLerayHirsch_of_prod_projLine`](../GoodPairs.lean/14-isFiniteLerayHirsch_of_prod_projLine.md#frag-b7777cfc) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`isTestCohomEquiv_baseChangeTransition`](../../../Cohomology/SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-c686dcaa) · `src/Lib/Cohomology/SmoothBaseChange.lean`
-- [`isFiniteLerayHirsch_topPoints_of_surjective`](30-isFiniteLerayHirsch_topPoints_of_surjective.md#frag-d3d4196c)
-- [`isFiniteLerayHirsch_of_retract`](28-isFiniteLerayHirsch_of_retract.md#frag-e2b6ba16)
 - [`isFiniteLerayHirsch_iff_of_locally_bijective`](../GoodPairs.lean/12-isFiniteLerayHirsch_iff_of_locally_bijective.md#frag-fdc02b37) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isFiniteLerayHirsch_of_prod_projLine`](../GoodPairs.lean/14-isFiniteLerayHirsch_of_prod_projLine.md#frag-b7777cfc) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isFiniteLerayHirsch_principal_open`](../GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-f050036f) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimage`](../GoodPairs.lean/22-isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimag.md#frag-3a4da2f2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isFiniteLerayHirsch_standard_etale`](../GoodPairs.lean/23-isFiniteLerayHirsch_standard_etale.md#frag-6d64c1a4) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isClosedClass_isFiniteLerayHirsch`](25-isClosedClass_isFiniteLerayHirsch.md#frag-41ba38de)
+- [`isFiniteLerayHirsch_of_shortExact`](26-isFiniteLerayHirsch_of_shortExact.md#frag-6a0c281f)
+- [`isFiniteLerayHirsch_iff_of_isCohomEquiv`](27-isFiniteLerayHirsch_iff_of_isCohomEquiv.md#frag-001f6210)
+- [`isFiniteLerayHirsch_of_retract`](28-isFiniteLerayHirsch_of_retract.md#frag-e2b6ba16)
+- [`isFiniteLerayHirsch_of_integrate_params`](29-isFiniteLerayHirsch_of_integrate_params.md#frag-0b5a60f9)
+- [`isFiniteLerayHirsch_topPoints_of_surjective`](30-isFiniteLerayHirsch_topPoints_of_surjective.md#frag-d3d4196c)
+- [`ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb`](../../Primitive/ComparisonTheorem.lean/04-ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb.md#frag-a83d7f14) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-4dd12d51"></a>
 ## 1 · `IsFiniteLerayHirsch` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fc7bcbf76d8d noted=fc7bcbf76d8d -->

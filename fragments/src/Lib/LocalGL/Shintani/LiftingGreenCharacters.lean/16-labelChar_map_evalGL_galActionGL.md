@@ -49,7 +49,7 @@ content_hash: 87e925ac1c5f
 ## 1 · `labelChar_map_evalGL_galActionGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=49597e3b60cf noted=49597e3b60cf -->

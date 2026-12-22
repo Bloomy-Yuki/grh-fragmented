@@ -51,7 +51,7 @@ content_hash: 506e7de4e0f1
 ## 1 · `v_selfOrConj_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=86778992825d noted=86778992825d -->

@@ -52,7 +52,7 @@ content_hash: 9aa90efefe2a
 ## 1 · `NaturalOp.integrate` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db80c5f1b554 noted=db80c5f1b554 -->

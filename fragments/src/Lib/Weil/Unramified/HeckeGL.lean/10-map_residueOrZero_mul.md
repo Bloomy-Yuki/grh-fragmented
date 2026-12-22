@@ -41,17 +41,17 @@ content_hash: 2a9484a31b09
 - [`residueOrZero_coe`](09-residueOrZero_coe-and-2-more.md#frag-a0ed9592)
 
 **Used by:**
-- [`KeepsLineMod.residue_mul_apply_self`, `KeepsLineMod.mul`](../../../Adelic/TraceFormula/LineStabiliser.lean/40-KeepsLineMod.mul-and-2-more.md#frag-2510f68a) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`KeepsLineMod.mul`, `KeepsLineMod.residue_mul_apply_self`](../../../Adelic/TraceFormula/LineStabiliser.lean/40-KeepsLineMod.mul-and-2-more.md#frag-5b956a06) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`sum_echelonRows_indicator_partialCosets_eq`](../../../LocalGL/Iwahori/HeckeDegrees.lean/23-sum_echelonRows_indicator_partialCosets_eq.md#frag-8e59f32d) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`exists_residueKer_eq_and_inv_mul_mem_localIntGL`](18-exists_residueKer_eq_and_inv_mul_mem_localIntGL.md#frag-bf748c03)
 - [`v_mul_inv_le_one_iff`](16-v_mul_inv_le_one_iff.md#frag-f1bb862f)
+- [`exists_residueKer_eq_and_inv_mul_mem_localIntGL`](18-exists_residueKer_eq_and_inv_mul_mem_localIntGL.md#frag-bf748c03)
 <!-- /frag:links -->
 
 <a id="frag-e28ded81"></a>
 ## 1 · `map_residueOrZero_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d164e0f3e1ed noted=d164e0f3e1ed -->

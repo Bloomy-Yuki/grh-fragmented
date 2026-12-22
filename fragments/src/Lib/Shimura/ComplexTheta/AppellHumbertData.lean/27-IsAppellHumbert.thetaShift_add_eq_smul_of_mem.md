@@ -41,18 +41,18 @@ content_hash: 5951aeb13700
 - [`thetaShift_of_mem`](26-thetaShift_of_mem.md#frag-5ea013f8)
 
 **Used by:**
-- [`IsAppellHumbert.exists_injective_to_dual_quotient`](../DimensionFormula.lean/15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-041e1f4d) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
-- [`IsAppellHumbert.sum_shift_mul_shift`](../../ThetaNormality/NormalGeneration.lean/03-IsAppellHumbert.sum_shift_mul_shift.md#frag-34ac0a56) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
-- [`isContPeriodic_pairingIntegrand`](../DimensionFormula.lean/10-isContPeriodic_pairingIntegrand.md#frag-44aa58ff) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`twistedTranslate_theta_add_two_mul`](../../../CM/ConjugateCurve.lean/23-twistedTranslate_theta_add_two_mul.md#frag-9830a752) · `src/Lib/CM/ConjugateCurve.lean`
 - [`IsAppellHumbert.isCompact_range_norm_thetaShift`](39-IsAppellHumbert.isCompact_range_norm_thetaShift.md#frag-c970149b)
+- [`isContPeriodic_pairingIntegrand`](../DimensionFormula.lean/10-isContPeriodic_pairingIntegrand.md#frag-44aa58ff) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`IsAppellHumbert.exists_injective_to_dual_quotient`](../DimensionFormula.lean/15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-041e1f4d) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`IsAppellHumbert.sum_shift_mul_shift`](../../ThetaNormality/NormalGeneration.lean/03-IsAppellHumbert.sum_shift_mul_shift.md#frag-34ac0a56) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 <!-- /frag:links -->
 
 <a id="frag-70b8a521"></a>
 ## 1 · `IsAppellHumbert.thetaShift_add_eq_smul_of_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a68ac20ba1e4 noted=a68ac20ba1e4 -->

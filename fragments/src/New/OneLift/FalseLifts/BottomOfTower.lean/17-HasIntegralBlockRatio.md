@@ -40,18 +40,18 @@ content_hash: 1e391a13bf7e
 - [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`descentsVanish_of_hyperplaneSumsAnnihilate`](81-descentsVanish_of_hyperplaneSumsAnnihilate.md#frag-1e49737f)
-- [`translatedBlockFn_eq_one_of_hasIntegralBlockRatio`](59-translatedBlockFn_eq_one_of_hasIntegralBlockRatio.md#frag-65f3e9c2)
-- [`descentPairing_eq_zero_of_not_hasIntegralBlockRatio`](80-descentPairing_eq_zero_of_not_hasIntegralBlockRatio.md#frag-79ae7b0d)
 - [`exists_isAnnihilatingRow_of_not_hasIntegralBlockRatio`](22-exists_isAnnihilatingRow_of_not_hasIntegralBlockRatio.md#frag-b547afe1)
+- [`translatedBlockFn_eq_one_of_hasIntegralBlockRatio`](59-translatedBlockFn_eq_one_of_hasIntegralBlockRatio.md#frag-65f3e9c2)
 - [`eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio`](72-eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio.md#frag-bf911697)
+- [`descentPairing_eq_zero_of_not_hasIntegralBlockRatio`](80-descentPairing_eq_zero_of_not_hasIntegralBlockRatio.md#frag-79ae7b0d)
+- [`descentsVanish_of_hyperplaneSumsAnnihilate`](81-descentsVanish_of_hyperplaneSumsAnnihilate.md#frag-1e49737f)
 <!-- /frag:links -->
 
 <a id="frag-eb46c3d2"></a>
 ## 1 · `HasIntegralBlockRatio` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5bb0049b8f06 noted=5bb0049b8f06 -->

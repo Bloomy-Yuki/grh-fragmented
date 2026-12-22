@@ -45,7 +45,7 @@ content_hash: 802b5f40c970
 ## 1 · `contraction_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1afddff53b0e noted=1afddff53b0e -->

@@ -39,20 +39,20 @@ content_hash: b57af84498e5
 - [`ribetCocyclesIn`](../../LocalLoss/Basic.lean/12-ribetCocyclesIn.md#frag-9bde2d10) · `src/New/Congruences/LocalLoss/Basic.lean`
 
 **Used by:**
-- [`length_ribetCocyclesVanishingOn_le`](../TraceRelations.lean/22-length_ribetCocyclesVanishingOn_le.md#frag-0404231a) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`exists_length_le_loss_add_crystallineSelmerLength`](../RibetElement.lean/09-exists_length_le_loss_add_crystallineSelmerLength.md#frag-2036c938) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-5d2610c4) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`length_ribetCocyclesVanishingOn_divisibleQuot_le`](../RibetLemma.lean/17-length_ribetCocyclesVanishingOn_divisibleQuot_le.md#frag-5fd8210c) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`exists_tiedRows_addVal_det_le`](../RibetMatrices.lean/38-exists_tiedRows_addVal_det_le.md#frag-63caea2b) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 - [`mem_ribetCocyclesVanishingOn`](08-mem_ribetCocyclesVanishingOn.md#frag-6a79a4c6)
-- [`exists_block_rows`](24-exists_block_rows.md#frag-92bec63d)
+- [`exists_block_rows`](24-exists_block_rows.md#frag-a24e63ee)
+- [`exists_length_le_loss_add_crystallineSelmerLength`](../RibetElement.lean/09-exists_length_le_loss_add_crystallineSelmerLength.md#frag-2036c938) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`length_ribetCocyclesVanishingOn_divisibleQuot_le`](../RibetLemma.lean/17-length_ribetCocyclesVanishingOn_divisibleQuot_le.md#frag-5fd8210c) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-5d2610c4) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`exists_tiedRows_addVal_det_le`](../RibetMatrices.lean/38-exists_tiedRows_addVal_det_le.md#frag-63caea2b) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
+- [`length_ribetCocyclesVanishingOn_le`](../TraceRelations.lean/22-length_ribetCocyclesVanishingOn_le.md#frag-0404231a) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 <!-- /frag:links -->
 
 <a id="frag-8ee225b3"></a>
 ## 1 · `ribetCocyclesVanishingOn` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8c867449cd9b noted=8c867449cd9b -->

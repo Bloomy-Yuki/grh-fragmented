@@ -41,8 +41,8 @@ content_hash: 4cf15107e270
 - [`heckeFun_eq_sum`](../../Hecke/Basic.lean/16-heckeFun_eq_sum.md#frag-9a838135) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
-- [`lineLower_eq_sum`](34-lineLower_eq_sum.md#frag-3a756ed6)
 - [`lineRaise_eq_sum`](33-lineRaise_eq_sum.md#frag-9b56f469)
+- [`lineLower_eq_sum`](34-lineLower_eq_sum.md#frag-3a756ed6)
 <!-- /frag:links -->
 
 <a id="frag-3fd063d5"></a>

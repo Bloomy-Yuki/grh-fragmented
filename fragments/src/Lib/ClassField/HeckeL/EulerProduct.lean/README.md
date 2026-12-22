@@ -33,7 +33,7 @@
 | 21 | [`frequently_prime_q`](21-frequently_prime_q.md) | lemma | 603–611 | — | — | ⬜ | *not described yet* |
 | 22 | [`hasPrimeDensity_card_degree_one`](22-hasPrimeDensity_card_degree_one.md) | lemma | 614–661 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Ideles.lean](../../Places/Ideles.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Places/Ideles.lean`](../../Places/Ideles.lean/README.md)
 
-**Used by files:** [ChowlaSelberg.lean](../../../CM/ChowlaSelberg.lean/README.md) · [AlgebraicValues.lean](../../HeckeCharacter/AlgebraicValues.lean/README.md) · [ContinuationAtOne.lean](../ContinuationAtOne.lean/README.md) · [Mass.lean](../../../SiegelWeil/Mass.lean/README.md) · [Frequencies.lean](../../../../New/Spanning/MainTerm/Frequencies.lean/README.md)
+**Used by files:** [`src/Lib/CM/ChowlaSelberg.lean`](../../../CM/ChowlaSelberg.lean/README.md) · [`src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`](../../HeckeCharacter/AlgebraicValues.lean/README.md) · [`src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`](../ContinuationAtOne.lean/README.md) · [`src/Lib/SiegelWeil/Mass.lean`](../../../SiegelWeil/Mass.lean/README.md) · [`src/New/Spanning/MainTerm/Frequencies.lean`](../../../../New/Spanning/MainTerm/Frequencies.lean/README.md)
 <!-- /frag:index -->

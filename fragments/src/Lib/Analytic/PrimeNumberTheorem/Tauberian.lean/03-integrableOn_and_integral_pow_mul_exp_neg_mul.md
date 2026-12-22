@@ -40,15 +40,15 @@ content_hash: cb9b8b0c5c00
 - [`laplace_pow`](../../EntireLFunction.lean/06-laplace_pow.md#frag-ab9f98ad) · `src/Lib/Analytic/EntireLFunction.lean`
 
 **Used by:**
-- [`norm_taylorCoeff_transform_sub_le`](05-norm_taylorCoeff_transform_sub_le.md#frag-25d72fd3)
 - [`integrableOn_and_integral_gamma_mul_quadratic`](04-integrableOn_and_integral_gamma_mul_quadratic.md#frag-ac7f5c5c)
+- [`norm_taylorCoeff_transform_sub_le`](05-norm_taylorCoeff_transform_sub_le.md#frag-25d72fd3)
 <!-- /frag:links -->
 
 <a id="frag-666729f1"></a>
 ## 1 · `integrableOn_and_integral_pow_mul_exp_neg_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cf8087a2b6c0 noted=cf8087a2b6c0 -->

@@ -47,9 +47,9 @@ content_hash: 7b480ef21a19
 - [`New.mem_intGL_iff_det`](../../../General/LinearAlgebra/HermiteForm.lean/10-New.mem_intGL_iff_det.md#frag-0974f838) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
 
 **Used by:**
-- [`lineLower_eq_sum`](34-lineLower_eq_sum.md#frag-3a756ed6)
 - [`lowerCosetRep_mem_doubleCoset`](20-lowerCosetRep_mem_doubleCoset.md#frag-6d0100ca)
 - [`raiseCosetRep_inv_mul_mem_lineStabilizer_iff`](22-raiseCosetRep_inv_mul_mem_lineStabilizer_iff.md#frag-b4077443)
+- [`lineLower_eq_sum`](34-lineLower_eq_sum.md#frag-3a756ed6)
 <!-- /frag:links -->
 
 <a id="frag-b6c3efc4"></a>

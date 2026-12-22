@@ -54,14 +54,14 @@ content_hash: c9ef66aefe01
 - [`toCorner`](08-toCorner.md#frag-ef875fd3)
 
 **Used by:**
-- [`joinCol_castSucc`, `joinCol_last`](../../../../New/Spanning/Bessel/MeanValue.lean/06-joinCol_castSucc-and-1-more.md#frag-65dcdbd4) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`LeGramFibre.insert`](../GramFibre.lean/16-LeGramFibre.insert.md#frag-8dab24d0) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
-- [`HasGramDensity.succ`](../TotalMass.lean/10-HasGramDensity.succ.md#frag-176bf100) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
+- [`joinCol_castSucc`, `joinCol_last`](../../../../New/Spanning/Bessel/MeanValue.lean/06-joinCol_castSucc-and-1-more.md#frag-65dcdbd4) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`HasGramDensity.lintegral_conjTranspose_mulVec`](../TotalMass.lean/09-HasGramDensity.lintegral_conjTranspose_mulVec.md#frag-4dc4cf99) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
+- [`HasGramDensity.succ`](../TotalMass.lean/10-HasGramDensity.succ.md#frag-176bf100) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
 - [`lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram`](../../../../New/Spanning/Bessel/MeanValue.lean/13-lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram.md#frag-53b61b14) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`exists_measurePreserving_hermCorner`](28-exists_measurePreserving_hermCorner.md#frag-4e446106)
-- [`exists_hasGramDensity`](../TotalMass.lean/12-exists_hasGramDensity.md#frag-5fb29b7c) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
 - [`leGramFibre_dirac`](../GramFibre.lean/14-leGramFibre_dirac.md#frag-a5145649) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`exists_hasGramDensity`](../TotalMass.lean/12-exists_hasGramDensity.md#frag-5fb29b7c) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
 <!-- /frag:links -->
 
 <a id="frag-664a9f54"></a>

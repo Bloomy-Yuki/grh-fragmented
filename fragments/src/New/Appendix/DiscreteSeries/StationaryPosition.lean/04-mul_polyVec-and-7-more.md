@@ -50,10 +50,10 @@ content_hash: 1baf63260497
 
 **Used by:**
 - [`intDiagonal_mul_positionVec`](31-intDiagonal_mul_positionVec.md#frag-e192b853)
-- [`AreSeparatedNodes.norm_pow_mulVec_positionVec_le`](32-AreSeparatedNodes.norm_pow_mulVec_positionVec_le.md#frag-11382808)
 - [`AreOppositeNodes.linearIndependent_positionVec`](27-AreOppositeNodes.linearIndependent_positionVec.md#frag-1f1ca545)
-- [`abs_isometryScale_mul_le`](16-abs_isometryScale_mul_le.md#frag-88b5bde5)
+- [`AreSeparatedNodes.norm_pow_mulVec_positionVec_le`](32-AreSeparatedNodes.norm_pow_mulVec_positionVec_le.md#frag-11382808)
 - [`alternatingSignForm_polyVec_nodal_erase`](09-alternatingSignForm_polyVec_nodal_erase.md#frag-c6facf39)
+- [`abs_isometryScale_mul_le`](16-abs_isometryScale_mul_le.md#frag-88b5bde5)
 - [`exists_intDiagonal_mul_positionIsometry`](33-exists_intDiagonal_mul_positionIsometry.md#frag-1f072cf3)
 - [`alternatingSignForm_polyVec`](05-alternatingSignForm_polyVec.md#frag-11bcad6c)
 - [`alternatingSignForm_polyVec_X_pow_mul`](06-alternatingSignForm_polyVec_X_pow_mul.md#frag-a9e5e7c3)

@@ -42,16 +42,16 @@ content_hash: cb23347496a4
 - [`xFin`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 
 **Used by:**
-- [`latticeLift_eq_latticeUnitary_add_isotropic`](14-latticeLift_eq_latticeUnitary_add_isotropic.md#frag-3397797a)
-- [`_root_.New.Grading.isIntMatrix_gradeZeroRows`](08-_root_.New.Grading.isIntMatrix_gradeZeroRows.md#frag-403a1bc0)
+- [`_root_.New.Grading.isIntMatrix_gradeZeroRows`](08-_root_.New.Grading.isIntMatrix_gradeZeroRows.md#frag-70610e46)
 - [`_root_.New.Grading.conjTranspose_gradeZeroRows`](09-_root_.New.Grading.conjTranspose_gradeZeroRows.md#frag-7f19dbf1)
+- [`latticeLift_eq_latticeUnitary_add_isotropic`](14-latticeLift_eq_latticeUnitary_add_isotropic.md#frag-3397797a)
 <!-- /frag:links -->
 
 <a id="frag-dee9c36d"></a>
 ## 1 · `_root_.New.Grading.gradeZeroRows` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=30462ad78eae noted=30462ad78eae -->

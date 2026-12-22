@@ -42,12 +42,12 @@ content_hash: 7c14f99e11bd
 - [`pair_complexConj_eq_univ`](06-pair_complexConj_eq_univ.md#frag-a33642c0)
 
 **Used by:**
-- [`isIntegral_sub_star_mul_of_mem_traceDual`](08-isIntegral_sub_star_mul_of_mem_traceDual.md#frag-24fa3b8f)
-- [`exists_maximalRealSubfield_sign_eq`](../../../ClassField/Global/CMSplittingCharacters.lean/09-exists_maximalRealSubfield_sign_eq.md#frag-68ec9c88) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
-- [`New.exists_fundamentalDomain_real`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/06-New.exists_fundamentalDomain_real.md#frag-961af397) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`New.exists_norm_eq_sq_add_sq`](../../../Adelic/Landherr.lean/03-New.exists_norm_eq_sq_add_sq.md#frag-9f373920) · `src/Lib/Adelic/Landherr.lean`
-- [`conjTranspose_centralScalar_mul_centralScalar`](../../../Shimura/HeckeTower/Model.lean/15-conjTranspose_centralScalar_mul_centralScalar.md#frag-2af95ae5) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`exists_maximalRealSubfield_sign_eq`](../../../ClassField/Global/CMSplittingCharacters.lean/09-exists_maximalRealSubfield_sign_eq.md#frag-68ec9c88) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`isIntegral_sub_star_mul_of_mem_traceDual`](08-isIntegral_sub_star_mul_of_mem_traceDual.md#frag-24fa3b8f)
+- [`New.exists_fundamentalDomain_real`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/06-New.exists_fundamentalDomain_real.md#frag-961af397) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`finAdeleIncl_adeleNorm_eq_mul_star`](../../../ClassField/Global/CMSplittingCharacters.lean/02-finAdeleIncl_adeleNorm_eq_mul_star.md#frag-ef2a2b47) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`conjTranspose_centralScalar_mul_centralScalar`](../../../Shimura/HeckeTower/Model.lean/15-conjTranspose_centralScalar_mul_centralScalar.md#frag-2af95ae5) · `src/Lib/Shimura/HeckeTower/Model.lean`
 <!-- /frag:links -->
 
 <a id="frag-b78edf8e"></a>

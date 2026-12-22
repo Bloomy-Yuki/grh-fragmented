@@ -39,10 +39,10 @@ content_hash: bbda29f8a4fa
 - [`Hall`, `SimClass`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 
 **Used by:**
-- [`labelChar_degree_bounds`](34-labelChar_degree_bounds.md#frag-8afa4495)
 - [`mulMoebius_greenCuspidal_one_mul`](31-mulMoebius_greenCuspidal_one_mul.md#frag-dd20eb36)
+- [`labelChar_degree_bounds`](34-labelChar_degree_bounds.md#frag-8afa4495)
 - [`rankInner_greenTau_mul_mulMoebius`](32-rankInner_greenTau_mul_mulMoebius.md#frag-4bb216f0)
-- [`exists_le_rankInner_labelChar_mul_eq`](33-exists_le_rankInner_labelChar_mul_eq.md#frag-ded9c841)
+- [`exists_le_rankInner_labelChar_mul_eq`](33-exists_le_rankInner_labelChar_mul_eq.md#frag-f7b9ec20)
 <!-- /frag:links -->
 
 <a id="frag-5afd099d"></a>

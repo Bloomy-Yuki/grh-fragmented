@@ -55,8 +55,10 @@ content_hash: 0498b13c8e03
 - [`IsParahoricCompatible`](15-IsParahoricCompatible.md#frag-9ec2c836)
 - [`isParahoricCompatible_galRep`](16-isParahoricCompatible_galRep.md#frag-25425f45)
 - [`dominantTorus`](../../../LocalGL/Iwahori/ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`heckeCoset_mulSingle_zero_eq`](../../../LocalGL/Iwahori/HeckeDegrees.lean/10-heckeCoset_mulSingle_zero_eq.md#frag-c77fbf0e) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`torusChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`compactMean_eq_self`](../../../Adelic/Hecke/ClassSums.lean/37-compactMean_mem_levelSpace-and-1-more.md#frag-3c0d57f8) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`coe_normAbsChar_locField`](../../../LocalGL/Iwahori/HeckeDegrees.lean/09-coe_normAbsChar_locField.md#frag-3b1948fd) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`norm_locField_eq_q_zpow`](../../../Adelic/Adeles/IdeleModulus.lean/08-v_uniformizer_inv_mul_le_one_iff-and-1-more.md#frag-cbc0da02) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`mul_sub_one_eq_smul_sub_one`](17-mul_sub_one_eq_smul_sub_one.md#frag-097f1f90)
@@ -170,7 +172,7 @@ end New.Patching
 
 end TypeFrobenius
 ```
-<sub>`frag:4a0b6faa` · L712–765 · uses [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`parahoricEigenspace`](../../../LocalGL/Iwahori/SphericalExponents.lean/16-parahoricEigenspace.md#frag-85e1964e), [`Isotypic.map_mem`](../../Main/AllRanks.lean/22-Isotypic.map_mem.md#frag-2926ad3d), [`heckeFun_mem_localGroupAlgebra`](../../Main/AllRanks.lean/20-heckeFun_mem_localGroupAlgebra.md#frag-f857d7b0), [`parahoricEigenspace_mem_invtSubmodule`](../../../LocalGL/Iwahori/SphericalExponents.lean/18-parahoricEigenspace_mem_invtSubmodule.md#frag-fa64ecb0), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`IsParahoricCompatible`](15-IsParahoricCompatible.md#frag-9ec2c836) +10 more</sub>
+<sub>`frag:4a0b6faa` · L712–765 · uses [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`parahoricEigenspace`](../../../LocalGL/Iwahori/SphericalExponents.lean/16-parahoricEigenspace.md#frag-85e1964e), [`Isotypic.map_mem`](../../Main/AllRanks.lean/22-Isotypic.map_mem.md#frag-2926ad3d), [`heckeFun_mem_localGroupAlgebra`](../../Main/AllRanks.lean/20-heckeFun_mem_localGroupAlgebra.md#frag-f857d7b0), [`parahoricEigenspace_mem_invtSubmodule`](../../../LocalGL/Iwahori/SphericalExponents.lean/18-parahoricEigenspace_mem_invtSubmodule.md#frag-fa64ecb0), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`IsParahoricCompatible`](15-IsParahoricCompatible.md#frag-9ec2c836) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

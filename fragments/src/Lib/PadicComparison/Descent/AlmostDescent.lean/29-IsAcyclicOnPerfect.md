@@ -43,22 +43,22 @@ content_hash: 03e605fb8400
 - [`tilt`](../TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
+- [`hasLineFormula_locallyConstant`](../../../Cohomology/ProjectiveLine/ConstantLineFormula.lean/15-hasLineFormula_locallyConstant.md#frag-dedec35f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`subsingleton_H_freeAb_tiltPointsSum`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/16-subsingleton_H_freeAb_tiltPointsSum.md#frag-143f8364) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
 - [`isCohomEquiv_tensorCoeff_gluing`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/22-isCohomEquiv_tensorCoeff_gluing.md#frag-18e7ec0d) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
-- [`finite_and_primitive_comparison`](../../Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-29b3fccd) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 - [`isCohomEquiv_gluing_tilt`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/23-isCohomEquiv_gluing_tilt.md#frag-4bad65bd) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
 - [`hasLineFormula_tiltTheory`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/24-hasLineFormula_tiltTheory.md#frag-9a3c7f40) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`isAcyclicOnPerfect_almostCoeff`](32-isAcyclicOnPerfect_almostCoeff.md#frag-9e8730db)
-- [`PadicTest.isLine_compatibleRoots`](../../ToricTower.lean/31-PadicTest.isLine_compatibleRoots.md#frag-b0b81430) · `src/Lib/PadicComparison/ToricTower.lean`
+- [`finite_and_primitive_comparison`](../../Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-29b3fccd) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 - [`tiltTheory`](../../Primitive/PeriodCoefficients.lean/23-tiltTheory.md#frag-b101fe2c) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`hasLineFormula_locallyConstant`](../../../Cohomology/ProjectiveLine/ConstantLineFormula.lean/15-hasLineFormula_locallyConstant.md#frag-dedec35f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`PadicTest.isLine_compatibleRoots`](../../ToricTower.lean/31-PadicTest.isLine_compatibleRoots.md#frag-b0b81430) · `src/Lib/PadicComparison/ToricTower.lean`
 <!-- /frag:links -->
 
 <a id="frag-a0b6a122"></a>
 ## 1 · `IsAcyclicOnPerfect` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=92b73ee51aa8 noted=92b73ee51aa8 -->

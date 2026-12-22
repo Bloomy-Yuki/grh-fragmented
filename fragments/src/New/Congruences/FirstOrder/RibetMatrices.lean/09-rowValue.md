@@ -39,27 +39,27 @@ content_hash: 2afca60d0adf
 
 **Used by:**
 - [`det_polyAction_rowValue`](../RibetLemma.lean/03-det_polyAction_rowValue.md#frag-08ff21b0) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`tiedRows`](18-tiedRows.md#frag-18a54c43)
-- [`sub_one_smul_normaliserRow_mem_tiedRows`](31-sub_one_smul_normaliserRow_mem_tiedRows.md#frag-1dc8623e)
-- [`mem_tiedRows`](19-mem_tiedRows.md#frag-2ddb469a)
-- [`smul_mem_tiedRows`](28-smul_mem_tiedRows.md#frag-3c4688b3)
-- [`coordRows_gen_sub_single_mem_tiedRows`](26-coordRows_gen_sub_single_mem_tiedRows.md#frag-550c8a2a)
-- [`coordRows_tau_sub_mem_tiedRows`](29-coordRows_tau_sub_mem_tiedRows.md#frag-60899dbe)
-- [`mem_map_tiedRows_iff`](40-mem_map_tiedRows_iff.md#frag-6cbae444)
-- [`rowValue_mem_augmentationIdeal`, `polyAction_rowValue_coordRows_of_areCoordinates`, `mem_tiedRows_of_forall_eq_zero`](24-polyAction_rowValue_coordRows_of_areCoordinates-and-2-more.md#frag-7593a571)
-- [`polyAction_rowValue_normaliserRow`](30-polyAction_rowValue_normaliserRow.md#frag-76cf4f3f)
+- [`exists_mulVec_eq_add_mul_of_mem_tiedRows`](../RibetLemma.lean/04-exists_mulVec_eq_add_mul_of_mem_tiedRows.md#frag-c2a5e825) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
 - [`exists_traceIdeal_multiplier_eq_sum_det`](../RibetLemma.lean/09-exists_traceIdeal_multiplier_eq_sum_det.md#frag-7947bde0) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
 - [`rowValue_apply`](10-rowValue_apply.md#frag-a9b7bdaf)
-- [`exists_mulVec_eq_add_mul_of_mem_tiedRows`](../RibetLemma.lean/04-exists_mulVec_eq_add_mul_of_mem_tiedRows.md#frag-c2a5e825) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`tiedRows`](18-tiedRows.md#frag-18a54c43)
+- [`mem_tiedRows`](19-mem_tiedRows.md#frag-2ddb469a)
 - [`polyAction_rowValue_coordRows`](23-polyAction_rowValue_coordRows.md#frag-ecfd6a5f)
+- [`polyAction_rowValue_coordRows_of_areCoordinates`, `rowValue_mem_augmentationIdeal`, `mem_tiedRows_of_forall_eq_zero`](24-polyAction_rowValue_coordRows_of_areCoordinates-and-2-more.md#frag-cbb7d0af)
+- [`coordRows_gen_sub_single_mem_tiedRows`](26-coordRows_gen_sub_single_mem_tiedRows.md#frag-550c8a2a)
+- [`smul_mem_tiedRows`](28-smul_mem_tiedRows.md#frag-3c4688b3)
+- [`coordRows_tau_sub_mem_tiedRows`](29-coordRows_tau_sub_mem_tiedRows.md#frag-60899dbe)
+- [`polyAction_rowValue_normaliserRow`](30-polyAction_rowValue_normaliserRow.md#frag-76cf4f3f)
+- [`sub_one_smul_normaliserRow_mem_tiedRows`](31-sub_one_smul_normaliserRow_mem_tiedRows.md#frag-1dc8623e)
 - [`single_mem_tiedRows`](32-single_mem_tiedRows.md#frag-fcb116be)
+- [`mem_map_tiedRows_iff`](40-mem_map_tiedRows_iff.md#frag-6cbae444)
 <!-- /frag:links -->
 
 <a id="frag-1579292a"></a>
 ## 1 · `rowValue` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=47286728e1b7 noted=47286728e1b7 -->

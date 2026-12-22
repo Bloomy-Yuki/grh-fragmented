@@ -44,8 +44,8 @@ content_hash: 2eb9161df84e
 - [`rootDiscr_pos`, `abs_discr_eq_rootDiscr_pow`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-4becf115) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 
 **Used by:**
-- [`rootDisc_mem_Icc`](../ChosenPlaces.lean/22-rootDisc_mem_Icc.md#frag-30deddd9) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`abs_log_deltaE_sub_log_rootDiscr_le`](../ChosenPlaces.lean/20-abs_log_deltaE_sub_log_rootDiscr_le.md#frag-401600cb) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`rootDisc_mem_Icc`](../ChosenPlaces.lean/22-rootDisc_mem_Icc.md#frag-30deddd9) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`norm_gal_vacuumRoot`](../WeilData.lean/31-norm_gal_vacuumRoot.md#frag-8bbd8502) · `src/New/Derivatives/Field/WeilData.lean`
 - [`log_prod_unitSphereMass`](../../../Spanning/Unfolding/FrameMass.lean/13-log_prod_unitSphereMass.md#frag-f7cd262d) · `src/New/Spanning/Unfolding/FrameMass.lean`
 <!-- /frag:links -->

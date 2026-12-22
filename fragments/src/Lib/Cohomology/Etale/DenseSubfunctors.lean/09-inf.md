@@ -47,7 +47,7 @@ content_hash: 6219585a922e
 ## 1 · `inf` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b2635c8c8a9a noted=b2635c8c8a9a -->

@@ -41,40 +41,40 @@ content_hash: 335639677f39
 - [`linearFrob`](12-jump-and-2-more.md#frag-070596fe)
 
 **Used by:**
-- [`periodTensorMap_sum_lTensor_eq`](../../Limit/TraceLimit.lean/23-periodTensorMap_sum_lTensor_eq.md#frag-0570ba1e) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`exists_isKilledBy_tateDual_tensor`](../../../ClassField/LocalDuality/CrystallineDuality.lean/21-exists_isKilledBy_tateDual_tensor.md#frag-112cb1c6) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`PolyKillsAt.twist`](../../Characters.lean/15-PolyKillsAt.twist.md#frag-1b12076e) · `src/Lib/PadicHodge/Characters.lean`
-- [`IsEigenQuotient.isKilledBy`](../../../Shimura/Eigenspace.lean/05-IsEigenQuotient.isKilledBy.md#frag-38a08194) · `src/Lib/Shimura/Eigenspace.lean`
+- [`tensorAction_one_tmul_mul_toBmaxTensor`](../../Characters.lean/33-tensorAction_one_tmul_mul_toBmaxTensor.md#frag-fb84ac3a) · `src/Lib/PadicHodge/Characters.lean`
+- [`isKilledBy_X_sub_C_of_unramified_char`](../../Characters.lean/37-isKilledBy_X_sub_C_of_unramified_char.md#frag-d7de8be9) · `src/Lib/PadicHodge/Characters.lean`
+- [`isKilledBy_iff`, `IsKilledBy.eval₂_eq_zero`, `IsKilledBy.isPotentiallyCrystalline`](16-isKilledBy_iff-and-2-more.md#frag-feb7cc2c)
+- [`coeffEnd_tmul`](../Regularity.lean/04-coeffEnd_tmul.md#frag-f69c2e9b) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`commute_coeffEnd_linearFrob`](../Regularity.lean/19-commute_coeffEnd_linearFrob.md#frag-d1f01edd) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`IsKilledBy.of_jointly_injective`](../Regularity.lean/21-IsKilledBy.of_jointly_injective.md#frag-c61724c4) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`IsPotentiallyCrystalline.eventually_linearFrob_eq_one`](../Regularity.lean/23-IsPotentiallyCrystalline.eventually_linearFrob_eq_one.md#frag-8aa468ac) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`IsAdmissible.of_pairing`](../Regularity.lean/27-IsAdmissible.of_pairing.md#frag-f3835dc8) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`periodTensorMap_sum_lTensor_eq`](../../Limit/TraceLimit.lean/23-periodTensorMap_sum_lTensor_eq.md#frag-adcde6d2) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`exists_periodTensorMap_eq_and_lift_eq`](../../Limit/TraceLimit.lean/24-exists_periodTensorMap_eq_and_lift_eq.md#frag-3c4fdf39) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`isKilledBy`](../../Limit/TraceLimit.lean/25-isKilledBy.md#frag-89ffec65) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`IsPotentiallyCrystalline.eventually_linearFrob_eq_one`](../Regularity.lean/23-IsPotentiallyCrystalline.eventually_linearFrob_eq_one.md#frag-8aa468ac) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
-- [`IsKilledBy.of_jointly_injective`](../Regularity.lean/21-IsKilledBy.of_jointly_injective.md#frag-c61724c4) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
-- [`commute_coeffEnd_linearFrob`](../Regularity.lean/19-commute_coeffEnd_linearFrob.md#frag-d1f01edd) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`IsEigenQuotient.isKilledBy`](../../../Shimura/Eigenspace.lean/05-IsEigenQuotient.isKilledBy.md#frag-38a08194) · `src/Lib/Shimura/Eigenspace.lean`
 - [`aeval_linearFrob_extensionLattice_eq_zero`](../../../../New/Congruences/Lifting/TameCharts.lean/06-aeval_linearFrob_extensionLattice_eq_zero.md#frag-d21a4bf5) · `src/New/Congruences/Lifting/TameCharts.lean`
-- [`isKilledBy_X_sub_C_of_unramified_char`](../../Characters.lean/37-isKilledBy_X_sub_C_of_unramified_char.md#frag-d7de8be9) · `src/Lib/PadicHodge/Characters.lean`
-- [`IsAdmissible.of_pairing`](../Regularity.lean/27-IsAdmissible.of_pairing.md#frag-f3835dc8) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
-- [`coeffEnd_tmul`](../Regularity.lean/04-coeffEnd_tmul.md#frag-f69c2e9b) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
-- [`IsKilledBy.eval₂_eq_zero`, `isKilledBy_iff`, `IsKilledBy.isPotentiallyCrystalline`](16-isKilledBy_iff-and-2-more.md#frag-fa272213)
-- [`tensorAction_one_tmul_mul_toBmaxTensor`](../../Characters.lean/33-tensorAction_one_tmul_mul_toBmaxTensor.md#frag-fb84ac3a) · `src/Lib/PadicHodge/Characters.lean`
-- [`isGoodAt_iff`](../../Characters.lean/09-isGoodAt_iff.md#frag-0bd3a82f) · `src/Lib/PadicHodge/Characters.lean`
-- [`PolyKillsAt.isKilledBy_of_roots`](../../Characters.lean/07-PolyKillsAt.isKilledBy_of_roots.md#frag-34eb4063) · `src/Lib/PadicHodge/Characters.lean`
-- [`eventually_exists_inClass_sum_dualDefect_le`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/28-eventually_exists_inClass_sum_dualDefect_le.md#frag-3cb4d27f) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`killsCokernel_of_isKilledBy`](../../../../New/Congruences/Lifting/TameCharts.lean/09-killsCokernel_of_isKilledBy.md#frag-3e06c2b1) · `src/New/Congruences/Lifting/TameCharts.lean`
-- [`isFiniteTypeAt_and_hasJumpsAt_of_conjPlace`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/17-isFiniteTypeAt_and_hasJumpsAt_of_conjPlace.md#frag-4c6134ec) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`PadicPlaceEmbedding.isKilledBy_decompRep_of_comap`](../../../GaloisRep/Main/LocalConditions.lean/18-PadicPlaceEmbedding.isKilledBy_decompRep_of_comap.md#frag-4f8c44b1) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
-- [`New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/11-New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient.md#frag-6308ece5) · `src/Lib/Shimura/Eigenspace.lean`
-- [`isTameType_of_mem_placesAboveM`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/24-isTameType_of_mem_placesAboveM.md#frag-7ce878c1) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul`](../../../ClassField/Avatar/HeckeBaseChange.lean/19-polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-d1ef6d86) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
 - [`InClass`](../../../ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`InClass.isKilledBy_of_isWeilPair`](../../../ClassField/LocalDuality/CrystallineDuality.lean/04-InClass.isAdmissible-and-3-more.md#frag-7f7b6699) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`hasCupExponent_of_isTameType`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/23-hasCupExponent_of_isTameType.md#frag-8ce50565) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
-- [`KillsAboveM`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/08-complexEmbeddingAt-and-3-more.md#frag-957213e2) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
-- [`PolyKillsAt`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
-- [`IsLatticeIn.isKilledBy_localLattice`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/06-IsLatticeIn.isKilledBy_localLattice.md#frag-cb2da5d5) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
-- [`polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul`](../../../ClassField/Avatar/HeckeBaseChange.lean/19-polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-d1ef6d86) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
-- [`isPotentiallyCrystalline_of_unramified_char`](../../Characters.lean/38-isPotentiallyCrystalline_of_unramified_char.md#frag-db4d8f45) · `src/Lib/PadicHodge/Characters.lean`
-- [`New.GaloisRep.PolyKillsAt.add`](../../../GaloisRep/Main/AllRanks.lean/05-New.GaloisRep.PolyKillsAt.add.md#frag-e2f061cf) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`InClass.dual`](../../../ClassField/LocalDuality/CrystallineDuality.lean/19-InClass.dual.md#frag-f6539968) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`New.GaloisRep.PolyKillsAt.add`](../../../GaloisRep/Main/AllRanks.lean/05-New.GaloisRep.PolyKillsAt.add.md#frag-e2f061cf) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`PolyKillsAt`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`PadicPlaceEmbedding.isKilledBy_decompRep_of_comap`](../../../GaloisRep/Main/LocalConditions.lean/18-PadicPlaceEmbedding.isKilledBy_decompRep_of_comap.md#frag-4f8c44b1) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`PolyKillsAt.isKilledBy_of_roots`](../../Characters.lean/07-PolyKillsAt.isKilledBy_of_roots.md#frag-34eb4063) · `src/Lib/PadicHodge/Characters.lean`
+- [`isGoodAt_iff`](../../Characters.lean/09-isGoodAt_iff.md#frag-0bd3a82f) · `src/Lib/PadicHodge/Characters.lean`
+- [`isPotentiallyCrystalline_of_unramified_char`](../../Characters.lean/38-isPotentiallyCrystalline_of_unramified_char.md#frag-db4d8f45) · `src/Lib/PadicHodge/Characters.lean`
+- [`New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/11-New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient.md#frag-6308ece5) · `src/Lib/Shimura/Eigenspace.lean`
+- [`isTameType_of_mem_placesAboveM`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/24-isTameType_of_mem_placesAboveM.md#frag-7ce878c1) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`eventually_exists_inClass_sum_dualDefect_le`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/28-eventually_exists_inClass_sum_dualDefect_le.md#frag-3cb4d27f) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`isFiniteTypeAt_and_hasJumpsAt_of_conjPlace`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/17-isFiniteTypeAt_and_hasJumpsAt_of_conjPlace.md#frag-4c6134ec) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`TameChart.linearFrob_eq_one`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/19-TameChart.linearFrob_eq_one.md#frag-fff1569a) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`hasCupExponent_of_isTameType`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/23-hasCupExponent_of_isTameType.md#frag-8ce50565) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`killsCokernel_of_isKilledBy`](../../../../New/Congruences/Lifting/TameCharts.lean/09-killsCokernel_of_isKilledBy.md#frag-3e06c2b1) · `src/New/Congruences/Lifting/TameCharts.lean`
+- [`IsLatticeIn.isKilledBy_localLattice`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/06-IsLatticeIn.isKilledBy_localLattice.md#frag-cb2da5d5) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
+- [`KillsAboveM`](../../../../New/Congruences/LocalLoss/LocalLattices.lean/08-complexEmbeddingAt-and-3-more.md#frag-957213e2) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-118977e3"></a>

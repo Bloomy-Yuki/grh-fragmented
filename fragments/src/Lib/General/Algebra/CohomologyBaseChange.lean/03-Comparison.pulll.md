@@ -42,21 +42,21 @@ content_hash: c604198d1e02
 - [`Comparison.pull_push`](../../../Cohomology/Etale/Basic.lean/37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-025cf8c6) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`span_range_crysComparison_pull_eq_top`](../../../PadicComparison/Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-28192f31) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`Comparison.IsBijective.of_mod`](../../../PadicComparison/Completion.lean/14-Comparison.IsBijective.of_mod.md#frag-2eee497b) · `src/Lib/PadicComparison/Completion.lean`
-- [`exists_period_map`](../../../PadicComparison/HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
-- [`HasFlatBaseChange.isBijective_of_isReductionMod`](../../../PadicComparison/Completion.lean/21-HasFlatBaseChange.isBijective_of_isReductionMod.md#frag-4cbbd94a) · `src/Lib/PadicComparison/Completion.lean`
-- [`Comparison.IsBijective.baseChangeMap_bijective_iff`](16-Comparison.IsBijective.baseChangeMap_bijective_iff.md#frag-54fd8591)
 - [`Comparison.pullₗ_apply`](04-Comparison.pulll_apply-and-1-more.md#frag-6bfbd56d)
 - [`baseChangeMap_pull`](05-baseChangeMap_pull.md#frag-6c9f432d)
+- [`Comparison.IsBijective.baseChangeMap_bijective_iff`](16-Comparison.IsBijective.baseChangeMap_bijective_iff.md#frag-54fd8591)
+- [`Comparison.IsBijective.of_mod`](../../../PadicComparison/Completion.lean/14-Comparison.IsBijective.of_mod.md#frag-6cf68600) · `src/Lib/PadicComparison/Completion.lean`
+- [`HasFlatBaseChange.isBijective_of_isReductionMod`](../../../PadicComparison/Completion.lean/21-HasFlatBaseChange.isBijective_of_isReductionMod.md#frag-4cbbd94a) · `src/Lib/PadicComparison/Completion.lean`
 - [`bijective_pullₗ_toCrysBaseChange`](../../../PadicComparison/Crystalline/ComparisonMap.lean/34-bijective_pulll_toCrysBaseChange.md#frag-80535b54) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`span_range_crysComparison_pull_eq_top`](../../../PadicComparison/Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-28192f31) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`exists_period_map`](../../../PadicComparison/HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-1d11f307"></a>
 ## 1 · `Comparison.pullₗ` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=08fd3c24877f noted=08fd3c24877f -->

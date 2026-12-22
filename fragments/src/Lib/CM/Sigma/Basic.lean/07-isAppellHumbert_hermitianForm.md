@@ -41,20 +41,20 @@ content_hash: fc0f5290bfdb
 - [`exists_riemannForm_periods_eq_sign`, `riemannForm_hermitianForm`, `half_mem_lattice_iff_even`](06-sigmaSign_neg-and-5-more.md#frag-e6283588)
 
 **Used by:**
-- [`addSubgroupOf_dualLattice_nsmul_eq_range`](11-addSubgroupOf_dualLattice_nsmul_eq_range.md#frag-0c208c15)
 - [`exists_isIsogeny_of_mul_mem_lattice`](08-exists_isIsogeny_of_mul_mem_lattice.md#frag-1d09ab3d)
-- [`twistedTranslate_comp_mem`](../ThetaSections.lean/49-twistedTranslate_comp_mem.md#frag-47847633) · `src/Lib/CM/Sigma/ThetaSections.lean`
-- [`multiplier_eq_neg_sigmaSign`](../ThetaSections.lean/07-multiplier_eq_neg_sigmaSign.md#frag-783f5d83) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`addSubgroupOf_dualLattice_nsmul_eq_range`](11-addSubgroupOf_dualLattice_nsmul_eq_range.md#frag-0c208c15)
 - [`exists_odd_mem_thetaSpace_deriv_eq_one`](28-exists_odd_mem_thetaSpace_deriv_eq_one.md#frag-7854b104)
-- [`exists_int_twistedTranslate_theta_eq_neg_one_zpow`](../ThetaSections.lean/31-exists_int_twistedTranslate_theta_eq_neg_one_zpow.md#frag-d80f3c92) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`multiplier_eq_neg_sigmaSign`](../ThetaSections.lean/07-multiplier_eq_neg_sigmaSign.md#frag-783f5d83) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`exists_mul_sigma_sq_eq_translatedX_mul_theta_sq`](../ThetaSections.lean/18-exists_mul_sigma_sq_eq_translatedX_mul_theta_sq.md#frag-da383108) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`exists_int_twistedTranslate_theta_eq_neg_one_zpow`](../ThetaSections.lean/31-exists_int_twistedTranslate_theta_eq_neg_one_zpow.md#frag-d80f3c92) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`twistedTranslate_comp_mem`](../ThetaSections.lean/49-twistedTranslate_comp_mem.md#frag-47847633) · `src/Lib/CM/Sigma/ThetaSections.lean`
 <!-- /frag:links -->
 
 <a id="frag-d4800cc0"></a>
 ## 1 · `isAppellHumbert_hermitianForm` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=183fc79ca84b noted=183fc79ca84b -->

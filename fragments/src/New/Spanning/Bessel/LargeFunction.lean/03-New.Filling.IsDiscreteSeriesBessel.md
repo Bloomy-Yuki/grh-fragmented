@@ -53,16 +53,16 @@ content_hash: 23ea58daa931
 - [`besselAverage`](../Average.lean/13-besselAverage.md#frag-d5059acd) · `src/New/Spanning/Bessel/Average.lean`
 
 **Used by:**
-- [`Fits`](../../Unfolding/PoincareSeries.lean/02-Fits.md#frag-0d753256) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`exists_besselSystem`](../FillingData.lean/14-exists_besselSystem.md#frag-a1a7a20e) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`isDiscreteSeriesBessel_filling_besselSystem`](../FillingData.lean/18-isDiscreteSeriesBessel_filling_besselSystem.md#frag-a1bcf249) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`Fits`](../../Unfolding/PoincareSeries.lean/02-Fits.md#frag-0d753256) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 <!-- /frag:links -->
 
 <a id="frag-f3ca14c0"></a>
 ## 1 · `New.Filling.IsDiscreteSeriesBessel` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d429d22a8d32 noted=d429d22a8d32 -->

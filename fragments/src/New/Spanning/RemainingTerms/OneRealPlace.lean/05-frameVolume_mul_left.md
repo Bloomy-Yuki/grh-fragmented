@@ -42,8 +42,8 @@ content_hash: 94468d020cf0
 - [`inclMatrix_gram_eq_zero`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-978f506c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`tsum_schurWeight_ratToInf_mul`](../SchurOrbit.lean/26-tsum_schurWeight_ratToInf_mul.md#frag-8a327154) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`volumeRatio_mul_left`](08-volumeRatio_pos-and-3-more.md#frag-b713b2a2)
+- [`tsum_schurWeight_ratToInf_mul`](../SchurOrbit.lean/26-tsum_schurWeight_ratToInf_mul.md#frag-8a327154) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 <!-- /frag:links -->
 
 <a id="frag-58ddb814"></a>

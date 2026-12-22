@@ -47,7 +47,7 @@ content_hash: "0298589e4528"
 ## 1 · `norm_wave` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d46b45a3e33 noted=8d46b45a3e33 -->

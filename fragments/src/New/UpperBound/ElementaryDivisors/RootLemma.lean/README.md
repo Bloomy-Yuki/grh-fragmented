@@ -59,7 +59,7 @@
 | 47 | [`FrobeniusCycle.mem_gaussFiltration_sub_defect_div_three`](47-FrobeniusCycle.mem_gaussFiltration_sub_defect_div_three.md) | theorem | 1095–1161 | — | — | ⬜ | *not described yet* |
 | 48 | [`FrobeniusCycle.weight_defectWeight_nonpos_of_least`](48-FrobeniusCycle.weight_defectWeight_nonpos_of_least.md) | lemma | 1164–1182 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TwistingData.lean](../TwistingData.lean/README.md)
+**Uses files:** [`src/New/UpperBound/ElementaryDivisors/TwistingData.lean`](../TwistingData.lean/README.md)
 
-**Used by files:** [DefectCount.lean](../DefectCount.lean/README.md) · [Edges.lean](../Edges.lean/README.md) · [FrobeniusFactors.lean](../FrobeniusFactors.lean/README.md)
+**Used by files:** [`src/New/UpperBound/ElementaryDivisors/DefectCount.lean`](../DefectCount.lean/README.md) · [`src/New/UpperBound/ElementaryDivisors/Edges.lean`](../Edges.lean/README.md) · [`src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`](../FrobeniusFactors.lean/README.md)
 <!-- /frag:index -->

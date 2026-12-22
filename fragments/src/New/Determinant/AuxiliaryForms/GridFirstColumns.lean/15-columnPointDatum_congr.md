@@ -42,16 +42,16 @@ content_hash: 374f02b65565
 - [`columnPointDatum`](14-edgePointDatum-and-2-more.md#frag-d46970d6)
 
 **Used by:**
+- [`transposedChain_eq_sum`](19-transposedChain_eq_sum.md#frag-ff56c0e5)
 - [`pairing_transposedChain_eq_sum`](21-pairing_transposedChain_eq_sum.md#frag-a4b760d6)
 - [`isPathDatum_firstPathDatum`](27-isPathDatum_firstPathDatum.md#frag-aba71ddf)
-- [`transposedChain_eq_sum`](19-transposedChain_eq_sum.md#frag-ff56c0e5)
 <!-- /frag:links -->
 
 <a id="frag-8fc81056"></a>
 ## 1 · `columnPointDatum_congr` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5978fe6eb35f noted=5978fe6eb35f -->

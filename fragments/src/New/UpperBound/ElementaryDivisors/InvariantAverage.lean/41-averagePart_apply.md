@@ -41,16 +41,16 @@ content_hash: 631c0f66d42e
 - [`largeWeightTrace`](38-largeWeightTrace.md#frag-f3a931fd)
 
 **Used by:**
-- [`exists_isAverage`](50-exists_isAverage.md#frag-a092bc88)
-- [`averagePart_monomial_eq_zero_of_lt`](47-averagePart_monomial_eq_zero_of_lt.md#frag-e54f9911)
 - [`averagePart_conjSubst`](42-averagePart_conjSubst.md#frag-e6cfa7a5)
+- [`averagePart_monomial_eq_zero_of_lt`](47-averagePart_monomial_eq_zero_of_lt.md#frag-e54f9911)
+- [`exists_isAverage`](50-exists_isAverage.md#frag-a092bc88)
 <!-- /frag:links -->
 
 <a id="frag-4db0404e"></a>
 ## 1 · `averagePart_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ab23a52c0ccf noted=ab23a52c0ccf -->

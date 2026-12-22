@@ -41,16 +41,16 @@ content_hash: a8fe68dfd413
 - [`H`, `restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`H.pi_bijective`](31-H.pi_bijective.md#frag-2baf8791)
 - [`Comparison.pull_hom_contravariant`](22-Comparison.pull_hom_contravariant.md#frag-5e2893c2)
 - [`Comparison.pull_hom_covariant`](23-Comparison.pull_hom_covariant.md#frag-d3d7239b)
+- [`H.pi_bijective`](31-H.pi_bijective.md#frag-2baf8791)
 <!-- /frag:links -->
 
 <a id="frag-661e1ca9"></a>
 ## 1 · `Comparison.pull_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d93f64dca3a8 noted=d93f64dca3a8 -->

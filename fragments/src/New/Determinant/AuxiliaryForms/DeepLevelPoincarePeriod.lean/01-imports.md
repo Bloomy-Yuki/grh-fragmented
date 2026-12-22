@@ -37,15 +37,15 @@ content_hash: bafd44bd12a8
 
 **Depends on:**
 - [`liftWeight_add_gap_le`](../../../UpperBound/Objects/Parameters.lean/18-liftWeight_add_gap_le.md#frag-22367689) · `src/New/UpperBound/Objects/Parameters.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/Appendix/DiscreteSeries/SteepParameters.lean`](../../../Appendix/DiscreteSeries/SteepParameters.lean/README.md)
+- [`src/New/UpperBound/Objects/Columns.lean`](../../../UpperBound/Objects/Columns.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-6d6a7633"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6d26e800d23b noted=6d26e800d23b -->
@@ -58,10 +58,7 @@ import New.UpperBound.Objects.Parameters
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-970714e8"></a>

@@ -42,8 +42,8 @@ content_hash: 5ecbf848a795
 - [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
-- [`ellVal_one_element_singleton_le`](23-ellVal_one_element_singleton_le.md#frag-a18ddca3)
 - [`exists_congruence_lineChar_element`](22-exists_congruence_lineChar_element.md#frag-fe8da2f5)
+- [`ellVal_one_element_singleton_le`](23-ellVal_one_element_singleton_le.md#frag-a18ddca3)
 <!-- /frag:links -->
 
 <a id="frag-5e5a6206"></a>

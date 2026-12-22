@@ -52,7 +52,7 @@ content_hash: 875fe4a0bdf9
 ## 1 · `norm_dotProduct_lastPathBranching_mulVec_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6e2648ec1fdd noted=6e2648ec1fdd -->

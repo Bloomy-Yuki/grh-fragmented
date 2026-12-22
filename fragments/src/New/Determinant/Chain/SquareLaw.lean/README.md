@@ -33,7 +33,7 @@
 | 21 | [`exists_sum_matrixFourier_nextDatum_eq`](21-exists_sum_matrixFourier_nextDatum_eq.md) | lemma | 450–501 | — | — | ⬜ | *not described yet* |
 | 22 | [`SquareLaw.exists_sum_matrixFourier_eq_sum_nextDatum`](22-SquareLaw.exists_sum_matrixFourier_eq_sum_nextDatum.md) | lemma | 504–549 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MatchingPartners.lean](../../Exchange/MatchingPartners.lean/README.md)
+**Uses files:** [`src/New/Determinant/Exchange/MatchingPartners.lean`](../../Exchange/MatchingPartners.lean/README.md)
 
-**Used by files:** [PathData.lean](../../AuxiliaryForms/PathData.lean/README.md) · [OneSquare.lean](../../Exchange/OneSquare.lean/README.md)
+**Used by files:** [`src/New/Determinant/AuxiliaryForms/PathData.lean`](../../AuxiliaryForms/PathData.lean/README.md) · [`src/New/Determinant/Exchange/OneSquare.lean`](../../Exchange/OneSquare.lean/README.md)
 <!-- /frag:index -->

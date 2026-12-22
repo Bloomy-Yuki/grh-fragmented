@@ -40,12 +40,12 @@ content_hash: 604ed6d91111
 - [`exists_mul_firstFactorPairing_eq`](22-exists_mul_firstFactorPairing_eq.md#frag-b6b74729)
 
 **Used by:**
-- [`twistFactor_mul_inner_adjoint_glue`](52-twistFactor_mul_inner_adjoint_glue.md#frag-24ba99e7)
-- [`adjoint_glue_goodLift`](../../LiftVolumeHeight.lean/10-adjoint_glue_goodLift.md#frag-41502460) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`twistFactor_mul_firstFactorPairing`, `exists_norm_twistFactor_sq_eq`](24-exists_norm_twistFactor_sq_eq-and-4-more.md#frag-763ba3a0)
-- [`twistFactor_ne_zero`](57-twistFactor_ne_zero.md#frag-9fba7815)
-- [`twistFactor_smul_adjoint_glue_comp`](54-inner_periodLift-and-1-more.md#frag-a4377a90)
+- [`exists_norm_twistFactor_sq_eq`, `twistFactor_mul_firstFactorPairing`](24-exists_norm_twistFactor_sq_eq-and-4-more.md#frag-ca23458e)
+- [`twistFactor_mul_inner_adjoint_glue`](52-twistFactor_mul_inner_adjoint_glue.md#frag-a15b9c10)
 - [`periodLift`](53-periodLift.md#frag-d5a86e76)
+- [`twistFactor_smul_adjoint_glue_comp`](54-inner_periodLift-and-1-more.md#frag-a4377a90)
+- [`twistFactor_ne_zero`](57-twistFactor_ne_zero.md#frag-9fba7815)
+- [`adjoint_glue_goodLift`](../../LiftVolumeHeight.lean/10-adjoint_glue_goodLift.md#frag-41502460) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`inner_goodLift_comparisonOp`](../../LiftVolumeHeight.lean/11-inner_goodLift_comparisonOp.md#frag-db08f866) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`isOrthogonalToFalseLifts_comparisonOp`](../../LiftVolumeHeight.lean/12-isOrthogonalToFalseLifts_comparisonOp.md#frag-f4328a4b) · `src/New/OneLift/LiftVolumeHeight.lean`
 <!-- /frag:links -->
@@ -54,7 +54,7 @@ content_hash: 604ed6d91111
 ## 1 · `twistFactor` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe5927ce7059 noted=fe5927ce7059 -->

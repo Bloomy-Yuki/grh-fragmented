@@ -43,15 +43,15 @@ content_hash: d89e498e9e5c
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
+- [`LValueData.map_pairWeilFinite_blockDatum`](31-LValueData.map_pairWeilFinite_blockDatum.md#frag-43271b55)
 - [`LValueData.map_trivialLift`](32-LValueData.map_trivialLift.md#frag-17a8b108)
-- [`LValueData.map_pairWeilFinite_blockDatum`](31-LValueData.map_pairWeilFinite_blockDatum.md#frag-3215216d)
 <!-- /frag:links -->
 
 <a id="frag-2da6dde5"></a>
 ## 1 · `stdLineHom` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d76bd4baaf9f noted=d76bd4baaf9f -->

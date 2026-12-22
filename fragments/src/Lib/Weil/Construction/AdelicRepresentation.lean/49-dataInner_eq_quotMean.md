@@ -51,7 +51,7 @@ content_hash: 3e70ec9d0833
 ## 1 · `dataInner_eq_quotMean` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8a1b40d920b5 noted=8a1b40d920b5 -->

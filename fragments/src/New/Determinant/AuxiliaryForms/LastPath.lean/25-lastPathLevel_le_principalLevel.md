@@ -48,8 +48,8 @@ content_hash: 1fcf87d6f91d
 - [`gridModulus_one_ideal`](../PathData.lean/03-gridModulus_one_ideal.md#frag-e762e16e) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
-- [`fixedByOuterLevels_lastPathConjDelta`](../SpanningForms.lean/21-fixedByOuterLevels_lastPathConjDelta.md#frag-0f4ca6eb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`exists_lastPathPeriod_mem_smul_norm_le`](35-exists_lastPathPeriod_mem_smul_norm_le.md#frag-d4816b52)
+- [`fixedByOuterLevels_lastPathConjDelta`](../SpanningForms.lean/21-fixedByOuterLevels_lastPathConjDelta.md#frag-0f4ca6eb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-682c1479"></a>

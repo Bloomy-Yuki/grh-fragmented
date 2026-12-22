@@ -44,36 +44,36 @@ content_hash: 68b1d4187c9a
 - [`isOpen_levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/22-isOpen_levelOf.md#frag-6ef8b3dc) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 
 **Used by:**
-- [`petersson_poincare`](38-petersson_poincare.md#frag-0676a36b)
-- [`exists_integral_poincareSeries_eq_period`](../SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-0841f202) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`coe_poincareMap`](30-coe_poincareMap.md#frag-0aff0c6f)
+- [`mem_stdPrincipalLevel_iff`](15-mem_stdPrincipalLevel_iff.md#frag-9902847c)
 - [`cutBessel`](16-cutBessel.md#frag-0d25475c)
-- [`integral_classCutoff_integral_mul`](../SeriesPeriod.lean/16-integral_classCutoff_integral_mul.md#frag-1477598b) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`measurable_classWeight`](../SeriesPeriod.lean/23-measurable_classWeight.md#frag-1bf716b7) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`measurable_cutBessel`](20-measurable_cutBessel.md#frag-43220e66)
+- [`exists_levelSpace_tsum_cutBessel_eq`](28-exists_levelSpace_tsum_cutBessel_eq.md#frag-d665aca6)
+- [`poincareMap`](29-poincareMap.md#frag-bf4df300)
+- [`coe_poincareMap`](30-coe_poincareMap.md#frag-0aff0c6f)
+- [`cutBessel_eq_mul_indicator`](33-cutBessel_eq_mul_indicator.md#frag-e71824b9)
+- [`integral_mul_poincareSeries_eq_sum_classes`](34-integral_mul_poincareSeries_eq_sum_classes.md#frag-dca50807)
+- [`hasLevel_mul_right`](35-hasLevel_mul_right.md#frag-f16ae3b1)
+- [`petersson_poincare`](38-petersson_poincare.md#frag-0676a36b)
+- [`inclXFin_mem_stdPrincipalLevel_iff`](44-coe_adelicEquiv_inclX-and-5-more.md#frag-d98ad18a)
+- [`inv_classPoint_mul_mem_iff`](../SeriesPeriod.lean/10-classPoint_eq_inclXFin-and-3-more.md#frag-6ebb696f) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`exists_ratEquiv_mul_classPoint`](../SeriesPeriod.lean/13-exists_ratEquiv_mul_classPoint.md#frag-24873b59) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`integral_classCutoff_integral_mul`](../SeriesPeriod.lean/16-integral_classCutoff_integral_mul.md#frag-1477598b) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_eq_unipotent_mul_inclX`](../SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-e4dc7922) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`sourceFn_mul_of_mem_stdPrincipalLevel`](../SeriesPeriod.lean/19-sourceFn_mul_of_mem_stdPrincipalLevel.md#frag-3c741e6f) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_ratBessel_mul_mem_coset`](../SeriesPeriod.lean/20-exists_ratBessel_mul_mem_coset.md#frag-a8f77e24) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`eq_and_exists_classUnipotent_of_mem_coset`](../SeriesPeriod.lean/21-eq_and_exists_classUnipotent_of_mem_coset.md#frag-2e250408) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`classWeight`](../SeriesPeriod.lean/22-classWeight.md#frag-3418459c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`sourceFn_mul_of_mem_stdPrincipalLevel`](../SeriesPeriod.lean/19-sourceFn_mul_of_mem_stdPrincipalLevel.md#frag-3c741e6f) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`measurable_cutBessel`](20-measurable_cutBessel.md#frag-43220e66)
-- [`inv_classPoint_mul_mem_iff`](../SeriesPeriod.lean/10-classPoint_eq_inclXFin-and-3-more.md#frag-6ebb696f) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`hasLevel_mul_right`](35-hasLevel_mul_right.md#frag-94323ef3)
-- [`mem_stdPrincipalLevel_iff`](15-mem_stdPrincipalLevel_iff.md#frag-9902847c)
-- [`exists_integral_besselMeasure_eq_sum`](../SeriesPeriod.lean/25-exists_integral_besselMeasure_eq_sum.md#frag-a8a0e44d) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`exists_ratBessel_mul_mem_coset`](../SeriesPeriod.lean/20-exists_ratBessel_mul_mem_coset.md#frag-a8f77e24) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`poincareMap`](29-poincareMap.md#frag-bf4df300)
-- [`exists_levelSpace_tsum_cutBessel_eq`](28-exists_levelSpace_tsum_cutBessel_eq.md#frag-d665aca6)
-- [`inclXFin_mem_stdPrincipalLevel_iff`](44-coe_adelicEquiv_inclX-and-5-more.md#frag-d98ad18a)
-- [`integral_mul_poincareSeries_eq_sum_classes`](34-integral_mul_poincareSeries_eq_sum_classes.md#frag-dca50807)
+- [`measurable_classWeight`](../SeriesPeriod.lean/23-measurable_classWeight.md#frag-1bf716b7) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`isCutoff_sum_classWeight`](../SeriesPeriod.lean/24-isCutoff_sum_classWeight.md#frag-de8b60dd) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`exists_eq_unipotent_mul_inclX`](../SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-e4dc7922) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`cutBessel_eq_mul_indicator`](33-cutBessel_eq_mul_indicator.md#frag-e71824b9)
+- [`exists_integral_besselMeasure_eq_sum`](../SeriesPeriod.lean/25-exists_integral_besselMeasure_eq_sum.md#frag-a8a0e44d) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_integral_poincareSeries_eq_period`](../SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-0841f202) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-ee28c16d"></a>
 ## 1 · `stdPrincipalLevel` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=98f01d60860c noted=98f01d60860c -->

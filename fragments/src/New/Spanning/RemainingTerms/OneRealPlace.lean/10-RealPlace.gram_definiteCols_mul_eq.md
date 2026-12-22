@@ -49,7 +49,7 @@ content_hash: ca0294b6f484
 ## 1 · `RealPlace.gram_definiteCols_mul_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e1aa17af8c61 noted=e1aa17af8c61 -->

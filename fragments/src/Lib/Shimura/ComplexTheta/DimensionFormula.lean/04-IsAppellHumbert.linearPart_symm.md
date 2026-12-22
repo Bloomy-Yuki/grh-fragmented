@@ -46,7 +46,7 @@ content_hash: 62718dcf8c58
 ## 1 · `IsAppellHumbert.linearPart_symm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a0fab119d2e7 noted=a0fab119d2e7 -->

@@ -43,19 +43,19 @@ content_hash: 4097f1f87927
 - [`translation`](../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-0e6ec9b5) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 
 **Used by:**
-- [`Variety.exists_isThetaStructure`](../ThetaModuli/FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-00f90fb0) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift`](23-IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift.md#frag-3be81919)
-- [`IsThetaStructure.pull_eq_of_picClass_eq`](22-IsThetaStructure.pull_eq_of_picClass_eq.md#frag-52ce546d)
-- [`isThetaStructure`](../ThetaModuli/ThetaFamilyRigidity.lean/28-isThetaStructure.md#frag-884c54ab) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`IsThetaStructure.pull_eq_of_intertwines`](21-IsThetaStructure.pull_eq_of_intertwines.md#frag-990ff0a2)
+- [`IsThetaStructure.pull_eq_of_picClass_eq`](22-IsThetaStructure.pull_eq_of_picClass_eq.md#frag-52ce546d)
+- [`IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift`](23-IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift.md#frag-3be81919)
+- [`Variety.exists_isThetaStructure`](../ThetaModuli/FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-00f90fb0) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`ThetaFamily`](../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`isThetaStructure`](../ThetaModuli/ThetaFamilyRigidity.lean/28-isThetaStructure.md#frag-884c54ab) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 <!-- /frag:links -->
 
 <a id="frag-d128137f"></a>
 ## 1 · `IsThetaStructure` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e25af3721bb9 noted=e25af3721bb9 -->

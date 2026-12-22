@@ -24,7 +24,7 @@
 | 12 | [`pairingBoundConst_le`](12-pairingBoundConst_le.md) | lemma | 344–382 | — | — | ⬜ | *not described yet* |
 | 13 | [`prod_pairingBoundSq_le`](13-prod_pairingBoundSq_le.md) | lemma | 385–419 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Terms.lean](../../Unfolding/Terms.lean/README.md)
+**Uses files:** [`src/New/Spanning/Unfolding/Terms.lean`](../../Unfolding/Terms.lean/README.md)
 
-**Used by files:** [Data.lean](../Data.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/Data.lean`](../Data.lean/README.md)
 <!-- /frag:index -->

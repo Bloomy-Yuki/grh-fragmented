@@ -49,14 +49,14 @@ content_hash: 8bdf0f99fb96
 
 **Used by:**
 - [`IsCoordsWithUnit.exists_descend_of_injective`](../../../Cohomology/PointClass/NoetherNormalization.lean/28-IsCoordsWithUnit.exists_descend_of_injective.md#frag-0b7a2a28) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
-- [`LineBundle.IsProjEmbedding.compactSpace_complexPoint`](../../../Shimura/Uniformisation/LieExponential.lean/20-LineBundle.IsProjEmbedding.compactSpace_complexPoint.md#frag-17aec946) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
-- [`exists_hom_isHomogeneousCoords_of_cover`](31-exists_hom_isHomogeneousCoords_of_cover.md#frag-19e1e127)
 - [`exists_map_of_coords`](../DenseComplexPoints.lean/08-exists_map_of_coords.md#frag-30d8cc65) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
-- [`hasProjEmbedding`](../../../Shimura/ThetaModuli/UniversalFamily.lean/13-hasProjEmbedding.md#frag-4481a558) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`exists_hom_isHomogeneousCoords_of_cover`](31-exists_hom_isHomogeneousCoords_of_cover.md#frag-19e1e127)
 - [`exists_isClosedImmersion`](40-exists_isClosedImmersion.md#frag-75e0fde6)
-- [`isProjEmbedding_pi_coordBundle`](../../../Shimura/ThetaModuli/UniversalFamily.lean/14-isProjEmbedding_pi_coordBundle.md#frag-84934007) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 - [`exists_affine_chart`](41-exists_affine_chart.md#frag-e94090d7)
 - [`exists_reduced_projective_closure`](../../../Shimura/ThetaModuli/FlatClosure.lean/28-exists_reduced_projective_closure.md#frag-f4532b17) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
+- [`hasProjEmbedding`](../../../Shimura/ThetaModuli/UniversalFamily.lean/13-hasProjEmbedding.md#frag-4481a558) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`isProjEmbedding_pi_coordBundle`](../../../Shimura/ThetaModuli/UniversalFamily.lean/14-isProjEmbedding_pi_coordBundle.md#frag-84934007) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`LineBundle.IsProjEmbedding.compactSpace_complexPoint`](../../../Shimura/Uniformisation/LieExponential.lean/20-LineBundle.IsProjEmbedding.compactSpace_complexPoint.md#frag-17aec946) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 <!-- /frag:links -->
 
 <a id="frag-0ccbd42c"></a>

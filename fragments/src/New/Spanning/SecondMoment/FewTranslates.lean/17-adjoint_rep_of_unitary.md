@@ -38,15 +38,15 @@ content_hash: a1d27da4f0fd
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`HasAmplitudeBlocks.adjoint_comp_rep_mul_left`](../../Unfolding/Moments.lean/17-HasAmplitudeBlocks.adjoint_comp_rep_mul_left.md#frag-8e4089e4) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`inner_hilbertSchmidtVector_translate`](18-inner_hilbertSchmidtVector_translate.md#frag-da3dede1)
+- [`HasAmplitudeBlocks.adjoint_comp_rep_mul_left`](../../Unfolding/Moments.lean/17-HasAmplitudeBlocks.adjoint_comp_rep_mul_left.md#frag-8e4089e4) · `src/New/Spanning/Unfolding/Moments.lean`
 <!-- /frag:links -->
 
 <a id="frag-5eff1570"></a>
 ## 1 · `adjoint_rep_of_unitary` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd726766742c noted=fd726766742c -->

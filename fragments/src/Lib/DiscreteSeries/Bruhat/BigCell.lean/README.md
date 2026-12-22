@@ -27,7 +27,7 @@
 | 15 | [`big_cell_unique`](15-big_cell_unique.md) | theorem | 394–404 | — | — | ⬜ | *not described yet* |
 | 16 | [`big_cell_factors_mem_intGL`](16-big_cell_factors_mem_intGL.md) | theorem | 407–431 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FloorMeasures.lean](../FloorMeasures.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`](../FloorMeasures.lean/README.md)
 
-**Used by files:** [Link.lean](../../../../New/Spanning/Unfolding/Link.lean/README.md)
+**Used by files:** [`src/New/Spanning/Unfolding/Link.lean`](../../../../New/Spanning/Unfolding/Link.lean/README.md)
 <!-- /frag:index -->

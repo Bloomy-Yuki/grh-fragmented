@@ -45,10 +45,10 @@ content_hash: 50cdbe5450bb
 - [`E_ne_zero'`](11-E_ne_zero-and-1-more.md#frag-8a3313d6)
 
 **Used by:**
-- [`IsPeriodMatrix.exists_frame`](../PeriodMatrixFrame.lean/16-IsPeriodMatrix.exists_frame.md#frag-19e038cb) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
-- [`exists_frobenius_preimage`](20-exists_frobenius_preimage.md#frag-37cdfd4a)
 - [`exists_pow_mul_mem_amaxImage`](19-exists_pow_mul_mem_amaxImage.md#frag-3cc7de45)
+- [`exists_frobenius_preimage`](20-exists_frobenius_preimage.md#frag-37cdfd4a)
 - [`exists_spanning_matrix`](22-exists_spanning_matrix.md#frag-5ef36447)
+- [`IsPeriodMatrix.exists_frame`](../PeriodMatrixFrame.lean/16-IsPeriodMatrix.exists_frame.md#frag-19e038cb) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
 - [`exists_basis`](26-exists_basis.md#frag-e0b8e96f)
 <!-- /frag:links -->
 

@@ -46,8 +46,8 @@ content_hash: 5c96ee8bb281
 - [`mem_floorGroup`](13-mem_floorGroup.md#frag-065e3ac3)
 
 **Used by:**
-- [`weylElem_zero`](32-weylElem_zero.md#frag-3473714b)
 - [`commute_weylOn`](31-commute_weylOn.md#frag-a2d08f97)
+- [`weylElem_zero`](32-weylElem_zero.md#frag-3473714b)
 - [`cellChart_mem_floorGroup`](../ComplexPlace.lean/09-cellChart_top_of_one_le-and-6-more.md#frag-1ad44ebe) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`PlaceData.invDepthWeight_weylElem_of_isNear_succ`](../../../../New/Spanning/Frames/Gains.lean/17-PlaceData.invDepthWeight_weylElem_of_isNear_succ.md#frag-41e9c79c) · `src/New/Spanning/Frames/Gains.lean`
 <!-- /frag:links -->

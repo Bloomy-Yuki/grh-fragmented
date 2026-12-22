@@ -44,7 +44,7 @@ content_hash: 9eefcd9c4526
 ## 1 · `_root_.PeriodPair.weierstrassPMulSq` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=622564bccf85 noted=622564bccf85 -->

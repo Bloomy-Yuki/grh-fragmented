@@ -35,16 +35,15 @@ content_hash: 990f4ede8751
 <!-- frag:links -->
 **Source:** [`src/New/OneLift/ComparisonOperator/DeterminantProducts.lean` L2–36](../../../../../../src/New/OneLift/ComparisonOperator/DeterminantProducts.lean#L2-L36) · **File overview:** [DeterminantProducts.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/OneLift/ComparisonOperator/ExchangeData.lean`](../ExchangeData.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-0b39df55"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=09c2fba0b33a noted=09c2fba0b33a -->
@@ -55,10 +54,7 @@ import New.OneLift.ComparisonOperator.ExchangeData
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-193d3819"></a>

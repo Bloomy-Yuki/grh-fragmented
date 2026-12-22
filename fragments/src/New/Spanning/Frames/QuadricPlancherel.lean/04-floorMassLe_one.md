@@ -51,7 +51,7 @@ content_hash: 2c83264e111d
 ## 1 · `floorMassLe_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7f7fccca56f9 noted=7f7fccca56f9 -->

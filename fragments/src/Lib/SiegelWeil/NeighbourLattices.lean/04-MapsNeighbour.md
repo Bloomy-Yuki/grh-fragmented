@@ -43,18 +43,18 @@ content_hash: 37a0367e64bb
 
 **Used by:**
 - [`IsNeighbourVector.exists_mapsNeighbour`](23-IsNeighbourVector.exists_mapsNeighbour.md#frag-2c7106f6)
-- [`exists_family_mapsNeighbour`](27-exists_family_mapsNeighbour.md#frag-5b5d35d0)
-- [`MapsNeighbour.of_polarResidue_eq`](26-MapsNeighbour.of_polarResidue_eq.md#frag-643e3b6b)
-- [`exists_steps_q_mul_norm_finMultiplier_le`](../UnramifiedSeries/VacuumCoefficients.lean/37-exists_steps_q_mul_norm_finMultiplier_le.md#frag-7deea2dd) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
-- [`q_mul_norm_finMultiplier_mul_sq_le`](29-q_mul_norm_finMultiplier_mul_sq_le.md#frag-b953e2fa)
 - [`MapsNeighbour.of_smul`](24-MapsNeighbour.of_smul.md#frag-b961a9da)
+- [`MapsNeighbour.of_polarResidue_eq`](26-MapsNeighbour.of_polarResidue_eq.md#frag-643e3b6b)
+- [`exists_family_mapsNeighbour`](27-exists_family_mapsNeighbour.md#frag-5b5d35d0)
+- [`q_mul_norm_finMultiplier_mul_sq_le`](29-q_mul_norm_finMultiplier_mul_sq_le.md#frag-b953e2fa)
+- [`exists_steps_q_mul_norm_finMultiplier_le`](../UnramifiedSeries/VacuumCoefficients.lean/37-exists_steps_q_mul_norm_finMultiplier_le.md#frag-7deea2dd) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-3d48d2b6"></a>
 ## 1 · `MapsNeighbour` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ac425f4021fd noted=ac425f4021fd -->

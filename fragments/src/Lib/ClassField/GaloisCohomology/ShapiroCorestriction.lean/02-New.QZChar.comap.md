@@ -40,32 +40,32 @@ content_hash: c728c58d9f01
 - [`pairMapZ1`](../ContinuousCocycles.lean/07-H2-and-1-more.md#frag-b5026363) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
-- [`resH2_cyclicClass_eq_zero_of_nsmul_eq`](15-resH2_cyclicClass_eq_zero_of_nsmul_eq.md#frag-1b7f0466)
-- [`QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one`](../../Global/ExistenceTheorem.lean/32-QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one.md#frag-2bbedee1) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`exists_mul_mem_ker_symmetrise_inf_ker`](../../../GaloisRep/Main/QuadraticStep.lean/15-exists_mul_mem_ker_symmetrise_inf_ker.md#frag-311e9c18) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
-- [`abelianLift_artinAt_principal`](../../Local/ArtinMap.lean/27-abelianLift_artinAt_principal.md#frag-31792331) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`symmetrise_apply_eq_zero_iff`](../../../GaloisRep/Main/QuadraticStep.lean/14-symmetrise_apply_eq_zero_iff.md#frag-51442c5c) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
-- [`pairMapH2_classOfInvariant_of_ordRat_eq`](../../Local/InvariantMap.lean/07-pairMapH2_classOfInvariant_of_ordRat_eq.md#frag-51eccb9b) · `src/Lib/ClassField/Local/InvariantMap.lean`
-- [`artin_reciprocity_cyclotomic`](../../Global/ArtinReciprocity.lean/05-artin_reciprocity_cyclotomic.md#frag-5a5079a4) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
-- [`range_abelianLift_comp_artinAt`](../../Global/ArtinMap.lean/05-range_abelianLift_comp_artinAt.md#frag-5dc1fb16) · `src/Lib/ClassField/Global/ArtinMap.lean`
-- [`New.QZChar.comap_apply`, `New.QZChar.comap_val_apply`](03-New.QZChar.comap_val_apply-and-1-more.md#frag-61b68988)
-- [`exists_localNorm_of_abelianLift_artinAt`](../../Global/AlbertBrauerHasseNoether.lean/21-exists_localNorm_of_abelianLift_artinAt.md#frag-65d3b8f7) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`artinMap_map_adeleNorm`](../../Global/ArtinMap.lean/13-artinMap_map_adeleNorm.md#frag-7b8793e4) · `src/Lib/ClassField/Global/ArtinMap.lean`
-- [`QZChar.symmetrise`](../../Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada) · `src/Lib/ClassField/Grunwald.lean`
-- [`card_mul_card_le_of_le_pairingAnnihilator`](../../LocalDuality/DualityInequality.lean/06-card_mul_card_le_of_le_pairingAnnihilator.md#frag-ad1bed37) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`localArtin_localNorm_eq_of_isCompletionEmb`](../../Local/ArtinMap.lean/17-localArtin_localNorm_eq_of_isCompletionEmb.md#frag-b1f43c6f) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`exists_isProGalois_ker_of_isCyclic`](../../Global/NormTheorems.lean/04-exists_isProGalois_ker_of_isCyclic.md#frag-b3c9a764) · `src/Lib/ClassField/Global/NormTheorems.lean`
-- [`resH2_ker_cyclicClass_eq_zero`](../../Global/ArtinReciprocity.lean/11-resH2_ker_cyclicClass_eq_zero.md#frag-b7a57dd3) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
-- [`abelianLift_artinAt`](../../Local/ArtinMap.lean/26-abelianLift_artinAt.md#frag-b91f9391) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`cyclicClass_corestrictH0`](13-cyclicClass_corestrictH0.md#frag-df7b2da0)
 - [`QZChar.cyclicClass_spec`](../KummerCyclicClasses.lean/24-QZChar.cyclicClass_spec.md#frag-f2859456) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`New.QZChar.comap_val_apply`, `New.QZChar.comap_apply`](03-New.QZChar.comap_val_apply-and-1-more.md#frag-72cb806d)
+- [`cyclicClass_corestrictH0`](13-cyclicClass_corestrictH0.md#frag-df7b2da0)
+- [`resH2_cyclicClass_eq_zero_of_nsmul_eq`](15-resH2_cyclicClass_eq_zero_of_nsmul_eq.md#frag-1b7f0466)
+- [`exists_localNorm_of_abelianLift_artinAt`](../../Global/AlbertBrauerHasseNoether.lean/21-exists_localNorm_of_abelianLift_artinAt.md#frag-65d3b8f7) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`range_abelianLift_comp_artinAt`](../../Global/ArtinMap.lean/05-range_abelianLift_comp_artinAt.md#frag-5dc1fb16) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`artinMap_map_adeleNorm`](../../Global/ArtinMap.lean/13-artinMap_map_adeleNorm.md#frag-7b8793e4) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`artin_reciprocity_cyclotomic`](../../Global/ArtinReciprocity.lean/05-artin_reciprocity_cyclotomic.md#frag-5a5079a4) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`resH2_ker_cyclicClass_eq_zero`](../../Global/ArtinReciprocity.lean/11-resH2_ker_cyclicClass_eq_zero.md#frag-b7a57dd3) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one`](../../Global/ExistenceTheorem.lean/32-QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one.md#frag-2bbedee1) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`exists_isProGalois_ker_of_isCyclic`](../../Global/NormTheorems.lean/04-exists_isProGalois_ker_of_isCyclic.md#frag-b3c9a764) · `src/Lib/ClassField/Global/NormTheorems.lean`
+- [`QZChar.symmetrise`](../../Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada) · `src/Lib/ClassField/Grunwald.lean`
+- [`localArtin_localNorm_eq_of_isCompletionEmb`](../../Local/ArtinMap.lean/17-localArtin_localNorm_eq_of_isCompletionEmb.md#frag-b1f43c6f) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`abelianLift_artinAt`](../../Local/ArtinMap.lean/26-abelianLift_artinAt.md#frag-b91f9391) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`abelianLift_artinAt_principal`](../../Local/ArtinMap.lean/27-abelianLift_artinAt_principal.md#frag-31792331) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`pairMapH2_classOfInvariant_of_ordRat_eq`](../../Local/InvariantMap.lean/07-pairMapH2_classOfInvariant_of_ordRat_eq.md#frag-51eccb9b) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`card_mul_card_le_of_le_pairingAnnihilator`](../../LocalDuality/DualityInequality.lean/06-card_mul_card_le_of_le_pairingAnnihilator.md#frag-ad1bed37) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`symmetrise_apply_eq_zero_iff`](../../../GaloisRep/Main/QuadraticStep.lean/14-symmetrise_apply_eq_zero_iff.md#frag-51442c5c) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
+- [`exists_mul_mem_ker_symmetrise_inf_ker`](../../../GaloisRep/Main/QuadraticStep.lean/15-exists_mul_mem_ker_symmetrise_inf_ker.md#frag-311e9c18) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 <!-- /frag:links -->
 
 <a id="frag-3afa2435"></a>
 ## 1 · `New.QZChar.comap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0b082d768966 noted=0b082d768966 -->

@@ -39,37 +39,37 @@ content_hash: 933b9d54a85b
 - [`θ`, `translatedYThetaCube`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
-- [`rescale_translatedY_mem_integralSeriesRing`](../../Integrality/IsogenyIntegrality.lean/04-rescale_translatedY_mem_integralSeriesRing.md#frag-077a44f1) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
-- [`monomialDeg_sub_sub`](../../Integrality/IntegralSections.lean/07-exists_eq_theta_pow_mul_eval_of_even-and-2-more.md#frag-155a7132) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`taylorAtZero_monomialSection`](../../ConjugateCurve.lean/04-taylorAtZero_monomialSection.md#frag-161b0f0e) · `src/Lib/CM/ConjugateCurve.lean`
 - [`exists_conj_isogeny_sections`](../../ConjugateCurve.lean/09-exists_conj_isogeny_sections.md#frag-2b7a6d41) · `src/Lib/CM/ConjugateCurve.lean`
-- [`hasIntegralValues_monomialSection`](../../Integrality/TorsionValues.lean/31-hasIntegralValues_monomialSection.md#frag-36c08d30) · `src/Lib/CM/Integrality/TorsionValues.lean`
-- [`exists_isResolutionProduct_of_isTightFrame`](../../../../New/Derivatives/Vacuum/TightFrames.lean/39-exists_isResolutionProduct_of_isTightFrame.md#frag-5aab8b7c) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`mk_mem_spanningExponents`](46-mk_mem_spanningExponents.md#frag-7d1644ab)
-- [`spanningExponents`](45-spanningExponents.md#frag-7d3e384c)
-- [`monomialSection_mem`](39-monomialSection_mem.md#frag-80287632)
-- [`theta_pow_mul_eval_eq_sum_range`](../../Integrality/IntegralSections.lean/09-theta_pow_mul_eval_eq_sum_range.md#frag-95733d08) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`monomialSection_eq`](38-monomialSection_eq.md#frag-b479b566)
-- [`exists_taylorVia_eq_theta_pow_mul_of_mem_span`](../../Integrality/IntegralSections.lean/28-exists_taylorVia_eq_theta_pow_mul_of_mem_span.md#frag-c5349032) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`sections_le_span_monomialSection`](48-sections_le_span_monomialSection.md#frag-c994e679)
 - [`exists_rescale_sigma_sq_eq`](../../FormalGroup/InseparableDegree.lean/17-exists_rescale_sigma_sq_eq.md#frag-d7893eb6) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
 - [`exists_eq_theta_pow_mul_eval`](../../Integrality/IntegralSections.lean/04-exists_eq_theta_pow_mul_eval.md#frag-d8161319) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`monomialDeg_sub_sub`](../../Integrality/IntegralSections.lean/07-exists_eq_theta_pow_mul_eval_of_even-and-2-more.md#frag-155a7132) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`theta_pow_mul_eval_eq_sum_range`](../../Integrality/IntegralSections.lean/09-theta_pow_mul_eval_eq_sum_range.md#frag-95733d08) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`exists_taylorVia_eq_theta_pow_mul_of_mem_span`](../../Integrality/IntegralSections.lean/28-exists_taylorVia_eq_theta_pow_mul_of_mem_span.md#frag-c5349032) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`rescale_translatedY_mem_integralSeriesRing`](../../Integrality/IsogenyIntegrality.lean/04-rescale_translatedY_mem_integralSeriesRing.md#frag-077a44f1) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
+- [`hasIntegralValues_monomialSection`](../../Integrality/TorsionValues.lean/31-hasIntegralValues_monomialSection.md#frag-36c08d30) · `src/Lib/CM/Integrality/TorsionValues.lean`
+- [`monomialSection_eq`](38-monomialSection_eq.md#frag-b479b566)
+- [`monomialSection_mem`](39-monomialSection_mem.md#frag-80287632)
+- [`spanningExponents`](45-spanningExponents.md#frag-7d3e384c)
+- [`mk_mem_spanningExponents`](46-mk_mem_spanningExponents.md#frag-7d1644ab)
+- [`sections_le_span_monomialSection`](48-sections_le_span_monomialSection.md#frag-c994e679)
 - [`taylorAtZero_monomialSection_eq`](50-constantCoeff_taylorVia-and-3-more.md#frag-e4e73e69)
 - [`IsResolutionProduct.norm_iota_apply_le_one`](../../../../New/Derivatives/Vacuum/TightFrames.lean/36-IsResolutionProduct.norm_iota_apply_le_one.md#frag-e772b426) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`exists_isThetaProduct`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/09-exists_isThetaProduct.md#frag-4a38a739) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`rescale_thetaQuotient_of_conj_isogeny`](../../ConjugateCurve.lean/18-rescale_thetaQuotient_of_conj_isogeny.md#frag-4bf3f49b) · `src/Lib/CM/ConjugateCurve.lean`
+- [`exists_isResolutionProduct_of_isTightFrame`](../../../../New/Derivatives/Vacuum/TightFrames.lean/39-exists_isResolutionProduct_of_isTightFrame.md#frag-5aab8b7c) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`exists_conjugate_section`](../../ConjugateCurve.lean/08-exists_conjugate_section.md#frag-4d73a71b) · `src/Lib/CM/ConjugateCurve.lean`
-- [`differentiable_monomialSection`](37-differentiable_monomialSection.md#frag-530a9af0)
-- [`exists_isVacuumExpansion`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/18-exists_isVacuumExpansion.md#frag-770edfdc) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
-- [`exists_mem_span_monomialSection_eq_theta_pow_mul_eval`](../../Integrality/IntegralSections.lean/10-exists_mem_span_monomialSection_eq_theta_pow_mul_eval.md#frag-8a8930c2) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`exists_polynomial_of_even`](../../Integrality/IntegralSections.lean/27-exists_polynomial_of_even.md#frag-8dae607a) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`monomialSection_neg_t_ne_zero`](44-monomialSection_neg_t_ne_zero.md#frag-b33daa69)
+- [`rescale_thetaQuotient_of_conj_isogeny`](../../ConjugateCurve.lean/18-rescale_thetaQuotient_of_conj_isogeny.md#frag-4bf3f49b) · `src/Lib/CM/ConjugateCurve.lean`
+- [`taylorAtZero_monomialSection_eq_taylorVia`, `taylorAtZero_theta_eq_taylorVia`](../../ConjugateCurve.lean/21-taylorAtZero_monomialSection_eq_taylorVia-and-2-more.md#frag-db9d2859) · `src/Lib/CM/ConjugateCurve.lean`
 - [`exists_taylorVia_twistedTranslate_theta`](../../ConjugateCurve.lean/30-exists_taylorVia_twistedTranslate_theta.md#frag-bc80295e) · `src/Lib/CM/ConjugateCurve.lean`
-- [`taylorAtZero_theta_eq_taylorVia`, `taylorAtZero_monomialSection_eq_taylorVia`](../../ConjugateCurve.lean/21-taylorAtZero_monomialSection_eq_taylorVia-and-2-more.md#frag-bdb95493) · `src/Lib/CM/ConjugateCurve.lean`
-- [`IsIntegralEvenExpansion`](../../Integrality/IntegralSections.lean/26-IsIntegralEvenExpansion.md#frag-db3fc2d4) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`theta_pow_mul_eval_eq_sum`](../../Integrality/IntegralSections.lean/08-theta_pow_mul_eval_eq_sum.md#frag-de01ebc9) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`mul_theta_mem_span_monomialSection`](47-mul_theta_mem_span_monomialSection.md#frag-df3bacd6)
+- [`exists_mem_span_monomialSection_eq_theta_pow_mul_eval`](../../Integrality/IntegralSections.lean/10-exists_mem_span_monomialSection_eq_theta_pow_mul_eval.md#frag-8a8930c2) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`mem_span_monomialSection`](../../Integrality/IntegralSections.lean/25-mem_span_monomialSection.md#frag-f9ab11d6) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`IsIntegralEvenExpansion`](../../Integrality/IntegralSections.lean/26-IsIntegralEvenExpansion.md#frag-db3fc2d4) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`exists_polynomial_of_even`](../../Integrality/IntegralSections.lean/27-exists_polynomial_of_even.md#frag-8dae607a) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`differentiable_monomialSection`](37-differentiable_monomialSection.md#frag-530a9af0)
+- [`monomialSection_neg_t_ne_zero`](44-monomialSection_neg_t_ne_zero.md#frag-b33daa69)
+- [`mul_theta_mem_span_monomialSection`](47-mul_theta_mem_span_monomialSection.md#frag-df3bacd6)
+- [`exists_isThetaProduct`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/09-exists_isThetaProduct.md#frag-4a38a739) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`exists_isVacuumExpansion`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/18-exists_isVacuumExpansion.md#frag-770edfdc) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 <!-- /frag:links -->
 
 <a id="frag-a6c6cec3"></a>

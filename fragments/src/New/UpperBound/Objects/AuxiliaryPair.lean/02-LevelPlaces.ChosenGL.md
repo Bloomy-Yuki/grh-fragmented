@@ -39,17 +39,17 @@ content_hash: fa8c4443b840
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`firstBlockHom_conj_mem_descentResidueLevel`](08-firstBlockHom_conj_mem_descentResidueLevel.md#frag-1161388d)
-- [`firstBlockHom_apply_inr`, `firstBlockHom_apply_inl`](04-firstBlockHom_apply_inl-and-1-more.md#frag-4002677a)
-- [`firstBlockHom_conj_apply_inr`](07-firstBlockHom_conj_apply_inr.md#frag-c6c9db2f)
 - [`firstBlockHom`](03-firstBlockHom.md#frag-d7a131f9)
+- [`firstBlockHom_apply_inl`, `firstBlockHom_apply_inr`](04-firstBlockHom_apply_inl-and-1-more.md#frag-5e7af090)
+- [`firstBlockHom_conj_apply_inr`](07-firstBlockHom_conj_apply_inr.md#frag-c6c9db2f)
+- [`firstBlockHom_conj_mem_descentResidueLevel`](08-firstBlockHom_conj_mem_descentResidueLevel.md#frag-1161388d)
 <!-- /frag:links -->
 
 <a id="frag-51464399"></a>
 ## 1 · `LevelPlaces.ChosenGL` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d906ea58e396 noted=d906ea58e396 -->

@@ -48,21 +48,21 @@ content_hash: b18f0ef30511
 - [`isPerfectTorsionFree_tilt`](../../Descent/TestCovers.lean/08-isPerfectTorsionFree_tilt.md#frag-817f6dde) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 
 **Used by:**
-- [`toCrysPoints`](31-toCrysPoints.md#frag-033f9d65)
 - [`testToPdReduction`](08-testToPdReduction.md#frag-1ea87536)
-- [`span_range_crysComparison_pull_eq_top`](35-span_range_crysComparison_pull_eq_top.md#frag-28192f31)
-- [`compatibleRootsAreLines_padicTest`](24-compatibleRootsAreLines_padicTest.md#frag-3d49b62d)
+- [`HasCrysComparison`](10-HasCrysComparison.md#frag-e438270e)
 - [`hasCrysComparison_of_witt`](12-hasCrysComparison_of_witt.md#frag-44898fd2)
 - [`hasCrysComparison_of_etale`](14-hasCrysComparison_of_etale.md#frag-756597e3)
+- [`compatibleRootsAreLines_padicTest`](24-compatibleRootsAreLines_padicTest.md#frag-3d49b62d)
+- [`toCrysPoints`](31-toCrysPoints.md#frag-033f9d65)
+- [`span_range_crysComparison_pull_eq_top`](35-span_range_crysComparison_pull_eq_top.md#frag-f7600505)
 - [`sum_linearFrob_apply_eq_zero`](../../CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-c3fbc3cf) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`HasCrysComparison`](10-HasCrysComparison.md#frag-e438270e)
 <!-- /frag:links -->
 
 <a id="frag-4d52c2d1"></a>
 ## 1 · `crysThickening` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a8d68ada18d7 noted=a8d68ada18d7 -->

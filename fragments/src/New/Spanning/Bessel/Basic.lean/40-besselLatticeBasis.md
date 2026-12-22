@@ -44,34 +44,34 @@ content_hash: 5b3776804dee
 - [`fromBlocks_scaleAt_mul_eq_one`](38-fromBlocks_scaleAt_mul_eq_one.md#frag-f1d9b016)
 
 **Used by:**
-- [`frameGram_translateByClassReps`](../../Unfolding/Terms.lean/27-frameGram_translateByClassReps.md#frag-06eb490b) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`code`](../../Unfolding/BesselLevelStructure.lean/01-imports.md#frag-0a5ba3e3) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`latticeBasis`, `toLatticeBasis`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-0b46cfef) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`simpleRootSum_adelicToFin`](../../Unfolding/BesselLevelStructure.lean/11-simpleRootSum_adelicToFin.md#frag-193886fa) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`inclHFin_mem_besselH`](../../Unfolding/BesselLevelStructure.lean/06-inclHFin_mem_besselH.md#frag-1b918c8c) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`translateByClassReps_weylElem_mul`](../../MainTerm/GlobalToLocal.lean/05-translateByClassReps_weylElem_mul.md#frag-1d860d60) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`filling_fits`](../../Unfolding/FillingAdmissible.lean/02-filling_fits.md#frag-2ab1c3ad) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`exists_classBasis_eq_fromBlocks`](../../Unfolding/CutoffIntegral.lean/06-exists_classBasis_eq_fromBlocks.md#frag-2c02df44) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
-- [`gram_besselLatticeBasis`](42-gram_besselLatticeBasis.md#frag-343e93e1)
-- [`vectorOfLastEntry_evalPlaces`](../../MainTerm/GlobalToLocal.lean/17-vectorOfLastEntry_evalPlaces.md#frag-35470dd8) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`hasCompactSupport_testFunction`](../../MainTerm/SiegelTopBound.lean/13-hasCompactSupport_testFunction.md#frag-360590f1) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`termsOver.isIntegral_inl_besselFrame`](../../Unfolding/Packing.lean/11-termsOver.isIntegral_inl_besselFrame.md#frag-5faa81a6) · `src/New/Spanning/Unfolding/Packing.lean`
-- [`orbitPoint_top_translateByClassReps_inv`](../../MainTerm/GlobalToLocal.lean/03-orbitPoint_top_translateByClassReps_inv.md#frag-685ec089) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`IsFillingData.testFunction_mulVec`](../../MainTerm/SiegelTopBound.lean/14-IsFillingData.testFunction_mulVec.md#frag-734f1e39) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`gram_besselLatticeBasis`](42-gram_besselLatticeBasis.md#frag-39292cb7)
 - [`vectorOfLastEntry_eq_mulVec`](../../Frames/FiberMeasures.lean/10-vectorOfLastEntry_eq_mulVec.md#frag-93cc6af4) · `src/New/Spanning/Frames/FiberMeasures.lean`
 - [`vectorOfLastEntry`](../../Frames/StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`form_vectorOfLastEntry`](../../Frames/StandardLevel.lean/03-form_vectorOfLastEntry.md#frag-b0119ccd) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`frameImage_translateByClassReps`](../../Unfolding/Terms.lean/26-frameImage_translateByClassReps.md#frag-b9d468df) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`translateByClassReps_mem_floorGroup`](../../MainTerm/GlobalToLocal.lean/02-translateByClassReps_inv_mul_mul-and-1-more.md#frag-ed125548) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`inclHFin_sub_one_eq`](../../Unfolding/Climbing.lean/21-inclHFin_sub_one_eq.md#frag-fecd70bd) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`orbitPoint_top_translateByClassReps_inv`](../../MainTerm/GlobalToLocal.lean/03-orbitPoint_top_translateByClassReps_inv.md#frag-685ec089) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`translateByClassReps_weylElem_mul`](../../MainTerm/GlobalToLocal.lean/05-translateByClassReps_weylElem_mul.md#frag-1d860d60) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`vectorOfLastEntry_evalPlaces`](../../MainTerm/GlobalToLocal.lean/17-vectorOfLastEntry_evalPlaces.md#frag-35470dd8) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`hasCompactSupport_testFunction`](../../MainTerm/SiegelTopBound.lean/13-hasCompactSupport_testFunction.md#frag-360590f1) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`IsFillingData.testFunction_mulVec`](../../MainTerm/SiegelTopBound.lean/14-IsFillingData.testFunction_mulVec.md#frag-734f1e39) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`classCoord_eq_fromBlocks`](../../RemainingTerms/BorderedDeterminant.lean/07-classCoord_eq_fromBlocks.md#frag-ff874342) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [commands](../../Unfolding/BesselLevelStructure.lean/01-imports.md#frag-0a5ba3e3) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`inclHFin_mem_besselH`](../../Unfolding/BesselLevelStructure.lean/06-inclHFin_mem_besselH.md#frag-1b918c8c) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`simpleRootSum_adelicToFin`](../../Unfolding/BesselLevelStructure.lean/11-simpleRootSum_adelicToFin.md#frag-193886fa) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`inclHFin_sub_one_eq`](../../Unfolding/Climbing.lean/21-inclHFin_sub_one_eq.md#frag-fecd70bd) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`exists_classBasis_eq_fromBlocks`](../../Unfolding/CutoffIntegral.lean/06-exists_classBasis_eq_fromBlocks.md#frag-2c02df44) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`filling_fits`](../../Unfolding/FillingAdmissible.lean/02-filling_fits.md#frag-2ab1c3ad) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`termsOver.isIntegral_inl_besselFrame`](../../Unfolding/Packing.lean/11-termsOver.isIntegral_inl_besselFrame.md#frag-5faa81a6) · `src/New/Spanning/Unfolding/Packing.lean`
+- [`latticeBasis`, `toLatticeBasis`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-0b46cfef) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`frameImage_translateByClassReps`](../../Unfolding/Terms.lean/26-frameImage_translateByClassReps.md#frag-b9d468df) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`frameGram_translateByClassReps`](../../Unfolding/Terms.lean/27-frameGram_translateByClassReps.md#frag-06eb490b) · `src/New/Spanning/Unfolding/Terms.lean`
 <!-- /frag:links -->
 
 <a id="frag-d8ed00e5"></a>
 ## 1 · `besselLatticeBasis` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3c2ffe3f32db noted=3c2ffe3f32db -->

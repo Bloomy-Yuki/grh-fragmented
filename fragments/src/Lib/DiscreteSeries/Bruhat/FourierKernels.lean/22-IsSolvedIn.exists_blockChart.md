@@ -44,8 +44,8 @@ content_hash: f954574e9d04
 - [`measurePreserving_sumElim`](../../../General/Measure/QuadricDisintegration.lean/08-measurePreserving_sumElim-and-1-more.md#frag-482c066f) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 
 **Used by:**
-- [`IsSolvedIn.fourierSqNormLe`](24-IsSolvedIn.fourierSqNormLe.md#frag-b35f0533)
 - [`IsSolvedIn.setLIntegral_le`](23-IsSolvedIn.setLIntegral_le.md#frag-ef75236e)
+- [`IsSolvedIn.fourierSqNormLe`](24-IsSolvedIn.fourierSqNormLe.md#frag-b35f0533)
 <!-- /frag:links -->
 
 <a id="frag-2a27df81"></a>

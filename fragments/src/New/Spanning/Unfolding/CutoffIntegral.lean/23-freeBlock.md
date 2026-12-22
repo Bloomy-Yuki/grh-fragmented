@@ -47,17 +47,17 @@ content_hash: 70fa67e974ef
 - [`det_toSquareBlockProp_isFreeEntry`](08-det_toSquareBlockProp_isFreeEntry.md#frag-8dc11a94)
 
 **Used by:**
+- [`freeBlock_mulVec`, `genIndex_det_freeBlock`](24-freeBlock_mulVec-and-1-more.md#frag-bec0a1c7)
+- [`freeLattice`](26-freeLattice.md#frag-4e8207fe)
 - [`exists_fundamental_domain_freeLattice`](27-exists_fundamental_domain_freeLattice.md#frag-160fd94c)
 - [`rowCoords_fst_mem_freeLattice`](28-rowCoords_fst_mem_freeLattice.md#frag-2eb8c35e)
-- [`freeLattice`](26-freeLattice.md#frag-4e8207fe)
-- [`genIndex_det_freeBlock`, `freeBlock_mulVec`](24-freeBlock_mulVec-and-1-more.md#frag-822bd4cd)
 <!-- /frag:links -->
 
 <a id="frag-f5705241"></a>
 ## 1 · `freeBlock` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9495eb568d71 noted=9495eb568d71 -->

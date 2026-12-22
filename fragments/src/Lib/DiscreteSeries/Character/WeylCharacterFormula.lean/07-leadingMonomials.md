@@ -38,10 +38,10 @@ content_hash: 4ce3e0989acc
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`single_sub_single_mem_leadingMonomials`](09-single_sub_single_mem_leadingMonomials.md#frag-6c0a78f0)
-- [`mem_leadingMonomials_iff`](08-mem_leadingMonomials_iff.md#frag-7884952d)
-- [`coeff_top_of_isConeSeriesMultiple`](../FormalDegree.lean/05-coeff_top_of_isConeSeriesMultiple.md#frag-94f38a42) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
 - [`lowerCount_dotProduct_lt_of_coeff_ne_zero`](../FormalDegree.lean/04-lowerCount_dotProduct_lt_of_coeff_ne_zero.md#frag-bacdb850) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`coeff_top_of_isConeSeriesMultiple`](../FormalDegree.lean/05-coeff_top_of_isConeSeriesMultiple.md#frag-94f38a42) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`mem_leadingMonomials_iff`](08-mem_leadingMonomials_iff.md#frag-7884952d)
+- [`single_sub_single_mem_leadingMonomials`](09-single_sub_single_mem_leadingMonomials.md#frag-6c0a78f0)
 - [`rootProd_mem_leadingMonomials`](12-rootProd_mem_leadingMonomials.md#frag-d637fb12)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 4ce3e0989acc
 ## 1 · `leadingMonomials` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f5acbe8dfe5a noted=f5acbe8dfe5a -->

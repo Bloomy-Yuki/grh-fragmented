@@ -39,15 +39,15 @@ content_hash: 3ca654360005
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_traceIdeal_multiplier_eq_sum_det`](09-exists_traceIdeal_multiplier_eq_sum_det.md#frag-7947bde0)
 - [`C_det_linearCombination_mem`](07-C_det_linearCombination_mem.md#frag-7d2736ac)
+- [`exists_traceIdeal_multiplier_eq_sum_det`](09-exists_traceIdeal_multiplier_eq_sum_det.md#frag-7947bde0)
 <!-- /frag:links -->
 
 <a id="frag-e60b183c"></a>
 ## 1 · `exists_ringHom_comp_eq_algebraMap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=daf318bd486a noted=daf318bd486a -->

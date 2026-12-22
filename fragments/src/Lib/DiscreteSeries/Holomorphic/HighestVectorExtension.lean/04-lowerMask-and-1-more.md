@@ -40,29 +40,29 @@ content_hash: 4aa7fd550d84
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`eventually_exists_isCircleFactorization`](27-eventually_exists_isCircleFactorization.md#frag-08100cdb)
+- [`exists_chart_exp_lowerLiePart_mul_borel`](../../FlenstedJensen/FlagDensities.lean/10-exists_chart_exp_lowerLiePart_mul_borel.md#frag-f6116091) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
 - [`lowerLiePart_mem_unitaryLie`](05-lowerLiePart_mem_unitaryLie.md#frag-09132cc2)
-- [`crossTraceSum_coordProj_eq`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/23-crossTraceSum_coordProj_eq.md#frag-0c5c2021) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`isBorelMatrix_exp_neg_lowerMask`, `exp_neg_lowerMask_apply_of_le`, `exp_neg_lowerMask_mem_blockDiagAlg`, `diagChar_exp_neg_lowerMask`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/07-exp_neg_lowerMask_apply_of_le-and-3-more.md#frag-1011c7d5) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
 - [`exists_borel_chart`](06-exists_borel_chart.md#frag-245cf5e9)
+- [`HCParam.IsKHighest.apply_lowerLiePart_zero`](20-HCParam.IsKHighest.apply_lowerLiePart_zero.md#frag-556dd721)
+- [`lowerMask_lowerLiePart_zero`](21-lowerMask_lowerLiePart_zero.md#frag-70da8fa2)
 - [`HCParam.IsKHighest.differentiableAt_coeffMap_expU`](22-HCParam.IsKHighest.differentiableAt_coeffMap_expU.md#frag-3159d387)
 - [`diagonal_mul_one_add_lowerMask`](25-diagonal_mul_one_add_lowerMask.md#frag-3a86b251)
-- [`flenstedJensen_reducedExp`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/10-flenstedJensen_reducedExp.md#frag-54d8c354) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`HCParam.IsKHighest.apply_lowerLiePart_zero`](20-HCParam.IsKHighest.apply_lowerLiePart_zero.md#frag-556dd721)
-- [`reducedExp`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/08-reducedExp.md#frag-63cbe871) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`norm_trace_conj_coordProj_mul_sub_le`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/15-norm_trace_conj_coordProj_mul_sub_le.md#frag-64a0333c) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`lowerMask_lowerLiePart_zero`](21-lowerMask_lowerLiePart_zero.md#frag-70da8fa2)
-- [`eventually_exists_eq_lower_mul_borel`](../ModelFunction.lean/15-eventually_exists_eq_lower_mul_borel.md#frag-9b6ea62d) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
-- [`det_reducedExp`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/09-det_reducedExp-and-1-more.md#frag-abdae006) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
 - [`isBorelMatrix_one_add_lowerMask`](26-isBorelMatrix_one_add_lowerMask.md#frag-d51ab615)
+- [`eventually_exists_isCircleFactorization`](27-eventually_exists_isCircleFactorization.md#frag-08100cdb)
+- [`eventually_exists_eq_lower_mul_borel`](../ModelFunction.lean/15-eventually_exists_eq_lower_mul_borel.md#frag-9b6ea62d) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
+- [`exp_neg_lowerMask_apply_of_le`, `exp_neg_lowerMask_mem_blockDiagAlg`, `isBorelMatrix_exp_neg_lowerMask`, `diagChar_exp_neg_lowerMask`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/07-exp_neg_lowerMask_apply_of_le-and-3-more.md#frag-32667d2a) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
+- [`reducedExp`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/08-reducedExp.md#frag-63cbe871) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
+- [`det_reducedExp`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/09-det_reducedExp-and-1-more.md#frag-abdae006) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
+- [`flenstedJensen_reducedExp`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/10-flenstedJensen_reducedExp.md#frag-54d8c354) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
+- [`norm_trace_conj_coordProj_mul_sub_le`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/15-norm_trace_conj_coordProj_mul_sub_le.md#frag-64a0333c) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
 - [`norm_lie_coordProj_neg_lowerMask_le`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/20-crossTrace_coordProj-and-1-more.md#frag-e0f70f01) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`exists_chart_exp_lowerLiePart_mul_borel`](../../FlenstedJensen/FlagDensities.lean/10-exists_chart_exp_lowerLiePart_mul_borel.md#frag-f6116091) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`crossTraceSum_coordProj_eq`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/23-crossTraceSum_coordProj_eq.md#frag-0c5c2021) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
 - [`exists_principalMinor_conj_reducedExp_eq_cexp`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/26-exists_principalMinor_conj_reducedExp_eq_cexp.md#frag-fbc39aa3) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`abs_det_lowerLiePart`](../../FlenstedJensen/FlagDensities.lean/08-abs_det_lowerLiePart.md#frag-074fe95d) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`hasFDerivAt_unitary_factor_of_mem_openOrbit`](../../FlenstedJensen/FlagDensities.lean/12-hasFDerivAt_unitary_factor_of_mem_openOrbit.md#frag-2dd8ec50) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`exp_lowerLiePart_zero_mem_blockDiagAlg`](19-exp_lowerLiePart_zero_mem_blockDiagAlg.md#frag-4798b6c7)
 - [`skewCoords_signMatrix_mul_lowerLiePart_apply`](../../FlenstedJensen/FlagDensities.lean/05-skewCoords_signMatrix_mul_lowerLiePart_apply.md#frag-5770b294) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`abs_det_lowerLiePart`](../../FlenstedJensen/FlagDensities.lean/08-abs_det_lowerLiePart.md#frag-26944380) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`hasFDerivAt_unitary_factor_of_mem_openOrbit`](../../FlenstedJensen/FlagDensities.lean/12-hasFDerivAt_unitary_factor_of_mem_openOrbit.md#frag-e796ccbd) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
 - [`abs_det_logDerivU_unitary_factor`](../../FlenstedJensen/FlagDensities.lean/14-abs_det_logDerivU_unitary_factor.md#frag-9b6aff3c) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`exp_lowerLiePart_zero_mem_blockDiagAlg`](19-exp_lowerLiePart_zero_mem_blockDiagAlg.md#frag-4798b6c7)
 - [`HCParam.IsKHighest.isHolOfWeight_coeffMap`](23-HCParam.IsKHighest.isHolOfWeight_coeffMap.md#frag-aaab03d3)
 <!-- /frag:links -->
 

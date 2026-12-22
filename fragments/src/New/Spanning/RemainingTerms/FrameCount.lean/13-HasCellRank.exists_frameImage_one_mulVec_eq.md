@@ -47,8 +47,8 @@ content_hash: bf21c523b5dc
 - [`det_paddedLeading`](../BorderedDeterminant.lean/20-det_paddedLeading.md#frag-2beb7c5c) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 
 **Used by:**
-- [`HasCellRank.norm_sharedVectors_le`](16-HasCellRank.norm_sharedVectors_le.md#frag-5ef72c0f)
 - [`HasCellRank.sharedVectors_mul_of_mem_besselU0`](15-HasCellRank.sharedVectors_mul_of_mem_besselU0.md#frag-b40df456)
+- [`HasCellRank.norm_sharedVectors_le`](16-HasCellRank.norm_sharedVectors_le.md#frag-5ef72c0f)
 <!-- /frag:links -->
 
 <a id="frag-10b75a95"></a>

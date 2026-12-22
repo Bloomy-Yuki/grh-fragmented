@@ -41,20 +41,20 @@ content_hash: 21c82d1f5cce
 - [`ψf`](../../../Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 
 **Used by:**
+- [`New.classSum_eq_mul_normDensity`](18-New.classSum_eq_mul_normDensity.md#frag-8e7164e1)
+- [`New.mass_eq_mass_succ_mul_normDensity`](19-New.mass_eq_mass_succ_mul_normDensity.md#frag-5364dca3)
+- [`New.norm_sub_one_le_of_normDensity_eq`](20-New.norm_sub_one_le_of_normDensity_eq.md#frag-8e8ec654)
+- [`New.abs_log_mass_ratio_sub_le`](21-New.abs_log_mass_ratio_sub_le.md#frag-8596a373)
+- [`normDensity_indicator_eq_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/08-normDensity_indicator_eq_mul.md#frag-2622ea96) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`IsFillingData.enorm_normDensity_le_mul_lintegral_normFiberMeasure`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/15-IsFillingData.enorm_normDensity_le_mul_lintegral_normFiberMe.md#frag-2263ed4c) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`IsFillingData.siegel_sum_le_lintegral_sphere`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/22-IsFillingData.siegel_sum_le_lintegral_sphere.md#frag-261cd823) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`normDensity_indicator_eq_mul`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/08-normDensity_indicator_eq_mul.md#frag-2622ea96) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`New.classSum_eq_mul_normDensity`](18-New.classSum_eq_mul_normDensity.md#frag-494ffd36)
-- [`New.mass_eq_mass_succ_mul_normDensity`](19-New.mass_eq_mass_succ_mul_normDensity.md#frag-5364dca3)
-- [`New.abs_log_mass_ratio_sub_le`](21-New.abs_log_mass_ratio_sub_le.md#frag-8596a373)
-- [`New.norm_sub_one_le_of_normDensity_eq`](20-New.norm_sub_one_le_of_normDensity_eq.md#frag-8e8ec654)
 <!-- /frag:links -->
 
 <a id="frag-b381ff6f"></a>
 ## 1 · `New.normDensity` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7cfa919a77ea noted=7cfa919a77ea -->

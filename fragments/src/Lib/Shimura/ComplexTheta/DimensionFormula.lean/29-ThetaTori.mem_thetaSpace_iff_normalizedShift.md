@@ -41,22 +41,22 @@ content_hash: 2686e950622f
 - [`ThetaTori.canonicalMultiplier`, `ThetaTori.normalizedShift`](27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b)
 
 **Used by:**
-- [`mem_thetaSpace_iff_isThetaFunction`](../../../Weil/Construction/ThetaDictionary.lean/37-mem_thetaSpace_iff_isThetaFunction.md#frag-40c0a0c8) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`exists_theta_identity`](../../GoodReduction/MultiplicativeNorm.lean/16-exists_theta_identity.md#frag-4f7675a6) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`averagedPullback_normShift_of_mem_dualLattice`](../../GoodReduction/MultiplicativeNorm.lean/11-averagedPullback_normShift_of_mem_dualLattice.md#frag-55fbd8d1) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`hasShiftBound_of_torsionAction`](../../GoodReduction/MultiplicativeNorm.lean/22-hasShiftBound_of_torsionAction.md#frag-59c15d0c) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`mul_normShift_eq_mul_normShift_sub_sum`](../../GoodReduction/MultiplicativeNorm.lean/19-mul_normShift_eq_mul_normShift_sub_sum.md#frag-836c1903) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`thetaCoord_eq_normalizedShift`](../../ThetaModuli/PELThetaTori.lean/48-thetaCoord_eq_normalizedShift.md#frag-912cc168) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`thetaCoord_eq_of_mem_lagrangian`](../../ThetaModuli/PELThetaTori.lean/47-thetaCoord_eq_of_mem_lagrangian.md#frag-f17ff4e0) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`averagedPullback_mem_thetaSpace`](../../GoodReduction/MultiplicativeNorm.lean/10-averagedPullback_mem_thetaSpace.md#frag-f289f03c) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`averagedPullback_normShift_of_mem_dualLattice`](../../GoodReduction/MultiplicativeNorm.lean/11-averagedPullback_normShift_of_mem_dualLattice.md#frag-55fbd8d1) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`sum_normShift_eq_zero`](../../GoodReduction/MultiplicativeNorm.lean/14-sum_normShift_eq_zero.md#frag-f5ad68e5) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`exists_theta_identity`](../../GoodReduction/MultiplicativeNorm.lean/16-exists_theta_identity.md#frag-4f7675a6) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`mul_normShift_eq_mul_normShift_sub_sum`](../../GoodReduction/MultiplicativeNorm.lean/19-mul_normShift_eq_mul_normShift_sub_sum.md#frag-836c1903) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`hasShiftBound_of_torsionAction`](../../GoodReduction/MultiplicativeNorm.lean/22-hasShiftBound_of_torsionAction.md#frag-59c15d0c) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`thetaCoord_eq_of_mem_lagrangian`](../../ThetaModuli/PELThetaTori.lean/47-thetaCoord_eq_of_mem_lagrangian.md#frag-f17ff4e0) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`thetaCoord_eq_normalizedShift`](../../ThetaModuli/PELThetaTori.lean/48-thetaCoord_eq_normalizedShift.md#frag-912cc168) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`mem_thetaSpace_iff_isThetaFunction`](../../../Weil/Construction/ThetaDictionary.lean/37-mem_thetaSpace_iff_isThetaFunction.md#frag-40c0a0c8) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 <!-- /frag:links -->
 
 <a id="frag-42d5647c"></a>
 ## 1 · `ThetaTori.mem_thetaSpace_iff_normalizedShift` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fb5a0027987c noted=fb5a0027987c -->

@@ -44,13 +44,13 @@ content_hash: dc8564d44d93
 - [`isTest_of_preValuationRing`](../../../Cohomology/Etale/Basic.lean/22-isTest_of_preValuationRing.md#frag-13209773) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
+- [`New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints`](../../../Cohomology/Etale/ProperFunctors.lean/28-New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints.md#frag-afcca1dd) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`New.Variety.IsGaloisCovering.isCohomDense_permutedPairs`](../../../Cohomology/Etale/ProperFunctors.lean/29-New.Variety.IsGaloisCovering.isCohomDense_permutedPairs.md#frag-32d03ced) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`isSeparatedFunctor_algPointsOf`](12-isSeparatedFunctor_algPointsOf.md#frag-332aaadf)
-- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 - [`New.Variety.cancels_quotient_of_congruenceRelation`](../../../PadicComparison/CrystallineFrobenius.lean/04-New.Variety.cancels_quotient_of_congruenceRelation.md#frag-78bce03d) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`PadicTest.bijective_generic_points`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/02-PadicTest.bijective_generic_points.md#frag-ab4ba887) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints`](../../../Cohomology/Etale/ProperFunctors.lean/28-New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints.md#frag-afcca1dd) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`ellAdicCohom.continuous_galoisAction`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/12-ellAdicCohom.continuous_galoisAction.md#frag-dda74c4c) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 <!-- /frag:links -->
 
 <a id="frag-29f89807"></a>

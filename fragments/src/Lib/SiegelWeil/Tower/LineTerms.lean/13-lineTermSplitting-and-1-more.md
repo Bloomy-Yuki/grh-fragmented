@@ -48,10 +48,10 @@ content_hash: bfb7526f85d9
 
 **Used by:**
 - [`stdRowDatum_frameAt_lineTermSplitting`](../LineGaussSums.lean/19-stdRowDatum_frameAt_lineTermSplitting.md#frag-0214f0f2) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
-- [`isAdapted_lineTermSplitting`](16-isAdapted_lineTermSplitting.md#frag-282c17d4)
-- [`frameAt_lineTermSplitting`](15-frameAt_lineTermSplitting.md#frag-524c78a6)
 - [`exists_lineTerm_localDatum`](../LineGaussSums.lean/20-exists_lineTerm_localDatum.md#frag-560d85b1) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
-- [`lineTerm_eq_slice`](14-lineTerm_eq_slice.md#frag-72b16fc7)
+- [`lineTerm_eq_slice`](14-lineTerm_eq_slice.md#frag-f3a64c3f)
+- [`frameAt_lineTermSplitting`](15-frameAt_lineTermSplitting.md#frag-7221c289)
+- [`isAdapted_lineTermSplitting`](16-isAdapted_lineTermSplitting.md#frag-282c17d4)
 - [`lineTermReal_true_eq_realTargetZeroTerm`](../../../Weil/MixedModel/TargetZeroTerm.lean/07-lineTermReal_true_eq_realTargetZeroTerm.md#frag-dc339633) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 <!-- /frag:links -->
 

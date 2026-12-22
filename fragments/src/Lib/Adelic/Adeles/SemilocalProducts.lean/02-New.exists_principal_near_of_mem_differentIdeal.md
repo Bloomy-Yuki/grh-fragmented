@@ -47,8 +47,8 @@ content_hash: 5827534240ed
 - [`archCoords`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 
 **Used by:**
-- [`exists_isResidueDomain`](../../../../New/Spanning/RemainingTerms/Box.lean/06-exists_isResidueDomain.md#frag-44c2a7d8) · `src/New/Spanning/RemainingTerms/Box.lean`
 - [`exists_isIntBounded_sub_map`](../../AutomorphicForms/Cuspidality.lean/14-exists_isIntBounded_sub_map.md#frag-930bddd7) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`exists_isResidueDomain`](../../../../New/Spanning/RemainingTerms/Box.lean/06-exists_isResidueDomain.md#frag-44c2a7d8) · `src/New/Spanning/RemainingTerms/Box.lean`
 - [`New.Space.card_stdClasses_le`](../../../../New/UpperBound/Size/ClassCount.lean/06-New.Space.card_stdClasses_le.md#frag-fe620112) · `src/New/UpperBound/Size/ClassCount.lean`
 <!-- /frag:links -->
 

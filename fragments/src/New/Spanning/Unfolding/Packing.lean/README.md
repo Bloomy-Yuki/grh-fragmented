@@ -29,7 +29,7 @@
 | 17 | [`exists_classUnipotent_mul_mem_boxedPoints`](17-exists_classUnipotent_mul_mem_boxedPoints.md) | lemma | 533–554 | — | — | ⬜ | *not described yet* |
 | 18 | [`measurable_classCutoff`](18-measurable_classCutoff.md) | lemma | 557–566 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ReducedPoints.lean](../ReducedPoints.lean/README.md)
+**Uses files:** [`src/New/Spanning/Unfolding/ReducedPoints.lean`](../ReducedPoints.lean/README.md)
 
-**Used by files:** [CutoffIntegral.lean](../CutoffIntegral.lean/README.md)
+**Used by files:** [`src/New/Spanning/Unfolding/CutoffIntegral.lean`](../CutoffIntegral.lean/README.md)
 <!-- /frag:index -->

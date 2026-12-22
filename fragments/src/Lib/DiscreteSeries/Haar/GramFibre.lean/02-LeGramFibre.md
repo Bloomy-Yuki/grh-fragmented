@@ -41,26 +41,26 @@ content_hash: f6d3a0ff8789
 - [`gramCoords`](../GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-23b0e3b3) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
 
 **Used by:**
-- [`LeGramFibre.append`](12-LeGramFibre.append.md#frag-00c932b2)
-- [`leGramFibre_gramSectionMeasure`](../../../../New/Spanning/Bessel/MeanValue.lean/24-leGramFibre_gramSectionMeasure.md#frag-0255031c) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`RealPlaceSizes.leGramFibre_partialGroupMeasure`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/17-RealPlaceSizes.leGramFibre_partialGroupMeasure.md#frag-64119949) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`_root_.New.LeGramFibre.mconv_embedH_le`](../../Bessel/FrameFibre.lean/04-_root_.New.LeGramFibre.mconv_embedH_le.md#frag-95333a96) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
-- [`LeGramFibre.le_haar`](04-LeGramFibre.le_haar.md#frag-96fe0e40)
-- [`LeGramFibre.insert`](16-LeGramFibre.insert.md#frag-9ec050fb)
-- [`RealPlaceSizes.inv_groupMeasure_le`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/18-RealPlaceSizes.inv_groupMeasure_le.md#frag-a1ba2cbd) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`leGramFibre_haar`](05-leGramFibre_haar.md#frag-a3f38a1e)
-- [`leGramFibre_dirac`](14-leGramFibre_dirac.md#frag-a5145649)
-- [`LeGramFibre.append_vector`](13-LeGramFibre.append_vector.md#frag-aa3bd589)
-- [`_root_.New.LeGramFibre.mconv_fixerHaar_le`](../../Bessel/FrameFibre.lean/11-_root_.New.LeGramFibre.mconv_fixerHaar_le.md#frag-ae2e32f5) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
-- [`RealPlaceSizes.leGramFibre_mconv_floorMeasure`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/15-RealPlaceSizes.leGramFibre_mconv_floorMeasure.md#frag-de78dfe5) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`leFibreMeasure_definiteCols`](../../Bessel/FrameFibre.lean/03-leFibreMeasure_definiteCols.md#frag-f071aa6b) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
+- [`_root_.New.LeGramFibre.mconv_embedH_le`](../../Bessel/FrameFibre.lean/04-_root_.New.LeGramFibre.mconv_embedH_le.md#frag-95333a96) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
+- [`_root_.New.LeGramFibre.mconv_fixerHaar_le`](../../Bessel/FrameFibre.lean/11-_root_.New.LeGramFibre.mconv_fixerHaar_le.md#frag-ae2e32f5) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
+- [`LeGramFibre.le_haar`](04-LeGramFibre.le_haar.md#frag-96fe0e40)
+- [`leGramFibre_haar`](05-leGramFibre_haar.md#frag-a3f38a1e)
+- [`LeGramFibre.append`](12-LeGramFibre.append.md#frag-00c932b2)
+- [`LeGramFibre.append_vector`](13-LeGramFibre.append_vector.md#frag-aa3bd589)
+- [`leGramFibre_dirac`](14-leGramFibre_dirac.md#frag-eaa8642e)
+- [`LeGramFibre.insert`](16-LeGramFibre.insert.md#frag-9ec050fb)
+- [`leGramFibre_gramSectionMeasure`](../../../../New/Spanning/Bessel/MeanValue.lean/24-leGramFibre_gramSectionMeasure.md#frag-0255031c) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`RealPlaceSizes.leGramFibre_mconv_floorMeasure`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/15-RealPlaceSizes.leGramFibre_mconv_floorMeasure.md#frag-de78dfe5) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`RealPlaceSizes.leGramFibre_partialGroupMeasure`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/17-RealPlaceSizes.leGramFibre_partialGroupMeasure.md#frag-64119949) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`RealPlaceSizes.inv_groupMeasure_le`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/18-RealPlaceSizes.inv_groupMeasure_le.md#frag-a1ba2cbd) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 <!-- /frag:links -->
 
 <a id="frag-002ebfb6"></a>
 ## 1 · `LeGramFibre` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5f8c8d1b11dd noted=5f8c8d1b11dd -->

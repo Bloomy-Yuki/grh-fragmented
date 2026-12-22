@@ -39,18 +39,18 @@ content_hash: bf72a8f3a833
 - [`IncreasingMap`](../SchurModule/TensorModel.lean/02-IncreasingMap.md#frag-d039c490) · `src/Lib/GLn/SchurModule/TensorModel.lean`
 
 **Used by:**
-- [`fillingComplement_apply`](10-fillingComplement_apply.md#frag-1cd6b6d9)
-- [`GL.exists_sign_minor_columnComplement`](08-GL.exists_sign_minor_columnComplement.md#frag-28cdf714)
 - [`range_columnComplement`](07-range_columnComplement-and-1-more.md#frag-9ea4daeb)
-- [`GL.exists_star_matrix`](12-GL.exists_star_matrix.md#frag-a921ec42)
+- [`GL.exists_sign_minor_columnComplement`](08-GL.exists_sign_minor_columnComplement.md#frag-28cdf714)
 - [`fillingComplement`](09-fillingComplement.md#frag-d5ad944b)
+- [`fillingComplement_apply`](10-fillingComplement_apply.md#frag-1cd6b6d9)
+- [`GL.exists_star_matrix`](12-GL.exists_star_matrix.md#frag-a921ec42)
 <!-- /frag:links -->
 
 <a id="frag-82efeb28"></a>
 ## 1 · `columnComplement` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=032f3b7cb5bd noted=032f3b7cb5bd -->

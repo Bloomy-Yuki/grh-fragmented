@@ -41,15 +41,15 @@ content_hash: 603f754cf4ba
 - [`G.isClosedEmbedding_blockEmb`](../../Construction/ProductsAndTransport.lean/04-G.isClosedEmbedding_blockEmb.md#frag-026019b6) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 
 **Used by:**
-- [`integral_blockEmb_eq_zero_of_descentsVanish`](39-integral_blockEmb_eq_zero_of_descentsVanish.md#frag-bde98316)
 - [`DescentsVanish.integral_frameChar_mul_blockPeriod_eq_zero`](35-DescentsVanish.integral_frameChar_mul_blockPeriod_eq_zero.md#frag-c3c5487a)
+- [`integral_blockEmb_eq_zero_of_descentsVanish`](39-integral_blockEmb_eq_zero_of_descentsVanish.md#frag-bde98316)
 <!-- /frag:links -->
 
 <a id="frag-84e1b78e"></a>
 ## 1 · `isClosedEmbedding_secondBlock` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b950de35bb0d noted=b950de35bb0d -->

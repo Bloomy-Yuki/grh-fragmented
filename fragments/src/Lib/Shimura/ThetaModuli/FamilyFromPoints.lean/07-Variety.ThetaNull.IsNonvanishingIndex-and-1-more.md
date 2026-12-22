@@ -49,14 +49,14 @@ content_hash: 0b6ee54ac262
 - [`ThetaObject.TorusModel`](../../Uniformisation/TorusModel.lean/02-ThetaObject.TorusModel.md#frag-8b62c300) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 
 **Used by:**
-- [`Variety.exists_isThetaStructure`](22-Variety.exists_isThetaStructure.md#frag-00f90fb0)
-- [`Variety.exists_isRegularOn_riemann_coefficient`](17-Variety.exists_isRegularOn_riemann_coefficient.md#frag-03795a03)
-- [`Variety.exists_thetaFamily_of_points`](28-Variety.exists_thetaFamily_of_points.md#frag-29d0bdf5)
-- [`Variety.exists_maps_of_riemann_relation`](18-Variety.exists_maps_of_riemann_relation.md#frag-69eb8e0d)
 - [`Variety.exists_isRegularOn_bicharacter`](16-Variety.exists_isRegularOn_bicharacter.md#frag-6c17dac3)
-- [`Variety.hasClassLaws_picClass`](21-Variety.hasClassLaws_picClass.md#frag-7f270808)
-- [`exists_hasThetaFibres`](../UniversalFamily.lean/17-exists_hasThetaFibres.md#frag-a78ee850) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`Variety.exists_isRegularOn_riemann_coefficient`](17-Variety.exists_isRegularOn_riemann_coefficient.md#frag-03795a03)
+- [`Variety.exists_maps_of_riemann_relation`](18-Variety.exists_maps_of_riemann_relation.md#frag-69eb8e0d)
 - [`Variety.exists_add_and_intAction`](20-Variety.exists_add_and_intAction.md#frag-ef9cfa57)
+- [`Variety.hasClassLaws_picClass`](21-Variety.hasClassLaws_picClass.md#frag-7f270808)
+- [`Variety.exists_isThetaStructure`](22-Variety.exists_isThetaStructure.md#frag-00f90fb0)
+- [`Variety.exists_thetaFamily_of_points`](28-Variety.exists_thetaFamily_of_points.md#frag-29d0bdf5)
+- [`exists_hasThetaFibres`](../UniversalFamily.lean/17-exists_hasThetaFibres.md#frag-a78ee850) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 - [`HasThetaFibres`](../UniversalFamily.lean/16-HasThetaFibres.md#frag-f3ba05bd) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 <!-- /frag:links -->
 

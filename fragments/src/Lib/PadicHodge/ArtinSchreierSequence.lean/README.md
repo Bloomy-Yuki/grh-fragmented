@@ -37,7 +37,7 @@
 | 25 | [`TateTwist.eventually_map_smul_sub_mem_smallPart`](25-TateTwist.eventually_map_smul_sub_mem_smallPart.md) | lemma | 515–540 | — | — | ⬜ | *not described yet* |
 | 26 | [`TateTwist.smallPart_spec`](26-TateTwist.smallPart_spec.md) | lemma | 543–571 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [KummerChartExistence.lean](../Kisin/KummerChartExistence.lean/README.md)
+**Uses files:** [`src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`](../Kisin/KummerChartExistence.lean/README.md)
 
-**Used by files:** [PeriodCoefficients.lean](../../PadicComparison/Primitive/PeriodCoefficients.lean/README.md) · [Modules.lean](../Kisin/Modules.lean/README.md)
+**Used by files:** [`src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`](../../PadicComparison/Primitive/PeriodCoefficients.lean/README.md) · [`src/Lib/PadicHodge/Kisin/Modules.lean`](../Kisin/Modules.lean/README.md)
 <!-- /frag:index -->

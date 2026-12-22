@@ -43,21 +43,21 @@ content_hash: c265c5c910c8
 - [`χ`](../../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`periodTensorMap_sum_lTensor_eq`](23-periodTensorMap_sum_lTensor_eq.md#frag-0570ba1e)
-- [`isCrystalline`](18-isCrystalline.md#frag-204a0c88)
-- [`exists_periodTensorMap_eq_and_lift_eq`](24-exists_periodTensorMap_eq_and_lift_eq.md#frag-3c4fdf39)
-- [`tendsto_jump`](20-tendsto_jump.md#frag-63a6123f)
 - [`viaGroupRing_tateTwistHom`](11-viaGroupRing_tateTwistHom.md#frag-7d9bea9e)
-- [`isKilledBy`](25-isKilledBy.md#frag-89ffec65)
-- [`exists_isCrystallineUpTo_tateTwistHom`](17-exists_isCrystallineUpTo_tateTwistHom.md#frag-b9d9eb02)
 - [`isCrystallineUpTo_tateTwistHom`](13-isCrystallineUpTo_tateTwistHom.md#frag-bb97b82b)
+- [`exists_isCrystallineUpTo_tateTwistHom`](17-exists_isCrystallineUpTo_tateTwistHom.md#frag-b9d9eb02)
+- [`isCrystalline`](18-isCrystalline.md#frag-204a0c88)
+- [`tendsto_jump`](20-tendsto_jump.md#frag-63a6123f)
+- [`periodTensorMap_sum_lTensor_eq`](23-periodTensorMap_sum_lTensor_eq.md#frag-adcde6d2)
+- [`exists_periodTensorMap_eq_and_lift_eq`](24-exists_periodTensorMap_eq_and_lift_eq.md#frag-3c4fdf39)
+- [`isKilledBy`](25-isKilledBy.md#frag-89ffec65)
 <!-- /frag:links -->
 
 <a id="frag-965c5766"></a>
 ## 1 · `tateTwistHom` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2c9ba1a89309 noted=2c9ba1a89309 -->

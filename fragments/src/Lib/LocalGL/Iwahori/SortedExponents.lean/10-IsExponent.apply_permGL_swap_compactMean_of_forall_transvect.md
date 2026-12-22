@@ -40,7 +40,9 @@ content_hash: bdaf70fcb155
 - [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`transvectionGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-543104f0) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`map_compactMean_of_factor`](../../../Adelic/Hecke/ClassSums.lean/36-map_compactMean_of_factor.md#frag-249a9496) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`IsExponent.apply_proIwahori`](../QuadraticRelation.lean/14-IsExponent.apply_compactMean-and-1-more.md#frag-2ec1fc1a) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
 - [`exists_swap_conj_mem_proIwahori`](../QuadraticRelation.lean/09-exists_swap_conj_mem_proIwahori.md#frag-11f54a52) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
 
@@ -69,7 +71,7 @@ private lemma IsExponent.apply_permGL_swap_compactMean_of_forall_transvectionGL
     l (ρ (permGL (Equiv.swap i j)) (compactMean ρ.ρ proIwahori z)) =
       l (ρ (permGL (Equiv.swap i j)) z) := by
 ```
-<sub>`frag:47de62ff` · L176–184 · uses [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5), [`transvectionGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-543104f0), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df)</sub>
+<sub>`frag:47de62ff` · L176–184 · uses [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5), [`transvectionGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-543104f0), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
     simp [hz _ c.prop, Representation.inv_apply_eq_iff]
   exact ⟨_, hc, h_fix⟩
 ```
-<sub>`frag:8b29bcf1` · L186–193 · uses [`IsExponent.apply_proIwahori`](../QuadraticRelation.lean/14-IsExponent.apply_compactMean-and-1-more.md#frag-2ec1fc1a), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`transvectionGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-543104f0), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`exists_swap_conj_mem_proIwahori`](../QuadraticRelation.lean/09-exists_swap_conj_mem_proIwahori.md#frag-11f54a52)</sub>
+<sub>`frag:8b29bcf1` · L186–193 · uses [`map_compactMean_of_factor`](../../../Adelic/Hecke/ClassSums.lean/36-map_compactMean_of_factor.md#frag-249a9496), [`IsExponent.apply_proIwahori`](../QuadraticRelation.lean/14-IsExponent.apply_compactMean-and-1-more.md#frag-2ec1fc1a), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`transvectionGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-543104f0), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`exists_swap_conj_mem_proIwahori`](../QuadraticRelation.lean/09-exists_swap_conj_mem_proIwahori.md#frag-11f54a52)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

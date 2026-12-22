@@ -41,15 +41,15 @@ content_hash: 5fc3471a9960
 - [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 
 **Used by:**
-- [`isMatch_std_iff`](12-isMatch_std_iff.md#frag-8ebce44b)
 - [`isMatchedPair_std_iff`](11-isMatchedPair_std_iff.md#frag-cc0613e4)
+- [`isMatch_std_iff`](12-isMatch_std_iff.md#frag-8ebce44b)
 <!-- /frag:links -->
 
 <a id="frag-0119efbf"></a>
 ## 1 · `centredParam_swap_std` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e44e5d8e603f noted=e44e5d8e603f -->

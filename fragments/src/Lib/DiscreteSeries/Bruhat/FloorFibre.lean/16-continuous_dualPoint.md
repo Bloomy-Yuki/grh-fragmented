@@ -45,7 +45,7 @@ content_hash: fec7b9483523
 ## 1 · `continuous_dualPoint` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0c701c21c80c noted=0c701c21c80c -->

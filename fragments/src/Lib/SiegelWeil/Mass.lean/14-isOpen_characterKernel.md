@@ -41,15 +41,15 @@ content_hash: e6afab4b2d7b
 - [`ψf_eq_one_of_mem`](../../Adelic/Adeles/AdditiveCharacter.lean/11-f_coe-and-1-more.md#frag-3a93fd0b) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 
 **Used by:**
-- [`gauss_sum_sq_le`](17-gauss_sum_sq_le.md#frag-77e0223a)
 - [`cardQuot_conductorIdeal_ne_zero`](16-cardQuot_conductorIdeal_ne_zero.md#frag-9eafe383)
+- [`gauss_sum_sq_le`](17-gauss_sum_sq_le.md#frag-77e0223a)
 <!-- /frag:links -->
 
 <a id="frag-3e0b9923"></a>
 ## 1 · `isOpen_characterKernel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a30da7b7fba7 noted=a30da7b7fba7 -->

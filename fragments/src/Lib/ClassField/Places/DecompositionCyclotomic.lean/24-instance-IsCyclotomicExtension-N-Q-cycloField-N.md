@@ -48,7 +48,7 @@ content_hash: 3b19fad0ee47
 ## 1 · `instance : IsCyclotomicExtension {N} ℚ (cycloField N)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bf908591461e noted=bf908591461e -->

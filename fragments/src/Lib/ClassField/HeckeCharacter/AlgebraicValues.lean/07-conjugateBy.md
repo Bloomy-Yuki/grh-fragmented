@@ -39,14 +39,14 @@ content_hash: 51277c4c7b04
 - [`AlgHeckeChar`](../../Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0) · `src/Lib/ClassField/Local/ArtinMap.lean`
 
 **Used by:**
-- [`conjugateBy_exponent`, `conjugateBy_apply`](08-conjugateBy_apply-and-1-more.md#frag-26cf0497)
+- [`conjugateBy_apply`, `conjugateBy_exponent`](08-conjugateBy_apply-and-1-more.md#frag-c48bf6bb)
 <!-- /frag:links -->
 
 <a id="frag-1f9cbbd5"></a>
 ## 1 · `conjugateBy` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3db8c71595ed noted=3db8c71595ed -->

@@ -50,7 +50,7 @@ content_hash: 9e40b906fb56
 ## 1 · `pow_pow_eq_of_isWeilPair` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a74c4da63fb noted=3a74c4da63fb -->

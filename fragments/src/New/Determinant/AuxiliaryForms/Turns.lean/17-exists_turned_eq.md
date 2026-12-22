@@ -47,15 +47,15 @@ content_hash: 7e9776546c49
 - [`areMatched_columnFourier`](15-areMatched_columnFourier.md#frag-b19774b0)
 
 **Used by:**
-- [`isSumOfRootsOfUnity_turned`](19-isSumOfRootsOfUnity_turned.md#frag-0a0646f5)
 - [`hasLeftInv_of_turned_ne_zero`](18-hasLeftInv_of_turned_ne_zero.md#frag-d51cdf6a)
+- [`isSumOfRootsOfUnity_turned`](19-isSumOfRootsOfUnity_turned.md#frag-0a0646f5)
 <!-- /frag:links -->
 
 <a id="frag-40b60d23"></a>
 ## 1 · `exists_turned_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5b1e902188bd noted=5b1e902188bd -->

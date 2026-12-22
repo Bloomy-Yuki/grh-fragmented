@@ -31,7 +31,7 @@
 | 19 | [`exists_analytic_extension_functional_equation`](19-exists_analytic_extension_functional_equation.md) | theorem | 392–450 | — | — | ⬜ | *not described yet* |
 | 20 | [`exists_analytic_extension_ne_zero`](20-exists_analytic_extension_ne_zero.md) | theorem | 453–477 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LargeSideConstantTerm.lean](../LargeSideConstantTerm.lean/README.md) · [TestVector.lean](../TestVector.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`](../LargeSideConstantTerm.lean/README.md) · [`src/Lib/SiegelWeil/Tower/TestVector.lean`](../TestVector.lean/README.md)
 
-**Used by files:** [VanishingDescends.lean](../../../../New/Determinant/Exchange/VanishingDescends.lean/README.md)
+**Used by files:** [`src/New/Determinant/Exchange/VanishingDescends.lean`](../../../../New/Determinant/Exchange/VanishingDescends.lean/README.md)
 <!-- /frag:index -->

@@ -49,8 +49,8 @@ content_hash: 4ebda82e4c19
 - [`baseLattice`](../../Adelic/Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`diagonalPeriodForm`](../../../New/Determinant/AuxiliaryForms/PathData.lean/46-diagonalPeriodForm.md#frag-5e1232ad) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`height_subdiagMap`](../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/05-reindex_subdiagMap-and-1-more.md#frag-845528f4) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`diagonalPeriodForm`](../../../New/Determinant/AuxiliaryForms/PathData.lean/46-diagonalPeriodForm.md#frag-5e1232ad) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 <!-- /frag:links -->
 
 <a id="frag-ab0c1b31"></a>

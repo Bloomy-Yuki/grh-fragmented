@@ -42,30 +42,30 @@ content_hash: 610a1d0945f2
 - [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
-- [`exists_rescale_piPrime_formalParam_eq`](08-exists_rescale_piPrime_formalParam_eq.md#frag-021cffa9)
-- [`exists_smul_rescale_negLogThetaPart_sub_rescale_eq`](../../../../New/Derivatives/FormalGroup/Exponent.lean/19-exists_smul_rescale_negLogThetaPart_sub_rescale_eq.md#frag-06436e76) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`congruencePart_subst_formalParam`, `constantCoeff_formalParam`, `mem_integralSeriesRing_iff_exists_subst_formalParam`, `coeff_one_formalParam`](06-constantCoeff_formalParam-and-3-more.md#frag-0bba0518)
 - [`isSeriesGenerator_formalParam`](05-isSeriesGenerator_formalParam.md#frag-25024017)
-- [`exists_congruencePart_eq_smul_formalParam_pow_add`](../../../../New/Derivatives/FormalGroup/Exponent.lean/17-exists_congruencePart_eq_smul_formalParam_pow_add.md#frag-319e8a42) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`CMLattice.exists_exponentSeries_tsum_of_ramified`](../../../../New/Derivatives/FormalGroup/Exponent.lean/36-CMLattice.exists_exponentSeries_tsum_of_ramified.md#frag-35e64549) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`exists_functional_equation_exponentSeries`](../../../../New/Derivatives/FormalGroup/Exponent.lean/20-exists_functional_equation_exponentSeries.md#frag-46405b1a) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`exists_scaled_formalParam`](09-exists_scaled_formalParam.md#frag-50111827)
-- [`norm_coeff_le_one_of_lt`](11-norm_coeff_le_one_of_lt.md#frag-516e998d)
-- [`norm_coeff_formalParam_of_eq_primeNorm_pow`](../../../../New/Derivatives/Sharpness/OneCurve.lean/18-norm_coeff_formalParam_of_eq_primeNorm_pow.md#frag-7b421a0d) · `src/New/Derivatives/Sharpness/OneCurve.lean`
-- [`rescale_mem_range_seriesToCp`](10-rescale_mem_range_seriesToCp.md#frag-a5c60edc)
+- [`constantCoeff_formalParam`, `coeff_one_formalParam`, `mem_integralSeriesRing_iff_exists_subst_formalParam`, `congruencePart_subst_formalParam`](06-constantCoeff_formalParam-and-3-more.md#frag-8b0ba9e8)
 - [`isUnit_coeff_primeNorm_of_rescale_formalParam_eq`](07-isUnit_coeff_primeNorm_of_rescale_formalParam_eq.md#frag-a5de7311)
+- [`exists_rescale_piPrime_formalParam_eq`](08-exists_rescale_piPrime_formalParam_eq.md#frag-021cffa9)
+- [`exists_scaled_formalParam`](09-exists_scaled_formalParam.md#frag-f371b04c)
+- [`rescale_mem_range_seriesToCp`](10-rescale_mem_range_seriesToCp.md#frag-a5c60edc)
+- [`norm_coeff_le_one_of_lt`](11-norm_coeff_le_one_of_lt.md#frag-516e998d)
+- [`exists_congruencePart_eq_smul_formalParam_pow_add`](../../../../New/Derivatives/FormalGroup/Exponent.lean/17-exists_congruencePart_eq_smul_formalParam_pow_add.md#frag-c0bc8400) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`exists_smul_negLogThetaPart_sub_rescale_eq`](../../../../New/Derivatives/FormalGroup/Exponent.lean/18-exists_smul_negLogThetaPart_sub_rescale_eq.md#frag-b6b48c9f) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`pow_le_maxDerivNorm_of_eq_primeNorm_pow`](../../../../New/Derivatives/Sharpness/OneCurve.lean/19-pow_le_maxDerivNorm_of_eq_primeNorm_pow.md#frag-cbc1e526) · `src/New/Derivatives/Sharpness/OneCurve.lean`
-- [`exists_seriesToCp_eq_exponentSeries_of_ramified`](../../../../New/Derivatives/FormalGroup/Exponent.lean/24-exists_seriesToCp_eq_exponentSeries_of_ramified.md#frag-cdf82c0b) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`exists_smul_rescale_negLogThetaPart_sub_rescale_eq`](../../../../New/Derivatives/FormalGroup/Exponent.lean/19-exists_smul_rescale_negLogThetaPart_sub_rescale_eq.md#frag-06436e76) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`exists_functional_equation_exponentSeries`](../../../../New/Derivatives/FormalGroup/Exponent.lean/20-exists_functional_equation_exponentSeries.md#frag-46405b1a) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`exists_seriesToCp_eq_exponentSeries_of_inert`](../../../../New/Derivatives/FormalGroup/Exponent.lean/23-exists_seriesToCp_eq_exponentSeries_of_inert.md#frag-e43d484d) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`exists_seriesToCp_eq_exponentSeries_of_ramified`](../../../../New/Derivatives/FormalGroup/Exponent.lean/24-exists_seriesToCp_eq_exponentSeries_of_ramified.md#frag-cdf82c0b) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert`](../../../../New/Derivatives/FormalGroup/Exponent.lean/35-CMLattice.exists_eq_exponentSeries_dvd_sub_tsum_of_inert.md#frag-e928376e) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`CMLattice.exists_exponentSeries_tsum_of_ramified`](../../../../New/Derivatives/FormalGroup/Exponent.lean/36-CMLattice.exists_exponentSeries_tsum_of_ramified.md#frag-35e64549) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`norm_coeff_formalParam_of_eq_primeNorm_pow`](../../../../New/Derivatives/Sharpness/OneCurve.lean/18-norm_coeff_formalParam_of_eq_primeNorm_pow.md#frag-7b421a0d) · `src/New/Derivatives/Sharpness/OneCurve.lean`
+- [`pow_le_maxDerivNorm_of_eq_primeNorm_pow`](../../../../New/Derivatives/Sharpness/OneCurve.lean/19-pow_le_maxDerivNorm_of_eq_primeNorm_pow.md#frag-cbc1e526) · `src/New/Derivatives/Sharpness/OneCurve.lean`
 <!-- /frag:links -->
 
 <a id="frag-c7b24b54"></a>
 ## 1 · `formalParam` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6b760c99405a noted=6b760c99405a -->

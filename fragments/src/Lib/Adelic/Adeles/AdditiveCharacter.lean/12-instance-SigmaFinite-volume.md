@@ -45,7 +45,7 @@ content_hash: 996de4daf6a0
 ## 1 · `instance : SigmaFinite (volume (α` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0d410f32b47e noted=0d410f32b47e -->

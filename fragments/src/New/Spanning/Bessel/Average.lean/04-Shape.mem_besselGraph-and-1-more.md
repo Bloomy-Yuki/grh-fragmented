@@ -47,11 +47,11 @@ content_hash: b2e0fb8381c2
 
 **Used by:**
 - [`Shape.besselGraphChart`](06-Shape.besselGraphChart.md#frag-d2ebbc08)
-- [`lintegral_besselGraph_mul_eq`](../CutTailBound.lean/15-lintegral_besselGraph_mul_eq.md#frag-6479bfa7) · `src/New/Spanning/Bessel/CutTailBound.lean`
-- [`besselRealToPi_surjective`](../../Unfolding/BesselFormula.lean/14-besselRealToPi_surjective.md#frag-6773b2b8) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`besselRealToPi`](../../Unfolding/BesselFormula.lean/11-besselRealToPi.md#frag-9a41567c) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`exists_besselGraph_fst_eq`](../LargeFunction.lean/07-exists_besselGraph_fst_eq.md#frag-9fb56867) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`besselGraph_fst_mem_besselS`](11-besselGraph_fst_mem_besselS.md#frag-c446f948)
+- [`lintegral_besselGraph_mul_eq`](../CutTailBound.lean/15-lintegral_besselGraph_mul_eq.md#frag-6479bfa7) · `src/New/Spanning/Bessel/CutTailBound.lean`
+- [`exists_besselGraph_fst_eq`](../LargeFunction.lean/07-exists_besselGraph_fst_eq.md#frag-9fb56867) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`besselRealToPi`](../../Unfolding/BesselFormula.lean/11-besselRealToPi.md#frag-9a41567c) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`besselRealToPi_surjective`](../../Unfolding/BesselFormula.lean/14-besselRealToPi_surjective.md#frag-6773b2b8) · `src/New/Spanning/Unfolding/BesselFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-7de23412"></a>

@@ -40,17 +40,17 @@ content_hash: bb12ad7644af
 - [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d)
 
 **Used by:**
-- [`RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul`](22-RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul.md#frag-153c5db7)
-- [`RealPlaceSizes.haarRatio_le`](20-RealPlaceSizes.haarRatio_le.md#frag-1dae5306)
-- [`RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mul`](21-RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mu.md#frag-7aa614c4)
 - [`RealPlaceSizes.groupMeasure_eq_haarRatio_smul`](19-RealPlaceSizes.groupMeasure_eq_haarRatio_smul.md#frag-7e34a64f)
+- [`RealPlaceSizes.haarRatio_le`](20-RealPlaceSizes.haarRatio_le.md#frag-a8be5198)
+- [`RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mul`](21-RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mu.md#frag-8482f578)
+- [`RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul`](22-RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul.md#frag-d6eae4b3)
 <!-- /frag:links -->
 
 <a id="frag-fca3c605"></a>
 ## 1 · `RealPlaceSizes.haarRatio` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c37c8e7304b1 noted=c37c8e7304b1 -->

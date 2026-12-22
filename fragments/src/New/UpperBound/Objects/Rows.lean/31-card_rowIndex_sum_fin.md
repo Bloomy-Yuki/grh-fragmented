@@ -41,24 +41,24 @@ content_hash: b5093d4a67d9
 - [`card_rowIndex`](../LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 
 **Used by:**
+- [`two_mul_card_rowIndex_lt`](../../../Determinant/Norms/AdjointThetaLift.lean/34-two_mul_card_rowIndex_lt.md#frag-9092ca54) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`conjHolomorphicWeight_eq_add_kernelWeight`](../../../OneLift/ComparisonOperator/ExchangeData.lean/19-conjHolomorphicWeight_eq_add_kernelWeight.md#frag-6ab19ace) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`card_rowIndex_sum_fin_le_two_mul_n`](../../../OneLift/ComparisonOperator/GluingMaps.lean/05-card_firstFactorIndex_le_two_mul_n-and-1-more.md#frag-1836db74) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`paramsCorrespond_descentPair`](42-paramsCorrespond_descentPair.md#frag-1a3530b3)
+- [`hasColumnsBelow_colsPlus`](../../../OneLift/ComparisonOperator/GluingMaps.lean/09-hasColumnsBelow_colsPlus.md#frag-31dd6654) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`stdClassSum_gramForm_eq_zero_of_mem_falseLiftsAt`](../../../OneLift/ComparisonOperator/GluingMaps.lean/47-stdClassSum_gramForm_eq_zero_of_mem_falseLiftsAt.md#frag-1d718ccf) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`sum_slice_eq_zero_of_mem_falseLiftsAt`](../../../OneLift/ComparisonOperator/GluingMaps.lean/48-sum_slice_eq_zero_of_mem_falseLiftsAt.md#frag-2be2719d) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`hasColumnsBelow_colsPlus`](../../../OneLift/ComparisonOperator/GluingMaps.lean/09-hasColumnsBelow_colsPlus.md#frag-31dd6654) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`isParam_paramV`](41-isParam_paramV.md#frag-3f9b03df)
-- [`conjHolomorphicWeight_eq_add_kernelWeight`](../../../OneLift/ComparisonOperator/ExchangeData.lean/19-conjHolomorphicWeight_eq_add_kernelWeight.md#frag-6ab19ace) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
-- [`hcParameter_descentPair_sub`](40-hcParameter_descentPair_sub.md#frag-7a1588ff)
-- [`hcParameter_descentPair`](36-hcParameter_descentPair.md#frag-8b403a57)
-- [`two_mul_card_rowIndex_lt`](../../../Determinant/Norms/AdjointThetaLift.lean/34-two_mul_card_rowIndex_lt.md#frag-9092ca54) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`sum_Ioo_posRank_columnCount_descentPair`](35-sum_Ioo_posRank_columnCount_descentPair.md#frag-f02a981b)
+- [`hcParameter_descentPair`](36-hcParameter_descentPair.md#frag-8b403a57)
+- [`hcParameter_descentPair_sub`](40-hcParameter_descentPair_sub.md#frag-7a1588ff)
+- [`isParam_paramV`](41-isParam_paramV.md#frag-3f9b03df)
+- [`paramsCorrespond_descentPair`](42-paramsCorrespond_descentPair.md#frag-1a3530b3)
 <!-- /frag:links -->
 
 <a id="frag-07cb53f2"></a>
 ## 1 · `card_rowIndex_sum_fin` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0967934e9665 noted=0967934e9665 -->

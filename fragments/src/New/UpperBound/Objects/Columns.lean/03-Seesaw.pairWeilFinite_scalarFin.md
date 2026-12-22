@@ -56,7 +56,7 @@ content_hash: e3af6aa8a9e7
 ## 1 · `Seesaw.pairWeilFinite_scalarFin` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a46750857ef9 noted=a46750857ef9 -->

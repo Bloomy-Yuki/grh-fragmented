@@ -27,7 +27,7 @@
 | 15 | [`_root_.New.Data.isEigenform_of_hasHeckePolyAt`](15-_root_.New.Data.isEigenform_of_hasHeckePolyAt.md) | theorem | 486–497 | — | — | ⬜ | *not described yet* |
 | 16 | [`exists_isMainSummand_descentPair`](16-exists_isMainSummand_descentPair.md) | theorem | 500–593 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [RowsAndColumnsFromLabels.lean](../RowsAndColumnsFromLabels.lean/README.md) · [ExchangeData.lean](../../../OneLift/ComparisonOperator/ExchangeData.lean/README.md) · [SpanningTheorem.lean](../../../Spanning/SecondMoment/SpanningTheorem.lean/README.md)
+**Uses files:** [`src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`](../RowsAndColumnsFromLabels.lean/README.md) · [`src/New/OneLift/ComparisonOperator/ExchangeData.lean`](../../../OneLift/ComparisonOperator/ExchangeData.lean/README.md) · [`src/New/Spanning/SecondMoment/SpanningTheorem.lean`](../../../Spanning/SecondMoment/SpanningTheorem.lean/README.md)
 
-**Used by files:** [FitTwistsExist.lean](../../FitTwistsExist.lean/README.md)
+**Used by files:** [`src/New/Congruences/FitTwistsExist.lean`](../../FitTwistsExist.lean/README.md)
 <!-- /frag:index -->

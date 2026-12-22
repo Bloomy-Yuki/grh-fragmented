@@ -43,21 +43,21 @@ content_hash: e8f1b3fb52e7
 - [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`isDenseFamily_of_isChartPresentation`](24-isDenseFamily_of_isChartPresentation.md#frag-0c6cbe1d)
 - [`flat_of_isChartPresentation`](22-flat_of_isChartPresentation.md#frag-2b13642d)
-- [`IsChartPresentation.mem_ker_stalk_iff`](26-IsChartPresentation.mem_ker_stalk_iff.md#frag-2f10d234)
-- [`exists_isFlatClosure`](31-exists_isFlatClosure.md#frag-5318b35a)
-- [`exists_isHomogeneousCoords_of_ker_le_ker`](30-exists_isHomogeneousCoords_of_ker_le_ker.md#frag-9cbf1e1c)
-- [`flat_snd_and_iInf_ker_eq_of_isCutOutAt`](29-flat_snd_and_iInf_ker_eq_of_isCutOutAt.md#frag-b9d76ae2)
-- [`IsChartPresentation.ker_le_ker_iff`](25-IsChartPresentation.ker_le_ker_iff.md#frag-c8b70b0e)
 - [`isReduced_of_isChartPresentation`](23-isReduced_of_isChartPresentation.md#frag-f4acac92)
+- [`isDenseFamily_of_isChartPresentation`](24-isDenseFamily_of_isChartPresentation.md#frag-0c6cbe1d)
+- [`IsChartPresentation.ker_le_ker_iff`](25-IsChartPresentation.ker_le_ker_iff.md#frag-c8b70b0e)
+- [`IsChartPresentation.mem_ker_stalk_iff`](26-IsChartPresentation.mem_ker_stalk_iff.md#frag-2f10d234)
+- [`flat_snd_and_iInf_ker_eq_of_isCutOutAt`](29-flat_snd_and_iInf_ker_eq_of_isCutOutAt.md#frag-b9d76ae2)
+- [`exists_isHomogeneousCoords_of_ker_le_ker`](30-exists_isHomogeneousCoords_of_ker_le_ker.md#frag-9cbf1e1c)
+- [`exists_isFlatClosure`](31-exists_isFlatClosure.md#frag-5318b35a)
 <!-- /frag:links -->
 
 <a id="frag-cfe38127"></a>
 ## 1 · `IsChartPresentation` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0eaa77829aa7 noted=0eaa77829aa7 -->

@@ -44,10 +44,10 @@ content_hash: 9414e551e39f
 - [`IsAbsIntegrallyClosed`](../../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-bc7e9f28) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 
 **Used by:**
-- [`absIntegrallyClosedSubrings.isSplitting_of_integralClosureAdjoin`](27-absIntegrallyClosedSubrings.isSplitting_of_integralClosureAd.md#frag-4bbb3260)
 - [`IsAbsIntegrallyClosed.isLocalization_away_integralClosureAdjoin`](17-IsAbsIntegrallyClosed.isLocalization_away_integralClosureAdj.md#frag-879f6b26)
-- [`absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietorisExact`](30-absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietor.md#frag-9badc9a3)
 - [`isIntegral_adjoin_pair_of_le_sup`](18-isIntegral_adjoin_pair_of_le_sup.md#frag-a961825d)
+- [`absIntegrallyClosedSubrings.isSplitting_of_integralClosureAdjoin`](27-absIntegrallyClosedSubrings.isSplitting_of_integralClosureAd.md#frag-4bbb3260)
+- [`absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietorisExact`](30-absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietor.md#frag-9badc9a3)
 <!-- /frag:links -->
 
 <a id="frag-e49eec28"></a>

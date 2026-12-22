@@ -40,15 +40,15 @@ content_hash: 6982296b08da
 - [`E_apply_E_apply`](../RepresentationsAndCasimirs.lean/10-map_single_mul_single-and-3-more.md#frag-448040fb) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 
 **Used by:**
-- [`HCParam.IsKHighest.E_self_word_eq_smul`](06-HCParam.IsKHighest.E_self_word_eq_smul.md#frag-8a2f2316)
 - [`HCParam.exists_highest_vector`](04-HCParam.exists_highest_vector.md#frag-98d4051f)
+- [`HCParam.IsKHighest.E_self_word_eq_smul`](06-HCParam.IsKHighest.E_self_word_eq_smul.md#frag-8a2f2316)
 <!-- /frag:links -->
 
 <a id="frag-e1761399"></a>
 ## 1 · `GlModule.E_self_E_apply_eq_smul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=caff020e7e46 noted=caff020e7e46 -->

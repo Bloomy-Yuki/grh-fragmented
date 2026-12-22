@@ -50,7 +50,7 @@ content_hash: 9e14f6736e6d
 ## 1 · `weylOn_apply_of_swapped` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d5c1f196df5d noted=d5c1f196df5d -->

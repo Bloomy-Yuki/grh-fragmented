@@ -43,8 +43,8 @@ content_hash: 6703d87c0abb
 - [`glMultiplier_map_star`](42-glMultiplier_map_star.md#frag-1bd6d600)
 
 **Used by:**
-- [`glMultiplier_star_inv_mul`](47-glMultiplier_star_inv_mul.md#frag-2070e61e)
 - [`vacuumCoeff_ofSplitPlace_uniformizer_zpow`](../../../SiegelWeil/RallisInner/SharpData.lean/31-vacuumCoeff_ofSplitPlace_uniformizer_zpow.md#frag-517f9bb3) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`glMultiplier_star_inv_mul`](47-glMultiplier_star_inv_mul.md#frag-2070e61e)
 - [`finMultiplier_inv`](53-finMultiplier_inv.md#frag-6d855a66)
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 6703d87c0abb
 ## 1 · `glMultiplier_star` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cca57775ea60 noted=cca57775ea60 -->

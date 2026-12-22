@@ -48,12 +48,12 @@ content_hash: 45a1aa475b1e
 - [`orderOf_chiMLocal`](../../../Derivatives/Field/ChosenPlaces.lean/10-chiMLocal_of_isChosen-and-2-more.md#frag-5f3aab13) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 
 **Used by:**
+- [`isRamified_squarePair`](../../../Determinant/AuxiliaryForms/Turns.lean/24-isRamified_squarePair-and-4-more.md#frag-576618fc) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`isRamified_quotientPair`](../../../Determinant/Chain/Moduli.lean/17-quotientPair_character-and-1-more.md#frag-9d9eea6c) · `src/New/Determinant/Chain/Moduli.lean`
 - [`CriticalPair.IsMainPair.isRamified`](../../../Determinant/Twist/FitTwists.lean/05-CriticalPair.IsMainPair.isRamified.md#frag-03aba31e) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`isTameFor_twistedChiMPow`](../../../OneLift/ComparisonOperator/ExchangeData.lean/33-isTameFor_twistedChiMPow.md#frag-13fcf867) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`heightLe_inv_ratio`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/20-heightLe_inv_ratio.md#frag-3705544e) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`isRamified_squarePair`](../../../Determinant/AuxiliaryForms/Turns.lean/24-isRamified_squarePair-and-4-more.md#frag-576618fc) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`isRamified_lowerPoint_exchangePair`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/22-isRamified_lowerPoint_exchangePair.md#frag-9a6e7cf1) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`isRamified_quotientPair`](../../../Determinant/Chain/Moduli.lean/17-quotientPair_character-and-1-more.md#frag-9d9eea6c) · `src/New/Determinant/Chain/Moduli.lean`
 <!-- /frag:links -->
 
 <a id="frag-77e658e6"></a>

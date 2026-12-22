@@ -41,16 +41,16 @@ content_hash: c02fd36a096a
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`CharsAgree.disjoint_flagSpan_coe`](44-CharsAgree.disjoint_flagSpan_coe.md#frag-247c8301)
-- [`_root_.New.NormOnePairOccursFrom.flagSpan_one_sup_commonIsotropic`](40-_root_.New.NormOnePairOccursFrom.flagSpan_one_sup_commonIsot.md#frag-2cf7dd4b)
-- [`finrank_flagSpan_coe`](36-finrank_flagSpan_coe.md#frag-4ff98fb1)
-- [`CharsAgree.disjoint_flagSpan_one`](43-CharsAgree.disjoint_flagSpan_one.md#frag-50a882f3)
-- [`CharsAgree.add_finrank_commonIsotropic_eq`](46-CharsAgree.add_finrank_commonIsotropic_eq.md#frag-74f0cc56)
-- [`HasCellRank.exists_mem_commonIsotropic`](../../RemainingTerms/Denominators.lean/07-HasCellRank.exists_mem_commonIsotropic.md#frag-758c4fc4) · `src/New/Spanning/RemainingTerms/Denominators.lean`
+- [`HasCellRank.exists_mem_commonIsotropic`](../../RemainingTerms/Denominators.lean/07-HasCellRank.exists_mem_commonIsotropic.md#frag-bc7e2588) · `src/New/Spanning/RemainingTerms/Denominators.lean`
 - [`mem_flagSpan`](34-mem_flagSpan.md#frag-8182ffb0)
-- [`HasCellRank.flagSpan_one_sup_commonIsotropic`, `CharsAgree.disjoint_flagSpan_one_commonIsotropic`, `HasCellRank.flagSpan_coe_sup_commonIsotropic`, `CharsAgree.disjoint_flagSpan_coe_commonIsotropic`](45-HasCellRank.flagSpan_one_sup_commonIsotropic-and-3-more.md#frag-8f81871d)
-- [`_root_.New.NormOnePairOccursFrom.flagSpan_coe_sup_commonIsotropic`](39-_root_.New.NormOnePairOccursFrom.flagSpan_coe_sup_commonIsot.md#frag-97345f56)
+- [`finrank_flagSpan_coe`](36-finrank_flagSpan_coe.md#frag-aec6cbf9)
 - [`flagSpan_sup_eq_isotropicSpan`](38-flagSpan_sup_eq_isotropicSpan.md#frag-ae1d7397)
+- [`_root_.New.NormOnePairOccursFrom.flagSpan_coe_sup_commonIsotropic`](39-_root_.New.NormOnePairOccursFrom.flagSpan_coe_sup_commonIsot.md#frag-97345f56)
+- [`_root_.New.NormOnePairOccursFrom.flagSpan_one_sup_commonIsotropic`](40-_root_.New.NormOnePairOccursFrom.flagSpan_one_sup_commonIsot.md#frag-2cf7dd4b)
+- [`CharsAgree.disjoint_flagSpan_one`](43-CharsAgree.disjoint_flagSpan_one.md#frag-50a882f3)
+- [`CharsAgree.disjoint_flagSpan_coe`](44-CharsAgree.disjoint_flagSpan_coe.md#frag-247c8301)
+- [`HasCellRank.flagSpan_one_sup_commonIsotropic`, `HasCellRank.flagSpan_coe_sup_commonIsotropic`, `CharsAgree.disjoint_flagSpan_one_commonIsotropic`, `CharsAgree.disjoint_flagSpan_coe_commonIsotropic`](45-HasCellRank.flagSpan_one_sup_commonIsotropic-and-3-more.md#frag-8f81871d)
+- [`CharsAgree.add_finrank_commonIsotropic_eq`](46-CharsAgree.add_finrank_commonIsotropic_eq.md#frag-74f0cc56)
 - [`flagSpan_zero`](56-mem_remainingTerms_iff-and-2-more.md#frag-ccf89d9d)
 - [`_root_.New.NormOnePairOccursFrom.notMem_remainingTerms`](57-_root_.New.NormOnePairOccursFrom.notMem_remainingTerms.md#frag-dea6012c)
 <!-- /frag:links -->
@@ -59,7 +59,7 @@ content_hash: c02fd36a096a
 ## 1 · `flagSpan` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bdde28b13723 noted=bdde28b13723 -->

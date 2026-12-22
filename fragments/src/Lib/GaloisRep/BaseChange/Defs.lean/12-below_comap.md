@@ -40,10 +40,10 @@ content_hash: 1083e2e547c5
 - [`FinPlace.comap`, `FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`exists_ne_one_and_frobeniusAlgEquivOfAlgebraic_apply_eq`](../ShintaniLift.lean/07-exists_ne_one_and_frobeniusAlgEquivOfAlgebraic_apply_eq.md#frag-14f15a0b) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
-- [`isLocalMatching_proIwahori`](../IwahoriEigenforms.lean/21-isLocalMatching_proIwahori.md#frag-482253d0) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`mem_range_locMap_of_locMap_eq_self`](../IwahoriEigenforms.lean/16-mem_range_locMap_of_locMap_eq_self.md#frag-56f1b569) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`isLocalMatching_proIwahori`](../IwahoriEigenforms.lean/21-isLocalMatching_proIwahori.md#frag-482253d0) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`apply_eq_of_twist_heckeSplit`](../PrimeDegreeTransfer.lean/26-apply_eq_of_twist_heckeSplit.md#frag-68afaf51) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`exists_ne_one_and_frobeniusAlgEquivOfAlgebraic_apply_eq`](../ShintaniLift.lean/07-exists_ne_one_and_frobeniusAlgEquivOfAlgebraic_apply_eq.md#frag-14f15a0b) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 - [`isMatchingPairAbove_of_mem_biInvariantPairs`](../StepMatchingPairs.lean/14-isMatchingPairAbove_of_mem_biInvariantPairs.md#frag-9b6968b5) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 1083e2e547c5
 ## 1 · `below_comap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fad25bcb7ffa noted=fad25bcb7ffa -->

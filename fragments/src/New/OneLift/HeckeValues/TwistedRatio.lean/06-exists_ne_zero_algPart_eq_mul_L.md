@@ -51,8 +51,8 @@ content_hash: dd63f737edaa
 - [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 
 **Used by:**
-- [`exists_integralAlgebraicPart_eq_mul_L`](10-exists_integralAlgebraicPart_eq_mul_L.md#frag-5f98a3e1)
 - [`exists_algPart_eq_mul_L`](07-exists_algPart_eq_mul_L.md#frag-e68620d8)
+- [`exists_integralAlgebraicPart_eq_mul_L`](10-exists_integralAlgebraicPart_eq_mul_L.md#frag-5f98a3e1)
 <!-- /frag:links -->
 
 <a id="frag-51b3232f"></a>

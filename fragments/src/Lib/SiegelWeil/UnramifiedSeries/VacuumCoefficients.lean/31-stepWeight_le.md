@@ -45,8 +45,8 @@ content_hash: 4f3222b107c7
 - [`card_neighbourResidues_sq_le`](../../NeighbourLattices.lean/12-card_neighbourResidues_sq_le.md#frag-4db4e84c) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
 
 **Used by:**
-- [`stepWeight_le_two_mul_inv`](33-stepWeight_le_two_mul_inv.md#frag-13372092)
 - [`tsum_stepWeight_conjClosure_singleton_le`](32-tsum_stepWeight_conjClosure_singleton_le.md#frag-8e53588f)
+- [`stepWeight_le_two_mul_inv`](33-stepWeight_le_two_mul_inv.md#frag-13372092)
 <!-- /frag:links -->
 
 <a id="frag-de30b966"></a>

@@ -47,17 +47,17 @@ content_hash: 4f51e0eb586b
 - [`SplitTameChar.readsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 
 **Used by:**
-- [`exists_planeConstantTerm_eq_integral`](29-exists_planeConstantTerm_eq_integral.md#frag-104e9a97)
-- [`exists_zetaIntegral`](30-exists_zetaIntegral.md#frag-4b98def3)
 - [`homSlice_zero_planeDatum`](06-homSlice_zero_planeDatum.md#frag-681fab1d)
 - [`exists_lineValue_eq`](16-exists_lineValue_eq.md#frag-cae32059)
+- [`exists_planeConstantTerm_eq_integral`](29-exists_planeConstantTerm_eq_integral.md#frag-104e9a97)
+- [`exists_zetaIntegral`](30-exists_zetaIntegral.md#frag-4b98def3)
 <!-- /frag:links -->
 
 <a id="frag-bc5787e8"></a>
 ## 1 · `planeDatum` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0f986cb00b4d noted=0f986cb00b4d -->

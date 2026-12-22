@@ -47,7 +47,7 @@ content_hash: 1ac735555a63
 ## 1 · `exists_locConst_eq_const` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0407ed70b48c noted=0407ed70b48c -->

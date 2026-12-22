@@ -38,8 +38,8 @@ content_hash: ea456d233ace
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsComparisonOperator.norm_map_det_liftCompression_le`](27-IsComparisonOperator.norm_map_det_liftCompression_le.md#frag-c929bd04)
 - [`IsComparisonOperator.norm_padic_det_liftCompression_le`](26-IsComparisonOperator.norm_padic_det_liftCompression_le.md#frag-ce1d2dde)
+- [`IsComparisonOperator.norm_map_det_liftCompression_le`](27-IsComparisonOperator.norm_map_det_liftCompression_le.md#frag-c929bd04)
 <!-- /frag:links -->
 
 <a id="frag-6ff112cc"></a>

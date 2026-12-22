@@ -41,15 +41,15 @@ content_hash: 39ec975ff9cb
 - [`secondBlock`](19-firstFrame-and-5-more.md#frag-ed8b303e)
 
 **Used by:**
-- [`integral_blockEmb_eq_zero_of_descentsVanish`](39-integral_blockEmb_eq_zero_of_descentsVanish.md#frag-bde98316)
 - [`DescentsVanish.integral_frameChar_mul_blockPeriod_eq_zero`](35-DescentsVanish.integral_frameChar_mul_blockPeriod_eq_zero.md#frag-c3c3d909)
+- [`integral_blockEmb_eq_zero_of_descentsVanish`](39-integral_blockEmb_eq_zero_of_descentsVanish.md#frag-bde98316)
 <!-- /frag:links -->
 
 <a id="frag-811203d5"></a>
 ## 1 · `blockQuotMeasure` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1aa8958325b5 noted=1aa8958325b5 -->

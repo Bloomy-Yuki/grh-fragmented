@@ -43,8 +43,8 @@ content_hash: ad03fc2ab6b2
 - [`tangentCoords_zero`](10-tangentCoords_zero.md#frag-59013744)
 
 **Used by:**
-- [`IsInfinitesimal.nsmul_eq_zero`](23-IsInfinitesimal.nsmul_eq_zero.md#frag-18169e92)
 - [`IsInfinitesimal.eq_zero_of_nsmul_eq_zero`](22-IsInfinitesimal.eq_zero_of_nsmul_eq_zero.md#frag-80323dfb)
+- [`IsInfinitesimal.nsmul_eq_zero`](23-IsInfinitesimal.nsmul_eq_zero.md#frag-18169e92)
 <!-- /frag:links -->
 
 <a id="frag-8622040a"></a>

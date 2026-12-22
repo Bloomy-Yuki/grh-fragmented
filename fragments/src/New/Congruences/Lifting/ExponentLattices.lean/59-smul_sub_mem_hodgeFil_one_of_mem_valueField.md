@@ -51,7 +51,7 @@ content_hash: d9526c23cecc
 ## 1 · `smul_sub_mem_hodgeFil_one_of_mem_valueField` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8963925481b8 noted=8963925481b8 -->

@@ -40,16 +40,16 @@ content_hash: 9ff4edc2eec9
 - [`traceLeftIdeal`](13-traceLeftIdeal.md#frag-47113cfb)
 
 **Used by:**
-- [`tieIdeal_le`](35-tieIdeal_le.md#frag-36b6e95c)
 - [`smul_one_mem_traceLeftIdeal`](33-smul_one_mem_traceLeftIdeal.md#frag-b2e98672)
 - [`tie_mem_traceLeftIdeal`](34-tie_mem_traceLeftIdeal.md#frag-e7af396a)
+- [`tieIdeal_le`](35-tieIdeal_le.md#frag-36b6e95c)
 <!-- /frag:links -->
 
 <a id="frag-edde15ff"></a>
 ## 1 · `mem_traceLeftIdeal_of_forall` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0cdabc2dcff5 noted=0cdabc2dcff5 -->

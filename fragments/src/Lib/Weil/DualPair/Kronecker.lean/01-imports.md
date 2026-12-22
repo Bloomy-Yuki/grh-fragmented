@@ -35,16 +35,15 @@ content_hash: f6c9e811faa5
 <!-- frag:links -->
 **Source:** [`src/Lib/Weil/DualPair/Kronecker.lean` L2–23](../../../../../../src/Lib/Weil/DualPair/Kronecker.lean#L2-L23) · **File overview:** [Kronecker.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Groups/CongruenceSubgroups.lean`](../../../General/Groups/CongruenceSubgroups.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-08317219"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a7fb76323681 noted=a7fb76323681 -->
@@ -55,10 +54,7 @@ import Lib.General.Groups.CongruenceSubgroups
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-40eada6e"></a>

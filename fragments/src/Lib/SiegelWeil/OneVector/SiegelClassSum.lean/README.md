@@ -32,7 +32,7 @@
 | 20 | [`New.norm_sub_one_le_of_normDensity_eq`](20-New.norm_sub_one_le_of_normDensity_eq.md) | lemma | 827–881 | — | — | ⬜ | *not described yet* |
 | 21 | [`New.abs_log_mass_ratio_sub_le`](21-New.abs_log_mass_ratio_sub_le.md) | lemma | 884–927 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [EntireLFunction.lean](../../../Analytic/EntireLFunction.lean/README.md) · [WeilRange.lean](../../Formula/WeilRange.lean/README.md) · [AdaptedSplitting.lean](../../../Weil/MixedModel/AdaptedSplitting.lean/README.md)
+**Uses files:** [`src/Lib/Analytic/EntireLFunction.lean`](../../../Analytic/EntireLFunction.lean/README.md) · [`src/Lib/SiegelWeil/Formula/WeilRange.lean`](../../Formula/WeilRange.lean/README.md) · [`src/Lib/Weil/MixedModel/AdaptedSplitting.lean`](../../../Weil/MixedModel/AdaptedSplitting.lean/README.md)
 
-**Used by files:** [SiegelTopBound.lean](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/README.md) · [FrameMass.lean](../../../../New/Spanning/Unfolding/FrameMass.lean/README.md)
+**Used by files:** [`src/New/Spanning/MainTerm/SiegelTopBound.lean`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/README.md) · [`src/New/Spanning/Unfolding/FrameMass.lean`](../../../../New/Spanning/Unfolding/FrameMass.lean/README.md)
 <!-- /frag:index -->

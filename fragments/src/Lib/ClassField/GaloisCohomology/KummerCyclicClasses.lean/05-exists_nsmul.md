@@ -40,23 +40,23 @@ content_hash: 089d54b30b66
 - [`ext`](02-ext.md#frag-330b9a07)
 
 **Used by:**
-- [`mem_range_powMonoidHom_of_kummerChar_eq_zero`](../../Global/ExistenceTheorem.lean/23-mem_range_powMonoidHom_of_kummerChar_eq_zero.md#frag-0415729b) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`kummerChar_ofBase_apply_eq_zero_of_mem_inertiaGroup`](../../Global/ExistenceTheorem.lean/20-kummerChar_ofBase_apply_eq_zero_of_mem_inertiaGroup.md#frag-192ec5f1) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`subgroupOf_comap_idelesPowAt_le_range_powMonoidHom`](../../Global/ExistenceTheorem.lean/24-subgroupOf_comap_idelesPowAt_le_range_powMonoidHom.md#frag-4f91f1da) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`IsTotallyPositive.exists_resH2_cyclicClass_eq_zero`](../../Global/AlbertBrauerHasseNoether.lean/06-IsTotallyPositive.exists_resH2_cyclicClass_eq_zero.md#frag-5532eff2) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`exists_kummer_cocycle`](18-exists_kummer_cocycle.md#frag-6e492efc)
-- [`IsLargeLevel.SplitPlaces.kummer_frob_liftToFixedField`](../../GreenbergWiles/SplitPrimeReciprocity.lean/20-IsLargeLevel.SplitPlaces.kummer_frob_liftToFixedField.md#frag-881332fb) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
-- [`eq_zero_of_evalCup_eq_zero_of_trivialOn`](../../LocalDuality/DualityInequality.lean/05-eq_zero_of_evalCup_eq_zero_of_trivialOn.md#frag-a516dbb0) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`IsTotallyPositive.exists_resH2_cyclicClass_eq_zero`](../../Global/AlbertBrauerHasseNoether.lean/06-IsTotallyPositive.exists_resH2_cyclicClass_eq_zero.md#frag-5532eff2) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`kummerChar_ofBase_apply_eq_zero_of_mem_inertiaGroup`](../../Global/ExistenceTheorem.lean/20-kummerChar_ofBase_apply_eq_zero_of_mem_inertiaGroup.md#frag-192ec5f1) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`mem_range_powMonoidHom_of_kummerChar_eq_zero`](../../Global/ExistenceTheorem.lean/23-mem_range_powMonoidHom_of_kummerChar_eq_zero.md#frag-0415729b) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`subgroupOf_comap_idelesPowAt_le_range_powMonoidHom`](../../Global/ExistenceTheorem.lean/24-subgroupOf_comap_idelesPowAt_le_range_powMonoidHom.md#frag-4f91f1da) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`kummer_eq_zero_of_mem_inertiaGroup`](../../GreenbergWiles/SplitPrimeReciprocity.lean/15-kummer_eq_zero_of_mem_inertiaGroup.md#frag-ac5052eb) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
-- [`card_kummer_cocycles`](../../LocalDuality/KummerFiniteness.lean/08-card_kummer_cocycles.md#frag-b522362b) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
+- [`IsLargeLevel.SplitPlaces.kummer_frob_liftToFixedField`](../../GreenbergWiles/SplitPrimeReciprocity.lean/20-IsLargeLevel.SplitPlaces.kummer_frob_liftToFixedField.md#frag-881332fb) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_valuation`](../../GreenbergWiles/SplitPrimeReciprocity.lean/27-IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_v.md#frag-e40dfe21) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
+- [`eq_zero_of_evalCup_eq_zero_of_trivialOn`](../../LocalDuality/DualityInequality.lean/05-eq_zero_of_evalCup_eq_zero_of_trivialOn.md#frag-a516dbb0) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`card_kummer_cocycles`](../../LocalDuality/KummerFiniteness.lean/08-card_kummer_cocycles.md#frag-b522362b) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
 <!-- /frag:links -->
 
 <a id="frag-76664a9e"></a>
 ## 1 · `exists_nsmul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2ca616e76ddc noted=2ca616e76ddc -->

@@ -30,7 +30,7 @@
 | 18 | [`hasLeftInv_submatrix_of_survives`](18-hasLeftInv_submatrix_of_survives.md) | lemma | 754–799 | — | — | ⬜ | *not described yet* |
 | 19 | [`exists_agreesWithStringMap`](19-exists_agreesWithStringMap.md) | lemma | 802–863 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [UnfoldingInStages.lean](../../../Adelic/QuotientMeasure/UnfoldingInStages.lean/README.md) · [WeilAction.lean](../../DualPair/WeilAction.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`](../../../Adelic/QuotientMeasure/UnfoldingInStages.lean/README.md) · [`src/Lib/Weil/DualPair/WeilAction.lean`](../../DualPair/WeilAction.lean/README.md)
 
-**Used by files:** [ConstantTerm.lean](../ConstantTerm.lean/README.md) · [RealAndFinitePoints.lean](../RealAndFinitePoints.lean/README.md) · [IntegralAsCosetSum.lean](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/README.md)
+**Used by files:** [`src/Lib/Weil/Periods/ConstantTerm.lean`](../ConstantTerm.lean/README.md) · [`src/Lib/Weil/Periods/RealAndFinitePoints.lean`](../RealAndFinitePoints.lean/README.md) · [`src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/README.md)
 <!-- /frag:index -->

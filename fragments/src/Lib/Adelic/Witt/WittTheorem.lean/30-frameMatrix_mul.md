@@ -42,18 +42,18 @@ content_hash: af73046a7339
 - [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
+- [`exists_mem_besselU_frameMatrix_eq`](../../../DiscreteSeries/Bessel/Basic.lean/07-exists_mem_besselU_frameMatrix_eq.md#frag-5048880a) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`measurePreserving_freeEntries_besselHaar`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/18-measurePreserving_freeEntries_besselHaar.md#frag-aafeb073) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`besselS_le_normalizer_besselU0`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/14-besselS_le_normalizer_besselU0.md#frag-5779213b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`New.lintegral_mul_le_of_frameMatrix_le`](../../../../New/Spanning/Bessel/SobolevBound.lean/03-New.lintegral_mul_le_of_frameMatrix_le.md#frag-203b0918) · `src/New/Spanning/Bessel/SobolevBound.lean`
 - [`IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/16-IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset.md#frag-46a51622) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`exists_mem_besselU_frameMatrix_eq`](../../../DiscreteSeries/Bessel/Basic.lean/07-exists_mem_besselU_frameMatrix_eq.md#frag-5048880a) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
-- [`besselS_le_normalizer_besselU0`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/14-besselS_le_normalizer_besselU0.md#frag-5779213b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`measurePreserving_freeEntries_besselHaar`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/18-measurePreserving_freeEntries_besselHaar.md#frag-aafeb073) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 <!-- /frag:links -->
 
 <a id="frag-7222b0bb"></a>
 ## 1 · `frameMatrix_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=690b767ec5f2 noted=690b767ec5f2 -->

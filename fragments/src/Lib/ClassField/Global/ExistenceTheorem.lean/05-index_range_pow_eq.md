@@ -41,15 +41,15 @@ content_hash: cac320c5e267
 
 **Used by:**
 - [`index_pow_local_le`](06-index_pow_local_le.md#frag-2e92e566)
-- [`grunwald`](../../Grunwald.lean/05-grunwald.md#frag-6589ee0b) · `src/Lib/ClassField/Grunwald.lean`
 - [`index_sup_idelesPowAt_le`](12-index_sup_idelesPowAt_le.md#frag-fb654e0f)
+- [`grunwald`](../../Grunwald.lean/05-grunwald.md#frag-6589ee0b) · `src/Lib/ClassField/Grunwald.lean`
 <!-- /frag:links -->
 
 <a id="frag-6a3b8090"></a>
 ## 1 · `index_range_pow_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=61a2dca70c29 noted=61a2dca70c29 -->

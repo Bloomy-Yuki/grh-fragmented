@@ -49,16 +49,16 @@ content_hash: c8e280980cb6
 - [`twistIdele`](../UnfoldingStages.lean/32-twistIdele.md#frag-6fb128af) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 
 **Used by:**
+- [`exists_isStageCut`](05-exists_isStageCut.md#frag-f7d0d30e)
 - [`isStageCut_cutPoints`](07-isStageCut_cutPoints.md#frag-79b232fd)
 - [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](../SeesawIdentity.lean/16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`exists_isStageCut`](05-exists_isStageCut.md#frag-f7d0d30e)
 <!-- /frag:links -->
 
 <a id="frag-ded3de8c"></a>
 ## 1 · `IsStageCut` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=889e1f3ae85b noted=889e1f3ae85b -->

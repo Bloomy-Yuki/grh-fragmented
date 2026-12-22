@@ -60,7 +60,7 @@ content_hash: cdf92dc9ff24
 ## 1 · `sum_heckePolyCoeff_smul_pairWeil_transposeGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=efcfee918afd noted=efcfee918afd -->

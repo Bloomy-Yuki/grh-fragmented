@@ -40,15 +40,15 @@ content_hash: bcf7a21c6408
 - [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`polyAction_mem_dividedPowerLattice`](17-polyAction_mem_dividedPowerLattice.md#frag-53f09c34)
 - [`dividedPowerLattice_le_monomialLattice`](11-dividedPowerLattice_le_monomialLattice.md#frag-d2b3df8a)
+- [`polyAction_mem_dividedPowerLattice`](17-polyAction_mem_dividedPowerLattice.md#frag-53f09c34)
 <!-- /frag:links -->
 
 <a id="frag-d5a9c999"></a>
 ## 1 · `dividedPowerLattice` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=acc109571bdc noted=acc109571bdc -->

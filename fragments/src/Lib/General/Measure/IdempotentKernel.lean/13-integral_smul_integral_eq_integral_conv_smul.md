@@ -42,8 +42,8 @@ content_hash: daa9f12ea047
 - [`integrable_mul_smul_comp_mul`](11-integrable_mul_smul_comp_mul.md#frag-c0ae4b1d)
 
 **Used by:**
-- [`kernel_operator_idempotent`](../../../DiscreteSeries/CuspKernel.lean/07-kernel_operator_idempotent.md#frag-2b83d546) · `src/Lib/DiscreteSeries/CuspKernel.lean`
 - [`realConv_realConv`](../../../Adelic/AutomorphicForms/RealConvolution.lean/13-realConv_realConv.md#frag-4822180b) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`kernel_operator_idempotent`](../../../DiscreteSeries/CuspKernel.lean/07-kernel_operator_idempotent.md#frag-2b83d546) · `src/Lib/DiscreteSeries/CuspKernel.lean`
 - [`integral_conv`](14-integral_conv.md#frag-776354c7)
 <!-- /frag:links -->
 

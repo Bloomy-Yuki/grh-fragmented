@@ -53,16 +53,16 @@ content_hash: e6618e96522c
 - [`trivialLift`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-5fb6ca57) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 
 **Used by:**
-- [`exists_isTestForm_inner_kernelForm_eq`](15-exists_isTestForm_inner_kernelForm_eq.md#frag-080db785)
 - [`CriticalPair.trivialLiftClassSum_mem`](07-CriticalPair.trivialLiftClassSum_mem.md#frag-5f3c755c)
-- [`CriticalPair.smul_apply_trivialLiftClassSum`](08-CriticalPair.smul_apply_trivialLiftClassSum.md#frag-6445269f)
+- [`CriticalPair.smul_apply_trivialLiftClassSum`](08-CriticalPair.smul_apply_trivialLiftClassSum.md#frag-a36dc2d4)
+- [`exists_isTestForm_inner_kernelForm_eq`](15-exists_isTestForm_inner_kernelForm_eq.md#frag-080db785)
 <!-- /frag:links -->
 
 <a id="frag-49cd6dd7"></a>
 ## 1 · `CriticalPair.trivialLiftClassSum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=38e55ff544dc noted=38e55ff544dc -->

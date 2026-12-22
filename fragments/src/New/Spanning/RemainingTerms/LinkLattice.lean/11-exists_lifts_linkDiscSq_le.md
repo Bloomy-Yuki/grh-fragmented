@@ -75,8 +75,8 @@ content_hash: 702e213c3b40
 - [`ne_zero_and_le_of_dvd`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/03-ne_zero_and_le_of_dvd.md#frag-3e3ebd24) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
 
 **Used by:**
-- [`exists_hasLevelLifts_linkDiscSq_le`](26-exists_hasLevelLifts_linkDiscSq_le.md#frag-04e61e24)
 - [`isotropicRowsIndex_mul_torsionIndex_ne_zero`](12-isotropicRowsIndex_mul_torsionIndex_ne_zero.md#frag-81e9a8ce)
+- [`exists_hasLevelLifts_linkDiscSq_le`](26-exists_hasLevelLifts_linkDiscSq_le.md#frag-04e61e24)
 <!-- /frag:links -->
 
 <a id="frag-6f06ba3b"></a>

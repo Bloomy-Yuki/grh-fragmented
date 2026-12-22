@@ -50,7 +50,7 @@ content_hash: 266b0a852888
 ## 1 · `frameMatrix_liftUnitriangular` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=03c00025796b noted=03c00025796b -->

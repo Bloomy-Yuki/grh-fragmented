@@ -41,15 +41,15 @@ content_hash: 41a8ef1fac85
 - [`paddedLeading`, `isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 
 **Used by:**
-- [`HasCellRank.exists_framePartX₀_sub_eq`](../FrameParts.lean/25-HasCellRank.exists_framePartX0_sub_eq.md#frag-29634c25) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`mul_adjugate_mul_isotropicRows`](24-mul_adjugate_mul_isotropicRows.md#frag-5fe44989)
+- [`HasCellRank.exists_framePartX₀_sub_eq`](../FrameParts.lean/25-HasCellRank.exists_framePartX0_sub_eq.md#frag-29634c25) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 <!-- /frag:links -->
 
 <a id="frag-a74b14d9"></a>
 ## 1 · `mul_paddedLeading_eq_submatrix_mul_isotropicRows` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3054d56173c1 noted=3054d56173c1 -->

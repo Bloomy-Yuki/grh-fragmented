@@ -41,6 +41,7 @@ content_hash: 997709499dcd
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`TestFunction.translate`](../TestFunction.lean/04-TestFunction.translate.md#frag-b057dc30) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
+- [`IsSmoothRep`](../../Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`principalLevel`](../../Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`exists_principalLevel_subset`](../../Unitary/CongruenceLevels.lean/14-exists_principalLevel_subset.md#frag-2c819c5a) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`principalLevel_le_stdLevel`, `isOpen_principalLevel`](../../Unitary/CongruenceLevels.lean/11-isOpen_principalLevel-and-1-more.md#frag-a01ab73d) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
   · obtain ⟨-, hu_right⟩ := h_sub hu
     conv_rhs => rw [← hu_right, TestFunction.translate_apply, inv_one, one_mul]
 ```
-<sub>`frag:4232cd28` · L74–89 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`TestFunction.translate`](../TestFunction.lean/04-TestFunction.translate.md#frag-b057dc30), [`principalLevel`](../../Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`exists_principalLevel_subset`](../../Unitary/CongruenceLevels.lean/14-exists_principalLevel_subset.md#frag-2c819c5a), [`principalLevel_le_stdLevel`](../../Unitary/CongruenceLevels.lean/11-isOpen_principalLevel-and-1-more.md#frag-a01ab73d), [`isOpen_principalLevel`](../../Unitary/CongruenceLevels.lean/11-isOpen_principalLevel-and-1-more.md#frag-72710739), [`TestFunction.translate_apply`](../TestFunction.lean/05-TestFunction.translate_apply.md#frag-10df84d9)</sub>
+<sub>`frag:4232cd28` · L74–89 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`TestFunction.translate`](../TestFunction.lean/04-TestFunction.translate.md#frag-b057dc30), [`IsSmoothRep`](../../Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`principalLevel`](../../Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`exists_principalLevel_subset`](../../Unitary/CongruenceLevels.lean/14-exists_principalLevel_subset.md#frag-2c819c5a), [`principalLevel_le_stdLevel`](../../Unitary/CongruenceLevels.lean/11-isOpen_principalLevel-and-1-more.md#frag-a01ab73d), [`isOpen_principalLevel`](../../Unitary/CongruenceLevels.lean/11-isOpen_principalLevel-and-1-more.md#frag-72710739), [`TestFunction.translate_apply`](../TestFunction.lean/05-TestFunction.translate_apply.md#frag-10df84d9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

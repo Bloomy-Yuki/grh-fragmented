@@ -48,8 +48,8 @@ content_hash: e65b8d4cfac3
 - [`IsOrthogonalBelow.congrBelow_mulVec`](../Lengths.lean/10-IsOrthogonalBelow.congrBelow_mulVec.md#frag-fe3d60d3) · `src/New/Spanning/Frames/Lengths.lean`
 
 **Used by:**
-- [`Gauge.sectionPoint_mem_vecsOfSize_of_isNear`](22-Gauge.sectionPoint_mem_vecsOfSize_of_isNear.md#frag-0f427076)
 - [`lintegral_depth_pow_section_le`](../Depth.lean/15-lintegral_depth_pow_section_le.md#frag-77cc934a) · `src/New/Spanning/Frames/Depth.lean`
+- [`Gauge.sectionPoint_mem_vecsOfSize_of_isNear`](22-Gauge.sectionPoint_mem_vecsOfSize_of_isNear.md#frag-0f427076)
 <!-- /frag:links -->
 
 <a id="frag-c7788bc8"></a>

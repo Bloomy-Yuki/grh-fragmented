@@ -42,8 +42,8 @@ content_hash: a067a9feb320
 
 **Used by:**
 - [`inf`](09-inf.md#frag-19b5f88d)
-- [`IsCohomDense.isCohomEquiv_of_bijective_on`](../../TorsionTheories.lean/28-IsCohomDense.isCohomEquiv_of_bijective_on.md#frag-7d13bd92) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`bijective_prod_map_sup_span_of_isCohomDense`](../ProperFunctors.lean/15-bijective_prod_map_sup_span_of_isCohomDense.md#frag-90cbca3c) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`IsCohomDense.isCohomEquiv_of_bijective_on`](../../TorsionTheories.lean/28-IsCohomDense.isCohomEquiv_of_bijective_on.md#frag-7d13bd92) · `src/Lib/Cohomology/TorsionTheories.lean`
 <!-- /frag:links -->
 
 <a id="frag-a207a3d0"></a>

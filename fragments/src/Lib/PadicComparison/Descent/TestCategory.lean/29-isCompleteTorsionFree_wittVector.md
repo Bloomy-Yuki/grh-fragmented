@@ -41,16 +41,16 @@ content_hash: 6afbaa738e44
 - [`subsingleton_wittVector`](27-IsReductionMod.surjective-and-2-more.md#frag-9f3299a7)
 
 **Used by:**
-- [`primitivePeriodMap_isBijective`](../../Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-c0fb78ce) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`isReductionMod_constantCoeff_and_isCompleteTorsionFree`](32-isReductionMod_constantCoeff_and_isCompleteTorsionFree.md#frag-e234f6f2)
+- [`primitivePeriodMap_isBijective`](../../Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 <!-- /frag:links -->
 
 <a id="frag-dc29f4ac"></a>
 ## 1 · `isCompleteTorsionFree_wittVector` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7276c381b485 noted=7276c381b485 -->

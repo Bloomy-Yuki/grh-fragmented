@@ -47,15 +47,15 @@ content_hash: ef4072dff14a
 - [`constantCoeff_negLogTheta`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-77a3ba83)
 
 **Used by:**
-- [`prod_rescale_theta_mem`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/23-prod_rescale_theta_mem.md#frag-30b4c979) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
 - [`expSubst_rescale_sub_mem_of_pow_eq_one`](../../FormalGroup/FormalParameter.lean/03-expSubst_rescale_sub_mem_of_pow_eq_one.md#frag-db0cbc85) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`prod_rescale_theta_mem`](../../../../New/Derivatives/Sharpness/LeastValuation.lean/23-prod_rescale_theta_mem.md#frag-30b4c979) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
 <!-- /frag:links -->
 
 <a id="frag-889a8a86"></a>
 ## 1 · `expSubst_sub_rescale_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=391360c2a362 noted=391360c2a362 -->

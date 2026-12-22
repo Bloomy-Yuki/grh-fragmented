@@ -27,7 +27,7 @@
 | 15 | [`goodForms_inf_eigenPart_eq_bot_of_eq_bot`](15-goodForms_inf_eigenPart_eq_bot_of_eq_bot.md) | lemma | 423–429 | — | — | ⬜ | *not described yet* |
 | 16 | [`targetDim_eq_finrank_goodForms_spaceW`](16-targetDim_eq_finrank_goodForms_spaceW.md) | theorem | 432–440 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CuspidalComparison.lean](../../../../Lib/Adelic/TraceFormula/CuspidalComparison.lean/README.md) · [CuspidalType.lean](../../../../Lib/Adelic/TraceFormula/CuspidalType.lean/README.md) · [AdjointThetaLift.lean](../../../Determinant/Norms/AdjointThetaLift.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`](../../../../Lib/Adelic/TraceFormula/CuspidalComparison.lean/README.md) · [`src/Lib/Adelic/TraceFormula/CuspidalType.lean`](../../../../Lib/Adelic/TraceFormula/CuspidalType.lean/README.md) · [`src/New/Determinant/Norms/AdjointThetaLift.lean`](../../../Determinant/Norms/AdjointThetaLift.lean/README.md)
 
-**Used by files:** [NormOfChain.lean](../../../Determinant/Chain/NormOfChain.lean/README.md) · [SpanningTheorem.lean](../../SecondMoment/SpanningTheorem.lean/README.md)
+**Used by files:** [`src/New/Determinant/Chain/NormOfChain.lean`](../../../Determinant/Chain/NormOfChain.lean/README.md) · [`src/New/Spanning/SecondMoment/SpanningTheorem.lean`](../../SecondMoment/SpanningTheorem.lean/README.md)
 <!-- /frag:index -->

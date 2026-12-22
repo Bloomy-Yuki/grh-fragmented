@@ -39,40 +39,40 @@ content_hash: 19626f3211b3
 - [`agreeWithOneOn`](10-agreeWithOneOn.md#frag-595602a9)
 
 **Used by:**
-- [`existsUnique_mul_unitriangular_mem`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/14-existsUnique_mul_unitriangular_mem.md#frag-088801d0) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`exists_row_reduction`](../../../LocalGL/Iwahori/ParahoricStructure.lean/21-exists_row_reduction.md#frag-27b32788) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
-- [`unipotent`](../../../Weil/Periods/Grading.lean/06-unipotent.md#frag-2b9ea3db) · `src/Lib/Weil/Periods/Grading.lean`
 - [`_root_.New.Shape.Form.unipotentBelow`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-2e9110de) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
-- [`exists_invAdjoint_unitriangular`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/13-exists_invAdjoint_unitriangular.md#frag-31d19111) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
-- [`unitriangularEquiv`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/06-unitriangularEquiv.md#frag-36d8402b) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
-- [`Shape.Form.besselU`](15-leadingMinor-and-8-more.md#frag-3d88acf5)
-- [`isCocompact_ratBessel`](../../../Weil/Periods/BesselIntegral.lean/04-isCocompact_ratBessel.md#frag-4634a575) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/16-IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset.md#frag-46a51622) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 - [`conj_mem_unitriangular`](13-conj_mem_unitriangular.md#frag-49dd2a07)
-- [`existsUnique_inv_mul_mem_proIwahori`](../../../LocalGL/Iwahori/HeckeDegrees.lean/07-existsUnique_inv_mul_mem_proIwahori.md#frag-5e366c27) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`Shape.Form.besselU`](15-leadingMinor-and-8-more.md#frag-3d88acf5)
 - [`mul_apply_sub_mul_apply_of_unitriangular`](../../../LocalGL/Iwahori/HeckeDegrees.lean/03-mul_apply_sub_mul_apply_of_unitriangular.md#frag-60e5fb31) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`card_unitriangular`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/07-unitriangularEquiv_symm_apply_of_lt-and-1-more.md#frag-6197675c) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
-- [`dominant_doubleCoset_mul`](../../../Shimura/TraceFormula/TestFunction.lean/04-dominant_doubleCoset_mul.md#frag-6fb66c57) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
-- [`mem_reducedImage_besselU`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/17-mem_reducedImage_besselU.md#frag-75744328) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
-- [`exists_unitriangular_mul_map_mem_matrix`](../../../Weil/Periods/BesselIntegral.lean/03-exists_unitriangular_mul_map_mem_matrix.md#frag-7918fbeb) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`det_firstEntry_reduceGL_eq_one_of_mem_proIwahori`](../../../../New/Congruences/FirstOrder/OnePrime.lean/31-det_firstEntry_reduceGL_eq_one_of_mem_proIwahori.md#frag-7aad5461) · `src/New/Congruences/FirstOrder/OnePrime.lean`
-- [`conj_unitriangular_mem_proIwahori`](../../../LocalGL/Iwahori/ParahoricStructure.lean/25-conj_unitriangular_mem_proIwahori.md#frag-7ccadd5b) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`existsUnique_inv_mul_mem_proIwahori`](../../../LocalGL/Iwahori/HeckeDegrees.lean/07-existsUnique_inv_mul_mem_proIwahori.md#frag-e805fce7) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul`](../../../LocalGL/Iwahori/HeckeDegrees.lean/08-heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul.md#frag-8e7f7fb7) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`exists_unitriangular_map_eq`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/08-exists_unitriangular_map_eq.md#frag-9236f7b3) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
-- [`card_reducedImage_besselU`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/19-card_reducedImage_besselU.md#frag-946f51ca) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
-- [`mem_proIwahori_iff_of_unitriangular`](../../../LocalGL/Iwahori/ParahoricStructure.lean/19-mem_proIwahori_iff_of_unitriangular.md#frag-9bd71ef2) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
-- [`compactMean_diagGL_compactMean_diagGL`](../../../LocalGL/Iwahori/ParahoricStructure.lean/26-compactMean_diagGL_compactMean_diagGL.md#frag-afd210da) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`proIwahori`](../../../LocalGL/Iwahori/ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
-- [`exists_twistedConj_mem_conjProIwahori`](../../../LocalGL/Iwahori/ParahoricStructure.lean/38-exists_twistedConj_mem_conjProIwahori.md#frag-b337b2e8) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`mem_proIwahori_iff_of_unitriangular`](../../../LocalGL/Iwahori/ParahoricStructure.lean/19-mem_proIwahori_iff_of_unitriangular.md#frag-9bd71ef2) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`exists_row_reduction`](../../../LocalGL/Iwahori/ParahoricStructure.lean/21-exists_row_reduction.md#frag-27b32788) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`exists_iwasawa_bruhat`](../../../LocalGL/Iwahori/ParahoricStructure.lean/22-exists_iwasawa_bruhat.md#frag-e1057ac8) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`exists_unipotent_conj_mem_proIwahori`](../../../LocalGL/Iwahori/ParahoricStructure.lean/24-exists_unipotent_conj_mem_proIwahori.md#frag-f318bebe) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`conj_unitriangular_mem_proIwahori`](../../../LocalGL/Iwahori/ParahoricStructure.lean/25-conj_unitriangular_mem_proIwahori.md#frag-7ccadd5b) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`compactMean_diagGL_compactMean_diagGL`](../../../LocalGL/Iwahori/ParahoricStructure.lean/26-compactMean_diagGL_compactMean_diagGL.md#frag-afd210da) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`exists_twistedConj_mem_conjProIwahori`](../../../LocalGL/Iwahori/ParahoricStructure.lean/38-exists_twistedConj_mem_conjProIwahori.md#frag-b337b2e8) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`dominant_doubleCoset_mul`](../../../Shimura/TraceFormula/TestFunction.lean/04-dominant_doubleCoset_mul.md#frag-6fb66c57) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
+- [`exists_unitriangular_mul_map_mem_matrix`](../../../Weil/Periods/BesselIntegral.lean/03-exists_unitriangular_mul_map_mem_matrix.md#frag-7918fbeb) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`isCocompact_ratBessel`](../../../Weil/Periods/BesselIntegral.lean/04-isCocompact_ratBessel.md#frag-4634a575) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`unipotent`](../../../Weil/Periods/Grading.lean/06-unipotent.md#frag-2b9ea3db) · `src/Lib/Weil/Periods/Grading.lean`
+- [`det_firstEntry_reduceGL_eq_one_of_mem_proIwahori`](../../../../New/Congruences/FirstOrder/OnePrime.lean/31-det_firstEntry_reduceGL_eq_one_of_mem_proIwahori.md#frag-7aad5461) · `src/New/Congruences/FirstOrder/OnePrime.lean`
+- [`unitriangularEquiv`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/06-unitriangularEquiv.md#frag-36d8402b) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
+- [`card_unitriangular`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/07-unitriangularEquiv_symm_apply_of_lt-and-1-more.md#frag-6197675c) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
+- [`exists_unitriangular_map_eq`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/08-exists_unitriangular_map_eq.md#frag-9236f7b3) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
+- [`exists_invAdjoint_unitriangular`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/13-exists_invAdjoint_unitriangular.md#frag-31d19111) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
+- [`mem_reducedImage_besselU`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/17-mem_reducedImage_besselU.md#frag-75744328) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
+- [`card_reducedImage_besselU`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/19-card_reducedImage_besselU.md#frag-946f51ca) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
+- [`existsUnique_mul_unitriangular_mem`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/14-existsUnique_mul_unitriangular_mem.md#frag-088801d0) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/16-IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset.md#frag-46a51622) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-1d4775f4"></a>
 ## 1 · `unitriangular` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=16df0a78d32e noted=16df0a78d32e -->

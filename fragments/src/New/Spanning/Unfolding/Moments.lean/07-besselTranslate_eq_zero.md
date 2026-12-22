@@ -49,7 +49,7 @@ content_hash: 942e9ac97daf
 ## 1 · `besselTranslate_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d2e5c239acc noted=8d2e5c239acc -->

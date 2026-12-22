@@ -39,28 +39,28 @@ content_hash: 074243082ccb
 
 **Used by:**
 - [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a)
-- [`mem_doubledBlock`, `card_doubledBlock`, `mem_centredBlock`, `card_centredBlock`](04-mem_doubledBlock-and-3-more.md#frag-1b7b8582)
-- [`normalisedJumps_eq_range_add_map`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/12-normalisedJumps_eq_range_add_map.md#frag-20eb3fd4) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`mem_doubledBlock`, `mem_centredBlock`, `card_doubledBlock`, `card_centredBlock`](04-mem_doubledBlock-and-3-more.md#frag-1b7b8582)
+- [`exists_matched_of_entries_eq`](07-exists_matched_of_entries_eq.md#frag-69de1dcb)
 - [`entries_eq_of_exists_matched`](08-entries_eq_of_exists_matched.md#frag-44e48788)
-- [`exists_matched_of_entries_eq`](07-exists_matched_of_entries_eq.md#frag-5067b29d)
-- [`New.IsHCParam.paramsCorrespond_iff`](../../../Weil/CompactLift/DefiniteThetaLift.lean/03-New.IsHCParam.paramsCorrespond_iff.md#frag-68bfc4b2) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`isBlockRule_iff_isMatch_of_le`](16-isBlockRule_iff_isMatch_of_le.md#frag-adba67ad)
 - [`IsBlockRule.neg`](18-IsBlockRule.neg.md#frag-b1d8e78b)
 - [`isBlockRule_iff_of_offsets`](22-isBlockRule_iff_of_offsets.md#frag-e0ec59f0)
-- [`isBlockRule_iff_of_character`](23-isBlockRule_iff_of_character.md#frag-250a3b35)
+- [`New.IsHCParam.paramsCorrespond_iff`](../../../Weil/CompactLift/DefiniteThetaLift.lean/03-New.IsHCParam.paramsCorrespond_iff.md#frag-68bfc4b2) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
+- [`normalisedJumps_eq_range_add_map`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/12-normalisedJumps_eq_range_add_map.md#frag-20eb3fd4) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`image_neg_centredBlock`](05-image_neg_centredBlock.md#frag-464b694c)
+- [`isBlockRule_iff_of_character`](23-isBlockRule_iff_of_character.md#frag-250a3b35)
 - [`isBlockRule_iff_of_character_conj`](24-isBlockRule_iff_of_character_conj.md#frag-83861480)
-- [`IsParam.image_eq_union_and_sign_ne_iff`](../../../../New/UpperBound/Objects/InsertBlock.lean/18-IsParam.image_eq_union_and_sign_ne_iff.md#frag-95e745d4) · `src/New/UpperBound/Objects/InsertBlock.lean`
 - [`block`](../../../../New/UpperBound/Objects/InsertBlock.lean/03-block-and-6-more.md#frag-cb428f69) · `src/New/UpperBound/Objects/InsertBlock.lean`
+- [`IsParam.image_eq_union_and_sign_ne_iff`](../../../../New/UpperBound/Objects/InsertBlock.lean/18-IsParam.image_eq_union_and_sign_ne_iff.md#frag-95e745d4) · `src/New/UpperBound/Objects/InsertBlock.lean`
 - [`IsParam.isBlockRule_neg_insert_of_up`](../../../../New/UpperBound/Objects/InsertBlock.lean/20-IsParam.isBlockRule_neg_insert_of_up.md#frag-ec187cb5) · `src/New/UpperBound/Objects/InsertBlock.lean`
+- [`shiftedEntry_injective`, `even_shiftedEntry_add_sub_one`](09-shiftedEntry_injective-and-1-more.md#frag-4135e85c)
 - [`centredParam_swap_std`](10-centredParam_swap_std.md#frag-0119efbf)
-- [`le_div_two_add_of_paramsCorrespond`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/09-le_div_two_add_of_paramsCorrespond.md#frag-0ab864e9) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`IsMatch.exists_row_of_le`](15-IsMatch.exists_row_of_le.md#frag-0cc34832)
-- [`even_shiftedEntry_add_sub_one`, `shiftedEntry_injective`](09-shiftedEntry_injective-and-1-more.md#frag-2be8ef46)
-- [`IsBlockRule.shift`](20-IsBlockRule.shift.md#frag-3372026e)
-- [`isMatch_std_iff`](12-isMatch_std_iff.md#frag-8ebce44b)
 - [`isMatchedPair_std_iff`](11-isMatchedPair_std_iff.md#frag-cc0613e4)
+- [`isMatch_std_iff`](12-isMatch_std_iff.md#frag-c99d8ee6)
+- [`IsMatch.exists_row_of_le`](15-IsMatch.exists_row_of_le.md#frag-0cc34832)
+- [`IsBlockRule.shift`](20-IsBlockRule.shift.md#frag-3372026e)
 - [`IsBlockRule.shiftedEntry_ne_zero`](21-IsBlockRule.shiftedEntry_ne_zero.md#frag-f4b66ac3)
+- [`le_div_two_add_of_paramsCorrespond`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/09-le_div_two_add_of_paramsCorrespond.md#frag-0ab864e9) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 <!-- /frag:links -->
 
 <a id="frag-082caf5b"></a>

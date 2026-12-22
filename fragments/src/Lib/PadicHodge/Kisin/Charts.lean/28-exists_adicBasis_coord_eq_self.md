@@ -44,8 +44,8 @@ content_hash: 5bfc17be0d2f
 - [`Lift.exists_adicBasis`](../../../General/Algebra/AdicCompletion.lean/35-Lift.exists_adicBasis.md#frag-65672f7a) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
+- [`adicBasis`, `oneIndex`](29-adicBasis-and-2-more.md#frag-fa21dc69)
 - [`coord₀_coe`](30-coord0_coe-and-1-more.md#frag-05b724f7)
-- [`oneIndex`, `adicBasis`](29-adicBasis-and-2-more.md#frag-863ba660)
 <!-- /frag:links -->
 
 <a id="frag-efaaa0de"></a>

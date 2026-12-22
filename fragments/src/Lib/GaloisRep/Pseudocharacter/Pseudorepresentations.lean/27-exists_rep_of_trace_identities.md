@@ -52,8 +52,8 @@ content_hash: d44eafc540aa
 - [`exists_rep_of_trace`](../SemisimpleRepresentations.lean/10-exists_rep_of_trace.md#frag-68c01274) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
 
 **Used by:**
-- [`GaloisRep.exists_continuous_isTraceNondeg_of_tendsto_trace`](28-GaloisRep.exists_continuous_isTraceNondeg_of_tendsto_trace.md#frag-2403fee0)
 - [`New.GaloisRep.exists_continuous_isTraceNondeg_trace_eq_sum`](../../Main/CuspidalTypes.lean/09-New.GaloisRep.exists_continuous_isTraceNondeg_trace_eq_sum.md#frag-2799c546) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
+- [`GaloisRep.exists_continuous_isTraceNondeg_of_tendsto_trace`](28-GaloisRep.exists_continuous_isTraceNondeg_of_tendsto_trace.md#frag-2403fee0)
 <!-- /frag:links -->
 
 <a id="frag-47e7e7b9"></a>

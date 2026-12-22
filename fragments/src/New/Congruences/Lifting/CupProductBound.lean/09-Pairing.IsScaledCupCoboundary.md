@@ -46,7 +46,7 @@ content_hash: 78a6761ac160
 ## 1 · `Pairing.IsScaledCupCoboundary` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=461d6da2467e noted=461d6da2467e -->

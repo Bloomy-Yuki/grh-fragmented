@@ -52,19 +52,19 @@ content_hash: 9763321fceb0
 - [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`norm_det_shiftScaling`](22-norm_det_shiftScaling.md#frag-4bffe80e)
-- [`HasCellRank.exists_isLatticeTranslate`](17-HasCellRank.exists_isLatticeTranslate.md#frag-5034c049)
 - [`IsLatticeTranslate`](11-IsLatticeTranslate.md#frag-66dcee70)
-- [`frameX₀Part_eichlerShift_inv_mul`](14-frameX0Part_eichlerShift_inv_mul.md#frag-8c301260)
-- [`IsLatticeTranslate.frameX₀Part_eq`](13-IsLatticeTranslate.frameX0Part_eq.md#frag-92c364eb)
-- [`HasCellRank.exists_majorant_lintegral_le_kernelBound`](20-HasCellRank.exists_majorant_lintegral_le_kernelBound.md#frag-d852ef60)
+- [`IsLatticeTranslate.frameX₀Part_eq`](13-IsLatticeTranslate.frameX0Part_eq.md#frag-d89f9054)
+- [`frameX₀Part_eichlerShift_inv_mul`](14-frameX0Part_eichlerShift_inv_mul.md#frag-abe292d9)
+- [`HasCellRank.exists_isLatticeTranslate`](17-HasCellRank.exists_isLatticeTranslate.md#frag-5034c049)
 - [`tsum_orbit_le_of_isLatticeTranslate`](18-tsum_orbit_le_of_isLatticeTranslate.md#frag-e62a5152)
-- [`exists_tsum_schurWeight_le`](21-exists_tsum_schurWeight_le.md#frag-21977a22)
+- [`HasCellRank.exists_majorant_lintegral_le_kernelBound`](20-HasCellRank.exists_majorant_lintegral_le_kernelBound.md#frag-d852ef60)
+- [`norm_det_shiftScaling`](22-norm_det_shiftScaling.md#frag-4bffe80e)
 - [`measurable_eichlerShift`, `eichlerShift_mem`](12-measurable_eichlerShift-and-1-more.md#frag-3362d895)
+- [`exists_tsum_schurWeight_le`](21-exists_tsum_schurWeight_le.md#frag-e2c6aa3c)
 - [`tsum_schurIntegral_le`](27-tsum_schurIntegral_le.md#frag-38b6b3bb)
-- [`prod_kernelBound_le`](25-prod_kernelBound_le.md#frag-47f65c26)
 - [`kernelBound_le`](23-kernelBound_le.md#frag-85e1aa91)
 - [`kernelBound_nonneg`](24-kernelBound_nonneg.md#frag-95537a11)
+- [`prod_kernelBound_le`](25-prod_kernelBound_le.md#frag-b7f7c0a1)
 <!-- /frag:links -->
 
 <a id="frag-caaf5629"></a>

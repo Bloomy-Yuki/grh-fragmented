@@ -41,10 +41,10 @@ content_hash: 37d2dab4dfd2
 - [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 
 **Used by:**
-- [`subst_mem`](../../../General/Algebra/SeriesBounds.lean/18-subst_mem.md#frag-5676ba14) · `src/Lib/General/Algebra/SeriesBounds.lean`
+- [`smul_mem`](10-smul_mem.md#frag-a4e2ab5e)
 - [`IsSeriesGenerator.subst_injective`](25-IsSeriesGenerator.subst_injective.md#frag-66fcf695)
 - [`IsSeriesGenerator.isClosed`](../../Integrality/LogTheta.lean/03-IsSeriesGenerator.isClosed.md#frag-6a74ca27) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`smul_mem`](10-smul_mem.md#frag-a4e2ab5e)
+- [`subst_mem`](../../../General/Algebra/SeriesBounds.lean/18-subst_mem.md#frag-5676ba14) · `src/Lib/General/Algebra/SeriesBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-a5237553"></a>

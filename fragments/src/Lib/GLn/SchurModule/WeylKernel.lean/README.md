@@ -44,7 +44,7 @@
 | 32 | [`GL.ext_schur_weylEval`](32-GL.ext_schur_weylEval.md) | lemma | 667–695 | — | — | ⬜ | *not described yet* |
 | 33 | [`mem_range_scalar_of_commute_schur`](33-mem_range_scalar_of_commute_schur.md) | lemma | 698–750 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Defs.lean](../../../Adelic/Unitary/Defs.lean/README.md) · [TensorModel.lean](../TensorModel.lean/README.md) · [AppellHumbertData.lean](../../../Shimura/ComplexTheta/AppellHumbertData.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Unitary/Defs.lean`](../../../Adelic/Unitary/Defs.lean/README.md) · [`src/Lib/GLn/SchurModule/TensorModel.lean`](../TensorModel.lean/README.md) · [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/README.md)
 
-**Used by files:** [GramMatrix.lean](../GramMatrix.lean/README.md)
+**Used by files:** [`src/Lib/GLn/SchurModule/GramMatrix.lean`](../GramMatrix.lean/README.md)
 <!-- /frag:index -->

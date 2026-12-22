@@ -52,7 +52,7 @@ content_hash: a40eaa246f43
 ## 1 · `ruleBound_le_inf_add_longGapDepth` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e8c9aa2492e7 noted=e8c9aa2492e7 -->

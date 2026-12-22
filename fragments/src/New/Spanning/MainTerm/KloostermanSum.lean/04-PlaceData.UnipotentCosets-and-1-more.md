@@ -48,9 +48,9 @@ content_hash: 187c6b5c0f7a
 - [`IntegralPlace.extendedBesselChar`](../../Frames/BesselVector.lean/02-IntegralPlace.extendedBesselChar.md#frag-9e182106) · `src/New/Spanning/Frames/BesselVector.lean`
 
 **Used by:**
-- [`IsFillingData.exists_injective_mem_besselU_and_isIntegralOff`](../GlobalToLocal.lean/27-IsFillingData.exists_injective_mem_besselU_and_isIntegralOff.md#frag-01ed0471) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`PlaceData.exists_out_inv_mul_mem`, `PlaceData.inv_mul_out_mem`, `PlaceData.unipotentCosets_eq_of_inv_mul_mem`](05-PlaceData.inv_mul_out_mem-and-5-more.md#frag-79e40e4d)
+- [`IsFillingData.exists_injective_mem_besselU_and_isIntegralOff`](../GlobalToLocal.lean/27-IsFillingData.exists_injective_mem_besselU_and_isIntegralOff.md#frag-a65205e4) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`IsFillingData.cosetAmplitude_eq_kloostermanSum_smul`](../GlobalToLocal.lean/30-IsFillingData.cosetAmplitude_eq_kloostermanSum_smul.md#frag-b8fc60a9) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`PlaceData.inv_mul_out_mem`, `PlaceData.unipotentCosets_eq_of_inv_mul_mem`, `PlaceData.exists_out_inv_mul_mem`](05-PlaceData.inv_mul_out_mem-and-5-more.md#frag-c4b75cc6)
 - [`PlaceData.tsum_extendedBesselChar_mul_star_extendedBesselChar`](06-PlaceData.tsum_extendedBesselChar_mul_star_extendedBesselCha.md#frag-59b751e6)
 - [`IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besselVector_apply`](07-IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besse.md#frag-9f2198d2)
 <!-- /frag:links -->

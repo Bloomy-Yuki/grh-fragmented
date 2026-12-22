@@ -32,7 +32,7 @@
 | 20 | [`map_heckePoly`](20-map_heckePoly.md) | lemma | 404–408 | — | — | ⬜ | *not described yet* |
 | 21 | [`Variety.exists_twist_algHeckeChar`](21-Variety.exists_twist_algHeckeChar.md) | lemma | 411–480 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [AlgebraicValues.lean](../../HeckeCharacter/AlgebraicValues.lean/README.md) · [SplitTameCharacters.lean](../../HeckeCharacter/SplitTameCharacters.lean/README.md) · [Characters.lean](../../../PadicHodge/Characters.lean/README.md) · [CrystallineLimit.lean](../../../PadicHodge/Limit/CrystallineLimit.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`](../../HeckeCharacter/AlgebraicValues.lean/README.md) · [`src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`](../../HeckeCharacter/SplitTameCharacters.lean/README.md) · [`src/Lib/PadicHodge/Characters.lean`](../../../PadicHodge/Characters.lean/README.md) · [`src/Lib/PadicHodge/Limit/CrystallineLimit.lean`](../../../PadicHodge/Limit/CrystallineLimit.lean/README.md)
 
-**Used by files:** [SeedRepresentation.lean](../../../GaloisRep/Main/SeedRepresentation.lean/README.md) · [FiniteTateIntegral.lean](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/README.md) · [HeckeTransfer.lean](../../../Weil/Unramified/HeckeTransfer.lean/README.md) · [Columns.lean](../../../../New/UpperBound/Objects/Columns.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Main/SeedRepresentation.lean`](../../../GaloisRep/Main/SeedRepresentation.lean/README.md) · [`src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/README.md) · [`src/Lib/Weil/Unramified/HeckeTransfer.lean`](../../../Weil/Unramified/HeckeTransfer.lean/README.md) · [`src/New/UpperBound/Objects/Columns.lean`](../../../../New/UpperBound/Objects/Columns.lean/README.md)
 <!-- /frag:index -->

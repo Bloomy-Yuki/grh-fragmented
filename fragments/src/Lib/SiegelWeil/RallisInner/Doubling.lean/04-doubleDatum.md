@@ -46,24 +46,24 @@ content_hash: 9e9d441e8dd2
 - [`negSource`](../../../Weil/DualPair/FiniteAction.lean/20-negSource.md#frag-570f7310) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 
 **Used by:**
-- [`zeroTerm_graphSplitting`](11-zeroTerm_graphSplitting.md#frag-06f14965)
-- [`exists_doubling_bound`](20-exists_doubling_bound.md#frag-081cf9b8)
+- [`doubleDatum_apply`, `theta_doubleDatum`](08-doubleDatum_apply-and-2-more.md#frag-85c811aa)
 - [`doubleDatum_apply_fromCols`](09-doubleDatum_apply_fromCols.md#frag-0bed7925)
+- [`rho_fromCols_zero_doubleDatum`](10-rho_fromCols_zero_doubleDatum.md#frag-f7d5ae5a)
+- [`zeroTerm_graphSplitting`](11-zeroTerm_graphSplitting.md#frag-06f14965)
 - [`zeroTerm_doubleDatum_rho`](12-zeroTerm_doubleDatum_rho.md#frag-0df48984)
-- [`mul_eq_zero_of_zeroTerm_ne_zero`](14-mul_eq_zero_of_zeroTerm_ne_zero.md#frag-2eebbc38)
+- [`mul_eq_zero_of_zeroTerm_ne_zero`](14-mul_eq_zero_of_zeroTerm_ne_zero.md#frag-4a42d7a6)
 - [`exists_graph_eq_of_zeroTerm_ne_zero`](15-exists_graph_eq_of_zeroTerm_ne_zero.md#frag-596fdd9b)
 - [`theta_splitWeil_doubleDatum`](17-theta_splitWeil_doubleDatum.md#frag-78693709)
-- [`doubleDatum_apply`, `theta_doubleDatum`](08-doubleDatum_apply-and-2-more.md#frag-85c811aa)
 - [`zeroTerm_graphSplitting_doubleDatum`](18-zeroTerm_graphSplitting_doubleDatum.md#frag-93bb9a96)
 - [`integral_conj_theta_mul_theta`](19-integral_conj_theta_mul_theta.md#frag-bd75785a)
-- [`rho_fromCols_zero_doubleDatum`](10-rho_fromCols_zero_doubleDatum.md#frag-f7d5ae5a)
+- [`exists_doubling_bound`](20-exists_doubling_bound.md#frag-081cf9b8)
 <!-- /frag:links -->
 
 <a id="frag-c5322794"></a>
 ## 1 · `doubleDatum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a98125adf0a6 noted=a98125adf0a6 -->

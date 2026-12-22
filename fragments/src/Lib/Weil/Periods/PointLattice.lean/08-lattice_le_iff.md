@@ -46,8 +46,8 @@ content_hash: 5edcf7491d0a
 - [`IsIntMatrix.mulVec`](../../../General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-5ef09b4f) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`conj_mem_stdLevel_iff`](10-conj_mem_stdLevel_iff.md#frag-0060202f)
 - [`lattice_eq_iff`](09-lattice_eq_iff.md#frag-5f968d7f)
+- [`conj_mem_stdLevel_iff`](10-conj_mem_stdLevel_iff.md#frag-0060202f)
 <!-- /frag:links -->
 
 <a id="frag-16c234d0"></a>

@@ -39,16 +39,16 @@ content_hash: 3ad4a2392e78
 
 **Used by:**
 - [`abTensor`](04-abTensor.md#frag-4cb1b054)
+- [`HodgeTatePair.tensorContractionCocycle`](../../../PadicComparison/HodgeTate/Map.lean/23-HodgeTatePair.tensorContractionCocycle.md#frag-89fdd9f5) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_true`](../../../PadicComparison/HodgeTate/Map.lean/24-HodgeTatePair.cup_comp_tensorContractionCocycle_-_true.md#frag-68602604) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`HodgeTatePair.cup_comp_tensorContractionCocycle_π_false`](../../../PadicComparison/HodgeTate/Map.lean/25-HodgeTatePair.cup_comp_tensorContractionCocycle_-_false.md#frag-8603ae28) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`HodgeTatePair.tensorContractionCocycle`](../../../PadicComparison/HodgeTate/Map.lean/23-HodgeTatePair.tensorContractionCocycle.md#frag-89fdd9f5) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-fd14c27b"></a>
 ## 1 · `abTensorMap` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a7ed5ab2d38a noted=a7ed5ab2d38a -->

@@ -53,11 +53,11 @@ content_hash: adaf1949e6ca
 - [`abelianization_ext`](../../../General/Groups/ProfiniteCharacters.lean/24-abelianization_ext.md#frag-9078de42) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 
 **Used by:**
-- [`exists_isFrob_localArtin_eq_inv`](21-exists_isFrob_localArtin_eq_inv.md#frag-006e4c1a)
-- [`valuation_sub_lt_one_iff_of_localArtin_eq`](30-valuation_sub_lt_one_iff_of_localArtin_eq.md#frag-051a2d57)
-- [`abelianLift_artinAt_principal`](27-abelianLift_artinAt_principal.md#frag-31792331)
-- [`denseRange_localArtin`](20-denseRange_localArtin.md#frag-c2c6242b)
 - [`isNormCompatible`](18-isNormCompatible.md#frag-d7d9c9db)
+- [`denseRange_localArtin`](20-denseRange_localArtin.md#frag-c2c6242b)
+- [`exists_isFrob_localArtin_eq_inv`](21-exists_isFrob_localArtin_eq_inv.md#frag-006e4c1a)
+- [`abelianLift_artinAt_principal`](27-abelianLift_artinAt_principal.md#frag-31792331)
+- [`valuation_sub_lt_one_iff_of_localArtin_eq`](30-valuation_sub_lt_one_iff_of_localArtin_eq.md#frag-051a2d57)
 <!-- /frag:links -->
 
 <a id="frag-2f161623"></a>

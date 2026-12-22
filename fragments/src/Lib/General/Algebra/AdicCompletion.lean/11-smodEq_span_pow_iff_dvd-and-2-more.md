@@ -38,23 +38,23 @@ content_hash: aabdfa274cbf
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`mu_dvd_of_theta_frobEnd`](../../../PadicHodge/PeriodRings/Ainf.lean/57-mu_dvd_of_theta_frobEnd.md#frag-1115a66d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`exists_ev_eq_frobEnd_pow`](../../../PadicHodge/RadiusLemma.lean/16-exists_ev_eq_frobEnd_pow.md#frag-1bc559e6) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`exists_kummerChart`](../../../PadicHodge/Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-22e0d18c) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`isAdicComplete_prodRing`](../../../PadicComparison/Descent/TestCategory.lean/15-isAdicComplete_prodRing.md#frag-8d9abf7f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`isCell_of_isSolutionClosed`](../../../PadicComparison/Descent/TestCovers.lean/20-isCell_of_isSolutionClosed.md#frag-9c7d918b) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`exists_kummerChart`](../../../PadicHodge/Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-22e0d18c) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`OFlat.isHausdorff_span_singleton_of_not_isUnit`](../../../PadicHodge/PeriodRings/Ainf.lean/53-OFlat.isHausdorff_span_singleton_of_not_isUnit.md#frag-fae8a7f4) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`mu_dvd_of_theta_frobEnd`](../../../PadicHodge/PeriodRings/Ainf.lean/57-mu_dvd_of_theta_frobEnd.md#frag-1115a66d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`exists_ev_eq_frobEnd_pow`](../../../PadicHodge/RadiusLemma.lean/16-exists_ev_eq_frobEnd_pow.md#frag-1bc559e6) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`New.Adic.ringHom_ext_of_approx`](16-New.Adic.ringHom_ext_of_approx.md#frag-11b2430b)
-- [`PadicTest.le_ker_of_tiltNearZeros_le_ker`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/20-PadicTest.le_ker_of_tiltNearZeros_le_ker.md#frag-645c76bb) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`not_isUnit_p`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-72a38cee) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
-- [`New.Period.exists_Ainf_eq_of_contraction`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/53-New.Period.exists_Ainf_eq_of_contraction.md#frag-8b9a52b8) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`constantCoeff_det_ne_zero`](../../../PadicHodge/Kisin/PeriodMatrixFrame.lean/10-constantCoeff_det_ne_zero.md#frag-8db5af80) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
-- [`exists_tPeriod`](../../../PadicHodge/PeriodRings/DeRhamPeriods.lean/07-exists_tPeriod.md#frag-9fb4ef35) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
+- [`PadicTest.le_ker_of_tiltNearZeros_le_ker`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/20-PadicTest.le_ker_of_tiltNearZeros_le_ker.md#frag-645c76bb) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`eq_zero_of_p_pow_amaxImage`](../../../PadicHodge/Kisin/Bicommutant.lean/02-eq_zero_of_p_pow_amaxImage.md#frag-dc84fee2) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
-- [`BdRPlus.isUnit_iff`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/44-BdRPlus.isUnit_iff.md#frag-0b7f0b7e) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`lifting_the_exponent`](../../../PadicHodge/Kisin/PeriodMatrixBasis.lean/04-lifting_the_exponent.md#frag-34abc5b2) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`constantCoeff_det_ne_zero`](../../../PadicHodge/Kisin/PeriodMatrixFrame.lean/10-constantCoeff_det_ne_zero.md#frag-8db5af80) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
+- [`New.Period.exists_Ainf_eq_of_contraction`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/53-New.Period.exists_Ainf_eq_of_contraction.md#frag-8b9a52b8) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`exists_tPeriod`](../../../PadicHodge/PeriodRings/DeRhamPeriods.lean/07-exists_tPeriod.md#frag-9fb4ef35) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`isUnit_geom_sum`](../../../PadicHodge/Kisin/PeriodMatrixBasis.lean/03-isUnit_geom_sum.md#frag-9fc12a5d) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`lifting_the_exponent`](../../../PadicHodge/Kisin/PeriodMatrixBasis.lean/04-lifting_the_exponent.md#frag-34abc5b2) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`associated_p_frobEnd_xi`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/16-associated_p_frobEnd_xi.md#frag-c941c83c) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`BdRPlus.isUnit_iff`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/44-BdRPlus.isUnit_iff.md#frag-0b7f0b7e) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 <!-- /frag:links -->
 
 <a id="frag-db4877f8"></a>

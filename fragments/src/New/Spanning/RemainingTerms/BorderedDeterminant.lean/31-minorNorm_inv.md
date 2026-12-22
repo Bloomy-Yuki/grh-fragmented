@@ -52,7 +52,7 @@ content_hash: d07586793673
 ## 1 · `minorNorm_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bbd0d9e5c652 noted=bbd0d9e5c652 -->

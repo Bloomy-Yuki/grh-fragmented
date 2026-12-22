@@ -57,9 +57,9 @@ content_hash: 35e6d482144c
 - [`matrix_ext_𝔸`](../../Unitary/Defs.lean/04-matrix_ext_A.md#frag-cc815ae8) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
+- [`exists_mem_maxCompact_actsOnFrame_and_eq_one`](22-exists_mem_maxCompact_actsOnFrame_and_eq_one.md#frag-dd11e5b2)
 - [`iwasawa`](23-iwasawa.md#frag-65074bae)
 - [`exists_eq_radicalElement_mul_levi_mul_isAdapted`](24-exists_eq_radicalElement_mul_levi_mul_isAdapted.md#frag-cad91eec)
-- [`exists_mem_maxCompact_actsOnFrame_and_eq_one`](22-exists_mem_maxCompact_actsOnFrame_and_eq_one.md#frag-dd11e5b2)
 <!-- /frag:links -->
 
 <a id="frag-c5d8b451"></a>

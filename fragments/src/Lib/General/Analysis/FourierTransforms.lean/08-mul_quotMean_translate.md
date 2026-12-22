@@ -44,15 +44,15 @@ content_hash: 47750816885e
 
 **Used by:**
 - [`IsDualFamily.quotMean_stdAddChar_mul_integral`](../../../Adelic/Adeles/StrongApproximation.lean/28-IsDualFamily.quotMean_stdAddChar_mul_integral.md#frag-5e6840b9) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
-- [`centreCoeff_radicalCentre_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/07-centreCoeff_radicalCentre_mul.md#frag-bdf8fdf7) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`eq_zero_of_quotMean_mul_eq_zero`](10-eq_zero_of_quotMean_mul_eq_zero.md#frag-ed8c69f9)
+- [`centreCoeff_radicalCentre_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/07-centreCoeff_radicalCentre_mul.md#frag-bdf8fdf7) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-13d65d54"></a>
 ## 1 · `mul_quotMean_translate` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=056256798ff0 noted=056256798ff0 -->

@@ -47,8 +47,8 @@ content_hash: 92db36037e08
 - [`signedSpace_eq_reindex`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/12-sum_vecAtPoint-and-3-more.md#frag-e122dccc) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
 **Used by:**
-- [`gridSigns_subdiagEquiv`, `gridSpace_subdiagEquiv`](../DiagonalTurns.lean/03-gridSigns_subdiagEquiv-and-1-more.md#frag-08e2aa11) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`subdiagEquiv`](../DiagonalTurns.lean/02-subdiagEquiv.md#frag-dffe154f) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`gridSigns_subdiagEquiv`, `gridSpace_subdiagEquiv`](../DiagonalTurns.lean/03-gridSigns_subdiagEquiv-and-1-more.md#frag-08e2aa11) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 <!-- /frag:links -->
 
 <a id="frag-a7ca3f12"></a>

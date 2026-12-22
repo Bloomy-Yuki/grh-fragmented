@@ -40,9 +40,9 @@ content_hash: c9f84b2789dc
 - [`algebraMap_ringOfIntegers_mem`](02-algebraMap_ringOfIntegers_mem.md#frag-e3147c0d)
 
 **Used by:**
-- [`apply_sqrt_eq_self_of_mem_pow`](../../../GaloisRep/Main/QuadraticStep.lean/07-apply_sqrt_eq_self_of_mem_pow.md#frag-1e642fc7) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
-- [`valuationVia_eq_one_iff`, `isUniformiser_iff`](10-valuationVia_eq_one_iff-and-6-more.md#frag-7fa3b1a4)
 - [`ordRat_ofBase`](../DecompositionCompletion.lean/31-ordRat_ofBase.md#frag-d88f6d90) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`valuationVia_eq_one_iff`, `isUniformiser_iff`](10-valuationVia_eq_one_iff-and-6-more.md#frag-7fa3b1a4)
+- [`apply_sqrt_eq_self_of_mem_pow`](../../../GaloisRep/Main/QuadraticStep.lean/07-apply_sqrt_eq_self_of_mem_pow.md#frag-1e642fc7) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 - [`New.Selmer.valuation_pow_sub_one_lt_one_of_isFrob`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/06-New.Selmer.valuation_pow_sub_one_lt_one_of_isFrob.md#frag-f7b6db21) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 <!-- /frag:links -->
 

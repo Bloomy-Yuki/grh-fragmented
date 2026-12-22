@@ -48,7 +48,7 @@ content_hash: 1e7b71837669
 ## 1 · `IsBoundedDualBasis` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=296234d4ad4c noted=296234d4ad4c -->

@@ -38,15 +38,15 @@ content_hash: 3b8a5c949ce9
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`leFibreMeasure_coords`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/03-leFibreMeasure_coords.md#frag-0b490b01) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
-- [`measurePreserving_sumElim_comp_symm`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/06-measurePreserving_sumElim_comp_symm.md#frag-4443f258) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
-- [`measurePreserving_append_last`](../../../../New/Spanning/Frames/FiberMeasures.lean/05-measurePreserving_append_last.md#frag-4aae4aaf) · `src/New/Spanning/Frames/FiberMeasures.lean`
-- [`lintegral_neg_single_add_freeCols_mulVec_eq`](../../../../New/Spanning/Bessel/MeanValue.lean/12-lintegral_neg_single_add_freeCols_mulVec_eq.md#frag-558c5f0a) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`leFibreMeasure_dualPoint`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/18-leFibreMeasure_dualPoint.md#frag-5a184796) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
-- [`measurePreserving_pair_sumElim`](09-measurePreserving_pair_sumElim.md#frag-721be4f1)
 - [`isDisintegration_hyperboloidMeasure`](../../../DiscreteSeries/Bruhat/ComplexPlace.lean/15-isDisintegration_hyperboloidMeasure.md#frag-ba06843c) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
+- [`leFibreMeasure_coords`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/03-leFibreMeasure_coords.md#frag-0b490b01) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
+- [`leFibreMeasure_dualPoint`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/18-leFibreMeasure_dualPoint.md#frag-5a184796) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
 - [`HyperbolicBasis.map_floorBasis_volume`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/36-HyperbolicBasis.map_floorBasis_volume.md#frag-dccac244) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`IsSolvedIn.exists_blockChart`](../../../DiscreteSeries/Bruhat/FourierKernels.lean/22-IsSolvedIn.exists_blockChart.md#frag-e5fce05c) · `src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`
+- [`measurePreserving_sumElim_comp_symm`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/06-measurePreserving_sumElim_comp_symm.md#frag-4443f258) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
+- [`measurePreserving_pair_sumElim`](09-measurePreserving_pair_sumElim.md#frag-721be4f1)
+- [`lintegral_neg_single_add_freeCols_mulVec_eq`](../../../../New/Spanning/Bessel/MeanValue.lean/12-lintegral_neg_single_add_freeCols_mulVec_eq.md#frag-558c5f0a) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`measurePreserving_append_last`](../../../../New/Spanning/Frames/FiberMeasures.lean/05-measurePreserving_append_last.md#frag-4aae4aaf) · `src/New/Spanning/Frames/FiberMeasures.lean`
 <!-- /frag:links -->
 
 <a id="frag-482c066f"></a>

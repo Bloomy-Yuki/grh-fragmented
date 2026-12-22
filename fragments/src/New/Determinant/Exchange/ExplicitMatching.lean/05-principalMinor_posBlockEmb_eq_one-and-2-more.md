@@ -48,9 +48,9 @@ content_hash: beea8d7011d1
 - [`continuous_U_iff_matrix`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/03-exists_U_coe_eq-and-2-more.md#frag-e657e253) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 
 **Used by:**
-- [`exists_mul_eq_circle_mean`](15-exists_mul_eq_circle_mean.md#frag-c865c617)
 - [`realPairWeil_stackedDetProd`](10-realPairWeil_stackedDetProd.md#frag-e2eb15a4)
 - [`realPairWeil_matchedPoly`](11-realPairWeil_matchedPoly.md#frag-fee59d6f)
+- [`exists_mul_eq_circle_mean`](15-exists_mul_eq_circle_mean.md#frag-c865c617)
 <!-- /frag:links -->
 
 <a id="frag-7a057d8d"></a>

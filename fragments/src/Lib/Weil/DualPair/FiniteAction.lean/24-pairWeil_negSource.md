@@ -52,8 +52,8 @@ content_hash: 12a65a30960a
 - [`pairWeil_apply`](../WeilAction.lean/11-pairChar_apply-and-2-more.md#frag-fe02d217) · `src/Lib/Weil/DualPair/WeilAction.lean`
 
 **Used by:**
-- [`exists_conj_modKernel_eq_mul_modKernel_neg`](../KernelLaws.lean/21-exists_conj_modKernel_eq_mul_modKernel_neg.md#frag-58a2f11f) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`theta_splitWeil_doubleDatum`](../../../SiegelWeil/RallisInner/Doubling.lean/17-theta_splitWeil_doubleDatum.md#frag-a07f600a) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`exists_conj_modKernel_eq_mul_modKernel_neg`](../KernelLaws.lean/21-exists_conj_modKernel_eq_mul_modKernel_neg.md#frag-58a2f11f) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 <!-- /frag:links -->
 
 <a id="frag-f0e32eb1"></a>

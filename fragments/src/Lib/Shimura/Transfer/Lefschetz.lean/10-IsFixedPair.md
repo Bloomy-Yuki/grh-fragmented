@@ -44,26 +44,26 @@ content_hash: 0aba23ae2728
 - [`solutionLattice`](08-solutionLattice-and-1-more.md#frag-a605bf21)
 
 **Used by:**
-- [`IsFixedPair.ratConj_reflection_eq`](22-IsFixedPair.ratConj_reflection_eq.md#frag-524a0bd5)
-- [`eval_one_localTerm_ne_zero`](15-eval_one_localTerm_ne_zero.md#frag-6f0fd1d2)
 - [`IsFixedPair.conj`](11-IsFixedPair.conj.md#frag-7399cf2c)
-- [`Model.isNullHecke_of_isNullFamily`](25-Model.isNullHecke_of_isNullFamily.md#frag-7e224adb)
+- [`existsUnique_isFixedPair`](12-existsUnique_isFixedPair.md#frag-d576fd31)
 - [`eval_one_localTerm`](13-eval_one_localTerm.md#frag-85c09946)
+- [`eval_one_localTerm_ne_zero`](15-eval_one_localTerm_ne_zero.md#frag-6f0fd1d2)
+- [`IsFixedPair.isSignedFrame`](16-IsFixedPair.isSignedFrame.md#frag-c845e6e9)
 - [`exists_isFixedPair_of_countTerm_ne_zero`](17-exists_isFixedPair_of_countTerm_ne_zero.md#frag-b656c529)
 - [`Model.point_mem_range_of_class_eq`](19-Model.point_mem_range_of_class_eq.md#frag-b7a31466)
-- [`Model.isTangentPoly_localTerm`](23-Model.isTangentPoly_localTerm.md#frag-b9ce5ccf)
 - [`Model.exists_isFixedPair_of_point_eq`](20-Model.exists_isFixedPair_of_point_eq.md#frag-c521fab5)
-- [`IsFixedPair.isSignedFrame`](16-IsFixedPair.isSignedFrame.md#frag-c845e6e9)
-- [`existsUnique_isFixedPair`](12-existsUnique_isFixedPair.md#frag-d576fd31)
 - [`eq_of_isFixedPair_of_class_eq`](21-eq_of_isFixedPair_of_class_eq.md#frag-d94b9a0b)
+- [`IsFixedPair.ratConj_reflection_eq`](22-IsFixedPair.ratConj_reflection_eq.md#frag-524a0bd5)
+- [`Model.isTangentPoly_localTerm`](23-Model.isTangentPoly_localTerm.md#frag-b9ce5ccf)
 - [`Model.bijOn_points_setOf_class_eq`](24-Model.bijOn_points_setOf_class_eq.md#frag-e17a16f8)
+- [`Model.isNullHecke_of_isNullFamily`](25-Model.isNullHecke_of_isNullFamily.md#frag-7e224adb)
 <!-- /frag:links -->
 
 <a id="frag-97d1cfbf"></a>
 ## 1 · `IsFixedPair` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=19371048692b noted=19371048692b -->

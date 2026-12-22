@@ -42,28 +42,28 @@ content_hash: 4a81118802f5
 - [`heckeOperator`](19-heckeOperator.md#frag-ba915649)
 
 **Used by:**
-- [`New.Selmer.range_goodLift_le_span_hasLiftHeckePolynomial`](../../../Congruences/FitTwistsExist.lean/15-New.Selmer.range_goodLift_le_span_hasLiftHeckePolynomial.md#frag-0d2d248d) · `src/New/Congruences/FitTwistsExist.lean`
-- [`iSup_eigenPart_eq_top`](34-iSup_eigenPart_eq_top.md#frag-1455bc7b)
-- [`exists_hecke_proj_eigenPart`](23-exists_hecke_proj_eigenPart.md#frag-162b327d)
-- [`heckePolyOnForms_liftHeckeRoot_singleLift_eq_zero`](../../../Determinant/Norms/AdjointThetaLift.lean/49-heckePolyOnForms_liftHeckeRoot_singleLift_eq_zero.md#frag-16f166a5) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`goodForms_inf_eigenPart_eq_bot_of_eq_bot`](../EqualMultiplicities.lean/15-goodForms_inf_eigenPart_eq_bot_of_eq_bot.md#frag-23e878b7) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`New.Selmer.range_goodLift_le_span_hasLiftHeckePolynomial`](../../../Congruences/FitTwistsExist.lean/15-New.Selmer.range_goodLift_le_span_hasLiftHeckePolynomial.md#frag-2b8a4167) · `src/New/Congruences/FitTwistsExist.lean`
 - [`New.Selmer.denominatorLe_range_goodLift`](../../../Congruences/FitTwistsExist.lean/17-New.Selmer.denominatorLe_range_goodLift.md#frag-383eb90c) · `src/New/Congruences/FitTwistsExist.lean`
-- [`iSupIndep_eigenPart`, `principalRep_mem_eigenPart`, `finite_setOf_inf_eigenPart_ne_bot`](32-coe_heckeOnGood_apply-and-3-more.md#frag-3c48e751)
-- [`finrank_goodForms_inf_eigenPart_eq`](../EqualMultiplicities.lean/14-finrank_goodForms_inf_eigenPart_eq.md#frag-4761f7dd) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
-- [`mem_eigenPart`, `smul_mul_heckeOperator_sub_smul_apply`, `hasHeckePolynomial_of_mem_eigenPart`](22-mem_eigenPart-and-2-more.md#frag-4a1c275c)
 - [`New.Selmer.exists_mFoldTwist_hasDenominatorsLe`](../../../Congruences/FitTwistsExist.lean/19-New.Selmer.exists_mFoldTwist_hasDenominatorsLe.md#frag-5b69adbd) · `src/New/Congruences/FitTwistsExist.lean`
-- [`trace_heckeOnGood_eq_finrank`](../EqualMultiplicities.lean/13-trace_heckeOnGood_eq_finrank.md#frag-78cce34a) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
-- [`exists_mem_eigenPart_of_heckeSplit_eq_smul`](33-exists_mem_eigenPart_of_heckeSplit_eq_smul.md#frag-936df3dc)
-- [`hasLiftHeckePolynomial_singleLift`](../../../Determinant/Norms/AdjointThetaLift.lean/48-hasLiftHeckePolynomial_singleLift.md#frag-baee841c) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`range_goodLift_le`](../../../Determinant/Chain/NormOfChain.lean/20-range_goodLift_le.md#frag-d3304ab1) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`exists_isMainSummand_descentPair`](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-eb0ac3a8) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`range_goodLift_le`](../../../Determinant/Chain/NormOfChain.lean/20-range_goodLift_le.md#frag-d3304ab1) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`hasLiftHeckePolynomial_singleLift`](../../../Determinant/Norms/AdjointThetaLift.lean/48-hasLiftHeckePolynomial_singleLift.md#frag-baee841c) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`heckePolyOnForms_liftHeckeRoot_singleLift_eq_zero`](../../../Determinant/Norms/AdjointThetaLift.lean/49-heckePolyOnForms_liftHeckeRoot_singleLift_eq_zero.md#frag-16f166a5) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`trace_heckeOnGood_eq_finrank`](../EqualMultiplicities.lean/13-trace_heckeOnGood_eq_finrank.md#frag-988c131d) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`finrank_goodForms_inf_eigenPart_eq`](../EqualMultiplicities.lean/14-finrank_goodForms_inf_eigenPart_eq.md#frag-4761f7dd) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`goodForms_inf_eigenPart_eq_bot_of_eq_bot`](../EqualMultiplicities.lean/15-goodForms_inf_eigenPart_eq_bot_of_eq_bot.md#frag-23e878b7) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`mem_eigenPart`, `hasHeckePolynomial_of_mem_eigenPart`, `smul_mul_heckeOperator_sub_smul_apply`](22-mem_eigenPart-and-2-more.md#frag-4a1c275c)
+- [`exists_hecke_proj_eigenPart`](23-exists_hecke_proj_eigenPart.md#frag-162b327d)
+- [`principalRep_mem_eigenPart`, `iSupIndep_eigenPart`, `finite_setOf_inf_eigenPart_ne_bot`](32-coe_heckeOnGood_apply-and-3-more.md#frag-8df1d206)
+- [`exists_mem_eigenPart_of_heckeSplit_eq_smul`](33-exists_mem_eigenPart_of_heckeSplit_eq_smul.md#frag-936df3dc)
+- [`iSup_eigenPart_eq_top`](34-iSup_eigenPart_eq_top.md#frag-1455bc7b)
 <!-- /frag:links -->
 
 <a id="frag-672d1110"></a>
 ## 1 · `eigenPart` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1cc8bfaac4a4 noted=1cc8bfaac4a4 -->

@@ -52,7 +52,7 @@ content_hash: ca7d94f42184
 ## 1 · `vacuumSum_union` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f885e5cf58e9 noted=f885e5cf58e9 -->

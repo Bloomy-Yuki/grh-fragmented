@@ -43,11 +43,11 @@ content_hash: 567b0916b9a3
 - [`adeleCombination`](85-adeleCombination.md#frag-2fdb7d00)
 
 **Used by:**
+- [`mem_range_finAdeleIncl_of_adeleMap_eq`](../../Landherr.lean/16-mem_range_finAdeleIncl_of_adeleMap_eq.md#frag-8040ed86) · `src/Lib/Adelic/Landherr.lean`
 - [`exists_map_finAdeleIncl_eq_of_star_eq`](../../../ClassField/Global/CMSplittingCharacters.lean/05-exists_map_finAdeleIncl_eq_of_star_eq.md#frag-1a06ded8) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`exists_quadraticIdeleChar_eq_neg_one`](../../../ClassField/Global/CMSplittingCharacters.lean/18-exists_quadraticIdeleChar_eq_neg_one.md#frag-8a9ae701) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`exists_intAdeleMap_eq_isUnit_sub_star`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/29-exists_intAdeleMap_eq_isUnit_sub_star.md#frag-1aa09ee4) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`exists_local_norm_eq`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/14-exists_local_norm_eq.md#frag-2f865d60) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`mem_range_finAdeleIncl_of_adeleMap_eq`](../../Landherr.lean/16-mem_range_finAdeleIncl_of_adeleMap_eq.md#frag-8040ed86) · `src/Lib/Adelic/Landherr.lean`
-- [`exists_quadraticIdeleChar_eq_neg_one`](../../../ClassField/Global/CMSplittingCharacters.lean/18-exists_quadraticIdeleChar_eq_neg_one.md#frag-8a9ae701) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-849c00aa"></a>

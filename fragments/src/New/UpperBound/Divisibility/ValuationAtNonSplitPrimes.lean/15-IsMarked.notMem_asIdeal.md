@@ -48,8 +48,8 @@ content_hash: d925de54a651
 - [`piM_mul_star`](../../../Derivatives/Field/ChosenPlaces.lean/03-piM_mul_star-and-2-more.md#frag-dcf6a956) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 
 **Used by:**
-- [`IsWeakChainDatum.projOn_translateDatum_eq_self`](17-IsWeakChainDatum.projOn_translateDatum_eq_self.md#frag-0d2054f0)
 - [`IsMarked.charUnramifiedAt_rankTwist`](16-IsMarked.charUnramifiedAt_rankTwist.md#frag-18e48ebf)
+- [`IsWeakChainDatum.projOn_translateDatum_eq_self`](17-IsWeakChainDatum.projOn_translateDatum_eq_self.md#frag-0d2054f0)
 <!-- /frag:links -->
 
 <a id="frag-0d46da8e"></a>

@@ -51,7 +51,7 @@ content_hash: 56e8f2380608
 ## 1 · `isProbabilityMeasure_haarU` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bb76da264f22 noted=bb76da264f22 -->

@@ -42,19 +42,19 @@ content_hash: ef3d6610381a
 - [`Shape.k`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`boundsDecay_prod`](37-boundsDecay_prod.md#frag-08212198)
-- [`sieve`](51-sieve.md#frag-1be5e5c9)
-- [`decayConst_nonneg`](36-decayConst_nonneg.md#frag-38f49c79)
-- [`scaledSiegelConst_mul_decayConst_le`](../EnergyEstimate.lean/09-scaledSiegelConst_mul_decayConst_le.md#frag-528f762a) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
+- [`scaledSiegelConst_mul_decayConst_le`](../EnergyEstimate.lean/09-scaledSiegelConst_mul_decayConst_le.md#frag-5a40cc20) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
 - [`sieve_constant_le`](../EnergyEstimate.lean/10-sieve_constant_le.md#frag-5e664149) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
 - [`sum_norm_sum_cosetAmplitude_sq_le`](../EnergyEstimate.lean/15-sum_norm_sum_cosetAmplitude_sq_le.md#frag-98a873c5) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
+- [`decayConst_nonneg`](36-decayConst_nonneg.md#frag-38f49c79)
+- [`boundsDecay_prod`](37-boundsDecay_prod.md#frag-7ad0ba41)
+- [`sieve`](51-sieve.md#frag-1be5e5c9)
 <!-- /frag:links -->
 
 <a id="frag-fb3964dc"></a>
 ## 1 · `decayConst` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9bd0f11841e0 noted=9bd0f11841e0 -->

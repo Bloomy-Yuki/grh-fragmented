@@ -49,9 +49,9 @@ content_hash: 98e36aec4c8b
 
 **Used by:**
 - [`isGraded`](13-isGraded.md#frag-7d04e36f)
-- [`mem_lattice_and_stringProj_eq_zero_iff`](16-mem_lattice_and_stringProj_eq_zero_iff.md#frag-90ad45c9)
-- [`mem_latticePlus_iff`](15-mem_latticePlus_iff.md#frag-9b9f65f4)
 - [`mem_latticeMinus_iff`](14-mem_latticeMinus_iff.md#frag-a86a80a3)
+- [`mem_latticePlus_iff`](15-mem_latticePlus_iff.md#frag-9b9f65f4)
+- [`mem_lattice_and_stringProj_eq_zero_iff`](16-mem_lattice_and_stringProj_eq_zero_iff.md#frag-90ad45c9)
 <!-- /frag:links -->
 
 <a id="frag-c065abd2"></a>

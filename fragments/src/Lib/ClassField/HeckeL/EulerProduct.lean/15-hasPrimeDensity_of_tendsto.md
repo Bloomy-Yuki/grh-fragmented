@@ -46,8 +46,8 @@ content_hash: 84ff6b494cc3
 - [`sum_inv_minFac_sq_le_finrank`](05-sum_inv_minFac_sq_le_finrank.md#frag-ef0e3a81)
 
 **Used by:**
-- [`hasPrimeDensity_const`](20-hasPrimeDensity_const.md#frag-b70a0845)
 - [`exists_hasPrimeDensity_neg_natCast`](../ContinuationAtOne.lean/29-exists_hasPrimeDensity_neg_natCast.md#frag-e5b4a734) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
+- [`hasPrimeDensity_const`](20-hasPrimeDensity_const.md#frag-b70a0845)
 <!-- /frag:links -->
 
 <a id="frag-09bcaba1"></a>

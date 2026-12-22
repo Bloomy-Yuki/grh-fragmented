@@ -40,21 +40,21 @@ content_hash: d86e45b9846d
 - [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 
 **Used by:**
-- [`IsFillingData.siegel_sum_le_lintegral_sphere`](22-IsFillingData.siegel_sum_le_lintegral_sphere.md#frag-261cd823)
-- [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-34ad38cc)
-- [`skewUnit_inv_mul_lastEntrySphereIndex_piNAt`](16-skewUnit_inv_mul_lastEntrySphereIndex_piNAt.md#frag-35a935d0)
+- [`IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le`](../EnergyEstimate.lean/14-IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le.md#frag-d3f91528) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
 - [`sum_norm_sum_cosetAmplitude_sq_le`](../EnergyEstimate.lean/15-sum_norm_sum_cosetAmplitude_sq_le.md#frag-98a873c5) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
-- [`IsFillingData.exists_intermediateGroup_sieveSystem`](../FiniteSieveSystem.lean/10-IsFillingData.exists_intermediateGroup_sieveSystem.md#frag-ad6b4b09) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
-- [`IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le`](../EnergyEstimate.lean/14-IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le.md#frag-b41c17c0) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
 - [`IsFillingData.posSemidef_lastEntryDensity`](../FiniteSieveSystem.lean/09-IsFillingData.posSemidef_lastEntryDensity.md#frag-c0153fb8) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
+- [`IsFillingData.exists_intermediateGroup_sieveSystem`](../FiniteSieveSystem.lean/10-IsFillingData.exists_intermediateGroup_sieveSystem.md#frag-ad6b4b09) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
 - [`piNAt_mul_star`](10-piNAt_mul_star.md#frag-d8e63978)
+- [`skewUnit_inv_mul_lastEntrySphereIndex_piNAt`](16-skewUnit_inv_mul_lastEntrySphereIndex_piNAt.md#frag-35a935d0)
+- [`IsFillingData.siegel_sum_le_lintegral_sphere`](22-IsFillingData.siegel_sum_le_lintegral_sphere.md#frag-72582f46)
+- [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-d200321f)
 <!-- /frag:links -->
 
 <a id="frag-eb539c67"></a>
 ## 1 · `piNAt` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5f32437851ca noted=5f32437851ca -->

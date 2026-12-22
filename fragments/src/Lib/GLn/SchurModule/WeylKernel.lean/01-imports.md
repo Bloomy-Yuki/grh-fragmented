@@ -35,16 +35,17 @@ content_hash: b8ca321e5fd3
 <!-- frag:links -->
 **Source:** [`src/Lib/GLn/SchurModule/WeylKernel.lean` L2–55](../../../../../../src/Lib/GLn/SchurModule/WeylKernel.lean#L2-L55) · **File overview:** [WeylKernel.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Unitary/Defs.lean`](../../../Adelic/Unitary/Defs.lean/README.md)
+- [`src/Lib/GLn/SchurModule/TensorModel.lean`](../TensorModel.lean/README.md)
+- [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-679eee8b"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7bdab9a44a09 noted=7bdab9a44a09 -->
@@ -57,10 +58,7 @@ import Lib.Shimura.ComplexTheta.AppellHumbertData
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-82836f8c"></a>

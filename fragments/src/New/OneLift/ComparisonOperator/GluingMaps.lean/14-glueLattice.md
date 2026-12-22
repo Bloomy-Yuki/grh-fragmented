@@ -42,15 +42,15 @@ content_hash: 608269cfca32
 - [`splittingV`](11-splittingV.md#frag-d6b1297e)
 
 **Used by:**
-- [`normSqAt_glue_le`](43-normSqAt_glue_le.md#frag-0acd3f44)
-- [`inner_adjoint_glue_goodLift_eq_sum_integral`](32-inner_adjoint_glue_goodLift_eq_sum_integral.md#frag-0c3ce757)
-- [`inner_adjoint_glue`](26-inner_adjoint_glue.md#frag-4a9053d3)
-- [`glueFactor`](50-glueFactor.md#frag-6a0179f0)
-- [`weilScalar_glueLattice`, `isGlued_glueLattice`](16-isGlued_glueLattice-and-1-more.md#frag-6a91fe57)
-- [`weylNormSq_evalForm_productForm_le`](41-weylNormSq_evalForm_productForm_le.md#frag-6ad78873)
-- [`thetaKernelPairing_adjoint_glue_eq_zero`](49-thetaKernelPairing_adjoint_glue_eq_zero.md#frag-b8008789)
-- [`conj_normalizedDescent_glue`](29-conj_normalizedDescent_glue.md#frag-dc28e439)
+- [`isGlued_glueLattice`, `weilScalar_glueLattice`](16-isGlued_glueLattice-and-1-more.md#frag-feb54f76)
 - [`glue`](25-glue.md#frag-de4eadb8)
+- [`inner_adjoint_glue`](26-inner_adjoint_glue.md#frag-4a9053d3)
+- [`conj_normalizedDescent_glue`](29-conj_normalizedDescent_glue.md#frag-dc28e439)
+- [`inner_adjoint_glue_goodLift_eq_sum_integral`](32-inner_adjoint_glue_goodLift_eq_sum_integral.md#frag-a3a302dc)
+- [`weylNormSq_evalForm_productForm_le`](41-weylNormSq_evalForm_productForm_le.md#frag-a58c9670)
+- [`normSqAt_glue_le`](43-normSqAt_glue_le.md#frag-0acd3f44)
+- [`thetaKernelPairing_adjoint_glue_eq_zero`](49-thetaKernelPairing_adjoint_glue_eq_zero.md#frag-b8008789)
+- [`glueFactor`](50-glueFactor.md#frag-6a0179f0)
 <!-- /frag:links -->
 
 <a id="frag-8e65e71b"></a>

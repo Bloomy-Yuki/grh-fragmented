@@ -45,7 +45,7 @@ content_hash: 3a8781b37f66
 ## 1 · `IsOrderTwo.scaledDisc_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6d11d6b0d44d noted=6d11d6b0d44d -->

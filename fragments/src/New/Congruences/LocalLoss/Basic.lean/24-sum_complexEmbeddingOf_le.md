@@ -45,8 +45,8 @@ content_hash: 2d9b181ea868
 - [`eq_of_complexEmbeddingOf_localChart_eq`](23-eq_of_complexEmbeddingOf_localChart_eq.md#frag-f7f9d61d)
 
 **Used by:**
-- [`IsMainSummandLike.sum_finrank_crysCocyclesAt_le`](../../Selmer/MainSummands.lean/08-IsMainSummandLike.sum_finrank_crysCocyclesAt_le.md#frag-15086610) · `src/New/Congruences/Selmer/MainSummands.lean`
 - [`sum_index_mul_defectBound_le`](../../FirstOrder/TraceRelations.lean/27-sum_index_mul_defectBound_le.md#frag-a1cd8e36) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`IsMainSummandLike.sum_finrank_crysCocyclesAt_le`](../../Selmer/MainSummands.lean/08-IsMainSummandLike.sum_finrank_crysCocyclesAt_le.md#frag-15086610) · `src/New/Congruences/Selmer/MainSummands.lean`
 <!-- /frag:links -->
 
 <a id="frag-98b22be7"></a>

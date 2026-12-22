@@ -38,20 +38,20 @@ content_hash: cb3041a93855
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`norm_det_formGram_le`](07-norm_det_formGram_le.md#frag-19824736)
-- [`toBlocks₂₂_formGram_sumElim`, `toBlocks₁₁_formGram_sumElim`](../../../../New/Reduction/Lattices/TwistedLattice.lean/16-toBlocks11_formGram_sumElim-and-1-more.md#frag-44aa9e25) · `src/New/Reduction/Lattices/TwistedLattice.lean`
-- [`norm_det_pairing_sq_le`](08-norm_det_pairing_sq_le.md#frag-98577845)
-- [`CovolumeLe.sumElim`](../../../../New/Reduction/Lattices/TwistedLattice.lean/21-CovolumeLe.sumElim.md#frag-a5e0895c) · `src/New/Reduction/Lattices/TwistedLattice.lean`
 - [`posSemidef_formGram`](06-posSemidef_formGram.md#frag-e835918e)
-- [`CovolumeLe.norm_map_det_gram_le`](../../../../New/Reduction/Lattices/TwistedLattice.lean/19-CovolumeLe.norm_map_det_gram_le.md#frag-f47d92e5) · `src/New/Reduction/Lattices/TwistedLattice.lean`
+- [`norm_det_formGram_le`](07-norm_det_formGram_le.md#frag-19824736)
+- [`norm_det_pairing_sq_le`](08-norm_det_pairing_sq_le.md#frag-98577845)
+- [`toBlocks₁₁_formGram_sumElim`, `toBlocks₂₂_formGram_sumElim`](../../../../New/Reduction/Lattices/TwistedLattice.lean/16-toBlocks11_formGram_sumElim-and-1-more.md#frag-ebc5e681) · `src/New/Reduction/Lattices/TwistedLattice.lean`
 - [`CovolumeLe`](../../../../New/Reduction/Lattices/TwistedLattice.lean/17-conjCoord-and-2-more.md#frag-fc4364c6) · `src/New/Reduction/Lattices/TwistedLattice.lean`
+- [`CovolumeLe.norm_map_det_gram_le`](../../../../New/Reduction/Lattices/TwistedLattice.lean/19-CovolumeLe.norm_map_det_gram_le.md#frag-f47d92e5) · `src/New/Reduction/Lattices/TwistedLattice.lean`
+- [`CovolumeLe.sumElim`](../../../../New/Reduction/Lattices/TwistedLattice.lean/21-CovolumeLe.sumElim.md#frag-a5e0895c) · `src/New/Reduction/Lattices/TwistedLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-0b9142ef"></a>
 ## 1 · `formGram` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7748d8226d6f noted=7748d8226d6f -->

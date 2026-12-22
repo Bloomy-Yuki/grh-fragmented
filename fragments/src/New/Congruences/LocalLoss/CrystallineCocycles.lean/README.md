@@ -30,7 +30,7 @@
 | 18 | [`New.Selmer.normLength_dualDefect_le_of_noMultipleNear`](18-New.Selmer.normLength_dualDefect_le_of_noMultipleNear.md) | lemma | 496–573 | — | — | ⬜ | *not described yet* |
 | 19 | [`New.Selmer.normLength_dualDefect_le_of_crystallineSizes`](19-New.Selmer.normLength_dualDefect_le_of_crystallineSizes.md) | lemma | 576–679 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CupOrthogonalityBounds.lean](../../Lifting/CupOrthogonalityBounds.lean/README.md) · [Basic.lean](../Basic.lean/README.md)
+**Uses files:** [`src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`](../../Lifting/CupOrthogonalityBounds.lean/README.md) · [`src/New/Congruences/LocalLoss/Basic.lean`](../Basic.lean/README.md)
 
-**Used by files:** [CrystallineDefect.lean](../CrystallineDefect.lean/README.md) · [LocalLattices.lean](../LocalLattices.lean/README.md) · [TateDualBound.lean](../TateDualBound.lean/README.md)
+**Used by files:** [`src/New/Congruences/LocalLoss/CrystallineDefect.lean`](../CrystallineDefect.lean/README.md) · [`src/New/Congruences/LocalLoss/LocalLattices.lean`](../LocalLattices.lean/README.md) · [`src/New/Congruences/LocalLoss/TateDualBound.lean`](../TateDualBound.lean/README.md)
 <!-- /frag:index -->

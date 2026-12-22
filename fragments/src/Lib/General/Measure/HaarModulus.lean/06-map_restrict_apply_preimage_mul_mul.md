@@ -39,8 +39,8 @@ content_hash: 04d4c9eeff53
 - [`HasStableLifts`](05-HasStableLifts.md#frag-f0ce0248)
 
 **Used by:**
-- [`measure_smul_map_restrict_eq_smul_inv`](08-measure_smul_map_restrict_eq_smul_inv.md#frag-301a3780)
 - [`isMulLeftInvariant_map_restrict`](07-isMulLeftInvariant_map_restrict.md#frag-cb21d1d6)
+- [`measure_smul_map_restrict_eq_smul_inv`](08-measure_smul_map_restrict_eq_smul_inv.md#frag-301a3780)
 <!-- /frag:links -->
 
 <a id="frag-c8072266"></a>

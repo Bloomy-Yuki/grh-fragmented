@@ -48,7 +48,7 @@ content_hash: 6895cf76ce3c
 ## 1 · `exp_eq_of_mem_lattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0e375268d921 noted=0e375268d921 -->

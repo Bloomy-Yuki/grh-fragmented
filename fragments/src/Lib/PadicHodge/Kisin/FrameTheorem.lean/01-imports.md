@@ -41,15 +41,15 @@ content_hash: 25513aa405c5
 - [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`](../PeriodMatrixFrame.lean/README.md)
+- [`src/Lib/PadicHodge/RadiusLemma.lean`](../../RadiusLemma.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-84c04986"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6d362010b62d noted=6d362010b62d -->
@@ -62,10 +62,7 @@ import Lib.PadicHodge.RadiusLemma
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-4f9b8294"></a>

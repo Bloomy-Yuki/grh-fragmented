@@ -46,17 +46,17 @@ content_hash: c577cc3ad424
 - [`form_eq_add`](12-form_eq_add.md#frag-34cf9cda)
 
 **Used by:**
+- [`form_eq_zero_of_mem_inertiaGroup`](14-form_eq_zero_of_mem_inertiaGroup.md#frag-d776c249)
 - [`form_sum_eq_zero`](15-form_sum_eq_zero.md#frag-5ac4e3d8)
 - [`isRelation_ite_form`](16-isRelation_ite_form.md#frag-8570b533)
 - [`form_frobenius_eq`](17-form_frobenius_eq.md#frag-bafdd40f)
-- [`form_eq_zero_of_mem_inertiaGroup`](14-form_eq_zero_of_mem_inertiaGroup.md#frag-d776c249)
 <!-- /frag:links -->
 
 <a id="frag-ac4b5eb1"></a>
 ## 1 · `form_one_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=306d4d12f50c noted=306d4d12f50c -->

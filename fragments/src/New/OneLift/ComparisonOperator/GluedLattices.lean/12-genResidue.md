@@ -40,32 +40,32 @@ content_hash: 5db738448355
 - [`_root_.New.DescentPair.genIntAdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-0146f2fd)
 
 **Used by:**
-- [`reducedInverse_mul_eq_iff`](32-reducedInverse_mul_eq_iff.md#frag-001d0fb7)
-- [`isBlockNormalised_iff`](31-isBlockNormalised_iff.md#frag-05812339)
-- [`IsGlued`](26-IsGlued.md#frag-0919a024)
-- [`rowFixingLevel_le_levelOf`](21-rowFixingLevel_le_levelOf.md#frag-0bb8f8c7)
-- [`liftFn_datum_point_inv_mul`](../GluedForms.lean/06-liftFn_datum_point_inv_mul.md#frag-14f3ac74) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`norm_schur_inv_cols_le_weylGauge`](../GluedForms.lean/13-norm_schur_inv_cols_le_weylGauge.md#frag-1d198d9d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`isBlockNormalised_mul_iff`](34-isBlockNormalised_mul_iff.md#frag-49658c63)
-- [`genResidue_smul_eq_inclMatrix_iff`](13-genResidue_smul_eq_inclMatrix_iff.md#frag-49ff8cd0)
-- [`reduceAt_liftMod_congruenceGroup`](24-reduceAt_liftMod_congruenceGroup.md#frag-4bf86cff)
-- [`mem_congruenceGroup_iff`](23-mem_congruenceGroup_iff.md#frag-57ae4f80)
-- [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c)
+- [`liftFn_datum_point_inv_mul`](../GluedForms.lean/06-liftFn_datum_point_inv_mul.md#frag-ed67dc14) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`normalizedDescent_classForm_mul`](../GluedForms.lean/07-normalizedDescent_classForm_mul.md#frag-81c621e5) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
-- [`exists_isGlued`](38-exists_isGlued.md#frag-864c45e4)
-- [`IsGlued.indicator_eq_sum`](27-IsGlued.indicator_eq_sum.md#frag-9cd11dab)
 - [`prod_twist_det_eq_inv_mul_charOfTamePart`](../GluedForms.lean/08-prod_twist_det_eq_inv_mul_charOfTamePart.md#frag-9f6c1015) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`norm_schur_inv_cols_le_weylGauge`](../GluedForms.lean/13-norm_schur_inv_cols_le_weylGauge.md#frag-1d198d9d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`genResidue_smul_eq_inclMatrix_iff`](13-genResidue_smul_eq_inclMatrix_iff.md#frag-c1dbb131)
+- [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c)
+- [`rowFixingLevel_le_levelOf`](21-rowFixingLevel_le_levelOf.md#frag-0bb8f8c7)
 - [`congruenceGroup`](22-congruenceGroup.md#frag-a74a697f)
-- [`exists_genResidue_mul_stackOverGenScalar_eq_zero`](36-exists_genResidue_mul_stackOverGenScalar_eq_zero.md#frag-a7b466f2)
-- [`mul_congruenceGroup_eq_smul_iff`](33-mul_congruenceGroup_eq_smul_iff.md#frag-c1fd432e)
+- [`mem_congruenceGroup_iff`](23-mem_congruenceGroup_iff.md#frag-57ae4f80)
+- [`reduceAt_liftMod_congruenceGroup`](24-reduceAt_liftMod_congruenceGroup.md#frag-4bf86cff)
+- [`IsGlued`](26-IsGlued.md#frag-0919a024)
+- [`IsGlued.indicator_eq_sum`](27-IsGlued.indicator_eq_sum.md#frag-9cd11dab)
 - [`exists_congruenceGroup_inv_eq_one_sub`](29-exists_congruenceGroup_inv_eq_one_sub.md#frag-ea44e615)
+- [`isBlockNormalised_iff`](31-isBlockNormalised_iff.md#frag-14e83530)
+- [`reducedInverse_mul_eq_iff`](32-reducedInverse_mul_eq_iff.md#frag-001d0fb7)
+- [`mul_congruenceGroup_eq_smul_iff`](33-mul_congruenceGroup_eq_smul_iff.md#frag-c1fd432e)
+- [`isBlockNormalised_mul_iff`](34-isBlockNormalised_mul_iff.md#frag-49658c63)
+- [`exists_genResidue_mul_stackOverGenScalar_eq_zero`](36-exists_genResidue_mul_stackOverGenScalar_eq_zero.md#frag-f1ca9932)
+- [`exists_isGlued`](38-exists_isGlued.md#frag-864c45e4)
 <!-- /frag:links -->
 
 <a id="frag-e006f3f8"></a>
 ## 1 · `genResidue` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9678002592fc noted=9678002592fc -->

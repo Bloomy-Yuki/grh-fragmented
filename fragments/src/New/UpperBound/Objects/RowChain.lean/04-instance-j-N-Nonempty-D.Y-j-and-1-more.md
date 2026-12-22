@@ -45,14 +45,14 @@ content_hash: 529cb779c6d9
 - [`paramY`, `signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d) · `src/New/UpperBound/Objects/Parameters.lean`
 
 **Used by:**
-- [`restrictToFormY`](../../Seesaw/SeesawIdentity.lean/02-restrictToFormY.md#frag-020b01a4) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`liftY`](10-liftY.md#frag-c1beda91)
 - [`lowerChainUpTo`](14-lastLevel-and-2-more.md#frag-135277fc)
-- [`algFormRep_lowerChain`](19-algFormRep_lowerChain.md#frag-1938e81f)
-- [`integral_mul_liftY`](../../Seesaw/SeesawIdentity.lean/07-integral_mul_liftY.md#frag-483d85c3) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`exists_integral_eq_mul_inner_restrictToFormY`](../../Seesaw/SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-918fb73c) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`formRep_liftY`](17-formRep_liftY.md#frag-a48deedd)
 - [`formRep_lowerChainUpTo_eq_lowerChainUpTo_smul`](18-formRep_lowerChainUpTo_eq_lowerChainUpTo_smul.md#frag-bfac8735)
-- [`liftY`](10-liftY.md#frag-c1beda91)
+- [`algFormRep_lowerChain`](19-algFormRep_lowerChain.md#frag-1938e81f)
+- [`restrictToFormY`](../../Seesaw/SeesawIdentity.lean/02-restrictToFormY.md#frag-020b01a4) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`exists_integral_eq_mul_inner_restrictToFormY`](../../Seesaw/SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-918fb73c) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`integral_mul_liftY`](../../Seesaw/SeesawIdentity.lean/07-integral_mul_liftY.md#frag-483d85c3) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-82a47535"></a>

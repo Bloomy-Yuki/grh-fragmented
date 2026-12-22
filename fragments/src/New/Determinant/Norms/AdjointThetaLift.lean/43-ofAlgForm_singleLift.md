@@ -58,7 +58,7 @@ content_hash: 7a7b84fe53e8
 ## 1 · `ofAlgForm_singleLift` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bddc2e9ff2ab noted=bddc2e9ff2ab -->

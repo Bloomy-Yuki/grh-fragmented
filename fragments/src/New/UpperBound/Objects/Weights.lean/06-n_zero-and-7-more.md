@@ -54,27 +54,27 @@ content_hash: 520f813989a1
 - [`liftWeight_eq`](../../../Reduction/Data/Magnitudes.lean/05-cast_a-and-9-more.md#frag-7abb7ccf) · `src/New/Reduction/Data/Magnitudes.lean`
 
 **Used by:**
-- [`sum_paramX`](33-sum_paramX.md#frag-0526fb4e)
 - [`liftDiagram_zero`, `cast_columnCount_k`, `liftDiagram_succ`](13-liftDiagram_zero-and-4-more.md#frag-685f8175)
-- [`sum_sortedParamY`](34-sum_sortedParamY.md#frag-7e8c302b)
-- [`liftDiagram_le`](18-liftDiagram_le.md#frag-b376f351)
 - [`liftDiagram_eq_sum_columnCount`](17-liftDiagram_eq_sum_columnCount.md#frag-e8151694)
+- [`liftDiagram_le`](18-liftDiagram_le.md#frag-b376f351)
 - [`weightX_eq`](19-weightX_eq.md#frag-eb2da507)
-- [`weightX_succ`](12-weightX_succ.md#frag-074bcdba)
-- [`cast_columnCount_n_succ`](14-cast_columnCount_n_succ.md#frag-3198907a)
-- [`keptColumns_n_sub_one`](28-keptColumns_n_sub_one.md#frag-7b52625e)
-- [`isHCParam_paramY`](../Rows.lean/30-isHCParam_paramY.md#frag-7d6dfb8d) · `src/New/UpperBound/Objects/Rows.lean`
+- [`sum_paramX`](33-sum_paramX.md#frag-0526fb4e)
+- [`sum_sortedParamY`](34-sum_sortedParamY.md#frag-7e8c302b)
 - [`IsWeakChainDatum.exists_heckePolyOp_lift`](../../Divisibility/ValuationAtNonSplitPrimes.lean/20-IsWeakChainDatum.exists_heckePolyOp_lift.md#frag-95826191) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`isLiftWeight_columnCount`](../Columns.lean/43-isLiftWeight_columnCount.md#frag-a1ca0c9f) · `src/New/UpperBound/Objects/Columns.lean`
+- [`isHCParam_paramY`](../Rows.lean/30-isHCParam_paramY.md#frag-7d6dfb8d) · `src/New/UpperBound/Objects/Rows.lean`
+- [`weightX_succ`](12-weightX_succ.md#frag-074bcdba)
+- [`cast_columnCount_n_succ`](14-cast_columnCount_n_succ.md#frag-3198907a)
 - [`sum_columnCount_Ioo_succ`](16-sum_columnCount_Ioo_succ.md#frag-fe0c984f)
-- [`sortedParamY_block`](24-sortedParamY_block.md#frag-89016214)
+- [`keptColumns_n_sub_one`](28-keptColumns_n_sub_one.md#frag-7b52625e)
 - [`IsWeakChainDatum.exists_sum_heckeSplit_lift_eq_pow_smul`](../../Divisibility/ValuationAtNonSplitPrimes.lean/24-IsWeakChainDatum.exists_sum_heckeSplit_lift_eq_pow_smul.md#frag-b72c2326) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`columnCount_eq_zero_of_mem_Ioo`](15-columnCount_eq_zero_of_lt_k-and-3-more.md#frag-cfd0d839)
 - [`paramX_block`](08-paramX_block.md#frag-d2c45ffa)
+- [`columnCount_eq_zero_of_mem_Ioo`](15-columnCount_eq_zero_of_lt_k-and-3-more.md#frag-cfd0d839)
 - [`sortedParamY_n_sub_one`](23-sortedParamY_n_sub_one.md#frag-f2078ae1)
-- [`weightY_eq`](30-weightY_eq.md#frag-169180fa)
-- [`twiceBlockEntry_n_sub_one`, `keptColumns_le_columnCount`](27-twiceBlockEntry_n_sub_one-and-4-more.md#frag-4dc36537)
+- [`sortedParamY_block`](24-sortedParamY_block.md#frag-89016214)
 - [`lastEntry_eq`](20-lastEntry_eq.md#frag-6e17a86c)
+- [`twiceBlockEntry_n_sub_one`, `keptColumns_le_columnCount`](27-twiceBlockEntry_n_sub_one-and-4-more.md#frag-4dc36537)
+- [`weightY_eq`](30-weightY_eq.md#frag-169180fa)
 - [`branchExponent_eq_sum_columns`](36-branchExponent_eq_sum_columns.md#frag-bed07dd0)
 - [`two_mul_weightX`](10-two_mul_weightX.md#frag-4018f585)
 <!-- /frag:links -->

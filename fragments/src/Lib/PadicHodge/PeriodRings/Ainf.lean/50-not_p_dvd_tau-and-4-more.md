@@ -56,38 +56,38 @@ content_hash: fc55cc7b2205
 - [`theta_teichmuller`](04-theta_teichmuller.md#frag-eea8da66)
 
 **Used by:**
-- [`tau_dvd_of_dvd_E_pow_mul`](../../RadiusLemma.lean/02-exists_E_dvd_xi_sub_p_mul-and-3-more.md#frag-6f3dc79f) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`zTauUnit`](../../Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-9c13fba2) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`nonempty_frame`](../../Kisin/FrameTheorem.lean/09-nonempty_frame.md#frag-eff733ea) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`zTauUnit`](../../Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-9c13fba2) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`tau_dvd_of_dvd_E_pow_mul`](../../RadiusLemma.lean/02-exists_E_dvd_xi_sub_p_mul-and-3-more.md#frag-6f3dc79f) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`exists_forall_z_pow_mem_liftIdeal`](../../../../New/Congruences/Lifting/CupProductBound.lean/41-exists_forall_z_pow_mem_liftIdeal.md#frag-f7aef677) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`tau_pow_dvd_of_frobEnd_tau_pow_dvd`](../../Kisin/PeriodMatrixBasis.lean/05-tau_pow_dvd_of_frobEnd_tau_pow_dvd.md#frag-9e083542) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`OFlat.exists_pow_coeff_eq_zero`](52-OFlat.exists_pow_coeff_eq_zero.md#frag-670a4ed0)
 - [`mu_dvd_of_theta_frobEnd`](57-mu_dvd_of_theta_frobEnd.md#frag-1115a66d)
 - [`BPlus.mu_ne_zero`](../CrystallineRings.lean/39-BPlus.mu_ne_zero.md#frag-2be4b967) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`OFlat.exists_pow_coeff_eq_zero`](52-OFlat.exists_pow_coeff_eq_zero.md#frag-670a4ed0)
-- [`tau_pow_dvd_of_frobEnd_tau_pow_dvd`](../../Kisin/PeriodMatrixBasis.lean/05-tau_pow_dvd_of_frobEnd_tau_pow_dvd.md#frag-9e083542) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`mu_sq_dvd_smul_mu_sub`](../DeRhamPeriods.lean/04-mu_sq_dvd_smul_mu_sub.md#frag-a629c802) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
+- [`integersToPdQuotient`](../../../PadicComparison/Crystalline/ComparisonMap.lean/03-integersToPdQuotient.md#frag-8886e53e) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd`](../../../PadicComparison/Crystalline/ComparisonMap.lean/15-CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd.md#frag-aa605063) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`exists_faithfullyFlat_padicTest`](../../../PadicComparison/Descent/AlmostDescent.lean/08-exists_faithfullyFlat_padicTest.md#frag-9d50262a) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`pow_smul_mem_range_BPlus`](../../Crystalline/FixedRatios.lean/02-pow_smul_mem_range_BPlus.md#frag-a891ec03) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
+- [`dvd_of_dvd_E_pow_mul`](../../Kisin/Bicommutant.lean/30-dvd_of_dvd_E_pow_mul.md#frag-cc1a7a85) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`exists_chart_of_pow_mul_eq_neg`](../../Kisin/Charts.lean/07-exists_chart_of_pow_mul_eq_neg.md#frag-bed9ccba) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`theta_E`](../../Kisin/Charts.lean/21-associated_E_xi-and-6-more.md#frag-b277cbf4) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`smul_theta_of_fixesThetaZ`](../../Kisin/Charts.lean/37-smul_theta_of_fixesThetaZ.md#frag-db091436) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`frobE_dvd_iff`](../../Kisin/Charts.lean/44-frobE_dvd_iff.md#frag-7753b4dd) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`associated_smul_E`](../../Kisin/PeriodMatrixBasis.lean/06-associated_E_mul_tau_mu-and-1-more.md#frag-f291ef93) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`pow_pow_dvd_constantCoeff_mu_of_eq_mul`](56-pow_pow_dvd_constantCoeff_mu_of_eq_mul.md#frag-f3189214)
+- [`Ainf.prime_xi`](63-Ainf.prime_xi-and-1-more.md#frag-b7475a11)
+- [`smul_xi_mem_span`](64-smul_xi_mem_span.md#frag-8a7f750b)
+- [`Ainf.isAdicComplete_span_pair`](65-Ainf.isAdicComplete_span_pair.md#frag-43a5810b)
 - [`mem_span_pow_of_p_pow_dvd`](../CrystallineRings.lean/24-mem_span_pow_of_p_pow_dvd.md#frag-00d7dad4) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`thetaBPlus_eq_zero_iff`](../CrystallineRings.lean/36-thetaBPlus_eq_zero_iff.md#frag-1e6580cd) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`New.Period.xi_pow_dvd_of_algebraMap_BPlus_dvd`](../CrystallineRings.lean/52-New.Period.xi_pow_dvd_of_algebraMap_BPlus_dvd.md#frag-2ba3b563) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`Ainf.isAdicComplete_span_pair`](65-Ainf.isAdicComplete_span_pair.md#frag-43a5810b)
-- [`frobE_dvd_iff`](../../Kisin/Charts.lean/44-frobE_dvd_iff.md#frag-7753b4dd) · `src/Lib/PadicHodge/Kisin/Charts.lean`
-- [`integersToPdQuotient`](../../../PadicComparison/Crystalline/ComparisonMap.lean/03-integersToPdQuotient.md#frag-8886e53e) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`smul_xi_mem_span`](64-smul_xi_mem_span.md#frag-8a7f750b)
-- [`exists_faithfullyFlat_padicTest`](../../../PadicComparison/Descent/AlmostDescent.lean/08-exists_faithfullyFlat_padicTest.md#frag-9d50262a) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`pow_smul_mem_range_BPlus`](../../Crystalline/FixedRatios.lean/02-pow_smul_mem_range_BPlus.md#frag-a891ec03) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
-- [`CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd`](../../../PadicComparison/Crystalline/ComparisonMap.lean/15-CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd.md#frag-aa605063) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`theta_E`](../../Kisin/Charts.lean/21-associated_E_xi-and-6-more.md#frag-b277cbf4) · `src/Lib/PadicHodge/Kisin/Charts.lean`
-- [`Ainf.prime_xi`](63-Ainf.prime_xi-and-1-more.md#frag-b7475a11)
-- [`exists_chart_of_pow_mul_eq_neg`](../../Kisin/Charts.lean/07-exists_chart_of_pow_mul_eq_neg.md#frag-bed9ccba) · `src/Lib/PadicHodge/Kisin/Charts.lean`
-- [`dvd_of_dvd_E_pow_mul`](../../Kisin/Bicommutant.lean/30-dvd_of_dvd_E_pow_mul.md#frag-cc1a7a85) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
-- [`smul_theta_of_fixesThetaZ`](../../Kisin/Charts.lean/37-smul_theta_of_fixesThetaZ.md#frag-db091436) · `src/Lib/PadicHodge/Kisin/Charts.lean`
-- [`associated_smul_E`](../../Kisin/PeriodMatrixBasis.lean/06-associated_E_mul_tau_mu-and-1-more.md#frag-f291ef93) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`pow_pow_dvd_constantCoeff_mu_of_eq_mul`](56-pow_pow_dvd_constantCoeff_mu_of_eq_mul.md#frag-f3189214)
-- [`not_p_dvd_val_frobE`](../../Kisin/KummerChartDeRham.lean/03-val_frobE-and-1-more.md#frag-4a30973c) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`pFlat_ne_zero`](../../../PadicComparison/Descent/TestCategory.lean/33-pFlat_ne_zero-and-2-more.md#frag-673a6bfc) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`not_p_dvd_val_frobE`](../../Kisin/KummerChartDeRham.lean/03-val_frobE-and-1-more.md#frag-4a30973c) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`Amax.p_mem_nonZeroDivisors`](../CrystallineRings.lean/09-Amax.p_mem_nonZeroDivisors.md#frag-d2be1459) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`Ainf.mem_radical_of_not_isUnit`](59-Ainf.mem_radical_of_not_isUnit.md#frag-6970afc5)
-- [`isSMulRegular_tensor_witt`](../../../PadicComparison/Descent/AlmostDescent.lean/05-isSMulRegular_tensor_witt.md#frag-9cabf6f2) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`MaxIdealFlat.exists_smul_eq`](../../../PadicComparison/Descent/AlmostDescent.lean/03-MaxIdealFlat.exists_smul_eq.md#frag-acb78f01) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`isSMulRegular_tensor_witt`](../../../PadicComparison/Descent/AlmostDescent.lean/05-isSMulRegular_tensor_witt.md#frag-9cabf6f2) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`Ainf.mem_radical_of_not_isUnit`](59-Ainf.mem_radical_of_not_isUnit.md#frag-6970afc5)
 <!-- /frag:links -->
 
 <a id="frag-90dbe19d"></a>

@@ -54,7 +54,7 @@ content_hash: 82fe4ee002ac
 ## 1 · `inv_weylElem_mul_inv_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc1ab5451c4e noted=bc1ab5451c4e -->

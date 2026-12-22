@@ -41,34 +41,34 @@ content_hash: bfc67f484f86
 - [`weylGramOver`](../Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`gramForm_vectorKernel`](../../../../New/Determinant/Norms/VectorKernel.lean/04-gramForm_vectorKernel.md#frag-0d77b7ef) · `src/New/Determinant/Norms/VectorKernel.lean`
-- [`_root_.New.gramForm_mem_embValRing`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/41-_root_.New.gramForm_mem_embValRing.md#frag-2cc863a1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`norm_map_stdClassSum_gramForm_le`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/19-norm_map_stdClassSum_gramForm_le.md#frag-2e036800) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`stdClassSum_gramForm_eq`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/47-stdClassSum_gramForm_eq.md#frag-3c21f6c3) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`map_inner_self_eq`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/36-map_inner_self_eq.md#frag-4a7d9f5b) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`norm_dotProduct_mulVec_le_of_isDualPairing`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/06-norm_dotProduct_mulVec_le_of_isDualPairing.md#frag-53286b29) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`IsHCParam.gramForm_conjWeylRep_eq_dsCoeff`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/24-IsHCParam.gramForm_conjWeylRep_eq_dsCoeff.md#frag-5f0fc4dd) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`Rows.weylNormSq_deltaForm_le`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/15-Rows.weylNormSq_deltaForm_le.md#frag-5fdfb9fc) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`LevelForm.innerAt_eq_stdClassSum`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/27-LevelForm.innerAt_eq_stdClassSum.md#frag-6348d7e1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`CriticalPair.smul_apply_trivialLiftClassSum`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/08-CriticalPair.smul_apply_trivialLiftClassSum.md#frag-6445269f) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`exists_isDualPairing_of_isHCParam`](../../Dual.lean/41-exists_isDualPairing_of_isHCParam.md#frag-66febdd1) · `src/Lib/GLn/Dual.lean`
-- [`isTestForm_trivialLiftClassSum_pointForm`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`ext_gramForm_left`](09-ext_gramForm_left.md#frag-7824f05b)
-- [`New.exists_lift_ofAlgForm_eq_smul`](../../../Weil/CompactLift/DefiniteThetaLift.lean/05-New.exists_lift_ofAlgForm_eq_smul.md#frag-96d89f4a) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
-- [`instance : NormedAddCommGroup (S.LevelForm H χ κ e)`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/30-instance-NormedAddCommGroup-S.LevelForm-H-e.md#frag-9fdc2c30) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`DescentPair.exists_invariant_pairing_eq_innerAt`](../../../../New/OneLift/TestedForms.lean/15-DescentPair.exists_invariant_pairing_eq_innerAt.md#frag-bc49eff5) · `src/New/OneLift/TestedForms.lean`
+- [`norm_map_stdClassSum_gramForm_le`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/19-norm_map_stdClassSum_gramForm_le.md#frag-2e036800) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`LevelForm.innerAt`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/25-LevelForm.innerAt.md#frag-c09dbd4c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`theta_pairThetaKernel_omega_fockDatum`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/18-theta_pairThetaKernel_omega_fockDatum.md#frag-c3cba373) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`normSqAt_eq_re_valueCoord`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/49-normSqAt_eq_re_valueCoord.md#frag-ebf7853e) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`gramForm_highestVector_self`](16-gramForm_highestVector_self.md#frag-f67c0f2e)
+- [`LevelForm.innerAt_eq_stdClassSum`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/27-LevelForm.innerAt_eq_stdClassSum.md#frag-6348d7e1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`LevelForm.conj_innerAt`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/28-LevelForm.conj_innerAt.md#frag-ffc2798f) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`instance : NormedAddCommGroup (S.LevelForm H χ κ e)`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/30-instance-NormedAddCommGroup-S.LevelForm-H-e.md#frag-9fdc2c30) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`map_inner_self_eq`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/36-map_inner_self_eq.md#frag-4a7d9f5b) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`_root_.New.gramForm_mem_embValRing`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/41-_root_.New.gramForm_mem_embValRing.md#frag-2cc863a1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`stdClassSum_gramForm_eq`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/47-stdClassSum_gramForm_eq.md#frag-3c21f6c3) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`normSqAt_eq_re_valueCoord`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/49-normSqAt_eq_re_valueCoord.md#frag-ebf7853e) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`IsHCParam.gramForm_conjWeylRep_eq_dsCoeff`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/24-IsHCParam.gramForm_conjWeylRep_eq_dsCoeff.md#frag-5f0fc4dd) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`exists_isDualPairing_of_isHCParam`](../../Dual.lean/41-exists_isDualPairing_of_isHCParam.md#frag-66febdd1) · `src/Lib/GLn/Dual.lean`
+- [`ext_gramForm_left`](09-ext_gramForm_left.md#frag-7824f05b)
+- [`gramForm_highestVector_self`](16-gramForm_highestVector_self.md#frag-f67c0f2e)
+- [`New.exists_lift_ofAlgForm_eq_smul`](../../../Weil/CompactLift/DefiniteThetaLift.lean/05-New.exists_lift_ofAlgForm_eq_smul.md#frag-96d89f4a) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
+- [`norm_dotProduct_mulVec_le_of_isDualPairing`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/06-norm_dotProduct_mulVec_le_of_isDualPairing.md#frag-53286b29) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`gramForm_vectorKernel`](../../../../New/Determinant/Norms/VectorKernel.lean/04-gramForm_vectorKernel.md#frag-0d77b7ef) · `src/New/Determinant/Norms/VectorKernel.lean`
+- [`theta_pairThetaKernel_omega_fockDatum`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/18-theta_pairThetaKernel_omega_fockDatum.md#frag-c3cba373) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`CriticalPair.smul_apply_trivialLiftClassSum`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/08-CriticalPair.smul_apply_trivialLiftClassSum.md#frag-6445269f) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`isTestForm_trivialLiftClassSum_pointForm`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`DescentPair.exists_invariant_pairing_eq_innerAt`](../../../../New/OneLift/TestedForms.lean/15-DescentPair.exists_invariant_pairing_eq_innerAt.md#frag-bc49eff5) · `src/New/OneLift/TestedForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-398246f7"></a>
 ## 1 · `gramForm_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b22c6b22cd46 noted=b22c6b22cd46 -->

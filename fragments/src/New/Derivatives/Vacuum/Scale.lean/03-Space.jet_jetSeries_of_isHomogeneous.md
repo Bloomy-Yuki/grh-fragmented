@@ -58,7 +58,7 @@ content_hash: 63fffcef3212
 ## 1 · `Space.jet_jetSeries_of_isHomogeneous` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f8bd173c5226 noted=f8bd173c5226 -->

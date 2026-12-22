@@ -45,7 +45,7 @@ content_hash: fd6c349ed1a4
 ## 1 · `New.one_add_norm_le_norm_I_add_inner` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8ebc7514ba6b noted=8ebc7514ba6b -->

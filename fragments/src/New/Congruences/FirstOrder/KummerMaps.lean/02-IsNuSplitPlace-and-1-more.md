@@ -43,36 +43,36 @@ content_hash: 1478b8bdd675
 - [`FinPlace.below`](../../../../Lib/Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`IsKummerMap`](28-IsKummerMap.md#frag-00df526d)
-- [`kummerReductions`](40-reductionModL-and-1-more.md#frag-16375abf)
+- [`cyclotomicPlusMod_eq_one_of_mem_decompGroup`](26-cyclotomicPlusMod_eq_one_of_mem_decompGroup.md#frag-c17accf1)
 - [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9)
-- [`exists_apply_toGalPlus_eq_ofZMod`](42-exists_apply_toGalPlus_eq_ofZMod.md#frag-2d67eb02)
-- [`New.Selmer.exists_isKummerMap_notMem_span`](../TrianglePrimes.lean/05-New.Selmer.exists_isKummerMap_notMem_span.md#frag-65ae47af) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`IsKummerMap.sum_eq_zero`](36-IsKummerMap.sum_eq_zero.md#frag-65c01213)
-- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-670dd6f1)
+- [`IsKummerMap`](28-IsKummerMap.md#frag-00df526d)
 - [`IsKummerMap.hasKummerType`](32-IsKummerMap.hasKummerType.md#frag-7d509434)
 - [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-949f0c32)
-- [`New.Selmer.IsNuSplitPlace.prime_pow_dvd_q_sub_one`](../TrianglePrimes.lean/21-New.Selmer.IsNuSplitPlace.prime_pow_dvd_q_sub_one.md#frag-9e44ead8) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`finite_kummerReductions`](43-finite_kummerReductions.md#frag-bfaeeafb)
-- [`cyclotomicPlusMod_eq_one_of_mem_decompGroup`](26-cyclotomicPlusMod_eq_one_of_mem_decompGroup.md#frag-c17accf1)
-- [`New.Selmer.TriangleEntry`](../TrianglePrimes.lean/12-New.Selmer.TriangleEntry.md#frag-ce155f9e) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`IsKummerMap.sum_eq_zero`](36-IsKummerMap.sum_eq_zero.md#frag-65c01213)
 - [`IsKummerMap.nsmul_apply_tameGenerator_eq_zero`](39-IsKummerMap.nsmul_apply_tameGenerator_eq_zero.md#frag-d8ee4d99)
+- [`kummerReductions`](40-reductionModL-and-1-more.md#frag-16375abf)
+- [`exists_apply_toGalPlus_eq_ofZMod`](42-exists_apply_toGalPlus_eq_ofZMod.md#frag-2d67eb02)
+- [`finite_kummerReductions`](43-finite_kummerReductions.md#frag-bfaeeafb)
 - [`card_reductions_le`](44-card_reductions_le.md#frag-f3f2407a)
-- [`New.Selmer.TriangleEntry.exists_mayFollow`](../TrianglePrimes.lean/15-New.Selmer.TriangleEntry.exists_mayFollow.md#frag-0144b6a3) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`familyPlace`](22-familyPlace.md#frag-0d2ab79a)
-- [`New.Selmer.isConjApart_of_injective_primeBelowPlus`](../TrianglePrimes.lean/22-New.Selmer.isConjApart_of_injective_primeBelowPlus.md#frag-261fe2a6) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`New.Selmer.eventually_primeBelowPlus_notMem`](../TrianglePrimes.lean/14-New.Selmer.eventually_primeBelowPlus_notMem.md#frag-35bf6888) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`New.Selmer.TriangleEntry.primeBelowPlus_injective_of_mayFollow`](../TrianglePrimes.lean/18-New.Selmer.TriangleEntry.primeBelowPlus_injective_of_mayFoll.md#frag-38cc72de) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`familyPrimes`](24-familyPrimes.md#frag-43046d13)
-- [`isPlaceOver_familyPlace`, `exists_familyPlace_eq`, `exists_isFrob_familyPlace`](23-exists_familyPlace_eq-and-2-more.md#frag-4a360c97)
-- [`mem_familyPrimes`](25-mem_familyPrimes.md#frag-6eef2487)
-- [`q_primeBelowPlus`, `primeBelowPlus_star`](03-primeBelowPlus_star-and-1-more.md#frag-9d3ecf4e)
+- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-670dd6f1)
+- [`New.Selmer.exists_isKummerMap_notMem_span`](../TrianglePrimes.lean/05-New.Selmer.exists_isKummerMap_notMem_span.md#frag-65ae47af) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`New.Selmer.TriangleEntry`](../TrianglePrimes.lean/12-New.Selmer.TriangleEntry.md#frag-ce155f9e) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`New.Selmer.IsNuSplitPlace.prime_pow_dvd_q_sub_one`](../TrianglePrimes.lean/21-New.Selmer.IsNuSplitPlace.prime_pow_dvd_q_sub_one.md#frag-9e44ead8) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`primeBelowPlus_star`, `q_primeBelowPlus`](03-primeBelowPlus_star-and-1-more.md#frag-ec7525f6)
 - [`ofGalPlus_mem_inertiaAbove`](13-ofGalPlus_mem_inertiaAbove.md#frag-abd8747e)
+- [`familyPlace`](22-familyPlace.md#frag-0d2ab79a)
+- [`exists_familyPlace_eq`, `isPlaceOver_familyPlace`, `exists_isFrob_familyPlace`](23-exists_familyPlace_eq-and-2-more.md#frag-82e74e19)
+- [`familyPrimes`](24-familyPrimes.md#frag-43046d13)
+- [`mem_familyPrimes`](25-mem_familyPrimes.md#frag-6eef2487)
 - [`primeBelowPlus_mem_of_mem_conjClosure`](35-primeBelowPlus_mem_of_mem_conjClosure.md#frag-c6b1729e)
-- [`New.Selmer.TriangleEntry.MayFollow`](../TrianglePrimes.lean/13-New.Selmer.TriangleEntry.MayFollow.md#frag-d6d1e23a) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`New.Selmer.TriangleEntry.exists_forall_mayFollow`](../TrianglePrimes.lean/17-New.Selmer.TriangleEntry.exists_forall_mayFollow.md#frag-d79718eb) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 - [`exists_apply_eq_nsmul_of_mem_evenClasses`](38-exists_apply_eq_nsmul_of_mem_evenClasses.md#frag-e832409b)
+- [`New.Selmer.TriangleEntry.MayFollow`](../TrianglePrimes.lean/13-New.Selmer.TriangleEntry.MayFollow.md#frag-d6d1e23a) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`New.Selmer.eventually_primeBelowPlus_notMem`](../TrianglePrimes.lean/14-New.Selmer.eventually_primeBelowPlus_notMem.md#frag-35bf6888) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`New.Selmer.TriangleEntry.exists_mayFollow`](../TrianglePrimes.lean/15-New.Selmer.TriangleEntry.exists_mayFollow.md#frag-0144b6a3) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`New.Selmer.TriangleEntry.exists_forall_mayFollow`](../TrianglePrimes.lean/17-New.Selmer.TriangleEntry.exists_forall_mayFollow.md#frag-d79718eb) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`New.Selmer.TriangleEntry.primeBelowPlus_injective_of_mayFollow`](../TrianglePrimes.lean/18-New.Selmer.TriangleEntry.primeBelowPlus_injective_of_mayFoll.md#frag-38cc72de) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 - [`New.Selmer.TriangleEntry.nsmul_tameGenerator_eq_zero_of_mayFollow`](../TrianglePrimes.lean/20-New.Selmer.TriangleEntry.nsmul_tameGenerator_eq_zero_of_mayF.md#frag-fbb6c0cf) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`New.Selmer.isConjApart_of_injective_primeBelowPlus`](../TrianglePrimes.lean/22-New.Selmer.isConjApart_of_injective_primeBelowPlus.md#frag-261fe2a6) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-a6e2d849"></a>

@@ -44,8 +44,8 @@ content_hash: 5a5673dc83cd
 - [`coeff_seriesToCp`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/02-seriesToCp_eq_map-and-3-more.md#frag-ea5bbd54) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 
 **Used by:**
-- [`exists_seriesToCp_eq_exponentSeries_of_ramified`](24-exists_seriesToCp_eq_exponentSeries_of_ramified.md#frag-3eff87c2)
 - [`exists_seriesToCp_eq_exponentSeries_of_inert`](23-exists_seriesToCp_eq_exponentSeries_of_inert.md#frag-c31fd4a7)
+- [`exists_seriesToCp_eq_exponentSeries_of_ramified`](24-exists_seriesToCp_eq_exponentSeries_of_ramified.md#frag-3eff87c2)
 <!-- /frag:links -->
 
 <a id="frag-253133b2"></a>

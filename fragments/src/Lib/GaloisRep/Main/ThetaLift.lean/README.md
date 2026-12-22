@@ -24,7 +24,7 @@
 | 12 | [`exists_hasHeckePolyAt_scaleRoots_eq`](12-exists_hasHeckePolyAt_scaleRoots_eq.md) | lemma | 397–441 | — | — | ⬜ | *not described yet* |
 | 13 | [`exists_theta_lift_heckePoly`](13-exists_theta_lift_heckePoly.md) | lemma | 444–534 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SharpData.lean](../../../SiegelWeil/RallisInner/SharpData.lean/README.md) · [DefiniteThetaLift.lean](../../../Weil/CompactLift/DefiniteThetaLift.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/RallisInner/SharpData.lean`](../../../SiegelWeil/RallisInner/SharpData.lean/README.md) · [`src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`](../../../Weil/CompactLift/DefiniteThetaLift.lean/README.md)
 
-**Used by files:** [AllRanks.lean](../AllRanks.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Main/AllRanks.lean`](../AllRanks.lean/README.md)
 <!-- /frag:index -->

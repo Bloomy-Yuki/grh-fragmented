@@ -41,15 +41,15 @@ content_hash: afd8b0b9846c
 - [`mk_eq_mk_iff_exists_unit`](05-mk_eq_mk_iff_exists_unit.md#frag-f53fea60)
 
 **Used by:**
-- [`New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup`](../ProjectiveNonvanishing.lean/26-New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup.md#frag-09ceecf2) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`stdChart`](14-stdChart.md#frag-1a9d5640)
-- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`projSpace.exists_map_eq_map_of_isTodaCancellation`](../ProjectiveNonvanishing.lean/21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-633c05bb) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`New.Variety.projSpace.pointClass_eq_pointClass_affinePoint`](../ProjectiveNonvanishing.lean/24-New.Variety.projSpace.pointClass_eq_pointClass_affinePoint.md#frag-a14351c2) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`hasAtlas`](15-hasAtlas.md#frag-a3ed1368)
-- [`lineProductMap`](17-lineProductMap.md#frag-c0e8e9fa)
 - [`New.Variety.exists_map_separating_class`](../LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`projSpace.cutsOutLocus_stdChart_zero_X`](../ProjectiveNonvanishing.lean/10-projSpace.cutsOutLocus_stdChart_zero_X.md#frag-fb166a52) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.exists_map_eq_map_of_isTodaCancellation`](../ProjectiveNonvanishing.lean/21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-633c05bb) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.projSpace.pointClass_eq_pointClass_affinePoint`](../ProjectiveNonvanishing.lean/24-New.Variety.projSpace.pointClass_eq_pointClass_affinePoint.md#frag-a14351c2) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup`](../ProjectiveNonvanishing.lean/26-New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup.md#frag-09ceecf2) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`stdChart`](14-stdChart.md#frag-1a9d5640)
+- [`hasAtlas`](15-hasAtlas.md#frag-a3ed1368)
+- [`lineProductMap`](17-lineProductMap.md#frag-c0e8e9fa)
 <!-- /frag:links -->
 
 <a id="frag-edb6f3e2"></a>

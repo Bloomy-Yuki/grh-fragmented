@@ -46,9 +46,9 @@ content_hash: 0e32d8b83e08
 - [`projLineSetoid`](22-projLineSetoid.md#frag-136d2c64)
 
 **Used by:**
-- [`rootPairsToProdLine`](../../../PadicComparison/Duality/GoodPairs.lean/18-rootPairsToProdLine.md#frag-28bcd6b2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`basePt`](35-affineChart-and-1-more.md#frag-8096d1eb)
 - [`affineToLines`, `instance : Mono (affineToLines e)`](../../../PadicComparison/Duality/GoodPairs.lean/07-affineToLines-and-1-more.md#frag-ad8a27f0) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`rootPairsToProdLine`](../../../PadicComparison/Duality/GoodPairs.lean/18-rootPairsToProdLine.md#frag-28bcd6b2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`comp_etaAt_basePt`](57-comp_etaAt_basePt.md#frag-5af43b62)
 - [`isFiniteLerayHirsch_standard_etale`](../../../PadicComparison/Duality/GoodPairs.lean/23-isFiniteLerayHirsch_standard_etale.md#frag-e61d713a) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`rootPairsToProdLine_app_injective`](../../../PadicComparison/Duality/GoodPairs.lean/19-rootPairsToProdLine_app_injective.md#frag-77f2b171) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`

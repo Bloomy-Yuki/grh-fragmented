@@ -42,18 +42,18 @@ content_hash: 0b5f56163b05
 - [`card_ResField`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`exists_baseChange_isIwahoriEigen`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/23-exists_baseChange_isIwahoriEigen.md#frag-c6963010) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`IsIwahoriEigen.order_eq_one_and_unramified`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/09-IsIwahoriEigen.order_eq_one_and_unramified.md#frag-eeb9fa8d) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-145e1124) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`hecke_eq_frob_on_parahoricEigenspace`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/18-hecke_eq_frob_on_parahoricEigenspace.md#frag-4a0b6faa) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`IsExponent.apply_partialHecke`](26-IsExponent.apply_partialHecke.md#frag-9ca155bd)
-- [`exists_baseChange_isIwahoriEigen`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/23-exists_baseChange_isIwahoriEigen.md#frag-c6963010) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`IsIwahoriEigen.order_eq_one_and_unramified`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/09-IsIwahoriEigen.order_eq_one_and_unramified.md#frag-eeb9fa8d) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 <!-- /frag:links -->
 
 <a id="frag-3b1948fd"></a>
 ## 1 · `coe_normAbsChar_locField` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=537faf66e6db noted=537faf66e6db -->

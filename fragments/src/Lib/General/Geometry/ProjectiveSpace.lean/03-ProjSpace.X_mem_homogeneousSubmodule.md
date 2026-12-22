@@ -38,19 +38,19 @@ content_hash: de7590ce4565
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`_root_.New.ProjSpace.surjective_eval₂Hom_coordFraction`](27-_root_.New.ProjSpace.surjective_eval2Hom_coordFraction.md#frag-1f4de77a)
-- [`ProjSpace.coordRatio`, `ProjSpace.coordFraction`](04-ProjSpace-and-3-more.md#frag-522e47c8)
-- [`_root_.New.ProjSpace.hom_ext_of_coordSection_eq`](28-_root_.New.ProjSpace.hom_ext_of_coordSection_eq.md#frag-75d8f804)
+- [`ProjSpace.coordFraction`, `ProjSpace.coordRatio`](04-ProjSpace-and-3-more.md#frag-b35f9e05)
 - [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054)
 - [`ProjSpace.isAffineOpen_chart`](08-ProjSpace.isAffineOpen_chart.md#frag-bfbc1543)
 - [`_root_.New.ProjSpace.exists_hom_mul_coordSection_eq`](22-_root_.New.ProjSpace.exists_hom_mul_coordSection_eq.md#frag-e5bb782e)
+- [`_root_.New.ProjSpace.surjective_eval₂Hom_coordFraction`](27-_root_.New.ProjSpace.surjective_eval2Hom_coordFraction.md#frag-1f4de77a)
+- [`_root_.New.ProjSpace.hom_ext_of_coordSection_eq`](28-_root_.New.ProjSpace.hom_ext_of_coordSection_eq.md#frag-75d8f804)
 <!-- /frag:links -->
 
 <a id="frag-325fa3c2"></a>
 ## 1 · `ProjSpace.X_mem_homogeneousSubmodule` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d76945c2ef30 noted=d76945c2ef30 -->

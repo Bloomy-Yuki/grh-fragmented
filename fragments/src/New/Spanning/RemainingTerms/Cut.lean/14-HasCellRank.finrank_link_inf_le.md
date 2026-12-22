@@ -56,7 +56,7 @@ content_hash: 6ca89d046e2f
 ## 1 · `HasCellRank.finrank_link_inf_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=462665715a86 noted=462665715a86 -->

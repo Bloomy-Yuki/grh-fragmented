@@ -46,8 +46,8 @@ content_hash: c456d6702bb8
 **Used by:**
 - [`hilbert90_funModule`](21-hilbert90_funModule.md#frag-1702a38a)
 - [`exists_kummer_root`](../../GreenbergWiles/SplitPrimeReciprocity.lean/17-exists_kummer_root.md#frag-298275ad) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
-- [`exists_apply_eq_galUnitsRep_sub`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/15-exists_apply_eq_galUnitsRep_sub.md#frag-6d45e783) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`card_kummer_cocycles`](../../LocalDuality/KummerFiniteness.lean/08-card_kummer_cocycles.md#frag-b522362b) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
+- [`exists_apply_eq_galUnitsRep_sub`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/15-exists_apply_eq_galUnitsRep_sub.md#frag-6d45e783) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-42be7166"></a>

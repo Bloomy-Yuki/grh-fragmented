@@ -61,8 +61,8 @@ content_hash: dd756eabad19
 - [`zTauUnit_smul`](../../../../Lib/PadicHodge/Kisin/Modules.lean/28-zTauUnit_smul-and-1-more.md#frag-4e7f38c7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
 **Used by:**
-- [`SidePairing.isSafeMoveSnd_of_orders`](07-SidePairing.isSafeMoveSnd_of_orders.md#frag-badec398)
 - [`SidePairing.isSafeMoveFst_of_orders`](06-SidePairing.isSafeMoveFst_of_orders.md#frag-be2cd371)
+- [`SidePairing.isSafeMoveSnd_of_orders`](07-SidePairing.isSafeMoveSnd_of_orders.md#frag-badec398)
 <!-- /frag:links -->
 
 <a id="frag-0e8756c4"></a>

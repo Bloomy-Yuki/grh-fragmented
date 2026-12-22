@@ -52,7 +52,7 @@ content_hash: 0d56c6664d3d
 ## 1 · `mulVec_mem_baseLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5d63d1395ed1 noted=5d63d1395ed1 -->

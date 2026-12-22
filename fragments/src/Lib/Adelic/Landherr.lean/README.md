@@ -28,7 +28,7 @@
 | 16 | [`mem_range_finAdeleIncl_of_adeleMap_eq`](16-mem_range_finAdeleIncl_of_adeleMap_eq.md) | lemma | 548–555 | — | — | ⬜ | *not described yet* |
 | 17 | [`U.hasse_principle_coboundary`](17-U.hasse_principle_coboundary.md) | lemma | 558–631 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CMSplittingCharacters.lean](../../ClassField/Global/CMSplittingCharacters.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Global/CMSplittingCharacters.lean`](../../ClassField/Global/CMSplittingCharacters.lean/README.md)
 
-**Used by files:** [TraceComparison.lean](../TraceFormula/TraceComparison.lean/README.md) · [IwasawaDecomposition.lean](../Witt/IwasawaDecomposition.lean/README.md) · [TwistedTraceIdentity.lean](../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/README.md) · [CanonicalTheta.lean](../../Weil/Construction/CanonicalTheta.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/TraceComparison.lean`](../TraceFormula/TraceComparison.lean/README.md) · [`src/Lib/Adelic/Witt/IwasawaDecomposition.lean`](../Witt/IwasawaDecomposition.lean/README.md) · [`src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`](../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/README.md) · [`src/Lib/Weil/Construction/CanonicalTheta.lean`](../../Weil/Construction/CanonicalTheta.lean/README.md)
 <!-- /frag:index -->

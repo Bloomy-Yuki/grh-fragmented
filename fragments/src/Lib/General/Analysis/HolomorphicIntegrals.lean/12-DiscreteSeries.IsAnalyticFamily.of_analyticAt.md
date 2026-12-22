@@ -41,9 +41,9 @@ content_hash: 1db46bf122d9
 - [`isAnalyticFamily_of_continuousAt_of_differentiableAt`](10-isAnalyticFamily_of_continuousAt_of_differentiableAt.md#frag-aa146819)
 
 **Used by:**
-- [`New.analyticAt_integral_conj_weightMinors_mul_dsCoeff`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/13-New.analyticAt_integral_conj_weightMinors_mul_dsCoeff.md#frag-8dcf2b5d) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`isAnalyticFamily_flenstedJensen`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/05-isAnalyticFamily_flenstedJensen.md#frag-8e5d270f) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`analyticAt_splittingIntegral`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/14-analyticAt_splittingIntegral.md#frag-e196f11e) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`New.analyticAt_integral_conj_weightMinors_mul_dsCoeff`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/13-New.analyticAt_integral_conj_weightMinors_mul_dsCoeff.md#frag-8dcf2b5d) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`IsHolOfWeight.circle_mean_weightMinors`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/29-IsHolOfWeight.circle_mean_weightMinors.md#frag-f00cb26d) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 <!-- /frag:links -->
 

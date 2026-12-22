@@ -52,11 +52,11 @@ content_hash: b37407019887
 
 **Used by:**
 - [`isContPeriodic_centreCoeff_lineShift`](23-isContPeriodic_centreCoeff_lineShift.md#frag-0566ab52)
-- [`shiftedMean_lineShift_mul`](28-shiftedMean_lineShift_mul.md#frag-3472c09a)
 - [`partialMean_lineShift_symm_mul`](26-partialMean_lineShift_symm_mul.md#frag-6509d0f6)
+- [`shiftedMean_lineShift_mul`](28-shiftedMean_lineShift_mul.md#frag-3472c09a)
 - [`shiftedMean_rat_add`](30-shiftedMean_rat_add.md#frag-e6f95398)
-- [`centreCoeff_eq_zero_of_shiftedMean_eq_zero`](33-centreCoeff_eq_zero_of_shiftedMean_eq_zero-and-1-more.md#frag-2ecc33a1)
 - [`shiftedMean_apply_zero`](20-shiftedMean_apply_zero-and-3-more.md#frag-b1e5d3d4)
+- [`centreCoeff_eq_zero_of_shiftedMean_eq_zero`](33-centreCoeff_eq_zero_of_shiftedMean_eq_zero-and-1-more.md#frag-2ecc33a1)
 - [`borderedCentreCoeff_radicalElement_mul`](40-borderedCentreCoeff_radicalElement_mul.md#frag-f4b23d02)
 <!-- /frag:links -->
 

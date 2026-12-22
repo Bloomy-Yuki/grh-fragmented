@@ -42,21 +42,21 @@ content_hash: 2e8b0ba13891
 - [`frameLattice`](18-frameLattice-and-1-more.md#frag-ad6da5cf)
 
 **Used by:**
-- [`datumPoint_eq_iff`, `IsPointOf.eq_datumPoint`](../../IntegralModel/UniversalFamily.lean/26-isPointOf_datumPoint-and-2-more.md#frag-1a8a24d9) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`New.Variety.Model`](../../HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`ModuliPoint.exists_finite_analyticFamily_isLevelIso`](../../IntegralModel/BallImmersion.lean/06-ModuliPoint.exists_finite_analyticFamily_isLevelIso.md#frag-c702bd2a) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`ThetaFamily.IsPointOf.eq_iff`](../../IntegralModel/UniversalFamily.lean/24-ThetaFamily.IsPointOf.eq_iff.md#frag-4709a66c) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`Model.point_mem_range_of_class_eq`](../../Transfer/Lefschetz.lean/19-Model.point_mem_range_of_class_eq.md#frag-630eab68) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`IsFixedPair.conj`](../../Transfer/Lefschetz.lean/11-IsFixedPair.conj.md#frag-7399cf2c) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`IsPointOf.eq_datumPoint`, `datumPoint_eq_iff`](../../IntegralModel/UniversalFamily.lean/26-isPointOf_datumPoint-and-2-more.md#frag-33dfadf1) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`GraphClosure.exists_level_point_eq`](../../IntegralModel/UniversalFamily.lean/28-GraphClosure.exists_level_point_eq.md#frag-aad29be2) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`triple_class_eq_iff`](../../Transfer/Lefschetz.lean/06-triple_class_eq_iff.md#frag-ad48810a) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
-- [`ModuliPoint.exists_finite_analyticFamily_isLevelIso`](../../IntegralModel/BallImmersion.lean/06-ModuliPoint.exists_finite_analyticFamily_isLevelIso.md#frag-c702bd2a) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
-- [`New.Variety.Model`](../../HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`IsFixedPair.conj`](../../Transfer/Lefschetz.lean/11-IsFixedPair.conj.md#frag-7399cf2c) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`Model.point_mem_range_of_class_eq`](../../Transfer/Lefschetz.lean/19-Model.point_mem_range_of_class_eq.md#frag-630eab68) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 <!-- /frag:links -->
 
 <a id="frag-60c7ce2b"></a>
 ## 1 · `ModuliPoint.IsLevelIso` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dc7b23c86714 noted=dc7b23c86714 -->

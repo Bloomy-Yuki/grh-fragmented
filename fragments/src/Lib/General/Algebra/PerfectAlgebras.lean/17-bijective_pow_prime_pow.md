@@ -39,15 +39,15 @@ content_hash: 68419e976cb3
 - [`PerfectAlg`](03-PerfectAlg-and-3-more.md#frag-3be37a01)
 
 **Used by:**
-- [`exists_eq_of_blowup_glue_eq`](20-exists_eq_of_blowup_glue_eq.md#frag-6a9c3169)
 - [`surjective_blowup_difference`](19-surjective_blowup_difference.md#frag-fd90aacd)
+- [`exists_eq_of_blowup_glue_eq`](20-exists_eq_of_blowup_glue_eq.md#frag-6a9c3169)
 <!-- /frag:links -->
 
 <a id="frag-08a848b0"></a>
 ## 1 · `bijective_pow_prime_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c69bd6c21753 noted=c69bd6c21753 -->

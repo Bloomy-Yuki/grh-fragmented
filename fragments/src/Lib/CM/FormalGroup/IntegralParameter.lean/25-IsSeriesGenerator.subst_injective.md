@@ -46,7 +46,7 @@ content_hash: 6a3894d28370
 ## 1 · `IsSeriesGenerator.subst_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=409b69fd9bf5 noted=409b69fd9bf5 -->

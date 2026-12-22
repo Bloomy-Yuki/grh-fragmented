@@ -35,7 +35,7 @@
 | 23 | [`eq_of_complexEmbeddingOf_localChart_eq`](23-eq_of_complexEmbeddingOf_localChart_eq.md) | lemma | 648–673 | — | — | ⬜ | *not described yet* |
 | 24 | [`sum_complexEmbeddingOf_le`](24-sum_complexEmbeddingOf_le.md) | lemma | 676–704 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LocalConditions.lean](../../../../Lib/GaloisRep/Main/LocalConditions.lean/README.md) · [PadicLimitsValuation.lean](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/README.md) · [AdmissibleData.lean](../../../Reduction/Data/AdmissibleData.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/Main/LocalConditions.lean`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/README.md) · [`src/Lib/General/NumberTheory/PadicLimitsValuation.lean`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/README.md) · [`src/New/Reduction/Data/AdmissibleData.lean`](../../../Reduction/Data/AdmissibleData.lean/README.md)
 
-**Used by files:** [FittingBlock.lean](../../FirstOrder/FittingBlock.lean/README.md) · [SelmerHypotheses.lean](../../GaloisRepresentations/SelmerHypotheses.lean/README.md) · [CrystallineCocycles.lean](../CrystallineCocycles.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/FittingBlock.lean`](../../FirstOrder/FittingBlock.lean/README.md) · [`src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`](../../GaloisRepresentations/SelmerHypotheses.lean/README.md) · [`src/New/Congruences/LocalLoss/CrystallineCocycles.lean`](../CrystallineCocycles.lean/README.md)
 <!-- /frag:index -->

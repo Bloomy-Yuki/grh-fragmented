@@ -21,7 +21,7 @@
 | 9 | [`vectorKernelForm_apply`](09-vectorKernelForm_apply.md) | lemma | 172–173 | — | — | ⬜ | *not described yet* |
 | 10 | [`normalizedDescent_eq_inner_vectorKernelForm`](10-normalizedDescent_eq_inner_vectorKernelForm.md) | lemma | 176–188 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [AuxiliaryPair.lean](../../../UpperBound/Objects/AuxiliaryPair.lean/README.md)
+**Uses files:** [`src/New/UpperBound/Objects/AuxiliaryPair.lean`](../../../UpperBound/Objects/AuxiliaryPair.lean/README.md)
 
-**Used by files:** [CharacterLift.lean](../../../OneLift/HeckeValues/CharacterLift.lean/README.md)
+**Used by files:** [`src/New/OneLift/HeckeValues/CharacterLift.lean`](../../../OneLift/HeckeValues/CharacterLift.lean/README.md)
 <!-- /frag:index -->

@@ -48,7 +48,7 @@ content_hash: f827ce00f9ed
 ## 1 · `tamePart_twistPlace_ne_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e40c9da3c8c4 noted=e40c9da3c8c4 -->

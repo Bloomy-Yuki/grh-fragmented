@@ -49,7 +49,7 @@ content_hash: 6211117013ca
 ## 1 · `isClassFunction_labelIdem_coeff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c7113a8da03b noted=c7113a8da03b -->

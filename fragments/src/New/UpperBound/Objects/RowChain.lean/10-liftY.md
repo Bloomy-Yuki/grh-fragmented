@@ -47,19 +47,19 @@ content_hash: 18142713f0e5
 - [`datumY`](06-datumY.md#frag-c38f9e9e)
 
 **Used by:**
-- [`lowerChainUpTo`](14-lastLevel-and-2-more.md#frag-135277fc)
 - [`IsFlatRestriction.integral_lowerChainUpTo`](../../../Determinant/AuxiliaryForms/FirstPath.lean/14-IsFlatRestriction.integral_lowerChainUpTo.md#frag-39c6ca14) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`integral_mul_liftY`](../../Seesaw/SeesawIdentity.lean/07-integral_mul_liftY.md#frag-483d85c3) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`integral_mul_liftY_poincareAt`](../../Seesaw/SeesawIdentity.lean/15-integral_mul_liftY_poincareAt.md#frag-821eb76b) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`lowerChainUpTo`](14-lastLevel-and-2-more.md#frag-135277fc)
 - [`formRep_liftY`](17-formRep_liftY.md#frag-a48deedd)
 - [`formRep_lowerChainUpTo_eq_lowerChainUpTo_smul`](18-formRep_lowerChainUpTo_eq_lowerChainUpTo_smul.md#frag-bfac8735)
+- [`integral_mul_liftY`](../../Seesaw/SeesawIdentity.lean/07-integral_mul_liftY.md#frag-483d85c3) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`integral_mul_liftY_poincareAt`](../../Seesaw/SeesawIdentity.lean/15-integral_mul_liftY_poincareAt.md#frag-821eb76b) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-c1beda91"></a>
 ## 1 · `liftY` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3f94197d7b9f noted=3f94197d7b9f -->

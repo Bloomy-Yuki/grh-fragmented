@@ -39,15 +39,15 @@ content_hash: da1fc805a5ae
 - [`New.lintegral_tsum_block`](07-New.lintegral_tsum_block.md#frag-4c20d7f2)
 
 **Used by:**
-- [`New.integral_tsum_block`](11-New.integral_tsum_block.md#frag-56d363aa)
 - [`New.tsum_integral_eq_integral_tsum_block`](10-New.tsum_integral_eq_integral_tsum_block.md#frag-720f44d3)
+- [`New.integral_tsum_block`](11-New.integral_tsum_block.md#frag-56d363aa)
 <!-- /frag:links -->
 
 <a id="frag-914fbc3a"></a>
 ## 1 · `New.lintegral_tsum_enorm_block` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7ec2cde1bb25 noted=7ec2cde1bb25 -->

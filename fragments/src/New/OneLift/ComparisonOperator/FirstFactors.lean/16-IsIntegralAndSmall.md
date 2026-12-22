@@ -56,7 +56,7 @@ content_hash: 0be2c376cc9b
 ## 1 · `IsIntegralAndSmall` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=811f13ad8cfa noted=811f13ad8cfa -->

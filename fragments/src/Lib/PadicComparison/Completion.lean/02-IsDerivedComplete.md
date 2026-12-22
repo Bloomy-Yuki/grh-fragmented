@@ -39,25 +39,25 @@ content_hash: 2cb1b3931ef9
 - [`shiftDiff`](../../General/Algebra/AdicCompletion.lean/13-shiftDiff.md#frag-55be49b8) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`IsDerivedComplete.pi`, `IsDerivedComplete.of_isAdicComplete`, `IsDerivedComplete.exists_apply_eq_of_approx`](03-IsDerivedComplete.of_isAdicComplete-and-2-more.md#frag-160bce04)
-- [`IsDerivedComplete.eq_zero_of_mem_of_isSMulDivisible`](13-IsDerivedComplete.eq_zero_of_mem_of_isSMulDivisible.md#frag-18fe7d2d)
-- [`HasFlatBaseChange.isBijective_of_isReductionMod`](21-HasFlatBaseChange.isBijective_of_isReductionMod.md#frag-204097de)
-- [`IsDerivedComplete.baseChange`](07-IsDerivedComplete.baseChange.md#frag-2e2193c8)
-- [`Comparison.IsBijective.of_mod`](14-Comparison.IsBijective.of_mod.md#frag-2eee497b)
 - [`exists_ellAdicCoeff_modShortExact`](../../Cohomology/Etale/EllAdicCohomology.lean/09-exists_ellAdicCoeff_modShortExact.md#frag-4db9ccb1) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
-- [`IsCompleteTorsionFree.isDerivedComplete`](15-IsCompleteTorsionFree.isDerivedComplete-and-1-more.md#frag-989b934d)
-- [`IsDerivedComplete.cohomology`](08-IsDerivedComplete.cohomology.md#frag-abf5542d)
-- [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d1f4ab1a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`finite_H_ellAdicCoeff`](../../Cohomology/Etale/EllAdicCohomology.lean/10-finite_H_ellAdicCoeff.md#frag-dedf90e9) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
-- [`IsDerivedComplete.congr`](05-IsDerivedComplete.congr.md#frag-e1e5c3f2)
+- [`IsDerivedComplete.of_isAdicComplete`, `IsDerivedComplete.exists_apply_eq_of_approx`, `IsDerivedComplete.pi`](03-IsDerivedComplete.of_isAdicComplete-and-2-more.md#frag-708314db)
 - [`IsDerivedComplete.of_retract`](04-IsDerivedComplete.of_retract.md#frag-ea06d4d7)
+- [`IsDerivedComplete.congr`](05-IsDerivedComplete.congr.md#frag-e1e5c3f2)
+- [`IsDerivedComplete.baseChange`](07-IsDerivedComplete.baseChange.md#frag-ab961d89)
+- [`IsDerivedComplete.cohomology`](08-IsDerivedComplete.cohomology.md#frag-abf5542d)
+- [`IsDerivedComplete.eq_zero_of_mem_of_isSMulDivisible`](13-IsDerivedComplete.eq_zero_of_mem_of_isSMulDivisible.md#frag-18fe7d2d)
+- [`Comparison.IsBijective.of_mod`](14-Comparison.IsBijective.of_mod.md#frag-6cf68600)
+- [`IsCompleteTorsionFree.isDerivedComplete`](15-IsCompleteTorsionFree.isDerivedComplete-and-1-more.md#frag-989b934d)
+- [`HasFlatBaseChange.isBijective_of_isReductionMod`](21-HasFlatBaseChange.isBijective_of_isReductionMod.md#frag-204097de)
+- [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d1f4ab1a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-550e191e"></a>
 ## 1 · `IsDerivedComplete` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5ea9401da484 noted=5ea9401da484 -->

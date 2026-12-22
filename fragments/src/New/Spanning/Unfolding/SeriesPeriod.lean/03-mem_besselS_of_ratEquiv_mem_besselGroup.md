@@ -55,7 +55,7 @@ content_hash: 6c0fce07ab21
 ## 1 · `mem_besselS_of_ratEquiv_mem_besselGroup` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bed0032848b0 noted=bed0032848b0 -->

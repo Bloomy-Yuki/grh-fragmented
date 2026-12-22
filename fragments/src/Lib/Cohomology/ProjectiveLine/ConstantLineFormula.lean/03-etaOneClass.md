@@ -44,19 +44,19 @@ content_hash: 8781dc43d7a4
 - [`Theory.locallyConstant`](../../TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8) · `src/Lib/Cohomology/TorsionTheories.lean`
 
 **Used by:**
-- [`etaOneClass_eq_zero_of_hasUniversalPoints`](07-etaOneClass_eq_zero_of_hasUniversalPoints.md#frag-2473c8de)
-- [`lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq_zero`](12-lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq.md#frag-2ae3d92f)
-- [`etaOneClass_residueTest_bot_eq_zero`](13-etaOneClass_residueTest_bot_eq_zero.md#frag-33d90905)
-- [`comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst`](06-comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst.md#frag-5b03c5c1)
-- [`hasLineFormula_of_lerayHirsch_ne_zero`](14-hasLineFormula_of_lerayHirsch_ne_zero.md#frag-91d68b19)
 - [`map_etaOneClass`](04-map_etaOneClass.md#frag-bebb43c8)
+- [`comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst`](06-comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst.md#frag-5b03c5c1)
+- [`etaOneClass_eq_zero_of_hasUniversalPoints`](07-etaOneClass_eq_zero_of_hasUniversalPoints.md#frag-9faec28f)
+- [`lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq_zero`](12-lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq.md#frag-2ae3d92f)
+- [`etaOneClass_residueTest_bot_eq_zero`](13-etaOneClass_residueTest_bot_eq_zero.md#frag-75b8f135)
+- [`hasLineFormula_of_lerayHirsch_ne_zero`](14-hasLineFormula_of_lerayHirsch_ne_zero.md#frag-91d68b19)
 <!-- /frag:links -->
 
 <a id="frag-3ee0a4d7"></a>
 ## 1 · `etaOneClass` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d9b8eda7fd5a noted=d9b8eda7fd5a -->

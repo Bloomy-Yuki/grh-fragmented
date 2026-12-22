@@ -50,7 +50,7 @@ content_hash: 1c2a879805ee
 ## 1 · `mem_translatesIn_of_pow_smul_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5ecead27d0c4 noted=5ecead27d0c4 -->

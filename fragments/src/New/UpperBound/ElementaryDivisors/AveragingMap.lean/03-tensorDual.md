@@ -38,20 +38,20 @@ content_hash: 761a778e6f18
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`tensorDual_evalAtOne`](06-tensorDual_evalAtOne.md#frag-1488d12f)
-- [`letterRep_mul_frobContraction`](13-letterRep_mul_frobContraction.md#frag-1730345d)
-- [`map_contractOtherCopies`](15-map_contractOtherCopies.md#frag-2c5d58d5)
 - [`tensorDual_prod_rename`](04-tensorDual_prod_rename.md#frag-7590dbbe)
 - [`tensorDual_monomial`, `tensorDual_eq_sum`](05-tensorDual_monomial-and-1-more.md#frag-76c1317c)
+- [`tensorDual_evalAtOne`](06-tensorDual_evalAtOne.md#frag-1488d12f)
 - [`map_tensorDualExcept`](08-map_tensorDualExcept.md#frag-b94152f4)
 - [`frobContraction`](11-frobContraction.md#frag-c5c192af)
+- [`letterRep_mul_frobContraction`](13-letterRep_mul_frobContraction.md#frag-590620cc)
+- [`map_contractOtherCopies`](15-map_contractOtherCopies.md#frag-2c5d58d5)
 <!-- /frag:links -->
 
 <a id="frag-2b389835"></a>
 ## 1 · `tensorDual` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=69e7a7a09469 noted=69e7a7a09469 -->

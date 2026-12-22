@@ -54,7 +54,7 @@ content_hash: 9a3cc1774f57
 ## 1 · `translateByClassReps_mul_classCoord` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c43166ccb66b noted=c43166ccb66b -->

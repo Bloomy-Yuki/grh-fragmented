@@ -55,7 +55,7 @@ content_hash: 64073c134c8b
 ## 1 · `local_clauses_of_trace_limit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b663cf3b9d20 noted=b663cf3b9d20 -->

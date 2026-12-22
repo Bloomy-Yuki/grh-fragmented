@@ -45,7 +45,7 @@ content_hash: c967b06443fc
 ## 1 · `KeepsLine.mul_apply_self` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4e476d5268d5 noted=4e476d5268d5 -->

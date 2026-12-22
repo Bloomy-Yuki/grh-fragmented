@@ -41,10 +41,10 @@ content_hash: 5ba4cf43d057
 
 **Used by:**
 - [`New.Variety.exists_hom_of_rel`](../../../General/Geometry/PointsOfProperSchemes.lean/17-New.Variety.exists_hom_of_rel.md#frag-6d1089f5) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
-- [`exists_isAbelianScheme`](../../ThetaModuli/FamilyFromPoints.lean/06-exists_isAbelianScheme.md#frag-7b59fd15) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`instance [IsAdditive f] : IsAdditive (c • f)`](09-instance-priority-and-2-more.md#frag-c8a6fc97)
-- [`exists_hom_of_hasThetaCoords`](../../ArcExtension.lean/21-exists_hom_of_hasThetaCoords.md#frag-d16ddadc) · `src/Lib/Shimura/ArcExtension.lean`
 - [`exists_hom_baseChange`](18-exists_hom_baseChange.md#frag-d5bf32ef)
+- [`exists_hom_of_hasThetaCoords`](../../ArcExtension.lean/21-exists_hom_of_hasThetaCoords.md#frag-d16ddadc) · `src/Lib/Shimura/ArcExtension.lean`
+- [`exists_isAbelianScheme`](../../ThetaModuli/FamilyFromPoints.lean/06-exists_isAbelianScheme.md#frag-7b59fd15) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-9e1bd76a"></a>

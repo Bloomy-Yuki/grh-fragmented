@@ -44,7 +44,7 @@ content_hash: d83899f4d7a5
 ## 1 · `MonoidHom.IsGeneratorModKer` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=760510c8eebd noted=760510c8eebd -->

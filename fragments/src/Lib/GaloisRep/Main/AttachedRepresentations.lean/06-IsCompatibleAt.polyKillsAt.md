@@ -53,7 +53,7 @@ content_hash: eb8f90b7fd31
 ## 1 · `IsCompatibleAt.polyKillsAt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3f6f499aa629 noted=3f6f499aa629 -->

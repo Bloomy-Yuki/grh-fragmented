@@ -42,8 +42,8 @@ content_hash: f356e2484387
 
 **Used by:**
 - [`maxOpNorm_sum_one_le`](../ProductsSpan.lean/04-paddedMinorProd_mem_supported-and-1-more.md#frag-5969cda8) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`integrable_holMinorsPi`](25-integrable_holMinorsPi.md#frag-c32edafc)
 - [`exists_choiceFn_approx`](../ProductsSpan.lean/20-exists_choiceFn_approx.md#frag-c690dd47) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`integrable_holMinorsPi`](25-integrable_holMinorsPi.md#frag-c32edafc)
 - [`norm_apply_one_le_of_forall_isPeak`](28-norm_apply_one_le_of_forall_isPeak.md#frag-e7fc1b19)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: f356e2484387
 ## 1 · `one_le_maxOpNorm` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1aa99f1118b0 noted=1aa99f1118b0 -->

@@ -48,7 +48,7 @@ content_hash: df25bed7467a
 ## 1 · `eventually_mem_integralOff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=41bc9219b7d5 noted=41bc9219b7d5 -->

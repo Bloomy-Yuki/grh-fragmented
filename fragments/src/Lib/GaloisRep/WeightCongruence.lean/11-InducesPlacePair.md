@@ -44,20 +44,20 @@ content_hash: df72d1338bb4
 - [`weightEmbedding`](../../ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
+- [`New.GaloisRep.IsPlaceApart`](../Main/SplitCase.lean/02-New.GaloisRep.IsPlaceApart.md#frag-a1c71d9f) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.exists_place_apart`](../Main/SplitCase.lean/03-New.GaloisRep.exists_place_apart.md#frag-f7495539) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.exists_rep_of_free_weight`](../Main/SplitCase.lean/15-New.GaloisRep.exists_rep_of_free_weight.md#frag-b6b343d6) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 - [`New.GaloisRep.sphericalCompat_of_split`](../Main/SplitCase.lean/17-New.GaloisRep.sphericalCompat_of_split.md#frag-0cfa1b8b) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`inducesPlacePair_mk`](12-inducesPlacePair_mk.md#frag-d73ea9a3)
 - [`padicComponents_ofSplitPlace`](13-padicComponents_ofSplitPlace.md#frag-40c2368d)
 - [`InducesPlacePair.atPlace_eq_one`](14-InducesPlacePair.atPlace_eq_one.md#frag-4b28c59d)
-- [`New.GaloisRep.IsPlaceApart`](../Main/SplitCase.lean/02-New.GaloisRep.IsPlaceApart.md#frag-a1c71d9f) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`New.GaloisRep.exists_rep_of_free_weight`](../Main/SplitCase.lean/15-New.GaloisRep.exists_rep_of_free_weight.md#frag-b6b343d6) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`inducesPlacePair_mk`](12-inducesPlacePair_mk.md#frag-d73ea9a3)
-- [`New.GaloisRep.exists_place_apart`](../Main/SplitCase.lean/03-New.GaloisRep.exists_place_apart.md#frag-f7495539) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 <!-- /frag:links -->
 
 <a id="frag-645291b9"></a>
 ## 1 · `InducesPlacePair` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b62e58f80c02 noted=b62e58f80c02 -->

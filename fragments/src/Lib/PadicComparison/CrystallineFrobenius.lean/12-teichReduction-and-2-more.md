@@ -55,8 +55,8 @@ content_hash: 42e834dab87f
 **Used by:**
 - [`frobPowHom`](13-frobPowHom.md#frag-0ff74cc5)
 - [`map_J_tensorAction_eq_pull`](16-map_J_tensorAction_eq_pull.md#frag-d7f2a486)
+- [`sum_linearFrob_apply_eq_zero`](17-sum_linearFrob_apply_eq_zero.md#frag-cb2e49da)
 - [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-923c4a1d)
-- [`sum_linearFrob_apply_eq_zero`](17-sum_linearFrob_apply_eq_zero.md#frag-c3fbc3cf)
 <!-- /frag:links -->
 
 <a id="frag-05c750e9"></a>

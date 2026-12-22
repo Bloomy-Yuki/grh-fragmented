@@ -41,10 +41,10 @@ content_hash: 39f8b08b429a
 - [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`circle_mean_of_isCircleFactorization`](28-circle_mean_of_isCircleFactorization.md#frag-7ccae9ec)
+- [`New.integral_circle_weightMinors_div`](../../FlenstedJensen/PsiKTypes.lean/14-New.integral_circle_weightMinors_div.md#frag-efc762a9) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`New.eventually_forall_accretive_circleFactorization`](../../FlenstedJensen/PsiKTypes.lean/15-New.eventually_forall_accretive_circleFactorization.md#frag-c150ebf6) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`eventually_exists_isCircleFactorization`](27-eventually_exists_isCircleFactorization.md#frag-ce2567f0)
-- [`New.integral_circle_weightMinors_div`](../../FlenstedJensen/PsiKTypes.lean/14-New.integral_circle_weightMinors_div.md#frag-efc762a9) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`circle_mean_of_isCircleFactorization`](28-circle_mean_of_isCircleFactorization.md#frag-7ccae9ec)
 - [`IsHolOfWeight.circle_mean_weightMinors`](29-IsHolOfWeight.circle_mean_weightMinors.md#frag-f00cb26d)
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 39f8b08b429a
 ## 1 · `IsCircleFactorization` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=443b70ef06fb noted=443b70ef06fb -->

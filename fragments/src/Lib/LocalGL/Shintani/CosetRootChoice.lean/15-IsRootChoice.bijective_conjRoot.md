@@ -41,8 +41,8 @@ content_hash: a13510d24eaa
 - [`IsRootChoice.card_preimage_eq`](14-IsRootChoice.card_preimage_eq.md#frag-d1672fc3)
 
 **Used by:**
-- [`IsRootChoice.index_mul_finMean_eq_classInner`](17-IsRootChoice.index_mul_finMean_eq_classInner.md#frag-b03b448b)
 - [`IsRootChoice.exists_conj_eq_of_map_eq`](16-IsRootChoice.exists_conj_eq_of_map_eq.md#frag-b85a7386)
+- [`IsRootChoice.index_mul_finMean_eq_classInner`](17-IsRootChoice.index_mul_finMean_eq_classInner.md#frag-b03b448b)
 <!-- /frag:links -->
 
 <a id="frag-ddeb0444"></a>

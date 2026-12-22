@@ -51,7 +51,7 @@ content_hash: a601b89c8f30
 ## 1 · `inv_xFin_flipSum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c6c0d19a17fd noted=c6c0d19a17fd -->

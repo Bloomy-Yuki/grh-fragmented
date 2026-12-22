@@ -98,6 +98,7 @@ class HasFiniteType : Prop where
 scoped[New.HasFiniteType] attribute [instance] HasFiniteType.finite_classes HasFiniteType.finite_aut
   Fintype.ofFinite
 
+-- frag:82b544ae
 open HasFiniteType
 
 /-! ### Smooth invariant functions, double cosets and their stabilisers -/
@@ -108,6 +109,7 @@ the representative of a coset in K/(K ∩ K'). -/
 lemma surjective_doubleCoset_mk_mul :
     Surjective fun x : DoubleCosets Γ K × K ⧸ K'.subgroupOf K ↦
       DoubleCoset.mk Γ K' (x.1.out * x.2.out) := by
+  -- frag:7f532eec
   refine Quot.ind fun g ↦ ?_
   -- The representative of the class of `g` is some `γ * g * k`; pair it with the coset of `k⁻¹`,
   -- whose representative is some `k⁻¹ * l` with `l ∈ K'`.
@@ -117,10 +119,12 @@ lemma surjective_doubleCoset_mk_mul :
   obtain ⟨l, h_out'⟩ := QuotientGroup.mk_out_eq_mul (K'.subgroupOf K) k⁻¹
   exact ⟨(mk Γ K g, ↑k⁻¹), ((eq ..).2 ⟨γ, hγ, l, l.2, by simp [h_out, h_out', mul_assoc]⟩).symm⟩
 
+-- frag:3840e413
 /-- The set of left Γ-invariant functions G → W whose stabiliser under right translation is open. -/
 def smoothInvariants : Set (G → W) :=
   {f : G → W | Γ.FixesLeft f ∧ IsOpen (rightStabilizer f : Set G)}
 
+-- frag:c6f3a1a7
 open scoped Classical in
 /-- Let `u` be an injection into `G` whose range contains `Γ` (for example `id`, or the inclusion of
 a group that contains `Γ`), and let `(Γ, K)` have finite type. The `γ` with `u γ ∈ Γ` and
@@ -130,6 +134,7 @@ lemma exists_transporter {Δ : Type*} {u : Δ → G} (hu : Injective u)
     (hΓ : (Γ : Set G) ⊆ Set.range u) (K : Subgroup G) [HasFiniteType Γ K] (g h : G) :
     ∃ s : Finset Δ, (∀ γ : Δ, γ ∈ s ↔ u γ ∈ Γ ∧ g⁻¹ * u γ * h ∈ K) ∧
       #s = if mk Γ K g = mk Γ K h then Nat.card (classAut Γ K g) else 0 := by
+  -- frag:822929fc
   split_ifs with h_class
   · -- If `h = a * g * k`, the condition on `γ` says that `u γ * a` lies in `classAut Γ K g`. Take
     -- the preimage under `u` of `classAut Γ K g * a⁻¹`, which lies in `Γ`, so in the range of `u`.
@@ -147,6 +152,7 @@ lemma exists_transporter {Δ : Type*} {u : Δ → G} (hu : Injective u)
 
 end Definitions
 
+-- frag:a949d45e
 open HasFiniteType
 
 variable {G W W' : Type*} [Group G] {Γ K K' : Subgroup G} [AddCommGroup W] [Module ℚ W]
@@ -155,6 +161,7 @@ variable {G W W' : Type*} [Group G] {Γ K K' : Subgroup G} [AddCommGroup W] [Mod
 /-- The order of the stabiliser `classAut Γ K g` depends only on the class ΓgK. -/
 lemma card_classAut_out (g : G) :
     Nat.card (classAut Γ K g) = Nat.card (classAut Γ K (DoubleCoset.mk Γ K g).out) := by
+  -- frag:eed2ee5c
   -- The representative is some `γ * g * k`, and conjugation by `γ` matches the two stabilisers.
   obtain ⟨γ, hγ, k, hk, h_out⟩ := mk_out_eq_mul Γ K g
   have h_mem (a : G) : a ∈ classAut Γ K g ↔ conj γ a ∈ classAut Γ K (mk Γ K g).out := by
@@ -163,6 +170,7 @@ lemma card_classAut_out (g : G) :
     simp [h_out, hγ, hk, h_right, mul_assoc, mul_mem_cancel_left, mul_mem_cancel_right]
   exact Nat.card_congr ((conj γ).subtypeEquiv h_mem)
 
+-- frag:3b206c5e
 /-- The integral over `Γ \ G` of a complex function commutes with multiplication by a constant. -/
 @[simp] lemma classIntegral_const_mul (β : ℂ) (f : G → ℂ) :
     classIntegral Γ K (fun g : G ↦ β * f g) = β * classIntegral Γ K f := by
@@ -173,6 +181,7 @@ lemma card_classAut_out (g : G) :
     rw [classIntegral, h_stab, classIntegral]
     simp only [classSum, mul_finsum, mul_smul_comm]
 
+-- frag:ef2eef42
 /-- For subgroups `Γ`, `K` of `G` and `f : G → W`, `classSum Γ K f` is the sum over double cosets
 `c ∈ Γ\G/K` of `f(g_c)/#(Γ ∩ g_c K g_c⁻¹)`. The integral `classIntegral Γ K f` is the class sum at
 level `K ∩ Stab f` divided by that level's index in `K`. If `K` fixes `f` under right translation,
@@ -181,6 +190,7 @@ lemma classIntegral_eq_classSum (hK : K ≤ rightStabilizer f) :
     classIntegral Γ K f = classSum Γ K f := by
   simp [classIntegral, relIndex_eq_one.2 hK, inf_eq_right.2 hK]
 
+-- frag:a8c8bd43
 omit [AddCommGroup W] [Module ℚ W] in
 /-- A left `Γ`-invariant and right `K`-invariant `f` takes the same value at `g` and at the chosen
 representative of the double coset `Γ g K`. -/
@@ -189,6 +199,7 @@ lemma apply_doubleCoset_out (hl : Γ.FixesLeft f) (hK : K ≤ rightStabilizer f)
   obtain ⟨γ, hγ, k, hk, h_out⟩ := mk_out_eq_mul Γ K g
   rw [h_out, hK hk, hl γ hγ]
 
+-- frag:0e31aff6
 /-! ### Finite sums over the classes -/
 
 variable [TopologicalSpace G]
@@ -197,6 +208,7 @@ variable [TopologicalSpace G]
 then so has `(Γ, K')` for every open subgroup `K'` of `K`. -/
 lemma HasFiniteType.of_le [H : HasFiniteType Γ K] [IsTopologicalGroup G] (h_le : K' ≤ K)
     (h_open : IsOpen (K' : Set G)) : HasFiniteType Γ K' := by
+  -- frag:68749c7f
   refine ⟨?_, fun g ↦ ?_, h_open,
     H.isCompact.of_isClosed_subset (isClosed_of_isOpen _ h_open) h_le⟩
   · -- The open subgroup `K'` has finite index in the compact group `K`, and every class for `K'`
@@ -207,6 +219,7 @@ lemma HasFiniteType.of_le [H : HasFiniteType Γ K] [IsTopologicalGroup G] (h_le 
   · have h_aut : classAut Γ K' g ≤ classAut Γ K g := inf_le_inf_left Γ (comap_mono h_le)
     exact .of_injective _ (Subgroup.inclusion_injective h_aut)
 
+-- frag:7b716dec
 /-- For a pair `(Γ, K)` of finite type (`K` compact open in the topological group `G`, `Γ \ G / K`
 finite and every `Γ ∩ g K g⁻¹` finite) in which every stabiliser `classAut Γ K g = Γ ∩ g K g⁻¹` is
 trivial, the class sum of the constant function `1` equals the number of double cosets `Γ g K`, as a
@@ -216,6 +229,7 @@ lemma card_classes_eq_classSum [HasFiniteType Γ K] (h_free : ∀ g : G, classAu
     (Nat.card (DoubleCosets Γ K) : ℝ) = classSum Γ K 1 := by
   simp [classSum, finsum_eq_sum_of_fintype, h_free]
 
+-- frag:3ee4c418
 /-- Suppose `(Γ, K)` has finite type and all `Γ ∩ g K g⁻¹` are trivial, and let `f` be right
 `K`-invariant with values in `A`. Then `classIntegral Γ K f`, the class sum of `f` at level
 `K ∩ Stab f` divided by the index of that level in `K`, is a sum of elements of `A`, one for each
@@ -227,6 +241,7 @@ lemma classIntegral_mem_nsmul [HasFiniteType Γ K] (h_free : ∀ g : G, classAut
     Set.finsetSum_mem_finsetSum univ _ _ fun q _ ↦ hA _
   simpa [classIntegral_eq_classSum hK, classSum, finsum_eq_sum_of_fintype, h_free] using h_sum
 
+-- frag:0fa46b0f
 /-- The class sum of a nonnegative function that is positive at some class representative is
 positive. -/
 lemma classSum_pos [HasFiniteType Γ K] [PartialOrder W] [IsOrderedAddMonoid W]
@@ -238,19 +253,23 @@ lemma classSum_pos [HasFiniteType Γ K] [PartialOrder W] [IsOrderedAddMonoid W]
   exact sum_pos' (fun q _ ↦ smul_nonneg (h_weight q).le (h_nonneg _))
     ⟨c, mem_univ c, smul_pos (h_weight c) hc⟩
 
+-- frag:dff9cf91
 lemma classSum_one_pos [HasFiniteType Γ K] : (0 : ℝ) < classSum Γ K 1 :=
   classSum_pos (fun _ ↦ zero_le_one) (c := mk Γ K 1) zero_lt_one
 
+-- frag:46f7c071
 /-- Additive maps commute with class sums. -/
 lemma map_classSum [HasFiniteType Γ K] {F : Type*} [FunLike F W W'] [AddMonoidHomClass F W W']
     (L : F) (f : G → W) : L (classSum Γ K f) = classSum Γ K fun g : G ↦ L (f g) := by
   simp only [classSum, finsum_eq_sum_of_fintype, map_sum, map_rat_smul]
 
+-- frag:de94f5ae
 /-- The class sum commutes with finite sums of functions. -/
 lemma classSum_sum [HasFiniteType Γ K] {ι : Type*} (s : Finset ι) (f : ι → G → W) :
     classSum Γ K (fun g : G ↦ ∑ i ∈ s, f i g) = ∑ i ∈ s, classSum Γ K (f i) := by
   simpa only [classSum, finsum_eq_sum_of_fintype, smul_sum] using sum_comm
 
+-- frag:6b3dca53
 variable [IsTopologicalGroup G]
 
 /-! ### Change of level -/
@@ -265,6 +284,7 @@ lemma card_filter_out_inv_mul_mem_eq_one {G : Type*} [Group G] (K L : Subgroup G
     rfl
   simp only [h_iff, filter_eq', mem_univ, ite_true, card_singleton]
 
+-- frag:80fb38c8
 /-- Change of level and of variable in a class sum, for `(Γ, K)` and `(Γ, K')` of finite type. Let
 `L = a⁻¹ K' a ≤ K`, and let `F g` be the value of `f` at the representative of the class
 `Γ (g a) K`. Then the class sum `∑ F g / #(Γ ∩ g K' g⁻¹)` over `Γ \ G / K'` is the index `[K : L]`
@@ -273,6 +293,7 @@ lemma classSum_eq_relIndex_smul [H : HasFiniteType Γ K] [J : HasFiniteType Γ K
     {L : Subgroup G} {F : G → W} (hLK : L ≤ K) (a : G) (hL : K'.comap (conj a) = L)
     (hfF : ∀ g : G, f (mk Γ K (g * a)).out = F g) :
     classSum Γ K' F = (L.relIndex K : ℚ) • classSum Γ K f := by
+  -- frag:48aa7be7
   classical
   -- Double counting. `T K g h` is the finite set of `γ ∈ Γ` with `g⁻¹ * γ * h ∈ K`; it has
   -- `#classAut Γ K g` elements if `g` and `h` lie in the same class and is empty otherwise.
@@ -330,6 +351,7 @@ lemma classSum_eq_relIndex_smul [H : HasFiniteType Γ K] [J : HasFiniteType Γ K
     _ = (L.relIndex K : ℚ) • classSum Γ K f :=
         (map_classSum (DistribSMul.toAddMonoidHom W (L.relIndex K : ℚ)) f).symm
 
+-- frag:a4ad8e08
 /-- For `K' ≤ K` with `(Γ, K)` and `(Γ, K')` of finite type, the class sum of `1` at level `K'` is
 `[K : K']` times that at level `K`. -/
 lemma classSum_one_of_le [HasFiniteType Γ K] [HasFiniteType Γ K'] (h_le : K' ≤ K) :
@@ -337,12 +359,14 @@ lemma classSum_one_of_le [HasFiniteType Γ K] [HasFiniteType Γ K'] (h_le : K' �
   rw [classSum_eq_relIndex_smul (f := 1) (F := 1) h_le 1 (Subgroup.ext (by simp)) fun _ ↦ rfl,
     Rat.smul_def, Rat.cast_natCast]
 
+-- frag:ce3a962c
 /-- For left `Γ`-invariant `f`, and `(Γ, K)`, `(Γ, K')` of finite type, the integral is
 `[K : K']⁻¹` times the class sum for `K'` of `g ↦ f (g * a)`, whenever `K' ≤ K` and `a⁻¹ K' a`
 (written `K'.comap (conj a)`) lies in both `K` and the right stabiliser of `f`. -/
 lemma classIntegral_eq_classSum_mul [H : HasFiniteType Γ K] [J : HasFiniteType Γ K']
     (hl : Γ.FixesLeft f) (a : G) (h_le : K'.comap (conj a) ≤ rightStabilizer f ⊓ K) (hK' : K' ≤ K) :
     classIntegral Γ K f = (K'.relIndex K : ℚ)⁻¹ • classSum Γ K' fun g : G ↦ f (g * a) := by
+  -- frag:10df92b8
   -- Compare the class sums at the levels `K'` and `S = Stab f ∩ K` through `L = a⁻¹ K' a ≤ S`.
   set S : Subgroup G := rightStabilizer f ⊓ K with hS
   set L : Subgroup G := K'.comap (conj a)
@@ -365,6 +389,7 @@ lemma classIntegral_eq_classSum_mul [H : HasFiniteType Γ K] [J : HasFiniteType 
     _ = (K'.relIndex K : ℚ)⁻¹ • classSum Γ K' fun g : G ↦ f (g * a) := by
         rw [h_index, h_sum, Nat.cast_mul, mul_inv_rev, mul_smul, inv_smul_smul₀ h_ne]
 
+-- frag:f3b5dc0a
 /-- For left `Γ`-invariant `f`, the integral is `[K : K']⁻¹` times the class sum at a level
 `K' ≤ K` that fixes `f`, for `(Γ, K)` and `(Γ, K')` of finite type. -/
 lemma classIntegral_eq_inv_smul_classSum [HasFiniteType Γ K] [HasFiniteType Γ K']
@@ -373,6 +398,7 @@ lemma classIntegral_eq_inv_smul_classSum [HasFiniteType Γ K] [HasFiniteType Γ 
   simpa only [mul_one] using
     classIntegral_eq_classSum_mul hl 1 (fun k hk ↦ le_inf h_fix hK' (by simpa using hk)) hK'
 
+-- frag:168773f2
 /-! ### Additivity and translation invariance -/
 
 /-- Let `(Γ, K)` have finite type, let the `f i` be smooth and left `Γ`-invariant, `φ i` additive
@@ -383,6 +409,7 @@ lemma classIntegral_sum [H : HasFiniteType Γ K] {ι : Type*} {F : G → W'} (s 
     (φ : ι → W →+ W') (a : ι → G) {f : ι → G → W} (hf : ∀ i : ι, f i ∈ smoothInvariants Γ)
     (hF : ∀ g : G, F g = ∑ i ∈ s, φ i (f i (g * a i))) :
     classIntegral Γ K F = ∑ i ∈ s, φ i (classIntegral Γ K (f i)) := by
+  -- frag:41fbc38f
   -- Compute every integral at one level `M`: the `k ∈ K` such that, for each `i ∈ s`, the
   -- conjugate `(a i)⁻¹ * k * a i` lies in `K` and fixes `f i`.
   have hf_left (i : ι) : Γ.FixesLeft (f i) := (hf i).1
@@ -413,6 +440,7 @@ end New
 
 end ClassMean
 
+-- frag:775ca457
 /-! ## Linearity of the integral over `Γ \ G`, and smooth functions -/
 
 section Linearity
@@ -433,6 +461,7 @@ lemma classIntegral_add [HasFiniteType Γ K] {g : G → W} (hf : f ∈ smoothInv
   simpa using classIntegral_sum (F := f + g) (f := ![f, g]) univ (fun _ ↦ .id W) 1
     (Fin.forall_fin_two.2 ⟨hf, hg⟩) (by simp)
 
+-- frag:64a4f1bc
 /-- Let `(Γ, K)` have finite type, let `f` be smooth and left `Γ`-invariant, `L` an additive map and
 `F g = L (f (g * a))`. Then the integral of `F` over `Γ \ G` is `L` of the integral of `f`: the
 integral commutes with additive maps and does not change under right translation. -/
@@ -442,6 +471,7 @@ lemma classIntegral_map_mul_right [HasFiniteType Γ K] (L : W →+ W') {F : G �
   -- The case of a single summand, translated by `a`, of `classIntegral_sum`.
   simpa using classIntegral_sum {a} (fun _ ↦ L) id (fun _ ↦ hf) (by simpa using hF)
 
+-- frag:db565f95
 variable (R : Type*) [CommSemiring R] [Module R W]
 
 /-- The smooth functions `G → W`, those fixed under right translation by an open subgroup, as a
@@ -462,6 +492,7 @@ end New
 
 end Linearity
 
+-- frag:a6440e9b
 /-!
 ## Unfolding class sums along an orbit
 
@@ -487,6 +518,7 @@ lemma New.card_filter_smul_eq_ite_card_classAut {G H X : Type*} [Group G] [Group
     {T : Finset G} (mem_T : ∀ γ : G, γ ∈ T ↔ γ ∈ Γ ∧ g⁻¹ * γ * ι d ∈ K) :
     #{γ ∈ T | a • e = γ • e} =
       if DoubleCoset.mk Δ L h = DoubleCoset.mk Δ L d then Nat.card (classAut Δ L h) else 0 := by
+  -- frag:9444601d
   -- These `γ` are the `a * ι δ` with `δ ∈ Δ` and `h⁻¹ * δ * d ∈ L`.
   obtain ⟨s, mem_s, card_s⟩ : ∃ s : Finset H, (∀ δ : H, δ ∈ s ↔ δ ∈ Δ ∧ h⁻¹ * δ * d ∈ L) ∧
       #s = if DoubleCoset.mk Δ L h = DoubleCoset.mk Δ L d then Nat.card (classAut Δ L h) else 0 :=
@@ -506,6 +538,7 @@ lemma New.card_filter_smul_eq_ite_card_classAut {G H X : Type*} [Group G] [Group
     grind
   rw [fibre_eq, card_map, card_s]
 
+-- frag:c80d6489
 open Classical in
 /-- The class sum of the function that is `#(Γ ∩ g K g⁻¹)` on the double coset `Γ g₀ K` and `0`
 elsewhere is `1`: only the class of `g₀` contributes, and its weight cancels. -/
@@ -517,6 +550,7 @@ lemma New.classSum_ite_card_classAut {G : Type*} [Group G] [TopologicalSpace G] 
     out_eq', ite_eq_left rfl, Rat.smul_def, Rat.cast_inv, Rat.cast_natCast,
     inv_mul_cancel₀ (Nat.cast_ne_zero.2 Nat.card_pos.ne')]
 
+-- frag:1e111393
 open Classical in
 /-- Let `ι` embed `H` with image the stabiliser of `e`, let `Δ`, `L` be the preimages of `Γ`, `K`,
 with `(Δ, L)` of finite type (finitely many classes, finite stabilisers, `L` compact open), and let
@@ -531,6 +565,7 @@ lemma New.indicator_orbit_eq_sum {G H X : Type*} [Group G] [Group H] [MulAction 
     (mem_T : ∀ (h : H) (γ : G), γ ∈ T h ↔ γ ∈ Γ ∧ g⁻¹ * γ * ι h ∈ K) (y : X) :
     S.indicator 1 y = ∑ d : DoubleCosets Δ L, ∑ γ ∈ T d.out,
       if y = γ • e then (Nat.card (classAut Δ L d.out) : ℝ)⁻¹ else 0 := by
+  -- frag:485f3075
   have mem_S (z : X) : z ∈ S ↔ (∃ a ∈ Γ, a • e = z) ∧ ∃ k ∈ K, k • e = g⁻¹ • z := by
     simp [hS, orbit]
   rw [Set.indicator_apply]
@@ -553,6 +588,7 @@ lemma New.indicator_orbit_eq_sum {G H X : Type*} [Group G] [Group H] [MulAction 
     have h_fix : ι d.out • e = e := by simp [← mem_stabilizer_iff, he]
     exact (mem_S y).2 ⟨⟨γ, hγΓ, hyγ.symm⟩, _, hγK, by rw [mul_smul, mul_smul, h_fix, hyγ]⟩
 
+-- frag:f1c3d2b9
 open Pointwise in
 /-- Let `G` act on `X`, let `ι` embed `H` with image the stabiliser of `e`, and let `Δ`, `L` be the
 preimages of `Γ`, `K`; both pairs have finite type (finitely many classes, finite stabilisers,
@@ -564,6 +600,7 @@ lemma New.classSum_card_orbit (G H : Type*) {X : Type*} [Group G] [Group H] [Mul
     [HasFiniteType Γ K] [HasFiniteType Δ L] (e : X) (ι : H →* G) (hι : Injective ι)
     (he : stabilizer G e = ι.range) (hΔ : Δ = Γ.comap ι) (hL : L = K.comap ι) :
     classSum Γ K (fun g : G ↦ ((orbit Γ e ∩ g • orbit K e).ncard : ℝ)) = classSum Δ L 1 := by
+  -- frag:5b61700a
   classical
   -- By `indicator_orbit_eq_sum`, summing over all points counts `S g` as `∑ d, #(T g (ι d)) * w d`;
   -- summing that over the classes of `g` leaves `∑ d, w d`, since each `ι d` lies in one class.
@@ -589,6 +626,7 @@ lemma New.classSum_card_orbit (G H : Type*) {X : Type*} [Group G] [Group H] [Mul
 
 end OrbitClassSum
 
+-- frag:ed12ff7c
 /-!
 ## Smooth and unitary representations and the mean over a compact subgroup
 
@@ -618,6 +656,7 @@ structure IsUnitary (B : V →ₗ⋆[ℂ] V →ₗ[ℂ] ℂ) : Prop where
   /-- Every `ρ g` preserves `B`. -/
   map_map_eq (g : G) (x y : V) : B (ρ g x) (ρ g y) = B x y
 
+-- frag:518146c4
 variable {ρ} in
 /-- For a `ρ`-invariant scalar product `B`, the adjoint of `ρ g` is `ρ g⁻¹`. -/
 lemma IsUnitary.adjoint_eq_inv {B : V →ₗ⋆[ℂ] V →ₗ[ℂ] ℂ} (hB : IsUnitary ρ B) (g : G) (x y : V) :
@@ -626,6 +665,7 @@ lemma IsUnitary.adjoint_eq_inv {B : V →ₗ⋆[ℂ] V →ₗ[ℂ] ℂ} (hB : Is
 
 end Unitary
 
+-- frag:25cede64
 variable {G V W : Type*} [Group G] [AddCommGroup V] [Module ℂ V] [AddCommGroup W] [Module ℂ W]
   (ρ : Representation ℂ G V) (H : Subgroup G) {x : V} [TopologicalSpace G]
 
@@ -635,14 +675,17 @@ class IsSmoothRep (ρ : Representation ℂ G V) : Prop where
   /-- The vector `x` is fixed by all `g` in some neighbourhood of `1`. -/
   eventually_fixed (x : V) : ∀ᶠ g : G in 𝓝 1, ρ g x = x
 
+-- frag:ef1887d6
 /-- A complex vector space is a rational vector space, so class integrals can take values in it. -/
 local instance : Module ℚ V := .restrictScalars ℚ ℂ V
 
+-- frag:7c3733db
 /-- There is one double coset `{1} \ G / G`. -/
 instance : Unique (DoubleCoset.Quotient ({1} : Set G) (Set.univ : Set G)) where
   default := ⟦1⟧
   uniq q := q.out_eq.symm.trans ((eq (H := ⊥) (K := ⊤)).2 (by simp)).symm
 
+-- frag:8992b4ff
 variable [IsTopologicalGroup G] [IsSmoothRep ρ] [CompactSpace H]
 
 /-- For a compact group `G` the pair `({1}, G)` has finite type. -/
@@ -652,10 +695,12 @@ instance [CompactSpace G] : HasFiniteType (⊥ : Subgroup G) ⊤ where
   isOpen := isOpen_univ
   isCompact := isCompact_univ
 
+-- frag:e5985805
 /-- For `ρ` smooth and `H` compact, the function `(a, b) ↦ ρ (a⁻¹ b) x` on `H × H` lies in
 `smoothInvariants ⊥`: its stabiliser under right translation is open. -/
 lemma orbit_mem_smoothInvariants (x : V) :
     (fun p : H × H ↦ ρ (p.1⁻¹ * p.2) x) ∈ smoothInvariants ⊥ := by
+  -- frag:b68ee57e
   -- Invariance under `⊥` is trivial. The stabiliser is a subgroup, so it is open as soon as it is
   -- a neighbourhood of `1`.
   refine ⟨by simp, isOpen_of_mem_nhds _ (g := 1) ?_⟩
@@ -671,6 +716,7 @@ lemma orbit_mem_smoothInvariants (x : V) :
   exact (isCompact_univ.eventually_forall_of_forall_eventually fun p _ ↦ h_local p).mono
     fun k hk q ↦ hk q (Set.mem_univ q)
 
+-- frag:2e072274
 /-- The mean of `ρ` over a compact subgroup `H`: the mean of `ρ (a⁻¹ b)` over `(a, b) ∈ H × H`.
 Invariance of class integrals under right translation (`classIntegral_map_mul_right`) then gives
 both sides: right translation in `a` multiplies `a⁻¹ b` on the left, and in `b` on the right. -/
@@ -682,6 +728,7 @@ both sides: right translation in `a` multiplies `a⁻¹ b` on the left, and in `
   map_smul' c x := classIntegral_map_mul_right (DistribSMul.toAddMonoidHom V c) 1
     (orbit_mem_smoothInvariants ρ H x) (by simp)
 
+-- frag:f568e54a
 variable {ρ H}
 /-- An additive map `L` applied to the mean of `x` over `H` is the mean of
 `L (ρ (h⁻¹ a⁻¹ b k) x)` over `(a, b) ∈ H × H`, for any `h, k ∈ H`. -/
@@ -691,6 +738,7 @@ lemma map_compactMean (L : V →+ W) (h k : H) {F : H × H → W}
   unfold compactMean
   exact (classIntegral_map_mul_right L (h, k) (orbit_mem_smoothInvariants ρ H x) hF).symm
 
+-- frag:c57b9fee
 /-! ### Properties of the mean -/
 
 /-- The mean over `H` of any vector is fixed by `H`. -/
@@ -700,6 +748,7 @@ lemma map_compactMean (L : V →+ W) (h k : H) {F : H × H → W}
         map_compactMean (ρ h).toAddMonoidHom ⟨h, hh⟩ 1 (by simp)
     _ = compactMean ρ H x := (map_compactMean (.id V) 1 1 (by simp)).symm
 
+-- frag:1e12cb27
 /-- Vectors in one `H`-orbit have the same mean over `H`. -/
 @[simp] lemma compactMean_apply {h : G} (hh : h ∈ H) (x : V) :
     compactMean ρ H (ρ h x) = compactMean ρ H x :=
@@ -707,6 +756,7 @@ lemma map_compactMean (L : V →+ W) (h k : H) {F : H × H → W}
         map_compactMean (.id V) 1 1 (by simp)
     _ = compactMean ρ H x := (map_compactMean (.id V) 1 ⟨h, hh⟩ (by simp)).symm
 
+-- frag:02f08227
 /-- A semilinear map `φ` that takes the value `c` on the whole `H`-orbit of `x` takes the value `c`
 at the mean of `x` over `H`. -/
 lemma map_compactMean_of_const {σ : ℂ →+* ℂ} (φ : V →ₛₗ[σ] W) {c : W}
@@ -717,6 +767,7 @@ lemma map_compactMean_of_const {σ : ℂ →+* ℂ} (φ : V →ₛₗ[σ] W) {c 
     -- There is a single double coset, and its weight is `1`.
     _ = c := by simp [classSum, finsum_unique]
 
+-- frag:249a9496
 /-- If `φ` is `K`-invariant and `H ⊆ (g⁻¹ K g) · Stab x`, then `φ ∘ ρ g` takes the same value on `x`
 and on its mean over `H`. -/
 lemma map_compactMean_of_factor {K : Subgroup G} {φ : V →ₗ[ℂ] W} {g : G}
@@ -729,16 +780,20 @@ lemma map_compactMean_of_factor {K : Subgroup G} {φ : V →ₗ[ℂ] W} {g : G}
   calc φ (ρ g (ρ k x)) = φ (ρ (g * u * g⁻¹) (ρ g (ρ (u⁻¹ * k) x))) := by simp
     _ = φ (ρ g x) := by rw [hφ _ hu, h_fix]
 
+-- frag:a0482dde
 /-- The mean over `H` lies in `levelSpace ρ H`, the space of `H`-fixed vectors. -/
 lemma compactMean_mem_levelSpace (x : V) : compactMean ρ H x ∈ levelSpace ρ H := by simp
 
+-- frag:3c0d57f8
 @[simp] lemma compactMean_eq_self (x : V) (hx : x ∈ levelSpace ρ H 1) : compactMean ρ H x = x :=
   map_compactMean_of_const .id fun k hk ↦ by simpa using hx ⟨k, hk⟩
 
+-- frag:9ade358f
 /-- For `ρ` smooth with invariant scalar product `B`, the mean of `ρ` over a compact subgroup `H`
 is self-adjoint for `B`. -/
 lemma IsUnitary.compactMean_adjoint {B : V →ₗ⋆[ℂ] V →ₗ[ℂ] ℂ} (hB : IsUnitary ρ B) (x y : V) :
     B (compactMean ρ H x) y = B x (compactMean ρ H y) := by
+  -- frag:9ed2915c
   -- Both sides equal `B` of the two means: in each variable, `B` against an `H`-fixed vector is
   -- constant on `H`-orbits.
   have h_right : ∀ h ∈ H, B (compactMean ρ H x) (ρ h y) = B (compactMean ρ H x) y := fun h hh ↦ by
@@ -753,6 +808,7 @@ end New
 
 end CompactMean
 
+-- frag:fdfbb690
 /-!
 ## Sums over coset representatives
 
@@ -770,6 +826,7 @@ lemma New.sum_mul_out {G B : Type*} [Group G] [AddCommMonoid B] (H : Subgroup G)
   obtain ⟨y, hy⟩ := QuotientGroup.mk_out_eq_mul H (a * q.out)
   rw [MulAction.toPerm_apply, ← MulAction.Quotient.mk_smul_out, smul_eq_mul, hy, hf _ _ y.prop]
 
+-- frag:83585134
 /-!
 ## Commutation, integrality and a bound for class sums
 
@@ -791,14 +848,17 @@ lemma classSum_comm (f : G → G' → W) :
       classSum Γ' K' fun g' : G' ↦ classSum Γ K fun g : G ↦ f g g' := by
   simpa only [classSum, finsum_eq_sum_of_fintype, smul_sum, smul_smul, mul_comm] using sum_comm
 
+-- frag:62c85a4f
 lemma mul_classSum (a : A) (f : G → A) :
     a * classSum Γ K f = classSum Γ K fun g : G ↦ a * f g := by
   simp only [classSum, finsum_eq_sum_of_fintype, mul_sum, mul_smul_comm]
 
+-- frag:ade54ebf
 @[simp] lemma classSum_mul (a : A) (f : G → A) :
     classSum Γ K f * a = classSum Γ K fun g : G ↦ f g * a := by
   simp only [classSum, finsum_eq_sum_of_fintype, sum_mul, smul_mul_assoc]
 
+-- frag:e46569f9
 /-- Integrality of class sums: if the order of every stabiliser `Γ ∩ g K g⁻¹` divides `M` and `f`
 takes values in the additive submonoid `p`, then `M` times the class sum of `f` lies in `p`. -/
 lemma smul_classSum_mem {S : Type*} [SetLike S W] [AddSubmonoidClass S W] (p : S) {M : ℕ}
@@ -810,6 +870,7 @@ lemma smul_classSum_mem {S : Type*} [SetLike S W] [AddSubmonoidClass S W] (p : S
   rw [← cast_smul_eq_nsmul ℚ, smul_smul, ← div_eq_mul_inv, ← cast_div_charZero (hM _)]
   simpa only [cast_smul_eq_nsmul] using nsmul_mem (hf _) _
 
+-- frag:65324eef
 /-- If the real function `f` is bounded above by `C ≥ 0`, its class sum is at most the number of
 double cosets `Γ \ G / K` times `C`, since every weight `1 / #(Γ ∩ g K g⁻¹)` is at most `1`. -/
 lemma classSum_le_card_mul {f : G → ℝ} {C : ℝ} (hC : 0 ≤ C) (hf : ∀ g : G, f g ≤ C) :
@@ -819,6 +880,7 @@ lemma classSum_le_card_mul {f : G → ℝ} {C : ℝ} (hC : 0 ≤ C) (hf : ∀ g 
     _ ≤ ∑ _c : DoubleCosets Γ K, (1 : ℚ) • C := by grw [hf, Nat.cast_inv_le_one]
     _ = _ := by simp
 
+-- frag:2a6622d8
 /-- If `√(f g) ≤ M` for every `g`, the class sum of the real function `f` is at most the number of
 double cosets `Γ \ G / K` times `M ^ 2`. -/
 lemma classSum_le_card_mul_sq {f : G → ℝ} {M : ℝ} (h_sqrt : ∀ g : G, √(f g) ≤ M) :

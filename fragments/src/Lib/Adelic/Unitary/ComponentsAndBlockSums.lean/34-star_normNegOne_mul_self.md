@@ -42,31 +42,31 @@ content_hash: eb11d1d7e0bf
 - [`New.exists_unit_star_mul_self_eq`](../../Witt/WittTheorem.lean/17-New.exists_unit_star_mul_self_eq.md#frag-90dcdd5c) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`adjointCoords`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/02-adjointCoords.md#frag-09462ecb) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`theta_arrowProduct`](../../../Weil/DualPair/TwoEdges.lean/05-theta_arrowProduct.md#frag-0b3ab571) · `src/Lib/Weil/DualPair/TwoEdges.lean`
-- [`Exchange.exists_conj_modKernel_eq_swap`](../../../Weil/DualPair/Flip.lean/19-Exchange.exists_conj_modKernel_eq_swap.md#frag-16947485) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`arrowProduct_apply`](../../../Weil/DualPair/TwoEdges.lean/03-arrowProduct_apply.md#frag-1e7ab1ea) · `src/Lib/Weil/DualPair/TwoEdges.lean`
-- [`Seesaw.flipSpace`](../../../Weil/DualPair/Flip.lean/06-Seesaw.flipSpace.md#frag-332ade32) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`liftsNeighbours_lastDoubleLift`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/28-liftsNeighbours_lastDoubleLift.md#frag-57df95e2) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
-- [`hyperbolicSpace`](../../../Weil/MixedModel/IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`exists_arrowProduct_eq_smul_finHeisenbergOp`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/12-exists_arrowProduct_eq_smul_finHeisenbergOp.md#frag-7232ba96) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`star_idem_mul_neighbour_add_translation`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/35-star_idem_mul_neighbour_add_translation.md#frag-be125f34) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`injective_arrowTensor`](../../../Weil/DualPair/TwoEdges.lean/12-injective_arrowTensor.md#frag-c6c46d38) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`New.isAdelic_Ô`](../../Adeles/LocalFactors.lean/11-New.isAdelic_O.md#frag-fef96a51) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`neg`](38-neg.md#frag-df78407e)
 - [`exists_integral_isotropic_frame`](../../../SiegelWeil/RallisInner/Doubling.lean/26-exists_integral_isotropic_frame.md#frag-cdd33f64) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`eq_one_of_gauss_sum_of_inert`](../../../Weil/Construction/FiniteCocycle.lean/13-eq_one_of_gauss_sum_of_inert.md#frag-d31f722a) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
-- [`neg`](38-neg.md#frag-df78407e)
-- [`exists_class_star_idem_mul_mem_iff`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/36-exists_class_star_idem_mul_mem_iff.md#frag-e1262fb4) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`exists_mul_thetaSmall_adjointDatum_eq_mul_integral`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/09-exists_mul_thetaSmall_adjointDatum_eq_mul_integral.md#frag-ee8078e2) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`star_normNegOne_mul_neighbourCoeff_sub_lastTarget`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/19-star_normNegOne_mul_neighbourCoeff_sub_lastTarget.md#frag-f15756ed) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`Seesaw.flipSpace`](../../../Weil/DualPair/Flip.lean/06-Seesaw.flipSpace.md#frag-332ade32) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`Exchange.exists_conj_modKernel_eq_swap`](../../../Weil/DualPair/Flip.lean/19-Exchange.exists_conj_modKernel_eq_swap.md#frag-16947485) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`arrowProduct`](../../../Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-f41d76aa) · `src/Lib/Weil/DualPair/TwoEdges.lean`
-- [`New.isAdelic_Ô`](../../Adeles/LocalFactors.lean/11-New.isAdelic_O.md#frag-fef96a51) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`arrowProduct_apply`](../../../Weil/DualPair/TwoEdges.lean/03-arrowProduct_apply.md#frag-1e7ab1ea) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`theta_arrowProduct`](../../../Weil/DualPair/TwoEdges.lean/05-theta_arrowProduct.md#frag-0b3ab571) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`injective_arrowTensor`](../../../Weil/DualPair/TwoEdges.lean/12-injective_arrowTensor.md#frag-c6c46d38) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`hyperbolicSpace`](../../../Weil/MixedModel/IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`adjointCoords`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/02-adjointCoords.md#frag-09462ecb) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`exists_mul_thetaSmall_adjointDatum_eq_mul_integral`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/09-exists_mul_thetaSmall_adjointDatum_eq_mul_integral.md#frag-ee8078e2) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`liftsNeighbours_lastDoubleLift`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/28-liftsNeighbours_lastDoubleLift.md#frag-57df95e2) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`exists_arrowProduct_eq_smul_finHeisenbergOp`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/12-exists_arrowProduct_eq_smul_finHeisenbergOp.md#frag-7232ba96) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`star_normNegOne_mul_neighbourCoeff_sub_lastTarget`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/19-star_normNegOne_mul_neighbourCoeff_sub_lastTarget.md#frag-f15756ed) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`star_idem_mul_neighbour_add_translation`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/35-star_idem_mul_neighbour_add_translation.md#frag-be125f34) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`exists_class_star_idem_mul_mem_iff`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/36-exists_class_star_idem_mul_mem_iff.md#frag-e1262fb4) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-24614c66"></a>
 ## 1 · `star_normNegOne_mul_self` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fb61fd42f585 noted=fb61fd42f585 -->

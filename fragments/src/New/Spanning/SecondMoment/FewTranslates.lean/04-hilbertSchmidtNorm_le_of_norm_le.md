@@ -41,15 +41,15 @@ content_hash: fc0111bc1476
 
 **Used by:**
 - [`hilbertSchmidtNorm_comp_orthoProj_le`](08-hilbertSchmidtNorm_comp_orthoProj_le.md#frag-180e1b4e)
-- [`hilbertSchmidtNorm_besselTranslate_comp`](../../Unfolding/Moments.lean/13-hilbertSchmidtNorm_besselTranslate_comp.md#frag-2c343f3a) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`isSpread_of_second_moment`](20-isSpread_of_second_moment.md#frag-ea7a771e)
+- [`hilbertSchmidtNorm_besselTranslate_comp`](../../Unfolding/Moments.lean/13-hilbertSchmidtNorm_besselTranslate_comp.md#frag-2c343f3a) · `src/New/Spanning/Unfolding/Moments.lean`
 <!-- /frag:links -->
 
 <a id="frag-5024a79c"></a>
 ## 1 · `hilbertSchmidtNorm_le_of_norm_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e1f99752cb76 noted=e1f99752cb76 -->

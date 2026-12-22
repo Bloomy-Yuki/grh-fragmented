@@ -42,17 +42,17 @@ content_hash: 93da94f2c14c
 - [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 
 **Used by:**
-- [`thetaEval_eq_iff`](08-thetaEval_eq_iff.md#frag-30f9a518)
-- [`thetaEval`](07-thetaEval.md#frag-357482b5)
-- [`exists_thetaEval_eq_smul_thetaShift`](11-exists_thetaEval_eq_smul_thetaShift.md#frag-884383d6)
 - [`apply_thetaChart_ne_zero`](06-apply_thetaChart_ne_zero.md#frag-c102c26a)
+- [`thetaEval`](07-thetaEval.md#frag-357482b5)
+- [`thetaEval_eq_iff`](08-thetaEval_eq_iff.md#frag-30f9a518)
+- [`exists_thetaEval_eq_smul_thetaShift`](11-exists_thetaEval_eq_smul_thetaShift.md#frag-884383d6)
 <!-- /frag:links -->
 
 <a id="frag-5f2d8743"></a>
 ## 1 · `thetaChart` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7aa0dc200b63 noted=7aa0dc200b63 -->

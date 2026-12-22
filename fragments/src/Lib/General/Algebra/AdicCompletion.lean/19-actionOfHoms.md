@@ -47,7 +47,7 @@ content_hash: c9ece9e8f111
 ## 1 · `actionOfHoms` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b43add8fb4c8 noted=b43add8fb4c8 -->

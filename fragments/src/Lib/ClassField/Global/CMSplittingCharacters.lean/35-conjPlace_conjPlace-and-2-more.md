@@ -49,14 +49,14 @@ content_hash: f74c8b161602
 
 **Used by:**
 - [`conjGal_mem_inertiaGroup_iff`](36-conjGal_mem_inertiaGroup_iff.md#frag-10145c31)
-- [`isTameGeneratorFor_conjGal_inv`](../../../../New/Congruences/Selmer/Mirror.lean/02-isTameGeneratorFor_conjGal_inv.md#frag-20e1d8b8) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`idOrConjInv_mem_inertiaAbove`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/15-idOrConjInv_mem_inertiaAbove.md#frag-3063c59f) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
-- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`isRepOfType_of_hasProductLabel`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/20-isRepOfType_of_hasProductLabel.md#frag-4db5655f) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`exists_conj_side_detects`](../../GaloisCohomology/TameSelmerCocycles.lean/12-exists_conj_side_detects.md#frag-5e377751) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
-- [`mem_reductionKerInfConj_of_mem_inertiaGroup`](../../../../New/Congruences/Selmer/Mirror.lean/07-mem_reductionKerInfConj_of_mem_inertiaGroup.md#frag-a0d31d7f) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`isRepOfType_of_hasProductLabel`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/20-isRepOfType_of_hasProductLabel.md#frag-4db5655f) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`exists_inertiaGroup_isInertiaSpectrum`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/08-exists_inertiaGroup_isInertiaSpectrum.md#frag-aad84368) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/09-IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le.md#frag-d164db01) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`idOrConjInv_mem_inertiaAbove`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/15-idOrConjInv_mem_inertiaAbove.md#frag-3063c59f) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`isTameGeneratorFor_conjGal_inv`](../../../../New/Congruences/Selmer/Mirror.lean/02-isTameGeneratorFor_conjGal_inv.md#frag-20e1d8b8) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`mem_reductionKerInfConj_of_mem_inertiaGroup`](../../../../New/Congruences/Selmer/Mirror.lean/07-mem_reductionKerInfConj_of_mem_inertiaGroup.md#frag-a0d31d7f) · `src/New/Congruences/Selmer/Mirror.lean`
 <!-- /frag:links -->
 
 <a id="frag-0e650719"></a>

@@ -39,15 +39,15 @@ content_hash: 9497a24e5d02
 - [`PlaceEmbedding`](../Basic.lean/02-PlaceEmbedding.md#frag-52b243d0) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`IsEllipticSimilitude.root_mul_star`](../../TraceFormula/ChangingSigns.lean/09-IsEllipticSimilitude.root_mul_star.md#frag-767372aa) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
 - [`New.GaloisRep.avatarCompatAt_of_isSplit`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/04-New.GaloisRep.avatarCompatAt_of_isSplit.md#frag-296b99a6) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
+- [`exists_maximalRealSubfield_sign_eq`](../../../ClassField/Global/CMSplittingCharacters.lean/09-exists_maximalRealSubfield_sign_eq.md#frag-68ec9c88) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`instance [CMType E] (χ : QZChar Gal(Ω/E)) : CMTypeOver E (s…`](../../../ClassField/Grunwald.lean/11-instance-CMType-E-QZChar-Gal-E-CMTypeOver-E-s.md#frag-513eefc8) · `src/Lib/ClassField/Grunwald.lean`
 - [`inducesPlacePair_mk`](../../../GaloisRep/WeightCongruence.lean/12-inducesPlacePair_mk.md#frag-33d75e3d) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [`count_jumps_comp_star`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/16-count_jumps_comp_star.md#frag-46e5b04f) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`cmSign_star`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/02-cmSign_star.md#frag-4de84a52) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
-- [`instance [CMType E] (χ : QZChar Gal(Ω/E)) : CMTypeOver E (s…`](../../../ClassField/Grunwald.lean/11-instance-CMType-E-QZChar-Gal-E-CMTypeOver-E-s.md#frag-513eefc8) · `src/Lib/ClassField/Grunwald.lean`
-- [`exists_maximalRealSubfield_sign_eq`](../../../ClassField/Global/CMSplittingCharacters.lean/09-exists_maximalRealSubfield_sign_eq.md#frag-68ec9c88) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
-- [`IsEllipticSimilitude.root_mul_star`](../../TraceFormula/ChangingSigns.lean/09-IsEllipticSimilitude.root_mul_star.md#frag-767372aa) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
-- [`map_zeta_eq_zpow_cmSign`](../../../../New/Congruences/LocalLoss/Basic.lean/08-map_zeta_eq_zpow_cmSign.md#frag-be7f27fa) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`map_sqrtNegDInE_eq_cmSign_mul`](../../../../New/Congruences/LocalLoss/Basic.lean/07-map_sqrtNegDInE_eq_cmSign_mul.md#frag-c105217c) · `src/New/Congruences/LocalLoss/Basic.lean`
+- [`map_zeta_eq_zpow_cmSign`](../../../../New/Congruences/LocalLoss/Basic.lean/08-map_zeta_eq_zpow_cmSign.md#frag-be7f27fa) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`exists_smul_eq_or_star`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/46-exists_smul_eq_or_star.md#frag-da949d53) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 9497a24e5d02
 ## 1 · `Φ_mk_eq_or_star_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2c10f4d2a1dc noted=2c10f4d2a1dc -->

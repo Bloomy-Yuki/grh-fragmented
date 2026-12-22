@@ -38,10 +38,10 @@ content_hash: 3aa717f3aed3
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`complexPlace`](../../../DiscreteSeries/Bruhat/ComplexPlace.lean/02-complexPlace.md#frag-0b0e72b3) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`exists_measurePreserving_freeEntries`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/06-exists_measurePreserving_freeEntries.md#frag-12ffffff) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`integral_gauss`](13-integral_gauss.md#frag-16ddccd3)
+- [`complexPlace`](../../../DiscreteSeries/Bruhat/ComplexPlace.lean/02-complexPlace.md#frag-0b0e72b3) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`_root_.New.lintegral_eq_norm_det_sq_mul_lintegral_mulVec`](09-_root_.New.lintegral_eq_norm_det_sq_mul_lintegral_mulVec.md#frag-99a9e9c9)
+- [`integral_gauss`](13-integral_gauss.md#frag-16ddccd3)
 - [`realAction`](../../../Weil/Fock/Basic.lean/21-realAction.md#frag-c33e927c) · `src/Lib/Weil/Fock/Basic.lean`
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 3aa717f3aed3
 ## 1 · `map_mulVec_addHaar_eq_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=36ca52ccb4a8 noted=36ca52ccb4a8 -->

@@ -42,8 +42,8 @@ content_hash: 98284bf0cc25
 - [`H.push_bijective_of_points`](16-H.push_bijective_of_points.md#frag-0c5743a3)
 
 **Used by:**
-- [`HasPartitions.hasZariskiDescent`](24-HasPartitions.hasZariskiDescent.md#frag-02719c0d)
 - [`HasPartitions.isCohomDense_partition`](23-HasPartitions.isCohomDense_partition.md#frag-1bf1ea91)
+- [`HasPartitions.hasZariskiDescent`](24-HasPartitions.hasZariskiDescent.md#frag-02719c0d)
 <!-- /frag:links -->
 
 <a id="frag-0e6e9bfc"></a>

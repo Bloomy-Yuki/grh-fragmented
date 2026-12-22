@@ -38,17 +38,17 @@ content_hash: 621f48750017
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.Variety.mul_trace_weylRep_eq_prod_rootCoeffEval`](../../Shimura/Transfer/WeightOccurs.lean/12-New.Variety.mul_trace_weylRep_eq_prod_rootCoeffEval.md#frag-0f6b1321) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
-- [`New.Variety.rootCoeffEval_genericSchur_mul_det_zpow`](../../Shimura/Transfer/WeightOccurs.lean/11-New.Variety.rootCoeffEval_genericSchur_mul_det_zpow.md#frag-43de9c58) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`rootCoeffEval_genericSchur_mul_det`](10-rootCoeffEval_genericSchur_mul_det.md#frag-673a6861)
-- [`sum_lagrange_smul_rootCoeffEval`](12-sum_lagrange_smul_rootCoeffEval.md#frag-8659f4e4)
-- [`New.Variety.exists_isCoefficientSystem`](../../Shimura/Transfer/WeightOccurs.lean/22-New.Variety.exists_isCoefficientSystem.md#frag-bb998e00) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`sum_lagrange_smul_rootCoeffEval`](12-sum_lagrange_smul_rootCoeffEval.md#frag-d7a87f98)
 - [`New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq`](../../Shimura/Transfer/WeightOccurs.lean/06-New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq.md#frag-c56eefe9) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`New.Variety.trace_definiteForms_rep_eq_zero_of_isNullHecke`](../../Shimura/Transfer/WeightOccurs.lean/07-New.Variety.trace_definiteForms_rep_eq_zero_of_isNullHecke.md#frag-cf53a7eb) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`New.Variety.occursInWeight_of_isTestEigenform`](../../Shimura/Transfer/WeightOccurs.lean/09-New.Variety.occursInWeight_of_isTestEigenform.md#frag-e18faed9) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`New.Variety.rootCoeffEval_genericSchur_mul_det_zpow`](../../Shimura/Transfer/WeightOccurs.lean/11-New.Variety.rootCoeffEval_genericSchur_mul_det_zpow.md#frag-43de9c58) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`New.Variety.mul_trace_weylRep_eq_prod_rootCoeffEval`](../../Shimura/Transfer/WeightOccurs.lean/12-New.Variety.mul_trace_weylRep_eq_prod_rootCoeffEval.md#frag-0f6b1321) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`New.Variety.exists_isCoefficientSystem`](../../Shimura/Transfer/WeightOccurs.lean/22-New.Variety.exists_isCoefficientSystem.md#frag-bb998e00) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`rootCoeffEval_map`](09-rootCoeffEval_map.md#frag-9f8eff32)
 - [`map_prod_rootCoeffEval_eq_zero`](14-map_prod_rootCoeffEval_eq_zero.md#frag-38a2e96e)
 - [`New.Variety.rootCoeffEval_X_zero_of_odd`](../../Shimura/Transfer/WeightOccurs.lean/03-New.Variety.rootCoeffEval_X_zero_of_odd.md#frag-9f2fc3d0) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
-- [`rootCoeffEval_map`](09-rootCoeffEval_map.md#frag-9f8eff32)
 <!-- /frag:links -->
 
 <a id="frag-871e05bf"></a>

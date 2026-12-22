@@ -41,16 +41,16 @@ content_hash: f5e99622e0f8
 - [`Core.encard_hermitian_le`](../../Reduction/FiniteVolume.lean/14-Core.encard_hermitian_le.md#frag-43d6da6f) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`witt`](../RationalPoints.lean/08-witt-and-1-more.md#frag-7325f466) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`instance : Infinite (unitary E)`](../WeakApproximation.lean/05-instance-Infinite-unitary-E.md#frag-998ed76e) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
+- [`New.exists_isSelfAdjoint_principalIdele_mul`](../../../GaloisRep/BaseChange/GlobalRoot.lean/02-New.exists_isSelfAdjoint_principalIdele_mul.md#frag-fc01e096) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 - [`New.Exchange.exists_torus_mul_rational_fixes`](../../../SiegelWeil/Formula/StrongApproximation.lean/03-New.Exchange.exists_torus_mul_rational_fixes.md#frag-d58c81f7) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
 - [`exists_mulVec_eq_of_star_dotProduct_eq_one`](../../../SiegelWeil/Mass.lean/06-replicateCol_gram_eq_one-and-2-more.md#frag-e13f9d09) · `src/Lib/SiegelWeil/Mass.lean`
-- [`New.exists_isSelfAdjoint_principalIdele_mul`](../../../GaloisRep/BaseChange/GlobalRoot.lean/02-New.exists_isSelfAdjoint_principalIdele_mul.md#frag-fc01e096) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 <!-- /frag:links -->
 
 <a id="frag-6559c69f"></a>
 ## 1 · `exists_isUnit_sub_star` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=074fb8104438 noted=074fb8104438 -->

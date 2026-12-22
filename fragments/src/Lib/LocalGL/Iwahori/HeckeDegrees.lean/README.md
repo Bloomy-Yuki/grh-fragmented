@@ -38,7 +38,7 @@
 | 26 | [`IsExponent.apply_partialHecke`](26-IsExponent.apply_partialHecke.md) | lemma | 619–665 | — | — | ⬜ | *not described yet* |
 | 27 | [`partialHecke_dual`](27-partialHecke_dual.md) | lemma | 668–701 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [QuadraticRelation.lean](../QuadraticRelation.lean/README.md) · [HeckeGL.lean](../../../Weil/Unramified/HeckeGL.lean/README.md)
+**Uses files:** [`src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`](../QuadraticRelation.lean/README.md) · [`src/Lib/Weil/Unramified/HeckeGL.lean`](../../../Weil/Unramified/HeckeGL.lean/README.md)
 
-**Used by files:** [IwahoriEigenforms.lean](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/README.md) · [SphericalExponents.lean](../SphericalExponents.lean/README.md) · [SphericalChainLemma.lean](../../SphericalChainLemma.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/README.md) · [`src/Lib/LocalGL/Iwahori/SphericalExponents.lean`](../SphericalExponents.lean/README.md) · [`src/Lib/LocalGL/SphericalChainLemma.lean`](../../SphericalChainLemma.lean/README.md)
 <!-- /frag:index -->

@@ -42,24 +42,24 @@ content_hash: df44730bfcd1
 
 **Used by:**
 - [`IsCutBessel.descent_last_entry_of_norm_le_one`](../RealBandLimits.lean/07-IsCutBessel.descent_last_entry_of_norm_le_one.md#frag-0a1fcfc9) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`norm_floorForm_le`](25-norm_floorForm_le.md#frag-0fd883e5)
-- [`IsCutBessel.norm_floorForm_zero_le`](../RealBandLimits.lean/22-IsCutBessel.norm_floorForm_zero_le.md#frag-1e88ceaa) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`exists_hasLocalBounds_of_isCutBessel`](../RealBandLimits.lean/26-exists_hasLocalBounds_of_isCutBessel.md#frag-1ef7a9d7) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`lintegral_formMajorant_ne_top`](22-lintegral_formMajorant_ne_top.md#frag-9118a154)
 - [`IsCutBessel.integrable_and_integral_wave_mul_inner_normalizedCellIntegral`](../RealBandLimits.lean/08-IsCutBessel.integrable_and_integral_wave_mul_inner_normalize.md#frag-a09d25ab) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`IsCutBessel.integrable_and_integral_wave_mul_floorForm_succ`](../RealBandLimits.lean/25-IsCutBessel.integrable_and_integral_wave_mul_floorForm_succ.md#frag-a334834a) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`IsCutBessel.enorm_formConst_mul_le_one`](../RealBandLimits.lean/21-IsCutBessel.enorm_formConst_mul_le_one.md#frag-b454c0b7) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`formConst_mul_setLIntegral_compl_positionBall_le`](21-formConst_mul_setLIntegral_compl_positionBall_le.md#frag-bc772c72)
-- [`formConst_mul_lintegral_le`](20-formConst_mul_lintegral_le.md#frag-d17d93eb)
-- [`IsCutBessel.norm_floorForm_heads_le`](../RealBandLimits.lean/24-IsCutBessel.norm_floorForm_heads_le.md#frag-d6106d16) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`IsCutBessel.norm_floorForm_zero_le`](../RealBandLimits.lean/22-IsCutBessel.norm_floorForm_zero_le.md#frag-e6a90638) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`IsCutBessel.norm_floorForm_wave_le`](../RealBandLimits.lean/23-IsCutBessel.norm_floorForm_wave_le.md#frag-dc2808b1) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`IsCutBessel.norm_floorForm_heads_le`](../RealBandLimits.lean/24-IsCutBessel.norm_floorForm_heads_le.md#frag-d6106d16) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`IsCutBessel.integrable_and_integral_wave_mul_floorForm_succ`](../RealBandLimits.lean/25-IsCutBessel.integrable_and_integral_wave_mul_floorForm_succ.md#frag-a334834a) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`exists_hasLocalBounds_of_isCutBessel`](../RealBandLimits.lean/26-exists_hasLocalBounds_of_isCutBessel.md#frag-1ef7a9d7) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`formConst_mul_lintegral_le`](20-formConst_mul_lintegral_le.md#frag-d17d93eb)
+- [`formConst_mul_setLIntegral_compl_positionBall_le`](21-formConst_mul_setLIntegral_compl_positionBall_le.md#frag-bc772c72)
+- [`lintegral_formMajorant_ne_top`](22-lintegral_formMajorant_ne_top.md#frag-9118a154)
+- [`norm_floorForm_le`](25-norm_floorForm_le.md#frag-0fd883e5)
 <!-- /frag:links -->
 
 <a id="frag-88fe4abc"></a>
 ## 1 · `formConst` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=29a40df822ef noted=29a40df822ef -->

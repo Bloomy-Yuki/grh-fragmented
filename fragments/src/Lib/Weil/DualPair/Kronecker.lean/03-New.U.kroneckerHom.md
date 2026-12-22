@@ -41,17 +41,17 @@ content_hash: 4d4c3ad5a8af
 - [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`pairHom`](../../Fock/OscillatorPair.lean/12-pairHom.md#frag-25b5538e) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 - [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`kroneckerOne`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/31-kroneckerOne-and-4-more.md#frag-c64e99c3) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`G.onHom_eq`](../WeilAction.lean/06-G.adeleMatrix_onHom-and-9-more.md#frag-e24e706e) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`pairHom`](../../Fock/OscillatorPair.lean/12-pairHom.md#frag-25b5538e) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`kroneckerOne`](../../../../New/UpperBound/Seesaw/NeighbourLattice.lean/31-kroneckerOne-and-4-more.md#frag-c64e99c3) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-6980af99"></a>
 ## 1 · `New.U.kroneckerHom` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8995700e87af noted=8995700e87af -->

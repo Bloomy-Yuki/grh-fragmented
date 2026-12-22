@@ -27,7 +27,7 @@
 | 15 | [`instance {X S : Scheme} {s : X ⟶ S} {A : Over X} [hA : HasP…`](15-instance-X-S-Scheme-s-X-S-A-Over-X-hA-HasP.md) | instance | 400–417 | — | — | ⬜ | *not described yet* |
 | 16 | [`HasProjEmbedding.of_isClosedImmersion_pi`](16-HasProjEmbedding.of_isClosedImmersion_pi.md) | lemma | 420–436 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MultivariatePolynomials.lean](../../Algebra/MultivariatePolynomials.lean/README.md) · [ThetaGroup.lean](../../../Shimura/ThetaGroup.lean/README.md) · [NormalGeneration.lean](../../../Shimura/ThetaNormality/NormalGeneration.lean/README.md)
+**Uses files:** [`src/Lib/General/Algebra/MultivariatePolynomials.lean`](../../Algebra/MultivariatePolynomials.lean/README.md) · [`src/Lib/Shimura/ThetaGroup.lean`](../../../Shimura/ThetaGroup.lean/README.md) · [`src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`](../../../Shimura/ThetaNormality/NormalGeneration.lean/README.md)
 
-**Used by files:** [TangentBound.lean](../../../Shimura/Deformation/TangentBound.lean/README.md) · [UniversalFamily.lean](../../../Shimura/IntegralModel/UniversalFamily.lean/README.md) · [FamilyFromPoints.lean](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/Deformation/TangentBound.lean`](../../../Shimura/Deformation/TangentBound.lean/README.md) · [`src/Lib/Shimura/IntegralModel/UniversalFamily.lean`](../../../Shimura/IntegralModel/UniversalFamily.lean/README.md) · [`src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/README.md)
 <!-- /frag:index -->

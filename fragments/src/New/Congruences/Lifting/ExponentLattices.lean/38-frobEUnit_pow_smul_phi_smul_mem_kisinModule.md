@@ -52,7 +52,7 @@ content_hash: 681e63453c39
 ## 1 · `frobEUnit_pow_smul_phi_smul_mem_kisinModule` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6a462a56e8e0 noted=6a462a56e8e0 -->

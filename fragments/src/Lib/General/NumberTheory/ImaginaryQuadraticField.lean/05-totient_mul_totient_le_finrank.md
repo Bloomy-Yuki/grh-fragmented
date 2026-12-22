@@ -38,8 +38,8 @@ content_hash: 50abd752f527
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`irreducible_cyclotomic`](../../../../New/Reduction/Data/FieldsAndPlaces.lean/16-irreducible_cyclotomic.md#frag-275315bb) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`instance [h : HasPrimitiveRoot5040 E] : Nontrivial (Infinit…`](../../../Shimura/HeckeTower/HeckeData.lean/30-instance-h-HasPrimitiveRoot5040-E-Nontrivial-Infinit.md#frag-64d751a9) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`irreducible_cyclotomic`](../../../../New/Reduction/Data/FieldsAndPlaces.lean/16-irreducible_cyclotomic.md#frag-275315bb) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`exists_zeta_pow_eq`](../../../../New/Reduction/Data/FieldsAndPlaces.lean/32-exists_zeta_pow_eq.md#frag-b24ba014) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 <!-- /frag:links -->
 
@@ -47,7 +47,7 @@ content_hash: 50abd752f527
 ## 1 · `totient_mul_totient_le_finrank` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dd037a864a15 noted=dd037a864a15 -->

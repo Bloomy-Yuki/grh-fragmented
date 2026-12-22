@@ -38,46 +38,46 @@ content_hash: e3aa59bb5e44
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_rescale_piPrime_formalParam_eq`](../FormalParameter.lean/08-exists_rescale_piPrime_formalParam_eq.md#frag-021cffa9) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
-- [`exists_functional_equation_exponentSeries`](../../../../New/Derivatives/FormalGroup/Exponent.lean/20-exists_functional_equation_exponentSeries.md#frag-02ffaefd) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`exists_smul_rescale_negLogThetaPart_sub_rescale_eq`](../../../../New/Derivatives/FormalGroup/Exponent.lean/19-exists_smul_rescale_negLogThetaPart_sub_rescale_eq.md#frag-06436e76) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`norm_piPrime_mul_coeff_negLogTheta_le_one`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/09-norm_piPrime_mul_coeff_negLogTheta_le_one.md#frag-0daf30ef) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`norm_coeff_exponentSeries_sub_le`](../../../../New/Derivatives/FormalGroup/Exponent.lean/22-norm_coeff_exponentSeries_sub_le.md#frag-11b32c2d) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`insepDegree_piPrime_le`](../InseparableDegree.lean/22-insepDegree_piPrime_le.md#frag-12f1fbd9) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
-- [`piPrime_mul_conj`, `piPrime_ne_zero`, `piPrime_mem_quadInt`](16-hasSum_div_pow_positivePartnerExponents-and-3-more.md#frag-1508ddfb)
-- [`norm_piPrime_le_norm_natCast`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/06-norm_piPrime_le_norm_natCast.md#frag-15fbfb1c) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`norm_coeff_smul_negLogTheta_sub_rescale_le`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/10-norm_coeff_smul_negLogTheta_sub_rescale_le.md#frag-18201773) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`piPrime_sq_of_ramified`](../../../../New/Derivatives/FormalGroup/Exponent.lean/10-piPrime_sq_of_ramified.md#frag-1cbaa8a2) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`norm_piPrime_le_norm_sqrt_neg`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/05-norm_piPrime_le_norm_sqrt_neg.md#frag-27b4f2c3) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`norm_piPrime_lt_one`](18-norm_piPrime_lt_one.md#frag-28614247)
-- [`norm_primeNorm`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/03-norm_primeNorm.md#frag-2ad1ef87) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`exists_smul_negLogThetaPart_sub_rescale_eq`](../../../../New/Derivatives/FormalGroup/Exponent.lean/18-exists_smul_negLogThetaPart_sub_rescale_eq.md#frag-2b7a27ec) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`exists_rescale_theta_eq_pow_mul_one_add_smul`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/11-exists_rescale_theta_eq_pow_mul_one_add_smul.md#frag-35d9e2d8) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`norm_piPrime_le_rpow`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/04-norm_piPrime_le_rpow.md#frag-37f78154) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`norm_piPrime`](17-norm_piPrime.md#frag-3a3addb4)
-- [`exists_negLogTheta_frobenius_congruence`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/12-exists_negLogTheta_frobenius_congruence.md#frag-3d8c2bd0) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`coe_piPrimeInt`](21-coe_piPrimeInt-and-1-more.md#frag-3e3acb1f)
-- [`exists_rescale_theta_eq_pow_mul_aeval`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/08-exists_rescale_theta_eq_pow_mul_aeval.md#frag-3e887804) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`exists_seriesToCp_eq_exponentSeries_of_ramified`](../../../../New/Derivatives/FormalGroup/Exponent.lean/24-exists_seriesToCp_eq_exponentSeries_of_ramified.md#frag-3eff87c2) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`exists_scaled_formalParam`](../FormalParameter.lean/09-exists_scaled_formalParam.md#frag-50111827) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
-- [`norm_piPrime_eq_rpow_pow`](19-norm_piPrime_eq_rpow_pow.md#frag-74688b41)
-- [`piPrimeInt_dvd_iff`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/04-piPrimeInt_dvd_iff.md#frag-8a9ac0e9) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`norm_conj_pow_sub_partner_le`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/08-norm_conj_pow_sub_partner_le.md#frag-8dd21d66) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`norm_piPrime_le_norm_mul_succ`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/07-norm_piPrime_le_norm_mul_succ.md#frag-98b19565) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`norm_piPrime_mul_pow_leastFlatDegree_div`](../../../../New/Derivatives/FormalGroup/Exponent.lean/09-norm_piPrime_mul_pow_leastFlatDegree_div.md#frag-a4b81823) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`isUnit_coeff_primeNorm_of_rescale_formalParam_eq`](../FormalParameter.lean/07-isUnit_coeff_primeNorm_of_rescale_formalParam_eq.md#frag-a5de7311) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
-- [`norm_piPrime_pow_div_le`](../../../../New/Derivatives/FormalGroup/Exponent.lean/11-norm_piPrime_pow_div_le.md#frag-ac7e4340) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`norm_pow_sub_conj_partner_le`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/07-norm_pow_sub_conj_partner_le.md#frag-c30514cc) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`exists_seriesToCp_eq_exponentSeries_of_inert`](../../../../New/Derivatives/FormalGroup/Exponent.lean/23-exists_seriesToCp_eq_exponentSeries_of_inert.md#frag-c31fd4a7) · `src/New/Derivatives/FormalGroup/Exponent.lean`
-- [`piPrimeInt_dvd_natCast`](22-piPrimeInt_dvd_natCast.md#frag-dddf7962)
+- [`exists_rescale_piPrime_formalParam_eq`](../FormalParameter.lean/08-exists_rescale_piPrime_formalParam_eq.md#frag-021cffa9) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`exists_scaled_formalParam`](../FormalParameter.lean/09-exists_scaled_formalParam.md#frag-50111827) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`insepDegree_piPrime_le`](../InseparableDegree.lean/22-insepDegree_piPrime_le.md#frag-12f1fbd9) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
+- [`piPrime_mem_quadInt`, `piPrime_ne_zero`, `piPrime_mul_conj`](16-hasSum_div_pow_positivePartnerExponents-and-3-more.md#frag-ba1c6b2a)
+- [`norm_piPrime`](17-norm_piPrime.md#frag-3a3addb4)
+- [`norm_piPrime_lt_one`](18-norm_piPrime_lt_one.md#frag-28614247)
+- [`norm_piPrime_eq_rpow_pow`](19-norm_piPrime_eq_rpow_pow.md#frag-74688b41)
 - [`piPrimeInt`](20-piPrimeInt.md#frag-fdc0cb97)
+- [`coe_piPrimeInt`](21-coe_piPrimeInt-and-1-more.md#frag-3e3acb1f)
+- [`piPrimeInt_dvd_natCast`](22-piPrimeInt_dvd_natCast.md#frag-dddf7962)
+- [`norm_piPrime_mul_pow_leastFlatDegree_div`](../../../../New/Derivatives/FormalGroup/Exponent.lean/09-norm_piPrime_mul_pow_leastFlatDegree_div.md#frag-d421b69d) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`piPrime_sq_of_ramified`](../../../../New/Derivatives/FormalGroup/Exponent.lean/10-piPrime_sq_of_ramified.md#frag-1cbaa8a2) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`norm_piPrime_pow_div_le`](../../../../New/Derivatives/FormalGroup/Exponent.lean/11-norm_piPrime_pow_div_le.md#frag-ac7e4340) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`exists_smul_negLogThetaPart_sub_rescale_eq`](../../../../New/Derivatives/FormalGroup/Exponent.lean/18-exists_smul_negLogThetaPart_sub_rescale_eq.md#frag-b6b48c9f) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`exists_smul_rescale_negLogThetaPart_sub_rescale_eq`](../../../../New/Derivatives/FormalGroup/Exponent.lean/19-exists_smul_rescale_negLogThetaPart_sub_rescale_eq.md#frag-06436e76) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`exists_functional_equation_exponentSeries`](../../../../New/Derivatives/FormalGroup/Exponent.lean/20-exists_functional_equation_exponentSeries.md#frag-46405b1a) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`norm_coeff_exponentSeries_sub_le`](../../../../New/Derivatives/FormalGroup/Exponent.lean/22-norm_coeff_exponentSeries_sub_le.md#frag-11b32c2d) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`exists_seriesToCp_eq_exponentSeries_of_inert`](../../../../New/Derivatives/FormalGroup/Exponent.lean/23-exists_seriesToCp_eq_exponentSeries_of_inert.md#frag-c31fd4a7) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`exists_seriesToCp_eq_exponentSeries_of_ramified`](../../../../New/Derivatives/FormalGroup/Exponent.lean/24-exists_seriesToCp_eq_exponentSeries_of_ramified.md#frag-3eff87c2) · `src/New/Derivatives/FormalGroup/Exponent.lean`
+- [`norm_primeNorm`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/03-norm_primeNorm.md#frag-2ad1ef87) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`norm_piPrime_le_rpow`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/04-norm_piPrime_le_rpow.md#frag-37f78154) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`norm_piPrime_le_norm_sqrt_neg`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/05-norm_piPrime_le_norm_sqrt_neg.md#frag-7aeb392b) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`norm_piPrime_le_norm_natCast`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/06-norm_piPrime_le_norm_natCast.md#frag-18f980ee) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`norm_piPrime_le_norm_mul_succ`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/07-norm_piPrime_le_norm_mul_succ.md#frag-98b19565) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`exists_rescale_theta_eq_pow_mul_aeval`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/08-exists_rescale_theta_eq_pow_mul_aeval.md#frag-3e887804) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`norm_piPrime_mul_coeff_negLogTheta_le_one`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/09-norm_piPrime_mul_coeff_negLogTheta_le_one.md#frag-0daf30ef) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`norm_coeff_smul_negLogTheta_sub_rescale_le`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/10-norm_coeff_smul_negLogTheta_sub_rescale_le.md#frag-18201773) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`exists_rescale_theta_eq_pow_mul_one_add_smul`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/11-exists_rescale_theta_eq_pow_mul_one_add_smul.md#frag-d4c2e425) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`exists_negLogTheta_frobenius_congruence`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/12-exists_negLogTheta_frobenius_congruence.md#frag-3d8c2bd0) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`piPrimeInt_dvd_iff`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/04-piPrimeInt_dvd_iff.md#frag-8a9ac0e9) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`norm_pow_sub_conj_partner_le`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/07-norm_pow_sub_conj_partner_le.md#frag-ea4a12de) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`norm_conj_pow_sub_partner_le`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/08-norm_conj_pow_sub_partner_le.md#frag-8dd21d66) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 <!-- /frag:links -->
 
 <a id="frag-68d7abc5"></a>
 ## 1 · `piPrime` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=15f541d4938e noted=15f541d4938e -->

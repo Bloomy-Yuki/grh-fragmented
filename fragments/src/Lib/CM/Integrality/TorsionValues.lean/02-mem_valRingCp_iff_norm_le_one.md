@@ -47,7 +47,7 @@ content_hash: dadb8d6c8b0a
 ## 1 · `mem_valRingCp_iff_norm_le_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fa6b10cd0197 noted=fa6b10cd0197 -->

@@ -60,8 +60,8 @@ content_hash: 737079df6220
 - [`piPrimeInt_dvd_natCast`](../PrimeNotation.lean/22-piPrimeInt_dvd_natCast.md#frag-dddf7962) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 
 **Used by:**
-- [`CMLattice.exists_exponent_tsum`](../../../../New/Derivatives/FormalGroup/Exponent.lean/37-CMLattice.exists_exponent_tsum.md#frag-6d2ead36) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`rescale_mem_range_seriesToCp`](10-rescale_mem_range_seriesToCp.md#frag-a5c60edc)
+- [`CMLattice.exists_exponent_tsum`](../../../../New/Derivatives/FormalGroup/Exponent.lean/37-CMLattice.exists_exponent_tsum.md#frag-6d2ead36) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`norm_coeff_formalParam_of_eq_primeNorm_pow`](../../../../New/Derivatives/Sharpness/OneCurve.lean/18-norm_coeff_formalParam_of_eq_primeNorm_pow.md#frag-ede0cc7f) · `src/New/Derivatives/Sharpness/OneCurve.lean`
 <!-- /frag:links -->
 

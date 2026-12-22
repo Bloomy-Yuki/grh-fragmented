@@ -46,11 +46,11 @@ content_hash: a84b2173a6f4
 - [`form_mul_inv_eq`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-79991397) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
+- [`New.Filling.isotropicRows_conjTranspose_mul_eq`](29-New.Filling.isotropicRows_conjTranspose_mul_eq.md#frag-d7516c92)
+- [`zRowBlockDiagonal_mul_linkMatrix_mul_classCoord`](../Cut.lean/02-zRowBlockDiagonal_mul_linkMatrix_mul_classCoord.md#frag-f25716a0) · `src/New/Spanning/RemainingTerms/Cut.lean`
 - [`HasIntegralLifts.le_genIndex_det_zRowBlockDiagonal`](../Cut.lean/06-HasIntegralLifts.le_genIndex_det_zRowBlockDiagonal.md#frag-0c310f64) · `src/New/Spanning/RemainingTerms/Cut.lean`
 - [`linkVectors_mulVec_perpToPositive`](../LinkVectors.lean/07-linkVectors_mulVec_perpToPositive.md#frag-607b8e8d) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
 - [`IsOrthogonalLift.gram_add_border`](../OrthogonalLifts.lean/12-IsOrthogonalLift.gram_add_border.md#frag-c70354ba) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
-- [`New.Filling.isotropicRows_conjTranspose_mul_eq`](29-New.Filling.isotropicRows_conjTranspose_mul_eq.md#frag-d7516c92)
-- [`zRowBlockDiagonal_mul_linkMatrix_mul_classCoord`](../Cut.lean/02-zRowBlockDiagonal_mul_linkMatrix_mul_classCoord.md#frag-f25716a0) · `src/New/Spanning/RemainingTerms/Cut.lean`
 <!-- /frag:links -->
 
 <a id="frag-0b582d4f"></a>

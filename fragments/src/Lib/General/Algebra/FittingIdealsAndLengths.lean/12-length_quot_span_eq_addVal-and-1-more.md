@@ -39,13 +39,13 @@ content_hash: 2265029011f2
 - [`QuotSpan`](02-DVR-and-8-more.md#frag-4daac202)
 
 **Used by:**
-- [`ColengthDvd.relLength_le`](../../../../New/Reduction/Lattices/Colength.lean/14-ColengthDvd.relLength_le.md#frag-08298eea) · `src/New/Reduction/Lattices/Colength.lean`
-- [`length_quotient_span_row`](../SharpMinors.lean/08-length_quotient_span_row.md#frag-a7ffe8cc) · `src/Lib/General/Algebra/SharpMinors.lean`
 - [`addVal_le_length_torsionBy`](../BlockFittingBound.lean/08-addVal_le_length_torsionBy.md#frag-d2681de3) · `src/Lib/General/Algebra/BlockFittingBound.lean`
+- [`length_quotient_span_row`](../SharpMinors.lean/08-length_quotient_span_row.md#frag-a7ffe8cc) · `src/Lib/General/Algebra/SharpMinors.lean`
+- [`ColengthDvd.relLength_le`](../../../../New/Reduction/Lattices/Colength.lean/14-ColengthDvd.relLength_le.md#frag-08298eea) · `src/New/Reduction/Lattices/Colength.lean`
 - [`IsOntoUpToColength.exists_relLength_le`](../../../../New/Reduction/Lattices/Colength.lean/15-IsOntoUpToColength.exists_relLength_le.md#frag-fa773b65) · `src/New/Reduction/Lattices/Colength.lean`
+- [`length_ker_le_addVal_det`](13-length_ker_le_addVal_det.md#frag-ba6397c1)
 - [`CharacterRows.addVal_constantCoeff_prod_le`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/13-CharacterRows.addVal_constantCoeff_prod_le.md#frag-254df295) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
 - [`exists_isCommonRibetElement_addVal_le`](../../../../New/Congruences/FirstOrder/RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-a9a0e690) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`length_ker_le_addVal_det`](13-length_ker_le_addVal_det.md#frag-ba6397c1)
 - [`IsTiedPrimes.relLength_tied_le`](../../../../New/Congruences/Selmer/Untied.lean/22-IsTiedPrimes.relLength_tied_le.md#frag-ea3da1b6) · `src/New/Congruences/Selmer/Untied.lean`
 <!-- /frag:links -->
 

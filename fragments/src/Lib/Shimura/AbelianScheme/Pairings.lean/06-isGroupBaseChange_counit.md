@@ -42,12 +42,12 @@ content_hash: a65fcf9a90e2
 
 **Used by:**
 - [`instance [i : IsAbelianScheme B] : IsAbelianScheme (pullbac…`](09-instance-i-IsAbelianScheme-B-IsAbelianScheme-pullbac.md#frag-3eae524d)
-- [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/04-isGroupBaseChange.md#frag-5a5662c8) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`Variety.fibrePointMap`](../../ThetaModuli/FamilyFromPoints.lean/24-Variety.fibrePointMap.md#frag-d796413d) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.fibrePointMap_left`](../../ThetaModuli/FamilyFromPoints.lean/25-Variety.fibrePointMap_left.md#frag-5a62c040) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.exists_uniformisation_pullback_of_isSeparatingFamily`](../../ThetaModuli/FamilyFromPoints.lean/26-Variety.exists_uniformisation_pullback_of_isSeparatingFamily.md#frag-735d8e05) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.exists_isLieChart_hasSignature`](../../ThetaModuli/FamilyFromPoints.lean/27-Variety.exists_isLieChart_hasSignature.md#frag-b26862b3) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`Variety.fibrePointMap`](../../ThetaModuli/FamilyFromPoints.lean/24-Variety.fibrePointMap.md#frag-d796413d) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.exists_thetaFamily_of_points`](../../ThetaModuli/FamilyFromPoints.lean/28-Variety.exists_thetaFamily_of_points.md#frag-e0e860d3) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/04-isGroupBaseChange.md#frag-5a5662c8) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 <!-- /frag:links -->
 
 <a id="frag-220c984b"></a>

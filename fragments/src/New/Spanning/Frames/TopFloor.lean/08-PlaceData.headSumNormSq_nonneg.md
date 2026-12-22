@@ -50,7 +50,7 @@ content_hash: 218afe3f2a8b
 ## 1 · `PlaceData.headSumNormSq_nonneg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=36ff9d511b81 noted=36ff9d511b81 -->

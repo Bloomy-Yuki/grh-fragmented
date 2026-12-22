@@ -49,9 +49,9 @@ content_hash: f4dcb3caedfd
 - [`varSign`](../../DiscreteSeries/Theta/FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 
 **Used by:**
-- [`FitsParams.isJointHighest_productOfMinors`](../../../New/UpperBound/Objects/AuxiliaryPair.lean/48-FitsParams.isJointHighest_productOfMinors.md#frag-aa738415) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`New.exists_smul_schurCoeffPoly_eq_jointHarmonic`](../CompactLift/DefiniteThetaLift.lean/04-New.exists_smul_schurCoeffPoly_eq_jointHarmonic.md#frag-b0d13fc8) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`letterPoly_highestVector_mem_holomorphicData`](../../SiegelWeil/Reproduction.lean/07-letterPoly_highestVector_mem_holomorphicData.md#frag-cbd13d92) · `src/Lib/SiegelWeil/Reproduction.lean`
+- [`New.exists_smul_schurCoeffPoly_eq_jointHarmonic`](../CompactLift/DefiniteThetaLift.lean/04-New.exists_smul_schurCoeffPoly_eq_jointHarmonic.md#frag-b0d13fc8) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
+- [`FitsParams.isJointHighest_productOfMinors`](../../../New/UpperBound/Objects/AuxiliaryPair.lean/48-FitsParams.isJointHighest_productOfMinors.md#frag-aa738415) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-681a1569"></a>

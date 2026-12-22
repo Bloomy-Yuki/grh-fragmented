@@ -38,7 +38,7 @@
 | 26 | [`continuous_iff_forall_isOpen_ker_comp`](26-continuous_iff_forall_isOpen_ker_comp.md) | lemma | 411–430 | — | — | ⬜ | *not described yet* |
 | 27 | [`New.exists_monoidHom_extend`](27-New.exists_monoidHom_extend.md) | lemma | 433–458 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ContinuousCocycles.lean](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/README.md) · [Topology.lean](../../Topology.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/README.md) · [`src/Lib/General/Topology.lean`](../../Topology.lean/README.md)
 
-**Used by files:** [ShapiroCorestriction.lean](../../../ClassField/GaloisCohomology/ShapiroCorestriction.lean/README.md) · [Ideles.lean](../../../ClassField/Places/Ideles.lean/README.md) · [LocalFields.lean](../../../ClassField/Places/LocalFields.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`](../../../ClassField/GaloisCohomology/ShapiroCorestriction.lean/README.md) · [`src/Lib/ClassField/Places/Ideles.lean`](../../../ClassField/Places/Ideles.lean/README.md) · [`src/Lib/ClassField/Places/LocalFields.lean`](../../../ClassField/Places/LocalFields.lean/README.md)
 <!-- /frag:index -->

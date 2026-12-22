@@ -54,7 +54,7 @@ content_hash: 6185abc7770e
 ## 1 · `PadicTest.uniqueLift_comp_eq_uniqueLift_twist` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ec73f698c4b0 noted=ec73f698c4b0 -->

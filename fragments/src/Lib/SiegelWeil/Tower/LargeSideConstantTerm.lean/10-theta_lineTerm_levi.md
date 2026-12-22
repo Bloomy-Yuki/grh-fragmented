@@ -60,8 +60,8 @@ content_hash: c9f5c645a2b9
 - [`circleChar_inv_apply`](../../../ClassField/HeckeCharacter/Basic.lean/02-circleChar_inv_apply.md#frag-56e2dc81) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:**
-- [`exists_planeConstantTerm_eq_integral`](29-exists_planeConstantTerm_eq_integral.md#frag-31593ac5)
 - [`tsum_lineValue_poisson`](11-tsum_lineValue_poisson.md#frag-7ecf208c)
+- [`exists_planeConstantTerm_eq_integral`](29-exists_planeConstantTerm_eq_integral.md#frag-31593ac5)
 <!-- /frag:links -->
 
 <a id="frag-7f198e68"></a>

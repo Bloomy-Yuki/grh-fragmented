@@ -39,8 +39,8 @@ content_hash: 5cf4af06174e
 - [`tsum_le_of_separated`](03-tsum_le_of_separated.md#frag-dd2d01ec)
 
 **Used by:**
-- [`tsum_inv_norm_realCoord_pow_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/09-tsum_inv_norm_realCoord_pow_le.md#frag-1221ceef) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 - [`New.Exchange.tsum_div_norm_pow_le_of_separated`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/24-New.Exchange.tsum_div_norm_pow_le_of_separated.md#frag-bcb80346) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
+- [`tsum_inv_norm_realCoord_pow_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/09-tsum_inv_norm_realCoord_pow_le.md#frag-1221ceef) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 - [`tsum_sublatticeDiscriminant_inv_le`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/25-tsum_sublatticeDiscriminant_inv_le.md#frag-d51a50ca) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 <!-- /frag:links -->
 

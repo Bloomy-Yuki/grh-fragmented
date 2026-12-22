@@ -48,18 +48,18 @@ content_hash: 8643a3d3e4ef
 
 **Used by:**
 - [`LevelForm.algFormRep_eq_self_of_mem`](../../AutomorphicForms/PAdicGauge.lean/21-LevelForm.algFormRep_eq_self_of_mem-and-1-more.md#frag-1a9c1976) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`apply_liftResidue_eq`](41-apply_liftResidue_eq.md#frag-ac3c582e)
+- [`map_liftResidue_mem_levelSpace`](42-map_liftResidue_mem_levelSpace.md#frag-9e08b9ff)
 - [`toSmoothForm_mem_levelSpace_componentOn`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/05-toSmoothForm_mem_levelSpace_componentOn.md#frag-2add23f7) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`hasTwistParahoricType_levelSpace`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/15-hasTwistParahoricType_levelSpace.md#frag-51e295e5) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`smul_chosenGLRep_eq_apply_of_triangular`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/60-smul_chosenGLRep_eq_apply_of_triangular.md#frag-8e490a00) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`map_liftResidue_mem_levelSpace`](42-map_liftResidue_mem_levelSpace.md#frag-9e08b9ff)
-- [`apply_liftResidue_eq`](41-apply_liftResidue_eq.md#frag-ac3c582e)
 <!-- /frag:links -->
 
 <a id="frag-9c95639b"></a>
 ## 1 · `levelSpace_levelOf_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7ace53613a4d noted=7ace53613a4d -->

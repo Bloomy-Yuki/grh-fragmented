@@ -6,7 +6,7 @@
 <!-- /frag:description -->
 
 <!-- frag:index -->
-**Language:** lean · **Lines:** 1245 · **Fragments:** 64 · **Reviewed:** 0/64 · **Source:** [FloorMeasures.lean](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean)
+**Language:** lean · **Lines:** 1244 · **Fragments:** 64 · **Reviewed:** 0/64 · **Source:** [FloorMeasures.lean](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean)
 
 | # | Fragment | Kind | Lines | Health | Risk | Reviewed | Summary |
 |---|---|---|---|---|---|---|---|
@@ -42,40 +42,40 @@
 | 30 | [`map_inclMatrix_middle_eq_floorVolume`](30-map_inclMatrix_middle_eq_floorVolume.md) | lemma | 619–623 | — | — | ⬜ | *not described yet* |
 | 31 | [Short definitions: `FloorPairs`, `HyperbolicBasis.middleVector`](31-FloorPairs-and-1-more.md) | definitions | 626–636 | — | — | ⬜ | *not described yet* |
 | 32 | [`HyperbolicBasis.floorBasis`](32-HyperbolicBasis.floorBasis.md) | def | 639–654 | — | — | ⬜ | *not described yet* |
-| 33 | [`HyperbolicBasis.col_floorBasis`](33-HyperbolicBasis.col_floorBasis.md) | lemma | 657–675 | — | — | ⬜ | *not described yet* |
-| 34 | [`HyperbolicBasis.gram_floorBasis`](34-HyperbolicBasis.gram_floorBasis.md) | lemma | 678–690 | — | — | ⬜ | *not described yet* |
-| 35 | [`HyperbolicBasis.measurePreserving_mulVec`](35-HyperbolicBasis.measurePreserving_mulVec.md) | lemma | 693–714 | — | — | ⬜ | *not described yet* |
-| 36 | [`HyperbolicBasis.map_floorBasis_volume`](36-HyperbolicBasis.map_floorBasis_volume.md) | lemma | 717–739 | — | — | ⬜ | *not described yet* |
-| 37 | [`Place.heisenbergMeasure`](37-Place.heisenbergMeasure.md) | def | 742–750 | — | — | ⬜ | *not described yet* |
-| 38 | [Short theorems: `measurableSet_floorGroup`, `heisenbergMeasure_eq_dirac_one`, `continuous_orbitPoint`](38-measurableSet_floorGroup-and-2-more.md) | theorems | 753–766 | — | — | ⬜ | *not described yet* |
-| 39 | [`instance : SFinite (heisenbergMeasure l : Measure T.G)`](39-instance-SFinite-heisenbergMeasure-l-Measure-T.G.md) | instance | 769–771 | — | — | ⬜ | *not described yet* |
-| 40 | [Short theorems: `isClosedEmbedding_unitary_coe`, `measurable_unitary_of_coe`](40-isClosedEmbedding_unitary_coe-and-1-more.md) | theorems | 774–784 | — | — | ⬜ | *not described yet* |
-| 41 | [`continuous_weylElem`](41-continuous_weylElem.md) | lemma | 787–795 | — | — | ⬜ | *not described yet* |
-| 42 | [`measurable_floorWeyl`](42-measurable_floorWeyl.md) | lemma | 798–810 | — | — | ⬜ | *not described yet* |
-| 43 | [`continuous_heisenbergElem`](43-continuous_heisenbergElem.md) | lemma | 813–819 | — | — | ⬜ | *not described yet* |
-| 44 | [`measurePreserving_floor_block_mulVec`](44-measurePreserving_floor_block_mulVec.md) | lemma | 822–841 | — | — | ⬜ | *not described yet* |
-| 45 | [`ae_mem_floorUnipotent`](45-ae_mem_floorUnipotent.md) | lemma | 844–851 | — | — | ⬜ | *not described yet* |
-| 46 | [`heisenbergMeasure_mconv_dirac`](46-heisenbergMeasure_mconv_dirac.md) | lemma | 854–884 | — | — | ⬜ | *not described yet* |
-| 47 | [`dirac_mconv_heisenbergMeasure_comm`](47-dirac_mconv_heisenbergMeasure_comm.md) | lemma | 887–903 | — | — | ⬜ | *not described yet* |
-| 48 | [Short definitions: `descConv`, `ascConv`, `instance (a i : ℕ) : SFinite (descConv σ a i)`, `instance : SFinite (ascConv σ j)`](48-descConv-and-3-more.md) | definitions | 906–925 | — | — | ⬜ | *not described yet* |
-| 49 | [Short theorems: `lintegral_mconv_dirac`, `lintegral_dirac_mconv`, `lintegral_eq_of_dirac_mconv_eq`, `lintegral_mconv_symm`, `mconv_apply_eq_lintegral`](49-lintegral_mconv_dirac-and-4-more.md) | theorems | 928–957 | — | — | ⬜ | *not described yet* |
-| 50 | [`ae_mem_mconv`](50-ae_mem_mconv.md) | lemma | 960–966 | — | — | ⬜ | *not described yet* |
-| 51 | [`mconv_comm_of_ae`](51-mconv_comm_of_ae.md) | lemma | 969–977 | — | — | ⬜ | *not described yet* |
-| 52 | [`descConv_add`](52-descConv_add.md) | lemma | 980–987 | — | — | ⬜ | *not described yet* |
-| 53 | [`descConv_succ`](53-descConv_succ.md) | lemma | 990–992 | — | — | ⬜ | *not described yet* |
-| 54 | [`exists_ne_zero_of_ae`](54-exists_ne_zero_of_ae.md) | lemma | 995–1001 | — | — | ⬜ | *not described yet* |
-| 55 | [`HyperbolicBasis.floorQuadricMeasure`](55-HyperbolicBasis.floorQuadricMeasure.md) | abbrev | 1004–1010 | — | — | ⬜ | *not described yet* |
-| 56 | [`HyperbolicBasis.isDisintegration_floorVolume`](56-HyperbolicBasis.isDisintegration_floorVolume.md) | lemma | 1013–1034 | — | — | ⬜ | *not described yet* |
-| 57 | [`exists_factor_orbitPoint`](57-exists_factor_orbitPoint.md) | lemma | 1037–1064 | — | — | ⬜ | *not described yet* |
-| 58 | [`ae_descConv_mem`](58-ae_descConv_mem.md) | lemma | 1067–1073 | — | — | ⬜ | *not described yet* |
-| 59 | [`ascConv_heisenbergMeasure_dirac_comm`](59-ascConv_heisenbergMeasure_dirac_comm.md) | lemma | 1076–1092 | — | — | ⬜ | *not described yet* |
-| 60 | [`ascConv_heisenbergMeasure_succ`](60-ascConv_heisenbergMeasure_succ.md) | lemma | 1095–1100 | — | — | ⬜ | *not described yet* |
-| 61 | [`ascConv_heisenbergMeasure_invariant`](61-ascConv_heisenbergMeasure_invariant.md) | lemma | 1103–1129 | — | — | ⬜ | *not described yet* |
-| 62 | [`ae_ascConv_mem_unipotentBelow`](62-ae_ascConv_mem_unipotentBelow.md) | lemma | 1132–1139 | — | — | ⬜ | *not described yet* |
-| 63 | [`Place.lintegral_damped_fourier_le`](63-Place.lintegral_damped_fourier_le.md) | lemma | 1142–1202 | — | — | ⬜ | *not described yet* |
-| 64 | [`Place.plancherel_inequality`](64-Place.plancherel_inequality.md) | lemma | 1204–1245 | — | — | ⬜ | *not described yet* |
+| 33 | [`HyperbolicBasis.col_floorBasis`](33-HyperbolicBasis.col_floorBasis.md) | lemma | 657–674 | — | — | ⬜ | *not described yet* |
+| 34 | [`HyperbolicBasis.gram_floorBasis`](34-HyperbolicBasis.gram_floorBasis.md) | lemma | 677–689 | — | — | ⬜ | *not described yet* |
+| 35 | [`HyperbolicBasis.measurePreserving_mulVec`](35-HyperbolicBasis.measurePreserving_mulVec.md) | lemma | 692–713 | — | — | ⬜ | *not described yet* |
+| 36 | [`HyperbolicBasis.map_floorBasis_volume`](36-HyperbolicBasis.map_floorBasis_volume.md) | lemma | 716–738 | — | — | ⬜ | *not described yet* |
+| 37 | [`Place.heisenbergMeasure`](37-Place.heisenbergMeasure.md) | def | 741–749 | — | — | ⬜ | *not described yet* |
+| 38 | [Short theorems: `measurableSet_floorGroup`, `heisenbergMeasure_eq_dirac_one`, `continuous_orbitPoint`](38-measurableSet_floorGroup-and-2-more.md) | theorems | 752–765 | — | — | ⬜ | *not described yet* |
+| 39 | [`instance : SFinite (heisenbergMeasure l : Measure T.G)`](39-instance-SFinite-heisenbergMeasure-l-Measure-T.G.md) | instance | 768–770 | — | — | ⬜ | *not described yet* |
+| 40 | [Short theorems: `isClosedEmbedding_unitary_coe`, `measurable_unitary_of_coe`](40-isClosedEmbedding_unitary_coe-and-1-more.md) | theorems | 773–783 | — | — | ⬜ | *not described yet* |
+| 41 | [`continuous_weylElem`](41-continuous_weylElem.md) | lemma | 786–794 | — | — | ⬜ | *not described yet* |
+| 42 | [`measurable_floorWeyl`](42-measurable_floorWeyl.md) | lemma | 797–809 | — | — | ⬜ | *not described yet* |
+| 43 | [`continuous_heisenbergElem`](43-continuous_heisenbergElem.md) | lemma | 812–818 | — | — | ⬜ | *not described yet* |
+| 44 | [`measurePreserving_floor_block_mulVec`](44-measurePreserving_floor_block_mulVec.md) | lemma | 821–840 | — | — | ⬜ | *not described yet* |
+| 45 | [`ae_mem_floorUnipotent`](45-ae_mem_floorUnipotent.md) | lemma | 843–850 | — | — | ⬜ | *not described yet* |
+| 46 | [`heisenbergMeasure_mconv_dirac`](46-heisenbergMeasure_mconv_dirac.md) | lemma | 853–883 | — | — | ⬜ | *not described yet* |
+| 47 | [`dirac_mconv_heisenbergMeasure_comm`](47-dirac_mconv_heisenbergMeasure_comm.md) | lemma | 886–902 | — | — | ⬜ | *not described yet* |
+| 48 | [Short definitions: `descConv`, `ascConv`, `instance (a i : ℕ) : SFinite (descConv σ a i)`, `instance : SFinite (ascConv σ j)`](48-descConv-and-3-more.md) | definitions | 905–924 | — | — | ⬜ | *not described yet* |
+| 49 | [Short theorems: `lintegral_mconv_dirac`, `lintegral_dirac_mconv`, `lintegral_eq_of_dirac_mconv_eq`, `lintegral_mconv_symm`, `mconv_apply_eq_lintegral`](49-lintegral_mconv_dirac-and-4-more.md) | theorems | 927–956 | — | — | ⬜ | *not described yet* |
+| 50 | [`ae_mem_mconv`](50-ae_mem_mconv.md) | lemma | 959–965 | — | — | ⬜ | *not described yet* |
+| 51 | [`mconv_comm_of_ae`](51-mconv_comm_of_ae.md) | lemma | 968–976 | — | — | ⬜ | *not described yet* |
+| 52 | [`descConv_add`](52-descConv_add.md) | lemma | 979–986 | — | — | ⬜ | *not described yet* |
+| 53 | [`descConv_succ`](53-descConv_succ.md) | lemma | 989–991 | — | — | ⬜ | *not described yet* |
+| 54 | [`exists_ne_zero_of_ae`](54-exists_ne_zero_of_ae.md) | lemma | 994–1000 | — | — | ⬜ | *not described yet* |
+| 55 | [`HyperbolicBasis.floorQuadricMeasure`](55-HyperbolicBasis.floorQuadricMeasure.md) | abbrev | 1003–1009 | — | — | ⬜ | *not described yet* |
+| 56 | [`HyperbolicBasis.isDisintegration_floorVolume`](56-HyperbolicBasis.isDisintegration_floorVolume.md) | lemma | 1012–1033 | — | — | ⬜ | *not described yet* |
+| 57 | [`exists_factor_orbitPoint`](57-exists_factor_orbitPoint.md) | lemma | 1036–1063 | — | — | ⬜ | *not described yet* |
+| 58 | [`ae_descConv_mem`](58-ae_descConv_mem.md) | lemma | 1066–1072 | — | — | ⬜ | *not described yet* |
+| 59 | [`ascConv_heisenbergMeasure_dirac_comm`](59-ascConv_heisenbergMeasure_dirac_comm.md) | lemma | 1075–1091 | — | — | ⬜ | *not described yet* |
+| 60 | [`ascConv_heisenbergMeasure_succ`](60-ascConv_heisenbergMeasure_succ.md) | lemma | 1094–1099 | — | — | ⬜ | *not described yet* |
+| 61 | [`ascConv_heisenbergMeasure_invariant`](61-ascConv_heisenbergMeasure_invariant.md) | lemma | 1102–1128 | — | — | ⬜ | *not described yet* |
+| 62 | [`ae_ascConv_mem_unipotentBelow`](62-ae_ascConv_mem_unipotentBelow.md) | lemma | 1131–1138 | — | — | ⬜ | *not described yet* |
+| 63 | [`Place.lintegral_damped_fourier_le`](63-Place.lintegral_damped_fourier_le.md) | lemma | 1141–1201 | — | — | ⬜ | *not described yet* |
+| 64 | [`Place.plancherel_inequality`](64-Place.plancherel_inequality.md) | lemma | 1203–1244 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FloorGroups.lean](../FloorGroups.lean/README.md) · [IntegralOperators.lean](../../../General/Measure/IntegralOperators.lean/README.md) · [QuadricDisintegration.lean](../../../General/Measure/QuadricDisintegration.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`](../FloorGroups.lean/README.md) · [`src/Lib/General/Measure/IntegralOperators.lean`](../../../General/Measure/IntegralOperators.lean/README.md) · [`src/Lib/General/Measure/QuadricDisintegration.lean`](../../../General/Measure/QuadricDisintegration.lean/README.md)
 
-**Used by files:** [Basic.lean](../../Bessel/Basic.lean/README.md) · [BigCell.lean](../BigCell.lean/README.md) · [FourierKernels.lean](../FourierKernels.lean/README.md) · [FinitePlaceDensity.lean](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/README.md) · [Levels.lean](../../../../New/Spanning/Frames/Levels.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Bessel/Basic.lean`](../../Bessel/Basic.lean/README.md) · [`src/Lib/DiscreteSeries/Bruhat/BigCell.lean`](../BigCell.lean/README.md) · [`src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`](../FourierKernels.lean/README.md) · [`src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/README.md) · [`src/New/Spanning/Frames/Levels.lean`](../../../../New/Spanning/Frames/Levels.lean/README.md)
 <!-- /frag:index -->

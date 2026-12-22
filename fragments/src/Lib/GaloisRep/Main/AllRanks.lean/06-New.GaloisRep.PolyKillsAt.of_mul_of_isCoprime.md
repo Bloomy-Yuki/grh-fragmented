@@ -50,7 +50,7 @@ content_hash: eaef07c21080
 ## 1 · `New.GaloisRep.PolyKillsAt.of_mul_of_isCoprime` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=58d097ede328 noted=58d097ede328 -->

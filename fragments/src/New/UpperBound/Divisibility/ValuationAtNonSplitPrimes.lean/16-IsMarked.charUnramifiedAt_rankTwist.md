@@ -52,8 +52,8 @@ content_hash: b86be6450588
 - [`TameChar.pow`](../../../Reduction/Data/LevelAndTwists.lean/22-TameChar.pow.md#frag-a92f2139) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
-- [`IsWeakChainDatum.liftKernel_omega_translateDatum_of_mem_maxCompactAt`](27-IsWeakChainDatum.liftKernel_omega_translateDatum_of_mem_maxC.md#frag-15835f9f)
 - [`IsWeakChainDatum.exists_heckePolyOp_lift`](20-IsWeakChainDatum.exists_heckePolyOp_lift.md#frag-95826191)
+- [`IsWeakChainDatum.liftKernel_omega_translateDatum_of_mem_maxCompactAt`](27-IsWeakChainDatum.liftKernel_omega_translateDatum_of_mem_maxC.md#frag-15835f9f)
 <!-- /frag:links -->
 
 <a id="frag-a9ed89bf"></a>

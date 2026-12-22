@@ -38,22 +38,22 @@ content_hash: 6e30fcb80388
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`norm_crossTrace_sub_le`](../OneMinor.lean/18-norm_crossTrace_sub_le.md#frag-198e2802) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`crossTraceSum_coordProj_eq`](../OneMinor.lean/23-crossTraceSum_coordProj_eq.md#frag-216bb51d) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`differentiable_logMinorQuadratic_scaleCross`](28-differentiable_logMinorQuadratic_scaleCross.md#frag-573432c9)
-- [`logMinorRemainder_conj`](19-logMinorRemainder_conj.md#frag-5c2fbfad)
-- [`logMinorRemainder_eq_zero`](18-logMinorRemainder_eq_zero.md#frag-6473cc3e)
 - [`crossTrace_eq_trace_sub_trace`](11-crossTrace_eq_trace_sub_trace.md#frag-8d16c3cb)
-- [`crossTrace_coordProj`](../OneMinor.lean/20-crossTrace_coordProj-and-1-more.md#frag-cbc453c4) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
-- [`norm_crossTraceSum_sub_le`](../OneMinor.lean/19-norm_crossTraceSum_sub_le.md#frag-e2765484) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
 - [`crossTraceSum`](12-crossTraceSum-and-3-more.md#frag-ebb717be)
+- [`logMinorRemainder_eq_zero`](18-logMinorRemainder_eq_zero.md#frag-6473cc3e)
+- [`logMinorRemainder_conj`](19-logMinorRemainder_conj.md#frag-5c2fbfad)
+- [`differentiable_logMinorQuadratic_scaleCross`](28-differentiable_logMinorQuadratic_scaleCross.md#frag-573432c9)
+- [`norm_crossTrace_sub_le`](../OneMinor.lean/18-norm_crossTrace_sub_le.md#frag-198e2802) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
+- [`norm_crossTraceSum_sub_le`](../OneMinor.lean/19-norm_crossTraceSum_sub_le.md#frag-e2765484) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
+- [`crossTrace_coordProj`](../OneMinor.lean/20-crossTrace_coordProj-and-1-more.md#frag-cbc453c4) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
+- [`crossTraceSum_coordProj_eq`](../OneMinor.lean/23-crossTraceSum_coordProj_eq.md#frag-216bb51d) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
 <!-- /frag:links -->
 
 <a id="frag-6780bab1"></a>
 ## 1 · `crossTrace` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=478ea315b741 noted=478ea315b741 -->

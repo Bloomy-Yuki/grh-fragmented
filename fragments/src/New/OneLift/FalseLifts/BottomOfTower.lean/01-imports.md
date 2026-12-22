@@ -35,16 +35,16 @@ content_hash: c654c2cd5d44
 <!-- frag:links -->
 **Source:** [`src/New/OneLift/FalseLifts/BottomOfTower.lean` L2–61](../../../../../../src/New/OneLift/FalseLifts/BottomOfTower.lean#L2-L61) · **File overview:** [BottomOfTower.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Weil/Periods/DescentVanishing.lean`](../../../../Lib/Weil/Periods/DescentVanishing.lean/README.md)
+- [`src/New/UpperBound/Objects/AuxiliaryPair.lean`](../../../UpperBound/Objects/AuxiliaryPair.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-dd1468d6"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3d42303cb275 noted=3d42303cb275 -->
@@ -56,10 +56,7 @@ import New.UpperBound.Objects.AuxiliaryPair
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-aa414ea5"></a>

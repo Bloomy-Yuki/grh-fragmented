@@ -54,7 +54,7 @@ content_hash: 8cf8d497eb14
 ## 1 · `apply_first_tameGenerator_eq_zero_of_mem_dualSelmer` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=18642a7ebced noted=18642a7ebced -->

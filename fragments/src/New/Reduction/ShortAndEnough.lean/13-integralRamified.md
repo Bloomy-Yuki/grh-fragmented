@@ -46,8 +46,8 @@ Collects the source forms used in Theorems A and B: ramified source forms $\varp
 **Used by:**
 - [`star_inequality`](../MainInequality.lean/02-star_inequality.md#frag-01ce88ed) · `src/New/Reduction/MainInequality.lean`
 - [`span_short_integralRamified_eq_top`](16-span_short_integralRamified_eq_top.md#frag-2c4e75df)
-- [`indexLe_normalizedPoincare`](20-indexLe_normalizedPoincare.md#frag-935cf12a)
 - [`indexLe_of_mem_image_normalizedPoincare`](19-indexLe_of_mem_image_normalizedPoincare.md#frag-ca21031b)
+- [`indexLe_normalizedPoincare`](20-indexLe_normalizedPoincare.md#frag-935cf12a)
 <!-- /frag:links -->
 
 <a id="frag-3ab339a1"></a>

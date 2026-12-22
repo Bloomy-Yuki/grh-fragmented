@@ -38,12 +38,12 @@ content_hash: d9dbb10bbc1b
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.Selmer.normLength_dualDefect_le_of_crystallineSizes`](19-New.Selmer.normLength_dualDefect_le_of_crystallineSizes.md#frag-0dfe9a6d)
-- [`New.Selmer.CrystallineSizes.noMultipleNear`](17-New.Selmer.CrystallineSizes.noMultipleNear.md#frag-4043018e)
 - [`New.Selmer.CrystallineSizes.differentBound_mul_add_log_le`](14-New.Selmer.CrystallineSizes.differentBound_mul_add_log_le.md#frag-42441110)
-- [`New.Selmer.normLength_dualDefect_le_of_noMultipleNear`](18-New.Selmer.normLength_dualDefect_le_of_noMultipleNear.md#frag-9e6cd1b7)
 - [`New.Selmer.LettersReadThick.hasCupExponent_of_le`](15-New.Selmer.LettersReadThick.hasCupExponent_of_le.md#frag-b8c8de5a)
 - [`New.Selmer.CrystallineSizes.hasCupExponent_of_cube_le`](16-New.Selmer.CrystallineSizes.hasCupExponent_of_cube_le.md#frag-e111e10d)
+- [`New.Selmer.CrystallineSizes.noMultipleNear`](17-New.Selmer.CrystallineSizes.noMultipleNear.md#frag-4043018e)
+- [`New.Selmer.normLength_dualDefect_le_of_noMultipleNear`](18-New.Selmer.normLength_dualDefect_le_of_noMultipleNear.md#frag-9e6cd1b7)
+- [`New.Selmer.normLength_dualDefect_le_of_crystallineSizes`](19-New.Selmer.normLength_dualDefect_le_of_crystallineSizes.md#frag-0dfe9a6d)
 - [`New.Selmer.crystallineSizes_data`](../CrystallineDefect.lean/15-New.Selmer.crystallineSizes_data.md#frag-f3c06d13) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: d9dbb10bbc1b
 ## 1 · `New.Selmer.CrystallineSizes` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3cebf9569dc0 noted=3cebf9569dc0 -->

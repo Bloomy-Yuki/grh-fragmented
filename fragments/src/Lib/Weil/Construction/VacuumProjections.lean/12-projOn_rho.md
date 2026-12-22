@@ -48,11 +48,11 @@ content_hash: 76440d2cf458
 - [`projOn_eq_integral`, `map_projOn`](11-projOn_eq_integral-and-1-more.md#frag-9d6850b8)
 
 **Used by:**
-- [`schrodingerOp_union`](../../MixedModel/NamedData.lean/21-schrodingerOp_union.md#frag-23658e76) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`projOn_integrated`](13-projOn_integrated.md#frag-5f249ab3)
-- [`exists_projOn_eq_pairTheta_ne_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/04-exists_projOn_eq_pairTheta_ne_zero.md#frag-6c479fc4) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`IsAdapted.omega_projOn_adelic_of_isMixedLaw`](../../MixedModel/ZeroTerm.lean/19-IsAdapted.omega_projOn_adelic_of_isMixedLaw.md#frag-863bd7a3) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`projOn_schrodingerOp_vacElem`](../../MixedModel/NamedData.lean/08-projOn_schrodingerOp_vacElem.md#frag-df35d37a) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`schrodingerOp_union`](../../MixedModel/NamedData.lean/21-schrodingerOp_union.md#frag-23658e76) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`IsAdapted.omega_projOn_adelic_of_isMixedLaw`](../../MixedModel/ZeroTerm.lean/19-IsAdapted.omega_projOn_adelic_of_isMixedLaw.md#frag-863bd7a3) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`exists_projOn_eq_pairTheta_ne_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/04-exists_projOn_eq_pairTheta_ne_zero.md#frag-6c479fc4) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-02623b52"></a>

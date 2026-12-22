@@ -45,7 +45,7 @@ content_hash: 92e52e0c22b2
 ## 1 · `instance : Finite (A →+ QZ)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d844e4227b19 noted=d844e4227b19 -->

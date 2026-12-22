@@ -40,9 +40,9 @@ content_hash: 9d182ea6935a
 - [`witt`](../../../Adelic/Witt/WittTheorem.lean/13-witt.md#frag-ce4ab4ad) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
+- [`lintegral_eq_polar`](../../Bruhat/ComplexPlace.lean/04-lintegral_eq_polar.md#frag-ddd6163d) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`cartan_decomposition`](../../Bruhat/ComplexPlace.lean/10-cartan_decomposition.md#frag-4d1998d0) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`HasGramDensity.lintegral_conjTranspose_mulVec`](09-HasGramDensity.lintegral_conjTranspose_mulVec.md#frag-4dc4cf99)
-- [`lintegral_eq_polar`](../../Bruhat/ComplexPlace.lean/04-lintegral_eq_polar.md#frag-ddd6163d) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 <!-- /frag:links -->
 
 <a id="frag-b192f8d2"></a>

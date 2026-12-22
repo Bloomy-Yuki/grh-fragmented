@@ -48,7 +48,7 @@ content_hash: 4699a76f4f81
 ## 1 · `exists_injective_algHom_perfect` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=768fdcf3b487 noted=768fdcf3b487 -->

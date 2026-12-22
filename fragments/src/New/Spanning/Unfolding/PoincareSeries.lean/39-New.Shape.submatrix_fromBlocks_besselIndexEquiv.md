@@ -48,7 +48,7 @@ content_hash: e7d37d486628
 ## 1 · `New.Shape.submatrix_fromBlocks_besselIndexEquiv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3c7c9bc2d0de noted=3c7c9bc2d0de -->

@@ -67,8 +67,8 @@ content_hash: c9474982a0db
 
 **Used by:**
 - [`thetaLarge_eq_apply_one_of_even_rank`](../LargeTriple.lean/11-thetaLarge_eq_apply_one_of_even_rank.md#frag-00ff1b1c) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`thetaLarge_eq_smul_of_areMatched`](../TheoremForPartners.lean/10-thetaLarge_eq_smul_of_areMatched.md#frag-02e8eff6) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exists_thetaLarge_eq_smul_of_isPeriodIdentity`](../LargeTriple.lean/36-exists_thetaLarge_eq_smul_of_isPeriodIdentity.md#frag-85b938e8) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`thetaLarge_eq_smul_of_areMatched`](../TheoremForPartners.lean/10-thetaLarge_eq_smul_of_areMatched.md#frag-02e8eff6) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-c9cccee1"></a>

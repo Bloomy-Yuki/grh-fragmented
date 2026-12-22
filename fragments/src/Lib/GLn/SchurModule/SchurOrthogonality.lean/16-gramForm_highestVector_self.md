@@ -41,18 +41,18 @@ content_hash: d86674743b26
 - [`gramForm_apply`](03-gramForm_apply.md#frag-398246f7)
 
 **Used by:**
-- [`apply_eq_zero_of_mul_gramForm_highestVector`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/14-apply_eq_zero_of_mul_gramForm_highestVector.md#frag-13cd83ee) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`toAlgFormFun_ofAlgForm`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/09-toAlgFormFun_ofAlgForm.md#frag-537a61e5) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
+- [`apply_eq_zero_of_mul_gramForm_highestVector`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/14-apply_eq_zero_of_mul_gramForm_highestVector.md#frag-13cd83ee) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`IsHCParam.prod_formalDegree`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/25-IsHCParam.prod_formalDegree.md#frag-77d466d0) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
-- [`LValueData.fockPairing_fockPoly_highestVector`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/13-LValueData.fockPairing_fockPoly_highestVector.md#frag-77d691e1) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`LValueData.isForm_const_one`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/05-LValueData.isForm_const_one.md#frag-db98d033) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`LValueData.fockPairing_fockPoly_highestVector`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/13-LValueData.fockPairing_fockPoly_highestVector.md#frag-77d691e1) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 <!-- /frag:links -->
 
 <a id="frag-f67c0f2e"></a>
 ## 1 · `gramForm_highestVector_self` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7c1e8fecb8ef noted=7c1e8fecb8ef -->

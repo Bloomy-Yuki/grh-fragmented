@@ -42,15 +42,15 @@ content_hash: c728f25ebc35
 - [`ofZMod`](07-ofZMod.md#frag-92b4288b)
 
 **Used by:**
-- [`IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_sum_symbol_mul_eq_zero`](../../../ClassField/GreenbergWiles/SplitPrimeReciprocity.lean/28-IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_s.md#frag-33810034) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
+- [`mk_eq_neg_cyclicClass_ofZModCocycle`](../../../ClassField/GaloisCohomology/KummerCyclicClasses.lean/16-mk_eq_neg_cyclicClass_ofZModCocycle.md#frag-8a5345f5) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`New.QZChar.exists_ker_eq_of_isCyclic`](../../../ClassField/GaloisCohomology/ShapiroCorestriction.lean/04-New.QZChar.exists_ker_eq_of_isCyclic.md#frag-a4882555) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`mem_sup_of_kummerChar_artinMap_eq_one`](../../../ClassField/Global/ExistenceTheorem.lean/25-mem_sup_of_kummerChar_artinMap_eq_one.md#frag-f7975d0e) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`exists_kummer_chars`](../../../ClassField/Global/ExistenceTheorem.lean/26-exists_kummer_chars.md#frag-f2b9f1a5) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`IsLargeLevel.SplitPlaces.sum_ord_smul_kummer_frob_eq_zero`](../../../ClassField/GreenbergWiles/SplitPrimeReciprocity.lean/25-IsLargeLevel.SplitPlaces.sum_ord_smul_kummer_frob_eq_zero.md#frag-35d7bf1c) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_zero`](../../../ClassField/GreenbergWiles/SplitPrimeReciprocity.lean/26-IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_z.md#frag-4fe32d2a) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
-- [`mk_eq_neg_cyclicClass_ofZModCocycle`](../../../ClassField/GaloisCohomology/KummerCyclicClasses.lean/16-mk_eq_neg_cyclicClass_ofZModCocycle.md#frag-8a5345f5) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
-- [`mem_sup_of_kummerChar_artinMap_eq_one`](../../../ClassField/Global/ExistenceTheorem.lean/25-mem_sup_of_kummerChar_artinMap_eq_one.md#frag-947b035b) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`New.QZChar.exists_ker_eq_of_isCyclic`](../../../ClassField/GaloisCohomology/ShapiroCorestriction.lean/04-New.QZChar.exists_ker_eq_of_isCyclic.md#frag-a4882555) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
-- [`eq_zero_of_evalCup_eq_zero_of_trivialOn`](../../../ClassField/LocalDuality/DualityInequality.lean/05-eq_zero_of_evalCup_eq_zero_of_trivialOn.md#frag-a516dbb0) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_sum_symbol_mul_eq_zero`](../../../ClassField/GreenbergWiles/SplitPrimeReciprocity.lean/28-IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_s.md#frag-bde9d5fc) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`valuation_smul_div_sub_lt_one`](../../../ClassField/Local/ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-f1528acf) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`exists_kummer_chars`](../../../ClassField/Global/ExistenceTheorem.lean/26-exists_kummer_chars.md#frag-f2b9f1a5) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`eq_zero_of_evalCup_eq_zero_of_trivialOn`](../../../ClassField/LocalDuality/DualityInequality.lean/05-eq_zero_of_evalCup_eq_zero_of_trivialOn.md#frag-a516dbb0) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 <!-- /frag:links -->
 
 <a id="frag-ab2acadf"></a>

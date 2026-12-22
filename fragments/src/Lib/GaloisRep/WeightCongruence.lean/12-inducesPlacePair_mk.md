@@ -44,8 +44,8 @@ content_hash: 52972cd8edaf
 - [`placeOfEmb_comp_star`](../../ClassField/Places/ValuationSubrings.lean/34-placeOfEmb_comp_star.md#frag-d461bd03) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
-- [`New.GaloisRep.exists_rep_of_free_weight`](../Main/SplitCase.lean/15-New.GaloisRep.exists_rep_of_free_weight.md#frag-d8be28fe) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 - [`New.GaloisRep.exists_place_apart`](../Main/SplitCase.lean/03-New.GaloisRep.exists_place_apart.md#frag-f7495539) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.exists_rep_of_free_weight`](../Main/SplitCase.lean/15-New.GaloisRep.exists_rep_of_free_weight.md#frag-d8be28fe) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 <!-- /frag:links -->
 
 <a id="frag-d73ea9a3"></a>

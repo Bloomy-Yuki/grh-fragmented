@@ -42,8 +42,8 @@ content_hash: cee6bdd55bf1
 - [`measure_ball_le_covering`](../../Haar/TotalMass.lean/18-measure_ball_le_covering.md#frag-3e8f353c) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
 
 **Used by:**
-- [`one_le_pow_mul_kTypeNormSq`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/02-one_le_pow_mul_kTypeNormSq.md#frag-0d774fe7) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
 - [`integral_formalDegree_mul_two_div_norm_pow_le`](43-integral_formalDegree_mul_two_div_norm_pow_le.md#frag-f048e098)
+- [`one_le_pow_mul_kTypeNormSq`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/02-one_le_pow_mul_kTypeNormSq.md#frag-0d774fe7) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
 <!-- /frag:links -->
 
 <a id="frag-2717d661"></a>

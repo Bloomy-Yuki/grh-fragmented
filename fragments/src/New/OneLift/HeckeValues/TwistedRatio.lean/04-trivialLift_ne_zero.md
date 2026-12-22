@@ -45,8 +45,8 @@ content_hash: 4a6497f3a29a
 - [`L_inv_mul`, `L_mul_ne_zero`, `vacuumScale_pow_mul_pow_rowLengthSum_ne_zero`](03-cast_chosenGroupOrder_mul_denomBound_sq_ne_zero-and-5-more.md#frag-e943effd)
 
 **Used by:**
-- [`heightLe_inv_ratio`](../TwistedValueHeights.lean/20-heightLe_inv_ratio.md#frag-3705544e) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`algPart_pos`](05-algPart_pos.md#frag-cecc6fe6)
+- [`heightLe_inv_ratio`](../TwistedValueHeights.lean/20-heightLe_inv_ratio.md#frag-3705544e) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-06ddc72c"></a>

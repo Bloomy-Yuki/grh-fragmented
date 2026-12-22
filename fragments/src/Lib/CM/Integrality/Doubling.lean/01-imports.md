@@ -37,15 +37,15 @@ content_hash: e2c2e3ff79f5
 
 **Depends on:**
 - [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/CM/Sigma/ThetaSections.lean`](../../Sigma/ThetaSections.lean/README.md)
+- [`src/Lib/General/Algebra/IntegralPowerSeries.lean`](../../../General/Algebra/IntegralPowerSeries.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-b05a59d7"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fec6f459ba8e noted=fec6f459ba8e -->
@@ -57,10 +57,7 @@ import Lib.General.Algebra.IntegralPowerSeries
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-30e5b373"></a>

@@ -45,7 +45,7 @@ content_hash: fa16029b3e56
 ## 1 · `_root_.MeasureTheory.MeasurePreserving.integral_integral_comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eb4aa7711449 noted=eb4aa7711449 -->

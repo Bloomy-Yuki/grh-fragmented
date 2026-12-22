@@ -47,7 +47,7 @@ content_hash: b5be3394310d
 ## 1 · `charpoly_eq_of_powMinor_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4432a8ac6717 noted=4432a8ac6717 -->

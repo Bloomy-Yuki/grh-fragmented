@@ -41,15 +41,15 @@ content_hash: 2c5706529892
 - [`defectWeight`](../TwistingData.lean/05-P-and-9-more.md#frag-ebf857df) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
-- [`FrobeniusCycle.mem_gaussFiltration_sub_defect_div_three`](47-FrobeniusCycle.mem_gaussFiltration_sub_defect_div_three.md#frag-bf788719)
 - [`pow_add_dvd_of_le_defect`](../Edges.lean/38-pow_add_dvd_of_le_defect.md#frag-cbd65938) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`FrobeniusCycle.mem_gaussFiltration_sub_defect_div_three`](47-FrobeniusCycle.mem_gaussFiltration_sub_defect_div_three.md#frag-bf788719)
 <!-- /frag:links -->
 
 <a id="frag-b8db32fa"></a>
 ## 1 · `FrobeniusCycle.weight_sub_defectWeight_div_three` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1b96a8e8df02 noted=1b96a8e8df02 -->

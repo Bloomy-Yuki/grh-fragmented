@@ -31,7 +31,7 @@
 | 19 | [`IsStationary.phase_eq`](19-IsStationary.phase_eq.md) | lemma | 491–510 | — | — | ⬜ | *not described yet* |
 | 20 | [`IsStationary.trace_eq_and_phase_eq`](20-IsStationary.trace_eq_and_phase_eq.md) | theorem | 513–529 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [WittTheorem.lean](../../../../Lib/Adelic/Witt/WittTheorem.lean/README.md) · [SteepParameters.lean](../SteepParameters.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Witt/WittTheorem.lean`](../../../../Lib/Adelic/Witt/WittTheorem.lean/README.md) · [`src/New/Appendix/DiscreteSeries/SteepParameters.lean`](../SteepParameters.lean/README.md)
 
-**Used by files:** [StationaryPosition.lean](../StationaryPosition.lean/README.md)
+**Used by files:** [`src/New/Appendix/DiscreteSeries/StationaryPosition.lean`](../StationaryPosition.lean/README.md)
 <!-- /frag:index -->

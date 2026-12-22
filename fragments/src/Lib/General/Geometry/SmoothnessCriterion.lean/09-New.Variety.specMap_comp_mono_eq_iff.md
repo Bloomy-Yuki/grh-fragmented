@@ -46,7 +46,7 @@ content_hash: 49b8afefb0f0
 ## 1 · `New.Variety.specMap_comp_mono_eq_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=66536768abe2 noted=66536768abe2 -->

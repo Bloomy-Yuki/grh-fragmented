@@ -42,16 +42,16 @@ $$\Phi_v(x)=x\qquad(x\in K).$$
 - [`K`](13-K-and-1-more.md#frag-ae0a4037)
 
 **Used by:**
-- [`norm_iota_vacuumRoot`](../../../Derivatives/Vacuum/TightFrames.lean/13-norm_iota_vacuumRoot.md#frag-0a707542) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`phi_betaKInE`](../../../Derivatives/Vacuum/ShortVectors.lean/10-phi_betaKInE.md#frag-1b450cfc) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`prod_phi_eq_norm`](34-prod_phi_eq_norm.md#frag-2c8b31e2)
-- [`isIntegralAbove_resolutionVectors`](../../../Derivatives/Sharpness/Cases.lean/09-isIntegralAbove_resolutionVectors.md#frag-4e2002ec) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`coe_trace_eq_sum`](../../../Derivatives/Vacuum/TightFrames.lean/09-coe_trace_eq_sum-and-1-more.md#frag-65c0b48f) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`phi_resolutionVectors`](../../../Derivatives/Sharpness/Cases.lean/05-piMBar_mul_conj-and-3-more.md#frag-a4a5216e) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`norm_pow_sub_conj_partner_le`](../../../Derivatives/FormalGroup/ThetaProducts.lean/07-norm_pow_sub_conj_partner_le.md#frag-c30514cc) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`exists_mem_inducedPlace_one_le_norm`](../../../UpperBound/Divisibility/ValuationAtLevel.lean/03-exists_mem_inducedPlace_one_le_norm.md#frag-c5bf8255) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`exists_isResolutionProduct_of_isTightFrame`](../../../Derivatives/Vacuum/TightFrames.lean/39-exists_isResolutionProduct_of_isTightFrame.md#frag-dc04d8f7) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`phi_resolutionVectors`](../../../Derivatives/Sharpness/Cases.lean/05-piMBar_mul_conj-and-3-more.md#frag-a4a5216e) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`isIntegralAbove_resolutionVectors`](../../../Derivatives/Sharpness/Cases.lean/09-isIntegralAbove_resolutionVectors.md#frag-4e2002ec) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`phi_betaKInE`](../../../Derivatives/Vacuum/ShortVectors.lean/10-phi_betaKInE.md#frag-1b450cfc) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`coe_trace_eq_sum`](../../../Derivatives/Vacuum/TightFrames.lean/09-coe_trace_eq_sum-and-1-more.md#frag-65c0b48f) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`norm_iota_vacuumRoot`](../../../Derivatives/Vacuum/TightFrames.lean/13-norm_iota_vacuumRoot.md#frag-0a707542) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`eq_of_phi_eq_of_isPrimitiveRoot`](../../../Derivatives/Vacuum/TightFrames.lean/17-finiteImage_coe_mem-and-1-more.md#frag-e86c7d51) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`exists_isResolutionProduct_of_isTightFrame`](../../../Derivatives/Vacuum/TightFrames.lean/39-exists_isResolutionProduct_of_isTightFrame.md#frag-dc04d8f7) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`prod_phi_eq_norm`](34-prod_phi_eq_norm.md#frag-2c8b31e2)
+- [`exists_mem_inducedPlace_one_le_norm`](../../../UpperBound/Divisibility/ValuationAtLevel.lean/03-exists_mem_inducedPlace_one_le_norm.md#frag-c5bf8255) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-fc3d6126"></a>

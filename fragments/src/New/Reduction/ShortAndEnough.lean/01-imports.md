@@ -38,8 +38,11 @@ Sets up the upper bound of the argument. A map $\mathfrak{p}$ goes from the spac
 **Depends on:**
 - [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/Reduction/IntegralTargetForms.lean`](../IntegralTargetForms.lean/README.md)
+- [`src/New/Spanning/SecondMoment/SpanningTheorem.lean`](../../Spanning/SecondMoment/SpanningTheorem.lean/README.md)
+- [`src/New/UpperBound/Divisibility/LocalDivisibility.lean`](../../UpperBound/Divisibility/LocalDivisibility.lean/README.md)
+- [`src/New/UpperBound/Seesaw/SeesawIdentity.lean`](../../UpperBound/Seesaw/SeesawIdentity.lean/README.md)
+- [`src/New/UpperBound/Size/ArchimedeanSize.lean`](../../UpperBound/Size/ArchimedeanSize.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-3c86e1e2"></a>

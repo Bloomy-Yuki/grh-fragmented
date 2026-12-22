@@ -38,15 +38,16 @@ content_hash: 498f95ce8a91
 **Depends on:**
 - [`ThePrime`, `PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/GLn/SchurModule/SchurNorm.lean`](../../../GLn/SchurModule/SchurNorm.lean/README.md)
+- [`src/Lib/PadicHodge/Characters.lean`](../../../PadicHodge/Characters.lean/README.md)
+- [`src/Lib/Weil/DualPair/FiniteAction.lean`](../../../Weil/DualPair/FiniteAction.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-85e2db0d"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d77644514439 noted=d77644514439 -->
@@ -59,10 +60,7 @@ import Lib.Weil.DualPair.FiniteAction
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-ab37ee8e"></a>

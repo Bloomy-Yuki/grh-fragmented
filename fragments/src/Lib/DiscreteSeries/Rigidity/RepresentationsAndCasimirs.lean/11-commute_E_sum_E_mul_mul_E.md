@@ -40,8 +40,8 @@ content_hash: 1fc3309cbf00
 - [`map_single_mul_single`](10-map_single_mul_single-and-3-more.md#frag-e51eab82)
 
 **Used by:**
-- [`commute_E_casimirK`](12-commute_E_casimirK.md#frag-c5c5a206)
 - [`IsKInvariantForm.mul_E`](../HighestVectorsAndFiltration.lean/10-IsKInvariantForm.mul_E.md#frag-f0c2fbd6) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`commute_E_casimirK`](12-commute_E_casimirK.md#frag-c5c5a206)
 <!-- /frag:links -->
 
 <a id="frag-0c1c5bbf"></a>

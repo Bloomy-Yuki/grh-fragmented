@@ -52,7 +52,7 @@ content_hash: c0a97be85a70
 ## 1 · `evalGL_moebius_add_one_sub_constOne_pow_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=34eb482a8f3d noted=34eb482a8f3d -->

@@ -45,7 +45,7 @@ content_hash: 582989a519f8
 ## 1 · `New.eq_of_forall_mulChar_residue_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=177ac92062fa noted=177ac92062fa -->

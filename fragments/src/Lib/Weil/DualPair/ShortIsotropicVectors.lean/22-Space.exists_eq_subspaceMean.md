@@ -57,7 +57,7 @@ content_hash: b1525d448a34
 ## 1 · `Space.exists_eq_subspaceMean` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dcad0565dbb3 noted=dcad0565dbb3 -->

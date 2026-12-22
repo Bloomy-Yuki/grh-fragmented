@@ -38,21 +38,21 @@ content_hash: f427fdff04fe
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`New.GaloisRep.exists_attached_of_isApproximatingMonoid`](../../Main/SplitCase.lean/05-New.GaloisRep.exists_attached_of_isApproximatingMonoid.md#frag-d942af78) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid`](../../Main/SplitCase.lean/10-New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid.md#frag-ae377ca1) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.exists_attached_of_coeff_mem`](../../Main/SplitCase.lean/16-New.GaloisRep.exists_attached_of_coeff_mem.md#frag-8c4c30a8) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 - [`IsApproximatingMonoid.isClosed_carrier`](13-IsApproximatingMonoid.isClosed_carrier.md#frag-0283aae4)
-- [`IsApproximatingMonoid.tendstoUniformly_eval`](16-IsApproximatingMonoid.tendstoUniformly_eval.md#frag-18681324)
 - [`IsApproximatingMonoid.tendstoUniformly`](14-IsApproximatingMonoid.tendstoUniformly.md#frag-2248d4f3)
 - [`exists_isApproximatingMonoid_of_mem_uniformClosure`](15-exists_isApproximatingMonoid_of_mem_uniformClosure.md#frag-273dc820)
+- [`IsApproximatingMonoid.tendstoUniformly_eval`](16-IsApproximatingMonoid.tendstoUniformly_eval.md#frag-18681324)
 - [`GaloisRep.exists_continuous_isTraceNondeg_of_tendsto_trace`](28-GaloisRep.exists_continuous_isTraceNondeg_of_tendsto_trace.md#frag-5fe75fa7)
-- [`New.GaloisRep.exists_attached_of_coeff_mem`](../../Main/SplitCase.lean/16-New.GaloisRep.exists_attached_of_coeff_mem.md#frag-8c4c30a8) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid`](../../Main/SplitCase.lean/10-New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid.md#frag-ae377ca1) · `src/Lib/GaloisRep/Main/SplitCase.lean`
-- [`New.GaloisRep.exists_attached_of_isApproximatingMonoid`](../../Main/SplitCase.lean/05-New.GaloisRep.exists_attached_of_isApproximatingMonoid.md#frag-d942af78) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 <!-- /frag:links -->
 
 <a id="frag-93c3b378"></a>
 ## 1 · `IsApproximatingMonoid` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1cdcb9f2980b noted=1cdcb9f2980b -->

@@ -53,7 +53,7 @@
 | 41 | [`isLaplaceHarmonic_of_isKHighest`](41-isLaplaceHarmonic_of_isKHighest.md) | theorem | 714–753 | — | — | ⬜ | *not described yet* |
 | 42 | [`mapsTo_perpInDegree`](42-mapsTo_perpInDegree.md) | theorem | 756–786 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [RepresentationsAndCasimirs.lean](../../Rigidity/RepresentationsAndCasimirs.lean/README.md) · [Basic.lean](../../../GLn/SchurModule/Basic.lean/README.md) · [MultivariatePolynomials.lean](../../../General/Algebra/MultivariatePolynomials.lean/README.md) · [Basic.lean](../../../Weil/Fock/Basic.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`](../../Rigidity/RepresentationsAndCasimirs.lean/README.md) · [`src/Lib/GLn/SchurModule/Basic.lean`](../../../GLn/SchurModule/Basic.lean/README.md) · [`src/Lib/General/Algebra/MultivariatePolynomials.lean`](../../../General/Algebra/MultivariatePolynomials.lean/README.md) · [`src/Lib/Weil/Fock/Basic.lean`](../../../Weil/Fock/Basic.lean/README.md)
 
-**Used by files:** [BlockRule.lean](../BlockRule.lean/README.md) · [CasimirComparison.lean](../CasimirComparison.lean/README.md) · [FockJointHarmonics.lean](../FockJointHarmonics.lean/README.md) · [PolynomialVectors.lean](../../../Weil/Fock/PolynomialVectors.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Theta/BlockRule.lean`](../BlockRule.lean/README.md) · [`src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`](../CasimirComparison.lean/README.md) · [`src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`](../FockJointHarmonics.lean/README.md) · [`src/Lib/Weil/Fock/PolynomialVectors.lean`](../../../Weil/Fock/PolynomialVectors.lean/README.md)
 <!-- /frag:index -->

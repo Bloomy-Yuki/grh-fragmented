@@ -52,8 +52,8 @@ content_hash: aa3399750e65
 - [`mul_weightedSum`](../OnePrime.lean/36-mul_weightedSum.md#frag-11eb9a65) · `src/New/Congruences/FirstOrder/OnePrime.lean`
 
 **Used by:**
-- [`lineRep_mul_eq_self`](32-lineRep_mul_eq_self.md#frag-ad75036e)
 - [`exists_aevalHecke_weightedSum`](30-exists_aevalHecke_weightedSum.md#frag-b23ccbb8)
+- [`lineRep_mul_eq_self`](32-lineRep_mul_eq_self.md#frag-ad75036e)
 - [`heckeAction_mul_norm_mul_eq_zero`](33-heckeAction_mul_norm_mul_eq_zero.md#frag-da9d9237)
 <!-- /frag:links -->
 
@@ -61,7 +61,7 @@ content_hash: aa3399750e65
 ## 1 · `weightedSum_indLine_mem_levelSpace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db485046675d noted=db485046675d -->

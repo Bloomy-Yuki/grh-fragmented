@@ -50,19 +50,19 @@ content_hash: 99feb30dbc89
 
 **Used by:**
 - [`smul_sub_mem_withOrders_of_stdOrders_one`](../CupProductBound.lean/31-smul_sub_mem_withOrders_of_stdOrders_one.md#frag-1587d088) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`JumpLattice.letterProj_mem_constantsModE`](../LongGap.lean/08-JumpLattice.letterProj_mem_constantsModE.md#frag-3e99f371) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`smul_sub_mem_withOrders`](34-smul_sub_mem_withOrders.md#frag-4f44d5d4)
+- [`exists_valueAt_sub_mem_hodgeFil`](55-improvedOrders_le-and-4-more.md#frag-f50bc783)
+- [`valueAt_smul_sub_mem_hodgeFil_of_sub_const_mem`](56-valueAt_smul_sub_mem_hodgeFil_of_sub_const_mem.md#frag-c19d3809)
 - [`exists_valueAt_depthStepOperator_sub_smul_mem`](63-exists_valueAt_depthStepOperator_sub_smul_mem.md#frag-693c16f8)
 - [`exists_valueAt_sub_mem_hodgeFil_succ`](64-exists_valueAt_sub_mem_hodgeFil_succ.md#frag-b2456be3)
-- [`valueAt_smul_sub_mem_hodgeFil_of_sub_const_mem`](56-valueAt_smul_sub_mem_hodgeFil_of_sub_const_mem.md#frag-c19d3809)
-- [`exists_valueAt_sub_mem_hodgeFil`](55-improvedOrders_le-and-4-more.md#frag-f50bc783)
+- [`JumpLattice.letterProj_mem_constantsModE`](../LongGap.lean/08-JumpLattice.letterProj_mem_constantsModE.md#frag-3e99f371) · `src/New/Congruences/Lifting/LongGap.lean`
 <!-- /frag:links -->
 
 <a id="frag-c67b9658"></a>
 ## 1 · `valueAt_smul_sub` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=155bf91655f4 noted=155bf91655f4 -->

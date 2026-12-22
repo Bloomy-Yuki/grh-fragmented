@@ -47,7 +47,7 @@ content_hash: acfa7a9c52fb
 ## 1 · `hyperplaneSum_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=64ae4f62efed noted=64ae4f62efed -->

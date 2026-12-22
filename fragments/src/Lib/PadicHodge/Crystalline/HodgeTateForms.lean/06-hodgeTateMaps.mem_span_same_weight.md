@@ -46,10 +46,10 @@ content_hash: 071dbfebf122
 - [`New.Period.tate_eq_zero_of_cyclotomicGp_twist`](../../TateSen.lean/06-New.Period.tate_eq_zero_of_cyclotomicGp_twist.md#frag-22ad30b0) · `src/Lib/PadicHodge/TateSen.lean`
 
 **Used by:**
-- [`IsPotentiallyCrystalline.sum_jump_eq_jump_overZp`](../HodgeTateJumps.lean/30-IsPotentiallyCrystalline.sum_jump_eq_jump_overZp.md#frag-006bc566) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
-- [`exists_jump_bound`](../HodgeTateJumps.lean/19-exists_jump_bound.md#frag-28b8f812) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`hasJumps_of_basis`](08-hasJumps_of_basis.md#frag-54f017fd)
+- [`exists_jump_bound`](../HodgeTateJumps.lean/19-exists_jump_bound.md#frag-28b8f812) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`exists_jump_of_linearIndependent`](../HodgeTateJumps.lean/25-exists_jump_of_linearIndependent.md#frag-9e0784ef) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`IsPotentiallyCrystalline.sum_jump_eq_jump_overZp`](../HodgeTateJumps.lean/30-IsPotentiallyCrystalline.sum_jump_eq_jump_overZp.md#frag-006bc566) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame`](../../Limit/TraceLimit.lean/04-New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame.md#frag-d7fc7db0) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 <!-- /frag:links -->
 

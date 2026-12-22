@@ -47,12 +47,12 @@ content_hash: 117a764c59b0
 - [`theta_omega_rho_vacElem_eq_prod_lineTheta`](06-theta_omega_rho_vacElem_eq_prod_lineTheta.md#frag-2c287c14)
 
 **Used by:**
-- [`intVacuum_finVec_eq_prod`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/19-vacuumScale_ne_zero-and-3-more.md#frag-207768f8) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`exists_theta_homSlice_eq_mul_frameChar`](../../Periods/DescentVanishing.lean/33-exists_theta_homSlice_eq_mul_frameChar.md#frag-514f4a17) · `src/Lib/Weil/Periods/DescentVanishing.lean`
-- [`New.SiegelWeil.exists_mixedValue_eq_gaussian_mul`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/13-New.SiegelWeil.exists_mixedValue_eq_gaussian_mul.md#frag-72814e36) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`norm_zeroTerm_vacElem_pos`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/26-norm_zeroTerm_vacElem_pos.md#frag-760df7b8) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`modKernel_reindex`](../../DualPair/KernelLaws.lean/25-modKernel_reindex.md#frag-7b950482) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`New.SiegelWeil.exists_mixedValue_eq_gaussian_mul`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/13-New.SiegelWeil.exists_mixedValue_eq_gaussian_mul.md#frag-72814e36) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`theta_vacElem_of_isEmpty`](../../../SiegelWeil/Tower/FunctionalEquation.lean/13-theta_vacElem_of_isEmpty.md#frag-a31cd9d4) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
+- [`modKernel_reindex`](../../DualPair/KernelLaws.lean/25-modKernel_reindex.md#frag-7b950482) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`exists_theta_homSlice_eq_mul_frameChar`](../../Periods/DescentVanishing.lean/33-exists_theta_homSlice_eq_mul_frameChar.md#frag-514f4a17) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`intVacuum_finVec_eq_prod`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/19-vacuumScale_ne_zero-and-3-more.md#frag-207768f8) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`modKernel_one_of_isEmpty`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/28-modKernel_one_of_isEmpty.md#frag-df26c118) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 <!-- /frag:links -->
 
@@ -60,7 +60,7 @@ content_hash: 117a764c59b0
 ## 1 · `vacElem_apply_eq_prod_lineTheta` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4bcbeca85b27 noted=4bcbeca85b27 -->

@@ -15,7 +15,7 @@
 | 3 | [`New.Exchange.exists_torus_mul_rational_fixes`](03-New.Exchange.exists_torus_mul_rational_fixes.md) | lemma | 116–149 | — | — | ⬜ | *not described yet* |
 | 4 | [`New.Exchange.IsAutFunction.apply_eq_apply_one`](04-New.Exchange.IsAutFunction.apply_eq_apply_one.md) | lemma | 152–237 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LagrangianZeroTerms.lean](../LagrangianZeroTerms.lean/README.md) · [UnimodularCoefficients.lean](../../SingularForms/UnimodularCoefficients.lean/README.md)
+**Uses files:** [`src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`](../LagrangianZeroTerms.lean/README.md) · [`src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`](../../SingularForms/UnimodularCoefficients.lean/README.md)
 
-**Used by files:** [LargeTriple.lean](../../../../New/Determinant/Exchange/LargeTriple.lean/README.md)
+**Used by files:** [`src/New/Determinant/Exchange/LargeTriple.lean`](../../../../New/Determinant/Exchange/LargeTriple.lean/README.md)
 <!-- /frag:index -->

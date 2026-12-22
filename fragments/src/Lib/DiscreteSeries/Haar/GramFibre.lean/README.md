@@ -27,7 +27,7 @@
 | 15 | [`subtypeInsertEquiv`](15-subtypeInsertEquiv.md) | def | 363–370 | — | — | ⬜ | *not described yet* |
 | 16 | [`LeGramFibre.insert`](16-LeGramFibre.insert.md) | theorem | 373–405 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TotalMass.lean](../TotalMass.lean/README.md) · [FibreMeasure.lean](../../../General/Measure/FibreMeasure.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Haar/TotalMass.lean`](../TotalMass.lean/README.md) · [`src/Lib/General/Measure/FibreMeasure.lean`](../../../General/Measure/FibreMeasure.lean/README.md)
 
-**Used by files:** [FrameFibre.lean](../../Bessel/FrameFibre.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`](../../Bessel/FrameFibre.lean/README.md)
 <!-- /frag:index -->

@@ -50,7 +50,7 @@ content_hash: 566fe1294250
 ## 1 · `injOn_cayleyChart_mul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c2bd55e11bb7 noted=c2bd55e11bb7 -->

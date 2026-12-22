@@ -48,7 +48,7 @@ content_hash: 32f5f8e63d32
 ## 1 · `upsilon_toAdele` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=286ca98e0bd1 noted=286ca98e0bd1 -->

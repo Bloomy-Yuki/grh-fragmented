@@ -49,7 +49,7 @@ content_hash: 1ea087f39308
 ## 1 · `relIndex_sourceLevel` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cd7dd59223c3 noted=cd7dd59223c3 -->

@@ -42,15 +42,15 @@ content_hash: df97a9eaa871
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`exists_blockDiagonal_lattice`](18-exists_blockDiagonal_lattice.md#frag-3f3dddd2)
 - [`blockDiagonal'_summandRep`](17-blockDiagonal-_summandRep.md#frag-a8f884d0)
+- [`exists_blockDiagonal_lattice`](18-exists_blockDiagonal_lattice.md#frag-3f3dddd2)
 <!-- /frag:links -->
 
 <a id="frag-ed902d90"></a>
 ## 1 · `summandRep_some_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9d5cfaef2ebb noted=9d5cfaef2ebb -->

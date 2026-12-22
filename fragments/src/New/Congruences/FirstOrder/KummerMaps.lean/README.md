@@ -56,7 +56,7 @@
 | 44 | [`card_reductions_le`](44-card_reductions_le.md) | lemma | 858–895 | — | — | ⬜ | *not described yet* |
 | 45 | [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md) | theorem | 898–949 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [RelationsModL.lean](../../../../Lib/ClassField/GreenbergWiles/RelationsModL.lean/README.md) · [Defs.lean](../../../../Lib/GaloisRep/Main/Defs.lean/README.md) · [EvenClasses.lean](../EvenClasses.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`](../../../../Lib/ClassField/GreenbergWiles/RelationsModL.lean/README.md) · [`src/Lib/GaloisRep/Main/Defs.lean`](../../../../Lib/GaloisRep/Main/Defs.lean/README.md) · [`src/New/Congruences/FirstOrder/EvenClasses.lean`](../EvenClasses.lean/README.md)
 
-**Used by files:** [TrianglePrimes.lean](../TrianglePrimes.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/TrianglePrimes.lean`](../TrianglePrimes.lean/README.md)
 <!-- /frag:index -->

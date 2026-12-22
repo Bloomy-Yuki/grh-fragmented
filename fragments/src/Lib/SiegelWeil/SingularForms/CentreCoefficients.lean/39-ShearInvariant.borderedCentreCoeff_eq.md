@@ -54,7 +54,7 @@ content_hash: cd0a20680afe
 ## 1 · `ShearInvariant.borderedCentreCoeff_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=06a099ba7c72 noted=06a099ba7c72 -->

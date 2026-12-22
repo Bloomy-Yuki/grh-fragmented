@@ -41,15 +41,15 @@ content_hash: 6a009f0af393
 - [`New.exists_mulVec_eq_of_annihilator`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/41-New.exists_mulVec_eq_of_annihilator.md#frag-722e617f) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`pairOccursInColumnsAt_succ_of_agree`](51-pairOccursInColumnsAt_succ_of_agree.md#frag-361df716)
 - [`pairOccursAt_succ`](40-pairOccursAt_succ.md#frag-8e52752f)
+- [`pairOccursInColumnsAt_succ_of_agree`](51-pairOccursInColumnsAt_succ_of_agree.md#frag-361df716)
 <!-- /frag:links -->
 
 <a id="frag-2f4392f6"></a>
 ## 1 · `pairOccursInColumnsAt_of_forall_mul_vecMul_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3177085ed082 noted=3177085ed082 -->

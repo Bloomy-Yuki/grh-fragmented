@@ -39,21 +39,21 @@ content_hash: ba1926bedc63
 - [`Pic`](41-Pic.md#frag-1d6203b7)
 
 **Used by:**
-- [`Variety.locallyQuasiFinite_of_pull_picClass`](../../../Shimura/AbelianScheme/Pairings.lean/02-Variety.locallyQuasiFinite_of_pull_picClass.md#frag-0fd86376) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
-- [`pairing_smul_eq_of_comp_eq_smul`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/19-pairing_smul_eq_of_comp_eq_smul.md#frag-15ae65f8) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`IsTwistedReduction.pull_picClass_eq_nsmul`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/25-IsTwistedReduction.pull_picClass_eq_nsmul.md#frag-21dfb5fd) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`pull_comp`, `pull_id`, `pull_picClass`](49-pull_picClass-and-2-more.md#frag-3487761b)
-- [`pairing_comp`](../../../Shimura/AbelianScheme/Pairings.lean/07-pairing_comm-and-1-more.md#frag-3afa07bd) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
-- [`New.Variety.pairing_eq_of_fpqc_cover`](../../../Shimura/AbelianScheme/Pairings.lean/16-New.Variety.pairing_eq_of_fpqc_cover.md#frag-5606a6bf) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
-- [`eq_of_comp_eq_of_pull_picClass_eq`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/21-eq_of_comp_eq_of_pull_picClass_eq.md#frag-7528cf0b) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`exists_isTwistedReduction_isIsogeny`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/28-exists_isTwistedReduction_isIsogeny.md#frag-7f307cf9) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`exists_factor_of_conj_pow_smul_factors`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/20-exists_factor_of_conj_pow_smul_factors.md#frag-8b7d52f4) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`pull_picClass`, `pull_comp`, `pull_id`](49-pull_picClass-and-2-more.md#frag-d1b9ba9d)
 - [`atPoint`](../../../Shimura/AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
+- [`Variety.locallyQuasiFinite_of_pull_picClass`](../../../Shimura/AbelianScheme/Pairings.lean/02-Variety.locallyQuasiFinite_of_pull_picClass.md#frag-0fd86376) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`pairing_comp`](../../../Shimura/AbelianScheme/Pairings.lean/07-pairing_comm-and-1-more.md#frag-3afa07bd) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`pull_nsmul_eq_sq_smul`](../../../Shimura/AbelianScheme/Pairings.lean/11-pull_nsmul_eq_sq_smul.md#frag-f3f7f19e) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 - [`New.Variety.eq_pull_zero_section`](../../../Shimura/AbelianScheme/Pairings.lean/15-New.Variety.eq_pull_zero_section.md#frag-babf44c4) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`New.Variety.pairing_eq_of_fpqc_cover`](../../../Shimura/AbelianScheme/Pairings.lean/16-New.Variety.pairing_eq_of_fpqc_cover.md#frag-5606a6bf) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`pairing_smul_eq_of_comp_eq_smul`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/19-pairing_smul_eq_of_comp_eq_smul.md#frag-15ae65f8) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`exists_factor_of_conj_pow_smul_factors`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/20-exists_factor_of_conj_pow_smul_factors.md#frag-8b7d52f4) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`eq_of_comp_eq_of_pull_picClass_eq`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/21-eq_of_comp_eq_of_pull_picClass_eq.md#frag-7528cf0b) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`IsTwistedReduction.pull_picClass_eq_nsmul`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/25-IsTwistedReduction.pull_picClass_eq_nsmul.md#frag-21dfb5fd) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`IsTwistedReduction.comp_nsmul_id_eq_zero`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/27-IsTwistedReduction.comp_nsmul_id_eq_zero.md#frag-c2fc4e42) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`exists_isTwistedReduction_isIsogeny`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/28-exists_isTwistedReduction_isIsogeny.md#frag-7f307cf9) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`IsTwistedReduction.eq_of_conj_pow_smul_factors`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/30-IsTwistedReduction.eq_of_conj_pow_smul_factors.md#frag-ca8185b0) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`exists_comp_eq_and_eq_of_sectionCount_eq`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/34-exists_comp_eq_and_eq_of_sectionCount_eq.md#frag-e77fe6e7) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`pull_nsmul_eq_sq_smul`](../../../Shimura/AbelianScheme/Pairings.lean/11-pull_nsmul_eq_sq_smul.md#frag-f3f7f19e) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 - [`Variety.hasClassLaws_picClass`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/21-Variety.hasClassLaws_picClass.md#frag-fdd7598a) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 <!-- /frag:links -->
 
@@ -61,7 +61,7 @@ content_hash: ba1926bedc63
 ## 1 · `pull` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0e1a66f37136 noted=0e1a66f37136 -->

@@ -52,7 +52,7 @@ content_hash: 549fed2700a8
 ## 1 · `exists_framePoint_eq_of_posProj_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b7aacfa49f0c noted=b7aacfa49f0c -->

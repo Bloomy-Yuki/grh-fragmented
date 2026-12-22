@@ -42,16 +42,16 @@ content_hash: c536debd4e9a
 
 **Used by:**
 - [`of_isPullback`](../../Etale/ProperFunctors.lean/21-of_isPullback.md#frag-57f0acf0) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`New.Variety.IsProperOver.isCohomDense_of_coincidences`](../../Etale/ProperFunctors.lean/27-New.Variety.IsProperOver.isCohomDense_of_coincidences.md#frag-8a7ecc1f) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`hasCohomDenseImage_of_surjective`](../../Etale/ProperFunctors.lean/24-hasCohomDenseImage_of_surjective.md#frag-8f5d9ae5) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`isCohomContinuous`](../../Etale/ProperFunctors.lean/26-isCohomContinuous.md#frag-a7f878f7) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`New.Variety.IsProperOver.isCohomDense_of_coincidences`](../../Etale/ProperFunctors.lean/27-New.Variety.IsProperOver.isCohomDense_of_coincidences.md#frag-8a7ecc1f) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 <!-- /frag:links -->
 
 <a id="frag-bc0b9e0b"></a>
 ## 1 · `IsProperOver.injective_map_valuationSubring` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f72e2bd182fc noted=f72e2bd182fc -->

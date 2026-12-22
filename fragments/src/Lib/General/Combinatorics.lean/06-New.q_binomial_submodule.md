@@ -42,11 +42,11 @@ content_hash: b49df8154863
 
 **Used by:**
 - [`New.Variety.cancels_moebius_of_factorsThrough_sup`](../../Shimura/IntegralModel/TowerExistence.lean/02-New.Variety.cancels_moebius_of_factorsThrough_sup.md#frag-04f0893b) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`sum_heckePolyCoeff_mul_ite_integral_eq`](../../Weil/Unramified/HeckeTransfer.lean/10-sum_heckePolyCoeff_mul_ite_integral_eq.md#frag-1e8830af) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`detPeriod_insert`](../../../New/OneLift/HeckeValues/PeriodAtOne.lean/10-detPeriod_insert.md#frag-35fdc629) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 - [`New.SiegelWeil.sum_norm_transferWeight_lt`](../../SiegelWeil/Formula/LagrangianZeroTerms.lean/34-New.SiegelWeil.sum_norm_transferWeight_lt.md#frag-8ef53946) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
-- [`eq_zero_of_heckePolyOp_eq_zero`](../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/02-eq_zero_of_heckePolyOp_eq_zero.md#frag-a30061a1) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`sum_heckePolyCoeff_mul_ite_integral_eq`](../../Weil/Unramified/HeckeTransfer.lean/10-sum_heckePolyCoeff_mul_ite_integral_eq.md#frag-1e8830af) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`SiegelWeil.hasHeckePolynomial_of_apply_eq_smul_det`](../../Weil/Unramified/HeckeTransfer.lean/26-SiegelWeil.hasHeckePolynomial_of_apply_eq_smul_det.md#frag-cc097974) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`eq_zero_of_heckePolyOp_eq_zero`](../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/02-eq_zero_of_heckePolyOp_eq_zero.md#frag-a30061a1) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`detPeriod_insert`](../../../New/OneLift/HeckeValues/PeriodAtOne.lean/10-detPeriod_insert.md#frag-35fdc629) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 <!-- /frag:links -->
 
 <a id="frag-1c295373"></a>

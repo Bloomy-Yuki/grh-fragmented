@@ -40,16 +40,16 @@ content_hash: 37e7e0a366f2
 - [`galOfPlace`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-80f7bc01) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`finiteImage_galOfPlace_mem`](../../Vacuum/ShortVectors.lean/09-finiteImage_galOfPlace_mem.md#frag-ad26a677) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`norm_pow_sub_conj_partner_le`](../../FormalGroup/ThetaProducts.lean/07-norm_pow_sub_conj_partner_le.md#frag-c30514cc) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`exists_smul_eq_or_star`](46-exists_smul_eq_or_star.md#frag-da949d53)
+- [`norm_pow_sub_conj_partner_le`](../../FormalGroup/ThetaProducts.lean/07-norm_pow_sub_conj_partner_le.md#frag-c30514cc) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`finiteImage_galOfPlace_mem`](../../Vacuum/ShortVectors.lean/09-finiteImage_galOfPlace_mem.md#frag-ad26a677) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 <!-- /frag:links -->
 
 <a id="frag-50de1fbc"></a>
 ## 1 · `coe_galOfPlaceInt` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bb0f2edb023d noted=bb0f2edb023d -->

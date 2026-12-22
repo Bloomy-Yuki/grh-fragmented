@@ -48,7 +48,7 @@ content_hash: 11f51e279617
 ## 1 · `New.HasWeightNormSqLe.prod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4d659529b622 noted=4d659529b622 -->

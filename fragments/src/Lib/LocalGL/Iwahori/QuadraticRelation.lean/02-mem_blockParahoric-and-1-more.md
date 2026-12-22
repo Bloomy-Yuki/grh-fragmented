@@ -41,20 +41,20 @@ content_hash: 0a13479d2939
 - [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 
 **Used by:**
-- [`exists_clear_first_row`](../SphericalExponents.lean/15-exists_clear_first_row.md#frag-021bff9f) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
+- [`mul_mem_partialCosets_iff`](../HeckeDegrees.lean/12-mul_mem_partialCosets_iff.md#frag-b796e1ff) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`conj_monomial_mem_blockParahoric_of_mem`](03-conj_monomial_mem_blockParahoric_of_mem.md#frag-203d5882)
 - [`proIwahori_le_blockParahoric`](07-proIwahori_le_blockParahoric.md#frag-5203584b)
-- [`map_colVector_eq_sum`](../SphericalExponents.lean/11-map_colVector_eq_sum.md#frag-86c7efa5) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
-- [`New.IsExponent.eq_zero_of_eq_zero_on_spherical`](../SphericalExponents.lean/22-New.IsExponent.eq_zero_of_eq_zero_on_spherical.md#frag-924299b0) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
 - [`New.mem_levelSpace_proIwahori_of_forall_apply_eq_prod_smul`](../SortedExponents.lean/25-New.mem_levelSpace_proIwahori_of_forall_apply_eq_prod_smul.md#frag-a3a6f5d0) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`mul_mem_partialCosets_iff`](../HeckeDegrees.lean/12-mul_mem_partialCosets_iff.md#frag-b796e1ff) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`exists_mem_blockParahoric_updateCol`](../SphericalExponents.lean/10-exists_mem_blockParahoric_updateCol.md#frag-f557f8df) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
-- [`IsExponent.apply_permGL_swap_diagGL_compactMean`](../SortedExponents.lean/05-IsExponent.apply_permGL_swap_diagGL_compactMean.md#frag-0a2080fe) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`IsExponent.apply_diagGL_apply_diagGL_mul_permGL`](16-IsExponent.apply_diagGL_apply_diagGL_mul_permGL.md#frag-6b77eaaa)
-- [`New.Patching.compactMean_apply_inv_partialHecke_one_succ`](../../SphericalChainLemma.lean/06-New.Patching.compactMean_apply_inv_partialHecke_one_succ.md#frag-75f0d4b6) · `src/Lib/LocalGL/SphericalChainLemma.lean`
-- [`IsExponent.eventually_apply_diagGL_pow_eq_zero`](../SortedExponents.lean/16-IsExponent.eventually_apply_diagGL_pow_eq_zero.md#frag-7a5c7356) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`map_colVector_eq_sum`](../SphericalExponents.lean/11-map_colVector_eq_sum.md#frag-86c7efa5) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
+- [`exists_clear_first_row`](../SphericalExponents.lean/15-exists_clear_first_row.md#frag-021bff9f) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
+- [`New.IsExponent.eq_zero_of_eq_zero_on_spherical`](../SphericalExponents.lean/22-New.IsExponent.eq_zero_of_eq_zero_on_spherical.md#frag-924299b0) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
 - [`exists_swap_conj_mem_proIwahori`](09-exists_swap_conj_mem_proIwahori.md#frag-7e2f096b)
 - [`exists_iwahoriHeckeHom_injective`](13-exists_iwahoriHeckeHom_injective.md#frag-fa02cb11)
+- [`IsExponent.apply_diagGL_apply_diagGL_mul_permGL`](16-IsExponent.apply_diagGL_apply_diagGL_mul_permGL.md#frag-6b77eaaa)
+- [`IsExponent.apply_permGL_swap_diagGL_compactMean`](../SortedExponents.lean/05-IsExponent.apply_permGL_swap_diagGL_compactMean.md#frag-0a2080fe) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`IsExponent.eventually_apply_diagGL_pow_eq_zero`](../SortedExponents.lean/16-IsExponent.eventually_apply_diagGL_pow_eq_zero.md#frag-7a5c7356) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`New.Patching.compactMean_apply_inv_partialHecke_one_succ`](../../SphericalChainLemma.lean/06-New.Patching.compactMean_apply_inv_partialHecke_one_succ.md#frag-75f0d4b6) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-37eaed70"></a>

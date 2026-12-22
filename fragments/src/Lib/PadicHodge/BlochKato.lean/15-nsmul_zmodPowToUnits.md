@@ -43,15 +43,15 @@ content_hash: 65c64e01485d
 - [`Selmer.nsmul_quot_eq_zero`](../../General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-1ccba349) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 
 **Used by:**
-- [`Pairing.isCupCoboundary_of_eq_coboundary`](../../../New/Congruences/Lifting/CupProductBound.lean/12-Pairing.isCupCoboundary_of_eq_coboundary.md#frag-385038be) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`Period.dual_reduction_equivariant`](../../ClassField/LocalDuality/CrystallineDuality.lean/34-Period.dual_reduction_equivariant.md#frag-acc97843) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Pairing.isCupCoboundary_of_eq_coboundary`](../../../New/Congruences/Lifting/CupProductBound.lean/12-Pairing.isCupCoboundary_of_eq_coboundary.md#frag-385038be) · `src/New/Congruences/Lifting/CupProductBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-94dc992d"></a>
 ## 1 · `nsmul_zmodPowToUnits` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=99a0f852ec58 noted=99a0f852ec58 -->

@@ -45,7 +45,7 @@ content_hash: 4cfd6994718e
 ## 1 · `torusChar_mulSingle` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=98d1fe310d40 noted=98d1fe310d40 -->

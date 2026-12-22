@@ -43,15 +43,15 @@ content_hash: ca06edba3570
 - [`measurableSet_positionsOfSize`](../Correlations.lean/20-measurableSet_positionsOfSize.md#frag-d75b962b) · `src/New/Spanning/Frames/Correlations.lean`
 
 **Used by:**
-- [`Gauge.lintegral_weightedSquare_le`](22-Gauge.lintegral_weightedSquare_le.md#frag-11c9d4c3)
 - [`Gauge.exists_factor_cutSquare_le`](21-Gauge.exists_factor_cutSquare_le.md#frag-8aa3b681)
+- [`Gauge.lintegral_weightedSquare_le`](22-Gauge.lintegral_weightedSquare_le.md#frag-11c9d4c3)
 <!-- /frag:links -->
 
 <a id="frag-ce454156"></a>
 ## 1 · `Gauge.measurable_cutSquare` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6b9335215a82 noted=6b9335215a82 -->

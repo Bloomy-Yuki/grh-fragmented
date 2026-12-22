@@ -47,7 +47,7 @@ content_hash: 7fb318d9aaa0
 ## 1 · `IsTableauBasis.of_linearIndepOn_of_mem_span_of_character` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=607151e2dcac noted=607151e2dcac -->

@@ -47,9 +47,9 @@ content_hash: a36b717b997b
 - [`Gauge.hasMatrixSize_of_ne_zero`](14-Gauge.hasMatrixSize_of_ne_zero.md#frag-42bc1d84)
 
 **Used by:**
+- [`IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry`](../RealBandLimits.lean/05-IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry.md#frag-de2c8602) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`IsCutBessel.descent_last_entry_of_norm_le_one`](../RealBandLimits.lean/07-IsCutBessel.descent_last_entry_of_norm_le_one.md#frag-4892d92f) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`inner_scaledOrbitalIntegral`](../TopCorrelation.lean/23-inner_scaledOrbitalIntegral.md#frag-d0661183) · `src/New/Spanning/Frames/TopCorrelation.lean`
-- [`IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry`](../RealBandLimits.lean/05-IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry.md#frag-de2c8602) · `src/New/Spanning/Frames/RealBandLimits.lean`
 <!-- /frag:links -->
 
 <a id="frag-561dd581"></a>

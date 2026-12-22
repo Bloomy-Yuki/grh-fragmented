@@ -48,7 +48,7 @@ content_hash: dbbeb8e52436
 ## 1 · `conjTranspose_formSkewPart_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c7c33275b410 noted=c7c33275b410 -->

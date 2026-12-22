@@ -42,17 +42,17 @@ content_hash: c62f152b1b31
 
 **Used by:**
 - [`smul_eq_self_iff_of_inert`, `smul_eq_star_iff_of_inert`](48-smul_eq_self_iff_of_inert-and-1-more.md#frag-71ffd133)
-- [`IsMarked.valuation_natCast_eq_exp_neg_one`](../../../UpperBound/Divisibility/MarkedPrimes.lean/23-IsMarked.natCast_mem_asIdeal-and-2-more.md#frag-b72b5051) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
-- [`IsExceptional.m_dvd_orderOf`](../../../UpperBound/Divisibility/MarkedPrimes.lean/09-IsExceptional.m_dvd_orderOf.md#frag-e89ca058) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
-- [`q_eq_pow_lcm_of_inert`](53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-eb3bd038)
 - [`natCast_dvd_pow_sub_galOfPlaceInt_star`](49-natCast_dvd_pow_sub_galOfPlaceInt_star.md#frag-fc5c5577)
+- [`q_eq_pow_lcm_of_inert`](53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-eb3bd038)
+- [`IsExceptional.m_dvd_orderOf`](../../../UpperBound/Divisibility/MarkedPrimes.lean/09-IsExceptional.m_dvd_orderOf.md#frag-e89ca058) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`IsMarked.valuation_natCast_eq_exp_neg_one`](../../../UpperBound/Divisibility/MarkedPrimes.lean/23-IsMarked.natCast_mem_asIdeal-and-2-more.md#frag-b72b5051) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-d9c62291"></a>
 ## 1 · `not_dvd_q₁_mul_d_of_inert` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e6b7029ddb91 noted=e6b7029ddb91 -->

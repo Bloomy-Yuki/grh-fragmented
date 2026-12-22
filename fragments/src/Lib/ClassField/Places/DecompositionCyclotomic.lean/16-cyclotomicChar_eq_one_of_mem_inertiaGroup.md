@@ -41,16 +41,16 @@ content_hash: 885120ba5183
 - [`cyclotomicChar`](../GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`isFiniteTypeAt_and_hasJumpsAt_of_conjPlace`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/17-isFiniteTypeAt_and_hasJumpsAt_of_conjPlace.md#frag-4c6134ec) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`isGoodAt_scalarRep_cyclotomicCharIn_pow_mul`](../../Avatar/HeckeBaseChange.lean/17-isGoodAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-62d2c8e8) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
 - [`Selmer.cyclotomicChar_eq_one_of_mem_inertiaAbove`](../../Global/CMSplittingCharacters.lean/37-Selmer.cyclotomicChar_eq_one_of_mem_inertiaAbove.md#frag-ee09620f) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`isFiniteTypeAt_and_hasJumpsAt_of_conjPlace`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/17-isFiniteTypeAt_and_hasJumpsAt_of_conjPlace.md#frag-4c6134ec) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 <!-- /frag:links -->
 
 <a id="frag-83cb4205"></a>
 ## 1 · `cyclotomicChar_eq_one_of_mem_inertiaGroup` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d90fdac56067 noted=d90fdac56067 -->

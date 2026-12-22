@@ -48,30 +48,30 @@ content_hash: 56e4304c3a63
 - [`J₁`, `isotropicCols`, `dualCols`, `definiteCols`, `zCol`](08-G1-and-9-more.md#frag-086b4b97)
 
 **Used by:**
-- [`leFibreMeasure_dualCols`](../FrameFibre.lean/09-leFibreMeasure_dualCols.md#frag-2adc2aee) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
-- [`eichlerScalars_eq_of_coe_eq`, `eichlerVectors_eq_of_coe_eq`](../UnipotentHaarMeasure.lean/23-continuous_eichlerVectors-and-7-more.md#frag-4512acfb) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram`](../../../../New/Spanning/Bessel/MeanValue.lean/13-lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram.md#frag-53b61b14) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`J₁_mul_definiteCols`, `conjTranspose_definiteCols_mul_self`](../FrameFibre.lean/02-conjTranspose_definiteCols_mul_self-and-3-more.md#frag-6da77cd2) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
-- [`frameVolume_mul_left`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/05-frameVolume_mul_left.md#frag-837a140c) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
 - [`_root_.New.LeGramFibre.mconv_embedH_le`](../FrameFibre.lean/04-_root_.New.LeGramFibre.mconv_embedH_le.md#frag-b19b17f9) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
 - [`unipotentOf_mul_dualCols_add`](../FrameFibre.lean/07-unipotentOf_mul_dualCols_add.md#frag-bf1c584b) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
-- [`besselHaar₀_homogeneousBall_ne_zero`](../UnipotentHaarMeasure.lean/28-besselHaar0_homogeneousBall_ne_zero.md#frag-c7f4848a) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`leFibreMeasure_dualCols`](../FrameFibre.lean/09-leFibreMeasure_dualCols.md#frag-2adc2aee) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
 - [`_root_.New.LeGramFibre.mconv_fixerHaar_le`](../FrameFibre.lean/11-_root_.New.LeGramFibre.mconv_fixerHaar_le.md#frag-fae566d1) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
+- [`eichlerVectors_eq_of_coe_eq`, `eichlerScalars_eq_of_coe_eq`](../UnipotentHaarMeasure.lean/23-continuous_eichlerVectors-and-7-more.md#frag-4f13d8d1) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`besselHaar₀_homogeneousBall_ne_zero`](../UnipotentHaarMeasure.lean/28-besselHaar0_homogeneousBall_ne_zero.md#frag-c7f4848a) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram`](../../../../New/Spanning/Bessel/MeanValue.lean/13-lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram.md#frag-53b61b14) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`frameVolume_mul_left`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/05-frameVolume_mul_left.md#frag-837a140c) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
 - [`conjTranspose_frameCols_mul_self`, `frameCols_gram_freeCols`](../FrameFibre.lean/06-conjTranspose_frameCols_mul_self-and-3-more.md#frag-9a08f19c) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
 - [`frameVolume_pos`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/04-frameVolume_pos.md#frag-c95db84c) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
+- [`liftUnitriangular`](20-liftUnitriangular.md#frag-72214c26)
 - [`besselLength_le_of_norm_orthoFrame`](../../../../New/Spanning/Bessel/Basic.lean/34-besselLength_le_of_norm_orthoFrame.md#frag-2fee5ab1) · `src/New/Spanning/Bessel/Basic.lean`
+- [`conjTranspose_actOnCols_mul_mul`](../../../../New/Spanning/Bessel/GramSection.lean/25-conjTranspose_actOnCols_mul_mul.md#frag-fee56846) · `src/New/Spanning/Bessel/GramSection.lean`
 - [`RealPlace.IsNegativeBasis.volumeRatio_eq`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/23-RealPlace.IsNegativeBasis.volumeRatio_eq.md#frag-3686aa95) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
 - [`RealPlace.exists_isTriangularBasis`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/27-RealPlace.exists_isTriangularBasis.md#frag-3bfd3d42) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
-- [`liftUnitriangular`](20-liftUnitriangular.md#frag-72214c26)
-- [`conjTranspose_actOnCols_mul_mul`](../../../../New/Spanning/Bessel/GramSection.lean/25-conjTranspose_actOnCols_mul_mul.md#frag-fee56846) · `src/New/Spanning/Bessel/GramSection.lean`
 - [`unipotentOf`](17-unipotentOf.md#frag-43e8e383)
 - [`eichlerMatrix_mul`](../UnipotentHaarMeasure.lean/20-eichlerMatrix_mul.md#frag-66d467fe) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 - [`RealPlace.posSemidef_neg_gram_mul_frameCols`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/09-RealPlace.posSemidef_neg_gram_mul_frameCols.md#frag-8197e28f) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
-- [`norm_sectionMatrix_le_pow`](../../../../New/Spanning/Bessel/GramSection.lean/13-norm_sectionMatrix_le_pow.md#frag-249da0c1) · `src/New/Spanning/Bessel/GramSection.lean`
-- [`norm_le_of_mem_homogeneousBall`](../UnipotentHaarMeasure.lean/30-norm_le_of_mem_homogeneousBall.md#frag-26f0baea) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 - [`mem_homogeneousBall_of_norm_le`](../UnipotentHaarMeasure.lean/29-mem_homogeneousBall_of_norm_le.md#frag-3baeff5e) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
-- [`RealPlace.form_frameCols_mulVec`, `RealPlace.J₁_mulVec_eq_self`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/03-RealPlace.J1_mulVec_eq_self-and-1-more.md#frag-15733fb6) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
+- [`norm_le_of_mem_homogeneousBall`](../UnipotentHaarMeasure.lean/30-norm_le_of_mem_homogeneousBall.md#frag-26f0baea) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`norm_sectionMatrix_le_pow`](../../../../New/Spanning/Bessel/GramSection.lean/13-norm_sectionMatrix_le_pow.md#frag-249da0c1) · `src/New/Spanning/Bessel/GramSection.lean`
 - [`exists_mul_unipotentOf_dualCols_eq`](26-exists_mul_unipotentOf_dualCols_eq.md#frag-2d95a108)
+- [`RealPlace.J₁_mulVec_eq_self`, `RealPlace.form_frameCols_mulVec`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/03-RealPlace.J1_mulVec_eq_self-and-1-more.md#frag-316038a6) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
 - [`RealPlace.exists_eq_one_sub_J₁_mul`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/16-RealPlace.exists_eq_one_sub_J1_mul.md#frag-368367d5) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
 <!-- /frag:links -->
 

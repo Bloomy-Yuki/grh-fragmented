@@ -42,16 +42,16 @@ content_hash: 704e935d19ba
 - [`frame`](13-frame.md#frag-a404027f)
 
 **Used by:**
-- [`countTerm_orbit`](21-countTerm_orbit.md#frag-97ea7b13)
 - [`eq_and_eq_of_coset_eq`](17-eq_and_eq_of_coset_eq.md#frag-ba81ef96)
 - [`isSignedFrame_one_iff`](18-isSignedFrame_one_iff.md#frag-fa01f3d7)
+- [`countTerm_orbit`](21-countTerm_orbit.md#frag-97ea7b13)
 <!-- /frag:links -->
 
 <a id="frag-93ae3c68"></a>
 ## 1 · `isSignedFrame_frame` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6f438b309ffa noted=6f438b309ffa -->

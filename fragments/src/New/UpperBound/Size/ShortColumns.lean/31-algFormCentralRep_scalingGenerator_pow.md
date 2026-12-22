@@ -54,15 +54,15 @@ content_hash: a28bd6f2d46d
 - [`mem_levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
-- [`sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub`](37-sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub.md#frag-0891b7a2)
 - [`centralRep_scalingGenerator_pow_eq_one`](32-centralRep_scalingGenerator_pow_eq_one.md#frag-2095a5a4)
+- [`sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub`](37-sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub.md#frag-0891b7a2)
 <!-- /frag:links -->
 
 <a id="frag-723fad76"></a>
 ## 1 · `algFormCentralRep_scalingGenerator_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7919a28b7f62 noted=7919a28b7f62 -->

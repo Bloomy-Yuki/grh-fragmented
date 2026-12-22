@@ -49,7 +49,7 @@ content_hash: 89a2f1d3ed05
 ## 1 · `letterRep_mulVec_eq_zero_of_mem_deepForms` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f6778b03b300 noted=f6778b03b300 -->

@@ -46,7 +46,7 @@ content_hash: 2d5367caca0e
 ## 1 · `sum_aeval_lagrange_basis_mul_C_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ae9081e84dbe noted=ae9081e84dbe -->

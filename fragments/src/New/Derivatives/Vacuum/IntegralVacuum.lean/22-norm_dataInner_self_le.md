@@ -48,8 +48,8 @@ content_hash: ab31959803db
 - [`New.Heisenberg`](../../../../Lib/Weil/Construction/HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
-- [`norm_map_intVacuum_le`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/15-norm_map_intVacuum_le.md#frag-0ddb98c4) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`exists_intVacuum_ne_zero`](23-exists_intVacuum_ne_zero.md#frag-0ffbb4c4)
+- [`norm_map_intVacuum_le`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/15-norm_map_intVacuum_le.md#frag-0ddb98c4) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-897f76a7"></a>

@@ -39,19 +39,19 @@ content_hash: b82856de3ffa
 - [`ThePrime`](../AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`bijective_of_etale_of_inverse_up_to_pow`](24-bijective_of_etale_of_inverse_up_to_pow.md#frag-304607a2)
-- [`New.Variety.cancels_quotient_of_congruenceRelation`](../../../PadicComparison/CrystallineFrobenius.lean/04-New.Variety.cancels_quotient_of_congruenceRelation.md#frag-78bce03d) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`perfectRing_of_etale`](25-perfectRing_of_etale.md#frag-8d6e0aef)
-- [`exists_perfection_quotient`](10-exists_perfection_quotient.md#frag-ad3d2341)
 - [`PerfectAlg.isClosedUnderColimitsOfShape_widePushoutShape`](09-PerfectAlg.isClosedUnderColimitsOfShape_widePushoutShape.md#frag-cd4227ce)
+- [`exists_perfection_quotient`](10-exists_perfection_quotient.md#frag-ad3d2341)
 - [`surjective_blowup_difference`](19-surjective_blowup_difference.md#frag-fd90aacd)
+- [`bijective_of_etale_of_inverse_up_to_pow`](24-bijective_of_etale_of_inverse_up_to_pow.md#frag-304607a2)
+- [`perfectRing_of_etale`](25-perfectRing_of_etale.md#frag-8d6e0aef)
+- [`New.Variety.cancels_quotient_of_congruenceRelation`](../../../PadicComparison/CrystallineFrobenius.lean/04-New.Variety.cancels_quotient_of_congruenceRelation.md#frag-78bce03d) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 <!-- /frag:links -->
 
 <a id="frag-523523a8"></a>
 ## 1 · `natCast_eq_zero_of_algebra` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=643e2e21cb7d noted=643e2e21cb7d -->

@@ -67,8 +67,8 @@ content_hash: ad25e92b7899
 - [`_root_.New.Grading.gradeZeroRows`](07-_root_.New.Grading.gradeZeroRows.md#frag-dee9c36d)
 
 **Used by:**
-- [`latticeUnitary_mulVec_conjTranspose_latticeLift_mulVec`](20-latticeUnitary_mulVec_conjTranspose_latticeLift_mulVec.md#frag-3af64998)
 - [`zeroTermLattice_splitting_eq`](16-zeroTermLattice_splitting_eq.md#frag-a7f7472b)
+- [`latticeUnitary_mulVec_conjTranspose_latticeLift_mulVec`](20-latticeUnitary_mulVec_conjTranspose_latticeLift_mulVec.md#frag-3af64998)
 - [`exists_finEval_finHeisenbergOp_vacElem`](22-exists_finEval_finHeisenbergOp_vacElem.md#frag-f13c4dd3)
 <!-- /frag:links -->
 

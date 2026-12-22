@@ -48,7 +48,7 @@ content_hash: f5d94b972454
 
 **Used by:**
 - [`mulVec_sub_mem_colSpan_isotropicFramePair`](../../RemainingTerms/Gain.lean/20-mulVec_sub_mem_colSpan_isotropicFramePair.md#frag-28b98e21) · `src/New/Spanning/RemainingTerms/Gain.lean`
-- [`commonLink_le_linkedX₀_inf`, `commonLink_self`](21-commonLink_self-and-1-more.md#frag-38f14eb5)
+- [`commonLink_self`, `commonLink_le_linkedX₀_inf`](21-commonLink_self-and-1-more.md#frag-75ba314e)
 <!-- /frag:links -->
 
 <a id="frag-2dca218d"></a>

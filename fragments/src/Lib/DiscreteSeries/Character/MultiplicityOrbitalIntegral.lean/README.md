@@ -44,7 +44,7 @@
 | 32 | [`New.Orbital.exists_classFun_orbital_integral`](32-New.Orbital.exists_classFun_orbital_integral.md) | lemma | 848–883 | — | — | ⬜ | *not described yet* |
 | 33 | [`New.Orbital.exists_laurent_orbital_integral`](33-New.Orbital.exists_laurent_orbital_integral.md) | lemma | 886–958 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [WeylCharacterFormula.lean](../WeylCharacterFormula.lean/README.md) · [KernelFixes.lean](../../Rigidity/KernelFixes.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`](../WeylCharacterFormula.lean/README.md) · [`src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`](../../Rigidity/KernelFixes.lean/README.md)
 
-**Used by files:** [FormalDegree.lean](../FormalDegree.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Character/FormalDegree.lean`](../FormalDegree.lean/README.md)
 <!-- /frag:index -->

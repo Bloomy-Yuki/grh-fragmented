@@ -41,17 +41,17 @@ content_hash: b45e8ee7e3be
 - [`card_lt_add_card_gt_add_one`](12-card_lt_add_card_gt_add_one.md#frag-38791fbd)
 
 **Used by:**
-- [`dsCoeff_neg`](../PsiKTypes.lean/08-dsCoeff_neg.md#frag-0790ac3d) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`two_mul_lowestKType`](14-two_mul_lowestKType.md#frag-205b85d3)
-- [`casimirValue_eq_casimirKValue_paramAddRho`](../CasimirEigenfunction.lean/33-casimirValue_eq_casimirKValue_paramAddRho.md#frag-61678608) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`two_mul_numeratorExponent`](../../Character/FormalDegree.lean/15-two_mul_numeratorExponent.md#frag-7ed1efda) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`casimirValue_eq_casimirKValue_paramAddRho`](../CasimirEigenfunction.lean/33-casimirValue_eq_casimirKValue_paramAddRho.md#frag-61678608) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`two_mul_lowestKType`](14-two_mul_lowestKType.md#frag-205b85d3)
+- [`dsCoeff_neg`](../PsiKTypes.lean/08-dsCoeff_neg.md#frag-0790ac3d) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 <!-- /frag:links -->
 
 <a id="frag-13548a7e"></a>
 ## 1 · `two_mul_paramAddRho` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=41e64066e15d noted=41e64066e15d -->

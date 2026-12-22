@@ -53,7 +53,7 @@ content_hash: 38ed51ee17ed
 ## 1 · `IsStable.inter_piece` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=05d76bde654f noted=05d76bde654f -->

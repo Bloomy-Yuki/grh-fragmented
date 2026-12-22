@@ -42,7 +42,7 @@
 | 30 | [`_root_.New.weylNormSq_le_mul_of_toPoly_eq`](30-_root_.New.weylNormSq_le_mul_of_toPoly_eq.md) | lemma | 706–745 | — | — | ⬜ | *not described yet* |
 | 31 | [`pairedDetProd`](31-pairedDetProd.md) | def | 748–768 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [WittTheorem.lean](../../../Adelic/Witt/WittTheorem.lean/README.md) · [WeylKernel.lean](../WeylKernel.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Witt/WittTheorem.lean`](../../../Adelic/Witt/WittTheorem.lean/README.md) · [`src/Lib/GLn/SchurModule/WeylKernel.lean`](../WeylKernel.lean/README.md)
 
-**Used by files:** [LeadingRows.lean](../LeadingRows.lean/README.md) · [SchurOrthogonality.lean](../SchurOrthogonality.lean/README.md) · [MatrixNormBounds.lean](../../../General/LinearAlgebra/MatrixNormBounds.lean/README.md)
+**Used by files:** [`src/Lib/GLn/SchurModule/LeadingRows.lean`](../LeadingRows.lean/README.md) · [`src/Lib/GLn/SchurModule/SchurOrthogonality.lean`](../SchurOrthogonality.lean/README.md) · [`src/Lib/General/LinearAlgebra/MatrixNormBounds.lean`](../../../General/LinearAlgebra/MatrixNormBounds.lean/README.md)
 <!-- /frag:index -->

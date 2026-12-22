@@ -46,7 +46,7 @@ content_hash: ba51cd484be7
 ## 1 · `isReduced_pullback_of_flat` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=608bf6848eb2 noted=608bf6848eb2 -->

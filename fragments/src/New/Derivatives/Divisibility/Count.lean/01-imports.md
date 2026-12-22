@@ -35,16 +35,16 @@ content_hash: 9e6055d21193
 <!-- frag:links -->
 **Source:** [`src/New/Derivatives/Divisibility/Count.lean` L2–66](../../../../../../src/New/Derivatives/Divisibility/Count.lean#L2-L66) · **File overview:** [Count.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Derivatives/Divisibility/NullFrames.lean`](../NullFrames.lean/README.md)
+- [`src/New/Derivatives/FormalGroup/ThetaProducts.lean`](../../FormalGroup/ThetaProducts.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-94430ba6"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3217596c23c5 noted=3217596c23c5 -->
@@ -56,10 +56,7 @@ import New.Derivatives.FormalGroup.ThetaProducts
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-23805940"></a>

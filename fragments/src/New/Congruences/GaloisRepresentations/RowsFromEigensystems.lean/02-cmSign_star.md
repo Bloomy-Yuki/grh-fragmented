@@ -41,15 +41,15 @@ content_hash: 910f65131459
 - [`Φ_mk_eq_or_star_eq`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/14-_mk_eq_or_star_eq.md#frag-f2d61d3c) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 
 **Used by:**
-- [`isMainSummandWeights_mainPair`](08-isMainSummandWeights_mainPair.md#frag-a275b198)
 - [`isMainSummandWeights_descentPair`](06-isMainSummandWeights_descentPair.md#frag-cded956c)
+- [`isMainSummandWeights_mainPair`](08-isMainSummandWeights_mainPair.md#frag-a275b198)
 <!-- /frag:links -->
 
 <a id="frag-4de84a52"></a>
 ## 1 · `cmSign_star` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6f8fe83b9203 noted=6f8fe83b9203 -->

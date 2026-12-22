@@ -46,7 +46,7 @@ content_hash: 1020e14abae2
 ## 1 · `mul_mul_div_mul_eq_inv_mul_of_mul_mul_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5496701e84a2 noted=5496701e84a2 -->

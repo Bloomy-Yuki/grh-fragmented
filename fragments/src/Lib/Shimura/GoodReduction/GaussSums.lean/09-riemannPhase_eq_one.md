@@ -41,17 +41,17 @@ content_hash: 9c2f555a0993
 - [`riemannForm_def`](../../ComplexTheta/AppellHumbertData.lean/08-riemannForm_def.md#frag-fc5d4edb) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
-- [`hasShiftBound_one_of_ker`](../MultiplicativeNorm.lean/20-hasShiftBound_one_of_ker.md#frag-1e82d6cb) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`averagedPullback_normShift_of_mem_dualLattice`](../MultiplicativeNorm.lean/11-averagedPullback_normShift_of_mem_dualLattice.md#frag-55fbd8d1) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`normShift_normShift_of_mem`](10-normShift_normShift_of_mem.md#frag-66eb297e)
+- [`averagedPullback_normShift_of_mem_dualLattice`](../MultiplicativeNorm.lean/11-averagedPullback_normShift_of_mem_dualLattice.md#frag-55fbd8d1) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`sum_normShift_eq_zero`](../MultiplicativeNorm.lean/14-sum_normShift_eq_zero.md#frag-f5ad68e5) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`hasShiftBound_one_of_ker`](../MultiplicativeNorm.lean/20-hasShiftBound_one_of_ker.md#frag-1e82d6cb) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 <!-- /frag:links -->
 
 <a id="frag-ab0a6946"></a>
 ## 1 · `riemannPhase_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ce5a21e8291c noted=ce5a21e8291c -->

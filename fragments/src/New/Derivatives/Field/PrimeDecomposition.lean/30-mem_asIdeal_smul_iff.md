@@ -41,18 +41,18 @@ content_hash: f060c8d2c0d0
 - [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815)
 
 **Used by:**
-- [`eq_of_smul_eq_or_smul_eq_star`](../WeilData.lean/05-eq_of_smul_eq_or_smul_eq_star.md#frag-3e337929) · `src/New/Derivatives/Field/WeilData.lean`
 - [`exists_mk_galOfPlaceInt_eq_pow_of_smul_eq`](39-exists_mk_galOfPlaceInt_eq_pow_of_smul_eq.md#frag-49f520c2)
+- [`exists_smul_eq_or_star`](46-exists_smul_eq_or_star.md#frag-da949d53)
+- [`eq_of_smul_eq_or_smul_eq_star`](../WeilData.lean/05-eq_of_smul_eq_or_smul_eq_star.md#frag-3e337929) · `src/New/Derivatives/Field/WeilData.lean`
 - [`nonempty_infinitePlace_equiv_finPlace`](../WeilData.lean/06-nonempty_infinitePlace_equiv_finPlace.md#frag-826c0bb1) · `src/New/Derivatives/Field/WeilData.lean`
 - [`finiteImage_galOfPlace_mem`](../../Vacuum/ShortVectors.lean/09-finiteImage_galOfPlace_mem.md#frag-ad26a677) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`exists_smul_eq_or_star`](46-exists_smul_eq_or_star.md#frag-da949d53)
 <!-- /frag:links -->
 
 <a id="frag-9cfd4137"></a>
 ## 1 · `mem_asIdeal_smul_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b395c5442536 noted=b395c5442536 -->

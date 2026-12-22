@@ -49,16 +49,16 @@ content_hash: 93a78e371387
 - [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 
 **Used by:**
-- [`isShort_ramifyingOp`](48-isShort_ramifyingOp.md#frag-2bdb024e)
-- [`coe_mem_levelSpace_sup_zpowers`](41-coe_mem_levelSpace_sup_zpowers.md#frag-3d1fd572)
 - [`exists_eq_sub_scalingGenerator`](38-exists_eq_sub_scalingGenerator.md#frag-662a7ce0)
+- [`coe_mem_levelSpace_sup_zpowers`](41-coe_mem_levelSpace_sup_zpowers.md#frag-3d1fd572)
+- [`isShort_ramifyingOp`](48-isShort_ramifyingOp.md#frag-2bdb024e)
 <!-- /frag:links -->
 
 <a id="frag-4d41544e"></a>
 ## 1 · `coe_centralRep_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=26d0952c1084 noted=26d0952c1084 -->

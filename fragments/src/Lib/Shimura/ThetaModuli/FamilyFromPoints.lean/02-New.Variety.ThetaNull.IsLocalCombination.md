@@ -40,15 +40,15 @@ content_hash: b752888714bb
 - [`PointFn.IsRegularOn`](../../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`Variety.exists_maps_of_riemann_relation`](18-Variety.exists_maps_of_riemann_relation.md#frag-54f03cef)
 - [`New.Variety.ThetaNull.exists_isLinearSystem`](03-New.Variety.ThetaNull.exists_isLinearSystem.md#frag-ab1b1ea8)
+- [`Variety.exists_maps_of_riemann_relation`](18-Variety.exists_maps_of_riemann_relation.md#frag-54f03cef)
 <!-- /frag:links -->
 
 <a id="frag-20d5de77"></a>
 ## 1 · `New.Variety.ThetaNull.IsLocalCombination` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=48c24904c47e noted=48c24904c47e -->

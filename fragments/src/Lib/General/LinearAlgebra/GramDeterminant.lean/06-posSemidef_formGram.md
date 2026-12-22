@@ -48,7 +48,7 @@ content_hash: 415fb5c97f95
 ## 1 · `posSemidef_formGram` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f4db0914ccb8 noted=f4db0914ccb8 -->

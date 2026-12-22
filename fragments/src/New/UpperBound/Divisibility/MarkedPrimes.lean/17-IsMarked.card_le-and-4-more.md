@@ -52,9 +52,9 @@ content_hash: 6ab9609f3cef
 **Used by:**
 - [`IsMarked.mul_sum_heckeScalingExponent_le_loss`](../LocalDivisibility.lean/09-IsMarked.mul_sum_heckeScalingExponent_le_loss.md#frag-45e22aff) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`IsMarked.card_mul_transferExponent_add_sum_lowColumns_le`](27-IsMarked.card_mul_transferExponent_add_sum_lowColumns_le.md#frag-9cdf5724)
+- [`IsMarked.maxCompactAt_le_levelX`](24-IsMarked.maxCompactAt_le_levelX.md#frag-7c1aa338)
 - [`IsMarked.notMem_asIdeal`](../ValuationAtNonSplitPrimes.lean/15-IsMarked.notMem_asIdeal.md#frag-242c2b1c) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](../ValuationAtNonSplitPrimes.lean/33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-5150dffc) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`IsMarked.maxCompactAt_le_levelX`](24-IsMarked.maxCompactAt_le_levelX.md#frag-7c1aa338)
 - [`IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow`](../ValuationAtNonSplitPrimes.lean/34-IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow.md#frag-c9edef1e) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`IsMarked.sum_inducedPlace_eq_sum_star`](20-IsMarked.sum_inducedPlace_eq_sum_star.md#frag-907adde1)
 - [`IsMarked.neighborCharge_ne_zero_or_partner`](../ValuationAtNonSplitPrimes.lean/09-IsMarked.neighborCharge_ne_zero_or_partner.md#frag-7eecf8fb) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`

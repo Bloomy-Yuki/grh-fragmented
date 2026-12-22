@@ -46,7 +46,7 @@ content_hash: f5c74f631047
 ## 1 · `isUnit_natCast_of_not_dvd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f68154bdca1a noted=f68154bdca1a -->

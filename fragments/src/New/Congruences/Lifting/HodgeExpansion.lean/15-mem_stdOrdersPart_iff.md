@@ -44,15 +44,15 @@ content_hash: 9e1e59d1e4ed
 - [`withOrders_le_kisinLocAinf`](../ExponentLattices.lean/22-mem_withOrders_iff-and-3-more.md#frag-d8473570) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 
 **Used by:**
-- [`JumpLattice.exists_taylor_expansion_of_mem_stdOrdersPart`](../LongGap.lean/10-JumpLattice.exists_taylor_expansion_of_mem_stdOrdersPart.md#frag-01ee71d9) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`prod_frobEUnit_zpow_smul_mem_kisinLoc_and_withOrders_iff`](17-prod_frobEUnit_zpow_smul_mem_kisinLoc_and_withOrders_iff.md#frag-98f8022e)
+- [`JumpLattice.exists_taylor_expansion_of_mem_stdOrdersPart`](../LongGap.lean/10-JumpLattice.exists_taylor_expansion_of_mem_stdOrdersPart.md#frag-01ee71d9) · `src/New/Congruences/Lifting/LongGap.lean`
 <!-- /frag:links -->
 
 <a id="frag-94508d0d"></a>
 ## 1 · `mem_stdOrdersPart_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=77fb6735fffd noted=77fb6735fffd -->

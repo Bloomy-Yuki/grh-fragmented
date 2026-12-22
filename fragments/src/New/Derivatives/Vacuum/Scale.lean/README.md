@@ -18,7 +18,7 @@
 | 6 | [`norm_periodFactor_mul_daggerForms_le_one`](06-norm_periodFactor_mul_daggerForms_le_one.md) | lemma | 113–143 | — | — | ⬜ | *not described yet* |
 | 7 | [`norm_jetScale_sq`](07-norm_jetScale_sq.md) | lemma | 146–166 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Resolution.lean](../../FormalGroup/Resolution.lean/README.md) · [IntegralVacuum.lean](../IntegralVacuum.lean/README.md)
+**Uses files:** [`src/New/Derivatives/FormalGroup/Resolution.lean`](../../FormalGroup/Resolution.lean/README.md) · [`src/New/Derivatives/Vacuum/IntegralVacuum.lean`](../IntegralVacuum.lean/README.md)
 
-**Used by files:** [Cases.lean](../../Sharpness/Cases.lean/README.md) · [Divisibility.lean](../Divisibility.lean/README.md)
+**Used by files:** [`src/New/Derivatives/Sharpness/Cases.lean`](../../Sharpness/Cases.lean/README.md) · [`src/New/Derivatives/Vacuum/Divisibility.lean`](../Divisibility.lean/README.md)
 <!-- /frag:index -->

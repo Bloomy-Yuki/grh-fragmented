@@ -51,11 +51,11 @@ content_hash: 4772a57ef55e
 - [`complexEmbeddingOf`](02-cmSign-and-1-more.md#frag-9a97044c)
 
 **Used by:**
-- [`hasJumps_localLattice_summandRep`](../../FirstOrder/TraceRelations.lean/26-hasJumps_localLattice_summandRep.md#frag-2618536f) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`apply_eq_zero_of_mem_obeying_crysRelations`](../../FirstOrder/TateTwistCocycles.lean/04-apply_eq_zero_of_mem_obeying_crysRelations.md#frag-64485dd4) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
-- [`New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq`](../CrystallineDefect.lean/06-New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq.md#frag-41711573) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`finrank_crysCocycles_eq_add_neg_jumps`](../CrystallineCocycles.lean/03-finrank_crysCocycles_eq_add_neg_jumps.md#frag-5b3935e7) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`hasJumps_localLattice_summandRep`](../../FirstOrder/TraceRelations.lean/26-hasJumps_localLattice_summandRep.md#frag-2618536f) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`IsCompletionGroup.index_eq_card_range`](22-IsCompletionGroup.index_eq_card_range.md#frag-af61f37e)
+- [`finrank_crysCocycles_eq_add_neg_jumps`](../CrystallineCocycles.lean/03-finrank_crysCocycles_eq_add_neg_jumps.md#frag-5b3935e7) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq`](../CrystallineDefect.lean/06-New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq.md#frag-41711573) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 - [`New.Selmer.normLength_dualDefect_le_of_isSummandClass`](../CrystallineDefect.lean/19-New.Selmer.normLength_dualDefect_le_of_isSummandClass.md#frag-d413603f) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 <!-- /frag:links -->
 

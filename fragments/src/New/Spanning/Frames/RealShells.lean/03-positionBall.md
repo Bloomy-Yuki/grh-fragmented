@@ -41,21 +41,21 @@ content_hash: c66f7f8b5b04
 - [`Shape.BesselIndex`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`notMem_positionBall_of_mem_dyadicShell`](07-notMem_positionBall_of_mem_dyadicShell.md#frag-0e90570d)
-- [`IsCutBessel.setLIntegral_quotientPairing_sq_le`](../RealBandLimits.lean/18-IsCutBessel.setLIntegral_quotientPairing_sq_le.md#frag-0ec1e066) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`IsCutBessel.norm_le_of_mem_positionBall`](../RealBandLimits.lean/16-IsCutBessel.norm_le_of_mem_positionBall.md#frag-67665786) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`IsCutBessel.setLIntegral_quotientPairing_sq_le`](../RealBandLimits.lean/18-IsCutBessel.setLIntegral_quotientPairing_sq_le.md#frag-8b1443cf) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`IsCutBessel.norm_floorForm_zero_le`](../RealBandLimits.lean/22-IsCutBessel.norm_floorForm_zero_le.md#frag-1e88ceaa) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`measurableSet_positionBall`](04-measurableSet_positionBall.md#frag-5bb81b4e)
-- [`IsCutBessel.norm_le_of_mem_positionBall`](../RealBandLimits.lean/16-IsCutBessel.norm_le_of_mem_positionBall.md#frag-67665786) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`isShell_dyadicShell`](19-isShell_dyadicShell.md#frag-db3204ba)
-- [`hasDeepVector_of_notMem`](15-hasDeepVector_of_notMem.md#frag-e47f890c)
+- [`notMem_positionBall_of_mem_dyadicShell`](07-notMem_positionBall_of_mem_dyadicShell.md#frag-0e90570d)
 - [`exists_sq_le_realDepth`](14-exists_sq_le_realDepth.md#frag-e8eb3bff)
+- [`hasDeepVector_of_notMem`](15-hasDeepVector_of_notMem.md#frag-e47f890c)
+- [`isShell_dyadicShell`](19-isShell_dyadicShell.md#frag-db3204ba)
 <!-- /frag:links -->
 
 <a id="frag-43c1b119"></a>
 ## 1 · `positionBall` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9db5d5dcddc9 noted=9db5d5dcddc9 -->

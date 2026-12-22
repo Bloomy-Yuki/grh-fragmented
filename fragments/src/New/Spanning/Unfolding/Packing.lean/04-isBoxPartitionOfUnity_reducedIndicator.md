@@ -46,18 +46,18 @@ content_hash: 1931e623e588
 - [`exists_isResidueDomain`](../../RemainingTerms/Box.lean/06-exists_isResidueDomain.md#frag-b4d2b43f) · `src/New/Spanning/RemainingTerms/Box.lean`
 
 **Used by:**
-- [`tsum_classCutoff_eq_one`](08-tsum_classCutoff_eq_one.md#frag-2715efd1)
-- [`mem_frameBox_of_classCutoff_ne_zero`](06-mem_frameBox_of_classCutoff_ne_zero.md#frag-86bef55b)
-- [`measurable_classCutoff`](18-measurable_classCutoff.md#frag-8f8f6c3d)
-- [`enorm_amplitudeSum_le_orbitBound_top`](../../RemainingTerms/Size.lean/17-enorm_amplitudeSum_le_orbitBound_top.md#frag-acfca881) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`lintegral_boxCutoff_le_of_average`](../../RemainingTerms/SchurTest.lean/11-lintegral_boxCutoff_le_of_average.md#frag-b1972480) · `src/New/Spanning/RemainingTerms/SchurTest.lean`
+- [`enorm_amplitudeSum_le_orbitBound_top`](../../RemainingTerms/Size.lean/17-enorm_amplitudeSum_le_orbitBound_top.md#frag-acfca881) · `src/New/Spanning/RemainingTerms/Size.lean`
+- [`mem_frameBox_of_classCutoff_ne_zero`](06-mem_frameBox_of_classCutoff_ne_zero.md#frag-86bef55b)
+- [`tsum_classCutoff_eq_one`](08-tsum_classCutoff_eq_one.md#frag-2715efd1)
+- [`measurable_classCutoff`](18-measurable_classCutoff.md#frag-8f8f6c3d)
 <!-- /frag:links -->
 
 <a id="frag-472ba7e2"></a>
 ## 1 · `isBoxPartitionOfUnity_reducedIndicator` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fea2acb96271 noted=fea2acb96271 -->

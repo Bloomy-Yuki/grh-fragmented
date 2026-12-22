@@ -48,7 +48,7 @@ content_hash: 93815feaa0de
 ## 1 · `integrable_extendToAdeles` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=20d3b6988c46 noted=20d3b6988c46 -->

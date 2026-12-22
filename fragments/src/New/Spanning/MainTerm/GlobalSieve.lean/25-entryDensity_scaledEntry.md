@@ -51,7 +51,7 @@ content_hash: a0c51cb2ca58
 ## 1 · `entryDensity_scaledEntry` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=83ad77f0da50 noted=83ad77f0da50 -->

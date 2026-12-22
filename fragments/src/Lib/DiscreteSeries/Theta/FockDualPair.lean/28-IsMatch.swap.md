@@ -50,7 +50,7 @@ content_hash: 0318d9274c66
 ## 1 · `IsMatch.swap` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=51bc458622c8 noted=51bc458622c8 -->

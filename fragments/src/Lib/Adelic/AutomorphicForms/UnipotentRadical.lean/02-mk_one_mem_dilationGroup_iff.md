@@ -40,10 +40,10 @@ content_hash: 453edc9f879f
 - [`dilationGroup`](../../Reduction/FirstMinimumShortBases.lean/07-dilationGroup.md#frag-e3afd580) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 
 **Used by:**
-- [`mem_dilationGroup_of_eq_radicalElem`](18-mem_dilationGroup_of_eq_radicalElem.md#frag-153b9c4d)
-- [`mk_one_mem_unipotentRadical`](07-mk_one_mem_unipotentRadical.md#frag-3b0967c9)
-- [`mem_unipotentRadical_iff`](05-mem_unipotentRadical_iff.md#frag-45e33957)
 - [`mem_dilationGroup_of_ratEmbed_mem_radical`](../Cuspidality.lean/07-mem_dilationGroup_of_ratEmbed_mem_radical.md#frag-893e60e2) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`mem_unipotentRadical_iff`](05-mem_unipotentRadical_iff.md#frag-45e33957)
+- [`mk_one_mem_unipotentRadical`](07-mk_one_mem_unipotentRadical.md#frag-3b0967c9)
+- [`mem_dilationGroup_of_eq_radicalElem`](18-mem_dilationGroup_of_eq_radicalElem.md#frag-153b9c4d)
 - [`eq_radicalElem_of_mem_dilationGroup`](20-eq_radicalElem_of_mem_dilationGroup.md#frag-ea06ce0e)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 453edc9f879f
 ## 1 · `mk_one_mem_dilationGroup_iff` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2515dad23f41 noted=2515dad23f41 -->

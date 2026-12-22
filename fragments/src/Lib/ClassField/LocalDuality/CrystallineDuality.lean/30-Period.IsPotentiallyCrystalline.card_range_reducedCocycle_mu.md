@@ -54,7 +54,7 @@ content_hash: faab2a152f42
 ## 1 · `Period.IsPotentiallyCrystalline.card_range_reducedCocycle_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=afd92c6617ba noted=afd92c6617ba -->

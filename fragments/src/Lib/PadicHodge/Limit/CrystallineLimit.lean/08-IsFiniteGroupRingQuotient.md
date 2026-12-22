@@ -49,7 +49,7 @@ content_hash: 280373d1a9ed
 ## 1 · `IsFiniteGroupRingQuotient` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7c4c26551b11 noted=7c4c26551b11 -->

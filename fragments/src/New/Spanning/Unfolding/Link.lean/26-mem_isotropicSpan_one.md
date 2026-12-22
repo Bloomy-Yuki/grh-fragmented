@@ -41,16 +41,16 @@ content_hash: 4134dfd5b25d
 - [`isotropicSpan`](19-isotropicSpan-and-5-more.md#frag-ec4cff1e)
 
 **Used by:**
-- [`mulVec_mem_isotropicSpan_one`](../TermStructure.lean/48-mulVec_mem_isotropicSpan_one-and-1-more.md#frag-13d1b396) · `src/New/Spanning/Unfolding/TermStructure.lean`
 - [`mulVec_sub_mem_colSpan_isotropicFramePair`](../../RemainingTerms/Gain.lean/20-mulVec_sub_mem_colSpan_isotropicFramePair.md#frag-28b98e21) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`mem_commonIsotropic`](29-mem_commonIsotropic.md#frag-ecc4e840)
+- [`mulVec_mem_isotropicSpan_one`](../TermStructure.lean/48-mulVec_mem_isotropicSpan_one-and-1-more.md#frag-13d1b396) · `src/New/Spanning/Unfolding/TermStructure.lean`
 <!-- /frag:links -->
 
 <a id="frag-3b0b8878"></a>
 ## 1 · `mem_isotropicSpan_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=760042812c4c noted=760042812c4c -->

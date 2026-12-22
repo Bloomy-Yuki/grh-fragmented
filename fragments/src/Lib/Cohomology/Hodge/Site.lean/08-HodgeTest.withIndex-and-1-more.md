@@ -40,15 +40,15 @@ content_hash: 4119c2bc3286
 - [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
 **Used by:**
-- [`HodgeTest.repr_withIndex_map`](15-HodgeTest.repr_withIndex_map.md#frag-0fa30c9b)
-- [`HodgeTest.withIndex_map_snd_single`](14-HodgeTest.withIndex_map_snd_single.md#frag-5c86ee1a)
 - [`apply_tangent_sub_sum_eq_zero`](../FixedPointFormula.lean/17-apply_tangent_sub_sum_eq_zero.md#frag-b85b8f9c) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`HodgeTest.existsUnique_lift_away`](22-HodgeTest.existsUnique_lift_away.md#frag-c509cd3b)
 - [`map_constMap_eq_of_forall_affine_eq`](../FixedPointFormula.lean/23-map_constMap_eq_of_forall_affine_eq.md#frag-dbc13143) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`HodgeTatePair.existsUnique_hom`](../../../PadicComparison/HodgeTate/Map.lean/33-HodgeTatePair.existsUnique_hom.md#frag-241f2cb7) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`EtaleChart.bijective_pointMap_univPoint`](28-EtaleChart.bijective_pointMap_univPoint.md#frag-ac5d3265)
+- [`HodgeTest.withIndex_map_snd_single`](14-HodgeTest.withIndex_map_snd_single.md#frag-5c86ee1a)
+- [`HodgeTest.repr_withIndex_map`](15-HodgeTest.repr_withIndex_map.md#frag-573a46b6)
+- [`HodgeTest.existsUnique_lift_away`](22-HodgeTest.existsUnique_lift_away.md#frag-c509cd3b)
 - [`exists_basis_forms_lerayHirsch`](../Kunneth.lean/04-exists_basis_forms_lerayHirsch.md#frag-c3d80c53) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
 - [`semilinearOfBasis_single`](09-semilinearOfBasis_single.md#frag-edc3adb2)
+- [`EtaleChart.bijective_pointMap_univPoint`](28-EtaleChart.bijective_pointMap_univPoint.md#frag-ac5d3265)
+- [`HodgeTatePair.existsUnique_hom`](../../../PadicComparison/HodgeTate/Map.lean/33-HodgeTatePair.existsUnique_hom.md#frag-241f2cb7) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-567858d1"></a>

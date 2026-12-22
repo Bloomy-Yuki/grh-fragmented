@@ -42,46 +42,46 @@ content_hash: 17936d878596
 - [`mem_U`](../../../General/Groups/CongruenceSubgroups.lean/20-mem_U.md#frag-a5e5dfa5) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`frameGram_translateByClassReps`](../../../../New/Spanning/Unfolding/Terms.lean/27-frameGram_translateByClassReps.md#frag-06eb490b) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`toBesselH_mem`](03-toBesselH_mem.md#frag-07072f5c)
-- [`Fits`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/02-Fits.md#frag-0d753256) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`gramSchmidtMatrix_besselS_mul`](../../../../New/Spanning/Bessel/Basic.lean/31-gramSchmidtMatrix_besselS_mul.md#frag-1bb2d79b) · `src/New/Spanning/Bessel/Basic.lean`
-- [`translateByClassReps_weylElem_mul`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/05-translateByClassReps_weylElem_mul.md#frag-1d860d60) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`ratToFin_toBesselH`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/08-ratToFin_toBesselH.md#frag-2771d4dc) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`adelicToInf_inclX`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/45-adelicToInf_inclX.md#frag-28da090a) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`filling_fits`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/02-filling_fits.md#frag-2ab1c3ad) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`exists_eq_toBesselH`](04-exists_eq_toBesselH.md#frag-2b10304c)
-- [`exists_classBasis_eq_fromBlocks`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/06-exists_classBasis_eq_fromBlocks.md#frag-2c02df44) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
-- [`inclHFin`](../../../../New/Spanning/Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`enorm_integral_besselS_mul`](../SchurBound.lean/30-enorm_integral_besselS_mul.md#frag-3fad292a) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
-- [`RealPlaceSizes.complexData`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/13-RealPlaceSizes.complexData.md#frag-5f37bb3d) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`termsOver.isIntegral_inl_besselFrame`](../../../../New/Spanning/Unfolding/Packing.lean/11-termsOver.isIntegral_inl_besselFrame.md#frag-5faa81a6) · `src/New/Spanning/Unfolding/Packing.lean`
-- [`lintegral_besselGraph_mul_eq`](../../../../New/Spanning/Bessel/CutTailBound.lean/15-lintegral_besselGraph_mul_eq.md#frag-6479bfa7) · `src/New/Spanning/Bessel/CutTailBound.lean`
-- [`orbitPoint_top_translateByClassReps_inv`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/03-orbitPoint_top_translateByClassReps_inv.md#frag-685ec089) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`range_inclHFin`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/07-range_inclHFin.md#frag-6f40b9d1) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`IsFillingData.testFunction_mulVec`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/14-IsFillingData.testFunction_mulVec.md#frag-734f1e39) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`eq_and_mem_classUnipotent_of_besselS`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/46-eq_and_mem_classUnipotent_of_besselS.md#frag-8116b4fe) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`mem_besselU_of_reduction_eq_one`](../../../../New/Spanning/Unfolding/Moments.lean/27-mem_besselU_of_reduction_eq_one.md#frag-8787b5d4) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`exists_besselU_mul_toBesselH`](05-exists_besselU_mul_toBesselH.md#frag-8887ec03)
-- [`map_embedH_mconv_dirac`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/12-norm_apply_le_one_of_sq_add_sq_lt_one-and-1-more.md#frag-8ddbf64d) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`adelicEquiv_inclX`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/05-adelicEquiv_inclX.md#frag-8e6c64ad) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`classBasis`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/09-classBasis.md#frag-9f8e2876) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`classCoord_conj_splitGram`](../../../../New/Spanning/Unfolding/Terms.lean/25-classCoord_conj_splitGram.md#frag-a68e1812) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`frameImage_translateByClassReps`](../../../../New/Spanning/Unfolding/Terms.lean/26-frameImage_translateByClassReps.md#frag-b9d468df) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`enorm_integral_besselS_mul`](../SchurBound.lean/30-enorm_integral_besselS_mul.md#frag-3fad292a) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
 - [`instance : (volume.map (embedH (𝔰`](../../Bruhat/FloorFibre.lean/24-instance-volume.map-embedH-s.md#frag-b9e6b71d) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
-- [`adelicToFin_adelicEquiv_inclX`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/44-coe_adelicEquiv_inclX-and-5-more.md#frag-cf02b682) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
-- [`translateByClassReps_mem_floorGroup`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/02-translateByClassReps_inv_mul_mul-and-1-more.md#frag-ed125548) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`orthoFrame_besselS_mul`](../../../../New/Spanning/Bessel/Basic.lean/25-orthoFrame_besselS_mul.md#frag-f075ac48) · `src/New/Spanning/Bessel/Basic.lean`
+- [`gramSchmidtMatrix_besselS_mul`](../../../../New/Spanning/Bessel/Basic.lean/31-gramSchmidtMatrix_besselS_mul.md#frag-1bb2d79b) · `src/New/Spanning/Bessel/Basic.lean`
+- [`lintegral_besselGraph_mul_eq`](../../../../New/Spanning/Bessel/CutTailBound.lean/15-lintegral_besselGraph_mul_eq.md#frag-6479bfa7) · `src/New/Spanning/Bessel/CutTailBound.lean`
+- [`map_embedH_mconv_dirac`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/12-norm_apply_le_one_of_sq_add_sq_lt_one-and-1-more.md#frag-8ddbf64d) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`RealPlaceSizes.complexData`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/13-RealPlaceSizes.complexData.md#frag-5f37bb3d) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`translateByClassReps_mem_floorGroup`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/02-translateByClassReps_inv_mul_mul-and-1-more.md#frag-ed125548) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`orbitPoint_top_translateByClassReps_inv`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/03-orbitPoint_top_translateByClassReps_inv.md#frag-685ec089) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`translateByClassReps_weylElem_mul`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/05-translateByClassReps_weylElem_mul.md#frag-1d860d60) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`IsFillingData.testFunction_mulVec`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/14-IsFillingData.testFunction_mulVec.md#frag-734f1e39) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`classCoord_eq_fromBlocks`](../../../../New/Spanning/RemainingTerms/BorderedDeterminant.lean/07-classCoord_eq_fromBlocks.md#frag-ff874342) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`range_inclHFin`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/07-range_inclHFin.md#frag-6f40b9d1) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`ratToFin_toBesselH`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/08-ratToFin_toBesselH.md#frag-2771d4dc) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`classBasis`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/09-classBasis.md#frag-9f8e2876) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`eq_and_mem_classUnipotent_of_besselS`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/46-eq_and_mem_classUnipotent_of_besselS.md#frag-8116b4fe) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`exists_besselS_mem_termsOver`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/49-exists_besselS_mem_termsOver.md#frag-f9a44890) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`inclHFin_sub_one_eq`](../../../../New/Spanning/Unfolding/Climbing.lean/21-inclHFin_sub_one_eq.md#frag-fecd70bd) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`classCoord_eq_fromBlocks`](../../../../New/Spanning/RemainingTerms/BorderedDeterminant.lean/07-classCoord_eq_fromBlocks.md#frag-ff874342) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`exists_classBasis_eq_fromBlocks`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/06-exists_classBasis_eq_fromBlocks.md#frag-2c02df44) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`filling_fits`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/02-filling_fits.md#frag-2ab1c3ad) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`mem_besselU_of_reduction_eq_one`](../../../../New/Spanning/Unfolding/Moments.lean/27-mem_besselU_of_reduction_eq_one.md#frag-8787b5d4) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`termsOver.isIntegral_inl_besselFrame`](../../../../New/Spanning/Unfolding/Packing.lean/11-termsOver.isIntegral_inl_besselFrame.md#frag-5faa81a6) · `src/New/Spanning/Unfolding/Packing.lean`
+- [`Fits`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/02-Fits.md#frag-0d753256) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`adelicToFin_adelicEquiv_inclX`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/44-coe_adelicEquiv_inclX-and-5-more.md#frag-cf02b682) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`adelicToInf_inclX`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/45-adelicToInf_inclX.md#frag-28da090a) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`adelicEquiv_inclX`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/05-adelicEquiv_inclX.md#frag-8e6c64ad) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`inclHFin`](../../../../New/Spanning/Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`classCoord_conj_splitGram`](../../../../New/Spanning/Unfolding/Terms.lean/25-classCoord_conj_splitGram.md#frag-a68e1812) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`frameImage_translateByClassReps`](../../../../New/Spanning/Unfolding/Terms.lean/26-frameImage_translateByClassReps.md#frag-b9d468df) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`frameGram_translateByClassReps`](../../../../New/Spanning/Unfolding/Terms.lean/27-frameGram_translateByClassReps.md#frag-06eb490b) · `src/New/Spanning/Unfolding/Terms.lean`
 <!-- /frag:links -->
 
 <a id="frag-2923d17c"></a>
 ## 1 · `toBesselH` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e88ac7b2c3ce noted=e88ac7b2c3ce -->

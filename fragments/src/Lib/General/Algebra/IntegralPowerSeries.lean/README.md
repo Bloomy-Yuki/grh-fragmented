@@ -28,7 +28,7 @@
 | 16 | [`subst_rescale_eq_subst_smul`](16-subst_rescale_eq_subst_smul.md) | lemma | 282–291 | — | — | ⬜ | *not described yet* |
 | 17 | [`New.jet_rename`](17-New.jet_rename.md) | lemma | 294–310 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../../../CM/Sigma/Basic.lean/README.md) · [Basic.lean](../../../GLn/SchurModule/Basic.lean/README.md) · [AdicCompletion.lean](../AdicCompletion.lean/README.md)
+**Uses files:** [`src/Lib/CM/Sigma/Basic.lean`](../../../CM/Sigma/Basic.lean/README.md) · [`src/Lib/GLn/SchurModule/Basic.lean`](../../../GLn/SchurModule/Basic.lean/README.md) · [`src/Lib/General/Algebra/AdicCompletion.lean`](../AdicCompletion.lean/README.md)
 
-**Used by files:** [Doubling.lean](../../../CM/Integrality/Doubling.lean/README.md) · [CupOrthogonalityBounds.lean](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/README.md)
+**Used by files:** [`src/Lib/CM/Integrality/Doubling.lean`](../../../CM/Integrality/Doubling.lean/README.md) · [`src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/README.md)
 <!-- /frag:index -->

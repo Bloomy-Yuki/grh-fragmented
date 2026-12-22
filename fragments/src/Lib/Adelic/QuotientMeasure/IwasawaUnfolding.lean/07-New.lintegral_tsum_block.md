@@ -42,8 +42,8 @@ content_hash: "951284778658"
 - [`lintegral_orbitMeasure_lintegral`](../Basic.lean/14-lintegral_orbitMeasure_lintegral.md#frag-90e570f6) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
-- [`New.integral_tsum_eq_integral_tsum_block`](09-New.integral_tsum_eq_integral_tsum_block.md#frag-080fb112)
 - [`New.lintegral_tsum_enorm_block`](08-New.lintegral_tsum_enorm_block.md#frag-914fbc3a)
+- [`New.integral_tsum_eq_integral_tsum_block`](09-New.integral_tsum_eq_integral_tsum_block.md#frag-080fb112)
 <!-- /frag:links -->
 
 <a id="frag-4c20d7f2"></a>

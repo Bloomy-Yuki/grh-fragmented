@@ -24,7 +24,7 @@
 | 12 | [`exists_gl_map_eq_of_fixed`](12-exists_gl_map_eq_of_fixed.md) | lemma | 214–228 | — | — | ⬜ | *not described yet* |
 | 13 | [`twistedNorm_diagGL`](13-twistedNorm_diagGL.md) | lemma | 231–248 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Defs.lean](../../../GaloisRep/BaseChange/Defs.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/BaseChange/Defs.lean`](../../../GaloisRep/BaseChange/Defs.lean/README.md)
 
-**Used by files:** [TameActions.lean](../../../GaloisRep/Hilbert90/TameActions.lean/README.md) · [IdempotentRadical.lean](../IdempotentRadical.lean/README.md) · [CuspidalFunctions.lean](../../../LocalGL/Green/CuspidalFunctions.lean/README.md) · [FlatClosure.lean](../../../Shimura/ThetaModuli/FlatClosure.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Hilbert90/TameActions.lean`](../../../GaloisRep/Hilbert90/TameActions.lean/README.md) · [`src/Lib/General/LinearAlgebra/IdempotentRadical.lean`](../IdempotentRadical.lean/README.md) · [`src/Lib/LocalGL/Green/CuspidalFunctions.lean`](../../../LocalGL/Green/CuspidalFunctions.lean/README.md) · [`src/Lib/Shimura/ThetaModuli/FlatClosure.lean`](../../../Shimura/ThetaModuli/FlatClosure.lean/README.md)
 <!-- /frag:index -->

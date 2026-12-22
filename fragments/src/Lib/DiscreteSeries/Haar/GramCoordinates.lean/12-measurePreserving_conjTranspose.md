@@ -47,7 +47,7 @@ content_hash: e352575869f4
 ## 1 · `measurePreserving_conjTranspose` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ea44e55ccc45 noted=ea44e55ccc45 -->

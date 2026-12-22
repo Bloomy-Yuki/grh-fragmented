@@ -40,6 +40,7 @@ content_hash: 7370be28529c
 - [`AlgForm`, `algFormRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`Kernel.lift`](10-Kernel.lift.md#frag-7bcf3007)
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
+- [`classIntegral_map_mul_right`](../../../Adelic/Hecke/ClassSums.lean/23-classIntegral_add-and-1-more.md#frag-64a4f1bc) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`Kernel.integrand_mem_smoothInvariants`](09-Kernel.integrand_mem_smoothInvariants.md#frag-c085e44f)
 
 **Used by:**
@@ -51,7 +52,7 @@ content_hash: 7370be28529c
 ## 1 · `Kernel.lift_equivariant` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=102006a9315c noted=102006a9315c -->
@@ -66,7 +67,7 @@ lemma Kernel.lift_equivariant (a : Gf E n) (b : Gf E n') (Φ : S) (φ : AlgForm 
       ((algFormRep κ e a φ).val g) = k.jetMap (k.ω (g * a, h * b) Φ) (φ.val (g * a)) := by simp
   exact classIntegral_map_mul_right (.id _) a (k.integrand_mem_smoothInvariants Φ φ (h * b)) h_shift
 ```
-<sub>`frag:3ed42dfd` · L231–239 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`AlgForm`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`Kernel.lift`](10-Kernel.lift.md#frag-7bcf3007), [`algFormRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`Kernel.integrand_mem_smoothInvariants`](09-Kernel.integrand_mem_smoothInvariants.md#frag-c085e44f)</sub>
+<sub>`frag:3ed42dfd` · L231–239 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`AlgForm`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`Kernel.lift`](10-Kernel.lift.md#frag-7bcf3007), [`algFormRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`classIntegral_map_mul_right`](../../../Adelic/Hecke/ClassSums.lean/23-classIntegral_add-and-1-more.md#frag-64a4f1bc), [`Kernel.integrand_mem_smoothInvariants`](09-Kernel.integrand_mem_smoothInvariants.md#frag-c085e44f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

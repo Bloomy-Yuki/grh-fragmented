@@ -41,11 +41,11 @@ content_hash: ec2dff3bc1e9
 - [`continuous_of_equivariant_emb`](04-continuous_of_equivariant_emb.md#frag-99849dfb)
 
 **Used by:**
-- [`exists_inertia_cyclotomicChar_eq`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/06-exists_inertia_cyclotomicChar_eq.md#frag-133bba2a) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`exists_inducesPlace`](../DecompositionCompletion.lean/12-exists_inducesPlace.md#frag-47ee671c) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`artinMap_map_adeleNorm`](../../Global/ArtinMap.lean/13-artinMap_map_adeleNorm.md#frag-7b8793e4) · `src/Lib/ClassField/Global/ArtinMap.lean`
 - [`exists_isProGalois_ker_of_isCyclic`](../../Global/NormTheorems.lean/04-exists_isProGalois_ker_of_isCyclic.md#frag-b3c9a764) · `src/Lib/ClassField/Global/NormTheorems.lean`
 - [`isNormCompatible`](../../Local/ArtinMap.lean/18-isNormCompatible.md#frag-d7d9c9db) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`exists_inducesPlace`](../DecompositionCompletion.lean/12-exists_inducesPlace.md#frag-47ee671c) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`exists_inertia_cyclotomicChar_eq`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/06-exists_inertia_cyclotomicChar_eq.md#frag-133bba2a) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 <!-- /frag:links -->
 
 <a id="frag-777a1fc0"></a>

@@ -41,9 +41,9 @@ content_hash: 0a37d3fc7131
 - [`positionIsometry`](17-positionVec-and-1-more.md#frag-e2507f0a)
 
 **Used by:**
-- [`exists_intDiagonal_mul_positionIsometry`](33-exists_intDiagonal_mul_positionIsometry.md#frag-1f072cf3)
-- [`IsSteep.isPosition`](30-IsSteep.isPosition.md#frag-551a7f31)
 - [`AreSeparatedNodes.norm_positionIsometry_le`](24-AreSeparatedNodes.norm_positionIsometry_le.md#frag-995f28d4)
+- [`IsSteep.isPosition`](30-IsSteep.isPosition.md#frag-551a7f31)
+- [`exists_intDiagonal_mul_positionIsometry`](33-exists_intDiagonal_mul_positionIsometry.md#frag-1f072cf3)
 - [`IsSteep.exists_isStationary`](35-IsSteep.exists_isStationary.md#frag-d5c6be1e)
 - [`IsSteep.gram_positionIsometry_inr`](29-IsSteep.gram_positionIsometry_inr.md#frag-c61cf49a)
 <!-- /frag:links -->

@@ -40,15 +40,15 @@ content_hash: 8c7b9210f6bd
 - [`New.derivWeierstrassP_eq_zero_iff`](36-New.derivWeierstrassP_eq_zero_iff.md#frag-a7aa7c57)
 
 **Used by:**
-- [`constantCoeff_translatedY_subst_linearSeries`](../../Integrality/LogTheta.lean/27-constantCoeff_translatedY_subst_linearSeries-and-1-more.md#frag-2d1af0b0) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`reducedOrder_translatedX`](../../FormalGroup/InseparableDegree.lean/10-reducedOrder_translatedX.md#frag-7d364452) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
+- [`constantCoeff_translatedY_subst_linearSeries`](../../Integrality/LogTheta.lean/27-constantCoeff_translatedY_subst_linearSeries-and-1-more.md#frag-2d1af0b0) · `src/Lib/CM/Integrality/LogTheta.lean`
 <!-- /frag:links -->
 
 <a id="frag-6cb23f44"></a>
 ## 1 · `translatedY_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9fd9d9c5f163 noted=9fd9d9c5f163 -->

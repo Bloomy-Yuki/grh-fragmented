@@ -27,7 +27,7 @@
 | 15 | [`DescentsVanish.of_isEmpty`](15-DescentsVanish.of_isEmpty.md) | lemma | 444–452 | — | — | ⬜ | *not described yet* |
 | 16 | [`descentsVanish_add_planes`](16-descentsVanish_add_planes.md) | lemma | 455–506 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ComplexPlace.lean](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/README.md) · [LagrangianZeroTerms.lean](../../../../Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean/README.md) · [GluedLattices.lean](../../ComparisonOperator/GluedLattices.lean/README.md) · [BottomOfTower.lean](../BottomOfTower.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/README.md) · [`src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`](../../../../Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean/README.md) · [`src/New/OneLift/ComparisonOperator/GluedLattices.lean`](../../ComparisonOperator/GluedLattices.lean/README.md) · [`src/New/OneLift/FalseLifts/BottomOfTower.lean`](../BottomOfTower.lean/README.md)
 
-**Used by files:** [PeriodsOfFalseLifts.lean](../PeriodsOfFalseLifts.lean/README.md)
+**Used by files:** [`src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`](../PeriodsOfFalseLifts.lean/README.md)
 <!-- /frag:index -->

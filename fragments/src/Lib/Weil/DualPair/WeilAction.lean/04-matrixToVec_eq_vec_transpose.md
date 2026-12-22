@@ -46,7 +46,7 @@ content_hash: e8ccc611e5ca
 ## 1 · `matrixToVec_eq_vec_transpose` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1e5a7f50a171 noted=1e5a7f50a171 -->

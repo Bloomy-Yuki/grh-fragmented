@@ -54,7 +54,7 @@ content_hash: b981f9ae3c49
 ## 1 · `z_smul_map_mem_smallPart` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bb4f2e269af9 noted=bb4f2e269af9 -->

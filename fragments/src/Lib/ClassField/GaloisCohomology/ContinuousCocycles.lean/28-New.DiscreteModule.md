@@ -38,88 +38,88 @@ content_hash: a7d276d26286
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`finite_Z1`](../../LocalDuality/KummerFiniteness.lean/10-finite_Z1.md#frag-0671464f) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
-- [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](../../GreenbergWiles/CocycleCounts.lean/22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md#frag-0682f6ea) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`exists_mem_trivialisedCocycles_of_mem_ker`](../../GreenbergWiles/CocycleCounts.lean/09-exists_mem_trivialisedCocycles_of_mem_ker.md#frag-09a256f1) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_card_dvd`](../../LocalDuality/CrystallineDuality.lean/35-Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_.md#frag-0c984b8b) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`instance : CoeSort (DiscreteModule R Γ) Type`, `coboundary`, `restrictAlong`, `restrictTo`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-ad9049d4)
 - [`submodule`](32-submodule.md#frag-1348eb35)
-- [`code`](../ShapiroCorestriction.lean/01-imports.md#frag-14066b72) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
-- [`code`](../../LocalDuality/DualityInequality.lean/01-imports.md#frag-170f3cf9) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`devissage_induction`](../../../General/Algebra/CartanMap.lean/11-devissage_induction.md#frag-1b3b8711) · `src/Lib/General/Algebra/CartanMap.lean`
-- [`reductions`](../../GreenbergWiles/RelationsModL.lean/03-reductions-and-1-more.md#frag-1f6e0647) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
-- [`restrictAlong`, `restrictTo`, `coboundary`, `instance : CoeSort (DiscreteModule R Γ) Type`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-204d40cc)
-- [`torsionAction`, `DiscreteModule.torsion`](../../GreenbergWiles/RelationsModL.lean/08-DiscreteModule.torsion-and-1-more.md#frag-2213c0a3) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
-- [`QZChar.exists_eq_cyclicClass_of_resH2_eq_zero`](../KummerCyclicClasses.lean/22-QZChar.exists_eq_cyclicClass_of_resH2_eq_zero.md#frag-24665466) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
-- [`symbolIntertwiningMap`](../../GreenbergWiles/CocycleCounts.lean/06-symbolIntertwiningMap.md#frag-285e4d6f) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_hasFewCocycles`](../../GreenbergWiles/CocycleCounts.lean/19-New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_h.md#frag-29f29556) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`New.IsLargeLevel.SplitPlaces.card_trivialised_eq_of_map_range_eq_top`](../../GreenbergWiles/CocycleCounts.lean/17-New.IsLargeLevel.SplitPlaces.card_trivialised_eq_of_map_rang.md#frag-34038359) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`isHigmanProjective_of_coprime_index`](../../../General/Algebra/CartanMap.lean/09-isHigmanProjective_of_coprime_index.md#frag-37f67a06) · `src/Lib/General/Algebra/CartanMap.lean`
-- [`Pairing.isCupCoboundary_of_eq_coboundary`](../../../../New/Congruences/Lifting/CupProductBound.lean/12-Pairing.isCupCoboundary_of_eq_coboundary.md#frag-385038be) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`finite_cocycles_unramified_outside`](../../GreenbergWiles/SelmerLevels.lean/08-finite_cocycles_unramified_outside.md#frag-3b62ecca) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
-- [`tateTwistPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/20-tateTwistPlus.md#frag-3fda279a) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
-- [`finite_selmerModule`](../../../../New/Congruences/Selmer/OneSystem.lean/08-finite_selmerModule.md#frag-42bd4cea) · `src/New/Congruences/Selmer/OneSystem.lean`
-- [`FiniteKilledFixedInj.left_of_isShortExact`](../../../General/Algebra/CartanMap.lean/07-FiniteKilledFixedInj.left_of_isShortExact.md#frag-450434be) · `src/Lib/General/Algebra/CartanMap.lean`
-- [`RelationSetting`](../../GreenbergWiles/Relations.lean/03-RelationSetting.md#frag-4b97ca99) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
-- [`Period.dual_reduction_equivariant`](../../LocalDuality/CrystallineDuality.lean/34-Period.dual_reduction_equivariant.md#frag-4c0bd836) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanProjective`](../../GreenbergWiles/CocycleCounts.lean/12-New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanPro.md#frag-4d39e35a) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`DiscreteModule.Z1.eq_zero_on_decompGroup`](../../GreenbergWiles/SelmerLevels.lean/06-DiscreteModule.Z1.eq_zero_on_decompGroup.md#frag-4e2265dc) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
-- [`selmerZ1.finite_unramified_cocycles`](../../GreenbergWiles/SelmerLevels.lean/09-selmerZ1.finite_unramified_cocycles.md#frag-4fb280a3) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
-- [`Period.IsPotentiallyCrystalline.exists_twist_jump_pos`](../../LocalDuality/CrystallineDuality.lean/28-Period.IsPotentiallyCrystalline.exists_twist_jump_pos.md#frag-51c96f4c) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`apply_restrictAlong_eq_of_inv_mul_mem`](../../../General/Algebra/CartanMap.lean/29-apply_restrictAlong_eq_of_inv_mul_mem.md#frag-53c3ad3e) · `src/Lib/General/Algebra/CartanMap.lean`
-- [`reductionModule`](../../../../New/Congruences/Selmer/Count.lean/03-reductionModule-and-1-more.md#frag-5685fc0f) · `src/New/Congruences/Selmer/Count.lean`
-- [`exists_isShortExact_permModule`](../../../General/Algebra/CartanMap.lean/20-exists_isShortExact_permModule.md#frag-5a8888e8) · `src/Lib/General/Algebra/CartanMap.lean`
-- [`apply_eq_of_equiv`](../../../General/Algebra/CartanMap.lean/28-apply_eq_of_equiv.md#frag-5e51f518) · `src/Lib/General/Algebra/CartanMap.lean`
-- [`mem_range_symbolIntertwiningMap`](../../GreenbergWiles/CocycleCounts.lean/07-mem_range_symbolIntertwiningMap.md#frag-601d09ba) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`permModule`](../../../General/Algebra/CartanMap.lean/05-permModule.md#frag-645a890e) · `src/Lib/General/Algebra/CartanMap.lean`
-- [`pairingAnnihilator`, `unitsModule`](../KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-676d3b9c) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
-- [`FiniteKilledFixedInj.isHigmanProjective_of_coprime`](../../../General/Algebra/CartanMap.lean/10-FiniteKilledFixedInj.isHigmanProjective_of_coprime.md#frag-681e176b) · `src/Lib/General/Algebra/CartanMap.lean`
-- [`FiniteKilledFixedInj.right_of_isShortExact`](../../../General/Algebra/CartanMap.lean/08-FiniteKilledFixedInj.right_of_isShortExact.md#frag-68c67891) · `src/Lib/General/Algebra/CartanMap.lean`
-- [`Hom.mapZ1`](38-Hom.mapZ1.md#frag-6976854a)
-- [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_isHigmanProjective`](../../GreenbergWiles/CocycleCounts.lean/13-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_isHigmanProje.md#frag-6f58a421) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`New.DiscreteModule.trivialisedCocycles.fst_injective`](../../GreenbergWiles/CocycleCounts.lean/18-New.DiscreteModule.trivialisedCocycles.fst_injective.md#frag-70d38646) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`New.Selmer.evenClasses_eventually_eq_two_nsmul`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/10-New.Selmer.evenClasses_eventually_eq_two_nsmul.md#frag-72542330) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`code`](../../GreenbergWiles/SplitPrimeReciprocity.lean/12-eq_one_or_isComplexConj.md#frag-7b3198c3) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
-- [`IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective`](../../../General/Algebra/CartanMap.lean/31-IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective.md#frag-7c0a01b5) · `src/Lib/General/Algebra/CartanMap.lean`
-- [`exists_diagonalPermModule_isHigmanProjective`](../../../General/Algebra/CartanMap.lean/17-exists_diagonalPermModule_isHigmanProjective.md#frag-7c62df94) · `src/Lib/General/Algebra/CartanMap.lean`
-- [`finite_relations`](../../GreenbergWiles/Relations.lean/08-finite_relations.md#frag-7f6df0ff) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
-- [`cocycles`](../../GreenbergWiles/Relations.lean/04-cocycles-and-1-more.md#frag-823ec41b) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
-- [`diagonalPermModule`](../../../General/Algebra/CartanMap.lean/13-diagonalPermModule.md#frag-8385797a) · `src/Lib/General/Algebra/CartanMap.lean`
-- [`torsion_le_ker_of_map_act_eq`](../../GreenbergWiles/CocycleCounts.lean/08-torsion_le_ker_of_map_act_eq.md#frag-90b57e3e) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`FiniteKilledFixedInj`](../../../General/Algebra/CartanMap.lean/06-FiniteKilledFixedInj.md#frag-90fb177f) · `src/Lib/General/Algebra/CartanMap.lean`
-- [`nsmul_zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/15-nsmul_zmodPowToUnits.md#frag-94dc992d) · `src/Lib/PadicHodge/BlochKato.lean`
-- [`New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_restrictTo`](../../GreenbergWiles/CocycleCounts.lean/20-New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_r.md#frag-94f629bb) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`DiscreteModule.cartierDual`](../KummerCyclicClasses.lean/10-DiscreteModule.cartierDual.md#frag-979fb578) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
-- [`apply_diagonalPermModule_eq_of_affine`](../../../General/Algebra/CartanMap.lean/30-apply_diagonalPermModule_eq_of_affine.md#frag-9a141b2a) · `src/Lib/General/Algebra/CartanMap.lean`
-- [`Period.IsCupOrthogonal`](../../LocalDuality/CrystallineDuality.lean/27-Period.IsCupOrthogonal.md#frag-9c574570) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`New.IsLargeLevel.SplitPlaces.card_trivialised_restrict_of_isHigmanProjective`](../../GreenbergWiles/CocycleCounts.lean/16-New.IsLargeLevel.SplitPlaces.card_trivialised_restrict_of_is.md#frag-9ffa47ae) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`HoldsCorestrictions`](../ShapiroCorestriction.lean/17-HoldsCorestrictions.md#frag-a00f36c5) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
-- [`funModule`](36-funModule-and-1-more.md#frag-a18df1c0)
-- [`exists_openNormalSubgroup_forall_eq_zero`](../../../../New/Congruences/Selmer/OneSystem.lean/17-exists_openNormalSubgroup_forall_eq_zero.md#frag-a51295ee) · `src/New/Congruences/Selmer/OneSystem.lean`
-- [`card_mul_card_le_of_le_pairingAnnihilator`](../../LocalDuality/DualityInequality.lean/06-card_mul_card_le_of_le_pairingAnnihilator.md#frag-ad1bed37) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`FiniteKilledFixedInj.diagonalPermModule`](../../../General/Algebra/CartanMap.lean/15-FiniteKilledFixedInj.diagonalPermModule.md#frag-aead9b8f) · `src/Lib/General/Algebra/CartanMap.lean`
-- [`code`](../../GreenbergWiles/SelmerRelations.lean/01-imports.md#frag-b07f79d7) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
-- [`IsMultiplicative`](../../../General/Algebra/CartanMap.lean/27-IsMultiplicative.md#frag-b4aebe53) · `src/Lib/General/Algebra/CartanMap.lean`
-- [`TrivialOn`, `IsHigmanProjective`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116) · `src/Lib/General/Algebra/CartanMap.lean`
-- [`Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal`](../../LocalDuality/CrystallineDuality.lean/36-Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal.md#frag-cd068dc0) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`New.Selmer.relLength_le_of_comesFromClass`](../../../../New/Congruences/LocalLoss/TateDualBound.lean/05-New.Selmer.relLength_le_of_comesFromClass.md#frag-d272cbbc) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
-- [`Period.IsPotentiallyCrystalline.card_range_reducedCocycle_mul`](../../LocalDuality/CrystallineDuality.lean/30-Period.IsPotentiallyCrystalline.card_range_reducedCocycle_mu.md#frag-d39bb0c9) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`cupProduct_flip`](../KummerCyclicClasses.lean/13-cupProduct_flip.md#frag-da052809) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
-- [`QZChar.exists_corestrictH0_eq_of_cyclicClass_eq_zero`](../KummerCyclicClasses.lean/23-QZChar.exists_corestrictH0_eq_of_cyclicClass_eq_zero.md#frag-dbebc713) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
-- [`code`](../../GreenbergWiles/SelmerLevels.lean/01-imports.md#frag-e2eaa141) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`quotient`](34-quotient.md#frag-e2fea1b9)
-- [`code`](../../GreenbergWiles/SplitPrimeReciprocity.lean/01-imports.md#frag-e9afc74f) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
-- [`valuation_smul_div_sub_lt_one`](../../Local/ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-f1528acf) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`isHigmanProjective_diagonalPermModule`](../../../General/Algebra/CartanMap.lean/16-isHigmanProjective_diagonalPermModule.md#frag-f2609dc5) · `src/Lib/General/Algebra/CartanMap.lean`
-- [`TrivialOn.conj_apply_eq_of_mk_eq`](../../../General/Algebra/CartanMap.lean/03-TrivialOn.conj_apply_eq_of_mk_eq.md#frag-f2e5a39a) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`funModule`](36-funModule-and-1-more.md#frag-a18df1c0)
+- [`Hom.mapZ1`](38-Hom.mapZ1.md#frag-6976854a)
+- [`unitsModule`, `pairingAnnihilator`](../KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`DiscreteModule.cartierDual`](../KummerCyclicClasses.lean/10-DiscreteModule.cartierDual.md#frag-979fb578) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`cupProduct_flip`](../KummerCyclicClasses.lean/13-cupProduct_flip.md#frag-da052809) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`QZChar.exists_eq_cyclicClass_of_resH2_eq_zero`](../KummerCyclicClasses.lean/22-QZChar.exists_eq_cyclicClass_of_resH2_eq_zero.md#frag-24665466) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`QZChar.exists_corestrictH0_eq_of_cyclicClass_eq_zero`](../KummerCyclicClasses.lean/23-QZChar.exists_corestrictH0_eq_of_cyclicClass_eq_zero.md#frag-dbebc713) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [commands](../ShapiroCorestriction.lean/01-imports.md#frag-14066b72) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`HoldsCorestrictions`](../ShapiroCorestriction.lean/17-HoldsCorestrictions.md#frag-a00f36c5) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`symbolIntertwiningMap`](../../GreenbergWiles/CocycleCounts.lean/06-symbolIntertwiningMap.md#frag-285e4d6f) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`mem_range_symbolIntertwiningMap`](../../GreenbergWiles/CocycleCounts.lean/07-mem_range_symbolIntertwiningMap.md#frag-601d09ba) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`torsion_le_ker_of_map_act_eq`](../../GreenbergWiles/CocycleCounts.lean/08-torsion_le_ker_of_map_act_eq.md#frag-90b57e3e) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`exists_mem_trivialisedCocycles_of_mem_ker`](../../GreenbergWiles/CocycleCounts.lean/09-exists_mem_trivialisedCocycles_of_mem_ker.md#frag-09a256f1) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanProjective`](../../GreenbergWiles/CocycleCounts.lean/12-New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanPro.md#frag-4d39e35a) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_isHigmanProjective`](../../GreenbergWiles/CocycleCounts.lean/13-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_isHigmanProje.md#frag-6f58a421) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
 - [`New.IsLargeLevel.SplitPlaces.card_trivialisedCocycles_eq_of_isHigmanProjective`](../../GreenbergWiles/CocycleCounts.lean/14-New.IsLargeLevel.SplitPlaces.card_trivialisedCocycles_eq_of_.md#frag-f30321f3) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`New.IsLargeLevel.SplitPlaces.card_trivialised_restrict_of_isHigmanProjective`](../../GreenbergWiles/CocycleCounts.lean/16-New.IsLargeLevel.SplitPlaces.card_trivialised_restrict_of_is.md#frag-9ffa47ae) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`New.IsLargeLevel.SplitPlaces.card_trivialised_eq_of_map_range_eq_top`](../../GreenbergWiles/CocycleCounts.lean/17-New.IsLargeLevel.SplitPlaces.card_trivialised_eq_of_map_rang.md#frag-5b64d78d) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`New.DiscreteModule.trivialisedCocycles.fst_injective`](../../GreenbergWiles/CocycleCounts.lean/18-New.DiscreteModule.trivialisedCocycles.fst_injective.md#frag-70d38646) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_hasFewCocycles`](../../GreenbergWiles/CocycleCounts.lean/19-New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_h.md#frag-6376e704) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_restrictTo`](../../GreenbergWiles/CocycleCounts.lean/20-New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_r.md#frag-94f629bb) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](../../GreenbergWiles/CocycleCounts.lean/22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md#frag-c8a03a7c) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`RelationSetting`](../../GreenbergWiles/Relations.lean/03-RelationSetting.md#frag-4b97ca99) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
+- [`cocycles`](../../GreenbergWiles/Relations.lean/04-cocycles-and-1-more.md#frag-823ec41b) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
+- [`finite_relations`](../../GreenbergWiles/Relations.lean/08-finite_relations.md#frag-7f6df0ff) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
+- [`reductions`](../../GreenbergWiles/RelationsModL.lean/03-reductions-and-1-more.md#frag-1f6e0647) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`DiscreteModule.torsion`, `torsionAction`](../../GreenbergWiles/RelationsModL.lean/08-DiscreteModule.torsion-and-1-more.md#frag-a35edb9c) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [commands](../../GreenbergWiles/SelmerLevels.lean/01-imports.md#frag-e2eaa141) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`DiscreteModule.Z1.eq_zero_on_decompGroup`](../../GreenbergWiles/SelmerLevels.lean/06-DiscreteModule.Z1.eq_zero_on_decompGroup.md#frag-4e2265dc) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`finite_cocycles_unramified_outside`](../../GreenbergWiles/SelmerLevels.lean/08-finite_cocycles_unramified_outside.md#frag-3b62ecca) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`selmerZ1.finite_unramified_cocycles`](../../GreenbergWiles/SelmerLevels.lean/09-selmerZ1.finite_unramified_cocycles.md#frag-4fb280a3) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [commands](../../GreenbergWiles/SelmerRelations.lean/01-imports.md#frag-b07f79d7) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
+- [commands](../../GreenbergWiles/SplitPrimeReciprocity.lean/01-imports.md#frag-e9afc74f) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
+- [commands](../../GreenbergWiles/SplitPrimeReciprocity.lean/12-eq_one_or_isComplexConj.md#frag-7b3198c3) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
+- [`valuation_smul_div_sub_lt_one`](../../Local/ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-f1528acf) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`Period.IsCupOrthogonal`](../../LocalDuality/CrystallineDuality.lean/27-Period.IsCupOrthogonal.md#frag-9c574570) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Period.IsPotentiallyCrystalline.exists_twist_jump_pos`](../../LocalDuality/CrystallineDuality.lean/28-Period.IsPotentiallyCrystalline.exists_twist_jump_pos.md#frag-51c96f4c) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Period.IsPotentiallyCrystalline.card_range_reducedCocycle_mul`](../../LocalDuality/CrystallineDuality.lean/30-Period.IsPotentiallyCrystalline.card_range_reducedCocycle_mu.md#frag-d39bb0c9) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Period.dual_reduction_equivariant`](../../LocalDuality/CrystallineDuality.lean/34-Period.dual_reduction_equivariant.md#frag-4c0bd836) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_card_dvd`](../../LocalDuality/CrystallineDuality.lean/35-Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_.md#frag-0c984b8b) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal`](../../LocalDuality/CrystallineDuality.lean/36-Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal.md#frag-cd068dc0) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [commands](../../LocalDuality/DualityInequality.lean/01-imports.md#frag-170f3cf9) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`card_mul_card_le_of_le_pairingAnnihilator`](../../LocalDuality/DualityInequality.lean/06-card_mul_card_le_of_le_pairingAnnihilator.md#frag-ad1bed37) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`finite_Z1`](../../LocalDuality/KummerFiniteness.lean/10-finite_Z1.md#frag-0671464f) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
+- [`IsHigmanProjective`, `TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-dcd9792a) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`TrivialOn.conj_apply_eq_of_mk_eq`](../../../General/Algebra/CartanMap.lean/03-TrivialOn.conj_apply_eq_of_mk_eq.md#frag-f2e5a39a) · `src/Lib/General/Algebra/CartanMap.lean`
 - [`TrivialOn.isHigmanProjective_iff`](../../../General/Algebra/CartanMap.lean/04-TrivialOn.isHigmanProjective_iff.md#frag-f7a0caf4) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`permModule`](../../../General/Algebra/CartanMap.lean/05-permModule.md#frag-645a890e) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`FiniteKilledFixedInj`](../../../General/Algebra/CartanMap.lean/06-FiniteKilledFixedInj.md#frag-90fb177f) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`FiniteKilledFixedInj.left_of_isShortExact`](../../../General/Algebra/CartanMap.lean/07-FiniteKilledFixedInj.left_of_isShortExact.md#frag-450434be) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`FiniteKilledFixedInj.right_of_isShortExact`](../../../General/Algebra/CartanMap.lean/08-FiniteKilledFixedInj.right_of_isShortExact.md#frag-68c67891) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`isHigmanProjective_of_coprime_index`](../../../General/Algebra/CartanMap.lean/09-isHigmanProjective_of_coprime_index.md#frag-37f67a06) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`FiniteKilledFixedInj.isHigmanProjective_of_coprime`](../../../General/Algebra/CartanMap.lean/10-FiniteKilledFixedInj.isHigmanProjective_of_coprime.md#frag-681e176b) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`devissage_induction`](../../../General/Algebra/CartanMap.lean/11-devissage_induction.md#frag-1b3b8711) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`diagonalPermModule`](../../../General/Algebra/CartanMap.lean/13-diagonalPermModule.md#frag-8385797a) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`FiniteKilledFixedInj.diagonalPermModule`](../../../General/Algebra/CartanMap.lean/15-FiniteKilledFixedInj.diagonalPermModule.md#frag-d678536d) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`isHigmanProjective_diagonalPermModule`](../../../General/Algebra/CartanMap.lean/16-isHigmanProjective_diagonalPermModule.md#frag-f2609dc5) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`exists_diagonalPermModule_isHigmanProjective`](../../../General/Algebra/CartanMap.lean/17-exists_diagonalPermModule_isHigmanProjective.md#frag-7c62df94) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`exists_isShortExact_permModule`](../../../General/Algebra/CartanMap.lean/20-exists_isShortExact_permModule.md#frag-5a8888e8) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`IsMultiplicative`](../../../General/Algebra/CartanMap.lean/27-IsMultiplicative.md#frag-b4aebe53) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`apply_eq_of_equiv`](../../../General/Algebra/CartanMap.lean/28-apply_eq_of_equiv.md#frag-5e51f518) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`apply_restrictAlong_eq_of_inv_mul_mem`](../../../General/Algebra/CartanMap.lean/29-apply_restrictAlong_eq_of_inv_mul_mem.md#frag-53c3ad3e) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`apply_diagonalPermModule_eq_of_affine`](../../../General/Algebra/CartanMap.lean/30-apply_diagonalPermModule_eq_of_affine.md#frag-9a141b2a) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective`](../../../General/Algebra/CartanMap.lean/31-IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective.md#frag-e302d54f) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`nsmul_zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/15-nsmul_zmodPowToUnits.md#frag-94dc992d) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`tateTwistPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/20-tateTwistPlus.md#frag-3fda279a) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`New.Selmer.evenClasses_eventually_eq_two_nsmul`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/10-New.Selmer.evenClasses_eventually_eq_two_nsmul.md#frag-72542330) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`Pairing.isCupCoboundary_of_eq_coboundary`](../../../../New/Congruences/Lifting/CupProductBound.lean/12-Pairing.isCupCoboundary_of_eq_coboundary.md#frag-385038be) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`New.Selmer.relLength_le_of_comesFromClass`](../../../../New/Congruences/LocalLoss/TateDualBound.lean/05-New.Selmer.relLength_le_of_comesFromClass.md#frag-d272cbbc) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
+- [`reductionModule`](../../../../New/Congruences/Selmer/Count.lean/03-reductionModule-and-1-more.md#frag-5685fc0f) · `src/New/Congruences/Selmer/Count.lean`
+- [`finite_selmerModule`](../../../../New/Congruences/Selmer/OneSystem.lean/08-finite_selmerModule.md#frag-42bd4cea) · `src/New/Congruences/Selmer/OneSystem.lean`
+- [`exists_openNormalSubgroup_forall_eq_zero`](../../../../New/Congruences/Selmer/OneSystem.lean/17-exists_openNormalSubgroup_forall_eq_zero.md#frag-a51295ee) · `src/New/Congruences/Selmer/OneSystem.lean`
 <!-- /frag:links -->
 
 <a id="frag-67c35618"></a>
 ## 1 · `New.DiscreteModule` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=73e97da3513c noted=73e97da3513c -->

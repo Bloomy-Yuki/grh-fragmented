@@ -50,7 +50,7 @@ content_hash: 130cd638586f
 ## 1 · `finrank_commonIsotropic_besselU_mul` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=89589505224c noted=89589505224c -->

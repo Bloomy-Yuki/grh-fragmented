@@ -45,9 +45,9 @@ content_hash: 5727b1f809e0
 - [`pull_comp`](../LineBundles.lean/28-transition_mul_transition-and-3-more.md#frag-8790363a) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`LineBundle.IsProjEmbedding.compactSpace_complexPoint`](../../../Shimura/Uniformisation/LieExponential.lean/20-LineBundle.IsProjEmbedding.compactSpace_complexPoint.md#frag-17aec946) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 - [`exists_map_of_coords`](../DenseComplexPoints.lean/08-exists_map_of_coords.md#frag-30d8cc65) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 - [`exists_affine_chart`](41-exists_affine_chart.md#frag-e94090d7)
+- [`LineBundle.IsProjEmbedding.compactSpace_complexPoint`](../../../Shimura/Uniformisation/LieExponential.lean/20-LineBundle.IsProjEmbedding.compactSpace_complexPoint.md#frag-17aec946) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 <!-- /frag:links -->
 
 <a id="frag-f6d9292d"></a>

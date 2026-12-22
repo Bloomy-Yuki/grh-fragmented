@@ -57,7 +57,7 @@ content_hash: adb0590db02c
 ## 1 · `exists_isThetaProduct_cmCurve` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f2f71831a0c2 noted=f2f71831a0c2 -->

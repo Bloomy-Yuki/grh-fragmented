@@ -45,15 +45,15 @@ content_hash: 10d6ddbac733
 - [`twistPairing_decompRep`](11-twistPairing_decompRep.md#frag-e2123cb6)
 
 **Used by:**
+- [`IsFiniteTypeAt.twist`, `IsGoodAt.twist`](13-twist_apply_eq_one-and-2-more.md#frag-cca9317f)
 - [`PolyKillsAt.twist`](15-PolyKillsAt.twist.md#frag-1b12076e)
-- [`IsGoodAt.twist`, `IsFiniteTypeAt.twist`](13-twist_apply_eq_one-and-2-more.md#frag-aa4bb196)
 <!-- /frag:links -->
 
 <a id="frag-0e14cb4e"></a>
 ## 1 · `isAdmissible_twist` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=473e675aa19d noted=473e675aa19d -->

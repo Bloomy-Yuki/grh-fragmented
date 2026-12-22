@@ -53,7 +53,7 @@ content_hash: 68c16c799b3c
 ## 1 · `exists_rescale_theta_eq_pow_mul_of_mem_quadInt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=32e9ead90879 noted=32e9ead90879 -->

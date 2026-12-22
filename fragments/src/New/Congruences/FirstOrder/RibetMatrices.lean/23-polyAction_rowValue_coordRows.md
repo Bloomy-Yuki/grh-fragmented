@@ -54,7 +54,7 @@ content_hash: e773030cd48f
 ## 1 · `polyAction_rowValue_coordRows` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5046340de2c4 noted=5046340de2c4 -->

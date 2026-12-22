@@ -42,18 +42,18 @@ content_hash: 92cb962ccb69
 - [`divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:**
-- [`coe_eval_groupRingEval_universalChar`](../StickelbergerLine.lean/03-coe_eval_groupRingEval_universalChar.md#frag-0adec5d7) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
-- [`groupRingEval`](09-groupRingEval.md#frag-677fc6da)
-- [`StickelbergerSystem`](13-StickelbergerSystem.md#frag-6c0788f2)
-- [`groupRingEval_sum_single`, `map_groupRingEval`](10-map_groupRingEval-and-1-more.md#frag-76b6ecd9)
 - [`exists_groupRingEval_eq_of_isIntegralMeasure`](../LValueSystems.lean/10-exists_groupRingEval_eq_of_isIntegralMeasure.md#frag-8c215644) · `src/New/Congruences/Selmer/LValueSystems.lean`
-- [`divStarClass_surjective`](06-divStarClass_surjective.md#frag-a2731ee3)
-- [`coe_eval_zero_groupRingEval_lineChar`](../StickelbergerLine.lean/18-coe_eval_zero_groupRingEval_lineChar.md#frag-c3f1fd4d) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
-- [`galoisLift`](07-galoisLift.md#frag-cb25a03f)
-- [`coe_eval_groupRingEval_lineChar`](../StickelbergerLine.lean/17-coe_eval_groupRingEval_lineChar.md#frag-cf4f8cbd) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`coe_eval_groupRingEval_universalChar`](../StickelbergerLine.lean/03-coe_eval_groupRingEval_universalChar.md#frag-0adec5d7) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`eval_single_groupRingEval_universalChar`](../StickelbergerLine.lean/15-eval_single_groupRingEval_universalChar.md#frag-e6b72161) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`coe_eval_groupRingEval`](../StickelbergerLine.lean/16-coe_eval_groupRingEval.md#frag-efd5d8d2) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`coe_eval_groupRingEval_lineChar`](../StickelbergerLine.lean/17-coe_eval_groupRingEval_lineChar.md#frag-cf4f8cbd) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`coe_eval_zero_groupRingEval_lineChar`](../StickelbergerLine.lean/18-coe_eval_zero_groupRingEval_lineChar.md#frag-c3f1fd4d) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`divStarClass_surjective`](06-divStarClass_surjective.md#frag-a2731ee3)
+- [`galoisLift`](07-galoisLift.md#frag-cb25a03f)
 - [`_root_.New.IsFromU1.apply_galoisLift`](08-_root_.New.IsFromU1.apply_galoisLift.md#frag-f434e158)
+- [`groupRingEval`](09-groupRingEval.md#frag-677fc6da)
+- [`map_groupRingEval`, `groupRingEval_sum_single`](10-map_groupRingEval-and-1-more.md#frag-aada5d84)
+- [`StickelbergerSystem`](13-StickelbergerSystem.md#frag-6c0788f2)
 <!-- /frag:links -->
 
 <a id="frag-19a30688"></a>

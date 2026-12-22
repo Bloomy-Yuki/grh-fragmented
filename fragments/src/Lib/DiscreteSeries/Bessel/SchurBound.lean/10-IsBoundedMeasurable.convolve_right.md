@@ -41,15 +41,15 @@ content_hash: 55cbbc662a98
 - [`IsBoundedMeasurable.continuous_convolve`](09-IsBoundedMeasurable.continuous_convolve.md#frag-ee4b7b83)
 
 **Used by:**
-- [`IsBoundedMeasurable.lintegral_sq_convolve_convolve_le`](29-IsBoundedMeasurable.lintegral_sq_convolve_convolve_le.md#frag-7b9a2df6)
 - [`IsIdempotentKernel.integral_mul_conj_translate`](19-IsIdempotentKernel.integral_mul_conj_translate.md#frag-8f19793f)
+- [`IsBoundedMeasurable.lintegral_sq_convolve_convolve_le`](29-IsBoundedMeasurable.lintegral_sq_convolve_convolve_le.md#frag-7b9a2df6)
 <!-- /frag:links -->
 
 <a id="frag-e12da925"></a>
 ## 1 · `IsBoundedMeasurable.convolve_right` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cb797ad1130c noted=cb797ad1130c -->

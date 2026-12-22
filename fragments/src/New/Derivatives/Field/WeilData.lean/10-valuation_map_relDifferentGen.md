@@ -48,9 +48,9 @@ content_hash: b5d124ae98fe
 - [`differentIdeal_eq_span_relDifferentGen`](../PrimeDecomposition.lean/17-relDifferentGen_dvd_q1-and-5-more.md#frag-e7491d23) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 
 **Used by:**
-- [`norm_iota_vacuumRoot`](../../Vacuum/TightFrames.lean/13-norm_iota_vacuumRoot.md#frag-0a707542) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`valuation_star_relDifferentGen`](11-valuation_star_relDifferentGen.md#frag-968c1f72)
 - [`finiteImage_galOfPlace_mem`](../../Vacuum/ShortVectors.lean/09-finiteImage_galOfPlace_mem.md#frag-ad26a677) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`norm_iota_vacuumRoot`](../../Vacuum/TightFrames.lean/13-norm_iota_vacuumRoot.md#frag-0a707542) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 <!-- /frag:links -->
 
 <a id="frag-bc72c78c"></a>

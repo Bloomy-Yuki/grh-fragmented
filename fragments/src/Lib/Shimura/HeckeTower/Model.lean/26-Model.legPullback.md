@@ -44,18 +44,18 @@ content_hash: b5a022e496da
 - [`levelGU`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 
 **Used by:**
-- [`Model.exists_isHeckeAction`](29-Model.exists_isHeckeAction.md#frag-5235db44)
-- [`New.Variety.Model.isNullHecke_mul_of_kills_weight`](../../Eigenspace.lean/08-New.Variety.Model.isNullHecke_mul_of_kills_weight.md#frag-5769f996) · `src/Lib/Shimura/Eigenspace.lean`
-- [`Model.eventually_cosetSum_mul_prod_of_legPullback_comp`](28-Model.eventually_cosetSum_mul_prod_of_legPullback_comp.md#frag-8da22098)
+- [`New.Variety.Model.isNullHecke_mul_of_kills_weight`](../../Eigenspace.lean/08-New.Variety.Model.isNullHecke_mul_of_kills_weight.md#frag-d79f3e91) · `src/Lib/Shimura/Eigenspace.lean`
 - [`New.Variety.Model.exists_galois_rep`](../../Eigenspace.lean/12-New.Variety.Model.exists_galois_rep.md#frag-e984c15f) · `src/Lib/Shimura/Eigenspace.lean`
 - [`Model.IsHeckeAction`](27-Model.IsHeckeAction.md#frag-f365ee14)
+- [`Model.eventually_cosetSum_mul_prod_of_legPullback_comp`](28-Model.eventually_cosetSum_mul_prod_of_legPullback_comp.md#frag-d5d4f05a)
+- [`Model.exists_isHeckeAction`](29-Model.exists_isHeckeAction.md#frag-5235db44)
 <!-- /frag:links -->
 
 <a id="frag-3fe98c54"></a>
 ## 1 · `Model.legPullback` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc31e4532d33 noted=bc31e4532d33 -->

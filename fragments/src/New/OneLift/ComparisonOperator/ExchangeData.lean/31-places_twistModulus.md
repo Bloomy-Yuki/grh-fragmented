@@ -46,23 +46,23 @@ content_hash: f1b06ddb9287
 - [`range_chosenPlace`](../../../UpperBound/Objects/LiftChains.lean/28-range_chosenPlace-and-1-more.md#frag-fed88939) · `src/New/UpperBound/Objects/LiftChains.lean`
 
 **Used by:**
-- [`gridChar_det`](../../../Determinant/AuxiliaryForms/PathData.lean/25-gridChar_det.md#frag-23f85d72) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
-- [`detPeriod_mul_upsilonU1_insert`](../../../Congruences/Selmer/ClassSums.lean/08-detPeriod_mul_upsilonU1_insert.md#frag-2c472b0a) · `src/New/Congruences/Selmer/ClassSums.lean`
-- [`exists_mul_norm_sq_detPeriod_eq`](../../../Congruences/Selmer/ClassSums.lean/07-exists_mul_norm_sq_detPeriod_eq.md#frag-43c056fa) · `src/New/Congruences/Selmer/ClassSums.lean`
-- [`CriticalPair.lValueProd_mul_zpow_eq`](../../../Determinant/Chain/Moduli.lean/23-CriticalPair.lValueProd_mul_zpow_eq.md#frag-4e73a92c) · `src/New/Determinant/Chain/Moduli.lean`
-- [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](../ThreeExchanges.lean/26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-8a59476a) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`exists_petersson_eq_diagonalPeriodForm`](../../../Determinant/AuxiliaryForms/GridFirstColumns.lean/09-exists_petersson_eq_diagonalPeriodForm.md#frag-a37f9fd2) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`integralAlgebraicPart_insert`](../../../Congruences/Selmer/ClassSums.lean/04-integralAlgebraicPart_insert.md#frag-ac7a7400) · `src/New/Congruences/Selmer/ClassSums.lean`
-- [`isTameFor_of_hasWeight`](32-isTameFor_of_hasWeight.md#frag-c2c55d61)
-- [`CriticalPair.hasAbsUpToNormPower_of_norm_sq_eq_lValueProd`](../../../Determinant/Chain/Moduli.lean/12-CriticalPair.hasAbsUpToNormPower_of_norm_sq_eq_lValueProd.md#frag-c945d756) · `src/New/Determinant/Chain/Moduli.lean`
 - [`tamePart_mul_tamePart_apply_eq_one_of_notMem`](../../../Congruences/Selmer/ClassSums.lean/03-tamePart_mul_tamePart_apply_eq_one_of_notMem.md#frag-f48a1ed3) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`integralAlgebraicPart_insert`](../../../Congruences/Selmer/ClassSums.lean/04-integralAlgebraicPart_insert.md#frag-ac7a7400) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`exists_mul_norm_sq_detPeriod_eq`](../../../Congruences/Selmer/ClassSums.lean/07-exists_mul_norm_sq_detPeriod_eq.md#frag-43c056fa) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`detPeriod_mul_upsilonU1_insert`](../../../Congruences/Selmer/ClassSums.lean/08-detPeriod_mul_upsilonU1_insert.md#frag-2c472b0a) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`exists_petersson_eq_diagonalPeriodForm`](../../../Determinant/AuxiliaryForms/GridFirstColumns.lean/09-exists_petersson_eq_diagonalPeriodForm.md#frag-a37f9fd2) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`gridChar_det`](../../../Determinant/AuxiliaryForms/PathData.lean/25-gridChar_det.md#frag-23f85d72) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`CriticalPair.hasAbsUpToNormPower_of_norm_sq_eq_lValueProd`](../../../Determinant/Chain/Moduli.lean/12-CriticalPair.hasAbsUpToNormPower_of_norm_sq_eq_lValueProd.md#frag-c945d756) · `src/New/Determinant/Chain/Moduli.lean`
+- [`CriticalPair.lValueProd_mul_zpow_eq`](../../../Determinant/Chain/Moduli.lean/23-CriticalPair.lValueProd_mul_zpow_eq.md#frag-4e73a92c) · `src/New/Determinant/Chain/Moduli.lean`
+- [`isTameFor_of_hasWeight`](32-isTameFor_of_hasWeight.md#frag-c2c55d61)
+- [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](../ThreeExchanges.lean/26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-8a59476a) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
 <a id="frag-9d1f8097"></a>
 ## 1 · `places_twistModulus` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ca094583c762 noted=ca094583c762 -->

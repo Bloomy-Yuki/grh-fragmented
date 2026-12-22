@@ -47,15 +47,15 @@ content_hash: 51416e0ba3f7
 **Used by:**
 - [`localGL_mem_localIntGL_iff_mem_range`](06-latticeGL_apply-and-2-more.md#frag-3ace77fe)
 - [`conj_blockScaling_mem_localIntGL_iff`](11-conj_blockScaling_mem_localIntGL_iff.md#frag-ad381a21)
-- [`exists_schur_eq_map`](31-exists_schur_eq_map.md#frag-adf2e1ad)
 - [`conj_mem_localIntGL_of_transposeGL_mem_parahoric`](12-conj_mem_localIntGL_of_transposeGL_mem_parahoric.md#frag-c19c1091)
+- [`exists_schur_eq_map`](31-exists_schur_eq_map.md#frag-adf2e1ad)
 <!-- /frag:links -->
 
 <a id="frag-38f47940"></a>
 ## 1 · `localGL_mem_localIntGL_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=48a39c08dad3 noted=48a39c08dad3 -->

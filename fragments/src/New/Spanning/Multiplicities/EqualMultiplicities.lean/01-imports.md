@@ -39,15 +39,16 @@ content_hash: a5f0c1b7a989
 - [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`](../../../../Lib/Adelic/TraceFormula/CuspidalComparison.lean/README.md)
+- [`src/Lib/Adelic/TraceFormula/CuspidalType.lean`](../../../../Lib/Adelic/TraceFormula/CuspidalType.lean/README.md)
+- [`src/New/Determinant/Norms/AdjointThetaLift.lean`](../../../Determinant/Norms/AdjointThetaLift.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-bcaf806c"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b2b9b1d2dd5d noted=b2b9b1d2dd5d -->
@@ -60,10 +61,7 @@ import New.Determinant.Norms.AdjointThetaLift
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-25cb5042"></a>

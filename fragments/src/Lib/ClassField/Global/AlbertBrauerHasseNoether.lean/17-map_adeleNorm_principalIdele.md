@@ -41,18 +41,18 @@ content_hash: 4cab14198408
 
 **Used by:**
 - [`AlgHeckeChar.baseChange`](../../Avatar/HeckeBaseChange.lean/12-AlgHeckeChar.baseChange.md#frag-17500fb2) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
-- [`QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one`](../ExistenceTheorem.lean/32-QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one.md#frag-2bbedee1) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](../../../GaloisRep/BaseChange/GlobalRoot.lean/06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-3311d1ff) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
-- [`artin_reciprocity_cyclotomic`](../ArtinReciprocity.lean/05-artin_reciprocity_cyclotomic.md#frag-5a5079a4) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
-- [`New.exists_principalIdele_div_mul_adeleMap_eq`](../../../GaloisRep/BaseChange/GlobalRoot.lean/04-New.exists_principalIdele_div_mul_adeleMap_eq.md#frag-ab707590) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 - [`exists_map_norm_eq_of_abelianLift_artinAt_eq_one`](28-exists_map_norm_eq_of_abelianLift_artinAt_eq_one.md#frag-ec95b5f5)
+- [`artin_reciprocity_cyclotomic`](../ArtinReciprocity.lean/05-artin_reciprocity_cyclotomic.md#frag-5a5079a4) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one`](../ExistenceTheorem.lean/32-QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one.md#frag-2bbedee1) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`New.exists_principalIdele_div_mul_adeleMap_eq`](../../../GaloisRep/BaseChange/GlobalRoot.lean/04-New.exists_principalIdele_div_mul_adeleMap_eq.md#frag-ab707590) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](../../../GaloisRep/BaseChange/GlobalRoot.lean/06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-3311d1ff) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 <!-- /frag:links -->
 
 <a id="frag-6ffe18d1"></a>
 ## 1 · `map_adeleNorm_principalIdele` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d5e93aeb8a9e noted=d5e93aeb8a9e -->

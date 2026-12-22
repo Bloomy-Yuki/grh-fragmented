@@ -47,7 +47,7 @@ content_hash: f8dc0cf304c0
 ## 1 · `lintegral_mul_eq_of_isCutoff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5027c74db173 noted=5027c74db173 -->

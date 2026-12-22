@@ -45,18 +45,18 @@ content_hash: d1753886ac37
 - [`modDatum`](../Defs.lean/14-modDatum-and-1-more.md#frag-431e8323) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`modKernel_eq_sum_single`](../../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/21-modKernel_eq_sum_single.md#frag-10812faf) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`integral_sum_upIntegrand_eq_mul`](../../../../New/Determinant/Exchange/OneSquare.lean/20-integral_sum_upIntegrand_eq_mul.md#frag-5487382c) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`exists_rho_finVec_vacElem_eq_sum_modDatum`](../../../General/Algebra/LevelModulus.lean/14-exists_rho_finVec_vacElem_eq_sum_modDatum.md#frag-8c6cf82f) · `src/Lib/General/Algebra/LevelModulus.lean`
-- [`Exchange.modTransposedLift_eq_sum`](../../../../New/Determinant/Chain/TriangleLifts.lean/05-Exchange.modTransposedLift_eq_sum.md#frag-bbd846b9) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`modKernel_eq_sum_single`](../../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/21-modKernel_eq_sum_single.md#frag-10812faf) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`pointTransposedLift_eq_sum`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/18-pointTransposedLift_eq_sum.md#frag-c9bd6b17) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`Exchange.modTransposedLift_eq_sum`](../../../../New/Determinant/Chain/TriangleLifts.lean/05-Exchange.modTransposedLift_eq_sum.md#frag-bbd846b9) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`integral_sum_upIntegrand_eq_mul`](../../../../New/Determinant/Exchange/OneSquare.lean/20-integral_sum_upIntegrand_eq_mul.md#frag-5487382c) · `src/New/Determinant/Exchange/OneSquare.lean`
 <!-- /frag:links -->
 
 <a id="frag-0e511e73"></a>
 ## 1 · `modDatum_eq_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2419d596c95f noted=2419d596c95f -->

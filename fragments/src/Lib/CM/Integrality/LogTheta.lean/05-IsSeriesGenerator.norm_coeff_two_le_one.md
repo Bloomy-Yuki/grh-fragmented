@@ -49,7 +49,7 @@ content_hash: d435ef93e56e
 ## 1 · `IsSeriesGenerator.norm_coeff_two_le_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bfb773d57049 noted=bfb773d57049 -->

@@ -72,9 +72,9 @@ content_hash: 022d27be19fd
 - [`New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm`](12-New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm.md#frag-40cbc559)
 
 **Used by:**
-- [`exists_doubling_bound`](../../RallisInner/Doubling.lean/20-exists_doubling_bound.md#frag-081cf9b8) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`New.SiegelWeil.siegel_weil_one_vector`](../../OneVector/SiegelClassSum.lean/05-New.SiegelWeil.siegel_weil_one_vector.md#frag-0bc9744e) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`integral_conj_theta_mul_theta`](../../RallisInner/Doubling.lean/19-integral_conj_theta_mul_theta.md#frag-bd75785a) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`exists_doubling_bound`](../../RallisInner/Doubling.lean/20-exists_doubling_bound.md#frag-081cf9b8) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 <!-- /frag:links -->
 
 <a id="frag-2b61a4d2"></a>

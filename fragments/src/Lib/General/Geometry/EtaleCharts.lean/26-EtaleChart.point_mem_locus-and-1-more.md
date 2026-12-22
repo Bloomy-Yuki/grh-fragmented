@@ -44,8 +44,8 @@ content_hash: ba1c7a7aa51a
 - [`IsOpenSubfunctor.fieldLocus_le`](09-IsOpenSubfunctor.fieldLocus_le.md#frag-977150a4)
 
 **Used by:**
+- [`EtaleChart.isCohomEquiv_relFreeAb_map_pointMap`](../../../Cohomology/Hodge/DiagonalClass.lean/02-EtaleChart.isCohomEquiv_relFreeAb_map_pointMap.md#frag-a64af1bd) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
 - [`exists_isLocalSymbol_of_charts_near_diagonal`](../../../Cohomology/Hodge/DiagonalClass.lean/06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-50b9f275) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
-- [`EtaleChart.isCohomEquiv_relFreeAb_map_pointMap`](../../../Cohomology/Hodge/DiagonalClass.lean/02-EtaleChart.isCohomEquiv_relFreeAb_map_pointMap.md#frag-5850b1dc) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
 - [`IsClosedClass.freeAb_iSup_locus`](54-IsClosedClass.freeAb_iSup_locus.md#frag-d818ee8b)
 - [`EtaleChart.isOpenSubfunctor_of_le_locus`](27-EtaleChart.isOpenSubfunctor_of_le_locus.md#frag-36c223ef)
 <!-- /frag:links -->

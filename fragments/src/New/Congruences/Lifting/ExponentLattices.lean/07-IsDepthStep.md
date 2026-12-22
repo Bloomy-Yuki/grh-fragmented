@@ -48,7 +48,7 @@ content_hash: 1260a3c61b04
 ## 1 · `IsDepthStep` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=62f3f84a1f60 noted=62f3f84a1f60 -->

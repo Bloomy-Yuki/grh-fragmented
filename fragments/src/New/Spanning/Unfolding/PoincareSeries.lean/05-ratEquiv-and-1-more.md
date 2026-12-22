@@ -46,42 +46,42 @@ content_hash: 0543def9dc2c
 - [`map_splitGram_ratMiddle`](../Setup.lean/05-map_splitGram_ratMiddle.md#frag-148b04ef) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`enorm_cutBessel_ratEquiv_mul_le`](18-enorm_cutBessel_ratEquiv_mul_le.md#frag-2382aeed)
-- [`exists_ratEquiv_mul_classPoint`](../SeriesPeriod.lean/13-exists_ratEquiv_mul_classPoint.md#frag-24873b59) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`eq_and_exists_classUnipotent_of_mem_coset`](../SeriesPeriod.lean/21-eq_and_exists_classUnipotent_of_mem_coset.md#frag-2e250408) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`adelicEquiv_ratEquiv`](06-adelicEquiv_ratEquiv.md#frag-3343e77a)
+- [`cutBessel_ratEquiv_mul`](17-cutBessel_ratEquiv_mul.md#frag-e828b8c5)
+- [`enorm_cutBessel_ratEquiv_mul_le`](18-enorm_cutBessel_ratEquiv_mul_le.md#frag-2382aeed)
+- [`tsum_cutBessel_classUnipotent`](21-tsum_cutBessel_classUnipotent.md#frag-85fdfe1a)
 - [`exists_tsum_enorm_cutBessel_le`](22-exists_tsum_enorm_cutBessel_le.md#frag-4022ae43)
-- [`tsum_classCutoff_realHomeomorph`](../SeriesPeriod.lean/12-tsum_classCutoff_realHomeomorph.md#frag-47a183ce) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`integral_classCutoff_integral_mul`](../SeriesPeriod.lean/16-integral_classCutoff_integral_mul.md#frag-60b17543) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`realConv_tsum_cutBessel_classUnipotent`](27-realConv_tsum_cutBessel_classUnipotent.md#frag-afbe1268)
+- [`exists_levelSpace_tsum_cutBessel_eq`](28-exists_levelSpace_tsum_cutBessel_eq.md#frag-f354123d)
+- [`petersson_poincare`](38-petersson_poincare.md#frag-80095667)
+- [`ratEquiv_mem_unipotent`](../SeriesPeriod.lean/02-ratEquiv_mem_unipotent.md#frag-eaf88b7d) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`mem_besselS_of_ratEquiv_mem_besselGroup`](../SeriesPeriod.lean/03-mem_besselS_of_ratEquiv_mem_besselGroup.md#frag-60dddda6) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`ratEquiv_classUnipotent_mem_besselGroup`](../SeriesPeriod.lean/10-classPoint_eq_inclXFin-and-3-more.md#frag-638667e3) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`petersson_poincare`](38-petersson_poincare.md#frag-80095667)
-- [`tsum_cutBessel_classUnipotent`](21-tsum_cutBessel_classUnipotent.md#frag-85fdfe1a)
-- [`cutBessel_ratEquiv_mul`](17-cutBessel_ratEquiv_mul.md#frag-99fe47d8)
-- [`exists_integral_poincareSeries_eq_period`](../SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-ab918dda) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`exists_ratBessel_mul_mem_coset`](../SeriesPeriod.lean/20-exists_ratBessel_mul_mem_coset.md#frag-acaeea7c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`realConv_tsum_cutBessel_classUnipotent`](27-realConv_tsum_cutBessel_classUnipotent.md#frag-afbe1268)
 - [`classUnipotentToReal`](../SeriesPeriod.lean/11-classSection-and-1-more.md#frag-be1d7d4e) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`tsum_classCutoff_realHomeomorph`](../SeriesPeriod.lean/12-tsum_classCutoff_realHomeomorph.md#frag-47a183ce) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_ratEquiv_mul_classPoint`](../SeriesPeriod.lean/13-exists_ratEquiv_mul_classPoint.md#frag-24873b59) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`integral_classCutoff_integral_mul`](../SeriesPeriod.lean/16-integral_classCutoff_integral_mul.md#frag-60b17543) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_ratBessel_mul_mem_coset`](../SeriesPeriod.lean/20-exists_ratBessel_mul_mem_coset.md#frag-acaeea7c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`eq_and_exists_classUnipotent_of_mem_coset`](../SeriesPeriod.lean/21-eq_and_exists_classUnipotent_of_mem_coset.md#frag-2e250408) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`isCutoff_sum_classWeight`](../SeriesPeriod.lean/24-isCutoff_sum_classWeight.md#frag-de8b60dd) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`ratEquiv_mem_unipotent`](../SeriesPeriod.lean/02-ratEquiv_mem_unipotent.md#frag-eaf88b7d) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`exists_levelSpace_tsum_cutBessel_eq`](28-exists_levelSpace_tsum_cutBessel_eq.md#frag-f354123d)
-- [`besselChar_inl_inv`](../BesselFormula.lean/18-besselChar_inl_inv.md#frag-184b3af3) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`mem_unipotent_iff_mem_besselU`](42-mem_unipotent_iff_mem_besselU.md#frag-22ad1bc2)
-- [`adelicToInf_inclX`](45-adelicToInf_inclX.md#frag-28da090a)
-- [`mem_unipotent_of_snd_eq_one`](../BesselFormula.lean/09-mem_unipotent_of_snd_eq_one.md#frag-35c3dea9) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`exists_integral_poincareSeries_eq_period`](../SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-ab918dda) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`realCoords`](../BesselFormula.lean/05-realCoords.md#frag-4d0477f8) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`adelicToInf_mem_besselU`](../BesselFormula.lean/08-coe_realCoordsHomeomorph-and-2-more.md#frag-5e9140a6) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`mem_unipotent_of_snd_eq_one`](../BesselFormula.lean/09-mem_unipotent_of_snd_eq_one.md#frag-35c3dea9) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`adelicToInf_mul_inv_inclX`](../BesselFormula.lean/10-adelicToInf_mul_inv_inclX.md#frag-db98afa4) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`besselChar`](../BesselFormula.lean/17-besselChar.md#frag-bc19f9b4) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`besselChar_inl_inv`](../BesselFormula.lean/18-besselChar_inl_inv.md#frag-184b3af3) · `src/New/Spanning/Unfolding/BesselFormula.lean`
 - [`realHomeomorph_mul`](09-realHomeomorph_mul.md#frag-52c0a56f)
 - [`finiteEquiv_eq_conj_adelicToFin`](11-finiteEquiv_eq_conj_adelicToFin.md#frag-5b5d707d)
-- [`adelicToInf_mem_besselU`](../BesselFormula.lean/08-coe_realCoordsHomeomorph-and-2-more.md#frag-5e9140a6) · `src/New/Spanning/Unfolding/BesselFormula.lean`
-- [`besselChar_eq_unipotentChar`](../SeriesPeriod.lean/08-besselChar_eq_unipotentChar.md#frag-8668b8b2) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`mem_unipotent_iff_mem_besselU`](42-mem_unipotent_iff_mem_besselU.md#frag-22ad1bc2)
 - [`mem_besselGroup_iff_mem_besselS`](43-mem_besselGroup_iff_mem_besselS.md#frag-8895dea4)
-- [`adelicEquiv_inclX`](../SeriesPeriod.lean/05-adelicEquiv_inclX.md#frag-8e6c64ad) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`coe_adelicEquiv_inclX`, `adelicToFin_adelicEquiv_inclX`](44-coe_adelicEquiv_inclX-and-5-more.md#frag-d0f9daad)
+- [`adelicToInf_inclX`](45-adelicToInf_inclX.md#frag-28da090a)
 - [`besselChar_mul`](../SeriesPeriod.lean/04-besselChar_mul.md#frag-94488dd4) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`exists_eq_unipotent_mul_inclX`](../SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-b0640bf7) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`besselChar`](../BesselFormula.lean/17-besselChar.md#frag-bc19f9b4) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`adelicEquiv_inclX`](../SeriesPeriod.lean/05-adelicEquiv_inclX.md#frag-8e6c64ad) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`besselChar_eq_unipotentChar`](../SeriesPeriod.lean/08-besselChar_eq_unipotentChar.md#frag-8668b8b2) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`adelicToFin_adelicEquiv_mem_besselU`](../SeriesPeriod.lean/17-adelicToFin_adelicEquiv_mem_besselU.md#frag-c2e36ff0) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`adelicToFin_adelicEquiv_inclX`, `coe_adelicEquiv_inclX`](44-coe_adelicEquiv_inclX-and-5-more.md#frag-cf02b682)
-- [`adelicToInf_mul_inv_inclX`](../BesselFormula.lean/10-adelicToInf_mul_inv_inclX.md#frag-db98afa4) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`exists_eq_unipotent_mul_inclX`](../SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-b0640bf7) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-632e195a"></a>

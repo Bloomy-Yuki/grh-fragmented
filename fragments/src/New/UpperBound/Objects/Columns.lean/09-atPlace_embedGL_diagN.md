@@ -51,7 +51,7 @@ content_hash: 9b26955f2e49
 ## 1 · `atPlace_embedGL_diagN` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a675041f4639 noted=a675041f4639 -->

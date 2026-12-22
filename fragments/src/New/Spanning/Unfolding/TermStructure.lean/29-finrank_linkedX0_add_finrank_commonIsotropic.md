@@ -52,7 +52,7 @@ content_hash: 1462e95b4cc5
 ## 1 · `finrank_linkedX₀_add_finrank_commonIsotropic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8fe97db58123 noted=8fe97db58123 -->

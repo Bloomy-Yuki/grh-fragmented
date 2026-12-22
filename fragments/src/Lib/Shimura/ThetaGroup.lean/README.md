@@ -34,7 +34,7 @@
 | 22 | [`IsThetaStructure.pull_eq_of_picClass_eq`](22-IsThetaStructure.pull_eq_of_picClass_eq.md) | lemma | 482–537 | — | — | ⬜ | *not described yet* |
 | 23 | [`IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift`](23-IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift.md) | lemma | 540–580 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Pairings.lean](../AbelianScheme/Pairings.lean/README.md)
+**Uses files:** [`src/Lib/Shimura/AbelianScheme/Pairings.lean`](../AbelianScheme/Pairings.lean/README.md)
 
-**Used by files:** [SerreTheorem.lean](../../General/Geometry/SerreTheorem.lean/README.md) · [ArcExtension.lean](../ArcExtension.lean/README.md) · [ThetaFamilyRigidity.lean](../ThetaModuli/ThetaFamilyRigidity.lean/README.md)
+**Used by files:** [`src/Lib/General/Geometry/SerreTheorem.lean`](../../General/Geometry/SerreTheorem.lean/README.md) · [`src/Lib/Shimura/ArcExtension.lean`](../ArcExtension.lean/README.md) · [`src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`](../ThetaModuli/ThetaFamilyRigidity.lean/README.md)
 <!-- /frag:index -->

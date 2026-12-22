@@ -40,15 +40,15 @@ content_hash: a761def418b6
 - [`localIntGL`, `basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`heckeGL_eq_sum`](31-heckeGL_eq_sum.md#frag-290281da)
 - [`heckeFun_basicDoubleCoset_inv`](30-heckeFun_basicDoubleCoset_inv.md#frag-565b3e18)
+- [`heckeGL_eq_sum`](31-heckeGL_eq_sum.md#frag-290281da)
 <!-- /frag:links -->
 
 <a id="frag-fb100569"></a>
 ## 1 · `indicator_basicDoubleCoset_mul_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b0e33afa97a5 noted=b0e33afa97a5 -->

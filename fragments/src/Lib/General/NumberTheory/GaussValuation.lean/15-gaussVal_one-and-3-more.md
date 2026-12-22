@@ -49,11 +49,11 @@ content_hash: 79b605cd4e67
 
 **Used by:**
 - [`gaussVal_prod_X_sub_C`](17-gaussVal_prod_X_sub_C.md#frag-2577575a)
-- [`exists_polynomial_one_sub_mul_one_sub_inv`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/09-exists_polynomial_one_sub_mul_one_sub_inv.md#frag-4929dae1) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
-- [`exists_point_ellVal_universalChar_le`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/24-exists_point_ellVal_universalChar_le.md#frag-786459e0) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
-- [`exists_polynomial_eulerFactor`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/10-exists_polynomial_eulerFactor.md#frag-a57fb267) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`exists_eq_mul_prod_roots`](19-exists_eq_mul_prod_roots.md#frag-ea2f10e7)
 - [`gaussVal_eq_add_sum_roots`](20-gaussVal_eq_add_sum_roots.md#frag-f532f404)
+- [`exists_polynomial_one_sub_mul_one_sub_inv`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/09-exists_polynomial_one_sub_mul_one_sub_inv.md#frag-4929dae1) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`exists_polynomial_eulerFactor`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/10-exists_polynomial_eulerFactor.md#frag-a57fb267) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`exists_point_ellVal_universalChar_le`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/24-exists_point_ellVal_universalChar_le.md#frag-786459e0) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`gaussVal_tiePolynomial_le`](../../../../New/Congruences/Selmer/Line.lean/09-gaussVal_tiePolynomial_le.md#frag-143ba3a7) · `src/New/Congruences/Selmer/Line.lean`
 - [`exists_ellVal_eval_update_le_add`](../../../../New/Congruences/Selmer/RootsOfUnity.lean/23-exists_ellVal_eval_update_le_add.md#frag-7e3d5bb4) · `src/New/Congruences/Selmer/RootsOfUnity.lean`
 - [`exists_congruence_lineChar_element`](../../../../New/Congruences/Selmer/StickelbergerLine.lean/22-exists_congruence_lineChar_element.md#frag-fe8da2f5) · `src/New/Congruences/Selmer/StickelbergerLine.lean`

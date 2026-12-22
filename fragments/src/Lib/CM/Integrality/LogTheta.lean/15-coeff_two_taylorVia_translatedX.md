@@ -44,8 +44,8 @@ content_hash: d15fc78f3f22
 - [`derivative_taylorVia_translatedX`](../../Sigma/ThetaSections.lean/52-derivative_taylorVia_translatedX.md#frag-8e7d4008) · `src/Lib/CM/Sigma/ThetaSections.lean`
 
 **Used by:**
-- [`coeff_two_mul_taylorVia_translatedX_pow`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/17-coeff_two_mul_taylorVia_translatedX_pow.md#frag-11d24992) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 - [`exists_rescale_theta_eq_pow_mul_one_add_smul`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/11-exists_rescale_theta_eq_pow_mul_one_add_smul.md#frag-35d9e2d8) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`coeff_two_mul_taylorVia_translatedX_pow`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/17-coeff_two_mul_taylorVia_translatedX_pow.md#frag-11d24992) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 <!-- /frag:links -->
 
 <a id="frag-9791d0b4"></a>

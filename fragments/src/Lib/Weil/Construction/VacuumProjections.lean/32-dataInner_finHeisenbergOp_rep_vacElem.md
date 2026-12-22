@@ -52,7 +52,7 @@ content_hash: a0927ea907e7
 ## 1 · `dataInner_finHeisenbergOp_rep_vacElem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52e29db3976a noted=52e29db3976a -->

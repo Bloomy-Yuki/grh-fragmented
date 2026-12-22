@@ -50,7 +50,7 @@ content_hash: cba1d96e14c2
 ## 1 · `localConditions_twist` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d825913e5004 noted=d825913e5004 -->

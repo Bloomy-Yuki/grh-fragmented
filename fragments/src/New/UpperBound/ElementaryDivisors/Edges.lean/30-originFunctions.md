@@ -40,18 +40,18 @@ content_hash: b21b012daac3
 - [`edgeRestriction`](29-edgeRestriction.md#frag-9987c360)
 
 **Used by:**
+- [`apply_mem_allEdgesForms`](34-apply_mem_allEdgesForms.md#frag-adf78ee6)
+- [`exists_originFunctions_factorization_det_dvd`](36-exists_originFunctions_factorization_det_dvd.md#frag-a759e476)
+- [`mulVec_mulVec_eq_self_of_mem_originFunctions`](37-mulVec_mulVec_eq_self_of_mem_originFunctions.md#frag-90519eee)
 - [`IsLargeDegree.exists_basis_det_dvd`](../ElementaryDivisorTheorem.lean/41-IsLargeDegree.exists_basis_det_dvd.md#frag-122295cc) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 - [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](../ElementaryDivisorTheorem.lean/45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-3b06e852) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`mulVec_mulVec_eq_self_of_mem_originFunctions`](37-mulVec_mulVec_eq_self_of_mem_originFunctions.md#frag-90519eee)
-- [`exists_originFunctions_factorization_det_dvd`](36-exists_originFunctions_factorization_det_dvd.md#frag-a759e476)
-- [`apply_mem_allEdgesForms`](34-apply_mem_allEdgesForms.md#frag-adf78ee6)
 <!-- /frag:links -->
 
 <a id="frag-064bd2b4"></a>
 ## 1 · `originFunctions` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52cad3b87f76 noted=52cad3b87f76 -->

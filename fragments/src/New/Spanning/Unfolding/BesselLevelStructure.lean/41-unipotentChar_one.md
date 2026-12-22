@@ -50,7 +50,7 @@ content_hash: 8cacce39c1df
 ## 1 · `unipotentChar_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a17aa3462faa noted=a17aa3462faa -->

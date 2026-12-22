@@ -50,7 +50,7 @@ content_hash: cc778eac93d4
 ## 1 · `meetsAt_of_mem_vectorFixer` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e4303280e99e noted=e4303280e99e -->

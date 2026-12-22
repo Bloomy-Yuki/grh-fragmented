@@ -40,20 +40,20 @@ content_hash: 9fe294c97377
 - [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70)
 
 **Used by:**
-- [`map_stringMapFin_latticePlus`](../../../../New/UpperBound/Seesaw/StandardLines.lean/19-map_stringMapFin_latticePlus.md#frag-3ae18652) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 - [`stringProj_stringSum`, `stringSum_apply_inr`](14-stringProj_stringSum-and-1-more.md#frag-40463ab6)
 - [`exists_stringSum_eq`](15-exists_stringSum_eq.md#frag-63240261)
 - [`stringMapFin_stringSum`](17-stringMapFin_stringSum.md#frag-88938901)
-- [`stringSum_mem_latticePlus_iff`](../../../../New/UpperBound/Seesaw/StandardLines.lean/18-stringSum_mem_latticePlus_iff.md#frag-bfeda86f) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 - [`Grading.lineIdele_inv_mul_stringSum_mem_iff`](../../../../New/UpperBound/Seesaw/StandardLines.lean/08-Grading.lineIdele_inv_mul_stringSum_mem_iff.md#frag-c64eb6c7) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 - [`stringSum_mem_latticeMinus_iff`](../../../../New/UpperBound/Seesaw/StandardLines.lean/17-stringSum_mem_latticeMinus_iff.md#frag-d1d5158b) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`stringSum_mem_latticePlus_iff`](../../../../New/UpperBound/Seesaw/StandardLines.lean/18-stringSum_mem_latticePlus_iff.md#frag-bfeda86f) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`map_stringMapFin_latticePlus`](../../../../New/UpperBound/Seesaw/StandardLines.lean/19-map_stringMapFin_latticePlus.md#frag-3ae18652) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 <!-- /frag:links -->
 
 <a id="frag-deefe9ac"></a>
 ## 1 · `stringSum` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=551c1e7c23e2 noted=551c1e7c23e2 -->

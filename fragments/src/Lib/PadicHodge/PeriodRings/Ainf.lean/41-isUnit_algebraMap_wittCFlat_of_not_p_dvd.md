@@ -41,16 +41,16 @@ content_hash: 294f79af52f1
 - [`Witt.p_dvd_iff`, `Ainf.isUnit_iff_isUnit_constantCoeff`](33-Witt.p_dvd_iff-and-1-more.md#frag-67fffd72)
 
 **Used by:**
-- [`aeval_tameMultiplier_pow_mul_mem_liftIdeal`](../../../../New/Congruences/Lifting/TameCharts.lean/08-aeval_tameMultiplier_pow_mul_mem_liftIdeal.md#frag-493b576a) · `src/New/Congruences/Lifting/TameCharts.lean`
-- [`zTauUnit`, `frobEUnit`](../../Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-9c13fba2) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`nonempty_frame`](../../Kisin/FrameTheorem.lean/09-nonempty_frame.md#frag-eff733ea) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`frobEUnit`, `zTauUnit`](../../Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`aeval_tameMultiplier_pow_mul_mem_liftIdeal`](../../../../New/Congruences/Lifting/TameCharts.lean/08-aeval_tameMultiplier_pow_mul_mem_liftIdeal.md#frag-493b576a) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-37f8c93a"></a>
 ## 1 · `isUnit_algebraMap_wittCFlat_of_not_p_dvd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd9cd5b7c434 noted=fd9cd5b7c434 -->

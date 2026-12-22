@@ -38,16 +38,16 @@ content_hash: c269a2562c05
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsDisintegration.isSolvedIn_quadricMeasure`](16-IsDisintegration.isSolvedIn_quadricMeasure.md#frag-553353fb)
-- [`isSolvedIn_volume`](08-isSolvedIn_volume.md#frag-91f7300c)
 - [`IsSolvedIn.exists_blockChart`](../FourierKernels.lean/22-IsSolvedIn.exists_blockChart.md#frag-e5fce05c) · `src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`
+- [`isSolvedIn_volume`](08-isSolvedIn_volume.md#frag-91f7300c)
+- [`IsDisintegration.isSolvedIn_quadricMeasure`](16-IsDisintegration.isSolvedIn_quadricMeasure.md#frag-553353fb)
 <!-- /frag:links -->
 
 <a id="frag-a70f190d"></a>
 ## 1 · `exists_equiv_comp_inr_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=67083eb9c392 noted=67083eb9c392 -->

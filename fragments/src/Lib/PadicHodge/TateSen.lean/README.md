@@ -28,7 +28,7 @@
 | 16 | [`smul_tUnit_zpow`](16-smul_tUnit_zpow.md) | lemma | 515–523 | — | — | ⬜ | *not described yet* |
 | 17 | [`BdR.exists_sub_mem_of_smul_sub_mem`](17-BdR.exists_sub_mem_of_smul_sub_mem.md) | lemma | 526–582 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TameInertia.lean](../../ClassField/Places/TameInertia.lean/README.md) · [CongruenceSubgroups.lean](../../General/Groups/CongruenceSubgroups.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Places/TameInertia.lean`](../../ClassField/Places/TameInertia.lean/README.md) · [`src/Lib/General/Groups/CongruenceSubgroups.lean`](../../General/Groups/CongruenceSubgroups.lean/README.md)
 
-**Used by files:** [HodgeTateForms.lean](../Crystalline/HodgeTateForms.lean/README.md)
+**Used by files:** [`src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`](../Crystalline/HodgeTateForms.lean/README.md)
 <!-- /frag:index -->

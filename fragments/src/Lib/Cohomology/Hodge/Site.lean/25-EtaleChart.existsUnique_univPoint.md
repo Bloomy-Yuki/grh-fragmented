@@ -46,14 +46,14 @@ content_hash: 3ec719a7855f
 
 **Used by:**
 - [`EtaleChart.univPoint`](26-EtaleChart.univPoint.md#frag-1072e21e)
-- [`EtaleChart.univPoint_coordinate`, `EtaleChart.univPoint_comp_baseProj`](27-EtaleChart.univPoint_comp_baseProj-and-2-more.md#frag-2befb777)
+- [`EtaleChart.univPoint_comp_baseProj`, `EtaleChart.univPoint_coordinate`](27-EtaleChart.univPoint_comp_baseProj-and-2-more.md#frag-ec115afb)
 <!-- /frag:links -->
 
 <a id="frag-ba3263da"></a>
 ## 1 · `EtaleChart.existsUnique_univPoint` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5bb1c097d1c3 noted=5bb1c097d1c3 -->

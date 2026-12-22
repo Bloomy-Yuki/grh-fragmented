@@ -42,15 +42,15 @@ content_hash: fac1e0035b24
 - [`mem_blockDiagAlg`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-af570852) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 
 **Used by:**
-- [`integral_haarK_mul_left_of_density`](36-integral_haarK_mul_left_of_density.md#frag-780c2836)
 - [`signBlocksHom_surjective`](33-signBlocksHom_surjective.md#frag-ee334cc9)
+- [`integral_haarK_mul_left_of_density`](36-integral_haarK_mul_left_of_density.md#frag-780c2836)
 <!-- /frag:links -->
 
 <a id="frag-179fcd2b"></a>
 ## 1 · `exists_eq_signBlocks` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3befcf8cc09f noted=3befcf8cc09f -->

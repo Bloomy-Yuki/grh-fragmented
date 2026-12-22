@@ -46,7 +46,7 @@ content_hash: e3dc876c8953
 ## 1 · `Selmer.traceIdeal` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1023cff55545 noted=1023cff55545 -->

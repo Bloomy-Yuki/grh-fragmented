@@ -46,7 +46,7 @@ content_hash: a206b609cb3a
 
 **Used by:**
 - [`teichmullerCoordinate_mul_inv`](15-teichmullerCoordinate_mul_inv.md#frag-0d69a082)
-- [`teichmullerCoordinate_comp_proj_charTwist`](16-teichmullerCoordinate_comp_proj_charTwist.md#frag-8f19559d)
+- [`teichmullerCoordinate_comp_proj_charTwist`](16-teichmullerCoordinate_comp_proj_charTwist.md#frag-a904b4c5)
 - [`exists_teichmuller_coordinate`](17-exists_teichmuller_coordinate.md#frag-9f475c05)
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: a206b609cb3a
 ## 1 · `teichmullerCoordinate` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4f6200d9a09f noted=4f6200d9a09f -->

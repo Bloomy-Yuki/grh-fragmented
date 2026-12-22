@@ -60,8 +60,8 @@ content_hash: e76ebc906546
 - [`inner_eq_petersson`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/21-inner_eq_petersson.md#frag-f8b839b2) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 
 **Used by:**
-- [`exists_inner_chain_eq`](../NormOfChain.lean/10-exists_inner_chain_eq.md#frag-52b47981) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`lowerChainAtLevel_injective`](25-lowerChainAtLevel_injective.md#frag-c56b15d2)
+- [`exists_inner_chain_eq`](../NormOfChain.lean/10-exists_inner_chain_eq.md#frag-52b47981) · `src/New/Determinant/Chain/NormOfChain.lean`
 <!-- /frag:links -->
 
 <a id="frag-559b1cb2"></a>

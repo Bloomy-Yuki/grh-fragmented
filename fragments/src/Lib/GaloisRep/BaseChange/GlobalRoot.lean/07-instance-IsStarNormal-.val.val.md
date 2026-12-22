@@ -46,7 +46,7 @@ content_hash: aa84436bd857
 ## 1 · `instance : IsStarNormal γ.val.val` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d67ce2c358f9 noted=d67ce2c358f9 -->

@@ -48,7 +48,7 @@ content_hash: ff0327ea28d8
 ## 1 · `_root_.New.inner_toLp_rightRegularL2_toLp` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9dad9d7c35ca noted=9dad9d7c35ca -->

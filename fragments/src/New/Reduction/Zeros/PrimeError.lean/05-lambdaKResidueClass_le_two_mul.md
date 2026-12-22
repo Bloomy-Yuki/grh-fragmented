@@ -42,8 +42,8 @@ $$\lambda(n)\le 2n.$$
 - [`lambdaKResidueClass_le_two_mul_vonMangoldt`](04-lambdaKResidueClass_le_two_mul_vonMangoldt.md#frag-b6ae4d71)
 
 **Used by:**
-- [`abs_lambdaKSum_exp_le`](08-abs_lambdaKSum_exp_le.md#frag-47bb241c)
 - [`lambdaKResidueClass_nonneg_and_abs_le`](07-lambdaKResidueClass_nonneg_and_abs_le.md#frag-e23381e8)
+- [`abs_lambdaKSum_exp_le`](08-abs_lambdaKSum_exp_le.md#frag-47bb241c)
 <!-- /frag:links -->
 
 <a id="frag-478f751a"></a>

@@ -13,7 +13,7 @@
 | 1 | [Imports](01-imports.md) | imports | 2–2 | — | — | ⬜ | *not described yet* |
 | 2 | [`New.Seesaw.index_pi_univ`](02-New.Seesaw.index_pi_univ.md) | lemma | 5–27 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Base.lean](../../../Base.lean/README.md)
+**Uses files:** [`src/Lib/Base.lean`](../../../Base.lean/README.md)
 
-**Used by files:** [AdjointThetaLift.lean](../../../../New/Determinant/Norms/AdjointThetaLift.lean/README.md) · [FillingAdmissible.lean](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/README.md)
+**Used by files:** [`src/New/Determinant/Norms/AdjointThetaLift.lean`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/README.md) · [`src/New/Spanning/Unfolding/FillingAdmissible.lean`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/README.md)
 <!-- /frag:index -->

@@ -47,7 +47,7 @@ content_hash: 17b9e8b1efbf
 ## 1 · `HasWeight.isOfFinOrder_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0c5419068af8 noted=0c5419068af8 -->

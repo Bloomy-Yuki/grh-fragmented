@@ -41,13 +41,13 @@ content_hash: fce1aab64f4f
 - [`adeleMap_adeleMap`](../../../Adelic/Adeles/Basic.lean/79-FinPlace.mem_comap-and-2-more.md#frag-f30020f4) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`hilbert90_finite_idele`](16-hilbert90_finite_idele.md#frag-02f0ffdf)
-- [`exists_isTameAtLevel_intAdeleMap`](../../BaseChange/CongruenceLevelMatching.lean/34-exists_isTameAtLevel_intAdeleMap.md#frag-0b56b9ab) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`locMap_localNorm_eq_prod`](../../BaseChange/IwahoriEigenforms.lean/17-locMap_localNorm_eq_prod.md#frag-653a33cb) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`mem_range_finAdeleIncl_of_adeleMap_eq`](../../../Adelic/Landherr.lean/16-mem_range_finAdeleIncl_of_adeleMap_eq.md#frag-8040ed86) · `src/Lib/Adelic/Landherr.lean`
-- [`isMatchingPairAbove_of_mem_biInvariantPairs`](../../BaseChange/StepMatchingPairs.lean/14-isMatchingPairAbove_of_mem_biInvariantPairs.md#frag-9b6968b5) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`exists_isTameAtLevel_intAdeleMap`](../../BaseChange/CongruenceLevelMatching.lean/34-exists_isTameAtLevel_intAdeleMap.md#frag-0b56b9ab) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`New.IsStep.exists_isSelfAdjoint_principalIdele_of_dvd_pow`](../../BaseChange/GlobalRoot.lean/29-New.IsStep.exists_isSelfAdjoint_principalIdele_of_dvd_pow.md#frag-a425174c) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`locMap_localNorm_eq_prod`](../../BaseChange/IwahoriEigenforms.lean/17-locMap_localNorm_eq_prod.md#frag-653a33cb) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`IsStep.isNormRoot_of_one_side`](../../BaseChange/StepMatchingPairs.lean/02-IsStep.isNormRoot_of_one_side.md#frag-b8438a78) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`isMatchingPairAbove_of_mem_biInvariantPairs`](../../BaseChange/StepMatchingPairs.lean/14-isMatchingPairAbove_of_mem_biInvariantPairs.md#frag-9b6968b5) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`hilbert90_finite_idele`](16-hilbert90_finite_idele.md#frag-02f0ffdf)
 <!-- /frag:links -->
 
 <a id="frag-fad87fd8"></a>

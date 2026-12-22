@@ -39,31 +39,31 @@ content_hash: d21291920f20
 - [`dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`IsLaplaceDatum.phase_logOneAdd`](../Localization.lean/17-IsLaplaceDatum.phase_logOneAdd.md#frag-0afefbf1) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add_of_near`](../Periods.lean/13-IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add_of_near.md#frag-122b2a1e) · `src/New/Appendix/DiscreteSeries/Periods.lean`
-- [`besselBallVolume_le_of_period`](../../../Spanning/Bessel/LargeFunction.lean/32-besselBallVolume_le_of_period.md#frag-26a84ba2) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`IsLaplaceDatum`](06-IsLaplaceDatum.md#frag-3aaecc7a)
-- [`subOnePair_besselPairHom_snd`, `subOnePair_besselPairHom_fst`](../../../Spanning/Bessel/LargeFunction.lean/09-isProperMap_besselPairHom_fst-and-3-more.md#frag-3b08c63d) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le`](../Localization.lean/32-IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le.md#frag-50a2c09e) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add`](../Periods.lean/14-IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add.md#frag-a0ffdd97) · `src/New/Appendix/DiscreteSeries/Periods.lean`
 - [`IsLaplaceDatum.phase_pow_mul`](../Localization.lean/16-IsLaplaceDatum.phase_pow_mul.md#frag-afed0e01) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePair_le`](../Localization.lean/35-IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePai.md#frag-b771044e) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`IsLaplaceDatum.norm_intDiagonal_mul_subOnePair_sq_le`](../Localization.lean/31-IsLaplaceDatum.norm_intDiagonal_mul_subOnePair_sq_le.md#frag-ba1e8ee4) · `src/New/Appendix/DiscreteSeries/Localization.lean`
-- [`IsLaplaceDatum.laplace_method`](../Periods.lean/22-IsLaplaceDatum.laplace_method.md#frag-c4051a09) · `src/New/Appendix/DiscreteSeries/Periods.lean`
-- [`IsSteep.exists_stationary_point`](../../../Spanning/Bessel/LargeFunction.lean/17-IsSteep.exists_stationary_point.md#frag-c9508548) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`lowersFlag_besselPairHom`](../../../Spanning/Bessel/LargeFunction.lean/13-lowersFlag_besselPairHom.md#frag-e28fcdc2) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`IsLaplaceDatum.phase_logOneAdd`](../Localization.lean/17-IsLaplaceDatum.phase_logOneAdd.md#frag-0afefbf1) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`IsLaplaceDatum.norm_intDiagonal_mul_subOnePair_sq_le`](../Localization.lean/31-IsLaplaceDatum.norm_intDiagonal_mul_subOnePair_sq_le.md#frag-fac010c9) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le`](../Localization.lean/32-IsLaplaceDatum.norm_subOnePair_mul_intDiagonal_sq_le.md#frag-c44690fa) · `src/New/Appendix/DiscreteSeries/Localization.lean`
 - [`IsLaplaceDatum.norm_snd_sq`](../Localization.lean/34-IsLaplaceDatum.norm_snd_sq.md#frag-e650c833) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePair_le`](../Localization.lean/35-IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePai.md#frag-b771044e) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add_of_near`](../Periods.lean/13-IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add_of_near.md#frag-122b2a1e) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add`](../Periods.lean/14-IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add.md#frag-a0ffdd97) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`IsLaplaceDatum.laplace_method`](../Periods.lean/22-IsLaplaceDatum.laplace_method.md#frag-c4051a09) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`IsLaplaceDatum`](06-IsLaplaceDatum.md#frag-3aaecc7a)
+- [`subOnePair_besselPairHom_fst`, `subOnePair_besselPairHom_snd`](../../../Spanning/Bessel/LargeFunction.lean/09-isProperMap_besselPairHom_fst-and-3-more.md#frag-e20bc129) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`lowersFlag_besselPairHom`](../../../Spanning/Bessel/LargeFunction.lean/13-lowersFlag_besselPairHom.md#frag-e28fcdc2) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`inducesOn_besselPairHom`](../../../Spanning/Bessel/LargeFunction.lean/14-inducesOn_besselPairHom.md#frag-f696b89b) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`IsLaplaceDatum.norm_laplaceIntegrand_le_of_far`](../Periods.lean/07-IsLaplaceDatum.norm_laplaceIntegrand_le_of_far.md#frag-098be075) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`IsSteep.exists_stationary_point`](../../../Spanning/Bessel/LargeFunction.lean/17-IsSteep.exists_stationary_point.md#frag-c9508548) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`besselBallVolume_le_of_period`](../../../Spanning/Bessel/LargeFunction.lean/32-besselBallVolume_le_of_period.md#frag-26a84ba2) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`IsLaplaceDatum.exists_laplaceIntegrand_eq_and_onBlock_eq`](../Localization.lean/33-IsLaplaceDatum.exists_laplaceIntegrand_eq_and_onBlock_eq.md#frag-d822ccf8) · `src/New/Appendix/DiscreteSeries/Localization.lean`
 - [`IsLaplaceDatum.norm_laplaceIntegrand`](../Periods.lean/06-eighteen_mul_le_of_mul_pow_three_le-and-1-more.md#frag-0faf5abe) · `src/New/Appendix/DiscreteSeries/Periods.lean`
-- [`IsStationary.integrable_periodIntegrand_and_measure_le`](../PositionGroup.lean/17-IsStationary.integrable_periodIntegrand_and_measure_le.md#frag-139633ec) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add`](../Periods.lean/18-IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add.md#frag-348b2541) · `src/New/Appendix/DiscreteSeries/Periods.lean`
-- [`IsSteep.exists_volume_le_mul_norm_integral_dsCoeff`](../PositionGroup.lean/29-IsSteep.exists_volume_le_mul_norm_integral_dsCoeff.md#frag-402e2b59) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`IsLaplaceDatum.one_div_four_le_norm_laplaceIntegrand`](../Periods.lean/12-IsLaplaceDatum.one_div_four_le_norm_laplaceIntegrand.md#frag-457b6920) · `src/New/Appendix/DiscreteSeries/Periods.lean`
-- [`IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add_mul_pow`](../Periods.lean/17-IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add_mul_p.md#frag-8fb166cb) · `src/New/Appendix/DiscreteSeries/Periods.lean`
-- [`IsLaplaceDatum.exists_laplaceIntegrand_eq_and_onBlock_eq`](../Localization.lean/33-IsLaplaceDatum.exists_laplaceIntegrand_eq_and_onBlock_eq.md#frag-a06874b8) · `src/New/Appendix/DiscreteSeries/Localization.lean`
+- [`IsLaplaceDatum.norm_laplaceIntegrand_le_of_far`](../Periods.lean/07-IsLaplaceDatum.norm_laplaceIntegrand_le_of_far.md#frag-295d3d90) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`IsLaplaceDatum.one_div_four_le_norm_laplaceIntegrand`](../Periods.lean/12-IsLaplaceDatum.one_div_four_le_norm_laplaceIntegrand.md#frag-62a0c908) · `src/New/Appendix/DiscreteSeries/Periods.lean`
 - [`IsLaplaceDatum.norm_laplaceIntegrand_le_pow`](../Periods.lean/15-IsLaplaceDatum.norm_laplaceIntegrand_le_pow.md#frag-c9c3d8ad) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add_mul_pow`](../Periods.lean/17-IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add_mul_p.md#frag-8fb166cb) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add`](../Periods.lean/18-IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add.md#frag-348b2541) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`IsStationary.integrable_periodIntegrand_and_measure_le`](../PositionGroup.lean/17-IsStationary.integrable_periodIntegrand_and_measure_le.md#frag-139633ec) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 - [`IsStationary.period_lower_bound_of_surjective`](../PositionGroup.lean/18-IsStationary.period_lower_bound_of_surjective.md#frag-e4253116) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`IsSteep.exists_volume_le_mul_norm_integral_dsCoeff`](../PositionGroup.lean/29-IsSteep.exists_volume_le_mul_norm_integral_dsCoeff.md#frag-402e2b59) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 <!-- /frag:links -->
 
 <a id="frag-c20c7535"></a>

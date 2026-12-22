@@ -38,18 +38,18 @@ content_hash: 1c1f4742a1f7
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killingPlaces`](../../ProperBaseChange/Theorem.lean/14-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killin.md#frag-572099a9) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`instance : Mono (affineToLines e)`](../../../PadicComparison/Duality/GoodPairs.lean/07-affineToLines-and-1-more.md#frag-7cf1d449) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
-- [`EtaleChart.mono_pointMap`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-c946d910) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`EtaleChart.exists_section_isCohomEquiv`](../../Hodge/GrothendieckSymbol.lean/37-EtaleChart.exists_section_isCohomEquiv.md#frag-d35b718b) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`New.Variety.exists_map_separating_class`](../../PointClass/LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killingPlaces`](../../ProperBaseChange/Theorem.lean/14-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killin.md#frag-572099a9) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`EtaleChart.mono_pointMap`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-c946d910) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`instance : Mono (affineToLines e)`](../../../PadicComparison/Duality/GoodPairs.lean/07-affineToLines-and-1-more.md#frag-7cf1d449) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 <!-- /frag:links -->
 
 <a id="frag-aabc7bd4"></a>
 ## 1 · `mono_of_app_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f33a80542882 noted=f33a80542882 -->

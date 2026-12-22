@@ -49,7 +49,7 @@ content_hash: a31113e87624
 ## 1 · `norm_mul_le_majorant` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7a70b5dd9b00 noted=7a70b5dd9b00 -->

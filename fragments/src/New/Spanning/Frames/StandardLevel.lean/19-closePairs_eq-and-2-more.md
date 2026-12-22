@@ -46,12 +46,12 @@ content_hash: 86665f866ec5
 - [`modulus_le_one`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/09-modulus_le_volume-and-1-more.md#frag-c52ab941) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 
 **Used by:**
-- [`exists_intGL_mulVec_mem_commonVectors`](25-exists_intGL_mulVec_mem_commonVectors.md#frag-27792eee)
-- [`exists_mem_boxSet_hasMatrixSize_of_inner_ne_zero`](../FiniteDepth.lean/07-exists_mem_boxSet_hasMatrixSize_of_inner_ne_zero.md#frag-4c94eb19) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`exists_stableProducts_eq_unit_mul_integers`](../FiniteDepth.lean/03-exists_stableProducts_eq_unit_mul_integers.md#frag-50002e0b) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`stableProducts_subset`](../FiniteDepth.lean/04-stableProducts_subset.md#frag-66cf90b9) · `src/New/Spanning/Frames/FiniteDepth.lean`
-- [`gauge`](27-gauge.md#frag-ab3f11ea)
+- [`exists_mem_boxSet_hasMatrixSize_of_inner_ne_zero`](../FiniteDepth.lean/07-exists_mem_boxSet_hasMatrixSize_of_inner_ne_zero.md#frag-4c94eb19) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`mem_of_mem_productDifferences`](24-mem_of_mem_productDifferences.md#frag-b5b6fe43)
+- [`exists_intGL_mulVec_mem_commonVectors`](25-exists_intGL_mulVec_mem_commonVectors.md#frag-27792eee)
+- [`gauge`](27-gauge.md#frag-ab3f11ea)
 - [`two_div_modulus_pow_le_mul_sqrt_genIndex_pow`](../FiniteDepth.lean/10-two_div_modulus_pow_le_mul_sqrt_genIndex_pow.md#frag-15828770) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`idealZeta_mul_inv_modulus_pow_le`](20-idealZeta_mul_inv_modulus_pow_le.md#frag-e629849a)
 <!-- /frag:links -->

@@ -47,20 +47,20 @@ content_hash: 27e708dc0060
 - [`SecondFactorIndex`](07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74)
 
 **Used by:**
-- [`isKDominant_kernelWeight`](24-isKDominant_kernelWeight.md#frag-0293bae3)
-- [`polyVector_letterPoly_mem_holomorphicData`](../ThreeExchanges.lean/32-polyVector_letterPoly_mem_holomorphicData.md#frag-2881a2b8) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`isKDominant_kernelWeight`](24-isKDominant_kernelWeight.md#frag-67cce4aa)
 - [`isKDominant_conjHolomorphicWeight`](25-isKDominant_conjHolomorphicWeight.md#frag-3f5485ad)
-- [`isAdelicHol_star_goodForms`](../ProductsSpan.lean/22-isAdelicHol_star_goodForms.md#frag-91884ed5) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`isAdelicHol_choiceFn`](../ThreeExchanges.lean/35-isAdelicHol_choiceFn.md#frag-b85a35fa) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`isPosFirstOrder_orderW`](28-isPosFirstOrder_orderW.md#frag-d7812df4)
 - [`paramW_lt_of_orderW_lt`](29-paramW_lt_of_orderW_lt.md#frag-faf8b3aa)
+- [`isAdelicHol_star_goodForms`](../ProductsSpan.lean/22-isAdelicHol_star_goodForms.md#frag-d08b32c2) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`polyVector_letterPoly_mem_holomorphicData`](../ThreeExchanges.lean/32-polyVector_letterPoly_mem_holomorphicData.md#frag-2881a2b8) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`isAdelicHol_choiceFn`](../ThreeExchanges.lean/35-isAdelicHol_choiceFn.md#frag-b85a35fa) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`conjHolomorphicWeight_eq_add_kernelWeight`](19-conjHolomorphicWeight_eq_add_kernelWeight.md#frag-ce873f88)
 - [`conjHolomorphicWeight_of_eq_one`](20-conjHolomorphicWeight_of_eq_one.md#frag-3371886c)
-- [`conjHolomorphicWeight_eq_add_kernelWeight`](19-conjHolomorphicWeight_eq_add_kernelWeight.md#frag-6ab19ace)
-- [`hasHolGap_conjHolomorphicWeight`](27-hasHolGap_conjHolomorphicWeight.md#frag-923877c9)
 - [`conjHolomorphicWeight_of_eq_neg_one`](21-conjHolomorphicWeight_of_eq_neg_one.md#frag-dc8f55ca)
+- [`hasHolGap_conjHolomorphicWeight`](27-hasHolGap_conjHolomorphicWeight.md#frag-923877c9)
 - [`eq_zero_of_integral_choiceFn_thetaKernelPairing`](../ProductsSpan.lean/24-eq_zero_of_integral_choiceFn_thetaKernelPairing.md#frag-fbfa1b9f) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`kernelWeight_of_eq_one`, `kernelWeight_of_eq_neg_one`](17-kernelWeight_of_eq_one-and-5-more.md#frag-5cd657bf)
 - [`hasHolGap_kernelWeight`](26-hasHolGap_kernelWeight.md#frag-3851e821)
-- [`kernelWeight_of_eq_neg_one`, `kernelWeight_of_eq_one`](17-kernelWeight_of_eq_one-and-5-more.md#frag-3b691af1)
 - [`integral_mul_sum_choiceFn_eq_zero`](../ProductsSpan.lean/23-integral_mul_sum_choiceFn_eq_zero.md#frag-5a322999) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 <!-- /frag:links -->
 

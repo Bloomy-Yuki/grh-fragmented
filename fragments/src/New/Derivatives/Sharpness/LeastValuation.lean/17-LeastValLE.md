@@ -42,22 +42,22 @@ content_hash: 57557f1ea9db
 - [`CMLattice.thetaProd`](../../FormalGroup/Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31) · `src/New/Derivatives/FormalGroup/Resolution.lean`
 
 **Used by:**
-- [`leastValLE_six_of_isCouplingFamily`](../Couplings.lean/28-leastValLE_six_of_isCouplingFamily.md#frag-00d7c6a0) · `src/New/Derivatives/Sharpness/Couplings.lean`
-- [`LeastValLE.add`](19-LeastValLE.add.md#frag-0b84e403)
-- [`leastValLE_of_rescale`](21-leastValLE_of_rescale.md#frag-2645fb59)
-- [`leastValLE_zero_of_span`](31-leastValLE_zero_of_span.md#frag-468c10bb)
-- [`leastValLE_zero`, `LeastValLE.mono`](18-constantCoeff_thetaProd-and-3-more.md#frag-4722358e)
 - [`leastValLE_partnerDegree_of_isCouplingFamily`](../Couplings.lean/27-leastValLE_partnerDegree_of_isCouplingFamily.md#frag-5a1f2457) · `src/New/Derivatives/Sharpness/Couplings.lean`
-- [`LeastValLE.exists_monomial`](22-LeastValLE.exists_monomial.md#frag-8973c230)
+- [`leastValLE_six_of_isCouplingFamily`](../Couplings.lean/28-leastValLE_six_of_isCouplingFamily.md#frag-b581003d) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`LeastValLE.mono`, `leastValLE_zero`](18-constantCoeff_thetaProd-and-3-more.md#frag-dacd0678)
+- [`LeastValLE.add`](19-LeastValLE.add.md#frag-0b84e403)
 - [`leastValLE_of_copySubst`](20-leastValLE_of_copySubst.md#frag-95264211)
+- [`leastValLE_of_rescale`](21-leastValLE_of_rescale.md#frag-2645fb59)
+- [`LeastValLE.exists_monomial`](22-LeastValLE.exists_monomial.md#frag-8973c230)
 - [`leastValLE_of_unit_coefficients`](30-leastValLE_of_unit_coefficients.md#frag-eb45afd1)
+- [`leastValLE_zero_of_span`](31-leastValLE_zero_of_span.md#frag-468c10bb)
 <!-- /frag:links -->
 
 <a id="frag-6c124201"></a>
 ## 1 · `LeastValLE` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f678c4a2fc65 noted=f678c4a2fc65 -->

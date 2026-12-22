@@ -51,7 +51,7 @@ content_hash: 10240660f9c7
 ## 1 · `rescale_translatedY_mem_and_rescale_theta_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a4c7779946eb noted=a4c7779946eb -->

@@ -54,7 +54,7 @@ content_hash: ab4d823db8aa
 ## 1 · `AgreesOnClosure.actsOnFrame` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e800e45e508 noted=7e800e45e508 -->

@@ -35,16 +35,16 @@ content_hash: d0c13929cb34
 <!-- frag:links -->
 **Source:** [`src/New/UpperBound/ElementaryDivisors/AveragingMap.lean` L2–78](../../../../../../src/New/UpperBound/ElementaryDivisors/AveragingMap.lean#L2-L78) · **File overview:** [AveragingMap.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/UpperBound/ElementaryDivisors/Edges.lean`](../Edges.lean/README.md)
+- [`src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`](../FrobeniusFactors.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-c533151e"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b27b5ca58610 noted=b27b5ca58610 -->
@@ -56,10 +56,7 @@ import New.UpperBound.ElementaryDivisors.FrobeniusFactors
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-8288a739"></a>

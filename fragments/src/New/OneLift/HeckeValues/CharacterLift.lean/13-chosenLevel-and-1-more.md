@@ -43,27 +43,27 @@ content_hash: f427e109ff9b
 - [`kernelForm`](12-kernelForm.md#frag-ade70b39)
 
 **Used by:**
-- [`LValueData.map_trivialLift`](32-LValueData.map_trivialLift.md#frag-17a8b108)
-- [`Selmer.DenominatorLe.norm_card_mul_inner_starProjection_le`](../CentralAction.lean/14-Selmer.DenominatorLe.norm_card_mul_inner_starProjection_le.md#frag-1a72d772) · `src/New/OneLift/HeckeValues/CentralAction.lean`
-- [`kernelForm_invariant`](14-kernelForm_invariant.md#frag-2a56c04a)
-- [`LValueData.isOrthogonalToFalseLifts_sum_normalizedCentralOp_inv`](../CentralAction.lean/13-LValueData.isOrthogonalToFalseLifts_sum_normalizedCentralOp_.md#frag-3347d88a) · `src/New/OneLift/HeckeValues/CentralAction.lean`
-- [`LValueData.isSharp_blockDatum`](../CharacterLiftNorm.lean/19-LValueData.isSharp_blockDatum.md#frag-3c8ee485) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`trivialLift_eq_stdClassSum_translate`](15-trivialLift_eq_stdClassSum_translate.md#frag-4e4b497a)
-- [`LValueData.hasLiftHeckePolynomial_trivialLift`](../CharacterLiftNorm.lean/09-LValueData.hasLiftHeckePolynomial_trivialLift.md#frag-5419e0eb) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent`](../CentralAction.lean/12-LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent.md#frag-70bbd54a) · `src/New/OneLift/HeckeValues/CentralAction.lean`
-- [`LValueData.blockMass_eq_blockMeanSquare_div`](../CharacterLiftNorm.lean/18-LValueData.blockMass_eq_blockMeanSquare_div.md#frag-7a8f20e4) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`Selmer.DenominatorLe.norm_inner_starProjection_le`](../CentralAction.lean/15-Selmer.DenominatorLe.norm_inner_starProjection_le.md#frag-7d61dc16) · `src/New/OneLift/HeckeValues/CentralAction.lean`
-- [`LValueData.inner_thetaLift_constForm_self`](../CharacterLiftNorm.lean/22-LValueData.inner_thetaLift_constForm_self.md#frag-9ee465f1) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`inner_trivialLift`](22-inner_trivialLift.md#frag-ae5d3fb9)
-- [`LValueData.inner_trivialLift_self_eq_L`](../CharacterLiftNorm.lean/25-LValueData.inner_trivialLift_self_eq_L.md#frag-c1e0c6cd) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`LValueData.stdLevelIndex_chosenLevel`](../CharacterLiftNorm.lean/15-LValueData.stdLevelIndex_chosenLevel.md#frag-c73fa67f) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`LValueData.trivialLift_eq_smul_thetaLift`](../CharacterLiftNorm.lean/07-LValueData.trivialLift_eq_smul_thetaLift.md#frag-db27a3d8) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`LValueData.normalizedCentralOp_trivialLift`](../CentralAction.lean/06-LValueData.normalizedCentralOp_trivialLift.md#frag-e9f47aad) · `src/New/OneLift/HeckeValues/CentralAction.lean`
+- [`LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent`](../CentralAction.lean/12-LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent.md#frag-7619b30f) · `src/New/OneLift/HeckeValues/CentralAction.lean`
+- [`LValueData.isOrthogonalToFalseLifts_sum_normalizedCentralOp_inv`](../CentralAction.lean/13-LValueData.isOrthogonalToFalseLifts_sum_normalizedCentralOp_.md#frag-3347d88a) · `src/New/OneLift/HeckeValues/CentralAction.lean`
+- [`Selmer.DenominatorLe.norm_card_mul_inner_starProjection_le`](../CentralAction.lean/14-Selmer.DenominatorLe.norm_card_mul_inner_starProjection_le.md#frag-70a0623f) · `src/New/OneLift/HeckeValues/CentralAction.lean`
+- [`Selmer.DenominatorLe.norm_inner_starProjection_le`](../CentralAction.lean/15-Selmer.DenominatorLe.norm_inner_starProjection_le.md#frag-a7753198) · `src/New/OneLift/HeckeValues/CentralAction.lean`
+- [`kernelForm_invariant`](14-kernelForm_invariant.md#frag-2a56c04a)
+- [`trivialLift_eq_stdClassSum_translate`](15-trivialLift_eq_stdClassSum_translate.md#frag-76354612)
+- [`inner_trivialLift`](22-inner_trivialLift.md#frag-ae5d3fb9)
+- [`LValueData.map_trivialLift`](32-LValueData.map_trivialLift.md#frag-17a8b108)
+- [`LValueData.trivialLift_eq_smul_thetaLift`](../CharacterLiftNorm.lean/07-LValueData.trivialLift_eq_smul_thetaLift.md#frag-fc09f81f) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`LValueData.lift_fockDatum_const_one`](../CharacterLiftNorm.lean/08-LValueData.lift_fockDatum_const_one.md#frag-fbb29b0b) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`LValueData.hasLiftHeckePolynomial_trivialLift`](../CharacterLiftNorm.lean/09-LValueData.hasLiftHeckePolynomial_trivialLift.md#frag-5419e0eb) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`LValueData.stdLevelIndex_chosenLevel`](../CharacterLiftNorm.lean/15-LValueData.stdLevelIndex_chosenLevel.md#frag-c73fa67f) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`LValueData.blockMass_eq_blockMeanSquare_div`](../CharacterLiftNorm.lean/18-LValueData.blockMass_eq_blockMeanSquare_div.md#frag-e197cd46) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`LValueData.isSharp_blockDatum`](../CharacterLiftNorm.lean/19-LValueData.isSharp_blockDatum.md#frag-3c8ee485) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`LValueData.inner_thetaLift_constForm_self`](../CharacterLiftNorm.lean/22-LValueData.inner_thetaLift_constForm_self.md#frag-9ee465f1) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`LValueData.inner_trivialLift_self_eq_L`](../CharacterLiftNorm.lean/25-LValueData.inner_trivialLift_self_eq_L.md#frag-c1e0c6cd) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`New.Data.CriticalPair.exists_norm_map_inner_trivialLift_eq_mul`](../AlgebraicPartSize.lean/08-New.Data.CriticalPair.exists_norm_map_inner_trivialLift_eq_m.md#frag-3f6d82fe) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
-- [`New.Data.exists_log_norm_inner_trivialLift_eq`](../AlgebraicPartSize.lean/09-New.Data.exists_log_norm_inner_trivialLift_eq.md#frag-517426db) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
-- [`isTestForm_trivialLiftClassSum_pointForm`](../TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`New.Data.exists_log_norm_inner_trivialLift_eq`](../AlgebraicPartSize.lean/09-New.Data.exists_log_norm_inner_trivialLift_eq.md#frag-8bec5e02) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`LValueData.formAction_trivialLift`](../TwistedRatio.lean/14-LValueData.formAction_trivialLift.md#frag-af63b5c7) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
+- [`isTestForm_trivialLiftClassSum_pointForm`](../TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-da6b2bc1"></a>

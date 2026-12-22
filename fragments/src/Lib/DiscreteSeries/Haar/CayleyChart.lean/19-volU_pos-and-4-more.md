@@ -48,20 +48,20 @@ content_hash: 498f53c5d37e
 - [`IsHermitianInvolution`](../../../General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`lintegral_gramSection_le`](../../../../New/Spanning/Bessel/MeanValue.lean/25-lintegral_gramSection_le.md#frag-0220933e) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`Shape.openCellConst_pos`](../../../../New/Spanning/Bessel/Basic.lean/49-Shape.openCellConst_pos.md#frag-097fbb1b) · `src/New/Spanning/Bessel/Basic.lean`
-- [`RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/22-RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul.md#frag-153c5db7) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`log_openCellConst`](../../../../New/Spanning/Unfolding/FrameMass.lean/19-log_openCellConst.md#frag-45fa5633) · `src/New/Spanning/Unfolding/FrameMass.lean`
-- [`scaledSiegelConst_mul_decayConst_le`](../../../../New/Spanning/MainTerm/EnergyEstimate.lean/09-scaledSiegelConst_mul_decayConst_le.md#frag-528f762a) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
-- [`isProbabilityMeasure_haarU`](../TotalMass.lean/13-isProbabilityMeasure_haarU.md#frag-9948a363) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
 - [`_root_.New.LeGramFibre.mconv_embedH_le`](../../Bessel/FrameFibre.lean/04-_root_.New.LeGramFibre.mconv_embedH_le.md#frag-b19b17f9) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
-- [`weylDimensionPoly_mul_scaledVolumeRatio_le`](../../../../New/Spanning/Bessel/FillingData.lean/08-weylDimensionPoly_mul_scaledVolumeRatio_le.md#frag-e9a76867) · `src/New/Spanning/Bessel/FillingData.lean`
-- [`volU_div_volU_le`](../../../../New/Spanning/Bessel/FillingData.lean/06-volU_div_volU_le.md#frag-f0ae367e) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`lintegral_eq`](../GramPolar.lean/17-lintegral_eq.md#frag-f250f5d8) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`measurableEmbedding_cayleyChart`](24-measurableEmbedding_cayleyChart.md#frag-43708ecb)
+- [`isProbabilityMeasure_haarU`](../TotalMass.lean/13-isProbabilityMeasure_haarU.md#frag-9948a363) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
+- [`Shape.openCellConst_pos`](../../../../New/Spanning/Bessel/Basic.lean/49-Shape.openCellConst_pos.md#frag-097fbb1b) · `src/New/Spanning/Bessel/Basic.lean`
+- [`volU_div_volU_le`](../../../../New/Spanning/Bessel/FillingData.lean/06-volU_div_volU_le.md#frag-f0ae367e) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`weylDimensionPoly_mul_scaledVolumeRatio_le`](../../../../New/Spanning/Bessel/FillingData.lean/08-weylDimensionPoly_mul_scaledVolumeRatio_le.md#frag-e9a76867) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`lintegral_gramSection_le`](../../../../New/Spanning/Bessel/MeanValue.lean/25-lintegral_gramSection_le.md#frag-0220933e) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/22-RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul.md#frag-153c5db7) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`scaledSiegelConst_mul_decayConst_le`](../../../../New/Spanning/MainTerm/EnergyEstimate.lean/09-scaledSiegelConst_mul_decayConst_le.md#frag-528f762a) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
+- [`log_openCellConst`](../../../../New/Spanning/Unfolding/FrameMass.lean/19-log_openCellConst.md#frag-45fa5633) · `src/New/Spanning/Unfolding/FrameMass.lean`
 - [`lintegral_openOrbit_le`](../../FlenstedJensen/FlagDensities.lean/15-lintegral_openOrbit_le.md#frag-635e19c3) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`lintegral_eq_cayleyChart_mul`](../GramPolar.lean/16-lintegral_eq_cayleyChart_mul.md#frag-49ba7d07) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`measurableEmbedding_cayleyChart`](24-measurableEmbedding_cayleyChart.md#frag-43708ecb)
 - [`instance : (volume (α`](33-instance-volume.md#frag-7b474883)
+- [`lintegral_eq_cayleyChart_mul`](../GramPolar.lean/16-lintegral_eq_cayleyChart_mul.md#frag-49ba7d07) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`lintegral_eq_cayleyChart`](25-lintegral_eq_cayleyChart.md#frag-8e9847c3)
 - [`lintegral_comp_le_haarU`](31-lintegral_comp_le_haarU.md#frag-a62c9828)
 <!-- /frag:links -->

@@ -42,10 +42,10 @@ content_hash: 9c048feecf02
 - [`singleAdele`](../../Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`isOpen_comap_conjAtSplit`](../../../Shimura/HeckeTower/Model.lean/09-isOpen_comap_conjAtSplit.md#frag-04709791) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`instance : IsSmoothRep (localFormRep V κ hw).ρ`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/03-instance-IsSmoothRep-localFormRep-V-hw.md#frag-51366268) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
-- [`exists_testFunction_eq_indicator_of_isCompact`](../../TraceFormula/CoprimeFactors.lean/39-exists_testFunction_eq_indicator_of_isCompact.md#frag-5b4baa7f) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
 - [`atSplitContinuous`](../../TraceFormula/CoprimeFactors.lean/29-atSplitContinuous.md#frag-7dea351b) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`exists_testFunction_eq_indicator_of_isCompact`](../../TraceFormula/CoprimeFactors.lean/39-exists_testFunction_eq_indicator_of_isCompact.md#frag-5b4baa7f) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`instance : IsSmoothRep (localFormRep V κ hw).ρ`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/03-instance-IsSmoothRep-localFormRep-V-hw.md#frag-51366268) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`isOpen_comap_conjAtSplit`](../../../Shimura/HeckeTower/Model.lean/09-isOpen_comap_conjAtSplit.md#frag-04709791) · `src/Lib/Shimura/HeckeTower/Model.lean`
 <!-- /frag:links -->
 
 <a id="frag-c1c98a79"></a>

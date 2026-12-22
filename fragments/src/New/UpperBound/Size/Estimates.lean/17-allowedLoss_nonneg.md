@@ -47,7 +47,7 @@ content_hash: aa56d0db7ab6
 ## 1 · `allowedLoss_nonneg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=701a6b715ce0 noted=701a6b715ce0 -->

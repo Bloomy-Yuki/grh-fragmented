@@ -23,7 +23,7 @@
 | 11 | [`IntegralFrame.stdDatum`](11-IntegralFrame.stdDatum.md) | def | 296–303 | — | — | ⬜ | *not described yet* |
 | 12 | [`New.invOnUnits_mul`](12-New.invOnUnits_mul.md) | lemma | 306–322 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LocalFactors.lean](../../Adelic/Adeles/LocalFactors.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Adeles/LocalFactors.lean`](../../Adelic/Adeles/LocalFactors.lean/README.md)
 
-**Used by files:** [Slices.lean](../MixedModel/Slices.lean/README.md)
+**Used by files:** [`src/Lib/Weil/MixedModel/Slices.lean`](../MixedModel/Slices.lean/README.md)
 <!-- /frag:index -->

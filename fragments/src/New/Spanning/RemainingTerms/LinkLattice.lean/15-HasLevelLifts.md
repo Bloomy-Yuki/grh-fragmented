@@ -47,20 +47,20 @@ content_hash: 0d0f573ede62
 - [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
-- [`HasLevelLifts.exists_orthogonal_split`](../Cut.lean/05-HasLevelLifts.exists_orthogonal_split.md#frag-06e74d76) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`HasLevelLifts.mul`](17-HasLevelLifts.mul.md#frag-078c9e80)
-- [`exists_hasLevelLifts_linkDiscSq_le`](26-exists_hasLevelLifts_linkDiscSq_le.md#frag-3f6daa24)
-- [`HasLevelLifts.submatrix`](18-HasLevelLifts.submatrix.md#frag-868bbe6c)
-- [`HasLevelLifts.hasIntegralLifts`](16-HasLevelLifts.hasIntegralLifts.md#frag-c372c5c6)
+- [`HasLevelLifts.exists_orthogonal_split`](../Cut.lean/05-HasLevelLifts.exists_orthogonal_split.md#frag-8c3df9c5) · `src/New/Spanning/RemainingTerms/Cut.lean`
 - [`HasLevelLifts.discriminant_sq_le`](../Cut.lean/12-HasLevelLifts.discriminant_sq_le.md#frag-cfdfd395) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`HasLevelLifts.hasIntegralLifts`](16-HasLevelLifts.hasIntegralLifts.md#frag-c372c5c6)
+- [`HasLevelLifts.mul`](17-HasLevelLifts.mul.md#frag-078c9e80)
+- [`HasLevelLifts.submatrix`](18-HasLevelLifts.submatrix.md#frag-868bbe6c)
 - [`hasLevelLifts_of_col_mem`](24-hasLevelLifts_of_col_mem.md#frag-d4ea99cd)
+- [`exists_hasLevelLifts_linkDiscSq_le`](26-exists_hasLevelLifts_linkDiscSq_le.md#frag-3f6daa24)
 <!-- /frag:links -->
 
 <a id="frag-d0af6b27"></a>
 ## 1 · `HasLevelLifts` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a1531ea2fde4 noted=a1531ea2fde4 -->

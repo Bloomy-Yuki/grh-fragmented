@@ -40,24 +40,24 @@ content_hash: 4a20bae2795b
 - [`invDifferentIdele`](08-invDifferentIdele.md#frag-fa6af458)
 
 **Used by:**
-- [`shiftedMean_add_of_isIntMatrix`](37-shiftedMean_add_of_isIntMatrix.md#frag-0d51e570)
-- [`isIntMatrix_siegelBracket`](25-isIntMatrix_siegelBracket.md#frag-15991010)
-- [`invDifferentIdele_mul_siegelBracket_apply`](23-invDifferentIdele_mul_siegelBracket_apply.md#frag-1a715f8e)
-- [`isUnit_det_siegelBracket`](22-isUnit_det_siegelBracket.md#frag-2d6623ea)
-- [`centreCoeff_eq_zero_of_unimodular`](39-centreCoeff_eq_zero_of_unimodular.md#frag-9adb5105)
 - [`centreCoeff_mul_radicalCentre`](15-centreCoeff_mul_radicalCentre.md#frag-b22ba37b)
-- [`isIntMatrix_inv_siegelBracket`](38-isIntMatrix_inv_siegelBracket.md#frag-bf0bcf99)
-- [`isIntMatrix_siegelBracket`](34-isIntMatrix_siegelBracket.md#frag-cbe256d0)
 - [`dualIndex`](17-dualIndex.md#frag-d4567885)
-- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md#frag-dc068af8) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`isUnit_det_siegelBracket`](22-isUnit_det_siegelBracket.md#frag-2d6623ea)
+- [`invDifferentIdele_mul_siegelBracket_apply`](23-invDifferentIdele_mul_siegelBracket_apply.md#frag-1a715f8e)
+- [`isIntMatrix_siegelBracket`](25-isIntMatrix_siegelBracket.md#frag-15991010)
 - [`dualIndex_lt_of_actsOnFrame`](29-dualIndex_lt_of_actsOnFrame.md#frag-f93e6d2a)
+- [`isIntMatrix_siegelBracket`](34-isIntMatrix_siegelBracket.md#frag-cbe256d0)
+- [`shiftedMean_add_of_isIntMatrix`](37-shiftedMean_add_of_isIntMatrix.md#frag-60cc925f)
+- [`isIntMatrix_inv_siegelBracket`](38-isIntMatrix_inv_siegelBracket.md#frag-bf0bcf99)
+- [`centreCoeff_eq_zero_of_unimodular`](39-centreCoeff_eq_zero_of_unimodular.md#frag-ae4e4db8)
+- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md#frag-dc068af8) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
 <a id="frag-8bfb2b66"></a>
 ## 1 · `siegelBracket` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e48d736f1e43 noted=e48d736f1e43 -->

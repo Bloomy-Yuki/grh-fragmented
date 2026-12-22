@@ -46,15 +46,15 @@ content_hash: 8716cd40a697
 - [`Λ`, `translatedX`, `translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
-- [`deriv_translatedX_sq`](14-deriv_translatedX_sq.md#frag-2ed31277)
 - [`exists_conjugate_point_of_notMem`](../../ConjugateCurve.lean/06-exists_conjugate_point_of_notMem.md#frag-60a08fd0) · `src/Lib/CM/ConjugateCurve.lean`
 - [`exists_galConjugate_of_g₂_g₃`](../../ConjugateCurve.lean/13-exists_galConjugate_of_g2_g3.md#frag-90dd55cd) · `src/Lib/CM/ConjugateCurve.lean`
+- [`deriv_translatedX_sq`](14-deriv_translatedX_sq.md#frag-2ed31277)
 - [`CMLattice.sum_kronecker_terms`](../../ChowlaSelberg.lean/17-CMLattice.sum_kronecker_terms.md#frag-d1e2130e) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`CMLattice.chowla_selberg`](../../ChowlaSelberg.lean/20-CMLattice.chowla_selberg.md#frag-dd2c77fa) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`monomialSection_mem`](39-monomialSection_mem.md#frag-eaab4a96)
-- [`norm_coeff_le_one_of_hasIntegralValues`](../../Integrality/IntegralSections.lean/24-norm_coeff_le_one_of_hasIntegralValues.md#frag-2007ecf9) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`eq_zero_of_even_of_eq_theta_pow_mul_eval`](../../Integrality/IntegralSections.lean/06-eq_zero_of_even_of_eq_theta_pow_mul_eval.md#frag-553fb9b8) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`translatedY_sub_translatedY_neg`](../../Integrality/IntegralSections.lean/03-translatedY_sub_translatedY_neg.md#frag-9b950632) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`eq_zero_of_even_of_eq_theta_pow_mul_eval`](../../Integrality/IntegralSections.lean/06-eq_zero_of_even_of_eq_theta_pow_mul_eval.md#frag-553fb9b8) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`norm_coeff_le_one_of_hasIntegralValues`](../../Integrality/IntegralSections.lean/24-norm_coeff_le_one_of_hasIntegralValues.md#frag-2007ecf9) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`sigma_two_mul_eq`](../../Integrality/Doubling.lean/06-sigma_two_mul_eq.md#frag-021f3c54) · `src/Lib/CM/Integrality/Doubling.lean`
 - [`weierstrass_equation`](15-weierstrass_equation.md#frag-8139a0b5)
 - [`derivative_taylorVia_translatedX`](52-derivative_taylorVia_translatedX.md#frag-8e7d4008)

@@ -48,8 +48,8 @@ content_hash: e9d935a408f4
 - [`U.norm_inv`](../../../General/LinearAlgebra/HermitianMatrices.lean/19-U.norm_inv.md#frag-325a1472) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`New.Exchange.norm_prod_conj_dsCoeff_inv_mul_sub_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/02-New.Exchange.norm_prod_conj_dsCoeff_inv_mul_sub_le.md#frag-4fa33331) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`half_le_norm_dsCoeff`](40-half_le_norm_dsCoeff.md#frag-82e1b584)
+- [`New.Exchange.norm_prod_conj_dsCoeff_inv_mul_sub_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/02-New.Exchange.norm_prod_conj_dsCoeff_inv_mul_sub_le.md#frag-4fa33331) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 <!-- /frag:links -->
 
 <a id="frag-b7b62748"></a>

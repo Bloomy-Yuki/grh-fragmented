@@ -50,7 +50,7 @@ content_hash: 78b7039c809f
 ## 1 · `gridChar_subdiag` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b06e0562dee8 noted=b06e0562dee8 -->

@@ -49,8 +49,8 @@ content_hash: 4710202a812e
 - [`_root_.New.symPowMatrix_mem`](12-_root_.New.symPowMatrix_mem.md#frag-a12d9e5d)
 
 **Used by:**
-- [`degree_le_of_coeff_substitutionOperator`](31-degree_le_of_coeff_substitutionOperator.md#frag-0f18fbf3)
 - [`substitutionOperator_conj_mem_gaussFiltration`](28-substitutionOperator_conj_mem_gaussFiltration.md#frag-fe4fb1ec)
+- [`degree_le_of_coeff_substitutionOperator`](31-degree_le_of_coeff_substitutionOperator.md#frag-0f18fbf3)
 <!-- /frag:links -->
 
 <a id="frag-33b8d2e6"></a>

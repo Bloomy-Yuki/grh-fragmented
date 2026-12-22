@@ -48,10 +48,10 @@ content_hash: 73949f4eacfb
 - [`card_stem_gridCentres`](31-gridBlocks_succ_left-and-4-more.md#frag-6eab991f)
 
 **Used by:**
-- [`two_mul_gap_le_abs_gridParam_sub`](39-two_mul_gap_le_abs_gridParam_sub.md#frag-08fd38de)
 - [`gridParam_injective`](37-gridParam_injective.md#frag-1eefeb24)
-- [`isParam_gridParam`](42-isParam_gridParam.md#frag-d8420130)
+- [`two_mul_gap_le_abs_gridParam_sub`](39-two_mul_gap_le_abs_gridParam_sub.md#frag-08fd38de)
 - [`gridSigns_eq_mul_sign`](41-gridSigns_eq_mul_sign.md#frag-f7fe1177)
+- [`isParam_gridParam`](42-isParam_gridParam.md#frag-d8420130)
 <!-- /frag:links -->
 
 <a id="frag-fe2fcd2b"></a>

@@ -41,16 +41,16 @@ content_hash: 3b719891b5dc
 **Used by:**
 - [`exists_eval_detPowToPoly_eq_mul_branchKernel`](../../Branching/IntegralMap.lean/09-exists_eval_detPowToPoly_eq_mul_branchKernel.md#frag-0f14e891) · `src/Lib/GLn/Branching/IntegralMap.lean`
 - [`newRowOrder`](../../Branching/NormBound.lean/02-newRowOrder.md#frag-2f885c33) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`rowSubst_branchVector`](../../Branching/NormBound.lean/04-rowSubst_branchVector.md#frag-d1c8f802) · `src/Lib/GLn/Branching/NormBound.lean`
 - [`newRowOrder_symm_of_val_eq_succAbove`](../../Branching/NormBound.lean/20-newRowOrder_symm_of_val_eq_succAbove.md#frag-841cb065) · `src/Lib/GLn/Branching/NormBound.lean`
 - [`prod_det_blockScalar_branchRows`](../../Branching/NormBound.lean/23-prod_det_blockScalar_branchRows.md#frag-cff81e34) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`rowSubst_branchVector`](../../Branching/NormBound.lean/04-rowSubst_branchVector.md#frag-d1c8f802) · `src/Lib/GLn/Branching/NormBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-678f06d2"></a>
 ## 1 · `rankAt_eq_succ` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cce1e658302a noted=cce1e658302a -->

@@ -35,16 +35,15 @@ content_hash: c7fe5adeed7d
 <!-- frag:links -->
 **Source:** [`src/Lib/General/Algebra/CartanMap.lean` L2–46](../../../../../../src/Lib/General/Algebra/CartanMap.lean#L2-L46) · **File overview:** [CartanMap.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-dc404588"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=74cf036b1f57 noted=74cf036b1f57 -->
@@ -55,10 +54,7 @@ import Lib.ClassField.GaloisCohomology.ContinuousCocycles
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-52a5d466"></a>

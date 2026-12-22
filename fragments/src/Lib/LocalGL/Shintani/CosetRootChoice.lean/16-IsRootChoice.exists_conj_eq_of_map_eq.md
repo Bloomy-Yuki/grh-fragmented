@@ -47,7 +47,7 @@ content_hash: 7e02b23d856c
 ## 1 · `IsRootChoice.exists_conj_eq_of_map_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b95af46345dc noted=b95af46345dc -->

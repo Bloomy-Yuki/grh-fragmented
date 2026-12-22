@@ -48,7 +48,7 @@ content_hash: 7d846351d41c
 ## 1 · `map_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e714dc9ef948 noted=e714dc9ef948 -->

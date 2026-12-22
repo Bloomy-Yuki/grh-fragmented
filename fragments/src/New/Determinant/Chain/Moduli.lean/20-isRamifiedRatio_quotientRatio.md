@@ -51,7 +51,7 @@ content_hash: e7c32d83b263
 ## 1 · `isRamifiedRatio_quotientRatio` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d590ca8a90b0 noted=d590ca8a90b0 -->

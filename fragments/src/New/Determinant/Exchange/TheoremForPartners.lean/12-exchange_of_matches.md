@@ -69,8 +69,8 @@ content_hash: 16e765218f52
 - [`adjointDatum`](04-adjointDatum.md#frag-54302688)
 
 **Used by:**
-- [`exists_quotMeasure_mul_eq_mul_integral_pairTheta`](19-exists_quotMeasure_mul_eq_mul_integral_pairTheta.md#frag-712face3)
 - [`exists_thetaLarge_eq_mul_quotMeasure`](18-exists_thetaLarge_eq_mul_quotMeasure.md#frag-a328a1c7)
+- [`exists_quotMeasure_mul_eq_mul_integral_pairTheta`](19-exists_quotMeasure_mul_eq_mul_integral_pairTheta.md#frag-712face3)
 - [`exchange_theorem`](27-exchange_theorem.md#frag-c807551a)
 <!-- /frag:links -->
 

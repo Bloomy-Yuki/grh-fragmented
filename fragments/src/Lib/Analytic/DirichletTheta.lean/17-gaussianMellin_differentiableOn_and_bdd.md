@@ -42,16 +42,16 @@ content_hash: 0aba59a45c43
 - [`mellin_differentiableOn_and_bounded`](05-mellin_differentiableOn_and_bounded.md#frag-33cd8811)
 
 **Used by:**
-- [`three_lines_bound_of_LFunction_eq_zero`](../QuadraticTwist.lean/08-three_lines_bound_of_LFunction_eq_zero.md#frag-0dd6b165) · `src/Lib/Analytic/QuadraticTwist.lean`
-- [`mellin_gaussianTheta_char`](24-mellin_gaussianTheta_char.md#frag-9aa814d6)
 - [`exists_pos_le_norm_gaussianMellin`](18-exists_pos_le_norm_gaussianMellin.md#frag-ab619e10)
+- [`mellin_gaussianTheta_char`](24-mellin_gaussianTheta_char.md#frag-9aa814d6)
+- [`three_lines_bound_of_LFunction_eq_zero`](../QuadraticTwist.lean/08-three_lines_bound_of_LFunction_eq_zero.md#frag-0dd6b165) · `src/Lib/Analytic/QuadraticTwist.lean`
 <!-- /frag:links -->
 
 <a id="frag-9a48d5bd"></a>
 ## 1 · `gaussianMellin_differentiableOn_and_bdd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6a64649d3584 noted=6a64649d3584 -->

@@ -23,7 +23,7 @@
 | 11 | [`HasBoundedOrbit.of_forall`](11-HasBoundedOrbit.of_forall.md) | lemma | 251–263 | — | — | ⬜ | *not described yet* |
 | 12 | [`SpansLattice.hasBoundedOrbit_zero`](12-SpansLattice.hasBoundedOrbit_zero.md) | lemma | 266–285 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FiniteAction.lean](../../../../Lib/Weil/DualPair/FiniteAction.lean/README.md) · [GradedLattice.lean](../../../../Lib/Weil/Periods/GradedLattice.lean/README.md) · [StandardLines.lean](../StandardLines.lean/README.md)
+**Uses files:** [`src/Lib/Weil/DualPair/FiniteAction.lean`](../../../../Lib/Weil/DualPair/FiniteAction.lean/README.md) · [`src/Lib/Weil/Periods/GradedLattice.lean`](../../../../Lib/Weil/Periods/GradedLattice.lean/README.md) · [`src/New/UpperBound/Seesaw/StandardLines.lean`](../StandardLines.lean/README.md)
 
-**Used by files:** [UnfoldingStages.lean](../UnfoldingStages.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Seesaw/UnfoldingStages.lean`](../UnfoldingStages.lean/README.md)
 <!-- /frag:index -->

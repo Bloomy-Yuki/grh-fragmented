@@ -40,28 +40,28 @@ content_hash: ff9792a613b9
 - [`SemilocalField`](17-SemilocalField.md#frag-53353504)
 
 **Used by:**
+- [`mem_Ô_iff`](../SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-fce3fe28) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
+- [`SplitTameChar.readsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`residueAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-057a3447) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`evalPlaces_mem_O`, `isUnit_iff_residueAt_ne_zero`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/14-evalPlaces_mem_O-and-2-more.md#frag-1ce80dbe) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
-- [`SplitTameChar.readsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`isIntegralUnit_iff_v_eq_one`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/15-isIntegralUnit_iff_v_eq_one.md#frag-3189e9c2) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`tameLocalChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/19-tameLocalChar.md#frag-b31147da) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`volume_integers_diff_intUnits_le`](../../../../New/Spanning/Frames/FixedLines.lean/06-volume_integers_diff_intUnits_le.md#frag-960bfa8b) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`IsFillingData.reduction_eq_one`](../../../../New/Spanning/Frames/FixedLines.lean/12-IsFillingData.reduction_eq_one.md#frag-c3a1394b) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`mem_O_iff_evalFiber_mem`](../../../../New/Spanning/Frames/FixedLines.lean/18-evalFiber_apply-and-3-more.md#frag-df8dd4f3) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`directDatum_ne_zero_iff`](../../../../New/UpperBound/Divisibility/SetupAtLevel.lean/07-directDatum_ne_zero_iff.md#frag-c2d06369) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`liftFn_eq_residueDatum`](../../../../New/UpperBound/Objects/Columns.lean/14-liftFn_eq_residueDatum.md#frag-f048c2b7) · `src/New/UpperBound/Objects/Columns.lean`
+- [`exists_sub_residueOverN_mem_iff`](../../../../New/UpperBound/Objects/Columns.lean/21-exists_sub_residueOverN_mem_iff.md#frag-eb85693f) · `src/New/UpperBound/Objects/Columns.lean`
 - [`sum_translate_eq_gluedDatum`](../../../../New/UpperBound/Objects/Columns.lean/25-sum_translate_eq_gluedDatum.md#frag-3ffc7020) · `src/New/UpperBound/Objects/Columns.lean`
 - [`reduction_surjective`](../../../../New/UpperBound/Objects/LiftLawsModuloN.lean/08-reduction_surjective.md#frag-8940ba93) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
-- [`volume_integers_diff_intUnits_le`](../../../../New/Spanning/Frames/FixedLines.lean/06-volume_integers_diff_intUnits_le.md#frag-960bfa8b) · `src/New/Spanning/Frames/FixedLines.lean`
-- [`tameLocalChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/19-tameLocalChar.md#frag-b31147da) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
-- [`directDatum_ne_zero_iff`](../../../../New/UpperBound/Divisibility/SetupAtLevel.lean/07-directDatum_ne_zero_iff.md#frag-c2d06369) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`IsFillingData.reduction_eq_one`](../../../../New/Spanning/Frames/FixedLines.lean/12-IsFillingData.reduction_eq_one.md#frag-c3a1394b) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`liftFn_indicator_apply`](../../../../New/UpperBound/Objects/LiftLawsModuloN.lean/26-liftFn_indicator_apply.md#frag-d614d23c) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
-- [`mem_O_iff_evalFiber_mem`](../../../../New/Spanning/Frames/FixedLines.lean/18-evalFiber_apply-and-3-more.md#frag-df8dd4f3) · `src/New/Spanning/Frames/FixedLines.lean`
-- [`exists_sub_residueOverN_mem_iff`](../../../../New/UpperBound/Objects/Columns.lean/21-exists_sub_residueOverN_mem_iff.md#frag-eb85693f) · `src/New/UpperBound/Objects/Columns.lean`
-- [`liftFn_eq_residueDatum`](../../../../New/UpperBound/Objects/Columns.lean/14-liftFn_eq_residueDatum.md#frag-f048c2b7) · `src/New/UpperBound/Objects/Columns.lean`
-- [`mem_Ô_iff`](../SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-fce3fe28) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 <!-- /frag:links -->
 
 <a id="frag-df9b73f1"></a>
 ## 1 · `mem_O_locProd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9587d9503c36 noted=9587d9503c36 -->

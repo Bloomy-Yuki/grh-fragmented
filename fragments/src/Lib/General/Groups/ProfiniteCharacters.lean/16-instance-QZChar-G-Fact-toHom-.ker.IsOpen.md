@@ -47,7 +47,7 @@ content_hash: ba347c3caf4e
 ## 1 · `instance (χ : QZChar G) : Fact (toHom χ).ker.IsOpen` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=62174a5cc08d noted=62174a5cc08d -->

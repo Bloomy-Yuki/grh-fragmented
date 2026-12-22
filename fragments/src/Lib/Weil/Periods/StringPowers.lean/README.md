@@ -28,7 +28,7 @@
 | 16 | [`stringMapFin_stringPower`](16-stringMapFin_stringPower.md) | lemma | 302–312 | — | — | ⬜ | *not described yet* |
 | 17 | [`stringMapFin_stringSum`](17-stringMapFin_stringSum.md) | lemma | 315–334 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PointLattice.lean](../PointLattice.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Periods/PointLattice.lean`](../PointLattice.lean/README.md)
 
-**Used by files:** [StandardLines.lean](../../../../New/UpperBound/Seesaw/StandardLines.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Seesaw/StandardLines.lean`](../../../../New/UpperBound/Seesaw/StandardLines.lean/README.md)
 <!-- /frag:index -->

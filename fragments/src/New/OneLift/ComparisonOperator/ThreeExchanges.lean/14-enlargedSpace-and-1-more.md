@@ -51,9 +51,9 @@ content_hash: 66aae52351ac
 - [`ChoiceIndex.rowChoice`](../LineCoordinates.lean/13-RowChoice.classRep-and-6-more.md#frag-1b95717d) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 
 **Used by:**
-- [`integral_carrierForm_mul_eq_card_mul_choiceFn`](25-integral_carrierForm_mul_eq_card_mul_choiceFn.md#frag-696b318a)
-- [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-8a59476a)
 - [`thirdExchangeKernel`](20-thirdExchangeKernel.md#frag-eaad09d7)
+- [`integral_carrierForm_mul_eq_card_mul_choiceFn`](25-integral_carrierForm_mul_eq_card_mul_choiceFn.md#frag-775cd889)
+- [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-8a59476a)
 <!-- /frag:links -->
 
 <a id="frag-b2dbaa55"></a>

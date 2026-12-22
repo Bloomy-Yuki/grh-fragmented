@@ -46,7 +46,7 @@ content_hash: e9455bd278dd
 ## 1 · `twistedNorm_succ` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6cb8944d582a noted=6cb8944d582a -->

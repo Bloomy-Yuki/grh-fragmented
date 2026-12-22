@@ -52,7 +52,7 @@ content_hash: b4dffc937e2c
 ## 1 · `linearFrob_eq_tensorAction_of_exists` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2ea858e02209 noted=2ea858e02209 -->

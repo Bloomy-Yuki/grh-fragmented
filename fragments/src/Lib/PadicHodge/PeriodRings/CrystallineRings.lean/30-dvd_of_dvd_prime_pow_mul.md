@@ -39,16 +39,16 @@ content_hash: 28fe2e33b4b2
 - [`Ainf`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
+- [`dvd_of_dvd_E_pow_mul`](../../Kisin/Bicommutant.lean/30-dvd_of_dvd_E_pow_mul.md#frag-cc1a7a85) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`dvd_dotProduct_of_dvd_dotProduct_pow_smul`](../../Kisin/PeriodMatrixBasis.lean/23-dvd_dotProduct_of_dvd_dotProduct_pow_smul.md#frag-275ce2c1) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`dvd_of_algebraMap_BPlus_dvd`](31-dvd_of_algebraMap_BPlus_dvd.md#frag-7a3fe29e)
-- [`dvd_of_dvd_E_pow_mul`](../../Kisin/Bicommutant.lean/30-dvd_of_dvd_E_pow_mul.md#frag-cc1a7a85) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 <!-- /frag:links -->
 
 <a id="frag-3904740b"></a>
 ## 1 · `dvd_of_dvd_prime_pow_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e704e5b221cb noted=e704e5b221cb -->

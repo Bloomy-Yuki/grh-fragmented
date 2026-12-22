@@ -39,8 +39,8 @@ content_hash: 1c6795314af6
 - [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`_root_.New.fockRowSubst_fockLetters`](41-_root_.New.fockRowSubst_fockLetters.md#frag-0deefb62)
 - [`_root_.New.realPairWeil_one_polyVector`](40-_root_.New.realPairWeil_one_polyVector.md#frag-7cb5c857)
+- [`_root_.New.fockRowSubst_fockLetters`](41-_root_.New.fockRowSubst_fockLetters.md#frag-701f0ac9)
 - [`fockRowSubst_tensorPoly`](43-fockRowSubst_tensorPoly.md#frag-81c3e88c)
 <!-- /frag:links -->
 
@@ -48,7 +48,7 @@ content_hash: 1c6795314af6
 ## 1 · `_root_.New.fockRowSubst` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f52f523b2a3b noted=f52f523b2a3b -->

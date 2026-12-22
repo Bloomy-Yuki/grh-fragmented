@@ -45,7 +45,7 @@ content_hash: 04688d26d698
 ## 1 · `instance : (centrePrime K A).IsPrime` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=96068a111e9e noted=96068a111e9e -->

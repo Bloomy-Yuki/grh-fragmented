@@ -43,10 +43,10 @@ content_hash: 4b07b6436955
 - [`Filling.frameGram_eq_frameImage`](../../../../Lib/Adelic/Witt/WittTheorem.lean/35-Filling.frameGram_eq_frameImage-and-1-more.md#frag-37cd7dbb) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`mul_sum_norm_sq_frameImage_mulVec_eq`](14-mul_sum_norm_sq_frameImage_mulVec_eq.md#frag-a5ec8cf9)
-- [`exists_frameImage_eq_iff`](../Link.lean/50-exists_frameImage_eq_iff.md#frag-ab5a0121) · `src/New/Spanning/Unfolding/Link.lean`
-- [`linkIsometry_frameImage_mulVec`](../Link.lean/48-linkIsometry_frameImage_mulVec.md#frag-c78fd392) · `src/New/Spanning/Unfolding/Link.lean`
 - [`HasCellRank.mulVec_eStar_eq_zero_and_sum_indexX₀_le`](../../RemainingTerms/FrameCount.lean/02-HasCellRank.mulVec_eStar_eq_zero_and_sum_indexX0_le.md#frag-e74944df) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`linkIsometry_frameImage_mulVec`](../Link.lean/48-linkIsometry_frameImage_mulVec.md#frag-c78fd392) · `src/New/Spanning/Unfolding/Link.lean`
+- [`exists_frameImage_eq_iff`](../Link.lean/50-exists_frameImage_eq_iff.md#frag-ab5a0121) · `src/New/Spanning/Unfolding/Link.lean`
+- [`mul_sum_norm_sq_frameImage_mulVec_eq`](14-mul_sum_norm_sq_frameImage_mulVec_eq.md#frag-a5ec8cf9)
 - [`norm_sq_middle_part_eq`](16-norm_sq_middle_part_eq.md#frag-ff6e96ab)
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: 4b07b6436955
 ## 1 · `frameImage_mulVec_eStar_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=97c076c5f7bc noted=97c076c5f7bc -->

@@ -54,15 +54,15 @@ content_hash: 55c9f1583e9a
 - [`lowerChain_principalRep`](../../Objects/RowChain.lean/23-lowerChain_principalRep.md#frag-74752810) · `src/New/UpperBound/Objects/RowChain.lean`
 
 **Used by:**
-- [`normSqAt_goodProjTranslate_le`](19-normSqAt_goodProjTranslate_le.md#frag-2e1a30c1)
 - [`goodProjTranslate_mem_integralForms`](18-goodProjTranslate_mem_integralForms.md#frag-f88085c8)
+- [`normSqAt_goodProjTranslate_le`](19-normSqAt_goodProjTranslate_le.md#frag-2e1a30c1)
 <!-- /frag:links -->
 
 <a id="frag-d3aac6cf"></a>
 ## 1 · `lowerChain_goodProjTranslate_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e235066a022f noted=e235066a022f -->

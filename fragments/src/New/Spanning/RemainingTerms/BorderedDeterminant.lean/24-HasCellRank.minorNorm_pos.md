@@ -43,21 +43,21 @@ content_hash: d0701443c3d5
 - [`minorNorm`](21-frameMiddle-and-9-more.md#frag-f7e38b01)
 
 **Used by:**
-- [`sq_tsum_amplitudeMajorant_doubleCoset_le`](../SchurOrbit.lean/28-sq_tsum_amplitudeMajorant_doubleCoset_le.md#frag-07032774) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`HasCellRank.subframeMinor_ne_zero`](34-HasCellRank.subframeMinor_ne_zero.md#frag-ff129c13)
+- [`HasCellRank.abs_norm_minor_gram_linkVectors_mul_le`](../Cut.lean/07-HasCellRank.abs_norm_minor_gram_linkVectors_mul_le.md#frag-98e5bfd7) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`nonempty_linkSplitting`](../Cut.lean/17-nonempty_linkSplitting.md#frag-ee14c3e6) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`IsNear.levelGauge_le`](../Gain.lean/32-IsNear.levelGauge_le.md#frag-a5619866) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](../LinkLattice.lean/10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-449a8003) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`exists_lifts_linkDiscSq_le`](../LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`HasCellRank.abs_norm_minor_gram_linkVectors_mul_le`](../Cut.lean/07-HasCellRank.abs_norm_minor_gram_linkVectors_mul_le.md#frag-98e5bfd7) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`IsNear.levelGauge_le`](../Gain.lean/32-IsNear.levelGauge_le.md#frag-a5619866) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`maxGauge_pos`](../LinkLattice.lean/14-maxGauge_pos.md#frag-c1d55a0f) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`nonempty_linkSplitting`](../Cut.lean/17-nonempty_linkSplitting.md#frag-ee14c3e6) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`HasCellRank.subframeMinor_ne_zero`](34-HasCellRank.subframeMinor_ne_zero.md#frag-ff129c13)
+- [`sq_tsum_amplitudeMajorant_doubleCoset_le`](../SchurOrbit.lean/28-sq_tsum_amplitudeMajorant_doubleCoset_le.md#frag-07032774) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 <!-- /frag:links -->
 
 <a id="frag-1f594285"></a>
 ## 1 · `HasCellRank.minorNorm_pos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=79184c3591d5 noted=79184c3591d5 -->

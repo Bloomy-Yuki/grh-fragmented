@@ -40,15 +40,15 @@ content_hash: 922c8e0b32de
 - [`isAnalyticFamily_of_continuousAt_of_differentiableAt`](10-isAnalyticFamily_of_continuousAt_of_differentiableAt.md#frag-aa146819)
 
 **Used by:**
-- [`differentiable_pairingMean`](../../../Shimura/ComplexTheta/DimensionFormula.lean/12-differentiable_pairingMean.md#frag-b464faa2) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`analyticAt_offOrbitIntegral`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/16-analyticAt_offOrbitIntegral.md#frag-c9797807) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`differentiable_pairingMean`](../../../Shimura/ComplexTheta/DimensionFormula.lean/12-differentiable_pairingMean.md#frag-b464faa2) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-b507a32a"></a>
 ## 1 · `isAnalyticFamily_of_differentiable` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fc4f000fb3dd noted=fc4f000fb3dd -->

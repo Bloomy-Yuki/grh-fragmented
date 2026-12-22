@@ -40,20 +40,20 @@ content_hash: 0ef63876558a
 - [`unitaryLevel_open_compact`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/10-unitaryLevel_open_compact.md#frag-36a33136) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 
 **Used by:**
-- [`card_cosets_mul_groupMeasure`](26-card_cosets_mul_groupMeasure.md#frag-16252c56)
-- [`IsFillingData.massIntegral_mul_le_of_relIndex_eq`](../FixedLines.lean/15-IsFillingData.massIntegral_mul_le_of_relIndex_eq.md#frag-3abf628c) · `src/New/Spanning/Frames/FixedLines.lean`
-- [`setLIntegral_congruenceSubgroup_integral_sq`](22-setLIntegral_congruenceSubgroup_integral_sq.md#frag-5d8c8918)
-- [`enorm_sq_besselVector_mul_unipotentMass`](28-enorm_sq_besselVector_mul_unipotentMass.md#frag-ae5905a4)
-- [`enorm_integral_extendedBesselChar_eq_enorm_mul`](33-enorm_integral_extendedBesselChar_eq_enorm_mul.md#frag-d6be706f)
-- [`lintegral_enorm_sq_besselVector`](30-lintegral_enorm_sq_besselVector.md#frag-d83e039e)
 - [`massRatio_ne_zero_and_ne_top`](21-massRatio_ne_zero_and_ne_top.md#frag-e66d2b5e)
+- [`setLIntegral_congruenceSubgroup_integral_sq`](22-setLIntegral_congruenceSubgroup_integral_sq.md#frag-5d8c8918)
+- [`card_cosets_mul_groupMeasure`](26-card_cosets_mul_groupMeasure.md#frag-16252c56)
+- [`enorm_sq_besselVector_mul_unipotentMass`](28-enorm_sq_besselVector_mul_unipotentMass.md#frag-ae5905a4)
+- [`lintegral_enorm_sq_besselVector`](30-lintegral_enorm_sq_besselVector.md#frag-d83e039e)
+- [`enorm_integral_extendedBesselChar_eq_enorm_mul`](33-enorm_integral_extendedBesselChar_eq_enorm_mul.md#frag-d6be706f)
+- [`IsFillingData.massIntegral_mul_le_of_relIndex_eq`](../FixedLines.lean/15-IsFillingData.massIntegral_mul_le_of_relIndex_eq.md#frag-3abf628c) · `src/New/Spanning/Frames/FixedLines.lean`
 <!-- /frag:links -->
 
 <a id="frag-1ed81f49"></a>
 ## 1 · `PlaceData.IntermediateGroup.isOpen` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=867a875ded37 noted=867a875ded37 -->

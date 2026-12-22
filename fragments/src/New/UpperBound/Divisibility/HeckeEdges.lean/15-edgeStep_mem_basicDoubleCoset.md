@@ -54,7 +54,7 @@ content_hash: 7777577f20d7
 ## 1 · `edgeStep_mem_basicDoubleCoset` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6dd527a90916 noted=6dd527a90916 -->

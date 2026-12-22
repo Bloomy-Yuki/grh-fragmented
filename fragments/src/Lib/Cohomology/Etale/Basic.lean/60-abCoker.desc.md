@@ -39,23 +39,23 @@ content_hash: a09e1d3672f0
 - [`abCoker`](57-abCoker-and-5-more.md#frag-4927a93c)
 
 **Used by:**
+- [`boundaryFromCoker`](../BijectiveComparisons.lean/04-boundaryFromCoker.md#frag-4c97104f) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`fromRel`](../BijectiveComparisons.lean/10-fromRel-and-1-more.md#frag-9892954f) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`map_cocycleClass`](../BijectiveComparisons.lean/15-map_cocycleClass.md#frag-b37964c9) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`cohomology_eq_zero_of_locallyZero`](../RelativeChains.lean/10-cohomology_eq_zero_of_locallyZero.md#frag-76d59e3b) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
+- [`exists_transfer_map`](../RelativeChains.lean/14-exists_transfer_map.md#frag-6eeaa11a) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`map`](../RelativeChains.lean/15-map.md#frag-239ea9df) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`relFreeAb.prod`](../RelativeChains.lean/25-relFreeAb.prod.md#frag-4bad2638) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
-- [`boundaryFromCoker`](../BijectiveComparisons.lean/04-boundaryFromCoker.md#frag-4c97104f) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`exists_transfer_map`](../RelativeChains.lean/14-exists_transfer_map.md#frag-6eeaa11a) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
-- [`cohomology_eq_zero_of_locallyZero`](../RelativeChains.lean/10-cohomology_eq_zero_of_locallyZero.md#frag-76d59e3b) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
-- [`fromRel`](../BijectiveComparisons.lean/10-fromRel-and-1-more.md#frag-9892954f) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`atSectionMod`](../../../PadicComparison/Duality/LineIntegration.lean/02-projLinePow.component-and-3-more.md#frag-a16b7205) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
-- [`map_cocycleClass`](../BijectiveComparisons.lean/15-map_cocycleClass.md#frag-b37964c9) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`IdealFamily.constToZeros`](../../TorsionTheories.lean/41-IdealFamily.constToZeros.md#frag-c6a3dfbe) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`detCocycle`](../../Hodge/GrothendieckSymbol.lean/11-detCocycle.md#frag-c8a37e1a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`IdealFamily.constToZeros`](../../TorsionTheories.lean/41-IdealFamily.constToZeros.md#frag-c6a3dfbe) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`atSectionMod`](../../../PadicComparison/Duality/LineIntegration.lean/02-projLinePow.component-and-3-more.md#frag-a16b7205) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-bc75c168"></a>
 ## 1 · `abCoker.desc` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=33b67f6fa40f noted=33b67f6fa40f -->

@@ -53,7 +53,7 @@ content_hash: a8d3286b7bad
 ## 1 · `New.Rows.exists_isPeak_of_mem_rapidOfLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=82d989a48bd6 noted=82d989a48bd6 -->

@@ -37,15 +37,16 @@ content_hash: 9a67abaca50b
 
 **Depends on:**
 - [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Adelic/Adeles/AdditiveCharacter.lean`](../../Adeles/AdditiveCharacter.lean/README.md)
+- [`src/Lib/Adelic/Hecke/Basic.lean`](../../Hecke/Basic.lean/README.md)
+- [`src/Lib/General/Topology.lean`](../../../General/Topology.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-c33ef626"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8162ebec479f noted=8162ebec479f -->
@@ -58,10 +59,7 @@ import Lib.General.Topology
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-f9f0288b"></a>

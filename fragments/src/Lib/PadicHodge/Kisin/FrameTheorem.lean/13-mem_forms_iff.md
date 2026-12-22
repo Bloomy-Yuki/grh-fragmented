@@ -46,10 +46,10 @@ content_hash: 667f0ce6f3bd
 - [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 
 **Used by:**
-- [`exists_mem_bicommutant_of_mem_kisinModule`](29-exists_mem_bicommutant_of_mem_kisinModule.md#frag-3e72cb26)
+- [`coord_mem_hodgeFil_zero_and_mem_valueField`](14-coord_mem_hodgeFil_zero_and_mem_valueField.md#frag-f67aa8b7)
 - [`phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms`](19-phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms.md#frag-564de797)
 - [`pow_smul_mem_span_of_mem_valueFieldPoints`](28-pow_smul_mem_span_of_mem_valueFieldPoints.md#frag-b6e79942)
-- [`coord_mem_hodgeFil_zero_and_mem_valueField`](14-coord_mem_hodgeFil_zero_and_mem_valueField.md#frag-f67aa8b7)
+- [`exists_mem_bicommutant_of_mem_kisinModule`](29-exists_mem_bicommutant_of_mem_kisinModule.md#frag-3e72cb26)
 <!-- /frag:links -->
 
 <a id="frag-4bcf2425"></a>

@@ -50,7 +50,7 @@ content_hash: 340302f4d20e
 ## 1 · `sub_dvd_pow_sub_smul_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7de589c68204 noted=7de589c68204 -->

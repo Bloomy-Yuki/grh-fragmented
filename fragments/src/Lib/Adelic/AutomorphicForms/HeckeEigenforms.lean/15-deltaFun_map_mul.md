@@ -48,7 +48,7 @@ content_hash: e069ed211297
 ## 1 · `deltaFun_map_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=716417f175e4 noted=716417f175e4 -->

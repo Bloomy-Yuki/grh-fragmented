@@ -40,32 +40,32 @@ content_hash: 38744815d7ac
 - [`stackedDet`](../ExchangeData.lean/03-stackedDet-and-1-more.md#frag-41dccf25) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 
 **Used by:**
+- [`realPairWeil_stackedDetProd`](../../../Determinant/Exchange/ExplicitMatching.lean/10-realPairWeil_stackedDetProd.md#frag-e2eb15a4) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`twoSidedSubst_stackedDetProd`](04-twoSidedSubst_stackedDetProd.md#frag-756b4e27)
 - [`twoSidedSubst_firstColsCoord`](06-twoSidedSubst_firstColsCoord.md#frag-4168e479)
 - [`modKernelBilin_stackedDetProdCoords_equivariant`](../FirstFactors.lean/06-modKernelBilin_stackedDetProdCoords_equivariant.md#frag-670d964c) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
-- [`twoSidedSubst_stackedDetProd`](04-twoSidedSubst_stackedDetProd.md#frag-756b4e27)
 - [`detKernel_stdEmbFin_mul`](../../HeckeValues/PeriodAtOne.lean/06-detKernel_stdEmbFin_mul.md#frag-77bf7c4e) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 - [`modKernelStdSpace_embFin_mul`](../../../UpperBound/Kernels/DefiniteKernelSize.lean/02-modKernelStdSpace_embFin_mul.md#frag-d8dcc60f) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
-- [`realPairWeil_stackedDetProd`](../../../Determinant/Exchange/ExplicitMatching.lean/10-realPairWeil_stackedDetProd.md#frag-e2eb15a4) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`New.Data.renameRowsCols_stackedDetProd_eq_sum`](../FirstFactors.lean/02-New.Data.renameRowsCols_stackedDetProd_eq_sum.md#frag-0427dd2a) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
-- [`inFirstCols_stackedDetProd_mem_range`](../LineCoordinates.lean/30-inFirstCols_stackedDetProd_mem_range.md#frag-165c0254) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`comp_eval_stackedDetProdCoords_eq_of_toPoly_eq`](../LineCoordinates.lean/24-comp_eval_stackedDetProdCoords_eq_of_toPoly_eq.md#frag-21329cb2) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`weylNormSq_stackedDetProdCoords_le`](../LineCoordinates.lean/27-weylNormSq_stackedDetProdCoords_le.md#frag-2c193a63) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`hasWeightNormSqLeIf_stackedDetProd`](../LineCoordinates.lean/23-hasWeightNormSqLeIf_stackedDetProd.md#frag-582fe4ae) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`toPoly_comp_eval_stackedDetProdCoords`](../LineCoordinates.lean/25-toPoly_comp_eval_stackedDetProdCoords.md#frag-5f979fca) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`toPoly_stackedDetProdCoords`](../LineCoordinates.lean/28-toPoly_stackedDetProdCoords.md#frag-742f9f72) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`exists_isHomogeneousOverEntries_smul_stackedDetProdCoords`](../LineCoordinates.lean/32-exists_isHomogeneousOverEntries_smul_stackedDetProdCoords.md#frag-8c78fb21) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`firstColsCoord`](05-firstColsCoord.md#frag-b14c85d5)
+- [`New.Data.renameRowsCols_stackedDetProd_eq_sum`](../FirstFactors.lean/02-New.Data.renameRowsCols_stackedDetProd_eq_sum.md#frag-0427dd2a) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`hasWeightNormSqLeIf_stackedDet`](../LineCoordinates.lean/22-hasWeightNormSqLeIf_stackedDet.md#frag-c7016f27) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`exists_mul_apply_eq_apply_matchedPoly`](../../../Determinant/Exchange/ExplicitMatching.lean/18-exists_mul_apply_eq_apply_matchedPoly.md#frag-0b05af58) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`exists_mul_stdClassSum_eq_integral_modKernel`](../../../Determinant/Exchange/ExplicitMatching.lean/24-exists_mul_stdClassSum_eq_integral_modKernel.md#frag-107902ee) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`integral_modKernel_stackedDetProd`](../../../Determinant/Exchange/ExplicitMatching.lean/21-integral_modKernel_stackedDetProd.md#frag-5c32ed51) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`exists_stdClassSum_eq_of_exchange`](../../../Determinant/Exchange/ExplicitMatching.lean/22-exists_stdClassSum_eq_of_exchange.md#frag-64fc6e66) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`exists_mul_stdClassSum_eq_carrierForm`](../ThreeExchanges.lean/08-exists_mul_stdClassSum_eq_carrierForm.md#frag-71767cbb) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`hasWeightNormSqLeIf_stackedDetProd`](../LineCoordinates.lean/23-hasWeightNormSqLeIf_stackedDetProd.md#frag-bc3835a0) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
+- [`comp_eval_stackedDetProdCoords_eq_of_toPoly_eq`](../LineCoordinates.lean/24-comp_eval_stackedDetProdCoords_eq_of_toPoly_eq.md#frag-21329cb2) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
+- [`toPoly_comp_eval_stackedDetProdCoords`](../LineCoordinates.lean/25-toPoly_comp_eval_stackedDetProdCoords.md#frag-5f979fca) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
+- [`weylNormSq_stackedDetProdCoords_le`](../LineCoordinates.lean/27-weylNormSq_stackedDetProdCoords_le.md#frag-2c193a63) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
+- [`toPoly_stackedDetProdCoords`](../LineCoordinates.lean/28-toPoly_stackedDetProdCoords.md#frag-742f9f72) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
+- [`inFirstCols_stackedDetProd_mem_range`](../LineCoordinates.lean/30-inFirstCols_stackedDetProd_mem_range.md#frag-a9760441) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
+- [`exists_isHomogeneousOverEntries_smul_stackedDetProdCoords`](../LineCoordinates.lean/32-exists_isHomogeneousOverEntries_smul_stackedDetProdCoords.md#frag-8c78fb21) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
+- [`exists_mul_eq_circle_mean`](../../../Determinant/Exchange/ExplicitMatching.lean/15-exists_mul_eq_circle_mean.md#frag-de2fc676) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`exists_stackedDetProd_eq_sum_unitary`](../../../Determinant/Exchange/ExplicitMatching.lean/17-exists_stackedDetProd_eq_sum_unitary.md#frag-78943e38) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`exists_mul_apply_eq_apply_matchedPoly`](../../../Determinant/Exchange/ExplicitMatching.lean/18-exists_mul_apply_eq_apply_matchedPoly.md#frag-5036c127) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`integral_modKernel_stackedDetProd`](../../../Determinant/Exchange/ExplicitMatching.lean/21-integral_modKernel_stackedDetProd.md#frag-5c32ed51) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`exists_stdClassSum_eq_of_exchange`](../../../Determinant/Exchange/ExplicitMatching.lean/22-exists_stdClassSum_eq_of_exchange.md#frag-fed9e059) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`exists_stdClassSum_eq_mul_integral_modKernel`](../../../Determinant/Exchange/ExplicitMatching.lean/23-exists_stdClassSum_eq_mul_integral_modKernel.md#frag-7c0599da) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`exists_mul_stdClassSum_eq_integral_modKernel`](../../../Determinant/Exchange/ExplicitMatching.lean/24-exists_mul_stdClassSum_eq_integral_modKernel.md#frag-69db6b27) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`stackedDetProdCoords`](../LineCoordinates.lean/15-stackedDetProdCoords-and-1-more.md#frag-ada1905a) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`exists_mul_stdClassSum_modKernelStdSpace_eq_one`](../ThreeExchanges.lean/06-exists_mul_stdClassSum_modKernelStdSpace_eq_one.md#frag-ae71abce) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`exists_mul_eq_circle_mean`](../../../Determinant/Exchange/ExplicitMatching.lean/15-exists_mul_eq_circle_mean.md#frag-c865c617) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`exists_mul_stdClassSum_eq_carrierForm`](../ThreeExchanges.lean/08-exists_mul_stdClassSum_eq_carrierForm.md#frag-71767cbb) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`thirdExchangeKernel`](../ThreeExchanges.lean/20-thirdExchangeKernel.md#frag-eaad09d7) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 

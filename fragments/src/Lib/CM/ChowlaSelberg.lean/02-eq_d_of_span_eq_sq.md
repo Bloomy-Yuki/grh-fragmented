@@ -42,8 +42,8 @@ content_hash: b903754da210
 - [`sqrtNegDInt_sq`](../../General/NumberTheory/ImaginaryQuadraticField.lean/19-sqrtNegDInt_sq.md#frag-c3e8acec) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
-- [`eulerFactor_mul_eq_prod_inv`](04-eulerFactor_mul_eq_prod_inv.md#frag-358afe27)
 - [`classGroup_sq_bijective`](03-classGroup_sq_bijective.md#frag-e7ef614c)
+- [`eulerFactor_mul_eq_prod_inv`](04-eulerFactor_mul_eq_prod_inv.md#frag-358afe27)
 <!-- /frag:links -->
 
 <a id="frag-a16528ea"></a>

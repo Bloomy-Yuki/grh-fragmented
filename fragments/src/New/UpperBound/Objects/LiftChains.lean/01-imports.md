@@ -40,15 +40,18 @@ content_hash: ee12f6fd9caa
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Kernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`IsLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa) · `src/Lib/Adelic/Unitary/Defs.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/README.md)
+- [`src/Lib/Shimura/HeckeTower/HeckeData.lean`](../../../../Lib/Shimura/HeckeTower/HeckeData.lean/README.md)
+- [`src/New/Reduction/Data/Sizes.lean`](../../../Reduction/Data/Sizes.lean/README.md)
+- [`src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`](../LabelsAndIndexTypes.lean/README.md)
+- [`src/New/UpperBound/Objects/LiftLawsModuloN.lean`](../LiftLawsModuloN.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-7917d1c8"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a499acbcce0 noted=3a499acbcce0 -->
@@ -64,10 +67,7 @@ import New.UpperBound.Objects.LiftLawsModuloN
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-b09e3c7e"></a>

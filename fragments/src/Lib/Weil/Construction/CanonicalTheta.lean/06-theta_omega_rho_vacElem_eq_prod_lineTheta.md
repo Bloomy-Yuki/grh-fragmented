@@ -48,15 +48,15 @@ content_hash: c3cfc2ec3575
 - [`exists_isThetaFunctional_signedSpace`](../AdelicRepresentation.lean/40-exists_isThetaFunctional_signedSpace.md#frag-fd8c7fd9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
-- [`theta_boxProd`](10-theta_boxProd.md#frag-182baa9e)
 - [`vacElem_apply_eq_prod_lineTheta`](09-vacElem_apply_eq_prod_lineTheta.md#frag-463f6ead)
+- [`theta_boxProd`](10-theta_boxProd.md#frag-182baa9e)
 <!-- /frag:links -->
 
 <a id="frag-2c287c14"></a>
 ## 1 · `theta_omega_rho_vacElem_eq_prod_lineTheta` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b48380605627 noted=b48380605627 -->

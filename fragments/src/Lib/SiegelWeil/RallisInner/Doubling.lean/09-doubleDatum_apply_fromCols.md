@@ -58,7 +58,7 @@ content_hash: 7d5d87a30320
 ## 1 · `doubleDatum_apply_fromCols` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7ac2210fae5a noted=7ac2210fae5a -->

@@ -43,17 +43,17 @@ content_hash: 1956db2ab703
 - [`coe_star_ringOfIntegers`](../../../../Lib/Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-6db8cb94) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`localFrequency_adelicFrequency_add`, `continuous_adelicFrequency`, `adelicFrequency_add`](04-continuous_adelicFrequency-and-3-more.md#frag-1ec689a7)
-- [`ψf_quadric_eq_mul`](07-f_quadric_eq_mul.md#frag-5124fedd)
-- [`ψf_adelicFrequency_mul`](06-f_adelicFrequency_mul.md#frag-d27a4647)
+- [`continuous_adelicFrequency`, `adelicFrequency_add`, `localFrequency_adelicFrequency_add`](04-continuous_adelicFrequency-and-3-more.md#frag-856ee15a)
 - [`sub_adelicFrequency_mul_adeleOfLocal`](05-sub_adelicFrequency_mul_adeleOfLocal.md#frag-fe9aac53)
+- [`ψf_adelicFrequency_mul`](06-f_adelicFrequency_mul.md#frag-db9d65df)
+- [`ψf_quadric_eq_mul`](07-f_quadric_eq_mul.md#frag-faf722f6)
 <!-- /frag:links -->
 
 <a id="frag-172480d5"></a>
 ## 1 · `adelicFrequency` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c1ca6611a222 noted=c1ca6611a222 -->

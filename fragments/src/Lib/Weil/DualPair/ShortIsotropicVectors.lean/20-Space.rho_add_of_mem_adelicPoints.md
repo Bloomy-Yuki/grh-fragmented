@@ -46,9 +46,9 @@ content_hash: 73ebdd8ef1ea
 - [`adelicHeisenberg`](../../Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
 
 **Used by:**
-- [`Space.exists_norm_le_of_differences`](27-Space.exists_norm_le_of_differences.md#frag-26b9468a)
-- [`Space.subspaceMean_rho`](23-Space.subspaceMean_rho.md#frag-6f958424)
 - [`Space.isContPeriodic_ratPoints`](21-Space.isContPeriodic_ratPoints.md#frag-eb2b8219)
+- [`Space.subspaceMean_rho`](23-Space.subspaceMean_rho.md#frag-6f958424)
+- [`Space.exists_norm_le_of_differences`](27-Space.exists_norm_le_of_differences.md#frag-26b9468a)
 <!-- /frag:links -->
 
 <a id="frag-0c4f6491"></a>

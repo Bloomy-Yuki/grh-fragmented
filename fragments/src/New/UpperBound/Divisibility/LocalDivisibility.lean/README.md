@@ -26,7 +26,7 @@
 | 14 | [`exists_colengthDvd_gaugeLe_compositeLift`](14-exists_colengthDvd_gaugeLe_compositeLift.md) | theorem | 427–506 | — | — | ⬜ | *not described yet* |
 | 15 | [`exists_err_gaugeLe_compositeLift`](15-exists_err_gaugeLe_compositeLift.md) | theorem | 509–556 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ColengthAtLevel.lean](../ColengthAtLevel.lean/README.md) · [MarkOperator.lean](../MarkOperator.lean/README.md) · [ValuationAtLevel.lean](../ValuationAtLevel.lean/README.md) · [ValuationAtNonSplitPrimes.lean](../ValuationAtNonSplitPrimes.lean/README.md) · [Estimates.lean](../../Size/Estimates.lean/README.md)
+**Uses files:** [`src/New/UpperBound/Divisibility/`](../README.md) · [`src/New/UpperBound/Size/Estimates.lean`](../../Size/Estimates.lean/README.md)
 
-**Used by files:** [ShortAndEnough.lean](../../../Reduction/ShortAndEnough.lean/README.md)
+**Used by files:** [`src/New/Reduction/ShortAndEnough.lean`](../../../Reduction/ShortAndEnough.lean/README.md)
 <!-- /frag:index -->

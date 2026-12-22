@@ -24,7 +24,7 @@
 | 12 | [`artinMap_locIdele`](12-artinMap_locIdele.md) | lemma | 276–282 | — | — | ⬜ | *not described yet* |
 | 13 | [`artinMap_map_adeleNorm`](13-artinMap_map_adeleNorm.md) | lemma | 285–328 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ArtinMap.lean](../../Local/ArtinMap.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Local/ArtinMap.lean`](../../Local/ArtinMap.lean/README.md)
 
-**Used by files:** [AlbertBrauerHasseNoether.lean](../AlbertBrauerHasseNoether.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`](../AlbertBrauerHasseNoether.lean/README.md)
 <!-- /frag:index -->

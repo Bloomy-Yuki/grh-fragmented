@@ -45,15 +45,15 @@ content_hash: 56fd80ccb643
 - [`ratCoordMatrixFin_snd`](../Grading.lean/41-ratCoordMatrix_eq-and-1-more.md#frag-3e1a3dd7) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
-- [`exists_eq_unipotent_mul_inclX`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-b0640bf7) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`leviPart_snd_eq_one`](07-leviPart_snd_eq_one.md#frag-b25ffebb)
+- [`exists_eq_unipotent_mul_inclX`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-b0640bf7) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-c07c31c6"></a>
 ## 1 · `mk_one_snd_mem_unipotent` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=efcf829fb465 noted=efcf829fb465 -->

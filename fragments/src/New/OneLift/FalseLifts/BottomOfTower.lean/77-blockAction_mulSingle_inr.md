@@ -50,7 +50,7 @@ content_hash: edc6ef59e6d3
 ## 1 · `blockAction_mulSingle_inr` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f8c329b6a14d noted=f8c329b6a14d -->

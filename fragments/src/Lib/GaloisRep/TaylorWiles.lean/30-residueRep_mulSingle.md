@@ -59,9 +59,9 @@ content_hash: d00f9c1203ca
 - [`repOff_eq_of_mem_trivialOn`](09-repOff_eq_of_mem_trivialOn.md#frag-3308b9ad)
 
 **Used by:**
-- [`mem_parahoricEigenspace_det`](../../../New/Congruences/FirstOrder/TiedTraces.lean/12-mem_parahoricEigenspace_det.md#frag-0f790e4e) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`localFormRep_apply_eq_lineRep`](../../../New/Congruences/FirstOrder/TiedTraces.lean/09-localFormRep_apply_eq_lineRep.md#frag-2d4650b1) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`residueRep_mem_localOperators`](31-residueRep_mem_localOperators.md#frag-657dd073)
+- [`localFormRep_apply_eq_lineRep`](../../../New/Congruences/FirstOrder/TiedTraces.lean/09-localFormRep_apply_eq_lineRep.md#frag-2d4650b1) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`mem_parahoricEigenspace_det`](../../../New/Congruences/FirstOrder/TiedTraces.lean/12-mem_parahoricEigenspace_det.md#frag-0f790e4e) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 
 <a id="frag-5218783a"></a>

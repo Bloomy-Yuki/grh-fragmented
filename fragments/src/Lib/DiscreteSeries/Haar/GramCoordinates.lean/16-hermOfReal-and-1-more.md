@@ -40,46 +40,46 @@ content_hash: e07822e942d0
 - [`skewCoords`](../../../General/LinearAlgebra/HermitianMatrices.lean/17-skewCoords.md#frag-37f8fd77) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
-- [`exists_measurePreserving_hermBlocks`](27-exists_measurePreserving_hermBlocks.md#frag-04888bee)
-- [`apply_gramCoords_joinCol`](../TotalMass.lean/11-apply_gramCoords_joinCol.md#frag-056851de) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
-- [`lintegral_eq_unipotent_coords`](../../Bessel/FrameFibre.lean/08-lintegral_eq_unipotent_coords.md#frag-1d1e5c64) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
+- [`lintegral_eq_unipotent_coords`](../../Bessel/FrameFibre.lean/08-lintegral_eq_unipotent_coords.md#frag-d97caa2a) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
 - [`leFibreMeasure_dualCols`](../../Bessel/FrameFibre.lean/09-leFibreMeasure_dualCols.md#frag-2adc2aee) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
-- [`lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram`](../../../../New/Spanning/Bessel/MeanValue.lean/13-lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram.md#frag-3bbcf851) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`conjTranspose_hermOfReal`, `skewCoords_I_smul_hermOfReal`, `hermOfReal_gramCoords`](17-conjTranspose_hermOfReal-and-4-more.md#frag-930d8a98)
 - [`lintegral_eq_det_mul_comp_congruence`](18-lintegral_eq_det_mul_comp_congruence.md#frag-3ca0cf0b)
-- [`skewAddHerm_apply`](22-skewAddHerm_apply-and-1-more.md#frag-4537f711)
-- [`exists_measurePreserving_hermCorner`](28-exists_measurePreserving_hermCorner.md#frag-4e446106)
-- [`skewCoords_I_smul_hermOfReal`, `conjTranspose_hermOfReal`, `hermOfReal_gramCoords`](17-conjTranspose_hermOfReal-and-4-more.md#frag-54feabf0)
-- [`norm_sq_skewAddHerm_of_scale`](24-norm_sq_skewAddHerm_of_scale.md#frag-610a84b3)
-- [`re_hermOfReal_apply_self`, `submatrix_hermOfReal`](../../../../New/Spanning/Bessel/MeanValue.lean/04-re_hermOfReal_apply_self-and-1-more.md#frag-6535b0d4) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`exists_isGramSection`](../GramPolar.lean/06-exists_isGramSection.md#frag-6e5a74b2) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`lintegral_eq_dualFrameOfGram_mul`](../../../../New/Spanning/Bessel/MeanValue.lean/14-lintegral_eq_dualFrameOfGram_mul.md#frag-86390000) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`lintegral_eq_skewOfReal_add_hermOfReal`](26-lintegral_eq_skewOfReal_add_hermOfReal.md#frag-9f94fcb9)
-- [`gramCoords_dualFrameOfGram_mul`](../../../../New/Spanning/Bessel/MeanValue.lean/20-gramCoords_dualFrameOfGram_mul.md#frag-cf16b32f) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`LeGramFibre.append`](../GramFibre.lean/12-LeGramFibre.append.md#frag-d46d6488) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
-- [`leGramFibre_gramSectionMeasure`](../../../../New/Spanning/Bessel/MeanValue.lean/24-leGramFibre_gramSectionMeasure.md#frag-da1ecb17) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`skewAddHerm`](21-skewAddHerm.md#frag-f8004fda)
+- [`skewAddHerm_apply`](22-skewAddHerm_apply-and-1-more.md#frag-4537f711)
+- [`norm_sq_skewAddHerm_of_scale`](24-norm_sq_skewAddHerm_of_scale.md#frag-610a84b3)
+- [`lintegral_eq_skewOfReal_add_hermOfReal`](26-lintegral_eq_skewOfReal_add_hermOfReal.md#frag-9f94fcb9)
+- [`exists_measurePreserving_hermBlocks`](27-exists_measurePreserving_hermBlocks.md#frag-bbf77cb5)
+- [`exists_measurePreserving_hermCorner`](28-exists_measurePreserving_hermCorner.md#frag-4e446106)
 - [`gramCoords_eq_iff`](../GramFibre.lean/08-gramCoords_eq_iff-and-1-more.md#frag-fdedf8d4) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
-- [`LeGramFibre`](../GramFibre.lean/02-LeGramFibre.md#frag-002ebfb6) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
-- [`leGramFibre_haar`](../GramFibre.lean/05-leGramFibre_haar.md#frag-0ad44b78) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
-- [`HasGramDensity.succ`](../TotalMass.lean/10-HasGramDensity.succ.md#frag-176bf100) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
-- [`HasGramDensity.lintegral_conjTranspose_mulVec`](../TotalMass.lean/09-HasGramDensity.lintegral_conjTranspose_mulVec.md#frag-1a8cac33) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
-- [`HasGramDensity`](../TotalMass.lean/08-HasGramDensity.md#frag-3083da36) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
-- [`hasFDerivAt_gramCoords`](19-hasFDerivAt_gramCoords.md#frag-35b0c67f)
-- [`preimage_gramCoords_ae_eq_image`](../GramPolar.lean/15-preimage_gramCoords_ae_eq_image.md#frag-454dcdaa) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`gramCoords_U_mul`](../GramPolar.lean/03-IsHermitianInvolution.norm_det-and-2-more.md#frag-5f018b28) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`exists_hasGramDensity`](../TotalMass.lean/12-exists_hasGramDensity.md#frag-5fb29b7c) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
-- [`exists_mul_eq`](../GramPolar.lean/12-exists_mul_eq.md#frag-5fb99dc6) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`ae_isUnit_add`](../GramPolar.lean/13-ae_isUnit_add.md#frag-70a9fb99) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`LeGramFibre.append`](../GramFibre.lean/12-LeGramFibre.append.md#frag-d46d6488) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`exists_isGramSection`](../GramPolar.lean/06-exists_isGramSection.md#frag-6e5a74b2) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`apply_gramCoords_joinCol`](../TotalMass.lean/11-apply_gramCoords_joinCol.md#frag-056851de) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
+- [`re_hermOfReal_apply_self`, `submatrix_hermOfReal`](../../../../New/Spanning/Bessel/MeanValue.lean/04-re_hermOfReal_apply_self-and-1-more.md#frag-6535b0d4) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram`](../../../../New/Spanning/Bessel/MeanValue.lean/13-lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram.md#frag-3bbcf851) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`lintegral_eq_dualFrameOfGram_mul`](../../../../New/Spanning/Bessel/MeanValue.lean/14-lintegral_eq_dualFrameOfGram_mul.md#frag-86390000) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`gramCoords_dualFrameOfGram_mul`](../../../../New/Spanning/Bessel/MeanValue.lean/20-gramCoords_dualFrameOfGram_mul.md#frag-cf16b32f) · `src/New/Spanning/Bessel/MeanValue.lean`
+- [`leGramFibre_gramSectionMeasure`](../../../../New/Spanning/Bessel/MeanValue.lean/24-leGramFibre_gramSectionMeasure.md#frag-da1ecb17) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`leFibreMeasure_definiteCols`](../../Bessel/FrameFibre.lean/03-leFibreMeasure_definiteCols.md#frag-78a68457) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
-- [`IsGramSection`](../GramPolar.lean/05-IsGramSection.md#frag-7fab2cdd) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`IsGramSection.continuousOn_mul_inv`](../GramFibre.lean/03-IsGramSection.continuousOn_mul_inv.md#frag-94453a18) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
-- [`isProbabilityMeasure_haarU`](../TotalMass.lean/13-isProbabilityMeasure_haarU.md#frag-9948a363) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
-- [`leGramFibre_dirac`](../GramFibre.lean/14-leGramFibre_dirac.md#frag-a5145649) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
-- [`injOn_cayleyChart_mul`](../GramPolar.lean/14-injOn_cayleyChart_mul.md#frag-abd542a1) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`_root_.New.LeGramFibre.mconv_embedH_le`](../../Bessel/FrameFibre.lean/04-_root_.New.LeGramFibre.mconv_embedH_le.md#frag-b19b17f9) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
-- [`lintegral_eq`](../GramPolar.lean/17-lintegral_eq.md#frag-cffc2718) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
-- [`LeGramFibre.append_vector`](../GramFibre.lean/13-LeGramFibre.append_vector.md#frag-e180a52f) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`hasFDerivAt_gramCoords`](19-hasFDerivAt_gramCoords.md#frag-35b0c67f)
+- [`LeGramFibre`](../GramFibre.lean/02-LeGramFibre.md#frag-002ebfb6) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`IsGramSection.continuousOn_mul_inv`](../GramFibre.lean/03-IsGramSection.continuousOn_mul_inv.md#frag-94453a18) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 - [`LeGramFibre.le_haar`](../GramFibre.lean/04-LeGramFibre.le_haar.md#frag-f0e14a1e) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`leGramFibre_haar`](../GramFibre.lean/05-leGramFibre_haar.md#frag-0ad44b78) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`LeGramFibre.append_vector`](../GramFibre.lean/13-LeGramFibre.append_vector.md#frag-e180a52f) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`leGramFibre_dirac`](../GramFibre.lean/14-leGramFibre_dirac.md#frag-a5145649) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`gramCoords_U_mul`](../GramPolar.lean/03-IsHermitianInvolution.norm_det-and-2-more.md#frag-5f018b28) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`IsGramSection`](../GramPolar.lean/05-IsGramSection.md#frag-7fab2cdd) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`exists_mul_eq`](../GramPolar.lean/12-exists_mul_eq.md#frag-e011fe18) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`ae_isUnit_add`](../GramPolar.lean/13-ae_isUnit_add.md#frag-c6b5a06b) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`injOn_cayleyChart_mul`](../GramPolar.lean/14-injOn_cayleyChart_mul.md#frag-abd542a1) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`preimage_gramCoords_ae_eq_image`](../GramPolar.lean/15-preimage_gramCoords_ae_eq_image.md#frag-926fcb35) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`lintegral_eq`](../GramPolar.lean/17-lintegral_eq.md#frag-cffc2718) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
+- [`HasGramDensity`](../TotalMass.lean/08-HasGramDensity.md#frag-3083da36) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
+- [`HasGramDensity.lintegral_conjTranspose_mulVec`](../TotalMass.lean/09-HasGramDensity.lintegral_conjTranspose_mulVec.md#frag-1a8cac33) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
+- [`HasGramDensity.succ`](../TotalMass.lean/10-HasGramDensity.succ.md#frag-7ec07a18) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
+- [`exists_hasGramDensity`](../TotalMass.lean/12-exists_hasGramDensity.md#frag-b1eb91b6) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
+- [`isProbabilityMeasure_haarU`](../TotalMass.lean/13-isProbabilityMeasure_haarU.md#frag-9948a363) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
 <!-- /frag:links -->
 
 <a id="frag-f25100c7"></a>

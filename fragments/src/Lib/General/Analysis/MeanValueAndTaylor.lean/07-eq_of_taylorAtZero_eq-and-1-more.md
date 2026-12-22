@@ -41,10 +41,10 @@ content_hash: 421a52b45984
 
 **Used by:**
 - [`exists_conj_isogeny_sections`](../../../CM/ConjugateCurve.lean/09-exists_conj_isogeny_sections.md#frag-2b7a6d41) · `src/Lib/CM/ConjugateCurve.lean`
-- [`eq_zero_of_jetSeries_eq_zero`](../../../../New/Derivatives/Vacuum/TightFrames.lean/22-eq_zero_of_jetSeries_eq_zero.md#frag-76087723) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`exists_forall_apply_mul_eq_pow_mul`](../../../CM/ConjugateCurve.lean/26-exists_forall_apply_mul_eq_pow_mul.md#frag-d0aec351) · `src/Lib/CM/ConjugateCurve.lean`
-- [`derivative_taylorVia_theta_sq`](../../../CM/Integrality/LogTheta.lean/10-derivative_taylorVia_theta_sq.md#frag-6197b18d) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`eq_zero_of_jetSeries_eq_zero`](../../../../New/Derivatives/Vacuum/TightFrames.lean/22-eq_zero_of_jetSeries_eq_zero.md#frag-76087723) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`exists_taylorVia_eq_theta_pow_mul_of_mem_span`](../../../CM/Integrality/IntegralSections.lean/28-exists_taylorVia_eq_theta_pow_mul_of_mem_span.md#frag-7a843ec9) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`derivative_taylorVia_theta_sq`](../../../CM/Integrality/LogTheta.lean/10-derivative_taylorVia_theta_sq.md#frag-6197b18d) · `src/Lib/CM/Integrality/LogTheta.lean`
 <!-- /frag:links -->
 
 <a id="frag-d7e18e89"></a>

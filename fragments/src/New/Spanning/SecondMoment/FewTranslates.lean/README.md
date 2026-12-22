@@ -37,7 +37,7 @@
 | 25 | [`finrank_biSup_map_le`](25-finrank_biSup_map_le.md) | lemma | 564–577 | — | — | ⬜ | *not described yet* |
 | 26 | [`finrank_biSup_range_le`](26-finrank_biSup_range_le.md) | lemma | 580–597 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HolomorphicFamilies.lean](../../../../Lib/Shimura/Uniformisation/HolomorphicFamilies.lean/README.md) · [PositiveType.lean](../PositiveType.lean/README.md)
+**Uses files:** [`src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`](../../../../Lib/Shimura/Uniformisation/HolomorphicFamilies.lean/README.md) · [`src/New/Spanning/SecondMoment/PositiveType.lean`](../PositiveType.lean/README.md)
 
-**Used by files:** [Moments.lean](../../Unfolding/Moments.lean/README.md)
+**Used by files:** [`src/New/Spanning/Unfolding/Moments.lean`](../../Unfolding/Moments.lean/README.md)
 <!-- /frag:index -->

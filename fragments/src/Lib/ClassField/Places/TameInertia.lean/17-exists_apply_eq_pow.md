@@ -43,10 +43,10 @@ content_hash: 837d4a34aa49
 - [`apply_eq_pow_of_isFrob`](16-isUniformiser_ell-and-2-more.md#frag-c652e741)
 
 **Used by:**
-- [`New.Selmer.mem_range_of_modEq_one`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/10-New.Selmer.mem_range_of_modEq_one.md#frag-67b97dd1) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
+- [`natDegree_minpoly_le_of_pow_eq_one`](../../../General/NumberTheory/LargeResidueField.lean/04-natDegree_minpoly_le_of_pow_eq_one.md#frag-ef576c03) · `src/Lib/General/NumberTheory/LargeResidueField.lean`
 - [`exists_normal_fixer_index_coprime`](../../../../New/Congruences/Lifting/TameCharts.lean/10-exists_normal_fixer_index_coprime.md#frag-8fc06dea) · `src/New/Congruences/Lifting/TameCharts.lean`
 - [`cmSign_eq_of_mem_bPlaces`](../../../../New/Congruences/LocalLoss/Basic.lean/11-cmSign_eq_of_mem_bPlaces.md#frag-a8f643f3) · `src/New/Congruences/LocalLoss/Basic.lean`
-- [`natDegree_minpoly_le_of_pow_eq_one`](../../../General/NumberTheory/LargeResidueField.lean/04-natDegree_minpoly_le_of_pow_eq_one.md#frag-ef576c03) · `src/Lib/General/NumberTheory/LargeResidueField.lean`
+- [`New.Selmer.mem_range_of_modEq_one`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/10-New.Selmer.mem_range_of_modEq_one.md#frag-67b97dd1) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 <!-- /frag:links -->
 
 <a id="frag-37e3842b"></a>

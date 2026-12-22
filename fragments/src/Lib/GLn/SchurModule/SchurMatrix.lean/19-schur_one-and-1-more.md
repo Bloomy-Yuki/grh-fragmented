@@ -44,11 +44,11 @@ content_hash: 1fbd76abc7fe
 
 **Used by:**
 - [`weylNormSq_cartanProduct`](../../Dual.lean/34-weylNormSq_cartanProduct.md#frag-37e39c62) · `src/Lib/GLn/Dual.lean`
-- [`colengthDvd_integralFormsAt_diagPointN`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/09-colengthDvd_integralFormsAt_diagPointN.md#frag-5e2268a7) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
 - [`exists_kTypeChar_diagTorusK_eq_torusEval`](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/36-exists_kTypeChar_diagTorusK_eq_torusEval.md#frag-61ee51a5) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`norm_schur_diagonal_piecewise_inv_le`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/12-norm_schur_diagonal_piecewise_inv_le.md#frag-6c6ac17d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`mem_range_scalar_of_commute_schur`](../WeylKernel.lean/33-mem_range_scalar_of_commute_schur.md#frag-7c4d4566) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`norm_schur_diagonal_piecewise_inv_le`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/12-norm_schur_diagonal_piecewise_inv_le.md#frag-6c6ac17d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`sumDegreeOf_eq`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/05-sumDegreeOf_eq.md#frag-a7294dcc) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
+- [`colengthDvd_integralFormsAt_diagPointN`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/09-colengthDvd_integralFormsAt_diagPointN.md#frag-5e2268a7) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-5a3eab0c"></a>

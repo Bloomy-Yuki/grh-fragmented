@@ -49,12 +49,12 @@ where $\Phi_{q_1}$ is the cyclotomic polynomial. This is what identifies $\opera
 - [`embOfPrimitiveRoot`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/11-embOfPrimitiveRoot.md#frag-84c271a9) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
-- [`norm_zeta_eq_one`](33-norm_zeta_eq_one.md#frag-2ee51447)
+- [`norm_zeta_pow_eq_one`](../../../Derivatives/Field/WeilData.lean/21-twelve_dvd_q1-and-1-more.md#frag-d9428757) · `src/New/Derivatives/Field/WeilData.lean`
+- [`norm_zeta_sub_one_eq_one`](../../../Derivatives/Field/WeilData.lean/22-norm_zeta_sub_one_eq_one.md#frag-e13ccf9c) · `src/New/Derivatives/Field/WeilData.lean`
 - [`trace_coeff_cyclotomicQuotient_div_mul_pow`](../../../Derivatives/Vacuum/ShortVectors.lean/16-trace_coeff_cyclotomicQuotient_div_mul_pow.md#frag-33d66bf4) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`sum_dualVector_mul_conj`](../../../Derivatives/Vacuum/ShortVectors.lean/17-sum_dualVector_mul_conj.md#frag-c75782b4) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`placeMulEquiv`](21-galOfPlace-and-5-more.md#frag-d177cec8)
-- [`norm_zeta_pow_eq_one`](../../../Derivatives/Field/WeilData.lean/21-twelve_dvd_q1-and-1-more.md#frag-d9428757) · `src/New/Derivatives/Field/WeilData.lean`
-- [`norm_zeta_sub_one_eq_one`](../../../Derivatives/Field/WeilData.lean/22-norm_zeta_sub_one_eq_one.md#frag-e13ccf9c) · `src/New/Derivatives/Field/WeilData.lean`
+- [`norm_zeta_eq_one`](33-norm_zeta_eq_one.md#frag-2ee51447)
 <!-- /frag:links -->
 
 <a id="frag-c1a07eef"></a>

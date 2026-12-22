@@ -35,16 +35,18 @@ content_hash: 0419d7bd73e9
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/Uniformisation/AdelicFrames.lean` L2–58](../../../../../../src/Lib/Shimura/Uniformisation/AdelicFrames.lean#L2-L58) · **File overview:** [AdelicFrames.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Adeles/StrongApproximation.lean`](../../../Adelic/Adeles/StrongApproximation.lean/README.md)
+- [`src/Lib/Cohomology/Etale/Basic.lean`](../../../Cohomology/Etale/Basic.lean/README.md)
+- [`src/Lib/General/Measure/HaarModulus.lean`](../../../General/Measure/HaarModulus.lean/README.md)
+- [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`](../../ComplexTheta/AppellHumbertData.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-86cbc975"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e29eca58253f noted=e29eca58253f -->
@@ -58,10 +60,7 @@ import Lib.Shimura.ComplexTheta.AppellHumbertData
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-cdbac145"></a>

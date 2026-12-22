@@ -50,7 +50,7 @@ content_hash: 44a48307ad7d
 ## 1 · `ballFormAt_ballPeriod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2cc71a4b6198 noted=2cc71a4b6198 -->

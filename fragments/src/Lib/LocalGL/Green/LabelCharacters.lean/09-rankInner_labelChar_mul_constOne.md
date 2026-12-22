@@ -51,8 +51,8 @@ content_hash: e53f659f6907
 - [`rankInner_greenTau`](../TauFunctions.lean/26-rankInner_greenTau.md#frag-466d6710) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 
 **Used by:**
-- [`rankInner_neg_one_pow_smul_mulMoebius_labelChar`](../../Shintani/LiftingGreenCharacters.lean/15-rankInner_neg_one_pow_smul_mulMoebius_labelChar.md#frag-638b5965) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`rankInner_greenCuspidal_mulMoebius_brauerLift`](../../Shintani/LiftingGreenCharacters.lean/14-rankInner_greenCuspidal_mulMoebius_brauerLift.md#frag-9138d829) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`rankInner_neg_one_pow_smul_mulMoebius_labelChar`](../../Shintani/LiftingGreenCharacters.lean/15-rankInner_neg_one_pow_smul_mulMoebius_labelChar.md#frag-638b5965) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-eb94d8a0"></a>

@@ -45,23 +45,23 @@ content_hash: 0d16a4220540
 - [`HasLocalBounds`](55-HasLocalBounds.md#frag-f8e27bee)
 
 **Used by:**
-- [`continuous_piKernel`, `inCut_of_piKernel_ne_zero`, `one_le_b`](../OpenCellPairing.lean/03-continuous_piKernel-and-2-more.md#frag-09a48ec0) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
+- [`exists_besselSystem`](../FillingData.lean/14-exists_besselSystem.md#frag-a1a7a20e) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`New.Filling.IsDiscreteSeriesBessel`](../LargeFunction.lean/03-New.Filling.IsDiscreteSeriesBessel.md#frag-f3ca14c0) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`New.BesselSystem.lintegral_indicator_mul_enorm_sq_le`](../OpenCellBound.lean/12-New.BesselSystem.lintegral_indicator_mul_enorm_sq_le.md#frag-1aeeb69c) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`New.BesselSystem.isL2Contraction_gramSection`](../OpenCellBound.lean/15-New.BesselSystem.isL2Contraction_gramSection.md#frag-997d4a4f) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`New.BesselSystem.IsOpenCellBound`](../OpenCellBound.lean/20-New.BesselSystem.IsOpenCellBound.md#frag-5e02cb0f) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`New.BesselSystem.IsKernelBound`](../OpenCellBound.lean/21-New.BesselSystem.IsKernelBound.md#frag-bf5b74c9) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 - [`New.BesselSystem.exists_isKernelBound_gramSection`](../OpenCellBound.lean/22-New.BesselSystem.exists_isKernelBound_gramSection.md#frag-2e5e0274) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 - [`New.BesselSystem.exists_isOpenCellBound`](../OpenCellBound.lean/23-New.BesselSystem.exists_isOpenCellBound.md#frag-3f040f6e) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`New.BesselSystem.orthonormal`](../Orthonormality.lean/04-New.BesselSystem.orthonormal.md#frag-4742d125) · `src/New/Spanning/Bessel/Orthonormality.lean`
-- [`integrableOn_smul_piKernel`](../OpenCellPairing.lean/04-integrableOn_smul_piKernel.md#frag-5950695f) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
-- [`New.BesselSystem.IsOpenCellBound`](../OpenCellBound.lean/20-New.BesselSystem.IsOpenCellBound.md#frag-5e02cb0f) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`enorm_integral_pairKernel_cut_le`](../OpenCellPairing.lean/09-enorm_integral_pairKernel_cut_le.md#frag-625499ed) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
-- [`exists_isCompact_enorm_integral_piKernel_le`](../OpenCellPairing.lean/05-exists_isCompact_enorm_integral_piKernel_le.md#frag-628be9a9) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
 - [`piKernel`](../OpenCellPairing.lean/02-piKernel.md#frag-76a6ed11) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
-- [`pairKernel`](../OpenCellPairing.lean/07-pairKernel.md#frag-7735a29a) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
-- [`New.BesselSystem.isL2Contraction_gramSection`](../OpenCellBound.lean/15-New.BesselSystem.isL2Contraction_gramSection.md#frag-997d4a4f) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`exists_besselSystem`](../FillingData.lean/14-exists_besselSystem.md#frag-a1a7a20e) · `src/New/Spanning/Bessel/FillingData.lean`
-- [`New.BesselSystem.IsKernelBound`](../OpenCellBound.lean/21-New.BesselSystem.IsKernelBound.md#frag-bf5b74c9) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`continuous_piKernel`, `one_le_b`, `inCut_of_piKernel_ne_zero`](../OpenCellPairing.lean/03-continuous_piKernel-and-2-more.md#frag-09a48ec0) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
+- [`integrableOn_smul_piKernel`](../OpenCellPairing.lean/04-integrableOn_smul_piKernel.md#frag-5950695f) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
+- [`exists_isCompact_enorm_integral_piKernel_le`](../OpenCellPairing.lean/05-exists_isCompact_enorm_integral_piKernel_le.md#frag-628be9a9) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
 - [`hasCompactSupport_and_enorm_integral_piKernel_le`](../OpenCellPairing.lean/06-hasCompactSupport_and_enorm_integral_piKernel_le.md#frag-ca4f75d4) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
-- [`New.Filling.IsDiscreteSeriesBessel`](../LargeFunction.lean/03-New.Filling.IsDiscreteSeriesBessel.md#frag-f3ca14c0) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`pairKernel`](../OpenCellPairing.lean/07-pairKernel.md#frag-7735a29a) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
+- [`enorm_integral_pairKernel_cut_le`](../OpenCellPairing.lean/09-enorm_integral_pairKernel_cut_le.md#frag-625499ed) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
+- [`New.BesselSystem.orthonormal`](../Orthonormality.lean/04-New.BesselSystem.orthonormal.md#frag-4742d125) · `src/New/Spanning/Bessel/Orthonormality.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 <!-- /frag:links -->
 
 <a id="frag-8107fc94"></a>

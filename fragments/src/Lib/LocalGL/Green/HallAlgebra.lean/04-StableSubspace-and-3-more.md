@@ -43,46 +43,46 @@ content_hash: 504b65760f63
 - [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31)
 
 **Used by:**
-- [`sum_blockAverage_mul_blockAverage_eq`](28-sum_blockAverage_mul_blockAverage_eq.md#frag-03a74632)
-- [`moebius_and_greenCuspidal_lsmul`](../CuspidalFunctions.lean/16-moebius_and_greenCuspidal_lsmul.md#frag-05202b4f) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
+- [`sum_moebius_simClassOf_endOnSub`](../CuspidalFunctions.lean/03-moebius_mul_constOne-and-1-more.md#frag-39d51037) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
+- [`isSemisimple_of_moebius_ne_zero`](../CuspidalFunctions.lean/04-isSemisimple_of_moebius_ne_zero.md#frag-41a235d6) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
 - [`blockAverage_mulMoebius`](../CuspidalFunctions.lean/06-blockAverage_mulMoebius.md#frag-0a2f4a82) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
 - [`greenCuspidal_mul_constOne`](../CuspidalFunctions.lean/08-greenCuspidal_mul_constOne.md#frag-2101da51) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
-- [`instance : CommRing (Hall k)`](21-instance-CommRing-Hall-k.md#frag-387dd917)
-- [`sum_moebius_simClassOf_endOnSub`](../CuspidalFunctions.lean/03-moebius_mul_constOne-and-1-more.md#frag-39d51037) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
-- [`StableSubspace.sum_comap`](16-StableSubspace.sum_comap.md#frag-3c25bd9f)
-- [`Hall.mul_simClassOf`](18-Hall.mul_simClassOf.md#frag-3cbbfef6)
-- [`isSemisimple_of_moebius_ne_zero`](../CuspidalFunctions.lean/04-isSemisimple_of_moebius_ne_zero.md#frag-41a235d6) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
-- [`instance : Mul (Hall k)`, `Hall.rankPart`](06-SimClass.charpoly-and-5-more.md#frag-5108a19d)
-- [`simClassOf_endOnQuot_comap`](17-simClassOf_endOnQuot_comap.md#frag-51cbf4c9)
-- [`StableSubspace.comap`](14-StableSubspace.comap.md#frag-65b73d33)
-- [`fintypeStableSubspace`](11-blockTriangularEnd-and-2-more.md#frag-6708a6b5)
-- [`rankInner_mul_eq_sum_skew`](35-rankInner_mul_eq_sum_skew.md#frag-9e261334)
-- [`blockAverage_mul`](29-blockAverage_mul.md#frag-a34ec7bd)
-- [`simClassOf_endOnSub`](13-simClassOf_endOnSub.md#frag-acd6c4ad)
-- [`greenCuspidal_simClassOf_eq_mul`](../CuspidalFunctions.lean/13-greenCuspidal_simClassOf_eq_mul.md#frag-b1e39c0b) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
-- [`evalGL_labelChar_mul_det`](../LabelCharacters.lean/23-evalGL_labelChar_mul_det.md#frag-b23176d0) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`Hall.IsCuspidal.exists_charpoly_eq_pow`](../CuspidalFunctions.lean/12-Hall.IsCuspidal.exists_charpoly_eq_pow.md#frag-b890c2ce) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
+- [`greenCuspidal_simClassOf_eq_mul`](../CuspidalFunctions.lean/13-greenCuspidal_simClassOf_eq_mul.md#frag-b1e39c0b) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
 - [`sum_moebius_endOnQuot_eq_zero_of_ne_top`](../CuspidalFunctions.lean/15-sum_moebius_endOnQuot_eq_zero_of_ne_top.md#frag-bfe5738a) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
-- [`simClassOf_endOnQuot`](12-simClassOf_endOnQuot.md#frag-c56ec405)
+- [`moebius_and_greenCuspidal_lsmul`](../CuspidalFunctions.lean/16-moebius_and_greenCuspidal_lsmul.md#frag-05202b4f) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
+- [`instance : Mul (Hall k)`, `Hall.rankPart`](06-SimClass.charpoly-and-5-more.md#frag-5108a19d)
 - [`Hall.mul_apply`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-d0263fda)
-- [`charpoly_endOnSub_mul_endOnQuot`](31-charpoly_endOnSub_mul_endOnQuot.md#frag-e6f62b61)
+- [`fintypeStableSubspace`](11-blockTriangularEnd-and-2-more.md#frag-6708a6b5)
+- [`simClassOf_endOnQuot`](12-simClassOf_endOnQuot.md#frag-c56ec405)
+- [`simClassOf_endOnSub`](13-simClassOf_endOnSub.md#frag-acd6c4ad)
+- [`StableSubspace.comap`](14-StableSubspace.comap.md#frag-65b73d33)
 - [`simClassOf_endOnSub_comap`](15-simClassOf_endOnSub_comap.md#frag-ee1733df)
-- [`blockAverage_of_dim_eq_zero`](30-blockAverage_of_dim_eq_zero.md#frag-00dea874)
-- [`Hall.one_apply`](10-Hall.add_apply-and-4-more.md#frag-032d1d8d)
-- [`rankInner_mul_eq_rankInner_skew`](36-rankInner_mul_eq_rankInner_skew.md#frag-1b8a59b5)
-- [`Hall.one_sub_constOne_pow_apply_eq_zero`](22-Hall.one_sub_constOne_pow_apply_eq_zero.md#frag-2c83f640)
-- [`skew_of_isCuspidal`](40-skew_of_isCuspidal.md#frag-30b0b1bd)
-- [`greenCuspidal_eq_zero_of_dim_lt_one`](../CuspidalFunctions.lean/09-greenCuspidal_eq_zero_of_dim_lt_one.md#frag-5b49e5d4) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
-- [`eq_simClassOf_zero_of_dim_eq_zero`](37-eq_simClassOf_zero_of_dim_eq_zero.md#frag-62a8f5ec)
-- [`IsCuspidal`](25-blockAverage-and-7-more.md#frag-67433c21)
-- [`detChar`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-68dd0f25) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`StableSubspace.sum_comap`](16-StableSubspace.sum_comap.md#frag-74b968de)
+- [`simClassOf_endOnQuot_comap`](17-simClassOf_endOnQuot_comap.md#frag-51cbf4c9)
+- [`Hall.mul_simClassOf`](18-Hall.mul_simClassOf.md#frag-3cbbfef6)
+- [`instance : CommRing (Hall k)`](21-instance-CommRing-Hall-k.md#frag-387dd917)
+- [`sum_blockAverage_mul_blockAverage_eq`](28-sum_blockAverage_mul_blockAverage_eq.md#frag-03a74632)
+- [`blockAverage_mul`](29-blockAverage_mul.md#frag-a34ec7bd)
+- [`charpoly_endOnSub_mul_endOnQuot`](31-charpoly_endOnSub_mul_endOnQuot.md#frag-e6f62b61)
+- [`rankInner_mul_eq_sum_skew`](35-rankInner_mul_eq_sum_skew.md#frag-9e261334)
+- [`evalGL_labelChar_mul_det`](../LabelCharacters.lean/23-evalGL_labelChar_mul_det.md#frag-b23176d0) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`moebius_eq_one_of_dim_eq_zero`](../CuspidalFunctions.lean/05-moebius_eq_one_of_dim_eq_zero.md#frag-756c8baf) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
-- [`Hall.mul_apply_eq_zero_of_dim_lt`](09-Hall.mul_apply_eq_zero_of_dim_lt.md#frag-7997f94c)
-- [`exists_lift_brauerLift`](../../Shintani/CosetDescent.lean/27-exists_lift_brauerLift.md#frag-9a4475e8) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
-- [`mul_apply_of_dim_zero`](38-mul_apply_of_dim_zero.md#frag-b473098a)
+- [`greenCuspidal_eq_zero_of_dim_lt_one`](../CuspidalFunctions.lean/09-greenCuspidal_eq_zero_of_dim_lt_one.md#frag-5b49e5d4) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
 - [`SimClass.dim_mk`](05-SimClass.dim_mk.md#frag-d5fe0df7)
+- [`Hall.mul_apply_eq_zero_of_dim_lt`](09-Hall.mul_apply_eq_zero_of_dim_lt.md#frag-a3aaf6c4)
+- [`Hall.one_apply`](10-Hall.add_apply-and-4-more.md#frag-032d1d8d)
+- [`Hall.one_sub_constOne_pow_apply_eq_zero`](22-Hall.one_sub_constOne_pow_apply_eq_zero.md#frag-6b0aef5f)
+- [`IsCuspidal`](25-blockAverage-and-7-more.md#frag-67433c21)
+- [`blockAverage_of_dim_eq_zero`](30-blockAverage_of_dim_eq_zero.md#frag-00dea874)
+- [`rankInner_mul_eq_rankInner_skew`](36-rankInner_mul_eq_rankInner_skew.md#frag-1b8a59b5)
+- [`eq_simClassOf_zero_of_dim_eq_zero`](37-eq_simClassOf_zero_of_dim_eq_zero.md#frag-62a8f5ec)
+- [`mul_apply_of_dim_zero`](38-mul_apply_of_dim_zero.md#frag-b473098a)
 - [`rankInner_mul_of_isCuspidal`](39-rankInner_mul_of_isCuspidal.md#frag-ef9f296c)
+- [`skew_of_isCuspidal`](40-skew_of_isCuspidal.md#frag-30b0b1bd)
+- [`detChar`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-68dd0f25) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`greenTau_eq_zero_of_dim_ne`](../TauFunctions.lean/18-greenTau_eq_zero_of_dim_ne.md#frag-f0d23b30) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`exists_lift_brauerLift`](../../Shintani/CosetDescent.lean/27-exists_lift_brauerLift.md#frag-9a4475e8) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 <!-- /frag:links -->
 
 <a id="frag-3000f6fc"></a>

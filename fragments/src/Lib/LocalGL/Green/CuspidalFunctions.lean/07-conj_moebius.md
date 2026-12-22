@@ -51,7 +51,7 @@ content_hash: 3aa303bb365e
 ## 1 · `conj_moebius` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ee44a997b332 noted=ee44a997b332 -->

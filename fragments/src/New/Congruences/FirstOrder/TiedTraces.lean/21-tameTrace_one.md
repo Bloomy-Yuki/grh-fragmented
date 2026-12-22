@@ -49,7 +49,7 @@ content_hash: 3fe055d9d08a
 ## 1 · `tameTrace_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bafe2a4a34d6 noted=bafe2a4a34d6 -->

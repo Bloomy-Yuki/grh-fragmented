@@ -56,7 +56,7 @@ content_hash: 45682edb95d6
 ## 1 · `hasFlatBaseChange_geomPoints` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4860831e528b noted=4860831e528b -->

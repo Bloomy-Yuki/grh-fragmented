@@ -38,21 +38,21 @@ content_hash: b99fe79b040a
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`boundsDecay_prod`](../GlobalSieve.lean/37-boundsDecay_prod.md#frag-08212198) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`norm_floorForm_le`](../../Frames/RealShells.lean/25-norm_floorForm_le.md#frag-0fd883e5) · `src/New/Spanning/Frames/RealShells.lean`
-- [`sum_frequencies_le`](../GlobalSieve.lean/10-sum_frequencies_le.md#frag-44bcc96c) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`sieve`](../GlobalSieve.lean/51-sieve.md#frag-aaf1ea06) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`shell_bound_le_dampedPower`](../../Frames/RealShells.lean/23-shell_bound_le_dampedPower.md#frag-b2d5efd7) · `src/New/Spanning/Frames/RealShells.lean`
-- [`frequency_term_le`](../GlobalSieve.lean/09-frequency_term_le.md#frag-b6940a37) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`IsCutBessel.norm_floorForm_heads_le`](../../Frames/RealBandLimits.lean/24-IsCutBessel.norm_floorForm_heads_le.md#frag-d6106d16) · `src/New/Spanning/Frames/RealBandLimits.lean`
-- [`IsCutBessel.norm_floorForm_wave_le`](../../Frames/RealBandLimits.lean/23-IsCutBessel.norm_floorForm_wave_le.md#frag-dc2808b1) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`HasLocalBounds`](../../Bessel/Basic.lean/55-HasLocalBounds.md#frag-f8e27bee) · `src/New/Spanning/Bessel/Basic.lean`
-- [`globalWeight`](../GlobalSieve.lean/43-globalWeight.md#frag-045ebe9b) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`exists_gauge_isHead`](../../Frames/RealShells.lean/10-exists_gauge_isHead.md#frag-145b8a6d) · `src/New/Spanning/Frames/RealShells.lean`
+- [`IsCutBessel.norm_floorForm_wave_le`](../../Frames/RealBandLimits.lean/23-IsCutBessel.norm_floorForm_wave_le.md#frag-dc2808b1) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`IsCutBessel.norm_floorForm_heads_le`](../../Frames/RealBandLimits.lean/24-IsCutBessel.norm_floorForm_heads_le.md#frag-d6106d16) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`shell_bound_le_dampedPower`](../../Frames/RealShells.lean/23-shell_bound_le_dampedPower.md#frag-bbf0cf6c) · `src/New/Spanning/Frames/RealShells.lean`
+- [`norm_floorForm_le`](../../Frames/RealShells.lean/25-norm_floorForm_le.md#frag-0fd883e5) · `src/New/Spanning/Frames/RealShells.lean`
+- [`frequency_term_le`](../GlobalSieve.lean/09-frequency_term_le.md#frag-f820a5bf) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`sum_frequencies_le`](../GlobalSieve.lean/10-sum_frequencies_le.md#frag-44bcc96c) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`boundsDecay_prod`](../GlobalSieve.lean/37-boundsDecay_prod.md#frag-7ad0ba41) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`sieve`](../GlobalSieve.lean/51-sieve.md#frag-aaf1ea06) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`headWeight_succ_of_le`](../../Frames/RealShells.lean/09-isCut_complexData-and-7-more.md#frag-196ccda5) · `src/New/Spanning/Frames/RealShells.lean`
+- [`exists_gauge_isHead`](../../Frames/RealShells.lean/10-exists_gauge_isHead.md#frag-145b8a6d) · `src/New/Spanning/Frames/RealShells.lean`
+- [`globalWeight`](../GlobalSieve.lean/43-globalWeight.md#frag-045ebe9b) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`globalWeight_nonneg`](../GlobalSieve.lean/44-globalWeight_nonneg.md#frag-dad608a3) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`globalWeight_scaledHead`](../GlobalSieve.lean/45-globalWeight_scaledHead.md#frag-268ff2a6) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`headWeight_nonneg`](03-headWeight_nonneg.md#frag-2fc4065c)
-- [`globalWeight_nonneg`](../GlobalSieve.lean/44-globalWeight_nonneg.md#frag-dad608a3) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 <!-- /frag:links -->
 
 <a id="frag-138fd9dc"></a>

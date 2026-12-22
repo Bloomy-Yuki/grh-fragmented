@@ -29,7 +29,7 @@
 | 17 | [`isCutOutAt_reduction`](17-isCutOutAt_reduction.md) | lemma | 642–740 | — | — | ⬜ | *not described yet* |
 | 18 | [`_root_.New.paddingTuple`](18-_root_.New.paddingTuple.md) | def | 743–751 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PELThetaTori.lean](../../ThetaModuli/PELThetaTori.lean/README.md)
+**Uses files:** [`src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`](../../ThetaModuli/PELThetaTori.lean/README.md)
 
-**Used by files:** [FamilyFromPoints.lean](../../ThetaModuli/FamilyFromPoints.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`](../../ThetaModuli/FamilyFromPoints.lean/README.md)
 <!-- /frag:index -->

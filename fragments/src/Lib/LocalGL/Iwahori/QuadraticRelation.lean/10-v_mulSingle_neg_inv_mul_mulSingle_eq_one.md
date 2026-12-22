@@ -39,16 +39,16 @@ content_hash: 3ab524586f20
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsExponent.apply_permGL_swap_compactMean_ne_zero`](../SortedExponents.lean/14-IsExponent.apply_permGL_swap_compactMean_ne_zero.md#frag-0d79cfba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`IsExponent.quadratic_relation_stepTorus`](../SortedExponents.lean/11-IsExponent.quadratic_relation_stepTorus.md#frag-65d5dad3) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`exists_iwahoriHeckeHom_injective`](13-exists_iwahoriHeckeHom_injective.md#frag-fa02cb11)
+- [`IsExponent.quadratic_relation_stepTorus`](../SortedExponents.lean/11-IsExponent.quadratic_relation_stepTorus.md#frag-65d5dad3) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`IsExponent.apply_permGL_swap_compactMean_ne_zero`](../SortedExponents.lean/14-IsExponent.apply_permGL_swap_compactMean_ne_zero.md#frag-0d79cfba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 <!-- /frag:links -->
 
 <a id="frag-95a04d97"></a>
 ## 1 · `v_mulSingle_neg_inv_mul_mulSingle_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=050b95fa16bc noted=050b95fa16bc -->

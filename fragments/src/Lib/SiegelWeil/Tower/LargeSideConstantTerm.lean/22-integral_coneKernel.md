@@ -59,7 +59,7 @@ content_hash: c0eb4fc6748e
 ## 1 · `integral_coneKernel` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=30a065cf389d noted=30a065cf389d -->
